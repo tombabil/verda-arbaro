@@ -1,0 +1,82 @@
+---
+titel: Besondere Eigentumsformen – Kleinstparzellen, Erbengemeinschaften, Waldgenossenschaften und Anteile in Thüringen
+thema: kauf
+status: belegt
+stand: 2026-12-18
+geltung: Thüringen
+quellen: [thuerwaldg-2020, pefc-thueringen-2025-waldbericht, grdstvg-2026, grestg-2026, gutachterausschuss-th-2020-immobilienmarktbericht]
+---
+
+# Besondere Eigentumsformen
+
+## Kurzfassung
+
+Der Thüringer Privatwald ist kleinteilig: Die Hälfte der Privatwaldfläche (126.888 ha, 50,8 %) gehört zu Besitzgrößen bis 20 ha [pefc-thueringen-2025-waldbericht, S. 24]; die durchschnittlich verkaufte Waldfläche lag 2019 unter 1 ha [gutachterausschuss-th-2020-immobilienmarktbericht, S. 4-30]. Daneben gibt es in Thüringen **333 Waldgenossenschaften mit 29.122 ha** (Stand 2023) [pefc-thueringen-2025-waldbericht, S. 32] – alte Gemeinschaftswälder wie Laubgenossenschaften und Gerechtigkeitswaldungen. Ihr Wald gehört den Mitgliedern **zur gesamten Hand**, darf nicht aufgeteilt werden; käuflich sind aber die **Anteile**, für die das Grundstücksrecht des BGB gilt [thuerwaldg-2020, §§ 39, 42, 43]. Bei **Erbengemeinschaften** ist der Verkauf eines Erbanteils an Außenstehende genehmigungspflichtig, wenn der Nachlass im Wesentlichen ein land- oder forstwirtschaftlicher Betrieb ist [grdstvg-2026, § 2 Abs. 2].
+
+## Grundlagen
+
+### Eigentumsstruktur Thüringen (BWI 4)
+
+Laut regionalem PEFC-Waldbericht nach Zahlen der Bundeswaldinventur 4 [pefc-thueringen-2025-waldbericht, S. 23–24]: Wald insgesamt 555.819 ha; Privatwald 249.916 ha (45,0 %), Landeswald 205.732 ha (37,0 %), Körperschaftswald 86.307 ha (15,5 %), Bundeswald 13.864 ha (2,5 %). Privatwald nach Besitzgröße: bis 20 ha 50,8 %, 20–50 ha 5,4 %, 50–100 ha 7,5 %, 100–200 ha 7,0 %, 200–500 ha 9,3 %, 500–1.000 ha 6,2 %, über 1.000 ha 13,9 %.
+
+### Kleinstparzellen und Realteilung
+
+**Realteilung** bedeutet die Aufteilung von Grundbesitz unter allen Erben; sie führt zu immer kleineren Flurstücken. Wie verbreitet sie in Thüringen war, wurde nicht aus einer Quelle belegt. Rechtlich wichtig:
+
+- Teilungen, die Waldflächen unter 3,5 ha entstehen lassen, gelten bei der Genehmigung in der Regel als unwirtschaftliche Verkleinerung [grdstvg-2026, § 9 Abs. 3 Nr. 3]; der Zukauf kleiner Flächen zur Vergrößerung ist dagegen unproblematisch.
+- Unter 0,25 ha entfällt in Thüringen die Genehmigung (siehe `grundstueckverkehr-genehmigung.md`), unter 2.500 EUR Kaufpreis die Grunderwerbsteuer [grestg-2026, § 3 Nr. 1].
+- Kleinstbesitzer können sich in Forstbetriebsgemeinschaften zusammenschließen; Ende 2023 gab es 201 FBG mit 101.336 ha und 16.198 Mitgliedern [pefc-thueringen-2025-waldbericht, S. 32].
+
+### Erbengemeinschaften
+
+- Verkauft ein Miterbe seinen Erbanteil an einen Nichtmiterben, ist das wie ein Grundstücksverkauf genehmigungspflichtig, wenn der Nachlass im Wesentlichen aus einem land- oder forstwirtschaftlichen Betrieb besteht [grdstvg-2026, § 2 Abs. 2 Nr. 2].
+- Grundstückserwerbe von Todes wegen und durch Miterben bei der Teilung des Nachlasses sind grunderwerbsteuerfrei [grestg-2026, § 3 Nr. 2, 3].
+- Die BGB-Regeln zur gemeinschaftlichen Verwaltung und Auseinandersetzung der Erbengemeinschaft (§§ 2032 ff. BGB) wurden für diesen Eintrag nicht gelesen.
+
+### Waldgenossenschaften (§§ 38–56 ThürWaldG)
+
+[thuerwaldg-2020, §§ 38–49]:
+
+- **Welche:** Alle vor dem 8.5.1945 gegründeten Genossenschaften mit Sitz in Thüringen – Laubgenossenschaften, Gerechtigkeitswaldungen, Interessentenwaldungen, Altwaldgenossenschaften – sowie neu gegründete ab 24.4.1999 (§ 38).
+- **Rechtsform:** Die Anteilberechtigten bilden eine Körperschaft des öffentlichen Rechts, die das Gemeinschaftsvermögen verwaltet; das Vermögen gehört den Mitgliedern zur gesamten Hand und kann nur gemeinschaftlich veräußert werden (§§ 39, 40 Abs. 1).
+- **Keine Aufteilung:** Die Genossenschaftsfläche darf nicht unter den Mitgliedern aufgeteilt werden; Teilflächen dürfen nur bei genehmigter Nutzungsänderung oder dringendem öffentlichem Interesse und mit Genehmigung der unteren Forstbehörde verkauft werden (§ 42).
+- **Anteile kaufen:** Anteile sind selbständig übertragbar; eine Person kann mehrere halten; Teilung nur, wenn die Satzung es mit Mindestgröße vorsieht; für Anteile gelten die Grundstücksvorschriften des BGB (§ 43) – also auch notarielle Form (eigene Folgerung aus § 43 Abs. 3 i. V. m. § 311b BGB). Mitglied kann nur sein, wer Grundstückseigentümer oder Inhaber eines Nutzungsrechts ist (§ 45).
+- **Vorkaufsrecht an Anteilen:** Das waldrechtliche Vorkaufsrecht gilt auch für Anteile an Gemeinschaftswald, soweit die Satzung nichts anderes bestimmt (§ 17 Abs. 5); siehe `vorkaufsrechte.md`.
+- **Verschollene Anteile:** Ist ein Berechtigter länger als zehn Jahre unbekannt und hat er keine Rechte ausgeübt, kann er im Aufgebotsverfahren ausgeschlossen werden; sein Anteil fällt der Gemeinschaft zu (§ 44).
+- **Bewirtschaftung:** Genossenschaftswald gilt als Privatwald; über 50 ha ist ein vereinfachter Betriebsplan für zehn Jahre Pflicht (§ 41 Abs. 3).
+- **Kommunaler Wald:** Gemeinden dürfen Wald bei besonders wichtigem Grund unter Wert bis zum reinen Bodenwert an die Waldgenossenschaft verkaufen; für Nutzungsrechte an Gemeindewald (Interessentenwaldungen) kann ein Entgelt bis 20 % des jährlichen Wirtschaftsergebnisses vereinbart werden (§ 40 Abs. 3).
+
+## Zahlen
+
+| Größe | Wert | Bezugsjahr | Fundstelle |
+|---|---|---|---|
+| Waldgenossenschaften Thüringen | 333 mit 29.122 ha | 2023 | [pefc-thueringen-2025-waldbericht, S. 32] |
+| Forstbetriebsgemeinschaften Thüringen | 201 mit 101.336 ha, 16.198 Mitglieder | 2023 | [pefc-thueringen-2025-waldbericht, S. 32] |
+| Privatwald Thüringen | 249.916 ha (45,0 %) | BWI 4 (2022) | [pefc-thueringen-2025-waldbericht, S. 23] |
+| Anteil Privatwald in Besitzgrößen bis 20 ha | 50,8 % | BWI 4 (2022) | [pefc-thueringen-2025-waldbericht, S. 24] |
+| Anteil Privatwald in Besitzgrößen über 1.000 ha | 13,9 % | BWI 4 (2022) | [pefc-thueringen-2025-waldbericht, S. 24] |
+| Mittlere Fläche je Waldverkauf | 8.610 m² | 2019 | [gutachterausschuss-th-2020-immobilienmarktbericht, S. 4-30] |
+| Pflicht zum vereinfachten Betriebsplan Waldgenossenschaft | ab über 50 ha | – | [thuerwaldg-2020, § 41 Abs. 3] |
+| Höchstentgelt Interessentenwaldung an Kommune | 20 % des Wirtschaftsergebnisses | – | [thuerwaldg-2020, § 40 Abs. 3] |
+
+## Streitpunkte
+
+- Die Tabelle der Privatwald-Größenklassen ist im PEFC-Bericht mit „Anzahl“ beschriftet, die Werte sind aber Hektar (sie summieren sich auf die Privatwaldfläche). Hier als Hektar gelesen.
+- Eine Fachpressemeldung spricht von 40.000 ha Thüringer Privatwald mit ungeklärten Eigentumsverhältnissen; der Artikel wurde nicht gelesen, die Zahl ist daher nicht belegt.
+
+## Bedeutung für Waldbesitzer
+
+Wer in Thüringen Waldflächen zusammenkaufen will, hat es mit vielen Kleinstbesitzern zu tun; Zukäufe zur Arrondierung sind genehmigungsrechtlich unproblematisch, Teilungen nicht. Der Kauf eines Anteils an einer Waldgenossenschaft ist eine Alternative zum eigenen Flurstück: man erwirbt keinen bestimmten Waldteil, sondern einen Anteil am gemeinsamen Vermögen und Stimmrecht in der Mitgliederversammlung; die Satzung entscheidet über Einzelheiten.
+
+## Bedeutung für die Simulation
+
+- Besitzstruktur: Verteilung der Privatwaldfläche nach Größenklassen (Tabelle) als Startzustand.
+- Waldgenossenschaft als eigener Akteurstyp: Fläche unteilbar, Anteile handelbar, Teilflächenverkauf nur ausnahmsweise.
+- Arrondierungsmechanik: kleine Zukäufe ohne Genehmigung unter 0,25 ha.
+
+## Offene Fragen
+
+- Erbengemeinschaft nach BGB (§§ 2032 ff., Auseinandersetzung) und ihre Folgen für Waldverkäufe.
+- Umfang ungeklärter Eigentumsverhältnisse im Thüringer Privatwald (Drs. 7/8940 und Fachpresse nicht gelesen).
+- Typische Preise für Anteile an Waldgenossenschaften.
+- §§ 50–56 ThürWaldG (Vorstand, Aufsicht, Auflösung) nicht ausgewertet.

@@ -1,0 +1,67 @@
+---
+titel: Jagd- und Schonzeiten für Schalenwild in Thüringen
+thema: wild-jagd
+status: belegt
+stand: 2026-12-18
+geltung: Thüringen
+quellen: [jagdzeitv-2018, thuerjzvo-2019, thuervsrvo-2022, bjagdg-2026, tlt-2023-drs-7-7668-rehwild, thjgavo-2026, tlt-2025-drs-8-2194-muffelwild, bund-th-2026-stellungnahme-thuerjzvo]
+---
+
+# Jagd- und Schonzeiten für Schalenwild in Thüringen
+
+## Kurzfassung
+
+Die Jagdzeit ist der Zeitraum, in dem eine Wildart bejagt werden darf; außerhalb gilt Schonzeit. Der Bund setzt einen Rahmen [jagdzeitv-2018, § 1]. Thüringen weicht davon ab und beendet die Jagdzeit für die meisten Klassen von Rot-, Dam-, Reh- und Muffelwild am 15. Januar [thuerjzvo-2019, § 2]. Rehböcke und Schmalrehe dürfen befristet bis 31. März 2027 schon ab 1. April bejagt werden [thuervsrvo-2022]. 2026 lag ein Entwurf zur Änderung der ThürJZVO in der Anhörung; ob er erlassen wurde, ist nicht geprüft (siehe Streitpunkte). Schwarzwild ist weitgehend ganzjährig bejagbar.
+
+## Grundlagen
+
+Das Jagdjahr läuft vom 1. April bis 31. März [bjagdg-2026, § 11 Abs. 4]. In den Setz- und Brutzeiten dürfen die für die Aufzucht nötigen Elterntiere bis zum Selbständigwerden der Jungtiere nicht bejagt werden, auch bei Wild ohne Schonzeit [bjagdg-2026, § 22 Abs. 4].
+
+In einer behördlich festgestellten Notzeit (zum Beispiel hohe Schneelage) ruht die Jagd; das Füttern von Schalenwild ist außerhalb der Notzeit verboten, Rotwild in Einstandsgebieten darf vom 16. Januar bis 31. März mit Zustimmung gefüttert werden [thjgavo-2026, §§ 13–14].
+
+## Zahlen
+
+Jagdzeiten in Thüringen (Landesrecht geht dem Bund vor):
+
+| Art und Klasse | Thüringen | Bund (Vergleich) |
+|---|---|---|
+| Rotwild Alttiere, Kälber | 1.8.–15.1. | Alttiere 1.8.–31.1., Kälber 1.8.–28.2. |
+| Rotwild Schmaltiere, einjährige Hirsche | 16.6.–15.1. | 1.6.–31.1. bzw. 1.6.–28.2. |
+| Rotwild Hirsche ab 2 Jahren | 1.8.–15.1. | 1.8.–31.1. |
+| Damwild alle Klassen | 1.9.–15.1. | teils ab 1.7., bis 31.1. bzw. 28.2. |
+| Rehwild Ricken, Kitze | 1.9.–15.1. | Ricken 1.9.–31.1., Kitze 1.9.–28.2. |
+| Rehwild Schmalrehe | 1.5.–15.1.; befristet ab 1.4. | 1.5.–31.1. |
+| Rehwild Böcke | 1.5.–15.10.; auf Gesellschaftsjagden auch 16.10.–15.1.; befristet ab 1.4. | 1.5.–15.10. |
+| Muffelwild Schafe, Schmalschafe, Lämmer | 1.8.–15.1. | 1.8.–31.1. |
+| Muffelwild Widder | 1.8.–31.3. | 1.8.–31.1. |
+| Schwarzwild Bachen ab 2 Jahren | 1.7.–31.1. | ganzjährig (mit Elterntierschutz) |
+| Schwarzwild Keiler, Überläufer, Frischlinge | ganzjährig | ganzjährig |
+
+Fundstellen: Thüringen [thuerjzvo-2019, § 2]; Bund [jagdzeitv-2018, § 1]; befristete Verkürzung [thuervsrvo-2022]. Die Schonzeit der Muffelwidder vom 1. April bis 31. Juli bestätigt auch die Landesregierung im Oktober 2025 [tlt-2025-drs-8-2194-muffelwild, Antwort zu Frage 1].
+
+Prüfvermerk 18.12.2026: Die Thüringer Spalte wurde gegen eine ältere Gesamtfassung der ThürJZVO (Stand 2008 bis 2013) und gegen das Änderungsgesetz von 2019 (betrifft nur § 1) geprüft und stimmt damit überein. Die Änderung von § 2 durch die Verordnung vom 12.07.2013 und die aktuelle Portalfassung konnte der Prüfer nicht lesen.
+
+Ohne Schonzeit bejagbar sind in Thüringen außerdem Marderhund, Mink, Nutria, Waschbär und Nilgans [thuerjzvo-2019, § 1]. Luchs und Wildkatze haben keine Jagdzeit [thuerjzvo-2019, § 2].
+
+## Streitpunkte
+
+Die Vorverlegung auf den 1. April für Rehböcke und Schmalrehe wird mit Wildschäden in geschädigten und umbaubedürftigen Wäldern begründet [thuervsrvo-2022]. Im Landtag wurde nach Wirkungen auf Verbiss gefragt; die Landesregierung konnte keine jagdbezirksbezogene Auswertung vorlegen, weil das forstliche Gutachten auf einem landesweiten Stichprobenraster beruht [tlt-2023-drs-7-7668-rehwild, S. 2–3]. Ob die frühere Jagdzeit den Verbiss senkt, ist damit nicht belegt.
+
+Untere Jagdbehörden können Schonzeiten im Einzelfall aufheben. Von März 2022 bis Februar 2023 wurden in Thüringen 19 solche Anträge gestellt, unter anderem wegen massiver Verbiss- und Schälschäden, geschädigter Wälder oder Parasitenbefall. Keiner wurde abgelehnt; Anträge für Januar wurden genehmigt, teils mit Einschränkungen; für April 2022 und 2023 war wegen der ThürVSRVO keine Entscheidung nötig [tlt-2023-drs-7-7668-rehwild, Anlage 1]. Auch 2025 wurde im Saale-Orla-Kreis die Schonzeit für Muffelwild per Allgemeinverfügung und örtlichen Einzelfallregelungen wegen Wildschäden aufgehoben [tlt-2025-drs-8-2194-muffelwild, Antwort zu Frage 6].
+
+**Geplante Änderung 2026.** Nach einer Verbandsstellungnahme vom Juli 2026 sieht ein Entwurf der Vierten Verordnung zur Änderung der ThürJZVO unter anderem vor: Rehböcke und Schmalrehe ab 1. April, dauerhafte Aufhebung der Schonzeit für Bachen, Wolf mit Jagdzeit 1. Juli bis 31. Oktober nach Managementplan, Goldschakal mit ganzjähriger Schonzeit [bund-th-2026-stellungnahme-thuerjzvo]. Das ist nur die Darstellung des Verbands; der Entwurf selbst und ein Erlass wurden nicht gefunden.
+
+## Bedeutung für Waldbesitzer
+
+Die Rehwildjagd im Frühjahr (ab 1. April) trifft Böcke und Schmalrehe zu der Zeit, in der Knospen und junge Triebe besonders gefährdet sind. Ob die Regel nach März 2027 fortgilt, sollte vor einer Planung geprüft werden.
+
+## Bedeutung für die Simulation
+
+- Kalender je Wildart und Klasse; ab 16. Januar Jagdruhe für fast alles Schalenwild außer Schwarzwild und Muffelwiddern.
+- Schalter „Schonzeitverkürzung Rehwild“ aktiv bis 31.03.2027.
+
+## Offene Fragen
+
+- Wird die ThürVSRVO über den 31.03.2027 hinaus verlängert?
+- Ist die ThürJZVO nach 2019 geändert worden? Im Portal war die Fassung von 2019 die aktuellste.
+- Wurde die 2026 angehörte Vierte Änderungsverordnung zur ThürJZVO erlassen, und mit welchem Inhalt?

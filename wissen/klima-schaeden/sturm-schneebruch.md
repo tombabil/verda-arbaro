@@ -1,0 +1,69 @@
+---
+titel: Sturmschäden und Schneebruch
+thema: klima-schaeden
+status: umstritten
+stand: 2026-12-18
+geltung: Deutschland und Thüringen
+quellen: [gardiner-2010-destructive-storms, arenhoevel-2017-fichte-thueringen, thueringenforst-2019-geschaeftsbericht-2018, thueringenforst-2022-waldschutzinfo-sturm, tls-2026-schadholz-ursachen, huth-2020-wiederbewaldung-kyrill, baumbach-2024-synopse-baumarteneignung, lwf-2025-merkblatt-14-borkenkaefer]
+---
+
+# Sturmschäden und Schneebruch
+
+## Kurzfassung
+
+Vor der Dürre seit 2018 waren Stürme und Schneebruch die großen Schadereignisse in Thüringens Fichtenwäldern. Zwei Schneebrüche 1980/81 und die Stürme Vivian/Wiebke (1990), Kyrill (2007) und Friederike (2018) brachten jeweils eine bis mehrere Millionen Festmeter Schadholz [arenhoevel-2017-fichte-thueringen, S. 83, Tab. 2; thueringenforst-2022-waldschutzinfo-sturm, S. 2]. Deutschlandweit warf die Sturmserie von Ende Januar bis Anfang März 1990 (darunter Vivian und Wiebke) 72,5 Mio. m³, Kyrill 37 Mio. m³ und Lothar 34 Mio. m³ [gardiner-2010-destructive-storms, Tab. 1]. Sturmholz ist zugleich Brutmaterial für den Buchdrucker; deshalb folgt auf Stürme oft eine Käferwelle.
+
+## Grundlagen
+
+- **Wer fällt um?** In Thüringen waren nach Kyrill wechselfeuchte mineralische Standorte stärker geschädigt [arenhoevel-2017-fichte-thueringen, S. 84]. Seither wird die Fichte auf azonalen Standorten gemieden [baumbach-2024-synopse-baumarteneignung, S. 9]. Beigemischte Baumarten senken die Anfälligkeit; reine Fichtenbestände wurden aus dem Zielkatalog gestrichen [arenhoevel-2017-fichte-thueringen, S. 84].
+- **Pflege:** Nach der Kyrill-Analyse toleriert ThüringenForst keine Eingriffe über 90 fm/ha mehr. Üblich sind 2 bis 3 Eingriffe je Jahrzehnt mit 50–60 fm/ha [arenhoevel-2017-fichte-thueringen, S. 84].
+- **Aufarbeitung:** Nadelholz vor Laubholz, kleine Schadflächen vor großen, warme Lagen vor kühlen. Ziel ist, bruttaugliches Holz vor dem Käferflug aus dem Wald zu haben. ThüringenForst nennt als Alternative, geeignete Teilmengen gezielt als Fangholz liegen zu lassen [thueringenforst-2022-waldschutzinfo-sturm, S. 2–3; lwf-2025-merkblatt-14-borkenkaefer, S. 4]. Die LWF rät dagegen von Fangbäumen ab [lwf-2025-merkblatt-14-borkenkaefer, S. 6].
+- **Schneebruch** entsteht, wenn nasser Schnee oder Raureif („Duft“) Kronen und Stämme bricht. In Thüringen gab es im April 1980 in Ostthüringen 1,5 Mio. fm (teils Kiefer) und im Dezember 1981 im Thüringer Wald 5 Mio. fm Schadholz [arenhoevel-2017-fichte-thueringen, S. 83, Tab. 2]. Die Tabelle trägt den Titel „Fichten-Schadholzanfall“, nennt aber die Gesamtmengen und merkt Fichten- oder Kiefernanteile teils gesondert an.
+
+## Zahlen
+
+### Große Sturm- und Schneeschäden in Thüringen
+
+| Ereignis | Schadholz Thüringen | Quelle |
+|---|---|---|
+| 1946–1949 Sturm und Borkenkäfer (Raum Schleusingen, Oberhof) | 5 Mio. fm | [arenhoevel-2017-fichte-thueringen, S. 83] |
+| April 1980 Schneebruch Ostthüringen | 1,5 Mio. fm (teils Kiefer) | [arenhoevel-2017-fichte-thueringen, S. 83] |
+| Dezember 1981 Schneebruch Thüringer Wald | 5 Mio. fm | [arenhoevel-2017-fichte-thueringen, S. 83] |
+| Februar 1990 Vivian/Wiebke | 1 Mio. fm (83 % Fichte) | [arenhoevel-2017-fichte-thueringen, S. 83] |
+| Dezember 1999 Lothar | 0,05 Mio. fm | [arenhoevel-2017-fichte-thueringen, S. 83] |
+| Januar 2007 Kyrill | 2,5 bzw. 3 Mio. fm (88,5 % Fichte) | [thueringenforst-2022-waldschutzinfo-sturm, S. 2; arenhoevel-2017-fichte-thueringen, S. 83] |
+| Januar 2018 Friederike | 925.000 fm | [thueringenforst-2022-waldschutzinfo-sturm, S. 2] |
+| Februar 2022 Ylenia/Zeynep/Antonia | etwa 450.000 fm (vorläufig) | [thueringenforst-2022-waldschutzinfo-sturm, S. 1] |
+
+- Sturm- und Schneebruchholz 2018 insgesamt: 1.142.000 fm (2017: 166.000 fm), 94 % Nadelholz [thueringenforst-2019-geschaeftsbericht-2018, PDF-S. 24, gedruckt S. 44–45].
+- Schadholz durch Schnee und Duft laut Einschlagsstatistik 2025: 8.900 m³ [tls-2026-schadholz-ursachen, Tabelle NT000542].
+- Sturmholz laut Einschlagsstatistik 2020–2025: zwischen 78.600 m³ (2021) und 502.400 m³ (2022) pro Jahr [tls-2026-schadholz-ursachen, Tabelle NT000542].
+- Kyrill hinterließ im Thüringer Wald etwa 6.300 ha Kahlfläche [huth-2020-wiederbewaldung-kyrill, S. 12].
+
+### Deutschland
+
+Sturm vom 13.11.1972: 18 Mio. m³; Sturmserie 25.01.–01.03.1990 (Daria, Herta, Judith, Nana, Ottilie, Polly, Vivian, Wiebke): 72,5 Mio. m³ (2,70 % des Holzvorrats); Lothar 1999: 34 Mio. m³ (1,03 %); Kyrill 2007: 37 Mio. m³ (1,10 %) [gardiner-2010-destructive-storms, Tab. 1, PDF-S. 31–34].
+
+### Langfristiger Mittelwert
+
+In intensiv bewirtschafteten Nadelwäldern rechnet man langfristig mit etwa 1 fm Schadholz je Hektar und Jahr. Thüringen liegt eher leicht darüber [arenhoevel-2017-fichte-thueringen, S. 83].
+
+## Streitpunkte
+
+- **Kyrill in Thüringen: 2,5 oder 3 Mio. fm?** Die Waldschutzinformation 2022 nennt 2,5 Mio. fm (geschrieben „2.500.00 fm“) [thueringenforst-2022-waldschutzinfo-sturm, S. 2]. Arenhövel et al. nennen 3 Mio. fm, darunter 88,5 % Fichte [arenhoevel-2017-fichte-thueringen, S. 83]. Beide stammen von ThüringenForst. Die Schreibweise „2.500.00“ ist offensichtlich fehlerhaft; gemeint sind vermutlich 2,5 Mio. fm. Woher der Unterschied kommt (Stichtag, Abgrenzung), ist nicht geklärt.
+- **Friederike in Thüringen: 925.000 fm oder etwa 1,2 Mio. fm?** Die 1,14 Mio. fm des Geschäftsberichts umfassen alle Stürme und Schneebrüche des Jahres 2018, die 925.000 fm nur Friederike [thueringenforst-2019-geschaeftsbericht-2018, PDF-S. 24; thueringenforst-2022-waldschutzinfo-sturm, S. 2]. Das ist kein echter Widerspruch, muss aber beim Zitieren auseinandergehalten werden.
+
+## Bedeutung für Waldbesitzer
+
+Sturmschäden lassen sich durch Mischung, angepasste Pflege (keine starken Eingriffe in hohe Fichtenbestände) und Meiden nasser Standorte für Fichte verringern [arenhoevel-2017-fichte-thueringen, S. 84]. Nach einem Sturm hat die rasche Aufarbeitung von Einzel- und Nesterwürfen Vorrang, um eine Käferwelle zu vermeiden [thueringenforst-2022-waldschutzinfo-sturm, S. 2].
+
+## Bedeutung für die Simulation
+
+- Sturmereignisse als seltene Zufallsereignisse mit Schadholz zwischen etwa 0,05 und 3 Mio. fm für ganz Thüringen. Bezogen auf die Fichtenfläche entspricht das einigen Prozent des Vorrats in schweren Jahren (Deutschland: 1–2,7 % des Vorrats bei den großen Stürmen).
+- Anfälligkeit steigt mit Fichtenanteil, Nässe des Standorts und Eingriffsstärke.
+- Nach einem Sturm: erhöhtes Buchdruckerrisiko, wenn nicht aufgearbeitet wird.
+
+## Offene Fragen
+
+- Eine Thüringer Zeitreihe für Schnee- und Duftbruch zwischen 1990 und 2019 wurde nicht gefunden (ab 2020 enthält die TLS-Tabelle NT000542 eine Spalte Schnee/Duft).
+- Der Kyrill-Analysebericht (Clasen et al. 2008) ist nicht frei zugänglich.

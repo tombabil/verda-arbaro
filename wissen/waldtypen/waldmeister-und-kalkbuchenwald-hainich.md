@@ -1,0 +1,109 @@
+---
+titel: Waldmeister-Buchenwald (9130) und Orchideen-Kalkbuchenwald (9150) – Beispiel Hainich auf Muschelkalk
+thema: waldtypen
+status: umstritten
+stand: 2026-12-18
+geltung: Thüringen, Beispielraum Hainich-Dün
+quellen: [tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, nlp-hainich-2026-website, uni-goettingen-2026-hainich-untersuchungsgebiet, thuernphg-1997-hainich, thueringenforst-2015-baumartenempfehlung-tabellenwerk, dwd-2024-klimamittel-1991-2020, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, schall-2018-bewirtschaftung-biodiversitaet-buche, hessenmoeller-2018-buchenplenterwald-thueringen, nlp-hainich-2026-wildkatze, thueringenforst-2024-waldschutzinfo-eschentriebsterben, dierschke-2014-sukzession-kahlschlag, ffk-gotha-2024-bwi4-thueringen]
+---
+
+# Waldmeister-Buchenwald und Orchideen-Kalkbuchenwald (Hainich)
+
+## Kurzfassung
+
+Auf nährstoff- und basenreichen Böden – vor allem über Muschelkalk, aber auch auf Löss – wächst in Thüringen der **Waldmeister-Buchenwald** (FFH-LRT 9130). Auf flachgründigen, trocken-warmen Kalkhängen geht er in den lichteren **Orchideen-Kalkbuchenwald** (LRT 9150) über [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbriefe 9130 und 9150]. Das bekannteste Beispiel ist der Hainich in Nordwestthüringen: ein rund 30 km langer Muschelkalk-Höhenzug mit etwa 15.000 ha Laubwald, dessen Südteil seit dem 31.12.1997 Nationalpark ist [uni-goettingen-2026-hainich-untersuchungsgebiet; thuernphg-1997-hainich, § 2]. Beide LRT sind in der kontinentalen Region Deutschlands in günstigem Zustand [hlnug-2025-lrt-vergleich-he-de, Tabelle]. Der Eintrag ist „umstritten“, weil sich die Quellen bei Nationalparkfläche, Größe des Hainich (Universität Göttingen: etwa 15.000 ha Laubwald; Nationalpark-Website: 130 km² Fläche), Niederschlag und Zahl der Wildkatzen widersprechen (siehe Streitpunkte und Fauna).
+
+## Grundlagen
+
+**Standort Hainich.**
+- Geologie: überwiegend Oberer Muschelkalk, kleinflächig Keuper, Buntsandstein und Zechstein, verbreitet mit Lössauflage [nlp-hainich-2026-website, Seite „Geologie und Klima“].
+- Boden: häufigster Boden ist die **Rendzina**, ein flachgründiger Boden mit Humushorizont direkt auf Kalkgestein [nlp-hainich-2026-website, Seite „Geologie und Klima“]. ThüringenForst nennt für Hainich-Dün außerdem Parabraunerden auf Schlufflehm und **Terra fusca** (tonreicher Kalkverwitterungsboden) [thueringenforst-2015-baumartenempfehlung-tabellenwerk, S. 42].
+- Höhe: 225 m bei Mülverstedt bis 494 m am Alten Berg [nlp-hainich-2026-website, Seite „Geologie und Klima“].
+- Klima: Jahresmittel 7–8 °C, Niederschlag 600–800 mm, im Westen mehr [nlp-hainich-2026-website, Seite „Geologie und Klima“]; nach der Universität Göttingen 7,7 °C, etwa 700 mm im Westen und auf den Höhen, etwa 590 mm im Osten, subatlantisch mit kontinentalem Einfluss [uni-goettingen-2026-hainich-untersuchungsgebiet]. Nachbarstationen (Mittel 1991–2020): Mühlhausen (300 m) 8,8 °C, 693 mm; Bad Langensalza (175 m) 9,6 °C, 528 mm; Eisenach (312 m) 9,0 °C, 694 mm [dwd-2024-klimamittel-1991-2020, Stationen 3370, 2857, 7368].
+
+**Wasserhaushalt.** Die Böden sind unterschiedlich tiefgründig; die Bäche fallen im Sommer zeitweise trocken [uni-goettingen-2026-hainich-untersuchungsgebiet]. Dass die flachgründigen Kalkböden im Sommer austrocknen, steht dort nicht ausdrücklich. 9150 steht auf mäßig trockenen bis trocken-warmen Kalk- und Gipsstandorten [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 9150].
+
+**Natürliche Waldgesellschaft.** Der Nationalpark nennt als vorherrschende Gesellschaft den Waldgersten-Buchenwald (*Hordelymo-Fagetum*) auf Muschelkalk [nlp-hainich-2026-website, Seite „Pflanzen“]. ThüringenForst weist für Hainich-Dün (Klimaperiode 2041–2070) auf reicheren Schlufflehmen Waldgersten- oder Platterbsen-Buchenwald und Tannen-Buchenwald, auf Terra fusca Orchideen- oder Seggen-Buchenwald aus [thueringenforst-2015-baumartenempfehlung-tabellenwerk, S. 42].
+
+**Pflanzensoziologische Einheiten** [tlwjf-2003-steckbriefe-wald-lrt-thueringen]:
+- 9130: Galio odorati-Fagetum (Waldmeister-Buchenwald), Hordelymo-Fagetum (Waldgersten-Buchenwald, mit Platterbsen-, Bingelkraut- und Primel-Ausbildungen), Abieti-Fagetum (Tannen-Buchenwald, RL Thüringen 2).
+- 9150: Carici-Fagetum (Seggen-Buchenwald), Seslerio-Fagetum (Blaugras-Buchenwald, RL 3), Taxo-Fagetum (Eiben-Buchenwald). Trockene Ausbildungen sind gesetzlich geschützte Biotope.
+
+## Kennzeichnende Arten
+
+| Schicht | 9130 Waldmeister-Buchenwald | 9150 Orchideen-Kalkbuchenwald |
+|---|---|---|
+| Baumschicht | *Fagus sylvatica*; im Bergland mit *Picea abies*, *Abies alba*, *Fraxinus excelsior*, *Acer pseudoplatanus*, *Ulmus glabra* [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 9130] | *Fagus sylvatica* mit geringer Wuchsleistung; Mischbaumarten Hainbuche, Eiche, Berg-, Spitz- und Feldahorn, Esche; Begleitbaumarten (Kürzel der Quelle) EIB, EL, SLI, MB, SP, BI, AP, EB, KB, also Eibe, Elsbeere, Sommerlinde, Mehlbeere, Speierling, Birke, Aspe, Eberesche, Kirsche (Auflösung der Kürzel nach thüringischer Forstpraxis, eigene Lesart) [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 9150] |
+| Strauchschicht | *Daphne mezereum*, montan *Lonicera nigra* [lfulg-2009-kbs-wald-lrt-sachsen, S. 9] (Sachsen) | *Ligustrum vulgare*, *Lonicera xylosteum*, *Cornus sanguinea*, *Berberis vulgaris*, *Daphne mezereum* [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 9150] |
+| Krautschicht | *Galium odoratum*, *Lathyrus vernus*, *Melica uniflora*, *M. nutans*, *Festuca altissima*, *Milium effusum*, *Hordelymus europaeus*, *Mercurialis perennis*, *Allium ursinum*, *Polygonatum multiflorum*, *Anemone nemorosa*, *Ranunculus lanuginosus*, *Actaea spicata*, *Hepatica nobilis*, *Galeobdolon luteum*, *Carex sylvatica*, *Dentaria bulbifera*, *Phyteuma spicatum* [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 9130] | *Cypripedium calceolus*, *Neottia nidus-avis*, *Cephalanthera rubra*, *C. damasonium*, *C. longifolia*, *Epipactis* spec., *Corallorhiza trifida*, *Carex digitata*, *C. montana*, *Sesleria albicans*, *Melittis melissophyllum*, *Campanula persicifolia* [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 9150] |
+| Moosschicht | *Eurhynchium striatum*, *Fissidens taxifolius*, *Neckera crispa*, *Orthotrichum* spp., *Plagiochila asplenioides* [lfulg-2009-kbs-wald-lrt-sachsen, S. 9] (Sachsen) | nicht belegt |
+
+**Hainich konkret** [nlp-hainich-2026-website, Seiten „Natur“, „Pflanzen“, „Pilze“]: über 30 Laubbaumarten, Nadelwald nur etwa 3 %; rund 900 Farn- und Blütenpflanzenarten, darunter 26 Orchideenarten (16 im Wald); Frühjahrsblüher wie Märzenbecher, Hohler Lerchensporn, Leberblümchen, Buschwindröschen, Gelbes Windröschen, Bärlauch. Pilze: über 1.600 Arten nachgewiesen, über 3.000 erwartet, etwa 300 davon gefährdet; genannt werden Zunderschwamm und Ästiger Stachelbart (die Seite nennt keine wissenschaftlichen Namen). Einzelne Bestände tragen bis zu 14 Baumarten je Hektar [uni-goettingen-2026-hainich-untersuchungsgebiet].
+
+**Fauna Hainich** [nlp-hainich-2026-website, Seiten „Tiere“, „Fledermäuse“, „Spechte“, „Holzkäfer“; nlp-hainich-2026-wildkatze]:
+- nach Schätzung von Fachleuten rund 10.000 Tier-, Pflanzen- und Pilzarten; etwa 80 % der Arten sind Insekten; rund 100 Schneckenarten;
+- Wildkatze: Die deutsche Seite nennt aktuell etwa 40 Tiere im Nationalpark und rund 600 in Thüringen, die englische Seite etwa 60 Tiere (Stand 2017) und rund 300 in Thüringen [nlp-hainich-2026-website, Seiten „Wildkatzen“ und „Wildcat“] – die Angaben widersprechen sich;
+- 15 Fledermausarten seit 1999, u. a. Bechsteinfledermaus, Großes Mausohr, Mopsfledermaus, Großer und Kleiner Abendsegler, Braunes Langohr, Fransenfledermaus;
+- sieben Spechtarten, Mittelspecht mit 60–70 Brutpaaren;
+- Holzkäfer: vier Urwaldreliktarten, nämlich Reitters Strunk-Saftkäfer, Rötlicher Baummulm-Pochkäfer, Kurzhornschröter und Gelbbeiniger Schwamm-Pflanzenkäfer; in Bildunterschriften außerdem Kurzschröter und Sägebock (die Seite nennt keine wissenschaftlichen Namen).
+
+Wissenschaftliche Namen der übrigen Tiere stehen nicht in diesen Quellen; siehe `../oekologie/wildkatze.md`, `../oekologie/mittelspecht.md`, `../oekologie/waldfledermaeuse.md`, `../oekologie/xylobionte-kaefer-urwaldrelikte.md`.
+
+## Zahlen
+
+| Größe | Wert | Bezug | Quelle |
+|---|---|---|---|
+| Höhenlage Hainich | 225–494 m | Nationalpark | [nlp-hainich-2026-website, Geologie und Klima] |
+| Waldfläche Höhenzug | etwa 15.000 ha | Hainich | [uni-goettingen-2026-hainich-untersuchungsgebiet] |
+| Nationalparkfläche | 7.520 ha / 7.610 ha / 75 km² | siehe Streitpunkte | [thuernphg-1997-hainich, § 2; uni-goettingen-2026-hainich-untersuchungsgebiet; nlp-hainich-2026-website, Seite Nationalpark] |
+| Niederschlag | 590–800 mm | Hainich | siehe Streitpunkte |
+| Plenterwald Hainich-Dün | rund 10.000 ha, Zuwachs 7,2 m³/ha/Jahr, Zielvorrat 296–377 m³/ha (Tab. 1; die Zusammenfassung nennt 296–388) | Genossenschaftswälder | [hessenmoeller-2018-buchenplenterwald-thueringen, S. 668, 673, 675] |
+| Fläche LRT 9130 | 646.099 ha | Deutschland kontinental, 2025 | [hlnug-2025-lrt-vergleich-he-de, Tabelle] |
+| Fläche LRT 9150 | 12.317 ha (2007: 32.329 ha) | Deutschland kontinental | [hlnug-2025-lrt-vergleich-he-de, Tabelle] |
+| Mindest-Buchenanteil Thüringer Buchen-LRT bei Eichen-Beteiligung | 30 % (≥ 30 % im Oberstand oder > 30 % der Fläche im Zwischen-/Unterstand) | Thüringen | [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Einleitung S. 4 (PDF-S. 5), Abschnitt 3.3.1] |
+
+## Erhaltungszustand
+
+Kontinentale Region: 9130 günstig, sich verbessernd; 9150 günstig, 2019 stabil, 2025 sich verbessernd [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder; hlnug-2025-lrt-vergleich-he-de, Tabelle]. Thüringer Landeswerte nicht gefunden.
+
+## Gefährdungen
+
+- **Eschentriebsterben:** Der Pilz *Hymenoscyphus fraxineus* ist seit 2009 in Thüringen nachgewiesen; die Esche, typische Mischbaumart der Kalkbuchenwälder, ist sehr stark geschädigt [thueringenforst-2024-waldschutzinfo-eschentriebsterben, S. 2]. Siehe `../klima-schaeden/laubbaum-krankheiten.md`.
+- **Trockenheit:** Der Buchenzuwachs in Thüringen fiel von 10,2 auf 6,7 m³/ha/Jahr [ffk-gotha-2024-bwi4-thueringen, S. 9]; flachgründige Kalkstandorte mit wenig Sommerniederschlag (Bad Langensalza: 280 mm Mai–September, eigene Summe [dwd-2024-klimamittel-1991-2020, Station 2857]) sind besonders betroffen – das ist eine eigene Schlussfolgerung, keine Quellenaussage.
+
+## Bewirtschaftung
+
+Drei Formen nebeneinander im Hainich-Dün [schall-2018-bewirtschaftung-biodiversitaet-buche, Study sites; hessenmoeller-2018-buchenplenterwald-thueringen, S. 668–671]:
+1. **Altersklassenwald** mit Schirmschlag, Umtrieb 120–140 Jahre;
+2. **Buchenplenterwald** der Waldgenossenschaften, Einzelstammnutzung seit rund 200 Jahren;
+3. **ungenutzter Wald** im Nationalpark.
+
+Die regionale Artenvielfalt war im Altersklassenwald bei 6 von 15 Artengruppen höher, bei 8 gleich [schall-2018-bewirtschaftung-biodiversitaet-buche, Results]. Details: `../waldbau/vertiefung-buchenplenterwald-thueringen.md`, `../rewilding/nationalpark-hainich.md`.
+
+## Entwicklungsdynamik
+
+In Lücken kommen im Hainich zuerst Pionierbäume auf, später setzt sich die Buche durch [nlp-hainich-2026-website, Seite „Natur“]. Auf Kahlschlägen im ähnlichen Göttinger Wald (Waldmeister- und Waldgersten-Buchenwald) dauerte es 10–12 Jahre bis zum Pionierwald aus Birke oder Esche und Vogelkirsche; nach 43 Jahren war noch kein Buchen-Schlusswald erreicht [dierschke-2014-sukzession-kahlschlag, S. 107–108, 123]. Siehe `kalamitaetsflaeche-sukzession.md`.
+
+## Streitpunkte
+
+- **Nationalparkfläche:** Das Gesetz nennt rund 7.520 ha [thuernphg-1997-hainich, § 2], die Universität Göttingen 7.610 ha [uni-goettingen-2026-hainich-untersuchungsgebiet], die Nationalparkverwaltung 75 km² [nlp-hainich-2026-website, Seite „Nationalpark“]. Eine Verordnung von 2009 hat die Schutzzonen geändert (siehe Steckbrief thuernphg-1997-hainich); ob sie auch die Fläche änderte, ist offen.
+- **Niederschlag:** 600–800 mm [nlp-hainich-2026-website] gegenüber etwa 590 mm (Osten) bis 700 mm (Westen) [uni-goettingen-2026-hainich-untersuchungsgebiet]; Bezugszeitraum jeweils nicht angegeben.
+- **Größe des Hainich:** etwa 15.000 ha Laubwald [uni-goettingen-2026-hainich-untersuchungsgebiet] gegenüber 130 km² Fläche [nlp-hainich-2026-website, Seite „Nationalpark“].
+- **Wildkatzen:** etwa 40 Tiere im Nationalpark und rund 600 in Thüringen (deutsche Seite) gegenüber etwa 60 Tieren (2017) und rund 300 in Thüringen (englische Seite) [nlp-hainich-2026-website].
+- **Plenterung oder Altersklassenwald für die Artenvielfalt:** siehe Schall et al. 2018 gegenüber dem Leitbild Dauerwald (`../waldbau/vertiefung-kritik-dauerwald.md`).
+
+## Bedeutung für Waldbesitzer
+
+Waldgenossenschaften und Privatwald im Hainich-Dün bewirtschaften Buche seit Generationen im Plenterwald; die Plenterwaldbewirtschaftung ist über Natura 2000 festgeschrieben [hessenmoeller-2018-buchenplenterwald-thueringen, S. 668, 670–671]. Auf Kalk sollte die Esche wegen des Triebsterbens nicht mehr als tragende Mischbaumart eingeplant werden; ThüringenForst empfiehlt aber, vitale Eschen zu fördern [thueringenforst-2024-waldschutzinfo-eschentriebsterben, S. 6].
+
+## Bedeutung für die Simulation
+
+- Referenzwald für reiche Kalkstandorte: buchendominiert, bis 14 Baumarten/ha, hohe Artenzahlen (Pilze, Käfer, Fledermäuse).
+- Drei Bewirtschaftungsmodi (Schirmschlag, Plenterung, Prozessschutz) direkt vergleichbar.
+- 9150 als trockene Randvariante mit geringer Wuchsleistung.
+
+## Offene Fragen
+
+- Thüringer Flächen von 9130 und 9150.
+- Wissenschaftliche Namen der Pilz- und meisten Tierarten des Hainich (Nationalparkseiten nennen nur deutsche Namen).
+- Fischer et al. 2010 (Biodiversitäts-Exploratorien) nicht gelesen.

@@ -1,0 +1,54 @@
+---
+titel: Rewilding-Europe-Gebiete im Überblick
+thema: rewilding
+status: schaetzung
+stand: 2026-12-18
+geltung: Europa
+quellen: [rewilding-europe-2026-landschaften, rewilding-europe-2026-prinzipien, perino-2019-rewilding]
+---
+
+# Rewilding-Europe-Gebiete im Überblick
+
+## Kurzfassung
+
+Rewilding Europe ist eine Organisation (Rechtsform und Sitz auf den gelesenen Seiten nicht angegeben), die nach eigenen Grundsätzen in derzeit elf „Rewilding-Landschaften“ arbeitet [rewilding-europe-2026-landschaften, Übersicht; rewilding-europe-2026-prinzipien]. Alle folgenden Zahlen sind Selbstangaben auf den Gebietsseiten, ohne Datum und teils widersprüchlich; sie eignen sich als Größenordnung, nicht als Beleg (Status „schaetzung“).
+
+## Grundlagen
+
+| Gebiet | Land | Kernaussagen (Selbstangaben) |
+|---|---|---|
+| Südkarpaten | Rumänien | Wisent-Wiederansiedlung seit 2014; Ende 2022 mindestens 145 Tiere (andere Stelle: über 150) |
+| Velebit | Kroatien | Zone von 50.000 ha, davon 30.000 ha Jagdkonzessionen übernommen; 65 Rothirsche und 5 Luchse ausgewildert; rund 200 Tauros-Rinder und halbwilde Pferde |
+| Rhodopen | Bulgarien | Gebiet 250.000 ha; seit 2015; Geierschutz, 23 Mönchsgeier seit 2022 ausgewildert; Hirsch-Auswilderungen (widersprüchliche Zahlen) |
+| Côa-Tal („Greater Côa Valley“) | Portugal | Korridor 120.000 ha; Rewilding Portugal seit 2019 (andere Stelle 2018); über 1.500 ha (andere Stelle knapp 3.000 ha) unter Management; Tauros seit 2023, Sorraia-Pferde |
+| Zentralapennin | Italien | über 100.000 ha; Marsischer Braunbär von etwa 50 (2014) auf etwa 65 (2022); dieselbe Seite nennt an anderer Stelle 73–88 Bären im Verbreitungsgebiet |
+| Donaudelta | Rumänien, Ukraine, Moldau | Arbeitsfläche 40.000 ha im 580.000 ha großen Delta; Kulane, Wasserbüffel, Hirsche; zehn Barrieren an drei Flüssen entfernt |
+| Lappland, heute „Nordic Taiga“ | Schweden | Landschaft 15,2 Mio. ha; 2024 vier Dämme entfernt, 84 km Gewässer wieder verbunden |
+| Affric Highlands | Schottland | Partner Trees for Life; Vision über 30 Jahre; keine Fläche und keine Ergebnisse genannt |
+
+Quelle für alle Zeilen: [rewilding-europe-2026-landschaften, jeweilige Gebietsseite]. Daneben gehören die Dauphiné-Alpen, das Iberische Hochland und das Oderdelta (siehe [oder-delta](oder-delta.md)) zum Netzwerk.
+
+**Gemeinsame Muster.** Wiederansiedlung großer Pflanzenfresser (Wisent, Tauros als rückgezüchtetes Rind, Pferde, Hirsche, Kulane), Schutz von Beutegreifern und Aasfressern (Bär, Luchs, Geier), Rückbau von Wanderhindernissen in Flüssen, Übernahme von Jagdrechten und Aufbau naturbasierter Wirtschaft [rewilding-europe-2026-landschaften; rewilding-europe-2026-prinzipien].
+
+## Zahlen
+
+Siehe Tabelle; in die JSON-Datei wurden nur einzelne Größenordnungen übernommen.
+
+## Streitpunkte
+
+- Widersprüchliche Zahlen auf derselben Seite (Wisente Karpaten, Fläche Côa, Hirsche Rhodopen, Bären Zentralapennin: etwa 65 im Jahr 2022 gegenüber 73–88 „aktuell“).
+- Unabhängige Evaluierungen wurden nicht gefunden; die Seiten enthalten keine Kritik.
+- Fachlich offen ist, ob rückgezüchtete Rinder (Tauros) und Hauspferderassen als Ersatz ausgestorbener Wildtiere taugen; Perino et al. beschreiben lediglich, dass trophisches Rewilding oft nicht heimische Arten als funktionalen Ersatz ausgestorbener Arten vorsieht [perino-2019-rewilding, S. 8]; Rückzüchtungen nennen sie dort nicht. Die Frage ist hier nicht durch eine Quelle belegt.
+
+## Bedeutung für Waldbesitzer
+
+Die meisten Gebiete liegen in dünn besiedelten Regionen mit großen öffentlichen oder gemeinschaftlichen Flächen; auf kleinparzellierten Privatwald in Thüringen ist das Modell nur begrenzt übertragbar (eigene Einschätzung).
+
+## Bedeutung für die Simulation
+
+Liefert Ideen für Ereignisse und Maßnahmen (Auswilderung, Dammrückbau, Jagdrechte übernehmen), aber keine belastbaren Parameter.
+
+## Offene Fragen
+
+- Unabhängige Daten zur Wisentpopulation in den Südkarpaten.
+- Fläche der Affric Highlands, der Dauphiné-Alpen und des Iberischen Hochlands.

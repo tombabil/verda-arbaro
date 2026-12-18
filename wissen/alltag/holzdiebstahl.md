@@ -1,0 +1,61 @@
+---
+titel: Holzdiebstahl – Ausmaß, Tatmuster, Gegenmaßnahmen, Strafbarkeit
+thema: alltag
+status: umstritten
+stand: 2026-12-18
+geltung: Deutschland; amtliche Zahlen nur für Mecklenburg-Vorpommern (Landeswald) und Bayern (Staatswald)
+quellen: [landtag-mv-2023-drs-8-1766-holzdiebstahl, bayltg-2022-drs-18-24408-holz, dpa-2022-agdw-holzdiebstahl, topagrar-2025-holzdieb-zierenberg, stgb-2026]
+---
+
+# Holzdiebstahl – Ausmaß, Tatmuster, Gegenmaßnahmen, Strafbarkeit
+
+## Kurzfassung
+
+Wie viel Holz in Deutschland gestohlen wird, weiß niemand genau: Für den Privatwald konnte die Landesregierung Mecklenburg-Vorpommern keine Zahlen nennen, weil sich Holzdiebstahl nicht automatisiert aus der Polizeilichen Kriminalstatistik auswerten lässt [landtag-mv-2023-drs-8-1766-holzdiebstahl, Antworten 1–3], und die Bayerischen Staatsforsten haben keine belastbaren zentralen Daten [bayltg-2022-drs-18-24408-holz, Antwort 1.1]. Der Waldeigentümerverband AGDW sprach 2022 von bundesweit mehreren Millionen Euro Schaden pro Jahr und von 0,5 bis 2 % des Einschlags in großen Betrieben [dpa-2022-agdw-holzdiebstahl]. Die einzigen gelesenen amtlichen Zahlen sind deutlich kleiner: Der Landeswald Mecklenburg-Vorpommern verlor 2020–2022 zusammen 123 Festmeter im Wert von 3.340,84 € [landtag-mv-2023-drs-8-1766-holzdiebstahl, Antworten 1 und 3]. Daneben gibt es Einzelfälle mit Lkw-Ladungen und Schäden über 100.000 € [topagrar-2025-holzdieb-zierenberg]. Diebstahl wird mit bis zu fünf Jahren, in besonders schweren Fällen (etwa gewerbsmäßig) mit bis zu zehn Jahren Freiheitsstrafe bestraft [stgb-2026, §§ 242, 243].
+
+## Grundlagen
+
+**Tatmuster.** Nach Verbandsangaben werden meist kleine Mengen Brennholz entwendet; zunehmend gebe es aber Fälle mit größeren Mengen bis 15 Fm, für die ein Spezialfahrzeug oder Kran nötig ist [dpa-2022-agdw-holzdiebstahl]. Der Diebstahl steige mit dem Holzpreis; 2022 kostete Brennholz 100–200 € je Festmeter statt 60–70 € im Vorjahr [dpa-2022-agdw-holzdiebstahl]. Ein Fall aus Nordhessen zeigt organisierten Diebstahl: Eine Wildkamera nahm im April 2025 einen voll beladenen 40-t-Lkw mit Buchenholz auf; der geschädigte Holzhändler beziffert seinen Verlust aus 30 Lkw-Ladungen in zwei Jahren auf über 100.000 €; frühere Verfahren waren mangels Beweisen eingestellt worden [topagrar-2025-holzdieb-zierenberg]. Die Angaben stammen vom Geschädigten und sind nicht gerichtlich festgestellt.
+
+**Gegenmaßnahmen.**
+
+- GPS-Tracker: Die Bayerischen Staatsforsten heften sie stichprobenweise und vor allem bei Verdacht an gepolterte Stämme. In zehn Jahren wurde so ein größerer Fall überführt. Der Bestand lag bei 30 Geräten und wurde wegen sinkender Nachfrage der Forstbetriebe auf 8 reduziert [bayltg-2022-drs-18-24408-holz, Antwort 1.2]. Auch der Verband berichtet, dass immer mehr Waldbesitzer GPS-Sender und Transponder einsetzen [dpa-2022-agdw-holzdiebstahl].
+- Farbmarkierung: Polter schwächerer Sortimente (Papier- und Industrieholz) werden an den Außenrändern farbig markiert, um Schwund schnell zu sehen [bayltg-2022-drs-18-24408-holz, Antwort 1.2].
+- Wildkameras: helfen bei der Aufklärung, unterliegen aber engen Datenschutzgrenzen (siehe Eintrag „Wildkameras und Datenschutz“).
+
+**Aufklärung.** In Mecklenburg-Vorpommern wurde keiner der angezeigten Fälle aufgeklärt; 40 Fm konnte die Landesforst intern klären [landtag-mv-2023-drs-8-1766-holzdiebstahl, Antworten 1 und 2]. Bayern nennt keine Aufklärungsquote [bayltg-2022-drs-18-24408-holz, Antwort 1.3].
+
+**Strafbarkeit.** Diebstahl: Freiheitsstrafe bis fünf Jahre oder Geldstrafe, Versuch strafbar [stgb-2026, § 242]. Besonders schwerer Fall mit drei Monaten bis zehn Jahren, in der Regel u. a. bei Sicherung durch eine Schutzvorrichtung oder bei gewerbsmäßigem Handeln; ausgeschlossen bei geringwertigen Sachen [stgb-2026, § 243].
+
+## Zahlen
+
+| Kennzahl | Wert | Bezugsraum | Quelle |
+|---|---|---|---|
+| gestohlenes Holz Landeswald M-V | 123 Fm | 2020–2022, Landesforst M-V | [landtag-mv-2023-drs-8-1766-holzdiebstahl, Antwort 1] |
+| Schaden Landeswald M-V | 3.340,84 € | 2020–2022 | [landtag-mv-2023-drs-8-1766-holzdiebstahl, Antwort 3] |
+| Verlustquote große Betriebe (Verbandsschätzung) | 0,5–2 % des Jahreseinschlags | Deutschland, 2022 | [dpa-2022-agdw-holzdiebstahl] |
+| GPS-Tracker BaySF | 30, reduziert auf 8 | Bayern, Stand 2022 | [bayltg-2022-drs-18-24408-holz, Antwort 1.2] |
+
+## Streitpunkte
+
+- **Position Verband (AGDW, 2022):** Holzdiebstahl nimmt zu, Millionenschäden bundesweit, 0,5–2 % des Einschlags in großen Betrieben [dpa-2022-agdw-holzdiebstahl]. Die Methode ist nicht offengelegt; eine Originalveröffentlichung der AGDW wurde nicht gefunden.
+- **Position Landesforstverwaltungen:** M-V meldet für drei Jahre nur 123 Fm im Landeswald, im Schnitt rund 41 Fm pro Jahr (eigene Rechnung) [landtag-mv-2023-drs-8-1766-holzdiebstahl]; Bayern spricht von Verdachtsfällen, die im Verhältnis zum Kontrollaufwand selten sind, und hat die Zahl der GPS-Tracker wegen sinkender Nachfrage reduziert [bayltg-2022-drs-18-24408-holz].
+- Beide Seiten messen Verschiedenes (Privatwald und Energiekrise 2022 gegenüber Staatswald 2020–2022). Ein belastbarer bundesweiter Wert fehlt.
+
+## Bedeutung für Waldbesitzer
+
+- Polter nicht lange am Weg liegen lassen, Mengen dokumentieren (Holzliste, Fotos, Farbmarkierung), Diebstahl anzeigen.
+- GPS-Tracker lohnen vor allem bei wertvollem Holz und konkretem Verdacht.
+- Wildkameras nur in den Grenzen des Datenschutzrechts einsetzen.
+
+## Bedeutung für die Simulation
+
+- Ereignis „Holzdiebstahl am Polter“: Wahrscheinlichkeit steigt mit Lagerdauer am Weg und mit Brennholzpreis; Verlust als Anteil des Polters. Als Spanne für große Betriebe ist nur die Verbandsschätzung 0,5–2 % des Jahreseinschlags verfügbar (Status umstritten); für den Staatswald M-V liegt der Wert um Größenordnungen niedriger.
+- Gegenmaßnahmen: Abfuhr beschleunigen, Markierung, Tracker (senken Wahrscheinlichkeit, erhöhen Aufklärung).
+
+## Offene Fragen
+
+- Zahlen der Polizei Sachsen-Anhalt (in Suchtreffern genannt: rund 230.000 € 2022, 200.000 € 2023) nicht in einer geöffneten Quelle bestätigt.
+- Zahlen für Thüringen: keine Quelle gefunden.
+- Eine Veröffentlichung der AGDW von 2022 mit eigenen Zahlen nicht gefunden; Hersteller von Holz-Trackern (z. B. „Mercer“) ohne belastbare Quelle.
+- Ein Bericht über einen Fall mit GPS-Sender im Forstbetrieb Bad Brückenau (BaySF) wurde nur als Suchtreffer gesehen.

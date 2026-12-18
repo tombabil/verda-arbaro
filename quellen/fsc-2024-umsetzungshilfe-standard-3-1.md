@@ -1,0 +1,31 @@
+---
+id: fsc-2024-umsetzungshilfe-standard-3-1
+titel: Umsetzungshilfe Deutscher FSC-Standard 3-1 (Info Wald 2024)
+autoren: FSC Deutschland – Verein für verantwortungsvolle Waldwirtschaft e. V.
+jahr: 2024
+art: verband
+herausgeber: FSC Deutschland, Freiburg
+url: https://www.fsc-deutschland.de/wp-content/uploads/Umsetzungshilfe-FSC-Standard-3_1_2024.pdf
+abgerufen: 2026-12-18
+zugang: frei
+lizenz: unbekannt
+uebernahme: nur-zusammenfassung
+verlaesslichkeit: mittel
+---
+
+## Wofür die Quelle taugt
+
+Leitfaden von FSC Deutschland, der die Indikatoren des Deutschen FSC-Standards 3-1 im Wortlaut wiedergibt und Nachweismöglichkeiten nennt. Hier genutzt für die Befahrungs- und Feinerschließungsregeln (Kriterium 10.10). Seitenzahl nach PDF-Seite.
+
+## Kernaussagen (eigene Worte)
+
+- 10.10.4–10.10.5 (S. 46): Ernte und Bringung über ein dauerhaftes, systematisches Feinerschließungssystem; vorhandene Befahrungslinien werden möglichst übernommen.
+- 10.10.6 (S. 46): Der Betrieb strebt an, höchstens 10 % der Holzbodenfläche als Rückegasse zu befahren. Erläuterung: 10 % entsprechen ungefähr 40 m Gassenabstand; Neuerschließung mit 30 m Gassenabstand ist in der Regel ausgeschlossen.
+- 10.10.7 (S. 46): Aktuell dürfen höchstens 13,5 % der Holzbodenfläche als Rückegasse beansprucht werden; Gassenbreite auf das technisch Nötige begrenzt. Als grobe Schätzung nach Straten werden z. B. Kiefernreinbestände mit 20 m und Laubholz mit 40 m genannt.
+- 10.10.8 (S. 46): Befahrung nur auf dem festgelegten Erschließungssystem (Ausnahme 10.10.12).
+- 10.10.12 (S. 47): Befahrung abseits nur unter mehreren Bedingungen gleichzeitig, u. a. wenn alternative Verfahren wie Pferdeeinsatz technisch nicht möglich oder finanziell nicht zumutbar sind.
+- Vorwort (S. 2): Die Regel zu Gassenabstand bzw. Befahrungsprozent (10.10.7) ist eine Neuregelung, für die viele Betriebe noch keine Nachweise haben.
+
+## Grenzen
+
+Umsetzungshilfe, nicht der Standardtext selbst; der vollständige Standard 3-1 wurde nicht gelesen. Seitenangaben 46/47 aus der PDF-Seitenzählung erschlossen.

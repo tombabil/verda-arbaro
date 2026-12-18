@@ -1,0 +1,63 @@
+---
+titel: Auerhuhn (Thüringen)
+thema: oekologie
+status: belegt
+stand: 2026-12-18
+geltung: Thüringen; Habitatschwellen Bayern
+quellen: [lwf-2014-kartieranleitung-auerhuhn, tlt-2023-drs-7-7080-auerwild, thueringenforst-2017-raufusshuhnbericht-mi, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, bnatschg-2026]
+---
+
+# Auerhuhn (Thüringen)
+
+## Kurzfassung
+
+Das Auerhuhn (*Tetrao urogallus*) ist der größte heimische Waldhuhn-Vertreter und lebt in lichten, alten Nadelmischwäldern mit reichlich Beersträuchern am Boden. In Thüringen wurde der Bestand 2014 auf 4–5 Tiere geschätzt. Seitdem wird er durch Auswilderung von Vögeln aus der Aufzuchtstation Langenschade und aus Schweden, durch Auflichtung von Fichtenbeständen und durch Bejagung von Fressfeinden gestützt. Nach Auskunft der Landesregierung von 2023 trägt sich die Population noch nicht selbst. Die Art steht in Anhang I der Vogelschutzrichtlinie.
+
+## Ansprüche (messbar)
+
+Nach der bayerischen Kartieranleitung [lwf-2014-kartieranleitung-auerhuhn, S. 3–4]:
+- altholzreiche, möglichst großflächige Nadelmischwälder; Kronenüberschirmung unter 70 % (lichte Bestände),
+- hohe Beerstrauchdeckung, Mehrschichtigkeit, liegendes Totholz in Aufzuchtgebieten, lockere Krautschicht,
+- Balzplätze: Strukturerhalt im Umkreis von etwa 1 km, Ruhe während der Balz im April/Mai; Balzplätze können sich jährlich um mehrere hundert Meter verschieben.
+
+**Bewertungsstufen Bayern** [lwf-2014-kartieranleitung-auerhuhn, S. 4]:
+
+| Merkmal | A | B | C |
+|---|---|---|---|
+| Siedlungsdichte (Individuen je 100 ha potenziellen Lebensraums) | ab 2 | 1–2 | unter 1 |
+| Beerstrauchdeckung | über 50 % | 20–50 % | unter 20 % |
+| Anteil lichter Bestände (Überschirmung unter 70 %) | über 50 % | 20–50 % | unter 20 % |
+| Anteil Altbestände über 80 Jahre mit höchstens 30 % Laubholz | über 30 % | 20–30 % | unter 20 % |
+
+## Thüringen
+
+- Auer- und Haselhuhn gelten in Thüringen als vom Aussterben bedroht [thueringenforst-2017-raufusshuhnbericht-mi, S. 1].
+- 2014 wurde der Bestand auf 4–5 Individuen geschätzt, Ende 2016 etwa auf das Fünffache; 2016 gab es 136 Nachweise (2015: 111) [thueringenforst-2017-raufusshuhnbericht-mi, S. 1].
+- Die mittlere Überlebensdauer betrug rund 22 Monate, einzelne Hähne wurden bis 1.048 Tage alt; aus dem Zusammenhang geht es um ausgewilderte Zuchtvögel [thueringenforst-2017-raufusshuhnbericht-mi, S. 1–2].
+- Lebensraummaßnahmen 2016 in den betroffenen Ostthüringer Forstämtern: Entnahme von Fichten zur Schaffung von Sommerlebensräumen auf etwa 170 ha (2015: 97 ha), Durchforstung auf 526 ha (2015: 110 ha) [thueringenforst-2017-raufusshuhnbericht-mi, S. 1].
+- 2022 wurden Vögel aus Schweden und aus Langenschade ausgewildert; nach jüngstem Monitoring ist eine sich selbst tragende Population noch nicht erreicht; Maßnahmen der letzten zehn Jahre: Habitatkartierung und -verbesserung, Auswilderung, Umsiedlung schwedischer Wildvögel, Schalenwild- und Raubwildmanagement, Monitoring; die Maßnahmen konzentrieren sich auf EU-Vogelschutzgebiete [tlt-2023-drs-7-7080-auerwild, S. 1–2].
+
+## Schutzstatus
+
+- Anhang I der Vogelschutzrichtlinie [lauterbach-2010-waldnaturschutz-vogelschutzgebiete, Tab. 1].
+- Gilt fachlich als störungsempfindlich gegenüber Windenergieanlagen, steht aber nicht in Anlage 1 zu § 45b Bundesnaturschutzgesetz (Liste kollisionsgefährdeter Brutvögel bei Windenergieanlagen) [tlt-2023-drs-7-7080-auerwild, S. 1]. Das gilt auch für die am 18.12.2026 geprüfte Fassung der Anlage 1 (zuletzt geändert durch Gesetz vom 20.7.2022) [bnatschg-2026, Anlage 1].
+
+## Streitpunkte
+
+Die bayerische Anleitung beschreibt als natürliche Lebensräume Nadelmischwälder in Mittelgebirgshochlagen ab etwa 1.000 m [lwf-2014-kartieranleitung-auerhuhn, S. 3]; ob ihre Schwellen in den tiefer liegenden Thüringer Vorkommen passen, ist offen. Ob die Thüringer Population ohne weitere Auswilderung bestehen kann, ist nach Regierungsangabe noch nicht gesichert [tlt-2023-drs-7-7080-auerwild, S. 2].
+
+## Bedeutung für Waldbesitzer
+
+- Lebensraum entsteht durch lichte, alte Nadelmischwälder mit Beersträuchern; dichte junge Fichtenbestände sind ungeeignet.
+- Störungen an Balzplätzen im Frühjahr vermeiden; Zäune, Wanderwege und Loipen gelten als Beeinträchtigung [lwf-2014-kartieranleitung-auerhuhn, S. 5].
+
+## Bedeutung für die Simulation
+
+- Habitateignung aus Überschirmung (unter 70 %), Beerstrauchdeckung (über 20 %, gut über 50 %) und Anteil alter Nadelbestände (über 20 %, gut über 30 %).
+- Population im Spiel abhängig von Auswilderung (Thüringer Startwert 2014: 4–5 Tiere) und Fressfeinddruck; Überlebensdauer ausgewilderter Tiere im Mittel rund 22 Monate.
+
+## Offene Fragen
+
+- Aktuelle Bestandszahlen nach 2016 und genaue Lage der Thüringer Auerhuhngebiete; dass die Vorkommen im Thüringer Schiefergebirge liegen, steht in keiner der gelesenen Quellen.
+- Der vollständige Raufußhuhnbericht von ThüringenForst wurde nicht gefunden.
+- Frühere Auswilderungsprogramme (Angaben in Suchergebnissen über Vögel aus Russland um 1999–2003) wurden nicht geprüft.

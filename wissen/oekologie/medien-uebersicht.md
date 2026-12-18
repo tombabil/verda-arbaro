@@ -1,0 +1,448 @@
+---
+titel: Medienübersicht – YouTube-Kanäle, Podcasts und Vortragsreihen zu Waldbau, Dauerwald, Rewilding, Jagd und Waldbesitz
+thema: medien
+status: offen
+stand: 2026-12-18
+geltung: Deutschland (deutschsprachige Angebote); ergänzend Großbritannien und Europa (englischsprachige Rewilding-Kanäle)
+quellen: [fva-bw-2026-youtube, forstzentrum-weihenstephan-2026-youtube, stmelf-2026-youtube, thuenen-2026-youtube, fnr-2026-youtube-tagungsbeitraege, wald-und-holz-nrw-2026-youtube, naturtalente-2026-youtube, baysf-2026-youtube, waldwissen-2026-youtube, waldwissen-2026-wir-ueber-uns, agdw-2026-youtube, oejv-bayern-2026-youtube, oejv-nrw-2026-youtube, forst-erklaert-2026-youtube, uni-goettingen-2024-pm-forst-erklaert, waldakademie-2026-youtube, peter-und-der-wald-2026-podcast, karst-2023-mykorrhiza-netzwerke, uni-goettingen-2023-pm-pflanzen-vermenschlichen, simard-2025-antwort-mykorrhiza, waldwissen-2017-rezension-halbe, centre-for-econics-2026-youtube, hnee-2026-youtube, hnee-2026-profil-ibisch, luebeck-2026-youtube, luebeck-2009-naturnahe-waldnutzung, baum-2018-portrait-faehser-sturm, dauerwald-bode-2026-youtube, perlentaucher-2024-bode-waldendzeit, einmannimwald-2026-youtube, rewilding-europe-2026-youtube, rewilding-oder-delta-2026-youtube, rewilding-europe-2026-prinzipien, mossy-earth-2026-youtube, kneppflix-2026-youtube, knepp-2026-website, leave-curious-2026-youtube, youtube-2022-nutzungsbedingungen]
+---
+
+# Medienübersicht: Kanäle, Podcasts und Vortragsreihen
+
+## Kurzfassung
+
+Diese Übersicht verzeichnet frei zugängliche Video- und Audioangebote zu Waldbau, Dauerwald, Rewilding, Jagd im Waldumbau und privatem Waldbesitz, Stand 18.12.2026. Sie ist ein **Wegweiser**, kein Beleg: Aussagen aus Videos gelten in dieser Wissensbasis als Praxismeinung, bis sie durch schriftliche Primärquellen gestützt sind. Der Status bleibt deshalb `offen`.
+
+Wichtigste Befunde:
+
+- **Fachlich am verlässlichsten** sind Mitschnitte von Fachtagungen staatlicher Einrichtungen: FVA Baden-Württemberg, Forstzentrum Weihenstephan (mit der bayerischen LWF), Tagungsbeiträge der Fachagentur Nachwachsende Rohstoffe (FNR) und – mit wenigen Waldvideos – das Thünen-Institut. Diese Kanäle haben aber nur einige hundert bis gut tausend Abonnenten.
+- **Die größte Reichweite** haben Rewilding-Kanäle aus Großbritannien (Mossy Earth 745.000, Leave Curious 181.000 Abonnenten), der Arbeitstechnik-Kanal der Bayerischen Staatsforsten (84.700), der Einzelkanal EinMannimWald (81.700) sowie Forst erklärt (28.500) und Wohllebens Waldakademie (24.000).
+- **ThüringenForst, die LWF, die NW-FVA und die ANW** betreiben keinen nennenswerten eigenen YouTube-Kanal (Einzelheiten unten).
+- **Untertitel:** In sechs von sieben stichprobenhaft geprüften Videos lagen Untertitelspuren vor, meist automatisch erzeugt. Im Browser lassen sie sich ohne Zusatzsoftware über „Transkript anzeigen“ lesen. Ein direktes Herunterladen der Untertitel-Dateien gelang nicht. Ein automatisierter Massenabruf widerspräche den YouTube-Nutzungsbedingungen.
+
+## Grundlagen: Vorgehen, Begriffe, Bewertungsmaßstab
+
+**Vorgehen.** Kanäle wurden über die YouTube-Suche, die Websites der Einrichtungen und die im Auftrag genannten Namen gefunden. Am 18.12.2026 wurden für jeden Kanal der Kanalkopf (Abonnenten, Videozahl), die Kanalbeschreibung und die Videoübersicht einmal abgerufen. Für sieben Videos wurde zusätzlich die Videoseite geöffnet (Länge, Untertitelspuren). Der Hintergrund der Betreiber wurde, wo möglich, auf deren Websites oder in unabhängigen Quellen geprüft.
+
+**Reichweite.** Angegeben ist die Abonnentenzahl, wie YouTube sie gerundet anzeigt. Sie misst nur die Größe des Publikums, nicht die Qualität. Aufrufzahlen einzelner Videos stehen nur dort, wo sie etwas aussagen.
+
+**Länge.** Die Längen stammen aus der Videoübersicht des Kanals (Spieldauer-Anzeige). Auf der Videoseite selbst kann eine um eine Sekunde abweichende Länge stehen.
+
+**Untertitel.** „Auto“ bedeutet: von YouTube automatisch per Spracherkennung erzeugt. „Manuell“ bedeutet: vom Kanal hochgeladen. „Nicht einzeln geprüft“: Für dieses Video wurde die Untertitelspur nicht geprüft (Begründung im Abschnitt zum Untertitel-Test).
+
+**Verlässlichkeit.** Es gibt drei Stufen, angelehnt an die Regeln der Wissensbasis:
+- *mittel*: staatliche Forschungseinrichtung, Behörde oder Landesbetrieb. Vereinfacht und nicht begutachtet, aber fachlich verantwortet.
+- *niedrig*: Verband, Unternehmen, Einzelperson oder Influencer. Hier ist die Interessenlage stets mitzulesen.
+- Kein Video erreicht *hoch*. Videos sind nicht begutachtet.
+
+**Interessenlage.** Erkennbare wirtschaftliche, politische oder programmatische Ziele des Betreibers, abgeleitet aus Kanalbeschreibung, Website und Themenwahl. Wo es sich um eine eigene Einschätzung handelt, ist das vermerkt.
+
+## A. Forschungseinrichtungen, Behörden, Landesforstbetriebe
+
+### FVA Baden-Württemberg – „FVA BW“ und „FVA Podcast“
+
+- **Betreiber und Hintergrund:** Forstliche Versuchs- und Forschungsanstalt Baden-Württemberg, Ressortforschung des Landes (Versuchsanstalt) [fva-bw-2026-youtube].
+- **Adresse:** https://www.youtube.com/@fva_bw
+- **Reichweite:** 1.470 Abonnenten, 266 Videos [fva-bw-2026-youtube].
+- **Schwerpunkte:** Waldumbau und Jagd (Reihe zu den „Runden Tischen Waldumbau & Jagd“), Wildverbiss, Böden und Bodenschutzkalkung, Herkunftsempfehlungen und Genetik, Holzvorrat und WEHAM, Moorrenaturierung, Wisentbeweidung. Dazu der Gesprächs-Podcast „FVA Podcast“, der ebenfalls auf YouTube erscheint.
+- **Interessenlage:** Wissenstransfer einer Landesbehörde; Linie der Landesforstpolitik.
+- **Verlässlichkeit:** mittel. Die Vortragenden sind Fachleute der Versuchsanstalt. Zahlen sollten aus den zugehörigen FVA-Berichten übernommen werden.
+
+| Video | Adresse | Länge | Untertitel |
+|---|---|---|---|
+| Wildverbiss: Wie wirkt er sich auf die Verjüngung unserer Wälder aus? | https://www.youtube.com/watch?v=rOC9srvKzxU | 8:34 | de auto, Transkript-Funktion vorhanden (geprüft) |
+| Waldumbau im Klimawandel: Großen Herausforderungen erfolgreich begegnen | https://www.youtube.com/watch?v=BSSoyah1gS4 | 6:59 | de manuell, de auto, en auto (geprüft) |
+| Jagd: Ihre Rolle bei der Anpassung der Wälder an den Klimawandel | https://www.youtube.com/watch?v=Nz-sucVByvw | 7:45 | nicht einzeln geprüft |
+| Jagdpraxis: Rehwildbejagung im Klimawandel | https://www.youtube.com/watch?v=PS7KcS16h64 | 7:12 | nicht einzeln geprüft |
+| Herkunfts- und Verwendungsempfehlungen | https://www.youtube.com/watch?v=0jvZfbMepCs | 43:49 | nicht einzeln geprüft |
+| Heiß und trocken – Wie der Wald mit anhaltender Dürre umgeht (FVA Podcast) | https://www.youtube.com/watch?v=8W8rlPPr4UU | 32:32 | nicht einzeln geprüft |
+| Gamechanger Waldbegang (FVA Podcast) | https://www.youtube.com/watch?v=ktwS5DyjmN8 | 20:41 | nicht einzeln geprüft |
+| Begleitendes Monitoring der Wisentweide auf dem Härtsfeld | https://www.youtube.com/watch?v=RUFR8NCJtUk | 31:59 | nicht einzeln geprüft |
+
+### Bayern: LWF über „Forstzentrum Weihenstephan“ und „Land.Schafft.Bayern“
+
+Die Bayerische Landesanstalt für Wald und Forstwirtschaft (LWF) hat keinen eigenen Kanal. Ihre Startseite verlinkt auf den Ministeriumskanal „Land.Schafft.Bayern“ und auf dessen Reihe „Waldwissen zum Erleben“ [stmelf-2026-youtube]. Fachlich ergiebiger ist der gemeinsame Kanal der LWF mit der TU München und der Hochschule Weihenstephan-Triesdorf [forstzentrum-weihenstephan-2026-youtube].
+
+- **Betreiber und Hintergrund:** Zentrum Wald-Forst-Holz Weihenstephan, also zwei Hochschulen und eine Versuchsanstalt [forstzentrum-weihenstephan-2026-youtube]. Dazu das Bayerische Landwirtschaftsministerium (Behörde) [stmelf-2026-youtube].
+- **Adressen:** https://www.youtube.com/@forstzentrumweihenstephan951 und Playlist https://www.youtube.com/playlist?list=PLhc8kW_Ed3uw4DMFoNniTXFbeEG8OYYwz
+- **Reichweite:** 479 Abonnenten, 32 Videos [forstzentrum-weihenstephan-2026-youtube]. Der Ministeriumskanal hat 10.400 Abonnenten, 392 Videos, die meisten zu anderen Themen [stmelf-2026-youtube].
+- **Schwerpunkte:** Vorträge des Statusseminars 2026 (Naturwaldreservate, ertragskundliches Versuchswesen seit 1870, fremdländische Baumarten, Bewässerung von Forstkulturen, Eichenprachtkäfer), Kurzfilme des Amts für Waldgenetik, „Karl Gayer Podcast“. Die Ministeriumsreihe bietet kurze Erklärfilme von etwa 2–7 Minuten, rund sechs Jahre alt.
+- **Interessenlage:** Wissenstransfer der bayerischen Forstverwaltung und Hochschulen.
+- **Verlässlichkeit:** mittel (Forstzentrum); mittel, aber stark vereinfacht (Ministeriumsreihe).
+
+| Video | Adresse | Länge | Untertitel |
+|---|---|---|---|
+| Von Bayerns Naturwäldern und Naturwaldreservaten lernen (Statusseminar 2026) | https://www.youtube.com/watch?v=Bh-lqKoXDFY | 16:37 | nicht einzeln geprüft |
+| Am Puls des Waldes seit 1870 – Das Ertragskundliche Versuchswesen in Bayern | https://www.youtube.com/watch?v=gZQGpsaxCLk | 15:51 | nicht einzeln geprüft |
+| Baumarten aus der Ferne – Hoffnung, Chance oder Risiko für unsere Wälder? | https://www.youtube.com/watch?v=lSN-g-OULdU | 17:53 | nicht einzeln geprüft |
+| Bewässerung von Forstkulturen | https://www.youtube.com/watch?v=KQ5V6L2MgQk | 26:51 | nicht einzeln geprüft |
+| Karl Gayer Podcast 3/6: Ist die Eiche die Zukunftsbaumart für Bayern? | https://www.youtube.com/watch?v=xkTi3jM14HU | 8:39 | nicht einzeln geprüft |
+| Naturverjüngung (Waldwissen zum Erleben, Land.Schafft.Bayern) | https://www.youtube.com/watch?v=auleurQo0NY | 2:52 | nicht einzeln geprüft |
+| Totholz – totes Holz? (Waldwissen zum Erleben) | https://www.youtube.com/watch?v=vPi_jAObQMs | 2:12 | nicht einzeln geprüft |
+
+### Thünen-Institut
+
+- **Betreiber und Hintergrund:** Bundesforschungsinstitut für Ländliche Räume, Wald und Fischerei (Ressortforschung des Bundes) [thuenen-2026-youtube].
+- **Adresse:** https://www.youtube.com/channel/UCVS01VGhOQcjddxhq4XdRZQ
+- **Reichweite:** 132 Abonnenten, 82 Videos. Waldvideos sind eine Minderheit [thuenen-2026-youtube].
+- **Schwerpunkte (Wald):** Vorstellung der vier Waldinstitute, Waldvermessung (Inventur), Gesprächsreihe zu Baumarten und Waldböden.
+- **Interessenlage:** Ressortforschung des Bundes.
+- **Verlässlichkeit:** mittel. Für Zahlen sind die Inventurberichte maßgeblich, nicht die Videos.
+
+| Video | Adresse | Länge | Untertitel |
+|---|---|---|---|
+| Die vier Thünen-Waldinstitute | https://www.youtube.com/watch?v=k2FY0itvyxU | 6:17 | keine (geprüft) |
+| Den Wald vermessen | https://www.youtube.com/watch?v=DA6vVaZqdbs | 4:24 | nicht einzeln geprüft |
+| Neue Bäume braucht das Land? | https://www.youtube.com/watch?v=vq49w2VSANs | 47:02 | nicht einzeln geprüft |
+| Der Boden hängt am Baum – auf welchem Grund stehen klimaresiliente Wälder? #20 | https://www.youtube.com/watch?v=eQCcBvEO_zg | 48:36 | nicht einzeln geprüft |
+
+### Fachagentur Nachwachsende Rohstoffe – „Tagungsbeiträge der FNR“ (Vortragsreihe)
+
+- **Betreiber und Hintergrund:** FNR e. V., Projektträger des Bundeslandwirtschaftsministeriums (behördennah). Die Vortragenden kommen aus Ministerien, Forschung und Verbänden [fnr-2026-youtube-tagungsbeitraege].
+- **Adresse:** https://www.youtube.com/@tagungsbeitraege-der-fnr
+- **Reichweite:** 191 Abonnenten, 144 Videos [fnr-2026-youtube-tagungsbeitraege].
+- **Schwerpunkte:** Waldkonferenz 2026 (Bilanz und Ausblick Waldumbau, Kleinprivatwald), WEHAM-Seminar, Baumartenberatung, digitale Forsteinrichtung, Kalamitätsflächen.
+- **Interessenlage:** Förderpolitik des Bundes, auch zur Holzverwendung.
+- **Verlässlichkeit:** mittel. Es sind meist Vorträge von Fachleuten der Ressortforschung und der Länder.
+
+| Video | Adresse | Länge | Untertitel |
+|---|---|---|---|
+| Waldkonferenz 2026: Zahlen und Fakten zum Waldumbau – Prof. Dr. Birgit Kleinschmit, Thünen-Institut | https://www.youtube.com/watch?v=oZe_jKT_oe8 | 20:02 | nicht einzeln geprüft |
+| Waldkonferenz 2026: Stärkung und Mobilisierung des Kleinprivatwaldes für den Waldumbau | https://www.youtube.com/watch?v=P6ABkDcfa9s | 13:07 | nicht einzeln geprüft |
+| WEHAM-Seminar – Erkenntnisse aus WEHAM für die Forstwirtschaft | https://www.youtube.com/watch?v=Yc8DAckSjwg | 2:01:42 | de auto (geprüft) |
+| Wald-Themennachmittag: Baumartenberatung im Klimawandel | https://www.youtube.com/watch?v=M292vnDahgs | 2:02:47 | nicht einzeln geprüft |
+| Online-Seminar „Digitale Forsteinrichtung“ | https://www.youtube.com/watch?v=XxcG9d_ylYA | 1:56:56 | nicht einzeln geprüft |
+| Umgang mit Kalamitätsflächen und Kalamitätsholz – Nachhaltiger Umgang mit Kalamitätsholz (3/3) | https://www.youtube.com/watch?v=espykGwabmY | 21:08 | nicht einzeln geprüft |
+
+### Wald und Holz NRW
+
+- **Betreiber und Hintergrund:** Landesbetrieb der Forstverwaltung NRW (Behörde und Landesforstbetrieb). Er berät und betreut nach eigener Angabe Privat- und Kommunalwald und bewirtschaftet 124.000 ha Landeswald [wald-und-holz-nrw-2026-youtube].
+- **Adresse:** https://www.youtube.com/@WaldUndHolzNRW
+- **Reichweite:** 3.910 Abonnenten, 175 Videos [wald-und-holz-nrw-2026-youtube].
+- **Schwerpunkte:** Reihe „Im Wald“, Kurzclips „Förster Florian“, digitale Holzernte, Online-Seminare für Waldbesitzer.
+- **Interessenlage:** Behördliche Öffentlichkeitsarbeit und Beratung.
+- **Verlässlichkeit:** mittel. Das EUDR-Seminar ist für Privatwaldbesitzer unmittelbar praktisch, rechtlich aber nur als Erläuterung zu lesen.
+
+| Video | Adresse | Länge | Untertitel |
+|---|---|---|---|
+| Online-Seminar zur Umsetzung der EUDR durch Waldbesitzer in Nordrhein-Westfalen vom 9.12.2026 | https://www.youtube.com/watch?v=aeLp8N45wjU | 1:54:01 | nicht einzeln geprüft |
+| Im Wald (Folge 15): Im Dunkelwald | https://www.youtube.com/watch?v=uIZ21Qp3250 | 17:13 | nicht einzeln geprüft |
+| Im Wald (Folge 14): Bäume pflanzen im Wald | https://www.youtube.com/watch?v=S5C4JaUssGk | 12:31 | nicht einzeln geprüft |
+| Im Wald (Folge 13): Im Wald der Biber | https://www.youtube.com/watch?v=eHMCUElJVRI | 12:35 | nicht einzeln geprüft |
+| Holzernte digital – nachhaltig und effizient | https://www.youtube.com/watch?v=zJRBBvgmbYs | 3:24 | nicht einzeln geprüft |
+
+### ThüringenForst – Serie „NATURTALENTE“
+
+- **Betreiber und Hintergrund:** Gemeinsame Serie der Bayerischen Staatsforsten, der Niedersächsischen Landesforsten, der Landesforsten Rheinland-Pfalz und von ThüringenForst (Landesforstbetriebe). Die Startseite von ThüringenForst verlinkt am 18.12.2026 als einzigen YouTube-Auftritt auf diese Serie. Einen eigenen Kanal von ThüringenForst oder vom Forstlichen Forschungs- und Kompetenzzentrum Gotha habe ich nicht gefunden [naturtalente-2026-youtube].
+- **Adresse:** https://www.youtube.com/@NATURTALENTE-Serie
+- **Reichweite:** 9.890 Abonnenten, 167 Videos [naturtalente-2026-youtube].
+- **Schwerpunkte:** Berufsalltag von Forstwirten und Revierleitungen.
+- **Interessenlage:** Nachwuchswerbung.
+- **Verlässlichkeit:** niedrig für Sachfragen. Es ist ein Imageformat, kein Fachformat.
+
+| Video | Adresse | Länge | Untertitel |
+|---|---|---|---|
+| Biber beobachten & Holzpreise prüfen (Folge 27) | https://www.youtube.com/watch?v=Kr3EozGEZpo | 6:10 | nicht einzeln geprüft |
+| Maschineneinsatz & Fitness für Forstwirte (Folge 26) | https://www.youtube.com/watch?v=WwJ0RDag8eA | 5:22 | nicht einzeln geprüft |
+| Waldbeobachtung: Borkenkäfer und Hasen (Folge 25) | https://www.youtube.com/watch?v=ScEBatVoTBw | 7:05 | nicht einzeln geprüft |
+
+### Bayerische Staatsforsten
+
+- **Betreiber und Hintergrund:** Bayerische Staatsforsten AöR (Landesforstbetrieb). Es sprechen Forstwirtschaftsmeister und Fachleute für Arbeitssicherheit [baysf-2026-youtube].
+- **Adresse:** https://www.youtube.com/@myBaySF
+- **Reichweite:** 84.700 Abonnenten, 331 Videos. Fälltechnik-Videos erreichen Hunderttausende Aufrufe [baysf-2026-youtube].
+- **Schwerpunkte:** sichere Waldarbeit, Fälltechnik, Jungbestandspflege, Pflanzung, Werkzeuge, Bastelvideos.
+- **Interessenlage:** Imagepflege, Nachwuchs, Arbeitsschutz.
+- **Verlässlichkeit:** mittel für Arbeitstechnik. Zu Waldbau und Ökologie gibt es wenig.
+
+| Video | Adresse | Länge | Untertitel |
+|---|---|---|---|
+| Fällung eines Baumes mit der Sicherheitsfälltechnik | https://www.youtube.com/watch?v=44oIX1ADA8E | 8:46 | nicht einzeln geprüft |
+| Diese zwei Schnitttechniken musst du kennen! Laubholz freistellen mit Motorsäge | https://www.youtube.com/watch?v=Zji4jn_0QUw | 11:10 | nicht einzeln geprüft |
+| Fichten-Pflege wie die Profis: Jungbestand richtig behandeln | https://www.youtube.com/watch?v=SlRhES6IbY8 | 6:32 | nicht einzeln geprüft |
+| Lochpflanzung im Wald: Profi-Tipps & Technik mit der Harzer Haue | https://www.youtube.com/watch?v=bCzLxDCx0gU | 7:20 | nicht einzeln geprüft |
+| Fichte am Limit – überlebt sie noch? | https://www.youtube.com/watch?v=9_Hm8kvMDN0 | 6:32 | nicht einzeln geprüft |
+
+### waldwissen.net
+
+- **Betreiber und Hintergrund:** Gemeinsame Plattform von FVA BW, LWF, dem österreichischen BFW und der Schweizer WSL. Zu den Partnern gehört das FFK Gotha (ThüringenForst) [waldwissen-2026-wir-ueber-uns].
+- **Adresse:** https://www.youtube.com/@Waldwissennet-bm5lp
+- **Reichweite:** 46 Abonnenten, 8 Videos. Das jüngste Video ist etwa sechs Jahre alt [waldwissen-2026-youtube].
+- **Schwerpunkte:** Borkenkäfer, forstliches Risiko- und Krisenmanagement, Auerhuhn, Waldböden.
+- **Interessenlage:** Wissenstransfer der Versuchsanstalten.
+- **Verlässlichkeit:** mittel. Der Kanal wird nicht mehr gepflegt; die Textartikel der Plattform sind wertvoller.
+
+| Video | Adresse | Länge | Untertitel |
+|---|---|---|---|
+| Fristlose Kündigung fürs Auerhuhn – Wohnungsnot im Schwarzwald? | https://www.youtube.com/watch?v=3WUe5UCIHI4 | 16:50 | nicht einzeln geprüft |
+| Borkenkäfer im Klimawandel | https://www.youtube.com/watch?v=7fpQHwvCJus | 3:17 | nicht einzeln geprüft |
+| Forstliches Risikomanagement in vier Phasen | https://www.youtube.com/watch?v=hyHDnV1oDn0 | 3:53 | nicht einzeln geprüft |
+
+### Ohne nennenswerten eigenen Kanal (eigene Prüfung am 18.12.2026)
+
+- **NW-FVA:** Der Kanal „NW-FVA“ (@nw-fva7633) hatte 17 Abonnenten und zeigte in der Videoübersicht keine Videos. Vorträge von NW-FVA-Fachleuten erscheinen auf Kanälen Dritter, etwa bei den FNR-Tagungsbeiträgen [fnr-2026-youtube-tagungsbeitraege]. Kein Steckbrief, da kein Inhalt.
+- **ThüringenForst / FFK Gotha:** Es gibt keinen eigenen Kanal, nur die Serie NATURTALENTE (siehe oben). Kurze Berufsfilme über ThüringenForst liegen auf dem Kanal „Freistaat Thüringen“; dieser wurde nicht ausgewertet.
+- **ANW (Arbeitsgemeinschaft Naturgemäße Waldwirtschaft):** Eine einfache Textsuche im Quelltext der Startseite anw-deutschland.de ergab keinen YouTube-, Spotify- oder Podcast-Link. Bei der Suche nach einem ANW-Kanal ergab sich kein Treffer. Dauerwald-Inhalte bieten stattdessen der Kanal „Dauerwald“ und Vorträge auf Kanälen Dritter.
+
+## B. Verbände
+
+### AGDW – Die Waldeigentümer
+
+- **Betreiber und Hintergrund:** Dachverband der Waldbesitzerverbände (Verband). Er vertritt nach eigener Angabe zwei Millionen private und kommunale Waldbesitzer [agdw-2026-youtube].
+- **Adresse:** https://www.youtube.com/@AGDWaldeigentuemer
+- **Reichweite:** 82 Abonnenten, 38 Videos [agdw-2026-youtube].
+- **Schwerpunkte:** Verbandsveranstaltungen, Politikergespräche, Imagefilme. Fachlich interessant ist eine Masterclass zum Gutachten des Wissenschaftlichen Beirats für Waldpolitik.
+- **Interessenlage:** Interessenvertretung der Eigentümer.
+- **Verlässlichkeit:** niedrig. Die Aussagen sind Verbandsposition.
+
+| Video | Adresse | Länge | Untertitel |
+|---|---|---|---|
+| AGDW Masterclass WBW Gutachten 11 05 26 | https://www.youtube.com/watch?v=m6xFg5YpN6M | 1:04:22 | nicht einzeln geprüft |
+| Benchmarking für forstwirtschaftliche Zusammenschlüsse | https://www.youtube.com/watch?v=D3bQ1jhuTYg | 5:56 | nicht einzeln geprüft |
+| 8 Irrtümer über den Wald – Imagefilm der AGDW | https://www.youtube.com/watch?v=DILg5vLAAMM | 3:40 | nicht einzeln geprüft |
+
+Einen YouTube-Kanal des Thüringer Waldbesitzerverbands habe ich nicht gefunden. Eine einfache Textsuche im Quelltext der Startseite www.waldbesitzer-thueringen.de ergab keinen YouTube-Link; ob die Seite dabei vollständig geladen wurde, ist nicht gesichert.
+
+### Ökologischer Jagdverband (ÖJV) – Landesvereine Bayern und NRW
+
+- **Betreiber und Hintergrund:** Landesvereine des ÖJV (Jagdverband mit waldbaulicher Programmatik). Der Bundesverband wurde 1988 in Bayern gegründet und nennt über 4.000 Mitglieder. Sein Ziel ist es, Schalenwildbestände so anzupassen, dass Verjüngung ohne Schutz gelingt [oejv-bayern-2026-youtube].
+- **Adressen:** https://www.youtube.com/@ojvbayern1103 und https://www.youtube.com/@okologischer-jagdvereinnrw3688
+- **Reichweite:** ÖJV Bayern 340 Abonnenten, 17 Videos [oejv-bayern-2026-youtube]. ÖJV NRW 172 Abonnenten, 18 Videos [oejv-nrw-2026-youtube].
+- **Schwerpunkte:** Jagd für den Waldumbau, Rehverbiss, Schießnachweis (Bayern). Vollständige Vortragsreihe „Wohin mit meinem Jagdrecht? – Der Wechsel in die Eigenbewirtschaftung“ vom 29.10.2024 (NRW).
+- **Interessenlage:** Programmatisch „Wald vor Wild“.
+- **Verlässlichkeit:** niedrig (Verband). In der NRW-Reihe sprechen jedoch auch Fachleute aus Behörde und Hochschule, etwa Ralf Petercord vom Landwirtschaftsministerium NRW [oejv-nrw-2026-youtube].
+
+| Video | Adresse | Länge | Untertitel |
+|---|---|---|---|
+| Waldjagd, Natur- und Artenschutz – Ökologische Jagd für den Waldumbau (ÖJV Bayern) | https://www.youtube.com/watch?v=kJ41ftsLTgo | 7:11 | nicht einzeln geprüft |
+| ÖJV Bayern – Rehverbiss | https://www.youtube.com/watch?v=2XmASQPsy58 | 4:13 | nicht einzeln geprüft |
+| Hunting4Future in 3 Minuten (ÖJV Bayern) | https://www.youtube.com/watch?v=L3GST6UnK_E | 3:09 | de auto (geprüft) |
+| Dr. Ralf Petercord – Erfordernisse an die Jagd im Klimawandel (ÖJV NRW, 3/17) | https://www.youtube.com/watch?v=2UA_Id2TH7g | 47:32 | nicht einzeln geprüft |
+| Uli Osterheld – Wechsel in die Eigenregiebejagung – Führen Sie Regie! (ÖJV NRW, 4/17) | https://www.youtube.com/watch?v=aXx3YbIaoTY | 1:00:46 | nicht einzeln geprüft |
+| Luisa Kurzenhäuser – Jagd in Eigenbewirtschaftung? Beispiele aus Süddeutschland (ÖJV NRW, 5/17) | https://www.youtube.com/watch?v=hR6VfXFz1rk | 26:00 | nicht einzeln geprüft |
+| Torsten Dörmbach – aus der Praxis: Regiebejagung in Wingenbach (ÖJV NRW, 7/17) | https://www.youtube.com/watch?v=bCxQroAK7F0 | 28:36 | nicht einzeln geprüft |
+
+## C. Einzelpersonen, Unternehmen, Influencer (deutschsprachig)
+
+### Forst erklärt
+
+- **Betreiber und Hintergrund:** Göttinger Forststudierende bzw. -absolventen (Wissenschaftskommunikation). Sie erhielten 2022 den Smart Hero Award [forst-erklaert-2026-youtube; uni-goettingen-2024-pm-forst-erklaert].
+- **Adresse:** https://www.youtube.com/@Forsterklaert
+- **Reichweite:** 28.500 Abonnenten, 364 Videos [forst-erklaert-2026-youtube].
+- **Schwerpunkte:** Grundlagen der Forstwirtschaft, Forsttechnik, Naturschutz im Wald, Jagd, Klimawandel.
+- **Interessenlage:** Nach eigener Einschätzung die Perspektive der ausgebildeten Forstwirtschaft. Kooperationen sind im Titel gekennzeichnet.
+- **Verlässlichkeit:** niedrig (Video, junge Autoren). Die Gruppe beansprucht aber faktenbasiertes Arbeiten mit Quellenangaben im Blog; der Blog wurde nicht geprüft.
+
+| Video | Adresse | Länge | Untertitel |
+|---|---|---|---|
+| So gestalten wir Wald: Grundprinzip der Forstwirtschaft | https://www.youtube.com/watch?v=QWuFaaIte18 | 7:52 | nicht einzeln geprüft |
+| Fällen Förster nur Bäume? Das 1x1 der Forstwirtschaft | https://www.youtube.com/watch?v=1Xv-2JtBRCY | 11:56 | nicht einzeln geprüft |
+| Forwarder, Harvester, Schlepper – Schwere Maschinen im Wald | https://www.youtube.com/watch?v=W2cuWMarI8I | 8:01 | nicht einzeln geprüft |
+| RÜCKEPFERDE bodenschonender als SCHWERE Forstmaschinen? | https://www.youtube.com/watch?v=AnMJ4xDDTpw | 11:52 | nicht einzeln geprüft |
+| Wie funktioniert Naturschutz im Wald? | https://www.youtube.com/watch?v=wUsiCOFK8Ls | 12:06 | nicht einzeln geprüft |
+| Wer ist Schuld, wenn Dich im Wald ein Baum erschlägt? | https://www.youtube.com/watch?v=Uj1yI4UyLCk | 6:47 | nicht einzeln geprüft |
+
+### Peter Wohlleben – „Wohllebens Waldakademie“ und Podcast „Peter und der Wald“
+
+- **Betreiber und Hintergrund:** Wohllebens Waldakademie, ein privates Bildungsunternehmen in Wershofen (Eifel), gegründet im Dezember 2016. Inhaber und Geschäftsführer ist Tobias Wohlleben. Peter Wohlleben nennt sich selbst „Förster, Naturschützer & Autor“ [waldakademie-2026-youtube]. Der Podcast wird von der Akademie produziert; Peter Wohlleben moderiert [peter-und-der-wald-2026-podcast].
+- **Adressen:** https://www.youtube.com/@waldakademie und https://www.youtube.com/@PeterundderWaldPodcast
+- **Reichweite:** 24.000 Abonnenten, 250 Videos [waldakademie-2026-youtube]. Podcastkanal 19.100 Abonnenten, 106 Videos [peter-und-der-wald-2026-podcast].
+- **Schwerpunkte:** Waldökologie für Laien, Kritik an Nadelbaumarten (Douglasie), Buchensterben, Jagd, „ökologischer Waldumbau“, Waldkauf; im Podcast Gespräche mit Gästen.
+- **Interessenlage:** Kommerziell. Die Videos werben für Kurse, Waldführerausbildung, Bücher und ein Schutzflächen-Abo („UrwaldProjekt“) [waldakademie-2026-youtube].
+- **Verlässlichkeit:** niedrig. Begründung siehe Abschnitt „Streitpunkte“.
+
+| Video | Adresse | Länge | Untertitel |
+|---|---|---|---|
+| Wald gekauft! Förster erklärt, worauf man achten muss | https://www.youtube.com/watch?v=nzzpkWWzrgA | 10:34 | nicht einzeln geprüft |
+| Ökologische Waldbewirtschaftung – Peter und der Wald | https://www.youtube.com/watch?v=n3XfbN5VocY | 41:10 | nicht einzeln geprüft |
+| Waldspaziergang – Braucht der Wald die Jagd? | https://www.youtube.com/watch?v=HqxrkewYq6o | 49:35 | nicht einzeln geprüft |
+| Gefährliche Wunderbaumart – Weg mit der Douglasie | https://www.youtube.com/watch?v=O5ncQiGPsFU | 20:27 | nicht einzeln geprüft |
+| Jetzt stirbt auch die Buche?! | https://www.youtube.com/watch?v=_soghvH0pFI | 18:34 | nicht einzeln geprüft |
+| Deshalb ist Holznutzung kein Klimaschutz – mit Prof. Pierre Ibisch (Podcast) | https://www.youtube.com/watch?v=4ZrLY6a5M2E | 1:17:35 | nicht einzeln geprüft |
+
+### Pierre Ibisch – „Centre for Econics“ und HNE Eberswalde
+
+- **Betreiber und Hintergrund:** Centre for Econics and Ecosystem Management an der HNE Eberswalde (Hochschule). Pierre Ibisch ist Biologe und seit 2024 Professor für Sozialökologie von Waldökosystemen. Er ist Gründungsdirektor des Centre und Mitglied u. a. im NABU-Kuratorium und im Wissenschaftlichen Beirat der Naturwald Akademie [centre-for-econics-2026-youtube; hnee-2026-profil-ibisch]. Der allgemeine Hochschulkanal enthält kaum Waldbau-Inhalte [hnee-2026-youtube].
+- **Adressen:** https://www.youtube.com/@CentreForEconics und https://www.youtube.com/@HochschuleEberswalde
+- **Reichweite:** 293 Abonnenten, 70 Videos (Centre) [centre-for-econics-2026-youtube]. 1.490 Abonnenten, 246 Videos (Hochschule) [hnee-2026-youtube]. Ibisch erreicht mehr Publikum über Kanäle Dritter, etwa den Podcast von Peter Wohlleben.
+- **Schwerpunkte:** Ökosystemansatz, Klimakrise und Wald, Sozialökologisches Waldmanagement, die Planungsmethode MARISCO.
+- **Interessenlage:** Wissenschaftler mit ausgeprägter Naturschutz- und Prozessschutzposition. Er ist in Naturschutzgremien tätig [hnee-2026-profil-ibisch].
+- **Verlässlichkeit:** niedrig für das Medium Video. Die Vorträge sind Überblicks- und Meinungsbeiträge eines Hochschullehrers. Für Tatsachen sollten seine begutachteten Arbeiten herangezogen werden.
+
+| Video | Adresse | Länge | Untertitel |
+|---|---|---|---|
+| Sozialökologisches Waldmanagement (lang, Mai 2024) | https://www.youtube.com/watch?v=NIJ21V9Qlog | 6:06 | nicht einzeln geprüft |
+| Ibisch 2023 Weiter in die Heißzeit | https://www.youtube.com/watch?v=f0azSCitccU | 29:56 | nicht einzeln geprüft |
+| Pierre Ibisch Biodiversität Ökosystemansatz Menschenschutz | https://www.youtube.com/watch?v=7lo_si1xb18 | 1:27:43 | nicht einzeln geprüft |
+| Ask your prof! – Prof. Dr. Pierre Ibisch (HNEE-Kanal) | https://www.youtube.com/watch?v=zRsbhLr_BnQ | 8:26 | nicht einzeln geprüft |
+
+### Lutz Fähser – Lübecker Stadtwald
+
+- **Betreiber und Hintergrund:** Fähser hat keinen eigenen Kanal. Er war von 1986 bis 2009 Leiter des Bereichs Stadtwald Lübeck (Förster, promovierter Forstwissenschaftler) [baum-2018-portrait-faehser-sturm]. Der Lübecker Senat beschloss 1986 eine naturnahe Bewirtschaftung der Stadtwälder; das ausgearbeitete Konzept „Naturnahe Waldnutzung“ wurde 1994 formuliert. Es sieht Referenzflächen ohne Eingriffe außer der Jagd vor, je mindestens 20 ha und zusammen mindestens 10 % der Waldfläche; 1997 und 1998 folgten die Zertifizierungen nach Naturland und FSC [luebeck-2009-naturnahe-waldnutzung, S. 1–3]. Filme zum Stadtwald liegen auf dem Kanal der Hansestadt Lübeck (Behörde) [luebeck-2026-youtube].
+- **Adresse:** https://www.youtube.com/@hansestadt-luebeck
+- **Reichweite:** 571 Abonnenten, 43 Videos (Stadtkanal). Der Stadtwaldfilm von 2015 hat rund 16.900 Aufrufe [luebeck-2026-youtube].
+- **Schwerpunkte:** naturnahe Waldnutzung nach dem „Minimum-Prinzip“, Prozessschutz, Referenzflächen.
+- **Interessenlage:** Die Stadt stellt sich als Waldbesitzerin dar. Fähser selbst ist Fürsprecher des Konzepts.
+- **Verlässlichkeit:** niedrig (Selbstdarstellung). Gegenstimmen in Videoform bietet etwa die Diskussion auf EinMannimWald (siehe unten); diese wurde nicht inhaltlich ausgewertet.
+
+| Video | Adresse | Länge | Untertitel |
+|---|---|---|---|
+| Die Waldwirtschaft im Stadtwald Lübeck (Hansestadt Lübeck, 2015) | https://www.youtube.com/watch?v=owWrBfFwvq0 | 36:25 | de auto (geprüft) |
+| Stadtwald – 30 Jahre Lübecker Konzept der naturnahen Waldnutzung | https://www.youtube.com/watch?v=ZtlSZvkW6ww | 5:44 | nicht einzeln geprüft |
+| Lutz Fähser – Wald im Klimawandel (05.11.23), Kanal „DAI Heidelberg“ | https://www.youtube.com/watch?v=pCqX4H_Dezw | 2:42:28 | nicht einzeln geprüft |
+| Zeitzeugen – Dr. Lutz Fähser über den Urwald von morgen, Kanal „Pressestelle BUND SH“ | https://www.youtube.com/watch?v=GZg4O3bPqYo | 7:26 | nicht einzeln geprüft |
+
+Die beiden Videos auf Kanälen Dritter (DAI Heidelberg, BUND Schleswig-Holstein) haben keinen eigenen Steckbrief. Ihre Längen stammen aus der YouTube-Suchliste vom 18.12.2026.
+
+### Wilhelm Bode – Kanal „Dauerwald“
+
+- **Betreiber und Hintergrund:** Kanal um Wilhelm Bode, Jurist und Forstakademiker. Er leitete früher die saarländische Landesforstverwaltung und danach die oberste Naturschutzbehörde des Saarlands; er ist Buchautor (ehemaliger Behördenleiter, heute Publizist) [dauerwald-bode-2026-youtube; perlentaucher-2024-bode-waldendzeit].
+- **Adresse:** https://www.youtube.com/@Dauerwald
+- **Reichweite:** 5.400 Abonnenten, 70 Videos. Meistgesehen ist „Lohnt sich der Dauerwald für Kleinwaldbesitzer?“ mit 61.765 Aufrufen [dauerwald-bode-2026-youtube].
+- **Schwerpunkte:** Einführung in den Dauerwald, Überführung kleiner Wälder, Waldführungen, Boden, Jagd, Holzmarkt.
+- **Interessenlage:** Ausdrücklich werbend für den Dauerwald. Die Kanalbeschreibung behauptet, Dauerwälder seien gegen Trockenheit, Feuer, Borkenkäfer und Sturm resistent und ertragreicher; das ist eine unbelegte Werbeaussage [dauerwald-bode-2026-youtube].
+- **Verlässlichkeit:** niedrig (Einzelmeinung mit großer Praxiserfahrung). Für Waldbesitzer anregend, aber Ertragsangaben nicht ungeprüft übernehmen.
+
+| Video | Adresse | Länge | Untertitel |
+|---|---|---|---|
+| Lohnt sich der Dauerwald für Kleinwaldbesitzer? | https://www.youtube.com/watch?v=vlZul2Joh3k | 18:02 | nicht einzeln geprüft |
+| Ein echter Dauerwald – Einblicke in den Wald der Zukunft | https://www.youtube.com/watch?v=IjtnYW8v8Vw | 15:38 | nicht einzeln geprüft |
+| Wie wird mein (kleiner) Wald zum Dauerwald? – Vortrag von Raimund Hofmann | https://www.youtube.com/watch?v=TRJZ6aNphdA | 44:52 | nicht einzeln geprüft |
+| Zuschauerfrage #5 Erste Schritte (Dauerwald konkret!) | https://www.youtube.com/watch?v=RCd9d9zWNMU | 53:03 | nicht einzeln geprüft |
+| Waldführung von Holger Weinauge (2. Mai 2025) | https://www.youtube.com/watch?v=84dqGprL-XI | 51:46 | nicht einzeln geprüft |
+| Aufbauende Waldwirtschaft in Zeiten des Klimawandels | https://www.youtube.com/watch?v=0FhTq1Gff6w | 1:33:29 | nicht einzeln geprüft |
+| Duftreusen-Jagd – So jagt man richtig! | https://www.youtube.com/watch?v=d-QTvmHmZ3M | 43:21 | nicht einzeln geprüft |
+
+### EinMannimWald (Ben Tüxen)
+
+- **Betreiber und Hintergrund:** Ben Tüxen ist Forstwissenschaftler (M. Sc. TU München) und bietet bezahlte Waldführungen an (Influencer mit Fachstudium) [einmannimwald-2026-youtube].
+- **Adresse:** https://www.youtube.com/@EinMannimWald
+- **Reichweite:** 81.700 Abonnenten, 1.631 Videos [einmannimwald-2026-youtube].
+- **Schwerpunkte:** sehr breit, von Naturkunde und Outdoor bis zu Waldbau-Debatten; lange Gesprächsformate.
+- **Interessenlage:** Einzelperson, finanziert über Führungen und Unterstützer. Er ist meinungsstark und streitet ausdrücklich über populäre Waldkonzepte.
+- **Verlässlichkeit:** niedrig (Einzelmeinung). Nützlich als Sammlung von Gegenargumenten zu Dauerwald- und Lübeck-Thesen.
+
+| Video | Adresse | Länge | Untertitel |
+|---|---|---|---|
+| Missverständnisse um den Dauerwald | https://www.youtube.com/watch?v=TG9xI0Yo5jQ | 1:40:11 | nicht einzeln geprüft |
+| Kontrovers: Der Stadtwald Lübeck – Zu schön um wahr zu sein? | https://www.youtube.com/watch?v=iFosmmPQc2s | 1:52:33 | nicht einzeln geprüft |
+| Die Schweizer und der Wolf (ABK 10/26) | https://www.youtube.com/watch?v=ecqTbBlq_Rs | 35:41 | nicht einzeln geprüft |
+
+## D. Englischsprachige Rewilding-Kanäle
+
+Die Titel stehen hier so, wie YouTube sie bei deutscher Spracheinstellung anzeigte; teils ist das eine automatische Übersetzung des englischen Originaltitels.
+
+### Rewilding Europe und Rewilding Oder Delta
+
+- **Betreiber und Hintergrund:** Rewilding Europe ist eine Naturschutzorganisation (Grundsätze siehe [rewilding-europe-2026-prinzipien]). Rewilding Oder Delta ist eine deutsch-polnische Initiative von Rewilding Europe, der Deutschen Umwelthilfe und weiteren Partnern (Verbände) [rewilding-europe-2026-youtube; rewilding-oder-delta-2026-youtube].
+- **Adressen:** https://www.youtube.com/@RewildingEurope und https://www.youtube.com/@RewildingOderDelta
+- **Reichweite:** 11.400 Abonnenten, 161 Videos [rewilding-europe-2026-youtube]. 5.310 Abonnenten, 48 Videos [rewilding-oder-delta-2026-youtube].
+- **Schwerpunkte:** Dokumentarfilme über Rewilding-Landschaften, Webinare des European Rewilding Network; im Oder-Delta Wisente, Biber und Luchs.
+- **Interessenlage:** Projekt- und Spendenkommunikation.
+- **Verlässlichkeit:** niedrig (Selbstdarstellung).
+
+| Video | Adresse | Länge | Untertitel |
+|---|---|---|---|
+| Neues Leben für das iberische Hochland (Rewilding Spain, Dokumentarfilm) | https://www.youtube.com/watch?v=LbZXAY6XLSs | 15:16 | nicht einzeln geprüft |
+| Zwei Länder, ein Oder Delta (Dokumentarfilm) | https://www.youtube.com/watch?v=oTlRM9pa5L8 | 16:49 | nicht einzeln geprüft |
+| Webinar: Rewilding in Schutzgebieten | https://www.youtube.com/watch?v=grRQW5KYWCE | 1:16:46 | nicht einzeln geprüft |
+| Coexistence Works | https://www.youtube.com/watch?v=Qh_wzhGdYdc | 6:44 | nicht einzeln geprüft |
+| Wisente im Oder Delta – für eine mögliche Koexistenz mit den großen Pflanzenfressern | https://www.youtube.com/watch?v=uLl2RCKxjwM | 4:29 | nicht einzeln geprüft |
+| Von Menschen und Bibern in unserer Lebenslandschaft Vorpommern | https://www.youtube.com/watch?v=AqCNjj_yKBU | 8:59 | nicht einzeln geprüft |
+
+### Mossy Earth
+
+- **Betreiber und Hintergrund:** Mossy Earth Ltd., ein britisches Sozialunternehmen, das sich über Mitgliedsbeiträge finanziert (Unternehmen). Nach eigener Angabe misst es Projektergebnisse mit Drohnen, eDNA und Bioakustik [mossy-earth-2026-youtube].
+- **Adresse:** https://www.youtube.com/@MossyEarth (Zweitkanal @MossyEarth-FieldNotes)
+- **Reichweite:** 745.000 Abonnenten, 148 Videos; Zweitkanal 33.800 Abonnenten [mossy-earth-2026-youtube].
+- **Schwerpunkte:** eigene Renaturierungsprojekte, darunter der Umbau von Monokulturen, Wiederbewaldung in Island, Totholz in Fließgewässern und Wiederansiedlungen.
+- **Interessenlage:** Die Videos sind auch Mitgliederwerbung; die Erfolgsberichte stammen vom Projektträger selbst.
+- **Verlässlichkeit:** niedrig. Die Produktion ist aufwendig und die Monitoring-Ansätze sind ausdrücklich benannt; eine unabhängige Prüfung fehlt aber.
+
+| Video | Adresse | Länge | Untertitel |
+|---|---|---|---|
+| Transforming Lifeless Monocultures Into Biodiverse Woodlands | https://www.youtube.com/watch?v=KQzIieWiGVw | 7:54 | nicht einzeln geprüft |
+| Our Ambitious Plan to Fully Revive Desolate Woodlands | https://www.youtube.com/watch?v=S0cFWXMqTEk | 10:00 | nicht einzeln geprüft |
+| We’re Bringing Back Iceland’s Forgotten Forests | https://www.youtube.com/watch?v=K-r2EetCtO0 | 10:57 | nicht einzeln geprüft |
+| We chainsawed trees into rivers – the results are in | https://www.youtube.com/watch?v=1WXHK9Ctpmg | 15:50 | nicht einzeln geprüft |
+| Four years ago we flooded a forest – the results are insane | https://www.youtube.com/watch?v=qcVMX32c0io | 16:44 | nicht einzeln geprüft |
+
+### Knepp – „Kneppflix“
+
+- **Betreiber und Hintergrund:** Knepp Castle Estate, ein privates Gut in West Sussex (Waldbesitzer und Landwirtschaftsbetrieb mit Tourismus) [kneppflix-2026-youtube; knepp-2026-website].
+- **Adresse:** https://www.youtube.com/@kneppflix2180
+- **Reichweite:** 7.190 Abonnenten, 198 Videos. Der Kurzfilm von 2023 hat rund 127.900 Aufrufe [kneppflix-2026-youtube].
+- **Schwerpunkte:** Beweidung durch große Pflanzenfresser, natürliche Ansamung von Gehölzen, Störche, Turteltauben.
+- **Interessenlage:** Der Betrieb vermarktet Safaris, Fleisch und Übernachtungen [kneppflix-2026-youtube].
+- **Verlässlichkeit:** niedrig (Selbstdarstellung). Viele Clips sind kurze Naturbeobachtungen ohne Erläuterung.
+
+| Video | Adresse | Länge | Untertitel |
+|---|---|---|---|
+| Knepp Rewilded – a short film | https://www.youtube.com/watch?v=KIYlYORu9CE | 15:21 | en auto, Transkript-Funktion vorhanden (geprüft) |
+| The power of natural colonisation and grazing pressure | https://www.youtube.com/watch?v=YOOH82e4asE | 1:55 | nicht einzeln geprüft |
+| Trollards Natural Colonisation – Future Wood Pasture | https://www.youtube.com/watch?v=0CDZ4ryQ4Cc | 8:46 | nicht einzeln geprüft |
+| Hawthorn blossom with the deer effect | https://www.youtube.com/watch?v=WePvkgOPRAY | 1:35 | nicht einzeln geprüft |
+
+### Leave Curious
+
+- **Betreiber und Hintergrund:** Influencer-Kanal. Ein fachlicher Hintergrund des Betreibers ist auf dem Kanal nicht angegeben und konnte nicht belegt werden [leave-curious-2026-youtube].
+- **Adresse:** https://www.youtube.com/@LeaveCurious
+- **Reichweite:** 181.000 Abonnenten, 231 Videos [leave-curious-2026-youtube].
+- **Schwerpunkte:** Rewilding in Großbritannien, Projektbesuche, Streitfragen (Waldbrände, Probleme von Rewilding).
+- **Interessenlage:** Für Rewilding eingenommen. Dazu gehört eine Mitglieder-Community; die Finanzierung wurde nicht geprüft.
+- **Verlässlichkeit:** niedrig (populärer Journalismus ohne erkennbare Fachverantwortung).
+
+| Video | Adresse | Länge | Untertitel |
+|---|---|---|---|
+| Das riesige Problem mit Rewilding… | https://www.youtube.com/watch?v=dO4G_7bLXbU | 7:26 | nicht einzeln geprüft |
+| Ist Rewilding schuld an den Waldbränden in Großbritannien? | https://www.youtube.com/watch?v=rO9bi2OuE1E | 17:39 | nicht einzeln geprüft |
+| Europe’s Largest Mammal Is Restoring This UK Forest (mit Kent Wildlife Trust) | https://www.youtube.com/watch?v=QCgRYALy_Yw | 45:02 | nicht einzeln geprüft |
+| Einblicke in die Rewilding Farm, die Großbritanniens verlorene Tierwelt rettet | https://www.youtube.com/watch?v=LxDfrIB625k | 23:26 | nicht einzeln geprüft |
+
+## Untertitel und Transkripte: Praxistest an drei Beispielvideos
+
+Getestet am 18.12.2026 an „Waldumbau im Klimawandel“ (FVA, BSSoyah1gS4), „Wildverbiss: Wie wirkt er sich auf die Verjüngung unserer Wälder aus?“ (FVA, rOC9srvKzxU) und „Knepp Rewilded – a short film“ (Kneppflix, KIYlYORu9CE). Dafür wurde jeweils einmal die öffentliche Videoseite abgerufen. Ergebnis:
+
+1. **Welche Untertitel es gibt, lässt sich ablesen.** Die Videoseite enthält eine Liste der Untertitelspuren. Beim FVA-Waldumbau-Video gibt es drei Spuren: deutsch manuell, deutsch automatisch und englisch automatisch. Beim Wildverbiss-Video gibt es deutsch automatisch, beim Knepp-Film englisch automatisch [fva-bw-2026-youtube; kneppflix-2026-youtube].
+2. **Ohne Zusatzsoftware funktioniert der Weg über den Browser.** Bei allen drei Videos enthielt die Seite die Funktion „Transkript anzeigen“ (unter der Videobeschreibung). Dort lässt sich der Text mit Zeitmarken lesen und von Hand markieren. Außerdem lassen sich die Untertitel im Player einblenden. Diese Bedienung im Browser habe ich nicht selbst durchgeklickt; geprüft ist nur, dass die Funktion auf der Seite angeboten wird.
+3. **Direktes Herunterladen gelang nicht.** Die auf der Seite genannten Adressen der Untertiteldateien lieferten bei einfachem Abruf eine leere Antwort, auch beim manuell hochgeladenen Untertitel. Ein Abruf über die interne Programmschnittstelle hinter „Transkript anzeigen“ habe ich nicht weiter verfolgt.
+4. **Nutzungsbedingungen:** YouTube untersagt das Herunterladen von Inhalten, sofern der Dienst es nicht selbst anbietet oder keine Zustimmung bzw. gesetzliche Erlaubnis vorliegt. Ebenso untersagt ist der Zugriff mit automatisierten Mitteln wie Scrapern [youtube-2022-nutzungsbedingungen, Abschnitt „Berechtigungen und Einschränkungen“, Punkte 1 und 3]. Das Lesen des Transkripts in der Weboberfläche ist eine vom Dienst angebotene Funktion. Ein massenhafter, automatisierter Abruf für diese Wissensbasis wäre es nicht. Ob gesetzliche Schranken wie das Text-und-Data-Mining nach § 44b UrhG greifen, ist eine Rechtsfrage und hier nicht geprüft.
+5. **Stichprobe:** Von sieben geprüften Videos hatten sechs Untertitelspuren. Das Thünen-Video „Die vier Thünen-Waldinstitute“ hatte keine [thuenen-2026-youtube].
+
+**Hinweis zur eigenen Arbeitsweise:** Die Kanalangaben dieser Übersicht wurden mit einem kleinen Skript aus den öffentlichen Kanal- und Videoseiten ausgelesen. Insgesamt waren es einige Dutzend Seitenabrufe an einem Tag, ohne Video- oder Untertitel-Downloads. Das berührt das Verbot automatisierten Zugriffs in den Nutzungsbedingungen [youtube-2022-nutzungsbedingungen]. Deshalb wurden die Untertitelspuren nicht für alle Videos einzeln abgefragt. Für künftige Aktualisierungen sollte die offizielle YouTube Data API mit eigenem Schlüssel genutzt oder von Hand gearbeitet werden.
+
+## Streitpunkte
+
+**Peter Wohlleben und die Fachwissenschaft (umstritten).**
+- Eine Gruppe von 32 Forschenden, federführend aus Göttingen, Heidelberg und Umeå, hat Aussagen aus „Das geheime Leben der Bäume“ und aus Suzanne Simards „Finding the Mother Tree“ an der Fachliteratur geprüft. Ihr Ergebnis: Vermutungen würden als Tatsachen dargestellt, und Pflanzen würden vermenschlicht. Die These gegenseitiger Hilfe unter Bäumen einer Art widerspreche Befunden zur Konkurrenz. Der Kohlenstofftransfer über Pilze sei, wo nachweisbar, meist physiologisch bedeutungslos [uni-goettingen-2023-pm-pflanzen-vermenschlichen]. Der zugrunde liegende Fachartikel (Robinson, Ammer, Polle et al., Trends in Plant Science 29(1), 2024, S. 20–31; online 2023) ist nicht frei zugänglich und wurde nicht selbst gelesen.
+- Karst, Jones und Hoeksema werteten die Beweislage zu gemeinsamen Mykorrhiza-Netzwerken in Wäldern aus und nennen Wohllebens Buch als Beispiel populärer Darstellungen. Für Ressourcenübertragung mit Nutzen für Sämlinge reichen die Feldbelege nach ihrer Auswertung nicht für Verallgemeinerungen. Für gezielte Weitergabe von Altbäumen an den Nachwuchs fanden sie keinen begutachteten Beleg. Das Wissen genüge nicht, um Waldbewirtschaftung darauf zu stützen [karst-2023-mykorrhiza-netzwerke, S. 1 und S. 8].
+- Die Bayerische Landesanstalt für Wald und Forstwirtschaft (LWF) empfahl 2017 auf waldwissen.net eine Gegenschrift (Torben Halbe, „Das wahre Leben der Bäume“). Die Rezension beschreibt Wohllebens Buch als in Fachkreisen kopfschüttelnd aufgenommen [waldwissen-2017-rezension-halbe]. Halbes eigene Gegenthese, Wirtschaftswälder seien bessere Kohlenstoffsenken als Urwälder, wurde hier nicht geprüft und wird nicht als belegt übernommen.
+- **Gegenposition:** Simard, Ryan und Perry halten die Mykorrhiza-Forschung für jahrzehntelang begutachtet abgesichert. Sie sehen die Kritik von Karst et al. und Robinson et al. als ausgelöst durch Simards Erinnerungsbuch [simard-2025-antwort-mykorrhiza, Abschnitt „Introduction“]. Diese Erwiderung betrifft Simard, nicht unmittelbar Wohlleben.
+- **Folgerung für diese Übersicht:** Die Waldakademie-Videos eignen sich, um Positionen der Prozessschutz- und Wildnisseite kennenzulernen. Sie eignen sich nicht als Beleg für baumphysiologische oder ökologische Tatsachen. Ob die Kritik auch auf Wohllebens waldbauliche Videos zutrifft (etwa zu Douglasie oder Jagd), wurde nicht geprüft.
+
+**Dauerwald-Werbung.** Der Kanal „Dauerwald“ verspricht Resistenz gegen alle großen Schadursachen und höhere Erträge [dauerwald-bode-2026-youtube]. Solche Aussagen müssen in den Waldbau-Einträgen der Wissensbasis gegen Versuchs- und Inventurdaten geprüft werden. Die Videos selbst belegen sie nicht.
+
+**Sichtbarkeit und Verlässlichkeit verhalten sich gegenläufig.** Die verlässlichsten Angebote (Versuchsanstalten, Ressortforschung) haben die kleinsten Publikumszahlen. Die größten Kanäle stammen von Unternehmen, Verbänden oder Einzelpersonen mit eigener Agenda (siehe Reichweitenangaben oben).
+
+## Bedeutung für Waldbesitzer
+
+- **Für Einstieg und Überblick** eignen sich Forst erklärt und die kurzen Filme der Landesforstverwaltungen. Für **eigene Waldarbeit** sind die Arbeitstechnik-Videos der Bayerischen Staatsforsten hilfreich; sie ersetzen aber keinen Motorsägenlehrgang.
+- **Für Waldumbau und Jagd** sind die FVA-Reihe und die Tagungsreihe des ÖJV NRW zur Eigenbewirtschaftung des Jagdrechts am praxisnächsten. Die Rechtslage ist im eigenen Bundesland (Thüringen) gesondert zu prüfen.
+- **Für den Dauerwald im Kleinprivatwald** bieten der Kanal „Dauerwald“ und die Lübeck-Videos Anschauung. Die Gegenrede liefert EinMannimWald. Kaufentscheidungen sollten nicht auf Ertragsversprechen aus Videos gestützt werden.
+- **Thüringen-spezifisch** gibt es auf YouTube kaum etwas. ThüringenForst und das FFK Gotha kommunizieren nicht über eigene Videokanäle. Thüringer Fachinformation findet sich eher auf waldwissen.net und in den schriftlichen Veröffentlichungen von ThüringenForst.
+
+## Bedeutung für die Simulation
+
+Aus dieser Übersicht werden keine Kennzahlen abgeleitet. Videos sind keine zitierfähige Datenquelle für Wachstum, Preise oder Kosten. Für die Simulation taugen sie allenfalls als Hinweis, welche Annahmen in der Öffentlichkeit verbreitet sind und welche Fragen künftige Nutzer stellen, etwa „Lohnt sich Dauerwald im Kleinwald?“. Diese Fragen muss die Simulation mit belegten Zahlen beantworten können.
+
+## Offene Fragen
+
+- Untertitelspuren wurden nur für sieben Videos einzeln geprüft. Für die übrigen fehlt die Angabe; nachholen von Hand oder über die offizielle YouTube Data API.
+- Reine Audio-Podcasts außerhalb von YouTube (Spotify, Apple Podcasts, ARD Audiothek) wurden nicht systematisch durchsucht. Dazu gehören etwa weitere Podcasts von Landesforstbetrieben, Waldbesitzerverbänden oder Fachzeitschriften.
+- Kanäle öffentlich-rechtlicher Sender (z. B. BR „Unser Land“ mit Dauerwald- und Waldumbau-Beiträgen) und der Kanal „Freistaat Thüringen“ wurden gesichtet, aber nicht ausgewertet.
+- Nicht geprüft: ob die ANW, der Thüringer Waldbesitzerverband oder das FFK Gotha Videos auf anderen Plattformen oder als Einbettungen auf ihren Websites anbieten.
+- Eine belegte fachliche Einordnung der Thesen von Pierre Ibisch und Lutz Fähser im Vergleich mit Positionen der forstlichen Ressortforschung fehlt noch.
+- Fachlicher Hintergrund und Finanzierung des Betreibers von Leave Curious sind ungeklärt.
+- Inhalte der genannten Videos wurden nicht angesehen oder transkribiert. Die Auswahl der „wertvollsten“ Videos stützt sich auf Titel, Länge, Vortragende und Betreiber, nicht auf eine inhaltliche Prüfung.
+
+**Prüfvermerk (unabhängige Prüfung, 18.12.2026):** Die schriftlichen Belege (Lübeck-Konzept, B.A.U.M.-Porträt, Karst et al. 2023, Göttinger Pressemitteilungen, Simard et al. 2025, waldwissen.net-Rezension und „Wir über uns“, HNEE-Profil Ibisch, Perlentaucher-Autorenangabe, ÖJV-Website, Teamseite der Waldakademie, YouTube-Nutzungsbedingungen) wurden erneut geöffnet; die Angaben stimmen. Abonnenten- und Videozahlen wurden stichprobenhaft an sieben Kanälen erneut abgelesen (Mossy Earth, Bayerische Staatsforsten, Dauerwald, EinMannimWald, Waldakademie, Wald und Holz NRW, AGDW) und stimmten überein; die übrigen Kanalangaben und alle Videolängen wurden nicht erneut abgerufen. Zu diesem Block gibt es keine Kennzahlen-Datei, weil hier bewusst keine simulationstauglichen Zahlen abgeleitet werden.

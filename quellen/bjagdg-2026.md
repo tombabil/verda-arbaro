@@ -1,0 +1,46 @@
+---
+id: bjagdg-2026
+titel: Bundesjagdgesetz (BJagdG) in der Fassung der Bekanntmachung vom 29. September 1976
+autoren: Bundesrepublik Deutschland
+jahr: 2026
+art: gesetz
+herausgeber: BGBl. I 1976, S. 2849; zuletzt geändert durch Art. 1 G v. 29.3.2026 I Nr. 87 (Stand laut Lesefassung)
+url: https://www.gesetze-im-internet.de/bjagdg/
+abgerufen: 2026-12-18
+zugang: frei
+lizenz: gemeinfrei
+uebernahme: woertlich-erlaubt
+verlaesslichkeit: hoch
+---
+
+Gesetzestext, gelesen über nu:legal (recht.nulegal.eu), konsolidierte nicht-amtliche Lesefassung, am 18.12.2026 mit gesetze-im-internet.de abgeglichen.
+
+**Für diesen Themenblock gelesene Vorschrift:**
+
+- § 2 Abs. 1 Nr. 1: Dem Jagdrecht unterliegendes Haarwild umfasst u. a. Wisent (Bison bonasus), Elch-, Rot-, Dam-, Sika-, Reh-, Gams-, Stein-, Muffel- und Schwarzwild sowie Wolf, Luchs, Wildkatze, Fischotter. Hausrinder und Hauspferde sind nicht genannt.
+- § 2 Abs. 2: Die Länder können weitere Arten dem Jagdrecht unterstellen.
+- § 2 Abs. 3 und 4: Wisent gehört zum Schalenwild und zum Hochwild.
+
+**Grenzen:** Landesjagdgesetze (z. B. Thüringen) weichen teils ab und wurden hier nicht geprüft.
+
+**Ergänzung Themenblock wild-jagd (gelesen in der Lesefassung von gesetze-im-internet.de, Stand Art. 1 G v. 29.3.2026, BGBl. 2026 I Nr. 87):**
+
+- § 1: Jagdrecht ist das Recht, Wild zu hegen, zu jagen und sich anzueignen; mit ihm ist die Pflicht zur Hege verbunden.
+- § 3: Das Jagdrecht steht dem Grundeigentümer zu, ist untrennbar mit dem Eigentum verbunden und darf nur in Jagdbezirken ausgeübt werden.
+- § 4: Jagdbezirke sind Eigenjagdbezirke oder gemeinschaftliche Jagdbezirke.
+- § 6a: Natürliche Personen können für ihre Flächen in gemeinschaftlichen Jagdbezirken die Befriedung aus ethischen Gründen beantragen. Sie wird versagt, wenn unter anderem der Schutz von Land- und Forstwirtschaft vor übermäßigen Wildschäden, ein gesunder Wildbestand, Naturschutz oder Seuchenschutz gefährdet wären; sie wird in der Regel erst mit Ende des laufenden Pachtvertrags wirksam; der Eigentümer trägt anteilig Wildschäden der Nachbarn und hat selbst keinen Ersatzanspruch.
+- § 7: Eigenjagdbezirk ab 75 ha zusammenhängender land-, forst- oder fischereiwirtschaftlich nutzbarer Fläche eines Eigentümers; die Länder dürfen die Mindestgröße anders festsetzen.
+- Präzisierung (Prüfung 18.12.2026): Nach § 7 Abs. 1 Satz 2 dürfen die Länder die Mindestgröße nur höher festsetzen; nach Satz 3 bleiben am Tag des Inkrafttretens des Einigungsvertrags bestehende abweichende Landesgrößen gültig, wenn sie nicht unter 70 ha liegen.
+- § 8: Gemeinschaftlicher Jagdbezirk mindestens 150 ha; § 9: alle Eigentümer bilden die Jagdgenossenschaft (Pflichtmitgliedschaft), Beschlüsse brauchen die Mehrheit nach Köpfen und nach Fläche.
+- § 10: Die Jagdgenossenschaft nutzt die Jagd in der Regel durch Verpachtung; sie kann sie auch auf eigene Rechnung durch angestellte Jäger ausüben. § 10a: Hegegemeinschaften.
+- § 11: Verpachtet werden kann nur das gesamte Jagdausübungsrecht; höchstens 1.000 ha je Pächter; Schriftform; Pachtdauer soll mindestens neun Jahre betragen; Jagdjahr 1.4.–31.3.; Pächter braucht drei Jahre Jahresjagdschein; Verstöße machen den Vertrag nichtig.
+- § 21 Abs. 2: Schalenwild außer Schwarzwild darf nur nach einem von der Behörde im Einvernehmen mit dem Jagdbeirat bestätigten oder festgesetzten Abschussplan erlegt werden; im Gemeinschaftsjagdbezirk wird er vom Jagdausübungsberechtigten im Einvernehmen mit dem Jagdvorstand aufgestellt; der Plan für Schalenwild muss erfüllt werden.
+- § 22b ff.: Regeln zum Wolf (seit der Änderung 2026 Wild im Sinne des Gesetzes), unter anderem Jagdzeit 1.7.–31.10. nach Maßgabe eines Managementplans.
+- Präzisierung (Prüfung 18.12.2026): Der Wolf steht in § 2 Abs. 1 Nr. 1. § 22b: Maßnahmen bei ungünstigem Erhaltungszustand (Beschränkung, Verbot, Genehmigungssystem). § 22c: Fütterungsverbot und verbotene Mittel. § 22d Abs. 1: Anzeigepflicht; Abs. 2: bei günstigem Erhaltungszustand revierübergreifender Managementplan, dann Jagd 1.7.–31.10. nach Maßgabe des Plans; Abs. 3: Regeln bei ungünstigem Erhaltungszustand, in der Schonzeit und ohne Plan.
+- § 6a Abs. 1 Satz 2: Versagungsgründe der Befriedung; Abs. 2: Wirkung in der Regel zum Ende des Jagdpachtvertrags.
+- § 22 Abs. 4: Schutz der für die Aufzucht notwendigen Elterntiere während der Setz- und Brutzeit (Elterntierschutz).
+- § 27: Die Behörde kann eine Verringerung des Wildbestands anordnen und bei Nichterfüllung auf Kosten des Jagdausübungsberechtigten durchführen lassen.
+- § 29: Wildschaden durch Schalenwild, Wildkaninchen und Fasanen ersetzt im Gemeinschaftsjagdbezirk die Jagdgenossenschaft, der Pächter nur, wenn er es vertraglich übernommen hat; im Eigenjagdbezirk richtet sich die Haftung nach dem Vertrag, sonst haftet der Jagdausübungsberechtigte bei schuldhaft unzureichendem Abschuss.
+- § 32 Abs. 2: Kein Ersatz für Schäden an Forstkulturen mit anderen als den im Jagdbezirk vorkommenden Hauptholzarten, wenn übliche Schutzvorrichtungen fehlen.
+- § 34: Anmeldung binnen einer Woche; bei forstlich genutzten Flächen genügt Anmeldung zweimal jährlich zum 1. Mai und 1. Oktober.
+- § 35: Die Länder können ein behördliches Vorverfahren vorschreiben.

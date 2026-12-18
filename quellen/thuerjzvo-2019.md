@@ -1,0 +1,34 @@
+---
+id: thuerjzvo-2019
+titel: Thüringer Jagdzeitenverordnung (ThürJZVO) vom 8. Juni 1999, Stand: Änderung durch Art. 3 G v. 16.10.2019
+autoren: Freistaat Thüringen (Verordnungsgeber)
+jahr: 2019
+art: gesetz
+herausgeber: GVBl. 1999, S. 381; amtliches Portal landesrecht.thueringen.de
+url: https://landesrecht.thueringen.de/bsth/search?query=Jagdzeiten
+abgerufen: 2026-12-18
+zugang: frei
+lizenz: gemeinfrei
+uebernahme: woertlich-erlaubt
+verlaesslichkeit: hoch
+---
+
+## Wofür die Quelle taugt
+
+Landesrechtliche Jagd- und Schonzeiten in Thüringen, abweichend von der Bundesjagdzeitenverordnung.
+
+## Kernaussagen (eigene Worte)
+
+- § 1: Marderhund, Mink, Nutria, Waschbär und Nilgans sind ohne Schonzeit bejagbar.
+- § 2: Rotwild: Alttiere und Kälber 1.8.–15.1., Schmaltiere und einjährige Hirsche 16.6.–15.1., Hirsche ab zwei Jahren 1.8.–15.1.
+- § 2: Damwild alle Klassen 1.9.–15.1.
+- § 2: Rehwild: Ricken und Kitze 1.9.–15.1., Böcke 1.5.–15.10., Böcke auf Gesellschaftsjagden zusätzlich 16.10.–15.1., Schmalrehe 1.5.–15.1.
+- § 2: Muffelwild: Schafe, Schmalschafe und Lämmer 1.8.–15.1., Widder 1.8.–31.3.
+- § 2: Schwarzwild: Bachen ab zwei Jahren 1.7.–31.1., Keiler ab zwei Jahren ganzjährig; Frischlinge und Überläufer nach Bundesrecht ganzjährig.
+- Feldhase 1.10.–31.12.; Dachs 1.8.–15.1.; für Luchs und Wildkatze keine Jagdzeit.
+
+## Grenzen
+
+Stand der abgerufenen Fassung 2019; spätere Änderungen wurden im Portal nicht angezeigt.
+
+Prüfvermerk 18.12.2026: Der Prüfer konnte die Portalfassung nicht lesen. Geprüft wurde gegen eine ältere Gesamtfassung (FAOLEX, Stand 2008 bis 2013): Die Daten für Rot-, Dam-, Reh- und Schwarzwild stimmen damit überein. Die Änderung durch Art. 3 G v. 16.10.2019 betrifft nur § 1 (Arten ohne Schonzeit). § 2 wurde zuletzt durch Verordnung vom 12.07.2013 (GVBl. S. 205) geändert; diese Änderung wurde nicht eingesehen. Die Schonzeit der Muffelwidder (1.4.–31.7.) bestätigt Drs. 8/2194 vom 15.10.2025. 2026 war eine Vierte Änderungsverordnung in der Anhörung (siehe `bund-th-2026-stellungnahme-thuerjzvo`). Die befristete Schonzeitverkürzung für Rehböcke und Schmalrehe steht in der ThürVSRVO.

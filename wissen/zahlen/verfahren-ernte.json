@@ -1,0 +1,2290 @@
+[
+ {
+  "id": "ve-hf-leistung-harvester-sv-0-13",
+  "groesse": "Arbeitsproduktivität Raupenharvester bei 0,13 Fm Stückvolumen",
+  "wert": 6,
+  "einheit": "Fm/MAS",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern, Fichtenbestand 40–80 Jahre, eben, 150 m Rückeentfernung",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75",
+  "status": "belegt",
+  "anmerkung": "auf Praxisniveau abgesenkt (Faktor 1,5)"
+ },
+ {
+  "id": "ve-hf-leistung-forwarder-sv-0-13",
+  "groesse": "Arbeitsproduktivität Tragschlepper (Forwarder) bei 0,13 Fm Stückvolumen",
+  "wert": 8,
+  "einheit": "Fm/MAS",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern, Fichtenbestand 40–80 Jahre, eben, 150 m Rückeentfernung",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75",
+  "status": "belegt",
+  "anmerkung": "auf Praxisniveau abgesenkt (Faktor 1,2)"
+ },
+ {
+  "id": "ve-hf-leistung-harvester-sv-0-31",
+  "groesse": "Arbeitsproduktivität Raupenharvester bei 0,31 Fm Stückvolumen",
+  "wert": 11,
+  "einheit": "Fm/MAS",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern, Fichtenbestand 40–80 Jahre, eben, 150 m Rückeentfernung",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75",
+  "status": "belegt",
+  "anmerkung": "auf Praxisniveau abgesenkt (Faktor 1,5)"
+ },
+ {
+  "id": "ve-hf-leistung-forwarder-sv-0-31",
+  "groesse": "Arbeitsproduktivität Tragschlepper (Forwarder) bei 0,31 Fm Stückvolumen",
+  "wert": 16,
+  "einheit": "Fm/MAS",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern, Fichtenbestand 40–80 Jahre, eben, 150 m Rückeentfernung",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75",
+  "status": "belegt",
+  "anmerkung": "auf Praxisniveau abgesenkt (Faktor 1,2)"
+ },
+ {
+  "id": "ve-hf-leistung-harvester-sv-0-47",
+  "groesse": "Arbeitsproduktivität Raupenharvester bei 0,47 Fm Stückvolumen",
+  "wert": 15,
+  "einheit": "Fm/MAS",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern, Fichtenbestand 40–80 Jahre, eben, 150 m Rückeentfernung",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75",
+  "status": "belegt",
+  "anmerkung": "auf Praxisniveau abgesenkt (Faktor 1,5)"
+ },
+ {
+  "id": "ve-hf-leistung-forwarder-sv-0-47",
+  "groesse": "Arbeitsproduktivität Tragschlepper (Forwarder) bei 0,47 Fm Stückvolumen",
+  "wert": 22,
+  "einheit": "Fm/MAS",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern, Fichtenbestand 40–80 Jahre, eben, 150 m Rückeentfernung",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75",
+  "status": "belegt",
+  "anmerkung": "auf Praxisniveau abgesenkt (Faktor 1,2)"
+ },
+ {
+  "id": "ve-hf-leistung-harvester-sv-0-77",
+  "groesse": "Arbeitsproduktivität Raupenharvester bei 0,77 Fm Stückvolumen",
+  "wert": 22,
+  "einheit": "Fm/MAS",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern, Fichtenbestand 40–80 Jahre, eben, 150 m Rückeentfernung",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75",
+  "status": "belegt",
+  "anmerkung": "auf Praxisniveau abgesenkt (Faktor 1,5)"
+ },
+ {
+  "id": "ve-hf-leistung-forwarder-sv-0-77",
+  "groesse": "Arbeitsproduktivität Tragschlepper (Forwarder) bei 0,77 Fm Stückvolumen",
+  "wert": 29,
+  "einheit": "Fm/MAS",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern, Fichtenbestand 40–80 Jahre, eben, 150 m Rückeentfernung",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75",
+  "status": "belegt",
+  "anmerkung": "auf Praxisniveau abgesenkt (Faktor 1,2)"
+ },
+ {
+  "id": "ve-hf-leistung-harvester-sv-1-2",
+  "groesse": "Arbeitsproduktivität Raupenharvester bei 1,2 Fm Stückvolumen",
+  "wert": 33,
+  "einheit": "Fm/MAS",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern, Fichtenbestand 40–80 Jahre, eben, 150 m Rückeentfernung",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75",
+  "status": "belegt",
+  "anmerkung": "auf Praxisniveau abgesenkt (Faktor 1,5)"
+ },
+ {
+  "id": "ve-hf-leistung-forwarder-sv-1-2",
+  "groesse": "Arbeitsproduktivität Tragschlepper (Forwarder) bei 1,2 Fm Stückvolumen",
+  "wert": 37,
+  "einheit": "Fm/MAS",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern, Fichtenbestand 40–80 Jahre, eben, 150 m Rückeentfernung",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75",
+  "status": "belegt",
+  "anmerkung": "auf Praxisniveau abgesenkt (Faktor 1,2)"
+ },
+ {
+  "id": "ve-hf-maschinenkosten-harvester",
+  "groesse": "Maschinenkostensatz Raupenharvester (ohne Lohn)",
+  "wert": 156.67,
+  "einheit": "€/MAS",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75",
+  "status": "belegt",
+  "anmerkung": "plus Lohn 40,30 €/Std., 1,3 Lohnstunden je MAS; zuzüglich 20 % Unternehmergewinn"
+ },
+ {
+  "id": "ve-hf-maschinenkosten-forwarder",
+  "groesse": "Maschinenkostensatz Tragschlepper (ohne Lohn)",
+  "wert": 62.87,
+  "einheit": "€/MAS",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75",
+  "status": "belegt",
+  "anmerkung": "plus Lohn 34,10 €/Std., 1,1 Lohnstunden je MAS"
+ },
+ {
+  "id": "ve-hf-unternehmerzuschlag",
+  "groesse": "Unternehmergewinn, in den LWF-Kosten nicht enthalten",
+  "wert": 20,
+  "einheit": "Prozent",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, Fußzeile, S. 75",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-hf-leistungsverlust-haltezange",
+  "groesse": "Leistungsverlust des Harvesters durch Baumhaltezange",
+  "wert": 19,
+  "einheit": "Prozent",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern, Raupenharvester",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "S. 75",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-hf-aufstandsflaeche-reifendruck",
+  "groesse": "Vergrößerung der Reifenaufstandsfläche bei Absenken des Reifendrucks von 4,0 auf 1,8 bar",
+  "wert": 30,
+  "einheit": "Prozent",
+  "bezugsjahr": 2012,
+  "geltung": "Forwarder 940-mm-Reifen, statische Messung",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "S. 76",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-fva-kosten-vollernter-20m",
+  "groesse": "Holzernte- und Rückekosten Vollernter mit Tragschlepper bei 20 m Gassenabstand",
+  "wert": 15,
+  "einheit": "€/Fm",
+  "bezugsjahr": 2025,
+  "geltung": "Baden-Württemberg, Referenzstudien verschiedener Jahre",
+  "quelle": "fva-2025-bewertungsmatrix-holzernte",
+  "fundstelle": "Zeile 21",
+  "status": "belegt",
+  "anmerkung": "Referenz Bornschein et al. 2008"
+ },
+ {
+  "id": "ve-fva-kosten-koenigsbronner-starkholz",
+  "groesse": "Holzernte- und Rückekosten Königsbronner Starkholzverfahren",
+  "wert": 14,
+  "einheit": "€/Fm",
+  "bezugsjahr": 2025,
+  "geltung": "Baden-Württemberg, Referenzstudien verschiedener Jahre",
+  "quelle": "fva-2025-bewertungsmatrix-holzernte",
+  "fundstelle": "Zeile 13",
+  "status": "belegt",
+  "anmerkung": "Referenz FVA 2021"
+ },
+ {
+  "id": "ve-fva-kosten-nadellangholz-pfleglich",
+  "groesse": "Holzernte- und Rückekosten pflegliche mechanisierte Nadellangholzernte (Harvester + Zufällen)",
+  "wert": 17,
+  "einheit": "€/Fm",
+  "bezugsjahr": 2025,
+  "geltung": "Baden-Württemberg, Referenzstudien verschiedener Jahre",
+  "quelle": "fva-2025-bewertungsmatrix-holzernte",
+  "fundstelle": "Zeile 16",
+  "status": "belegt",
+  "anmerkung": "Referenz Sauter et al. 2016"
+ },
+ {
+  "id": "ve-fva-kosten-hangvollernter",
+  "groesse": "Holzernte- und Rückekosten Hangvollernter mit Hangtragschlepper",
+  "wert": 21,
+  "einheit": "€/Fm",
+  "bezugsjahr": 2025,
+  "geltung": "Baden-Württemberg, Referenzstudien verschiedener Jahre",
+  "quelle": "fva-2025-bewertungsmatrix-holzernte",
+  "fundstelle": "Zeile 18",
+  "status": "belegt",
+  "anmerkung": "Referenz Schmitt et al. 2008"
+ },
+ {
+  "id": "ve-fva-kosten-triberger-zweiseil",
+  "groesse": "Holzernte- und Rückekosten Triberger Zweiseilverfahren",
+  "wert": 25,
+  "einheit": "€/Fm",
+  "bezugsjahr": 2025,
+  "geltung": "Baden-Württemberg, Referenzstudien verschiedener Jahre",
+  "quelle": "fva-2025-bewertungsmatrix-holzernte",
+  "fundstelle": "Zeile 8",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-fva-kosten-seilbagger",
+  "groesse": "Holzernte- und Rückekosten Seilbagger",
+  "wert": 24,
+  "einheit": "€/Fm",
+  "bezugsjahr": 2025,
+  "geltung": "Baden-Württemberg, Referenzstudien verschiedener Jahre",
+  "quelle": "fva-2025-bewertungsmatrix-holzernte",
+  "fundstelle": "Zeile 9",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-fva-kosten-gebirgsharvester-ebene",
+  "groesse": "Holzernte- und Rückekosten Gebirgsharvester in der Ebene",
+  "wert": 28,
+  "einheit": "€/Fm",
+  "bezugsjahr": 2025,
+  "geltung": "Baden-Württemberg, Referenzstudien verschiedener Jahre",
+  "quelle": "fva-2025-bewertungsmatrix-holzernte",
+  "fundstelle": "Zeile 17",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-fva-produktivitaet-vollernter-20m",
+  "groesse": "Produktivität je Person, Vollernter mit Tragschlepper, 20 m Gassen",
+  "wert": 5.8,
+  "einheit": "Fm/MAS",
+  "bezugsjahr": 2025,
+  "geltung": "Baden-Württemberg, Referenzstudien verschiedener Jahre",
+  "quelle": "fva-2025-bewertungsmatrix-holzernte",
+  "fundstelle": "Zeile 21",
+  "status": "belegt",
+  "anmerkung": "Spaltenzuordnung am Textauszug geprüft (Reihenfolge Investition, Personalkostenanteil, Fm/MAS, MAS/Fm, €/Fm; in allen Zeilen konsistent)"
+ },
+ {
+  "id": "ve-fva-produktivitaet-vollernter-zufaellen",
+  "groesse": "Produktivität je Person, Vollernter mit motormanuellem Zufällen aus dem Mittelblock",
+  "wert": 2.7,
+  "einheit": "Fm/MAS",
+  "bezugsjahr": 2025,
+  "geltung": "Baden-Württemberg, Referenzstudien verschiedener Jahre",
+  "quelle": "fva-2025-bewertungsmatrix-holzernte",
+  "fundstelle": "Zeile 10",
+  "status": "belegt",
+  "anmerkung": "Spaltenzuordnung am Textauszug geprüft (Reihenfolge Investition, Personalkostenanteil, Fm/MAS, MAS/Fm, €/Fm; in allen Zeilen konsistent)"
+ },
+ {
+  "id": "ve-fva-produktivitaet-koenigsbronner-starkholz",
+  "groesse": "Produktivität je Person, Königsbronner Starkholzverfahren",
+  "wert": 5.1,
+  "einheit": "Fm/MAS",
+  "bezugsjahr": 2025,
+  "geltung": "Baden-Württemberg, Referenzstudien verschiedener Jahre",
+  "quelle": "fva-2025-bewertungsmatrix-holzernte",
+  "fundstelle": "Zeile 13",
+  "status": "belegt",
+  "anmerkung": "Spaltenzuordnung am Textauszug geprüft (Reihenfolge Investition, Personalkostenanteil, Fm/MAS, MAS/Fm, €/Fm; in allen Zeilen konsistent)"
+ },
+ {
+  "id": "ve-fva-produktivitaet-nadellangholz-pfleglich",
+  "groesse": "Produktivität je Person, pflegliche mechanisierte Nadellangholzernte",
+  "wert": 5.6,
+  "einheit": "Fm/MAS",
+  "bezugsjahr": 2025,
+  "geltung": "Baden-Württemberg, Referenzstudien verschiedener Jahre",
+  "quelle": "fva-2025-bewertungsmatrix-holzernte",
+  "fundstelle": "Zeile 16",
+  "status": "belegt",
+  "anmerkung": "Spaltenzuordnung am Textauszug geprüft (Reihenfolge Investition, Personalkostenanteil, Fm/MAS, MAS/Fm, €/Fm; in allen Zeilen konsistent)"
+ },
+ {
+  "id": "ve-fva-produktivitaet-starkholz-traktionswinde",
+  "groesse": "Produktivität je Person, motormanuelle Starkholzernte im Übergangsgelände mit traktionswindenunterstütztem Schlepper",
+  "wert": 2.2,
+  "einheit": "Fm/MAS",
+  "bezugsjahr": 2025,
+  "geltung": "Baden-Württemberg, Referenzstudien verschiedener Jahre",
+  "quelle": "fva-2025-bewertungsmatrix-holzernte",
+  "fundstelle": "Zeile 7",
+  "status": "belegt",
+  "anmerkung": "Spaltenzuordnung am Textauszug geprüft (Reihenfolge Investition, Personalkostenanteil, Fm/MAS, MAS/Fm, €/Fm; in allen Zeilen konsistent)"
+ },
+ {
+  "id": "ve-fva-produktivitaet-hangvollernter",
+  "groesse": "Produktivität je Person, Hangvollernter mit Hangtragschlepper",
+  "wert": 3.7,
+  "einheit": "Fm/MAS",
+  "bezugsjahr": 2025,
+  "geltung": "Baden-Württemberg, Referenzstudien verschiedener Jahre",
+  "quelle": "fva-2025-bewertungsmatrix-holzernte",
+  "fundstelle": "Zeile 18",
+  "status": "belegt",
+  "anmerkung": "Spaltenzuordnung am Textauszug geprüft (Reihenfolge Investition, Personalkostenanteil, Fm/MAS, MAS/Fm, €/Fm; in allen Zeilen konsistent)"
+ },
+ {
+  "id": "ve-fva-produktivitaet-gebirgsharvester",
+  "groesse": "Produktivität je Person, Gebirgsharvester-Verfahren",
+  "wert": 2.0,
+  "einheit": "Fm/MAS",
+  "bezugsjahr": 2025,
+  "geltung": "Baden-Württemberg, Referenzstudien verschiedener Jahre",
+  "quelle": "fva-2025-bewertungsmatrix-holzernte",
+  "fundstelle": "Zeile 20",
+  "status": "belegt",
+  "anmerkung": "Spaltenzuordnung am Textauszug geprüft (Reihenfolge Investition, Personalkostenanteil, Fm/MAS, MAS/Fm, €/Fm; in allen Zeilen konsistent)"
+ },
+ {
+  "id": "ve-fva-produktivitaet-standard-schwachholz",
+  "groesse": "Produktivität je Person, Standardarbeitsverfahren Schwachholz (Forbrig 2004)",
+  "wert": 0.7,
+  "einheit": "Fm/MAS",
+  "bezugsjahr": 2025,
+  "geltung": "Baden-Württemberg, Referenzstudien verschiedener Jahre",
+  "quelle": "fva-2025-bewertungsmatrix-holzernte",
+  "fundstelle": "Zeile 1",
+  "status": "belegt",
+  "anmerkung": "Spaltenzuordnung am Textauszug geprüft (Reihenfolge Investition, Personalkostenanteil, Fm/MAS, MAS/Fm, €/Fm; in allen Zeilen konsistent)"
+ },
+ {
+  "id": "ve-fva-investition-vollernter-20m",
+  "groesse": "Investitionsbedarf Vollernter-Verfahren mit 20 m Gassen",
+  "wert": 597,
+  "einheit": "Tsd. € ohne MwSt.",
+  "bezugsjahr": 2025,
+  "geltung": "Baden-Württemberg, Referenzstudien verschiedener Jahre",
+  "quelle": "fva-2025-bewertungsmatrix-holzernte",
+  "fundstelle": "Zeile 21",
+  "status": "belegt",
+  "anmerkung": "Spaltenzuordnung am Textauszug geprüft (Reihenfolge Investition, Personalkostenanteil, Fm/MAS, MAS/Fm, €/Fm; in allen Zeilen konsistent)"
+ },
+ {
+  "id": "ve-fva-investition-vollernter-zufaellen",
+  "groesse": "Investitionsbedarf Vollernter mit Zufällen aus dem Mittelblock",
+  "wert": 851,
+  "einheit": "Tsd. € ohne MwSt.",
+  "bezugsjahr": 2025,
+  "geltung": "Baden-Württemberg, Referenzstudien verschiedener Jahre",
+  "quelle": "fva-2025-bewertungsmatrix-holzernte",
+  "fundstelle": "Zeile 10",
+  "status": "belegt",
+  "anmerkung": "Spaltenzuordnung am Textauszug geprüft (Reihenfolge Investition, Personalkostenanteil, Fm/MAS, MAS/Fm, €/Fm; in allen Zeilen konsistent)"
+ },
+ {
+  "id": "ve-fva-investition-starkholz-traktionswinde",
+  "groesse": "Investitionsbedarf motormanuelle Starkholzernte mit traktionswindenunterstütztem Schlepper",
+  "wert": 587,
+  "einheit": "Tsd. € ohne MwSt.",
+  "bezugsjahr": 2025,
+  "geltung": "Baden-Württemberg, Referenzstudien verschiedener Jahre",
+  "quelle": "fva-2025-bewertungsmatrix-holzernte",
+  "fundstelle": "Zeile 7",
+  "status": "belegt",
+  "anmerkung": "Spaltenzuordnung am Textauszug geprüft (Reihenfolge Investition, Personalkostenanteil, Fm/MAS, MAS/Fm, €/Fm; in allen Zeilen konsistent)"
+ },
+ {
+  "id": "ve-fva-investition-standard-schwachholz",
+  "groesse": "Investitionsbedarf Standardarbeitsverfahren Schwachholz",
+  "wert": 190,
+  "einheit": "Tsd. € ohne MwSt.",
+  "bezugsjahr": 2025,
+  "geltung": "Baden-Württemberg, Referenzstudien verschiedener Jahre",
+  "quelle": "fva-2025-bewertungsmatrix-holzernte",
+  "fundstelle": "Zeile 1",
+  "status": "belegt",
+  "anmerkung": "Spaltenzuordnung am Textauszug geprüft (Reihenfolge Investition, Personalkostenanteil, Fm/MAS, MAS/Fm, €/Fm; in allen Zeilen konsistent)"
+ },
+ {
+  "id": "ve-mm-leistung-aufarbeitung-hgt",
+  "groesse": "Mittlere Leistung motormanuelle Aufarbeitung (Hochgebirgstarif), bayerischer Staatswald",
+  "wert": 1.5,
+  "einheit": "Fm/Std.",
+  "bezugsjahr": 1999,
+  "geltung": "Bayern, Hochgebirge",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "S. 5",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-mm-kosten-aufarbeitung-hgt",
+  "groesse": "Gesamtkosten motormanuelle Aufarbeitung (Lohn, Lohnnebenkosten, Werkzeug)",
+  "wert": 24.46,
+  "einheit": "€/Fm",
+  "bezugsjahr": 1999,
+  "geltung": "Bayern, Hochgebirge",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "S. 5",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-mm-leistung-schlepper-bhd-15",
+  "groesse": "Rückeleistung Forstspezialschlepper, Rohschäfte, BHD 15 cm",
+  "wert": 3.0,
+  "einheit": "Efm/MAS",
+  "bezugsjahr": 1998,
+  "geltung": "Bayern; nach Morat et al. 1998",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "Tab. 12, S. 27",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-mm-kosten-schlepper-bhd-15",
+  "groesse": "Rückekosten Forstspezialschlepper, Rohschäfte, BHD 15 cm",
+  "wert": 20.32,
+  "einheit": "€/Efm",
+  "bezugsjahr": 1998,
+  "geltung": "Bayern; nach Morat et al. 1998",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "Tab. 12, S. 27",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-mm-leistung-schlepper-bhd-20",
+  "groesse": "Rückeleistung Forstspezialschlepper, Rohschäfte, BHD 20 cm",
+  "wert": 4.5,
+  "einheit": "Efm/MAS",
+  "bezugsjahr": 1998,
+  "geltung": "Bayern; nach Morat et al. 1998",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "Tab. 12, S. 27",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-mm-kosten-schlepper-bhd-20",
+  "groesse": "Rückekosten Forstspezialschlepper, Rohschäfte, BHD 20 cm",
+  "wert": 13.55,
+  "einheit": "€/Efm",
+  "bezugsjahr": 1998,
+  "geltung": "Bayern; nach Morat et al. 1998",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "Tab. 12, S. 27",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-mm-leistung-schlepper-bhd-25",
+  "groesse": "Rückeleistung Forstspezialschlepper, Rohschäfte, BHD 25 cm",
+  "wert": 6.0,
+  "einheit": "Efm/MAS",
+  "bezugsjahr": 1998,
+  "geltung": "Bayern; nach Morat et al. 1998",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "Tab. 12, S. 27",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-mm-kosten-schlepper-bhd-25",
+  "groesse": "Rückekosten Forstspezialschlepper, Rohschäfte, BHD 25 cm",
+  "wert": 10.16,
+  "einheit": "€/Efm",
+  "bezugsjahr": 1998,
+  "geltung": "Bayern; nach Morat et al. 1998",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "Tab. 12, S. 27",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-mm-leistung-schlepper-bhd-30",
+  "groesse": "Rückeleistung Forstspezialschlepper, Rohschäfte, BHD 30 cm",
+  "wert": 8.0,
+  "einheit": "Efm/MAS",
+  "bezugsjahr": 1998,
+  "geltung": "Bayern; nach Morat et al. 1998",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "Tab. 12, S. 27",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-mm-kosten-schlepper-bhd-30",
+  "groesse": "Rückekosten Forstspezialschlepper, Rohschäfte, BHD 30 cm",
+  "wert": 7.62,
+  "einheit": "€/Efm",
+  "bezugsjahr": 1998,
+  "geltung": "Bayern; nach Morat et al. 1998",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "Tab. 12, S. 27",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-mm-leistung-schlepper-bhd-35",
+  "groesse": "Rückeleistung Forstspezialschlepper, Rohschäfte, BHD 35 cm",
+  "wert": 10.0,
+  "einheit": "Efm/MAS",
+  "bezugsjahr": 1998,
+  "geltung": "Bayern; nach Morat et al. 1998",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "Tab. 12, S. 27",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-mm-kosten-schlepper-bhd-35",
+  "groesse": "Rückekosten Forstspezialschlepper, Rohschäfte, BHD 35 cm",
+  "wert": 6.1,
+  "einheit": "€/Efm",
+  "bezugsjahr": 1998,
+  "geltung": "Bayern; nach Morat et al. 1998",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "Tab. 12, S. 27",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-mm-gesamtkosten-bhd-20",
+  "groesse": "Gesamtkosten motormanuelles Fällen/Aufarbeiten plus Rücken mit Schlepper auf Maschinenwegen, BHD 20 cm",
+  "wert": 49.05,
+  "einheit": "€/Fm",
+  "bezugsjahr": 1999,
+  "geltung": "Bayern, Gebirge, 6-m-Rohschäfte",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "Tab. 21, S. 49",
+  "status": "belegt",
+  "anmerkung": "Lohnniveau 33,71 €/Std. (1999); Bericht erschienen 2002"
+ },
+ {
+  "id": "ve-mm-gesamtkosten-bhd-25",
+  "groesse": "Gesamtkosten motormanuelles Fällen/Aufarbeiten plus Rücken mit Schlepper auf Maschinenwegen, BHD 25 cm",
+  "wert": 35.05,
+  "einheit": "€/Fm",
+  "bezugsjahr": 1999,
+  "geltung": "Bayern, Gebirge, 6-m-Rohschäfte",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "Tab. 21, S. 49",
+  "status": "belegt",
+  "anmerkung": "Lohnniveau 33,71 €/Std. (1999); Bericht erschienen 2002"
+ },
+ {
+  "id": "ve-mm-gesamtkosten-bhd-30",
+  "groesse": "Gesamtkosten motormanuelles Fällen/Aufarbeiten plus Rücken mit Schlepper auf Maschinenwegen, BHD 30 cm",
+  "wert": 26.55,
+  "einheit": "€/Fm",
+  "bezugsjahr": 1999,
+  "geltung": "Bayern, Gebirge, 6-m-Rohschäfte",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "Tab. 21, S. 49",
+  "status": "belegt",
+  "anmerkung": "Lohnniveau 33,71 €/Std. (1999); Bericht erschienen 2002"
+ },
+ {
+  "id": "ve-mm-gesamtkosten-bhd-35",
+  "groesse": "Gesamtkosten motormanuelles Fällen/Aufarbeiten plus Rücken mit Schlepper auf Maschinenwegen, BHD 35 cm",
+  "wert": 21.45,
+  "einheit": "€/Fm",
+  "bezugsjahr": 1999,
+  "geltung": "Bayern, Gebirge, 6-m-Rohschäfte",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "Tab. 21, S. 49",
+  "status": "belegt",
+  "anmerkung": "Lohnniveau 33,71 €/Std. (1999); Bericht erschienen 2002"
+ },
+ {
+  "id": "ve-mm-grenze-hangneigung-schlepper",
+  "groesse": "Hangneigung, ab der die Befahrung mit Seilschleppern an Grenzen stößt",
+  "wert": 35,
+  "einheit": "Prozent",
+  "bezugsjahr": 2002,
+  "geltung": "Bayern",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "S. 25",
+  "status": "belegt",
+  "anmerkung": "35–50 % nur mit Rückewegen"
+ },
+ {
+  "id": "ve-mm-seilauszug",
+  "groesse": "Rückeentfernung beim Beiseilen mit Seilwinde",
+  "wert": 100,
+  "einheit": "m",
+  "bezugsjahr": 2019,
+  "geltung": "Bayern",
+  "quelle": "lwf-2019-merkblatt-13-steilhang",
+  "fundstelle": "S. 2",
+  "status": "belegt",
+  "anmerkung": "Obergrenze etwa"
+ },
+ {
+  "id": "ve-mm-schadprozent-seilschlepper-wirth",
+  "groesse": "Schadprozent beim Vorliefern von Fichten-Vollbäumen mit Seilschlepper (Wirth 2007, Sekundärzitat)",
+  "wert": 11.5,
+  "einheit": "Prozent",
+  "bezugsjahr": 2007,
+  "geltung": "unbekannt (Diplomarbeit Wirth 2007, nur als Sekundärzitat bei Runkel gelesen)",
+  "quelle": "runkel-2022-pferderueckung",
+  "fundstelle": "S. 14",
+  "status": "umstritten",
+  "anmerkung": "Originalarbeit nicht eingesehen"
+ },
+ {
+  "id": "ve-komb-khv-zufaellen-leistung",
+  "groesse": "Leistung Zufällen im Königsbronner Harvesterverfahren",
+  "spanne": [
+   8,
+   10
+  ],
+  "einheit": "Bäume je Mann und Std.",
+  "bezugsjahr": 2002,
+  "geltung": "Baden-Württemberg",
+  "quelle": "kieser-teuffel-2002-koenigsbronner-harvesterverfahren",
+  "fundstelle": "S. 6",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-komb-khv-zufaellen-kosten",
+  "groesse": "Kosten Zufällen im Königsbronner Harvesterverfahren (1 Fm je Baum)",
+  "spanne": [
+   4,
+   5
+  ],
+  "einheit": "€/Fm",
+  "bezugsjahr": 2002,
+  "geltung": "Baden-Württemberg",
+  "quelle": "kieser-teuffel-2002-koenigsbronner-harvesterverfahren",
+  "fundstelle": "S. 6",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-komb-khv-harvester-leistung",
+  "groesse": "Harvesterleistung im Königsbronner Harvesterverfahren",
+  "spanne": [
+   20,
+   25
+  ],
+  "einheit": "Bäume/Std.",
+  "bezugsjahr": 2002,
+  "geltung": "Baden-Württemberg",
+  "quelle": "kieser-teuffel-2002-koenigsbronner-harvesterverfahren",
+  "fundstelle": "S. 6",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-komb-khv-harvester-kosten",
+  "groesse": "Harvesterkosten im Königsbronner Harvesterverfahren",
+  "wert": 6,
+  "einheit": "€/Fm",
+  "bezugsjahr": 2002,
+  "geltung": "Baden-Württemberg",
+  "quelle": "kieser-teuffel-2002-koenigsbronner-harvesterverfahren",
+  "fundstelle": "S. 6",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-komb-ksv-erntekosten",
+  "groesse": "Erntekosten Königsbronner Starkholzverfahren, Betriebsergebnis",
+  "spanne": [
+   14,
+   16
+  ],
+  "einheit": "€/Fm",
+  "bezugsjahr": 2022,
+  "geltung": "Forstbezirk Heidenheim (Baden-Württemberg), 5.000 Efm, Stückmasse 2,1–2,9 Fm",
+  "quelle": "fbz-koenigsbronn-2022-starkholzverfahren",
+  "fundstelle": "Folie 7",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-komb-ksv-leistung-faellen",
+  "groesse": "Leistung motormanuelles Fällen im KSV",
+  "spanne": [
+   4.5,
+   6
+  ],
+  "einheit": "Fm/Std.",
+  "bezugsjahr": 2022,
+  "geltung": "Forstbezirk Heidenheim (Baden-Württemberg), 5.000 Efm, Stückmasse 2,1–2,9 Fm",
+  "quelle": "fbz-koenigsbronn-2022-starkholzverfahren",
+  "fundstelle": "Folien 7, 11",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-komb-ksv-leistung-harvester",
+  "groesse": "Leistung Harvester im KSV",
+  "spanne": [
+   40,
+   50
+  ],
+  "einheit": "Fm/Std.",
+  "bezugsjahr": 2022,
+  "geltung": "Forstbezirk Heidenheim (Baden-Württemberg), 5.000 Efm, Stückmasse 2,1–2,9 Fm",
+  "quelle": "fbz-koenigsbronn-2022-starkholzverfahren",
+  "fundstelle": "Folien 7, 11",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-komb-ksv-leistung-bringung",
+  "groesse": "Leistung Bringung im KSV",
+  "spanne": [
+   35,
+   40
+  ],
+  "einheit": "Fm/Std.",
+  "bezugsjahr": 2022,
+  "geltung": "Forstbezirk Heidenheim (Baden-Württemberg), 5.000 Efm, Stückmasse 2,1–2,9 Fm",
+  "quelle": "fbz-koenigsbronn-2022-starkholzverfahren",
+  "fundstelle": "Folien 7, 11",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-komb-ksv-vorkonzentration",
+  "groesse": "An der Gasse vorkonzentrierbare Holzmenge je Durchgang",
+  "spanne": [
+   100,
+   150
+  ],
+  "einheit": "Fm/ha",
+  "bezugsjahr": 2022,
+  "geltung": "Forstbezirk Heidenheim (Baden-Württemberg), 5.000 Efm, Stückmasse 2,1–2,9 Fm",
+  "quelle": "fbz-koenigsbronn-2022-starkholzverfahren",
+  "fundstelle": "Folie 11",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-komb-runkel-harvester-20m",
+  "groesse": "Kosten Harvester + Forwarder, 20 m Gassenabstand",
+  "wert": 20,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2021,
+  "geltung": "Rheinland-Pfalz, Beispielbestand 0,25 Efm/Baum, 35 Efm/ha",
+  "quelle": "runkel-2022-pferderueckung",
+  "fundstelle": "Tab. 1, S. 14",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-komb-runkel-harvester-raupe-40m",
+  "groesse": "Kosten Harvester + Forwarder + Rückeraupe, 40 m Gassenabstand",
+  "wert": 28,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2021,
+  "geltung": "Rheinland-Pfalz, Beispielbestand 0,25 Efm/Baum, 35 Efm/ha",
+  "quelle": "runkel-2022-pferderueckung",
+  "fundstelle": "Tab. 1, S. 14",
+  "status": "belegt",
+  "anmerkung": "Mehrkosten 250 €/ha"
+ },
+ {
+  "id": "ve-pferd-runkel-gesamt-40m",
+  "groesse": "Kosten motormanueller Einschlag + Pferd + Forwarder, 40 m Gassenabstand",
+  "wert": 36,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2021,
+  "geltung": "Rheinland-Pfalz, Beispielbestand 0,25 Efm/Baum, 35 Efm/ha",
+  "quelle": "runkel-2022-pferderueckung",
+  "fundstelle": "Tab. 1, S. 14",
+  "status": "umstritten",
+  "anmerkung": "Mehrkosten 560 €/ha; abweichend von Brieger et al. 2021"
+ },
+ {
+  "id": "ve-komb-mehraufwand-vorlieferung",
+  "groesse": "Mehraufwand für Vorlieferung bei weiten Gassen",
+  "spanne": [
+   30,
+   50
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2021,
+  "geltung": "Rheinland-Pfalz, Workshop",
+  "quelle": "runkel-2022-pferderueckung",
+  "fundstelle": "S. 13",
+  "status": "schaetzung",
+  "anmerkung": "Praxisangabe, teils mehr"
+ },
+ {
+  "id": "ve-komb-raupe-leistung",
+  "groesse": "Gesamtleistung motormanuell + Vorrücken mit Vorrückeraupe (GAZ)",
+  "wert": 3.29,
+  "einheit": "Fm/Std.",
+  "bezugsjahr": 2021,
+  "geltung": "Baden-Württemberg, Fichten-Stangenholz ca. 20 Jahre, 40-m-Gassen, Vollbäume ca. 0,12–0,13 Efm",
+  "quelle": "brieger-2021-rueckepferd-vorrueckeraupe",
+  "fundstelle": "Tab. 1, S. 61",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-komb-raupe-kosten",
+  "groesse": "Gesamtkosten Mittelblock motormanuell + Vorrückeraupe",
+  "wert": 36.0,
+  "einheit": "€/Fm",
+  "bezugsjahr": 2021,
+  "geltung": "Baden-Württemberg, Fichten-Stangenholz ca. 20 Jahre, 40-m-Gassen, Vollbäume ca. 0,12–0,13 Efm",
+  "quelle": "brieger-2021-rueckepferd-vorrueckeraupe",
+  "fundstelle": "Tab. 1, S. 61",
+  "status": "belegt",
+  "anmerkung": "davon Vorrücken 25,14 €/Fm"
+ },
+ {
+  "id": "ve-komb-raupe-zusatzentnahme",
+  "groesse": "Technisch notwendige Zusatzentnahmen beim Vorrücken mit Raupe",
+  "wert": 10.6,
+  "einheit": "Prozent der Stammzahl",
+  "bezugsjahr": 2021,
+  "geltung": "Baden-Württemberg, Fichten-Stangenholz ca. 20 Jahre, 40-m-Gassen, Vollbäume ca. 0,12–0,13 Efm",
+  "quelle": "brieger-2021-rueckepferd-vorrueckeraupe",
+  "fundstelle": "S. 62–63",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-pferd-leistung",
+  "groesse": "Gesamtleistung motormanuell + Vorrücken mit Pferd (GAZ)",
+  "wert": 1.61,
+  "einheit": "Fm/Std.",
+  "bezugsjahr": 2021,
+  "geltung": "Baden-Württemberg, Fichten-Stangenholz ca. 20 Jahre, 40-m-Gassen, Vollbäume ca. 0,12–0,13 Efm",
+  "quelle": "brieger-2021-rueckepferd-vorrueckeraupe",
+  "fundstelle": "Tab. 1, S. 61",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-pferd-kosten-gesamt",
+  "groesse": "Gesamtkosten Mittelblock motormanuell + Pferd",
+  "wert": 62.21,
+  "einheit": "€/Fm",
+  "bezugsjahr": 2021,
+  "geltung": "Baden-Württemberg, Fichten-Stangenholz ca. 20 Jahre, 40-m-Gassen, Vollbäume ca. 0,12–0,13 Efm",
+  "quelle": "brieger-2021-rueckepferd-vorrueckeraupe",
+  "fundstelle": "Tab. 1, S. 61",
+  "status": "umstritten",
+  "anmerkung": "davon Vorrücken 40,07 €/Fm; abweichend von Runkel 2022"
+ },
+ {
+  "id": "ve-pferd-kostensatz",
+  "groesse": "Kostensatz Rückepferd (Arbeitsmittel, ohne Lohn)",
+  "wert": 19,
+  "einheit": "€/Std.",
+  "bezugsjahr": 2021,
+  "geltung": "Baden-Württemberg",
+  "quelle": "brieger-2021-rueckepferd-vorrueckeraupe",
+  "fundstelle": "Tab. 1, S. 60–61",
+  "status": "belegt",
+  "anmerkung": "Lohn 42 €/Std.; kalkuliert mit 700 Einsatzstunden je Pferd und Jahr"
+ },
+ {
+  "id": "ve-pferd-einsatzstunden-jahr",
+  "groesse": "Kalkulierte Einsatzstunden je Pferd und Jahr",
+  "wert": 700,
+  "einheit": "Std./Jahr",
+  "bezugsjahr": 2021,
+  "geltung": "Baden-Württemberg",
+  "quelle": "brieger-2021-rueckepferd-vorrueckeraupe",
+  "fundstelle": "S. 60",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-pferd-grenze-bhd",
+  "groesse": "Obere Grenze BHD für Dauerbelastung beim Vorrücken mit Pferd",
+  "wert": 25,
+  "einheit": "cm",
+  "bezugsjahr": 2021,
+  "geltung": "Baden-Württemberg",
+  "quelle": "brieger-2021-rueckepferd-vorrueckeraupe",
+  "fundstelle": "S. 62",
+  "status": "belegt",
+  "anmerkung": "bis etwa 20 cm problemlos"
+ },
+ {
+  "id": "ve-pferd-schadprozent-vorruecken",
+  "groesse": "Schadprozent Vorrücken mit Pferd",
+  "wert": 0.4,
+  "einheit": "Prozent",
+  "bezugsjahr": 2021,
+  "geltung": "Baden-Württemberg, Fichten-Stangenholz ca. 20 Jahre, 40-m-Gassen, Vollbäume ca. 0,12–0,13 Efm",
+  "quelle": "brieger-2021-rueckepferd-vorrueckeraupe",
+  "fundstelle": "S. 62",
+  "status": "umstritten",
+  "anmerkung": "Wirth 2007 (Sekundärzitat bei Runkel 2022): 5,6 %"
+ },
+ {
+  "id": "ve-pferd-schadprozent-gesamt",
+  "groesse": "Schadprozent Gesamtverfahren mit Pferd (Raupe: 2,0 %)",
+  "wert": 1.8,
+  "einheit": "Prozent",
+  "bezugsjahr": 2021,
+  "geltung": "Baden-Württemberg, Fichten-Stangenholz ca. 20 Jahre, 40-m-Gassen, Vollbäume ca. 0,12–0,13 Efm",
+  "quelle": "brieger-2021-rueckepferd-vorrueckeraupe",
+  "fundstelle": "S. 62–63",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-pferd-zusatzentnahme",
+  "groesse": "Technisch notwendige Zusatzentnahmen beim Vorrücken mit Pferd",
+  "wert": 3.1,
+  "einheit": "Prozent der Stammzahl",
+  "bezugsjahr": 2021,
+  "geltung": "Baden-Württemberg, Fichten-Stangenholz ca. 20 Jahre, 40-m-Gassen, Vollbäume ca. 0,12–0,13 Efm",
+  "quelle": "brieger-2021-rueckepferd-vorrueckeraupe",
+  "fundstelle": "S. 62–63",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-pferd-mindestzahl",
+  "groesse": "Mindestzahl Pferde je Einsatz (Pferde arbeiten höchstens halbtags)",
+  "wert": 2,
+  "einheit": "Pferde",
+  "bezugsjahr": 2021,
+  "geltung": "Rheinland-Pfalz",
+  "quelle": "runkel-2022-pferderueckung",
+  "fundstelle": "S. 14",
+  "status": "schaetzung"
+ },
+ {
+  "id": "ve-pferd-gassenabstand-thueringen",
+  "groesse": "Rückegassenabstand für Pferdeeinsatz am Ettersberg",
+  "wert": 40,
+  "einheit": "m",
+  "bezugsjahr": 2018,
+  "geltung": "Thüringen, Ettersberg",
+  "quelle": "thueringenforst-2018-mi-ettersberg-rueckepferde",
+  "fundstelle": "S. 1",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-seil-kosten-bergauf-laubau",
+  "groesse": "Kosten Seilkranbringung bergauf inkl. Vergantern, je nach Anlage",
+  "spanne": [
+   13,
+   26
+  ],
+  "einheit": "€/Fm",
+  "bezugsjahr": 2001,
+  "geltung": "Bayern, Seilstützpunkt Laubau",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "Tab. 19, S. 42",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-seil-kosten-bergab-laubau",
+  "groesse": "Kosten Seilkranbringung bergab inkl. Vergantern, je nach Anlage",
+  "spanne": [
+   18,
+   31
+  ],
+  "einheit": "€/Fm",
+  "bezugsjahr": 2001,
+  "geltung": "Bayern, Seilstützpunkt Laubau",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "Tab. 19, S. 42",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-seil-kosten-kranprozessor",
+  "groesse": "Kosten Seilkran mit Kranprozessor inkl. Aufarbeitung (Baumverfahren)",
+  "spanne": [
+   28,
+   51
+  ],
+  "einheit": "€/Fm",
+  "bezugsjahr": 2001,
+  "geltung": "Bayern, Seilstützpunkt Laubau",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "Tab. 19, S. 42",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-seil-systemkosten",
+  "groesse": "Systemkosten Seilkrananlagen",
+  "spanne": [
+   77,
+   179
+  ],
+  "einheit": "€/MAS",
+  "bezugsjahr": 2001,
+  "geltung": "Bayern",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "Tab. 19, S. 42",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-seil-leistung",
+  "groesse": "Leistung Seilkrananlagen je nach Anlage",
+  "spanne": [
+   4,
+   15
+  ],
+  "einheit": "Fm/MAS",
+  "bezugsjahr": 2001,
+  "geltung": "Bayern",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "Tab. 19, S. 42",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-seil-leistung-kurzstrecke",
+  "groesse": "Leistung Kurzstreckenseilkräne (Stückmasse 0,1–0,5 Fm)",
+  "spanne": [
+   3.9,
+   7.2
+  ],
+  "einheit": "Fm/MAS",
+  "bezugsjahr": 2001,
+  "geltung": "Bayern",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "Tab. 17, S. 41",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-seil-montagezeit",
+  "groesse": "Montagezeit Seilkran (Abbau etwa halb so lang)",
+  "spanne": [
+   6,
+   15
+  ],
+  "einheit": "Std.",
+  "bezugsjahr": 2001,
+  "geltung": "Bayern, Forstmaschinenbetrieb Schönau",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "S. 42",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-seil-trassenabstand",
+  "groesse": "Seiltrassenabstand bei 20–40 m Beizugentfernung",
+  "spanne": [
+   40,
+   80
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2019,
+  "geltung": "Bayern",
+  "quelle": "lwf-2019-merkblatt-13-steilhang",
+  "fundstelle": "S. 5",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-seil-mindestmasse-bergauf",
+  "groesse": "Mindestholzanfall je Laufmeter Trasse, Kippmast bergauf",
+  "wert": 0.35,
+  "einheit": "Fm/lfm",
+  "bezugsjahr": 2002,
+  "geltung": "Bayern",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "S. 40",
+  "status": "belegt",
+  "anmerkung": "mindestens 80 Fm je Trasse"
+ },
+ {
+  "id": "ve-seil-mindestmasse-bergab",
+  "groesse": "Mindestholzanfall je Laufmeter Trasse, Kippmast bergab",
+  "wert": 0.5,
+  "einheit": "Fm/lfm",
+  "bezugsjahr": 2002,
+  "geltung": "Bayern",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "S. 40",
+  "status": "belegt",
+  "anmerkung": "mindestens 130 Fm je Trasse"
+ },
+ {
+  "id": "ve-seil-mindestmasse-langstrecke",
+  "groesse": "Mindestholzanfall je Laufmeter Trasse, Langstreckenanlagen",
+  "wert": 1.0,
+  "einheit": "Fm/lfm",
+  "bezugsjahr": 2002,
+  "geltung": "Bayern",
+  "quelle": "lwf-2002-wissen-36-holzernte-hang",
+  "fundstelle": "S. 40",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-seil-einsatz-hangneigung",
+  "groesse": "Hangneigung, ab der Seilkran Standardverfahren ist",
+  "wert": 50,
+  "einheit": "Prozent",
+  "bezugsjahr": 2019,
+  "geltung": "Bayern; auf Weichböden auch darunter",
+  "quelle": "lwf-2019-merkblatt-13-steilhang",
+  "fundstelle": "S. 5",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-hang-grenze-radmaschinen",
+  "groesse": "Hangneigung, ab der Radmaschinen ohne Hilfsmittel nicht mehr sicher fahren",
+  "spanne": [
+   30,
+   35
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2019,
+  "geltung": "Bayern",
+  "quelle": "lwf-2019-merkblatt-13-steilhang",
+  "fundstelle": "S. 3",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-hang-grenze-traktionsbaender",
+  "groesse": "Erweiterte Einsatzgrenze mit Traktionsbändern/Gleitschutzketten",
+  "wert": 40,
+  "einheit": "Prozent",
+  "bezugsjahr": 2019,
+  "geltung": "Bayern",
+  "quelle": "lwf-2019-merkblatt-13-steilhang",
+  "fundstelle": "S. 3",
+  "status": "belegt",
+  "anmerkung": "ca."
+ },
+ {
+  "id": "ve-thw-einsatzbereich",
+  "groesse": "Einsatzbereich Traktionshilfswinde (Hangneigung)",
+  "spanne": [
+   30,
+   50
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2019,
+  "geltung": "Bayern",
+  "quelle": "lwf-2019-merkblatt-13-steilhang",
+  "fundstelle": "S. 4",
+  "status": "belegt",
+  "anmerkung": "LWF-Merkblatt 38: 30–55 %"
+ },
+ {
+  "id": "ve-thw-seillaenge",
+  "groesse": "Seillänge Traktionshilfswinde",
+  "spanne": [
+   300,
+   500
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2019,
+  "geltung": "Bayern",
+  "quelle": "lwf-2019-merkblatt-13-steilhang",
+  "fundstelle": "S. 4",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-thw-ankerbaum-bhd",
+  "groesse": "BHD des Ankerbaums für Traktionshilfswinde",
+  "wert": 50,
+  "einheit": "cm",
+  "bezugsjahr": 2019,
+  "geltung": "Bayern",
+  "quelle": "lwf-2019-merkblatt-13-steilhang",
+  "fundstelle": "S. 4",
+  "status": "belegt",
+  "anmerkung": "ca."
+ },
+ {
+  "id": "ve-fe-gassenbreite",
+  "groesse": "Mindestbreite Rückegasse",
+  "wert": 4,
+  "einheit": "m",
+  "bezugsjahr": 2017,
+  "geltung": "Bayern",
+  "quelle": "lwf-2017-merkblatt-38-feinerschliessung",
+  "fundstelle": "S. 3",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-fe-gassenabstand",
+  "groesse": "Üblicher Rückegassenabstand (Mitte zu Mitte)",
+  "spanne": [
+   20,
+   40
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2017,
+  "geltung": "Bayern",
+  "quelle": "lwf-2017-merkblatt-38-feinerschliessung",
+  "fundstelle": "S. 3",
+  "status": "belegt",
+  "anmerkung": "in Bayern meist 30 m"
+ },
+ {
+  "id": "ve-fe-gassen-hangneigung-max",
+  "groesse": "Hangneigung, bis zu der Rückegassen angelegt werden",
+  "spanne": [
+   25,
+   30
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2017,
+  "geltung": "Bayern",
+  "quelle": "lwf-2017-merkblatt-38-feinerschliessung",
+  "fundstelle": "S. 2",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-fe-rueckewege-abstand",
+  "groesse": "Abstand der Rückewege am Hang",
+  "spanne": [
+   80,
+   120
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2017,
+  "geltung": "Bayern",
+  "quelle": "lwf-2017-merkblatt-38-feinerschliessung",
+  "fundstelle": "S. 4",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-fe-rueckewege-ende",
+  "groesse": "Hangneigung, ab der keine Rückewege mehr gebaut werden",
+  "wert": 60,
+  "einheit": "Prozent",
+  "bezugsjahr": 2017,
+  "geltung": "Bayern",
+  "quelle": "lwf-2017-merkblatt-38-feinerschliessung",
+  "fundstelle": "S. 2",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-fe-pefc-mindestabstand",
+  "groesse": "Mindestabstand Rückegassen nach PEFC",
+  "wert": 20,
+  "einheit": "m",
+  "bezugsjahr": 2020,
+  "geltung": "Deutschland, PEFC-zertifizierte Betriebe",
+  "quelle": "pefc-2020-d-1002-1-standards",
+  "fundstelle": "Ziff. 2.5, S. 8–9",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-fe-pefc-max-schaeden",
+  "groesse": "Höchstzulässiger Anteil Bäume mit Fäll- und Rückeschäden nach PEFC",
+  "wert": 10,
+  "einheit": "Prozent der Stammzahl",
+  "bezugsjahr": 2020,
+  "geltung": "Deutschland, PEFC",
+  "quelle": "pefc-2020-d-1002-1-standards",
+  "fundstelle": "Ziff. 2.7, S. 9",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-fe-fsc-ziel-befahrung",
+  "groesse": "Angestrebter maximaler Anteil der Holzbodenfläche als Rückegasse (FSC)",
+  "wert": 10,
+  "einheit": "Prozent",
+  "bezugsjahr": 2024,
+  "geltung": "Deutschland, FSC",
+  "quelle": "fsc-2024-umsetzungshilfe-standard-3-1",
+  "fundstelle": "Indikator 10.10.6, S. 46",
+  "status": "belegt",
+  "anmerkung": "entspricht etwa 40 m Gassenabstand"
+ },
+ {
+  "id": "ve-fe-fsc-max-befahrung",
+  "groesse": "Aktuell höchstzulässiger Anteil der Holzbodenfläche als Rückegasse (FSC)",
+  "wert": 13.5,
+  "einheit": "Prozent",
+  "bezugsjahr": 2024,
+  "geltung": "Deutschland, FSC",
+  "quelle": "fsc-2024-umsetzungshilfe-standard-3-1",
+  "fundstelle": "Indikator 10.10.7, S. 46",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-fe-befahrung-20m",
+  "groesse": "Verdichteter Waldbodenanteil bei 20-m-Gassen",
+  "wert": 20,
+  "einheit": "Prozent",
+  "bezugsjahr": 2021,
+  "geltung": "Rheinland-Pfalz, Praxisangabe",
+  "quelle": "runkel-2022-pferderueckung",
+  "fundstelle": "S. 13",
+  "status": "schaetzung",
+  "anmerkung": "entspricht 4 m / 20 m"
+ },
+ {
+  "id": "ve-fe-befahrung-40m",
+  "groesse": "Verdichteter Waldbodenanteil bei 40-m-Gassen",
+  "wert": 10,
+  "einheit": "Prozent",
+  "bezugsjahr": 2021,
+  "geltung": "Rheinland-Pfalz, Praxisangabe",
+  "quelle": "runkel-2022-pferderueckung",
+  "fundstelle": "S. 13",
+  "status": "schaetzung"
+ },
+ {
+  "id": "ve-fe-befahrung-bw",
+  "groesse": "Befahrener Flächenanteil unter den Feinerschließungsrichtlinien Baden-Württembergs",
+  "spanne": [
+   10,
+   20
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2017,
+  "geltung": "Baden-Württemberg",
+  "quelle": "hartmann-2017-aktive-regeneration-bodenschaeden",
+  "fundstelle": "Einleitung",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-fe-anteil-ohne-verformung-bw",
+  "groesse": "Anteil der Waldböden ohne Verformungsschäden (BZE II)",
+  "wert": 0.33,
+  "einheit": "Anteil",
+  "bezugsjahr": 2017,
+  "geltung": "Baden-Württemberg",
+  "quelle": "hartmann-2017-aktive-regeneration-bodenschaeden",
+  "fundstelle": "Einleitung",
+  "status": "belegt",
+  "anmerkung": "etwa ein Drittel"
+ },
+ {
+  "id": "ve-fe-erle-ueberleben",
+  "groesse": "Überlebensrate gepflanzter Erlen auf Fahrspuren",
+  "spanne": [
+   71,
+   96
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2016,
+  "geltung": "Schwäbische Alb, ein Versuch",
+  "quelle": "hartmann-2017-aktive-regeneration-bodenschaeden",
+  "fundstelle": "Ergebnisse",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-fe-radlast-schwelle",
+  "groesse": "Radlast-Schwellenwert auf befahrungsempfindlichen Standorten",
+  "spanne": [
+   4,
+   4.5
+  ],
+  "einheit": "t",
+  "bezugsjahr": 2012,
+  "geltung": "Bayern",
+  "quelle": "lwf-2012-merkblatt-22-bodenschutz",
+  "fundstelle": "S. 3",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-fe-spurtiefe-toleranz",
+  "groesse": "Spurtiefe bei Spurtyp 2, bis zu der in der Regel weitergearbeitet werden kann",
+  "wert": 10,
+  "einheit": "cm",
+  "bezugsjahr": 2012,
+  "geltung": "Bayern",
+  "quelle": "lwf-2012-merkblatt-22-bodenschutz",
+  "fundstelle": "S. 4",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-fe-kontaktdruck-optimierung",
+  "groesse": "Mögliche Senkung des Kontaktflächendrucks durch Optimierung von Radzahl, Reifendruck und -breite (Modell ProFor)",
+  "wert": 44,
+  "einheit": "Prozent",
+  "bezugsjahr": 2012,
+  "geltung": "Bayern, Modellrechnung",
+  "quelle": "lwf-2012-merkblatt-22-bodenschutz",
+  "fundstelle": "S. 3",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-fe-rindenschaeden-bodennah",
+  "groesse": "Anteil Bäume mit bodennahen Rindenschäden (überwiegend Rückeschäden), alle Baumarten",
+  "wert": 19,
+  "einheit": "Prozent",
+  "bezugsjahr": 2008,
+  "geltung": "Baden-Württemberg, 43 Betriebsinventuren",
+  "quelle": "nill-2014-rindenschaeden-holzernte",
+  "fundstelle": "Tab. 1",
+  "status": "belegt",
+  "anmerkung": "Fichte 22, Buche 16 %; Summe über viele Eingriffe"
+ },
+ {
+  "id": "ve-fe-rindenschaeden-hoeher",
+  "groesse": "Anteil Bäume mit Rindenschäden über 1 m (überwiegend Fällschäden), alle Baumarten",
+  "wert": 13,
+  "einheit": "Prozent",
+  "bezugsjahr": 2008,
+  "geltung": "Baden-Württemberg, 10 Betriebsinventuren",
+  "quelle": "nill-2014-rindenschaeden-holzernte",
+  "fundstelle": "Tab. 1",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-hack-anteil-einschlag",
+  "groesse": "Anteil des Holzeinschlags als Waldhackschnitzel",
+  "spanne": [
+   10,
+   15
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2025,
+  "geltung": "Bayern",
+  "quelle": "lwf-2025-merkblatt-10-hackschnitzel",
+  "fundstelle": "S. 1",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-hack-fm-zu-srm",
+  "groesse": "Umrechnung Festmeter in Schüttraummeter",
+  "wert": 2.5,
+  "einheit": "Srm je Fm",
+  "bezugsjahr": 2025,
+  "geltung": "allgemein",
+  "quelle": "lwf-2025-merkblatt-10-hackschnitzel",
+  "fundstelle": "S. 2",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-hack-faktor-waldrestholz",
+  "groesse": "Umrechnung Raummeter Waldrestholz-Polter in Srm",
+  "wert": 0.4,
+  "spanne": [
+   0.3,
+   0.5
+  ],
+  "einheit": "Srm je Rm",
+  "bezugsjahr": 2025,
+  "geltung": "allgemein",
+  "quelle": "lwf-2025-merkblatt-10-hackschnitzel",
+  "fundstelle": "S. 5",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-hack-faktor-energierundholz",
+  "groesse": "Umrechnung Raummeter Energierundholz-Polter in Srm",
+  "wert": 1.5,
+  "spanne": [
+   1.2,
+   1.8
+  ],
+  "einheit": "Srm je Rm",
+  "bezugsjahr": 2025,
+  "geltung": "allgemein",
+  "quelle": "lwf-2025-merkblatt-10-hackschnitzel",
+  "fundstelle": "S. 5",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-hack-leistung-motorsaege",
+  "groesse": "Leistung Fällen mit Motorsäge (Hackholz)",
+  "spanne": [
+   2,
+   8
+  ],
+  "einheit": "Srm/Std.",
+  "bezugsjahr": 2025,
+  "geltung": "Bayern",
+  "quelle": "lwf-2025-merkblatt-10-hackschnitzel",
+  "fundstelle": "S. 2",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-hack-leistung-harvester",
+  "groesse": "Leistung Harvester/Mehrfachfällkopf (Hackholz)",
+  "spanne": [
+   5,
+   35
+  ],
+  "einheit": "Srm/MAS (Motorsäge: Srm/Std.)",
+  "bezugsjahr": 2025,
+  "geltung": "Bayern",
+  "quelle": "lwf-2025-merkblatt-10-hackschnitzel",
+  "fundstelle": "S. 2",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-hack-leistung-seilschlepper",
+  "groesse": "Rückeleistung Seilschlepper (Hackholz)",
+  "spanne": [
+   5,
+   10
+  ],
+  "einheit": "Srm/MAS (Motorsäge: Srm/Std.)",
+  "bezugsjahr": 2025,
+  "geltung": "Bayern",
+  "quelle": "lwf-2025-merkblatt-10-hackschnitzel",
+  "fundstelle": "S. 2–3",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-hack-leistung-rueckeanhaenger",
+  "groesse": "Rückeleistung Schlepper mit Rückeanhänger (Hackholz)",
+  "spanne": [
+   8,
+   25
+  ],
+  "einheit": "Srm/MAS (Motorsäge: Srm/Std.)",
+  "bezugsjahr": 2025,
+  "geltung": "Bayern",
+  "quelle": "lwf-2025-merkblatt-10-hackschnitzel",
+  "fundstelle": "S. 2–3",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-hack-leistung-forwarder",
+  "groesse": "Rückeleistung Forwarder (Hackholz)",
+  "spanne": [
+   10,
+   40
+  ],
+  "einheit": "Srm/MAS (Motorsäge: Srm/Std.)",
+  "bezugsjahr": 2025,
+  "geltung": "Bayern",
+  "quelle": "lwf-2025-merkblatt-10-hackschnitzel",
+  "fundstelle": "S. 2–3",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-hack-leistung-anbauhacker",
+  "groesse": "Hackleistung Schlepperanbauhacker",
+  "spanne": [
+   15,
+   30
+  ],
+  "einheit": "Srm/MAS (Motorsäge: Srm/Std.)",
+  "bezugsjahr": 2025,
+  "geltung": "Bayern",
+  "quelle": "lwf-2025-merkblatt-10-hackschnitzel",
+  "fundstelle": "S. 3",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-hack-leistung-grosshacker-strasse",
+  "groesse": "Hackleistung Anhänge-/Lkw-Hacker an der Forststraße",
+  "spanne": [
+   40,
+   100
+  ],
+  "einheit": "Srm/MAS (Motorsäge: Srm/Std.)",
+  "bezugsjahr": 2025,
+  "geltung": "Bayern",
+  "quelle": "lwf-2025-merkblatt-10-hackschnitzel",
+  "fundstelle": "S. 3",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-hack-leistung-grosshacker-lagerplatz",
+  "groesse": "Hackleistung Anhänge-/Lkw-Hacker am Lagerplatz",
+  "spanne": [
+   80,
+   120
+  ],
+  "einheit": "Srm/MAS (Motorsäge: Srm/Std.)",
+  "bezugsjahr": 2025,
+  "geltung": "Bayern",
+  "quelle": "lwf-2025-merkblatt-10-hackschnitzel",
+  "fundstelle": "S. 3",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-hack-auslastung",
+  "groesse": "Praktische Auslastung des Hackers",
+  "wert": 0.67,
+  "einheit": "Anteil der Arbeitszeit",
+  "bezugsjahr": 2025,
+  "geltung": "Bayern",
+  "quelle": "lwf-2025-merkblatt-10-hackschnitzel",
+  "fundstelle": "S. 3",
+  "status": "belegt",
+  "anmerkung": "etwa zwei Drittel"
+ },
+ {
+  "id": "ve-hack-kosten-bis-99kw-waldrestholz",
+  "groesse": "Hackkosten Waldrestholz, Antriebsleistung bis 99 kW (ab)",
+  "wert": 4.1,
+  "einheit": "€/Srm",
+  "bezugsjahr": 2013,
+  "geltung": "Bayern, 43 Fallstudien, Trommelhacker, Kosten ohne Anfahrt",
+  "quelle": "schulmeyer-huettl-2014-hacken",
+  "fundstelle": "Tab. 1, S. 5",
+  "status": "belegt",
+  "anmerkung": "Energierundholz ab 3,30 €/Srm"
+ },
+ {
+  "id": "ve-hack-kosten-300-399kw-waldrestholz",
+  "groesse": "Hackkosten Waldrestholz, 300–399 kW",
+  "spanne": [
+   3.0,
+   3.8
+  ],
+  "einheit": "€/Srm",
+  "bezugsjahr": 2013,
+  "geltung": "Bayern, 43 Fallstudien, Trommelhacker, Kosten ohne Anfahrt",
+  "quelle": "schulmeyer-huettl-2014-hacken",
+  "fundstelle": "Tab. 1, S. 5",
+  "status": "belegt",
+  "anmerkung": "Energierundholz 1,80–2,50 €/Srm"
+ },
+ {
+  "id": "ve-hack-kosten-ab-400kw-waldrestholz",
+  "groesse": "Hackkosten Waldrestholz, ab 400 kW",
+  "spanne": [
+   2.4,
+   3.1
+  ],
+  "einheit": "€/Srm",
+  "bezugsjahr": 2013,
+  "geltung": "Bayern, 43 Fallstudien, Trommelhacker, Kosten ohne Anfahrt",
+  "quelle": "schulmeyer-huettl-2014-hacken",
+  "fundstelle": "Tab. 1, S. 5",
+  "status": "belegt",
+  "anmerkung": "Energierundholz 1,40–1,90 €/Srm"
+ },
+ {
+  "id": "ve-hack-leistung-ab-400kw",
+  "groesse": "Maximale Hackleistung ab 400 kW, Waldrestholz",
+  "wert": 105,
+  "einheit": "Srm/MAS",
+  "bezugsjahr": 2013,
+  "geltung": "Bayern, 43 Fallstudien, Trommelhacker, Kosten ohne Anfahrt",
+  "quelle": "schulmeyer-huettl-2014-hacken",
+  "fundstelle": "Tab. 1, S. 5",
+  "status": "belegt",
+  "anmerkung": "Energierundholz bis 180 Srm/MAS"
+ },
+ {
+  "id": "ve-hack-wartezeit-container",
+  "groesse": "Anteil Wartezeit auf leere Container an der Gesamtarbeitszeit",
+  "wert": 28,
+  "einheit": "Prozent",
+  "bezugsjahr": 2013,
+  "geltung": "Bayern, 43 Fallstudien, Trommelhacker, Kosten ohne Anfahrt",
+  "quelle": "schulmeyer-huettl-2014-hacken",
+  "fundstelle": "S. 6",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-hack-schuettdichte",
+  "groesse": "Schüttdichte waldfrischer Hackschnitzel (Wassergehalt rund 50 %)",
+  "wert": 340,
+  "einheit": "kg/Srm",
+  "bezugsjahr": 2013,
+  "geltung": "Bayern, 43 Fallstudien, Trommelhacker, Kosten ohne Anfahrt",
+  "quelle": "schulmeyer-huettl-2014-hacken",
+  "fundstelle": "S. 6",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-pfl-buchenbuehler-klemm",
+  "groesse": "Pflanzleistung Buchenbühler Schrägpflanzhaue, Klemmpflanzung",
+  "wert": 100,
+  "spanne": [
+   80,
+   120
+  ],
+  "einheit": "Pflanzen je AK und Std.",
+  "bezugsjahr": 2012,
+  "geltung": "Bayerische Staatsforsten, Richtwerte inkl. Wurzelschnitt, Transport, Erholzeiten",
+  "quelle": "baysf-2012-pflanzwerkzeuge",
+  "fundstelle": "Tabelle S. 4",
+  "status": "belegt",
+  "anmerkung": "wert = durchschnittliche Bedingungen; Spanne schwierig bis einfach"
+ },
+ {
+  "id": "ve-pfl-rhodener-klemm",
+  "groesse": "Pflanzleistung Rhodener Pflanzhaue, Klemmpflanzung",
+  "wert": 60,
+  "spanne": [
+   45,
+   75
+  ],
+  "einheit": "Pflanzen je AK und Std.",
+  "bezugsjahr": 2012,
+  "geltung": "Bayerische Staatsforsten, Richtwerte inkl. Wurzelschnitt, Transport, Erholzeiten",
+  "quelle": "baysf-2012-pflanzwerkzeuge",
+  "fundstelle": "Tabelle S. 4",
+  "status": "belegt",
+  "anmerkung": "wert = durchschnittliche Bedingungen; Spanne schwierig bis einfach"
+ },
+ {
+  "id": "ve-pfl-rhodener-loch",
+  "groesse": "Pflanzleistung Rhodener Pflanzhaue, Lochpflanzung",
+  "wert": 40,
+  "spanne": [
+   25,
+   60
+  ],
+  "einheit": "Pflanzen je AK und Std.",
+  "bezugsjahr": 2012,
+  "geltung": "Bayerische Staatsforsten, Richtwerte inkl. Wurzelschnitt, Transport, Erholzeiten",
+  "quelle": "baysf-2012-pflanzwerkzeuge",
+  "fundstelle": "Tabelle S. 4",
+  "status": "belegt",
+  "anmerkung": "wert = durchschnittliche Bedingungen; Spanne schwierig bis einfach"
+ },
+ {
+  "id": "ve-pfl-hohlspaten-klemm",
+  "groesse": "Pflanzleistung Hohlspaten, Klemmpflanzung",
+  "wert": 50,
+  "spanne": [
+   40,
+   60
+  ],
+  "einheit": "Pflanzen je AK und Std.",
+  "bezugsjahr": 2012,
+  "geltung": "Bayerische Staatsforsten, Richtwerte inkl. Wurzelschnitt, Transport, Erholzeiten",
+  "quelle": "baysf-2012-pflanzwerkzeuge",
+  "fundstelle": "Tabelle S. 4",
+  "status": "belegt",
+  "anmerkung": "wert = durchschnittliche Bedingungen; Spanne schwierig bis einfach"
+ },
+ {
+  "id": "ve-pfl-hohlspaten-loch",
+  "groesse": "Pflanzleistung Hohlspaten, Lochpflanzung",
+  "wert": 40,
+  "spanne": [
+   25,
+   50
+  ],
+  "einheit": "Pflanzen je AK und Std.",
+  "bezugsjahr": 2012,
+  "geltung": "Bayerische Staatsforsten, Richtwerte inkl. Wurzelschnitt, Transport, Erholzeiten",
+  "quelle": "baysf-2012-pflanzwerkzeuge",
+  "fundstelle": "Tabelle S. 4",
+  "status": "belegt",
+  "anmerkung": "wert = durchschnittliche Bedingungen; Spanne schwierig bis einfach"
+ },
+ {
+  "id": "ve-pfl-topf",
+  "groesse": "Pflanzleistung Topfpflanzung (Rhodener Haue oder Hohlspaten)",
+  "wert": 45,
+  "spanne": [
+   30,
+   60
+  ],
+  "einheit": "Pflanzen je AK und Std.",
+  "bezugsjahr": 2012,
+  "geltung": "Bayerische Staatsforsten, Richtwerte inkl. Wurzelschnitt, Transport, Erholzeiten",
+  "quelle": "baysf-2012-pflanzwerkzeuge",
+  "fundstelle": "Tabelle S. 4",
+  "status": "belegt",
+  "anmerkung": "wert = durchschnittliche Bedingungen; Spanne schwierig bis einfach"
+ },
+ {
+  "id": "ve-pfl-erdbohrer",
+  "groesse": "Pflanzleistung Erdbohrer, Lochpflanzung",
+  "wert": 30,
+  "spanne": [
+   20,
+   40
+  ],
+  "einheit": "Pflanzen je AK und Std.",
+  "bezugsjahr": 2012,
+  "geltung": "Bayerische Staatsforsten, Richtwerte inkl. Wurzelschnitt, Transport, Erholzeiten",
+  "quelle": "baysf-2012-pflanzwerkzeuge",
+  "fundstelle": "Tabelle S. 4",
+  "status": "belegt",
+  "anmerkung": "wert = durchschnittliche Bedingungen; Spanne schwierig bis einfach"
+ },
+ {
+  "id": "ve-pfl-gemessen-rhodener",
+  "groesse": "Gemessene Pflanzleistung Rhodener Haue, Lochpflanzung (ohne Wurzelschnitt)",
+  "wert": 53,
+  "einheit": "Pflanzen/Std.",
+  "bezugsjahr": 2015,
+  "geltung": "Bayern, orientierende Zeitstudie",
+  "quelle": "feist-2015-zeitstudien-pflanzung-pflege",
+  "fundstelle": "Tab. 1, S. 47",
+  "status": "belegt",
+  "anmerkung": "Lochpflanzung; über dem BaySF-Richtwert für Lochpflanzung (Durchschnitt 40, mit Wurzelschnitt), am unteren Ende der Literaturwerte für Spaltpflanzung (50–80, KWF 1997); mit Wurzelschnitt 10–15 % weniger"
+ },
+ {
+  "id": "ve-pfl-gemessen-hohlspaten",
+  "groesse": "Gemessene Pflanzleistung Hohlspaten, Lochpflanzung (ohne Wurzelschnitt)",
+  "wert": 51,
+  "einheit": "Pflanzen/Std.",
+  "bezugsjahr": 2015,
+  "geltung": "Bayern, orientierende Zeitstudie",
+  "quelle": "feist-2015-zeitstudien-pflanzung-pflege",
+  "fundstelle": "Tab. 1, S. 47",
+  "status": "belegt",
+  "spanne": [
+   35,
+   68
+  ],
+  "anmerkung": "Mittelwert; Streuung 35–68 Pflanzen/Std.; bestätigt laut Autor den Literaturwert 50 (KWF 1997); mit Wurzelschnitt 10–15 % weniger"
+ },
+ {
+  "id": "ve-pfl-gemessen-buche",
+  "groesse": "Gemessene Pflanzleistung Buche",
+  "wert": 60,
+  "einheit": "Pflanzen/Std.",
+  "bezugsjahr": 2015,
+  "geltung": "Bayern",
+  "quelle": "feist-2015-zeitstudien-pflanzung-pflege",
+  "fundstelle": "Tab. 1, S. 47",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-pfl-gemessen-tanne",
+  "groesse": "Gemessene Pflanzleistung Tanne",
+  "wert": 45,
+  "einheit": "Pflanzen/Std.",
+  "bezugsjahr": 2015,
+  "geltung": "Bayern",
+  "quelle": "feist-2015-zeitstudien-pflanzung-pflege",
+  "fundstelle": "Tab. 1, S. 47",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-pfl-gemessen-bergahorn",
+  "groesse": "Gemessene Pflanzleistung Bergahorn",
+  "wert": 35,
+  "einheit": "Pflanzen/Std.",
+  "bezugsjahr": 2015,
+  "geltung": "Bayern",
+  "quelle": "feist-2015-zeitstudien-pflanzung-pflege",
+  "fundstelle": "Tab. 1, S. 47",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-pfl-wurzelschnitt-abschlag",
+  "groesse": "Leistungsabschlag bei Pflanzung mit Wurzelschnitt",
+  "spanne": [
+   10,
+   15
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2015,
+  "geltung": "Bayern",
+  "quelle": "feist-2015-zeitstudien-pflanzung-pflege",
+  "fundstelle": "Tab. 1, S. 47",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-pfl-maschine",
+  "groesse": "Leistung Pflanzmaschine (Erstaufforstung, 2 Pflanzer)",
+  "wert": 922,
+  "spanne": [
+   600,
+   1200
+  ],
+  "einheit": "Pflanzen/Std.",
+  "bezugsjahr": 2015,
+  "geltung": "Bayern, eine Fläche 1,2 ha",
+  "quelle": "feist-2015-zeitstudien-pflanzung-pflege",
+  "fundstelle": "S. 46",
+  "status": "belegt",
+  "anmerkung": "600 bei 50 m, 1.200 bei 200 m Reihenlänge"
+ },
+ {
+  "id": "ve-saat-buche-eckern",
+  "groesse": "Keimfähige Bucheckern je ha bei Plätzesaat",
+  "wert": 112500,
+  "einheit": "Stück/ha",
+  "bezugsjahr": 1997,
+  "geltung": "Bayern (Freising, Landshut), Buche unter Fichtenschirm, Versuch 1997–2003",
+  "quelle": "ammer-elkateb-2008-buchensaat",
+  "fundstelle": "S. 39",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-saat-buche-pflanzen-7j",
+  "groesse": "Buchen je ha nach sieben Vegetationsperioden aus Saat",
+  "spanne": [
+   8350,
+   24750
+  ],
+  "einheit": "Stück/ha",
+  "bezugsjahr": 2003,
+  "geltung": "Bayern (Freising, Landshut), Buche unter Fichtenschirm, Versuch 1997–2003",
+  "quelle": "ammer-elkateb-2008-buchensaat",
+  "fundstelle": "S. 39",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-pfl-buche-ueberleben",
+  "groesse": "Überlebensrate gepflanzter Buchen (5.000/ha)",
+  "wert": 90,
+  "einheit": "Prozent",
+  "bezugsjahr": 2003,
+  "geltung": "Bayern (Freising, Landshut), Buche unter Fichtenschirm, Versuch 1997–2003",
+  "quelle": "ammer-elkateb-2008-buchensaat",
+  "fundstelle": "S. 39",
+  "status": "belegt",
+  "anmerkung": "über 90 %"
+ },
+ {
+  "id": "ve-saat-buche-einholalter",
+  "groesse": "Alter, in dem Saatbuchen die Höhe der 2/0-Pflanzung erreichen",
+  "spanne": [
+   7,
+   9
+  ],
+  "einheit": "Jahre",
+  "bezugsjahr": 2003,
+  "geltung": "Bayern (Freising, Landshut), Buche unter Fichtenschirm, Versuch 1997–2003",
+  "quelle": "ammer-elkateb-2008-buchensaat",
+  "fundstelle": "S. 39–40",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-foerderung-th-staebe",
+  "groesse": "Thüringer Förderpauschale Stäbe ≥ 1,20 m zur Markierung",
+  "wert": 0.6,
+  "einheit": "€/Stück",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen, Richtlinie 2025",
+  "quelle": "tmuenf-2025-frl-forst",
+  "fundstelle": "Anlage 1, S. 30",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-foerderung-th-einzelschutz-120-150",
+  "groesse": "Thüringer Förderpauschale Einzelschutz 120–150 cm",
+  "wert": 3.5,
+  "einheit": "€/Stück",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen, Richtlinie 2025",
+  "quelle": "tmuenf-2025-frl-forst",
+  "fundstelle": "Anlage 1, S. 31",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-foerderung-th-einzelschutz-ab-180",
+  "groesse": "Thüringer Förderpauschale Einzelschutz ab 180 cm",
+  "wert": 4.5,
+  "einheit": "€/Stück",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen, Richtlinie 2025",
+  "quelle": "tmuenf-2025-frl-forst",
+  "fundstelle": "Anlage 1, S. 31",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-foerderung-th-erschliessungsgrad-max",
+  "groesse": "Förderfähiger maximaler Erschließungsgrad Wegebau",
+  "wert": 35,
+  "einheit": "lfm/ha",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen, Richtlinie 2025",
+  "quelle": "tmuenf-2025-frl-forst",
+  "fundstelle": "B 4.2, S. 7",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-jp-zeitbedarf",
+  "groesse": "Zeitbedarf Jungbestandspflege mit leichter Motorsäge",
+  "wert": 27,
+  "spanne": [
+   17,
+   41
+  ],
+  "einheit": "Std./ha",
+  "bezugsjahr": 2015,
+  "geltung": "Bayern, 20 Probeflächen",
+  "quelle": "feist-2015-zeitstudien-pflanzung-pflege",
+  "fundstelle": "S. 45",
+  "status": "belegt",
+  "anmerkung": "unter 8 m Höhe 24, über 8 m 30 Std./ha"
+ },
+ {
+  "id": "ve-ast-zeit-bis-2-5m",
+  "groesse": "Zeitbedarf Ästung Nadelholz bis 2,5 m",
+  "spanne": [
+   3,
+   6
+  ],
+  "einheit": "min je Baum",
+  "bezugsjahr": 2003,
+  "geltung": "Baden-Württemberg, Grobplanung",
+  "quelle": "fva-2003-merkblatt-20-wertaestung",
+  "fundstelle": "Abschn. 6",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-ast-zeit-0-5m",
+  "groesse": "Zeitbedarf Ästung Nadelholz 0–5 m",
+  "spanne": [
+   8,
+   15
+  ],
+  "einheit": "min je Baum",
+  "bezugsjahr": 2003,
+  "geltung": "Baden-Württemberg, Grobplanung",
+  "quelle": "fva-2003-merkblatt-20-wertaestung",
+  "fundstelle": "Abschn. 6",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-ast-zeit-5-10m",
+  "groesse": "Zeitbedarf Ästung Nadelholz 5–10 m",
+  "spanne": [
+   15,
+   22
+  ],
+  "einheit": "min je Baum",
+  "bezugsjahr": 2003,
+  "geltung": "Baden-Württemberg, Grobplanung",
+  "quelle": "fva-2003-merkblatt-20-wertaestung",
+  "fundstelle": "Abschn. 6",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-ast-zeit-ueber-10m",
+  "groesse": "Zeitbedarf Ästung Nadelholz über 10 m",
+  "spanne": [
+   25,
+   34
+  ],
+  "einheit": "min je Baum",
+  "bezugsjahr": 2003,
+  "geltung": "Baden-Württemberg, Grobplanung",
+  "quelle": "fva-2003-merkblatt-20-wertaestung",
+  "fundstelle": "Abschn. 6",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-ast-gruenast-max",
+  "groesse": "Maximale Stärke zu entfernender Grünäste",
+  "wert": 3,
+  "einheit": "cm",
+  "bezugsjahr": 2003,
+  "geltung": "Baden-Württemberg",
+  "quelle": "fva-2003-merkblatt-20-wertaestung",
+  "fundstelle": "Abschn. 2",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-ast-gruene-krone-min",
+  "groesse": "Mindestanteil grüner Krone nach der Ästung",
+  "spanne": [
+   40,
+   50
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2003,
+  "geltung": "Baden-Württemberg",
+  "quelle": "fva-2003-merkblatt-20-wertaestung",
+  "fundstelle": "Abschn. 2",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-ast-baumzahl-fichte",
+  "groesse": "Ästungsbäume je ha Fichte",
+  "spanne": [
+   150,
+   250
+  ],
+  "einheit": "Bäume/ha",
+  "bezugsjahr": 2003,
+  "geltung": "Baden-Württemberg",
+  "quelle": "fva-2003-merkblatt-20-wertaestung",
+  "fundstelle": "Abschn. 5",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-ast-baumzahl-douglasie",
+  "groesse": "Ästungsbäume je ha Douglasie",
+  "spanne": [
+   100,
+   150
+  ],
+  "einheit": "Bäume/ha",
+  "bezugsjahr": 2003,
+  "geltung": "Baden-Württemberg",
+  "quelle": "fva-2003-merkblatt-20-wertaestung",
+  "fundstelle": "Abschn. 5",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-ast-baumzahl-eiche",
+  "groesse": "Ästungsbäume je ha Eiche",
+  "spanne": [
+   70,
+   90
+  ],
+  "einheit": "Bäume/ha",
+  "bezugsjahr": 2003,
+  "geltung": "Baden-Württemberg",
+  "quelle": "fva-2003-merkblatt-20-wertaestung",
+  "fundstelle": "Abschn. 5",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-ast-baumzahl-edellaubholz",
+  "groesse": "Ästungsbäume je ha Esche/Ahorn, Kirsche, Nuss",
+  "spanne": [
+   60,
+   80
+  ],
+  "einheit": "Bäume/ha",
+  "bezugsjahr": 2003,
+  "geltung": "Baden-Württemberg",
+  "quelle": "fva-2003-merkblatt-20-wertaestung",
+  "fundstelle": "Abschn. 5",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-ast-laubholz-hoehe",
+  "groesse": "Astungshöhe Laubholz in einem Durchgang",
+  "spanne": [
+   6,
+   7
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2020,
+  "geltung": "Bayern",
+  "quelle": "lwf-2020-merkblatt-43-laubholzastung",
+  "fundstelle": "S. 1–2",
+  "status": "belegt",
+  "anmerkung": "bei ca. 15 cm BHD (Fenster 14–18 cm)"
+ },
+ {
+  "id": "ve-ast-birke-zeit",
+  "groesse": "Gesamtarbeitszeit Birkenästung bis 4,95 m",
+  "wert": 9.9,
+  "einheit": "min je Baum",
+  "bezugsjahr": 2013,
+  "geltung": "Baden-Württemberg, 149 Birken",
+  "quelle": "gregory-2013-kosten-birkenaestung",
+  "fundstelle": "Abschnitt Ergebnisse",
+  "status": "belegt",
+  "anmerkung": "Zeiten an Lehrlingen im 2. Ausbildungsjahr gemessen; laut Autoren mit voll ausgebildeten Forstwirten geringerer Zeitbedarf zu erwarten"
+ },
+ {
+  "id": "ve-ast-birke-kosten",
+  "groesse": "Kosten Birkenästung bis 4,95 m (Forstwirte, Tarif öffentlicher Dienst)",
+  "wert": 5.18,
+  "spanne": [
+   4.42,
+   5.68
+  ],
+  "einheit": "€ je Baum",
+  "bezugsjahr": 2013,
+  "geltung": "Baden-Württemberg",
+  "quelle": "gregory-2013-kosten-birkenaestung",
+  "fundstelle": "Abschnitt Kosten",
+  "status": "belegt",
+  "anmerkung": "Zeiten an Lehrlingen im 2. Ausbildungsjahr gemessen; laut Autoren mit voll ausgebildeten Forstwirten geringerer Zeitbedarf zu erwarten; Kosten mit Forstwirt-Tarif berechnet"
+ },
+ {
+  "id": "ve-weg-dichte-sachsen",
+  "groesse": "Dichte der Holzabfuhrwege, alle Eigentumsarten",
+  "wert": 20,
+  "einheit": "m/ha",
+  "bezugsjahr": 2008,
+  "geltung": "Sachsen, Kartierung 2008",
+  "quelle": "schmidt-2016-forstlicher-wegebau-sachsen",
+  "fundstelle": "S. 1",
+  "status": "belegt",
+  "anmerkung": "Privatwald etwa 8 m/ha"
+ },
+ {
+  "id": "ve-weg-dichte-privatwald-sachsen",
+  "groesse": "Dichte der Holzabfuhrwege im Privatwald",
+  "wert": 8,
+  "einheit": "m/ha",
+  "bezugsjahr": 2008,
+  "geltung": "Sachsen",
+  "quelle": "schmidt-2016-forstlicher-wegebau-sachsen",
+  "fundstelle": "S. 1",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-weg-aufbau-kosten-m2",
+  "groesse": "Kosten Wegeaufbau je m² bei 10 / 20 / 30 cm Schichtstärke",
+  "spanne": [
+   5,
+   15
+  ],
+  "einheit": "€/m²",
+  "bezugsjahr": 2016,
+  "geltung": "Sachsen, Kalkulationshilfe",
+  "quelle": "schmidt-2016-forstlicher-wegebau-sachsen",
+  "fundstelle": "S. 2",
+  "status": "belegt",
+  "anmerkung": "ohne Durchlässe"
+ },
+ {
+  "id": "ve-weg-neubau-kalkulation",
+  "groesse": "Neubaukosten Holzabfuhrweg nach Kalkulationshilfe (3,5 m Breite, 10–20 cm Aufbau)",
+  "spanne": [
+   17.5,
+   35
+  ],
+  "einheit": "€/lfm",
+  "bezugsjahr": 2016,
+  "geltung": "Sachsen",
+  "quelle": "schmidt-2016-forstlicher-wegebau-sachsen",
+  "fundstelle": "S. 2",
+  "status": "umstritten",
+  "anmerkung": "Kalkulationshilfe umfasst die Bauschritte 1–5 (Planum, Graben, Tragfähigkeitsprüfung, Schichtaufbau, Anschlüsse) ohne Durchlassrohre; 17,50 bei 10 cm, 35 bei 20 cm Aufbau; 2022 werden 60–100 €/lfm genannt"
+ },
+ {
+  "id": "ve-weg-neubau-praxis",
+  "groesse": "Neubaukosten Holzabfuhrweg „keine Seltenheit“",
+  "spanne": [
+   60,
+   100
+  ],
+  "einheit": "€/lfm",
+  "bezugsjahr": 2022,
+  "geltung": "Sachsen",
+  "quelle": "helbig-2022-pflege-holzabfuhrwege",
+  "fundstelle": "S. 2",
+  "status": "umstritten"
+ },
+ {
+  "id": "ve-weg-pflege-ueberfahrt",
+  "groesse": "Kosten Wegepflege mit Wegepflegegerät je Überfahrt (dreimal jährlich)",
+  "wert": 0.03,
+  "einheit": "€/lfm",
+  "bezugsjahr": 2016,
+  "geltung": "Sachsen",
+  "quelle": "schmidt-2016-forstlicher-wegebau-sachsen",
+  "fundstelle": "S. 2",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-weg-pflege-3jahre",
+  "groesse": "Kosten aufwendiger Wegepflege alle drei Jahre (Bankett, Profil)",
+  "wert": 1.5,
+  "einheit": "€/lfm",
+  "bezugsjahr": 2016,
+  "geltung": "Sachsen",
+  "quelle": "schmidt-2016-forstlicher-wegebau-sachsen",
+  "fundstelle": "S. 2",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-weg-pflege-regelmaessig",
+  "groesse": "Kosten regelmäßiger Wegepflege",
+  "spanne": [
+   0.5,
+   1.0
+  ],
+  "einheit": "€/lfm",
+  "bezugsjahr": 2022,
+  "geltung": "Sachsen",
+  "quelle": "helbig-2022-pflege-holzabfuhrwege",
+  "fundstelle": "S. 2",
+  "status": "belegt",
+  "anmerkung": "Zeitbezug in der Quelle nicht angegeben"
+ },
+ {
+  "id": "ve-weg-durchlass-abstand",
+  "groesse": "Abstand der Durchlässe",
+  "spanne": [
+   200,
+   300
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2022,
+  "geltung": "Sachsen",
+  "quelle": "helbig-2022-pflege-holzabfuhrwege",
+  "fundstelle": "S. 1",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-weg-graben-intervall",
+  "groesse": "Intervall der Grabenwiederherstellung",
+  "spanne": [
+   3,
+   5
+  ],
+  "einheit": "Jahre",
+  "bezugsjahr": 2022,
+  "geltung": "Sachsen",
+  "quelle": "helbig-2022-pflege-holzabfuhrwege",
+  "fundstelle": "S. 1",
+  "status": "belegt"
+ },
+ {
+  "id": "ve-weg-reparatur-ohne-pflege",
+  "groesse": "Zeit bis zur teuren Reparatur bei vernachlässigter Pflege",
+  "wert": 10,
+  "einheit": "Jahre",
+  "bezugsjahr": 2016,
+  "geltung": "Sachsen",
+  "quelle": "schmidt-2016-forstlicher-wegebau-sachsen",
+  "fundstelle": "S. 2",
+  "status": "schaetzung"
+ }
+]

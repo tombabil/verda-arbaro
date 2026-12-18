@@ -1,0 +1,74 @@
+---
+titel: Holzsortimente, Güte- und Stärkeklassen nach der Rahmenvereinbarung für den Rohholzhandel (RVR)
+thema: oekonomie
+status: belegt
+stand: 2026-12-18
+geltung: Deutschland, RVR 5. Auflage (Stand 1.12.2023)
+quellen: [dfwr-dhwr-2023-rvr, tmuenf-2025-frl-forst, lzw-st-2025-holzpreisstatistik]
+---
+
+# Holzsortierung nach RVR
+
+## Kurzfassung
+
+Holz wird in Deutschland nicht „pro Baum“, sondern nach Sortimenten verkauft: Stammholz für Sägewerke, Industrieholz für Papier- und Plattenwerke, Energieholz zum Verbrennen. Innerhalb des Stammholzes bestimmen Güteklasse (A bis D) und Stärkeklasse (Durchmesser) den Preis. Die Regeln dafür stehen in der Rahmenvereinbarung für den Rohholzhandel (RVR), einer Vereinbarung der Verbände von Forst- und Holzwirtschaft. Sie gilt nur, wenn sie im Kaufvertrag vereinbart ist, ist aber der übliche Standard [dfwr-dhwr-2023-rvr, S. 6–8]. Für Waldbesitzer zählt vor allem: Starke, astfreie Stämme guter Güte bringen ein Vielfaches des Preises von Industrie- oder Energieholz.
+
+## Grundlagen
+
+- Die RVR (in Kraft seit 1.1.2015) ersetzt die 2008 aufgehobene gesetzliche Handelsklassensortierung von 1969 [dfwr-dhwr-2023-rvr, S. 6–7].
+- **Mittendurchmesser:** Durchmesser in der Mitte des Stammstücks, ohne Rinde; nach ihm richtet sich die Stärkeklasse [dfwr-dhwr-2023-rvr, S. 14].
+- **Festmeter (Fm):** ein Kubikmeter fester Holzmasse. **Raummeter (Rm):** ein Kubikmeter geschichtetes Holz mit Luftzwischenräumen. **Schüttraummeter (SRm):** ein Kubikmeter lose geschüttete Hackschnitzel. **t atro:** Tonne absolut trockenes Holz [dfwr-dhwr-2023-rvr, S. 15].
+
+## Zahlen
+
+### Sortimente
+
+| Sortiment | Kürzel | Beschreibung | Fundstelle |
+|---|---|---|---|
+| Stammholz lang | ST | ganze Stämme | [dfwr-dhwr-2023-rvr, S. 10] |
+| Stammholzabschnitte | FL | bis 6 m | ebd. |
+| Industrieholz lang / kurz | IL / IS | über 3 m / 1–3 m | ebd. |
+| Energieholz lang / kurz | BL / BS | | ebd. |
+| Hackschnitzel | HS | Industrie- oder Energieholz | ebd. |
+
+### Güteklassen Stammholz
+
+A ausgezeichnet; B normal mit wenigen Merkmalen; C normal mit mehr oder stärkeren Merkmalen; D gerade noch als Stammholz verwendbar. Abschnitte der Klassen A und B müssen mindestens 3 m lang sein [dfwr-dhwr-2023-rvr, S. 11–12]. Industrieholz wird nach N (normal), F (fehlerhaft) und K (krank) unterschieden [dfwr-dhwr-2023-rvr, S. 42].
+
+### Stärkeklassen (Mittendurchmesser ohne Rinde)
+
+| Klasse | D0 | 1a | 1b | 2a | 2b | 3a | 3b | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| cm | bis 9 | 10–14 | 15–19 | 20–24 | 25–29 | 30–34 | 35–39 | 40–49 | 50–59 | 60–69 | 70–79 | ab 80 |
+
+[dfwr-dhwr-2023-rvr, S. 14, Tab. 3]
+
+### Umrechnungen
+
+- Raummeter mit Rinde in Fm o. R.: 1 m Stücklänge 0,70; 2 m 0,65; 3 m 0,60. Ohne Rinde 0,80 / 0,75 / 0,70 [dfwr-dhwr-2023-rvr, S. 16, Tab. 5].
+- 1 SRm Hackschnitzel = 0,4 Fm o. R. [dfwr-dhwr-2023-rvr, S. 16].
+- 1 t atro = Eiche 1,4; Buche 1,5; Fichte/Tanne 2,2; Kiefer 2,1; Douglasie 2,1; Lärche 1,8; Pappel 2,2 Fm o. R. [dfwr-dhwr-2023-rvr, S. 17, Tab. 6].
+- Die Thüringer Förderrichtlinie verwendet vereinfachte Faktoren: Raummeter × 0,7, Schüttraummeter × 0,4, t atro × 1,5 [tmuenf-2025-frl-forst, C 4.3, S. 10].
+
+### Was Güte und Stärke im Preis ausmachen (Beispiel Sachsen-Anhalt 2022–2024)
+
+Eiche B 4 erzielte 318 €/Fm, Eiche A 6 779 €/Fm, Eichen-Industrieholz 52 €/Fm; Fichte B 2b 95 €/Fm, Fichte D 2b 71 €/Fm, Fichten-Energieholz 21 €/Fm [lzw-st-2025-holzpreisstatistik, S. 1 und 3]. Der Wert für Eiche A 6 beruht auf nur 92 Fm Verkaufsmenge. Ausführlicher im Eintrag „Holzpreise“.
+
+## Streitpunkte
+
+- Der Umrechnungsfaktor für Buche (1 t atro = 1,5 Fm) soll laut RVR überarbeitet werden [dfwr-dhwr-2023-rvr, S. 17, Fußnote 4]. Das betrifft vor allem die Abrechnung von Industrie- und Energieholz nach Gewicht.
+- Die RVR ist ein Verbandsdokument der Marktparteien, kein Gesetz. Abweichende Vereinbarungen sind möglich [dfwr-dhwr-2023-rvr, S. 8].
+
+## Bedeutung für Waldbesitzer
+
+Ob ein Stamm als B oder C, als 3a oder 2b aufgenommen wird, kann den Erlös um 10–20 % verschieben (eigene Abschätzung aus den Preisen Sachsen-Anhalt, z. B. Fichte B 2b 95 gegenüber C 2b 81 €/Fm); bei Eiche kann es ein Vielfaches sein. Es lohnt sich, bei der Holzaufnahme dabei zu sein oder die Aufnahme prüfen zu lassen. Bei Brennholz im Raummeter ist zu beachten, dass ein Raummeter nur 0,6–0,8 Festmeter Holz enthält.
+
+## Bedeutung für die Simulation
+
+- Stärkeklassen und Umrechnungsfaktoren stehen in `wissen/zahlen/oekonomie.json` (ids `rvr-*`).
+- Eine einfache Sortierung im Spiel: Bäume unter 10 cm → Energieholz/Hackschnitzel; schwache Stämme und Kronenholz → Industrieholz; ab etwa 20–25 cm Mittendurchmesser → Stammholz mit Gütestufe nach Astigkeit und Schäden. Die Grenzen sind eine eigene Vereinfachung, keine RVR-Regel.
+
+## Offene Fragen
+
+- Die baumartenspezifischen Sortiermerkmale (Anlagen III-a bis III-f) wurden nicht ausgewertet.
+- Wie häufig in Thüringen nach RVR gemessen wird (Werksvermessung, Fixlängen), ist nicht belegt.
