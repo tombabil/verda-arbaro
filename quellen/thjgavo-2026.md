@@ -1,0 +1,34 @@
+---
+id: thjgavo-2026
+titel: Verordnung zur Ausführung des Thüringer Jagdgesetzes (ThJGAVO) vom 7. April 2006, zuletzt geändert durch Art. 8 G v. 6.7.2026 (GVBl. S. 150, 155)
+autoren: Freistaat Thüringen (Verordnungsgeber)
+jahr: 2026
+art: gesetz
+herausgeber: GVBl. 2006, S. 245; amtliches Portal landesrecht.thueringen.de (Gesamtausgabe, Stand der Abfrage 18.12.2026)
+url: https://landesrecht.thueringen.de/bsth/search?query=ThJGAVO
+abgerufen: 2026-12-18
+zugang: frei
+lizenz: gemeinfrei
+uebernahme: woertlich-erlaubt
+verlaesslichkeit: hoch
+---
+
+## Wofür die Quelle taugt
+
+Verfahrensregeln der Abschussplanung in Thüringen und die amtlichen Planungsannahmen für Zuwachs und Abschussgliederung. Die Zuwachsraten sind Rechengrößen der Verordnung, keine Messwerte.
+
+## Kernaussagen (eigene Worte)
+
+- § 11 Abs. 2: Abschusspläne für Rot-, Dam-, Muffel- und Rehwild in der Regel für drei Jagdjahre auf Formblättern; Anzeige bis 1. März des ersten Jahres bei der unteren Jagdbehörde (Landesforst, Bund, Nationalpark Hainich: oberste Jagdbehörde); Hegegemeinschaft kann Stellung nehmen.
+- § 11 Abs. 3–6: Bestätigung oder Festsetzung; Plan bindet auch Nachfolger; Ausfertigung bis 30. April; Erhöhung oder Mindestabschüsse bei Seuchen oder Wildschäden möglich.
+- § 12 Abs. 1: Jährlich ein Drittel des Dreijahresabschusses, im Einzeljahr ±30 % Abweichung; am Ende bis 10 % Übererfüllung bei weiblichem Wild und Jungwild; Mindestpläne dürfen frei übererfüllt werden.
+- § 12 Abs. 2: Streckenliste, Eintrag beim Schalenwild binnen zwei Tagen, Abgabe quartalsweise.
+- § 17: Einschätzung des Frühjahrsbestands zum 1. April unter Berücksichtigung von Strecke und Vegetationszustand.
+- § 18 Abs. 2: Zuwachsraten bezogen auf den weiblichen Frühjahrsbestand: Rot-, Dam- und Muffelwild je 75 %, Rehwild 120 %; übliche Jungwildverluste bis zur Jagdzeit sind eingerechnet.
+- § 20: Richtwerte der Abschussgliederung, z. B. Rotwild 40 % Kälber, 15 % Schmaltiere, 25 % Alttiere, 12,5/2,5/5 % Hirsche der Klassen III/II/I; Damwild 40/10/25/15/7/3 %; Muffelwild 40/10/20/10/15/5 %; Rehwild 30 % Kitze, 15 % Schmalrehe, 20 % Ricken, 35 % Böcke.
+- § 21 Abs. 1–2 (geändert, gültig ab 24.07.2026): Außerhalb der Einstandsgebiete ist eine Bewirtschaftung von Rot-, Dam- und Muffelwild nicht erlaubt; Eigenjagdinhaber bzw. Jagdvorstände verantworten die Duldung. Abschuss dort ohne Zahl, männlich zu weiblich und Jungwild im Verhältnis 1 : 4; die untere Jagdbehörde kann abweichen.
+- § 14: Fütterung außerhalb der Notzeit unzulässig; Rotwild in Einstandsgebieten darf vom 16.1. bis 31.3. mit Zustimmung des Jagdvorstands bzw. Eigenjagdinhabers gefüttert werden.
+
+## Grenzen
+
+Lesefassung des Portals; die Gliederungsprozente in § 20 sind aus der Tabellenansicht übernommen. Die Muster-Formblätter (Anlagen) wurden nicht ausgewertet.

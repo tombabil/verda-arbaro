@@ -1,0 +1,59 @@
+---
+titel: Wildnisziel (2 %) und Waldziel (5 % natürliche Waldentwicklung) der Nationalen Biodiversitätsstrategie
+thema: rewilding
+status: belegt
+stand: 2026-12-18
+geltung: Deutschland
+quellen: [bundesregierung-2007-nbs, bundesregierung-2024-nbs-2030, naturstiftung-david-2026-jahresbericht-2025]
+---
+
+# Wildnisziel (2 %) und Waldziel (5 % NWE)
+
+## Kurzfassung
+
+Die Bundesregierung hat 2007 beschlossen, dass sich bis 2020 auf 2 % der Landesfläche Wildnis entwickeln soll und 5 % der Waldfläche einer natürlichen Waldentwicklung überlassen werden [bundesregierung-2007-nbs, S. 15, 17, 22]. Beide Ziele wurden bis 2020 verfehlt und in der NBS 2030 auf 2030 verschoben; der amtliche Stand liegt bei rund 0,6 % großflächiger Wildnis und rund 3,1 % gesicherter NWE-Waldfläche [bundesregierung-2024-nbs-2030, S. 23].
+
+## Grundlagen
+
+**NBS 2007.** Ziele [bundesregierung-2007-nbs]:
+
+- 2 % der Fläche Deutschlands mit ungestörter Naturentwicklung bis 2020 (S. 15; ausführlich B 1.3.1, S. 22). Damals umfassten Wildnisgebiete „deutlich weniger als 1 %“ der Landesfläche (S. 22).
+- 5 % der Waldfläche mit natürlicher Waldentwicklung bis 2020; Schutzgebiete und Flächen außerhalb zählen (B 1.2.1, S. 17).
+- 10 % der Waldfläche der öffentlichen Hand mit natürlicher Entwicklung bis 2020 (B 2.2, S. 24).
+
+**NBS 2030** (Kabinettsvorlage 18.12.2024) [bundesregierung-2024-nbs-2030]:
+
+- Ziel 2.4: bis 2030 mindestens 2 % der Fläche Deutschlands als großflächige Wildnisgebiete; zusammen mit kleineren Flächen sollen Prozessschutzflächen den überwiegenden Teil der streng geschützten Gebiete im Sinne der EU-Biodiversitätsstrategie bilden (S. 23).
+- Ziel 7.4 „NWE 5“: bis 2030 mindestens 5 % der Waldfläche Deutschlands bzw. 10 % der Waldfläche in öffentlichem Eigentum mit natürlicher Waldentwicklung, dauerhaft rechtlich gesichert (S. 30).
+
+## Zahlen
+
+| Größe | Wert | Bezug | Fundstelle |
+|---|---|---|---|
+| Ziel Wildnis | 2 % der Landesfläche | bis 2020 (alt), bis 2030 (neu) | [bundesregierung-2007-nbs, S. 22]; [bundesregierung-2024-nbs-2030, S. 23] |
+| Stand Wildnis (großflächig gesichert) | rund 0,6 % der Landesfläche | ohne Bezugsjahr, Dokument 2024 | [bundesregierung-2024-nbs-2030, S. 23] |
+| Stand Wildnis 2007 | „deutlich weniger als 1 %“ | 2007 | [bundesregierung-2007-nbs, S. 22] |
+| Ziel NWE Wald | 5 % der Waldfläche | bis 2020 bzw. 2030 | [bundesregierung-2007-nbs, S. 17]; [bundesregierung-2024-nbs-2030, S. 30] |
+| Ziel NWE öffentlicher Wald | 10 % | bis 2020 bzw. 2030 | [bundesregierung-2007-nbs, S. 24]; [bundesregierung-2024-nbs-2030, S. 30] |
+| Stand NWE (dauerhaft gesichert) | rund 3,1 % der Waldfläche | ohne Bezugsjahr, Dokument 2024 | [bundesregierung-2024-nbs-2030, S. 23] |
+| Ziel Biotopverbund | 15 % der Landesfläche | bis 2030 | [bundesregierung-2024-nbs-2030, S. 22] |
+
+Zur Größenordnung (eigene Rechnung, nicht aus den Quellen): Die Lücke zwischen 0,6 % und 2 % beträgt 1,4 Prozentpunkte der Landesfläche; die Landesfläche selbst wurde für diesen Eintrag nicht belegt.
+
+## Streitpunkte
+
+- Ob und wie schnell das 2-%-Ziel erreichbar ist, ist offen: Die NBS 2030 nennt das Potenzial für Gebiete über 1.000 ha selbst „begrenzt“ und lässt kleinere Flächen anrechnen [bundesregierung-2024-nbs-2030, S. 23].
+- Die Naturstiftung David (Verband, begleitet die Bundesförderung) berichtet für 2025 Haushaltskürzungen in Ländern und fehlende bundespolitische Schwerpunkte bei Wildnisentwicklung [naturstiftung-david-2026-jahresbericht-2025, PDF-S. 6].
+
+## Bedeutung für Waldbesitzer
+
+Das Ziel erzeugt Nachfrage nach geeigneten Flächen: Der Bund fördert Ankauf und Nutzungsverzicht (siehe [wildnisfonds](wildnisfonds.md)). Für öffentliche Waldbesitzer gilt das 10-%-Ziel als politische Vorgabe; private Eigentümer sind durch die Strategie selbst nicht verpflichtet (eigene Einordnung: die NBS ist eine Regierungsstrategie, kein Gesetz).
+
+## Bedeutung für die Simulation
+
+Zielwerte 2 % (Land) und 5 %/10 % (Wald) und Ausgangswerte 0,6 % bzw. 3,1 % können als exogene Politikgrößen dienen, die die Nachfrage nach Wildnisflächen und Förderbudgets steuern.
+
+## Offene Fragen
+
+- Bezugsjahr und Methode der Werte 0,6 % und 3,1 % (vermutlich BfN-Erhebungen) sind nicht angegeben.
+- Stand für Thüringen (Anteil Wildnis/NWE) noch zu recherchieren.

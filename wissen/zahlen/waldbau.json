@@ -1,0 +1,1835 @@
+[
+  {
+    "id": "waldbau-umtriebszeit-fichte-modell-by",
+    "groesse": "Umtriebszeit Fichte (Varianten ideal und real), Modellannahme",
+    "wert": 90,
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, betriebswirtschaftliches Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabellen Fichte ideal/real",
+    "status": "schaetzung",
+    "anmerkung": "Annahme für Modellrechnung, kein gemessener Durchschnitt"
+  },
+  {
+    "id": "waldbau-umtriebszeit-fichte-kurzumtrieb-modell-by",
+    "groesse": "Umtriebszeit Fichte Kurzumtrieb, Modellannahme",
+    "wert": 60,
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, betriebswirtschaftliches Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabelle Fichte Kurzumtrieb",
+    "status": "schaetzung",
+    "anmerkung": "Annahme für Modellrechnung, kein gemessener Durchschnitt"
+  },
+  {
+    "id": "waldbau-umtriebszeit-buche-modell-by",
+    "groesse": "Umtriebszeit Buche, Modellannahme",
+    "wert": 140,
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, betriebswirtschaftliches Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabelle Buche",
+    "status": "schaetzung",
+    "anmerkung": "Annahme für Modellrechnung, kein gemessener Durchschnitt"
+  },
+  {
+    "id": "waldbau-umtriebszeit-eiche-modell-by",
+    "groesse": "Umtriebszeit Eiche (mit und ohne Wertholz), Modellannahme",
+    "wert": 140,
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, betriebswirtschaftliches Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabellen Eiche",
+    "status": "schaetzung",
+    "anmerkung": "Annahme für Modellrechnung, kein gemessener Durchschnitt"
+  },
+  {
+    "id": "waldbau-umtriebszeit-douglasie-modell-by",
+    "groesse": "Umtriebszeit Douglasie, Modellannahme",
+    "wert": 90,
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, betriebswirtschaftliches Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabelle Douglasie",
+    "status": "schaetzung",
+    "anmerkung": "Annahme für Modellrechnung, kein gemessener Durchschnitt"
+  },
+  {
+    "id": "waldbau-umtriebszeit-edellaubholz-modell-by",
+    "groesse": "Umtriebszeit Edellaubholz (mit und ohne Wertholz), Modellannahme",
+    "wert": 80,
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, betriebswirtschaftliches Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabellen Edellaubholz",
+    "status": "schaetzung",
+    "anmerkung": "Annahme für Modellrechnung, kein gemessener Durchschnitt"
+  },
+  {
+    "id": "waldbau-umtriebszeit-wildobst-modell-by",
+    "groesse": "Umtriebszeit Wildobst, Modellannahme",
+    "wert": 60,
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, betriebswirtschaftliches Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabelle Wildobst",
+    "status": "schaetzung",
+    "anmerkung": "Annahme für Modellrechnung, kein gemessener Durchschnitt"
+  },
+  {
+    "id": "waldbau-umtriebszeit-birke-modell-by",
+    "groesse": "Umtriebszeit Birke (nur Naturverjüngung), Modellannahme",
+    "wert": 70,
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, betriebswirtschaftliches Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabelle Birke",
+    "status": "schaetzung",
+    "anmerkung": "Annahme für Modellrechnung, kein gemessener Durchschnitt"
+  },
+  {
+    "id": "waldbau-umtriebszeit-sukzession-modell-by",
+    "groesse": "Umtriebszeit Sukzession Fichte-Kiefer-Weichlaubholz, Modellannahme",
+    "wert": 60,
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, betriebswirtschaftliches Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabelle Sukzession",
+    "status": "schaetzung",
+    "anmerkung": "Annahme für Modellrechnung, kein gemessener Durchschnitt"
+  },
+  {
+    "id": "waldbau-umtriebszeit-tanne-modell-by",
+    "groesse": "Umtriebszeit Tanne, Modellannahme",
+    "wert": 120,
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, betriebswirtschaftliches Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabelle Tanne",
+    "status": "schaetzung",
+    "anmerkung": "Annahme für Modellrechnung, kein gemessener Durchschnitt"
+  },
+  {
+    "id": "waldbau-umtriebszeit-fichte-kalamitaet-modell-by",
+    "groesse": "Umtriebszeit Fichte bei Kalamität, Modellvarianten",
+    "spanne": [
+      40,
+      80
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, betriebswirtschaftliches Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabellen Fichte Kalamität",
+    "status": "schaetzung",
+    "anmerkung": "Varianten 80, 60 und 40 Jahre"
+  },
+  {
+    "id": "waldbau-umtriebszeit-buche-akl-hainich",
+    "groesse": "Umtriebszeit Buchen-Altersklassenwald",
+    "spanne": [
+      120,
+      160
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 677",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-alter-buche-bei-zielstaerke-60-he",
+    "groesse": "Mittleres Alter der Buche bei Erreichen von 60 cm, je nach Bonität (Höhe bei Zielstärke 39 bis 33 m)",
+    "spanne": [
+      110,
+      130
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 18, Tabelle Bonität",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-kulturkosten-buche-pflanzung-by",
+    "groesse": "Kulturkosten Buche Pflanzung (6.500 Pflanzen, Zaun 6.000 €/ha)",
+    "wert": 20000,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabelle Buche",
+    "status": "schaetzung"
+  },
+  {
+    "id": "waldbau-kulturkosten-buche-nv-by",
+    "groesse": "Kulturkosten Buche Naturverjüngung",
+    "wert": 3000,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabelle Buche",
+    "status": "schaetzung"
+  },
+  {
+    "id": "waldbau-kulturkosten-fichte-pflanzung-by",
+    "groesse": "Kulturkosten Fichte Pflanzung (2.000 Pflanzen)",
+    "wert": 5000,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabelle Fichte ideal",
+    "status": "schaetzung"
+  },
+  {
+    "id": "waldbau-kulturkosten-fichte-nv-by",
+    "groesse": "Kulturkosten Fichte Naturverjüngung (Stammzahlreduktion)",
+    "wert": 1500,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabelle Fichte ideal",
+    "status": "schaetzung"
+  },
+  {
+    "id": "waldbau-kulturkosten-douglasie-pflanzung-by",
+    "groesse": "Kulturkosten Douglasie Pflanzung (2.000 Pflanzen)",
+    "wert": 12000,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabelle Douglasie",
+    "status": "schaetzung"
+  },
+  {
+    "id": "waldbau-kulturkosten-douglasie-nv-by",
+    "groesse": "Kulturkosten Douglasie Naturverjüngung",
+    "wert": 4000,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabelle Douglasie",
+    "status": "schaetzung"
+  },
+  {
+    "id": "waldbau-kulturkosten-tanne-pflanzung-by",
+    "groesse": "Kulturkosten Tanne Pflanzung (2.000 Pflanzen)",
+    "wert": 16000,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabelle Tanne",
+    "status": "schaetzung"
+  },
+  {
+    "id": "waldbau-kulturkosten-tanne-nv-by",
+    "groesse": "Kulturkosten Tanne Naturverjüngung",
+    "wert": 2000,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabelle Tanne",
+    "status": "schaetzung"
+  },
+  {
+    "id": "waldbau-nutzungsmenge-fichte-umtrieb-by",
+    "groesse": "Gesamtnutzung Fichte über die Umtriebszeit (150 Jungdurchforstung, 150 Altdurchforstung, 600 Verjüngungsnutzung)",
+    "wert": 900,
+    "einheit": "Efm/ha",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabelle Fichte ideal",
+    "status": "schaetzung"
+  },
+  {
+    "id": "waldbau-nutzungsmenge-buche-umtrieb-by",
+    "groesse": "Gesamtnutzung Buche über die Umtriebszeit (50 + 300 + 650)",
+    "wert": 1000,
+    "einheit": "Efm/ha",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabelle Buche",
+    "status": "schaetzung"
+  },
+  {
+    "id": "waldbau-nutzungsmenge-douglasie-umtrieb-by",
+    "groesse": "Gesamtnutzung Douglasie über die Umtriebszeit",
+    "wert": 1100,
+    "einheit": "Efm/ha",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabelle Douglasie",
+    "status": "schaetzung"
+  },
+  {
+    "id": "waldbau-nutzungsmenge-tanne-umtrieb-by",
+    "groesse": "Gesamtnutzung Tanne über die Umtriebszeit",
+    "wert": 840,
+    "einheit": "Efm/ha",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabelle Tanne",
+    "status": "schaetzung"
+  },
+  {
+    "id": "waldbau-jahresbetrag-fichte-ideal-by",
+    "groesse": "Einnahmeüberschuss je Jahr Fichte ideal, Pflanzung bzw. Naturverjüngung",
+    "spanne": [
+      470,
+      510
+    ],
+    "einheit": "EUR/ha/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabelle Fichte ideal",
+    "status": "schaetzung",
+    "anmerkung": "ohne Verzinsung, Einnahmeüberschuss durch Umtriebszeit geteilt; keine Förderung angesetzt"
+  },
+  {
+    "id": "waldbau-jahresbetrag-buche-by",
+    "groesse": "Einnahmeüberschuss je Jahr Buche (Pflanzung nach Förderung und Naturverjüngung gleich)",
+    "wert": 310,
+    "einheit": "EUR/ha/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabelle Buche",
+    "status": "schaetzung",
+    "anmerkung": "ohne Verzinsung; Förderung eingerechnet (Pflanzung 18.400 €/ha, Naturverjüngung 1.200 €/ha); ohne Förderung wäre der Pflanzungswert deutlich niedriger"
+  },
+  {
+    "id": "waldbau-jahresbetrag-douglasie-by",
+    "groesse": "Einnahmeüberschuss je Jahr Douglasie, Pflanzung bzw. Naturverjüngung",
+    "spanne": [
+      680,
+      730
+    ],
+    "einheit": "EUR/ha/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabelle Douglasie",
+    "status": "schaetzung",
+    "anmerkung": "ohne Verzinsung; Förderung eingerechnet (Pflanzung 5.000 €/ha, Naturverjüngung 1.200 €/ha)"
+  },
+  {
+    "id": "waldbau-jahresbetrag-fichte-kalamitaet-60-by",
+    "groesse": "Einnahmeüberschuss je Jahr Fichte, Kalamitätsvariante 60 Jahre, Pflanzung bzw. Naturverjüngung",
+    "spanne": [
+      60,
+      120
+    ],
+    "einheit": "EUR/ha/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, Modell",
+    "quelle": "lwf-2020-rechengrundlagen-baumarten",
+    "fundstelle": "Tabelle Fichte Kalamität 60",
+    "status": "schaetzung"
+  },
+  {
+    "id": "waldbau-kosten-buchenkultur-he",
+    "groesse": "Kosten einer Buchenkultur im Rechenbeispiel (10.000 Pflanzen à 0,80 € plus Planung)",
+    "wert": 8250,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 12–13",
+    "status": "schaetzung"
+  },
+  {
+    "id": "waldbau-kosten-douglasienkultur-he",
+    "groesse": "Kosten einer Douglasienkultur im Rechenbeispiel",
+    "wert": 3550,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 12–13",
+    "status": "schaetzung"
+  },
+  {
+    "id": "waldbau-pflanzenzahl-eiche-he",
+    "groesse": "Pflanzenzahl Freiflächenkultur Eiche rein (2,5 × 0,5 m)",
+    "wert": 8000,
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 42–43, Abschnitt 3.4.1 Verjüngungsziele Laubbäume",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-pflanzenzahl-buche-he",
+    "groesse": "Pflanzenzahl Freiflächenkultur Buche rein (2 × 0,5 m)",
+    "wert": 10000,
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 42–43, Abschnitt 3.4.1 Verjüngungsziele Laubbäume",
+    "status": "belegt",
+    "anmerkung": "auf Optimalstandorten"
+  },
+  {
+    "id": "waldbau-pflanzenzahl-fichte-he",
+    "groesse": "Pflanzenzahl Freiflächenkultur Fichte rein (3 × 1,5 m oder 4 × 1,5 m)",
+    "spanne": [
+      1700,
+      2200
+    ],
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 44–45, Abschnitt 3.4.2 Verjüngungsziele Nadelbäume",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-pflanzenzahl-douglasie-he",
+    "groesse": "Pflanzenzahl Freiflächenkultur Douglasie rein (3 × 2 m oder 3 × 1,5 m)",
+    "spanne": [
+      1700,
+      2200
+    ],
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 44–45, Abschnitt 3.4.2 Verjüngungsziele Nadelbäume",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-voranbau-buche-pflanzenzahl-he",
+    "groesse": "Voranbau Buche (2 × 1 m) je ha bepflanzter Teilfläche",
+    "wert": 5000,
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 40–41",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-voranbau-douglasie-pflanzenzahl-he",
+    "groesse": "Voranbau Douglasie (etwa 3 × 2 m) je ha bepflanzter Teilfläche",
+    "wert": 1500,
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 40–41",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-umbau-mischbaumartenanteil-he",
+    "groesse": "Ziel-Anteil Mischbaumarten beim Umbau von Nadelholz-Reinbeständen (2–4 Gruppen/ha, Kreise etwa 30 m)",
+    "wert": 30,
+    "einheit": "Prozent",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 41",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-anreicherung-buchen-nv-anteil-he",
+    "groesse": "Ziel-Anteil Mischbaumarten bei Anreicherung reiner Buchen-Naturverjüngung (2–4 Gruppen/ha, je mindestens 0,1 ha)",
+    "wert": 20,
+    "einheit": "Prozent",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 41–42",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-fichten-nv-hoechststammzahl-th",
+    "groesse": "Höchststammzahl Fichte nach schematischer Reduktion dichter Naturverjüngung (bis 2 m Höhe)",
+    "wert": 1800,
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Landeswald",
+    "quelle": "arenhoevel-2017-fichte-thueringen",
+    "fundstelle": "S. 86",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-ueberschirmung-buche-nv-he",
+    "groesse": "Überschirmungszeitraum Buchen-Naturverjüngung",
+    "spanne": [
+      20,
+      40
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 36",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-verjuengungszeitraum-buche-by",
+    "groesse": "Verjüngungszeitraum Buche (bis zu)",
+    "wert": 50,
+    "einheit": "Jahre",
+    "bezugsjahr": 2014,
+    "geltung": "Bayern",
+    "quelle": "ruppert-2014-zielgerichtet-naturverjuengen",
+    "fundstelle": "S. 7",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-tanne-vorsprung-vor-freistellung-by",
+    "groesse": "Wuchsvorsprung der Tannenverjüngung vor stärkerem Auflichten",
+    "spanne": [
+      3,
+      4
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2014,
+    "geltung": "Bayern",
+    "quelle": "ruppert-2014-zielgerichtet-naturverjuengen",
+    "fundstelle": "S. 7",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-lochhieb-eiche-min-by",
+    "groesse": "Mindestgröße Lochhieb zur Eichenverjüngung",
+    "wert": 0.5,
+    "einheit": "ha",
+    "bezugsjahr": 2014,
+    "geltung": "Bayern",
+    "quelle": "ruppert-2014-zielgerichtet-naturverjuengen",
+    "fundstelle": "S. 7",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-schirmschlag-eiche-min-he",
+    "groesse": "Mindestfläche kurzfristiger Schirmschlag Eiche in Mastjahren",
+    "wert": 1,
+    "einheit": "ha",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 15–17",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-hiebsgroesse-max-fsc",
+    "groesse": "Höchstgröße Lochhiebe und schematische Verjüngungsverfahren in FSC-zertifizierten Betrieben",
+    "wert": 0.3,
+    "einheit": "ha",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen (FSC-Betriebe)",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 15–17",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-grossschirmschlag-eiche-min-bw",
+    "groesse": "Angestrebte Mindesthiebsfläche Eichen-Großschirmschlag",
+    "wert": 3,
+    "einheit": "ha",
+    "bezugsjahr": 2019,
+    "geltung": "Kraichgau, Baden-Württemberg",
+    "quelle": "roessler-2019-eichennaturverjuengung",
+    "fundstelle": "Abschnitt Großflächig vom Alt- zum Jungbestand",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-grossschirmschlag-eiche-dauer-bw",
+    "groesse": "Dauer vom ersten Hieb bis zur weitgehenden Räumung beim Eichen-Großschirmschlag",
+    "wert": 10,
+    "einheit": "Jahre",
+    "bezugsjahr": 2019,
+    "geltung": "Kraichgau, Baden-Württemberg",
+    "quelle": "roessler-2019-eichennaturverjuengung",
+    "fundstelle": "Abschnitt Großflächig vom Alt- zum Jungbestand",
+    "status": "belegt",
+    "anmerkung": "erste zwei Hiebe etwa die Hälfte des Vorrats"
+  },
+  {
+    "id": "waldbau-pflegephase-eiche-nv-bw",
+    "groesse": "Dauer der Pflegephase Eichennaturverjüngung",
+    "spanne": [
+      5,
+      7
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2019,
+    "geltung": "Kraichgau, Baden-Württemberg",
+    "quelle": "roessler-2019-eichennaturverjuengung",
+    "fundstelle": "Abschnitt Großflächig vom Alt- zum Jungbestand",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-kosten-eichen-nv-gesichert-bw",
+    "groesse": "Kosten gesicherte Eichennaturverjüngung bis Ende Pflegephase",
+    "wert": 14000,
+    "spanne": [
+      12180,
+      16240
+    ],
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2019,
+    "geltung": "Kraichgau, Baden-Württemberg",
+    "quelle": "roessler-2019-eichennaturverjuengung",
+    "fundstelle": "Abschnitt Kosten, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Mittelwert 14.000 €/ha; Spanne der Pflegephase nach Tab. 2 bei 29 €/h und 70–80 h je Jahr und ha"
+  },
+  {
+    "id": "waldbau-eichensaemlinge-ansamung-bw",
+    "groesse": "Eichensämlinge nach Ansamung",
+    "wert": 230000,
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2019,
+    "geltung": "Kraichgau, Baden-Württemberg",
+    "quelle": "roessler-2019-eichennaturverjuengung",
+    "fundstelle": "Abschnitt Entwicklung der Baumartenanteile",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-eichen-ende-ruhephase-bw",
+    "groesse": "Eichen am Ende der Ruhephase (Oberhöhe etwa 8 m)",
+    "wert": 8300,
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2019,
+    "geltung": "Kraichgau, Baden-Württemberg",
+    "quelle": "roessler-2019-eichennaturverjuengung",
+    "fundstelle": "Abschnitt Entwicklung der Baumartenanteile",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-kahlschlag-vorratsgrenze-th",
+    "groesse": "Vorratsgrenze, unter der eine Nutzung als Kahlschlag gilt",
+    "wert": 40,
+    "einheit": "Prozent des Ertragstafelvorrats",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen",
+    "quelle": "thuerwaldg-2020",
+    "fundstelle": "§ 24 Abs. 4 (Fassung ab 01.12.2019)",
+    "status": "belegt",
+    "anmerkung": "nicht amtliche Textfassung gelesen; keine Rechtsberatung"
+  },
+  {
+    "id": "waldbau-wiederbewaldungsfrist-th",
+    "groesse": "Frist zur Wiederaufforstung kahler oder stark verlichteter Flächen",
+    "wert": 6,
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen",
+    "quelle": "thuerwaldg-2020",
+    "fundstelle": "§ 23 Abs. 1",
+    "status": "belegt",
+    "anmerkung": "Naturverjüngung genügt"
+  },
+  {
+    "id": "waldbau-mindestalter-abtrieb-nadelholz-th",
+    "groesse": "Mindestalter, unter dem Nadelholzbestände nicht abgeholzt werden dürfen (mit Ausnahmen)",
+    "wert": 50,
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen",
+    "quelle": "thuerwaldg-2020",
+    "fundstelle": "§ 24 Abs. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-mindestalter-abtrieb-laubholz-th",
+    "groesse": "Mindestalter, unter dem Laubholzbestände nicht abgeholzt werden dürfen (mit Ausnahmen)",
+    "wert": 80,
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen",
+    "quelle": "thuerwaldg-2020",
+    "fundstelle": "§ 24 Abs. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-kahlschlag-entscheidungsfrist-th",
+    "groesse": "Frist der unteren Forstbehörde zur Entscheidung über Kahlschlagantrag",
+    "wert": 1,
+    "einheit": "Monate",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen",
+    "quelle": "thuerwaldg-2020",
+    "fundstelle": "§ 24 Abs. 5–7",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-kahlschlag-genehmigung-gueltigkeit-th",
+    "groesse": "Geltungsdauer einer Kahlschlaggenehmigung",
+    "wert": 2,
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen",
+    "quelle": "thuerwaldg-2020",
+    "fundstelle": "§ 24 Abs. 5–7",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-kahlschlag-flaeche-def-he",
+    "groesse": "Mindestfläche einer baumfreien Fläche für den Begriff Kahlschlag (Definition HessenForst)",
+    "wert": 1,
+    "einheit": "ha",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "Glossar S. 94–98",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-kahlschlag-flaeche-def-ch",
+    "groesse": "Mindestfläche Kahlschlag nach Arbeitsdefinition (Vorverjüngung unter 30 %)",
+    "wert": 0.5,
+    "einheit": "ha",
+    "bezugsjahr": 2006,
+    "geltung": "Schweiz",
+    "quelle": "vonwyl-2006-kahlschlag-schweiz",
+    "fundstelle": "Abschnitt Definition",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-kahlschlag-vertretbarer-anteil-ch",
+    "groesse": "Expertenschätzung: Waldfläche tieferer Lagen, auf der Kahlschläge vertretbar wären",
+    "spanne": [
+      10,
+      20
+    ],
+    "einheit": "Prozent",
+    "bezugsjahr": 2006,
+    "geltung": "Schweiz, tiefere Lagen",
+    "quelle": "vonwyl-2006-kahlschlag-schweiz",
+    "fundstelle": "Abschnitt Bilanz",
+    "status": "schaetzung"
+  },
+  {
+    "id": "waldbau-zielstaerke-eiche-he",
+    "groesse": "Zielstärke Eiche (BHD mit Rinde, ab)",
+    "wert": 70,
+    "einheit": "cm",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 15–17; Übersichtstabelle S. 100–101",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-zielstaerke-buche-he",
+    "groesse": "Zielstärke Buche (BHD mit Rinde, ab)",
+    "wert": 60,
+    "einheit": "cm",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 18–20",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-zielstaerke-ahorn-he",
+    "groesse": "Zielstärke Ahorn (BHD mit Rinde, ab)",
+    "wert": 55,
+    "einheit": "cm",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 21–22",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-zielstaerke-edellaubholz-he",
+    "groesse": "Zielstärke Esche, Kirsche, Erle (BHD mit Rinde, ab)",
+    "wert": 50,
+    "einheit": "cm",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 21–22",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-zielstaerke-birke-he",
+    "groesse": "Zielstärke Birke (BHD mit Rinde, ab)",
+    "wert": 40,
+    "einheit": "cm",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 23–24",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-zielstaerke-fichte-he",
+    "groesse": "Zielstärke Fichte (BHD mit Rinde, ab)",
+    "wert": 45,
+    "einheit": "cm",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 24–27",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-zielstaerke-douglasie-he",
+    "groesse": "Zielstärke Douglasie (BHD mit Rinde, ab)",
+    "wert": 70,
+    "einheit": "cm",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 28–30",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-zielstaerke-kiefer-wertholz-he",
+    "groesse": "Zielstärke Kiefer Wertholz (BHD mit Rinde, ab)",
+    "wert": 55,
+    "einheit": "cm",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 30–32",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-zielstaerke-kiefer-saegeholz-he",
+    "groesse": "Zielstärke Kiefer Sägeholz (BHD mit Rinde, ab)",
+    "wert": 45,
+    "einheit": "cm",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 30–32",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-zielstaerke-laerche-he",
+    "groesse": "Zielstärke Lärche (BHD mit Rinde, ab)",
+    "spanne": [
+      65,
+      70
+    ],
+    "einheit": "cm",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 32–34; Übersichtstabelle S. 100–101",
+    "status": "umstritten",
+    "anmerkung": "Text nennt 65 cm, Übersichtstabelle 70 cm"
+  },
+  {
+    "id": "waldbau-zielstaerke-buche-b-qualitaet-bw",
+    "groesse": "Zielstärke Buche, B-Qualität (FVA-Versuch Bu 241)",
+    "spanne": [
+      60,
+      65
+    ],
+    "einheit": "cm",
+    "bezugsjahr": 2023,
+    "geltung": "Baden-Württemberg",
+    "quelle": "fva-2023-ueberfuehrung-buche-bu241",
+    "fundstelle": "Informationsblatt; Versuchsprogramm Abschnitt II",
+    "status": "umstritten",
+    "anmerkung": "Informationsblatt 65 cm, Versuchsprogramm nach WET 60 cm (B+)"
+  },
+  {
+    "id": "waldbau-zielstaerke-buche-c-qualitaet-bw",
+    "groesse": "Zielstärke Buche, C-Qualität (FVA-Versuch Bu 241)",
+    "wert": 50,
+    "einheit": "cm",
+    "bezugsjahr": 2023,
+    "geltung": "Baden-Württemberg",
+    "quelle": "fva-2023-ueberfuehrung-buche-bu241",
+    "fundstelle": "Informationsblatt; Versuchsprogramm Abschnitt II",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-erntedurchmesser-buche-technisch",
+    "groesse": "Technischer Erntedurchmesser Buche in vielen Landesforstverwaltungen (auch Thüringen nach TMLNU 2004)",
+    "wert": 60,
+    "einheit": "cm",
+    "bezugsjahr": 2016,
+    "geltung": "Deutschland",
+    "quelle": "weller-2016-buchen-durchforstungskonzepte",
+    "fundstelle": "S. 108",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-rotkern-alter-buche",
+    "groesse": "Alter, ab dem das Rotkernrisiko der Buche deutlich steigt",
+    "wert": 120,
+    "einheit": "Jahre",
+    "bezugsjahr": 2016,
+    "geltung": "Deutschland",
+    "quelle": "weller-2016-buchen-durchforstungskonzepte",
+    "fundstelle": "S. 107–108",
+    "status": "belegt",
+    "anmerkung": "Durchmesserschwelle etwa 60 cm"
+  },
+  {
+    "id": "waldbau-ausreifen-max-fichte-douglasie-he",
+    "groesse": "Höchstzahl Bäume, die über die Zielstärke hinaus ausreifen dürfen (Fichte, Douglasie)",
+    "wert": 50,
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 26; S. 30",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-z-baum-zahl-eiche-he",
+    "groesse": "Z-Baum-Zahl Eiche",
+    "spanne": [
+      80,
+      120
+    ],
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 15–17; Übersichtstabelle S. 100–101",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-z-baum-abstand-eiche-he",
+    "groesse": "Z-Baum-Abstand Eiche",
+    "spanne": [
+      9,
+      11
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "Übersichtstabelle S. 100–101",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-z-baum-zahl-buche-he",
+    "groesse": "Z-Baum-Zahl Buche",
+    "spanne": [
+      60,
+      80
+    ],
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 18–19; Übersichtstabelle S. 100–101",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-z-baum-abstand-buche-he",
+    "groesse": "Z-Baum-Abstand Buche",
+    "spanne": [
+      9,
+      13
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "Übersichtstabelle S. 100–101",
+    "status": "belegt",
+    "anmerkung": "der Text S. 18 nennt etwa 12–14 m; Tabelle und Text weichen voneinander ab"
+  },
+  {
+    "id": "waldbau-z-baum-zahl-edellaubholz-he",
+    "groesse": "Z-Baum-Zahl Edellaubbäume",
+    "spanne": [
+      60,
+      80
+    ],
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 21–22; Übersichtstabelle S. 100–101",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-z-baum-abstand-edellaubholz-he",
+    "groesse": "Z-Baum-Abstand Edellaubbäume",
+    "spanne": [
+      9,
+      13
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "Übersichtstabelle S. 100–101",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-z-baum-zahl-birke-he",
+    "groesse": "Z-Baum-Zahl Birke",
+    "spanne": [
+      60,
+      80
+    ],
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 23–24; Übersichtstabelle S. 100–101",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-z-baum-abstand-birke-he",
+    "groesse": "Z-Baum-Abstand Birke",
+    "spanne": [
+      9,
+      13
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "Übersichtstabelle S. 100–101",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-z-baum-zahl-fichte-he",
+    "groesse": "Z-Baum-Zahl Fichte",
+    "spanne": [
+      150,
+      250
+    ],
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 24–25; Übersichtstabelle S. 100–101",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-z-baum-abstand-fichte-he",
+    "groesse": "Z-Baum-Abstand Fichte",
+    "spanne": [
+      6,
+      8
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "Übersichtstabelle S. 100–101",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-z-baum-zahl-douglasie-he",
+    "groesse": "Z-Baum-Zahl Douglasie",
+    "spanne": [
+      100,
+      120
+    ],
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 28–29; Übersichtstabelle S. 100–101",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-z-baum-abstand-douglasie-he",
+    "groesse": "Z-Baum-Abstand Douglasie",
+    "spanne": [
+      10,
+      11
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "Übersichtstabelle S. 100–101",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-z-baum-abstand-kiefer-he",
+    "groesse": "Z-Baum-Abstand Kiefer",
+    "spanne": [
+      8,
+      10
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "Übersichtstabelle S. 100–101",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-z-baum-abstand-laerche-he",
+    "groesse": "Z-Baum-Abstand Lärche",
+    "spanne": [
+      10,
+      11
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "Übersichtstabelle S. 100–101",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-z-baum-zahl-kiefer-he",
+    "groesse": "Z-Baum-Zahl Kiefer, Wertholz bzw. Sägeholz (höchstens)",
+    "spanne": [
+      100,
+      150
+    ],
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 30–32",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-z-baum-zahl-laerche-he",
+    "groesse": "Z-Baum-Zahl Lärche (höchstens)",
+    "spanne": [
+      80,
+      100
+    ],
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 32–34; Übersichtstabelle S. 100–101",
+    "status": "belegt",
+    "anmerkung": "Text: höchstens 100"
+  },
+  {
+    "id": "waldbau-eingriffe-auslese-je-jahrzehnt-he",
+    "groesse": "Eingriffe je Jahrzehnt im Auslesestadium (alle Hauptbaumarten)",
+    "spanne": [
+      2,
+      3
+    ],
+    "einheit": "Anzahl je 10 Jahre",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "Übersichtstabelle S. 100–101",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-bedraenger-erster-eingriff-buche-he",
+    "groesse": "Entnommene Bedränger je Z-Baum im ersten Eingriff, Buche",
+    "spanne": [
+      3,
+      5
+    ],
+    "einheit": "Stück",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 19; Übersichtstabelle S. 100–101",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-bedraenger-erster-eingriff-fichte-douglasie-he",
+    "groesse": "Entnommene Bedränger je Z-Baum im ersten Eingriff, Fichte und Douglasie",
+    "spanne": [
+      1,
+      2
+    ],
+    "einheit": "Stück",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 24–29; Übersichtstabelle S. 100–101",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-bedraenger-erster-eingriff-eiche-he",
+    "groesse": "Entnommene Bedränger je Z-Baum im ersten Eingriff, Eiche",
+    "spanne": [
+      1,
+      3
+    ],
+    "einheit": "Stück",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 15–17; Übersichtstabelle S. 100–101",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-rueckegassen-abstand-min-he",
+    "groesse": "Mindestabstand Rückegassen (vom Gassenrand), PEFC-Betriebe",
+    "wert": 20,
+    "einheit": "m",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, PEFC-zertifizierte Betriebe",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 8–9",
+    "status": "belegt",
+    "anmerkung": "FSC-Betriebe: 40 m angestrebt, im Differenzierungs- bis Ausreifungsstadium 20 m zulässig; Gassenbreite höchstens 4 m"
+  },
+  {
+    "id": "waldbau-qd-auslesebaeume-buche-max",
+    "groesse": "Höchstzahl Auslesebäume Buche auf Hochleistungsstandort nach QD-Strategie",
+    "wert": 40,
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2009,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "weller-2016-buchen-durchforstungskonzepte",
+    "fundstelle": "S. 108 (nach Landesforsten RLP 2009)",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-qd-auslesebaeume-versuch",
+    "groesse": "Auslesebäume in QD-Versuchsfeldern (Saarland 47, Bleicherode-Südharz und Lahnstein je 55)",
+    "spanne": [
+      47,
+      55
+    ],
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2016,
+    "geltung": "Buchenversuche RLP, Saarland, Thüringen",
+    "quelle": "weller-2016-buchen-durchforstungskonzepte",
+    "fundstelle": "S. 109",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-qd-abstand-auslesebaeume",
+    "groesse": "Mindestabstand zwischen Auslesebäumen nach QD (Vogelbeere bis Buche Spitzenstandort)",
+    "spanne": [
+      8,
+      16
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2009,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "landesforsten-rlp-2009-qd-strategie",
+    "fundstelle": "S. 14",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-qd-start-dimensionierung-buche",
+    "groesse": "Beginn der Dimensionierung Buche und Tanne nach QD",
+    "spanne": [
+      35,
+      40
+    ],
+    "einheit": "Jahre (Alter)",
+    "bezugsjahr": 2009,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "landesforsten-rlp-2009-qd-strategie",
+    "fundstelle": "S. 13",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-qd-start-dimensionierung-eiche-fichte",
+    "groesse": "Beginn der Dimensionierung Eiche, Fichte, Douglasie nach QD",
+    "spanne": [
+      25,
+      30
+    ],
+    "einheit": "Jahre (Alter)",
+    "bezugsjahr": 2009,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "landesforsten-rlp-2009-qd-strategie",
+    "fundstelle": "S. 13",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-radialzuwachs-faktor-qd",
+    "groesse": "Radialzuwachs der Z-Bäume bei QD-Lichtwuchsdurchforstung im Verhältnis zu undurchforstet",
+    "spanne": [
+      2.3,
+      2.6
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2016,
+    "geltung": "Buche, 3 Versuche",
+    "quelle": "weller-2016-buchen-durchforstungskonzepte",
+    "fundstelle": "S. 113–114, Abb. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-radialzuwachs-faktor-z-baum-adf",
+    "groesse": "Radialzuwachs der Z-Bäume bei Z-Baum-Auslesedurchforstung im Verhältnis zu undurchforstet",
+    "spanne": [
+      2.0,
+      2.3
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2016,
+    "geltung": "Buche, 3 Versuche",
+    "quelle": "weller-2016-buchen-durchforstungskonzepte",
+    "fundstelle": "S. 113–114, Abb. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-radialzuwachs-faktor-hdf-schwach",
+    "groesse": "Radialzuwachs der Z-Bäume bei schwacher Hochdurchforstung im Verhältnis zu undurchforstet",
+    "spanne": [
+      1.4,
+      1.7
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2016,
+    "geltung": "Buche, 3 Versuche",
+    "quelle": "weller-2016-buchen-durchforstungskonzepte",
+    "fundstelle": "S. 113–114, Abb. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-anteil-z-baeume-60cm-bonitaet35",
+    "groesse": "Anteil Z-Bäume, die unter QD-Behandlung bis Simulationsende 60 cm erreichen, Oberhöhenbonität 35 m",
+    "wert": 50,
+    "einheit": "Prozent",
+    "bezugsjahr": 2016,
+    "geltung": "Buche, u. a. Bleicherode-Südharz (Thüringen)",
+    "quelle": "weller-2016-buchen-durchforstungskonzepte",
+    "fundstelle": "S. 114–115",
+    "status": "umstritten",
+    "anmerkung": "Modellprojektion TreeGrOSS; QD-Konzept unterstellt 80 cm in 110–120 Jahren"
+  },
+  {
+    "id": "waldbau-eingriff-fichte-regel-th",
+    "groesse": "Eingriffsstärke Fichte, Regel nach Kyrill (2 bis 3 Eingriffe je Jahrzehnt)",
+    "spanne": [
+      50,
+      60
+    ],
+    "einheit": "fm/ha je Eingriff",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Landeswald",
+    "quelle": "arenhoevel-2017-fichte-thueringen",
+    "fundstelle": "S. 84",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-eingriff-fichte-max-th",
+    "groesse": "Höchste tolerierte Eingriffsstärke Fichte nach Kyrill",
+    "wert": 90,
+    "einheit": "fm/ha je Eingriff",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Landeswald",
+    "quelle": "arenhoevel-2017-fichte-thueringen",
+    "fundstelle": "S. 84",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-eingriff-fichte-labil-he",
+    "groesse": "Eingriffsstärke in labilen Fichtenbeständen (2–3 Eingriffe je Jahrzehnt)",
+    "spanne": [
+      40,
+      50
+    ],
+    "einheit": "Efm/ha je Eingriff",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 26",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-nutzung-fichte-labil-max-jahrzehnt-he",
+    "groesse": "Höchstnutzung labiler Fichte zu Beginn der Überführung",
+    "wert": 120,
+    "einheit": "Efm/ha je Jahrzehnt",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 28",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-nutzung-fichte-reife-max-jahrzehnt-he",
+    "groesse": "Mögliche Entnahme in stabiler Fichte im Reifestadium (auf 2–3 Eingriffe verteilt)",
+    "wert": 150,
+    "einheit": "Efm/ha je Jahrzehnt",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 26",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-vorrat-fichte-max-he",
+    "groesse": "Vorratshöhe Fichte, ab der kaum noch Vorratsaufbau erfolgen soll",
+    "wert": 600,
+    "einheit": "Vfm/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 26",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-vorrat-douglasie-max-he",
+    "groesse": "Vorratshöhe Douglasie, ab der (ab Alter 70) keine Vorratserhöhung mehr erfolgen soll",
+    "wert": 800,
+    "einheit": "Vfm/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 30",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-fichte-kronenprozent-min-he",
+    "groesse": "Mindest-Kronenprozent für Fichten-Z-Bäume",
+    "wert": 40,
+    "einheit": "Prozent",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 24–25",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-fichte-hd-max-he",
+    "groesse": "Höchster h/d-Wert für stabile Fichten (Z-Bäume)",
+    "wert": 80,
+    "einheit": "h/d (m/cm × 100)",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 24–25; Glossar",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-zufaellige-nutzung-anteil-th",
+    "groesse": "Anteil zufälliger Nutzungen am Gesamteinschlag (Mittel)",
+    "spanne": [
+      10,
+      20
+    ],
+    "einheit": "Prozent",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen",
+    "quelle": "arenhoevel-2017-fichte-thueringen",
+    "fundstelle": "S. 84",
+    "status": "belegt",
+    "anmerkung": "etwa alle fünf Jahre über 20 %"
+  },
+  {
+    "id": "waldbau-zwangsnutzung-anteil-ch",
+    "groesse": "Anteil Zwangsnutzungen an der jährlichen Nutzung 1993–2013",
+    "wert": 31,
+    "einheit": "Prozent",
+    "bezugsjahr": 2013,
+    "geltung": "Schweiz",
+    "quelle": "allgaier-2017-naturnaher-waldbau-klimawandel",
+    "fundstelle": "S. 1 (nach Huber 2017)",
+    "status": "belegt",
+    "anmerkung": "Mittel über den Zeitraum 1993–2013"
+  },
+  {
+    "id": "waldbau-ueberfuehrung-fichte-dauer-he",
+    "groesse": "Dauer kahlschlagfreie Überführung Fichte in die nächste Generation",
+    "spanne": [
+      20,
+      30
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen, standortgerechte Fichte",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 26",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-ueberfuehrung-fichte-beginn-he",
+    "groesse": "Beginn der kahlschlagfreien Überführung Fichte (ab Alter)",
+    "wert": 70,
+    "einheit": "Jahre",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 26",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-ueberfuehrung-fichte-nutzungsanteil-he",
+    "groesse": "Nutzung zu Beginn der Überführung Fichte, mindestens",
+    "wert": 80,
+    "einheit": "Prozent des laufenden Zuwachses",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hessenforst-2021-waldbaufibel",
+    "fundstelle": "S. 26",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-ueberfuehrung-buche-schnell-dauer-bw",
+    "groesse": "Zeit bis zur Nutzung aller Altbuchen bei unbeschränkter Zielstärkennutzung",
+    "spanne": [
+      10,
+      20
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2023,
+    "geltung": "Bammental, Baden-Württemberg",
+    "quelle": "fva-2023-ueberfuehrung-buche-bu241",
+    "fundstelle": "Informationsblatt, Erste Ergebnisse",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-ueberfuehrung-buche-gebremst-dauer-bw",
+    "groesse": "Überführungsdauer Buche bei Nutzung höchstens 30 % Vorrat je Jahrzehnt (mindestens)",
+    "wert": 40,
+    "einheit": "Jahre",
+    "bezugsjahr": 2023,
+    "geltung": "Bammental, Baden-Württemberg",
+    "quelle": "fva-2023-ueberfuehrung-buche-bu241",
+    "fundstelle": "Informationsblatt, Erste Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Zuwachs der Buchen etwa 12 fm/ha/Jahr"
+  },
+  {
+    "id": "waldbau-ueberfuehrung-buche-nutzungsgrenze-bw",
+    "groesse": "Nutzungsbremse Variante 2 FVA-Versuch",
+    "wert": 30,
+    "einheit": "Prozent des Vorrats je Jahrzehnt",
+    "bezugsjahr": 2023,
+    "geltung": "Bammental, Baden-Württemberg",
+    "quelle": "fva-2023-ueberfuehrung-buche-bu241",
+    "fundstelle": "Versuchsprogramm Abschnitt III",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-zuwachs-buche-bu241-bw",
+    "groesse": "Volumenzuwachs der Buchen auf Versuchsfläche Bu 241",
+    "wert": 12,
+    "einheit": "fm/ha/Jahr",
+    "bezugsjahr": 2023,
+    "geltung": "Bammental, Baden-Württemberg",
+    "quelle": "fva-2023-ueberfuehrung-buche-bu241",
+    "fundstelle": "Informationsblatt, Erste Ergebnisse",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-ueberfuehrung-eingriffe-praxis-ch",
+    "groesse": "Zahl der Eingriffe bis zum Dauerwald (Praxis-Faustregel ProSilva Schweiz, Abstand 5 Jahre)",
+    "spanne": [
+      6,
+      12
+    ],
+    "einheit": "Anzahl",
+    "bezugsjahr": 2015,
+    "geltung": "Schweiz",
+    "quelle": "hunziker-2015-dauerwald-ueben",
+    "fundstelle": "Abschnitt Theorie und Praxis",
+    "status": "schaetzung",
+    "anmerkung": "Praxiswissen aus Reportage, nicht gemessen; Eingriffe im Abstand von je 5 Jahren"
+  },
+  {
+    "id": "waldbau-ueberfuehrung-entnahme-grundflaeche-praxis-ch",
+    "groesse": "Entnahme je Eingriff bis zur Zielgrundfläche (Praxis-Faustregel ProSilva Schweiz)",
+    "spanne": [
+      20,
+      22
+    ],
+    "einheit": "Prozent der Grundfläche",
+    "bezugsjahr": 2015,
+    "geltung": "Schweiz",
+    "quelle": "hunziker-2015-dauerwald-ueben",
+    "fundstelle": "Abschnitt Theorie und Praxis",
+    "status": "schaetzung",
+    "anmerkung": "Praxiswissen aus Reportage"
+  },
+  {
+    "id": "waldbau-ueberfuehrung-gerust-schlankheit-max-ch",
+    "groesse": "Höchster Schlankheitsgrad (Höhe m / Durchmesser cm) von Gerüstbäumen bei Plenterüberführung",
+    "wert": 0.8,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2012,
+    "geltung": "Schweiz",
+    "quelle": "zingg-2012-ueberall-plentern",
+    "fundstelle": "Abschnitt Grundprinzipien für die Überführung",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-kronenprozent-dominante-plenterbaeume-ch",
+    "groesse": "Kronenprozent dominanter Bäume in Schweizer Plenterwäldern",
+    "wert": 66,
+    "spanne": [
+      55,
+      80
+    ],
+    "einheit": "Prozent",
+    "bezugsjahr": 2012,
+    "geltung": "Schweiz",
+    "quelle": "zingg-2012-ueberall-plentern",
+    "fundstelle": "Abschnitt Grundprinzipien für die Überführung",
+    "status": "belegt",
+    "anmerkung": "Mittel 66 %"
+  },
+  {
+    "id": "waldbau-plenterwald-anteil-ch",
+    "groesse": "Anteil stufiger, ungleichaltriger Wälder in der Schweiz (LFI)",
+    "wert": 10,
+    "einheit": "Prozent",
+    "bezugsjahr": 2012,
+    "geltung": "Schweiz",
+    "quelle": "zingg-2012-ueberall-plentern",
+    "fundstelle": "Einleitung",
+    "status": "belegt",
+    "anmerkung": "die Quelle spricht von stufigen und ungleichaltrigen Wäldern nach Landesforstinventar, nicht ausdrücklich von Plenterwald"
+  },
+  {
+    "id": "waldbau-eingriffsintervall-dauerwald-ch",
+    "groesse": "Wiederkehr der Eingriffe im Dauerwald",
+    "spanne": [
+      6,
+      12
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2017,
+    "geltung": "Schweiz",
+    "quelle": "allgaier-2017-naturnaher-waldbau-klimawandel",
+    "fundstelle": "S. 5",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-vorrat-dannecker-betrieb-2015",
+    "groesse": "Vorrat Dannecker-Plenterbetrieb 2015 (gesamt; plenterartiges Stratum knapp 600)",
+    "wert": 540,
+    "einheit": "Vfm/ha",
+    "bezugsjahr": 2015,
+    "geltung": "Schwäbisch-Fränkischer Wald, Baden-Württemberg",
+    "quelle": "sommerfeld-hein-2017-dannecker-plenterbetrieb",
+    "fundstelle": "Abschnitt Vorratsentwicklung",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-jungwuchs-anteil-stratum-a-dannecker",
+    "groesse": "Flächenanteil mit Jungwuchs im plenterartigen Stratum bei knapp 600 Vfm/ha",
+    "wert": 53,
+    "einheit": "Prozent der Holzbodenfläche des Stratums",
+    "bezugsjahr": 2015,
+    "geltung": "Schwäbisch-Fränkischer Wald",
+    "quelle": "sommerfeld-hein-2017-dannecker-plenterbetrieb",
+    "fundstelle": "Abschnitt Vorratsentwicklung",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-plenter-entnahme-baeume-je-eingriff-alpirsbach",
+    "groesse": "Mittlere Zahl je Eingriff entnommener Bäume unter 15 cm BHD (nicht verwertbar), Plenterwald Plw 5 Alpirsbach 1931–2001",
+    "wert": 10,
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2001,
+    "geltung": "Schwarzwald",
+    "quelle": "lenk-kenk-2007-sorten-risiken-plenterwald",
+    "fundstelle": "Abschnitt Sortenproduktion",
+    "status": "belegt",
+    "anmerkung": "Insgesamt wurden 1931–2001 bei 15 Aufnahmen 450 Bäume/ha (460 Vfm/ha) entnommen, davon 34 % unter 15 cm BHD; die 10 Bäume/ha gelten nur für diese dünnen Bäume. Über alle Durchmesser ergeben sich rechnerisch etwa 30 Bäume/ha je Eingriff (eigene Rechnung 450/15)."
+  },
+  {
+    "id": "waldbau-vorrat-wolfach-abgesenkt",
+    "groesse": "Vorrat nach starker Absenkung (von über 500 Vfm/ha, 1903–1926)",
+    "wert": 210,
+    "einheit": "Vfm/ha",
+    "bezugsjahr": 1926,
+    "geltung": "Schwarzwald, Plw 15/2 Wolfach",
+    "quelle": "lenk-kenk-2007-wachstum-plenterwald",
+    "fundstelle": "Abschnitt Vorrat und Volumenzuwachs",
+    "status": "belegt",
+    "anmerkung": "danach Zuwachsrückgang; Absenkung durch vier Hiebe 1903–1926"
+  },
+  {
+    "id": "waldbau-anw-habitat-totholz-anteil",
+    "groesse": "Ziel-Anteil Habitatbäume und Totholz am Vorrat im Dauerwaldzustand (ANW)",
+    "wert": 10,
+    "einheit": "Prozent des Vorrats",
+    "bezugsjahr": 2024,
+    "geltung": "ANW-Leitlinie Deutschland",
+    "quelle": "anw-2024-grundsaetze",
+    "fundstelle": "B.11, S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbandsziel, mindestens"
+  },
+  {
+    "id": "waldbau-dauerwald-vorratsgrenze-tab-modell",
+    "groesse": "Vorratsobergrenze Dauerwald in der TAB-Simulation (Welle et al. 2022)",
+    "wert": 400,
+    "einheit": "Vfm/ha",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland, fiktive Betriebe",
+    "quelle": "kehl-revermann-2024-tab-waldumbau",
+    "fundstelle": "S. 156, Tab. 5.2",
+    "status": "schaetzung"
+  },
+  {
+    "id": "waldbau-dauerwald-nutzung-zuwachs-tab-modell",
+    "groesse": "Nutzung in Prozent des Zuwachses, Dauerwald (Altersklassenwald fast 90 %) in der TAB-Simulation",
+    "wert": 80,
+    "einheit": "Prozent",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland, fiktive Betriebe",
+    "quelle": "kehl-revermann-2024-tab-waldumbau",
+    "fundstelle": "S. 156, Tab. 5.2",
+    "status": "schaetzung"
+  },
+  {
+    "id": "waldbau-umbaubedarf-fichte-de",
+    "groesse": "Fichtenwald mit dringendem Umbaubedarf (Thünen-Berechnung)",
+    "wert": 2200000,
+    "einheit": "ha",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland",
+    "quelle": "kehl-revermann-2024-tab-waldumbau",
+    "fundstelle": "S. 66 (nach Bolte et al. 2021b)",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-umbaubedarf-buche-de",
+    "groesse": "Buchenwald mit dringendem Umbaubedarf (Thünen-Berechnung)",
+    "wert": 620000,
+    "einheit": "ha",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland",
+    "quelle": "kehl-revermann-2024-tab-waldumbau",
+    "fundstelle": "S. 66 (nach Bolte et al. 2021b)",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-umbau-tatsaechlich-de",
+    "groesse": "Tatsächlich umgebaute Waldfläche je Jahr 2000–2017",
+    "wert": 22000,
+    "einheit": "ha/Jahr",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "kehl-revermann-2024-tab-waldumbau",
+    "fundstelle": "S. 66 (nach UBA 2019)",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-umbau-bedarf-jahr-de",
+    "groesse": "Nötige Umbaufläche je Jahr bis etwa 2050",
+    "wert": 100000,
+    "einheit": "ha/Jahr",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland",
+    "quelle": "kehl-revermann-2024-tab-waldumbau",
+    "fundstelle": "S. 66 (nach Spathelf 2022)",
+    "status": "schaetzung",
+    "anmerkung": "knapp 100.000 ha"
+  },
+  {
+    "id": "waldbau-baerenthoren-vorrat-1884",
+    "groesse": "Vorrat Kiefernbetrieb Bärenthoren bei Übernahme durch von Kalitsch",
+    "wert": 60,
+    "einheit": "m³/ha",
+    "bezugsjahr": 1884,
+    "geltung": "Bärenthoren, Sachsen-Anhalt",
+    "quelle": "pignatti-2012-baerenthoren",
+    "fundstelle": "Abschnitt Friedrich von Kalitsch e il Dauerwald",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-baerenthoren-zuwachs-1884",
+    "groesse": "Zuwachs Bärenthoren bei Übernahme",
+    "wert": 2,
+    "einheit": "m³/ha/Jahr",
+    "bezugsjahr": 1884,
+    "geltung": "Bärenthoren, Sachsen-Anhalt",
+    "quelle": "pignatti-2012-baerenthoren",
+    "fundstelle": "Abschnitt Friedrich von Kalitsch e il Dauerwald",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-baerenthoren-pflegeintervall",
+    "groesse": "Intervall der Pflegeeingriffe auf ganzer Fläche unter von Kalitsch",
+    "spanne": [
+      1,
+      3
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 1884,
+    "geltung": "Bärenthoren, Sachsen-Anhalt",
+    "quelle": "pignatti-2012-baerenthoren",
+    "fundstelle": "Abschnitt Friedrich von Kalitsch e il Dauerwald",
+    "status": "belegt",
+    "anmerkung": "gilt ab Übernahme durch von Kalitsch 1884"
+  },
+  {
+    "id": "waldbau-fichte-anteil-th-bwi3",
+    "groesse": "Fichtenanteil an der Waldfläche Thüringens",
+    "wert": 38.4,
+    "einheit": "Prozent",
+    "bezugsjahr": 2012,
+    "geltung": "Thüringen",
+    "quelle": "arenhoevel-2017-fichte-thueringen",
+    "fundstelle": "S. 81–82, Tab. 1 (BWI 3)",
+    "status": "belegt"
+  },
+  {
+    "id": "waldbau-fichte-hauptbaumart-flaeche-empfohlen-th",
+    "groesse": "Waldfläche, auf der Fichte künftig noch als Hauptbaumart empfohlen ist",
+    "wert": 18,
+    "einheit": "Prozent",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen",
+    "quelle": "arenhoevel-2017-fichte-thueringen",
+    "fundstelle": "S. 84–85",
+    "status": "belegt",
+    "anmerkung": "als Mischbaumart auf weiteren 20 %"
+  },
+  {
+    "id": "waldbau-zufaellige-nutzung-plenterwald-schwarzwald",
+    "groesse": "Jährliche zufällige Nutzung (Schadholz) auf den Plenterwald-Versuchsflächen",
+    "spanne": [
+      1.5,
+      2.0
+    ],
+    "einheit": "Efm/ha/Jahr",
+    "bezugsjahr": 2001,
+    "geltung": "Schwarzwald, sieben Plenterwaldversuche, 1950–2001",
+    "quelle": "lenk-kenk-2007-sorten-risiken-plenterwald",
+    "fundstelle": "Abschnitt Zufällige Nutzungen",
+    "status": "belegt",
+    "anmerkung": "21 % des Einschlagsvolumens waren zufällige Nutzungen (Sturm 9 %, Schnee 5 %, Sonstige 5 %, Dürrholz 2 %)"
+  },
+  {
+    "id": "waldbau-zufaellige-nutzung-altersklassenwald-schwarzwald",
+    "groesse": "Jährliche zufällige Nutzung (Schadholz) in den umliegenden Altersklassenwäldern",
+    "spanne": [
+      2.5,
+      3.0
+    ],
+    "einheit": "Efm/ha/Jahr",
+    "bezugsjahr": 2001,
+    "geltung": "Schwarzwald, Umgebung der Plenterwaldversuche, etwa 1950–2001",
+    "quelle": "lenk-kenk-2007-sorten-risiken-plenterwald",
+    "fundstelle": "Abschnitt Zufällige Nutzungen",
+    "status": "belegt",
+    "anmerkung": "Vergleichswerte der benachbarten Forstbezirke (Landesforstverwaltung BW 1953–2001); Hanewinkel (2004) nennt 3,0 Efm/ha/Jahr für vier Staatsforstbetriebe im Südschwarzwald 1925–2001"
+  }
+]

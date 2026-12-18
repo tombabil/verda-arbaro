@@ -1,0 +1,68 @@
+---
+titel: Waldfledermäuse – Bechsteinfledermaus und Mopsfledermaus
+thema: oekologie
+status: belegt
+stand: 2026-12-18
+geltung: Mitteleuropa; Bewertungsschwellen Bayern; Thüringen offen
+quellen: [lwf-lfu-2014-kartieranleitung-bechsteinfledermaus, lwf-lfu-2014-kartieranleitung-mopsfledermaus, weber-2010-fledermausmanagement-ffh, hmluv-2025-naturschutzleitlinie-staatswald, bmel-2021-aufnahmeanweisung-bwi2022]
+---
+
+# Waldfledermäuse – Bechsteinfledermaus und Mopsfledermaus
+
+## Kurzfassung
+
+Bechsteinfledermaus (*Myotis bechsteinii*) und Mopsfledermaus (*Barbastella barbastellus*) sind typische Waldfledermäuse und stehen in den Anhängen II und IV der FFH-Richtlinie (Fauna-Flora-Habitat-Richtlinie der EU). Die Bechsteinfledermaus ist die am stärksten an Wald gebundene heimische Art: Sie braucht alte, strukturreiche Laub- und Mischwälder mit vielen Baumhöhlen; ein guter Lebensraum hat über 9 Höhlenbäume je Hektar. Die Mopsfledermaus wohnt im Sommer vor allem hinter abstehender Rinde und in Spalten; ein guter Lebensraum hat über 6 solcher Spaltenquartierbäume je Hektar. Beide Arten wechseln häufig das Quartier und brauchen deshalb viele geeignete Bäume nahe beieinander.
+
+## Bechsteinfledermaus
+
+**Lebensweise.** Am stärksten waldgebunden von allen heimischen Fledermäusen; jagt langsam und niedrig und sammelt Insekten von Blättern und vom Boden ab; Sommerquartiere in Specht- und Fäulnishöhlen sowie Kästen, Winterquartiere in Höhlen, Stollen und Kellern [weber-2010-fledermausmanagement-ffh, S. 20].
+
+**Ansprüche (messbar)** [lwf-lfu-2014-kartieranleitung-bechsteinfledermaus, S. 1–2]:
+- Quartierhabitat: Altbestände über 100 Jahre bzw. über 45 cm BHD, keine reinen Kiefern- oder Fichtenbestände,
+- nicht zur Jagd genutzt: dichte Bestände meist unter 40 Jahren,
+- besonders gutes Jagdhabitat: mehrschichtige Laub- und Mischwälder mit über 30 % Laubholz und über 25 % zweischichtiger Fläche,
+- Wochenstubenverband (Gruppe von Weibchenkolonien, die Junge aufziehen): Teilkolonien meist höchstens 1.000 m voneinander, selten zusammen über 30 Weibchen; etwa 60–70 % der Weibchen bekommen ein Junges (nach Kerth 1998).
+
+**Bewertungsstufen Bayern** [lwf-lfu-2014-kartieranleitung-bechsteinfledermaus, S. 5]:
+
+| Merkmal | A | B | C |
+|---|---|---|---|
+| Anteil Quartierhabitat an der Waldfläche | über 40 % | 30–40 % | unter 30 % |
+| Höhlenbäume je ha | über 9 | 5–9 | unter 5 |
+| Anteil mehrschichtiger Laub- und Mischwälder am Jagdhabitat | über 75 % | 50–75 % | unter 50 % |
+| Wochenstubenverbände | über 1 je 1.000 ha, Kolonien über 30 Weibchen | 1 je 1.000–1.500 ha | 1 je über 1.500 ha, Kolonien meist höchstens 20 Tiere |
+
+**Erfahrungswerte.** In 45 bayerischen FFH-Gebieten fanden sich in 16 Wochenstuben, in 22 nur einzelne Männchen, in 7 keine Nachweise; bei Netzfängen 2009 war die Bechsteinfledermaus mit 69 von 174 Tieren die häufigste Art [weber-2010-fledermausmanagement-ffh, S. 21–22].
+
+## Mopsfledermaus
+
+**Ansprüche (messbar)** [lwf-lfu-2014-kartieranleitung-mopsfledermaus, S. 1, 3, 5]:
+- Quartierbäume: lebende oder tote Bäume mit abstehender Rinde, Druckzwieseln oder anderen Rissen (S. 3),
+- Sommer- und Wochenstubenquartiere werden über Flachkästen erfasst, die Spaltenquartiere nachbilden,
+- dichte Bestände unter etwa 40 Jahren werden nicht bejagt; Blößen unter 1 ha zählen zum Jagdhabitat,
+- Quartierangebot: Bäume mit Spaltenquartieren über 6 (A), 4–6 (B), unter 4 (C) je ha,
+- Winter- und Schwarmquartiere: A über 10 Tiere.
+
+Die BWI erfasst an stehendem Totholz, ob Rindentaschen über 500 cm² vorhanden sind [bmel-2021-aufnahmeanweisung-bwi2022, Abschn. 5.7.7, S. 85]. Dass dieses Merkmal Mopsfledermaus-Quartieren entspricht, ist eine eigene Einschätzung, keine Aussage der Quellen.
+
+## Schutzstatus
+
+- Beide Arten: Anhang II und IV der FFH-Richtlinie [lwf-lfu-2014-kartieranleitung-bechsteinfledermaus, S. 1; lwf-lfu-2014-kartieranleitung-mopsfledermaus, S. 1].
+- Hessischer Staatswald: Bäume mit Quartieren geschützter Arten sind obligatorische Habitatbäume; Habitatbaumgruppen sollen gezielt Wochenstubenquartiere sichern, etwa für die Mopsfledermaus [hmluv-2025-naturschutzleitlinie-staatswald, S. 50, 55].
+- Vorkommen und Rote-Liste-Status in Thüringen: nicht recherchiert.
+
+## Bedeutung für Waldbesitzer
+
+- Für die Bechsteinfledermaus zählen viele Höhlenbäume in alten Laubbeständen, für die Mopsfledermaus Bäume mit abstehender Rinde – oft frisch abgestorbene oder geschädigte Bäume.
+- Störungen an bekannten Quartierbäumen zwischen März und August sollten vermieden werden (hessische Regel für Spechthöhlen mit bekannten Vorkommen seltener Arten) [hmluv-2025-naturschutzleitlinie-staatswald, S. 51].
+
+## Bedeutung für die Simulation
+
+- Eigene Ableitung aus den bayerischen Bewertungsstufen (keine Vorkommensschwellen der Quelle): Bechsteinfledermaus plausibel, wenn über 30 % der Waldfläche Altholz über 100 Jahre (bzw. über 45 cm BHD) mit Laubholz und mindestens etwa 5 Höhlenbäume je ha; gute Population bei über 9 je ha.
+- Mopsfledermaus: über 4 Spaltenquartierbäume je ha als Untergrenze für eine gute Bewertung; Quelle für Spaltenquartiere ist auch Kalamitätstotholz mit Rindentaschen.
+- Dichte junge Bestände unter 40 Jahren zählen nicht als Jagdhabitat.
+
+## Offene Fragen
+
+- Nachweise und Wochenstuben in Thüringen (z. B. Hainich): nicht recherchiert.
+- Wie lange Rindentaschen an totem Holz bestehen bleiben: nicht belegt.

@@ -1,0 +1,1351 @@
+[
+  {
+    "id": "totholz-vorrat-de-2022",
+    "groesse": "Totholzvorrat im Wald, Mittelwert",
+    "wert": 29.4,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland",
+    "quelle": "bauhus-2024-einordnung-bwi-2022",
+    "fundstelle": "S. 5–6",
+    "status": "belegt",
+    "anmerkung": "BWI 2022; ab 10 cm Durchmesser, ohne Kronentotholz an lebenden Bäumen"
+  },
+  {
+    "id": "totholz-zunahme-de-2012-2022",
+    "groesse": "Zunahme des Totholzvorrats 2012–2022",
+    "wert": 48,
+    "einheit": "%",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland",
+    "quelle": "bauhus-2024-einordnung-bwi-2022",
+    "fundstelle": "S. 5–6",
+    "status": "belegt"
+  },
+  {
+    "id": "totholz-privatwald-de-2022",
+    "groesse": "Totholzvorrat Privatwald",
+    "wert": 25.2,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland",
+    "quelle": "bauhus-2024-einordnung-bwi-2022",
+    "fundstelle": "S. 20",
+    "status": "belegt"
+  },
+  {
+    "id": "totholz-kommunalwald-de-2022",
+    "groesse": "Totholzvorrat Kommunalwald",
+    "wert": 31.9,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland",
+    "quelle": "bauhus-2024-einordnung-bwi-2022",
+    "fundstelle": "S. 20",
+    "status": "belegt"
+  },
+  {
+    "id": "totholz-landeswald-de-2022",
+    "groesse": "Totholzvorrat Landeswald",
+    "wert": 35.8,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland",
+    "quelle": "bauhus-2024-einordnung-bwi-2022",
+    "fundstelle": "S. 20",
+    "status": "belegt"
+  },
+  {
+    "id": "totholz-vorrat-th-2022",
+    "groesse": "Totholzvorrat auf begehbarem Holzboden, Mittelwert",
+    "wert": 28.1,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "ffk-gotha-2024-bwi4-thueringen",
+    "fundstelle": "S. 7",
+    "status": "belegt",
+    "anmerkung": "BWI 4, Stichtag 1.10.2022; insgesamt 14,8 Mio. m³"
+  },
+  {
+    "id": "totholz-kohlenstoff-th-2022",
+    "groesse": "Kohlenstoffvorrat im Totholz",
+    "wert": 4,
+    "einheit": "t C/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "ffk-gotha-2024-bwi4-thueringen",
+    "fundstelle": "S. 7",
+    "status": "belegt"
+  },
+  {
+    "id": "totholz-nadel-th-2022",
+    "groesse": "Totholzvorrat Nadelbäume",
+    "wert": 20.5,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "ffk-gotha-2024-bwi4-thueringen",
+    "fundstelle": "S. 7",
+    "status": "belegt"
+  },
+  {
+    "id": "totholz-nadel-stehend-th-2022",
+    "groesse": "Totholzvorrat Nadelbäume stehend",
+    "wert": 8.7,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "ffk-gotha-2024-bwi4-thueringen",
+    "fundstelle": "S. 7, Abb. 8",
+    "status": "belegt"
+  },
+  {
+    "id": "totholz-nadel-liegend-th-2022",
+    "groesse": "Totholzvorrat Nadelbäume liegend",
+    "wert": 6.4,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "ffk-gotha-2024-bwi4-thueringen",
+    "fundstelle": "S. 7, Abb. 8",
+    "status": "belegt"
+  },
+  {
+    "id": "totholz-nadel-wurzelstock-th-2022",
+    "groesse": "Totholzvorrat Nadelbäume Wurzelstöcke",
+    "wert": 5.4,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "ffk-gotha-2024-bwi4-thueringen",
+    "fundstelle": "S. 7, Abb. 8",
+    "status": "belegt"
+  },
+  {
+    "id": "totholz-laub-ohne-eiche-th-2022",
+    "groesse": "Totholzvorrat Laubbäume ohne Eiche",
+    "wert": 6.4,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "ffk-gotha-2024-bwi4-thueringen",
+    "fundstelle": "S. 7",
+    "status": "belegt",
+    "anmerkung": "stehend 2,3, liegend 2,9, Wurzelstock 1,2 (Abb. 8)"
+  },
+  {
+    "id": "totholz-eiche-th-2022",
+    "groesse": "Totholzvorrat Eiche",
+    "spanne": [
+      1.1,
+      1.2
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "ffk-gotha-2024-bwi4-thueringen",
+    "fundstelle": "S. 7",
+    "status": "umstritten",
+    "anmerkung": "Text 1,1; Summe der Abbildung und PEFC-Bericht 1,2; PEFC-Angabe auf S. 87"
+  },
+  {
+    "id": "totholz-zunahme-th-2012-2022",
+    "groesse": "Zunahme Totholzvorrat seit BWI 3",
+    "wert": 8.95,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "ffk-gotha-2024-bwi4-thueringen",
+    "fundstelle": "S. 8",
+    "status": "umstritten",
+    "anmerkung": "PEFC-Waldbericht 2025 nennt 8,1 m³/ha ausgehend von 20,0 m³/ha; PEFC-Angabe auf S. 88"
+  },
+  {
+    "id": "totholz-zunahme-nadel-stehend-th",
+    "groesse": "Zunahme stehendes Nadeltotholz 2012–2022",
+    "wert": 5.3,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "ffk-gotha-2024-bwi4-thueringen",
+    "fundstelle": "S. 8",
+    "status": "belegt"
+  },
+  {
+    "id": "totholz-privatwald-th-2022",
+    "groesse": "Totholzvorrat Privatwald",
+    "wert": 25.8,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "ffk-gotha-2024-bwi4-thueringen",
+    "fundstelle": "S. 8, Abb. 9",
+    "status": "belegt",
+    "anmerkung": "2012: 15,9"
+  },
+  {
+    "id": "totholz-koerperschaftswald-th-2022",
+    "groesse": "Totholzvorrat Körperschaftswald",
+    "wert": 25.3,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "ffk-gotha-2024-bwi4-thueringen",
+    "fundstelle": "S. 8, Abb. 9",
+    "status": "belegt",
+    "anmerkung": "2012: 21,1"
+  },
+  {
+    "id": "totholz-landeswald-th-2022",
+    "groesse": "Totholzvorrat Staatswald Land",
+    "wert": 31.6,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "ffk-gotha-2024-bwi4-thueringen",
+    "fundstelle": "S. 8, Abb. 9",
+    "status": "belegt",
+    "anmerkung": "2012: 22,5"
+  },
+  {
+    "id": "totholz-bundeswald-th-2022",
+    "groesse": "Totholzvorrat Staatswald Bund",
+    "wert": 34.6,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "ffk-gotha-2024-bwi4-thueringen",
+    "fundstelle": "S. 8, Abb. 9",
+    "status": "belegt",
+    "anmerkung": "2012: 16,1"
+  },
+  {
+    "id": "totholz-hessen-staatswald-bwi4",
+    "groesse": "Totholzvorrat (stehend und liegend) laut Naturschutzleitlinie",
+    "wert": 39.4,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Hessen (Staatswald, Bezugsfläche im Text nicht genannt)",
+    "quelle": "hmluv-2025-naturschutzleitlinie-staatswald",
+    "fundstelle": "S. 53",
+    "status": "belegt",
+    "anmerkung": "davon stehend 13,1 m³/ha; BWI 3: 25,5; BWI 2: 12,3; die Leitlinie bezeichnet die BWI 4 mit \"(2023)\", BWI 3 mit 2013, BWI 2 mit 2003; hier Stichjahr 2022 angesetzt"
+  },
+  {
+    "id": "totholz-hainich-altersklassenwald",
+    "groesse": "Totholz in Buchen-Altersklassenwald (Biodiversitäts-Exploratorien)",
+    "wert": 27.8,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Hainich-Dün, 17 Flächen à 1 ha",
+    "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
+    "fundstelle": "Materials and Methods",
+    "status": "belegt",
+    "anmerkung": "± 12,1; Bezugsjahr = Erscheinungsjahr, Aufnahmejahr in der Quelle"
+  },
+  {
+    "id": "totholz-hainich-plenterwald",
+    "groesse": "Totholz in Buchen-Plenterwald",
+    "wert": 17.7,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Hainich-Dün, 13 Flächen",
+    "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
+    "fundstelle": "Materials and Methods",
+    "status": "belegt",
+    "anmerkung": "± 8,2"
+  },
+  {
+    "id": "totholz-hainich-ungenutzt",
+    "groesse": "Totholz in seit 20–70 Jahren ungenutztem Buchenwald",
+    "wert": 21.6,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Nationalpark Hainich, 13 Flächen",
+    "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
+    "fundstelle": "Materials and Methods",
+    "status": "belegt",
+    "anmerkung": "± 13,5"
+  },
+  {
+    "id": "starkbaeume-hainich-altersklassenwald",
+    "groesse": "Bäume über 65 cm BHD im Altersklassenwald",
+    "wert": 4.5,
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Hainich-Dün",
+    "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
+    "fundstelle": "Materials and Methods",
+    "status": "belegt"
+  },
+  {
+    "id": "starkbaeume-hainich-plenterwald",
+    "groesse": "Bäume über 65 cm BHD im Plenterwald",
+    "wert": 17.9,
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Hainich-Dün",
+    "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
+    "fundstelle": "Materials and Methods",
+    "status": "belegt"
+  },
+  {
+    "id": "starkbaeume-hainich-ungenutzt",
+    "groesse": "Bäume über 65 cm BHD im ungenutzten Wald",
+    "wert": 20.2,
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Nationalpark Hainich",
+    "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
+    "fundstelle": "Materials and Methods",
+    "status": "belegt"
+  },
+  {
+    "id": "totholz-nwr-platte-2021",
+    "groesse": "Totholz im Naturwaldreservat Platte (über 40 Jahre ungenutzt)",
+    "wert": 111,
+    "spanne": [
+      47,
+      265
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Niederbayern, Eichen-Buchenwald",
+    "quelle": "blaschke-2022-nwr-platte-uholka",
+    "fundstelle": "S. 22",
+    "status": "belegt",
+    "anmerkung": "Spanne zwischen Probekreisen; 1992: 25 m³/ha; Abb. 5 auf S. 23 nennt für den Nordteil 110 m³/ha (46–264)"
+  },
+  {
+    "id": "totholz-urwald-uholka",
+    "groesse": "Totholz im Buchenurwald Uholka",
+    "wert": 110,
+    "spanne": [
+      27,
+      250
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2009,
+    "geltung": "Ukraine (Karpaten)",
+    "quelle": "blaschke-2022-nwr-platte-uholka",
+    "fundstelle": "S. 23, Abb. 5",
+    "status": "belegt",
+    "anmerkung": "nach Commarmot 2009; 13,1 % des Gesamtvorrats"
+  },
+  {
+    "id": "bwi-totholz-mindestdurchmesser",
+    "groesse": "Aufnahmeschwelle Totholz (Durchmesser am dickeren Ende)",
+    "wert": 10,
+    "einheit": "cm",
+    "bezugsjahr": 2021,
+    "geltung": "Bundeswaldinventur 2022",
+    "quelle": "bmel-2021-aufnahmeanweisung-bwi2022",
+    "fundstelle": "Abschn. 5.7.1, S. 82",
+    "status": "belegt"
+  },
+  {
+    "id": "bwi-wurzelstock-mindestdurchmesser",
+    "groesse": "Aufnahmeschwelle Wurzelstock (Schnittfläche)",
+    "wert": 20,
+    "einheit": "cm",
+    "bezugsjahr": 2021,
+    "geltung": "Bundeswaldinventur 2022",
+    "quelle": "bmel-2021-aufnahmeanweisung-bwi2022",
+    "fundstelle": "Abschn. 5.7.1, S. 82",
+    "status": "belegt"
+  },
+  {
+    "id": "bwi-totholz-probekreis",
+    "groesse": "Radius des Totholz-Probekreises",
+    "wert": 5,
+    "einheit": "m",
+    "bezugsjahr": 2021,
+    "geltung": "Bundeswaldinventur 2022",
+    "quelle": "bmel-2021-aufnahmeanweisung-bwi2022",
+    "fundstelle": "Abschn. 5.7.1, S. 82",
+    "status": "belegt"
+  },
+  {
+    "id": "bwi-zersetzungsgrade",
+    "groesse": "Zahl der Zersetzungsgrade",
+    "wert": 4,
+    "einheit": "Stufen",
+    "bezugsjahr": 2021,
+    "geltung": "Bundeswaldinventur 2022",
+    "quelle": "bmel-2021-aufnahmeanweisung-bwi2022",
+    "fundstelle": "Abschn. 5.7.6, S. 85",
+    "status": "belegt"
+  },
+  {
+    "id": "totholz-schwelle-tiefland-laubwald",
+    "groesse": "Spitzenbereich Totholz-Schwellenwerte Tiefland-Buchen-Eichenwald",
+    "spanne": [
+      30,
+      50
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2010,
+    "geltung": "Europa",
+    "quelle": "kraus-krumm-2013-integrative-ansaetze",
+    "fundstelle": "S. 94, Tab. 6 S. 95",
+    "status": "umstritten",
+    "anmerkung": "nach Müller & Bütler 2010; Menge vs. Vielfalt der Totholzformen umstritten"
+  },
+  {
+    "id": "totholz-schwelle-bergmischwald",
+    "groesse": "Spitzenbereich Totholz-Schwellenwerte Bergmischwald",
+    "spanne": [
+      30,
+      40
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2010,
+    "geltung": "Europa",
+    "quelle": "kraus-krumm-2013-integrative-ansaetze",
+    "fundstelle": "S. 94, Tab. 6 S. 95",
+    "status": "umstritten",
+    "anmerkung": "nach Müller & Bütler 2010"
+  },
+  {
+    "id": "totholz-schwelle-boreal",
+    "groesse": "Spitzenbereich Totholz-Schwellenwerte boreale Nadelwälder",
+    "spanne": [
+      20,
+      30
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2010,
+    "geltung": "Europa",
+    "quelle": "kraus-krumm-2013-integrative-ansaetze",
+    "fundstelle": "S. 94, Tab. 6 S. 95",
+    "status": "umstritten",
+    "anmerkung": "nach Müller & Bütler 2010"
+  },
+  {
+    "id": "totholz-voegel-tiefland",
+    "groesse": "Empfohlene Totholzmenge für Waldvögel, Tiefland Buche-Eiche",
+    "spanne": [
+      30,
+      50
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2013,
+    "geltung": "Europa",
+    "quelle": "kraus-krumm-2013-integrative-ansaetze",
+    "fundstelle": "Tab. 8, S. 150",
+    "status": "belegt"
+  },
+  {
+    "id": "totholz-voegel-bergmischwald",
+    "groesse": "Empfohlene Totholzmenge für Waldvögel, Bergmischwald",
+    "spanne": [
+      30,
+      60
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2013,
+    "geltung": "Europa",
+    "quelle": "kraus-krumm-2013-integrative-ansaetze",
+    "fundstelle": "Tab. 8, S. 150",
+    "status": "belegt"
+  },
+  {
+    "id": "totholz-kaefer-bedarf-tiefland",
+    "groesse": "Totholzbedarf xylobionter Käfer, Tiefland",
+    "spanne": [
+      40,
+      70
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2010,
+    "geltung": "Europa",
+    "quelle": "kraus-krumm-2013-integrative-ansaetze",
+    "fundstelle": "S. 153–154",
+    "status": "belegt",
+    "anmerkung": "nach Müller & Bütler 2010; Richtwert für Bewirtschaftung 30–50"
+  },
+  {
+    "id": "totholz-kaefer-bedarf-bergmischwald",
+    "groesse": "Totholzbedarf xylobionter Käfer, Bergmischwald",
+    "spanne": [
+      35,
+      140
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2010,
+    "geltung": "Europa",
+    "quelle": "kraus-krumm-2013-integrative-ansaetze",
+    "fundstelle": "S. 153–154",
+    "status": "belegt",
+    "anmerkung": "Richtwert 40–80"
+  },
+  {
+    "id": "totholz-hoehlenbrueter-schwelle",
+    "groesse": "Totholz-Schwellenwert für Höhlenbrüter",
+    "wert": 141,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2008,
+    "geltung": "Europa (Moning & Müller 2008)",
+    "quelle": "kraus-krumm-2013-integrative-ansaetze",
+    "fundstelle": "S. 95",
+    "status": "belegt"
+  },
+  {
+    "id": "totholz-anspruchsvolle-arten",
+    "groesse": "Totholzbedarf sehr anspruchsvoller xylobionter Arten",
+    "wert": 100,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2013,
+    "geltung": "Europa",
+    "quelle": "kraus-krumm-2013-integrative-ansaetze",
+    "fundstelle": "S. 94; Box 16, S. 101",
+    "status": "belegt",
+    "anmerkung": "Untergrenze ('über 100')"
+  },
+  {
+    "id": "totholz-antrodiella-citrinella",
+    "groesse": "Totholzmenge, ab der Antrodiella citrinella nachgewiesen wurde",
+    "spanne": [
+      100,
+      140
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2010,
+    "geltung": "Mitteleuropa (Bässler & Müller 2010)",
+    "quelle": "kraus-krumm-2013-integrative-ansaetze",
+    "fundstelle": "S. 26, 95, 109",
+    "status": "umstritten",
+    "anmerkung": "im Buch uneinheitlich: ca. 140 (S. 26), über 120 (S. 95), über 100 (S. 109)"
+  },
+  {
+    "id": "totholz-netz-bestaende",
+    "groesse": "Empfohlene Totholzmenge in einem Netz von Beständen",
+    "spanne": [
+      20,
+      50
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2013,
+    "geltung": "Europa",
+    "quelle": "kraus-krumm-2013-integrative-ansaetze",
+    "fundstelle": "S. 100–101",
+    "status": "belegt"
+  },
+  {
+    "id": "totholz-ziel-hessen-staatswald",
+    "groesse": "Totholz-Schwellenwert in mittleren bis starken Baumhölzern",
+    "wert": 40,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2025,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hmluv-2025-naturschutzleitlinie-staatswald",
+    "fundstelle": "S. 53",
+    "status": "belegt",
+    "anmerkung": "Untergrenze ('über 40'), BWI-Definition; Buchenwald stehend bis 1/3"
+  },
+  {
+    "id": "buche-totholz-starke-dimension",
+    "groesse": "Durchmesser, ab dem Buchen-Totholz als besonders wertvoll gilt",
+    "wert": 50,
+    "einheit": "cm",
+    "bezugsjahr": 2013,
+    "geltung": "Europa",
+    "quelle": "kraus-krumm-2013-integrative-ansaetze",
+    "fundstelle": "S. 97; Box 16, S. 101",
+    "status": "belegt"
+  },
+  {
+    "id": "habitatbaeume-merkmale-de-2022",
+    "groesse": "Bäume mit ökologisch bedeutsamen Merkmalen",
+    "wert": 7.6,
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland",
+    "quelle": "bauhus-2024-einordnung-bwi-2022",
+    "fundstelle": "S. 6",
+    "status": "belegt",
+    "anmerkung": "2012: 8,5; stehend tote Bäume nicht eingerechnet"
+  },
+  {
+    "id": "habitatbaeume-markiert-de-2022",
+    "groesse": "Markierte Habitatbäume",
+    "wert": 0.1,
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland",
+    "quelle": "bauhus-2024-einordnung-bwi-2022",
+    "fundstelle": "S. 6",
+    "status": "belegt",
+    "anmerkung": "statistisch unsicher"
+  },
+  {
+    "id": "habitatbaeume-urwald-dick",
+    "groesse": "Habitatbäume über 70 cm BHD in Urwäldern",
+    "spanne": [
+      10,
+      20
+    ],
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2013,
+    "geltung": "Mitteleuropa, Südskandinavien",
+    "quelle": "kraus-krumm-2013-integrative-ansaetze",
+    "fundstelle": "S. 87",
+    "status": "belegt"
+  },
+  {
+    "id": "habitatbaeume-wirtschaftswald-dick",
+    "groesse": "Habitatbäume über 70 cm BHD im Wirtschaftswald",
+    "spanne": [
+      0.5,
+      2
+    ],
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2013,
+    "geltung": "Europa",
+    "quelle": "kraus-krumm-2013-integrative-ansaetze",
+    "fundstelle": "S. 87",
+    "status": "belegt"
+  },
+  {
+    "id": "habitatbaeume-empfehlung",
+    "groesse": "Empfohlene Mindestzahl Habitatbäume",
+    "spanne": [
+      5,
+      10
+    ],
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2013,
+    "geltung": "Europa",
+    "quelle": "kraus-krumm-2013-integrative-ansaetze",
+    "fundstelle": "Box 15, S. 89",
+    "status": "belegt"
+  },
+  {
+    "id": "habitatbaeume-hessen-staatswald",
+    "groesse": "Markierte Habitatbäume in Laubbeständen über 100 Jahre",
+    "wert": 5,
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2025,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hmluv-2025-naturschutzleitlinie-staatswald",
+    "fundstelle": "S. 49",
+    "status": "belegt"
+  },
+  {
+    "id": "habitatbaumgruppe-max-hessen",
+    "groesse": "Größe einer Habitatbaumgruppe",
+    "wert": 2,
+    "einheit": "ha",
+    "bezugsjahr": 2025,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "hmluv-2025-naturschutzleitlinie-staatswald",
+    "fundstelle": "S. 50",
+    "status": "belegt",
+    "anmerkung": "höchstens; bevorzugt wo im Umkreis von 3 km keine Naturwaldfläche"
+  },
+  {
+    "id": "hoehlen-naturwald-dichte",
+    "groesse": "Baumhöhlen in Naturwäldern der gemäßigten Zone",
+    "spanne": [
+      5,
+      60
+    ],
+    "einheit": "Höhlen/ha",
+    "bezugsjahr": 2020,
+    "geltung": "gemäßigte Zone",
+    "quelle": "buetler-2020-taschenfuehrer-baummikrohabitate",
+    "fundstelle": "S. 12",
+    "status": "belegt"
+  },
+  {
+    "id": "mikrohabitat-typen",
+    "groesse": "Zahl der Baummikrohabitat-Typen im Katalog",
+    "wert": 47,
+    "einheit": "Typen",
+    "bezugsjahr": 2020,
+    "geltung": "Europa",
+    "quelle": "buetler-2020-taschenfuehrer-baummikrohabitate",
+    "fundstelle": "S. 5",
+    "status": "belegt"
+  },
+  {
+    "id": "hoehlenbrueter-anteil-waldvoegel",
+    "groesse": "Anteil der Waldvögel, die in Baumhöhlen brüten",
+    "wert": 35,
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Mitteleuropa",
+    "quelle": "buetler-2020-taschenfuehrer-baummikrohabitate",
+    "fundstelle": "S. 12",
+    "status": "belegt"
+  },
+  {
+    "id": "biotopbaeume-ziel-vsg-bayern",
+    "groesse": "Zielwert Biotopbäume in Laubmischwäldern von Vogelschutzgebieten",
+    "spanne": [
+      6,
+      10
+    ],
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "lauterbach-2010-waldnaturschutz-vogelschutzgebiete",
+    "fundstelle": "S. 15",
+    "status": "belegt"
+  },
+  {
+    "id": "kleinhoehlen-ziel-vsg-bayern",
+    "groesse": "Zielwert Kleinhöhlen",
+    "wert": 8,
+    "einheit": "Höhlen/ha",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "lauterbach-2010-waldnaturschutz-vogelschutzgebiete",
+    "fundstelle": "S. 15",
+    "status": "belegt",
+    "anmerkung": "mindestens"
+  },
+  {
+    "id": "buche-kritisches-alter-submontan",
+    "groesse": "Kritisches Bestandesalter Buche für Flechten, Mollusken, Vögel (submontan)",
+    "spanne": [
+      100,
+      170
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2009,
+    "geltung": "Buchenwälder (Moning & Müller 2009)",
+    "quelle": "kraus-krumm-2013-integrative-ansaetze",
+    "fundstelle": "S. 90",
+    "status": "belegt"
+  },
+  {
+    "id": "buche-kritisches-alter-montan",
+    "groesse": "Kritisches Bestandesalter Buche (montan)",
+    "spanne": [
+      160,
+      220
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2009,
+    "geltung": "Buchenwälder (Moning & Müller 2009)",
+    "quelle": "kraus-krumm-2013-integrative-ansaetze",
+    "fundstelle": "S. 90",
+    "status": "belegt"
+  },
+  {
+    "id": "gamma-vielfalt-vorteil-altersklassenwald",
+    "groesse": "Höhere regionale Artenvielfalt im Altersklassenwald gegenüber Plenterwald, Mittel über Artengruppen",
+    "spanne": [
+      15,
+      17
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2018,
+    "geltung": "Hainich-Dün, Buchenwald",
+    "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
+    "fundstelle": "Results",
+    "status": "umstritten",
+    "anmerkung": "6 von 15 Gruppen höher; Waldspezialisten 18–21 %"
+  },
+  {
+    "id": "multidiversitaet-reine-altersklassenlandschaft",
+    "groesse": "Gamma-Multidiversität einer reinen Altersklassen-Landschaft (Anteil am Maximum)",
+    "wert": 97.5,
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Hainich-Dün",
+    "quelle": "schall-2020-multidiversitaet-landschaft",
+    "fundstelle": "Abstract",
+    "status": "umstritten"
+  },
+  {
+    "id": "schwarzspecht-revier",
+    "groesse": "Reviergröße Schwarzspecht",
+    "spanne": [
+      150,
+      800
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "lauterbach-2010-waldnaturschutz-vogelschutzgebiete",
+    "fundstelle": "Tab. 4, S. 15",
+    "status": "belegt"
+  },
+  {
+    "id": "schwarzspecht-hoehlenbaum-bhd",
+    "groesse": "Mindest-BHD potenzieller Schwarzspecht-Höhlenbäume (Buche, Kiefer)",
+    "wert": 40,
+    "einheit": "cm",
+    "bezugsjahr": 2009,
+    "geltung": "Bayern",
+    "quelle": "lwf-2009-kartieranleitung-schwarzspecht",
+    "fundstelle": "S. 3",
+    "status": "belegt",
+    "anmerkung": "potenzielle Bruthöhlenbäume Buche und Kiefer"
+  },
+  {
+    "id": "schwarzspecht-hoehlenbaum-alter-buche",
+    "groesse": "Bestandesalter Buche mit gutem Höhlenbaumangebot",
+    "spanne": [
+      80,
+      100
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2009,
+    "geltung": "Bayern",
+    "quelle": "lwf-2009-kartieranleitung-schwarzspecht",
+    "fundstelle": "S. 3",
+    "status": "belegt",
+    "anmerkung": "Kiefer 80–90 Jahre"
+  },
+  {
+    "id": "schwarzspecht-astfreie-schaftlaenge",
+    "groesse": "Astfreie Schaftlänge an Höhlenbäumen",
+    "spanne": [
+      4,
+      10
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2009,
+    "geltung": "Bayern",
+    "quelle": "lwf-2009-kartieranleitung-schwarzspecht",
+    "fundstelle": "S. 3",
+    "status": "belegt",
+    "anmerkung": "mindestens; Stamm über 35 cm, glattrindig"
+  },
+  {
+    "id": "schwarzspecht-hoehleneingang-hoehe",
+    "groesse": "Höhe des Höhleneingangs, Mittel",
+    "wert": 12.8,
+    "einheit": "cm",
+    "bezugsjahr": 2009,
+    "geltung": "Bayern",
+    "quelle": "lwf-2009-kartieranleitung-schwarzspecht",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "Breite 8,6 cm"
+  },
+  {
+    "id": "schwarzspecht-dichte-gut",
+    "groesse": "Siedlungsdichte Schwarzspecht, Bewertung B",
+    "spanne": [
+      0.2,
+      0.5
+    ],
+    "einheit": "Brutpaare/100 ha",
+    "bezugsjahr": 2009,
+    "geltung": "Bayern",
+    "quelle": "lwf-2009-kartieranleitung-schwarzspecht",
+    "fundstelle": "S. 3",
+    "status": "belegt",
+    "anmerkung": "A über 0,5"
+  },
+  {
+    "id": "schwarzspecht-hoehlendichte-gut",
+    "groesse": "Schwarzspechthöhlen je 10 ha Altholz ab 100 Jahren, Bewertung B",
+    "spanne": [
+      0.1,
+      1
+    ],
+    "einheit": "Höhlen/10 ha",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "lauterbach-2010-waldnaturschutz-vogelschutzgebiete",
+    "fundstelle": "Tab. 4, S. 15",
+    "status": "belegt",
+    "anmerkung": "A über 1"
+  },
+  {
+    "id": "schwarzspecht-waldflaeche-gut",
+    "groesse": "Geschlossene Waldfläche, Bewertung B",
+    "spanne": [
+      500,
+      1500
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "lauterbach-2010-waldnaturschutz-vogelschutzgebiete",
+    "fundstelle": "Tab. 4, S. 15",
+    "status": "belegt",
+    "anmerkung": "A über 1.500 ha"
+  },
+  {
+    "id": "hohltaube-aktionsraum",
+    "groesse": "Aktionsraum der Hohltaube um den Brutbaum",
+    "spanne": [
+      1,
+      3
+    ],
+    "einheit": "km",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "lauterbach-2010-waldnaturschutz-vogelschutzgebiete",
+    "fundstelle": "Tab. 4, S. 15",
+    "status": "belegt"
+  },
+  {
+    "id": "altholzanteil-ziel-vsg",
+    "groesse": "Zielanteil Altholz ab 100 Jahren im Altersklassenwald",
+    "wert": 30,
+    "einheit": "%",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern, Laubmischwälder in Vogelschutzgebieten",
+    "quelle": "lauterbach-2010-waldnaturschutz-vogelschutzgebiete",
+    "fundstelle": "S. 15",
+    "status": "belegt",
+    "anmerkung": "mindestens"
+  },
+  {
+    "id": "mittelspecht-revier",
+    "groesse": "Mindestflächenbedarf je Mittelspecht-Revier",
+    "spanne": [
+      3,
+      20
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "lauterbach-2010-waldnaturschutz-vogelschutzgebiete",
+    "fundstelle": "Tab. 4, S. 15",
+    "status": "belegt"
+  },
+  {
+    "id": "mittelspecht-alteichen-je-ha",
+    "groesse": "Alteichen je ha für etwa 1 Brutpaar je 10 ha",
+    "wert": 26,
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2000,
+    "geltung": "Richtwert der bayerischen Kartieranleitung; Primärstudie Pasinelli 2000 (laut Literaturtitel Nordschweiz)",
+    "quelle": "lwf-2010-kartieranleitung-mittelspecht",
+    "fundstelle": "S. 3",
+    "status": "belegt",
+    "anmerkung": "Michalek et al. 2001: 80 Eichen/ha"
+  },
+  {
+    "id": "mittelspecht-dichte-gut",
+    "groesse": "Siedlungsdichte Mittelspecht, Bewertung B",
+    "spanne": [
+      0.3,
+      0.8
+    ],
+    "einheit": "Reviere/10 ha",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "lwf-2010-kartieranleitung-mittelspecht",
+    "fundstelle": "S. 4",
+    "status": "belegt",
+    "anmerkung": "A über 0,8"
+  },
+  {
+    "id": "mittelspecht-hoehlenbaeume-gut",
+    "groesse": "Höhlenbäume je ha, Bewertung B",
+    "spanne": [
+      3,
+      6
+    ],
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "lwf-2010-kartieranleitung-mittelspecht",
+    "fundstelle": "S. 4",
+    "status": "belegt",
+    "anmerkung": "A über 6"
+  },
+  {
+    "id": "mittelspecht-eiche-mindestalter",
+    "groesse": "Mindestalter Eiche im Suchraum",
+    "wert": 100,
+    "einheit": "Jahre",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "lwf-2010-kartieranleitung-mittelspecht",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "Buche über 140, Erle über 60, Esche über 80"
+  },
+  {
+    "id": "mittelspecht-isolierte-mindestflaeche",
+    "groesse": "Mindestgröße isolierter Laubbestände in Nadelwaldgebieten",
+    "wert": 3,
+    "einheit": "ha",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "lwf-2010-kartieranleitung-mittelspecht",
+    "fundstelle": "S. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "mittelspecht-vernetzungsdistanz",
+    "groesse": "Höchstabstand zum nächsten 30–40 ha großen Eichenbestand für hohe Vorkommenswahrscheinlichkeit",
+    "wert": 3,
+    "einheit": "km",
+    "bezugsjahr": 1982,
+    "geltung": "Richtwert der bayerischen Kartieranleitung; Primärstudie Müller 1982 (Eichenwälder im Kanton Zürich)",
+    "quelle": "lwf-2010-kartieranleitung-mittelspecht",
+    "fundstelle": "S. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "bechstein-hoehlenbaeume-gut",
+    "groesse": "Höhlenbäume je ha, Bewertung B (Bechsteinfledermaus)",
+    "spanne": [
+      5,
+      9
+    ],
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2014,
+    "geltung": "Bayern",
+    "quelle": "lwf-lfu-2014-kartieranleitung-bechsteinfledermaus",
+    "fundstelle": "S. 5",
+    "status": "belegt",
+    "anmerkung": "A über 9"
+  },
+  {
+    "id": "bechstein-quartierhabitat-anteil-gut",
+    "groesse": "Anteil Quartierhabitat an Waldfläche, Bewertung B",
+    "spanne": [
+      30,
+      40
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Bayern",
+    "quelle": "lwf-lfu-2014-kartieranleitung-bechsteinfledermaus",
+    "fundstelle": "S. 5",
+    "status": "belegt",
+    "anmerkung": "A über 40 %"
+  },
+  {
+    "id": "bechstein-quartierhabitat-alter",
+    "groesse": "Mindestalter bzw. -BHD eines Quartierhabitats",
+    "wert": 100,
+    "einheit": "Jahre",
+    "bezugsjahr": 2014,
+    "geltung": "Bayern",
+    "quelle": "lwf-lfu-2014-kartieranleitung-bechsteinfledermaus",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "alternativ über 45 cm BHD; keine reinen Kiefern-/Fichtenbestände"
+  },
+  {
+    "id": "bechstein-kolonieabstand",
+    "groesse": "Abstand benachbarter Teilkolonien eines Wochenstubenverbands",
+    "wert": 1000,
+    "einheit": "m",
+    "bezugsjahr": 2014,
+    "geltung": "Bayern",
+    "quelle": "lwf-lfu-2014-kartieranleitung-bechsteinfledermaus",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "meist höchstens"
+  },
+  {
+    "id": "bechstein-jungenanteil",
+    "groesse": "Anteil Weibchen mit Jungtier",
+    "spanne": [
+      60,
+      70
+    ],
+    "einheit": "%",
+    "bezugsjahr": 1998,
+    "geltung": "Mitteleuropa (Kerth 1998)",
+    "quelle": "lwf-lfu-2014-kartieranleitung-bechsteinfledermaus",
+    "fundstelle": "S. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "fledermaus-jagdausschluss-alter",
+    "groesse": "Bestandesalter, unter dem dichte Bestände nicht bejagt werden",
+    "wert": 40,
+    "einheit": "Jahre",
+    "bezugsjahr": 2014,
+    "geltung": "Bayern",
+    "quelle": "lwf-lfu-2014-kartieranleitung-bechsteinfledermaus",
+    "fundstelle": "S. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "mops-spaltenquartiere-gut",
+    "groesse": "Bäume mit Spaltenquartieren je ha, Bewertung B (Mopsfledermaus)",
+    "spanne": [
+      4,
+      6
+    ],
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2014,
+    "geltung": "Bayern",
+    "quelle": "lwf-lfu-2014-kartieranleitung-mopsfledermaus",
+    "fundstelle": "S. 5",
+    "status": "belegt",
+    "anmerkung": "A über 6"
+  },
+  {
+    "id": "xylobionte-kaefer-de",
+    "groesse": "Zahl xylobionter Käferarten",
+    "wert": 1377,
+    "einheit": "Arten",
+    "bezugsjahr": 2005,
+    "geltung": "Deutschland",
+    "quelle": "mueller-2005-urwaldreliktarten",
+    "fundstelle": "S. 109",
+    "status": "belegt"
+  },
+  {
+    "id": "urwaldrelikte-de",
+    "groesse": "Zahl der Urwaldrelikt-Käferarten",
+    "wert": 115,
+    "einheit": "Arten",
+    "bezugsjahr": 2005,
+    "geltung": "Deutschland",
+    "quelle": "mueller-2005-urwaldreliktarten",
+    "fundstelle": "S. 109",
+    "status": "belegt",
+    "anmerkung": "54 Kategorie 1, 61 Kategorie 2; 20 ohne aktuelle Nachweise"
+  },
+  {
+    "id": "eremit-metapopulation-bestaende",
+    "groesse": "Bestände für überlebensfähige Eremit-Metapopulation",
+    "wert": 20,
+    "einheit": "Bestände",
+    "bezugsjahr": 2004,
+    "geltung": "Europa (Ranius & Hedin 2004)",
+    "quelle": "kraus-krumm-2013-integrative-ansaetze",
+    "fundstelle": "S. 154",
+    "status": "belegt",
+    "anmerkung": "je mindestens 10 Höhlenbäume, höchstens 250 m Abstand"
+  },
+  {
+    "id": "eremit-max-abstand",
+    "groesse": "Höchstabstand zwischen Eremit-Teilbeständen",
+    "wert": 250,
+    "einheit": "m",
+    "bezugsjahr": 2004,
+    "geltung": "Europa (Ranius & Hedin 2004)",
+    "quelle": "kraus-krumm-2013-integrative-ansaetze",
+    "fundstelle": "S. 154",
+    "status": "belegt"
+  },
+  {
+    "id": "wildkatze-streifgebiet-weibchen",
+    "groesse": "Streifgebiet Wildkatze, Weibchen (100 %-MCP), Mittel",
+    "wert": 720.4,
+    "spanne": [
+      536.5,
+      1010.8
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 2021,
+    "geltung": "Mittelhessen (Hörre)",
+    "quelle": "lierz-2022-wildkatze-hoerre",
+    "fundstelle": "S. 2, S. 30",
+    "status": "belegt"
+  },
+  {
+    "id": "wildkatze-streifgebiet-kater",
+    "groesse": "Streifgebiet Wildkatze, Kater (100 %-MCP), Mittel",
+    "wert": 1917.9,
+    "spanne": [
+      673.8,
+      5793.3
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 2021,
+    "geltung": "Mittelhessen (Hörre)",
+    "quelle": "lierz-2022-wildkatze-hoerre",
+    "fundstelle": "S. 2, S. 30",
+    "status": "belegt"
+  },
+  {
+    "id": "wildkatze-bestand-hainich",
+    "groesse": "Wildkatzenbestand Nationalpark Hainich",
+    "wert": 60,
+    "einheit": "Tiere",
+    "bezugsjahr": 2017,
+    "geltung": "Nationalpark Hainich",
+    "quelle": "nlp-hainich-2026-wildkatze",
+    "fundstelle": "Website",
+    "status": "schaetzung",
+    "anmerkung": "ohne Methodenangabe; Thüringen etwa 300"
+  },
+  {
+    "id": "auerhuhn-bestand-th-2014",
+    "groesse": "Auerhuhnbestand Thüringen",
+    "spanne": [
+      4,
+      5
+    ],
+    "einheit": "Individuen",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringen",
+    "quelle": "thueringenforst-2017-raufusshuhnbericht-mi",
+    "fundstelle": "S. 1",
+    "status": "schaetzung",
+    "anmerkung": "Ende 2016 etwa verfünffacht"
+  },
+  {
+    "id": "auerhuhn-ueberleben-ausgewildert",
+    "groesse": "Mittlere Überlebensdauer ausgewilderter Auerhühner",
+    "wert": 22,
+    "einheit": "Monate",
+    "bezugsjahr": 2016,
+    "geltung": "Thüringen",
+    "quelle": "thueringenforst-2017-raufusshuhnbericht-mi",
+    "fundstelle": "S. 1–2",
+    "status": "belegt"
+  },
+  {
+    "id": "auerhuhn-entfichtung-th-2016",
+    "groesse": "Entfichtung für Auerhuhn-Sommerlebensräume",
+    "wert": 170,
+    "einheit": "ha",
+    "bezugsjahr": 2016,
+    "geltung": "Thüringen (Ostthüringer Forstämter)",
+    "quelle": "thueringenforst-2017-raufusshuhnbericht-mi",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "2015: 97 ha; Durchforstung 526 ha"
+  },
+  {
+    "id": "auerhuhn-ueberschirmung-max",
+    "groesse": "Kronenüberschirmung lichter Auerhuhn-Bestände",
+    "wert": 70,
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Bayern",
+    "quelle": "lwf-2014-kartieranleitung-auerhuhn",
+    "fundstelle": "S. 3–4",
+    "status": "belegt",
+    "anmerkung": "unter 70 %"
+  },
+  {
+    "id": "auerhuhn-beerstrauch-gut",
+    "groesse": "Beerstrauchdeckung, Bewertung B",
+    "spanne": [
+      20,
+      50
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Bayern",
+    "quelle": "lwf-2014-kartieranleitung-auerhuhn",
+    "fundstelle": "S. 4",
+    "status": "belegt",
+    "anmerkung": "A über 50 %"
+  },
+  {
+    "id": "auerhuhn-dichte-gut",
+    "groesse": "Siedlungsdichte Auerhuhn, Bewertung B",
+    "spanne": [
+      1,
+      2
+    ],
+    "einheit": "Individuen/100 ha",
+    "bezugsjahr": 2014,
+    "geltung": "Bayern",
+    "quelle": "lwf-2014-kartieranleitung-auerhuhn",
+    "fundstelle": "S. 4",
+    "status": "belegt",
+    "anmerkung": "A ab 2"
+  },
+  {
+    "id": "auerhuhn-balzplatz-radius",
+    "groesse": "Umkreis um Balzplätze mit Strukturerhalt",
+    "wert": 1,
+    "einheit": "km",
+    "bezugsjahr": 2014,
+    "geltung": "Bayern",
+    "quelle": "lwf-2014-kartieranleitung-auerhuhn",
+    "fundstelle": "S. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "schwarzstorch-hiebsruhe-ganzjaehrig",
+    "groesse": "Radius ganzjähriger Hiebsruhe um den Horst",
+    "wert": 50,
+    "einheit": "m",
+    "bezugsjahr": 2018,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "sgd-nord-2018-horstschutz-schwarzstorch",
+    "fundstelle": "S. 2",
+    "status": "belegt",
+    "anmerkung": "nach Ende der Nutzung noch 5 Jahre"
+  },
+  {
+    "id": "schwarzstorch-brutzeit-ruhezone",
+    "groesse": "Radius ohne Holzernte vom 1.3. bis 15.9.",
+    "wert": 300,
+    "einheit": "m",
+    "bezugsjahr": 2018,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "sgd-nord-2018-horstschutz-schwarzstorch",
+    "fundstelle": "S. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "schwarzstorch-nestnutzung",
+    "groesse": "Nutzungsdauer eines Nestes",
+    "spanne": [
+      6,
+      10
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2018,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "sgd-nord-2018-horstschutz-schwarzstorch",
+    "fundstelle": "S. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "schwarzstorch-brutbaum-alter",
+    "groesse": "Bevorzugtes Alter der Brutbestände",
+    "wert": 130,
+    "einheit": "Jahre",
+    "bezugsjahr": 2013,
+    "geltung": "Hessen",
+    "quelle": "hlnug-2013-massnahmenblatt-schwarzstorch",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "über 130 Jahre"
+  },
+  {
+    "id": "schwarzstorch-wechselhorst-radius",
+    "groesse": "Radius für Wechselhorste im Revier",
+    "wert": 3,
+    "einheit": "km",
+    "bezugsjahr": 2013,
+    "geltung": "Hessen",
+    "quelle": "hlnug-2013-massnahmenblatt-schwarzstorch",
+    "fundstelle": "S. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "schwarzstorch-aufenthalt-10km",
+    "groesse": "Anteil der Aufenthaltsorte im Umkreis von 10 km um das Nest",
+    "wert": 55,
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "Hessen",
+    "quelle": "hlnug-2013-massnahmenblatt-schwarzstorch",
+    "fundstelle": "S. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "schwarzstorch-bestand-rlp",
+    "groesse": "Brutbestand Schwarzstorch",
+    "spanne": [
+      50,
+      65
+    ],
+    "einheit": "Paare",
+    "bezugsjahr": 2018,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "sgd-nord-2018-horstschutz-schwarzstorch",
+    "fundstelle": "S. 1–2",
+    "status": "belegt",
+    "anmerkung": "1980: 0"
+  }
+]

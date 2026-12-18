@@ -1,0 +1,1259 @@
+[
+  {
+    "id": "zielvorrat-buchenplenterwald-zd65-eka-th",
+    "groesse": "Zielvorrat (Gleichgewichtsvorrat) Buchenplenterwald, Zieldurchmesser 65 cm, Ertragsklasse A",
+    "wert": 352,
+    "einheit": "m³/ha (Derbholz mit Rinde, ab 7 cm BHD)",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "anmerkung": "Modellwert aus Inventuren 1994–2014; Abstract nennt Spanne 296–388 m³/ha, Tabelle maximal 377",
+    "status": "belegt"
+  },
+  {
+    "id": "zielvorrat-buchenplenterwald-zd65-ekb-th",
+    "groesse": "Zielvorrat (Gleichgewichtsvorrat) Buchenplenterwald, Zieldurchmesser 65 cm, Ertragsklasse B",
+    "wert": 323,
+    "einheit": "m³/ha (Derbholz mit Rinde, ab 7 cm BHD)",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "anmerkung": "Modellwert aus Inventuren 1994–2014; Abstract nennt Spanne 296–388 m³/ha, Tabelle maximal 377",
+    "status": "belegt"
+  },
+  {
+    "id": "zielvorrat-buchenplenterwald-zd65-ekc-th",
+    "groesse": "Zielvorrat (Gleichgewichtsvorrat) Buchenplenterwald, Zieldurchmesser 65 cm, Ertragsklasse C",
+    "wert": 296,
+    "einheit": "m³/ha (Derbholz mit Rinde, ab 7 cm BHD)",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "anmerkung": "Modellwert aus Inventuren 1994–2014; Abstract nennt Spanne 296–388 m³/ha, Tabelle maximal 377",
+    "status": "belegt"
+  },
+  {
+    "id": "zielvorrat-buchenplenterwald-zd70-eka-th",
+    "groesse": "Zielvorrat (Gleichgewichtsvorrat) Buchenplenterwald, Zieldurchmesser 70 cm, Ertragsklasse A",
+    "wert": 377,
+    "einheit": "m³/ha (Derbholz mit Rinde, ab 7 cm BHD)",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "anmerkung": "Modellwert aus Inventuren 1994–2014; Abstract nennt Spanne 296–388 m³/ha, Tabelle maximal 377",
+    "status": "belegt"
+  },
+  {
+    "id": "zielvorrat-buchenplenterwald-zd70-ekb-th",
+    "groesse": "Zielvorrat (Gleichgewichtsvorrat) Buchenplenterwald, Zieldurchmesser 70 cm, Ertragsklasse B",
+    "wert": 348,
+    "einheit": "m³/ha (Derbholz mit Rinde, ab 7 cm BHD)",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "anmerkung": "Modellwert aus Inventuren 1994–2014; Abstract nennt Spanne 296–388 m³/ha, Tabelle maximal 377",
+    "status": "belegt"
+  },
+  {
+    "id": "zielvorrat-buchenplenterwald-zd70-ekc-th",
+    "groesse": "Zielvorrat (Gleichgewichtsvorrat) Buchenplenterwald, Zieldurchmesser 70 cm, Ertragsklasse C",
+    "wert": 320,
+    "einheit": "m³/ha (Derbholz mit Rinde, ab 7 cm BHD)",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "anmerkung": "Modellwert aus Inventuren 1994–2014; Abstract nennt Spanne 296–388 m³/ha, Tabelle maximal 377",
+    "status": "belegt"
+  },
+  {
+    "id": "zielvorrat-buchenplenterwald-zd65-bhd7-24-th",
+    "groesse": "Zielvorrat Buchenplenterwald im BHD-Bereich 7-24 cm, Zieldurchmesser 65 cm",
+    "wert": 33,
+    "spanne": [
+      29,
+      38
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "anmerkung": "wert = Ertragsklasse B, spanne = Ertragsklasse C bis A",
+    "status": "belegt"
+  },
+  {
+    "id": "zielvorrat-buchenplenterwald-zd65-bhd25-49-th",
+    "groesse": "Zielvorrat Buchenplenterwald im BHD-Bereich 25-49 cm, Zieldurchmesser 65 cm",
+    "wert": 143,
+    "spanne": [
+      130,
+      156
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "anmerkung": "wert = Ertragsklasse B, spanne = Ertragsklasse C bis A",
+    "status": "belegt"
+  },
+  {
+    "id": "zielvorrat-buchenplenterwald-zd65-bhdab-50-th",
+    "groesse": "Zielvorrat Buchenplenterwald im BHD-Bereich ab50 cm, Zieldurchmesser 65 cm",
+    "wert": 147,
+    "spanne": [
+      137,
+      158
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "anmerkung": "wert = Ertragsklasse B, spanne = Ertragsklasse C bis A",
+    "status": "belegt"
+  },
+  {
+    "id": "zielvorrat-buchenplenterwald-zd70-bhd7-24-th",
+    "groesse": "Zielvorrat Buchenplenterwald im BHD-Bereich 7-24 cm, Zieldurchmesser 70 cm",
+    "wert": 31,
+    "spanne": [
+      27,
+      35
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "anmerkung": "wert = Ertragsklasse B, spanne = Ertragsklasse C bis A",
+    "status": "belegt"
+  },
+  {
+    "id": "zielvorrat-buchenplenterwald-zd70-bhd25-49-th",
+    "groesse": "Zielvorrat Buchenplenterwald im BHD-Bereich 25-49 cm, Zieldurchmesser 70 cm",
+    "wert": 132,
+    "spanne": [
+      120,
+      144
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "anmerkung": "wert = Ertragsklasse B, spanne = Ertragsklasse C bis A",
+    "status": "belegt"
+  },
+  {
+    "id": "zielvorrat-buchenplenterwald-zd70-bhdab-50-th",
+    "groesse": "Zielvorrat Buchenplenterwald im BHD-Bereich ab50 cm, Zieldurchmesser 70 cm",
+    "wert": 185,
+    "spanne": [
+      173,
+      198
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "anmerkung": "wert = Ertragsklasse B, spanne = Ertragsklasse C bis A",
+    "status": "belegt"
+  },
+  {
+    "id": "zuwachs-buchenplenterwald-modell-th",
+    "groesse": "Laufender Volumenzuwachs Buchenplenterwald im Gleichgewicht",
+    "wert": 7.2,
+    "spanne": [
+      6.7,
+      7.7
+    ],
+    "einheit": "m³/ha/Jahr",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673 Tab. 1; S. 675–676",
+    "anmerkung": "Mittel 7,2 ± 0,4; Spanne Ertragsklasse C bis A; gleich für Zieldurchmesser 65 und 70 cm",
+    "status": "belegt"
+  },
+  {
+    "id": "zuwachs-buchenplenterwald-keula-th",
+    "groesse": "Gemessener Volumenzuwachs Buchenplenterwald, Genossenschaft Keula",
+    "wert": 6.9,
+    "einheit": "m³/ha/Jahr",
+    "bezugsjahr": 2011,
+    "geltung": "Thüringen, Genossenschaftswald Keula",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 677",
+    "anmerkung": "Bezugsjahr nach letzter Inventur laut Supplement 1 (Hainich: Text nennt 2004; Niederdorla/Oberdorla 2008; Keula 2011); Inventurperiode in der Quelle nicht eindeutig",
+    "status": "belegt"
+  },
+  {
+    "id": "zuwachs-buchenplenterwald-hainich-th",
+    "groesse": "Gemessener Volumenzuwachs Buchenplenterwald, Genossenschaft Hainich",
+    "wert": 7.4,
+    "einheit": "m³/ha/Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen, Genossenschaftswald Hainich",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 677",
+    "anmerkung": "Bezugsjahr nach letzter Inventur laut Supplement 1 (Hainich: Text nennt 2004; Niederdorla/Oberdorla 2008; Keula 2011); Inventurperiode in der Quelle nicht eindeutig",
+    "status": "belegt"
+  },
+  {
+    "id": "zuwachs-buchenplenterwald-niederdorla-th",
+    "groesse": "Gemessener Volumenzuwachs Buchenplenterwald, Genossenschaft Niederdorla",
+    "wert": 7.9,
+    "einheit": "m³/ha/Jahr",
+    "bezugsjahr": 2008,
+    "geltung": "Thüringen, Genossenschaftswald Niederdorla",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 677",
+    "anmerkung": "Bezugsjahr nach letzter Inventur laut Supplement 1 (Hainich: Text nennt 2004; Niederdorla/Oberdorla 2008; Keula 2011); Inventurperiode in der Quelle nicht eindeutig",
+    "status": "belegt"
+  },
+  {
+    "id": "zuwachs-buchenplenterwald-oberdorla-th",
+    "groesse": "Gemessener Volumenzuwachs Buchenplenterwald, Genossenschaft Oberdorla",
+    "wert": 8.1,
+    "einheit": "m³/ha/Jahr",
+    "bezugsjahr": 2008,
+    "geltung": "Thüringen, Genossenschaftswald Oberdorla",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 677",
+    "anmerkung": "Bezugsjahr nach letzter Inventur laut Supplement 1 (Hainich: Text nennt 2004; Niederdorla/Oberdorla 2008; Keula 2011); Inventurperiode in der Quelle nicht eindeutig",
+    "status": "belegt"
+  },
+  {
+    "id": "zuwachsabschlag-buchenplenterwald-vs-akl-th",
+    "groesse": "Minderzuwachs Buchenplenterwald gegenüber Buchen-Altersklassenwald",
+    "wert": 30,
+    "einheit": "%",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 668 Abstract; S. 677",
+    "status": "umstritten",
+    "anmerkung": "Vergleich mit BWI 3 (10,2 m³/ha/Jahr Buche Thüringen) und Altersklassenwald Hainich-Dün bis 14 m³/ha/Jahr; Schweizer Quellen sehen etwa gleiche Holzmenge (zingg-2011-warum-plentern)"
+  },
+  {
+    "id": "zuwachs-akl-buche-hainich-dun-max-th",
+    "groesse": "Zuwachs Buchen-Altersklassenwald Hainich-Dün (Obergrenze)",
+    "wert": 14,
+    "einheit": "m³/ha/Jahr",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 677",
+    "anmerkung": "'may be as high as'; Vergleichswert der Autoren",
+    "status": "belegt"
+  },
+  {
+    "id": "stammzahl-buchenplenterwald-zd65-7-24-th",
+    "groesse": "Ziel-Stammzahl Buchenplenterwald, BHD-Bereich 7 24 cm, Zieldurchmesser 65 cm",
+    "wert": 272,
+    "einheit": "Stämme/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "stammzahl-buchenplenterwald-zd65-25-49-th",
+    "groesse": "Ziel-Stammzahl Buchenplenterwald, BHD-Bereich 25 49 cm, Zieldurchmesser 65 cm",
+    "wert": 102,
+    "einheit": "Stämme/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "stammzahl-buchenplenterwald-zd65-ab-50-th",
+    "groesse": "Ziel-Stammzahl Buchenplenterwald, BHD-Bereich ab 50 cm, Zieldurchmesser 65 cm",
+    "wert": 35,
+    "einheit": "Stämme/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "stammzahl-buchenplenterwald-zd65-gesamt-th",
+    "groesse": "Ziel-Stammzahl Buchenplenterwald, BHD-Bereich gesamt cm, Zieldurchmesser 65 cm",
+    "wert": 409,
+    "einheit": "Stämme/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "stammzahl-buchenplenterwald-zd70-7-24-th",
+    "groesse": "Ziel-Stammzahl Buchenplenterwald, BHD-Bereich 7 24 cm, Zieldurchmesser 70 cm",
+    "wert": 250,
+    "einheit": "Stämme/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "stammzahl-buchenplenterwald-zd70-25-49-th",
+    "groesse": "Ziel-Stammzahl Buchenplenterwald, BHD-Bereich 25 49 cm, Zieldurchmesser 70 cm",
+    "wert": 94,
+    "einheit": "Stämme/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "stammzahl-buchenplenterwald-zd70-ab-50-th",
+    "groesse": "Ziel-Stammzahl Buchenplenterwald, BHD-Bereich ab 50 cm, Zieldurchmesser 70 cm",
+    "wert": 40,
+    "einheit": "Stämme/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "stammzahl-buchenplenterwald-zd70-gesamt-th",
+    "groesse": "Ziel-Stammzahl Buchenplenterwald, BHD-Bereich gesamt cm, Zieldurchmesser 70 cm",
+    "wert": 384,
+    "einheit": "Stämme/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "nutzung-stammzahl-buchenplenterwald-zd65-7-24-th",
+    "groesse": "Nutzung (Hiebsatz) in Stämmen je Jahrzehnt, BHD-Bereich 7 24 cm, Zieldurchmesser 65 cm",
+    "wert": 132,
+    "einheit": "Stämme/ha je 10 Jahre",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "anmerkung": "Nutzung = Zuwachs im Gleichgewicht; ohne Abbau von Überhang",
+    "status": "belegt"
+  },
+  {
+    "id": "nutzung-stammzahl-buchenplenterwald-zd65-25-49-th",
+    "groesse": "Nutzung (Hiebsatz) in Stämmen je Jahrzehnt, BHD-Bereich 25 49 cm, Zieldurchmesser 65 cm",
+    "wert": 22,
+    "einheit": "Stämme/ha je 10 Jahre",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "anmerkung": "Nutzung = Zuwachs im Gleichgewicht; ohne Abbau von Überhang",
+    "status": "belegt"
+  },
+  {
+    "id": "nutzung-stammzahl-buchenplenterwald-zd65-ab-50-th",
+    "groesse": "Nutzung (Hiebsatz) in Stämmen je Jahrzehnt, BHD-Bereich ab 50 cm, Zieldurchmesser 65 cm",
+    "wert": 5,
+    "einheit": "Stämme/ha je 10 Jahre",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "anmerkung": "Nutzung = Zuwachs im Gleichgewicht; ohne Abbau von Überhang",
+    "status": "belegt"
+  },
+  {
+    "id": "nutzung-stammzahl-buchenplenterwald-zd70-7-24-th",
+    "groesse": "Nutzung (Hiebsatz) in Stämmen je Jahrzehnt, BHD-Bereich 7 24 cm, Zieldurchmesser 70 cm",
+    "wert": 116,
+    "einheit": "Stämme/ha je 10 Jahre",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "anmerkung": "Nutzung = Zuwachs im Gleichgewicht; ohne Abbau von Überhang",
+    "status": "belegt"
+  },
+  {
+    "id": "nutzung-stammzahl-buchenplenterwald-zd70-25-49-th",
+    "groesse": "Nutzung (Hiebsatz) in Stämmen je Jahrzehnt, BHD-Bereich 25 49 cm, Zieldurchmesser 70 cm",
+    "wert": 23,
+    "einheit": "Stämme/ha je 10 Jahre",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "anmerkung": "Nutzung = Zuwachs im Gleichgewicht; ohne Abbau von Überhang",
+    "status": "belegt"
+  },
+  {
+    "id": "nutzung-stammzahl-buchenplenterwald-zd70-ab-50-th",
+    "groesse": "Nutzung (Hiebsatz) in Stämmen je Jahrzehnt, BHD-Bereich ab 50 cm, Zieldurchmesser 70 cm",
+    "wert": 6,
+    "einheit": "Stämme/ha je 10 Jahre",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1",
+    "anmerkung": "Nutzung = Zuwachs im Gleichgewicht; ohne Abbau von Überhang",
+    "status": "belegt"
+  },
+  {
+    "id": "stammzahlkurve-parameter-a-zd65-th",
+    "groesse": "Parameter a der Stammzahlkurve N = a · BHD^(-4/3), Zieldurchmesser 65 cm",
+    "wert": 473.91,
+    "einheit": "dimensionslos (N in Stämme/ha je Durchmesserklasse, BHD in cm)",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Buchenplenterwald)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Gl. 9a",
+    "status": "belegt"
+  },
+  {
+    "id": "stammzahlkurve-parameter-a-zd70-th",
+    "groesse": "Parameter a der Stammzahlkurve N = a · BHD^(-4/3), Zieldurchmesser 70 cm",
+    "wert": 436.47,
+    "einheit": "dimensionslos (N in Stämme/ha je Durchmesserklasse, BHD in cm)",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Buchenplenterwald)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Gl. 9b",
+    "status": "belegt"
+  },
+  {
+    "id": "grundflaeche-buchenplenterwald-ziel-th",
+    "groesse": "Ziel-Grundfläche Buchenplenterwald",
+    "spanne": [
+      23.3,
+      24.3
+    ],
+    "einheit": "m²/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673",
+    "anmerkung": "23,3 bei Zieldurchmesser 65 cm, 24,3 bei 70 cm; Schütz 2006 (zitiert) 22 m²/ha",
+    "status": "belegt"
+  },
+  {
+    "id": "zieldurchmesser-buche-plenter-th",
+    "groesse": "Zieldurchmesser Buche im Plenterwald (heute)",
+    "spanne": [
+      65,
+      70
+    ],
+    "einheit": "cm BHD",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 672",
+    "anmerkung": "früher über 80 cm; über 70 cm Wertverlust durch Rotkern",
+    "status": "belegt"
+  },
+  {
+    "id": "dauer-buche-7cm-bis-zd65-median-th",
+    "groesse": "Dauer vom Erreichen 7 cm BHD bis Zieldurchmesser 65 cm (Median-Zuwachsmodell)",
+    "wert": 153,
+    "einheit": "Jahre",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Buchenplenterwald)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 677",
+    "anmerkung": "Median (Modell incr50) 153 Jahre ab 7 cm BHD bis 65 cm; schnellwüchsigste Bäume (incr90) 105 Jahre; im ungünstigsten Fall (incr10) allein 140 Jahre im Schwachholz und weitere 111 Jahre bis 50 cm BHD. Für 70 cm: 196 bzw. 114 Jahre",
+    "status": "belegt"
+  },
+  {
+    "id": "produktionszeit-buchenplenterwald-th",
+    "groesse": "Produktionszeit (Umtrieb) Buchenplenterwald",
+    "spanne": [
+      150,
+      200
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 677",
+    "anmerkung": "Altersklassenwald 120–160 Jahre",
+    "status": "belegt"
+  },
+  {
+    "id": "einwuchs-bedarf-buchenplenterwald-th",
+    "groesse": "Nötiger Einwuchs in die Klasse 7–10 cm BHD zur Erhaltung des Gleichgewichts",
+    "wert": 60,
+    "einheit": "Bäume/ha/Jahr",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Buchenplenterwald)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 677",
+    "anmerkung": "Gräbedünkel 2015 (zitiert): 54–59",
+    "status": "belegt"
+  },
+  {
+    "id": "verjuengung-buchenplenterwald-th",
+    "groesse": "Bäume in der Verjüngungsschicht (über 3 m Höhe, unter 7 cm BHD)",
+    "wert": 890,
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringen (Buchenplenterwald)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 677",
+    "anmerkung": "Standardabweichung 2037; sehr ungleich verteilt",
+    "status": "belegt"
+  },
+  {
+    "id": "erntekosten-plenterwald-2014-th",
+    "groesse": "Holzerntekosten Plenterwald",
+    "wert": 17,
+    "einheit": "EUR/m³",
+    "bezugsjahr": 2014,
+    "geltung": "Deutschland/Thüringen",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 678",
+    "anmerkung": "nach BMEL 2016 (Testbetriebsnetz), zitiert; Altersklassenwald 21 EUR/m³; mittlerer Erlös etwa 50 EUR/m³. Widerspruch: Knoke (nach Pausch 2005) und Zingg 2011 gehen von höherem Ernteaufwand im Dauer-/Plenterwald aus",
+    "status": "umstritten"
+  },
+  {
+    "id": "erntekosten-altersklassenwald-2014-th",
+    "groesse": "Holzerntekosten Altersklassenwald (Vergleichswert)",
+    "wert": 21,
+    "einheit": "EUR/m³",
+    "bezugsjahr": 2014,
+    "geltung": "Deutschland/Thüringen",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 678",
+    "anmerkung": "nach BMEL 2016",
+    "status": "belegt"
+  },
+  {
+    "id": "holzerloes-mittel-2014-th",
+    "groesse": "Mittlerer Holzerlös (Plenter- und Altersklassenwald)",
+    "wert": 50,
+    "einheit": "EUR/m³",
+    "bezugsjahr": 2014,
+    "geltung": "Deutschland/Thüringen",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 678",
+    "anmerkung": "'comparable average revenue'",
+    "status": "belegt"
+  },
+  {
+    "id": "vorrat-keula-1884",
+    "groesse": "Vorrat Buchenplenterwald Keula 1884",
+    "wert": 288,
+    "einheit": "m³/ha",
+    "bezugsjahr": 1884,
+    "geltung": "Thüringen, Genossenschaftswald Keula",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 676–677",
+    "status": "belegt"
+  },
+  {
+    "id": "vorrat-keula-1957",
+    "groesse": "Vorrat Buchenplenterwald Keula 1957",
+    "wert": 296,
+    "einheit": "m³/ha",
+    "bezugsjahr": 1957,
+    "geltung": "Thüringen, Genossenschaftswald Keula",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 676–677",
+    "anmerkung": "324 Stämme/ha",
+    "status": "belegt"
+  },
+  {
+    "id": "vorrat-keula-2011",
+    "groesse": "Vorrat Buchenplenterwald Keula 2011",
+    "wert": 377,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2011,
+    "geltung": "Thüringen, Genossenschaftswald Keula",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 676–677",
+    "anmerkung": "262 Stämme/ha",
+    "status": "belegt"
+  },
+  {
+    "id": "vorrat-keula-ungenutzt-2008",
+    "groesse": "Vorrat einer seit 1963 ungenutzten 5-ha-Teilfläche in Keula",
+    "wert": 775,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2008,
+    "geltung": "Thüringen, Keula",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 677",
+    "anmerkung": "232 Stämme/ha ab 7 cm; Plenterstruktur nach 45 Jahren verloren; Einzelbeispiel",
+    "status": "belegt"
+  },
+  {
+    "id": "starkholzvorrat-hainich-ab65cm-2014",
+    "groesse": "Vorrat in Bäumen ab 65 cm BHD, Genossenschaft Hainich",
+    "wert": 99,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringen, Genossenschaftswald Hainich",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 676",
+    "anmerkung": "26 % des Gesamtvorrats; Zeichen von Überbevorratung",
+    "status": "belegt"
+  },
+  {
+    "id": "stammzahl-versuchsflaechen-buchenplenter-2009-th",
+    "groesse": "Stammzahl ab 7 cm BHD auf 13 Plenter-Versuchsflächen (je 1 ha)",
+    "spanne": [
+      188,
+      413
+    ],
+    "einheit": "Stämme/ha",
+    "bezugsjahr": 2009,
+    "geltung": "Thüringen (Keula, Hainich)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "Supplement 3",
+    "status": "belegt",
+    "anmerkung": "13 Flächen à 1 ha; Supplement 3 nennt kein Aufnahmejahr, Supplement 4 datiert die Durchmesserdaten derselben Flächen auf 2009"
+  },
+  {
+    "id": "grundflaeche-versuchsflaechen-buchenplenter-2009-th",
+    "groesse": "Grundfläche auf 13 Plenter-Versuchsflächen (je 1 ha)",
+    "spanne": [
+      20.8,
+      39.0
+    ],
+    "einheit": "m²/ha",
+    "bezugsjahr": 2009,
+    "geltung": "Thüringen (Keula, Hainich)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "Supplement 3",
+    "status": "belegt",
+    "anmerkung": "13 Flächen à 1 ha; Jahr wie oben aus Supplement 4 erschlossen"
+  },
+  {
+    "id": "eingriffsturnus-buchenplenterwald-hainich",
+    "groesse": "Eingriffsturnus (Umlaufzeit) Buchenplenterwald Hainich",
+    "wert": 5,
+    "einheit": "Jahre",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich)",
+    "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
+    "fundstelle": "Materials and Methods, Study sites",
+    "anmerkung": "Praxisangabe (Fritzlar und Biehl 2006, zitiert); Dörnaer Wald zu DDR-Zeiten 6–8 Jahre (droessler-2015-buchen-edellaubholz-hainich, S. 2) bzw. 'durchschnittlich achtjährig' (droessler-2025-bergahorn-thueringen, Abschnitt 'Bestandesgeschichte')",
+    "status": "belegt"
+  },
+  {
+    "id": "eingriffsmenge-buchenplenterwald-hainich",
+    "groesse": "Nutzungsmenge je Eingriff Buchenplenterwald Hainich",
+    "wert": 50,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich)",
+    "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
+    "fundstelle": "Materials and Methods, Study sites",
+    "anmerkung": "10–15 % des Vorrats; 75 % aus Bäumen über 50 cm BHD",
+    "status": "belegt"
+  },
+  {
+    "id": "zielvorrat-buchenplenterwald-hainich-praxis",
+    "groesse": "Zielvorrat Buchenplenterwald Hainich (Praxis)",
+    "spanne": [
+      300,
+      350
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich)",
+    "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
+    "fundstelle": "Materials and Methods, Study sites",
+    "status": "umstritten",
+    "anmerkung": "nach Fritzlar und Biehl 2006; andere Werte siehe Hessenmöller et al. 2018 und Drößler 2025"
+  },
+  {
+    "id": "totholz-buchenwald-altersklassenwald-hainich",
+    "groesse": "Totholzvorrat Buchenwald altersklassenwald",
+    "wert": 27.8,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2008,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
+    "fundstelle": "Materials and Methods, Study sites",
+    "anmerkung": "Mittel der Untersuchungsflächen; Bezugsjahr genähert (Aufnahmen 2008–2011)",
+    "status": "belegt"
+  },
+  {
+    "id": "starkbaeume-ueber65cm-buchenwald-altersklassenwald-hainich",
+    "groesse": "Bäume über 65 cm BHD, Buchenwald altersklassenwald",
+    "wert": 4.5,
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2008,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
+    "fundstelle": "Materials and Methods, Study sites",
+    "anmerkung": "Bezugsjahr genähert",
+    "status": "belegt"
+  },
+  {
+    "id": "totholz-buchenwald-plenterwald-hainich",
+    "groesse": "Totholzvorrat Buchenwald plenterwald",
+    "wert": 17.7,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2008,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
+    "fundstelle": "Materials and Methods, Study sites",
+    "anmerkung": "Mittel der Untersuchungsflächen; Bezugsjahr genähert (Aufnahmen 2008–2011)",
+    "status": "belegt"
+  },
+  {
+    "id": "starkbaeume-ueber65cm-buchenwald-plenterwald-hainich",
+    "groesse": "Bäume über 65 cm BHD, Buchenwald plenterwald",
+    "wert": 17.9,
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2008,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
+    "fundstelle": "Materials and Methods, Study sites",
+    "anmerkung": "Bezugsjahr genähert",
+    "status": "belegt"
+  },
+  {
+    "id": "totholz-buchenwald-ungenutzt-hainich",
+    "groesse": "Totholzvorrat Buchenwald ungenutzt",
+    "wert": 21.6,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2008,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
+    "fundstelle": "Materials and Methods, Study sites",
+    "anmerkung": "Mittel der Untersuchungsflächen; Bezugsjahr genähert (Aufnahmen 2008–2011)",
+    "status": "belegt"
+  },
+  {
+    "id": "starkbaeume-ueber65cm-buchenwald-ungenutzt-hainich",
+    "groesse": "Bäume über 65 cm BHD, Buchenwald ungenutzt",
+    "wert": 20.2,
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2008,
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
+    "fundstelle": "Materials and Methods, Study sites",
+    "anmerkung": "Bezugsjahr genähert",
+    "status": "belegt"
+  },
+  {
+    "id": "gamma-diversitaet-vorteil-akl-vs-plenter-hainich",
+    "groesse": "Mittlerer Vorsprung der regionalen Artenvielfalt (Artenzahl 0D) Altersklassenwald gegenüber Plenterwald",
+    "wert": 17.2,
+    "einheit": "%",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Hainich-Dün, Buchenwald)",
+    "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
+    "fundstelle": "Results",
+    "status": "umstritten",
+    "anmerkung": "15 Artengruppen; 1D 16,9 %, 2D 15,0 %; Waldspezialisten 18–21 %"
+  },
+  {
+    "id": "multidiversitaet-landschaft-rein-altersklassenwald-hainich",
+    "groesse": "Relative Multidiversität einer reinen altersklassenwald-Landschaft",
+    "einheit": "% des Maximums",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen (Hainich-Dün, Buchenwald)",
+    "quelle": "schall-2020-multidiversitaet-landschaft",
+    "fundstelle": "S. 1368, Results",
+    "status": "umstritten",
+    "anmerkung": "virtuelle Landschaften aus Resampling, 14 Artengruppen; 97,5 % für 0D und 1D, 97,1 % für 2D",
+    "wert": 97.5,
+    "spanne": [
+      97.1,
+      97.5
+    ]
+  },
+  {
+    "id": "multidiversitaet-landschaft-rein-plenterwald-hainich",
+    "groesse": "Relative Multidiversität einer reinen plenterwald-Landschaft",
+    "einheit": "% des Maximums",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen (Hainich-Dün, Buchenwald)",
+    "quelle": "schall-2020-multidiversitaet-landschaft",
+    "fundstelle": "S. 1368, Results",
+    "status": "umstritten",
+    "anmerkung": "virtuelle Landschaften aus Resampling, 14 Artengruppen; Spanne über Hill-Zahlen 0D–2D",
+    "spanne": [
+      84.5,
+      86.2
+    ]
+  },
+  {
+    "id": "multidiversitaet-landschaft-rein-ungenutzt-hainich",
+    "groesse": "Relative Multidiversität einer reinen ungenutzt-Landschaft",
+    "einheit": "% des Maximums",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen (Hainich-Dün, Buchenwald)",
+    "quelle": "schall-2020-multidiversitaet-landschaft",
+    "fundstelle": "S. 1368, Results",
+    "status": "umstritten",
+    "anmerkung": "virtuelle Landschaften aus Resampling, 14 Artengruppen; Spanne über Hill-Zahlen 0D–2D",
+    "spanne": [
+      86.7,
+      87.0
+    ]
+  },
+  {
+    "id": "gleichgewichtsvorrat-plenter-ch-gute-standorte",
+    "groesse": "Möglicher Vorrat im Plenterwald auf wüchsigen Standorten (Schweiz)",
+    "spanne": [
+      400,
+      500
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2011,
+    "geltung": "Schweiz (Tannen-Fichten-Buchen-Plenterwald, WSL-Versuchsflächen)",
+    "quelle": "zingg-2011-warum-plentern",
+    "fundstelle": "Abschnitt 'Naturnah heisst nicht natürlich'",
+    "status": "belegt",
+    "anmerkung": "Quelle spricht von 'möglichen' Vorräten auf den WSL-Versuchsflächen, nicht ausdrücklich von einem berechneten Gleichgewichtsvorrat"
+  },
+  {
+    "id": "gleichgewichtsvorrat-plenter-ch-hochlagen",
+    "groesse": "Möglicher Vorrat im Plenterwald auf höher gelegenen, weniger wüchsigen Standorten (Schweiz)",
+    "spanne": [
+      200,
+      300
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2011,
+    "geltung": "Schweiz (WSL-Versuchsflächen)",
+    "quelle": "zingg-2011-warum-plentern",
+    "fundstelle": "Abschnitt 'Naturnah heisst nicht natürlich'",
+    "status": "belegt",
+    "anmerkung": "wie oben; Online-Fassung, gleicher Absatz"
+  },
+  {
+    "id": "vorrat-duersrueti-reservat-1914",
+    "groesse": "Vorrat Plenterwald Dürsrüti (Reservat) bei Versuchsbeginn",
+    "wert": 900,
+    "einheit": "m³/ha",
+    "bezugsjahr": 1914,
+    "geltung": "Schweiz, Emmental (Lauperswil BE)",
+    "quelle": "zingg-2011-warum-plentern",
+    "fundstelle": "Abschnitt 'Plentern heisst Holz nutzen'",
+    "anmerkung": "Beispiel für Überbevorratung; 2004 nur noch 240 m³/ha",
+    "status": "belegt"
+  },
+  {
+    "id": "vorrat-duersrueti-2004",
+    "groesse": "Vorrat Dürsrüti 2004 (Reservat / Versuchsfläche)",
+    "spanne": [
+      240,
+      380
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2004,
+    "geltung": "Schweiz, Emmental",
+    "quelle": "zingg-2011-warum-plentern",
+    "fundstelle": "Abschnitt 'Plentern heisst Holz nutzen'",
+    "anmerkung": "240 Reservat, 380 Versuchsfläche, nach Zusammenbruch ab 1974",
+    "status": "belegt"
+  },
+  {
+    "id": "zuwachs-duersrueti-aktuell",
+    "groesse": "Zuwachs Dürsrüti nach Vorratsabbau (Reservat / Versuchsfläche)",
+    "spanne": [
+      17,
+      19
+    ],
+    "einheit": "m³/ha/Jahr",
+    "bezugsjahr": 2011,
+    "geltung": "Schweiz, Emmental",
+    "quelle": "zingg-2011-warum-plentern",
+    "fundstelle": "Abschnitt 'Plentern heisst Holz nutzen'",
+    "anmerkung": "vorher 14–15; Zuwachs jetzt überwiegend an jüngeren, dünneren Bäumen",
+    "status": "belegt"
+  },
+  {
+    "id": "strukturverlust-ohne-nutzung-plenter-ch",
+    "groesse": "Zeit, bis ein ungenutzter Plenterwald auf gutem Standort seine Struktur verliert",
+    "spanne": [
+      20,
+      50
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2011,
+    "geltung": "Schweiz",
+    "quelle": "zingg-2011-warum-plentern",
+    "fundstelle": "Abschnitt 'Plentern heisst Holz nutzen'",
+    "status": "belegt"
+  },
+  {
+    "id": "starkholzanteil-nutzung-plenter-ch-gut",
+    "groesse": "Anteil Starkholz (ab 52 cm) an den genutzten Bäumen, gute Standorte",
+    "wert": 60,
+    "einheit": "%",
+    "bezugsjahr": 2011,
+    "geltung": "Schweiz (WSL-Versuchsflächen)",
+    "quelle": "zingg-2011-warum-plentern",
+    "fundstelle": "Abschnitt 'Die Plenterung rechnet sich ökonomisch'",
+    "anmerkung": "höhere, weniger wüchsige Standorte etwa 12 %",
+    "status": "belegt"
+  },
+  {
+    "id": "starkholzanteil-nutzung-plenter-ch-hochlagen",
+    "groesse": "Anteil Starkholz (ab 52 cm) an den genutzten Bäumen, höher gelegene Standorte",
+    "wert": 12,
+    "einheit": "%",
+    "bezugsjahr": 2011,
+    "geltung": "Schweiz (WSL-Versuchsflächen)",
+    "quelle": "zingg-2011-warum-plentern",
+    "fundstelle": "Abschnitt 'Die Plenterung rechnet sich ökonomisch'",
+    "status": "belegt"
+  },
+  {
+    "id": "zuwachs-plenterwald-schwarzwald-1950-2001",
+    "groesse": "Mittlerer Volumenzuwachs Tannen-Fichten-Plenterwald (7 FVA-Versuchsflächen)",
+    "wert": 11,
+    "einheit": "Vfm/ha/Jahr",
+    "bezugsjahr": 2001,
+    "geltung": "Baden-Württemberg, Schwarzwald",
+    "quelle": "lenk-kenk-2007-wachstum-plenterwald",
+    "fundstelle": "Online-Fassung, Teil Vorrat und Zuwachs",
+    "anmerkung": "Zeitraum 1950–2001; Periodenschwankung bis 70 %",
+    "status": "belegt"
+  },
+  {
+    "id": "zuwachsanteil-starkholz-plenter-schwarzwald",
+    "groesse": "Anteil des Starkholzes am Volumenzuwachs",
+    "wert": 75,
+    "einheit": "%",
+    "bezugsjahr": 2001,
+    "geltung": "Baden-Württemberg, Schwarzwald",
+    "quelle": "lenk-kenk-2007-wachstum-plenterwald",
+    "fundstelle": "Online-Fassung, Teil Vorrat und Zuwachs",
+    "anmerkung": "'etwa drei Viertel' bei etwa einem Drittel des Vorrats; Zieldurchmesser 80 cm über 80 %, 60 cm etwa zwei Drittel",
+    "status": "belegt"
+  },
+  {
+    "id": "eingriffsturnus-plenter-schwarzwald",
+    "groesse": "Eingriffsturnus FVA-Plenterwald-Versuchsflächen",
+    "wert": 5,
+    "einheit": "Jahre",
+    "bezugsjahr": 2001,
+    "geltung": "Baden-Württemberg, Schwarzwald",
+    "quelle": "lenk-kenk-2007-wachstum-plenterwald",
+    "fundstelle": "Online-Fassung, Teil Versuchsflächen",
+    "status": "belegt"
+  },
+  {
+    "id": "nutzung-planmaessig-plenter-schwarzwald",
+    "groesse": "Planmäßige Nutzung (Hiebsatz) Plenterwald-Versuchsflächen",
+    "wert": 7.5,
+    "einheit": "Efm/ha/Jahr",
+    "bezugsjahr": 2001,
+    "geltung": "Baden-Württemberg, Schwarzwald",
+    "quelle": "lenk-kenk-2007-sorten-risiken-plenterwald",
+    "fundstelle": "Online-Fassung, Abschnitt 'Ergebnisse', Unterabschnitt 'Sortenproduktion'",
+    "anmerkung": "Zeitraum 1950–2001",
+    "status": "belegt"
+  },
+  {
+    "id": "schadholz-plenter-schwarzwald",
+    "groesse": "Zufällige Nutzung (Schadholz) Plenterwald-Versuchsflächen",
+    "spanne": [
+      1.5,
+      2.0
+    ],
+    "einheit": "Efm/ha/Jahr",
+    "bezugsjahr": 2001,
+    "geltung": "Baden-Württemberg, Schwarzwald",
+    "quelle": "lenk-kenk-2007-sorten-risiken-plenterwald",
+    "fundstelle": "Online-Fassung, Abschnitt 'Zufällige Nutzungen' und 'Zusammenfassung'",
+    "anmerkung": "Altersklassenwald der Umgebung 2,5–3,0; Vergleichbarkeit eingeschränkt",
+    "status": "belegt"
+  },
+  {
+    "id": "schadholz-altersklassenwald-schwarzwald",
+    "groesse": "Zufällige Nutzung (Schadholz) im umliegenden Altersklassenwald",
+    "spanne": [
+      2.5,
+      3.0
+    ],
+    "einheit": "Efm/ha/Jahr",
+    "bezugsjahr": 2001,
+    "geltung": "Baden-Württemberg, Schwarzwald",
+    "quelle": "lenk-kenk-2007-sorten-risiken-plenterwald",
+    "fundstelle": "Online-Fassung, Abschnitt 'Zufällige Nutzungen'",
+    "status": "umstritten",
+    "anmerkung": "Standorte nicht direkt vergleichbar"
+  },
+  {
+    "id": "schadholzanteil-einschlag-plenter-schwarzwald",
+    "groesse": "Anteil zufälliger Nutzungen am Gesamteinschlag, Plenterwald-Versuchsflächen",
+    "wert": 21,
+    "spanne": [
+      16,
+      23
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2001,
+    "geltung": "Baden-Württemberg, Schwarzwald",
+    "quelle": "lenk-kenk-2007-sorten-risiken-plenterwald",
+    "fundstelle": "Online-Fassung, Abschnitt 'Zufällige Nutzungen' (Text zu Tab. 1)",
+    "anmerkung": "Sturm 9, Schnee 5, Sonstiges 5, abgestorben 2 %; Süd 16, Nord 23 %",
+    "status": "belegt"
+  },
+  {
+    "id": "starkholzanteil-stammholz-plenter-schwarzwald",
+    "groesse": "Anteil Stammholz der Stärkeklassen L3b und stärker, Plenterwald-Versuchsflächen",
+    "wert": 60,
+    "spanne": [
+      52,
+      60
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2001,
+    "geltung": "Baden-Württemberg, Schwarzwald",
+    "quelle": "lenk-kenk-2007-sorten-risiken-plenterwald",
+    "fundstelle": "Online-Fassung, Abschnitt 'Ergebnisse', Unterabschnitt 'Sortenproduktion'",
+    "anmerkung": "'fast 60 %'; Zieldurchmesser 60 cm: 52 %, 80 cm: 60 %",
+    "status": "belegt"
+  },
+  {
+    "id": "starkholzanteil-stammholz-staatswald-bw",
+    "groesse": "Anteil Stammholz der Stärkeklassen L3b und stärker, Staatswald Baden-Württemberg (Fi/Ta/Dgl)",
+    "wert": 20,
+    "einheit": "%",
+    "bezugsjahr": 2001,
+    "geltung": "Baden-Württemberg",
+    "quelle": "lenk-kenk-2007-sorten-risiken-plenterwald",
+    "fundstelle": "Online-Fassung, Abschnitt 'Ergebnisse', Unterabschnitt 'Sortenproduktion'",
+    "anmerkung": "Fichten-, Tannen- und Douglasien-Stammholz 1953–2001 (Klassen L3b und stärker); Staatswald Todtmoos (Femelschlag, Forstwirtschaftsjahre 1985–1989) 42 %",
+    "status": "belegt"
+  },
+  {
+    "id": "zuwachs-buchen-edellaubholz-doerna-2000-2015",
+    "groesse": "Zuwachs plenterartiger Buchen-Edellaubholz-Mischbestand",
+    "spanne": [
+      11.2,
+      11.5
+    ],
+    "einheit": "m³/ha/Jahr",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Dörnaer Wald (Hainich-Nordrand)",
+    "quelle": "droessler-2015-buchen-edellaubholz-hainich",
+    "fundstelle": "S. 4",
+    "anmerkung": "Fläche 1: 11,2 (2000–2015); Fläche 2: 11,5 nur für 2006–2015, weil eine Nutzung 2001 nicht vollständig dokumentiert war; Derbholz",
+    "status": "belegt"
+  },
+  {
+    "id": "zuwachs-buchen-edellaubholz-doerna-2000-2021",
+    "groesse": "Zuwachs plenterartiger Buchen-Edellaubholz-Mischbestand",
+    "spanne": [
+      10.2,
+      10.4
+    ],
+    "einheit": "Vfm/ha/Jahr",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen, Dörnaer Wald (Hainich-Nordrand)",
+    "quelle": "droessler-2025-bergahorn-thueringen",
+    "fundstelle": "Abschnitt 'Der Standort'",
+    "status": "belegt"
+  },
+  {
+    "id": "vorrat-buchen-edellaubholz-doerna-2021",
+    "groesse": "Vorrat plenterartiger Buchen-Edellaubholz-Mischbestand 2021",
+    "spanne": [
+      438,
+      493
+    ],
+    "einheit": "Vfm/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen, Dörnaer Wald",
+    "quelle": "droessler-2025-bergahorn-thueringen",
+    "fundstelle": "Abschnitt 'Bestandesgeschichte'",
+    "anmerkung": "2000: 320 und 368 Vfm/ha",
+    "status": "belegt"
+  },
+  {
+    "id": "optimalvorrat-buchenplenterwald-droessler",
+    "groesse": "Als eher optimal angesehener Vorrat im Buchenplenterwald",
+    "spanne": [
+      250,
+      350
+    ],
+    "einheit": "Vfm/ha",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "droessler-2025-bergahorn-thueringen",
+    "fundstelle": "Abschnitt 'Bestandesgeschichte'",
+    "status": "umstritten",
+    "anmerkung": "Einschätzung des Autors; vgl. Hessenmöller et al. 2018: 296–377 m³/ha"
+  },
+  {
+    "id": "vorrat-doerna-1934",
+    "groesse": "Mittlerer Derbholzvorrat Gerechtigkeitswald Dörna",
+    "wert": 272,
+    "einheit": "m³/ha",
+    "bezugsjahr": 1934,
+    "geltung": "Thüringen, Dörnaer Wald (166 ha)",
+    "quelle": "droessler-2015-buchen-edellaubholz-hainich",
+    "fundstelle": "S. 2",
+    "anmerkung": "Zuwachs 5 m³/ha/Jahr, Hiebsatz 5,26 m³/ha/Jahr laut Betriebswerk 1934",
+    "status": "belegt"
+  },
+  {
+    "id": "hiebsatz-doerna-1935",
+    "groesse": "Hiebsatz Betriebsplan 1935–1944",
+    "wert": 5.26,
+    "einheit": "m³/ha/Jahr",
+    "bezugsjahr": 1935,
+    "geltung": "Thüringen, Dörnaer Wald",
+    "quelle": "droessler-2015-buchen-edellaubholz-hainich",
+    "fundstelle": "S. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "lueckendurchmesser-min-bergahorn",
+    "groesse": "Mindestdurchmesser einer Kronenlücke für das Einwachsen von Bergahorn im Buchen-Dauerwald",
+    "spanne": [
+      10,
+      12
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen (Muschelkalk, Hainich)",
+    "quelle": "droessler-2025-bergahorn-thueringen",
+    "fundstelle": "Abschnitt 'Die Förderung des Bergahorns'",
+    "anmerkung": "Lochhieb mit Entnahme von 2–4 Oberschichtbäumen, danach alle 6–8 Jahre Randbäume entnehmen; Wert geht auf eine Referendararbeit zurück (Ohland 2000, zitiert in droessler-2015-buchen-edellaubholz-hainich, S. 6)",
+    "status": "belegt"
+  },
+  {
+    "id": "dhd-zuwachs-bergahorn-plenter-doerna",
+    "groesse": "Mittlerer Durchmesserzuwachs Bergahorn im plenterartigen Bestand",
+    "wert": 0.5,
+    "spanne": [
+      0.1,
+      1.0
+    ],
+    "einheit": "cm/Jahr",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Dörnaer Wald",
+    "quelle": "droessler-2015-buchen-edellaubholz-hainich",
+    "fundstelle": "S. 4 und S. 6",
+    "status": "belegt",
+    "anmerkung": "Mittel aller gemessenen Bergahorne 2000–2015; Spanne 0,1–1,0 cm/Jahr (S. 6); vorwüchsige Ahorne laut droessler-2025-bergahorn-thueringen 0,7 cm/Jahr"
+  },
+  {
+    "id": "lochgroesse-min-eiche",
+    "groesse": "Theoretische Mindest-Lochgröße für kleinflächige Eichenverjüngung",
+    "spanne": [
+      0.06,
+      0.08
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 2014,
+    "geltung": "Mitteleuropa (Literaturangabe nach Schütz 1991)",
+    "quelle": "mueller-kroehling-2014-eichenwaelder-ffh",
+    "fundstelle": "S. 66",
+    "status": "umstritten",
+    "anmerkung": "Angabe stammt aus Schütz (1991), zitiert bei Müller-Kroehling; Lochdurchmesser im Mittel etwa 30 m; nur mit intensiver, wiederholter mechanischer Konkurrenzregelung"
+  },
+  {
+    "id": "ertragswertsteigerung-stabilitaet-buche",
+    "groesse": "Steigerung des Ertragswerts durch marktangepassten Verkauf dank Stabilität, Buche",
+    "wert": 35,
+    "einheit": "%",
+    "bezugsjahr": 2010,
+    "geltung": "Mitteleuropa (Modellrechnung)",
+    "quelle": "knoke-2010-dauerwald-oekonomie",
+    "fundstelle": "S. 32",
+    "status": "schaetzung",
+    "anmerkung": "nach Knoke und Wurm 2006; Fichte etwa 25 %; Modellergebnis"
+  },
+  {
+    "id": "ertragswertsteigerung-stabilitaet-fichte",
+    "groesse": "Steigerung des Ertragswerts durch marktangepassten Verkauf dank Stabilität, Fichte",
+    "wert": 25,
+    "einheit": "%",
+    "bezugsjahr": 2010,
+    "geltung": "Mitteleuropa (Modellrechnung)",
+    "quelle": "knoke-2010-dauerwald-oekonomie",
+    "fundstelle": "S. 32",
+    "status": "schaetzung",
+    "anmerkung": "nach Knoke und Wurm 2006; Modellergebnis"
+  },
+  {
+    "id": "umlaufzeit-beispiel-7m3-2-5ha",
+    "groesse": "Umlaufzeit für 100 m³ Erntemenge bei 7 m³/ha/Jahr Zuwachs und 2,5 ha",
+    "wert": 6,
+    "einheit": "Jahre",
+    "bezugsjahr": 2011,
+    "geltung": "Schweiz (Rechenbeispiel)",
+    "quelle": "zingg-2011-warum-plentern",
+    "fundstelle": "Abschnitt 'Plentern heisst Holz nutzen', Abb. 6",
+    "anmerkung": "12 m³/ha/Jahr auf 1 ha: etwa 8 Jahre",
+    "status": "belegt"
+  },
+  {
+    "id": "umlaufzeit-beispiel-12m3-1ha",
+    "groesse": "Umlaufzeit für 100 m³ Erntemenge bei 12 m³/ha/Jahr Zuwachs und 1 ha",
+    "wert": 8,
+    "einheit": "Jahre",
+    "bezugsjahr": 2011,
+    "geltung": "Schweiz (Rechenbeispiel)",
+    "quelle": "zingg-2011-warum-plentern",
+    "fundstelle": "Abschnitt 'Plentern heisst Holz nutzen', Abb. 6",
+    "status": "belegt"
+  },
+  {
+    "id": "vorrat-eichenreiche-plenterflaechen-ch",
+    "groesse": "Vorrat eichenreicher WSL-Plenter-Überführungsflächen (Muttenz, Rheinau)",
+    "spanne": [
+      315,
+      388
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2012,
+    "geltung": "Schweiz (Muttenz, Rheinau)",
+    "quelle": "zingg-2012-ueberall-plentern",
+    "fundstelle": "Abschnitt 'Plentern mit Buche und Eiche'",
+    "status": "belegt",
+    "anmerkung": "laut Autor für Eiche deutlich zu hoch; Mittelwald-Literaturwert höchstens 130 m³/ha"
+  },
+  {
+    "id": "vorrat-max-mittelwald-literatur-ch",
+    "groesse": "Obergrenze Vorrat im Mittelwald (Literaturangabe) als Orientierung für Eichen-Dauerwald",
+    "wert": 130,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2012,
+    "geltung": "Mitteleuropa (Literaturangabe)",
+    "quelle": "zingg-2012-ueberall-plentern",
+    "fundstelle": "Abschnitt 'Plentern mit Buche und Eiche'",
+    "status": "schaetzung",
+    "anmerkung": "Herkunft der Literaturangabe in der Quelle nicht genannt"
+  },
+  {
+    "id": "zuwachs-ueberfuehrung-ebnet-mammern",
+    "groesse": "Zuwachs laubholzreiche Überführungsfläche Ebnet (Buche 61 %, Eiche 7 %)",
+    "wert": 8,
+    "einheit": "m³/ha/Jahr",
+    "bezugsjahr": 2012,
+    "geltung": "Schweiz, Mammern TG",
+    "quelle": "zingg-2012-ueberall-plentern",
+    "fundstelle": "Abb. 1",
+    "status": "belegt",
+    "anmerkung": "Vorrat 319 m³/ha, Grundfläche 26 m²/ha"
+  }
+]

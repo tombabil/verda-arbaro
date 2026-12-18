@@ -1,0 +1,55 @@
+---
+titel: Jagdmethoden auf Schalenwild – Ansitz, Pirsch, Bewegungsjagd
+thema: wild-jagd
+status: offen
+stand: 2026-12-18
+geltung: Thüringen
+quellen: [thjg-2025, tlt-2017-drs-6-4860-jagd-suedthueringen, thuerjzvo-2019]
+---
+
+# Jagdmethoden auf Schalenwild
+
+## Kurzfassung
+
+Schalenwild wird vor allem auf drei Arten bejagt: vom Hochsitz (Ansitz), beim leisen Umhergehen (Pirsch) und in Gesellschaftsjagden, bei denen Wild in Bewegung gebracht wird (Bewegungsjagd, zum Beispiel Drückjagd). Thüringen definiert Gesellschafts-, Treib- und Drückjagd im Gesetz und verbietet die Treibjagd auf Schalenwild außer Schwarzwild. Belastbare, frei zugängliche Vergleichsstudien zu Aufwand und Wirksamkeit der Methoden wurden in dieser Recherche nicht gefunden; der Eintrag hat deshalb den Status `offen`.
+
+## Grundlagen
+
+**Gesetzliche Begriffe in Thüringen** [thjg-2025, § 30]:
+
+- **Gesellschaftsjagd:** jede Jagd mit mehr als vier Jägern.
+- **Treibjagd:** Gesellschaftsjagd, bei der Treiber oder andere Helfer, auch mit Hunden, das Wild den Schützen zutreiben.
+- **Drückjagd:** Gesellschaftsjagd, bei der nur wenige Personen, auch mit kurz jagenden Hunden, das Schalenwild so beunruhigen, dass es seinen Einstand verlässt und meist ruhig an den Schützen vorbeiwechselt.
+
+Ansitz und Pirsch sind im Gesetz nicht eigens definiert; sie sind Formen der Einzeljagd.
+
+**Regeln.** Treibjagd auf Schalenwild ist verboten, außer auf Schwarzwild [thjg-2025, § 29 Abs. 3 Nr. 2]. Wer mit einer Langwaffe an Gesellschaftsjagden teilnimmt, auf denen Wild gezielt bewegt wird, muss einen höchstens ein Jahr alten Schießnachweis auf bewegliche Ziele vorlegen [thjg-2025, § 29 Abs. 2]. Bleihaltiger Schrot ist verboten [thjg-2025, § 29 Abs. 3 Nr. 5]. Rehböcke dürfen in Thüringen nur auf Gesellschaftsjagden auch vom 16. Oktober bis 15. Januar erlegt werden [thuerjzvo-2019, § 2].
+
+**Beispiel aus dem Staatswald.** Im Forstamt Oberhof wurden in 16 Drückjagden (Januar 2016 bis November 2017) 239 Stück Schalenwild erlegt: 71 Rotwild, 109 Rehwild, 59 Schwarzwild. Die Landesregierung hält Drückjagden auch während der Brunft des Rotwilds für wildbiologisch unbedenklich; die Wahl der Methode liegt beim Jagdausübungsberechtigten [tlt-2017-drs-6-4860-jagd-suedthueringen, S. 2].
+
+## Zahlen
+
+| Größe | Wert | Fundstelle |
+|---|---|---|
+| Schwelle Gesellschaftsjagd | mehr als 4 Jäger | [thjg-2025, § 30 Abs. 1] |
+| Alter Schießnachweis | höchstens 1 Jahr | [thjg-2025, § 29 Abs. 2] |
+| Mittlere Strecke je Drückjagd, Beispiel Oberhof | ca. 15 Stück | [tlt-2017-drs-6-4860-jagd-suedthueringen, S. 2], eigene Division |
+
+## Streitpunkte
+
+Ob Bewegungsjagden den Abschuss effizienter machen und weniger stören als häufiger Ansitz, oder ob sie das Wild beunruhigen und Familienverbände schädigen, ist umstritten. Im Landtag wurde Letzteres behauptet; die Landesregierung widersprach [tlt-2017-drs-6-4860-jagd-suedthueringen, S. 2]. Wissenschaftliche Belege für beide Seiten wurden hier nicht gelesen.
+
+## Bedeutung für Waldbesitzer
+
+Bewegungsjagden brauchen Organisation, Hundeführer und Sicherheitsvorkehrungen, bringen aber an einem Tag viel Strecke. Ansitz erfordert viele Stunden über das Jahr. Welche Mischung für den eigenen Wald günstig ist, lässt sich mit den hier gelesenen Quellen nicht beziffern.
+
+## Bedeutung für die Simulation
+
+- Bewegungsjagd als Ereignis mit Strecke von etwa 15 Stück (Einzelbeispiel Staatswald, Schätzung) und Vorbereitungsaufwand.
+- Treibjagd auf Reh-, Rot-, Dam- und Muffelwild ist in Thüringen nicht zulässig.
+
+## Offene Fragen
+
+- Studien zu Stunden je erlegtem Stück bei Ansitz, Pirsch und Drückjagd.
+- Studien zu Störungswirkung und Verbiss nach Bewegungsjagden.
+- Unfallstatistik und Sicherheitsregeln (Unfallverhütungsvorschrift Jagd) – nicht gelesen.

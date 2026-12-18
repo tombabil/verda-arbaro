@@ -1,0 +1,88 @@
+---
+titel: Waldbrand – Statistik, Risikofaktoren, Thüringen
+thema: klima-schaeden
+status: umstritten
+stand: 2026-12-18
+geltung: Deutschland, Thüringen, Brandenburg, Sachsen
+quellen: [ble-2026-waldbrandstatistik-2025, ble-2026-pm-waldbrandstatistik-2025, ble-2023-waldbrandstatistik-2022, ble-2019-waldbrandstatistik-2018, thueringenforst-2026-waldschutzinfo-waldbrand, mik-bb-2023-waldbrandbericht-2022, sachsen-2023-expertenkommission-waldbraende, mueller-2023-gutachten-waldbrand-totholz, thuerwaldg-2020, thuerwaldg-2026]
+---
+
+# Waldbrand
+
+## Kurzfassung
+
+In Deutschland brennt es im Mittel gut 1.100-mal im Jahr auf zusammen knapp 900 ha Wald [ble-2026-waldbrandstatistik-2025, Übersicht 7]. In Jahren wie 2018, 2019, 2022 und 2025 sind es mehrere tausend Hektar, vor allem in Brandenburg und Sachsen. Thüringen hat bislang wenige und kleine Brände. 2025 brachte aber mit 82,5 ha bei Gösselsdorf auf der Saalfelder Höhe den bislang größten Einzelbrand in Thüringen [thueringenforst-2026-waldschutzinfo-waldbrand, Seite 2]. Trockenheit, Nadelholz, Kampfmittel im Boden und Schadholz nach Kalamitäten verschärfen die Lage. Wie stark Totholz Brände antreibt, ist fachlich umstritten.
+
+## Grundlagen
+
+### Risikofaktoren
+
+- **Witterung:** In der Thüringer Saison 2025 (März–Oktober) fielen 419 mm Regen, deutlich weniger als im Mittel von 502 mm [thueringenforst-2026-waldschutzinfo-waldbrand, Seite 1]. 99,6 % der Brandfläche entstanden an Tagen mit Waldbrandgefahrenstufe 3 oder 4 des Deutschen Wetterdienstes [thueringenforst-2026-waldschutzinfo-waldbrand, Seite 4]. In Brandenburg verursachten Brände bei Stufe 4 und 5 98 % der Fläche 2022 [mik-bb-2023-waldbrandbericht-2022, S. 10].
+- **Baumart und Boden:** In Brandenburg erhöhen Kiefer, leichte Sandböden mit wenig Wasserspeicher und subkontinentales Klima das Risiko [mik-bb-2023-waldbrandbericht-2022, S. 8]. In Thüringen waren 2025 98,3 % der Brandfläche Nadelholz [thueringenforst-2026-waldschutzinfo-waldbrand, Seite 4].
+- **Kampfmittel:** Etwa 292.000 ha des brandenburgischen Waldes stehen unter Kampfmittelverdacht. Dort kann am Boden oft nur aus sicherem Abstand gelöscht werden [mik-bb-2023-waldbrandbericht-2022, S. 8, 11].
+- **Schadholz und Totholz:** 2022 erhöhten Kalamitätsholz aus Stürmen, Trockenstress und Insektenbefall das Risiko in Brandenburg [mik-bb-2023-waldbrandbericht-2022, S. 8]. Im Brandgebiet der Sächsischen Schweiz lag auf etwa der Hälfte der Fläche gehäuft starkes Totholz [sachsen-2023-expertenkommission-waldbraende, S. 29]. Zur Wirkung siehe Streitpunkte.
+- **Ursachen:** 2025 bundesweit etwa 46 % unbekannt, 27 % Fahrlässigkeit, 19 % vermutlich Vorsatz [ble-2026-pm-waldbrandstatistik-2025, S. 1–2]. In Thüringen 65 % unbekannt, 18 % Brandstiftung, 14 % Fahrlässigkeit [thueringenforst-2026-waldschutzinfo-waldbrand, Seite 4].
+- **Schnelle Entdeckung:** Bei über 99 % der Waldbrände in Deutschland vergehen bis zur Entdeckung etwa 10 Minuten und bis zum Löschbeginn etwa 15 Minuten nach Alarm; sie sind binnen höchstens zwei Stunden unter Kontrolle und bleiben meist unter 1 ha [mueller-2023-gutachten-waldbrand-totholz, S. 3].
+
+### Rechtsrahmen Thüringen
+
+Im Wald und bis 100 m Abstand ist es verboten, offenes Feuer oder Licht anzuzünden (außer an genehmigten Feuerstellen), Bodendecken abzubrennen oder glimmende Gegenstände wegzuwerfen [thuerwaldg-2026, § 12 Abs. 2]. Waldbesitzer müssen den Wald nach besten Kräften auch gegen Feuer schützen [thuerwaldg-2026, § 11 Abs. 1]. Seit 2024 nennt § 12 Abs. 7 neben Eisenbahnlinien auch Windkraftanlagen als besondere Gefahrenquellen; Eigentümer oder Betreiber müssen dort auf eigene Kosten Schutzstreifen anlegen [gvbl-th-2024-nr2-thuerwaldg; thuerwaldg-2026, § 12 Abs. 7]. Beschreibung der Normen, keine Rechtsberatung.
+
+## Zahlen
+
+### Deutschland (BLE-Statistik)
+
+| Jahr | Brände | Fläche (ha) |
+|---|---|---|
+| 2018 | 1.708 | 2.349 |
+| 2019 | 1.523 | 2.711 |
+| 2020 | 1.360 | 368 |
+| 2021 | 548 | 148 |
+| 2022 | 2.397 | 3.058 |
+| 2023 | 1.059 | 1.240 |
+| 2024 | 563 | 334 |
+| 2025 | 1.175 | 2.626 |
+| Mittel 1991–2025 | 1.140 | 894,8 |
+
+Quelle: [ble-2026-waldbrandstatistik-2025, Übersicht 7]. Spitzenjahr der Reihe ist 1992 mit 4.908 ha.
+
+### Länder
+
+| | 2018 Brände / ha | 2022 Brände / ha | 2025 Brände / ha |
+|---|---|---|---|
+| Brandenburg | 512 / 1.674,09 | 523 / 1.425,66 | 317 / 252 |
+| Sachsen | 211 / 305,52 | 217 / 785,43 | 114 / 1.893,55 |
+| Thüringen | 43 / 11,24 | 72 / 22,35 | 51 / 85,85 |
+
+Quellen: [ble-2019-waldbrandstatistik-2018, Übersicht 1B; ble-2023-waldbrandstatistik-2022, S. 4, Übersicht 1B; ble-2026-pm-waldbrandstatistik-2025, S. 1; ble-2026-waldbrandstatistik-2025, Übersicht 1B].
+
+### Thüringen 2025 im Detail
+
+- 49 Brände ohne Bundesforst (2024: 33). Das ist nach 2003 (90) und 2022 (70) die dritthöchste Zahl seit 1995 [thueringenforst-2026-waldschutzinfo-waldbrand, Seite 1].
+- Brandfläche 85,7 ha, Rekord; davon 82,5 ha ein einziger Brand am 02.07.2025 bei Gösselsdorf (Forstamt Saalfeld-Rudolstadt). Vorjahresrekord 34,9 ha, davon 29 ha bei Ronneburg [thueringenforst-2026-waldschutzinfo-waldbrand, Seite 2; Anlage Nr. 34].
+- Brände nach Monat (inkl. Bundeswald): März 4, April 10, Mai 13, Juni 7, Juli 12, August 3, September 1, Oktober 1 [ble-2026-waldbrandstatistik-2025, Übersicht 5B].
+- 69 % der Brände in Ostthüringer Gebieten mit mittlerem Waldbrandrisiko [thueringenforst-2026-waldschutzinfo-waldbrand, Seite 4].
+
+## Streitpunkte
+
+**Fördert Totholz große Brände?**
+- Die sächsische Expertenkommission nennt die anhaltende Borkenkäferkalamität in Fichtenbeständen als Verschärfung des Brandrisikos 2022. Im Nationalpark erschwerten starke stehende und liegende Totholzstämme den Einsatzkräften den Zugang [sachsen-2023-expertenkommission-waldbraende, S. 3]. Sie empfiehlt, Totholz in Siedlungsnähe zu verringern und entlang von Rettungswegen eine Baumlänge breit zu entfernen [sachsen-2023-expertenkommission-waldbraende, S. 3–4]. Auch in Brandenburg nennt der Landesbericht Kalamitätsholz als Verstärker [mik-bb-2023-waldbrandbericht-2022, S. 8]. In Treuenbrietzen brannte 2022 eine Fläche mit sehr viel Totholz, die schon 2018 gebrannt hatte, erneut [mik-bb-2023-waldbrandbericht-2022, S. 12].
+- Das Gutachten von Müller (TU Dresden), wie die Kommission auf Grundlage eines Kabinettsbeschlusses der Sächsischen Staatsregierung entstanden, kommt für den Nationalpark Sächsische Schweiz zu einem anderen Schluss. Dickes Totholz über 7 cm verkohlte meist nur außen. Nach Aussagen der Einsatzkräfte hat es die Ausbreitung in der Fläche nicht beschleunigt; die Feuerfront kam nach deren Schätzung etwa 1 m pro Minute voran, in Kiefernwäldern des Tieflands ist etwa 1 km pro Stunde üblich. Feines Totholz verlängert aber Bodenfeuer und Glutnester, und weißfaule Stämme können durchbrennen [mueller-2023-gutachten-waldbrand-totholz, S. 11–13, 15, 19].
+- Beide Befunde passen zusammen, wenn man unterscheidet: Totholz erschwert Löschen und Nachlöschen und verlängert Brände, treibt aber nicht unbedingt die Feuerfront an. Diese Deutung ist eine Synthese und nicht als solche belegt.
+
+**Zahlen 2025 zur Baumartengruppe (geklärt):** Die BLE-Pressemitteilung nennt 1.612 ha Laubholz [ble-2026-pm-waldbrandstatistik-2025, S. 1]. Im Tabellenwerk stehen 886,3 ha Laubholz und 725,3 ha Nichtholzboden [ble-2026-waldbrandstatistik-2025, Übersicht 1B]. Eine Anmerkung im Tabellenwerk erklärt, dass eine frühere Fassung die 725,28 ha Nichtholzboden dem Laubholz zugeschlagen hatte. Die Zahl der Pressemitteilung beruht offenbar auf dieser Fassung. Maßgeblich ist das berichtigte Tabellenwerk.
+
+## Bedeutung für Waldbesitzer
+
+Thüringer Brände sind bisher klein. Der Fall Gösselsdorf zeigt aber, dass auch hier bei Gefahrenstufe 4 große Flächen brennen können, vor allem in Nadelholz und Kalamitätsflächen in Ostthüringen [thueringenforst-2026-waldschutzinfo-waldbrand, Seiten 2, 4]. Vorbeugung: Wege befahrbar halten und Feuerverbote beachten. Laubholz-Mischung wirkt nach der Kommission langfristig risikomindernd [sachsen-2023-expertenkommission-waldbraende, S. 3–4].
+
+## Bedeutung für die Simulation
+
+- Brandwahrscheinlichkeit je Tag aus der Gefahrenstufe; Thüringer Monatsverteilung als Saisonkurve (Kennungen `waldbrand-*`).
+- Flächenverteilung: sehr viele Kleinstbrände unter 1 ha, seltene Großbrände. In Thüringen bisher höchstens 82,5 ha, in Brandenburg mehrere hundert Hektar je Brand.
+- Totholz sollte die Löschdauer erhöhen, nicht zwingend die Ausbreitungsgeschwindigkeit (umstritten).
+
+## Offene Fragen
+
+- Eine Thüringer Zeitreihe aller Jahre seit 1995 (Zahl und Fläche) liegt nur als Grafik vor und wurde nicht ausgelesen.
+- Brandschadenkosten je Hektar wurden nicht recherchiert (nur Bundessumme 2022: 5,14 Mio. Euro [ble-2026-waldbrandstatistik-2025, Übersicht 7]).
