@@ -1,0 +1,95 @@
+# Regeln der Wissensbasis
+
+Diese Regeln gelten für jede Datei in `wissen/` und `quellen/`. Das Prüfwerkzeug `werkzeuge/pruefe_wissen.py` setzt die formalen Teile durch.
+
+## Grundsätze
+
+1. Keine Aussage ohne Quelle. Jede Tatsachenbehauptung verweist auf mindestens einen Quellen-Steckbrief.
+2. Keine Zahl ohne Fundstelle. Zu jeder Zahl gehören Quelle, Seite, Tabelle oder Abschnitt, Bezugsjahr und Geltungsbereich.
+3. Primärquellen haben Vorrang: begutachtete Fachartikel, Berichte forstlicher Versuchsanstalten, amtliche Statistik und Inventurdaten, Gesetzestexte. Praxisberichte, Verbandspapiere und Videos zählen als Praxismeinung und brauchen einen fachlichen Beleg, bevor eine Aussage als `belegt` gilt.
+4. Wo die Fachwelt uneins ist, stehen die Positionen mit ihren Belegen nebeneinander. Der Eintrag bekommt den Status `umstritten`.
+5. Eigene Formulierungen. Wörtlich übernommen wird nur, was die Lizenz der Quelle erlaubt (siehe unten), und dann als Zitat gekennzeichnet.
+6. Was nicht geprüft werden konnte, wird nicht geschrieben oder als `offen` markiert und in `wissen/nachrecherche.md` eingetragen.
+
+## Einträge in `wissen/`
+
+Eine Markdown-Datei pro Thema, Dateiname in Kleinbuchstaben mit Bindestrichen, ohne Umlaute (`plenterwald.md`). Kopf:
+
+```
+---
+titel: Plenterwald
+thema: waldbau
+status: belegt
+stand: 2026-12-18
+geltung: Deutschland
+quellen: [schuetz-2001-plenterwald, bwi4-2024]
+---
+```
+
+- `status`: `belegt` (durch Primärquelle gestützt und gegengeprüft), `umstritten`, `schaetzung` (begründete Annahme, als solche erkennbar), `offen` (noch nicht ausreichend belegt).
+- `stand`: Datum der letzten inhaltlichen Prüfung.
+- `geltung`: räumlicher Geltungsbereich, zum Beispiel `Deutschland`, `Thüringen`, `Mitteleuropa`.
+- `quellen`: Kennungen der Steckbriefe in `quellen/`.
+
+Im Text steht hinter jeder Aussage die Quelle in eckigen Klammern mit Fundstelle: `[bwi4-2024, Tab. 2.1]`. Aufbau eines Eintrags: Kurzfassung, Grundlagen, Zahlen, Streitpunkte, Bedeutung für Waldbesitzer, Bedeutung für die Simulation, offene Fragen.
+
+## Steckbriefe in `quellen/`
+
+Eine Datei pro Quelle, Dateiname gleich Kennung (`bwi4-2024.md`). Kennung: Urheber, Jahr, Stichwort. Kopf:
+
+```
+---
+id: bwi4-2024
+titel: Vierte Bundeswaldinventur – Ergebnisse
+autoren: Thünen-Institut
+jahr: 2024
+art: statistik
+herausgeber: BMEL
+url: https://...
+abgerufen: 2026-12-18
+zugang: frei
+lizenz: dl-de-by-2.0
+uebernahme: woertlich-erlaubt
+verlaesslichkeit: hoch
+---
+```
+
+- `art`: `fachartikel`, `bericht`, `statistik`, `gesetz`, `amtlich`, `buch`, `verband`, `praxis`, `presse`, `video`, `website`.
+- `zugang`: `frei`, `bezahlschranke`, `nur-gedruckt`.
+- `lizenz`: `gemeinfrei` (zum Beispiel amtliche Werke nach § 5 UrhG), `cc0`, `cc-by`, `cc-by-sa`, `dl-de-by-2.0`, `dl-de-zero-2.0`, `cc-by-nc`, `cc-by-nd`, `urheberrechtlich-geschuetzt`, `unbekannt`. Nur die tatsächlich an der Quelle angegebene Lizenz eintragen; im Zweifel `unbekannt`.
+- `uebernahme`: `woertlich-erlaubt` nur bei `gemeinfrei`, `cc0`, `cc-by`, `cc-by-sa`, `dl-de-by-2.0`, `dl-de-zero-2.0`; sonst `nur-zusammenfassung`.
+- `verlaesslichkeit`: `hoch` (begutachtet, amtlich, Versuchsanstalt), `mittel` (Fachverband, Fachpresse), `niedrig` (Einzelmeinung, Video, Werbung).
+
+Im Text des Steckbriefs: wofür die Quelle taugt, Kernaussagen in eigenen Worten mit Seitenangabe, Grenzen der Quelle.
+
+Eine Quelle, die nicht selbst geöffnet und gelesen wurde, bekommt keinen Steckbrief. Sie kommt auf die Literatur-Wunschliste.
+
+## Kennzahlen in `wissen/zahlen/`
+
+Eine JSON-Datei pro Themenblock (`wissen/zahlen/oekonomie.json`), Inhalt eine Liste von Einträgen:
+
+```
+{
+  "id": "holzpreis-fichte-b-2b-2024-th",
+  "groesse": "Holzpreis Fichte Stammholz B, Stärkeklasse 2b",
+  "wert": 95,
+  "spanne": [85, 105],
+  "einheit": "EUR/Fm",
+  "bezugsjahr": 2024,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2024-holzmarkt",
+  "fundstelle": "S. 3, Tab. 1",
+  "status": "belegt",
+  "anmerkung": "ohne Umsatzsteuer, frei Waldstraße"
+}
+```
+
+`wert` oder `spanne` muss vorhanden sein. `status` wie bei Einträgen. Jede Zahl, die im Text eines Eintrags vorkommt und für die Simulation taugt, steht auch hier.
+
+## Nachrecherche
+
+`wissen/nachrecherche.md` sammelt offene Fragen, unbelegte Aussagen und Widersprüche. Die Liste wird laufend abgearbeitet.
+
+## Lizenz der Inhalte
+
+Die Wissensbasis steht unter CC BY-SA 4.0. Deshalb darf nichts hinein, was sich damit nicht verträgt: keine wörtlichen Übernahmen aus geschützten Werken über das Zitatrecht hinaus, kein Material mit Nicht-kommerziell- oder Keine-Bearbeitung-Klausel.
