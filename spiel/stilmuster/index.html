@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: AGPL-3.0-only · Copyright (C) 2026 Tom Bombadil -->
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verda Arbaro Stilmuster</title>
+<meta name="claude:search" content="Stilmuster für die Grafik der Waldsimulation Verda Arbaro. Drei Baumarten (Fichte, Rotbuche, Hänge-Birke) als gezeichnete Tafeln in vier Altersstufen und zwei Bestandesprofile, umschaltbar zwischen Frühling, Sommer, Herbst und Winter. Aquarell- und Tuschezeichnung im Stil botanischer Illustration auf Papier, alles aus Code erzeugt.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Eine Bildwelt: Zeichenpapier, Tusche, Aquarell. Tafeln untereinander, Bedienleiste oben fest. */
+  --papier:#f1efe6; --blatt:#f8f6ee; --tusche:#33291f; --grau:#6d665b; --linie:#cfc9b8; --moos:#4d6a3b;
+  --schrift-tafel:"EB Garamond", Georgia, "Times New Roman", serif;
+  --schrift:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--papier);color:var(--tusche);font:16px/1.55 var(--schrift)}
+main{max-width:1240px;margin:0 auto;padding:28px 20px 64px;display:flex;flex-direction:column;gap:28px}
+header h1{font:500 2.1rem/1.15 var(--schrift-tafel);margin:0 0 8px;text-wrap:balance}
+header p{margin:0;max-width:66ch;color:var(--grau)}
+.leiste{position:sticky;top:0;z-index:2;background:color-mix(in srgb,var(--papier) 92%,transparent);backdrop-filter:blur(6px);
+  padding:10px 0;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;border-bottom:1px solid var(--linie)}
+.gruppe{display:flex;border:1px solid var(--tusche);border-radius:6px;overflow:hidden}
+.gruppe button{font:500 .92rem var(--schrift);padding:8px 14px;border:0;background:transparent;color:var(--tusche);cursor:pointer;border-right:1px solid var(--tusche)}
+.gruppe button:last-child{border-right:0}
+.gruppe button[aria-pressed="true"]{background:var(--tusche);color:var(--blatt)}
+.einzel{font:500 .92rem var(--schrift);padding:8px 14px;border:1px solid var(--tusche);border-radius:6px;background:transparent;color:var(--tusche);cursor:pointer}
+button:focus-visible{outline:3px solid var(--moos);outline-offset:2px}
+figure{margin:0;display:flex;flex-direction:column;gap:8px}
+.tafel{background:var(--blatt);border:1px solid var(--linie);box-shadow:0 1px 0 #fff inset,0 8px 24px -18px #3b2f2680;overflow-x:auto}
+canvas{display:block;width:100%;min-width:720px;height:auto}
+figcaption{color:var(--grau);font-size:.92rem;max-width:80ch}
+h2{font:500 1.5rem/1.2 var(--schrift-tafel);margin:8px 0 0}
+.fragen{border-left:3px solid var(--moos);padding:4px 0 4px 16px;max-width:70ch}
+.fragen h2{margin:0 0 6px}
+.fragen ul{margin:0;padding-left:1.1em}
+.klein{font-size:.88rem;color:var(--grau);max-width:80ch}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Stilmuster der Grafik</h1>
+  <p>So könnten Bäume und Bestände im Spiel aussehen: gezeichnet wie auf einer botanischen Tafel, erkennbar an Wuchsform, Rinde und Laub, ohne Fotorealismus. Jede Zeichnung entsteht aus Code, es gibt keine Bilddateien.</p>
+</header>
+
+<div class="leiste" role="group" aria-label="Darstellung">
+  <div class="gruppe" role="group" aria-label="Jahreszeit">
+    <button type="button" data-jz="fruehling">Frühling</button>
+    <button type="button" data-jz="sommer">Sommer</button>
+    <button type="button" data-jz="herbst">Herbst</button>
+    <button type="button" data-jz="winter">Winter</button>
+  </div>
+  <button type="button" class="einzel" id="neu">Andere Bäume zeichnen</button>
+</div>
+
+<section class="fragen">
+  <h2>Worauf du achten kannst</h2>
+  <ul>
+    <li>Passt die Bildsprache: Tusche und Aquarell auf Papier?</li>
+    <li>Erkennst du die drei Arten auch ohne Beschriftung, in jeder Jahreszeit?</li>
+    <li>Ist der Detailgrad richtig, oder soll es feiner oder ruhiger werden?</li>
+    <li>Lassen sich an den Bestandesprofilen Struktur, Totholz und Verjüngung ablesen?</li>
+  </ul>
+</section>
+
+<h2>Baumarten in vier Altersstufen</h2>
+<figure><div class="tafel"><canvas id="t-fichte" width="1200" height="680" role="img" aria-label="Tafel Gemeine Fichte in vier Altersstufen"></canvas></div>
+  <figcaption>Gemeine Fichte. Quirlig stehende Äste, hängende Zweige, rotbraune Schuppenborke; im Bestand sterben die unteren Äste ab. Im Frühling zeigen sich hellgrüne Maitriebe.</figcaption></figure>
+<figure><div class="tafel"><canvas id="t-buche" width="1200" height="680" role="img" aria-label="Tafel Rotbuche in vier Altersstufen"></canvas></div>
+  <figcaption>Rotbuche. Glatte, silbergraue Rinde, steil aufstrebende Äste, dichte Krone aus flachen Laubschichten. Junge Buchen behalten im Winter ihr braunes Laub.</figcaption></figure>
+<figure><div class="tafel"><canvas id="t-birke" width="1200" height="680" role="img" aria-label="Tafel Hänge-Birke in vier Altersstufen"></canvas></div>
+  <figcaption>Hänge-Birke. Weiße Rinde mit dunklen Marken, im Alter schwarz aufgerissener Stammfuß, lichte Krone mit überhängenden Zweigen. Typische Pionierbaumart auf Kahlflächen.</figcaption></figure>
+
+<h2>Bestandesprofile</h2>
+<figure><div class="tafel"><canvas id="p-fichte" width="1200" height="640" role="img" aria-label="Profil eines gleichaltrigen Fichtenreinbestands"></canvas></div>
+  <figcaption>Gleichaltriger Fichtenreinbestand: eine Kronenschicht, lange kahle Schäfte, kaum Bodenvegetation, ein vom Borkenkäfer befallener Baum.</figcaption></figure>
+<figure><div class="tafel"><canvas id="p-buche" width="1200" height="640" role="img" aria-label="Profil eines strukturreichen Buchen-Dauerwalds"></canvas></div>
+  <figcaption>Strukturreicher Buchenwald mit Dauerwald-Charakter: Bäume aller Größen nebeneinander, Verjüngung unter Schirm, stehendes und liegendes Totholz, Birke in der Lücke. Im Frühling blüht der Waldboden vor dem Laubaustrieb.</figcaption></figure>
+
+<p class="klein">Vorläufig: Höhen, Alter und Proportionen sind gerundete Näherungen für dieses Muster. Die endgültigen Wuchsformen und Maße kommen aus der belegten Wissensbasis. Im Spiel kommen weitere Arten, Krautschicht, Tiere, Schäden und die übrigen Zoomstufen hinzu.</p>
+</main>
+
+<script>
+"use strict";
+// ---------- Grundwerkzeuge ----------
+const TUSCHE = "#3b2f26";
+function zufall(seed){let a=seed>>>0;return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function pfad(c,p,zu){c.beginPath();p.forEach((q,i)=>i?c.lineTo(q[0],q[1]):c.moveTo(q[0],q[1]));if(zu)c.closePath()}
+function flaeche(c,p,farbe,a){pfad(c,p,true);c.globalAlpha=a;c.fillStyle=farbe;c.fill();c.globalAlpha=1}
+function strich(c,p,farbe,w,a){pfad(c,p,false);c.strokeStyle=farbe;c.lineWidth=w;c.lineCap="round";c.lineJoin="round";c.globalAlpha=a==null?1:a;c.stroke();c.globalAlpha=1}
+function klecks(c,x,y,rx,ry,farbe,a,R){const n=9,p=[];for(let i=0;i<n;i++){const w=i/n*6.2832,k=1+(R()-.5)*.6;p.push([x+Math.cos(w)*rx*k,y+Math.sin(w)*ry*k])}
+  c.beginPath();const l=p[n-1],e=p[0];c.moveTo((l[0]+e[0])/2,(l[1]+e[1])/2);
+  for(let i=0;i<n;i++){const q=p[i],r=p[(i+1)%n];c.quadraticCurveTo(q[0],q[1],(q[0]+r[0])/2,(q[1]+r[1])/2)}
+  c.globalAlpha=a;c.fillStyle=farbe;c.fill();c.globalAlpha=1}
+const aus=(R,liste)=>liste[Math.floor(R()*liste.length)];
+
+// Stamm: gibt Mittellinie und Breite in Abhängigkeit von der relativen Höhe zurück
+function stamm(c,bx,by,s,h,w,oben,farbe,schatten,R,schwung){
+  const ph=R()*6.28,amp=schwung*(.15+R()*.25);
+  const cx=f=>bx+Math.sin(f*3.1+ph)*amp*s*f*(1-f*.3);
+  const wd=f=>(oben+(w-oben)*Math.pow(1-f,.85))*(f<.05?1+(.05-f)*9:1);
+  const n=16,li=[],re=[];
+  for(let i=0;i<=n;i++){const f=i/n,y=by-f*h*s,b=wd(f)*s/2;li.push([cx(f)-b,y]);re.push([cx(f)+b,y])}
+  const umriss=li.concat(re.slice().reverse());
+  flaeche(c,umriss,farbe,1);
+  flaeche(c,re.map((q,i)=>[q[0]-wd(i/n)*s*.42,q[1]]).concat(re.slice().reverse()),schatten,.38);
+  strich(c,li,TUSCHE,.8,.55);strich(c,re,TUSCHE,.9,.65);
+  return{cx,wd};
+}
+
+// ---------- Fichte ----------
+const FICHTE={dunkel:"#22382f",mitte:["#2f5143","#375a47","#2a4a40","#33564a"],licht:"#86a487",trieb:"#b9cf6a"};
+function wedel(c,x,y,r,L,s,R,tot,jz){
+  const haengen=L*(.18+R()*.14);
+  if(tot){strich(c,[[x,y],[x+r*L*.5,y+haengen*.35],[x+r*L,y+haengen]],"#6b6257",Math.max(.6,s*.04),.9);
+    for(let i=1;i<4;i++){const f=i/4;strich(c,[[x+r*L*f,y+haengen*f*f],[x+r*L*f-r*2,y+haengen*f*f+L*.12*(1-f*.5)]],"#6b6257",.6,.7)}return}
+  const n=Math.max(4,Math.round(L/(s*.42))),ob=[],un=[];
+  for(let i=0;i<=n;i++){const f=i/n,px=x+r*L*f,py=y+haengen*f*f-Math.sin(f*Math.PI)*L*.05-(f>.82?(f-.82)*L*.55:0);
+    ob.push([px,py]);const hg=(f<.08?.15:1)*(.35+R()*.65)*(L*.22+s*.34)*(1-f*.45);
+    un.push([px-r*L/n*.3,py+hg]);un.push([px+r*L/n*.2,py+hg*.3])}
+  flaeche(c,ob.concat(un.slice().reverse()),aus(R,FICHTE.mitte),.92);
+  strich(c,ob,FICHTE.licht,Math.max(1,s*.1),.5);strich(c,ob,TUSCHE,.6,.3);
+  if(jz==="fruehling")for(let i=0;i<un.length;i+=2)klecks(c,un[i][0],un[i][1],s*.13+.6,s*.13+.6,FICHTE.trieb,.9,R);
+}
+function fichte(c,bx,by,s,h,o){
+  const R=o.R,tot=!!o.tot,w=.05+h*.014,ka=h*(o.ka!=null?o.ka:h<6?.05:h<16?.25:h<30?.45:.55);
+  const st=stamm(c,bx,by,s,h,w,.03,tot?"#8f877b":"#86624d","#4a3328",R,.1);
+  for(let i=0;i<h*2.5;i++){const f=R()*ka/h,y=by-f*h*s,b=st.wd(f)*s,x=st.cx(f)+(R()-.5)*b*.7;
+    c.beginPath();c.arc(x,y,Math.max(.8,b*.16),.2,2.6);c.strokeStyle="#4a3328";c.lineWidth=.6;c.globalAlpha=.45;c.stroke();c.globalAlpha=1}
+  for(let y=Math.max(1.2,ka*.3);y<ka;y+=.6+R()*.9){const r=R()<.5?-1:1,l=(.4+R()*1.2)*Math.min(1,h/20);
+    strich(c,[[bx,by-y*s],[bx+r*l*s,by-(y-l*.3)*s]],"#5a463a",Math.max(.6,s*.04),.8)}
+  const Lmax=.1*h+.8,schritt=Math.max(.35,.42+h*.014);
+  if(!tot)flaeche(c,[[bx,by-h*s],[bx-Lmax*.5*s,by-ka*s],[bx+Lmax*.5*s,by-ka*s]],FICHTE.dunkel,.6);
+  for(let y=ka;y<h-.3;y+=schritt*(.8+R()*.4)){const f=(y-ka)/(h-ka),L=(Lmax*Math.pow(1-f,.75)+.15)*(.85+R()*.3);
+    if(tot&&R()<.35)continue;
+    wedel(c,bx,by-y*s,-1,L*s,s,R,tot,o.jz);wedel(c,bx,by-y*s,1,L*s,s,R,tot,o.jz)}
+  strich(c,[[bx,by-(h-.7)*s],[bx,by-h*s]],tot?"#6b6257":FICHTE.dunkel,Math.max(.9,s*.06),1);
+}
+
+// ---------- Rotbuche ----------
+const BUCHE={fruehling:["#a9c95f","#8fb84e","#c4d97a","#9cc057"],sommer:["#4f7a3a","#3d6630","#6b9447","#456f35"],
+  herbst:["#c8842e","#b5622a","#d9a441","#8f5a2a","#cf9a3a"],winter:["#9a6a3c","#8a5c34","#a87a48"]};
+function ast(c,x,y,r,wi,len,wd,tiefe,spitzen,R,farbe){
+  const x2=x+r*Math.sin(wi)*len,y2=y-Math.cos(wi)*len,mx=(x+x2)/2+r*len*.07,my=(y+y2)/2+len*.05;
+  c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(mx,my,x2,y2);c.strokeStyle=farbe;c.lineWidth=Math.max(.5,wd);c.lineCap="round";c.stroke();
+  spitzen.push([x2,y2,tiefe]);
+  if(tiefe>0){spitzen.push([mx,my,tiefe]);
+    ast(c,x2,y2,r,wi+.25+R()*.3,len*.6,wd*.6,tiefe-1,spitzen,R,farbe);
+    ast(c,x2,y2,r,Math.max(.05,wi-.35-R()*.2),len*.55,wd*.6,tiefe-1,spitzen,R,farbe);
+    ast(c,mx,my,R()<.75?r:-r,wi+.45,len*.45,wd*.5,tiefe-1,spitzen,R,farbe)}
+}
+function buche(c,bx,by,s,h,o){
+  const R=o.R,jz=o.jz,w=.04+h*.016,ka=h*(o.ka!=null?o.ka:h<6?.12:h<16?.3:h<28?.42:.48),kr=.115*h+.5,hs=h*.8;
+  const spitzen=[],holz="#77796f",tiefe=h<5?1:h<14?2:3;
+  // Äste zuerst, Stamm darüber
+  const nb=Math.round(5+h*.35),ph=R()*6.28,amp=.25*(.15+R()*.25);
+  for(let i=0;i<nb;i++){const y=ka+(hs-ka)*(i+R()*.6)/nb,r=i%2?1:-1,rel=(y-ka)/(h-ka);
+    const len=kr*(.5+.6*Math.sin(Math.PI*(rel*.8+.15)))*(.8+R()*.4),wi=(.8-rel*.5)+(R()-.5)*.2;
+    ast(c,bx,by-y*s,r,wi,len*s,Math.max(.8,w*s*.4*(1-rel*.6)),tiefe,spitzen,R,holz)}
+  for(const wi of[-.3,0,.28])ast(c,bx,by-hs*s,wi<0?-1:1,Math.abs(wi)+R()*.1,h*.1*s,Math.max(.8,w*s*.22),Math.max(1,tiefe-1),spitzen,R,holz);
+  const st=stamm(c,bx,by,s,hs,w,.06,"#a6a89f","#5d6058",R,.25);
+  for(let i=0;i<h*1.2;i++){const f=R()*.8,y=by-f*hs*s,b=st.wd(f)*s;strich(c,[[st.cx(f)-b*.3,y],[st.cx(f)+b*.2,y+(R()-.5)*2]],"#e2e3db",.7,.6)}
+  spitzen.sort((a,b)=>b[1]-a[1]);
+  const g=s*(.5+h*.014);
+  if(jz==="winter"){
+    for(const p of spitzen){if(p[2]>0)continue;for(let k=0;k<3;k++){const wi=(R()-.5)*2.4;strich(c,[[p[0],p[1]],[p[0]+Math.sin(wi)*g*.8,p[1]-Math.cos(wi)*g*.8]],holz,.5,.6)}}
+    if(h<8)for(const p of spitzen)klecks(c,p[0],p[1],g*.8,g*.5,aus(R,BUCHE.winter),.55,R);
+    return}
+  const farben=BUCHE[jz],a=jz==="fruehling"?.5:.72;
+  for(const p of spitzen){const hell=(bx-p[0])/(kr*s)*.25+(by-p[1])/(h*s)*.5;
+    let f=aus(R,farben);if(jz==="sommer")f=R()<hell?"#7fa654":f;
+    klecks(c,p[0]+(R()-.5)*g*.5,p[1]+(R()-.5)*g*.3,g*(.9+R()*.8),g*(.5+R()*.35),f,a,R)}
+  c.strokeStyle=TUSCHE;c.lineWidth=.5;c.globalAlpha=.22;
+  for(let i=0;i<spitzen.length;i+=3){const p=spitzen[i];c.beginPath();c.arc(p[0],p[1]-g*.2,g*.6,.3,2.4);c.stroke()}
+  c.globalAlpha=1;
+}
+
+// ---------- Hänge-Birke ----------
+const BIRKE={fruehling:["#c9d97a","#b4cc66","#d5e08c"],sommer:["#7fa650","#93b860","#6b9447"],herbst:["#e0b93a","#d4a52c","#ecd060","#c9962a"]};
+function birke(c,bx,by,s,h,o){
+  const R=o.R,jz=o.jz,w=.03+h*.011,hs=h*.95,ka=h*(h<6?.15:h<14?.3:.4),zweig="#5c4038";
+  const st=stamm(c,bx,by,s,hs,w,.03,"#ece8dc","#b3ad9e",R,.55);
+  for(let i=0;i<h*3.5;i++){const f=R()*.9,y=by-f*hs*s,b=st.wd(f)*s,x=st.cx(f)+(R()-.5)*b*.5;strich(c,[[x-b*.22,y],[x+b*.22,y]],"#2e2a26",Math.max(.6,s*.03),.6)}
+  if(h>16){const p=[];const hoch=(1.4+R()*1.2)*s;for(let i=0;i<=8;i++){const f=i/8,b=st.wd(0)*s*.72;p.push([bx-b+f*2*b,by-hoch*(.55+R()*.45)])}
+    p.push([bx+st.wd(0)*s*.72,by]);p.push([bx-st.wd(0)*s*.72,by]);flaeche(c,p,"#352e29",.88)}
+  const nb=Math.round(6+h*.5),punkte=[];
+  for(let i=0;i<nb;i++){const y=ka+(hs-ka)*(i+R()*.5)/nb,r=i%2?1:-1,rel=(y-ka)/(h-ka);
+    const len=(.17*h+.8)*(.5+.7*Math.sin(Math.PI*(rel*.75+.2)))*(.8+R()*.4)*s,wi=.5+(R()-.5)*.25;
+    const x0=st.cx(y/hs),y0=by-y*s,x1=x0+r*Math.sin(wi)*len,y1=y0-Math.cos(wi)*len*.8,x2=x1+r*len*.35,y2=y1+len*.12;
+    c.beginPath();c.moveTo(x0,y0);c.quadraticCurveTo(x1,y1,x2,y2);c.strokeStyle=zweig;c.lineWidth=Math.max(.6,w*s*.25*(1-rel*.5));c.lineCap="round";c.stroke();
+    flaeche(c,[[x0,y0-w*s*.3],[x0+r*w*s*.5,y0],[x0,y0+w*s*.5]],"#2e2a26",.8);
+    const nz=3+Math.floor(R()*3);
+    for(let k=0;k<nz;k++){const f=.35+.65*(k+R())/nz,t=f,ax=(1-t)*(1-t)*x0+2*(1-t)*t*x1+t*t*x2,ay=(1-t)*(1-t)*y0+2*(1-t)*t*y1+t*t*y2;
+      const fall=(.8+R()*2)*Math.min(1,h/15)*s,dx=r*fall*.18;
+      c.beginPath();c.moveTo(ax,ay);c.quadraticCurveTo(ax+dx*.3,ay+fall*.5,ax+dx,ay+fall);c.strokeStyle=zweig;c.lineWidth=.55;c.globalAlpha=.8;c.stroke();c.globalAlpha=1;
+      const nl=Math.max(2,Math.round(fall/(s*.32)));for(let m=0;m<=nl;m++){const g=m/nl;punkte.push([ax+dx*g*g+(R()-.5)*s*.35,ay+fall*g+(R()-.5)*s*.2])}}}
+  strich(c,[[st.cx(1),by-hs*s],[st.cx(1)+(R()-.5)*s*.4,by-h*s]],zweig,.8,1);
+  if(jz==="winter")return;
+  const farben=BIRKE[jz],r0=s*.15+.8,a=jz==="fruehling"?.6:.78;
+  for(const p of punkte){if(jz==="fruehling"&&R()<.35)continue;klecks(c,p[0],p[1],r0*(.8+R()*.7),r0*(.7+R()*.5),aus(R,farben),a,R)}
+}
+
+// ---------- Beiwerk ----------
+function mensch(c,x,by,s){const h=1.8*s;c.strokeStyle=TUSCHE;c.fillStyle=TUSCHE;c.globalAlpha=.75;c.lineWidth=Math.max(1,s*.09);c.lineCap="round";
+  c.beginPath();c.arc(x,by-h+s*.13,s*.13,0,6.3);c.fill();
+  c.beginPath();c.moveTo(x,by-h+s*.28);c.lineTo(x,by-h*.42);c.lineTo(x-s*.18,by);c.moveTo(x,by-h*.42);c.lineTo(x+s*.18,by);
+  c.moveTo(x-s*.28,by-h*.55);c.lineTo(x,by-h*.78);c.lineTo(x+s*.28,by-h*.55);c.stroke();c.globalAlpha=1}
+function boden(c,x0,x1,by,R,farbe,streu){const p=[];for(let x=x0;x<=x1;x+=18)p.push([x,by+(R()-.5)*2.4]);
+  flaeche(c,p.concat([[x1,by+26],[x0,by+26]]),farbe,.35);strich(c,p,TUSCHE,1,.7);
+  for(let i=0;i<(x1-x0)/9;i++){const x=x0+R()*(x1-x0);strich(c,[[x,by+4+R()*18],[x+4+R()*8,by+4+R()*18]],streu,.8,.5)}}
+function massstab(c,x,by,s,max){c.font="15px 'EB Garamond',Georgia,serif";c.fillStyle="#6d665b";c.textAlign="right";c.textBaseline="middle";
+  strich(c,[[x,by],[x,by-max*s]],"#6d665b",.8,.8);
+  for(let m=0;m<=max;m+=5){const l=m%10?4:8;strich(c,[[x-l,by-m*s],[x,by-m*s]],"#6d665b",.8,.8);if(m%10===0)c.fillText(m+" m",x-12,by-m*s)}}
+function schrift(c,t,x,y,gr,kursiv,aus_){c.font=(kursiv?"italic ":"")+gr+"px 'EB Garamond',Georgia,serif";c.fillStyle=TUSCHE;c.textAlign=aus_||"left";c.textBaseline="alphabetic";c.fillText(t,x,y)}
+function hinweis(c,t,x,y,tx,ty,r){strich(c,[[x,y],[tx,ty]],"#6d665b",.7,.8);c.beginPath();c.arc(x,y,2,0,6.3);c.fillStyle="#6d665b";c.fill();
+  c.font="italic 16px 'EB Garamond',Georgia,serif";c.fillStyle="#4a4238";c.textAlign=r?"right":"left";c.textBaseline="middle";c.lineJoin="round";c.strokeStyle="#f8f6ee";c.lineWidth=6;c.globalAlpha=.85;c.strokeText(t,tx+(r?-6:6),ty);c.globalAlpha=1;c.fillText(t,tx+(r?-6:6),ty)}
+function rinde(c,x,y,art,R){const b=64,h=92;c.save();c.beginPath();c.rect(x,y,b,h);c.clip();
+  if(art==="fichte"){c.fillStyle="#86624d";c.fillRect(x,y,b,h);for(let i=0;i<70;i++){c.beginPath();c.arc(x+R()*b,y+R()*h,5+R()*5,.3,2.7);c.strokeStyle="#4a3328";c.lineWidth=1;c.globalAlpha=.6;c.stroke()}
+    for(let i=0;i<30;i++)klecks(c,x+R()*b,y+R()*h,6,4,"#a07a62",.3,R)}
+  if(art==="buche"){c.fillStyle="#a6a89f";c.fillRect(x,y,b,h);for(let i=0;i<16;i++)strich(c,[[x+R()*b*.6,y+R()*h],[x+b*.3+R()*b*.7,y+R()*h]],i%3?"#8c8e85":"#dfe0d8",1,.5);
+    for(let i=0;i<8;i++)klecks(c,x+R()*b,y+R()*h,9,6,"#8f9a86",.25,R)}
+  if(art==="birke"){c.fillStyle="#ece8dc";c.fillRect(x,y,b,h);for(let i=0;i<22;i++){const yy=y+R()*h,xx=x+R()*b*.7;strich(c,[[xx,yy],[xx+6+R()*16,yy]],"#2e2a26",1.2,.7)}
+    flaeche(c,[[x+18,y+58],[x+34,y+44],[x+50,y+58],[x+34,y+74]],"#2e2a26",.85)}
+  c.globalAlpha=1;c.restore();c.strokeStyle=TUSCHE;c.lineWidth=.8;c.globalAlpha=.6;c.strokeRect(x,y,b,h);c.globalAlpha=1}
+function blatt(c,x,y,L,W,farbe,art){c.save();c.translate(x,y);c.rotate(-.45);
+  const rand=f=>W*Math.pow(Math.sin(Math.PI*Math.min(1,f*(art==="birke"?1.25:1))),art==="birke"?.9:.7)*(art==="birke"?(f<.3?1:1-(f-.3)*.55):1);
+  c.beginPath();c.moveTo(0,0);
+  if(art==="buche"){c.bezierCurveTo(W*.95,-L*.22,W*.72,-L*.8,0,-L);c.bezierCurveTo(-W*.72,-L*.8,-W*.95,-L*.22,0,0)}
+  else{const n=22,p=[];for(let i=0;i<=n;i++){const f=i/n,b=f<.3?W*f/.3:W*Math.pow(1-(f-.3)/.7,1.25);p.push([b*(i%2?1.13:1),-L*f])}
+    p.forEach(q=>c.lineTo(q[0],q[1]));p.reverse().forEach(q=>c.lineTo(-q[0],q[1]))}
+  c.closePath();c.globalAlpha=.85;c.fillStyle=farbe;c.fill();c.globalAlpha=.7;c.strokeStyle=TUSCHE;c.lineWidth=.9;c.stroke();
+  c.beginPath();c.moveTo(0,L*.14);c.lineTo(0,-L);const nv=art==="buche"?7:5;
+  for(let i=0;i<nv;i++){const f=(i+1)/(nv+1.6),b=(art==="buche"?W*.8*Math.pow(Math.sin(Math.PI*(f+.12)),.7):(f<.3?W*f/.3:W*Math.pow(1-(f-.3)/.7,1.25))*.9);
+    c.moveTo(0,-L*f);c.lineTo(b,-L*f-L*.15);c.moveTo(0,-L*f);c.lineTo(-b,-L*f-L*.15)}
+  c.lineWidth=.6;c.globalAlpha=.5;c.stroke();c.globalAlpha=1;c.restore()}
+function nadelzweig(c,x,y,R){strich(c,[[x,y],[x+92,y-34]],"#7a5a40",2.2,1);
+  for(let i=0;i<46;i++){const f=i/46,px=x+92*f,py=y-34*f,r=i%2?1:-1;strich(c,[[px,py],[px+5+R()*3,py+r*(11+R()*4)-3]],i%5?"#2f5143":"#3f6a52",1.3,.95)}
+  const zx=x+30,zy=y+2;c.save();c.translate(zx,zy);c.rotate(.12);c.beginPath();c.ellipse(0,34,11,34,0,0,6.3);c.fillStyle="#a8794a";c.globalAlpha=.9;c.fill();c.globalAlpha=.6;c.strokeStyle=TUSCHE;c.lineWidth=.8;c.stroke();
+  c.beginPath();for(let r=0;r<9;r++)for(let k=-1;k<=1;k++){const cy=6+r*7,cx=k*7+(r%2?3.5:0);if(Math.abs(cx)<10){c.moveTo(cx-4,cy);c.quadraticCurveTo(cx,cy+6,cx+4,cy)}}
+  c.strokeStyle="#5e3f22";c.globalAlpha=.7;c.stroke();c.globalAlpha=1;c.restore()}
+
+// ---------- Tafeln ----------
+const zustand={jz:"sommer",saat:7};
+const ARTEN={
+  fichte:{zeichne:fichte,name:"Gemeine Fichte",latein:"Picea abies",stufen:[[10,3],[30,14],[60,27],[120,38]]},
+  buche:{zeichne:buche,name:"Rotbuche",latein:"Fagus sylvatica",stufen:[[10,2.5],[30,12],[70,26],[150,36]]},
+  birke:{zeichne:birke,name:"Hänge-Birke",latein:"Betula pendula",stufen:[[5,3],[15,11],[40,21],[80,26]]},
+};
+function tafel(id,art,nr){
+  const c=document.getElementById(id).getContext("2d"),A=ARTEN[art],R=zufall(zustand.saat*101+nr*17),by=600,s=12.6;
+  c.clearRect(0,0,1200,680);
+  boden(c,96,1170,by,R,"#b9ad8c","#8a7d5e");massstab(c,84,by,s,40);
+  schrift(c,A.name,112,58,34,false);schrift(c,A.latein,112,88,23,true);
+  const X=[300,520,790,1050];
+  A.stufen.forEach((st,i)=>{A.zeichne(c,X[i],by,s,st[1],{R:zufall(zustand.saat*31+nr*7+i),jz:zustand.jz});
+    schrift(c,st[0]+" Jahre · "+String(st[1]).replace(".",",")+" m",X[i],by+52,17,false,"center")});
+  mensch(c,X[0]-62,by,s);
+  const dy=132;
+  if(art==="fichte"){nadelzweig(c,116,dy+60,R);schrift(c,"Zweig mit hängendem Zapfen",112,dy+138,15,true)}
+  else{const f=art==="buche"?BUCHE:BIRKE,farbe=(f[zustand.jz]||f.sommer)[0];
+    blatt(c,150,dy+96,art==="buche"?86:74,art==="buche"?30:27,zustand.jz==="winter"?"#9a6a3c":farbe,art);
+    schrift(c,art==="buche"?"Blatt, ganzrandig, gewellt":"Blatt, doppelt gesägt",112,dy+138,15,true)}
+  rinde(c,116,dy+160,art,R);schrift(c,"Rinde",192,dy+212,15,true);
+}
+
+function profilFichte(){
+  const c=document.getElementById("p-fichte").getContext("2d"),R=zufall(zustand.saat*53+3),by=585,s=14.5;
+  c.clearRect(0,0,1200,640);massstab(c,70,by,s,35);
+  for(let x=120;x<1170;x+=44+R()*26)fichte(c,x,by-6,s*.92,26+R()*5,{R:zufall(zustand.saat+x|0),jz:zustand.jz,ka:.6+R()*.08});
+  c.fillStyle="#f8f6ee";c.globalAlpha=.5;c.fillRect(0,0,1200,by-5);c.globalAlpha=1;
+  boden(c,84,1180,by,R,"#a88f6a","#7a5f40");
+  let nr=0,kaefer=0;
+  for(let x=150;x<1150;x+=62+R()*30){nr++;const tot=nr===7;if(tot)kaefer=x;
+    if(nr===11){const b=s*.5;flaeche(c,[[x-b,by],[x-b*.8,by-s*.5],[x+b*.8,by-s*.45],[x+b,by]],"#8a6a50",1);strich(c,[[x-b*.8,by-s*.5],[x+b*.8,by-s*.45]],TUSCHE,.8,.6);continue}
+    fichte(c,x,by,s,27+R()*4.5,{R:zufall(zustand.saat*3+x|0),jz:zustand.jz,ka:.58+R()*.1,tot})}
+  for(let i=0;i<14;i++)klecks(c,120+R()*1040,by+2,10+R()*14,3,"#6f8a4e",.5,R);
+  mensch(c,104,by,s);
+  hinweis(c,"Käferbaum: Nadeln rot, dann kahl",kaefer+8,by-21*s,kaefer+70,by-33.5*s);
+  hinweis(c,"lebende Krone nur im oberen Drittel",255,by-22*s,150,by-34.5*s);
+  hinweis(c,"Nadelstreu, kaum Bodenvegetation",620,by+8,700,by+40);
+}
+
+function profilBuche(){
+  const c=document.getElementById("p-buche").getContext("2d"),R=zufall(zustand.saat*71+9),by=585,s=14.5,jz=zustand.jz;
+  c.clearRect(0,0,1200,640);massstab(c,70,by,s,35);
+  const hinten=[[150,22,"b"],[250,30,"b"],[360,14,"b"],[450,28,"f"],[560,33,"b"],[680,19,"b"],[790,31,"b"],[900,24,"f"],[1010,34,"b"],[1110,17,"b"]];
+  hinten.forEach((t,i)=>(t[2]==="f"?fichte:buche)(c,t[0],by-6,s*.92,t[1],{R:zufall(zustand.saat*5+i),jz}));
+  c.fillStyle="#f8f6ee";c.globalAlpha=.52;c.fillRect(0,0,1200,by-5);c.globalAlpha=1;
+  boden(c,84,1180,by,R,jz==="herbst"||jz==="winter"?"#b08a55":"#9aa06a",jz==="sommer"?"#5f7a45":"#8a6a40");
+  // liegendes Totholz
+  const lx=600,lw=150;flaeche(c,[[lx,by-9],[lx+lw,by-13],[lx+lw+6,by-2],[lx,by]],"#7d6a55",1);strich(c,[[lx,by-9],[lx+lw,by-13]],TUSCHE,.8,.6);
+  for(let i=0;i<9;i++)klecks(c,lx+10+R()*(lw-20),by-11,9,3.5,"#6f8a4e",.75,R);
+  // stehender Totholzstamm mit Höhle und Konsolenpilzen
+  const tx=420,th=13*s;flaeche(c,[[tx-11,by],[tx-8,by-th],[tx-3,by-th-9],[tx+2,by-th+3],[tx+7,by-th-5],[tx+10,by]],"#8f8778",1);
+  strich(c,[[tx-11,by],[tx-8,by-th]],TUSCHE,.8,.6);strich(c,[[tx+7,by-th-5],[tx+10,by]],TUSCHE,.9,.65);
+  c.beginPath();c.ellipse(tx,by-th*.72,3.6,5.2,0,0,6.3);c.fillStyle="#2e2a26";c.fill();
+  for(const k of[.3,.42,.5]){c.beginPath();c.ellipse(tx+11,by-th*k,7,3,0,Math.PI,0);c.fillStyle="#b89a6a";c.fill();c.strokeStyle=TUSCHE;c.lineWidth=.6;c.globalAlpha=.6;c.stroke();c.globalAlpha=1}
+  // Verjüngung
+  for(let i=0;i<9;i++)buche(c,205+i*13+R()*5,by,s,1.2+R()*3.2,{R:zufall(zustand.saat*9+i),jz});
+  for(let i=0;i<6;i++)buche(c,930+i*15+R()*6,by,s,1+R()*2.2,{R:zufall(zustand.saat*13+i),jz});
+  const vorn=[[130,32,"b"],[330,23,"b"],[520,30,"b"],[705,20,"birke"],[820,10,"b"],[1000,33,"b"],[1130,13,"f"]];
+  vorn.forEach((t,i)=>(t[2]==="f"?fichte:t[2]==="birke"?birke:buche)(c,t[0],by,s,t[1],{R:zufall(zustand.saat*19+i),jz}));
+  // Krautschicht
+  for(let i=0;i<70;i++){const x=96+R()*1070;if(jz==="fruehling"){klecks(c,x,by-3,3.2,2.4,"#5f8a45",.8,R);klecks(c,x+2,by-7,2.3,2.3,"#fbfbf4",1,R)}
+    else if(jz==="sommer")klecks(c,x,by-3,5,3,"#5f7a45",.5,R);else klecks(c,x,by+1,5,2.4,aus(R,["#b5622a","#c8842e","#8f5a2a"]),.6,R)}
+  mensch(c,104,by,s);
+  hinweis(c,"Biotopbaum mit Spechthöhle und Konsolenpilzen",tx+4,by-th*.72,tx+50,by-17*s);
+  hinweis(c,"liegendes Totholz",lx+90,by-14,lx+70,by+40);
+  hinweis(c,"Verjüngung unter Schirm",255,by-3.4*s,180,by+40,false);
+  hinweis(c,"Altbuche, Zielstärke erreicht",1000,by-12*s,1050,by+40,true);
+  hinweis(c,"Birke in der Lücke",705,by-21*s,760,by-27*s);
+}
+
+function zeichne(){
+  tafel("t-fichte","fichte",1);tafel("t-buche","buche",2);tafel("t-birke","birke",3);profilFichte();profilBuche();
+  document.querySelectorAll("[data-jz]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.jz===zustand.jz)));
+}
+function start(alt){
+  if(alt&&alt.jz)zustand.jz=alt.jz;if(alt&&alt.saat)zustand.saat=alt.saat;
+  document.querySelectorAll("[data-jz]").forEach(b=>b.addEventListener("click",()=>{zustand.jz=b.dataset.jz;zeichne()}));
+  document.getElementById("neu").addEventListener("click",()=>{zustand.saat=zustand.saat%97+1;zeichne()});
+  zeichne();
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(zeichne);
+}
+const heiss=window.claude&&window.claude.hot;
+if(heiss&&heiss.snapshot)heiss.snapshot(()=>({jz:zustand.jz,saat:zustand.saat}));
+if(heiss&&heiss.ready)heiss.ready(start);else start((heiss&&heiss.data)||{});
+</script>
+</body>
+</html>
