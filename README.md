@@ -4,6 +4,10 @@ Eine belegte Wissensbasis und eine Wirtschafts- und Ökosystemsimulation zu Wald
 
 „Verda Arbaro“ ist ein Arbeitsname (Esperanto: grüner Wald).
 
+## Wo das Projekt liegt
+
+Hauptadresse ist [codeberg.org/tombabil/verda-arbaro](https://codeberg.org/tombabil/verda-arbaro). Dort werden Fehler gemeldet und Beiträge besprochen. Das Repository bei GitHub ist ein Spiegel.
+
 ## Stand
 
 Das Projekt steht am Anfang. Zuerst entsteht die Wissensbasis, danach die Simulation. Der Fahrplan steht in [docs/FAHRPLAN.md](docs/FAHRPLAN.md), die Änderungen in [CHANGELOG.md](CHANGELOG.md).
