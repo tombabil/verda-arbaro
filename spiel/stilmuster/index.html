@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Verda Arbaro Stilmuster</title>
-<meta name="claude:search" content="Stilmuster für die Grafik der Waldsimulation Verda Arbaro. Drei Baumarten (Fichte, Rotbuche, Hänge-Birke) als gezeichnete Tafeln in vier Altersstufen und zwei Bestandesprofile, umschaltbar zwischen Frühling, Sommer, Herbst und Winter. Aquarell- und Tuschezeichnung im Stil botanischer Illustration auf Papier, alles aus Code erzeugt.">
+<meta name="claude:search" content="Stilmuster für die Grafik der Waldsimulation Verda Arbaro. Drei Baumarten (Fichte, Rotbuche, Hänge-Birke) als gezeichnete Tafeln in vier Altersstufen und zwei Bestandesprofile, umschaltbar zwischen Frühling, Sommer, Herbst und Winter. Vier Bildsprachen zur Auswahl: Aquarell mit Tusche, Federzeichnung, Gouache und flächig, im Stil botanischer Illustration, alles aus Code erzeugt.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -45,10 +45,16 @@ h2{font:500 1.5rem/1.2 var(--schrift-tafel);margin:8px 0 0}
 <main>
 <header>
   <h1>Stilmuster der Grafik</h1>
-  <p>So könnten Bäume und Bestände im Spiel aussehen: gezeichnet wie auf einer botanischen Tafel, erkennbar an Wuchsform, Rinde und Laub, ohne Fotorealismus. Jede Zeichnung entsteht aus Code, es gibt keine Bilddateien.</p>
+  <p>So könnten Bäume und Bestände im Spiel aussehen: gezeichnet wie auf einer botanischen Tafel, erkennbar an Wuchsform, Rinde und Laub, ohne Fotorealismus. Oben stehen vier Bildsprachen zur Wahl. Jede Zeichnung entsteht aus Code, es gibt keine Bilddateien.</p>
 </header>
 
 <div class="leiste" role="group" aria-label="Darstellung">
+  <div class="gruppe" role="group" aria-label="Bildsprache">
+    <button type="button" data-stil="aquarell">Aquarell</button>
+    <button type="button" data-stil="feder">Federzeichnung</button>
+    <button type="button" data-stil="gouache">Gouache</button>
+    <button type="button" data-stil="flach">Flächig</button>
+  </div>
   <div class="gruppe" role="group" aria-label="Jahreszeit">
     <button type="button" data-jz="fruehling">Frühling</button>
     <button type="button" data-jz="sommer">Sommer</button>
@@ -61,7 +67,7 @@ h2{font:500 1.5rem/1.2 var(--schrift-tafel);margin:8px 0 0}
 <section class="fragen">
   <h2>Worauf du achten kannst</h2>
   <ul>
-    <li>Passt die Bildsprache: Tusche und Aquarell auf Papier?</li>
+    <li>Welche der vier Bildsprachen passt am besten: Aquarell mit Tusche, Federzeichnung, Gouache oder flächig? Auch eine Mischung ist möglich.</li>
     <li>Erkennst du die drei Arten auch ohne Beschriftung, in jeder Jahreszeit?</li>
     <li>Ist der Detailgrad richtig, oder soll es feiner oder ruhiger werden?</li>
     <li>Lassen sich an den Bestandesprofilen Struktur, Totholz und Verjüngung ablesen?</li>
@@ -98,6 +104,16 @@ function klecks(c,x,y,rx,ry,farbe,a,R){const n=9,p=[];for(let i=0;i<n;i++){const
   for(let i=0;i<n;i++){const q=p[i],r=p[(i+1)%n];c.quadraticCurveTo(q[0],q[1],(q[0]+r[0])/2,(q[1]+r[1])/2)}
   c.globalAlpha=a;c.fillStyle=farbe;c.fill();c.globalAlpha=1}
 const aus=(R,liste)=>liste[Math.floor(R()*liste.length)];
+function ton(hex,k){const n=parseInt(hex.slice(1),16),f=v=>Math.max(0,Math.min(255,Math.round(v*k)));return"rgb("+f(n>>16)+","+f(n>>8&255)+","+f(n&255)+")"}
+// Laubfleck in der gewählten Bildsprache
+function laub(c,x,y,rx,ry,farbe,a,R,licht){const m=zustand.stil;
+  if(m==="feder"){klecks(c,x,y,rx,ry,farbe,a*.3,R);c.strokeStyle=TUSCHE;c.lineWidth=.55;c.globalAlpha=.55;const n=2+Math.floor(R()*3);
+    for(let i=0;i<n;i++){const px=x+(R()-.5)*rx*1.6,py=y+(R()-.5)*ry*1.4,r=Math.max(1.2,rx*.3);c.beginPath();c.arc(px,py,r,Math.PI*(1+R()*.2),Math.PI*(1.9+R()*.2));c.stroke()}c.globalAlpha=1;return}
+  if(m==="gouache"){klecks(c,x+rx*.18,y+ry*.3,rx,ry,ton(farbe,.7),1,R);klecks(c,x,y,rx*.92,ry*.9,farbe,1,R);klecks(c,x-rx*.25,y-ry*.3,rx*.5,ry*.45,ton(farbe,1.22),.9,R);return}
+  if(m==="flach"){c.beginPath();c.ellipse(x,y,rx,ry,0,0,6.3);c.fillStyle=licht>.45?ton(farbe,1.12):farbe;c.fill();return}
+  klecks(c,x,y,rx,ry,farbe,a,R)}
+function grund(c,w,h){const m=zustand.stil;if(m==="gouache"){const g=c.createLinearGradient(0,0,0,h);g.addColorStop(0,"#dde8ec");g.addColorStop(1,"#f3f0e4");c.fillStyle=g;c.fillRect(0,0,w,h)}
+  else if(m==="flach"){c.fillStyle="#eef1ea";c.fillRect(0,0,w,h)}}
 
 // Stamm: gibt Mittellinie und Breite in Abhängigkeit von der relativen Höhe zurück
 function stamm(c,bx,by,s,h,w,oben,farbe,schatten,R,schwung){
@@ -107,9 +123,13 @@ function stamm(c,bx,by,s,h,w,oben,farbe,schatten,R,schwung){
   const n=16,li=[],re=[];
   for(let i=0;i<=n;i++){const f=i/n,y=by-f*h*s,b=wd(f)*s/2;li.push([cx(f)-b,y]);re.push([cx(f)+b,y])}
   const umriss=li.concat(re.slice().reverse());
-  flaeche(c,umriss,farbe,1);
-  flaeche(c,re.map((q,i)=>[q[0]-wd(i/n)*s*.42,q[1]]).concat(re.slice().reverse()),schatten,.38);
-  strich(c,li,TUSCHE,.8,.55);strich(c,re,TUSCHE,.9,.65);
+  const m=zustand.stil,rechts=k=>re.map((q,i)=>[q[0]-wd(i/n)*s*k,q[1]]).concat(re.slice().reverse()),links=k=>li.map((q,i)=>[q[0]+wd(i/n)*s*k,q[1]]).concat(li.slice().reverse());
+  if(m==="feder"){flaeche(c,umriss,"#f6f3ea",1);flaeche(c,umriss,farbe,.3);
+    for(let i=0;i<n*3;i++){const f=(i+R())/(n*3),y=by-f*h*s,b=wd(f)*s/2,x=cx(f);strich(c,[[x+b*.05,y],[x+b*.95,y-b*.5-1]],TUSCHE,.5,.5)}
+    strich(c,li,TUSCHE,1,.9);strich(c,re,TUSCHE,1.1,.95)}
+  else if(m==="gouache"){flaeche(c,umriss,farbe,1);flaeche(c,rechts(.45),schatten,.6);flaeche(c,links(.28),ton(farbe,1.25),.55)}
+  else if(m==="flach"){flaeche(c,umriss,farbe,1);flaeche(c,rechts(.5),schatten,.28)}
+  else{flaeche(c,umriss,farbe,1);flaeche(c,rechts(.42),schatten,.38);strich(c,li,TUSCHE,.8,.55);strich(c,re,TUSCHE,.9,.65)}
   return{cx,wd};
 }
 
@@ -123,8 +143,11 @@ function wedel(c,x,y,r,L,s,R,tot,jz){
   for(let i=0;i<=n;i++){const f=i/n,px=x+r*L*f,py=y+haengen*f*f-Math.sin(f*Math.PI)*L*.05-(f>.82?(f-.82)*L*.55:0);
     ob.push([px,py]);const hg=(f<.08?.15:1)*(.35+R()*.65)*(L*.22+s*.34)*(1-f*.45);
     un.push([px-r*L/n*.3,py+hg]);un.push([px+r*L/n*.2,py+hg*.3])}
-  flaeche(c,ob.concat(un.slice().reverse()),aus(R,FICHTE.mitte),.92);
-  strich(c,ob,FICHTE.licht,Math.max(1,s*.1),.5);strich(c,ob,TUSCHE,.6,.3);
+  const m=zustand.stil,form=ob.concat(un.slice().reverse()),gr=aus(R,FICHTE.mitte);
+  if(m==="feder"){flaeche(c,form,gr,.3);pfad(c,form,true);c.strokeStyle=TUSCHE;c.lineWidth=.6;c.globalAlpha=.65;c.stroke();c.globalAlpha=1}
+  else if(m==="gouache"){flaeche(c,form,ton(gr,.72),1);flaeche(c,ob.concat(ob.map(q=>[q[0],q[1]+Math.max(1.5,s*.16)]).reverse()),ton(gr,1.25),1);strich(c,ob,FICHTE.licht,Math.max(1,s*.07),.8)}
+  else if(m==="flach"){flaeche(c,form,gr,1)}
+  else{flaeche(c,form,gr,.92);strich(c,ob,FICHTE.licht,Math.max(1,s*.1),.5);strich(c,ob,TUSCHE,.6,.3)}
   if(jz==="fruehling")for(let i=0;i<un.length;i+=2)klecks(c,un[i][0],un[i][1],s*.13+.6,s*.13+.6,FICHTE.trieb,.9,R);
 }
 function fichte(c,bx,by,s,h,o){
@@ -134,8 +157,8 @@ function fichte(c,bx,by,s,h,o){
     c.beginPath();c.arc(x,y,Math.max(.8,b*.16),.2,2.6);c.strokeStyle="#4a3328";c.lineWidth=.6;c.globalAlpha=.45;c.stroke();c.globalAlpha=1}
   for(let y=Math.max(1.2,ka*.3);y<ka;y+=.6+R()*.9){const r=R()<.5?-1:1,l=(.4+R()*1.2)*Math.min(1,h/20);
     strich(c,[[bx,by-y*s],[bx+r*l*s,by-(y-l*.3)*s]],"#5a463a",Math.max(.6,s*.04),.8)}
-  const Lmax=.1*h+.8,schritt=Math.max(.35,.42+h*.014);
-  if(!tot)flaeche(c,[[bx,by-h*s],[bx-Lmax*.5*s,by-ka*s],[bx+Lmax*.5*s,by-ka*s]],FICHTE.dunkel,.6);
+  const Lmax=.1*h+.8,schritt=Math.max(.32,.36+h*.011);
+  if(!tot)flaeche(c,[[bx,by-h*s],[bx-Lmax*.5*s,by-ka*s],[bx+Lmax*.5*s,by-ka*s]],FICHTE.dunkel,zustand.stil==="feder"?.12:.6);
   for(let y=ka;y<h-.3;y+=schritt*(.8+R()*.4)){const f=(y-ka)/(h-ka),L=(Lmax*Math.pow(1-f,.75)+.15)*(.85+R()*.3);
     if(tot&&R()<.35)continue;
     wedel(c,bx,by-y*s,-1,L*s,s,R,tot,o.jz);wedel(c,bx,by-y*s,1,L*s,s,R,tot,o.jz)}
@@ -169,15 +192,15 @@ function buche(c,bx,by,s,h,o){
   const g=s*(.5+h*.014);
   if(jz==="winter"){
     for(const p of spitzen){if(p[2]>0)continue;for(let k=0;k<3;k++){const wi=(R()-.5)*2.4;strich(c,[[p[0],p[1]],[p[0]+Math.sin(wi)*g*.8,p[1]-Math.cos(wi)*g*.8]],holz,.5,.6)}}
-    if(h<8)for(const p of spitzen)klecks(c,p[0],p[1],g*.8,g*.5,aus(R,BUCHE.winter),.55,R);
+    if(h<8)for(const p of spitzen)laub(c,p[0],p[1],g*.8,g*.5,aus(R,BUCHE.winter),.55,R,.3);
     return}
   const farben=BUCHE[jz],a=jz==="fruehling"?.5:.72;
   for(const p of spitzen){const hell=(bx-p[0])/(kr*s)*.25+(by-p[1])/(h*s)*.5;
     let f=aus(R,farben);if(jz==="sommer")f=R()<hell?"#7fa654":f;
-    klecks(c,p[0]+(R()-.5)*g*.5,p[1]+(R()-.5)*g*.3,g*(.9+R()*.8),g*(.5+R()*.35),f,a,R)}
-  c.strokeStyle=TUSCHE;c.lineWidth=.5;c.globalAlpha=.22;
-  for(let i=0;i<spitzen.length;i+=3){const p=spitzen[i];c.beginPath();c.arc(p[0],p[1]-g*.2,g*.6,.3,2.4);c.stroke()}
-  c.globalAlpha=1;
+    laub(c,p[0]+(R()-.5)*g*.5,p[1]+(R()-.5)*g*.3,g*(.9+R()*.8),g*(.5+R()*.35),f,a,R,hell)}
+  if(zustand.stil==="aquarell"){c.strokeStyle=TUSCHE;c.lineWidth=.5;c.globalAlpha=.22;
+    for(let i=0;i<spitzen.length;i+=3){const p=spitzen[i];c.beginPath();c.arc(p[0],p[1]-g*.2,g*.6,.3,2.4);c.stroke()}
+    c.globalAlpha=1}
 }
 
 // ---------- Hänge-Birke ----------
@@ -202,7 +225,7 @@ function birke(c,bx,by,s,h,o){
   strich(c,[[st.cx(1),by-hs*s],[st.cx(1)+(R()-.5)*s*.4,by-h*s]],zweig,.8,1);
   if(jz==="winter")return;
   const farben=BIRKE[jz],r0=s*.15+.8,a=jz==="fruehling"?.6:.78;
-  for(const p of punkte){if(jz==="fruehling"&&R()<.35)continue;klecks(c,p[0],p[1],r0*(.8+R()*.7),r0*(.7+R()*.5),aus(R,farben),a,R)}
+  for(const p of punkte){if(jz==="fruehling"&&R()<.35)continue;laub(c,p[0],p[1],r0*(.8+R()*.7),r0*(.7+R()*.5),aus(R,farben),a,R,R())}
 }
 
 // ---------- Beiwerk ----------
@@ -245,7 +268,8 @@ function nadelzweig(c,x,y,R){strich(c,[[x,y],[x+92,y-34]],"#7a5a40",2.2,1);
   c.strokeStyle="#5e3f22";c.globalAlpha=.7;c.stroke();c.globalAlpha=1;c.restore()}
 
 // ---------- Tafeln ----------
-const zustand={jz:"sommer",saat:7};
+const STILE=["aquarell","feder","gouache","flach"];
+const zustand={jz:"sommer",saat:7,stil:"aquarell"};
 const ARTEN={
   fichte:{zeichne:fichte,name:"Gemeine Fichte",latein:"Picea abies",stufen:[[10,3],[30,14],[60,27],[120,38]]},
   buche:{zeichne:buche,name:"Rotbuche",latein:"Fagus sylvatica",stufen:[[10,2.5],[30,12],[70,26],[150,36]]},
@@ -253,7 +277,7 @@ const ARTEN={
 };
 function tafel(id,art,nr){
   const c=document.getElementById(id).getContext("2d"),A=ARTEN[art],R=zufall(zustand.saat*101+nr*17),by=600,s=12.6;
-  c.clearRect(0,0,1200,680);
+  c.clearRect(0,0,1200,680);grund(c,1200,680);
   boden(c,96,1170,by,R,"#b9ad8c","#8a7d5e");massstab(c,84,by,s,40);
   schrift(c,A.name,112,58,34,false);schrift(c,A.latein,112,88,23,true);
   const X=[300,520,790,1050];
@@ -270,7 +294,7 @@ function tafel(id,art,nr){
 
 function profilFichte(){
   const c=document.getElementById("p-fichte").getContext("2d"),R=zufall(zustand.saat*53+3),by=585,s=14.5;
-  c.clearRect(0,0,1200,640);massstab(c,70,by,s,35);
+  c.clearRect(0,0,1200,640);grund(c,1200,640);massstab(c,70,by,s,35);
   for(let x=120;x<1170;x+=44+R()*26)fichte(c,x,by-6,s*.92,26+R()*5,{R:zufall(zustand.saat+x|0),jz:zustand.jz,ka:.6+R()*.08});
   c.fillStyle="#f8f6ee";c.globalAlpha=.5;c.fillRect(0,0,1200,by-5);c.globalAlpha=1;
   boden(c,84,1180,by,R,"#a88f6a","#7a5f40");
@@ -287,7 +311,7 @@ function profilFichte(){
 
 function profilBuche(){
   const c=document.getElementById("p-buche").getContext("2d"),R=zufall(zustand.saat*71+9),by=585,s=14.5,jz=zustand.jz;
-  c.clearRect(0,0,1200,640);massstab(c,70,by,s,35);
+  c.clearRect(0,0,1200,640);grund(c,1200,640);massstab(c,70,by,s,35);
   const hinten=[[150,22,"b"],[250,30,"b"],[360,14,"b"],[450,28,"f"],[560,33,"b"],[680,19,"b"],[790,31,"b"],[900,24,"f"],[1010,34,"b"],[1110,17,"b"]];
   hinten.forEach((t,i)=>(t[2]==="f"?fichte:buche)(c,t[0],by-6,s*.92,t[1],{R:zufall(zustand.saat*5+i),jz}));
   c.fillStyle="#f8f6ee";c.globalAlpha=.52;c.fillRect(0,0,1200,by-5);c.globalAlpha=1;
@@ -319,16 +343,20 @@ function profilBuche(){
 function zeichne(){
   tafel("t-fichte","fichte",1);tafel("t-buche","buche",2);tafel("t-birke","birke",3);profilFichte();profilBuche();
   document.querySelectorAll("[data-jz]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.jz===zustand.jz)));
+  document.querySelectorAll("[data-stil]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.stil===zustand.stil)));
 }
 function start(alt){
-  if(alt&&alt.jz)zustand.jz=alt.jz;if(alt&&alt.saat)zustand.saat=alt.saat;
+  if(alt&&alt.jz)zustand.jz=alt.jz;if(alt&&alt.saat)zustand.saat=alt.saat;if(alt&&STILE.includes(alt.stil))zustand.stil=alt.stil;
+  const ausHash=()=>{const h=location.hash.slice(1);if(STILE.includes(h)){zustand.stil=h;return true}return false};ausHash();
+  addEventListener("hashchange",()=>{if(ausHash())zeichne()});
+  document.querySelectorAll("[data-stil]").forEach(b=>b.addEventListener("click",()=>{zustand.stil=b.dataset.stil;try{history.replaceState(null,"","#"+zustand.stil)}catch(e){}zeichne()}));
   document.querySelectorAll("[data-jz]").forEach(b=>b.addEventListener("click",()=>{zustand.jz=b.dataset.jz;zeichne()}));
   document.getElementById("neu").addEventListener("click",()=>{zustand.saat=zustand.saat%97+1;zeichne()});
   zeichne();
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(zeichne);
 }
 const heiss=window.claude&&window.claude.hot;
-if(heiss&&heiss.snapshot)heiss.snapshot(()=>({jz:zustand.jz,saat:zustand.saat}));
+if(heiss&&heiss.snapshot)heiss.snapshot(()=>({jz:zustand.jz,saat:zustand.saat,stil:zustand.stil}));
 if(heiss&&heiss.ready)heiss.ready(start);else start((heiss&&heiss.data)||{});
 </script>
 </body>
