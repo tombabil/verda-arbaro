@@ -6,4 +6,4 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
-- Grundgerüst des Projekts: Ordnerstruktur, Lizenzen, Regeln der Wissensbasis, Prüfwerkzeug und CI.
+- Grundgerüst des Projekts: Ordnerstruktur, Lizenzen, Regeln der Wissensbasis, Prüfwerkzeug und CI (Woodpecker auf Codeberg).
