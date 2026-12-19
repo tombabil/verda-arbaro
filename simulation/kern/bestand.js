@@ -5,7 +5,7 @@
 
 import { ARTEN } from './arten.js';
 import { kreisflaeche, volumen } from './modell.js';
-import { leereVerjuengung, verjuengungSumme } from './verjuengung.js';
+import { leereVerjuengung, verjuengungSumme, verjuengungReferenzAesung } from './verjuengung.js';
 
 /**
  * Neuer, leerer Bestand.
@@ -13,7 +13,8 @@ import { leereVerjuengung, verjuengungSumme } from './verjuengung.js';
  * @param {number} o.flaeche Fläche in ha
  * @param {object} [o.standort] { hoehenstufe: 'planar_kollin'|'submontan'|'montan',
  *   bonitaet: Zahl (H100 in m für alle Arten) oder { art: H100 }, zuwachsniveau: '2002-2012'|'2012-2022',
- *   ansamungHintergrund: { art: Anteil } (Artenmischung der Samen aus der Umgebung) }
+ *   ansamungHintergrund: { art: Anteil } (Artenmischung der Samen aus der Umgebung),
+ *   ansamung: Pflanzen/ha/a (fest) oder ansamungQuelle: 'buchen_dauerwald' (Exploratorien-Wert) }
  * @param {number} [o.jahr]
  */
 export function erzeugeBestand({ flaeche, standort = {}, jahr = 0 }) {
@@ -138,5 +139,7 @@ export function kenngroessen(bestand) {
     zuwachs: letzter ? { V: letzter.zuwachsV, G: letzter.zuwachsG, einwuchsN: letzter.einwuchsN } : null,
     totholz,
     verjuengung: verjuengungSumme(bestand.verjuengung),
+    // Bezugsgröße für den Angebotsfaktor (Verdünnung) des Wildmoduls, Pflanzen/ha in 0,1–1,3 m
+    verjuengungReferenzAesung: verjuengungReferenzAesung(bestand.standort),
   };
 }

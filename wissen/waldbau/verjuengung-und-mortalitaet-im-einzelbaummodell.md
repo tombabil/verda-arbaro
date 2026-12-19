@@ -1,10 +1,10 @@
 ---
 titel: Verjüngung, Licht, Verbiss und Mortalität im Einzelbaummodell
 thema: waldbau
-status: schaetzung
+status: umstritten
 stand: 2026-12-19
 geltung: Mitteleuropa, Bezug Thüringen; Belege überwiegend aus Deutschland, der Schweiz, Belgien und einem Karpaten-Urwald
-quellen: [hansen-nagel-2014-treegross, ligot-2016-lichtdurchlass-mischung-struktur, ligot-2014-strahlungsmodelle-wald, ligot-2013-hoehenwachstum-eiche-buche-licht, petrovska-2022-ueberleben-schatten-buche, nussbaumer-2016-mastjahre-europa, ammer-elkateb-2008-buchensaat, stmelf-2024-forstliches-gutachten-bayern, pefc-thueringen-2015-waldbericht, pefc-thueringen-2025-waldbericht, etzold-2019-mortalitaet-schweiz, huelsmann-2018-mortalitaetsmodelle-18-arten, herrmann-2015-totholzabbau-buche-fichte-kiefer, kahl-2017-zersetzungsraten-13-baumarten, roessler-2019-eichennaturverjuengung, hessenmoeller-2018-buchenplenterwald-thueringen, lenk-kenk-2007-wachstum-plenterwald, lenk-kenk-2007-sorten-risiken-plenterwald, zingg-2011-warum-plentern]
+quellen: [hansen-nagel-2014-treegross, ligot-2016-lichtdurchlass-mischung-struktur, ligot-2014-strahlungsmodelle-wald, ligot-2013-hoehenwachstum-eiche-buche-licht, petrovska-2022-ueberleben-schatten-buche, nussbaumer-2016-mastjahre-europa, ammer-elkateb-2008-buchensaat, stmelf-2024-forstliches-gutachten-bayern, pefc-thueringen-2015-waldbericht, pefc-thueringen-2025-waldbericht, etzold-2019-mortalitaet-schweiz, huelsmann-2018-mortalitaetsmodelle-18-arten, herrmann-2015-totholzabbau-buche-fichte-kiefer, kahl-2017-zersetzungsraten-13-baumarten, roessler-2019-eichennaturverjuengung, hessenmoeller-2018-buchenplenterwald-thueringen, lenk-kenk-2007-wachstum-plenterwald, lenk-kenk-2007-sorten-risiken-plenterwald, zingg-2011-warum-plentern, holzwarth-2013-mortalitaet-hainich, schuetz-2006-buchenplenterwald-gleichgewicht, sonohat-2004-lichtdurchlass-nadelholz]
 ---
 
 ## Kurzfassung
@@ -33,7 +33,13 @@ Qualitätsstufen in diesem Eintrag: **A** = gelesene Messdaten aus Mitteleuropa,
 Mischbestände liegen um 3,6 Prozentpunkte (zwei Arten) bis 9,2 Prozentpunkte (drei Arten) unter dem grundflächengewichteten Mittel. Die Struktur hat wenig Einfluss: einschichtig 18,1 %, umgekehrt J-förmig 21,0 % [ligot-2016-lichtdurchlass-mischung-struktur, S. 5].
 
 - **Qualität:** B. Die Formel ist gut belegt. Die c-Werte stammen aus Simulationen virtueller Bestände.
-- **Unbelegt:** Werte für Fichte, Douglasie, Tanne und Edellaubholz in dieser Vereinfachung. Für Fichte bietet sich die Beer-Lambert-Form mit LAD 0,4 an. Gemessene Lichtwerte unter Thüringer Beständen liegen nicht vor.
+- **Unbelegt:** Werte für Tanne und Edellaubholz in dieser Vereinfachung. Gemessene Lichtwerte unter Thüringer Beständen liegen nicht vor.
+
+**Nadelholz, gemessen (A für junge Bestände):** Unter 204 Messflächen in gleichaltrigen Nadelholzbeständen Frankreichs und Belgiens folgt der Durchlass der Globalstrahlung derselben Form T = exp(−b·G). Gemessene b-Werte: Fichte 0,079, Douglasie 0,090, Lärche (Vegetationszeit) 0,106, Kiefer 0,048 je m²/ha [sonohat-2004-lichtdurchlass-nadelholz, S. 634–635, Tab. II]. Daraus folgen bei 20 / 30 / 40 m²/ha etwa 21 / 9 / 4 % Licht unter Fichte, 16 / 7 / 3 % unter Douglasie, 12 / 4 / 1,5 % unter Lärche und 39 / 24 / 15 % unter Kiefer (eigene Rechnung, `slp-sonohat-licht-*`). Mit dem Alter wird b kleiner: im vereinfachten Modell um 1,2–1,5 % je Jahr über 20 Jahre (Fichte, Lärche, Kiefer), bei Douglasie um 0,6 % [ebd., Tab. II]. Bei 20 m²/ha liegt der Durchlass in 20 Jahre alten Beständen bei 5 %, in 80 Jahre alten bei über 40 % [ebd., S. 637, Abb. 6]. Nach einer Durchforstung lassen Fichte und Douglasie bei gleicher Grundfläche einige Jahre mehr Licht durch [ebd., S. 634, Gl. 7].
+
+- **Widerspruch zu den bisherigen Spielannahmen des Kerns (status umstritten):** Fichte und Douglasie lassen nach diesen Messungen mehr Licht durch als die Buche in der Ligot-Näherung (b 0,079–0,090 statt 0,121), Lärche im Sommer dagegen deutlich weniger als Kiefer (0,106 statt 0,034). Die Kiefer bestätigt die Ligot-Ableitung: im Alter 60–100 Jahre ergibt das Altersmodell 0,023–0,041 [ebd., Tab. II, eigene Rechnung], Ligot 0,034.
+- **Grenzen:** Fichte nur 20–36, Douglasie 18–31 Jahre alt; gemessen wurde Globalstrahlung, PAR wird stärker zurückgehalten [ebd., S. 630–631, S. 638]. Für die alten Fichtenbestände Thüringens ist die Alterskorrektur nicht gedeckt.
+- **Untergrenze des Lichts:** Andere Arbeiten fanden oberhalb von 15–30 m²/ha einen sehr niedrigen, von G unabhängigen Durchlass; bei Sonohat zeigen auch die dunkelsten Flächen noch einen G-Zusammenhang [ebd., S. 638–639]. Unter geschlossenem Buchenurwald kommen 1,9–3,3 % an (unten).
 
 Grenzfall tiefer Schatten: Unter geschlossenem Buchenurwald kommen nur 1,9–3,3 % des diffusen Freilandlichts am Boden an [petrovska-2022-ueberleben-schatten-buche, S. 49, Tab. S1].
 
@@ -74,7 +80,8 @@ Grenzfall tiefer Schatten: Unter geschlossenem Buchenurwald kommen nur 1,9–3,3
 - **Empfehlung:** Mast als regional einheitliches Zufallsereignis modellieren. Für Buche gilt eine Wahrscheinlichkeit von etwa 0,25 je Jahr, nach einem Mastjahr kaum eine erneute Mast. Für Eiche etwa 0,35. Die Wahrscheinlichkeiten sind eigene Umrechnungen der Frequenzen.
 - **Von der Ecker zur Pflanze:** Rund 112.500 keimfähige Bucheckern je ha ergaben 11.180–28.780 Buchen. Nach sieben Jahren standen noch 8.350–24.750 [ammer-elkateb-2008-buchensaat, S. 39]. Das sind rund 10–26 % der keimfähigen Eckern (eigene Rechnung). Für Eiche: 230.000 Sämlinge je ha, nach Pflege 105.000, am Ende der Ruhephase 8.300 [roessler-2019-eichennaturverjuengung, Abschnitt Entwicklung der Baumartenanteile].
 - **Einwuchsmodell TreeGrOSS (Nordwestdeutschland):** Die Wahrscheinlichkeit, dass eine Baumart in der Verjüngung vorkommt, ist pE = p0·c66^p1. Die Zahl neuer Platzhalter je 500 m² ist nE = exp(p0 + p1·c66). c66 ist die Kronenüberschirmung in 66 % der Bestandeshöhe, in Klassen von 0,2 [hansen-nagel-2014-treegross, S. 143, Gl. 15–16; Anhang 2, Tab. 49–50, S. 219]. Eigene Rechnung für Buche bei c66 = 1,0: rund 9 je 500 m², das sind rund 180 Platzhalter je ha und Simulationsschritt (Koeffizienten siehe Quelle). Für weitere Arten siehe die Kennungen `vm-einwuchsmodell-nw-anzahl-*`. Die Schrittlänge steht im gelesenen Text nicht. Nach dem Wortlaut wird die Anzahl geschätzt, wenn die Zufallszahl größer als pE ist. Das wirkt vertauscht, denn sonst würde Verjüngung bei hoher Wahrscheinlichkeit seltener. Vor einer Übernahme ist das zu prüfen. Die Dokumentation steht unter CC BY-ND (keine Bearbeitung). Deshalb sind hier nur die Modellform und einzelne Ergebniswerte genannt, nicht die Koeffizienten; für die Simulation wird der Einwuchs nicht aus diesem Modell übernommen, sondern an den Testfällen selbst kalibriert.
-- **Thüringer Bezugswerte:** Im Buchenplenterwald stehen 890 ± 2037 Jungbäume je ha über 3 m Höhe und unter 7 cm BHD. Nötig wären etwa 60 Einwüchse je ha und Jahr [hessenmoeller-2018-buchenplenterwald-thueringen, S. 677]. Die BWI 4 meldet für Thüringen 96,4 % Naturverjüngung an der Jungbestockungsfläche, aber keine Pflanzenzahl je ha (siehe `verjuengung-naturverjuengung-saat-pflanzung-voranbau.md`).
+- **Thüringer Bezugswerte:** Im Buchenplenterwald stehen 890 ± 2037 Jungbäume je ha über 3 m Höhe und unter 7 cm BHD. Nötig wären etwa 60 Einwüchse je ha und Jahr [hessenmoeller-2018-buchenplenterwald-thueringen, S. 677].
+- **Widerspruch zum Sollwert 60 (status umstritten):** Derselbe Artikel nennt als Nutzung im Gleichgewicht 132 + 22 + 5 Bäume je ha und Jahrzehnt [hessenmoeller-2018-buchenplenterwald-thueringen, S. 673, Tab. 1]. Im Gleichgewicht ersetzt der Einwuchs Nutzung und Sterben; im gepflegten Plenterwald sind das rund 16 Bäume je ha und Jahr, nicht 60 (eigene Rechnung, `slp-einwuchs-massenbilanz-hessenmoeller`). Damit 60 Bäume je ha und Jahr die 7-cm-Schwelle der Zielkurve überschreiten, müssten sie dort 17 mm im Jahr zulegen (eigene Rechnung, `slp-einwuchs-noetiger-zuwachs-bei-60`). Aus den Verweildauern (79 Jahre in 7–25 cm, ebd., S. 677) folgen sogar nur etwa 8 je ha und Jahr. Das Langula-Gleichgewicht nach Schütz (99 Bäume in der Stufe 8–12 cm, Zuwachs dort etwa 1,7 mm/a bei 22 m²/ha) ergibt etwa 4–6 je ha und Jahr bei 8 cm (eigene Rechnung, `slp-schuetz-einwuchs-abgeleitet`) [schuetz-2006-buchenplenterwald-gleichgewicht, S. 97–98]. Die belegbare Spanne liegt damit bei etwa 4–17, nicht bei 60. Woher die 60 stammen (zitiert wird Gräbedünkel 2015 mit 54–59), ist aus dem Artikel nicht nachvollziehbar. Die BWI 4 meldet für Thüringen 96,4 % Naturverjüngung an der Jungbestockungsfläche, aber keine Pflanzenzahl je ha (siehe `verjuengung-naturverjuengung-saat-pflanzung-voranbau.md`).
 - **Ausbreitung:** Gelesene Ausbreitungskurven gibt es nicht. Spielannahme (C): Schwerfrüchte (Buche, Eiche) fallen zum größten Teil innerhalb einer Kronenbreite um den Mutterbaum; Eichelhäher und Mäuse verschleppen Eicheln auch weiter. Leichtfrüchte (Birke, Ahorn, Esche, Fichte, Kiefer) fliegen über mehrere Baumlängen.
 - **Konkurrenz durch Bodenvegetation:** Nur qualitativ belegt. Buche reagiert mittel, Eiche gering empfindlich [ligot-2013-hoehenwachstum-eiche-buche-licht, Tab. 1, S. 3]. Spielannahme (C): Ab etwa 20–30 % Licht setzen sich Brombeere, Gras und Adlerfarn durch. Sie senken Ansamung und Überleben, bis die Verjüngung über sie hinausgewachsen ist.
 
@@ -97,6 +104,8 @@ Grenzfall tiefer Schatten: Unter geschlossenem Buchenurwald kommen nur 1,9–3,3
 - Ungestörte Schweizer Versuchsflächen 1898–2013, Bäume ab 5 cm BHD: Kiefer 1,3 %/a, Fichte 1,0, Tanne 1,8, Buche 1,3, Eiche 2,0; Mittel 1,5 %/a [etzold-2019-mortalitaet-schweiz, Tab. 2]. Die Rate steigt mit der Grundfläche und ist bei kleinen Bäumen am höchsten [ebd., Tab. 3].
 - Naturwaldreservate in der Schweiz und Niedersachsen: im Mittel 1,5 %/a. Buche 1,4, Fichte 1,5, Tanne 1,3, Eiche 2,0, Bergahorn 1,7, Esche 2,2, Hainbuche 2,2, Linde 1,5, Birke 4,5 %/a [huelsmann-2018-mortalitaetsmodelle-18-arten, S. 524; Tab. 3, S. 529].
 - **Empfohlene Form:** Jährliche Sterbewahrscheinlichkeit logistisch aus ln(BHD) und relativem Grundflächenzuwachs. Für Schritte über mehrere Jahre gilt p_Δt = 1 − (1 − p)^Δt [huelsmann-2018-mortalitaetsmodelle-18-arten, S. 524–525]. Die artweisen Koeffizienten stehen im nicht gelesenen Anhang S1.
+- **Sterben nach Größe und Stellung, ungenutzter Buchenwald im Hainich (A):** 28,5 ha, alle Bäume ab 1 cm BHD, 1999–2007, Grundfläche 36–37 m²/ha: 1,5 % der Stammzahl und 0,66 % der Grundfläche je Jahr [holzwarth-2013-mortalitaet-hainich, S. 3–4, Tab. 1]. Die Rate der Buche bildet eine U-Kurve über dem BHD: am geringsten bei 30–50 cm, ab etwa 60 cm wieder steigend [ebd., S. 5, Abb. 1]. Abgeleitete Stützpunkte (eigene Rechnung, `slp-holzwarth-buche-sterben-*`): etwa 4,3 %/a bei 2 cm, 1,2 % bei 10 cm, 0,45 % bei 20 cm, 0,23 % bei 40 cm, 0,9 % bei 80 cm und 2,4 % bei 100 cm BHD. Kleine Buchen sterben fast nur stehend (rund 85 %) oder werden erdrückt (rund 15 %); dicke Buchen über 60 cm sterben zu rund 80 % durch Werfen und Brechen, oft mit Fäule [ebd., S. 4–5, Tab. 2, eigene Rechnung]. Nur das stehende Absterben hängt vom Zuwachs ab [ebd., S. 5, Abb. 2]. Esche stirbt klein häufiger als Buche, dick seltener und ohne Anstieg [ebd., S. 6]. Geschätzte Lebensdauer der Buche 379 Jahre (319–464) [ebd., S. 6].
+- **Reservate ohne U-Kurve:** In den Schweizer und niedersächsischen Reservaten fand sich bei keiner Art ein Wiederanstieg bei dicken Bäumen, wohl weil die Reservate erst etwa 60 Jahre ungenutzt sind [huelsmann-2018-mortalitaetsmodelle-18-arten, S. 533]. Im Waldmodell ForClim unterschätzten die zuwachsgesteuerten Funktionen das Sterben kleiner Buchen um rund 60 %, weil das Modell deren Zuwachs überschätzte; die Buchen-Grundfläche lag um gut 30 % zu hoch [ebd., S. 530, S. 536, Tab. 4]. Die Autoren raten für Waldmodelle zu einer U-förmigen Funktion [ebd., S. 536].
 - **Übergangslösung:** Die Raten der Tab. 3 als Mittelwert setzen und mit BHD und Konkurrenz so verteilen, dass kleine, unterdrückte Bäume häufiger sterben. Der Bestandeswert soll dabei das Mittel treffen (Kalibrieraufgabe).
 
 **Abgrenzung zu den Ausfallraten:** Die Raten von 1–2 %/a gelten für Stammzahlen in dichten, ungenutzten Beständen und schließen konkurrenzbedingtes Absterben ein. Die deutlich niedrigeren Werte in `wissen/klima-schaeden/ausfallraten-fuer-die-simulation.md` beschreiben Ausfälle in bewirtschafteten Beständen: Weibull-Kurven, Waldzustand 0,2–0,7 %/a, Trockenschäden. Sie werden dort zusätzlich als Schadereignisse gezogen. Im Einzelbaummodell sollte die Konkurrenzsterblichkeit aus der Dichtegrenze (b) kommen und die Schadereignisse aus dem Ausfallmodell. Sonst wird doppelt gezählt.
@@ -116,6 +125,9 @@ Grenzfall tiefer Schatten: Unter geschlossenem Buchenurwald kommen nur 1,9–3,3
 
 - Aus Gmax und der Kronenbreite leitet das Modell einen kritischen Kronenschlussgrad ab. Es markiert jeweils den Baum als absterbend, in dessen Einflusszone die Kronenkonkurrenz diesen Wert am stärksten überschreitet. Das wiederholt es, bis keine Überschreitung mehr besteht [ebd., S. 140, Gl. 13]. Verjüngungsplatzhalter sterben, wenn ihre Kronenkonkurrenz C66 den kritischen Kronenschlussgrad übersteigt [ebd., S. 142, S. 151].
 - Für Plenterwälder gibt Hessenmöller (CC BY) die Stammzahlverteilung N ∝ BHD^(−4/3) an (siehe `vertiefung-gleichgewicht-plenterwald.md`).
+- **Grenze zu niedrig für Thüringer Kalkbuchenwald (umstritten):** Die ungenutzte Keula-Teilfläche erreichte 775 m³/ha [hessenmoeller-2018-buchenplenterwald-thueringen, S. 677]; mit dem Verhältnis von Vorrat zu Grundfläche des Kerns (655 m³/ha bei 42,7 m²/ha) sind das grob 50 m²/ha (eigene Rechnung), mehr als die 43 m²/ha nach Döbbeler.
+
+**b2) Plenterwald-Gleichgewicht und Kippschwelle (A, eine Versuchsreihe):** Für den reinen Buchen-Plenterwald in Langula liegt das demographische Gleichgewicht bei 22 m²/ha, 253 m³/ha Schaftholz (306 m³/ha mit Ästen), 99 Bäumen je ha in der Stufe 8–12 cm und 8,1 m³/ha/a Zuwachs [schuetz-2006-buchenplenterwald-gleichgewicht, S. 98]. Bei 24–25 m²/ha (280–290 m³/ha) hört der Durchmesserzuwachs des Nachwuchses praktisch auf; dann geht die Plenterstruktur dauerhaft verloren [ebd., S. 99, Abb. 3]. Hessenmöller u. a. setzen mit Zieldurchmesser 65–70 cm etwa 24 m²/ha und 296–377 m³/ha Derbholz an [hessenmoeller-2018-buchenplenterwald-thueringen, Tab. 1, S. 673]; die beiden Arbeiten passen in der Grundfläche zusammen. Die Thüringer Zielkurve ergibt rund 90 Bäume je ha in 8–12 cm (eigene Rechnung), Schütz 99.
 - Reineke-SDI-Steigungen nach Pretzsch und Biber wurden nicht gelesen (Bot-Sperre).
 
 **c) Altersgrenze (B):**
@@ -151,6 +163,13 @@ Siehe den eigenen Abschnitt unten.
 | Hintergrundmortalität Buche | 1,3–1,4 %/a | Schweiz, Niedersachsen | [etzold-2019-mortalitaet-schweiz, Tab. 2]; [huelsmann-2018-mortalitaetsmodelle-18-arten, Tab. 3] | vm-mortalitaet-* |
 | Gmax Buche bei h100 30 m | ≈ 43 m²/ha (eigene Rechnung) | Nordwestdeutschland | [hansen-nagel-2014-treegross, Anhang 1] | vm-gmax-buche |
 | Halbwertszeit Totholz Buche / Fichte / Kiefer | 13 / 21 / 22 Jahre | Deutschland | [herrmann-2015-totholzabbau-buche-fichte-kiefer, S. 5] | vm-totholz-halbwert-* |
+| Extinktion b Fichte / Douglasie / Lärche / Kiefer | 0,079 / 0,090 / 0,106 / 0,048 ha/m² | junge Nadelholzbestände, Frankreich, Belgien | [sonohat-2004-lichtdurchlass-nadelholz, Tab. II] | slp-sonohat-b-* |
+| Sterberate ungenutzter Buchenwald Hainich (Stammzahl / Grundfläche) | 1,5 / 0,66 %/a | Hainich, ab 1 cm BHD | [holzwarth-2013-mortalitaet-hainich, S. 4] | slp-holzwarth-sterberate-* |
+| Sterben Buche bei 10 / 40 / 100 cm BHD | 1,2 / 0,23 / 2,4 %/a (eigene Rechnung) | Hainich | [holzwarth-2013-mortalitaet-hainich, Tab. 2] | slp-holzwarth-buche-sterben-* |
+| Lebensdauer Buche | 379 (319–464) Jahre | Hainich | [holzwarth-2013-mortalitaet-hainich, S. 6] | slp-holzwarth-lebensdauer-buche |
+| Gleichgewicht Buchen-Plenterwald G / V Schaft / N 8–12 cm | 22 m²/ha / 253 m³/ha / 99 je ha | Langula | [schuetz-2006-buchenplenterwald-gleichgewicht, S. 98] | slp-schuetz-gleichgewicht-* |
+| Nachwuchs wächst nicht mehr ab | 24–25 m²/ha | Langula | [schuetz-2006-buchenplenterwald-gleichgewicht, S. 99] | slp-schuetz-wachstumsstillstand-* |
+| Einwuchs im Buchen-Plenterwald, aus Nutzung und Zuwachs abgeleitet | etwa 4–17 statt 60 je ha und Jahr (eigene Rechnung, umstritten) | Thüringen | [hessenmoeller-2018-buchenplenterwald-thueringen, Tab. 1]; [schuetz-2006-buchenplenterwald-gleichgewicht, S. 97–98] | slp-einwuchs-*, slp-schuetz-einwuchs-abgeleitet |
 
 ## Testfälle für das Modell
 
@@ -160,6 +179,7 @@ Jeder Fall folgt dem Schema Eingangszustand → erwartetes Verhalten → Quelle.
    - Eingang: 409 Bäume ab 7 cm BHD je ha (272 / 102 / 35 in den Klassen 7–24 / 25–49 / ab 50 cm), Vorrat 323 m³/ha, Zieldurchmesser 65 cm, Standort mittel.
    - Erwartet: Zuwachs 7,2 m³/ha/a (Tabellenspanne 6,7–7,7), Nutzung je 10 Jahre 132 / 22 / 5 Bäume je Klasse, Einwuchs etwa 60 Bäume je ha und Jahr in 7–10 cm, Vorrat und Stammzahl stabil (± 10 % über 50 Jahre).
    - Quelle: [hessenmoeller-2018-buchenplenterwald-thueringen, S. 673, Tab. 1; S. 677]. Kennungen in `plenterwald-dauerwald.json`.
+   - **Umstritten:** Der Einwuchs von etwa 60 ist mit der Nutzung derselben Tabelle (rund 16 Bäume je ha und Jahr) und mit der Zielkurve nicht vereinbar; belegbar sind etwa 4–17 je ha und Jahr (Abschnitt 3, `slp-einwuchs-*`). Der Teiltest Einwuchs sollte am Gleichgewicht der Nutzung (Summe 159 Bäume je ha und Jahrzehnt) geprüft werden, nicht an der 60.
 2. **Keula ohne Nutzung.**
    - Eingang: Buchenplenterwald mit rund 300 m³/ha, Nutzung ab Jahr 0 eingestellt.
    - Erwartet: nach 45 Jahren etwa 775 m³/ha bei 232 Bäumen je ha; die ungleichaltrige Struktur ist verloren und der Einwuchs bricht ein.
@@ -208,6 +228,22 @@ Jeder Fall folgt dem Schema Eingangszustand → erwartetes Verhalten → Quelle.
     - Eingang: Buchen-, Fichten- und Kiefernstämme mit etwa 30–35 cm Durchmesser fallen zu Boden.
     - Erwartet: 50 % Masseverlust nach etwa 13, 21 und 22 Jahren. Eine Buche durchläuft die vier Zersetzungsstufen in rund 55 Jahren.
     - Quelle: [herrmann-2015-totholzabbau-buche-fichte-kiefer, S. 5; Tab. 6, S. 9].
+15. **U-Kurve des Sterbens im ungenutzten Buchenwald.**
+    - Eingang: ungenutzter Buchen-Edellaubholzbestand, Grundfläche etwa 36 m²/ha, Buche mit breiter Durchmesserverteilung bis über 100 cm.
+    - Erwartet: Sterberate der Buche am niedrigsten bei 30–50 cm BHD (etwa 0,2 %/a), bei 10 cm etwa 1,2 %/a, bei 80 cm etwa 0,9 %/a, bei 100 cm etwa 2,4 %/a; Grundflächen-Sterberate des Bestands etwa 0,66 %/a. Die Werte unter 7 cm betreffen den Kern nicht.
+    - Quelle: [holzwarth-2013-mortalitaet-hainich, S. 4–5, Tab. 2, Abb. 1] (Stützpunkte eigene Rechnung).
+16. **Gleichgewicht Buchen-Plenterwald Langula.**
+    - Eingang: reiner Buchen-Plenterwald, Zieldurchmesser über 80 cm, Grundfläche 22 m²/ha.
+    - Erwartet: stabil über 50 Jahre mit etwa 99 Bäumen je ha in 8–12 cm; Zuwachs etwa 8 m³/ha/a Schaftholz (Derbholz mit Ästen rund 21 % mehr); Einwuchs bei 8 cm etwa 4–6 je ha und Jahr (eigene Rechnung).
+    - Quelle: [schuetz-2006-buchenplenterwald-gleichgewicht, S. 97–98].
+17. **Kippschwelle des Nachwuchses.**
+    - Eingang: Buchen-Plenterwald, Grundfläche schrittweise von 20 auf 28 m²/ha angehoben.
+    - Erwartet: Durchmesserzuwachs eines 10-cm-Baums etwa 2,2 / 1,7 / 0,8 mm/a bei 20 / 22 / 25 m²/ha, nahe null ab etwa 27 m²/ha (eigene Rechnung); ab 24–25 m²/ha geht die Plenterstruktur verloren.
+    - Quelle: [schuetz-2006-buchenplenterwald-gleichgewicht, S. 97, Gl. 4; S. 99].
+18. **Licht unter Nadelholz.**
+    - Eingang: gleichaltrige Reinbestände, etwa 20–35 Jahre alt, mit 20 und 40 m²/ha.
+    - Erwartet: Fichte etwa 21 / 4 %, Douglasie 16 / 3 %, Lärche (Sommer) 12 / 1,5 %, Kiefer 39 / 15 % der Globalstrahlung (eigene Rechnung, Streuung mehrere Prozentpunkte).
+    - Quelle: [sonohat-2004-lichtdurchlass-nadelholz, Tab. II].
 14. **Verbiss und Entmischung.**
     - Eingang: Mischverjüngung aus Buche, Eiche und Edellaubholz ohne Zaun bei Thüringer Verbissprozenten von 2013.
     - Erwartet: Der Eichen- und Edellaubanteil fällt über die Jahre deutlich gegenüber dem gezäunten Vergleich. Der Buchenanteil steigt.
@@ -217,6 +253,10 @@ Jeder Fall folgt dem Schema Eingangszustand → erwartetes Verhalten → Quelle.
 
 - **Höhe der Hintergrundsterblichkeit:** Versuchsflächen und Reservate (1–2 %/a, mit Selbstdurchforstung) widersprechen den Waldzustandswerten (0,2–0,7 %/a) nicht. Die Werte messen Verschiedenes. Wer sie unbesehen kombiniert, zählt doppelt.
 - **Zuwachs als Sterbe-Prädiktor:** In Reservaten sinkt die Sterbewahrscheinlichkeit mit steigendem Zuwachs [huelsmann-2018-mortalitaetsmodelle-18-arten, S. 533]. Für Verjüngung im tiefen Schatten gilt das Gegenteil [petrovska-2022-ueberleben-schatten-buche, S. 52–53]. Hülsmann et al. berichten zudem, dass ihre empirischen Funktionen im Waldmodell ForClim bei Buche und in Langzeitläufen Probleme machten [S. 522].
+- **Sterben unterdrückter Bäume im Hainich:** Auf der Fläche Weberstedter Holz (1999–2007) starben kleine Buchen deutlich häufiger (bei 7–10 cm etwa 1,2–1,8 %/a, eigene Rechnung) [holzwarth-2013-mortalitaet-hainich, Tab. 2] als auf den ungenutzten Hainich-Flächen der Biodiversitäts-Exploratorien 2009–2016, wo Bäume unter halbem Mitteldurchmesser mit rund 0,5 %/a starben (eigene Rechnung: 82 Tote unter 2389 Bäumen in etwa 7 Jahren) und nicht häufiger, als das genutzte BWI-Grundmodell erwartet (eigene Auswertung, siehe `simulation/kern/PRUEFBERICHT.md`, Abschnitt 11.2, und `kern-kalibrierung.json`). Mögliche Gründe: Kluppschwelle 1 cm gegen 7 cm, der Hitzesommer 2003, ein dichter, erst seit 1997 ungenutzter ehemaliger Plenterwald, Erdrücken durch fallende Altbäume. Beide Befunde stehen nebeneinander.
+- **Einwuchs im Buchen-Plenterwald:** Sollwert etwa 60 je ha und Jahr [hessenmoeller-2018-buchenplenterwald-thueringen, S. 677] gegen etwa 4–17 aus Nutzung, Zielkurve und Zuwachs (eigene Rechnung aus [hessenmoeller-2018-buchenplenterwald-thueringen, Tab. 1] und [schuetz-2006-buchenplenterwald-gleichgewicht, S. 97–98]).
+- **Gleichgewichtsvorrat:** Schütz 2006 sieht das Gleichgewicht bei 253 m³/ha Schaftholz und 22 m²/ha; Hessenmöller u. a. 2018 empfehlen 296–377 m³/ha Derbholz bei etwa 24 m²/ha und halten Schütz' Datengrundlage für zu schmal [hessenmoeller-2018-buchenplenterwald-thueringen, S. 669, Tab. 1]. In der Grundfläche liegen beide nahe beieinander; der Vorratsunterschied ist zum Teil Volumendefinition (Schaft ohne Äste gegen Derbholz).
+- **Licht unter Nadelholz:** Die Spielannahme "Fichte, Douglasie wie Buche; Lärche wie Kiefer" widerspricht den Messungen [sonohat-2004-lichtdurchlass-nadelholz, Tab. II]; die Messungen decken aber nur junge Fichten- und Douglasienbestände ab.
 - **Mastfrequenz:** Die heutige Mastfrequenz ist höher als im 20. Jahrhundert. Ob sie auf Klimawandel oder Methodik beruht, bleibt offen [nussbaumer-2016-mastjahre-europa, S. 20–21].
 - **Wirkung des Zauns:** Die BWI 2022 fand bundesweit wenig Unterschied zwischen Flächen mit und ohne Zaun (siehe `wildeinfluss-verjuengung.md`). Bayern zeigt eine deutliche Entmischung durch Verbiss. Die Ursachen dafür sind ungeklärt.
 
@@ -243,11 +283,14 @@ Jeder Fall folgt dem Schema Eingangszustand → erwartetes Verhalten → Quelle.
 - Spielregler: Wildfaktor (0 = Zaun, 1 = Thüringer Mittel 2013, 2 = hoher Wildstand); Stärke der Bodenvegetation; Mastwahrscheinlichkeit.
 - Das Standortbild bleibt unverändert. Absterben und Abbau verändern nur Zustandswerte der Bäume, nicht ihren Ort.
 - Kalibrieren an den Testfällen 1–3 (Thüringen) und 8–10. Die Testfälle 4–7 dienen als Plausibilitätsprüfung für Nadelholz-Plenterwald.
+- Neu belegt (Stand 2026-12-19): Lichtkoeffizienten für Fichte, Douglasie, Lärche und Kiefer aus Messungen (Testfall 18), die Größenform des Sterbens im ungenutzten Buchenwald (Testfall 15) und das Plenter-Gleichgewicht mit Kippschwelle (Testfälle 16–17). Der Einwuchs-Sollwert von Testfall 1 ist umstritten (Abschnitt 3). Unabhängigkeit: Die Keula-Testfälle 2 und 3 stammen aus einer anderen Datenreihe als Holzwarth (Weberstedter Holz) und Schütz (Langula; aus Keula nur zwei Wertepaare von 1952); die Langula-Flächen gehören zum Genossenschaftswald, den Hessenmöller als "Hainich" führt, Testfall 16–17 und Testfall 1 sind deshalb nicht sicher unabhängig.
 
 ## Offene Fragen
 
 - Koeffizienten der Mortalitätsmodelle von Hülsmann et al. 2018: Anhang S1 und die Daten auf EnviDat sind nicht gelesen.
-- Reineke-SDI und Mischungseffekte (Pretzsch und Biber 2005 und 2016), Holzwarth et al. 2013 zur Mortalität im Nationalpark Hainich, Archambeau et al. 2020: nicht gelesen wegen Bot-Sperren der Verlage.
+- Reineke-SDI und Mischungseffekte (Pretzsch und Biber 2005 und 2016), Archambeau et al. 2020: nicht gelesen wegen Bot-Sperren der Verlage. Holzwarth et al. 2013 ist gelesen; deren Zusatzmaterial (Zuwachs-Hilfsgleichung, Todesarten je Durchmesser) nicht.
+- Lichtdurchlass unter älteren Fichten- und Douglasienbeständen (über 40 Jahre), unter Tanne und unter Edellaubholz, möglichst als PAR.
+- Herkunft des Sollwerts "etwa 60 Einwüchse je ha und Jahr" (Gräbedünkel 2015) und gemessener Einwuchs auf den Thüringer Plenter-Versuchsflächen.
 - Schattentoleranz in Zahlen für Tanne, Douglasie, Hainbuche, Linde, Esche, Fichte, Kiefer und Birke, etwa nach Niinemets und Valladares 2006 oder Petritan et al. 2009: nicht gelesen.
 - Samenmengen je ha, Ausbreitungskurven und Konkurrenz der Bodenvegetation in Zahlen.
 - Pflanzenzahlen je ha aus der BWI 4 für Thüringen.

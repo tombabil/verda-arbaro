@@ -2,7 +2,17 @@
 
 Stand: 2026-12-19. Koeffizienten: `koeffizienten.json`, erzeugt mit `werkzeuge/kalibrierung/kalibriere_kern.py` aus den BWI-Rohdaten (Länder: Thüringen; für Douglasie und Tanne zusätzlich Niedersachsen, Hessen, Bayern, Sachsen und Sachsen-Anhalt). Alle Zahlen in diesem Bericht lassen sich mit `node simulation/kern/test/bericht.js` und der Koeffizientendatei nachrechnen. Wo der Kern abweicht, steht es hier; die Tests prüfen gegen diese dokumentierten Toleranzen.
 
+**Zwei Stände.** Die Abschnitte 1–10 beschreiben **Stand 1** (nur BWI, Bonität aus einem Messbaum); sie bleiben zum Vergleich unverändert stehen. **Stand 2** (Nachschärfung vom selben Tag, jetzt in `koeffizienten.json`) steht in Abschnitt 11, in den Tabellen von Abschnitt 5 und bei den Toleranzen als eigene Spalte bzw. Zeile daneben. Stand 1 entsteht mit `kalibriere_kern.py DATENORDNER`, Stand 2 mit zusätzlich `--exploratorien ORDNER`.
+
 ## Kurzfassung
+
+Stand 2 in Kürze (Einzelheiten Abschnitt 11):
+
+- Standortgüte: Die Bonität aus mehreren Höhenmessbäumen mit Fehler-in-Variablen-Korrektur hebt den Bonitätskoeffizienten um 10–20 %. Der flache Gradient gegenüber der Tafel liegt aber überwiegend in den Daten: Thüringer BWI-Reinbestände wachsen je Bonitätsklasse 25–45 % langsamer als die Tafel, auch bei höherer Grundfläche, und das Modell trifft die BWI je Bonitäts- und Altersklasse meist auf ± 15 %. Buche Ertragsklasse I: Vorrat −30 % → −25 %.
+- Sterben unterdrückter Bäume: Auf den ungenutzten Hainich-Flächen der Exploratorien (2009–2016) erklärt das BWI-Grundmodell das beobachtete Sterben, ein Konkurrenz-Zusatz verbessert die Vorhersage nicht und bleibt deshalb **inaktiv**. In der Dürreperiode (2016–2022) starben dort dreimal so viele Bäume, vor allem unterdrückte. Keula ohne Nutzung behält zu viele Bäume (555 statt 232).
+- Einwuchs: Die Ansamung für buchendominierte Bestände kommt jetzt aus den Exploratorien (42 statt 70 Pflanzen/ha/a). Der Hainich-Einwuchs sinkt damit auf 13 je ha und Jahr (Soll etwa 60).
+
+Stand 1:
 
 - Höhenentwicklung: Die Oberhöhe folgt den NW-FVA-Ertragstafeln für alle fünf Arten meist auf ± 5 % genau.
 - Fichte und Eiche treffen auf Ertragsklasse I den Vorrat auf etwa ± 15 % und den laufenden Zuwachs auf etwa ± 25 %. Buche und Kiefer bleiben deutlich darunter (Buche −20 bis −50 % beim Vorrat), weil die Thüringer BWI-Bäume langsamer wachsen als die Versuchsflächen der Tafeln und weil der Standorteinfluss im Modell schwächer ist als in den Tafeln.
@@ -338,6 +348,7 @@ Bekannte Abweichungen mit Toleranz (Prozent, jede Fünfjahreszeile; geprüft in 
 | Buche | −8 … +8 | −58 … 0 | −55 … 0 | −38 … −13 |
 | Fichte | −8 … +8 | −15 … +10 | −20 … +10 | −32 … +32 |
 | Eiche | −5 … +5 | −18 … 0 | −15 … 0 | −16 … 0 |
+| Eiche (Stand 2) | −5 … +5 | −18 … 0 | −15 … +5 | −16 … +5 |
 | Kiefer | −5 … +10 | −35 … −5 | −35 … 0 | −38 … −8 |
 | Douglasie | −8 … +12 | −19 … +18 | −19 … +32 | −20 … +36 |
 
@@ -345,26 +356,26 @@ Bekannte Abweichungen mit Toleranz (Prozent, jede Fünfjahreszeile; geprüft in 
 
 Buchenplenterwald nach der Thüringer Zielkurve N = 473,91·d^(−4/3) (Zieldurchmesser 65 cm), 4 ha, Thüringer Mittelbonität der Buche, Samen aus der Umgebung nur Buche (Hainich und Keula liegen in Buchenwald), Verjüngung zu Beginn im Gleichgewicht, Plenterhieb alle 5 Jahre auf die Zielkurve.
 
-| Fall | Größe | Soll | Ist |
-|---|---|---|---|
-| Hainich | Zuwachs (m³/ha/a) | 7,2 (6,7–7,7) | 8,44 |
-| Hainich | Einwuchs (Bäume/ha/a), BWI-Ansamung | etwa 60 | 21,2 |
-| Hainich | Einwuchs, Ansamung an den Fall kalibriert (197 Pflanzen/ha/a) | etwa 60 | 57,8 |
-| Hainich | Vorrat Start → 50 Jahre (m³/ha) | stabil ± 10 % | 295 → 319 |
-| Hainich | Stammzahl Start → 50 Jahre (/ha) | stabil ± 10 % | 389 → 389 |
-| Hainich | Nutzung je 10 Jahre 7–24 / 25–49 / ab 50 cm | 132 / 22 / 5 | 175 / 10 / 10 |
-| Hainich | Nutzung (m³/ha/a) | – | 7,5 |
-| Hainich | Sterberate (%/a) | – | 0,41 |
-| Keula ohne Nutzung | Start (rekonstruiert) N / V | 324 / 296 | 324 / 294 |
-| Keula ohne Nutzung | nach 45 Jahren V (m³/ha) | 775 | 664 |
-| Keula ohne Nutzung | nach 45 Jahren N (/ha) | 232 | 478 |
-| Keula ohne Nutzung | Einwuchs erste / letzte 5 Jahre | bricht ein | 25,9 / 2,9 |
-| Keula ohne Nutzung | Sterberate (%/a) | 1,0–2,0 | 1,35 |
-| Strukturverlust | Jahr, in dem der Einwuchs unter 25 % fällt | 20–50 | 35 |
-| Keula mit Plenternutzung | nach 54 Jahren V (m³/ha) | 377 | 361 |
-| Keula mit Plenternutzung | nach 54 Jahren N (/ha) | 262 | 467 |
+| Fall | Größe | Soll | Stand 1 | Stand 2 |
+|---|---|---|---|---|
+| Hainich | Zuwachs (m³/ha/a) | 7,2 (6,7–7,7) | 8,44 | 8,32 |
+| Hainich | Einwuchs (Bäume/ha/a), Ansamung ohne Fallbezug (Stand 1: BWI 70, Stand 2: Exploratorien 42 Pflanzen/ha/a) | etwa 60 | 21,2 | 12,8 |
+| Hainich | Einwuchs, Ansamung an den Fall kalibriert (197 Pflanzen/ha/a) | etwa 60 | 57,8 | 57,7 |
+| Hainich | Vorrat Start → 50 Jahre (m³/ha) | stabil ± 10 % | 295 → 319 | 295 → 326 |
+| Hainich | Stammzahl Start → 50 Jahre (/ha) | stabil ± 10 % | 389 → 389 | 389 → 390 |
+| Hainich | Nutzung je 10 Jahre 7–24 / 25–49 / ab 50 cm | 132 / 22 / 5 | 175 / 10 / 10 | 93 / 10 / 10 |
+| Hainich | Nutzung (m³/ha/a) | – | 7,5 | 7,2 |
+| Hainich | Sterberate (%/a) | – | 0,41 | 0,38 |
+| Keula ohne Nutzung | Start (rekonstruiert) N / V | 324 / 296 | 324 / 294 | 324 / 293 |
+| Keula ohne Nutzung | nach 45 Jahren V (m³/ha) | 775 | 664 | 655 |
+| Keula ohne Nutzung | nach 45 Jahren N (/ha) | 232 | 478 | 555 |
+| Keula ohne Nutzung | Einwuchs erste / letzte 5 Jahre | bricht ein | 25,9 / 2,9 | 15,8 / 1,9 |
+| Keula ohne Nutzung | Sterberate (%/a) | 1,0–2,0 | 1,35 | 0,46 |
+| Strukturverlust | Jahr, in dem der Einwuchs unter 25 % fällt | 20–50 | 35 | 35 |
+| Keula mit Plenternutzung | nach 54 Jahren V (m³/ha) | 377 | 361 | 361 |
+| Keula mit Plenternutzung | nach 54 Jahren N (/ha) | 262 | 467 | 437 |
 
-Verlauf Keula ohne Nutzung:
+Verlauf Keula ohne Nutzung (Stand 1; Stand 2 in Abschnitt 11):
 
 | Jahr | N (/ha) | N 7–24 cm | G (m²/ha) | V (m³/ha) | Einwuchs (/ha/a, 5 Jahre) |
 |---|---|---|---|---|---|
@@ -378,7 +389,7 @@ Verlauf Keula ohne Nutzung:
 | 40 | 708 | 527 | 42,4 | 628 | 3,6 |
 | 45 | 478 | 289 | 42,7 | 664 | 2,9 |
 
-Bewertung:
+Bewertung (Stand 1; Änderungen in Stand 2 in Abschnitt 11):
 
 | Fall | Ergebnis | Toleranz im Test |
 |---|---|---|
@@ -437,6 +448,8 @@ Die Grundsterblichkeit 2012–2017 der Thüringer Probebäume liegt mit 0,30 %/a
 
 ## 10. Ausgaben der Prüfwerkzeuge
 
+Stand 1 (Stand 2 am Ende von Abschnitt 11):
+
 ```
 $ python3 werkzeuge/pruefe_wissen.py
 200 Einträge, 606 Quellen, 0 Fehler, 0 Warnungen
@@ -454,3 +467,289 @@ $ node --test simulation/kern/test/
 ℹ todo 0
 ℹ duration_ms 7913.999037
 ```
+
+## 11. Stand 2: Nachschärfung
+
+Erzeugt mit `kalibriere_kern.py DATENORDNER --exploratorien ORDNER`; alle Zahlen dieses Abschnitts stehen in `koeffizienten.json` (Felder in Klammern) oder folgen aus `node simulation/kern/test/bericht.js`. Zwei Läufe ergaben byte-gleiche Dateien; der Lauf ohne `--exploratorien` ist byte-gleich mit Stand 1. Neue Kennzahlen: `wissen/zahlen/kern-kalibrierung.json` (`kk-*`).
+
+### 11.1 Standortgüte
+
+**Befund zur Ursache.** Der Messfehler der Bonität erklärt nur einen kleinen Teil des flachen Gradienten.
+
+1. Varianzkomponenten (`standort.bonitaet_varianzkomponenten`): Zwei Höhenmessbäume derselben Art am selben Trakteck unterscheiden sich in der Bonität mit einer Fehlervarianz je Baum von 11,7 m² (Buche), 9,7 (Fichte), 4,1 (Kiefer) und 6,2 (Eiche). Davon ist etwa die Hälfte Messwiederholung (derselbe Baum in zwei Inventuren), der Rest baumeigene Abweichung von H100. Die Bonität desselben Baums driftet zwischen zwei Inventuren um wenige Dezimeter.
+2. Bonität neu: Mittel über alle Höhenmessbäume der Oberschicht und alle Inventuren, dann Regressionskalibrierung mit einem λ je Trakteck (`standort.bonitaet_regressionskalibrierung`). Mittlere Reliabilität λ: Buche 0,84, Fichte 0,88, Kiefer 0,93, Eiche 0,85.
+3. Grenze: Das Alter vergibt die BWI je Bestandesschicht (fast immer ein Alter je Art und Trakteck, zwischen den Inventuren um 10 Jahre fortgeschrieben). Sein Fehler ist allen Messbäumen gemeinsam und in Wiederholungen unsichtbar. λ ist deshalb eine Obergrenze, die Korrektur eine Untergrenze.
+
+Bonitätskoeffizient im Zuwachsmodell (log-Skala je m H100, robuster SE nach Trakten; `standort.diagnose_zuwachs`):
+
+| Art | Stand 1 (stärkster Baum) | mehrere Bäume, ohne Korrektur | Stand 2 (mehrere Bäume, regressionskalibriert) | Instrument Wuchsbezirk (zweistufig) |
+|---|---|---|---|---|
+| Buche | 0,0192 (0,0030) | 0,0195 | **0,0229** (0,0034) | 0,0177 (0,0168) |
+| Fichte | 0,0150 (0,0025) | 0,0148 | **0,0166** (0,0027) | 0,0412 (0,0100) |
+| Kiefer | 0,0389 (0,0032) | 0,0403 | **0,0426** (0,0033) | 0,0884 (0,0106) |
+| Eiche | 0,0355 (0,0049) | 0,0355 | **0,0399** (0,0058) | 0,0874 (0,0266) |
+
+Das Instrument (Mittel der Bonität der übrigen Traktecken im Wuchsbezirk) ist frei vom eigenen Messfehler einschließlich des Altersfehlers. Bei Fichte, Kiefer und Eiche liegt es zwei- bis dreimal so hoch, bei Buche nicht. Übernommen wird es trotzdem nicht: Der Wuchsbezirk wirkt auch über Klima und Boden auf den Zuwachs, nicht nur über H100. Die Ausschlussbedingung ist also verletzt, der Wert ist eine Obergrenze.
+
+Weitere Größen, nur als Befund (10-fache Kreuzvalidierung nach Trakten, Änderung des RMSE):
+
+- Alter (ln Alter): Buche +0,5 %, Fichte −1,7 %, Kiefer −0,6 %, Eiche −1,2 %. Der Alterskoeffizient ist negativ (junge Bäume wachsen bei gleicher Größe mehr). Der Bonitätskoeffizient fällt dabei auf 0,008 (Buche) bzw. −0,015 (Fichte), weil Alter und Bonität in der Bonitätsformel zusammenhängen. Nicht übernommen: Im Kern ist das Alter von Plenter- und Startbeständen unbekannt.
+- Neigung und Nordhang: RMSE −0,4 bis −1,6 %, Neigung deutlich negativ (Buche −1,05 je 100 Einheiten, SE 0,15). Nicht übernommen, weil die Einheit des Feldes `terrain_slope` (Grad oder Prozent) nicht belegt ist (Recherchepunkt).
+
+**BWI gegen Tafel je Bonitätsklasse** (Thüringer Traktecken mit Art ≥ 70 % der Grundfläche, Grundflächenzuwachs der überlebenden Bäume der Art in m²/ha/a, durch den Grundflächenanteil geteilt; Mittel über die Altersklassen gewichtet mit der Zahl der Traktecken; `standort.bwi_gegen_tafel_thueringen`, dort auch je Altersklasse):
+
+| Art | Bonität W (m) | Traktecken | Alter | G BWI (m²/ha) | BWI beobachtet | Modell Stand 1 | Modell Stand 2 | Tafel bei W | Tafel bei E[S∣W] |
+|---|---|---|---|---|---|---|---|---|---|
+| Buche | unter 22,5 | 21 | 137 | 36 | 0,33 | 0,42 | 0,42 | 0,52 | 0,52 |
+| Buche | 22,5–26,5 | 70 | 130 | 30 | 0,36 | 0,39 | 0,39 | 0,54 | 0,55 |
+| Buche | 26,5–30,5 | 175 | 118 | 32 | 0,40 | 0,45 | 0,45 | 0,60 | 0,60 |
+| Buche | 30,5–34,5 | 120 | 103 | 33 | 0,52 | 0,52 | 0,52 | 0,68 | 0,68 |
+| Buche | ab 34,5 | 55 | 68 | 37 | 0,73 | 0,80 | 0,81 | 0,98 | 0,96 |
+| Fichte | unter 25 | 16 | 108 | 31 | 0,54 | 0,59 | 0,59 | 0,81 | 0,81 |
+| Fichte | 25–29 | 132 | 81 | 38 | 0,54 | 0,61 | 0,61 | 0,93 | 0,93 |
+| Fichte | 29–33 | 267 | 78 | 38 | 0,57 | 0,62 | 0,62 | 0,97 | 0,97 |
+| Fichte | 33–37 | 193 | 70 | 40 | 0,61 | 0,60 | 0,60 | 1,03 | 1,03 |
+| Fichte | ab 37 | 100 | 59 | 39 | 0,65 | 0,66 | 0,66 | 1,15 | 1,15 |
+| Kiefer | 19–23 | 16 | 109 | 30 | 0,34 | 0,39 | 0,37 | 0,51 | 0,51 |
+| Kiefer | 23–27 | 98 | 85 | 40 | 0,54 | 0,50 | 0,49 | 0,69 | 0,69 |
+| Kiefer | 27–31 | 64 | 69 | 38 | 0,62 | 0,60 | 0,60 | 0,81 | 0,81 |
+| Kiefer | ab 31 | 67 | 55 | 37 | 0,69 | 0,74 | 0,75 | 1,01 | 1,01 |
+| Eiche | 22,5–25,5 | 18 | 109 | 36 | 0,49 | 0,52 | 0,52 | 0,40 | 0,40 |
+
+Lesart: Das Modell gibt die BWI je Klasse meist auf ± 15 % wieder, eher etwas darüber (in beiden Ständen gleich). Die Tafel liegt 25–45 % (Fichte 50–75 %) darüber, obwohl die BWI-Bestände mehr Grundfläche tragen. Der Tafelwert ist brutto (einschließlich der ausscheidenden Bäume), der BWI-Wert enthält nur die Überlebenden. Das erklärt etwa 5–15 Prozentpunkte, nicht den ganzen Abstand. Innerhalb einer Altersklasse steigt der beobachtete Zuwachs mit der Bonität schwächer als in der Tafel; ein Teil des Gradienten über die Klassen kommt vom Alter. Für den Simulationslauf heißt das: Junge Bestände guter Bonität werden unterschätzt, weil der Alterseffekt fehlt. Auf die Tafel kalibriert wurde nicht.
+
+**Ertragstafelvergleich, Ertragsklasse I (mittlere Abweichung über den Lauf, %, Zuwachsniveau 2002–2012):**
+
+| Art (H100) | Oberhöhe Stand 1 / 2 | G Stand 1 / 2 | Vorrat Stand 1 / 2 | lfd. Zuwachs Stand 1 / 2 |
+|---|---|---|---|---|
+| Buche (32,5) | −1 / −0 | −33 / −29 | −30 / −25 | −28 / −24 |
+| Fichte (35) | −3 / −2 | −3 / −2 | −7 / −5 | +1 / +3 |
+| Eiche (27) | +1 / +2 | −8 / −5 | −7 / −3 | −7 / −2 |
+| Kiefer (29) | 0 / +1 | −24 / −22 | −25 / −22 | −25 / −23 |
+| Douglasie (45) | +3 / +4 | −1 / +1 | +8 / +11 | +14 / +16 |
+
+Alle Ertragsklassen, Stand 2 (mittlere Abweichung %; Stand 1 in Abschnitt 4):
+
+| Art | H100 | Oberhöhe | G | Vorrat | lfd. Zuwachs |
+|---|---|---|---|---|---|
+| buche | 24,5 | -2 | -7 | -7 | -9 |
+| buche | 28,5 | -1 | -20 | -19 | -19 |
+| buche | 32,5 | -0 | -29 | -25 | -24 |
+| buche | 36,5 | +0 | -30 | -24 | -24 |
+| buche | 40,5 | +3 | -31 | -21 | -21 |
+| fichte | 27,0 | +1 | +11 | +14 | +17 |
+| fichte | 31,0 | -1 | +8 | +5 | +10 |
+| fichte | 35,0 | -2 | -2 | -5 | +3 |
+| fichte | 39,0 | -3 | -10 | -12 | -3 |
+| fichte | 43,0 | -6 | -17 | -18 | -13 |
+| eiche | 21,0 | -5 | -11 | -18 | -15 |
+| eiche | 24,0 | -2 | -3 | -7 | -8 |
+| eiche | 27,0 | +2 | -5 | -3 | -2 |
+| eiche | 30,0 | +6 | -5 | +4 | +6 |
+| eiche | 33,0 | +12 | -2 | +17 | +14 |
+| kiefer | 21,0 | +0 | -1 | +12 | -7 |
+| kiefer | 25,0 | -1 | -14 | -8 | -17 |
+| kiefer | 29,0 | +1 | -22 | -22 | -23 |
+| kiefer | 33,0 | +6 | -26 | -29 | -10 |
+| kiefer | 37,0 | +10 | -33 | -34 | -14 |
+| douglasie | 35,0 | +8 | +11 | +18 | +24 |
+| douglasie | 40,0 | +5 | +5 | +13 | +19 |
+| douglasie | 45,0 | +4 | +1 | +11 | +16 |
+| douglasie | 50,0 | +2 | -16 | -6 | +7 |
+
+Zuwachsniveau 2012–2022, Ertragsklasse I, Stand 2: Buche −1 / −37 / −34 / −31, Fichte −6 / −16 / −23 / −16, Eiche −0 / −16 / −17 / −15, Kiefer +0 / −25 / −26 / −26, Douglasie −1 / −13 / −7 / +4 (Oberhöhe / G / Vorrat / lfd. Zuwachs, %).
+
+Eiche überschreitet auf hohen Bonitäten jetzt leicht die Tafel. Die Toleranz für Vorrat und laufenden Zuwachs der Eiche ist deshalb auf +5 % erweitert (Abschnitt 4, Zeile „Eiche (Stand 2)“). Die übrigen Toleranzen sind unverändert.
+
+### 11.2 Sterben unterdrückter Bäume (Exploratorien)
+
+Daten: Einzelbauminventuren der Waldflächen im Hainich-Dün, 1. Inventur (revidiert, 2009) und 2. Inventur (2015/16), Bäume ab 7 cm BHD, Flächen meist 1 ha. Verknüpft über die Baumkennung.
+
+- **Trennbarkeit von Nutzung und natürlichem Abgang:** Auf Flächen ohne Nutzung in der Periode (Flächenwert der Entnahme = 0) stimmen die Einzelbaum-Toten (stehend tot oder verschwunden) mit dem Flächenwert des natürlichen Abgangs überein: 22 Flächen, 21,7 gegen 21,1 Bäume/ha/a. Auf genutzten Flächen sind umgefallene tote Bäume nicht von Entnahmen zu trennen; dort zählen nur stehend tote Bäume (Untergrenze).
+- **Kalibrierflächen:** 22 ungenutzte Flächen, 8235 Bäume, 129 Tote (61 stehend, 68 verschwunden), davon Buche 100 von 6754. Sterberate 0,26 %/a.
+- **Modell:** `λ = λ_BWI·f + exp(γ·z)`. Das BWI-Grundmodell (einschließlich Faktor f) bleibt ein fester Summand, geschätzt wird nur der Zusatz. Wo das BWI-Modell das Sterben schon erklärt, bleibt der Zusatz klein. So wird nichts doppelt gezählt. Geprüfte Stellungsmaße: BAL, relativer BHD (BHD/Dq), relativer BAL (BAL/G), jeweils mit und ohne G; Artgruppe übriges Laubholz als Zusatzterm. Formwahl über die Log-Likelihood außerhalb der Stichprobe (10 Flächengruppen).
+
+| Form | Log-Likelihood in der Stichprobe | außerhalb der Stichprobe |
+|---|---|---|
+| nur BWI-Grundmodell (keine Parameter) | −637,3 | −637,3 |
+| BAL | −637,1 | −765,7 |
+| relativer BHD | −637,0 (Randlösung) | −642,6 |
+| BAL + G | −634,5 | −3959 |
+| relativer BHD + G | −633,1 | −3095 |
+| relativer BAL + G | −634,2 | −3879 |
+
+Ergebnis: Keine Form schlägt das BWI-Modell allein. Die Formen mit G verbessern die Anpassung in der Stichprobe leicht, fallen aber außerhalb völlig ab, weil der G-Effekt an wenigen dichten Flächen hängt. Der Zusatz ist deshalb im Kern **nicht aktiv** (`mortalitaet.zusatz_exploratorien.aktiv = false`). Ein gemeinsamer Faktor auf das BWI-Modell ergibt 0,75 (SE von ln 0,23), also nicht von 1 verschieden.
+
+Beobachtet gegen BWI-Grundmodell auf den Kalibrierflächen:
+
+| relativer BHD (BHD/Dq) | Bäume | Tote beobachtet | Tote BWI-Modell |
+|---|---|---|---|
+| unter 0,5 | 2389 | 82 | 87,7 |
+| 0,5–0,75 | 1805 | 17 | 39,0 |
+| 0,75–1,0 | 1352 | 5 | 19,3 |
+| 1,0–1,5 | 1797 | 13 | 16,8 |
+| ab 1,5 | 892 | 12 | 9,0 |
+
+Unterdrückte Bäume sterben hier also nicht häufiger, als das BWI-Modell erwartet. Mittlere Bäume sterben seltener, die stärksten etwas häufiger. Ein eigenes cloglog-Modell nur an diesen Flächen (`exploratorien.sterben.eigenstaendig_hainich`) findet keinen BAL-Effekt (−0,01, SE 0,21), aber einen G-Effekt (+1,77 je 10 m²/ha, SE 0,32).
+
+Prüfungen, nicht in der Schätzung:
+
+- Hainich, genutzte Flächen: 95 stehend tote Bäume gegen 239 erwartete (Untergrenze, umgefallene fehlen; nicht aussagekräftig).
+- Schwäbische Alb (ungenutzte Flächen mit verknüpfbaren Kennungen): 41 Tote gegen 83 erwartete.
+- Schorfheide-Chorin: 612 Tote gegen 288 erwartete. Das Sterben liegt dort doppelt so hoch; die Ursache (Kiefer, Störungen) ist nicht untersucht.
+- **Hainich 2. → 3. Inventur (2015/16 → 2020–2023, mit den Dürrejahren):** 20 ungenutzte Flächen mit verknüpfbaren Kennungen (Einzelbaum-Tote gegen Flächenwert des natürlichen Abgangs, Summe über die Flächen: 105,0 gegen 98,4 Bäume/ha/a). 710 Tote gegen 226 nach dem Grundmodell und 413 nach der unbereinigten BWI-Rate 2012–2022. Das Übersterben trifft vor allem Bäume unter halbem Dq (489 Tote gegen 144). An dieser Periode geschätzt wäre der Zusatz deutlich (relativer BHD: γ = −1,18, SE 0,25). Er gehört aber zum Dürreereignis und nicht ins Grundmodell; er bleibt Befund für das Ereignismodul (`exploratorien.sterben.pruefung_periode_2_3`).
+
+**Keula.** Stand 1 erreichte die Soll-Sterberate von 1,0–2,0 %/a nur, weil die Dichteobergrenze in den Jahren 41–45 schlagartig etwa 230 Bäume je ha entnahm (N 708 → 478). In Stand 2 wächst etwas weniger ein, und die Grundfläche erreicht die Grenze erst im Jahr 45, ohne sie zu überschreiten. Die Sterberate fällt deshalb auf 0,46 %/a, N bleibt bei 555. Beide Stände bilden das laufende Sterben der Unterschicht nicht ab. Die Keula-Testfälle sind unabhängig geblieben; kalibriert wurde nicht auf sie. Die Exploratorien-Flächen reichen kaum über 40 m²/ha; für den Dichtebereich von Keula fehlen dort Daten.
+
+Verlauf Keula ohne Nutzung, Stand 2:
+
+| Jahr | N (/ha) | N 7–24 cm | G (m²/ha) | V (m³/ha) | Einwuchs (/ha/a, 5 Jahre) |
+|---|---|---|---|---|---|
+| 5 | 395 | 271 | 23,8 | 327 | 15,8 |
+| 10 | 449 | 318 | 26,2 | 364 | 13,1 |
+| 15 | 492 | 354 | 28,2 | 396 | 10,7 |
+| 20 | 523 | 377 | 30,6 | 435 | 8,6 |
+| 25 | 543 | 390 | 33,1 | 478 | 6,5 |
+| 30 | 554 | 391 | 35,5 | 522 | 4,6 |
+| 35 | 557 | 387 | 37,7 | 560 | 3,4 |
+| 40 | 560 | 379 | 40,2 | 606 | 2,5 |
+| 45 | 555 | 366 | 42,7 | 655 | 1,9 |
+
+### 11.3 Einwuchs (Exploratorien)
+
+Einwuchs = Bäume der 2. Inventur ohne Kennung in der 1. mit BHD höchstens 7 cm + 0,8 cm je Jahr. Die Summe stimmt mit dem Flächenwert des Einwuchses überein (1119,5 gegen 1119,2). 48 Hainich-Flächen. Sechs junge Bestände mit G unter 15 m²/ha (Einwuchs 79–184 je ha und Jahr, ganze Kohorten wachsen über 7 cm) sind getrennt ausgewiesen und nicht im Modell.
+
+| G (m²/ha) | Nutzung | Flächen | Einwuchs alle Arten (/ha/a) | davon Buche |
+|---|---|---|---|---|
+| 15–25 | nein | 1 | 3,9 | 3,0 |
+| 15–25 | ja | 4 | 34,0 | 18,2 |
+| 25–30 | nein | 4 | 5,8 | 5,4 |
+| 25–30 | ja | 9 | 9,7 | 8,7 |
+| 30–35 | nein | 6 | 9,0 | 7,0 |
+| 30–35 | ja | 4 | 1,2 | 1,1 |
+| ab 35 | nein | 9 | 4,9 | 4,4 |
+| ab 35 | ja | 5 | 0,4 | 0,4 |
+
+Quasi-Poisson-Modelle (42 Flächen, `exploratorien.einwuchs.modelle`):
+
+- alle Arten: `ln E = 6,38 − 1,43·G/10` (SE 0,13).
+- Nutzung als Zusatzterm: +0,08 (SE 0,14), kein eigener Effekt bei gleicher Grundfläche.
+- Buche: `ln E = 4,90 − 1,02·G/10`.
+- Mit der Zahl kleiner Bäume (unter 15 cm): `ln E = 2,44 − 0,46·G/10 + 0,83·ln(1 + N₁₅/100)`. Die Devianz sinkt von 1340 auf 753; die Struktur erklärt also mehr als die Grundfläche.
+- Artenanteile des Einwuchses: Buche 74 %, ALH 25 %.
+- Vergleich: Alb 8,6, Schorfheide 4,0 je ha und Jahr bei G um 32 m²/ha.
+
+**Ansamung Buchen-Dauerwald** (`verjuengung.ansamung_buchen_dauerwald`): Verhältnisschätzer über 37 buchendominierte Flächen (Buchenanteil ab 70 %, G ab 15 m²/ha) mit dem Gleichgewichtsfluss der Verjüngungsschicht des Kerns. Ergebnis 42,1 Pflanzen/ha/a statt 69,6 (BWI); ungenutzte Flächen allein 55,1, genutzte 35,6. Der Kern nimmt den Wert mit der Standortangabe `ansamungQuelle: 'buchen_dauerwald'`; die Dauerwald-Tests (Hainich, Keula) nutzen ihn.
+
+| G (m²/ha) | Flächen | Einwuchs Buche beobachtet | Verjüngungsschicht mit 42 Pflanzen/ha/a |
+|---|---|---|---|
+| 15–25 | 4 | 10,5 | 15,9 |
+| 25–30 | 13 | 7,7 | 9,9 |
+| 30–35 | 10 | 4,6 | 2,4 |
+| ab 35 | 10 | 3,7 | 1,3 |
+
+Die Verjüngungsschicht reagiert viel stärker auf die Grundfläche als die Daten: Über 30 m²/ha liefert sie zu wenig, darunter zu viel. Das ist ein Strukturfehler der Lichtrechnung (`L = 100·exp(−c·G)`, Schattensterben, Spielannahmen 3 und 4), kein Fehler der Ansamung.
+
+**Hainich-Gleichgewicht.** Mit der Exploratorien-Ansamung sinkt der Einwuchs im Buchenplenterwald von 21,2 auf 12,8 je ha und Jahr (Soll etwa 60). Die Exploratorien-Flächen sind überwiegend gleichaltrig oder ungenutzt. Nach dem Strukturmodell oben liefern sie bei vielen kleinen Bäumen deutlich mehr Einwuchs (G 25 m²/ha: 5,1 / 7,7 / 11,4 je ha und Jahr bei 50 / 150 / 300 Bäumen unter 15 cm je ha). Die Plenterstruktur selbst steckt nicht in den Daten.
+
+**Unabhängigkeit des Sollwerts „etwa 60“:** Hessenmöller (2018) stützt sich auf etwa 2150 Betriebsinventurpunkte der Thüringer Genossenschaftswälder und 13 Versuchsflächen zu je 1 ha. Die 60 Bäume je ha und Jahr sind eine Ableitung aus der Zielkurve, keine Messung. Das ist eine andere Datengrundlage als die Exploratorien-Inventuren, aber dieselbe Region und derselbe Waldtyp; der Autor hat die Exploratorien mit aufgebaut (siehe Dank in `README.md`). Ob einzelne Exploratorien-Flächen mit Versuchsflächen oder mit dem Keula-Bestand zusammenfallen, lässt sich mit den vorliegenden Datensätzen nicht prüfen (keine Koordinaten, kein Bewirtschaftungstyp). Der Test gilt deshalb als **bedingt unabhängig**. Auf den Sollwert kalibriert wurde nicht; der Test „Ansamung an den Fall kalibriert“ bleibt als nicht unabhängig gekennzeichnet.
+
+### 11.4 Zusätzliche Prüfungen (nur Befund)
+
+**Abstandsabhängige Konkurrenz** (Hegyi-Index, Radius 10 m, nur Bäume mit mindestens 10 m Randabstand; ungenutzte Hainich-Flächen; `exploratorien.abstandsabhaengig`):
+
+- Sterben, 5257 Bäume, 81 Tote, Log-Likelihood außerhalb der Stichprobe: nur BWI −403,7; BAL −407,8; Hegyi mit ln BHD −405,1. Kein Maß schlägt das BWI-Modell.
+- Durchmesserzuwachs Buche (8256 Bäume, log-lineare Kleinstquadrate): R² 0,588 mit BAL, 0,589 mit Hegyi, 0,590 mit beiden.
+- Folgerung: Die abstandsabhängige Konkurrenz bringt auf diesen Flächen praktisch nichts. Ein Umbau des Kerns lohnt nicht.
+
+**Höhenzuwachs aus Wiederholungsmessungen.** Die Exploratorien schätzen die Höhen in allen drei Inventuren aus Bestandeshöhenkurven; ein Höhenzuwachs ist daraus nicht ableitbar. Geprüft wurde deshalb an Thüringer BWI-Bäumen mit gemessener Höhe in zwei Inventuren, beobachtet gegen die Fortschreibung des Kerns (m/a; `hoehe.pruefung_hoehenzuwachs_wiederholungsmessung`):
+
+| Art | Bäume | Anteil negative Differenz | beobachtet | Kern | bis 15 m beob./Kern | 15–22 m | 22–28 m | ab 28 m |
+|---|---|---|---|---|---|---|---|---|
+| Buche | 1722 | 33 % | 0,12 | 0,13 | 0,31 / 0,28 | 0,27 / 0,19 | 0,16 / 0,12 | 0,03 / 0,09 |
+| Fichte | 2103 | 6 % | 0,28 | 0,23 | 0,49 / 0,43 | 0,34 / 0,27 | 0,25 / 0,20 | 0,16 / 0,15 |
+| Kiefer | 1451 | 13 % | 0,24 | 0,18 | 0,42 / 0,36 | 0,28 / 0,19 | 0,23 / 0,15 | 0,08 / 0,12 |
+| Eiche | 798 | 29 % | 0,14 | 0,10 | 0,26 / 0,18 | 0,24 / 0,11 | 0,11 / 0,09 | −0,03 / 0,08 |
+
+Die Kurvendifferenz unterschätzt den Höhenzuwachs mittelhoher Bäume (15–28 m) um 20–50 % und überschätzt ihn bei den höchsten. Bei Buche und Eiche ist ein Drittel der Differenzen negativ; die Höhenmessung im Laubholz streut stark. Für eine Kalibrierung der Fortschreibung reicht das noch nicht; der Befund steht als offener Punkt.
+
+### 11.5 Datenprobleme der Exploratorien
+
+- Höhen in allen Inventuren aus Bestandeshöhenkurven, nicht je Baum gemessen.
+- Die revidierte 1. Inventur ist mit der 2. abgeglichen: Sie hat keine negativen Zuwächse, im Hainich aber 759 Bäume mit Zuwachs 0. Die Zuwächse 1 → 2 sind deshalb nicht roh.
+- 2. → 3. Inventur Hainich: Nur 13374 von 28699 Bäumen sind verknüpfbar. Zehn Flächen (HEW02, 04, 14–18, 23, 43, 44) haben neue Kennungen; die Nicht-Abgleich-Liste des Datensatzes 32375 bestätigt das. 279 negative Zuwächse.
+- Der Datensatz der toten Bäume enthält nur stehende Tote. Umgefallene tote Bäume sind auf genutzten Flächen nicht von Entnahmen zu trennen.
+- HEW16: Bäume wurden gefällt und liegen gelassen (Flächenwert Totholzeintrag 11,3 Bäume/ha/a, davon aus natürlichem Abgang 1,5); die Fläche gilt deshalb als genutzt. HEW02 (Windwurf) und HEW17 (Kennungen passen nicht) sind ausgeschlossen. Für HEW16 und HEW18 gilt ein Teilausschnitt, für zwei Schorfheide-Flächen eine abweichende Flächengröße.
+- Schwäbische Alb: Auf vielen Flächen passen die Kennungen 1 → 2 nicht (weniger als die Hälfte verknüpfbar). Diese Flächen sind ausgeschlossen.
+- Artzuordnung: Vogelkirsche und Eberesche zählen zu ALN, Mehlbeere und Elsbeere zu ALH (Spielannahme).
+
+### 11.6 Was in Stand 2 weiter nicht funktioniert
+
+1. Der Standortgradient bleibt flacher als in den Tafeln (Buche Ertragsklasse I: Vorrat −25 %); das ist überwiegend ein Unterschied der Daten, nicht des Schätzverfahrens.
+2. Der Alterseinfluss auf den Zuwachs fehlt; junge Bestände guter Bonität werden unterschätzt.
+3. Ohne Nutzung bleiben zu viele Bäume stehen (Keula 555 statt 232). Die Sterberate fällt unter den Sollbereich, sobald die Dichteobergrenze nicht greift (bekannte Abweichung, Testtoleranz 0,3–2,0 %/a).
+4. Einwuchs im Plenterwald: 12,8 statt etwa 60. Die Verjüngungsschicht reagiert zu stark auf die Grundfläche und kennt die Struktur (kleine Bäume) nicht.
+5. Hainich: Der Vorrat steigt über 50 Jahre um 10,5 % (Testtoleranz auf 0,9–1,12 erweitert); der Zuwachs liegt mit 8,3 m³/ha/a über der Spanne.
+6. Die Höhenfortschreibung unterschätzt den Höhenzuwachs mittelhoher Bäume.
+
+### 11.7 Neue Spielannahmen (Stand 2)
+
+Siehe `README.md`, Spielannahmen 15–19:
+
+- Artzuordnung der Exploratorien.
+- Verschwundene Bäume auf ungenutzten Flächen gelten als tot.
+- Grenze für den Einwuchs: 7 cm + 0,8 cm je Jahr.
+- Die Exploratorien-Ansamung gilt auch für den Plenterwald.
+- Die Oberschicht für die Bonität beginnt bei 0,8 · größter gemessener BHD.
+
+### 11.8 Offene Recherchepunkte (Stand 2)
+
+- Einheit des BWI-Feldes `terrain_slope` (Grad oder Prozent), damit die Neigung in das Zuwachsmodell kann.
+- Wie die BWI das Baumalter je Schicht vergibt und wie genau es ist; das ist die verbleibende Fehlerquelle der Bonität.
+- Bewirtschaftungstyp und Lage der Exploratorien-Waldflächen (Plenterwald, Altersklassenwald, ungenutzt), um die Überlappung mit Keula und den Hessenmöller-Versuchsflächen zu prüfen und Einwuchs im Plenterwald getrennt zu schätzen.
+- Verknüpfung der zehn Hainich-Flächen mit neuen Kennungen in der 3. Inventur (Datenhalter fragen).
+- Sterben in ungenutzten Buchenbeständen über 40 m²/ha (Naturwaldreservate, Hülsmann u. a. 2018), um das Unterschicht-Sterben unabhängig von Keula zu schätzen.
+- Übersterben unterdrückter Bäume in Dürrejahren als Schadereignis (Ereignismodul), Grundlage: Hainich 2. → 3. Inventur.
+
+### 11.9 Ausgaben der Prüfwerkzeuge (Stand 2)
+
+```
+$ python3 werkzeuge/pruefe_wissen.py
+200 Einträge, 634 Quellen, 0 Fehler, 0 Warnungen
+
+$ python3 werkzeuge/pruefe_parameter.py
+1 Datei(en), 834 Parameter, 4734 Kennzahlen, 0 Fehler
+
+$ node --test simulation/kern/test/
+ℹ tests 42
+ℹ suites 0
+ℹ pass 42
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7111.158196
+```
+
+## 12. Kopplung (Betriebsmodul)
+
+Für das Betriebsmodul (`../betrieb/`) hat der Kern optionale Eingänge erhalten. Ohne sie rechnet er wie bisher.
+
+**Neue Schnittstellen**
+
+- `schritt(bestand, jahr, zufall, optionen)`, `simuliere(…, optionen)`, `verjuengungInsGleichgewicht(bestand, optionen)`:
+  - `optionen.wild = { <art>: [{ zuwachsfaktor, zusatzsterberate }, …] }` je Höhenklasse der Verjüngungsschicht (Ausgabe `verbiss().arten` des Wildmoduls, `../wild/KOPPLUNG.md`): Überleben der Klasse × (1 − zusatzsterberate), Höhenzuwachs × zuwachsfaktor. Fehlt eine Art oder Klasse, wirkt nichts.
+  - `optionen.zuwachsfaktor = { <art>: f }` (Dürre, Ereignismodul): Grundflächenzuwachs × f. Nur beim Zuwachsniveau 2002–2012 zulässig; beim Niveau 2012–2022 sind die Trockenjahre schon im Zuwachsmodell enthalten, der Kern wirft dann einen Fehler (keine Doppelzählung).
+  - Rückgabe zusätzlich `einwuchsV` (Volumen der eingewachsenen Bäume, in `zuwachsV` enthalten) und `totholzAbbau` (m³/ha des Jahres) für die Bilanzen.
+- `verjuengungReferenzAesung(standort)`: Pflanzen je ha der Höhenklassen 0,1–0,5 und 0,5–1,3 m im Gleichgewicht bei Ansamungskalibrierung (mittlere Thüringer Grundfläche, Bodenlicht der Kalibrierung, mittlere Artenanteile). Bezugsgröße für die Verdünnung des Verbisses (`angebotsfaktorAusVerjuengung` des Wildmoduls). Auch in `kenngroessen()` als `verjuengungReferenzAesung`.
+- `wendeAbgaengeAn(bestand, abgaenge, { aufarbeiten })` (`kopplung.js`): wendet die Abgangsliste des Ereignismoduls an. Ganze Abgänge entfernen den Datensatz, anteilige verringern `n`. Je Ursache (oder für alle) wird entschieden, ob das Holz aufgearbeitet wird (Schadholz für die Wirtschaft) oder als Totholz im Bestand bleibt. Rückgabe mit Volumen je Stamm zum Zeitpunkt des Abgangs.
+- `markiereSchaele(bestand, wahrscheinlichkeiten, jahr, zufall)`: setzt das neue Baummerkmal `geschaelt = jahr` (Schäle, Wildmodul); fehlt es, ist der Baum ungeschält. Bereits geschälte Bäume ziehen keinen Zufallswert.
+- Ausgelagert ohne Änderung der Rechnung: `ansamungsrate` liegt jetzt in `verjuengung.js` (wegen `verjuengungReferenzAesung`), `schritt.js` exportiert sie weiter.
+
+**Rückwärtsverträglichkeit**
+
+- Alle 42 Prüfungen des Kerns laufen unverändert (keine Toleranz geändert).
+- Fingerabdruck (SHA-256 über Bäume, Verjüngung, Totholz und Rückgaben von `schritt` für Ertragstafel- und Plenterläufe über 30 Jahre) vor und nach der Änderung gleich, nach Herausnahme des neuen Felds `verjuengungReferenzAesung` aus `kenngroessen()`.
+- `../betrieb/test/kopplung.test.js`: `schritt` ohne Optionen, mit `{}`, mit `wild: null` und mit einem Wild ohne Wirkung (Faktor 1, Zusatzsterblichkeit 0) ergibt denselben Bestand; Zuwachsfaktor 1 ändert nichts.
+
+**Kenngröße für die Verdünnung.** `verjuengungReferenzAesung` hängt nur vom Standort (Ansamungsquelle, Samenhintergrund) ab: für den BWI-Standardstandort rund 410 Pflanzen/ha, für buchendominierte Bestände mit Exploratorien-Ansamung und Hainich-Samenhintergrund rund 290 Pflanzen/ha. Weil die Pflanzenzahlen der Schicht ein wirksamer Parameter und viel kleiner als wirkliche Keimlingszahlen sind, ist nur das Verhältnis zur Bezugsgröße sinnvoll, nicht die absolute Zahl. Eine Pflanzung mit wirklichen Stückzahlen (Tausende je ha) treibt das Verhältnis weit über die Bezugsgröße; der Verbiss wird dann stark verdünnt (Betriebsmodul, Prüfbericht).

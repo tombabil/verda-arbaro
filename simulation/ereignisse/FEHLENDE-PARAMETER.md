@@ -1,0 +1,73 @@
+# Fehlende Parameter des Ereignismoduls
+
+Für diese Größen hat die Wissensbasis keinen frei verwendbaren Beleg. Das Modul überbrückt sie mit einer
+Spielannahme aus `annahmen.json`; die Kennung steht in Klammern. Wer einen Beleg findet, trägt ihn als
+Kennzahl ein (Präfix `em-` in `wissen/zahlen/ereignismodul.json` oder im passenden Themenfeld), ersetzt den
+Verweis im Code und löscht die Annahme.
+
+## Sturm
+
+| Größe | Bedarf | Überbrückung |
+|---|---|---|
+| Stärke des Höheneinflusses auf das Sturmrisiko | Faktor je Baumhöhe oder Oberhöhe; die Schwellen 20 m und 30 m sind belegt, die Stärke nicht | linear von 0,5 auf 1 (`sturm-hoehenfaktor-unten`, `sturm-hoehenfaktor-landesmittel`) |
+| Risikofaktoren vernässt, frisch aufgelichtet, Rand, Laubholzbeimischung | Faktoren mit freier Lizenz (die Koeffizienten von Albrecht 2009 haben keine geklärte Lizenz) | je 1,5 bzw. 0,75 (`sturm-faktor-*`) |
+| Anteil Wurf und Bruch je Baumart | für die Schadform und das liegende Brutmaterial | nicht unterschieden (`sturm-schadform`) |
+| Sturmholz je ha Eiche | eigene Gruppe der Einschlagsstatistik | wie Buche/sonstiges Laubholz (`sturm-artgruppen`) |
+| Hektarvorrat Kiefer/Lärche und Buche/Laubholz in Thüringen | Nenner der Raten je ha | mittlerer Vorrat aller Arten (`vorrat-bezug-nicht-fichte`) |
+| Rindenabzug | Umrechnung m³ o. R. ↔ m³ m. R. | nicht berücksichtigt (`rindenabzug-vernachlaessigt`) |
+| Schadholz je ha Schadfläche anderer Großstürme als Kyrill | Schwere je getroffenem Bestand | wie Kyrill (`sturm-schadflaeche-wie-kyrill`) |
+
+## Buchdrucker
+
+| Größe | Bedarf | Überbrückung |
+|---|---|---|
+| Generationenzahl je Jahr in Thüringen aus der Sommertemperatur (oder Gradtagsummen 1990–2026) | Eingang der Vermehrung | linear zwischen Mittel 1991–2020 (2 Generationen) und 2018 (3) (`generationen-bezug`) |
+| Temperaturgradient mit der Höhe in Thüringen | örtliche Generationenzahl | Abstand Beispielstandorte zum Landesmittel (`temperatur-offset-hoehenstufe`) |
+| Anteil der vor dem Ausflug sanierten Käferbäume im Landesmittel | Wirkung der Spieleraktion | 0,5 (`kaefer-sanierung-referenz`) |
+| Wirkung rechtzeitiger Aufarbeitung (Thüringen oder Mitteleuropa, frei lizenziert) | Dämpfung je Prozent sanierter Bäume | linear über (1 − s); die Modellrechnung von Dobor et al. 2020 (über 95 % Sanierung nötig) ist nur als Kurzfassung bekannt |
+| Anteil des Befalls aus dem eigenen Bestand gegenüber Zuflug | Kopplung Bestand ↔ Umgebung | 0,5 (`kaefer-anteil-eigenpopulation`) |
+| BHD-Schwelle der Befallsbereitschaft | welche Fichten befallen werden | 0 unter 15 cm, 1 ab 25 cm (`kaefer-bhd-befallsfaehig`) |
+| Brutwert liegenden Sturmholzes je m³ | Kopplung Sturm → Käfer | wie stehende befallene Fichte (`kaefer-sturmholz-brutwert`) |
+| Zeit zwischen Befall und Einschlag | Vergleich mit der Einschlagsstatistik | Hälfte im Folgejahr (`kaefer-ernteverzug`) |
+| Befall 2020–2025 als Befallsmenge (nicht Schadholz) | saubere Nachrechnung | Schadholz Insekten mit Ernteverzug |
+| Nachwachsen befallsfähiger Fichten | Wiederkehr der Kalamität | 30 Jahre Wartezeit, dann Zuwachs ÷ Vorrat (`kaefer-wiederaufbau-*`) |
+| Befallsmengen 2004–2017 in Thüringen | Prüfung der ruhigen Jahre und der Kyrill-Folge 2007/08 | nur obere Schranke (Befall 2018) |
+
+## Dürre und Hitze
+
+| Größe | Bedarf | Überbrückung |
+|---|---|---|
+| Gewichtung Niederschlag/Temperatur im Trockenheitsmaß | Hitze-Trocken-Index | gleich (`hti-gewichte`) |
+| Absterben je Art in Abhängigkeit vom Trockenheitsmaß (Thüringen) | Artgewichte | Verhältnis der BWI-Teilperioden (`duerre-artgewichte`, sehr kleine Stichproben) |
+| Wirkung der Standortswasserbilanz auf das Absterben | Standortfaktor | 0,5 / 1 / 2 (`duerre-swb-faktoren`) |
+| Expositionsfaktor Buche (Süd, Kuppe, Rand) | Standortfaktor | 1,5 (`duerre-faktor-exposition-buche`) |
+| Douglasie und Tanne: Absterben bei Dürre | Artgewicht | wie Kiefer |
+| Zuwachsreaktion der Fichte | Zuwachsfaktor | wie die übrigen Arten (`zuwachs-duerre-linear`) |
+| Sommertemperatur Mitteldeutschland unter RCP8.5 (Median) | Pfad Klimakrise | Änderung der Jahresmitteltemperatur (`klima-sommerdelta-aus-jahresdelta`) |
+
+## Waldbrand
+
+| Größe | Bedarf | Überbrückung |
+|---|---|---|
+| Schadgrad in der Brandfläche (Boden-/Kronenfeuer) | Abgang je Brand | Vollschaden (`brand-vollschaden`) |
+| Verteilung der Brandflächen in Thüringen | Größe eines Brands | exponentiell (`brand-flaechenverteilung`) |
+| Anteil Nadel/Laub an der Brandfläche über mehrere Jahre | Artgewicht | nur 2025 (`brand-nadel-laub-gewicht`) |
+| Waldbrandstatistik je Jahr 2010–2025 (Zahl, Fläche) | Kopplung an die Witterung je Jahr | nur zwei Teilperioden (Spannen) |
+
+## Schnee- und Eisbruch, Esche, Spätfrost
+
+| Größe | Bedarf | Überbrückung |
+|---|---|---|
+| Anteil des Holzbodens in 350–900 m Höhe | Schadfläche großer Schneebrüche | 0,5 (`schnee-gefaehrdeter-flaechenanteil`) |
+| Faktoren Baumhöhe, Lage, Laubholz, h/d | Verteilung im Bestand | `schnee-*` |
+| Mittleres Schneebruchgewicht des Landesmittels | Bezug der Grundlast | 0,5 (`schnee-gewicht-landesmittel`) |
+| Häufigkeit von Eisanhang (Raureif, Eisregen) getrennt von Schnee | eigener Ereignistyp | nicht getrennt |
+| Eschenanteil innerhalb der Artengruppe ALH | Esche im Kern als eigene Art | Kennzeichen `baumart: 'esche'` am Baum |
+| Wirkung vernässter Standorte auf das Eschentriebsterben (Zahl) | Standortfaktor | 1,5 (`esche-faktor-vernaesst`) |
+| Eintrittswahrscheinlichkeit und Schadanteil Spätfrost je Bestand | Spätfrost als Ereignis | nur Schnittstelle |
+
+## Allgemein
+
+| Größe | Bedarf | Überbrückung |
+|---|---|---|
+| Derbholzformzahl ohne Kern | Notbehelf für Volumen | 0,5 (`formzahl-ersatz`), nur ohne Volumenfunktion des Kerns |

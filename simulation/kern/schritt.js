@@ -3,6 +3,10 @@
 //
 // Ein Jahresschritt: Konkurrenz → Zuwachs → Höhe → Mortalität (→ Totholz) → Verjüngung/Einwuchs.
 // Deterministisch bei gleicher Zufallsfunktion; kein Math.random, kein Date.
+// Kopplung (alles freiwillig, ohne Angabe rechnet der Schritt genau wie zuvor):
+//   optionen.wild           Wildfaktoren je Art und Höhenklasse für die Verjüngung (simulation/wild/KOPPLUNG.md)
+//   optionen.zuwachsfaktor  Faktor je Art auf den Grundflächenzuwachs (Dürre, simulation/ereignisse);
+//                           nur beim Zuwachsniveau 2002–2012 zulässig, sonst Fehler (keine Doppelzählung)
 
 import { KOEFFIZIENTEN as K, ARTEN, gmax, totholzK, hoechstalter } from './arten.js';
 import {
@@ -10,7 +14,9 @@ import {
   volumen, kreisflaeche, bodenlicht, bonitaetVon, DERBHOLZSCHWELLE_CM,
 } from './modell.js';
 import { oberhoehe, seitenlaenge, pflanzeBaum } from './bestand.js';
-import { verjuengungsJahr, ansamungsanteile, verjuengungGleichgewicht } from './verjuengung.js';
+import { verjuengungsJahr, ansamungsanteile, verjuengungGleichgewicht, ansamungsrate } from './verjuengung.js';
+
+export { ansamungsrate, verjuengungReferenzAesung } from './verjuengung.js';
 
 const EINZELBAUM = 1 + 1e-9;
 
@@ -19,12 +25,20 @@ const EINZELBAUM = 1 + 1e-9;
  * @param {object} bestand
  * @param {number} jahr Kalenderjahr des Schritts (nach dem Schritt gilt bestand.jahr = jahr)
  * @param {() => number} zufall Zufallsfunktion mit Werten in [0, 1)
- * @returns {{ tote: object[], einwuchs: object[], zuwachsV: number, zuwachsG: number }}
+ * @param {object} [optionen] { wild: { art: [{ zuwachsfaktor, zusatzsterberate }, … je Höhenklasse] },
+ *   zuwachsfaktor: { art: Faktor } } – beides freiwillig
+ * @returns {{ tote: object[], einwuchs: object[], zuwachsV: number, zuwachsG: number, licht: number, einwuchsV: number,
+ *   totholzAbbau: number }} zuwachsV enthält wie bisher das Volumen der eingewachsenen Bäume; einwuchsV weist es
+ *   getrennt aus; totholzAbbau ist der Totholzabbau des Jahres (m³/ha).
  */
-export function schritt(bestand, jahr, zufall) {
+export function schritt(bestand, jahr, zufall, optionen = {}) {
   if (typeof zufall !== 'function') throw new Error('schritt braucht eine Zufallsfunktion');
   const F = bestand.flaeche;
   const st = bestand.standort;
+  const zf = optionen.zuwachsfaktor ?? null;
+  if (zf && st.zuwachsniveau !== '2002-2012') {
+    throw new Error('schritt: zuwachsfaktor (Dürre) nur mit dem Zuwachsniveau 2002–2012; das Niveau 2012–2022 enthält die Trockenjahre schon');
+  }
   const kon = konkurrenz(bestand.baeume);
 
   // --- Zuwachs und Höhe --------------------------------------------------------------
@@ -34,7 +48,8 @@ export function schritt(bestand, jahr, zufall) {
   for (const b of bestand.baeume) {
     const ctx = baumKontext(b, kon, st);
     const d0 = b.bhd;
-    const ig = grundflaechenzuwachs(b, ctx);
+    let ig = grundflaechenzuwachs(b, ctx);
+    if (zf && zf[b.art] != null) ig *= zf[b.art];
     vorher.set(b.id, { d0, d1: neuerBhd(d0, ig), ctx, v0: volumen(b.art, d0, b.hoehe) });
   }
   // Höhe: jeder Baum folgt der Verschiebung der Höhenkurve zwischen Jahresanfang (alter BHD, alte
@@ -93,7 +108,12 @@ export function schritt(bestand, jahr, zufall) {
   }
 
   // --- Totholz ---------------------------------------------------------------------
-  for (const a of ARTEN) bestand.totholz[a] *= Math.exp(-totholzK(a));
+  let totholzAbbau = 0;
+  for (const a of ARTEN) {
+    const vorAbbau = bestand.totholz[a];
+    bestand.totholz[a] *= Math.exp(-totholzK(a));
+    totholzAbbau += vorAbbau - bestand.totholz[a];
+  }
   let toteV = 0;
   for (const t of tote) {
     const v = volumen(t.art, t.bhd, t.hoehe) * t.n;
@@ -105,9 +125,10 @@ export function schritt(bestand, jahr, zufall) {
   const kon3 = konkurrenz(bestand.baeume);
   const licht = bodenlicht(kon3);
   const anteile = ansamungsanteile(kon3.anteile, st.ansamungHintergrund);
-  const ansamung = st.ansamung != null ? st.ansamung : K.verjuengung.ansamung_pflanzen_ha_a;
-  const fluss = verjuengungsJahr(bestand.verjuengung, licht, anteile, ansamung);
+  const ansamung = ansamungsrate(st);
+  const fluss = verjuengungsJahr(bestand.verjuengung, licht, anteile, ansamung, optionen.wild ?? null);
   const einwuchs = [];
+  let einwuchsV = 0;
   const L = seitenlaenge(bestand);
   for (const a of ARTEN) {
     bestand.einwuchsSpeicher[a] += fluss[a].n * F;
@@ -120,7 +141,9 @@ export function schritt(bestand, jahr, zufall) {
         art: a, bhd: DERBHOLZSCHWELLE_CM, hoehe: h, alter: Math.round(fluss[a].alter), x: zufall() * L, y: zufall() * L,
       });
       einwuchs.push(baum);
-      zuwachsV += volumen(a, baum.bhd, baum.hoehe) * baum.n;
+      const vE = volumen(a, baum.bhd, baum.hoehe) * baum.n;
+      zuwachsV += vE;
+      einwuchsV += vE;
       zuwachsG += kreisflaeche(baum.bhd) * baum.n;
     }
   }
@@ -131,13 +154,13 @@ export function schritt(bestand, jahr, zufall) {
   };
   bestand.protokoll.push(eintrag);
   bestand.jahr = jahr;
-  return { tote, einwuchs, zuwachsV, zuwachsG, licht };
+  return { tote, einwuchs, zuwachsV, zuwachsG, licht, einwuchsV, totholzAbbau };
 }
 
 /** Mehrere Jahre hintereinander; gibt die Schrittergebnisse zurück. */
-export function simuliere(bestand, jahre, zufall) {
+export function simuliere(bestand, jahre, zufall, optionen = {}) {
   const erg = [];
-  for (let i = 0; i < jahre; i++) erg.push(schritt(bestand, bestand.jahr + 1, zufall));
+  for (let i = 0; i < jahre; i++) erg.push(schritt(bestand, bestand.jahr + 1, zufall, optionen));
   return erg;
 }
 
@@ -145,10 +168,10 @@ export function simuliere(bestand, jahre, zufall) {
  * Füllt die Verjüngungsschicht mit ihrem Gleichgewichtszustand unter dem jetzigen Kronendach
  * (für Startbestände ohne bekannte Verjüngung).
  */
-export function verjuengungInsGleichgewicht(bestand) {
+export function verjuengungInsGleichgewicht(bestand, optionen = {}) {
   const kon = konkurrenz(bestand.baeume);
   const st = bestand.standort;
-  const ansamung = st.ansamung != null ? st.ansamung : K.verjuengung.ansamung_pflanzen_ha_a;
-  verjuengungGleichgewicht(bestand.verjuengung, bodenlicht(kon), ansamungsanteile(kon.anteile, st.ansamungHintergrund), ansamung);
+  const ansamung = ansamungsrate(st);
+  verjuengungGleichgewicht(bestand.verjuengung, bodenlicht(kon), ansamungsanteile(kon.anteile, st.ansamungHintergrund), ansamung, optionen.wild ?? null);
   return bestand;
 }

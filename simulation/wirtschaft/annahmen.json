@@ -1,0 +1,207 @@
+[
+  {
+    "id": "sa-spanne-mitte",
+    "regel": "Steht für eine Größe nur eine Spanne zur Verfügung, rechnet das Modul mit ihrer Mitte.",
+    "begruendung": "Einfachste neutrale Wahl; die Spanne selbst bleibt abrufbar und kann als Szenario genutzt werden.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-stockhoehe",
+    "wert": 0.3,
+    "einheit": "m",
+    "begruendung": "Höhe des Stocks, der beim Fällen stehen bleibt und als Ernteverlust zählt. Die Wissensbasis enthält keine Stockhöhe; 0,3 m ist eine runde Größenordnung. Wirkung: bei einem 30-m-Baum rund 2 % des Derbholzes.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-abschnittslaenge",
+    "wert": 5,
+    "einheit": "m",
+    "begruendung": "Stammholz wird in gleich lange Abschnitte zerlegt, um je Abschnitt Mittendurchmesser und Stärkeklasse zu bestimmen. Die RVR kennt Lang- und Abschnittsholz; eine verbindliche Länge gibt es nicht. 5 m ist eine runde Wahl.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-mindestlaenge-stammholz",
+    "wert": 3,
+    "einheit": "m",
+    "begruendung": "Kürzeste Stammholzlänge. Laut Eintrag holzsortierung-rvr müssen Abschnitte der Güten A und B mindestens 3 m lang sein; das Modul wendet die Grenze vereinfachend auf alle Güten an.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-stammholz-mindestklasse",
+    "wert": {
+      "fichte": "1b",
+      "kiefer": "1b",
+      "douglasie": "1b",
+      "laerche": "1b",
+      "buche": "3a",
+      "eiche": "3a",
+      "esche": "3a",
+      "ahorn": "2b",
+      "birke": "1a",
+      "hainbuche": "1a",
+      "roterle": "1a",
+      "pappel": "2b"
+    },
+    "einheit": "Stärkeklasse (RVR) je Preistabelle",
+    "begruendung": "Schwächste Stärkeklasse, die als Stammholz ausgehalten wird. Abgelesen aus den Verkaufsmengen des Landesforstbetriebs Sachsen-Anhalt 2022–2024 je Stärkeklasse (Quelle der Kennzahlen wm-holzverkauf-st-*): erste Klasse mit mindestens 5 % der Stammholzmenge der Baumart. Die Mengen je Klasse stehen nicht in der Wissensbasis, nur das Ergebnis hier. Die Schwelle 5 % ist gewählt; zuerst war 1 % angesetzt, dann wurde Eichenholz ab 1a zu Stammholz (rund 70 % Stammholz bei 16 cm mittlerem BHD gegenüber 5 % in der Sortentafel). Der Sortentafelvergleich ist für diese Zahl daher nicht unabhängig (siehe PRUEFBERICHT.md).",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-laub-stammholz-bis-kronenansatz",
+    "regel": "Bei Laubbaumarten (buche, eiche, alh, aln) zählt nur der Schaft unterhalb des Kronenansatzes als stammholztauglich; der Kronenansatz kommt aus dem Modell von Sharma u. a. (2017, Koeffizienten Buche). Nadelbäume: Stammholz bis zur Derbholzgrenze, soweit die Stärkeklasse reicht.",
+    "begruendung": "Laubholz-Stammholz endet in der Praxis meist am Kronenansatz (Zwiesel, Starkäste). Ohne diese Regel läge der Stammholzanteil der Buche weit über den Sortentafeln. Für Eiche, ALH und ALN gibt es kein eigenes Kronenansatzmodell; sie nutzen die Buchenkoeffizienten.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-kronenansatz-standardkontext",
+    "regel": "Fehlt der Bestandeskontext, setzt das Kronenansatzmodell BAL = 0 m²/ha, Oberhöhe = Baumhöhe und Grundflächenanteil der Art = 1.",
+    "begruendung": "Entnommene Bäume kommen ohne Konkurrenzwerte aus dem Kern. Der Einfluss von BAL ist im Modell klein (Koeffizient −0,0019 je m²/ha bei Buche).",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-gueteanteile-verkaufsmengen",
+    "regel": "Die Güteklassen A–D eines Stammholzabschnitts werden nach den Mengenanteilen der Güten am Stammholz der Baumart aufgeteilt (Landesforstbetrieb Sachsen-Anhalt 2022–2024, wm-holzverkauf-st-*), gleich für alle Stärkeklassen.",
+    "begruendung": "Einzige frei verfügbare Mengenstatistik nach Güte im Umfeld Thüringens. Verkaufsanteile eines Landesbetriebs sind keine Gütemessung am Einzelbaum; das Modul kennt keine Baumqualität. Da nur der Anteil über alle Stärkeklassen vorliegt, bekommen schwache und starke Abschnitte dieselbe Gütemischung; der Preisunterschied zwischen Stärkegruppen bleibt über die Preise erhalten.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-energieholzanteil-verkaufsmengen",
+    "regel": "Das Derbholz oberhalb des Stammholzes wird in Industrie- und Energieholz im Verhältnis der Mengenanteile Sachsen-Anhalt 2022–2024 aufgeteilt: Energieholz = Anteil Energieholz ÷ (Anteil Industrieholz + Anteil Energieholz), Anteile in ganzen Prozent (wm-holzverkauf-st-*).",
+    "begruendung": "Die Grenze zwischen Industrie- und Energieholz ist eine Marktentscheidung ohne feste Durchmesserregel.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-artzuordnung",
+    "wert": {
+      "fichte": {
+        "gruppe": "nadel",
+        "preistabelle": "fichte",
+        "rinde": "fichte_tanne",
+        "sortentafel": "fichte"
+      },
+      "tanne": {
+        "gruppe": "nadel",
+        "preistabelle": "fichte",
+        "rinde": "fichte_tanne",
+        "sortentafel": "fichte"
+      },
+      "douglasie": {
+        "gruppe": "nadel",
+        "preistabelle": "douglasie",
+        "rinde": "kiefer_douglasie",
+        "sortentafel": "fichte"
+      },
+      "kiefer": {
+        "gruppe": "nadel",
+        "preistabelle": "kiefer",
+        "rinde": "kiefer_douglasie",
+        "sortentafel": "kiefer"
+      },
+      "laerche": {
+        "gruppe": "nadel",
+        "preistabelle": "laerche",
+        "rinde": "kiefer_douglasie",
+        "sortentafel": "laerche"
+      },
+      "buche": {
+        "gruppe": "laub",
+        "preistabelle": "buche",
+        "rinde": "buche",
+        "sortentafel": "buche"
+      },
+      "eiche": {
+        "gruppe": "laub",
+        "preistabelle": "eiche",
+        "rinde": "eiche_ulme_robinie_pappel",
+        "sortentafel": "eiche"
+      },
+      "alh": {
+        "gruppe": "laub",
+        "preistabelle": "esche",
+        "rinde": "esche_ahorn_linde_hainbuche_erle_birke_aspe_roteiche_wildobst",
+        "sortentafel": null
+      },
+      "aln": {
+        "gruppe": "laub",
+        "preistabelle": "birke",
+        "rinde": "esche_ahorn_linde_hainbuche_erle_birke_aspe_roteiche_wildobst",
+        "sortentafel": null
+      }
+    },
+    "begruendung": "Zuordnung der Artengruppen des Kerns zu Preistabelle, Rindengruppe und Sortentafel. Belegt sind: Tanne in der Rindengruppe Fichte/Tanne, Douglasie in der Sortentafel Fichte, Erle und Birke in der Rindengruppe Esche/Ahorn. Spielannahmen sind: Tanne mit Fichtenpreisen (keine Tannenstatistik), Lärche in der Rindengruppe Kiefer/Douglasie (Lärche fehlt in der Tabelle), ALH mit Eschenpreisen (größte Edellaubholzmenge der Statistik), ALN mit Birkenpreisen.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-verfahrenswahl",
+    "regel": "Ist kein Ernteverfahren vorgegeben: Hangneigung über ve-seil-einsatz-hangneigung → Seilkran; über der oberen Grenze ve-hang-grenze-radmaschinen → Gebirgsharvester; sonst Nadelholz Harvester/Forwarder und Laubholz motormanuell mit Rücken.",
+    "begruendung": "Grobe Faustregel nach den Einsatzgrenzen der Wissensbasis; die Verfahrenswahl ist eigentlich eine Spielerentscheidung.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-motormanuell-schwachholz-bhd",
+    "wert": 20,
+    "einheit": "cm BHD",
+    "begruendung": "Unter diesem BHD gilt beim motormanuellen Verfahren der Kostensatz Schwachholz der FVA-Bewertungsmatrix, darüber der Satz des Standardverfahrens. Die Matrix nennt keine Durchmessergrenze.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-stueckmasse-vfm",
+    "regel": "Stückmasse = Derbholzvolumen mit Rinde je Baum (Vfm). Die Leistungstafel Harvester/Forwarder nennt das Stückvolumen ohne Angabe, ob mit oder ohne Rinde.",
+    "begruendung": "Der Kern liefert Vfm m. R.; der Unterschied zu Efm o. R. liegt bei 10–20 %.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-harvester-preisstand-2011",
+    "regel": "Die Harvesterkosten nach Stückmasse kommen aus der Kostentabelle der bayerischen Untersuchung (Lohn- und Preisstand 2011) zuzüglich des dort genannten Unternehmergewinns von 20 %, ohne Anpassung an heutige Preise.",
+    "begruendung": "Für die Abhängigkeit von der Stückmasse gibt es keine neueren frei zugänglichen Zahlen. Bei 0,47 Fm Stückmasse ergibt die Rechnung 21,80 €/Fm; die FVA-Matrix (2025) nennt 15 €/Fm für Harvester im Mittelblock und 20 €/Fm mit Vorrücken. Die Größenordnung passt, eine Preisanpassung bleibt offen. Ein Kostenfaktor von außen ist vorgesehen.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-pflanzkosten-ersatz-sachsen",
+    "regel": "Kosten je Pflanze (Lieferung und Pflanzung) = sächsischer Förder-Festbetrag 2026 der passenden Baumartengruppe (pk-foerderung-sn-pflanze-*).",
+    "begruendung": "Thüringer Ist-Kosten fehlen (Lücke 27 im Parametersatz). Die sächsischen Festbeträge sind ausdrücklich für Lieferung und Pflanzung festgesetzt und damit die beste Näherung; sie sind aber Förderbeträge, keine gemessenen Kosten.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-pauschale-als-kosten",
+    "regel": "Wo für eine Kulturmaßnahme keine Kostenzahl vorliegt (Bodenvorbereitung, Ausbringen von Saatgut), wird die Thüringer Förderpauschale als Kostenansatz verwendet.",
+    "begruendung": "Die Pauschalen orientieren sich laut Parametersatz an Kosten, sind aber keine gemessenen Kosten. Folge: Förderung deckt diese Posten im Modell voll.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-zaun-quadratische-flaeche",
+    "regel": "Für die Zaunlänge (Förderung je lfm) wird eine quadratische Fläche angenommen: Länge = 4·√(Fläche in m²).",
+    "begruendung": "Die Kosten liegen nur je ha vor, die Förderung je lfm. Die Form der Fläche ist im Spiel noch nicht bekannt.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-lohnsatz-eigenlohn",
+    "regel": "Arbeitszeitbedarf (z. B. Jungbestandspflege) wird mit dem kalkulierten Eigenlohn des bayerischen Testbetriebsnetzes Kleinprivatwald bewertet (kpw-by-eigenlohn-satz).",
+    "begruendung": "Thüringer Unternehmerstundensätze fehlen in der Wissensbasis.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-wegedichte-ersatz",
+    "regel": "Ist die Weglänge eines Betriebs nicht angegeben, gilt die Wegedichte im sächsischen Privatwald (ve-weg-dichte-privatwald-sachsen).",
+    "begruendung": "Thüringer Wegedichte im Kleinprivatwald fehlt.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-svlfg-ber-ueber-5ha",
+    "regel": "Für Betriebe über 5 ha werden dieselben Berechnungseinheiten je ha wie bis 5 ha angesetzt (alltag-svlfg-ber-je-ha-bis-5).",
+    "begruendung": "Die degressive Staffel liegt nur als Spanne vor; die Wahl überschätzt den Beitrag größerer Betriebe leicht. Für 10 ha trifft das Ergebnis das SVLFG-Rechenbeispiel (330 €).",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-fbg-beitrag-ersatz",
+    "regel": "Der Mitgliedsbeitrag einer Forstbetriebsgemeinschaft wird mit der Beitragsordnung der FBG Vogtland angesetzt (rn-kosten-fbg-beitrag-vogtland, Mindestbeitrag rn-kosten-fbg-beitrag-vogtland-minimum).",
+    "begruendung": "Für Thüringer FBG liegt keine Beitragsordnung in der Wissensbasis vor; die Beiträge sind je FBG verschieden. Das Vogtland grenzt an Ostthüringen.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-abtriebswert-vereinfacht",
+    "regel": "Der Holzvorrat wird zum Abtriebswert bewertet: Erlös minus Erntekosten, wenn alle lebenden Bäume heute mit dem Standardverfahren geerntet würden; ohne Alterswertfaktor, ohne Kulturkosten, ohne Abzinsung.",
+    "begruendung": "Einfache, nachvollziehbare Näherung für eine Vermögensübersicht; für junge Bestände unterschätzt sie den Wert deutlich (Waldbewertung nach Blume'scher Formel wäre der nächste Schritt).",
+    "status": "spielannahme"
+  }
+]

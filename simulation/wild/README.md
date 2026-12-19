@@ -1,0 +1,134 @@
+# Wildmodul: Schalenwild und Verbiss
+
+Erste Stufe der Tiere in Verda Arbaro: ein Zahlenmodell, keine Jagdsimulation. Es rechnet je Revier und Jagdjahr die Dichte von Reh-, Rot-, Dam-, Muffel- und Schwarzwild und leitet daraus Verbiss, Fegen und Schäle je Baumart ab. Es gibt dem Simulationskern Faktoren für die Verjüngung zurück und dem Wirtschaftsmodul Strecke, Wildbret und Schälschäden. Bäume und Verjüngung verändert es nicht selbst (siehe [KOPPLUNG.md](KOPPLUNG.md)). Wie gut es trifft, steht in [PRUEFBERICHT.md](PRUEFBERICHT.md); was fehlt, in [FEHLENDE-PARAMETER.md](FEHLENDE-PARAMETER.md).
+
+Reines JavaScript (ES-Module), ohne Abhängigkeiten, Node ab Version 22 und Browser. Kein `Math.random`, kein `Date`: Zufall nur über eine übergebene Funktion mit Werten in [0, 1).
+
+## Aufbau
+
+| Datei | Inhalt |
+|---|---|
+| `index.js` | öffentliche Schnittstelle, `jahr()` für einen ganzen Jahresschritt |
+| `parameter.js` | lädt jede Zahl über ihre Kennung, baut den Parametersatz |
+| `annahmen.json` | Spielannahmen (`sa-*`) mit Begründung |
+| `population.js` | Bestand, Zuwachs, Abschuss, Fallwild, Prädation, Austausch mit dem Umland |
+| `verbiss.js` | Verbiss und Fegen je Baumart und Höhenklasse, Schutzmaßnahmen |
+| `schaele.js` | Schälschäden je Baumart und BHD-Bereich |
+| `jagd.js` | Jagdrechtsform, Planart, Abschussplan-Prüfung, Gliederung, Wildbret |
+| `gutachten.js` | Verbissgutachten (Leittriebverbiss je Baumartengruppe) |
+| `test/` | Tests (`node --test simulation/wild/test/`) |
+
+## Herkunft der Zahlen
+
+`parameter.js` sucht jede Kennung in dieser Reihenfolge: Parametersatz `simulation/parameter/thueringen.json` (Parameter mit dieser Kennzahl), Kennzahlen der Wissensbasis (`wissen/zahlen/wild-jagd.json`, `pefc-thueringen-2015.json`, `verjuengung-mortalitaet-modell.json`, `waldtypen-thueringen.json`, `wildmodul.json`), Spielannahmen (`annahmen.json`). Eine unbekannte Kennung ist ein Fehler. `herkunft(id)` sagt, woher ein Wert kommt; `BENUTZT` listet alle verwendeten Kennungen. Neue Kennzahlen dieses Moduls stehen in `wissen/zahlen/wildmodul.json` (Präfix `wi-`).
+
+Messwerte (Verbiss- und Schälprozente, Gewichte, Strecken, Streifgebiete) werden als Tatsachen mit Fundstelle übernommen, auch aus Quellen ohne freie Lizenz. Formeln und geschätzte Modellkoeffizienten fremder Arbeiten sind nicht übernommen; die Gleichungen unten sind eigene Ansätze. Eine Quelle steht unter CC BY-NC (`cermak-strejcek-2007-schaelfaeule-fichte`); von ihr stammen nur drei Messwerte zur Fäule, kein Text und keine Formel.
+
+| Größe | Kennung(en) | Herkunft |
+|---|---|---|
+| Zuwachsrate Reh 120 %, Rot/Dam/Muffel 75 % der Weibchen | `jagd-zuwachsrate-*-th` | ThJGAVO § 18 |
+| Abschussgliederung | `jagd-abschussgliederung-*`, `wi-abschussgliederung-muffel-*`, `-damwild-*` | ThJGAVO § 20 |
+| Zuwachs Schwarzwild 200 % des Bestands | `wi-zuwachs-schwarzwild-gesamtbestand` | Landesjagdbericht Niedersachsen (Literaturzitat), Schätzung |
+| Streckendichten Reh 3,35, Rot 1,41, Schwarz 1,49 Stück/100 ha | `wi-streckendichte-*` | Landtagsdrucksachen, PEFC-Bericht 2015; eigene Rechnung |
+| Fallwildanteil an der Strecke | `wi-fallwild-anteil-strecke-*-ni` | Landesjagdbericht Niedersachsen 2023/24 |
+| Streifgebiete Reh 351, Rot 746, Schwarz 700 ha | `wi-streifgebiet-*` | Nationalparke Bayerischer Wald und Schwarzwald; Niedersachsen |
+| Körpermasse für Verbissgewicht | `wi-koerpermasse-weiblich-alt-*` | eine Untersuchung für alle vier Wiederkäuer |
+| Wildbret je Stück und Klasse | `wi-wildbret-*` | Forstamt Hinterweidenthal 1999–2006 |
+| Leittriebverbiss Thüringen 2013 | `pefc15-verbiss-*`, `wi-leittriebverbiss-th-2013-*` | Thüringer Verbissinventur |
+| Tanne/Buche Bayern 1991 und 2024 | `vm-leittriebverbiss-*-by-2024`, `wi-leittriebverbiss-*-by-1991` | Forstliches Gutachten Bayern |
+| Höhenverlust je Verbiss 1 Jahr, Tanne 2 | `vm-hoehenverlust-leittriebverbiss` | Forstverwaltung Bayern |
+| Zusatzsterben bei Dauerverbiss 9,5 %/a | `wi-tanne-zusatzsterben-dauerverbiss`, `wi-tanne-verbissen-ohne-schutz` | Zaunversuch Bergmischwald; eigene Rechnung |
+| Zaun neu 95,5 %, im BWI-Mittel 47 %, Standdauer 5 Jahre | `wi-zaun-wirksamkeit-versuch`, `wi-zaun-wirksamkeit-bwi3`, `wi-zaun-standdauer` | Ausschlussversuch Bayern, BWI 3, LWF |
+| Schutzhöhe Reh 1,2 m, Rot/Dam 1,6 m | `wi-schutzhoehe-*` | LWF-Merkblatt 40 |
+| Neue Schälschäden Fichte 5,2, Buche 1,6, Edellaub 14,1 %; Toleranz | `pefc15-schaele-*`, `wi-schaele-*` | Thüringer Schälinventur 2013 |
+| Schälbereich 4–20 cm BHD | `wi-schaele-bhd-bereich-fichte` | Rotwildkonzeption Nordschwarzwald |
+| Fäule 68 %, 17,4 cm/a, 42 % Volumen; Wertverlust 20–30 % | `wi-schaele-faeule-*`, `wi-schaele-wertverlust` | Tschechien (Fichte) |
+| Fegebereich 0,2–1,5 m, gefährdete Arten | `wi-fegen-*` | WSL |
+| Eigenjagd 75 ha, Plan 3 Jahre ±30 %, 1 : 4 außerhalb | `jagd-eigenjagd-mindestgroesse-th`, `jagd-abschussplan-*`, `wi-abschuss-verhaeltnis-*` | ThJG, ThJGAVO |
+| Ziel Mischbaumarten < 25 % | `wi-verbiss-ziel-mischbaumarten-th-2025` | PEFC-Bericht 2015 |
+| Einstandsgebiete | `jagd-einstandsgebiet-rotwild-flaeche-*`, `wi-einstandsgebiete-*` | Landtag, ThürEGVO 2014 |
+
+## Gleichungen
+
+Dichten in Stück je 100 ha Revierfläche, Frühjahrsbestand zum 1. April, getrennt nach weiblich (W) und männlich (M). Feinere Alters- oder Geschlechtsklassen tragen die belegten Zuwachsraten nicht: Sie beziehen sich nur auf den weiblichen Frühjahrsbestand und sind schon um die Jungwildverluste bis zur Jagdzeit gekürzt.
+
+**Bestand (population.js), je Art und Jagdjahr**
+
+- (P1) Zuwachs `Z = r · W · k`, `k = max(0, 1 − (N/K)^θ)`, `K = c · N_ref · Äsungsindex`, N = W + M.
+- (P2) Abschuss A in Stück je Revier, umgerechnet auf 100 ha und nach Gliederung auf Jungtiere, weibliche und männliche Stücke verteilt; was in einer Klasse fehlt, kommt aus den anderen, Rest als `nichtErfuellt`.
+- (P3) Rest bis zum Frühjahr: `R = N + Z − A`, Fallwild `F = φ · R` (Teil der Strecke), Überleben `(1 − φ)(1 − m)(1 − π)` mit sonstiger Sterblichkeit m und Prädation π (Wolf + Luchs, Eingabe).
+- (P4) Austausch je Geschlecht: `D ← D + e · (D_Umland − D)`, `e = A_s / (A_s + A_Revier)`, A_s = Streifgebiet der Art.
+- (P5) Referenzdichte aus der Streckendichte S: Im Gleichgewicht ist `S/N = r · w · k0 + 1 − 1/(1 − m)`, `k0 = 1 − c^(−θ)`, also `N_ref = S / (S/N)`.
+- (P6) Fallwildrate aus dem Fallwildanteil f der Strecke: `x = f (1 − m) S/N`, `φ = x / (1 + x)`.
+- Ohne Abschusseingabe gilt der landesübliche, bestandserhaltende Abschuss `A = N + Z − N / ((1 − φ)(1 − m))` mit gleichem Anteil beider Geschlechter am Altwild. Mit einer Zahl verteilt das Modul nach der Richtwert-Gliederung der Verordnung; als `{ jung, weiblich, maennlich }` genau so.
+
+**Verbiss (verbiss.js), je Baumart des Kerns und Höhenklasse k**
+
+- (V1) Verbissdruck `B_k = Σ_a D_a · g_a · R_a(k) / B_ref`, `g_a = (Masse_a / Masse_Reh)^0,75`, `R_a(k)` = Anteil der Klasse unter der Äserhöhe der Art. Schwarzwild verbeißt nicht (g = 0).
+- (V2) `B_ref = N_ref,Reh + Flächenanteil der Rotwild-Einstandsgebiete · N_ref,Rot · g_Rot`: der Thüringer Mittelwert, an dem die Verbissprozente 2013 hängen.
+- (V3) `p = 1 − exp(−λ_ref · B_k · V · W · S)`, `λ_ref = −ln(1 − p_2013,Art)`; V = Verdünnung `clamp(Angebot^(−0,5); 0,25; 4)`, W = Winter (mild 0,8 / normal 1 / streng 1,25), S = Schwerpunktbejagung 0,8.
+- (V4) Schutz: Zaun `p · (1 − w(t))`, `w(t) = w0 (1 − u)^t`; Einzelschutz `p · (1 − Anteil · R_Schutzhöhe(k) · w_E)`.
+- (V5) Wirkung: `Zuwachsfaktor = max(0, 1 − p · L)` (L = 1 Jahr, Tanne 2), `Zusatzsterben = c_v · p² + Fegen · s_F`, `c_v` so, dass bei p = 0,71 die zusätzliche Sterberate 9,5 %/a beträgt.
+- (V6) Fegen an Arten der Fegeliste im Höhenbereich 0,2–1,5 m: `1 − exp(−λ_F · B_Fegen)` mit Reh und Rotwild.
+
+**Schäle (schaele.js)**: `B = (D_Rot + Σ_{Dam, Muffel} D_a · g_a/g_Rot) / N_ref,Rot`, `p = 1 − (1 − p_2013)^B` neu geschälte Bäume je Jahr im BHD-Bereich 4–20 cm; Rückgabe mit Fäuleanteil, Fäulefortschritt und Wertverlust.
+
+**Gutachten (gutachten.js)**: Leittriebverbiss je Gruppe als gewichtetes Mittel der Klassen zwischen 0,2 m und der Äserhöhe des Rehs; Gewichte = Pflanzenzahlen der Kernschicht, sonst gleich. Mischbaumarten = Eiche, Edellaub, sonstiges Laubholz, Lärche, Tanne, Douglasie. Optional Stichprobe mit binomialer Ziehung.
+
+**Jagd (jagd.js)**: Eigenjagd ab 75 ha zusammenhängender Fläche, sonst Jagdgenossenschaft. Dann bestimmt der Pächter den Abschuss; der Abschusswunsch des Spielers (`abschuss`) wirkt nicht, nur `abschussGenossenschaft` (Vorgabe des Spiels). Rehwild: Mindestabschuss; Schwarzwild: ohne Plan; Rot-, Dam-, Muffelwild außerhalb der Einstandsgebiete: ohne Zahl im Verhältnis 1 : 4. Plan: drei Jahre, je Jahr ein Drittel ±30 %.
+
+## Benutzung
+
+```js
+import { erzeugeRevier, jahr } from './simulation/wild/index.js';
+
+const revier = erzeugeRevier({ flaeche_ha: 120, zusammenhaengend_ha: 120, rotwildgebiet: 'thueringer-wald' });
+const e = jahr(revier, {
+  abschuss: { reh: 8, rot: 3, schwarz: 2 },              // Stück im Revier (Eigenjagd)
+  schutz: { zaun: { alterJahre: 2 }, einzelschutz: { tanne: 0.5 } },
+  winter: 'streng',
+});
+e.verbiss.arten.eiche[0];    // { klasse, verbiss, zuwachsfaktor, fegen, zusatzsterberate }
+e.population.arten.reh;      // Strecke, Fallwild, Wildbret (kg), Dichte vorher/nachher
+e.schaele.arten.fichte;      // Anteil neu geschält je Jahr, BHD-Bereich, Fäule, Wertverlust
+e.gutachten;                 // Leittriebverbiss je Gruppe, Mischbaumarten, Ziel 25 %
+```
+
+Rotwild-Einstandsgebiete: `harz`, `zillbach-pless`, `schleiz-greiz-lobenstein`, `thueringer-wald`. Dam- und Muffelwild nur mit `damwildvorkommen` bzw. `muffelvorkommen` und einer vorgegebenen Dichte (`dichte`, `umland`), weil ihre Strecken bekannt sind, die Flächen der Einstandsgebiete aber nicht.
+
+## Spielannahmen
+
+Alle in `annahmen.json` mit Begründung und dem, was sie ersetzen würde. Die wichtigsten:
+
+1. Verbissprozente 2013 gelten bei der aus den Strecken 2021/22–2022/23 abgeleiteten Referenzdichte (`sa-referenz-verbiss-dichte`).
+2. Form `p = 1 − exp(−λ · B)` der Dichte-Verbiss-Beziehung (`sa-dichte-verbiss-form`); Verbissgewicht nach Körpermasse^0,75.
+3. Austauschform `e = A_s/(A_s + A)` (`sa-austausch-form`).
+4. Kapazität = 3 × Referenzdichte × Äsungsindex, θ = 2.
+5. Keine unerfasste Sterblichkeit (m = 0); Prädation nur über die Schnittstelle.
+6. Verdünnung δ = 0,5; Winterfaktoren; Schwerpunktbejagung 0,8.
+7. Zaun verliert ohne Wartung jährlich 13 % seiner Wirksamkeit (aus Versuch, BWI 3 und Standdauer), mit Wartung 1 %; Einzelschutz 95 %.
+8. Fegen 2 %/a im Fegebereich bei Referenzdruck, 30 % der gefegten Pflanzen sterben.
+9. Zuordnungen: ALH = Edellaubholz, ALN = sonstiges Laubholz, Douglasie wie Fichte, Tanne aus dem bayerischen Verhältnis zu Buche; Schäle nur Fichte (auch Tanne, Douglasie), Buche, Edellaub (auch ALN).
+10. Schälprozente 2013 als Jahresrate bei Rotwild-Referenzdichte; Schälbereich und Fäule der Fichte für alle Arten.
+11. Gutachten: Höhenbereich ab 0,2 m, Gruppenbildung, Definition der Mischbaumarten.
+12. Frischlingsanteil 60 % am Schwarzwildabschuss.
+
+## Grenzen
+
+- Die Dichten sind aus Strecken zurückgerechnet (Verordnungslogik „Strecke = Zuwachs“), nicht gemessen. Gemessene Wilddichten für Thüringen fehlen.
+- Die Kopplung Dichte → Verbiss hat keine belegte Funktion. Belegt sind die Verbissprozente selbst, die Präferenzreihe, die Wirkung des Abschusses in der richtigen Größenordnung (Weisergatter) und Gegenbelege, nach denen der Verbiss oft nicht von der Rehdichte abhängt.
+- Verbissprozente 2013 und Dichten 2022 stammen aus verschiedenen Jahren.
+- Keine räumliche Verteilung im Revier, keine Saison innerhalb des Jahres, kein Verhalten: Wolf und Luchs wirken nur als zusätzliche Sterblichkeit, nicht als räumliche Verschiebung des Verbisses (die laut `wolf-und-luchs-thueringen` möglich ist).
+- Die Richtwert-Gliederung für Rotwild entnimmt mehr weibliches Wild; ohne höhere natürliche Sterblichkeit der Hirsche (nicht belegt) verschiebt sich im Modell das Geschlechterverhältnis.
+- Dam- und Muffelwild ohne Referenzdichte.
+- Wildbret der Dam- und Muffelklassen nur aus dem Gewicht alter weiblicher Tiere.
+
+## Ausführen
+
+```
+node --test simulation/wild/test/
+```
+
+## Lizenz
+
+Code: AGPL-3.0-only. Kennzahlen und Texte der Wissensbasis: CC BY-SA 4.0.

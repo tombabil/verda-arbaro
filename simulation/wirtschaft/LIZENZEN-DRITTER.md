@@ -1,0 +1,28 @@
+# Fremdcode und Fremddaten im Wirtschaftsmodul
+
+## Code
+
+Das Modul enthält **keinen Code Dritter**. Insbesondere wurde BDAT bzw. rBDAT (FVA Baden-Württemberg,
+BSD-2-Clause) **nicht** portiert: Der Fortran-Kern umfasst mehrere tausend Zeilen mit einigen hundert
+Datenblöcken (Koeffizienten der Schaftkurven); eine überprüfbare Übertragung war im Rahmen dieses Moduls nicht
+überschaubar, und ohne Fortran-Übersetzer ließen sich keine Vergleichsläufe machen. Die Schaftform ist eine
+eigene, formzahlkonsistente Potenzkurve (siehe `schaftform.js` und README).
+
+Sollte rBDAT später portiert werden, gehören Lizenztext und Urheberangabe der FVA hierher.
+
+## Daten
+
+Alle Zahlen stammen aus der Wissensbasis (`wissen/zahlen/`) bzw. dem Parametersatz und sind dort mit Quelle,
+Fundstelle und Lizenzlage der Quelle belegt. Übernommen wurden nur Zahlenwerte (Preise, Abzüge, Fördersätze,
+Modellkoeffizienten) und verdichtete eigene Auswertungen, keine Texte und keine ungekürzten Datensammlungen. Die Koeffizienten des Kronenansatzmodells stammen aus einer
+unter CC BY veröffentlichten Arbeit (Steckbrief der Kennzahl `ebm-sharma-kronenansatz-buche`).
+
+Tabellen aus Quellen mit Lizenz „unbekannt“ sind verdichtet:
+
+- Holzpreisstatistik Sachsen-Anhalt (`wm-holzverkauf-st-*`): keine Mengen; nur eigene Auswertung (Preise je Güte
+  für drei Stärkegruppen, Industrie- und Energieholzpreis, gerundete Mengenanteile, Durchschnittspreis).
+- Bestandessortentafeln der sächsischen Waldwertermittlungsrichtlinie (`wm-sortentafel-*`): nur 8 Stützstellen je
+  Baumart mit vier Sammelgrößen statt der vollständigen Zentimeter- und Stärkeklassentafel; nur für Prüfungen.
+- Rindenabzüge der Thüringer Verkaufsbedingungen (`wm-avzb-rindenabzug`): vollständig, aber klein (5 Gruppen,
+  15 Regeln mit 15 Abzugswerten). Das Modul nutzt alle fünf Gruppen und alle Stärkebereiche (Eichengruppe für
+  Eiche, Edel-/Weichlaubholzgruppe für ALH und ALN); eine Kürzung ist daher weder nötig noch möglich.

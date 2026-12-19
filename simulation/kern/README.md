@@ -49,7 +49,7 @@ Ein Baumdatensatz vertritt `n` Stämme je ha, normalerweise einen wirklichen Bau
 
 ## Jahresschritt
 
-`schritt(bestand, jahr, zufall)` verändert den Bestand und gibt `{ tote, einwuchs, zuwachsV, zuwachsG, licht }` zurück. Jede Zufallsentscheidung läuft über `zufall` (Werte in [0, 1)); der Kern ruft weder `Math.random` noch `Date` auf. Gleicher Startzustand und gleiche Zufallsfolge ergeben dasselbe Ergebnis.
+`schritt(bestand, jahr, zufall[, optionen])` verändert den Bestand und gibt `{ tote, einwuchs, zuwachsV, zuwachsG, licht, einwuchsV, totholzAbbau }` zurück (`optionen`: siehe Kopplung). Jede Zufallsentscheidung läuft über `zufall` (Werte in [0, 1)); der Kern ruft weder `Math.random` noch `Date` auf. Gleicher Startzustand und gleiche Zufallsfolge ergeben dasselbe Ergebnis.
 
 Reihenfolge:
 
@@ -61,6 +61,7 @@ Reihenfolge:
 4. **Sterben.**
    - Grundsterblichkeit `P = 1 − exp(−exp(η)·f)` mit `η = a_Art + c1·ln(BHD) + c2·BHD/10 + c3·BAL/10 + c4·G/10` (`mortalitaet.b`) und dem Faktor `f = mortalitaet.faktor_grundsterblichkeit`, der die Kalamitätsjahre 2018–2022 herausrechnet (siehe Kalibrierung).
    - Bäume über dem Modell-Höchstalter sterben (`vm-hoechstalter-modell-*`).
+   - Konkurrenz-Zusatz aus den Exploratorien (`mortalitaet.zusatz_exploratorien`): ein additives Risiko `exp(γ·z)` über dem BWI-Grundmodell, nur wenn dort `aktiv` gesetzt ist. In Stand 2 ist er **nicht aktiv**, weil er die Vorhersage außerhalb der Stichprobe nicht verbessert (Prüfbericht, Abschnitt 11).
    - Dichteobergrenze: Übersteigt G die maximale Grundfläche (`vm-gmax-*`, grundflächengewichtet über die Arten, bei der jetzigen Oberhöhe), sterben die schwächsten Bäume, bis G wieder darunter liegt.
 5. **Totholz.** Jede Art hat einen Totholzvorrat (m³/ha), der jährlich mit `exp(−k)` abnimmt (`vm-totholz-k-*`). Gestorbene Bäume kommen mit ihrem Derbholzvolumen hinzu. Entnommene Bäume gehen nicht ins Totholz (Ernte-Reste gehören zur späteren Ökonomie).
 6. **Verjüngung und Einwuchs.** Siehe nächster Abschnitt.
@@ -72,10 +73,10 @@ Kohorten je Art in den Höhenklassen 0,1–0,5 / 0,5–1,3 / 1,3–3 / 3–6 / 6
 - Bodenlicht `L = 100·exp(−c·G)` (%), c als grundflächengewichtetes Mittel der Arten (`vm-licht-grundflaeche-koeff-*`; Arten ohne eigenen Wert siehe Spielannahmen).
 - Überleben `1 − m(L)`: Schattensterblichkeit Buche 3,7 %/a (`vm-sterben-jaehrlich-buche-schatten`), Ahorn aus `vm-sterben-3j-ahorn-schatten` auf ein Jahr umgerechnet; zwischen Kompensationspunkt (`vm-kompensation-*`) und 20 % Licht linear auf 1 %/a.
 - Aufstieg in die nächste Klasse mit dem Anteil `min(1, iH/Klassenbreite)`, Höhenzuwachs nach Ligot u. a. `iH = b·√H/(1 + exp(1 − L/c))` (`vm-hoehe-licht-b/c-*`).
-- Ansamung in die unterste Klasse: `ansamung_pflanzen_ha_a` Pflanzen je ha und Jahr, verteilt nach `P(Art) = α·örtlicher Grundflächenanteil + (1 − α)·Hintergrund` (α und Hintergrund aus der BWI, `einwuchs.modelle.artenmischung`).
+- Ansamung in die unterste Klasse: `ansamung_pflanzen_ha_a` Pflanzen je ha und Jahr (BWI); mit der Standortangabe `ansamungQuelle: 'buchen_dauerwald'` stattdessen `ansamung_buchen_dauerwald.ansamung_pflanzen_ha_a` (Exploratorien, buchendominierte Bestände); ein fester Wert `standort.ansamung` geht vor. Verteilt verteilt nach `P(Art) = α·örtlicher Grundflächenanteil + (1 − α)·Hintergrund` (α und Hintergrund aus der BWI, `einwuchs.modelle.artenmischung`).
 - Wer die oberste Klasse verlässt, wächst als Baum mit 7 cm BHD in die Baumliste ein (über einen Speicher, bis ein ganzer wirklicher Baum beisammen ist). Höhe aus der Höhenkurve, Alter aus der Kohorte.
 
-Die Ansamung ist ein **wirksamer Parameter**: Sie ist so kalibriert, dass der Fluss der Schicht im Gleichgewicht bei mittlerer Thüringer Grundfläche (31 m²/ha) den mittleren BWI-Einwuchs (5,8 Bäume/ha/a) trifft. Die Pflanzenzahlen der Schicht sind deshalb viel kleiner als wirkliche Keimlingszahlen. `verjuengungInsGleichgewicht(bestand)` setzt die Schicht eines Startbestands auf ihren Gleichgewichtszustand.
+Die Ansamung ist ein **wirksamer Parameter**: Sie ist so kalibriert, dass der Fluss der Schicht im Gleichgewicht bei mittlerer Thüringer Grundfläche (31 m²/ha) den mittleren BWI-Einwuchs (5,8 Bäume/ha/a) trifft. Der Wert für buchendominierte Bestände (42 Pflanzen/ha/a) ist ein Verhältnisschätzer an 37 Hainich-Flächen der Exploratorien (Buchenanteil ab 70 %, G ab 15 m²/ha, Einwuchs Buche 2009–2016). Die Pflanzenzahlen der Schicht sind deshalb viel kleiner als wirkliche Keimlingszahlen. `verjuengungInsGleichgewicht(bestand)` setzt die Schicht eines Startbestands auf ihren Gleichgewichtszustand.
 
 ## Eingriffe
 
@@ -88,6 +89,10 @@ Jeder Eingriff verändert den Bestand und gibt die entnommenen Bäume zurück (m
 | `niederdurchforstung(b, { staerke })` | entnimmt die schwächsten Bäume bis zum Grundflächenanteil `staerke` | Standard 0,2 |
 | `plenterhieb(b, { zieldurchmesser, a, klassenbreite, ziel })` | alle Bäume ab Zieldurchmesser, je 5-cm-Klasse den Überschuss über die Zielkurve N = a·d^(−4/3) | `stammzahlkurve-parameter-a-zd65-th` / `-zd70-th` |
 | `kahlhieb(b)` | alle Bäume; die Verjüngungsschicht bleibt | – |
+
+## Kopplung
+
+Optionale Eingänge für das Betriebsmodul (ohne sie rechnet der Kern wie bisher): `schritt(bestand, jahr, zufall, { wild, zuwachsfaktor })` mit Wildfaktoren je Art und Höhenklasse der Verjüngung und Dürre-Zuwachsfaktor (nur beim Zuwachsniveau 2002–2012); `wendeAbgaengeAn()` für Abgangslisten des Ereignismoduls; `markiereSchaele()` für das Baummerkmal `geschaelt`; `verjuengungReferenzAesung(standort)` als Bezugsgröße des Äsungsangebots. Einzelheiten: Prüfbericht, Abschnitt 12.
 
 ## Kenngrößen
 
@@ -106,6 +111,7 @@ Die Lage der Bäume wird beim Erzeugen aus `zufall` gezogen und bleibt dann fest
 
 | Größe | Herkunft |
 |---|---|
+| Sterbe-Zusatz (nicht aktiv), Ansamung Buchen-Dauerwald, Prüfung von Sterben und Einwuchs | eigene Auswertung der Einzelbauminventuren der Biodiversitäts-Exploratorien (Hainich-Dün; Alb und Schorfheide nur zur Prüfung), Datensätze in `koeffizienten.json → exploratorien.zitate` |
 | Zuwachs-, Höhen-, Sterbe- und Einwuchskoeffizienten | eigene Kalibrierung an den BWI-Rohdaten (2002, 2012, 2017, 2022), Thüringen; Douglasie und Tanne mit den Nachbarländern, soweit geladen; Skript `werkzeuge/kalibrierung/kalibriere_kern.py`, Fehlermaße und Stichproben in `koeffizienten.json` |
 | Bonität (H100) | Oberhöhenfächer, angepasst an die Oberhöhenreihen der NW-FVA-Ertragstafeln 2024 (`et-*-oberhoehe`, `standort.oberhoehenfaecher`) |
 | Formzahl | Anpassung an `et-*-vorrat`, `-grundflaeche`, `-mittelhoehe`, `-dg` |
@@ -121,14 +127,15 @@ Jede Literaturzahl steht mit Wert, Spanne, Einheit und Quelle in `koeffizienten.
 
 ## Kalibrierung
 
-`werkzeuge/kalibrierung/kalibriere_kern.py DATENORDNER` (Python-Standardbibliothek). Die Rohdaten liegen nicht im Repository; Bezug siehe `werkzeuge/kalibrierung/LIESMICH.md`. Zwei Läufe mit denselben Daten ergeben dieselbe Datei.
+`werkzeuge/kalibrierung/kalibriere_kern.py DATENORDNER [--exploratorien ORDNER]` (Python-Standardbibliothek). Die Rohdaten liegen nicht im Repository; Bezug siehe `werkzeuge/kalibrierung/LIESMICH.md`. Zwei Läufe mit denselben Daten ergeben dieselbe Datei. Ohne `--exploratorien` entsteht Stand 1, mit dem Argument Stand 2 (die Datei im Repository).
 
-- **Bonität**: Höhe und Alter des stärksten gemessenen Baums der Art am Trakteck über den Oberhöhenfächer.
+- **Bonität** (Stand 2): H100 je Höhenmessbaum aus Höhe und Alter über den Oberhöhenfächer; Mittel über alle Höhenmessbäume der Oberschicht (BHD ab 0,8 · größter gemessener BHD der Art) und alle Inventuren; danach Regressionskalibrierung `E[S|W] = μ + λ·(W − μ)` mit einem λ je Trakteck aus Varianzkomponenten (Unterschied zweier Messbäume, Wiederholungsmessung desselben Baums). Stand 1: nur der stärkste gemessene Baum, ohne Korrektur.
 - **Zuwachs**: Grundflächenzuwachs der wiederholt gemessenen Bäume (2002–2012 und 2012–2022), Konkurrenz aus der Winkelzählprobe (Zählfaktor 4). Schätzung als Quasi-Poisson-Pseudo-Maximum-Likelihood mit log-Verknüpfung auf der Originalskala. Das macht eine Rücktransformation unnötig; die log-lineare Kleinstquadrate-Schätzung mit Duan-Faktor ist zum Vergleich mitgeschrieben und war in der Kreuzvalidierung um 3–6 % verzerrt. Geschätzt mit dem BHD in Periodenmitte, geprüft durch Jahresschritte über die ganze Periode. Formwahl über 10-fache Kreuzvalidierung nach Trakten; Standardfehler robust nach Trakt-Clustern.
 - **Höhe**: linearisierte Petterson-Form, Formen H0 bis H3 und Exponent p ∈ {2; 2,5; 3} durch Kreuzvalidierung nach Trakten; Vergleich mit der Höhenfunktion von Sharma (2019).
 - **Sterben**: Bäume, die 2012 lebten und 2022 als abgestorben vermerkt sind (genutzte Bäume zensiert mit halber Periode), komplementäres log-log-Modell mit Expositionszeit. Der Faktor für die Grundsterblichkeit ist die Rate 2012–2017 geteilt durch die Rate 2012–2022 an den Bäumen der Kohlenstoffinventur 2017; so fallen die Trocken- und Käferjahre 2018–2022 heraus. Schadereignisse kommen später getrennt aus Risikoraten dazu; sie sind hier nicht doppelt enthalten.
 - **Einwuchs**: neue Probebäume mit zurückgerechnetem Start-BHD unter 7 cm, je Traktecke als Stämme/ha/a. Quasi-Poisson-Modelle für G, Licht und kleine Bäume; die Artenmischung (α, Hintergrund) über einen EM-Schätzer.
 - **Volumen**: siehe Kenngrößen.
+- **Exploratorien** (Stand 2, `werkzeuge/kalibrierung/exploratorien.py`): Einzelbäume der 1. und 2. Inventur verknüpft; auf Flächen ohne Nutzung in der Periode gilt ein verschwundener Baum als tot (geprüft gegen die Flächenwerte des natürlichen Abgangs). Sterbe-Zusatz über dem BWI-Grundmodell als additives Risiko mit dem BWI-Hazard als festem Summanden (keine Doppelzählung), Formwahl nach der Log-Likelihood außerhalb der Stichprobe (Flächengruppen). Einwuchs je Fläche als Quasi-Poisson-Modell nach G, Nutzung und kleinen Bäumen.
 
 ## Gültigkeit
 
@@ -138,11 +145,11 @@ Jede Literaturzahl steht mit Wert, Spanne, Einheit und Quelle in `koeffizienten.
 
 ## Schwächen
 
-- Der Standorteinfluss ist schwächer als in den Ertragstafeln. Gute Bonitäten wachsen im Modell zu langsam, schwache zu schnell (Prüfbericht). Ein wahrscheinlicher Grund: Die Bonität aus einem einzelnen Höhenmessbaum ist verrauscht und verdünnt ihren Koeffizienten.
+- Der Standorteinfluss ist schwächer als in den Ertragstafeln. Gute Bonitäten wachsen im Modell zu langsam, schwache zu schnell (Prüfbericht). Stand 2 korrigiert den Messfehler der Bonität (Koeffizient +10 bis +20 %); der größere Teil der Lücke liegt aber in den Daten selbst: Die Thüringer BWI-Bestände wachsen bei gleicher gemessener Bonität langsamer als die Tafeln, und der Gradient über die Bonität ist dort flacher. Das Modell gibt die BWI wieder, nicht die Tafel. Ein Alterseinfluss (junge Bestände wachsen bei gleicher Größe schneller) fehlt.
 - Buche und Kiefer wachsen auf Ertragsklasse I deutlich langsamer als in den NW-FVA-Tafeln, Fichte und Eiche passen.
-- Die Sterbegleichung stammt aus genutzten Wäldern: Unterdrückte kleine Bäume sterben im Modell kaum. Ohne Nutzung bleibt deshalb zu lange eine dichte Unterschicht stehen, bis die Dichteobergrenze greift.
+- Die Sterbegleichung stammt aus genutzten Wäldern: Unterdrückte kleine Bäume sterben im Modell kaum. Ohne Nutzung bleibt deshalb zu lange eine dichte Unterschicht stehen, bis die Dichteobergrenze greift. Auf den ungenutzten Hainich-Flächen der Exploratorien (G 22–44 m²/ha, 2009–2016) trifft das BWI-Modell das beobachtete Sterben allerdings (eher zu hoch); ein Zusatz verbessert die Vorhersage nicht. Für Bestände über etwa 40 m²/ha (Keula) gibt es dort kaum Daten. In der Periode mit den Dürrejahren starben auf denselben Flächen dreimal so viele Bäume, vor allem unterdrückte.
 - Die Dichteobergrenze (Döbbeler, Nordwestdeutschland) erlaubt der Buche nur etwa 43 m²/ha; im ungenutzten Keula wurden höhere Vorräte gemessen.
-- Einwuchs: Die BWI-Ansamung ergibt im Buchenplenterwald nur etwa ein Drittel des Einwuchses, den Hessenmöller für das Gleichgewicht braucht.
+- Einwuchs: Auch die an den Exploratorien kalibrierte Ansamung ergibt im Buchenplenterwald nur etwa 13 statt 60 Einwüchse je ha und Jahr. Die Exploratorien-Flächen sind überwiegend gleichaltrige oder ungenutzte Buchenbestände ohne Plenterstruktur; die Verjüngungsschicht reagiert stärker auf G als die Daten (zu viel Einwuchs bei 15–30, zu wenig über 30 m²/ha).
 - Abstandsunabhängig: Z-Baum-Freistellung entnimmt die stärksten Nicht-Z-Bäume, nicht die räumlichen Nachbarn.
 - Lichtkoeffizienten fehlen für Fichte, Tanne, Douglasie, Lärche, ALH und ALN (offen, siehe Spielannahmen).
 
@@ -162,13 +169,18 @@ Jede Literaturzahl steht mit Wert, Spanne, Einheit und Quelle in `koeffizienten.
 12. Einwachsende Bäume haben 7,0 cm BHD.
 13. Ernte-Reste und Stöcke gehen nicht ins Totholz.
 14. Startbestände: BHD normalverteilt (Ertragstafel) bzw. gleichmäßig innerhalb der Klasse (Verteilung); Verjüngung im Gleichgewicht, wenn nicht bekannt.
+15. Exploratorien-Arten: Vogelkirsche (Prunus) und Eberesche (Sorbus aucuparia) zählen zu ALN, Mehlbeere und Elsbeere zu ALH.
+16. Exploratorien-Sterben: Auf Flächen ohne Nutzung gilt ein in der Folgeinventur fehlender Baum als umgefallen und tot; auf genutzten Flächen zählen nur stehend tote Bäume, fehlende werden mit halber Periode zensiert.
+17. Exploratorien-Einwuchs: Ein neuer Baum gilt als eingewachsen, wenn sein BHD höchstens 7 cm + 0,8 cm je Jahr der Periode beträgt (größere neue Bäume gelten als übersehen).
+18. Die Ansamung für buchendominierte Bestände gilt auch für den Buchenplenterwald, obwohl die Exploratorien-Flächen keine Plenterstruktur haben.
+19. Bonität Stand 2: Oberschicht = Höhenmessbäume mit BHD ab 0,8 · größter gemessener BHD der Art am Trakteck in der Inventur.
 
 ## Ausführen
 
 ```
 node --test simulation/kern/test/            # alle Tests
 node simulation/kern/test/bericht.js         # Vergleichstabellen für den Prüfbericht
-python3 werkzeuge/kalibrierung/kalibriere_kern.py DATENORDNER   # Koeffizienten neu erzeugen
+python3 werkzeuge/kalibrierung/kalibriere_kern.py DATENORDNER --exploratorien ORDNER   # Koeffizienten neu erzeugen (Stand 2)
 ```
 
 Beispiel:
@@ -184,6 +196,14 @@ const entnommen = hochdurchforstung(b);
 console.log(kenngroessen(b).V, entnommen.length);
 ```
 
+## Datenquellen und Dank
+
+- Thünen-Institut, Bundeswaldinventur (BWI 2002, 2012, 2022, Kohlenstoffinventur 2017), Rohdaten über die Web-API, https://bwi.info (CC BY-SA 4.0).
+- NW-FVA-Ertragstafeln 2024, Albert, Nagel, Schmidt, Nagel, Spellmann (CC BY 4.0).
+- Biodiversitäts-Exploratorien, Einzelbauminventuren der Waldflächen (BExIS-Datensätze 31718, 21426, 31487, 22846, 23368, 32375; CC BY 4.0). Vollständige Zitate mit Version stehen in `koeffizienten.json → exploratorien.zitate` und im Steckbrief `quellen/schall-2025-exploratorien-waldinventuren.md`. Die Datenvereinbarung der Exploratorien gilt auch für die daraus abgeleiteten Werte.
+
+This work is based on data obtained within the DFG Priority Program 1374 ‘Biodiversity Exploratories’. We thank the staff of the three Exploratories, the BE central office and the BExIS team for their work in maintaining the plot and project infrastructure, and Markus Fischer, the late Elisabeth Kalko, Eduard Linsenmair, Dominik Hessenmöller, Jens Nieschulze, Daniel Prati, Ingo Schöning, François Buscot, Ernst-Detlef Schulze and Wolfgang W. Weisser for their role in setting up the Biodiversity Exploratories project.
+
 ## Lizenz
 
-Code: AGPL-3.0-only. `koeffizienten.json` ist aus den BWI-Rohdaten abgeleitet und steht unter **CC BY-SA 4.0**. Datenquelle: Thünen-Institut, Bundeswaldinventur (BWI 2002, 2012, 2022, Kohlenstoffinventur 2017), https://bwi.info; NW-FVA-Ertragstafeln 2024 (CC BY 4.0). Die übrigen Kennzahlen stammen aus der Wissensbasis (Kennung je Wert).
+Code: AGPL-3.0-only. `koeffizienten.json` ist aus den BWI-Rohdaten abgeleitet und steht unter **CC BY-SA 4.0**. Die aus den Exploratorien abgeleiteten Teile (`mortalitaet.zusatz_exploratorien`, `verjuengung.ansamung_buchen_dauerwald`, `exploratorien`) stehen für sich unter CC BY 4.0; die Gesamtdatei bleibt wegen der BWI-Anteile CC BY-SA 4.0. Datenquelle und Lizenz stehen je Teilmodell in der Datei. Die übrigen Kennzahlen stammen aus der Wissensbasis (Kennung je Wert).

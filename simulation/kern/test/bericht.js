@@ -5,6 +5,7 @@
 //   node simulation/kern/test/bericht.js
 
 import { KOEFFIZIENTEN as K } from '../arten.js';
+import * as S from '../index.js';
 import { TAFELN, tafelLauf, abweichung, hainichLauf, keulaLauf, wert } from './hilfen.js';
 
 const f = (x, n = 1) => (x == null ? '–' : x.toFixed(n).replace('.', ','));
@@ -63,7 +64,8 @@ aus();
 aus('### Dauerwald');
 aus();
 const h = hainichLauf();
-const ansamung = (K.verjuengung.ansamung_pflanzen_ha_a * 60) / h.einwuchs;
+const basis = S.ansamungsrate({ ansamungQuelle: 'buchen_dauerwald' });
+const ansamung = (basis * 60) / h.einwuchs;
 const hk = hainichLauf({ standort: { ansamung } });
 const ohne = keulaLauf({ nutzung: false, jahre: 45 });
 const mit = keulaLauf({ nutzung: true, jahre: 54 });
@@ -72,7 +74,8 @@ const sv = ohne.verlauf.find((v) => v.einwuchs5 < 0.25 * erst);
 aus('| Fall | Größe | Soll | Ist |');
 aus('|---|---|---|---|');
 aus(`| Hainich | Zuwachs (m³/ha/a) | 7,2 (6,7–7,7) | ${f(h.zuwachs, 2)} |`);
-aus(`| Hainich | Einwuchs (Bäume/ha/a), BWI-Ansamung | etwa 60 | ${f(h.einwuchs)} |`);
+const quelle = K.verjuengung.ansamung_buchen_dauerwald ? 'Exploratorien-Ansamung' : 'BWI-Ansamung';
+aus(`| Hainich | Einwuchs (Bäume/ha/a), ${quelle} (${f(basis, 0)} Pflanzen/ha/a) | etwa 60 | ${f(h.einwuchs)} |`);
 aus(`| Hainich | Einwuchs, Ansamung an den Fall kalibriert (${f(ansamung, 0)} Pflanzen/ha/a) | etwa 60 | ${f(hk.einwuchs)} |`);
 aus(`| Hainich | Vorrat Start → 50 Jahre (m³/ha) | stabil ± 10 % | ${f(h.start.V, 0)} → ${f(h.ende.V, 0)} |`);
 aus(`| Hainich | Stammzahl Start → 50 Jahre (/ha) | stabil ± 10 % | ${f(h.start.N, 0)} → ${f(h.ende.N, 0)} |`);

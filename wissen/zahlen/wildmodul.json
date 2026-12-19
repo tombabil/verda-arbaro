@@ -1,0 +1,1201 @@
+[
+  {
+    "id": "wi-leittriebverbiss-th-2013-laerche",
+    "groesse": "Leittriebverbiss Lärche (Thüringer Verbissinventur)",
+    "wert": 15.2,
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "Thüringen",
+    "quelle": "pefc-thueringen-2015-waldbericht",
+    "fundstelle": "S. 115, Tab. 4.38",
+    "status": "belegt",
+    "anmerkung": "2007: 6,4 %; 2010: 11,3 %. Wert steht im Eintrag wildeinfluss-verjuengung (Tabelle Leittriebverbiss)."
+  },
+  {
+    "id": "wi-leittriebverbiss-th-2013-sonstiges-laubholz",
+    "groesse": "Leittriebverbiss sonstiges Laubholz (Thüringer Verbissinventur)",
+    "wert": 44.7,
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "Thüringen",
+    "quelle": "pefc-thueringen-2015-waldbericht",
+    "fundstelle": "S. 115, Tab. 4.38",
+    "status": "belegt",
+    "anmerkung": "2007: 27,3 %; 2010: 37,2 %. Wert steht im Eintrag wildeinfluss-verjuengung."
+  },
+  {
+    "id": "wi-schaele-buche-neu-th-2013",
+    "groesse": "Neue Schälschäden Buche",
+    "wert": 1.6,
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "Thüringen",
+    "quelle": "pefc-thueringen-2015-waldbericht",
+    "fundstelle": "S. 116, Tab. 4.39",
+    "status": "belegt",
+    "anmerkung": "tolerierbar 1 %. Wert steht im Eintrag wildeinfluss-verjuengung."
+  },
+  {
+    "id": "wi-schaele-tolerierbar-fichte-th",
+    "groesse": "Als tolerierbar geltender Anteil neuer Schälschäden, Fichte",
+    "wert": 1,
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "Thüringen",
+    "quelle": "pefc-thueringen-2015-waldbericht",
+    "fundstelle": "S. 116, Tab. 4.39",
+    "status": "belegt"
+  },
+  {
+    "id": "wi-schaele-tolerierbar-buche-th",
+    "groesse": "Als tolerierbar geltender Anteil neuer Schälschäden, Buche",
+    "wert": 1,
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "Thüringen",
+    "quelle": "pefc-thueringen-2015-waldbericht",
+    "fundstelle": "S. 116, Tab. 4.39",
+    "status": "belegt"
+  },
+  {
+    "id": "wi-schaele-tolerierbar-edellaubholz-th",
+    "groesse": "Als tolerierbar geltender Anteil neuer Schälschäden, Edellaubholz",
+    "wert": 2,
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "Thüringen",
+    "quelle": "pefc-thueringen-2015-waldbericht",
+    "fundstelle": "S. 116, Tab. 4.39",
+    "status": "belegt"
+  },
+  {
+    "id": "wi-verbiss-ziel-mischbaumarten-th-2025",
+    "groesse": "Zielwert Leittriebverbiss der Mischbaumarten bis 2025",
+    "wert": 25,
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen",
+    "quelle": "pefc-thueringen-2015-waldbericht",
+    "fundstelle": "S. 119",
+    "status": "belegt",
+    "anmerkung": "Obergrenze („unter 25 %“); im selben Ziel neue Schälschäden bei Fichte und Buche unter 1 %."
+  },
+  {
+    "id": "wi-abschussgliederung-muffel-jung-th",
+    "groesse": "Richtwert Anteil Lämmer am Muffelwildabschuss",
+    "wert": 40,
+    "einheit": "% des Abschusses",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjgavo-2026",
+    "fundstelle": "§ 20",
+    "status": "belegt",
+    "anmerkung": "Tabelle im Eintrag wildzuwachs-und-strecken."
+  },
+  {
+    "id": "wi-abschussgliederung-muffel-weiblich-th",
+    "groesse": "Richtwert Anteil weiblicher Stücke (Schmalschafe 10 % und Schafe 20 %) am Muffelwildabschuss",
+    "wert": 30,
+    "einheit": "% des Abschusses",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjgavo-2026",
+    "fundstelle": "§ 20",
+    "status": "belegt",
+    "anmerkung": "Summe zweier Klassen der Tabelle im Eintrag wildzuwachs-und-strecken (10 % + 20 %)."
+  },
+  {
+    "id": "wi-abschussgliederung-muffel-maennlich-th",
+    "groesse": "Richtwert Anteil Widder (jung 10 %, mittel 15 %, alt 5 %) am Muffelwildabschuss",
+    "wert": 30,
+    "einheit": "% des Abschusses",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjgavo-2026",
+    "fundstelle": "§ 20",
+    "status": "belegt",
+    "anmerkung": "Summe dreier Klassen der Tabelle im Eintrag wildzuwachs-und-strecken."
+  },
+  {
+    "id": "wi-abschuss-verhaeltnis-ausserhalb-einstandsgebiet-th",
+    "groesse": "Abschussverhältnis männlich zu weiblich und Jungwild bei Rot-, Dam- und Muffelwild außerhalb der Einstandsgebiete",
+    "wert": 0.25,
+    "einheit": "männliche Stücke je weibliches Stück oder Jungtier (1 : 4)",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjgavo-2026",
+    "fundstelle": "§ 21 Abs. 1–2",
+    "status": "belegt",
+    "anmerkung": "Abschuss ohne Zahl; die untere Jagdbehörde kann ein anderes Verhältnis festsetzen. Fassung seit dem Ersten Thüringer Entlastungsgesetz vom 6. Juli 2026 (Eintrag abschussplanung-thueringen)."
+  },
+  {
+    "id": "wi-jagdflaeche-th-summe-drs-7-8489",
+    "groesse": "Jagdfläche Thüringen als Summe der Flächenangaben der Rehwildstreckenliste (Jagdbezirke außer Landesforst rund 1,39 Mio. ha plus 188.141 ha Landesjagdbezirke)",
+    "wert": 1578141,
+    "einheit": "ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2023-drs-7-8489-rehwildstrecke",
+    "fundstelle": "Anlagen 1 und 2 (eigene Summe, siehe Eintrag wildzuwachs-und-strecken)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung: 1.390.000 ha (gerundete Summe Anlage 1) + 188.141 ha (Anlage 2). Anlage 1 ist unvollständig lesbar; Wert eher etwas zu niedrig."
+  },
+  {
+    "id": "wi-streckendichte-rehwild-th-gesamt-2022",
+    "groesse": "Rehwildstrecke je 100 ha Jagdfläche, ganz Thüringen, Jagdjahr 2022/23",
+    "wert": 3.35,
+    "einheit": "Stück/100 ha/Jahr",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2023-drs-7-8489-rehwildstrecke",
+    "fundstelle": "Anlagen 1 und 2 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung: (41.549 + 11.354) Stück / 1.578.141 ha × 100. Strecke schließt Fallwild ein."
+  },
+  {
+    "id": "wi-streckendichte-rotwild-einstandsgebiete-th-2021",
+    "groesse": "Rotwildstrecke je 100 ha Einstandsgebietsfläche, Jagdjahr 2021/22",
+    "wert": 1.41,
+    "spanne": [
+      1.27,
+      1.57
+    ],
+    "einheit": "Stück/100 ha/Jahr",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen, Rotwild-Einstandsgebiete",
+    "quelle": "tlt-2023-drs-7-7755-rotwild",
+    "fundstelle": "S. 2 (331.500 ha) und Anlage 2 (Strecke, Anteil Einstandsgebiete); eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung: 6.081 × 0,767 / 331.500 ha × 100 = 1,41. Spanne über die Jagdjahre 2014/15 bis 2021/22 (Strecke × Anteil Einstandsgebiete / Fläche): 1,27 (2014/15) bis 1,57 (2017/18)."
+  },
+  {
+    "id": "wi-streckendichte-schwarzwild-th-2013",
+    "groesse": "Schwarzwildstrecke je 100 ha Jagdfläche, Jagdjahr 2013/14",
+    "wert": 1.49,
+    "einheit": "Stück/100 ha/Jahr",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringen",
+    "quelle": "pefc-thueringen-2015-waldbericht",
+    "fundstelle": "S. 112, Abb. 4.36 (Strecke 23.468); Fläche aus wi-jagdflaeche-th-summe-drs-7-8489; eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung mit der Jagdfläche aus den Rehwildstreckenlisten 2020–2022; Zähler und Nenner stammen aus verschiedenen Jahren."
+  },
+  {
+    "id": "wi-leittriebverbiss-tanne-by-1991",
+    "groesse": "Anteil junger Bäume (20 cm bis max. Verbisshöhe) mit frischem Leittriebverbiss, tanne, 1991",
+    "wert": 37.1,
+    "einheit": "%",
+    "bezugsjahr": 1991,
+    "geltung": "Bayern",
+    "quelle": "stmelf-2024-forstliches-gutachten-bayern",
+    "fundstelle": "Abb. 3, S. 16–17",
+    "status": "belegt",
+    "anmerkung": "Ausgangswert der bayerischen Zeitreihe; steht im Eintrag verjuengung-und-mortalitaet-im-einzelbaummodell und in der Anmerkung von vm-leittriebverbiss-tanne-by-2024."
+  },
+  {
+    "id": "wi-leittriebverbiss-buche-by-1991",
+    "groesse": "Anteil junger Bäume (20 cm bis max. Verbisshöhe) mit frischem Leittriebverbiss, buche, 1991",
+    "wert": 24.1,
+    "einheit": "%",
+    "bezugsjahr": 1991,
+    "geltung": "Bayern",
+    "quelle": "stmelf-2024-forstliches-gutachten-bayern",
+    "fundstelle": "Abb. 3, S. 16–17",
+    "status": "belegt",
+    "anmerkung": "Ausgangswert der bayerischen Zeitreihe; steht im Eintrag verjuengung-und-mortalitaet-im-einzelbaummodell und in der Anmerkung von vm-leittriebverbiss-buche-by-2024."
+  },
+  {
+    "id": "wi-koerpermasse-weiblich-alt-reh",
+    "groesse": "Gewicht aufgebrochen weiblicher Tiere über 3 Jahre im Winter, reh",
+    "wert": 14.5,
+    "einheit": "kg",
+    "bezugsjahr": 2007,
+    "geltung": "Ost- und Mitteldeutschland, teils Thüringen",
+    "quelle": "anke-2007-winteraesung-schalenwild",
+    "fundstelle": "S. 382, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Alle vier Arten aus derselben Untersuchung, daher untereinander vergleichbar; Untersuchung vor 2007, Bezugsjahr = Erscheinungsjahr."
+  },
+  {
+    "id": "wi-koerpermasse-weiblich-alt-muffel",
+    "groesse": "Gewicht aufgebrochen weiblicher Tiere über 3 Jahre im Winter, muffel",
+    "wert": 17.0,
+    "einheit": "kg",
+    "bezugsjahr": 2007,
+    "geltung": "Ost- und Mitteldeutschland, teils Thüringen",
+    "quelle": "anke-2007-winteraesung-schalenwild",
+    "fundstelle": "S. 382, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Alle vier Arten aus derselben Untersuchung, daher untereinander vergleichbar; Untersuchung vor 2007, Bezugsjahr = Erscheinungsjahr."
+  },
+  {
+    "id": "wi-koerpermasse-weiblich-alt-dam",
+    "groesse": "Gewicht aufgebrochen weiblicher Tiere über 3 Jahre im Winter, dam",
+    "wert": 32.8,
+    "einheit": "kg",
+    "bezugsjahr": 2007,
+    "geltung": "Ost- und Mitteldeutschland, teils Thüringen",
+    "quelle": "anke-2007-winteraesung-schalenwild",
+    "fundstelle": "S. 382, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Alle vier Arten aus derselben Untersuchung, daher untereinander vergleichbar; Untersuchung vor 2007, Bezugsjahr = Erscheinungsjahr."
+  },
+  {
+    "id": "wi-koerpermasse-weiblich-alt-rot",
+    "groesse": "Gewicht aufgebrochen weiblicher Tiere über 3 Jahre im Winter, rot",
+    "wert": 66.4,
+    "einheit": "kg",
+    "bezugsjahr": 2007,
+    "geltung": "Ost- und Mitteldeutschland, teils Thüringen",
+    "quelle": "anke-2007-winteraesung-schalenwild",
+    "fundstelle": "S. 382, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Alle vier Arten aus derselben Untersuchung, daher untereinander vergleichbar; Untersuchung vor 2007, Bezugsjahr = Erscheinungsjahr."
+  },
+  {
+    "id": "wi-wildbret-reh-kitz",
+    "groesse": "Wildkörpergewicht aufgebrochen, Rehkitz (Regiejagd bis Gemeinschaftsjagdbezirke)",
+    "wert": 8.7,
+    "spanne": [
+      7.15,
+      10.3
+    ],
+    "einheit": "kg",
+    "bezugsjahr": 2006,
+    "geltung": "Pfälzerwald (Forstamt Hinterweidenthal)",
+    "quelle": "reis-2006-schalenwild-hinterweidenthal",
+    "fundstelle": "S. 51–52, Tab. 8–9",
+    "status": "schaetzung",
+    "anmerkung": "Regiejagd 7,1–7,2 kg, gemeinschaftliche Jagdbezirke 10,3 kg; Wert = Mitte. Jagdjahre 1999/00–2005/06."
+  },
+  {
+    "id": "wi-wildbret-reh-weiblich",
+    "groesse": "Wildkörpergewicht aufgebrochen, weibliches Rehwild (Schmalreh und Geiß, gewichtet 15 : 20 nach Abschussgliederung)",
+    "wert": 12.7,
+    "spanne": [
+      11.5,
+      13.8
+    ],
+    "einheit": "kg",
+    "bezugsjahr": 2006,
+    "geltung": "Pfälzerwald (Forstamt Hinterweidenthal)",
+    "quelle": "reis-2006-schalenwild-hinterweidenthal",
+    "fundstelle": "S. 51–52, Tab. 8–9; eigene Gewichtung",
+    "status": "schaetzung",
+    "anmerkung": "Regiejagd: Schmalreh 10,1, Geiß 12,6 kg → 11,5; gemeinschaftliche Jagdbezirke 11,7 und 15,4 kg → 13,8. Gewichte 15 % und 20 % aus jagd-abschussgliederung-rehwild-*."
+  },
+  {
+    "id": "wi-wildbret-reh-bock",
+    "groesse": "Wildkörpergewicht aufgebrochen, Rehbock",
+    "wert": 12.3,
+    "spanne": [
+      11.3,
+      13.3
+    ],
+    "einheit": "kg",
+    "bezugsjahr": 2006,
+    "geltung": "Pfälzerwald (Forstamt Hinterweidenthal)",
+    "quelle": "reis-2006-schalenwild-hinterweidenthal",
+    "fundstelle": "S. 51–52, Tab. 8–9",
+    "status": "schaetzung",
+    "anmerkung": "Regiejagd 11,3, gemeinschaftliche Jagdbezirke 13,3 kg."
+  },
+  {
+    "id": "wi-wildbret-rot-kalb",
+    "groesse": "Wildkörpergewicht aufgebrochen, Rotwildkalb (Hirsch- und Wildkalb)",
+    "wert": 34.7,
+    "spanne": [
+      33.8,
+      35.6
+    ],
+    "einheit": "kg",
+    "bezugsjahr": 2006,
+    "geltung": "Pfälzerwald (Forstamt Hinterweidenthal)",
+    "quelle": "reis-2006-schalenwild-hinterweidenthal",
+    "fundstelle": "S. 35–36, Tab. 1–2",
+    "status": "schaetzung",
+    "anmerkung": "Regiejagd; Hirschkalb 35,6, Wildkalb 33,8 kg."
+  },
+  {
+    "id": "wi-wildbret-rot-weiblich",
+    "groesse": "Wildkörpergewicht aufgebrochen, weibliches Rotwild (Schmaltier und Alttier, gewichtet 15 : 25)",
+    "wert": 57.9,
+    "spanne": [
+      46.6,
+      64.6
+    ],
+    "einheit": "kg",
+    "bezugsjahr": 2006,
+    "geltung": "Pfälzerwald (Forstamt Hinterweidenthal)",
+    "quelle": "reis-2006-schalenwild-hinterweidenthal",
+    "fundstelle": "S. 35–36, Tab. 1–2; eigene Gewichtung",
+    "status": "schaetzung",
+    "anmerkung": "Schmaltier 46,6, Alttier 64,6 kg (Regiejagd); Gewichte aus jagd-abschussgliederung-rotwild-*."
+  },
+  {
+    "id": "wi-wildbret-rot-hirsch",
+    "groesse": "Wildkörpergewicht aufgebrochen, Rothirsch (Klassen III, II, I gewichtet 12,5 : 2,5 : 5)",
+    "wert": 83.8,
+    "spanne": [
+      64.3,
+      124.0
+    ],
+    "einheit": "kg",
+    "bezugsjahr": 2006,
+    "geltung": "Pfälzerwald (Forstamt Hinterweidenthal)",
+    "quelle": "reis-2006-schalenwild-hinterweidenthal",
+    "fundstelle": "S. 35–36, Tab. 1–2; eigene Gewichtung",
+    "status": "schaetzung",
+    "anmerkung": "Klasse III 64,3, II 100,9, I 124,0 kg (Regiejagd)."
+  },
+  {
+    "id": "wi-wildbret-schwarz-frischling",
+    "groesse": "Wildkörpergewicht aufgebrochen, Frischling",
+    "wert": 14.75,
+    "spanne": [
+      13.2,
+      16.3
+    ],
+    "einheit": "kg",
+    "bezugsjahr": 2006,
+    "geltung": "Pfälzerwald (Forstamt Hinterweidenthal)",
+    "quelle": "reis-2006-schalenwild-hinterweidenthal",
+    "fundstelle": "S. 43, Tab. 3",
+    "status": "schaetzung",
+    "anmerkung": "Regiejagd 13,2, gemeinschaftliche Jagdbezirke 16,3 kg."
+  },
+  {
+    "id": "wi-wildbret-schwarz-ueberlaeufer",
+    "groesse": "Wildkörpergewicht aufgebrochen, Überläufer",
+    "wert": 34.2,
+    "spanne": [
+      32.2,
+      36.2
+    ],
+    "einheit": "kg",
+    "bezugsjahr": 2006,
+    "geltung": "Pfälzerwald (Forstamt Hinterweidenthal)",
+    "quelle": "reis-2006-schalenwild-hinterweidenthal",
+    "fundstelle": "S. 43, Tab. 3",
+    "status": "schaetzung"
+  },
+  {
+    "id": "wi-wildbret-schwarz-bache",
+    "groesse": "Wildkörpergewicht aufgebrochen, Bache",
+    "wert": 52.45,
+    "spanne": [
+      50.9,
+      54.0
+    ],
+    "einheit": "kg",
+    "bezugsjahr": 2006,
+    "geltung": "Pfälzerwald (Forstamt Hinterweidenthal)",
+    "quelle": "reis-2006-schalenwild-hinterweidenthal",
+    "fundstelle": "S. 43, Tab. 3",
+    "status": "schaetzung"
+  },
+  {
+    "id": "wi-wildbret-schwarz-keiler",
+    "groesse": "Wildkörpergewicht aufgebrochen, Keiler",
+    "wert": 59.0,
+    "spanne": [
+      53.9,
+      64.1
+    ],
+    "einheit": "kg",
+    "bezugsjahr": 2006,
+    "geltung": "Pfälzerwald (Forstamt Hinterweidenthal)",
+    "quelle": "reis-2006-schalenwild-hinterweidenthal",
+    "fundstelle": "S. 43, Tab. 3",
+    "status": "schaetzung"
+  },
+  {
+    "id": "wi-fallwild-anteil-strecke-reh-ni",
+    "groesse": "Anteil Fallwild (Verkehr und sonstiges) an der Strecke, reh",
+    "wert": 23.5,
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Niedersachsen, Jagdjahr 2023/24",
+    "quelle": "ml-ni-2024-landesjagdbericht-2023-24",
+    "fundstelle": "S. 23, Tab. 3 (eigene Rechnung)",
+    "status": "belegt",
+    "anmerkung": "Verkehr 19,0 %, sonstiges 4,5 %. Gemeldetes Fallwild, Untergrenze der tatsächlichen Verluste."
+  },
+  {
+    "id": "wi-fallwild-anteil-strecke-rot-ni",
+    "groesse": "Anteil Fallwild (Verkehr und sonstiges) an der Strecke, rot",
+    "wert": 6.1,
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Niedersachsen, Jagdjahr 2023/24",
+    "quelle": "ml-ni-2024-landesjagdbericht-2023-24",
+    "fundstelle": "S. 23, Tab. 3 (eigene Rechnung)",
+    "status": "belegt",
+    "anmerkung": "Verkehr 2,2 %, sonstiges 3,9 %. Gemeldetes Fallwild, Untergrenze der tatsächlichen Verluste."
+  },
+  {
+    "id": "wi-fallwild-anteil-strecke-dam-ni",
+    "groesse": "Anteil Fallwild (Verkehr und sonstiges) an der Strecke, dam",
+    "wert": 14.4,
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Niedersachsen, Jagdjahr 2023/24",
+    "quelle": "ml-ni-2024-landesjagdbericht-2023-24",
+    "fundstelle": "S. 23, Tab. 3 (eigene Rechnung)",
+    "status": "belegt",
+    "anmerkung": "Verkehr 10,0 %, sonstiges 4,4 %. Gemeldetes Fallwild, Untergrenze der tatsächlichen Verluste."
+  },
+  {
+    "id": "wi-fallwild-anteil-strecke-schwarz-ni",
+    "groesse": "Anteil Fallwild (Verkehr und sonstiges) an der Strecke, schwarz",
+    "wert": 3.3,
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Niedersachsen, Jagdjahr 2023/24",
+    "quelle": "ml-ni-2024-landesjagdbericht-2023-24",
+    "fundstelle": "S. 23, Tab. 3 (eigene Rechnung)",
+    "status": "belegt",
+    "anmerkung": "Verkehr 2,7 %, sonstiges 0,6 %. Gemeldetes Fallwild, Untergrenze der tatsächlichen Verluste."
+  },
+  {
+    "id": "wi-zuwachs-schwarzwild-gesamtbestand",
+    "groesse": "Jährlicher Zuwachs Schwarzwild bezogen auf den Gesamtbestand",
+    "wert": 200,
+    "spanne": [
+      50,
+      250
+    ],
+    "einheit": "% des Frühjahrsbestands je Jahr",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland (Niedersachsen; Literatur)",
+    "quelle": "ml-ni-2024-landesjagdbericht-2023-24",
+    "fundstelle": "S. 48–49 (zitiert Keuling 2018); Spanne nach lanz-godt-2018-klimwald-wildbiologie, S. 26",
+    "status": "schaetzung",
+    "anmerkung": "Spanne: 50–60 % ohne Mast bis fast 250 % in sehr guten Mastjahren (Sekundärzitat). Literaturwert, keine Thüringer Messung."
+  },
+  {
+    "id": "wi-streifgebiet-reh-sommer",
+    "groesse": "Streifgebiet Reh im Sommer (KDE 95 %), Mittel",
+    "wert": 351,
+    "spanne": [
+      137,
+      432
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 2010,
+    "geltung": "Nationalpark Bayerischer Wald, geringe Dichte",
+    "quelle": "heurich-2010-reh-nlp-bayerischer-wald",
+    "fundstelle": "S. 18",
+    "status": "schaetzung",
+    "anmerkung": "Spanne: Kerngebiet 137 ha bis Mittel der Geißen 432 ha; die drei Mittelwerte der Quelle passen rechnerisch nicht zusammen. Bei geringer Dichte; in dichteren Beständen vermutlich kleiner (nicht belegt)."
+  },
+  {
+    "id": "wi-streifgebiet-rothirsch-jahr",
+    "groesse": "Jahresstreifgebiet Rotwild (KDE 95 %), Mittel aus männlich 949 und weiblich 543 ha",
+    "wert": 746,
+    "spanne": [
+      543,
+      949
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 2022,
+    "geltung": "Nationalpark Schwarzwald, 2015–2020, 11 Tiere",
+    "quelle": "schaupp-2022-rothirsch-nlp-schwarzwald",
+    "fundstelle": "S. 20",
+    "status": "belegt",
+    "anmerkung": "Eigene Mittelung der Geschlechter."
+  },
+  {
+    "id": "wi-streifgebiet-wildschwein",
+    "groesse": "Streifgebiet Wildschwein, Mittel",
+    "wert": 700,
+    "spanne": [
+      700,
+      3000
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland (Literaturzitat)",
+    "quelle": "ml-ni-2024-landesjagdbericht-2023-24",
+    "fundstelle": "S. 48–49 (zitiert Keuling et al. 2014)",
+    "status": "schaetzung",
+    "anmerkung": "bis 3.000 ha in Großschutzgebieten."
+  },
+  {
+    "id": "wi-luchs-praedationsrate-reh",
+    "groesse": "Jährliche Prädationsrate des Luchses auf Rehe",
+    "wert": 11.0,
+    "einheit": "% je Jahr",
+    "bezugsjahr": 2015,
+    "geltung": "Südmittelschweden, 1996–1999",
+    "quelle": "andren-liberg-2015-luchs-reh",
+    "fundstelle": "Zusammenfassung und Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "± 4,2 (Standardfehler). Nur als Orientierung für den Prädationsfaktor."
+  },
+  {
+    "id": "wi-strecke-muffelwild-th-2021",
+    "groesse": "Muffelwildstrecke Thüringen, Jagdjahr 2021/22",
+    "wert": 1723,
+    "einheit": "Stück",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2023-drs-7-8215-muffelwild",
+    "fundstelle": "S. 2, Tabelle",
+    "status": "belegt",
+    "anmerkung": "2017/18–2020/21: 1.432 / 1.410 / 1.468 / 1.825; Fallwild eingeschlossen."
+  },
+  {
+    "id": "wi-einstandsgebiete-damwild-th-anzahl",
+    "groesse": "Zahl der Damwild-Einstandsgebiete Thüringen",
+    "wert": 10,
+    "einheit": "Gebiete",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringen",
+    "quelle": "thueregvo-2014",
+    "fundstelle": "§ 4",
+    "status": "belegt",
+    "anmerkung": "Rastenberg, Nordwest-Thüringen, Hainleite, Hainich, Frauensee, Fahnersche Höhe, Hohenfelden-Bad Berka, Holzland, Leinawald, Uhlstädter Heide-Rothehofsmühle; Fassung 2014."
+  },
+  {
+    "id": "wi-einstandsgebiete-muffelwild-th-anzahl",
+    "groesse": "Zahl der Muffelwild-Einstandsgebiete Thüringen",
+    "wert": 14,
+    "einheit": "Gebiete",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringen",
+    "quelle": "thueregvo-2014",
+    "fundstelle": "§ 5",
+    "status": "belegt",
+    "anmerkung": "Fassung 2014."
+  },
+  {
+    "id": "wi-einstandsgebiet-offenland-gewicht",
+    "groesse": "Gewicht angrenzender freier Landschaft bei der anzustrebenden Wildbestandshöhe in Einstandsgebieten (Wald = 1)",
+    "wert": 0.25,
+    "einheit": "Anteil",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringen",
+    "quelle": "thueregvo-2014",
+    "fundstelle": "§ 2",
+    "status": "belegt"
+  },
+  {
+    "id": "wi-abschussgliederung-damwild-kalb-th",
+    "groesse": "Richtwert Anteil kalb am Damwildabschuss",
+    "wert": 40,
+    "einheit": "% des Abschusses",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjgavo-2026",
+    "fundstelle": "§ 20",
+    "status": "belegt",
+    "anmerkung": "Tabelle im Eintrag wildzuwachs-und-strecken."
+  },
+  {
+    "id": "wi-abschussgliederung-damwild-schmaltier-th",
+    "groesse": "Richtwert Anteil schmaltier am Damwildabschuss",
+    "wert": 10,
+    "einheit": "% des Abschusses",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjgavo-2026",
+    "fundstelle": "§ 20",
+    "status": "belegt",
+    "anmerkung": "Tabelle im Eintrag wildzuwachs-und-strecken."
+  },
+  {
+    "id": "wi-abschussgliederung-damwild-alttier-th",
+    "groesse": "Richtwert Anteil alttier am Damwildabschuss",
+    "wert": 25,
+    "einheit": "% des Abschusses",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjgavo-2026",
+    "fundstelle": "§ 20",
+    "status": "belegt",
+    "anmerkung": "Tabelle im Eintrag wildzuwachs-und-strecken."
+  },
+  {
+    "id": "wi-abschussgliederung-damwild-hirsch-jung-th",
+    "groesse": "Richtwert Anteil hirsch-jung am Damwildabschuss",
+    "wert": 15,
+    "einheit": "% des Abschusses",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjgavo-2026",
+    "fundstelle": "§ 20",
+    "status": "belegt",
+    "anmerkung": "Tabelle im Eintrag wildzuwachs-und-strecken."
+  },
+  {
+    "id": "wi-abschussgliederung-damwild-hirsch-mittel-th",
+    "groesse": "Richtwert Anteil hirsch-mittel am Damwildabschuss",
+    "wert": 7,
+    "einheit": "% des Abschusses",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjgavo-2026",
+    "fundstelle": "§ 20",
+    "status": "belegt",
+    "anmerkung": "Tabelle im Eintrag wildzuwachs-und-strecken."
+  },
+  {
+    "id": "wi-abschussgliederung-damwild-hirsch-alt-th",
+    "groesse": "Richtwert Anteil hirsch-alt am Damwildabschuss",
+    "wert": 3,
+    "einheit": "% des Abschusses",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjgavo-2026",
+    "fundstelle": "§ 20",
+    "status": "belegt",
+    "anmerkung": "Tabelle im Eintrag wildzuwachs-und-strecken."
+  },
+  {
+    "id": "wi-strecke-damwild-th-2013",
+    "groesse": "Damwildstrecke Thüringen, Jagdjahr 2013/14",
+    "wert": 1229,
+    "einheit": "Stück",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringen",
+    "quelle": "pefc-thueringen-2015-waldbericht",
+    "fundstelle": "S. 112",
+    "status": "belegt"
+  },
+  {
+    "id": "wi-schaele-bhd-bereich-fichte",
+    "groesse": "BHD-Bereich, in dem Schäle vor allem auftrat",
+    "spanne": [
+      4,
+      20
+    ],
+    "einheit": "cm",
+    "bezugsjahr": 2023,
+    "geltung": "Nordschwarzwald",
+    "quelle": "fechter-2023-rotwildkonzeption-nordschwarzwald",
+    "fundstelle": "S. 129–130, Abb. 80 A",
+    "status": "belegt",
+    "anmerkung": "Schälgefährdet sind Bestände vom Dickungsschluss bis ins Stangenholz, etwa 2–17 m Bestandeshöhe (S. 67)."
+  },
+  {
+    "id": "wi-schaele-faeule-anteil-fichte",
+    "groesse": "Anteil geschälter Fichten mit Wundfäule",
+    "wert": 68,
+    "spanne": [
+      66,
+      70
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Tschechien, Fichtenreinbestände 550–780 m",
+    "quelle": "cermak-strejcek-2007-schaelfaeule-fichte",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Quelle unter CC BY-NC: nur der Messwert als Tatsache übernommen. Literaturspanne unter 30 % (Nordeuropa) bis 99,7 % (Deutschland) laut Diskussion der Quelle."
+  },
+  {
+    "id": "wi-schaele-faeule-fortschritt-fichte",
+    "groesse": "Senkrechter Fortschritt der Wundfäule nach Schäle, Fichte",
+    "wert": 17.4,
+    "spanne": [
+      4,
+      63
+    ],
+    "einheit": "cm/Jahr",
+    "bezugsjahr": 2007,
+    "geltung": "Tschechien",
+    "quelle": "cermak-strejcek-2007-schaelfaeule-fichte",
+    "fundstelle": "Zusammenfassung, Tab. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "wi-schaele-faeule-volumenanteil-fichte",
+    "groesse": "Fäuleanteil am Schaftvolumen fauler Probebäume, Fichte",
+    "wert": 42,
+    "spanne": [
+      22,
+      70
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Tschechien",
+    "quelle": "cermak-strejcek-2007-schaelfaeule-fichte",
+    "fundstelle": "Ergebnisse, Tab. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "wi-schaele-wertverlust",
+    "groesse": "Wertverlust geschälter Bestände (Holzwert bzw. Vorrat)",
+    "wert": 25,
+    "spanne": [
+      20,
+      30
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Tschechien (Literaturzitat)",
+    "quelle": "cermak-strejcek-2007-schaelfaeule-fichte",
+    "fundstelle": "Einleitung",
+    "status": "schaetzung",
+    "anmerkung": "Sekundärzitat in der Quelle; Mitte der Spanne als Wert."
+  },
+  {
+    "id": "wi-fegen-hoehenbereich",
+    "groesse": "Höhenbereich der Rindenschäden durch Fegen (Reh)",
+    "spanne": [
+      0.2,
+      1.5
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2023,
+    "geltung": "Schweiz",
+    "quelle": "wsl-2023-diagnose-reh-fegen",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "Stämmchen mit 2–5 cm Durchmesser."
+  },
+  {
+    "id": "wi-fegen-baumarten",
+    "groesse": "Durch Fegen besonders gefährdete Baumarten: Lärche, Douglasie, Tanne, Pappel, Rosskastanie, Weide, Kiefer, Esche, Vogelbeere, Ahorn, Linde (Zahl der Arten)",
+    "wert": 11,
+    "einheit": "Arten",
+    "bezugsjahr": 2023,
+    "geltung": "Schweiz",
+    "quelle": "wsl-2023-diagnose-reh-fegen",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "Qualitative Liste; als Zahl hier nur die Anzahl, damit der Eintrag die Liste nachweist."
+  },
+  {
+    "id": "wi-schutzhoehe-reh-verbiss",
+    "groesse": "Mindesthöhe einer Wuchshilfe gegen Rehverbiss",
+    "wert": 1.2,
+    "spanne": [
+      0.9,
+      1.2
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2022,
+    "geltung": "Bayern",
+    "quelle": "lwf-2022-merkblatt-40-wuchshilfen",
+    "fundstelle": "Abschnitt „Höhe der Wuchshilfen“",
+    "status": "belegt"
+  },
+  {
+    "id": "wi-schutzhoehe-rot-dam",
+    "groesse": "Mindesthöhe einer Wuchshilfe gegen Rot- und Damwild",
+    "wert": 1.6,
+    "einheit": "m",
+    "bezugsjahr": 2022,
+    "geltung": "Bayern",
+    "quelle": "lwf-2022-merkblatt-40-wuchshilfen",
+    "fundstelle": "Abschnitt „Höhe der Wuchshilfen“",
+    "status": "belegt",
+    "anmerkung": "„über 160 cm“"
+  },
+  {
+    "id": "wi-schutzhoehe-fegen",
+    "groesse": "Mindesthöhe einer Wuchshilfe gegen Fegen des Rehbocks",
+    "wert": 0.6,
+    "einheit": "m",
+    "bezugsjahr": 2022,
+    "geltung": "Bayern",
+    "quelle": "lwf-2022-merkblatt-40-wuchshilfen",
+    "fundstelle": "Abschnitt „Höhe der Wuchshilfen“",
+    "status": "belegt"
+  },
+  {
+    "id": "wi-zaun-standdauer",
+    "groesse": "Angenommene Standdauer von Zaun und Wuchshilfe in der Kostenrechnung",
+    "wert": 5,
+    "einheit": "Jahre",
+    "bezugsjahr": 2022,
+    "geltung": "Bayern",
+    "quelle": "lwf-2022-merkblatt-40-wuchshilfen",
+    "fundstelle": "Kostentabelle",
+    "status": "belegt"
+  },
+  {
+    "id": "wi-zaun-wirksamkeit-versuch",
+    "groesse": "Wirksamkeit eines kontrollierten Versuchszauns gegen Leittriebverbiss (1 − gezäunt/ungezäunt)",
+    "wert": 0.955,
+    "spanne": [
+      0.93,
+      0.98
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2015,
+    "geltung": "Bayern, 7 Flächen",
+    "quelle": "kudernatsch-2015-verbiss-ausschlussversuch",
+    "fundstelle": "Tab. 1 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "2014: 0,5 % gegen 7,5 % → 0,93; 2015: 0,1 % gegen 5,1 % → 0,98."
+  },
+  {
+    "id": "wi-mehrfachverbiss-bwi3-zaun",
+    "groesse": "Anteil Pflanzen 20–130 cm mit Mehrfachverbiss im Zaun, alle Baumarten",
+    "wert": 8.3,
+    "einheit": "%",
+    "bezugsjahr": 2012,
+    "geltung": "Deutschland, BWI 3",
+    "quelle": "sachsenforst-2014-bwi3-mehrfachverbiss-schutz",
+    "fundstelle": "Tab. 1.13.8b",
+    "status": "belegt"
+  },
+  {
+    "id": "wi-mehrfachverbiss-bwi3-ohne-schutz",
+    "groesse": "Anteil Pflanzen 20–130 cm mit Mehrfachverbiss ohne Schutz, alle Baumarten",
+    "wert": 15.7,
+    "einheit": "%",
+    "bezugsjahr": 2012,
+    "geltung": "Deutschland, BWI 3",
+    "quelle": "sachsenforst-2014-bwi3-mehrfachverbiss-schutz",
+    "fundstelle": "Tab. 1.13.8b",
+    "status": "belegt"
+  },
+  {
+    "id": "wi-zaun-wirksamkeit-bwi3",
+    "groesse": "Mittlere Wirksamkeit der Zäune in der BWI 3 (1 − Mehrfachverbiss Zaun / ohne Schutz)",
+    "wert": 0.47,
+    "einheit": "Anteil",
+    "bezugsjahr": 2012,
+    "geltung": "Deutschland, BWI 3",
+    "quelle": "sachsenforst-2014-bwi3-mehrfachverbiss-schutz",
+    "fundstelle": "Tab. 1.13.8b (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "1 − 8,3/15,7. Enthält Altverbiss aus der Zeit vor dem Zaunbau und undichte Zäune; die Quelle trennt das nicht."
+  },
+  {
+    "id": "wi-tanne-ueberleben-20j-zaun",
+    "groesse": "Überleben gepflanzter Tannen nach 20 Jahren im Zaun",
+    "wert": 88,
+    "einheit": "%",
+    "bezugsjahr": 2009,
+    "geltung": "Bayerische Alpen, Bergmischwald um 900 m",
+    "quelle": "elkateb-2009-wild-weide-bergmischwald",
+    "fundstelle": "S. 16–17, Abb. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "wi-tanne-ueberleben-20j-ohne-schutz",
+    "groesse": "Überleben gepflanzter Tannen nach 20 Jahren ohne Schutz vor Wild",
+    "wert": 12,
+    "einheit": "%",
+    "bezugsjahr": 2009,
+    "geltung": "Bayerische Alpen, Bergmischwald um 900 m",
+    "quelle": "elkateb-2009-wild-weide-bergmischwald",
+    "fundstelle": "S. 16–17, Abb. 1",
+    "status": "belegt",
+    "anmerkung": "71 % der überlebenden ungeschützten Tannen verbissen; Höhenzuwachs 2–4 statt 21 mm/Jahr."
+  },
+  {
+    "id": "wi-tanne-zusatzsterben-dauerverbiss",
+    "groesse": "Zusätzliche jährliche Sterberate gepflanzter Tannen ohne Schutz gegenüber Zaun",
+    "wert": 9.5,
+    "einheit": "%/Jahr",
+    "bezugsjahr": 2009,
+    "geltung": "Bayerische Alpen, ein Standort",
+    "quelle": "elkateb-2009-wild-weide-bergmischwald",
+    "fundstelle": "S. 16–17, Abb. 1 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "1 − 0,12^(1/20) ≈ 10,1 %/a ohne Schutz gegen 1 − 0,88^(1/20) ≈ 0,6 %/a im Zaun."
+  },
+  {
+    "id": "wi-abschuss-schwelle-verbissminderung",
+    "groesse": "Rehwildabschuss, ab dem die Verbisswahrscheinlichkeit unter Jagdregime A sinkt",
+    "wert": 8,
+    "einheit": "Stück/100 ha/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland, Buchenwälder (248 Weisergatterpaare)",
+    "quelle": "boedeker-2023-verbiss-abschuss-weisergatter",
+    "fundstelle": "Ergebnisse, Abb. 5A",
+    "status": "belegt"
+  },
+  {
+    "id": "wi-verbiss-regime-a-edellaub",
+    "groesse": "Verbisswahrscheinlichkeit 2020 unter Jagdregime A (Verbisssenkung), edellaub",
+    "wert": 46,
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland, Buchenwälder, Bäumchen unter 1,30 m",
+    "quelle": "boedeker-2023-verbiss-abschuss-weisergatter",
+    "fundstelle": "Ergebnisse, Abb. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "wi-verbiss-regime-b-edellaub",
+    "groesse": "Verbisswahrscheinlichkeit 2020 unter Jagdregime B (herkömmlich), edellaub",
+    "wert": 58,
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland, Buchenwälder, Bäumchen unter 1,30 m",
+    "quelle": "boedeker-2023-verbiss-abschuss-weisergatter",
+    "fundstelle": "Ergebnisse, Abb. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "wi-verbiss-regime-a-sonstiges-laub",
+    "groesse": "Verbisswahrscheinlichkeit 2020 unter Jagdregime A (Verbisssenkung), sonstiges-laub",
+    "wert": 39,
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland, Buchenwälder, Bäumchen unter 1,30 m",
+    "quelle": "boedeker-2023-verbiss-abschuss-weisergatter",
+    "fundstelle": "Ergebnisse, Abb. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "wi-verbiss-regime-b-sonstiges-laub",
+    "groesse": "Verbisswahrscheinlichkeit 2020 unter Jagdregime B (herkömmlich), sonstiges-laub",
+    "wert": 48,
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland, Buchenwälder, Bäumchen unter 1,30 m",
+    "quelle": "boedeker-2023-verbiss-abschuss-weisergatter",
+    "fundstelle": "Ergebnisse, Abb. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "wi-verbiss-regime-a-nadel",
+    "groesse": "Verbisswahrscheinlichkeit 2020 unter Jagdregime A (Verbisssenkung), nadel",
+    "wert": 8,
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland, Buchenwälder, Bäumchen unter 1,30 m",
+    "quelle": "boedeker-2023-verbiss-abschuss-weisergatter",
+    "fundstelle": "Ergebnisse, Abb. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "wi-verbiss-regime-b-nadel",
+    "groesse": "Verbisswahrscheinlichkeit 2020 unter Jagdregime B (herkömmlich), nadel",
+    "wert": 8,
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland, Buchenwälder, Bäumchen unter 1,30 m",
+    "quelle": "boedeker-2023-verbiss-abschuss-weisergatter",
+    "fundstelle": "Ergebnisse, Abb. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "wi-verbiss-winterzunahme",
+    "groesse": "Zunahme des Verbisses über den Winter",
+    "wert": 45,
+    "spanne": [
+      33,
+      63
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Südschwarzwald, 135 Flächen",
+    "quelle": "schwegmann-2023-rehverbiss-schwarzwald",
+    "fundstelle": "Tab. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "wi-verbiss-regiejagd-at-vorher",
+    "groesse": "Verbissprozent auf Schadensschwerpunkten vor intensiver Regiejagd",
+    "wert": 34,
+    "einheit": "%",
+    "bezugsjahr": 2016,
+    "geltung": "Österreichische Bundesforste",
+    "quelle": "bmluk-2026-wildschadensbericht-2025",
+    "fundstelle": "S. 70",
+    "status": "belegt"
+  },
+  {
+    "id": "wi-verbiss-regiejagd-at-nachher",
+    "groesse": "Verbissprozent auf Schadensschwerpunkten nach fünf Jahren intensiver Regiejagd",
+    "wert": 18,
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Österreichische Bundesforste",
+    "quelle": "bmluk-2026-wildschadensbericht-2025",
+    "fundstelle": "S. 70",
+    "status": "belegt",
+    "anmerkung": "Ohne Vergleichsgebiet."
+  },
+  {
+    "id": "wi-schneeschutz-schneehoehe",
+    "groesse": "Schneehöhe, ab der Pflanzen unter 20 cm in Hochlagen vor Verbiss geschützt waren",
+    "wert": 20,
+    "einheit": "cm",
+    "bezugsjahr": 2024,
+    "geltung": "Bergwälder Frankreich, Deutschland, Polen, Schweden",
+    "quelle": "bernard-2024-verbiss-hoehenlage",
+    "fundstelle": "Abschn. 4.1",
+    "status": "belegt",
+    "anmerkung": "Qualitative Beobachtung; im Modul nicht als Rechengröße verwendet."
+  },
+  {
+    "id": "wi-gewicht-bache-frischling",
+    "groesse": "Wildkörpergewicht aufgebrochen weiblicher Wildschweine, frischling",
+    "wert": 27.6,
+    "einheit": "kg",
+    "bezugsjahr": 2023,
+    "geltung": "Ost-Niedersachsen, 2003–2020, November–Januar",
+    "quelle": "gethoeffer-2023-gewicht-bachen",
+    "fundstelle": "Abschn. 3.1",
+    "status": "belegt",
+    "anmerkung": "n = 2024. Alternative zu den Pfälzer Werten (wi-wildbret-schwarz-*); höher, weil nur Wintermonate."
+  },
+  {
+    "id": "wi-gewicht-bache-ueberlaeufer",
+    "groesse": "Wildkörpergewicht aufgebrochen weiblicher Wildschweine, ueberlaeufer",
+    "wert": 54.0,
+    "einheit": "kg",
+    "bezugsjahr": 2023,
+    "geltung": "Ost-Niedersachsen, 2003–2020, November–Januar",
+    "quelle": "gethoeffer-2023-gewicht-bachen",
+    "fundstelle": "Abschn. 3.1",
+    "status": "belegt",
+    "anmerkung": "n = 866. Alternative zu den Pfälzer Werten (wi-wildbret-schwarz-*); höher, weil nur Wintermonate."
+  },
+  {
+    "id": "wi-gewicht-bache-adult",
+    "groesse": "Wildkörpergewicht aufgebrochen weiblicher Wildschweine, adult",
+    "wert": 66.7,
+    "einheit": "kg",
+    "bezugsjahr": 2023,
+    "geltung": "Ost-Niedersachsen, 2003–2020, November–Januar",
+    "quelle": "gethoeffer-2023-gewicht-bachen",
+    "fundstelle": "Abschn. 3.1",
+    "status": "belegt",
+    "anmerkung": "n = 477. Alternative zu den Pfälzer Werten (wi-wildbret-schwarz-*); höher, weil nur Wintermonate."
+  },
+  {
+    "id": "wi-verbiss-durchwuchs-regel",
+    "groesse": "Faustregel: 10 % Verbiss je Jahr über 10 Jahre Durchwuchszeit bedeuten rund einen Verbiss je Pflanze",
+    "wert": 10,
+    "einheit": "%/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Schweiz",
+    "quelle": "kupferschmid-2020-verbisseinfluss-beurteilen",
+    "fundstelle": "Abschnitte Verbissprozent, Durchwuchszeit",
+    "status": "belegt",
+    "anmerkung": "Die Quelle betont, dass die Beziehung Wilddichte → Verbiss nicht linear ist."
+  },
+  {
+    "id": "wi-zuwachs-schwarzwild-mast-spanne",
+    "groesse": "Zuwachs Schwarzwild je nach Mast (ohne Mast bis sehr gute Mastjahre)",
+    "spanne": [
+      50,
+      250
+    ],
+    "einheit": "% des Frühjahrsbestands je Jahr",
+    "bezugsjahr": 2018,
+    "geltung": "Literatur (Sekundärzitat)",
+    "quelle": "lanz-godt-2018-klimwald-wildbiologie",
+    "fundstelle": "S. 26",
+    "status": "schaetzung"
+  },
+  {
+    "id": "wi-zuwachs-reh-literatur",
+    "groesse": "Zuwachs Rehwild bezogen auf den Frühjahrsbestand (Literaturwert)",
+    "wert": 60,
+    "einheit": "% des Frühjahrsbestands je Jahr",
+    "bezugsjahr": 2018,
+    "geltung": "Literatur (Sekundärzitat)",
+    "quelle": "lanz-godt-2018-klimwald-wildbiologie",
+    "fundstelle": "S. 21",
+    "status": "schaetzung",
+    "anmerkung": "Entspricht 120 % des weiblichen Bestands bei ausgeglichenem Geschlechterverhältnis (jagd-zuwachsrate-reh-th)."
+  },
+  {
+    "id": "wi-zuwachs-rot-literatur",
+    "groesse": "Zuwachs Rotwild bezogen auf den Frühjahrsbestand (Literaturwert)",
+    "wert": 40,
+    "einheit": "% des Frühjahrsbestands je Jahr",
+    "bezugsjahr": 2018,
+    "geltung": "Literatur (Sekundärzitat)",
+    "quelle": "lanz-godt-2018-klimwald-wildbiologie",
+    "fundstelle": "S. 38",
+    "status": "schaetzung",
+    "anmerkung": "Etwas über der Verordnung (75 % der Weibchen = 37,5 % des Bestands)."
+  },
+  {
+    "id": "wi-schaele-stammanteil-fichte-bwi2",
+    "groesse": "Anteil geschälter Fichtenstämme ab 7 cm BHD (alte und neue Schäden)",
+    "wert": 14.7,
+    "einheit": "% der Stammzahl",
+    "bezugsjahr": 2002,
+    "geltung": "Deutschland, BWI 2",
+    "quelle": "lfp-sachsen-2004-bwi2-stammschaeden",
+    "fundstelle": "Tab. 2.13.6",
+    "status": "belegt",
+    "anmerkung": "Sachsen 31,6 %."
+  },
+  {
+    "id": "wi-verbiss-bwi2-zaun",
+    "groesse": "Anteil verbissener Pflanzen in der BWI 2, zaun",
+    "wert": 6.5,
+    "einheit": "%",
+    "bezugsjahr": 2002,
+    "geltung": "Deutschland, BWI 2",
+    "quelle": "lfp-sachsen-2004-bwi2-verbiss-schutz",
+    "fundstelle": "Tab. 2.13.9",
+    "status": "belegt",
+    "anmerkung": "Der hohe Wert beim Einzelschutz ist in der Quelle nicht erklärt; vermutlich zählen Pflanzen, die über den Schutz hinausgewachsen sind."
+  },
+  {
+    "id": "wi-verbiss-bwi2-ohne-schutz",
+    "groesse": "Anteil verbissener Pflanzen in der BWI 2, ohne-schutz",
+    "wert": 8.3,
+    "einheit": "%",
+    "bezugsjahr": 2002,
+    "geltung": "Deutschland, BWI 2",
+    "quelle": "lfp-sachsen-2004-bwi2-verbiss-schutz",
+    "fundstelle": "Tab. 2.13.9",
+    "status": "belegt",
+    "anmerkung": "Der hohe Wert beim Einzelschutz ist in der Quelle nicht erklärt; vermutlich zählen Pflanzen, die über den Schutz hinausgewachsen sind."
+  },
+  {
+    "id": "wi-verbiss-bwi2-einzelschutz",
+    "groesse": "Anteil verbissener Pflanzen in der BWI 2, einzelschutz",
+    "wert": 42.3,
+    "einheit": "%",
+    "bezugsjahr": 2002,
+    "geltung": "Deutschland, BWI 2",
+    "quelle": "lfp-sachsen-2004-bwi2-verbiss-schutz",
+    "fundstelle": "Tab. 2.13.9",
+    "status": "belegt",
+    "anmerkung": "Der hohe Wert beim Einzelschutz ist in der Quelle nicht erklärt; vermutlich zählen Pflanzen, die über den Schutz hinausgewachsen sind."
+  },
+  {
+    "id": "wi-schwarzwild-wurfgroesse-max",
+    "groesse": "Wurfgröße Schwarzwild, in der Regel höchstens",
+    "wert": 8,
+    "einheit": "Frischlinge",
+    "bezugsjahr": 2002,
+    "geltung": "Bayern",
+    "quelle": "metzger-2002-wildschwein-lwf-aktuell",
+    "fundstelle": "S. 6",
+    "status": "schaetzung",
+    "anmerkung": "30–50 % der Frischlingsbachen mit 7–10 Monaten fortpflanzungsfähig."
+  },
+  {
+    "id": "wi-zaun-richtwert-pflanzenzahl",
+    "groesse": "Richtwert: Zaun statt Einzelschutz ab dieser Pflanzenzahl (und über 1 ha Fläche)",
+    "wert": 1000,
+    "einheit": "Pflanzen/ha",
+    "bezugsjahr": 2020,
+    "geltung": "Sachsen",
+    "quelle": "mueller-2020-abwehr-wildverbiss",
+    "fundstelle": "S. 1",
+    "status": "schaetzung",
+    "anmerkung": "Richtwert ohne Herleitung."
+  },
+  {
+    "id": "wi-tanne-verbissen-ohne-schutz",
+    "groesse": "Anteil verbissener unter den überlebenden ungeschützten Tannen nach 20 Jahren",
+    "wert": 71,
+    "einheit": "%",
+    "bezugsjahr": 2009,
+    "geltung": "Bayerische Alpen, Bergmischwald um 900 m",
+    "quelle": "elkateb-2009-wild-weide-bergmischwald",
+    "fundstelle": "S. 16–17, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Im Zaun 97 % – vermutlich Verbiss vor dem Zaunbau oder durch Kleinsäuger nicht getrennt; die Quelle wird hier nur für den ungeschützten Wert genutzt."
+  }
+]
