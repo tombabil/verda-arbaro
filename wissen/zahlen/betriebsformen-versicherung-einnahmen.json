@@ -254,17 +254,13 @@
   "id": "bvei-kamp-hauberge-umtrieb-he",
   "groesse": "Mittlerer Umtrieb (Wiederkehr des Hiebs) im Niederwald, Hauberge Hessen",
   "wert": 25.6,
-  "spanne": [
-   20,
-   25
-  ],
   "einheit": "Jahre",
   "bezugsjahr": 2020,
   "geltung": "Hessen, Lahn-Dill (drei Gemeinden)",
   "quelle": "kamp-2022-niederwald-deutschland",
   "fundstelle": "S. 6, Abschnitt 3.3, Abb. 6",
   "status": "belegt",
-  "anmerkung": "Mittel über alle Dörfer; die Spanne gibt nur die zwei Gemarkungen mit konstantem Umtrieb (20 bzw. 25 Jahre) wieder, nicht die Gesamtverteilung; n = 115 Schläge mit zwei Hieben seit 1986"
+  "anmerkung": "Mittel über alle Dörfer; zwei Gemarkungen mit konstantem Umtrieb (20 bzw. 25 Jahre), die Gesamtverteilung nennt die Quelle nicht; n = 115 Schläge mit zwei Hieben seit 1986. Prüfvermerk 2026-12-19: Spanne [20, 25] entfernt, weil sie den Mittelwert 25,6 nicht einschloss und keine Verteilung war."
  },
  {
   "id": "bvei-kamp-niederwald-schwelle-ueberaltert",

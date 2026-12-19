@@ -1,0 +1,3710 @@
+{
+  "titel": "Parametersatz Thüringen-Ausschnitt",
+  "stand": "2026-12-19",
+  "lizenz": "CC BY-SA 4.0",
+  "hinweis": "Werte, Einheiten, Bezugsjahre, Quellen und Status sind aus den Kennzahlen in wissen/zahlen/ übernommen. Güte A: Thüringen, belegt, am Original geprüft. B: belegt, aber nicht thüringenspezifisch oder nicht am Original geprüft. C: Schätzung, umstritten oder Ersatzwert.",
+  "bloecke": {
+    "1_standort_klima": {
+      "titel": "Standort und Klima",
+      "parameter": [
+        {
+          "schluessel": "wuchsgebiete_anzahl",
+          "wert": 14,
+          "einheit": "Wuchsgebiete",
+          "bezugsjahr": 2026,
+          "kennzahl": "herkunft-th-wuchsgebiete",
+          "quelle": "thueringenforst-2026-herkunftsempfehlungen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Zahl der forstlichen Wuchsgebiete Thüringens (Herkunftsempfehlung). Wuchsgebiets- und Wuchsbezirksgrenzen liegen nicht als Kennzahl vor."
+        },
+        {
+          "schluessel": "wuchseinheiten_tabellenwerk",
+          "wert": 59,
+          "einheit": "Anzahl",
+          "bezugsjahr": 2015,
+          "kennzahl": "baw-tw-wuchseinheiten",
+          "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Wuchsbezirke und Teilwuchsbezirke im Tabellenwerk Baumartenwahl."
+        },
+        {
+          "schluessel": "hoehenstufe_collin_obergrenze",
+          "spanne": [
+            200,
+            250
+          ],
+          "einheit": "m ü. NN",
+          "bezugsjahr": 2008,
+          "kennzahl": "pnv-stufe-collin-obergrenze",
+          "quelle": "bushart-suck-2008-pnv-thueringen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "hoehenstufe_submontan",
+          "spanne": [
+            200,
+            500
+          ],
+          "einheit": "m ü. NN",
+          "bezugsjahr": 2008,
+          "kennzahl": "pnv-stufe-submontan",
+          "quelle": "bushart-suck-2008-pnv-thueringen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "hoehenstufe_montan",
+          "spanne": [
+            400,
+            750
+          ],
+          "einheit": "m ü. NN",
+          "bezugsjahr": 2008,
+          "kennzahl": "pnv-stufe-montan",
+          "quelle": "bushart-suck-2008-pnv-thueringen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "hoehenstufe_hochmontan_untergrenze",
+          "spanne": [
+            750,
+            800
+          ],
+          "einheit": "m ü. NN",
+          "bezugsjahr": 2008,
+          "kennzahl": "pnv-stufe-hochmontan-untergrenze",
+          "quelle": "bushart-suck-2008-pnv-thueringen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "natuerlicher_fichtenwald_untergrenze",
+          "spanne": [
+            800,
+            900
+          ],
+          "einheit": "m ü. NN",
+          "bezugsjahr": 2008,
+          "kennzahl": "pnv-fichtenwald-untergrenze",
+          "quelle": "bushart-suck-2008-pnv-thueringen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Natürliche Fichtenwälder erst ab dieser Höhe; darunter ist Fichte Forst."
+        },
+        {
+          "schluessel": "klima_jahresmitteltemperatur_1991_2020",
+          "wert": 8.71,
+          "einheit": "°C",
+          "bezugsjahr": "1991-2020",
+          "kennzahl": "geo-klima-th-temp-1991-2020",
+          "quelle": "dwd-2026-gebietsmittel-bundeslaender",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "geo-klima-th-temp-1961-1990",
+            "geo-klima-th-temp-2025"
+          ],
+          "hinweis": "Gebietsmittel Thüringen. Am Original geprüft (2026-12-19): 30-Jahres-Mittel aus der DWD-Zeitreihe nachgerechnet: 8,71 °C."
+        },
+        {
+          "schluessel": "klima_jahresniederschlag_1991_2020",
+          "wert": 720.6,
+          "einheit": "mm/Jahr",
+          "bezugsjahr": "1991-2020",
+          "kennzahl": "geo-klima-th-niederschlag-1991-2020",
+          "quelle": "dwd-2026-gebietsmittel-bundeslaender",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "geo-klima-th-niederschlag-1961-1990",
+            "geo-klima-th-niederschlag-2025"
+          ],
+          "hinweis": "Gebietsmittel Thüringen. Am Original geprüft (2026-12-19): 30-Jahres-Mittel aus der DWD-Zeitreihe nachgerechnet: 720,6 mm."
+        },
+        {
+          "schluessel": "beispielstandort_fichte_thueringer_wald_flaeche",
+          "wert": 852,
+          "einheit": "km²",
+          "bezugsjahr": 2004,
+          "kennzahl": "geo-nr-1-3-2-flaeche",
+          "quelle": "hiekel-2004-naturraeume-thueringens",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Beispielstandort Fichtenforst: Naturraum 1.3.2 Mittlerer Thüringer Wald."
+        },
+        {
+          "schluessel": "beispielstandort_fichte_thueringer_wald_hoehe",
+          "spanne": [
+            400,
+            982
+          ],
+          "einheit": "m ü. NN",
+          "bezugsjahr": 2004,
+          "kennzahl": "geo-nr-1-3-2-hoehe",
+          "quelle": "hiekel-2004-naturraeume-thueringens",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "beispielstandort_fichte_thueringer_wald_niederschlag",
+          "spanne": [
+            800,
+            1200
+          ],
+          "einheit": "mm/Jahr",
+          "bezugsjahr": "1961-1990",
+          "kennzahl": "geo-nr-1-3-2-niederschlag",
+          "quelle": "hiekel-2004-naturraeume-thueringens",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "beispielstandort_fichte_thueringer_wald_temperatur",
+          "spanne": [
+            5,
+            6
+          ],
+          "einheit": "°C",
+          "bezugsjahr": "1961-1990",
+          "kennzahl": "geo-nr-1-3-2-temperatur",
+          "quelle": "hiekel-2004-naturraeume-thueringens",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "beispielstandort_fichte_thueringer_wald_waldanteil",
+          "wert": 80,
+          "einheit": "%",
+          "bezugsjahr": "um 2002–2004",
+          "kennzahl": "geo-nr-1-3-2-waldanteil",
+          "quelle": "hiekel-2004-naturraeume-thueringens",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "beispielstandort_buche_hainich_hoehe_max",
+          "wert": 494,
+          "einheit": "m ü. NN",
+          "bezugsjahr": 2026,
+          "kennzahl": "wt-hainich-hoehe-max",
+          "quelle": "nlp-hainich-2026-website",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "wt-hainich-hoehe-min"
+          ],
+          "hinweis": "Beispielstandort Buchenwald: Hainich."
+        },
+        {
+          "schluessel": "beispielstandort_buche_hainich_temperatur",
+          "spanne": [
+            7,
+            8
+          ],
+          "einheit": "°C",
+          "bezugsjahr": 2026,
+          "kennzahl": "wt-hainich-temperatur",
+          "quelle": "nlp-hainich-2026-website",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "beispielstandort_buche_hainich_niederschlag",
+          "spanne": [
+            600,
+            800
+          ],
+          "einheit": "mm",
+          "bezugsjahr": 2026,
+          "kennzahl": "wt-hainich-niederschlag-nlp",
+          "quelle": "nlp-hainich-2026-website",
+          "status": "umstritten",
+          "guete": "C",
+          "alternativen": [
+            "wt-hainich-niederschlag-uni"
+          ],
+          "hinweis": "Zwei Angaben (600–800 und 590–700 mm), beide umstritten."
+        },
+        {
+          "schluessel": "beispielstandort_buche_hainich_naturraum_flaeche",
+          "wert": 83349,
+          "einheit": "ha",
+          "bezugsjahr": 2022,
+          "kennzahl": "geo-flaeche-nr-hainich-duen-hainleite",
+          "quelle": "tlubn-2022-naturraeume-datensatz",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "zeitschritt",
+          "wert": 1,
+          "einheit": "Jahr",
+          "bezugsjahr": null,
+          "kennzahl": null,
+          "quelle": null,
+          "status": "rechenwert",
+          "guete": "C",
+          "alternativen": [],
+          "hinweis": "Rechenwert des Simulationskerns (Jahresschritt), keine Kennzahl."
+        }
+      ]
+    },
+    "2_wachstum_ertrag": {
+      "titel": "Wachstum und Ertrag",
+      "parameter": [
+        {
+          "schluessel": "zuwachs_laufend_fichte_th",
+          "wert": 11.5,
+          "einheit": "m³/ha/a",
+          "bezugsjahr": 2022,
+          "kennzahl": "zuwachs-bwi4-th-fichte",
+          "quelle": "ffk-gotha-2024-bwi4-thueringen",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "zuwachs-bwi4-de-fichte"
+          ],
+          "hinweis": "Laufender Derbholzzuwachs 2012–2022, Mittel über alle Alter und Standorte. Für einen Bestand die Ertragstafel nehmen und auf dieses Niveau kalibrieren. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "zuwachs_laufend_buche_th",
+          "wert": 6.7,
+          "einheit": "m³/ha/a",
+          "bezugsjahr": 2022,
+          "kennzahl": "zuwachs-bwi4-th-buche",
+          "quelle": "ffk-gotha-2024-bwi4-thueringen",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "zuwachs-bwi4-de-buche"
+          ],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "zuwachs_laufend_eiche_th",
+          "wert": 6.5,
+          "einheit": "m³/ha/a",
+          "bezugsjahr": 2022,
+          "kennzahl": "zuwachs-bwi4-th-eiche",
+          "quelle": "ffk-gotha-2024-bwi4-thueringen",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "zuwachs-bwi4-de-eiche"
+          ],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "zuwachs_laufend_kiefer_th",
+          "wert": 8.5,
+          "einheit": "m³/ha/a",
+          "bezugsjahr": 2022,
+          "kennzahl": "zuwachs-bwi4-th-kiefer",
+          "quelle": "ffk-gotha-2024-bwi4-thueringen",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "zuwachs-bwi4-de-kiefer"
+          ],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "zuwachs_laufend_alle_th",
+          "wert": 8.5,
+          "einheit": "m³/ha/a",
+          "bezugsjahr": 2022,
+          "kennzahl": "zuwachs-bwi4-th-gesamt",
+          "quelle": "ffk-gotha-2024-bwi4-thueringen",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "zuwachs-bwi4-de-gesamt"
+          ],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "zuwachs_laufend_douglasie_bund",
+          "wert": 15.4,
+          "einheit": "m³/ha/a",
+          "bezugsjahr": 2022,
+          "kennzahl": "zuwachs-bwi4-de-douglasie",
+          "quelle": "bmel-2024-bwi4-broschuere",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Kein Thüringer Wert; Bundesmittel."
+        },
+        {
+          "schluessel": "zuwachs_laufend_tanne_bund",
+          "wert": 14.7,
+          "einheit": "m³/ha/a",
+          "bezugsjahr": 2022,
+          "kennzahl": "zuwachs-bwi4-de-tanne",
+          "quelle": "bmel-2024-bwi4-broschuere",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Kein Thüringer Wert; Bundesmittel."
+        },
+        {
+          "schluessel": "vorrat_mittel_th",
+          "wert": 325,
+          "einheit": "m³/ha",
+          "bezugsjahr": 2022,
+          "kennzahl": "vorrat-bwi4-th",
+          "quelle": "ffk-gotha-2024-bwi4-thueringen",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "wt-vorrat-mittel"
+          ],
+          "hinweis": "Startwert für einen durchschnittlichen Bestand; Stand vor dem Höhepunkt der Kalamität. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "nutzung_mittel_th",
+          "wert": 9.4,
+          "einheit": "m³/ha/a",
+          "bezugsjahr": 2022,
+          "kennzahl": "nutzung-bwi4-th",
+          "quelle": "ffk-gotha-2024-bwi4-thueringen",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "wt-nutzung-2012-2022"
+          ],
+          "hinweis": "Nutzung 2012–2022 lag über dem Zuwachs (8,5). Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "durchschnittsalter_th",
+          "wert": 86,
+          "einheit": "Jahre",
+          "bezugsjahr": 2022,
+          "kennzahl": "wt-durchschnittsalter",
+          "quelle": "ffk-gotha-2024-bwi4-thueringen",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "dgz100_fichte_h100_35",
+          "wert": 13.4,
+          "einheit": "m³/ha/a (Derbholz m. R.)",
+          "bezugsjahr": 2024,
+          "kennzahl": "ertragstafel-nwfva-dgz100-fichte-h35",
+          "quelle": "albert-2024-ertragstafeln-nwfva",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "ertragstafel-nwfva-dgz100-fichte-h31",
+            "ertragstafel-nwfva-dgz100-fichte-h27"
+          ],
+          "hinweis": "Fichte I. Ertragsklasse (H100 = 35 m), NW-FVA 2024. Gilt für Nordwestdeutschland; in Thüringen nicht validiert. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "dgz100_buche_h100_32_5",
+          "wert": 9.9,
+          "einheit": "m³/ha/a (Derbholz m. R.)",
+          "bezugsjahr": 2024,
+          "kennzahl": "ertragstafel-nwfva-dgz100-buche-h32-5",
+          "quelle": "albert-2024-ertragstafeln-nwfva",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "ertragstafel-nwfva-dgz100-buche-h28-5",
+            "ertragstafel-nwfva-dgz100-buche-h36-5"
+          ],
+          "hinweis": "Buche I. Ertragsklasse. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "dgz100_eiche_h100_27",
+          "wert": 7.1,
+          "einheit": "m³/ha/a (Derbholz m. R.)",
+          "bezugsjahr": 2024,
+          "kennzahl": "ertragstafel-nwfva-dgz100-eiche-h27",
+          "quelle": "albert-2024-ertragstafeln-nwfva",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "ertragstafel-nwfva-dgz100-eiche-h24"
+          ],
+          "hinweis": "Eiche I. Ertragsklasse. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "dgz100_kiefer_h100_29",
+          "wert": 9.8,
+          "einheit": "m³/ha/a (Derbholz m. R.)",
+          "bezugsjahr": 2024,
+          "kennzahl": "ertragstafel-nwfva-dgz100-kiefer-h29",
+          "quelle": "albert-2024-ertragstafeln-nwfva",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "ertragstafel-nwfva-dgz100-kiefer-h25"
+          ],
+          "hinweis": "Kiefer I. Ertragsklasse. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "dgz100_douglasie_h100_40",
+          "wert": 17.1,
+          "einheit": "m³/ha/a (Derbholz m. R.)",
+          "bezugsjahr": 2024,
+          "kennzahl": "ertragstafel-nwfva-dgz100-douglasie-h40",
+          "quelle": "albert-2024-ertragstafeln-nwfva",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "ertragstafel-nwfva-dgz100-douglasie-h35"
+          ],
+          "hinweis": "Douglasie II. Ertragsklasse. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "zuwachskorrektur_klima_fichte",
+          "wert": 0.8,
+          "einheit": "Faktor",
+          "bezugsjahr": 2025,
+          "kennzahl": "zuwachskorrektur-klima-fichte-st",
+          "quelle": "albert-2025-ertragstafeln-praxistest",
+          "status": "belegt",
+          "guete": "C",
+          "alternativen": [
+            "zuwachskorrektur-klima-fichte-ni",
+            "zuwachskorrektur-klima-fichte-sh"
+          ],
+          "hinweis": "Kein Thüringer Wert. Sachsen-Anhalt gewählt, weil Klima und Mittelgebirgsanteil (Harz) Thüringen am nächsten kommen."
+        },
+        {
+          "schluessel": "zuwachskorrektur_klima_buche",
+          "wert": 0.65,
+          "einheit": "Faktor",
+          "bezugsjahr": 2025,
+          "kennzahl": "zuwachskorrektur-klima-buche-st",
+          "quelle": "albert-2025-ertragstafeln-praxistest",
+          "status": "belegt",
+          "guete": "C",
+          "alternativen": [
+            "zuwachskorrektur-klima-buche-he",
+            "zuwachskorrektur-klima-buche-ni",
+            "zuwachskorrektur-klima-buche-spanne-nwfva"
+          ],
+          "hinweis": "Wie Fichte: Sachsen-Anhalt als nächstes Ersatzland."
+        },
+        {
+          "schluessel": "zuwachskorrektur_klima_kiefer",
+          "wert": 0.84,
+          "einheit": "Faktor",
+          "bezugsjahr": 2025,
+          "kennzahl": "zuwachskorrektur-klima-kiefer-st",
+          "quelle": "albert-2025-ertragstafeln-praxistest",
+          "status": "belegt",
+          "guete": "C",
+          "alternativen": [
+            "zuwachskorrektur-klima-kiefer-ni"
+          ],
+          "hinweis": "Ersatzwert Sachsen-Anhalt."
+        },
+        {
+          "schluessel": "bestockungsgrad_umrechnung_schober_nwfva",
+          "wert": 1.17,
+          "einheit": "Faktor",
+          "bezugsjahr": 2025,
+          "kennzahl": "bestockungsgrad-umrechnung-schober-albert",
+          "quelle": "albert-2025-ertragstafeln-praxistest",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Nur beim Vergleich mit alten Tafeln nötig."
+        },
+        {
+          "schluessel": "umtriebszeit_buche_altersklassenwald",
+          "spanne": [
+            120,
+            160
+          ],
+          "einheit": "Jahre",
+          "bezugsjahr": 2018,
+          "kennzahl": "waldbau-umtriebszeit-buche-akl-hainich",
+          "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "waldbau-umtriebszeit-buche-modell-by"
+          ],
+          "hinweis": "Thüringer Wert (Hainich)."
+        },
+        {
+          "schluessel": "umtriebszeit_fichte",
+          "wert": 90,
+          "einheit": "Jahre",
+          "bezugsjahr": 2020,
+          "kennzahl": "waldbau-umtriebszeit-fichte-modell-by",
+          "quelle": "lwf-2020-rechengrundlagen-baumarten",
+          "status": "schaetzung",
+          "guete": "C",
+          "alternativen": [
+            "waldbau-umtriebszeit-fichte-kurzumtrieb-modell-by",
+            "waldbau-umtriebszeit-fichte-kalamitaet-modell-by"
+          ],
+          "hinweis": "Kein Thüringer Wert; bayerische Modellannahme. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "umtriebszeit_eiche",
+          "wert": 140,
+          "einheit": "Jahre",
+          "bezugsjahr": 2020,
+          "kennzahl": "waldbau-umtriebszeit-eiche-modell-by",
+          "quelle": "lwf-2020-rechengrundlagen-baumarten",
+          "status": "schaetzung",
+          "guete": "C",
+          "alternativen": [],
+          "hinweis": "Bayerische Modellannahme. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "umtriebszeit_douglasie",
+          "wert": 90,
+          "einheit": "Jahre",
+          "bezugsjahr": 2020,
+          "kennzahl": "waldbau-umtriebszeit-douglasie-modell-by",
+          "quelle": "lwf-2020-rechengrundlagen-baumarten",
+          "status": "schaetzung",
+          "guete": "C",
+          "alternativen": [],
+          "hinweis": "Bayerische Modellannahme. Am Original geprüft (2026-12-19): Zahl gefunden."
+        }
+      ]
+    },
+    "3_baumartenwahl": {
+      "titel": "Baumartenwahl (Tabellenwerk Thüringen)",
+      "parameter": [
+        {
+          "schluessel": "klimabereich_vegetationszeit_stufe2",
+          "spanne": [
+            110,
+            140
+          ],
+          "einheit": "Tage/Jahr",
+          "bezugsjahr": null,
+          "kennzahl": "baw-kb24-vegetationszeit",
+          "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Erste Ziffer 2 des Klimabereichs: 110–140 Tage über 10 °C. Stufe 1 unter 110, Stufe 5 über 190 Tage (Eintrag Baumartenwahl)."
+        },
+        {
+          "schluessel": "klimabereich_vegetationszeit_stufe3",
+          "spanne": [
+            140,
+            165
+          ],
+          "einheit": "Tage/Jahr",
+          "bezugsjahr": null,
+          "kennzahl": "baw-kb32-vegetationszeit",
+          "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Erste Ziffer 3: 140–165 Tage."
+        },
+        {
+          "schluessel": "klimabereich_vegetationszeit_stufe4",
+          "spanne": [
+            165,
+            190
+          ],
+          "einheit": "Tage/Jahr",
+          "bezugsjahr": null,
+          "kennzahl": "baw-kb42-vegetationszeit",
+          "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Erste Ziffer 4: 165–190 Tage."
+        },
+        {
+          "schluessel": "klimabereich_wasserbilanz_stufe2",
+          "spanne": [
+            -25,
+            -12.5
+          ],
+          "einheit": "mm je Vegetationszeitmonat",
+          "bezugsjahr": null,
+          "kennzahl": "baw-kb32-wasserbilanz",
+          "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Zweite Ziffer 2: KWB −25 bis −12,5 mm je Vegetationszeitmonat. Stufe 1 unter −25."
+        },
+        {
+          "schluessel": "klimabereich_wasserbilanz_stufe3",
+          "spanne": [
+            -12.5,
+            0
+          ],
+          "einheit": "mm je Vegetationszeitmonat",
+          "bezugsjahr": null,
+          "kennzahl": "baw-kb33-wasserbilanz",
+          "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Zweite Ziffer 3: −12,5 bis 0."
+        },
+        {
+          "schluessel": "klimabereich_wasserbilanz_stufe4",
+          "spanne": [
+            0,
+            12.5
+          ],
+          "einheit": "mm je Vegetationszeitmonat",
+          "bezugsjahr": null,
+          "kennzahl": "baw-kb24-wasserbilanz",
+          "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Zweite Ziffer 4: 0 bis 12,5."
+        },
+        {
+          "schluessel": "klimabereich_wasserbilanz_stufe5",
+          "spanne": [
+            12.5,
+            25
+          ],
+          "einheit": "mm je Vegetationszeitmonat",
+          "bezugsjahr": null,
+          "kennzahl": "baw-kb25-wasserbilanz",
+          "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Zweite Ziffer 5: 12,5 bis 25."
+        },
+        {
+          "schluessel": "klimabereich_wasserbilanz_stufe6_untergrenze",
+          "wert": 25,
+          "einheit": "mm je Vegetationszeitmonat",
+          "bezugsjahr": null,
+          "kennzahl": "baw-kb26-wasserbilanz-untergrenze",
+          "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Zweite Ziffer 6: über 25."
+        },
+        {
+          "schluessel": "klimabereiche_anzahl_2041_2070",
+          "wert": 7,
+          "einheit": "Anzahl",
+          "bezugsjahr": 2055,
+          "kennzahl": "baw-kb-anzahl-2041-2070",
+          "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "baw-kb-anzahl-1971-2000"
+          ],
+          "hinweis": "Bereiche 25, 32, 33, 34, 35, 42, 43."
+        },
+        {
+          "schluessel": "zuordnungseinheiten_anzahl",
+          "wert": 261,
+          "einheit": "Anzahl",
+          "bezugsjahr": 2015,
+          "kennzahl": "baw-tw-zuordnungseinheiten",
+          "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Zuordnung nicht abgeschrieben; die Simulation liest sie aus dem Tabellenwerk."
+        },
+        {
+          "schluessel": "zuordnung_mindestflaechenanteil",
+          "wert": 1,
+          "einheit": "%",
+          "bezugsjahr": 2015,
+          "kennzahl": "baw-tw-mindestflaechenanteil",
+          "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "anteil_fichte_hauptbaumart_kb34",
+          "wert": 0.41,
+          "einheit": "Anteil",
+          "bezugsjahr": 2015,
+          "kennzahl": "baw-anteil-hba-fi-kb34",
+          "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "baw-anteil-hba-fi-kb33",
+            "baw-anteil-hba-fi-kb42"
+          ],
+          "hinweis": "Fichte bleibt nur im frischen Klimabereich 34 in größerem Umfang Hauptbaumart."
+        },
+        {
+          "schluessel": "anteil_buche_hauptbaumart_kb33",
+          "wert": 0.9,
+          "einheit": "Anteil",
+          "bezugsjahr": 2015,
+          "kennzahl": "baw-anteil-hba-bu-kb33",
+          "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "baw-anteil-hba-bu-kb34",
+            "baw-anteil-hba-bu-kb42"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "anteil_eiche_hauptbaumart_kb32",
+          "wert": 1.0,
+          "einheit": "Anteil",
+          "bezugsjahr": 2015,
+          "kennzahl": "baw-anteil-hba-ei-kb32",
+          "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "baw-anteil-hba-ei-kb33"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "mindestanteil_misch_nebenbaumarten",
+          "wert": 20,
+          "einheit": "%",
+          "bezugsjahr": 2015,
+          "kennzahl": "wbvth-misch-nebenbaumarten-min",
+          "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "foerderung-th-mindestanteil-laubholz"
+          ],
+          "hinweis": "DO Waldbau (Staatswald). Für Privatwald nur über die Förderung bindend. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "hoechstanteil_hauptbaumart",
+          "wert": 80,
+          "einheit": "%",
+          "bezugsjahr": 2015,
+          "kennzahl": "wbvth-hauptbaumart-max",
+          "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "foerderung-th-max-anteil-je-baumart"
+          ],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "foerderung_mindestanteil_laubholz",
+          "wert": 40,
+          "einheit": "Prozent",
+          "bezugsjahr": 2025,
+          "kennzahl": "foerderung-th-mindestanteil-laubholz",
+          "quelle": "tmuenf-2025-frl-forst",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Bedingung für geförderte Kulturen. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "foerderung_hoechstanteil_je_baumart",
+          "wert": 75,
+          "einheit": "Prozent",
+          "bezugsjahr": 2025,
+          "kennzahl": "foerderung-th-max-anteil-je-baumart",
+          "quelle": "tmuenf-2025-frl-forst",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Auf Flächen über 1 ha. Am Original geprüft (2026-12-19): Zahl gefunden."
+        }
+      ]
+    },
+    "4_waldbau": {
+      "titel": "Waldbauliche Eingriffe",
+      "parameter": [
+        {
+          "schluessel": "z_baeume_nadelholz",
+          "spanne": [
+            60,
+            100
+          ],
+          "einheit": "Stück/ha",
+          "bezugsjahr": 2015,
+          "kennzahl": "wbvth-zbaum-nadelholz",
+          "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "wbvth-fe2012-zbaum-buche",
+            "waldbau-z-baum-zahl-fichte-he"
+          ],
+          "hinweis": "DO Waldbau 2015. Widerspruch zu älteren Vorgaben, siehe Nachrecherche 2.3. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "z_baeume_laubholz",
+          "spanne": [
+            40,
+            80
+          ],
+          "einheit": "Stück/ha",
+          "bezugsjahr": 2015,
+          "kennzahl": "wbvth-zbaum-laubholz",
+          "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "wbvth-fe2012-zbaum-buche"
+          ],
+          "hinweis": "Obergrenze darf nicht überschritten werden. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "z_baeume_beginn_astfreie_laenge_laubholz",
+          "spanne": [
+            6,
+            10
+          ],
+          "einheit": "m",
+          "bezugsjahr": 2015,
+          "kennzahl": "wbvth-zbaum-beginn-laubholz-astfrei",
+          "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "kronenprozent_min_fichte_tanne_douglasie",
+          "wert": 50,
+          "einheit": "%",
+          "bezugsjahr": 2015,
+          "kennzahl": "wbvth-kronenprozent-fi-ta-dgl-min",
+          "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "waldbau-fichte-kronenprozent-min-he"
+          ],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "kronenprozent_min_kiefer_laerche",
+          "wert": 35,
+          "einheit": "%",
+          "bezugsjahr": 2015,
+          "kennzahl": "wbvth-kronenprozent-ki-lae-min",
+          "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "eingriffsstaerke_fichte_regel",
+          "spanne": [
+            50,
+            60
+          ],
+          "einheit": "fm/ha je Eingriff",
+          "bezugsjahr": 2017,
+          "kennzahl": "waldbau-eingriff-fichte-regel-th",
+          "quelle": "arenhoevel-2017-fichte-thueringen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "eingriffsstaerke-regel-th",
+            "wbvth-fe2012-eingriff"
+          ],
+          "hinweis": "Nach Kyrill. Ältere Forsteinrichtungsgrundsätze 80–100 Vfm/ha (Schätzung)."
+        },
+        {
+          "schluessel": "eingriffsstaerke_fichte_max",
+          "wert": 90,
+          "einheit": "fm/ha je Eingriff",
+          "bezugsjahr": 2017,
+          "kennzahl": "waldbau-eingriff-fichte-max-th",
+          "quelle": "arenhoevel-2017-fichte-thueringen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "eingriffsstaerke-max-th"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "eingriffe_je_jahrzehnt_geschaedigt",
+          "spanne": [
+            2,
+            3
+          ],
+          "einheit": "Eingriffe/10 Jahre",
+          "bezugsjahr": 2015,
+          "kennzahl": "wbvth-turnus-geschaedigt",
+          "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "waldbau-eingriffe-auslese-je-jahrzehnt-he"
+          ],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "eingriffsintervall_forsteinrichtung",
+          "spanne": [
+            5,
+            7
+          ],
+          "einheit": "Jahre",
+          "bezugsjahr": 2012,
+          "kennzahl": "wbvth-fe2012-intervall",
+          "quelle": "mund-2015-klimaschutz-wald-holz-thueringen",
+          "status": "schaetzung",
+          "guete": "C",
+          "alternativen": [],
+          "hinweis": "Schätzung aus den Forsteinrichtungsgrundsätzen 2012."
+        },
+        {
+          "schluessel": "zielstaerke_fichte",
+          "wert": 45,
+          "einheit": "cm BHD",
+          "bezugsjahr": 2024,
+          "kennzahl": "zielstaerke-nwfva-fichte",
+          "quelle": "albert-2024-ertragstafeln-nwfva",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "NW-FVA 2024, I. Ertragsklasse; II. Ertragsklasse ebenfalls 45 cm, III. 40 cm. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "zielstaerke_buche",
+          "wert": 60,
+          "einheit": "cm BHD",
+          "bezugsjahr": 2024,
+          "kennzahl": "zielstaerke-nwfva-buche",
+          "quelle": "albert-2024-ertragstafeln-nwfva",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "zieldurchmesser-buche-plenter-th"
+          ],
+          "hinweis": "I. Ertragsklasse. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "zielstaerke_eiche",
+          "wert": 70,
+          "einheit": "cm BHD",
+          "bezugsjahr": 2024,
+          "kennzahl": "zielstaerke-nwfva-eiche",
+          "quelle": "albert-2024-ertragstafeln-nwfva",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "zielstaerke_douglasie",
+          "wert": 65,
+          "einheit": "cm BHD",
+          "bezugsjahr": 2024,
+          "kennzahl": "zielstaerke-nwfva-douglasie",
+          "quelle": "albert-2024-ertragstafeln-nwfva",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "wuchsklasse_jungwuchs_hoehe_max",
+          "wert": 2,
+          "einheit": "m",
+          "bezugsjahr": 2015,
+          "kennzahl": "wbvth-wuchsklasse-jungwuchs-hoehe-max",
+          "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "wuchsklasse_stangenholz_bhd",
+          "spanne": [
+            7.0,
+            14.9
+          ],
+          "einheit": "cm",
+          "bezugsjahr": 2015,
+          "kennzahl": "wbvth-wuchsklasse-3a-bhd",
+          "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "wuchsklasse_schwaches_baumholz_bhd",
+          "spanne": [
+            15.0,
+            34.9
+          ],
+          "einheit": "cm",
+          "bezugsjahr": 2015,
+          "kennzahl": "wbvth-wuchsklasse-3b-bhd",
+          "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "wuchsklasse_mittleres_baumholz_bhd",
+          "spanne": [
+            35.0,
+            49.9
+          ],
+          "einheit": "cm",
+          "bezugsjahr": 2015,
+          "kennzahl": "wbvth-wuchsklasse-3c-bhd",
+          "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "wuchsklasse_starkes_baumholz_bhd_min",
+          "wert": 50.0,
+          "einheit": "cm",
+          "bezugsjahr": 2015,
+          "kennzahl": "wbvth-wuchsklasse-3d-bhd-min",
+          "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "pflanzenzahl_fichte",
+          "wert": 2500,
+          "einheit": "Stück/ha Bestandesfläche",
+          "bezugsjahr": 2017,
+          "kennzahl": "wbvth-pflanz-fichte",
+          "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "wbvth-frl2025-fichte",
+            "schneebruch-pflanzzahl-fichte-mittel"
+          ],
+          "hinweis": "DO Waldbau Anlage 8 (Staatswald). Förderrichtlinie 2025: 2.500–3.500 je ha Arbeitsfläche. Original geladen, Zahl dort nicht als Text gefunden (Grafik oder in der frei erreichbaren Fassung fehlende Anlage); nicht als geprüft gewertet."
+        },
+        {
+          "schluessel": "pflanzenzahl_buche_voranbau",
+          "spanne": [
+            7000,
+            8000
+          ],
+          "einheit": "Stück/ha Bestandesfläche",
+          "bezugsjahr": 2017,
+          "kennzahl": "wbvth-pflanz-buche-voranbau",
+          "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "wbvth-frl2025-buche-voranbau"
+          ],
+          "hinweis": "Original geladen, Zahl dort nicht als Text gefunden (Grafik oder in der frei erreichbaren Fassung fehlende Anlage); nicht als geprüft gewertet."
+        },
+        {
+          "schluessel": "pflanzenzahl_eiche",
+          "wert": 8000,
+          "einheit": "Stück/ha Bestandesfläche",
+          "bezugsjahr": 2017,
+          "kennzahl": "wbvth-pflanz-eiche",
+          "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "wbvth-frl2025-eiche"
+          ],
+          "hinweis": "Original geladen, Zahl dort nicht als Text gefunden (Grafik oder in der frei erreichbaren Fassung fehlende Anlage); nicht als geprüft gewertet."
+        },
+        {
+          "schluessel": "pflanzenzahl_douglasie_laerche",
+          "spanne": [
+            1500,
+            2000
+          ],
+          "einheit": "Stück/ha Bestandesfläche",
+          "bezugsjahr": 2017,
+          "kennzahl": "wbvth-pflanz-laerche-douglasie",
+          "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "wbvth-frl2025-dgl-lae-tanne"
+          ],
+          "hinweis": "Original geladen, Zahl dort nicht als Text gefunden (Grafik oder in der frei erreichbaren Fassung fehlende Anlage); nicht als geprüft gewertet."
+        },
+        {
+          "schluessel": "pflanzenzahl_tanne",
+          "wert": 2000,
+          "einheit": "Stück/ha Bestandesfläche",
+          "bezugsjahr": 2017,
+          "kennzahl": "wbvth-pflanz-tanne",
+          "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "wbvth-frl2025-dgl-lae-tanne"
+          ],
+          "hinweis": "Original geladen, Zahl dort nicht als Text gefunden (Grafik oder in der frei erreichbaren Fassung fehlende Anlage); nicht als geprüft gewertet."
+        },
+        {
+          "schluessel": "pflanzenzahl_edellaubholz",
+          "wert": 2700,
+          "einheit": "Stück/ha Bestandesfläche",
+          "bezugsjahr": 2017,
+          "kennzahl": "wbvth-pflanz-edellaubholz",
+          "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "wbvth-frl2025-edellaubholz"
+          ],
+          "hinweis": "Original geladen, Zahl dort nicht als Text gefunden (Grafik oder in der frei erreichbaren Fassung fehlende Anlage); nicht als geprüft gewertet."
+        },
+        {
+          "schluessel": "pflanzenzahl_ergaenzung_naturverjuengung",
+          "spanne": [
+            100,
+            400
+          ],
+          "einheit": "Stück/ha Bestandesfläche",
+          "bezugsjahr": 2017,
+          "kennzahl": "wbvth-pflanz-ergaenzung-nv",
+          "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Original geladen, Zahl dort nicht als Text gefunden (Grafik oder in der frei erreichbaren Fassung fehlende Anlage); nicht als geprüft gewertet."
+        },
+        {
+          "schluessel": "fichten_naturverjuengung_hoechststammzahl",
+          "wert": 1800,
+          "einheit": "Stück/ha",
+          "bezugsjahr": 2015,
+          "kennzahl": "wbvth-fichten-nv-hoechststammzahl",
+          "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "waldbau-fichten-nv-hoechststammzahl-th"
+          ],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "wiederaufforstung_frist",
+          "wert": 6,
+          "einheit": "Jahre",
+          "bezugsjahr": 2026,
+          "kennzahl": "recht-wald-wiederaufforstung-frist-th",
+          "quelle": "thuerwaldg-2026-amtlich",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "wbvth-wiederbewaldung-frist",
+            "kauf-wiederaufforstungsfrist-th",
+            "waldbau-wiederbewaldungsfrist-th"
+          ],
+          "hinweis": "Gesetzliche Frist (ThürWaldG). Im Staatswald gilt intern 3 Jahre."
+        },
+        {
+          "schluessel": "verlichtung_schwelle",
+          "wert": 40,
+          "einheit": "% des standörtlich möglichen Holzvorrats",
+          "bezugsjahr": 2026,
+          "kennzahl": "recht-wald-verlichtung-schwelle-th",
+          "quelle": "thuerwaldg-2026-amtlich",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Unterhalb dieses Anteils am standörtlich möglichen Vorrat gilt eine Fläche als stark verlichtet."
+        },
+        {
+          "schluessel": "kahlschlag_vorratsgrenze",
+          "wert": 40,
+          "einheit": "% des Ertragstafelvorrats",
+          "bezugsjahr": 2026,
+          "kennzahl": "recht-wald-kahlschlag-vorratsgrenze-th",
+          "quelle": "thuerwaldg-2026-amtlich",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "waldbau-kahlschlag-vorratsgrenze-th"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "kahlschlag_flaechengrenze",
+          "wert": 0,
+          "einheit": "ha (keine Untergrenze im Gesetz)",
+          "bezugsjahr": 2026,
+          "kennzahl": "recht-wald-kahlschlag-flaechengrenze-th",
+          "quelle": "thuerwaldg-2026-amtlich",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Keine Bagatellgrenze: jeder Kahlschlag ist genehmigungspflichtig."
+        },
+        {
+          "schluessel": "kahlschlag_genehmigung_geltung",
+          "wert": 2,
+          "einheit": "Jahre",
+          "bezugsjahr": 2026,
+          "kennzahl": "recht-wald-kahlschlag-genehmigung-geltung-th",
+          "quelle": "thuerwaldg-2026-amtlich",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "waldbau-kahlschlag-genehmigung-gueltigkeit-th"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "kahlschlag_entscheidungsfrist",
+          "wert": 1,
+          "einheit": "Monat",
+          "bezugsjahr": 2026,
+          "kennzahl": "recht-wald-kahlschlag-entscheidungsfrist-th",
+          "quelle": "thuerwaldg-2026-amtlich",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "waldbau-kahlschlag-entscheidungsfrist-th"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "abtrieb_mindestalter_nadelholz",
+          "wert": 50,
+          "einheit": "Jahre",
+          "bezugsjahr": 2026,
+          "kennzahl": "recht-wald-mindestalter-nadelholz-th",
+          "quelle": "thuerwaldg-2026-amtlich",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "waldbau-mindestalter-abtrieb-nadelholz-th"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "abtrieb_mindestalter_laubholz",
+          "wert": 80,
+          "einheit": "Jahre",
+          "bezugsjahr": 2026,
+          "kennzahl": "recht-wald-mindestalter-laubholz-th",
+          "quelle": "thuerwaldg-2026-amtlich",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "waldbau-mindestalter-abtrieb-laubholz-th"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "rueckegassenabstand_foerderung",
+          "wert": 40,
+          "einheit": "m",
+          "bezugsjahr": 2026,
+          "kennzahl": "rth-waldg-foerderung-rueckegassenabstand",
+          "quelle": "thuerwaldg-2026-amtlich",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "kwm-rueckegassenabstand-min",
+            "waldbau-rueckegassen-abstand-min-he"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "plenter_buche_zielvorrat_zd65_ekb",
+          "wert": 323,
+          "einheit": "m³/ha (Derbholz mit Rinde, ab 7 cm BHD)",
+          "bezugsjahr": 2018,
+          "kennzahl": "zielvorrat-buchenplenterwald-zd65-ekb-th",
+          "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "zielvorrat-buchenplenterwald-zd65-eka-th",
+            "zielvorrat-buchenplenterwald-zd70-ekb-th",
+            "zielvorrat-buchenplenterwald-hainich-praxis",
+            "wbvth-forstbw-bu-lb-gleichgewichtsvorrat"
+          ],
+          "hinweis": "Gleichgewichtsvorrat Buchenplenterwald, Zieldurchmesser 65 cm, mittlere Ertragsklasse."
+        },
+        {
+          "schluessel": "plenter_buche_grundflaeche_ziel",
+          "spanne": [
+            23.3,
+            24.3
+          ],
+          "einheit": "m²/ha",
+          "bezugsjahr": 2018,
+          "kennzahl": "grundflaeche-buchenplenterwald-ziel-th",
+          "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "plenter_buche_stammzahl_zd65",
+          "wert": 409,
+          "einheit": "Stämme/ha",
+          "bezugsjahr": 2018,
+          "kennzahl": "stammzahl-buchenplenterwald-zd65-gesamt-th",
+          "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "stammzahl-buchenplenterwald-zd70-gesamt-th"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "plenter_buche_stammzahlkurve_a_zd65",
+          "wert": 473.91,
+          "einheit": "dimensionslos (N in Stämme/ha je Durchmesserklasse, BHD in cm)",
+          "bezugsjahr": 2018,
+          "kennzahl": "stammzahlkurve-parameter-a-zd65-th",
+          "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "stammzahlkurve-parameter-a-zd70-th"
+          ],
+          "hinweis": "N = a · BHD^(−4/3)."
+        },
+        {
+          "schluessel": "plenter_buche_zuwachs",
+          "wert": 7.2,
+          "spanne": [
+            6.7,
+            7.7
+          ],
+          "einheit": "m³/ha/Jahr",
+          "bezugsjahr": 2018,
+          "kennzahl": "zuwachs-buchenplenterwald-modell-th",
+          "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "zuwachs-buchenplenterwald-hainich-th",
+            "zuwachs-buchenplenterwald-keula-th"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "plenter_buche_eingriffsturnus",
+          "wert": 5,
+          "einheit": "Jahre",
+          "bezugsjahr": 2018,
+          "kennzahl": "eingriffsturnus-buchenplenterwald-hainich",
+          "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "plenter_buche_eingriffsmenge",
+          "wert": 50,
+          "einheit": "m³/ha",
+          "bezugsjahr": 2018,
+          "kennzahl": "eingriffsmenge-buchenplenterwald-hainich",
+          "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "plenter_buche_zieldurchmesser",
+          "spanne": [
+            65,
+            70
+          ],
+          "einheit": "cm BHD",
+          "bezugsjahr": 2018,
+          "kennzahl": "zieldurchmesser-buche-plenter-th",
+          "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "wbvth-bu-plenter-zieldurchmesser-hainich"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "plenter_buche_einwuchs_bedarf",
+          "wert": 60,
+          "einheit": "Bäume/ha/Jahr",
+          "bezugsjahr": 2018,
+          "kennzahl": "einwuchs-bedarf-buchenplenterwald-th",
+          "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        }
+      ]
+    },
+    "5_ernte_erloes": {
+      "titel": "Holzernte und Erlöse",
+      "parameter": [
+        {
+          "schluessel": "staerkeklasse_1a",
+          "spanne": [
+            10,
+            14
+          ],
+          "einheit": "cm",
+          "bezugsjahr": 2023,
+          "kennzahl": "rvr-staerkeklasse-1a",
+          "quelle": "dfwr-dhwr-2023-rvr",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "RVR; weitere Klassen in rvr-staerkeklasse-*."
+        },
+        {
+          "schluessel": "staerkeklasse_2b",
+          "spanne": [
+            25,
+            29
+          ],
+          "einheit": "cm",
+          "bezugsjahr": 2023,
+          "kennzahl": "rvr-staerkeklasse-2b",
+          "quelle": "dfwr-dhwr-2023-rvr",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "staerkeklasse_4",
+          "spanne": [
+            40,
+            49
+          ],
+          "einheit": "cm",
+          "bezugsjahr": 2023,
+          "kennzahl": "rvr-staerkeklasse-4",
+          "quelle": "dfwr-dhwr-2023-rvr",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "staerkeklasse_6",
+          "spanne": [
+            60,
+            69
+          ],
+          "einheit": "cm",
+          "bezugsjahr": 2023,
+          "kennzahl": "rvr-staerkeklasse-6",
+          "quelle": "dfwr-dhwr-2023-rvr",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "raummeter_festmeter_nadel_1m",
+          "wert": 0.67,
+          "einheit": "Fm o. R. je Rm m. R.",
+          "bezugsjahr": 2016,
+          "kennzahl": "avzb-rm-fm-nadel-1m",
+          "quelle": "thueringenforst-2016-avzb-holz",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "rvr-raummeter-mr-1m"
+          ],
+          "hinweis": "Thüringer Verkaufsbedingungen (AVZB)."
+        },
+        {
+          "schluessel": "raummeter_festmeter_laub_1m",
+          "wert": 0.65,
+          "einheit": "Fm o. R. je Rm m. R.",
+          "bezugsjahr": 2016,
+          "kennzahl": "avzb-rm-fm-laub-1m",
+          "quelle": "thueringenforst-2016-avzb-holz",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "holzerloes_mittel_staatswald_th",
+          "wert": 64.14,
+          "einheit": "€/Fm",
+          "bezugsjahr": 2024,
+          "kennzahl": "th-holzerloes-staatswald-2024",
+          "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "th-holzerloes-staatswald-2023",
+            "th-holzerloes-staatswald-2022"
+          ],
+          "hinweis": "Thüringer Kalibrierwert: mittlerer Erlös über alle Sortimente. Sortimentspreise unten aus Sachsen-Anhalt sind auf dieses Niveau zu skalieren. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "holzpreis_fichte_b_2b",
+          "wert": 95,
+          "einheit": "€/Fm o. R.",
+          "bezugsjahr": 2024,
+          "kennzahl": "holzpreis-st-fichte-b-2b-2022-2024",
+          "quelle": "lzw-st-2025-holzpreisstatistik",
+          "status": "belegt",
+          "guete": "C",
+          "alternativen": [
+            "pefc15-stammholz-fichte-2013",
+            "holzpreis-st-fichte-b-2b-2016-2019"
+          ],
+          "hinweis": "Ersatz Sachsen-Anhalt (Mittel 2022–2024). Thüringer Sortimentspreise gibt es nur für 2013 (PEFC-Bericht 2015). Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "holzpreis_fichte_b_1b",
+          "wert": 77,
+          "einheit": "€/Fm o. R.",
+          "bezugsjahr": 2024,
+          "kennzahl": "holzpreis-st-fichte-b-1b-2022-2024",
+          "quelle": "lzw-st-2025-holzpreisstatistik",
+          "status": "belegt",
+          "guete": "C",
+          "alternativen": [],
+          "hinweis": "Ersatz Sachsen-Anhalt. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "holzpreis_fichte_b_3a",
+          "wert": 95,
+          "einheit": "€/Fm o. R.",
+          "bezugsjahr": 2024,
+          "kennzahl": "holzpreis-st-fichte-b-3a-2022-2024",
+          "quelle": "lzw-st-2025-holzpreisstatistik",
+          "status": "belegt",
+          "guete": "C",
+          "alternativen": [],
+          "hinweis": "Ersatz Sachsen-Anhalt. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "holzpreis_fichte_c_2b",
+          "wert": 81,
+          "einheit": "€/Fm o. R.",
+          "bezugsjahr": 2024,
+          "kennzahl": "holzpreis-st-fichte-c-2b-2022-2024",
+          "quelle": "lzw-st-2025-holzpreisstatistik",
+          "status": "belegt",
+          "guete": "C",
+          "alternativen": [],
+          "hinweis": "Ersatz Sachsen-Anhalt. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "holzpreis_fichte_industrieholz",
+          "wert": 44.73,
+          "einheit": "€/Fm o. R.",
+          "bezugsjahr": 2024,
+          "kennzahl": "holzpreis-st-fichte-is-2022-2024",
+          "quelle": "lzw-st-2025-holzpreisstatistik",
+          "status": "belegt",
+          "guete": "C",
+          "alternativen": [],
+          "hinweis": "Ersatz Sachsen-Anhalt. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "holzpreis_fichte_energieholz",
+          "wert": 20.64,
+          "einheit": "€/Fm o. R.",
+          "bezugsjahr": 2024,
+          "kennzahl": "holzpreis-st-fichte-energieholz-2022-2024",
+          "quelle": "lzw-st-2025-holzpreisstatistik",
+          "status": "belegt",
+          "guete": "C",
+          "alternativen": [],
+          "hinweis": "Ersatz Sachsen-Anhalt. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "holzpreis_buche_b_4",
+          "wert": 100,
+          "einheit": "€/Fm o. R.",
+          "bezugsjahr": 2024,
+          "kennzahl": "holzpreis-st-buche-b-4-2022-2024",
+          "quelle": "lzw-st-2025-holzpreisstatistik",
+          "status": "belegt",
+          "guete": "C",
+          "alternativen": [
+            "pefc15-stammholz-buche-2013"
+          ],
+          "hinweis": "Ersatz Sachsen-Anhalt. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "holzpreis_buche_c_4",
+          "wert": 88,
+          "einheit": "€/Fm o. R.",
+          "bezugsjahr": 2024,
+          "kennzahl": "holzpreis-st-buche-c-4-2022-2024",
+          "quelle": "lzw-st-2025-holzpreisstatistik",
+          "status": "belegt",
+          "guete": "C",
+          "alternativen": [],
+          "hinweis": "Ersatz Sachsen-Anhalt. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "holzpreis_buche_industrieholz",
+          "wert": 66.93,
+          "einheit": "€/Fm o. R.",
+          "bezugsjahr": 2024,
+          "kennzahl": "holzpreis-st-buche-is-2022-2024",
+          "quelle": "lzw-st-2025-holzpreisstatistik",
+          "status": "belegt",
+          "guete": "C",
+          "alternativen": [],
+          "hinweis": "Ersatz Sachsen-Anhalt. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "holzpreis_buche_energieholz",
+          "wert": 55.41,
+          "einheit": "€/Fm o. R.",
+          "bezugsjahr": 2024,
+          "kennzahl": "holzpreis-st-buche-energieholz-2022-2024",
+          "quelle": "lzw-st-2025-holzpreisstatistik",
+          "status": "belegt",
+          "guete": "C",
+          "alternativen": [],
+          "hinweis": "Ersatz Sachsen-Anhalt. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "holzpreis_eiche_b_4",
+          "wert": 318,
+          "einheit": "€/Fm o. R.",
+          "bezugsjahr": 2024,
+          "kennzahl": "holzpreis-st-eiche-b-4-2022-2024",
+          "quelle": "lzw-st-2025-holzpreisstatistik",
+          "status": "belegt",
+          "guete": "C",
+          "alternativen": [
+            "pefc15-stammholz-eiche-2013"
+          ],
+          "hinweis": "Ersatz Sachsen-Anhalt. Spaltenkopf im Original nennt für Eiche 2021–2023 (Nachrecherche 2.1). Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "holzpreis_kiefer_b_2b",
+          "wert": 76,
+          "einheit": "€/Fm o. R.",
+          "bezugsjahr": 2024,
+          "kennzahl": "holzpreis-st-kiefer-b-2b-2022-2024",
+          "quelle": "lzw-st-2025-holzpreisstatistik",
+          "status": "belegt",
+          "guete": "C",
+          "alternativen": [
+            "pefc15-stammholz-kiefer-2013"
+          ],
+          "hinweis": "Ersatz Sachsen-Anhalt. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "holzpreis_douglasie_b_2b",
+          "wert": 94,
+          "einheit": "€/Fm o. R.",
+          "bezugsjahr": 2024,
+          "kennzahl": "holzpreis-st-douglasie-b-2b-2022-2024",
+          "quelle": "lzw-st-2025-holzpreisstatistik",
+          "status": "belegt",
+          "guete": "C",
+          "alternativen": [],
+          "hinweis": "Ersatz Sachsen-Anhalt. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "holzpreisindex_rohholz_2025",
+          "wert": 115.0,
+          "einheit": "Index 2015=100",
+          "bezugsjahr": 2025,
+          "kennzahl": "holzpreisindex-rohholz-2025",
+          "quelle": "destatis-2026-erzeugerpreise-holz",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "holzpreisindex-rohholz-2024",
+            "holzpreisindex-rohholz-2026-10"
+          ],
+          "hinweis": "Bund; für Jahresschwankung und Fortschreibung."
+        },
+        {
+          "schluessel": "holzpreisindex_fichte_b_2025",
+          "wert": 111.8,
+          "einheit": "Index 2015=100",
+          "bezugsjahr": 2025,
+          "kennzahl": "holzpreisindex-fichte-b-2025",
+          "quelle": "bmleh-2026-holzmarktbericht-2025",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "holzpreisindex_buche_b_2025",
+          "wert": 117.4,
+          "einheit": "Index 2015=100",
+          "bezugsjahr": 2025,
+          "kennzahl": "holzpreisindex-buche-b-2025",
+          "quelle": "bmleh-2026-holzmarktbericht-2025",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "erntekosten_mittel_staatswald_th",
+          "wert": 27.68,
+          "einheit": "€/Fm",
+          "bezugsjahr": 2024,
+          "kennzahl": "th-erntekosten-staatswald-2024",
+          "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "th-erntekosten-staatswald-2023",
+            "th-erntekosten-staatswald-2016",
+            "th-erntekosten-staatswald-2018"
+          ],
+          "hinweis": "Thüringer Mittel über alle Verfahren und Sortimente; Spanne 2014–2024 25,51–29,24 €/Fm. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "erntekosten_harvester",
+          "wert": 15,
+          "einheit": "€/Fm",
+          "bezugsjahr": 2025,
+          "kennzahl": "erntekosten-fva-harvester-mittelblock",
+          "quelle": "fva-2025-bewertungsmatrix-holzernte",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "erntekosten-fva-koenigsbronner-harvester",
+            "erntekosten-fva-harvester-mit-vorruecken"
+          ],
+          "hinweis": "FVA-Bewertungsmatrix, kein Thüringer Wert. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "erntekosten_motormanuell_nadelholz",
+          "wert": 21,
+          "einheit": "€/Fm",
+          "bezugsjahr": 2025,
+          "kennzahl": "erntekosten-fva-motormanuell-nadelholz",
+          "quelle": "fva-2025-bewertungsmatrix-holzernte",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "erntekosten_motormanuell_laubholz",
+          "wert": 20,
+          "einheit": "€/Fm",
+          "bezugsjahr": 2025,
+          "kennzahl": "erntekosten-fva-motormanuell-laubholz",
+          "quelle": "fva-2025-bewertungsmatrix-holzernte",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "erntekosten_motormanuell_schwachholz",
+          "wert": 55,
+          "einheit": "€/Fm",
+          "bezugsjahr": 2025,
+          "kennzahl": "erntekosten-fva-motormanuell-schwachholz",
+          "quelle": "fva-2025-bewertungsmatrix-holzernte",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "erntekosten_seilkran",
+          "wert": 32,
+          "einheit": "€/Fm",
+          "bezugsjahr": 2025,
+          "kennzahl": "erntekosten-fva-seilkran",
+          "quelle": "fva-2025-bewertungsmatrix-holzernte",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "erntekosten-fva-seillinie-kombiniert"
+          ],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "erntekosten_gebirgsharvester",
+          "wert": 38,
+          "einheit": "€/Fm",
+          "bezugsjahr": 2025,
+          "kennzahl": "erntekosten-fva-gebirgsharvester",
+          "quelle": "fva-2025-bewertungsmatrix-holzernte",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "erntekosten_pferd_vorruecken_stangenholz",
+          "wert": 62.21,
+          "einheit": "€/Fm",
+          "bezugsjahr": 2021,
+          "kennzahl": "ve-pferd-kosten-gesamt",
+          "quelle": "brieger-2021-rueckepferd-vorrueckeraupe",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "th-pferd-mittelblock-brieger"
+          ],
+          "hinweis": "Fällen plus Vorrücken im Stangenholz, ohne Rücken zur Waldstraße. Nicht mit dem Gesamtverfahren mischen. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "erntekosten_pferd_gesamtverfahren",
+          "wert": 36,
+          "einheit": "€/Efm",
+          "bezugsjahr": 2022,
+          "kennzahl": "th-pferd-gesamtverfahren-runkel",
+          "quelle": "runkel-2022-pferderueckung",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "ve-pferd-runkel-gesamt-40m"
+          ],
+          "hinweis": "Motormanuell + Pferd + Forwarder bis Waldstraße."
+        },
+        {
+          "schluessel": "foerderung_ruecken_bodenschonend",
+          "wert": 10.4,
+          "einheit": "€/fm",
+          "bezugsjahr": 2025,
+          "kennzahl": "foerderung-th-ruecken-bodenschonend",
+          "quelle": "tmuenf-2025-frl-forst",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "th-foerderung-pferd-ruecken"
+          ],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "foerderung_vorliefern",
+          "wert": 5.6,
+          "einheit": "€/fm",
+          "bezugsjahr": 2025,
+          "kennzahl": "foerderung-th-vorliefern",
+          "quelle": "tmuenf-2025-frl-forst",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "holzverkauf_provision_thueringenforst",
+          "spanne": [
+            3,
+            8
+          ],
+          "einheit": "% des Nettoerlöses",
+          "bezugsjahr": 2014,
+          "kennzahl": "alltag-holzverkauf-provision",
+          "quelle": "thuer-5-dvo-waldg-2014",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Kostenbeitrag 2014. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "brennholz_hartholz_preis",
+          "wert": 102,
+          "einheit": "€/rm",
+          "bezugsjahr": 2024,
+          "kennzahl": "kpw-by-brennholz-hart-2024",
+          "quelle": "lwf-2025-tbn-kleinprivatwald-2024",
+          "status": "schaetzung",
+          "guete": "C",
+          "alternativen": [
+            "kpw-by-brennholz-weich-2024"
+          ],
+          "hinweis": "Kein Thüringer Wert, auch kein Selbstwerberpreis; bayerische Schätzung."
+        },
+        {
+          "schluessel": "leseholz_hoechstdurchmesser_staatswald",
+          "wert": 10,
+          "einheit": "cm (unter)",
+          "bezugsjahr": 2026,
+          "kennzahl": "recht-wald-leseholz-staatswald-durchmesser-th",
+          "quelle": "thuerwaldg-2026-amtlich",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        }
+      ]
+    },
+    "6_betriebskosten": {
+      "titel": "Betriebskosten",
+      "parameter": [
+        {
+          "schluessel": "foerderpauschale_pflanzung_je_stueck",
+          "wert": 0.47,
+          "einheit": "€/Stück",
+          "bezugsjahr": 2025,
+          "kennzahl": "foerderung-th-pflanzung",
+          "quelle": "tmuenf-2025-frl-forst",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Förderpauschale; orientiert sich an Kosten, ist aber keine gemessene Kostenangabe. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "foerderpauschale_bodenvorbereitung",
+          "wert": 530,
+          "einheit": "€/ha",
+          "bezugsjahr": 2025,
+          "kennzahl": "foerderung-th-bodenvorbereitung",
+          "quelle": "tmuenf-2025-frl-forst",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "foerderpauschale_mulchen_streifen",
+          "wert": 1300,
+          "einheit": "€/ha",
+          "bezugsjahr": 2025,
+          "kennzahl": "foerderung-th-mulchen-streifen",
+          "quelle": "tmuenf-2025-frl-forst",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "foerderpauschale_saat",
+          "wert": 510,
+          "einheit": "€/ha",
+          "bezugsjahr": 2025,
+          "kennzahl": "foerderung-th-saat",
+          "quelle": "tmuenf-2025-frl-forst",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "foerderpauschale_kultursicherung",
+          "wert": 550,
+          "einheit": "€/ha und Jahr",
+          "bezugsjahr": 2025,
+          "kennzahl": "foerderung-th-kultursicherung",
+          "quelle": "tmuenf-2025-frl-forst",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Einmal jährlich in den ersten fünf Jahren. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "foerderpauschale_naturverjuengung_sicherung",
+          "wert": 1120,
+          "einheit": "€/ha",
+          "bezugsjahr": 2025,
+          "kennzahl": "foerderung-th-naturverjuengung-sicherung",
+          "quelle": "tmuenf-2025-frl-forst",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "foerderpauschale_jungwuchs_dickungspflege",
+          "wert": 475,
+          "einheit": "€/ha",
+          "bezugsjahr": 2025,
+          "kennzahl": "foerderung-th-jungwuchs-dickungspflege",
+          "quelle": "tmuenf-2025-frl-forst",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "foerderpauschale_zaun_rehwild",
+          "wert": 5.4,
+          "einheit": "€/lfm",
+          "bezugsjahr": 2025,
+          "kennzahl": "foerderung-th-zaun-rehwild",
+          "quelle": "tmuenf-2025-frl-forst",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "foerderpauschale_zaun_rotwild",
+          "wert": 7.7,
+          "einheit": "€/lfm",
+          "bezugsjahr": 2025,
+          "kennzahl": "foerderung-th-zaun-rotwild",
+          "quelle": "tmuenf-2025-frl-forst",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "foerderpauschale_einzelschutz_120_150",
+          "wert": 3.5,
+          "einheit": "€/Stück",
+          "bezugsjahr": 2025,
+          "kennzahl": "ve-foerderung-th-einzelschutz-120-150",
+          "quelle": "tmuenf-2025-frl-forst",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "foerderpauschale_einzelschutz_ab_180",
+          "wert": 4.5,
+          "einheit": "€/Stück",
+          "bezugsjahr": 2025,
+          "kennzahl": "ve-foerderung-th-einzelschutz-ab-180",
+          "quelle": "tmuenf-2025-frl-forst",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "kulturkosten_fichte_pflanzung",
+          "wert": 5000,
+          "einheit": "EUR/ha",
+          "bezugsjahr": 2020,
+          "kennzahl": "waldbau-kulturkosten-fichte-pflanzung-by",
+          "quelle": "lwf-2020-rechengrundlagen-baumarten",
+          "status": "schaetzung",
+          "guete": "C",
+          "alternativen": [
+            "waldbau-kulturkosten-fichte-nv-by"
+          ],
+          "hinweis": "Kein Thüringer Ist-Wert; bayerische Modellannahme. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "kulturkosten_buche_pflanzung",
+          "wert": 20000,
+          "einheit": "EUR/ha",
+          "bezugsjahr": 2020,
+          "kennzahl": "waldbau-kulturkosten-buche-pflanzung-by",
+          "quelle": "lwf-2020-rechengrundlagen-baumarten",
+          "status": "schaetzung",
+          "guete": "C",
+          "alternativen": [
+            "waldbau-kosten-buchenkultur-he",
+            "waldbau-kulturkosten-buche-nv-by"
+          ],
+          "hinweis": "Bayerische Modellannahme mit Zaun; hessisches Rechenbeispiel 8.250 €/ha. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "zaun_kosten_je_ha",
+          "wert": 4080,
+          "einheit": "EUR/ha",
+          "bezugsjahr": 2012,
+          "kennzahl": "jagd-schutz-stuetzenzaun-je-ha",
+          "quelle": "goeckel-2012-wuchshuellen-kostenvergleich",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Baden-Württemberg 2012."
+        },
+        {
+          "schluessel": "wuchshuelle_kosten",
+          "wert": 2.77,
+          "einheit": "EUR/Stück (brutto)",
+          "bezugsjahr": 2012,
+          "kennzahl": "jagd-schutz-wuchshuelle-ohne-abbau",
+          "quelle": "goeckel-2012-wuchshuellen-kostenvergleich",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "jagd-schutz-wuchshuelle-mit-abbau"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "jungbestandspflege_zeitbedarf",
+          "wert": 27,
+          "spanne": [
+            17,
+            41
+          ],
+          "einheit": "Std./ha",
+          "bezugsjahr": 2015,
+          "kennzahl": "ve-jp-zeitbedarf",
+          "quelle": "feist-2015-zeitstudien-pflanzung-pflege",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Bayern."
+        },
+        {
+          "schluessel": "wegeneubau_kosten_staatswald_th",
+          "wert": 30,
+          "einheit": "€/m",
+          "bezugsjahr": 2013,
+          "kennzahl": "th-wegeneubau-staatswald-2013",
+          "quelle": "thueringenforst-2026-waldwegebau",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "th-wege-neu-ausbau-2022-eurolfm",
+            "th-wegeneubau-spanne",
+            "ve-weg-neubau-praxis"
+          ],
+          "hinweis": "Untere Orientierung. Widerspruch 30 gegen 80 €/lfm bekannt (Nachrecherche 2.1)."
+        },
+        {
+          "schluessel": "wegeinstandsetzung_kosten",
+          "wert": 13,
+          "einheit": "€/lfm",
+          "bezugsjahr": 2021,
+          "kennzahl": "th-wege-instandsetzung-2021",
+          "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+          "status": "schaetzung",
+          "guete": "C",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "wegepflege_regelmaessig",
+          "spanne": [
+            0.5,
+            1.0
+          ],
+          "einheit": "€/lfm",
+          "bezugsjahr": 2022,
+          "kennzahl": "ve-weg-pflege-regelmaessig",
+          "quelle": "helbig-2022-pflege-holzabfuhrwege",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "ve-weg-pflege-3jahre"
+          ],
+          "hinweis": "Sachsen."
+        },
+        {
+          "schluessel": "foerdersatz_wegebau",
+          "wert": 70,
+          "einheit": "Prozent der Kosten",
+          "bezugsjahr": 2025,
+          "kennzahl": "foerderung-th-wegebau",
+          "quelle": "tmuenf-2025-frl-forst",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "betreuung_kostenbeitrag_3_10ha",
+          "wert": 10,
+          "einheit": "EUR/ha/Jahr",
+          "bezugsjahr": 2014,
+          "kennzahl": "alltag-befoersterung-betrieb-3-10ha",
+          "quelle": "thuer-5-dvo-waldg-2014",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "alltag-befoersterung-betrieb-0-5-3ha",
+            "alltag-befoersterung-betrieb-10-50ha"
+          ],
+          "hinweis": "Staffel 2014 nach 5. DVO ThürWaldG. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "betreuung_nachlass_zusammenschluss",
+          "wert": 30,
+          "einheit": "%",
+          "bezugsjahr": 2014,
+          "kennzahl": "alltag-befoersterung-fbg-nachlass",
+          "quelle": "thuer-5-dvo-waldg-2014",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "svlfg_ber_je_ha_bis_5ha",
+          "wert": 0.3487,
+          "einheit": "BER/ha",
+          "bezugsjahr": 2025,
+          "kennzahl": "alltag-svlfg-ber-je-ha-bis-5",
+          "quelle": "svlfg-2025-satzung-57-nachtrag",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "alltag-svlfg-ber-je-ha-spanne"
+          ],
+          "hinweis": "Bund."
+        },
+        {
+          "schluessel": "svlfg_risikobeitrag_je_ber",
+          "wert": 83.2,
+          "einheit": "EUR/BER",
+          "bezugsjahr": 2025,
+          "kennzahl": "alltag-svlfg-wert-ber-forst-2025",
+          "quelle": "svlfg-2025-risikofaktoren",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "svlfg_grundbeitrag_min",
+          "wert": 98.04,
+          "einheit": "EUR/Jahr",
+          "bezugsjahr": 2025,
+          "kennzahl": "alltag-svlfg-grundbeitrag-min-2025",
+          "quelle": "svlfg-2026-beitrag-lbg-2025",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "alltag-svlfg-grundbeitrag-max-2025"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "svlfg_beitrag_beispiel_10ha",
+          "wert": 330,
+          "einheit": "EUR/Jahr",
+          "bezugsjahr": 2025,
+          "kennzahl": "alltag-svlfg-beitrag-beispiel-10ha",
+          "quelle": "svlfg-2026-beitrag-lbg-2025",
+          "status": "schaetzung",
+          "guete": "C",
+          "alternativen": [
+            "alltag-svlfg-beitrag-beispiel-1ha"
+          ],
+          "hinweis": "Rechenbeispiel nach Bundesmitteln."
+        },
+        {
+          "schluessel": "svlfg_befreiung_grenze",
+          "wert": 0.25,
+          "einheit": "ha",
+          "bezugsjahr": 2025,
+          "kennzahl": "alltag-svlfg-befreiung-grenze",
+          "quelle": "svlfg-2025-satzung-57-nachtrag",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "grundsteuer_a_messzahl",
+          "wert": 0.55,
+          "einheit": "Promille",
+          "bezugsjahr": null,
+          "kennzahl": "kauf-grundsteuer-a-messzahl",
+          "quelle": "grstg-2026",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Hebesatz und Grundsteuerwert je ha fehlen (Lücke)."
+        },
+        {
+          "schluessel": "verwaltungsaufwand_kleinwald",
+          "wert": 50,
+          "einheit": "€/ha·a",
+          "bezugsjahr": 2023,
+          "kennzahl": "bvei-kleinwald-verwaltungsaufwand",
+          "quelle": "hastreiter-2024-tbn-kleinprivatwald-bayern",
+          "status": "belegt",
+          "guete": "C",
+          "alternativen": [],
+          "hinweis": "Bayerisches Testbetriebsnetz Kleinprivatwald; SVLFG plus Zusammenschluss."
+        }
+      ]
+    },
+    "7_bodenmarkt": {
+      "titel": "Bodenmarkt",
+      "parameter": [
+        {
+          "schluessel": "waldpreis_median_th",
+          "wert": 0.55,
+          "einheit": "EUR/m²",
+          "bezugsjahr": 2025,
+          "kennzahl": "kauf-imb-wald-th-2025-median",
+          "quelle": "gutachterausschuss-th-2026-umsatz-preisuebersichten",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "kauf-imb-wald-th-2025-mittelwert",
+            "kauf-imb-wald-th-2025-geld-je-flaeche"
+          ],
+          "hinweis": "Boden und Bestand zusammen, 717 Kauffälle."
+        },
+        {
+          "schluessel": "waldpreis_perzentile_th",
+          "spanne": [
+            0.218,
+            1.42
+          ],
+          "einheit": "EUR/m²",
+          "bezugsjahr": 2025,
+          "kennzahl": "kauf-imb-wald-th-2025-perzentile",
+          "quelle": "gutachterausschuss-th-2026-umsatz-preisuebersichten",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "bodenrichtwert_forst_median",
+          "wert": 0.3,
+          "einheit": "EUR/m²",
+          "bezugsjahr": 2026,
+          "kennzahl": "brw-forst-th-2026-median",
+          "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "brw-forst-th-2026-mittel",
+            "brw-forst-th-2026-median-flaechengewichtet"
+          ],
+          "hinweis": "Nur Boden, ohne Bestand."
+        },
+        {
+          "schluessel": "bodenrichtwert_forst_p5",
+          "wert": 0.25,
+          "einheit": "EUR/m²",
+          "bezugsjahr": 2026,
+          "kennzahl": "brw-forst-th-2026-p5",
+          "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "bodenrichtwert_forst_p95",
+          "wert": 0.45,
+          "einheit": "EUR/m²",
+          "bezugsjahr": 2026,
+          "kennzahl": "brw-forst-th-2026-p95",
+          "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "flaeche_je_kaufvertrag",
+          "wert": 1.77,
+          "einheit": "ha",
+          "bezugsjahr": 2025,
+          "kennzahl": "kauf-imb-wald-th-2025-flaeche-je-vertrag",
+          "quelle": "gutachterausschuss-th-2026-umsatz-preisuebersichten",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "anteil_gehandelte_waldflaeche_je_jahr",
+          "wert": 0.48,
+          "einheit": "%",
+          "bezugsjahr": 2025,
+          "kennzahl": "kauf-imb-wald-th-anteil-gehandelt-2021-2025",
+          "quelle": "gutachterausschuss-th-2026-umsatz-preisuebersichten",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "kaufvertraege_je_jahr",
+          "wert": 1067,
+          "einheit": "Anzahl/Jahr",
+          "bezugsjahr": 2025,
+          "kennzahl": "kauf-imb-wald-th-2025-umsatz-vertraege",
+          "quelle": "gutachterausschuss-th-2026-umsatz-preisuebersichten",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "kauf-imb-wald-th-2025-anzahl"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "grunderwerbsteuer_satz",
+          "wert": 5.0,
+          "einheit": "%",
+          "bezugsjahr": 2024,
+          "kennzahl": "kauf-grest-satz-th-ab-2024",
+          "quelle": "thueringen-2023-gvbl-grest-steuersatz",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "kauf-grest-satz-th-bis-2023"
+          ],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "grunderwerbsteuer_freigrenze",
+          "wert": 2500,
+          "einheit": "EUR",
+          "bezugsjahr": null,
+          "kennzahl": "kauf-grest-freigrenze",
+          "quelle": "grestg-2026",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "notar_beurkundung_faktor",
+          "wert": 2.0,
+          "einheit": "Faktor",
+          "bezugsjahr": null,
+          "kennzahl": "kauf-gnotkg-beurkundung-faktor",
+          "quelle": "gnotkg-2026",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "notar_vollzug_faktor",
+          "wert": 0.5,
+          "einheit": "Faktor",
+          "bezugsjahr": null,
+          "kennzahl": "kauf-gnotkg-vollzug-faktor",
+          "quelle": "gnotkg-2026",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "grundbuch_eigentuemer_faktor",
+          "wert": 1.0,
+          "einheit": "Faktor",
+          "bezugsjahr": null,
+          "kennzahl": "kauf-gnotkg-grundbuch-eigentuemer-faktor",
+          "quelle": "gnotkg-2026",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "notar_mindestgebuehr",
+          "wert": 120,
+          "einheit": "EUR",
+          "bezugsjahr": null,
+          "kennzahl": "kauf-gnotkg-beurkundung-mindestgebuehr",
+          "quelle": "gnotkg-2026",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "gnotkg_gebuehr_50000",
+          "wert": 165,
+          "einheit": "EUR",
+          "bezugsjahr": null,
+          "kennzahl": "kauf-gnotkg-1-0-gebuehr-50000",
+          "quelle": "gnotkg-2026",
+          "status": "schaetzung",
+          "guete": "C",
+          "alternativen": [
+            "kauf-gnotkg-1-0-gebuehr-100000"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "grdstvg_freigrenze",
+          "wert": 0.25,
+          "einheit": "ha",
+          "bezugsjahr": 2019,
+          "kennzahl": "kauf-freigrenze-grdstvg-th",
+          "quelle": "dnoti-2019-freigrenzen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "vorkaufsrecht_frist",
+          "wert": 2,
+          "einheit": "Monate",
+          "bezugsjahr": 2026,
+          "kennzahl": "recht-wald-vorkaufsrecht-frist-th",
+          "quelle": "thuerwaldg-2026-amtlich",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "kauf-thuerwaldg-vorkauf-frist"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "vorkaufsrecht_landgesellschaft_mindestflaeche",
+          "wert": 1,
+          "einheit": "ha",
+          "bezugsjahr": 2026,
+          "kennzahl": "recht-wald-vorkaufsrecht-landgesellschaft-mindestflaeche-th",
+          "quelle": "thuerwaldg-2026-amtlich",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "kauf-thuerwaldg-vorkauf-mindestflaeche"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "alterswertfaktor_fichte_u100_a60",
+          "wert": 0.591,
+          "einheit": "Faktor (0–1)",
+          "bezugsjahr": 1999,
+          "kennzahl": "kauf-alterswertfaktor-fichte-u100-a60",
+          "quelle": "smul-2000-waldwertr-sachsen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "kauf-alterswertfaktor-fichte-u100-a40"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "alterswertfaktor_buche_u140_a80",
+          "wert": 0.642,
+          "einheit": "Faktor (0–1)",
+          "bezugsjahr": 1999,
+          "kennzahl": "kauf-alterswertfaktor-buche-u140-a80",
+          "quelle": "smul-2000-waldwertr-sachsen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "zinssatz_waldbewertung",
+          "wert": 4,
+          "einheit": "%",
+          "bezugsjahr": 2000,
+          "kennzahl": "kauf-zinssatz-waldbewertung",
+          "quelle": "smul-2000-waldwertr-sachsen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Sachsen; kein Thüringer Wert."
+        }
+      ]
+    },
+    "8_jagd_wild": {
+      "titel": "Jagd und Wild",
+      "parameter": [
+        {
+          "schluessel": "eigenjagd_mindestgroesse",
+          "wert": 75,
+          "einheit": "ha",
+          "bezugsjahr": 2025,
+          "kennzahl": "jagd-eigenjagd-mindestgroesse-th",
+          "quelle": "thjg-2025",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "gemeinschaftsjagd_mindestgroesse",
+          "wert": 250,
+          "einheit": "ha",
+          "bezugsjahr": 2025,
+          "kennzahl": "jagd-gemeinschaftsjagd-mindestgroesse-th",
+          "quelle": "thjg-2025",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "jagdpacht_mindestdauer",
+          "wert": 9,
+          "einheit": "Jahre",
+          "bezugsjahr": 2025,
+          "kennzahl": "jagd-pacht-mindestdauer-th",
+          "quelle": "thjg-2025",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "jagdpacht_preis",
+          "wert": 25,
+          "einheit": "€/ha·a",
+          "bezugsjahr": 2023,
+          "kennzahl": "bvei-jagdpacht-mv-landeswald",
+          "quelle": "landtag-mv-2023-drs-8-1977-jagd-landeswald",
+          "status": "belegt",
+          "guete": "C",
+          "alternativen": [],
+          "hinweis": "Kein Thüringer Wert; Landeswald Mecklenburg-Vorpommern."
+        },
+        {
+          "schluessel": "zuwachsrate_rehwild",
+          "wert": 120,
+          "einheit": "% des weiblichen Frühjahrsbestands je Jahr",
+          "bezugsjahr": 2026,
+          "kennzahl": "jagd-zuwachsrate-reh-th",
+          "quelle": "thjgavo-2026",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "zuwachsrate_rotwild",
+          "wert": 75,
+          "einheit": "% des weiblichen Frühjahrsbestands je Jahr",
+          "bezugsjahr": 2026,
+          "kennzahl": "jagd-zuwachsrate-rot-th",
+          "quelle": "thjgavo-2026",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "abschuss_rehwild_kitze_anteil",
+          "wert": 30,
+          "einheit": "% des Abschusses",
+          "bezugsjahr": 2026,
+          "kennzahl": "jagd-abschussgliederung-rehwild-kitz-th",
+          "quelle": "thjgavo-2026",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "strecke_rehwild_je_100ha",
+          "spanne": [
+            2.96,
+            3.08
+          ],
+          "einheit": "Stück/100 ha/Jahr",
+          "bezugsjahr": 2022,
+          "kennzahl": "jagd-streckendichte-rehwild-th-gjb-ejb",
+          "quelle": "tlt-2023-drs-7-8489-rehwildstrecke",
+          "status": "schaetzung",
+          "guete": "C",
+          "alternativen": [
+            "jagd-streckendichte-rehwild-th-landesforst"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "verbiss_alle_baumarten",
+          "wert": 18.6,
+          "einheit": "%",
+          "bezugsjahr": 2022,
+          "kennzahl": "wt-verbiss-alle",
+          "quelle": "pefc-thueringen-2025-waldbericht",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "BWI 4. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "verbiss_buche",
+          "wert": 15,
+          "einheit": "%",
+          "bezugsjahr": 2022,
+          "kennzahl": "wt-verbiss-buche",
+          "quelle": "pefc-thueringen-2025-waldbericht",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "pefc15-verbiss-buche"
+          ],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "verbiss_eiche",
+          "wert": 26.8,
+          "einheit": "%",
+          "bezugsjahr": 2022,
+          "kennzahl": "wt-verbiss-eiche",
+          "quelle": "pefc-thueringen-2025-waldbericht",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "pefc15-verbiss-eiche"
+          ],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "verbiss_fichte",
+          "wert": 2,
+          "einheit": "%",
+          "bezugsjahr": 2022,
+          "kennzahl": "wt-verbiss-fichte",
+          "quelle": "pefc-thueringen-2025-waldbericht",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "pefc15-verbiss-fichte"
+          ],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "schaele_fichte_neu",
+          "wert": 5.2,
+          "einheit": "%",
+          "bezugsjahr": 2013,
+          "kennzahl": "pefc15-schaele-fichte-neu",
+          "quelle": "pefc-thueringen-2015-waldbericht",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Original geladen, Zahl dort nicht als Text gefunden (Grafik oder in der frei erreichbaren Fassung fehlende Anlage); nicht als geprüft gewertet."
+        },
+        {
+          "schluessel": "schaele_fichte_rotwildgebiet",
+          "wert": 61.5,
+          "einheit": "%",
+          "bezugsjahr": 2013,
+          "kennzahl": "pefc15-schaele-fichte-rotwildgebiet",
+          "quelle": "pefc-thueringen-2015-waldbericht",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Original geladen, Zahl dort nicht als Text gefunden (Grafik oder in der frei erreichbaren Fassung fehlende Anlage); nicht als geprüft gewertet."
+        },
+        {
+          "schluessel": "wildschaden_anmeldefrist",
+          "wert": 7,
+          "einheit": "Tage",
+          "bezugsjahr": 2026,
+          "kennzahl": "jagd-wildschaden-anmeldefrist",
+          "quelle": "bjagdg-2026",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "wildschaden_gezaeunte_kultur_max",
+          "wert": 10,
+          "einheit": "ha",
+          "bezugsjahr": 2025,
+          "kennzahl": "jagd-wildschaden-gezaeunte-kultur-max-th",
+          "quelle": "thjg-2025",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "wildbret_preis_reh",
+          "wert": 4.71,
+          "einheit": "€/kg",
+          "bezugsjahr": 2026,
+          "kennzahl": "bvei-wildbret-reh-eibenstock",
+          "quelle": "sachsenforst-2026-wildpreise-eibenstock",
+          "status": "belegt",
+          "guete": "C",
+          "alternativen": [
+            "bvei-wildbret-rot-eibenstock"
+          ],
+          "hinweis": "Sachsen."
+        }
+      ]
+    },
+    "9_risiken": {
+      "titel": "Risiken",
+      "parameter": [
+        {
+          "schluessel": "buchdrucker_entwicklung_untergrenze",
+          "wert": 8.3,
+          "einheit": "°C",
+          "bezugsjahr": null,
+          "kennzahl": "buchdrucker-entwicklung-untergrenze",
+          "quelle": "lwf-2025-merkblatt-14-borkenkaefer",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "buchdrucker_entwicklung_optimum",
+          "wert": 30.4,
+          "einheit": "°C",
+          "bezugsjahr": null,
+          "kennzahl": "buchdrucker-entwicklung-optimum",
+          "quelle": "lwg-temperaturabhaengigkeit-buchdrucker",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "buchdrucker_entwicklung_obergrenze",
+          "wert": 38.9,
+          "einheit": "°C",
+          "bezugsjahr": null,
+          "kennzahl": "buchdrucker-entwicklung-obergrenze",
+          "quelle": "lwg-temperaturabhaengigkeit-buchdrucker",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "buchdrucker_flugschwelle",
+          "wert": 16.5,
+          "einheit": "°C",
+          "bezugsjahr": null,
+          "kennzahl": "buchdrucker-flugschwelle",
+          "quelle": "lwf-2025-merkblatt-14-borkenkaefer",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "buchdrucker_gradtage_befallsbeginn",
+          "wert": 140,
+          "einheit": "Gradtage",
+          "bezugsjahr": null,
+          "kennzahl": "buchdrucker-gradtage-befallsbeginn",
+          "quelle": "boku-phenips-modell",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "buchdrucker_gradtage_generation",
+          "wert": 557,
+          "einheit": "Gradtage",
+          "bezugsjahr": null,
+          "kennzahl": "buchdrucker-gradtage-generation",
+          "quelle": "boku-phenips-modell",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "buchdrucker_diapause_tageslaenge",
+          "wert": 14.5,
+          "einheit": "h",
+          "bezugsjahr": null,
+          "kennzahl": "buchdrucker-diapause-tageslaenge",
+          "quelle": "boku-phenips-modell",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "buchdrucker_generationen_je_jahr",
+          "spanne": [
+            1,
+            3
+          ],
+          "einheit": "Anzahl",
+          "bezugsjahr": null,
+          "kennzahl": "buchdrucker-generationen-pro-jahr",
+          "quelle": "lwf-2025-merkblatt-14-borkenkaefer",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "schadholz_gesamt_2025_th",
+          "wert": 1454.7,
+          "einheit": "1.000 m³ o. R.",
+          "bezugsjahr": 2025,
+          "kennzahl": "schadholz-gesamt-2025-th",
+          "quelle": "tls-2026-schadholz-ursachen",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "schadholz-gesamt-2024-th"
+          ],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "schadholz_insekten_2025_th",
+          "wert": 1229.8,
+          "einheit": "1.000 m³ o. R.",
+          "bezugsjahr": 2025,
+          "kennzahl": "schadholz-insekten-2025-th",
+          "quelle": "tls-2026-schadholz-ursachen",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "schadholz-insekten-2024-th"
+          ],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "schadholz_wind_2025_th",
+          "wert": 162.3,
+          "einheit": "1.000 m³ o. R.",
+          "bezugsjahr": 2025,
+          "kennzahl": "schadholz-wind-2025-th",
+          "quelle": "tls-2026-schadholz-ursachen",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "schadholz-wind-2024-th"
+          ],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "schadholz_trockenheit_2025_th",
+          "wert": 12.0,
+          "einheit": "1.000 m³ o. R.",
+          "bezugsjahr": 2025,
+          "kennzahl": "schadholz-trockenheit-2025-th",
+          "quelle": "tls-2026-schadholz-ursachen",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "schadholz-trockenheit-2024-th"
+          ],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "anteil_zufaellige_nutzung",
+          "spanne": [
+            10,
+            20
+          ],
+          "einheit": "Prozent",
+          "bezugsjahr": 2017,
+          "kennzahl": "waldbau-zufaellige-nutzung-anteil-th",
+          "quelle": "arenhoevel-2017-fichte-thueringen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "zufaellige-nutzung-anteil-th"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "schadholz_langfristig_nadelholz",
+          "wert": 1,
+          "einheit": "fm/(ha·a)",
+          "bezugsjahr": null,
+          "kennzahl": "schadholz-langfristig-je-ha",
+          "quelle": "arenhoevel-2017-fichte-thueringen",
+          "status": "schaetzung",
+          "guete": "C",
+          "alternativen": [
+            "waldbau-zufaellige-nutzung-altersklassenwald-schwarzwald"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "kalamitaetsflaeche_2025",
+          "wert": 127000,
+          "einheit": "ha",
+          "bezugsjahr": 2025,
+          "kennzahl": "kalamitaetsflaeche-2025-th",
+          "quelle": "thueringenforst-2025-waldschutzinfo-buchdrucker",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "geo-flaeche-waldschaeden-2019-2025"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "sturm_friederike_schadholz",
+          "wert": 925000,
+          "einheit": "fm",
+          "bezugsjahr": 2018,
+          "kennzahl": "sturm-2018-friederike-schadholz-th",
+          "quelle": "thueringenforst-2022-waldschutzinfo-sturm",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "schneebruch_hoehenlage",
+          "spanne": [
+            350,
+            900
+          ],
+          "einheit": "m ü. NN",
+          "bezugsjahr": 2019,
+          "kennzahl": "schneebruch-hoehenlage",
+          "quelle": "fva-2019-dufteis-schneebruch",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "schneebruch-nebelfrost-hoehenlage"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "schneebruch_gefaehrdete_baumhoehe",
+          "spanne": [
+            6,
+            15
+          ],
+          "einheit": "m",
+          "bezugsjahr": 2019,
+          "kennzahl": "schneebruch-gefaehrdete-baumhoehe",
+          "quelle": "fva-2019-dufteis-schneebruch",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "schneebruch_1981_schadholz",
+          "wert": 5,
+          "einheit": "Mio. fm",
+          "bezugsjahr": 1981,
+          "kennzahl": "schneebruch-1981-schadholz-th",
+          "quelle": "arenhoevel-2017-fichte-thueringen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "waldbrand_anzahl_2025_th",
+          "wert": 51,
+          "einheit": "Brände",
+          "bezugsjahr": 2025,
+          "kennzahl": "waldbrand-anzahl-2025-th",
+          "quelle": "ble-2026-waldbrandstatistik-2025",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "waldbrand-anzahl-2022-th",
+            "waldbrand-anzahl-2018-th"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "waldbrand_flaeche_2025_th",
+          "wert": 85.85,
+          "einheit": "ha",
+          "bezugsjahr": 2025,
+          "kennzahl": "waldbrand-flaeche-2025-th",
+          "quelle": "ble-2026-waldbrandstatistik-2025",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "wt-waldbrand-2025-flaeche",
+            "waldbrand-flaeche-2022-th"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "waldbrand_groesster_einzelbrand",
+          "wert": 82.5,
+          "einheit": "ha",
+          "bezugsjahr": 2025,
+          "kennzahl": "waldbrand-einzelbrand-max-th",
+          "quelle": "thueringenforst-2026-waldschutzinfo-waldbrand",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "waldbrand_beihilfe",
+          "wert": 75,
+          "einheit": "% des Schadens",
+          "bezugsjahr": 2026,
+          "kennzahl": "recht-wald-waldbrand-beihilfe-th",
+          "quelle": "thuerwaldg-2026-amtlich",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "bvei-waldbrand-beihilfe-th"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "esche_geschaedigt_anteil",
+          "wert": 39,
+          "einheit": "%",
+          "bezugsjahr": 2014,
+          "kennzahl": "pefc15-esche-geschaedigt",
+          "quelle": "pefc-thueringen-2015-waldbericht",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "absterberate_fichte_bund",
+          "wert": 0.64,
+          "einheit": "%",
+          "bezugsjahr": 2025,
+          "kennzahl": "wze-absterberate-fichte-2025-de",
+          "quelle": "bmleh-2026-wze-2025",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "wze-absterberate-2025-de",
+            "wze-absterberate-2024-de"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "holzdiebstahl_verlustquote",
+          "spanne": [
+            0.5,
+            2
+          ],
+          "einheit": "% des Jahreseinschlags",
+          "bezugsjahr": 2022,
+          "kennzahl": "alltag-holzdiebstahl-verlustquote-agdw",
+          "quelle": "dpa-2022-agdw-holzdiebstahl",
+          "status": "umstritten",
+          "guete": "C",
+          "alternativen": [],
+          "hinweis": ""
+        }
+      ]
+    },
+    "10_naturschutz_foerderung": {
+      "titel": "Naturschutz und Förderung",
+      "parameter": [
+        {
+          "schluessel": "ffh_biotopbaeume_stufe_a",
+          "wert": 6,
+          "einheit": "Stück je ha",
+          "bezugsjahr": 2004,
+          "kennzahl": "ffh-bew-th-biotopbaum-a",
+          "quelle": "tlwjf-2004-bewertung-ehz-wald-lrt-thueringen",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "ffh_biotopbaeume_stufe_b",
+          "wert": 3,
+          "einheit": "Stück je ha",
+          "bezugsjahr": 2004,
+          "kennzahl": "ffh-bew-th-biotopbaum-b",
+          "quelle": "tlwjf-2004-bewertung-ehz-wald-lrt-thueringen",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "ffh_totholz_stufe_a",
+          "wert": 3,
+          "einheit": "Stück je ha",
+          "bezugsjahr": 2004,
+          "kennzahl": "ffh-bew-th-totholz-a",
+          "quelle": "tlwjf-2004-bewertung-ehz-wald-lrt-thueringen",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "ffh_totholz_stufe_b",
+          "wert": 1,
+          "einheit": "Stück je ha",
+          "bezugsjahr": 2004,
+          "kennzahl": "ffh-bew-th-totholz-b",
+          "quelle": "tlwjf-2004-bewertung-ehz-wald-lrt-thueringen",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "ffh_biotopbaum_bhd_min",
+          "wert": 35,
+          "einheit": "cm",
+          "bezugsjahr": 2004,
+          "kennzahl": "ffh-bew-th-biotopbaum-bhd",
+          "quelle": "tlwjf-2004-bewertung-ehz-wald-lrt-thueringen",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "ffh_totholz_durchmesser_bu_ei",
+          "wert": 50,
+          "einheit": "cm",
+          "bezugsjahr": 2004,
+          "kennzahl": "ffh-bew-th-totholz-bu-ei",
+          "quelle": "tlwjf-2004-bewertung-ehz-wald-lrt-thueringen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Original geladen, Zahl dort nicht als Text gefunden (Grafik oder in der frei erreichbaren Fassung fehlende Anlage); nicht als geprüft gewertet."
+        },
+        {
+          "schluessel": "ffh_wegedichte_stufe_c_buche",
+          "wert": 35,
+          "einheit": "lfm je ha",
+          "bezugsjahr": 2004,
+          "kennzahl": "ffh-bew-th-wege-buche-c",
+          "quelle": "tlwjf-2004-bewertung-ehz-wald-lrt-thueringen",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "ffh_lebensraumtypische_baumarten_stufe_a",
+          "wert": 90,
+          "einheit": "% Kronenschirmfläche",
+          "bezugsjahr": 2004,
+          "kennzahl": "ffh-bew-th-baumarten-a",
+          "quelle": "tlwjf-2004-bewertung-ehz-wald-lrt-thueringen",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "habitatbaeume_mindeststandard_staatswald",
+          "wert": 3,
+          "einheit": "Bäume/ha",
+          "bezugsjahr": 2009,
+          "kennzahl": "pefc15-habitatbaeume-mindeststandard",
+          "quelle": "pefc-thueringen-2015-waldbericht",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "kwm-habitatbaeume-min"
+          ],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "totholzstaemme_mindeststandard_staatswald",
+          "wert": 2,
+          "einheit": "Stämme/ha",
+          "bezugsjahr": 2009,
+          "kennzahl": "pefc15-totholzstaemme-mindeststandard",
+          "quelle": "pefc-thueringen-2015-waldbericht",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "totholz_ziel_staatswald",
+          "wert": 22,
+          "einheit": "m³/ha",
+          "bezugsjahr": 2014,
+          "kennzahl": "pefc15-totholz-ziel-staatswald",
+          "quelle": "pefc-thueringen-2015-waldbericht",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Original geladen, Zahl dort nicht als Text gefunden (Grafik oder in der frei erreichbaren Fassung fehlende Anlage); nicht als geprüft gewertet."
+        },
+        {
+          "schluessel": "totholz_vorrat_th",
+          "wert": 28.1,
+          "einheit": "m³/ha",
+          "bezugsjahr": 2022,
+          "kennzahl": "totholz-vorrat-th-2022",
+          "quelle": "ffk-gotha-2024-bwi4-thueringen",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [
+            "pefc15-totholz-gesamt"
+          ],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "foerdersatz_pflanzgut",
+          "wert": 75,
+          "einheit": "Prozent der Kosten",
+          "bezugsjahr": 2025,
+          "kennzahl": "foerderung-th-pflanzgut-anteil",
+          "quelle": "tmuenf-2025-frl-forst",
+          "status": "belegt",
+          "guete": "A",
+          "alternativen": [],
+          "hinweis": "Bei ausschließlich standortheimischen Arten bis 85 %. Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "kwm_praemie_basis",
+          "wert": 85,
+          "einheit": "€/ha und Jahr",
+          "bezugsjahr": 2023,
+          "kennzahl": "kwm-praemie-basis",
+          "quelle": "bmel-2023-rl-kwm",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "kwm-praemie-mit-stilllegung-bis-500ha"
+          ],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "kwm_habitatbaeume_min",
+          "wert": 5,
+          "einheit": "Bäume/ha",
+          "bezugsjahr": 2023,
+          "kennzahl": "kwm-habitatbaeume-min",
+          "quelle": "bmel-2023-rl-kwm",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden."
+        },
+        {
+          "schluessel": "kwm_plus_modul_a_bis_500ha",
+          "wert": 240,
+          "einheit": "€/ha·a",
+          "bezugsjahr": 2024,
+          "kennzahl": "bvei-kwmplus-modul-a-bis500",
+          "quelle": "bmuv-2024-rl-kwm-plus",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "kwm_plus_bindung",
+          "wert": 10,
+          "einheit": "Jahre",
+          "bezugsjahr": 2024,
+          "kennzahl": "bvei-kwmplus-bindung-modul-a",
+          "quelle": "bmuv-2024-rl-kwm-plus",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "waldumwelt_hiebsruhe_th",
+          "wert": 200,
+          "einheit": "€/ha·a",
+          "bezugsjahr": 2024,
+          "kennzahl": "bvei-wum-th-hiebsruhe",
+          "quelle": "foerderdatenbank-2026-waldumweltmassnahmen-thueringen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "bvei-wum-th-baumarten"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "waldumwelt_bindung_th",
+          "wert": 5,
+          "einheit": "Jahre",
+          "bezugsjahr": 2024,
+          "kennzahl": "bvei-wum-th-bindung",
+          "quelle": "foerderdatenbank-2026-waldumweltmassnahmen-thueringen",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "oekopunkt_preis",
+          "wert": 0.7,
+          "einheit": "€/Punkt",
+          "bezugsjahr": 2026,
+          "kennzahl": "bvei-oekopunkt-preis-hlg",
+          "quelle": "pefc-2026-block-oekopunkte-kommunalwald",
+          "status": "schaetzung",
+          "guete": "C",
+          "alternativen": [],
+          "hinweis": "Hessen; Thüringer Ökokontopreis fehlt."
+        },
+        {
+          "schluessel": "co2_wks_puffer",
+          "wert": 15,
+          "einheit": "% der Zertifikate",
+          "bezugsjahr": 2026,
+          "kennzahl": "bvei-wks-puffer-m01-m02",
+          "quelle": "eva-2026-wald-klimastandard",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "co2_wks_gebuehr",
+          "wert": 6.0,
+          "einheit": "€/Zertifikat",
+          "bezugsjahr": 2026,
+          "kennzahl": "bvei-wks-gebuehr-m02",
+          "quelle": "eva-2026-wald-klimastandard",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "co2_klimakosten_uba",
+          "wert": 250,
+          "einheit": "€/t CO2",
+          "bezugsjahr": 2023,
+          "kennzahl": "bvei-uba-klimakosten-2023",
+          "quelle": "oeko-institut-2025-faq-co2-zertifikate",
+          "status": "belegt",
+          "guete": "C",
+          "alternativen": [],
+          "hinweis": "Maßstab, kein Marktpreis."
+        }
+      ]
+    },
+    "11_klimaszenarien": {
+      "titel": "Klimaszenarien",
+      "parameter": [
+        {
+          "schluessel": "temperatur_aenderung_2021_2050",
+          "spanne": [
+            0.84,
+            2.18
+          ],
+          "einheit": "°C",
+          "bezugsjahr": "2021-2050",
+          "kennzahl": "cmip6-th-temp-jahr-2021-2050",
+          "quelle": "dwd-2026-klimaatlas",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "geo-proj-mdl-rcp45-temp-2021-2050"
+          ],
+          "hinweis": "Ensemble-Spanne Thüringen."
+        },
+        {
+          "schluessel": "temperatur_aenderung_2031_2060",
+          "spanne": [
+            1.18,
+            2.52
+          ],
+          "einheit": "°C",
+          "bezugsjahr": "2031-2060",
+          "kennzahl": "cmip6-th-temp-jahr-2031-2060",
+          "quelle": "dwd-2026-klimaatlas",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "temperatur_aenderung_2071_2100",
+          "spanne": [
+            2.4,
+            4.95
+          ],
+          "einheit": "°C",
+          "bezugsjahr": "2071-2100",
+          "kennzahl": "cmip6-th-temp-jahr-2071-2100",
+          "quelle": "dwd-2026-klimaatlas",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [
+            "geo-proj-mdl-rcp85-temp-2071-2100",
+            "geo-proj-mdl-rcp26-temp-2071-2100"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "temperatur_aenderung_sommer_2071_2100",
+          "spanne": [
+            2.26,
+            6.05
+          ],
+          "einheit": "°C",
+          "bezugsjahr": "2071-2100",
+          "kennzahl": "cmip6-th-temp-sommer-2071-2100",
+          "quelle": "dwd-2026-klimaatlas",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "niederschlag_aenderung_2021_2050",
+          "spanne": [
+            -4.46,
+            12.43
+          ],
+          "einheit": "%",
+          "bezugsjahr": "2021-2050",
+          "kennzahl": "cmip6-th-niederschlag-jahr-2021-2050",
+          "quelle": "dwd-2026-klimaatlas",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "niederschlag_aenderung_2071_2100",
+          "spanne": [
+            -3.1,
+            25.37
+          ],
+          "einheit": "%",
+          "bezugsjahr": "2071-2100",
+          "kennzahl": "cmip6-th-niederschlag-jahr-2071-2100",
+          "quelle": "dwd-2026-klimaatlas",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "niederschlag_aenderung_sommer_2031_2060",
+          "spanne": [
+            -17.03,
+            15.75
+          ],
+          "einheit": "%",
+          "bezugsjahr": "2031-2060",
+          "kennzahl": "cmip6-th-niederschlag-sommer-2031-2060",
+          "quelle": "dwd-2026-klimaatlas",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "niederschlag_aenderung_sommer_2071_2100",
+          "spanne": [
+            -20.21,
+            27.26
+          ],
+          "einheit": "%",
+          "bezugsjahr": "2071-2100",
+          "kennzahl": "cmip6-th-niederschlag-sommer-2071-2100",
+          "quelle": "dwd-2026-klimaatlas",
+          "status": "umstritten",
+          "guete": "C",
+          "alternativen": [
+            "geo-proj-mdl-rcp85-nieder-sommer-2071-2100"
+          ],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "szenario_rcp26_temperatur_2071_2100",
+          "wert": 1.7,
+          "einheit": "K",
+          "bezugsjahr": "2071-2100",
+          "kennzahl": "geo-proj-mdl-rcp26-temp-2071-2100",
+          "quelle": "dwd-2024-klimareport-mitteldeutschland",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": "Mitteldeutschland."
+        },
+        {
+          "schluessel": "szenario_rcp45_temperatur_2071_2100",
+          "wert": 2.2,
+          "einheit": "K",
+          "bezugsjahr": "2071-2100",
+          "kennzahl": "geo-proj-mdl-rcp45-temp-2071-2100",
+          "quelle": "dwd-2024-klimareport-mitteldeutschland",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "szenario_rcp85_temperatur_2071_2100",
+          "wert": 4.3,
+          "einheit": "K",
+          "bezugsjahr": "2071-2100",
+          "kennzahl": "geo-proj-mdl-rcp85-temp-2071-2100",
+          "quelle": "dwd-2024-klimareport-mitteldeutschland",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        },
+        {
+          "schluessel": "szenario_rcp85_sommerniederschlag_2071_2100",
+          "wert": -25,
+          "einheit": "%",
+          "bezugsjahr": "2071-2100",
+          "kennzahl": "geo-proj-mdl-rcp85-nieder-sommer-2071-2100",
+          "quelle": "dwd-2024-klimareport-mitteldeutschland",
+          "status": "belegt",
+          "guete": "B",
+          "alternativen": [],
+          "hinweis": ""
+        }
+      ]
+    }
+  }
+}
