@@ -73,5 +73,5 @@ Bei stehendem Totholz wird zusätzlich vermerkt, ob große Rindentaschen (über 
 ## Offene Fragen
 
 - Bundesweite BWI-Tabellen nach Zersetzungsgrad und Durchmesser waren beim Thünen-Institut nicht abrufbar (Zugriffssperre); nur die Sekundärauswertung wurde gelesen.
-- Zersetzungsdauer von Buche, Eiche und Fichte in Jahren: in diesem Block nicht belegt.
+- Zersetzungsdauer von Buche, Eiche und Fichte in Jahren: in diesem Block nicht belegt; Abbauraten und Verweildauern je Zersetzungsstufe (Buche, Fichte, Kiefer, frühe Raten weiterer Arten) jetzt in `wissen/waldbau/verjuengung-und-mortalitaet-im-einzelbaummodell.md` (Kennungen `vm-totholz-*`).
 - Inhalt und Mengenvorgabe des Thüringer "Hochstuppenerlasses" von 2024.

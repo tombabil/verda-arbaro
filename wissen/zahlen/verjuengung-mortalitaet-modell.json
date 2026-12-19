@@ -1,0 +1,1492 @@
+[
+  {
+    "id": "vm-licht-buche-rein-mittel",
+    "groesse": "Mittlerer Lichtdurchlass zum Boden, reiner Buchenbestand (Simulation, 15–35 m²/ha)",
+    "wert": 4.8,
+    "einheit": "% des Freilandlichts",
+    "geltung": "Mitteleuropa (virtuelle Bestände, 50° N)",
+    "quelle": "ligot-2016-lichtdurchlass-mischung-struktur",
+    "fundstelle": "S. 5",
+    "status": "belegt",
+    "anmerkung": "± 4,3 (Standardabweichung); Mittel über drei Grundflächen und drei Strukturen"
+  },
+  {
+    "id": "vm-licht-kiefer-rein-mittel",
+    "groesse": "Mittlerer Lichtdurchlass zum Boden, reiner Kiefernbestand (Simulation, 15–35 m²/ha)",
+    "wert": 43.0,
+    "einheit": "% des Freilandlichts",
+    "geltung": "Mitteleuropa (virtuelle Bestände, 50° N)",
+    "quelle": "ligot-2016-lichtdurchlass-mischung-struktur",
+    "fundstelle": "S. 5",
+    "status": "belegt",
+    "anmerkung": "± 11,5"
+  },
+  {
+    "id": "vm-licht-eiche-g15",
+    "groesse": "Lichtdurchlass reiner Eichenbestand bei 15 m²/ha Grundfläche (Simulation)",
+    "wert": 28.7,
+    "einheit": "% des Freilandlichts",
+    "geltung": "Mitteleuropa (virtuelle Bestände)",
+    "quelle": "ligot-2016-lichtdurchlass-mischung-struktur",
+    "fundstelle": "S. 5",
+    "status": "belegt",
+    "anmerkung": "± 2,36"
+  },
+  {
+    "id": "vm-licht-eiche-g35",
+    "groesse": "Lichtdurchlass reiner Eichenbestand bei 35 m²/ha Grundfläche (Simulation)",
+    "wert": 7.6,
+    "einheit": "% des Freilandlichts",
+    "geltung": "Mitteleuropa (virtuelle Bestände)",
+    "quelle": "ligot-2016-lichtdurchlass-mischung-struktur",
+    "fundstelle": "S. 5",
+    "status": "belegt",
+    "anmerkung": "± 1,31"
+  },
+  {
+    "id": "vm-licht-eiche-rein-mittel",
+    "groesse": "Mittlerer Lichtdurchlass reiner Eichenbestand (Simulation)",
+    "wert": 16.9,
+    "einheit": "% des Freilandlichts",
+    "geltung": "Mitteleuropa (virtuelle Bestände)",
+    "quelle": "ligot-2016-lichtdurchlass-mischung-struktur",
+    "fundstelle": "S. 5",
+    "status": "belegt",
+    "anmerkung": "± 9,0"
+  },
+  {
+    "id": "vm-licht-mischung-abschlag-2arten",
+    "groesse": "Minderung des Lichtdurchlasses in Zweiartenmischungen gegenüber dem grundflächengewichteten Mittel der Reinbestände",
+    "wert": 3.6,
+    "einheit": "Prozentpunkte",
+    "geltung": "Mitteleuropa (virtuelle Bestände)",
+    "quelle": "ligot-2016-lichtdurchlass-mischung-struktur",
+    "fundstelle": "S. 5",
+    "status": "belegt",
+    "anmerkung": "Dreiartenmischungen 9,2 Prozentpunkte"
+  },
+  {
+    "id": "vm-licht-struktur-einschichtig",
+    "groesse": "Mittlerer Lichtdurchlass einschichtiger Reinbestände (Simulation)",
+    "wert": 18.1,
+    "einheit": "% des Freilandlichts",
+    "geltung": "Mitteleuropa (virtuelle Bestände)",
+    "quelle": "ligot-2016-lichtdurchlass-mischung-struktur",
+    "fundstelle": "S. 5",
+    "status": "belegt",
+    "anmerkung": "umgekehrt J-förmige Reinbestände 21,0 %"
+  },
+  {
+    "id": "vm-lad-buche",
+    "groesse": "Blattflächendichte Buche im Kronenmodell",
+    "wert": 0.71,
+    "einheit": "m²/m³",
+    "geltung": "Belgien (Messung, verwendet im Modell)",
+    "quelle": "ligot-2016-lichtdurchlass-mischung-struktur",
+    "fundstelle": "S. 3",
+    "status": "belegt",
+    "anmerkung": "Literaturwert Piboule 2001: 0,66 [ligot-2014-strahlungsmodelle-wald, Tab. 3]"
+  },
+  {
+    "id": "vm-lad-eiche",
+    "groesse": "Blattflächendichte Eiche im Kronenmodell",
+    "wert": 0.52,
+    "einheit": "m²/m³",
+    "geltung": "Belgien",
+    "quelle": "ligot-2016-lichtdurchlass-mischung-struktur",
+    "fundstelle": "S. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-lad-kiefer-tanne",
+    "groesse": "Blattflächendichte Kiefer und Tanne im Kronenmodell",
+    "wert": 0.6,
+    "einheit": "m²/m³",
+    "geltung": "Literaturwert",
+    "quelle": "ligot-2016-lichtdurchlass-mischung-struktur",
+    "fundstelle": "S. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-lad-fichte",
+    "groesse": "Blattflächendichte Fichte im Kronenmodell (Literaturwert)",
+    "wert": 0.4,
+    "einheit": "m²/m³",
+    "geltung": "Alpen (Courbaud et al. 2003, zitiert)",
+    "quelle": "ligot-2014-strahlungsmodelle-wald",
+    "fundstelle": "Tab. 3, S. 6",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-extinktion-k-kugel",
+    "groesse": "Extinktionskoeffizient bei kugelförmiger Blattwinkelverteilung (Standardwert Einzelkronenmodelle)",
+    "wert": 0.5,
+    "einheit": "dimensionslos",
+    "geltung": "allgemein",
+    "quelle": "ligot-2014-strahlungsmodelle-wald",
+    "fundstelle": "Abschnitt 3.3, S. 6",
+    "status": "belegt",
+    "anmerkung": "Bestandesmodelle (1D) empirisch 0,2–0,6"
+  },
+  {
+    "id": "vm-extinktion-k-1d",
+    "groesse": "Empirischer Extinktionskoeffizient in eindimensionalen Bestandesmodellen",
+    "spanne": [
+      0.2,
+      0.6
+    ],
+    "einheit": "dimensionslos",
+    "geltung": "allgemein",
+    "quelle": "ligot-2014-strahlungsmodelle-wald",
+    "fundstelle": "Abschnitt 3.3, S. 6",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-klumpung-nadel-laub",
+    "groesse": "Klumpungsfaktor in Bestandesmodellen (Nadelbäume / Laubbäume)",
+    "spanne": [
+      0.5,
+      0.7
+    ],
+    "einheit": "dimensionslos",
+    "geltung": "allgemein (Chen et al. 1999, zitiert)",
+    "quelle": "ligot-2014-strahlungsmodelle-wald",
+    "fundstelle": "Abschnitt 3.4, S. 6–7",
+    "status": "belegt",
+    "anmerkung": "0,5 Nadelbäume, 0,7 Laubbäume; in Einzelkronenmodellen meist 1"
+  },
+  {
+    "id": "vm-kronenporositaet-buche",
+    "groesse": "Kronenporosität Buche (Anteil Himmel in freistehender Krone)",
+    "wert": 0.048,
+    "einheit": "Anteil",
+    "geltung": "Literaturwert",
+    "quelle": "ligot-2014-strahlungsmodelle-wald",
+    "fundstelle": "Tab. 4, S. 7",
+    "status": "belegt",
+    "anmerkung": "Traubeneiche 0,043–0,073; Weißtanne 0,034; Waldkiefer 0,065–0,110"
+  },
+  {
+    "id": "vm-licht-grundflaeche-koeff-buche",
+    "groesse": "Koeffizient c der Näherung Lichtdurchlass T = exp(−c·G), G = Grundfläche in m²/ha, Buche",
+    "wert": 0.121,
+    "einheit": "ha/m²",
+    "geltung": "Mitteleuropa (aus Simulationswerten abgeleitet)",
+    "quelle": "ligot-2016-lichtdurchlass-mischung-struktur",
+    "fundstelle": "S. 5 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung: −ln(0,048)/25 m²/ha; Mittel 4,8 % bei mittlerer Grundfläche 25 m²/ha gesetzt. Nur Größenordnung; Fichte, Tanne, Douglasie, Edellaubholz nicht belegt"
+  },
+  {
+    "id": "vm-licht-grundflaeche-koeff-eiche",
+    "groesse": "Koeffizient c der Näherung Lichtdurchlass T = exp(−c·G), G = Grundfläche in m²/ha, Eiche",
+    "wert": 0.078,
+    "einheit": "ha/m²",
+    "geltung": "Mitteleuropa (aus Simulationswerten abgeleitet)",
+    "quelle": "ligot-2016-lichtdurchlass-mischung-struktur",
+    "fundstelle": "S. 5 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung: Mittel aus −ln(0,287)/15 = 0,083 und −ln(0,076)/35 = 0,074. Nur Größenordnung; Fichte, Tanne, Douglasie, Edellaubholz nicht belegt"
+  },
+  {
+    "id": "vm-licht-grundflaeche-koeff-kiefer",
+    "groesse": "Koeffizient c der Näherung Lichtdurchlass T = exp(−c·G), G = Grundfläche in m²/ha, Kiefer",
+    "wert": 0.034,
+    "einheit": "ha/m²",
+    "geltung": "Mitteleuropa (aus Simulationswerten abgeleitet)",
+    "quelle": "ligot-2016-lichtdurchlass-mischung-struktur",
+    "fundstelle": "S. 5 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung: −ln(0,43)/25 m²/ha. Nur Größenordnung; Fichte, Tanne, Douglasie, Edellaubholz nicht belegt"
+  },
+  {
+    "id": "vm-licht-tiefschatten-urwald",
+    "groesse": "Relatives diffuses Licht unter geschlossenem Buchenurwald (Verjüngungsflächen)",
+    "spanne": [
+      1.9,
+      3.3
+    ],
+    "einheit": "% des Freilandlichts",
+    "geltung": "Karpaten (Uholka, Buchenurwald)",
+    "quelle": "petrovska-2022-ueberleben-schatten-buche",
+    "fundstelle": "S. 49, Tab. S1",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-kompensation-buche",
+    "groesse": "Lichtkompensationspunkt junger Buchensämlinge (Literaturübersicht)",
+    "spanne": [
+      2,
+      5
+    ],
+    "einheit": "% des Freilandlichts",
+    "geltung": "Europa",
+    "quelle": "ligot-2013-hoehenwachstum-eiche-buche-licht",
+    "fundstelle": "Tab. 1, S. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-kompensation-eiche",
+    "groesse": "Lichtkompensationspunkt junger Traubeneichensämlinge (Literaturübersicht)",
+    "wert": 10,
+    "einheit": "% des Freilandlichts",
+    "geltung": "Europa",
+    "quelle": "ligot-2013-hoehenwachstum-eiche-buche-licht",
+    "fundstelle": "Tab. 1, S. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-saettigung-buche-jung",
+    "groesse": "Lichtsättigung des Wachstums, junge Buchensämlinge / ältere Buchenverjüngung (über 10 Jahre)",
+    "spanne": [
+      10,
+      20
+    ],
+    "einheit": "% des Freilandlichts",
+    "geltung": "Europa",
+    "quelle": "ligot-2013-hoehenwachstum-eiche-buche-licht",
+    "fundstelle": "Tab. 1, S. 3",
+    "status": "belegt",
+    "anmerkung": "10 % jung, 20 % älter"
+  },
+  {
+    "id": "vm-saettigung-eiche-jung",
+    "groesse": "Lichtsättigung des Wachstums, junge Eichensämlinge / ältere Eichenverjüngung",
+    "spanne": [
+      20,
+      30
+    ],
+    "einheit": "% des Freilandlichts",
+    "geltung": "Europa",
+    "quelle": "ligot-2013-hoehenwachstum-eiche-buche-licht",
+    "fundstelle": "Tab. 1, S. 3",
+    "status": "belegt",
+    "anmerkung": "20 % jung, 30 % älter"
+  },
+  {
+    "id": "vm-hoehe-licht-b-buche",
+    "groesse": "Parameter b (Asymptote je √cm Ausgangshöhe) des Höhenzuwachsmodells iH = (α + b·√H)/(1 + exp(1 − PACL/c)), Buche",
+    "wert": 2.431,
+    "einheit": "cm/(a·√cm)",
+    "geltung": "Belgische Ardennen, Buchen-Eichen-Mischwald, gezäunt",
+    "quelle": "ligot-2013-hoehenwachstum-eiche-buche-licht",
+    "fundstelle": "Tab. 4, S. 7; Gl. 2, S. 5",
+    "status": "belegt",
+    "anmerkung": "Wurzel in der Formel aus dem Textsatz erschlossen; Eiche 2,059"
+  },
+  {
+    "id": "vm-hoehe-licht-c-buche",
+    "groesse": "Parameter c (Wendepunkt, % Licht) des Höhenzuwachsmodells, Buche",
+    "wert": 3.964,
+    "einheit": "% des Freilandlichts",
+    "geltung": "Belgische Ardennen",
+    "quelle": "ligot-2013-hoehenwachstum-eiche-buche-licht",
+    "fundstelle": "Tab. 4, S. 7",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-hoehe-licht-b-eiche",
+    "groesse": "Parameter b des Höhenzuwachsmodells, Traubeneiche",
+    "wert": 2.059,
+    "einheit": "cm/(a·√cm)",
+    "geltung": "Belgische Ardennen",
+    "quelle": "ligot-2013-hoehenwachstum-eiche-buche-licht",
+    "fundstelle": "Tab. 4, S. 7",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-hoehe-licht-c-eiche",
+    "groesse": "Parameter c des Höhenzuwachsmodells, Traubeneiche vorwüchsig / überwachsen",
+    "spanne": [
+      6.058,
+      10.257
+    ],
+    "einheit": "% des Freilandlichts",
+    "geltung": "Belgische Ardennen",
+    "quelle": "ligot-2013-hoehenwachstum-eiche-buche-licht",
+    "fundstelle": "Tab. 4, S. 7",
+    "status": "belegt",
+    "anmerkung": "6,058 vorwüchsig, 10,257 von Buche oder Hainbuche überwachsen"
+  },
+  {
+    "id": "vm-licht-90pz-zuwachs",
+    "groesse": "Licht, bei dem 90 % des Höchstzuwachses erreicht werden: Buche vorwüchsig / Eiche vorwüchsig / Eiche überwachsen",
+    "spanne": [
+      12,
+      29
+    ],
+    "einheit": "% des Freilandlichts",
+    "geltung": "Belgische Ardennen",
+    "quelle": "ligot-2013-hoehenwachstum-eiche-buche-licht",
+    "fundstelle": "S. 5",
+    "status": "belegt",
+    "anmerkung": "12 / 20 / 29 %"
+  },
+  {
+    "id": "vm-hoehenzuwachs-buche-hell-h50",
+    "groesse": "Jährlicher Höhenzuwachs 50 cm hoher Buchen bei viel Licht",
+    "wert": 20,
+    "einheit": "cm/a",
+    "geltung": "Belgische Ardennen",
+    "quelle": "ligot-2013-hoehenwachstum-eiche-buche-licht",
+    "fundstelle": "S. 5",
+    "status": "belegt",
+    "anmerkung": "300 cm hohe Buchen bis 50 cm/a"
+  },
+  {
+    "id": "vm-ueberleben-buche-tiefschatten",
+    "groesse": "Mittlere Überlebensdauer von Buchenverjüngung im tiefen Schatten (2–3 % Licht)",
+    "wert": 72,
+    "einheit": "Jahre",
+    "geltung": "Karpaten (Buchenurwald)",
+    "quelle": "petrovska-2022-ueberleben-schatten-buche",
+    "fundstelle": "S. 43, S. 51",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-ueberleben-ahorn-tiefschatten",
+    "groesse": "Mittlere Überlebensdauer von Berg- und Spitzahornverjüngung im tiefen Schatten",
+    "spanne": [
+      47,
+      48
+    ],
+    "einheit": "Jahre",
+    "geltung": "Karpaten (Buchenurwald)",
+    "quelle": "petrovska-2022-ueberleben-schatten-buche",
+    "fundstelle": "S. 43, S. 51",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-sterben-3j-buche-schatten",
+    "groesse": "Sterbewahrscheinlichkeit in 3 Jahren, Buche, Alter 25, Höhe 131–200 cm, tiefer Schatten",
+    "wert": 10.6,
+    "einheit": "%",
+    "geltung": "Karpaten (Buchenurwald)",
+    "quelle": "petrovska-2022-ueberleben-schatten-buche",
+    "fundstelle": "S. 51, Abb. 4",
+    "status": "belegt",
+    "anmerkung": "eigene Umrechnung auf ein Jahr: 1 − 0,894^(1/3) = 3,7 %/a"
+  },
+  {
+    "id": "vm-sterben-3j-ahorn-schatten",
+    "groesse": "Sterbewahrscheinlichkeit in 3 Jahren, Ahorn, gleiche Bedingungen",
+    "spanne": [
+      32.0,
+      35.8
+    ],
+    "einheit": "%",
+    "geltung": "Karpaten (Buchenurwald)",
+    "quelle": "petrovska-2022-ueberleben-schatten-buche",
+    "fundstelle": "S. 51, Abb. 4",
+    "status": "belegt",
+    "anmerkung": "eigene Umrechnung: 12,1–13,8 %/a"
+  },
+  {
+    "id": "vm-sterben-jaehrlich-buche-schatten",
+    "groesse": "Jährliche Sterberate Buchenverjüngung (1,3–2 m) im tiefen Schatten, umgerechnet",
+    "wert": 3.7,
+    "einheit": "%/a",
+    "geltung": "Karpaten (Buchenurwald)",
+    "quelle": "petrovska-2022-ueberleben-schatten-buche",
+    "fundstelle": "S. 51, Abb. 4 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "aus 10,6 % in 3 Jahren; Ahorn 12,1–13,8 %/a"
+  },
+  {
+    "id": "vm-freistellung-buche-urwald",
+    "groesse": "Mittlere Dauer bis zur ersten Freistellung von Buchen im Urwald (zitiert nach Trotsiuk et al. 2012)",
+    "wert": 65,
+    "spanne": [
+      21,
+      177
+    ],
+    "einheit": "Jahre",
+    "geltung": "Karpaten (Buchenurwald)",
+    "quelle": "petrovska-2022-ueberleben-schatten-buche",
+    "fundstelle": "S. 53",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-einwuchsmodell-nw-anzahl-eiche",
+    "groesse": "Verjüngungsplatzhalter je ha bei C66-Klasse 0,5 / 1,0 / 1,5 nach Einwuchsmodell Nordwestdeutschland, führende Baumart Eiche",
+    "wert": 173,
+    "spanne": [
+      99,
+      305
+    ],
+    "einheit": "Pflanzen/ha je Simulationsschritt",
+    "geltung": "Nordwestdeutschland (Betriebsinventur Niedersachsen)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "S. 143, Gl. 16; Anhang 2, Tab. 50, S. 219 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung nE = exp(p0 + p1·c66Kl) je 500 m² × 20 (Koeffizienten siehe Quelle; hier nicht wiedergegeben, weil die Quelle keine Bearbeitung erlaubt): 305 / 173 / 99 je ha. Erzeugt werden Pflanzen von 0,5 m Höhe, Alter 5 Jahre; Schrittlänge im gelesenen Text nicht genannt. Die Vorkommens-Wahrscheinlichkeit folgt einer Potenzfunktion der C66-Klasse (Tab. 49)."
+  },
+  {
+    "id": "vm-einwuchsmodell-nw-anzahl-buche",
+    "groesse": "Verjüngungsplatzhalter je ha bei C66-Klasse 0,5 / 1,0 / 1,5 nach Einwuchsmodell Nordwestdeutschland, führende Baumart Buche",
+    "wert": 180,
+    "spanne": [
+      112,
+      290
+    ],
+    "einheit": "Pflanzen/ha je Simulationsschritt",
+    "geltung": "Nordwestdeutschland (Betriebsinventur Niedersachsen)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "S. 143, Gl. 16; Anhang 2, Tab. 50, S. 219 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung nE = exp(p0 + p1·c66Kl) je 500 m² × 20 (Koeffizienten siehe Quelle; hier nicht wiedergegeben, weil die Quelle keine Bearbeitung erlaubt): 290 / 180 / 112 je ha. Erzeugt werden Pflanzen von 0,5 m Höhe, Alter 5 Jahre; Schrittlänge im gelesenen Text nicht genannt. Die Vorkommens-Wahrscheinlichkeit folgt einer Potenzfunktion der C66-Klasse (Tab. 49)."
+  },
+  {
+    "id": "vm-einwuchsmodell-nw-anzahl-fichte",
+    "groesse": "Verjüngungsplatzhalter je ha bei C66-Klasse 0,5 / 1,0 / 1,5 nach Einwuchsmodell Nordwestdeutschland, führende Baumart Fichte",
+    "wert": 151,
+    "spanne": [
+      106,
+      216
+    ],
+    "einheit": "Pflanzen/ha je Simulationsschritt",
+    "geltung": "Nordwestdeutschland (Betriebsinventur Niedersachsen)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "S. 143, Gl. 16; Anhang 2, Tab. 50, S. 219 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung nE = exp(p0 + p1·c66Kl) je 500 m² × 20 (Koeffizienten siehe Quelle; hier nicht wiedergegeben, weil die Quelle keine Bearbeitung erlaubt): 216 / 151 / 106 je ha. Erzeugt werden Pflanzen von 0,5 m Höhe, Alter 5 Jahre; Schrittlänge im gelesenen Text nicht genannt. Die Vorkommens-Wahrscheinlichkeit folgt einer Potenzfunktion der C66-Klasse (Tab. 49)."
+  },
+  {
+    "id": "vm-einwuchsmodell-nw-anzahl-kiefer",
+    "groesse": "Verjüngungsplatzhalter je ha bei C66-Klasse 0,5 / 1,0 / 1,5 nach Einwuchsmodell Nordwestdeutschland, führende Baumart Kiefer",
+    "wert": 117,
+    "spanne": [
+      65,
+      209
+    ],
+    "einheit": "Pflanzen/ha je Simulationsschritt",
+    "geltung": "Nordwestdeutschland (Betriebsinventur Niedersachsen)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "S. 143, Gl. 16; Anhang 2, Tab. 50, S. 219 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung nE = exp(p0 + p1·c66Kl) je 500 m² × 20 (Koeffizienten siehe Quelle; hier nicht wiedergegeben, weil die Quelle keine Bearbeitung erlaubt): 209 / 117 / 65 je ha. Erzeugt werden Pflanzen von 0,5 m Höhe, Alter 5 Jahre; Schrittlänge im gelesenen Text nicht genannt. Die Vorkommens-Wahrscheinlichkeit folgt einer Potenzfunktion der C66-Klasse (Tab. 49)."
+  },
+  {
+    "id": "vm-platzhalter-deckung-100",
+    "groesse": "Zahl der Verjüngungsplatzhalter für 100 % Deckungsgrad im TreeGrOSS-Modell",
+    "wert": 3200,
+    "einheit": "Pflanzen/ha",
+    "geltung": "Modellkonvention",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "S. 142–143",
+    "status": "belegt",
+    "anmerkung": "feste Kronenbreite 2,52 m; Übergang zum Baum bei 7 cm BHD"
+  },
+  {
+    "id": "vm-mastfrequenz-buche",
+    "groesse": "Mittlerer Abstand der Buchen-Mastjahre (Regionen Mittel- und Nordeuropa, ca. 1986–2014)",
+    "spanne": [
+      2.6,
+      5.5
+    ],
+    "einheit": "Jahre",
+    "geltung": "Mittel- und Nordeuropa",
+    "quelle": "nussbaumer-2016-mastjahre-europa",
+    "fundstelle": "S. 13–14, Tab. 4",
+    "status": "belegt",
+    "anmerkung": "NRW 3, Baden-Württemberg 3,17, Bayern 5 Jahre"
+  },
+  {
+    "id": "vm-mastfrequenz-buche-nrw",
+    "groesse": "Mittlerer Abstand der Buchen-Mastjahre Nordrhein-Westfalen",
+    "wert": 3,
+    "einheit": "Jahre",
+    "geltung": "Nordrhein-Westfalen",
+    "quelle": "nussbaumer-2016-mastjahre-europa",
+    "fundstelle": "Tab. 4, S. 14",
+    "status": "belegt",
+    "anmerkung": "Mastjahre 1995, 1999, 2001, 2004, 2006, 2009, 2011"
+  },
+  {
+    "id": "vm-mastfrequenz-buche-by",
+    "groesse": "Mittlerer Abstand der Buchen-Mastjahre Bayern (2001–2010)",
+    "wert": 5,
+    "einheit": "Jahre",
+    "geltung": "Bayern",
+    "quelle": "nussbaumer-2016-mastjahre-europa",
+    "fundstelle": "Tab. 4, S. 14",
+    "status": "belegt",
+    "anmerkung": "Mastjahre 2003, 2006, 2011 (Reihe ab 2001)"
+  },
+  {
+    "id": "vm-mastfrequenz-eiche",
+    "groesse": "Mittlerer Abstand der Eichen-Mastjahre",
+    "spanne": [
+      2.11,
+      3.67
+    ],
+    "einheit": "Jahre",
+    "geltung": "Mittel- und Nordeuropa",
+    "quelle": "nussbaumer-2016-mastjahre-europa",
+    "fundstelle": "S. 14",
+    "status": "belegt",
+    "anmerkung": "Ausnahme Stieleiche Dänemark 6,33"
+  },
+  {
+    "id": "vm-mastfrequenz-buche-20jh-de",
+    "groesse": "Mittlerer Abstand der Buchenmast in Deutschland im 20. Jahrhundert (Hilton und Packham 2003, zitiert)",
+    "wert": 8.5,
+    "einheit": "Jahre",
+    "geltung": "Deutschland",
+    "quelle": "nussbaumer-2016-mastjahre-europa",
+    "fundstelle": "S. 21",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-buchensaat-keimfaehig-pflanzen",
+    "groesse": "Aus rund 112.500 keimfähigen Bucheckern je ha hervorgegangene Buchen nach Saat unter Fichtenschirm",
+    "spanne": [
+      11180,
+      28780
+    ],
+    "einheit": "Pflanzen/ha",
+    "geltung": "Bayern (Freising, Landshut)",
+    "quelle": "ammer-elkateb-2008-buchensaat",
+    "fundstelle": "S. 39",
+    "status": "belegt",
+    "anmerkung": "nach sieben Vegetationsperioden 8.350–24.750; eigene Rechnung: 10–26 % der keimfähigen Eckern wurden zu Pflanzen"
+  },
+  {
+    "id": "vm-leittriebverbiss-fichte-by-2024",
+    "groesse": "Anteil junger Bäume (20 cm bis max. Verbisshöhe) mit frischem Leittriebverbiss, fichte",
+    "wert": 1.7,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Bayern",
+    "quelle": "stmelf-2024-forstliches-gutachten-bayern",
+    "fundstelle": "Abb. 3, S. 16–17",
+    "status": "belegt",
+    "anmerkung": "1991: 9.7 %"
+  },
+  {
+    "id": "vm-leittriebverbiss-tanne-by-2024",
+    "groesse": "Anteil junger Bäume (20 cm bis max. Verbisshöhe) mit frischem Leittriebverbiss, tanne",
+    "wert": 11.6,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Bayern",
+    "quelle": "stmelf-2024-forstliches-gutachten-bayern",
+    "fundstelle": "Abb. 3, S. 16–17",
+    "status": "belegt",
+    "anmerkung": "1991: 37.1 %"
+  },
+  {
+    "id": "vm-leittriebverbiss-kiefer-by-2024",
+    "groesse": "Anteil junger Bäume (20 cm bis max. Verbisshöhe) mit frischem Leittriebverbiss, kiefer",
+    "wert": 4.1,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Bayern",
+    "quelle": "stmelf-2024-forstliches-gutachten-bayern",
+    "fundstelle": "Abb. 3, S. 16–17",
+    "status": "belegt",
+    "anmerkung": "1991: 7.5 %"
+  },
+  {
+    "id": "vm-leittriebverbiss-buche-by-2024",
+    "groesse": "Anteil junger Bäume (20 cm bis max. Verbisshöhe) mit frischem Leittriebverbiss, buche",
+    "wert": 11.7,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Bayern",
+    "quelle": "stmelf-2024-forstliches-gutachten-bayern",
+    "fundstelle": "Abb. 3, S. 16–17",
+    "status": "belegt",
+    "anmerkung": "1991: 24.1 %"
+  },
+  {
+    "id": "vm-leittriebverbiss-eiche-by-2024",
+    "groesse": "Anteil junger Bäume (20 cm bis max. Verbisshöhe) mit frischem Leittriebverbiss, eiche",
+    "wert": 23.2,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Bayern",
+    "quelle": "stmelf-2024-forstliches-gutachten-bayern",
+    "fundstelle": "Abb. 3, S. 16–17",
+    "status": "belegt",
+    "anmerkung": "1991: 46.1 %"
+  },
+  {
+    "id": "vm-leittriebverbiss-edellaub-by-2024",
+    "groesse": "Anteil junger Bäume (20 cm bis max. Verbisshöhe) mit frischem Leittriebverbiss, edellaub",
+    "wert": 18.6,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Bayern",
+    "quelle": "stmelf-2024-forstliches-gutachten-bayern",
+    "fundstelle": "Abb. 3, S. 16–17",
+    "status": "belegt",
+    "anmerkung": "1991: 35.2 %"
+  },
+  {
+    "id": "vm-verbiss-bwi4-th-eiche",
+    "groesse": "Anteil verbissener Pflanzen in der Verjüngung laut BWI 4, eiche",
+    "wert": 26.8,
+    "einheit": "%",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "pefc-thueringen-2025-waldbericht",
+    "fundstelle": "S. 80, Tab. 14",
+    "status": "belegt",
+    "anmerkung": "sln = sonstige Laubbäume niedriger Lebensdauer; Verbissart (Leittrieb oder gesamt) im Profil nicht näher bestimmt"
+  },
+  {
+    "id": "vm-verbiss-bwi4-th-buche",
+    "groesse": "Anteil verbissener Pflanzen in der Verjüngung laut BWI 4, buche",
+    "wert": 15.0,
+    "einheit": "%",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "pefc-thueringen-2025-waldbericht",
+    "fundstelle": "S. 80, Tab. 14",
+    "status": "belegt",
+    "anmerkung": "sln = sonstige Laubbäume niedriger Lebensdauer; Verbissart (Leittrieb oder gesamt) im Profil nicht näher bestimmt"
+  },
+  {
+    "id": "vm-verbiss-bwi4-th-fichte",
+    "groesse": "Anteil verbissener Pflanzen in der Verjüngung laut BWI 4, fichte",
+    "wert": 2.0,
+    "einheit": "%",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "pefc-thueringen-2025-waldbericht",
+    "fundstelle": "S. 80, Tab. 14",
+    "status": "belegt",
+    "anmerkung": "sln = sonstige Laubbäume niedriger Lebensdauer; Verbissart (Leittrieb oder gesamt) im Profil nicht näher bestimmt"
+  },
+  {
+    "id": "vm-verbiss-bwi4-th-kiefer",
+    "groesse": "Anteil verbissener Pflanzen in der Verjüngung laut BWI 4, kiefer",
+    "wert": 9.2,
+    "einheit": "%",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "pefc-thueringen-2025-waldbericht",
+    "fundstelle": "S. 80, Tab. 14",
+    "status": "belegt",
+    "anmerkung": "sln = sonstige Laubbäume niedriger Lebensdauer; Verbissart (Leittrieb oder gesamt) im Profil nicht näher bestimmt"
+  },
+  {
+    "id": "vm-verbiss-bwi4-th-birke",
+    "groesse": "Anteil verbissener Pflanzen in der Verjüngung laut BWI 4, birke",
+    "wert": 25.4,
+    "einheit": "%",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "pefc-thueringen-2025-waldbericht",
+    "fundstelle": "S. 80, Tab. 14",
+    "status": "belegt",
+    "anmerkung": "sln = sonstige Laubbäume niedriger Lebensdauer; Verbissart (Leittrieb oder gesamt) im Profil nicht näher bestimmt"
+  },
+  {
+    "id": "vm-verbiss-bwi4-th-laub",
+    "groesse": "Anteil verbissener Pflanzen in der Verjüngung laut BWI 4, laub",
+    "wert": 24.9,
+    "einheit": "%",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "pefc-thueringen-2025-waldbericht",
+    "fundstelle": "S. 80, Tab. 14",
+    "status": "belegt",
+    "anmerkung": "sln = sonstige Laubbäume niedriger Lebensdauer; Verbissart (Leittrieb oder gesamt) im Profil nicht näher bestimmt"
+  },
+  {
+    "id": "vm-verbiss-bwi4-th-nadel",
+    "groesse": "Anteil verbissener Pflanzen in der Verjüngung laut BWI 4, nadel",
+    "wert": 2.5,
+    "einheit": "%",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "pefc-thueringen-2025-waldbericht",
+    "fundstelle": "S. 80, Tab. 14",
+    "status": "belegt",
+    "anmerkung": "sln = sonstige Laubbäume niedriger Lebensdauer; Verbissart (Leittrieb oder gesamt) im Profil nicht näher bestimmt"
+  },
+  {
+    "id": "vm-verbiss-bwi4-th-sln",
+    "groesse": "Anteil verbissener Pflanzen in der Verjüngung laut BWI 4, sln",
+    "wert": 43.7,
+    "einheit": "%",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "pefc-thueringen-2025-waldbericht",
+    "fundstelle": "S. 80, Tab. 14",
+    "status": "belegt",
+    "anmerkung": "sln = sonstige Laubbäume niedriger Lebensdauer; Verbissart (Leittrieb oder gesamt) im Profil nicht näher bestimmt"
+  },
+  {
+    "id": "vm-zaunanteil-verjuengung-by",
+    "groesse": "Anteil vollständig geschützter (meist gezäunter) Verjüngungsflächen der Inventur",
+    "wert": 17.4,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Bayern",
+    "quelle": "stmelf-2024-forstliches-gutachten-bayern",
+    "fundstelle": "S. 6–7",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-hoehenverlust-leittriebverbiss",
+    "groesse": "Verlust an Höhenzuwachs durch einen Leittriebverbiss (Tanne: oft zwei Jahre)",
+    "wert": 1,
+    "spanne": [
+      1,
+      2
+    ],
+    "einheit": "Jahre Höhenzuwachs",
+    "geltung": "Bayern (Darstellung der Forstverwaltung)",
+    "quelle": "stmelf-2024-forstliches-gutachten-bayern",
+    "fundstelle": "S. 14–15",
+    "status": "belegt",
+    "anmerkung": "1 Jahr in der Regel, Tanne oft 2 Jahre; Verwaltungsaussage ohne Messdaten"
+  },
+  {
+    "id": "vm-mortalitaet-kiefer-ch",
+    "groesse": "Mittlere jährliche Mortalität ungestörter Versuchsflächen 1898–2013, kiefer (Bäume ab 5 cm BHD)",
+    "wert": 1.3,
+    "einheit": "%/a",
+    "geltung": "Schweiz",
+    "quelle": "etzold-2019-mortalitaet-schweiz",
+    "fundstelle": "Tab. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-mortalitaet-fichte-ch",
+    "groesse": "Mittlere jährliche Mortalität ungestörter Versuchsflächen 1898–2013, fichte (Bäume ab 5 cm BHD)",
+    "wert": 1.0,
+    "einheit": "%/a",
+    "geltung": "Schweiz",
+    "quelle": "etzold-2019-mortalitaet-schweiz",
+    "fundstelle": "Tab. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-mortalitaet-tanne-ch",
+    "groesse": "Mittlere jährliche Mortalität ungestörter Versuchsflächen 1898–2013, tanne (Bäume ab 5 cm BHD)",
+    "wert": 1.8,
+    "einheit": "%/a",
+    "geltung": "Schweiz",
+    "quelle": "etzold-2019-mortalitaet-schweiz",
+    "fundstelle": "Tab. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-mortalitaet-buche-ch",
+    "groesse": "Mittlere jährliche Mortalität ungestörter Versuchsflächen 1898–2013, buche (Bäume ab 5 cm BHD)",
+    "wert": 1.3,
+    "einheit": "%/a",
+    "geltung": "Schweiz",
+    "quelle": "etzold-2019-mortalitaet-schweiz",
+    "fundstelle": "Tab. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-mortalitaet-eiche-ch",
+    "groesse": "Mittlere jährliche Mortalität ungestörter Versuchsflächen 1898–2013, eiche (Bäume ab 5 cm BHD)",
+    "wert": 2.0,
+    "einheit": "%/a",
+    "geltung": "Schweiz",
+    "quelle": "etzold-2019-mortalitaet-schweiz",
+    "fundstelle": "Tab. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-mortalitaet-alle-ch",
+    "groesse": "Mittlere jährliche Mortalität aller Arten ungestörter Versuchsflächen 1898–2013",
+    "wert": 1.5,
+    "spanne": [
+      0,
+      13
+    ],
+    "einheit": "%/a",
+    "geltung": "Schweiz",
+    "quelle": "etzold-2019-mortalitaet-schweiz",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "95 % der Flächen unter 6 %/a"
+  },
+  {
+    "id": "vm-mortalitaet-nwr-tanne",
+    "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, tanne",
+    "wert": 1.3,
+    "einheit": "%/a",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "Tab. 3, S. 529",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-mortalitaet-nwr-bergahorn",
+    "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, bergahorn",
+    "wert": 1.7,
+    "einheit": "%/a",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "Tab. 3, S. 529",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-mortalitaet-nwr-birke",
+    "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, birke",
+    "wert": 4.5,
+    "einheit": "%/a",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "Tab. 3, S. 529",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-mortalitaet-nwr-hainbuche",
+    "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, hainbuche",
+    "wert": 2.2,
+    "einheit": "%/a",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "Tab. 3, S. 529",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-mortalitaet-nwr-buche",
+    "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, buche",
+    "wert": 1.4,
+    "einheit": "%/a",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "Tab. 3, S. 529",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-mortalitaet-nwr-esche",
+    "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, esche",
+    "wert": 2.2,
+    "einheit": "%/a",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "Tab. 3, S. 529",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-mortalitaet-nwr-fichte",
+    "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, fichte",
+    "wert": 1.5,
+    "einheit": "%/a",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "Tab. 3, S. 529",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-mortalitaet-nwr-kiefer",
+    "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, kiefer",
+    "wert": 1.7,
+    "einheit": "%/a",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "Tab. 3, S. 529",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-mortalitaet-nwr-eiche",
+    "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, eiche",
+    "wert": 2.0,
+    "einheit": "%/a",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "Tab. 3, S. 529",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-mortalitaet-nwr-linde",
+    "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, linde",
+    "wert": 1.5,
+    "einheit": "%/a",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "Tab. 3, S. 529",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-mortalitaet-nwr-bergulme",
+    "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, bergulme",
+    "wert": 1.8,
+    "einheit": "%/a",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "Tab. 3, S. 529",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-mortalitaet-nwr-feldahorn",
+    "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, feldahorn",
+    "wert": 2.2,
+    "einheit": "%/a",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "Tab. 3, S. 529",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-mortalitaet-nwr-mehlbeere",
+    "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, mehlbeere",
+    "wert": 3.3,
+    "einheit": "%/a",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "Tab. 3, S. 529",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-mortalitaet-nwr-alle",
+    "groesse": "Mittlere jährliche Mortalität aller Arten ab 7 cm BHD in Naturwaldreservaten",
+    "wert": 1.5,
+    "spanne": [
+      0,
+      6.5
+    ],
+    "einheit": "%/a",
+    "geltung": "Schweiz und Niedersachsen",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "S. 524",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-gmax-eiche",
+    "groesse": "Maximale Bestandesgrundfläche nach erweiterter Competition-Density-Regel (Döbbeler 2004) bei Oberhöhe 20 / 30 m, eiche",
+    "wert": 30.6,
+    "spanne": [
+      27.4,
+      30.6
+    ],
+    "einheit": "m²/ha",
+    "geltung": "Nordwestdeutschland (Douglasie: Südwest)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "S. 139, Gl. 12; Anhang 1, Tab. 29–33 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus der im Anhang angegebenen Funktion: 27.4 m²/ha bei 20 m, 30.6 m²/ha bei 30 m Oberhöhe"
+  },
+  {
+    "id": "vm-gmax-buche",
+    "groesse": "Maximale Bestandesgrundfläche nach erweiterter Competition-Density-Regel (Döbbeler 2004) bei Oberhöhe 20 / 30 m, buche",
+    "wert": 42.7,
+    "spanne": [
+      39.4,
+      42.7
+    ],
+    "einheit": "m²/ha",
+    "geltung": "Nordwestdeutschland (Douglasie: Südwest)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "S. 139, Gl. 12; Anhang 1, Tab. 29–33 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus der im Anhang angegebenen Funktion: 39.4 m²/ha bei 20 m, 42.7 m²/ha bei 30 m Oberhöhe"
+  },
+  {
+    "id": "vm-gmax-fichte",
+    "groesse": "Maximale Bestandesgrundfläche nach erweiterter Competition-Density-Regel (Döbbeler 2004) bei Oberhöhe 20 / 30 m, fichte",
+    "wert": 60.1,
+    "spanne": [
+      49.5,
+      60.1
+    ],
+    "einheit": "m²/ha",
+    "geltung": "Nordwestdeutschland (Douglasie: Südwest)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "S. 139, Gl. 12; Anhang 1, Tab. 29–33 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus der im Anhang angegebenen Funktion: 49.5 m²/ha bei 20 m, 60.1 m²/ha bei 30 m Oberhöhe"
+  },
+  {
+    "id": "vm-gmax-douglasie",
+    "groesse": "Maximale Bestandesgrundfläche nach erweiterter Competition-Density-Regel (Döbbeler 2004) bei Oberhöhe 20 / 30 m, douglasie",
+    "wert": 66.3,
+    "spanne": [
+      52.3,
+      66.3
+    ],
+    "einheit": "m²/ha",
+    "geltung": "Nordwestdeutschland (Douglasie: Südwest)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "S. 139, Gl. 12; Anhang 1, Tab. 29–33 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus der im Anhang angegebenen Funktion: 52.3 m²/ha bei 20 m, 66.3 m²/ha bei 30 m Oberhöhe"
+  },
+  {
+    "id": "vm-gmax-kiefer",
+    "groesse": "Maximale Bestandesgrundfläche nach erweiterter Competition-Density-Regel (Döbbeler 2004) bei Oberhöhe 20 / 30 m, kiefer",
+    "wert": 42.5,
+    "spanne": [
+      40.2,
+      42.5
+    ],
+    "einheit": "m²/ha",
+    "geltung": "Nordwestdeutschland (Douglasie: Südwest)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "S. 139, Gl. 12; Anhang 1, Tab. 29–33 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus der im Anhang angegebenen Funktion: 40.2 m²/ha bei 20 m, 42.5 m²/ha bei 30 m Oberhöhe"
+  },
+  {
+    "id": "vm-hoechstalter-modell-eiche",
+    "groesse": "Höchstalter im Modell TreeGrOSS (danach sinkende Überlebenswahrscheinlichkeit), eiche",
+    "wert": 600,
+    "einheit": "Jahre",
+    "geltung": "Nordwestdeutschland (Modelleinstellung)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "S. 140–141, Gl. 14; Anhang 1, Tab. 29–47",
+    "status": "belegt",
+    "anmerkung": "Modellvoreinstellung, kein Messwert"
+  },
+  {
+    "id": "vm-hoechstalter-modell-buche",
+    "groesse": "Höchstalter im Modell TreeGrOSS (danach sinkende Überlebenswahrscheinlichkeit), buche",
+    "wert": 300,
+    "einheit": "Jahre",
+    "geltung": "Nordwestdeutschland (Modelleinstellung)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "S. 140–141, Gl. 14; Anhang 1, Tab. 29–47",
+    "status": "belegt",
+    "anmerkung": "Modellvoreinstellung, kein Messwert"
+  },
+  {
+    "id": "vm-hoechstalter-modell-fichte",
+    "groesse": "Höchstalter im Modell TreeGrOSS (danach sinkende Überlebenswahrscheinlichkeit), fichte",
+    "wert": 240,
+    "einheit": "Jahre",
+    "geltung": "Nordwestdeutschland (Modelleinstellung)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "S. 140–141, Gl. 14; Anhang 1, Tab. 29–47",
+    "status": "belegt",
+    "anmerkung": "Modellvoreinstellung, kein Messwert"
+  },
+  {
+    "id": "vm-hoechstalter-modell-douglasie",
+    "groesse": "Höchstalter im Modell TreeGrOSS (danach sinkende Überlebenswahrscheinlichkeit), douglasie",
+    "wert": 280,
+    "einheit": "Jahre",
+    "geltung": "Nordwestdeutschland (Modelleinstellung)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "S. 140–141, Gl. 14; Anhang 1, Tab. 29–47",
+    "status": "belegt",
+    "anmerkung": "Modellvoreinstellung, kein Messwert"
+  },
+  {
+    "id": "vm-hoechstalter-modell-kiefer",
+    "groesse": "Höchstalter im Modell TreeGrOSS (danach sinkende Überlebenswahrscheinlichkeit), kiefer",
+    "wert": 280,
+    "einheit": "Jahre",
+    "geltung": "Nordwestdeutschland (Modelleinstellung)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "S. 140–141, Gl. 14; Anhang 1, Tab. 29–47",
+    "status": "belegt",
+    "anmerkung": "Modellvoreinstellung, kein Messwert"
+  },
+  {
+    "id": "vm-hoechstalter-modell-hainbuche",
+    "groesse": "Höchstalter im Modell TreeGrOSS (danach sinkende Überlebenswahrscheinlichkeit), hainbuche",
+    "wert": 300,
+    "einheit": "Jahre",
+    "geltung": "Nordwestdeutschland (Modelleinstellung)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "S. 140–141, Gl. 14; Anhang 1, Tab. 29–47",
+    "status": "belegt",
+    "anmerkung": "Modellvoreinstellung, kein Messwert"
+  },
+  {
+    "id": "vm-hoechstalter-modell-esche",
+    "groesse": "Höchstalter im Modell TreeGrOSS (danach sinkende Überlebenswahrscheinlichkeit), esche",
+    "wert": 300,
+    "einheit": "Jahre",
+    "geltung": "Nordwestdeutschland (Modelleinstellung)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "S. 140–141, Gl. 14; Anhang 1, Tab. 29–47",
+    "status": "belegt",
+    "anmerkung": "Modellvoreinstellung, kein Messwert"
+  },
+  {
+    "id": "vm-hoechstalter-modell-bergahorn",
+    "groesse": "Höchstalter im Modell TreeGrOSS (danach sinkende Überlebenswahrscheinlichkeit), bergahorn",
+    "wert": 280,
+    "einheit": "Jahre",
+    "geltung": "Nordwestdeutschland (Modelleinstellung)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "S. 140–141, Gl. 14; Anhang 1, Tab. 29–47",
+    "status": "belegt",
+    "anmerkung": "Modellvoreinstellung, kein Messwert"
+  },
+  {
+    "id": "vm-hoechstalter-modell-winterlinde",
+    "groesse": "Höchstalter im Modell TreeGrOSS (danach sinkende Überlebenswahrscheinlichkeit), winterlinde",
+    "wert": 280,
+    "einheit": "Jahre",
+    "geltung": "Nordwestdeutschland (Modelleinstellung)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "S. 140–141, Gl. 14; Anhang 1, Tab. 29–47",
+    "status": "belegt",
+    "anmerkung": "Modellvoreinstellung, kein Messwert"
+  },
+  {
+    "id": "vm-hoechstalter-modell-moorbirke",
+    "groesse": "Höchstalter im Modell TreeGrOSS (danach sinkende Überlebenswahrscheinlichkeit), moorbirke",
+    "wert": 90,
+    "einheit": "Jahre",
+    "geltung": "Nordwestdeutschland (Modelleinstellung)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "S. 140–141, Gl. 14; Anhang 1, Tab. 29–47",
+    "status": "belegt",
+    "anmerkung": "Modellvoreinstellung, kein Messwert"
+  },
+  {
+    "id": "vm-hoechstalter-modell-roterle",
+    "groesse": "Höchstalter im Modell TreeGrOSS (danach sinkende Überlebenswahrscheinlichkeit), roterle",
+    "wert": 125,
+    "einheit": "Jahre",
+    "geltung": "Nordwestdeutschland (Modelleinstellung)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "S. 140–141, Gl. 14; Anhang 1, Tab. 29–47",
+    "status": "belegt",
+    "anmerkung": "Modellvoreinstellung, kein Messwert"
+  },
+  {
+    "id": "vm-hoechstalter-modell-eberesche",
+    "groesse": "Höchstalter im Modell TreeGrOSS (danach sinkende Überlebenswahrscheinlichkeit), eberesche",
+    "wert": 120,
+    "einheit": "Jahre",
+    "geltung": "Nordwestdeutschland (Modelleinstellung)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "S. 140–141, Gl. 14; Anhang 1, Tab. 29–47",
+    "status": "belegt",
+    "anmerkung": "Modellvoreinstellung, kein Messwert"
+  },
+  {
+    "id": "vm-hoechstalter-modell-laerche",
+    "groesse": "Höchstalter im Modell TreeGrOSS (danach sinkende Überlebenswahrscheinlichkeit), laerche",
+    "wert": 240,
+    "einheit": "Jahre",
+    "geltung": "Nordwestdeutschland (Modelleinstellung)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "S. 140–141, Gl. 14; Anhang 1, Tab. 29–47",
+    "status": "belegt",
+    "anmerkung": "Modellvoreinstellung, kein Messwert"
+  },
+  {
+    "id": "vm-hoechstalter-buche-keula",
+    "groesse": "Älteste gemessene Buche im Plenterwald Keula (87 cm BHD)",
+    "wert": 285,
+    "einheit": "Jahre",
+    "geltung": "Thüringen (Keula)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 677",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-totholz-k-buche",
+    "groesse": "Abbaukonstante k liegender Stämme (exponentielles Modell), buche",
+    "wert": 0.054,
+    "spanne": [
+      0.048,
+      0.059
+    ],
+    "einheit": "1/a",
+    "geltung": "Deutschland (Sturmwurfflächen)",
+    "quelle": "herrmann-2015-totholzabbau-buche-fichte-kiefer",
+    "fundstelle": "S. 5; Tab. 3, S. 6",
+    "status": "belegt",
+    "anmerkung": "Spanne = 95-%-Vertrauensbereich"
+  },
+  {
+    "id": "vm-totholz-halbwert-buche",
+    "groesse": "Zeit bis 50 % Masseverlust liegender Stämme, buche",
+    "wert": 13,
+    "einheit": "Jahre",
+    "geltung": "Deutschland",
+    "quelle": "herrmann-2015-totholzabbau-buche-fichte-kiefer",
+    "fundstelle": "S. 5",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-totholz-k-fichte",
+    "groesse": "Abbaukonstante k liegender Stämme (exponentielles Modell), fichte",
+    "wert": 0.033,
+    "spanne": [
+      0.03,
+      0.035
+    ],
+    "einheit": "1/a",
+    "geltung": "Deutschland (Sturmwurfflächen)",
+    "quelle": "herrmann-2015-totholzabbau-buche-fichte-kiefer",
+    "fundstelle": "S. 5; Tab. 3, S. 6",
+    "status": "belegt",
+    "anmerkung": "Spanne = 95-%-Vertrauensbereich"
+  },
+  {
+    "id": "vm-totholz-halbwert-fichte",
+    "groesse": "Zeit bis 50 % Masseverlust liegender Stämme, fichte",
+    "wert": 21,
+    "einheit": "Jahre",
+    "geltung": "Deutschland",
+    "quelle": "herrmann-2015-totholzabbau-buche-fichte-kiefer",
+    "fundstelle": "S. 5",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-totholz-k-kiefer",
+    "groesse": "Abbaukonstante k liegender Stämme (exponentielles Modell), kiefer",
+    "wert": 0.032,
+    "spanne": [
+      0.028,
+      0.035
+    ],
+    "einheit": "1/a",
+    "geltung": "Deutschland (Sturmwurfflächen)",
+    "quelle": "herrmann-2015-totholzabbau-buche-fichte-kiefer",
+    "fundstelle": "S. 5; Tab. 3, S. 6",
+    "status": "belegt",
+    "anmerkung": "Spanne = 95-%-Vertrauensbereich"
+  },
+  {
+    "id": "vm-totholz-halbwert-kiefer",
+    "groesse": "Zeit bis 50 % Masseverlust liegender Stämme, kiefer",
+    "wert": 22,
+    "einheit": "Jahre",
+    "geltung": "Deutschland",
+    "quelle": "herrmann-2015-totholzabbau-buche-fichte-kiefer",
+    "fundstelle": "S. 5",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-totholz-k-dm-buche",
+    "groesse": "Abbaukonstante k nach Durchmesser unter 20 / 20–40 / über 40 cm, buche",
+    "wert": 0.055,
+    "spanne": [
+      0.035,
+      0.078
+    ],
+    "einheit": "1/a",
+    "geltung": "Deutschland",
+    "quelle": "herrmann-2015-totholzabbau-buche-fichte-kiefer",
+    "fundstelle": "Tab. 3, S. 6",
+    "status": "belegt",
+    "anmerkung": "0.078 / 0.055 / 0.035"
+  },
+  {
+    "id": "vm-totholz-k-dm-fichte",
+    "groesse": "Abbaukonstante k nach Durchmesser unter 20 / 20–40 / über 40 cm, fichte",
+    "wert": 0.036,
+    "spanne": [
+      0.027,
+      0.036
+    ],
+    "einheit": "1/a",
+    "geltung": "Deutschland",
+    "quelle": "herrmann-2015-totholzabbau-buche-fichte-kiefer",
+    "fundstelle": "Tab. 3, S. 6",
+    "status": "belegt",
+    "anmerkung": "0.034 / 0.036 / 0.027"
+  },
+  {
+    "id": "vm-totholz-k-dm-kiefer",
+    "groesse": "Abbaukonstante k nach Durchmesser unter 20 / 20–40 / über 40 cm, kiefer",
+    "wert": 0.03,
+    "spanne": [
+      0.021,
+      0.05
+    ],
+    "einheit": "1/a",
+    "geltung": "Deutschland",
+    "quelle": "herrmann-2015-totholzabbau-buche-fichte-kiefer",
+    "fundstelle": "Tab. 3, S. 6",
+    "status": "belegt",
+    "anmerkung": "0.05 / 0.03 / 0.021"
+  },
+  {
+    "id": "vm-totholz-verweildauer-buche",
+    "groesse": "Verweildauer in den Zersetzungsstufen 1 / 2 / 3 / 4, buche",
+    "wert": 54.8,
+    "einheit": "Jahre",
+    "geltung": "Deutschland",
+    "quelle": "herrmann-2015-totholzabbau-buche-fichte-kiefer",
+    "fundstelle": "Tab. 6, S. 9",
+    "status": "belegt",
+    "anmerkung": "Summe; Stufen 6.7 / 10.7 / 15.8 / 21.6 Jahre"
+  },
+  {
+    "id": "vm-totholz-verweildauer-fichte",
+    "groesse": "Verweildauer in den Zersetzungsstufen 1 / 2 / 3 / 4, fichte",
+    "wert": 87.7,
+    "einheit": "Jahre",
+    "geltung": "Deutschland",
+    "quelle": "herrmann-2015-totholzabbau-buche-fichte-kiefer",
+    "fundstelle": "Tab. 6, S. 9",
+    "status": "belegt",
+    "anmerkung": "Summe; Stufen 8.6 / 15.3 / 25.3 / 38.5 Jahre"
+  },
+  {
+    "id": "vm-totholz-verweildauer-kiefer",
+    "groesse": "Verweildauer in den Zersetzungsstufen 1 / 2 / 3 / 4, kiefer",
+    "wert": 99.8,
+    "einheit": "Jahre",
+    "geltung": "Deutschland",
+    "quelle": "herrmann-2015-totholzabbau-buche-fichte-kiefer",
+    "fundstelle": "Tab. 6, S. 9",
+    "status": "belegt",
+    "anmerkung": "Summe; Stufen 6 / 14 / 28.3 / 51.5 Jahre"
+  },
+  {
+    "id": "vm-totholz-k-frueh-hainbuche",
+    "groesse": "Frühe Abbaurate (Dichteverlust in den ersten 6,5 Jahren), hainbuche",
+    "wert": 0.077,
+    "einheit": "1/a",
+    "geltung": "Deutschland (Biodiversitäts-Exploratorien, u. a. Hainich-Dün)",
+    "quelle": "kahl-2017-zersetzungsraten-13-baumarten",
+    "fundstelle": "Anhang Tab. A3-1",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung Halbwertszeit 0,693/k = 9 Jahre (nur Anfangsphase, ohne Fragmentierung)"
+  },
+  {
+    "id": "vm-totholz-k-frueh-buche",
+    "groesse": "Frühe Abbaurate (Dichteverlust in den ersten 6,5 Jahren), buche",
+    "wert": 0.065,
+    "einheit": "1/a",
+    "geltung": "Deutschland (Biodiversitäts-Exploratorien, u. a. Hainich-Dün)",
+    "quelle": "kahl-2017-zersetzungsraten-13-baumarten",
+    "fundstelle": "Anhang Tab. A3-1",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung Halbwertszeit 0,693/k = 11 Jahre (nur Anfangsphase, ohne Fragmentierung)"
+  },
+  {
+    "id": "vm-totholz-k-frueh-pappel",
+    "groesse": "Frühe Abbaurate (Dichteverlust in den ersten 6,5 Jahren), pappel",
+    "wert": 0.051,
+    "einheit": "1/a",
+    "geltung": "Deutschland (Biodiversitäts-Exploratorien, u. a. Hainich-Dün)",
+    "quelle": "kahl-2017-zersetzungsraten-13-baumarten",
+    "fundstelle": "Anhang Tab. A3-1",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung Halbwertszeit 0,693/k = 14 Jahre (nur Anfangsphase, ohne Fragmentierung)"
+  },
+  {
+    "id": "vm-totholz-k-frueh-ahorn",
+    "groesse": "Frühe Abbaurate (Dichteverlust in den ersten 6,5 Jahren), ahorn",
+    "wert": 0.05,
+    "einheit": "1/a",
+    "geltung": "Deutschland (Biodiversitäts-Exploratorien, u. a. Hainich-Dün)",
+    "quelle": "kahl-2017-zersetzungsraten-13-baumarten",
+    "fundstelle": "Anhang Tab. A3-1",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung Halbwertszeit 0,693/k = 14 Jahre (nur Anfangsphase, ohne Fragmentierung)"
+  },
+  {
+    "id": "vm-totholz-k-frueh-birke",
+    "groesse": "Frühe Abbaurate (Dichteverlust in den ersten 6,5 Jahren), birke",
+    "wert": 0.037,
+    "einheit": "1/a",
+    "geltung": "Deutschland (Biodiversitäts-Exploratorien, u. a. Hainich-Dün)",
+    "quelle": "kahl-2017-zersetzungsraten-13-baumarten",
+    "fundstelle": "Anhang Tab. A3-1",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung Halbwertszeit 0,693/k = 19 Jahre (nur Anfangsphase, ohne Fragmentierung)"
+  },
+  {
+    "id": "vm-totholz-k-frueh-linde",
+    "groesse": "Frühe Abbaurate (Dichteverlust in den ersten 6,5 Jahren), linde",
+    "wert": 0.035,
+    "einheit": "1/a",
+    "geltung": "Deutschland (Biodiversitäts-Exploratorien, u. a. Hainich-Dün)",
+    "quelle": "kahl-2017-zersetzungsraten-13-baumarten",
+    "fundstelle": "Anhang Tab. A3-1",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung Halbwertszeit 0,693/k = 20 Jahre (nur Anfangsphase, ohne Fragmentierung)"
+  },
+  {
+    "id": "vm-totholz-k-frueh-fichte",
+    "groesse": "Frühe Abbaurate (Dichteverlust in den ersten 6,5 Jahren), fichte",
+    "wert": 0.035,
+    "einheit": "1/a",
+    "geltung": "Deutschland (Biodiversitäts-Exploratorien, u. a. Hainich-Dün)",
+    "quelle": "kahl-2017-zersetzungsraten-13-baumarten",
+    "fundstelle": "Anhang Tab. A3-1",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung Halbwertszeit 0,693/k = 20 Jahre (nur Anfangsphase, ohne Fragmentierung)"
+  },
+  {
+    "id": "vm-totholz-k-frueh-kirsche",
+    "groesse": "Frühe Abbaurate (Dichteverlust in den ersten 6,5 Jahren), kirsche",
+    "wert": 0.031,
+    "einheit": "1/a",
+    "geltung": "Deutschland (Biodiversitäts-Exploratorien, u. a. Hainich-Dün)",
+    "quelle": "kahl-2017-zersetzungsraten-13-baumarten",
+    "fundstelle": "Anhang Tab. A3-1",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung Halbwertszeit 0,693/k = 22 Jahre (nur Anfangsphase, ohne Fragmentierung)"
+  },
+  {
+    "id": "vm-totholz-k-frueh-eiche",
+    "groesse": "Frühe Abbaurate (Dichteverlust in den ersten 6,5 Jahren), eiche",
+    "wert": 0.021,
+    "einheit": "1/a",
+    "geltung": "Deutschland (Biodiversitäts-Exploratorien, u. a. Hainich-Dün)",
+    "quelle": "kahl-2017-zersetzungsraten-13-baumarten",
+    "fundstelle": "Anhang Tab. A3-1",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung Halbwertszeit 0,693/k = 33 Jahre (nur Anfangsphase, ohne Fragmentierung)"
+  },
+  {
+    "id": "vm-totholz-k-frueh-esche",
+    "groesse": "Frühe Abbaurate (Dichteverlust in den ersten 6,5 Jahren), esche",
+    "wert": 0.019,
+    "einheit": "1/a",
+    "geltung": "Deutschland (Biodiversitäts-Exploratorien, u. a. Hainich-Dün)",
+    "quelle": "kahl-2017-zersetzungsraten-13-baumarten",
+    "fundstelle": "Anhang Tab. A3-1",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung Halbwertszeit 0,693/k = 36 Jahre (nur Anfangsphase, ohne Fragmentierung)"
+  },
+  {
+    "id": "vm-totholz-k-frueh-kiefer",
+    "groesse": "Frühe Abbaurate (Dichteverlust in den ersten 6,5 Jahren), kiefer",
+    "wert": 0.016,
+    "einheit": "1/a",
+    "geltung": "Deutschland (Biodiversitäts-Exploratorien, u. a. Hainich-Dün)",
+    "quelle": "kahl-2017-zersetzungsraten-13-baumarten",
+    "fundstelle": "Anhang Tab. A3-1",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung Halbwertszeit 0,693/k = 43 Jahre (nur Anfangsphase, ohne Fragmentierung)"
+  },
+  {
+    "id": "vm-totholz-k-frueh-laerche",
+    "groesse": "Frühe Abbaurate (Dichteverlust in den ersten 6,5 Jahren), laerche",
+    "wert": 0.004,
+    "einheit": "1/a",
+    "geltung": "Deutschland (Biodiversitäts-Exploratorien, u. a. Hainich-Dün)",
+    "quelle": "kahl-2017-zersetzungsraten-13-baumarten",
+    "fundstelle": "Anhang Tab. A3-1",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung Halbwertszeit 0,693/k = 173 Jahre (nur Anfangsphase, ohne Fragmentierung)"
+  },
+  {
+    "id": "vm-totholz-k-frueh-douglasie",
+    "groesse": "Frühe Abbaurate (Dichteverlust in den ersten 6,5 Jahren), douglasie",
+    "wert": 0.002,
+    "einheit": "1/a",
+    "geltung": "Deutschland (Biodiversitäts-Exploratorien, u. a. Hainich-Dün)",
+    "quelle": "kahl-2017-zersetzungsraten-13-baumarten",
+    "fundstelle": "Anhang Tab. A3-1",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung Halbwertszeit 0,693/k = 346 Jahre (nur Anfangsphase, ohne Fragmentierung)"
+  },
+  {
+    "id": "vm-totholz-treegross-laubholz",
+    "groesse": "Linearer Totholzabbau im Modell TreeGrOSS: Restanteil 1 − (t − 5)/30 (Laubbaumarten außer Buche, auch Japanische Lärche); vollständig nach",
+    "wert": 35,
+    "einheit": "Jahre",
+    "geltung": "Modelleinstellung Nordwestdeutschland",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "Anhang 1, Tab. 29–37, 40–43, 47",
+    "status": "belegt",
+    "anmerkung": "Nadelholz (Fichte, Douglasie, Kiefer, Europäische Lärche) Divisor 50, vollständig nach 55 Jahren; Buche nach Meyer et al. 2009: Restanteil 1 − (1 − e^(−0,0658·t))^2,2529, eigene Rechnung Hälfte nach 20 Jahren, 95 % nach 58 Jahren (Bezug von t im gelesenen Text nicht erläutert)"
+  }
+]

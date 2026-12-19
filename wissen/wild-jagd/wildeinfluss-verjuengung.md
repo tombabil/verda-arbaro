@@ -81,6 +81,7 @@ Status deshalb `umstritten`: Die Höhe des Verbisses ist bundesweit belegt; wie 
 - Verbisswahrscheinlichkeit je Baumart: Edellaub- und Weichlaubhölzer hoch, Buche mittel, Fichte und Kiefer niedrig (qualitativ belegt, Faktoren noch zu kalibrieren).
 - Ausgangswert: etwa 25 % geschädigte Jungpflanzen bei durchschnittlichem Wildeinfluss.
 - Schutzoptionen mit Kosten (Preisstand 2012, als Untergrenze verwenden).
+- Modellvorschlag für Verbiss als Zuwachsverlust (ein Jahr Höhenzuwachs je Leittriebverbiss, Tanne zwei) und bayerische Vergleichsreihe 1991–2024: `wissen/waldbau/verjuengung-und-mortalitaet-im-einzelbaummodell.md`.
 
 ## Offene Fragen
 

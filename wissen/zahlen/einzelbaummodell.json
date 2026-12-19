@@ -1,0 +1,1500 @@
+[
+ {
+  "id": "ebm-schelhaas-dzuwachs-fagus",
+  "groesse": "Koeffizienten des Durchmesserzuwachsmodells (Gompertz-Ableitung), Buche; Wert = erklärte Varianz R²*",
+  "wert": 0.25,
+  "einheit": "R²* (Koeffizienten siehe Feld koeffizienten)",
+  "bezugsjahr": 2018,
+  "geltung": "Europa (10 nationale Inventuren, darunter BWI 1987–2012); Thüringen nicht gesondert geprüft",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Gl. 2–4 (S. 6); Tab. 3 (S. 8–10); Tab. 4 (S. 10)",
+  "status": "belegt",
+  "modell": "dD/dt [mm/a] = b1*D + b2*D*ln(D), D = BHD in mm; b1 = c1 + Summe(theta1_i*X_i), b2 = c2 + Summe(theta2_i*X_i)",
+  "artengruppe_quelle": "Fagus sylvatica",
+  "koeffizienten": {
+   "c": {
+    "theta1": -0.453,
+    "theta2": 0.0485
+   },
+   "F-BA": {
+    "theta1": 0.000627,
+    "theta2": -9.59e-05
+   },
+   "F-lnBA": {
+    "theta1": -0.0556,
+    "theta2": 0.00838
+   },
+   "W-TaR": {
+    "theta1": -1.1e-05,
+    "theta2": 1.7e-06
+   },
+   "W-ISO": {
+    "theta1": -0.123,
+    "theta2": 0.0178
+   },
+   "W-MaDR": {
+    "theta1": 0.00424,
+    "theta2": -0.000596
+   },
+   "W-ThHUi": {
+    "theta1": 6.9e-06,
+    "theta2": 8.34e-08
+   },
+   "W-ThARi": {
+    "theta1": 0.000269,
+    "theta2": -4.46e-05
+   },
+   "W-SDmPET": {
+    "theta1": -0.000454,
+    "theta2": 5.58e-05
+   },
+   "W-MweqT": {
+    "theta1": 0.00096,
+    "theta2": -0.00014
+   },
+   "W-MdrqT": {
+    "theta1": -0.000373,
+    "theta2": 5.33e-05
+   },
+   "C-MaT": {
+    "theta1": -2.74e-05,
+    "theta2": 1.04e-05
+   },
+   "C-ISO": {
+    "theta1": 0.00182,
+    "theta2": -0.000289
+   },
+   "C-MINwamT": {
+    "theta1": 0.000256,
+    "theta2": -3.76e-05
+   },
+   "S-CLYPPT": {
+    "theta1": -0.000678,
+    "theta2": 0.000105
+   },
+   "S-SLTPPT": {
+    "theta1": -0.000587,
+    "theta2": 9.68e-05
+   },
+   "S-BLD": {
+    "theta1": 3.47e-05,
+    "theta2": -5.01e-06
+   },
+   "S-BDRICM": {
+    "theta1": 6.87e-05,
+    "theta2": -9.11e-06
+   },
+   "D-DepRedN": {
+    "theta1": 5.09e-06,
+    "theta2": -7.16e-07
+   },
+   "D-DepOxS": {
+    "theta1": -3.39e-06,
+    "theta2": 4.97e-07
+   }
+  },
+  "anmerkung": "Variablennamen wie in der Quelle (Tab. 5): F-BA Bestandesgrundfläche m²/ha, F-lnBA ln(F-BA), F-rDiffDq = BHD/Dq − 1; W- Witterung im Zuwachszeitraum (Agri4Cast), C- langjähriges Klima (Temperaturen in K), S- Boden (SoilGrids), D- Deposition (EMEP). Für einen festen Standort lassen sich alle Umweltterme vorab zu Konstanten zusammenfassen. Koeffizienten maschinell aus dem PDF gelesen und Anzahl je Art gegen Tab. 4 geprüft. Achtung: Das Modell ist eine Differenz zweier großer Terme und reagiert stark auf die Einheiten der Umweltgrößen; eine Probe mit geschätzten Mittelwerten lieferte je nach angenommener Temperatureinheit der C-Größen unplausible Zuwächse. Vor Verwendung an den Referenzkurven der Zusatzdatei 3 der Quelle prüfen. Die Autoren warnen vor kleinen negativen Zuwächsen bei kleinen Bäumen auf schwachen Standorten mit hoher Grundfläche (S. 13)."
+ },
+ {
+  "id": "ebm-schelhaas-bhd99-fagus",
+  "groesse": "99-%-Perzentil des BHD im Datensatz (Anwendungsgrenze), Buche",
+  "wert": 807,
+  "einheit": "mm",
+  "bezugsjahr": 2018,
+  "geltung": "Europa (10 nationale Inventuren)",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Tab. 2 (S. 6)",
+  "status": "belegt",
+  "anmerkung": "Mittlerer BHD 331 mm, mittlerer jährlicher Durchmesserzuwachs 3.6 mm/a, mittlere Bestandesgrundfläche 33.0 m²/ha (Tab. 2). Oberhalb dieses BHD extrapoliert das Modell."
+ },
+ {
+  "id": "ebm-schelhaas-dzuwachs-mittel-fagus",
+  "groesse": "Mittlerer beobachteter jährlicher Durchmesserzuwachs, Buche",
+  "wert": 3.6,
+  "einheit": "mm/a",
+  "bezugsjahr": 2014,
+  "geltung": "Europa (10 nationale Inventuren, 1986–2014)",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Tab. 2 (S. 6)",
+  "status": "belegt",
+  "anmerkung": "Mittel über alle Bäume der Artengruppe im Datensatz; taugt als grober Plausibilitätsmaßstab."
+ },
+ {
+  "id": "ebm-schelhaas-dzuwachs-picea",
+  "groesse": "Koeffizienten des Durchmesserzuwachsmodells (Gompertz-Ableitung), Fichte; Wert = erklärte Varianz R²*",
+  "wert": 0.29,
+  "einheit": "R²* (Koeffizienten siehe Feld koeffizienten)",
+  "bezugsjahr": 2018,
+  "geltung": "Europa (10 nationale Inventuren, darunter BWI 1987–2012); Thüringen nicht gesondert geprüft",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Gl. 2–4 (S. 6); Tab. 3 (S. 8–10); Tab. 4 (S. 10)",
+  "status": "belegt",
+  "modell": "dD/dt [mm/a] = b1*D + b2*D*ln(D), D = BHD in mm; b1 = c1 + Summe(theta1_i*X_i), b2 = c2 + Summe(theta2_i*X_i)",
+  "artengruppe_quelle": "Picea abies",
+  "koeffizienten": {
+   "c": {
+    "theta1": -1.8,
+    "theta2": 0.294
+   },
+   "F-lnBA": {
+    "theta1": -0.0507,
+    "theta2": 0.0077
+   },
+   "F-rDiffDq": {
+    "theta1": 0.0059,
+    "theta2": -0.000913
+   },
+   "W-MaT": {
+    "theta1": 0.000634,
+    "theta2": -5.79e-05
+   },
+   "W-TaP": {
+    "theta1": 1.87e-06,
+    "theta2": -6.67e-08
+   },
+   "W-aTR": {
+    "theta1": 0.000306,
+    "theta2": -6.98e-05
+   },
+   "W-MweqT": {
+    "theta1": 0.000821,
+    "theta2": -0.000126
+   },
+   "C-TaP": {
+    "theta1": 3.3e-05,
+    "theta2": -5.56e-06
+   },
+   "C-ISO": {
+    "theta1": 0.00152,
+    "theta2": -0.000158
+   },
+   "C-MaDR": {
+    "theta1": -0.000793,
+    "theta2": 9.44e-05
+   },
+   "C-seaPET": {
+    "theta1": -5.91e-06,
+    "theta2": 1.5e-06
+   },
+   "C-Ari": {
+    "theta1": -1.43e-06,
+    "theta2": 2.26e-07
+   },
+   "C-MwamT": {
+    "theta1": 0.000673,
+    "theta2": -0.00011
+   },
+   "C-MweqT": {
+    "theta1": -5.3e-05,
+    "theta2": 7.78e-06
+   },
+   "S-BLD": {
+    "theta1": 6.77e-05,
+    "theta2": -1.06e-05
+   },
+   "S-BDRICM": {
+    "theta1": 9.98e-05,
+    "theta2": -1.25e-05
+   }
+  },
+  "anmerkung": "Variablennamen wie in der Quelle (Tab. 5): F-BA Bestandesgrundfläche m²/ha, F-lnBA ln(F-BA), F-rDiffDq = BHD/Dq − 1; W- Witterung im Zuwachszeitraum (Agri4Cast), C- langjähriges Klima (Temperaturen in K), S- Boden (SoilGrids), D- Deposition (EMEP). Für einen festen Standort lassen sich alle Umweltterme vorab zu Konstanten zusammenfassen. Koeffizienten maschinell aus dem PDF gelesen und Anzahl je Art gegen Tab. 4 geprüft. Achtung: Das Modell ist eine Differenz zweier großer Terme und reagiert stark auf die Einheiten der Umweltgrößen; eine Probe mit geschätzten Mittelwerten lieferte je nach angenommener Temperatureinheit der C-Größen unplausible Zuwächse. Vor Verwendung an den Referenzkurven der Zusatzdatei 3 der Quelle prüfen. Die Autoren warnen vor kleinen negativen Zuwächsen bei kleinen Bäumen auf schwachen Standorten mit hoher Grundfläche (S. 13)."
+ },
+ {
+  "id": "ebm-schelhaas-bhd99-picea",
+  "groesse": "99-%-Perzentil des BHD im Datensatz (Anwendungsgrenze), Fichte",
+  "wert": 635,
+  "einheit": "mm",
+  "bezugsjahr": 2018,
+  "geltung": "Europa (10 nationale Inventuren)",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Tab. 2 (S. 6)",
+  "status": "belegt",
+  "anmerkung": "Mittlerer BHD 248 mm, mittlerer jährlicher Durchmesserzuwachs 3.6 mm/a, mittlere Bestandesgrundfläche 34.5 m²/ha (Tab. 2). Oberhalb dieses BHD extrapoliert das Modell."
+ },
+ {
+  "id": "ebm-schelhaas-dzuwachs-mittel-picea",
+  "groesse": "Mittlerer beobachteter jährlicher Durchmesserzuwachs, Fichte",
+  "wert": 3.6,
+  "einheit": "mm/a",
+  "bezugsjahr": 2014,
+  "geltung": "Europa (10 nationale Inventuren, 1986–2014)",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Tab. 2 (S. 6)",
+  "status": "belegt",
+  "anmerkung": "Mittel über alle Bäume der Artengruppe im Datensatz; taugt als grober Plausibilitätsmaßstab."
+ },
+ {
+  "id": "ebm-schelhaas-dzuwachs-quercus",
+  "groesse": "Koeffizienten des Durchmesserzuwachsmodells (Gompertz-Ableitung), Stiel- und Traubeneiche; Wert = erklärte Varianz R²*",
+  "wert": 0.17,
+  "einheit": "R²* (Koeffizienten siehe Feld koeffizienten)",
+  "bezugsjahr": 2018,
+  "geltung": "Europa (10 nationale Inventuren, darunter BWI 1987–2012); Thüringen nicht gesondert geprüft",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Gl. 2–4 (S. 6); Tab. 3 (S. 8–10); Tab. 4 (S. 10)",
+  "status": "belegt",
+  "modell": "dD/dt [mm/a] = b1*D + b2*D*ln(D), D = BHD in mm; b1 = c1 + Summe(theta1_i*X_i), b2 = c2 + Summe(theta2_i*X_i)",
+  "artengruppe_quelle": "Quercus robur + petraea",
+  "koeffizienten": {
+   "c": {
+    "theta1": 0.205,
+    "theta2": -0.0361
+   },
+   "F-BA": {
+    "theta1": 0.00105,
+    "theta2": -0.000158
+   },
+   "F-lnBA": {
+    "theta1": -0.0593,
+    "theta2": 0.00893
+   },
+   "F-rDiffDq": {
+    "theta1": 0.00101,
+    "theta2": -1.2e-05
+   },
+   "W-TaR": {
+    "theta1": -7.46e-06,
+    "theta2": 8.98e-07
+   },
+   "W-MINmPET": {
+    "theta1": 0.000118,
+    "theta2": -8.25e-06
+   },
+   "C-TaPET": {
+    "theta1": 5.44e-05,
+    "theta2": -8.34e-06
+   },
+   "C-seaP": {
+    "theta1": 0.000416,
+    "theta2": -6.1e-05
+   },
+   "C-MwamT": {
+    "theta1": -3.02e-05,
+    "theta2": 7.03e-06
+   },
+   "S-CEC": {
+    "theta1": -0.000833,
+    "theta2": 0.000117
+   },
+   "S-BLD": {
+    "theta1": 2.8e-05,
+    "theta2": -4.04e-06
+   },
+   "S-CRFVOL": {
+    "theta1": -0.000436,
+    "theta2": 5.94e-05
+   },
+   "S-BDRICM": {
+    "theta1": 0.000234,
+    "theta2": -3.72e-05
+   },
+   "D-DepOxN": {
+    "theta1": 4.34e-06,
+    "theta2": -5.1e-07
+   }
+  },
+  "anmerkung": "Variablennamen wie in der Quelle (Tab. 5): F-BA Bestandesgrundfläche m²/ha, F-lnBA ln(F-BA), F-rDiffDq = BHD/Dq − 1; W- Witterung im Zuwachszeitraum (Agri4Cast), C- langjähriges Klima (Temperaturen in K), S- Boden (SoilGrids), D- Deposition (EMEP). Für einen festen Standort lassen sich alle Umweltterme vorab zu Konstanten zusammenfassen. Koeffizienten maschinell aus dem PDF gelesen und Anzahl je Art gegen Tab. 4 geprüft. Achtung: Das Modell ist eine Differenz zweier großer Terme und reagiert stark auf die Einheiten der Umweltgrößen; eine Probe mit geschätzten Mittelwerten lieferte je nach angenommener Temperatureinheit der C-Größen unplausible Zuwächse. Vor Verwendung an den Referenzkurven der Zusatzdatei 3 der Quelle prüfen. Die Autoren warnen vor kleinen negativen Zuwächsen bei kleinen Bäumen auf schwachen Standorten mit hoher Grundfläche (S. 13)."
+ },
+ {
+  "id": "ebm-schelhaas-bhd99-quercus",
+  "groesse": "99-%-Perzentil des BHD im Datensatz (Anwendungsgrenze), Stiel- und Traubeneiche",
+  "wert": 827,
+  "einheit": "mm",
+  "bezugsjahr": 2018,
+  "geltung": "Europa (10 nationale Inventuren)",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Tab. 2 (S. 6)",
+  "status": "belegt",
+  "anmerkung": "Mittlerer BHD 335 mm, mittlerer jährlicher Durchmesserzuwachs 3.3 mm/a, mittlere Bestandesgrundfläche 28.7 m²/ha (Tab. 2). Oberhalb dieses BHD extrapoliert das Modell."
+ },
+ {
+  "id": "ebm-schelhaas-dzuwachs-mittel-quercus",
+  "groesse": "Mittlerer beobachteter jährlicher Durchmesserzuwachs, Stiel- und Traubeneiche",
+  "wert": 3.3,
+  "einheit": "mm/a",
+  "bezugsjahr": 2014,
+  "geltung": "Europa (10 nationale Inventuren, 1986–2014)",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Tab. 2 (S. 6)",
+  "status": "belegt",
+  "anmerkung": "Mittel über alle Bäume der Artengruppe im Datensatz; taugt als grober Plausibilitätsmaßstab."
+ },
+ {
+  "id": "ebm-schelhaas-dzuwachs-pinus-sylvestris",
+  "groesse": "Koeffizienten des Durchmesserzuwachsmodells (Gompertz-Ableitung), Waldkiefer; Wert = erklärte Varianz R²*",
+  "wert": 0.17,
+  "einheit": "R²* (Koeffizienten siehe Feld koeffizienten)",
+  "bezugsjahr": 2018,
+  "geltung": "Europa (10 nationale Inventuren, darunter BWI 1987–2012); Thüringen nicht gesondert geprüft",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Gl. 2–4 (S. 6); Tab. 3 (S. 8–10); Tab. 4 (S. 10)",
+  "status": "belegt",
+  "modell": "dD/dt [mm/a] = b1*D + b2*D*ln(D), D = BHD in mm; b1 = c1 + Summe(theta1_i*X_i), b2 = c2 + Summe(theta2_i*X_i)",
+  "artengruppe_quelle": "Pinus sylvestris",
+  "koeffizienten": {
+   "c": {
+    "theta1": 2.45,
+    "theta2": -0.376
+   },
+   "F-BA": {
+    "theta1": -0.000134,
+    "theta2": 1.75e-05
+   },
+   "F-lnBA": {
+    "theta1": -0.0477,
+    "theta2": 0.00773
+   },
+   "F-rDiffDq": {
+    "theta1": 0.0162,
+    "theta2": -0.00239
+   },
+   "W-MaT": {
+    "theta1": -0.00121,
+    "theta2": 0.000218
+   },
+   "W-TaP": {
+    "theta1": -1.44e-05,
+    "theta2": 2.94e-06
+   },
+   "W-aTR": {
+    "theta1": -0.000317,
+    "theta2": 4.57e-06
+   },
+   "W-ARi": {
+    "theta1": -0.00132,
+    "theta2": -0.000332
+   },
+   "W-SDmP": {
+    "theta1": 0.000443,
+    "theta2": -6.87e-05
+   },
+   "W-MINmP": {
+    "theta1": -0.000534,
+    "theta2": 8.22e-05
+   },
+   "W-McoqP": {
+    "theta1": 7.19e-05,
+    "theta2": -8.8e-06
+   },
+   "C-TaAET": {
+    "theta1": 0.000157,
+    "theta2": -2.47e-05
+   },
+   "C-MaDR": {
+    "theta1": -0.000563,
+    "theta2": 6.9e-05
+   },
+   "C-seaP": {
+    "theta1": -0.00036,
+    "theta2": 6.77e-05
+   },
+   "C-seaPET": {
+    "theta1": 2.81e-05,
+    "theta2": -3.97e-06
+   },
+   "C-ThARi": {
+    "theta1": 0.00161,
+    "theta2": -0.000261
+   },
+   "C-MwamT": {
+    "theta1": -0.000809,
+    "theta2": 0.000125
+   },
+   "C-MweqT": {
+    "theta1": 7.75e-05,
+    "theta2": -1.22e-05
+   },
+   "C-TwaqP": {
+    "theta1": 2.14e-05,
+    "theta2": -5.36e-06
+   },
+   "S-CLYPPT": {
+    "theta1": 0.00118,
+    "theta2": -0.000204
+   },
+   "S-CEC": {
+    "theta1": -0.000736,
+    "theta2": 0.000125
+   },
+   "S-PHIHOX": {
+    "theta1": -0.00188,
+    "theta2": 0.000298
+   },
+   "S-ORCDRC": {
+    "theta1": 3.11e-05,
+    "theta2": -1.09e-05
+   },
+   "S-BDRICM": {
+    "theta1": 0.000117916,
+    "theta2": -1.93e-05
+   },
+   "D-DepRedN": {
+    "theta1": 8.31e-07,
+    "theta2": -5.66e-08
+   },
+   "D-DepOxN": {
+    "theta1": 7.32e-06,
+    "theta2": -1.28e-06
+   }
+  },
+  "anmerkung": "Variablennamen wie in der Quelle (Tab. 5): F-BA Bestandesgrundfläche m²/ha, F-lnBA ln(F-BA), F-rDiffDq = BHD/Dq − 1; W- Witterung im Zuwachszeitraum (Agri4Cast), C- langjähriges Klima (Temperaturen in K), S- Boden (SoilGrids), D- Deposition (EMEP). Für einen festen Standort lassen sich alle Umweltterme vorab zu Konstanten zusammenfassen. Koeffizienten maschinell aus dem PDF gelesen und Anzahl je Art gegen Tab. 4 geprüft. Achtung: Das Modell ist eine Differenz zweier großer Terme und reagiert stark auf die Einheiten der Umweltgrößen; eine Probe mit geschätzten Mittelwerten lieferte je nach angenommener Temperatureinheit der C-Größen unplausible Zuwächse. Vor Verwendung an den Referenzkurven der Zusatzdatei 3 der Quelle prüfen. Die Autoren warnen vor kleinen negativen Zuwächsen bei kleinen Bäumen auf schwachen Standorten mit hoher Grundfläche (S. 13)."
+ },
+ {
+  "id": "ebm-schelhaas-bhd99-pinus-sylvestris",
+  "groesse": "99-%-Perzentil des BHD im Datensatz (Anwendungsgrenze), Waldkiefer",
+  "wert": 531,
+  "einheit": "mm",
+  "bezugsjahr": 2018,
+  "geltung": "Europa (10 nationale Inventuren)",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Tab. 2 (S. 6)",
+  "status": "belegt",
+  "anmerkung": "Mittlerer BHD 237 mm, mittlerer jährlicher Durchmesserzuwachs 2.9 mm/a, mittlere Bestandesgrundfläche 28.7 m²/ha (Tab. 2). Oberhalb dieses BHD extrapoliert das Modell."
+ },
+ {
+  "id": "ebm-schelhaas-dzuwachs-mittel-pinus-sylvestris",
+  "groesse": "Mittlerer beobachteter jährlicher Durchmesserzuwachs, Waldkiefer",
+  "wert": 2.9,
+  "einheit": "mm/a",
+  "bezugsjahr": 2014,
+  "geltung": "Europa (10 nationale Inventuren, 1986–2014)",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Tab. 2 (S. 6)",
+  "status": "belegt",
+  "anmerkung": "Mittel über alle Bäume der Artengruppe im Datensatz; taugt als grober Plausibilitätsmaßstab."
+ },
+ {
+  "id": "ebm-schelhaas-dzuwachs-pseudotsuga",
+  "groesse": "Koeffizienten des Durchmesserzuwachsmodells (Gompertz-Ableitung), Douglasie; Wert = erklärte Varianz R²*",
+  "wert": 0.37,
+  "einheit": "R²* (Koeffizienten siehe Feld koeffizienten)",
+  "bezugsjahr": 2018,
+  "geltung": "Europa (10 nationale Inventuren, darunter BWI 1987–2012); Thüringen nicht gesondert geprüft",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Gl. 2–4 (S. 6); Tab. 3 (S. 8–10); Tab. 4 (S. 10)",
+  "status": "belegt",
+  "modell": "dD/dt [mm/a] = b1*D + b2*D*ln(D), D = BHD in mm; b1 = c1 + Summe(theta1_i*X_i), b2 = c2 + Summe(theta2_i*X_i)",
+  "artengruppe_quelle": "Pseudotsuga menziesii",
+  "koeffizienten": {
+   "c": {
+    "theta1": 2.44,
+    "theta2": -0.37
+   },
+   "F-lnBA": {
+    "theta1": -0.0826,
+    "theta2": 0.0123
+   },
+   "F-rDiffDq": {
+    "theta1": 0.0635,
+    "theta2": -0.00966
+   },
+   "C-MaT": {
+    "theta1": -0.000739,
+    "theta2": 0.000113
+   },
+   "C-TaAET": {
+    "theta1": 4.11e-05,
+    "theta2": -5.45e-06
+   },
+   "S-CRFVOL": {
+    "theta1": 0.000772,
+    "theta2": -0.000119
+   }
+  },
+  "anmerkung": "Variablennamen wie in der Quelle (Tab. 5): F-BA Bestandesgrundfläche m²/ha, F-lnBA ln(F-BA), F-rDiffDq = BHD/Dq − 1; W- Witterung im Zuwachszeitraum (Agri4Cast), C- langjähriges Klima (Temperaturen in K), S- Boden (SoilGrids), D- Deposition (EMEP). Für einen festen Standort lassen sich alle Umweltterme vorab zu Konstanten zusammenfassen. Koeffizienten maschinell aus dem PDF gelesen und Anzahl je Art gegen Tab. 4 geprüft. Achtung: Das Modell ist eine Differenz zweier großer Terme und reagiert stark auf die Einheiten der Umweltgrößen; eine Probe mit geschätzten Mittelwerten lieferte je nach angenommener Temperatureinheit der C-Größen unplausible Zuwächse. Vor Verwendung an den Referenzkurven der Zusatzdatei 3 der Quelle prüfen. Die Autoren warnen vor kleinen negativen Zuwächsen bei kleinen Bäumen auf schwachen Standorten mit hoher Grundfläche (S. 13)."
+ },
+ {
+  "id": "ebm-schelhaas-bhd99-pseudotsuga",
+  "groesse": "99-%-Perzentil des BHD im Datensatz (Anwendungsgrenze), Douglasie",
+  "wert": 736,
+  "einheit": "mm",
+  "bezugsjahr": 2018,
+  "geltung": "Europa (10 nationale Inventuren)",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Tab. 2 (S. 6)",
+  "status": "belegt",
+  "anmerkung": "Mittlerer BHD 333 mm, mittlerer jährlicher Durchmesserzuwachs 7.2 mm/a, mittlere Bestandesgrundfläche 34.8 m²/ha (Tab. 2). Oberhalb dieses BHD extrapoliert das Modell."
+ },
+ {
+  "id": "ebm-schelhaas-dzuwachs-mittel-pseudotsuga",
+  "groesse": "Mittlerer beobachteter jährlicher Durchmesserzuwachs, Douglasie",
+  "wert": 7.2,
+  "einheit": "mm/a",
+  "bezugsjahr": 2014,
+  "geltung": "Europa (10 nationale Inventuren, 1986–2014)",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Tab. 2 (S. 6)",
+  "status": "belegt",
+  "anmerkung": "Mittel über alle Bäume der Artengruppe im Datensatz; taugt als grober Plausibilitätsmaßstab."
+ },
+ {
+  "id": "ebm-schelhaas-dzuwachs-abies",
+  "groesse": "Koeffizienten des Durchmesserzuwachsmodells (Gompertz-Ableitung), Tannen; Wert = erklärte Varianz R²*",
+  "wert": 0.29,
+  "einheit": "R²* (Koeffizienten siehe Feld koeffizienten)",
+  "bezugsjahr": 2018,
+  "geltung": "Europa (10 nationale Inventuren, darunter BWI 1987–2012); Thüringen nicht gesondert geprüft",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Gl. 2–4 (S. 6); Tab. 3 (S. 8–10); Tab. 4 (S. 10)",
+  "status": "belegt",
+  "modell": "dD/dt [mm/a] = b1*D + b2*D*ln(D), D = BHD in mm; b1 = c1 + Summe(theta1_i*X_i), b2 = c2 + Summe(theta2_i*X_i)",
+  "artengruppe_quelle": "Abies spp.",
+  "koeffizienten": {
+   "c": {
+    "theta1": 0.665,
+    "theta2": -0.113
+   },
+   "F-lnBA": {
+    "theta1": -0.061,
+    "theta2": 0.00912
+   },
+   "F-rDiffDq": {
+    "theta1": 0.0136,
+    "theta2": -0.00207
+   },
+   "W-MaT": {
+    "theta1": 0.00335,
+    "theta2": -0.00049
+   },
+   "W-TaR": {
+    "theta1": 1.15e-06,
+    "theta2": -8.65e-07
+   },
+   "W-aTR": {
+    "theta1": -0.00283,
+    "theta2": 0.00042
+   },
+   "W-SDmR": {
+    "theta1": 2.33e-05,
+    "theta2": 3.22e-06
+   },
+   "W-MwaqP": {
+    "theta1": 0.000356,
+    "theta2": -5.39e-05
+   },
+   "C-MaT": {
+    "theta1": -0.000162,
+    "theta2": 2.97e-05
+   },
+   "C-TaP": {
+    "theta1": -9.37e-05,
+    "theta2": 1.31e-05
+   },
+   "C-TaAET": {
+    "theta1": 0.000129,
+    "theta2": -2.03e-05
+   },
+   "C-MaDR": {
+    "theta1": -8.56e-05,
+    "theta2": 2.38e-05
+   },
+   "C-seaP": {
+    "theta1": -0.000966,
+    "theta2": 0.000134
+   },
+   "C-MwemP": {
+    "theta1": 0.000215,
+    "theta2": -2.19e-05
+   },
+   "C-MweqT": {
+    "theta1": -8.95e-05,
+    "theta2": 1.21e-05
+   },
+   "S-BLD": {
+    "theta1": 1.46e-05,
+    "theta2": -1.69e-06
+   },
+   "S-CRFVOL": {
+    "theta1": -0.000475,
+    "theta2": 6.38e-05
+   },
+   "S-BDRICM": {
+    "theta1": 0.000334,
+    "theta2": -4.84e-05
+   },
+   "D-DepOxN": {
+    "theta1": -1.63e-05,
+    "theta2": 1.84e-06
+   },
+   "D-DepOxS": {
+    "theta1": 2.41e-06,
+    "theta2": -2.49e-07
+   }
+  },
+  "anmerkung": "Variablennamen wie in der Quelle (Tab. 5): F-BA Bestandesgrundfläche m²/ha, F-lnBA ln(F-BA), F-rDiffDq = BHD/Dq − 1; W- Witterung im Zuwachszeitraum (Agri4Cast), C- langjähriges Klima (Temperaturen in K), S- Boden (SoilGrids), D- Deposition (EMEP). Für einen festen Standort lassen sich alle Umweltterme vorab zu Konstanten zusammenfassen. Koeffizienten maschinell aus dem PDF gelesen und Anzahl je Art gegen Tab. 4 geprüft. Achtung: Das Modell ist eine Differenz zweier großer Terme und reagiert stark auf die Einheiten der Umweltgrößen; eine Probe mit geschätzten Mittelwerten lieferte je nach angenommener Temperatureinheit der C-Größen unplausible Zuwächse. Vor Verwendung an den Referenzkurven der Zusatzdatei 3 der Quelle prüfen. Die Autoren warnen vor kleinen negativen Zuwächsen bei kleinen Bäumen auf schwachen Standorten mit hoher Grundfläche (S. 13)."
+ },
+ {
+  "id": "ebm-schelhaas-bhd99-abies",
+  "groesse": "99-%-Perzentil des BHD im Datensatz (Anwendungsgrenze), Tannen",
+  "wert": 799,
+  "einheit": "mm",
+  "bezugsjahr": 2018,
+  "geltung": "Europa (10 nationale Inventuren)",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Tab. 2 (S. 6)",
+  "status": "belegt",
+  "anmerkung": "Mittlerer BHD 340 mm, mittlerer jährlicher Durchmesserzuwachs 4.8 mm/a, mittlere Bestandesgrundfläche 38.4 m²/ha (Tab. 2). Oberhalb dieses BHD extrapoliert das Modell."
+ },
+ {
+  "id": "ebm-schelhaas-dzuwachs-mittel-abies",
+  "groesse": "Mittlerer beobachteter jährlicher Durchmesserzuwachs, Tannen",
+  "wert": 4.8,
+  "einheit": "mm/a",
+  "bezugsjahr": 2014,
+  "geltung": "Europa (10 nationale Inventuren, 1986–2014)",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Tab. 2 (S. 6)",
+  "status": "belegt",
+  "anmerkung": "Mittel über alle Bäume der Artengruppe im Datensatz; taugt als grober Plausibilitätsmaßstab."
+ },
+ {
+  "id": "ebm-schelhaas-dzuwachs-larix",
+  "groesse": "Koeffizienten des Durchmesserzuwachsmodells (Gompertz-Ableitung), Lärchen; Wert = erklärte Varianz R²*",
+  "wert": 0.28,
+  "einheit": "R²* (Koeffizienten siehe Feld koeffizienten)",
+  "bezugsjahr": 2018,
+  "geltung": "Europa (10 nationale Inventuren, darunter BWI 1987–2012); Thüringen nicht gesondert geprüft",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Gl. 2–4 (S. 6); Tab. 3 (S. 8–10); Tab. 4 (S. 10)",
+  "status": "belegt",
+  "modell": "dD/dt [mm/a] = b1*D + b2*D*ln(D), D = BHD in mm; b1 = c1 + Summe(theta1_i*X_i), b2 = c2 + Summe(theta2_i*X_i)",
+  "artengruppe_quelle": "Larix spp.",
+  "koeffizienten": {
+   "c": {
+    "theta1": 0.358,
+    "theta2": -0.0534
+   },
+   "F-BA": {
+    "theta1": 0.00096,
+    "theta2": -0.000159
+   },
+   "F-lnBA": {
+    "theta1": -0.0861,
+    "theta2": 0.0137
+   },
+   "W-MaT": {
+    "theta1": 0.00377,
+    "theta2": -0.000582
+   },
+   "W-TaR": {
+    "theta1": -3.61e-05,
+    "theta2": 5.11e-06
+   },
+   "W-SDmR": {
+    "theta1": 0.000285,
+    "theta2": -3.92e-05
+   },
+   "W-MweqR": {
+    "theta1": 4.46e-05,
+    "theta2": -7.37e-06
+   },
+   "C-TaAET": {
+    "theta1": 0.000112,
+    "theta2": -1.74e-05
+   },
+   "C-seaP": {
+    "theta1": 0.000276,
+    "theta2": -3.87e-05
+   },
+   "S-PHIHOX": {
+    "theta1": -0.000441,
+    "theta2": 5.31e-05
+   },
+   "D-DepRedN": {
+    "theta1": -2.3e-05,
+    "theta2": 3.89e-06
+   },
+   "D-DepOxN": {
+    "theta1": -2.65e-05,
+    "theta2": 3.8e-06
+   }
+  },
+  "anmerkung": "Variablennamen wie in der Quelle (Tab. 5): F-BA Bestandesgrundfläche m²/ha, F-lnBA ln(F-BA), F-rDiffDq = BHD/Dq − 1; W- Witterung im Zuwachszeitraum (Agri4Cast), C- langjähriges Klima (Temperaturen in K), S- Boden (SoilGrids), D- Deposition (EMEP). Für einen festen Standort lassen sich alle Umweltterme vorab zu Konstanten zusammenfassen. Koeffizienten maschinell aus dem PDF gelesen und Anzahl je Art gegen Tab. 4 geprüft. Achtung: Das Modell ist eine Differenz zweier großer Terme und reagiert stark auf die Einheiten der Umweltgrößen; eine Probe mit geschätzten Mittelwerten lieferte je nach angenommener Temperatureinheit der C-Größen unplausible Zuwächse. Vor Verwendung an den Referenzkurven der Zusatzdatei 3 der Quelle prüfen. Die Autoren warnen vor kleinen negativen Zuwächsen bei kleinen Bäumen auf schwachen Standorten mit hoher Grundfläche (S. 13)."
+ },
+ {
+  "id": "ebm-schelhaas-bhd99-larix",
+  "groesse": "99-%-Perzentil des BHD im Datensatz (Anwendungsgrenze), Lärchen",
+  "wert": 700,
+  "einheit": "mm",
+  "bezugsjahr": 2018,
+  "geltung": "Europa (10 nationale Inventuren)",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Tab. 2 (S. 6)",
+  "status": "belegt",
+  "anmerkung": "Mittlerer BHD 332 mm, mittlerer jährlicher Durchmesserzuwachs 3.9 mm/a, mittlere Bestandesgrundfläche 31.5 m²/ha (Tab. 2). Oberhalb dieses BHD extrapoliert das Modell."
+ },
+ {
+  "id": "ebm-schelhaas-dzuwachs-mittel-larix",
+  "groesse": "Mittlerer beobachteter jährlicher Durchmesserzuwachs, Lärchen",
+  "wert": 3.9,
+  "einheit": "mm/a",
+  "bezugsjahr": 2014,
+  "geltung": "Europa (10 nationale Inventuren, 1986–2014)",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Tab. 2 (S. 6)",
+  "status": "belegt",
+  "anmerkung": "Mittel über alle Bäume der Artengruppe im Datensatz; taugt als grober Plausibilitätsmaßstab."
+ },
+ {
+  "id": "ebm-schelhaas-dzuwachs-betula",
+  "groesse": "Koeffizienten des Durchmesserzuwachsmodells (Gompertz-Ableitung), Birken; Wert = erklärte Varianz R²*",
+  "wert": 0.27,
+  "einheit": "R²* (Koeffizienten siehe Feld koeffizienten)",
+  "bezugsjahr": 2018,
+  "geltung": "Europa (10 nationale Inventuren, darunter BWI 1987–2012); Thüringen nicht gesondert geprüft",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Gl. 2–4 (S. 6); Tab. 3 (S. 8–10); Tab. 4 (S. 10)",
+  "status": "belegt",
+  "modell": "dD/dt [mm/a] = b1*D + b2*D*ln(D), D = BHD in mm; b1 = c1 + Summe(theta1_i*X_i), b2 = c2 + Summe(theta2_i*X_i)",
+  "artengruppe_quelle": "Betula spp.",
+  "koeffizienten": {
+   "c": {
+    "theta1": -0.287,
+    "theta2": 0.0487
+   },
+   "F-BA": {
+    "theta1": -0.00109,
+    "theta2": 0.0002
+   },
+   "F-lnBA": {
+    "theta1": -0.0104,
+    "theta2": 0.000942
+   },
+   "F-rDiffDq": {
+    "theta1": 0.0057,
+    "theta2": -0.000683
+   },
+   "W-MaT": {
+    "theta1": 0.00228,
+    "theta2": -0.000314
+   },
+   "W-aTR": {
+    "theta1": 0.00275,
+    "theta2": -0.000486
+   },
+   "W-MaDR": {
+    "theta1": 0.00165,
+    "theta2": -0.000293
+   },
+   "W-ARi": {
+    "theta1": -0.00558,
+    "theta2": 0.000771
+   },
+   "W-SDmPET": {
+    "theta1": -0.000657,
+    "theta2": 8.35e-05
+   },
+   "W-SDmR": {
+    "theta1": 0.000219,
+    "theta2": -2.8e-05
+   },
+   "C-seaP": {
+    "theta1": -0.000696,
+    "theta2": 0.000118
+   },
+   "C-ThARi": {
+    "theta1": 0.00216,
+    "theta2": -0.00035
+   },
+   "C-Tmm0P": {
+    "theta1": 8.94e-05,
+    "theta2": -1.52e-05
+   },
+   "C-TwaqP": {
+    "theta1": 0.000264,
+    "theta2": -3.95e-05
+   },
+   "S-SLTPPT": {
+    "theta1": 0.000334,
+    "theta2": -5.11e-05
+   },
+   "S-BLD": {
+    "theta1": 0.000108,
+    "theta2": -1.75e-05
+   }
+  },
+  "anmerkung": "Variablennamen wie in der Quelle (Tab. 5): F-BA Bestandesgrundfläche m²/ha, F-lnBA ln(F-BA), F-rDiffDq = BHD/Dq − 1; W- Witterung im Zuwachszeitraum (Agri4Cast), C- langjähriges Klima (Temperaturen in K), S- Boden (SoilGrids), D- Deposition (EMEP). Für einen festen Standort lassen sich alle Umweltterme vorab zu Konstanten zusammenfassen. Koeffizienten maschinell aus dem PDF gelesen und Anzahl je Art gegen Tab. 4 geprüft. Achtung: Das Modell ist eine Differenz zweier großer Terme und reagiert stark auf die Einheiten der Umweltgrößen; eine Probe mit geschätzten Mittelwerten lieferte je nach angenommener Temperatureinheit der C-Größen unplausible Zuwächse. Vor Verwendung an den Referenzkurven der Zusatzdatei 3 der Quelle prüfen. Die Autoren warnen vor kleinen negativen Zuwächsen bei kleinen Bäumen auf schwachen Standorten mit hoher Grundfläche (S. 13)."
+ },
+ {
+  "id": "ebm-schelhaas-bhd99-betula",
+  "groesse": "99-%-Perzentil des BHD im Datensatz (Anwendungsgrenze), Birken",
+  "wert": 414,
+  "einheit": "mm",
+  "bezugsjahr": 2018,
+  "geltung": "Europa (10 nationale Inventuren)",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Tab. 2 (S. 6)",
+  "status": "belegt",
+  "anmerkung": "Mittlerer BHD 145 mm, mittlerer jährlicher Durchmesserzuwachs 1.8 mm/a, mittlere Bestandesgrundfläche 21.4 m²/ha (Tab. 2). Oberhalb dieses BHD extrapoliert das Modell."
+ },
+ {
+  "id": "ebm-schelhaas-dzuwachs-mittel-betula",
+  "groesse": "Mittlerer beobachteter jährlicher Durchmesserzuwachs, Birken",
+  "wert": 1.8,
+  "einheit": "mm/a",
+  "bezugsjahr": 2014,
+  "geltung": "Europa (10 nationale Inventuren, 1986–2014)",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Tab. 2 (S. 6)",
+  "status": "belegt",
+  "anmerkung": "Mittel über alle Bäume der Artengruppe im Datensatz; taugt als grober Plausibilitätsmaßstab."
+ },
+ {
+  "id": "ebm-schelhaas-dzuwachs-laubholz-langlebig",
+  "groesse": "Koeffizienten des Durchmesserzuwachsmodells (Gompertz-Ableitung), Laubbäume hoher Lebensdauer (Restgruppe, u. a. Edellaubholz); Wert = erklärte Varianz R²*",
+  "wert": 0.2,
+  "einheit": "R²* (Koeffizienten siehe Feld koeffizienten)",
+  "bezugsjahr": 2018,
+  "geltung": "Europa (10 nationale Inventuren, darunter BWI 1987–2012); Thüringen nicht gesondert geprüft",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Gl. 2–4 (S. 6); Tab. 3 (S. 8–10); Tab. 4 (S. 10)",
+  "status": "belegt",
+  "modell": "dD/dt [mm/a] = b1*D + b2*D*ln(D), D = BHD in mm; b1 = c1 + Summe(theta1_i*X_i), b2 = c2 + Summe(theta2_i*X_i)",
+  "artengruppe_quelle": "Broadleaves longlived",
+  "koeffizienten": {
+   "c": {
+    "theta1": 0.271,
+    "theta2": -0.0401
+   },
+   "F-lnBA": {
+    "theta1": -0.0266,
+    "theta2": 0.00405
+   },
+   "W-MaT": {
+    "theta1": 0.00207,
+    "theta2": -0.000277
+   },
+   "W-TaR": {
+    "theta1": -1.67e-05,
+    "theta2": 2.41e-06
+   },
+   "W-aTR": {
+    "theta1": -0.00452,
+    "theta2": 0.000669
+   },
+   "W-ISO": {
+    "theta1": -0.0638,
+    "theta2": 0.00832
+   },
+   "C-aTR": {
+    "theta1": 0.000311,
+    "theta2": -5.04e-05
+   },
+   "C-seaPET": {
+    "theta1": -9.14e-06,
+    "theta2": 1.63e-06
+   },
+   "C-MweqT": {
+    "theta1": -7e-05,
+    "theta2": 1.12e-05
+   },
+   "S-CLYPPT": {
+    "theta1": -0.00131,
+    "theta2": 0.000204
+   },
+   "S-SLTPPT": {
+    "theta1": 0.000924,
+    "theta2": -0.000137
+   },
+   "S-CEC": {
+    "theta1": -0.000614,
+    "theta2": 9.11e-05
+   },
+   "S-CRFVOL": {
+    "theta1": -0.000739,
+    "theta2": 0.000116
+   },
+   "S-BDRICM": {
+    "theta1": 4.46e-05,
+    "theta2": -6.12e-06
+   },
+   "D-DepRedN": {
+    "theta1": 1.79e-05,
+    "theta2": -2.57e-06
+   }
+  },
+  "anmerkung": "Variablennamen wie in der Quelle (Tab. 5): F-BA Bestandesgrundfläche m²/ha, F-lnBA ln(F-BA), F-rDiffDq = BHD/Dq − 1; W- Witterung im Zuwachszeitraum (Agri4Cast), C- langjähriges Klima (Temperaturen in K), S- Boden (SoilGrids), D- Deposition (EMEP). Für einen festen Standort lassen sich alle Umweltterme vorab zu Konstanten zusammenfassen. Koeffizienten maschinell aus dem PDF gelesen und Anzahl je Art gegen Tab. 4 geprüft. Achtung: Das Modell ist eine Differenz zweier großer Terme und reagiert stark auf die Einheiten der Umweltgrößen; eine Probe mit geschätzten Mittelwerten lieferte je nach angenommener Temperatureinheit der C-Größen unplausible Zuwächse. Vor Verwendung an den Referenzkurven der Zusatzdatei 3 der Quelle prüfen. Die Autoren warnen vor kleinen negativen Zuwächsen bei kleinen Bäumen auf schwachen Standorten mit hoher Grundfläche (S. 13)."
+ },
+ {
+  "id": "ebm-schelhaas-bhd99-laubholz-langlebig",
+  "groesse": "99-%-Perzentil des BHD im Datensatz (Anwendungsgrenze), Laubbäume hoher Lebensdauer (Restgruppe, u. a. Edellaubholz)",
+  "wert": 673,
+  "einheit": "mm",
+  "bezugsjahr": 2018,
+  "geltung": "Europa (10 nationale Inventuren)",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Tab. 2 (S. 6)",
+  "status": "belegt",
+  "anmerkung": "Mittlerer BHD 223 mm, mittlerer jährlicher Durchmesserzuwachs 2.9 mm/a, mittlere Bestandesgrundfläche 25.3 m²/ha (Tab. 2). Oberhalb dieses BHD extrapoliert das Modell."
+ },
+ {
+  "id": "ebm-schelhaas-dzuwachs-mittel-laubholz-langlebig",
+  "groesse": "Mittlerer beobachteter jährlicher Durchmesserzuwachs, Laubbäume hoher Lebensdauer (Restgruppe, u. a. Edellaubholz)",
+  "wert": 2.9,
+  "einheit": "mm/a",
+  "bezugsjahr": 2014,
+  "geltung": "Europa (10 nationale Inventuren, 1986–2014)",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Tab. 2 (S. 6)",
+  "status": "belegt",
+  "anmerkung": "Mittel über alle Bäume der Artengruppe im Datensatz; taugt als grober Plausibilitätsmaßstab."
+ },
+ {
+  "id": "ebm-schelhaas-dzuwachs-laubholz-kurzlebig",
+  "groesse": "Koeffizienten des Durchmesserzuwachsmodells (Gompertz-Ableitung), Laubbäume niedriger Lebensdauer (Restgruppe); Wert = erklärte Varianz R²*",
+  "wert": 0.25,
+  "einheit": "R²* (Koeffizienten siehe Feld koeffizienten)",
+  "bezugsjahr": 2018,
+  "geltung": "Europa (10 nationale Inventuren, darunter BWI 1987–2012); Thüringen nicht gesondert geprüft",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Gl. 2–4 (S. 6); Tab. 3 (S. 8–10); Tab. 4 (S. 10)",
+  "status": "belegt",
+  "modell": "dD/dt [mm/a] = b1*D + b2*D*ln(D), D = BHD in mm; b1 = c1 + Summe(theta1_i*X_i), b2 = c2 + Summe(theta2_i*X_i)",
+  "artengruppe_quelle": "Broadleaves shortlived",
+  "koeffizienten": {
+   "c": {
+    "theta1": 0.113,
+    "theta2": -0.021
+   },
+   "F-lnBA": {
+    "theta1": -0.0318,
+    "theta2": 0.00467
+   },
+   "W-aTR": {
+    "theta1": 0.00323,
+    "theta2": -0.000625
+   },
+   "W-SDmPET": {
+    "theta1": -0.00193,
+    "theta2": 0.000308
+   },
+   "W-SDmR": {
+    "theta1": 0.000228,
+    "theta2": -3.25e-05
+   },
+   "C-TaP": {
+    "theta1": 9.83e-05,
+    "theta2": -1.79e-05
+   },
+   "C-TaAET": {
+    "theta1": -2.38e-05,
+    "theta2": 6.85e-06
+   },
+   "C-ARi": {
+    "theta1": -5.32e-06,
+    "theta2": 9.86e-07
+   },
+   "C-MaDR": {
+    "theta1": 0.000183,
+    "theta2": -4.53e-05
+   },
+   "C-seaP": {
+    "theta1": -0.000517,
+    "theta2": 7.3e-05
+   },
+   "C-seaPET": {
+    "theta1": -1.17e-05,
+    "theta2": 2.87e-06
+   },
+   "C-ThARi": {
+    "theta1": 0.00054,
+    "theta2": -8.44e-05
+   },
+   "S-CEC": {
+    "theta1": -0.000907,
+    "theta2": 0.00014
+   },
+   "S-PHIHOX": {
+    "theta1": -0.000159,
+    "theta2": 5.27e-05
+   },
+   "S-BLD": {
+    "theta1": 2.72e-05,
+    "theta2": -4.41e-06
+   },
+   "S-CRFVOL": {
+    "theta1": -0.00034,
+    "theta2": 3.71e-05
+   },
+   "S-BDRICM": {
+    "theta1": 0.000187,
+    "theta2": -2.29e-05
+   },
+   "D-DepRedN": {
+    "theta1": 8.21e-06,
+    "theta2": -1.15e-06
+   },
+   "D-DepOxN": {
+    "theta1": -2.7e-05,
+    "theta2": 4.28e-06
+   }
+  },
+  "anmerkung": "Variablennamen wie in der Quelle (Tab. 5): F-BA Bestandesgrundfläche m²/ha, F-lnBA ln(F-BA), F-rDiffDq = BHD/Dq − 1; W- Witterung im Zuwachszeitraum (Agri4Cast), C- langjähriges Klima (Temperaturen in K), S- Boden (SoilGrids), D- Deposition (EMEP). Für einen festen Standort lassen sich alle Umweltterme vorab zu Konstanten zusammenfassen. Koeffizienten maschinell aus dem PDF gelesen und Anzahl je Art gegen Tab. 4 geprüft. Achtung: Das Modell ist eine Differenz zweier großer Terme und reagiert stark auf die Einheiten der Umweltgrößen; eine Probe mit geschätzten Mittelwerten lieferte je nach angenommener Temperatureinheit der C-Größen unplausible Zuwächse. Vor Verwendung an den Referenzkurven der Zusatzdatei 3 der Quelle prüfen. Die Autoren warnen vor kleinen negativen Zuwächsen bei kleinen Bäumen auf schwachen Standorten mit hoher Grundfläche (S. 13)."
+ },
+ {
+  "id": "ebm-schelhaas-bhd99-laubholz-kurzlebig",
+  "groesse": "99-%-Perzentil des BHD im Datensatz (Anwendungsgrenze), Laubbäume niedriger Lebensdauer (Restgruppe)",
+  "wert": 589,
+  "einheit": "mm",
+  "bezugsjahr": 2018,
+  "geltung": "Europa (10 nationale Inventuren)",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Tab. 2 (S. 6)",
+  "status": "belegt",
+  "anmerkung": "Mittlerer BHD 189 mm, mittlerer jährlicher Durchmesserzuwachs 3.1 mm/a, mittlere Bestandesgrundfläche 27.2 m²/ha (Tab. 2). Oberhalb dieses BHD extrapoliert das Modell."
+ },
+ {
+  "id": "ebm-schelhaas-dzuwachs-mittel-laubholz-kurzlebig",
+  "groesse": "Mittlerer beobachteter jährlicher Durchmesserzuwachs, Laubbäume niedriger Lebensdauer (Restgruppe)",
+  "wert": 3.1,
+  "einheit": "mm/a",
+  "bezugsjahr": 2014,
+  "geltung": "Europa (10 nationale Inventuren, 1986–2014)",
+  "quelle": "schelhaas-2018-durchmesserzuwachs-europa",
+  "fundstelle": "Tab. 2 (S. 6)",
+  "status": "belegt",
+  "anmerkung": "Mittel über alle Bäume der Artengruppe im Datensatz; taugt als grober Plausibilitätsmaßstab."
+ },
+ {
+  "id": "ebm-sharma-hd-verhaeltnis",
+  "groesse": "Koeffizienten des h/d-Modells für sieben Baumarten und Gruppen; Wert = R²adj",
+  "wert": 0.7863,
+  "einheit": "R²adj (Koeffizienten siehe Feld koeffizienten)",
+  "bezugsjahr": 2019,
+  "geltung": "Tschechien (Waldinventur, 13 875 Probeflächen); Übertragung auf Thüringen nicht geprüft",
+  "quelle": "sharma-2019-hoehen-durchmesser-verhaeltnis",
+  "fundstelle": "Gl. 1–3; Tab. 2",
+  "status": "belegt",
+  "modell": "h/d [m/cm] = b1*exp(-b2*BHD^0.5); b1 = a1*CC1 + a2*CC2 + a3*HDOM^a4 + a5*DDOM + a6*RS + a7*dq + a8*TS1 + ... + a13*TS6; RS = sqrt(10000/N)/HDOM; dq = BHD/Dq",
+  "koeffizienten": {
+   "a1": -0.4005,
+   "a2": -1.0526,
+   "a3": 0.7998,
+   "a4": 0.4568,
+   "a5": -0.02188,
+   "a6": 0.1236,
+   "a7": -0.4599,
+   "a8": 0.01049,
+   "a9": 0.07762,
+   "a10": -0.04291,
+   "a11": 0.01252,
+   "a12": -0.04845,
+   "a13": 0.04806,
+   "b2": 0.1823,
+   "b3": 0.5,
+   "var_zufallseffekt": 0.01109,
+   "var_rest": 0.006923
+  },
+  "anmerkung": "CC1 = mittlere Schicht (33–66 % der Höhe des höchsten Baums), CC2 = untere Schicht (<33 %), obere Schicht = 0. TS1 Kiefer, TS2 Europäische Lärche, TS3 Tannen, TS4 Buche, TS5 Eichen, TS6 Birke und Erle; Fichte = 0. HDOM Oberhöhe (m, 250 stärkste Bäume/ha), DDOM Oberdurchmesser (cm)."
+ },
+ {
+  "id": "ebm-sharma-kronenansatz-fichte",
+  "groesse": "Koeffizienten des Kronenansatzmodells (abstandsunabhängig, mit BAL), Fichte; Wert = R²adj",
+  "wert": 0.8493,
+  "einheit": "R²adj (Koeffizienten siehe Feld koeffizienten)",
+  "bezugsjahr": 2017,
+  "geltung": "Tschechien (Dauerversuchsflächen, Rein- und Mischbestände)",
+  "quelle": "sharma-2017-kronenansatz-fichte-buche",
+  "fundstelle": "Gl. 4; Tab. 2",
+  "status": "belegt",
+  "modell": "HCB [m] = H / (1 + exp(b1 + b2*BHD + b3*H + b4*HDOM + b5*BAL + b6*BAPOR)); BHD cm, H und HDOM m, BAL m²/ha, BAPOR Grundflächenanteil der Art",
+  "koeffizienten": {
+   "b1": 1.246311,
+   "b2": 0.017698,
+   "b3": -0.04706,
+   "b4": -0.0071,
+   "b5": -0.00486,
+   "b6": -0.10539
+  },
+  "anmerkung": "Fester Teil ohne Zufallseffekte. Abstandsabhängige Variante mit Hegyi-Index in derselben Tabelle."
+ },
+ {
+  "id": "ebm-sharma-kronenansatz-buche",
+  "groesse": "Koeffizienten des Kronenansatzmodells (abstandsunabhängig, mit BAL), Buche; Wert = R²adj",
+  "wert": 0.8352,
+  "einheit": "R²adj (Koeffizienten siehe Feld koeffizienten)",
+  "bezugsjahr": 2017,
+  "geltung": "Tschechien (Dauerversuchsflächen, Rein- und Mischbestände)",
+  "quelle": "sharma-2017-kronenansatz-fichte-buche",
+  "fundstelle": "Gl. 4; Tab. 2",
+  "status": "belegt",
+  "modell": "HCB [m] = H / (1 + exp(b1 + b2*BHD + b3*H + b4*HDOM + b5*BAL + b6*BAPOR)); BHD cm, H und HDOM m, BAL m²/ha, BAPOR Grundflächenanteil der Art",
+  "koeffizienten": {
+   "b1": 1.597849,
+   "b2": 0.014094,
+   "b3": -0.02886,
+   "b4": -0.01411,
+   "b5": -0.00191,
+   "b6": -0.8237
+  },
+  "anmerkung": "Fester Teil ohne Zufallseffekte. Abstandsabhängige Variante mit Hegyi-Index in derselben Tabelle."
+ },
+ {
+  "id": "ebm-sharma-kronenbreite-fichte",
+  "groesse": "Koeffizienten des Modells Kronendurchmesser je BHD (abstandsunabhängig), Fichte; Wert = R²m",
+  "wert": 0.6849,
+  "einheit": "R²m (Koeffizienten siehe Feld koeffizienten)",
+  "bezugsjahr": 2017,
+  "geltung": "Tschechien (Dauerversuchsflächen, überwiegend Mischbestände)",
+  "quelle": "sharma-2017-kronenbreite-fichte-buche",
+  "fundstelle": "Gl. 7, 9; Tab. 2 (S. 10)",
+  "status": "belegt",
+  "modell": "KD/BHD [m/cm] = (a1*HDOM^a2 + a3*BAL + a4*BAPOR + a5*HCB) * exp(-(p1 + p2*offen)*BHD^0.2); Kronendurchmesser KD = Ergebnis * BHD",
+  "koeffizienten": {
+   "a1": 2.010637,
+   "a2": 0.148253,
+   "a3": -0.00643,
+   "a4": -0.53672,
+   "a5": -0.02571,
+   "p1": 1.451109,
+   "p2": 0.056779
+  },
+  "anmerkung": "offen = 1 bei lockerem Bestand (unter etwa 70 % Überschirmung), sonst 0. Fester Teil ohne Zufallseffekte; nicht an unabhängigen Daten geprüft."
+ },
+ {
+  "id": "ebm-sharma-kronenbreite-buche",
+  "groesse": "Koeffizienten des Modells Kronendurchmesser je BHD (abstandsunabhängig), Buche; Wert = R²m",
+  "wert": 0.7503,
+  "einheit": "R²m (Koeffizienten siehe Feld koeffizienten)",
+  "bezugsjahr": 2017,
+  "geltung": "Tschechien (Dauerversuchsflächen, überwiegend Mischbestände)",
+  "quelle": "sharma-2017-kronenbreite-fichte-buche",
+  "fundstelle": "Gl. 7, 9; Tab. 2 (S. 10)",
+  "status": "belegt",
+  "modell": "KD/BHD [m/cm] = (a1*HDOM^a2 + a3*BAL + a4*BAPOR + a5*HCB) * exp(-(p1 + p2*offen)*BHD^0.2); Kronendurchmesser KD = Ergebnis * BHD",
+  "koeffizienten": {
+   "a1": 1.188444,
+   "a2": 0.368927,
+   "a3": -0.01011,
+   "a4": -0.46398,
+   "a5": -0.08228,
+   "p1": 1.27803,
+   "p2": 0.011452
+  },
+  "anmerkung": "offen = 1 bei lockerem Bestand (unter etwa 70 % Überschirmung), sonst 0. Fester Teil ohne Zufallseffekte; nicht an unabhängigen Daten geprüft."
+ },
+ {
+  "id": "ebm-4c-lichtextinktion-buche",
+  "groesse": "Lichtextinktionskoeffizient der Blätter/Nadeln (Beer-Lambert), Buche",
+  "wert": 0.4,
+  "einheit": "dimensionslos",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (Literaturwerte, Modell 4C)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Gl. 3.18–3.24 (S. 31–34); Tab. A 4 (Anhang 3, Parameter pfext)",
+  "status": "belegt",
+  "anmerkung": "Relative Lichtintensität unter kumuliertem Blattflächenindex L: exp(−k·L). Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-4c-schattentoleranz-buche",
+  "groesse": "Schattentoleranzklasse (1 = intolerant, 5 = tolerant), Buche",
+  "wert": 5,
+  "einheit": "Klasse 1–5",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (nach Ellenberg-Skala umgerechnet)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Tab. A 4 (Parameter stol); Anhang 4 (Tab. A 6)",
+  "status": "belegt",
+  "anmerkung": "Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-4c-hoechstalter-buche",
+  "groesse": "Höchstalter (Mittel aus mittlerem und höchstem Literaturwert), Buche",
+  "wert": 430,
+  "einheit": "Jahre",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (Literaturzusammenstellung Bugmann 1994)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Tab. A 4 (Parameter max_age); Anhang 4, Tab. A 5",
+  "status": "belegt",
+  "anmerkung": "Biologisches Höchstalter, nicht Umtriebszeit. Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-4c-kronenradius-buche",
+  "groesse": "Parameter der Kronenradius-BHD-Beziehung, Buche; Wert = Höchstradius c",
+  "wert": 15,
+  "einheit": "m (a in m/cm, b in m)",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (Modell 4C)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Gl. 2.1 (S. 12); Tab. A 4 (crown_a, crown_b, crown_c)",
+  "status": "belegt",
+  "modell": "Kronenradius [m] = min(a*BHD + b, c), BHD in cm",
+  "koeffizienten": {
+   "a": 0.09571,
+   "b": 0.57732,
+   "c": 15
+  },
+  "anmerkung": "Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-4c-lichtextinktion-fichte",
+  "groesse": "Lichtextinktionskoeffizient der Blätter/Nadeln (Beer-Lambert), Fichte",
+  "wert": 0.6,
+  "einheit": "dimensionslos",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (Literaturwerte, Modell 4C)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Gl. 3.18–3.24 (S. 31–34); Tab. A 4 (Anhang 3, Parameter pfext)",
+  "status": "belegt",
+  "anmerkung": "Relative Lichtintensität unter kumuliertem Blattflächenindex L: exp(−k·L). Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-4c-schattentoleranz-fichte",
+  "groesse": "Schattentoleranzklasse (1 = intolerant, 5 = tolerant), Fichte",
+  "wert": 4,
+  "einheit": "Klasse 1–5",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (nach Ellenberg-Skala umgerechnet)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Tab. A 4 (Parameter stol); Anhang 4 (Tab. A 6)",
+  "status": "belegt",
+  "anmerkung": "Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-4c-hoechstalter-fichte",
+  "groesse": "Höchstalter (Mittel aus mittlerem und höchstem Literaturwert), Fichte",
+  "wert": 930,
+  "einheit": "Jahre",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (Literaturzusammenstellung Bugmann 1994)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Tab. A 4 (Parameter max_age); Anhang 4, Tab. A 5",
+  "status": "belegt",
+  "anmerkung": "Biologisches Höchstalter, nicht Umtriebszeit. Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-4c-kronenradius-fichte",
+  "groesse": "Parameter der Kronenradius-BHD-Beziehung, Fichte; Wert = Höchstradius c",
+  "wert": 12,
+  "einheit": "m (a in m/cm, b in m)",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (Modell 4C)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Gl. 2.1 (S. 12); Tab. A 4 (crown_a, crown_b, crown_c)",
+  "status": "belegt",
+  "modell": "Kronenradius [m] = min(a*BHD + b, c), BHD in cm",
+  "koeffizienten": {
+   "a": 0.06383,
+   "b": 0.33567,
+   "c": 12
+  },
+  "anmerkung": "Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-4c-lichtextinktion-kiefer",
+  "groesse": "Lichtextinktionskoeffizient der Blätter/Nadeln (Beer-Lambert), Waldkiefer",
+  "wert": 0.6,
+  "einheit": "dimensionslos",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (Literaturwerte, Modell 4C)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Gl. 3.18–3.24 (S. 31–34); Tab. A 4 (Anhang 3, Parameter pfext)",
+  "status": "belegt",
+  "anmerkung": "Relative Lichtintensität unter kumuliertem Blattflächenindex L: exp(−k·L). Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-4c-schattentoleranz-kiefer",
+  "groesse": "Schattentoleranzklasse (1 = intolerant, 5 = tolerant), Waldkiefer",
+  "wert": 1,
+  "einheit": "Klasse 1–5",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (nach Ellenberg-Skala umgerechnet)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Tab. A 4 (Parameter stol); Anhang 4 (Tab. A 6)",
+  "status": "belegt",
+  "anmerkung": "Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-4c-hoechstalter-kiefer",
+  "groesse": "Höchstalter (Mittel aus mittlerem und höchstem Literaturwert), Waldkiefer",
+  "wert": 760,
+  "einheit": "Jahre",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (Literaturzusammenstellung Bugmann 1994)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Tab. A 4 (Parameter max_age); Anhang 4, Tab. A 5",
+  "status": "belegt",
+  "anmerkung": "Biologisches Höchstalter, nicht Umtriebszeit. Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-4c-kronenradius-kiefer",
+  "groesse": "Parameter der Kronenradius-BHD-Beziehung, Waldkiefer; Wert = Höchstradius c",
+  "wert": 10,
+  "einheit": "m (a in m/cm, b in m)",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (Modell 4C)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Gl. 2.1 (S. 12); Tab. A 4 (crown_a, crown_b, crown_c)",
+  "status": "belegt",
+  "modell": "Kronenradius [m] = min(a*BHD + b, c), BHD in cm",
+  "koeffizienten": {
+   "a": 0.05213,
+   "b": 0.48139,
+   "c": 10
+  },
+  "anmerkung": "Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-4c-lichtextinktion-eiche",
+  "groesse": "Lichtextinktionskoeffizient der Blätter/Nadeln (Beer-Lambert), Stieleiche",
+  "wert": 0.5,
+  "einheit": "dimensionslos",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (Literaturwerte, Modell 4C)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Gl. 3.18–3.24 (S. 31–34); Tab. A 4 (Anhang 3, Parameter pfext)",
+  "status": "belegt",
+  "anmerkung": "Relative Lichtintensität unter kumuliertem Blattflächenindex L: exp(−k·L). Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-4c-schattentoleranz-eiche",
+  "groesse": "Schattentoleranzklasse (1 = intolerant, 5 = tolerant), Stieleiche",
+  "wert": 2,
+  "einheit": "Klasse 1–5",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (nach Ellenberg-Skala umgerechnet)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Tab. A 4 (Parameter stol); Anhang 4 (Tab. A 6)",
+  "status": "belegt",
+  "anmerkung": "Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-4c-hoechstalter-eiche",
+  "groesse": "Höchstalter (Mittel aus mittlerem und höchstem Literaturwert), Stieleiche",
+  "wert": 1060,
+  "einheit": "Jahre",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (Literaturzusammenstellung Bugmann 1994)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Tab. A 4 (Parameter max_age); Anhang 4, Tab. A 5",
+  "status": "belegt",
+  "anmerkung": "Biologisches Höchstalter, nicht Umtriebszeit. Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-4c-kronenradius-eiche",
+  "groesse": "Parameter der Kronenradius-BHD-Beziehung, Stieleiche; Wert = Höchstradius c",
+  "wert": 15,
+  "einheit": "m (a in m/cm, b in m)",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (Modell 4C)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Gl. 2.1 (S. 12); Tab. A 4 (crown_a, crown_b, crown_c)",
+  "status": "belegt",
+  "modell": "Kronenradius [m] = min(a*BHD + b, c), BHD in cm",
+  "koeffizienten": {
+   "a": 0.095,
+   "b": 0.5,
+   "c": 15
+  },
+  "anmerkung": "Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-4c-lichtextinktion-birke",
+  "groesse": "Lichtextinktionskoeffizient der Blätter/Nadeln (Beer-Lambert), Sandbirke",
+  "wert": 0.54,
+  "einheit": "dimensionslos",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (Literaturwerte, Modell 4C)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Gl. 3.18–3.24 (S. 31–34); Tab. A 4 (Anhang 3, Parameter pfext)",
+  "status": "belegt",
+  "anmerkung": "Relative Lichtintensität unter kumuliertem Blattflächenindex L: exp(−k·L). Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-4c-schattentoleranz-birke",
+  "groesse": "Schattentoleranzklasse (1 = intolerant, 5 = tolerant), Sandbirke",
+  "wert": 1,
+  "einheit": "Klasse 1–5",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (nach Ellenberg-Skala umgerechnet)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Tab. A 4 (Parameter stol); Anhang 4 (Tab. A 6)",
+  "status": "belegt",
+  "anmerkung": "Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-4c-hoechstalter-birke",
+  "groesse": "Höchstalter (Mittel aus mittlerem und höchstem Literaturwert), Sandbirke",
+  "wert": 220,
+  "einheit": "Jahre",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (Literaturzusammenstellung Bugmann 1994)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Tab. A 4 (Parameter max_age); Anhang 4, Tab. A 5",
+  "status": "belegt",
+  "anmerkung": "Biologisches Höchstalter, nicht Umtriebszeit. Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-4c-kronenradius-birke",
+  "groesse": "Parameter der Kronenradius-BHD-Beziehung, Sandbirke; Wert = Höchstradius c",
+  "wert": 6,
+  "einheit": "m (a in m/cm, b in m)",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (Modell 4C)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Gl. 2.1 (S. 12); Tab. A 4 (crown_a, crown_b, crown_c)",
+  "status": "belegt",
+  "modell": "Kronenradius [m] = min(a*BHD + b, c), BHD in cm",
+  "koeffizienten": {
+   "a": 0.0896,
+   "b": 0.5716,
+   "c": 6
+  },
+  "anmerkung": "Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-4c-lichtextinktion-douglasie",
+  "groesse": "Lichtextinktionskoeffizient der Blätter/Nadeln (Beer-Lambert), Douglasie",
+  "wert": 0.3,
+  "einheit": "dimensionslos",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (Literaturwerte, Modell 4C)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Gl. 3.18–3.24 (S. 31–34); Tab. A 4 (Anhang 3, Parameter pfext)",
+  "status": "belegt",
+  "anmerkung": "Relative Lichtintensität unter kumuliertem Blattflächenindex L: exp(−k·L). Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-4c-schattentoleranz-douglasie",
+  "groesse": "Schattentoleranzklasse (1 = intolerant, 5 = tolerant), Douglasie",
+  "wert": 4,
+  "einheit": "Klasse 1–5",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (nach Ellenberg-Skala umgerechnet)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Tab. A 4 (Parameter stol); Anhang 4 (Tab. A 6)",
+  "status": "belegt",
+  "anmerkung": "Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-4c-hoechstalter-douglasie",
+  "groesse": "Höchstalter (Mittel aus mittlerem und höchstem Literaturwert), Douglasie",
+  "wert": 930,
+  "einheit": "Jahre",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (Literaturzusammenstellung Bugmann 1994)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Tab. A 4 (Parameter max_age); Anhang 4, Tab. A 5",
+  "status": "belegt",
+  "anmerkung": "Biologisches Höchstalter, nicht Umtriebszeit. Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ },
+ {
+  "id": "ebm-4c-kronenradius-douglasie",
+  "groesse": "Parameter der Kronenradius-BHD-Beziehung, Douglasie; Wert = Höchstradius c",
+  "wert": 5,
+  "einheit": "m (a in m/cm, b in m)",
+  "bezugsjahr": 2019,
+  "geltung": "Mitteleuropa (Modell 4C)",
+  "quelle": "lasch-born-2019-4c-modellbeschreibung",
+  "fundstelle": "Gl. 2.1 (S. 12); Tab. A 4 (crown_a, crown_b, crown_c)",
+  "status": "belegt",
+  "modell": "Kronenradius [m] = min(a*BHD + b, c), BHD in cm",
+  "koeffizienten": {
+   "a": 0.081287,
+   "b": 0.355485,
+   "c": 5
+  },
+  "anmerkung": "Lizenz der Quelle laut Repositorium: BSD 2-Clause (alle Dateien einschließlich Dokumente); Namensnennung und Lizenzvermerk erforderlich."
+ }
+]
