@@ -2,9 +2,9 @@
 titel: Schwarzstorch
 thema: oekologie
 status: belegt
-stand: 2026-12-18
-geltung: Mittelgebirge Westdeutschlands (Hessen, Rheinland-Pfalz); Thüringen offen
-quellen: [sgd-nord-2018-horstschutz-schwarzstorch, hlnug-2013-massnahmenblatt-schwarzstorch, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, thueringenforst-2017-raufusshuhnbericht-mi]
+stand: 2026-12-19
+geltung: Mittelgebirge Westdeutschlands (Hessen, Rheinland-Pfalz); Rote-Liste-Status Thüringen 2021
+quellen: [tlubn-2021-rote-listen-thueringen, sgd-nord-2018-horstschutz-schwarzstorch, hlnug-2013-massnahmenblatt-schwarzstorch, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, thueringenforst-2017-raufusshuhnbericht-mi]
 ---
 
 # Schwarzstorch
@@ -39,7 +39,8 @@ Bestand Rheinland-Pfalz: von null (1980) auf 50–65 Paare [sgd-nord-2018-horsts
 ## Schutzstatus
 
 - Anhang I der Vogelschutzrichtlinie [lauterbach-2010-waldnaturschutz-vogelschutzgebiete, Tab. 1].
-- Thüringen: ThüringenForst nennt den Schwarzstorch als Art, die von alten, lichten Wäldern profitiert [thueringenforst-2017-raufusshuhnbericht-mi, S. 1]; Bestandszahlen und Rote-Liste-Status für Thüringen wurden nicht gefunden.
+- Thüringen: ThüringenForst nennt den Schwarzstorch als Art, die von alten, lichten Wäldern profitiert [thueringenforst-2017-raufusshuhnbericht-mi, S. 1]; Bestandszahlen für Thüringen wurden nicht gefunden.
+- Rote Liste Thüringen 2021: ungefährdet (*); Bestand „selten“, langfristig deutliche Zunahme, kurzfristig deutliche Zunahme [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]. Das Brutvogelkapitel zählt den Schwarzstorch neben Kranich und Weißstorch zu den „Lichtblicken“ der Liste [tlubn-2021-rote-listen-thueringen, S. 66]. Streng geschützt und in Anhang I bleibt er unabhängig davon.
 
 ## Bedeutung für Waldbesitzer
 
@@ -54,5 +55,5 @@ Bestand Rheinland-Pfalz: von null (1980) auf 50–65 Paare [sgd-nord-2018-horsts
 
 ## Offene Fragen
 
-- Bestand und Verbreitung in Thüringen.
+- Bestand (Paarzahl) und Verbreitung in Thüringen; die Rote Liste nennt nur die Bestandsklasse „selten“.
 - Thüringer Horstschutzregeln (falls vorhanden) wurden nicht gefunden.

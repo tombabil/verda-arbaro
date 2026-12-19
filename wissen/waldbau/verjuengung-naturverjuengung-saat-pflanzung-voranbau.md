@@ -4,7 +4,7 @@ thema: waldbau
 status: umstritten
 stand: 2026-12-19
 geltung: Deutschland (Hessen, Bayern, Baden-Württemberg, Thüringen)
-quellen: [hessenforst-2021-waldbaufibel, ruppert-2014-zielgerichtet-naturverjuengen, lwf-2020-rechengrundlagen-baumarten, roessler-2019-eichennaturverjuengung, arenhoevel-2017-fichte-thueringen, thuerwaldg-2026-amtlich, anw-2024-grundsaetze, kehl-revermann-2024-tab-waldumbau, pignatti-2012-baerenthoren]
+quellen: [hessenforst-2021-waldbaufibel, ruppert-2014-zielgerichtet-naturverjuengen, lwf-2020-rechengrundlagen-baumarten, roessler-2019-eichennaturverjuengung, arenhoevel-2017-fichte-thueringen, thuerwaldg-2026-amtlich, anw-2024-grundsaetze, kehl-revermann-2024-tab-waldumbau, pignatti-2012-baerenthoren, wbw-2021-anpassung-klimawandel]
 ---
 
 # Verjüngungsverfahren
@@ -24,6 +24,8 @@ Eine neue Baumgeneration kann auf vier Wegen entstehen: durch **Naturverjüngung
 - Douglasie: keine Naturverjüngung aus Beständen unbekannter oder ungeeigneter Herkunft [ruppert-2014-zielgerichtet-naturverjuengen, S. 7].
 - Kiefer: Verjüngt sich in Bärenthoren ohne Störung (Bodenverwundung, Sturm, Feuer) kaum [pignatti-2012-baerenthoren, Abschnitt Friedrich von Kalitsch].
 - Rechtlich genügt in Thüringen eine Naturverjüngung mit standort- und klimafolgengerechter Baumartenzusammensetzung, um die Wiederaufforstungspflicht binnen sechs Jahren zu erfüllen; Verjüngungen sind binnen sechs Jahren flächendeckend auf die für Kulturen geforderte Pflanzenzahl je Baumart zu ergänzen [thuerwaldg-2026-amtlich, § 23 Abs. 1–2]. § 23 gilt laut amtlicher Gesamtausgabe in der Fassung ab 01.12.2019 unverändert [thuerwaldg-2026-amtlich, § 23]. Keine Rechtsberatung.
+- Bundesweit entstehen derzeit rund 85 % der Verjüngung natürlich. Der Wissenschaftliche Beirat für Waldpolitik erwartet, dass dieser Anteil sinkt. Esche, Fichte und Buche mit hoher Mortalität sollen nicht mehr als führende Baumarten eingeplant werden, und die Verjüngungskosten werden steigen [wbw-2021-anpassung-klimawandel, S. 76]. Weil sich die Naturverjüngung durchgesetzt hatte, seien die Anzuchtkapazitäten für Pflanzgut geschrumpft [wbw-2021-anpassung-klimawandel, S. 131].
+- Der Beirat warnt außerdem, dass eine Baumart sich gut verjüngen kann und trotzdem später als Altbaum am Standort scheitert, denn viele Klimarisiken treffen gerade große, alte Bäume. Eine sehr konkurrenzstarke Buchenverjüngung könne so zur „Anpassungsbremse“ werden, wenn sie besser angepasste Arten verdrängt (kurzes Zitat) [wbw-2021-anpassung-klimawandel, S. 111].
 
 ### Saat
 
@@ -42,6 +44,7 @@ Eine neue Baumgeneration kann auf vier Wegen entstehen: durch **Naturverjüngung
 - Umbau von Nadelholz-Reinbeständen: Ziel etwa 30 % Mischbaumarten in 2–4 Gruppen je ha (Kreise von rund 30 m Durchmesser); Buchenvoranbau unter Fichte spätestens bei beginnender Zielstärkennutzung, etwa 20 Jahre vor der geplanten Endnutzung [hessenforst-2021-waldbaufibel, S. 41].
 - Anreicherung reiner Buchen-Naturverjüngung: etwa 20 % Mischbaumarten in 2–4 Gruppen je ha, je mindestens 0,1 ha [hessenforst-2021-waldbaufibel, S. 41–42].
 - In Fichten-Reinbeständen soll der Voranbau vor der Fichten-Naturverjüngung kommen [ruppert-2014-zielgerichtet-naturverjuengen, S. 6].
+- Der Wissenschaftliche Beirat für Waldpolitik empfiehlt, Risikobestände konsequent vorzuverjüngen. Schattenintolerante Arten sollen entlang innerer und äußerer Waldränder eingebracht werden, damit sie nach Störungen als Samenquelle dienen [wbw-2021-anpassung-klimawandel, S. 129]. Bei Pflanzenmangel lasse sich die Pflanzenzahl senken, etwa durch Trupppflanzung mit Naturverjüngung zwischen den Trupps. Totholz und hohe Stubben auf Schadflächen könnten die Verjüngung schützen; ihre Wirksamkeit sei aber noch nicht gesichert [wbw-2021-anpassung-klimawandel, S. 131].
 
 ## Zahlen
 
@@ -61,6 +64,8 @@ Eine neue Baumgeneration kann auf vier Wegen entstehen: durch **Naturverjüngung
 | Voranbau-Pflanzenzahl | 5.000 Buchen bzw. 1.500 Douglasien je ha Teilfläche | Hessen | [hessenforst-2021-waldbaufibel, S. 40–41] |
 | Mischbaumanteil beim Umbau | etwa 30 % in 2–4 Gruppen/ha | Hessen | [hessenforst-2021-waldbaufibel, S. 41] |
 | Frist zur Wiederbewaldung | 6 Jahre | Thüringen | [thuerwaldg-2026-amtlich, § 23 Abs. 1] |
+| Frist zur Wiederbewaldung nach Landeswaldgesetzen | in der Regel 2–3, selten 5–6 Jahre; Nachbesserung binnen 5 Jahren | Deutschland, Stand 2021 | [wbw-2021-anpassung-klimawandel, S. 131–132] |
+| Anteil Naturverjüngung an der Verjüngung | rund 85 % | Deutschland | [wbw-2021-anpassung-klimawandel, S. 76, S. 131] |
 
 ## Vor- und Nachteile
 
@@ -79,7 +84,8 @@ Eine neue Baumgeneration kann auf vier Wegen entstehen: durch **Naturverjüngung
 ## Streitpunkte
 
 - **Lichtöffnung für Eiche:** großflächiger Schirmschlag ab 3 ha [roessler-2019-eichennaturverjuengung] gegenüber Lochhieben ab 0,5 ha [ruppert-2014-zielgerichtet-naturverjuengen, S. 7] und FSC-Grenze 0,3 ha [hessenforst-2021-waldbaufibel, S. 15–17]. Siehe auch `altersklassenwald-schlagweise-verfahren.md`.
-- **Pflanzung nicht heimischer Baumarten:** Die ANW lässt bewährte nicht heimische Baumarten als Beimischung zu [anw-2024-grundsaetze, B.2]; HessenForst nutzt Douglasie im Voranbau [hessenforst-2021-waldbaufibel, S. 41]. Bewertungen aus Naturschutzsicht wurden für diesen Eintrag nicht ausgewertet.
+- **Pflanzung nicht heimischer Baumarten:** Die ANW lässt bewährte nicht heimische Baumarten als Beimischung zu [anw-2024-grundsaetze, B.2]; HessenForst nutzt Douglasie im Voranbau [hessenforst-2021-waldbaufibel, S. 41]. Bewertungen aus Naturschutzsicht wurden für diesen Eintrag nicht ausgewertet. Zur Abwägung des Wissenschaftlichen Beirats für Waldpolitik siehe `../klima-schaeden/nichtheimische-baumarten.md`.
+- **Wiederbewaldungsfristen verlängern?** Der Wissenschaftliche Beirat für Waldpolitik empfiehlt, die Landeswaldgesetze so zu ändern, dass die Wiederbewaldung bis zu 10 Jahre dauern darf, wo der Bodenschutz es zulässt. So bekäme die Naturverjüngung Vorlauf, und künstlich ergänzt würde erst danach. Voraussetzung sei ein enges Monitoring, damit die Begleitvegetation nicht überhandnimmt [wbw-2021-anpassung-klimawandel, S. 131–132]. Das geltende Thüringer Recht verlangt sechs Jahre [thuerwaldg-2026-amtlich, § 23 Abs. 1]. Beim Bodenschutz empfiehlt derselbe Beirat, nach Störungen die Vegetationsdecke rasch wiederherzustellen, etwa durch Vorwald [wbw-2021-anpassung-klimawandel, S. 139]. Längere Fristen und schnelle Bodenbedeckung müssen also zusammen gedacht werden.
 
 ## Bedeutung für Waldbesitzer
 
@@ -90,7 +96,8 @@ Wo geeignete Altbäume stehen und der Wildbestand stimmt, ist Naturverjüngung d
 - Verjüngungsart als Entscheidung mit Kosten (Startwerte aus `wissen/zahlen/waldbau.json`) und Erfolgswahrscheinlichkeit abhängig von Wildeinfluss, Licht und Samenbäumen.
 - Eiche braucht Mastjahr plus große Lichtöffnung plus Pflege; Buche und Tanne verjüngen sich unter Schirm.
 - Voranbau als Werkzeug für Baumartenwechsel: Gruppen von etwa 0,1 ha, 2–4 je ha, rund 30 % Mischanteil.
-- Wiederbewaldungsfrist 6 Jahre (Thüringen) als Regel.
+- Wiederbewaldungsfrist 6 Jahre (Thüringen) als Regel; als Politik-Option eine Verlängerung auf 10 Jahre nach dem Vorschlag des Wissenschaftlichen Beirats für Waldpolitik [wbw-2021-anpassung-klimawandel, S. 132].
+- Anteil Naturverjüngung bundesweit rund 85 %, mit sinkender Tendenz erwartet [wbw-2021-anpassung-klimawandel, S. 76].
 
 ## Offene Fragen
 

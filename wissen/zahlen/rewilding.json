@@ -637,5 +637,17 @@
     "fundstelle": "S. 172, Abb. 5–7",
     "status": "umstritten",
     "anmerkung": "an allen Standorten vor rund 3000 Jahren über 60 %, also geschlossener Wald; Unterschreitungen danach mit belegten Eingriffen; Bezugsjahr symbolisch; Gegenposition Pearce 2023 (Eem)"
+  },
+  {
+    "id": "rewilding-streng-geschuetzt-wald-anteil-2019",
+    "groesse": "Anteil streng geschützter Waldschutzgebiete an der Waldfläche (nach Engel 2019)",
+    "wert": 3,
+    "einheit": "%",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "S. 105",
+    "status": "belegt",
+    "anmerkung": "Ziel der NBS 2007: 5 % bis 2020"
   }
 ]

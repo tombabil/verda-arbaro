@@ -3,8 +3,8 @@ titel: Urwaldrelikt-Käfer und Totholzpilze im Nationalpark Hainich
 thema: arten
 status: belegt
 stand: 2026-12-19
-geltung: Nationalpark Hainich (Käfer Stand 2008, Pilze Stand 31.12.2014); Vergleichszahlen Thüringen und Deutschland
-quellen: [nlp-hainich-2008-faltblatt-holzkaefer, gminder-2021-pilze-nationalpark-hainich, nlp-hainich-2023-nationalparkplan, mueller-2005-urwaldreliktarten, tmuen-2024-lage-der-natur-thueringen]
+geltung: Nationalpark Hainich (Käfer Stand 2008, Pilze Stand 31.12.2014); Vergleichszahlen Thüringen und Deutschland; Rote Liste Thüringen 2021
+quellen: [tlubn-2021-rote-listen-thueringen, nlp-hainich-2008-faltblatt-holzkaefer, gminder-2021-pilze-nationalpark-hainich, nlp-hainich-2023-nationalparkplan, mueller-2005-urwaldreliktarten, tmuen-2024-lage-der-natur-thueringen]
 ---
 
 # Urwaldrelikt-Käfer und Totholzpilze im Nationalpark Hainich
@@ -33,7 +33,7 @@ Das Faltblatt der Nationalparkverwaltung (Stand 2008) nennt vier Urwaldreliktart
 | *Aesalus scarabaeoides* | Kurzhornschröter | – |
 | *Mycetochara flavipes* | Gelbbeiniger Schwamm-Pflanzenkäfer | – |
 
-Die Kategorien dieser Arten in der Liste von Müller et al. (2005) und ihre Rote-Liste-Einstufung wurden nicht geprüft. Weitere Holzkäfer aus dem Faltblatt: Kopfhornschröter (*Sinodendron cylindricum*), Charakterart alter Buchenwälder, im ganzen Hainich verbreitet, Larven in weißfaulem Laubholz, vor allem Buche; Vierbindiger Schmalbock (*Leptura quadrifasciata*), in Thüringen häufiger [nlp-hainich-2008-faltblatt-holzkaefer, Abschnitt „Holzkäfer“].
+Die Kategorien dieser Arten in der Liste von Müller et al. (2005) wurden nicht geprüft. **Rote Liste Thüringen 2021** [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]: *Mycetochara flavipes* vom Aussterben bedroht (1; Bestand sehr selten, langfristig starker Rückgang, kurzfristig starke Abnahme); *Anitys rubens* extrem selten (R); *Synchita separanda* Gefährdung unbekannten Ausmaßes (G; Bestand selten); *Aesalus scarabaeoides* steht nicht in der Gesamttabelle, ebenso wenig der Kopfhornschröter (siehe `rote-liste-thueringen-waldarten.md`, Abschnitt „Nicht gefunden“). Weitere Holzkäfer aus dem Faltblatt: Kopfhornschröter (*Sinodendron cylindricum*), Charakterart alter Buchenwälder, im ganzen Hainich verbreitet, Larven in weißfaulem Laubholz, vor allem Buche; Vierbindiger Schmalbock (*Leptura quadrifasciata*), in Thüringen häufiger [nlp-hainich-2008-faltblatt-holzkaefer, Abschnitt „Holzkäfer“]; nach der Roten Liste 2021 ungefährdet, Bestand „häufig“ [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse].
 
 **Thüringer Vergleich:** Auch die Hohe Schrecke bietet nach dem Bericht zur Lage der Natur zahlreichen Urwaldreliktarten Lebensraum; ein mehrjähriges Monitoring erfasst derzeit die Holzkäferfauna Thüringens [tmuen-2024-lage-der-natur-thueringen, S. 60].
 
@@ -49,11 +49,13 @@ Die Kategorien dieser Arten in der Liste von Müller et al. (2005) und ihre Rote
 | *Tatraea dumbirensis* | Gemeiner Tatrabecherling | in Thüringen fast nur im Hainich (6 Fundorte) und in der Rhön (5) |
 | *Gloeoporus pannocinctus* | Gallertiger Knorpelporling | auf dicken liegenden Buchenstämmen; breitet sich aus, daher als Zeiger fraglich |
 
-**Dauerwaldzeiger** mit langer Habitatkontinuität: Schwarzbrauner Wurzelrübling (*Xerula caussei*, Teilgebiet 15) und Kohlschwarze Hirschtrüffel (*Elaphomyces anthracinus*, Teilgebiet 13) [gminder-2021-pilze-nationalpark-hainich, S. 46]. Altwaldzeiger unter den Röhrlingen finden sich nur im „Lindig“, einem Eichen-Hainbuchenbestand am Ostrand [gminder-2021-pilze-nationalpark-hainich, S. 45].
+**Rote Liste Thüringen 2021** für diese Arten [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]: Buchen-Stachelbart (in der Liste „Ästiger Stachelbart“) gefährdet (3; mäßig häufig, langfristig starker Rückgang, kurzfristig mäßige Abnahme); *Phlebia nothofagi*, *Pluteus umbrosus* und *Tatraea dumbirensis* ungefährdet (*). *Gloeoporus pannocinctus* steht unter diesem Namen nicht in der Liste; ob die dort ungefährdete *Ceriporiopsis pannocincta* dieselbe Art ist, wurde nicht geprüft.
 
-**Mögliche künftige Urwaldreliktarten** (im Hainich noch nicht nachgewiesen) [gminder-2021-pilze-nationalpark-hainich, S. 47, Tab. 9]: Rötender Weichporling (*Aurantiporus alborubescens*), Nördlicher Stachelseitling (*Climacodon septentrionalis*), Spechtloch-Porling (*Inonotus nidus-pici*), Rotbrauner Holzbecher (*Ionomidotis irregularis*), Ockerblasser Schüppling (*Pholiota squarrosoides*), Safrangelber Hartporling (*Rigidoporus crocatus*). Alle sind Holzbewohner; weil im weiten Umkreis keine Spenderflächen mehr bestehen, hält der Band eine Wiederansiedlung für denkbar [gminder-2021-pilze-nationalpark-hainich, S. 46].
+**Dauerwaldzeiger** mit langer Habitatkontinuität: Schwarzbrauner Wurzelrübling (*Xerula caussei*, Teilgebiet 15) und Kohlschwarze Hirschtrüffel (*Elaphomyces anthracinus*, Teilgebiet 13) [gminder-2021-pilze-nationalpark-hainich, S. 46]. Rote Liste Thüringen 2021: *Xerula caussei* stark gefährdet (2; kurzfristig starke Abnahme), *Elaphomyces anthracinus* Gefährdung unbekannten Ausmaßes (G), gegenüber der vorigen Liste schlechter eingestuft [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]. Altwaldzeiger unter den Röhrlingen finden sich nur im „Lindig“, einem Eichen-Hainbuchenbestand am Ostrand [gminder-2021-pilze-nationalpark-hainich, S. 45].
 
-**Totholz-Zersetzungsphasen** [gminder-2021-pilze-nationalpark-hainich, S. 105, 108]: Ubiquisten wie Grünblättriger Schwefelkopf (*Hypholoma fasciculare*) und *Schizopora paradoxa*; Spezialisten wie die Buchenfruchtschalen-Holzkeule (*Xylaria carpophila*, nur auf alten Bucheckern-Fruchtschalen) und *Ophiocordyceps gracilis* (auf Schmetterlingsraupen); in der Finalphase u. a. *Artomyces pyxidatus* und *Bolbitius reticulatus*, beide Naturnähezeiger.
+**Mögliche künftige Urwaldreliktarten** (im Hainich noch nicht nachgewiesen) [gminder-2021-pilze-nationalpark-hainich, S. 47, Tab. 9]: Rötender Weichporling (*Aurantiporus alborubescens*), Nördlicher Stachelseitling (*Climacodon septentrionalis*), Spechtloch-Porling (*Inonotus nidus-pici*), Rotbrauner Holzbecher (*Ionomidotis irregularis*), Ockerblasser Schüppling (*Pholiota squarrosoides*), Safrangelber Hartporling (*Rigidoporus crocatus*). Alle sind Holzbewohner; weil im weiten Umkreis keine Spenderflächen mehr bestehen, hält der Band eine Wiederansiedlung für denkbar [gminder-2021-pilze-nationalpark-hainich, S. 46]. In der Thüringer Roten Liste 2021 steht davon nur *Pholiota squarrosoides* (R, extrem selten); die übrigen fünf Arten fehlen in der Gesamttabelle [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse].
+
+**Totholz-Zersetzungsphasen** [gminder-2021-pilze-nationalpark-hainich, S. 105, 108]: Ubiquisten wie Grünblättriger Schwefelkopf (*Hypholoma fasciculare*) und *Schizopora paradoxa*; Spezialisten wie die Buchenfruchtschalen-Holzkeule (*Xylaria carpophila*, nur auf alten Bucheckern-Fruchtschalen) und *Ophiocordyceps gracilis* (auf Schmetterlingsraupen); in der Finalphase u. a. *Artomyces pyxidatus* und *Bolbitius reticulatus*, beide Naturnähezeiger. Rote Liste Thüringen 2021: *Xylaria carpophila* und *Hypholoma fasciculare* ungefährdet; *Bolbitius reticulatus* (Nominatvarietät) Gefährdung unbekannten Ausmaßes (G); *Artomyces pyxidatus* nicht in der Gesamttabelle [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse].
 
 ## Zahlen
 
@@ -100,7 +102,8 @@ Die Kategorien dieser Arten in der Liste von Müller et al. (2005) und ihre Rote
 
 ## Offene Fragen
 
-- Vollständige Holzkäferliste und Rote-Liste-Status der Hainich-Käfer (Weigel & Apfel 2011, Erforschen Band 2; nicht frei zugänglich).
+- Vollständige Holzkäferliste der Hainich-Käfer (Weigel & Apfel 2011, Erforschen Band 2; nicht frei zugänglich).
+- Thüringer Status von Kurzhornschröter und Kopfhornschröter: Die Familie der Schröter fehlt in der Gesamttabelle 2021; ob es dafür eine eigene Thüringer Liste gibt, ist offen.
 - Kategorien der vier Hainich-Reliktarten in der Liste von Müller et al. (2005) bzw. Eckelt et al. (2018).
 - Ergebnisse des laufenden Thüringer Holzkäfer-Monitorings und der Untersuchungen in der Hohen Schrecke.
 - Aktueller Totholzvorrat im Nationalpark nach 2012.

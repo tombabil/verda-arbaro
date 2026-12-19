@@ -2,16 +2,16 @@
 titel: Hainsimsen-Buchenwald (FFH-Lebensraumtyp 9110)
 thema: waldtypen
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Thüringen (Arten und Regeln); Bewertungsschwellen Sachsen; Erhaltungszustand kontinentale Region Deutschlands
-quellen: [tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, arenhoevel-2017-fichte-thueringen, dwd-2024-klimamittel-1991-2020, ffk-gotha-2024-bwi4-thueringen, lwf-2009-kartieranleitung-schwarzspecht, lauterbach-2010-waldnaturschutz-vogelschutzgebiete]
+quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, arenhoevel-2017-fichte-thueringen, dwd-2024-klimamittel-1991-2020, ffk-gotha-2024-bwi4-thueringen, lwf-2009-kartieranleitung-schwarzspecht, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, bushart-suck-2008-pnv-thueringen]
 ---
 
 # Hainsimsen-Buchenwald (LRT 9110)
 
 ## Kurzfassung
 
-Der Hainsimsen-Buchenwald ist der Buchenwald der sauren, nährstoffarmen Böden. Er heißt nach der Weißlichen Hainsimse (*Luzula luzuloides*), einem Gras-ähnlichen Binsengewächs, das in seiner spärlichen Krautschicht typisch ist. Sein Hauptvorkommen in Thüringen liegt im Thüringisch-Fränkischen Mittelgebirge [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 9110, S. 1]. Ob er auf den meisten heutigen Fichtenforsten des Thüringer Waldes die natürliche Waldgesellschaft wäre, ist nicht belegt: Für die Klimaperiode 2041–2070 nennt ThüringenForst auf vielen Silikatstandorten des Thüringer Waldes stattdessen einen Beerstrauch-Fichten-Tannenwald [thueringenforst-2015-baumartenempfehlung-tabellenwerk, S. 104]. Der Eintrag steht deshalb auf „umstritten“. Der Erhaltungszustand in der kontinentalen Region Deutschlands ist günstig und verbessert sich [hlnug-2025-lrt-vergleich-he-de, Tabelle; bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder].
+Der Hainsimsen-Buchenwald ist der Buchenwald der sauren, nährstoffarmen Böden. Er heißt nach der Weißlichen Hainsimse (*Luzula luzuloides*), einem Gras-ähnlichen Binsengewächs, das in seiner spärlichen Krautschicht typisch ist. Sein Hauptvorkommen in Thüringen liegt im Thüringisch-Fränkischen Mittelgebirge [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 9110, S. 1]. Ob er auf den meisten heutigen Fichtenforsten des Thüringer Waldes die natürliche Waldgesellschaft wäre, ist nicht belegt: Für die Klimaperiode 2041–2070 nennt ThüringenForst auf vielen Silikatstandorten des Thüringer Waldes stattdessen einen Beerstrauch-Fichten-Tannenwald [thueringenforst-2015-baumartenempfehlung-tabellenwerk, S. 104]. Der Eintrag steht deshalb auf „umstritten“. Für das heutige Klima ist die Lage dagegen klar: Nach der Thüringer PNV-Karte nehmen die Kartiereinheiten der bodensauren Hainsimsen-(Tannen-)Buchenwälder (Gruppe L) rund 48,5 % der Landesfläche ein (eigene Summe der Einzelflächen), auch auf den Silikatstandorten des Thüringer Waldes [bushart-suck-2008-pnv-thueringen, S. 40–48]; der Widerspruch betrifft also PNV heute gegen Zielgesellschaft 2041–2070. Der Erhaltungszustand in der kontinentalen Region Deutschlands ist günstig und verbessert sich [hlnug-2025-lrt-vergleich-he-de, Tabelle; bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder].
 
 ## Grundlagen
 
@@ -27,6 +27,21 @@ Bei 2. und 3. muss die Buche im Oberstand mit mehr als 30 % beteiligt sein oder 
 Kiefer ist in Ostthüringen Misch-, sonst Begleitbaumart [ebd., S. 2]. Für die Klimaperiode 2041–2070 weist ThüringenForst den Hainsimsen-(Eichen-)Buchenwald z. B. im Hohen Schiefergebirge auf ärmeren, skelettarmen Silikatstandorten (Braunerde-Podsol) als natürliche Waldgesellschaft aus [thueringenforst-2015-baumartenempfehlung-tabellenwerk, S. 110].
 
 **Pflanzensoziologische Einheiten** (mit Rote-Liste-Status Thüringen) [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 9110, S. 2]: Luzulo-Fagetum (einschließlich Wachtelweizen- und Harzlabkraut-Buchenwald), Luzulo-Abietetum (Hainsimsen-Buchen-Fichten-Tannenwald, RL 1), Calamagrostio villosae-Fagetum (Wollreitgras-Fichten-Buchenwald, RL 2). Die Bedeutung der RL-Ziffern (üblich: 1 = vom Aussterben bedroht, 2 = stark gefährdet) erklärt der Steckbrief nicht.
+
+**PNV nach der Thüringer PNV-Karte (Bushart & Suck 2008).** Gruppe L umfasst die bodensauren (Tannen-)Buchenwälder auf basenarmen Silikatstandorten; Einheiten mit nachgestelltem T liegen im Tannenareal vom Mittleren Thüringer Wald bis zum Frankenwald, nach Westen klingt die Tanne aus [bushart-suck-2008-pnv-thueringen, S. 12–13, 40–41]. Wichtigste Kartiereinheiten (Fläche in Thüringen):
+
+| Einheit | Standort, Höhenstufe | Fläche | Fundstelle |
+|---|---|---|---|
+| L 20 / L 20T Typischer Hainsimsen-(Tannen-)Buchenwald | Silikatgebiete; basen- und nährstoffarme Braunerden meist ohne Grundwassereinfluss | 2.134,9 km² (13,2 %) / 1.216,3 km² (7,5 %) | [bushart-suck-2008-pnv-thueringen, S. 40–41] |
+| L 30 / L 30T Flattergras-Hainsimsen-(Tannen-)Buchenwald | mäßig arme Silikatgebiete, basenarme lehmige Braunerden und Parabraunerden; v. a. submontan; tannenreich nur im östlichen Thüringer Wald und Frankenwald | 2.747,9 km² (16,9 %) / 51,3 km² (0,3 %) | [bushart-suck-2008-pnv-thueringen, S. 42] |
+| L 23(T), L 33(T) Mischgebiete der beiden (L 33 mit Waldmeister-Buchenwald) | L 23 v. a. basenarme Lehme des Keupers und Lösslehm; submontan–montan | zusammen 684,2 km² (eigene Summe) | [bushart-suck-2008-pnv-thueringen, S. 42–43] |
+| L 4x (L 41, L 45P, L 46(T), L 47) mit Wärme- und Trockenheitszeigern, Übergang zu Eichen- und Eichen-Hainbuchenwäldern | Röt, Sandsteinkeuper (Grabfeld), Steilhänge des Saaletals | zusammen 445,2 km² (2,7 %) | [bushart-suck-2008-pnv-thueringen, S. 43–45] |
+| L 5x (L 51(T), L 54, L 54F) mit Frische- und Feuchtezeigern | pseudovergleyte, wasserstauende Lehmdecken, v. a. westlicher Thüringer Wald, Holzland, Plothener Teichgebiet | zusammen 181,5 km² (1,1 %) | [bushart-suck-2008-pnv-thueringen, S. 45–47] |
+| L 6x hochmontan (siehe `bergmischwald-und-fichtenwald-9410.md`) | über etwa 750–800 m | 386,1 km² (2,4 %) | [bushart-suck-2008-pnv-thueringen, S. 47–48] |
+
+Als Grundeinheiten (Standortpotenzial) nennt das Werk: Typischer Hainsimsen-Buchenwald etwa 15 % der Landesfläche, (Collin) submontan bis montan, 150–750 m; Hainsimsen-Tannen-Buchenwald etwa 8 %, 400–900 m; Flattergras-Hainsimsen-(Tannen-)Buchenwald einschließlich Flattergras-Buchenwald etwa 18 %, 150–700 m [bushart-suck-2008-pnv-thueringen, S. 102, 104, 105]. Baumschicht nach dem Werk: im Typischen Hainsimsen-Buchenwald Buche vorherrschend, Traubeneiche v. a. in Tieflagen-Ausbildungen und dort vermutlich nutzungsbedingt, Eberesche in der Strauchschicht; im Hainsimsen-Tannen-Buchenwald Buche vorherrschend mit Weißtanne und Bergahorn [ebd., S. 102, 104]. Die Fläche der Hainsimsen-Buchenwälder ist teils menschgemacht: Streunutzung hat auf bodensauren Standorten anspruchsvollere Buchenwälder (z. T. Flattergras-Buchenwald) degradiert; umgekehrt dürften Stickstoffeinträge auf Lösslehm Hainsimsen- zu Flattergras-Buchenwäldern verschoben haben [ebd., S. 25–26].
+
+**Rote Liste Thüringen 2021** [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse] (Kategorien dort: 1 vom Aussterben bedroht, 2 stark gefährdet, 3 gefährdet, V Vorwarnliste, * ungefährdet): Luzulo-Fagetum (Hainsimsen-Buchen-Wald) ungefährdet, besser als zuvor; gesondert bewertet sind seine Ausbildungen mit Tanne (3, besser als zuvor) und die eichenreichen Ausbildungen (3). Calamagrostio villosae-Fagetum (Wollreitgras-(Fichten)-Tannen-Buchen-Wald) 2. Ein eigenes Luzulo-Abietetum führt die Liste nicht. Biotoptyp „Buchen(misch)wälder frischer, basenarmer Standorte“ ungefährdet; „Montane Buchen-Tannen-/Fichtenwälder (Buchenanteil > 50%)“ 3, besser als zuvor. Rotbuche, Weiß-Tanne und Gewöhnliche Fichte sind ungefährdet, die Weiß-Tanne besser eingestuft als zuvor. Vollständige Übersicht: `../arten/rote-liste-thueringen-waldarten.md`.
 
 ## Kennzeichnende Arten
 
@@ -75,7 +90,7 @@ Buche ist schattentolerant und setzt sich unter Schirm durch. Nach flächiger St
 
 ## Streitpunkte
 
-- **Natürliche Waldgesellschaft der Thüringer-Wald-Fichtenforsten:** Nach der heutigen PNV-Karte überwiegt Buchenwald [arenhoevel-2017-fichte-thueringen, S. 81]; das Tabellenwerk von ThüringenForst nennt für viele Silikatstandorte im Mittleren Thüringer Wald für 2041–2070 einen Beerstrauch-Fichten-Tannenwald [thueringenforst-2015-baumartenempfehlung-tabellenwerk, S. 104]. Wie groß der Anteil des Hainsimsen-Buchenwalds tatsächlich ist, bleibt offen.
+- **Natürliche Waldgesellschaft der Thüringer-Wald-Fichtenforsten:** Nach der heutigen PNV-Karte überwiegt Buchenwald [arenhoevel-2017-fichte-thueringen, S. 81]; das Tabellenwerk von ThüringenForst nennt für viele Silikatstandorte im Mittleren Thüringer Wald für 2041–2070 einen Beerstrauch-Fichten-Tannenwald [thueringenforst-2015-baumartenempfehlung-tabellenwerk, S. 104]. Wie groß der Anteil des Hainsimsen-Buchenwalds tatsächlich ist, bleibt offen. Ergänzung 2026-12-19: Für das heutige Klima beziffert die PNV-Karte die L-Einheiten auf rund 48,5 % der Landesfläche, im Thüringer Wald v. a. als Hainsimsen-Tannen-Buchenwald (Vegetationsgebiet „Hainsimsen-Tannen-Buchenwald“ 9,8 %, Berglagen 400–900 m) [bushart-suck-2008-pnv-thueringen, S. 40–48, 62–65]. Offen bleibt nur, welche Gesellschaft unter künftigem Klima natürlich wäre; das PNV-Werk äußert sich dazu nicht.
 - Die Bewertungsschwellen stammen aus Sachsen, nicht aus Thüringen.
 
 ## Bedeutung für Waldbesitzer

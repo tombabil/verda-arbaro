@@ -2,9 +2,9 @@
 titel: Kiefernforst auf Sand und Buntsandstein (Ostthüringen)
 thema: waldtypen
 status: offen
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Thüringen, vor allem Ostthüringisches Trias-Hügelland und Vogtland
-quellen: [ffk-gotha-2024-bwi4-thueringen, pefc-thueringen-2025-waldbericht, thueringenforst-2015-baumartenempfehlung-tabellenwerk, tlwjf-2003-steckbriefe-wald-lrt-thueringen, gauer-kroiher-2012-wuchsgebiete, dwd-2024-klimamittel-1991-2020, arenhoevel-2017-fichte-thueringen, thueringenforst-2026-waldschutzinfo-waldbrand, lwf-2009-kartieranleitung-schwarzspecht, lwf-lfu-2014-kartieranleitung-bechsteinfledermaus]
+quellen: [tlubn-2021-rote-listen-thueringen, ffk-gotha-2024-bwi4-thueringen, pefc-thueringen-2025-waldbericht, thueringenforst-2015-baumartenempfehlung-tabellenwerk, tlwjf-2003-steckbriefe-wald-lrt-thueringen, gauer-kroiher-2012-wuchsgebiete, dwd-2024-klimamittel-1991-2020, arenhoevel-2017-fichte-thueringen, thueringenforst-2026-waldschutzinfo-waldbrand, lwf-2009-kartieranleitung-schwarzspecht, lwf-lfu-2014-kartieranleitung-bechsteinfledermaus, bushart-suck-2008-pnv-thueringen]
 ---
 
 # Kiefernforst auf Sand und Buntsandstein
@@ -26,6 +26,8 @@ Die Waldkiefer (*Pinus sylvestris*) ist mit 14,2 % des Holzbodens (74.790 ha Hau
 | wechselfrische und staufeuchte Sandsteinstandorte | Pseudogley, Stagnogley | Birken-Stieleichenwald | Eiche, Kiefer |
 
 Buchen- und Fichten-Zieltypen werden für diese Standorte im Ostthüringer Buntsandstein nicht empfohlen [ebd., S. 70–71]. Kiefer ist im Hainsimsen-Buchenwald (LRT 9110) in Ostthüringen Mischbaumart [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 9110, S. 2]. Ein eigener FFH-Lebensraumtyp für Kiefernwälder auf Sand kommt in den Thüringer Steckbriefen nicht vor; Kiefer wird dort nur bei Moorwäldern (91D0) als prägende Art anerkannt [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Einleitung S. 4 (PDF-S. 5), Abschnitt 3.3.1].
+
+**PNV heute (Bushart & Suck 2008).** Für das heutige Klima weist die Thüringer PNV-Karte auf dem Buntsandstein ganz überwiegend Hainsimsen-Buchenwälder aus (Typischer Hainsimsen-Buchenwald L 20 auf den ärmeren, Flattergras-Hainsimsen-Buchenwald L 30 auf etwas reicheren lehmigen Böden); einen zonalen Kiefernwald enthält sie nicht [bushart-suck-2008-pnv-thueringen, S. 40–42, 64–65]. Das Werk schreibt ausdrücklich, dass auf bodensauren, durch Streunutzung degradierten Standorten heute Kiefernforsten an der Stelle der Hainsimsen-Buchenwälder stehen [ebd., S. 25]; Saale-Sandsteinplatte und Südthüringer Buntsandstein-Waldland sind zu etwa 80 % bewaldet, überwiegend mit Kiefern- und Fichtenforsten [ebd., S. 65]. Natürliche Kiefernbeteiligung sieht es nur kleinflächig: im Birkenbruchwald des „Holzlands“ um Bad Klosterlausnitz und im Plothener Teichgebiet (C 24, 73,3 ha; nach Osten zunehmend Waldkiefer), als Beimischung im bodensauren Eichenwald sehr armer Substrate wie Sandstein („Preiselbeer-Kiefern-Eichenwald“, natürlicher Anteil schwer abschätzbar), im Maiglöckchen-Hainsimsen-Buchenwald als Pionierwald-Relikt im Osten [ebd., S. 28–29, 38, 101]. Auf feuchten, armen Standorten des Plothener Teichgebietes ist Pfeifengras-Stieleichenwald PNV (H 52; dort stehen heute Pfeifengras-Kiefernforsten) [ebd., S. 37]. Abweichung zum Tabellenwerk: Dessen Kiefernwälder und Eichen-Hainbuchenwälder gelten für 2041–2070, die PNV-Karte nennt für heute Buchenwälder; beide Angaben dürfen nicht vermischt werden.
 
 **Arten.** Belegt ist nur die Baumschicht: Hauptbaumarten Eiche und Kiefer; Mischbaumarten je nach Standort Buche, Weißtanne, Linde, Hainbuche, Weichlaubholz und Lärche (auf den ärmsten Standorten nur Weichlaubholz); Nebenbaumarten u. a. Eberesche, Birke, Aspe, Fichte und Douglasie [thueringenforst-2015-baumartenempfehlung-tabellenwerk, S. 70–71]. Bodenvegetation, Moose und Pilze: keine Quelle gefunden. Die Namen der Waldgesellschaften („Heidelbeer-“, „Weißmoos-Kiefernwald“) deuten auf Heidelbeere und Weißmoos als prägende Arten hin – das ist eine Ableitung aus dem Namen, kein Quellenbeleg.
 
@@ -61,6 +63,8 @@ Für Thüringen nicht belegt. Nach den Standortsangaben würde sich auf mittlere
 ## Streitpunkte
 
 Keine Widersprüche gefunden, weil kaum Quellen vorliegen.
+
+**Rote Liste Thüringen 2021** [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]: Der Biotoptyp „Kiefernforste“ ist ungefährdet, Bestand sehr häufig, kurzfristig mäßige Abnahme. Naturnahe Kiefernwälder sind dagegen gefährdet: Leucobryo-Pinetum (Weißmoos-Kiefern-Wald) 3, Cladonio-Pinetum (Flechten-Kiefernwald) 1; ungefährdet sind die Sanguisorba minor-Pinus sylvestris-Gesellschaft (Kalk-Waldkiefern-Wald) und der Biotoptyp „Trockene Fels-Kiefernwälder“. Vollständige Übersicht: `../arten/rote-liste-thueringen-waldarten.md`.
 
 ## Bedeutung für Waldbesitzer
 

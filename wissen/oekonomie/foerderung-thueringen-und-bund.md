@@ -2,9 +2,9 @@
 titel: Förderung für Waldbesitzer in Thüringen und vom Bund (Stand Dezember 2026)
 thema: oekonomie
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Thüringen (Landesrichtlinie 2025) und Deutschland (Bundesprogramm KWM)
-quellen: [tmuenf-2025-frl-forst, bmel-2023-rl-kwm, fnr-2026-kwm-meldung, pefc-2026-jahresbericht-2025, pefc-thueringen-2025-waldbericht, bmleh-2026-tbn-forst-2024]
+quellen: [tmuenf-2025-frl-forst, bmel-2023-rl-kwm, fnr-2026-kwm-meldung, pefc-2026-jahresbericht-2025, pefc-thueringen-2025-waldbericht, bmleh-2026-tbn-forst-2024, wbw-2021-anpassung-klimawandel]
 ---
 
 # Förderung in Thüringen und vom Bund
@@ -58,6 +58,7 @@ Mittel und Reichweite: ab 2027 200 Mio. € pro Jahr; die förderfähige Waldfl�
 
 - **Verlässlichkeit:** Das KWM-Programm war 2024 für Neuanträge gesperrt [pefc-2026-jahresbericht-2025, S. 16]; die Bewilligung hängt am Bundeshaushalt. Eine überarbeitete Fassung („KWM Plus“) ist angekündigt, wurde aber nicht geprüft.
 - **Kombination:** Wer Landesförderung für dieselbe Leistung (z. B. Totholz, Habitatbäume) erhält, bekommt beim KWM Abzüge [bmel-2023-rl-kwm, Nr. 5.5]. Ökokonto-Flächen und KWM schließen sich aus [bmel-2023-rl-kwm, Nr. 5.3].
+- **Maßnahme oder Ergebnis fördern? (bundesweite Einordnung, Stand 2021)** Der Wissenschaftliche Beirat für Waldpolitik hält es für das derzeit größte forstpolitische Problem, dass Forstbetriebe fast nur Holzerlöse haben. Leistungen für Klima-, Wasser- und Naturschutz sowie Erholung würden kaum honoriert; er spricht von Marktversagen [wbw-2021-anpassung-klimawandel, S. 144]. Im Privat- und Körperschaftswald kamen 2003–2018 im Mittel knapp 85 % der Erlöse aus dem Holz [wbw-2021-anpassung-klimawandel, S. 71]. Nach dem Testbetriebsnetz erhielt der Privatwald über 200 ha 2017 rund 9 €/ha Fördermittel, landwirtschaftliche Betriebe rund 410 €/ha Direktzahlungen und Zuschüsse [wbw-2021-anpassung-klimawandel, S. 49]. Vorgeschlagen wird, ergänzend zur GAK den Zustand „angepasst bzw. anpassungsfähig“ laufend zu honorieren statt einzelner Maßnahmen. Ein Stufensystem soll resiliente Wälder, Wälder im Umbau und Risikobestockung unterscheiden, und auch eine verbindliche Anpassungsplanung soll schon eine Prämie bringen [wbw-2021-anpassung-klimawandel, S. 127, S. 146]. Finanzieren solle man das teils aus den CO₂-Einnahmen des Bundes; die „Nachhaltigkeitsprämie Wald“ (500 Mio. €, 2020/21) sei zu verstetigen [wbw-2021-anpassung-klimawandel, S. 145–146]. Bei der Maßnahmenförderung fordert der Beirat, auch Organisationskosten zu fördern, den Eigenanteil zu senken und das Rückzahlungsrisiko bei unverschuldet verfehlten Verjüngungszielen zu mindern. Mischung (mindestens drei Baumarten) solle Förderbedingung für Verjüngung sein [wbw-2021-anpassung-klimawandel, S. 151, S. 129]. Ob das heutige KWM diesem Vorschlag entspricht, wird hier nicht bewertet. Es zahlt eine Flächenprämie an Bedingungen, aber nicht nach einer Stufung der Angepasstheit [bmel-2023-rl-kwm, Nr. 5.4].
 
 ## Bedeutung für Waldbesitzer
 
@@ -73,4 +74,5 @@ Für einen 10-ha-Privatwald ergibt KWM bei 85 €/ha rund 850 € im Jahr, gebun
 - Das Thüringer Landesprogramm Extremwetter (ThürStAnz Nr. 30/2024) und die Richtlinie Waldumweltmaßnahmen vom 24.01.2024 liegen hinter einer Bot-Sperre und wurden nicht gelesen; laut ThüringenForst sind bei Waldumweltmaßnahmen seit 2026 keine Erstanträge mehr möglich.
 - Das Hinweisschreiben des TMUENF vom 05.02.2026 zur Forstförderung 2026 wurde nicht gelesen.
 - Stand von „KWM Plus“ und ob sich Fördersätze für Anträge ab 1.10.2026 ändern, ist nicht belegt.
+- Wie viele Privatwaldbetriebe heute eine steuerfreie Rücklage nutzen, ist nicht aktuell belegt. Der Wissenschaftliche Beirat für Waldpolitik nennt nach einer Umfrage aus dem Winter 2019/20 (v. Arnim 2020): 14 % der befragten Privatforstbetriebe hatten eine, im Mittel rund 80 €/ha [wbw-2021-anpassung-klimawandel, S. 65].
 - Bundesprogramme für Wiederbewaldung oder Wildnisflächen außerhalb von KWM siehe Steckbriefe foerderdatenbank-2026-wildnisfonds und bmuv-2024-frl-klimawildnis (hier nicht ausgewertet).

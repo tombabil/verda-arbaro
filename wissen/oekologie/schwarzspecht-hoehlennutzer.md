@@ -2,9 +2,9 @@
 titel: Schwarzspecht und die Nachnutzer seiner Höhlen
 thema: oekologie
 status: belegt
-stand: 2026-12-18
-geltung: Mitteleuropa; Bewertungsschwellen Bayern und Hessen; Thüringen offen
-quellen: [lwf-2009-kartieranleitung-schwarzspecht, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, hmluv-2025-naturschutzleitlinie-staatswald, buetler-2020-taschenfuehrer-baummikrohabitate, kraus-krumm-2013-integrative-ansaetze]
+stand: 2026-12-19
+geltung: Mitteleuropa; Bewertungsschwellen Bayern und Hessen; Rote-Liste-Status Thüringen 2021
+quellen: [tlubn-2021-rote-listen-thueringen, lwf-2009-kartieranleitung-schwarzspecht, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, hmluv-2025-naturschutzleitlinie-staatswald, buetler-2020-taschenfuehrer-baummikrohabitate, kraus-krumm-2013-integrative-ansaetze]
 ---
 
 # Schwarzspecht und die Nachnutzer seiner Höhlen
@@ -40,7 +40,7 @@ Der Schwarzspecht (*Dryocopus martius*) ist der größte heimische Specht. Er zi
 
 - Anhang I der Vogelschutzrichtlinie [lauterbach-2010-waldnaturschutz-vogelschutzgebiete, S. 13, Tab. 1].
 - Hessischer Staatswald: Schwarzspechthöhlenbäume sind obligatorische Habitatbäume ohne Nutzung; in Höhlenzentren keine Störungen von Anfang März bis Ende August [hmluv-2025-naturschutzleitlinie-staatswald, S. 51].
-- Thüringer Rote-Liste-Status und Bestand: nicht recherchiert (siehe offene Fragen).
+- Rote Liste Thüringen 2021 [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]: Schwarzspecht ungefährdet (*), Bestand „mäßig häufig“, langfristig deutliche Zunahme, kurzfristig gleichbleibend. Nachnutzer: Hohltaube ungefährdet (mäßig häufig, kurzfristig deutliche Zunahme); Raufußkauz Vorwarnliste (selten, kurzfristig starke Abnahme), laut Brutvogelkapitel neu aufgenommen [tlubn-2021-rote-listen-thueringen, S. 66]; Dohle ungefährdet, aus den Gefährdungskategorien entlassen [tlubn-2021-rote-listen-thueringen, S. 66]. Thüringer Waldfledermäuse siehe `waldfledermaeuse.md`. Der Grauspecht ist ebenfalls ungefährdet.
 
 ## Bedeutung für Waldbesitzer
 
@@ -55,5 +55,6 @@ Der Schwarzspecht (*Dryocopus martius*) ist der größte heimische Specht. Er zi
 
 ## Offene Fragen
 
-- Bestand und Trend in Thüringen, Status in der Roten Liste Thüringens.
+- Bestandszahlen (Paare) in Thüringen; die Rote Liste nennt nur Bestandsklasse und Trend.
+- Warum der Raufußkauz kurzfristig stark abnimmt, obwohl der Schwarzspecht zunimmt: in den gelesenen Teilen nicht begründet.
 - Zahl der Höhlen, die ein Paar pro Jahr neu anlegt: nicht belegt.

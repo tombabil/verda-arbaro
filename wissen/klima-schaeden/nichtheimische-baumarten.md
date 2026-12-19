@@ -2,9 +2,9 @@
 titel: Nichtheimische Baumarten – Debatte um Douglasie, Roteiche und Co.
 thema: klima-schaeden
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland
-quellen: [vor-2015-eingefuehrte-baumarten, bundestag-wd-2018-fremdlaendische-baumarten, lwf-2019-praxishilfe-baumartenwahl-1, lwf-2020-praxishilfe-baumartenwahl-2, liesebach-2021-thuenen-wp172, arenhoevel-2017-fichte-thueringen, bnatschg-2026]
+quellen: [vor-2015-eingefuehrte-baumarten, bundestag-wd-2018-fremdlaendische-baumarten, lwf-2019-praxishilfe-baumartenwahl-1, lwf-2020-praxishilfe-baumartenwahl-2, liesebach-2021-thuenen-wp172, arenhoevel-2017-fichte-thueringen, bnatschg-2026, wbw-2021-anpassung-klimawandel]
 ---
 
 # Nichtheimische Baumarten
@@ -31,6 +31,13 @@ Keine simulationsrelevanten Zahlen. Die Bund-Länder-Arbeitsgruppe nennt neun pr
 - Douglasie, Küstentanne, Japanische Lärche und Roteiche sind nicht invasiv und anbauwürdig [vor-2015-eingefuehrte-baumarten, S. 21–23, Tab. 1].
 - Die Robinie wird differenziert bewertet. Die Strobe gilt wegen Strobenrost (Cronartium ribicola) als anbaufähig, aber nicht anbauwürdig [vor-2015-eingefuehrte-baumarten, S. 21–22].
 
+**Position Wissenschaftlicher Beirat für Waldpolitik (2021):**
+- Der Beirat teilt eingeführte Baumarten nach Vor et al. (2015) in vier Gruppen. Eindeutig invasiv sind Spätblühende Traubenkirsche und Rot-Esche, nicht invasiv die Japanische Lärche. Bei der Douglasie gilt das Risiko als gering und durch Bewirtschaftung steuerbar, bei Paulownia ist die Datenlage zu dünn. Anbauen solle man nur Arten der zweiten und dritten Gruppe und diese in Inventuren gezielt beobachten [wbw-2021-anpassung-klimawandel, S. 82, S. 110]. Die Douglasie steht damit beim Beirat in einer eigenen Risikogruppe und nicht ohne Einschränkung unter „nicht invasiv“, anders als in der hier wiedergegebenen Tabelle von Vor et al.
+- Die Bewertungen der Invasivität gingen in der Literatur teils weit auseinander. Gründe seien unterschiedliche Kriterien und Gewichtungen, dünne Daten und fehlende Unterscheidung nach Standort [wbw-2021-anpassung-klimawandel, S. 110]. Die Debatte zwischen Forst und Naturschutz werde „sehr emotional“ geführt, zum guten Teil wegen mangelnder Evidenz (kurzes Zitat) [wbw-2021-anpassung-klimawandel, S. 111].
+- Empfohlen wird eine Reihenfolge. Zuerst sollen heimische, auch seltene Arten und ihre Herkünfte genutzt werden. Danach kommen nah verwandte Arten wie Zerreiche oder Türkische Tanne, die einen großen Teil der abhängigen Artenvielfalt tragen dürften. Wo Produktionsbaumarten wie die Fichte ausfallen, sollen Tanne oder Douglasie diese Funktion übernehmen. Eingeführte Arten sollen in eine Matrix heimischer Arten eingebettet und im Flächenanteil begrenzt werden. Welcher Anteil die heimische Biodiversität nicht gefährdet, sei unbekannt. Die Länder sollen ihre Förderfähigkeit über Positiv- und Negativlisten regeln [wbw-2021-anpassung-klimawandel, S. 130].
+- Für ungeprüfte Praxisanbauten neuer Arten im Privatwald warnt der Beirat. Gefördert werden sollen nur Versuche mit Mindestdesign, Laufzeit und wissenschaftlicher Begleitung [wbw-2021-anpassung-klimawandel, S. 82, S. 130].
+- Aus Naturschutzsicht würden nicht heimische Arten kritisch gesehen, weil sie in der Regel weniger heimischen Arten Lebensraum bieten [wbw-2021-anpassung-klimawandel, S. 110]. Der Beirat referiert diese Gegenposition, teilt aber das Ergebnis nicht, solche Arten ganz zu meiden.
+
 **Klimaeignung:** Die LWF bewertet die Prognose der Douglasie klimatisch positiv im Vergleich zu Fichte und Kiefer; in den trocken-warmen Gebieten Bayerns nimmt ihr Risiko künftig leicht zu [lwf-2019-praxishilfe-baumartenwahl-1, S. 51]. Sie gilt vielerorts als Alternative zur gefährdeten Fichte; ihr Wasserbedarf liegt zwischen dem von Fichte und Kiefer [lwf-2019-praxishilfe-baumartenwahl-1, S. 49–50]. Die Roteiche gilt dort auch in trocken-warmen Gebieten als risikoarme Option [lwf-2020-praxishilfe-baumartenwahl-2, S. 57]. Die Roteiche hat bisher weniger Waldschutzprobleme als heimische Eichen, wird aber auch von weniger spezialisierten Insektenarten genutzt [lwf-2020-praxishilfe-baumartenwahl-2, S. 55, 57–58].
 
 **Einordnung:** Die Bundestagsdokumentation stellt beide Seiten nebeneinander, ohne zu entscheiden [bundestag-wd-2018-fremdlaendische-baumarten].
@@ -43,6 +50,7 @@ Der forstliche Anbau von Douglasie und Roteiche ist von der Genehmigungspflicht 
 
 - Fremde Arten als Spieleroption mit Ertragsvorteil und geringerem Klimarisiko, aber mit einem Naturschutz-Malus, etwa weniger spezialisierte Insektenarten oder Konflikt mit Schutzgebietsauflagen. Die Höhe dieses Malus ist nicht belegt.
 - Invasive Arten wie die Spätblühende Traubenkirsche können als Störereignis auftreten.
+- Ein Flächenanteil eingeführter Arten, ab dem die heimische Biodiversität leidet, ist laut dem Wissenschaftlichen Beirat für Waldpolitik unbekannt [wbw-2021-anpassung-klimawandel, S. 130]. Ein solcher Schwellenwert im Spiel wäre deshalb eine reine Annahme.
 
 ## Offene Fragen
 

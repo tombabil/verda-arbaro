@@ -2,9 +2,9 @@
 titel: Auerhuhn (Thüringen)
 thema: oekologie
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Thüringen; Habitatschwellen Bayern
-quellen: [lwf-2014-kartieranleitung-auerhuhn, tlt-2023-drs-7-7080-auerwild, thueringenforst-2017-raufusshuhnbericht-mi, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, bnatschg-2026]
+quellen: [tlubn-2021-rote-listen-thueringen, lwf-2014-kartieranleitung-auerhuhn, tlt-2023-drs-7-7080-auerwild, thueringenforst-2017-raufusshuhnbericht-mi, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, bnatschg-2026]
 ---
 
 # Auerhuhn (Thüringen)
@@ -31,7 +31,7 @@ Nach der bayerischen Kartieranleitung [lwf-2014-kartieranleitung-auerhuhn, S. 3�
 
 ## Thüringen
 
-- Auer- und Haselhuhn gelten in Thüringen als vom Aussterben bedroht [thueringenforst-2017-raufusshuhnbericht-mi, S. 1].
+- Auer- und Haselhuhn gelten in Thüringen als vom Aussterben bedroht [thueringenforst-2017-raufusshuhnbericht-mi, S. 1]. Die Rote Liste 2021 bestätigt das: Beide bleiben in Kategorie 1 [tlubn-2021-rote-listen-thueringen, S. 66]. Auerhuhn: Bestand „sehr selten“, langfristig mäßiger Rückgang, kurzfristig sehr starke Abnahme, Risikofaktor N (Abhängigkeit von nicht dauerhaft gesicherten Naturschutzmaßnahmen); Haselhuhn: Bestand „extrem selten“, ebenfalls kurzfristig sehr starke Abnahme [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]. Das Birkhuhn ist in Thüringen ausgestorben (Kategorie 0, letzter Nachweis 1995) [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse].
 - 2014 wurde der Bestand auf 4–5 Individuen geschätzt, Ende 2016 etwa auf das Fünffache; 2016 gab es 136 Nachweise (2015: 111) [thueringenforst-2017-raufusshuhnbericht-mi, S. 1].
 - Die mittlere Überlebensdauer betrug rund 22 Monate, einzelne Hähne wurden bis 1.048 Tage alt; aus dem Zusammenhang geht es um ausgewilderte Zuchtvögel [thueringenforst-2017-raufusshuhnbericht-mi, S. 1–2].
 - Lebensraummaßnahmen 2016 in den betroffenen Ostthüringer Forstämtern: Entnahme von Fichten zur Schaffung von Sommerlebensräumen auf etwa 170 ha (2015: 97 ha), Durchforstung auf 526 ha (2015: 110 ha) [thueringenforst-2017-raufusshuhnbericht-mi, S. 1].

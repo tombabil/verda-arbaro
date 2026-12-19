@@ -4,7 +4,7 @@ thema: waldtypen
 status: belegt
 stand: 2026-12-19
 geltung: Thüringen (Ansprache, Arten, Hainich-Fläche); Erfassung und Wasserhaushalt Sachsen; Tierarten Bayern; Erhaltungszustand kontinentale Region Deutschlands
-quellen: [tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thueringenforst-2024-waldschutzinfo-eschentriebsterben]
+quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thueringenforst-2024-waldschutzinfo-eschentriebsterben, bushart-suck-2008-pnv-thueringen]
 ---
 
 # Auenwälder (LRT 91E0* und 91F0)
@@ -27,7 +27,19 @@ Beide sind bundesweit (kontinentale Region) in schlechtem Zustand (U2) und versc
 
 **Wasserhaushalt (sächsischer Schlüssel)** [lfulg-2009-kbs-wald-lrt-sachsen]: Weichholzauen brauchen ein intaktes Überflutungsregime (S. 47–56). Hartholzauen werden über Tage bis Wochen überflutet; fehlt die Überflutung, entwickeln sie sich langfristig zum Eichen-Hainbuchenwald. Bergahorn-dominierte Bestände zählen nicht zu 91F0 (S. 57–58).
 
+**PNV nach der Thüringer PNV-Karte (Bushart & Suck 2008).** Wichtigste Abweichung von einer naiven Erwartung: Weichholz- und Hartholz-Auenwälder sind nach dem Werk wegen Flussregulierung, Deichbau, Talsperren und Entwässerung bis auf verschwindend kleine Reste nirgends mehr als PNV anzunehmen; die großen Auen des Thüringer Beckens tragen heute als PNV nährstoffreiche Eschen-Hainbuchenwälder, obwohl sie ursprünglich wohl Hart- und Weichholzauen waren [bushart-suck-2008-pnv-thueringen, S. 25–26]. Kartiert sind deshalb Erlen- und Erlen-Eschenwälder (Gruppe E, Alno-Ulmion), zusammen 251,7 km² (1,6 % der Landesfläche, eigene Summe) [ebd., S. 29–30]:
+
+| Einheit | Standort | Fläche | Fundstelle |
+|---|---|---|---|
+| E 22 Eschen-Erlenwald, örtlich Walzenseggen-Erlenbruch und Sternmieren-Eschen-Hainbuchenwald | mineralische Nassböden mit ganzjährig hohem Grundwasser, Niederungen des Thüringer Beckens | 15,0 km² (0,1 %) | [bushart-suck-2008-pnv-thueringen, S. 29] |
+| E 31 Hainmieren-Erlenwald und Bergahorn-Eschenwald, örtlich Sumpfpippau-Erlenwald | Gleyböden mit kurzer Überflutung, montane Kerbsohlentäler von Südharz, Thüringer Wald, Schiefergebirge | 89,9 km² (0,6 %) | [bushart-suck-2008-pnv-thueringen, S. 30] |
+| E 32 Hainmieren-Erlenwald mit talbegleitendem Sternmieren-Eschen-Hainbuchenwald | breitere Kerbsohlentäler, submontan | 146,8 km² (0,9 %) | [bushart-suck-2008-pnv-thueringen, S. 30] |
+
+Weitere Auen- und Bachwälder stecken als schmale Säume in den Einheiten F 32 und F 34 (Sternmieren-Eschen-Hainbuchenwald mit fluss- bzw. bachbegleitenden Erlen-, Eschen- und Weidenwäldern) [ebd., S. 32–33]; F 50 an der unteren Unstrut ist ein Übergang zum Eschen-Feldulmen-Auenwald [ebd., S. 34]. Grundeinheiten: Hainmieren-Erlenwald 115–800 m, Standortpotenzial etwa 0,1 %; Eschen-Erlenwald 115–600 m, < 1,0 %; Bergahorn-Eschenwald 500–900 m, < 0,5 %; Feldulmen-Eschen-Hainbuchenwald 115–200 m, < 0,64 % (LRT 9160 bzw. 91F0 bei intakter Überflutung) [ebd., S. 82, 84, 86, 92]. Baumschicht des Eschen-Erlenwaldes nach dem Werk: Schwarzerle, Esche, vereinzelt Bergahorn, in Tieflagen Hainbuche, Stieleiche, Flatter- und Feldulme [ebd., S. 82].
+
 **Pflanzensoziologische Einheiten** (Thüringer Rote-Liste-Status der Gesellschaft, Stand 2003) [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbriefe 91E0 und 91F0, S. 2]: 91E0 – Stellario-Alnetum (Hainmieren-Schwarzerlen-Bachwald, RL 3), Carici remotae-Fraxinetum (Winkelseggen-Erlen-Eschenwald, RL 3), Pruno-Fraxinetum (RL 3), Circaeo-Alnetum (RL 3), Salicetum fragilis (Bruchweiden-Auwald, RL 3), Salicetum albae (Silberweiden-Auwald, RL 1), Salicetum triandrae (Mandelweiden-Gebüsch, RL 3); 91F0 – Querco-Ulmetum (Eichen-Ulmen-Auwald, RL 1).
+
+**Rote Liste Thüringen 2021** [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]: Gesellschaften – Querco-Ulmetum (Eichen-Eschen-Ulmen-Auenwald) **0, ausgestorben oder verschollen** (letzter Nachweis vor 1900), schlechter als in der vorigen Liste; Salicetum albae (Silberweiden-Auenwald) 1; Circaeo-Alnetum glutinosae (Hexenkraut-Fichten-Schwarzerlen-Wald) V; Salicetum triandrae (Mandelweiden-Gebüsch) V; Stellario nemorum-Alnetum glutinosae, Carici remotae-Fraxinetum, Pruno-Fraxinetum und Salicetum fragilis ungefährdet (*), alle gegenüber der vorigen Liste besser eingestuft. Biotoptypen – „Hartholzauenwälder“ 0 (letzter Nachweis vor 1900), „Weichholzauenwälder“ und „Fließgewässerbegleitende Erlen- und Eschenwälder“ ungefährdet. Dass die Liste Hartholzaue und Querco-Ulmetum als erloschen führt, während die LRT-Steckbriefe 91F0 für Thüringen beschreiben, ist ungeklärt (siehe Streitpunkte in der Übersicht). Bei den Baumarten: Flatter-Ulme (*Ulmus laevis*) 3, schlechter als zuvor; Feld-Ulme (*Ulmus minor*) 3; Schwarz-Pappel (*Populus nigra*) 1 [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]. Vollständige Übersicht: `../arten/rote-liste-thueringen-waldarten.md`.
 
 ## Kennzeichnende Arten
 
@@ -43,7 +55,7 @@ Das Drüsige Springkraut (*Impatiens glandulifera*) und die Gauklerblume (*Mimul
 **Tierarten (bayerische Liste)** [lfu-lwf-2022-handbuch-lrt-bayern, Anlage IV, PDF-S. 197–198]:
 - 91E0: Pirol, Grauspecht, Mittelspecht, Schwarzmilan; Biber und Fischotter (beide Anhang II der FFH-Richtlinie), Wasserfledermaus; Springfrosch, Moorfrosch, Kammmolch (Anhang II); Scharlachkäfer *Cucujus cinnaberinus* (Anhang II), Weberbock *Lamia textor*, Moschusbock *Aromia moschata*.
 - 91F0: ähnlich, zusätzlich Hirschkäfer *Lucanus cervus*, Eremit *Osmoderma eremita* und Veilchenblauer Wurzelhalsschnellkäfer *Limoniscus violaceus*.
-Der Fischotter gilt in Thüringen als gefährdet; er galt von 1974 bis zum Wiederfund 1996 als ausgestorben [tmuen-2024-lage-der-natur-thueringen, S. 58].
+Der Fischotter gilt in Thüringen als gefährdet; er galt von 1974 bis zum Wiederfund 1996 als ausgestorben [tmuen-2024-lage-der-natur-thueringen, S. 58]. Thüringer Status 2021 der übrigen Arten [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]: Biber 3 (besser als zuvor), Weberbock 1, Moorfrosch 2, Kammmolch 3, Moschusbock V; Pirol, Grauspecht, Mittelspecht, Schwarzmilan, Wasserfledermaus und Springfrosch ungefährdet; Scharlachkäfer, Hirschkäfer, Eremit und *Limoniscus violaceus* stehen nicht in der Thüringer Liste.
 
 ## Zahlen
 

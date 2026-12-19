@@ -4,7 +4,7 @@ thema: geodaten-standort
 status: umstritten
 stand: 2026-12-18
 geltung: Freistaat Thüringen
-quellen: [tlubn-2022-naturraeume-datensatz]
+quellen: [tlubn-2022-naturraeume-datensatz, bushart-suck-2008-pnv-thueringen]
 ---
 
 # Naturräumliche Gliederung Thüringens
@@ -47,7 +47,7 @@ Der Naturraum ordnet einen Wald in seine Landschaft ein (Gebirge, Muschelkalkpla
 
 ## Bedeutung für die Simulation
 
-Gut geeignet, um Szenario-Gegenden abzugrenzen und Klimastationen zuzuordnen. Wegen der unklaren Lizenz sollten die Polygone nicht mit der Simulation ausgeliefert werden; die Szenarien können stattdessen über FFH-Gebiete oder eigene Rechtecke abgegrenzt werden.
+Gut geeignet, um Szenario-Gegenden abzugrenzen und Klimastationen zuzuordnen. Die Thüringer PNV-Karte verwendet dieselbe Gliederung (Hiekel et al., 7 Naturraumtypen, 38 Naturräume) und ordnet ihr die Vegetationsgebiete zu, etwa das Eschen-Hainbuchenwald-Gebiet der Goldenen Aue und Unstrut-Aue, das Wollreitgras-Tannen-Buchenwald-Gebiet den Naturräumen Mittlerer Thüringer Wald sowie Hohes Thüringer Schiefergebirge und Frankenwald [bushart-suck-2008-pnv-thueringen, S. 14, 62–67]; Übersicht in `../waldtypen/pnv-thueringen.md`. Ein Naturraum kann so als grobe Vorbelegung der natürlichen Waldgesellschaft dienen. Wegen der unklaren Lizenz sollten die Polygone nicht mit der Simulation ausgeliefert werden; die Szenarien können stattdessen über FFH-Gebiete oder eigene Rechtecke abgegrenzt werden.
 
 ## Offene Fragen
 

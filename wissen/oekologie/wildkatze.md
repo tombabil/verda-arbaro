@@ -4,14 +4,14 @@ thema: oekologie
 status: umstritten
 stand: 2026-12-19
 geltung: Thüringen (Hainich); Raumnutzung Mittelhessen
-quellen: [lierz-2022-wildkatze-hoerre, nlp-hainich-2026-wildkatze, moelich-2010-rettungsnetz-wildkatze, gvbl-th-2019-nr9-naturschutzrecht]
+quellen: [tlubn-2021-rote-listen-thueringen, lierz-2022-wildkatze-hoerre, nlp-hainich-2026-wildkatze, moelich-2010-rettungsnetz-wildkatze, gvbl-th-2019-nr9-naturschutzrecht]
 ---
 
 # Wildkatze (Hainich und Thüringen)
 
 ## Kurzfassung
 
-Die Europäische Wildkatze (*Felis silvestris*) lebt in großen, strukturreichen und störungsarmen Laub- und Mischwäldern. Der Hainich ist ein Kerngebiet. Wie viele Tiere dort leben, ist unsicher: Die Nationalparkverwaltung nennt auf ihrer deutschen Seite etwa 40 Tiere im Nationalpark und rund 600 in Thüringen (ohne Jahr), auf ihrer englischen Seite etwa 60 Tiere (Stand 2017) und rund 300 in Thüringen; eine Methode nennt keine der beiden Seiten. Der Eintrag ist deshalb „umstritten“. Wildkatzen brauchen Deckung, Lichtungen, Totholz und Baumhöhlen als Verstecke und Wurfplätze und meiden offenes Feld. Weibchen nutzen Streifgebiete von einigen hundert Hektar, Kater deutlich größere. Die Art steht in Anhang IV der FFH-Richtlinie und gilt in Deutschland als gefährdet.
+Die Europäische Wildkatze (*Felis silvestris*) lebt in großen, strukturreichen und störungsarmen Laub- und Mischwäldern. Der Hainich ist ein Kerngebiet. Wie viele Tiere dort leben, ist unsicher: Die Nationalparkverwaltung nennt auf ihrer deutschen Seite etwa 40 Tiere im Nationalpark und rund 600 in Thüringen (ohne Jahr), auf ihrer englischen Seite etwa 60 Tiere (Stand 2017) und rund 300 in Thüringen; eine Methode nennt keine der beiden Seiten. Der Eintrag ist deshalb „umstritten“. Wildkatzen brauchen Deckung, Lichtungen, Totholz und Baumhöhlen als Verstecke und Wurfplätze und meiden offenes Feld. Weibchen nutzen Streifgebiete von einigen hundert Hektar, Kater deutlich größere. Die Art steht in Anhang IV der FFH-Richtlinie und gilt in Deutschland wie in Thüringen als gefährdet; in Thüringen wurde sie 2021 gegenüber der vorigen Liste besser eingestuft, weil sie verlassene Lebensräume wiederbesiedelt.
 
 ## Ansprüche (messbar und qualitativ)
 
@@ -33,7 +33,7 @@ Der Hainich gehört mit dem nordosthessischen Bergland, Solling, Harz und weiter
 ## Schutzstatus
 
 - Anhang IV der FFH-Richtlinie; Rote Liste Deutschland: gefährdet (Meinig et al. 2020) [lierz-2022-wildkatze-hoerre, S. 11].
-- Thüringer Rote-Liste-Status: nicht recherchiert.
+- Rote Liste Thüringen 2021: Kategorie 3 (gefährdet), gegenüber der vorigen Fassung verbessert; Bestand „selten“, langfristig starker Rückgang, kurzfristig deutliche Zunahme; Risikofaktoren direkte Einwirkungen und Bastardierung (D, B); streng geschützt [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]. Als Grund der besseren Einstufung nennt das Säugetierkapitel die Wiederbesiedlung zwischenzeitlich aufgegebener Lebensräume [tlubn-2021-rote-listen-thueringen, S. 47]; Waschbär und Mink werden als Konkurrenten genannt [tlubn-2021-rote-listen-thueringen, S. 49].
 
 ## Streitpunkte
 
@@ -55,4 +55,5 @@ Der Hainich gehört mit dem nordosthessischen Bergland, Solling, Harz und weiter
 
 - Methode und Datum der Bestandsschätzung für den Hainich; neuere Zahlen.
 - Ergebnisse der Hainich-Telemetrie 1996–1999 mit Streifgebietsgrößen (in der Quelle nur erzählend).
+- Worin die Thüringer Liste die Gefahr der Bastardierung (Risikofaktor B) konkret sieht, steht in der Gesamttabelle nicht; der Kapiteltext wurde dazu nicht ausgewertet.
 - Wurfplatzwahl in Zahlen (Anteil Baumhöhlen, Totholz, Wurzelteller): nicht belegt.

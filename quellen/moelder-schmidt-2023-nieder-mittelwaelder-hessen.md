@@ -31,4 +31,4 @@ Ein knapper, von Fachleuten einer Versuchsanstalt verfasster Überblick über Ni
 
 ## Grenzen
 
-Es handelt sich um einen Übersichtsbeitrag, nicht um eine Originalstudie. Die Flächenzahlen stammen aus der BWI 3 (Stichjahr 2012), Zahlen aus der BWI 4 nennt der Beitrag nicht. Kosten und Erlöse fehlen. Die Zahl von 12.000 ha stammt aus Kamp (2022), den ich selbst nicht lesen konnte.
+Es handelt sich um einen Übersichtsbeitrag, nicht um eine Originalstudie. Die Flächenzahlen stammen aus der BWI 3 (Stichjahr 2012), Zahlen aus der BWI 4 nennt der Beitrag nicht. Kosten und Erlöse fehlen. Die Zahl von 12.000 ha stammt aus Kamp (2022). Nachtrag 19.12.2026: Kamp ist jetzt selbst gelesen (Steckbrief kamp-2022-niederwald-deutschland). Er nennt rund 6.400 ha aktiven Niederwald und rund 5.000 ha aktiven Mittelwald (S. 5, S. 7); „unter 12.000 ha aktiver Niederwald“ passt also nur zur Summe beider Formen. Die rund 2.000 ha Hauberge im Lahn-Dill-Gebiet bestätigt Kamp (S. 1, S. 7).

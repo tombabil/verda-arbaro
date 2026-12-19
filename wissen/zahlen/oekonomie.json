@@ -3929,5 +3929,99 @@
     "fundstelle": "S. 2, Abb. 1",
     "status": "belegt",
     "anmerkung": "gepoolte Beobachtungen 1961–2010 gegenüber Tafelbereich Fichte Bonität 32–40, Buche Ertragsklasse I–IV"
+  },
+  {
+    "id": "foerderung-tbn-privatwald-2017-wbw",
+    "groesse": "Fördermittel im Privatwald über 200 ha (Testbetriebsnetz)",
+    "wert": 9,
+    "einheit": "€/ha",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland, Privatwald > 200 ha",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "S. 49",
+    "status": "belegt",
+    "anmerkung": "zum Vergleich Landwirtschaft rund 410 €/ha Direktzahlungen und Zuschüsse"
+  },
+  {
+    "id": "foerderung-landwirtschaft-vergleich-wbw",
+    "groesse": "Direktzahlungen und Zuschüsse landwirtschaftlicher Betriebe (Vergleichswert)",
+    "wert": 410,
+    "einheit": "€/ha",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland, Landwirtschaft",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "S. 49",
+    "status": "belegt",
+    "anmerkung": "Bezugsjahr nach BMEL 2019b, im Gutachten nicht genau angegeben"
+  },
+  {
+    "id": "holzerloes-anteil-privat-koerperschaft-wbw",
+    "groesse": "Anteil der Holzerlöse an den Erlösen, Privat- und Körperschaftswald",
+    "wert": 85,
+    "einheit": "%",
+    "bezugsjahr": "2003-2018",
+    "geltung": "Deutschland",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "S. 71",
+    "status": "belegt",
+    "anmerkung": "knapp 85 %"
+  },
+  {
+    "id": "erholung-nutzen-zahlungsbereitschaft-de",
+    "groesse": "Nutzen des Waldes als Naherholungsraum (aggregierte Zahlungsbereitschaft)",
+    "wert": 211,
+    "einheit": "€/ha/a",
+    "bezugsjahr": 2013,
+    "geltung": "Deutschland",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "S. 119",
+    "status": "schaetzung",
+    "anmerkung": "Umfrage 2013, 30 € je Person und Jahr, hochgerechnet 2,4 Mrd. €/a (Elsasser et al. 2021)"
+  },
+  {
+    "id": "erholung-kosten-privatwald-de",
+    "groesse": "Mehraufwand und Mindererträge des Privatwalds durch Erholung",
+    "wert": 13,
+    "einheit": "€/ha/a",
+    "bezugsjahr": 2016,
+    "geltung": "Deutschland, Privatwald",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "S. 119",
+    "status": "schaetzung",
+    "anmerkung": "nach Dög et al. 2016"
+  },
+  {
+    "id": "ruecklage-steuerfrei-anteil-privatbetriebe-de",
+    "groesse": "Anteil befragter Privatforstbetriebe mit steuerfreier Rücklage",
+    "wert": 14,
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland, Privatwald (Umfrage Winter 2019/20)",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "S. 65",
+    "status": "belegt",
+    "anmerkung": "v. Arnim 2020"
+  },
+  {
+    "id": "ruecklage-steuerfrei-hoehe-privatbetriebe-de",
+    "groesse": "Durchschnittliche Höhe der steuerfreien Rücklage bei Betrieben mit Rücklage",
+    "wert": 80,
+    "einheit": "€/ha",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland, Privatwald (Umfrage Winter 2019/20)",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "S. 65",
+    "status": "belegt"
+  },
+  {
+    "id": "foerderung-nachhaltigkeitspraemie-wald-2020",
+    "groesse": "Volumen der Nachhaltigkeitsprämie Wald (Konjunkturpaket)",
+    "wert": 500,
+    "einheit": "Mio. €",
+    "bezugsjahr": "2020-2021",
+    "geltung": "Deutschland",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "S. 146",
+    "status": "belegt"
   }
 ]

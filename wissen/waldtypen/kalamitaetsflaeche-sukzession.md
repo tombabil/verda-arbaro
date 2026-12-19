@@ -4,7 +4,7 @@ thema: waldtypen
 status: umstritten
 stand: 2026-12-19
 geltung: Thüringen (Flächen, Kyrill-Beispiel); Ablauf aus Südniedersachsen (Göttinger Wald) und europäischen Studien
-quellen: [huth-2020-wiederbewaldung-kyrill, dierschke-2014-sukzession-kahlschlag, wagner-2022-wiederbewaldung-schadflaechen, schmidt-2019-pionierbaumarten, ffk-gotha-2024-bwi4-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, nlp-hainich-2026-website, pefc-thueringen-2025-waldbericht, arenhoevel-2017-fichte-thueringen, thueringenforst-2025-waldschutzinfo-buchdrucker]
+quellen: [tlubn-2021-rote-listen-thueringen, huth-2020-wiederbewaldung-kyrill, dierschke-2014-sukzession-kahlschlag, wagner-2022-wiederbewaldung-schadflaechen, schmidt-2019-pionierbaumarten, ffk-gotha-2024-bwi4-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, nlp-hainich-2026-website, pefc-thueringen-2025-waldbericht, arenhoevel-2017-fichte-thueringen, thueringenforst-2025-waldschutzinfo-buchdrucker]
 ---
 
 # Kalamitätsfläche und Sukzession zum Pionierwald
@@ -117,6 +117,8 @@ Im Hainich kommen in Lücken zuerst Pionierbäume, später setzt sich die Buche 
 - **Grasstadium ja oder nein:** Dierschke beschreibt ein 4–5-jähriges krautiges Pionierstadium mit Gräsern auf einem geräumten Kahlschlag [dierschke-2014-sukzession-kahlschlag, S. 107]; Wagner nennt Grasstadien auf Fichten-Schadflächen „die Ausnahme“ [wagner-2022-wiederbewaldung-schadflaechen, Folie Zwischenfazit]. Möglicher Grund: Räumung und Bodenzustand; Dierschke selbst verweist darauf, dass ungeräumte Sturmflächen ohne deutliche Zwischenstadien rasch wieder Wald werden [dierschke-2014-sukzession-kahlschlag, S. 109].
 - **Pionierwald oder sofort Schlusswaldarten:** Auf basenreichen Standorten fehlen kurzlebige Pioniere oft, Esche übernimmt [dierschke-2014-sukzession-kahlschlag, S. 123]; auf Fichtenstandorten dominiert nach 20–30 Jahren wieder Fichte [wagner-2022-wiederbewaldung-schadflaechen]; im Thüringer Wald prägen nach 12 Jahren Birke, Eberesche, Fichte und Bergahorn das Bild [huth-2020-wiederbewaldung-kyrill, S. 14].
 - **Räumen oder liegen lassen:** Räumung fördert Pioniere, senkt aber Schlusswaldarten [wagner-2022-wiederbewaldung-schadflaechen].
+
+**Rote Liste Thüringen 2021** [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]: Die Schlagfluren (Epilobio-Atropetum, Epilobio-Digitalietum, Senecioni-Epilobietum), die Vorwaldgesellschaften Senecio fuchsii-Sambucetum racemosae, Salicetum capreae und die Rubus idaeus-Gesellschaft sind ungefährdet. Biotoptypen: „Kahlschläge und Fluren der Lichtungen“ auf kalkarmem Standort ungefährdet, auf kalkreichem Standort V; „Vorwälder“ ungefährdet. Auch die Pionierbaumarten (Hänge-Birke, Sal-Weide, Eberesche) sind ungefährdet. Vollständige Übersicht: `../arten/rote-liste-thueringen-waldarten.md`.
 
 ## Bedeutung für Waldbesitzer
 
