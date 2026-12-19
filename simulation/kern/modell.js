@@ -1,0 +1,188 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+// Copyright (C) 2026 Tom Bombadil
+//
+// Gleichungen des Einzelbaummodells (abstandsunabhängig, Jahresschritt).
+// Koeffizienten: koeffizienten.json (siehe README.md, Abschnitt "Gleichungen").
+
+import {
+  KOEFFIZIENTEN as K, zuwachsArt, hoehenArt, tafel, bonitaetMittel, ARTEN,
+} from './arten.js';
+
+export const DERBHOLZSCHWELLE_CM = 7; // BWI-Kluppschwelle für Probebäume (Derbholz ab 7 cm BHD)
+
+/** Kreisfläche (m²) eines Stamms mit BHD d (cm). */
+export function kreisflaeche(d) {
+  return (Math.PI / 4) * (d / 100) ** 2;
+}
+
+/** Oberhöhenbonität H100 (m) einer Art am Standort. */
+export function bonitaetVon(standort, art) {
+  const b = standort && standort.bonitaet;
+  if (b && typeof b === 'object' && b[art] != null) return b[art];
+  if (typeof b === 'number') return b;
+  return bonitaetMittel(art);
+}
+
+/**
+ * Konkurrenzgrößen des Bestands: Grundfläche G (m²/ha), quadratischer Mitteldurchmesser Dq (cm),
+ * Grundflächenanteile je Art und BAL (Grundfläche der stärkeren Bäume, m²/ha) je Baum.
+ * BAL zählt nur Bäume mit größerem BHD (wie die Winkelzählprobe der BWI: Zahl stärkerer Probebäume × Zählfaktor).
+ */
+export function konkurrenz(baeume) {
+  const sortiert = [...baeume].sort((a, b) => b.bhd - a.bhd || a.id - b.id);
+  const bal = new Map();
+  let summe = 0;
+  let i = 0;
+  while (i < sortiert.length) {
+    let j = i;
+    let gruppe = 0;
+    while (j < sortiert.length && sortiert[j].bhd === sortiert[i].bhd) {
+      gruppe += kreisflaeche(sortiert[j].bhd) * sortiert[j].n;
+      j++;
+    }
+    for (let k = i; k < j; k++) bal.set(sortiert[k].id, summe);
+    summe += gruppe;
+    i = j;
+  }
+  let n = 0;
+  let d2 = 0;
+  const gArt = {};
+  for (const b of baeume) {
+    n += b.n;
+    d2 += b.n * b.bhd * b.bhd;
+    gArt[b.art] = (gArt[b.art] || 0) + kreisflaeche(b.bhd) * b.n;
+  }
+  const anteile = {};
+  for (const a of Object.keys(gArt)) anteile[a] = summe > 0 ? gArt[a] / summe : 0;
+  return { G: summe, N: n, Dq: n > 0 ? Math.sqrt(d2 / n) : 0, bal, anteile };
+}
+
+function hoehenstufe(standort) {
+  const s = (standort && standort.hoehenstufe) || 'planar_kollin';
+  if (!['planar_kollin', 'submontan', 'montan'].includes(s)) throw new Error(`unbekannte Höhenstufe: ${s}`);
+  return s;
+}
+
+/** Wert einer Einflussgröße der Zuwachsgleichung (Definition wie in der Kalibrierung). */
+function zuwachsMerkmal(name, baum, kontext, bezug) {
+  const d = baum.bhd;
+  switch (name) {
+    case 'konstante': return 1;
+    case 'ln_bhd': return Math.log(d);
+    case 'bhd2': return d * d;
+    case 'bal': return kontext.bal;
+    case 'g': return kontext.G;
+    case 'bonitaet': return kontext.bonitaet - bezug;
+    case 'submontan': return kontext.hoehenstufe === 'submontan' ? 1 : 0;
+    case 'montan': return kontext.hoehenstufe === 'montan' ? 1 : 0;
+    case 'periode_2012_2022': return kontext.niveau2012 ? 1 : 0;
+    case 'ln_rel_bhd': return Math.log(d / kontext.Dq);
+    case 'bal_je_ln_bhd': return kontext.bal / Math.log(d + 1);
+    default: throw new Error(`unbekannte Einflussgröße ${name}`);
+  }
+}
+
+/**
+ * Erwarteter Grundflächenzuwachs (cm²/a) eines Baums.
+ * ig = exp(Σ b_i·x_i), geschätzt als Quasi-Poisson-PML (keine Rücktransformation nötig).
+ * Der Exponent ist wie in der Kalibrierung bei 8 gekappt (ig ≤ 2981 cm²/a), nur als Überlaufschutz.
+ */
+export function grundflaechenzuwachs(baum, kontext) {
+  const z = K.zuwachs.arten[zuwachsArt(baum.art)];
+  let eta = 0;
+  for (const name of z.variablen) eta += z.b[name] * zuwachsMerkmal(name, baum, kontext, z.bonitaet_bezug_m);
+  return Math.exp(Math.min(8, eta));
+}
+
+/** Neuer BHD (cm) nach einem Jahr mit Grundflächenzuwachs ig (cm²/a). */
+export function neuerBhd(d, ig) {
+  return Math.sqrt(d * d + (4 / Math.PI) * ig);
+}
+
+/**
+ * Höhenkurve (m): H = 1,3 + (BHD/(a + b·BHD))^p mit a, b linear in 1, Bonität, G, ln(BHD/Dq).
+ * Liefert null, wenn der Nenner nicht positiv ist (außerhalb des Gültigkeitsbereichs).
+ */
+export function hoehenkurve(art, d, kontext) {
+  const h = K.hoehe.arten[hoehenArt(art)];
+  const x = {
+    0: 1,
+    bonitaet: kontext.bonitaet - h.bonitaet_bezug_m,
+    g: kontext.G,
+    ln_rel_bhd: kontext.Dq > 0 ? Math.log(d / kontext.Dq) : 0,
+  };
+  let a = 0;
+  let b = 0;
+  for (const [name, wert] of Object.entries(h.b)) {
+    const [teil, ...rest] = name.split('_');
+    const v = x[rest.join('_')];
+    if (teil === 'a') a += wert * v;
+    else b += wert * v;
+  }
+  const nenner = a + b * d;
+  if (!(nenner > 0)) return null;
+  return 1.3 + (d / nenner) ** h.exponent_p;
+}
+
+/** Jährliche Sterbewahrscheinlichkeit (Grundsterblichkeit ohne Kalamitäten), siehe README. */
+export function sterbewahrscheinlichkeit(baum, kontext) {
+  const m = K.mortalitaet;
+  const b = m.b;
+  const eta = b[`art_${baum.art}`]
+    + b.ln_bhd * Math.log(baum.bhd)
+    + b.bhd_10 * (baum.bhd / 10)
+    + b.bal_10 * (kontext.bal / 10)
+    + b.g_10 * (kontext.G / 10);
+  const lambda = Math.exp(eta) * m.faktor_grundsterblichkeit;
+  return 1 - Math.exp(-lambda);
+}
+
+/**
+ * Derbholzformzahl f(BHD, H) aus den NW-FVA-Ertragstafeln; V = f·g·H (m³ Derbholz mit Rinde).
+ * BHD und Höhe werden auf den Gültigkeitsbereich der Anpassung (Dg- und Hg-Spanne der Tafeln)
+ * begrenzt, damit die Gleichung nicht extrapoliert.
+ */
+export function formzahl(art, d, h) {
+  const v = K.volumen[tafel(art)];
+  const b = v.b;
+  const dd = Math.min(Math.max(d, v.gueltigkeit.dg_cm[0]), v.gueltigkeit.dg_cm[1]);
+  const hh = Math.min(Math.max(h, v.gueltigkeit.hg_m[0]), v.gueltigkeit.hg_m[1]);
+  return b[0] + b[1] / dd + b[2] / hh + (b[3] * dd) / hh;
+}
+
+/** Derbholzvolumen (m³ mit Rinde) eines Stamms. */
+export function volumen(art, d, h) {
+  if (d < DERBHOLZSCHWELLE_CM || h <= 1.3) return 0;
+  return Math.max(0, formzahl(art, d, h)) * kreisflaeche(d) * h;
+}
+
+/** Relativer Lichtgenuss am Boden (%) nach T = exp(-c·G), c als grundflächengewichtetes Mittel der Arten. */
+export function bodenlicht(kon) {
+  const c = mischC(kon.anteile);
+  return 100 * Math.exp(-c * kon.G);
+}
+
+export function mischC(anteile) {
+  const cArt = K.einwuchs.licht_c_je_art;
+  let c = 0;
+  let summe = 0;
+  for (const a of ARTEN) {
+    const p = anteile[a] || 0;
+    c += p * cArt[a];
+    summe += p;
+  }
+  // ohne Bäume: Mittel der Thüringer Artenmischung (aus der Kalibrierung)
+  return summe > 0 ? c / summe : K.verjuengung.ansamung_kalibrierung.c_mischung;
+}
+
+/** Kontext eines Baums für die Gleichungen. */
+export function baumKontext(baum, kon, standort) {
+  return {
+    G: kon.G,
+    Dq: kon.Dq,
+    bal: kon.bal.get(baum.id) || 0,
+    bonitaet: bonitaetVon(standort, baum.art),
+    hoehenstufe: hoehenstufe(standort),
+    niveau2012: standort && standort.zuwachsniveau === '2012-2022',
+  };
+}

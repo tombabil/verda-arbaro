@@ -1,0 +1,7861 @@
+{
+ "_lizenz": "CC BY-SA 4.0. Abgeleitet aus den Rohdaten der Bundeswaldinventur (BWI 2002, 2012, 2022, Kohlenstoffinventur 2017), Thünen-Institut, CC BY-SA 4.0, sowie aus den NW-FVA-Ertragstafeln 2024 (Albert u. a., CC BY 4.0) und weiteren Kennzahlen der Wissensbasis (Kennungen je Wert). Weitergabe nur unter gleicher Lizenz mit Namensnennung.",
+ "_namensnennung": "Datenquelle: Thünen-Institut, Bundeswaldinventur, Rohdaten über die Web-API https://ci.thuenen.de/rest/v1/ (CC BY-SA 4.0, https://bwi.info/Download/de/); NW-FVA-Ertragstafeln 2024, Albert, Nagel, Schmidt, Nagel, Spellmann (CC BY 4.0).",
+ "erzeugt": {
+  "skript": "werkzeuge/kalibrierung/kalibriere_kern.py",
+  "datum": "2026-12-19",
+  "laender": [
+   "16",
+   "6",
+   "9",
+   "14",
+   "15",
+   "3"
+  ],
+  "datensaetze_probebaeume": {
+   "14_bwi2002": 16398,
+   "14_bwi2012": 18726,
+   "14_bwi2022": 42436,
+   "15_bwi2002": 7896,
+   "15_bwi2012": 43307,
+   "15_bwi2022": 50300,
+   "16_bwi2002": 16103,
+   "16_bwi2012": 19531,
+   "16_bwi2022": 24746,
+   "16_ci2017": 3639,
+   "3_bwi2002": 23479,
+   "3_bwi2012": 28359,
+   "3_bwi2022": 34973,
+   "6_bwi2002": 14481,
+   "6_bwi2012": 16370,
+   "6_bwi2022": 18575,
+   "9_bwi2002": 62507,
+   "9_bwi2012": 63195,
+   "9_bwi2022": 85428
+  },
+  "hinweis": "Zwei Läufe mit denselben Daten ergeben dieselbe Datei."
+ },
+ "arten": {
+  "buche": {
+   "name": "Buche",
+   "tafel": "bu",
+   "bonitaet_mittel_thueringen_m": 29.2
+  },
+  "fichte": {
+   "name": "Fichte",
+   "tafel": "fi",
+   "bonitaet_mittel_thueringen_m": 32.7
+  },
+  "kiefer": {
+   "name": "Kiefer",
+   "tafel": "ki",
+   "bonitaet_mittel_thueringen_m": 28.6
+  },
+  "eiche": {
+   "name": "Eiche",
+   "tafel": "ei",
+   "bonitaet_mittel_thueringen_m": 25.1
+  },
+  "laerche": {
+   "name": "Lärche",
+   "tafel": "ki",
+   "bonitaet_mittel_thueringen_m": 33.5
+  },
+  "douglasie": {
+   "name": "Douglasie",
+   "tafel": "dgl",
+   "bonitaet_mittel_thueringen_m": 38.7
+  },
+  "tanne": {
+   "name": "Tanne",
+   "tafel": "fi",
+   "bonitaet_mittel_thueringen_m": 29.5
+  },
+  "alh": {
+   "name": "Andere Laubbäume hoher Lebensdauer",
+   "tafel": "bu",
+   "bonitaet_mittel_thueringen_m": 28.6
+  },
+  "aln": {
+   "name": "Andere Laubbäume niedriger Lebensdauer",
+   "tafel": "ki",
+   "bonitaet_mittel_thueringen_m": 29.0
+  }
+ },
+ "standort": {
+  "oberhoehenfaecher": {
+   "bu": {
+    "k": 0.0165508,
+    "c": 1.43655,
+    "rmse_m": 0.73804,
+    "n_punkte": 107,
+    "alter_bereich": [
+     25,
+     150
+    ],
+    "kennzahlen": [
+     "et-bu-h245-oberhoehe",
+     "et-bu-h285-oberhoehe",
+     "et-bu-h325-oberhoehe",
+     "et-bu-h365-oberhoehe",
+     "et-bu-h405-oberhoehe"
+    ]
+   },
+   "fi": {
+    "k": 0.0224863,
+    "c": 1.45781,
+    "rmse_m": 1.56437,
+    "n_punkte": 82,
+    "alter_bereich": [
+     20,
+     120
+    ],
+    "kennzahlen": [
+     "et-fi-h27-oberhoehe",
+     "et-fi-h31-oberhoehe",
+     "et-fi-h35-oberhoehe",
+     "et-fi-h39-oberhoehe",
+     "et-fi-h43-oberhoehe"
+    ]
+   },
+   "ki": {
+    "k": 0.0195117,
+    "c": 1.16016,
+    "rmse_m": 0.316666,
+    "n_punkte": 92,
+    "alter_bereich": [
+     20,
+     120
+    ],
+    "kennzahlen": [
+     "et-ki-h21-oberhoehe",
+     "et-ki-h25-oberhoehe",
+     "et-ki-h29-oberhoehe",
+     "et-ki-h33-oberhoehe",
+     "et-ki-h37-oberhoehe"
+    ]
+   },
+   "ei": {
+    "k": 0.0115417,
+    "c": 0.832012,
+    "rmse_m": 0.763345,
+    "n_punkte": 158,
+    "alter_bereich": [
+     15,
+     180
+    ],
+    "kennzahlen": [
+     "et-ei-h21-oberhoehe",
+     "et-ei-h24-oberhoehe",
+     "et-ei-h27-oberhoehe",
+     "et-ei-h30-oberhoehe",
+     "et-ei-h33-oberhoehe"
+    ]
+   },
+   "dgl": {
+    "k": 0.0257917,
+    "c": 1.56117,
+    "rmse_m": 0.753134,
+    "n_punkte": 80,
+    "alter_bereich": [
+     15,
+     120
+    ],
+    "kennzahlen": [
+     "et-dgl-h35-oberhoehe",
+     "et-dgl-h40-oberhoehe",
+     "et-dgl-h45-oberhoehe",
+     "et-dgl-h50-oberhoehe"
+    ]
+   }
+  },
+  "bonitaet_herleitung": "H100 (m) aus Höhe und Alter des stärksten gemessenen Baums der Art am Trakteck über den Oberhöhenfächer, Mittel über die Inventuren; Arten ohne eigene Tafel nutzen die Tafel im Feld arten.*.tafel (Spielannahme)."
+ },
+ "zuwachs": {
+  "modell": "ig = exp(Summe b_i·x_i) (cm²/a, Erwartungswert, geschätzt als Quasi-Poisson-PML); BHD neu = sqrt(BHD² + 4/π·ig) je Jahr; geschätzt mit dem BHD in Periodenmitte, geprüft durch Jahresschritte über die Periode; BHD in cm, BAL und G in m²/ha, bonitaet = H100 - bonitaet_bezug_m, Höhenstufen gegen planar/kollin, periode_2012_2022 = 1 für das Zuwachsniveau 2012-2022, ln_rel_bhd = ln(BHD/Dq), bal_je_ln_bhd = BAL/ln(BHD+1)",
+  "auswahlregel": "Formen A-D, 10-fache Kreuzvalidierung nach Trakten; komplexere Form nur bei mindestens 0,5 % kleinerem RMSE (cm²/a)",
+  "arten": {
+   "buche": {
+    "form": "B",
+    "variablen": [
+     "konstante",
+     "ln_bhd",
+     "bhd2",
+     "bal",
+     "g",
+     "bonitaet",
+     "submontan",
+     "montan",
+     "periode_2012_2022"
+    ],
+    "b": {
+     "konstante": -1.26473,
+     "ln_bhd": 1.28168,
+     "bhd2": -4.68712e-05,
+     "bal": -0.00922788,
+     "g": -0.00614649,
+     "bonitaet": 0.0192483,
+     "submontan": 0.026842,
+     "montan": -0.0588287,
+     "periode_2012_2022": -0.0528464
+    },
+    "se_klassisch": {
+     "konstante": 0.143254,
+     "ln_bhd": 0.0407287,
+     "bhd2": 7.50242e-06,
+     "bal": 0.000875985,
+     "g": 0.000652941,
+     "bonitaet": 0.00149231,
+     "submontan": 0.0207157,
+     "montan": 0.0279092,
+     "periode_2012_2022": 0.0139219
+    },
+    "se_trakt_cluster": {
+     "konstante": 0.200053,
+     "ln_bhd": 0.0581905,
+     "bhd2": 1.13095e-05,
+     "bal": 0.00128824,
+     "g": 0.00120929,
+     "bonitaet": 0.0029573,
+     "submontan": 0.0492111,
+     "montan": 0.0605899,
+     "periode_2012_2022": 0.0165311
+    },
+    "verfahren": "Quasi-Poisson-PML (log-Verknüpfung, Originalskala)",
+    "dispersion": 5.63847,
+    "pseudo_r2_deviance": 0.540997,
+    "n_baeume": 5323,
+    "n_nichtpositiv_als_null": 45,
+    "vergleich_log_ols_duan": {
+     "b": {
+      "konstante": -2.60239,
+      "ln_bhd": 1.66255,
+      "bhd2": -0.000120755,
+      "bal": -0.0135027,
+      "g": -0.00580453,
+      "bonitaet": 0.0196433,
+      "submontan": -0.00157674,
+      "montan": -0.0731254,
+      "periode_2012_2022": -0.0376562
+     },
+     "smearing_duan": 1.19421,
+     "r2_log": 0.55883,
+     "s_log": 0.649668,
+     "kreuzvalidierung": {
+      "ig_cm2_a": {
+       "n": 5323,
+       "mittel_beob": 21.9657,
+       "mittel_vorh": 23.0537,
+       "bias": 1.08795,
+       "rmse": 12.7538,
+       "r2": 0.410071,
+       "bias_prozent": 4.95294
+      },
+      "id_mm_a": {
+       "n": 5323,
+       "mittel_beob": 3.18807,
+       "mittel_vorh": 3.26781,
+       "bias": 0.0797404,
+       "rmse": 1.72808,
+       "r2": 0.10712,
+       "bias_prozent": 2.50121
+      }
+     }
+    },
+    "n_traktecken": 764,
+    "n_trakte": 375,
+    "laender": [
+     "16"
+    ],
+    "bonitaet_bezug_m": 29.2,
+    "periodenfaktor_2012_2022": 0.948526,
+    "kreuzvalidierung_trakte_10fach": {
+     "A": {
+      "ig_cm2_a": {
+       "n": 5323,
+       "mittel_beob": 21.9657,
+       "mittel_vorh": 21.9171,
+       "bias": -0.0485692,
+       "rmse": 12.5951,
+       "r2": 0.424658,
+       "bias_prozent": -0.221114
+      },
+      "id_mm_a": {
+       "n": 5323,
+       "mittel_beob": 3.18807,
+       "mittel_vorh": 3.19106,
+       "bias": 0.00299359,
+       "rmse": 1.72354,
+       "r2": 0.111807,
+       "bias_prozent": 0.0938999
+      }
+     },
+     "B": {
+      "ig_cm2_a": {
+       "n": 5323,
+       "mittel_beob": 21.9657,
+       "mittel_vorh": 21.9209,
+       "bias": -0.0448002,
+       "rmse": 12.421,
+       "r2": 0.440461,
+       "bias_prozent": -0.203955
+      },
+      "id_mm_a": {
+       "n": 5323,
+       "mittel_beob": 3.18807,
+       "mittel_vorh": 3.19001,
+       "bias": 0.0019378,
+       "rmse": 1.6998,
+       "r2": 0.136109,
+       "bias_prozent": 0.060783
+      }
+     },
+     "C": {
+      "ig_cm2_a": {
+       "n": 5323,
+       "mittel_beob": 21.9657,
+       "mittel_vorh": 21.8978,
+       "bias": -0.0678964,
+       "rmse": 12.5049,
+       "r2": 0.432874,
+       "bias_prozent": -0.309102
+      },
+      "id_mm_a": {
+       "n": 5323,
+       "mittel_beob": 3.18807,
+       "mittel_vorh": 3.18565,
+       "bias": -0.00242105,
+       "rmse": 1.70273,
+       "r2": 0.133133,
+       "bias_prozent": -0.075941
+      }
+     },
+     "D": {
+      "ig_cm2_a": {
+       "n": 5323,
+       "mittel_beob": 21.9657,
+       "mittel_vorh": 21.9401,
+       "bias": -0.0255664,
+       "rmse": 12.4173,
+       "r2": 0.440786,
+       "bias_prozent": -0.116392
+      },
+      "id_mm_a": {
+       "n": 5323,
+       "mittel_beob": 3.18807,
+       "mittel_vorh": 3.18755,
+       "bias": -0.000522779,
+       "rmse": 1.68857,
+       "r2": 0.147483,
+       "bias_prozent": -0.016398
+      }
+     }
+    },
+    "bhd_ende_cm_jahresschritte": {
+     "n": 5323,
+     "mittel_beob": 43.3778,
+     "mittel_vorh": 43.3782,
+     "bias": 0.000392398,
+     "rmse": 1.74058,
+     "r2": 0.990651,
+     "bias_prozent": 0.000904604
+    },
+    "residuen_bhd_klasse": [
+     {
+      "klasse": [
+       7,
+       15
+      ],
+      "n": 304,
+      "ig_beob_cm2_a": 4.47674,
+      "ig_vorh_cm2_a": 4.79376,
+      "verhaeltnis_vorh_beob": 1.07081
+     },
+     {
+      "klasse": [
+       15,
+       25
+      ],
+      "n": 814,
+      "ig_beob_cm2_a": 9.64371,
+      "ig_vorh_cm2_a": 9.10486,
+      "verhaeltnis_vorh_beob": 0.944124
+     },
+     {
+      "klasse": [
+       25,
+       35
+      ],
+      "n": 1096,
+      "ig_beob_cm2_a": 16.4748,
+      "ig_vorh_cm2_a": 15.1356,
+      "verhaeltnis_vorh_beob": 0.918711
+     },
+     {
+      "klasse": [
+       35,
+       45
+      ],
+      "n": 1189,
+      "ig_beob_cm2_a": 22.2282,
+      "ig_vorh_cm2_a": 21.6335,
+      "verhaeltnis_vorh_beob": 0.973244
+     },
+     {
+      "klasse": [
+       45,
+       60
+      ],
+      "n": 1211,
+      "ig_beob_cm2_a": 29.0808,
+      "ig_vorh_cm2_a": 29.6353,
+      "verhaeltnis_vorh_beob": 1.01907
+     },
+     {
+      "klasse": [
+       60,
+       200
+      ],
+      "n": 709,
+      "ig_beob_cm2_a": 39.5064,
+      "ig_vorh_cm2_a": 41.4335,
+      "verhaeltnis_vorh_beob": 1.04878
+     }
+    ],
+    "residuen_bal_klasse": [
+     {
+      "klasse": [
+       0,
+       4
+      ],
+      "n": 741,
+      "ig_beob_cm2_a": 35.1606,
+      "ig_vorh_cm2_a": 34.9127,
+      "verhaeltnis_vorh_beob": 0.992951
+     },
+     {
+      "klasse": [
+       4,
+       12
+      ],
+      "n": 1391,
+      "ig_beob_cm2_a": 27.8548,
+      "ig_vorh_cm2_a": 27.823,
+      "verhaeltnis_vorh_beob": 0.998858
+     },
+     {
+      "klasse": [
+       12,
+       20
+      ],
+      "n": 1184,
+      "ig_beob_cm2_a": 21.7774,
+      "ig_vorh_cm2_a": 21.59,
+      "verhaeltnis_vorh_beob": 0.991394
+     },
+     {
+      "klasse": [
+       20,
+       28
+      ],
+      "n": 953,
+      "ig_beob_cm2_a": 16.4144,
+      "ig_vorh_cm2_a": 16.19,
+      "verhaeltnis_vorh_beob": 0.986331
+     },
+     {
+      "klasse": [
+       28,
+       36
+      ],
+      "n": 592,
+      "ig_beob_cm2_a": 11.4884,
+      "ig_vorh_cm2_a": 11.8148,
+      "verhaeltnis_vorh_beob": 1.02841
+     },
+     {
+      "klasse": [
+       36,
+       200
+      ],
+      "n": 462,
+      "ig_beob_cm2_a": 8.43083,
+      "ig_vorh_cm2_a": 8.4113,
+      "verhaeltnis_vorh_beob": 0.997684
+     }
+    ],
+    "unterstand_schicht2": {
+     "n": 96,
+     "mittel_beob": 6.5703,
+     "mittel_vorh": 5.21179,
+     "bias": -1.35851,
+     "rmse": 6.85071,
+     "r2": 0.207314,
+     "bias_prozent": -20.6766
+    },
+    "relativer_bhd_unter_0_6": {
+     "n": 211,
+     "mittel_beob": 4.33126,
+     "mittel_vorh": 5.35786,
+     "bias": 1.0266,
+     "rmse": 5.42932,
+     "r2": 0.0433302,
+     "bias_prozent": 23.7022
+    },
+    "bal_ab_28": {
+     "n": 1054,
+     "mittel_beob": 10.1482,
+     "mittel_vorh": 10.3229,
+     "bias": 0.174752,
+     "rmse": 7.61669,
+     "r2": 0.349052,
+     "bias_prozent": 1.72201
+    },
+    "gueltigkeit": {
+     "bhd_cm": {
+      "min": 7.0,
+      "p01": 9.2,
+      "p50": 39.0,
+      "p99": 88.2,
+      "max": 119.1
+     },
+     "bal_m2_ha": {
+      "min": 0.0,
+      "p01": 0.0,
+      "p50": 12.0,
+      "p99": 52.0,
+      "max": 68.0
+     },
+     "g_m2_ha": {
+      "min": 4.0,
+      "p01": 12.0,
+      "p50": 36.0,
+      "p99": 68.0,
+      "max": 76.0
+     },
+     "bonitaet_m": {
+      "min": 12.6727,
+      "p01": 18.0718,
+      "p50": 29.4053,
+      "p99": 41.2491,
+      "max": 51.6811
+     },
+     "rel_bhd": {
+      "min": 0.349934,
+      "p01": 0.485643,
+      "p50": 1.11039,
+      "p99": 3.10663,
+      "max": 6.96155
+     }
+    }
+   },
+   "fichte": {
+    "form": "B",
+    "variablen": [
+     "konstante",
+     "ln_bhd",
+     "bhd2",
+     "bal",
+     "g",
+     "bonitaet",
+     "submontan",
+     "montan",
+     "periode_2012_2022"
+    ],
+    "b": {
+     "konstante": -1.28657,
+     "ln_bhd": 1.40644,
+     "bhd2": -3.65157e-05,
+     "bal": -0.00960882,
+     "g": -0.00898121,
+     "bonitaet": 0.0149763,
+     "submontan": -0.00729,
+     "montan": 0.006899,
+     "periode_2012_2022": -0.155911
+    },
+    "se_klassisch": {
+     "konstante": 0.132605,
+     "ln_bhd": 0.0399419,
+     "bhd2": 1.15623e-05,
+     "bal": 0.000653893,
+     "g": 0.000483468,
+     "bonitaet": 0.0011054,
+     "submontan": 0.0398915,
+     "montan": 0.0399344,
+     "periode_2012_2022": 0.011892
+    },
+    "se_trakt_cluster": {
+     "konstante": 0.196779,
+     "ln_bhd": 0.0590186,
+     "bhd2": 1.9103e-05,
+     "bal": 0.00085433,
+     "g": 0.00092445,
+     "bonitaet": 0.00248499,
+     "submontan": 0.0640106,
+     "montan": 0.0644225,
+     "periode_2012_2022": 0.0190256
+    },
+    "verfahren": "Quasi-Poisson-PML (log-Verknüpfung, Originalskala)",
+    "dispersion": 5.5063,
+    "pseudo_r2_deviance": 0.585257,
+    "n_baeume": 7124,
+    "n_nichtpositiv_als_null": 65,
+    "vergleich_log_ols_duan": {
+     "b": {
+      "konstante": -2.4516,
+      "ln_bhd": 1.76066,
+      "bhd2": -0.000135581,
+      "bal": -0.0131543,
+      "g": -0.00994875,
+      "bonitaet": 0.0167148,
+      "submontan": 0.0179547,
+      "montan": -0.00260157,
+      "periode_2012_2022": -0.155085
+     },
+     "smearing_duan": 1.18021,
+     "r2_log": 0.575037,
+     "s_log": 0.630646,
+     "kreuzvalidierung": {
+      "ig_cm2_a": {
+       "n": 7124,
+       "mittel_beob": 22.8847,
+       "mittel_vorh": 23.8344,
+       "bias": 0.949704,
+       "rmse": 13.3862,
+       "r2": 0.452496,
+       "bias_prozent": 4.14995
+      },
+      "id_mm_a": {
+       "n": 7124,
+       "mittel_beob": 3.93293,
+       "mittel_vorh": 4.01416,
+       "bias": 0.0812381,
+       "rmse": 2.10332,
+       "r2": 0.181564,
+       "bias_prozent": 2.06559
+      }
+     }
+    },
+    "n_traktecken": 1228,
+    "n_trakte": 544,
+    "laender": [
+     "16"
+    ],
+    "bonitaet_bezug_m": 32.7,
+    "periodenfaktor_2012_2022": 0.855635,
+    "kreuzvalidierung_trakte_10fach": {
+     "A": {
+      "ig_cm2_a": {
+       "n": 7124,
+       "mittel_beob": 22.8847,
+       "mittel_vorh": 22.7145,
+       "bias": -0.170257,
+       "rmse": 13.2467,
+       "r2": 0.463848,
+       "bias_prozent": -0.743978
+      },
+      "id_mm_a": {
+       "n": 7124,
+       "mittel_beob": 3.93293,
+       "mittel_vorh": 3.90746,
+       "bias": -0.0254691,
+       "rmse": 2.09256,
+       "r2": 0.189918,
+       "bias_prozent": -0.647585
+      }
+     },
+     "B": {
+      "ig_cm2_a": {
+       "n": 7124,
+       "mittel_beob": 22.8847,
+       "mittel_vorh": 22.7189,
+       "bias": -0.165827,
+       "rmse": 13.0965,
+       "r2": 0.475941,
+       "bias_prozent": -0.724618
+      },
+      "id_mm_a": {
+       "n": 7124,
+       "mittel_beob": 3.93293,
+       "mittel_vorh": 3.90729,
+       "bias": -0.0256365,
+       "rmse": 2.06193,
+       "r2": 0.213463,
+       "bias_prozent": -0.651843
+      }
+     },
+     "C": {
+      "ig_cm2_a": {
+       "n": 7124,
+       "mittel_beob": 22.8847,
+       "mittel_vorh": 22.6582,
+       "bias": -0.226529,
+       "rmse": 13.3268,
+       "r2": 0.457348,
+       "bias_prozent": -0.989871
+      },
+      "id_mm_a": {
+       "n": 7124,
+       "mittel_beob": 3.93293,
+       "mittel_vorh": 3.891,
+       "bias": -0.0419219,
+       "rmse": 2.07995,
+       "r2": 0.199652,
+       "bias_prozent": -1.06592
+      }
+     },
+     "D": {
+      "ig_cm2_a": {
+       "n": 7124,
+       "mittel_beob": 22.8847,
+       "mittel_vorh": 22.7308,
+       "bias": -0.153938,
+       "rmse": 13.0931,
+       "r2": 0.476212,
+       "bias_prozent": -0.672669
+      },
+      "id_mm_a": {
+       "n": 7124,
+       "mittel_beob": 3.93293,
+       "mittel_vorh": 3.90699,
+       "bias": -0.0259347,
+       "rmse": 2.04741,
+       "r2": 0.224499,
+       "bias_prozent": -0.659426
+      }
+     }
+    },
+    "bhd_ende_cm_jahresschritte": {
+     "n": 7124,
+     "mittel_beob": 36.7239,
+     "mittel_vorh": 36.698,
+     "bias": -0.0259143,
+     "rmse": 2.14156,
+     "r2": 0.975042,
+     "bias_prozent": -0.0705652
+    },
+    "residuen_bhd_klasse": [
+     {
+      "klasse": [
+       7,
+       15
+      ],
+      "n": 549,
+      "ig_beob_cm2_a": 7.24797,
+      "ig_vorh_cm2_a": 6.09569,
+      "verhaeltnis_vorh_beob": 0.84102
+     },
+     {
+      "klasse": [
+       15,
+       25
+      ],
+      "n": 1550,
+      "ig_beob_cm2_a": 12.3855,
+      "ig_vorh_cm2_a": 11.3324,
+      "verhaeltnis_vorh_beob": 0.914971
+     },
+     {
+      "klasse": [
+       25,
+       35
+      ],
+      "n": 2089,
+      "ig_beob_cm2_a": 19.3958,
+      "ig_vorh_cm2_a": 18.6921,
+      "verhaeltnis_vorh_beob": 0.963722
+     },
+     {
+      "klasse": [
+       35,
+       45
+      ],
+      "n": 1761,
+      "ig_beob_cm2_a": 28.0827,
+      "ig_vorh_cm2_a": 28.4534,
+      "verhaeltnis_vorh_beob": 1.0132
+     },
+     {
+      "klasse": [
+       45,
+       60
+      ],
+      "n": 992,
+      "ig_beob_cm2_a": 40.0802,
+      "ig_vorh_cm2_a": 41.2218,
+      "verhaeltnis_vorh_beob": 1.02848
+     },
+     {
+      "klasse": [
+       60,
+       200
+      ],
+      "n": 183,
+      "ig_beob_cm2_a": 55.3162,
+      "ig_vorh_cm2_a": 58.9267,
+      "verhaeltnis_vorh_beob": 1.06527
+     }
+    ],
+    "residuen_bal_klasse": [
+     {
+      "klasse": [
+       0,
+       4
+      ],
+      "n": 899,
+      "ig_beob_cm2_a": 37.725,
+      "ig_vorh_cm2_a": 37.2535,
+      "verhaeltnis_vorh_beob": 0.987501
+     },
+     {
+      "klasse": [
+       4,
+       12
+      ],
+      "n": 1804,
+      "ig_beob_cm2_a": 29.6115,
+      "ig_vorh_cm2_a": 29.5296,
+      "verhaeltnis_vorh_beob": 0.997234
+     },
+     {
+      "klasse": [
+       12,
+       20
+      ],
+      "n": 1551,
+      "ig_beob_cm2_a": 22.6083,
+      "ig_vorh_cm2_a": 22.4314,
+      "verhaeltnis_vorh_beob": 0.992176
+     },
+     {
+      "klasse": [
+       20,
+       28
+      ],
+      "n": 1201,
+      "ig_beob_cm2_a": 17.4232,
+      "ig_vorh_cm2_a": 17.1583,
+      "verhaeltnis_vorh_beob": 0.984794
+     },
+     {
+      "klasse": [
+       28,
+       36
+      ],
+      "n": 840,
+      "ig_beob_cm2_a": 14.0926,
+      "ig_vorh_cm2_a": 13.7798,
+      "verhaeltnis_vorh_beob": 0.977809
+     },
+     {
+      "klasse": [
+       36,
+       200
+      ],
+      "n": 829,
+      "ig_beob_cm2_a": 9.4912,
+      "ig_vorh_cm2_a": 9.6576,
+      "verhaeltnis_vorh_beob": 1.01753
+     }
+    ],
+    "unterstand_schicht2": {
+     "n": 124,
+     "mittel_beob": 7.37301,
+     "mittel_vorh": 5.63571,
+     "bias": -1.7373,
+     "rmse": 5.44074,
+     "r2": 0.21704,
+     "bias_prozent": -23.5629
+    },
+    "relativer_bhd_unter_0_6": {
+     "n": 136,
+     "mittel_beob": 5.57208,
+     "mittel_vorh": 4.70409,
+     "bias": -0.867996,
+     "rmse": 8.33524,
+     "r2": 0.0299858,
+     "bias_prozent": -15.5776
+    },
+    "bal_ab_28": {
+     "n": 1669,
+     "mittel_beob": 11.807,
+     "mittel_vorh": 11.7323,
+     "bias": -0.0747455,
+     "rmse": 8.30946,
+     "r2": 0.333782,
+     "bias_prozent": -0.633059
+    },
+    "gueltigkeit": {
+     "bhd_cm": {
+      "min": 7.0,
+      "p01": 8.9,
+      "p50": 32.0,
+      "p99": 65.4,
+      "max": 89.2
+     },
+     "bal_m2_ha": {
+      "min": 0.0,
+      "p01": 0.0,
+      "p50": 16.0,
+      "p99": 56.0,
+      "max": 72.0
+     },
+     "g_m2_ha": {
+      "min": 4.0,
+      "p01": 8.0,
+      "p50": 40.0,
+      "p99": 72.0,
+      "max": 84.0
+     },
+     "bonitaet_m": {
+      "min": 10.1851,
+      "p01": 19.7183,
+      "p50": 32.3946,
+      "p99": 48.8665,
+      "max": 53.6106
+     },
+     "rel_bhd": {
+      "min": 0.345663,
+      "p01": 0.524545,
+      "p50": 1.08623,
+      "p99": 2.41638,
+      "max": 4.67478
+     }
+    }
+   },
+   "kiefer": {
+    "form": "B",
+    "variablen": [
+     "konstante",
+     "ln_bhd",
+     "bhd2",
+     "bal",
+     "g",
+     "bonitaet",
+     "submontan",
+     "montan",
+     "periode_2012_2022"
+    ],
+    "b": {
+     "konstante": -0.571978,
+     "ln_bhd": 1.09841,
+     "bhd2": -0.000128866,
+     "bal": -0.0193097,
+     "g": -0.00708192,
+     "bonitaet": 0.0389303,
+     "submontan": 0.0584673,
+     "montan": -0.129572,
+     "periode_2012_2022": -0.0405584
+    },
+    "se_klassisch": {
+     "konstante": 0.205877,
+     "ln_bhd": 0.067839,
+     "bhd2": 2.96805e-05,
+     "bal": 0.0010497,
+     "g": 0.000732609,
+     "bonitaet": 0.00157205,
+     "submontan": 0.031664,
+     "montan": 0.0544606,
+     "periode_2012_2022": 0.0174856
+    },
+    "se_trakt_cluster": {
+     "konstante": 0.300455,
+     "ln_bhd": 0.103692,
+     "bhd2": 5.9247e-05,
+     "bal": 0.00165269,
+     "g": 0.0011545,
+     "bonitaet": 0.0032217,
+     "submontan": 0.0651062,
+     "montan": 0.0761689,
+     "periode_2012_2022": 0.0208571
+    },
+    "verfahren": "Quasi-Poisson-PML (log-Verknüpfung, Originalskala)",
+    "dispersion": 4.19986,
+    "pseudo_r2_deviance": 0.437435,
+    "n_baeume": 4286,
+    "n_nichtpositiv_als_null": 95,
+    "vergleich_log_ols_duan": {
+     "b": {
+      "konstante": -1.609,
+      "ln_bhd": 1.37276,
+      "bhd2": -0.000266531,
+      "bal": -0.0235659,
+      "g": -0.00408469,
+      "bonitaet": 0.0449949,
+      "submontan": 0.102992,
+      "montan": 0.0083964,
+      "periode_2012_2022": -0.0538434
+     },
+     "smearing_duan": 1.20856,
+     "r2_log": 0.420018,
+     "s_log": 0.687283,
+     "kreuzvalidierung": {
+      "ig_cm2_a": {
+       "n": 4286,
+       "mittel_beob": 13.1704,
+       "mittel_vorh": 13.6924,
+       "bias": 0.522011,
+       "rmse": 8.21491,
+       "r2": 0.329123,
+       "bias_prozent": 3.96351
+      },
+      "id_mm_a": {
+       "n": 4286,
+       "mittel_beob": 2.65555,
+       "mittel_vorh": 2.73865,
+       "bias": 0.0831026,
+       "rmse": 1.47647,
+       "r2": 0.277143,
+       "bias_prozent": 3.12939
+      }
+     }
+    },
+    "n_traktecken": 608,
+    "n_trakte": 325,
+    "laender": [
+     "16"
+    ],
+    "bonitaet_bezug_m": 28.6,
+    "periodenfaktor_2012_2022": 0.960253,
+    "kreuzvalidierung_trakte_10fach": {
+     "A": {
+      "ig_cm2_a": {
+       "n": 4286,
+       "mittel_beob": 13.1704,
+       "mittel_vorh": 13.1442,
+       "bias": -0.0261732,
+       "rmse": 8.63859,
+       "r2": 0.258139,
+       "bias_prozent": -0.198728
+      },
+      "id_mm_a": {
+       "n": 4286,
+       "mittel_beob": 2.65555,
+       "mittel_vorh": 2.65417,
+       "bias": -0.00138241,
+       "rmse": 1.57193,
+       "r2": 0.180649,
+       "bias_prozent": -0.0520575
+      }
+     },
+     "B": {
+      "ig_cm2_a": {
+       "n": 4286,
+       "mittel_beob": 13.1704,
+       "mittel_vorh": 13.1392,
+       "bias": -0.0311792,
+       "rmse": 8.11324,
+       "r2": 0.345628,
+       "bias_prozent": -0.236737
+      },
+      "id_mm_a": {
+       "n": 4286,
+       "mittel_beob": 2.65555,
+       "mittel_vorh": 2.65167,
+       "bias": -0.00387833,
+       "rmse": 1.46467,
+       "r2": 0.288647,
+       "bias_prozent": -0.146046
+      }
+     },
+     "C": {
+      "ig_cm2_a": {
+       "n": 4286,
+       "mittel_beob": 13.1704,
+       "mittel_vorh": 13.1152,
+       "bias": -0.0552559,
+       "rmse": 8.20536,
+       "r2": 0.330684,
+       "bias_prozent": -0.419546
+      },
+      "id_mm_a": {
+       "n": 4286,
+       "mittel_beob": 2.65555,
+       "mittel_vorh": 2.64382,
+       "bias": -0.0117247,
+       "rmse": 1.47424,
+       "r2": 0.279319,
+       "bias_prozent": -0.441519
+      }
+     },
+     "D": {
+      "ig_cm2_a": {
+       "n": 4286,
+       "mittel_beob": 13.1704,
+       "mittel_vorh": 13.1545,
+       "bias": -0.015949,
+       "rmse": 8.14105,
+       "r2": 0.341134,
+       "bias_prozent": -0.121097
+      },
+      "id_mm_a": {
+       "n": 4286,
+       "mittel_beob": 2.65555,
+       "mittel_vorh": 2.65267,
+       "bias": -0.00288082,
+       "rmse": 1.46091,
+       "r2": 0.292292,
+       "bias_prozent": -0.108483
+      }
+     }
+    },
+    "bhd_ende_cm_jahresschritte": {
+     "n": 4286,
+     "mittel_beob": 32.5632,
+     "mittel_vorh": 32.562,
+     "bias": -0.00111057,
+     "rmse": 1.50079,
+     "r2": 0.979324,
+     "bias_prozent": -0.00341051
+    },
+    "residuen_bhd_klasse": [
+     {
+      "klasse": [
+       7,
+       15
+      ],
+      "n": 355,
+      "ig_beob_cm2_a": 5.65065,
+      "ig_vorh_cm2_a": 5.75623,
+      "verhaeltnis_vorh_beob": 1.01868
+     },
+     {
+      "klasse": [
+       15,
+       25
+      ],
+      "n": 1041,
+      "ig_beob_cm2_a": 10.2895,
+      "ig_vorh_cm2_a": 8.995,
+      "verhaeltnis_vorh_beob": 0.87419
+     },
+     {
+      "klasse": [
+       25,
+       35
+      ],
+      "n": 1570,
+      "ig_beob_cm2_a": 12.6954,
+      "ig_vorh_cm2_a": 12.7838,
+      "verhaeltnis_vorh_beob": 1.00696
+     },
+     {
+      "klasse": [
+       35,
+       45
+      ],
+      "n": 1011,
+      "ig_beob_cm2_a": 17.0043,
+      "ig_vorh_cm2_a": 17.804,
+      "verhaeltnis_vorh_beob": 1.04703
+     },
+     {
+      "klasse": [
+       45,
+       60
+      ],
+      "n": 295,
+      "ig_beob_cm2_a": 21.5312,
+      "ig_vorh_cm2_a": 21.97,
+      "verhaeltnis_vorh_beob": 1.02038
+     },
+     {
+      "klasse": [
+       60,
+       200
+      ],
+      "n": 14,
+      "ig_beob_cm2_a": 18.3058,
+      "ig_vorh_cm2_a": 24.6472,
+      "verhaeltnis_vorh_beob": 1.34642
+     }
+    ],
+    "residuen_bal_klasse": [
+     {
+      "klasse": [
+       0,
+       4
+      ],
+      "n": 559,
+      "ig_beob_cm2_a": 20.6028,
+      "ig_vorh_cm2_a": 20.436,
+      "verhaeltnis_vorh_beob": 0.991905
+     },
+     {
+      "klasse": [
+       4,
+       12
+      ],
+      "n": 1149,
+      "ig_beob_cm2_a": 16.8573,
+      "ig_vorh_cm2_a": 16.5112,
+      "verhaeltnis_vorh_beob": 0.979469
+     },
+     {
+      "klasse": [
+       12,
+       20
+      ],
+      "n": 1043,
+      "ig_beob_cm2_a": 12.6021,
+      "ig_vorh_cm2_a": 12.8685,
+      "verhaeltnis_vorh_beob": 1.02114
+     },
+     {
+      "klasse": [
+       20,
+       28
+      ],
+      "n": 771,
+      "ig_beob_cm2_a": 9.77711,
+      "ig_vorh_cm2_a": 9.875,
+      "verhaeltnis_vorh_beob": 1.01001
+     },
+     {
+      "klasse": [
+       28,
+       36
+      ],
+      "n": 445,
+      "ig_beob_cm2_a": 7.1766,
+      "ig_vorh_cm2_a": 7.44571,
+      "verhaeltnis_vorh_beob": 1.0375
+     },
+     {
+      "klasse": [
+       36,
+       200
+      ],
+      "n": 319,
+      "ig_beob_cm2_a": 5.28752,
+      "ig_vorh_cm2_a": 4.89029,
+      "verhaeltnis_vorh_beob": 0.924874
+     }
+    ],
+    "unterstand_schicht2": {
+     "n": 5,
+     "mittel_beob": 4.52148,
+     "mittel_vorh": 5.02056,
+     "bias": 0.499074,
+     "rmse": 1.65912,
+     "r2": 0.843205,
+     "bias_prozent": 11.0378
+    },
+    "relativer_bhd_unter_0_6": {
+     "n": 14,
+     "mittel_beob": 1.66269,
+     "mittel_vorh": 3.29868,
+     "bias": 1.63599,
+     "rmse": 2.76175,
+     "r2": -1.53197,
+     "bias_prozent": 98.3943
+    },
+    "bal_ab_28": {
+     "n": 764,
+     "mittel_beob": 6.38784,
+     "mittel_vorh": 6.37872,
+     "bias": -0.00911388,
+     "rmse": 6.56405,
+     "r2": 0.1309,
+     "bias_prozent": -0.142675
+    },
+    "gueltigkeit": {
+     "bhd_cm": {
+      "min": 7.2,
+      "p01": 9.1,
+      "p50": 29.9,
+      "p99": 55.8,
+      "max": 65.0
+     },
+     "bal_m2_ha": {
+      "min": 0.0,
+      "p01": 0.0,
+      "p50": 12.0,
+      "p99": 48.0,
+      "max": 72.0
+     },
+     "g_m2_ha": {
+      "min": 4.0,
+      "p01": 12.0,
+      "p50": 40.0,
+      "p99": 72.0,
+      "max": 88.0
+     },
+     "bonitaet_m": {
+      "min": 13.8665,
+      "p01": 16.3981,
+      "p50": 28.3498,
+      "p99": 41.4841,
+      "max": 47.2668
+     },
+     "rel_bhd": {
+      "min": 0.484344,
+      "p01": 0.647462,
+      "p50": 1.1461,
+      "p99": 2.29206,
+      "max": 5.13555
+     }
+    }
+   },
+   "eiche": {
+    "form": "C",
+    "variablen": [
+     "konstante",
+     "ln_bhd",
+     "bhd2",
+     "bal",
+     "g",
+     "bonitaet",
+     "ln_rel_bhd",
+     "submontan",
+     "montan",
+     "periode_2012_2022"
+    ],
+    "b": {
+     "konstante": -1.52272,
+     "ln_bhd": 1.33383,
+     "bhd2": -5.2577e-05,
+     "bal": -0.00763527,
+     "g": -0.00893265,
+     "bonitaet": 0.0355185,
+     "ln_rel_bhd": 0.480511,
+     "submontan": 0.02464,
+     "montan": 0.0812346,
+     "periode_2012_2022": -0.085032
+    },
+    "se_klassisch": {
+     "konstante": 0.254906,
+     "ln_bhd": 0.0740034,
+     "bhd2": 1.4162e-05,
+     "bal": 0.0019094,
+     "g": 0.00117848,
+     "bonitaet": 0.00250084,
+     "ln_rel_bhd": 0.0497938,
+     "submontan": 0.0241324,
+     "montan": 0.113208,
+     "periode_2012_2022": 0.0235967
+    },
+    "se_trakt_cluster": {
+     "konstante": 0.401669,
+     "ln_bhd": 0.120729,
+     "bhd2": 1.97489e-05,
+     "bal": 0.00281647,
+     "g": 0.00233366,
+     "bonitaet": 0.00492904,
+     "ln_rel_bhd": 0.0730432,
+     "submontan": 0.0446745,
+     "montan": 0.087182,
+     "periode_2012_2022": 0.0211615
+    },
+    "verfahren": "Quasi-Poisson-PML (log-Verknüpfung, Originalskala)",
+    "dispersion": 5.40121,
+    "pseudo_r2_deviance": 0.616674,
+    "n_baeume": 1854,
+    "n_nichtpositiv_als_null": 15,
+    "vergleich_log_ols_duan": {
+     "b": {
+      "konstante": -2.23476,
+      "ln_bhd": 1.49801,
+      "bhd2": -8.33249e-05,
+      "bal": -0.00457176,
+      "g": -0.0100842,
+      "bonitaet": 0.0336368,
+      "ln_rel_bhd": 0.628161,
+      "submontan": 0.00698763,
+      "montan": 0.170569,
+      "periode_2012_2022": -0.0844385
+     },
+     "smearing_duan": 1.1781,
+     "r2_log": 0.589334,
+     "s_log": 0.625961,
+     "kreuzvalidierung": {
+      "ig_cm2_a": {
+       "n": 1854,
+       "mittel_beob": 21.3634,
+       "mittel_vorh": 22.0189,
+       "bias": 0.655496,
+       "rmse": 13.3296,
+       "r2": 0.469664,
+       "bias_prozent": 3.06831
+      },
+      "id_mm_a": {
+       "n": 1854,
+       "mittel_beob": 3.16266,
+       "mittel_vorh": 3.2112,
+       "bias": 0.0485448,
+       "rmse": 1.79311,
+       "r2": 0.199704,
+       "bias_prozent": 1.53494
+      }
+     }
+    },
+    "n_traktecken": 342,
+    "n_trakte": 244,
+    "laender": [
+     "16"
+    ],
+    "bonitaet_bezug_m": 25.1,
+    "periodenfaktor_2012_2022": 0.918483,
+    "kreuzvalidierung_trakte_10fach": {
+     "A": {
+      "ig_cm2_a": {
+       "n": 1854,
+       "mittel_beob": 21.3634,
+       "mittel_vorh": 21.2223,
+       "bias": -0.141165,
+       "rmse": 13.6519,
+       "r2": 0.443701,
+       "bias_prozent": -0.660777
+      },
+      "id_mm_a": {
+       "n": 1854,
+       "mittel_beob": 3.16266,
+       "mittel_vorh": 3.14288,
+       "bias": -0.0197814,
+       "rmse": 1.8538,
+       "r2": 0.144611,
+       "bias_prozent": -0.625468
+      }
+     },
+     "B": {
+      "ig_cm2_a": {
+       "n": 1854,
+       "mittel_beob": 21.3634,
+       "mittel_vorh": 21.2288,
+       "bias": -0.134651,
+       "rmse": 13.2044,
+       "r2": 0.479577,
+       "bias_prozent": -0.630289
+      },
+      "id_mm_a": {
+       "n": 1854,
+       "mittel_beob": 3.16266,
+       "mittel_vorh": 3.1423,
+       "bias": -0.0203623,
+       "rmse": 1.76267,
+       "r2": 0.226638,
+       "bias_prozent": -0.643835
+      }
+     },
+     "C": {
+      "ig_cm2_a": {
+       "n": 1854,
+       "mittel_beob": 21.3634,
+       "mittel_vorh": 21.1955,
+       "bias": -0.167897,
+       "rmse": 13.0699,
+       "r2": 0.490126,
+       "bias_prozent": -0.785909
+      },
+      "id_mm_a": {
+       "n": 1854,
+       "mittel_beob": 3.16266,
+       "mittel_vorh": 3.13306,
+       "bias": -0.0296014,
+       "rmse": 1.75577,
+       "r2": 0.232688,
+       "bias_prozent": -0.935965
+      }
+     },
+     "D": {
+      "ig_cm2_a": {
+       "n": 1854,
+       "mittel_beob": 21.3634,
+       "mittel_vorh": 21.2236,
+       "bias": -0.139812,
+       "rmse": 13.1926,
+       "r2": 0.480505,
+       "bias_prozent": -0.654445
+      },
+      "id_mm_a": {
+       "n": 1854,
+       "mittel_beob": 3.16266,
+       "mittel_vorh": 3.1425,
+       "bias": -0.0201602,
+       "rmse": 1.76734,
+       "r2": 0.22254,
+       "bias_prozent": -0.637446
+      }
+     }
+    },
+    "bhd_ende_cm_jahresschritte": {
+     "n": 1854,
+     "mittel_beob": 41.599,
+     "mittel_vorh": 41.5641,
+     "bias": -0.0349406,
+     "rmse": 1.80176,
+     "r2": 0.987989,
+     "bias_prozent": -0.0839938
+    },
+    "residuen_bhd_klasse": [
+     {
+      "klasse": [
+       7,
+       15
+      ],
+      "n": 89,
+      "ig_beob_cm2_a": 4.92442,
+      "ig_vorh_cm2_a": 4.32123,
+      "verhaeltnis_vorh_beob": 0.87751
+     },
+     {
+      "klasse": [
+       15,
+       25
+      ],
+      "n": 283,
+      "ig_beob_cm2_a": 9.58385,
+      "ig_vorh_cm2_a": 8.32737,
+      "verhaeltnis_vorh_beob": 0.868896
+     },
+     {
+      "klasse": [
+       25,
+       35
+      ],
+      "n": 477,
+      "ig_beob_cm2_a": 14.4368,
+      "ig_vorh_cm2_a": 13.9657,
+      "verhaeltnis_vorh_beob": 0.967368
+     },
+     {
+      "klasse": [
+       35,
+       45
+      ],
+      "n": 450,
+      "ig_beob_cm2_a": 20.7688,
+      "ig_vorh_cm2_a": 21.5541,
+      "verhaeltnis_vorh_beob": 1.03781
+     },
+     {
+      "klasse": [
+       45,
+       60
+      ],
+      "n": 376,
+      "ig_beob_cm2_a": 31.7511,
+      "ig_vorh_cm2_a": 31.6463,
+      "verhaeltnis_vorh_beob": 0.996701
+     },
+     {
+      "klasse": [
+       60,
+       200
+      ],
+      "n": 179,
+      "ig_beob_cm2_a": 46.2937,
+      "ig_vorh_cm2_a": 46.5103,
+      "verhaeltnis_vorh_beob": 1.00468
+     }
+    ],
+    "residuen_bal_klasse": [
+     {
+      "klasse": [
+       0,
+       4
+      ],
+      "n": 281,
+      "ig_beob_cm2_a": 37.1598,
+      "ig_vorh_cm2_a": 36.7969,
+      "verhaeltnis_vorh_beob": 0.990237
+     },
+     {
+      "klasse": [
+       4,
+       12
+      ],
+      "n": 528,
+      "ig_beob_cm2_a": 27.7542,
+      "ig_vorh_cm2_a": 27.3377,
+      "verhaeltnis_vorh_beob": 0.984995
+     },
+     {
+      "klasse": [
+       12,
+       20
+      ],
+      "n": 428,
+      "ig_beob_cm2_a": 17.6404,
+      "ig_vorh_cm2_a": 17.6637,
+      "verhaeltnis_vorh_beob": 1.00132
+     },
+     {
+      "klasse": [
+       20,
+       28
+      ],
+      "n": 312,
+      "ig_beob_cm2_a": 13.1294,
+      "ig_vorh_cm2_a": 13.4985,
+      "verhaeltnis_vorh_beob": 1.02811
+     },
+     {
+      "klasse": [
+       28,
+       36
+      ],
+      "n": 184,
+      "ig_beob_cm2_a": 10.6391,
+      "ig_vorh_cm2_a": 10.5961,
+      "verhaeltnis_vorh_beob": 0.995958
+     },
+     {
+      "klasse": [
+       36,
+       200
+      ],
+      "n": 121,
+      "ig_beob_cm2_a": 7.50095,
+      "ig_vorh_cm2_a": 6.86833,
+      "verhaeltnis_vorh_beob": 0.915661
+     }
+    ],
+    "unterstand_schicht2": {
+     "n": 16,
+     "mittel_beob": 5.59933,
+     "mittel_vorh": 3.52784,
+     "bias": -2.07149,
+     "rmse": 4.33109,
+     "r2": -0.0345015,
+     "bias_prozent": -36.9953
+    },
+    "relativer_bhd_unter_0_6": {
+     "n": 23,
+     "mittel_beob": 2.15438,
+     "mittel_vorh": 2.48965,
+     "bias": 0.335269,
+     "rmse": 2.67259,
+     "r2": -1.0096,
+     "bias_prozent": 15.5622
+    },
+    "bal_ab_28": {
+     "n": 305,
+     "mittel_beob": 9.39412,
+     "mittel_vorh": 9.1172,
+     "bias": -0.276916,
+     "rmse": 6.64914,
+     "r2": 0.163441,
+     "bias_prozent": -2.94776
+    },
+    "gueltigkeit": {
+     "bhd_cm": {
+      "min": 7.0,
+      "p01": 10.5,
+      "p50": 36.6,
+      "p99": 81.6,
+      "max": 119.1
+     },
+     "bal_m2_ha": {
+      "min": 0.0,
+      "p01": 0.0,
+      "p50": 12.0,
+      "p99": 44.0,
+      "max": 60.0
+     },
+     "g_m2_ha": {
+      "min": 4.0,
+      "p01": 12.0,
+      "p50": 36.0,
+      "p99": 64.0,
+      "max": 72.0
+     },
+     "bonitaet_m": {
+      "min": 9.44765,
+      "p01": 14.3254,
+      "p50": 24.9926,
+      "p99": 38.2069,
+      "max": 43.9692
+     },
+     "rel_bhd": {
+      "min": 0.440991,
+      "p01": 0.589548,
+      "p50": 1.15935,
+      "p99": 3.04445,
+      "max": 6.47665
+     }
+    }
+   },
+   "laerche": {
+    "form": "D",
+    "variablen": [
+     "konstante",
+     "ln_bhd",
+     "bhd2",
+     "bal",
+     "bal_je_ln_bhd",
+     "g",
+     "bonitaet",
+     "submontan",
+     "montan",
+     "periode_2012_2022"
+    ],
+    "b": {
+     "konstante": 0.474662,
+     "ln_bhd": 0.760284,
+     "bhd2": 0.000113095,
+     "bal": 0.0970127,
+     "bal_je_ln_bhd": -0.384386,
+     "g": -0.00701544,
+     "bonitaet": 0.0219602,
+     "submontan": 0.0922585,
+     "montan": 0.267509,
+     "periode_2012_2022": -0.227159
+    },
+    "se_klassisch": {
+     "konstante": 0.409672,
+     "ln_bhd": 0.121197,
+     "bhd2": 1.70769e-05,
+     "bal": 0.0231732,
+     "bal_je_ln_bhd": 0.081544,
+     "g": 0.00155473,
+     "bonitaet": 0.00346321,
+     "submontan": 0.0583357,
+     "montan": 0.0749098,
+     "periode_2012_2022": 0.0358306
+    },
+    "se_trakt_cluster": {
+     "konstante": 0.58741,
+     "ln_bhd": 0.175309,
+     "bhd2": 2.19621e-05,
+     "bal": 0.0317852,
+     "bal_je_ln_bhd": 0.108266,
+     "g": 0.00218922,
+     "bonitaet": 0.00442397,
+     "submontan": 0.108199,
+     "montan": 0.123443,
+     "periode_2012_2022": 0.052642
+    },
+    "verfahren": "Quasi-Poisson-PML (log-Verknüpfung, Originalskala)",
+    "dispersion": 4.96558,
+    "pseudo_r2_deviance": 0.611272,
+    "n_baeume": 780,
+    "n_nichtpositiv_als_null": 9,
+    "vergleich_log_ols_duan": {
+     "b": {
+      "konstante": -0.611507,
+      "ln_bhd": 1.0292,
+      "bhd2": 4.67873e-05,
+      "bal": 0.105302,
+      "bal_je_ln_bhd": -0.409081,
+      "g": -0.00617472,
+      "bonitaet": 0.0226469,
+      "submontan": 0.153619,
+      "montan": 0.329093,
+      "periode_2012_2022": -0.225153
+     },
+     "smearing_duan": 1.16127,
+     "r2_log": 0.557193,
+     "s_log": 0.60987,
+     "kreuzvalidierung": {
+      "ig_cm2_a": {
+       "n": 780,
+       "mittel_beob": 21.14,
+       "mittel_vorh": 21.2702,
+       "bias": 0.130166,
+       "rmse": 16.9078,
+       "r2": 0.267836,
+       "bias_prozent": 0.615735
+      },
+      "id_mm_a": {
+       "n": 780,
+       "mittel_beob": 3.44805,
+       "mittel_vorh": 3.49161,
+       "bias": 0.0435579,
+       "rmse": 1.90814,
+       "r2": 0.144102,
+       "bias_prozent": 1.26326
+      }
+     }
+    },
+    "n_traktecken": 195,
+    "n_trakte": 147,
+    "laender": [
+     "16"
+    ],
+    "bonitaet_bezug_m": 33.5,
+    "periodenfaktor_2012_2022": 0.796794,
+    "kreuzvalidierung_trakte_10fach": {
+     "A": {
+      "ig_cm2_a": {
+       "n": 780,
+       "mittel_beob": 21.14,
+       "mittel_vorh": 20.7838,
+       "bias": -0.35617,
+       "rmse": 17.3223,
+       "r2": 0.231495,
+       "bias_prozent": -1.68482
+      },
+      "id_mm_a": {
+       "n": 780,
+       "mittel_beob": 3.44805,
+       "mittel_vorh": 3.45183,
+       "bias": 0.00377542,
+       "rmse": 1.96968,
+       "r2": 0.0880074,
+       "bias_prozent": 0.109494
+      }
+     },
+     "B": {
+      "ig_cm2_a": {
+       "n": 780,
+       "mittel_beob": 21.14,
+       "mittel_vorh": 20.8386,
+       "bias": -0.301441,
+       "rmse": 17.393,
+       "r2": 0.225215,
+       "bias_prozent": -1.42593
+      },
+      "id_mm_a": {
+       "n": 780,
+       "mittel_beob": 3.44805,
+       "mittel_vorh": 3.45665,
+       "bias": 0.00859607,
+       "rmse": 1.94217,
+       "r2": 0.113305,
+       "bias_prozent": 0.249302
+      }
+     },
+     "C": {
+      "ig_cm2_a": {
+       "n": 780,
+       "mittel_beob": 21.14,
+       "mittel_vorh": 20.821,
+       "bias": -0.319001,
+       "rmse": 17.5126,
+       "r2": 0.214518,
+       "bias_prozent": -1.50899
+      },
+      "id_mm_a": {
+       "n": 780,
+       "mittel_beob": 3.44805,
+       "mittel_vorh": 3.4506,
+       "bias": 0.00254794,
+       "rmse": 1.95848,
+       "r2": 0.0983517,
+       "bias_prozent": 0.073895
+      }
+     },
+     "D": {
+      "ig_cm2_a": {
+       "n": 780,
+       "mittel_beob": 21.14,
+       "mittel_vorh": 20.8339,
+       "bias": -0.306106,
+       "rmse": 16.9087,
+       "r2": 0.267756,
+       "bias_prozent": -1.448
+      },
+      "id_mm_a": {
+       "n": 780,
+       "mittel_beob": 3.44805,
+       "mittel_vorh": 3.44368,
+       "bias": -0.00437129,
+       "rmse": 1.90443,
+       "r2": 0.147429,
+       "bias_prozent": -0.126776
+      }
+     }
+    },
+    "bhd_ende_cm_jahresschritte": {
+     "n": 780,
+     "mittel_beob": 38.0673,
+     "mittel_vorh": 38.0547,
+     "bias": -0.012593,
+     "rmse": 1.83859,
+     "r2": 0.982307,
+     "bias_prozent": -0.0330809
+    },
+    "residuen_bhd_klasse": [
+     {
+      "klasse": [
+       7,
+       15
+      ],
+      "n": 32,
+      "ig_beob_cm2_a": 6.47205,
+      "ig_vorh_cm2_a": 4.90902,
+      "verhaeltnis_vorh_beob": 0.758496
+     },
+     {
+      "klasse": [
+       15,
+       25
+      ],
+      "n": 147,
+      "ig_beob_cm2_a": 10.1088,
+      "ig_vorh_cm2_a": 9.81882,
+      "verhaeltnis_vorh_beob": 0.971313
+     },
+     {
+      "klasse": [
+       25,
+       35
+      ],
+      "n": 259,
+      "ig_beob_cm2_a": 16.7088,
+      "ig_vorh_cm2_a": 16.5897,
+      "verhaeltnis_vorh_beob": 0.992874
+     },
+     {
+      "klasse": [
+       35,
+       45
+      ],
+      "n": 200,
+      "ig_beob_cm2_a": 26.3013,
+      "ig_vorh_cm2_a": 23.8951,
+      "verhaeltnis_vorh_beob": 0.908513
+     },
+     {
+      "klasse": [
+       45,
+       60
+      ],
+      "n": 114,
+      "ig_beob_cm2_a": 31.6866,
+      "ig_vorh_cm2_a": 34.3558,
+      "verhaeltnis_vorh_beob": 1.08423
+     },
+     {
+      "klasse": [
+       60,
+       200
+      ],
+      "n": 28,
+      "ig_beob_cm2_a": 56.9991,
+      "ig_vorh_cm2_a": 63.997,
+      "verhaeltnis_vorh_beob": 1.12277
+     }
+    ],
+    "residuen_bal_klasse": [
+     {
+      "klasse": [
+       0,
+       4
+      ],
+      "n": 177,
+      "ig_beob_cm2_a": 32.0121,
+      "ig_vorh_cm2_a": 31.3577,
+      "verhaeltnis_vorh_beob": 0.979558
+     },
+     {
+      "klasse": [
+       4,
+       12
+      ],
+      "n": 252,
+      "ig_beob_cm2_a": 23.4064,
+      "ig_vorh_cm2_a": 23.3803,
+      "verhaeltnis_vorh_beob": 0.998883
+     },
+     {
+      "klasse": [
+       12,
+       20
+      ],
+      "n": 169,
+      "ig_beob_cm2_a": 16.7971,
+      "ig_vorh_cm2_a": 17.7177,
+      "verhaeltnis_vorh_beob": 1.05481
+     },
+     {
+      "klasse": [
+       20,
+       28
+      ],
+      "n": 111,
+      "ig_beob_cm2_a": 14.134,
+      "ig_vorh_cm2_a": 12.8896,
+      "verhaeltnis_vorh_beob": 0.911953
+     },
+     {
+      "klasse": [
+       28,
+       36
+      ],
+      "n": 47,
+      "ig_beob_cm2_a": 8.43037,
+      "ig_vorh_cm2_a": 8.30283,
+      "verhaeltnis_vorh_beob": 0.984872
+     },
+     {
+      "klasse": [
+       36,
+       200
+      ],
+      "n": 24,
+      "ig_beob_cm2_a": 5.03425,
+      "ig_vorh_cm2_a": 5.30282,
+      "verhaeltnis_vorh_beob": 1.05335
+     }
+    ],
+    "unterstand_schicht2": {
+     "n": 3,
+     "mittel_beob": 18.3583,
+     "mittel_vorh": 9.04255,
+     "bias": -9.31576,
+     "rmse": 13.1546,
+     "r2": -0.239407,
+     "bias_prozent": -50.7441
+    },
+    "relativer_bhd_unter_0_6": {
+     "n": 5,
+     "mittel_beob": 8.37568,
+     "mittel_vorh": 3.12137,
+     "bias": -5.25431,
+     "rmse": 11.7798,
+     "r2": -0.278945,
+     "bias_prozent": -62.7329
+    },
+    "bal_ab_28": {
+     "n": 71,
+     "mittel_beob": 7.28238,
+     "mittel_vorh": 7.28874,
+     "bias": 0.0063593,
+     "rmse": 5.06122,
+     "r2": 0.312419,
+     "bias_prozent": 0.0873245
+    },
+    "gueltigkeit": {
+     "bhd_cm": {
+      "min": 7.6,
+      "p01": 10.9,
+      "p50": 32.8,
+      "p99": 69.7,
+      "max": 120.5
+     },
+     "bal_m2_ha": {
+      "min": 0.0,
+      "p01": 0.0,
+      "p50": 8.0,
+      "p99": 44.0,
+      "max": 56.0
+     },
+     "g_m2_ha": {
+      "min": 4.0,
+      "p01": 8.0,
+      "p50": 36.0,
+      "p99": 64.0,
+      "max": 72.0
+     },
+     "bonitaet_m": {
+      "min": 19.5916,
+      "p01": 21.2564,
+      "p50": 33.033,
+      "p99": 46.5255,
+      "max": 53.833
+     },
+     "rel_bhd": {
+      "min": 0.479997,
+      "p01": 0.641617,
+      "p50": 1.24653,
+      "p99": 2.78642,
+      "max": 3.9729
+     }
+    }
+   },
+   "douglasie": {
+    "form": "B",
+    "variablen": [
+     "konstante",
+     "ln_bhd",
+     "bhd2",
+     "bal",
+     "g",
+     "bonitaet",
+     "submontan",
+     "montan",
+     "periode_2012_2022"
+    ],
+    "b": {
+     "konstante": -1.70262,
+     "ln_bhd": 1.66079,
+     "bhd2": -0.000100287,
+     "bal": -0.0142011,
+     "g": -0.00675525,
+     "bonitaet": 0.0130244,
+     "submontan": -0.0348132,
+     "montan": 0.0528712,
+     "periode_2012_2022": -0.119543
+    },
+    "se_klassisch": {
+     "konstante": 0.141213,
+     "ln_bhd": 0.0428744,
+     "bhd2": 8.61249e-06,
+     "bal": 0.000906723,
+     "g": 0.000621306,
+     "bonitaet": 0.00125528,
+     "submontan": 0.0152459,
+     "montan": 0.0270345,
+     "periode_2012_2022": 0.015069
+    },
+    "se_trakt_cluster": {
+     "konstante": 0.20795,
+     "ln_bhd": 0.0643566,
+     "bhd2": 1.55707e-05,
+     "bal": 0.0014008,
+     "g": 0.00113637,
+     "bonitaet": 0.00241564,
+     "submontan": 0.0308685,
+     "montan": 0.0380531,
+     "periode_2012_2022": 0.0211311
+    },
+    "verfahren": "Quasi-Poisson-PML (log-Verknüpfung, Originalskala)",
+    "dispersion": 5.26103,
+    "pseudo_r2_deviance": 0.740978,
+    "n_baeume": 2395,
+    "n_nichtpositiv_als_null": 14,
+    "vergleich_log_ols_duan": {
+     "b": {
+      "konstante": -3.24523,
+      "ln_bhd": 2.14888,
+      "bhd2": -0.000195252,
+      "bal": -0.0192237,
+      "g": -0.00773325,
+      "bonitaet": 0.00913446,
+      "submontan": -0.0399328,
+      "montan": 0.0899578,
+      "periode_2012_2022": -0.165214
+     },
+     "smearing_duan": 1.12978,
+     "r2_log": 0.717296,
+     "s_log": 0.559116,
+     "kreuzvalidierung": {
+      "ig_cm2_a": {
+       "n": 2395,
+       "mittel_beob": 42.9174,
+       "mittel_vorh": 45.1986,
+       "bias": 2.28122,
+       "rmse": 19.7239,
+       "r2": 0.578554,
+       "bias_prozent": 5.31538
+      },
+      "id_mm_a": {
+       "n": 2395,
+       "mittel_beob": 6.6999,
+       "mittel_vorh": 6.82646,
+       "bias": 0.126563,
+       "rmse": 2.7517,
+       "r2": 0.276604,
+       "bias_prozent": 1.88903
+      }
+     }
+    },
+    "n_traktecken": 461,
+    "n_trakte": 377,
+    "laender": [
+     "14",
+     "15",
+     "16",
+     "3",
+     "6",
+     "9"
+    ],
+    "bonitaet_bezug_m": 38.7,
+    "periodenfaktor_2012_2022": 0.887326,
+    "kreuzvalidierung_trakte_10fach": {
+     "A": {
+      "ig_cm2_a": {
+       "n": 2395,
+       "mittel_beob": 42.9174,
+       "mittel_vorh": 42.2801,
+       "bias": -0.637204,
+       "rmse": 18.6212,
+       "r2": 0.624361,
+       "bias_prozent": -1.48472
+      },
+      "id_mm_a": {
+       "n": 2395,
+       "mittel_beob": 6.6999,
+       "mittel_vorh": 6.61196,
+       "bias": -0.0879416,
+       "rmse": 2.62849,
+       "r2": 0.339935,
+       "bias_prozent": -1.31258
+      }
+     },
+     "B": {
+      "ig_cm2_a": {
+       "n": 2395,
+       "mittel_beob": 42.9174,
+       "mittel_vorh": 42.2711,
+       "bias": -0.646287,
+       "rmse": 18.1361,
+       "r2": 0.643678,
+       "bias_prozent": -1.50589
+      },
+      "id_mm_a": {
+       "n": 2395,
+       "mittel_beob": 6.6999,
+       "mittel_vorh": 6.60984,
+       "bias": -0.0900619,
+       "rmse": 2.57914,
+       "r2": 0.364486,
+       "bias_prozent": -1.34423
+      }
+     },
+     "C": {
+      "ig_cm2_a": {
+       "n": 2395,
+       "mittel_beob": 42.9174,
+       "mittel_vorh": 42.1509,
+       "bias": -0.766479,
+       "rmse": 18.5027,
+       "r2": 0.629127,
+       "bias_prozent": -1.78594
+      },
+      "id_mm_a": {
+       "n": 2395,
+       "mittel_beob": 6.6999,
+       "mittel_vorh": 6.57976,
+       "bias": -0.120146,
+       "rmse": 2.5895,
+       "r2": 0.359373,
+       "bias_prozent": -1.79325
+      }
+     },
+     "D": {
+      "ig_cm2_a": {
+       "n": 2395,
+       "mittel_beob": 42.9174,
+       "mittel_vorh": 42.3569,
+       "bias": -0.56046,
+       "rmse": 18.1065,
+       "r2": 0.644841,
+       "bias_prozent": -1.3059
+      },
+      "id_mm_a": {
+       "n": 2395,
+       "mittel_beob": 6.6999,
+       "mittel_vorh": 6.61521,
+       "bias": -0.0846941,
+       "rmse": 2.54875,
+       "r2": 0.379375,
+       "bias_prozent": -1.26411
+      }
+     }
+    },
+    "bhd_ende_cm_jahresschritte": {
+     "n": 2395,
+     "mittel_beob": 41.1629,
+     "mittel_vorh": 41.0746,
+     "bias": -0.0883007,
+     "rmse": 2.58515,
+     "r2": 0.978448,
+     "bias_prozent": -0.214515
+    },
+    "residuen_bhd_klasse": [
+     {
+      "klasse": [
+       7,
+       15
+      ],
+      "n": 232,
+      "ig_beob_cm2_a": 9.37216,
+      "ig_vorh_cm2_a": 8.79665,
+      "verhaeltnis_vorh_beob": 0.938594
+     },
+     {
+      "klasse": [
+       15,
+       25
+      ],
+      "n": 531,
+      "ig_beob_cm2_a": 22.2707,
+      "ig_vorh_cm2_a": 20.0037,
+      "verhaeltnis_vorh_beob": 0.898207
+     },
+     {
+      "klasse": [
+       25,
+       35
+      ],
+      "n": 619,
+      "ig_beob_cm2_a": 38.6845,
+      "ig_vorh_cm2_a": 36.2639,
+      "verhaeltnis_vorh_beob": 0.937427
+     },
+     {
+      "klasse": [
+       35,
+       45
+      ],
+      "n": 462,
+      "ig_beob_cm2_a": 51.4016,
+      "ig_vorh_cm2_a": 51.6548,
+      "verhaeltnis_vorh_beob": 1.00493
+     },
+     {
+      "klasse": [
+       45,
+       60
+      ],
+      "n": 358,
+      "ig_beob_cm2_a": 66.732,
+      "ig_vorh_cm2_a": 68.4857,
+      "verhaeltnis_vorh_beob": 1.02628
+     },
+     {
+      "klasse": [
+       60,
+       200
+      ],
+      "n": 193,
+      "ig_beob_cm2_a": 89.1383,
+      "ig_vorh_cm2_a": 91.991,
+      "verhaeltnis_vorh_beob": 1.032
+     }
+    ],
+    "residuen_bal_klasse": [
+     {
+      "klasse": [
+       0,
+       4
+      ],
+      "n": 438,
+      "ig_beob_cm2_a": 68.2461,
+      "ig_vorh_cm2_a": 67.2578,
+      "verhaeltnis_vorh_beob": 0.985518
+     },
+     {
+      "klasse": [
+       4,
+       12
+      ],
+      "n": 714,
+      "ig_beob_cm2_a": 50.2776,
+      "ig_vorh_cm2_a": 50.0592,
+      "verhaeltnis_vorh_beob": 0.995656
+     },
+     {
+      "klasse": [
+       12,
+       20
+      ],
+      "n": 546,
+      "ig_beob_cm2_a": 38.6263,
+      "ig_vorh_cm2_a": 36.9846,
+      "verhaeltnis_vorh_beob": 0.957496
+     },
+     {
+      "klasse": [
+       20,
+       28
+      ],
+      "n": 342,
+      "ig_beob_cm2_a": 28.0286,
+      "ig_vorh_cm2_a": 27.8203,
+      "verhaeltnis_vorh_beob": 0.992566
+     },
+     {
+      "klasse": [
+       28,
+       36
+      ],
+      "n": 205,
+      "ig_beob_cm2_a": 20.5536,
+      "ig_vorh_cm2_a": 20.5211,
+      "verhaeltnis_vorh_beob": 0.99842
+     },
+     {
+      "klasse": [
+       36,
+       200
+      ],
+      "n": 150,
+      "ig_beob_cm2_a": 14.0519,
+      "ig_vorh_cm2_a": 14.2049,
+      "verhaeltnis_vorh_beob": 1.01089
+     }
+    ],
+    "unterstand_schicht2": {
+     "n": 72,
+     "mittel_beob": 9.62469,
+     "mittel_vorh": 7.96962,
+     "bias": -1.65508,
+     "rmse": 8.20718,
+     "r2": 0.397139,
+     "bias_prozent": -17.1961
+    },
+    "relativer_bhd_unter_0_6": {
+     "n": 45,
+     "mittel_beob": 5.48083,
+     "mittel_vorh": 6.52803,
+     "bias": 1.0472,
+     "rmse": 6.68421,
+     "r2": 0.0475717,
+     "bias_prozent": 19.1067
+    },
+    "bal_ab_28": {
+     "n": 355,
+     "mittel_beob": 17.8064,
+     "mittel_vorh": 17.8523,
+     "bias": 0.0458832,
+     "rmse": 10.2129,
+     "r2": 0.594288,
+     "bias_prozent": 0.257678
+    },
+    "gueltigkeit": {
+     "bhd_cm": {
+      "min": 7.2,
+      "p01": 8.8,
+      "p50": 31.9,
+      "p99": 83.2,
+      "max": 102.9
+     },
+     "bal_m2_ha": {
+      "min": 0.0,
+      "p01": 0.0,
+      "p50": 12.0,
+      "p99": 48.0,
+      "max": 80.0
+     },
+     "g_m2_ha": {
+      "min": 4.0,
+      "p01": 8.0,
+      "p50": 36.0,
+      "p99": 76.0,
+      "max": 88.0
+     },
+     "bonitaet_m": {
+      "min": 12.6779,
+      "p01": 28.2131,
+      "p50": 43.4207,
+      "p99": 54.133,
+      "max": 54.3237
+     },
+     "rel_bhd": {
+      "min": 0.373555,
+      "p01": 0.529895,
+      "p50": 1.17815,
+      "p99": 3.01618,
+      "max": 5.89519
+     }
+    },
+    "nur_thueringer_baeume": {
+     "n": 86,
+     "mittel_beob": 37.2808,
+     "mittel_vorh": 36.7305,
+     "bias": -0.550292,
+     "rmse": 18.6622,
+     "r2": 0.538941,
+     "bias_prozent": -1.47607
+    }
+   },
+   "tanne": {
+    "form": "B",
+    "variablen": [
+     "konstante",
+     "ln_bhd",
+     "bhd2",
+     "bal",
+     "g",
+     "bonitaet",
+     "submontan",
+     "montan",
+     "periode_2012_2022"
+    ],
+    "b": {
+     "konstante": -0.737353,
+     "ln_bhd": 1.32843,
+     "bhd2": -3.11297e-05,
+     "bal": -0.00676028,
+     "g": -0.00752182,
+     "bonitaet": 0.0248338,
+     "submontan": -0.120789,
+     "montan": -0.329674,
+     "periode_2012_2022": -0.0390405
+    },
+    "se_klassisch": {
+     "konstante": 0.233737,
+     "ln_bhd": 0.0673424,
+     "bhd2": 1.12099e-05,
+     "bal": 0.0011033,
+     "g": 0.000728917,
+     "bonitaet": 0.00192288,
+     "submontan": 0.047372,
+     "montan": 0.049011,
+     "periode_2012_2022": 0.0210485
+    },
+    "se_trakt_cluster": {
+     "konstante": 0.295789,
+     "ln_bhd": 0.0875635,
+     "bhd2": 1.63185e-05,
+     "bal": 0.00164045,
+     "g": 0.00139185,
+     "bonitaet": 0.00358711,
+     "submontan": 0.0701849,
+     "montan": 0.0719964,
+     "periode_2012_2022": 0.0202829
+    },
+    "verfahren": "Quasi-Poisson-PML (log-Verknüpfung, Originalskala)",
+    "dispersion": 10.2673,
+    "pseudo_r2_deviance": 0.544338,
+    "n_baeume": 2552,
+    "n_nichtpositiv_als_null": 24,
+    "vergleich_log_ols_duan": {
+     "b": {
+      "konstante": -1.9058,
+      "ln_bhd": 1.63529,
+      "bhd2": -6.5191e-05,
+      "bal": -0.00806829,
+      "g": -0.00937915,
+      "bonitaet": 0.0310701,
+      "submontan": -0.0893733,
+      "montan": -0.379072,
+      "periode_2012_2022": 0.00621551
+     },
+     "smearing_duan": 1.22637,
+     "r2_log": 0.557916,
+     "s_log": 0.719594,
+     "kreuzvalidierung": {
+      "ig_cm2_a": {
+       "n": 2552,
+       "mittel_beob": 37.3909,
+       "mittel_vorh": 39.4256,
+       "bias": 2.03474,
+       "rmse": 24.0987,
+       "r2": 0.337539,
+       "bias_prozent": 5.44181
+      },
+      "id_mm_a": {
+       "n": 2552,
+       "mittel_beob": 4.94909,
+       "mittel_vorh": 5.07336,
+       "bias": 0.124269,
+       "rmse": 2.89295,
+       "r2": 0.210821,
+       "bias_prozent": 2.51094
+      }
+     }
+    },
+    "n_traktecken": 650,
+    "n_trakte": 424,
+    "laender": [
+     "14",
+     "15",
+     "16",
+     "3",
+     "6",
+     "9"
+    ],
+    "bonitaet_bezug_m": 29.5,
+    "periodenfaktor_2012_2022": 0.961712,
+    "kreuzvalidierung_trakte_10fach": {
+     "A": {
+      "ig_cm2_a": {
+       "n": 2552,
+       "mittel_beob": 37.3909,
+       "mittel_vorh": 37.0519,
+       "bias": -0.338939,
+       "rmse": 23.2205,
+       "r2": 0.384944,
+       "bias_prozent": -0.906474
+      },
+      "id_mm_a": {
+       "n": 2552,
+       "mittel_beob": 4.94909,
+       "mittel_vorh": 4.90832,
+       "bias": -0.0407764,
+       "rmse": 2.90001,
+       "r2": 0.206966,
+       "bias_prozent": -0.823918
+      }
+     },
+     "B": {
+      "ig_cm2_a": {
+       "n": 2552,
+       "mittel_beob": 37.3909,
+       "mittel_vorh": 37.0453,
+       "bias": -0.345515,
+       "rmse": 22.6113,
+       "r2": 0.416793,
+       "bias_prozent": -0.924061
+      },
+      "id_mm_a": {
+       "n": 2552,
+       "mittel_beob": 4.94909,
+       "mittel_vorh": 4.90936,
+       "bias": -0.0397349,
+       "rmse": 2.77129,
+       "r2": 0.275802,
+       "bias_prozent": -0.802872
+      }
+     },
+     "C": {
+      "ig_cm2_a": {
+       "n": 2552,
+       "mittel_beob": 37.3909,
+       "mittel_vorh": 36.9989,
+       "bias": -0.391963,
+       "rmse": 22.7111,
+       "r2": 0.411634,
+       "bias_prozent": -1.04829
+      },
+      "id_mm_a": {
+       "n": 2552,
+       "mittel_beob": 4.94909,
+       "mittel_vorh": 4.89572,
+       "bias": -0.0533732,
+       "rmse": 2.77363,
+       "r2": 0.274577,
+       "bias_prozent": -1.07844
+      }
+     },
+     "D": {
+      "ig_cm2_a": {
+       "n": 2552,
+       "mittel_beob": 37.3909,
+       "mittel_vorh": 37.0688,
+       "bias": -0.322111,
+       "rmse": 22.5806,
+       "r2": 0.418375,
+       "bias_prozent": -0.86147
+      },
+      "id_mm_a": {
+       "n": 2552,
+       "mittel_beob": 4.94909,
+       "mittel_vorh": 4.90498,
+       "bias": -0.0441171,
+       "rmse": 2.73586,
+       "r2": 0.294202,
+       "bias_prozent": -0.891418
+      }
+     }
+    },
+    "bhd_ende_cm_jahresschritte": {
+     "n": 2552,
+     "mittel_beob": 48.306,
+     "mittel_vorh": 48.2784,
+     "bias": -0.0275845,
+     "rmse": 2.76218,
+     "r2": 0.977944,
+     "bias_prozent": -0.0571037
+    },
+    "residuen_bhd_klasse": [
+     {
+      "klasse": [
+       7,
+       15
+      ],
+      "n": 132,
+      "ig_beob_cm2_a": 8.98734,
+      "ig_vorh_cm2_a": 7.70525,
+      "verhaeltnis_vorh_beob": 0.857345
+     },
+     {
+      "klasse": [
+       15,
+       25
+      ],
+      "n": 288,
+      "ig_beob_cm2_a": 16.8333,
+      "ig_vorh_cm2_a": 14.9692,
+      "verhaeltnis_vorh_beob": 0.889264
+     },
+     {
+      "klasse": [
+       25,
+       35
+      ],
+      "n": 429,
+      "ig_beob_cm2_a": 26.2731,
+      "ig_vorh_cm2_a": 23.605,
+      "verhaeltnis_vorh_beob": 0.898447
+     },
+     {
+      "klasse": [
+       35,
+       45
+      ],
+      "n": 557,
+      "ig_beob_cm2_a": 34.0905,
+      "ig_vorh_cm2_a": 33.1097,
+      "verhaeltnis_vorh_beob": 0.971229
+     },
+     {
+      "klasse": [
+       45,
+       60
+      ],
+      "n": 701,
+      "ig_beob_cm2_a": 44.3144,
+      "ig_vorh_cm2_a": 45.3664,
+      "verhaeltnis_vorh_beob": 1.02374
+     },
+     {
+      "klasse": [
+       60,
+       200
+      ],
+      "n": 445,
+      "ig_beob_cm2_a": 63.0634,
+      "ig_vorh_cm2_a": 65.1672,
+      "verhaeltnis_vorh_beob": 1.03336
+     }
+    ],
+    "residuen_bal_klasse": [
+     {
+      "klasse": [
+       0,
+       4
+      ],
+      "n": 392,
+      "ig_beob_cm2_a": 62.1682,
+      "ig_vorh_cm2_a": 61.0911,
+      "verhaeltnis_vorh_beob": 0.982675
+     },
+     {
+      "klasse": [
+       4,
+       12
+      ],
+      "n": 598,
+      "ig_beob_cm2_a": 46.9195,
+      "ig_vorh_cm2_a": 48.1214,
+      "verhaeltnis_vorh_beob": 1.02562
+     },
+     {
+      "klasse": [
+       12,
+       20
+      ],
+      "n": 449,
+      "ig_beob_cm2_a": 38.3257,
+      "ig_vorh_cm2_a": 37.3919,
+      "verhaeltnis_vorh_beob": 0.975637
+     },
+     {
+      "klasse": [
+       20,
+       28
+      ],
+      "n": 367,
+      "ig_beob_cm2_a": 30.8804,
+      "ig_vorh_cm2_a": 29.4835,
+      "verhaeltnis_vorh_beob": 0.954763
+     },
+     {
+      "klasse": [
+       28,
+       36
+      ],
+      "n": 279,
+      "ig_beob_cm2_a": 24.7006,
+      "ig_vorh_cm2_a": 23.872,
+      "verhaeltnis_vorh_beob": 0.966457
+     },
+     {
+      "klasse": [
+       36,
+       200
+      ],
+      "n": 467,
+      "ig_beob_cm2_a": 16.1905,
+      "ig_vorh_cm2_a": 16.497,
+      "verhaeltnis_vorh_beob": 1.01893
+     }
+    ],
+    "unterstand_schicht2": {
+     "n": 104,
+     "mittel_beob": 7.32571,
+     "mittel_vorh": 8.32209,
+     "bias": 0.996384,
+     "rmse": 7.53946,
+     "r2": 0.377255,
+     "bias_prozent": 13.6012
+    },
+    "relativer_bhd_unter_0_6": {
+     "n": 123,
+     "mittel_beob": 6.22229,
+     "mittel_vorh": 7.74331,
+     "bias": 1.52101,
+     "rmse": 7.96065,
+     "r2": 0.22629,
+     "bias_prozent": 24.4446
+    },
+    "bal_ab_28": {
+     "n": 746,
+     "mittel_beob": 19.3732,
+     "mittel_vorh": 19.2552,
+     "bias": -0.11797,
+     "rmse": 12.9909,
+     "r2": 0.405234,
+     "bias_prozent": -0.608935
+    },
+    "gueltigkeit": {
+     "bhd_cm": {
+      "min": 7.0,
+      "p01": 8.6,
+      "p50": 42.5,
+      "p99": 88.2,
+      "max": 111.2
+     },
+     "bal_m2_ha": {
+      "min": 0.0,
+      "p01": 0.0,
+      "p50": 16.0,
+      "p99": 68.0,
+      "max": 84.0
+     },
+     "g_m2_ha": {
+      "min": 4.0,
+      "p01": 8.0,
+      "p50": 44.0,
+      "p99": 88.0,
+      "max": 100.0
+     },
+     "bonitaet_m": {
+      "min": 9.94683,
+      "p01": 14.533,
+      "p50": 30.6451,
+      "p99": 49.5827,
+      "max": 53.462
+     },
+     "rel_bhd": {
+      "min": 0.278069,
+      "p01": 0.448732,
+      "p50": 1.21256,
+      "p99": 3.68772,
+      "max": 5.96795
+     }
+    },
+    "nur_thueringer_baeume": {
+     "n": 20,
+     "mittel_beob": 38.3223,
+     "mittel_vorh": 43.3438,
+     "bias": 5.02151,
+     "rmse": 20.3077,
+     "r2": 0.55985,
+     "bias_prozent": 13.1034
+    }
+   },
+   "alh": {
+    "form": "B",
+    "variablen": [
+     "konstante",
+     "ln_bhd",
+     "bhd2",
+     "bal",
+     "g",
+     "bonitaet",
+     "submontan",
+     "montan",
+     "periode_2012_2022"
+    ],
+    "b": {
+     "konstante": -2.74085,
+     "ln_bhd": 1.71776,
+     "bhd2": -0.000101981,
+     "bal": -0.00614632,
+     "g": -0.00591057,
+     "bonitaet": 0.0199721,
+     "submontan": 0.0865679,
+     "montan": 0.172909,
+     "periode_2012_2022": -0.19645
+    },
+    "se_klassisch": {
+     "konstante": 0.252387,
+     "ln_bhd": 0.077754,
+     "bhd2": 2.10401e-05,
+     "bal": 0.00184186,
+     "g": 0.00134339,
+     "bonitaet": 0.00219838,
+     "submontan": 0.0335877,
+     "montan": 0.057068,
+     "periode_2012_2022": 0.0283578
+    },
+    "se_trakt_cluster": {
+     "konstante": 0.355058,
+     "ln_bhd": 0.112815,
+     "bhd2": 3.55172e-05,
+     "bal": 0.003098,
+     "g": 0.00248951,
+     "bonitaet": 0.00379877,
+     "submontan": 0.0522347,
+     "montan": 0.0934822,
+     "periode_2012_2022": 0.0290245
+    },
+    "verfahren": "Quasi-Poisson-PML (log-Verknüpfung, Originalskala)",
+    "dispersion": 5.64288,
+    "pseudo_r2_deviance": 0.578123,
+    "n_baeume": 1718,
+    "n_nichtpositiv_als_null": 47,
+    "vergleich_log_ols_duan": {
+     "b": {
+      "konstante": -3.21884,
+      "ln_bhd": 1.79878,
+      "bhd2": -0.000104882,
+      "bal": -0.00580759,
+      "g": -0.00646881,
+      "bonitaet": 0.0270833,
+      "submontan": 0.126714,
+      "montan": 0.218305,
+      "periode_2012_2022": -0.185469
+     },
+     "smearing_duan": 1.24979,
+     "r2_log": 0.564474,
+     "s_log": 0.741122,
+     "kreuzvalidierung": {
+      "ig_cm2_a": {
+       "n": 1718,
+       "mittel_beob": 16.6444,
+       "mittel_vorh": 17.6557,
+       "bias": 1.01126,
+       "rmse": 11.8637,
+       "r2": 0.435016,
+       "bias_prozent": 6.07567
+      },
+      "id_mm_a": {
+       "n": 1718,
+       "mittel_beob": 3.00762,
+       "mittel_vorh": 3.14111,
+       "bias": 0.133485,
+       "rmse": 1.94491,
+       "r2": 0.129926,
+       "bias_prozent": 4.43822
+      }
+     }
+    },
+    "n_traktecken": 409,
+    "n_trakte": 266,
+    "laender": [
+     "16"
+    ],
+    "bonitaet_bezug_m": 28.6,
+    "periodenfaktor_2012_2022": 0.821642,
+    "kreuzvalidierung_trakte_10fach": {
+     "A": {
+      "ig_cm2_a": {
+       "n": 1718,
+       "mittel_beob": 16.6444,
+       "mittel_vorh": 16.557,
+       "bias": -0.0874615,
+       "rmse": 11.7995,
+       "r2": 0.441109,
+       "bias_prozent": -0.52547
+      },
+      "id_mm_a": {
+       "n": 1718,
+       "mittel_beob": 3.00762,
+       "mittel_vorh": 2.98479,
+       "bias": -0.0228293,
+       "rmse": 1.95062,
+       "r2": 0.124813,
+       "bias_prozent": -0.759046
+      }
+     },
+     "B": {
+      "ig_cm2_a": {
+       "n": 1718,
+       "mittel_beob": 16.6444,
+       "mittel_vorh": 16.5585,
+       "bias": -0.0859319,
+       "rmse": 11.598,
+       "r2": 0.460034,
+       "bias_prozent": -0.516281
+      },
+      "id_mm_a": {
+       "n": 1718,
+       "mittel_beob": 3.00762,
+       "mittel_vorh": 2.98204,
+       "bias": -0.0255813,
+       "rmse": 1.90936,
+       "r2": 0.16144,
+       "bias_prozent": -0.850549
+      }
+     },
+     "C": {
+      "ig_cm2_a": {
+       "n": 1718,
+       "mittel_beob": 16.6444,
+       "mittel_vorh": 16.5643,
+       "bias": -0.0801204,
+       "rmse": 11.7575,
+       "r2": 0.445083,
+       "bias_prozent": -0.481365
+      },
+      "id_mm_a": {
+       "n": 1718,
+       "mittel_beob": 3.00762,
+       "mittel_vorh": 2.98015,
+       "bias": -0.0274682,
+       "rmse": 1.91889,
+       "r2": 0.15305,
+       "bias_prozent": -0.913288
+      }
+     },
+     "D": {
+      "ig_cm2_a": {
+       "n": 1718,
+       "mittel_beob": 16.6444,
+       "mittel_vorh": 16.5623,
+       "bias": -0.0821146,
+       "rmse": 11.6008,
+       "r2": 0.459771,
+       "bias_prozent": -0.493346
+      },
+      "id_mm_a": {
+       "n": 1718,
+       "mittel_beob": 3.00762,
+       "mittel_vorh": 2.98291,
+       "bias": -0.0247088,
+       "rmse": 1.91085,
+       "r2": 0.16013,
+       "bias_prozent": -0.821538
+      }
+     }
+    },
+    "bhd_ende_cm_jahresschritte": {
+     "n": 1718,
+     "mittel_beob": 33.57,
+     "mittel_vorh": 33.5475,
+     "bias": -0.0224747,
+     "rmse": 1.96397,
+     "r2": 0.983664,
+     "bias_prozent": -0.0669488
+    },
+    "residuen_bhd_klasse": [
+     {
+      "klasse": [
+       7,
+       15
+      ],
+      "n": 241,
+      "ig_beob_cm2_a": 4.81238,
+      "ig_vorh_cm2_a": 3.62059,
+      "verhaeltnis_vorh_beob": 0.75235
+     },
+     {
+      "klasse": [
+       15,
+       25
+      ],
+      "n": 474,
+      "ig_beob_cm2_a": 9.26561,
+      "ig_vorh_cm2_a": 8.75624,
+      "verhaeltnis_vorh_beob": 0.945026
+     },
+     {
+      "klasse": [
+       25,
+       35
+      ],
+      "n": 415,
+      "ig_beob_cm2_a": 15.5783,
+      "ig_vorh_cm2_a": 15.7666,
+      "verhaeltnis_vorh_beob": 1.01209
+     },
+     {
+      "klasse": [
+       35,
+       45
+      ],
+      "n": 316,
+      "ig_beob_cm2_a": 22.7994,
+      "ig_vorh_cm2_a": 22.8559,
+      "verhaeltnis_vorh_beob": 1.00248
+     },
+     {
+      "klasse": [
+       45,
+       60
+      ],
+      "n": 197,
+      "ig_beob_cm2_a": 31.5221,
+      "ig_vorh_cm2_a": 32.4604,
+      "verhaeltnis_vorh_beob": 1.02977
+     },
+     {
+      "klasse": [
+       60,
+       200
+      ],
+      "n": 75,
+      "ig_beob_cm2_a": 42.1864,
+      "ig_vorh_cm2_a": 43.5281,
+      "verhaeltnis_vorh_beob": 1.0318
+     }
+    ],
+    "residuen_bal_klasse": [
+     {
+      "klasse": [
+       0,
+       4
+      ],
+      "n": 192,
+      "ig_beob_cm2_a": 31.0624,
+      "ig_vorh_cm2_a": 29.6388,
+      "verhaeltnis_vorh_beob": 0.95417
+     },
+     {
+      "klasse": [
+       4,
+       12
+      ],
+      "n": 407,
+      "ig_beob_cm2_a": 21.8189,
+      "ig_vorh_cm2_a": 22.1176,
+      "verhaeltnis_vorh_beob": 1.01369
+     },
+     {
+      "klasse": [
+       12,
+       20
+      ],
+      "n": 417,
+      "ig_beob_cm2_a": 16.2819,
+      "ig_vorh_cm2_a": 16.3309,
+      "verhaeltnis_vorh_beob": 1.00301
+     },
+     {
+      "klasse": [
+       20,
+       28
+      ],
+      "n": 325,
+      "ig_beob_cm2_a": 12.4343,
+      "ig_vorh_cm2_a": 12.2006,
+      "verhaeltnis_vorh_beob": 0.981205
+     },
+     {
+      "klasse": [
+       28,
+       36
+      ],
+      "n": 219,
+      "ig_beob_cm2_a": 8.4796,
+      "ig_vorh_cm2_a": 9.43293,
+      "verhaeltnis_vorh_beob": 1.11243
+     },
+     {
+      "klasse": [
+       36,
+       200
+      ],
+      "n": 158,
+      "ig_beob_cm2_a": 6.72847,
+      "ig_vorh_cm2_a": 5.78762,
+      "verhaeltnis_vorh_beob": 0.86017
+     }
+    ],
+    "unterstand_schicht2": {
+     "n": 53,
+     "mittel_beob": 6.07125,
+     "mittel_vorh": 3.50413,
+     "bias": -2.56712,
+     "rmse": 6.4327,
+     "r2": 0.216407,
+     "bias_prozent": -42.2832
+    },
+    "relativer_bhd_unter_0_6": {
+     "n": 115,
+     "mittel_beob": 4.92436,
+     "mittel_vorh": 3.68416,
+     "bias": -1.2402,
+     "rmse": 4.99548,
+     "r2": 0.162317,
+     "bias_prozent": -25.1849
+    },
+    "bal_ab_28": {
+     "n": 377,
+     "mittel_beob": 7.7457,
+     "mittel_vorh": 7.90519,
+     "bias": 0.159486,
+     "rmse": 7.3515,
+     "r2": 0.139796,
+     "bias_prozent": 2.05903
+    },
+    "gueltigkeit": {
+     "bhd_cm": {
+      "min": 7.2,
+      "p01": 8.0,
+      "p50": 28.2,
+      "p99": 72.0,
+      "max": 91.0
+     },
+     "bal_m2_ha": {
+      "min": 0.0,
+      "p01": 0.0,
+      "p50": 16.0,
+      "p99": 52.0,
+      "max": 76.0
+     },
+     "g_m2_ha": {
+      "min": 4.0,
+      "p01": 8.0,
+      "p50": 32.0,
+      "p99": 72.0,
+      "max": 88.0
+     },
+     "bonitaet_m": {
+      "min": 11.8856,
+      "p01": 14.3906,
+      "p50": 28.0051,
+      "p99": 48.4044,
+      "max": 53.6731
+     },
+     "rel_bhd": {
+      "min": 0.346288,
+      "p01": 0.45622,
+      "p50": 1.03458,
+      "p99": 2.80882,
+      "max": 4.79909
+     }
+    }
+   },
+   "aln": {
+    "form": "D",
+    "variablen": [
+     "konstante",
+     "ln_bhd",
+     "bhd2",
+     "bal",
+     "bal_je_ln_bhd",
+     "g",
+     "bonitaet",
+     "submontan",
+     "montan",
+     "periode_2012_2022"
+    ],
+    "b": {
+     "konstante": -0.478137,
+     "ln_bhd": 1.12373,
+     "bhd2": 2.70416e-05,
+     "bal": 0.0569683,
+     "bal_je_ln_bhd": -0.203069,
+     "g": -0.0182902,
+     "bonitaet": 0.0324453,
+     "submontan": 0.0106222,
+     "montan": -0.0907718,
+     "periode_2012_2022": -0.234128
+    },
+    "se_klassisch": {
+     "konstante": 0.463648,
+     "ln_bhd": 0.143388,
+     "bhd2": 2.66053e-05,
+     "bal": 0.0203657,
+     "bal_je_ln_bhd": 0.0701732,
+     "g": 0.0027809,
+     "bonitaet": 0.00372838,
+     "submontan": 0.0679332,
+     "montan": 0.0975555,
+     "periode_2012_2022": 0.0552972
+    },
+    "se_trakt_cluster": {
+     "konstante": 0.531803,
+     "ln_bhd": 0.189982,
+     "bhd2": 3.36408e-05,
+     "bal": 0.0237924,
+     "bal_je_ln_bhd": 0.0807482,
+     "g": 0.00503816,
+     "bonitaet": 0.00674142,
+     "submontan": 0.123821,
+     "montan": 0.199051,
+     "periode_2012_2022": 0.0969301
+    },
+    "verfahren": "Quasi-Poisson-PML (log-Verknüpfung, Originalskala)",
+    "dispersion": 8.75645,
+    "pseudo_r2_deviance": 0.567039,
+    "n_baeume": 847,
+    "n_nichtpositiv_als_null": 44,
+    "vergleich_log_ols_duan": {
+     "b": {
+      "konstante": -0.77933,
+      "ln_bhd": 1.087,
+      "bhd2": 1.86686e-05,
+      "bal": 0.059322,
+      "bal_je_ln_bhd": -0.218267,
+      "g": -0.0125992,
+      "bonitaet": 0.0276303,
+      "submontan": -0.0175032,
+      "montan": -0.122196,
+      "periode_2012_2022": -0.14981
+     },
+     "smearing_duan": 1.40286,
+     "r2_log": 0.441056,
+     "s_log": 0.921112,
+     "kreuzvalidierung": {
+      "ig_cm2_a": {
+       "n": 847,
+       "mittel_beob": 14.2606,
+       "mittel_vorh": 14.0609,
+       "bias": -0.199647,
+       "rmse": 18.0627,
+       "r2": 0.253569,
+       "bias_prozent": -1.39999
+      },
+      "id_mm_a": {
+       "n": 847,
+       "mittel_beob": 2.94111,
+       "mittel_vorh": 3.05453,
+       "bias": 0.113416,
+       "rmse": 2.62869,
+       "r2": 0.132589,
+       "bias_prozent": 3.85624
+      }
+     }
+    },
+    "n_traktecken": 286,
+    "n_trakte": 240,
+    "laender": [
+     "16"
+    ],
+    "bonitaet_bezug_m": 29.0,
+    "periodenfaktor_2012_2022": 0.791261,
+    "kreuzvalidierung_trakte_10fach": {
+     "A": {
+      "ig_cm2_a": {
+       "n": 847,
+       "mittel_beob": 14.2606,
+       "mittel_vorh": 13.383,
+       "bias": -0.877609,
+       "rmse": 19.4482,
+       "r2": 0.134668,
+       "bias_prozent": -6.15409
+      },
+      "id_mm_a": {
+       "n": 847,
+       "mittel_beob": 2.94111,
+       "mittel_vorh": 2.90902,
+       "bias": -0.0320892,
+       "rmse": 2.80042,
+       "r2": 0.015553,
+       "bias_prozent": -1.09106
+      }
+     },
+     "B": {
+      "ig_cm2_a": {
+       "n": 847,
+       "mittel_beob": 14.2606,
+       "mittel_vorh": 13.5833,
+       "bias": -0.677288,
+       "rmse": 16.883,
+       "r2": 0.347887,
+       "bias_prozent": -4.74938
+      },
+      "id_mm_a": {
+       "n": 847,
+       "mittel_beob": 2.94111,
+       "mittel_vorh": 2.90969,
+       "bias": -0.0314214,
+       "rmse": 2.59157,
+       "r2": 0.156916,
+       "bias_prozent": -1.06835
+      }
+     },
+     "C": {
+      "ig_cm2_a": {
+       "n": 847,
+       "mittel_beob": 14.2606,
+       "mittel_vorh": 13.312,
+       "bias": -0.948614,
+       "rmse": 18.2836,
+       "r2": 0.2352,
+       "bias_prozent": -6.652
+      },
+      "id_mm_a": {
+       "n": 847,
+       "mittel_beob": 2.94111,
+       "mittel_vorh": 2.88211,
+       "bias": -0.0590028,
+       "rmse": 2.65575,
+       "r2": 0.114641,
+       "bias_prozent": -2.00614
+      }
+     },
+     "D": {
+      "ig_cm2_a": {
+       "n": 847,
+       "mittel_beob": 14.2606,
+       "mittel_vorh": 13.6403,
+       "bias": -0.620278,
+       "rmse": 16.5534,
+       "r2": 0.373098,
+       "bias_prozent": -4.3496
+      },
+      "id_mm_a": {
+       "n": 847,
+       "mittel_beob": 2.94111,
+       "mittel_vorh": 2.9134,
+       "bias": -0.0277087,
+       "rmse": 2.56839,
+       "r2": 0.171927,
+       "bias_prozent": -0.942116
+      }
+     }
+    },
+    "bhd_ende_cm_jahresschritte": {
+     "n": 847,
+     "mittel_beob": 29.1453,
+     "mittel_vorh": 29.1544,
+     "bias": 0.00910147,
+     "rmse": 2.52811,
+     "r2": 0.971088,
+     "bias_prozent": 0.0312279
+    },
+    "residuen_bhd_klasse": [
+     {
+      "klasse": [
+       7,
+       15
+      ],
+      "n": 180,
+      "ig_beob_cm2_a": 5.38502,
+      "ig_vorh_cm2_a": 5.12412,
+      "verhaeltnis_vorh_beob": 0.951551
+     },
+     {
+      "klasse": [
+       15,
+       25
+      ],
+      "n": 286,
+      "ig_beob_cm2_a": 11.2978,
+      "ig_vorh_cm2_a": 9.41094,
+      "verhaeltnis_vorh_beob": 0.832988
+     },
+     {
+      "klasse": [
+       25,
+       35
+      ],
+      "n": 214,
+      "ig_beob_cm2_a": 14.0588,
+      "ig_vorh_cm2_a": 14.9367,
+      "verhaeltnis_vorh_beob": 1.06244
+     },
+     {
+      "klasse": [
+       35,
+       45
+      ],
+      "n": 102,
+      "ig_beob_cm2_a": 19.7786,
+      "ig_vorh_cm2_a": 20.4646,
+      "verhaeltnis_vorh_beob": 1.03469
+     },
+     {
+      "klasse": [
+       45,
+       60
+      ],
+      "n": 40,
+      "ig_beob_cm2_a": 19.6768,
+      "ig_vorh_cm2_a": 29.6851,
+      "verhaeltnis_vorh_beob": 1.50864
+     },
+     {
+      "klasse": [
+       60,
+       200
+      ],
+      "n": 25,
+      "ig_beob_cm2_a": 82.6064,
+      "ig_vorh_cm2_a": 78.4626,
+      "verhaeltnis_vorh_beob": 0.949836
+     }
+    ],
+    "residuen_bal_klasse": [
+     {
+      "klasse": [
+       0,
+       4
+      ],
+      "n": 143,
+      "ig_beob_cm2_a": 24.5116,
+      "ig_vorh_cm2_a": 23.6949,
+      "verhaeltnis_vorh_beob": 0.966683
+     },
+     {
+      "klasse": [
+       4,
+       12
+      ],
+      "n": 228,
+      "ig_beob_cm2_a": 16.8188,
+      "ig_vorh_cm2_a": 16.8433,
+      "verhaeltnis_vorh_beob": 1.00145
+     },
+     {
+      "klasse": [
+       12,
+       20
+      ],
+      "n": 190,
+      "ig_beob_cm2_a": 12.5391,
+      "ig_vorh_cm2_a": 13.0928,
+      "verhaeltnis_vorh_beob": 1.04415
+     },
+     {
+      "klasse": [
+       20,
+       28
+      ],
+      "n": 140,
+      "ig_beob_cm2_a": 10.6583,
+      "ig_vorh_cm2_a": 10.5197,
+      "verhaeltnis_vorh_beob": 0.98699
+     },
+     {
+      "klasse": [
+       28,
+       36
+      ],
+      "n": 84,
+      "ig_beob_cm2_a": 7.22999,
+      "ig_vorh_cm2_a": 7.20439,
+      "verhaeltnis_vorh_beob": 0.996459
+     },
+     {
+      "klasse": [
+       36,
+       200
+      ],
+      "n": 62,
+      "ig_beob_cm2_a": 4.14431,
+      "ig_vorh_cm2_a": 4.07244,
+      "verhaeltnis_vorh_beob": 0.98266
+     }
+    ],
+    "unterstand_schicht2": {
+     "n": 27,
+     "mittel_beob": 6.24729,
+     "mittel_vorh": 3.03523,
+     "bias": -3.21206,
+     "rmse": 6.82224,
+     "r2": 0.00870269,
+     "bias_prozent": -51.4152
+    },
+    "relativer_bhd_unter_0_6": {
+     "n": 32,
+     "mittel_beob": 3.36519,
+     "mittel_vorh": 1.82727,
+     "bias": -1.53792,
+     "rmse": 3.87889,
+     "r2": -0.0331974,
+     "bias_prozent": -45.7009
+    },
+    "bal_ab_28": {
+     "n": 146,
+     "mittel_beob": 5.91963,
+     "mittel_vorh": 5.87439,
+     "bias": -0.0452459,
+     "rmse": 6.75787,
+     "r2": 0.388934,
+     "bias_prozent": -0.764336
+    },
+    "gueltigkeit": {
+     "bhd_cm": {
+      "min": 7.0,
+      "p01": 7.8,
+      "p50": 23.6,
+      "p99": 79.8,
+      "max": 104.8
+     },
+     "bal_m2_ha": {
+      "min": 0.0,
+      "p01": 0.0,
+      "p50": 12.0,
+      "p99": 52.0,
+      "max": 64.0
+     },
+     "g_m2_ha": {
+      "min": 4.0,
+      "p01": 4.0,
+      "p50": 28.0,
+      "p99": 68.0,
+      "max": 72.0
+     },
+     "bonitaet_m": {
+      "min": 10.6807,
+      "p01": 11.542,
+      "p50": 29.6037,
+      "p99": 46.9281,
+      "max": 52.0579
+     },
+     "rel_bhd": {
+      "min": 0.400574,
+      "p01": 0.507981,
+      "p50": 1.08141,
+      "p99": 2.40326,
+      "max": 3.75304
+     }
+    }
+   }
+  },
+  "rueckvorhersage_perioden": {
+   "buche": {
+    "kalibriert_2002-2012_geprueft_2012-2022": {
+     "ig_cm2_a": {
+      "n": 2811,
+      "mittel_beob": 21.5964,
+      "mittel_vorh": 22.6898,
+      "bias": 1.09335,
+      "rmse": 12.8325,
+      "r2": 0.392765,
+      "bias_prozent": 5.06263
+     },
+     "bhd_ende_cm_jahresschritte": {
+      "n": 2811,
+      "mittel_beob": 43.7178,
+      "mittel_vorh": 43.8298,
+      "bias": 0.112004,
+      "rmse": 1.69293,
+      "r2": 0.99128,
+      "bias_prozent": 0.256198
+     }
+    },
+    "kalibriert_2012-2022_geprueft_2002-2012": {
+     "ig_cm2_a": {
+      "n": 2512,
+      "mittel_beob": 22.3789,
+      "mittel_vorh": 21.0838,
+      "bias": -1.29516,
+      "rmse": 12.3276,
+      "r2": 0.458198,
+      "bias_prozent": -5.78739
+     },
+     "bhd_ende_cm_jahresschritte": {
+      "n": 2512,
+      "mittel_beob": 42.9973,
+      "mittel_vorh": 42.8602,
+      "bias": -0.137084,
+      "rmse": 1.85186,
+      "r2": 0.989237,
+      "bias_prozent": -0.318819
+     }
+    }
+   },
+   "fichte": {
+    "kalibriert_2002-2012_geprueft_2012-2022": {
+     "ig_cm2_a": {
+      "n": 3838,
+      "mittel_beob": 22.1863,
+      "mittel_vorh": 26.1311,
+      "bias": 3.94484,
+      "rmse": 14.3684,
+      "r2": 0.312524,
+      "bias_prozent": 17.7805
+     },
+     "bhd_ende_cm_jahresschritte": {
+      "n": 3838,
+      "mittel_beob": 37.6424,
+      "mittel_vorh": 38.2313,
+      "bias": 0.588842,
+      "rmse": 2.1464,
+      "r2": 0.975586,
+      "bias_prozent": 1.5643
+     }
+    },
+    "kalibriert_2012-2022_geprueft_2002-2012": {
+     "ig_cm2_a": {
+      "n": 3286,
+      "mittel_beob": 23.7005,
+      "mittel_vorh": 19.9385,
+      "bias": -3.762,
+      "rmse": 13.8134,
+      "r2": 0.466378,
+      "bias_prozent": -15.8731
+     },
+     "bhd_ende_cm_jahresschritte": {
+      "n": 3286,
+      "mittel_beob": 35.6512,
+      "mittel_vorh": 35.0067,
+      "bias": -0.644415,
+      "rmse": 2.36889,
+      "r2": 0.968089,
+      "bias_prozent": -1.80756
+     }
+    }
+   },
+   "kiefer": {
+    "kalibriert_2002-2012_geprueft_2012-2022": {
+     "ig_cm2_a": {
+      "n": 2250,
+      "mittel_beob": 13.2564,
+      "mittel_vorh": 13.7686,
+      "bias": 0.512203,
+      "rmse": 8.36562,
+      "r2": 0.347951,
+      "bias_prozent": 3.86382
+     },
+     "bhd_ende_cm_jahresschritte": {
+      "n": 2250,
+      "mittel_beob": 33.6904,
+      "mittel_vorh": 33.7973,
+      "bias": 0.106986,
+      "rmse": 1.48489,
+      "r2": 0.979129,
+      "bias_prozent": 0.317556
+     }
+    },
+    "kalibriert_2012-2022_geprueft_2002-2012": {
+     "ig_cm2_a": {
+      "n": 2036,
+      "mittel_beob": 13.0754,
+      "mittel_vorh": 12.4882,
+      "bias": -0.587164,
+      "rmse": 7.76193,
+      "r2": 0.353081,
+      "bias_prozent": -4.49061
+     },
+     "bhd_ende_cm_jahresschritte": {
+      "n": 2036,
+      "mittel_beob": 31.3175,
+      "mittel_vorh": 31.196,
+      "bias": -0.121531,
+      "rmse": 1.54964,
+      "r2": 0.978092,
+      "bias_prozent": -0.388061
+     }
+    }
+   },
+   "eiche": {
+    "kalibriert_2002-2012_geprueft_2012-2022": {
+     "ig_cm2_a": {
+      "n": 1018,
+      "mittel_beob": 21.2175,
+      "mittel_vorh": 23.1229,
+      "bias": 1.90532,
+      "rmse": 13.9757,
+      "r2": 0.449387,
+      "bias_prozent": 8.97992
+     },
+     "bhd_ende_cm_jahresschritte": {
+      "n": 1018,
+      "mittel_beob": 42.6166,
+      "mittel_vorh": 42.861,
+      "bias": 0.244384,
+      "rmse": 1.8344,
+      "r2": 0.988226,
+      "bias_prozent": 0.573448
+     }
+    },
+    "kalibriert_2012-2022_geprueft_2002-2012": {
+     "ig_cm2_a": {
+      "n": 836,
+      "mittel_beob": 21.5411,
+      "mittel_vorh": 19.5807,
+      "bias": -1.96038,
+      "rmse": 12.1167,
+      "r2": 0.527893,
+      "bias_prozent": -9.10067
+     },
+     "bhd_ende_cm_jahresschritte": {
+      "n": 836,
+      "mittel_beob": 40.3599,
+      "mittel_vorh": 40.0458,
+      "bias": -0.314117,
+      "rmse": 1.83346,
+      "r2": 0.986475,
+      "bias_prozent": -0.77829
+     }
+    }
+   },
+   "laerche": {
+    "kalibriert_2002-2012_geprueft_2012-2022": {
+     "ig_cm2_a": {
+      "n": 415,
+      "mittel_beob": 20.3429,
+      "mittel_vorh": 28.0374,
+      "bias": 7.69448,
+      "rmse": 62.2667,
+      "r2": -13.5432,
+      "bias_prozent": 37.8239
+     },
+     "bhd_ende_cm_jahresschritte": {
+      "n": 415,
+      "mittel_beob": 39.3557,
+      "mittel_vorh": 40.1709,
+      "bias": 0.815214,
+      "rmse": 3.36299,
+      "r2": 0.941162,
+      "bias_prozent": 2.0714
+     }
+    },
+    "kalibriert_2012-2022_geprueft_2002-2012": {
+     "ig_cm2_a": {
+      "n": 365,
+      "mittel_beob": 22.0463,
+      "mittel_vorh": 17.3082,
+      "bias": -4.73805,
+      "rmse": 18.398,
+      "r2": 0.361018,
+      "bias_prozent": -21.4914
+     },
+     "bhd_ende_cm_jahresschritte": {
+      "n": 365,
+      "mittel_beob": 36.6025,
+      "mittel_vorh": 35.8547,
+      "bias": -0.747743,
+      "rmse": 2.23699,
+      "r2": 0.973053,
+      "bias_prozent": -2.04288
+     }
+    }
+   },
+   "douglasie": {
+    "kalibriert_2002-2012_geprueft_2012-2022": {
+     "ig_cm2_a": {
+      "n": 1467,
+      "mittel_beob": 43.3593,
+      "mittel_vorh": 48.8889,
+      "bias": 5.52951,
+      "rmse": 19.5905,
+      "r2": 0.596323,
+      "bias_prozent": 12.7527
+     },
+     "bhd_ende_cm_jahresschritte": {
+      "n": 1467,
+      "mittel_beob": 42.9377,
+      "mittel_vorh": 43.7735,
+      "bias": 0.835781,
+      "rmse": 2.6622,
+      "r2": 0.977164,
+      "bias_prozent": 1.9465
+     }
+    },
+    "kalibriert_2012-2022_geprueft_2002-2012": {
+     "ig_cm2_a": {
+      "n": 928,
+      "mittel_beob": 42.2186,
+      "mittel_vorh": 36.1348,
+      "bias": -6.08382,
+      "rmse": 18.5335,
+      "r2": 0.609052,
+      "bias_prozent": -14.4103
+     },
+     "bhd_ende_cm_jahresschritte": {
+      "n": 928,
+      "mittel_beob": 38.3573,
+      "mittel_vorh": 37.3131,
+      "bias": -1.04421,
+      "rmse": 2.97374,
+      "r2": 0.970207,
+      "bias_prozent": -2.72232
+     }
+    }
+   },
+   "tanne": {
+    "kalibriert_2002-2012_geprueft_2012-2022": {
+     "ig_cm2_a": {
+      "n": 1363,
+      "mittel_beob": 38.4284,
+      "mittel_vorh": 40.2626,
+      "bias": 1.83416,
+      "rmse": 24.0757,
+      "r2": 0.35455,
+      "bias_prozent": 4.77293
+     },
+     "bhd_ende_cm_jahresschritte": {
+      "n": 1363,
+      "mittel_beob": 49.3482,
+      "mittel_vorh": 49.506,
+      "bias": 0.157752,
+      "rmse": 2.85888,
+      "r2": 0.977766,
+      "bias_prozent": 0.31967
+     }
+    },
+    "kalibriert_2012-2022_geprueft_2002-2012": {
+     "ig_cm2_a": {
+      "n": 1189,
+      "mittel_beob": 36.2015,
+      "mittel_vorh": 34.6926,
+      "bias": -1.50889,
+      "rmse": 21.6734,
+      "r2": 0.447034,
+      "bias_prozent": -4.16804
+     },
+     "bhd_ende_cm_jahresschritte": {
+      "n": 1189,
+      "mittel_beob": 47.1112,
+      "mittel_vorh": 46.9852,
+      "bias": -0.125946,
+      "rmse": 2.78089,
+      "r2": 0.975713,
+      "bias_prozent": -0.267337
+     }
+    }
+   },
+   "alh": {
+    "kalibriert_2002-2012_geprueft_2012-2022": {
+     "ig_cm2_a": {
+      "n": 964,
+      "mittel_beob": 15.8642,
+      "mittel_vorh": 19.4803,
+      "bias": 3.61609,
+      "rmse": 12.0322,
+      "r2": 0.344489,
+      "bias_prozent": 22.794
+     },
+     "bhd_ende_cm_jahresschritte": {
+      "n": 964,
+      "mittel_beob": 34.3389,
+      "mittel_vorh": 34.8546,
+      "bias": 0.515658,
+      "rmse": 1.96904,
+      "r2": 0.984182,
+      "bias_prozent": 1.50167
+     }
+    },
+    "kalibriert_2012-2022_geprueft_2002-2012": {
+     "ig_cm2_a": {
+      "n": 754,
+      "mittel_beob": 17.642,
+      "mittel_vorh": 14.286,
+      "bias": -3.35597,
+      "rmse": 12.8621,
+      "r2": 0.4164,
+      "bias_prozent": -19.0227
+     },
+     "bhd_ende_cm_jahresschritte": {
+      "n": 754,
+      "mittel_beob": 32.5869,
+      "mittel_vorh": 32.0238,
+      "bias": -0.563115,
+      "rmse": 2.18325,
+      "r2": 0.978615,
+      "bias_prozent": -1.72804
+     }
+    }
+   },
+   "aln": {
+    "kalibriert_2002-2012_geprueft_2012-2022": {
+     "ig_cm2_a": {
+      "n": 505,
+      "mittel_beob": 13.4993,
+      "mittel_vorh": 18.4526,
+      "bias": 4.95333,
+      "rmse": 23.8469,
+      "r2": -0.786892,
+      "bias_prozent": 36.6934
+     },
+     "bhd_ende_cm_jahresschritte": {
+      "n": 505,
+      "mittel_beob": 29.8743,
+      "mittel_vorh": 30.5056,
+      "bias": 0.631357,
+      "rmse": 2.88733,
+      "r2": 0.96184,
+      "bias_prozent": 2.11338
+     }
+    },
+    "kalibriert_2012-2022_geprueft_2002-2012": {
+     "ig_cm2_a": {
+      "n": 342,
+      "mittel_beob": 15.3848,
+      "mittel_vorh": 12.2718,
+      "bias": -3.11301,
+      "rmse": 17.6838,
+      "r2": 0.48774,
+      "bias_prozent": -20.2344
+     },
+     "bhd_ende_cm_jahresschritte": {
+      "n": 342,
+      "mittel_beob": 28.069,
+      "mittel_vorh": 27.6359,
+      "bias": -0.433133,
+      "rmse": 2.70303,
+      "r2": 0.967228,
+      "bias_prozent": -1.5431
+     }
+    }
+   }
+  },
+  "rueckvorhersage_traktecken_grundflaeche": {
+   "2002-2012": {
+    "g_zuwachs_ueberlebende_m2_ha_10a_niveau_2002_2012": {
+     "n": 1858,
+     "mittel_beob": 6.57354,
+     "mittel_vorh": 6.33825,
+     "bias": -0.235292,
+     "rmse": 2.93893,
+     "r2": 0.597682,
+     "bias_prozent": -3.57937
+    },
+    "g_zuwachs_ueberlebende_m2_ha_10a_niveau_2012_2022": {
+     "n": 1858,
+     "mittel_beob": 6.57354,
+     "mittel_vorh": 5.5777,
+     "bias": -0.995835,
+     "rmse": 3.13857,
+     "r2": 0.541169,
+     "bias_prozent": -15.1492
+    }
+   },
+   "2012-2022": {
+    "g_zuwachs_ueberlebende_m2_ha_10a_niveau_2002_2012": {
+     "n": 2208,
+     "mittel_beob": 4.99291,
+     "mittel_vorh": 5.35706,
+     "bias": 0.364152,
+     "rmse": 2.62155,
+     "r2": 0.431303,
+     "bias_prozent": 7.29338
+    },
+    "g_zuwachs_ueberlebende_m2_ha_10a_niveau_2012_2022": {
+     "n": 2208,
+     "mittel_beob": 4.99291,
+     "mittel_vorh": 4.69823,
+     "bias": -0.29468,
+     "rmse": 2.52023,
+     "r2": 0.474414,
+     "bias_prozent": -5.90196
+    }
+   }
+  }
+ },
+ "hoehe": {
+  "modell": "H = 1,3 + (BHD/(a + b·BHD))^p; a = Summe a_i·x_i, b = Summe b_i·x_i; x: 1, bonitaet (H100 - Bezug), G (m²/ha), ln(BHD/Dq); im Kern wächst jeder Baum um die Differenz der Kurve zwischen altem BHD (alte G, Dq) und neuem BHD (neue G, Dq)",
+  "arten": {
+   "buche": {
+    "form": "H3",
+    "exponent_p": 3.0,
+    "variablen": [
+     "a_0",
+     "a_bonitaet",
+     "a_g",
+     "a_ln_rel_bhd",
+     "b_0",
+     "b_bonitaet",
+     "b_g",
+     "b_ln_rel_bhd"
+    ],
+    "b": {
+     "a_0": 2.58201,
+     "a_bonitaet": 0.0263156,
+     "a_g": -0.00955533,
+     "a_ln_rel_bhd": 0.241746,
+     "b_0": 0.274993,
+     "b_bonitaet": -0.00310084,
+     "b_g": 6.27158e-05,
+     "b_ln_rel_bhd": 0.00654721
+    },
+    "se_trakt_cluster": {
+     "a_0": 0.106155,
+     "a_bonitaet": 0.00910564,
+     "a_g": 0.00296398,
+     "a_ln_rel_bhd": 0.089654,
+     "b_0": 0.0022936,
+     "b_bonitaet": 0.00026621,
+     "b_g": 6.87534e-05,
+     "b_ln_rel_bhd": 0.0021393
+    },
+    "n_baeume": 4060,
+    "n_trakte": 432,
+    "laender": [
+     "16"
+    ],
+    "bonitaet_bezug_m": 29.2,
+    "auswahl": "H3_p3.0",
+    "kreuzvalidierung_trakte_10fach": {
+     "H0_p2.0": {
+      "n": 4060,
+      "mittel_beob": 26.6415,
+      "mittel_vorh": 25.9542,
+      "bias": -0.687365,
+      "rmse": 4.66104,
+      "r2": 0.657139,
+      "bias_prozent": -2.58005
+     },
+     "H1_p2.0": {
+      "n": 4060,
+      "mittel_beob": 26.6415,
+      "mittel_vorh": 26.1866,
+      "bias": -0.454889,
+      "rmse": 3.9695,
+      "r2": 0.75133,
+      "bias_prozent": -1.70744
+     },
+     "H2_p2.0": {
+      "n": 4060,
+      "mittel_beob": 26.6415,
+      "mittel_vorh": 26.2089,
+      "bias": -0.432615,
+      "rmse": 3.93619,
+      "r2": 0.755485,
+      "bias_prozent": -1.62384
+     },
+     "H3_p2.0": {
+      "n": 4060,
+      "mittel_beob": 26.6415,
+      "mittel_vorh": 26.2361,
+      "bias": -0.405387,
+      "rmse": 3.8008,
+      "r2": 0.772016,
+      "bias_prozent": -1.52164
+     },
+     "H0_p2.5": {
+      "n": 4060,
+      "mittel_beob": 26.6415,
+      "mittel_vorh": 26.0131,
+      "bias": -0.628462,
+      "rmse": 4.65043,
+      "r2": 0.658697,
+      "bias_prozent": -2.35896
+     },
+     "H1_p2.5": {
+      "n": 4060,
+      "mittel_beob": 26.6415,
+      "mittel_vorh": 26.2304,
+      "bias": -0.41113,
+      "rmse": 3.94915,
+      "r2": 0.753872,
+      "bias_prozent": -1.54319
+     },
+     "H2_p2.5": {
+      "n": 4060,
+      "mittel_beob": 26.6415,
+      "mittel_vorh": 26.2504,
+      "bias": -0.391118,
+      "rmse": 3.91625,
+      "r2": 0.757957,
+      "bias_prozent": -1.46807
+     },
+     "H3_p2.5": {
+      "n": 4060,
+      "mittel_beob": 26.6415,
+      "mittel_vorh": 26.2722,
+      "bias": -0.3693,
+      "rmse": 3.78424,
+      "r2": 0.773999,
+      "bias_prozent": -1.38618
+     },
+     "H0_p3.0": {
+      "n": 4060,
+      "mittel_beob": 26.6415,
+      "mittel_vorh": 26.0503,
+      "bias": -0.591229,
+      "rmse": 4.64561,
+      "r2": 0.659404,
+      "bias_prozent": -2.2192
+     },
+     "H1_p3.0": {
+      "n": 4060,
+      "mittel_beob": 26.6415,
+      "mittel_vorh": 26.2578,
+      "bias": -0.383688,
+      "rmse": 3.93893,
+      "r2": 0.755145,
+      "bias_prozent": -1.44019
+     },
+     "H2_p3.0": {
+      "n": 4060,
+      "mittel_beob": 26.6415,
+      "mittel_vorh": 26.2764,
+      "bias": -0.36508,
+      "rmse": 3.90647,
+      "r2": 0.759164,
+      "bias_prozent": -1.37034
+     },
+     "H3_p3.0": {
+      "n": 4060,
+      "mittel_beob": 26.6415,
+      "mittel_vorh": 26.2955,
+      "bias": -0.345989,
+      "rmse": 3.77631,
+      "r2": 0.774945,
+      "bias_prozent": -1.29868
+     }
+    },
+    "gueltigkeit": {
+     "bhd_cm": {
+      "min": 7.0,
+      "p01": 8.0,
+      "p50": 41.5,
+      "p99": 91.3,
+      "max": 161.4
+     },
+     "hoehe_m": {
+      "min": 4.6,
+      "p01": 7.6,
+      "p50": 27.7,
+      "p99": 42.1,
+      "max": 48.4
+     },
+     "g_m2_ha": {
+      "min": 4.0,
+      "p01": 4.0,
+      "p50": 28.0,
+      "p99": 64.0,
+      "max": 80.0
+     },
+     "bonitaet_m": {
+      "min": 9.77078,
+      "p01": 17.0688,
+      "p50": 28.77,
+      "p99": 41.5646,
+      "max": 53.7636
+     },
+     "rel_bhd": {
+      "min": 0.331798,
+      "p01": 0.429735,
+      "p50": 1.15705,
+      "p99": 4.12093,
+      "max": 6.96155
+     }
+    }
+   },
+   "fichte": {
+    "form": "H3",
+    "exponent_p": 2.0,
+    "variablen": [
+     "a_0",
+     "a_bonitaet",
+     "a_g",
+     "a_ln_rel_bhd",
+     "b_0",
+     "b_bonitaet",
+     "b_g",
+     "b_ln_rel_bhd"
+    ],
+    "b": {
+     "a_0": 2.89275,
+     "a_bonitaet": 0.0175798,
+     "a_g": -0.0139002,
+     "a_ln_rel_bhd": 0.139461,
+     "b_0": 0.130105,
+     "b_bonitaet": -0.0014902,
+     "b_g": 9.08063e-05,
+     "b_ln_rel_bhd": 0.0081376
+    },
+    "se_trakt_cluster": {
+     "a_0": 0.0526029,
+     "a_bonitaet": 0.00449977,
+     "a_g": 0.00145536,
+     "a_ln_rel_bhd": 0.0727492,
+     "b_0": 0.00157686,
+     "b_bonitaet": 0.000155839,
+     "b_g": 4.29296e-05,
+     "b_ln_rel_bhd": 0.00186775
+    },
+    "n_baeume": 6654,
+    "n_trakte": 611,
+    "laender": [
+     "16"
+    ],
+    "bonitaet_bezug_m": 32.7,
+    "auswahl": "H3_p2.0",
+    "kreuzvalidierung_trakte_10fach": {
+     "H0_p2.0": {
+      "n": 6654,
+      "mittel_beob": 24.2752,
+      "mittel_vorh": 23.8144,
+      "bias": -0.460834,
+      "rmse": 3.57658,
+      "r2": 0.781266,
+      "bias_prozent": -1.89837
+     },
+     "H1_p2.0": {
+      "n": 6654,
+      "mittel_beob": 24.2752,
+      "mittel_vorh": 23.8524,
+      "bias": -0.42282,
+      "rmse": 3.34806,
+      "r2": 0.808324,
+      "bias_prozent": -1.74178
+     },
+     "H2_p2.0": {
+      "n": 6654,
+      "mittel_beob": 24.2752,
+      "mittel_vorh": 23.9156,
+      "bias": -0.359648,
+      "rmse": 3.22177,
+      "r2": 0.822512,
+      "bias_prozent": -1.48154
+     },
+     "H3_p2.0": {
+      "n": 6654,
+      "mittel_beob": 24.2752,
+      "mittel_vorh": 23.9398,
+      "bias": -0.335423,
+      "rmse": 3.11944,
+      "r2": 0.833607,
+      "bias_prozent": -1.38175
+     },
+     "H0_p2.5": {
+      "n": 6654,
+      "mittel_beob": 24.2752,
+      "mittel_vorh": 23.8634,
+      "bias": -0.411824,
+      "rmse": 3.56637,
+      "r2": 0.782513,
+      "bias_prozent": -1.69648
+     },
+     "H1_p2.5": {
+      "n": 6654,
+      "mittel_beob": 24.2752,
+      "mittel_vorh": 23.8989,
+      "bias": -0.376282,
+      "rmse": 3.33285,
+      "r2": 0.810061,
+      "bias_prozent": -1.55007
+     },
+     "H2_p2.5": {
+      "n": 6654,
+      "mittel_beob": 24.2752,
+      "mittel_vorh": 23.9546,
+      "bias": -0.320657,
+      "rmse": 3.21368,
+      "r2": 0.823402,
+      "bias_prozent": -1.32093
+     },
+     "H3_p2.5": {
+      "n": 6654,
+      "mittel_beob": 24.2752,
+      "mittel_vorh": 23.9729,
+      "bias": -0.302295,
+      "rmse": 3.11357,
+      "r2": 0.834233,
+      "bias_prozent": -1.24528
+     },
+     "H0_p3.0": {
+      "n": 6654,
+      "mittel_beob": 24.2752,
+      "mittel_vorh": 23.8945,
+      "bias": -0.380697,
+      "rmse": 3.56277,
+      "r2": 0.782952,
+      "bias_prozent": -1.56826
+     },
+     "H1_p3.0": {
+      "n": 6654,
+      "mittel_beob": 24.2752,
+      "mittel_vorh": 23.9286,
+      "bias": -0.346641,
+      "rmse": 3.32618,
+      "r2": 0.810821,
+      "bias_prozent": -1.42796
+     },
+     "H2_p3.0": {
+      "n": 6654,
+      "mittel_beob": 24.2752,
+      "mittel_vorh": 23.9794,
+      "bias": -0.295811,
+      "rmse": 3.21163,
+      "r2": 0.823627,
+      "bias_prozent": -1.21857
+     },
+     "H3_p3.0": {
+      "n": 6654,
+      "mittel_beob": 24.2752,
+      "mittel_vorh": 23.9945,
+      "bias": -0.280737,
+      "rmse": 3.11273,
+      "r2": 0.834323,
+      "bias_prozent": -1.15647
+     }
+    },
+    "gueltigkeit": {
+     "bhd_cm": {
+      "min": 7.0,
+      "p01": 8.1,
+      "p50": 34.7,
+      "p99": 71.0,
+      "max": 113.8
+     },
+     "hoehe_m": {
+      "min": 4.0,
+      "p01": 6.4,
+      "p50": 25.3,
+      "p99": 39.7,
+      "max": 51.5
+     },
+     "g_m2_ha": {
+      "min": 4.0,
+      "p01": 4.0,
+      "p50": 32.0,
+      "p99": 68.0,
+      "max": 96.0
+     },
+     "bonitaet_m": {
+      "min": 8.29164,
+      "p01": 18.0024,
+      "p50": 32.0572,
+      "p99": 48.6826,
+      "max": 53.7146
+     },
+     "rel_bhd": {
+      "min": 0.345663,
+      "p01": 0.486325,
+      "p50": 1.12054,
+      "p99": 3.06658,
+      "max": 5.70394
+     }
+    }
+   },
+   "kiefer": {
+    "form": "H3",
+    "exponent_p": 3.0,
+    "variablen": [
+     "a_0",
+     "a_bonitaet",
+     "a_g",
+     "a_ln_rel_bhd",
+     "b_0",
+     "b_bonitaet",
+     "b_g",
+     "b_ln_rel_bhd"
+    ],
+    "b": {
+     "a_0": 2.74325,
+     "a_bonitaet": 0.0460808,
+     "a_g": -0.0161529,
+     "a_ln_rel_bhd": 0.922139,
+     "b_0": 0.283514,
+     "b_bonitaet": -0.00398331,
+     "b_g": -1.14707e-05,
+     "b_ln_rel_bhd": -0.00597024
+    },
+    "se_trakt_cluster": {
+     "a_0": 0.170686,
+     "a_bonitaet": 0.0155481,
+     "a_g": 0.00421255,
+     "a_ln_rel_bhd": 0.15018,
+     "b_0": 0.00581221,
+     "b_bonitaet": 0.000552448,
+     "b_g": 0.000136844,
+     "b_ln_rel_bhd": 0.00403767
+    },
+    "n_baeume": 3086,
+    "n_trakte": 361,
+    "laender": [
+     "16"
+    ],
+    "bonitaet_bezug_m": 28.6,
+    "auswahl": "H3_p3.0",
+    "kreuzvalidierung_trakte_10fach": {
+     "H0_p2.0": {
+      "n": 3086,
+      "mittel_beob": 23.4379,
+      "mittel_vorh": 22.7802,
+      "bias": -0.657735,
+      "rmse": 4.20735,
+      "r2": 0.539082,
+      "bias_prozent": -2.80629
+     },
+     "H1_p2.0": {
+      "n": 3086,
+      "mittel_beob": 23.4379,
+      "mittel_vorh": 23.0588,
+      "bias": -0.379104,
+      "rmse": 3.37949,
+      "r2": 0.702622,
+      "bias_prozent": -1.61748
+     },
+     "H2_p2.0": {
+      "n": 3086,
+      "mittel_beob": 23.4379,
+      "mittel_vorh": 23.1184,
+      "bias": -0.31954,
+      "rmse": 3.2367,
+      "r2": 0.72722,
+      "bias_prozent": -1.36335
+     },
+     "H3_p2.0": {
+      "n": 3086,
+      "mittel_beob": 23.4379,
+      "mittel_vorh": 23.1404,
+      "bias": -0.297484,
+      "rmse": 3.09064,
+      "r2": 0.751284,
+      "bias_prozent": -1.26924
+     },
+     "H0_p2.5": {
+      "n": 3086,
+      "mittel_beob": 23.4379,
+      "mittel_vorh": 22.8344,
+      "bias": -0.60348,
+      "rmse": 4.19609,
+      "r2": 0.541544,
+      "bias_prozent": -2.5748
+     },
+     "H1_p2.5": {
+      "n": 3086,
+      "mittel_beob": 23.4379,
+      "mittel_vorh": 23.0906,
+      "bias": -0.347269,
+      "rmse": 3.34956,
+      "r2": 0.707865,
+      "bias_prozent": -1.48166
+     },
+     "H2_p2.5": {
+      "n": 3086,
+      "mittel_beob": 23.4379,
+      "mittel_vorh": 23.1438,
+      "bias": -0.294109,
+      "rmse": 3.20902,
+      "r2": 0.731866,
+      "bias_prozent": -1.25484
+     },
+     "H3_p2.5": {
+      "n": 3086,
+      "mittel_beob": 23.4379,
+      "mittel_vorh": 23.1638,
+      "bias": -0.274143,
+      "rmse": 3.05853,
+      "r2": 0.756426,
+      "bias_prozent": -1.16966
+     },
+     "H0_p3.0": {
+      "n": 3086,
+      "mittel_beob": 23.4379,
+      "mittel_vorh": 22.8697,
+      "bias": -0.568262,
+      "rmse": 4.18973,
+      "r2": 0.542935,
+      "bias_prozent": -2.42454
+     },
+     "H1_p3.0": {
+      "n": 3086,
+      "mittel_beob": 23.4379,
+      "mittel_vorh": 23.1116,
+      "bias": -0.326298,
+      "rmse": 3.33259,
+      "r2": 0.710819,
+      "bias_prozent": -1.39218
+     },
+     "H2_p3.0": {
+      "n": 3086,
+      "mittel_beob": 23.4379,
+      "mittel_vorh": 23.1607,
+      "bias": -0.277204,
+      "rmse": 3.1935,
+      "r2": 0.734453,
+      "bias_prozent": -1.18272
+     },
+     "H3_p3.0": {
+      "n": 3086,
+      "mittel_beob": 23.4379,
+      "mittel_vorh": 23.1795,
+      "bias": -0.258403,
+      "rmse": 3.0404,
+      "r2": 0.759304,
+      "bias_prozent": -1.1025
+     }
+    },
+    "gueltigkeit": {
+     "bhd_cm": {
+      "min": 7.0,
+      "p01": 9.7,
+      "p50": 33.0,
+      "p99": 58.0,
+      "max": 72.8
+     },
+     "hoehe_m": {
+      "min": 5.5,
+      "p01": 7.9,
+      "p50": 23.9,
+      "p99": 36.8,
+      "max": 45.9
+     },
+     "g_m2_ha": {
+      "min": 4.0,
+      "p01": 8.0,
+      "p50": 32.0,
+      "p99": 68.0,
+      "max": 88.0
+     },
+     "bonitaet_m": {
+      "min": 12.1574,
+      "p01": 14.4034,
+      "p50": 28.7872,
+      "p99": 41.815,
+      "max": 48.4368
+     },
+     "rel_bhd": {
+      "min": 0.420805,
+      "p01": 0.659171,
+      "p50": 1.19177,
+      "p99": 2.70853,
+      "max": 5.96981
+     }
+    }
+   },
+   "eiche": {
+    "form": "H3",
+    "exponent_p": 3.0,
+    "variablen": [
+     "a_0",
+     "a_bonitaet",
+     "a_g",
+     "a_ln_rel_bhd",
+     "b_0",
+     "b_bonitaet",
+     "b_g",
+     "b_ln_rel_bhd"
+    ],
+    "b": {
+     "a_0": 2.26144,
+     "a_bonitaet": 0.0338097,
+     "a_g": -0.0122703,
+     "a_ln_rel_bhd": 0.224645,
+     "b_0": 0.305216,
+     "b_bonitaet": -0.00450901,
+     "b_g": -1.03766e-05,
+     "b_ln_rel_bhd": 0.00493924
+    },
+    "se_trakt_cluster": {
+     "a_0": 0.139707,
+     "a_bonitaet": 0.0162568,
+     "a_g": 0.00435089,
+     "a_ln_rel_bhd": 0.169952,
+     "b_0": 0.00346513,
+     "b_bonitaet": 0.000525474,
+     "b_g": 0.000109966,
+     "b_ln_rel_bhd": 0.00320974
+    },
+    "n_baeume": 1600,
+    "n_trakte": 280,
+    "laender": [
+     "16"
+    ],
+    "bonitaet_bezug_m": 25.1,
+    "auswahl": "H3_p3.0",
+    "kreuzvalidierung_trakte_10fach": {
+     "H0_p2.0": {
+      "n": 1600,
+      "mittel_beob": 23.1492,
+      "mittel_vorh": 22.4015,
+      "bias": -0.747734,
+      "rmse": 4.5435,
+      "r2": 0.465557,
+      "bias_prozent": -3.23007
+     },
+     "H1_p2.0": {
+      "n": 1600,
+      "mittel_beob": 23.1492,
+      "mittel_vorh": 22.8341,
+      "bias": -0.315089,
+      "rmse": 3.66128,
+      "r2": 0.652953,
+      "bias_prozent": -1.36112
+     },
+     "H2_p2.0": {
+      "n": 1600,
+      "mittel_beob": 23.1492,
+      "mittel_vorh": 22.8637,
+      "bias": -0.285504,
+      "rmse": 3.59245,
+      "r2": 0.66588,
+      "bias_prozent": -1.23332
+     },
+     "H3_p2.0": {
+      "n": 1600,
+      "mittel_beob": 23.1492,
+      "mittel_vorh": 22.8562,
+      "bias": -0.29295,
+      "rmse": 3.44723,
+      "r2": 0.692346,
+      "bias_prozent": -1.26549
+     },
+     "H0_p2.5": {
+      "n": 1600,
+      "mittel_beob": 23.1492,
+      "mittel_vorh": 22.4649,
+      "bias": -0.684253,
+      "rmse": 4.52764,
+      "r2": 0.469281,
+      "bias_prozent": -2.95584
+     },
+     "H1_p2.5": {
+      "n": 1600,
+      "mittel_beob": 23.1492,
+      "mittel_vorh": 22.8539,
+      "bias": -0.295308,
+      "rmse": 3.58875,
+      "r2": 0.666568,
+      "bias_prozent": -1.27567
+     },
+     "H2_p2.5": {
+      "n": 1600,
+      "mittel_beob": 23.1492,
+      "mittel_vorh": 22.88,
+      "bias": -0.269189,
+      "rmse": 3.52441,
+      "r2": 0.678417,
+      "bias_prozent": -1.16284
+     },
+     "H3_p2.5": {
+      "n": 1600,
+      "mittel_beob": 23.1492,
+      "mittel_vorh": 22.8729,
+      "bias": -0.276239,
+      "rmse": 3.39079,
+      "r2": 0.702338,
+      "bias_prozent": -1.1933
+     },
+     "H0_p3.0": {
+      "n": 1600,
+      "mittel_beob": 23.1492,
+      "mittel_vorh": 22.5062,
+      "bias": -0.642949,
+      "rmse": 4.51801,
+      "r2": 0.471536,
+      "bias_prozent": -2.77741
+     },
+     "H1_p3.0": {
+      "n": 1600,
+      "mittel_beob": 23.1492,
+      "mittel_vorh": 22.8676,
+      "bias": -0.281578,
+      "rmse": 3.54719,
+      "r2": 0.674247,
+      "bias_prozent": -1.21636
+     },
+     "H2_p3.0": {
+      "n": 1600,
+      "mittel_beob": 23.1492,
+      "mittel_vorh": 22.8915,
+      "bias": -0.257685,
+      "rmse": 3.48557,
+      "r2": 0.685465,
+      "bias_prozent": -1.11315
+     },
+     "H3_p3.0": {
+      "n": 1600,
+      "mittel_beob": 23.1492,
+      "mittel_vorh": 22.8848,
+      "bias": -0.264363,
+      "rmse": 3.35849,
+      "r2": 0.707982,
+      "bias_prozent": -1.14199
+     }
+    },
+    "gueltigkeit": {
+     "bhd_cm": {
+      "min": 7.0,
+      "p01": 9.2,
+      "p50": 39.5,
+      "p99": 85.3,
+      "max": 114.7
+     },
+     "hoehe_m": {
+      "min": 4.7,
+      "p01": 8.4,
+      "p50": 23.7,
+      "p99": 36.2,
+      "max": 44.7
+     },
+     "g_m2_ha": {
+      "min": 4.0,
+      "p01": 4.0,
+      "p50": 28.0,
+      "p99": 64.0,
+      "max": 76.0
+     },
+     "bonitaet_m": {
+      "min": 9.44765,
+      "p01": 12.1045,
+      "p50": 24.6932,
+      "p99": 38.7463,
+      "max": 43.9692
+     },
+     "rel_bhd": {
+      "min": 0.394635,
+      "p01": 0.509611,
+      "p50": 1.22316,
+      "p99": 3.64395,
+      "max": 5.68959
+     }
+    }
+   },
+   "laerche": {
+    "form": "H3",
+    "exponent_p": 2.5,
+    "variablen": [
+     "a_0",
+     "a_bonitaet",
+     "a_g",
+     "a_ln_rel_bhd",
+     "b_0",
+     "b_bonitaet",
+     "b_g",
+     "b_ln_rel_bhd"
+    ],
+    "b": {
+     "a_0": 3.19043,
+     "a_bonitaet": 0.0515185,
+     "a_g": -0.0282239,
+     "a_ln_rel_bhd": 0.750188,
+     "b_0": 0.197368,
+     "b_bonitaet": -0.00267652,
+     "b_g": 0.000326499,
+     "b_ln_rel_bhd": -0.000966428
+    },
+    "se_trakt_cluster": {
+     "a_0": 0.237465,
+     "a_bonitaet": 0.0147942,
+     "a_g": 0.00655841,
+     "a_ln_rel_bhd": 0.199777,
+     "b_0": 0.00576117,
+     "b_bonitaet": 0.000384962,
+     "b_g": 0.000165363,
+     "b_ln_rel_bhd": 0.00440575
+    },
+    "n_baeume": 820,
+    "n_trakte": 183,
+    "laender": [
+     "16"
+    ],
+    "bonitaet_bezug_m": 33.5,
+    "auswahl": "H3_p2.5",
+    "kreuzvalidierung_trakte_10fach": {
+     "H0_p2.0": {
+      "n": 820,
+      "mittel_beob": 25.6218,
+      "mittel_vorh": 25.0926,
+      "bias": -0.529274,
+      "rmse": 3.93909,
+      "r2": 0.648024,
+      "bias_prozent": -2.06572
+     },
+     "H1_p2.0": {
+      "n": 820,
+      "mittel_beob": 25.6218,
+      "mittel_vorh": 25.191,
+      "bias": -0.430827,
+      "rmse": 3.56312,
+      "r2": 0.712006,
+      "bias_prozent": -1.68149
+     },
+     "H2_p2.0": {
+      "n": 820,
+      "mittel_beob": 25.6218,
+      "mittel_vorh": 25.2854,
+      "bias": -0.336434,
+      "rmse": 3.42794,
+      "r2": 0.733444,
+      "bias_prozent": -1.31308
+     },
+     "H3_p2.0": {
+      "n": 820,
+      "mittel_beob": 25.6218,
+      "mittel_vorh": 25.3302,
+      "bias": -0.291659,
+      "rmse": 3.23237,
+      "r2": 0.762992,
+      "bias_prozent": -1.13832
+     },
+     "H0_p2.5": {
+      "n": 820,
+      "mittel_beob": 25.6218,
+      "mittel_vorh": 25.138,
+      "bias": -0.483865,
+      "rmse": 3.92905,
+      "r2": 0.649816,
+      "bias_prozent": -1.88849
+     },
+     "H1_p2.5": {
+      "n": 820,
+      "mittel_beob": 25.6218,
+      "mittel_vorh": 25.2293,
+      "bias": -0.392488,
+      "rmse": 3.55207,
+      "r2": 0.713789,
+      "bias_prozent": -1.53185
+     },
+     "H2_p2.5": {
+      "n": 820,
+      "mittel_beob": 25.6218,
+      "mittel_vorh": 25.3138,
+      "bias": -0.308071,
+      "rmse": 3.41132,
+      "r2": 0.736022,
+      "bias_prozent": -1.20238
+     },
+     "H3_p2.5": {
+      "n": 820,
+      "mittel_beob": 25.6218,
+      "mittel_vorh": 25.3583,
+      "bias": -0.263577,
+      "rmse": 3.2143,
+      "r2": 0.765634,
+      "bias_prozent": -1.02872
+     },
+     "H0_p3.0": {
+      "n": 820,
+      "mittel_beob": 25.6218,
+      "mittel_vorh": 25.1671,
+      "bias": -0.454694,
+      "rmse": 3.92398,
+      "r2": 0.650718,
+      "bias_prozent": -1.77464
+     },
+     "H1_p3.0": {
+      "n": 820,
+      "mittel_beob": 25.6218,
+      "mittel_vorh": 25.2539,
+      "bias": -0.367893,
+      "rmse": 3.54639,
+      "r2": 0.714705,
+      "bias_prozent": -1.43586
+     },
+     "H2_p3.0": {
+      "n": 820,
+      "mittel_beob": 25.6218,
+      "mittel_vorh": 25.3322,
+      "bias": -0.289635,
+      "rmse": 3.40285,
+      "r2": 0.737332,
+      "bias_prozent": -1.13042
+     },
+     "H3_p3.0": {
+      "n": 820,
+      "mittel_beob": 25.6218,
+      "mittel_vorh": 25.3768,
+      "bias": -0.245027,
+      "rmse": 3.20478,
+      "r2": 0.76702,
+      "bias_prozent": -0.95632
+     }
+    },
+    "gueltigkeit": {
+     "bhd_cm": {
+      "min": 7.1,
+      "p01": 10.8,
+      "p50": 35.2,
+      "p99": 78.3,
+      "max": 129.8
+     },
+     "hoehe_m": {
+      "min": 6.1,
+      "p01": 8.8,
+      "p50": 26.2,
+      "p99": 39.1,
+      "max": 44.1
+     },
+     "g_m2_ha": {
+      "min": 4.0,
+      "p01": 4.0,
+      "p50": 32.0,
+      "p99": 68.0,
+      "max": 84.0
+     },
+     "bonitaet_m": {
+      "min": 10.9998,
+      "p01": 20.0505,
+      "p50": 32.1468,
+      "p99": 46.5255,
+      "max": 53.833
+     },
+     "rel_bhd": {
+      "min": 0.479997,
+      "p01": 0.67155,
+      "p50": 1.22733,
+      "p99": 2.98284,
+      "max": 6.44537
+     }
+    }
+   },
+   "douglasie": {
+    "form": "H3",
+    "exponent_p": 2.0,
+    "variablen": [
+     "a_0",
+     "a_bonitaet",
+     "a_g",
+     "a_ln_rel_bhd",
+     "b_0",
+     "b_bonitaet",
+     "b_g",
+     "b_ln_rel_bhd"
+    ],
+    "b": {
+     "a_0": 2.99013,
+     "a_bonitaet": 0.000329001,
+     "a_g": -0.0129667,
+     "a_ln_rel_bhd": 0.849559,
+     "b_0": 0.127623,
+     "b_bonitaet": -0.000755973,
+     "b_g": 4.23681e-05,
+     "b_ln_rel_bhd": -0.00585271
+    },
+    "se_trakt_cluster": {
+     "a_0": 0.0751324,
+     "a_bonitaet": 0.00538711,
+     "a_g": 0.00240797,
+     "a_ln_rel_bhd": 0.0868176,
+     "b_0": 0.00199365,
+     "b_bonitaet": 0.000147697,
+     "b_g": 5.7343e-05,
+     "b_ln_rel_bhd": 0.00219692
+    },
+    "n_baeume": 2298,
+    "n_trakte": 527,
+    "laender": [
+     "14",
+     "15",
+     "16",
+     "3",
+     "6",
+     "9"
+    ],
+    "bonitaet_bezug_m": 38.7,
+    "auswahl": "H3_p2.0",
+    "kreuzvalidierung_trakte_10fach": {
+     "H0_p2.0": {
+      "n": 2298,
+      "mittel_beob": 25.0199,
+      "mittel_vorh": 24.674,
+      "bias": -0.345894,
+      "rmse": 3.52344,
+      "r2": 0.85624,
+      "bias_prozent": -1.38248
+     },
+     "H1_p2.0": {
+      "n": 2298,
+      "mittel_beob": 25.0199,
+      "mittel_vorh": 24.7212,
+      "bias": -0.298673,
+      "rmse": 3.30838,
+      "r2": 0.873254,
+      "bias_prozent": -1.19374
+     },
+     "H2_p2.0": {
+      "n": 2298,
+      "mittel_beob": 25.0199,
+      "mittel_vorh": 24.7761,
+      "bias": -0.243777,
+      "rmse": 3.18929,
+      "r2": 0.882215,
+      "bias_prozent": -0.974334
+     },
+     "H3_p2.0": {
+      "n": 2298,
+      "mittel_beob": 25.0199,
+      "mittel_vorh": 24.7655,
+      "bias": -0.254411,
+      "rmse": 2.95444,
+      "r2": 0.898922,
+      "bias_prozent": -1.01684
+     },
+     "H0_p2.5": {
+      "n": 2298,
+      "mittel_beob": 25.0199,
+      "mittel_vorh": 24.7213,
+      "bias": -0.298598,
+      "rmse": 3.55068,
+      "r2": 0.854009,
+      "bias_prozent": -1.19344
+     },
+     "H1_p2.5": {
+      "n": 2298,
+      "mittel_beob": 25.0199,
+      "mittel_vorh": 24.7625,
+      "bias": -0.257374,
+      "rmse": 3.34019,
+      "r2": 0.870805,
+      "bias_prozent": -1.02868
+     },
+     "H2_p2.5": {
+      "n": 2298,
+      "mittel_beob": 25.0199,
+      "mittel_vorh": 24.808,
+      "bias": -0.211918,
+      "rmse": 3.22947,
+      "r2": 0.879228,
+      "bias_prozent": -0.846999
+     },
+     "H3_p2.5": {
+      "n": 2298,
+      "mittel_beob": 25.0199,
+      "mittel_vorh": 24.7957,
+      "bias": -0.224142,
+      "rmse": 2.97865,
+      "r2": 0.897259,
+      "bias_prozent": -0.895855
+     },
+     "H0_p3.0": {
+      "n": 2298,
+      "mittel_beob": 25.0199,
+      "mittel_vorh": 24.7501,
+      "bias": -0.269767,
+      "rmse": 3.57425,
+      "r2": 0.852064,
+      "bias_prozent": -1.07821
+     },
+     "H1_p3.0": {
+      "n": 2298,
+      "mittel_beob": 25.0199,
+      "mittel_vorh": 24.7875,
+      "bias": -0.232395,
+      "rmse": 3.3668,
+      "r2": 0.868738,
+      "bias_prozent": -0.928842
+     },
+     "H2_p3.0": {
+      "n": 2298,
+      "mittel_beob": 25.0199,
+      "mittel_vorh": 24.827,
+      "bias": -0.192856,
+      "rmse": 3.26141,
+      "r2": 0.876827,
+      "bias_prozent": -0.770809
+     },
+     "H3_p3.0": {
+      "n": 2298,
+      "mittel_beob": 25.0199,
+      "mittel_vorh": 24.8149,
+      "bias": -0.205027,
+      "rmse": 2.99945,
+      "r2": 0.895819,
+      "bias_prozent": -0.819455
+     }
+    },
+    "gueltigkeit": {
+     "bhd_cm": {
+      "min": 7.0,
+      "p01": 8.2,
+      "p50": 34.9,
+      "p99": 89.1,
+      "max": 107.8
+     },
+     "hoehe_m": {
+      "min": 4.7,
+      "p01": 6.7,
+      "p50": 25.2,
+      "p99": 46.5,
+      "max": 51.9
+     },
+     "g_m2_ha": {
+      "min": 4.0,
+      "p01": 4.0,
+      "p50": 32.0,
+      "p99": 68.0,
+      "max": 88.0
+     },
+     "bonitaet_m": {
+      "min": 12.6779,
+      "p01": 23.1415,
+      "p50": 42.9104,
+      "p99": 53.8585,
+      "max": 54.965
+     },
+     "rel_bhd": {
+      "min": 0.359909,
+      "p01": 0.456068,
+      "p50": 1.21929,
+      "p99": 3.35783,
+      "max": 4.72588
+     }
+    }
+   },
+   "tanne": {
+    "form": "H3",
+    "exponent_p": 2.5,
+    "variablen": [
+     "a_0",
+     "a_bonitaet",
+     "a_g",
+     "a_ln_rel_bhd",
+     "b_0",
+     "b_bonitaet",
+     "b_g",
+     "b_ln_rel_bhd"
+    ],
+    "b": {
+     "a_0": 3.25865,
+     "a_bonitaet": 0.0331581,
+     "a_g": -0.0126531,
+     "a_ln_rel_bhd": 0.134904,
+     "b_0": 0.205623,
+     "b_bonitaet": -0.00241565,
+     "b_g": 8.03614e-05,
+     "b_ln_rel_bhd": 0.00484202
+    },
+    "se_trakt_cluster": {
+     "a_0": 0.0975041,
+     "a_bonitaet": 0.00673129,
+     "a_g": 0.00251539,
+     "a_ln_rel_bhd": 0.1011,
+     "b_0": 0.00224881,
+     "b_bonitaet": 0.000224273,
+     "b_g": 4.98199e-05,
+     "b_ln_rel_bhd": 0.0016012
+    },
+    "n_baeume": 2848,
+    "n_trakte": 554,
+    "laender": [
+     "14",
+     "15",
+     "16",
+     "3",
+     "6",
+     "9"
+    ],
+    "bonitaet_bezug_m": 29.5,
+    "auswahl": "H3_p2.5",
+    "kreuzvalidierung_trakte_10fach": {
+     "H0_p2.0": {
+      "n": 2848,
+      "mittel_beob": 26.1939,
+      "mittel_vorh": 25.6596,
+      "bias": -0.534325,
+      "rmse": 4.05837,
+      "r2": 0.784677,
+      "bias_prozent": -2.03988
+     },
+     "H1_p2.0": {
+      "n": 2848,
+      "mittel_beob": 26.1939,
+      "mittel_vorh": 25.7988,
+      "bias": -0.395121,
+      "rmse": 3.57842,
+      "r2": 0.832595,
+      "bias_prozent": -1.50845
+     },
+     "H2_p2.0": {
+      "n": 2848,
+      "mittel_beob": 26.1939,
+      "mittel_vorh": 25.8435,
+      "bias": -0.350396,
+      "rmse": 3.47454,
+      "r2": 0.842173,
+      "bias_prozent": -1.3377
+     },
+     "H3_p2.0": {
+      "n": 2848,
+      "mittel_beob": 26.1939,
+      "mittel_vorh": 25.8694,
+      "bias": -0.324536,
+      "rmse": 3.38317,
+      "r2": 0.850365,
+      "bias_prozent": -1.23897
+     },
+     "H0_p2.5": {
+      "n": 2848,
+      "mittel_beob": 26.1939,
+      "mittel_vorh": 25.7224,
+      "bias": -0.471487,
+      "rmse": 4.04894,
+      "r2": 0.785676,
+      "bias_prozent": -1.79999
+     },
+     "H1_p2.5": {
+      "n": 2848,
+      "mittel_beob": 26.1939,
+      "mittel_vorh": 25.8483,
+      "bias": -0.345638,
+      "rmse": 3.55224,
+      "r2": 0.835035,
+      "bias_prozent": -1.31954
+     },
+     "H2_p2.5": {
+      "n": 2848,
+      "mittel_beob": 26.1939,
+      "mittel_vorh": 25.8879,
+      "bias": -0.306003,
+      "rmse": 3.45352,
+      "r2": 0.844077,
+      "bias_prozent": -1.16822
+     },
+     "H3_p2.5": {
+      "n": 2848,
+      "mittel_beob": 26.1939,
+      "mittel_vorh": 25.9045,
+      "bias": -0.289399,
+      "rmse": 3.36528,
+      "r2": 0.851943,
+      "bias_prozent": -1.10483
+     },
+     "H0_p3.0": {
+      "n": 2848,
+      "mittel_beob": 26.1939,
+      "mittel_vorh": 25.7618,
+      "bias": -0.432062,
+      "rmse": 4.04684,
+      "r2": 0.785899,
+      "bias_prozent": -1.64948
+     },
+     "H1_p3.0": {
+      "n": 2848,
+      "mittel_beob": 26.1939,
+      "mittel_vorh": 25.8794,
+      "bias": -0.314493,
+      "rmse": 3.53877,
+      "r2": 0.836284,
+      "bias_prozent": -1.20064
+     },
+     "H2_p3.0": {
+      "n": 2848,
+      "mittel_beob": 26.1939,
+      "mittel_vorh": 25.9158,
+      "bias": -0.27808,
+      "rmse": 3.44325,
+      "r2": 0.845003,
+      "bias_prozent": -1.06162
+     },
+     "H3_p3.0": {
+      "n": 2848,
+      "mittel_beob": 26.1939,
+      "mittel_vorh": 25.9274,
+      "bias": -0.2665,
+      "rmse": 3.35657,
+      "r2": 0.852708,
+      "bias_prozent": -1.01741
+     }
+    },
+    "gueltigkeit": {
+     "bhd_cm": {
+      "min": 7.0,
+      "p01": 8.4,
+      "p50": 46.3,
+      "p99": 94.3,
+      "max": 116.8
+     },
+     "hoehe_m": {
+      "min": 3.1,
+      "p01": 5.9,
+      "p50": 27.8,
+      "p99": 41.4,
+      "max": 48.3
+     },
+     "g_m2_ha": {
+      "min": 4.0,
+      "p01": 8.0,
+      "p50": 40.0,
+      "p99": 84.0,
+      "max": 100.0
+     },
+     "bonitaet_m": {
+      "min": 9.94683,
+      "p01": 12.3397,
+      "p50": 29.8614,
+      "p99": 49.5798,
+      "max": 53.462
+     },
+     "rel_bhd": {
+      "min": 0.278069,
+      "p01": 0.422279,
+      "p50": 1.29307,
+      "p99": 4.52437,
+      "max": 7.74169
+     }
+    }
+   },
+   "alh": {
+    "form": "H3",
+    "exponent_p": 3.0,
+    "variablen": [
+     "a_0",
+     "a_bonitaet",
+     "a_g",
+     "a_ln_rel_bhd",
+     "b_0",
+     "b_bonitaet",
+     "b_g",
+     "b_ln_rel_bhd"
+    ],
+    "b": {
+     "a_0": 2.22152,
+     "a_bonitaet": 0.0308391,
+     "a_g": -0.00217386,
+     "a_ln_rel_bhd": -0.131209,
+     "b_0": 0.300876,
+     "b_bonitaet": -0.00323552,
+     "b_g": -0.000430154,
+     "b_ln_rel_bhd": 0.0187033
+    },
+    "se_trakt_cluster": {
+     "a_0": 0.141934,
+     "a_bonitaet": 0.0100008,
+     "a_g": 0.00437301,
+     "a_ln_rel_bhd": 0.283486,
+     "b_0": 0.00536074,
+     "b_bonitaet": 0.000456483,
+     "b_g": 0.000174794,
+     "b_ln_rel_bhd": 0.0115492
+    },
+    "n_baeume": 1878,
+    "n_trakte": 331,
+    "laender": [
+     "16"
+    ],
+    "bonitaet_bezug_m": 28.6,
+    "auswahl": "H3_p3.0",
+    "kreuzvalidierung_trakte_10fach": {
+     "H0_p2.0": {
+      "n": 1878,
+      "mittel_beob": 21.3469,
+      "mittel_vorh": 20.503,
+      "bias": -0.843837,
+      "rmse": 4.68723,
+      "r2": 0.573348,
+      "bias_prozent": -3.95298
+     },
+     "H1_p2.0": {
+      "n": 1878,
+      "mittel_beob": 21.3469,
+      "mittel_vorh": 20.7617,
+      "bias": -0.5852,
+      "rmse": 4.14695,
+      "r2": 0.666037,
+      "bias_prozent": -2.74139
+     },
+     "H2_p2.0": {
+      "n": 1878,
+      "mittel_beob": 21.3469,
+      "mittel_vorh": 20.799,
+      "bias": -0.547813,
+      "rmse": 4.04222,
+      "r2": 0.682692,
+      "bias_prozent": -2.56625
+     },
+     "H3_p2.0": {
+      "n": 1878,
+      "mittel_beob": 21.3469,
+      "mittel_vorh": 20.8544,
+      "bias": -0.492451,
+      "rmse": 4.01156,
+      "r2": 0.687487,
+      "bias_prozent": -2.3069
+     },
+     "H0_p2.5": {
+      "n": 1878,
+      "mittel_beob": 21.3469,
+      "mittel_vorh": 20.5785,
+      "bias": -0.768399,
+      "rmse": 4.67058,
+      "r2": 0.576374,
+      "bias_prozent": -3.59959
+     },
+     "H1_p2.5": {
+      "n": 1878,
+      "mittel_beob": 21.3469,
+      "mittel_vorh": 20.8191,
+      "bias": -0.527766,
+      "rmse": 4.12558,
+      "r2": 0.66947,
+      "bias_prozent": -2.47233
+     },
+     "H2_p2.5": {
+      "n": 1878,
+      "mittel_beob": 21.3469,
+      "mittel_vorh": 20.8523,
+      "bias": -0.494524,
+      "rmse": 4.0218,
+      "r2": 0.68589,
+      "bias_prozent": -2.31661
+     },
+     "H3_p2.5": {
+      "n": 1878,
+      "mittel_beob": 21.3469,
+      "mittel_vorh": 20.8942,
+      "bias": -0.45263,
+      "rmse": 3.99611,
+      "r2": 0.68989,
+      "bias_prozent": -2.12036
+     },
+     "H0_p3.0": {
+      "n": 1878,
+      "mittel_beob": 21.3469,
+      "mittel_vorh": 20.6265,
+      "bias": -0.720371,
+      "rmse": 4.66131,
+      "r2": 0.578053,
+      "bias_prozent": -3.3746
+     },
+     "H1_p3.0": {
+      "n": 1878,
+      "mittel_beob": 21.3469,
+      "mittel_vorh": 20.8553,
+      "bias": -0.491588,
+      "rmse": 4.1145,
+      "r2": 0.671242,
+      "bias_prozent": -2.30286
+     },
+     "H2_p3.0": {
+      "n": 1878,
+      "mittel_beob": 21.3469,
+      "mittel_vorh": 20.886,
+      "bias": -0.460876,
+      "rmse": 4.01138,
+      "r2": 0.687516,
+      "bias_prozent": -2.15899
+     },
+     "H3_p3.0": {
+      "n": 1878,
+      "mittel_beob": 21.3469,
+      "mittel_vorh": 20.9196,
+      "bias": -0.427278,
+      "rmse": 3.9891,
+      "r2": 0.690978,
+      "bias_prozent": -2.0016
+     }
+    },
+    "gueltigkeit": {
+     "bhd_cm": {
+      "min": 7.0,
+      "p01": 7.8,
+      "p50": 28.2,
+      "p99": 79.2,
+      "max": 106.5
+     },
+     "hoehe_m": {
+      "min": 2.2,
+      "p01": 7.7,
+      "p50": 21.1,
+      "p99": 37.2,
+      "max": 47.0
+     },
+     "g_m2_ha": {
+      "min": 4.0,
+      "p01": 4.0,
+      "p50": 28.0,
+      "p99": 64.0,
+      "max": 88.0
+     },
+     "bonitaet_m": {
+      "min": 10.042,
+      "p01": 13.4324,
+      "p50": 27.8509,
+      "p99": 50.2005,
+      "max": 54.0739
+     },
+     "rel_bhd": {
+      "min": 0.340166,
+      "p01": 0.427921,
+      "p50": 1.02561,
+      "p99": 3.34023,
+      "max": 8.28307
+     }
+    }
+   },
+   "aln": {
+    "form": "H3",
+    "exponent_p": 3.0,
+    "variablen": [
+     "a_0",
+     "a_bonitaet",
+     "a_g",
+     "a_ln_rel_bhd",
+     "b_0",
+     "b_bonitaet",
+     "b_g",
+     "b_ln_rel_bhd"
+    ],
+    "b": {
+     "a_0": 2.01686,
+     "a_bonitaet": 0.0157864,
+     "a_g": -0.00886293,
+     "a_ln_rel_bhd": 0.109488,
+     "b_0": 0.320726,
+     "b_bonitaet": -0.00314307,
+     "b_g": -0.000268083,
+     "b_ln_rel_bhd": 0.00990379
+    },
+    "se_trakt_cluster": {
+     "a_0": 0.193262,
+     "a_bonitaet": 0.00929393,
+     "a_g": 0.00746488,
+     "a_ln_rel_bhd": 0.160882,
+     "b_0": 0.00882761,
+     "b_bonitaet": 0.000326482,
+     "b_g": 0.000303984,
+     "b_ln_rel_bhd": 0.00347628
+    },
+    "n_baeume": 1203,
+    "n_trakte": 356,
+    "laender": [
+     "16"
+    ],
+    "bonitaet_bezug_m": 29.0,
+    "auswahl": "H3_p3.0",
+    "kreuzvalidierung_trakte_10fach": {
+     "H0_p2.0": {
+      "n": 1203,
+      "mittel_beob": 18.8894,
+      "mittel_vorh": 17.9736,
+      "bias": -0.915806,
+      "rmse": 4.44535,
+      "r2": 0.50498,
+      "bias_prozent": -4.84824
+     },
+     "H1_p2.0": {
+      "n": 1203,
+      "mittel_beob": 18.8894,
+      "mittel_vorh": 18.3335,
+      "bias": -0.555945,
+      "rmse": 3.88917,
+      "r2": 0.621099,
+      "bias_prozent": -2.94315
+     },
+     "H2_p2.0": {
+      "n": 1203,
+      "mittel_beob": 18.8894,
+      "mittel_vorh": 18.4037,
+      "bias": -0.48576,
+      "rmse": 3.69189,
+      "r2": 0.658565,
+      "bias_prozent": -2.57159
+     },
+     "H3_p2.0": {
+      "n": 1203,
+      "mittel_beob": 18.8894,
+      "mittel_vorh": 18.4307,
+      "bias": -0.458716,
+      "rmse": 3.6465,
+      "r2": 0.666909,
+      "bias_prozent": -2.42843
+     },
+     "H0_p2.5": {
+      "n": 1203,
+      "mittel_beob": 18.8894,
+      "mittel_vorh": 18.0495,
+      "bias": -0.839904,
+      "rmse": 4.42619,
+      "r2": 0.509237,
+      "bias_prozent": -4.44642
+     },
+     "H1_p2.5": {
+      "n": 1203,
+      "mittel_beob": 18.8894,
+      "mittel_vorh": 18.3772,
+      "bias": -0.512223,
+      "rmse": 3.84611,
+      "r2": 0.629443,
+      "bias_prozent": -2.71169
+     },
+     "H2_p2.5": {
+      "n": 1203,
+      "mittel_beob": 18.8894,
+      "mittel_vorh": 18.4384,
+      "bias": -0.451015,
+      "rmse": 3.65705,
+      "r2": 0.664979,
+      "bias_prozent": -2.38766
+     },
+     "H3_p2.5": {
+      "n": 1203,
+      "mittel_beob": 18.8894,
+      "mittel_vorh": 18.4603,
+      "bias": -0.429173,
+      "rmse": 3.60766,
+      "r2": 0.673967,
+      "bias_prozent": -2.27203
+     },
+     "H0_p3.0": {
+      "n": 1203,
+      "mittel_beob": 18.8894,
+      "mittel_vorh": 18.0983,
+      "bias": -0.791146,
+      "rmse": 4.41497,
+      "r2": 0.511722,
+      "bias_prozent": -4.1883
+     },
+     "H1_p3.0": {
+      "n": 1203,
+      "mittel_beob": 18.8894,
+      "mittel_vorh": 18.406,
+      "bias": -0.483442,
+      "rmse": 3.8224,
+      "r2": 0.633997,
+      "bias_prozent": -2.55933
+     },
+     "H2_p3.0": {
+      "n": 1203,
+      "mittel_beob": 18.8894,
+      "mittel_vorh": 18.4613,
+      "bias": -0.428129,
+      "rmse": 3.63811,
+      "r2": 0.668438,
+      "bias_prozent": -2.2665
+     },
+     "H3_p3.0": {
+      "n": 1203,
+      "mittel_beob": 18.8894,
+      "mittel_vorh": 18.4802,
+      "bias": -0.40924,
+      "rmse": 3.58684,
+      "r2": 0.677718,
+      "bias_prozent": -2.1665
+     }
+    },
+    "gueltigkeit": {
+     "bhd_cm": {
+      "min": 7.0,
+      "p01": 7.8,
+      "p50": 25.7,
+      "p99": 79.6,
+      "max": 125.0
+     },
+     "hoehe_m": {
+      "min": 4.0,
+      "p01": 6.6,
+      "p50": 18.8,
+      "p99": 33.6,
+      "max": 42.5
+     },
+     "g_m2_ha": {
+      "min": 4.0,
+      "p01": 4.0,
+      "p50": 28.0,
+      "p99": 68.0,
+      "max": 96.0
+     },
+     "bonitaet_m": {
+      "min": 8.11517,
+      "p01": 11.68,
+      "p50": 28.5938,
+      "p99": 49.3829,
+      "max": 53.1479
+     },
+     "rel_bhd": {
+      "min": 0.380073,
+      "p01": 0.469986,
+      "p50": 1.08537,
+      "p99": 3.12651,
+      "max": 5.7239
+     }
+    }
+   }
+  },
+  "vergleich_sharma_2019": {
+   "buche": {
+    "sharma_2019": {
+     "n": 903,
+     "mittel_beob": 26.6433,
+     "mittel_vorh": 26.213,
+     "bias": -0.430324,
+     "rmse": 3.90504,
+     "r2": 0.752598,
+     "bias_prozent": -1.61513
+    },
+    "eigene_hoehenkurve": {
+     "n": 903,
+     "mittel_beob": 26.6433,
+     "mittel_vorh": 26.3171,
+     "bias": -0.326201,
+     "rmse": 3.75813,
+     "r2": 0.770862,
+     "bias_prozent": -1.22433
+    },
+    "hinweis": "Sharma mit gemessener Kronenschicht und HDOM aus gemessenen Höhen (begünstigt Sharma); eigenes Modell nur mit Bonität und Bestandesgrößen"
+   },
+   "fichte": {
+    "sharma_2019": {
+     "n": 1193,
+     "mittel_beob": 24.438,
+     "mittel_vorh": 24.7117,
+     "bias": 0.273758,
+     "rmse": 2.85667,
+     "r2": 0.8723,
+     "bias_prozent": 1.12021
+    },
+    "eigene_hoehenkurve": {
+     "n": 1193,
+     "mittel_beob": 24.438,
+     "mittel_vorh": 23.9941,
+     "bias": -0.443882,
+     "rmse": 3.38212,
+     "r2": 0.821002,
+     "bias_prozent": -1.81636
+    },
+    "hinweis": "Sharma mit gemessener Kronenschicht und HDOM aus gemessenen Höhen (begünstigt Sharma); eigenes Modell nur mit Bonität und Bestandesgrößen"
+   },
+   "kiefer": {
+    "sharma_2019": {
+     "n": 701,
+     "mittel_beob": 22.9815,
+     "mittel_vorh": 23.3105,
+     "bias": 0.329086,
+     "rmse": 2.63447,
+     "r2": 0.788882,
+     "bias_prozent": 1.43196
+    },
+    "eigene_hoehenkurve": {
+     "n": 701,
+     "mittel_beob": 22.9815,
+     "mittel_vorh": 22.8024,
+     "bias": -0.179008,
+     "rmse": 2.8553,
+     "r2": 0.752004,
+     "bias_prozent": -0.778925
+    },
+    "hinweis": "Sharma mit gemessener Kronenschicht und HDOM aus gemessenen Höhen (begünstigt Sharma); eigenes Modell nur mit Bonität und Bestandesgrößen"
+   },
+   "eiche": {
+    "sharma_2019": {
+     "n": 320,
+     "mittel_beob": 23.9291,
+     "mittel_vorh": 23.8138,
+     "bias": -0.11526,
+     "rmse": 3.58687,
+     "r2": 0.670927,
+     "bias_prozent": -0.481675
+    },
+    "eigene_hoehenkurve": {
+     "n": 320,
+     "mittel_beob": 23.9291,
+     "mittel_vorh": 23.2416,
+     "bias": -0.687445,
+     "rmse": 3.48358,
+     "r2": 0.689606,
+     "bias_prozent": -2.87285
+    },
+    "hinweis": "Sharma mit gemessener Kronenschicht und HDOM aus gemessenen Höhen (begünstigt Sharma); eigenes Modell nur mit Bonität und Bestandesgrößen"
+   },
+   "laerche": {
+    "sharma_2019": {
+     "n": 155,
+     "mittel_beob": 25.7445,
+     "mittel_vorh": 26.4547,
+     "bias": 0.710164,
+     "rmse": 2.82427,
+     "r2": 0.790462,
+     "bias_prozent": 2.75851
+    },
+    "eigene_hoehenkurve": {
+     "n": 155,
+     "mittel_beob": 25.7445,
+     "mittel_vorh": 25.6982,
+     "bias": -0.0463426,
+     "rmse": 2.99822,
+     "r2": 0.763856,
+     "bias_prozent": -0.18001
+    },
+    "hinweis": "Sharma mit gemessener Kronenschicht und HDOM aus gemessenen Höhen (begünstigt Sharma); eigenes Modell nur mit Bonität und Bestandesgrößen"
+   },
+   "douglasie": {
+    "sharma_2019": {
+     "n": 417,
+     "mittel_beob": 24.4269,
+     "mittel_vorh": 23.733,
+     "bias": -0.693837,
+     "rmse": 3.21771,
+     "r2": 0.874318,
+     "bias_prozent": -2.84047
+    },
+    "eigene_hoehenkurve": {
+     "n": 417,
+     "mittel_beob": 24.4269,
+     "mittel_vorh": 24.4452,
+     "bias": 0.0183595,
+     "rmse": 2.99497,
+     "r2": 0.891117,
+     "bias_prozent": 0.0751613
+    },
+    "hinweis": "Sharma mit gemessener Kronenschicht und HDOM aus gemessenen Höhen (begünstigt Sharma); eigenes Modell nur mit Bonität und Bestandesgrößen"
+   },
+   "tanne": {
+    "sharma_2019": {
+     "n": 698,
+     "mittel_beob": 25.4658,
+     "mittel_vorh": 23.8286,
+     "bias": -1.63716,
+     "rmse": 5.68139,
+     "r2": 0.564156,
+     "bias_prozent": -6.42887
+    },
+    "eigene_hoehenkurve": {
+     "n": 698,
+     "mittel_beob": 25.4658,
+     "mittel_vorh": 25.6258,
+     "bias": 0.160033,
+     "rmse": 3.34838,
+     "r2": 0.848613,
+     "bias_prozent": 0.628422
+    },
+    "hinweis": "Sharma mit gemessener Kronenschicht und HDOM aus gemessenen Höhen (begünstigt Sharma); eigenes Modell nur mit Bonität und Bestandesgrößen"
+   },
+   "alh": {
+    "sharma_2019": {
+     "n": 336,
+     "mittel_beob": 21.4661,
+     "mittel_vorh": 21.8815,
+     "bias": 0.415449,
+     "rmse": 3.1508,
+     "r2": 0.836141,
+     "bias_prozent": 1.93537
+    },
+    "eigene_hoehenkurve": {
+     "n": 336,
+     "mittel_beob": 21.4661,
+     "mittel_vorh": 21.0717,
+     "bias": -0.394396,
+     "rmse": 3.9591,
+     "r2": 0.741284,
+     "bias_prozent": -1.8373
+    },
+    "hinweis": "Sharma mit gemessener Kronenschicht und HDOM aus gemessenen Höhen (begünstigt Sharma); eigenes Modell nur mit Bonität und Bestandesgrößen"
+   },
+   "aln": {
+    "sharma_2019": {
+     "n": 205,
+     "mittel_beob": 19.4917,
+     "mittel_vorh": 20.3519,
+     "bias": 0.860191,
+     "rmse": 2.99691,
+     "r2": 0.741138,
+     "bias_prozent": 4.41311
+    },
+    "eigene_hoehenkurve": {
+     "n": 205,
+     "mittel_beob": 19.4917,
+     "mittel_vorh": 18.8067,
+     "bias": -0.684986,
+     "rmse": 3.33488,
+     "r2": 0.679461,
+     "bias_prozent": -3.51424
+    },
+    "hinweis": "Sharma mit gemessener Kronenschicht und HDOM aus gemessenen Höhen (begünstigt Sharma); eigenes Modell nur mit Bonität und Bestandesgrößen"
+   }
+  }
+ },
+ "mortalitaet": {
+  "form": "lambda = exp(art_* + b_ln_bhd·ln(BHD cm) + b_bhd_10·BHD/10 + b_bal_10·BAL/10 + b_g_10·G/10); P(Tod in einem Jahr) = 1 - exp(-lambda); Grundsterblichkeit = lambda · faktor_grundsterblichkeit",
+  "variablen": [
+   "art_buche",
+   "art_fichte",
+   "art_kiefer",
+   "art_eiche",
+   "art_laerche",
+   "art_douglasie",
+   "art_tanne",
+   "art_alh",
+   "art_aln",
+   "ln_bhd",
+   "bhd_10",
+   "bal_10",
+   "g_10"
+  ],
+  "b": {
+   "art_buche": -0.0608938,
+   "art_fichte": 0.624522,
+   "art_kiefer": 0.572304,
+   "art_eiche": 0.243687,
+   "art_laerche": -0.424488,
+   "art_douglasie": -0.535108,
+   "art_tanne": -0.289886,
+   "art_alh": 0.312153,
+   "art_aln": 1.32533,
+   "ln_bhd": -2.34087,
+   "bhd_10": 0.626295,
+   "bal_10": 0.218408,
+   "g_10": -0.0830187
+  },
+  "se_klassisch": {
+   "art_buche": 0.392231,
+   "art_fichte": 0.391198,
+   "art_kiefer": 0.396261,
+   "art_eiche": 0.412234,
+   "art_laerche": 0.50895,
+   "art_douglasie": 0.415654,
+   "art_tanne": 0.410973,
+   "art_alh": 0.390927,
+   "art_aln": 0.378417,
+   "ln_bhd": 0.161543,
+   "bhd_10": 0.0532905,
+   "bal_10": 0.0349349,
+   "g_10": 0.0334366
+  },
+  "se_trakt_cluster": {
+   "art_buche": 0.566868,
+   "art_fichte": 0.559604,
+   "art_kiefer": 0.600855,
+   "art_eiche": 0.585283,
+   "art_laerche": 0.694648,
+   "art_douglasie": 0.59713,
+   "art_tanne": 0.585048,
+   "art_alh": 0.569001,
+   "art_aln": 0.570794,
+   "ln_bhd": 0.246652,
+   "bhd_10": 0.0900809,
+   "bal_10": 0.0413443,
+   "g_10": 0.0470144
+  },
+  "n_baeume": 21875,
+  "n_tote": 942,
+  "deviance": 7019.73,
+  "raten_beobachtet_2012_2022": {
+   "buche": {
+    "probebaeume": 3593,
+    "abgestorben": 104,
+    "rate_je_jahr_probebaeume": 0.00313245,
+    "rate_je_jahr_stammzahl": 0.00521425,
+    "laender": [
+     "16"
+    ]
+   },
+   "fichte": {
+    "probebaeume": 8029,
+    "abgestorben": 395,
+    "rate_je_jahr_probebaeume": 0.00579683,
+    "rate_je_jahr_stammzahl": 0.0093839,
+    "laender": [
+     "16"
+    ]
+   },
+   "kiefer": {
+    "probebaeume": 2938,
+    "abgestorben": 145,
+    "rate_je_jahr_probebaeume": 0.00528186,
+    "rate_je_jahr_stammzahl": 0.0109975,
+    "laender": [
+     "16"
+    ]
+   },
+   "eiche": {
+    "probebaeume": 1194,
+    "abgestorben": 45,
+    "rate_je_jahr_probebaeume": 0.00384796,
+    "rate_je_jahr_stammzahl": 0.00661601,
+    "laender": [
+     "16"
+    ]
+   },
+   "laerche": {
+    "probebaeume": 559,
+    "abgestorben": 9,
+    "rate_je_jahr_probebaeume": 0.00177273,
+    "rate_je_jahr_stammzahl": 0.00541157,
+    "laender": [
+     "16"
+    ]
+   },
+   "douglasie": {
+    "probebaeume": 1875,
+    "abgestorben": 33,
+    "rate_je_jahr_probebaeume": 0.00189891,
+    "rate_je_jahr_stammzahl": 0.00709291,
+    "laender": [
+     "14",
+     "15",
+     "16",
+     "3",
+     "6",
+     "9"
+    ]
+   },
+   "tanne": {
+    "probebaeume": 1702,
+    "abgestorben": 41,
+    "rate_je_jahr_probebaeume": 0.0025645,
+    "rate_je_jahr_stammzahl": 0.00312252,
+    "laender": [
+     "14",
+     "15",
+     "16",
+     "3",
+     "6",
+     "9"
+    ]
+   },
+   "alh": {
+    "probebaeume": 1245,
+    "abgestorben": 64,
+    "rate_je_jahr_probebaeume": 0.0054039,
+    "rate_je_jahr_stammzahl": 0.012564,
+    "laender": [
+     "16"
+    ]
+   },
+   "aln": {
+    "probebaeume": 740,
+    "abgestorben": 106,
+    "rate_je_jahr_probebaeume": 0.0149791,
+    "rate_je_jahr_stammzahl": 0.0211871,
+    "laender": [
+     "16"
+    ]
+   }
+  },
+  "tote_nach_bhd_klasse": [
+   {
+    "bhd_cm": [
+     7,
+     15
+    ],
+    "n": 1617,
+    "tote_beob": 218.0,
+    "tote_vorh": 213.411
+   },
+   {
+    "bhd_cm": [
+     15,
+     25
+    ],
+    "n": 4280,
+    "tote_beob": 232.0,
+    "tote_vorh": 237.249
+   },
+   {
+    "bhd_cm": [
+     25,
+     40
+    ],
+    "n": 8391,
+    "tote_beob": 253.0,
+    "tote_vorh": 279.439
+   },
+   {
+    "bhd_cm": [
+     40,
+     60
+    ],
+    "n": 6030,
+    "tote_beob": 182.0,
+    "tote_vorh": 157.086
+   },
+   {
+    "bhd_cm": [
+     60,
+     200
+    ],
+    "n": 1557,
+    "tote_beob": 57.0,
+    "tote_vorh": 54.5875
+   }
+  ],
+  "teilperioden_ci2017": {
+   "alh": {
+    "baeume": 162,
+    "tote_2012_2017": 3,
+    "tote_2017_2022": 8,
+    "genutzt_2012_2017": 12,
+    "genutzt_2017_2022": 3,
+    "rate_2012_2017": 0.00345927,
+    "rate_2017_2022": 0.0123083,
+    "rate_2012_2022": 0.00725018
+   },
+   "alle": {
+    "baeume": 2406,
+    "tote_2012_2017": 38,
+    "tote_2017_2022": 81,
+    "genutzt_2012_2017": 243,
+    "genutzt_2017_2022": 260,
+    "rate_2012_2017": 0.00297594,
+    "rate_2017_2022": 0.00934131,
+    "rate_2012_2022": 0.00555031
+   },
+   "aln": {
+    "baeume": 87,
+    "tote_2012_2017": 5,
+    "tote_2017_2022": 5,
+    "genutzt_2012_2017": 13,
+    "genutzt_2017_2022": 2,
+    "rate_2012_2017": 0.0110855,
+    "rate_2017_2022": 0.0163977,
+    "rate_2012_2022": 0.0132283
+   },
+   "buche": {
+    "baeume": 444,
+    "tote_2012_2017": 1,
+    "tote_2017_2022": 8,
+    "genutzt_2012_2017": 28,
+    "genutzt_2017_2022": 32,
+    "rate_2012_2017": 0.000429136,
+    "rate_2017_2022": 0.00463584,
+    "rate_2012_2022": 0.00221896
+   },
+   "douglasie": {
+    "baeume": 6,
+    "tote_2012_2017": 0,
+    "tote_2017_2022": 0,
+    "genutzt_2012_2017": 0,
+    "genutzt_2017_2022": 0,
+    "rate_2012_2017": 0.0,
+    "rate_2017_2022": 0.0,
+    "rate_2012_2022": 0.0
+   },
+   "eiche": {
+    "baeume": 121,
+    "tote_2012_2017": 6,
+    "tote_2017_2022": 6,
+    "genutzt_2012_2017": 6,
+    "genutzt_2017_2022": 1,
+    "rate_2012_2017": 0.00930846,
+    "rate_2017_2022": 0.0124159,
+    "rate_2012_2022": 0.0106399
+   },
+   "fichte": {
+    "baeume": 1141,
+    "tote_2012_2017": 11,
+    "tote_2017_2022": 42,
+    "genutzt_2012_2017": 142,
+    "genutzt_2017_2022": 206,
+    "rate_2012_2017": 0.00182155,
+    "rate_2017_2022": 0.0111598,
+    "rate_2012_2022": 0.00540687
+   },
+   "kiefer": {
+    "baeume": 358,
+    "tote_2012_2017": 9,
+    "tote_2017_2022": 9,
+    "genutzt_2012_2017": 34,
+    "genutzt_2017_2022": 12,
+    "rate_2012_2017": 0.0046309,
+    "rate_2017_2022": 0.00647013,
+    "rate_2012_2022": 0.00539815
+   },
+   "laerche": {
+    "baeume": 84,
+    "tote_2012_2017": 2,
+    "tote_2017_2022": 2,
+    "genutzt_2012_2017": 8,
+    "genutzt_2017_2022": 4,
+    "rate_2012_2017": 0.00453683,
+    "rate_2017_2022": 0.00636954,
+    "rate_2012_2022": 0.0052992
+   },
+   "tanne": {
+    "baeume": 3,
+    "tote_2012_2017": 1,
+    "tote_2017_2022": 1,
+    "genutzt_2012_2017": 0,
+    "genutzt_2017_2022": 0,
+    "rate_2012_2017": 0.0562096,
+    "rate_2017_2022": 0.103236,
+    "rate_2012_2022": 0.072788
+   }
+  },
+  "faktor_grundsterblichkeit": 0.536175,
+  "gueltigkeit": {
+   "bhd_cm": {
+    "min": 7.0,
+    "p01": 8.9,
+    "p50": 33.9,
+    "p99": 80.7,
+    "max": 143.8
+   },
+   "bal_m2_ha": {
+    "min": 0.0,
+    "p01": 0.0,
+    "p50": 16.0,
+    "p99": 56.0,
+    "max": 88.0
+   },
+   "g_m2_ha": {
+    "min": 4.0,
+    "p01": 8.0,
+    "p50": 36.0,
+    "p99": 72.0,
+    "max": 100.0
+   }
+  }
+ },
+ "einwuchs": {
+  "daten": "Thüringen, Traktecken mit Probebäumen in beiden Inventuren",
+  "modelle": {
+   "G": {
+    "b": [
+     3.33043,
+     -0.611558
+    ],
+    "se_klassisch": [
+     0.127528,
+     0.0534972
+    ],
+    "se_trakt_cluster": [
+     0.136311,
+     0.0548809
+    ],
+    "deviance": 1388300.0,
+    "deviance_null": 1550060.0,
+    "dispersion": 1087.92,
+    "form": "Einwuchs (Stämme/ha/a) = exp(b0 + b1·G/10)"
+   },
+   "lnT": {
+    "b": [
+     2.92658,
+     0.498606
+    ],
+    "se_klassisch": [
+     0.117226,
+     0.0527717
+    ],
+    "se_trakt_cluster": [
+     0.125429,
+     0.0563777
+    ],
+    "deviance": 1418210.0,
+    "deviance_null": 1550060.0,
+    "dispersion": 1169.84,
+    "form": "Einwuchs = exp(b0 + b1·ln T), T = exp(-c_mischung·G)"
+   },
+   "G_kleine_baeume": {
+    "b": [
+     3.08501,
+     -0.618074,
+     0.318252
+    ],
+    "se_klassisch": [
+     0.139341,
+     0.0540031,
+     0.0552541
+    ],
+    "se_trakt_cluster": [
+     0.141778,
+     0.0532863,
+     0.057686
+    ],
+    "deviance": 1353790.0,
+    "deviance_null": 1550060.0,
+    "dispersion": 1131.22,
+    "form": "Einwuchs = exp(b0 + b1·G/10 + b2·ln(1 + N_unter_15cm/100))"
+   },
+   "nach_g_klasse": [
+    {
+     "g_klasse": [
+      0,
+      12
+     ],
+     "periode": "2002-2012",
+     "traktecken": 120,
+     "einwuchs_stamm_ha_a": 17.3754
+    },
+    {
+     "g_klasse": [
+      0,
+      12
+     ],
+     "periode": "2012-2022",
+     "traktecken": 173,
+     "einwuchs_stamm_ha_a": 19.8478
+    },
+    {
+     "g_klasse": [
+      12,
+      20
+     ],
+     "periode": "2002-2012",
+     "traktecken": 246,
+     "einwuchs_stamm_ha_a": 13.2769
+    },
+    {
+     "g_klasse": [
+      12,
+      20
+     ],
+     "periode": "2012-2022",
+     "traktecken": 269,
+     "einwuchs_stamm_ha_a": 12.0457
+    },
+    {
+     "g_klasse": [
+      20,
+      28
+     ],
+     "periode": "2002-2012",
+     "traktecken": 366,
+     "einwuchs_stamm_ha_a": 6.32639
+    },
+    {
+     "g_klasse": [
+      20,
+      28
+     ],
+     "periode": "2012-2022",
+     "traktecken": 454,
+     "einwuchs_stamm_ha_a": 9.48827
+    },
+    {
+     "g_klasse": [
+      28,
+      36
+     ],
+     "periode": "2002-2012",
+     "traktecken": 453,
+     "einwuchs_stamm_ha_a": 2.22487
+    },
+    {
+     "g_klasse": [
+      28,
+      36
+     ],
+     "periode": "2012-2022",
+     "traktecken": 549,
+     "einwuchs_stamm_ha_a": 5.49465
+    },
+    {
+     "g_klasse": [
+      36,
+      200
+     ],
+     "periode": "2002-2012",
+     "traktecken": 794,
+     "einwuchs_stamm_ha_a": 1.41602
+    },
+    {
+     "g_klasse": [
+      36,
+      200
+     ],
+     "periode": "2012-2022",
+     "traktecken": 1002,
+     "einwuchs_stamm_ha_a": 2.43832
+    }
+   ],
+   "nach_kleinen_baeumen": [
+    {
+     "n_unter_15cm_je_ha": [
+      0,
+      1
+     ],
+     "traktecken": 3003,
+     "einwuchs_stamm_ha_a": 5.17781,
+     "g_mittel": 30.3696
+    },
+    {
+     "n_unter_15cm_je_ha": [
+      200,
+      600
+     ],
+     "traktecken": 697,
+     "einwuchs_stamm_ha_a": 3.75567,
+     "g_mittel": 32.6714
+    },
+    {
+     "n_unter_15cm_je_ha": [
+      600,
+      100000
+     ],
+     "traktecken": 726,
+     "einwuchs_stamm_ha_a": 11.1206,
+     "g_mittel": 32.573
+    }
+   ],
+   "gesamt": {
+    "2002-2012": {
+     "traktecken": 1979,
+     "einwuchs_stamm_ha_a": 4.95139,
+     "g_mittel": 31.046
+    },
+    "2012-2022": {
+     "traktecken": 2447,
+     "einwuchs_stamm_ha_a": 6.719,
+     "g_mittel": 31.132
+    }
+   },
+   "rueckvorhersage": {
+    "kalibriert_2002-2012_geprueft_2012-2022": {
+     "beob": 6.719,
+     "vorh": 4.89282,
+     "bias_prozent": -27.1793
+    },
+    "kalibriert_2012-2022_geprueft_2002-2012": {
+     "beob": 4.95139,
+     "vorh": 6.67834,
+     "bias_prozent": 34.878
+    }
+   },
+   "artenmischung": {
+    "form": "P(Art) = alpha·Grundflächenanteil der Art am Trakteck + (1 - alpha)·q_Art",
+    "alpha_oertlich": 0.464277,
+    "hintergrund_q": {
+     "buche": 0.172446,
+     "fichte": 0.438455,
+     "kiefer": 0.0124023,
+     "eiche": 0.039295,
+     "laerche": 0.010862,
+     "douglasie": 0.0,
+     "tanne": 0.0106971,
+     "alh": 0.189197,
+     "aln": 0.126645
+    },
+    "n_einwuchsbaeume": 349,
+    "anteile_beobachtet": {
+     "buche": 0.209169,
+     "fichte": 0.418338,
+     "kiefer": 0.0487106,
+     "eiche": 0.0372493,
+     "laerche": 0.0114613,
+     "douglasie": 0.0,
+     "tanne": 0.00573066,
+     "alh": 0.166189,
+     "aln": 0.103152
+    }
+   }
+  },
+  "zuwachs_7_15cm_mm_a": {
+   "buche": 2.07085,
+   "fichte": 3.1467,
+   "kiefer": 2.55872,
+   "eiche": 2.20419,
+   "laerche": 2.61305,
+   "douglasie": 3.0,
+   "tanne": 3.0,
+   "alh": 2.22662,
+   "aln": 2.49251
+  },
+  "licht_c_je_art": {
+   "buche": 0.121,
+   "fichte": 0.121,
+   "kiefer": 0.034,
+   "eiche": 0.078,
+   "laerche": 0.034,
+   "douglasie": 0.121,
+   "tanne": 0.121,
+   "alh": 0.078,
+   "aln": 0.034
+  },
+  "licht_c_zuordnung": {
+   "buche": "buche",
+   "eiche": "eiche",
+   "kiefer": "kiefer",
+   "fichte": "buche",
+   "tanne": "buche",
+   "douglasie": "buche",
+   "alh": "eiche",
+   "laerche": "kiefer",
+   "aln": "kiefer"
+  },
+  "licht_c_kennzahlen": [
+   "vm-licht-grundflaeche-koeff-buche",
+   "vm-licht-grundflaeche-koeff-eiche",
+   "vm-licht-grundflaeche-koeff-kiefer"
+  ],
+  "licht_c_offen": [
+   "fichte",
+   "tanne",
+   "douglasie",
+   "alh",
+   "laerche",
+   "aln"
+  ]
+ },
+ "verjuengung": {
+  "hoehenklassen_m": [
+   [
+    0.1,
+    0.5
+   ],
+   [
+    0.5,
+    1.3
+   ],
+   [
+    1.3,
+    3.0
+   ],
+   [
+    3.0,
+    6.0
+   ],
+   [
+    6.0,
+    null
+   ]
+  ],
+  "ligot": {
+   "buche": {
+    "b": 2.431,
+    "c": 3.964,
+    "kennzahlen": [
+     "vm-hoehe-licht-b-buche",
+     "vm-hoehe-licht-c-buche"
+    ]
+   },
+   "eiche": {
+    "b": 2.059,
+    "c": 10.257,
+    "kennzahlen": [
+     "vm-hoehe-licht-b-eiche",
+     "vm-hoehe-licht-c-eiche (Wert überwachsen)"
+    ]
+   }
+  },
+  "ligot_zuordnung": {
+   "buche": "buche",
+   "tanne": "buche",
+   "fichte": "buche",
+   "douglasie": "buche",
+   "alh": "buche",
+   "eiche": "eiche",
+   "kiefer": "eiche",
+   "laerche": "eiche",
+   "aln": "eiche"
+  },
+  "schattensterben_je_jahr": {
+   "buche": 0.037,
+   "ahorn": 0.128902,
+   "kennzahlen": [
+    "vm-sterben-jaehrlich-buche-schatten",
+    "vm-sterben-3j-ahorn-schatten (Mitte, auf 1 Jahr)"
+   ]
+  },
+  "schattensterben_zuordnung": {
+   "buche": "buche",
+   "tanne": "buche",
+   "fichte": "ahorn",
+   "douglasie": "ahorn",
+   "alh": "ahorn",
+   "eiche": "ahorn",
+   "kiefer": "ahorn",
+   "laerche": "ahorn",
+   "aln": "ahorn"
+  },
+  "kompensation_licht_prozent": {
+   "buche": 3.5,
+   "eiche": 10,
+   "kennzahlen": [
+    "vm-kompensation-buche (Mitte)",
+    "vm-kompensation-eiche"
+   ]
+  },
+  "kompensation_zuordnung": {
+   "buche": "buche",
+   "tanne": "buche",
+   "fichte": "buche",
+   "douglasie": "buche",
+   "alh": "buche",
+   "eiche": "eiche",
+   "kiefer": "eiche",
+   "laerche": "eiche",
+   "aln": "eiche"
+  },
+  "sterben_bei_vollem_licht_je_jahr": 0.01,
+  "licht_volle_ueberlebensrate_prozent": 20.0,
+  "spielannahmen": [
+   "Zuordnung der Arten zu Buche/Eiche bzw. Buche/Ahorn nach Schattentoleranz",
+   "Sterberate 1 %/a ab 20 % Licht, linear zwischen Kompensationspunkt und 20 %",
+   "unter dem Kompensationspunkt steigt die Sterberate bis zum Doppelten",
+   "Ligot-Funktion mit alpha = 0 und über 3 m Höhe extrapoliert",
+   "Höhenklassen 0,1-0,5-1,3-3-6 m und Derbholzschwelle bei der Höhe der Höhenkurve für 7 cm"
+  ],
+  "ansamung_pflanzen_ha_a": 69.5925,
+  "ansamung_kalibrierung": {
+   "ziel_einwuchs_stamm_ha_a": 5.8352,
+   "g_mittel_m2_ha": 31.089,
+   "licht_prozent": 5.38357,
+   "c_mischung": 0.0939824,
+   "hoehe_derbholzschwelle_m_annahme": 9.0,
+   "durchlass_gewichtet": 0.0838481,
+   "artenanteile_mittel": {
+    "alh": 0.0743513,
+    "aln": 0.0464747,
+    "buche": 0.216478,
+    "douglasie": 0.00311507,
+    "eiche": 0.0685078,
+    "fichte": 0.396902,
+    "kiefer": 0.160655,
+    "laerche": 0.0328092,
+    "tanne": 0.000707712
+   },
+   "bedeutung": "Pflanzen je ha und Jahr, die in die Höhenklasse 0,1-0,5 m eintreten, verteilt nach der Artenmischung des Einwuchses; so kalibriert, dass der Gleichgewichtsfluss der Verjüngungsschicht bei mittlerer Thüringer Grundfläche und Artenmischung den mittleren BWI-Einwuchs beider Perioden trifft"
+  },
+  "vergleich_gleichgewicht_bwi": [
+   {
+    "g_m2_ha": 5,
+    "licht_prozent": 62.5057,
+    "verjuengungsschicht_gleichgewicht": 55.7162,
+    "bwi_modell_G": 20.5868
+   },
+   {
+    "g_m2_ha": 10,
+    "licht_prozent": 39.0697,
+    "verjuengungsschicht_gleichgewicht": 55.5416,
+    "bwi_modell_G": 15.1632
+   },
+   {
+    "g_m2_ha": 15,
+    "licht_prozent": 24.4208,
+    "verjuengungsschicht_gleichgewicht": 54.9019,
+    "bwi_modell_G": 11.1684
+   },
+   {
+    "g_m2_ha": 20,
+    "licht_prozent": 15.2644,
+    "verjuengungsschicht_gleichgewicht": 26.0172,
+    "bwi_modell_G": 8.2261
+   },
+   {
+    "g_m2_ha": 25,
+    "licht_prozent": 9.54111,
+    "verjuengungsschicht_gleichgewicht": 12.2029,
+    "bwi_modell_G": 6.05893
+   },
+   {
+    "g_m2_ha": 30,
+    "licht_prozent": 5.96374,
+    "verjuengungsschicht_gleichgewicht": 6.60174,
+    "bwi_modell_G": 4.4627
+   },
+   {
+    "g_m2_ha": 35,
+    "licht_prozent": 3.72768,
+    "verjuengungsschicht_gleichgewicht": 3.89024,
+    "bwi_modell_G": 3.287
+   },
+   {
+    "g_m2_ha": 40,
+    "licht_prozent": 2.33001,
+    "verjuengungsschicht_gleichgewicht": 1.27131,
+    "bwi_modell_G": 2.42104
+   }
+  ]
+ },
+ "volumen": {
+  "bu": {
+   "form": "f = b0 + b1/BHD + b2/H + b3·BHD/H; V = f·g·H (Derbholz mit Rinde, m³)",
+   "b": [
+    0.504159,
+    4.81574,
+    -7.66111,
+    0.104029
+   ],
+   "se": [
+    0.0240767,
+    0.800868,
+    1.15088,
+    0.019221
+   ],
+   "rmse_formzahl": 0.0251402,
+   "n_tafelwerte": 107,
+   "fehler_formzahl": {
+    "n": 107,
+    "mittel_beob": 0.497677,
+    "mittel_vorh": 0.497677,
+    "bias": 5.12923e-14,
+    "rmse": 0.0246658,
+    "r2": 0.571613,
+    "bias_prozent": 1.03064e-11
+   },
+   "gueltigkeit": {
+    "dg_cm": [
+     6.1,
+     62.6
+    ],
+    "hg_m": [
+     8.3,
+     41.2
+    ]
+   },
+   "kennzahlen": [
+    "et-bu-h245-vorrat",
+    "et-bu-h245-grundflaeche",
+    "et-bu-h245-mittelhoehe",
+    "et-bu-h245-dg",
+    "et-bu-h285-vorrat",
+    "et-bu-h285-grundflaeche",
+    "et-bu-h285-mittelhoehe",
+    "et-bu-h285-dg",
+    "et-bu-h325-vorrat",
+    "et-bu-h325-grundflaeche",
+    "et-bu-h325-mittelhoehe",
+    "et-bu-h325-dg",
+    "et-bu-h365-vorrat",
+    "et-bu-h365-grundflaeche",
+    "et-bu-h365-mittelhoehe",
+    "et-bu-h365-dg",
+    "et-bu-h405-vorrat",
+    "et-bu-h405-grundflaeche",
+    "et-bu-h405-mittelhoehe",
+    "et-bu-h405-dg"
+   ]
+  },
+  "fi": {
+   "form": "f = b0 + b1/BHD + b2/H + b3·BHD/H; V = f·g·H (Derbholz mit Rinde, m³)",
+   "b": [
+    0.578534,
+    -7.26658,
+    8.07599,
+    -0.181205
+   ],
+   "se": [
+    0.0414994,
+    0.944885,
+    0.940752,
+    0.0361701
+   ],
+   "rmse_formzahl": 0.0126341,
+   "n_tafelwerte": 82,
+   "fehler_formzahl": {
+    "n": 82,
+    "mittel_beob": 0.440152,
+    "mittel_vorh": 0.440152,
+    "bias": -2.04281e-14,
+    "rmse": 0.0123221,
+    "r2": 0.705021,
+    "bias_prozent": -4.64115e-12
+   },
+   "gueltigkeit": {
+    "dg_cm": [
+     9.0,
+     46.3
+    ],
+    "hg_m": [
+     9.5,
+     38.0
+    ]
+   },
+   "kennzahlen": [
+    "et-fi-h27-vorrat",
+    "et-fi-h27-grundflaeche",
+    "et-fi-h27-mittelhoehe",
+    "et-fi-h27-dg",
+    "et-fi-h31-vorrat",
+    "et-fi-h31-grundflaeche",
+    "et-fi-h31-mittelhoehe",
+    "et-fi-h31-dg",
+    "et-fi-h35-vorrat",
+    "et-fi-h35-grundflaeche",
+    "et-fi-h35-mittelhoehe",
+    "et-fi-h35-dg",
+    "et-fi-h39-vorrat",
+    "et-fi-h39-grundflaeche",
+    "et-fi-h39-mittelhoehe",
+    "et-fi-h39-dg",
+    "et-fi-h43-vorrat",
+    "et-fi-h43-grundflaeche",
+    "et-fi-h43-mittelhoehe",
+    "et-fi-h43-dg"
+   ]
+  },
+  "ki": {
+   "form": "f = b0 + b1/BHD + b2/H + b3·BHD/H; V = f·g·H (Derbholz mit Rinde, m³)",
+   "b": [
+    -0.0872618,
+    1.6545,
+    2.01096,
+    0.312435
+   ],
+   "se": [
+    0.0606017,
+    0.694616,
+    0.826449,
+    0.042974
+   ],
+   "rmse_formzahl": 0.0174984,
+   "n_tafelwerte": 92,
+   "fehler_formzahl": {
+    "n": 92,
+    "mittel_beob": 0.45122,
+    "mittel_vorh": 0.45122,
+    "bias": -6.73905e-14,
+    "rmse": 0.0171137,
+    "r2": 0.805037,
+    "bias_prozent": -1.49352e-11
+   },
+   "gueltigkeit": {
+    "dg_cm": [
+     8.5,
+     45.0
+    ],
+    "hg_m": [
+     10.1,
+     34.4
+    ]
+   },
+   "kennzahlen": [
+    "et-ki-h21-vorrat",
+    "et-ki-h21-grundflaeche",
+    "et-ki-h21-mittelhoehe",
+    "et-ki-h21-dg",
+    "et-ki-h25-vorrat",
+    "et-ki-h25-grundflaeche",
+    "et-ki-h25-mittelhoehe",
+    "et-ki-h25-dg",
+    "et-ki-h29-vorrat",
+    "et-ki-h29-grundflaeche",
+    "et-ki-h29-mittelhoehe",
+    "et-ki-h29-dg",
+    "et-ki-h33-vorrat",
+    "et-ki-h33-grundflaeche",
+    "et-ki-h33-mittelhoehe",
+    "et-ki-h33-dg",
+    "et-ki-h37-vorrat",
+    "et-ki-h37-grundflaeche",
+    "et-ki-h37-mittelhoehe",
+    "et-ki-h37-dg"
+   ]
+  },
+  "ei": {
+   "form": "f = b0 + b1/BHD + b2/H + b3·BHD/H; V = f·g·H (Derbholz mit Rinde, m³)",
+   "b": [
+    0.655946,
+    -0.200766,
+    -1.88103,
+    -0.0382168
+   ],
+   "se": [
+    0.0214259,
+    0.506245,
+    0.562067,
+    0.0132564
+   ],
+   "rmse_formzahl": 0.0306138,
+   "n_tafelwerte": 158,
+   "fehler_formzahl": {
+    "n": 158,
+    "mittel_beob": 0.50821,
+    "mittel_vorh": 0.50821,
+    "bias": -7.66054e-15,
+    "rmse": 0.0302238,
+    "r2": 0.53026,
+    "bias_prozent": -1.50736e-12
+   },
+   "gueltigkeit": {
+    "dg_cm": [
+     6.7,
+     70.9
+    ],
+    "hg_m": [
+     8.4,
+     38.0
+    ]
+   },
+   "kennzahlen": [
+    "et-ei-h21-vorrat",
+    "et-ei-h21-grundflaeche",
+    "et-ei-h21-mittelhoehe",
+    "et-ei-h21-dg",
+    "et-ei-h24-vorrat",
+    "et-ei-h24-grundflaeche",
+    "et-ei-h24-mittelhoehe",
+    "et-ei-h24-dg",
+    "et-ei-h27-vorrat",
+    "et-ei-h27-grundflaeche",
+    "et-ei-h27-mittelhoehe",
+    "et-ei-h27-dg",
+    "et-ei-h30-vorrat",
+    "et-ei-h30-grundflaeche",
+    "et-ei-h30-mittelhoehe",
+    "et-ei-h30-dg",
+    "et-ei-h33-vorrat",
+    "et-ei-h33-grundflaeche",
+    "et-ei-h33-mittelhoehe",
+    "et-ei-h33-dg"
+   ]
+  },
+  "dgl": {
+   "form": "f = b0 + b1/BHD + b2/H + b3·BHD/H; V = f·g·H (Derbholz mit Rinde, m³)",
+   "b": [
+    0.540211,
+    3.07443,
+    -2.80275,
+    -0.0864863
+   ],
+   "se": [
+    0.038937,
+    1.92104,
+    1.76366,
+    0.0332372
+   ],
+   "rmse_formzahl": 0.0181457,
+   "n_tafelwerte": 80,
+   "fehler_formzahl": {
+    "n": 80,
+    "mittel_beob": 0.423626,
+    "mittel_vorh": 0.423626,
+    "bias": -2.46081e-13,
+    "rmse": 0.0176863,
+    "r2": 0.414943,
+    "bias_prozent": -5.80892e-11
+   },
+   "gueltigkeit": {
+    "dg_cm": [
+     6.8,
+     71.3
+    ],
+    "hg_m": [
+     6.2,
+     46.3
+    ]
+   },
+   "kennzahlen": [
+    "et-dgl-h35-vorrat",
+    "et-dgl-h35-grundflaeche",
+    "et-dgl-h35-mittelhoehe",
+    "et-dgl-h35-dg",
+    "et-dgl-h40-vorrat",
+    "et-dgl-h40-grundflaeche",
+    "et-dgl-h40-mittelhoehe",
+    "et-dgl-h40-dg",
+    "et-dgl-h45-vorrat",
+    "et-dgl-h45-grundflaeche",
+    "et-dgl-h45-mittelhoehe",
+    "et-dgl-h45-dg",
+    "et-dgl-h50-vorrat",
+    "et-dgl-h50-grundflaeche",
+    "et-dgl-h50-mittelhoehe",
+    "et-dgl-h50-dg"
+   ]
+  }
+ },
+ "literatur": {
+  "vm-gmax-buche": {
+   "wert": 42.7,
+   "spanne": [
+    39.4,
+    42.7
+   ],
+   "einheit": "m²/ha",
+   "quelle": "hansen-nagel-2014-treegross"
+  },
+  "vm-gmax-eiche": {
+   "wert": 30.6,
+   "spanne": [
+    27.4,
+    30.6
+   ],
+   "einheit": "m²/ha",
+   "quelle": "hansen-nagel-2014-treegross"
+  },
+  "vm-gmax-fichte": {
+   "wert": 60.1,
+   "spanne": [
+    49.5,
+    60.1
+   ],
+   "einheit": "m²/ha",
+   "quelle": "hansen-nagel-2014-treegross"
+  },
+  "vm-gmax-douglasie": {
+   "wert": 66.3,
+   "spanne": [
+    52.3,
+    66.3
+   ],
+   "einheit": "m²/ha",
+   "quelle": "hansen-nagel-2014-treegross"
+  },
+  "vm-gmax-kiefer": {
+   "wert": 42.5,
+   "spanne": [
+    40.2,
+    42.5
+   ],
+   "einheit": "m²/ha",
+   "quelle": "hansen-nagel-2014-treegross"
+  },
+  "vm-licht-grundflaeche-koeff-buche": {
+   "wert": 0.121,
+   "spanne": null,
+   "einheit": "ha/m²",
+   "quelle": "ligot-2016-lichtdurchlass-mischung-struktur"
+  },
+  "vm-licht-grundflaeche-koeff-eiche": {
+   "wert": 0.078,
+   "spanne": null,
+   "einheit": "ha/m²",
+   "quelle": "ligot-2016-lichtdurchlass-mischung-struktur"
+  },
+  "vm-licht-grundflaeche-koeff-kiefer": {
+   "wert": 0.034,
+   "spanne": null,
+   "einheit": "ha/m²",
+   "quelle": "ligot-2016-lichtdurchlass-mischung-struktur"
+  },
+  "vm-totholz-k-buche": {
+   "wert": 0.054,
+   "spanne": [
+    0.048,
+    0.059
+   ],
+   "einheit": "1/a",
+   "quelle": "herrmann-2015-totholzabbau-buche-fichte-kiefer"
+  },
+  "vm-totholz-k-fichte": {
+   "wert": 0.033,
+   "spanne": [
+    0.03,
+    0.035
+   ],
+   "einheit": "1/a",
+   "quelle": "herrmann-2015-totholzabbau-buche-fichte-kiefer"
+  },
+  "vm-totholz-k-kiefer": {
+   "wert": 0.032,
+   "spanne": [
+    0.028,
+    0.035
+   ],
+   "einheit": "1/a",
+   "quelle": "herrmann-2015-totholzabbau-buche-fichte-kiefer"
+  },
+  "vm-totholz-k-frueh-eiche": {
+   "wert": 0.021,
+   "spanne": null,
+   "einheit": "1/a",
+   "quelle": "kahl-2017-zersetzungsraten-13-baumarten"
+  },
+  "vm-totholz-k-frueh-birke": {
+   "wert": 0.037,
+   "spanne": null,
+   "einheit": "1/a",
+   "quelle": "kahl-2017-zersetzungsraten-13-baumarten"
+  },
+  "vm-totholz-k-frueh-ahorn": {
+   "wert": 0.05,
+   "spanne": null,
+   "einheit": "1/a",
+   "quelle": "kahl-2017-zersetzungsraten-13-baumarten"
+  },
+  "vm-totholz-halbwert-buche": {
+   "wert": 13,
+   "spanne": null,
+   "einheit": "Jahre",
+   "quelle": "herrmann-2015-totholzabbau-buche-fichte-kiefer"
+  },
+  "vm-totholz-halbwert-fichte": {
+   "wert": 21,
+   "spanne": null,
+   "einheit": "Jahre",
+   "quelle": "herrmann-2015-totholzabbau-buche-fichte-kiefer"
+  },
+  "vm-totholz-halbwert-kiefer": {
+   "wert": 22,
+   "spanne": null,
+   "einheit": "Jahre",
+   "quelle": "herrmann-2015-totholzabbau-buche-fichte-kiefer"
+  },
+  "vm-hoechstalter-modell-buche": {
+   "wert": 300,
+   "spanne": null,
+   "einheit": "Jahre",
+   "quelle": "hansen-nagel-2014-treegross"
+  },
+  "vm-hoechstalter-modell-eiche": {
+   "wert": 600,
+   "spanne": null,
+   "einheit": "Jahre",
+   "quelle": "hansen-nagel-2014-treegross"
+  },
+  "vm-hoechstalter-modell-fichte": {
+   "wert": 240,
+   "spanne": null,
+   "einheit": "Jahre",
+   "quelle": "hansen-nagel-2014-treegross"
+  },
+  "vm-hoechstalter-modell-kiefer": {
+   "wert": 280,
+   "spanne": null,
+   "einheit": "Jahre",
+   "quelle": "hansen-nagel-2014-treegross"
+  },
+  "vm-hoechstalter-modell-douglasie": {
+   "wert": 280,
+   "spanne": null,
+   "einheit": "Jahre",
+   "quelle": "hansen-nagel-2014-treegross"
+  },
+  "vm-hoechstalter-modell-laerche": {
+   "wert": 240,
+   "spanne": null,
+   "einheit": "Jahre",
+   "quelle": "hansen-nagel-2014-treegross"
+  },
+  "vm-hoechstalter-modell-esche": {
+   "wert": 300,
+   "spanne": null,
+   "einheit": "Jahre",
+   "quelle": "hansen-nagel-2014-treegross"
+  },
+  "vm-hoechstalter-modell-moorbirke": {
+   "wert": 90,
+   "spanne": null,
+   "einheit": "Jahre",
+   "quelle": "hansen-nagel-2014-treegross"
+  },
+  "vm-mortalitaet-buche-ch": {
+   "wert": 1.3,
+   "spanne": null,
+   "einheit": "%/a",
+   "quelle": "etzold-2019-mortalitaet-schweiz"
+  },
+  "vm-mortalitaet-fichte-ch": {
+   "wert": 1.0,
+   "spanne": null,
+   "einheit": "%/a",
+   "quelle": "etzold-2019-mortalitaet-schweiz"
+  },
+  "vm-mortalitaet-kiefer-ch": {
+   "wert": 1.3,
+   "spanne": null,
+   "einheit": "%/a",
+   "quelle": "etzold-2019-mortalitaet-schweiz"
+  },
+  "vm-mortalitaet-eiche-ch": {
+   "wert": 2.0,
+   "spanne": null,
+   "einheit": "%/a",
+   "quelle": "etzold-2019-mortalitaet-schweiz"
+  },
+  "vm-mortalitaet-tanne-ch": {
+   "wert": 1.8,
+   "spanne": null,
+   "einheit": "%/a",
+   "quelle": "etzold-2019-mortalitaet-schweiz"
+  },
+  "vm-mortalitaet-alle-ch": {
+   "wert": 1.5,
+   "spanne": [
+    0,
+    13
+   ],
+   "einheit": "%/a",
+   "quelle": "etzold-2019-mortalitaet-schweiz"
+  },
+  "vm-mortalitaet-nwr-alle": {
+   "wert": 1.5,
+   "spanne": [
+    0,
+    6.5
+   ],
+   "einheit": "%/a",
+   "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten"
+  },
+  "vm-mortalitaet-nwr-buche": {
+   "wert": 1.4,
+   "spanne": null,
+   "einheit": "%/a",
+   "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten"
+  },
+  "vm-mortalitaet-nwr-fichte": {
+   "wert": 1.5,
+   "spanne": null,
+   "einheit": "%/a",
+   "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten"
+  },
+  "vm-mortalitaet-nwr-eiche": {
+   "wert": 2.0,
+   "spanne": null,
+   "einheit": "%/a",
+   "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten"
+  },
+  "et-erstdurchforstung-oberhoehe": {
+   "wert": 12,
+   "spanne": null,
+   "einheit": "m",
+   "quelle": "albert-2024-ertragstafeln-nwfva"
+  },
+  "et-zielstaerke-bu": {
+   "wert": 60,
+   "spanne": null,
+   "einheit": "cm",
+   "quelle": "albert-2024-ertragstafeln-nwfva",
+   "reihe": [
+    [
+     40.5,
+     70
+    ],
+    [
+     36.5,
+     65
+    ],
+    [
+     32.5,
+     60
+    ],
+    [
+     28.5,
+     60
+    ],
+    [
+     24.5,
+     55
+    ]
+   ]
+  },
+  "et-zielstaerke-fi": {
+   "wert": 45,
+   "spanne": null,
+   "einheit": "cm",
+   "quelle": "albert-2024-ertragstafeln-nwfva",
+   "reihe": [
+    [
+     43,
+     55
+    ],
+    [
+     39,
+     50
+    ],
+    [
+     35,
+     45
+    ],
+    [
+     31,
+     45
+    ],
+    [
+     27,
+     40
+    ]
+   ]
+  },
+  "et-zielstaerke-ki": {
+   "wert": 45,
+   "spanne": null,
+   "einheit": "cm",
+   "quelle": "albert-2024-ertragstafeln-nwfva",
+   "reihe": [
+    [
+     37,
+     50
+    ],
+    [
+     33,
+     50
+    ],
+    [
+     29,
+     45
+    ],
+    [
+     25,
+     45
+    ],
+    [
+     21,
+     40
+    ]
+   ]
+  },
+  "et-zielstaerke-ei": {
+   "wert": 70,
+   "spanne": null,
+   "einheit": "cm",
+   "quelle": "albert-2024-ertragstafeln-nwfva",
+   "reihe": [
+    [
+     33,
+     75
+    ],
+    [
+     30,
+     70
+    ],
+    [
+     27,
+     70
+    ],
+    [
+     24,
+     65
+    ],
+    [
+     21,
+     60
+    ]
+   ]
+  },
+  "et-zielstaerke-dgl": {
+   "wert": 65,
+   "spanne": null,
+   "einheit": "cm",
+   "quelle": "albert-2024-ertragstafeln-nwfva",
+   "reihe": [
+    [
+     55,
+     70
+    ],
+    [
+     50,
+     70
+    ],
+    [
+     45,
+     65
+    ],
+    [
+     40,
+     60
+    ],
+    [
+     35,
+     50
+    ]
+   ]
+  },
+  "et-z-baum-zahl-bu": {
+   "wert": 100,
+   "spanne": null,
+   "einheit": "Stück/ha",
+   "quelle": "albert-2024-ertragstafeln-nwfva",
+   "reihe": [
+    [
+     40.5,
+     80
+    ],
+    [
+     36.5,
+     90
+    ],
+    [
+     32.5,
+     100
+    ],
+    [
+     28.5,
+     110
+    ],
+    [
+     24.5,
+     120
+    ]
+   ]
+  },
+  "et-z-baum-zahl-fi": {
+   "wert": 200,
+   "spanne": null,
+   "einheit": "Stück/ha",
+   "quelle": "albert-2024-ertragstafeln-nwfva",
+   "reihe": [
+    [
+     43,
+     150
+    ],
+    [
+     39,
+     175
+    ],
+    [
+     35,
+     200
+    ],
+    [
+     31,
+     225
+    ],
+    [
+     27,
+     250
+    ]
+   ]
+  },
+  "et-z-baum-zahl-ki": {
+   "wert": 175,
+   "spanne": null,
+   "einheit": "Stück/ha",
+   "quelle": "albert-2024-ertragstafeln-nwfva",
+   "reihe": [
+    [
+     37,
+     125
+    ],
+    [
+     33,
+     150
+    ],
+    [
+     29,
+     175
+    ],
+    [
+     25,
+     200
+    ],
+    [
+     21,
+     225
+    ]
+   ]
+  },
+  "et-z-baum-zahl-ei": {
+   "wert": 65,
+   "spanne": null,
+   "einheit": "Stück/ha",
+   "quelle": "albert-2024-ertragstafeln-nwfva",
+   "reihe": [
+    [
+     33,
+     50
+    ],
+    [
+     30,
+     60
+    ],
+    [
+     27,
+     65
+    ],
+    [
+     24,
+     70
+    ],
+    [
+     21,
+     75
+    ]
+   ]
+  },
+  "et-z-baum-zahl-dgl": {
+   "wert": 100,
+   "spanne": null,
+   "einheit": "Stück/ha",
+   "quelle": "albert-2024-ertragstafeln-nwfva",
+   "reihe": [
+    [
+     55,
+     80
+    ],
+    [
+     50,
+     90
+    ],
+    [
+     45,
+     100
+    ],
+    [
+     40,
+     110
+    ],
+    [
+     35,
+     120
+    ]
+   ]
+  },
+  "stammzahlkurve-parameter-a-zd65-th": {
+   "wert": 473.91,
+   "spanne": null,
+   "einheit": "dimensionslos (N in Stämme/ha je Durchmesserklasse, BHD in cm)",
+   "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen"
+  },
+  "stammzahlkurve-parameter-a-zd70-th": {
+   "wert": 436.47,
+   "spanne": null,
+   "einheit": "dimensionslos (N in Stämme/ha je Durchmesserklasse, BHD in cm)",
+   "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen"
+  },
+  "eingriffsturnus-buchenplenterwald-hainich": {
+   "wert": 5,
+   "spanne": null,
+   "einheit": "Jahre",
+   "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche"
+  },
+  "grundflaeche-buchenplenterwald-ziel-th": {
+   "wert": null,
+   "spanne": [
+    23.3,
+    24.3
+   ],
+   "einheit": "m²/ha",
+   "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen"
+  }
+ },
+ "pruefwerte": [
+  {
+   "art": "buche",
+   "bhd": 12.0,
+   "bal": 30.0,
+   "G": 36.0,
+   "bonitaet": 26.2,
+   "hoehenstufe": "planar_kollin",
+   "Dq": 30.0,
+   "ig": 3.88651,
+   "hoehe": 12.8793,
+   "p_tod": 0.00453744
+  },
+  {
+   "art": "buche",
+   "bhd": 35.0,
+   "bal": 10.0,
+   "G": 28.0,
+   "bonitaet": 29.2,
+   "hoehenstufe": "submontan",
+   "Dq": 32.0,
+   "ig": 20.0278,
+   "hoehe": 25.8479,
+   "p_tod": 0.00108156
+  },
+  {
+   "art": "buche",
+   "bhd": 60.0,
+   "bal": 0.0,
+   "G": 24.0,
+   "bonitaet": 33.2,
+   "hoehenstufe": "montan",
+   "Dq": 40.0,
+   "ig": 39.8375,
+   "hoehe": 35.0797,
+   "p_tod": 0.00121793
+  },
+  {
+   "art": "fichte",
+   "bhd": 12.0,
+   "bal": 30.0,
+   "G": 36.0,
+   "bonitaet": 29.7,
+   "hoehenstufe": "planar_kollin",
+   "Dq": 30.0,
+   "ig": 4.6951,
+   "hoehe": 11.3969,
+   "p_tod": 0.00898487
+  },
+  {
+   "art": "fichte",
+   "bhd": 35.0,
+   "bal": 10.0,
+   "G": 28.0,
+   "bonitaet": 32.7,
+   "hoehenstufe": "submontan",
+   "Dq": 32.0,
+   "ig": 27.501,
+   "hoehe": 25.0342,
+   "p_tod": 0.00214532
+  },
+  {
+   "art": "fichte",
+   "bhd": 60.0,
+   "bal": 0.0,
+   "G": 24.0,
+   "bonitaet": 36.7,
+   "hoehenstufe": "montan",
+   "Dq": 40.0,
+   "ig": 66.1331,
+   "hoehe": 34.1818,
+   "p_tod": 0.00241566
+  },
+  {
+   "art": "kiefer",
+   "bhd": 12.0,
+   "bal": 30.0,
+   "G": 36.0,
+   "bonitaet": 25.6,
+   "hoehenstufe": "planar_kollin",
+   "Dq": 30.0,
+   "ig": 3.28014,
+   "hoehe": 17.0743,
+   "p_tod": 0.00852969
+  },
+  {
+   "art": "kiefer",
+   "bhd": 35.0,
+   "bal": 10.0,
+   "G": 28.0,
+   "bonitaet": 28.6,
+   "hoehenstufe": "submontan",
+   "Dq": 32.0,
+   "ig": 17.1582,
+   "hoehe": 24.5289,
+   "p_tod": 0.00203629
+  },
+  {
+   "art": "kiefer",
+   "bhd": 60.0,
+   "bal": 0.0,
+   "G": 24.0,
+   "bonitaet": 32.6,
+   "hoehenstufe": "montan",
+   "Dq": 40.0,
+   "ig": 27.5931,
+   "hoehe": 33.7716,
+   "p_tod": 0.0022929
+  },
+  {
+   "art": "eiche",
+   "bhd": 12.0,
+   "bal": 30.0,
+   "G": 36.0,
+   "bonitaet": 22.1,
+   "hoehenstufe": "planar_kollin",
+   "Dq": 30.0,
+   "ig": 1.98708,
+   "hoehe": 13.0489,
+   "p_tod": 0.00614805
+  },
+  {
+   "art": "eiche",
+   "bhd": 35.0,
+   "bal": 10.0,
+   "G": 28.0,
+   "bonitaet": 25.1,
+   "hoehenstufe": "submontan",
+   "Dq": 32.0,
+   "ig": 18.1075,
+   "hoehe": 22.6019,
+   "p_tod": 0.00146638
+  },
+  {
+   "art": "eiche",
+   "bhd": 60.0,
+   "bal": 0.0,
+   "G": 24.0,
+   "bonitaet": 29.1,
+   "hoehenstufe": "montan",
+   "Dq": 40.0,
+   "ig": 52.0866,
+   "hoehe": 30.2997,
+   "p_tod": 0.00165123
+  },
+  {
+   "art": "laerche",
+   "bhd": 12.0,
+   "bal": 30.0,
+   "G": 36.0,
+   "bonitaet": 30.5,
+   "hoehenstufe": "planar_kollin",
+   "Dq": 30.0,
+   "ig": 1.61009,
+   "hoehe": 17.398,
+   "p_tod": 0.00315649
+  },
+  {
+   "art": "laerche",
+   "bhd": 35.0,
+   "bal": 10.0,
+   "G": 28.0,
+   "bonitaet": 33.5,
+   "hoehenstufe": "submontan",
+   "Dq": 32.0,
+   "ig": 22.4116,
+   "hoehe": 26.0808,
+   "p_tod": 0.000751998
+  },
+  {
+   "art": "laerche",
+   "bhd": 60.0,
+   "bal": 0.0,
+   "G": 24.0,
+   "bonitaet": 37.5,
+   "hoehenstufe": "montan",
+   "Dq": 40.0,
+   "ig": 65.4735,
+   "hoehe": 35.1321,
+   "p_tod": 0.000846832
+  },
+  {
+   "art": "douglasie",
+   "bhd": 12.0,
+   "bal": 30.0,
+   "G": 36.0,
+   "bonitaet": 35.7,
+   "hoehenstufe": "planar_kollin",
+   "Dq": 30.0,
+   "ig": 5.4824,
+   "hoehe": 13.8656,
+   "p_tod": 0.00282641
+  },
+  {
+   "art": "douglasie",
+   "bhd": 35.0,
+   "bal": 10.0,
+   "G": 28.0,
+   "bonitaet": 38.7,
+   "hoehenstufe": "submontan",
+   "Dq": 32.0,
+   "ig": 40.986,
+   "hoehe": 24.9754,
+   "p_tod": 0.000673274
+  },
+  {
+   "art": "douglasie",
+   "bhd": 60.0,
+   "bal": 0.0,
+   "G": 24.0,
+   "bonitaet": 42.7,
+   "hoehenstufe": "montan",
+   "Dq": 40.0,
+   "ig": 107.665,
+   "hoehe": 34.461,
+   "p_tod": 0.000758184
+  },
+  {
+   "art": "tanne",
+   "bhd": 12.0,
+   "bal": 30.0,
+   "G": 36.0,
+   "bonitaet": 26.5,
+   "hoehenstufe": "planar_kollin",
+   "Dq": 30.0,
+   "ig": 7.47142,
+   "hoehe": 9.72621,
+   "p_tod": 0.00361046
+  },
+  {
+   "art": "tanne",
+   "bhd": 35.0,
+   "bal": 10.0,
+   "G": 28.0,
+   "bonitaet": 29.5,
+   "hoehenstufe": "submontan",
+   "Dq": 32.0,
+   "ig": 34.7621,
+   "hoehe": 23.0722,
+   "p_tod": 0.0008603
+  },
+  {
+   "art": "tanne",
+   "bhd": 60.0,
+   "bal": 0.0,
+   "G": 24.0,
+   "bonitaet": 33.5,
+   "hoehenstufe": "montan",
+   "Dq": 40.0,
+   "ig": 65.2844,
+   "hoehe": 32.5992,
+   "p_tod": 0.000968786
+  },
+  {
+   "art": "alh",
+   "bhd": 12.0,
+   "bal": 30.0,
+   "G": 36.0,
+   "bonitaet": 25.6,
+   "hoehenstufe": "planar_kollin",
+   "Dq": 30.0,
+   "ig": 2.87445,
+   "hoehe": 11.6495,
+   "p_tod": 0.00658229
+  },
+  {
+   "art": "alh",
+   "bhd": 35.0,
+   "bal": 10.0,
+   "G": 28.0,
+   "bonitaet": 28.6,
+   "hoehenstufe": "submontan",
+   "Dq": 32.0,
+   "ig": 22.222,
+   "hoehe": 24.2469,
+   "p_tod": 0.00157021
+  },
+  {
+   "art": "alh",
+   "bhd": 60.0,
+   "bal": 0.0,
+   "G": 24.0,
+   "bonitaet": 32.6,
+   "hoehenstufe": "montan",
+   "Dq": 40.0,
+   "ig": 56.604,
+   "hoehe": 31.1081,
+   "p_tod": 0.00176814
+  },
+  {
+   "art": "aln",
+   "bhd": 12.0,
+   "bal": 30.0,
+   "G": 36.0,
+   "bonitaet": 26.0,
+   "hoehenstufe": "planar_kollin",
+   "Dq": 30.0,
+   "ig": 2.45046,
+   "hoehe": 12.9909,
+   "p_tod": 0.0180253
+  },
+  {
+   "art": "aln",
+   "bhd": 35.0,
+   "bal": 10.0,
+   "G": 28.0,
+   "bonitaet": 29.0,
+   "hoehenstufe": "submontan",
+   "Dq": 32.0,
+   "ig": 21.1526,
+   "hoehe": 21.8779,
+   "p_tod": 0.00431892
+  },
+  {
+   "art": "aln",
+   "bhd": 60.0,
+   "bal": 0.0,
+   "G": 24.0,
+   "bonitaet": 33.0,
+   "hoehenstufe": "montan",
+   "Dq": 40.0,
+   "ig": 45.614,
+   "hoehe": 27.2899,
+   "p_tod": 0.00486248
+  }
+ ]
+}
