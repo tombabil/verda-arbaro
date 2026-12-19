@@ -1,0 +1,1063 @@
+[
+ {
+  "id": "wm-sortentafel-fichte",
+  "groesse": "Bestandessortentafel Fichte (auch Douglasie): Anteile der Sortengruppen am Erntevolumen ohne Rinde nach mittlerem BHD an Stützstellen (Wert: Stammholzanteil bei 30 cm)",
+  "wert": 87,
+  "einheit": "% des Erntevolumens o. R.",
+  "bezugsjahr": 1989,
+  "geltung": "Sachsen (Waldwertermittlung), Tafeln nach Schöpfer/Dauber 1989",
+  "quelle": "smul-2000-waldwertr-sachsen",
+  "fundstelle": "Anlage 1, S. 1/1 (Auszug: Stützstellen)",
+  "status": "belegt",
+  "tabelle": {
+   "spalten": ["bhd_cm_mr", "STH", "IH", "X", "R"],
+   "zeilen": [
+    [15, 11, 76, 5, 8],
+    [20, 36, 53, 4, 7],
+    [25, 70, 22, 3, 5],
+    [30, 87, 7, 3, 3],
+    [34, 91, 4, 3, 2],
+    [40, 95, 2, 2, 1],
+    [50, 96, 2, 2, 0],
+    [60, 97, 1, 2, 0]
+   ]
+  },
+  "anmerkung": "Auszug an den Stützstellen BHD 15, 20, 25, 30, 34 (35 nicht tabelliert), 40, 50, 60 cm mit Rinde; Werte in Prozent des Erntevolumens o. R.: Stammholz gesamt (STH), Industrieholz lang und kurz zusammen (IH), X und R; STH+IH+X+R = 100. Die Bedeutung der Spalten X und R erklärt das Dokument nicht. Die Aufteilung nach Stärkeklassen und die übrigen Zeilen werden nicht wiedergegeben."
+ },
+ {
+  "id": "wm-sortentafel-kiefer",
+  "groesse": "Bestandessortentafel Kiefer: Anteile der Sortengruppen am Erntevolumen ohne Rinde nach mittlerem BHD an Stützstellen (Wert: Stammholzanteil bei 30 cm)",
+  "wert": 80,
+  "einheit": "% des Erntevolumens o. R.",
+  "bezugsjahr": 1989,
+  "geltung": "Sachsen (Waldwertermittlung), Tafeln nach Schöpfer/Dauber 1989",
+  "quelle": "smul-2000-waldwertr-sachsen",
+  "fundstelle": "Anlage 1, S. 1/2 (Auszug: Stützstellen)",
+  "status": "belegt",
+  "tabelle": {
+   "spalten": ["bhd_cm_mr", "STH", "IH", "X", "R"],
+   "zeilen": [
+    [15, 4, 85, 2, 9],
+    [20, 23, 68, 1, 8],
+    [25, 56, 37, 1, 6],
+    [30, 80, 15, 1, 4],
+    [34, 87, 9, 1, 3],
+    [40, 90, 6, 1, 3],
+    [50, 92, 5, 1, 2],
+    [60, 93, 5, 1, 1]
+   ]
+  },
+  "anmerkung": "Auszug an den Stützstellen BHD 15, 20, 25, 30, 34 (35 nicht tabelliert), 40, 50, 60 cm mit Rinde; Werte in Prozent des Erntevolumens o. R.: Stammholz gesamt (STH), Industrieholz lang und kurz zusammen (IH), X und R; STH+IH+X+R = 100. Die Bedeutung der Spalten X und R erklärt das Dokument nicht. Die Aufteilung nach Stärkeklassen und die übrigen Zeilen werden nicht wiedergegeben."
+ },
+ {
+  "id": "wm-sortentafel-laerche",
+  "groesse": "Bestandessortentafel Lärche: Anteile der Sortengruppen am Erntevolumen ohne Rinde nach mittlerem BHD an Stützstellen (Wert: Stammholzanteil bei 30 cm)",
+  "wert": 78,
+  "einheit": "% des Erntevolumens o. R.",
+  "bezugsjahr": 1989,
+  "geltung": "Sachsen (Waldwertermittlung), Tafeln nach Schöpfer/Dauber 1989",
+  "quelle": "smul-2000-waldwertr-sachsen",
+  "fundstelle": "Anlage 1, S. 1/3 (Auszug: Stützstellen)",
+  "status": "belegt",
+  "tabelle": {
+   "spalten": ["bhd_cm_mr", "STH", "IH", "X", "R"],
+   "zeilen": [
+    [15, 5, 87, 1, 7],
+    [20, 25, 68, 1, 6],
+    [25, 54, 40, 1, 5],
+    [30, 78, 18, 1, 3],
+    [34, 88, 9, 0, 3],
+    [40, 94, 4, 0, 2],
+    [50, 95, 3, 0, 2],
+    [60, 96, 3, 0, 1]
+   ]
+  },
+  "anmerkung": "Auszug an den Stützstellen BHD 15, 20, 25, 30, 34 (35 nicht tabelliert), 40, 50, 60 cm mit Rinde; Werte in Prozent des Erntevolumens o. R.: Stammholz gesamt (STH), Industrieholz lang und kurz zusammen (IH), X und R; STH+IH+X+R = 100. Die Bedeutung der Spalten X und R erklärt das Dokument nicht. Die Aufteilung nach Stärkeklassen und die übrigen Zeilen werden nicht wiedergegeben."
+ },
+ {
+  "id": "wm-sortentafel-buche",
+  "groesse": "Bestandessortentafel Buche: Anteile der Sortengruppen am Erntevolumen ohne Rinde nach mittlerem BHD an Stützstellen (Wert: Stammholzanteil bei 30 cm)",
+  "wert": 34,
+  "einheit": "% des Erntevolumens o. R.",
+  "bezugsjahr": 1989,
+  "geltung": "Sachsen (Waldwertermittlung), Tafeln nach Schöpfer/Dauber 1989",
+  "quelle": "smul-2000-waldwertr-sachsen",
+  "fundstelle": "Anlage 1, S. 1/4 (Auszug: Stützstellen)",
+  "status": "belegt",
+  "tabelle": {
+   "spalten": ["bhd_cm_mr", "STH", "IH", "X", "R"],
+   "zeilen": [
+    [15, 0, 87, 3, 10],
+    [20, 6, 85, 1, 8],
+    [25, 18, 74, 1, 7],
+    [30, 34, 59, 1, 6],
+    [34, 46, 47, 1, 6],
+    [40, 57, 36, 1, 6],
+    [50, 69, 24, 1, 6],
+    [60, 76, 17, 1, 6]
+   ]
+  },
+  "anmerkung": "Auszug an den Stützstellen BHD 15, 20, 25, 30, 34 (35 nicht tabelliert), 40, 50, 60 cm mit Rinde; Werte in Prozent des Erntevolumens o. R.: Stammholz gesamt (STH), Industrieholz lang und kurz zusammen (IH), X und R; STH+IH+X+R = 100. Die Bedeutung der Spalten X und R erklärt das Dokument nicht. Die Aufteilung nach Stärkeklassen und die übrigen Zeilen werden nicht wiedergegeben."
+ },
+ {
+  "id": "wm-sortentafel-eiche",
+  "groesse": "Bestandessortentafel Eiche: Anteile der Sortengruppen am Erntevolumen ohne Rinde nach mittlerem BHD an Stützstellen (Wert: Stammholzanteil bei 30 cm)",
+  "wert": 48,
+  "einheit": "% des Erntevolumens o. R.",
+  "bezugsjahr": 1989,
+  "geltung": "Sachsen (Waldwertermittlung), Tafeln nach Schöpfer/Dauber 1989",
+  "quelle": "smul-2000-waldwertr-sachsen",
+  "fundstelle": "Anlage 1, S. 1/5 (Auszug: Stützstellen)",
+  "status": "belegt",
+  "tabelle": {
+   "spalten": ["bhd_cm_mr", "STH", "IH", "X", "R"],
+   "zeilen": [
+    [15, 3, 75, 8, 14],
+    [20, 16, 67, 2, 15],
+    [25, 31, 53, 2, 14],
+    [30, 48, 39, 1, 12],
+    [34, 59, 29, 1, 11],
+    [40, 65, 23, 1, 11],
+    [50, 69, 18, 2, 11],
+    [60, 72, 14, 3, 11]
+   ]
+  },
+  "anmerkung": "Auszug an den Stützstellen BHD 15, 20, 25, 30, 34 (35 nicht tabelliert), 40, 50, 60 cm mit Rinde; Werte in Prozent des Erntevolumens o. R.: Stammholz gesamt (STH), Industrieholz lang und kurz zusammen (IH), X und R; STH+IH+X+R = 100. Die Bedeutung der Spalten X und R erklärt das Dokument nicht. Die Aufteilung nach Stärkeklassen und die übrigen Zeilen werden nicht wiedergegeben."
+ },
+ {
+  "id": "wm-holzverkauf-st-fichte",
+  "groesse": "Holzverkauf Landesforstbetrieb Sachsen-Anhalt 2022–2024, Fichte: Preise je Güte und Stärkegruppe, Mengenanteile (Wert: Durchschnittspreis aller Sortimente)",
+  "wert": 64.63,
+  "einheit": "EUR/Fm o. R.",
+  "bezugsjahr": 2024,
+  "geltung": "Sachsen-Anhalt, Landesforstbetrieb",
+  "quelle": "lzw-st-2025-holzpreisstatistik",
+  "fundstelle": "S. 1 (eigene Auswertung der Tabelle S. 1)",
+  "status": "belegt",
+  "tabelle": {
+   "staerkegruppen": {
+    "1a-2a": ["1a", "1b", "2a"],
+    "2b-3b": ["2b", "3a", "3b"],
+    "4-6": ["4", "5", "6"]
+   },
+   "preis_stammholz": {
+    "A": {
+     "1a-2a": null,
+     "2b-3b": null,
+     "4-6": null
+    },
+    "B": {
+     "1a-2a": 84,
+     "2b-3b": 95,
+     "4-6": 97
+    },
+    "C": {
+     "1a-2a": 70,
+     "2b-3b": 81,
+     "4-6": 83
+    },
+    "D": {
+     "1a-2a": 64,
+     "2b-3b": 71,
+     "4-6": 76
+    }
+   },
+   "preis_industrieholz": 45,
+   "preis_energieholz": 21,
+   "anteil_guete_stammholz_prozent": {
+    "A": 0,
+    "B": 96,
+    "C": 1,
+    "D": 3
+   },
+   "anteil_sortiment_prozent": {
+    "stammholz": 44,
+    "industrieholz": 53,
+    "energieholz": 2
+   },
+   "preis_gesamt": 64.63
+  },
+  "anmerkung": "Eigene Auswertung der Tabelle S. 1 (Mittelwerte 2022–2024): Stammholzpreise mengengewichtet je Güte über die Stärkegruppen 1a–2a, 2b–3b und 4–6, gerundet auf ganze Euro (null: kein Verkauf); Industrieholz mengengewichtet aus lang und kurz; Mengenanteile in Prozent (Güte: am Stammholz; Sortimente: an der Gesamtmenge), gerundet. Die Mengen selbst werden nicht wiedergegeben. USt und Lieferbedingung nicht angegeben. Einzelpreise je Güte und Klasse stehen teilweise als holzpreis-st-* in oekonomie.json."
+ },
+ {
+  "id": "wm-holzverkauf-st-kiefer",
+  "groesse": "Holzverkauf Landesforstbetrieb Sachsen-Anhalt 2022–2024, Kiefer: Preise je Güte und Stärkegruppe, Mengenanteile (Wert: Durchschnittspreis aller Sortimente)",
+  "wert": 55.44,
+  "einheit": "EUR/Fm o. R.",
+  "bezugsjahr": 2024,
+  "geltung": "Sachsen-Anhalt, Landesforstbetrieb",
+  "quelle": "lzw-st-2025-holzpreisstatistik",
+  "fundstelle": "S. 1 (eigene Auswertung der Tabelle S. 1)",
+  "status": "belegt",
+  "tabelle": {
+   "staerkegruppen": {
+    "1a-2a": ["1a", "1b", "2a"],
+    "2b-3b": ["2b", "3a", "3b"],
+    "4-6": ["4", "5", "6"]
+   },
+   "preis_stammholz": {
+    "A": {
+     "1a-2a": null,
+     "2b-3b": 129,
+     "4-6": 154
+    },
+    "B": {
+     "1a-2a": 70,
+     "2b-3b": 77,
+     "4-6": 81
+    },
+    "C": {
+     "1a-2a": 60,
+     "2b-3b": 71,
+     "4-6": 76
+    },
+    "D": {
+     "1a-2a": 53,
+     "2b-3b": 60,
+     "4-6": 62
+    }
+   },
+   "preis_industrieholz": 45,
+   "preis_energieholz": 14,
+   "anteil_guete_stammholz_prozent": {
+    "A": 0,
+    "B": 82,
+    "C": 14,
+    "D": 3
+   },
+   "anteil_sortiment_prozent": {
+    "stammholz": 40,
+    "industrieholz": 58,
+    "energieholz": 2
+   },
+   "preis_gesamt": 55.44
+  },
+  "anmerkung": "Eigene Auswertung der Tabelle S. 1 (Mittelwerte 2022–2024): Stammholzpreise mengengewichtet je Güte über die Stärkegruppen 1a–2a, 2b–3b und 4–6, gerundet auf ganze Euro (null: kein Verkauf); Industrieholz mengengewichtet aus lang und kurz; Mengenanteile in Prozent (Güte: am Stammholz; Sortimente: an der Gesamtmenge), gerundet. Die Mengen selbst werden nicht wiedergegeben. USt und Lieferbedingung nicht angegeben. Einzelpreise je Güte und Klasse stehen teilweise als holzpreis-st-* in oekonomie.json."
+ },
+ {
+  "id": "wm-holzverkauf-st-douglasie",
+  "groesse": "Holzverkauf Landesforstbetrieb Sachsen-Anhalt 2022–2024, Douglasie: Preise je Güte und Stärkegruppe, Mengenanteile (Wert: Durchschnittspreis aller Sortimente)",
+  "wert": 73.03,
+  "einheit": "EUR/Fm o. R.",
+  "bezugsjahr": 2024,
+  "geltung": "Sachsen-Anhalt, Landesforstbetrieb",
+  "quelle": "lzw-st-2025-holzpreisstatistik",
+  "fundstelle": "S. 2 (eigene Auswertung der Tabelle S. 2)",
+  "status": "belegt",
+  "tabelle": {
+   "staerkegruppen": {
+    "1a-2a": ["1a", "1b", "2a"],
+    "2b-3b": ["2b", "3a", "3b"],
+    "4-6": ["4", "5", "6"]
+   },
+   "preis_stammholz": {
+    "A": {
+     "1a-2a": null,
+     "2b-3b": null,
+     "4-6": 309
+    },
+    "B": {
+     "1a-2a": 86,
+     "2b-3b": 97,
+     "4-6": 109
+    },
+    "C": {
+     "1a-2a": 64,
+     "2b-3b": 82,
+     "4-6": 89
+    },
+    "D": {
+     "1a-2a": null,
+     "2b-3b": 70,
+     "4-6": 79
+    }
+   },
+   "preis_industrieholz": 48,
+   "preis_energieholz": 39,
+   "anteil_guete_stammholz_prozent": {
+    "A": 0,
+    "B": 98,
+    "C": 2,
+    "D": 0
+   },
+   "anteil_sortiment_prozent": {
+    "stammholz": 54,
+    "industrieholz": 46,
+    "energieholz": 0
+   },
+   "preis_gesamt": 73.03
+  },
+  "anmerkung": "Eigene Auswertung der Tabelle S. 2 (Mittelwerte 2022–2024): Stammholzpreise mengengewichtet je Güte über die Stärkegruppen 1a–2a, 2b–3b und 4–6, gerundet auf ganze Euro (null: kein Verkauf); Industrieholz mengengewichtet aus lang und kurz; Mengenanteile in Prozent (Güte: am Stammholz; Sortimente: an der Gesamtmenge), gerundet. Die Mengen selbst werden nicht wiedergegeben. USt und Lieferbedingung nicht angegeben. Einzelpreise je Güte und Klasse stehen teilweise als holzpreis-st-* in oekonomie.json."
+ },
+ {
+  "id": "wm-holzverkauf-st-laerche",
+  "groesse": "Holzverkauf Landesforstbetrieb Sachsen-Anhalt 2022–2024, Lärche: Preise je Güte und Stärkegruppe, Mengenanteile (Wert: Durchschnittspreis aller Sortimente)",
+  "wert": 73.42,
+  "einheit": "EUR/Fm o. R.",
+  "bezugsjahr": 2024,
+  "geltung": "Sachsen-Anhalt, Landesforstbetrieb",
+  "quelle": "lzw-st-2025-holzpreisstatistik",
+  "fundstelle": "S. 2 (eigene Auswertung der Tabelle S. 2)",
+  "status": "belegt",
+  "tabelle": {
+   "staerkegruppen": {
+    "1a-2a": ["1a", "1b", "2a"],
+    "2b-3b": ["2b", "3a", "3b"],
+    "4-6": ["4", "5", "6"]
+   },
+   "preis_stammholz": {
+    "A": {
+     "1a-2a": null,
+     "2b-3b": 136,
+     "4-6": 381
+    },
+    "B": {
+     "1a-2a": 97,
+     "2b-3b": 118,
+     "4-6": 123
+    },
+    "C": {
+     "1a-2a": 76,
+     "2b-3b": 99,
+     "4-6": 106
+    },
+    "D": {
+     "1a-2a": 68,
+     "2b-3b": 87,
+     "4-6": 93
+    }
+   },
+   "preis_industrieholz": 47,
+   "preis_energieholz": 28,
+   "anteil_guete_stammholz_prozent": {
+    "A": 1,
+    "B": 65,
+    "C": 7,
+    "D": 28
+   },
+   "anteil_sortiment_prozent": {
+    "stammholz": 49,
+    "industrieholz": 50,
+    "energieholz": 1
+   },
+   "preis_gesamt": 73.42
+  },
+  "anmerkung": "Eigene Auswertung der Tabelle S. 2 (Mittelwerte 2022–2024): Stammholzpreise mengengewichtet je Güte über die Stärkegruppen 1a–2a, 2b–3b und 4–6, gerundet auf ganze Euro (null: kein Verkauf); Industrieholz mengengewichtet aus lang und kurz; Mengenanteile in Prozent (Güte: am Stammholz; Sortimente: an der Gesamtmenge), gerundet. Die Mengen selbst werden nicht wiedergegeben. USt und Lieferbedingung nicht angegeben. Einzelpreise je Güte und Klasse stehen teilweise als holzpreis-st-* in oekonomie.json."
+ },
+ {
+  "id": "wm-holzverkauf-st-buche",
+  "groesse": "Holzverkauf Landesforstbetrieb Sachsen-Anhalt 2022–2024, Buche: Preise je Güte und Stärkegruppe, Mengenanteile (Wert: Durchschnittspreis aller Sortimente)",
+  "wert": 72.46,
+  "einheit": "EUR/Fm o. R.",
+  "bezugsjahr": 2024,
+  "geltung": "Sachsen-Anhalt, Landesforstbetrieb",
+  "quelle": "lzw-st-2025-holzpreisstatistik",
+  "fundstelle": "S. 3 (eigene Auswertung der Tabelle S. 3)",
+  "status": "belegt",
+  "tabelle": {
+   "staerkegruppen": {
+    "1a-2a": ["1a", "1b", "2a"],
+    "2b-3b": ["2b", "3a", "3b"],
+    "4-6": ["4", "5", "6"]
+   },
+   "preis_stammholz": {
+    "A": {
+     "1a-2a": null,
+     "2b-3b": null,
+     "4-6": null
+    },
+    "B": {
+     "1a-2a": 70,
+     "2b-3b": 86,
+     "4-6": 102
+    },
+    "C": {
+     "1a-2a": 68,
+     "2b-3b": 80,
+     "4-6": 91
+    },
+    "D": {
+     "1a-2a": null,
+     "2b-3b": 68,
+     "4-6": 75
+    }
+   },
+   "preis_industrieholz": 67,
+   "preis_energieholz": 55,
+   "anteil_guete_stammholz_prozent": {
+    "A": 0,
+    "B": 29,
+    "C": 63,
+    "D": 8
+   },
+   "anteil_sortiment_prozent": {
+    "stammholz": 31,
+    "industrieholz": 57,
+    "energieholz": 12
+   },
+   "preis_gesamt": 72.46
+  },
+  "anmerkung": "Eigene Auswertung der Tabelle S. 3 (Mittelwerte 2022–2024): Stammholzpreise mengengewichtet je Güte über die Stärkegruppen 1a–2a, 2b–3b und 4–6, gerundet auf ganze Euro (null: kein Verkauf); Industrieholz mengengewichtet aus lang und kurz; Mengenanteile in Prozent (Güte: am Stammholz; Sortimente: an der Gesamtmenge), gerundet. Die Mengen selbst werden nicht wiedergegeben. USt und Lieferbedingung nicht angegeben. Einzelpreise je Güte und Klasse stehen teilweise als holzpreis-st-* in oekonomie.json."
+ },
+ {
+  "id": "wm-holzverkauf-st-eiche",
+  "groesse": "Holzverkauf Landesforstbetrieb Sachsen-Anhalt 2022–2024, Eiche: Preise je Güte und Stärkegruppe, Mengenanteile (Wert: Durchschnittspreis aller Sortimente)",
+  "wert": 108.22,
+  "einheit": "EUR/Fm o. R.",
+  "bezugsjahr": 2024,
+  "geltung": "Sachsen-Anhalt, Landesforstbetrieb",
+  "quelle": "lzw-st-2025-holzpreisstatistik",
+  "fundstelle": "S. 3 (eigene Auswertung der Tabelle S. 3)",
+  "status": "belegt",
+  "tabelle": {
+   "staerkegruppen": {
+    "1a-2a": ["1a", "1b", "2a"],
+    "2b-3b": ["2b", "3a", "3b"],
+    "4-6": ["4", "5", "6"]
+   },
+   "preis_stammholz": {
+    "A": {
+     "1a-2a": null,
+     "2b-3b": 369,
+     "4-6": 674
+    },
+    "B": {
+     "1a-2a": 86,
+     "2b-3b": 203,
+     "4-6": 422
+    },
+    "C": {
+     "1a-2a": 88,
+     "2b-3b": 124,
+     "4-6": 195
+    },
+    "D": {
+     "1a-2a": 70,
+     "2b-3b": 103,
+     "4-6": 118
+    }
+   },
+   "preis_industrieholz": 53,
+   "preis_energieholz": 38,
+   "anteil_guete_stammholz_prozent": {
+    "A": 1,
+    "B": 15,
+    "C": 66,
+    "D": 18
+   },
+   "anteil_sortiment_prozent": {
+    "stammholz": 43,
+    "industrieholz": 50,
+    "energieholz": 7
+   },
+   "preis_gesamt": 108.22
+  },
+  "anmerkung": "Eigene Auswertung der Tabelle S. 3 (Mittelwerte 2022–2024): Stammholzpreise mengengewichtet je Güte über die Stärkegruppen 1a–2a, 2b–3b und 4–6, gerundet auf ganze Euro (null: kein Verkauf); Industrieholz mengengewichtet aus lang und kurz; Mengenanteile in Prozent (Güte: am Stammholz; Sortimente: an der Gesamtmenge), gerundet. Die Mengen selbst werden nicht wiedergegeben. USt und Lieferbedingung nicht angegeben. Einzelpreise je Güte und Klasse stehen teilweise als holzpreis-st-* in oekonomie.json."
+ },
+ {
+  "id": "wm-holzverkauf-st-esche",
+  "groesse": "Holzverkauf Landesforstbetrieb Sachsen-Anhalt 2022–2024, Esche: Preise je Güte und Stärkegruppe, Mengenanteile (Wert: Durchschnittspreis aller Sortimente)",
+  "wert": 61.86,
+  "einheit": "EUR/Fm o. R.",
+  "bezugsjahr": 2024,
+  "geltung": "Sachsen-Anhalt, Landesforstbetrieb",
+  "quelle": "lzw-st-2025-holzpreisstatistik",
+  "fundstelle": "S. 4 (eigene Auswertung der Tabelle S. 4)",
+  "status": "belegt",
+  "tabelle": {
+   "staerkegruppen": {
+    "1a-2a": ["1a", "1b", "2a"],
+    "2b-3b": ["2b", "3a", "3b"],
+    "4-6": ["4", "5", "6"]
+   },
+   "preis_stammholz": {
+    "A": {
+     "1a-2a": null,
+     "2b-3b": null,
+     "4-6": 233
+    },
+    "B": {
+     "1a-2a": 79,
+     "2b-3b": 116,
+     "4-6": 133
+    },
+    "C": {
+     "1a-2a": 68,
+     "2b-3b": 87,
+     "4-6": 103
+    },
+    "D": {
+     "1a-2a": 55,
+     "2b-3b": 84,
+     "4-6": 89
+    }
+   },
+   "preis_industrieholz": 54,
+   "preis_energieholz": 39,
+   "anteil_guete_stammholz_prozent": {
+    "A": 0,
+    "B": 35,
+    "C": 43,
+    "D": 22
+   },
+   "anteil_sortiment_prozent": {
+    "stammholz": 20,
+    "industrieholz": 64,
+    "energieholz": 16
+   },
+   "preis_gesamt": 61.86
+  },
+  "anmerkung": "Eigene Auswertung der Tabelle S. 4 (Mittelwerte 2022–2024): Stammholzpreise mengengewichtet je Güte über die Stärkegruppen 1a–2a, 2b–3b und 4–6, gerundet auf ganze Euro (null: kein Verkauf); Industrieholz mengengewichtet aus lang und kurz; Mengenanteile in Prozent (Güte: am Stammholz; Sortimente: an der Gesamtmenge), gerundet. Die Mengen selbst werden nicht wiedergegeben. USt und Lieferbedingung nicht angegeben. Einzelpreise je Güte und Klasse stehen teilweise als holzpreis-st-* in oekonomie.json."
+ },
+ {
+  "id": "wm-holzverkauf-st-ahorn",
+  "groesse": "Holzverkauf Landesforstbetrieb Sachsen-Anhalt 2022–2024, Ahorn: Preise je Güte und Stärkegruppe, Mengenanteile (Wert: Durchschnittspreis aller Sortimente)",
+  "wert": 56.53,
+  "einheit": "EUR/Fm o. R.",
+  "bezugsjahr": 2024,
+  "geltung": "Sachsen-Anhalt, Landesforstbetrieb",
+  "quelle": "lzw-st-2025-holzpreisstatistik",
+  "fundstelle": "S. 4 (eigene Auswertung der Tabelle S. 4)",
+  "status": "belegt",
+  "tabelle": {
+   "staerkegruppen": {
+    "1a-2a": ["1a", "1b", "2a"],
+    "2b-3b": ["2b", "3a", "3b"],
+    "4-6": ["4", "5", "6"]
+   },
+   "preis_stammholz": {
+    "A": {
+     "1a-2a": null,
+     "2b-3b": null,
+     "4-6": 401
+    },
+    "B": {
+     "1a-2a": 54,
+     "2b-3b": 89,
+     "4-6": 148
+    },
+    "C": {
+     "1a-2a": 54,
+     "2b-3b": 80,
+     "4-6": 94
+    },
+    "D": {
+     "1a-2a": null,
+     "2b-3b": 54,
+     "4-6": 64
+    }
+   },
+   "preis_industrieholz": 54,
+   "preis_energieholz": 57,
+   "anteil_guete_stammholz_prozent": {
+    "A": 2,
+    "B": 44,
+    "C": 46,
+    "D": 8
+   },
+   "anteil_sortiment_prozent": {
+    "stammholz": 4,
+    "industrieholz": 72,
+    "energieholz": 24
+   },
+   "preis_gesamt": 56.53
+  },
+  "anmerkung": "Eigene Auswertung der Tabelle S. 4 (Mittelwerte 2022–2024): Stammholzpreise mengengewichtet je Güte über die Stärkegruppen 1a–2a, 2b–3b und 4–6, gerundet auf ganze Euro (null: kein Verkauf); Industrieholz mengengewichtet aus lang und kurz; Mengenanteile in Prozent (Güte: am Stammholz; Sortimente: an der Gesamtmenge), gerundet. Die Mengen selbst werden nicht wiedergegeben. USt und Lieferbedingung nicht angegeben. Einzelpreise je Güte und Klasse stehen teilweise als holzpreis-st-* in oekonomie.json."
+ },
+ {
+  "id": "wm-holzverkauf-st-birke",
+  "groesse": "Holzverkauf Landesforstbetrieb Sachsen-Anhalt 2022–2024, Birke: Preise je Güte und Stärkegruppe, Mengenanteile (Wert: Durchschnittspreis aller Sortimente)",
+  "wert": 47.63,
+  "einheit": "EUR/Fm o. R.",
+  "bezugsjahr": 2024,
+  "geltung": "Sachsen-Anhalt, Landesforstbetrieb",
+  "quelle": "lzw-st-2025-holzpreisstatistik",
+  "fundstelle": "S. 5 (eigene Auswertung der Tabelle S. 5)",
+  "status": "belegt",
+  "tabelle": {
+   "staerkegruppen": {
+    "1a-2a": ["1a", "1b", "2a"],
+    "2b-3b": ["2b", "3a", "3b"],
+    "4-6": ["4", "5", "6"]
+   },
+   "preis_stammholz": {
+    "A": {
+     "1a-2a": null,
+     "2b-3b": null,
+     "4-6": null
+    },
+    "B": {
+     "1a-2a": 56,
+     "2b-3b": 66,
+     "4-6": 75
+    },
+    "C": {
+     "1a-2a": null,
+     "2b-3b": null,
+     "4-6": null
+    },
+    "D": {
+     "1a-2a": null,
+     "2b-3b": null,
+     "4-6": null
+    }
+   },
+   "preis_industrieholz": 46,
+   "preis_energieholz": 55,
+   "anteil_guete_stammholz_prozent": {
+    "A": 0,
+    "B": 100,
+    "C": 0,
+    "D": 0
+   },
+   "anteil_sortiment_prozent": {
+    "stammholz": 0,
+    "industrieholz": 80,
+    "energieholz": 20
+   },
+   "preis_gesamt": 47.63
+  },
+  "anmerkung": "Eigene Auswertung der Tabelle S. 5 (Mittelwerte 2022–2024): Stammholzpreise mengengewichtet je Güte über die Stärkegruppen 1a–2a, 2b–3b und 4–6, gerundet auf ganze Euro (null: kein Verkauf); Industrieholz mengengewichtet aus lang und kurz; Mengenanteile in Prozent (Güte: am Stammholz; Sortimente: an der Gesamtmenge), gerundet. Die Mengen selbst werden nicht wiedergegeben. USt und Lieferbedingung nicht angegeben. Einzelpreise je Güte und Klasse stehen teilweise als holzpreis-st-* in oekonomie.json."
+ },
+ {
+  "id": "wm-holzverkauf-st-hainbuche",
+  "groesse": "Holzverkauf Landesforstbetrieb Sachsen-Anhalt 2022–2024, Hainbuche: Preise je Güte und Stärkegruppe, Mengenanteile (Wert: Durchschnittspreis aller Sortimente)",
+  "wert": 55.95,
+  "einheit": "EUR/Fm o. R.",
+  "bezugsjahr": 2024,
+  "geltung": "Sachsen-Anhalt, Landesforstbetrieb",
+  "quelle": "lzw-st-2025-holzpreisstatistik",
+  "fundstelle": "S. 5 (eigene Auswertung der Tabelle S. 5)",
+  "status": "belegt",
+  "tabelle": {
+   "staerkegruppen": {
+    "1a-2a": ["1a", "1b", "2a"],
+    "2b-3b": ["2b", "3a", "3b"],
+    "4-6": ["4", "5", "6"]
+   },
+   "preis_stammholz": {
+    "A": {
+     "1a-2a": null,
+     "2b-3b": null,
+     "4-6": null
+    },
+    "B": {
+     "1a-2a": 68,
+     "2b-3b": 84,
+     "4-6": 93
+    },
+    "C": {
+     "1a-2a": 67,
+     "2b-3b": 77,
+     "4-6": 83
+    },
+    "D": {
+     "1a-2a": null,
+     "2b-3b": null,
+     "4-6": null
+    }
+   },
+   "preis_industrieholz": 57,
+   "preis_energieholz": 46,
+   "anteil_guete_stammholz_prozent": {
+    "A": 0,
+    "B": 52,
+    "C": 48,
+    "D": 0
+   },
+   "anteil_sortiment_prozent": {
+    "stammholz": 1,
+    "industrieholz": 89,
+    "energieholz": 10
+   },
+   "preis_gesamt": 55.95
+  },
+  "anmerkung": "Eigene Auswertung der Tabelle S. 5 (Mittelwerte 2022–2024): Stammholzpreise mengengewichtet je Güte über die Stärkegruppen 1a–2a, 2b–3b und 4–6, gerundet auf ganze Euro (null: kein Verkauf); Industrieholz mengengewichtet aus lang und kurz; Mengenanteile in Prozent (Güte: am Stammholz; Sortimente: an der Gesamtmenge), gerundet. Die Mengen selbst werden nicht wiedergegeben. USt und Lieferbedingung nicht angegeben. Einzelpreise je Güte und Klasse stehen teilweise als holzpreis-st-* in oekonomie.json."
+ },
+ {
+  "id": "wm-holzverkauf-st-roterle",
+  "groesse": "Holzverkauf Landesforstbetrieb Sachsen-Anhalt 2022–2024, Roterle: Preise je Güte und Stärkegruppe, Mengenanteile (Wert: Durchschnittspreis aller Sortimente)",
+  "wert": 47.32,
+  "einheit": "EUR/Fm o. R.",
+  "bezugsjahr": 2024,
+  "geltung": "Sachsen-Anhalt, Landesforstbetrieb",
+  "quelle": "lzw-st-2025-holzpreisstatistik",
+  "fundstelle": "S. 6 (eigene Auswertung der Tabelle S. 6)",
+  "status": "belegt",
+  "tabelle": {
+   "staerkegruppen": {
+    "1a-2a": ["1a", "1b", "2a"],
+    "2b-3b": ["2b", "3a", "3b"],
+    "4-6": ["4", "5", "6"]
+   },
+   "preis_stammholz": {
+    "A": {
+     "1a-2a": null,
+     "2b-3b": null,
+     "4-6": null
+    },
+    "B": {
+     "1a-2a": 58,
+     "2b-3b": 73,
+     "4-6": 77
+    },
+    "C": {
+     "1a-2a": 58,
+     "2b-3b": 63,
+     "4-6": 69
+    },
+    "D": {
+     "1a-2a": null,
+     "2b-3b": null,
+     "4-6": null
+    }
+   },
+   "preis_industrieholz": 45,
+   "preis_energieholz": 57,
+   "anteil_guete_stammholz_prozent": {
+    "A": 0,
+    "B": 50,
+    "C": 50,
+    "D": 0
+   },
+   "anteil_sortiment_prozent": {
+    "stammholz": 2,
+    "industrieholz": 84,
+    "energieholz": 14
+   },
+   "preis_gesamt": 47.32
+  },
+  "anmerkung": "Eigene Auswertung der Tabelle S. 6 (Mittelwerte 2022–2024): Stammholzpreise mengengewichtet je Güte über die Stärkegruppen 1a–2a, 2b–3b und 4–6, gerundet auf ganze Euro (null: kein Verkauf); Industrieholz mengengewichtet aus lang und kurz; Mengenanteile in Prozent (Güte: am Stammholz; Sortimente: an der Gesamtmenge), gerundet. Die Mengen selbst werden nicht wiedergegeben. USt und Lieferbedingung nicht angegeben. Einzelpreise je Güte und Klasse stehen teilweise als holzpreis-st-* in oekonomie.json."
+ },
+ {
+  "id": "wm-holzverkauf-st-pappel",
+  "groesse": "Holzverkauf Landesforstbetrieb Sachsen-Anhalt 2022–2024, Pappel: Preise je Güte und Stärkegruppe, Mengenanteile (Wert: Durchschnittspreis aller Sortimente)",
+  "wert": 38.61,
+  "einheit": "EUR/Fm o. R.",
+  "bezugsjahr": 2024,
+  "geltung": "Sachsen-Anhalt, Landesforstbetrieb",
+  "quelle": "lzw-st-2025-holzpreisstatistik",
+  "fundstelle": "S. 6 (eigene Auswertung der Tabelle S. 6)",
+  "status": "belegt",
+  "tabelle": {
+   "staerkegruppen": {
+    "1a-2a": ["1a", "1b", "2a"],
+    "2b-3b": ["2b", "3a", "3b"],
+    "4-6": ["4", "5", "6"]
+   },
+   "preis_stammholz": {
+    "A": {
+     "1a-2a": null,
+     "2b-3b": null,
+     "4-6": null
+    },
+    "B": {
+     "1a-2a": 40,
+     "2b-3b": 40,
+     "4-6": 44
+    },
+    "C": {
+     "1a-2a": null,
+     "2b-3b": null,
+     "4-6": null
+    },
+    "D": {
+     "1a-2a": null,
+     "2b-3b": null,
+     "4-6": null
+    }
+   },
+   "preis_industrieholz": 38,
+   "preis_energieholz": 35,
+   "anteil_guete_stammholz_prozent": {
+    "A": 0,
+    "B": 100,
+    "C": 0,
+    "D": 0
+   },
+   "anteil_sortiment_prozent": {
+    "stammholz": 23,
+    "industrieholz": 70,
+    "energieholz": 7
+   },
+   "preis_gesamt": 38.61
+  },
+  "anmerkung": "Eigene Auswertung der Tabelle S. 6 (Mittelwerte 2022–2024): Stammholzpreise mengengewichtet je Güte über die Stärkegruppen 1a–2a, 2b–3b und 4–6, gerundet auf ganze Euro (null: kein Verkauf); Industrieholz mengengewichtet aus lang und kurz; Mengenanteile in Prozent (Güte: am Stammholz; Sortimente: an der Gesamtmenge), gerundet. Die Mengen selbst werden nicht wiedergegeben. USt und Lieferbedingung nicht angegeben. Einzelpreise je Güte und Klasse stehen teilweise als holzpreis-st-* in oekonomie.json."
+ },
+ {
+  "id": "wm-avzb-rindenabzug",
+  "groesse": "Rindenabzug (doppelte Rindenstärke) bei der Vermessung je Holzart und Stärkeklasse (Wert: Fichte bis 3a)",
+  "wert": 1,
+  "einheit": "cm",
+  "bezugsjahr": 2016,
+  "geltung": "Thüringen, Holzverkauf der Landesforstanstalt",
+  "quelle": "thueringenforst-2016-avzb-holz",
+  "fundstelle": "Anlage 1, S. 14",
+  "status": "belegt",
+  "tabelle": {
+   "gruppen": {
+    "fichte_tanne": [
+     ["bis", "3a", 1],
+     ["ab", "3b", 2]
+    ],
+    "kiefer_douglasie": [
+     ["bis", "1b", 1],
+     ["von", "2a", "3a", 2],
+     ["von", "3b", "4", 3],
+     ["ab", "5", 4]
+    ],
+    "buche": [
+     ["bis", "4", 1],
+     ["ab", "5", 2]
+    ],
+    "eiche_ulme_robinie_pappel": [
+     ["bis", "1b", 1],
+     ["von", "2a", "3b", 3],
+     ["von", "4", "5", 5],
+     ["ab", "6", 6]
+    ],
+    "esche_ahorn_linde_hainbuche_erle_birke_aspe_roteiche_wildobst": [
+     ["bis", "1b", 1],
+     ["von", "2a", "3b", 2],
+     ["ab", "4", 4]
+    ]
+   },
+   "hinweis": "Kiefer und Douglasie mit Spiegelrinde: 1 cm"
+  },
+  "anmerkung": "Abzug vom gemessenen Durchmesser mit Rinde. Lärche ist in der Tabelle nicht genannt."
+ },
+ {
+  "id": "wm-avzb-laengenuebermass",
+  "groesse": "Längenübermaß bei Langholz (L), mindestens, in der Regel 10 cm",
+  "wert": 1,
+  "einheit": "% der Stammlänge",
+  "bezugsjahr": 2016,
+  "geltung": "Thüringen, Holzverkauf der Landesforstanstalt",
+  "quelle": "thueringenforst-2016-avzb-holz",
+  "fundstelle": "Anlage 1, S. 13",
+  "status": "belegt",
+  "anmerkung": "Je Stück wird nur ein Übermaß gewährt (Längen- oder Raumübermaß). Bei Langholzabschnitten (LAS) in der Regel 10 cm."
+ },
+ {
+  "id": "wm-efm-vfm-verhaeltnis",
+  "groesse": "Verhältnis Erntefestmeter ohne Rinde zu Vorratsfestmeter mit Rinde (Rinde und Ernteverluste abgezogen)",
+  "wert": 0.8,
+  "einheit": "Efm o. R. je Vfm m. R.",
+  "bezugsjahr": 2005,
+  "geltung": "Deutschland (Glossar zur BWI 2, Bayern)",
+  "quelle": "lwf-2005-bwi2-glossar",
+  "fundstelle": "Stichwörter Erntefestmeter und Vorratsfestmeter",
+  "status": "schaetzung",
+  "anmerkung": "Die Quelle formuliert '1 Efm entspricht rund 0,8 Vfm' und '1 Vfm entspricht ca. 1,25 Efm'; gemeint ist nach der Definition im selben Text, dass das Erntevolumen rund 80 % des Vorratsvolumens beträgt. Gerundeter Faustwert, daher Status Schätzung; nur zur Plausibilitätsprüfung."
+ },
+ {
+  "id": "wm-frl-th-zweckbindung-wegebau",
+  "groesse": "Zweckbindungsfrist geförderter Wegebau (Maßnahme B) und Vorhaben E 2.3 d",
+  "wert": 12,
+  "einheit": "Jahre",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen, Richtlinie Forstwirtschaftliche Maßnahmen vom 29.07.2025",
+  "quelle": "tmuenf-2025-frl-forst",
+  "fundstelle": "IV.6, S. 22",
+  "status": "belegt",
+  "anmerkung": "beginnt am 1. Januar des Jahres nach der abschließenden Zahlung"
+ },
+ {
+  "id": "wm-frl-th-zweckbindung-investiv",
+  "groesse": "Zweckbindungsfrist weiterer investiver Vorhaben der Maßnahmen E bis I",
+  "wert": 5,
+  "einheit": "Jahre",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen, Richtlinie Forstwirtschaftliche Maßnahmen vom 29.07.2025",
+  "quelle": "tmuenf-2025-frl-forst",
+  "fundstelle": "IV.6, S. 22",
+  "status": "belegt",
+  "anmerkung": "beginnt am 1. Januar des Jahres nach der abschließenden Zahlung"
+ },
+ {
+  "id": "wm-frl-th-abnahmezeitraum-pflanzung",
+  "groesse": "Abnahmezeitraum (Zweckbindungsfrist) geförderter Pflanzungen, in der Regel",
+  "wert": 5,
+  "einheit": "Jahre",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen, Richtlinie Forstwirtschaftliche Maßnahmen vom 29.07.2025",
+  "quelle": "tmuenf-2025-frl-forst",
+  "fundstelle": "IV.7, S. 22",
+  "status": "belegt",
+  "anmerkung": "bei schwierigen Standorten, Saat und Naturverjüngung bis 10 Jahre verlängerbar"
+ },
+ {
+  "id": "wm-frl-th-abnahmezeitraum-max",
+  "groesse": "Abnahmezeitraum bei schwierigen Standorten, Saaten und Naturverjüngung höchstens (verlängerbar)",
+  "wert": 10,
+  "einheit": "Jahre",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen, Richtlinie Forstwirtschaftliche Maßnahmen vom 29.07.2025",
+  "quelle": "tmuenf-2025-frl-forst",
+  "fundstelle": "IV.7, S. 22",
+  "status": "belegt"
+ },
+ {
+  "id": "wm-frl-th-kultursicherung-jahre",
+  "groesse": "Zeitraum nach Kulturbegründung, in dem Kultursicherung jährlich beantragt werden kann",
+  "wert": 5,
+  "einheit": "Jahre",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen, Richtlinie Forstwirtschaftliche Maßnahmen vom 29.07.2025",
+  "quelle": "tmuenf-2025-frl-forst",
+  "fundstelle": "A 5.2, S. 6; Anlage 1, S. 31",
+  "status": "belegt"
+ },
+ {
+  "id": "wm-frl-th-nv-hoechstflaeche",
+  "groesse": "Höchstfläche Förderung Entwicklung und Sicherung von Naturverjüngung je Antragsteller und Kalenderjahr",
+  "wert": 25,
+  "einheit": "ha",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen, Richtlinie Forstwirtschaftliche Maßnahmen vom 29.07.2025",
+  "quelle": "tmuenf-2025-frl-forst",
+  "fundstelle": "A 2.2.3, S. 4",
+  "status": "belegt"
+ },
+ {
+  "id": "wm-frl-th-bodenschonend-befristet-bis",
+  "groesse": "Laufzeit der Förderung bodenschonender Holzernteverfahren (A 2.4) befristet bis 31.12.",
+  "wert": 2026,
+  "einheit": "Jahr",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen, Richtlinie Forstwirtschaftliche Maßnahmen vom 29.07.2025",
+  "quelle": "tmuenf-2025-frl-forst",
+  "fundstelle": "Anlage 1, Fußnote 4, S. 31",
+  "status": "belegt"
+ },
+ {
+  "id": "wm-frl-th-bagatelle-a",
+  "groesse": "Bagatellgrenze je Antrag für Kultursicherung (A 2.2.1, D 2.1), A 2.4, Maßnahme C und F",
+  "wert": 700,
+  "einheit": "EUR",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen, Richtlinie Forstwirtschaftliche Maßnahmen vom 29.07.2025",
+  "quelle": "tmuenf-2025-frl-forst",
+  "fundstelle": "VI, S. 24",
+  "status": "belegt",
+  "anmerkung": "keine Bewilligung, wenn die beantragte Zuwendung darunter liegt"
+ },
+ {
+  "id": "wm-frl-th-bagatelle-e",
+  "groesse": "Bagatellgrenze je Antrag für Maßnahme E (Extremwetterereignisse)",
+  "wert": 500,
+  "einheit": "EUR",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen, Richtlinie Forstwirtschaftliche Maßnahmen vom 29.07.2025",
+  "quelle": "tmuenf-2025-frl-forst",
+  "fundstelle": "VI, S. 24",
+  "status": "belegt"
+ },
+ {
+  "id": "wm-frl-th-bagatelle-sonst",
+  "groesse": "Bagatellgrenze je Antrag für übrige Vorhaben",
+  "wert": 1000,
+  "einheit": "EUR",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen, Richtlinie Forstwirtschaftliche Maßnahmen vom 29.07.2025",
+  "quelle": "tmuenf-2025-frl-forst",
+  "fundstelle": "VI, S. 24",
+  "status": "belegt"
+ },
+ {
+  "id": "wm-frl-th-bodenverwundung-nv",
+  "groesse": "Förderpauschale Bodenverwundung bei Naturverjüngungsverfahren (A 2.2.3 a)",
+  "wert": 510,
+  "einheit": "EUR/ha",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen, Richtlinie Forstwirtschaftliche Maßnahmen vom 29.07.2025",
+  "quelle": "tmuenf-2025-frl-forst",
+  "fundstelle": "Anlage 1, S. 31",
+  "status": "belegt",
+  "anmerkung": "bei Kulturvorbereitung (A 2.2.1 b) 530 EUR/ha"
+ },
+ {
+  "id": "wm-frl-th-pflanzgut-standortheimisch",
+  "groesse": "Fördersatz Pflanz- und Vermehrungsgut bei ausschließlich standortheimischen Baumarten (A 2.2.1 a)",
+  "wert": 85,
+  "einheit": "Prozent der Ausgaben (bis zu)",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen, Richtlinie Forstwirtschaftliche Maßnahmen vom 29.07.2025",
+  "quelle": "tmuenf-2025-frl-forst",
+  "fundstelle": "Anlage, A 2.2.1 a, S. 30",
+  "status": "belegt",
+  "anmerkung": "sonst bis zu 75 % (foerderung-th-pflanzgut-anteil)"
+ },
+ {
+  "id": "wm-frl-th-wegebau-strukturschwach",
+  "groesse": "Fördersatz Wegebau in besonders struktur- oder ertragsschwachen Erschließungsgebieten",
+  "wert": 90,
+  "einheit": "Prozent der Ausgaben (bis zu)",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen, Richtlinie Forstwirtschaftliche Maßnahmen vom 29.07.2025",
+  "quelle": "tmuenf-2025-frl-forst",
+  "fundstelle": "Anlage, Maßnahme B, S. 32",
+  "status": "belegt",
+  "anmerkung": "z. B. Steilhang, Kalamitätsgebiet, mehr als 50 % Kleinprivatwald bis 20 ha; Betriebe über 1 000 ha erhalten 60 % der sonst gewährten Förderung"
+ },
+ {
+  "id": "wm-hf-gesamtkosten-sv-0-13",
+  "groesse": "Gesamtkosten Raupenharvester mit Tragschlepper (Fällen, Aufarbeiten, Rücken) bei Stückvolumen 0,13 Fm je Baum (BHD 17 cm)",
+  "wert": 46.6,
+  "einheit": "€/Fm",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern, ausscheidender Bestand 90 % Fichte, eben, 150 m mittlere Rückeentfernung; Lohn- und Preisstand 2011",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75",
+  "status": "belegt",
+  "anmerkung": "Maschinen- und Lohnkosten einschließlich Umsetzen; zuzüglich 20 % Unternehmergewinn, der in den Werten nicht enthalten ist (ve-hf-unternehmerzuschlag)"
+ },
+ {
+  "id": "wm-hf-gesamtkosten-sv-0-31",
+  "groesse": "Gesamtkosten Raupenharvester mit Tragschlepper (Fällen, Aufarbeiten, Rücken) bei Stückvolumen 0,31 Fm je Baum (BHD 22 cm)",
+  "wert": 24.84,
+  "einheit": "€/Fm",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern, ausscheidender Bestand 90 % Fichte, eben, 150 m mittlere Rückeentfernung; Lohn- und Preisstand 2011",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75",
+  "status": "belegt",
+  "anmerkung": "Maschinen- und Lohnkosten einschließlich Umsetzen; zuzüglich 20 % Unternehmergewinn, der in den Werten nicht enthalten ist (ve-hf-unternehmerzuschlag)"
+ },
+ {
+  "id": "wm-hf-gesamtkosten-sv-0-47",
+  "groesse": "Gesamtkosten Raupenharvester mit Tragschlepper (Fällen, Aufarbeiten, Rücken) bei Stückvolumen 0,47 Fm je Baum (BHD 27 cm)",
+  "wert": 18.17,
+  "einheit": "€/Fm",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern, ausscheidender Bestand 90 % Fichte, eben, 150 m mittlere Rückeentfernung; Lohn- und Preisstand 2011",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75",
+  "status": "belegt",
+  "anmerkung": "Maschinen- und Lohnkosten einschließlich Umsetzen; zuzüglich 20 % Unternehmergewinn, der in den Werten nicht enthalten ist (ve-hf-unternehmerzuschlag)"
+ },
+ {
+  "id": "wm-hf-gesamtkosten-sv-0-77",
+  "groesse": "Gesamtkosten Raupenharvester mit Tragschlepper (Fällen, Aufarbeiten, Rücken) bei Stückvolumen 0,77 Fm je Baum (BHD 32 cm)",
+  "wert": 12.75,
+  "einheit": "€/Fm",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern, ausscheidender Bestand 90 % Fichte, eben, 150 m mittlere Rückeentfernung; Lohn- und Preisstand 2011",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75",
+  "status": "belegt",
+  "anmerkung": "Maschinen- und Lohnkosten einschließlich Umsetzen; zuzüglich 20 % Unternehmergewinn, der in den Werten nicht enthalten ist (ve-hf-unternehmerzuschlag)"
+ },
+ {
+  "id": "wm-hf-gesamtkosten-sv-1-2",
+  "groesse": "Gesamtkosten Raupenharvester mit Tragschlepper (Fällen, Aufarbeiten, Rücken) bei Stückvolumen 1,2 Fm je Baum (BHD 37 cm)",
+  "wert": 8.91,
+  "einheit": "€/Fm",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern, ausscheidender Bestand 90 % Fichte, eben, 150 m mittlere Rückeentfernung; Lohn- und Preisstand 2011",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75",
+  "status": "belegt",
+  "anmerkung": "Maschinen- und Lohnkosten einschließlich Umsetzen; zuzüglich 20 % Unternehmergewinn, der in den Werten nicht enthalten ist (ve-hf-unternehmerzuschlag)"
+ }
+]
