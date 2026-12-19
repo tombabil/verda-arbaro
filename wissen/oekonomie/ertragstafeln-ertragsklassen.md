@@ -98,4 +98,4 @@ Ertragstafeln stecken in Forsteinrichtung, Hiebsatz und Waldbewertung. Wer eine 
 
 - Die in Thüringen amtlich verwendeten Tafeln (vermutlich weiterhin ältere Tafeln wie Schober) wurden nicht belegt.
 - Die Originaltafeln von Schober (1975/1995) sind nicht frei zugänglich und wurden nicht gelesen.
-- Tafeln für weitere Baumarten (Tanne, Lärche, Edellaubholz) wurden nicht recherchiert.
+- Tafeln für weitere Baumarten (Tanne, Lärche, Edellaubholz) wurden nicht recherchiert. Stand 2026-12-19: keine frei lizenzierte Tafel gefunden; vollständige Altersreihen der fünf NW-FVA-Baumarten, Dauerwald-Grenzen und ein Thüringer Klimavorschlag stehen im Eintrag `wissen/waldbau/wachstumsmodelle-ertragstafeln.md` (Kennzahlen `et-*`).

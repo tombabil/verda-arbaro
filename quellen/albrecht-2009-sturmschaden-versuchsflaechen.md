@@ -1,0 +1,32 @@
+---
+id: albrecht-2009-sturmschaden-versuchsflaechen
+titel: Sturmschadensanalysen langfristiger waldwachstumskundlicher Versuchsflächendaten in Baden-Württemberg (Dissertation)
+autoren: Axel Albrecht
+jahr: 2009
+art: bericht
+herausgeber: Albert-Ludwigs-Universität Freiburg (FreiDok); Druckfassung als Band 42 der FVA-Schriftenreihe
+url: https://freidok.uni-freiburg.de/data/6848
+abgerufen: 2026-12-19
+zugang: frei
+lizenz: unbekannt
+uebernahme: nur-zusammenfassung
+verlaesslichkeit: hoch
+---
+
+## Wofür die Quelle taugt
+
+Größte deutschsprachige empirische Auswertung von Sturmschäden auf Dauerversuchsflächen: rund 967.000 Baummessungen, rund 20.300 sturmgeschädigte Bäume (vor allem Wiebke 1990 und Lothar 1999). Liefert logistische Modelle für die Wahrscheinlichkeit, dass ein Bestand Sturmschaden erleidet, getrennt nach Baumartengruppen, mit Spitzenhöhe, Eingriffen und Standort als Einflussgrößen.
+
+## Kernaussagen (eigene Worte)
+
+- Langfristig gehen nach älterer Literatur 8–20 % aller Holznutzungen auf Sturmholz zurück; für Europa werden langjährig rund 8 % genannt (S. 3, nach Rottmann 1986 und Schelhaas et al. 2003).
+- Öffentlicher Wald Baden-Württemberg 1987–2008: Sturmholz 26 %, Insektenholz rund 9 % der Gesamtnutzung; beide zusammen 89 % der zufälligen Nutzungen. Insektenholz geht fünf bis sechs Jahre nach einem Sturm wieder zurück (S. 3–4, Abb. 1).
+- Gesplittertes Bruchholz verliert 5–12 % Holzmasse (S. 5).
+- Anteil sturmgeschädigter Bäume an allen Messungen, ganzer Zeitraum (Tab. 1, S. 32): Buche 1,4 %, Douglasie 4,2 %, Eiche 0,4 %, Fichte 2,0 %, Kiefer/Lärche 0,6 %, Tanne 1,0 %, alle 2,1 %. Nur Lothar-Ausschnitt (Tab. 2, S. 33): Buche/Eiche 8,8 %, Fichte 7,5 %, Tanne/Douglasie 6,0 %, Kiefer/Lärche 0,4 %, alle 6,2 %.
+- Modell Schritt 1, Auftreten eines Sturmschadens je Versuchsflächenaufnahme (logistisch, Tab. 9, S. 91): Für Fichte steigen die Logits mit der Spitzenhöhe h100 (Koeffizient 0,04 je m), dem Durchforstungsquotienten (0,43), den Jahren seit dem letzten Eingriff (0,15 je Jahr) und dem zeitnormierten h/d-Wert (2,01); ein höherer Bestockungsgrad senkt das Risiko (−1,86), nicht vernässte Standorte haben ein niedrigeres Risiko (−0,57); Achsenabschnitt −3,65. Für Tanne: h100 0,19 je m, Bestockungsgrad −2,18, Topex −0,02, Achsenabschnitt −4,51. Für Douglasie: h100 0,10 je m, Achsenabschnitt −3,75 (weitere Glieder siehe Tabelle).
+- Modell Schritt 2, flächiger Schaden (über 75 % der Grundfläche, Tab. 11, S. 95): Fichte h100 0,339 je m und zeitnormierter h/d-Wert 7,917, Achsenabschnitt −21,183.
+- Waldbauliche Eingriffe erklären rund 20 % des Einflusses; der einzelbaum- und bestandesweise h/d-Wert gibt widersprüchliche Ergebnisse (nach der Kurzfassung der FVA auf waldwissen.net vom 22.09.2009, Abschnitt Ergebnisse Ziel 2).
+
+## Grenzen
+
+Die Modelle beziehen sich auf das Intervall zwischen zwei Versuchsflächenaufnahmen (mehrere Jahre, uneinheitlich), nicht auf ein Kalenderjahr, und auf Baden-Württemberg. Die Versuchsflächen liegen seltener auf labilen Standorten als der Landeswald (5,4 % gegenüber 10,2 %, S. 64). Eine Lizenzangabe wurde auf der FreiDok-Seite nicht gefunden.

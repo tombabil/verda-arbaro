@@ -4,7 +4,7 @@ thema: klima-schaeden
 status: umstritten
 stand: 2026-12-19
 geltung: Deutschland, Thüringen, Brandenburg, Sachsen
-quellen: [ble-2026-waldbrandstatistik-2025, ble-2026-pm-waldbrandstatistik-2025, ble-2023-waldbrandstatistik-2022, ble-2019-waldbrandstatistik-2018, thueringenforst-2026-waldschutzinfo-waldbrand, mik-bb-2023-waldbrandbericht-2022, sachsen-2023-expertenkommission-waldbraende, mueller-2023-gutachten-waldbrand-totholz, thuerwaldg-2026-amtlich]
+quellen: [ble-2026-waldbrandstatistik-2025, ble-2026-pm-waldbrandstatistik-2025, ble-2023-waldbrandstatistik-2022, ble-2019-waldbrandstatistik-2018, thueringenforst-2026-waldschutzinfo-waldbrand, mik-bb-2023-waldbrandbericht-2022, sachsen-2023-expertenkommission-waldbraende, mueller-2023-gutachten-waldbrand-totholz, thuerwaldg-2026-amtlich, ble-2011-2025-waldbrandstatistik-reihe]
 ---
 
 # Waldbrand
@@ -81,6 +81,8 @@ Thüringer Brände sind bisher klein. Der Fall Gösselsdorf zeigt aber, dass auc
 - Brandwahrscheinlichkeit je Tag aus der Gefahrenstufe; Thüringer Monatsverteilung als Saisonkurve (Kennungen `waldbrand-*`).
 - Flächenverteilung: sehr viele Kleinstbrände unter 1 ha, seltene Großbrände. In Thüringen bisher höchstens 82,5 ha, in Brandenburg mehrere hundert Hektar je Brand.
 - Totholz sollte die Löschdauer erhöhen, nicht zwingend die Ausbreitungsgeschwindigkeit (umstritten).
+
+**Für die Simulation (Ergänzung 2026-12-19).** Thüringer Jahresreihe 2010–2025 aus der BLE-Statistik [ble-2011-2025-waldbrandstatistik-reihe, Übersicht 1B; ble-2026-waldbrandstatistik-2025, Übersicht 1B]: im Mittel 31 Brände und 13,7 ha je Jahr, 0,44 ha je Brand. Bezogen auf 555.819 ha Wald sind das 0,056 Brände je 1.000 ha und Jahr und ein jährlich verbrannter Flächenanteil von 2,5·10⁻⁵ (eigene Rechnung). Die Jahre 2018–2025 liegen mit 0,076 Bränden je 1.000 ha und 4,4·10⁻⁵ deutlich über 2010–2017 (0,037 und 0,5·10⁻⁵). Bundesmittel 1991–2025: 0,099 Brände je 1.000 ha, 7,8·10⁻⁵ Flächenanteil, 0,78 ha je Brand (eigene Rechnung aus [ble-2026-waldbrandstatistik-2025, Übersicht 7]). Vorschlag: Bernoulli-Wurf je ha und Jahr, in Dürrejahren und in Nadelholz höher gewichtet; Kennungen `rn-waldbrand-*`, Übersicht in `ausfallraten-fuer-die-simulation`.
 
 ## Offene Fragen
 

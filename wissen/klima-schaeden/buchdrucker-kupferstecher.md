@@ -4,7 +4,7 @@ thema: klima-schaeden
 status: belegt
 stand: 2026-12-19
 geltung: Mitteleuropa (Biologie); Thüringen (Befall, Recht)
-quellen: [lwf-2025-merkblatt-14-borkenkaefer, lwg-temperaturabhaengigkeit-buchdrucker, boku-phenips-modell, boku-2021-kfv-info-borkenkaefermonitoring, thueringenforst-2026-waldschutzinfo-buchdrucker, thueringenforst-2025-waldschutzinfo-buchdrucker, thueringenforst-2019-geschaeftsbericht-2018, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-2022-waldschutzinfo-sturm, tls-2026-schadholz-ursachen, thuerwaldg-2026-amtlich, gvbl-th-2026-nr1]
+quellen: [lwf-2025-merkblatt-14-borkenkaefer, lwg-temperaturabhaengigkeit-buchdrucker, boku-phenips-modell, boku-2021-kfv-info-borkenkaefermonitoring, thueringenforst-2026-waldschutzinfo-buchdrucker, thueringenforst-2025-waldschutzinfo-buchdrucker, thueringenforst-2019-geschaeftsbericht-2018, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-2022-waldschutzinfo-sturm, tls-2026-schadholz-ursachen, thuerwaldg-2026-amtlich, gvbl-th-2026-nr1, ffk-gotha-2024-bwi4-thueringen, nwfva-2024-waldzustandsbericht-st]
 ---
 
 # Buchdrucker und Kupferstecher
@@ -75,6 +75,8 @@ Von April bis September sollten Fichtenbestände regelmäßig auf Bohrmehl am St
 - Vermehrung je Generation etwa Faktor 20 bei befallenen Bäumen (Rechenbeispiel LWF, Status Schätzung). In der Simulation sollte dieser Faktor durch Abwehrkraft (Trockenstress) und Gegenmaßnahmen begrenzt werden.
 - Saubere Waldwirtschaft als Spieleraktion: Wer Befall vor dem Ausflug entfernt, senkt die nächste Generation.
 - Zum Eichen dienen die Thüringer Befallsreihe (2002, 2003, 2018, 2019, 2024, 2026) und die Schadholzreihe.
+
+**Für die Simulation (Ergänzung 2026-12-19).** Insekten-Schadholz der Holzartengruppe Fichte/Tanne/Douglasie je ha Gruppenfläche (186.707 ha nach BWI 4): 2020 15,1; 2021 17,4; 2022 17,0; 2023 28,3; 2024 22,7; 2025 6,4 m³ o. R. je ha und Jahr, im Mittel 17,8 (eigene Rechnung aus [tls-2026-schadholz-ursachen, Tabelle NT000542] und [ffk-gotha-2024-bwi4-thueringen, S. 4]). Im Normaljahr starben in der Waldzustandserhebung Sachsen-Anhalts bis 2017 im Mittel 0,2 % der Fichten je Jahr, im Kalamitätsjahr 2023 36 % [nwfva-2024-waldzustandsbericht-st, PDF-S. 13]. Ein frei lesbares Modell für das Befallsrisiko nach Alter und Höhenlage wurde nicht gefunden; Übersicht in `ausfallraten-fuer-die-simulation`.
 
 ## Offene Fragen
 

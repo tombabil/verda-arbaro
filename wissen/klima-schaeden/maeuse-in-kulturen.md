@@ -4,7 +4,7 @@ thema: klima-schaeden
 status: belegt
 stand: 2026-12-19
 geltung: Thüringen; Vergleich Brandenburg
-quellen: [thueringenforst-2024-waldschutzinfo-maeuse, lfe-2024-waldschutzbericht-brandenburg-2023, pflschg-2012]
+quellen: [thueringenforst-2024-waldschutzinfo-maeuse, lfe-2024-waldschutzbericht-brandenburg-2023, pflschg-2012, frischbier-2019-anwuchs-baumarten]
 ---
 
 # Mäuse in Forstkulturen
@@ -57,6 +57,8 @@ Auf Kalamitätsflächen mit Laubholzpflanzung ab Ende September Stichproben mach
 - Schaden betrifft nur Kulturen und junge Naturverjüngung von Laubholz; Wahrscheinlichkeit + mit Flächenanteil junger Laubholzpflanzungen und + mit starker Vergrasung oder Verkrautung (Richtung belegt, Stärke nicht beziffert).
 - Größenordnung in Thüringen: Dutzende bis gut hundert Hektar Sommerschäden pro Jahr (67 ha 2024, 117 ha 2015); die Wintersschäden sind nicht beziffert.
 - Gegenmaßnahme im Modell: Prognose plus Köder als Kostenposition (Kosten nicht belegt); Anteil Linde senkt den Schaden (−); Nadelholz nur schwächer betroffen (Stärke nicht beziffert).
+
+**Für die Simulation (Ergänzung 2026-12-19).** Als Gesamtausfall frischer Pflanzungen aus allen Ursachen (Trockenheit, Mäuse, Konkurrenz; Wild durch Zaun weitgehend ausgeschlossen) eignen sich Messwerte aus einem Pflanzversuch auf fünf Kahlflächen: Heimische Arten (meist Eiche) hatten in den ersten beiden Vegetationsperioden eine Ausfallrate von 9 % je Jahr, in der dritten und vierten von 1,1 % je Jahr; nach vier Jahren lebten 77 %. Auf der Thüringer Fläche Oldisleben lag die Ausfallrate über alle Arten bei 14 % je Jahr am Anfang und 2,4 % später [frischbier-2019-anwuchs-baumarten, Tab. 4, S. 11]. Mäuseschäden sind darin nicht getrennt ausgewiesen; sie kämen in Gradationsjahren hinzu. Übersicht in `ausfallraten-fuer-die-simulation`.
 
 ## Offene Fragen
 

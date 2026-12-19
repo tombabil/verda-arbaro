@@ -3,8 +3,8 @@ titel: Kostensätze in Thüringen – Holzernte, Wegebau, Rückepferd
 thema: oekonomie
 status: umstritten
 stand: 2026-12-19
-geltung: Thüringen (Staatswald 2013–2024, Wegedichte alle Besitzarten 2023); Vergleichswerte Sachsen 2016, Baden-Württemberg 2021, Rheinland-Pfalz 2022
-quellen: [thueringenforst-geschaeftsberichte-2015-2024, thueringenforst-2026-waldwegebau, pefc-thueringen-2025-waldbericht, schmidt-2016-forstlicher-wegebau-sachsen, helbig-2022-pflege-holzabfuhrwege, brieger-2021-rueckepferd-vorrueckeraupe, runkel-2022-pferderueckung, tmuenf-2025-frl-forst]
+geltung: Thüringen (laufende Nebenkosten Privatwald 2024–2026; Staatswald 2013–2024, Vergabepreise Staatswald 2023–2025, Wegedichte alle Besitzarten 2023); Vergleichswerte Sachsen 2016, Baden-Württemberg 2021, Rheinland-Pfalz 2022
+quellen: [thueringenforst-geschaeftsberichte-2015-2024, thueringenforst-2026-waldwegebau, pefc-thueringen-2025-waldbericht, schmidt-2016-forstlicher-wegebau-sachsen, helbig-2022-pflege-holzabfuhrwege, brieger-2021-rueckepferd-vorrueckeraupe, runkel-2022-pferderueckung, tmuenf-2025-frl-forst, ted-2023-2025-thueringenforst-vergaben, bewg-2026, tls-2026-realsteuervergleich-2025, umwelt-online-2026-5-dvo-thuerwaldg, fbg-vogtland-2024-beitraege-versicherung, pefc-2026-gebuehrenordnung, thuerwg-2026-gewaesserunterhaltung]
 ---
 
 # Kostensätze in Thüringen – Holzernte, Wegebau, Rückepferd
@@ -45,6 +45,13 @@ Als kostenoptimale Zielwegedichte wurden 25 lfm/ha berechnet, von 20 lfm/ha im T
 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 27,25 | 28,02 | 25,51 | 26,16 | 29,24 | 27,46 | 27,26 | 25,53 | 28,93 | 29,10 | 27,68 |
+
+**Nachtrag 2026-12-19: Unternehmerpreise nach Verfahren aus europaweiten Vergaben der Landesforstanstalt** (Auftragswert je Los geteilt durch die geplante Menge, eigene Rechnung) [ted-2023-2025-thueringenforst-vergaben]:
+- Seilkrangelände Thüringer Wald 2023 (motormanuell, Seilkran oder Gebirgsharvester, gepoltert am LKW-Weg), 7 Lose mit 28.500 Efm: 43,70–52,00 €/Efm, im Mittel 45,87 €/Efm ohne MwSt.
+- Forstamt Oberhof 2025: Seilkran ohne Ankerbäume 55,05 €/Efm; Gebirgsharvester 23,75 und 30,12 €/Efm (jeweils auf die Grundmenge; mit Optionsmenge 20,95–50,04 €/Efm).
+- Forstamt Finsterbergen 2025: Baggerharvester mit Stehendentnahme und Forwarder rund 24 €/Efm; der Bezug des Werts ist in der Bekanntmachung unklar.
+- Kulturpflege 2025 (Frauenwald, Bleicherode-Südharz): rund 760–940 €/ha und Jahr über drei Jahre.
+Diese Preise gelten für Lose von 2.000 bis 6.000 Efm im Staatswald. Holzaufnahme, Vermarktung und Betreuung durch die Landesforstanstalt sind nicht enthalten.
 
 **Wegebau Staatswald Thüringen** [thueringenforst-geschaeftsberichte-2015-2024, Berichte 2020 S. 24, 2021 S. 22, 2022 Lagebericht, 2023 S. 14; thueringenforst-2026-waldwegebau]:
 
@@ -92,9 +99,24 @@ Dass bei Brieger die Raupe 36 €/Fm kostet und bei Runkel das Pferdeverfahren 3
 - Wegeneubau Thüringen: Spanne 30–100 €/lfm, Status umstritten; Instandsetzung rund 13 €/lfm (Kennzahl th-wege-instandsetzung-2021).
 - Wegedichte als Flächenattribut nach Besitzart (14 / 27 / 41 lfm/ha), Ziel 25 lfm/ha.
 - Pferd: zwei getrennte Kennzahlen mit klarer Systemgrenze; die bestehenden Kennzahlen ve-pferd-* bleiben gültig.
+- Nachtrag 2026-12-19, für die Simulation: Erntekosten nach Verfahren für Thüringen jetzt teilweise belegt, und zwar für Seilkran (`pk-erntekosten-th-seilkran-gebirgsharvester-2023-mittel`, `pk-erntekosten-th-seilkran-2025`, `pk-erntekosten-th-baggerseilkran-2023`) und Gebirgsharvester (`pk-erntekosten-th-gebirgsharvester-2025`) in `wissen/zahlen/preise-kosten-nachtrag.json`. Vorschlag: Seilkran 45–55 €/Efm statt des FVA-Werts von 32 €/Fm. Für den Harvester auf befahrbaren Flächen bleibt der FVA-Wert, kalibriert am Staatswaldmittel. Diese Gewichtung ist eine eigene Modellannahme.
+
+- Für die Simulation, laufende Nebenkosten Thüringer Privatwald (Ergänzung 19.12.2026; Herleitung in den verlinkten Einträgen, Kennzahlen `rn-kosten-*` in `wissen/zahlen/risikoraten-nebenkosten.json`):
+
+| Posten | Ansatz | Beleg |
+|---|---|---|
+| Grundsteuer A | Faktor Wuchsgebiet × 18,6 × 0,55 ‰ × Hebesatz; rund 2–6 €/ha·a bei 344 % (eigene Rechnung) | [bewg-2026, Anlage 28]; [tls-2026-realsteuervergleich-2025, Tab. 7]; `../kauf/laufende-lasten-steuern.md` |
+| Beförsterung | Staffel 2014, 2026 unverändert: 20 € pauschal bis 3 ha, 10 €/ha bei 3–10 ha usw.; −30 % mit FBG | [umwelt-online-2026-5-dvo-thuerwaldg, § 3 Abs. 5]; `../alltag/betreuung-thueringenforst-fbg.md` |
+| FBG-Beitrag | 1,50 €/ha·a, mindestens 10 €/a (ein Beispiel) | [fbg-vogtland-2024-beitraege-versicherung, Beitragsordnung] |
+| Haftpflicht / Waldbrand | 0,89 bzw. 0,75 €/ha·a (FBG-Gruppentarif TH/SN 2024) | [fbg-vogtland-2024-beitraege-versicherung, Angebot]; `../alltag/versicherungen.md` |
+| PEFC | 10 €/a + 0,18 €/ha·a zzgl. MwSt. | [pefc-2026-gebuehrenordnung, Kap. 2] |
+| Gewässerunterhaltung | 0 €/ha (Land trägt die Kosten; nur Erschwerer-Mehrkosten) | [thuerwg-2026-gewaesserunterhaltung, §§ 31, 32] |
+| SVLFG | siehe `../alltag/unfallversicherung-svlfg.md` | – |
+
+Für 10 ha im Thüringer Gebirge ergäbe das ohne SVLFG rund 57 € Grundsteuer, 70 € Beförsterung mit FBG-Nachlass, 15 € FBG-Beitrag, 16 € Haftpflicht und Brand und 12 € PEFC, zusammen rund 170 € im Jahr oder 17 €/ha (eigene Rechnung; PEFC kann im FBG-Beitrag schon enthalten sein).
 
 ## Offene Fragen
 
-- Thüringer Unternehmerpreise für Holzernte, Pferderückung, Pflanzung und Wegebau im Privatwald.
+- Thüringer Unternehmerpreise für Pferderückung, Pflanzung, Zaunbau und Wegebau sowie für Holzernte im Privatwald.
 - Anteil von Neubau und Ausbau in den Staatswaldzahlen zum Wegebau.
-- Erntekosten getrennt nach Verfahren (Harvester, motormanuell, Seil) für Thüringen.
+- Thüringer Erntekosten für Harvester auf befahrbaren Flächen und für motormanuelle Ernte mit Seilschlepper (Vergabewerte dazu nicht veröffentlicht).

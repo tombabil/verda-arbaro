@@ -4,7 +4,7 @@ thema: alltag
 status: belegt
 stand: 2026-12-19
 geltung: Thüringen; FBG-Recht bundesweit (BWaldG)
-quellen: [thuerwaldg-2026-amtlich, thuer-5-dvo-waldg-2014, tlt-2023-drs-7-8940-befoersterung, bwaldg-2021, flurbg-2026, thueringenforst-geschaeftsberichte-2015-2024, pefc-thueringen-2015-waldbericht, thueringenforst-2016-avzb-holz, thueringenforst-2025-agb-forstbetriebsarbeiten]
+quellen: [thuerwaldg-2026-amtlich, thuer-5-dvo-waldg-2014, tlt-2023-drs-7-8940-befoersterung, bwaldg-2021, flurbg-2026, thueringenforst-geschaeftsberichte-2015-2024, pefc-thueringen-2015-waldbericht, thueringenforst-2016-avzb-holz, thueringenforst-2025-agb-forstbetriebsarbeiten, umwelt-online-2026-5-dvo-thuerwaldg, thueringenforst-2026-beratung-betreuung, wbv-thueringen-2023-beitragsordnung, fbg-vogtland-2024-beitraege-versicherung]
 ---
 
 # Betreuung durch ThüringenForst, Forstbetriebsgemeinschaften und Strukturprobleme im Kleinprivatwald
@@ -63,7 +63,11 @@ FBG- oder Waldgenossenschaftsmitglieder: 30 % Nachlass für Anteile bis 250 ha. 
 
 Die Holzvermarktung bündeln 2020 und 2021 drei, ab 2022 zwei Forstwirtschaftliche Vereinigungen (2022 rund 29.726 ha, 2023 rund 29.350 ha, 2024 rund 29.500 ha). Hinzu kommt in Ostthüringen die Waldbesitzer Service GmbH (Sitz Schleiz) als weiterer übergeordneter Verbund mit rund 30.000 ha Mitgliedsfläche (Berichte 2023 und 2024). Die Tabellenwerte 2018 stammen aus der Übersichtsgrafik des Berichts 2018 (PDF-S. 20), die gerundeten Textwerte aus PDF-S. 26 (Prüfvermerk 2026-12-19). Durchschnittlich hat ein FBG-Mitglied 2024 rund 6,3 ha (eigene Rechnung 98.300 / 15.700). Die Zahl der FBG ist seit 2018 um 28 gesunken. Die Werte für 2020 und 2021 sind in beiden Berichten identisch; ob 2021 neu erhoben wurde, ist nicht erkennbar.
 
-**Mitgliedsbeiträge der FBG** sind in keiner frei zugänglichen Thüringer Quelle beziffert. Geprüft wurden die Geschäftsberichte, der PEFC-Waldbericht Thüringen und die Webseiten von ThüringenForst. Satzungen einzelner FBG wurden nicht gesucht. Die einzige belegte Geldwirkung der Mitgliedschaft ist der Nachlass von 30 % auf den Beförsterungsbeitrag (siehe oben).
+**Mitgliedsbeiträge der FBG** sind in den Geschäftsberichten, im PEFC-Waldbericht Thüringen und auf den Webseiten von ThüringenForst nicht beziffert. Ergänzung 19.12.2026: Gefunden wurde eine öffentliche Beitragsordnung der FBG „Sächsisch-Thüringisches Vogtland“, die Mitglieder in Thüringen und Sachsen hat. Sie verlangt mindestens 10 € im Jahr (Flächen unter 7 ha inklusive), sonst 1,50 €/ha unter 50 ha, 1,30 €/ha bei 50–100 ha, 1,20 €/ha bei 100–1.000 ha und 1,00 €/ha darüber; darin steckt eine anteilige Abgabe an PEFC. Wahlweise kommen Haftpflicht (0,89 €/ha) und Waldbrandversicherung (0,75 €/ha) hinzu [fbg-vogtland-2024-beitraege-versicherung, Beitragsordnung]. Die Ordnung stammt von 2006; die Versicherungssätze stimmen mit dem Angebot von 2024 überein. Es ist ein Einzelbeispiel, kein Thüringer Mittel.
+
+**Waldbesitzerverband für Thüringen (Ergänzung 19.12.2026).** Der Landesverband der Privatwaldbesitzer verlangt seit 01.01.2023 einen Grundbeitrag von 30 € je Mitglied und Jahr. Die ersten 10 ha sind frei, danach 1,50 €/ha bis 1.000 ha, 0,80 €/ha bis 2.000 ha und 0,60 €/ha darüber; 16 ha kosten so 39 €, 100 ha 165 € [wbv-thueringen-2023-beitragsordnung]. Versicherungsleistungen nennt die Beitragsordnung nicht.
+
+**Gilt die Staffel von 2014 noch? (Prüfung 19.12.2026).** Die konsolidierte Lesefassung bei umwelt-online führt als letzte Änderung der 5. DVO eine Änderung vom Dezember 2018 (GVBl. S. 731) und enthält in § 3 Abs. 1 und 5 dieselben Beträge wie die Fassung von 2014 [umwelt-online-2026-5-dvo-thuerwaldg, § 3]. ThüringenForst nennt 2026 auf seiner Seite zur Betreuung weiterhin die 5. DVO als Rechtsgrundlage und die Beratung als kostenlos, aber keine Beträge [thueringenforst-2026-beratung-betreuung]. Die Staffel gilt damit nach allem, was frei lesbar ist, unverändert seit 2015; die amtliche Gesamtausgabe war nicht abrufbar.
 
 ## Streitpunkte
 
@@ -78,12 +82,13 @@ Keine Widersprüche in den gelesenen Quellen. Zu beachten: Die Gebührensätze s
 ## Bedeutung für die Simulation
 
 - Option „Beförsterungsvertrag“ mit Kosten nach Tabelle, Laufzeit drei Jahre, Bindung zwei Jahre.
-- Option „FBG-Beitritt“: 30 % Nachlass, Zugang zu gemeinsamem Holzverkauf; Mitgliedsbeiträge der FBG selbst nicht belegt.
+- Option „FBG-Beitritt“: 30 % Nachlass, Zugang zu gemeinsamem Holzverkauf.
+- Für die Simulation (Ergänzung 19.12.2026): Beförsterungsbeitrag nach der Staffel 2014, die 2026 unverändert gilt (Kennzahl `rn-kosten-befoersterung-staffel-gilt-2026`). FBG-Beitrag als Platzhalter 1,50 €/ha·a, mindestens 10 €/a (Einzelbeispiel FBG Vogtland, `rn-kosten-fbg-beitrag-vogtland`); mit FBG-Nachlass auf die Beförsterung deckt der Nachlass auf die Beförsterung den Mindestbeitrag ab etwa 3,5 ha (bei 5 ha: Nachlass 15 € gegen Beitrag 10 €; eigene Rechnung mit diesem Einzelbeispiel). Optional Verbandsbeitrag WBV Thüringen 30 € + 1,50 €/ha über 10 ha (`rn-kosten-wbv-th-*`). Alle Kennzahlen in `wissen/zahlen/risikoraten-nebenkosten.json`.
 - Holzverkaufsprovision 3–8 % des Nettoerlöses.
 
 ## Offene Fragen
 
-- Waldbesitzerverband Thüringen: Angebote und Mitgliedsbeiträge nicht recherchiert. Zahl und Fläche der FBG 2018–2024 siehe Zahlen (Ergänzung Runde 2).
-- Mitgliedsbeiträge typischer Thüringer FBG nicht belegt.
-- Änderungen der 5. DVO nach 2014 nicht geprüft.
+- Waldbesitzerverband Thüringen: Mitgliedsbeitrag belegt (2023); Leistungen (etwa Rahmenverträge für Versicherungen) nicht recherchiert. Zahl und Fläche der FBG 2018–2024 siehe Zahlen (Ergänzung Runde 2).
+- Mitgliedsbeiträge typischer Thüringer FBG: nur ein Einzelbeispiel (FBG Vogtland) belegt.
+- Änderungen der 5. DVO nach 2014: an der Lesefassung geprüft (nur Änderung 2018, Beträge gleich); amtliche Gesamtausgabe nicht gelesen.
 - Zahl und Fläche laufender Flurbereinigungsverfahren mit Wald in Thüringen nicht ermittelt; Landtausch (§§ 103a ff. FlurbG) nicht gelesen.
