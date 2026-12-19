@@ -10,32 +10,114 @@ export const VERFAHREN = ['harvester', 'motormanuell', 'seilkran', 'gebirgsharve
 
 const HARVESTER_STUETZSTELLEN = ['0-13', '0-31', '0-47', '0-77', '1-2'];
 
+function logLog(x0, y0, x1, y1, x) {
+  const t = (Math.log(x) - Math.log(x0)) / (Math.log(x1) - Math.log(x0));
+  return Math.exp(Math.log(y0) + t * (Math.log(y1) - Math.log(y0)));
+}
+
+/** Log-log-Interpolation; außerhalb der Stützstellen Fortsetzung des Rand-Abschnitts. */
 function interpoliereLogLog(punkte, x) {
-  const xs = punkte.map((p) => p[0]);
-  const xc = Math.min(Math.max(x, xs[0]), xs[xs.length - 1]);
-  for (let i = 0; i < punkte.length - 1; i++) {
+  const n = punkte.length;
+  if (x <= punkte[0][0]) return logLog(...punkte[0], ...punkte[1], x);
+  if (x >= punkte[n - 1][0]) return logLog(...punkte[n - 2], ...punkte[n - 1], x);
+  for (let i = 0; i < n - 1; i++) {
     const [x0, y0] = punkte[i];
     const [x1, y1] = punkte[i + 1];
-    if (xc >= x0 && xc <= x1) {
-      const t = (Math.log(xc) - Math.log(x0)) / (Math.log(x1) - Math.log(x0));
-      return Math.exp(Math.log(y0) + t * (Math.log(y1) - Math.log(y0)));
-    }
+    if (x >= x0 && x <= x1) return logLog(x0, y0, x1, y1, x);
   }
-  return punkte[punkte.length - 1][1];
+  return punkte[n - 1][1];
+}
+
+function stuetzstellen(zahlen, prefix) {
+  return HARVESTER_STUETZSTELLEN.map((s) => [Number(s.replace('-', '.')), zahlen.wert(`${prefix}${s}`)]);
 }
 
 /**
- * Harvester mit Forwarder: Kosten je Fm nach Stückvolumen (Bayern, Lohn- und Preisstand 2011),
- * log-log interpoliert zwischen den Stützstellen der Tabelle, zuzüglich Unternehmergewinn.
- * kosten = Gesamtkosten(Stückvolumen) · (1 + Unternehmerzuschlag)
+ * Preisanpassung der Harvester-/Forwarderkosten vom Preisstand 2011 auf heute (sa-harvester-preisanpassung):
+ * Dienstleistungssatz Harvester heute ÷ Satz 2011 (Maschinenkosten + Lohnkosten je Stunde, mit bzw. ohne
+ * Unternehmergewinn). Ob der heutige Satz einen Gewinn enthält, sagt die Quelle nicht; daher die Spanne und
+ * deren Mitte.
+ * @returns {{ faktor: number, spanne: [number, number] }}
+ */
+export function harvesterPreisanpassung(zahlen) {
+  zahlen.eintrag('sa-harvester-preisanpassung');
+  const heute = zahlen.wert('wm-hf-dienstleistungssatz-harvester-2023');
+  const satz2011 = zahlen.wert('ve-hf-maschinenkosten-harvester') + zahlen.wert('wm-hf-lohnkosten-je-mas-2011');
+  const zuschlag = zahlen.wert('ve-hf-unternehmerzuschlag') / 100;
+  const spanne = [heute / (satz2011 * (1 + zuschlag)), heute / satz2011];
+  return { faktor: (spanne[0] + spanne[1]) / 2, spanne };
+}
+
+/**
+ * Harvester mit Forwarder: Kosten je Fm nach Stückvolumen (Bayern, Leistungstafel 2011), log-log
+ * interpoliert, zuzüglich Unternehmergewinn, auf heutigen Preisstand angepasst.
+ *   kosten = Gesamtkosten(Stückvolumen) · (1 + Unternehmerzuschlag) · Preisanpassung
+ * Geltungsbereich der Tafel 0,13–1,2 Fm (sa-harvester-geltungsbereich):
+ *   - Schwachholz: Tafel (unter 0,13 Fm log-log fortgesetzt), höchstens der Satz für motormanuelles Schwachholz;
+ *     das gilt auch innerhalb der Tafel, wo der Harvester teurer wäre (Verfahrenswahl nach Kosten);
+ *   - über 1,2 Fm: kombiniertes Starkholzverfahren (Königsbronner Verfahren) statt Randwert.
  */
 export function harvesterkosten(zahlen, stueckmasse) {
-  zahlen.eintrag('sa-harvester-preisstand-2011');
   zahlen.eintrag('sa-stueckmasse-vfm');
-  const punkte = HARVESTER_STUETZSTELLEN.map((s) => [Number(s.replace('-', '.')), zahlen.wert(`wm-hf-gesamtkosten-sv-${s}`)]);
+  zahlen.eintrag('sa-harvester-geltungsbereich');
+  const punkte = stuetzstellen(zahlen, 'wm-hf-gesamtkosten-sv-');
   const zuschlag = zahlen.wert('ve-hf-unternehmerzuschlag') / 100;
-  const ausserhalb = stueckmasse < punkte[0][0] || stueckmasse > punkte[punkte.length - 1][0];
-  return { satz: interpoliereLogLog(punkte, stueckmasse) * (1 + zuschlag), ausserhalb };
+  const { faktor } = harvesterPreisanpassung(zahlen);
+  const tafel = (sv) => interpoliereLogLog(punkte, sv) * (1 + zuschlag) * faktor;
+  const lo = punkte[0][0];
+  const hi = punkte[punkte.length - 1][0];
+  if (stueckmasse > hi) {
+    return { satz: zahlen.wert('erntekosten-fva-koenigsbronner-harvester'), ausserhalb: true, verfahren: 'kombiniert-starkholz', preisanpassung: faktor };
+  }
+  const ausserhalb = stueckmasse < lo;
+  const harv = tafel(stueckmasse);
+  // Schwachholz: Wird der Harvester teurer als motormanuelle Schwachholzernte, gilt diese (Verfahrenswahl nach Kosten).
+  const mm = zahlen.wert('erntekosten-fva-motormanuell-schwachholz');
+  if (harv > mm) return { satz: mm, ausserhalb, verfahren: 'motormanuell-schwachholz', preisanpassung: faktor };
+  return { satz: harv, ausserhalb, verfahren: ausserhalb ? 'harvester-fortgesetzt' : 'harvester', preisanpassung: faktor };
+}
+
+/** Anteil des Rückens (Forwarder) an den Harvester-/Forwarderkosten bei gegebenem Stückvolumen (Leistungstafel 2011). */
+export function rueckeanteil(zahlen, stueckmasse) {
+  const lohn = zahlen.wert('wm-hf-lohnkosten-je-mas-2011');
+  const sv = Math.min(Math.max(stueckmasse, 0.13), 1.2);
+  const pH = interpoliereLogLog(stuetzstellen(zahlen, 've-hf-leistung-harvester-sv-'), sv);
+  const pF = interpoliereLogLog(stuetzstellen(zahlen, 've-hf-leistung-forwarder-sv-'), sv);
+  const kH = (zahlen.wert('ve-hf-maschinenkosten-harvester') + lohn) / pH;
+  const kF = (zahlen.wert('ve-hf-maschinenkosten-forwarder') + lohn) / pF;
+  return kF / (kH + kF);
+}
+
+/**
+ * Zuschläge für Gelände (sa-erntekosten-zuschlaege): Hang über der Grenze für Rückegassen bis zur Grenze der
+ * Radmaschinen (Differenz Hangvollernter − Harvester bzw. Starkholz am Hang − motormanuell nach FVA) und
+ * Rückeentfernung über der Bezugsentfernung der Leistungstafel.
+ * @returns {{ betrag: number, faktor: number, teile: string[] }} additiv €/Fm und Faktor auf den Satz
+ */
+export function erntezuschlaege(zahlen, verfahren, { art, stueckmasse }, gelaende = {}) {
+  const teile = [];
+  let betrag = 0;
+  let faktor = 1;
+  const neigung = gelaende.hangneigung ?? 0;
+  if (['harvester', 'motormanuell'].includes(verfahren) && neigung > zahlen.spanne('ve-fe-gassen-hangneigung-max')[1]) {
+    zahlen.eintrag('sa-erntekosten-zuschlaege');
+    const z = verfahren === 'harvester'
+      ? zahlen.wert('ve-fva-kosten-hangvollernter') - zahlen.wert('erntekosten-fva-harvester-mittelblock')
+      : zahlen.wert('erntekosten-fva-starkholz-hang-motormanuell') - zahlen.wert(artInfo(zahlen, art).gruppe === 'nadel' ? 'erntekosten-fva-motormanuell-nadelholz' : 'erntekosten-fva-motormanuell-laubholz');
+    betrag += z;
+    teile.push(`Hang ${neigung} %: +${z.toFixed(2)} €/Fm`);
+  }
+  const entfernung = gelaende.rueckeentfernung ?? null;
+  if (entfernung != null && ['harvester', 'motormanuell'].includes(verfahren)) {
+    const a = zahlen.eintrag('sa-erntekosten-zuschlaege').wert;
+    const ueber = Math.max(0, entfernung - a.bezugsentfernung_m);
+    if (ueber > 0) {
+      const f = 1 + rueckeanteil(zahlen, stueckmasse) * a.rueckeanteil_mehr_je_100m * (ueber / 100);
+      faktor *= f;
+      teile.push(`Rückeentfernung ${entfernung} m: ×${f.toFixed(3)}`);
+    }
+  }
+  return { betrag, faktor, teile };
 }
 
 /** Verfahren nach Gelände und Baumart (Spielannahme sa-verfahrenswahl). */
@@ -62,7 +144,15 @@ export function pruefeVerfahren(zahlen, verfahren, gelaende = {}, bhd = null) {
 }
 
 /** Kostensatz EUR je Fm (verkaufte Menge) für einen Baum. */
-export function erntekostensatz(zahlen, verfahren, { art, bhd, stueckmasse }) {
+export function erntekostensatz(zahlen, verfahren, baum, gelaende = null) {
+  const grund = grundsatz(zahlen, verfahren, baum);
+  if (!gelaende) return grund;
+  const z = erntezuschlaege(zahlen, verfahren, baum, gelaende);
+  if (!z.teile.length) return grund;
+  return { ...grund, satz: (grund.satz + z.betrag) * z.faktor, zuschlaege: z.teile };
+}
+
+function grundsatz(zahlen, verfahren, { art, bhd, stueckmasse }) {
   switch (verfahren) {
     case 'harvester':
       return { ...harvesterkosten(zahlen, stueckmasse), kennung: 've-hf-*' };
@@ -97,8 +187,8 @@ export function erntekosten(sortiert, { zahlen, verfahren = null, gelaende = {},
   for (const e of sortiert) {
     const v = verfahren || waehleVerfahren(zahlen, e.art, gelaende);
     for (const w of pruefeVerfahren(zahlen, v, gelaende, e.bhd)) warnungen.add(w);
-    const s = erntekostensatz(zahlen, v, e);
-    if (s.ausserhalb) warnungen.add(`harvester: Stückmasse ${e.stueckmasse.toFixed(2)} Vfm außerhalb der Leistungstafel (0,13–1,2), Randwert verwendet`);
+    const s = erntekostensatz(zahlen, v, e, gelaende);
+    if (s.ausserhalb) warnungen.add(`harvester: Stückmasse außerhalb der Leistungstafel (0,13–1,2 Vfm), gerechnet als ${s.verfahren}`);
     const vk = summen(e).verkauf;
     const betrag = vk * s.satz * kostenFaktor;
     summe += betrag;

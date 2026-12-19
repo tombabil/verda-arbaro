@@ -138,7 +138,10 @@ test('Harvesterkosten fallen mit der Stückmasse; Verfahrenswahl nach Gelände',
     assert.ok(k < alt);
     alt = k;
   }
-  nah(W.harvesterkosten(z, 0.47).satz, 18.17 * 1.2, 1e-9);
+  // Tafelwert 0,47 Fm (18,17 €/Fm) + 20 % Unternehmergewinn, mal Preisanpassung auf heute
+  const pa = W.harvesterPreisanpassung(z);
+  nah(W.harvesterkosten(z, 0.47).satz, 18.17 * 1.2 * pa.faktor, 1e-9);
+  nah(pa.faktor, (pa.spanne[0] + pa.spanne[1]) / 2, 1e-12);
   assert.equal(W.waehleVerfahren(z, 'fichte', { hangneigung: 10 }), 'harvester');
   assert.equal(W.waehleVerfahren(z, 'buche', { hangneigung: 10 }), 'motormanuell');
   assert.equal(W.waehleVerfahren(z, 'fichte', { hangneigung: 40 }), 'gebirgsharvester');

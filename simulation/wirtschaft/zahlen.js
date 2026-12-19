@@ -35,8 +35,23 @@ export function erzeugeZahlen({ parametersatz, kennzahlen = [], annahmen = [] })
   for (const e of annahmen) if (e && e.id) sa.set(e.id, e);
 
   const protokoll = new Map(); // Kennung → Herkunft
+  // Zwischenspeicher: Die Quellen ändern sich nach dem Erzeugen nicht mehr. Jeder Treffer wird trotzdem
+  // protokolliert, damit `protokoll` auch nach einem Zurücksetzen (protokoll.clear()) vollständig bleibt.
+  const speicher = new Map(); // Kennung → { e, herkunft }
+  const werte = new Map(); // Kennung → Zahlenwert (wert())
 
   function eintrag(kennung) {
+    const s = speicher.get(kennung);
+    if (s) {
+      protokoll.set(kennung, s.herkunft);
+      return s.e;
+    }
+    const e = suche(kennung);
+    speicher.set(kennung, { e, herkunft: e.herkunft });
+    return e;
+  }
+
+  function suche(kennung) {
     if (kennung.startsWith('sa-')) {
       const e = sa.get(kennung);
       if (!e) throw new FehlendeZahl(kennung, 'annahmen.json');
@@ -60,11 +75,22 @@ export function erzeugeZahlen({ parametersatz, kennzahlen = [], annahmen = [] })
 
   /** Zahlenwert; bei reiner Spanne die Mitte (Spielannahme sa-spanne-mitte). */
   function wert(kennung) {
+    const w = werte.get(kennung);
+    if (w !== undefined) {
+      eintrag(kennung);
+      if (w.mitte) eintrag('sa-spanne-mitte');
+      return w.zahl;
+    }
     const e = eintrag(kennung);
-    if (typeof e.wert === 'number') return e.wert;
+    if (typeof e.wert === 'number') {
+      werte.set(kennung, { zahl: e.wert, mitte: false });
+      return e.wert;
+    }
     if (Array.isArray(e.spanne) && e.spanne.length === 2) {
       eintrag('sa-spanne-mitte');
-      return (e.spanne[0] + e.spanne[1]) / 2;
+      const zahl = (e.spanne[0] + e.spanne[1]) / 2;
+      werte.set(kennung, { zahl, mitte: true });
+      return zahl;
     }
     throw new FehlendeZahl(kennung, 'Eintrag ohne Zahlenwert');
   }

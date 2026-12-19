@@ -19,8 +19,13 @@ unter CC BY veröffentlichten Arbeit (Steckbrief der Kennzahl `ebm-sharma-kronen
 
 Tabellen aus Quellen mit Lizenz „unbekannt“ sind verdichtet:
 
-- Holzpreisstatistik Sachsen-Anhalt (`wm-holzverkauf-st-*`): keine Mengen; nur eigene Auswertung (Preise je Güte
-  für drei Stärkegruppen, Industrie- und Energieholzpreis, gerundete Mengenanteile, Durchschnittspreis).
+- Holzpreisstatistik Sachsen-Anhalt (`wm-holzverkauf-st-*`, `wm-gueteanteile-st-*`): keine Mengen; nur eigene
+  Auswertung (Preise je Güte für drei Stärkegruppen, Industrie- und Energieholzpreis, gerundete Mengenanteile,
+  Durchschnittspreis; Güteanteile je Stärkegruppe als gerundete Prozent, Gruppen unter 200 Fm weggelassen).
+- Aushaltungsvorgaben (Merkblatt einer FBG, Einkaufsvorgaben eines Sägewerks), Rotfäule-Merkblatt der
+  Finanzverwaltung, Rotkern-Artikel der FVA, Harvester-Kalkulation (Forstzeitung): nur einzelne Werte mit
+  Fundstelle (`wm-mindestzopf-*`, `wm-rotfaeule-*`, `wm-buche-rotkernfrei-grosskronig`,
+  `wm-hf-dienstleistungssatz-harvester-2023`), keine Tabellen.
 - Bestandessortentafeln der sächsischen Waldwertermittlungsrichtlinie (`wm-sortentafel-*`): nur 8 Stützstellen je
   Baumart mit vier Sammelgrößen statt der vollständigen Zentimeter- und Stärkeklassentafel; nur für Prüfungen.
 - Rindenabzüge der Thüringer Verkaufsbedingungen (`wm-avzb-rindenabzug`): vollständig, aber klein (5 Gruppen,

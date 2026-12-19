@@ -42,7 +42,18 @@ Das Modul liest nur Felder, die der Kern liefert, und importiert ihn nicht (die 
 | `bestand.flaeche` | ha | Stückzahl, Kosten je ha |
 
 Optional: Bestandeskontext für das Kronenansatzmodell (`kontext: { bal, hdom, anteil }`), Gelände
-(`gelaende: { hangneigung }` in Prozent). Für die Vermögensübersicht lebender Bäume ohne `volumen` wird die
+(`gelaende: { hangneigung, rueckeentfernung }` in Prozent bzw. m).
+
+Optionale Baummerkmale (Stand 2): `ursache` und `schadform` (Schadholz aus dem Ereignismodul: borkenkaefer, duerre,
+sturm, schneebruch, waldbrand, eschentriebsterben), `kaeferstadium` (frisch, fortgeschritten, trocken), `rotfaul`
+(true). `geschaelt` wird gelesen, ändert aber nichts: Den Wertverlust geschälter Bäume setzt das Betriebsmodul als
+Preisfaktor an.
+
+Zusätzliche Felder von `hiebAuswerten` (Stand 2, alle optional; Rückgabe unverändert, Erlöszeilen zusätzlich mit
+`marktfaktor`): `marktzustand` (`{ jahr }`, `{ stufe: 'normal' | 'kalamitaet' }` oder eine Zahl; wirkt zusätzlich
+zum `preisFaktor`), `schadursache`/`kaeferstadium` für Bäume ohne eigenes Merkmal, `rotfaeuleAnteil` (Anteil
+rotfauler Nadelbäume), `einzelbaum: true` (jeden Baum einzeln sortieren statt über Stellvertreter),
+`buendelung: { bhdKlasse, hoehenKlasse }`. Für die Vermögensübersicht lebender Bäume ohne `volumen` wird die
 Volumenfunktion des Kerns übergeben (`vermoegen(zahlen, betrieb, { volumen })`).
 
 ## Formeln
@@ -56,28 +67,41 @@ Näherung, kein BDAT (siehe `LIZENZEN-DRITTER.md`).
 **Sortierung** (je Baum, `sortiereBaum`):
 
 1. Stock bis zur Stockhöhe (`sa-stockhoehe`) ist Verlust.
-2. Stammholz in Abschnitten (`sa-abschnittslaenge`, mindestens `sa-mindestlaenge-stammholz`), solange die
+2. Stammholz in Abschnitten (`sa-abschnittslaenge`; reicht sie nicht, in ganzen Metern gekürzt bis
+   `sa-mindestlaenge-stammholz`), solange der Durchmesser ohne Rinde am oberen Ende den Mindestzopf erreicht
+   (`sa-mindestzopf-stammholz`, nur Nadelholz: Fichte, Douglasie, Lärche 16 cm, Kiefer 15 cm) und die
    Stärkeklasse des Mittendurchmessers ohne Rinde (Grenzen `rvr-staerkeklasse-*`) mindestens die schwächste
    Stammholzklasse der Art erreicht (`sa-stammholz-mindestklasse`, aus den Verkaufsmengen Sachsen-Anhalt je
    Klasse abgelesen: Fichte, Tanne, Kiefer, Lärche, Douglasie 1b, Buche, Eiche, ALH 3a, ALN 1a). Laubholz endet am Kronenansatz nach Sharma u. a. 2017 (`ebm-sharma-kronenansatz-buche`,
    `sa-laub-stammholz-bis-kronenansatz`).
 3. Durchmesser ohne Rinde = mit Rinde minus doppelte Rindenstärke nach AVZB je Stärkeklasse
    (`wm-avzb-rindenabzug`); Volumen ohne Rinde numerisch (Simpson).
-4. Güte A–D je Abschnitt nach den Mengenanteilen der Güten am Stammholz der Art, gleich für alle Stärkeklassen
-   (`wm-holzverkauf-st-*`, `sa-gueteanteile-verkaufsmengen`).
+4. Güte A–D je Abschnitt nach den Mengenanteilen der Güten in der Stärkegruppe des Abschnitts
+   (`wm-gueteanteile-st-*`, `sa-gueteanteile-staerkegruppe`; nicht belegte Gruppen: über alle Stärken,
+   `wm-holzverkauf-st-*`). Danach Mängel: Schadursache des Baums (`sa-schadholz-guete`: Käfer je Stadium höchstens
+   B/C/D, Dürre, Brand, Eschentriebsterben D, Bruch eine Klasse tiefer), Rotkern bei Buche ab Klasse 7
+   (`sa-buche-rotkern-starkholz`). Rotfaule Bäume: das Erdstück (`sa-rotfaeule-erdstueck`) wird Industrieholz.
 5. Rest bis 7 cm: Industrie- und Energieholz im Verhältnis ihrer Mengenanteile (`sa-energieholzanteil-verkaufsmengen`).
 6. Übermaß: Stammholz 1 % (`wm-avzb-laengenuebermass`), Industrie-/Energieholz 4 % (`avzb-raumuebermass`).
 
 Volumenerhaltung: Stock + Rinde + Übermaß + Stammholz + Industrieholz + Energieholz = Derbholzvolumen des Kerns
 (geprüft auf 10⁻⁹). „X-Holz“ im Sinne der Sortentafeln ist der nicht verwertbare Anteil; im Modell sind das
-Stock, Rinde und Übermaß, denn eine Gütebeurteilung für faules oder zerbrochenes Holz gibt es nicht.
+Stock, Rinde und Übermaß.
+
+**Stellvertreter.** `hiebAuswerten` bündelt die entnommenen Bäume vor der Sortierung je Art, Schadmerkmal,
+1-cm-BHD- und 1-m-Höhenklasse (`sa-stellvertreter-hieb`); Derbholz bleibt exakt erhalten, Erlös und Stammholz
+weichen bei 10 000 Bäumen um rund 0,02 % von der Einzelbaumrechnung ab (`einzelbaum: true`).
 
 **Erlös.** Σ Volumen (Fm ohne Rinde, nach Abzug des Übermaßes) × Preis × Preisfaktor. Preis: zuerst
 `holzpreis-st-<art>-<güte>-<klasse>-2022-2024` bzw. `…-is-…`, `…-energieholz-…`, wenn im Parametersatz gewählt,
 sonst die verdichtete Auswertung `wm-holzverkauf-st-<art>` (Mittel 2022–2024, Preisjahr 2024): Preis je Güte und
 Stärkegruppe 1a–2a, 2b–3b, 4–6 (Klasse 7 und stärker zählt zu 4–6); ohne Verkauf einer Güte in der Gruppe gilt
-der Preis der nächstliegenden Gruppe. Industrieholz = Mittel aus lang und kurz, Energieholz = Preis HSR/BR. `preisFaktor` (Zahl oder Funktion des Postens) ist die Schnittstelle für
-Marktschwankung, Kalamitätsabschlag und Preisindex; das Modul ändert Preise nie selbst.
+der Preis der nächstliegenden Gruppe. Industrieholz = Mittel aus lang und kurz, Energieholz = Preis HSR/BR. `preisFaktor` (Zahl oder Funktion des Postens) ist die Schnittstelle von außen
+(Betriebsmodul: Schadholz-Preisindex, Schälschäden). Zusätzlich und nur auf Verlangen `marktzustand`:
+Faktor = Erzeugerpreisindex der Sorte im Marktjahr ÷ Mittel 2022–2024 (`holzpreisindex-*`, `pk-holzpreisindex-*`,
+`sa-marktindex-sorten`; Stufe „kalamitaet“ = Jahr `sa-marktzustand-kalamitaetsjahr`, 2020: Fichte B ×0,68,
+Industrieholz Fichte ×0,48, Buche B ×0,84). Wer den Schadholz-Preisfaktor des Betriebsmoduls nutzt, setzt
+`marktzustand` nicht zusätzlich, sonst zählt der Marktabschlag doppelt.
 `kalibrierfaktorThueringen` liefert nur zur Auskunft das Verhältnis zum Thüringer Mittelerlös 2024.
 
 **Erntekosten** je Fm verkauften Holzes (frei Waldstraße, einschließlich Rücken), Verfahren je Hieb oder nach
@@ -85,13 +109,17 @@ Marktschwankung, Kalamitätsabschlag und Preisindex; das Modul ändert Preise ni
 
 | Verfahren | Satz | Kennung |
 |---|---|---|
-| harvester | Kosten(Stückvolumen) × 1,2, log-log zwischen 0,13 und 1,2 Fm, außerhalb Randwert mit Warnung | `wm-hf-gesamtkosten-sv-*`, `ve-hf-unternehmerzuschlag` (Bayern 2011) |
+| harvester | Kosten(Stückvolumen) × 1,2 × Preisanpassung (1,12), log-log zwischen 0,13 und 1,2 Fm und darunter fortgesetzt; höchstens motormanuelles Schwachholz (55 €/Fm); über 1,2 Fm kombiniertes Verfahren (14 €/Fm) | `wm-hf-gesamtkosten-sv-*`, `ve-hf-unternehmerzuschlag`, `sa-harvester-preisanpassung`, `sa-harvester-geltungsbereich` |
 | motormanuell | 21 €/Fm Nadel, 20 €/Fm Laub, unter BHD 20 cm 55 €/Fm | `erntekosten-fva-motormanuell-*`, `sa-motormanuell-schwachholz-bhd` |
 | seilkran | 45,87 €/Efm | `pk-erntekosten-th-seilkran-gebirgsharvester-2023-mittel` (Thüringen 2023) |
 | gebirgsharvester | Mitte von 20,95–30,12 €/Efm | `pk-erntekosten-th-gebirgsharvester-2025` |
 | pferd | 36 €/Efm Gesamtverfahren | `th-pferd-gesamtverfahren-runkel` |
 
 Grenzen mit Warnung: Radmaschinen über `ve-hang-grenze-radmaschinen`, Pferd über `ve-pferd-grenze-bhd`.
+
+Zuschläge (`sa-erntekosten-zuschlaege`, nur harvester und motormanuell): Hangneigung über der Gassengrenze
+(`ve-fe-gassen-hangneigung-max`) +6 €/Fm (Harvester) bzw. +5–6 €/Fm (motormanuell) nach FVA-Differenzen;
+Rückeentfernung über 150 m: Rückeanteil der Kosten (aus der Leistungstafel, rund 30 %) +10 % je 100 m.
 `kostenFaktor` ist die Schnittstelle für Preisanpassung. Kostenbeitrag Holzverkauf: Satz von außen
 (`provisionProzent`), geprüft gegen `alltag-holzverkauf-provision`.
 
@@ -158,6 +186,11 @@ Eigene neue Kennzahlen des Moduls liegen in `wissen/zahlen/wirtschaftsmodul.json
 | `wm-sortentafel-{fichte, kiefer, laerche, buche, eiche}` | Auszug aus den Bestandessortentafeln an 8 Stützstellen, vier Sammelgrößen (nur Prüfung) | Waldwertermittlungsrichtlinie Sachsen 2000, Anlage 1 |
 | `wm-efm-vfm-verhaeltnis` | Faustwert Erntefestmeter/Vorratsfestmeter 0,8 (nur Prüfung) | Glossar BWI 2 |
 | `wm-hf-gesamtkosten-sv-*` | Harvester- und Forwarderkosten nach Stückvolumen | LWF Bayern 2012, Tab. 1 |
+| `wm-hf-lohnkosten-je-mas-2011` | in der Tafel enthaltene Lohnkosten je Maschinenstunde (eigene Rückrechnung) | LWF Bayern 2012, Tab. 1 |
+| `wm-hf-dienstleistungssatz-harvester-2023` | Harvester-Dienstleistungssatz heute | Kalkulation VLÖ, Forstzeitung 2024 |
+| `wm-gueteanteile-st-*` (8 Arten) | eigene Auswertung: Güteanteile je Stärkegruppe | Holzpreisstatistik Sachsen-Anhalt 2025 |
+| `wm-mindestzopf-*` | Mindestzopf in Aushaltungsvorgaben (Praxisspanne) | Merkblatt FBG 2020, Sägewerk 2020 |
+| `wm-rotfaeule-*`, `wm-buche-rotkernfrei-grosskronig` | Rotfäule-Schwellen (steuerlich), rotkernfreier Anteil starker Buchen | Merkblatt Finanzverwaltung BW 2025, FVA 2002 |
 | `wm-frl-th-*` | Fristen, Höchstflächen, Bagatellgrenzen, Sondersätze | Thüringer Förderrichtlinie vom 29.07.2025 |
 
 Welche genutzten Kennzahlen noch nicht im Parametersatz stehen, listet `FEHLENDE-PARAMETER.md`.
@@ -165,7 +198,9 @@ Welche genutzten Kennzahlen noch nicht im Parametersatz stehen, listet `FEHLENDE
 ## Spielannahmen
 
 Alle in `annahmen.json`, jede mit Begründung: Spannenmitte, Stockhöhe, Abschnittslänge, Mindestlänge,
-Stammholz-Mindestklasse je Art, Laub-Stammholz bis Kronenansatz, Kronenansatz-Standardkontext, Güteanteile und
+Mindestzopf, Stammholz-Mindestklasse je Art, Güteanteile je Stärkegruppe, Gütewirkung von Schadholz, rotfaules
+Erdstück, Rotkern starker Buchen, Indexsorten und Kalamitätsjahr für den Marktzustand, Harvester-Preisanpassung,
+Geltungsbereich der Harvestertafel, Zuschläge Hang und Rückeentfernung, Stellvertreter-Bündelung, Laub-Stammholz bis Kronenansatz, Kronenansatz-Standardkontext, Güteanteile und
 Energieholzanteil aus Verkaufsmengen, Artenzuordnung, Verfahrenswahl, Schwachholzgrenze motormanuell, Stückmasse
 in Vfm, Harvester-Preisstand 2011, Pflanzkosten aus sächsischen Festbeträgen, Förderpauschale als Kosten, Zaun auf
 quadratischer Fläche, Eigenlohn als Lohnsatz, Ersatz-Wegedichte, SVLFG über 5 ha, FBG-Beitrag Vogtland,
@@ -173,14 +208,17 @@ vereinfachter Abtriebswert.
 
 ## Grenzen
 
-- Kein Gütemodell: Güteanteile sind Marktanteile eines Landesbetriebs, nicht Eigenschaften des Baums. Kalamitäts-
-  und Schadholz gibt es nur über den Preisfaktor von außen. Deshalb liegen die Erlöse je Fm über den Mittelwerten
-  der Statistik (siehe Prüfbericht).
-- Nadelholz unter etwa 25 cm BHD liefert deutlich mehr Stammholz als die Sortentafeln von 1989; Eiche weniger.
-- Preise aus Sachsen-Anhalt, nicht Thüringen; Harvesterkosten Preisstand 2011; Pflanzkosten aus sächsischen
-  Förderbeträgen.
-- Erntekosten hängen nur beim Harvester von der Stückmasse ab; Rückeentfernung, Sortimentszahl und
-  Bestandesdichte gehen nicht ein.
+- Güte: Anteile je Stärkegruppe sind Marktanteile eines Landesbetriebs (einschließlich Kalamitätsholz der Jahre
+  2022–2024), nicht Eigenschaften des Baums; Astigkeit, Wuchsform und Alter gehen nicht ein. Schadursache,
+  Rotfäule und Rotkern ändern die Güte nach RVR-Merkmalen (Spielannahmen).
+- Marktzustand nur über den bundesweiten Erzeugerpreisindex (Staatsforsten); der Preisdruck regionaler Kalamitäten
+  kann stärker sein. Ohne Angabe von außen gibt es keinen Marktabschlag.
+- Aushaltung: ein Mindestzopf je Art, keine Langholzaushaltung, keine Längenoptimierung nach Preis.
+  Kiefer und Lärche um 20–25 cm liefern mehr Stammholz als die Sortentafeln von 1989; Eiche deutlich weniger.
+- Preise aus Sachsen-Anhalt, nicht Thüringen; Harvesterkosten auf heute angepasst über einen österreichischen
+  Stundensatz; Pflanzkosten aus sächsischen Förderbeträgen.
+- Erntekosten: Rückeentfernung mit unbelegtem Zuschlag; Sortimentszahl und Bestandesdichte gehen nicht ein;
+  Schwachholz motormanuell mit festem Satz.
 - Förderung: höchstmöglicher Betrag; Antragsfristen (Anlage 2 der Richtlinie), Bewilligung, Budget, Auszahlungszeitpunkt und Rückforderung bei
   Bindungsverstoß sind Sache des Spiels. KWM und Waldumwelt sind nur mit Satz und Laufzeit abgebildet.
 - Vermögen ohne Alterswertfaktoren; junge Bestände sind deutlich unterbewertet.
