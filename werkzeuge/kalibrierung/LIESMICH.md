@@ -12,7 +12,7 @@ Die genauen Koordinaten der Trakte werden nicht veröffentlicht; ein Raumbezug i
 python3 lade_bwi_api.py DATENORDNER 16 bwi2002 bwi2012 ci2017 bwi2022
 ```
 
-`16` ist Thüringen (6 Hessen, 9 Bayern, 14 Sachsen, 15 Sachsen-Anhalt). Ein Land braucht einige Minuten und ergibt je Inventur eine Datei `plot_…csv` (Trakteck) und `tree_…csv` (Probebäume der Winkelzählprobe); für Thüringen mit allen vier Inventuren zusammen rund 23 MB.
+`16` ist Thüringen (3 Niedersachsen, 6 Hessen, 9 Bayern, 14 Sachsen, 15 Sachsen-Anhalt). Ein Land braucht einige Minuten und ergibt je Inventur eine Datei `plot_…csv` (Trakteck) und `tree_…csv` (Probebäume der Winkelzählprobe); für Thüringen mit allen vier Inventuren zusammen rund 23 MB.
 
 ## Auswerten
 
@@ -29,3 +29,34 @@ Beide Skripte brauchen nur die Python-Standardbibliothek (ab Python 3.8).
 - Probebäume werden über Trakt, Trakteck und Baumnummer verknüpft. Für 2002–2012 enthält die API keine Schicksalskennziffer für ausgefallene Bäume; Nutzung und Absterben lassen sich dort nicht trennen (Feld `abgang_ohne_kennung`).
 - Konkurrenz (BAL, G) wird aus der Winkelzählprobe am Trakteck gerechnet. Waldränder werden nicht gespiegelt, Bäume außerhalb des Bestandes fehlen.
 - Die Regression schätzt Standardfehler so, als wären alle Bäume unabhängig. Bäume am selben Trakteck sind es nicht; die wahren Unsicherheiten sind größer.
+
+## Koeffizienten des Simulationskerns
+
+```
+python3 kalibriere_kern.py DATENORDNER [--aus DATEI] [--datum JJJJ-MM-TT]
+```
+
+Erzeugt `simulation/kern/koeffizienten.json` (oder `--aus`). Erwartet im Datenordner die Dateien von `lade_bwi_api.py` für Thüringen (`16`: bwi2002, bwi2012, ci2017, bwi2022). Liegen dort auch die Nachbarländer 3, 6, 9, 14 und 15 mit allen drei Bundeswaldinventuren, nutzt das Skript sie für Douglasie und Tanne, die in Thüringen zu selten sind; alle anderen Arten bleiben bei Thüringen. Die Wissensbasis (`wissen/zahlen/*.json`) liest das Skript aus dem Repository.
+
+```
+python3 lade_bwi_api.py DATENORDNER 6 bwi2002 bwi2012 bwi2022
+```
+
+lädt ein Nachbarland (nacheinander, mit Pausen; bitte keine parallelen Abrufe).
+
+Was das Skript schätzt (Einzelheiten in `simulation/kern/README.md` und `simulation/kern/PRUEFBERICHT.md`):
+
+1. Bonität H100 je Art und Trakteck über einen Oberhöhenfächer, angepasst an die NW-FVA-Ertragstafeln.
+2. Grundflächenzuwachs je Art: Quasi-Poisson-Pseudo-Maximum-Likelihood (log-Verknüpfung), vier Modellformen, Auswahl über 10-fache Kreuzvalidierung nach Trakten, Standardfehler robust nach Trakt-Clustern, Fehler nach BHD- und BAL-Klassen, Rückvorhersage über die Perioden.
+3. Höhenkurven je Art (Petterson-Form) mit Vergleich zur Höhenfunktion von Sharma (2019).
+4. Grundsterblichkeit 2012–2022 (Absterben getrennt von Nutzung) mit dem Faktor, der die Kalamitätsjahre 2018–2022 über die Kohlenstoffinventur 2017 herausrechnet.
+5. Einwuchs je Traktecke und Jahr in Abhängigkeit von Grundfläche und Licht, Artenmischung des Einwuchses, Ansamung der Verjüngungsschicht.
+6. Derbholzformzahl aus den Ertragstafeln.
+
+Zwei Läufe mit denselben Daten ergeben eine byte-gleiche Datei. Ein Lauf dauert einige Minuten.
+
+Grenzen zusätzlich zu den oben genannten:
+
+- Die Standardfehler des Skripts `kalibriere_kern.py` sind robust nach Trakten; die Hinweise oben zur Unabhängigkeit gelten nur für `bwi_zuwachs.py`.
+- Die Lookup-Tabelle der Schicksalskennziffern liegt nicht vor. Das Skript nutzt 0/1 (lebend), 2/3/12 (genutzt) und 4/5 (abgestorben); andere Kennziffern bleiben außen vor.
+- Die Datei steht unter CC BY-SA 4.0 (abgeleitet aus den BWI-Rohdaten) mit Nennung des Thünen-Instituts.

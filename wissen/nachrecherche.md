@@ -500,3 +500,10 @@ Kennzahlen mit Status „offen“ (Stand 19.12.2026): 17 in `alltag.json` (Verme
 - `geodaten/hoehenmodelle-dgm-dom-thueringen.md`, `geodaten/orthophotos-dop-thueringen.md`: DGM1-Rasterweite und Lizenzwechseldatum aus SAGA-Dokumentation und OSM-Forum (niedrig).
 - `oekonomie/holzsortierung-rvr.md`: RVR als Verbandsvereinbarung ist selbst der Standard; kein Handlungsbedarf außer Thüringer Preisen.
 - `medien/medien-uebersicht.md`: überwiegend Videos (niedrig) und Kanalseiten; bleibt Wegweiser.
+
+## Aus dem ersten Simulationskern (19.12.2026)
+
+- Schelhaas u. a. 2018: Koeffizienten gegen Tab. 3 bestätigt, Einheiten der Klimagrößen ungeklärt (Tab. 5 nennt Kelvin, eine Nachrechnung spricht für Zehntel-Kelvin; Referenzwerte der Umweltgrößen fehlen). Bis zur Klärung nicht im Kern verwendet; die Anmerkung zu den Einheiten in `wissen/zahlen/einzelbaummodell.json` ist entsprechend unsicher.
+- Bessere Standortgröße für den Zuwachs (der Standortgradient des Kerns ist zu flach): mehrere Höhenmessbäume je Probepunkt oder Standortsdaten.
+- Lichtkoeffizienten für Fichte, Tanne, Douglasie, Lärche und die übrigen Laubhölzer; Mortalitätsmodell für unterdrückte Bäume im ungenutzten Bestand; Daten zu Verjüngung und Einwuchs im Buchen-Dauerwald.
+- Bedeutung der Abgangskennziffern 6, 8, 10 und 1111 der Bundeswaldinventur.
