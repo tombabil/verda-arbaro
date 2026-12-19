@@ -1,0 +1,1609 @@
+{
+ "_hinweis": "Erzeugt von simulation/ereignisse/werkzeug/baue_kennzahlen.mjs; nicht von Hand bearbeiten.",
+ "_lizenz": "CC BY-SA 4.0 (Wissensbasis und Parametersatz); Quellenangabe je Kennzahl",
+ "kennzahlen": {
+  "buchdrucker-befall-2002-th": {
+   "wert": 6800,
+   "spanne": null,
+   "einheit": "Fm",
+   "quelle": "thueringenforst-2026-waldschutzinfo-buchdrucker",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#buchdrucker-befall-2002-th",
+   "fundstelle": "S. 4"
+  },
+  "buchdrucker-befall-2003-th": {
+   "wert": 473400,
+   "spanne": null,
+   "einheit": "Fm",
+   "quelle": "thueringenforst-2026-waldschutzinfo-buchdrucker",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#buchdrucker-befall-2003-th",
+   "fundstelle": "S. 4"
+  },
+  "buchdrucker-befall-2018-th": {
+   "wert": 704000,
+   "spanne": null,
+   "einheit": "Fm",
+   "quelle": "thueringenforst-2019-geschaeftsbericht-2018",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#buchdrucker-befall-2018-th",
+   "fundstelle": "PDF-S. 24 (gedruckt S. 44–45)"
+  },
+  "buchdrucker-befall-2019-th": {
+   "wert": null,
+   "spanne": [
+    2.1,
+    2.3
+   ],
+   "einheit": "Mio. Fm",
+   "quelle": "thueringenforst-2020-geschaeftsbericht-2019",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#buchdrucker-befall-2019-th",
+   "fundstelle": "Vorwort (2,3) und Schlaglichter (2,1)"
+  },
+  "buchdrucker-befall-jan-okt-2026-th": {
+   "wert": 47900,
+   "spanne": null,
+   "einheit": "Fm",
+   "quelle": "thueringenforst-2026-waldschutzinfo-buchdrucker",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#buchdrucker-befall-jan-okt-2026-th",
+   "fundstelle": "Abschnitt Befall"
+  },
+  "buchdrucker-generationen-pro-jahr": {
+   "wert": null,
+   "spanne": [
+    1,
+    3
+   ],
+   "einheit": "Anzahl",
+   "quelle": "lwf-2025-merkblatt-14-borkenkaefer",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#buchdrucker_generationen_je_jahr",
+   "fundstelle": "S. 2",
+   "guete": "B"
+  },
+  "buchdrucker-gradtage-befallsbeginn": {
+   "wert": 140,
+   "spanne": null,
+   "einheit": "Gradtage",
+   "quelle": "boku-phenips-modell",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#buchdrucker_gradtage_befallsbeginn",
+   "fundstelle": "Projektseite",
+   "guete": "B"
+  },
+  "buchdrucker-gradtage-generation": {
+   "wert": 557,
+   "spanne": null,
+   "einheit": "Gradtage",
+   "quelle": "boku-phenips-modell",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#buchdrucker_gradtage_generation",
+   "fundstelle": "Projektseite PHENIPS; KFV Info 94/Jänner 2021, S. 19 (boku-2021-kfv-info-borkenkaefermonitoring)",
+   "guete": "B"
+  },
+  "buchdrucker-vermehrung-3-generationen": {
+   "wert": 30,
+   "spanne": null,
+   "einheit": "Faktor",
+   "quelle": "thueringenforst-2020-geschaeftsbericht-2019",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#buchdrucker-vermehrung-3-generationen",
+   "fundstelle": "Schlaglichter, gedruckt S. 12–13 (PDF-S. 8)"
+  },
+  "buche-altbuchen-duerre-2019-th": {
+   "wert": null,
+   "spanne": [
+    1,
+    1.1
+   ],
+   "einheit": "Mio. Fm",
+   "quelle": "thueringenforst-2020-geschaeftsbericht-2019",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#buche-altbuchen-duerre-2019-th",
+   "fundstelle": "Vorwort (PDF-S. 3, „rund eine Million Festmeter“); Schlaglichter gedruckt S. 14–15 (PDF-S. 9, „rund 1,1“ [Mio.] fm)"
+  },
+  "cmip6-th-temp-jahr-2021-2050": {
+   "wert": null,
+   "spanne": [
+    0.84,
+    2.18
+   ],
+   "einheit": "°C",
+   "quelle": "dwd-2026-klimaatlas",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#temperatur_aenderung_2021_2050",
+   "fundstelle": "T2M-M P1Y/P30Y, Region DEG",
+   "guete": "B"
+  },
+  "cmip6-th-temp-sommer-2071-2100": {
+   "wert": null,
+   "spanne": [
+    2.26,
+    6.05
+   ],
+   "einheit": "°C",
+   "quelle": "dwd-2026-klimaatlas",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#temperatur_aenderung_sommer_2071_2100",
+   "fundstelle": "T2M-M P3M/P30Y, Region DEG",
+   "guete": "B"
+  },
+  "eingriffsstaerke-max-th": {
+   "wert": 90,
+   "spanne": null,
+   "einheit": "fm/ha",
+   "quelle": "arenhoevel-2017-fichte-thueringen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#eingriffsstaerke-max-th",
+   "fundstelle": "S. 84"
+  },
+  "em-buchdrucker-befall-endemisch-anteil-th": {
+   "wert": 0.000095,
+   "spanne": null,
+   "einheit": "Anteil/a",
+   "quelle": "thueringenforst-2026-waldschutzinfo-buchdrucker",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-befall-endemisch-anteil-th",
+   "fundstelle": "S. 4 (6.800 Fm im Borkenkäferjahr 2002)"
+  },
+  "em-dwd-th-niederschlag-sommer-reihe": {
+   "wert": 216.8,
+   "spanne": null,
+   "einheit": "mm",
+   "quelle": "dwd-2026-gebietsmittel-sommer",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-dwd-th-niederschlag-sommer-reihe",
+   "fundstelle": "regional_averages_rr_summer.txt, Spalte Thueringen (Datei erstellt 2026-09-02)",
+   "reihe": [
+    [
+     1961,
+     225
+    ],
+    [
+     1962,
+     161.9
+    ],
+    [
+     1963,
+     266.3
+    ],
+    [
+     1964,
+     132.6
+    ],
+    [
+     1965,
+     233.1
+    ],
+    [
+     1966,
+     290.7
+    ],
+    [
+     1967,
+     193.9
+    ],
+    [
+     1968,
+     227.7
+    ],
+    [
+     1969,
+     253.7
+    ],
+    [
+     1970,
+     236.3
+    ],
+    [
+     1971,
+     179.2
+    ],
+    [
+     1972,
+     301
+    ],
+    [
+     1973,
+     168.5
+    ],
+    [
+     1974,
+     248.3
+    ],
+    [
+     1975,
+     205.1
+    ],
+    [
+     1976,
+     110.8
+    ],
+    [
+     1977,
+     288.1
+    ],
+    [
+     1978,
+     193.9
+    ],
+    [
+     1979,
+     191.8
+    ],
+    [
+     1980,
+     254.3
+    ],
+    [
+     1981,
+     265.1
+    ],
+    [
+     1982,
+     124.4
+    ],
+    [
+     1983,
+     149.2
+    ],
+    [
+     1984,
+     213.2
+    ],
+    [
+     1985,
+     218.5
+    ],
+    [
+     1986,
+     197.3
+    ],
+    [
+     1987,
+     272.2
+    ],
+    [
+     1988,
+     148
+    ],
+    [
+     1989,
+     161.5
+    ],
+    [
+     1990,
+     195.6
+    ],
+    [
+     1991,
+     154.2
+    ],
+    [
+     1992,
+     275.6
+    ],
+    [
+     1993,
+     246.5
+    ],
+    [
+     1994,
+     220.9
+    ],
+    [
+     1995,
+     228.2
+    ],
+    [
+     1996,
+     234.1
+    ],
+    [
+     1997,
+     233.1
+    ],
+    [
+     1998,
+     202.5
+    ],
+    [
+     1999,
+     237.2
+    ],
+    [
+     2000,
+     203.1
+    ],
+    [
+     2001,
+     204.8
+    ],
+    [
+     2002,
+     236.2
+    ],
+    [
+     2003,
+     122.7
+    ],
+    [
+     2004,
+     233.2
+    ],
+    [
+     2005,
+     203.4
+    ],
+    [
+     2006,
+     202.1
+    ],
+    [
+     2007,
+     312.9
+    ],
+    [
+     2008,
+     174.9
+    ],
+    [
+     2009,
+     203.2
+    ],
+    [
+     2010,
+     282.1
+    ],
+    [
+     2011,
+     254.3
+    ],
+    [
+     2012,
+     249.1
+    ],
+    [
+     2013,
+     151.3
+    ],
+    [
+     2014,
+     276.3
+    ],
+    [
+     2015,
+     199.4
+    ],
+    [
+     2016,
+     182.7
+    ],
+    [
+     2017,
+     324.1
+    ],
+    [
+     2018,
+     86.8
+    ],
+    [
+     2019,
+     138
+    ],
+    [
+     2020,
+     231.9
+    ],
+    [
+     2021,
+     309
+    ],
+    [
+     2022,
+     98
+    ],
+    [
+     2023,
+     258.3
+    ],
+    [
+     2024,
+     218.9
+    ],
+    [
+     2025,
+     176.9
+    ],
+    [
+     2026,
+     175
+    ]
+   ]
+  },
+  "em-dwd-th-niederschlag-sommer-sd-1991-2020": {
+   "wert": 53.1,
+   "spanne": null,
+   "einheit": "mm",
+   "quelle": "dwd-2026-gebietsmittel-sommer",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-dwd-th-niederschlag-sommer-sd-1991-2020",
+   "fundstelle": "regional_averages_rr_summer.txt, Spalte Thueringen"
+  },
+  "em-dwd-th-temperatur-sommer-reihe": {
+   "wert": 17.11,
+   "spanne": null,
+   "einheit": "°C",
+   "quelle": "dwd-2026-gebietsmittel-sommer",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-dwd-th-temperatur-sommer-reihe",
+   "fundstelle": "regional_averages_tm_summer.txt, Spalte Thueringen (Datei erstellt 2026-09-02)",
+   "reihe": [
+    [
+     1961,
+     15.09
+    ],
+    [
+     1962,
+     14.49
+    ],
+    [
+     1963,
+     16.06
+    ],
+    [
+     1964,
+     16.84
+    ],
+    [
+     1965,
+     14.73
+    ],
+    [
+     1966,
+     15.54
+    ],
+    [
+     1967,
+     16.15
+    ],
+    [
+     1968,
+     15.76
+    ],
+    [
+     1969,
+     16.23
+    ],
+    [
+     1970,
+     16.11
+    ],
+    [
+     1971,
+     16.18
+    ],
+    [
+     1972,
+     15.42
+    ],
+    [
+     1973,
+     16.43
+    ],
+    [
+     1974,
+     14.82
+    ],
+    [
+     1975,
+     16.77
+    ],
+    [
+     1976,
+     17.17
+    ],
+    [
+     1977,
+     15.43
+    ],
+    [
+     1978,
+     14.49
+    ],
+    [
+     1979,
+     15.32
+    ],
+    [
+     1980,
+     14.86
+    ],
+    [
+     1981,
+     15.47
+    ],
+    [
+     1982,
+     17.28
+    ],
+    [
+     1983,
+     17.74
+    ],
+    [
+     1984,
+     14.85
+    ],
+    [
+     1985,
+     14.99
+    ],
+    [
+     1986,
+     15.84
+    ],
+    [
+     1987,
+     14.91
+    ],
+    [
+     1988,
+     16
+    ],
+    [
+     1989,
+     16.16
+    ],
+    [
+     1990,
+     16.23
+    ],
+    [
+     1991,
+     16.33
+    ],
+    [
+     1992,
+     17.78
+    ],
+    [
+     1993,
+     15.48
+    ],
+    [
+     1994,
+     17.97
+    ],
+    [
+     1995,
+     16.99
+    ],
+    [
+     1996,
+     15.51
+    ],
+    [
+     1997,
+     16.88
+    ],
+    [
+     1998,
+     16.15
+    ],
+    [
+     1999,
+     16.41
+    ],
+    [
+     2000,
+     16.29
+    ],
+    [
+     2001,
+     16.71
+    ],
+    [
+     2002,
+     17.5
+    ],
+    [
+     2003,
+     19.26
+    ],
+    [
+     2004,
+     16.32
+    ],
+    [
+     2005,
+     16.21
+    ],
+    [
+     2006,
+     17.42
+    ],
+    [
+     2007,
+     16.75
+    ],
+    [
+     2008,
+     17.23
+    ],
+    [
+     2009,
+     16.57
+    ],
+    [
+     2010,
+     17.36
+    ],
+    [
+     2011,
+     16.47
+    ],
+    [
+     2012,
+     16.74
+    ],
+    [
+     2013,
+     17.3
+    ],
+    [
+     2014,
+     16.6
+    ],
+    [
+     2015,
+     18.19
+    ],
+    [
+     2016,
+     17.55
+    ],
+    [
+     2017,
+     17.58
+    ],
+    [
+     2018,
+     19.06
+    ],
+    [
+     2019,
+     18.97
+    ],
+    [
+     2020,
+     17.81
+    ],
+    [
+     2021,
+     17.35
+    ],
+    [
+     2022,
+     18.98
+    ],
+    [
+     2023,
+     18.16
+    ],
+    [
+     2024,
+     18.29
+    ],
+    [
+     2025,
+     17.92
+    ],
+    [
+     2026,
+     19.05
+    ]
+   ]
+  },
+  "em-dwd-th-temperatur-sommer-sd-1991-2020": {
+   "wert": 0.952,
+   "spanne": null,
+   "einheit": "K",
+   "quelle": "dwd-2026-gebietsmittel-sommer",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-dwd-th-temperatur-sommer-sd-1991-2020",
+   "fundstelle": "regional_averages_tm_summer.txt, Spalte Thueringen"
+  },
+  "em-fichtenvorrat-th-2022": {
+   "wert": 71.7,
+   "spanne": null,
+   "einheit": "Mio. m³",
+   "quelle": "arenhoevel-2017-fichte-thueringen",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-fichtenvorrat-th-2022",
+   "fundstelle": "S. 82 (384 Vfm/ha); Fläche 186.707 ha aus rn-flaeche-fichtengruppe-2022-th"
+  },
+  "em-grossschnee-haeufigkeit-1946-2025-th": {
+   "wert": 0.025,
+   "spanne": null,
+   "einheit": "Ereignisse/a",
+   "quelle": "arenhoevel-2017-fichte-thueringen",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-grossschnee-haeufigkeit-1946-2025-th",
+   "fundstelle": "S. 83, Tab. 2"
+  },
+  "em-grosssturm-haeufigkeit-1946-2025-th": {
+   "wert": 0.05,
+   "spanne": [
+    0.0375,
+    0.05
+   ],
+   "einheit": "Ereignisse/a",
+   "quelle": "arenhoevel-2017-fichte-thueringen",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-grosssturm-haeufigkeit-1946-2025-th",
+   "fundstelle": "S. 83, Tab. 2; Friederike aus thueringenforst-2022-waldschutzinfo-sturm, S. 2"
+  },
+  "em-holzboden-th": {
+   "wert": 534416,
+   "spanne": null,
+   "einheit": "ha",
+   "quelle": "ffk-gotha-2024-bwi4-thueringen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-holzboden-th",
+   "fundstelle": "S. 2"
+  },
+  "em-hti-mittel-2010-2017-th": {
+   "wert": 0.592,
+   "spanne": null,
+   "einheit": "Index",
+   "quelle": "dwd-2026-gebietsmittel-sommer",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-hti-mittel-2010-2017-th",
+   "fundstelle": "beide Sommerdateien, Spalte Thueringen"
+  },
+  "em-hti-mittel-2018-2025-th": {
+   "wert": 2.13,
+   "spanne": null,
+   "einheit": "Index",
+   "quelle": "dwd-2026-gebietsmittel-sommer",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-hti-mittel-2018-2025-th",
+   "fundstelle": "beide Sommerdateien, Spalte Thueringen"
+  },
+  "em-hti-trockenjahre-1990-2026-th": {
+   "wert": 0.1081,
+   "spanne": null,
+   "einheit": "Anteil der Jahre",
+   "quelle": "dwd-2026-gebietsmittel-sommer",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-hti-trockenjahre-1990-2026-th",
+   "fundstelle": "beide Sommerdateien, Spalte Thueringen"
+  },
+  "em-hti-trockenjahre-1991-2020-th": {
+   "wert": 0.1,
+   "spanne": null,
+   "einheit": "Anteil der Jahre",
+   "quelle": "dwd-2026-gebietsmittel-sommer",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-hti-trockenjahre-1991-2020-th",
+   "fundstelle": "beide Sommerdateien, Spalte Thueringen"
+  },
+  "em-kalamitaet-insektenholz-2018-2025-summe-th": {
+   "wert": 23.03,
+   "spanne": null,
+   "einheit": "Mio. m³",
+   "quelle": "tls-2026-schadholz-ursachen",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-kalamitaet-insektenholz-2018-2025-summe-th",
+   "fundstelle": "Tabelle NT000542 (2020–2025); 2018 und 2019 aus buchdrucker-befall-2018-th und buchdrucker-befall-2019-th (Mitte der Spanne 2,2 Mio. Fm)"
+  },
+  "em-kyrill-fichtenanteil-schadholz-th": {
+   "wert": 88.5,
+   "spanne": null,
+   "einheit": "%",
+   "quelle": "arenhoevel-2017-fichte-thueringen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-kyrill-fichtenanteil-schadholz-th",
+   "fundstelle": "S. 83, Tab. 2"
+  },
+  "em-kyrill-schadholz-je-ha-schadflaeche-th": {
+   "wert": 273,
+   "spanne": null,
+   "einheit": "fm/ha",
+   "quelle": "tiebel-2017-strukturelemente-samenausbreitung",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-kyrill-schadholz-je-ha-schadflaeche-th",
+   "fundstelle": "S. 1 der Manuskriptfassung (3 Mio. fm auf 11.000 ha)"
+  },
+  "em-nadelholzanteil-holzboden-th": {
+   "wert": 53.1,
+   "spanne": null,
+   "einheit": "%",
+   "quelle": "ffk-gotha-2024-bwi4-thueringen",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-nadelholzanteil-holzboden-th",
+   "fundstelle": "S. 2–4 (Baumartenanteile BWI 4)"
+  },
+  "em-trockenheit-je-ha-buche-slh-reihe-th": {
+   "wert": 0.69,
+   "spanne": [
+    0.05,
+    1.43
+   ],
+   "einheit": "m³ o. R./(ha·a)",
+   "quelle": "tls-2026-schadholz-ursachen",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-trockenheit-je-ha-buche-slh-reihe-th",
+   "fundstelle": "Tabelle NT000542, Jahresansichten 2020–2025; Nenner rn-flaeche-buche-slh-2022-th",
+   "reihe": [
+    [
+     2020,
+     1.43
+    ],
+    [
+     2021,
+     0.85
+    ],
+    [
+     2022,
+     0.69
+    ],
+    [
+     2023,
+     0.99
+    ],
+    [
+     2024,
+     0.1
+    ],
+    [
+     2025,
+     0.05
+    ]
+   ]
+  },
+  "em-waldbrand-nadelholzanteil-flaeche-2025-th": {
+   "wert": 98.3,
+   "spanne": null,
+   "einheit": "%",
+   "quelle": "thueringenforst-2026-waldschutzinfo-waldbrand",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-waldbrand-nadelholzanteil-flaeche-2025-th",
+   "fundstelle": "Seite 4"
+  },
+  "et-trockenstress-swb-schwelle-bu": {
+   "wert": null,
+   "spanne": [
+    -100,
+    -50
+   ],
+   "einheit": "mm",
+   "quelle": "groening-2024-extremwitterung-jahrringe",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#trockenstress_swb_schwelle_buche",
+   "fundstelle": "S. 35, Grafik",
+   "guete": "B"
+  },
+  "et-trockenstress-swb-schwelle-ei": {
+   "wert": null,
+   "spanne": [
+    -350,
+    -150
+   ],
+   "einheit": "mm",
+   "quelle": "groening-2024-extremwitterung-jahrringe",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#trockenstress_swb_schwelle_eiche",
+   "fundstelle": "S. 35, Grafik",
+   "guete": "B"
+  },
+  "et-trockenstress-swb-schwelle-fi": {
+   "wert": null,
+   "spanne": [
+    -80,
+    0
+   ],
+   "einheit": "mm",
+   "quelle": "groening-2024-extremwitterung-jahrringe",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#trockenstress_swb_schwelle_fichte",
+   "fundstelle": "S. 35, Grafik",
+   "guete": "B"
+  },
+  "et-trockenstress-swb-schwelle-ki": {
+   "wert": null,
+   "spanne": [
+    -450,
+    -200
+   ],
+   "einheit": "mm",
+   "quelle": "groening-2024-extremwitterung-jahrringe",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#trockenstress_swb_schwelle_kiefer",
+   "fundstelle": "S. 35, Grafik",
+   "guete": "B"
+  },
+  "et-zuwachsanomalie-2019-spanne": {
+   "wert": null,
+   "spanne": [
+    -42,
+    -21
+   ],
+   "einheit": "%",
+   "quelle": "pohl-2026-duerre-2018-2022-jahrringe",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ertragstafeln-wachstum.json#et-zuwachsanomalie-2019-spanne",
+   "fundstelle": "S. 1 und S. 12, Abb. 3"
+  },
+  "et-zuwachsanomalie-douglasie-2022": {
+   "wert": -66,
+   "spanne": null,
+   "einheit": "%",
+   "quelle": "pohl-2026-duerre-2018-2022-jahrringe",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ertragstafeln-wachstum.json#et-zuwachsanomalie-douglasie-2022",
+   "fundstelle": "S. 12–13, Abb. 4"
+  },
+  "geo-klima-th-temp-1961-1990": {
+   "wert": 7.62,
+   "spanne": null,
+   "einheit": "°C",
+   "quelle": "dwd-2026-gebietsmittel-bundeslaender",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/geodaten-standort.json#geo-klima-th-temp-1961-1990",
+   "fundstelle": "regional_averages_tm_year.txt, Spalte Thueringen; 30-Jahres-Mittel eigene Rechnung"
+  },
+  "geo-klima-th-temp-1991-2020": {
+   "wert": 8.71,
+   "spanne": null,
+   "einheit": "°C",
+   "quelle": "dwd-2026-gebietsmittel-bundeslaender",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#klima_jahresmitteltemperatur_1991_2020",
+   "fundstelle": "regional_averages_tm_year.txt, Spalte Thueringen; 30-Jahres-Mittel eigene Rechnung",
+   "guete": "A"
+  },
+  "geo-nr-1-3-2-temperatur": {
+   "wert": null,
+   "spanne": [
+    5,
+    6
+   ],
+   "einheit": "°C",
+   "quelle": "hiekel-2004-naturraeume-thueringens",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#beispielstandort_fichte_thueringer_wald_temperatur",
+   "fundstelle": "S. 50",
+   "guete": "B"
+  },
+  "geo-proj-mdl-rcp85-nieder-sommer-2071-2100": {
+   "wert": -25,
+   "spanne": null,
+   "einheit": "%",
+   "quelle": "dwd-2024-klimareport-mitteldeutschland",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#szenario_rcp85_sommerniederschlag_2071_2100",
+   "fundstelle": "PDF-S. 28",
+   "guete": "B"
+  },
+  "geo-proj-mdl-rcp85-temp-2071-2100": {
+   "wert": 4.3,
+   "spanne": null,
+   "einheit": "K",
+   "quelle": "dwd-2024-klimareport-mitteldeutschland",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#szenario_rcp85_temperatur_2071_2100",
+   "fundstelle": "PDF-S. 22, Tabelle Temperaturänderung",
+   "guete": "B"
+  },
+  "lagerverzoegerung-schadholz-max": {
+   "wert": 6,
+   "spanne": null,
+   "einheit": "Monate",
+   "quelle": "thueringenforst-2020-geschaeftsbericht-2019",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#lagerverzoegerung-schadholz-max",
+   "fundstelle": "gedruckt S. 24–25 (PDF-S. 14)"
+  },
+  "rn-absterberate-alle-mittel-st": {
+   "wert": 0.7,
+   "spanne": null,
+   "einheit": "%/a",
+   "quelle": "nwfva-2024-waldzustandsbericht-st",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#absterberate_alle_mittel",
+   "fundstelle": "PDF-S. 9",
+   "guete": "C"
+  },
+  "rn-absterberate-buche-2020-st": {
+   "wert": 2,
+   "spanne": null,
+   "einheit": "%/a",
+   "quelle": "nwfva-2024-waldzustandsbericht-st",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/risikoraten-nebenkosten.json#rn-absterberate-buche-2020-st",
+   "fundstelle": "PDF-S. 15"
+  },
+  "rn-absterberate-buche-max-bis-2019-st": {
+   "wert": 0.4,
+   "spanne": null,
+   "einheit": "%/a",
+   "quelle": "nwfva-2024-waldzustandsbericht-st",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#absterberate_buche_hoechstwert_bis_2019",
+   "fundstelle": "PDF-S. 15",
+   "guete": "C"
+  },
+  "rn-absterberate-eiche-mittel-st": {
+   "wert": 0.7,
+   "spanne": null,
+   "einheit": "%/a",
+   "quelle": "nwfva-2024-waldzustandsbericht-st",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#absterberate_eiche_mittel",
+   "fundstelle": "PDF-S. 17",
+   "guete": "C"
+  },
+  "rn-absterberate-fichte-mittel-bis-2017-st": {
+   "wert": 0.2,
+   "spanne": null,
+   "einheit": "%/a",
+   "quelle": "nwfva-2024-waldzustandsbericht-st",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#absterberate_fichte_normaljahr",
+   "fundstelle": "PDF-S. 13",
+   "guete": "C"
+  },
+  "rn-absterberate-kiefer-max-2021-st": {
+   "wert": 1.7,
+   "spanne": null,
+   "einheit": "%/a",
+   "quelle": "nwfva-2024-waldzustandsbericht-st",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/risikoraten-nebenkosten.json#rn-absterberate-kiefer-max-2021-st",
+   "fundstelle": "PDF-S. 11"
+  },
+  "rn-absterberate-kiefer-mittel-st": {
+   "wert": 0.4,
+   "spanne": null,
+   "einheit": "%/a",
+   "quelle": "nwfva-2024-waldzustandsbericht-st",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#absterberate_kiefer_mittel",
+   "fundstelle": "PDF-S. 11",
+   "guete": "C"
+  },
+  "rn-bruchholz-massenverlust": {
+   "wert": null,
+   "spanne": [
+    5,
+    12
+   ],
+   "einheit": "%",
+   "quelle": "albrecht-2009-sturmschaden-versuchsflaechen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/risikoraten-nebenkosten.json#rn-bruchholz-massenverlust",
+   "fundstelle": "S. 5"
+  },
+  "rn-esche-zusammenbruch-jaehrlich": {
+   "wert": 4.3,
+   "spanne": null,
+   "einheit": "%/a",
+   "quelle": "fuchs-2024-eschentriebsterben-intensivflaechen",
+   "status": "schaetzung",
+   "herkunft": "simulation/parameter/thueringen.json#esche_ausfall_jaehrlich",
+   "fundstelle": "S. 9 (10,4 % in 2,5 Jahren)",
+   "guete": "C"
+  },
+  "rn-flaeche-buche-slh-2022-th": {
+   "wert": 181960,
+   "spanne": null,
+   "einheit": "ha",
+   "quelle": "ffk-gotha-2024-bwi4-thueringen",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/risikoraten-nebenkosten.json#rn-flaeche-buche-slh-2022-th",
+   "fundstelle": "S. 2 und S. 4, Abb. 4"
+  },
+  "rn-flaeche-fichtengruppe-2022-th": {
+   "wert": 186707,
+   "spanne": null,
+   "einheit": "ha",
+   "quelle": "ffk-gotha-2024-bwi4-thueringen",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/risikoraten-nebenkosten.json#rn-flaeche-fichtengruppe-2022-th",
+   "fundstelle": "S. 2 und S. 4, Abb. 4"
+  },
+  "rn-flaeche-kiefer-laerche-2022-th": {
+   "wert": 93353,
+   "spanne": null,
+   "einheit": "ha",
+   "quelle": "ffk-gotha-2024-bwi4-thueringen",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/risikoraten-nebenkosten.json#rn-flaeche-kiefer-laerche-2022-th",
+   "fundstelle": "S. 2 und S. 4, Abb. 4"
+  },
+  "rn-insekten-anteil-vorrat-fichte-2020-2025-th": {
+   "wert": null,
+   "spanne": [
+    1.7,
+    7.4
+   ],
+   "einheit": "%/a",
+   "quelle": "tls-2026-schadholz-ursachen",
+   "status": "schaetzung",
+   "herkunft": "simulation/parameter/thueringen.json#kaeferholz_anteil_vorrat_fichte_th",
+   "fundstelle": "Tabelle NT000542, Jahresansichten 2020–2025; Fichtenvorrat 384 Vfm/ha (BWI 3) aus arenhoevel-2017-fichte-thueringen, S. 82",
+   "guete": "C"
+  },
+  "rn-kyrill-flaechenanteil-holzboden-th": {
+   "wert": 2.1,
+   "spanne": null,
+   "einheit": "%",
+   "quelle": "tiebel-2017-strukturelemente-samenausbreitung",
+   "status": "schaetzung",
+   "herkunft": "simulation/parameter/thueringen.json#kyrill_flaechenanteil_holzboden_th",
+   "fundstelle": "S. 1 (11.000 ha); Holzboden 534.416 ha aus ffk-gotha-2024-bwi4-thueringen, S. 2",
+   "guete": "C"
+  },
+  "rn-schnee-je-ha-holzboden-2024-2025-th": {
+   "wert": null,
+   "spanne": [
+    0.017,
+    0.024
+   ],
+   "einheit": "m³ o. R./(ha·a)",
+   "quelle": "tls-2026-schadholz-ursachen",
+   "status": "schaetzung",
+   "herkunft": "simulation/parameter/thueringen.json#schneebruch_je_ha_holzboden_th",
+   "fundstelle": "Tabelle NT000542, Jahresansichten 2020–2025 (2024: 12,7; 2025: 8,9 Tsd. m³)",
+   "guete": "C"
+  },
+  "rn-sturm-anteil-nutzung-langfristig": {
+   "wert": null,
+   "spanne": [
+    8,
+    20
+   ],
+   "einheit": "%",
+   "quelle": "albrecht-2009-sturmschaden-versuchsflaechen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/risikoraten-nebenkosten.json#rn-sturm-anteil-nutzung-langfristig",
+   "fundstelle": "S. 3 (nach Rottmann 1986)"
+  },
+  "rn-sturm-laubholzbeimischung-stabil": {
+   "wert": null,
+   "spanne": [
+    10,
+    20
+   ],
+   "einheit": "%",
+   "quelle": "kaulfuss-2012-sturmrisiko-senken",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/risikoraten-nebenkosten.json#rn-sturm-laubholzbeimischung-stabil",
+   "fundstelle": "Abschnitt Wichtige Risikofaktoren"
+  },
+  "rn-sturm-oberhoehe-plateau": {
+   "wert": 30,
+   "spanne": null,
+   "einheit": "m",
+   "quelle": "kaulfuss-2012-sturmrisiko-senken",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#sturm_oberhoehe_plateau",
+   "fundstelle": "Abschnitt Baumhöhe und Alter",
+   "guete": "B"
+  },
+  "rn-sturm-oberhoehe-zunahme": {
+   "wert": 20,
+   "spanne": null,
+   "einheit": "m",
+   "quelle": "kaulfuss-2012-sturmrisiko-senken",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#sturm_oberhoehe_zunahme",
+   "fundstelle": "Abschnitt Baumhöhe und Alter",
+   "guete": "B"
+  },
+  "rn-trockenheit-je-ha-buche-slh-2020-2025-th": {
+   "wert": 0.69,
+   "spanne": [
+    0.05,
+    1.43
+   ],
+   "einheit": "m³ o. R./(ha·a)",
+   "quelle": "tls-2026-schadholz-ursachen",
+   "status": "schaetzung",
+   "herkunft": "simulation/parameter/thueringen.json#trockenschaden_je_ha_buche_laubholz_th",
+   "fundstelle": "Tabelle NT000542, Jahresansichten 2020–2025; Nenner rn-flaeche-buche-slh-2022-th",
+   "guete": "C"
+  },
+  "rn-waldbrand-flaeche-je-brand-2010-2025-th": {
+   "wert": 0.44,
+   "spanne": null,
+   "einheit": "ha/Brand",
+   "quelle": "ble-2011-2025-waldbrandstatistik-reihe",
+   "status": "schaetzung",
+   "herkunft": "simulation/parameter/thueringen.json#waldbrand_flaeche_je_brand_th",
+   "fundstelle": "Übersicht 1B 2010–2024; 2025 aus ble-2026-waldbrandstatistik-2025",
+   "guete": "C"
+  },
+  "rn-waldbrand-flaechenanteil-1991-2025-de": {
+   "wert": 0.0078,
+   "spanne": null,
+   "einheit": "%/a",
+   "quelle": "ble-2026-waldbrandstatistik-2025",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/risikoraten-nebenkosten.json#rn-waldbrand-flaechenanteil-1991-2025-de",
+   "fundstelle": "Übersicht 7 (Mittel 894,8 ha); Waldfläche aus ffk-gotha-2024-bwi4-thueringen, S. 2"
+  },
+  "rn-waldbrand-flaechenanteil-2010-2025-th": {
+   "wert": 0.0025,
+   "spanne": [
+    0.0005,
+    0.0044
+   ],
+   "einheit": "%/a",
+   "quelle": "ble-2011-2025-waldbrandstatistik-reihe",
+   "status": "schaetzung",
+   "herkunft": "simulation/parameter/thueringen.json#waldbrand_flaechenanteil_th",
+   "fundstelle": "Übersicht 1B 2010–2024; Waldfläche 555.819 ha aus ffk-gotha-2024-bwi4-thueringen, S. 2",
+   "guete": "C"
+  },
+  "rn-waldbrand-je-1000ha-2010-2025-th": {
+   "wert": 0.056,
+   "spanne": [
+    0.037,
+    0.076
+   ],
+   "einheit": "Brände/(1.000 ha·a)",
+   "quelle": "ble-2011-2025-waldbrandstatistik-reihe",
+   "status": "schaetzung",
+   "herkunft": "simulation/parameter/thueringen.json#waldbrand_je_1000ha_th",
+   "fundstelle": "Übersicht 1B 2010–2024; Waldfläche 555.819 ha aus ffk-gotha-2024-bwi4-thueringen, S. 2",
+   "guete": "C"
+  },
+  "rn-wind-je-ha-buche-slh-2020-2025-th": {
+   "wert": 0.13,
+   "spanne": null,
+   "einheit": "m³ o. R./(ha·a)",
+   "quelle": "tls-2026-schadholz-ursachen",
+   "status": "schaetzung",
+   "herkunft": "simulation/parameter/thueringen.json#sturmholz_je_ha_buche_laubholz_th",
+   "fundstelle": "Tabelle NT000542, Jahresansichten 2020–2025; Nenner rn-flaeche-buche-slh-2022-th",
+   "guete": "C"
+  },
+  "rn-wind-je-ha-fichte-2020-2025-th": {
+   "wert": 0.97,
+   "spanne": [
+    0.34,
+    2.33
+   ],
+   "einheit": "m³ o. R./(ha·a)",
+   "quelle": "tls-2026-schadholz-ursachen",
+   "status": "schaetzung",
+   "herkunft": "simulation/parameter/thueringen.json#sturmholz_je_ha_fichte_th",
+   "fundstelle": "Tabelle NT000542, Jahresansichten 2020–2025; Nenner rn-flaeche-fichtengruppe-2022-th",
+   "guete": "C"
+  },
+  "rn-wind-je-ha-holzboden-2020-2025-th": {
+   "wert": 0.42,
+   "spanne": [
+    0.15,
+    0.94
+   ],
+   "einheit": "m³ o. R./(ha·a)",
+   "quelle": "tls-2026-schadholz-ursachen",
+   "status": "schaetzung",
+   "herkunft": "simulation/parameter/thueringen.json#sturmholz_je_ha_holzboden_th",
+   "fundstelle": "Tabelle NT000542, Jahresansichten 2020–2025; Holzboden 534.416 ha",
+   "guete": "C"
+  },
+  "rn-wind-je-ha-kiefer-2020-2025-th": {
+   "wert": 0.18,
+   "spanne": null,
+   "einheit": "m³ o. R./(ha·a)",
+   "quelle": "tls-2026-schadholz-ursachen",
+   "status": "schaetzung",
+   "herkunft": "simulation/parameter/thueringen.json#sturmholz_je_ha_kiefer_th",
+   "fundstelle": "Tabelle NT000542, Jahresansichten 2020–2025; Nenner rn-flaeche-kiefer-laerche-2022-th",
+   "guete": "C"
+  },
+  "schadholz-insekten-2020-th": {
+   "wert": 2867.3,
+   "spanne": null,
+   "einheit": "1.000 m³ o. R.",
+   "quelle": "tls-2026-schadholz-ursachen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#schadholz-insekten-2020-th",
+   "fundstelle": "Tabelle NT000542, Ansicht Insgesamt"
+  },
+  "schadholz-insekten-2021-th": {
+   "wert": 3268.4,
+   "spanne": null,
+   "einheit": "1.000 m³ o. R.",
+   "quelle": "tls-2026-schadholz-ursachen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#schadholz-insekten-2021-th",
+   "fundstelle": "Tabelle NT000542, Ansicht Insgesamt"
+  },
+  "schadholz-insekten-2022-th": {
+   "wert": 3187.6,
+   "spanne": null,
+   "einheit": "1.000 m³ o. R.",
+   "quelle": "tls-2026-schadholz-ursachen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#schadholz-insekten-2022-th",
+   "fundstelle": "Tabelle NT000542, Ansicht Insgesamt"
+  },
+  "schadholz-insekten-2023-th": {
+   "wert": 5301.1,
+   "spanne": null,
+   "einheit": "1.000 m³ o. R.",
+   "quelle": "tls-2026-schadholz-ursachen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#schadholz-insekten-2023-th",
+   "fundstelle": "Tabelle NT000542, Ansicht Insgesamt"
+  },
+  "schadholz-insekten-2024-th": {
+   "wert": 4269.1,
+   "spanne": null,
+   "einheit": "1.000 m³ o. R.",
+   "quelle": "tls-2026-schadholz-ursachen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#schadholz-insekten-2024-th",
+   "fundstelle": "Tabelle NT000542, Ansicht Insgesamt"
+  },
+  "schadholz-insekten-2025-th": {
+   "wert": 1229.8,
+   "spanne": null,
+   "einheit": "1.000 m³ o. R.",
+   "quelle": "tls-2026-schadholz-ursachen",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#schadholz_insekten_2025_th",
+   "fundstelle": "Tabelle NT000542, Ansicht Insgesamt",
+   "guete": "A"
+  },
+  "schadholz-langfristig-je-ha": {
+   "wert": 1,
+   "spanne": null,
+   "einheit": "fm/(ha·a)",
+   "quelle": "arenhoevel-2017-fichte-thueringen",
+   "status": "schaetzung",
+   "herkunft": "simulation/parameter/thueringen.json#schadholz_langfristig_nadelholz",
+   "fundstelle": "S. 83",
+   "guete": "C"
+  },
+  "schadholz-trockenheit-2020-th": {
+   "wert": 987.4,
+   "spanne": null,
+   "einheit": "1.000 m³ o. R.",
+   "quelle": "tls-2026-schadholz-ursachen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#schadholz-trockenheit-2020-th",
+   "fundstelle": "Tabelle NT000542, Ansicht Insgesamt"
+  },
+  "schadholz-trockenheit-2021-th": {
+   "wert": 392.3,
+   "spanne": null,
+   "einheit": "1.000 m³ o. R.",
+   "quelle": "tls-2026-schadholz-ursachen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#schadholz-trockenheit-2021-th",
+   "fundstelle": "Tabelle NT000542, Ansicht Insgesamt"
+  },
+  "schadholz-trockenheit-2022-th": {
+   "wert": 362.3,
+   "spanne": null,
+   "einheit": "1.000 m³ o. R.",
+   "quelle": "tls-2026-schadholz-ursachen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#schadholz-trockenheit-2022-th",
+   "fundstelle": "Tabelle NT000542, Ansicht Insgesamt"
+  },
+  "schadholz-trockenheit-2023-th": {
+   "wert": 454.3,
+   "spanne": null,
+   "einheit": "1.000 m³ o. R.",
+   "quelle": "tls-2026-schadholz-ursachen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#schadholz-trockenheit-2023-th",
+   "fundstelle": "Tabelle NT000542, Ansicht Insgesamt"
+  },
+  "schadholz-trockenheit-2024-th": {
+   "wert": 19.5,
+   "spanne": null,
+   "einheit": "1.000 m³ o. R.",
+   "quelle": "tls-2026-schadholz-ursachen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#schadholz-trockenheit-2024-th",
+   "fundstelle": "Tabelle NT000542, Ansicht Insgesamt"
+  },
+  "schadholz-trockenheit-2025-th": {
+   "wert": 12,
+   "spanne": null,
+   "einheit": "1.000 m³ o. R.",
+   "quelle": "tls-2026-schadholz-ursachen",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#schadholz_trockenheit_2025_th",
+   "fundstelle": "Tabelle NT000542, Ansicht Insgesamt",
+   "guete": "A"
+  },
+  "schneebruch-1980-schadholz-th": {
+   "wert": 1.5,
+   "spanne": null,
+   "einheit": "Mio. fm",
+   "quelle": "arenhoevel-2017-fichte-thueringen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#schneebruch-1980-schadholz-th",
+   "fundstelle": "S. 83, Tab. 2"
+  },
+  "schneebruch-1981-schadholz-th": {
+   "wert": 5,
+   "spanne": null,
+   "einheit": "Mio. fm",
+   "quelle": "arenhoevel-2017-fichte-thueringen",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#schneebruch_1981_schadholz",
+   "fundstelle": "S. 83, Tab. 2",
+   "guete": "B"
+  },
+  "schneebruch-birke-anteil-gebogen": {
+   "wert": 95,
+   "spanne": null,
+   "einheit": "%",
+   "quelle": "kohnle-2014-hd-wert-schnee",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#schneebruch-birke-anteil-gebogen",
+   "fundstelle": "Abschnitt Versuchsflächen"
+  },
+  "schneebruch-gefaehrdete-baumhoehe": {
+   "wert": null,
+   "spanne": [
+    6,
+    15
+   ],
+   "einheit": "m",
+   "quelle": "fva-2019-dufteis-schneebruch",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#schneebruch_gefaehrdete_baumhoehe",
+   "fundstelle": "Einleitung",
+   "guete": "B"
+  },
+  "schneebruch-hoehenlage": {
+   "wert": null,
+   "spanne": [
+    350,
+    900
+   ],
+   "einheit": "m ü. NN",
+   "quelle": "fva-2019-dufteis-schneebruch",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#schneebruch_hoehenlage",
+   "fundstelle": "Einleitung",
+   "guete": "B"
+  },
+  "spaetfrost-anteil-laubholz-2020-sn": {
+   "wert": 88,
+   "spanne": null,
+   "einheit": "%",
+   "quelle": "sachsenforst-2020-pm-spaetfrost",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#spaetfrost-anteil-laubholz-2020-sn",
+   "fundstelle": "S. 1"
+  },
+  "spaetfrost-schadflaeche-2020-sn": {
+   "wert": 7500,
+   "spanne": null,
+   "einheit": "ha",
+   "quelle": "sachsenforst-2020-pm-spaetfrost",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#spaetfrost-schadflaeche-2020-sn",
+   "fundstelle": "S. 1"
+  },
+  "sturm-1990-schadholz-th": {
+   "wert": 1,
+   "spanne": null,
+   "einheit": "Mio. fm",
+   "quelle": "arenhoevel-2017-fichte-thueringen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#sturm-1990-schadholz-th",
+   "fundstelle": "S. 83, Tab. 2"
+  },
+  "sturm-2007-kyrill-schadholz-th": {
+   "wert": 3,
+   "spanne": [
+    2.5,
+    3
+   ],
+   "einheit": "Mio. fm",
+   "quelle": "arenhoevel-2017-fichte-thueringen",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#sturm-2007-kyrill-schadholz-th",
+   "fundstelle": "S. 83, Tab. 2 (3 Mio.); gleichlautend tiebel-2017-strukturelemente-samenausbreitung S. 1 nach Forstbericht 2007; abweichend thueringenforst-2022-waldschutzinfo-sturm S. 2 (2,5 Mio.)"
+  },
+  "sturm-2018-friederike-schadholz-th": {
+   "wert": 925000,
+   "spanne": null,
+   "einheit": "fm",
+   "quelle": "thueringenforst-2022-waldschutzinfo-sturm",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#sturm_friederike_schadholz",
+   "fundstelle": "S. 2",
+   "guete": "B"
+  },
+  "sturm-2022-februar-schadholz-th": {
+   "wert": 450000,
+   "spanne": null,
+   "einheit": "fm",
+   "quelle": "thueringenforst-2022-waldschutzinfo-sturm",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#sturm-2022-februar-schadholz-th",
+   "fundstelle": "S. 1"
+  },
+  "vorrat-bwi4-th": {
+   "wert": 325,
+   "spanne": null,
+   "einheit": "m³/ha",
+   "quelle": "ffk-gotha-2024-bwi4-thueringen",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#vorrat_mittel_th",
+   "fundstelle": "S. 9",
+   "guete": "A"
+  },
+  "waldbrand-einzelbrand-max-th": {
+   "wert": 82.5,
+   "spanne": null,
+   "einheit": "ha",
+   "quelle": "thueringenforst-2026-waldschutzinfo-waldbrand",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#waldbrand_groesster_einzelbrand",
+   "fundstelle": "Seite 2",
+   "guete": "B"
+  },
+  "wt-fichte-vorrat-bwi3": {
+   "wert": 384,
+   "spanne": null,
+   "einheit": "Vfm/ha",
+   "quelle": "arenhoevel-2017-fichte-thueringen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/waldtypen-thueringen.json#wt-fichte-vorrat-bwi3",
+   "fundstelle": "S. 82"
+  },
+  "wt-hainich-temperatur": {
+   "wert": null,
+   "spanne": [
+    7,
+    8
+   ],
+   "einheit": "°C",
+   "quelle": "nlp-hainich-2026-website",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#beispielstandort_buche_hainich_temperatur",
+   "fundstelle": "Seite Geologie und Klima",
+   "guete": "B"
+  },
+  "zufaellige-nutzung-anteil-th": {
+   "wert": null,
+   "spanne": [
+    10,
+    20
+   ],
+   "einheit": "%",
+   "quelle": "arenhoevel-2017-fichte-thueringen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#zufaellige-nutzung-anteil-th",
+   "fundstelle": "S. 84"
+  },
+  "zuwachs-bwi4-th-fichte": {
+   "wert": 11.5,
+   "spanne": null,
+   "einheit": "m³/ha/a",
+   "quelle": "ffk-gotha-2024-bwi4-thueringen",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#zuwachs_laufend_fichte_th",
+   "fundstelle": "S. 9, Abb. 10",
+   "guete": "A"
+  }
+ }
+}

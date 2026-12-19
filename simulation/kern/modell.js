@@ -133,8 +133,29 @@ export function sterbewahrscheinlichkeit(baum, kontext) {
     + b.bhd_10 * (baum.bhd / 10)
     + b.bal_10 * (kontext.bal / 10)
     + b.g_10 * (kontext.G / 10);
-  const lambda = Math.exp(eta) * m.faktor_grundsterblichkeit;
+  let lambda = Math.exp(eta) * m.faktor_grundsterblichkeit;
+  const zus = m.zusatz_exploratorien;
+  if (zus && zus.aktiv) lambda += Math.exp(zusatzEta(zus, baum, kontext));
   return 1 - Math.exp(-lambda);
+}
+
+/**
+ * Konkurrenzbedingtes Zusatzrisiko aus den Exploratorien (Stand 2), additiv zum BWI-Grundmodell;
+ * nur wirksam, wenn koeffizienten.json es als aktiv führt.
+ */
+function zusatzEta(zus, baum, kontext) {
+  const laub = baum.art === 'alh' || baum.art === 'aln' || baum.art === 'eiche';
+  const z = {
+    konstante: 1,
+    bal_10: kontext.bal / 10,
+    g_10: kontext.G / 10,
+    ln_rel_d: Math.log(baum.bhd / (kontext.Dq || baum.bhd)),
+    bal_rel: kontext.G > 0 ? kontext.bal / kontext.G : 0,
+    ln_bhd: Math.log(baum.bhd),
+    art_laub: laub ? 1 : 0,
+    art_nadel: !laub && baum.art !== 'buche' ? 1 : 0,
+  };
+  return zus.variablen.reduce((s, n) => s + zus.gamma[n] * z[n], 0);
 }
 
 /**

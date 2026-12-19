@@ -507,6 +507,126 @@ def standortguete(daten, faecher):
     return {k: sum(v) / len(v) for k, v in werte.items()}
 
 
+ANTEIL_OBERSCHICHT = 0.8  # Höhenmessbäume mit BHD >= 0,8 · größter gemessener BHD der Art am Trakteck
+
+
+def bonitaet_messungen(daten, faecher):
+    """Alle Bonitätswerte je Trakteck und Art: {(ecke, art): {baumnummer: [(inventur, bhd, si)]}}
+    und der größte BHD der Höhenmessbäume je Trakteck, Art und Inventur."""
+    mess = defaultdict(lambda: defaultdict(list))
+    dmax = defaultdict(float)
+    for (land, inv) in sorted(daten):
+        _, baeume = daten[(land, inv)]
+        for key in sorted(baeume):
+            b = baeume[key]
+            if b["status"] not in LEBEND or b["h"] <= 0 or b["d"] < 7 or not b["alter"]:
+                continue
+            si = bonitaet(faecher, TAFEL[b["art"]], b["alter"], b["h"])
+            if si is None or not 8 <= si <= 55:
+                continue
+            mess[(b["ecke"], b["art"])][key[-1]].append((inv, b["d"], si))
+            dmax[(b["ecke"], b["art"], inv)] = max(dmax[(b["ecke"], b["art"], inv)], b["d"])
+    return mess, dmax
+
+
+def bonitaet_varianzkomponenten(mess):
+    """Fehlervarianz einer Bonitätsschätzung je Art aus Wiederholungen (eigene Rechnung):
+    sigma2_einzelbaum = Var(si Baum 1 - si Baum 2)/2 für die zwei stärksten Höhenmessbäume derselben
+    Art am selben Trakteck in derselben Inventur; sigma2_wiederholung = Var(Differenz)/2 für denselben
+    Baum in zwei Inventuren; sigma2_baum = Differenz beider (baumeigene Abweichung von H100).
+    Fehler, die alle Bäume eines Traktecks teilen (vor allem das je Schicht vergebene Alter), sind
+    darin nicht enthalten; die Reliabilität ist deshalb eine Obergrenze, die Korrektur eine Untergrenze."""
+    erg = {}
+    for art in ARTEN:
+        d_baeume, d_wdh, mittel = [], [], []
+        for (e, a) in sorted(mess):
+            if a != art:
+                continue
+            je_inv = defaultdict(list)
+            for tn in sorted(mess[(e, a)]):
+                ms = sorted(mess[(e, a)][tn])
+                for inv, d, si in ms:
+                    je_inv[inv].append((d, si))
+                for i in range(len(ms) - 1):
+                    d_wdh.append(ms[i + 1][2] - ms[i][2])
+            for inv in sorted(je_inv):
+                v = sorted(je_inv[inv], key=lambda x: (-x[0], x[1]))
+                if len(v) >= 2:
+                    d_baeume.append(v[0][1] - v[1][1])
+        if len(d_baeume) < 30 or len(d_wdh) < 30:
+            continue
+
+        def var(x):
+            m = sum(x) / len(x)
+            return sum((v - m) ** 2 for v in x) / len(x)
+        s_tot, s_eps = var(d_baeume) / 2, var(d_wdh) / 2
+        erg[art] = {"sigma2_einzelbaum_m2": s_tot, "sigma2_wiederholung_m2": s_eps,
+                    "sigma2_baum_m2": max(0.0, s_tot - s_eps), "paare_baeume": len(d_baeume),
+                    "paare_wiederholung": len(d_wdh), "drift_gleicher_baum_m_je_inventur": sum(d_wdh) / len(d_wdh)}
+    return erg
+
+
+def standortguete_mehrbaum(mess, dmax, vk):
+    """Bonität W je Trakteck und Art als Mittel über alle Höhenmessbäume der Oberschicht
+    (BHD >= ANTEIL_OBERSCHICHT · größter gemessener BHD der Inventur) und alle Inventuren; je Baum zuerst
+    über seine Messungen gemittelt. Fehlervarianz des Mittels aus den Varianzkomponenten:
+    (1/m²) · Summe_Bäume (sigma2_baum + sigma2_wiederholung / k_Baum)."""
+    W, EV, M = {}, {}, {}
+    for (e, a) in sorted(mess):
+        if a not in vk:
+            continue
+        baum_mittel, fehler = [], 0.0
+        for tn in sorted(mess[(e, a)]):
+            ok = [si for inv, d, si in mess[(e, a)][tn] if d >= ANTEIL_OBERSCHICHT * dmax[(e, a, inv)]]
+            if ok:
+                baum_mittel.append(sum(ok) / len(ok))
+                fehler += vk[a]["sigma2_baum_m2"] + vk[a]["sigma2_wiederholung_m2"] / len(ok)
+        if baum_mittel:
+            m = len(baum_mittel)
+            W[(e, a)] = sum(baum_mittel) / m
+            EV[(e, a)] = fehler / m ** 2
+            M[(e, a)] = m
+    return W, EV, M
+
+
+def regressionskalibrierung(W, EV):
+    """Regressionskalibrierung (Carroll u. a., Fehler-in-Variablen; eigene Rechnung): Ersetzt die
+    gemessene Bonität W durch ihren Erwartungswert bei gegebener Messung,
+    E[S | W] = mu + lambda · (W - mu) mit lambda = Var(S) / (Var(S) + Fehlervarianz des Traktecks),
+    Var(S) = Var(W) - mittlere Fehlervarianz, je Art. Mit der kalibrierten Bonität geschätzte
+    Koeffizienten gelten für die wahre Bonität (Eingabe H100 im Kern) statt für die verrauschte."""
+    si, info = {}, {}
+    for art in ARTEN:
+        k = [x for x in sorted(W) if x[1] == art]
+        if len(k) < 30:
+            continue
+        mu = sum(W[x] for x in k) / len(k)
+        var_w = sum((W[x] - mu) ** 2 for x in k) / len(k)
+        ev = sum(EV[x] for x in k) / len(k)
+        var_s = max(1e-6, var_w - ev)
+        lam = {x: var_s / (var_s + EV[x]) for x in k}
+        for x in k:
+            si[x] = mu + lam[x] * (W[x] - mu)
+        info[art] = {"traktecken": len(k), "mittel_m": mu, "var_w_m2": var_w, "mittlere_fehlervarianz_m2": ev,
+                     "var_s_m2": var_s, "lambda_mittel": sum(lam.values()) / len(k),
+                     "lambda_min": min(lam.values()), "lambda_max": max(lam.values())}
+    return si, info
+
+
+def ecken_merkmale(daten):
+    """Wuchsbezirk, Exposition und Neigung je Trakteck (erste Inventur mit Wert)."""
+    info = {}
+    for (land, inv) in sorted(daten):
+        ecken, _ = daten[(land, inv)]
+        for e in sorted(ecken):
+            p = ecken[e]
+            z = info.setdefault(e, {})
+            for f in ("growth_district", "terrain_exposure", "terrain_slope"):
+                if p.get(f) not in ("", None) and f not in z:
+                    z[f] = p[f]
+    return info
+
+
 # ---------------------------------------------------------------------------------------------
 # Datensätze je Periode
 # ---------------------------------------------------------------------------------------------
@@ -599,6 +719,13 @@ def merkmal(o, name, si_mittel):
         return math.log(d / o["dq"])
     if name == "bal_je_ln_bhd":
         return o["bal"] / math.log(d + 1.0)
+    # nur für die Standortdiagnose (Stand 2), nicht im Kern
+    if name == "ln_alter":
+        return math.log(max(10.0, o["alter"] or 80.0))
+    if name == "neigung":
+        return o.get("neigung", 0.0)
+    if name == "nordhang":
+        return o.get("nordhang", 0.0)
     raise KeyError(name)
 
 
@@ -820,6 +947,236 @@ def rueckvorhersage_bestand(obs, zuwachs, si_mittel):
         erg[PERIODENNAME[per]] = {"g_zuwachs_ueberlebende_m2_ha_10a_niveau_2002_2012": fehlermasse(p0),
                                   "g_zuwachs_ueberlebende_m2_ha_10a_niveau_2012_2022": fehlermasse(p1)}
     return erg
+
+
+HAUPTARTEN = ("buche", "fichte", "kiefer", "eiche")
+
+
+def bezirk_instrument(W, info):
+    """Mittel der Bonität W der anderen Traktecken desselben Wuchsbezirks (ohne das eigene Trakteck,
+    mindestens 5 andere). Als Instrument frei vom eigenen Messfehler (einschließlich Altersfehler)."""
+    je = defaultdict(list)
+    for (e, a) in sorted(W):
+        bz = info.get(e, {}).get("growth_district")
+        if bz:
+            je[(bz, a)].append(((e, a), W[(e, a)]))
+    out = {}
+    for k in sorted(je):
+        v = je[k]
+        s = sum(w for _, w in v)
+        for x, w in v:
+            if len(v) - 1 >= 5:
+                out[x] = (s - w) / (len(v) - 1)
+    return out
+
+
+def standort_diagnose(obs, varianten, info, formen):
+    """Bonitätskoeffizient des Zuwachsmodells je Bonitätsvariante, und zwei Prüfungen weiterer
+    Größen (Alter; Neigung und Nordhanglage), je mit 10-facher Kreuzvalidierung nach Trakten."""
+    for o in obs:
+        z = info.get(o["ecke"], {})
+        try:
+            neig = float(z["terrain_slope"]) / 100.0
+            o["neigung"] = neig
+            o["nordhang"] = neig * math.cos(float(z["terrain_exposure"]) * math.pi / 200.0)
+        except (KeyError, ValueError):
+            o["neigung"], o["nordhang"] = 0.0, 0.0
+    erg = {}
+    for art in HAUPTARTEN:
+        form = formen[art]
+        zeile = {"form": form, "bonitaet_varianten": {}}
+        for name, si in varianten.items():
+            beob = [dict(o, si=si.get((o["ecke"], art))) for o in zuwachs_daten_art(obs, art)]
+            beob = [o for o in beob if o["si"] is not None]
+            sm = sum(o["si"] for o in beob) / len(beob)
+            fit = zuwachs_fit(beob, form, sm)
+            i = ZUWACHS_FORMEN[form].index("bonitaet")
+            zeile["bonitaet_varianten"][name] = {"b_bonitaet": fit["b"][i], "se_trakt_cluster": fit["se_cluster"][i],
+                                                 "n_baeume": len(beob)}
+        beob = [o for o in zuwachs_daten_art(obs, art) if o["si"] is not None]
+        sm = sum(o["si"] for o in beob) / len(beob)
+        for zusatz, extra in (("alter", ["ln_alter"]), ("neigung", ["neigung", "nordhang"])):
+            name = f"{form}+{zusatz}"
+            ZUWACHS_FORMEN[name] = ZUWACHS_FORMEN[form] + extra
+            cv0, _ = kreuzvalidierung_zuwachs(beob, form, sm)
+            cv1, _ = kreuzvalidierung_zuwachs(beob, name, sm)
+            fit = zuwachs_fit(beob, name, sm)
+            b = dict(zip(ZUWACHS_FORMEN[name], fit["b"]))
+            se = dict(zip(ZUWACHS_FORMEN[name], fit["se_cluster"]))
+            zeile[zusatz] = {"rmse_kv_ohne": cv0["rmse"], "rmse_kv_mit": cv1["rmse"],
+                             "aenderung_prozent": 100 * (cv1["rmse"] / cv0["rmse"] - 1),
+                             "b": {n: b[n] for n in extra + ["bonitaet"]}, "se_trakt_cluster": {n: se[n] for n in extra}}
+            del ZUWACHS_FORMEN[name]
+        erg[art] = zeile
+    return erg
+
+
+def tafel_relativ(kz, kuerzel, S, alter):
+    """Laufender Grundflächenzuwachs (m²/ha/a, Bruttowert der Tafel) und Grundfläche einer
+    NW-FVA-Tafel bei Bonität S und Alter, linear interpoliert; None außerhalb der Tafel."""
+    boni = tafelbonitaeten(kz, kuerzel)
+
+    def wert(h, groesse):
+        r = dict(kz[tafelkennung(kuerzel, h, groesse)]["reihe"])
+        al = sorted(r)
+        if alter < al[0] or alter > al[-1]:
+            return None
+        for i in range(1, len(al)):
+            if alter <= al[i]:
+                x0, x1 = al[i - 1], al[i]
+                return r[x0] + (r[x1] - r[x0]) * (alter - x0) / (x1 - x0)
+        return r[al[-1]]
+    S = min(max(S, boni[0]), boni[-1])
+    h0, h1, w = boni[0], boni[1], 0.0
+    for i in range(1, len(boni)):
+        if S <= boni[i]:
+            h0, h1 = boni[i - 1], boni[i]
+            w = (S - h0) / (h1 - h0)
+            break
+    out = []
+    for g in ("lfd-g-zuwachs", "grundflaeche"):
+        v0, v1 = wert(h0, g), wert(h1, g)
+        if v0 is None or v1 is None:
+            return None
+        out.append(v0 + (v1 - v0) * w)
+    return out
+
+
+BON_KLASSEN = {"buche": [22.5, 26.5, 30.5, 34.5], "fichte": [25.0, 29.0, 33.0, 37.0],
+               "kiefer": [19.0, 23.0, 27.0, 31.0], "eiche": [19.5, 22.5, 25.5, 28.5]}
+ALTERS_KLASSEN = [40, 60, 80, 100, 120, 160]
+
+
+def bwi_gegen_tafel(obs, W, rc_info, modelle, kz):
+    """Beobachteter Grundflächenzuwachs der Überlebenden (m²/ha/a) an nahezu reinen Thüringer
+    Traktecken (Art >= 70 % der Grundfläche, G >= 12 m²/ha) je Bonitätsklasse (nach W) und
+    Altersklasse (Median des Baumalters der Art), daneben die Vorhersage der Zuwachsmodelle für
+    dieselben Bäume (Stand 1, Stand 2) und der Tafelwert bei der Klassenbonität W und bei der
+    erwarteten wahren Bonität E[S|W]. Der Tafelwert ist brutto (einschließlich der während der Periode
+    ausscheidenden Bäume) und gilt für die Tafeldichte; der BWI-Wert enthält nur die Überlebenden."""
+    erg = {}
+    for art in HAUPTARTEN:
+        anteil = defaultdict(float)
+        gesamt = defaultdict(float)
+        for o in obs:
+            if o["land"] != "16":
+                continue
+            gesamt[(o["ecke"], o["periode"])] += ZF
+            if o["art"] == art:
+                anteil[(o["ecke"], o["periode"])] += ZF
+        zb = {}
+        for o in zuwachs_daten_art(obs, art):
+            zb[(o["ecke"], o["periode"], o["d"], o["dh"])] = o
+        ecken = defaultdict(lambda: {"g0": 0.0, "beob": 0.0, "alter": [], "n": 0,
+                                     **{m: 0.0 for m in modelle}})
+        for o in obs:
+            k = (o["ecke"], o["periode"])
+            if o["art"] != art or o["land"] != "16" or gesamt[k] < 12 or anteil[k] / gesamt[k] < 0.7:
+                continue
+            e = ecken[k]
+            e["g0"] += ZF
+            e["G"] = gesamt[k]
+            if o["alter"]:
+                e["alter"].append(o["alter"])
+            oo = zb.get((o["ecke"], o["periode"], o["d"], o["dh"]))
+            if o["fall"] != "ueberlebt" or oo is None:
+                continue
+            w = ZF / g_m2(o["d"]) / (anteil[k] / gesamt[k])
+            e["beob"] += w * (g_m2(oo["d_ende"]) - g_m2(o["d"])) / o["t"]
+            for m in modelle:
+                fit, form, bezug, si_quelle = modelle[m][art]
+                o2 = dict(oo, si=si_quelle.get((o["ecke"], art)))
+                d1 = integration_jaehrlich(fit, o2, form, bezug, None)
+                e[m] += w * (g_m2(d1) - g_m2(o["d"])) / o["t"]
+            e["n"] += 1
+        tab = defaultdict(list)
+        for (ec, per) in sorted(ecken):
+            e = ecken[(ec, per)]
+            w = W.get((ec, art))
+            if w is None or not e["alter"] or e["n"] < 3:
+                continue
+            a = sorted(e["alter"])[len(e["alter"]) // 2]
+            kb = sum(1 for g in BON_KLASSEN[art] if w >= g)
+            ka = sum(1 for g in ALTERS_KLASSEN if a >= g)
+            if 1 <= ka < len(ALTERS_KLASSEN):
+                tab[(kb, ka)].append((w, a, e))
+        info = rc_info.get(art, {})
+        zeilen = []
+        for (kb, ka) in sorted(tab):
+            v = tab[(kb, ka)]
+            if len(v) < 15:
+                continue
+            wm = sum(x[0] for x in v) / len(v)
+            am = sum(x[1] for x in v) / len(v)
+            s_erw = info["mittel_m"] + info["lambda_mittel"] * (wm - info["mittel_m"]) if info else wm
+            z = {"bonitaetsklasse_w": [BON_KLASSEN[art][kb - 1] if kb else None,
+                                       BON_KLASSEN[art][kb] if kb < len(BON_KLASSEN[art]) else None],
+                 "altersklasse": [ALTERS_KLASSEN[ka - 1], ALTERS_KLASSEN[ka]], "traktecken": len(v),
+                 "w_mittel_m": wm, "bonitaet_erwartet_m": s_erw, "alter_mittel": am,
+                 "g_mittel_m2_ha": sum(x[2]["G"] for x in v) / len(v),
+                 "bwi_beob_m2_ha_a": sum(x[2]["beob"] for x in v) / len(v)}
+            for m in modelle:
+                z[f"modell_{m}_m2_ha_a"] = sum(x[2][m] for x in v) / len(v)
+            for name, s in (("tafel_bei_w", wm), ("tafel_bei_erwarteter_bonitaet", s_erw)):
+                t = tafel_relativ(kz, TAFEL[art], s, am)
+                z[f"{name}_m2_ha_a"] = t[0] if t else None
+                if name == "tafel_bei_w":
+                    z["tafel_g_m2_ha"] = t[1] if t else None
+            zeilen.append(z)
+        erg[art] = zeilen
+    return erg
+
+
+def pruefe_hoehenzuwachs(daten, si, hoehe, si_mittel):
+    """Höhenzuwachs der in zwei Inventuren gemessenen Thüringer Bäume gegen die Höhenfortschreibung
+    des Kerns (Differenz der Höhenkurve zwischen altem BHD mit den Bestandeswerten am Anfang und neuem
+    BHD mit den Bestandeswerten am Ende, nie negativ)."""
+    erg = {}
+    for a_inv, b_inv in (("bwi2002", "bwi2012"), ("bwi2012", "bwi2022")):
+        if ("16", a_inv) not in daten or ("16", b_inv) not in daten:
+            continue
+        ea, ba = daten[("16", a_inv)]
+        eb, bb = daten[("16", b_inv)]
+        sa, sb = eckenstatistik(ba), eckenstatistik(bb)
+        for key in sorted(ba):
+            x = ba[key]
+            y = bb.get(key)
+            if (y is None or x["status"] not in LEBEND or y["status"] != "1" or x["h"] <= 1.3 or y["h"] <= 1.3
+                    or x["d"] < 7 or y["d"] < x["d"] or x["dh"] != y["dh"] or x["art"] not in hoehe):
+                continue
+            e = x["ecke"]
+            if e not in sa or e not in sb:
+                continue
+            t = jahre(ea[e], eb[e])
+            if t is None:
+                continue
+            h = hoehe[x["art"]]
+            bv = [h["b"][n] for n in h["variablen"]]
+            o0 = {"d": x["d"], "G": sa[e]["G"], "dq": sa[e]["dq"], "si": si.get((e, x["art"]))}
+            o1 = {"d": y["d"], "G": sb[e]["G"], "dq": sb[e]["dq"], "si": si.get((e, x["art"]))}
+            h0 = hoehe_vorhersage(bv, o0, h["form"], h["exponent_p"], h["bonitaet_bezug_m"])
+            h1 = hoehe_vorhersage(bv, o1, h["form"], h["exponent_p"], h["bonitaet_bezug_m"])
+            if h0 is None or h1 is None:
+                continue
+            z = erg.setdefault(x["art"], {"paare": []})
+            z["paare"].append((x["h"], (y["h"] - x["h"]) / t, max(0.0, h1 - h0) / t))
+    aus = {}
+    for art in ARTEN:
+        if art not in erg:
+            continue
+        p = erg[art]["paare"]
+        if len(p) < 30:
+            continue
+        klassen = []
+        for lo, hi in ((0, 15), (15, 22), (22, 28), (28, 60)):
+            sel = [v for v in p if lo <= v[0] < hi]
+            if len(sel) >= 10:
+                klassen.append({"hoehe_m": [lo, hi], "n": len(sel), "ih_beob_m_a": sum(v[1] for v in sel) / len(sel),
+                                "ih_kern_m_a": sum(v[2] for v in sel) / len(sel)})
+        aus[art] = {"n": len(p), "ih_beob_m_a": sum(v[1] for v in p) / len(p),
+                    "ih_kern_m_a": sum(v[2] for v in p) / len(p),
+                    "anteil_beob_negativ": sum(1 for v in p if v[1] < 0) / len(p), "nach_hoehe": klassen}
+    return aus
 
 
 # ---------------------------------------------------------------------------------------------
@@ -1369,7 +1726,15 @@ def pruefwerte(zuwachs, hoehe, mort, si_mittel):
             if f"art_{art}" in mort["b"]:
                 eta = mort["b"][f"art_{art}"] + sum(mort["b"][n] * x for n, x in
                                                      zip(MORT_VARIABLEN, [math.log(d), d / 10, bal_ / 10, G / 10]))
-                fall["p_tod"] = 1 - math.exp(-math.exp(eta) * mort["faktor_grundsterblichkeit"])
+                lam = math.exp(eta) * mort["faktor_grundsterblichkeit"]
+                zus = mort.get("zusatz_exploratorien")
+                if zus and zus["aktiv"]:
+                    z = {"konstante": 1.0, "bal_10": bal_ / 10, "g_10": G / 10, "ln_rel_d": math.log(d / dq),
+                         "bal_rel": bal_ / G, "ln_bhd": math.log(d),
+                         "art_laub": 1.0 if art in ("alh", "aln", "eiche") else 0.0,
+                         "art_nadel": 1.0 if art not in ("alh", "aln", "eiche", "buche") else 0.0}
+                    lam += math.exp(sum(zus["gamma"][n] * z[n] for n in zus["variablen"]))
+                fall["p_tod"] = 1 - math.exp(-lam)
             faelle.append(fall)
     return faelle
 
@@ -1379,7 +1744,12 @@ def main():
     ap.add_argument("ordner", help="Ordner mit den CSV-Dateien der BWI-Web-API")
     ap.add_argument("--aus", default=os.path.join(REPO, "simulation", "kern", "koeffizienten.json"))
     ap.add_argument("--datum", default=KALIBRIERDATUM)
+    ap.add_argument("--exploratorien", metavar="ORDNER", default=None,
+                    help="Ordner mit den Exploratorien-Datensätzen (ZIP oder entpackte CSV); erzeugt Stand 2 "
+                         "(Bonität aus mehreren Höhenmessbäumen mit Regressionskalibrierung, Sterbe- und "
+                         "Einwuchsauswertung der Exploratorien). Ohne das Argument entsteht Stand 1.")
     arg = ap.parse_args()
+    stand2 = arg.exploratorien is not None
 
     kz = lade_kennzahlen()
     daten = {}
@@ -1399,6 +1769,15 @@ def main():
 
     faecher = oberhoehenfaecher(kz)
     si = standortguete(ohne_ci, faecher)
+    si1 = si
+    if stand2:
+        mess, dmax = bonitaet_messungen(ohne_ci, faecher)
+        vk = bonitaet_varianzkomponenten(mess)
+        W, EV, M_baeume = standortguete_mehrbaum(mess, dmax, vk)
+        si_rk, rk_info = regressionskalibrierung(W, EV)
+        si = dict(si1)
+        si.update(si_rk)
+        print("Bonität Stand 2:", len(si_rk), "Traktecken-Arten kalibriert", file=sys.stderr)
     obs, ecken_info = perioden_daten(daten, si, laender)
     print("Beobachtungen:", len(obs), file=sys.stderr)
 
@@ -1476,6 +1855,66 @@ def main():
         if e.get("reihe") is not None:
             literatur[i]["reihe"] = e["reihe"]
 
+    expl = None
+    if stand2:
+        if HIER not in sys.path:
+            sys.path.insert(0, HIER)  # auch bei python3 -I (isoliert)
+        import exploratorien as ex
+        print("Exploratorien ...", file=sys.stderr)
+        expl = ex.auswerten(arg.exploratorien, mort)
+        st = expl["sterben"]
+        fw = st["formen"][st["wahl"]]
+        mort["zusatz_exploratorien"] = {
+            "aktiv": bool(st["uebernommen"]), "form_name": st["wahl"], "variablen": fw["variablen"],
+            "gamma": fw["gamma"], "randloesung": bool(fw.get("randloesung")),
+            "form": "lambda = lambda_BWI · faktor_grundsterblichkeit + exp(Summe gamma_i · z_i); z: konstante = 1, "
+                    "bal_10 = BAL/10, ln_rel_d = ln(BHD/Dq), g_10 = G/10, bal_rel = BAL/G, art_laub = 1 für "
+                    "übriges Laubholz (alh, aln, eiche); im Kern nur, wenn aktiv",
+            "regel": st["regel"],
+            "begruendung": "Zusätzliches Risiko über dem unveränderten BWI-Grundmodell, geschätzt mit dem BWI-Hazard "
+                           "als festem Summanden (keine Doppelzählung). Nicht aktiv: keine Form verbessert die "
+                           "Vorhersage außerhalb der Stichprobe gegenüber dem BWI-Modell allein."}
+        vp_ex = verjuengung_parameter(kz)
+        an = ex.ansamung_buchen_dauerwald(expl["einwuchs"], lambda L: verjuengung_durchlass(vp_ex, "buche", L, 9.0),
+                                          c_voll["buche"])
+        an["bedeutung"] = ("Ansamung (Pflanzen/ha/a) für buchendominierte Bestände (Standortoption "
+                           "ansamungQuelle = 'buchen_dauerwald'); Verhältnisschätzer an den Hainich-Flächen der "
+                           "Exploratorien (Einwuchs Buche über 7 cm, 1. -> 2. Inventur) mit demselben "
+                           "Gleichgewichtsfluss der Verjüngungsschicht wie im Kern; ersetzt dort den BWI-Wert "
+                           "ansamung_pflanzen_ha_a")
+        an["c_buche"] = c_voll["buche"]
+        vp["ansamung_buchen_dauerwald"] = an
+
+        formen = {a: zuwachs[a]["form"] for a in HAUPTARTEN}
+        info = ecken_merkmale(ohne_ci)
+        z_iv = bezirk_instrument(W, info)
+        si_iv = {}
+        for art in HAUPTARTEN:
+            k = [x for x in sorted(z_iv) if x[1] == art]
+            if len(k) < 30:
+                continue
+            mz = sum(z_iv[x] for x in k) / len(k)
+            mw = sum(W[x] for x in k) / len(k)
+            b1 = (sum((z_iv[x] - mz) * (W[x] - mw) for x in k) / sum((z_iv[x] - mz) ** 2 for x in k))
+            for x in k:
+                si_iv[x] = mw + b1 * (z_iv[x] - mz)
+        diagnose = standort_diagnose(obs, {"stand1_staerkster_baum": si1, "mehrbaum_W_naiv": W,
+                                           "mehrbaum_regressionskalibriert": si_rk,
+                                           "instrument_wuchsbezirk_zweistufig": si_iv}, info, formen)
+        print("Standortdiagnose fertig", file=sys.stderr)
+        obs1 = [dict(o, si=si1.get((o["ecke"], o["art"]))) for o in obs]
+        modelle = {}
+        for name, oo, quelle in (("stand1", obs1, si1), ("stand2", obs, si)):
+            modelle[name] = {}
+            for art in HAUPTARTEN:
+                beob = zuwachs_daten_art(oo, art)
+                v = [o["si"] for o in oo if o["art"] == art and o["si"] is not None and o["land"] == "16"]
+                sm = round(sum(v) / len(v), 1)
+                modelle[name][art] = (zuwachs_fit(beob, formen[art], sm, cluster=False), formen[art], sm, quelle)
+        bwi_tafel = bwi_gegen_tafel(obs, W, rk_info, modelle, kz)
+        hoehenzuwachs = pruefe_hoehenzuwachs(ohne_ci, si, hoehe, si_mittel)
+        print("Tafel- und Höhenvergleich fertig", file=sys.stderr)
+
     pruef = pruefwerte(zuwachs, hoehe, mort, si_mittel)
 
     aus = {
@@ -1520,6 +1959,8 @@ def main():
         "literatur": literatur,
         "pruefwerte": pruef,
     }
+    if stand2:
+        staerke_stand2(aus, expl, vk, rk_info, M_baeume, diagnose, bwi_tafel, hoehenzuwachs)
     text = json.dumps(rund(aus), ensure_ascii=False, indent=1) + "\n"
     os.makedirs(os.path.dirname(arg.aus), exist_ok=True)
     with open(arg.aus, "w", encoding="utf-8") as f:
@@ -1530,6 +1971,81 @@ def main():
 
 def mittelwert(v):
     return sum(v) / len(v)
+
+
+BWI_QUELLE = ("Bundeswaldinventur (BWI 2002, 2012, 2022, Kohlenstoffinventur 2017), Rohdaten der Web-API "
+              "des Thünen-Instituts; Thüringen, für Douglasie und Tanne mit Nachbarländern")
+BWI_LIZENZ = "CC BY-SA 4.0"
+EXPL_LIZENZ = "CC BY 4.0"
+EXPL_HINWEIS = ("Abgeleitet aus Daten der Biodiversitäts-Exploratorien (DFG-Schwerpunktprogramm 1374), "
+                "lizenziert CC BY 4.0. Die Datenvereinbarung der Exploratorien (Namensnennung, Zitat der "
+                "Datensätze, Dank) gilt auch für abgeleitete Daten wie die Koeffizienten in dieser Datei.")
+
+
+def staerke_stand2(aus, expl, vk, rk_info, m_baeume, diagnose, bwi_tafel, hoehenzuwachs):
+    """Ergänzungen von Stand 2: Datenquelle und Lizenz je Teilmodell, Exploratorien-Auswertung,
+    Standortdiagnose."""
+    zit = expl["zitate"]
+    zitate_text = "; ".join(z["zitat"] for z in zit.values())
+    aus["_lizenz"] = (aus["_lizenz"] + " Stand 2 enthält zusätzlich aus den Biodiversitäts-Exploratorien "
+                      "abgeleitete Werte (CC BY 4.0, Datensätze im Feld exploratorien.zitate); die Gesamtdatei "
+                      "bleibt wegen der BWI-Anteile CC BY-SA 4.0. " + EXPL_HINWEIS)
+    aus["_namensnennung"] = aus["_namensnennung"] + " Biodiversitäts-Exploratorien: " + zitate_text
+    aus["erzeugt"]["stand"] = 2
+    aus["erzeugt"]["hinweis"] = ("Zwei Läufe mit denselben Daten ergeben dieselbe Datei. Stand 2: BWI-Ordner und "
+                                 "--exploratorien; ohne das Argument entsteht Stand 1.")
+    bwi = {"datenquelle": BWI_QUELLE, "lizenz": BWI_LIZENZ}
+    for teil in ("standort", "zuwachs", "hoehe", "mortalitaet", "einwuchs"):
+        aus[teil].update(bwi)
+    aus["verjuengung"]["datenquelle"] = ("Literaturkennzahlen der Wissensbasis (Kennungen je Wert); Ansamung "
+                                         "ansamung_pflanzen_ha_a an den BWI-Einwuchs, ansamung_buchen_dauerwald an "
+                                         "den Exploratorien-Einwuchs kalibriert")
+    aus["verjuengung"]["lizenz"] = "BWI-Anteil CC BY-SA 4.0; ansamung_buchen_dauerwald CC BY 4.0 (Exploratorien)"
+    aus["verjuengung"]["ansamung_buchen_dauerwald"].update(
+        {"datenquelle": "Biodiversitäts-Exploratorien, Hainich-Dün, Datensätze 31718, 21426, 22846",
+         "lizenz": EXPL_LIZENZ, "hinweis_lizenz": EXPL_HINWEIS})
+    aus["mortalitaet"]["zusatz_exploratorien"].update(
+        {"datenquelle": "Biodiversitäts-Exploratorien, Hainich-Dün, Datensätze 31718, 21426, 22846, 23368",
+         "lizenz": EXPL_LIZENZ, "hinweis_lizenz": EXPL_HINWEIS})
+    aus["volumen"].update({"datenquelle": "NW-FVA-Ertragstafeln 2024 (Kennzahlen et-*)", "lizenz": "CC BY 4.0"})
+    aus["standort"]["bonitaet_herleitung"] = (
+        "Stand 2: H100 (m) je Höhenmessbaum aus Höhe und Alter über den Oberhöhenfächer; Bonität W des Traktecks "
+        "= Mittel über alle Höhenmessbäume der Oberschicht (BHD >= 0,8 · größter gemessener BHD der Art in der "
+        "Inventur) und alle Inventuren; danach Regressionskalibrierung E[S|W] = mu + lambda·(W - mu) mit "
+        "eckenspezifischem lambda aus den Varianzkomponenten (Felder bonitaet_*). Arten ohne Varianzkomponenten "
+        "wie Stand 1 (stärkster Baum). Arten ohne eigene Tafel nutzen die Tafel im Feld arten.*.tafel "
+        "(Spielannahme).")
+    aus["standort"]["bonitaet_varianzkomponenten"] = vk
+    aus["standort"]["bonitaet_regressionskalibrierung"] = rk_info
+    aus["standort"]["bonitaet_messbaeume_je_traktecke"] = {
+        a: quantile([m for (e, x), m in m_baeume.items() if x == a]) for a in HAUPTARTEN}
+    aus["standort"]["bonitaet_grenzen"] = (
+        "Das Baumalter wird in der BWI je Bestandesschicht vergeben (an den meisten Traktecken ein Alter je Art und "
+        "Inventur, zwischen den Inventuren fortgeschrieben). Sein Fehler ist allen Messbäumen gemeinsam und in den "
+        "Wiederholungen nicht sichtbar: lambda ist eine Obergrenze, die Korrektur eine Untergrenze.")
+    aus["standort"]["diagnose_zuwachs"] = diagnose
+    aus["standort"]["bwi_gegen_tafel_thueringen"] = {
+        "beschreibung": "Grundflächenzuwachs der überlebenden Bäume der Art (m²/ha/a, durch den Grundflächenanteil "
+                        "der Art geteilt) an Thüringer Traktecken mit Art >= 70 % der Grundfläche und G >= 12 m²/ha, "
+                        "je Klasse der gemessenen Bonität W und des Alters (Median der Art am Trakteck); Modell "
+                        "Stand 1 und Stand 2 für dieselben Bäume; Tafelwert brutto (mit ausscheidenden Bäumen) bei "
+                        "W und bei E[S|W]. Mindestens 15 Traktecken je Zelle.",
+        "arten": bwi_tafel}
+    aus["hoehe"]["pruefung_hoehenzuwachs_wiederholungsmessung"] = {
+        "beschreibung": "Thüringer Bäume mit gemessener Höhe in zwei Inventuren (2002/2012, 2012/2022): beobachteter "
+                        "Höhenzuwachs gegen die Fortschreibung im Kern (Kurvendifferenz, nie negativ), m/a",
+        "arten": hoehenzuwachs}
+    e = dict(expl)
+    e["einwuchs"] = {k: v for k, v in expl["einwuchs"].items() if k != "zeilen_modell"}
+    e["lizenz"] = EXPL_LIZENZ
+    e["hinweis_lizenz"] = EXPL_HINWEIS
+    e["dank"] = ("This work is based on data obtained within the DFG Priority Program 1374 ‘Biodiversity "
+                 "Exploratories’. We thank the staff of the three Exploratories, the BE central office and the "
+                 "BExIS team for their work in maintaining the plot and project infrastructure, and Markus "
+                 "Fischer, the late Elisabeth Kalko, Eduard Linsenmair, Dominik Hessenmöller, Jens Nieschulze, "
+                 "Daniel Prati, Ingo Schöning, François Buscot, Ernst-Detlef Schulze and Wolfgang W. Weisser for "
+                 "their role in setting up the Biodiversity Exploratories project.")
+    aus["exploratorien"] = e
 
 
 if __name__ == "__main__":

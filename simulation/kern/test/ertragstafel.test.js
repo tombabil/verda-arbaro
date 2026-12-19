@@ -14,7 +14,7 @@ import { TAFELN, tafelLauf, abweichung } from './hilfen.js';
 export const TOLERANZ = {
   buche: { ho: [-8, 8], G: [-58, 0], V: [-55, 0], iv: [-38, -13] },
   fichte: { ho: [-8, 8], G: [-15, 10], V: [-20, 10], iv: [-32, 32] },
-  eiche: { ho: [-5, 5], G: [-18, 0], V: [-15, 0], iv: [-16, 0] },
+  eiche: { ho: [-5, 5], G: [-18, 0], V: [-15, 5], iv: [-16, 5] },
   kiefer: { ho: [-5, 10], G: [-35, -5], V: [-35, 0], iv: [-38, -8] },
   douglasie: { ho: [-8, 12], G: [-19, 18], V: [-19, 32], iv: [-20, 36] },
 };

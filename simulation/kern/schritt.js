@@ -105,7 +105,7 @@ export function schritt(bestand, jahr, zufall) {
   const kon3 = konkurrenz(bestand.baeume);
   const licht = bodenlicht(kon3);
   const anteile = ansamungsanteile(kon3.anteile, st.ansamungHintergrund);
-  const ansamung = st.ansamung != null ? st.ansamung : K.verjuengung.ansamung_pflanzen_ha_a;
+  const ansamung = ansamungsrate(st);
   const fluss = verjuengungsJahr(bestand.verjuengung, licht, anteile, ansamung);
   const einwuchs = [];
   const L = seitenlaenge(bestand);
@@ -134,6 +134,18 @@ export function schritt(bestand, jahr, zufall) {
   return { tote, einwuchs, zuwachsV, zuwachsG, licht };
 }
 
+/**
+ * Ansamung (Pflanzen/ha/a): fester Wert standort.ansamung; sonst bei standort.ansamungQuelle =
+ * 'buchen_dauerwald' der an den Exploratorien kalibrierte Wert für buchendominierte Bestände
+ * (falls in koeffizienten.json vorhanden); sonst der BWI-Wert.
+ */
+export function ansamungsrate(st) {
+  if (st.ansamung != null) return st.ansamung;
+  const bd = K.verjuengung.ansamung_buchen_dauerwald;
+  if (st.ansamungQuelle === 'buchen_dauerwald' && bd) return bd.ansamung_pflanzen_ha_a;
+  return K.verjuengung.ansamung_pflanzen_ha_a;
+}
+
 /** Mehrere Jahre hintereinander; gibt die Schrittergebnisse zurück. */
 export function simuliere(bestand, jahre, zufall) {
   const erg = [];
@@ -148,7 +160,7 @@ export function simuliere(bestand, jahre, zufall) {
 export function verjuengungInsGleichgewicht(bestand) {
   const kon = konkurrenz(bestand.baeume);
   const st = bestand.standort;
-  const ansamung = st.ansamung != null ? st.ansamung : K.verjuengung.ansamung_pflanzen_ha_a;
+  const ansamung = ansamungsrate(st);
   verjuengungGleichgewicht(bestand.verjuengung, bodenlicht(kon), ansamungsanteile(kon.anteile, st.ansamungHintergrund), ansamung);
   return bestand;
 }

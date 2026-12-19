@@ -33,8 +33,10 @@ Beide Skripte brauchen nur die Python-Standardbibliothek (ab Python 3.8).
 ## Koeffizienten des Simulationskerns
 
 ```
-python3 kalibriere_kern.py DATENORDNER [--aus DATEI] [--datum JJJJ-MM-TT]
+python3 kalibriere_kern.py DATENORDNER [--exploratorien ORDNER] [--aus DATEI] [--datum JJJJ-MM-TT]
 ```
+
+Ohne `--exploratorien` entsteht Stand 1 (byte-gleich mit dem früheren Stand). Mit dem Argument entsteht Stand 2, die Datei im Repository: Bonität aus mehreren Höhenmessbäumen mit Regressionskalibrierung, Sterbe- und Einwuchsauswertung der Biodiversitäts-Exploratorien, Diagnosen. `ORDNER` enthält die BExIS-Datensätze 31718, 21426, 31487, 22846, 23368 und 32375, entweder als heruntergeladene ZIP-Dateien oder entpackt (`BExIS_<Kennung>_*_data.csv` und `_metadata.txt`, auch in Unterordnern). Das Skript liest sie nur. Die Datensätze stehen unter CC BY 4.0; ihre Datenvereinbarung (Zitat der Datensätze, Dank) gilt auch für die abgeleiteten Werte. Bezug und Bedingungen: `quellen/schall-2025-exploratorien-waldinventuren.md`. Ein Lauf mit Stand 2 dauert etwa sechs Minuten.
 
 Erzeugt `simulation/kern/koeffizienten.json` (oder `--aus`). Erwartet im Datenordner die Dateien von `lade_bwi_api.py` für Thüringen (`16`: bwi2002, bwi2012, ci2017, bwi2022). Liegen dort auch die Nachbarländer 3, 6, 9, 14 und 15 mit allen drei Bundeswaldinventuren, nutzt das Skript sie für Douglasie und Tanne, die in Thüringen zu selten sind; alle anderen Arten bleiben bei Thüringen. Die Wissensbasis (`wissen/zahlen/*.json`) liest das Skript aus dem Repository.
 
@@ -52,6 +54,7 @@ Was das Skript schätzt (Einzelheiten in `simulation/kern/README.md` und `simula
 4. Grundsterblichkeit 2012–2022 (Absterben getrennt von Nutzung) mit dem Faktor, der die Kalamitätsjahre 2018–2022 über die Kohlenstoffinventur 2017 herausrechnet.
 5. Einwuchs je Traktecke und Jahr in Abhängigkeit von Grundfläche und Licht, Artenmischung des Einwuchses, Ansamung der Verjüngungsschicht.
 6. Derbholzformzahl aus den Ertragstafeln.
+7. Nur Stand 2 (`exploratorien.py`): Verknüpfung der Einzelbäume über die Inventuren, Prüfung gegen die Flächenwerte, zusätzliches Konkurrenzsterben über dem BWI-Modell, Einwuchs je Fläche, Ansamung für buchendominierte Bestände, Vergleich BAL gegen Hegyi-Index; dazu im Hauptskript Varianzkomponenten der Bonität, Standortdiagnose (Instrument Wuchsbezirk, Alter, Neigung), BWI-Zuwachs gegen Tafel je Bonitäts- und Altersklasse und Höhenzuwachs der wiederholt gemessenen Bäume.
 
 Zwei Läufe mit denselben Daten ergeben eine byte-gleiche Datei. Ein Lauf dauert einige Minuten.
 
@@ -59,4 +62,4 @@ Grenzen zusätzlich zu den oben genannten:
 
 - Die Standardfehler des Skripts `kalibriere_kern.py` sind robust nach Trakten; die Hinweise oben zur Unabhängigkeit gelten nur für `bwi_zuwachs.py`.
 - Die Lookup-Tabelle der Schicksalskennziffern liegt nicht vor. Das Skript nutzt 0/1 (lebend), 2/3/12 (genutzt) und 4/5 (abgestorben); andere Kennziffern bleiben außen vor.
-- Die Datei steht unter CC BY-SA 4.0 (abgeleitet aus den BWI-Rohdaten) mit Nennung des Thünen-Instituts.
+- Die Datei steht unter CC BY-SA 4.0 (abgeleitet aus den BWI-Rohdaten) mit Nennung des Thünen-Instituts. Die Exploratorien-Teile (Stand 2) stehen für sich unter CC BY 4.0, mit Zitat der Datensätze und dem vorgegebenen Dank (`simulation/kern/README.md`).

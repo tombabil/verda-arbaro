@@ -118,7 +118,7 @@ export function plenterStart({ flaeche = 4, startwert = 7, zieldurchmesser = 65,
   const zufall = S.erzeugeZufall(startwert);
   const b = S.ausVerteilung({
     flaeche, zufall, klassen: S.plenterKlassen(a, zieldurchmesser, 'buche'),
-    standort: { ansamungHintergrund: { buche: 1 }, ...standort },
+    standort: { ansamungHintergrund: { buche: 1 }, ansamungQuelle: 'buchen_dauerwald', ...standort },
   });
   S.verjuengungInsGleichgewicht(b);
   return { b, zufall };
@@ -187,7 +187,7 @@ export function keulaStart({ startwert = 11 } = {}) {
   }
   const zufall = S.erzeugeZufall(startwert);
   const b = S.ausVerteilung({
-    flaeche: 4, zufall, klassen: S.plenterKlassen(best.a, best.zd, 'buche'), standort: { ansamungHintergrund: { buche: 1 } },
+    flaeche: 4, zufall, klassen: S.plenterKlassen(best.a, best.zd, 'buche'), standort: { ansamungHintergrund: { buche: 1 }, ansamungQuelle: 'buchen_dauerwald' },
   });
   S.verjuengungInsGleichgewicht(b);
   return { b, zufall, rekonstruktion: best };

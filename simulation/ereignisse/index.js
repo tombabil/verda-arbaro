@@ -1,0 +1,16 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+// Copyright (C) 2026 Tom Bombadil
+//
+// Schadereignisse für Verda Arbaro: öffentliche Schnittstelle. Beschreibung in README.md.
+// Das Modul ist frei von Abhängigkeiten, läuft in Node und im Browser und verändert keinen Bestand:
+// Es liefert je Jahr und Bestand eine Abgangsliste mit Ursache, die der Kern anwendet.
+
+export { regionStart, regionJahr, regionAusGeschichte, bestandJahr, ereignisseJahr, dokumentierteStuerme } from './jahr.js';
+export { witterungHistorisch, erzeugeWitterung, normalisiereWitterung, hti, generationen, temperaturOffset, BEZUG, REIHE_JAHRE } from './klima.js';
+export { SCHWIERIGKEITSGRADE, schwierigkeit } from './schwierigkeit.js';
+export { zuwachsfaktor, duerreRate } from './duerre.js';
+export { brandRaten } from './brand.js';
+export { spaetfrost, escheRate } from './weitere.js';
+export { KENNZAHLEN, ANNAHMEN, KALIBRIERUNG } from './kennzahlen.js';
+
+export const URSACHEN = ['sturm', 'schneebruch', 'borkenkaefer', 'duerre', 'waldbrand', 'eschentriebsterben'];

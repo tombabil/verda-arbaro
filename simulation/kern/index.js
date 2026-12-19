@@ -9,7 +9,7 @@ export { erzeugeBestand, pflanzeBaum, kenngroessen, oberhoehe, durchmesservertei
 export {
   konkurrenz, grundflaechenzuwachs, hoehenkurve, sterbewahrscheinlichkeit, volumen, formzahl, bodenlicht, kreisflaeche,
 } from './modell.js';
-export { schritt, simuliere, verjuengungInsGleichgewicht } from './schritt.js';
+export { schritt, simuliere, verjuengungInsGleichgewicht, ansamungsrate } from './schritt.js';
 export {
   zielstaerkennutzung, hochdurchforstung, niederdurchforstung, plenterhieb, kahlhieb, waehleZBaeume, entnahmeSumme,
 } from './eingriffe.js';
