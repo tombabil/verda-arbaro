@@ -1,0 +1,1093 @@
+[
+  {
+    "id": "wbvth-misch-nebenbaumarten-min",
+    "groesse": "Mindestanteil Misch- und Nebenbaumarten im Bestand",
+    "wert": 20,
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "S. 6; S. 12, 18, 21 (Schranken)",
+    "status": "belegt",
+    "anmerkung": "Unterschreitung gilt als Mangel. Gleicher Wert für Fichte nach Arenhövel: klima-schaeden.json#mischungsanteil-min-fichte-th"
+  },
+  {
+    "id": "wbvth-hauptbaumart-max",
+    "groesse": "Höchster Standflächenanteil der Hauptbaumart",
+    "wert": 80,
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "S. 11; Anlage 5 S. 28",
+    "status": "belegt",
+    "anmerkung": "Bestände mit mehr als 80 % gelten als Reinbestände (nur zur Zustandsbeschreibung). Zielanteile nach BZT-Katalog siehe thueringen-zahlen-alltag.json#th-bzt-anteil-hauptbaumart"
+  },
+  {
+    "id": "wbvth-zbaum-nadelholz",
+    "groesse": "Z-Bäume (Auslesebäume) je ha, Nadelholz",
+    "spanne": [
+      60,
+      100
+    ],
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "S. 8",
+    "status": "belegt",
+    "anmerkung": "Obergrenze darf nicht überschritten werden; im Stangenholz keine Z-Baum-Gruppen"
+  },
+  {
+    "id": "wbvth-zbaum-laubholz",
+    "groesse": "Z-Bäume (Auslesebäume) je ha, Laubholz",
+    "spanne": [
+      40,
+      80
+    ],
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "S. 8",
+    "status": "belegt",
+    "anmerkung": "Obergrenze darf nicht überschritten werden"
+  },
+  {
+    "id": "wbvth-zbaum-beginn-laubholz-astfrei",
+    "groesse": "Astfreie Schaftlänge bei Beginn der Z-Baum-Auswahl im Laubholz",
+    "spanne": [
+      6,
+      10
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "S. 8",
+    "status": "belegt",
+    "anmerkung": "entspricht nach DO 1/4 bis 1/3 der Endhöhe; im Nadelholz Beginn ab Derbholzgrenze"
+  },
+  {
+    "id": "wbvth-kronenprozent-fi-ta-dgl-min",
+    "groesse": "Mindest-Kronenprozent von Z-Bäumen Fichte, Tanne, Douglasie",
+    "wert": 50,
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "S. 8",
+    "status": "belegt",
+    "anmerkung": "Hessen nennt für Fichte 40 % (waldbau.json#waldbau-fichte-kronenprozent-min-he)"
+  },
+  {
+    "id": "wbvth-kronenprozent-ki-lae-min",
+    "groesse": "Mindest-Kronenprozent von Z-Bäumen Kiefer, Lärche",
+    "wert": 35,
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "S. 8",
+    "status": "belegt"
+  },
+  {
+    "id": "wbvth-wuchsklasse-jungwuchs-hoehe-max",
+    "groesse": "Obergrenze Wuchsklasse 2a Jungwuchs (Höhe)",
+    "wert": 2,
+    "einheit": "m",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "S. 9",
+    "status": "belegt",
+    "anmerkung": "2b Dickung: ab 2 m bis Derbholzgrenze"
+  },
+  {
+    "id": "wbvth-wuchsklasse-3a-bhd",
+    "groesse": "BHD-Spanne Wuchsklasse 3a Stangenholz",
+    "spanne": [
+      7.0,
+      14.9
+    ],
+    "einheit": "cm",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "S. 9",
+    "status": "belegt"
+  },
+  {
+    "id": "wbvth-wuchsklasse-3b-bhd",
+    "groesse": "BHD-Spanne Wuchsklasse 3b schwaches Baumholz",
+    "spanne": [
+      15.0,
+      34.9
+    ],
+    "einheit": "cm",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "S. 9",
+    "status": "belegt"
+  },
+  {
+    "id": "wbvth-wuchsklasse-3c-bhd",
+    "groesse": "BHD-Spanne Wuchsklasse 3c mittleres Baumholz",
+    "spanne": [
+      35.0,
+      49.9
+    ],
+    "einheit": "cm",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "S. 9",
+    "status": "belegt",
+    "anmerkung": "Zielstärkennutzung nach Anlage 3 ab 3c zulässig (S. 26)"
+  },
+  {
+    "id": "wbvth-wuchsklasse-3d-bhd-min",
+    "groesse": "Untergrenze BHD Wuchsklasse 3d starkes Baumholz",
+    "wert": 50.0,
+    "einheit": "cm",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "S. 9",
+    "status": "belegt"
+  },
+  {
+    "id": "wbvth-bestand-mindestflaeche",
+    "groesse": "Mindestgröße eines Bestands",
+    "wert": 0.3,
+    "einheit": "ha",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 4 S. 27",
+    "status": "belegt",
+    "anmerkung": "geschützte Biotope ab 0,05 ha"
+  },
+  {
+    "id": "wbvth-schicht-unterstand-hoehe-max",
+    "groesse": "Unterstand: Höhe höchstens Anteil der Oberstandshöhe",
+    "wert": 33,
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 4 S. 27",
+    "status": "belegt",
+    "anmerkung": "als 1/3 angegeben; Zwischenstand 1/3 bis 2/3; zweischichtig, wenn eine weitere Schicht mindestens 50 % der Fläche überschirmt"
+  },
+  {
+    "id": "wbvth-wiederbewaldung-frist",
+    "groesse": "Frist zur Wiederbewaldung von Blößen im Staatswald (Regelfall)",
+    "wert": 3,
+    "einheit": "Jahre",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "S. 11",
+    "status": "belegt",
+    "anmerkung": "interne Vorgabe; gesetzliche Frist nach § 23 ThürWaldG 6 Jahre (siehe kauf.json#kauf-wiederaufforstungsfrist-th). Im 1. Jahr nach Kalamität keine Nadelholzpflanzung"
+  },
+  {
+    "id": "wbvth-zaun-flaeche",
+    "groesse": "Größe von Zäunen gegen Wild",
+    "spanne": [
+      0.5,
+      2
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "S. 11",
+    "status": "belegt",
+    "anmerkung": "nur auf gefährdeten Flächen"
+  },
+  {
+    "id": "wbvth-pflanzabstand-abfuhrweg-min",
+    "groesse": "Mindestabstand von Pflanzungen zu Abfuhrwegen",
+    "wert": 5,
+    "einheit": "m",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "S. 12",
+    "status": "belegt"
+  },
+  {
+    "id": "wbvth-pflegepfad-breite",
+    "groesse": "Breite von Pflegepfaden im Jungwald",
+    "spanne": [
+      1.0,
+      1.5
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "S. 13; Anlage 7 Nr. 6",
+    "status": "belegt"
+  },
+  {
+    "id": "wbvth-arbeitsfeld-breite",
+    "groesse": "Breite der Arbeitsfelder zwischen Erschließungslinien im Jungwald",
+    "wert": 20,
+    "einheit": "m",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "S. 13",
+    "status": "belegt",
+    "anmerkung": "oder ein Vielfaches davon"
+  },
+  {
+    "id": "wbvth-fichten-nv-hoechststammzahl",
+    "groesse": "Höchststammzahl Fichte nach schematischer Reduktion dichter Naturverjüngung ohne Schirm",
+    "wert": 1800,
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "S. 13; Anlage 7 Nr. 2",
+    "status": "belegt",
+    "anmerkung": "Dublette; zuzüglich Mischbaumarten. Maßgebliche Kennzahl: waldbau.json#waldbau-fichten-nv-hoechststammzahl-th (Arenhövel 2017), hier am DO-Text bestätigt",
+    "verweis": "waldbau.json#waldbau-fichten-nv-hoechststammzahl-th"
+  },
+  {
+    "id": "wbvth-fichten-nv-hd-max",
+    "groesse": "Zielwert h/d-Verhältnis nach Pflege dichter Fichten-Naturverjüngung",
+    "wert": 80,
+    "einheit": "Verhältnis (Höhe in m zu BHD in m)",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 7 Nr. 2, 4",
+    "status": "belegt",
+    "anmerkung": "unter 80; Kronenanteil über 50 %; h/d-Steuerung nur bis etwa Alter 20 wirksam"
+  },
+  {
+    "id": "wbvth-turnus-geschaedigt",
+    "groesse": "Eingriffe je Jahrzehnt in geschädigten, instabilen Beständen",
+    "spanne": [
+      2,
+      3
+    ],
+    "einheit": "Eingriffe/10 Jahre",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "S. 17",
+    "status": "belegt"
+  },
+  {
+    "id": "wbvth-voranbau-gruppe-max",
+    "groesse": "Höchstgröße baumartenreiner Voranbau-Gruppen",
+    "wert": 0.1,
+    "einheit": "ha",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 3",
+    "status": "belegt",
+    "anmerkung": "vollflächiger Voranbau gilt als Mangel (S. 16, 17)"
+  },
+  {
+    "id": "wbvth-pflanz-fichte",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Fichte, Normalverband",
+    "wert": 2500,
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-pflanz-fichte-steilhang",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Fichte, Steilhang",
+    "wert": 1600,
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-pflanz-kiefer-huegelland",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Kiefer, Hügellandkiefer",
+    "wert": 8000,
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-pflanz-hoehenkiefer",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Höhenkiefer",
+    "wert": 5000,
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-pflanz-laerche-douglasie",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Europäische Lärche, Douglasie, Normalverband",
+    "spanne": [
+      1500,
+      2000
+    ],
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-pflanz-douglasie-voranbau",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Douglasie, Voranbau",
+    "spanne": [
+      1000,
+      2000
+    ],
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-pflanz-tanne",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Weißtanne und sonstige Tannen, mit Seitenschutz",
+    "wert": 2000,
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-pflanz-tanne-voranbau",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Tanne, Voranbau trupp- bis horstweise",
+    "spanne": [
+      1000,
+      1500
+    ],
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-pflanz-eiche",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Trauben- und Stieleiche, Normalverband",
+    "wert": 8000,
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-pflanz-eiche-voranbau",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Eiche, Voranbau",
+    "wert": 6000,
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-pflanz-eiche-trupp",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Eiche, Trupppflanzung (60–100 Trupps/ha)",
+    "spanne": [
+      2100,
+      3500
+    ],
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-pflanz-roteiche",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Roteiche",
+    "wert": 4000,
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-pflanz-buche-voranbau",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Buche, Voranbau unter langfristig stabilem Schirm",
+    "spanne": [
+      7000,
+      8000
+    ],
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-pflanz-buche-beimischung",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Buche, Voranbau als ökologische Beimischung",
+    "spanne": [
+      1000,
+      2000
+    ],
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-pflanz-edellaubholz",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Ahorn, Ulmen (Esche), Normalverband",
+    "wert": 2700,
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-pflanz-edellaubholz-voranbau",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Ahorn, Ulmen (Esche), Voranbau",
+    "wert": 1500,
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-pflanz-kirsche",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Kirsche",
+    "wert": 2700,
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-pflanz-linde",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Winterlinde, gruppenweise",
+    "wert": 6700,
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-pflanz-roterle",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Roterle",
+    "wert": 2500,
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-pflanz-unterbau",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Unterbau Hainbuche, Linde, (Buche), flächig",
+    "wert": 1000,
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-pflanz-umfuetterung-zbaum",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Unterbau als Z-Baum-Umfütterung (3 Bäume je Z-Baum)",
+    "spanne": [
+      120,
+      240
+    ],
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-pflanz-umfuetterung-trupp",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Umfütterung von Trupppflanzungen",
+    "spanne": [
+      600,
+      1200
+    ],
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-pflanz-vorwald",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Vorwald (Lärche, Erle, Birke, Eberesche, Aspe, Kirsche)",
+    "wert": 400,
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-pflanz-ergaenzung-nv",
+    "groesse": "Pflanzenzahl DO Waldbau Anlage 8: Ergänzung von Naturverjüngung (Douglasie, Tanne, Edellaubholz, Kirsche)",
+    "spanne": [
+      100,
+      400
+    ],
+    "einheit": "Stück/ha Bestandesfläche",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
+    "quelle": "thueringenforst-2015-dienstordnung-waldbau",
+    "fundstelle": "Anlage 8 S. 2",
+    "status": "belegt",
+    "anmerkung": "Verbände und Vergleich mit Förderrichtlinien 2021/2025 in verfahren/pflanzung-und-saat.md; Zahlen um Feinerschließung und Ränder zu kürzen (Fußnote 1)"
+  },
+  {
+    "id": "wbvth-frl2021-eiche-trupp",
+    "groesse": "Pflanzenzahl Eichen-Trupppflanzung nach Förderrichtlinie 2021",
+    "wert": 2100,
+    "einheit": "Stück/ha Arbeitsfläche",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen, geförderte Pflanzungen 2021–2023 (Richtlinie außer Kraft)",
+    "quelle": "tmil-2021-frl-forst",
+    "fundstelle": "Anlage 3, PDF-S. 39",
+    "status": "belegt",
+    "anmerkung": "DO Anlage 8: 2.100–3.500"
+  },
+  {
+    "id": "wbvth-frl2021-hainbuche",
+    "groesse": "Pflanzenzahl Hainbuche nach Förderrichtlinie 2021",
+    "wert": 4000,
+    "einheit": "Stück/ha Arbeitsfläche",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen, geförderte Pflanzungen 2021–2023 (Richtlinie außer Kraft)",
+    "quelle": "tmil-2021-frl-forst",
+    "fundstelle": "Anlage 3, PDF-S. 39",
+    "status": "belegt",
+    "anmerkung": "in DO Anlage 8 nicht genannt; Verband 2,5 × 1,0 m"
+  },
+  {
+    "id": "wbvth-frl2021-weymouths-schwarzkiefer",
+    "groesse": "Pflanzenzahl Weymouths- und Schwarzkiefer nach Förderrichtlinie 2021",
+    "wert": 4000,
+    "einheit": "Stück/ha Arbeitsfläche",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen, geförderte Pflanzungen 2021–2023 (Richtlinie außer Kraft)",
+    "quelle": "tmil-2021-frl-forst",
+    "fundstelle": "Anlage 3, PDF-S. 39",
+    "status": "belegt",
+    "anmerkung": "in DO Anlage 8 nicht genannt"
+  },
+  {
+    "id": "wbvth-frl2021-nv-bzt-anteil-min",
+    "groesse": "Mindestanteil BZT-Baumarten für förderfähige Naturverjüngung",
+    "wert": 70,
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen, geförderte Pflanzungen 2021–2023 (Richtlinie außer Kraft)",
+    "quelle": "tmil-2021-frl-forst",
+    "fundstelle": "Nr. IV.8, PDF-S. 24",
+    "status": "belegt"
+  },
+  {
+    "id": "wbvth-frl2025-fichte",
+    "groesse": "Rahmenpflanzverband Förderrichtlinie 2025: Fichte, Standard-/Normalverband",
+    "spanne": [
+      2500,
+      3500
+    ],
+    "einheit": "Stück/ha Arbeitsfläche",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, geförderte Pflanzungen ab 2025",
+    "quelle": "tmuenf-2025-frl-forst",
+    "fundstelle": "Anlage 3, PDF-S. 37–38",
+    "status": "belegt"
+  },
+  {
+    "id": "wbvth-frl2025-eiche",
+    "groesse": "Rahmenpflanzverband Förderrichtlinie 2025: Trauben-/Stieleiche, Freifläche",
+    "spanne": [
+      6000,
+      10000
+    ],
+    "einheit": "Stück/ha Arbeitsfläche",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, geförderte Pflanzungen ab 2025",
+    "quelle": "tmuenf-2025-frl-forst",
+    "fundstelle": "Anlage 3, PDF-S. 37–38",
+    "status": "belegt"
+  },
+  {
+    "id": "wbvth-frl2025-eiche-voranbau",
+    "groesse": "Rahmenpflanzverband Förderrichtlinie 2025: Trauben-/Stieleiche, Voranbau",
+    "spanne": [
+      4000,
+      6000
+    ],
+    "einheit": "Stück/ha Arbeitsfläche",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, geförderte Pflanzungen ab 2025",
+    "quelle": "tmuenf-2025-frl-forst",
+    "fundstelle": "Anlage 3, PDF-S. 37–38",
+    "status": "belegt"
+  },
+  {
+    "id": "wbvth-frl2025-eiche-trupp",
+    "groesse": "Rahmenpflanzverband Förderrichtlinie 2025: Trauben-/Stieleiche, Trupppflanzung",
+    "spanne": [
+      1260,
+      2100
+    ],
+    "einheit": "Stück/ha Arbeitsfläche",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, geförderte Pflanzungen ab 2025",
+    "quelle": "tmuenf-2025-frl-forst",
+    "fundstelle": "Anlage 3, PDF-S. 37–38",
+    "status": "belegt"
+  },
+  {
+    "id": "wbvth-frl2025-buche-voranbau",
+    "groesse": "Rahmenpflanzverband Förderrichtlinie 2025: Buche, Voranbau unter stabilem Schirm",
+    "spanne": [
+      6000,
+      8000
+    ],
+    "einheit": "Stück/ha Arbeitsfläche",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, geförderte Pflanzungen ab 2025",
+    "quelle": "tmuenf-2025-frl-forst",
+    "fundstelle": "Anlage 3, PDF-S. 37–38",
+    "status": "belegt"
+  },
+  {
+    "id": "wbvth-frl2025-kiefer-huegelland",
+    "groesse": "Rahmenpflanzverband Förderrichtlinie 2025: Kiefer, Hügellandkiefer",
+    "spanne": [
+      7000,
+      10000
+    ],
+    "einheit": "Stück/ha Arbeitsfläche",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, geförderte Pflanzungen ab 2025",
+    "quelle": "tmuenf-2025-frl-forst",
+    "fundstelle": "Anlage 3, PDF-S. 37–38",
+    "status": "belegt"
+  },
+  {
+    "id": "wbvth-frl2025-linde",
+    "groesse": "Rahmenpflanzverband Förderrichtlinie 2025: Linde",
+    "spanne": [
+      3500,
+      4500
+    ],
+    "einheit": "Stück/ha Arbeitsfläche",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, geförderte Pflanzungen ab 2025",
+    "quelle": "tmuenf-2025-frl-forst",
+    "fundstelle": "Anlage 3, PDF-S. 37–38",
+    "status": "belegt"
+  },
+  {
+    "id": "wbvth-frl2025-dgl-lae-tanne",
+    "groesse": "Rahmenpflanzverband Förderrichtlinie 2025: Douglasie, Lärche, Tannen, Normalverband",
+    "spanne": [
+      1500,
+      2500
+    ],
+    "einheit": "Stück/ha Arbeitsfläche",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, geförderte Pflanzungen ab 2025",
+    "quelle": "tmuenf-2025-frl-forst",
+    "fundstelle": "Anlage 3, PDF-S. 37–38",
+    "status": "belegt"
+  },
+  {
+    "id": "wbvth-frl2025-dgl-lae-tanne-voranbau",
+    "groesse": "Rahmenpflanzverband Förderrichtlinie 2025: Douglasie, Lärche, Tannen, Voranbau",
+    "spanne": [
+      1000,
+      1500
+    ],
+    "einheit": "Stück/ha Arbeitsfläche",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, geförderte Pflanzungen ab 2025",
+    "quelle": "tmuenf-2025-frl-forst",
+    "fundstelle": "Anlage 3, PDF-S. 37–38",
+    "status": "belegt"
+  },
+  {
+    "id": "wbvth-frl2025-edellaubholz",
+    "groesse": "Rahmenpflanzverband Förderrichtlinie 2025: Esche, Ahorn, Ulmen, Hainbuche, Freifläche",
+    "spanne": [
+      2500,
+      3500
+    ],
+    "einheit": "Stück/ha Arbeitsfläche",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, geförderte Pflanzungen ab 2025",
+    "quelle": "tmuenf-2025-frl-forst",
+    "fundstelle": "Anlage 3, PDF-S. 37–38",
+    "status": "belegt"
+  },
+  {
+    "id": "wbvth-frl2025-vorwald",
+    "groesse": "Rahmenpflanzverband Förderrichtlinie 2025: Vorwald",
+    "spanne": [
+      400,
+      1100
+    ],
+    "einheit": "Stück/ha Arbeitsfläche",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, geförderte Pflanzungen ab 2025",
+    "quelle": "tmuenf-2025-frl-forst",
+    "fundstelle": "Anlage 3, PDF-S. 37–38",
+    "status": "belegt"
+  },
+  {
+    "id": "wbvth-ge2004-zbaum-nadelholz",
+    "groesse": "GE 3/2004 (mittelbar): Z-Bäume je ha Fichte, Tanne, Kiefer, Lärche",
+    "wert": 150,
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen, Staatswald, Grundsatzerlass GE 3/2004 (mittelbar)",
+    "quelle": "mund-2015-klimaschutz-wald-holz-thueringen",
+    "fundstelle": "S. 48, Tab. 8",
+    "status": "schaetzung",
+    "anmerkung": "Wiedergabe durch Dritte; Mittelwerte aus den Spannweiten des Erlasses, die selbst nicht genannt sind; Erlass selbst nicht gelesen; Parameter eines Nutzungsszenarios"
+  },
+  {
+    "id": "wbvth-ge2004-zbaum-douglasie",
+    "groesse": "GE 3/2004 (mittelbar): Z-Bäume je ha Douglasie",
+    "wert": 125,
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen, Staatswald, Grundsatzerlass GE 3/2004 (mittelbar)",
+    "quelle": "mund-2015-klimaschutz-wald-holz-thueringen",
+    "fundstelle": "S. 48, Tab. 8",
+    "status": "schaetzung",
+    "anmerkung": "Wiedergabe durch Dritte; Mittelwerte aus den Spannweiten des Erlasses, die selbst nicht genannt sind; Erlass selbst nicht gelesen; Parameter eines Nutzungsszenarios"
+  },
+  {
+    "id": "wbvth-ge2004-zbaum-laubholz",
+    "groesse": "GE 3/2004 (mittelbar): Z-Bäume je ha Buche, Eiche, Hartlaubholz",
+    "wert": 100,
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen, Staatswald, Grundsatzerlass GE 3/2004 (mittelbar)",
+    "quelle": "mund-2015-klimaschutz-wald-holz-thueringen",
+    "fundstelle": "S. 48, Tab. 8",
+    "status": "schaetzung",
+    "anmerkung": "Wiedergabe durch Dritte; Mittelwerte aus den Spannweiten des Erlasses, die selbst nicht genannt sind; Erlass selbst nicht gelesen; Parameter eines Nutzungsszenarios"
+  },
+  {
+    "id": "wbvth-ge2004-zbaum-weichlaubholz",
+    "groesse": "GE 3/2004 (mittelbar): Z-Bäume je ha Weichlaubholz",
+    "wert": 150,
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen, Staatswald, Grundsatzerlass GE 3/2004 (mittelbar)",
+    "quelle": "mund-2015-klimaschutz-wald-holz-thueringen",
+    "fundstelle": "S. 48, Tab. 8",
+    "status": "schaetzung",
+    "anmerkung": "Wiedergabe durch Dritte; Mittelwerte aus den Spannweiten des Erlasses, die selbst nicht genannt sind; Erlass selbst nicht gelesen; Parameter eines Nutzungsszenarios"
+  },
+  {
+    "id": "wbvth-ge2004-zielstaerke-nadelholz",
+    "groesse": "GE 3/2004 (mittelbar): Zielstärke Fichte, Tanne, Kiefer, Lärche",
+    "wert": 50,
+    "einheit": "cm",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen, Staatswald, Grundsatzerlass GE 3/2004 (mittelbar)",
+    "quelle": "mund-2015-klimaschutz-wald-holz-thueringen",
+    "fundstelle": "S. 48, Tab. 8",
+    "status": "schaetzung",
+    "anmerkung": "Wiedergabe durch Dritte; Mittelwerte aus den Spannweiten des Erlasses, die selbst nicht genannt sind; Erlass selbst nicht gelesen; Parameter eines Nutzungsszenarios"
+  },
+  {
+    "id": "wbvth-ge2004-zielstaerke-dgl-laubholz",
+    "groesse": "GE 3/2004 (mittelbar): Zielstärke Douglasie, Buche, Eiche, Hartlaubholz",
+    "wert": 60,
+    "einheit": "cm",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen, Staatswald, Grundsatzerlass GE 3/2004 (mittelbar)",
+    "quelle": "mund-2015-klimaschutz-wald-holz-thueringen",
+    "fundstelle": "S. 48, Tab. 8",
+    "status": "schaetzung",
+    "anmerkung": "Wiedergabe durch Dritte; Mittelwerte aus den Spannweiten des Erlasses, die selbst nicht genannt sind; Erlass selbst nicht gelesen; Parameter eines Nutzungsszenarios"
+  },
+  {
+    "id": "wbvth-ge2004-zielstaerke-weichlaubholz",
+    "groesse": "GE 3/2004 (mittelbar): Zielstärke Weichlaubholz",
+    "wert": 45,
+    "einheit": "cm",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen, Staatswald, Grundsatzerlass GE 3/2004 (mittelbar)",
+    "quelle": "mund-2015-klimaschutz-wald-holz-thueringen",
+    "fundstelle": "S. 48, Tab. 8",
+    "status": "schaetzung",
+    "anmerkung": "Wiedergabe durch Dritte; Mittelwerte aus den Spannweiten des Erlasses, die selbst nicht genannt sind; Erlass selbst nicht gelesen; Parameter eines Nutzungsszenarios"
+  },
+  {
+    "id": "wbvth-ge2004-eingriff-altbestand-max",
+    "groesse": "GE 3/2004 (mittelbar): Höchste Entnahme je Eingriff im Altbestand (Oberhöhe über 14 m)",
+    "wert": 80,
+    "einheit": "Vfm/ha",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen, Staatswald, Grundsatzerlass GE 3/2004 (mittelbar)",
+    "quelle": "mund-2015-klimaschutz-wald-holz-thueringen",
+    "fundstelle": "S. 48, Tab. 8",
+    "status": "schaetzung",
+    "anmerkung": "Wiedergabe durch Dritte; Mittelwerte aus den Spannweiten des Erlasses, die selbst nicht genannt sind; Erlass selbst nicht gelesen; Parameter eines Nutzungsszenarios"
+  },
+  {
+    "id": "wbvth-fe2012-zbaum-fichte",
+    "groesse": "Z-Bäume je ha Fichte nach Forsteinrichtungsgrundsätzen 2012",
+    "wert": 100,
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2012,
+    "geltung": "Thüringen, Staatswald, Grundsätze Forsteinrichtung 2012 (unveröffentlicht, mittelbar)",
+    "quelle": "mund-2015-klimaschutz-wald-holz-thueringen",
+    "fundstelle": "S. 49",
+    "status": "schaetzung",
+    "anmerkung": "Wiedergabe durch Dritte; im Szenario nicht verwendet"
+  },
+  {
+    "id": "wbvth-fe2012-zbaum-buche",
+    "groesse": "Z-Bäume je ha Buche nach Forsteinrichtungsgrundsätzen 2012",
+    "wert": 80,
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2012,
+    "geltung": "Thüringen, Staatswald, Grundsätze Forsteinrichtung 2012 (unveröffentlicht, mittelbar)",
+    "quelle": "mund-2015-klimaschutz-wald-holz-thueringen",
+    "fundstelle": "S. 49",
+    "status": "schaetzung",
+    "anmerkung": "bei 50–60 cm Zieldurchmesser; Wiedergabe durch Dritte"
+  },
+  {
+    "id": "wbvth-fe2012-intervall",
+    "groesse": "Bearbeitungsintervall nach Forsteinrichtungsgrundsätzen 2012",
+    "spanne": [
+      5,
+      7
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2012,
+    "geltung": "Thüringen, Staatswald, Grundsätze Forsteinrichtung 2012 (unveröffentlicht, mittelbar)",
+    "quelle": "mund-2015-klimaschutz-wald-holz-thueringen",
+    "fundstelle": "S. 49",
+    "status": "schaetzung",
+    "anmerkung": "Wiedergabe durch Dritte"
+  },
+  {
+    "id": "wbvth-fe2012-eingriff",
+    "groesse": "Angestrebte Entnahme je Eingriff nach Forsteinrichtungsgrundsätzen 2012",
+    "spanne": [
+      80,
+      100
+    ],
+    "einheit": "Vfm/ha",
+    "bezugsjahr": 2012,
+    "geltung": "Thüringen, Staatswald, Grundsätze Forsteinrichtung 2012 (unveröffentlicht, mittelbar)",
+    "quelle": "mund-2015-klimaschutz-wald-holz-thueringen",
+    "fundstelle": "S. 49",
+    "status": "schaetzung",
+    "anmerkung": "Wiedergabe durch Dritte; Seilkrangelände mindestens 100 Vfm/ha einmal je Jahrzehnt. Widerspricht den 50–60 fm/ha nach Arenhövel 2017 (waldbau.json#waldbau-eingriff-fichte-regel-th); Bezug verschieden"
+  },
+  {
+    "id": "wbvth-bu2000-zielvorrat-ho-bis26",
+    "groesse": "Zielvorrat Buchen-Plenterbestand, Oberhöhe bis 26 m",
+    "spanne": [
+      180,
+      240
+    ],
+    "einheit": "Vfm/ha",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen, Buchen-Plenterbestände, Behandlungsrichtlinie TMLNU 30.05.2000 (mittelbar)",
+    "quelle": "fritzlar-biehl-2006-buchenplenterwald-hainich",
+    "fundstelle": "S. 24, Tab. 2",
+    "status": "schaetzung",
+    "anmerkung": "Wiedergabe der Richtlinie in einer Broschüre; Richtlinie selbst nicht gelesen; bei mehr Edellaubholz niedriger"
+  },
+  {
+    "id": "wbvth-bu2000-zielvorrat-ho-26-32",
+    "groesse": "Zielvorrat Buchen-Plenterbestand, Oberhöhe 26–32 m",
+    "spanne": [
+      240,
+      300
+    ],
+    "einheit": "Vfm/ha",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen, Buchen-Plenterbestände, Behandlungsrichtlinie TMLNU 30.05.2000 (mittelbar)",
+    "quelle": "fritzlar-biehl-2006-buchenplenterwald-hainich",
+    "fundstelle": "S. 24, Tab. 2",
+    "status": "schaetzung",
+    "anmerkung": "Wiedergabe der Richtlinie in einer Broschüre; Richtlinie selbst nicht gelesen"
+  },
+  {
+    "id": "wbvth-bu2000-zielvorrat-ho-32-38",
+    "groesse": "Zielvorrat Buchen-Plenterbestand, Oberhöhe 32–38 m",
+    "spanne": [
+      300,
+      360
+    ],
+    "einheit": "Vfm/ha",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen, Buchen-Plenterbestände, Behandlungsrichtlinie TMLNU 30.05.2000 (mittelbar)",
+    "quelle": "fritzlar-biehl-2006-buchenplenterwald-hainich",
+    "fundstelle": "S. 24, Tab. 2",
+    "status": "schaetzung",
+    "anmerkung": "Wiedergabe der Richtlinie in einer Broschüre; Richtlinie selbst nicht gelesen; Vergleich Hessenmöller 2018 siehe plenterwald-dauerwald.json"
+  },
+  {
+    "id": "wbvth-bu2000-stammzahl-schwachholz",
+    "groesse": "Zielanteil Schwachholz (7–24,9 cm) an der Stammzahl, Buchen-Plenterbestand",
+    "spanne": [
+      60,
+      70
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen, Buchen-Plenterbestände, Behandlungsrichtlinie TMLNU 30.05.2000 (mittelbar)",
+    "quelle": "fritzlar-biehl-2006-buchenplenterwald-hainich",
+    "fundstelle": "S. 24, Tab. 1",
+    "status": "schaetzung",
+    "anmerkung": "Wiedergabe der Richtlinie in einer Broschüre; Richtlinie selbst nicht gelesen; Vorratsanteil 10–15 %. Mittelholz 20–30 % / 40–45 %, Starkholz 5–10 % / 45–50 %"
+  },
+  {
+    "id": "wbvth-bu2000-vorrat-starkholz",
+    "groesse": "Zielanteil Starkholz (ab 50 cm) am Vorrat, Buchen-Plenterbestand",
+    "spanne": [
+      45,
+      50
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen, Buchen-Plenterbestände, Behandlungsrichtlinie TMLNU 30.05.2000 (mittelbar)",
+    "quelle": "fritzlar-biehl-2006-buchenplenterwald-hainich",
+    "fundstelle": "S. 24, Tab. 1",
+    "status": "schaetzung",
+    "anmerkung": "Wiedergabe der Richtlinie in einer Broschüre; Richtlinie selbst nicht gelesen"
+  },
+  {
+    "id": "wbvth-bu2000-nutzung-starkholz",
+    "groesse": "Anteil Starkholz an der Nutzung im Optimalgefüge (Oberhöhenbonität 36)",
+    "wert": 75,
+    "einheit": "%",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen, Buchen-Plenterbestände, Behandlungsrichtlinie TMLNU 30.05.2000 (mittelbar)",
+    "quelle": "fritzlar-biehl-2006-buchenplenterwald-hainich",
+    "fundstelle": "S. 24",
+    "status": "schaetzung",
+    "anmerkung": "Wiedergabe der Richtlinie in einer Broschüre; Richtlinie selbst nicht gelesen; Schwachholz 5 %, Mittelholz 20 %"
+  },
+  {
+    "id": "wbvth-bu-plenter-zieldurchmesser-hainich",
+    "groesse": "Zieldurchmesser im Buchenplenterwald Hainich (Stand 2006)",
+    "wert": 60,
+    "einheit": "cm",
+    "bezugsjahr": 2006,
+    "geltung": "Thüringen, Hainich, Buchenplenterwald",
+    "quelle": "fritzlar-biehl-2006-buchenplenterwald-hainich",
+    "fundstelle": "S. 27",
+    "status": "belegt",
+    "anmerkung": "„derzeit“; Hessenmöller 2018 nennt 65–70 cm"
+  },
+  {
+    "id": "wbvth-forstbw-bu-lb-gleichgewichtsvorrat",
+    "groesse": "Gleichgewichtsvorrat Buchen-Laubbaum-Dauerwald",
+    "spanne": [
+      250,
+      400
+    ],
+    "einheit": "Vfm/ha",
+    "bezugsjahr": 2014,
+    "geltung": "Baden-Württemberg, Staatswald (WET-Richtlinie 2014)",
+    "quelle": "forstbw-2014-richtlinie-waldentwicklungstypen",
+    "fundstelle": "S. 21",
+    "status": "belegt",
+    "anmerkung": "je nach Bonität (dGz100 Buche 6–12); Stärkeklassen im Anhalt an die Thüringer Behandlungsrichtlinie 2004"
+  },
+  {
+    "id": "wbvth-forstbw-bu-nb-gleichgewichtsvorrat",
+    "groesse": "Gleichgewichtsvorrat Buchen-Nadelbaum-Dauerwald",
+    "spanne": [
+      300,
+      450
+    ],
+    "einheit": "Vfm/ha",
+    "bezugsjahr": 2014,
+    "geltung": "Baden-Württemberg, Staatswald (WET-Richtlinie 2014)",
+    "quelle": "forstbw-2014-richtlinie-waldentwicklungstypen",
+    "fundstelle": "S. 28",
+    "status": "belegt"
+  }
+]

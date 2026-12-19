@@ -4,7 +4,7 @@ thema: oekonomie
 status: offen
 stand: 2026-12-19
 geltung: Deutschland (Scheitholzpreise, Unfallversicherung); Bayern (Kleinprivatwald); Thüringen (Staatswald, Sammelrecht)
-quellen: [tfz-2026-scheitholzpreise, hastreiter-2024-tbn-kleinprivatwald-bayern, svlfg-2026-merkblatt-selbstwerber, thueringenforst-2020-geschaeftsbericht-2019, thuerwaldg-2026-amtlich, bmuv-2024-rl-kwm-plus, bmel-2023-rl-kwm]
+quellen: [tfz-2026-scheitholzpreise, hastreiter-2024-tbn-kleinprivatwald-bayern, svlfg-2026-merkblatt-selbstwerber, thueringenforst-2020-geschaeftsbericht-2019, thuerwaldg-2026-amtlich, bmuv-2024-rl-kwm-plus, bmel-2023-rl-kwm, dpa-2026-brennholz-thueringen, thueringenforst-2026-brennholz]
 ---
 
 # Brennholz und Selbstwerbung
@@ -31,6 +31,8 @@ Brennholz ist für Kleinwaldbesitzer vor allem Eigenverbrauch und Verkauf an Nac
 | Eigenverbrauch an der Einschlagsmenge | 21 % | Bayern 2023 | ebd., S. 9 |
 | Vermarkteter Anteil der Energieholzmenge | 57 % | Bayern 2023 | ebd. |
 | Preis für Selbstwerber (Rm, Flächenlos) | **nicht belegt** | – | – |
+| Nachtrag 2026-12-19: Brennholz am Brennholzplatz des Forstamts, 4-m-Stammabschnitte in Industrieholzqualität, Selbstabholung, Buche / Fichte | 55 / 40 €/Rm | Thüringen, Forstämter Erfurt-Willrode und Bad Berka, November 2026, USt nicht angegeben | [dpa-2026-brennholz-thueringen; thueringenforst-2026-brennholz] |
+| Nachtrag 2026-12-19: Ersparnis bei Selbstwerbung im Bestand gegenüber dem Kaufpreis | bis zu 50 % | Thüringen, Angabe ThüringenForst, 2026 | [dpa-2026-brennholz-thueringen] |
 
 ## Streitpunkte
 
@@ -46,6 +48,7 @@ Brennholz ist für Kleinwaldbesitzer vor allem Eigenverbrauch und Verkauf an Nac
 
 - Brennholz als Sortiment mit zwei Wegen: Eigenverbrauch (Wert über den Endkundenpreis abzüglich Arbeitszeit) und Verkauf ofenfertig (TFZ-Preis abzüglich Aufbereitung). Der Selbstwerberpreis ist ein offener Parameter.
 - Wer an KWM oder KWM PLUS teilnimmt, unterliegt Totholzauflagen. Ein Abschlag auf die Brennholzmenge ist sinnvoll, aber nicht beziffert.
+- Nachtrag 2026-12-19, für die Simulation: Als Thüringer Preis für Brennholz ab Waldstraße bzw. Lagerplatz (gerückt, ungespalten) eignen sich `pk-brennholz-th-buche-rm-2026` (55 €/Rm) und `pk-brennholz-th-fichte-rm-2026` (40 €/Rm) besser als der bayerische Schätzwert. Den Selbstwerberpreis kann man bis zur Klärung als höchstens 50 % darunter ansetzen (`pk-brennholz-th-selbstwerbung-ersparnis`). Das ist eine Obergrenze der Ersparnis, kein Preis.
 
 ## Offene Fragen
 

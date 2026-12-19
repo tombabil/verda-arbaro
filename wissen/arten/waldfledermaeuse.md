@@ -1,6 +1,6 @@
 ---
 titel: Waldfledermäuse – Bechsteinfledermaus und Mopsfledermaus
-thema: oekologie
+thema: arten
 status: belegt
 stand: 2026-12-19
 geltung: Mitteleuropa; Bewertungsschwellen Bayern; Bestand und Gefährdung Thüringen (Rote Liste 2021)

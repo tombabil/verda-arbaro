@@ -2,9 +2,9 @@
 titel: Seilkranbringung im Steilhang
 thema: verfahren
 status: belegt
-stand: 2026-12-18
-geltung: Deutschland, Hang über etwa 50 % Neigung (auf Weichböden auch darunter); Daten Bayern um 2000 und Baden-Württemberg bis 2017
-quellen: [lwf-2002-wissen-36-holzernte-hang, lwf-2019-merkblatt-13-steilhang, lwf-2017-merkblatt-38-feinerschliessung, fva-2025-bewertungsmatrix-holzernte, tmuenf-2025-frl-forst, pefc-2020-d-1002-1-standards]
+stand: 2026-12-19
+geltung: Deutschland, Hang über etwa 50 % Neigung (auf Weichböden auch darunter); Daten Bayern um 2000, Baden-Württemberg bis 2017, Thüringer Staatswald 2023 und 2025
+quellen: [lwf-2002-wissen-36-holzernte-hang, lwf-2019-merkblatt-13-steilhang, lwf-2017-merkblatt-38-feinerschliessung, fva-2025-bewertungsmatrix-holzernte, tmuenf-2025-frl-forst, pefc-2020-d-1002-1-standards, ted-2023-2025-thueringenforst-vergaben]
 ---
 
 # Seilkranbringung im Steilhang
@@ -44,6 +44,8 @@ Ein Seilkran ist eine vorübergehend aufgebaute Seilbahn: Entlang einer Trasse w
 | Montagezeit | 6–15 Std., Abbau etwa halb so lang | [lwf-2002-wissen-36-holzernte-hang, S. 42] |
 | Trassenabstand | 40–80 m (Merkblatt); in Tab. 19 25–60 m | [lwf-2019-merkblatt-13-steilhang, S. 5; lwf-2002-wissen-36-holzernte-hang, Tab. 19 S. 42] |
 | Mindestholzanfall bergauf / bergab | 0,35 bzw. 0,5 Fm/lfm; mindestens 80 bzw. 130 Fm je Trasse | [lwf-2002-wissen-36-holzernte-hang, S. 40] |
+| Nachtrag 2026-12-19: Unternehmerpreis Thüringen 2023, Seilkrangelände Thüringer Wald (motormanuell, Seilkran oder Gebirgsharvester, gepoltert am LKW-Weg), 7 Lose, ohne MwSt. | 43,70–52,00 €/Efm, Mittel 45,87 (eigene Division Auftragswert/Menge) | [ted-2023-2025-thueringenforst-vergaben, TED 86329-2023] |
+| Nachtrag 2026-12-19: Unternehmerpreis Thüringen 2025, selbstabstützender Seilkran/Baggerseilkran ohne Ankerbäume, Forstamt Oberhof | 55,05 €/Efm (50,04 einschließlich Optionsmenge) | [ted-2023-2025-thueringenforst-vergaben, TED 481449-2025 Los 3] |
 
 ## Streitpunkte
 
@@ -58,8 +60,9 @@ Im Steilhang ohne Wege ist der Seilkran oft die einzige Option. Er lohnt sich nu
 
 - Verfahren für Hangneigung > 50 %; Kosten 32 €/Fm nach FVA (bereits als `erntekosten-fva-seilkran` in `oekonomie.json`), ältere bayerische Spannen und Mindestmengen als `ve-seil-*`; bei Holzmengen unter den Mindestmengen je Trasse steigen die Kosten stark (nicht quantifiziert).
 - Boden außerhalb der Trasse unbefahren; Bestandesschäden entlang der Trasse.
+- Nachtrag 2026-12-19, für die Simulation: Für Thüringen gibt es Vergabepreise der Landesforstanstalt (`pk-erntekosten-th-seilkran-gebirgsharvester-2023-mittel`, 45,87 €/Efm, Spanne 43,70–52,00; `pk-erntekosten-th-seilkran-2025`, 55,05 €/Efm). Sie liegen deutlich über dem FVA-Wert und eignen sich für den Thüringer Ausschnitt besser als dieser. Es sind Auftragswerte für Lose von 2.000 bis 6.000 Efm, also keine Kleinmengen.
 
 ## Offene Fragen
 
-- Aktuelle Seilkrankosten in Thüringen (z. B. Thüringer Wald, Schiefergebirge) wurden nicht gefunden.
+- Seilkrankosten im Thüringer Privatwald und bei kleinen Mengen wurden nicht gefunden; belegt sind nur Staatswaldvergaben 2023 und 2025.
 - Der Kostenverlauf in Abhängigkeit von der Holzmenge je Trasse ist nur über Mindestmengen beschrieben.

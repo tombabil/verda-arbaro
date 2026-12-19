@@ -1,6 +1,6 @@
 ---
 titel: Auerhuhn (Thüringen)
-thema: oekologie
+thema: arten
 status: belegt
 stand: 2026-12-19
 geltung: Thüringen; Habitatschwellen Bayern

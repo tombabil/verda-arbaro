@@ -2,9 +2,9 @@
 titel: Totholz – Mengen im Wirtschaftswald, in Thüringen und im Naturwald
 thema: oekologie
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland, Thüringen; Vergleichswerte Bayern und Ukraine
-quellen: [ffk-gotha-2024-bwi4-thueringen, bauhus-2024-einordnung-bwi-2022, bmel-2021-aufnahmeanweisung-bwi2022, pefc-thueringen-2025-waldbericht, blaschke-2022-nwr-platte-uholka, schall-2018-bewirtschaftung-biodiversitaet-buche, hmluv-2025-naturschutzleitlinie-staatswald]
+quellen: [ffk-gotha-2024-bwi4-thueringen, bauhus-2024-einordnung-bwi-2022, bmel-2021-aufnahmeanweisung-bwi2022, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, blaschke-2022-nwr-platte-uholka, schall-2018-bewirtschaftung-biodiversitaet-buche, hmluv-2025-naturschutzleitlinie-staatswald]
 ---
 
 # Totholz – Mengen im Wirtschaftswald, in Thüringen und im Naturwald
@@ -43,6 +43,8 @@ Bei stehendem Totholz wird zusätzlich vermerkt, ob große Rindentaschen (über 
 - Zunahme gegenüber 2012 um 8,95 m³/ha, davon 5,3 m³/ha stehendes Nadeltotholz [ffk-gotha-2024-bwi4-thueringen, S. 8].
 - Nach Eigentumsart 2022 (2012): Staatswald Bund 34,6 (16,1), Landeswald 31,6 (22,5), Körperschaftswald 25,3 (21,1), Privatwald 25,8 (15,9) m³/ha [ffk-gotha-2024-bwi4-thueringen, S. 8, Abb. 9].
 
+**Thüringen (BWI 3, Stichtag 2012, wie 2015 veröffentlicht).** Der PEFC-Waldbericht 2015 nannte 20,0 m³/ha (Bundesmittel damals 20,7), nach Eigentumsart Bund 15,8, Land 22,3, Körperschaft 22,1, Privat 17,5 m³/ha; rund 9 m³/ha lagen, 4,8 m³/ha standen [pefc-thueringen-2015-waldbericht, S. 124–125]. Zersetzungsgrade: 14,7 % unzersetzt, 38,6 % beginnend, 26,3 % fortgeschritten, 20,4 % stark zersetzt [pefc-thueringen-2015-waldbericht, S. 125–126]. Ziel für den Staatswald waren mindestens 22 m³/ha [pefc-thueringen-2015-waldbericht, S. 127] – mit 31,6 m³/ha im Landeswald 2022 ist dieser Wert überschritten. Die 2015 veröffentlichten Werte je Eigentumsart weichen von den Vorperiodenwerten in der BWI-4-Auswertung des FFK (Klammerwerte oben) ab, am stärksten im Privatwald (17,5 gegenüber 15,9 m³/ha).
+
 **Hessischer Staatswald (Verwaltungsangabe).** BWI 2 12,3, BWI 3 25,5, BWI 4 39,4 m³/ha, davon stehend 13,1 m³/ha [hmluv-2025-naturschutzleitlinie-staatswald, S. 53]. Die Bezugsfläche wird im Text nicht ausdrücklich genannt; die Leitlinie datiert die Inventuren mit 2003, 2013 und 2023 statt mit den Stichjahren 2002, 2012 und 2022.
 
 **Bewirtschaftete und ungenutzte Buchenwälder im Hainich-Dün** (je 1-ha-Fläche, Biodiversitäts-Exploratorien): Altersklassenwald 27,8 m³/ha, Plenterwald 17,7 m³/ha, seit 20–70 Jahren ungenutzter Wald 21,6 m³/ha [schall-2018-bewirtschaftung-biodiversitaet-buche, Materials and Methods]. Die ungenutzten Flächen sind demnach noch weit von Urwaldwerten entfernt.
@@ -54,7 +56,7 @@ Bei stehendem Totholz wird zusätzlich vermerkt, ob große Rindentaschen (über 
 ## Streitpunkte
 
 - **Menge oder Qualität.** Bauhus et al. werten den Anstieg kritisch, weil vor allem schwächeres Nadeltotholz aus Kalamitäten hinzugekommen ist [bauhus-2024-einordnung-bwi-2022, S. 6]. Der regionale PEFC-Waldbericht für Thüringen sieht in der Summe eine Verbesserung [pefc-thueringen-2025-waldbericht, S. 88]. Beides schließt sich nicht aus: mehr Volumen, aber überwiegend Fichte.
-- **Kleiner Zahlenwiderspruch.** Für Eiche nennt das FFK-Handout im Text 1,1 m³/ha [ffk-gotha-2024-bwi4-thueringen, S. 7], die Abbildung ergibt 1,2 m³/ha, und der PEFC-Bericht übernimmt 1,2 m³/ha [pefc-thueringen-2025-waldbericht, S. 87]. Für die Zunahme seit 2012 nennt das FFK 8,95 m³/ha [ffk-gotha-2024-bwi4-thueringen, S. 8], der PEFC-Bericht 8,1 m³/ha ausgehend von 20,0 m³/ha [pefc-thueringen-2025-waldbericht, S. 88]. Vermutlich liegt das an Rundung oder an neu berechneten Vorperiodenwerten; geklärt ist es nicht.
+- **Kleiner Zahlenwiderspruch.** Für Eiche nennt das FFK-Handout im Text 1,1 m³/ha [ffk-gotha-2024-bwi4-thueringen, S. 7], die Abbildung ergibt 1,2 m³/ha, und der PEFC-Bericht übernimmt 1,2 m³/ha [pefc-thueringen-2025-waldbericht, S. 87]. Für die Zunahme seit 2012 nennt das FFK 8,95 m³/ha [ffk-gotha-2024-bwi4-thueringen, S. 8], der PEFC-Bericht 8,1 m³/ha ausgehend von 20,0 m³/ha [pefc-thueringen-2025-waldbericht, S. 88]. Vermutlich liegt das an Rundung oder an neu berechneten Vorperiodenwerten; geklärt ist es nicht. Der PEFC-Bericht 2025 übernimmt als Vorperiode den 2015 veröffentlichten BWI-3-Wert 20,0 m³/ha [pefc-thueringen-2015-waldbericht, S. 124], das FFK rechnet offenbar mit einem neu berechneten Wert von rund 19,2 m³/ha (28,1 − 8,95); dafür spricht auch, dass die 2012er Werte je Eigentumsart beim FFK andere sind als 2015 veröffentlicht (siehe oben).
 
 ## Bedeutung für Waldbesitzer
 

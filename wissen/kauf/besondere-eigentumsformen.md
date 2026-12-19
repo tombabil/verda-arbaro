@@ -4,7 +4,7 @@ thema: kauf
 status: belegt
 stand: 2026-12-19
 geltung: Thüringen
-quellen: [thuerwaldg-2026-amtlich, pefc-thueringen-2025-waldbericht, grdstvg-2026, grestg-2026, gutachterausschuss-th-2020-immobilienmarktbericht]
+quellen: [thuerwaldg-2026-amtlich, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, grdstvg-2026, grestg-2026, gutachterausschuss-th-2020-immobilienmarktbericht]
 ---
 
 # Besondere Eigentumsformen
@@ -19,13 +19,15 @@ Der Thüringer Privatwald ist kleinteilig: Die Hälfte der Privatwaldfläche (12
 
 Laut regionalem PEFC-Waldbericht nach Zahlen der Bundeswaldinventur 4 [pefc-thueringen-2025-waldbericht, S. 23–24]: Wald insgesamt 555.819 ha; Privatwald 249.916 ha (45,0 %), Landeswald 205.732 ha (37,0 %), Körperschaftswald 86.307 ha (15,5 %), Bundeswald 13.864 ha (2,5 %). Privatwald nach Besitzgröße: bis 20 ha 50,8 %, 20–50 ha 5,4 %, 50–100 ha 7,5 %, 100–200 ha 7,0 %, 200–500 ha 9,3 %, 500–1.000 ha 6,2 %, über 1.000 ha 13,9 %.
 
+**Vergleich mit dem Bericht 2015 (BWI 3, Stichtag 2012):** Privatwald 42,7 %, Landeswald 37,1 %, Körperschaftswald 15,8 %, Bundeswald 3,5 %, Treuhandwald 0,9 % [pefc-thueringen-2015-waldbericht, S. 27]. Der Privatwaldanteil stieg damit von BWI 3 zu BWI 4 um gut 2 Prozentpunkte; zwischen BWI 2 und BWI 3 war er bereits um 6,5 Punkte gewachsen, während der Treuhandanteil um 6,7 Punkte sank [pefc-thueringen-2015-waldbericht, S. 27]. Rund 130.600 ha oder etwa 58 % des Privatwalds lagen 2012 in Besitzgrößen bis 20 ha [pefc-thueringen-2015-waldbericht, S. 27], nach BWI 4 sind es 126.888 ha oder 50,8 %. Der Anteil des Kleinprivatwalds ist also gesunken; ob durch Zusammenkäufe oder durch Unterschiede in der Auswertung, sagen beide Berichte nicht. Im Mittel entfiel 2014 auf einen Privatwaldbesitzer rund 1,0 ha [pefc-thueringen-2015-waldbericht, S. 27]. Rund 56.000 ha Privatwald galten 2014 wegen unbekannter oder verschollener Eigentümer als nicht bewirtschaftbar [pefc-thueringen-2015-waldbericht, S. 50].
+
 ### Kleinstparzellen und Realteilung
 
 **Realteilung** bedeutet die Aufteilung von Grundbesitz unter allen Erben; sie führt zu immer kleineren Flurstücken. Wie verbreitet sie in Thüringen war, wurde nicht aus einer Quelle belegt. Rechtlich wichtig:
 
 - Teilungen, die Waldflächen unter 3,5 ha entstehen lassen, gelten bei der Genehmigung in der Regel als unwirtschaftliche Verkleinerung [grdstvg-2026, § 9 Abs. 3 Nr. 3]; der Zukauf kleiner Flächen zur Vergrößerung ist dagegen unproblematisch.
 - Unter 0,25 ha entfällt in Thüringen die Genehmigung (siehe `grundstueckverkehr-genehmigung.md`), unter 2.500 EUR Kaufpreis die Grunderwerbsteuer [grestg-2026, § 3 Nr. 1].
-- Kleinstbesitzer können sich in Forstbetriebsgemeinschaften zusammenschließen; Ende 2023 gab es 201 FBG mit 101.336 ha und 16.198 Mitgliedern [pefc-thueringen-2025-waldbericht, S. 32].
+- Kleinstbesitzer können sich in Forstbetriebsgemeinschaften zusammenschließen; Ende 2023 gab es 201 FBG mit 101.336 ha und 16.198 Mitgliedern [pefc-thueringen-2025-waldbericht, S. 32]. Im August 2014 waren es 253 FBG mit 81.000 ha und 13.900 Mitgliedern [pefc-thueringen-2015-waldbericht, S. 52]: weniger, aber größere Gemeinschaften mit mehr Fläche und Mitgliedern.
 
 ### Erbengemeinschaften
 
@@ -55,6 +57,10 @@ Laut regionalem PEFC-Waldbericht nach Zahlen der Bundeswaldinventur 4 [pefc-thue
 | Privatwald Thüringen | 249.916 ha (45,0 %) | BWI 4 (2022) | [pefc-thueringen-2025-waldbericht, S. 23] |
 | Anteil Privatwald in Besitzgrößen bis 20 ha | 50,8 % | BWI 4 (2022) | [pefc-thueringen-2025-waldbericht, S. 24] |
 | Anteil Privatwald in Besitzgrößen über 1.000 ha | 13,9 % | BWI 4 (2022) | [pefc-thueringen-2025-waldbericht, S. 24] |
+| Waldgenossenschaften Thüringen (Vergleich) | ca. 400 (345 Satzungen genehmigt) | 2014 | [pefc-thueringen-2015-waldbericht, S. 52] |
+| Forstbetriebsgemeinschaften Thüringen (Vergleich) | 253 mit 81.000 ha, 13.900 Mitglieder | 2014 | [pefc-thueringen-2015-waldbericht, S. 52] |
+| Privatwaldanteil (Vergleich) | 42,7 % | BWI 3 (2012) | [pefc-thueringen-2015-waldbericht, S. 27] |
+| Privatwald in Besitzgrößen bis 20 ha (Vergleich) | ca. 130.600 ha (ca. 58 %) | BWI 3 (2012) | [pefc-thueringen-2015-waldbericht, S. 27] |
 | Mittlere Fläche je Waldverkauf | 8.610 m² | 2019 | [gutachterausschuss-th-2020-immobilienmarktbericht, S. 4-30] |
 | Pflicht zum vereinfachten Betriebsplan Waldgenossenschaft | ab über 50 ha | – | [thuerwaldg-2026-amtlich, § 41 Abs. 3] |
 | Höchstentgelt Interessentenwaldung an Kommune | 20 % des Wirtschaftsergebnisses | – | [thuerwaldg-2026-amtlich, § 40 Abs. 3] |

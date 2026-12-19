@@ -4,7 +4,7 @@ thema: waldbau
 status: umstritten
 stand: 2026-12-18
 geltung: Deutschland (v. a. Hessen, Baden-Württemberg, Thüringen), Schweiz
-quellen: [hessenforst-2021-waldbaufibel, fva-2023-ueberfuehrung-buche-bu241, weller-2016-buchen-durchforstungskonzepte, hessenmoeller-2018-buchenplenterwald-thueringen, lenk-kenk-2007-sorten-risiken-plenterwald, ruppert-2014-zielgerichtet-naturverjuengen, engel-2026-dauerwald-mythos, kehl-revermann-2024-tab-waldumbau, knoke-2010-dauerwald-oekonomie, allgaier-2017-naturnaher-waldbau-klimawandel]
+quellen: [hessenforst-2021-waldbaufibel, fva-2023-ueberfuehrung-buche-bu241, weller-2016-buchen-durchforstungskonzepte, hessenmoeller-2018-buchenplenterwald-thueringen, lenk-kenk-2007-sorten-risiken-plenterwald, ruppert-2014-zielgerichtet-naturverjuengen, engel-2026-dauerwald-mythos, kehl-revermann-2024-tab-waldumbau, knoke-2010-dauerwald-oekonomie, allgaier-2017-naturnaher-waldbau-klimawandel, thueringenforst-2015-dienstordnung-waldbau, mund-2015-klimaschutz-wald-holz-thueringen]
 ---
 
 # Zielstärkennutzung
@@ -46,6 +46,7 @@ Weitere Werte:
 | Zieldurchmesser Tannen-Fichten-Plenterwald | 60 oder 80 cm | Schwarzwald | [lenk-kenk-2007-sorten-risiken-plenterwald, Abschnitt Sortenproduktion] |
 | Anteil starker Stammholzklassen (ab L3b) bei Zieldurchmesser 80 / 60 cm | 60 % / 52 % | Schwarzwald, Plenterwald | [lenk-kenk-2007-sorten-risiken-plenterwald, Abschnitt Sortenproduktion] |
 | Nutzungsbremse im FVA-Versuch | höchstens 30 % des Vorrats je Jahrzehnt | Buche, Bammental (BW) | [fva-2023-ueberfuehrung-buche-bu241, Versuchsprogramm Abschnitt III] |
+| Zielstärke nach GE 3/2004, Modell-Mittelwerte (Wiedergabe durch Dritte, Erlass selbst nicht gelesen): Fichte, Tanne, Kiefer, Lärche / Douglasie, Buche, Eiche, Hartlaubholz / Weichlaubholz | 50 / 60 / 45 cm | Staatswald Thüringen, Stand 2004 | [mund-2015-klimaschutz-wald-holz-thueringen, S. 48, Tab. 8] |
 | Zeit bis zur Nutzung aller Altbuchen bei unbeschränkter Zielstärkennutzung | 10–20 Jahre | ebd. | [fva-2023-ueberfuehrung-buche-bu241, Informationsblatt] |
 | Maximale Entnahme Fichte im Reifestadium bei stabilen Beständen | bis 150 Efm/ha je Jahrzehnt, auf 2–3 Eingriffe verteilt | Hessen | [hessenforst-2021-waldbaufibel, S. 26] |
 | Zahl der Bäume, die über die Zielstärke hinaus ausreifen dürfen | höchstens 50/ha (Fichte, Douglasie) | Hessen | [hessenforst-2021-waldbaufibel, S. 26, S. 30] |
@@ -83,5 +84,5 @@ Die Zielstärke ist eine wirtschaftliche Entscheidung: Höher bringt dickeres, o
 
 ## Offene Fragen
 
-- Thüringer Zielstärken für den Landeswald (Dienstordnung Waldbau 2015, Waldbaurichtlinie) wurden nicht gefunden.
+- ~~Thüringer Zielstärken für den Landeswald (Dienstordnung Waldbau 2015, Waldbaurichtlinie) wurden nicht gefunden.~~ Berichtigt 19.12.2026: Die DO Waldbau 2015 ist gelesen. Sie enthält bewusst keine baumartenspezifischen Zielstärken; die Zieldurchmesser legen die Forstämter in ihren unveröffentlichten Waldbaukonzepten fest [thueringenforst-2015-dienstordnung-waldbau, S. 8, 10, 22]. Zielstärkennutzung ist nach der DO ab Wuchsklasse 3c (BHD ab 35 cm) und in zweischichtigen Beständen zulässig [ebd., S. 26]. Mittelbar bekannt sind nur die Modellwerte zum GE 3/2004 (Tabelle oben). Siehe `../oekonomie/waldbauvorgaben-thueringenforst.md`. Offen bleiben die Waldbaukonzepte der Forstämter.
 - Zusammenhang zwischen Zielstärke und Erlös (€/fm je Stärkeklasse) gehört in den Themenblock Ökonomie und wurde hier nicht erhoben.

@@ -4,7 +4,7 @@ thema: alltag
 status: umstritten
 stand: 2026-12-19
 geltung: Deutschland; amtliche Zahlen nur für Mecklenburg-Vorpommern (Landeswald) und Bayern (Staatswald)
-quellen: [landtag-mv-2023-drs-8-1766-holzdiebstahl, bayltg-2022-drs-18-24408-holz, dpa-2022-agdw-holzdiebstahl, topagrar-2025-holzdieb-zierenberg, stgb-2026, thueringenforst-geschaeftsberichte-2015-2024]
+quellen: [landtag-mv-2023-drs-8-1766-holzdiebstahl, bayltg-2022-drs-18-24408-holz, dpa-2022-agdw-holzdiebstahl, topagrar-2025-holzdieb-zierenberg, stgb-2026, thueringenforst-geschaeftsberichte-2015-2024, thueringenforst-2016-avzb-holz]
 ---
 
 # Holzdiebstahl – Ausmaß, Tatmuster, Gegenmaßnahmen, Strafbarkeit
@@ -22,7 +22,7 @@ Wie viel Holz in Deutschland gestohlen wird, weiß niemand genau: Für den Priva
 - GPS-Tracker: Die Bayerischen Staatsforsten heften sie stichprobenweise und vor allem bei Verdacht an gepolterte Stämme. In zehn Jahren wurde so ein größerer Fall überführt. Der Bestand lag bei 30 Geräten und wurde wegen sinkender Nachfrage der Forstbetriebe auf 8 reduziert [bayltg-2022-drs-18-24408-holz, Antwort 1.2]. Auch der Verband berichtet, dass immer mehr Waldbesitzer GPS-Sender und Transponder einsetzen [dpa-2022-agdw-holzdiebstahl].
 - Farbmarkierung: Polter schwächerer Sortimente (Papier- und Industrieholz) werden an den Außenrändern farbig markiert, um Schwund schnell zu sehen [bayltg-2022-drs-18-24408-holz, Antwort 1.2].
 - Wildkameras: helfen bei der Aufklärung, unterliegen aber engen Datenschutzgrenzen (siehe Eintrag „Wildkameras und Datenschutz“).
-- Thüringen (Ergänzung Runde 2): ThüringenForst setzt bei Verdacht GPS-Sender ein, die in Poltern versteckt werden und bei Erschütterung anspringen („Forsttracker“). Außerdem regeln die Verkaufsbedingungen den Gefahrübergang: Ab der Übergabe trägt der Käufer das Verlustrisiko. Fallzahlen nennen die Berichte nicht [thueringenforst-geschaeftsberichte-2015-2024, Bericht 2015 Abschnitt 5.5.3.3, Bericht 2016 Abschnitt 3.5.3.3].
+- Thüringen (Ergänzung Runde 2): ThüringenForst setzt bei Verdacht GPS-Sender ein, die in Poltern versteckt werden und bei Erschütterung anspringen („Forsttracker“). Außerdem regeln die Verkaufsbedingungen den Gefahrübergang: Ab der Übergabe trägt der Käufer das Verlustrisiko. Fallzahlen nennen die Berichte nicht [thueringenforst-geschaeftsberichte-2015-2024, Bericht 2015 Abschnitt 5.5.3.3, Bericht 2016 Abschnitt 3.5.3.3]. Geprüft am Primärtext (19.12.2026): Nach den AVZB geht die Gefahr von Verlust, Untergang und Verschlechterung mit der Übergabe auf den Käufer über; bei nicht verlangter oder versäumter Vorzeigung schon mit Absendung des Übergabeprotokolls [thueringenforst-2016-avzb-holz, § 8 Abs. 4, § 9, S. 5–6]. Das Eigentum bleibt dagegen bis zur vollständigen Zahlung beim Verkäufer und geht erst mit dem Abfuhrschein über [ebd., § 10, S. 6]. Wird also bezahltes oder übergebenes, aber noch nicht abgefahrenes Holz am Polter gestohlen, trägt nach diesen Bedingungen der Käufer den Schaden. Abfahren darf nur, wer den Abfuhrschein mit Stempel und Unterschrift mitführt; er ist bei polizeilichen und forstlichen Kontrollen vorzuzeigen, sonst kann die Abfuhr unterbunden werden [ebd., § 15, S. 8; Anlage 2, S. 16]. Für Privatwald gilt das nur, wenn die AVZB im Kaufvertrag vereinbart sind [ebd., § 1 Abs. 2, S. 4]; einen eigenen Abschnitt zu Holzdiebstahl enthalten die AVZB nicht.
 
 **Aufklärung.** In Mecklenburg-Vorpommern wurde keiner der angezeigten Fälle aufgeklärt; 40 Fm konnte die Landesforst intern klären [landtag-mv-2023-drs-8-1766-holzdiebstahl, Antworten 1 und 2]. Bayern nennt keine Aufklärungsquote [bayltg-2022-drs-18-24408-holz, Antwort 1.3].
 
@@ -45,6 +45,7 @@ Wie viel Holz in Deutschland gestohlen wird, weiß niemand genau: Für den Priva
 
 ## Bedeutung für Waldbesitzer
 
+- Im Kaufvertrag festlegen, wann die Gefahr übergeht und wer bis zur Abfuhr für Verlust haftet; die AVZB der Landesforstanstalt sind dafür ein Muster (Gefahr ab Übergabe beim Käufer, Eigentum erst nach Zahlung).
 - Polter nicht lange am Weg liegen lassen, Mengen dokumentieren (Holzliste, Fotos, Farbmarkierung), Diebstahl anzeigen.
 - GPS-Tracker lohnen vor allem bei wertvollem Holz und konkretem Verdacht.
 - Wildkameras nur in den Grenzen des Datenschutzrechts einsetzen.

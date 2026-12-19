@@ -1161,7 +1161,9 @@
     "geltung": "Thüringen",
     "quelle": "pefc-thueringen-2025-waldbericht",
     "fundstelle": "Tab. 3, S. 23",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Dublette von wt-eigentum-privat-ha; maßgeblich ist wt-eigentum-privat-ha. Maßgeblich ist der Wert aus der BWI-4-Auswertung selbst.",
+    "verweis": "waldtypen-thueringen.json#wt-eigentum-privat-ha"
   },
   {
     "id": "kauf-privatwald-anteil-bis20ha-th",

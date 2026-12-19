@@ -3,8 +3,8 @@ titel: Jagdpacht und Jagderlaubnis als Einnahme – belegte Ankerwerte
 thema: oekonomie
 status: offen
 stand: 2026-12-19
-geltung: Mecklenburg-Vorpommern (Landeswald, Pachtpreis); Thüringen (Landeswald, Jagdumsatz; Rechtsrahmen); Deutschland (Testbetriebsnetz)
-quellen: [landtag-mv-2023-drs-8-1977-jagd-landeswald, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-geschaeftsberichte-2015-2024, thjg-2025, bjagdg-2026, bmleh-2026-tbn-forst-2024]
+geltung: Mecklenburg-Vorpommern (Landeswald, Pachtpreis); Thüringen (Mindestgebot Gera, Pirschbezirksentgelt Landeswald 2013) (Landeswald, Jagdumsatz; Rechtsrahmen); Deutschland (Testbetriebsnetz)
+quellen: [gera-2025-jagdverpachtung, tlt-2017-drs-6-4860-jagd-suedthueringen, landtag-mv-2023-drs-8-1977-jagd-landeswald, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-geschaeftsberichte-2015-2024, thjg-2025, bjagdg-2026, bmleh-2026-tbn-forst-2024]
 ---
 
 # Jagdpacht und Jagderlaubnis als Einnahme
@@ -31,6 +31,8 @@ Einen **amtlich belegten typischen Jagdpachtpreis für Thüringen habe ich nicht
 | Flächen Landeswald MV: Eigenregie / verpachtet / Jagderlaubnis | 195.986 / 46.728 / 157.827 ha | MV, 2023 | ebd. |
 | Umsatz Jagdbetrieb ThüringenForst | rund 1,8 Mio. € (2019); 1,70 (2021); 1,69 (2022); rund 1,8 (2023) | Staatswald Thüringen | [thueringenforst-2020-geschaeftsbericht-2019, PDF-S. 22; thueringenforst-geschaeftsberichte-2015-2024] |
 | Anteil „Jagd und Fischerei“ am Umsatz | 1.772 TEUR = 1,8 % | ThüringenForst 2019 | [thueringenforst-2020-geschaeftsbericht-2019, PDF-S. 27] |
+| Mindestgebot Jagdpacht, drei städtische Niederwildjagden (92–168 ha) | 10 €/ha·a zzgl. MwSt. | Thüringen, Stadt Gera, Pacht 2026–2035 | [gera-2025-jagdverpachtung] |
+| Mindestentgelt Jagderlaubnis Pirschbezirk | 6 €/ha·a netto | Thüringen, Landeswald, DO Jagd Stand 2013 | [tlt-2017-drs-6-4860-jagd-suedthueringen, Anlage 5b, S. 20 der Anlage] |
 
 ## Streitpunkte
 
@@ -45,9 +47,10 @@ Einen **amtlich belegten typischen Jagdpachtpreis für Thüringen habe ich nicht
 
 - Jagdpacht als Einnahme mit Platzhalter 25 €/ha·a, Status `schaetzung` und Herkunft MV-Landeswald 2023. Für Thüringen sollte er als unsicher markiert werden. Wer weniger als 75 ha hat, bekommt den Anteil über die Genossenschaft.
 - Den Thüringer Staatswaldwert (rund 9 €/ha einschließlich Wildbret) nicht als Pacht verwenden.
+- Für die Simulation (Ergänzung 19.12.2026): Zwei Thüringer Untergrenzen liegen jetzt vor, 10 €/ha·a (Mindestgebot Gera 2026, `rn-kosten-jagdpacht-mindestgebot-gera-2026`) und 6 €/ha·a (Pirschbezirk Landeswald 2013, `rn-kosten-pirschbezirk-entgelt-min-th`). Vorschlag: Pachterlös als Spanne 10–25 €/ha·a, Mittelwert offen; der MV-Wert bleibt Obergrenze. Das ist eine Modellannahme, kein Messwert.
 
 ## Offene Fragen
 
-- Jagdpachtpreise im Thüringer Gemeinschaftsjagdbezirk (Erhebungen der unteren Jagdbehörden, Jagdgenossenschaften, Landesjagdverband).
+- Erzielte Jagdpachtpreise im Thüringer Gemeinschaftsjagdbezirk (Erhebungen der unteren Jagdbehörden, Jagdgenossenschaften, Landesjagdverband); eine Kleine Anfrage dazu wurde nicht gefunden.
 - Wie viel der Pacht Jagdgenossenschaften tatsächlich ausschütten und wie viel sie für Wegebau einbehalten.
 - Wildschadensersatz als Gegenposition (Höhe, Häufigkeit).

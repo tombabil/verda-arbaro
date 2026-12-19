@@ -49,7 +49,7 @@ Zertifizierungsbericht mit Indikatoren zum Thüringer Wald. Für diesen Block re
 - Berechnete kostenoptimale Zielwegedichte 25 lfm/ha, von 20 lfm/ha im Thüringer Becken bis 30 lfm/ha im Thüringer Wald (S. 35).
 - Die Wegekategorien sind in der Dienstordnung 2.3, Anlage 2 (Waldwegebau) definiert (S. 34): A = langfristig zu erhaltender Weg der Basiserschließung, B = existierender, langfristig nicht notwendiger Weg, C = geplanter Neubau, D = Anschlussweg außerhalb des Waldes. Die Summe A+B in Tab. 6 enthält also auch Wege, die langfristig nicht gebraucht werden; der Bericht spricht trotzdem von „ganzjährig befahrbaren Waldwegen“ und betont, dass ein direkter Vergleich mit dem Vorbericht nicht möglich ist (S. 34–35; Prüfvermerk 2026-12-19).
 - 2022 bewirtschaftete ThüringenForst vertraglich 95.422 ha Privatwald in 8.004 Verträgen, darunter 108 Sammelverträge mit FBG über 20.400 ha (S. 30).
-- Als Vorgaben genannt (S. 60): „GE 3/2004 Waldbaugrundsätze – einschließlich der Behandlungsrichtlinien der Hauptbaumarten“ und die Forsteinrichtungsanweisung FA 2010.
+- Als Vorgaben genannt (S. 60): „GE 3/2004 Waldbaugrundsätze – einschließlich der Behandlungsrichtlinien der Hauptbaumarten“ und die Forsteinrichtungsanweisung FA 2010. Ein zweites Mal genannt auf S. 72 (dort mit dem Zusatz „1. Leitsatz – standortgerechte Baumartenwahl“). Die DO Waldbau 2015, die sich als Fortentwicklung des GE 3/2004 bezeichnet, erscheint an diesen Stellen nicht (Nachtrag 19.12.2026; siehe `thueringenforst-2015-dienstordnung-waldbau`).
 
 ## Grenzen
 

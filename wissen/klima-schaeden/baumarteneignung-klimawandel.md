@@ -4,7 +4,7 @@ thema: klima-schaeden
 status: umstritten
 stand: 2026-12-19
 geltung: Thüringen (Verfahren, Empfehlungen); Bayern und Europa (Klimahüllen, Artbewertungen)
-quellen: [baumbach-2024-synopse-baumarteneignung, arenhoevel-2017-fichte-thueringen, lwf-2019-praxishilfe-baumartenwahl-1, lwf-2020-praxishilfe-baumartenwahl-2, liesebach-2021-thuenen-wp172, huth-2020-wiederbewaldung-kyrill, lwf-2022-merkblatt-52-russrinde, thueringenforst-2024-waldschutzinfo-eschentriebsterben, vor-2015-eingefuehrte-baumarten, wbw-2021-anpassung-klimawandel, bushart-suck-2008-pnv-thueringen]
+quellen: [baumbach-2024-synopse-baumarteneignung, thueringenforst-2015-baumartenempfehlung-tabellenwerk, thueringenforst-2015-baumartenempfehlung-erlaeuterung, arenhoevel-2017-fichte-thueringen, lwf-2019-praxishilfe-baumartenwahl-1, lwf-2020-praxishilfe-baumartenwahl-2, liesebach-2021-thuenen-wp172, huth-2020-wiederbewaldung-kyrill, lwf-2022-merkblatt-52-russrinde, thueringenforst-2024-waldschutzinfo-eschentriebsterben, vor-2015-eingefuehrte-baumarten, wbw-2021-anpassung-klimawandel, bushart-suck-2008-pnv-thueringen]
 ---
 
 # Baumarteneignung im Klimawandel
@@ -29,6 +29,8 @@ Was heute gepflanzt wird, soll auch in 80 bis 100 Jahren noch wachsen. Thüringe
 - Auf azonalen Standorten wird die Fichte gemieden. **Azonal** heißt: Wasser oder Fels prägen den Boden stärker als das Klima. Grundlage ist die Schadensanalyse nach Kyrill [baumbach-2024-synopse-baumarteneignung, S. 9; arenhoevel-2017-fichte-thueringen, S. 84].
 - Laut den Empfehlungen von 2007–2010 kann die Fichte noch auf 18 % der Waldfläche Hauptbaumart (50–80 %) sein und auf weiteren 20 % Mischbaumart (20–50 %). Reine Fichtenbestände sind aus dem Zielkatalog gestrichen; mindestens 20 % Mischung sind Pflicht im Staatswald [arenhoevel-2017-fichte-thueringen, S. 84–85].
 - Weißtanne und Douglasie sollen, wo möglich, verstärkt angebaut werden. Eichen und Kiefer sollen angemessen beteiligt bleiben [arenhoevel-2017-fichte-thueringen, S. 85].
+- **Tabellenwerk 2015 (Ergänzung 2026-12-19).** Eingangsgrößen sind die Standortseinheit und der Klimabereich 2041–2070. Die erste Ziffer des Klimabereichs steht für die Vegetationszeit, die zweite für die klimatische Wasserbilanz [thueringenforst-2015-baumartenempfehlung-erlaeuterung, S. 8, 10, 17]. Fichte ist dort Hauptbaumart nur in den Bereichen 25, 35 und 34 (Thüringer Wald, Schiefergebirge, Hohe Rhön, Harz) sowie auf einzelnen Sonderstandorten. Im Becken, in Nord- und Ostthüringen (Bereich 42) tragen Eiche, Kiefer und Edellaubbäume die Zieltypen [thueringenforst-2015-baumartenempfehlung-tabellenwerk, S. 11–170, eigene Auswertung]. Einzelheiten: `../waldbau/baumartenwahl-tabellenwerk-thueringen.md`.
+- **Abweichung zu „Fichte auf azonalen Standorten gemieden“:** Das Tabellenwerk nennt die Fichte gerade auf Mooren (OMO2, OMO3, ORO2) und auf mittleren Gebirgs-Quellmulden (QMG) als Hauptbaumart. Auf Auen-, Bach- und Stauwasserstandorten fehlt sie [thueringenforst-2015-baumartenempfehlung-tabellenwerk, z. B. S. 111; eigene Auswertung]. Was die Synopse mit „azonal“ genau meint, ist nicht geprüft.
 
 ### Arten im Einzelnen
 
@@ -81,6 +83,6 @@ Die Synopse vermerkt für die Thüringer Mischbestandstypen „Förderrelevanz�
 
 ## Offene Fragen
 
-- Das Thüringer Tabellenwerk (FFK Gotha 2015a, 172 S.) und die Erläuterungen (2015b) wurden nicht frei gefunden; sie stehen auf der Literatur-Wunschliste.
+- ~~Das Thüringer Tabellenwerk (FFK Gotha 2015a, 172 S.) und die Erläuterungen (2015b) wurden nicht frei gefunden; sie stehen auf der Literatur-Wunschliste.~~ Korrektur 2026-12-19: Beide sind frei zugänglich und ausgewertet. Das Tabellenwerk hat 176 S. Schlüssel, Zieltypen und verdichtete Regeln stehen in `../waldbau/baumartenwahl-tabellenwerk-thueringen.md`.
 - Die Klimahüllen-Originalarbeit (Kölling 2007, AFZ-DerWald) wurde nicht gelesen.
 - Thüringen-spezifische Bewertungen für Elsbeere, Linde und Roteiche fehlen.

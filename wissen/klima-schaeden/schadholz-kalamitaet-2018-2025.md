@@ -87,6 +87,8 @@ Schadjahre kommen gehäuft. Nach 2018 lag der Schadholzanteil in Thüringen jahr
 - Ein Normaljahr hat Schadholzanteile von 10–20 % [arenhoevel-2017-fichte-thueringen, S. 84]. Im Kalamitätsjahr können es über 80 % sein.
 - Kahlflächenanteil Thüringen 2025: 24 % der Holzbodenfläche (Kennung `kalamitaetsflaeche-2025-th`).
 
+**Für die Simulation (Ergänzung 2026-12-19).** Umgerechnet auf die Fläche (eigene Rechnung aus [tls-2026-schadholz-ursachen, Tabelle NT000542] und den BWI-4-Flächen [ffk-gotha-2024-bwi4-thueringen, S. 2–4]): Schadholz aller Ursachen 2020–2025 im Mittel 7,5 m³ o. R. je ha Holzboden und Jahr (2,7–11,0), im Privatwald 5,3 m³ je ha Privatwald (1,9–7,7), in der Fichtengruppe 20,1 m³ je ha (7,1–30,1). Die Fichtenfläche schrumpfte 2012–2022 um 1,95 % je Jahr [ffk-gotha-2024-bwi4-thueringen, S. 3; Jahresrate eigene Rechnung]. Jahreswerte, Rechenweg und Würfelregeln stehen in `ausfallraten-fuer-die-simulation`; die Kennzahlen in `wissen/zahlen/risikoraten-nebenkosten.json`. Die Thüringer Ursachenreihe vor 2020 fehlt weiterhin; die TLS-Berichte 2014–2019 weisen keine Ursachen aus [tls-2026-schadholz-ursachen, Ergänzung].
+
 ## Offene Fragen
 
 - Thüringer Schadholzwerte nach Ursache für 2018 und 2019 aus der TLS-Datenbank wurden nicht abgefragt.

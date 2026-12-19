@@ -4,7 +4,7 @@ thema: waldtypen
 status: umstritten
 stand: 2026-12-19
 geltung: Thüringen und angrenzendes Mitteldeutsches Trockengebiet (Standort, Vegetation); 91G0-Kriterien Sachsen; Tierarten Bayern
-quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, becker-2005-luzula-divulgata, foerster-2005-xerotherme-eichenmischwaelder, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, dwd-2024-klimamittel-1991-2020, bushart-suck-2008-pnv-thueringen]
+quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, becker-2005-luzula-divulgata, foerster-2005-xerotherme-eichenmischwaelder, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, dwd-2024-klimamittel-1991-2020, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen]
 ---
 
 # Eichen-Trockenwälder und wärmeliebende Eichenmischwälder in Thüringen
@@ -71,6 +71,8 @@ Der Diptam (*Dictamnus albus*) kennzeichnet eine Untereinheit des Fingerkraut-Ei
 | Geschützte Waldbiotope Thüringen zusammen (u. a. Wälder trockenwarmer Standorte) | rund 2.600 ha | Thüringen, Bericht 2024 | [tmuen-2024-lage-der-natur-thueringen, S. 13] |
 
 ## Erhaltungszustand
+
+Thüringer Bewertungsschema (Nachtrag 19.12.2026): Die Forstverwaltung bewertet einzelne Flächen nach einem eigenen Schema von 2004 [tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, S. 2]. Für 9170 gilt die Matrix der Eichen-Hainbuchenwälder; trockene, als Biotop geschützte Ausbildungen werden bei den Beeinträchtigungen wie 9180 bewertet [ebd., Matrix S. 2 von 5, Fußnote]. Einen Bewertungsbogen für 91G0 enthält das Schema nicht. Übersicht: `ffh-wald-lrt-bewertung-thueringen.md`.
 
 Für 9170 in der kontinentalen Region Deutschlands 2025: unzureichend (U1), Trend sich verschlechternd [hlnug-2025-lrt-vergleich-he-de, Tabelle]; Einzelheiten in `eichen-hainbuchenwald-9160-9170.md`. Für die Eichen-Trockenwälder im engeren Sinn und für 91G0 in Thüringen gibt es in den gelesenen Quellen keine Bewertung.
 

@@ -4,14 +4,14 @@ thema: oekonomie
 status: offen
 stand: 2026-12-19
 geltung: Deutschland; Thüringen (Windenergie, Förderung von Zusammenschlüssen)
-quellen: [bgh-2018-kvr-38-17, bwaldg-2021, tmuenf-2025-frl-forst, pefc-2026-jahresbericht-2025, bmel-2023-rl-kwm, bverfg-2022-1-bvr-2661-21, windbg-2023, tlt-2023-drs-7-9074-windenergie-thueringenforst]
+quellen: [bgh-2018-kvr-38-17, bwaldg-2021, tmuenf-2025-frl-forst, pefc-2026-jahresbericht-2025, bmel-2023-rl-kwm, bverfg-2022-1-bvr-2661-21, windbg-2023, tlt-2023-drs-7-9074-windenergie-thueringenforst, thueringenforst-2016-avzb-holz, thueringenforst-2025-agb-forstbetriebsarbeiten, thuer-5-dvo-waldg-2014, thuerwaldg-2026-amtlich, pefc-2026-gebuehrenordnung, fsc-2024-kommunalwald-leitfaden]
 ---
 
 # Vermarktung, Zertifizierung und Windenergie
 
 ## Kurzfassung
 
-Kleine Waldbesitzer verkaufen Holz meist nicht allein, sondern über forstwirtschaftliche Zusammenschlüsse (z. B. Forstbetriebsgemeinschaften). Lange übernahmen staatliche Forstverwaltungen den Verkauf mit; ein Kartellverfahren gegen Baden-Württemberg hat diese Praxis bundesweit in Frage gestellt [bgh-2018-kvr-38-17]. Seit 2017 erlaubt das Bundeswaldgesetz ausdrücklich gemeinsame Dienstleistungen bis zur Bereitstellung des Holzes, nicht aber den gemeinsamen Verkauf selbst [bwaldg-2021, § 46]. Thüringen fördert Zusammenschlüsse, die Holz bündeln, mit bis zu 2 € je Festmeter, wenn forstlich ausgebildetes Personal eingesetzt wird [tmuenf-2025-frl-forst, C 2.3]. Rund 79 % des deutschen Waldes sind PEFC-zertifiziert [pefc-2026-jahresbericht-2025]; eine Zertifizierung ist zugleich Voraussetzung für die Bundesförderung KWM [bmel-2023-rl-kwm, Nr. 4.1.2]. Windenergie auf Waldflächen ist in Thüringen seit dem Beschluss des Bundesverfassungsgerichts von 2022 nicht mehr pauschal verboten [bverfg-2022-1-bvr-2661-21]. Status „offen“, weil Thüringer Betreuungsentgelte und Zertifizierungskosten nicht belegt werden konnten. Windenergie (Pachterwartung, Flächenbedarf) und weitere Einnahmequellen sind seit 19.12.2026 in eigenen Einträgen in `wissen/oekonomie/` behandelt.
+Kleine Waldbesitzer verkaufen Holz meist nicht allein, sondern über forstwirtschaftliche Zusammenschlüsse (z. B. Forstbetriebsgemeinschaften). Lange übernahmen staatliche Forstverwaltungen den Verkauf mit; ein Kartellverfahren gegen Baden-Württemberg hat diese Praxis bundesweit in Frage gestellt [bgh-2018-kvr-38-17]. Seit 2017 erlaubt das Bundeswaldgesetz ausdrücklich gemeinsame Dienstleistungen bis zur Bereitstellung des Holzes, nicht aber den gemeinsamen Verkauf selbst [bwaldg-2021, § 46]. Thüringen fördert Zusammenschlüsse, die Holz bündeln, mit bis zu 2 € je Festmeter, wenn forstlich ausgebildetes Personal eingesetzt wird [tmuenf-2025-frl-forst, C 2.3]. Rund 79 % des deutschen Waldes sind PEFC-zertifiziert [pefc-2026-jahresbericht-2025]; eine Zertifizierung ist zugleich Voraussetzung für die Bundesförderung KWM [bmel-2023-rl-kwm, Nr. 4.1.2]. Windenergie auf Waldflächen ist in Thüringen seit dem Beschluss des Bundesverfassungsgerichts von 2022 nicht mehr pauschal verboten [bverfg-2022-1-bvr-2661-21]. Status „offen“; Betreuungsentgelte siehe `../alltag/betreuung-thueringenforst-fbg.md`, die PEFC-Gebühr ist seit 19.12.2026 belegt. Windenergie (Pachterwartung, Flächenbedarf) und weitere Einnahmequellen sind seit 19.12.2026 in eigenen Einträgen in `wissen/oekonomie/` behandelt.
 
 ## Grundlagen
 
@@ -36,6 +36,30 @@ Mindestgröße 500 ha; Eigenvermarktung von 3,5 fm/ha (fichtendominiert) bzw. 2,
 - PEFC: 8.846.433 ha zertifiziert (Ende 2025), rund 79 % der Waldfläche [pefc-2026-jahresbericht-2025, S. 8].
 - Bei den KWM-Bewilligungen dominiert PEFC; FSC macht nach einer FNR-Grafik im PEFC-Bericht rund 9 % der Fläche aus [pefc-2026-jahresbericht-2025, S. 17].
 - KWM erkennt das PEFC-Zusatzmodul sowie Bescheinigungen von FSC, Naturland oder vergleichbar an [bmel-2023-rl-kwm, Nr. 4.1.2].
+- **Kosten PEFC (Ergänzung 19.12.2026):** Nach der seit 14.07.2026 geltenden Gebührenordnung zahlen Waldbesitzer jährlich 10 € Sockelbetrag je Betrieb und 0,18 € je ha (auf volle ha aufgerundet), zuzüglich Mehrwertsteuer; für forstliche Zusammenschlüsse gilt derselbe Satz auf die Gesamtfläche plus 10 € je Zusammenschluss [pefc-2026-gebuehrenordnung, Kap. 2, S. 1–2]. Für 10 ha sind das 11,80 € im Jahr (eigene Rechnung). Gekündigt werden kann zum Jahresende mit Frist bis Ende des dritten Quartals [ebd., S. 1].
+- **Kosten FSC:** Eine Gebührenordnung für Waldbesitzer veröffentlicht FSC Deutschland nicht. Nach seiner Entscheidungshilfe für Kommunen kostet die Teilnahme in einer Gruppe im Schnitt 1,0 € je ha und Jahr; für einen 900-ha-Einzelbetrieb schätzt FSC 3,00 € je ha und Jahr [fsc-2024-kommunalwald-leitfaden, S. 3–4]. Die Angaben sind nicht hergeleitet.
+
+### Verkaufs- und Zahlungsbedingungen der Landesforstanstalt (AVZB) – Nachtrag 19.12.2026
+
+Die Landesforstanstalt verkauft Holz zu eigenen Allgemeinen Verkaufs- und Zahlungsbedingungen (AVZB), gültig für Verträge ab 01.09.2016. Wiedergabe des Dokuments, keine Rechtsberatung.
+
+| Regel | Inhalt | Fundstelle |
+|---|---|---|
+| Zahlungsziel | 30 Kalendertage ab Rechnungsdatum (Allgemeiner Zahlungstermin), Verzug ohne Mahnung ab dem Folgetag, Verzugszinsen nach § 288 BGB | [thueringenforst-2016-avzb-holz, §§ 20, 24, S. 9–10] |
+| Skonto | in den AVZB nicht vorgesehen | [thueringenforst-2016-avzb-holz, §§ 19–25, S. 9–11] |
+| Mengentoleranz bei Verkauf vor Einschlag | ± 10 % | [thueringenforst-2016-avzb-holz, § 2 Abs. 3, S. 4] |
+| Vorzeigung | nur auf Verlangen, binnen 10 Kalendertagen nach Bereitstellungsanzeige; Nichterscheinen gilt als Übergabe | [thueringenforst-2016-avzb-holz, § 8, S. 5–6] |
+| Gefahrübergang | mit Übergabe bzw. Absendung des Übergabeprotokolls | [thueringenforst-2016-avzb-holz, § 9, S. 6] |
+| Eigentumsübergang | erst nach voller Zahlung durch Aushändigung des Abfuhrscheins; verlängerter Eigentumsvorbehalt | [thueringenforst-2016-avzb-holz, § 10, S. 6] |
+| Abfuhr | Frist setzt der Verkäufer; Anzeige 1 Tag vorher; bei Überschreitung Lagergeld 0,1 % des Kaufpreises je Tag, höchstens 5 % | [thueringenforst-2016-avzb-holz, § 16, S. 8] |
+| Sicherheit | Abfuhr vor Zahlung ab 3.000 € Warenwert gegen selbstschuldnerische Bankbürgschaft oder Barsicherheit | [thueringenforst-2016-avzb-holz, § 23, S. 10] |
+| Mängelrüge | bei der Vorzeigung bzw. bis zur Übergabe; Splitter in Stammholz ohne Splitternachlass binnen 6 Monaten | [thueringenforst-2016-avzb-holz, § 12, S. 7] |
+| Nichtzahlung | Mahnung mit Nachfrist, dann Zweitverkauf (Einschreiben mit höchstens 3 Wochen Frist) oder Rücktritt | [thueringenforst-2016-avzb-holz, § 25, S. 11] |
+| Insektenschutz | Käufer muss auf Verlangen in Rinde gekauftes Nadelholz im Wald fristgerecht schützen | [thueringenforst-2016-avzb-holz, § 14, S. 8] |
+
+**Was davon für Privatwald gilt:** Die AVZB binden zunächst nur die Landesforstanstalt. Sie können aber durch Vereinbarung auch auf Holzverkäufe anderer Waldeigentümer angewandt werden [thueringenforst-2016-avzb-holz, § 1 Abs. 2, S. 4]; das Muster des Abfuhrscheins hat dafür ein Feld „Waldbesitzer“ [ebd., Anlage 2, S. 16]. Das passt dazu, dass Privatwaldbesitzer den Holzverkauf schriftlich der Landesforstanstalt übertragen können [thuerwaldg-2026-amtlich, § 35 Abs. 2], gegen eine Provision von 3–8 % des Nettoerlöses [thuer-5-dvo-waldg-2014, § 3 Abs. 2] (siehe `wissen/alltag/betreuung-thueringenforst-fbg.md`). Ob ThüringenForst bei solchen Verkäufen die AVZB tatsächlich einbezieht, sagen die gelesenen Quellen nicht. Wer selbst oder über eine FBG verkauft, ist an die AVZB nicht gebunden, kann sie aber als Vorlage nutzen. Nicht übertragbar sind die rein innerbehördlichen Regeln (Genehmigung durch die Zentrale, Stundung durch den Vorstand) [thueringenforst-2016-avzb-holz, §§ 2, 20, 22].
+
+**Unternehmerverträge:** Für Holzernte, Pflege und Pflanzung durch Unternehmer im Landeswald gelten die AGB-TH-Forst; andere Waldeigentümer dürfen sie ebenfalls verwenden. Sie enthalten u. a. Vertragsstrafen (0,3 % der Auftragssumme je Verzugstag, 200 € je beschädigtem Z-Baum, 250 € je Verlassen der Gasse, Deckel 5 % der Auftragssumme), eine Mängelanzeigefrist von einer Woche nach Abnahme und Abschläge bis 80 % [thueringenforst-2025-agb-forstbetriebsarbeiten, Ziff. 1, 8, 12, S. 1–4]. Kauft der Unternehmer das selbst geerntete Holz, gelten für den Kauf die AVZB [ebd., Ziff. 4.2, S. 1].
 
 ### Windenergie im Wald (Thüringen)
 
@@ -59,12 +83,14 @@ Mindestgröße 500 ha; Eigenvermarktung von 3,5 fm/ha (fichtendominiert) bzw. 2,
 ## Bedeutung für die Simulation
 
 - Option „Mitglied einer FBG“: niedrigere Vermarktungskosten, Zugang zu Förderung; Thüringer Zuschuss je fm an den Zusammenschluss.
-- Option „Zertifizierung“: Voraussetzung für die KWM-Prämie.
+- Option „Zertifizierung“: Voraussetzung für die KWM-Prämie. Für die Simulation (Ergänzung 19.12.2026): PEFC 10 €/a + 0,18 €/ha·a zzgl. MwSt. (`rn-kosten-pefc-sockel`, `rn-kosten-pefc-flaeche`); in einer FBG ist der PEFC-Anteil oft schon im Mitgliedsbeitrag enthalten (Beispiel `fbg-vogtland-2024-beitraege-versicherung`), dann nicht doppelt ansetzen. FSC als Schätzung 1,0 €/ha·a in einer Gruppe (`rn-kosten-fsc-gruppe`). Eigener Aufwand für Dokumentation ist nicht beziffert.
+- Holzverkauf nach AVZB-Muster: Zahlungseingang 30 Tage nach Rechnung; Risiko von Verlust am Polter geht mit der Übergabe auf den Käufer über; Lagergeld bei verspäteter Abfuhr 0,1 %/Tag bis 5 % (ids `avzb-*` in `wissen/zahlen/thueringenforst-downloads.json`).
 - Option „Windenergie“: nur auf Flächen in Vorranggebieten, mit Genehmigung; Pachtspanne und Flächenbedarf siehe `windenergie-im-wald.md`.
 
 ## Offene Fragen
 
+- Ob ThüringenForst bei Verkäufen für Privatwald die AVZB vereinbart, ist nicht belegt (AVZB gelesen 19.12.2026).
 - Betreuungsentgelte von ThüringenForst für Privatwald (Gebührenordnung, Stundensätze) und die heutige Organisation der Holzvermarktung in Thüringen wurden nicht belegt.
-- Kosten einer PEFC- oder FSC-Teilnahme für Kleinbesitzer sowie FSC- und Naturland-Flächen in Thüringen nicht belegt.
+- PEFC-Gebühr belegt, FSC nur als Schätzung des Standardgebers; FSC- und Naturland-Flächen in Thüringen nicht belegt.
 - Thüringer Pachtverträge für Windenergieanlagen im Privat- und Körperschaftswald und der Stand der Regionalpläne (siehe `windenergie-im-wald.md`; die Neufassung von § 10 ThürWaldG vom Februar 2024 ist dort beschrieben).
 - Ökokonto, Vertragsnaturschutz, CO2-Zertifikate, Jagdpacht, Wildbret, Bestattungswald und Brennholz-Selbstwerbung haben seit 19.12.2026 eigene Einträge in `wissen/oekonomie/`. Nicht bearbeitet: Wertholzsubmissionen.

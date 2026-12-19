@@ -4,7 +4,7 @@ thema: waldtypen
 status: umstritten
 stand: 2026-12-19
 geltung: Thüringen (Arten und Regeln); Bewertungsschwellen Sachsen; Erhaltungszustand kontinentale Region Deutschlands
-quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, arenhoevel-2017-fichte-thueringen, dwd-2024-klimamittel-1991-2020, ffk-gotha-2024-bwi4-thueringen, lwf-2009-kartieranleitung-schwarzspecht, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, bushart-suck-2008-pnv-thueringen]
+quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, arenhoevel-2017-fichte-thueringen, dwd-2024-klimamittel-1991-2020, ffk-gotha-2024-bwi4-thueringen, lwf-2009-kartieranleitung-schwarzspecht, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen]
 ---
 
 # Hainsimsen-Buchenwald (LRT 9110)
@@ -53,7 +53,7 @@ Als Grundeinheiten (Standortpotenzial) nennt das Werk: Typischer Hainsimsen-Buch
 | Moosschicht | *Polytrichum formosum*, *Dicranella heteromalla*, *Dicranum scoparium*, *Hypnum cupressiforme*, *Pseudotaxiphyllum elegans* | [lfulg-2009-kbs-wald-lrt-sachsen, S. 5] (Sachsen) |
 | Pilze | keine Fachquelle mit Artenliste gefunden | – |
 
-**Fauna.** Eine LRT-spezifische Tierartenliste liegt nicht vor. Belegt ist: Der Schwarzspecht (*Dryocopus martius*) legt seine Höhlen fast überall in Buchen an, bevorzugt in langschäftigen, glattrindigen Stämmen über 35–40 cm Durchmesser in Beständen ab 80–100 Jahren [lwf-2009-kartieranleitung-schwarzspecht, S. 2–3]; seine Höhlen nutzt die Hohltaube [lauterbach-2010-waldnaturschutz-vogelschutzgebiete, S. 15, Tab. 4]. Siehe `../oekologie/schwarzspecht-hoehlennutzer.md`, `../oekologie/waldfledermaeuse.md`.
+**Fauna.** Eine LRT-spezifische Tierartenliste liegt nicht vor. Belegt ist: Der Schwarzspecht (*Dryocopus martius*) legt seine Höhlen fast überall in Buchen an, bevorzugt in langschäftigen, glattrindigen Stämmen über 35–40 cm Durchmesser in Beständen ab 80–100 Jahren [lwf-2009-kartieranleitung-schwarzspecht, S. 2–3]; seine Höhlen nutzt die Hohltaube [lauterbach-2010-waldnaturschutz-vogelschutzgebiete, S. 15, Tab. 4]. Siehe `../arten/schwarzspecht-hoehlennutzer.md`, `../arten/waldfledermaeuse.md`.
 
 ## Zahlen
 
@@ -71,6 +71,8 @@ Als Grundeinheiten (Standortpotenzial) nennt das Werk: Typischer Hainsimsen-Buch
 Die Thüringer Fläche des LRT 9110 wurde in keiner frei zugänglichen Quelle gefunden.
 
 ## Erhaltungszustand
+
+Thüringer Bewertungsschema (Nachtrag 19.12.2026): Die Forstverwaltung bewertet einzelne Flächen nach einem eigenen Schema von 2004 [tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, S. 2]. Für 9110 (gemeinsame Matrix mit 9130) gilt: Biotop- und Altbäume A > 6, B > 3, C < 3 je ha; starkes Totholz A > 3, B > 1, C < 1 Stück je ha; Raumstruktur A mit mehr als drei Entwicklungsphasen und über 50 % mittlerem oder starkem Baumholz, B zwei Phasen und über 20 %; Zerschneidung C ab über 35 lfm befestigter Wege je ha [ebd., Matrix S. 1 von 5]. Die oben genannten sächsischen Schwellen sind damit für Thüringen durch Landeswerte ersetzt; sie liegen fast gleich. Übersicht: `ffh-wald-lrt-bewertung-thueringen.md`.
 
 Kontinentale Region Deutschlands: günstig, Trend sich verbessernd (Berichte 2019 und 2025) [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder; hlnug-2025-lrt-vergleich-he-de, Tabelle]. In der atlantischen Region war er 2019 unzureichend [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder]. Landeswerte Thüringen: nicht gefunden.
 

@@ -4,7 +4,7 @@ thema: wild-jagd
 status: umstritten
 stand: 2026-12-19
 geltung: Deutschland, Thüringen
-quellen: [bauhus-2024-einordnung-bwi-2022, tlt-2023-drs-7-8217-wiwaldi, tlt-2023-drs-7-7668-rehwild, tlt-2023-drs-7-7755-rotwild, tlt-2017-drs-6-4860-jagd-suedthueringen, thjg-2025, goeckel-2012-wuchshuellen-kostenvergleich, wbw-2021-anpassung-klimawandel]
+quellen: [bauhus-2024-einordnung-bwi-2022, tlt-2023-drs-7-8217-wiwaldi, tlt-2023-drs-7-7668-rehwild, tlt-2023-drs-7-7755-rotwild, tlt-2017-drs-6-4860-jagd-suedthueringen, thjg-2025, goeckel-2012-wuchshuellen-kostenvergleich, wbw-2021-anpassung-klimawandel, pefc-thueringen-2015-waldbericht, pefc-thueringen-2025-waldbericht]
 ---
 
 # Wildeinfluss auf die Waldverjüngung
@@ -26,6 +26,21 @@ Reh-, Rot-, Dam- und Muffelwild fressen Knospen und Triebe junger Bäume (Verbis
 **Befund der Bundeswaldinventur 2022 (nach dem Wissenschaftlichen Beirat für Waldpolitik).** Über alle Baumarten wird etwa ein Viertel der Jungwüchse von 20–130 cm Höhe durch Wildverbiss in der Vitalität geschädigt; in 20 % der Fälle ist die Terminalknospe betroffen. Zwischen den Eigentumsarten gibt es nur geringe Unterschiede, im Staatswald tendenziell etwas weniger Verbiss. Selbst in gezäunten Flächen liegt der Anteil verbissener Pflanzen nur wenig niedriger als ohne Zaun. Edellaubbäume und Weichlaubhölzer werden bevorzugt verbissen, Fichte und Kiefer am wenigsten. Der Beirat sieht deshalb die Gefahr, dass aus artenreichen Jungwüchsen wieder artenarme Bestände aus Fichte, Kiefer und Buche werden. Er betont zugleich, dass die BWI-Verbissaufnahme nur bedingt geeignet ist, den künftigen Verjüngungserfolg zu beurteilen [bauhus-2024-einordnung-bwi-2022, S. 14].
 
 **Thüringen.** Nach Auskunft der Landesregierung verbeißen alle vier wiederkäuenden Schalenwildarten die Baumarten, die vor Ort vorkommen: in Hochlagen meist die Fichte, in tieferen Lagen Ahorn, Esche, Eiche oder Buche [tlt-2023-drs-7-8217-wiwaldi, S. 2]. Das forstliche Gutachten erfasste Verbiss und Schäle auf einem landesweiten 150-ha-Raster; die letzte Erhebung war im Frühjahr 2022 [tlt-2023-drs-7-7668-rehwild, S. 2–3]. Die Ergebnisse selbst (Prozentwerte je Kreis) waren in den gelesenen Quellen nicht enthalten. In den Rotwild-Einstandsgebieten waren nach einer Satellitenauswertung vom Juli 2022 zwischen 14 % und 30 % der Waldfläche Kalamitätsflächen (Sturm, Dürre, Borkenkäfer) [tlt-2023-drs-7-7755-rotwild, S. 2, Antwort zu Frage 5].
+
+**Thüringen, landesweite Ergebnisse 2007–2013.** Der regionale PEFC-Waldbericht 2015 veröffentlicht Landesmittel der Thüringer Verbiss- und Schälinventur [pefc-thueringen-2015-waldbericht, S. 114–117]:
+
+| Baumart(engruppe) | Leittriebverbiss 2007 | 2010 | 2013 |
+|---|---|---|---|
+| Fichte | 5,3 % | 4,0 % | 7,1 % |
+| Kiefer | 6,1 % | 5,9 % | 13,1 % |
+| Lärche | 6,4 % | 11,3 % | 15,2 % |
+| Buche | 8,7 % | 14,2 % | 16,9 % |
+| Eiche | 31,5 % | 44,4 % | 41,4 % |
+| Edellaubholz | 41,6 % | 52,3 % | 56,6 % |
+| sonstiges Laubholz | 27,3 % | 37,2 % | 44,7 % |
+| Mischbaumarten zusammen | 30,1 % | 40,4 % | 44,2 % |
+
+Quelle der Tabelle: [pefc-thueringen-2015-waldbericht, S. 115, Tab. 4.38]. Neue Schälschäden 2013: Fichte 5,2 % (als tolerierbar galten 1 %), Buche 1,6 % (1 %), Edellaubholz 14,1 % (2 %); in Rotwildgebieten waren 61,5 % der Fichten aufgelaufen geschält [pefc-thueringen-2015-waldbericht, S. 116, Tab. 4.39–4.40]. Rund 10.340 ha, etwa 2 % des Holzbodens, waren gezäunt [pefc-thueringen-2015-waldbericht, S. 117]. Als Ziele bis 2025 nannte der Bericht neue Schälschäden bei Fichte und Buche unter 1 % und Verbiss der Mischbaumarten unter 25 % [pefc-thueringen-2015-waldbericht, S. 119]. Der Bericht 2025 nennt Verbisswerte nur aus der BWI 4 (z. B. Eiche 26,8 %, Buche 15 %, Fichte 2 %) [pefc-thueringen-2025-waldbericht, S. 80, Tab. 14]; weil Aufnahmeverfahren und Grundgesamtheit verschieden sind, lässt sich daraus nicht ablesen, ob das Ziel erreicht wurde.
 
 **Schutzkosten.** Ein Kostenvergleich aus Baden-Württemberg mit Preisen von 2012 nennt [goeckel-2012-wuchshuellen-kostenvergleich, Abschnitte „Grundlagen“ und „Wuchshülle versus Zaun“]:
 
@@ -69,7 +84,7 @@ Status deshalb `umstritten`: Die Höhe des Verbisses ist bundesweit belegt; wie 
 
 ## Offene Fragen
 
-- Ergebnisse des Thüringer forstlichen Gutachtens 2022 (Verbiss- und Schälprozente je Kreis, je Baumart).
+- Ergebnisse des Thüringer forstlichen Gutachtens nach 2013, zuletzt 2022 (Verbiss- und Schälprozente je Kreis, je Baumart); Landesmittel liegen bisher nur bis 2013 vor (PEFC-Bericht 2015).
 - Offizielle BWI-2022-Tabelle zum Verbiss je Baumart (Thünen-Portal beim Abruf gesperrt).
 - Aktuelle Kosten für Zaunbau und Einzelschutz in Thüringen.
 - Die vom Wissenschaftlichen Beirat für Waldpolitik vorgeschlagene Änderung der Jagdgesetze ist im Gutachten nur für selbst jagende Eigentümer skizziert (Wegfall technischer und zeitlicher Beschränkungen). Für Jagdgenossenschaften im Kleinprivatwald nennt es keine konkrete Lösung [wbw-2021-anpassung-klimawandel, S. 87, S. 134].

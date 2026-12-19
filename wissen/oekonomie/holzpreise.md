@@ -2,9 +2,9 @@
 titel: Holzpreise – Preisindex, Euro-Preise je Sortiment und der Preissturz nach den Kalamitäten
 thema: oekonomie
 status: belegt
-stand: 2026-12-18
-geltung: Deutschland (Index, Staatsforsten); Sachsen-Anhalt (Euro-Preise Landesbetrieb); keine Thüringer Preisreihe
-quellen: [destatis-2026-erzeugerpreise-holz, bmleh-2026-holzmarktbericht-2025, lzw-st-2025-holzpreisstatistik, lzw-st-2020-holzpreisstatistik, bmleh-2026-tbn-forst-2024, bmel-2024-bwi4-broschuere]
+stand: 2026-12-19
+geltung: Deutschland (Index, Staatsforsten, 2015–2026); Sachsen-Anhalt (Euro-Preise Landesbetrieb); Wertholz Thüringen und Sachsen; keine Thüringer Preisreihe nach Sortiment
+quellen: [destatis-2026-erzeugerpreise-holz, bmleh-2026-holzmarktbericht-2025, lzw-st-2025-holzpreisstatistik, lzw-st-2020-holzpreisstatistik, bmleh-2026-tbn-forst-2024, bmel-2024-bwi4-broschuere, bmel-2022-holzmarktbericht-2021, thueringenforst-2026-holzsubmission, sachsenforst-2026-submission-baumartenerloese]
 ---
 
 # Holzpreise
@@ -49,6 +49,24 @@ Holzpreise schwanken stark. Als 2018–2020 Stürme, Dürre und Borkenkäfer rie
 
 [bmleh-2026-holzmarktbericht-2025, S. 14]
 
+**Nachtrag 2026-12-19: Jahre vor der Kalamität (2015 = 100).** Der Holzmarktbericht 2021 zeigt dieselbe Indexreihe ab 2015 [bmel-2022-holzmarktbericht-2021, Druckseite 11]:
+
+| Sorte | 2016 | 2017 | 2018 | 2019 |
+|---|---|---|---|---|
+| Rohholz insgesamt | 95,4 | 95,2 | 93,6 | 81,3 |
+| Stammholz insgesamt | 95,9 | 97,8 | 95,4 | 80,8 |
+| Industrieholz insgesamt | 93,5 | 85,6 | 86,9 | 79,8 |
+| Fichte B | 95,8 | 97,0 | 95,2 | 81,7 |
+| Kiefer B | 96,1 | 96,2 | 96,5 | 87,7 |
+| Buche B | 99,3 | 100,9 | 104,7 | 104,8 |
+| Eiche B | 103,8 | 105,8 | 111,3 | 114,9 |
+| Industrieholz Fichte | 92,3 | 83,7 | 82,2 | 67,1 |
+| Industrieholz Kiefer | 92,9 | 86,7 | 90,8 | 77,0 |
+| Industrieholz Buche | 95,7 | 87,4 | 89,2 | 94,1 |
+| Brennholz Buche | 96,9 | 94,0 | 97,1 | 94,6 |
+
+Industrieholz Kiefer lag danach bei 61,4 (2020), 70,2 (2021) [bmel-2022-holzmarktbericht-2021, Druckseite 11], 95,0 (2022), 114,6 (2023), 99,2 (2024) und 112,9 (2025) [bmleh-2026-holzmarktbericht-2025, S. 14]. Damit liegt eine durchgehende Jahresreihe 2015–2025 vor. Die Werte 2019–2021 stimmen in beiden Berichten überein.
+
 ### Euro-Preise Landesbetrieb Sachsen-Anhalt (€/Fm o. R.)
 
 | Sortiment | Mittel 2016–2019 | Mittel 2022–2024 |
@@ -86,9 +104,11 @@ Holz nach einer Kalamität verkaufen zu müssen heißt, zum ungünstigsten Zeitp
 
 - Euro-Preise je Sortiment (Sachsen-Anhalt 2022–2024) als Grundpreise; ids `holzpreis-st-*` in `wissen/zahlen/oekonomie.json`.
 - Preisschwankung über den Index modellieren: Ein Kalamitätsjahr kann Nadelholzpreise auf etwa 70 % (Stammholz) bzw. 50 % (Industrieholz) des Normalniveaus drücken; Laubholz blieb in den Daten fast stabil. Die Übertragung als Spielregel ist eine eigene Vereinfachung.
+- Nachtrag 2026-12-19, für die Simulation: Der Preisindex liegt jetzt je Sorte als Jahresreihe 2015–2025 vor (ids `holzpreisindex-*` in `wissen/zahlen/oekonomie.json` ab 2019/2020, `pk-holzpreisindex-*` in `wissen/zahlen/preise-kosten-nachtrag.json` für 2016–2019 und Industrieholz Kiefer). Für einen Preisfaktor je Jahr kann man die Sachsen-Anhalt-Grundpreise (Mittel 2022–2024) durch das Indexmittel derselben Sorte 2022–2024 teilen und mit dem Index des Simulationsjahres multiplizieren. Das ist eine eigene Modellannahme. Vor der Kalamität (2016–2018) lagen die Nadelholzsorten (Stamm- und Industrieholz) bei 82–97, die Laubholzsorten bei 87–111 (eigene Auszählung der Tabelle oben).
+- Wertholz: Thüringer Submission Eiche im Mittel 583 €/m³ (2025) [thueringenforst-2026-holzsubmission]; sächsische Submission 2026 Stieleiche 822,78 €/fm netto [sachsenforst-2026-submission-baumartenerloese, S. 1]. Beides nur für einzelne Spitzenstämme.
 
 ## Offene Fragen
 
-- Thüringer Holzpreise (ThüringenForst-Verkaufspreise, Submissionsergebnisse Wertholz) wurden nicht frei gefunden.
-- Ergebnisse von Wertholzsubmissionen (Versteigerungen besonders wertvoller Stämme) in Thüringen sind nicht belegt.
+- Thüringer Sortimentspreise (ThüringenForst-Verkaufspreise je Güte und Stärke) wurden nicht frei gefunden; Thüringer Preisspannen gibt es nur für 2022 (siehe Eintrag holzpreise-thueringen).
+- Submissionsmittel in Thüringen gibt es nur für Eiche (2024, 2025), nicht für andere Baumarten.
 - Ob die Preise in Sachsen-Anhalt Umsatzsteuer enthalten und für welchen Lieferort sie gelten, steht nicht in der Quelle.

@@ -4,7 +4,7 @@ thema: waldtypen
 status: belegt
 stand: 2026-12-19
 geltung: Thüringen, vor allem Thüringer Gebirge und Vogtland
-quellen: [tlubn-2021-rote-listen-thueringen, ffk-gotha-2024-bwi4-thueringen, arenhoevel-2017-fichte-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, gauer-kroiher-2012-wuchsgebiete, dwd-2024-klimamittel-1991-2020, thueringenforst-2026-waldschutzinfo-buchdrucker, thueringenforst-2026-waldschutzinfo-waldbrand, thueringenforst-2017-raufusshuhnbericht-mi, huth-2020-wiederbewaldung-kyrill, pefc-thueringen-2025-waldbericht, bushart-suck-2008-pnv-thueringen]
+quellen: [tlubn-2021-rote-listen-thueringen, ffk-gotha-2024-bwi4-thueringen, arenhoevel-2017-fichte-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, gauer-kroiher-2012-wuchsgebiete, dwd-2024-klimamittel-1991-2020, thueringenforst-2026-waldschutzinfo-buchdrucker, thueringenforst-2026-waldschutzinfo-waldbrand, thueringenforst-2017-raufusshuhnbericht-mi, huth-2020-wiederbewaldung-kyrill, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, bushart-suck-2008-pnv-thueringen]
 ---
 
 # Fichtenforst im Mittelgebirge
@@ -24,7 +24,7 @@ Ein **Forst** ist ein vom Menschen begründeter Wirtschaftswald, dessen Baumarte
 **Arten.** Eine eigene Fachquelle mit Artenlisten der Bodenvegetation, Moose, Pilze und Tiere von Thüringer Fichtenforsten wurde nicht gefunden. Belegt sind nur:
 - Baumschicht: Fichte, beigemischt Lärche, Douglasie, Buche (Baumartenstatistik, [ffk-gotha-2024-bwi4-thueringen, S. 4]).
 - Für die natürlichen Fichtenwälder der Kammlagen nennt der Steckbrief 9410 Heidelbeere, Wolliges Reitgras, Draht-Schmiele usw. (siehe `bergmischwald-und-fichtenwald-9410.md`). Ob diese Arten in den Wirtschaftsforsten der tieferen Lagen in gleicher Weise vorkommen, ist nicht belegt.
-- Fauna: Auerhuhn und Haselhuhn sind in Thüringen vom Aussterben bedroht und brauchen nach ThüringenForst alte, lichte Wälder; ThüringenForst hat in Ostthüringer Forstämtern auf 170 ha Fichte gezielt entnommen („Entfichtung“), um lichte Strukturen zu schaffen [thueringenforst-2017-raufusshuhnbericht-mi, Seite 1]. Siehe `../oekologie/auerhuhn.md`.
+- Fauna: Auerhuhn und Haselhuhn sind in Thüringen vom Aussterben bedroht und brauchen nach ThüringenForst alte, lichte Wälder; ThüringenForst hat in Ostthüringer Forstämtern auf 170 ha Fichte gezielt entnommen („Entfichtung“), um lichte Strukturen zu schaffen [thueringenforst-2017-raufusshuhnbericht-mi, Seite 1]. Siehe `../arten/auerhuhn.md`.
 
 ## Zahlen
 
@@ -38,7 +38,13 @@ Ein **Forst** ist ein vom Menschen begründeter Wirtschaftswald, dessen Baumarte
 | Fichten-Vorrat | 384 Vfm/ha (+46 seit 2002) | BWI 3, 2012 | [arenhoevel-2017-fichte-thueringen, S. 82] |
 | Fichten-Zuwachs | 13,2 → 11,5 m³/ha/Jahr | 2002–2012 → 2012–2022 | [ffk-gotha-2024-bwi4-thueringen, S. 9] |
 | Fichtentyp in der Jungbestockung | 29,2 % | 2022 | [ffk-gotha-2024-bwi4-thueringen, S. 11] |
+| Fichtenanteil einschließlich Tanne (0,1 %) und Douglasie (0,4 %) | 38,8 % | BWI 3, 2012 | [pefc-thueringen-2015-waldbericht, S. 95, Abb. 4.27] |
+| Fichte: Abgang (Nutzung und Mortalität) gegenüber Zuwachs | 13,6 gegenüber 13,2 Vfm/ha/Jahr | 2002–2012 | [pefc-thueringen-2015-waldbericht, S. 88] |
+| Anteil Fichte an der Nutzungsmenge | 60,3 % | 2002–2012 | [pefc-thueringen-2015-waldbericht, S. 89, Tab. 4.30] |
 | Verbiss Fichte in Verjüngung | 2 % | BWI 4 | [pefc-thueringen-2025-waldbericht, S. 80, Tab. 14] |
+| Leittriebverbiss Fichte (Thüringer Verbissinventur, anderes Verfahren als BWI) | 5,3 / 4,0 / 7,1 % | 2007 / 2010 / 2013 | [pefc-thueringen-2015-waldbericht, S. 115, Tab. 4.38] |
+| Neue Schälschäden Fichte (tolerierbar 1 %) | 2,9 / 4,1 / 5,2 % | 2007 / 2010 / 2013 | [pefc-thueringen-2015-waldbericht, S. 116, Tab. 4.39] |
+| Buchdrucker-Stehendbefall | 150.907 / 16.719 / 113.925 fm | 2009 / 2011 / 2013 | [pefc-thueringen-2015-waldbericht, S. 46, Tab. 4.10] |
 | Kyrill 2007 | 3 Mio. fm, 88,5 % Fichte | Thüringen | [arenhoevel-2017-fichte-thueringen, S. 83, Tab. 2] |
 | Kyrill-Kahlflächen | etwa 6.300 ha | Thüringen | [huth-2020-wiederbewaldung-kyrill, S. 12] |
 | Schneebruch Thüringer Wald 12/1981 | 5 Mio. fm | Thüringen | [arenhoevel-2017-fichte-thueringen, S. 83, Tab. 2] |

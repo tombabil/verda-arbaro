@@ -4,7 +4,7 @@ thema: waldbau
 status: umstritten
 stand: 2026-12-19
 geltung: Mitteleuropa (Schweiz, Schwarzwald, Schwäbisch-Fränkischer Wald, Thüringen)
-quellen: [schall-2018-bewirtschaftung-biodiversitaet-buche, zingg-2011-warum-plentern, zingg-2012-ueberall-plentern, lenk-kenk-2007-wachstum-plenterwald, lenk-kenk-2007-sorten-risiken-plenterwald, sommerfeld-hein-2017-dannecker-plenterbetrieb, hessenmoeller-2018-buchenplenterwald-thueringen, hessenforst-2021-waldbaufibel, allgaier-2017-naturnaher-waldbau-klimawandel]
+quellen: [schall-2018-bewirtschaftung-biodiversitaet-buche, zingg-2011-warum-plentern, zingg-2012-ueberall-plentern, lenk-kenk-2007-wachstum-plenterwald, lenk-kenk-2007-sorten-risiken-plenterwald, sommerfeld-hein-2017-dannecker-plenterbetrieb, hessenmoeller-2018-buchenplenterwald-thueringen, hessenforst-2021-waldbaufibel, allgaier-2017-naturnaher-waldbau-klimawandel, fritzlar-biehl-2006-buchenplenterwald-hainich, forstbw-2014-richtlinie-waldentwicklungstypen, thueringenforst-2015-dienstordnung-waldbau]
 ---
 
 # Plenterwald
@@ -48,6 +48,8 @@ Der Plenterwald ist die feinste Form des Dauerwalds: Auf kleinster Fläche stehe
 | Möglicher Gleichgewichtsvorrat | 400–500 m³/ha (wüchsige Standorte), 200–300 m³/ha (Hochlagen) | Schweiz, Tanne-Fichte(-Buche) | [zingg-2011-warum-plentern, Abschnitt Naturnah …] |
 | Vorrat Dannecker-Betrieb 2015 | 540 Vfm/ha, plenterartiges Stratum knapp 600 Vfm/ha | Schwäbisch-Fränkischer Wald | [sommerfeld-hein-2017-dannecker-plenterbetrieb, Abschnitt Vorratsentwicklung] |
 | Zielvorrat Buchenplenterwald | 296–352 m³/ha (Zieldurchmesser 65 cm), 320–377 m³/ha (70 cm) | Hainich-Dün, Thüringen | [hessenmoeller-2018-buchenplenterwald-thueringen, S. 673, Tab. 1] |
+| Zielvorrat Buchenplenterbestände nach Thüringer Behandlungsrichtlinie 2000 (Wiedergabe, Richtlinie nicht gelesen) | Oberhöhe bis 26 m: 180–240; 26–32 m: 240–300; 32–38 m: 300–360 Vfm/ha | Thüringen | [fritzlar-biehl-2006-buchenplenterwald-hainich, S. 24, Tab. 2] |
+| Gleichgewichtsvorrat Buchen-Laubbaum-Dauerwald / Buchen-Nadelbaum-Dauerwald | 250–400 / 300–450 Vfm/ha | Baden-Württemberg (im Anhalt an Thüringen 2004) | [forstbw-2014-richtlinie-waldentwicklungstypen, S. 21, 28] |
 | Volumenzuwachs | etwa 11 Vfm/ha/Jahr (1950–2001) | Schwarzwald, Tanne-Fichte | [lenk-kenk-2007-wachstum-plenterwald, Abschnitt Vorrat und Volumenzuwachs] |
 | Volumenzuwachs Buchenplenterwald | 7,2 ± 0,4 m³/ha/Jahr; Tabelle 6,7–7,7 | Hainich-Dün | [hessenmoeller-2018-buchenplenterwald-thueringen, S. 673, 675] |
 | Eingriffsintervall | etwa 5 Jahre | Schwarzwald | [lenk-kenk-2007-wachstum-plenterwald, Abschnitt Die Versuche] |
@@ -90,6 +92,7 @@ Plenterwald eignet sich auch für kleine Flächen, weil sich immer wieder ähnli
 - Eingriff alle 5–10 Jahre; Nutzung etwa gleich Zuwachs; zu hoher Vorrat (über etwa 500–600 m³/ha bei Nadelholz, über etwa 380 m³/ha bei Buche) blockiert Verjüngung; zu starker Eingriff senkt den Zuwachs für Jahrzehnte.
 - Ohne Eingriff kippt der Zustand nach 20–50 Jahren in einen einschichtigen Bestand.
 - Startwerte Zuwachs: Tanne-Fichte etwa 11 Vfm/ha/Jahr, Buche etwa 7 m³/ha/Jahr; Schadholz 1,5–2,0 Efm/ha/Jahr.
+- Im Staatswald Thüringens ist der mehrschichtige Bestand (Wuchsklasse 4b) der einzige Ort für den „Plenterhieb“. Vorrang hat dort der Erhalt des Plentergleichgewichts; überbevorratete Durchmesserklassen werden zuerst genutzt [thueringenforst-2015-dienstordnung-waldbau, S. 20–21, 26]. Einen Zielvorrat nennt die DO nicht; als Korridor für Buche dienen die Werte der Richtlinie 2000 nach Oberhöhe (siehe Tabelle).
 
 ## Offene Fragen
 

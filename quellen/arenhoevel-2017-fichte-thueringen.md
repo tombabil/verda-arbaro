@@ -38,4 +38,4 @@ Beitrag von Fachleuten von ThüringenForst (Forstliches Forschungs- und Kompeten
 
 ## Grenzen
 
-Die Dienstordnung Waldbau selbst wurde nicht gefunden und nicht gelesen; Aussagen über sie stammen aus diesem Beitrag. Lizenz nicht angegeben.
+Die Dienstordnung Waldbau selbst wurde nicht gefunden und nicht gelesen; Aussagen über sie stammen aus diesem Beitrag. Berichtigt 19.12.2026: Die DO ist inzwischen gelesen (Steckbrief `thueringenforst-2015-dienstordnung-waldbau`). Leitbild, Mindestmischung von 20 % und die Obergrenze von 1.800 Fichten je ha stimmen mit dem Beitrag überein. Die Eingriffsstärken in fm/ha (50–60, höchstens 90) stehen dagegen nicht in der DO. Lizenz nicht angegeben.

@@ -4,7 +4,7 @@ thema: waldtypen
 status: belegt
 stand: 2026-12-19
 geltung: Thüringen (Ansprache, Arten); Erfassung, Untertypen und Beeinträchtigungen Sachsen; Tierarten Bayern; Erhaltungszustand kontinentale Region Deutschlands
-quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, rlz-2026-artenlisten-saeugetiere-amphibien, bushart-suck-2008-pnv-thueringen]
+quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, rlz-2026-artenlisten-saeugetiere-amphibien, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen]
 ---
 
 # Moorwälder (LRT 91D0*)
@@ -40,7 +40,7 @@ Moorwälder wachsen auf Torf: Birken, Waldkiefern oder Fichten bilden auf nassen
 
 Das Kleine Zweiblatt (*Listera cordata*), eine Orchidee der Thüringer Moorwald-Liste, ist in Thüringen vom Aussterben bedroht und kommt landesweit nur noch im Hangquellmoor Siegelbach (Landkreis Gotha) vor; ThüringenForst verschattet die Pflanzen dort künstlich mit Netzen, um nach Auflichtung der Verdunstung entgegenzuwirken [tmuen-2024-lage-der-natur-thueringen, S. 82; Zuordnung zum wissenschaftlichen Namen nach tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 91D0].
 
-**Tierarten (bayerische Liste)** [lfu-lwf-2022-handbuch-lrt-bayern, Anlage IV, PDF-S. 196]: Birkhuhn, Auerhuhn; Kreuzotter, Waldeidechse, Moorfrosch; Laufkäfer *Carabus menetriesi* (prioritäre Art des Anhangs II der FFH-Richtlinie); Hochmoor-Gelbling *Colias palaeno*; Schwimmkäfer. Der Moorfrosch (*Rana arvalis*) ist bundesweit gefährdet [rlz-2026-artenlisten-saeugetiere-amphibien, Listenseite Amphibien]. Thüringer Status 2021 [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]: Birkhuhn 0 (letzter Nachweis 1995), Auerhuhn 1, Kreuzotter 1 (schlechter als zuvor), Waldeidechse 3 (schlechter als zuvor), Moorfrosch 2, Hochmoor-Gelbling 0; *Carabus menetriesi* steht nicht in der Thüringer Liste. Von der bayerischen Tierliste sind damit zwei Arten in Thüringen ausgestorben. Für das Auerhuhn siehe `../oekologie/auerhuhn.md`.
+**Tierarten (bayerische Liste)** [lfu-lwf-2022-handbuch-lrt-bayern, Anlage IV, PDF-S. 196]: Birkhuhn, Auerhuhn; Kreuzotter, Waldeidechse, Moorfrosch; Laufkäfer *Carabus menetriesi* (prioritäre Art des Anhangs II der FFH-Richtlinie); Hochmoor-Gelbling *Colias palaeno*; Schwimmkäfer. Der Moorfrosch (*Rana arvalis*) ist bundesweit gefährdet [rlz-2026-artenlisten-saeugetiere-amphibien, Listenseite Amphibien]. Thüringer Status 2021 [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]: Birkhuhn 0 (letzter Nachweis 1995), Auerhuhn 1, Kreuzotter 1 (schlechter als zuvor), Waldeidechse 3 (schlechter als zuvor), Moorfrosch 2, Hochmoor-Gelbling 0; *Carabus menetriesi* steht nicht in der Thüringer Liste. Von der bayerischen Tierliste sind damit zwei Arten in Thüringen ausgestorben. Für das Auerhuhn siehe `../arten/auerhuhn.md`.
 
 ## Zahlen
 
@@ -55,6 +55,8 @@ Das Kleine Zweiblatt (*Listera cordata*), eine Orchidee der Thüringer Moorwald-
 | Beeinträchtigung „Veränderung des Torfkörpers“ | B: 10–50 % der Fläche; C: über 50 % | Sachsen | [lfulg-2009-kbs-wald-lrt-sachsen, S. 34] |
 
 ## Erhaltungszustand
+
+Thüringer Bewertungsschema (Nachtrag 19.12.2026): Die Forstverwaltung bewertet einzelne Flächen nach einem eigenen Schema von 2004 [tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, S. 2]. Für 91D0 (prioritär, Matrix mit 9180 und 91E0): Baumartenanteile A 100 % lebensraumtypische Gehölze, B über 90 %; für A mindestens drei Entwicklungsphasen mit einer Baumholzphase; wirksame Entwässerung auf über 1/3 der Fläche führt zu C; A bei den Beeinträchtigungen nur ohne forstliche Nutzung und ohne Weg [ebd., S. 8; Matrix S. 4 von 5]. Übersicht: `ffh-wald-lrt-bewertung-thueringen.md`.
 
 Kontinentale Region Deutschlands 2025 (Verbreitung / Fläche / Strukturen und Funktionen / Zukunftsaussichten / gesamt): U1 / U1 / U2 / U2 / U2; 2019 gesamt ebenfalls U2. Der Trend 2025 ist nach unserer Lesart der schwer lesbaren Tabelle „sich verschlechternd“ [hlnug-2025-lrt-vergleich-he-de, Tabelle]. Thüringer Landeswerte wurden nicht gefunden.
 

@@ -2,9 +2,9 @@
 titel: Jagdpacht, Eigenbewirtschaftung und Jagderlaubnis
 thema: wild-jagd
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland, Schwerpunkt Thüringen
-quellen: [bjagdg-2026, thjg-2025, hjagdg-2026, ljagdg-bln-2018, ljg-rp-2025, tlt-2017-drs-6-4860-jagd-suedthueringen]
+quellen: [bjagdg-2026, thjg-2025, hjagdg-2026, ljagdg-bln-2018, ljg-rp-2025, tlt-2017-drs-6-4860-jagd-suedthueringen, gera-2025-jagdverpachtung]
 ---
 
 # Jagdpacht, Eigenbewirtschaftung und Jagderlaubnis
@@ -34,7 +34,9 @@ Wer einen Jagdbezirk innehat, kann die Jagd verpachten, selbst ausüben oder dur
 
 **Jagderlaubnis (Begehungsschein).** Die Erteilung von Jagderlaubnisscheinen regeln die Länder [bjagdg-2026, § 11 Abs. 1]. In Thüringen gelten für entgeltliche Jagderlaubnisse einige Pachtregeln entsprechend: Schriftform und Jahresjagdschein-Voraussetzung (§ 11 Abs. 4 Satz 1 und Abs. 5 BJagdG), Anzeigepflicht und Erlöschen (§§ 12, 13 BJagdG), die Höchstzahl der Personen und die Höchstfläche (§§ 15 Abs. 1, 16 ThJG). Das gilt nicht, wenn die Jagd nur vorübergehend für weniger als drei Monate überlassen wird [thjg-2025, § 17 Abs. 2]. Der Jagdgast wird dadurch nicht Jagdausübungsberechtigter [thjg-2025, § 17 Abs. 4].
 
-**Beispiel Landesforst Thüringen (Dienstordnung, Stand 2013).** Die Dienstordnung sieht Pirschbezirke von in der Regel 50 bis 100 ha vor, die per Jagderlaubnis für ein Kalenderjahr vergeben werden. Landesjagdbezirke dürfen nur mit Genehmigung der Zentrale verpachtet werden, im Meistgebotsverfahren nach öffentlicher Ausschreibung, mit Mindestpachtpreis; die Pachtfläche soll 200 ha nicht überschreiten. Wie viel Fläche tatsächlich verpachtet ist, nennt die Quelle nicht. Grundsatz: Der Waldzustand ist das vorrangige Kriterium erfolgreicher Jagd [tlt-2017-drs-6-4860-jagd-suedthueringen, Anlage DO Jagd Nr. 1 und 4.2.2].
+**Beispiel Landesforst Thüringen (Dienstordnung, Stand 2013).** Die Dienstordnung sieht Pirschbezirke von in der Regel 50 bis 100 ha vor, die per Jagderlaubnis für ein Kalenderjahr vergeben werden. Landesjagdbezirke dürfen nur mit Genehmigung der Zentrale verpachtet werden, im Meistgebotsverfahren nach öffentlicher Ausschreibung, mit Mindestpachtpreis; die Pachtfläche soll 200 ha nicht überschreiten. Wie viel Fläche tatsächlich verpachtet ist, nennt die Quelle nicht. Grundsatz: Der Waldzustand ist das vorrangige Kriterium erfolgreicher Jagd [tlt-2017-drs-6-4860-jagd-suedthueringen, Anlage DO Jagd Nr. 1 und 4.2.2]. Die Anlagen der Dienstordnung nennen Entgelte (netto, Stand 26.03.2013): Für eine Jagderlaubnis im Pirschbezirk mindestens 6 € je ha und Jahr, in allen drei Modulen („Waldumbau I“, „Waldumbau II“, „Wildbret“); je angefangene 50 ha darf ein Mitjäger unentgeltlich mitjagen [tlt-2017-drs-6-4860-jagd-suedthueringen, Anlage 5b und 5c, S. 20–21 der Anlage]. Kurzzeitige Jagderlaubnisse im Landesjagdbezirk kosten mindestens 100 € („Maijagd“, ein Monat) bzw. 150 € je Monat („Sommerjagd“, August und September) [ebd., Anlage 5d, S. 23 der Anlage]. Ob diese Sätze 2026 noch gelten, ist nicht belegt; die heutige Seite von ThüringenForst zu Jagdmöglichkeiten nennt keine Preise.
+
+**Beispiel Kommune 2025.** Die Stadt Gera hat im Dezember 2025 drei eigene Niederwildjagdbezirke (rund 92, 120 und 168 ha) für neun Jahre ab 01.04.2026 ausgeschrieben, Mindestgebot 10 € je ha zuzüglich Mehrwertsteuer; den Ausschlag geben vor allem Jagdkonzept und Eignung, erst danach der Preis [gera-2025-jagdverpachtung].
 
 ## Zahlen
 
@@ -44,7 +46,9 @@ Wer einen Jagdbezirk innehat, kann die Jagd verpachten, selbst ausüben oder dur
 | Mindestpachtdauer Thüringen (Soll) | 9 Jahre | [thjg-2025, § 14 Abs. 2] |
 | Höchstfläche je Pächter | 1.000 ha | [bjagdg-2026, § 11 Abs. 3] |
 | Pächter je Bezirk bis 250 ha (TH) | höchstens 2 | [thjg-2025, § 15] |
-| Typischer Pachtpreis | nicht belegt | – |
+| Typischer Pachtpreis Thüringen | nicht belegt | – |
+| Mindestgebot kommunale Niederwildjagd Gera (2026–2035) | 10 €/ha·a zzgl. MwSt. | [gera-2025-jagdverpachtung] |
+| Mindestentgelt Pirschbezirk Landeswald (DO Jagd 2013) | 6 €/ha·a netto | [tlt-2017-drs-6-4860-jagd-suedthueringen, Anlage 5b] |
 
 ## Streitpunkte
 
@@ -60,10 +64,10 @@ Wer einen Jagdbezirk innehat, kann die Jagd verpachten, selbst ausüben oder dur
 
 - Optionen je Jagdbezirk: Verpachten (Einnahme, wenig Steuerung), Regiejagd (Aufwand, volle Steuerung), Jagderlaubnisse (mittlere Steuerung).
 - Pachtlaufzeit 9 Jahre (Thüringen) als Bindungsdauer.
-- Pachtpreis vorerst als Platzhalter ohne Beleg; nicht in die Kennzahlen aufgenommen.
+- Für die Simulation (Ergänzung 19.12.2026): Thüringer Preisanker sind nur Untergrenzen: 6 €/ha·a für Pirschbezirke im Landeswald (2013) und 10 €/ha·a Mindestgebot für stadtnahe Niederwildjagden (Gera 2026). Kennzahlen `rn-kosten-pirschbezirk-entgelt-min-th`, `rn-kosten-jagdpacht-mindestgebot-gera-2026` in `wissen/zahlen/risikoraten-nebenkosten.json`. Als Spanne für Thüringen 6–25 €/ha·a mit dem MV-Landeswald-Mittel als Obergrenze verwenden (Modellannahme).
 
 ## Offene Fragen
 
 - Aktueller Wortlaut von § 13 LJagdG Bln (Mindestpachtzeit) – bei der Prüfung nicht abrufbar.
-- Übliche Jagdpachtpreise je ha in Thüringen und Deutschland aus amtlicher oder wissenschaftlicher Quelle.
+- Übliche (erzielte) Jagdpachtpreise je ha in Thüringen und Deutschland aus amtlicher oder wissenschaftlicher Quelle; bisher nur Mindestgebote und Mindestentgelte.
 - Kosten und Aufwand der Regiejagd je ha.

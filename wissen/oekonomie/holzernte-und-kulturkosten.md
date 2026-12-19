@@ -2,9 +2,9 @@
 titel: Kosten von Holzernte, Rücken und Kulturbegründung
 thema: oekonomie
 status: schaetzung
-stand: 2026-12-18
-geltung: Deutschland (Referenzstudien überwiegend aus Süddeutschland, Bayern als Datengrundlage für Kulturkosten); Thüringer Förderpauschalen als Richtwerte
-quellen: [fva-2025-bewertungsmatrix-holzernte, lwf-2012-vollmechanisierte-nadelholzernte, lwf-2020-rechengrundlagen-baumarten, tmuenf-2025-frl-forst, bmleh-2026-tbn-forst-2024]
+stand: 2026-12-19
+geltung: Deutschland (Referenzstudien überwiegend aus Süddeutschland, Bayern als Datengrundlage für Kulturkosten); Thüringer Förderpauschalen als Richtwerte; Thüringer Vergabepreise 2023–2025 für Seilkran, Gebirgsharvester und Kulturpflege; sächsische Festbeträge nach Baumart
+quellen: [fva-2025-bewertungsmatrix-holzernte, lwf-2012-vollmechanisierte-nadelholzernte, lwf-2020-rechengrundlagen-baumarten, tmuenf-2025-frl-forst, bmleh-2026-tbn-forst-2024, ted-2023-2025-thueringenforst-vergaben, tlt-2023-drs-7-8373-saatgut, smul-2026-festbetraege-frl-wuf, wbv-thueringen-2022-2024-der-waldbesitzer, thueringenforst-geschaeftsberichte-2015-2024]
 ---
 
 # Kosten von Holzernte und Kulturbegründung
@@ -67,6 +67,27 @@ Pflanzung 0,47 €/Stück; Kulturvorbereitung 530 €/ha (bei Naturverjüngung 5
 
 Beispielrechnung (eigene, nur zur Größenordnung): Ein Zaun um 1 ha Quadrat hat 400 m Länge; bei 5,40 €/lfm sind das 2.160 €, bei Rotwildzaun 3.080 €.
 
+### Nachtrag 2026-12-19: Thüringer Vergabepreise (Staatswald)
+
+Die Landesforstanstalt vergibt schwierige Hiebe und Kulturpflege europaweit. Teilt man den Auftragswert je Los durch die geplante Menge, erhält man Thüringer Unternehmerpreise (eigene Divisionen) [ted-2023-2025-thueringenforst-vergaben]:
+
+| Verfahren | Jahr | €/Efm bzw. €/ha | Fundstelle |
+|---|---|---|---|
+| Motormanuell, Rückung mit Kurz-/Mittelstreckenseilkran oder Gebirgsharvester, Poltern am LKW-Weg; 7 Lose, 28.500 Efm, ohne MwSt. | 2023 | 43,70–52,00, Mittel 45,87 | TED 86329-2023 |
+| davon selbstabstützender Seilkran bzw. Baggerseilkran (Los 2, 6.000 Efm) | 2023 | 44,70 | ebd. |
+| Motormanuell, Rückung mit selbstabstützendem Seilkran/Baggerseilkran ohne Ankerbäume (AV 107) | 2025 | 55,05 (50,04 einschließlich Optionsmenge) | TED 481449-2025, Los 3 |
+| Motormanuell, Rückung und Prozessieren mit Gebirgsharvester (AV 109), zwei Lose | 2025 | 23,75–30,12 (20,95–27,38 einschließlich Option) | TED 481449-2025, Lose 1–2 |
+| Baggerharvester, Stehendentnahme über Verjüngung, Forwarder (AV 103) | 2025 | rund 24 (Bezug in der Bekanntmachung unklar) | TED 480315-2025 |
+| Kulturpflege (Ausgrasen, Begleitwuchsregulierung), Vertrag über 3 Jahre | 2025 | 2.286 bzw. 2.820 €/ha, rund 760–940 €/ha und Jahr | TED 197321-2025, 344397-2025 |
+
+Einordnung: Das Staatswaldmittel aller Verfahren lag 2024 bei 27,68 €/Fm [thueringenforst-geschaeftsberichte-2015-2024, Bericht 2024, Lagebericht]. Die Seilkranpreise liegen um 45–55 €/Efm, also etwa beim Doppelten des Mittels und deutlich über dem FVA-Referenzwert für Seilkran (32 €/Fm, Studie 2017) [fva-2025-bewertungsmatrix-holzernte]. Die Gebirgsharvester-Lose 2025 liegen dagegen in der Nähe des Thüringer Mittels. Für die Kulturpflege zahlt die Landesforstanstalt mehr je ha und Jahr, als die Förderpauschale für Kultursicherung vorsieht (550 €/ha und Jahr) [tmuenf-2025-frl-forst, Anlage 1].
+
+### Nachtrag 2026-12-19: Saatgut und Pflanzenpreise
+
+- Thüringer Einkaufspreise für reines Saatgut 2022: Traubeneiche 7 €/kg, Bergahorn 70 €/kg, Douglasie 1.400 €/kg, Europäische Lärche 1.250 €/kg [tlt-2023-drs-7-8373-saatgut, S. 3]. Im Staatswald wurden 2022 rund 1.853 ha aktiv aufgeforstet, 2018–2022 rund 5.585 ha; aktive Wiederbewaldung ist auf 30–50 % der Schadflächen nötig [ebd., S. 4]. Kosten für zugekaufte Pflanzen hält die Landesforstanstalt nicht vor [ebd., S. 3].
+- Nach Baumart und Sortiment gestaffelte Förder-Festbeträge je Pflanze (Lieferung und Pflanzung) im Nachbarland Sachsen, Stand August 2026, wurzelnackt / Container: Eiche 2,25 / 2,80 €; Rotbuche und sonstiges Laubholz 1,85 / 2,35 €; Weißtanne 2,80 / 3,30 €; Lärche, Douglasie 2,55 / 3,10 €; Kiefer 1,00 / 1,55 €; dazu eine Basisförderung von 2.065 €/ha [smul-2026-festbetraege-frl-wuf, S. 1]. Das sind Förderbeträge, keine Kosten. Gegenüber der Thüringer Einheitspauschale von 0,47 €/Stück zeigen sie aber, wie stark sich Baumarten und Sortimente unterscheiden: Für Containerpflanzen gibt es 0,50–0,55 € mehr je Pflanze als für wurzelnackte Ware, Eiche und Nadelbäume außer Kiefer mehr als Buche.
+- Der Waldbesitzerverband für Thüringen rechnet für die Pflanzung von Mischbaumarten mit bis zu 10.000 €/ha [wbv-thueringen-2022-2024-der-waldbesitzer, Heft 4/2023, PDF-S. 5; Heft 4/2024, PDF-S. 4]. Das ist eine Verbandsannahme ohne Aufschlüsselung, keine Erhebung; sie liegt zwischen den bayerischen Modellwerten für Fichte (5.000 €/ha) und für Buche mit Zaun (20.000 €/ha).
+
 ## Streitpunkte
 
 - **Aktualität:** Die FVA-Werte stammen aus Studien verschiedener Jahre; die LWF-Werte haben Preisstand 2011. Seitdem sind Löhne und Dieselpreise gestiegen. Eine aktuelle, frei zugängliche Kostenerhebung je Verfahren wurde nicht gefunden.
@@ -80,9 +101,12 @@ Kleine Bäume und schwieriges Gelände machen die Ernte teuer; Durchforstungen i
 
 - Erntekosten als Funktion des Stückvolumens (LWF-Tabelle) plus Zuschläge für Hang oder Seil (FVA) – ids `erntekosten-*` in `wissen/zahlen/oekonomie.json`.
 - Kulturkosten je Baumart und Verjüngungsart (LWF) sowie Thüringer Förderpauschalen (ids `foerderung-th-*`) als Gegenposten.
+- Nachtrag 2026-12-19, für die Simulation: Für Steilhang und Seilkran gibt es Thüringer Ist-Preise: `pk-erntekosten-th-seilkran-gebirgsharvester-2023-mittel` (45,87 €/Efm, Spanne 43,70–52,00) und `pk-erntekosten-th-seilkran-2025` (55,05 €/Efm); für Gebirgsharvester `pk-erntekosten-th-gebirgsharvester-2025` (20,95–30,12 €/Efm). Sie sind Unternehmerpreise frei LKW-Weg (gepoltert), ohne Holzaufnahme, Vermarktung und Betreuung. Für befahrbare Flächen bleibt das Thüringer Staatswaldmittel (27,68 €/Fm 2024) die Kalibriergröße, die Abstufung nach Stückvolumen kommt weiter aus der LWF-Tabelle.
+- Kulturpflege: `pk-kulturpflege-th-unternehmer-2025` (762–940 €/ha und Jahr) als Thüringer Ist-Preis neben der Förderpauschale. Pflanzen je Baumart und Sortiment: die sächsischen Festbeträge (`pk-foerderung-sn-pflanze-*`) eignen sich als Verhältniszahlen zwischen den Baumarten. Als absolute Kosten taugen sie nicht, weil sie Förderbeträge sind.
 
 ## Offene Fragen
 
-- Thüringer Unternehmerpreise für Holzernte und Pflanzung wurden nicht gefunden.
+- Thüringer Unternehmerpreise für normale Harvesterhiebe, Pflanzung und Zaunbau wurden nicht gefunden. Die europaweiten Vergaben der Landesforstanstalt nennen Werte nur für Seilkran- und Gebirgsharvesterlose und für die Kulturpflege; Pflanzungsverträge (z. B. Forstamt Bad Salzungen 2022) haben einen Gesamtwert, aber keine Mengen.
+- Thüringer Pflanzenpreise (Forstbaumschule Breitenworbis, Zukauf) sind nicht veröffentlicht.
 - Kosten der Jungbestandspflege und Wertästung sind nicht belegt.
 - Kosten der Holzernte im Dauerwald (Einzelstammnutzung) im Vergleich zu Schlagverfahren wurden nicht eigens belegt.

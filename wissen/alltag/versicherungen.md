@@ -1,17 +1,17 @@
 ---
 titel: Versicherungen für Waldbesitzer – Haftpflicht, Waldbrand, Sturm, Rechtsschutz, Unfall, Rücklage
 thema: alltag
-status: offen
+status: belegt
 stand: 2026-12-19
-geltung: Deutschland (Produkte, Steuerrecht), Thüringen (Waldbrandbeihilfe), Bayern (Testbetriebsnetz)
-quellen: [vsdw-2017-versicherungsinformationen, sachsenforst-2019-waldpost-versicherung, spellmann-2020-folien-risikovorsorge, hastreiter-2024-tbn-kleinprivatwald-bayern, thuerwaldg-2026-amtlich, forstschausglg-2026, svlfg-2026-merkblatt-selbstwerber, wbw-2021-anpassung-klimawandel]
+geltung: Deutschland (Produkte, Steuerrecht), Thüringen (Waldbrandbeihilfe, FBG-Gruppentarif), Bayern (Testbetriebsnetz)
+quellen: [fbg-vogtland-2024-beitraege-versicherung, vsdw-2026-sammelversicherung-fvn-2027, vsdw-2017-versicherungsinformationen, sachsenforst-2019-waldpost-versicherung, spellmann-2020-folien-risikovorsorge, hastreiter-2024-tbn-kleinprivatwald-bayern, thuerwaldg-2026-amtlich, forstschausglg-2026, svlfg-2026-merkblatt-selbstwerber, wbw-2021-anpassung-klimawandel, wbv-thueringen-2023-beitragsordnung]
 ---
 
 # Versicherungen für Waldbesitzer
 
 ## Kurzfassung
 
-Für Waldbesitzer gibt es vier Arten von Absicherung. Die **Waldbesitzer-Haftpflicht** deckt Schäden Dritter, etwa durch umstürzende Bäume oder bei Forstarbeiten. Die **Waldbrand-** und die **Sturmversicherung** decken den eigenen Bestand, Sturm meist nur zusammen mit Haftpflicht oder Brand [vsdw-2017-versicherungsinformationen; sachsenforst-2019-waldpost-versicherung, S. 1–2]. Die gesetzliche **Unfallversicherung** bei der SVLFG ist Pflicht und hat einen eigenen Eintrag (`wissen/alltag/unfallversicherung-svlfg.md`). Dazu kommt eine steuerbegünstigte **Rücklage** nach dem Forstschäden-Ausgleichsgesetz als Form der Selbstversicherung [forstschausglg-2026, § 3]. In Thüringen gibt es außerdem eine gesetzliche Beihilfe von 75 % bei Waldbrandschäden im Privat- und Körperschaftswald, soweit der Schädiger nicht zahlt [thuerwaldg-2026-amtlich, § 29]. **Beitragssätze in €/ha habe ich in keiner frei zugänglichen, verlässlichen Quelle gefunden.** Deshalb hat der Eintrag den Status `offen`. Die Produktbeschreibungen stammen vom Verbandsanbieter VSDW (AGDW und AXA) und gelten als Praxis- bzw. Anbietersicht.
+Für Waldbesitzer gibt es vier Arten von Absicherung. Die **Waldbesitzer-Haftpflicht** deckt Schäden Dritter, etwa durch umstürzende Bäume oder bei Forstarbeiten. Die **Waldbrand-** und die **Sturmversicherung** decken den eigenen Bestand, Sturm meist nur zusammen mit Haftpflicht oder Brand [vsdw-2017-versicherungsinformationen; sachsenforst-2019-waldpost-versicherung, S. 1–2]. Die gesetzliche **Unfallversicherung** bei der SVLFG ist Pflicht und hat einen eigenen Eintrag (`wissen/alltag/unfallversicherung-svlfg.md`). Dazu kommt eine steuerbegünstigte **Rücklage** nach dem Forstschäden-Ausgleichsgesetz als Form der Selbstversicherung [forstschausglg-2026, § 3]. In Thüringen gibt es außerdem eine gesetzliche Beihilfe von 75 % bei Waldbrandschäden im Privat- und Körperschaftswald, soweit der Schädiger nicht zahlt [thuerwaldg-2026-amtlich, § 29]. Beitragssätze je ha sind seit 19.12.2026 an zwei öffentlichen Gruppentarifen belegt: Eine FBG mit Mitgliedern in Thüringen und Sachsen bietet Haftpflicht für 0,89 €/ha und Waldbrand für 0,75 €/ha im Jahr an [fbg-vogtland-2024-beitraege-versicherung, Angebot Stand 01.01.2024]. Die Sammelversicherung des Verbandsanbieters kostet 2027 je ha 1,29 € (Haftpflicht), 0,85 € (Brand) und 5,77 € (Sturm), dazu 25 € Verwaltungsbeitrag im Jahr [vsdw-2026-sammelversicherung-fvn-2027, S. 2]. Marktpreise für Einzelverträge und unabhängige Auswertungen fehlen weiter. Die Produktbeschreibungen stammen vom Verbandsanbieter VSDW (AGDW und AXA) und gelten als Praxis- bzw. Anbietersicht.
 
 ## Grundlagen
 
@@ -53,7 +53,13 @@ Für Waldbesitzer gibt es vier Arten von Absicherung. Die **Waldbesitzer-Haftpfl
 | Waldbrandbeihilfe Thüringen | 75 % des Schadens (Privat-/Körperschaftswald; soweit kein Ersatz vom Schädiger oder Schaden nicht auf höherer Gewalt beruht) | [thuerwaldg-2026-amtlich, § 29 Abs. 1] |
 | SVLFG + FBG-Beitrag, Kleinprivatwald Bayern | Ø 50 €/ha·a (2023) | [hastreiter-2024-tbn-kleinprivatwald-bayern, S. 9] |
 | Rücklage ForstSchAusglG | max. 100 % der Ø nutzungssatzmäßigen Einnahmen; Zuführung max. 25 %/a | [forstschausglg-2026, § 3] |
-| Prämien Haftpflicht, Brand, Sturm in €/ha | **nicht belegt** | – |
+| Haftpflicht, FBG-Gruppentarif TH/SN (Personen 1,5 Mio., Sach 0,5 Mio., Vermögen 50.000 €) | 0,89 €/ha·a (2024) | [fbg-vogtland-2024-beitraege-versicherung, Angebot Nr. 2] |
+| Waldbrand, FBG-Gruppentarif TH/SN (Summe 5.000 €/ha Nadel/Laub, 3.000 €/ha Voranbau) | 0,75 €/ha·a (2024) | ebd., Nr. 1 |
+| Haftpflicht, VSDW-Sammelversicherung (5 Mio. €, SB 300 €) | 1,29 €/ha·a inkl. VSt. (2027) | [vsdw-2026-sammelversicherung-fvn-2027, S. 2] |
+| Umweltschaden-Haftpflicht, ebd. | 0,40 €/ha·a inkl. VSt. (2027) | ebd. |
+| Waldbrand, ebd. | 0,85 €/ha·a inkl. VSt. (2027) | ebd. |
+| Sturm, ebd. (4.000 €/ha Schadfläche bei B° < 0,4; SB 10 %, bis 50 ha 1.000–7.500 €) | 5,77 €/ha·a inkl. VSt. (2027) | ebd. |
+| Verwaltungskostenbeitrag Sammelversicherung | 25 €/a (+ 25 € Eintritt) | ebd. |
 | Schadenhäufigkeit, Schadenquoten | **nicht belegt** | – |
 
 ## Streitpunkte
@@ -68,14 +74,15 @@ Für Waldbesitzer gibt es vier Arten von Absicherung. Die **Waldbesitzer-Haftpfl
 
 ## Bedeutung für die Simulation
 
-- Bis Prämien belegt sind, sollten Versicherungen als optionale jährliche Kostenposition mit Platzhalterwert und dem Status `offen` geführt werden. Belegt ist nur der Sockel aus SVLFG- und FBG-Beitrag (Ø 50 €/ha·a, Bayern 2023).
+- Für die Simulation (Ergänzung 19.12.2026): Versicherungen als optionale jährliche Kosten je ha. Thüringer Startwerte aus dem FBG-Gruppentarif: Haftpflicht 0,89 €/ha·a, Waldbrand 0,75 €/ha·a (`rn-kosten-haftpflicht-fbg-gruppentarif-th`, `rn-kosten-waldbrand-fbg-gruppentarif-th`). Sturm nur als Bundeswert der VSDW-Sammelversicherung 5,77 €/ha·a (`rn-kosten-vsdw-sturm-2027`), mit Leistung 4.000 €/ha × (B° vorher − B° nachher) bei B° nachher < 0,4, Selbstbehalt 10 % (bis 50 ha mindestens 1.000 €, höchstens 7.500 €), halbe Leistung auf Stauwasserstandorten und über der Umtriebszeit, Schneebruch ausgeschlossen. Für kleine Betriebe frisst der Mindestselbstbehalt einen großen Teil der Leistung: Bei 2 ha Totalschaden (B° 1,0 → 0) wären es 8.000 € Leistung minus 1.000 € (eigene Rechnung). Kennzahlen in `wissen/zahlen/risikoraten-nebenkosten.json`.
+- Belegt ist außerdem der Sockel aus SVLFG- und FBG-Beitrag (Ø 50 €/ha·a, Bayern 2023).
 - Ereignis Waldbrand in Thüringen: 75 % des Schadens werden ersetzt, soweit kein Schädiger zahlt (Bedingungen nach § 29 Abs. 1 und 3 ThürWaldG). Ereignis Sturm mit Versicherung: Entschädigung je Fm oder je ha, wenn der Bestockungsgrad unter 0,4 fällt, abzüglich Selbstbehalt.
 - Rücklage nach ForstSchAusglG als Puffer für bilanzierende Betriebe.
 
 ## Offene Fragen
 
-- Typische Prämien in €/ha für Haftpflicht, Waldbrand und Sturm, getrennt nach Einzel- und Rahmenvertrag, aus unabhängiger Quelle.
-- Welche Thüringer Verbände und FBG eine Haftpflicht im Mitgliedsbeitrag enthalten.
+- Prämien für Einzelverträge (außerhalb von Gruppentarifen) und eine unabhängige Auswertung; die Waldbrand-Versicherungssummenstaffel der VSDW nach Baumart und Alter.
+- Welche weiteren Thüringer FBG Gruppentarife anbieten; die Beitragsordnung des Waldbesitzerverbands für Thüringen nennt keine Versicherung [wbv-thueringen-2023-beitragsordnung].
 - Versicherungsdichte im deutschen Privatwald (Anteil versicherter Fläche) und Schadensstatistik.
 - Gibt es Rechtsschutzversicherungen speziell für Waldbesitzer, und was kosten sie?
 - WBW-Gutachten 2019 im Original (Link der NW-FVA am Abrufdatum 404).

@@ -2,9 +2,9 @@
 titel: Schäden an Laubbäumen – Buchenvitalitätsschwäche, Eschentriebsterben, Eichenschäden, Rußrindenkrankheit
 thema: klima-schaeden
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Thüringen; ergänzend Nordwestdeutschland und Bayern
-quellen: [nwfva-2019-waldschutzinfo-buche, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-2024-waldschutzinfo-eschentriebsterben, thueringenforst-2024-waldschutzinfo-eichenprachtkaefer, thueringenforst-2024-waldschutzinfo-pheromonfallen, lwf-2022-merkblatt-52-russrinde, bmleh-2026-wze-2025, bmel-2025-wze-2024]
+quellen: [nwfva-2019-waldschutzinfo-buche, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-2024-waldschutzinfo-eschentriebsterben, thueringenforst-2024-waldschutzinfo-eichenprachtkaefer, thueringenforst-2024-waldschutzinfo-pheromonfallen, lwf-2022-merkblatt-52-russrinde, bmleh-2026-wze-2025, bmel-2025-wze-2024, fuchs-2024-eschentriebsterben-intensivflaechen, nwfva-2024-waldzustandsbericht-st, tls-2026-schadholz-ursachen]
 ---
 
 # Schäden an Laubbäumen
@@ -62,6 +62,12 @@ Laubholz ist kein Freibrief gegen Klimaschäden. Für den Umbau zählt die Misch
 - Je Laubbaumart ein Krankheitsrisiko, das nach Trockenjahren mit Verzögerung steigt. Die Buche reagiert im Folgejahr [nwfva-2019-waldschutzinfo-buche, S. 2].
 - Esche: dauerhaft hohe Sterblichkeit unabhängig vom Klima, auf nassen Standorten höher.
 - Bergahorn: Sterbewelle nach Hitzejahren; bis zu 60 % in einem Jahr auf Befallsflächen (Bayern).
+
+**Für die Simulation (Ergänzung 2026-12-19).**
+
+- Esche: Auf elf Intensivbeobachtungsflächen des Verbunds FraxForFuture, darunter eine in Thüringen, brachen 2021–2023 in 2,5 Jahren 10,4 % der Eschen über 7 cm BHD zusammen, rund 4,3 % je Jahr (Jahresrate eigene Rechnung); Risiko höher bei großen Stammfußnekrosen, auf vernässten Böden und bei dichter Esche [fuchs-2024-eschentriebsterben-intensivflaechen, S. 8–9]. Auf der Thüringer Fläche nahm die Kronenschädigung signifikant zu [fuchs-2024-eschentriebsterben-intensivflaechen, Tab. 2, S. 8].
+- Buche: Trockenheits-Schadholz der Gruppe Buche/sonstiges Laubholz in Thüringen 2020–2025 im Mittel 0,69 m³ o. R. je ha und Jahr (2020: 1,43; 2025: 0,05), eigene Rechnung aus [tls-2026-schadholz-ursachen, Tabelle NT000542]. In Sachsen-Anhalt starben bis 2019 höchstens 0,4 % der Buchen je Jahr ab, 2020 2 %, 2024 0,37 % [nwfva-2024-waldzustandsbericht-st, PDF-S. 15].
+- Eiche (Sachsen-Anhalt): langjährig 0,7 %/a, Höchstwert 2,8 % nach Insektenfraß 1997 [nwfva-2024-waldzustandsbericht-st, PDF-S. 17].
 
 ## Offene Fragen
 

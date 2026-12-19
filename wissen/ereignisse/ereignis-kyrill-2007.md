@@ -4,7 +4,7 @@ thema: ereignisse
 status: umstritten
 stand: 2026-12-19
 geltung: Deutschland, Schwerpunkt Thüringen
-quellen: [gardiner-2010-destructive-storms, arenhoevel-2017-fichte-thueringen, thueringenforst-2022-waldschutzinfo-sturm, huth-2020-wiederbewaldung-kyrill, baumbach-2024-synopse-baumarteneignung, tiebel-2017-strukturelemente-samenausbreitung, tls-2008-holzeinschlag-2007]
+quellen: [gardiner-2010-destructive-storms, arenhoevel-2017-fichte-thueringen, thueringenforst-2022-waldschutzinfo-sturm, huth-2020-wiederbewaldung-kyrill, baumbach-2024-synopse-baumarteneignung, tiebel-2017-strukturelemente-samenausbreitung, tls-2008-holzeinschlag-2007, ffk-gotha-2024-bwi4-thueringen]
 ---
 
 # Orkan Kyrill 2007
@@ -47,6 +47,8 @@ Für die Wiederbewaldung zeigte sich: Natürliche Sukzession bringt Mischungen, 
 - Referenzereignis „schwerer Sturm in Thüringen“: Rechenwert 3 Mio. fm (Spanne 2,5–3), etwa 11.000 ha geschädigte Fläche, davon etwa 6.300 ha Kahlfläche (Kennungen `sturm-2007-kyrill-schadholz-th`, `kyrill-kahlflaeche-th`, `wid-kyrill-schadflaeche-th`).
 - Folgen für Spielregeln: Mischanteil und moderate Eingriffe senken das Sturmrisiko; nasse Standorte mit Fichte erhöhen es.
 - Sukzessionsmodell nach Sturm: Birke als Vorwald, darunter Fichte; Eberesche und Bergahorn als Mischung.
+
+**Für die Simulation (Ergänzung 2026-12-19).** Als Trefferwahrscheinlichkeit eines Großsturms je Bestand: 11.000 ha geschädigte Fläche entsprechen rund 2,1 % des heutigen Thüringer Holzbodens von 534.416 ha [ffk-gotha-2024-bwi4-thueringen, S. 2], die 6.300 ha Kahlfläche rund 1,2 % (eigene Rechnung; Holzboden 2022 als Nenner, 2007 war die Fichtenfläche größer). Ereignisse dieser Größe traten in Thüringen seit 1946 etwa alle 13–16 Jahre auf (Sturm und Schneebruch zusammen, siehe `../klima-schaeden/ausfallraten-fuer-die-simulation`).
 
 ## Offene Fragen
 

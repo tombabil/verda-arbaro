@@ -2,9 +2,9 @@
 titel: Habitatbäume und Baummikrohabitate
 thema: oekologie
 status: belegt
-stand: 2026-12-18
-geltung: Mitteleuropa; Zahlen Deutschland und Hessen; Thüringen offen
-quellen: [buetler-2020-taschenfuehrer-baummikrohabitate, kraus-krumm-2013-integrative-ansaetze, bauhus-2024-einordnung-bwi-2022, hmluv-2025-naturschutzleitlinie-staatswald, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, pefc-thueringen-2025-waldbericht]
+stand: 2026-12-19
+geltung: Mitteleuropa; Zahlen Deutschland, Hessen und Thüringer Staatswald
+quellen: [buetler-2020-taschenfuehrer-baummikrohabitate, kraus-krumm-2013-integrative-ansaetze, bauhus-2024-einordnung-bwi-2022, hmluv-2025-naturschutzleitlinie-staatswald, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht]
 ---
 
 # Habitatbäume und Baummikrohabitate
@@ -40,7 +40,7 @@ Ein Baummikrohabitat ist eine klar abgegrenzte Struktur an einem lebenden oder t
 
 **Hessen (Staatswald, Naturschutzleitlinie 2025).** In Laubbaumbeständen über 100 Jahre werden im Mittel 5 Habitatbäume je ha markiert und bis zum Zerfall belassen [hmluv-2025-naturschutzleitlinie-staatswald, S. 49]. Rangfolge: (1) Bäume mit Horsten, Höhlen und anderen Fortpflanzungsstätten geschützter Arten in allen Beständen, (2) "Methusalembäume" über 100 cm BHD, (3) Nachbarbäume, um Habitatbaumgruppen zu bilden, (4) weitere Bäume mit Mikrohabitat-Potenzial. Habitatbaumgruppen bis 2 ha bevorzugt dort, wo im Umkreis von 3 km keine ungenutzte Waldfläche liegt [hmluv-2025-naturschutzleitlinie-staatswald, S. 50].
 
-**Thüringen.** Ein veröffentlichtes Habitatbaumkonzept von ThüringenForst wurde nicht gefunden. Der PEFC-Bericht 2025 nennt für Totholz nur eine interne Anweisung zu Schadflächen von 2024 [pefc-thueringen-2025-waldbericht, S. 88].
+**Thüringen.** Für den Staatswald gibt es ein „Habitatbaum- und Totholzkonzept“ des damaligen Thüringer Ministeriums für Landwirtschaft, Forsten, Umwelt und Naturschutz von 2009. Es setzt als Mindeststandard mindestens drei Habitatbäume und zwei Totholzstämme je ha, orientiert am „guten Erhaltungszustand“ (B) der FFH-Bewertung; Bäume mit erkennbarer Lebensstättenfunktion besonders geschützter Arten sind grundsätzlich zu belassen, die ausgewählten Bäume werden sichtbar markiert, und Arbeitsschutz, Verkehrssicherung und Waldschutz sind bei der Auswahl zu beachten [pefc-thueringen-2015-waldbericht, S. 126]. Im Nichtstaatswald wurden Alt- und Habitatbäume über Waldumweltmaßnahmen gefördert [pefc-thueringen-2015-waldbericht, S. 126]. Das Konzept selbst wurde nicht gelesen. Der PEFC-Bericht 2025 nennt für Totholz zusätzlich eine interne Anweisung zu Schadflächen von 2024 [pefc-thueringen-2025-waldbericht, S. 88]. (Berichtigt am 2026-12-19: Hier stand zuvor, ein Thüringer Habitatbaumkonzept sei nicht gefunden worden.)
 
 ## Streitpunkte
 
@@ -61,5 +61,5 @@ Ein Baummikrohabitat ist eine klar abgegrenzte Struktur an einem lebenden oder t
 ## Offene Fragen
 
 - Larrieu et al. (2018) im Original nicht gelesen (nur über den WSL-Taschenführer).
-- Habitatbaumkonzept ThüringenForst und Zahlen zu markierten Habitatbäumen in Thüringen.
+- Habitatbaum- und Totholzkonzept für den Staatswald (TMLFUN 2009) im Original lesen; ob es noch gilt oder ersetzt wurde; Zahlen zu markierten Habitatbäumen in Thüringen.
 - Entstehungsraten von Mikrohabitaten pro Jahr und Baum: in den gelesenen Quellen nur qualitativ.

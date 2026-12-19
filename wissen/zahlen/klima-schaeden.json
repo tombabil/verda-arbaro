@@ -1388,7 +1388,8 @@
     "quelle": "thueringenforst-2024-waldschutzinfo-eichenprachtkaefer",
     "fundstelle": "PDF-S. 2 (ohne gedruckte Seitenzahl)",
     "status": "belegt",
-    "anmerkung": "aus Waldzustandsbericht Thüringen 2023 zitiert"
+    "anmerkung": "aus Waldzustandsbericht Thüringen 2023 zitiert. Dublette von wt-eiche-gesund-anteil; maßgeblich ist wt-eiche-gesund-anteil.",
+    "verweis": "waldtypen-thueringen.json#wt-eiche-gesund-anteil"
   },
   {
     "id": "eiche-trockenschaden-flaeche-2023-th",
@@ -1698,7 +1699,8 @@
     "quelle": "arenhoevel-2017-fichte-thueringen",
     "fundstelle": "S. 84",
     "status": "belegt",
-    "anmerkung": "etwa alle 5 Jahre über 20 %"
+    "anmerkung": "etwa alle 5 Jahre über 20 %. Dublette von waldbau-zufaellige-nutzung-anteil-th; maßgeblich ist waldbau-zufaellige-nutzung-anteil-th.",
+    "verweis": "waldbau.json#waldbau-zufaellige-nutzung-anteil-th"
   },
   {
     "id": "eingriffsstaerke-max-th",
@@ -1709,7 +1711,9 @@
     "geltung": "Thüringen, Staatswald",
     "quelle": "arenhoevel-2017-fichte-thueringen",
     "fundstelle": "S. 84",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Dublette von waldbau-eingriff-fichte-max-th; maßgeblich ist waldbau-eingriff-fichte-max-th.",
+    "verweis": "waldbau.json#waldbau-eingriff-fichte-max-th"
   },
   {
     "id": "mischungsanteil-min-fichte-th",
@@ -2471,7 +2475,8 @@
     "quelle": "arenhoevel-2017-fichte-thueringen",
     "fundstelle": "S. 84",
     "status": "belegt",
-    "anmerkung": "2 (bis 3) Eingriffe je Jahrzehnt"
+    "anmerkung": "2 (bis 3) Eingriffe je Jahrzehnt. Dublette von waldbau-eingriff-fichte-regel-th; maßgeblich ist waldbau-eingriff-fichte-regel-th.",
+    "verweis": "waldbau.json#waldbau-eingriff-fichte-regel-th"
   },
   {
     "id": "sturm-2018-friederike-boee-gera",

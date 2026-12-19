@@ -773,7 +773,8 @@
   "quelle": "runkel-2022-pferderueckung",
   "fundstelle": "Tab. 1, S. 14",
   "status": "schaetzung",
-  "anmerkung": "Gesamtverfahren frei Waldstraße; Mehrkosten gegenüber Harvester + Forwarder (20 m) 560 €/ha. Kein Widerspruch zu ve-pferd-kosten-gesamt (dort nur Fällen und Vorrücken im Stangenholz, 0,12 Efm/Baum). Quelle ist Fachpresse mit Daten des Forstlichen Bildungszentrums Rheinland-Pfalz. Geprüft 19.12.2026"
+  "anmerkung": "Gesamtverfahren frei Waldstraße; Mehrkosten gegenüber Harvester + Forwarder (20 m) 560 €/ha. Kein Widerspruch zu ve-pferd-kosten-gesamt (dort nur Fällen und Vorrücken im Stangenholz, 0,12 Efm/Baum). Quelle ist Fachpresse mit Daten des Forstlichen Bildungszentrums Rheinland-Pfalz. Geprüft 19.12.2026. Dublette von th-pferd-gesamtverfahren-runkel; maßgeblich ist th-pferd-gesamtverfahren-runkel. Gleiche Quelle, Fundstelle und Zahl; Bezugsjahr (2021 gegenüber 2022) und Status (schaetzung gegenüber belegt) weichen ab, siehe nachrecherche.md.",
+  "verweis": "thueringen-zahlen-alltag.json#th-pferd-gesamtverfahren-runkel"
  },
  {
   "id": "ve-komb-mehraufwand-vorlieferung",

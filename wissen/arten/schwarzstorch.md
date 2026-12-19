@@ -1,6 +1,6 @@
 ---
 titel: Schwarzstorch
-thema: oekologie
+thema: arten
 status: belegt
 stand: 2026-12-19
 geltung: Mittelgebirge Westdeutschlands (Hessen, Rheinland-Pfalz); Rote-Liste-Status Thüringen 2021

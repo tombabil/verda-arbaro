@@ -71,7 +71,7 @@ Prüfvermerk 19.12.2026 (unabhängige Nachrechnung): Die Polygonflächen (Nation
 **Entscheidung:** Der Status bleibt umstritten, mit der Spanne 40–60 Tiere. Der Rechenwert ist 50, die Mitte der Spanne, weil keine Fassung besser belegt ist. Die daraus abgeleitete Dichte beträgt 0,5–0,8 Tiere je 100 ha Nationalparkfläche (eigene Rechnung).
 
 **Geänderte Dateien:**
-- Einträge: `oekologie/wildkatze.md` (Status jetzt umstritten) und `waldtypen/waldmeister-und-kalkbuchenwald-hainich.md`.
+- Einträge: `arten/wildkatze.md` (Status jetzt umstritten) und `waldtypen/waldmeister-und-kalkbuchenwald-hainich.md`.
 - Kennzahl: `zahlen/totholz-struktur-arten.json` (`wildkatze-bestand-hainich`: Wert 50, Spanne 40–60).
 - Quelle: `quellen/nlp-hainich-2026-wildkatze.md` (deutsche Fassung ergänzt).
 
