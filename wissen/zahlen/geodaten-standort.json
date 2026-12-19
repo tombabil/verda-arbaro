@@ -1944,6 +1944,2856 @@
     "status": "belegt"
   },
   {
+    "id": "geo-nr-1-1-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 119,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.1 Südharz",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 24",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-1-1-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 95,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 1.1 Südharz",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 25",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: 95 %"
+  },
+  {
+    "id": "geo-nr-1-1-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      500,
+      635
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.1 Südharz",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 25",
+    "status": "belegt",
+    "anmerkung": "Hochfläche 500–600 m, Großer Ehrenberg 635 m"
+  },
+  {
+    "id": "geo-nr-1-1-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      700,
+      800
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 1.1 Südharz",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 28",
+    "status": "belegt",
+    "anmerkung": "700–800 mm (Hochfläche 900–940); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-1-1-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "wert": 7,
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 1.1 Südharz",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 28",
+    "status": "belegt",
+    "anmerkung": "7 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-1-2-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 30,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.2 Kyffhäuser",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 30",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-1-2-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 95,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 1.2 Kyffhäuser",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 30",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: über 95 %"
+  },
+  {
+    "id": "geo-nr-1-2-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      400,
+      473
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.2 Kyffhäuser",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 31",
+    "status": "belegt",
+    "anmerkung": "Hochfläche um 400 m, Kulpenberg 473 m"
+  },
+  {
+    "id": "geo-nr-1-2-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      500,
+      570
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 1.2 Kyffhäuser",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 34",
+    "status": "belegt",
+    "anmerkung": "500–570 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-1-2-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      7.5,
+      8.0
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 1.2 Kyffhäuser",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 34",
+    "status": "belegt",
+    "anmerkung": "7,5–8 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-1-3-1-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 68,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.1 Nordwestlicher Thüringer Wald",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 35",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-1-3-1-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 85,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 1.3.1 Nordwestlicher Thüringer Wald",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 35",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: ca. 85 %"
+  },
+  {
+    "id": "geo-nr-1-3-1-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      200,
+      560
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.1 Nordwestlicher Thüringer Wald",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 35",
+    "status": "belegt",
+    "anmerkung": "200–300 m, ansteigend bis ca. 560 m am Rennsteig"
+  },
+  {
+    "id": "geo-nr-1-3-1-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      600,
+      800
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 1.3.1 Nordwestlicher Thüringer Wald",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 40",
+    "status": "belegt",
+    "anmerkung": "um 700 mm (600–800); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-1-3-1-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      6,
+      7.5
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 1.3.1 Nordwestlicher Thüringer Wald",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 40",
+    "status": "belegt",
+    "anmerkung": "6–7,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-1-3-2-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 852,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.2 Mittlerer Thüringer Wald",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 41",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-1-3-2-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 80,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 1.3.2 Mittlerer Thüringer Wald",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 41",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: ca. 80 %"
+  },
+  {
+    "id": "geo-nr-1-3-2-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      400,
+      982
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.2 Mittlerer Thüringer Wald",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 43",
+    "status": "belegt",
+    "anmerkung": "Ränder um 400 m, Großer Beerberg 982 m"
+  },
+  {
+    "id": "geo-nr-1-3-2-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      800,
+      1200
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 1.3.2 Mittlerer Thüringer Wald",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 50",
+    "status": "belegt",
+    "anmerkung": "Ränder um 800, Kamm über 1.200 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-1-3-2-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      5,
+      6
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 1.3.2 Mittlerer Thüringer Wald",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 50",
+    "status": "belegt",
+    "anmerkung": "5–6 °C (Gipfel unter 5); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-1-3-3-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 627,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.3 Hohes Thüringer Schiefergebirge-Frankenwald",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 53",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-1-3-3-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "spanne": [
+      80,
+      85
+    ],
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 1.3.3 Hohes Thüringer Schiefergebirge-Frankenwald",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 53",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: 80–85 %"
+  },
+  {
+    "id": "geo-nr-1-3-3-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      500,
+      869
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.3 Hohes Thüringer Schiefergebirge-Frankenwald",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 54",
+    "status": "belegt",
+    "anmerkung": "Hochflächen 600–800 m, Großer Farmdenkopf 869 m, Abfall auf ca. 500 m"
+  },
+  {
+    "id": "geo-nr-1-3-3-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      840,
+      1200
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 1.3.3 Hohes Thüringer Schiefergebirge-Frankenwald",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 60",
+    "status": "belegt",
+    "anmerkung": "Ränder 840, Hochlagen 1.000–1.200 mm (Neuhaus über 1.200); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-1-3-3-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      5,
+      6
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 1.3.3 Hohes Thüringer Schiefergebirge-Frankenwald",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 60",
+    "status": "belegt",
+    "anmerkung": "5–6 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-1-3-4-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 491,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.4 Schwarza-Sormitz-Gebiet",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 62",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-1-3-4-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 65,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 1.3.4 Schwarza-Sormitz-Gebiet",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 62",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: 65 %"
+  },
+  {
+    "id": "geo-nr-1-3-4-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      400,
+      600
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.4 Schwarza-Sormitz-Gebiet",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 62",
+    "status": "belegt",
+    "anmerkung": "Hochfläche 400–600 m"
+  },
+  {
+    "id": "geo-nr-1-3-4-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      600,
+      840
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 1.3.4 Schwarza-Sormitz-Gebiet",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 68",
+    "status": "belegt",
+    "anmerkung": "600–840 mm (unter 600 bis 1.000); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-1-3-4-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      6,
+      8
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 1.3.4 Schwarza-Sormitz-Gebiet",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 68",
+    "status": "belegt",
+    "anmerkung": "um 7 °C (6–8); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-1-3-5-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 163,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.5 Oberes Saaletal",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 71",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-1-3-5-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 60,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 1.3.5 Oberes Saaletal",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 71",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: ca. 60 %"
+  },
+  {
+    "id": "geo-nr-1-3-5-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      600,
+      700
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 1.3.5 Oberes Saaletal",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 75",
+    "status": "belegt",
+    "anmerkung": "600–700 mm (Saalfeld 540); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-1-3-5-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      6,
+      8
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 1.3.5 Oberes Saaletal",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 75",
+    "status": "belegt",
+    "anmerkung": "6–8 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-1-3-6-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 1148,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.6 Ostthüringer Schiefergebirge-Vogtland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 78",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-1-3-6-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      360,
+      653
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.6 Ostthüringer Schiefergebirge-Vogtland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 79",
+    "status": "belegt",
+    "anmerkung": "Hochfläche 400–500 m, ca. 360 m (Weida) bis ca. 653 m (Gefell)"
+  },
+  {
+    "id": "geo-nr-1-3-6-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      600,
+      720
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 1.3.6 Ostthüringer Schiefergebirge-Vogtland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 83",
+    "status": "belegt",
+    "anmerkung": "600–720 mm (540–840); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-1-3-6-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      6,
+      8
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 1.3.6 Ostthüringer Schiefergebirge-Vogtland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 83",
+    "status": "belegt",
+    "anmerkung": "6–8 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-1-3-7-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 83,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.7 Plothener Teichplatte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 85",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-1-3-7-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 40,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 1.3.7 Plothener Teichplatte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 89",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: ca. 40 %"
+  },
+  {
+    "id": "geo-nr-1-3-7-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      450,
+      500
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.7 Plothener Teichplatte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 85",
+    "status": "belegt",
+    "anmerkung": "450–500 m"
+  },
+  {
+    "id": "geo-nr-1-3-7-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "wert": 680,
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 1.3.7 Plothener Teichplatte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 88",
+    "status": "belegt",
+    "anmerkung": "680 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-1-3-7-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "wert": 7,
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 1.3.7 Plothener Teichplatte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 88",
+    "status": "belegt",
+    "anmerkung": "7 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-1-3-8-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 160,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.8 Ronneburger Acker- und Bergbaugebiet",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 90",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-1-3-8-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 5,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 1.3.8 Ronneburger Acker- und Bergbaugebiet",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 94",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: 5 %"
+  },
+  {
+    "id": "geo-nr-1-3-8-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      300,
+      350
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.8 Ronneburger Acker- und Bergbaugebiet",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 92",
+    "status": "belegt",
+    "anmerkung": "300–350 m"
+  },
+  {
+    "id": "geo-nr-1-3-8-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "wert": 650,
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 1.3.8 Ronneburger Acker- und Bergbaugebiet",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 94",
+    "status": "belegt",
+    "anmerkung": "um 650 mm (bei Gera unter 600); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-1-3-8-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "wert": 7.9,
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 1.3.8 Ronneburger Acker- und Bergbaugebiet",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 94",
+    "status": "belegt",
+    "anmerkung": "ca. 7,9 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-1-4-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 20,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.4 Hohe Rhön",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 95",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-1-4-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "spanne": [
+      30,
+      40
+    ],
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 1.4 Hohe Rhön",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 95",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: 30–40 %"
+  },
+  {
+    "id": "geo-nr-1-4-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      500,
+      815
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.4 Hohe Rhön",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 96",
+    "status": "belegt",
+    "anmerkung": "Hänge ab ca. 500 m, Drei Spitzen 815 m"
+  },
+  {
+    "id": "geo-nr-1-4-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "wert": 960,
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 1.4 Hohe Rhön",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 100",
+    "status": "belegt",
+    "anmerkung": "960 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-1-4-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "wert": 5,
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 1.4 Hohe Rhön",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 100",
+    "status": "belegt",
+    "anmerkung": "5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-2-1-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 910,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.1 Nordthüringer Buntsandsteinland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 101",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-2-1-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 15,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 2.1 Nordthüringer Buntsandsteinland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 102",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: ca. 15 %"
+  },
+  {
+    "id": "geo-nr-2-1-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      220,
+      375
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.1 Nordthüringer Buntsandsteinland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 102",
+    "status": "belegt",
+    "anmerkung": "Osten 220–300 m (Windleite 375), Westen 250–330 m"
+  },
+  {
+    "id": "geo-nr-2-1-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      480,
+      840
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 2.1 Nordthüringer Buntsandsteinland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 105",
+    "status": "belegt",
+    "anmerkung": "480–840 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-2-1-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      7,
+      8.5
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 2.1 Nordthüringer Buntsandsteinland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 105",
+    "status": "belegt",
+    "anmerkung": "7–8,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-2-2-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 208,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.2 Hohe Schrecke-Schmücke-Finne",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 107",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-2-2-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      250,
+      380
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.2 Hohe Schrecke-Schmücke-Finne",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 108",
+    "status": "belegt",
+    "anmerkung": "Finne 280–350 m, Schmücke 380 bis 250 m"
+  },
+  {
+    "id": "geo-nr-2-2-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "wert": 540,
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 2.2 Hohe Schrecke-Schmücke-Finne",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 111",
+    "status": "belegt",
+    "anmerkung": "um 540 mm (stellenweise 480); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-2-2-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      8,
+      8.5
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 2.2 Hohe Schrecke-Schmücke-Finne",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 111",
+    "status": "belegt",
+    "anmerkung": "8–8,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-2-3-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 88,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.3 Waltershäuser Vorberge",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 114",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-2-3-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 50,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 2.3 Waltershäuser Vorberge",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 114",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: fast die Hälfte"
+  },
+  {
+    "id": "geo-nr-2-3-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      350,
+      520
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.3 Waltershäuser Vorberge",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 114",
+    "status": "belegt",
+    "anmerkung": "350–450 m, bis 520 m"
+  },
+  {
+    "id": "geo-nr-2-3-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      650,
+      840
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 2.3 Waltershäuser Vorberge",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 118",
+    "status": "belegt",
+    "anmerkung": "650 bis über 840 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-2-3-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      7,
+      7.5
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 2.3 Waltershäuser Vorberge",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 118",
+    "status": "belegt",
+    "anmerkung": "7–7,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-2-4-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 64,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.4 Tannrodaer Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 121",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-2-4-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 60,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 2.4 Tannrodaer Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 121",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: ca. 60 %"
+  },
+  {
+    "id": "geo-nr-2-4-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      270,
+      428
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.4 Tannrodaer Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 121",
+    "status": "belegt",
+    "anmerkung": "270–428 m"
+  },
+  {
+    "id": "geo-nr-2-4-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      600,
+      700
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 2.4 Tannrodaer Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 124",
+    "status": "belegt",
+    "anmerkung": "600–700 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-2-4-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "wert": 7,
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 2.4 Tannrodaer Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 124",
+    "status": "belegt",
+    "anmerkung": "7 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-2-5-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 187,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.5 Paulinzellaer Buntsandstein-Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 124",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-2-5-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 70,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 2.5 Paulinzellaer Buntsandstein-Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 124",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: ca. 70 %"
+  },
+  {
+    "id": "geo-nr-2-5-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      270,
+      581
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.5 Paulinzellaer Buntsandstein-Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 125",
+    "status": "belegt",
+    "anmerkung": "meist 350–450 m, unter 270 bis 581 m"
+  },
+  {
+    "id": "geo-nr-2-5-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      550,
+      600
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 2.5 Paulinzellaer Buntsandstein-Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 129",
+    "status": "belegt",
+    "anmerkung": "550–600 mm (bei Ilmenau bis ca. 800); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-2-5-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "wert": 7,
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 2.5 Paulinzellaer Buntsandstein-Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 129",
+    "status": "belegt",
+    "anmerkung": "ca. 7 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-2-6-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 1044,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.6 Saale-Sandsteinplatte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 130",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-2-6-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 70,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 2.6 Saale-Sandsteinplatte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 133",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: 70 %"
+  },
+  {
+    "id": "geo-nr-2-6-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      300,
+      450
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.6 Saale-Sandsteinplatte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 133",
+    "status": "belegt",
+    "anmerkung": "von ca. 450 auf 300 (350) m abfallend"
+  },
+  {
+    "id": "geo-nr-2-6-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      600,
+      650
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 2.6 Saale-Sandsteinplatte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 138",
+    "status": "belegt",
+    "anmerkung": "600–650 mm (teils 540–600); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-2-6-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      7.5,
+      8
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 2.6 Saale-Sandsteinplatte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 138",
+    "status": "belegt",
+    "anmerkung": "7,5–8 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-2-7-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 441,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.7 Bad Salzunger Buntsandsteinland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 140",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-2-7-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      300,
+      500
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.7 Bad Salzunger Buntsandsteinland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 141",
+    "status": "belegt",
+    "anmerkung": "300–400 m, ansteigend auf 400 bis über 500 m"
+  },
+  {
+    "id": "geo-nr-2-7-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "wert": 650,
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 2.7 Bad Salzunger Buntsandsteinland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 145",
+    "status": "belegt",
+    "anmerkung": "650 mm (Südosten über 900); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-2-7-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "wert": 7.5,
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 2.7 Bad Salzunger Buntsandsteinland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 145",
+    "status": "belegt",
+    "anmerkung": "7,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-2-8-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 417,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.8 Südthüringer Buntsandstein-Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 146",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-2-8-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 85,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 2.8 Südthüringer Buntsandstein-Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 146",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: ca. 85 %"
+  },
+  {
+    "id": "geo-nr-2-8-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      260,
+      692
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.8 Südthüringer Buntsandstein-Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 147",
+    "status": "belegt",
+    "anmerkung": "meist 400–550 m, Werra 260–325 m, Schneeberg 692 m"
+  },
+  {
+    "id": "geo-nr-2-8-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      700,
+      900
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 2.8 Südthüringer Buntsandstein-Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 151",
+    "status": "belegt",
+    "anmerkung": "700–900 mm (Suhl 960–1.000); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-2-8-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      6,
+      7
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 2.8 Südthüringer Buntsandstein-Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 151",
+    "status": "belegt",
+    "anmerkung": "6–7 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-2-9-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 356,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.9 Lengsfeld-Zillbach-Bauerbacher Buntsandstein-Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 152",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-2-9-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      300,
+      500
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.9 Lengsfeld-Zillbach-Bauerbacher Buntsandstein-Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 153",
+    "status": "belegt",
+    "anmerkung": "300–500 m"
+  },
+  {
+    "id": "geo-nr-2-9-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      650,
+      700
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 2.9 Lengsfeld-Zillbach-Bauerbacher Buntsandstein-Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 158",
+    "status": "belegt",
+    "anmerkung": "650–700 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-2-9-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "wert": 7.5,
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 2.9 Lengsfeld-Zillbach-Bauerbacher Buntsandstein-Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 158",
+    "status": "belegt",
+    "anmerkung": "7,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-3-1-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 80,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.1 Ohmgebirge-Bleicheröder Berge",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 160",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-3-1-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      450,
+      533
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.1 Ohmgebirge-Bleicheröder Berge",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 160",
+    "status": "belegt",
+    "anmerkung": "Bleicheröder Berge ca. 450 m, Ohmgebirge ca. 500 m (Birkenberg 533 m)"
+  },
+  {
+    "id": "geo-nr-3-1-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "wert": 700,
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 3.1 Ohmgebirge-Bleicheröder Berge",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 163",
+    "status": "belegt",
+    "anmerkung": "700 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-3-1-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      7,
+      7.5
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 3.1 Ohmgebirge-Bleicheröder Berge",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 163",
+    "status": "belegt",
+    "anmerkung": "7–7,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-3-2-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 833,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.2 Hainich-Dün-Hainleite",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 164",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-3-2-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      300,
+      520
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.2 Hainich-Dün-Hainleite",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 166",
+    "status": "belegt",
+    "anmerkung": "300 bis ca. 500 m, Dün 520 m"
+  },
+  {
+    "id": "geo-nr-3-2-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      500,
+      720
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 3.2 Hainich-Dün-Hainleite",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 172",
+    "status": "belegt",
+    "anmerkung": "meist um 650 mm (500 bis über 720); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-3-2-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      7,
+      8.5
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 3.2 Hainich-Dün-Hainleite",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 172",
+    "status": "belegt",
+    "anmerkung": "7–8,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-3-3-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 495,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.3 Werrabergland-Hörselberge",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 176",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-3-3-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 35,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 3.3 Werrabergland-Hörselberge",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 183",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: ca. 35 %"
+  },
+  {
+    "id": "geo-nr-3-3-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      150,
+      543
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.3 Werrabergland-Hörselberge",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 176",
+    "status": "belegt",
+    "anmerkung": "150–543 m"
+  },
+  {
+    "id": "geo-nr-3-3-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      650,
+      700
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 3.3 Werrabergland-Hörselberge",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 182",
+    "status": "belegt",
+    "anmerkung": "650–700 mm (500 bis über 700); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-3-3-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      7,
+      8
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 3.3 Werrabergland-Hörselberge",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 182",
+    "status": "belegt",
+    "anmerkung": "7–8 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-3-4-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 26,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.4 Fahnersche Höhe",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 185",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-3-4-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 85,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 3.4 Fahnersche Höhe",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 188",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: 85 %"
+  },
+  {
+    "id": "geo-nr-3-4-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      250,
+      413
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.4 Fahnersche Höhe",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 185",
+    "status": "belegt",
+    "anmerkung": "ca. 250 bis 413 m"
+  },
+  {
+    "id": "geo-nr-3-4-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "wert": 550,
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 3.4 Fahnersche Höhe",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 187",
+    "status": "belegt",
+    "anmerkung": "550 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-3-4-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "wert": 8,
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 3.4 Fahnersche Höhe",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 187",
+    "status": "belegt",
+    "anmerkung": "8 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-3-5-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 40,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.5 Ettersberg",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 189",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-3-5-hoehe",
+    "groesse": "Höchster Punkt",
+    "wert": 481.6,
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.5 Ettersberg",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 189",
+    "status": "belegt",
+    "anmerkung": "höchster Punkt 482 m"
+  },
+  {
+    "id": "geo-nr-3-5-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "wert": 600,
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 3.5 Ettersberg",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 191",
+    "status": "belegt",
+    "anmerkung": "um 600 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-3-5-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "wert": 8,
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 3.5 Ettersberg",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 191",
+    "status": "belegt",
+    "anmerkung": "8 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-3-6-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 1269,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.6 Ilm-Saale-Ohrdrufer Platte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 192",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-3-6-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "spanne": [
+      30,
+      40
+    ],
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 3.6 Ilm-Saale-Ohrdrufer Platte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 192",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: 30–40 %"
+  },
+  {
+    "id": "geo-nr-3-6-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      300,
+      604
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.6 Ilm-Saale-Ohrdrufer Platte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 192",
+    "status": "belegt",
+    "anmerkung": "Hochfläche 450–500 m, bis 604 m, Täler bis ca. 300 m"
+  },
+  {
+    "id": "geo-nr-3-6-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      550,
+      600
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 3.6 Ilm-Saale-Ohrdrufer Platte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 203",
+    "status": "belegt",
+    "anmerkung": "550–600 mm (bis ca. 750); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-3-6-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      7,
+      8.5
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 3.6 Ilm-Saale-Ohrdrufer Platte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 203",
+    "status": "belegt",
+    "anmerkung": "7–8,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-3-7-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 474,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.7 Meininger Kalkplatten",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 208",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-3-7-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "spanne": [
+      40,
+      50
+    ],
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 3.7 Meininger Kalkplatten",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 208",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: 40–50 %"
+  },
+  {
+    "id": "geo-nr-3-7-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      430,
+      740
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.7 Meininger Kalkplatten",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 209",
+    "status": "belegt",
+    "anmerkung": "Hochflächen 430–540 m, Dolmar 740 m"
+  },
+  {
+    "id": "geo-nr-3-7-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      600,
+      700
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 3.7 Meininger Kalkplatten",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 213",
+    "status": "belegt",
+    "anmerkung": "um 650 mm (600–700); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-3-7-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      7,
+      8
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 3.7 Meininger Kalkplatten",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 213",
+    "status": "belegt",
+    "anmerkung": "7–8 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-3-8-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 129,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.8 Schalkauer Thüringer Wald-Vorland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 216",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-3-8-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 50,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 3.8 Schalkauer Thüringer Wald-Vorland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 216",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: ca. 50 %"
+  },
+  {
+    "id": "geo-nr-3-8-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      400,
+      571
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.8 Schalkauer Thüringer Wald-Vorland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 216",
+    "status": "belegt",
+    "anmerkung": "Täler 400–450 m, Höhen 500–571 m"
+  },
+  {
+    "id": "geo-nr-3-8-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      800,
+      1000
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 3.8 Schalkauer Thüringer Wald-Vorland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 221",
+    "status": "belegt",
+    "anmerkung": "800–1.000 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-3-8-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      6.5,
+      7.5
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 3.8 Schalkauer Thüringer Wald-Vorland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 221",
+    "status": "belegt",
+    "anmerkung": "6,5–7,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-4-1-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 440,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 4.1 Vorderrhön",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 223",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-4-1-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 30,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 4.1 Vorderrhön",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 223",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: ca. 30 %"
+  },
+  {
+    "id": "geo-nr-4-1-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      250,
+      751
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 4.1 Vorderrhön",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 224",
+    "status": "belegt",
+    "anmerkung": "ca. 250 m bis Gebaberg 751 m"
+  },
+  {
+    "id": "geo-nr-4-1-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      650,
+      800
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 4.1 Vorderrhön",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 231",
+    "status": "belegt",
+    "anmerkung": "650–800 mm (bis 950); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-4-1-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      5,
+      7
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 4.1 Vorderrhön",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 231",
+    "status": "belegt",
+    "anmerkung": "5 bis über 7 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-5-1-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 2958,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 5.1 Innerthüringer Ackerhügelland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 234",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-5-1-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      130,
+      431
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 5.1 Innerthüringer Ackerhügelland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 234",
+    "status": "belegt",
+    "anmerkung": "130–350 m, Krahnberg ca. 431 m"
+  },
+  {
+    "id": "geo-nr-5-1-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      500,
+      600
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 5.1 Innerthüringer Ackerhügelland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 243",
+    "status": "belegt",
+    "anmerkung": "500–600 mm (stellenweise unter 500); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-5-1-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      7.5,
+      8.5
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 5.1 Innerthüringer Ackerhügelland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 243",
+    "status": "belegt",
+    "anmerkung": "7,5–8,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-5-2-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 92,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 5.2 Weißenfelser Lössplatte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 249",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-5-2-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      110,
+      334
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 5.2 Weißenfelser Lössplatte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 249",
+    "status": "belegt",
+    "anmerkung": "Saale 110 m, Platte 200–300 m (bis 334)"
+  },
+  {
+    "id": "geo-nr-5-2-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      550,
+      600
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 5.2 Weißenfelser Lössplatte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 251",
+    "status": "belegt",
+    "anmerkung": "550–600 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-5-2-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      8,
+      8.5
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 5.2 Weißenfelser Lössplatte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 251",
+    "status": "belegt",
+    "anmerkung": "8–8,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-5-3-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 629,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 5.3 Altenburger Lössgebiet",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 252",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-5-3-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 8,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 5.3 Altenburger Lössgebiet",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 252",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: ca. 8 %"
+  },
+  {
+    "id": "geo-nr-5-3-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      160,
+      300
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 5.3 Altenburger Lössgebiet",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 252",
+    "status": "belegt",
+    "anmerkung": "160 bis über 300 m"
+  },
+  {
+    "id": "geo-nr-5-3-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      560,
+      620
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 5.3 Altenburger Lössgebiet",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 258",
+    "status": "belegt",
+    "anmerkung": "um 600 mm (560–620); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-5-3-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "wert": 8.5,
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 5.3 Altenburger Lössgebiet",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 258",
+    "status": "belegt",
+    "anmerkung": "8,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-5-4-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 315,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 5.4 Grabfeld",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 263",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-5-4-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 33,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 5.4 Grabfeld",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 263",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: fast ein Drittel"
+  },
+  {
+    "id": "geo-nr-5-4-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      300,
+      679
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 5.4 Grabfeld",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 263",
+    "status": "belegt",
+    "anmerkung": "300–350 (400) m, Großer Gleichberg 679 m"
+  },
+  {
+    "id": "geo-nr-5-4-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      650,
+      700
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 5.4 Grabfeld",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 269",
+    "status": "belegt",
+    "anmerkung": "650 bis über 700 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-5-4-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      7,
+      8
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 5.4 Grabfeld",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 269",
+    "status": "belegt",
+    "anmerkung": "7–8 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-6-1-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 59,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.1 Goldene Aue",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 271",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-6-1-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 0,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 6.1 Goldene Aue",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 276",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: waldfrei"
+  },
+  {
+    "id": "geo-nr-6-1-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      155,
+      180
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.1 Goldene Aue",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 273",
+    "status": "belegt",
+    "anmerkung": "180 auf 155 m fallend"
+  },
+  {
+    "id": "geo-nr-6-1-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      540,
+      600
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 6.1 Goldene Aue",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 276",
+    "status": "belegt",
+    "anmerkung": "540–600 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-6-1-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "wert": 8.5,
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 6.1 Goldene Aue",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 276",
+    "status": "belegt",
+    "anmerkung": "8,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-6-2-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 144,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.2 Helme-Unstrut-Niederung",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 279",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-6-2-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 0,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 6.2 Helme-Unstrut-Niederung",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 279",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: Wald fehlt"
+  },
+  {
+    "id": "geo-nr-6-2-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      115,
+      125
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.2 Helme-Unstrut-Niederung",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 279",
+    "status": "belegt",
+    "anmerkung": "125 auf 115 m fallend"
+  },
+  {
+    "id": "geo-nr-6-2-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      450,
+      500
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 6.2 Helme-Unstrut-Niederung",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 283",
+    "status": "belegt",
+    "anmerkung": "450–500 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-6-2-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "wert": 8.5,
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 6.2 Helme-Unstrut-Niederung",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 283",
+    "status": "belegt",
+    "anmerkung": "8,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-6-3-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 163,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.3 Gera-Unstrut-Niederung",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 285",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-6-3-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 0,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 6.3 Gera-Unstrut-Niederung",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 285",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: Wald fehlt"
+  },
+  {
+    "id": "geo-nr-6-3-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      128,
+      150
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.3 Gera-Unstrut-Niederung",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 286",
+    "status": "belegt",
+    "anmerkung": "150 auf 128 m fallend"
+  },
+  {
+    "id": "geo-nr-6-3-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "wert": 500,
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 6.3 Gera-Unstrut-Niederung",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 291",
+    "status": "belegt",
+    "anmerkung": "500 mm (stellenweise 480); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-6-3-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "wert": 8.5,
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 6.3 Gera-Unstrut-Niederung",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 291",
+    "status": "belegt",
+    "anmerkung": "8,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-6-4-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 39,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.4 Unstrutaue Mühlhausen-Bad Langensalza",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 293",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-6-4-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 0,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 6.4 Unstrutaue Mühlhausen-Bad Langensalza",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 293",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: Wald fehlt"
+  },
+  {
+    "id": "geo-nr-6-4-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      168,
+      200
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.4 Unstrutaue Mühlhausen-Bad Langensalza",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 295",
+    "status": "belegt",
+    "anmerkung": "200 auf 168 m fallend"
+  },
+  {
+    "id": "geo-nr-6-4-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      530,
+      600
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 6.4 Unstrutaue Mühlhausen-Bad Langensalza",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 297",
+    "status": "belegt",
+    "anmerkung": "530–600 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-6-4-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      8,
+      8.5
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 6.4 Unstrutaue Mühlhausen-Bad Langensalza",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 297",
+    "status": "belegt",
+    "anmerkung": "8–8,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-6-5-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 69,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.5 Saaleaue",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 298",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-6-5-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      118,
+      210
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.5 Saaleaue",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 298",
+    "status": "belegt",
+    "anmerkung": "210 auf 118 m fallend"
+  },
+  {
+    "id": "geo-nr-6-5-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "wert": 550,
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 6.5 Saaleaue",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 304",
+    "status": "belegt",
+    "anmerkung": "um 550 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-6-5-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "wert": 8.5,
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 6.5 Saaleaue",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 304",
+    "status": "belegt",
+    "anmerkung": "8,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-6-6-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 28,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.6 Werraaue Gerstungen-Creuzburg",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 307",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-6-6-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 0,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 6.6 Werraaue Gerstungen-Creuzburg",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 307",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: Wald fehlt"
+  },
+  {
+    "id": "geo-nr-6-6-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      189,
+      212
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.6 Werraaue Gerstungen-Creuzburg",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 307",
+    "status": "belegt",
+    "anmerkung": "212 auf 189 m fallend"
+  },
+  {
+    "id": "geo-nr-6-6-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "wert": 600,
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 6.6 Werraaue Gerstungen-Creuzburg",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 310",
+    "status": "belegt",
+    "anmerkung": "600 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-6-6-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "wert": 7.5,
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 6.6 Werraaue Gerstungen-Creuzburg",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 310",
+    "status": "belegt",
+    "anmerkung": "7,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-6-7-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 43,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.7 Werraaue Meiningen-Vacha",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 312",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-6-7-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 0,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 6.7 Werraaue Meiningen-Vacha",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 312",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: Wald fehlt"
+  },
+  {
+    "id": "geo-nr-6-7-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      225,
+      280
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.7 Werraaue Meiningen-Vacha",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 313",
+    "status": "belegt",
+    "anmerkung": "280 auf 225 m fallend"
+  },
+  {
+    "id": "geo-nr-6-7-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      600,
+      650
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 6.7 Werraaue Meiningen-Vacha",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 318",
+    "status": "belegt",
+    "anmerkung": "600–650 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-6-7-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "wert": 8,
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 6.7 Werraaue Meiningen-Vacha",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 318",
+    "status": "belegt",
+    "anmerkung": "8 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-6-8-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 61,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.8 Steinachaue",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 319",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-6-8-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 25,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 6.8 Steinachaue",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 320",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: fast 25 %"
+  },
+  {
+    "id": "geo-nr-6-8-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      310,
+      400
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.8 Steinachaue",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 320",
+    "status": "belegt",
+    "anmerkung": "ca. 400 auf 310–320 m fallend"
+  },
+  {
+    "id": "geo-nr-6-8-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      800,
+      850
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 6.8 Steinachaue",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 325",
+    "status": "belegt",
+    "anmerkung": "800–850 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-6-8-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "wert": 7,
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 6.8 Steinachaue",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 325",
+    "status": "belegt",
+    "anmerkung": "über 7 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-7-1-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 117,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 7.1 Zechsteingürtel am Südharz",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 328",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-7-1-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      200,
+      358
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 7.1 Zechsteingürtel am Südharz",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 328",
+    "status": "belegt",
+    "anmerkung": "200–358 m"
+  },
+  {
+    "id": "geo-nr-7-1-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      550,
+      900
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 7.1 Zechsteingürtel am Südharz",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 333",
+    "status": "belegt",
+    "anmerkung": "550–900 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-7-1-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "wert": 8,
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 7.1 Zechsteingürtel am Südharz",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 333",
+    "status": "belegt",
+    "anmerkung": "ca. 8 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-7-2-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 50,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 7.2 Zechsteingürtel am Kyffhäuser",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 335",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-7-2-waldanteil",
+    "groesse": "Waldanteil an der Naturraumfläche",
+    "wert": 70,
+    "einheit": "%",
+    "bezugsjahr": "um 2002–2004",
+    "geltung": "Naturraum 7.2 Zechsteingürtel am Kyffhäuser",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 336",
+    "status": "belegt",
+    "anmerkung": "Angabe im Text: über 70 %"
+  },
+  {
+    "id": "geo-nr-7-2-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      222,
+      331
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 7.2 Zechsteingürtel am Kyffhäuser",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 336",
+    "status": "belegt",
+    "anmerkung": "Kuppen ca. 222–331 m"
+  },
+  {
+    "id": "geo-nr-7-2-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      490,
+      550
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 7.2 Zechsteingürtel am Kyffhäuser",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 340",
+    "status": "belegt",
+    "anmerkung": "um 500 mm (490–550); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-7-2-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      8,
+      8.5
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 7.2 Zechsteingürtel am Kyffhäuser",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 340",
+    "status": "belegt",
+    "anmerkung": "8–8,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-7-3-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 137,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 7.3 Orlasenke",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 345",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-7-3-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      220,
+      500
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 7.3 Orlasenke",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 345",
+    "status": "belegt",
+    "anmerkung": "Senke 220–300 m, Ränder 400–500 m"
+  },
+  {
+    "id": "geo-nr-7-3-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      550,
+      630
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 7.3 Orlasenke",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 349",
+    "status": "belegt",
+    "anmerkung": "550–630 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-7-3-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "wert": 8,
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 7.3 Orlasenke",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 349",
+    "status": "belegt",
+    "anmerkung": "8 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-7-4-flaeche",
+    "groesse": "Fläche des Naturraums",
+    "wert": 53,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 7.4 Zechsteingürtel bei Bad Liebenstein",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 354",
+    "status": "belegt",
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+  },
+  {
+    "id": "geo-nr-7-4-hoehe",
+    "groesse": "Höhenlage (Spanne nach Beschreibung)",
+    "spanne": [
+      300,
+      444
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 7.4 Zechsteingürtel bei Bad Liebenstein",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 354",
+    "status": "belegt",
+    "anmerkung": "Vorland ca. 300 m, Rüsselskopf 444 m"
+  },
+  {
+    "id": "geo-nr-7-4-niederschlag",
+    "groesse": "Jahresniederschlag (historisches Mittel)",
+    "spanne": [
+      600,
+      700
+    ],
+    "einheit": "mm/Jahr",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 7.4 Zechsteingürtel bei Bad Liebenstein",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 359",
+    "status": "belegt",
+    "anmerkung": "600–700 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-7-4-temperatur",
+    "groesse": "Jahresmitteltemperatur (historisches Mittel)",
+    "spanne": [
+      7,
+      7.5
+    ],
+    "einheit": "°C",
+    "bezugsjahr": "1961-1990",
+    "geltung": "Naturraum 7.4 Zechsteingürtel bei Bad Liebenstein",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 359",
+    "status": "belegt",
+    "anmerkung": "7–7,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
     "id": "geo-flaeche-wald-forsteinrichtung",
     "groesse": "Waldfläche (Holzboden) laut Forsteinrichtungs-Geodaten",
     "wert": 537794,

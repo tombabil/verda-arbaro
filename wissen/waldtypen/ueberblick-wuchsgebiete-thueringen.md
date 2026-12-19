@@ -2,9 +2,9 @@
 titel: Überblick Waldtypen Thüringens – Wuchsgebiete, Baumarten, Eigentum, Höhenstufen
 thema: waldtypen
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Thüringen
-quellen: [ffk-gotha-2024-bwi4-thueringen, pefc-thueringen-2025-waldbericht, gauer-kroiher-2012-wuchsgebiete, thueringenforst-2015-baumartenempfehlung-tabellenwerk, tlwjf-2003-steckbriefe-wald-lrt-thueringen, dwd-2024-klimamittel-1991-2020, arenhoevel-2017-fichte-thueringen, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, lux-2014-ehz-ffh-thueringen, bushart-suck-2008-pnv-thueringen]
+quellen: [ffk-gotha-2024-bwi4-thueringen, pefc-thueringen-2025-waldbericht, gauer-kroiher-2012-wuchsgebiete, thueringenforst-2015-baumartenempfehlung-tabellenwerk, tlwjf-2003-steckbriefe-wald-lrt-thueringen, dwd-2024-klimamittel-1991-2020, arenhoevel-2017-fichte-thueringen, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, lux-2014-ehz-ffh-thueringen, bushart-suck-2008-pnv-thueringen, hiekel-2004-naturraeume-thueringens]
 ---
 
 # Überblick: Waldtypen Thüringens
@@ -46,6 +46,8 @@ Ein **Wuchsgebiet** ist ein forstlicher Großnaturraum mit ähnlichem Klima, Ges
 | 12 | Rhön | 12.1.0 Vorderrhön, 12.2.0 Hohe Rhön |
 
 Ausführliche Beschreibungen der einzelnen Wuchsgebiete (Gauer & Aldinger 2005) waren nicht frei zugänglich (siehe offene Fragen). Für das Vogtland liegt eine Beschreibung vor: Hochfläche von etwa 650 m im Süden bis 400 m im Norden, paläozoische Schiefer, auf etwa 35 % der Thüringer Waldstandorte staunasse Böden (Pseudo- und Stagnogleye), heute fast nur Fichten- und Kiefernforsten, Waldanteil etwa 30 % [gauer-kroiher-2012-wuchsgebiete, S. 18–19].
+
+**Naturräume statt Wuchsgebiete.** Neben der forstlichen Gliederung gibt es die naturschutzfachliche Gliederung in 38 Naturräume, mit Untereinheiten 45 [hiekel-2004-naturraeume-thueringens, S. 4, 24]. Das Buch beschreibt jeden Naturraum mit Waldanteil, Baumarten und Klima. Wuchsgebiete erwähnt es nicht. Beide Gliederungen dürfen daher nicht gleichgesetzt werden, auch wenn Namen wie Hainich-Dün oder Vorderrhön in beiden vorkommen. Zum vogtländischen Waldanteil passt das Buch nur grob: Für den Naturraum 1.3.6 Ostthüringer Schiefergebirge-Vogtland nennt es keinen Prozentwert, sondern 60 % Landwirtschaft und kleine, fichtenreiche Wälder [ebd., S. 78]. Kennwerte aller Naturräume: `../geodaten/naturraeumliche-gliederung-thueringen.md`.
 
 ### Höhenstufen und Klima
 

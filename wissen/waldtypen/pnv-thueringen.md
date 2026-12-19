@@ -4,7 +4,7 @@ thema: waldtypen
 status: belegt
 stand: 2026-12-19
 geltung: Thüringen, heutiges Klima und heutige Böden (Kartierstand bis 2008)
-quellen: [bushart-suck-2008-pnv-thueringen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, arenhoevel-2017-fichte-thueringen]
+quellen: [bushart-suck-2008-pnv-thueringen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, arenhoevel-2017-fichte-thueringen, hiekel-2004-naturraeume-thueringens]
 ---
 
 # Potenzielle natürliche Vegetation Thüringens
@@ -78,6 +78,8 @@ Die Einheiten mit natürlicher Tannenbeteiligung (Kürzel T) machen zusammen etw
 | Wollreitgras-Tannen-Buchenwald-Gebiet | 2,5 % | Hochlagen der Naturräume Mittlerer Thüringer Wald sowie Hohes Thüringer Schiefergebirge und Frankenwald |
 
 Die Berglagen über 500 m im Südharz und im nördlichen Thüringer Wald (1,9 %) sind dem Hainsimsen-Buchenwald-Gebiet zugeschlagen; sie und die Hohe Rhön sind nicht als eigene Vegetationsgebiete dargestellt [ebd., S. 62, 64–65]. Im Text fasst das Werk zusammen: bodensaure Buchenwälder über 50 %, artenreiche Buchenwälder etwa 38 %, Eschen-Hainbuchenwälder knapp 10 % [ebd., S. 62].
+
+Die Naturräume, auf die sich die Tabelle bezieht, beschreibt das Buch von Hiekel et al. (2004). Es kennt sieben Naturraumtypen mit 38 Naturräumen; das Thüringer Gebirge (1.3) ist in acht Untereinheiten geteilt, sodass der Geodatensatz 45 Einheiten führt [hiekel-2004-naturraeume-thueringens, S. 4, 24]. Das Buch bestätigt das PNV-Bild aus der Sicht der heutigen Landschaft: Von Natur aus herrschten fast überall Buchenwälder [ebd., S. 17]. Heute stocken in den Gebirgen und auf dem Buntsandstein aber überwiegend Fichten- und Kiefernforsten. Im Mittleren Thüringer Wald nimmt Buche nur 10 % ein [ebd., S. 41], auf der Saale-Sandsteinplatte steht zu 70 % Kiefer [ebd., S. 133]. Kennwerte je Naturraum: `../geodaten/naturraeumliche-gliederung-thueringen.md`.
 
 Weitere simulationsfähige Kennzahlen stehen in `../zahlen/waldtypen-thueringen.json` (Präfix `pnv-`). Dort finden sich:
 - die Anteile der Obergruppen;

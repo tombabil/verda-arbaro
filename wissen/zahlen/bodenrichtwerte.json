@@ -1,0 +1,646 @@
+[
+  {
+    "id": "brw-forst-th-2026-anzahl-zonen",
+    "groesse": "Anzahl Bodenrichtwertzonen forstwirtschaftliche Fläche",
+    "wert": 2072,
+    "einheit": "Anzahl",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen (ohne Erfurt, dort kein forstlicher Bodenrichtwert)",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-min",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Minimum der Zonen",
+    "wert": 0.18,
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen (ohne Erfurt, dort kein forstlicher Bodenrichtwert)",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-p5",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, 5. Perzentil der Zonen",
+    "wert": 0.25,
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen (ohne Erfurt, dort kein forstlicher Bodenrichtwert)",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-p25",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, 25. Perzentil der Zonen",
+    "wert": 0.26,
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen (ohne Erfurt, dort kein forstlicher Bodenrichtwert)",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-median",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen",
+    "wert": 0.3,
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen (ohne Erfurt, dort kein forstlicher Bodenrichtwert)",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-p75",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, 75. Perzentil der Zonen",
+    "wert": 0.4,
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen (ohne Erfurt, dort kein forstlicher Bodenrichtwert)",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-p95",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, 95. Perzentil der Zonen",
+    "wert": 0.45,
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen (ohne Erfurt, dort kein forstlicher Bodenrichtwert)",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-max",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Maximum der Zonen",
+    "wert": 0.54,
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen (ohne Erfurt, dort kein forstlicher Bodenrichtwert)",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-mittel",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, arithmetisches Mittel der Zonen",
+    "wert": 0.327,
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen (ohne Erfurt, dort kein forstlicher Bodenrichtwert)",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-median-flaechengewichtet",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, flächengewichteter Median der Zonen",
+    "wert": 0.35,
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen (ohne Erfurt)",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F, mit Zonengeometrie",
+    "status": "belegt",
+    "anmerkung": "eigene Auswertung: Zonenflächen aus den Polygonen (EPSG:25832, Gaußsche Flächenformel), Median gewichtet mit der Zonenfläche; Zonenfläche umfasst die ganze Gemarkung, nicht nur den Wald"
+  },
+  {
+    "id": "brw-forst-th-2026-median-suhl",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Suhl",
+    "wert": 0.24,
+    "spanne": [
+      0.24,
+      0.24
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, Suhl",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "4 Zonen, 1 verschiedene Werte; spanne = Minimum/Maximum der Zonen; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-median-jena",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Jena",
+    "wert": 0.25,
+    "spanne": [
+      0.25,
+      0.25
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, Jena",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "28 Zonen, 1 verschiedene Werte; spanne = Minimum/Maximum der Zonen; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-median-saale-holzland-kreis",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Saale-Holzland-Kreis",
+    "wert": 0.25,
+    "spanne": [
+      0.25,
+      0.25
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, Saale-Holzland-Kreis",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "209 Zonen, 1 verschiedene Werte; spanne = Minimum/Maximum der Zonen; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-median-saale-orla-kreis",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Saale-Orla-Kreis",
+    "wert": 0.25,
+    "spanne": [
+      0.25,
+      0.25
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, Saale-Orla-Kreis",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "196 Zonen, 1 verschiedene Werte; spanne = Minimum/Maximum der Zonen; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-median-saalfeld-rudolstadt",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Saalfeld-Rudolstadt",
+    "wert": 0.27,
+    "spanne": [
+      0.27,
+      0.27
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, Saalfeld-Rudolstadt",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "229 Zonen, 1 verschiedene Werte; spanne = Minimum/Maximum der Zonen; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-median-hildburghausen",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Hildburghausen",
+    "wert": 0.28,
+    "spanne": [
+      0.24,
+      0.38
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, Hildburghausen",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "52 Zonen, 3 verschiedene Werte; spanne = Minimum/Maximum der Zonen; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-median-schmalkalden-meiningen",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Schmalkalden-Meiningen",
+    "wert": 0.28,
+    "spanne": [
+      0.22,
+      0.37
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, Schmalkalden-Meiningen",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "89 Zonen, 4 verschiedene Werte; spanne = Minimum/Maximum der Zonen; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-median-ilm-kreis",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Ilm-Kreis",
+    "wert": 0.3,
+    "spanne": [
+      0.3,
+      0.3
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, Ilm-Kreis",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "96 Zonen, 1 verschiedene Werte; spanne = Minimum/Maximum der Zonen; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-median-sonneberg",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Sonneberg",
+    "wert": 0.3,
+    "spanne": [
+      0.3,
+      0.3
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, Sonneberg",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "83 Zonen, 1 verschiedene Werte; spanne = Minimum/Maximum der Zonen; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-median-eichsfeld",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Eichsfeld",
+    "wert": 0.31,
+    "spanne": [
+      0.19,
+      0.54
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, Eichsfeld",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "137 Zonen, 30 verschiedene Werte; spanne = Minimum/Maximum der Zonen; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-median-gera",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Gera",
+    "wert": 0.35,
+    "spanne": [
+      0.35,
+      0.35
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, Gera",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "8 Zonen, 1 verschiedene Werte; spanne = Minimum/Maximum der Zonen; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-median-greiz",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Greiz",
+    "wert": 0.35,
+    "spanne": [
+      0.35,
+      0.35
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, Greiz",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "73 Zonen, 1 verschiedene Werte; spanne = Minimum/Maximum der Zonen; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-median-wartburgkreis",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Wartburgkreis",
+    "wert": 0.35,
+    "spanne": [
+      0.35,
+      0.38
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, Wartburgkreis",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "214 Zonen, 2 verschiedene Werte; spanne = Minimum/Maximum der Zonen; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-median-gotha",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Gotha",
+    "wert": 0.37,
+    "spanne": [
+      0.34,
+      0.4
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, Gotha",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "98 Zonen, 4 verschiedene Werte; spanne = Minimum/Maximum der Zonen; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-median-unstrut-hainich-kreis",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Unstrut-Hainich-Kreis",
+    "wert": 0.39,
+    "spanne": [
+      0.18,
+      0.53
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, Unstrut-Hainich-Kreis",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "87 Zonen, 28 verschiedene Werte; spanne = Minimum/Maximum der Zonen; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-median-altenburger-land",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Altenburger Land",
+    "wert": 0.4,
+    "spanne": [
+      0.4,
+      0.4
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, Altenburger Land",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "58 Zonen, 1 verschiedene Werte; spanne = Minimum/Maximum der Zonen; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-median-kyffhaeuserkreis",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Kyffhäuserkreis",
+    "wert": 0.4,
+    "spanne": [
+      0.4,
+      0.4
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, Kyffhäuserkreis",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "92 Zonen, 1 verschiedene Werte; spanne = Minimum/Maximum der Zonen; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-median-nordhausen",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Nordhausen",
+    "wert": 0.4,
+    "spanne": [
+      0.4,
+      0.4
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, Nordhausen",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "57 Zonen, 1 verschiedene Werte; spanne = Minimum/Maximum der Zonen; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-median-soemmerda",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Sömmerda",
+    "wert": 0.4,
+    "spanne": [
+      0.4,
+      0.4
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, Sömmerda",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "87 Zonen, 1 verschiedene Werte; spanne = Minimum/Maximum der Zonen; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-median-weimar",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Weimar",
+    "wert": 0.45,
+    "spanne": [
+      0.45,
+      0.45
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, Weimar",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "13 Zonen, 1 verschiedene Werte; spanne = Minimum/Maximum der Zonen; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2026-median-weimarer-land",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Weimarer Land",
+    "wert": 0.45,
+    "spanne": [
+      0.45,
+      0.45
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, Weimarer Land",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 01.01.2026, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "162 Zonen, 1 verschiedene Werte; spanne = Minimum/Maximum der Zonen; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-median-2008-1231",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Stichtag 31.12.2008",
+    "wert": 0.14,
+    "spanne": [
+      0.1,
+      0.2
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2008,
+    "geltung": "Thüringen, nur Kreise mit forstlichen Bodenrichtwerten",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 2008-12-31, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "519 Zonen in 7 Kreisen; spanne = Minimum/Maximum; Kreisabdeckung wechselt, daher kein reiner Preisvergleich; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-median-2010-1231",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Stichtag 31.12.2010",
+    "wert": 0.15,
+    "spanne": [
+      0.11,
+      0.2
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2010,
+    "geltung": "Thüringen, nur Kreise mit forstlichen Bodenrichtwerten",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 2010-12-31, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "756 Zonen in 9 Kreisen; spanne = Minimum/Maximum; Kreisabdeckung wechselt, daher kein reiner Preisvergleich; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-median-2012-1231",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Stichtag 31.12.2012",
+    "wert": 0.2,
+    "spanne": [
+      0.14,
+      0.2
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2012,
+    "geltung": "Thüringen, nur Kreise mit forstlichen Bodenrichtwerten",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 2012-12-31, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "756 Zonen in 9 Kreisen; spanne = Minimum/Maximum; Kreisabdeckung wechselt, daher kein reiner Preisvergleich; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-median-2014-1231",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Stichtag 31.12.2014",
+    "wert": 0.2,
+    "spanne": [
+      0.2,
+      0.3
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringen, nur Kreise mit forstlichen Bodenrichtwerten",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 2014-12-31, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "754 Zonen in 9 Kreisen; spanne = Minimum/Maximum; Kreisabdeckung wechselt, daher kein reiner Preisvergleich; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-median-2016-1231",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Stichtag 31.12.2016",
+    "wert": 0.2,
+    "spanne": [
+      0.2,
+      0.4
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2016,
+    "geltung": "Thüringen, nur Kreise mit forstlichen Bodenrichtwerten",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 2016-12-31, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "754 Zonen in 9 Kreisen; spanne = Minimum/Maximum; Kreisabdeckung wechselt, daher kein reiner Preisvergleich; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-median-2018-1231",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Stichtag 31.12.2018",
+    "wert": 0.25,
+    "spanne": [
+      0.25,
+      0.45
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen, nur Kreise mit forstlichen Bodenrichtwerten",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 2018-12-31, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "752 Zonen in 8 Kreisen; spanne = Minimum/Maximum; Kreisabdeckung wechselt, daher kein reiner Preisvergleich; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-median-2020-1231",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Stichtag 31.12.2020",
+    "wert": 0.25,
+    "spanne": [
+      0.15,
+      0.51
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, nur Kreise mit forstlichen Bodenrichtwerten",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 2020-12-31, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "1638 Zonen in 13 Kreisen; spanne = Minimum/Maximum; Kreisabdeckung wechselt, daher kein reiner Preisvergleich; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-median-2022-0101",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Stichtag 01.01.2022",
+    "wert": 0.3,
+    "spanne": [
+      0.16,
+      0.52
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, nur Kreise mit forstlichen Bodenrichtwerten",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 2022-01-01, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "1932 Zonen in 18 Kreisen; spanne = Minimum/Maximum; Kreisabdeckung wechselt, daher kein reiner Preisvergleich; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-median-2024-0101",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Stichtag 01.01.2024",
+    "wert": 0.3,
+    "spanne": [
+      0.17,
+      0.53
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen, nur Kreise mit forstlichen Bodenrichtwerten",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 2024-01-01, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "2072 Zonen in 21 Kreisen; spanne = Minimum/Maximum; Kreisabdeckung wechselt, daher kein reiner Preisvergleich; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-median-2026-0101",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median der Zonen, Stichtag 01.01.2026",
+    "wert": 0.3,
+    "spanne": [
+      0.18,
+      0.54
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, nur Kreise mit forstlichen Bodenrichtwerten",
+    "quelle": "gdi-th-2026-boris-th-bodenrichtwerte",
+    "fundstelle": "WFS-Objektart bodenrichtwertzone, Stichtag 2026-01-01, Nutzungsart F",
+    "status": "belegt",
+    "anmerkung": "2072 Zonen in 21 Kreisen; spanne = Minimum/Maximum; Kreisabdeckung wechselt, daher kein reiner Preisvergleich; eigene Auswertung aller Zonen mit Nutzungsart F aus dem BORIS-TH-WFS (Abruf 19.12.2026); Kreiszuordnung über die ersten fünf Stellen des Gemeindeschlüssels; Perzentile linear interpoliert; jede Zone zählt einmal, unabhängig von ihrer Fläche"
+  },
+  {
+    "id": "brw-forst-th-2018-anzahl-imb",
+    "groesse": "Anzahl beschlossener Bodenrichtwerte forstwirtschaftliche Fläche (Stichtag 31.12.2018)",
+    "wert": 753,
+    "einheit": "Anzahl",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (nur 8 Kreise/Städte)",
+    "quelle": "gutachterausschuss-th-2020-immobilienmarktbericht",
+    "fundstelle": "Abschnitt 7.2, Tab. 7-2, S. 7-6 bis 7-8",
+    "status": "belegt",
+    "anmerkung": "Eisenach 13, Gotha 98, Jena 28, Saale-Holzland-Kreis 209, Saale-Orla-Kreis 196, Sömmerda 1, Wartburgkreis 202, Weimarer Land 6; der WFS liefert für diesen Stichtag 752 Zonen (eigene Gegenprüfung)"
+  },
+  {
+    "id": "brw-forst-th-2018-median-imb",
+    "groesse": "Bodenrichtwert forstwirtschaftliche Fläche, Median (Stichtag 31.12.2018)",
+    "wert": 0.25,
+    "spanne": [
+      0.25,
+      0.45
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (nur 8 Kreise/Städte)",
+    "quelle": "gutachterausschuss-th-2020-immobilienmarktbericht",
+    "fundstelle": "Abschnitt 7.2, Tab. 7-2, S. 7-8 (Zeile Thüringen)",
+    "status": "belegt",
+    "anmerkung": "spanne = Minimum/Maximum; zum Vergleich Ackerland Median 0,75, Grünland 0,50 EUR/m²; vom WFS bestätigt (eigene Gegenprüfung: Median 0,25, Min 0,25, Max 0,45)"
+  }
+]
