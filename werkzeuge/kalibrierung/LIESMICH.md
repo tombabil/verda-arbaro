@@ -33,10 +33,12 @@ Beide Skripte brauchen nur die Python-Standardbibliothek (ab Python 3.8).
 ## Koeffizienten des Simulationskerns
 
 ```
-python3 kalibriere_kern.py DATENORDNER [--exploratorien ORDNER] [--aus DATEI] [--datum JJJJ-MM-TT]
+python3 kalibriere_kern.py DATENORDNER [--exploratorien ORDNER [--stand3]] [--aus DATEI] [--datum JJJJ-MM-TT]
 ```
 
 Ohne `--exploratorien` entsteht Stand 1 (byte-gleich mit dem früheren Stand). Mit dem Argument entsteht Stand 2, die Datei im Repository: Bonität aus mehreren Höhenmessbäumen mit Regressionskalibrierung, Sterbe- und Einwuchsauswertung der Biodiversitäts-Exploratorien, Diagnosen. `ORDNER` enthält die BExIS-Datensätze 31718, 21426, 31487, 22846, 23368 und 32375, entweder als heruntergeladene ZIP-Dateien oder entpackt (`BExIS_<Kennung>_*_data.csv` und `_metadata.txt`, auch in Unterordnern). Das Skript liest sie nur. Die Datensätze stehen unter CC BY 4.0; ihre Datenvereinbarung (Zitat der Datensätze, Dank) gilt auch für die abgeleiteten Werte. Bezug und Bedingungen: `quellen/schall-2025-exploratorien-waldinventuren.md`. Ein Lauf mit Stand 2 dauert etwa sechs Minuten.
+
+Mit `--exploratorien ORDNER --stand3` entsteht Stand 3, die Datei im Repository (`stand3.py`, setzt auf Stand 2 auf; Stand 1 und 2 bleiben unverändert erzeugbar): Verjüngungsschicht in wirklichen Pflanzen je ha (Restlicht-Untergrenze, Höhenzuwachsfaktor über 3 m, Ansamung für Buchen-Dauerwald und BWI, Selbstausdünnung), Lichtkoeffizienten je Art, Wachstumsminderung unterdrückter Bäume, stetiges Dichtesterben, Alterssterben dicker Buchen, Höhenzuwachskorrektur aus BWI-Höhenpaaren (nicht aktiv). Etwa sieben Minuten.
 
 Erzeugt `simulation/kern/koeffizienten.json` (oder `--aus`). Erwartet im Datenordner die Dateien von `lade_bwi_api.py` für Thüringen (`16`: bwi2002, bwi2012, ci2017, bwi2022). Liegen dort auch die Nachbarländer 3, 6, 9, 14 und 15 mit allen drei Bundeswaldinventuren, nutzt das Skript sie für Douglasie und Tanne, die in Thüringen zu selten sind; alle anderen Arten bleiben bei Thüringen. Die Wissensbasis (`wissen/zahlen/*.json`) liest das Skript aus dem Repository.
 

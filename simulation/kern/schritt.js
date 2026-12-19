@@ -10,7 +10,7 @@
 
 import { KOEFFIZIENTEN as K, ARTEN, gmax, totholzK, hoechstalter } from './arten.js';
 import {
-  konkurrenz, baumKontext, grundflaechenzuwachs, neuerBhd, hoehenkurve, sterbewahrscheinlichkeit,
+  konkurrenz, baumKontext, grundflaechenzuwachs, neuerBhd, hoehenkurve, hoehenkurveVorbereitet, sterbewahrscheinlichkeit,
   volumen, kreisflaeche, bodenlicht, bonitaetVon, DERBHOLZSCHWELLE_CM,
 } from './modell.js';
 import { oberhoehe, seitenlaenge, pflanzeBaum } from './bestand.js';
@@ -19,6 +19,31 @@ import { verjuengungsJahr, ansamungsanteile, verjuengungGleichgewicht, ansamungs
 export { ansamungsrate, verjuengungReferenzAesung } from './verjuengung.js';
 
 const EINZELBAUM = 1 + 1e-9;
+
+/** Maximale Grundfläche (m²/ha) des Bestands: grundflächengewichtetes Mittel von gmax je Art bei der Oberhöhe. */
+export function dichtegrenze(kon, ho) {
+  let g = 0;
+  for (const a of Object.keys(kon.anteile)) g += kon.anteile[a] * gmax(a, ho);
+  return g;
+}
+
+/**
+ * Korrekturfaktor der Höhenfortschreibung (Stand 3, koeffizienten.json → hoehe.zuwachskorrektur): stückweise
+ * linear in der Höhe der Höhenkurve am Jahresanfang (h) zwischen den Stützstellen, außerhalb konstant; ohne Angabe
+ * oder mit `aktiv: false` (Stand 3, siehe Prüfbericht) 1.
+ */
+export function hoehenFaktor(art, h) {
+  if (!K.hoehe.zuwachskorrektur?.aktiv) return 1;
+  const k = K.hoehe.zuwachskorrektur.arten?.[art];
+  if (!k) return 1;
+  const x = k.stuetz_hoehe_m;
+  const y = k.faktor;
+  if (h <= x[0]) return y[0];
+  for (let i = 1; i < x.length; i++) {
+    if (h <= x[i]) return y[i - 1] + ((y[i] - y[i - 1]) * (h - x[i - 1])) / (x[i] - x[i - 1]);
+  }
+  return y[y.length - 1];
+}
 
 /**
  * Führt ein Jahr aus und verändert den Bestand.
@@ -40,6 +65,7 @@ export function schritt(bestand, jahr, zufall, optionen = {}) {
     throw new Error('schritt: zuwachsfaktor (Dürre) nur mit dem Zuwachsniveau 2002–2012; das Niveau 2012–2022 enthält die Trockenjahre schon');
   }
   const kon = konkurrenz(bestand.baeume);
+  kon.gmax = dichtegrenze(kon, oberhoehe(bestand.baeume));
 
   // --- Zuwachs und Höhe --------------------------------------------------------------
   let zuwachsV = 0;
@@ -55,12 +81,23 @@ export function schritt(bestand, jahr, zufall, optionen = {}) {
   // Höhe: jeder Baum folgt der Verschiebung der Höhenkurve zwischen Jahresanfang (alter BHD, alte
   // Bestandeswerte G, Dq) und Jahresende (neuer BHD, neue Bestandeswerte).
   const kon1 = konkurrenz(bestand.baeume.map((b) => ({ ...b, bhd: vorher.get(b.id).d1 })));
+  // Höhenkurven je Art und Bonität für dieses Jahr vorbereitet (Jahresanfang und Jahresende).
+  const kurven = new Map();
+  const kurve = (art, ctx) => {
+    const k = `${art}|${ctx.bonitaet}`;
+    let c = kurven.get(k);
+    if (!c) {
+      c = [hoehenkurveVorbereitet(art, ctx), hoehenkurveVorbereitet(art, { ...ctx, G: kon1.G, Dq: kon1.Dq })];
+      kurven.set(k, c);
+    }
+    return c;
+  };
   for (const b of bestand.baeume) {
     const { d0, d1, ctx, v0 } = vorher.get(b.id);
-    const ctx1 = { ...ctx, G: kon1.G, Dq: kon1.Dq };
-    const h0k = hoehenkurve(b.art, d0, ctx);
-    const h1k = hoehenkurve(b.art, d1, ctx1);
-    if (h0k != null && h1k != null) b.hoehe += Math.max(0, h1k - h0k);
+    const [k0, k1] = kurve(b.art, ctx);
+    const h0k = k0(d0);
+    const h1k = k1(d1);
+    if (h0k != null && h1k != null) b.hoehe += Math.max(0, h1k - h0k) * hoehenFaktor(b.art, h0k);
     b.bhd = d1;
     if (b.alter != null) b.alter += 1;
     zuwachsV += (volumen(b.art, d1, b.hoehe) - v0) * b.n;
@@ -89,11 +126,11 @@ export function schritt(bestand, jahr, zufall, optionen = {}) {
   }
   bestand.baeume = ueberlebende;
 
-  // Dichteobergrenze: über der maximalen Grundfläche sterben die schwächsten Bäume.
+  // Dichteobergrenze als Sicherung: über sicherung_faktor · G_max (Stand 3; ohne Stand 3 über G_max) sterben die
+  // schwächsten Bäume. Bis dahin wirkt das stetige Dichtesterben in sterbewahrscheinlichkeit.
   const ho = oberhoehe(bestand.baeume);
   const kon2 = konkurrenz(bestand.baeume);
-  let gGrenze = 0;
-  for (const a of Object.keys(kon2.anteile)) gGrenze += kon2.anteile[a] * gmax(a, ho);
+  const gGrenze = dichtegrenze(kon2, ho) * (K.mortalitaet.dichtesterben?.sicherung_faktor ?? 1);
   if (kon2.G > gGrenze && gGrenze > 0) {
     const schwach = [...bestand.baeume].sort((a, b) => a.bhd - b.bhd || a.id - b.id);
     let g = kon2.G;

@@ -57,12 +57,15 @@ Reihenfolge:
 2. **Durchmesserzuwachs.** Grundflächenzuwachs je Baum (cm²/a):
    `ig = exp(b0 + b1·ln(BHD) + b2·BHD² + b3·BAL + b4·G + b5·(H100 − H100_Bezug) + b6·submontan + b7·montan + b8·Periode [+ b9·ln(BHD/Dq) | + b9·BAL/ln(BHD+1)])`,
    neuer BHD = √(BHD² + 4/π·ig). Die Form je Art (A bis D) wurde durch Kreuzvalidierung gewählt. Koeffizienten: `koeffizienten.json → zuwachs.arten.<art>`.
-3. **Höhe.** Höhenkurve `H = 1,3 + (BHD/(a + b·BHD))^p` mit `a` und `b` linear in 1, Bonität, G und ln(BHD/Dq) (`hoehe.arten.<art>`). Jeder Baum wächst um die Differenz der Kurve zwischen altem BHD (Bestandeswerte am Jahresanfang) und neuem BHD (Bestandeswerte am Jahresende); Höhen fallen nie. So folgt die Höhe des einzelnen Baums der Verschiebung der Bestandeshöhenkurve, ohne dass das Bestandesalter bekannt sein muss.
+   Stand 3: zusätzlich `× exp(γ_Art · u)` mit `u = max(0, (BAL/G − 0,7)/0,3) · 7/BHD` für stark unterdrückte dünne Bäume (`zuwachs.unterdrueckung`, an der BWI geschätzt; γ nur, wo signifikant negativ).
+3. **Höhe.** Höhenkurve `H = 1,3 + (BHD/(a + b·BHD))^p` mit `a` und `b` linear in 1, Bonität, G und ln(BHD/Dq) (`hoehe.arten.<art>`). Jeder Baum wächst um die Differenz der Kurve zwischen altem BHD (Bestandeswerte am Jahresanfang) und neuem BHD (Bestandeswerte am Jahresende); Höhen fallen nie. So folgt die Höhe des einzelnen Baums der Verschiebung der Bestandeshöhenkurve, ohne dass das Bestandesalter bekannt sein muss. Die Kurve wird je Art, Bonität und Jahr einmal vorbereitet (`hoehenkurveVorbereitet`, gleiches Ergebnis wie `hoehenkurve`). Ein an BWI-Höhenpaaren kalibrierter Korrekturfaktor je Kurvenhöhe (`hoehe.zuwachskorrektur`) steht in den Koeffizienten, ist aber **nicht aktiv** (`aktiv: false`), weil er die Oberhöhe der Ertragstafel-Läufe deutlich über die Tafel hebt (Prüfbericht, Stand 3).
 4. **Sterben.**
    - Grundsterblichkeit `P = 1 − exp(−exp(η)·f)` mit `η = a_Art + c1·ln(BHD) + c2·BHD/10 + c3·BAL/10 + c4·G/10` (`mortalitaet.b`) und dem Faktor `f = mortalitaet.faktor_grundsterblichkeit`, der die Kalamitätsjahre 2018–2022 herausrechnet (siehe Kalibrierung).
    - Bäume über dem Modell-Höchstalter sterben (`vm-hoechstalter-modell-*`).
    - Konkurrenz-Zusatz aus den Exploratorien (`mortalitaet.zusatz_exploratorien`): ein additives Risiko `exp(γ·z)` über dem BWI-Grundmodell, nur wenn dort `aktiv` gesetzt ist. In Stand 2 ist er **nicht aktiv**, weil er die Vorhersage außerhalb der Stichprobe nicht verbessert (Prüfbericht, Abschnitt 11).
-   - Dichteobergrenze: Übersteigt G die maximale Grundfläche (`vm-gmax-*`, grundflächengewichtet über die Arten, bei der jetzigen Oberhöhe), sterben die schwächsten Bäume, bis G wieder darunter liegt.
+   - Dichtesterben (Stand 3, `mortalitaet.dichtesterben`): stetiges Zusatzrisiko `λ = λmax · (BAL/G) · exp(q · (G/Gmax − 1))` mit Gmax wie unten; λmax und q an den ungenutzten Hainich-Flächen der Exploratorien geschätzt.
+   - Alterssterben dicker Buchen (Stand 3, `mortalitaet.buche_dick`): Zusatzrisiko `exp(a + b · (BHD − 80)/10)`, eigene Form, kalibriert an den Sterberaten 60/80/100 cm im ungenutzten Buchenwald (`slp-holzwarth-buche-sterben-bhd*`) abzüglich des BWI-Grundmodells.
+   - Dichteobergrenze als Sicherung: Übersteigt G das `sicherung_faktor`-Fache (1,1) der maximalen Grundfläche (`vm-gmax-*`, grundflächengewichtet über die Arten, bei der jetzigen Oberhöhe), sterben die schwächsten Bäume, bis G wieder darunter liegt. Bis Stand 2 lag diese harte Grenze direkt bei Gmax.
 5. **Totholz.** Jede Art hat einen Totholzvorrat (m³/ha), der jährlich mit `exp(−k)` abnimmt (`vm-totholz-k-*`). Gestorbene Bäume kommen mit ihrem Derbholzvolumen hinzu. Entnommene Bäume gehen nicht ins Totholz (Ernte-Reste gehören zur späteren Ökonomie).
 6. **Verjüngung und Einwuchs.** Siehe nächster Abschnitt.
 
@@ -70,13 +73,14 @@ Reihenfolge:
 
 Kohorten je Art in den Höhenklassen 0,1–0,5 / 0,5–1,3 / 1,3–3 / 3–6 / 6 m bis Derbholzschwelle (9 m angenommen). Jedes Jahr:
 
-- Bodenlicht `L = 100·exp(−c·G)` (%), c als grundflächengewichtetes Mittel der Arten (`vm-licht-grundflaeche-koeff-*`; Arten ohne eigenen Wert siehe Spielannahmen).
+- Bodenlicht `L = max(L_min · Laubholzanteil, 100·exp(−c·G))` (%), c als grundflächengewichtetes Mittel der Arten (`einwuchs.licht_c_je_art`: Buche, Eiche, Kiefer `vm-licht-grundflaeche-koeff-*`; Fichte, Douglasie, Lärche gemessen `slp-sonohat-b-*`; übrige siehe Spielannahmen). L_min ist die Restlicht-Untergrenze unter Laubholz (`einwuchs.licht_untergrenze_prozent`, im Bereich `vm-licht-tiefschatten-urwald` an den Exploratorien gewählt).
 - Überleben `1 − m(L)`: Schattensterblichkeit Buche 3,7 %/a (`vm-sterben-jaehrlich-buche-schatten`), Ahorn aus `vm-sterben-3j-ahorn-schatten` auf ein Jahr umgerechnet; zwischen Kompensationspunkt (`vm-kompensation-*`) und 20 % Licht linear auf 1 %/a.
-- Aufstieg in die nächste Klasse mit dem Anteil `min(1, iH/Klassenbreite)`, Höhenzuwachs nach Ligot u. a. `iH = b·√H/(1 + exp(1 − L/c))` (`vm-hoehe-licht-b/c-*`).
-- Ansamung in die unterste Klasse: `ansamung_pflanzen_ha_a` Pflanzen je ha und Jahr (BWI); mit der Standortangabe `ansamungQuelle: 'buchen_dauerwald'` stattdessen `ansamung_buchen_dauerwald.ansamung_pflanzen_ha_a` (Exploratorien, buchendominierte Bestände); ein fester Wert `standort.ansamung` geht vor. Verteilt verteilt nach `P(Art) = α·örtlicher Grundflächenanteil + (1 − α)·Hintergrund` (α und Hintergrund aus der BWI, `einwuchs.modelle.artenmischung`).
+- Aufstieg in die nächste Klasse mit dem Anteil `min(1, iH/Klassenbreite)`, Höhenzuwachs nach Ligot u. a. `iH = b·√H/(1 + exp(1 − L/c))` (`vm-hoehe-licht-b/c-*`); ab 3 m mal dem Faktor `verjuengung.hoehenzuwachs_faktor_ueber_3m` (Stand 3, kalibriert).
+- Selbstausdünnung (Stand 3, Sicherung): Belegung `D = Σ n / N_max(h)` mit `N_max = N0 · (h/0,1 m)^(−e)` aus zwei Stützpunkten der Wissensbasis (`waldbau-eichensaemlinge-ansamung-bw`, `waldbau-eichen-ende-ruhephase-bw`); bei D > 1 überleben alle Kohorten nur zum Anteil 1/D.
+- Ansamung in die unterste Klasse: `ansamung_pflanzen_ha_a` Pflanzen je ha und Jahr (BWI); mit der Standortangabe `ansamungQuelle: 'buchen_dauerwald'` stattdessen `ansamung_buchen_dauerwald.ansamung_pflanzen_ha_a` (Exploratorien, buchendominierte Bestände); ein fester Wert `standort.ansamung` geht vor. Verteilt nach `P(Art) = α·örtlicher Grundflächenanteil + (1 − α)·Hintergrund` (α und Hintergrund aus der BWI, `einwuchs.modelle.artenmischung`).
 - Wer die oberste Klasse verlässt, wächst als Baum mit 7 cm BHD in die Baumliste ein (über einen Speicher, bis ein ganzer wirklicher Baum beisammen ist). Höhe aus der Höhenkurve, Alter aus der Kohorte.
 
-Die Ansamung ist ein **wirksamer Parameter**: Sie ist so kalibriert, dass der Fluss der Schicht im Gleichgewicht bei mittlerer Thüringer Grundfläche (31 m²/ha) den mittleren BWI-Einwuchs (5,8 Bäume/ha/a) trifft. Der Wert für buchendominierte Bestände (42 Pflanzen/ha/a) ist ein Verhältnisschätzer an 37 Hainich-Flächen der Exploratorien (Buchenanteil ab 70 %, G ab 15 m²/ha, Einwuchs Buche 2009–2016). Die Pflanzenzahlen der Schicht sind deshalb viel kleiner als wirkliche Keimlingszahlen. `verjuengungInsGleichgewicht(bestand)` setzt die Schicht eines Startbestands auf ihren Gleichgewichtszustand.
+**Einheit (seit Stand 3):** Die Schicht zählt wirkliche Pflanzen je ha ab 0,1 m Höhe; Pflanzungen des Betriebsmoduls (Stück je ha) gehen ohne Umrechnung hinein. Die Ansamung ist die Zahl der Pflanzen, die je ha und Jahr 0,1 m erreichen. Kalibrierung (`verjuengung.kalibrierung_stand3`): L_min, Faktor über 3 m und Ansamung für buchendominierte Bestände gemeinsam so, dass (1) der Gleichgewichtsvorrat über 3 m im Thüringer Buchenplenterwald bei der Ziel-Grundfläche `verjuengung-buchenplenterwald-th` trifft und (2) die Ansamung als Verhältnisschätzer den Buchen-Einwuchs der Hainich-Flächen der Exploratorien wiedergibt (kleinste Poisson-Devianz über L_min). Die BWI-Ansamung ist ein Verhältnisschätzer über alle Thüringer Traktecken mit Licht und Artenmischung je Ecke, so dass der mittlere Einwuchs gleich bleibt. Bis Stand 2 war die Ansamung ein wirksamer Parameter mit viel kleineren Pflanzenzahlen. `verjuengungInsGleichgewicht(bestand)` setzt die Schicht eines Startbestands auf ihren Gleichgewichtszustand.
 
 ## Eingriffe
 
@@ -87,6 +91,7 @@ Jeder Eingriff verändert den Bestand und gibt die entnommenen Bäume zurück (m
 | `zielstaerkennutzung(b, { zielstaerke })` | alle Bäume ab Zielstärke | Standard `et-zielstaerke-*` bei der Standortbonität |
 | `hochdurchforstung(b, { staerke, zBaeumeJeHa })` | Z-Baum-Freistellung: markiert die stärksten Bäume als Z-Bäume (`et-z-baum-zahl-*`), entnimmt die stärksten Nicht-Z-Bäume bis zum Grundflächenanteil `staerke` | Standard 0,2 |
 | `niederdurchforstung(b, { staerke })` | entnimmt die schwächsten Bäume bis zum Grundflächenanteil `staerke` | Standard 0,2 |
+| `schirmhieb(b, { zielG \| zielLicht, von, nurArten })` | senkt G auf die Zielgrundfläche oder auf die Grundfläche, bei der das Bodenlicht `zielLicht` % erreicht (`L = 100·exp(−c·G)`, c der jetzigen Mischung); `von: 'gleichmaessig'` (Standard) entnimmt über die ganze Durchmesserverteilung, `'unten'` von den schwächsten; Z-Bäume bleiben | Ziel nötig |
 | `plenterhieb(b, { zieldurchmesser, a, klassenbreite, ziel })` | alle Bäume ab Zieldurchmesser, je 5-cm-Klasse den Überschuss über die Zielkurve N = a·d^(−4/3) | `stammzahlkurve-parameter-a-zd65-th` / `-zd70-th` |
 | `kahlhieb(b)` | alle Bäume; die Verjüngungsschicht bleibt | – |
 
@@ -118,8 +123,9 @@ Die Lage der Bäume wird beim Erzeugen aus `zufall` gezogen und bleibt dann fest
 | maximale Grundfläche | `vm-gmax-*` |
 | Höchstalter | `vm-hoechstalter-modell-*` |
 | Totholzabbau | `vm-totholz-k-*`, `vm-totholz-k-frueh-*` |
-| Licht | `vm-licht-grundflaeche-koeff-*` |
-| Verjüngung | `vm-hoehe-licht-*`, `vm-sterben-*-schatten`, `vm-kompensation-*`; Ansamung kalibriert |
+| Licht | `vm-licht-grundflaeche-koeff-*`, `slp-sonohat-b-*`; Untergrenze im Bereich `vm-licht-tiefschatten-urwald` kalibriert |
+| Verjüngung | `vm-hoehe-licht-*`, `vm-sterben-*-schatten`, `vm-kompensation-*`, `verjuengung-buchenplenterwald-th`, `waldbau-eichen*`; Ansamung und Faktor über 3 m kalibriert |
+| Sterben dicker Buchen | `slp-holzwarth-buche-sterben-bhd060/080/100`, `slp-holzwarth-grundflaeche-1999` |
 | Zielstärke, Z-Baum-Zahl | `et-zielstaerke-*`, `et-z-baum-zahl-*` |
 | Plenter-Zielkurve, Turnus | `stammzahlkurve-parameter-a-*`, `eingriffsturnus-buchenplenterwald-hainich` |
 
@@ -127,7 +133,7 @@ Jede Literaturzahl steht mit Wert, Spanne, Einheit und Quelle in `koeffizienten.
 
 ## Kalibrierung
 
-`werkzeuge/kalibrierung/kalibriere_kern.py DATENORDNER [--exploratorien ORDNER]` (Python-Standardbibliothek). Die Rohdaten liegen nicht im Repository; Bezug siehe `werkzeuge/kalibrierung/LIESMICH.md`. Zwei Läufe mit denselben Daten ergeben dieselbe Datei. Ohne `--exploratorien` entsteht Stand 1, mit dem Argument Stand 2 (die Datei im Repository).
+`werkzeuge/kalibrierung/kalibriere_kern.py DATENORDNER [--exploratorien ORDNER]` (Python-Standardbibliothek). Die Rohdaten liegen nicht im Repository; Bezug siehe `werkzeuge/kalibrierung/LIESMICH.md`. Zwei Läufe mit denselben Daten ergeben dieselbe Datei. Ohne `--exploratorien` entsteht Stand 1, mit dem Argument Stand 2, mit `--exploratorien ORDNER --stand3` Stand 3 (die Datei im Repository; `werkzeuge/kalibrierung/stand3.py`).
 
 - **Bonität** (Stand 2): H100 je Höhenmessbaum aus Höhe und Alter über den Oberhöhenfächer; Mittel über alle Höhenmessbäume der Oberschicht (BHD ab 0,8 · größter gemessener BHD der Art) und alle Inventuren; danach Regressionskalibrierung `E[S|W] = μ + λ·(W − μ)` mit einem λ je Trakteck aus Varianzkomponenten (Unterschied zweier Messbäume, Wiederholungsmessung desselben Baums). Stand 1: nur der stärkste gemessene Baum, ohne Korrektur.
 - **Zuwachs**: Grundflächenzuwachs der wiederholt gemessenen Bäume (2002–2012 und 2012–2022), Konkurrenz aus der Winkelzählprobe (Zählfaktor 4). Schätzung als Quasi-Poisson-Pseudo-Maximum-Likelihood mit log-Verknüpfung auf der Originalskala. Das macht eine Rücktransformation unnötig; die log-lineare Kleinstquadrate-Schätzung mit Duan-Faktor ist zum Vergleich mitgeschrieben und war in der Kreuzvalidierung um 3–6 % verzerrt. Geschätzt mit dem BHD in Periodenmitte, geprüft durch Jahresschritte über die ganze Periode. Formwahl über 10-fache Kreuzvalidierung nach Trakten; Standardfehler robust nach Trakt-Clustern.
@@ -148,14 +154,16 @@ Jede Literaturzahl steht mit Wert, Spanne, Einheit und Quelle in `koeffizienten.
 - Der Standorteinfluss ist schwächer als in den Ertragstafeln. Gute Bonitäten wachsen im Modell zu langsam, schwache zu schnell (Prüfbericht). Stand 2 korrigiert den Messfehler der Bonität (Koeffizient +10 bis +20 %); der größere Teil der Lücke liegt aber in den Daten selbst: Die Thüringer BWI-Bestände wachsen bei gleicher gemessener Bonität langsamer als die Tafeln, und der Gradient über die Bonität ist dort flacher. Das Modell gibt die BWI wieder, nicht die Tafel. Ein Alterseinfluss (junge Bestände wachsen bei gleicher Größe schneller) fehlt.
 - Buche und Kiefer wachsen auf Ertragsklasse I deutlich langsamer als in den NW-FVA-Tafeln, Fichte und Eiche passen.
 - Die Sterbegleichung stammt aus genutzten Wäldern: Unterdrückte kleine Bäume sterben im Modell kaum. Ohne Nutzung bleibt deshalb zu lange eine dichte Unterschicht stehen, bis die Dichteobergrenze greift. Auf den ungenutzten Hainich-Flächen der Exploratorien (G 22–44 m²/ha, 2009–2016) trifft das BWI-Modell das beobachtete Sterben allerdings (eher zu hoch); ein Zusatz verbessert die Vorhersage nicht. Für Bestände über etwa 40 m²/ha (Keula) gibt es dort kaum Daten. In der Periode mit den Dürrejahren starben auf denselben Flächen dreimal so viele Bäume, vor allem unterdrückte.
-- Die Dichteobergrenze (Döbbeler, Nordwestdeutschland) erlaubt der Buche nur etwa 43 m²/ha; im ungenutzten Keula wurden höhere Vorräte gemessen.
-- Einwuchs: Auch die an den Exploratorien kalibrierte Ansamung ergibt im Buchenplenterwald nur etwa 13 statt 60 Einwüchse je ha und Jahr. Die Exploratorien-Flächen sind überwiegend gleichaltrige oder ungenutzte Buchenbestände ohne Plenterstruktur; die Verjüngungsschicht reagiert stärker auf G als die Daten (zu viel Einwuchs bei 15–30, zu wenig über 30 m²/ha).
+- Die Dichteobergrenze (Döbbeler, Nordwestdeutschland) erlaubt der Buche nur etwa 43 m²/ha; im ungenutzten Keula wurden höhere Vorräte gemessen. Stand 3 macht daraus ein stetiges Dichtesterben, die Grenze hält aber im Mittel; Keula ohne Nutzung bleibt rund 25 % unter dem gemessenen Vorrat.
+- Einwuchs: Im Buchenplenterwald etwa 10 je ha und Jahr. Der alte Sollwert 60 ist umstritten; belegbar sind etwa 4–17 (Wissensbasis, Testfall 1). Die Restlicht-Untergrenze hält die Verjüngung auch unter dichtem Buchenschirm am Leben; der Einwuchs bricht ohne Nutzung deshalb nicht so stark ein, wie Keula und Zingg es beschreiben (Exploratorien: bei G über 35 m²/ha noch etwa 3,7 je ha und Jahr).
+- Die Kippschwelle des Nachwuchses nach Schütz (10-cm-Buche bei 25–27 m²/ha nahe null) gibt der Kern nicht wieder: Er folgt der BWI, in der stark unterdrückte dünne Buchen noch etwa 1,2–1,6 mm/a wachsen.
 - Abstandsunabhängig: Z-Baum-Freistellung entnimmt die stärksten Nicht-Z-Bäume, nicht die räumlichen Nachbarn.
-- Lichtkoeffizienten fehlen für Fichte, Tanne, Douglasie, Lärche, ALH und ALN (offen, siehe Spielannahmen).
+- Lichtkoeffizienten fehlen für Tanne, ALH und ALN (siehe Spielannahmen). Kiefer nutzt einen Wert für ältere Bestände; in 20–35 Jahre alten Kiefernbeständen ist es dunkler (Testfall 18).
+- Sterben dünner Buchen: Holzwarth (ungenutzter Buchenwald) misst bei 10 cm 1,2 %/a, die ungenutzten Exploratorien-Flächen 0,47 %/a bei 7–12 cm; der Kern liegt dazwischen.
 
 ## Spielannahmen
 
-1. Arten ohne eigenen Lichtkoeffizienten: Fichte, Tanne, Douglasie wie Buche (0,121); ALH wie Eiche (0,078); Lärche, ALN wie Kiefer (0,034). **Offen.**
+1. Arten ohne eigenen Lichtkoeffizienten (Stand 3): Tanne wie Buche (0,121; schattenertragende, dichte Krone); ALH wie Eiche (0,078); ALN wie Kiefer (0,034). Fichte, Douglasie und Lärche haben seit Stand 3 gemessene Werte (`slp-sonohat-b-*`). Die Restlicht-Untergrenze gilt nur für den Laubholzanteil (Buche, Eiche, ALH, ALN), weil sie im Buchenurwald belegt ist.
 2. Verjüngung: Höhenzuwachs Tanne, Fichte, Douglasie, ALH wie Buche; Kiefer, Lärche, ALN wie Eiche. Schattensterben Tanne wie Buche, alle übrigen wie Ahorn. Kompensationspunkt wie bei der Zuordnung des Höhenzuwachses.
 3. Verjüngung: 1 %/a Sterben ab 20 % Licht, linear zwischen Kompensationspunkt und 20 %; unter dem Kompensationspunkt steigt die Rate bis zum Doppelten.
 4. Ligot-Funktion mit α = 0 und über 3 m Höhe hinaus verwendet; Derbholzschwelle in der Verjüngungsschicht bei 9 m Höhe.
@@ -174,6 +182,12 @@ Jede Literaturzahl steht mit Wert, Spanne, Einheit und Quelle in `koeffizienten.
 17. Exploratorien-Einwuchs: Ein neuer Baum gilt als eingewachsen, wenn sein BHD höchstens 7 cm + 0,8 cm je Jahr der Periode beträgt (größere neue Bäume gelten als übersehen).
 18. Die Ansamung für buchendominierte Bestände gilt auch für den Buchenplenterwald, obwohl die Exploratorien-Flächen keine Plenterstruktur haben.
 19. Bonität Stand 2: Oberschicht = Höhenmessbäume mit BHD ab 0,8 · größter gemessener BHD der Art am Trakteck in der Inventur.
+20. Verjüngung Stand 3: Der Höhenzuwachsfaktor über 3 m gilt für alle Arten gleich (kalibriert an Buche).
+21. Selbstausdünnung der Verjüngung: Stützpunkte aus Eichen-Naturverjüngung gelten für alle Arten; Ausdünnung gleichmäßig über Arten und Klassen.
+22. Dichtesterben: Gmax bei 30 m Oberhöhe für die Schätzung; Form `(BAL/G) · exp(q · (G/Gmax − 1))`; Sicherung beim 1,1-Fachen von Gmax.
+23. Alterssterben dicker Bäume nur für Buche (nur dort belegt); außerhalb 60–100 cm mit derselben Form fortgeschrieben.
+24. Unterdrückung: Schwelle BAL/G = 0,7 und Bezug 7 cm in `u` gesetzt, nicht geschätzt.
+25. Schirmhieb: Bodenlicht nach dem Hieb aus der Grundfläche der verbleibenden Mischung; Restlicht-Untergrenze bei der Zielrechnung nicht berücksichtigt.
 
 ## Ausführen
 

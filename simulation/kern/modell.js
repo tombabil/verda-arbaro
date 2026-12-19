@@ -88,10 +88,23 @@ function zuwachsMerkmal(name, baum, kontext, bezug) {
  * Der Exponent ist wie in der Kalibrierung bei 8 gekappt (ig ≤ 2981 cm²/a), nur als Überlaufschutz.
  */
 export function grundflaechenzuwachs(baum, kontext) {
-  const z = K.zuwachs.arten[zuwachsArt(baum.art)];
+  const za = zuwachsArt(baum.art);
+  const z = K.zuwachs.arten[za];
   let eta = 0;
   for (const name of z.variablen) eta += z.b[name] * zuwachsMerkmal(name, baum, kontext, z.bonitaet_bezug_m);
+  const gamma = K.zuwachs.unterdrueckung?.gamma?.[za];
+  if (gamma) eta += gamma * unterdrueckung(baum.bhd, kontext.bal, kontext.G);
   return Math.exp(Math.min(8, eta));
+}
+
+/**
+ * Maß der starken Unterdrückung (Stand 3): u = max(0, (BAL/G − 0,7)/0,3) · 7/BHD; 0 für herrschende und
+ * dicke Bäume, 1 für den dünnsten Baum an der Derbholzschwelle unter vollem Schirm. Wirkt als
+ * Faktor exp(γ·u) auf den Grundflächenzuwachs (γ je Art an BWI-Daten, koeffizienten.json → zuwachs.unterdrueckung).
+ */
+export function unterdrueckung(d, bal, G) {
+  if (!(G > 0)) return 0;
+  return (Math.max(0, (bal / G - 0.7) / 0.3) * 7) / d;
 }
 
 /** Neuer BHD (cm) nach einem Jahr mit Grundflächenzuwachs ig (cm²/a). */
@@ -104,6 +117,69 @@ export function neuerBhd(d, ig) {
  * Liefert null, wenn der Nenner nicht positiv ist (außerhalb des Gültigkeitsbereichs).
  */
 export function hoehenkurve(art, d, kontext) {
+  return hoehenkurveVorbereitet(art, kontext)(d);
+}
+
+// Zerlegte Koeffizienten je Höhenart: Terme in der Reihenfolge der Datei, damit die vorbereitete
+// Kurve dieselben Gleitkommaschritte macht wie die direkte Summe (gleiches Ergebnis bis aufs Bit).
+const ZERLEGT = new Map();
+function zerlegt(hArt) {
+  let z = ZERLEGT.get(hArt);
+  if (z && z.quelle === K.hoehe.arten[hArt]) return z;
+  const h = K.hoehe.arten[hArt];
+  const terme = Object.entries(h.b).map(([name, wert]) => {
+    const [teil, ...rest] = name.split('_');
+    return { teil, x: rest.join('_'), wert };
+  });
+  z = { quelle: h, terme, p: h.exponent_p, bezug: h.bonitaet_bezug_m };
+  ZERLEGT.set(hArt, z);
+  return z;
+}
+
+/**
+ * Höhenkurve einer Art für feste Bestandeswerte (Bonität, G, Dq) vorbereitet: liefert d → H (m) oder
+ * null. Die bestandsbezogenen Teile von a und b werden einmal summiert; je Baum bleibt nur der Term
+ * mit ln(BHD/Dq). Ergebnis gleich `hoehenkurve` (gleiche Summationsreihenfolge).
+ */
+export function hoehenkurveVorbereitet(art, kontext) {
+  const z = zerlegt(hoehenArt(art));
+  const fest = { 0: 1, bonitaet: kontext.bonitaet - z.bezug, g: kontext.G };
+  const Dq = kontext.Dq;
+  // a und b als Folge: Vorsumme bis zum ln-Term, ln-Koeffizient, danach die übrigen Terme.
+  const teil = (t) => {
+    let vor = 0;
+    let ln = null;
+    const nach = [];
+    for (const term of z.terme) {
+      if (term.teil !== t) continue;
+      if (term.x === 'ln_rel_bhd') { ln = term.wert; continue; }
+      const w = term.wert * fest[term.x];
+      if (ln == null) vor += w;
+      else nach.push(w);
+    }
+    return { vor, ln, nach };
+  };
+  const A = teil('a');
+  const B = teil('b');
+  const p = z.p;
+  const summe = (S, lnx) => {
+    let s = S.vor;
+    if (S.ln != null) s += S.ln * lnx;
+    for (const w of S.nach) s += w;
+    return s;
+  };
+  return (d) => {
+    const lnx = Dq > 0 ? Math.log(d / Dq) : 0;
+    const a = summe(A, lnx);
+    const b = summe(B, lnx);
+    const nenner = a + b * d;
+    if (!(nenner > 0)) return null;
+    return 1.3 + (d / nenner) ** p;
+  };
+}
+
+/** Direkte Form der Höhenkurve (Bezug für die Prüfung der vorbereiteten Kurve). */
+export function hoehenkurveDirekt(art, d, kontext) {
   const h = K.hoehe.arten[hoehenArt(art)];
   const x = {
     0: 1,
@@ -136,6 +212,14 @@ export function sterbewahrscheinlichkeit(baum, kontext) {
   let lambda = Math.exp(eta) * m.faktor_grundsterblichkeit;
   const zus = m.zusatz_exploratorien;
   if (zus && zus.aktiv) lambda += Math.exp(zusatzEta(zus, baum, kontext));
+  // Stand 3: Bruch und Wurf dicker Buchen (eigene log-lineare Form an slp-holzwarth-buche-sterben-*)
+  const dick = m.buche_dick;
+  if (dick && baum.art === 'buche') lambda += Math.exp(dick.a + (dick.b * (baum.bhd - 80)) / 10);
+  // Stand 3: stetiges Dichtesterben der Unterschicht, wenn der Kontext die Dichtegrenze kennt
+  const dichte = m.dichtesterben;
+  if (dichte && kontext.gmax > 0 && kontext.G > 0) {
+    lambda += dichte.lambda_max * (kontext.bal / kontext.G) * Math.exp(dichte.q * (kontext.G / kontext.gmax - 1));
+  }
   return 1 - Math.exp(-lambda);
 }
 
@@ -177,10 +261,28 @@ export function volumen(art, d, h) {
   return Math.max(0, formzahl(art, d, h)) * kreisflaeche(d) * h;
 }
 
-/** Relativer Lichtgenuss am Boden (%) nach T = exp(-c·G), c als grundflächengewichtetes Mittel der Arten. */
+/**
+ * Relativer Lichtgenuss am Boden (%) nach T = exp(-c·G), c als grundflächengewichtetes Mittel der Arten;
+ * unter Laubholz nicht unter der Restlicht-Untergrenze (koeffizienten.json → einwuchs.licht_untergrenze_prozent,
+ * Stand 3, anteilig nach dem Laubholzanteil).
+ */
 export function bodenlicht(kon) {
   const c = mischC(kon.anteile);
-  return 100 * Math.exp(-c * kon.G);
+  return Math.max(lichtUntergrenze(kon.anteile), 100 * Math.exp(-c * kon.G));
+}
+
+/** Restlicht-Untergrenze (%): Wert aus koeffizienten.json × Grundflächenanteil der Laubbaumarten (Stand 3; sonst 0). */
+function lichtUntergrenze(anteile) {
+  const u = K.einwuchs.licht_untergrenze_prozent;
+  if (!u) return 0;
+  let laub = 0;
+  let summe = 0;
+  for (const a of ARTEN) {
+    const p = anteile[a] || 0;
+    summe += p;
+    if (K.einwuchs.licht_untergrenze_arten.includes(a)) laub += p;
+  }
+  return u * (summe > 0 ? laub / summe : 1);
 }
 
 export function mischC(anteile) {
@@ -205,5 +307,6 @@ export function baumKontext(baum, kon, standort) {
     bonitaet: bonitaetVon(standort, baum.art),
     hoehenstufe: hoehenstufe(standort),
     niveau2012: standort && standort.zuwachsniveau === '2012-2022',
+    gmax: kon.gmax ?? 0,
   };
 }

@@ -6,7 +6,7 @@
 // Das Modell ist abstandsunabhängig: die Auswahl richtet sich nach BHD und Art, nie nach der Lage.
 
 import { literatur, zielstaerke as zielstaerkeTafel, zBaumZahl } from './arten.js';
-import { kreisflaeche, volumen, bonitaetVon, konkurrenz } from './modell.js';
+import { kreisflaeche, volumen, bonitaetVon, konkurrenz, mischC } from './modell.js';
 
 function mitVolumen(b) {
   return { ...b, volumen: volumen(b.art, b.bhd, b.hoehe) };
@@ -136,6 +136,50 @@ export function plenterhieb(bestand, o = {}) {
       if (ist - b.n < soll - 1e-9) break;
       ids.add(b.id);
       ist -= b.n;
+    }
+  }
+  return entferne(bestand, ids);
+}
+
+/**
+ * Schirmhieb (Schirmstellung, Schirmlichtung): senkt die Grundfläche auf eine Zielgrundfläche oder auf die
+ * Grundfläche, bei der das Bodenlicht nach T = exp(−c·G) (c der aktuellen Artenmischung, wie bodenlicht)
+ * den Ziel-Lichtwert erreicht. Entnommen wird gleichmäßig über die Durchmesserverteilung (in jeder
+ * BHD-Lage etwa derselbe Anteil der Grundfläche), damit ein geschlossener Schirm aus allen Stärken bleibt;
+ * markierte Z-Bäume bleiben stehen. Mit von: 'unten' werden stattdessen die schwächsten Bäume zuerst entnommen.
+ * Liegt der Bestand schon unter dem Ziel, wird nichts entnommen.
+ * @param {object} o { zielG: m²/ha } oder { zielLicht: % des Freilands }; { von: 'gleichmaessig' | 'unten' }
+ */
+export function schirmhieb(bestand, o = {}) {
+  const kon = konkurrenz(bestand.baeume);
+  let zielG;
+  if (o.zielG != null) zielG = o.zielG;
+  else if (o.zielLicht != null) {
+    if (!(o.zielLicht > 0 && o.zielLicht < 100)) throw new Error('schirmhieb: zielLicht muss zwischen 0 und 100 % liegen');
+    zielG = -Math.log(o.zielLicht / 100) / mischC(kon.anteile);
+  } else throw new Error('schirmhieb braucht zielG oder zielLicht');
+  if (!(kon.G > zielG)) return [];
+  const kandidaten = bestand.baeume.filter((b) => !b.z).sort((a, b) => a.bhd - b.bhd || a.id - b.id);
+  const gKand = kandidaten.reduce((s, b) => s + kreisflaeche(b.bhd) * b.n, 0);
+  const wegG = Math.min(kon.G - zielG, gKand);
+  const ids = new Set();
+  if (o.von === 'unten') {
+    let g = 0;
+    for (const b of kandidaten) {
+      if (g >= wegG) break;
+      ids.add(b.id);
+      g += kreisflaeche(b.bhd) * b.n;
+    }
+  } else {
+    const anteil = gKand > 0 ? wegG / gKand : 0;
+    let schuld = 0;
+    for (const b of kandidaten) {
+      const g = kreisflaeche(b.bhd) * b.n;
+      schuld += anteil * g;
+      if (schuld >= g / 2) {
+        ids.add(b.id);
+        schuld -= g;
+      }
     }
   }
   return entferne(bestand, ids);
