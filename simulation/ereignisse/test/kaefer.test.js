@@ -7,14 +7,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { regionAusGeschichte, bestandJahr } from '../index.js';
-import { beobachtungKaefer, schadholzAusBefall } from '../werkzeug/kalibriere.mjs';
+import { beobachtungKaefer, schadholzAusBefall, einschlagVerzug } from '../werkzeug/kalibriere.mjs';
 import { bestandAus, zufallAus } from './hilfen.js';
 
 const { verlauf } = regionAusGeschichte(2026);
 const befall = Object.fromEntries(verlauf.map((v) => [v.jahr, v.kaefer.befallMioM3]));
 const B = beobachtungKaefer();
-const beobachtet = (j) => (B.befall[j] ?? B.schadholz[j]);
-const modell = (j) => (B.befall[j] != null ? befall[j] : schadholzAusBefall(befall, j));
+// Stand 2: Befall 2018–2024 belegt, 2025 aus Januar–September hochgerechnet
+const beobachtet = (j) => (B.befall[j] ?? B.teiljahr[j]);
+const modell = (j) => befall[j];
 
 test('Nachrechnung 2018–2022: Summe innerhalb Faktor 1,6 der Beobachtung', () => {
   let m = 0;
@@ -36,8 +37,9 @@ test('Nachrechnung 2018–2025: Summe innerhalb Faktor 1,3, jedes Jahr innerhalb
 });
 
 test('Nachrechnung: 2003 und 2026 in der richtigen Größenordnung, ruhige Jahre 2010–2017 unter dem Befall 2018', () => {
-  assert.ok(befall[2003] / B.befall[2003] > 0.5 && befall[2003] / B.befall[2003] < 2);
-  assert.ok(befall[2026] / B.befall[2026] > 1 / 10 && befall[2026] / B.befall[2026] < 10);
+  const [u2003, o2003] = B.befallSpanne[2003]; // umstritten: Grafik gegen Waldschutzinformation
+  assert.ok(befall[2003] > 0.5 * u2003 && befall[2003] < 2 * o2003);
+  assert.ok(befall[2026] / B.teiljahr[2026] > 1 / 10 && befall[2026] / B.teiljahr[2026] < 10);
   for (let j = 2010; j <= 2017; j++) assert.ok(befall[j] < B.befall[2018], String(j));
   assert.ok(befall[2002] < 0.1);
 });
@@ -64,8 +66,35 @@ test('Kopplung Sturm → Käfer: liegendes Fichtenholz erhöht den Befall, Aufar
   assert.ok(aufgearbeitet.ereignisse.kaefer.befallsanteil < mit.ereignisse.kaefer.befallsanteil);
 });
 
-test('Kopplung in der Region: Kyrill 2007 hebt den Befall gegenüber 2006 an', () => {
-  assert.ok(befall[2007] > 2 * befall[2006]);
+// Stand 2: Nach Sturm steigt der Befall meist erst im Folgejahr (em-befall-nach-sturm-verzoegerung-th;
+// Langzeitreihe 2007: 0,14, 2008: 0,37 Mio. Fm). Stand 1 prüfte den Anstieg noch im Sturmjahr.
+test('Kopplung in der Region: Kyrill 2007 hebt den Befall im Folgejahr 2008 an', () => {
+  assert.ok(befall[2008] > 2 * befall[2007], `${befall[2008]} gegen ${befall[2007]}`);
+  assert.ok(befall[2008] > 2 * befall[2006]);
+});
+
+test('Einschlagsstatistik 2018–2025: Summe innerhalb Faktor 1,3, jedes Jahr innerhalb Faktor 2', () => {
+  const ez = einschlagVerzug(B);
+  let m = 0;
+  let o = 0;
+  for (let j = 2018; j <= 2025; j++) {
+    const e = schadholzAusBefall(befall, j, ez);
+    m += e;
+    o += B.einschlag[j];
+    assert.ok(e / B.einschlag[j] > 1 / 2 && e / B.einschlag[j] < 2, `${j}: ${e.toFixed(2)} gegen ${B.einschlag[j]}`);
+  }
+  assert.ok(m / o > 1 / 1.3 && m / o < 1.3, `Modell ${m.toFixed(2)} gegen ${o.toFixed(2)} Mio. m³`);
+});
+
+test('Höhenstufen: Kalamität beginnt unten und wandert nach oben (Gipfeljahr planar ≤ submontan ≤ montan)', () => {
+  const gipfel = (k) => verlauf.filter((v) => v.jahr >= 2018).reduce((b, v) => (v.kaefer.stufen[k].befallMioM3 > b.v ? { j: v.jahr, v: v.kaefer.stufen[k].befallMioM3 } : b), { j: 0, v: -1 }).j;
+  const [p, s, m] = ['planar_kollin', 'submontan', 'montan'].map(gipfel);
+  assert.ok(p <= s && s <= m && p < m, `${p} ${s} ${m}`);
+  // Summen der Stufen = Landeswert
+  for (const v of verlauf) {
+    const summe = Object.values(v.kaefer.stufen).reduce((x, st) => x + st.befallMioM3, 0);
+    assert.ok(Math.abs(summe - v.kaefer.befallMioM3) < 1e-9);
+  }
 });
 
 test('Saubere Waldwirtschaft (Sanierung) dämpft, Nachbarbefall verstärkt den Befall', () => {

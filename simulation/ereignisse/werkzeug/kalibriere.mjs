@@ -18,43 +18,92 @@ const HIER = dirname(fileURLToPath(import.meta.url));
 const ZIEL = join(HIER, '..', 'kalibrierung.json');
 
 // ---------- Beobachtungen ----------
+// Zwei Reihen (Spielannahme kaefer-einschlag-vergleich): Stehendbefall im Befallsjahr und amtlich erfasster
+// Insekten-Schadholzeinschlag der Fichtengruppe im Aufarbeitungsjahr.
 export function beobachtungKaefer() {
+  const lang = reihe('em-buchdrucker-stehendbefall-reihe-th'); // Mio. Fm, aus Grafik abgelesen
+  const anteil = wert('em-buchdrucker-befall-anteil-jan-sep-th');
+  const einschlag = {};
+  for (const [j, v] of reihe(annahme('kaefer-einschlag-vergleich').einschlag)) einschlag[j] = v / 1000; // 1.000 m³ → Mio. m³
   return {
     befall: { // Mio. m³ befallenes Holz (Befallsjahr)
       2002: wert('buchdrucker-befall-2002-th') / 1e6,
-      2003: wert('buchdrucker-befall-2003-th') / 1e6,
-      2018: wert('buchdrucker-befall-2018-th') / 1e6,
-      2019: wert('buchdrucker-befall-2019-th'),
-      2026: wert('buchdrucker-befall-jan-okt-2026-th') / 1e6,
+      2004: lang.get(2004),
+      2005: lang.get(2005),
+      2018: wert('em-buchdrucker-befall-2018-gb-th') / 1e6,
+      2019: wert('em-buchdrucker-befall-2019-gb-th') / 1e6,
+      2020: wert('em-buchdrucker-befall-2020-th'),
+      2021: wert('em-buchdrucker-befall-2021-th'),
+      2022: wert('em-buchdrucker-befall-2022-th'),
+      2023: wert('em-buchdrucker-befall-2023-th'),
+      2024: wert('em-buchdrucker-befall-2024-th'),
     },
-    schadholz: Object.fromEntries([2020, 2021, 2022, 2023, 2024, 2025].map((j) => [j, wert(`schadholz-insekten-${j}-th`) / 1000])),
-    ruhigBis: wert('buchdrucker-befall-2018-th') / 1e6,
+    // 2003 umstritten (Grafik 0,33 gegen 0,473 Mio.): jeder Wert dazwischen gilt als Treffer
+    befallSpanne: { 2003: [wert('em-buchdrucker-befall-2003-grafik-th'), wert('buchdrucker-befall-2003-th') / 1e6] },
+    // Teiljahre auf das Jahr hochgerechnet (Anteil Januar–September; für 2026 Januar–Oktober gleich behandelt)
+    teiljahr: {
+      2025: wert('em-buchdrucker-befall-2025-jan-sep-th') / anteil,
+      2026: wert('buchdrucker-befall-jan-okt-2026-th') / 1e6 / anteil,
+    },
+    einschlag,
+    ueberlebend: wert('em-wze-fichte-ueberlebend-2017-2025-th'),
   };
 }
 
-/** Insekten-Schadholz eines Jahres aus dem Modellbefall (Ernteverzug, Spielannahme kaefer-ernteverzug). */
-export function schadholzAusBefall(befall, j) {
-  const phi = annahme('kaefer-ernteverzug');
-  return (1 - phi) * befall[j] + phi * befall[j - 1];
+/**
+ * Verzug und Verhältnis zwischen Befall und eingeschlagenem Insektenholz, geschätzt aus der Überlappung
+ * der beobachteten Reihen: E_t = ε·((1 − φ)·B_t + φ·B_{t−1}), kleinste Quadrate der Logarithmen über φ = 0…1.
+ */
+export function einschlagVerzug(B = beobachtungKaefer()) {
+  const [von, bis] = annahme('kaefer-einschlag-vergleich').ueberlappung;
+  const bef = { ...B.befall, 2017: wert('em-buchdrucker-befall-2017-th') / 1e6 };
+  let best = null;
+  for (let i = 0; i <= 100; i++) {
+    const phi = i / 100;
+    const r = [];
+    for (let j = von; j <= bis; j++) r.push(Math.log(B.einschlag[j]) - Math.log((1 - phi) * bef[j] + phi * bef[j - 1]));
+    const le = r.reduce((x, y) => x + y, 0) / r.length;
+    const f = r.reduce((x, y) => x + (y - le) ** 2, 0);
+    if (!best || f < best.f - 1e-12) best = { verzug: phi, faktor: Math.exp(le), f };
+  }
+  return { verzug: best.verzug, faktor: rund(best.faktor, 4) };
 }
 
-function lauf(q) {
-  const [H0, r0, rS, rg, delta, lambda] = q;
-  const { verlauf } = regionAusGeschichte(2026, { abJahr: 1995, p: { kaefer: { H0, r0, rS, rg, delta, lambda }, duerre: { theta: 0, mu: 0, q: 0 } } });
+/** Insekten-Schadholzeinschlag eines Jahres aus dem Modellbefall. */
+export function schadholzAusBefall(befall, j, ez = null) {
+  if (!ez) return (1 - annahme('kaefer-ernteverzug')) * befall[j] + annahme('kaefer-ernteverzug') * befall[j - 1];
+  return ez.faktor * ((1 - ez.verzug) * befall[j] + ez.verzug * befall[j - 1]);
+}
+
+export const KAEFER_FREI = ['H0', 'rS', 'rg', 'lambda', 'm', 'omega', 'rD'];
+
+function lauf(P) {
+  const { verlauf } = regionAusGeschichte(2026, { abJahr: 1995, p: { kaefer: { r0: 0, delta: 0, ...P }, duerre: { theta: 0, mu: 0, q: 0 } } });
   const befall = {};
-  for (const v of verlauf) befall[v.jahr] = v.kaefer.befallMioM3;
-  return befall;
+  const stufen = {};
+  const H = {};
+  for (const v of verlauf) { befall[v.jahr] = v.kaefer.befallMioM3; stufen[v.jahr] = v.kaefer.stufen; H[v.jahr] = v.kaefer.H; }
+  return { befall, stufen, H };
 }
 
-export function kaeferFehler(q, B = beobachtungKaefer()) {
-  const [H0, r0, rS, rg, delta, lambda] = q;
+/** Fehlermaß (Summe quadrierter Log-Abweichungen); jahre = nur diese Jahre verwenden (Vorhersageprüfung). */
+export function kaeferFehler(P, B = beobachtungKaefer(), ez = einschlagVerzug(B), jahre = null) {
   const Hmax = wert('em-fichtenvorrat-th-2022') * 1.2;
-  if (!(H0 > 5 && H0 < Hmax) || r0 < 0 || rS < 0 || rg < 1 || rg > 30 || delta < 0 || lambda < 0 || lambda >= 1) return 1e9;
-  const o = lauf(q);
+  if (!(P.H0 > 5 && P.H0 < Hmax) || P.rS < 0 || P.rg < 1 || P.rg > 30 || P.lambda < 0 || P.lambda >= 1
+    || P.m < 0 || P.m > 1 || P.omega < 0 || P.omega > 1 || P.rD < 0) return 1e9;
+  const l = lauf(P);
+  const o = l.befall;
+  const mit = (j) => !jahre || jahre.includes(+j);
+  const lg = (x) => Math.log(Math.max(1e-9, x));
   let f = 0;
-  for (const [j, v] of Object.entries(B.befall)) f += (Math.log(Math.max(1e-9, o[j])) - Math.log(v)) ** 2;
-  for (const [j, v] of Object.entries(B.schadholz)) f += (Math.log(Math.max(1e-9, schadholzAusBefall(o, +j))) - Math.log(v)) ** 2;
-  for (let j = 2004; j <= 2017; j++) if (o[j] > B.ruhigBis) f += 4 * Math.log(o[j] / B.ruhigBis) ** 2;
+  for (const [j, v] of Object.entries(B.befall)) if (mit(j)) f += (lg(o[j]) - lg(v)) ** 2;
+  for (const [j, [u, w]] of Object.entries(B.befallSpanne)) if (mit(j)) f += Math.max(0, lg(u) - lg(o[j]), lg(o[j]) - lg(w)) ** 2;
+  for (const [j, v] of Object.entries(B.teiljahr)) if (mit(j)) f += (lg(o[j]) - lg(v)) ** 2;
+  // ruhige Jahre vor 2018 halb gewichtet: dort ist das Insektenholz klein und enthält Fremdanteile
+  for (const [j, v] of Object.entries(B.einschlag)) if (mit(j)) f += (+j < 2018 ? 0.5 : 1) * (lg(schadholzAusBefall(o, +j, ez)) - lg(v)) ** 2;
+  // WZE: 35 % der Fichten von 2017 lebten 2025 noch (alle Ursachen) – der befallsfähige Vorrat darf durch
+  // Käfer und Sturm allein nicht unter diesen Anteil fallen (untere Schranke)
+  if (B.ueberlebend != null && mit(2025)) f += (B.ueberlebendGewicht ?? 1) * Math.max(0, lg(B.ueberlebend) - lg(l.H[2025] / l.H[2017])) ** 2;
   return f;
 }
 
@@ -82,25 +131,33 @@ function nelderMead(f, x0, it = 1500) {
   return [S[0], F[0]];
 }
 
-export function kalibriereKaefer() {
+export function kalibriereKaefer({ jahre = null } = {}) {
   const B = beobachtungKaefer();
-  const f = (q) => kaeferFehler(q, B);
+  const ez = einschlagVerzug(B);
+  const zuP = (q) => Object.fromEntries(KAEFER_FREI.map((n, i) => [n, q[i]]));
+  const f = (q) => kaeferFehler(zuP(q), B, ez, jahre);
   let best = null;
-  for (const H0 of [30, 50]) for (const rg of [1.5, 3]) for (const lambda of [0.5, 0.85]) {
-    let r = nelderMead(f, [H0, 0.1, 0.2, rg, 0, lambda]);
+  for (const H0 of [30, 60]) for (const rg of [1.5, 3]) for (const lambda of [0.5, 0.85]) {
+    let r = nelderMead(f, [H0, 0.2, rg, lambda, 0.5, 0.5, 5]);
     r = nelderMead(f, r[0]);
     if (!best || r[1] < best[1]) best = r;
   }
-  const [H0, r0, rS, rg, delta, lambda] = best[0];
-  const o = lauf(best[0]);
+  const P = zuP(best[0]);
+  const { befall: o, stufen } = lauf(P);
   const vergleich = {};
   for (let j = 2000; j <= 2026; j++) {
-    vergleich[j] = { befall: rund(o[j], 4) };
-    if (B.befall[j] != null) vergleich[j].befall_beobachtet = B.befall[j];
-    if (B.schadholz[j] != null) { vergleich[j].schadholz = rund(schadholzAusBefall(o, j), 4); vergleich[j].schadholz_beobachtet = B.schadholz[j]; }
+    const v = { befall: rund(o[j], 4) };
+    if (B.befall[j] != null) v.befall_beobachtet = rund(B.befall[j], 4);
+    if (B.befallSpanne[j] != null) v.befall_beobachtet_spanne = B.befallSpanne[j].map((x) => rund(x, 4));
+    if (B.teiljahr[j] != null) v.befall_hochgerechnet = rund(B.teiljahr[j], 4);
+    if (B.einschlag[j] != null) { v.einschlag = rund(schadholzAusBefall(o, j, ez), 4); v.einschlag_beobachtet = rund(B.einschlag[j], 4); }
+    v.stufen = Object.fromEntries(Object.entries(stufen[j]).map(([k, s]) => [k, rund(s.befallMioM3, 4)]));
+    vergleich[j] = v;
   }
   return {
-    H0: rund(H0, 4), r0: rund(r0, 5), rS: rund(rS, 5), rg: rund(rg, 4), delta: rund(delta, 4), lambda: rund(lambda, 4),
+    H0: rund(P.H0, 4), r0: 0, rS: rund(P.rS, 5), rg: rund(P.rg, 4), delta: 0, lambda: rund(P.lambda, 4),
+    m: rund(P.m, 4), omega: rund(P.omega, 4), rD: rund(P.rD, 4),
+    einschlag: ez,
     fehler: rund(best[1], 4),
     vergleich,
   };
@@ -148,7 +205,11 @@ export function kalibriereDuerre() {
     vergleich[j] = { m3_je_ha: rund(best.q * D[j], 3) };
     if (ziel[j] != null) vergleich[j].beobachtet = rund(ziel[j], 3);
   }
-  return { theta: best.theta, mu: best.mu, q: rund(best.q, 4), fehler: rund(best.f, 4), vergleich };
+  // mittlere Schadwirkung der Hainich-Periode für den Zuschlag unterdrückter Bäume (duerre-unterdrueckte)
+  const [pv, pb] = annahme('duerre-unterdrueckte').periode;
+  let sD = 0;
+  for (let j = pv; j <= pb; j++) sD += D[j];
+  return { theta: best.theta, mu: best.mu, q: rund(best.q, 4), mittelD: rund(sD / (pb - pv + 1), 5), fehler: rund(best.f, 4), vergleich };
 }
 
 // ---------- Waldbrand ----------

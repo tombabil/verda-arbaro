@@ -1,0 +1,28 @@
+---
+id: thueringenforst-2023-geschaeftsbericht-2022
+titel: Geschäftsbericht 2022 ThüringenForst
+autoren: ThüringenForst – Anstalt öffentlichen Rechts
+jahr: 2023
+art: bericht
+herausgeber: ThüringenForst AöR
+url: https://www.thueringenforst.de/fileadmin/user_upload/PDF/Downloads/Geschaeftsbericht-2022-Thueringenforst.pdf
+abgerufen: 2026-12-19
+zugang: frei
+lizenz: unbekannt
+uebernahme: nur-zusammenfassung
+verlaesslichkeit: mittel
+---
+
+## Wofür die Quelle taugt
+
+Jahresbericht der Landesforstanstalt für 2022. Für das Ereignismodul zählen die Jahreswerte zu Sturm- und Bruchholz, Trockenschäden und Buchdrucker-Befall. Unternehmensbericht, deshalb Verlässlichkeit „mittel“; die Zahlen stammen aus dem Meldewesen der Forstämter.
+
+## Kernaussagen (eigene Worte)
+
+- Borkenkäfer 2022 rund 3,85 Mio. Fm (2021: 3,51 Mio. Fm) im Gesamtwald (PDF-S. 11); im Vorwort rund 3,9 Mio. Fm, mit dem Hinweis, dass zunehmend auch die höheren Lagen des Thüringer Waldes und des Schiefergebirges betroffen sind (PDF-S. 3).
+- Die Februarstürme 2022 warfen über 400.000 Fm im Gesamtwald (PDF-S. 4).
+- Schadholz 2022 insgesamt rund 5,1 Mio. Fm, davon 3,9 Mio. Fm biotisch (PDF-S. 13).
+
+## Grenzen
+
+Seitenangaben beziehen sich auf die PDF-Seiten. Rundungen und Stichtage wechseln von Bericht zu Bericht; Folgeberichte nennen für dasselbe Jahr teils andere Werte (spätere Nachmeldungen). Im Bericht ist keine Lizenz und kein Urheberrechtsvermerk zu finden; Lizenz deshalb „unbekannt“, Übernahme nur als Zusammenfassung mit einzelnen Jahreswerten.

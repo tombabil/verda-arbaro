@@ -139,6 +139,126 @@
    "herkunft": "wissen/zahlen/klima-schaeden.json#eingriffsstaerke-max-th",
    "fundstelle": "S. 84"
   },
+  "em-befall-nach-sturm-verzoegerung-th": {
+   "wert": 1,
+   "spanne": null,
+   "einheit": "Jahre",
+   "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-befall-nach-sturm-verzoegerung-th",
+   "fundstelle": "PDF-S. 42"
+  },
+  "em-buchdrucker-befall-2003-grafik-th": {
+   "wert": 0.33,
+   "spanne": null,
+   "einheit": "Mio. Fm",
+   "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-befall-2003-grafik-th",
+   "fundstelle": "Abb. 39, PDF-S. 43"
+  },
+  "em-buchdrucker-befall-2017-th": {
+   "wert": 120000,
+   "spanne": null,
+   "einheit": "fm",
+   "quelle": "thueringenforst-2018-geschaeftsbericht-2017",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-befall-2017-th",
+   "fundstelle": "PDF-S. 18"
+  },
+  "em-buchdrucker-befall-2018-2025-summe-th": {
+   "wert": 23.5,
+   "spanne": null,
+   "einheit": "Mio. Fm",
+   "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-befall-2018-2025-summe-th",
+   "fundstelle": "PDF-S. 41"
+  },
+  "em-buchdrucker-befall-2018-gb-th": {
+   "wert": 711456,
+   "spanne": null,
+   "einheit": "Fm",
+   "quelle": "thueringenforst-2020-geschaeftsbericht-2019",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-befall-2018-gb-th",
+   "fundstelle": "Tabelle PDF-S. 11"
+  },
+  "em-buchdrucker-befall-2019-gb-th": {
+   "wert": 2104143,
+   "spanne": null,
+   "einheit": "Fm",
+   "quelle": "thueringenforst-2020-geschaeftsbericht-2019",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-befall-2019-gb-th",
+   "fundstelle": "Tabelle PDF-S. 11"
+  },
+  "em-buchdrucker-befall-2020-th": {
+   "wert": 3.5,
+   "spanne": null,
+   "einheit": "Mio. Fm",
+   "quelle": "thueringenforst-2021-geschaeftsbericht-2020",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-befall-2020-th",
+   "fundstelle": "PDF-S. 11"
+  },
+  "em-buchdrucker-befall-2021-th": {
+   "wert": 3.51,
+   "spanne": null,
+   "einheit": "Mio. Fm",
+   "quelle": "thueringenforst-2023-geschaeftsbericht-2022",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-befall-2021-th",
+   "fundstelle": "PDF-S. 11 (Vorjahreswert)"
+  },
+  "em-buchdrucker-befall-2022-th": {
+   "wert": 3.85,
+   "spanne": null,
+   "einheit": "Mio. Fm",
+   "quelle": "thueringenforst-2023-geschaeftsbericht-2022",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-befall-2022-th",
+   "fundstelle": "PDF-S. 11"
+  },
+  "em-buchdrucker-befall-2023-th": {
+   "wert": 5.9,
+   "spanne": null,
+   "einheit": "Mio. Fm",
+   "quelle": "thueringenforst-2025-geschaeftsbericht-2024",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-befall-2023-th",
+   "fundstelle": "PDF-S. 17 (Vorjahreswert)"
+  },
+  "em-buchdrucker-befall-2024-th": {
+   "wert": 3.4,
+   "spanne": null,
+   "einheit": "Mio. Fm",
+   "quelle": "thueringenforst-2025-geschaeftsbericht-2024",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-befall-2024-th",
+   "fundstelle": "PDF-S. 17"
+  },
+  "em-buchdrucker-befall-2025-jan-sep-th": {
+   "wert": 0.438,
+   "spanne": null,
+   "einheit": "Mio. Fm",
+   "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-befall-2025-jan-sep-th",
+   "fundstelle": "PDF-S. 30; PDF-S. 41 („knapp 0,5 Mio.“)"
+  },
+  "em-buchdrucker-befall-anteil-jan-sep-th": {
+   "wert": 0.82,
+   "spanne": [
+    0.68,
+    0.89
+   ],
+   "einheit": "Anteil",
+   "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-befall-anteil-jan-sep-th",
+   "fundstelle": "Abb. 22, PDF-S. 30"
+  },
   "em-buchdrucker-befall-endemisch-anteil-th": {
    "wert": 0.000095,
    "spanne": null,
@@ -147,6 +267,177 @@
    "status": "schaetzung",
    "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-befall-endemisch-anteil-th",
    "fundstelle": "S. 4 (6.800 Fm im Borkenkäferjahr 2002)"
+  },
+  "em-buchdrucker-stehendbefall-reihe-th": {
+   "wert": 3.43,
+   "spanne": null,
+   "einheit": "Mio. Fm",
+   "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-stehendbefall-reihe-th",
+   "fundstelle": "Abb. 39, PDF-S. 43",
+   "reihe": [
+    [
+     1976,
+     0.063
+    ],
+    [
+     1977,
+     0.041
+    ],
+    [
+     1983,
+     0.136
+    ],
+    [
+     1984,
+     0.058
+    ],
+    [
+     1986,
+     0.05
+    ],
+    [
+     1987,
+     0.037
+    ],
+    [
+     1988,
+     0.015
+    ],
+    [
+     1992,
+     0.11
+    ],
+    [
+     1993,
+     0.063
+    ],
+    [
+     1994,
+     0.054
+    ],
+    [
+     1995,
+     0.05
+    ],
+    [
+     1996,
+     0.037
+    ],
+    [
+     1997,
+     0.015
+    ],
+    [
+     1998,
+     0.032
+    ],
+    [
+     1999,
+     0.019
+    ],
+    [
+     2000,
+     0.015
+    ],
+    [
+     2001,
+     0.006
+    ],
+    [
+     2002,
+     0.006
+    ],
+    [
+     2003,
+     0.33
+    ],
+    [
+     2004,
+     0.3
+    ],
+    [
+     2005,
+     0.119
+    ],
+    [
+     2006,
+     0.223
+    ],
+    [
+     2007,
+     0.141
+    ],
+    [
+     2008,
+     0.374
+    ],
+    [
+     2009,
+     0.18
+    ],
+    [
+     2010,
+     0.032
+    ],
+    [
+     2011,
+     0.015
+    ],
+    [
+     2012,
+     0.032
+    ],
+    [
+     2013,
+     0.102
+    ],
+    [
+     2014,
+     0.097
+    ],
+    [
+     2015,
+     0.063
+    ],
+    [
+     2016,
+     0.08
+    ],
+    [
+     2017,
+     0.119
+    ],
+    [
+     2018,
+     0.707
+    ],
+    [
+     2019,
+     2.12
+    ],
+    [
+     2020,
+     3.55
+    ],
+    [
+     2021,
+     3.51
+    ],
+    [
+     2022,
+     3.87
+    ],
+    [
+     2023,
+     5.92
+    ],
+    [
+     2024,
+     3.43
+    ]
+   ]
   },
   "em-dwd-th-niederschlag-sommer-reihe": {
    "wert": 216.8,
@@ -827,6 +1118,24 @@
    "herkunft": "wissen/zahlen/ereignismodul.json#em-nadelholzanteil-holzboden-th",
    "fundstelle": "S. 2–4 (Baumartenanteile BWI 4)"
   },
+  "em-phenips-dritte-generation-neuhaus-th": {
+   "wert": 1,
+   "spanne": null,
+   "einheit": "Jahre von 10",
+   "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-phenips-dritte-generation-neuhaus-th",
+   "fundstelle": "Abb. 38, PDF-S. 42"
+  },
+  "em-phenips-dritte-generation-schleiz-th": {
+   "wert": 5,
+   "spanne": null,
+   "einheit": "Jahre von 10",
+   "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-phenips-dritte-generation-schleiz-th",
+   "fundstelle": "Abb. 38, PDF-S. 42"
+  },
   "em-trockenheit-je-ha-buche-slh-reihe-th": {
    "wert": 0.69,
    "spanne": [
@@ -873,6 +1182,70 @@
    "status": "belegt",
    "herkunft": "wissen/zahlen/ereignismodul.json#em-waldbrand-nadelholzanteil-flaeche-2025-th",
    "fundstelle": "Seite 4"
+  },
+  "em-wze-ausfallrate-fichte-reihe-th": {
+   "wert": 9.3,
+   "spanne": null,
+   "einheit": "% je Jahr",
+   "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-wze-ausfallrate-fichte-reihe-th",
+   "fundstelle": "Abb. 4, PDF-S. 11; 2024 und 2025 im Text",
+   "reihe": [
+    [
+     2015,
+     0.56
+    ],
+    [
+     2016,
+     0
+    ],
+    [
+     2017,
+     0.44
+    ],
+    [
+     2018,
+     0.34
+    ],
+    [
+     2019,
+     3.54
+    ],
+    [
+     2020,
+     9.44
+    ],
+    [
+     2021,
+     11.08
+    ],
+    [
+     2022,
+     11.36
+    ],
+    [
+     2023,
+     17
+    ],
+    [
+     2024,
+     20.5
+    ],
+    [
+     2025,
+     9.3
+    ]
+   ]
+  },
+  "em-wze-fichte-ueberlebend-2017-2025-th": {
+   "wert": 0.35,
+   "spanne": null,
+   "einheit": "Anteil",
+   "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-wze-fichte-ueberlebend-2017-2025-th",
+   "fundstelle": "PDF-S. 11"
   },
   "et-trockenstress-swb-schwelle-bu": {
    "wert": null,
@@ -998,6 +1371,224 @@
    "herkunft": "simulation/parameter/thueringen.json#szenario_rcp85_temperatur_2071_2100",
    "fundstelle": "PDF-S. 22, Tabelle Temperaturänderung",
    "guete": "B"
+  },
+  "hs-amtliche-statistik-erfassungsgrad-de": {
+   "wert": 81,
+   "spanne": null,
+   "einheit": "%",
+   "quelle": "uba-2025-forstwirtschaft",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/holzeinschlag-schadholz-thueringen.json#hs-amtliche-statistik-erfassungsgrad-de",
+   "fundstelle": "Abschnitt „Holzeinschlag“ (Seite „Forstwirtschaft“, zuletzt aktualisiert 08.07.2025)"
+  },
+  "hs-schadholz-insekten-fichte-th-reihe": {
+   "wert": 1196.9,
+   "spanne": null,
+   "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+   "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/holzeinschlag-schadholz-thueringen.json#hs-schadholz-insekten-fichte-th-reihe",
+   "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Holzartengruppe Fichte, Tanne, Douglasie und sonstiges Nadelholz, Ursache Insekten",
+   "reihe": [
+    [
+     2006,
+     195.3
+    ],
+    [
+     2007,
+     155.9
+    ],
+    [
+     2008,
+     370.5
+    ],
+    [
+     2009,
+     179
+    ],
+    [
+     2010,
+     39.7
+    ],
+    [
+     2011,
+     24.3
+    ],
+    [
+     2012,
+     45.1
+    ],
+    [
+     2013,
+     114.5
+    ],
+    [
+     2014,
+     111.6
+    ],
+    [
+     2015,
+     75.9
+    ],
+    [
+     2016,
+     78.6
+    ],
+    [
+     2017,
+     124.5
+    ],
+    [
+     2018,
+     613.2
+    ],
+    [
+     2019,
+     1430.4
+    ],
+    [
+     2020,
+     2827.2
+    ],
+    [
+     2021,
+     3241.7
+    ],
+    [
+     2022,
+     3174
+    ],
+    [
+     2023,
+     5279.5
+    ],
+    [
+     2024,
+     4240.7
+    ],
+    [
+     2025,
+     1196.9
+    ]
+   ]
+  },
+  "hs-schadholz-insekten-th-reihe": {
+   "wert": 1229.8,
+   "spanne": null,
+   "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+   "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/holzeinschlag-schadholz-thueringen.json#hs-schadholz-insekten-th-reihe",
+   "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Einschlagsursache Insekten",
+   "reihe": [
+    [
+     2006,
+     198.4
+    ],
+    [
+     2007,
+     160.6
+    ],
+    [
+     2008,
+     374.8
+    ],
+    [
+     2009,
+     181.2
+    ],
+    [
+     2010,
+     43.6
+    ],
+    [
+     2011,
+     27
+    ],
+    [
+     2012,
+     47.7
+    ],
+    [
+     2013,
+     117
+    ],
+    [
+     2014,
+     114.4
+    ],
+    [
+     2015,
+     81.9
+    ],
+    [
+     2016,
+     80.8
+    ],
+    [
+     2017,
+     124.8
+    ],
+    [
+     2018,
+     623.9
+    ],
+    [
+     2019,
+     1455.8
+    ],
+    [
+     2020,
+     2867.3
+    ],
+    [
+     2021,
+     3268.4
+    ],
+    [
+     2022,
+     3187.6
+    ],
+    [
+     2023,
+     5301.1
+    ],
+    [
+     2024,
+     4269.1
+    ],
+    [
+     2025,
+     1229.8
+    ]
+   ]
+  },
+  "kk-sterben-hainich-2016-2022-verhaeltnis-bwi": {
+   "wert": 3.15,
+   "spanne": null,
+   "einheit": "1",
+   "quelle": "schall-2025-exploratorien-waldinventuren",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/kern-kalibrierung.json#kk-sterben-hainich-2016-2022-verhaeltnis-bwi",
+   "fundstelle": "eigene Auswertung der Einzelbauminventuren 2 und 3 (Datensätze 23368, 32375)"
+  },
+  "kk-sterben-hainich-faktor-bwi-grundmodell": {
+   "wert": 0.75,
+   "spanne": null,
+   "einheit": "1",
+   "quelle": "schall-2025-exploratorien-waldinventuren",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/kern-kalibrierung.json#kk-sterben-hainich-faktor-bwi-grundmodell",
+   "fundstelle": "eigene Auswertung (Maximum-Likelihood, Faktor auf den Hazard des BWI-Modells)"
+  },
+  "kk-sterberate-hainich-ungenutzt-2009-2016": {
+   "wert": 0.26,
+   "spanne": null,
+   "einheit": "%/a",
+   "quelle": "schall-2025-exploratorien-waldinventuren",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/kern-kalibrierung.json#kk-sterberate-hainich-ungenutzt-2009-2016",
+   "fundstelle": "eigene Auswertung der Einzelbauminventuren 1 und 2 (Datensätze 31718, 21426, 22846, 23368)"
   },
   "lagerverzoegerung-schadholz-max": {
    "wert": 6,

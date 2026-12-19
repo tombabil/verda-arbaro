@@ -28,10 +28,14 @@ Verweis im Code und löscht die Annahme.
 | Anteil des Befalls aus dem eigenen Bestand gegenüber Zuflug | Kopplung Bestand ↔ Umgebung | 0,5 (`kaefer-anteil-eigenpopulation`) |
 | BHD-Schwelle der Befallsbereitschaft | welche Fichten befallen werden | 0 unter 15 cm, 1 ab 25 cm (`kaefer-bhd-befallsfaehig`) |
 | Brutwert liegenden Sturmholzes je m³ | Kopplung Sturm → Käfer | wie stehende befallene Fichte (`kaefer-sturmholz-brutwert`) |
-| Zeit zwischen Befall und Einschlag | Vergleich mit der Einschlagsstatistik | Hälfte im Folgejahr (`kaefer-ernteverzug`) |
-| Befall 2020–2025 als Befallsmenge (nicht Schadholz) | saubere Nachrechnung | Schadholz Insekten mit Ernteverzug |
+| Zeit zwischen Befall und Einschlag | Vergleich mit der Einschlagsstatistik | Stand 2: aus den Reihen geschätzt (27 % im Folgejahr, `kaefer-einschlag-vergleich`); `kaefer-ernteverzug` nur noch Rückfall |
+| Befall 2020–2025 als Befallsmenge (nicht Schadholz) | saubere Nachrechnung | Stand 2: erledigt (Geschäftsberichte 2020–2024, Waldzustandsbericht 2025) |
 | Nachwachsen befallsfähiger Fichten | Wiederkehr der Kalamität | 30 Jahre Wartezeit, dann Zuwachs ÷ Vorrat (`kaefer-wiederaufbau-*`) |
-| Befallsmengen 2004–2017 in Thüringen | Prüfung der ruhigen Jahre und der Kyrill-Folge 2007/08 | nur obere Schranke (Befall 2018) |
+| Befallsmengen 2004–2017 in Thüringen | Prüfung der ruhigen Jahre und der Kyrill-Folge 2007/08 | Stand 2: aus Grafik abgelesen (`em-buchdrucker-stehendbefall-reihe-th`) und amtliche Einschlagsreihe 2006–2025; eine Tabelle fehlt |
+| Fichtenvorrat (befallsfähig) je Höhenstufe in Thüringen | Aufteilung der Regionaldynamik | 0,2 / 0,4 / 0,4 (`kaefer-fichtenanteil-hoehenstufe`) |
+| Anteil des Sturmholzes, der schon im Sturmjahr brutwirksam ist | Verzug Sturm → Massenbefall | 0,25 (`kaefer-sturmholz-brut-sofortanteil`); belegt ist nur „meist im Folgejahr“ |
+| Befall bei Trockenstress über dem beobachteten Maximum (HTI > 2018) | Pfad Klimakrise | gedeckelt auf den HTI 2018 (`gefahren-hti-deckel`) |
+| Grund für den Abstand Befall ÷ Einschlag in Thüringen (0,94) gegenüber dem bundesweiten Erfassungsgrad (81 %) | Deutung der Einschlagsstatistik | offen; möglich sind m³ mit gegen ohne Rinde und Doppelerfassung |
 
 ## Dürre und Hitze
 
@@ -43,6 +47,7 @@ Verweis im Code und löscht die Annahme.
 | Expositionsfaktor Buche (Süd, Kuppe, Rand) | Standortfaktor | 1,5 (`duerre-faktor-exposition-buche`) |
 | Douglasie und Tanne: Absterben bei Dürre | Artgewicht | wie Kiefer |
 | Zuwachsreaktion der Fichte | Zuwachsfaktor | wie die übrigen Arten (`zuwachs-duerre-linear`) |
+| Dürre-Übersterben unterdrückter Bäume je Größenklasse (Anteil der Bäume unter 0,5·Dq, Rate je Klasse) | Größenabhängigkeit des Dürreabgangs | ganzes Übersterben des Hainichs auf die Klasse unter 0,5·Dq, für alle Arten (`duerre-unterdrueckte`) |
 | Sommertemperatur Mitteldeutschland unter RCP8.5 (Median) | Pfad Klimakrise | Änderung der Jahresmitteltemperatur (`klima-sommerdelta-aus-jahresdelta`) |
 
 ## Waldbrand

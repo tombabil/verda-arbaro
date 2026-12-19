@@ -89,3 +89,23 @@ test('Witterung: HTI ≥ 0, Normal- und Feuchtjahr 0, Dürrejahre über 3', () =
   for (const j of [2003, 2018, 2019, 2022]) assert.ok(witterungHistorisch(j).hti > 3, String(j));
   assert.equal(witterungHistorisch(2021).hti < 1, true);
 });
+
+test('Dürre Stand 2: unterdrückte Bäume (BHD < 0,5·Dq) sterben im Dürrejahr häufiger, herrschende unverändert', async () => {
+  const { duerreBestand, zuschlagUnterdrueckt } = await import('../duerre.js');
+  const { restListe, sortiert } = await import('../hilfen.js');
+  const baeume = sortiert([
+    { id: 1, art: 'buche', bhd: 10, hoehe: 10, alter: 80, n: 2000 },
+    { id: 2, art: 'buche', bhd: 45, hoehe: 30, alter: 80, n: 2000 },
+  ]);
+  const D = 0.39; // etwa 2019
+  const tot = { 1: 0, 2: 0 };
+  for (let s = 1; s <= 50; s++) {
+    const r = duerreBestand({ baeume, rest: restListe(baeume), flaeche: 1, D, zufall: zufallAus(s), vol: VOL });
+    for (const a of r.abgaenge) tot[a.id] += a.n;
+  }
+  const z = zuschlagUnterdrueckt(D);
+  assert.ok(z > 0);
+  assert.ok(tot[1] > tot[2] * 1.5, `${tot[1]} gegen ${tot[2]}`);
+  // ohne Dürre kein Zuschlag
+  assert.equal(zuschlagUnterdrueckt(0), 0);
+});

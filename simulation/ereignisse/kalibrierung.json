@@ -2,111 +2,292 @@
  "_hinweis": "Erzeugt von werkzeug/kalibriere.mjs aus kennzahlen.json und annahmen.json; nicht von Hand ändern.",
  "_lizenz": "CC BY-SA 4.0",
  "kaefer": {
-  "H0": 30.5256,
+  "H0": 43.4033,
   "r0": 0,
-  "rS": 0.19957,
-  "rg": 3.7492,
+  "rS": 0.52238,
+  "rg": 3.9783,
   "delta": 0,
-  "lambda": 0.9055,
-  "fehler": 9.6113,
+  "lambda": 0.77,
+  "m": 1,
+  "omega": 0.2504,
+  "rD": 19.2461,
+  "einschlag": {
+   "verzug": 0.27,
+   "faktor": 0.944
+  },
+  "fehler": 7.436,
   "vergleich": {
    "2000": {
-    "befall": 0.0082
+    "befall": 0.0095,
+    "stufen": {
+     "planar_kollin": 0.0028,
+     "submontan": 0.0034,
+     "montan": 0.0034
+    }
    },
    "2001": {
-    "befall": 0.0093
+    "befall": 0.0097,
+    "stufen": {
+     "planar_kollin": 0.003,
+     "submontan": 0.0035,
+     "montan": 0.0032
+    }
    },
    "2002": {
-    "befall": 0.022,
-    "befall_beobachtet": 0.0068
+    "befall": 0.0174,
+    "befall_beobachtet": 0.0068,
+    "stufen": {
+     "planar_kollin": 0.0066,
+     "submontan": 0.0064,
+     "montan": 0.0044
+    }
    },
    "2003": {
-    "befall": 0.5819,
-    "befall_beobachtet": 0.4734
+    "befall": 0.3319,
+    "befall_beobachtet_spanne": [
+     0.33,
+     0.4734
+    ],
+    "stufen": {
+     "planar_kollin": 0.1351,
+     "submontan": 0.1285,
+     "montan": 0.0682
+    }
    },
    "2004": {
-    "befall": 0.3129
+    "befall": 0.3687,
+    "befall_beobachtet": 0.3,
+    "stufen": {
+     "planar_kollin": 0.1444,
+     "submontan": 0.1229,
+     "montan": 0.1014
+    }
    },
    "2005": {
-    "befall": 0.1708
+    "befall": 0.1997,
+    "befall_beobachtet": 0.119,
+    "stufen": {
+     "planar_kollin": 0.0737,
+     "submontan": 0.0634,
+     "montan": 0.0626
+    }
    },
    "2006": {
-    "befall": 0.2452
+    "befall": 0.1475,
+    "einschlag": 0.1526,
+    "einschlag_beobachtet": 0.1953,
+    "stufen": {
+     "planar_kollin": 0.0622,
+     "submontan": 0.0523,
+     "montan": 0.033
+    }
    },
    "2007": {
-    "befall": 1.1413
+    "befall": 0.2273,
+    "einschlag": 0.1943,
+    "einschlag_beobachtet": 0.1559,
+    "stufen": {
+     "planar_kollin": 0.0948,
+     "submontan": 0.0782,
+     "montan": 0.0543
+    }
    },
    "2008": {
-    "befall": 0.5908
+    "befall": 0.6107,
+    "einschlag": 0.4788,
+    "einschlag_beobachtet": 0.3705,
+    "stufen": {
+     "planar_kollin": 0.2658,
+     "submontan": 0.2168,
+     "montan": 0.1282
+    }
    },
    "2009": {
-    "befall": 0.2176
+    "befall": 0.1854,
+    "einschlag": 0.2835,
+    "einschlag_beobachtet": 0.179,
+    "stufen": {
+     "planar_kollin": 0.0906,
+     "submontan": 0.0562,
+     "montan": 0.0387
+    }
    },
    "2010": {
-    "befall": 0.1659
+    "befall": 0.057,
+    "einschlag": 0.0866,
+    "einschlag_beobachtet": 0.0397,
+    "stufen": {
+     "planar_kollin": 0.0262,
+     "submontan": 0.0191,
+     "montan": 0.0117
+    }
    },
    "2011": {
-    "befall": 0.071
+    "befall": 0.0183,
+    "einschlag": 0.0271,
+    "einschlag_beobachtet": 0.0243,
+    "stufen": {
+     "planar_kollin": 0.0067,
+     "submontan": 0.0063,
+     "montan": 0.0053
+    }
    },
    "2012": {
-    "befall": 0.053
+    "befall": 0.0115,
+    "einschlag": 0.0126,
+    "einschlag_beobachtet": 0.0451,
+    "stufen": {
+     "planar_kollin": 0.0037,
+     "submontan": 0.0041,
+     "montan": 0.0036
+    }
    },
    "2013": {
-    "befall": 0.0631
+    "befall": 0.0345,
+    "einschlag": 0.0267,
+    "einschlag_beobachtet": 0.1145,
+    "stufen": {
+     "planar_kollin": 0.0133,
+     "submontan": 0.0129,
+     "montan": 0.0082
+    }
    },
    "2014": {
-    "befall": 0.0381
+    "befall": 0.0279,
+    "einschlag": 0.028,
+    "einschlag_beobachtet": 0.1116,
+    "stufen": {
+     "planar_kollin": 0.0102,
+     "submontan": 0.0099,
+     "montan": 0.0079
+    }
    },
    "2015": {
-    "befall": 0.101
+    "befall": 0.0612,
+    "einschlag": 0.0493,
+    "einschlag_beobachtet": 0.0759,
+    "stufen": {
+     "planar_kollin": 0.0242,
+     "submontan": 0.0227,
+     "montan": 0.0142
+    }
    },
    "2016": {
-    "befall": 0.0816
+    "befall": 0.058,
+    "einschlag": 0.0556,
+    "einschlag_beobachtet": 0.0786,
+    "stufen": {
+     "planar_kollin": 0.0239,
+     "submontan": 0.0219,
+     "montan": 0.0122
+    }
    },
    "2017": {
-    "befall": 0.0689
+    "befall": 0.0416,
+    "einschlag": 0.0435,
+    "einschlag_beobachtet": 0.1245,
+    "stufen": {
+     "planar_kollin": 0.017,
+     "submontan": 0.0157,
+     "montan": 0.0089
+    }
    },
    "2018": {
-    "befall": 2.3595,
-    "befall_beobachtet": 0.704
+    "befall": 0.6153,
+    "befall_beobachtet": 0.7115,
+    "einschlag": 0.4346,
+    "einschlag_beobachtet": 0.6132,
+    "stufen": {
+     "planar_kollin": 0.2529,
+     "submontan": 0.2356,
+     "montan": 0.1268
+    }
    },
    "2019": {
-    "befall": 5.1303,
-    "befall_beobachtet": 2.2
+    "befall": 2.798,
+    "befall_beobachtet": 2.1041,
+    "einschlag": 2.085,
+    "einschlag_beobachtet": 1.4304,
+    "stufen": {
+     "planar_kollin": 1.1808,
+     "submontan": 1.0623,
+     "montan": 0.5549
+    }
    },
    "2020": {
-    "befall": 3.6627,
-    "schadholz": 4.3965,
-    "schadholz_beobachtet": 2.8673
+    "befall": 4.3698,
+    "befall_beobachtet": 3.5,
+    "einschlag": 3.7245,
+    "einschlag_beobachtet": 2.8272,
+    "stufen": {
+     "planar_kollin": 1.9522,
+     "submontan": 1.6545,
+     "montan": 0.7631
+    }
    },
    "2021": {
-    "befall": 1.8177,
-    "schadholz": 2.7402,
-    "schadholz_beobachtet": 3.2684
+    "befall": 3.6019,
+    "befall_beobachtet": 3.51,
+    "einschlag": 3.5959,
+    "einschlag_beobachtet": 3.2417,
+    "stufen": {
+     "planar_kollin": 1.3681,
+     "submontan": 1.5609,
+     "montan": 0.6729
+    }
    },
    "2022": {
-    "befall": 3.3517,
-    "schadholz": 2.5847,
-    "schadholz_beobachtet": 3.1875999999999998
+    "befall": 5.5138,
+    "befall_beobachtet": 3.85,
+    "einschlag": 4.7177,
+    "einschlag_beobachtet": 3.174,
+    "stufen": {
+     "planar_kollin": 0.9146,
+     "submontan": 2.9061,
+     "montan": 1.6931
+    }
    },
    "2023": {
-    "befall": 1.7768,
-    "schadholz": 2.5643,
-    "schadholz_beobachtet": 5.3011
+    "befall": 5.101,
+    "befall_beobachtet": 5.9,
+    "einschlag": 4.9206,
+    "einschlag_beobachtet": 5.2795,
+    "stufen": {
+     "planar_kollin": 0.2059,
+     "submontan": 2.728,
+     "montan": 2.1672
+    }
    },
    "2024": {
-    "befall": 0.8501,
-    "schadholz": 1.3134,
-    "schadholz_beobachtet": 4.269100000000001
+    "befall": 2.5001,
+    "befall_beobachtet": 3.4,
+    "einschlag": 3.023,
+    "einschlag_beobachtet": 4.2407,
+    "stufen": {
+     "planar_kollin": 0.0193,
+     "submontan": 1.0589,
+     "montan": 1.4218
+    }
    },
    "2025": {
-    "befall": 0.297,
-    "schadholz": 0.5735,
-    "schadholz_beobachtet": 1.2298
+    "befall": 0.5136,
+    "befall_hochgerechnet": 0.5341,
+    "einschlag": 0.9912,
+    "einschlag_beobachtet": 1.1969,
+    "stufen": {
+     "planar_kollin": 0,
+     "submontan": 0.1578,
+     "montan": 0.3558
+    }
    },
    "2026": {
-    "befall": 0.2194,
-    "befall_beobachtet": 0.0479
+    "befall": 0.1407,
+    "befall_hochgerechnet": 0.0584,
+    "stufen": {
+     "planar_kollin": 0.0001,
+     "submontan": 0.0426,
+     "montan": 0.098
+    }
    }
   }
  },
@@ -114,6 +295,7 @@
   "theta": 4.1,
   "mu": 0.3,
   "q": 14.2957,
+  "mittelD": 0.07931,
   "fehler": 0.8113,
   "vergleich": {
    "2015": {

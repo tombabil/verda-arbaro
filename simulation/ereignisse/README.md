@@ -172,43 +172,63 @@ Sturmmodelle (Albrecht 2009 u. a.) werden nur beschrieben, ihre Koeffizienten ni
 
 ## Buchdrucker
 
-**Region** (mittleres Feld Thüringen; Mengen in Mio. m³):
+Stand 2 (2026-12-20). Stand 1 rechnete die Region als ein Feld; dessen Gipfel lag 2019 statt 2023.
+
+**Region** in drei Höhenstufen k (planar-kollin, submontan, montan); Mengen in Mio. m³:
 
 ```
-S_t = max(HTI_t, λ·S_{t−1})                       Trockenstress mit Gedächtnis
-R_t = (r0 + rS·S_t) · rg^(g_t − 2)               Vermehrung
-L_t = (Fichtensturmholz_t + Grundlast) / H0       frisches Brutmaterial; Grundlast = 0,97 m³/ha × 186.707 ha
-a_t = 1 − exp(−[e + R_t·(a_{t−1} + L_t)])         befallener Anteil des befallsfähigen Vorrats H
-V_t = a_t·H_t ;  H_{t+1} = H_t − V_t − L_t·H_t + k·G_t
+S_t   = max(min(HTI_t, HTI_max), λ·S_{t−1})                 Trockenstress mit Gedächtnis, HTI gedeckelt
+L_k   = Fichtensturmholz_t · H_k/ΣH + Grundlast · φ_k        frisches liegendes Fichtenholz; Grundlast = 0,97 m³/ha × 186.707 ha
+B_k   = V_k,t−1 + (1 − s)·[ψ·L_k,t + (1 − ψ)·L_k,t−1]        Brutpool (Vorjahresbefall + nicht aufgearbeitetes Holz)
+d_k   = B_k / H0_k ;  d̄ = ΣB / ΣH0                           Käferdichte der Stufe und des Landes
+G_k   = ω·g_k,t−1 + (1 − ω)·g_k,t                            wirksame Generationen
+R_k   = (r0 + rS·S + rD·d_k) · rg^(G_k − 2) · exp(−δ·d̄)
+a_k   = 1 − exp(−[e + R_k·((1 − m)·d_k + m·d̄)]) ;  V_k = a_k·H_k
+H_k  ← H_k − V_k − L_k + Wiederaufbau (nach 30 Jahren, k = 11,5/384 je Jahr, höchstens bis H0_k)
 ```
 
-- e = 0,0068 Mio. m³ (Befall 2002) ÷ (186.707 ha × 384 m³/ha), endemisch.
-- G sind Verluste, die älter als 30 Jahre sind; k = 11,5/384 je Jahr (`kaefer-wiederaufbau-*`).
-- Kalibriert sind H0, r0, rS, rg, δ (Dichtebremse, ergab 0) und λ. Die Kalibrierung läuft auf der
-  Kleinste-Quadrate-Summe der logarithmierten Abweichungen. Ziele:
-  - Befall 2002, 2003, 2018, 2019 und Januar–Oktober 2026 (`buchdrucker-befall-*`);
-  - Insekten-Schadholz 2020–2025 (`schadholz-insekten-*`) mit Ernteverzug ½ (`kaefer-ernteverzug`);
-  - Nebenbedingung: Befall 2004–2017 unter dem Befall 2018.
-- Die Werte stehen in `kalibrierung.json`. H0 ≈ 31 Mio. m³ ist rund 43 % des Fichtenvorrats
-  (`em-fichtenvorrat-th-2022`) und bedeutet den befallsfähigen Altfichtenvorrat.
-- Zum Vergleich: Die Wissensbasis nennt eine 30-fache Vermehrung nach drei Generationen
-  (`buchdrucker-vermehrung-3-generationen`), also rund 3,1 je Generation. Kalibriert ist rg ≈ 3,7 je
-  zusätzliche Generation.
+- φ = 0,2 / 0,4 / 0,4 (`kaefer-fichtenanteil-hoehenstufe`, Spielannahme), H0_k = φ_k·H0.
+- ψ = 0,25 (`kaefer-sturmholz-brut-sofortanteil`): Nach Sturm steigt der Befall meist erst im Folgejahr
+  (`em-befall-nach-sturm-verzoegerung-th`).
+- s = 0,5 (`kaefer-sanierung-referenz`): Auch in der Region wird die Hälfte des Sturmholzes rechtzeitig
+  aufgearbeitet.
+- g_k aus der Sommertemperatur mit dem Temperaturabstand der Stufe (`temperatur-offset-hoehenstufe`).
+- HTI_max ist der größte HTI der DWD-Reihe (2018, `gefahren-hti-deckel`).
+- rD: Je dichter die Käfer, desto leichter überwinden sie die Abwehr. Ohne diesen Term steigt der
+  Kalibrierfehler von 7,4 auf etwa 10,7 (Vorstudie).
+- Kalibriert sind H0, rS, rg, λ, m, ω und rD; r0 und δ sind fest 0 (sie liefen schon in Stand 1 an die Grenze).
+  Die Kalibrierung minimiert die Summe quadrierter Log-Abweichungen. Ziele:
+  - Stehendbefall 2002, 2004, 2005 und 2018–2024 (`em-buchdrucker-*`, `buchdrucker-befall-2002-th`);
+  - 2003 als Spanne 0,33–0,47 Mio. Fm (umstritten);
+  - die Teiljahre 2025 und 2026, mit dem Anteil Januar–September 0,82 hochgerechnet;
+  - der amtliche Insekten-Schadholzeinschlag der Fichtengruppe 2006–2025 (`hs-schadholz-insekten-fichte-th-reihe`,
+    Jahre bis 2017 halb gewichtet). Er wird als ε·((1 − φ_E)·Befall_t + φ_E·Befall_{t−1}) verglichen. Verzug
+    φ_E = 0,27 und Verhältnis ε = 0,944 sind aus der Überlappung von Befalls- und Einschlagsreihe 2018–2024
+    geschätzt (`kaefer-einschlag-vergleich`);
+  - untere Schranke: Mindestens 35 % des befallsfähigen Vorrats von 2017 stehen 2025 noch
+    (`em-wze-fichte-ueberlebend-2017-2025-th`). Diese Schranke wird verfehlt (Modell 19 %), siehe Prüfbericht.
+- Werte in `kalibrierung.json`: H0 ≈ 43 Mio. m³, rS ≈ 0,52, rg ≈ 4,0, λ = 0,77, m = 1, ω = 0,25, rD ≈ 19.
+  m = 1 heißt: Die Käfer mischen sich zwischen den Stufen vollständig. Die Stufen unterscheiden sich durch
+  Generationenzahl und Vorrat.
+- `info.kaefer` behält die Landessummen (dichteVorjahr, L, S, a, dichte, befallMioM3, H). Neu hinzugekommen:
+  `stufen[k]` mit a, befallMioM3, H, H0, R, X, generationen, gVorjahr, befallDichte, holzDichte und dichte;
+  außerdem `dichteLand`.
 
 **Bestand**:
 
 ```
-X = e + R_ort · [(1 − κ)·(Umgebung + L) + κ·Eigen]
-Umgebung = Befall der Region im Vorjahr ÷ H0   (oder kontext.nachbarBefall)
+X = e + R_ort · [(1 − κ)·Umgebung + κ·Eigen]
+R_ort    = (r0 + rS·S + rD·d_k) · rg^(G_ort − 2),   G_ort = ω·g_ort,Vorjahr + (1 − ω)·g_ort
+Umgebung = befallDichte_k (oder kontext.nachbarBefall) + holzDichte_k        k = Höhenstufe des Bestands
 Eigen    = (eigener Befallsanteil im Vorjahr + liegendes Fichtenholz ÷ befallsfähiger Vorrat) · (1 − s)/(1 − s_ref)
 p_Baum   = (1 − exp(−X) − e) · w(BHD)          w = 0 unter 15 cm, 1 ab 25 cm
 ```
 
-- R_ort nutzt die Generationenzahl der Höhenstufe.
 - κ = 0,5 (`kaefer-anteil-eigenpopulation`), s_ref = 0,5 (`kaefer-sanierung-referenz`).
-- Das liegende Fichtenholz ist das Sturm- und Schneebruchholz des Bestands im selben Jahr, abzüglich der
-  Aufarbeitung (Spieleraktion). Das koppelt Sturm und Käfer.
-- Befallen wird nur die Fichte (`kaefer-arten`). Der Kupferstecher an jungen Fichten ist nicht abgebildet.
+- Der Bestand merkt sich `zustand.kaefer.gVorjahr`; das Feld ist neu und optional.
+- Fehlen `stufen` in `info.kaefer` (ältere Aufrufer), rechnet der Bestand wie in Stand 1.
+- Liegendes Fichtenholz, Spieleraktionen und Arten wie in Stand 1. Der Kupferstecher an jungen Fichten ist
+  nicht abgebildet.
 
 ## Dürre und Hitze
 
@@ -224,6 +244,12 @@ p_Baum = q·D_t / 325 · w_Art · f_SWB · f_Exposition
 - w_Art ist das Verhältnis der zusätzlichen Absterberate 2017–2022 je Art zur Buche (BWI-Teilperioden;
   `duerre-artgewichte`). Fichte ist 0, weil ihr Trockenschaden über den Buchdrucker läuft.
 - f_SWB: Klassen nach den Schwellen `et-trockenstress-swb-schwelle-*` mit 0,5 / 1 / 2.
+- Stand 2: Unterdrückte Bäume (BHD unter 0,5·Dq des Bestands) erhalten einen Zuschlag, der zur Rate oben
+  hinzukommt (`duerre-unterdrueckte`):
+  `(3,15 − 1) × 0,26 %/a ÷ 0,75 × D_t ÷ D̄_2016–2022`, mit D̄ = 0,079 (`kalibrierung.json`, `duerre.mittelD`).
+  Beleg: Übersterben im Hainich in der Dürreperiode, vor allem unter halbem Dq
+  (`kk-sterben-hainich-2016-2022-verhaeltnis-bwi`). Im Jahr nach 2018 (D ≈ 0,39) sind das 3,7 %/a.
+- Der HTI für D ist gedeckelt (`gefahren-hti-deckel`). Historisch ändert das nichts.
 
 **Zuwachsfaktor** (nur Rückgabe):
 
@@ -237,6 +263,8 @@ f = 1 − min(0,42, 0,315 · HTI / HTI₂₀₁₉)
   2012–2022 enthält die Trockenjahre schon im Mittel und würde doppelt mindern.
 
 ## Waldbrand
+
+Stand 2: Das Brandmodell sieht den gedeckelten HTI (`info.htiGefahr`, `gefahren-hti-deckel`).
 
 ```
 Brände je 1.000 ha  n = cN·exp(βN·HTI)       Fläche je Brand  A = cA·exp(βA·HTI)

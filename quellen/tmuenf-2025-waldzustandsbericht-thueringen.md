@@ -1,0 +1,33 @@
+---
+id: tmuenf-2025-waldzustandsbericht-thueringen
+titel: Waldzustandsbericht 2025 Thüringen
+autoren: Philip Mundhenk, Anett Wenzel, Mathias Stürtz, Jörg Thiel u. a. (Forstliches Forschungs- und Kompetenzzentrum Gotha); Frank Robisch, Thaddäus Borde (TMUENF)
+jahr: 2025
+art: bericht
+herausgeber: Thüringer Ministerium für Umwelt, Energie, Naturschutz und Forsten
+url: https://umwelt.thueringen.de/fileadmin/Forst_und_Jagd_Fischerei/Forstwirtschaft/2025-Waldzustandsbericht-Thueringen.pdf
+abgerufen: 2026-12-19
+zugang: frei
+lizenz: unbekannt
+uebernahme: nur-zusammenfassung
+verlaesslichkeit: hoch
+---
+
+## Wofür die Quelle taugt
+
+Amtlicher Jahresbericht zur Waldzustandserhebung (WZE) mit Kapiteln zu Witterung, Schadholz und Waldschutz (Stand Dezember 2025). Für das Ereignismodul wichtig: die lange Reihe des Buchdrucker-Stehendbefalls im Gesamtwald seit 1970 (nur als Grafik), die Ausfallrate der Fichte in der WZE, die Generationenfolge nach PHENIPS an zwei Stationen und Aussagen zum zeitlichen Ablauf nach Sturm und Dürre.
+
+## Kernaussagen (eigene Worte)
+
+- Buchdrucker-Stehendbefall im Gesamtwald 1970–2024 als Säulengrafik (Abb. 39, PDF-S. 43). Werte lassen sich nur aus der Grafik ablesen (± etwa 0,01–0,02 Mio. Fm). Vor 2018 liegen alle Jahre unter 0,4 Mio. Fm; Spitzen 2003/2004 (je etwa 0,3 Mio.) und 2008 (etwa 0,37 Mio.). Ab 2018: etwa 0,71 / 2,12 / 3,55 / 3,51 / 3,87 / 5,92 / 3,43 Mio. Fm (2018–2024).
+- Abb. 22 (PDF-S. 30) teilt den Befall 2018–2024 in Januar–September und Gesamtjahr; der Anteil Januar–September liegt zwischen etwa 0,68 und 0,89. 2025 bis Ende September rund 0,44 Mio. Fm (Text PDF-S. 30 und 41: „knapp 0,5 Mio.“).
+- Seit 2018 rund 23,5 Mio. Fm durch den Buchdrucker (PDF-S. 41), mehr als 24 Mio. Fm durch Fichtenborkenkäfer insgesamt (Stand 30.09.2025, PDF-S. 31).
+- Zeitlicher Ablauf: Nach Sturm- oder Schneebruch steigt der Befall verzögert an, meist im Folgejahr; in Dürrejahren noch im selben Jahr. 2018 trafen Sturm und Dürre zusammen (PDF-S. 42).
+- PHENIPS (Abb. 38, PDF-S. 42): An der Station Neuhaus (845 m) wurde in den letzten zehn Jahren nur 2018 eine dritte Generation angelegt, an der Station Schleiz (501 m) in fünf Jahren (2018, 2019, 2022, 2024, 2025); die zweite Generation an beiden Stationen in jedem Jahr. In mittleren Lagen mehrfach dritte Generationen, 2018 sogar in den Hochlagen (PDF-S. 42).
+- Die befallsfähige Fichtenfläche ist seit 2018 durch das Absterben stark geschrumpft; seit 2023 war die Witterung für den Käfer weniger günstig (PDF-S. 43). Die Befallskarten (Abb. 26, PDF-S. 32) zeigen 2018–2019 Schwerpunkte im Norden und im Tief- und Hügelland, ab 2020 eine Verlagerung nach Süden in Thüringer Wald und Schiefergebirge; in einzelnen Regionen geht der Befall zurück, weil die Fichtenbestände aufgelöst sind.
+- WZE: Ausfallrate der Fichte (Abb. 4, PDF-S. 11; 2024 und 2025 im Text): bis 2018 unter 1 % je Jahr, 2019 etwa 3,5 %, 2020–2022 etwa 9–11 %, 2023 etwa 17 %, 2024 20,5 %, 2025 9,3 %. Von den rund 3.600 Fichten der WZE 2017 lebten 2025 noch 35 %. Der Fichtenanteil der Stichprobe sank von 46 % (1991) auf 26 % (2025) (PDF-S. 11).
+- Sturm 2025: rund 51.000 Fm, 76 % Nadelholz (PDF-S. 29). 2018: 1.142.500 Fm Wurf und Bruch, 94 % Nadelholz (PDF-S. 42).
+
+## Grenzen
+
+Die lange Befallsreihe gibt es nur als Grafik; abgelesene Werte sind Schätzungen. Für 2003 zeigt die Grafik etwa 0,33 Mio. Fm, die Waldschutzinformation 2026 nennt 473.400 Fm; der Unterschied ist ungeklärt. Die WZE-Ausfallrate bezieht sich auf die Stichprobenbäume des Kronendachs (einschließlich entnommener Bäume) und ist nicht mit der Absterberate der Bundeswaldinventur (alle Stämme ab 7 cm) gleichzusetzen. Seitenangaben beziehen sich auf die PDF-Seiten. Im Impressum (PDF-S. 56) ist keine Lizenz genannt; deshalb „unbekannt“ und nur Zusammenfassung.

@@ -8,6 +8,8 @@
 // θ, μ, q: Kalibrierung am Thüringer Trockenheits-Schadholz der Gruppe Buche/sonstiges Laubholz 2020–2025
 // und den abgestorbenen Altbuchen 2019; w_Art aus den Thüringer BWI-Teilperioden (Spielannahme duerre-artgewichte).
 // Fichte: Trockenschaden läuft über den Buchdrucker (w = 0).
+// Stand 2: dazu ein Zuschlag für unterdrückte Bäume (BHD < 0,5·Dq) nach dem Übersterben im Hainich 2016–2022
+// (Spielannahme duerre-unterdrueckte); die volumenbezogene Rate oben bleibt unverändert.
 
 import { wert, wahl, annahme, kalibriert } from './kennzahlen.js';
 import { abgang } from './hilfen.js';
@@ -49,11 +51,34 @@ export function duerreRate(art, D, kontext = {}, p = null) {
   return (P.q * D / wert(annahme('vorrat-bezug-nicht-fichte'))) * w * f;
 }
 
+/**
+ * Dürre-Zuschlag für unterdrückte Bäume (BHD unter grenze·Dq), Spielannahme duerre-unterdrueckte:
+ * (Verhältnis Hainich 2016–2022 − 1) × Grundmodellrate der Hainich-Flächen × D ÷ mittleres D 2016–2022.
+ */
+export function zuschlagUnterdrueckt(D, p = null) {
+  const z = annahme('duerre-unterdrueckte');
+  const P = duerreParameter(p);
+  const mittelD = P.mittelD ?? kalibriert('duerre.mittelD');
+  if (!(D > 0) || !(mittelD > 0)) return 0;
+  const grund = wert(z.sterberate) / 100 / wert(z.faktor_grundmodell);
+  return (wert(z.verhaeltnis) - 1) * grund * (D / mittelD);
+}
+
+/** Quadratischer Mitteldurchmesser der verbleibenden Bäume (cm). */
+function dq(baeume, rest) {
+  let n = 0;
+  let s = 0;
+  for (const b of baeume) { const r = rest.get(b.id) ?? 0; n += r; s += r * b.bhd * b.bhd; }
+  return n > 0 ? Math.sqrt(s / n) : 0;
+}
+
 export function duerreBestand({ baeume, rest, flaeche, D, kontext = {}, zufall, vol, p = null }) {
   const abgaenge = [];
   if (!(D > 0)) return { abgaenge };
+  const grenze = annahme('duerre-unterdrueckte').grenze_bhd_zu_dq * dq(baeume, rest);
+  const zu = zuschlagUnterdrueckt(D, p);
   for (const b of baeume) {
-    const r = duerreRate(b.art, D, kontext, p);
+    const r = duerreRate(b.art, D, kontext, p) + (b.bhd < grenze ? zu : 0);
     if (r <= 0) continue;
     const ab = abgang({ baum: b, p: r, flaeche, zufall, rest, ursache: 'duerre', schadform: 'absterben', vol });
     if (ab) abgaenge.push(ab);
