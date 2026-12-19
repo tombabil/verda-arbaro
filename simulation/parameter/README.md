@@ -4,9 +4,13 @@ Dieser Ordner enthält die Zahlen, mit denen der Simulationskern für den Thüri
 
 ## Dateien
 
-- `thueringen.json`: der Parametersatz, gegliedert in elf Blöcke.
+- `thueringen.json`: der Parametersatz, gegliedert in 13 Blöcke. Die Datei wird erzeugt und nicht von Hand bearbeitet.
+- `auswahl-thueringen.json`: die Auswahlliste. Sie nennt je Parameter Schlüssel, gewählte Kennzahl, Güte, Alternativen und Hinweis, aber keine Zahlen.
 - `LUECKEN.md`: was fehlt oder nur als Ersatz vorliegt, nach Dringlichkeit.
-- Prüfwerkzeug: `python3 werkzeuge/pruefe_parameter.py`.
+- Bauwerkzeug: `python3 werkzeuge/baue_parameter.py` liest die Auswahlliste, übernimmt die Zahlen aus `wissen/zahlen/` und schreibt `thueringen.json`. Es schreibt nur, wenn alle Prüfungen bestehen; zwei Läufe ergeben dieselbe Datei. Mit `--pruefen` meldet es nur, ob `thueringen.json` aktuell ist.
+- Prüfwerkzeug: `python3 werkzeuge/pruefe_parameter.py` vergleicht `thueringen.json` mit den Kennzahlen.
+
+Wer einen Wert ändern will, ändert die Kennzahl in `wissen/zahlen/`. Wer eine andere Kennzahl wählen will, ändert die Auswahlliste. Danach beide Werkzeuge laufen lassen.
 
 ## Aufbau
 
@@ -21,8 +25,12 @@ Je Parameter stehen in `thueringen.json`:
 | `guete` | A, B oder C (siehe unten) |
 | `alternativen` | Kennungen anderer Kennzahlen für dieselbe Größe |
 | `hinweis` | Begründung der Wahl, Einschränkungen, Ergebnis der Prüfung am Original |
+| `bezugsalter` | Alter, auf das sich der Wert bezieht (etwa Alter 100), aus der Kennzahl |
+| `reihe`, `reihe_einheit` | ganze Reihe der Kennzahl als Paare [x, Wert], etwa Alter und Tafelvorrat oder Jahr und Indexwert; `reihe_einheit` nennt die Einheit von x |
 
 Einziger Rechenwert ohne Kennzahl ist der Zeitschritt (1 Jahr).
+
+In der Auswahlliste kann ein Parameter das Feld `abweichend` tragen, etwa eine eigene Spanne. Das Bauwerkzeug lässt das nur zu, wenn der Hinweis die Abweichung begründet. Derzeit betrifft das nur `jagdpacht_preis` (siehe unten).
 
 ## Auswahlregel
 
@@ -35,9 +43,15 @@ Gab es mehrere Kennzahlen für eine Größe, galt diese Reihenfolge:
 
 Abweichungen von der Regel:
 
-- **Holzpreise nach Sortiment.** Thüringer Sortimentspreise gibt es nur für 2013 (PEFC-Waldbericht 2015). Ein Preisniveau von 2013 ist für einen Start 2026 unbrauchbar. Deshalb stehen die Sortimentspreise aus Sachsen-Anhalt (Mittel 2022–2024) im Satz, mit Güte C. Die Thüringer Werte 2013 sind als Alternativen genannt. Der Thüringer Mittelerlös 2024 (64,14 €/Fm) dient als Kalibrierwert.
+- **Holzpreise nach Sortiment.** Thüringer Sortimentspreise gibt es nur für 2013 (PEFC-Waldbericht 2015) und als Verbandsspannen für das II. Quartal 2022, ein Hochpreisquartal. Beides ist für einen Start 2026 unbrauchbar. Deshalb stehen die Sortimentspreise aus Sachsen-Anhalt (Mittel 2022–2024) im Satz, mit Güte C. Die Thüringer Werte 2013 und 2022 sind als Alternativen genannt, die Spannen 2022 nur zur Plausibilitätsprüfung. Der Thüringer Mittelerlös 2024 (64,14 €/Fm) dient als Kalibrierwert. Für den kleinen Anteil wertholztauglicher Eichen steht der Thüringer Submissionserlös 2025 (583 €/m³, Güte A) daneben; er ersetzt den Preis für Eiche B nicht. Die Preisentwicklung 2016–2025 liegt als Bundesindex (2015 = 100) in Block 5a.
 - **Fristen und Vorgaben aus dem Staatswald.** Für Privatwald gilt das Gesetz (Wiederaufforstung 6 Jahre), nicht die Dienstordnung (3 Jahre). Werte der DO Waldbau sind dort gewählt, wo das Gesetz schweigt (Z-Bäume, Wuchsklassen, Pflanzenzahlen). Für Privatwald sind sie Richtwerte.
-- **Zuwachskorrektur und Umtriebszeiten.** Thüringer Werte fehlen. Sachsen-Anhalt (Klimakorrektur) und Bayern (Umtriebszeiten Fichte, Eiche, Douglasie) sind Ersatz mit Güte C.
+- **Zuwachskorrektur.** Ein Thüringer Klimafaktor fehlt. Gewählt ist eine eigene Herleitung je Baumart (Kennzahlen `et-zuwachskorrektur-klima-th-*`, Güte C): Wert und Spanne aus den NW-FVA-Klimafaktoren der Nachbarländer und dem Thüringer BWI-Verhältnis. Die Faktoren der einzelnen Länder und das BWI-Verhältnis stehen als Alternativen. Bei Eiche widersprechen sich NW-FVA (kein Abschlag) und Thüringer BWI (Verhältnis 0,68); der Satz führt 1,0 mit Spanne 0,68–1,0.
+- **Umtriebszeiten.** Thüringer Werte fehlen. Bayern (Fichte, Eiche, Douglasie) ist Ersatz mit Güte C. Tafelhöchstalter und Zielstärken der NW-FVA (Blöcke 2 und 4) helfen bei der Plausibilität.
+- **Ertragstafeln.** Block 2a enthält die Altersreihen der NW-FVA-Ertragstafeln 2024 (Datensatz) für Fichte, Buche, Eiche, Kiefer und Douglasie, je Oberhöhenbonität 14 Größen. Sie sind belegt, aber nordwestdeutsch; ihre Übertragbarkeit auf Thüringen ist unbelegt. Daher Güte B.
+- **Erntekosten.** Für Seilkran- und Gebirgsharvesterverfahren stehen jetzt Thüringer Vergabewerte des Staatswalds (2023 und 2025) im Satz. Der Wert je Efm ist eigene Division aus Auftragswert und Menge; die Eingangswerte wurden am Original nachgelesen, der Quotient steht dort nicht. Daher Güte B, obwohl Thüringen. Der Harvester im Normalfall bleibt beim Wert der FVA-Bewertungsmatrix; der Thüringer Baggerharvester-Wert 2025 ist umstritten und nur Alternative.
+- **Jagdpacht.** Ein erzielter Thüringer Pachtpreis fehlt. Der Satz behält den Ersatzwert 25 €/ha·a (Mecklenburg-Vorpommern), setzt aber abweichend von der Kennzahl eine Spanne 6–25 €/ha·a. Die Untergrenze ist das Mindestentgelt eines Pirschbezirks im Thüringer Landeswald. Die Thüringer Mindestwerte stehen zusätzlich als eigene Parameter (Güte A); sie sind Untergrenzen, keine Marktpreise.
+- **Brennholz.** Die Thüringer Preise am Lagerplatz der Forstämter (Buche 55, Fichte 40 €/rm) gelten für ungespaltene 4-m-Abschnitte. Sie stehen als eigene Parameter neben dem bayerischen Schätzwert für Brennholz und werden nicht gleichgesetzt. Weil sie aus einer Pressemeldung stammen, haben sie Güte B.
+- **Kosten aus Vergaben und Verbandsordnungen.** Werte aus europaweiten Vergaben, Beitragsordnungen und Gebührenordnungen sind oft ohne Angabe zur Umsatzsteuer. Der Hinweis des Parameters sagt das jeweils.
 
 ## Gütestufen
 
@@ -45,22 +59,41 @@ Abweichungen von der Regel:
 - **B**: belegt, aber nicht thüringenspezifisch (Bund, Nachbarland, Forschungsanstalt) oder nicht am Original geprüft.
 - **C**: Schätzung, umstritten oder Ersatzwert aus einem anderen Land bzw. einer Modellannahme.
 
+Das Bauwerkzeug erzwingt zwei Regeln: Eine Kennzahl mit Status Schätzung oder umstritten bekommt höchstens C; A setzt Geltung Thüringen und den Vermerk „am Original geprüft“ im Hinweis voraus.
+
 ## Zahl der Parameter je Block und Güte
 
-| Block | A | B | C | Summe |
-|---|---|---|---|---|
-| 1 Standort und Klima | 2 | 15 | 2 | 19 |
-| 2 Wachstum und Ertrag | 8 | 9 | 6 | 23 |
-| 3 Baumartenwahl | 4 | 14 | 0 | 18 |
-| 4 Waldbauliche Eingriffe | 12 | 31 | 1 | 44 |
-| 5 Holzernte und Erlöse | 5 | 18 | 14 | 37 |
-| 6 Betriebskosten | 14 | 10 | 5 | 29 |
-| 7 Bodenmarkt | 1 | 19 | 1 | 21 |
-| 8 Jagd und Wild | 4 | 10 | 3 | 17 |
-| 9 Risiken | 5 | 19 | 2 | 26 |
-| 10 Naturschutz und Förderung | 11 | 10 | 2 | 23 |
-| 11 Klimaszenarien | 0 | 11 | 1 | 12 |
-| **Summe** | **66** | **166** | **37** | **269** |
+Stand nach der Fortschreibung vom 2026-12-19; in Klammern der Stand davor (A/B/C).
+
+| Block | A | B | C | Summe | vorher |
+|---|---|---|---|---|---|
+| 1 Standort und Klima | 2 | 15 | 2 | 19 | 2/15/2 = 19 |
+| 2 Wachstum und Ertrag | 8 | 27 | 8 | 43 | 8/9/6 = 23 |
+| 2a Wachstumsgang nach Ertragstafel (Altersreihen) | 0 | 336 | 0 | 336 | neu |
+| 3 Baumartenwahl | 4 | 14 | 0 | 18 | 4/14/0 = 18 |
+| 4 Waldbauliche Eingriffe | 13 | 37 | 1 | 51 | 12/31/1 = 44 |
+| 5 Holzernte und Erlöse | 6 | 18 | 14 | 38 | 5/18/14 = 37 |
+| 5a Holzpreisindex 2016–2025 | 0 | 110 | 0 | 110 | neu |
+| 6 Betriebskosten | 26 | 34 | 13 | 73 | 14/10/5 = 29 |
+| 7 Bodenmarkt | 1 | 19 | 1 | 21 | 1/19/1 = 21 |
+| 8 Jagd und Wild | 7 | 10 | 3 | 20 | 4/10/3 = 17 |
+| 9 Risiken | 8 | 28 | 34 | 70 | 5/19/2 = 26 |
+| 10 Naturschutz und Förderung | 11 | 10 | 2 | 23 | 11/10/2 = 23 |
+| 11 Klimaszenarien | 0 | 11 | 1 | 12 | 0/11/1 = 12 |
+| **Summe** | **86** | **669** | **79** | **834** | **66/166/37 = 269** |
+
+Block 5 hat vorher drei Indexwerte für 2025 mitgezählt; sie stehen jetzt in Block 5a, zusammen mit den übrigen Jahren und Reihen. Der Zuwachs an C-Parametern in Block 9 kommt von den neuen Raten aus der Kalamitätsphase 2020–2025 und den Weibull-Parametern (beide Status Schätzung).
+
+Neu je Block, kurz:
+
+- **2**: Klimafaktoren je Baumart (eigene Herleitung, C), Trockenstress-Schwellen der Bodenwasserspeicherung, Zuwachsfaktoren nach Bestockungsgrad (mit Reihe), Tafelhöchstalter, Oberhöhe der Erstdurchforstung, längster Prognosezeitraum, Absenkung des Bestockungsgrads.
+- **2a**: 24 Ertragstafeln (fünf Baumarten, je vier bis fünf Bonitäten) mit je 14 Größen als Altersreihe.
+- **4**: Zielstärken als Reihe je Bonität, Zielstärke Kiefer, Z-Baum-Zahl der Tafeln, Anteil aktiver Wiederbewaldung auf Schadflächen.
+- **5**: Erntekosten Seilkran und Gebirgsharvester (Thüringer Vergaben), Submissionserlös Eiche, Brennholz am Lagerplatz und Ersparnis bei Selbstwerbung.
+- **5a**: elf Reihen des Erzeugerpreisindex für Holz aus den Staatsforsten (Deutschland, 2015 = 100), Jahre 2016–2025.
+- **6**: Kulturpflege durch Unternehmer, Saatgutpreise, Obergrenze Kulturkosten Mischbaumarten, Grundsteuer A vollständig (Kapitalisierungsfaktor, Bewertungsfaktoren je Wuchsgebiet, Hebesätze, Beispielrechnungen), Beiträge Waldbesitzerverband und FBG, Versicherungen (Gruppentarif FBG und Sammelversicherung), PEFC, FSC, Gewässerunterhaltung.
+- **8**: Mindestgebot einer Thüringer Stadt für Jagdpacht, Mindestentgelte Pirschbezirk und Maijagd im Landeswald.
+- **9**: Thüringer Schadholzraten je ha 2020–2025, Großschadenshäufigkeit, Kyrill-Flächenanteil, Sturmmodell Fichte (Logit-Koeffizienten), Waldbrandraten, Absterberaten, Weibull-Überleben je Baumart, Ausfall der Esche, Überleben und Ausfall von Pflanzungen.
 
 In Block 1 ist der Rechenwert „Zeitschritt“ unter C mitgezählt.
 
@@ -81,6 +114,22 @@ In Block 1 ist der Rechenwert „Zeitschritt“ unter C mitgezählt.
 
 Nicht erreichbar waren der amtliche Text von ThürWaldG und ThürJG (Landesrecht-Portal liefert ohne Skript keine Seite) und die Thüringer Immobilienmarktdateien.
 
+**Am Original, Fortschreibung 2026-12-19.** Für die neuen Thüringer Parameter wurden die Originale erneut geladen. Gefunden und bestätigt:
+
+- Holzsubmission ThüringenForst 2025 und 2024 (Eiche 583 und 582 €/m³);
+- Landtagsantwort zu Saatgut (Drs. 7/8373: Preise Traubeneiche, Bergahorn, Douglasie, Lärche);
+- Realsteuervergleich 2025 des Landesamts für Statistik (Hebesatz Grundsteuer A 344 % landesweit, 309 % in Gemeinden unter 1.000 Einwohnern; Klassengrenzen);
+- Beitragsordnung des Waldbesitzerverbands Thüringen (30 € Grundbeitrag, 1,50 €/ha ab dem 11. ha);
+- Beitragsordnung und Gruppentarif einer Thüringer FBG (Beitrag je ha, Mindestbeitrag, Haftpflicht und Waldbrand je ha; die Versicherungssumme je ha steht dort nicht, daher B);
+- Mindestgebot einer Thüringer Stadt für Jagdpacht (10 €/ha·a zzgl. MwSt.);
+- Landtagsantwort Drs. 6/4860, Anlagen 5b und 5d (Mindestentgelte Pirschbezirk 6 €/ha·a netto, Maijagd 100 € netto);
+- Versuchspflanzung Oldisleben (Überleben nach 4 Jahren 0,652; Ausfallraten 0,140 und 0,024);
+- Pressemeldung zu Brennholz an den Lagerplätzen (55 und 40 €/rm, Ersparnis 50 %; Presse, daher B);
+- 5. DVO ThürWaldG und §§ 31, 32 ThürWG in nicht amtlichen Lesefassungen (Staffel unverändert; Beitrag 0 €/ha nur aus dem Wortlaut abgeleitet, daher B);
+- drei europaweite Vergaben von ThüringenForst (Seilkran 2023, Gebirgsharvester 2025, Kulturpflege 2025): Auftragswerte und Mengen gefunden, die Werte je Efm oder je ha sind eigene Rechnung (B).
+
+Keine geprüfte Zahl wich vom Original ab. Nicht am Original geprüft wurden die Ertragstafel-Reihen (aus dem Datensatz übernommen, Stichproben in den Kennzahlen), die Weibull-Parameter (nur Zweitquelle) und die Schadholzraten 2020–2025 (eigene Rechnung aus Landesstatistik und BWI-Fläche).
+
 ## Widersprüche und Dubletten
 
 Echte Widersprüche wurden nicht aufgelöst, sondern in `wissen/nachrecherche.md`, Abschnitt 2.1, eingetragen:
@@ -92,7 +141,7 @@ Echte Widersprüche wurden nicht aufgelöst, sondern in `wissen/nachrecherche.md
 
 Bereits bekannte Widersprüche, die den Satz berühren (Nachrecherche 2.1 bis 2.3): Wegeneubau 30 gegenüber 80 €/lfm (`th-wegeneubau-staatswald-2013`, `ve-weg-neubau-praxis`); Kyrill 2,5 gegenüber 3 Mio. fm (`sturm-2007-kyrill-schadholz-th`, `pefc15-kyrill-schadholz`); Z-Baum-Zahlen, Eingriffsstärke, Buchen-Gleichgewichtsvorrat, Pflanzverbände und Wiederbewaldungsfrist zwischen DO 2015, GE 2004 und Forsteinrichtung 2012.
 
-Dubletten (gleiche Größe, gleicher Wert, verschiedene Kennungen). Der Satz verweist jeweils auf die erstgenannte Kennzahl:
+Dubletten (gleiche Größe, gleicher Wert, verschiedene Kennungen). Der Satz verweist jeweils auf die erstgenannte Kennzahl. Seit 2026-12-19 trägt die nachrangige Kennzahl das Feld `verweis` (Form `datei.json#kennung`) und in der Anmerkung den Satz „Dublette von …; maßgeblich ist …“. Gelöscht wurde keine. Eine Ausnahme: Bei der Fichten-Naturverjüngung verweist die Kennzahl der DO Waldbau auf die andere, der Satz nimmt aber weiter die am DO-Text geprüfte Kennzahl (siehe Nachrecherche 2.1).
 
 - Wiederaufforstungsfrist 6 J.: `recht-wald-wiederaufforstung-frist-th`, `kauf-wiederaufforstungsfrist-th`, `waldbau-wiederbewaldungsfrist-th`
 - Kahlschlag: `recht-wald-kahlschlag-vorratsgrenze-th` / `waldbau-kahlschlag-vorratsgrenze-th`; `recht-wald-kahlschlag-entscheidungsfrist-th` / `waldbau-kahlschlag-entscheidungsfrist-th`; `recht-wald-kahlschlag-genehmigung-geltung-th` / `waldbau-kahlschlag-genehmigung-gueltigkeit-th`
@@ -108,6 +157,7 @@ Dubletten (gleiche Größe, gleicher Wert, verschiedene Kennungen). Der Satz ver
 - Förderung bodenschonendes Rücken: `foerderung-th-ruecken-bodenschonend` / `th-foerderung-pferd-*`
 - Weitere: `alltag-gebaeudeabstand-wald` / `recht-wald-gebaeudeabstand-wald-th`; `th-leitungstrasse-wald-max-breite` / `recht-wald-leitungstrasse-waldbreite-th`; `wt-klima-*` / `geo-klima-*` (DWD-Stationen); `wt-kyrill-kahlflaeche` / `kyrill-kahlflaeche-th`; `wt-eiche-gesund-anteil` / `eiche-gesund-2023-th`; `wt-natura2000-flaeche` / `pefc15-natura2000-flaeche`; `wt-eigentum-privat-ha` / `kauf-privatwald-flaeche-th`; `kauf-waldgenossenschaften-anzahl-th` / `th-wg-anzahl-2023`
 - Gerundete Dubletten: `kauf-fbg-flaeche-th` 101.336 / `th-fbg-flaeche-2023` 101.340 ha; `kauf-waldgenossenschaften-flaeche-th` 29.122 / `th-wg-flaeche-2023` 29.120 ha.
+- Zielstärken: `et-zielstaerke-*` (Datensatz, mit Reihe je Bonität) / `zielstaerke-nwfva-*` (Buchfassung, ein Wert).
 
 ## Berichtigungen
 
@@ -116,4 +166,4 @@ Dubletten (gleiche Größe, gleicher Wert, verschiedene Kennungen). Der Satz ver
 
 ## Lizenz
 
-Der Parametersatz und die Texte stehen unter CC BY-SA 4.0. Die Werte aus den NW-FVA-Ertragstafeln (Albert et al. 2024) stehen unter CC BY-SA; bei Weitergabe sind Urheber und Lizenz zu nennen. Das Prüfwerkzeug steht unter AGPL-3.0.
+Der Parametersatz und die Texte stehen unter CC BY-SA 4.0. Die Werte aus den NW-FVA-Ertragstafeln (Albert et al. 2024) stammen aus dem Buch (CC BY-SA 4.0) und dem Datensatz (CC BY 4.0); bei Weitergabe sind Urheber und Lizenz zu nennen. Die Modellgleichungen der NW-FVA-Simulatoren sind nur unter CC BY-ND dokumentiert und wurden nicht übernommen. Bau- und Prüfwerkzeug stehen unter AGPL-3.0.

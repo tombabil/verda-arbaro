@@ -6,9 +6,12 @@
 Geprüft wird je Parameter: Schlüssel eindeutig und in snake_case, Güte gesetzt,
 Kennzahl vorhanden, Wert, Spanne, Einheit, Bezugsjahr, Quelle und Status gleich
 der Kennzahl (Abweichungen nur mit Begründung im Hinweis), Alternativen vorhanden.
+Trägt die Kennzahl eine Reihe (Feld `reihe`, etwa eine Altersreihe der Ertragstafel),
+muss der Parameter dieselbe Reihe mit derselben Einheit und demselben Bezugsalter haben.
 
 Aufruf: python3 werkzeuge/pruefe_parameter.py [datei.json ...]
-Ohne Angabe werden alle Dateien unter simulation/parameter/ geprüft.
+Ohne Angabe werden alle Parametersätze unter simulation/parameter/ geprüft
+(ohne die Auswahllisten auswahl-*.json, aus denen werkzeuge/baue_parameter.py sie erzeugt).
 Kommt ohne Zusatzpakete aus.
 """
 import json
@@ -101,6 +104,13 @@ def pruefe_parameter(ort, p, kz):
         fehler.append(f"{ort}: Güte A ohne Vermerk der Prüfung am Original")
     if p.get("guete") != "C" and k.get("status") in {"schaetzung", "umstritten", "offen"}:
         fehler.append(f"{ort}: Status {k.get('status')} verlangt Güte C")
+    for feld in ("reihe", "reihe_einheit", "bezugsalter"):
+        if feld in p or k.get(feld) is not None:
+            if not gleich(p.get(feld), k.get(feld)):
+                fehler.append(f"{ort}: {feld} weicht von Kennzahl {kid} ab")
+    r = p.get("reihe")
+    if r is not None and not (isinstance(r, list) and all(isinstance(x, list) and len(x) == 2 for x in r)):
+        fehler.append(f"{ort}: Reihe muss eine Liste von Paaren [x, Wert] sein")
     alt = p.get("alternativen")
     if not isinstance(alt, list):
         fehler.append(f"{ort}: 'alternativen' muss eine Liste sein")
@@ -140,7 +150,8 @@ def pruefe_datei(datei, kz):
 
 def main():
     kz = kennzahlen_laden()
-    dateien = [Path(a) for a in sys.argv[1:]] or sorted(PARAMETER.glob("*.json"))
+    dateien = [Path(a) for a in sys.argv[1:]] or sorted(
+        d for d in PARAMETER.glob("*.json") if not d.name.startswith("auswahl"))
     if not dateien:
         fehler.append("keine Parameterdatei gefunden")
     anzahl = sum(pruefe_datei(d, kz) for d in dateien)

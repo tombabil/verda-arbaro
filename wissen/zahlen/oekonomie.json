@@ -738,7 +738,8 @@
     "quelle": "albert-2024-ertragstafeln-nwfva",
     "fundstelle": "S. 9–13, Tab. 2–6",
     "status": "belegt",
-    "anmerkung": "65 Z-Bäume je ha"
+    "anmerkung": "65 Z-Bäume je ha. Dublette von et-zielstaerke-ei; maßgeblich ist et-zielstaerke-ei. Die maßgebliche Kennzahl trägt zusätzlich die Reihe über alle Ertragsklassen.",
+    "verweis": "ertragstafeln-wachstum.json#et-zielstaerke-ei"
   },
   {
     "id": "zielstaerke-nwfva-buche",
@@ -750,7 +751,8 @@
     "quelle": "albert-2024-ertragstafeln-nwfva",
     "fundstelle": "S. 9–13, Tab. 2–6",
     "status": "belegt",
-    "anmerkung": "100 Z-Bäume je ha"
+    "anmerkung": "100 Z-Bäume je ha. Dublette von et-zielstaerke-bu; maßgeblich ist et-zielstaerke-bu. Die maßgebliche Kennzahl trägt zusätzlich die Reihe über alle Ertragsklassen.",
+    "verweis": "ertragstafeln-wachstum.json#et-zielstaerke-bu"
   },
   {
     "id": "zielstaerke-nwfva-fichte",
@@ -762,7 +764,8 @@
     "quelle": "albert-2024-ertragstafeln-nwfva",
     "fundstelle": "S. 9–13, Tab. 2–6",
     "status": "belegt",
-    "anmerkung": "200 Z-Bäume je ha"
+    "anmerkung": "200 Z-Bäume je ha. Dublette von et-zielstaerke-fi; maßgeblich ist et-zielstaerke-fi. Die maßgebliche Kennzahl trägt zusätzlich die Reihe über alle Ertragsklassen.",
+    "verweis": "ertragstafeln-wachstum.json#et-zielstaerke-fi"
   },
   {
     "id": "zielstaerke-nwfva-douglasie",
@@ -774,7 +777,8 @@
     "quelle": "albert-2024-ertragstafeln-nwfva",
     "fundstelle": "S. 9–13, Tab. 2–6",
     "status": "belegt",
-    "anmerkung": "100 Z-Bäume je ha"
+    "anmerkung": "100 Z-Bäume je ha. Dublette von et-zielstaerke-dgl; maßgeblich ist et-zielstaerke-dgl. Die maßgebliche Kennzahl trägt zusätzlich die Reihe über alle Ertragsklassen.",
+    "verweis": "ertragstafeln-wachstum.json#et-zielstaerke-dgl"
   },
   {
     "id": "zuwachskorrektur-klima-buche-he",

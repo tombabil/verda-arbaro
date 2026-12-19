@@ -520,7 +520,9 @@
   "geltung": "Thüringen",
   "quelle": "ffk-gotha-2024-bwi4-thueringen",
   "fundstelle": "S. 9",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "Dublette von vorrat-bwi4-th; maßgeblich ist vorrat-bwi4-th.",
+  "verweis": "oekonomie.json#vorrat-bwi4-th"
  },
  {
   "id": "wt-zuwachs-mittel",
@@ -531,7 +533,9 @@
   "geltung": "Thüringen",
   "quelle": "ffk-gotha-2024-bwi4-thueringen",
   "fundstelle": "S. 9",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "Dublette von zuwachs-bwi4-th-gesamt; maßgeblich ist zuwachs-bwi4-th-gesamt.",
+  "verweis": "oekonomie.json#zuwachs-bwi4-th-gesamt"
  },
  {
   "id": "wt-zuwachs-eiche-2012-2022",
@@ -542,7 +546,9 @@
   "geltung": "Thüringen",
   "quelle": "ffk-gotha-2024-bwi4-thueringen",
   "fundstelle": "S. 9, Abb. 10",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "Dublette von zuwachs-bwi4-th-eiche; maßgeblich ist zuwachs-bwi4-th-eiche.",
+  "verweis": "oekonomie.json#zuwachs-bwi4-th-eiche"
  },
  {
   "id": "wt-zuwachs-eiche-2002-2012",
@@ -564,7 +570,9 @@
   "geltung": "Thüringen",
   "quelle": "ffk-gotha-2024-bwi4-thueringen",
   "fundstelle": "S. 9, Abb. 10",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "Dublette von zuwachs-bwi4-th-buche; maßgeblich ist zuwachs-bwi4-th-buche.",
+  "verweis": "oekonomie.json#zuwachs-bwi4-th-buche"
  },
  {
   "id": "wt-zuwachs-buche-2002-2012",
@@ -586,7 +594,9 @@
   "geltung": "Thüringen",
   "quelle": "ffk-gotha-2024-bwi4-thueringen",
   "fundstelle": "S. 9, Abb. 10",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "Dublette von zuwachs-bwi4-th-fichte; maßgeblich ist zuwachs-bwi4-th-fichte.",
+  "verweis": "oekonomie.json#zuwachs-bwi4-th-fichte"
  },
  {
   "id": "wt-zuwachs-fichte-2002-2012",
@@ -608,7 +618,9 @@
   "geltung": "Thüringen",
   "quelle": "ffk-gotha-2024-bwi4-thueringen",
   "fundstelle": "S. 9, Abb. 10",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "Dublette von zuwachs-bwi4-th-kiefer; maßgeblich ist zuwachs-bwi4-th-kiefer.",
+  "verweis": "oekonomie.json#zuwachs-bwi4-th-kiefer"
  },
  {
   "id": "wt-zuwachs-kiefer-2002-2012",
@@ -630,7 +642,9 @@
   "geltung": "Thüringen",
   "quelle": "ffk-gotha-2024-bwi4-thueringen",
   "fundstelle": "S. 10",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "Dublette von nutzung-bwi4-th; maßgeblich ist nutzung-bwi4-th.",
+  "verweis": "oekonomie.json#nutzung-bwi4-th"
  },
  {
   "id": "wt-durchschnittsalter",
@@ -723,7 +737,9 @@
   "geltung": "Schmücke",
   "quelle": "dwd-2024-klimamittel-1991-2020",
   "fundstelle": "Temperatur_1991-2020.txt, Spalte Jahr",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "Dublette von geo-klima-schmuecke-temp; maßgeblich ist geo-klima-schmuecke-temp.",
+  "verweis": "geodaten-standort.json#geo-klima-schmuecke-temp"
  },
  {
   "id": "wt-klima-schmuecke-niederschlag",
@@ -734,7 +750,9 @@
   "geltung": "Schmücke",
   "quelle": "dwd-2024-klimamittel-1991-2020",
   "fundstelle": "Niederschlag_1991-2020.txt, Spalte Jahr",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "Dublette von geo-klima-schmuecke-niederschlag; maßgeblich ist geo-klima-schmuecke-niederschlag.",
+  "verweis": "geodaten-standort.json#geo-klima-schmuecke-niederschlag"
  },
  {
   "id": "wt-klima-schmuecke-niederschlag-mai-sep",
@@ -757,7 +775,9 @@
   "geltung": "Großer Inselsberg",
   "quelle": "dwd-2024-klimamittel-1991-2020",
   "fundstelle": "Temperatur_1991-2020.txt, Spalte Jahr",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "Dublette von geo-klima-grosser-inselsberg-temp; maßgeblich ist geo-klima-grosser-inselsberg-temp.",
+  "verweis": "geodaten-standort.json#geo-klima-grosser-inselsberg-temp"
  },
  {
   "id": "wt-klima-inselsberg-niederschlag",
@@ -768,7 +788,9 @@
   "geltung": "Großer Inselsberg",
   "quelle": "dwd-2024-klimamittel-1991-2020",
   "fundstelle": "Niederschlag_1991-2020.txt, Spalte Jahr",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "Dublette von geo-klima-grosser-inselsberg-niederschlag; maßgeblich ist geo-klima-grosser-inselsberg-niederschlag.",
+  "verweis": "geodaten-standort.json#geo-klima-grosser-inselsberg-niederschlag"
  },
  {
   "id": "wt-klima-inselsberg-niederschlag-mai-sep",
@@ -791,7 +813,9 @@
   "geltung": "Neuhaus am Rennweg",
   "quelle": "dwd-2024-klimamittel-1991-2020",
   "fundstelle": "Temperatur_1991-2020.txt, Spalte Jahr",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "Dublette von geo-klima-neuhaus-rennweg-temp; maßgeblich ist geo-klima-neuhaus-rennweg-temp.",
+  "verweis": "geodaten-standort.json#geo-klima-neuhaus-rennweg-temp"
  },
  {
   "id": "wt-klima-neuhaus-niederschlag",
@@ -802,7 +826,9 @@
   "geltung": "Neuhaus am Rennweg",
   "quelle": "dwd-2024-klimamittel-1991-2020",
   "fundstelle": "Niederschlag_1991-2020.txt, Spalte Jahr",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "Dublette von geo-klima-neuhaus-rennweg-niederschlag; maßgeblich ist geo-klima-neuhaus-rennweg-niederschlag.",
+  "verweis": "geodaten-standort.json#geo-klima-neuhaus-rennweg-niederschlag"
  },
  {
   "id": "wt-klima-neuhaus-niederschlag-mai-sep",
@@ -825,7 +851,9 @@
   "geltung": "Oberhof",
   "quelle": "dwd-2024-klimamittel-1991-2020",
   "fundstelle": "Temperatur_1991-2020.txt, Spalte Jahr",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "Dublette von geo-klima-oberhof-temp; maßgeblich ist geo-klima-oberhof-temp.",
+  "verweis": "geodaten-standort.json#geo-klima-oberhof-temp"
  },
  {
   "id": "wt-klima-oberhof-niederschlag",
@@ -836,7 +864,9 @@
   "geltung": "Oberhof",
   "quelle": "dwd-2024-klimamittel-1991-2020",
   "fundstelle": "Niederschlag_1991-2020.txt, Spalte Jahr",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "Dublette von geo-klima-oberhof-niederschlag; maßgeblich ist geo-klima-oberhof-niederschlag.",
+  "verweis": "geodaten-standort.json#geo-klima-oberhof-niederschlag"
  },
  {
   "id": "wt-klima-oberhof-niederschlag-mai-sep",
@@ -893,7 +923,9 @@
   "geltung": "Lehesten",
   "quelle": "dwd-2024-klimamittel-1991-2020",
   "fundstelle": "Temperatur_1991-2020.txt, Spalte Jahr",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "Dublette von geo-klima-lehesten-temp; maßgeblich ist geo-klima-lehesten-temp.",
+  "verweis": "geodaten-standort.json#geo-klima-lehesten-temp"
  },
  {
   "id": "wt-klima-lehesten-niederschlag",
@@ -904,7 +936,9 @@
   "geltung": "Lehesten",
   "quelle": "dwd-2024-klimamittel-1991-2020",
   "fundstelle": "Niederschlag_1991-2020.txt, Spalte Jahr",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "Dublette von geo-klima-lehesten-niederschlag; maßgeblich ist geo-klima-lehesten-niederschlag.",
+  "verweis": "geodaten-standort.json#geo-klima-lehesten-niederschlag"
  },
  {
   "id": "wt-klima-lehesten-niederschlag-mai-sep",

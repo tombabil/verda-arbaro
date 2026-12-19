@@ -108,7 +108,9 @@
     "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
     "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
     "fundstelle": "Bericht 2018, PDF-S. 24, Lagebericht",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Dublette von holzpreis-mittel-staatswald-2018-th; maßgeblich ist holzpreis-mittel-staatswald-2018-th.",
+    "verweis": "klima-schaeden.json#holzpreis-mittel-staatswald-2018-th"
   },
   {
     "id": "th-erntekosten-staatswald-2018",
@@ -119,7 +121,9 @@
     "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
     "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
     "fundstelle": "Bericht 2018, PDF-S. 24, Lagebericht",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Dublette von holzerntekosten-staatswald-2018-th; maßgeblich ist holzerntekosten-staatswald-2018-th.",
+    "verweis": "klima-schaeden.json#holzerntekosten-staatswald-2018-th"
   },
   {
     "id": "th-db1-staatswald-2018",
@@ -130,7 +134,9 @@
     "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
     "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
     "fundstelle": "Bericht 2018, PDF-S. 24, Lagebericht",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Dublette von deckungsbeitrag-1-staatswald-2018-th; maßgeblich ist deckungsbeitrag-1-staatswald-2018-th.",
+    "verweis": "klima-schaeden.json#deckungsbeitrag-1-staatswald-2018-th"
   },
   {
     "id": "th-holzerloes-staatswald-2019",
@@ -741,7 +747,9 @@
     "geltung": "Thüringen, befristet bis 31.12.2026",
     "quelle": "tmuenf-2025-frl-forst",
     "fundstelle": "Anlage 1, A 2.4, S. 31",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Dublette von foerderung-th-ruecken-bodenschonend; maßgeblich ist foerderung-th-ruecken-bodenschonend.",
+    "verweis": "oekonomie.json#foerderung-th-ruecken-bodenschonend"
   },
   {
     "id": "th-foerderung-pferd-vorliefern",
@@ -752,7 +760,9 @@
     "geltung": "Thüringen, befristet bis 31.12.2026",
     "quelle": "tmuenf-2025-frl-forst",
     "fundstelle": "Anlage 1, A 2.4, S. 31",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Dublette von foerderung-th-vorliefern; maßgeblich ist foerderung-th-vorliefern.",
+    "verweis": "oekonomie.json#foerderung-th-vorliefern"
   },
   {
     "id": "th-foerderung-bodenschonend-satz",
@@ -775,7 +785,8 @@
     "quelle": "brieger-2021-rueckepferd-vorrueckeraupe",
     "fundstelle": "Tab. 1, S. 61",
     "status": "belegt",
-    "anmerkung": "nicht mit Runkel 36 €/Efm mischen: andere Systemgrenze"
+    "anmerkung": "nicht mit Runkel 36 €/Efm mischen: andere Systemgrenze. Dublette von ve-pferd-kosten-gesamt; maßgeblich ist ve-pferd-kosten-gesamt.",
+    "verweis": "verfahren-ernte.json#ve-pferd-kosten-gesamt"
   },
   {
     "id": "th-pferd-gesamtverfahren-runkel",
@@ -1693,7 +1704,9 @@
     "geltung": "Thüringen, Stand 31.12.",
     "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
     "fundstelle": "Bericht 2023, S. 12",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Dublette von kauf-fbg-flaeche-th; maßgeblich ist kauf-fbg-flaeche-th. Gerundeter Wert (101.340 gegenüber 101.336 ha); keine echte Abweichung.",
+    "verweis": "kauf.json#kauf-fbg-flaeche-th"
   },
   {
     "id": "th-wg-anzahl-2023",
@@ -1704,7 +1717,9 @@
     "geltung": "Thüringen, Stand 31.12.",
     "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
     "fundstelle": "Bericht 2023, S. 12",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Dublette von kauf-waldgenossenschaften-anzahl-th; maßgeblich ist kauf-waldgenossenschaften-anzahl-th.",
+    "verweis": "kauf.json#kauf-waldgenossenschaften-anzahl-th"
   },
   {
     "id": "th-wg-flaeche-2023",
@@ -1715,7 +1730,9 @@
     "geltung": "Thüringen, Stand 31.12.",
     "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
     "fundstelle": "Bericht 2023, S. 12",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Dublette von kauf-waldgenossenschaften-flaeche-th; maßgeblich ist kauf-waldgenossenschaften-flaeche-th. Gerundeter Wert (29.120 gegenüber 29.122 ha); keine echte Abweichung.",
+    "verweis": "kauf.json#kauf-waldgenossenschaften-flaeche-th"
   },
   {
     "id": "th-fbg-anzahl-2024",
@@ -1871,7 +1888,9 @@
     "geltung": "Thüringen",
     "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 2 Abs. 2",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Dublette von recht-wald-leitungstrasse-waldbreite-th; maßgeblich ist recht-wald-leitungstrasse-waldbreite-th.",
+    "verweis": "recht-wald.json#recht-wald-leitungstrasse-waldbreite-th"
   },
   {
     "id": "leitung-duldung-nach-ende-strom",

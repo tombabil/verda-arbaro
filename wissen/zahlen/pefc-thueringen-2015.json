@@ -985,7 +985,8 @@
     "quelle": "pefc-thueringen-2015-waldbericht",
     "fundstelle": "S. 98",
     "status": "belegt",
-    "anmerkung": "16,8 % der Landesfläche; 212 FFH-, 44 Vogelschutzgebiete; identisch im Bericht 2025 (S. 69–70)"
+    "anmerkung": "16,8 % der Landesfläche; 212 FFH-, 44 Vogelschutzgebiete; identisch im Bericht 2025 (S. 69–70). Dublette von wt-natura2000-flaeche; maßgeblich ist wt-natura2000-flaeche. Gleiche Zahl im Waldbericht 2015 (Stand 2014) und 2025; maßgeblich ist der neuere Bericht.",
+    "verweis": "waldtypen-thueringen.json#wt-natura2000-flaeche"
   },
   {
     "id": "pefc15-ffh-wald-flaeche",

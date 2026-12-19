@@ -821,7 +821,8 @@
   "quelle": "thuerwaldg-2026-amtlich",
   "fundstelle": "§ 29",
   "status": "belegt",
-  "anmerkung": "laut Wortlaut „soweit vom Schädiger kein Ersatz zu erlangen ist oder der Schaden mit an Sicherheit grenzender Wahrscheinlichkeit nicht auf höherer Gewalt beruht“; Kürzung/Versagung nach Abs. 3"
+  "anmerkung": "laut Wortlaut „soweit vom Schädiger kein Ersatz zu erlangen ist oder der Schaden mit an Sicherheit grenzender Wahrscheinlichkeit nicht auf höherer Gewalt beruht“; Kürzung/Versagung nach Abs. 3. Dublette von recht-wald-waldbrand-beihilfe-th; maßgeblich ist recht-wald-waldbrand-beihilfe-th.",
+  "verweis": "recht-wald.json#recht-wald-waldbrand-beihilfe-th"
  },
  {
   "id": "bvei-ruecklage-forstschausglg-max",
