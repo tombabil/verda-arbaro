@@ -2,9 +2,9 @@
 titel: Holzsortimente, Güte- und Stärkeklassen nach der Rahmenvereinbarung für den Rohholzhandel (RVR)
 thema: oekonomie
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland, RVR 5. Auflage (Stand 1.12.2023)
-quellen: [dfwr-dhwr-2023-rvr, tmuenf-2025-frl-forst, lzw-st-2025-holzpreisstatistik]
+quellen: [dfwr-dhwr-2023-rvr, tmuenf-2025-frl-forst, lzw-st-2025-holzpreisstatistik, thueringenforst-2016-avzb-holz]
 ---
 
 # Holzsortierung nach RVR
@@ -49,6 +49,7 @@ A ausgezeichnet; B normal mit wenigen Merkmalen; C normal mit mehr oder stärker
 - 1 SRm Hackschnitzel = 0,4 Fm o. R. [dfwr-dhwr-2023-rvr, S. 16].
 - 1 t atro = Eiche 1,4; Buche 1,5; Fichte/Tanne 2,2; Kiefer 2,1; Douglasie 2,1; Lärche 1,8; Pappel 2,2 Fm o. R. [dfwr-dhwr-2023-rvr, S. 17, Tab. 6].
 - Die Thüringer Förderrichtlinie verwendet vereinfachte Faktoren: Raummeter × 0,7, Schüttraummeter × 0,4, t atro × 1,5 [tmuenf-2025-frl-forst, C 4.3, S. 10].
+- **Thüringer Landesforstanstalt (AVZB, Anlage 1), Nachtrag 19.12.2026:** Die Verkaufsbedingungen verweisen für Messung und Sortierung auf die RVR in der jeweils geltenden Fassung, setzen aber eigene Umrechnungswerte [thueringenforst-2016-avzb-holz, § 4, S. 5]. Raummeter mit Rinde in Fm o. R. für 0,5–1,49 / 1,5–2,49 / 2,5–3,0 m Länge: Laubholz 0,65 / 0,58 / 0,56; Nadelholz außer Kiefer und Lärche 0,67 / 0,65 / 0,60; Kiefer und Lärche 0,65 / 0,62 / 0,58 [ebd., Anlage 1, S. 14]. Das liegt bei Laubholz deutlich unter den RVR-Werten (0,70 / 0,65 / 0,60 für 1 / 2 / 3 m); bei Nadelholz (außer Kiefer/Lärche) und 3 m stimmen beide überein. t atro: weitgehend wie RVR, aber Pappel 2,4 statt 2,2 Fm, dazu sonstiges Hartlaubholz 1,6 und sonstiges Weichlaubholz 1,9 [ebd., S. 15]. 1 Fm = 2,5 SRm entspricht dem RVR-Wert 1 SRm = 0,4 Fm [ebd., S. 15]. Hinzu kommen ein Raumübermaß von 4 % bei Industrie- und Schichtholz (Volumen × 0,96), ein Längenübermaß bei Langholz von mindestens 1 % (in der Regel 10 cm) und Rindenabzüge je Baumart und Stärkeklasse, z. B. Fichte bis 3a 1 cm, ab 3b 2 cm [ebd., S. 13–14]. Ob die Abweichungen bei Laubholz an einer anderen Rindenannahme liegen, erklärt die Quelle nicht.
 
 ### Was Güte und Stärke im Preis ausmachen (Beispiel Sachsen-Anhalt 2022–2024)
 
@@ -71,4 +72,4 @@ Ob ein Stamm als B oder C, als 3a oder 2b aufgenommen wird, kann den Erlös um 1
 ## Offene Fragen
 
 - Die baumartenspezifischen Sortiermerkmale (Anlagen III-a bis III-f) wurden nicht ausgewertet.
-- Wie häufig in Thüringen nach RVR gemessen wird (Werksvermessung, Fixlängen), ist nicht belegt.
+- Wie häufig in Thüringen nach RVR gemessen wird (Werksvermessung, Fixlängen), ist nicht belegt. Belegt ist nur, dass die Landesforstanstalt Verkauf nach Gewicht oder Werkseingangsmaß an eine besondere Vereinbarung der Zentrale bindet [thueringenforst-2016-avzb-holz, § 2 Abs. 4, S. 4].

@@ -4,7 +4,7 @@ thema: oekonomie
 status: offen
 stand: 2026-12-19
 geltung: Deutschland; Thüringen (Windenergie, Förderung von Zusammenschlüssen)
-quellen: [bgh-2018-kvr-38-17, bwaldg-2021, tmuenf-2025-frl-forst, pefc-2026-jahresbericht-2025, bmel-2023-rl-kwm, bverfg-2022-1-bvr-2661-21, windbg-2023, tlt-2023-drs-7-9074-windenergie-thueringenforst]
+quellen: [bgh-2018-kvr-38-17, bwaldg-2021, tmuenf-2025-frl-forst, pefc-2026-jahresbericht-2025, bmel-2023-rl-kwm, bverfg-2022-1-bvr-2661-21, windbg-2023, tlt-2023-drs-7-9074-windenergie-thueringenforst, thueringenforst-2016-avzb-holz, thueringenforst-2025-agb-forstbetriebsarbeiten, thuer-5-dvo-waldg-2014, thuerwaldg-2026-amtlich]
 ---
 
 # Vermarktung, Zertifizierung und Windenergie
@@ -37,6 +37,28 @@ Mindestgröße 500 ha; Eigenvermarktung von 3,5 fm/ha (fichtendominiert) bzw. 2,
 - Bei den KWM-Bewilligungen dominiert PEFC; FSC macht nach einer FNR-Grafik im PEFC-Bericht rund 9 % der Fläche aus [pefc-2026-jahresbericht-2025, S. 17].
 - KWM erkennt das PEFC-Zusatzmodul sowie Bescheinigungen von FSC, Naturland oder vergleichbar an [bmel-2023-rl-kwm, Nr. 4.1.2].
 
+### Verkaufs- und Zahlungsbedingungen der Landesforstanstalt (AVZB) – Nachtrag 19.12.2026
+
+Die Landesforstanstalt verkauft Holz zu eigenen Allgemeinen Verkaufs- und Zahlungsbedingungen (AVZB), gültig für Verträge ab 01.09.2016. Wiedergabe des Dokuments, keine Rechtsberatung.
+
+| Regel | Inhalt | Fundstelle |
+|---|---|---|
+| Zahlungsziel | 30 Kalendertage ab Rechnungsdatum (Allgemeiner Zahlungstermin), Verzug ohne Mahnung ab dem Folgetag, Verzugszinsen nach § 288 BGB | [thueringenforst-2016-avzb-holz, §§ 20, 24, S. 9–10] |
+| Skonto | in den AVZB nicht vorgesehen | [thueringenforst-2016-avzb-holz, §§ 19–25, S. 9–11] |
+| Mengentoleranz bei Verkauf vor Einschlag | ± 10 % | [thueringenforst-2016-avzb-holz, § 2 Abs. 3, S. 4] |
+| Vorzeigung | nur auf Verlangen, binnen 10 Kalendertagen nach Bereitstellungsanzeige; Nichterscheinen gilt als Übergabe | [thueringenforst-2016-avzb-holz, § 8, S. 5–6] |
+| Gefahrübergang | mit Übergabe bzw. Absendung des Übergabeprotokolls | [thueringenforst-2016-avzb-holz, § 9, S. 6] |
+| Eigentumsübergang | erst nach voller Zahlung durch Aushändigung des Abfuhrscheins; verlängerter Eigentumsvorbehalt | [thueringenforst-2016-avzb-holz, § 10, S. 6] |
+| Abfuhr | Frist setzt der Verkäufer; Anzeige 1 Tag vorher; bei Überschreitung Lagergeld 0,1 % des Kaufpreises je Tag, höchstens 5 % | [thueringenforst-2016-avzb-holz, § 16, S. 8] |
+| Sicherheit | Abfuhr vor Zahlung ab 3.000 € Warenwert gegen selbstschuldnerische Bankbürgschaft oder Barsicherheit | [thueringenforst-2016-avzb-holz, § 23, S. 10] |
+| Mängelrüge | bei der Vorzeigung bzw. bis zur Übergabe; Splitter in Stammholz ohne Splitternachlass binnen 6 Monaten | [thueringenforst-2016-avzb-holz, § 12, S. 7] |
+| Nichtzahlung | Mahnung mit Nachfrist, dann Zweitverkauf (Einschreiben mit höchstens 3 Wochen Frist) oder Rücktritt | [thueringenforst-2016-avzb-holz, § 25, S. 11] |
+| Insektenschutz | Käufer muss auf Verlangen in Rinde gekauftes Nadelholz im Wald fristgerecht schützen | [thueringenforst-2016-avzb-holz, § 14, S. 8] |
+
+**Was davon für Privatwald gilt:** Die AVZB binden zunächst nur die Landesforstanstalt. Sie können aber durch Vereinbarung auch auf Holzverkäufe anderer Waldeigentümer angewandt werden [thueringenforst-2016-avzb-holz, § 1 Abs. 2, S. 4]; das Muster des Abfuhrscheins hat dafür ein Feld „Waldbesitzer“ [ebd., Anlage 2, S. 16]. Das passt dazu, dass Privatwaldbesitzer den Holzverkauf schriftlich der Landesforstanstalt übertragen können [thuerwaldg-2026-amtlich, § 35 Abs. 2], gegen eine Provision von 3–8 % des Nettoerlöses [thuer-5-dvo-waldg-2014, § 3 Abs. 2] (siehe `wissen/alltag/betreuung-thueringenforst-fbg.md`). Ob ThüringenForst bei solchen Verkäufen die AVZB tatsächlich einbezieht, sagen die gelesenen Quellen nicht. Wer selbst oder über eine FBG verkauft, ist an die AVZB nicht gebunden, kann sie aber als Vorlage nutzen. Nicht übertragbar sind die rein innerbehördlichen Regeln (Genehmigung durch die Zentrale, Stundung durch den Vorstand) [thueringenforst-2016-avzb-holz, §§ 2, 20, 22].
+
+**Unternehmerverträge:** Für Holzernte, Pflege und Pflanzung durch Unternehmer im Landeswald gelten die AGB-TH-Forst; andere Waldeigentümer dürfen sie ebenfalls verwenden. Sie enthalten u. a. Vertragsstrafen (0,3 % der Auftragssumme je Verzugstag, 200 € je beschädigtem Z-Baum, 250 € je Verlassen der Gasse, Deckel 5 % der Auftragssumme), eine Mängelanzeigefrist von einer Woche nach Abnahme und Abschläge bis 80 % [thueringenforst-2025-agb-forstbetriebsarbeiten, Ziff. 1, 8, 12, S. 1–4]. Kauft der Unternehmer das selbst geerntete Holz, gelten für den Kauf die AVZB [ebd., Ziff. 4.2, S. 1].
+
 ### Windenergie im Wald (Thüringen)
 
 - Das Bundesverfassungsgericht erklärte am 27.09.2022 § 10 Abs. 1 Satz 2 ThürWaldG (Verbot jeder Waldumwandlung für Windenergieanlagen, eingefügt am 21.12.2020) für nichtig. Der Bund habe Windenergie im Außenbereich abschließend im Baugesetzbuch geregelt; das Land habe keine Kompetenz für ein Pauschalverbot [bverfg-2022-1-bvr-2661-21, Tenor, Leitsätze].
@@ -60,10 +82,12 @@ Mindestgröße 500 ha; Eigenvermarktung von 3,5 fm/ha (fichtendominiert) bzw. 2,
 
 - Option „Mitglied einer FBG“: niedrigere Vermarktungskosten, Zugang zu Förderung; Thüringer Zuschuss je fm an den Zusammenschluss.
 - Option „Zertifizierung“: Voraussetzung für die KWM-Prämie.
+- Holzverkauf nach AVZB-Muster: Zahlungseingang 30 Tage nach Rechnung; Risiko von Verlust am Polter geht mit der Übergabe auf den Käufer über; Lagergeld bei verspäteter Abfuhr 0,1 %/Tag bis 5 % (ids `avzb-*` in `wissen/zahlen/thueringenforst-downloads.json`).
 - Option „Windenergie“: nur auf Flächen in Vorranggebieten, mit Genehmigung; Pachtspanne und Flächenbedarf siehe `windenergie-im-wald.md`.
 
 ## Offene Fragen
 
+- Ob ThüringenForst bei Verkäufen für Privatwald die AVZB vereinbart, ist nicht belegt (AVZB gelesen 19.12.2026).
 - Betreuungsentgelte von ThüringenForst für Privatwald (Gebührenordnung, Stundensätze) und die heutige Organisation der Holzvermarktung in Thüringen wurden nicht belegt.
 - Kosten einer PEFC- oder FSC-Teilnahme für Kleinbesitzer sowie FSC- und Naturland-Flächen in Thüringen nicht belegt.
 - Thüringer Pachtverträge für Windenergieanlagen im Privat- und Körperschaftswald und der Stand der Regionalpläne (siehe `windenergie-im-wald.md`; die Neufassung von § 10 ThürWaldG vom Februar 2024 ist dort beschrieben).

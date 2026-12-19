@@ -4,7 +4,7 @@ thema: verfahren
 status: belegt
 stand: 2026-12-18
 geltung: Deutschland (Leistungswerte Bayern 2012–2015; Saatversuch Bayern 1997–2003; Fördersätze Thüringen 2025)
-quellen: [baysf-2012-pflanzwerkzeuge, feist-2015-zeitstudien-pflanzung-pflege, ammer-elkateb-2008-buchensaat, tmuenf-2025-frl-forst, lwf-2020-rechengrundlagen-baumarten, pefc-2020-d-1002-1-standards]
+quellen: [baysf-2012-pflanzwerkzeuge, feist-2015-zeitstudien-pflanzung-pflege, ammer-elkateb-2008-buchensaat, tmuenf-2025-frl-forst, lwf-2020-rechengrundlagen-baumarten, pefc-2020-d-1002-1-standards, thueringenforst-2026-herkunftsempfehlungen]
 ---
 
 # Pflanzung und Saat
@@ -26,6 +26,8 @@ Wo keine Naturverjüngung kommt oder andere Baumarten eingebracht werden sollen,
 **Befahrung und Bodenvorbereitung.** PEFC erlaubt flächiges Befahren ausnahmsweise für Bodenbearbeitung, Mulchen, Pflanzung und Saat [pefc-2020-d-1002-1-standards, Ziff. 2.5 S. 8–9]. Thüringen fördert Kulturvorbereitung (Handräumung, maschinell, Bodenverwundung) mit 530 €/ha, streifenweises Mulchen mit 1.300 €/ha [tmuenf-2025-frl-forst, Anlage 1 S. 30].
 
 **Jahreszeit.** Die gelesenen Quellen nennen keine Pflanzzeiten; das bleibt offen.
+
+**Herkunft (Nachtrag 19.12.2026).** In Thüringen werden Pflanzungen und Saaten nur gefördert, wenn das Vermehrungsgut den Herkunftsempfehlungen von ThüringenForst entspricht; im PEFC-zertifizierten Wald sind sie ebenfalls einzuhalten. Der Preis allein soll nicht über den Lieferanten entscheiden; fehlt passendes Material, ist zuerst die Pflanzung zu verschieben [thueringenforst-2026-herkunftsempfehlungen, S. 7–8]. Einzelheiten in `wissen/waldbau/herkunftswahl-vermehrungsgut-thueringen.md`.
 
 ## Zahlen
 

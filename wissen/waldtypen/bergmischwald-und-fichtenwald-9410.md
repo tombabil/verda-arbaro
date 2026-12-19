@@ -4,7 +4,7 @@ thema: waldtypen
 status: belegt
 stand: 2026-12-19
 geltung: Thüringen, Hoch- und Kammlagen von Thüringer Wald und Schiefergebirge
-quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, arenhoevel-2017-fichte-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, bmu-2020-ffh-bericht-2019-lrt, dwd-2024-klimamittel-1991-2020, huth-2020-wiederbewaldung-kyrill, ffk-gotha-2024-bwi4-thueringen, lwf-2014-kartieranleitung-auerhuhn, thueringenforst-2017-raufusshuhnbericht-mi, pefc-thueringen-2025-waldbericht, bushart-suck-2008-pnv-thueringen]
+quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, arenhoevel-2017-fichte-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, bmu-2020-ffh-bericht-2019-lrt, dwd-2024-klimamittel-1991-2020, huth-2020-wiederbewaldung-kyrill, ffk-gotha-2024-bwi4-thueringen, lwf-2014-kartieranleitung-auerhuhn, thueringenforst-2017-raufusshuhnbericht-mi, pefc-thueringen-2025-waldbericht, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen]
 ---
 
 # Bergmischwald und montane Fichtenwälder der Kammlagen
@@ -36,7 +36,7 @@ In den höchsten Lagen von Thüringer Wald und Thüringer Schiefergebirge – ob
 
 Mai–September: eigene Summe der DWD-Monatsmittel (bei der Prüfung 2026-12-18 korrigiert; vorher standen versehentlich die Summen April–August).
 
-**Künftiges Klima.** Für die Periode 2041–2070 ordnet ThüringenForst selbst das Hohe Schiefergebirge nur noch dem Klimabereich „mäßig warm – frisch“ (34) zu und nennt dort als natürliche Waldgesellschaft auf mittleren Silikatstandorten einen Beerstrauch-Fichten-Tannenwald oder Kiefern-Tannenwald, auf ärmeren einen Hainsimsen-(Eichen-)Buchenwald, in Quellmulden einen Hainmieren-Schwarzerlen-Bachwald [thueringenforst-2015-baumartenempfehlung-tabellenwerk, S. 110–111]. Für den Mittleren Thüringer Wald gilt Klimabereich 25 „mäßig kühl – sehr frisch“ mit Beerstrauch-Fichten-Tannenwald [ebd., S. 104]. Auf den mittleren Silikatstandorten (MG2) nennt die Tabelle dort Buche, Fichte und Weißtanne als Hauptbaumarten [ebd., S. 104].
+**Künftiges Klima.** Für die Periode 2041–2070 ordnet ThüringenForst selbst das Hohe Schiefergebirge nur noch dem Klimabereich „mäßig warm – frisch“ (34) zu und nennt dort als natürliche Waldgesellschaft auf mittleren Silikatstandorten einen Beerstrauch-Fichten-Tannenwald oder Kiefern-Tannenwald, auf ärmeren einen Hainsimsen-(Eichen-)Buchenwald, in Quellmulden einen Hainmieren-Schwarzerlen-Bachwald [thueringenforst-2015-baumartenempfehlung-tabellenwerk, S. 110–111]. Für den Mittleren Thüringer Wald führt die Tabelle die Klimabereiche 25, 33 und 34 [ebd., S. 104–106]. Bereich 25 „mäßig kühl – sehr frisch“ bleibt nach der Karte 2041–2070 nur ein schmaler Streifen auf dem Kamm, der größte Teil wird 34 [ebd., Anhang A]. Präzisiert 2026-12-19; vorher hieß es, für den Mittleren Thüringer Wald gelte Bereich 25. In Bereich 25 nennt die Tabelle auf den mittleren Silikatstandorten (MG2) Buche, Fichte und Weißtanne als Hauptbaumarten, mit Beerstrauch-Fichten-Tannenwald als Waldgesellschaft [ebd., S. 104]; in Bereich 34 kommt auf MG2 die Douglasie hinzu [ebd., S. 105]. Schlüssel und Regeln: `../waldbau/baumartenwahl-tabellenwerk-thueringen.md`.
 
 **PNV nach der Thüringer PNV-Karte (Bushart & Suck 2008, heutiges Klima).** Die Hochmontanstufe beginnt in Thüringer Wald und Schiefergebirge etwa oberhalb 750–800 m; in schattigen Nordhang-Schluchten reicht sie bis etwa 600 m hinab [bushart-suck-2008-pnv-thueringen, S. 13, 47]. Zugehörige Kartiereinheiten:
 
@@ -81,6 +81,8 @@ Pflanzensoziologische Einheiten: Bazzanio-Piceetum (Peitschenmoos-Fichtenwald, R
 | Block-Fichtenwald: Eberesche/Birke | über 10 % der Kronenschirmfläche | Thüringen | [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 9410, S. 1] |
 
 ## Erhaltungszustand
+
+Thüringer Bewertungsschema (Nachtrag 19.12.2026): Die Forstverwaltung bewertet einzelne Flächen nach einem eigenen Schema von 2004 [tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, S. 2]. Für 9410: Raumstruktur A mit mehr als drei Entwicklungsphasen einschließlich mittlerem oder starkem Baumholz, B zwei Phasen; Biotop- und Altbäume A > 6, B > 3, C < 1 je ha; starkes Totholz A > 3, B > 1, C < 1; Wege C über 25 lfm/ha [ebd., Matrix S. 5 von 5]. Übersicht: `ffh-wald-lrt-bewertung-thueringen.md`.
 
 9410 in der kontinentalen Region: unzureichend, stabil (Bericht 2019) [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder]. Bericht 2025: in der gelesenen Quelle nicht enthalten.
 

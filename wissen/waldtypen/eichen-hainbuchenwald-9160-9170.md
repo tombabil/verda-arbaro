@@ -4,7 +4,7 @@ thema: waldtypen
 status: belegt
 stand: 2026-12-19
 geltung: Thüringen (Arten und Regeln); Bewertungsschwellen Sachsen; Erhaltungszustand kontinentale Region Deutschlands
-quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, thueringenforst-2015-baumartenempfehlung-tabellenwerk, mueller-kroehling-2014-eichenwaelder-ffh, thueringenforst-2024-waldschutzinfo-eichenprachtkaefer, ffk-gotha-2024-bwi4-thueringen, pefc-thueringen-2025-waldbericht, dwd-2024-klimamittel-1991-2020, lwf-2010-kartieranleitung-mittelspecht, lwf-lfu-2014-kartieranleitung-bechsteinfledermaus, bushart-suck-2008-pnv-thueringen]
+quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, thueringenforst-2015-baumartenempfehlung-tabellenwerk, mueller-kroehling-2014-eichenwaelder-ffh, thueringenforst-2024-waldschutzinfo-eichenprachtkaefer, ffk-gotha-2024-bwi4-thueringen, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, dwd-2024-klimamittel-1991-2020, lwf-2010-kartieranleitung-mittelspecht, lwf-lfu-2014-kartieranleitung-bechsteinfledermaus, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, tmlnu-2009-positivliste-natura2000-wald]
 ---
 
 # Eichen-Hainbuchenwälder (LRT 9160 und 9170)
@@ -70,13 +70,15 @@ Abweichung von der bisherigen Darstellung: Die Angabe des LRT-Steckbriefs, 9170 
 
 ## Erhaltungszustand
 
+Thüringer Bewertungsschema (Nachtrag 19.12.2026): Die Forstverwaltung bewertet einzelne Flächen nach einem eigenen Schema von 2004 [tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, S. 2]. Für 9160/9170 (gemeinsam mit 91F0): Biotop- und Altbäume A > 6, B > 3, C < 1 je ha; starkes Totholz A > 3, B > 1, C < 1; Raumstruktur alternativ über Mehrschichtigkeit (A ganze Fläche, B über 75 % zwei- oder mehrschichtige Baumholzbestände); Wege C über 35 lfm/ha; trockene 9170-Ausbildungen als geschützte Biotope wie 9180 bewertet [ebd., Matrix S. 2 von 5]. Die Positivliste von 2009 verlangte, in 9160/9170 den Eichenanteil im Ober- und Zwischenstand bei Durchforstung und Verjüngung zu erhalten [tmlnu-2009-positivliste-natura2000-wald, S. 9]. Übersicht: `ffh-wald-lrt-bewertung-thueringen.md`.
+
 Kontinentale Region: 9160 und 9170 unzureichend (U1), Trend sich verschlechternd, sowohl 2019 als auch 2025 [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder; hlnug-2025-lrt-vergleich-he-de, Tabelle]. Bei 9170 sind 2025 Fläche und Zukunftsaussichten als unzureichend bewertet [hlnug-2025-lrt-vergleich-he-de, Tabelle]. In der atlantischen Region ist 9170 schlecht [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder]. Thüringer Landeswerte nicht gefunden.
 
 ## Gefährdungen
 
 - **Eichensterben:** Trockenschäden auf 46 % der Eichenfläche Thüringens; der Zweipunktige Eichenprachtkäfer (*Agrilus biguttatus*) befällt vorgeschwächte Eichen [thueringenforst-2024-waldschutzinfo-eichenprachtkaefer, S. 1–3]. Siehe `../klima-schaeden/laubbaum-krankheiten.md`.
 - **Verdrängung durch Schattbaumarten:** Ohne Eingriffe entwickeln sich Eichenwälder mittelfristig zu Buchen- oder Edellaubholzwäldern; auf reichen Standorten (9160, 9170) nutzen Buchen, Hainbuchen oder Edellaubbäume (genannt werden u. a. Winterlinde und Esche) schon mäßige Auflichtungen, um sich vor der Eiche zu verjüngen [mueller-kroehling-2014-eichenwaelder-ffh, S. 66–67].
-- **Wildverbiss:** Eiche wird in der Thüringer Verjüngung zu gut einem Viertel verbissen [pefc-thueringen-2025-waldbericht, S. 80, Tab. 14].
+- **Wildverbiss:** Eiche wird in der Thüringer Verjüngung zu gut einem Viertel verbissen [pefc-thueringen-2025-waldbericht, S. 80, Tab. 14]. Die Thüringer Verbissinventur, ein anderes Verfahren, ergab für die Eiche 31,5 % (2007), 44,4 % (2010) und 41,4 % (2013) Leittriebverbiss [pefc-thueringen-2015-waldbericht, S. 115, Tab. 4.38]; die Werte sind mit der BWI-Zahl nicht direkt vergleichbar. Der Bericht 2015 begründet die ungünstigen Zukunftsaussichten von 9160 und 9170 damit, dass sich die Eiche auf diesen meist aus Buchenwald hervorgegangenen Standorten ohne waldbauliche Eingriffe kaum wieder etabliert [pefc-thueringen-2015-waldbericht, S. 98].
 
 ## Bewirtschaftung
 

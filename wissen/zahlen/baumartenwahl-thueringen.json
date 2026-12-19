@@ -1,0 +1,2163 @@
+[
+ {
+  "id": "baw-kb24-vegetationszeit",
+  "groesse": "Länge der forstlichen Vegetationszeit (Tage mit Tagesmittel über 10 °C), Klassengrenzen Klimabereich 24 (mäßig kühl – frisch)",
+  "spanne": [
+   110,
+   140
+  ],
+  "einheit": "Tage/Jahr",
+  "geltung": "Thüringen, forstliche Klimagliederung ThüringenForst",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 8 (Definition), S. 10, Abb. 1",
+  "status": "belegt",
+  "anmerkung": "erste Ziffer des Klimabereichs = Vegetationszeitstufe: 1 winterkalt (unter 110), 2 mäßig kühl (110–140), 3 mäßig warm (140–165), 4 sommerwarm (165–190), 5 submediterran (über 190)"
+ },
+ {
+  "id": "baw-kb24-wasserbilanz",
+  "groesse": "Klimatische Wasserbilanz (Niederschlag minus Verdunstung) in der Vegetationszeit, Klassengrenzen Klimabereich 24 (mäßig kühl – frisch)",
+  "spanne": [
+   0,
+   12.5
+  ],
+  "einheit": "mm je Vegetationszeitmonat",
+  "geltung": "Thüringen, forstliche Klimagliederung ThüringenForst",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 8 (Definition), S. 10, Abb. 1",
+  "status": "belegt",
+  "anmerkung": "zweite Ziffer = Wasserbilanzstufe: 1 extrem sommertrocken (unter −25), 2 stark sommertrocken, 3 sommertrocken, 4 frisch, 5 sehr frisch, 6 sommerfeucht (über 25); Szenario WETTREG SRES-A1B"
+ },
+ {
+  "id": "baw-kb25-vegetationszeit",
+  "groesse": "Länge der forstlichen Vegetationszeit (Tage mit Tagesmittel über 10 °C), Klassengrenzen Klimabereich 25 (mäßig kühl – sehr frisch)",
+  "spanne": [
+   110,
+   140
+  ],
+  "einheit": "Tage/Jahr",
+  "geltung": "Thüringen, forstliche Klimagliederung ThüringenForst",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 8 (Definition), S. 10, Abb. 1",
+  "status": "belegt",
+  "anmerkung": "erste Ziffer des Klimabereichs = Vegetationszeitstufe: 1 winterkalt (unter 110), 2 mäßig kühl (110–140), 3 mäßig warm (140–165), 4 sommerwarm (165–190), 5 submediterran (über 190)"
+ },
+ {
+  "id": "baw-kb25-wasserbilanz",
+  "groesse": "Klimatische Wasserbilanz (Niederschlag minus Verdunstung) in der Vegetationszeit, Klassengrenzen Klimabereich 25 (mäßig kühl – sehr frisch)",
+  "spanne": [
+   12.5,
+   25
+  ],
+  "einheit": "mm je Vegetationszeitmonat",
+  "geltung": "Thüringen, forstliche Klimagliederung ThüringenForst",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 8 (Definition), S. 10, Abb. 1",
+  "status": "belegt",
+  "anmerkung": "zweite Ziffer = Wasserbilanzstufe: 1 extrem sommertrocken (unter −25), 2 stark sommertrocken, 3 sommertrocken, 4 frisch, 5 sehr frisch, 6 sommerfeucht (über 25); Szenario WETTREG SRES-A1B"
+ },
+ {
+  "id": "baw-kb26-vegetationszeit",
+  "groesse": "Länge der forstlichen Vegetationszeit (Tage mit Tagesmittel über 10 °C), Klassengrenzen Klimabereich 26 (mäßig kühl – sommerfeucht)",
+  "spanne": [
+   110,
+   140
+  ],
+  "einheit": "Tage/Jahr",
+  "geltung": "Thüringen, forstliche Klimagliederung ThüringenForst",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 8 (Definition), S. 10, Abb. 1",
+  "status": "belegt",
+  "anmerkung": "erste Ziffer des Klimabereichs = Vegetationszeitstufe: 1 winterkalt (unter 110), 2 mäßig kühl (110–140), 3 mäßig warm (140–165), 4 sommerwarm (165–190), 5 submediterran (über 190)"
+ },
+ {
+  "id": "baw-kb26-wasserbilanz-untergrenze",
+  "groesse": "Untergrenze klimatische Wasserbilanz in der Vegetationszeit, Klimabereich 26 (mäßig kühl – sommerfeucht)",
+  "wert": 25,
+  "einheit": "mm je Vegetationszeitmonat",
+  "geltung": "Thüringen, forstliche Klimagliederung ThüringenForst",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 10, Abb. 1",
+  "status": "belegt",
+  "anmerkung": "nach oben offen; Bereich 26 kommt nach der Karte 1971–2000 vor, 2041–2070 nicht mehr"
+ },
+ {
+  "id": "baw-kb32-vegetationszeit",
+  "groesse": "Länge der forstlichen Vegetationszeit (Tage mit Tagesmittel über 10 °C), Klassengrenzen Klimabereich 32 (mäßig warm – stark sommertrocken)",
+  "spanne": [
+   140,
+   165
+  ],
+  "einheit": "Tage/Jahr",
+  "geltung": "Thüringen, forstliche Klimagliederung ThüringenForst",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 8 (Definition), S. 10, Abb. 1",
+  "status": "belegt",
+  "anmerkung": "erste Ziffer des Klimabereichs = Vegetationszeitstufe: 1 winterkalt (unter 110), 2 mäßig kühl (110–140), 3 mäßig warm (140–165), 4 sommerwarm (165–190), 5 submediterran (über 190)"
+ },
+ {
+  "id": "baw-kb32-wasserbilanz",
+  "groesse": "Klimatische Wasserbilanz (Niederschlag minus Verdunstung) in der Vegetationszeit, Klassengrenzen Klimabereich 32 (mäßig warm – stark sommertrocken)",
+  "spanne": [
+   -25,
+   -12.5
+  ],
+  "einheit": "mm je Vegetationszeitmonat",
+  "geltung": "Thüringen, forstliche Klimagliederung ThüringenForst",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 8 (Definition), S. 10, Abb. 1",
+  "status": "belegt",
+  "anmerkung": "zweite Ziffer = Wasserbilanzstufe: 1 extrem sommertrocken (unter −25), 2 stark sommertrocken, 3 sommertrocken, 4 frisch, 5 sehr frisch, 6 sommerfeucht (über 25); Szenario WETTREG SRES-A1B"
+ },
+ {
+  "id": "baw-kb33-vegetationszeit",
+  "groesse": "Länge der forstlichen Vegetationszeit (Tage mit Tagesmittel über 10 °C), Klassengrenzen Klimabereich 33 (mäßig warm – sommertrocken)",
+  "spanne": [
+   140,
+   165
+  ],
+  "einheit": "Tage/Jahr",
+  "geltung": "Thüringen, forstliche Klimagliederung ThüringenForst",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 8 (Definition), S. 10, Abb. 1",
+  "status": "belegt",
+  "anmerkung": "erste Ziffer des Klimabereichs = Vegetationszeitstufe: 1 winterkalt (unter 110), 2 mäßig kühl (110–140), 3 mäßig warm (140–165), 4 sommerwarm (165–190), 5 submediterran (über 190)"
+ },
+ {
+  "id": "baw-kb33-wasserbilanz",
+  "groesse": "Klimatische Wasserbilanz (Niederschlag minus Verdunstung) in der Vegetationszeit, Klassengrenzen Klimabereich 33 (mäßig warm – sommertrocken)",
+  "spanne": [
+   -12.5,
+   0
+  ],
+  "einheit": "mm je Vegetationszeitmonat",
+  "geltung": "Thüringen, forstliche Klimagliederung ThüringenForst",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 8 (Definition), S. 10, Abb. 1",
+  "status": "belegt",
+  "anmerkung": "zweite Ziffer = Wasserbilanzstufe: 1 extrem sommertrocken (unter −25), 2 stark sommertrocken, 3 sommertrocken, 4 frisch, 5 sehr frisch, 6 sommerfeucht (über 25); Szenario WETTREG SRES-A1B"
+ },
+ {
+  "id": "baw-kb34-vegetationszeit",
+  "groesse": "Länge der forstlichen Vegetationszeit (Tage mit Tagesmittel über 10 °C), Klassengrenzen Klimabereich 34 (mäßig warm – frisch)",
+  "spanne": [
+   140,
+   165
+  ],
+  "einheit": "Tage/Jahr",
+  "geltung": "Thüringen, forstliche Klimagliederung ThüringenForst",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 8 (Definition), S. 10, Abb. 1",
+  "status": "belegt",
+  "anmerkung": "erste Ziffer des Klimabereichs = Vegetationszeitstufe: 1 winterkalt (unter 110), 2 mäßig kühl (110–140), 3 mäßig warm (140–165), 4 sommerwarm (165–190), 5 submediterran (über 190)"
+ },
+ {
+  "id": "baw-kb34-wasserbilanz",
+  "groesse": "Klimatische Wasserbilanz (Niederschlag minus Verdunstung) in der Vegetationszeit, Klassengrenzen Klimabereich 34 (mäßig warm – frisch)",
+  "spanne": [
+   0,
+   12.5
+  ],
+  "einheit": "mm je Vegetationszeitmonat",
+  "geltung": "Thüringen, forstliche Klimagliederung ThüringenForst",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 8 (Definition), S. 10, Abb. 1",
+  "status": "belegt",
+  "anmerkung": "zweite Ziffer = Wasserbilanzstufe: 1 extrem sommertrocken (unter −25), 2 stark sommertrocken, 3 sommertrocken, 4 frisch, 5 sehr frisch, 6 sommerfeucht (über 25); Szenario WETTREG SRES-A1B"
+ },
+ {
+  "id": "baw-kb35-vegetationszeit",
+  "groesse": "Länge der forstlichen Vegetationszeit (Tage mit Tagesmittel über 10 °C), Klassengrenzen Klimabereich 35 (mäßig warm – sehr frisch)",
+  "spanne": [
+   140,
+   165
+  ],
+  "einheit": "Tage/Jahr",
+  "geltung": "Thüringen, forstliche Klimagliederung ThüringenForst",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 8 (Definition), S. 10, Abb. 1",
+  "status": "belegt",
+  "anmerkung": "erste Ziffer des Klimabereichs = Vegetationszeitstufe: 1 winterkalt (unter 110), 2 mäßig kühl (110–140), 3 mäßig warm (140–165), 4 sommerwarm (165–190), 5 submediterran (über 190)"
+ },
+ {
+  "id": "baw-kb35-wasserbilanz",
+  "groesse": "Klimatische Wasserbilanz (Niederschlag minus Verdunstung) in der Vegetationszeit, Klassengrenzen Klimabereich 35 (mäßig warm – sehr frisch)",
+  "spanne": [
+   12.5,
+   25
+  ],
+  "einheit": "mm je Vegetationszeitmonat",
+  "geltung": "Thüringen, forstliche Klimagliederung ThüringenForst",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 8 (Definition), S. 10, Abb. 1",
+  "status": "belegt",
+  "anmerkung": "zweite Ziffer = Wasserbilanzstufe: 1 extrem sommertrocken (unter −25), 2 stark sommertrocken, 3 sommertrocken, 4 frisch, 5 sehr frisch, 6 sommerfeucht (über 25); Szenario WETTREG SRES-A1B"
+ },
+ {
+  "id": "baw-kb42-vegetationszeit",
+  "groesse": "Länge der forstlichen Vegetationszeit (Tage mit Tagesmittel über 10 °C), Klassengrenzen Klimabereich 42 (sommerwarm – stark sommertrocken)",
+  "spanne": [
+   165,
+   190
+  ],
+  "einheit": "Tage/Jahr",
+  "geltung": "Thüringen, forstliche Klimagliederung ThüringenForst",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 8 (Definition), S. 10, Abb. 1",
+  "status": "belegt",
+  "anmerkung": "erste Ziffer des Klimabereichs = Vegetationszeitstufe: 1 winterkalt (unter 110), 2 mäßig kühl (110–140), 3 mäßig warm (140–165), 4 sommerwarm (165–190), 5 submediterran (über 190)"
+ },
+ {
+  "id": "baw-kb42-wasserbilanz",
+  "groesse": "Klimatische Wasserbilanz (Niederschlag minus Verdunstung) in der Vegetationszeit, Klassengrenzen Klimabereich 42 (sommerwarm – stark sommertrocken)",
+  "spanne": [
+   -25,
+   -12.5
+  ],
+  "einheit": "mm je Vegetationszeitmonat",
+  "geltung": "Thüringen, forstliche Klimagliederung ThüringenForst",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 8 (Definition), S. 10, Abb. 1",
+  "status": "belegt",
+  "anmerkung": "zweite Ziffer = Wasserbilanzstufe: 1 extrem sommertrocken (unter −25), 2 stark sommertrocken, 3 sommertrocken, 4 frisch, 5 sehr frisch, 6 sommerfeucht (über 25); Szenario WETTREG SRES-A1B"
+ },
+ {
+  "id": "baw-kb43-vegetationszeit",
+  "groesse": "Länge der forstlichen Vegetationszeit (Tage mit Tagesmittel über 10 °C), Klassengrenzen Klimabereich 43 (sommerwarm – sommertrocken)",
+  "spanne": [
+   165,
+   190
+  ],
+  "einheit": "Tage/Jahr",
+  "geltung": "Thüringen, forstliche Klimagliederung ThüringenForst",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 8 (Definition), S. 10, Abb. 1",
+  "status": "belegt",
+  "anmerkung": "erste Ziffer des Klimabereichs = Vegetationszeitstufe: 1 winterkalt (unter 110), 2 mäßig kühl (110–140), 3 mäßig warm (140–165), 4 sommerwarm (165–190), 5 submediterran (über 190)"
+ },
+ {
+  "id": "baw-kb43-wasserbilanz",
+  "groesse": "Klimatische Wasserbilanz (Niederschlag minus Verdunstung) in der Vegetationszeit, Klassengrenzen Klimabereich 43 (sommerwarm – sommertrocken)",
+  "spanne": [
+   -12.5,
+   0
+  ],
+  "einheit": "mm je Vegetationszeitmonat",
+  "geltung": "Thüringen, forstliche Klimagliederung ThüringenForst",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 8 (Definition), S. 10, Abb. 1",
+  "status": "belegt",
+  "anmerkung": "zweite Ziffer = Wasserbilanzstufe: 1 extrem sommertrocken (unter −25), 2 stark sommertrocken, 3 sommertrocken, 4 frisch, 5 sehr frisch, 6 sommerfeucht (über 25); Szenario WETTREG SRES-A1B"
+ },
+ {
+  "id": "baw-kb25-temp-jahr-2041-2070",
+  "groesse": "Jahresmitteltemperatur im Klimabereich 25 (mäßig kühl – sehr frisch), Periode 2041–2070",
+  "spanne": [
+   5.5,
+   6.8
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 25 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb25-temp-apr-sep-2041-2070",
+  "groesse": "Mitteltemperatur April–September im Klimabereich 25 (mäßig kühl – sehr frisch), Periode 2041–2070",
+  "spanne": [
+   10.8,
+   12.1
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 25 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb25-temp-okt-mrz-2041-2070",
+  "groesse": "Mitteltemperatur Oktober–März im Klimabereich 25 (mäßig kühl – sehr frisch), Periode 2041–2070",
+  "spanne": [
+   0.2,
+   1.4
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 25 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb25-nied-jahr-2041-2070",
+  "groesse": "Jahresniederschlag im Klimabereich 25 (mäßig kühl – sehr frisch), Periode 2041–2070",
+  "spanne": [
+   1050,
+   1300
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 25 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb25-nied-apr-sep-2041-2070",
+  "groesse": "Niederschlag April–September im Klimabereich 25 (mäßig kühl – sehr frisch), Periode 2041–2070",
+  "spanne": [
+   475,
+   550
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 25 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb25-nied-okt-mrz-2041-2070",
+  "groesse": "Niederschlag Oktober–März im Klimabereich 25 (mäßig kühl – sehr frisch), Periode 2041–2070",
+  "spanne": [
+   600,
+   750
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 25 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb32-temp-jahr-2041-2070",
+  "groesse": "Jahresmitteltemperatur im Klimabereich 32 (mäßig warm – stark sommertrocken), Periode 2041–2070",
+  "spanne": [
+   7.2,
+   10.2
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 32 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb32-temp-apr-sep-2041-2070",
+  "groesse": "Mitteltemperatur April–September im Klimabereich 32 (mäßig warm – stark sommertrocken), Periode 2041–2070",
+  "spanne": [
+   12.6,
+   15.8
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 32 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb32-temp-okt-mrz-2041-2070",
+  "groesse": "Mitteltemperatur Oktober–März im Klimabereich 32 (mäßig warm – stark sommertrocken), Periode 2041–2070",
+  "spanne": [
+   1.7,
+   4.6
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 32 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb32-nied-jahr-2041-2070",
+  "groesse": "Jahresniederschlag im Klimabereich 32 (mäßig warm – stark sommertrocken), Periode 2041–2070",
+  "spanne": [
+   450,
+   850
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 32 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb32-nied-apr-sep-2041-2070",
+  "groesse": "Niederschlag April–September im Klimabereich 32 (mäßig warm – stark sommertrocken), Periode 2041–2070",
+  "spanne": [
+   250,
+   400
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 32 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb32-nied-okt-mrz-2041-2070",
+  "groesse": "Niederschlag Oktober–März im Klimabereich 32 (mäßig warm – stark sommertrocken), Periode 2041–2070",
+  "spanne": [
+   200,
+   450
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 32 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb33-temp-jahr-2041-2070",
+  "groesse": "Jahresmitteltemperatur im Klimabereich 33 (mäßig warm – sommertrocken), Periode 2041–2070",
+  "spanne": [
+   6.6,
+   10.1
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 33 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb33-temp-apr-sep-2041-2070",
+  "groesse": "Mitteltemperatur April–September im Klimabereich 33 (mäßig warm – sommertrocken), Periode 2041–2070",
+  "spanne": [
+   12.0,
+   15.7
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 33 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb33-temp-okt-mrz-2041-2070",
+  "groesse": "Mitteltemperatur Oktober–März im Klimabereich 33 (mäßig warm – sommertrocken), Periode 2041–2070",
+  "spanne": [
+   1.2,
+   4.5
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 33 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb33-nied-jahr-2041-2070",
+  "groesse": "Jahresniederschlag im Klimabereich 33 (mäßig warm – sommertrocken), Periode 2041–2070",
+  "spanne": [
+   550,
+   1050
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 33 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb33-nied-apr-sep-2041-2070",
+  "groesse": "Niederschlag April–September im Klimabereich 33 (mäßig warm – sommertrocken), Periode 2041–2070",
+  "spanne": [
+   300,
+   450
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 33 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb33-nied-okt-mrz-2041-2070",
+  "groesse": "Niederschlag Oktober–März im Klimabereich 33 (mäßig warm – sommertrocken), Periode 2041–2070",
+  "spanne": [
+   250,
+   575
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 33 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb34-temp-jahr-2041-2070",
+  "groesse": "Jahresmitteltemperatur im Klimabereich 34 (mäßig warm – frisch), Periode 2041–2070",
+  "spanne": [
+   6.2,
+   9.4
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 34 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb34-temp-apr-sep-2041-2070",
+  "groesse": "Mitteltemperatur April–September im Klimabereich 34 (mäßig warm – frisch), Periode 2041–2070",
+  "spanne": [
+   11.5,
+   14.7
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 34 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb34-temp-okt-mrz-2041-2070",
+  "groesse": "Mitteltemperatur Oktober–März im Klimabereich 34 (mäßig warm – frisch), Periode 2041–2070",
+  "spanne": [
+   0.8,
+   4.1
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 34 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb34-nied-jahr-2041-2070",
+  "groesse": "Jahresniederschlag im Klimabereich 34 (mäßig warm – frisch), Periode 2041–2070",
+  "spanne": [
+   700,
+   1150
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 34 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb34-nied-apr-sep-2041-2070",
+  "groesse": "Niederschlag April–September im Klimabereich 34 (mäßig warm – frisch), Periode 2041–2070",
+  "spanne": [
+   350,
+   500
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 34 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb34-nied-okt-mrz-2041-2070",
+  "groesse": "Niederschlag Oktober–März im Klimabereich 34 (mäßig warm – frisch), Periode 2041–2070",
+  "spanne": [
+   350,
+   650
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 34 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb35-temp-jahr-2041-2070",
+  "groesse": "Jahresmitteltemperatur im Klimabereich 35 (mäßig warm – sehr frisch), Periode 2041–2070",
+  "spanne": [
+   6.4,
+   7.6
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 35 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb35-temp-apr-sep-2041-2070",
+  "groesse": "Mitteltemperatur April–September im Klimabereich 35 (mäßig warm – sehr frisch), Periode 2041–2070",
+  "spanne": [
+   11.7,
+   13.0
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 35 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb35-temp-okt-mrz-2041-2070",
+  "groesse": "Mitteltemperatur Oktober–März im Klimabereich 35 (mäßig warm – sehr frisch), Periode 2041–2070",
+  "spanne": [
+   1.0,
+   2.1
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 35 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb35-nied-jahr-2041-2070",
+  "groesse": "Jahresniederschlag im Klimabereich 35 (mäßig warm – sehr frisch), Periode 2041–2070",
+  "spanne": [
+   1050,
+   1225
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 35 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb35-nied-apr-sep-2041-2070",
+  "groesse": "Niederschlag April–September im Klimabereich 35 (mäßig warm – sehr frisch), Periode 2041–2070",
+  "spanne": [
+   450,
+   525
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 35 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb35-nied-okt-mrz-2041-2070",
+  "groesse": "Niederschlag Oktober–März im Klimabereich 35 (mäßig warm – sehr frisch), Periode 2041–2070",
+  "spanne": [
+   575,
+   700
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 35 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb42-temp-jahr-2041-2070",
+  "groesse": "Jahresmitteltemperatur im Klimabereich 42 (sommerwarm – stark sommertrocken), Periode 2041–2070",
+  "spanne": [
+   8.0,
+   10.7
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 42 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb42-temp-apr-sep-2041-2070",
+  "groesse": "Mitteltemperatur April–September im Klimabereich 42 (sommerwarm – stark sommertrocken), Periode 2041–2070",
+  "spanne": [
+   13.5,
+   16.3
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 42 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb42-temp-okt-mrz-2041-2070",
+  "groesse": "Mitteltemperatur Oktober–März im Klimabereich 42 (sommerwarm – stark sommertrocken), Periode 2041–2070",
+  "spanne": [
+   2.5,
+   5.2
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 42 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb42-nied-jahr-2041-2070",
+  "groesse": "Jahresniederschlag im Klimabereich 42 (sommerwarm – stark sommertrocken), Periode 2041–2070",
+  "spanne": [
+   425,
+   875
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 42 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb42-nied-apr-sep-2041-2070",
+  "groesse": "Niederschlag April–September im Klimabereich 42 (sommerwarm – stark sommertrocken), Periode 2041–2070",
+  "spanne": [
+   250,
+   400
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 42 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb42-nied-okt-mrz-2041-2070",
+  "groesse": "Niederschlag Oktober–März im Klimabereich 42 (sommerwarm – stark sommertrocken), Periode 2041–2070",
+  "spanne": [
+   200,
+   450
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 42 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb43-temp-jahr-2041-2070",
+  "groesse": "Jahresmitteltemperatur im Klimabereich 43 (sommerwarm – sommertrocken), Periode 2041–2070",
+  "spanne": [
+   7.9,
+   10.4
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 43 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb43-temp-apr-sep-2041-2070",
+  "groesse": "Mitteltemperatur April–September im Klimabereich 43 (sommerwarm – sommertrocken), Periode 2041–2070",
+  "spanne": [
+   13.1,
+   15.8
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 43 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb43-temp-okt-mrz-2041-2070",
+  "groesse": "Mitteltemperatur Oktober–März im Klimabereich 43 (sommerwarm – sommertrocken), Periode 2041–2070",
+  "spanne": [
+   2.5,
+   4.8
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 43 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb43-nied-jahr-2041-2070",
+  "groesse": "Jahresniederschlag im Klimabereich 43 (sommerwarm – sommertrocken), Periode 2041–2070",
+  "spanne": [
+   575,
+   1000
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 43 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb43-nied-apr-sep-2041-2070",
+  "groesse": "Niederschlag April–September im Klimabereich 43 (sommerwarm – sommertrocken), Periode 2041–2070",
+  "spanne": [
+   275,
+   450
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 43 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb43-nied-okt-mrz-2041-2070",
+  "groesse": "Niederschlag Oktober–März im Klimabereich 43 (sommerwarm – sommertrocken), Periode 2041–2070",
+  "spanne": [
+   300,
+   550
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen, Flächen des Klimabereichs 43 in der Periode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 13, Tab. II",
+  "status": "belegt",
+  "anmerkung": "Projektion WETTREG, Szenario SRES-A1B; bezugsjahr = Mitte der Periode 2041–2070"
+ },
+ {
+  "id": "baw-kb25-delta-vz",
+  "groesse": "Veränderung der Vegetationszeitlänge, Regionen des Klimabereichs 25 (mäßig kühl – sehr frisch, Zuordnung 2041–2070)",
+  "wert": 17,
+  "einheit": "Tage/Jahr",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa 15 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb25-delta-kwb",
+  "groesse": "Veränderung der klimatischen Wasserbilanz in der Vegetationszeit, Regionen des Klimabereichs 25 (mäßig kühl – sehr frisch, Zuordnung 2041–2070)",
+  "wert": -19,
+  "einheit": "mm je Vegetationszeitmonat",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B"
+ },
+ {
+  "id": "baw-kb25-delta-temp-jahr",
+  "groesse": "Veränderung der Jahresmitteltemperatur, Regionen des Klimabereichs 25 (mäßig kühl – sehr frisch, Zuordnung 2041–2070)",
+  "wert": 1.5,
+  "einheit": "K",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa 30 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb25-delta-temp-apr-sep",
+  "groesse": "Veränderung der Mitteltemperatur April–September, Regionen des Klimabereichs 25 (mäßig kühl – sehr frisch, Zuordnung 2041–2070)",
+  "wert": 1.2,
+  "einheit": "K",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B"
+ },
+ {
+  "id": "baw-kb25-delta-temp-okt-mrz",
+  "groesse": "Veränderung der Mitteltemperatur Oktober–März, Regionen des Klimabereichs 25 (mäßig kühl – sehr frisch, Zuordnung 2041–2070)",
+  "wert": 1.7,
+  "einheit": "K",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B"
+ },
+ {
+  "id": "baw-kb25-delta-nied-jahr",
+  "groesse": "Veränderung des Jahresniederschlags, Regionen des Klimabereichs 25 (mäßig kühl – sehr frisch, Zuordnung 2041–2070)",
+  "wert": -25,
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa −2 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb25-delta-nied-apr-sep",
+  "groesse": "Veränderung des Niederschlags April–September, Regionen des Klimabereichs 25 (mäßig kühl – sehr frisch, Zuordnung 2041–2070)",
+  "wert": -65,
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa −12 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb25-delta-nied-okt-mrz",
+  "groesse": "Veränderung des Niederschlags Oktober–März, Regionen des Klimabereichs 25 (mäßig kühl – sehr frisch, Zuordnung 2041–2070)",
+  "wert": 45,
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa 7 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb32-delta-vz",
+  "groesse": "Veränderung der Vegetationszeitlänge, Regionen des Klimabereichs 32 (mäßig warm – stark sommertrocken, Zuordnung 2041–2070)",
+  "wert": 11,
+  "einheit": "Tage/Jahr",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa 7 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb32-delta-kwb",
+  "groesse": "Veränderung der klimatischen Wasserbilanz in der Vegetationszeit, Regionen des Klimabereichs 32 (mäßig warm – stark sommertrocken, Zuordnung 2041–2070)",
+  "wert": -11,
+  "einheit": "mm je Vegetationszeitmonat",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B"
+ },
+ {
+  "id": "baw-kb32-delta-temp-jahr",
+  "groesse": "Veränderung der Jahresmitteltemperatur, Regionen des Klimabereichs 32 (mäßig warm – stark sommertrocken, Zuordnung 2041–2070)",
+  "wert": 1.4,
+  "einheit": "K",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa 19 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb32-delta-temp-apr-sep",
+  "groesse": "Veränderung der Mitteltemperatur April–September, Regionen des Klimabereichs 32 (mäßig warm – stark sommertrocken, Zuordnung 2041–2070)",
+  "wert": 1.2,
+  "einheit": "K",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B"
+ },
+ {
+  "id": "baw-kb32-delta-temp-okt-mrz",
+  "groesse": "Veränderung der Mitteltemperatur Oktober–März, Regionen des Klimabereichs 32 (mäßig warm – stark sommertrocken, Zuordnung 2041–2070)",
+  "wert": 1.7,
+  "einheit": "K",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B"
+ },
+ {
+  "id": "baw-kb32-delta-nied-jahr",
+  "groesse": "Veränderung des Jahresniederschlags, Regionen des Klimabereichs 32 (mäßig warm – stark sommertrocken, Zuordnung 2041–2070)",
+  "wert": -30,
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa −4 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb32-delta-nied-apr-sep",
+  "groesse": "Veränderung des Niederschlags April–September, Regionen des Klimabereichs 32 (mäßig warm – stark sommertrocken, Zuordnung 2041–2070)",
+  "wert": -40,
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa −10 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb32-delta-nied-okt-mrz",
+  "groesse": "Veränderung des Niederschlags Oktober–März, Regionen des Klimabereichs 32 (mäßig warm – stark sommertrocken, Zuordnung 2041–2070)",
+  "wert": 10,
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa 3 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb33-delta-vz",
+  "groesse": "Veränderung der Vegetationszeitlänge, Regionen des Klimabereichs 33 (mäßig warm – sommertrocken, Zuordnung 2041–2070)",
+  "wert": 12,
+  "einheit": "Tage/Jahr",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa 8 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb33-delta-kwb",
+  "groesse": "Veränderung der klimatischen Wasserbilanz in der Vegetationszeit, Regionen des Klimabereichs 33 (mäßig warm – sommertrocken, Zuordnung 2041–2070)",
+  "wert": -13,
+  "einheit": "mm je Vegetationszeitmonat",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B"
+ },
+ {
+  "id": "baw-kb33-delta-temp-jahr",
+  "groesse": "Veränderung der Jahresmitteltemperatur, Regionen des Klimabereichs 33 (mäßig warm – sommertrocken, Zuordnung 2041–2070)",
+  "wert": 1.4,
+  "einheit": "K",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa 20 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb33-delta-temp-apr-sep",
+  "groesse": "Veränderung der Mitteltemperatur April–September, Regionen des Klimabereichs 33 (mäßig warm – sommertrocken, Zuordnung 2041–2070)",
+  "wert": 1.2,
+  "einheit": "K",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B"
+ },
+ {
+  "id": "baw-kb33-delta-temp-okt-mrz",
+  "groesse": "Veränderung der Mitteltemperatur Oktober–März, Regionen des Klimabereichs 33 (mäßig warm – sommertrocken, Zuordnung 2041–2070)",
+  "wert": 1.7,
+  "einheit": "K",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B"
+ },
+ {
+  "id": "baw-kb33-delta-nied-jahr",
+  "groesse": "Veränderung des Jahresniederschlags, Regionen des Klimabereichs 33 (mäßig warm – sommertrocken, Zuordnung 2041–2070)",
+  "wert": -20,
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa −3 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb33-delta-nied-apr-sep",
+  "groesse": "Veränderung des Niederschlags April–September, Regionen des Klimabereichs 33 (mäßig warm – sommertrocken, Zuordnung 2041–2070)",
+  "wert": -45,
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa −11 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb33-delta-nied-okt-mrz",
+  "groesse": "Veränderung des Niederschlags Oktober–März, Regionen des Klimabereichs 33 (mäßig warm – sommertrocken, Zuordnung 2041–2070)",
+  "wert": 25,
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa 6 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb34-delta-vz",
+  "groesse": "Veränderung der Vegetationszeitlänge, Regionen des Klimabereichs 34 (mäßig warm – frisch, Zuordnung 2041–2070)",
+  "wert": 15,
+  "einheit": "Tage/Jahr",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa 11 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb34-delta-kwb",
+  "groesse": "Veränderung der klimatischen Wasserbilanz in der Vegetationszeit, Regionen des Klimabereichs 34 (mäßig warm – frisch, Zuordnung 2041–2070)",
+  "wert": -16,
+  "einheit": "mm je Vegetationszeitmonat",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B"
+ },
+ {
+  "id": "baw-kb34-delta-temp-jahr",
+  "groesse": "Veränderung der Jahresmitteltemperatur, Regionen des Klimabereichs 34 (mäßig warm – frisch, Zuordnung 2041–2070)",
+  "wert": 1.4,
+  "einheit": "K",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa 24 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb34-delta-temp-apr-sep",
+  "groesse": "Veränderung der Mitteltemperatur April–September, Regionen des Klimabereichs 34 (mäßig warm – frisch, Zuordnung 2041–2070)",
+  "wert": 1.2,
+  "einheit": "K",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B"
+ },
+ {
+  "id": "baw-kb34-delta-temp-okt-mrz",
+  "groesse": "Veränderung der Mitteltemperatur Oktober–März, Regionen des Klimabereichs 34 (mäßig warm – frisch, Zuordnung 2041–2070)",
+  "wert": 1.7,
+  "einheit": "K",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B"
+ },
+ {
+  "id": "baw-kb34-delta-nied-jahr",
+  "groesse": "Veränderung des Jahresniederschlags, Regionen des Klimabereichs 34 (mäßig warm – frisch, Zuordnung 2041–2070)",
+  "wert": -20,
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa −2 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb34-delta-nied-apr-sep",
+  "groesse": "Veränderung des Niederschlags April–September, Regionen des Klimabereichs 34 (mäßig warm – frisch, Zuordnung 2041–2070)",
+  "wert": -55,
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa −11 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb34-delta-nied-okt-mrz",
+  "groesse": "Veränderung des Niederschlags Oktober–März, Regionen des Klimabereichs 34 (mäßig warm – frisch, Zuordnung 2041–2070)",
+  "wert": 35,
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa 7 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb35-delta-vz",
+  "groesse": "Veränderung der Vegetationszeitlänge, Regionen des Klimabereichs 35 (mäßig warm – sehr frisch, Zuordnung 2041–2070)",
+  "wert": 15,
+  "einheit": "Tage/Jahr",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa 12 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb35-delta-kwb",
+  "groesse": "Veränderung der klimatischen Wasserbilanz in der Vegetationszeit, Regionen des Klimabereichs 35 (mäßig warm – sehr frisch, Zuordnung 2041–2070)",
+  "wert": -19,
+  "einheit": "mm je Vegetationszeitmonat",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B"
+ },
+ {
+  "id": "baw-kb35-delta-temp-jahr",
+  "groesse": "Veränderung der Jahresmitteltemperatur, Regionen des Klimabereichs 35 (mäßig warm – sehr frisch, Zuordnung 2041–2070)",
+  "wert": 1.4,
+  "einheit": "K",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa 26 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb35-delta-temp-apr-sep",
+  "groesse": "Veränderung der Mitteltemperatur April–September, Regionen des Klimabereichs 35 (mäßig warm – sehr frisch, Zuordnung 2041–2070)",
+  "wert": 1.2,
+  "einheit": "K",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B"
+ },
+ {
+  "id": "baw-kb35-delta-temp-okt-mrz",
+  "groesse": "Veränderung der Mitteltemperatur Oktober–März, Regionen des Klimabereichs 35 (mäßig warm – sehr frisch, Zuordnung 2041–2070)",
+  "wert": 1.7,
+  "einheit": "K",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B"
+ },
+ {
+  "id": "baw-kb35-delta-nied-jahr",
+  "groesse": "Veränderung des Jahresniederschlags, Regionen des Klimabereichs 35 (mäßig warm – sehr frisch, Zuordnung 2041–2070)",
+  "wert": -25,
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa −2 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb35-delta-nied-apr-sep",
+  "groesse": "Veränderung des Niederschlags April–September, Regionen des Klimabereichs 35 (mäßig warm – sehr frisch, Zuordnung 2041–2070)",
+  "wert": -65,
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa −12 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb35-delta-nied-okt-mrz",
+  "groesse": "Veränderung des Niederschlags Oktober–März, Regionen des Klimabereichs 35 (mäßig warm – sehr frisch, Zuordnung 2041–2070)",
+  "wert": 40,
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa 7 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb42-delta-vz",
+  "groesse": "Veränderung der Vegetationszeitlänge, Regionen des Klimabereichs 42 (sommerwarm – stark sommertrocken, Zuordnung 2041–2070)",
+  "wert": 9,
+  "einheit": "Tage/Jahr",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa 6 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb42-delta-kwb",
+  "groesse": "Veränderung der klimatischen Wasserbilanz in der Vegetationszeit, Regionen des Klimabereichs 42 (sommerwarm – stark sommertrocken, Zuordnung 2041–2070)",
+  "wert": -10,
+  "einheit": "mm je Vegetationszeitmonat",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B"
+ },
+ {
+  "id": "baw-kb42-delta-temp-jahr",
+  "groesse": "Veränderung der Jahresmitteltemperatur, Regionen des Klimabereichs 42 (sommerwarm – stark sommertrocken, Zuordnung 2041–2070)",
+  "wert": 1.4,
+  "einheit": "K",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa 17 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb42-delta-temp-apr-sep",
+  "groesse": "Veränderung der Mitteltemperatur April–September, Regionen des Klimabereichs 42 (sommerwarm – stark sommertrocken, Zuordnung 2041–2070)",
+  "wert": 1.1,
+  "einheit": "K",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B"
+ },
+ {
+  "id": "baw-kb42-delta-temp-okt-mrz",
+  "groesse": "Veränderung der Mitteltemperatur Oktober–März, Regionen des Klimabereichs 42 (sommerwarm – stark sommertrocken, Zuordnung 2041–2070)",
+  "wert": 1.7,
+  "einheit": "K",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B"
+ },
+ {
+  "id": "baw-kb42-delta-nied-jahr",
+  "groesse": "Veränderung des Jahresniederschlags, Regionen des Klimabereichs 42 (sommerwarm – stark sommertrocken, Zuordnung 2041–2070)",
+  "wert": -25,
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa −4 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb42-delta-nied-apr-sep",
+  "groesse": "Veränderung des Niederschlags April–September, Regionen des Klimabereichs 42 (sommerwarm – stark sommertrocken, Zuordnung 2041–2070)",
+  "wert": -35,
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa −10 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb42-delta-nied-okt-mrz",
+  "groesse": "Veränderung des Niederschlags Oktober–März, Regionen des Klimabereichs 42 (sommerwarm – stark sommertrocken, Zuordnung 2041–2070)",
+  "wert": 10,
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa 4 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb43-delta-vz",
+  "groesse": "Veränderung der Vegetationszeitlänge, Regionen des Klimabereichs 43 (sommerwarm – sommertrocken, Zuordnung 2041–2070)",
+  "wert": 12,
+  "einheit": "Tage/Jahr",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa 8 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb43-delta-kwb",
+  "groesse": "Veränderung der klimatischen Wasserbilanz in der Vegetationszeit, Regionen des Klimabereichs 43 (sommerwarm – sommertrocken, Zuordnung 2041–2070)",
+  "wert": -12,
+  "einheit": "mm je Vegetationszeitmonat",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B"
+ },
+ {
+  "id": "baw-kb43-delta-temp-jahr",
+  "groesse": "Veränderung der Jahresmitteltemperatur, Regionen des Klimabereichs 43 (sommerwarm – sommertrocken, Zuordnung 2041–2070)",
+  "wert": 1.5,
+  "einheit": "K",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa 19 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb43-delta-temp-apr-sep",
+  "groesse": "Veränderung der Mitteltemperatur April–September, Regionen des Klimabereichs 43 (sommerwarm – sommertrocken, Zuordnung 2041–2070)",
+  "wert": 1.2,
+  "einheit": "K",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B"
+ },
+ {
+  "id": "baw-kb43-delta-temp-okt-mrz",
+  "groesse": "Veränderung der Mitteltemperatur Oktober–März, Regionen des Klimabereichs 43 (sommerwarm – sommertrocken, Zuordnung 2041–2070)",
+  "wert": 1.7,
+  "einheit": "K",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B"
+ },
+ {
+  "id": "baw-kb43-delta-nied-jahr",
+  "groesse": "Veränderung des Jahresniederschlags, Regionen des Klimabereichs 43 (sommerwarm – sommertrocken, Zuordnung 2041–2070)",
+  "wert": -10,
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa −1 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb43-delta-nied-apr-sep",
+  "groesse": "Veränderung des Niederschlags April–September, Regionen des Klimabereichs 43 (sommerwarm – sommertrocken, Zuordnung 2041–2070)",
+  "wert": -40,
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa −10 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-kb43-delta-nied-okt-mrz",
+  "groesse": "Veränderung des Niederschlags Oktober–März, Regionen des Klimabereichs 43 (sommerwarm – sommertrocken, Zuordnung 2041–2070)",
+  "wert": 30,
+  "einheit": "mm",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 14, Tab. III",
+  "status": "belegt",
+  "anmerkung": "1971–2000 → 2041–2070, Mittelwert (Tab. III nennt zusätzlich ± 2 Standardabweichungen); WETTREG A1B; relativ etwa 9 % des Werts 1971–2000"
+ },
+ {
+  "id": "baw-tw-zeilen",
+  "groesse": "Zahl der Tabellenzeilen (Wuchseinheit × Klimabereich × Standortseinheit) im Tabellenteil",
+  "wert": 772,
+  "einheit": "Anzahl",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung (jede Zeile hat genau ein „A: -“); nur Kombinationen mit mindestens 1 % Flächenanteil in der Wuchseinheit (S. 7)"
+ },
+ {
+  "id": "baw-tw-wuchseinheiten",
+  "groesse": "Zahl der Wuchseinheiten (Wuchsbezirke und Teilwuchsbezirke) im Tabellenteil",
+  "wert": 59,
+  "einheit": "Anzahl",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "Kopfzeilen S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung"
+ },
+ {
+  "id": "baw-tw-standortseinheiten",
+  "groesse": "Zahl verschiedener Standortseinheiten im Tabellenteil",
+  "wert": 115,
+  "einheit": "Anzahl",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "Spalte 1, S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung"
+ },
+ {
+  "id": "baw-tw-zuordnungseinheiten",
+  "groesse": "Zahl verschiedener Zuordnungseinheiten (Klimabereich × Standortseinheit) im Tabellenteil",
+  "wert": 261,
+  "einheit": "Anzahl",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung; jede Zuordnungseinheit hat in allen Wuchseinheiten, in denen sie vorkommt, dieselben Baumarten und Zieltypen (eigene Prüfung, 0 Abweichungen); vgl. Erläuterung S. 17"
+ },
+ {
+  "id": "baw-tw-mindestflaechenanteil",
+  "groesse": "Mindestflächenanteil einer Zuordnungseinheit innerhalb der Wuchseinheit, ab dem sie im Tabellenwerk aufgeführt ist",
+  "wert": 1,
+  "einheit": "%",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 7",
+  "status": "belegt"
+ },
+ {
+  "id": "baw-kb-anzahl-1971-2000",
+  "groesse": "Zahl der in Thüringen ausgewiesenen Klimabereiche, Periode 1971–2000",
+  "wert": 8,
+  "einheit": "Anzahl",
+  "bezugsjahr": 1985,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 9; S. 11, Tab. I",
+  "status": "belegt",
+  "anmerkung": "24, 25, 26, 33, 34, 35, 42, 43"
+ },
+ {
+  "id": "baw-kb-anzahl-2041-2070",
+  "groesse": "Zahl der in Thüringen ausgewiesenen Klimabereiche, Bezugsperiode 2041–2070",
+  "wert": 7,
+  "einheit": "Anzahl",
+  "bezugsjahr": 2055,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 9; S. 11, Tab. I",
+  "status": "belegt",
+  "anmerkung": "25, 32, 33, 34, 35, 42, 43; 24 und 26 entfallen, 32 kommt neu hinzu"
+ },
+ {
+  "id": "baw-makroklimaformen-anzahl",
+  "groesse": "Zahl der Makroklimaformen der älteren Thüringer Klimagliederung (SEA 81), kleinste räumliche Einheit auch der neuen Klimabereiche",
+  "wert": 348,
+  "einheit": "Anzahl",
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-erlaeuterung",
+  "fundstelle": "S. 7–8",
+  "status": "belegt",
+  "anmerkung": "zusammengefasst zu den älteren Klimastufen von Vtt bis Kff"
+ },
+ {
+  "id": "baw-tw-zuordnungseinheiten-kb25",
+  "groesse": "Zahl der Zuordnungseinheiten im Klimabereich 25 (mäßig kühl – sehr frisch)",
+  "wert": 3,
+  "einheit": "Anzahl",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung verschiedener Standortseinheiten je Klimabereich"
+ },
+ {
+  "id": "baw-tw-zuordnungseinheiten-kb32",
+  "groesse": "Zahl der Zuordnungseinheiten im Klimabereich 32 (mäßig warm – stark sommertrocken)",
+  "wert": 27,
+  "einheit": "Anzahl",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung verschiedener Standortseinheiten je Klimabereich"
+ },
+ {
+  "id": "baw-tw-zuordnungseinheiten-kb33",
+  "groesse": "Zahl der Zuordnungseinheiten im Klimabereich 33 (mäßig warm – sommertrocken)",
+  "wert": 51,
+  "einheit": "Anzahl",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung verschiedener Standortseinheiten je Klimabereich"
+ },
+ {
+  "id": "baw-tw-zuordnungseinheiten-kb34",
+  "groesse": "Zahl der Zuordnungseinheiten im Klimabereich 34 (mäßig warm – frisch)",
+  "wert": 27,
+  "einheit": "Anzahl",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung verschiedener Standortseinheiten je Klimabereich"
+ },
+ {
+  "id": "baw-tw-zuordnungseinheiten-kb35",
+  "groesse": "Zahl der Zuordnungseinheiten im Klimabereich 35 (mäßig warm – sehr frisch)",
+  "wert": 2,
+  "einheit": "Anzahl",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung verschiedener Standortseinheiten je Klimabereich"
+ },
+ {
+  "id": "baw-tw-zuordnungseinheiten-kb42",
+  "groesse": "Zahl der Zuordnungseinheiten im Klimabereich 42 (sommerwarm – stark sommertrocken)",
+  "wert": 93,
+  "einheit": "Anzahl",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung verschiedener Standortseinheiten je Klimabereich"
+ },
+ {
+  "id": "baw-tw-zuordnungseinheiten-kb43",
+  "groesse": "Zahl der Zuordnungseinheiten im Klimabereich 43 (sommerwarm – sommertrocken)",
+  "wert": 58,
+  "einheit": "Anzahl",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung verschiedener Standortseinheiten je Klimabereich"
+ },
+ {
+  "id": "baw-anteil-hba-fi-kb32",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 32, in denen Fichte als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.0,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 0 von 27 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-fi-kb33",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 33, in denen Fichte als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.04,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 2 von 51 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-fi-kb34",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 34, in denen Fichte als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.41,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 11 von 27 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-fi-kb42",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 42, in denen Fichte als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.03,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 3 von 93 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-fi-kb43",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 43, in denen Fichte als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.0,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 0 von 58 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-bu-kb32",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 32, in denen Rotbuche als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.0,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 0 von 27 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-bu-kb33",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 33, in denen Rotbuche als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.9,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 46 von 51 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-bu-kb34",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 34, in denen Rotbuche als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.93,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 25 von 27 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-bu-kb42",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 42, in denen Rotbuche als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.14,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 13 von 93 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-bu-kb43",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 43, in denen Rotbuche als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.84,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 49 von 58 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-ei-kb32",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 32, in denen Eiche (Trauben-, Stiel-, Roteiche) als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 1.0,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 27 von 27 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-ei-kb33",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 33, in denen Eiche (Trauben-, Stiel-, Roteiche) als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.96,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 49 von 51 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-ei-kb34",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 34, in denen Eiche (Trauben-, Stiel-, Roteiche) als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.37,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 10 von 27 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-ei-kb42",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 42, in denen Eiche (Trauben-, Stiel-, Roteiche) als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.95,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 88 von 93 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-ei-kb43",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 43, in denen Eiche (Trauben-, Stiel-, Roteiche) als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 1.0,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 58 von 58 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-ki-kb32",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 32, in denen Waldkiefer als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.78,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 21 von 27 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-ki-kb33",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 33, in denen Waldkiefer als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.24,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 12 von 51 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-ki-kb34",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 34, in denen Waldkiefer als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.07,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 2 von 27 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-ki-kb42",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 42, in denen Waldkiefer als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.35,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 33 von 93 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-ki-kb43",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 43, in denen Waldkiefer als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.19,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 11 von 58 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-wta-kb32",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 32, in denen Weißtanne als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.0,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 0 von 27 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-wta-kb33",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 33, in denen Weißtanne als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.75,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 38 von 51 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-wta-kb34",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 34, in denen Weißtanne als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.85,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 23 von 27 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-wta-kb42",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 42, in denen Weißtanne als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.0,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 0 von 93 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-wta-kb43",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 43, in denen Weißtanne als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.72,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 42 von 58 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-dgl-kb32",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 32, in denen Douglasie als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.0,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 0 von 27 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-dgl-kb33",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 33, in denen Douglasie als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.25,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 13 von 51 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-dgl-kb34",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 34, in denen Douglasie als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.37,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 10 von 27 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-dgl-kb42",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 42, in denen Douglasie als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.0,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 0 von 93 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-dgl-kb43",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 43, in denen Douglasie als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.26,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 15 von 58 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-elb-kb32",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 32, in denen Edellaubbäume (Ahorne, Ulmen, Esche) als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.22,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 6 von 27 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-elb-kb33",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 33, in denen Edellaubbäume (Ahorne, Ulmen, Esche) als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.43,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 22 von 51 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-elb-kb34",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 34, in denen Edellaubbäume (Ahorne, Ulmen, Esche) als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.48,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 13 von 27 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-elb-kb42",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 42, in denen Edellaubbäume (Ahorne, Ulmen, Esche) als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.44,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 41 von 93 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-anteil-hba-elb-kb43",
+  "groesse": "Anteil der Zuordnungseinheiten im Klimabereich 43, in denen Edellaubbäume (Ahorne, Ulmen, Esche) als Hauptbaumart (Kategorie B) empfohlen ist",
+  "wert": 0.52,
+  "einheit": "Anteil",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Tabellenwerk Fassung Juni 2015, Bezugsperiode 2041–2070",
+  "quelle": "thueringenforst-2015-baumartenempfehlung-tabellenwerk",
+  "fundstelle": "S. 11–170",
+  "status": "belegt",
+  "anmerkung": "eigene Auszählung: 30 von 58 Zuordnungseinheiten; ungewichtet (nicht nach Fläche)"
+ },
+ {
+  "id": "baw-standortskarte-anteil-tw-codes",
+  "groesse": "Anteil der kartierten Standortsfläche (ohne „nicht kartiert“), deren Standortseinheit (Feld STD_EINH) im Tabellenwerk vorkommt",
+  "wert": 0.98,
+  "einheit": "Anteil",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, Open-Data-Standortskarte (Dateistand 28.09.2022)",
+  "quelle": "thueringenforst-2026-forstliche-geodaten",
+  "fundstelle": "STANDORT.zip, Felder STD_EINH und AREA",
+  "status": "belegt",
+  "anmerkung": "eigene Auswertung: 492.063 von 503.548 ha (97,7 %); 155 Codes der Karte fehlen im Tabellenwerk, größte: ZGg3U, BMG1, MGg2U, BMS1 (je unter 800 ha). Die Karte enthält keinen Klimabereich."
+ }
+]

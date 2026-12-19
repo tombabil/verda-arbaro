@@ -4,7 +4,7 @@ thema: waldtypen
 status: belegt
 stand: 2026-12-19
 geltung: Thüringen
-quellen: [ffk-gotha-2024-bwi4-thueringen, pefc-thueringen-2025-waldbericht, gauer-kroiher-2012-wuchsgebiete, thueringenforst-2015-baumartenempfehlung-tabellenwerk, tlwjf-2003-steckbriefe-wald-lrt-thueringen, dwd-2024-klimamittel-1991-2020, arenhoevel-2017-fichte-thueringen, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, lux-2014-ehz-ffh-thueringen, bushart-suck-2008-pnv-thueringen, hiekel-2004-naturraeume-thueringens]
+quellen: [ffk-gotha-2024-bwi4-thueringen, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, gauer-kroiher-2012-wuchsgebiete, thueringenforst-2015-baumartenempfehlung-tabellenwerk, thueringenforst-2015-baumartenempfehlung-erlaeuterung, tlwjf-2003-steckbriefe-wald-lrt-thueringen, dwd-2024-klimamittel-1991-2020, arenhoevel-2017-fichte-thueringen, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, lux-2014-ehz-ffh-thueringen, bushart-suck-2008-pnv-thueringen, hiekel-2004-naturraeume-thueringens, thueringenforst-2026-herkunftsempfehlungen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen]
 ---
 
 # Überblick: Waldtypen Thüringens
@@ -43,6 +43,8 @@ Ein **Wuchsgebiet** ist ein forstlicher Großnaturraum mit ähnlichem Klima, Ges
 | 9 | Frankenwald | 9.1.1/9.1.2 Westlicher/Östlicher Frankenwald |
 | 10 | Vogtland | 10.1.0 Unteres Vogtland |
 | 11 | Südthüringisch-Oberfränkisches Trias-Hügelland | 11.1.0 Westthüringischer, 11.2.0 Südthüringischer Buntsandstein, 11.3.0 Meininger Muschelkalk |
+
+Ergänzung 19.12.2026: Nach den Herkunftsempfehlungen ist Thüringen in 14 Wuchsgebiete gegliedert; deren Tabellen führen zusätzlich 7 Leipziger Sandlöß-Ebene, 12 Rhön, 13 Fränkische Platte und 14 Fränkischer Keuper und Albvorland [thueringenforst-2026-herkunftsempfehlungen, S. 10 und Tabellen ab S. 13]. Die Tabelle oben aus dem Baumartenempfehlungs-Tabellenwerk ist insoweit unvollständig.
 | 12 | Rhön | 12.1.0 Vorderrhön, 12.2.0 Hohe Rhön |
 
 Ausführliche Beschreibungen der einzelnen Wuchsgebiete (Gauer & Aldinger 2005) waren nicht frei zugänglich (siehe offene Fragen). Für das Vogtland liegt eine Beschreibung vor: Hochfläche von etwa 650 m im Süden bis 400 m im Norden, paläozoische Schiefer, auf etwa 35 % der Thüringer Waldstandorte staunasse Böden (Pseudo- und Stagnogleye), heute fast nur Fichten- und Kiefernforsten, Waldanteil etwa 30 % [gauer-kroiher-2012-wuchsgebiete, S. 18–19].
@@ -51,9 +53,9 @@ Ausführliche Beschreibungen der einzelnen Wuchsgebiete (Gauer & Aldinger 2005) 
 
 ### Höhenstufen und Klima
 
-Die Thüringer Standortskartierung teilt das Land in **Klimastufen** bzw. Klimabereiche. Die älteren Waldlebensraum-Steckbriefe verwenden die Buchstaben K (Kammlagen), H (Hochlagen bzw. obere Berglagen), M (mittlere Berglagen), U (untere Berglagen) und V (Hügelland), jeweils mit Zusätzen wie „ff“, „f“, „m“ oder „tt“ (z. B. Kff, Hf, Hm, Vtt) [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbriefe 9110 und 9410]. Die Bedeutung dieser Zusätze wird in der Quelle nicht erklärt; vermutlich bezeichnen sie Feuchtestufen (eigene Annahme, nicht belegt). Die genauen Temperatur- und Niederschlagsgrenzen dieser Stufen wurden nicht gefunden.
+Die Thüringer Standortskartierung teilt das Land in **Klimastufen** bzw. Klimabereiche. Die älteren Waldlebensraum-Steckbriefe verwenden die Buchstaben K (Kammlagen), H (Hochlagen bzw. obere Berglagen), M (mittlere Berglagen), U (untere Berglagen) und V (Hügelland), jeweils mit Zusätzen wie „ff“, „f“, „m“ oder „tt“ (z. B. Kff, Hf, Hm, Vtt) [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbriefe 9110 und 9410]. Die Bedeutung dieser Zusätze wird in der Quelle nicht erklärt; vermutlich bezeichnen sie Feuchtestufen (eigene Annahme, nicht belegt). Die genauen Temperatur- und Niederschlagsgrenzen dieser Stufen wurden nicht gefunden. Ergänzung 2026-12-19: Das Erläuterungsheft zum Tabellenwerk beschreibt die Klimastufen als Reihe von Vtt (Hügelland, sehr trockenes Klima) bis Kff (Kammlagen, sehr feuchtes Klima). Danach bezeichnen die Zusätze die Klimafeuchte, nicht die Bodenfeuchte. Die Stufen sind aus 348 Makroklimaformen auf Klimadaten von 1901–1950 gebildet [thueringenforst-2015-baumartenempfehlung-erlaeuterung, S. 7]. Grenzwerte nennt auch dieses Heft nicht.
 
-Seit 2015 arbeitet ThüringenForst mit neuen Klimabereichen, die auf die erwartete Klimaperiode **2041–2070** bezogen sind, z. B. 25 „mäßig kühl – sehr frisch“, 33 „mäßig warm – sommertrocken“, 42 „sommerwarm – stark sommertrocken“ [thueringenforst-2015-baumartenempfehlung-tabellenwerk, S. 4, 7–9]. Bemerkenswert: Selbst für das Hohe Schiefergebirge wird dort nur noch der Bereich 34 „mäßig warm – frisch“ ausgewiesen [ebd., S. 110]. Für 2041–2070 erwartet ThüringenForst eine Zunahme der sommerwarmen, sommertrockenen Bereiche und einen Rückgang der kühlen [pefc-thueringen-2025-waldbericht, S. 77].
+Seit 2015 arbeitet ThüringenForst mit neuen Klimabereichen, die auf die erwartete Klimaperiode **2041–2070** bezogen sind, z. B. 25 „mäßig kühl – sehr frisch“, 33 „mäßig warm – sommertrocken“, 42 „sommerwarm – stark sommertrocken“ [thueringenforst-2015-baumartenempfehlung-tabellenwerk, S. 4, 7–9]. Bemerkenswert: Selbst für das Hohe Schiefergebirge wird dort nur noch der Bereich 34 „mäßig warm – frisch“ ausgewiesen [ebd., S. 110]. Für 2041–2070 erwartet ThüringenForst eine Zunahme der sommerwarmen, sommertrockenen Bereiche und einen Rückgang der kühlen [pefc-thueringen-2025-waldbericht, S. 77]. Ergänzung 2026-12-19: Die erste Ziffer eines Klimabereichs ist die Vegetationszeitstufe: 2 = 110–140, 3 = 140–165, 4 = 165–190 Tage über 10 °C. Die zweite ist die Stufe der klimatischen Wasserbilanz in der Vegetationszeit: 2 = −25 bis −12,5, 3 = −12,5 bis 0, 4 = 0 bis 12,5, 5 = 12,5 bis 25, 6 = über 25 mm je Monat [thueringenforst-2015-baumartenempfehlung-erlaeuterung, S. 10, Abb. 1]. Nach der Karte 2041–2070 bleibt 25 nur auf dem Kamm des Mittleren Thüringer Waldes; das Hohe Schiefergebirge zeigt die Tabelle nur mit 34, weil andere Bereiche dort unter der 1-%-Schwelle bleiben [thueringenforst-2015-baumartenempfehlung-tabellenwerk, S. 7, Anhang A]. Einzelheiten und Regeln: `../waldbau/baumartenwahl-tabellenwerk-thueringen.md`.
 
 Gemessene Klimamittel 1991–2020 an DWD-Stationen zeigen den Höhengradienten (Auswahl):
 
@@ -95,7 +97,7 @@ Erhaltungszustand in der kontinentalen Region Deutschlands (zu der Thüringen ge
 | 9170 Labkraut-Eichen-Hainbuchenwald | unzureichend, sich verschlechternd | unzureichend, sich verschlechternd |
 | 9410 Montane Fichtenwälder | unzureichend, stabil | nicht in der Quelle |
 
-Für Thüringen selbst stehen die Wald-LRT deutlich besser da als die Offenland-LRT [lux-2014-ehz-ffh-thueringen, S. 51]. Zwischen den Berichtsperioden 2006–2012 und 2013–2018 haben sich in Thüringen drei Wald-LRT verschlechtert, zwei verbessert und vier blieben gleich [pefc-thueringen-2025-waldbericht, S. 70]; welche, war nicht lesbar.
+Für Thüringen selbst stehen die Wald-LRT deutlich besser da als die Offenland-LRT [lux-2014-ehz-ffh-thueringen, S. 51]. Wie einzelne Flächen in Thüringen mit A, B oder C bewertet werden (Schwellen für Biotopbäume, Totholz, Baumartenanteile, Wegedichte), steht im Schema der TLWJF von 2004 [tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, S. 2–9]; Übersicht in `ffh-wald-lrt-bewertung-thueringen.md`. Zwischen den Berichtsperioden 2006–2012 und 2013–2018 haben sich in Thüringen drei Wald-LRT verschlechtert, zwei verbessert und vier blieben gleich [pefc-thueringen-2025-waldbericht, S. 70]; welche, war nicht lesbar. Der Bericht 2015 nennt für die vorige Periode zehn gemeldete Wald-LRT, davon vier günstig (FV) und vier ungünstig-unzureichend (U1); unter den U1-LRT sind beide Eichen-Hainbuchenwälder (9160, 9170), vor allem wegen schlechter Zukunftsaussichten, weil sich die Eiche auf diesen meist anthropogenen Ersatzstandorten von Buchenwald ohne Eingriffe kaum verjüngt. Der LRT 91F0 (Hartholz-Auenwald) wird in Thüringen nicht mehr ausgewiesen, weil die Altkartierung bei der Überprüfung nicht bestätigt wurde – ein Kartier-, kein realer Flächenverlust [pefc-thueringen-2015-waldbericht, S. 98–99]. Die Natura-2000-Zahlen (212 FFH-, 44 Vogelschutzgebiete, 272.268 ha) sind in beiden Berichten gleich [pefc-thueringen-2015-waldbericht, S. 98].
 
 ## Zahlen
 
@@ -153,7 +155,7 @@ Laub- zu Nadelholz 45,9 : 49,7 % [ffk-gotha-2024-bwi4-thueringen, S. 3]. Der Fic
 
 ## Offene Fragen
 
-- Grenzwerte (Temperatur, Niederschlag, Höhe) der Thüringer Klimastufen K/H/M/U/V und der neuen Klimabereiche.
+- Grenzwerte (Temperatur, Niederschlag, Höhe) der Thüringer Klimastufen K/H/M/U/V ~~und der neuen Klimabereiche~~. Teilweise erledigt 2026-12-19: Schwellen und Kennwerte der Klimabereiche stehen in `../waldbau/baumartenwahl-tabellenwerk-thueringen.md` [thueringenforst-2015-baumartenempfehlung-erlaeuterung, S. 10–14]. Die Grenzen der alten Klimastufen bleiben offen.
 - ~~Flächenanteile der PNV-Einheiten in Thüringen~~ – erledigt 2026-12-19, siehe `pnv-thueringen.md` [bushart-suck-2008-pnv-thueringen, S. 28–63].
 - Thüringer Flächen und Erhaltungszustände je Wald-LRT (Landesbericht 2019/2025; Tabellen des TLUBN waren nicht abrufbar).
 - Vorrat je Baumart in Thüringen nach BWI 4.

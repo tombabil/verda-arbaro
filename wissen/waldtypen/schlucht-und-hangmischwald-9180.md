@@ -4,7 +4,7 @@ thema: waldtypen
 status: belegt
 stand: 2026-12-19
 geltung: Thüringen (Ansprache, Arten, Hainich-Fläche); Bewertungsschwellen Sachsen; Tierarten Bayern; Erhaltungszustand kontinentale Region Deutschlands
-quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, bmu-2020-ffh-bericht-2019-lrt, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thueringenforst-2024-waldschutzinfo-eschentriebsterben, franz-2023-feuersalamander-blw, droessler-2025-bergahorn-thueringen, bushart-suck-2008-pnv-thueringen]
+quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, bmu-2020-ffh-bericht-2019-lrt, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thueringenforst-2024-waldschutzinfo-eschentriebsterben, franz-2023-feuersalamander-blw, droessler-2025-bergahorn-thueringen, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen]
 ---
 
 # Schlucht- und Hangmischwälder (LRT 9180*)
@@ -56,6 +56,8 @@ Die Thüringer Liste trennt Strauch- und Krautarten nicht nach Ausbildungen; die
 | Bewertung Hauptbaumarten | A ≥ 70 %, B ≥ 50 % | Sachsen | [lfulg-2009-kbs-wald-lrt-sachsen, S. 23] |
 
 ## Erhaltungszustand
+
+Thüringer Bewertungsschema (Nachtrag 19.12.2026): Die Forstverwaltung bewertet einzelne Flächen nach einem eigenen Schema von 2004 [tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, S. 2]. Für 9180 (prioritär, Matrix mit 91D0 und 91E0): Baumartenanteile A 100 % lebensraumtypische Gehölze und über 80 % Haupt- und Mischbaumarten, B über 90/70 %; Biotop- und Altbäume A > 6, B > 3, C < 1 je ha; starkes Totholz A > 3, B > 1, C < 1; Raumstruktur A bei zwei- oder mehrschichtigem Baumholz auf ganzer Fläche (ab 10 ha zusätzlich mindestens drei Phasen); Wege C über 25 lfm/ha [ebd., Matrix S. 4 von 5]. Die sächsischen Schwellen oben sind damit für Thüringen durch Landeswerte ergänzt. Übersicht: `ffh-wald-lrt-bewertung-thueringen.md`.
 
 Kontinentale Region Deutschlands: 2019 günstig mit sich verbesserndem Trend [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder]; 2025 in allen vier Parametern günstig (FV), Trend stabil [hlnug-2025-lrt-vergleich-he-de, Tabelle]. Thüringer Landeswerte wurden nicht gefunden; der Thüringer Bericht zur Lage der Natur nennt keine Werte je Lebensraumtyp und verweist auf das noch laufende Monitoring für den Bericht 2025 [tmuen-2024-lage-der-natur-thueringen, S. 52].
 

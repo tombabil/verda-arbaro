@@ -4,7 +4,7 @@ thema: oekonomie
 status: schaetzung
 stand: 2026-12-19
 geltung: Bayern, Privatwald bis 50 ha (Testbetriebsnetz Kleinprivatwald 2012–2024) als Ersatz für Thüringen; Strukturdaten Thüringen (BWI 4)
-quellen: [lwf-2025-tbn-kleinprivatwald-2024, lwf-2021-tbn-kleinprivatwald-2019, bmleh-2026-tbn-forst-2024, pefc-thueringen-2025-waldbericht]
+quellen: [lwf-2025-tbn-kleinprivatwald-2024, lwf-2021-tbn-kleinprivatwald-2019, bmleh-2026-tbn-forst-2024, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht]
 ---
 
 # Was kleiner Privatwald einbringt – Reinerträge unter 50 Hektar
@@ -31,7 +31,7 @@ Status „schaetzung“, weil es sich um bayerische Werte handelt, die nur ersat
 - Geprüft wurden die ThüringenForst-Webseite zum Testbetriebsnetz (nur Verweis auf das Bundesnetz ab 200 ha), die Geschäftsberichte 2015–2024, der PEFC-Waldbericht Thüringen und das Bundes-TBN.
 - Im Bundes-TBN fehlt eine Größenklasse unter 200 ha. Thüringer Staatswald ist dort erst ab 2022 enthalten [bmleh-2026-tbn-forst-2024, S. 16].
 
-**Bedeutung für Thüringen.** Der Kleinprivatwald ist in Thüringen groß. Waldbesitz bis 20 ha umfasst 126.888 ha, das ist die Hälfte des Privatwaldes (50,8 %). Weitere 13.591 ha (5,4 %) liegen in der Klasse 20–50 ha [pefc-thueringen-2025-waldbericht, Tab. 4 S. 24, nach BWI 4]. Die Tabelle ist im Bericht mit „Anzahl“ beschriftet; die Werte summieren sich aber genau zur Privatwaldfläche von 249.916 ha in Tab. 6 und sind deshalb als Hektar zu lesen (Prüfvermerk 2026-12-19).
+**Bedeutung für Thüringen.** Der Kleinprivatwald ist in Thüringen groß. Waldbesitz bis 20 ha umfasst 126.888 ha, das ist die Hälfte des Privatwaldes (50,8 %). Weitere 13.591 ha (5,4 %) liegen in der Klasse 20–50 ha [pefc-thueringen-2025-waldbericht, Tab. 4 S. 24, nach BWI 4]. Die Tabelle ist im Bericht mit „Anzahl“ beschriftet; die Werte summieren sich aber genau zur Privatwaldfläche von 249.916 ha in Tab. 6 und sind deshalb als Hektar zu lesen (Prüfvermerk 2026-12-19). Nach BWI 3 (2012) waren es rund 130.600 ha oder etwa 58 % des Privatwalds; im Mittel hatte ein Privatwaldbesitzer rund 1,0 ha [pefc-thueringen-2015-waldbericht, S. 27]. Auch der Bericht 2015 kannte keine Betriebsergebnisse für den Privatwald: Das Testbetriebsnetz umfasste in Thüringen damals nur einen Betrieb [pefc-thueringen-2015-waldbericht, S. 142, 146].
 
 **Übertragbarkeit der bayerischen Werte.**
 - **Ähnlich:** kleine Flächen, viel Eigenarbeit, hoher Schadholzanteil (2024: 46 % des Einschlags) [lwf-2025-tbn-kleinprivatwald-2024, S. 9].

@@ -81,7 +81,7 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - Wäldchen et al. (2013). Grund: Primärquelle für 5.000 ha Buchenplenterwald im Hainich-Dün (Gegenwert 10.000 ha, siehe 2.2).
 - Wirth (2007): Diplomarbeit Schadprozente beim Vorliefern (Seilschlepper 11,5 %, Pferd 5,6 %). Grund: nur Sekundärzitat bei Runkel 2022.
 - Dienstordnung Waldbau 2.8 ThüringenForst (2015), vollständiger Text, und GE 3/2004 „Waldbaugrundsätze“. Grund: Zielstärken, Z-Baum-Zahlen, Pflanzverbände (Anlage 8), Überführungsvorgaben.
-- FFK Gotha (2015a/b): Thüringer Tabellenwerk Baumarteneignung und Erläuterungsheft; ThüringenForst-Standortskartieranleitung. Grund: Klimastufen, Klimabereiche, Feuchtebereiche (T, O, A, B, Q, N) und Substratkürzel (C, Gg, O, S, LL, L).
+- ~~FFK Gotha (2015a/b): Thüringer Tabellenwerk Baumarteneignung und Erläuterungsheft~~ – ausgewertet 2026-12-19: Steckbriefe `thueringenforst-2015-baumartenempfehlung-tabellenwerk` und `-erlaeuterung`, Eintrag `waldbau/baumartenwahl-tabellenwerk-thueringen.md` mit Schlüssel, Klimabereichs-Schwellen, BZT-Katalog und verdichteten Regeln; Kennzahlen in `zahlen/baumartenwahl-thueringen.json`. Noch offen: ThüringenForst-Standortskartieranleitung bzw. Legendenhefte. Grund: amtliche Legende der Kürzel; die Bedeutungen sind bisher aus den Klartexten des Tabellenwerks erschlossen.
 - Wilhelm, G. J.; Rieger, H.: Primärliteratur QD-Strategie.
 - Duda 2006, Berner 2016, Knoke 2009, Welle et al. 2022: Wirtschaftlichkeit Dauerwald, bisher nur aus dem TAB-Bericht.
 - Raufußhuhnbericht ThüringenForst 2016 (26 Seiten). Grund: Auerhuhn-Bestände; bisher nur Medieninformation 82/2017.
@@ -116,7 +116,7 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - **Neubaukosten Waldwege.** `verfahren/wegebau-und-wegeunterhaltung.md` rechnet für die Simulation mit 80 €/lfm (Spanne 60–100, Kennzahlen `ve-weg-neubau-*`), die Thüringer Staatswald-Ist-Werte liegen bei rund 30 €/lfm einschließlich Ausbau (`oekonomie/kostensaetze-thueringen.md`, Kennzahl `th-wegeneubau-spanne`, umstritten). Aufgabe: aktuelle, aufgeschlüsselte Thüringer oder sächsische Kostenquelle (Neubau einschließlich Durchlässen, Planung, Trassenaufhieb; Anteil Neubau/Ausbau in den Staatswaldzahlen) suchen und einen gemeinsamen Rechenwert festlegen; danach beide Einträge angleichen.
 - **Jagdrecht Sachsen-Anhalt.** `wild-jagd.json` führt die Eigenjagd-Mindestgröße nach `ljagdg-lsa-2026` als „belegt“; `recht-laender-ost.json` führt `rlo-st-jagd-gemeinschaft-mindestgroesse` mit dem Bundeswert 150 ha (offen), während `ljagdg-lsa-2026` 250 ha (Ausnahmen ab 200 ha) nennt. Aufgabe: LJagdG LSA selbst lesen (siehe 1.1), dann die Kennzahl auf 250 ha setzen oder den Steckbrief korrigieren.
 - **Mindestpachtzeit Rheinland-Pfalz (LJG 2010).** Block recht-laender-west nennt nach der Ursprungsfassung acht Jahre (§ 14 Abs. 4), Block recht-laender-sued hat das nicht am Portal gelesen. Am amtlichen Text (einschließlich Änderung 2012, GVBl. S. 310) prüfen und in beiden Kennzahlen-Dateien vereinheitlichen.
-- **Wegenetz Thüringen.** 11.100 km (ThüringenForst-Webseite, undatiert) gegenüber 13.210 km (PEFC, WIS Kategorien A+B 2023) in `alltag/wirtschaftswege-widmung-unterhaltung.md`. Abgrenzung klären; Länge der reinen Basiserschließung (Kategorie A) suchen.
+- **Wegenetz Thüringen.** 11.100 km (ThüringenForst-Webseite, undatiert) gegenüber 13.210 km (PEFC, WIS Kategorien A+B 2023) in `alltag/wirtschaftswege-widmung-unterhaltung.md`. Abgrenzung klären; Länge der reinen Basiserschließung (Kategorie A) suchen. Hinweis (19.12.2026): Der PEFC-Bericht 2015 nennt für den 01.01.2014 rund 10.980 km LKW-fähige Wege (S. 54, Steckbrief `pefc-thueringen-2015-waldbericht`); die Webseitenzahl könnte ein älterer Stand dieser Abgrenzung sein, belegt ist das nicht.
 - **Holzbündelung (FRL Thüringen C 2.3).** `oekonomie/holzvermarktung-zertifizierung-windenergie.md` schreibt „bis 2,00 €/fm (bei Personal mit mindestens forstlichem Bachelor, sonst 1,50 bzw. 1,00 €/fm)“; der Prüfer des Blocks betriebsformen las in C 2.3 eine dreistufige Staffel 2,00 / 1,50 / 1,00 €/fm und hält die Formulierung für ungenau. Staffelkriterien am Steckbrief `tmuenf-2025-frl-forst` prüfen und den Satz präzisieren.
 - **Bundesverfassungsgericht 1 BvR 2661/21.** `oekonomie/holzvermarktung-zertifizierung-windenergie.md` und die amtliche Antwort TLT-Drs. 7/7068 nennen § 10 Abs. 1 Satz 2 ThürWaldG als nichtig, die Fachagentur Wind und Solar (S. 46) Satz 1. Am Beschlusstext prüfen und in `oekonomie/windenergie-im-wald.md` als Streitpunkt oder Korrektur vermerken.
 
@@ -180,6 +180,7 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - Kosten von Femel- und Saumschlag und Mehraufwand der Überführung; Erfolgs- und Ausfallquoten von Naturverjüngung, Saat und Pflanzung; Saatmengen je ha.
 - Kritik, Zieldurchmesserernte schade der genetischen Vielfalt (TAB-Bericht S. 73), an Primärstudien prüfen.
 - Übrige Aussagen in `waldbau/dauerwald.md` aus Engel, ANW, HessenForst, FVA, TAB und Knoke sind nur stichprobenhaft geprüft (ANW 10 %, WSL 6–12 Jahre, Knoke +25/+35 %, Pignatti 1884 stimmen); vollständig gegenlesen.
+- Herkunftsempfehlungen Thüringen (`thueringenforst-2026-herkunftsempfehlungen`): Inkrafttreten widersprüchlich (Text nennt 2018, Titelblatt Stand 01.07.2026; S. 10); Anwuchs- und Ausfallunterschiede zwischen empfohlenen und ungeeigneten Herkünften quantitativ belegen (`waldbau/herkunftswahl-vermehrungsgut-thueringen.md`).
 
 ### 4.2 Plenterwald und Dauerwald (Daten)
 
@@ -210,8 +211,8 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 
 ### 4.4 Totholz, Habitatbäume, Arten
 
-- Thüringer Habitatbaum- oder Alt- und Totholzkonzept von ThüringenForst (bisher nur „Hochstuppenerlass“ 2024 ohne Mengen).
-- Totholz Thüringen: Zunahme 2012–2022 8,95 m³/ha (FFK) gegenüber 8,1 m³/ha (PEFC); Eichentotholz 1,1 gegenüber 1,2 m³/ha. BWI-Originaltabellen (siehe 1.2).
+- ~~Thüringer Habitatbaum- oder Alt- und Totholzkonzept von ThüringenForst (bisher nur „Hochstuppenerlass“ 2024 ohne Mengen)~~ – teilweise: Der PEFC-Bericht 2015 (S. 126) nennt das Habitatbaum- und Totholzkonzept für den Staatswald (TMLFUN 2009) mit Mindeststandard 3 Habitatbäume und 2 Totholzstämme je ha; eingearbeitet in `oekologie/habitatbaeume-mikrohabitate.md` (Berichtigung) und `oekologie/totholz-mengen.md`, Kennzahlen `pefc15-habitatbaeume-mindeststandard`, `pefc15-totholzstaemme-mindeststandard`. Offen: Konzept selbst lesen, Geltung nach 2015 und Verhältnis zum „Hochstuppenerlass“ 2024 klären.
+- Totholz Thüringen: Zunahme 2012–2022 8,95 m³/ha (FFK) gegenüber 8,1 m³/ha (PEFC); Eichentotholz 1,1 gegenüber 1,2 m³/ha. BWI-Originaltabellen (siehe 1.2). Hinweis (19.12.2026): Der PEFC-Bericht 2015 veröffentlichte für 2012 20,0 m³/ha und je Eigentumsart andere Werte als die FFK-Vorperiode (z. B. Privatwald 17,5 statt 15,9 m³/ha, S. 124–125); das spricht für neu berechnete BWI-3-Werte in der BWI-4-Auswertung. Am Thünen-Portal bestätigen.
 - Hessische Naturschutzleitlinie: Bezug der Totholz-Zeitreihe 12,3 / 25,5 / 39,4 m³/ha (Staatswald oder ganz Hessen?).
 - Nolet et al. 2018: Klammerzahlen im Abstract (23 bzw. 16) am Volltext klären; Larrieu et al. 2018 (Green-OA-Fassung) lesen.
 - Stellungnahme der Wissenschaftlichen Beiräte beim BMEL 2020 („Wege zu einem effizienten Waldnaturschutz“) lesen.
@@ -221,7 +222,7 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - ~~Rote-Liste-Status Thüringen 2021 für alle Waldarten (siehe 1.2)~~ – erledigt für 290 von 309 Namen (`arten/rote-liste-thueringen-waldarten.md`). Offen bleiben bundesweite Kategorien der Brutvögel und xylobionten Käfer (Online-Vogelliste des Rote-Liste-Zentrums zeigte keine Kategorien).
 - Thüringer Status der in der Gesamttabelle 2021 fehlenden Käfer: Hirschkäfer, Kurzhornschröter, Kopfhornschröter, Eremit, *Cucujus cinnaberinus*, *Limoniscus violaceus*, *Rhysodes sulcatus*, *Carabus menetriesi*. Klären, ob es für Hirsch- und Blatthornkäfer 2021 keine Thüringer Liste gab (Inhaltsverzeichnis des Naturschutzreports 30 prüfen) oder ob sie anders benannt sind.
 - Synonymie prüfen: *Gloeoporus pannocinctus* ↔ *Ceriporiopsis pannocincta*, *Aconitum vulparia* ↔ *Aconitum lycoctonum* ssp. *lycoctonum*, *Festuca rupicola* ↔ Sippen der Thüringer Liste; fünf Pilze aus Tab. 9 des Hainich-Pilzbandes fehlen in der Gesamttabelle.
-- Hartholzaue: Rote Liste 2021 führt Biotoptyp „Hartholzauenwälder“ und Querco-Ulmetum als ausgestorben (vor 1900), die LRT-Steckbriefe beschreiben 91F0 in Thüringen. Klären, welche Flächen als 91F0 gemeldet sind und nach welchen Kriterien die Liste bewertet (Kapitel Biotoptypen und Pflanzengesellschaften des Naturschutzreports lesen).
+- Hartholzaue: Rote Liste 2021 führt Biotoptyp „Hartholzauenwälder“ und Querco-Ulmetum als ausgestorben (vor 1900), die LRT-Steckbriefe beschreiben 91F0 in Thüringen. Teilweise geklärt (19.12.2026): Laut PEFC-Bericht 2015 (S. 99) wird 91F0 in Thüringen nicht mehr ausgewiesen, weil die Altkartierung bei der Überprüfung nicht bestätigt wurde (eingearbeitet in `waldtypen/ueberblick-wuchsgebiete-thueringen.md`); `waldtypen/auenwaelder-91e0-91f0.md` ergänzt. Weiter offen: Klären, ob heute Flächen als 91F0 gemeldet sind und nach welchen Kriterien die Liste bewertet (Kapitel Biotoptypen und Pflanzengesellschaften des Naturschutzreports lesen).
 - Bedeutung des Zeichens „#“ hinter Biotoptypnamen der Gesamttabelle (Legende erklärt es nicht).
 - Kapiteltexte des Naturschutzreports 30 zu Pilzen, Moosen, Gefäßpflanzen, Käfern, Pflanzengesellschaften und Biotoptypen (Begründungen für Änderungen) wurden nicht gelesen.
 - Feuersalamander (Thüringer Kategorie 2021 jetzt bekannt: 3; laut Roter Liste bis 2021 kein Bsal-Befall in Thüringen): Thüringer Verbreitung, Bsal-Nachweise oder -Monitoring nach 2021, Ergebnisse des BPBV-Projekts 2011–2017; Larvenzahl, Larvenzeit, Höchstalter aus begutachteter Primärquelle (Werte stehen auf „schaetzung“).
@@ -229,6 +230,7 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - Gilt der Wildschaden-Wert von Förster (bis 95 % Artenverlust, Steinholz Quedlinburg, 1975/76) über Sachsen-Anhalt hinaus? Mit neueren Daten gegenprüfen.
 - Nicht nachgeprüft: Steckbriefe `mueller-2005-urwaldreliktarten` (115 von 1.377 Arten) und `droessler-2025` außer der Lochhieb-Angabe.
 - Bauhus et al. 2024, S. 14 (Wildverbiss) und die Ergänzungen anderer Blöcke in den Steckbriefen FFK und PEFC gegenlesen.
+- PEFC-Bericht 2015 (Steckbrief `pefc-thueringen-2015-waldbericht`): Totholzziel Staatswald ≥ 22 m³/ha (S. 127) und Stilllegungsziel +7.000 ha in zehn Jahren (S. 138) mit dem Stand 2025 abgleichen; Fläche mit natürlicher Waldentwicklung nach 2013 (15.632 ha) suchen.
 
 ### 4.5 Wild und Jagd
 
@@ -246,6 +248,8 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - Thüringer Verordnung über übliche Schutzvorrichtungen nach § 45 Abs. 5 ThJG: gezielt suchen (Portalsuche fand keine).
 - WBW 2021 (S. 87, S. 134) fordert Jagdgesetzänderungen, damit Waldbesitzende Wildbestände so anpassen können, dass sich alle Baumarten ohne Schutz verjüngen. Gegenposition von Jagdverbänden (DJV, Landesjagdverband Thüringen) aus Primärquellen belegen; Stand der Thüringer Jagdgesetznovelle dazu prüfen.
 - Dienstordnung Jagd der Landesforstanstalt (Stand 2013): noch gültig? Verpachteter Anteil der Landesjagdfläche.
+
+- Thüringer Verbiss- und Schälinventur: Landesmittel liegen nur für 2007, 2010 und 2013 vor (PEFC-Bericht 2015, Tab. 4.37–4.40, eingearbeitet in `wild-jagd/wildeinfluss-verjuengung.md`); spätere Inventuren (zuletzt 2022) beschaffen. Ziele 2025 (Schäle Fichte/Buche < 1 %, Verbiss Mischbaumarten < 25 %) sind mit den BWI-4-Verbisswerten des Berichts 2025 nicht prüfbar.
 
 ### 4.6 Klima, Baumarteneignung, Schäden, Großereignisse
 
@@ -274,7 +278,7 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 
 ### 4.7 Ökonomie (Zuwachs, Preise, Kosten, Förderung, weitere Einnahmen)
 
-- Thüringer Sortimentspreise (Fichte B/C 2b+, Buche, Eiche) und Holzerlöse im Privat- und Körperschaftswald; geprüft ohne Erfolg: Geschäftsberichte 2015–2024, ThüringenForst-Webseiten, PEFC-Waldbericht, Landtagsdrucksache Holzindustrie, Heft des Waldbesitzerverbands. Umsatzsteuer und Lieferbedingung der Sachsen-Anhalt-Preise klären.
+- Thüringer Sortimentspreise (Fichte B/C 2b+, Buche, Eiche) und Holzerlöse im Privat- und Körperschaftswald; teilweise: grobe Sortimentsmittel des Staatswalds 2010–2013 (Stammholz, Industrieholz lang/kurz je Baumart, ohne Güte und Stärke) aus dem PEFC-Bericht 2015, S. 152, in `oekonomie/holzpreise-thueringen.md`. Für die Zeit nach 2013 geprüft ohne Erfolg: Geschäftsberichte 2015–2024, ThüringenForst-Webseiten, PEFC-Waldbericht 2025, Landtagsdrucksache Holzindustrie, Heft des Waldbesitzerverbands. Umsatzsteuer und Lieferbedingung der Sachsen-Anhalt-Preise klären.
 - Thüringer Unternehmerpreise im Privatwald für Holzernte (nach Verfahren), Pferderückung, Pflanzung, Wegebau; Eintrag `oekonomie/holzernte-und-kulturkosten.md` (schaetzung) danach anheben.
 - Erträge und Kosten im Thüringer Kleinprivatwald (keine Erhebung); bayerische Werte 2020 und 2021 lesen; Anteil bewirtschafteter Kleinprivatwaldfläche (`oekonomie/reinertraege-kleinprivatwald.md`, schaetzung).
 - Klimabedingte Zuwachskorrekturfaktoren für Thüringen; amtlich verwendete Ertragstafeln (z. B. für den Ertragstafelvorrat nach § 24 ThürWaldG); Zuwachs nach Eigentumsart, Altersklasse, für Douglasie und Tanne; Fehlerrahmen der BWI-Werte.
@@ -284,11 +288,18 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - CO2: belegte WKS-Zertifikatspreise (ex-ante, ex-post); Zertifikate je ha bei Methode M02; unabhängige wissenschaftliche Bewertung des WKS; Kombinierbarkeit mit KWM/KWM PLUS (`oekonomie/co2-klimaschutzprojekte.md`).
 - Bestattungswald: Entgeltmodelle, Erlöse je ha, Ruhezeiten und Vertragslaufzeiten Thüringer Waldfriedhöfe (`oekonomie/bestattungswald.md`, offen).
 - Brennholz: Selbstwerber- und Flächenlospreise von ThüringenForst oder FBG; Brennholzertrag je ha bei Durchforstung; verlangen Thüringer Forstämter einen Motorsägenschein (`oekonomie/brennholz-selbstwerbung.md`, offen).
-- Betreuungsentgelte von ThüringenForst außer 5. DVO; Mitgliedsbeiträge Thüringer FBG; Kosten einer PEFC-, FSC- oder Naturland-Teilnahme; zertifizierte Fläche in Thüringen.
+- Betreuungsentgelte von ThüringenForst außer 5. DVO; Mitgliedsbeiträge Thüringer FBG; Kosten einer PEFC-, FSC- oder Naturland-Teilnahme; zertifizierte Fläche in Thüringen (Stand Oktober 2014 belegt: 356.230 ha PEFC = 69 %, 619 Teilnehmer, Kennzahlen `pefc15-zertifiziert-*`; aktueller Wert und FSC-Fläche fehlen).
 - Nicht selbst geprüft (andere Blöcke): PEFC-Waldbericht S. 88 (100.000 ha KWM-Teilnahme), BGH KVR 38/17, Steckbrief `tls-2025-pm-holzeinschlag-2024` (82 % Schadholz 2024), FNR-Meldung zu KWM (Pressemitteilung der Ministerien lesen).
 - Honorierung von Ökosystemleistungen: Hat der Bund den WBW-Vorschlag einer zustandsbezogenen, gestuften Honorierung der Angepasstheit (WBW 2021, S. 127, S. 146) umgesetzt oder verworfen? Verhältnis zum KWM; aktuelle Förderzahl je ha im Privatwald (WBW nennt 9 €/ha für 2017, nur Privatwald > 200 ha).
 - Erholungsleistung: Elsasser et al. 2021 (211 €/ha Zahlungsbereitschaft) und Dög et al. 2016 (13 €/ha Kosten) im Original lesen.
 - Abweichungen in `oekonomie/zuwachs-und-nutzung-bwi4.md` beobachten (Zuwachs 9,4 gegenüber 9,23 m³/ha/a; Ursachen des Zuwachsrückgangs).
+- PEFC-Bericht 2015: Abgrenzung des Durchschnittserlöses 2004–2013 (Tab. 4.50, S. 148: 2013 59,0 €/fm, Erntekosten 23,00 €/fm) gegenüber der Lageberichtsreihe ab 2015 („ohne Selbstwerbung“) klären, bevor beide als eine Zeitreihe genutzt werden.
+- Beförsterung 2014: PEFC-Bericht 2015 (S. 48) 9.684 Verträge / rund 183.000 ha, Landtagsantwort Drs. 7/8940 für 2014 zusammen 9.116 Verträge / 175.300 ha; Stichtage klären (`alltag/betreuung-thueringenforst-fbg.md`).
+- Waldgenossenschaften: „ca. 400“ (PEFC 2015, S. 52, für 2010 und 2014) gegenüber 326–336 (Geschäftsberichte 2018–2024); klären, ob Auflösungen oder ungenaue Schätzung.
+- Kleinprivatwald bis 20 ha: rund 130.600 ha / 58 % (BWI 3 nach PEFC 2015, S. 27) gegenüber 126.888 ha / 50,8 % (BWI 4 nach PEFC 2025); prüfen, ob beide Berichte dieselbe Auswertung (Besitzgrößenklassen der BWI) verwenden.
+- ThüringenForst-Downloads (19.12.2026, Steckbriefe `thueringenforst-2016-avzb-holz`, `thueringenforst-2025-agb-forstbetriebsarbeiten`): Gibt es eine neuere Fassung der AVZB als die ab 01.09.2016? Werden die AVZB bei Holzverkäufen für Privatwald nach § 35 ThürWaldG vereinbart? Anlagen der AGB-TH-Forst (Vertragsstrafen-Anlage, Leistungsbeschreibungen) fehlen in der Download-Datei; beim Vertragspartner anfordern.
+- Laubholz-Umrechnung Rm in Fm: AVZB (0,65/0,58/0,56) weicht von der RVR (0,70/0,65/0,60) ab; Ursache klären (`oekonomie/holzsortierung-rvr.md`).
+- Förderrichtlinie Forst 2025 auf ausdrückliche Bindung an die Herkunftsempfehlungen prüfen (bisher nur Aussage der Herkunftsempfehlungen, S. 8).
 
 ### 4.8 Waldkauf, Nebenkosten, Steuern
 
@@ -317,6 +328,8 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - Rechtsprechung: forstliche Bewirtschaftung im FFH-Gebiet als „Projekt“ nach § 34 BNatSchG; Reichweite von § 44 Abs. 4 BNatSchG; Haftung für Erholungseinrichtungen nach BGH 2012.
 - Länderüberblicke, inhaltlich offen: BW – Erstaufforstungsregel, Walderhaltungsabgabe-Verordnung, Verordnung nach § 20 Abs. 2 LWaldG (Planpflicht Privatwald); Hessen – Förderrichtlinien nach § 22 Abs. 3 HWaldG, früherer Wortlaut von § 62 HeNatG und Art. 84 des Gesetzes vom 16.12.2025 (GVBl. 2025 Nr. 110); Bayern – Kosten der AELF-Beratung, AVBayJG; NRW – Wortlaut, Verkündung und Inkrafttreten des am 18.12.2026 beschlossenen Landeswaldgesetzes (Wiederbewaldungsfrist 4 Jahre bisher nur aus Pressemitteilung; Kennzahl `rlw-nw-wiederaufforstung-frist-neu`, offen), Nummerierung von §§ 10, 44 LFoG und § 74 LNatSchG danach prüfen; 200-m²-Schwelle in § 74 LNatSchG ab 01.05.2027 anteilig oder grundstücksbezogen; Entgeltverzeichnis Wald und Holz; Gemeinschaftswaldgesetz; Reit-Allgemeinverfügungen der Kreise; RP – Walderhaltungsabgabe-Verordnung, Gebührenverordnung nach § 31 Abs. 2 LWaldG; Saarland – Feuer- und Rauchverbote außerhalb des LWaldG, Rechtsverordnung zu § 40 LWaldG, Pachtdauer 5–10 Jahre (§ 9 Abs. 3 SJG) im Verhältnis zu § 11 Abs. 4 BJagdG; Sachsen – Verordnungen zu Betreuungskostenbeiträgen (§ 49 Abs. 6), Walderhaltungsabgabe (§ 8 Abs. 5), Waldbrandschutz (§ 28 Abs. 3); Sachsen-Anhalt – Fortgeltung der PKWaldVO 2012 (Kennzahl offen), Sammeln von Waldfrüchten, Waldabstand, Waldbrandschutzverordnung, Abschussplanung; Brandenburg – Verordnungen zu Walderhaltungsabgabe, Waldabstand, Waldbrandschutz; M-V – Waldabstandsverordnung 2025, Walderhaltungsabgabeverordnung 2023, Tragweite von § 15 Abs. 1 Satz 3 LWaldG n. F.
 - Überschneidungen abgleichen: `recht/laender/thueringen-betretungsrecht.md` mit `alltag/betretungsrecht-haftung.md`; `recht/laender/thueringen-waldgesetz-ueberblick.md` mit `alltag/betreuung-thueringenforst-fbg.md` (dort Angaben zur 5. DVO und Drs. 7/8940 aus Runde 1 nicht erneut geprüft).
+- Positivliste TMLNU 2009 (`tmlnu-2009-positivliste-natura2000-wald`): Gilt der Erlass noch, oder ist er durch Erhaltungszielverordnungen und Managementpläne (Fachbeiträge Wald) ersetzt? Anlage 1 (Bestandeszieltypen je LRT) auswerten. Die Thüringer Antwort auf „forstliche Maßnahme als Projekt nach § 34“ ist damit für 2009 belegt (`recht/bund/naturschutzrecht-wald.md`).
+- ThürDSchG: geltende Fassung lesen (Broschüre TLDA/ThüringenForst 2024 zitiert den Stand 14.04.2004, §§ 2, 4, 7, 8, 13, 19, 20, 28); Ziel `alltag/bodendenkmale-im-wald.md`.
 
 ### 4.10 Alltag (Wegerechte, Grenzen, Betreten, Versicherungen, Holzdiebstahl)
 
@@ -333,6 +346,8 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - SVLFG: 19,15 % oder „bis zu 19,5 %“ Senkung durch Bundesmittel; Beitragsformel über 100 ha; Beitragsgutachten 2026; Wegeunfälle in den Unfallzahlen 2024.
 - Arbeitssicherheit: Unfallrate je Arbeitsstunde, Thüringer Unfallzahlen, SVLFG-Statistik nach Verfahren, Kosten für Motorsägenkurs und Schutzausrüstung.
 - Kleinprivatwald: Flurbereinigungsverfahren mit Wald in Thüringen; freiwilliger Landtausch (§§ 103a ff. FlurbG).
+- Bodendenkmale: Ist der flächenscharfe Denkmal-Layer von ThüringenForst und TLDA für Privatwaldbesitzer einsehbar (Geoportal)? Typische Kosten von Dokumentation oder Bergung nach Beschädigung (`alltag/bodendenkmale-im-wald.md`).
+- ~~Holzdiebstahl: „ab Übergabe trägt der Käufer das Verlustrisiko“ nur aus den Geschäftsberichten~~ – am 19.12.2026 an den AVZB §§ 8–10 geprüft und präzisiert (`alltag/holzdiebstahl.md`).
 
 ### 4.11 Waldtypen Thüringens
 
@@ -341,12 +356,22 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - Lage der Hartholzauen und Moorwälder in Thüringen; Grundwasserflurabstände, ab denen 91E0/91F0 nicht mehr erfasst werden; Förderung der Wiedervernässung in Thüringen.
 - Tierarten, Moose und Pilze mit wissenschaftlichem Namen für 9180, Auen-, Moor- und Eichen-Trockenwälder sowie Fichten- und Kiefernforsten (`waldtypen/kiefernforst-buntsandstein.md`, offen) aus Thüringer Managementplänen.
 - ~~Rote-Liste-Status der Waldgesellschaften nach der Thüringer Liste 2021 (Steckbriefe Stand 2003)~~ – in allen Waldtypen-Einträgen und in `arten/rote-liste-thueringen-waldarten.md` ergänzt; Verbleib von Selino-Quercetum, Vaccinio uliginosi-Betuletum, Luzulo-Abietetum, Abieti-Fagetum, Seslerio- und Taxo-Fagetum in der Liste 2021 offen.
-- Kürzel der Thüringer Standortskartierung (siehe 1.3); Auflösung der Baumartenkürzel im TLWJF-Steckbrief 9150 an einer ThüringenForst-Kürzelliste prüfen.
+- ~~Kürzel der Thüringer Standortskartierung (siehe 1.3)~~ – teilweise erledigt 2026-12-19: Auflösung aus den Klartexten des Tabellenwerks in `waldbau/baumartenwahl-tabellenwerk-thueringen.md` (eigene Herleitung, amtliche Legende fehlt). Offen: Auflösung der Baumartenkürzel im TLWJF-Steckbrief 9150 an einer ThüringenForst-Kürzelliste prüfen; dazu die im Tabellenwerk nicht aufgelösten Kürzel KB, EL, WO, WLI, EB, AS, BAH (Baumartenschlüssel FA 2010).
+- Baumartenwahl nach Tabellenwerk, Folgefragen (2026-12-19):
+  - Gibt es eine Fortschreibung des Tabellenwerks (Stand Juni 2015, WETTREG A1B) mit neueren Szenarien oder Modellbündeln?
+  - 155 Standortskürzel der Open-Data-Standortskarte fehlen im Tabellenwerk (2,3 % der kartierten Fläche, größte ZGg3U, BMG1, MGg2U, BMS1). Welche ähnliche Standortseinheit gilt für sie?
+  - Bedeutung der Felder W_STUFE, MESOKLIMA, NWSK und der STD_GRUPPE-Kürzel (z. B. K) der Standortskarte.
+  - Flächengewichtete Anteile der Zieltypen je Klimabereich (Tabellenwerk mit Standortskarte und Klimabereichskarte verschneiden).
+  - Widerspruch zur Synopse „Fichte auf azonalen Standorten gemieden“: Das Tabellenwerk nennt Fichte auf Mooren und Gebirgs-Quellmulden als Hauptbaumart. Begriff klären.
+  - Mitteilungen 30/2010 (Frischbier & Profft; Arenhövel & Kahlert): Herleitung der Klimabereiche, Grundlage beider Hefte.
 - ~~PNV-Flächenanteile (Bushart & Suck 2008); Einordnung Bergmischwald/Fichte im Thüringer Wald~~ – erledigt mit `bushart-suck-2008-pnv-thueringen` (Buchenwald-Einheiten ≈ 88 % der Landesfläche; herrschende Fichte nur im Fichten-Moorwald S 20, 13,1 km²; Hochmontanstufe buchendominierter Wollreitgras-Fichten-Tannen-Buchenwald). Offen bleibt: NABU-Urwaldstudie.
 - PNV-Folgefragen: digitale Geometrien der PNV-Karte (Kartiereinheiten 1:250.000 bzw. 1:50.000) für die Simulation; Standortpotenzial von Schlucht- und Hangwäldern und Fichten-Moorwald (im Werk ohne Angabe); eigener Eintrag zum Linden-Buchen-Mischwald des Thüringer Beckens (N 7/N 7L, ≈ 12 % der Landesfläche, Deutung Hofmann gegen Türk); PNV-Projektion für künftiges Klima in Thüringen; Druckfehler N 41P („2,7 %“ statt 0,27 %, S. 56) bei Zitaten beachten.
 - Niederschlag Hainich: 600–800 mm gegenüber 590–700 mm; DWD-Stationen 1991–2020 als Referenz. Teilweise beantwortet: Die amtliche Naturraumbeschreibung nennt für 3.2 Hainich-Dün-Hainleite 500 bis über 720 mm, meist um 650 mm (Reihe 1961–1990; `hiekel-2004-naturraeume-thueringens`, S. 172). Das schließt beide Websitewerte ein. Werte für 1991–2020 fehlen noch.
 - Langzeitdaten zur Sukzession auf ungeräumten Borkenkäferflächen ab 2018; Vorrat je Baumart nach BWI 2022 für Thüringen (Fichte 384 Vfm/ha stammt aus BWI 3).
 - Schwarzspecht-Schwellen für Kiefer (BHD über 40 cm, 80–90 Jahre): Seitenangabe in `kiefernforst-buntsandstein.md` prüfen.
+- Thüringer Bewertungsschema für den Erhaltungszustand der Wald-LRT liegt nur in der Fassung vom 03.05.2004 vor (`tlwjf-2004-bewertung-ehz-wald-lrt-thueringen`); neuere Fassung suchen. Lücke im Schema: Biotopbäume 1–3 je ha ohne Stufe bei den übrigen LRT. Ein Bogen für 91G0 fehlt.
+- ~~Thüringer statt sächsischer Bewertungsschwellen in den Waldtypen-Einträgen~~ – am 19.12.2026 in allen Wald-LRT-Einträgen und in `waldtypen/ffh-wald-lrt-bewertung-thueringen.md` ergänzt.
+- Wuchsgebietstabelle in `waldtypen/ueberblick-wuchsgebiete-thueringen.md` nennt 10 der 14 Thüringer Wuchsgebiete; Wuchsbezirke von 7, 12, 13, 14 aus den Herkunftsempfehlungen oder der Standortskartierung ergänzen.
 
 ### 4.12 Ernte- und Arbeitsverfahren
 
@@ -377,6 +402,7 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
   - Hainich-Fläche: Die Bildunterschrift im Buch nennt etwa 22.000 ha [S. 175]; das ist ein dritter Wert neben 15.000 ha (Universität Göttingen) und 130 km² (Nationalpark). Siehe 4.11.
 - Gipfelhöhen (Großer Beerberg, Schneekopf, Fahner Höhe) amtlich aus dem DGM. Das Buch von Hiekel et al. 2004 nennt 982 m, 978 m und 413 m (S. 43, 185); die DGM-Prüfung steht aus.
 - Baumartenzusammensetzung je Szenarioraum (Thünen- und DLR-Baumartenkarte).
+- Forstliche Klimabereiche Thüringens (1971–2000 und 2041–2070) als Geodaten: weder im WMS „FORST“ noch in der Open-Data-Standortskarte enthalten, nur im Forstamts-GIS. Beim FFK Gotha erfragen; sonst Anhang A/B des Tabellenwerks digitalisieren oder aus DWD-Rastern (Tage über 10 °C, klimatische Wasserbilanz April–September) mit den Schwellen aus Abb. 1 des Erläuterungshefts neu berechnen (siehe `waldbau/baumartenwahl-tabellenwerk-thueringen.md`).
 - FFH-Stichproben hängen vom Startpunkt des 300-m-Rasters ab; für kleine Räume echte Flächenverschneidung rechnen (auch für die Hainich-Löcher, siehe 2.2); NSG-, LSG- und Biosphärenreservatsflächen amtlich lesen.
 - Klimareport Mitteldeutschland: Trockenperioden S. 4 gegenüber S. 27; DWD-Raster 1991–2020 (Auflösung, Version).
 - LRT-Karte 1:5.000 und BÜK200 Thüringen als Download; Sentinel-Daten im Copernicus Data Space (Format, Bezug).

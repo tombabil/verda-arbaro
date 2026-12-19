@@ -4,7 +4,7 @@ thema: waldtypen
 status: umstritten
 stand: 2026-12-19
 geltung: Thüringen, Beispielraum Hainich-Dün
-quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, nlp-hainich-2026-website, uni-goettingen-2026-hainich-untersuchungsgebiet, thuernphg-1997-hainich, thueringenforst-2015-baumartenempfehlung-tabellenwerk, dwd-2024-klimamittel-1991-2020, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, schall-2018-bewirtschaftung-biodiversitaet-buche, hessenmoeller-2018-buchenplenterwald-thueringen, nlp-hainich-2026-wildkatze, thueringenforst-2024-waldschutzinfo-eschentriebsterben, dierschke-2014-sukzession-kahlschlag, ffk-gotha-2024-bwi4-thueringen, gvbl-th-2019-nr9-naturschutzrecht, tlubn-2026-schutzgebiete-datensatz, thueringenforst-2026-forstliche-geodaten, bushart-suck-2008-pnv-thueringen, hiekel-2004-naturraeume-thueringens]
+quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, nlp-hainich-2026-website, uni-goettingen-2026-hainich-untersuchungsgebiet, thuernphg-1997-hainich, thueringenforst-2015-baumartenempfehlung-tabellenwerk, dwd-2024-klimamittel-1991-2020, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, schall-2018-bewirtschaftung-biodiversitaet-buche, hessenmoeller-2018-buchenplenterwald-thueringen, nlp-hainich-2026-wildkatze, thueringenforst-2024-waldschutzinfo-eschentriebsterben, dierschke-2014-sukzession-kahlschlag, ffk-gotha-2024-bwi4-thueringen, gvbl-th-2019-nr9-naturschutzrecht, tlubn-2026-schutzgebiete-datensatz, thueringenforst-2026-forstliche-geodaten, bushart-suck-2008-pnv-thueringen, hiekel-2004-naturraeume-thueringens, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen]
 ---
 
 # Waldmeister-Buchenwald und Orchideen-Kalkbuchenwald (Hainich)
@@ -78,6 +78,8 @@ Wissenschaftliche Namen der übrigen Tiere stehen nicht in diesen Quellen; siehe
 | Mindest-Buchenanteil Thüringer Buchen-LRT bei Eichen-Beteiligung | 30 % (≥ 30 % im Oberstand oder > 30 % der Fläche im Zwischen-/Unterstand) | Thüringen | [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Einleitung S. 4 (PDF-S. 5), Abschnitt 3.3.1] |
 
 ## Erhaltungszustand
+
+Thüringer Bewertungsschema (Nachtrag 19.12.2026): Die Forstverwaltung bewertet einzelne Flächen nach einem eigenen Schema von 2004 [tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, S. 2]. 9130 teilt die Matrix mit 9110 (Biotop- und Altbäume A > 6, B > 3, C < 3 je ha; starkes Totholz A > 3, B > 1, C < 1; Wege C über 35 lfm/ha) [ebd., Matrix S. 1 von 5]. 9150 hat eine eigene Matrix: Raumstruktur A nur bei zwei- oder mehrschichtigem Baumholz auf ganzer Fläche, Biotopbäume C < 1 je ha, Wege C über 25 lfm/ha, A bei den Beeinträchtigungen nur ohne Bewirtschaftung und ohne Weg [ebd., Matrix S. 3 von 5]. Übersicht: `ffh-wald-lrt-bewertung-thueringen.md`.
 
 Kontinentale Region: 9130 günstig, sich verbessernd; 9150 günstig, 2019 stabil, 2025 sich verbessernd [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder; hlnug-2025-lrt-vergleich-he-de, Tabelle]. Thüringer Landeswerte nicht gefunden.
 

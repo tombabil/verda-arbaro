@@ -4,7 +4,7 @@ thema: oekonomie
 status: belegt
 stand: 2026-12-19
 geltung: Thüringen (Landesrichtlinie 2025) und Deutschland (Bundesprogramm KWM)
-quellen: [tmuenf-2025-frl-forst, bmel-2023-rl-kwm, fnr-2026-kwm-meldung, pefc-2026-jahresbericht-2025, pefc-thueringen-2025-waldbericht, bmleh-2026-tbn-forst-2024, wbw-2021-anpassung-klimawandel]
+quellen: [tmuenf-2025-frl-forst, bmel-2023-rl-kwm, fnr-2026-kwm-meldung, pefc-2026-jahresbericht-2025, pefc-thueringen-2025-waldbericht, bmleh-2026-tbn-forst-2024, wbw-2021-anpassung-klimawandel, thueringenforst-2026-herkunftsempfehlungen]
 ---
 
 # Förderung in Thüringen und vom Bund
@@ -40,6 +40,8 @@ Thüringer Waldbesitzer können vor allem zwei Förderwege nutzen. Erstens die T
 | Bekämpfung von Schadorganismen | bis 80 %, Besitz bis 20 ha 90 % (bis 31.12.2028) | ebd. |
 
 Wichtige Bedingungen: Kulturen brauchen mindestens 40 % Laubholz; Kahlschläge ohne Schadereignis und Nachbesserungen nach Wildverbiss werden nicht gefördert; auf Flächen über 1 ha höchstens 75 % einer Baumart; Einzelschutz nur ohne Kunststoff [tmuenf-2025-frl-forst, A 3 und A 4, S. 5]. Geförderte Wege sind zwölf Jahre, andere Investitionen fünf Jahre zweckgebunden [tmuenf-2025-frl-forst, S. 22].
+
+Herkunft (Nachtrag 19.12.2026): Nach den Herkunftsempfehlungen von ThüringenForst werden öffentlich geförderte Wiederaufforstungen und Erstaufforstungen nur bezuschusst, wenn das Vermehrungsgut diesen Empfehlungen entspricht [thueringenforst-2026-herkunftsempfehlungen, S. 8]; ob die Förderrichtlinie 2025 das selbst ausdrücklich verlangt, wurde nicht geprüft. Siehe `wissen/waldbau/herkunftswahl-vermehrungsgut-thueringen.md`.
 
 ### Bundesprogramm KWM
 

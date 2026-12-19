@@ -3,8 +3,8 @@ titel: Holzerlöse in Thüringen – was frei belegt ist und was fehlt
 thema: oekonomie
 status: umstritten
 stand: 2026-12-19
-geltung: Thüringen, Staatswald (ThüringenForst AöR), 2014–2024; Ersatzwerte Sachsen-Anhalt und Deutschland
-quellen: [thueringenforst-geschaeftsberichte-2015-2024, lzw-st-2025-holzpreisstatistik, destatis-2026-erzeugerpreise-holz, pefc-thueringen-2025-waldbericht]
+geltung: Thüringen, Staatswald (ThüringenForst AöR), 2004–2024; Ersatzwerte Sachsen-Anhalt und Deutschland
+quellen: [thueringenforst-geschaeftsberichte-2015-2024, lzw-st-2025-holzpreisstatistik, destatis-2026-erzeugerpreise-holz, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht]
 ---
 
 # Holzerlöse in Thüringen – was frei belegt ist und was fehlt
@@ -20,7 +20,7 @@ Thüringer Holzpreise nach Sortiment, also nach Baumart, Güte- und Stärkeklass
 **Warum Sortimentspreise fehlen.** Eine Holzpreisstatistik nach Sortimenten ist für Thüringen nicht frei veröffentlicht. Geprüft wurden:
 - die Geschäftsberichte 2015–2024 (dort nur Mittelwerte und für 2017 eine Rangfolge der Baumarten als Grafik);
 - die ThüringenForst-Webseiten;
-- der PEFC-Waldbericht Thüringen 2025 [pefc-thueringen-2025-waldbericht];
+- der PEFC-Waldbericht Thüringen 2025 [pefc-thueringen-2025-waldbericht]; der Vorgänger von 2015 enthält dagegen grobe Sortimentsmittel des Staatswalds 2010–2013 (siehe Zahlen) [pefc-thueringen-2015-waldbericht, S. 152];
 - eine Landtagsdrucksache zur Holzindustrie (ohne Preise);
 - die Verbandszeitschrift des Thüringer Waldbesitzerverbands (Holzmarktlage nur in Worten).
 
@@ -50,6 +50,22 @@ Weitere Thüringer Werte:
 - „Durchschnittserlös“ bzw. „Durchschnittspreis im Holzverkauf“: 2019 42,53 €/Fm (genannt erst im Bericht 2020 als Vorjahreswert), 2020 28,46, 2022 70,02 €/Fm (2021: 42,70) [thueringenforst-geschaeftsberichte-2015-2024, Berichte 2020 PDF-S. 24, 2022 PDF-S. 12]. Auch diese Reihe ist nicht widerspruchsfrei: Die Grafik „Durchschnittserlöse im Staatswald 2012–2021“ im Bericht 2021 (Abb. 2) zeigt für 2019 43,26 statt 42,53, und der Anhang desselben Berichts nennt für 2020 28,84 statt 28,46 €/Fm [thueringenforst-geschaeftsberichte-2015-2024, Bericht 2021, Abb. 2 und Anhang; Prüfvermerk 2026-12-19].
 - Innerhalb des Jahres 2021 stieg der monatliche Holzerlös in der Baumart Fichte (verkaufte Leitsortimente) von 25,06 €/Fm im Januar auf 62,24 €/Fm im Dezember [thueringenforst-geschaeftsberichte-2015-2024, Bericht 2021, PDF-S. 14, Abb. 3].
 - 2024: Holzerlöse 179,4 Mio. € bei 2,9 Mio. Fm Verkaufsmenge [thueringenforst-geschaeftsberichte-2015-2024, Bericht 2024, Lagebericht]. Rein rechnerisch ergibt das etwa 62 €/Fm über alle Sortimente einschließlich Selbstwerbung (eigene Division).
+
+**Ältere Thüringer Sortimentsmittel, Staatswald 2010–2013 (einschließlich Selbstwerbung und Stockverkauf), €/Efm** [pefc-thueringen-2015-waldbericht, S. 152, Abb. 4.47]. Der PEFC-Waldbericht 2015 gibt als einzige gefundene Thüringer Quelle Mittelerlöse nach Sortimentsgruppe und Baumart an, allerdings ohne Güte- und Stärkeklassen:
+
+| Sortimentsgruppe, Baumart | 2010 | 2011 | 2012 | 2013 |
+|---|---|---|---|---|
+| Stammholz (Lang-, Abschnitts-, Palettenholz) Fichte | 66 | 80 | 78 | 78 |
+| Stammholz Kiefer | 52 | 66 | 64 | 64 |
+| Stammholz Buche | 55 | 61 | 64 | 63 |
+| Stammholz Eiche | 89 | 114 | 106 | 116 |
+| Industrieholz lang Buche | 39 | 47 | 46 | 43 |
+| Industrieholz lang Fichte | 34 | 43 | 42 | 37 |
+| Industrieholz kurz und Sonstiges Fichte | 25 | 31 | 32 | 33 |
+| Industrieholz kurz und Sonstiges Buche | 24 | 27 | 27 | 29 |
+| alle Sortimente | 47,0 | 57,0 | 59,6 | 59,0 |
+
+2013 verkaufte der Staatswald 1.143.652 Efm, davon 55 % als Stammholz [pefc-thueringen-2015-waldbericht, S. 152]. Nach Tab. 4.50 desselben Berichts lag der Durchschnittserlös im Landeswald 2004 bei 35,0, 2009 bei 39,0 und 2013 bei 59,0 €/fm, die Holzerntekosten bei 25,40, 22,09 und 23,00 €/fm, der DB I also bei 9,60, 16,91 und 36,00 €/fm [pefc-thueringen-2015-waldbericht, S. 148]. Ob diese Reihe genauso abgegrenzt ist wie die Lageberichtswerte ab 2015 (ohne Selbstwerbung), sagt der Bericht nicht; die 2013er Erntekosten von 23,00 €/fm liegen unter allen Werten 2015–2024 der Tabelle oben.
 
 **Ersatz für Sortimentspreise, Sachsen-Anhalt, Mittel 2022–2024, €/Fm o. R.** [lzw-st-2025-holzpreisstatistik, S. 1–3]:
 - Fichte B 2b: 95; Fichte C 2b: 81; Fichten-Industrieholz: 44,73; alle Fichtensorten: 64,63.
