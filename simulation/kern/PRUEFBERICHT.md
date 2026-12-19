@@ -730,3 +730,26 @@ $ node --test simulation/kern/test/
 ℹ todo 0
 ℹ duration_ms 7111.158196
 ```
+
+## 12. Kopplung (Betriebsmodul)
+
+Für das Betriebsmodul (`../betrieb/`) hat der Kern optionale Eingänge erhalten. Ohne sie rechnet er wie bisher.
+
+**Neue Schnittstellen**
+
+- `schritt(bestand, jahr, zufall, optionen)`, `simuliere(…, optionen)`, `verjuengungInsGleichgewicht(bestand, optionen)`:
+  - `optionen.wild = { <art>: [{ zuwachsfaktor, zusatzsterberate }, …] }` je Höhenklasse der Verjüngungsschicht (Ausgabe `verbiss().arten` des Wildmoduls, `../wild/KOPPLUNG.md`): Überleben der Klasse × (1 − zusatzsterberate), Höhenzuwachs × zuwachsfaktor. Fehlt eine Art oder Klasse, wirkt nichts.
+  - `optionen.zuwachsfaktor = { <art>: f }` (Dürre, Ereignismodul): Grundflächenzuwachs × f. Nur beim Zuwachsniveau 2002–2012 zulässig; beim Niveau 2012–2022 sind die Trockenjahre schon im Zuwachsmodell enthalten, der Kern wirft dann einen Fehler (keine Doppelzählung).
+  - Rückgabe zusätzlich `einwuchsV` (Volumen der eingewachsenen Bäume, in `zuwachsV` enthalten) und `totholzAbbau` (m³/ha des Jahres) für die Bilanzen.
+- `verjuengungReferenzAesung(standort)`: Pflanzen je ha der Höhenklassen 0,1–0,5 und 0,5–1,3 m im Gleichgewicht bei Ansamungskalibrierung (mittlere Thüringer Grundfläche, Bodenlicht der Kalibrierung, mittlere Artenanteile). Bezugsgröße für die Verdünnung des Verbisses (`angebotsfaktorAusVerjuengung` des Wildmoduls). Auch in `kenngroessen()` als `verjuengungReferenzAesung`.
+- `wendeAbgaengeAn(bestand, abgaenge, { aufarbeiten })` (`kopplung.js`): wendet die Abgangsliste des Ereignismoduls an. Ganze Abgänge entfernen den Datensatz, anteilige verringern `n`. Je Ursache (oder für alle) wird entschieden, ob das Holz aufgearbeitet wird (Schadholz für die Wirtschaft) oder als Totholz im Bestand bleibt. Rückgabe mit Volumen je Stamm zum Zeitpunkt des Abgangs.
+- `markiereSchaele(bestand, wahrscheinlichkeiten, jahr, zufall)`: setzt das neue Baummerkmal `geschaelt = jahr` (Schäle, Wildmodul); fehlt es, ist der Baum ungeschält. Bereits geschälte Bäume ziehen keinen Zufallswert.
+- Ausgelagert ohne Änderung der Rechnung: `ansamungsrate` liegt jetzt in `verjuengung.js` (wegen `verjuengungReferenzAesung`), `schritt.js` exportiert sie weiter.
+
+**Rückwärtsverträglichkeit**
+
+- Alle 42 Prüfungen des Kerns laufen unverändert (keine Toleranz geändert).
+- Fingerabdruck (SHA-256 über Bäume, Verjüngung, Totholz und Rückgaben von `schritt` für Ertragstafel- und Plenterläufe über 30 Jahre) vor und nach der Änderung gleich, nach Herausnahme des neuen Felds `verjuengungReferenzAesung` aus `kenngroessen()`.
+- `../betrieb/test/kopplung.test.js`: `schritt` ohne Optionen, mit `{}`, mit `wild: null` und mit einem Wild ohne Wirkung (Faktor 1, Zusatzsterblichkeit 0) ergibt denselben Bestand; Zuwachsfaktor 1 ändert nichts.
+
+**Kenngröße für die Verdünnung.** `verjuengungReferenzAesung` hängt nur vom Standort (Ansamungsquelle, Samenhintergrund) ab: für den BWI-Standardstandort rund 410 Pflanzen/ha, für buchendominierte Bestände mit Exploratorien-Ansamung und Hainich-Samenhintergrund rund 290 Pflanzen/ha. Weil die Pflanzenzahlen der Schicht ein wirksamer Parameter und viel kleiner als wirkliche Keimlingszahlen sind, ist nur das Verhältnis zur Bezugsgröße sinnvoll, nicht die absolute Zahl. Eine Pflanzung mit wirklichen Stückzahlen (Tausende je ha) treibt das Verhältnis weit über die Bezugsgröße; der Verbiss wird dann stark verdünnt (Betriebsmodul, Prüfbericht).

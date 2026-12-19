@@ -1,0 +1,337 @@
+{
+  "id": "wenige-hektar",
+  "name": "Wenige Hektar",
+  "beschreibung": "Kleinprivatwald mit 5 ha in einer Jagdgenossenschaft: Fichten-Altbestand 3 ha (submontan) und Buchen-Mischbestand 2 ha. Verglichen werden Fichtenumbau durch Vorausverjüngung von Buche und Tanne unter Schirm (mit und ohne Zaun) und Nichtstun.",
+  "jahre": 30,
+  "betrieb": {
+    "name": "Kleinprivatwald 5 ha",
+    "startjahr": 2027,
+    "grad": "realistisch",
+    "kasse": 0,
+    "wuchsgebiet": 54,
+    "rotwildgebiet": null,
+    "fixkosten": {
+      "betreuung": true,
+      "fbg": true,
+      "versicherung": {
+        "haftpflicht": true,
+        "waldbrand": true
+      }
+    },
+    "bestaende": [
+      {
+        "id": "fichte",
+        "name": "Fichten-Altbestand",
+        "flaeche": 3,
+        "standort": {
+          "hoehenstufe": "submontan"
+        },
+        "start": {
+          "typ": "ertragstafel",
+          "alter": 80,
+          "teile": [
+            {
+              "art": "fichte",
+              "tafel": "fi-h31",
+              "anteil": 1
+            }
+          ]
+        }
+      },
+      {
+        "id": "buche",
+        "name": "Buchen-Mischbestand",
+        "flaeche": 2,
+        "standort": {
+          "hoehenstufe": "submontan"
+        },
+        "start": {
+          "typ": "ertragstafel",
+          "alter": 90,
+          "teile": [
+            {
+              "art": "buche",
+              "tafel": "bu-h285",
+              "anteil": 0.7
+            },
+            {
+              "art": "alh",
+              "tafel": "bu-h285",
+              "anteil": 0.2
+            },
+            {
+              "art": "eiche",
+              "tafel": "ei-h24",
+              "anteil": 0.1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "erlaeuterung": {
+    "tafeln": "Ertragstafeln NW-FVA 2024 (Kennungen et-fi-h31-*, et-bu-h285-*, et-ei-h24-*), jeweils die Tafel nächst der Thüringer Mittelbonität der Art (Kern: bonitaet_mittel_thueringen_m). ALH nach der Buchentafel (Kern, Spielannahme 9).",
+    "mischung": "Stammzahlanteile 70/20/10 % im Buchen-Mischbestand sind eine Vorgabe des Szenarios, keine Naturzahl.",
+    "wuchsgebiet": "Vogtland (54), submontane Fichtenlage; bestimmt nur die Grundsteuer.",
+    "plan": "Eingriffsstärken, Jahre und Zaundauer sind Spielerentscheidungen. Schirmstellung und Schirmlichtung als Niederdurchforstung der Fichte (die Hochdurchforstung des Kerns schützt einmal gewählte Z-Bäume dauerhaft und kann den Schirm deshalb nicht weiter lichten), Räumung als Kahlhieb nur der Fichte. Pflanzenzahlen aus der DO Waldbau Anlage 8 (wbvth-pflanz-buche-beimischung, wbvth-pflanz-tanne-voranbau)."
+  },
+  "plaene": {
+    "nichts_tun": {
+      "name": "Nichts tun",
+      "aufarbeitung": false,
+      "aktionen": []
+    },
+    "fichtenumbau_zaun": {
+      "name": "Fichtenumbau mit Zaun",
+      "aufarbeitung": true,
+      "aktionen": [
+        {
+          "jahre": [
+            1
+          ],
+          "eingriff": {
+            "bestand": "fichte",
+            "regel": "niederdurchforstung",
+            "optionen": {
+              "staerke": 0.4
+            }
+          }
+        },
+        {
+          "jahre": [
+            1
+          ],
+          "pflanzung": {
+            "bestand": "fichte",
+            "baumart": "buche",
+            "stueckJeHa": {
+              "kennung": "wbvth-pflanz-buche-beimischung"
+            },
+            "foerderung": {
+              "antragVorBeginn": true,
+              "bedingungen": {
+                "anteile": {
+                  "buche": 55,
+                  "tanne": 45
+                }
+              }
+            }
+          }
+        },
+        {
+          "jahre": [
+            1
+          ],
+          "pflanzung": {
+            "bestand": "fichte",
+            "baumart": "tanne",
+            "stueckJeHa": {
+              "kennung": "wbvth-pflanz-tanne-voranbau"
+            },
+            "foerderung": {
+              "antragVorBeginn": true,
+              "bedingungen": {
+                "anteile": {
+                  "buche": 55,
+                  "tanne": 45
+                }
+              }
+            }
+          }
+        },
+        {
+          "jahre": [
+            1
+          ],
+          "zaun": {
+            "bestand": "fichte",
+            "gewartet": true,
+            "foerderung": {
+              "antragVorBeginn": true
+            }
+          }
+        },
+        {
+          "jahre": [
+            11
+          ],
+          "zaunAbbau": {
+            "bestand": "fichte"
+          }
+        },
+        {
+          "jahre": [
+            8
+          ],
+          "eingriff": {
+            "bestand": "fichte",
+            "regel": "niederdurchforstung",
+            "nurArten": [
+              "fichte"
+            ],
+            "optionen": {
+              "staerke": 0.3
+            }
+          }
+        },
+        {
+          "jahre": [
+            15
+          ],
+          "eingriff": {
+            "bestand": "fichte",
+            "regel": "niederdurchforstung",
+            "nurArten": [
+              "fichte"
+            ],
+            "optionen": {
+              "staerke": 0.4
+            }
+          }
+        },
+        {
+          "jahre": [
+            22
+          ],
+          "eingriff": {
+            "bestand": "fichte",
+            "regel": "kahlhieb",
+            "nurArten": [
+              "fichte"
+            ]
+          }
+        },
+        {
+          "jahre": [
+            3,
+            13,
+            23
+          ],
+          "eingriff": {
+            "bestand": "buche",
+            "regel": "hochdurchforstung",
+            "optionen": {
+              "staerke": 0.2
+            }
+          }
+        }
+      ]
+    },
+    "fichtenumbau_ohne_zaun": {
+      "name": "Fichtenumbau ohne Zaun",
+      "aufarbeitung": true,
+      "aktionen": [
+        {
+          "jahre": [
+            1
+          ],
+          "eingriff": {
+            "bestand": "fichte",
+            "regel": "niederdurchforstung",
+            "optionen": {
+              "staerke": 0.4
+            }
+          }
+        },
+        {
+          "jahre": [
+            1
+          ],
+          "pflanzung": {
+            "bestand": "fichte",
+            "baumart": "buche",
+            "stueckJeHa": {
+              "kennung": "wbvth-pflanz-buche-beimischung"
+            },
+            "foerderung": {
+              "antragVorBeginn": true,
+              "bedingungen": {
+                "anteile": {
+                  "buche": 55,
+                  "tanne": 45
+                }
+              }
+            }
+          }
+        },
+        {
+          "jahre": [
+            1
+          ],
+          "pflanzung": {
+            "bestand": "fichte",
+            "baumart": "tanne",
+            "stueckJeHa": {
+              "kennung": "wbvth-pflanz-tanne-voranbau"
+            },
+            "foerderung": {
+              "antragVorBeginn": true,
+              "bedingungen": {
+                "anteile": {
+                  "buche": 55,
+                  "tanne": 45
+                }
+              }
+            }
+          }
+        },
+        {
+          "jahre": [
+            8
+          ],
+          "eingriff": {
+            "bestand": "fichte",
+            "regel": "niederdurchforstung",
+            "nurArten": [
+              "fichte"
+            ],
+            "optionen": {
+              "staerke": 0.3
+            }
+          }
+        },
+        {
+          "jahre": [
+            15
+          ],
+          "eingriff": {
+            "bestand": "fichte",
+            "regel": "niederdurchforstung",
+            "nurArten": [
+              "fichte"
+            ],
+            "optionen": {
+              "staerke": 0.4
+            }
+          }
+        },
+        {
+          "jahre": [
+            22
+          ],
+          "eingriff": {
+            "bestand": "fichte",
+            "regel": "kahlhieb",
+            "nurArten": [
+              "fichte"
+            ]
+          }
+        },
+        {
+          "jahre": [
+            3,
+            13,
+            23
+          ],
+          "eingriff": {
+            "bestand": "buche",
+            "regel": "hochdurchforstung",
+            "optionen": {
+              "staerke": 0.2
+            }
+          }
+        }
+      ]
+    }
+  }
+}

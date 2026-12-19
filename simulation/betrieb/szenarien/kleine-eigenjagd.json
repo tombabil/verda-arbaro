@@ -1,0 +1,344 @@
+{
+  "id": "kleine-eigenjagd",
+  "name": "Kleine Eigenjagd",
+  "beschreibung": "Eigenjagdbezirk mit 80 ha Buchen-Dauerwald (Plenterstruktur nach der Thüringer Stammzahlkurve) in zehn Abteilungen zu 8 ha. Verglichen werden Plenterhiebe im Zehnjahresrhythmus (je Jahr eine Abteilung) und Stilllegung.",
+  "jahre": 50,
+  "betrieb": {
+    "name": "Eigenjagd 80 ha Buchen-Dauerwald",
+    "startjahr": 2027,
+    "grad": "realistisch",
+    "kasse": 0,
+    "wuchsgebiet": 35,
+    "rotwildgebiet": null,
+    "fixkosten": {
+      "betreuung": true,
+      "fbg": true,
+      "versicherung": {
+        "haftpflicht": true,
+        "waldbrand": true
+      },
+      "zertifizierung": "pefc"
+    },
+    "bestaende": [
+      {
+        "id": "abt-01",
+        "name": "Abteilung 1",
+        "flaeche": 8,
+        "standort": {
+          "hoehenstufe": "submontan",
+          "ansamungQuelle": "buchen_dauerwald",
+          "ansamungHintergrund": {
+            "kern": "exploratorien.einwuchs.artenanteile_einwuchs"
+          }
+        },
+        "start": {
+          "typ": "plenter",
+          "art": "buche",
+          "zieldurchmesser": 65
+        }
+      },
+      {
+        "id": "abt-02",
+        "name": "Abteilung 2",
+        "flaeche": 8,
+        "standort": {
+          "hoehenstufe": "submontan",
+          "ansamungQuelle": "buchen_dauerwald",
+          "ansamungHintergrund": {
+            "kern": "exploratorien.einwuchs.artenanteile_einwuchs"
+          }
+        },
+        "start": {
+          "typ": "plenter",
+          "art": "buche",
+          "zieldurchmesser": 65
+        }
+      },
+      {
+        "id": "abt-03",
+        "name": "Abteilung 3",
+        "flaeche": 8,
+        "standort": {
+          "hoehenstufe": "submontan",
+          "ansamungQuelle": "buchen_dauerwald",
+          "ansamungHintergrund": {
+            "kern": "exploratorien.einwuchs.artenanteile_einwuchs"
+          }
+        },
+        "start": {
+          "typ": "plenter",
+          "art": "buche",
+          "zieldurchmesser": 65
+        }
+      },
+      {
+        "id": "abt-04",
+        "name": "Abteilung 4",
+        "flaeche": 8,
+        "standort": {
+          "hoehenstufe": "submontan",
+          "ansamungQuelle": "buchen_dauerwald",
+          "ansamungHintergrund": {
+            "kern": "exploratorien.einwuchs.artenanteile_einwuchs"
+          }
+        },
+        "start": {
+          "typ": "plenter",
+          "art": "buche",
+          "zieldurchmesser": 65
+        }
+      },
+      {
+        "id": "abt-05",
+        "name": "Abteilung 5",
+        "flaeche": 8,
+        "standort": {
+          "hoehenstufe": "submontan",
+          "ansamungQuelle": "buchen_dauerwald",
+          "ansamungHintergrund": {
+            "kern": "exploratorien.einwuchs.artenanteile_einwuchs"
+          }
+        },
+        "start": {
+          "typ": "plenter",
+          "art": "buche",
+          "zieldurchmesser": 65
+        }
+      },
+      {
+        "id": "abt-06",
+        "name": "Abteilung 6",
+        "flaeche": 8,
+        "standort": {
+          "hoehenstufe": "submontan",
+          "ansamungQuelle": "buchen_dauerwald",
+          "ansamungHintergrund": {
+            "kern": "exploratorien.einwuchs.artenanteile_einwuchs"
+          }
+        },
+        "start": {
+          "typ": "plenter",
+          "art": "buche",
+          "zieldurchmesser": 65
+        }
+      },
+      {
+        "id": "abt-07",
+        "name": "Abteilung 7",
+        "flaeche": 8,
+        "standort": {
+          "hoehenstufe": "submontan",
+          "ansamungQuelle": "buchen_dauerwald",
+          "ansamungHintergrund": {
+            "kern": "exploratorien.einwuchs.artenanteile_einwuchs"
+          }
+        },
+        "start": {
+          "typ": "plenter",
+          "art": "buche",
+          "zieldurchmesser": 65
+        }
+      },
+      {
+        "id": "abt-08",
+        "name": "Abteilung 8",
+        "flaeche": 8,
+        "standort": {
+          "hoehenstufe": "submontan",
+          "ansamungQuelle": "buchen_dauerwald",
+          "ansamungHintergrund": {
+            "kern": "exploratorien.einwuchs.artenanteile_einwuchs"
+          }
+        },
+        "start": {
+          "typ": "plenter",
+          "art": "buche",
+          "zieldurchmesser": 65
+        }
+      },
+      {
+        "id": "abt-09",
+        "name": "Abteilung 9",
+        "flaeche": 8,
+        "standort": {
+          "hoehenstufe": "submontan",
+          "ansamungQuelle": "buchen_dauerwald",
+          "ansamungHintergrund": {
+            "kern": "exploratorien.einwuchs.artenanteile_einwuchs"
+          }
+        },
+        "start": {
+          "typ": "plenter",
+          "art": "buche",
+          "zieldurchmesser": 65
+        }
+      },
+      {
+        "id": "abt-10",
+        "name": "Abteilung 10",
+        "flaeche": 8,
+        "standort": {
+          "hoehenstufe": "submontan",
+          "ansamungQuelle": "buchen_dauerwald",
+          "ansamungHintergrund": {
+            "kern": "exploratorien.einwuchs.artenanteile_einwuchs"
+          }
+        },
+        "start": {
+          "typ": "plenter",
+          "art": "buche",
+          "zieldurchmesser": 65
+        }
+      }
+    ]
+  },
+  "erlaeuterung": {
+    "start": "Stammzahlkurve N = a·d^(−4/3) mit a = stammzahlkurve-parameter-a-zd65-th (Kern, koeffizienten.json → literatur), Zieldurchmesser 65 cm, Thüringer Mittelbonität der Buche; Ansamung für buchendominierte Bestände (Exploratorien) wie in den Dauerwald-Tests des Kerns; Samenhintergrund = Artenanteile des Einwuchses im Hainich (koeffizienten.json → exploratorien.einwuchs.artenanteile_einwuchs).",
+    "abteilungen": "Zehn gleiche Abteilungen, damit jedes Jahr eine Abteilung im Hieb ist (Hiebszug); das ist eine Vorgabe des Szenarios.",
+    "wuchsgebiet": "Nordthüringisches Trias-Hügelland (35, Hainich); bestimmt nur die Grundsteuer.",
+    "jagd": "80 ha zusammenhängend: Eigenjagd (Wildmodul, jagd-eigenjagd-mindestgroesse-th). Ohne Abschussvorgabe gilt der landesübliche, bestandserhaltende Abschuss des Wildmoduls."
+  },
+  "plaene": {
+    "plenterwald": {
+      "name": "Plenterhiebe im Zehnjahresrhythmus",
+      "aufarbeitung": true,
+      "aktionen": [
+        {
+          "jahre": {
+            "ab": 1,
+            "alle": 10
+          },
+          "eingriff": {
+            "bestand": "abt-01",
+            "regel": "plenterhieb",
+            "optionen": {
+              "zieldurchmesser": 65
+            }
+          }
+        },
+        {
+          "jahre": {
+            "ab": 2,
+            "alle": 10
+          },
+          "eingriff": {
+            "bestand": "abt-02",
+            "regel": "plenterhieb",
+            "optionen": {
+              "zieldurchmesser": 65
+            }
+          }
+        },
+        {
+          "jahre": {
+            "ab": 3,
+            "alle": 10
+          },
+          "eingriff": {
+            "bestand": "abt-03",
+            "regel": "plenterhieb",
+            "optionen": {
+              "zieldurchmesser": 65
+            }
+          }
+        },
+        {
+          "jahre": {
+            "ab": 4,
+            "alle": 10
+          },
+          "eingriff": {
+            "bestand": "abt-04",
+            "regel": "plenterhieb",
+            "optionen": {
+              "zieldurchmesser": 65
+            }
+          }
+        },
+        {
+          "jahre": {
+            "ab": 5,
+            "alle": 10
+          },
+          "eingriff": {
+            "bestand": "abt-05",
+            "regel": "plenterhieb",
+            "optionen": {
+              "zieldurchmesser": 65
+            }
+          }
+        },
+        {
+          "jahre": {
+            "ab": 6,
+            "alle": 10
+          },
+          "eingriff": {
+            "bestand": "abt-06",
+            "regel": "plenterhieb",
+            "optionen": {
+              "zieldurchmesser": 65
+            }
+          }
+        },
+        {
+          "jahre": {
+            "ab": 7,
+            "alle": 10
+          },
+          "eingriff": {
+            "bestand": "abt-07",
+            "regel": "plenterhieb",
+            "optionen": {
+              "zieldurchmesser": 65
+            }
+          }
+        },
+        {
+          "jahre": {
+            "ab": 8,
+            "alle": 10
+          },
+          "eingriff": {
+            "bestand": "abt-08",
+            "regel": "plenterhieb",
+            "optionen": {
+              "zieldurchmesser": 65
+            }
+          }
+        },
+        {
+          "jahre": {
+            "ab": 9,
+            "alle": 10
+          },
+          "eingriff": {
+            "bestand": "abt-09",
+            "regel": "plenterhieb",
+            "optionen": {
+              "zieldurchmesser": 65
+            }
+          }
+        },
+        {
+          "jahre": {
+            "ab": 10,
+            "alle": 10
+          },
+          "eingriff": {
+            "bestand": "abt-10",
+            "regel": "plenterhieb",
+            "optionen": {
+              "zieldurchmesser": 65
+            }
+          }
+        }
+      ]
+    },
+    "stilllegung": {
+      "name": "Stilllegung",
+      "aufarbeitung": false,
+      "aktionen": []
+    }
+  }
+}

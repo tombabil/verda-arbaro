@@ -507,3 +507,12 @@ Kennzahlen mit Status „offen“ (Stand 19.12.2026): 17 in `alltag.json` (Verme
 - Bessere Standortgröße für den Zuwachs (der Standortgradient des Kerns ist zu flach): mehrere Höhenmessbäume je Probepunkt oder Standortsdaten.
 - Lichtkoeffizienten für Fichte, Tanne, Douglasie, Lärche und die übrigen Laubhölzer; Mortalitätsmodell für unterdrückte Bäume im ungenutzten Bestand; Daten zu Verjüngung und Einwuchs im Buchen-Dauerwald.
 - Bedeutung der Abgangskennziffern 6, 8, 10 und 1111 der Bundeswaldinventur.
+
+## Aus dem Betriebsjahr und der Auswertung zu Sterblichkeit und Licht (19.12.2026)
+
+- Einheiten von Pflanzung und Verjüngungsschicht abgleichen (Zaun und Verbiss wirken sonst kaum).
+- Borkenkäfer je Höhenstufe und im zeitlichen Verlauf: jährliche Befallsmengen Thüringens aus den Geschäftsberichten von ThüringenForst auswerten.
+- Sollwert für den Einwuchs im Buchen-Plenterwald: belegbar ist eine Spanne von etwa 4 bis 17 je ha und Jahr; Herkunft des Werts 60 klären.
+- Widerspruch beim Sterben dünner Buchen (Holzwarth 1999–2007 gegen Exploratorien 2009–2016).
+- Lichtdurchlass unter älteren Fichten- und Douglasienbeständen, unter Tanne und Edellaubholz; Anhang S1 zu Hülsmann 2018; Zusatzmaterial zu Holzwarth 2013.
+- Thüringer Sortimentspreise, Pflanz- und Lohnkosten; Harvesterkosten mit aktuellem Preisstand.

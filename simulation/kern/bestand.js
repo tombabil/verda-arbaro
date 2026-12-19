@@ -5,7 +5,7 @@
 
 import { ARTEN } from './arten.js';
 import { kreisflaeche, volumen } from './modell.js';
-import { leereVerjuengung, verjuengungSumme } from './verjuengung.js';
+import { leereVerjuengung, verjuengungSumme, verjuengungReferenzAesung } from './verjuengung.js';
 
 /**
  * Neuer, leerer Bestand.
@@ -139,5 +139,7 @@ export function kenngroessen(bestand) {
     zuwachs: letzter ? { V: letzter.zuwachsV, G: letzter.zuwachsG, einwuchsN: letzter.einwuchsN } : null,
     totholz,
     verjuengung: verjuengungSumme(bestand.verjuengung),
+    // Bezugsgröße für den Angebotsfaktor (Verdünnung) des Wildmoduls, Pflanzen/ha in 0,1–1,3 m
+    verjuengungReferenzAesung: verjuengungReferenzAesung(bestand.standort),
   };
 }

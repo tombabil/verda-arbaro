@@ -49,7 +49,7 @@ Ein Baumdatensatz vertritt `n` Stämme je ha, normalerweise einen wirklichen Bau
 
 ## Jahresschritt
 
-`schritt(bestand, jahr, zufall)` verändert den Bestand und gibt `{ tote, einwuchs, zuwachsV, zuwachsG, licht }` zurück. Jede Zufallsentscheidung läuft über `zufall` (Werte in [0, 1)); der Kern ruft weder `Math.random` noch `Date` auf. Gleicher Startzustand und gleiche Zufallsfolge ergeben dasselbe Ergebnis.
+`schritt(bestand, jahr, zufall[, optionen])` verändert den Bestand und gibt `{ tote, einwuchs, zuwachsV, zuwachsG, licht, einwuchsV, totholzAbbau }` zurück (`optionen`: siehe Kopplung). Jede Zufallsentscheidung läuft über `zufall` (Werte in [0, 1)); der Kern ruft weder `Math.random` noch `Date` auf. Gleicher Startzustand und gleiche Zufallsfolge ergeben dasselbe Ergebnis.
 
 Reihenfolge:
 
@@ -89,6 +89,10 @@ Jeder Eingriff verändert den Bestand und gibt die entnommenen Bäume zurück (m
 | `niederdurchforstung(b, { staerke })` | entnimmt die schwächsten Bäume bis zum Grundflächenanteil `staerke` | Standard 0,2 |
 | `plenterhieb(b, { zieldurchmesser, a, klassenbreite, ziel })` | alle Bäume ab Zieldurchmesser, je 5-cm-Klasse den Überschuss über die Zielkurve N = a·d^(−4/3) | `stammzahlkurve-parameter-a-zd65-th` / `-zd70-th` |
 | `kahlhieb(b)` | alle Bäume; die Verjüngungsschicht bleibt | – |
+
+## Kopplung
+
+Optionale Eingänge für das Betriebsmodul (ohne sie rechnet der Kern wie bisher): `schritt(bestand, jahr, zufall, { wild, zuwachsfaktor })` mit Wildfaktoren je Art und Höhenklasse der Verjüngung und Dürre-Zuwachsfaktor (nur beim Zuwachsniveau 2002–2012); `wendeAbgaengeAn()` für Abgangslisten des Ereignismoduls; `markiereSchaele()` für das Baummerkmal `geschaelt`; `verjuengungReferenzAesung(standort)` als Bezugsgröße des Äsungsangebots. Einzelheiten: Prüfbericht, Abschnitt 12.
 
 ## Kenngrößen
 

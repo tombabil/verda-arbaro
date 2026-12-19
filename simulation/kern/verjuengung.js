@@ -5,6 +5,9 @@
 // Jedes Jahr: Ansamung in die unterste Klasse, Überleben nach Bodenlicht,
 // Aufstieg mit dem Anteil Höhenzuwachs/Klassenbreite, aus der obersten Klasse
 // Einwuchs in die Baumliste. Parameter: koeffizienten.json → verjuengung.
+// Optional wirkt Wild (Verbiss, Fegen) je Art und Höhenklasse über Faktoren aus dem Wildmodul
+// (simulation/wild/KOPPLUNG.md): Überleben × (1 − zusatzsterberate), Höhenzuwachs × zuwachsfaktor.
+// Ohne Wildangabe rechnet die Schicht genau wie zuvor.
 
 import { KOEFFIZIENTEN as K, ARTEN } from './arten.js';
 
@@ -23,6 +26,17 @@ export function leereVerjuengung() {
 export function hoehenzuwachs(art, licht, h) {
   const lz = V.ligot[V.ligot_zuordnung[art]];
   return (lz.b * Math.sqrt(h * 100)) / (1 + Math.exp(1 - licht / lz.c)) / 100;
+}
+
+/**
+ * Wildfaktoren einer Art und Höhenklasse aus der Rückgabe `verbiss.arten` des Wildmoduls
+ * ({ art: [{ zuwachsfaktor, zusatzsterberate }, … je Höhenklasse] }); null, wenn nichts angegeben ist.
+ */
+function wildFaktor(wild, art, k) {
+  if (!wild) return null;
+  const w = wild[art]?.[k];
+  if (!w) return null;
+  return { zuwachs: w.zuwachsfaktor ?? 1, sterben: w.zusatzsterberate ?? 0 };
 }
 
 /** Jährliche Sterberate der Verjüngung in Abhängigkeit vom Bodenlicht (%). */
@@ -60,8 +74,10 @@ export function ansamungsanteile(anteileOrt, hintergrund) {
  * @param {number} licht Bodenlicht in %
  * @param {object} anteile Artenanteile der Ansamung (Summe 1)
  * @param {number} ansamung Pflanzen je ha und Jahr in die unterste Klasse
+ * @param {object} [wild] Wildfaktoren je Art und Höhenklasse (Rückgabe `verbiss.arten` des Wildmoduls);
+ *   fehlt die Angabe, gilt Zuwachsfaktor 1 und Zusatzsterben 0
  */
-export function verjuengungsJahr(verj, licht, anteile, ansamung) {
+export function verjuengungsJahr(verj, licht, anteile, ansamung, wild = null) {
   const einwuchs = {};
   for (const a of ARTEN) {
     const klassen = verj[a];
@@ -71,8 +87,14 @@ export function verjuengungsJahr(verj, licht, anteile, ansamung) {
       const [lo, hiRoh] = HOEHENKLASSEN[k];
       const hi = hiRoh == null ? H_SCHWELLE : hiRoh;
       const kl = klassen[k];
-      const ueberlebt = kl.n * (1 - m);
-      const auf = Math.min(1, hoehenzuwachs(a, licht, (lo + hi) / 2) / (hi - lo));
+      const w = wildFaktor(wild, a, k);
+      let ueberlebt = kl.n * (1 - m);
+      let iH = hoehenzuwachs(a, licht, (lo + hi) / 2);
+      if (w) {
+        ueberlebt *= 1 - w.sterben;
+        iH *= w.zuwachs;
+      }
+      const auf = Math.min(1, iH / (hi - lo));
       const aufsteiger = ueberlebt * auf;
       const bleiben = ueberlebt - aufsteiger;
       const alterAlt = kl.alter + 1;
@@ -97,23 +119,58 @@ export function verjuengungSumme(verj) {
  * Setzt die Verjüngungsschicht auf den Gleichgewichtszustand bei gegebenem Licht, Artenanteilen und
  * Ansamung (für Startbestände, deren Verjüngung nicht bekannt ist). Je Klasse gilt im Gleichgewicht
  * n = Zufluss/(1 - (1 - m)(1 - p)); das Alter ist die Summe der mittleren Verweildauern der unteren
- * Klassen plus die halbe Verweildauer der eigenen Klasse.
+ * Klassen plus die halbe Verweildauer der eigenen Klasse. Mit `wild` (wie bei verjuengungsJahr) gilt das
+ * Gleichgewicht unter Wildeinfluss: Überleben (1 − m)(1 − Zusatzsterben), Aufstieg mit dem gekürzten Höhenzuwachs.
  */
-export function verjuengungGleichgewicht(verj, licht, anteile, ansamung) {
+export function verjuengungGleichgewicht(verj, licht, anteile, ansamung, wild = null) {
   for (const a of ARTEN) {
-    const m = sterberate(a, licht);
+    const m0 = sterberate(a, licht);
     let zufluss = ansamung * (anteile[a] || 0);
     let alter = 0;
     for (let k = 0; k < HOEHENKLASSEN.length; k++) {
       const [lo, hiRoh] = HOEHENKLASSEN[k];
       const hi = hiRoh == null ? H_SCHWELLE : hiRoh;
-      const p = Math.min(1, hoehenzuwachs(a, licht, (lo + hi) / 2) / (hi - lo));
-      const verweil = 1 / (1 - (1 - m) * (1 - p));
+      const w = wildFaktor(wild, a, k);
+      let iH = hoehenzuwachs(a, licht, (lo + hi) / 2);
+      let ueberleben = 1 - m0;
+      if (w) {
+        iH *= w.zuwachs;
+        ueberleben *= 1 - w.sterben;
+      }
+      const p = Math.min(1, iH / (hi - lo));
+      const verweil = 1 / (1 - ueberleben * (1 - p));
       const n = zufluss * verweil;
       verj[a][k] = { n, alter: alter + verweil / 2 };
       alter += verweil;
-      zufluss = n * (1 - m) * p;
+      zufluss = n * ueberleben * p;
     }
   }
   return verj;
+}
+
+/**
+ * Ansamung (Pflanzen/ha/a): fester Wert standort.ansamung; sonst bei standort.ansamungQuelle =
+ * 'buchen_dauerwald' der an den Exploratorien kalibrierte Wert für buchendominierte Bestände
+ * (falls in koeffizienten.json vorhanden); sonst der BWI-Wert.
+ */
+export function ansamungsrate(st) {
+  if (st.ansamung != null) return st.ansamung;
+  const bd = V.ansamung_buchen_dauerwald;
+  if (st.ansamungQuelle === 'buchen_dauerwald' && bd) return bd.ansamung_pflanzen_ha_a;
+  return V.ansamung_pflanzen_ha_a;
+}
+
+/**
+ * Bezugsgröße für die Verdünnung im Wildmodul (KOPPLUNG.md, Punkt 4): Pflanzen je ha in den Höhenklassen 1–2
+ * (0,1–1,3 m, Äserhöhe) der Gleichgewichtsschicht im Kalibrierzustand der Ansamung (mittlere Thüringer
+ * Grundfläche und Artenmischung, `verjuengung.ansamung_kalibrierung`), mit der Ansamung und dem
+ * Samenhintergrund dieses Standorts. Die Zahl ist wie die Schicht selbst eine wirksame Pflanzenzahl.
+ */
+export function verjuengungReferenzAesung(standort = {}) {
+  const kal = V.ansamung_kalibrierung;
+  const verj = leereVerjuengung();
+  verjuengungGleichgewicht(verj, kal.licht_prozent, ansamungsanteile(kal.artenanteile_mittel, standort.ansamungHintergrund), ansamungsrate(standort));
+  let s = 0;
+  for (const a of ARTEN) s += verj[a][0].n + verj[a][1].n;
+  return s;
 }

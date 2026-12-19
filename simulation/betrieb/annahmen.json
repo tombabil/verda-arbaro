@@ -1,0 +1,111 @@
+[
+  {
+    "id": "sa-spanne-mitte",
+    "regel": "Steht für eine Größe nur eine Spanne zur Verfügung (z. B. Pflanzenzahl nach Anlage 8 der DO Waldbau), rechnet der Betrieb mit ihrer Mitte.",
+    "begruendung": "Neutrale Wahl wie im Wirtschaftsmodul; die Spanne bleibt abrufbar.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-jahreszeiten",
+    "wert": ["winter", "fruehjahr", "sommer", "herbst", "jahresende"],
+    "regel": "Ein Betriebsjahr läuft in dieser Reihenfolge: Winter (geplante Hiebe, danach die Schadereignisse des Jahres würfeln; Sturm und Schneebruch wirken sofort), Frühjahr (Pflanzung, Zaun, Einzelschutz; Verbiss aus der Frühjahrsdichte des Wildes), Sommer (Käfer, Dürre, Brand, Eschentriebsterben wirken; danach Wachstum, Sterben und Einwuchs des Kerns mit Dürre-Zuwachsfaktor und Wildfaktoren; Schäle; Aufarbeitung des Schadholzes), Herbst (Jagdjahr des Wildmoduls: Zuwachs, Abschuss, Fallwild, Austausch; Verbissgutachten), Jahresende (Jahresabschluss, Kennzahlen).",
+    "begruendung": "Der Holzeinschlag liegt im Winterhalbjahr. Die dokumentierten Thüringer Großstürme fielen in Januar bis März (Kyrill, Friederike, Wiebke), und das Ereignismodul koppelt das Sturmholz des Winters an den Käferflug des folgenden Sommers; Sturm steht deshalb im Winter und nicht im Herbst. Die Ereignisse werden nach den Hieben gewürfelt, damit eine Auflichtung das Sturmrisiko erhöht (Kontext jahreSeitEingriff, entnommenerGrundflaechenanteil des Ereignismoduls). Pflanzung und Zaunbau gehören ins Frühjahr. Sommerschäden werden vor dem Wachstum angewandt, damit kein Baum zugleich durch ein Ereignis und durch die Grundsterblichkeit des Kerns abgeht und die Volumenbilanz geschlossen bleibt. Das Wildmodul rechnet Zuwachs und Abschuss eines Jagdjahres in einem Aufruf; er steht im Herbst (Hauptjagdzeit), der Verbiss des Jahres hängt an der Frühjahrsdichte wie im Wildmodul.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-schadholz-preisfaktor",
+    "wert": {
+      "nadel": { "zaehler": "holzpreisindex-fichte-b-2020", "nenner": "holzpreisindex-fichte-b-{preisjahr}" },
+      "laub": { "zaehler": "holzpreisindex-buche-b-2020", "nenner": "holzpreisindex-buche-b-{preisjahr}" }
+    },
+    "nadelarten": ["fichte", "tanne", "douglasie", "kiefer", "laerche"],
+    "regel": "Aufgearbeitetes Schadholz (Sturm, Schnee, Käfer, Dürre, Brand, Esche) wird mit einem Preisfaktor verkauft: Erzeugerpreisindex Fichte B (Nadelholz) bzw. Buche B (Laubholz) im Kalamitätsjahr 2020 geteilt durch den Index im Preisjahr der Preistabellen des Wirtschaftsmoduls.",
+    "begruendung": "Das Wirtschaftsmodul kennt keinen Schadholzabschlag und erwartet ihn als Preisfaktor von außen. Die Wissensbasis enthält keinen direkten Abschlag für Kalamitätsholz, aber die Preisindizes: 2020 lag Fichte B auf 70,9, 2024 auf 103,0 (Faktor 0,69); Buche 102,9 zu 121,1 (0,85). Das bildet den Marktdruck eines Kalamitätsjahres ab, nicht den Qualitätsverlust einzelner Käfer- oder Dürrebäume (fehlt; würde den Faktor weiter senken).",
+    "ersetzen_durch": "Belegte Abschläge für Schadholz nach Ursache und Liegezeit (Thüringen).",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-aufarbeitung-anteil",
+    "wert": { "ja": 1, "nein": 0 },
+    "regel": "Aufarbeitung ja: alle Abgänge der Schadereignisse des Bestands werden als Schadholz aufgearbeitet, und dem Ereignismodul werden Sanierung (befallene Fichten vor dem Ausflug) und Sturmholzaufarbeitung mit 1 gemeldet; nein: alles bleibt als Totholz liegen, Meldung 0.",
+    "begruendung": "Die Spielerentscheidung ist im Auftrag ja/nein. Das Ereignismodul erwartet Anteile; die Ränder 1 und 0 sind die wörtliche Umsetzung. Eine vollständige Sanierung ist in der Praxis kaum erreichbar (Landesmittel kaefer-sanierung-referenz 0,5).",
+    "ersetzen_durch": "Abgestufte Aufarbeitung mit Kosten je Fm und erreichbarem Sanierungsgrad.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-pflanzung-hoehenklasse",
+    "wert": 1,
+    "einheit": "Index der Höhenklasse des Kerns (0 = 0,1–0,5 m, 1 = 0,5–1,3 m)",
+    "regel": "Gepflanzte Pflanzen kommen als wirkliche Pflanzen in die Höhenklasse 0,5–1,3 m der Verjüngungsschicht des Kerns; ihr Alter zählt ab der Pflanzung. Danach gelten Lichtsterben, Höhenzuwachs und Wildfaktoren des Kerns.",
+    "begruendung": "Übliche Forstpflanzen sind mehrjährig und über 0,5 m hoch (kein Beleg in der Wissensbasis, daher Spielannahme). Die Ansamung des Kerns ist eine wirksame Zahl, die das hohe Keimlingssterben schon enthält (Kern-README); gepflanzte Pflanzen überspringen diese Phase und werden deshalb nicht umgerechnet.",
+    "ersetzen_durch": "Anwuchsraten von Pflanzungen unter Schirm und auf der Freifläche (Thüringen).",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-wild-winter",
+    "wert": "normal",
+    "regel": "Der Winterfaktor des Verbisses ist immer 'normal'.",
+    "begruendung": "Das Ereignismodul liefert nur Sommerwitterung; eine Winterwitterung gibt es noch nicht.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-wildbret-preise",
+    "wert": { "reh": "bvei-wildbret-reh-eibenstock", "rot": "bvei-wildbret-rot-eibenstock", "dam": "bvei-wildbret-rot-eibenstock", "muffel": "bvei-wildbret-rot-eibenstock", "schwarz": "bvei-wildbret-schwarz-u50-eibenstock" },
+    "regel": "Bei Eigenjagd verkauft der Betrieb das Wildbret der erlegten Stücke (kg aufgebrochen aus dem Wildmodul) zu diesen Preisen; Dam- und Muffelwild wie Rotwild, Schwarzwild zum Preis für Stücke unter 50 kg.",
+    "begruendung": "Einzige Wildbretpreise der Wissensbasis (Sachsen, Forstbezirk Eibenstock, ganzes Stück, inkl. USt). Jagdkosten (Selbstbejagung, Ausrüstung, Fütterungsverbot) sind nicht belegt und fehlen; die Eigenjagd ist dadurch wirtschaftlich zu günstig.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-jagdpacht-genossenschaft",
+    "wert": "rn-kosten-jagdpacht-mindestgebot-gera-2026",
+    "regel": "Ohne Eigenjagd erhält der Betrieb je ha und Jahr eine Jagdpacht in Höhe dieser Kennzahl aus der Jagdgenossenschaft.",
+    "begruendung": "Mindestgebot (Untergrenze) einer Thüringer Verpachtung; die Auszahlung an die Mitglieder ist nicht belegt und wird von vielen Genossenschaften anders verwendet (z. B. Wegebau).",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-altbaum-schwelle",
+    "wert": "ffh-bew-th-altbaum-bhd-bu-ei",
+    "regel": "Als Altbaum zählt jeder lebende Baum ab diesem BHD, gleich welcher Art.",
+    "begruendung": "Der Thüringer Bewertungsschlüssel für Wald-Lebensraumtypen nennt 80 cm für Buche, Eiche und Pappel; für andere Arten fehlt ein Wert in der Wissensbasis.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-vielfalt-shannon",
+    "regel": "Baumartenvielfalt = Shannon-Index H = −Σ p·ln p der Grundflächenanteile der Arten (Derbholz); Strukturvielfalt = Shannon-Index der Grundflächenanteile der 5-cm-Durchmesserklassen. Beide je Betrieb (flächengewichtete Summe der Bestände).",
+    "begruendung": "Übliche, einfache Maße ohne frei gewählte Gewichte; die Wissensbasis enthält keinen Thüringer Strukturindex. Totholz und Altbäume stehen getrennt daneben.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-vorratswert-stellvertreter",
+    "wert": 2,
+    "einheit": "cm Klassenbreite",
+    "regel": "Der Vorratswert (Abtriebswert des Wirtschaftsmoduls) wird nicht Baum für Baum, sondern über Stellvertreter je Art und 2-cm-Durchmesserklasse des ganzen Betriebs gerechnet (mittlerer BHD und mittlere Höhe der Klasse, Stammzahl der Klasse).",
+    "begruendung": "Die Sortierung des Wirtschaftsmoduls braucht etwa 0,5–1 ms je Baum; 80 ha Dauerwald mit rund 30 000 Bäumen kosteten je Bewertung 20–30 s. Mit Stellvertretern sind es einige hundert Sortierungen. Probe am Startzustand beider Szenarien gegen die Einzelbaumbewertung: −0,16 % (5 ha, 86 Stellvertreter) und −0,13 % (eine 8-ha-Abteilung Dauerwald, 30 Stellvertreter); siehe Prüfbericht.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-region-start",
+    "wert": "geschichte",
+    "regel": "Der Regionalzustand des Ereignismoduls (Buchdrucker, Dürre-Gedächtnis) startet nach der beobachteten Geschichte bis zum Vorjahr des Spielbeginns (regionAusGeschichte), wenn dieses in der DWD-Reihe liegt; sonst endemisch (regionStart).",
+    "begruendung": "Ein Spiel ab 2027 beginnt nach der Kalamität 2018–2025. Im Ereignismodul ist der befallsfähige Fichtenvorrat der Region danach erschöpft und baut sich erst nach 30 Jahren wieder auf; das prägt die ersten Jahrzehnte (Prüfbericht).",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-schaele-erloes",
+    "regel": "Ein geschälter Baum (Merkmal geschaelt) wird bei Ernte mit dem Preisfaktor 1 − Wertverlust geschälter Bestände (Wildmodul, wi-schaele-wertverlust) verkauft.",
+    "begruendung": "Das Wirtschaftsmodul kennt keine Schäle; der Wertverlust ist als Bestandeswert belegt und wird hier je geschältem Baum angesetzt.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-eingriff-artfilter",
+    "regel": "Ein Eingriff kann auf Arten beschränkt werden (nurArten); die Eingriffsregel des Kerns läuft dann auf dem Teilbestand dieser Arten (Grundfläche, Z-Bäume und Zielkurve nur aus diesen Bäumen). So wird z. B. die Räumung des Fichtenschirms als Kahlhieb nur der Fichte geführt, ohne die eingewachsenen Buchen.",
+    "begruendung": "Der Kern hat keine artbezogene Räumung; der Filter ändert den Kern nicht.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-zuwachsniveau-duerre",
+    "regel": "Der Dürre-Zuwachsfaktor des Ereignismoduls wird nur an Bestände mit dem Zuwachsniveau 2002–2012 weitergegeben; bei 2012–2022 entfällt er (sonst doppelte Minderung).",
+    "begruendung": "Bedingung aus simulation/ereignisse/README.md (Zuwachsfaktor); der Kern lehnt die Kombination ab.",
+    "status": "spielannahme"
+  }
+]
