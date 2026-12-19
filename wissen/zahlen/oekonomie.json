@@ -3794,5 +3794,140 @@
     "quelle": "windbg-2023",
     "fundstelle": "Anlage, Spalte 2",
     "status": "belegt"
+  },
+  {
+    "id": "wachstumstrend-pretzsch-paiv-fichte",
+    "groesse": "Änderung des periodischen Volumenzuwachses (Bestand) Fichte 1960–2000",
+    "wert": 10,
+    "einheit": "Prozent",
+    "bezugsjahr": 2000,
+    "geltung": "Deutschland (58 Versuchsflächen zwischen 47,8° und 51,6° N)",
+    "quelle": "pretzsch-2014-wachstum-beschleunigt",
+    "fundstelle": "S. 5, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Modellwert (gemischtes lineares Modell) für Alter 75, Jahr 2000 gegenüber 1960; ungestörte, voll bestockte Reinbestände ohne Sturm- und Käferschäden; Daten bis etwa 2010, Dürrejahre ab 2018 nicht enthalten; Fichtenmodelle nur bis Alter 60 angepasst"
+  },
+  {
+    "id": "wachstumstrend-pretzsch-paiv-buche",
+    "groesse": "Änderung des periodischen Volumenzuwachses (Bestand) Buche 1960–2000",
+    "wert": 30,
+    "einheit": "Prozent",
+    "bezugsjahr": 2000,
+    "geltung": "Deutschland (58 Versuchsflächen zwischen 47,8° und 51,6° N)",
+    "quelle": "pretzsch-2014-wachstum-beschleunigt",
+    "fundstelle": "S. 5, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Modellwert (gemischtes lineares Modell) für Alter 75, Jahr 2000 gegenüber 1960; ungestörte, voll bestockte Reinbestände ohne Sturm- und Käferschäden; Daten bis etwa 2010, Dürrejahre ab 2018 nicht enthalten"
+  },
+  {
+    "id": "wachstumstrend-pretzsch-vorrat-fichte",
+    "groesse": "Änderung des Vorrats Fichte 1960–2000",
+    "wert": 6,
+    "einheit": "Prozent",
+    "bezugsjahr": 2000,
+    "geltung": "Deutschland (58 Versuchsflächen zwischen 47,8° und 51,6° N)",
+    "quelle": "pretzsch-2014-wachstum-beschleunigt",
+    "fundstelle": "S. 5, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Modellwert (gemischtes lineares Modell) für Alter 75, Jahr 2000 gegenüber 1960; ungestörte, voll bestockte Reinbestände ohne Sturm- und Käferschäden; Daten bis etwa 2010, Dürrejahre ab 2018 nicht enthalten; Fichtenmodelle nur bis Alter 60 angepasst"
+  },
+  {
+    "id": "wachstumstrend-pretzsch-vorrat-buche",
+    "groesse": "Änderung des Vorrats Buche 1960–2000",
+    "wert": 7,
+    "einheit": "Prozent",
+    "bezugsjahr": 2000,
+    "geltung": "Deutschland (58 Versuchsflächen zwischen 47,8° und 51,6° N)",
+    "quelle": "pretzsch-2014-wachstum-beschleunigt",
+    "fundstelle": "S. 5, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Modellwert (gemischtes lineares Modell) für Alter 75, Jahr 2000 gegenüber 1960; ungestörte, voll bestockte Reinbestände ohne Sturm- und Käferschäden; Daten bis etwa 2010, Dürrejahre ab 2018 nicht enthalten"
+  },
+  {
+    "id": "wachstumstrend-pretzsch-oberhoehe-fichte",
+    "groesse": "Änderung der Oberhöhe Fichte 1960–2000",
+    "wert": 6,
+    "einheit": "Prozent",
+    "bezugsjahr": 2000,
+    "geltung": "Deutschland (58 Versuchsflächen zwischen 47,8° und 51,6° N)",
+    "quelle": "pretzsch-2014-wachstum-beschleunigt",
+    "fundstelle": "S. 5, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Modellwert (gemischtes lineares Modell) für Alter 75, Jahr 2000 gegenüber 1960; ungestörte, voll bestockte Reinbestände ohne Sturm- und Käferschäden; Daten bis etwa 2010, Dürrejahre ab 2018 nicht enthalten; Fichtenmodelle nur bis Alter 60 angepasst"
+  },
+  {
+    "id": "wachstumstrend-pretzsch-oberhoehe-buche",
+    "groesse": "Änderung der Oberhöhe Buche 1960–2000",
+    "wert": 9,
+    "einheit": "Prozent",
+    "bezugsjahr": 2000,
+    "geltung": "Deutschland (58 Versuchsflächen zwischen 47,8° und 51,6° N)",
+    "quelle": "pretzsch-2014-wachstum-beschleunigt",
+    "fundstelle": "S. 5, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Modellwert (gemischtes lineares Modell) für Alter 75, Jahr 2000 gegenüber 1960; ungestörte, voll bestockte Reinbestände ohne Sturm- und Käferschäden; Daten bis etwa 2010, Dürrejahre ab 2018 nicht enthalten"
+  },
+  {
+    "id": "wachstumstrend-pretzsch-mittelstammzuwachs-fichte",
+    "groesse": "Änderung des Volumenzuwachses des Mittelstamms Fichte 1960–2000",
+    "wert": 32,
+    "einheit": "Prozent",
+    "bezugsjahr": 2000,
+    "geltung": "Deutschland (58 Versuchsflächen zwischen 47,8° und 51,6° N)",
+    "quelle": "pretzsch-2014-wachstum-beschleunigt",
+    "fundstelle": "S. 5, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Modellwert (gemischtes lineares Modell) für Alter 75, Jahr 2000 gegenüber 1960; ungestörte, voll bestockte Reinbestände ohne Sturm- und Käferschäden; Daten bis etwa 2010, Dürrejahre ab 2018 nicht enthalten; Fichtenmodelle nur bis Alter 60 angepasst"
+  },
+  {
+    "id": "wachstumstrend-pretzsch-mittelstammzuwachs-buche",
+    "groesse": "Änderung des Volumenzuwachses des Mittelstamms Buche 1960–2000",
+    "wert": 77,
+    "einheit": "Prozent",
+    "bezugsjahr": 2000,
+    "geltung": "Deutschland (58 Versuchsflächen zwischen 47,8° und 51,6° N)",
+    "quelle": "pretzsch-2014-wachstum-beschleunigt",
+    "fundstelle": "S. 5, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Modellwert (gemischtes lineares Modell) für Alter 75, Jahr 2000 gegenüber 1960; ungestörte, voll bestockte Reinbestände ohne Sturm- und Käferschäden; Daten bis etwa 2010, Dürrejahre ab 2018 nicht enthalten"
+  },
+  {
+    "id": "wachstumstrend-pretzsch-stammzahl-fichte",
+    "groesse": "Änderung der Stammzahl Fichte 1960–2000",
+    "wert": -17,
+    "einheit": "Prozent",
+    "bezugsjahr": 2000,
+    "geltung": "Deutschland (58 Versuchsflächen zwischen 47,8° und 51,6° N)",
+    "quelle": "pretzsch-2014-wachstum-beschleunigt",
+    "fundstelle": "S. 5, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Modellwert (gemischtes lineares Modell) für Alter 75, Jahr 2000 gegenüber 1960; ungestörte, voll bestockte Reinbestände ohne Sturm- und Käferschäden; Daten bis etwa 2010, Dürrejahre ab 2018 nicht enthalten; Selbstdurchforstungslinie unverändert; Fichtenmodelle nur bis Alter 60 angepasst"
+  },
+  {
+    "id": "wachstumstrend-pretzsch-stammzahl-buche",
+    "groesse": "Änderung der Stammzahl Buche 1960–2000",
+    "wert": -21,
+    "einheit": "Prozent",
+    "bezugsjahr": 2000,
+    "geltung": "Deutschland (58 Versuchsflächen zwischen 47,8° und 51,6° N)",
+    "quelle": "pretzsch-2014-wachstum-beschleunigt",
+    "fundstelle": "S. 5, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Modellwert (gemischtes lineares Modell) für Alter 75, Jahr 2000 gegenüber 1960; ungestörte, voll bestockte Reinbestände ohne Sturm- und Käferschäden; Daten bis etwa 2010, Dürrejahre ab 2018 nicht enthalten; Selbstdurchforstungslinie unverändert"
+  },
+  {
+    "id": "wachstumstrend-pretzsch-ueber-ertragstafel",
+    "groesse": "Überschreitung des Ertragstafelbereichs (Assmann/Franz, Schober) durch Zuwachs und Vorrat nach 1960, Fichte und Buche",
+    "spanne": [
+      50,
+      100
+    ],
+    "einheit": "Prozent",
+    "bezugsjahr": 2010,
+    "geltung": "Deutschland (58 Versuchsflächen zwischen 47,8° und 51,6° N)",
+    "quelle": "pretzsch-2014-wachstum-beschleunigt",
+    "fundstelle": "S. 2, Abb. 1",
+    "status": "belegt",
+    "anmerkung": "gepoolte Beobachtungen 1961–2010 gegenüber Tafelbereich Fichte Bonität 32–40, Buche Ertragsklasse I–IV"
   }
 ]

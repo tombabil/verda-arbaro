@@ -25,4 +25,4 @@ Gegenposition zu Karst et al. 2023 und Robinson et al. 2023/24 aus Sicht der kri
 
 ## Grenzen
 
-Nur Einleitung (S. 1) gelesen. Betrifft Simards Forschung und Buch, nicht unmittelbar Wohllebens Buch.
+Nur Einleitung (S. 1) gelesen. Betrifft Simards Forschung und Buch, nicht unmittelbar Wohllebens Buch. Der kritisierte Artikel von Robinson et al.: Steckbrief robinson-2024-mother-trees.

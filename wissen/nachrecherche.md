@@ -61,7 +61,7 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - **e-periodica (SZF, Bot-Verifikation):** Knoke 2009 (SZF 160: 152–161), Zingg et al. bzw. Bachofen 2009 (SZF 160(6): 162–174), U. E. Schmidt 2009.
 - **afs-journal/HAL (Captcha):** Schütz 2006, Ann. For. Sci. 63 (Werte bisher nur als Zitat aus Hessenmöller et al. 2018).
 - **Brang et al. 2014** (Forestry 87, CC BY; HTTP 403) und **Schütz 2002** (Forestry 75).
-- **Pretzsch 2014** (Europe PMC 403), **Mitchell 2005** (Wiley 403), **Robinson et al. 2024** (Kopien hinter Bot-Schutz; Lizenz cc-by-nc-nd, siehe 1.4).
+- ~~**Pretzsch 2014** (Europe PMC 403)~~ – Steckbrief `pretzsch-2014-wachstum-beschleunigt`; eingearbeitet in `oekonomie/ertragstafeln-ertragsklassen.md` und `oekonomie/zuwachs-und-nutzung-bwi4.md`. ~~**Mitchell 2005**~~ – Steckbrief `mitchell-2005-urwald-offenheit`; eingearbeitet in `rewilding/grossherbivoren-hypothese.md` (Sekundärbeleg über Zanon et al. 2018 durch Primärbeleg ergänzt, Zahlen in `zahlen/rewilding.json`). ~~**Robinson et al. 2024**~~ – Autorenfassung gelesen, Steckbrief `robinson-2024-mother-trees` (Lizenz siehe 1.4).
 - **WBW-Gutachten 2019** zur Risikovorsorge (NW-FVA-Link 404) und **WBW-Gutachten 2021** (Bundestag-PDF beschädigt, BMEL-Abruf ohne Antwort).
 - **DWD-Copyright-Seite** (404): Lizenz der Klimaatlas- und ESGF-Projektionsdaten (Steckbriefe stehen auf „unbekannt“).
 - **Spitzen-van der Sluijs 2016 (EID/CDC):** Artikelseite nur mit JavaScript, Copyright-Seite 404. Lizenz „gemeinfrei“ an der Quelle bestätigen oder auf „unbekannt“ setzen.
@@ -75,7 +75,7 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - Eckelt et al. (2017/2018): aktualisierte Liste der Urwaldreliktarten. Grund: `oekologie/xylobionte-kaefer-urwaldrelikte.md` und `arten/hainich-urwaldrelikt-kaefer-totholzpilze.md` beruhen auf der Liste 2005; Kategorien der vier Hainich-Reliktarten.
 - Weigel, A.; Apfel, W. (2011): Holzkäfer des Nationalparks Hainich (Erforschen Band 2). Grund: vollständige Artenliste und Rote-Liste-Status.
 - Bässler, C.; Müller, J. (2010): *Antrodiella citrinella*. Grund: EFI-Buch nennt 140, über 120 und über 100 m³/ha.
-- Robinson, Ammer, Polle et al. (2024): Trends in Plant Science 29(1): 20–31. Grund: Primärquelle der Kritik an Wohlleben und Simard; bisher nur über Pressemitteilung belegt.
+- ~~Robinson, Ammer, Polle et al. (2024): Trends in Plant Science 29(1): 20–31. Grund: Primärquelle der Kritik an Wohlleben und Simard; bisher nur über Pressemitteilung belegt.~~ – Steckbrief `robinson-2024-mother-trees` (Seitenangaben nach der Autorenfassung); Einzelbelege in `oekologie/medien-uebersicht.md`, Abschnitt Streitpunkte. Offen: Abgleich der Seitenzahlen und der Autorenzahl (35 in der Autorenfassung, 32 laut Pressemitteilung) mit der Zeitschriftenfassung.
 - Bushart, M.; Suck, R. (2008): Potentielle natürliche Vegetation Thüringens. Grund: PNV-Flächenanteile.
 - Weber (1924): Der Dauerwaldgedanke Möllers – eine Erwiderung (DOI 10.1007/BF02391471); dazu Möllers Aufsatz 1920 (Z. f. Forst- und Jagdwesen) und die 2. Auflage „Dauerwaldwirtschaft“. Grund: zeitgenössische Kritik (Busse, Schade, Trebeljahr, Hiß) bisher nur aus Möllers eigener Darstellung.
 - Wäldchen et al. (2013). Grund: Primärquelle für 5.000 ha Buchenplenterwald im Hainich-Dün (Gegenwert 10.000 ha, siehe 2.2).
@@ -94,7 +94,7 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 
 ### 1.4 Formales und Werkzeug
 
-- **Lizenz cc-by-nc-nd:** `quellen/dwd-2024-klimareport-mitteldeutschland.md` steht unter CC BY-NC-ND 4.0, eingetragen ist `cc-by-nc`, weil `werkzeuge/pruefe_wissen.py` (Menge `LIZENZEN`) den Wert nicht kennt. Gleiches Problem bei Robinson et al. 2024. Wert ins Werkzeug aufnehmen und Steckbriefe anpassen; nach README darf daraus nichts wörtlich übernommen werden.
+- **Lizenz cc-by-nc-nd:** `quellen/dwd-2024-klimareport-mitteldeutschland.md` steht unter CC BY-NC-ND 4.0, eingetragen ist `cc-by-nc`, weil `werkzeuge/pruefe_wissen.py` (Menge `LIZENZEN`) den Wert nicht kennt. Gleiches Problem bei Robinson et al. 2024: Das Deckblatt der Autorenfassung nennt nur „© Some rights reserved“, CC BY-NC-ND stammt aus der Vorrecherche und ist am Dokument nicht bestätigt; eingetragen ist vorläufig der strengste vorhandene Wert `urheberrechtlich-geschuetzt` (Vermerk im Steckbrief). Wert ins Werkzeug aufnehmen und Steckbriefe anpassen; nach README darf daraus nichts wörtlich übernommen werden.
 - **Medienübersicht:** `wissen/oekologie/medien-uebersicht.md` hat `thema: medien`, liegt aber in `oekologie/`. Entscheidung des Koordinators: eigener Ordner `wissen/medien/` (dann Verweise in Leseliste, Glossar und anderen Einträgen anpassen) oder so belassen. `wissen/zahlen/youtube-kanaele.json` gibt es nicht; klären, ob jeder Block eine Kennzahlen-Datei braucht.
 - **Ordner `arten/`:** enthält jetzt Feuersalamander, Hainich-Käfer/-Pilze, Rote Liste. Entscheiden, ob die Artenporträts aus `oekologie/` (Auerhuhn, Spechte, Schwarzstorch, Fledermäuse, Wildkatze) dorthin verlagert werden; Verweise anpassen.
 - **Seitenzählung ThüringenForst-PDFs:** Der Block schadfaktoren nutzt teils „S.“ (gedruckt), teils „PDF-S.“ (gedruckt + 1, Ausnahme Lymantria 2025). Einheitlich auf eine Zählweise umstellen.
