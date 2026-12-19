@@ -23,6 +23,11 @@ Gesprächs-Podcast mit Gästen aus Wissenschaft und Naturschutz (z. B. Pierre Ib
 - 19.100 Abonnenten, 106 Videos (Kanalkopf); Kurzfolge zum Winter mit 128.650 Aufrufen.
 - Die Website der Waldakademie verlinkt eine Spotify-Sendung (open.spotify.com/show/7moDzbXIWVRMbM6zqEbX2W); dort nicht geprüft.
 
+## Audio-Feed (Abruf 19.12.2026)
+
+- Eintrag im Apple-Verzeichnis: https://podcasts.apple.com/de/podcast/peter-und-der-wald/id1522443805, Anbieter „Peter Wohlleben / Wohllebens Waldakademie“.
+- Feed: https://cdn.audiorella.com/podcasts/1714-peter-und-der-wald-ein-geo-podcast/feed.rss. Er enthält 303 Folgen vom 06.07.2020 bis 18.12.2026. Copyright-Feld: „© Wohllebens Waldakademie“.
+
 ## Interessenlage
 
 Wie waldakademie-2026-youtube.

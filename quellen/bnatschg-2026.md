@@ -6,7 +6,7 @@ jahr: 2026
 art: gesetz
 herausgeber: BGBl. I 2009, S. 2542; zuletzt geändert durch Art. 2 G v. 30.9.2026 I Nr. 286 (Stand laut Lesefassung)
 url: https://www.gesetze-im-internet.de/bnatschg_2009/
-abgerufen: 2026-12-18
+abgerufen: 2026-12-19
 zugang: frei
 lizenz: gemeinfrei
 uebernahme: woertlich-erlaubt
@@ -36,4 +36,19 @@ Gesetzestext, gelesen über nu:legal (recht.nulegal.eu), konsolidierte nicht-amt
 - § 45 Abs. 7: Die Naturschutzbehörden können im Einzelfall Ausnahmen von den Verboten zulassen, u. a. zur Abwendung ernster land-, forst-, fischerei- oder wasserwirtschaftlicher Schäden; nur ohne zumutbare Alternative und wenn sich der Erhaltungszustand der Population nicht verschlechtert. Die Landesregierungen können Ausnahmen auch allgemein durch Rechtsverordnung zulassen.
 - § 60: Das Betreten der freien Landschaft erfolgt auf eigene Gefahr; keine zusätzlichen Sorgfalts- oder Verkehrssicherungspflichten; insbesondere keine Haftung für typische, sich aus der Natur ergebende Gefahren.
 
+**Ergänzung Themenblock „betriebsformen-versicherung-einnahmen“ (gelesen 19.12.2026 über nu:legal, Stand 19.12.2026):**
+
+- § 16 Abs. 1: Naturschutzmaßnahmen, die im Hinblick auf zu erwartende Eingriffe vorab durchgeführt wurden, sind als Ausgleich oder Ersatz anzuerkennen, wenn fünf Bedingungen erfüllt sind: Sie genügen § 15 Abs. 2, wurden ohne rechtliche Verpflichtung und ohne öffentliche Fördermittel umgesetzt, widersprechen den Landschaftsplanungen nicht, und der Ausgangszustand ist dokumentiert. Abs. 2: Wie Ökokonten und Flächenpools funktionieren, also Erfassung, Bewertung, Buchung, Genehmigung, Handelbarkeit und Übergang der Verantwortung auf Dritte, regelt das Landesrecht.
+
 **Grenzen:** Lesefassung; Landesrecht ergänzt.
+
+**Ergänzung Themenblock „recht-laender-nord“ (gelesen 19.12.2026 über nu:legal, Stand 19.12.2026, letzte Änderung von § 39 durch Art. 1 G v. 18.8.2021):**
+
+- § 39 Abs. 3: Jeder darf wild wachsende Blumen, Gräser, Farne, Moose, Flechten, Früchte, Pilze, Tee- und Heilkräuter sowie Zweige an Stellen ohne Betretungsverbot in geringen Mengen für den persönlichen Bedarf pfleglich entnehmen und sich aneignen (Handstraußregel). Abs. 4: Gewerbsmäßiges Sammeln braucht eine Genehmigung der Naturschutzbehörde, unbeschadet der Rechte der Eigentümer.
+- § 39 Abs. 5 Nr. 2: Das Schnittverbot vom 1. März bis 30. September gilt für Bäume außerhalb des Waldes, Hecken und Gebüsche, nicht für Bäume im Wald.
+
+**Ergänzung Themenblock „recht-laender-west“ (gelesen 19.12.2026 über nu:legal, Stand 19.12.2026, letzte Änderung von § 39 durch Art. 1 G v. 18.8.2021):**
+
+- § 39 Abs. 3: Jeder darf wild lebende Blumen, Gräser, Farne, Moose, Flechten, Früchte, Pilze, Tee- und Heilkräuter sowie Zweige an Stellen ohne Betretungsverbot in geringen Mengen für den persönlichen Bedarf pfleglich entnehmen und sich aneignen. Abs. 4: Gewerbsmäßiges Entnehmen wild lebender Pflanzen braucht unbeschadet der Eigentümerrechte eine Genehmigung der Naturschutzbehörde.
+
+Prüfvermerk 19.12.2026 (unabhängige Prüfung, Block recht-laender-nord): § 39 Abs. 3–4 und § 66 über nu:legal (Stand 19.12.2026) nachgelesen und bestätigt; § 66 Abs. 1 nennt neben Nationalparken und Naturschutzgebieten auch Nationale Naturmonumente sowie Grundstücke mit Naturdenkmälern oder oberirdischen Gewässern.

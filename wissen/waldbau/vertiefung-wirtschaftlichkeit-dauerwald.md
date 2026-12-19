@@ -2,7 +2,7 @@
 titel: Wirtschaftlichkeit von Dauerwald und Plenterwald im Vergleich zum Altersklassenwald
 thema: waldbau
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Mitteleuropa (Deutschland, Schweiz)
 quellen: [hessenmoeller-2018-buchenplenterwald-thueringen, knoke-2010-dauerwald-oekonomie, lenk-kenk-2007-sorten-risiken-plenterwald, lenk-kenk-2007-wachstum-plenterwald, zingg-2011-warum-plentern]
 ---
@@ -55,7 +55,7 @@ Dauerwald (Wald ohne Kahlschlag, mit stets geschlossener Bestockung und Einzelba
 ## Streitpunkte
 
 - **Mengenleistung:** Hessenmöller und Mitautoren: Buchenplenterwald rund 30 % weniger Zuwachs [hessenmoeller-2018-buchenplenterwald-thueringen, S. 677]. Zingg: langfristig etwa gleiche Holzmenge wie andere Verfahren (Schweiz, Nadelholz) [zingg-2011-warum-plentern, Vorspann]. Die Aussagen betreffen verschiedene Baumarten und sind nicht direkt vergleichbar.
-- **Erntekosten:** niedriger im Plenterwald [hessenmoeller-2018-buchenplenterwald-thueringen, S. 678, nach Testbetriebsnetz-Zahlen] gegenüber etwas höher im Dauerwald [knoke-2010-dauerwald-oekonomie, S. 32, nach Pausch 2005] und höherer Ernteaufwand im Schweizer Plenterwald [zingg-2011-warum-plentern, Abschnitt "Die Plenterung rechnet sich ökonomisch"].
+- **Erntekosten:** niedriger im Plenterwald [hessenmoeller-2018-buchenplenterwald-thueringen, S. 678, nach Testbetriebsnetz-Zahlen] gegenüber etwas höher im Dauerwald [knoke-2010-dauerwald-oekonomie, S. 32, nach Pausch 2005] und höherer Ernteaufwand im Schweizer Plenterwald [zingg-2011-warum-plentern, Abschnitt "Die Plenterung rechnet sich ökonomisch"]. Bei der Prüfung am 19.12.2026 an allen drei Quellen nachgelesen: Nur Hessenmöller et al. nennen Zahlen, und zwar durchschnittliche Erntekosten je m³ über alle Nutzungen eines Betriebs (2014: 17 gegenüber 21 €/m³, übernommen aus dem BMEL-Testbetriebsnetz). Knoke und Zingg sprechen ohne Zahl vom höheren Aufwand der einzelstammweisen, über die Fläche verteilten Ernte und betonen, dass er durch bessere Sortenstruktur, Wegfall der Pflege und Ernte zur Hiebsreife ausgeglichen werde. Die Aussagen messen also Verschiedenes: Der Durchschnitt je m³ sinkt im Plenterwald, weil dort überwiegend starke Bäume geerntet werden und teure schwache Durchforstungen wegfallen; der Aufwand je Eingriff und bei gleicher Baumdimension kann trotzdem höher sein (eigene Einordnung, in keiner Quelle durchgerechnet). Ein echter Widerspruch in Zahlen besteht nicht, eine Vergleichsrechnung bei gleicher Dimension fehlt aber. Status umstritten; Rechenhinweis in `../widersprueche-aufgeloest.md`.
 - **Wertholz:** Lenk und Kenk finden deutlich mehr Starkholz im Plenterwald, halten aber für möglich, dass ein optimal behandelter Altersklassenwald einen ähnlichen Sortenaufbau erreicht [lenk-kenk-2007-sorten-risiken-plenterwald, Online-Fassung].
 - **Übertragbarkeit:** Hessenmöller und Mitautoren warnen, dass der Markt für starke Buchen klein ist und die Plenterung nicht funktionieren würde, wenn alle Buchenwälder umgestellt würden [hessenmoeller-2018-buchenplenterwald-thueringen, S. 678]. Knoke hält einen deutlich größeren Flächenanteil von Dauerwald für wünschenswert [knoke-2010-dauerwald-oekonomie, S. 32].
 - **Quellenlage:** Die positive Gesamtbewertung bei Knoke ist ein kurzer, wertender Übersichtsbeitrag; die zugrunde liegende Literaturanalyse (Knoke 2009) wurde nicht selbst gelesen.

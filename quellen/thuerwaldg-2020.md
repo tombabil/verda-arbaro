@@ -77,4 +77,7 @@ Grenze dieser Ergänzung: Ob § 17 nach Juni 2023 geändert wurde, ist über die
 
 ## Grenzen
 
+**Historische Fassung (Vermerk 19.12.2026):** Für Aussagen zum geltenden Recht ist die amtliche Gesamtausgabe `thuerwaldg-2026-amtlich` maßgeblich (Stand: zuletzt geändert durch Art. 3 G v. 30.12.2025). Alle Zitate der Wissensbasis wurden auf sie umgestellt; dieser Steckbrief bleibt als Beleg für den Wortlaut bis 2020 erhalten.
+
+
 Nicht amtliche Konsolidierung; vor Verwendung mit der amtlichen Fassung abgleichen. Keine Rechtsberatung. Prüfung Themenblock Waldbau (18.12.2026): Die im Gesetzblatt 2024 Nr. 2 und 2026 Nr. 1 verkündeten Änderungen betreffen § 20 Abs. 5, § 23 und § 24 nicht; diese Vorschriften gelten in der hier gelesenen Fassung fort (Gesetzblätter ab Februar 2026 nicht selbst geprüft).

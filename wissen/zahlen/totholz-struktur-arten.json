@@ -242,7 +242,7 @@
     "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
     "fundstelle": "Materials and Methods",
     "status": "belegt",
-    "anmerkung": "± 12,1; Bezugsjahr = Erscheinungsjahr, Aufnahmejahr in der Quelle"
+    "anmerkung": "± 12,1 m³/ha; Bezugsjahr = Erscheinungsjahr; Aufnahmejahr der Strukturdaten nicht im Haupttext (Tab. S1 nicht gelesen), Artenaufnahmen 2008–2011 (Materials and Methods). Maßgebliche Kennzahl; die Dublette in plenterwald-dauerwald.json verweist hierher"
   },
   {
     "id": "totholz-hainich-plenterwald",
@@ -254,7 +254,7 @@
     "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
     "fundstelle": "Materials and Methods",
     "status": "belegt",
-    "anmerkung": "± 8,2"
+    "anmerkung": "± 8,2 m³/ha; Bezugsjahr = Erscheinungsjahr; Aufnahmejahr der Strukturdaten nicht im Haupttext (Tab. S1 nicht gelesen), Artenaufnahmen 2008–2011 (Materials and Methods). Maßgebliche Kennzahl; die Dublette in plenterwald-dauerwald.json verweist hierher"
   },
   {
     "id": "totholz-hainich-ungenutzt",
@@ -266,7 +266,7 @@
     "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
     "fundstelle": "Materials and Methods",
     "status": "belegt",
-    "anmerkung": "± 13,5"
+    "anmerkung": "± 13,5 m³/ha; Bezugsjahr = Erscheinungsjahr; Aufnahmejahr der Strukturdaten nicht im Haupttext (Tab. S1 nicht gelesen), Artenaufnahmen 2008–2011 (Materials and Methods). Maßgebliche Kennzahl; die Dublette in plenterwald-dauerwald.json verweist hierher"
   },
   {
     "id": "starkbaeume-hainich-altersklassenwald",
@@ -277,7 +277,8 @@
     "geltung": "Hainich-Dün",
     "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
     "fundstelle": "Materials and Methods",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "± 6,3 Bäume/ha; Bezugsjahr = Erscheinungsjahr; Aufnahmejahr der Strukturdaten nicht im Haupttext (Tab. S1 nicht gelesen), Artenaufnahmen 2008–2011 (Materials and Methods). Maßgebliche Kennzahl; die Dublette in plenterwald-dauerwald.json verweist hierher"
   },
   {
     "id": "starkbaeume-hainich-plenterwald",
@@ -288,7 +289,8 @@
     "geltung": "Hainich-Dün",
     "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
     "fundstelle": "Materials and Methods",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "± 9,8 Bäume/ha; Bezugsjahr = Erscheinungsjahr; Aufnahmejahr der Strukturdaten nicht im Haupttext (Tab. S1 nicht gelesen), Artenaufnahmen 2008–2011 (Materials and Methods). Maßgebliche Kennzahl; die Dublette in plenterwald-dauerwald.json verweist hierher"
   },
   {
     "id": "starkbaeume-hainich-ungenutzt",
@@ -299,7 +301,8 @@
     "geltung": "Nationalpark Hainich",
     "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
     "fundstelle": "Materials and Methods",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "± 9,2 Bäume/ha; Bezugsjahr = Erscheinungsjahr; Aufnahmejahr der Strukturdaten nicht im Haupttext (Tab. S1 nicht gelesen), Artenaufnahmen 2008–2011 (Materials and Methods). Maßgebliche Kennzahl; die Dublette in plenterwald-dauerwald.json verweist hierher"
   },
   {
     "id": "totholz-nwr-platte-2021",
@@ -738,8 +741,8 @@
     "id": "gamma-vielfalt-vorteil-altersklassenwald",
     "groesse": "Höhere regionale Artenvielfalt im Altersklassenwald gegenüber Plenterwald, Mittel über Artengruppen",
     "spanne": [
-      15,
-      17
+      15.0,
+      17.2
     ],
     "einheit": "%",
     "bezugsjahr": 2018,
@@ -747,7 +750,8 @@
     "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
     "fundstelle": "Results",
     "status": "umstritten",
-    "anmerkung": "6 von 15 Gruppen höher; Waldspezialisten 18–21 %"
+    "anmerkung": "Dublette; maßgeblich ist gamma-diversitaet-vorteil-akl-vs-plenter-hainich (plenterwald-dauerwald.json). Spanne über die Hill-Zahlen 2D (15,0 %) bis 0D (17,2 %); 6 von 15 Gruppen höher; Waldspezialisten 18,0–20,7 %. Vereinheitlicht 19.12.2026",
+    "verweis": "plenterwald-dauerwald.json#gamma-diversitaet-vorteil-akl-vs-plenter-hainich"
   },
   {
     "id": "multidiversitaet-reine-altersklassenlandschaft",
@@ -758,7 +762,9 @@
     "geltung": "Hainich-Dün",
     "quelle": "schall-2020-multidiversitaet-landschaft",
     "fundstelle": "Abstract",
-    "status": "umstritten"
+    "status": "umstritten",
+    "verweis": "plenterwald-dauerwald.json#multidiversitaet-landschaft-rein-altersklassenwald-hainich",
+    "anmerkung": "Dublette; maßgeblich ist multidiversitaet-landschaft-rein-altersklassenwald-hainich (plenterwald-dauerwald.json; dort auch 2D-Wert 97,1 %). Zusammengeführt 19.12.2026"
   },
   {
     "id": "schwarzspecht-revier",
@@ -1162,14 +1168,18 @@
   {
     "id": "wildkatze-bestand-hainich",
     "groesse": "Wildkatzenbestand Nationalpark Hainich",
-    "wert": 60,
+    "wert": 50,
     "einheit": "Tiere",
-    "bezugsjahr": 2017,
+    "bezugsjahr": "2017 bzw. ohne Jahr",
     "geltung": "Nationalpark Hainich",
     "quelle": "nlp-hainich-2026-wildkatze",
-    "fundstelle": "Website",
-    "status": "schaetzung",
-    "anmerkung": "ohne Methodenangabe; Thüringen etwa 300"
+    "fundstelle": "Website, englische Fassung (60, Stand 2017) und deutsche Fassung (40, ohne Jahr), beide gelesen 19.12.2026",
+    "status": "umstritten",
+    "anmerkung": "Wert 50 = Mitte der Spanne, empfohlener Rechenwert für die Simulation (Begründung in widersprueche-aufgeloest.md); keine Methodenangabe; Thüringen: englische Seite etwa 300, deutsche Seite etwa 600; die englische Seite bezieht die 60 Tiere auf „here“ (nach dem Zusammenhang den Hainich), nicht ausdrücklich auf den Nationalpark (Prüfung 19.12.2026)",
+    "spanne": [
+      40,
+      60
+    ]
   },
   {
     "id": "auerhuhn-bestand-th-2014",

@@ -2,7 +2,7 @@
 titel: Fichtenforst im Mittelgebirge (Thüringer Wald, Schiefergebirge)
 thema: waldtypen
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Thüringen, vor allem Thüringer Gebirge und Vogtland
 quellen: [ffk-gotha-2024-bwi4-thueringen, arenhoevel-2017-fichte-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, gauer-kroiher-2012-wuchsgebiete, dwd-2024-klimamittel-1991-2020, thueringenforst-2026-waldschutzinfo-buchdrucker, thueringenforst-2026-waldschutzinfo-waldbrand, thueringenforst-2017-raufusshuhnbericht-mi, huth-2020-wiederbewaldung-kyrill, pefc-thueringen-2025-waldbericht]
 ---
@@ -61,7 +61,7 @@ Nach dem Absterben entsteht auf den Kalamitätsflächen meist rasch Naturverjün
 
 ## Streitpunkte
 
-- **Kyrill-Schadholz:** 3 Mio. fm [arenhoevel-2017-fichte-thueringen, S. 83] gegenüber 2,5 Mio. fm in der Waldschutzinformation 3/2022 (siehe Steckbrief thueringenforst-2022-waldschutzinfo-sturm). Nicht aufgelöst.
+- **Kyrill-Schadholz:** 3 Mio. fm [arenhoevel-2017-fichte-thueringen, S. 83] gegenüber 2,5 Mio. fm in der Waldschutzinformation 3/2022 (siehe Steckbrief thueringenforst-2022-waldschutzinfo-sturm). Ursache nicht geklärt; die 3 Mio. fm sind zweifach belegt und werden als Rechenwert verwendet (Kennzahl `sturm-2007-kyrill-schadholz-th`, Begründung in `../widersprueche-aufgeloest.md`).
 - **Wie viel Fichte bleibt?** ThüringenForst plant Fichte weiter als Haupt- oder Mischbaumart auf 38 % der Fläche [arenhoevel-2017-fichte-thueringen, S. 84–85] – diese Planung stammt aus der Zeit vor den Dürrejahren 2018–2022.
 
 ## Bedeutung für Waldbesitzer

@@ -29,3 +29,5 @@ Entwurfstext von § 31 ThürNatG (Vorkaufsrecht). Das Gesetz trat laut DNotI am 
 ## Grenzen
 
 Entwurfsfassung. Amtliche Endfassung (GVBl. 2019 S. 323) nicht eingesehen.
+
+Vermerk 19.12.2026 (Themenblock recht-thueringen-amtlich): Der geltende Wortlaut steht im Steckbrief `thuernatg-2019` (amtliche Gesamtausgabe). Abweichung zum Entwurf in § 31: Das verkündete Gesetz gibt dem Land in Abs. 1 Nr. 1 lit. d zusätzlich ein Vorkaufsrecht an Uferstreifen, HQ-100-Überschwemmungsgebieten sowie Moor- und Anmoorböden. Abs. 2 bis 5 (Zuständigkeit, Fristen zwei plus zwei Monate, chance.natur, Verkehrswert und Rücktritt binnen eines Monats) entsprechen dem Entwurf.

@@ -527,7 +527,7 @@
     "geltung": "Deutschland/Thüringen",
     "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
     "fundstelle": "S. 678",
-    "anmerkung": "nach BMEL 2016 (Testbetriebsnetz), zitiert; Altersklassenwald 21 EUR/m³; mittlerer Erlös etwa 50 EUR/m³. Widerspruch: Knoke (nach Pausch 2005) und Zingg 2011 gehen von höherem Ernteaufwand im Dauer-/Plenterwald aus",
+    "anmerkung": "nach BMEL 2016 (Testbetriebsnetz), zitiert; Altersklassenwald 21 EUR/m³; mittlerer Erlös etwa 50 EUR/m³. Durchschnitt je m³ über alle Nutzungen. Knoke (nach Pausch 2005) und Zingg 2011 nennen ohne Zahl einen höheren Ernteaufwand je Eingriff; kein Zahlenwiderspruch, aber keine Vergleichsrechnung bei gleicher Baumdimension. Rechenhinweis in widersprueche-aufgeloest.md. Geprüft 19.12.2026",
     "status": "umstritten"
   },
   {
@@ -687,72 +687,78 @@
     "groesse": "Totholzvorrat Buchenwald altersklassenwald",
     "wert": 27.8,
     "einheit": "m³/ha",
-    "bezugsjahr": 2008,
+    "bezugsjahr": 2018,
     "geltung": "Thüringen (Hainich-Dün)",
     "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
     "fundstelle": "Materials and Methods, Study sites",
-    "anmerkung": "Mittel der Untersuchungsflächen; Bezugsjahr genähert (Aufnahmen 2008–2011)",
-    "status": "belegt"
+    "anmerkung": "Dublette; maßgeblich ist totholz-hainich-altersklassenwald (totholz-struktur-arten.json). Erscheinungsjahr 2018; das Aufnahmejahr der Strukturdaten steht nicht im Haupttext (Tab. S1 der Ergänzung nicht gelesen), die Artengruppen wurden 2008–2011 erhoben (Materials and Methods, Sampling). Zusammengeführt 19.12.2026",
+    "status": "belegt",
+    "verweis": "totholz-struktur-arten.json#totholz-hainich-altersklassenwald"
   },
   {
     "id": "starkbaeume-ueber65cm-buchenwald-altersklassenwald-hainich",
     "groesse": "Bäume über 65 cm BHD, Buchenwald altersklassenwald",
     "wert": 4.5,
     "einheit": "Bäume/ha",
-    "bezugsjahr": 2008,
+    "bezugsjahr": 2018,
     "geltung": "Thüringen (Hainich-Dün)",
     "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
     "fundstelle": "Materials and Methods, Study sites",
-    "anmerkung": "Bezugsjahr genähert",
-    "status": "belegt"
+    "anmerkung": "Dublette; maßgeblich ist starkbaeume-hainich-altersklassenwald (totholz-struktur-arten.json). Erscheinungsjahr 2018; das Aufnahmejahr der Strukturdaten steht nicht im Haupttext (Tab. S1 der Ergänzung nicht gelesen), die Artengruppen wurden 2008–2011 erhoben (Materials and Methods, Sampling). Zusammengeführt 19.12.2026",
+    "status": "belegt",
+    "verweis": "totholz-struktur-arten.json#starkbaeume-hainich-altersklassenwald"
   },
   {
     "id": "totholz-buchenwald-plenterwald-hainich",
     "groesse": "Totholzvorrat Buchenwald plenterwald",
     "wert": 17.7,
     "einheit": "m³/ha",
-    "bezugsjahr": 2008,
+    "bezugsjahr": 2018,
     "geltung": "Thüringen (Hainich-Dün)",
     "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
     "fundstelle": "Materials and Methods, Study sites",
-    "anmerkung": "Mittel der Untersuchungsflächen; Bezugsjahr genähert (Aufnahmen 2008–2011)",
-    "status": "belegt"
+    "anmerkung": "Dublette; maßgeblich ist totholz-hainich-plenterwald (totholz-struktur-arten.json). Erscheinungsjahr 2018; das Aufnahmejahr der Strukturdaten steht nicht im Haupttext (Tab. S1 der Ergänzung nicht gelesen), die Artengruppen wurden 2008–2011 erhoben (Materials and Methods, Sampling). Zusammengeführt 19.12.2026",
+    "status": "belegt",
+    "verweis": "totholz-struktur-arten.json#totholz-hainich-plenterwald"
   },
   {
     "id": "starkbaeume-ueber65cm-buchenwald-plenterwald-hainich",
     "groesse": "Bäume über 65 cm BHD, Buchenwald plenterwald",
     "wert": 17.9,
     "einheit": "Bäume/ha",
-    "bezugsjahr": 2008,
+    "bezugsjahr": 2018,
     "geltung": "Thüringen (Hainich-Dün)",
     "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
     "fundstelle": "Materials and Methods, Study sites",
-    "anmerkung": "Bezugsjahr genähert",
-    "status": "belegt"
+    "anmerkung": "Dublette; maßgeblich ist starkbaeume-hainich-plenterwald (totholz-struktur-arten.json). Erscheinungsjahr 2018; das Aufnahmejahr der Strukturdaten steht nicht im Haupttext (Tab. S1 der Ergänzung nicht gelesen), die Artengruppen wurden 2008–2011 erhoben (Materials and Methods, Sampling). Zusammengeführt 19.12.2026",
+    "status": "belegt",
+    "verweis": "totholz-struktur-arten.json#starkbaeume-hainich-plenterwald"
   },
   {
     "id": "totholz-buchenwald-ungenutzt-hainich",
     "groesse": "Totholzvorrat Buchenwald ungenutzt",
     "wert": 21.6,
     "einheit": "m³/ha",
-    "bezugsjahr": 2008,
+    "bezugsjahr": 2018,
     "geltung": "Thüringen (Hainich-Dün)",
     "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
     "fundstelle": "Materials and Methods, Study sites",
-    "anmerkung": "Mittel der Untersuchungsflächen; Bezugsjahr genähert (Aufnahmen 2008–2011)",
-    "status": "belegt"
+    "anmerkung": "Dublette; maßgeblich ist totholz-hainich-ungenutzt (totholz-struktur-arten.json). Erscheinungsjahr 2018; das Aufnahmejahr der Strukturdaten steht nicht im Haupttext (Tab. S1 der Ergänzung nicht gelesen), die Artengruppen wurden 2008–2011 erhoben (Materials and Methods, Sampling). Zusammengeführt 19.12.2026",
+    "status": "belegt",
+    "verweis": "totholz-struktur-arten.json#totholz-hainich-ungenutzt"
   },
   {
     "id": "starkbaeume-ueber65cm-buchenwald-ungenutzt-hainich",
     "groesse": "Bäume über 65 cm BHD, Buchenwald ungenutzt",
     "wert": 20.2,
     "einheit": "Bäume/ha",
-    "bezugsjahr": 2008,
+    "bezugsjahr": 2018,
     "geltung": "Thüringen (Hainich-Dün)",
     "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
     "fundstelle": "Materials and Methods, Study sites",
-    "anmerkung": "Bezugsjahr genähert",
-    "status": "belegt"
+    "anmerkung": "Dublette; maßgeblich ist starkbaeume-hainich-ungenutzt (totholz-struktur-arten.json). Erscheinungsjahr 2018; das Aufnahmejahr der Strukturdaten steht nicht im Haupttext (Tab. S1 der Ergänzung nicht gelesen), die Artengruppen wurden 2008–2011 erhoben (Materials and Methods, Sampling). Zusammengeführt 19.12.2026",
+    "status": "belegt",
+    "verweis": "totholz-struktur-arten.json#starkbaeume-hainich-ungenutzt"
   },
   {
     "id": "gamma-diversitaet-vorteil-akl-vs-plenter-hainich",
@@ -764,7 +770,11 @@
     "quelle": "schall-2018-bewirtschaftung-biodiversitaet-buche",
     "fundstelle": "Results",
     "status": "umstritten",
-    "anmerkung": "15 Artengruppen; 1D 16,9 %, 2D 15,0 %; Waldspezialisten 18–21 %"
+    "anmerkung": "Maßgebliche Kennzahl; Dublette gamma-vielfalt-vorteil-altersklassenwald (totholz-struktur-arten.json) verweist hierher. Results: 0D 17,2 %, 1D 16,9 %, 2D 15,0 % (Mittel über 15 Artengruppen); die dort früher genannte Spanne 15–17 % ist dieselbe Angabe gerundet über die drei Hill-Zahlen. Waldspezialisten 18,0–20,7 %. Geprüft 19.12.2026",
+    "spanne": [
+      15.0,
+      17.2
+    ]
   },
   {
     "id": "multidiversitaet-landschaft-rein-altersklassenwald-hainich",
@@ -775,7 +785,7 @@
     "quelle": "schall-2020-multidiversitaet-landschaft",
     "fundstelle": "S. 1368, Results",
     "status": "umstritten",
-    "anmerkung": "virtuelle Landschaften aus Resampling, 14 Artengruppen; 97,5 % für 0D und 1D, 97,1 % für 2D",
+    "anmerkung": "Maßgebliche Kennzahl; Dublette multidiversitaet-reine-altersklassenlandschaft (totholz-struktur-arten.json) verweist hierher. Virtuelle Landschaften aus Resampling, 14 Artengruppen; 97,5 % für 0D und 1D, 97,1 % für 2D",
     "wert": 97.5,
     "spanne": [
       97.1,

@@ -2,7 +2,7 @@
 titel: Kritik am Dauerwald- und Plenterkonzept
 thema: waldbau
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Mitteleuropa, Schwerpunkt Deutschland
 quellen: [mueller-kroehling-2014-eichenwaelder-ffh, droessler-2015-buchen-edellaubholz-hainich, droessler-2025-bergahorn-thueringen, hessenmoeller-2018-buchenplenterwald-thueringen, schall-2018-bewirtschaftung-biodiversitaet-buche, schall-2020-multidiversitaet-landschaft, lenk-kenk-2007-wachstum-plenterwald, lenk-kenk-2007-sorten-risiken-plenterwald, zingg-2011-warum-plentern, zingg-2012-ueberall-plentern, knoke-2010-dauerwald-oekonomie]
 ---
@@ -22,7 +22,7 @@ Die Kritik richtet sich weniger gegen den Verzicht auf Kahlschläge als gegen di
 Die Zahlen stehen in den Einträgen `vertiefung-gleichgewicht-plenterwald`, `vertiefung-buchenplenterwald-thueringen`, `vertiefung-wirtschaftlichkeit-dauerwald` und `vertiefung-biodiversitaet-plenterwald` und in `wissen/zahlen/plenterwald-dauerwald.json`. Hier nur die für die Kritik zentralen:
 
 - Zuwachs Buchenplenterwald etwa 30 % unter Altersklassenwald [hessenmoeller-2018-buchenplenterwald-thueringen, S. 677].
-- Regionale Artenvielfalt bei 6 von 15 Gruppen im Altersklassenwald höher, im Mittel um 15–17 % [schall-2018-bewirtschaftung-biodiversitaet-buche, Results].
+- Regionale Artenvielfalt bei 6 von 15 Gruppen im Altersklassenwald höher, im Mittel um 15,0–17,2 % je nach Vielfaltsmaß (Artenzahl 0D 17,2 %, 1D 16,9 %, 2D 15,0 %) [schall-2018-bewirtschaftung-biodiversitaet-buche, Results].
 - Eichenverjüngung kleinflächig erst ab etwa 0,06–0,08 ha und mit intensiver Pflege [mueller-kroehling-2014-eichenwaelder-ffh, S. 66].
 
 ## Streitpunkte

@@ -2,9 +2,9 @@
 titel: Buchdrucker und Kupferstecher – Biologie, Befallsverlauf, Bekämpfung, Pflichten
 thema: klima-schaeden
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Mitteleuropa (Biologie); Thüringen (Befall, Recht)
-quellen: [lwf-2025-merkblatt-14-borkenkaefer, lwg-temperaturabhaengigkeit-buchdrucker, boku-phenips-modell, boku-2021-kfv-info-borkenkaefermonitoring, thueringenforst-2026-waldschutzinfo-buchdrucker, thueringenforst-2025-waldschutzinfo-buchdrucker, thueringenforst-2019-geschaeftsbericht-2018, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-2022-waldschutzinfo-sturm, tls-2026-schadholz-ursachen, thuerwaldg-2020, thuerwaldg-2026, gvbl-th-2026-nr1]
+quellen: [lwf-2025-merkblatt-14-borkenkaefer, lwg-temperaturabhaengigkeit-buchdrucker, boku-phenips-modell, boku-2021-kfv-info-borkenkaefermonitoring, thueringenforst-2026-waldschutzinfo-buchdrucker, thueringenforst-2025-waldschutzinfo-buchdrucker, thueringenforst-2019-geschaeftsbericht-2018, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-2022-waldschutzinfo-sturm, tls-2026-schadholz-ursachen, thuerwaldg-2026-amtlich, gvbl-th-2026-nr1]
 ---
 
 # Buchdrucker und Kupferstecher
@@ -53,7 +53,7 @@ PHENIPS ist ein an der Universität für Bodenkultur Wien entwickeltes Modell. E
 
 ### Rechtliche Pflichten in Thüringen
 
-Das Thüringer Waldgesetz verpflichtet Waldbesitzer, den Wald nach besten Kräften gegen eine gefährliche Übervermehrung schädigender Tiere und Pflanzen zu schützen, einschließlich Vorbeugung und Überwachung [thuerwaldg-2020, § 11 Abs. 1]. Gefährliche Vermehrungen und Waldschäden sind umgehend der unteren Forstbehörde zu melden [thuerwaldg-2020, § 11 Abs. 2]. Bei waldbedrohenden Lagen kann die Behörde Maßnahmen anordnen oder selbst ausführen. Die Kosten tragen grundsätzlich die betroffenen Waldbesitzer anteilig nach Fläche [thuerwaldg-2020, § 11 Abs. 5]. Seit 1. Januar 2026 kann das Land diese Kosten ganz oder teilweise übernehmen, wenn die Maßnahmen überwiegend dem Gemeinwohl dienen; ganz nur in einer vom Ministerium festgestellten waldbedrohenden Forstschutzsituation größeren Umfangs [gvbl-th-2026-nr1, S. 51; thuerwaldg-2026, § 11 Abs. 5]. Das ist eine Beschreibung der Norm, keine Rechtsberatung. Die Fassung stammt aus einer nicht amtlichen Konsolidierung, ergänzt um die Änderung im amtlichen Gesetzblatt.
+Das Thüringer Waldgesetz verpflichtet Waldbesitzer, den Wald nach besten Kräften gegen eine gefährliche Übervermehrung schädigender Tiere und Pflanzen zu schützen, einschließlich Vorbeugung und Überwachung [thuerwaldg-2026-amtlich, § 11 Abs. 1]. Gefährliche Vermehrungen und Waldschäden sind umgehend der unteren Forstbehörde zu melden [thuerwaldg-2026-amtlich, § 11 Abs. 2]. Bei waldbedrohenden Lagen kann die Behörde Maßnahmen anordnen oder selbst ausführen. Die Kosten tragen grundsätzlich die betroffenen Waldbesitzer anteilig nach Fläche [thuerwaldg-2026-amtlich, § 11 Abs. 5 Satz 4]. Seit 1. Januar 2026 kann das Land diese Kosten ganz oder teilweise übernehmen, wenn die Maßnahmen überwiegend dem Gemeinwohl dienen; ganz nur in einer vom Ministerium festgestellten waldbedrohenden Forstschutzsituation größeren Umfangs [gvbl-th-2026-nr1, S. 51; thuerwaldg-2026-amtlich, § 11 Abs. 5 Satz 5]. Das ist eine Beschreibung der Norm, keine Rechtsberatung. Grundlage ist die amtliche Gesamtausgabe des Landesrechtsportals (gelesen 19.12.2026).
 
 ## Zahlen
 
@@ -67,7 +67,7 @@ Alle Werte stehen in `wissen/zahlen/klima-schaeden.json` (Kennungen `buchdrucker
 
 ## Bedeutung für Waldbesitzer
 
-Von April bis September sollten Fichtenbestände regelmäßig auf Bohrmehl am Stammfuß und Harzfluss kontrolliert werden. Befallene Bäume müssen vor dem Ausflug der Jungkäfer raus; das bleibt der wirksamste Hebel [lwf-2025-merkblatt-14-borkenkaefer, S. 4]. Meldepflicht und mögliche Ersatzvornahme ergeben sich aus § 11 ThürWaldG; die Kosten tragen grundsätzlich die Waldbesitzer, seit 2026 kann das Land sie teilweise oder ganz übernehmen [thuerwaldg-2026, § 11 Abs. 5].
+Von April bis September sollten Fichtenbestände regelmäßig auf Bohrmehl am Stammfuß und Harzfluss kontrolliert werden. Befallene Bäume müssen vor dem Ausflug der Jungkäfer raus; das bleibt der wirksamste Hebel [lwf-2025-merkblatt-14-borkenkaefer, S. 4]. Meldepflicht und mögliche Ersatzvornahme ergeben sich aus § 11 ThürWaldG; die Kosten tragen grundsätzlich die Waldbesitzer, seit 2026 kann das Land sie teilweise oder ganz übernehmen [thuerwaldg-2026-amtlich, § 11 Abs. 5].
 
 ## Bedeutung für die Simulation
 
@@ -80,4 +80,4 @@ Von April bis September sollten Fichtenbestände regelmäßig auf Bohrmehl am St
 
 - Die Originalarbeiten zu Temperaturschwellen und PHENIPS (Wermelinger & Seifert 1998; Baier et al. 2007) und das Buch von Hoch, Schopf und Weizer (2019) sind nicht frei zugänglich und stehen auf der Literatur-Wunschliste.
 - Die vollständige Thüringer Befallsreihe 2004–2017 wurde nicht gefunden.
-- § 11 Abs. 5 ThürWaldG wurde zum 1.1.2026 geändert (Kostenübernahme durch das Land). Ob und in welchem Umfang das Land davon schon Gebrauch gemacht hat, wurde nicht gefunden. Gesetzblätter nach Juli 2026 wurden nicht durchgesehen.
+- § 11 Abs. 5 ThürWaldG wurde zum 1.1.2026 geändert (Kostenübernahme durch das Land). Ob und in welchem Umfang das Land davon schon Gebrauch gemacht hat, wurde nicht gefunden. Das amtliche Landesrechtsportal zeigt zum 19.12.2026 keine spätere Änderung des ThürWaldG.

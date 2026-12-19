@@ -6,7 +6,7 @@ jahr: 2021
 art: gesetz
 herausgeber: Bundesamt für Justiz (gesetze-im-internet.de); gelesen über nu:legal (recht.nulegal.eu)
 url: https://www.gesetze-im-internet.de/bwaldg/
-abgerufen: 2026-12-18
+abgerufen: 2026-12-19
 zugang: frei
 lizenz: gemeinfrei
 uebernahme: woertlich-erlaubt
@@ -26,7 +26,7 @@ Bundesrahmen für Wald und Forstwirtschaft. Hier genutzt für die kartellrechtli
 **Ergänzung Themenblock „alltag“ (gelesen 18.12.2026 über nu:legal, Stand der Vorschriften unverändert seit den genannten Änderungen):**
 
 - § 14 Abs. 1: Betreten des Waldes zur Erholung ist gestattet; Radfahren, Fahren mit Krankenfahrstühlen und Reiten nur auf Straßen und Wegen. Die Benutzung geschieht auf eigene Gefahr, insbesondere für waldtypische Gefahren (Satz 4 eingefügt durch Gesetz vom 31.07.2010, in Kraft 06.08.2010). Abs. 2: Einzelheiten regeln die Länder.
-- § 15: Forstbetriebsgemeinschaften (FBG) sind privatrechtliche Zusammenschlüsse, die Nachteile geringer Flächengröße, ungünstiger Flächengestalt, Besitzzersplitterung, Gemengelage und unzureichender Erschließung überwinden sollen.
+- § 15 (berichtigt 19.12.2026, am Wortlaut über nu:legal geprüft): zählt die Arten forstwirtschaftlicher Zusammenschlüsse auf – anerkannte Forstbetriebsgemeinschaften, Forstbetriebsverbände und anerkannte Forstwirtschaftliche Vereinigungen. Der Zweck der FBG (Nachteile geringer Flächengröße, ungünstiger Flächengestalt, Besitzzersplitterung, Gemengelage und unzureichender Erschließung überwinden) steht in § 16, nicht in § 15.
 - § 17: Aufgaben (mindestens eine): Abstimmung der Betriebspläne, Holzabsatz, Kulturen, Pflege und Forstschutz, Bau und Unterhaltung von Wegen, Holzeinschlag und Holzrücken, Beschaffung und Einsatz von Maschinen.
 
 **Ergänzung Themenblock „recht-wald“ (gelesen 18.12.2026 über nu:legal, Stand 18.12.2026):**
@@ -35,7 +35,7 @@ Bundesrahmen für Wald und Forstwirtschaft. Hier genutzt für die kartellrechtli
 - § 9 Abs. 1: Umwandlung (Rodung und Wechsel der Nutzungsart) nur mit Genehmigung der Landesbehörde; Abwägung der Interessen des Waldbesitzers und der Allgemeinheit; die Genehmigung soll versagt werden, wenn die Walderhaltung überwiegend im öffentlichen Interesse liegt. Abs. 2: Befristete Umwandlung mit Auflage zur Wiederaufforstung in angemessener Frist möglich. Abs. 3: Die Länder können die Umwandlung weiter einschränken oder, besonders bei Schutz- und Erholungswald, untersagen.
 - § 10 Abs. 1: Erstaufforstung bedarf der Genehmigung der Landesbehörde; versagt werden darf sie nur, wenn Erfordernisse der Raumordnung und Landesplanung entgegenstehen und nicht durch Auflagen gelöst werden können. Abs. 2: Die Länder können weitere Einschränkungen bis zum Verbot vorsehen. Text unverändert seit mindestens 10.06.2019 (Archivbeginn nu:legal).
 - § 11 Abs. 1: Wald soll ordnungsgemäß und nachhaltig bewirtschaftet werden; die Länder müssen mindestens die Pflicht regeln, kahlgeschlagene oder verlichtete Flächen in angemessener Frist wieder aufzuforsten oder bei unvollständiger natürlicher Wiederbestockung zu ergänzen, sofern keine Umwandlung genehmigt ist.
-- § 16: Forstbetriebsgemeinschaften sind privatrechtliche Zusammenschlüsse von Grundbesitzern zur gemeinsamen Bewirtschaftung von Wald- und Aufforstungsflächen.
+- § 16: Forstbetriebsgemeinschaften sind privatrechtliche Zusammenschlüsse von Grundbesitzern, die die Bewirtschaftung der angeschlossenen Wald- und Aufforstungsflächen verbessern wollen, insbesondere die Nachteile geringer Flächengröße, ungünstiger Flächengestalt, der Besitzzersplitterung, der Gemengelage, des unzureichenden Waldaufschlusses oder anderer Strukturmängel überwinden (ergänzt 19.12.2026; Text unverändert seit mindestens 10.06.2019).
 
 ## Grenzen
 

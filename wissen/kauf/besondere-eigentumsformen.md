@@ -2,16 +2,16 @@
 titel: Besondere Eigentumsformen – Kleinstparzellen, Erbengemeinschaften, Waldgenossenschaften und Anteile in Thüringen
 thema: kauf
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Thüringen
-quellen: [thuerwaldg-2020, pefc-thueringen-2025-waldbericht, grdstvg-2026, grestg-2026, gutachterausschuss-th-2020-immobilienmarktbericht]
+quellen: [thuerwaldg-2026-amtlich, pefc-thueringen-2025-waldbericht, grdstvg-2026, grestg-2026, gutachterausschuss-th-2020-immobilienmarktbericht]
 ---
 
 # Besondere Eigentumsformen
 
 ## Kurzfassung
 
-Der Thüringer Privatwald ist kleinteilig: Die Hälfte der Privatwaldfläche (126.888 ha, 50,8 %) gehört zu Besitzgrößen bis 20 ha [pefc-thueringen-2025-waldbericht, S. 24]; die durchschnittlich verkaufte Waldfläche lag 2019 unter 1 ha [gutachterausschuss-th-2020-immobilienmarktbericht, S. 4-30]. Daneben gibt es in Thüringen **333 Waldgenossenschaften mit 29.122 ha** (Stand 2023) [pefc-thueringen-2025-waldbericht, S. 32] – alte Gemeinschaftswälder wie Laubgenossenschaften und Gerechtigkeitswaldungen. Ihr Wald gehört den Mitgliedern **zur gesamten Hand**, darf nicht aufgeteilt werden; käuflich sind aber die **Anteile**, für die das Grundstücksrecht des BGB gilt [thuerwaldg-2020, §§ 39, 42, 43]. Bei **Erbengemeinschaften** ist der Verkauf eines Erbanteils an Außenstehende genehmigungspflichtig, wenn der Nachlass im Wesentlichen ein land- oder forstwirtschaftlicher Betrieb ist [grdstvg-2026, § 2 Abs. 2].
+Der Thüringer Privatwald ist kleinteilig: Die Hälfte der Privatwaldfläche (126.888 ha, 50,8 %) gehört zu Besitzgrößen bis 20 ha [pefc-thueringen-2025-waldbericht, S. 24]; die durchschnittlich verkaufte Waldfläche lag 2019 unter 1 ha [gutachterausschuss-th-2020-immobilienmarktbericht, S. 4-30]. Daneben gibt es in Thüringen **333 Waldgenossenschaften mit 29.122 ha** (Stand 2023) [pefc-thueringen-2025-waldbericht, S. 32] – alte Gemeinschaftswälder wie Laubgenossenschaften und Gerechtigkeitswaldungen. Ihr Wald gehört den Mitgliedern **zur gesamten Hand**, darf nicht aufgeteilt werden; käuflich sind aber die **Anteile**, für die das Grundstücksrecht des BGB gilt [thuerwaldg-2026-amtlich, §§ 39, 42, 43]. Bei **Erbengemeinschaften** ist der Verkauf eines Erbanteils an Außenstehende genehmigungspflichtig, wenn der Nachlass im Wesentlichen ein land- oder forstwirtschaftlicher Betrieb ist [grdstvg-2026, § 2 Abs. 2].
 
 ## Grundlagen
 
@@ -35,7 +35,7 @@ Laut regionalem PEFC-Waldbericht nach Zahlen der Bundeswaldinventur 4 [pefc-thue
 
 ### Waldgenossenschaften (§§ 38–56 ThürWaldG)
 
-[thuerwaldg-2020, §§ 38–49]:
+[thuerwaldg-2026-amtlich, §§ 38–49]:
 
 - **Welche:** Alle vor dem 8.5.1945 gegründeten Genossenschaften mit Sitz in Thüringen – Laubgenossenschaften, Gerechtigkeitswaldungen, Interessentenwaldungen, Altwaldgenossenschaften – sowie neu gegründete ab 24.4.1999 (§ 38).
 - **Rechtsform:** Die Anteilberechtigten bilden eine Körperschaft des öffentlichen Rechts, die das Gemeinschaftsvermögen verwaltet; das Vermögen gehört den Mitgliedern zur gesamten Hand und kann nur gemeinschaftlich veräußert werden (§§ 39, 40 Abs. 1).
@@ -56,8 +56,8 @@ Laut regionalem PEFC-Waldbericht nach Zahlen der Bundeswaldinventur 4 [pefc-thue
 | Anteil Privatwald in Besitzgrößen bis 20 ha | 50,8 % | BWI 4 (2022) | [pefc-thueringen-2025-waldbericht, S. 24] |
 | Anteil Privatwald in Besitzgrößen über 1.000 ha | 13,9 % | BWI 4 (2022) | [pefc-thueringen-2025-waldbericht, S. 24] |
 | Mittlere Fläche je Waldverkauf | 8.610 m² | 2019 | [gutachterausschuss-th-2020-immobilienmarktbericht, S. 4-30] |
-| Pflicht zum vereinfachten Betriebsplan Waldgenossenschaft | ab über 50 ha | – | [thuerwaldg-2020, § 41 Abs. 3] |
-| Höchstentgelt Interessentenwaldung an Kommune | 20 % des Wirtschaftsergebnisses | – | [thuerwaldg-2020, § 40 Abs. 3] |
+| Pflicht zum vereinfachten Betriebsplan Waldgenossenschaft | ab über 50 ha | – | [thuerwaldg-2026-amtlich, § 41 Abs. 3] |
+| Höchstentgelt Interessentenwaldung an Kommune | 20 % des Wirtschaftsergebnisses | – | [thuerwaldg-2026-amtlich, § 40 Abs. 3] |
 
 ## Streitpunkte
 

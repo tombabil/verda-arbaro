@@ -1,0 +1,95 @@
+---
+titel: Moorwälder (FFH-Lebensraumtyp 91D0*)
+thema: waldtypen
+status: belegt
+stand: 2026-12-19
+geltung: Thüringen (Ansprache, Arten); Erfassung, Untertypen und Beeinträchtigungen Sachsen; Tierarten Bayern; Erhaltungszustand kontinentale Region Deutschlands
+quellen: [tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, rlz-2026-artenlisten-saeugetiere-amphibien]
+---
+
+# Moorwälder (LRT 91D0*)
+
+## Kurzfassung
+
+Moorwälder wachsen auf Torf: Birken, Waldkiefern oder Fichten bilden auf nassen, nährstoffarmen Moorböden lichte, oft schwachwüchsige Bestände mit Torfmoosen (*Sphagnum* spp.), Wollgras (*Eriophorum* spp.) und Zwergsträuchern wie Rauschbeere (*Vaccinium uliginosum*). In Thüringen zählt ein Bestand dazu, wenn die Torf- oder Nasshumusauflage über 30 cm dick ist und das Grundwasser hoch steht [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 91D0, S. 1]. Der Typ ist prioritär (*). Bundesweit (kontinentale Region) ist sein Zustand schlecht (U2) [hlnug-2025-lrt-vergleich-he-de, Tabelle]. Thüringen hat nach den Steckbriefen kein Hauptvorkommen [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 91D0, S. 1]. Die größte Gefahr ist Entwässerung: Ohne intakten Wasserhaushalt ist ein Moorwald kein Moorwald mehr [lfulg-2009-kbs-wald-lrt-sachsen, S. 31].
+
+## Grundlagen
+
+**Standort (Thüringen)** [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 91D0, S. 1–2]: Torf- oder Nasshumusauflage über 30 cm bei hohem Grundwasserstand. Ausbildungen als Fichten-, Kiefern-, Birken- und Erlen-Birken-Moorwald vom Hügelland bis in die Kammlagen. Standortskürzel der Thüringer Kartierung: Klimastufen Kff, Hff, Hf, Mf, Mm, Vk, Vm, Vt (also vom Hügelland, V, über die mittleren Berglagen, M, bis in die Hoch- und Kammlagen, H und K); Feuchtebereich O; Trophie M und Z (mittel bis ziemlich arm nährstoffversorgt); Substratgruppe O. Eine Legende der Kürzel enthalten die Steckbriefe nicht; der Text spricht aber durchgehend von „organischen Nassstandorten“ und setzt diese im Steckbrief 9410 mit Torfauflage über 30 cm gleich [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbriefe 91D0 und 9410, S. 1] – O steht also vermutlich für organisch (Deutung, nicht belegt). Fichtendominierte Bestände auf hochmontanen Sonderstandorten und Kiefern-Moorwälder gelten ausdrücklich als LRT, obwohl sonst in Thüringen Laubbäume die Oberschicht prägen müssen [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Einleitung Abschn. 3.3.1, S. 3–4].
+
+**Untertypen (Sachsen)** [lfulg-2009-kbs-wald-lrt-sachsen]: 91D1* Birken-Moorwälder (S. 31–34), 91D2* Waldkiefern-Moorwälder (S. 35), 91D3* Bergkiefern-Moorwälder (S. 39), 91D4* Fichten-Moorwälder (S. 43–44). Birken-Moorwälder stehen nach dem sächsischen Schlüssel auf feucht-nassen, nährstoffarmen Torfen mit hohem Grundwasserspiegel, oft in der Übergangszone zum offenen Moor; extreme Nässe verhindert dort einen Schlusswald aus Fichte oder Kiefer (S. 31). Wälder auf Mineralboden sind ausgeschlossen; Erlen-dominierte Bruchwälder gehören nicht zu 91D1 (S. 31–32). Fichten-Moorwälder sind oft erst nach Entwässerung entstanden (S. 43–44).
+
+**Erfassung (Sachsen)** [lfulg-2009-kbs-wald-lrt-sachsen, S. 31–32]: Waldcharakter ab einer Überschirmung von etwa 0,3 (räumdig bis licht); Erfassung ab 3.000 m²; Voraussetzung ein intaktes Wasserregime. Die Bäume erreichen meist nur Wuchsklasse 2–3 (Wuchsklasse 3 entspricht nach dem Schlüssel dem Stangenholz); gutwüchsige Birkenbestände auf schwach entwässertem Torf zählen nur, wenn die moortypische Bodenvegetation vorhanden ist. Den Erhaltungszustand A gibt es nur auf unbewirtschafteten Flächen.
+
+**Pflanzensoziologische Einheiten** (Thüringer Rote-Liste-Status der Gesellschaft, Stand 2003) [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 91D0, S. 2]: Vaccinio uliginosi-Betuletum pubescentis (Rauschbeeren-Moorbirkenwald, RL ohne Angabe), Betuletum pubescentis (Birkenbruchwald, RL 2), Alno glutinosae-Betuletum pubescentis (im Steckbrief „Torfmoos-Birken-Erlenbruchwald“, nur teilweise zugeordnet, RL 2), Vaccinio uliginosi-Pinetum (Rauschbeeren-Kiefern-Moorwald, RL 1), Vaccinio uliginosi-Piceetum (Rauschbeeren-Fichten-Moorwald, RL 3). Alle sind nach den Steckbriefen geschützte Biotope.
+
+## Kennzeichnende Arten
+
+| Schicht | Arten |
+|---|---|
+| Baumschicht | Fichte, Waldkiefer, Birken, Erle (Thüringen) [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 91D0, S. 1]; *Betula pubescens*, *B. pendula*, Nebenbaumarten *Pinus rotundata*, *Pinus sylvestris*, *Picea abies* (Sachsen) [lfulg-2009-kbs-wald-lrt-sachsen, S. 32] |
+| Strauchschicht | *Frangula alnus* [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 91D0, S. 2]; *Salix aurita*, *S. cinerea* [lfulg-2009-kbs-wald-lrt-sachsen, S. 32] |
+| Zwergsträucher, Kräuter, Gräser | *Vaccinium uliginosum*, *V. myrtillus*, *V. vitis-idaea*, *Oxycoccus palustris*, *Listera cordata*, *Trientalis europaea*, *Galium palustre*, *Molinia caerulea*, *Holcus mollis*, *Agrostis stolonifera*, *Calamagrostis canescens*, *Carex* spp., *Eriophorum* spp., *Equisetum sylvaticum*, *Thelypteris palustris* [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 91D0, S. 2]; *Eriophorum vaginatum*, *Vaccinium oxycoccos*, *Drosera rotundifolia* (Sachsen) [lfulg-2009-kbs-wald-lrt-sachsen, S. 32] |
+| Moose | *Sphagnum* spp., *Polytrichum* spp., *Aulacomnium palustre*, *Ptilidium ciliare* [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 91D0, S. 2]; *Sphagnum fallax*, *S. fimbriatum*, *S. girgensohnii*, *S. capillifolium*, *Polytrichum commune*, *P. strictum* (Sachsen) [lfulg-2009-kbs-wald-lrt-sachsen, S. 31–32] |
+
+*Oxycoccus palustris* (Thüringer Liste) und *Vaccinium oxycoccos* (sächsische Liste) bezeichnen beide die Moosbeere; die Listen folgen verschiedenen Namenssystemen.
+
+Das Kleine Zweiblatt (*Listera cordata*), eine Orchidee der Thüringer Moorwald-Liste, ist in Thüringen vom Aussterben bedroht und kommt landesweit nur noch im Hangquellmoor Siegelbach (Landkreis Gotha) vor; ThüringenForst verschattet die Pflanzen dort künstlich mit Netzen, um nach Auflichtung der Verdunstung entgegenzuwirken [tmuen-2024-lage-der-natur-thueringen, S. 82; Zuordnung zum wissenschaftlichen Namen nach tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 91D0].
+
+**Tierarten (bayerische Liste)** [lfu-lwf-2022-handbuch-lrt-bayern, Anlage IV, PDF-S. 196]: Birkhuhn, Auerhuhn; Kreuzotter, Waldeidechse, Moorfrosch; Laufkäfer *Carabus menetriesi* (prioritäre Art des Anhangs II der FFH-Richtlinie); Hochmoor-Gelbling *Colias palaeno*; Schwimmkäfer. Der Moorfrosch (*Rana arvalis*) ist bundesweit gefährdet [rlz-2026-artenlisten-saeugetiere-amphibien, Listenseite Amphibien]. Für das Auerhuhn siehe `../oekologie/auerhuhn.md`.
+
+## Zahlen
+
+| Größe | Wert | Bezug | Quelle |
+|---|---|---|---|
+| Torf- oder Nasshumusauflage | über 30 cm | Thüringen, Ansprache | [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 91D0, S. 1] |
+| Fläche 91D0 | 19.762 ha (2019: 21.152 ha) | Deutschland kontinental 2025 | [hlnug-2025-lrt-vergleich-he-de, Tabelle] |
+| Geschützte Waldbiotope Thüringen zusammen (u. a. Moor-, Bruch-, Sumpfwälder) | rund 2.600 ha | Thüringen, Bericht 2024 | [tmuen-2024-lage-der-natur-thueringen, S. 13] |
+| Moore (Offenland-Biotope) in Thüringen | fast 300 ha | Thüringen, Bericht 2024 | [tmuen-2024-lage-der-natur-thueringen, S. 13] |
+| Mindestüberschirmung für Waldcharakter | etwa 0,3 | Sachsen | [lfulg-2009-kbs-wald-lrt-sachsen, S. 32] |
+| Mindestfläche Erfassung | 3.000 m² | Sachsen | [lfulg-2009-kbs-wald-lrt-sachsen, S. 32] |
+| Beeinträchtigung „Veränderung des Torfkörpers“ | B: 10–50 % der Fläche; C: über 50 % | Sachsen | [lfulg-2009-kbs-wald-lrt-sachsen, S. 34] |
+
+## Erhaltungszustand
+
+Kontinentale Region Deutschlands 2025 (Verbreitung / Fläche / Strukturen und Funktionen / Zukunftsaussichten / gesamt): U1 / U1 / U2 / U2 / U2; 2019 gesamt ebenfalls U2. Der Trend 2025 ist nach unserer Lesart der schwer lesbaren Tabelle „sich verschlechternd“ [hlnug-2025-lrt-vergleich-he-de, Tabelle]. Thüringer Landeswerte wurden nicht gefunden.
+
+## Gefährdungen
+
+- **Entwässerung und Grundwasserabsenkung:** Der sächsische Schlüssel bewertet Gräben, Grundwasserabsenkung im Umfeld, menschlich verursachte Wasserstandsschwankungen, Sackung und Zersetzung des Torfkörpers sowie Entwässerungszeiger in der Vegetation als Beeinträchtigungen; auch ein künstlicher Anstau kann schaden [lfulg-2009-kbs-wald-lrt-sachsen, S. 33–34].
+- **Nährstoffeintrag** (auch durch Kirrungen), Befahrung und Torfabbau [lfulg-2009-kbs-wald-lrt-sachsen, S. 33–34].
+- **Austrocknung im Klimawandel:** Das Kleine Zweiblatt gilt als Verliererin des Klimawandels; im Siegelbach wird es nach Auflichtung künstlich beschattet [tmuen-2024-lage-der-natur-thueringen, S. 82].
+
+## Bewirtschaftung
+
+- **Gesetzlicher Schutz:** Bruch- und Sumpfwälder sind nach § 30 Abs. 2 BNatSchG geschützt [bnatschg-2026, § 30]; der Bericht zur Lage der Natur zählt Moorwälder in Thüringen ausdrücklich zu den geschützten Waldbiotopen [tmuen-2024-lage-der-natur-thueringen, S. 13]. Die Thüringer Steckbriefe weisen alle Moorwald-Gesellschaften als geschützte Biotope aus [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 91D0, S. 2].
+- **Nutzung:** Die beste Bewertungsstufe A vergibt Sachsen nur für unbewirtschaftete Flächen [lfulg-2009-kbs-wald-lrt-sachsen, S. 32]. Ein Moorwald ist also vor allem ein Schutz-, kein Produktionswald.
+- **Wasser:** Keine neuen Gräben, keine Vertiefung bestehender Gräben; Rückbau von Entwässerung ist nach dem sächsischen Bewertungsrahmen der Hebel für einen besseren Zustand (eigene Folgerung aus den Beeinträchtigungskriterien).
+- **Befahrung:** Verdichtung durch Befahren oder Tritt gilt als Beeinträchtigung [lfulg-2009-kbs-wald-lrt-sachsen, S. 34].
+
+## Entwicklungsdynamik
+
+Moorbirkenwälder auf Torf können nach Brand oder Kahlschlag als Übergangsstadien zu Kiefern- oder Fichten-Moorwäldern auftreten und zählen dann trotzdem zum LRT [lfulg-2009-kbs-wald-lrt-sachsen, S. 31]. Umgekehrt entstehen Fichten-Moorwälder oft erst sekundär nach Entwässerung [lfulg-2009-kbs-wald-lrt-sachsen, S. 43–44]. Bei nährstoffreicheren Verhältnissen gehen Birken-Moorwälder in Erlen-Birken-Bruchwälder über, die in Sachsen nicht mehr zu 91D1 gehören [lfulg-2009-kbs-wald-lrt-sachsen, S. 32].
+
+## Streitpunkte
+
+- **Erlen-Birken-Moorwald:** Thüringen führt den Torfmoos-Birken-Erlenbruchwald (Alno-Betuletum) teilweise unter 91D0 und erfasst Erlen-Birken-Mischwälder auf Torf, wenn die Birke über 30 % im Oberstand erreicht [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 91D0, S. 1–2]; Sachsen schließt erlendominierte Bestände aus 91D1 aus [lfulg-2009-kbs-wald-lrt-sachsen, S. 32]. Die Abgrenzung ist zwischen den Ländern also verschieden.
+- **Sekundäre Fichten-Moorwälder:** Ein durch Entwässerung entstandener Fichtenbestand kann LRT sein, obwohl er Folge einer Beeinträchtigung ist [lfulg-2009-kbs-wald-lrt-sachsen, S. 43–44]. Ob Wiedervernässung ihn dann gefährdet oder verbessert, beantworten die gelesenen Quellen nicht.
+
+## Bedeutung für Waldbesitzer
+
+Moorwälder bringen kaum Holzertrag, sind aber geschützt und werden bei Entwässerung rasch entwertet. Wer Gräben unterhält, sollte vorher mit der Naturschutzbehörde sprechen. Wiedervernässung kann gefördert werden; Thüringer Förderbedingungen wurden hier nicht geprüft.
+
+## Bedeutung für die Simulation
+
+- Standortgröße „Torfmächtigkeit > 30 cm“ und „Grundwasserstand hoch“ als Bedingung für 91D0.
+- Entwässerung als Eingriff mit Folgen: Torfkörper sackt, Zustand fällt (B bei 10–50 %, C bei > 50 % betroffener Fläche).
+- Wuchsleistung gedeckelt (Wuchsklasse 2–3), Holzertrag gering.
+- Belohnungsarten: Auerhuhn, Birkhuhn, Moorfrosch, Hochmoor-Gelbling (bayerische Liste).
+
+## Offene Fragen
+
+- Thüringer Fläche und Lage der Moorwälder (Thüringer Wald, Schiefergebirge, Rhön?) und ihr Erhaltungszustand.
+- Bedeutung der Standortskürzel O (Feuchtebereich, Substrat) in der Thüringer Standortskartierung.
+- Thüringer Tierarten der Moorwälder mit wissenschaftlichem Namen.
+- Ob und wie Wiedervernässung in Thüringen gefördert wird.

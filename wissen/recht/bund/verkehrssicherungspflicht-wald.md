@@ -2,9 +2,9 @@
 titel: Verkehrssicherungspflicht im Wald – waldtypische Gefahren, Waldwege, öffentliche Straßen, Erholungseinrichtungen
 thema: recht-wald
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland; Landesrecht Thüringen ergänzend
-quellen: [bgh-2012-vi-zr-311-11, bwaldg-2021, bnatschg-2026, thuerwaldg-2026]
+quellen: [bgh-2012-vi-zr-311-11, bwaldg-2021, bnatschg-2026, thuerwaldg-2026-amtlich]
 ---
 
 # Verkehrssicherungspflicht im Wald
@@ -17,7 +17,7 @@ Wer einen Gefahrenbereich eröffnet oder unterhält, muss andere nach allgemeine
 
 ## Grundlagen
 
-**Gesetzliche Grundlage.** Das Betreten des Waldes geschieht auf eigene Gefahr, insbesondere hinsichtlich waldtypischer Gefahren [bwaldg-2021, § 14 Abs. 1]. Für die freie Landschaft gilt dasselbe: keine zusätzlichen Sorgfalts- oder Verkehrssicherungspflichten und insbesondere keine Haftung für typische, sich aus der Natur ergebende Gefahren [bnatschg-2026, § 60]. In Thüringen begründet das Betretungsrecht keine besonderen Sorgfalts- und Verkehrssicherungspflichten, auch nicht auf gekennzeichneten Wegen. Für Rad- und Reitwege gilt ausdrücklich dasselbe [thuerwaldg-2026, § 6 Abs. 1 und 3].
+**Gesetzliche Grundlage.** Das Betreten des Waldes geschieht auf eigene Gefahr, insbesondere hinsichtlich waldtypischer Gefahren [bwaldg-2021, § 14 Abs. 1]. Für die freie Landschaft gilt dasselbe: keine zusätzlichen Sorgfalts- oder Verkehrssicherungspflichten und insbesondere keine Haftung für typische, sich aus der Natur ergebende Gefahren [bnatschg-2026, § 60]. In Thüringen begründet das Betretungsrecht keine besonderen Sorgfalts- und Verkehrssicherungspflichten, auch nicht auf gekennzeichneten Wegen. Für Rad- und Reitwege gilt ausdrücklich dasselbe [thuerwaldg-2026-amtlich, § 6 Abs. 1 und 3].
 
 **BGH, Urteil vom 2.10.2012 – VI ZR 311/11.** Der Fall: Eine Spaziergängerin wurde auf einem Forstweg in einem Naherholungswald im Saarland von einem abbrechenden Eichenast schwer verletzt. Die Klage blieb erfolglos [bgh-2012-vi-zr-311-11, Sachverhalt]. Der Senat hält fest:
 

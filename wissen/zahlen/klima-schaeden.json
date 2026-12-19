@@ -872,7 +872,7 @@
     "quelle": "thueringenforst-2025-waldschutzinfo-buchdrucker",
     "fundstelle": "Abschnitt Kalamitätsflächen",
     "status": "belegt",
-    "anmerkung": "24 % der Holzbodenfläche, Stand August 2025"
+    "anmerkung": "Maßgebliche Kennzahl für die Thüringer Kalamitätsfläche (Rechenwert). Zeitreihe derselben Auswertung: 76.600 ha (31.07.2022, wt-schadflaeche-2022), rund 120.000 ha (2024, wt-schadflaeche-spaeter). 24 % der Holzbodenfläche. Nicht zu verwechseln mit der Summe des offenen Schadflächen-Datensatzes (150.139 ha, geo-flaeche-waldschaeden-2019-2025, weiter gefasst). Geprüft 19.12.2026"
   },
   {
     "id": "buchdrucker-entwicklung-untergrenze",
@@ -1163,7 +1163,8 @@
     "geltung": "Deutschland",
     "quelle": "bmleh-2026-wze-2025",
     "fundstelle": "S. 56–57, Anhangtabelle",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Maßgebliches Bundesergebnis (Thünen-Institut, 8 × 8-km-Netz); Genauigkeitstabelle S. 73, Tab. 11: 35,5 ± 0,7 %. Ländertabelle S. 71 nennt abweichend 33 %"
   },
   {
     "id": "wze-deutliche-verlichtung-2025-de-laendertabelle",
@@ -1175,7 +1176,7 @@
     "quelle": "bmleh-2026-wze-2025",
     "fundstelle": "S. 71, Tab. 10",
     "status": "umstritten",
-    "anmerkung": "Anhangtabelle nennt 35 %"
+    "anmerkung": "Zeile Deutschland der Ländertabelle (Buche dort 35 %, Kiefer 26 %, Eiche 52 %). Nur als Vergleichsmaßstab für die Länderzeilen verwenden; das Bundesergebnis des Thünen-Instituts ist 35 % (wze-deutliche-verlichtung-2025-de; Genauigkeitstabelle S. 73, Tab. 11: 35,5 ± 0,7). Abweichung im Bericht nicht erklärt. Geprüft 19.12.2026"
   },
   {
     "id": "wze-deutliche-verlichtung-alle-2025-th",
@@ -1318,7 +1319,8 @@
     "geltung": "Deutschland",
     "quelle": "bmleh-2026-wze-2025",
     "fundstelle": "S. 7",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Bundesergebnis; Anhangtabelle Buche 38 %, Genauigkeitstabelle S. 73: 37,8 ± 1,6 %. Ländertabelle S. 71 nennt abweichend 35 % (nur für Ländervergleiche)"
   },
   {
     "id": "wze-deutliche-verlichtung-eiche-2025-de",
@@ -1486,7 +1488,8 @@
     "geltung": "Thüringer Wald / Thüringen",
     "quelle": "huth-2020-wiederbewaldung-kyrill",
     "fundstelle": "S. 12",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Maßgebliche Kennzahl für die Kyrill-Kahlfläche; Dublette wt-kyrill-kahlflaeche (waldtypen-thueringen.json) verweist hierher. Huth et al. stützen sich auf eine Pressemitteilung der AGDW 2017; geschädigte Fläche insgesamt etwa 11.000 ha (widersprueche.json, wid-kyrill-schadflaeche-th)"
   },
   {
     "id": "kyrill-naturverjuengung-fichte-max",
@@ -1507,11 +1510,13 @@
       1600
     ],
     "einheit": "Bäume/ha",
-    "bezugsjahr": null,
+    "bezugsjahr": 2020,
     "geltung": "Thüringer Wald, Hochlagen",
     "quelle": "huth-2020-wiederbewaldung-kyrill",
     "fundstelle": "S. 12",
-    "status": "belegt"
+    "status": "belegt",
+    "verweis": "waldtypen-thueringen.json#wt-fichte-zielstammzahl-pflege",
+    "anmerkung": "Dublette; maßgeblich ist wt-fichte-zielstammzahl-pflege (waldtypen-thueringen.json). Werte identisch, Bezugsjahr = Erscheinungsjahr der Quelle (2020). Zusammengeführt 19.12.2026"
   },
   {
     "id": "sturm-1990-schadholz-de",
@@ -1594,9 +1599,10 @@
     "bezugsjahr": 2007,
     "geltung": "Thüringen",
     "quelle": "arenhoevel-2017-fichte-thueringen",
-    "fundstelle": "S. 83, Tab. 2 (3 Mio.); thueringenforst-2022-waldschutzinfo-sturm S. 2 (2,5 Mio.)",
+    "fundstelle": "S. 83, Tab. 2 (3 Mio.); gleichlautend tiebel-2017-strukturelemente-samenausbreitung S. 1 nach Forstbericht 2007; abweichend thueringenforst-2022-waldschutzinfo-sturm S. 2 (2,5 Mio.)",
     "status": "umstritten",
-    "anmerkung": "Arenhövel: 3 Mio. fm (88,5 % Fichte). Waldschutzinformation 3/2022 schreibt „2.500.00 fm“ (Tippfehler in der Quelle, vermutlich 2,5 Mio. fm)."
+    "anmerkung": "Rechenwert 3,0 Mio. fm (zweifach belegt, mit Verweis auf den amtlichen Forstbericht 2007); Spanne bis 2,5 Mio. fm wegen Waldschutzinformation 3/2022 („2.500.00 fm“, Tippfehler, ohne Beleg). Amtliche Statistik: Gesamteinschlag 2007 4,93 Mio. m³ o. R. (2006: 2,98), Schadholz nicht gesondert (tls-2008-holzeinschlag-2007, S. 4). Geprüft 19.12.2026, siehe widersprueche-aufgeloest.md",
+    "wert": 3.0
   },
   {
     "id": "sturm-2018-friederike-schadholz-th",

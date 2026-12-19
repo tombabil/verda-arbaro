@@ -2,9 +2,9 @@
 titel: Feinerschließung, Rückegassen und Bodenschutz bei der Holzernte
 thema: verfahren
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland; Thüringer Recht und Förderung gesondert gekennzeichnet; Zertifizierung PEFC und FSC bundesweit
-quellen: [lwf-2017-merkblatt-38-feinerschliessung, lwf-2012-merkblatt-22-bodenschutz, pefc-2020-d-1002-1-standards, fsc-2024-umsetzungshilfe-standard-3-1, hartmann-2017-aktive-regeneration-bodenschaeden, schack-kirchner-2015-dbu-regeneration-waldboeden, runkel-2022-pferderueckung, thuerwaldg-2020, tmuenf-2025-frl-forst, thueringenforst-2018-mi-ettersberg-rueckepferde, fva-2025-bewertungsmatrix-holzernte, lwf-2012-vollmechanisierte-nadelholzernte]
+quellen: [lwf-2017-merkblatt-38-feinerschliessung, lwf-2012-merkblatt-22-bodenschutz, pefc-2020-d-1002-1-standards, fsc-2024-umsetzungshilfe-standard-3-1, hartmann-2017-aktive-regeneration-bodenschaeden, schack-kirchner-2015-dbu-regeneration-waldboeden, runkel-2022-pferderueckung, thuerwaldg-2026-amtlich, tmuenf-2025-frl-forst, thueringenforst-2018-mi-ettersberg-rueckepferde, fva-2025-bewertungsmatrix-holzernte, lwf-2012-vollmechanisierte-nadelholzernte]
 ---
 
 # Feinerschließung, Rückegassen und Bodenschutz
@@ -29,8 +29,8 @@ Unter **Feinerschließung** versteht man das Netz der unbefestigten Fahrlinien i
 
 ### Thüringen
 
-- Das Thüringer Waldgesetz nennt als Merkmale ordnungsgemäßer Forstwirtschaft u. a. bedarfsgerechte Erschließung unter größtmöglicher Schonung von Boden und Bestand, pflegliches Vorgehen bei Holznutzung und Transport sowie bestands- und bodenschonende Verfahren [thuerwaldg-2020, § 19 Abs. 2 Nr. 5–7]. Eine Zahl für den Gassenabstand enthält das Gesetz nicht.
-- Wegebau (Neubau, grundhafter Ausbau, Instandsetzung mit Fremdmaterial) ist vorher der unteren Forstbehörde anzuzeigen [thuerwaldg-2020, § 25 Abs. 2].
+- Das Thüringer Waldgesetz nennt als Merkmale ordnungsgemäßer Forstwirtschaft u. a. bedarfsgerechte Erschließung unter größtmöglicher Schonung von Boden und Bestand, pflegliches Vorgehen bei Holznutzung und Transport sowie bestands- und bodenschonende Verfahren [thuerwaldg-2026-amtlich, § 19 Abs. 2 Nr. 5–7]. Eine Zahl für den Gassenabstand enthält das Gesetz nicht.
+- Wegebau (Neubau, grundhafter Ausbau, Instandsetzung mit Fremdmaterial) ist vorher der unteren Forstbehörde anzuzeigen [thuerwaldg-2026-amtlich, § 25 Abs. 2].
 - Die Förderrichtlinie Forst unterstützt bodenschonende Holzernte mit Seilkran oder Pferden (Mehrausgaben bis zu 65 %; Pferderückung als Festbetrag von 10,40 €/fm für Rücken bis zum Polter bzw. 5,60 €/fm für Vorliefern; befristet bis 31.12.2026) und die Anlage von Rückewegen in kalamitätsgefährdeten Gebieten [tmuenf-2025-frl-forst, A 2.4, Nr. V.2, F 2.1, Anlage 1 S. 31].
 - ThüringenForst plante 2018 am Ettersberg das Gassennetz für Rückepferde auf 40 m Abstand um [thueringenforst-2018-mi-ettersberg-rueckepferde, S. 1].
 - Eine eigene, öffentlich zugängliche Thüringer Feinerschließungsrichtlinie wurde bei der Recherche nicht gefunden (siehe offene Fragen).

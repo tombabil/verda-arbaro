@@ -2,7 +2,7 @@
 titel: Buchenplenterwälder in Thüringen (Hainich-Dün)
 thema: waldbau
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Thüringen (Hainich, Dün, Nordwestthüringen)
 quellen: [hessenmoeller-2018-buchenplenterwald-thueringen, schall-2018-bewirtschaftung-biodiversitaet-buche, droessler-2015-buchen-edellaubholz-hainich, droessler-2025-bergahorn-thueringen]
 ---
@@ -66,7 +66,7 @@ Im Nordwesten Thüringens, vor allem im Hainich und im Dün, liegen Buchenplente
 
 ## Streitpunkte
 
-- **Fläche:** etwa 10.000 ha [hessenmoeller-2018-buchenplenterwald-thueringen, S. 668] gegenüber 5000 ha [schall-2018-bewirtschaftung-biodiversitaet-buche, Materials and Methods, nach Wäldchen et al. 2013]. Möglicherweise unterschiedliche Abgrenzung (alle plenterartig genutzten Wälder Nordwestthüringens gegenüber Hainich und Dün im engeren Sinn); nicht geklärt.
+- **Fläche:** etwa 10.000 ha [hessenmoeller-2018-buchenplenterwald-thueringen, S. 668] gegenüber 5000 ha [schall-2018-bewirtschaftung-biodiversitaet-buche, Materials and Methods, nach Wäldchen et al. 2013]. Bei der Prüfung am 19.12.2026 an beiden Artikeln nachgelesen: Hessenmöller et al. sprechen von Wäldern in Nordwestthüringen, die mit Einzelstammnutzung bewirtschaftet werden, und beschreiben das Untersuchungsgebiet Hainich-Dün als Region von etwa 200 × 50 km; untersucht wurden vier Waldgenossenschaften mit zusammen 3.170 ha (Hainich 1.120, Niederdorla 640, Oberdorla 760, Keula 650 ha) [hessenmoeller-2018-buchenplenterwald-thueringen, S. 668 und 671]. Schall et al. sprechen von der Plenterwirtschaft der Region Hainich-Dün und übernehmen die 5000 ha aus Wäldchen et al. 2013, ohne Abgrenzung [schall-2018-bewirtschaftung-biodiversitaet-buche, Materials and Methods]. Beide Zahlen sind gerundete Angaben ohne Flächennachweis; die Originalquelle Wäldchen et al. 2013 ist nicht frei zugänglich. Belegt ist nur die Untergrenze von 3.170 ha in den vier untersuchten Genossenschaften. Status umstritten; siehe `../widersprueche-aufgeloest.md`.
 - **Alter der Plenterwirtschaft:** etwa 200 Jahre geregelte Plenterung [hessenmoeller-2018-buchenplenterwald-thueringen, S. 668] gegenüber 140 (Hainich) bzw. 250 Jahre (Dün) [schall-2018-bewirtschaftung-biodiversitaet-buche, Materials and Methods]. Für den Dörnaer Wald ist Mittelwald noch 1836 belegt [droessler-2015-buchen-edellaubholz-hainich, S. 2].
 - **Richtiger Zielvorrat und Zieldurchmesser:** siehe `vertiefung-gleichgewicht-plenterwald`.
 - **Zukunft des Systems:** Hessenmöller und Mitautoren halten die Einzelstammnutzung für tragfähig, halten es aber für möglich, dass sie sich zu kleinflächigem Schirmschlag wandelt, um die Verjüngung besser wachsen zu lassen, und meinen, ein solches System sei künftig vielleicht leichter durchzuhalten [hessenmoeller-2018-buchenplenterwald-thueringen, S. 668, 678].

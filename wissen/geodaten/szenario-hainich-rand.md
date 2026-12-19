@@ -2,16 +2,16 @@
 titel: Szenario-Gegend Hainich-Rand
 thema: geodaten-standort
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Muschelkalk-Höhenzug Hainich und seine Ränder zwischen Mühlhausen, Bad Langensalza und Eisenach (etwa 175–494 m)
-quellen: [tlubn-2022-naturraeume-datensatz, tlubn-2019-guek200-datensatz, dwd-2024-klimamittel-1991-2020, thueringenforst-2026-forstliche-geodaten, tlubn-2026-schutzgebiete-datensatz, nlp-hainich-2026-website, thuernphg-1997-hainich, tlwjf-2003-steckbriefe-wald-lrt-thueringen, droessler-2015-buchen-edellaubholz-hainich, tlubn-2025-rekis-klimasteckbriefe, thueringenforst-2015-baumartenempfehlung-tabellenwerk]
+quellen: [tlubn-2022-naturraeume-datensatz, tlubn-2019-guek200-datensatz, dwd-2024-klimamittel-1991-2020, thueringenforst-2026-forstliche-geodaten, tlubn-2026-schutzgebiete-datensatz, nlp-hainich-2026-website, thuernphg-1997-hainich, gvbl-th-2019-nr9-naturschutzrecht, tlwjf-2003-steckbriefe-wald-lrt-thueringen, droessler-2015-buchen-edellaubholz-hainich, tlubn-2025-rekis-klimasteckbriefe, thueringenforst-2015-baumartenempfehlung-tabellenwerk]
 ---
 
 # Szenario: Hainich-Rand
 
 ## Kurzfassung
 
-Ein Laubwald-Höhenzug aus Muschelkalk mit nährstoffreichen, aber oft flachgründigen Böden. Der Südteil ist seit 1997 Nationalpark (rund 7.520 ha) [thuernphg-1997-hainich, § 2]. Das Klima liegt zwischen Gebirge und Becken: Am Westrand (Kammerforst) fallen 724 mm, am Ostrand (Weberstedt) nur 585 mm, in Bad Langensalza 528 mm bei 9,6 °C [dwd-2024-klimamittel-1991-2020, Ergänzung]. Für die Simulation eignet sich besonders der Rand: Wirtschaftswald, Plenterwälder und Nationalpark liegen nebeneinander.
+Ein Laubwald-Höhenzug aus Muschelkalk mit nährstoffreichen, aber oft flachgründigen Böden. Der Südteil ist seit 1997 Nationalpark (laut Gesetz seit 2019 etwa 7.500 ha, vorher ca. 7.520 ha; amtliches Polygon 7.511,5 ha) [gvbl-th-2019-nr9-naturschutzrecht, S. 340; thuernphg-1997-hainich, § 2; tlubn-2026-schutzgebiete-datensatz, eigene Berechnung]. Das Klima liegt zwischen Gebirge und Becken: Am Westrand (Kammerforst) fallen 724 mm, am Ostrand (Weberstedt) nur 585 mm, in Bad Langensalza 528 mm bei 9,6 °C [dwd-2024-klimamittel-1991-2020, Ergänzung]. Für die Simulation eignet sich besonders der Rand: Wirtschaftswald, Plenterwälder und Nationalpark liegen nebeneinander.
 
 ## Grundlagen
 

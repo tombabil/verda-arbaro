@@ -4,12 +4,12 @@
     "groesse": "Mindestgröße Eigenjagdbezirk Baden-Württemberg",
     "wert": 75,
     "einheit": "ha",
-    "bezugsjahr": 2014,
+    "bezugsjahr": 2026,
     "geltung": "Baden-Württemberg",
-    "quelle": "jwmg-bw-2014",
+    "quelle": "jwmg-bw-2026",
     "fundstelle": "§ 10 Abs. 1 JWMG",
     "status": "belegt",
-    "anmerkung": "Landesregel, gleich hoch wie Bundesrecht; nachgelesen in der JWMG-Gesamtausgabe (FAOLEX)"
+    "anmerkung": "Landesregel, gleich hoch wie Bundesrecht; am 19.12.2026 in der amtlichen Gesamtausgabe landesrecht-bw.de (Stand Art. 31 G v. 10.2.2026) bestätigt; früher FAOLEX-Kopie (jwmg-bw-2014)"
   },
   {
     "id": "jagd-eigenjagd-mindestgroesse-by",
@@ -21,7 +21,7 @@
     "quelle": "bayjg-2026",
     "fundstelle": "Art. 8 Abs. 1 BayJG",
     "status": "belegt",
-    "anmerkung": "im Hochgebirge mit Vorbergen 300 ha (eigene Kennzahl)"
+    "anmerkung": "im Hochgebirge mit Vorbergen 300 ha (eigene Kennzahl); am 19.12.2026 in der amtlichen Lesefassung gesetze-bayern.de bestätigt"
   },
   {
     "id": "jagd-eigenjagd-mindestgroesse-be",
@@ -32,8 +32,8 @@
     "geltung": "Berlin",
     "quelle": "ljagdg-bln-2018",
     "fundstelle": "§ 7 LJagdG Bln i. V. m. § 7 BJagdG",
-    "status": "offen",
-    "anmerkung": "keine eigene Zahl, Bundesrecht gilt; Gesetzestext bei der Prüfung am 18.12.2026 nicht abrufbar; Wert nur laut Steckbrief, nicht nachgeprüft"
+    "status": "belegt",
+    "anmerkung": "keine eigene Zahl, Bundesrecht gilt; § 7 am 19.12.2026 in der Gesamtausgabe gesetze.berlin.de nachgelesen (nur Verzicht, keine Größe)"
   },
   {
     "id": "jagd-eigenjagd-mindestgroesse-hb",
@@ -43,9 +43,9 @@
     "bezugsjahr": 2025,
     "geltung": "Bremen",
     "quelle": "ljagdg-hb-2025",
-    "fundstelle": "Art. 5–8 LJagdG HB i. V. m. § 7 BJagdG",
+    "fundstelle": "Art. 8 LJagdG HB i. V. m. § 7 BJagdG",
     "status": "belegt",
-    "anmerkung": "keine eigene Zahl, Bundesrecht gilt; nachgeprüft an der Gesamtausgabe Stand 2024 (FAOLEX-Kopie des Transparenzportals)"
+    "anmerkung": "keine eigene Zahl, Bundesrecht gilt; nachgeprüft an der Gesamtausgabe Stand 2024 (FAOLEX-Kopie des Transparenzportals); am 19.12.2026 (Block recht-laender-nord, unabhängige Prüfung) in der Gesamtausgabe des Transparenzportals (letzte berücksichtigte Änderung 02.09.2025) bestätigt: Art. 8 nennt keine Größe; Fundstelle von „Art. 5–8“ auf Art. 8 (zu § 7 BJagdG) eingegrenzt"
   },
   {
     "id": "jagd-eigenjagd-mindestgroesse-hh",
@@ -56,8 +56,8 @@
     "geltung": "Hamburg",
     "quelle": "hmbjagdg-2025",
     "fundstelle": "§ 3 HmbJagdG i. V. m. § 7 BJagdG",
-    "status": "offen",
-    "anmerkung": "keine eigene Zahl, Bundesrecht gilt; Gesetzestext bei der Prüfung am 18.12.2026 nicht abrufbar; Wert nur laut Steckbrief, nicht nachgeprüft"
+    "status": "belegt",
+    "anmerkung": "keine eigene Zahl, Bundesrecht gilt; § 3 (gültig ab 01.01.2025) am 19.12.2026 im amtlichen Portal landesrecht-hamburg.de nachgelesen: regelt nur Ruhenlassen und Verzicht, keine Größe"
   },
   {
     "id": "jagd-eigenjagd-mindestgroesse-he",
@@ -69,7 +69,7 @@
     "quelle": "hjagdg-2026",
     "fundstelle": "§ 6 HJagdG i. V. m. § 7 BJagdG",
     "status": "belegt",
-    "anmerkung": "keine eigene Zahl; HJagdG tritt mit Ablauf 31.12.2027 außer Kraft"
+    "anmerkung": "keine eigene Zahl; HJagdG tritt mit Ablauf 31.12.2027 außer Kraft; am 19.12.2026 in der amtlichen Gesamtausgabe rv.hessenrecht.hessen.de bestätigt"
   },
   {
     "id": "jagd-eigenjagd-mindestgroesse-mv",
@@ -93,7 +93,7 @@
     "quelle": "njagdg-2022",
     "fundstelle": "§§ 9a–11 NJagdG i. V. m. § 7 BJagdG",
     "status": "belegt",
-    "anmerkung": "keine eigene Zahl (§§ 9a–12 NJagdG nachgelesen); gemeinschaftliche Jagdbezirke 250 ha, ausnahmsweise 200 ha"
+    "anmerkung": "keine eigene Zahl (§§ 9a–12 NJagdG nachgelesen); gemeinschaftliche Jagdbezirke 250 ha, ausnahmsweise 200 ha; am 19.12.2026 in der Fassung ab 26.06.2026 (Steckbrief njagdg-2026) bestätigt: §§ 9a–12 ohne eigene Mindestgröße"
   },
   {
     "id": "jagd-eigenjagd-mindestgroesse-nw",
@@ -116,8 +116,8 @@
     "geltung": "Rheinland-Pfalz",
     "quelle": "ljg-rp-2010",
     "fundstelle": "§ 9 Abs. 1 LJG 2010",
-    "status": "offen",
-    "anmerkung": "LJG 2010 bei der Prüfung nicht abrufbar; ab 1.4.2027 gilt laut Gesetzblatt § 12 Abs. 1 LJG 2025 ebenfalls 75 ha (nachgeprüft)"
+    "status": "belegt",
+    "anmerkung": "§ 9 Abs. 1 am 19.12.2026 im amtlichen Portal landesrecht.rlp.de als Einzelnorm nachgelesen (75 ha); LJG 2010 gilt bis 31.3.2027; ab 1.4.2027 laut Gesetzblatt § 12 Abs. 1 LJG 2025 ebenfalls 75 ha; zusätzlich am 19.12.2026 in der Ursprungsfassung im amtlichen GVBl. 2010 Nr. 11 S. 149 bestätigt (Block recht-laender-west); einzige Änderung des LJG 2010 (G v. 12.09.2012) betraf § 9 nicht (Prüfung recht-laender-west 19.12.2026)"
   },
   {
     "id": "jagd-eigenjagd-mindestgroesse-sl",
@@ -129,7 +129,7 @@
     "quelle": "sjg-saarland-2007",
     "fundstelle": "§ 5 Abs. 1 SJG",
     "status": "offen",
-    "anmerkung": "eigene Landesregel; Gesetzestext bei der Prüfung am 18.12.2026 nicht abrufbar; Wert nur laut Steckbrief, nicht nachgeprüft"
+    "anmerkung": "eigene Landesregel; Gesetzestext bei der Prüfung am 18.12.2026 nicht abrufbar; Wert nur laut Steckbrief, nicht nachgeprüft; zweiter Abrufversuch im Portal recht.saarland.de am 19.12.2026 (Block recht-laender-sued) scheiterte an der Einzelnorm; am 19.12.2026 (Block recht-laender-west) in nicht amtlicher juris-Abschrift bei Lexaris (Stand Änderung 08.12.2021) nachgelesen: § 5 Abs. 1 SJG nennt 75 ha; amtliche Bestätigung steht aus"
   },
   {
     "id": "jagd-eigenjagd-mindestgroesse-sn",
@@ -141,31 +141,31 @@
     "quelle": "saechsjagdg-2026",
     "fundstelle": "§ 9 SächsJagdG i. V. m. § 7 BJagdG",
     "status": "belegt",
-    "anmerkung": "keine eigene Zahl"
+    "anmerkung": "keine eigene Zahl; am 19.12.2026 in der amtlichen REVOSax-Gesamtausgabe (gültig ab 17.10.2026) bestätigt: § 9 ohne eigene Zahl"
   },
   {
     "id": "jagd-eigenjagd-mindestgroesse-st",
     "groesse": "Mindestgröße Eigenjagdbezirk Sachsen-Anhalt",
     "wert": 75,
     "einheit": "ha",
-    "bezugsjahr": 2011,
+    "bezugsjahr": 2026,
     "geltung": "Sachsen-Anhalt",
-    "quelle": "ljagdg-lsa-2011",
+    "quelle": "ljagdg-lsa-2026",
     "fundstelle": "§ 9 LJagdG LSA i. V. m. § 7 BJagdG",
-    "status": "offen",
-    "anmerkung": "keine eigene Zahl; Gesetzestext bei der Prüfung am 18.12.2026 nicht abrufbar; Wert nur laut Steckbrief, nicht nachgeprüft"
+    "status": "belegt",
+    "anmerkung": "keine eigene Zahl, Bundesrecht gilt; § 9 am 19.12.2026 in der amtlichen Gesamtausgabe (Stand G v. 13.5.2026) nachgelesen"
   },
   {
     "id": "jagd-eigenjagd-mindestgroesse-sh",
     "groesse": "Mindestgröße Eigenjagdbezirk Schleswig-Holstein",
     "wert": 75,
     "einheit": "ha",
-    "bezugsjahr": 2012,
+    "bezugsjahr": 2024,
     "geltung": "Schleswig-Holstein",
-    "quelle": "ljagdg-sh-2012",
+    "quelle": "ljagdg-sh-2024",
     "fundstelle": "§ 5 LJagdG SH i. V. m. § 7 BJagdG",
-    "status": "offen",
-    "anmerkung": "keine eigene Zahl; Gesetzestext bei der Prüfung am 18.12.2026 nicht abrufbar; Wert nur laut Steckbrief, nicht nachgeprüft"
+    "status": "belegt",
+    "anmerkung": "keine eigene Zahl, Bundesrecht gilt; § 5 am 19.12.2026 in der amtlichen Gesamtausgabe (Stand Art. 2 G v. 9.1.2024) nachgelesen"
   },
   {
     "id": "jagd-eigenjagd-mindestgroesse-th",
@@ -189,7 +189,7 @@
     "quelle": "bayjg-2026",
     "fundstelle": "Art. 8 Abs. 1 BayJG",
     "status": "belegt",
-    "anmerkung": ""
+    "anmerkung": "am 19.12.2026 in der amtlichen Lesefassung gesetze-bayern.de bestätigt"
   },
   {
     "id": "jagd-eigenjagd-mindestgroesse-bb",
@@ -303,8 +303,8 @@
     "geltung": "Berlin",
     "quelle": "ljagdg-bln-2018",
     "fundstelle": "§ 13 Abs. 2 LJagdG Bln",
-    "status": "offen",
-    "anmerkung": "9 Jahre Niederwildbezirke, 12 Jahre Hochwildbezirke laut Steckbrief; Gesetzestext bei der Prüfung am 18.12.2026 nicht abrufbar; Wert nur laut Steckbrief, nicht nachgeprüft"
+    "status": "belegt",
+    "anmerkung": "9 Jahre Niederwildbezirke, 12 Jahre Hochwildbezirke; am 19.12.2026 in der Gesamtausgabe gesetze.berlin.de nachgelesen"
   },
   {
     "id": "jagd-pacht-mindestdauer-rp-2027",
@@ -974,5 +974,44 @@
     "fundstelle": "S. 1",
     "status": "belegt",
     "anmerkung": "„bis zu fünf“, überwiegend Gehegenachzuchten; Ankündigung, keine Bestätigung der tatsächlichen Freilassungen"
+  },
+  {
+    "id": "jagd-gemeinschaftsjagd-mindestgroesse-st",
+    "groesse": "Mindestgröße gemeinschaftlicher Jagdbezirk Sachsen-Anhalt",
+    "wert": 250,
+    "einheit": "ha",
+    "bezugsjahr": 2026,
+    "geltung": "Sachsen-Anhalt",
+    "quelle": "ljagdg-lsa-2026",
+    "fundstelle": "§ 10 Abs. 1 LJagdG LSA",
+    "status": "belegt",
+    "anmerkung": "Ausnahmen ab 200 ha möglich"
+  },
+  {
+    "id": "jagd-gemeinschaftsjagd-mindestgroesse-sh",
+    "groesse": "Mindestgröße gemeinschaftlicher Jagdbezirk Schleswig-Holstein",
+    "wert": 250,
+    "einheit": "ha",
+    "bezugsjahr": 2024,
+    "geltung": "Schleswig-Holstein",
+    "quelle": "ljagdg-sh-2024",
+    "fundstelle": "§ 6 Abs. 1 LJagdG SH",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "jagd-pacht-mindestdauer-sh",
+    "groesse": "Mindestpachtdauer Jagdpacht",
+    "spanne": [
+      9,
+      12
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2024,
+    "geltung": "Schleswig-Holstein",
+    "quelle": "ljagdg-sh-2024",
+    "fundstelle": "§ 11 Abs. 1 LJagdG SH",
+    "status": "belegt",
+    "anmerkung": "9 Jahre Niederwildjagden, 12 Jahre Hochwildjagden"
   }
 ]

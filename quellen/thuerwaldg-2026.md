@@ -47,4 +47,7 @@ Vollständiger Überblick über das Thüringer Waldrecht: Waldbegriff, Betreten,
 
 ## Grenzen
 
+**Historische Arbeitsfassung (Vermerk 19.12.2026):** Ersetzt durch die amtliche Gesamtausgabe `thuerwaldg-2026-amtlich` (landesrecht.thueringen.de, Stand Art. 3 G v. 30.12.2025, gelesen 19.12.2026). Der Abgleich ergab keine inhaltliche Abweichung bei den hier genannten Kernaussagen; die beschriebenen Fehlverweise in §§ 19, 24 und 66 stehen auch im amtlichen Portaltext. Alle Zitate der Wissensbasis verweisen jetzt auf die amtliche Fassung.
+
+
 Arbeitsfassung, kein amtlicher Text. Die Fehlverweise in §§ 19, 24 und 66 sind hier nur beschrieben, nicht ausgelegt. Keine Rechtsberatung.

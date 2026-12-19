@@ -2,22 +2,22 @@
 titel: Betreuung durch ThüringenForst, Forstbetriebsgemeinschaften und Strukturprobleme im Kleinprivatwald
 thema: alltag
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Thüringen; FBG-Recht bundesweit (BWaldG)
-quellen: [thuerwaldg-2020, thuer-5-dvo-waldg-2014, tlt-2023-drs-7-8940-befoersterung, bwaldg-2021, flurbg-2026]
+quellen: [thuerwaldg-2026-amtlich, thuer-5-dvo-waldg-2014, tlt-2023-drs-7-8940-befoersterung, bwaldg-2021, flurbg-2026, thueringenforst-geschaeftsberichte-2015-2024]
 ---
 
 # Betreuung durch ThüringenForst, Forstbetriebsgemeinschaften und Strukturprobleme im Kleinprivatwald
 
 ## Kurzfassung
 
-In Thüringen berät die Landesforstanstalt ThüringenForst Waldbesitzer kostenlos [thuerwaldg-2020, § 28; thuer-5-dvo-waldg-2014, § 1]. Wer mehr will, schließt einen Beförsterungsvertrag (drei Jahre Laufzeit): Dann zeichnet der Revierförster die zu fällenden Bäume aus, nimmt das Holz auf, überwacht die Arbeiten und erstellt Leistungsverzeichnisse; die Aufträge an Unternehmer erteilt der Waldbesitzer selbst [thuer-5-dvo-waldg-2014, § 2; tlt-2023-drs-7-8940-befoersterung, Antwort 3]. Der Kostenbeitrag liegt im Privatwald zwischen 20 € pauschal (bis 3 ha) und 33 €/ha (über 1.000 ha) im Jahr; Mitglieder einer Forstbetriebsgemeinschaft (FBG) zahlen 30 % weniger [thuer-5-dvo-waldg-2014, § 3 Abs. 5]. 2022 hatten 8.004 Privatwaldbesitzer mit 95.422 ha einen solchen Vertrag; Zahl und Fläche sinken seit 2014 leicht [tlt-2023-drs-7-8940-befoersterung, Antwort 1].
+In Thüringen berät die Landesforstanstalt ThüringenForst Waldbesitzer kostenlos [thuerwaldg-2026-amtlich, § 28; thuer-5-dvo-waldg-2014, § 1]. Wer mehr will, schließt einen Beförsterungsvertrag (drei Jahre Laufzeit): Dann zeichnet der Revierförster die zu fällenden Bäume aus, nimmt das Holz auf, überwacht die Arbeiten und erstellt Leistungsverzeichnisse; die Aufträge an Unternehmer erteilt der Waldbesitzer selbst [thuer-5-dvo-waldg-2014, § 2; tlt-2023-drs-7-8940-befoersterung, Antwort 3]. Der Kostenbeitrag liegt im Privatwald zwischen 20 € pauschal (bis 3 ha) und 33 €/ha (über 1.000 ha) im Jahr; Mitglieder einer Forstbetriebsgemeinschaft (FBG) zahlen 30 % weniger [thuer-5-dvo-waldg-2014, § 3 Abs. 5]. 2022 hatten 8.004 Privatwaldbesitzer mit 95.422 ha einen solchen Vertrag; Zahl und Fläche sinken seit 2014 leicht [tlt-2023-drs-7-8940-befoersterung, Antwort 1].
 
 ## Grundlagen
 
-**Leistungen.** Die Verordnung unterscheidet die forsttechnische Leitung (Jahresplanung, Kontrolle, Begänge) und den forsttechnischen Betrieb (Auszeichnen, Holzaufnahme, Holzlisten, Überwachung, Kostenkalkulation, Mithilfe bei der Vergabe, Waldschutzhinweise); dazu kommen Einzelaufgaben wie Holzverkauf oder Baumschau [thuer-5-dvo-waldg-2014, § 2]. Die Vertragsinhalte sind abschließend geregelt; andere Vereinbarungen lassen die Musterverträge nicht zu [tlt-2023-drs-7-8940-befoersterung, Antwort 2]. Kündigung in den ersten zwei Jahren nur aus wichtigem Grund, etwa bei Erhöhung der Kostenbeiträge um mehr als 10 % [thuer-5-dvo-waldg-2014, § 2]. Wirtschaftliche Entscheidungen trifft weiter der Waldbesitzer; den Holzverkauf kann er der Landesforstanstalt schriftlich übertragen [thuerwaldg-2020, § 35 Abs. 1 und 2]. Die beauftragten Bediensteten der Landesforstanstalt dürfen ohne Genehmigung des Waldeigentümers keine Auskünfte über dabei erlangte Kenntnisse geben [thuerwaldg-2020, § 28 Abs. 7].
+**Leistungen.** Die Verordnung unterscheidet die forsttechnische Leitung (Jahresplanung, Kontrolle, Begänge) und den forsttechnischen Betrieb (Auszeichnen, Holzaufnahme, Holzlisten, Überwachung, Kostenkalkulation, Mithilfe bei der Vergabe, Waldschutzhinweise); dazu kommen Einzelaufgaben wie Holzverkauf oder Baumschau [thuer-5-dvo-waldg-2014, § 2]. Die Vertragsinhalte sind abschließend geregelt; andere Vereinbarungen lassen die Musterverträge nicht zu [tlt-2023-drs-7-8940-befoersterung, Antwort 2]. Kündigung in den ersten zwei Jahren nur aus wichtigem Grund, etwa bei Erhöhung der Kostenbeiträge um mehr als 10 % [thuer-5-dvo-waldg-2014, § 2]. Wirtschaftliche Entscheidungen trifft weiter der Waldbesitzer; den Holzverkauf kann er der Landesforstanstalt schriftlich übertragen [thuerwaldg-2026-amtlich, § 35 Abs. 1 und 2]. Die beauftragten Bediensteten der Landesforstanstalt dürfen ohne Genehmigung des Waldeigentümers keine Auskünfte über dabei erlangte Kenntnisse geben [thuerwaldg-2026-amtlich, § 28 Abs. 7].
 
-**Forstbetriebsgemeinschaften.** FBG sind privatrechtliche Zusammenschlüsse, die die Nachteile kleiner, zersplitterter und schlecht erschlossener Flächen ausgleichen sollen [bwaldg-2021, § 15]. Sie übernehmen mindestens eine Aufgabe wie gemeinsamen Holzverkauf, Wegebau, Holzernte oder Maschineneinsatz [bwaldg-2021, § 17]. In Thüringen erkennt die oberste Forstbehörde forstwirtschaftliche Zusammenschlüsse an [thuerwaldg-2020, § 37 Abs. 4]. Bei Förderung und Planung sollen Zusammenschlüsse vorrangig berücksichtigt werden; bei unwirtschaftlichen Besitzverhältnissen oder starker Gemengelage kann die Förderung bestimmter Maßnahmen davon abhängen, dass die Waldbesitzer einen Zusammenschluss bilden [thuerwaldg-2020, § 37 Abs. 6].
+**Forstbetriebsgemeinschaften.** FBG sind privatrechtliche Zusammenschlüsse, die die Nachteile kleiner, zersplitterter und schlecht erschlossener Flächen ausgleichen sollen [bwaldg-2021, § 16; § 15 zählt nur die Arten forstwirtschaftlicher Zusammenschlüsse auf]. Dasselbe Ziel nennt das Thüringer Waldgesetz für alle forstwirtschaftlichen Zusammenschlüsse; im Übrigen gilt das Bundeswaldgesetz [thuerwaldg-2026-amtlich, § 37 Abs. 1 und 7]. Sie übernehmen mindestens eine Aufgabe wie gemeinsamen Holzverkauf, Wegebau, Holzernte oder Maschineneinsatz [bwaldg-2021, § 17]. In Thüringen erkennt die oberste Forstbehörde forstwirtschaftliche Zusammenschlüsse an [thuerwaldg-2026-amtlich, § 37 Abs. 4]. Bei Förderung und Planung sollen Zusammenschlüsse vorrangig berücksichtigt werden; bei unwirtschaftlichen Besitzverhältnissen oder starker Gemengelage kann die Förderung bestimmter Maßnahmen davon abhängen, dass die Waldbesitzer einen Zusammenschluss bilden [thuerwaldg-2026-amtlich, § 37 Abs. 6].
 
 **Kleinprivatwald und Struktur.** Für sehr kleine Flächen bis 0,5 ha gibt es keinen Beförsterungsvertrag, nur Beratung; FBG-Mitglieder zahlen dort einmalig 10 € für drei Jahre und erhalten 50 % Nachlass auf Einzelaufgaben [thuer-5-dvo-waldg-2014, § 3 Abs. 3]. Für eine Neuordnung zersplitterter Flächen kennt das Bundesrecht das vereinfachte Flurbereinigungsverfahren und die beschleunigte Zusammenlegung, letztere wenn kein neues Wegenetz nötig ist [flurbg-2026, §§ 86, 91]. Zu Wald mit ungeklärten Eigentumsverhältnissen (verstorbene oder unauffindbare Eigentümer) hat die Landesregierung keine Zahlen; die Klärung des Eigentums sei Sache der Eigentümer, ThüringenForst recherchiere nur anlassbezogen, etwa zur Gefahrenabwehr [tlt-2023-drs-7-8940-befoersterung, Antworten 8 und 9].
 
@@ -46,6 +46,21 @@ FBG- oder Waldgenossenschaftsmitglieder: 30 % Nachlass für Anteile bis 250 ha. 
 
 **Beförsterungsverträge Privatwald** [tlt-2023-drs-7-8940-befoersterung, Antwort 1]: 2014: 8.434 Verträge / 104.100 ha; 2018: 8.194 / 98.067 ha; 2022: 8.004 / 95.422 ha. Körperschaftswald 2014: 682 / 71.200 ha; 2022: 534 / 62.710 ha. Durchschnittlich betreute Privatwaldfläche je Vertrag 2022: rund 11,9 ha (eigene Rechnung).
 
+**Forstbetriebsgemeinschaften und Waldgenossenschaften in Thüringen, jeweils am 31.12.** (Ergänzung Runde 2) [thueringenforst-geschaeftsberichte-2015-2024, Abschnitt zu den forstwirtschaftlichen Zusammenschlüssen im jeweiligen Bericht]:
+
+| Jahr | FBG | Mitglieder FBG | Fläche FBG | Waldgenossenschaften | Fläche WG |
+|---|---|---|---|---|---|
+| 2018 | 221 | ca. 16.000 (Tabelle: 16.182) | rund 100.000 ha (Tabelle: 101.149 ha) | 326 | rund 29.000 ha (Tabelle: 28.892 ha) |
+| 2020 | 215 | ca. 16.025 | rund 105.098 ha | 329 | rund 28.903 ha |
+| 2021 | 215 | ca. 16.025 | rund 105.098 ha | 329 | rund 28.903 ha |
+| 2022 | 205 | ca. 16.403 | rund 102.125 ha | 330 | rund 29.032 ha |
+| 2023 | 201 | ca. 16.200 | rund 101.340 ha | 333 | rund 29.120 ha |
+| 2024 | 193 | ca. 15.700 | rund 98.300 ha | 336 | rund 29.220 ha |
+
+Die Holzvermarktung bündeln 2020 und 2021 drei, ab 2022 zwei Forstwirtschaftliche Vereinigungen (2022 rund 29.726 ha, 2023 rund 29.350 ha, 2024 rund 29.500 ha). Hinzu kommt in Ostthüringen die Waldbesitzer Service GmbH (Sitz Schleiz) als weiterer übergeordneter Verbund mit rund 30.000 ha Mitgliedsfläche (Berichte 2023 und 2024). Die Tabellenwerte 2018 stammen aus der Übersichtsgrafik des Berichts 2018 (PDF-S. 20), die gerundeten Textwerte aus PDF-S. 26 (Prüfvermerk 2026-12-19). Durchschnittlich hat ein FBG-Mitglied 2024 rund 6,3 ha (eigene Rechnung 98.300 / 15.700). Die Zahl der FBG ist seit 2018 um 28 gesunken. Die Werte für 2020 und 2021 sind in beiden Berichten identisch; ob 2021 neu erhoben wurde, ist nicht erkennbar.
+
+**Mitgliedsbeiträge der FBG** sind in keiner frei zugänglichen Thüringer Quelle beziffert. Geprüft wurden die Geschäftsberichte, der PEFC-Waldbericht Thüringen und die Webseiten von ThüringenForst. Satzungen einzelner FBG wurden nicht gesucht. Die einzige belegte Geldwirkung der Mitgliedschaft ist der Nachlass von 30 % auf den Beförsterungsbeitrag (siehe oben).
+
 ## Streitpunkte
 
 Keine Widersprüche in den gelesenen Quellen. Zu beachten: Die Gebührensätze stammen aus der Verordnung vom 9. April 2014 (in Kraft seit 1.1.2015); eine Änderung wurde bei der Prüfung nicht gefunden, eine vollständige Durchsicht der Gesetzblätter seit 2014 fand aber nicht statt.
@@ -64,7 +79,7 @@ Keine Widersprüche in den gelesenen Quellen. Zu beachten: Die Gebührensätze s
 
 ## Offene Fragen
 
-- Waldbesitzerverband Thüringen: Angebote, Mitgliedsbeiträge, Zahl der FBG in Thüringen nicht recherchiert.
+- Waldbesitzerverband Thüringen: Angebote und Mitgliedsbeiträge nicht recherchiert. Zahl und Fläche der FBG 2018–2024 siehe Zahlen (Ergänzung Runde 2).
 - Mitgliedsbeiträge typischer Thüringer FBG nicht belegt.
 - Änderungen der 5. DVO nach 2014 nicht geprüft.
 - Zahl und Fläche laufender Flurbereinigungsverfahren mit Wald in Thüringen nicht ermittelt; Landtausch (§§ 103a ff. FlurbG) nicht gelesen.

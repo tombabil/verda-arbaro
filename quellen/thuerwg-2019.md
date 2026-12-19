@@ -30,3 +30,7 @@ Landesrechtliche Ergänzung zum WHG: welche kleinen Gewässer ausgenommen sind, 
 ## Grenzen
 
 Ursprungsfassung von 2019; vor Verwendung mit der geltenden Fassung abgleichen. Keine Rechtsberatung.
+
+Prüfvermerk 19.12.2026 (Themenblock recht-thueringen-amtlich): Die amtliche Gesamtausgabe (https://landesrecht.thueringen.de/perma?d=jlr-NNLTH000038EE, Stand: zuletzt geändert durch Art. 9 G v. 6.7.2026, GVBl. S. 150, 160) nennt in § 29 Abs. 1 unverändert 5 m innerhalb bebauter Ortsteile und 10 m im Außenbereich. Andere Paragrafen wurden nicht abgeglichen.
+
+Prüfvermerk 19.12.2026 (unabhängige Prüfung Themenblock recht-thueringen-amtlich): Auch §§ 1, 26 und 28 wurden in der amtlichen Gesamtausgabe (Stand Art. 9 G v. 6.7.2026) gelesen. Die Kernaussagen zu § 1 Abs. 1 und 2, § 26 (Erlaubnis oder Bewilligung für Eigentümer- und Anliegergebrauch), § 28 Abs. 1 und 3 sowie § 29 Abs. 1 und 3 (Verbot von Pflanzenschutz- und Düngemitteln, Reduktion auf die ersten 5 m bei vollständigem Gehölzbewuchs oder ganzjähriger Begrünung ohne Umbruch) stimmen mit dem geltenden Wortlaut überein.

@@ -2,16 +2,16 @@
 titel: Plenterwald (Definition, Gleichgewicht, Baumarten, Voraussetzungen)
 thema: waldbau
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Mitteleuropa (Schweiz, Schwarzwald, Schwäbisch-Fränkischer Wald, Thüringen)
-quellen: [zingg-2011-warum-plentern, zingg-2012-ueberall-plentern, lenk-kenk-2007-wachstum-plenterwald, lenk-kenk-2007-sorten-risiken-plenterwald, sommerfeld-hein-2017-dannecker-plenterbetrieb, hessenmoeller-2018-buchenplenterwald-thueringen, hessenforst-2021-waldbaufibel, allgaier-2017-naturnaher-waldbau-klimawandel]
+quellen: [schall-2018-bewirtschaftung-biodiversitaet-buche, zingg-2011-warum-plentern, zingg-2012-ueberall-plentern, lenk-kenk-2007-wachstum-plenterwald, lenk-kenk-2007-sorten-risiken-plenterwald, sommerfeld-hein-2017-dannecker-plenterbetrieb, hessenmoeller-2018-buchenplenterwald-thueringen, hessenforst-2021-waldbaufibel, allgaier-2017-naturnaher-waldbau-klimawandel]
 ---
 
 # Plenterwald
 
 ## Kurzfassung
 
-Der Plenterwald ist die feinste Form des Dauerwalds: Auf kleinster Fläche stehen junge, mittlere und alte Bäume gemischt nebeneinander, und Verjüngung, Pflege und Ernte geschehen gleichzeitig mit demselben Eingriff, dem Plenterhieb [lenk-kenk-2007-wachstum-plenterwald, Einleitung, Definition nach Leibundgut 1946; hessenforst-2021-waldbaufibel, Glossar S. 94–98]. Ziel ist ein Gleichgewicht, in dem jede Durchmesserklasse ihre Stammzahl behält [zingg-2011-warum-plentern, Kasten Gleichgewicht]. Klassisch sind Tannen-Fichten-Buchen-Wälder im Schwarzwald, Emmental und Bregenzerwald; in Nordwestthüringen gibt es rund 10.000 ha Buchenplenterwald [zingg-2011-warum-plentern, Einleitung; hessenmoeller-2018-buchenplenterwald-thueringen, S. 668]. Ein Plenterwald muss regelmäßig (etwa alle 5–10 Jahre) genutzt werden, sonst wächst er in 20–50 Jahren aus seiner Struktur heraus [zingg-2011-warum-plentern, Abschnitt Plentern heisst Holz nutzen]. Umstritten ist vor allem, wie hoch der Vorrat sein darf. Vertiefungen: `vertiefung-gleichgewicht-plenterwald.md`, `vertiefung-buchenplenterwald-thueringen.md`, `vertiefung-biodiversitaet-plenterwald.md`, `vertiefung-wirtschaftlichkeit-dauerwald.md`.
+Der Plenterwald ist die feinste Form des Dauerwalds: Auf kleinster Fläche stehen junge, mittlere und alte Bäume gemischt nebeneinander, und Verjüngung, Pflege und Ernte geschehen gleichzeitig mit demselben Eingriff, dem Plenterhieb [lenk-kenk-2007-wachstum-plenterwald, Einleitung, Definition nach Leibundgut 1946; hessenforst-2021-waldbaufibel, Glossar S. 94–98]. Ziel ist ein Gleichgewicht, in dem jede Durchmesserklasse ihre Stammzahl behält [zingg-2011-warum-plentern, Kasten Gleichgewicht]. Klassisch sind Tannen-Fichten-Buchen-Wälder im Schwarzwald, Emmental und Bregenzerwald; in Nordwestthüringen gibt es nach Hessenmöller et al. rund 10.000 ha Buchenplenterwald, nach Schall et al. (gestützt auf Wäldchen et al. 2013) rund 5.000 ha [zingg-2011-warum-plentern, Einleitung; hessenmoeller-2018-buchenplenterwald-thueringen, S. 668; schall-2018-bewirtschaftung-biodiversitaet-buche, Materials and Methods]. Ein Plenterwald muss regelmäßig (etwa alle 5–10 Jahre) genutzt werden, sonst wächst er in 20–50 Jahren aus seiner Struktur heraus [zingg-2011-warum-plentern, Abschnitt Plentern heisst Holz nutzen]. Umstritten ist vor allem, wie hoch der Vorrat sein darf. Vertiefungen: `vertiefung-gleichgewicht-plenterwald.md`, `vertiefung-buchenplenterwald-thueringen.md`, `vertiefung-biodiversitaet-plenterwald.md`, `vertiefung-wirtschaftlichkeit-dauerwald.md`.
 
 ## Grundlagen
 
@@ -58,7 +58,7 @@ Der Plenterwald ist die feinste Form des Dauerwalds: Auf kleinster Fläche stehe
 | Starkholz-Anteil (ab 52 cm) an den genutzten Bäumen | etwa 60 % (gute Standorte), etwa 12 % (Hochlagen) | Schweiz | [zingg-2011-warum-plentern, Abschnitt Die Plenterung rechnet sich] |
 | Zeit bis zum „Auswachsen“ ohne Nutzung | 20–50 Jahre | Schweiz, gute Standorte | [zingg-2011-warum-plentern, Abschnitt Plentern heisst Holz nutzen] |
 | Anteil Plenterwald | etwa 8 % des Schwarzwalds; etwa 10 % der Schweizer Wälder stufig-ungleichaltrig | BWI 2 bzw. LFI | [lenk-kenk-2007-wachstum-plenterwald, Einleitung; zingg-2012-ueberall-plentern, Einleitung] |
-| Fläche Buchenplenterwald | etwa 10.000 ha | Nordwestthüringen | [hessenmoeller-2018-buchenplenterwald-thueringen, S. 668] |
+| Fläche Buchenplenterwald | etwa 10.000 ha (Hessenmöller) bzw. 5.000 ha (Schall nach Wäldchen et al. 2013), umstritten; belegte Untergrenze 3.170 ha in vier Genossenschaften | Nordwestthüringen | [hessenmoeller-2018-buchenplenterwald-thueringen, S. 668 und 671; schall-2018-bewirtschaftung-biodiversitaet-buche, Materials and Methods] |
 
 ## Vor- und Nachteile
 

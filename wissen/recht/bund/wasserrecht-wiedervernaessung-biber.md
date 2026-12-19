@@ -2,9 +2,9 @@
 titel: Wasserrecht für Wiedervernässung, Grabenverschluss, Tümpel und Biberdämme (WHG, ThürWG) und Umgang mit Bibern nach Artenschutzrecht
 thema: recht-wald
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland; Thüringen (ThürWG in der Ursprungsfassung 2019)
-quellen: [whg-2026, thuerwg-2019, gvbl-th-2026-nr6-entlastungsgesetz, bnatschg-2026, ffh-richtlinie-2025, tlt-2024-drs-7-9635-biber, thuerwaldg-2026]
+quellen: [whg-2026, thuerwg-2019, gvbl-th-2026-nr6-entlastungsgesetz, bnatschg-2026, ffh-richtlinie-2025, tlt-2024-drs-7-9635-biber, thuerwaldg-2026-amtlich]
 ---
 
 # Wasserrecht für Wiedervernässung und Biber
@@ -32,7 +32,7 @@ Der Biber ist nach der FFH-Richtlinie streng geschützt. Seine Baue und Dämme d
 - Be- und Entwässerungsgräben;
 - Grundstücke, die zur Fischzucht, Fischhaltung oder zu anderen nicht wasserwirtschaftlichen Zwecken mit Wasser bespannt und mit einem Gewässer künstlich oder gar nicht verbunden sind.
 
-Die Haftung für schädliche Gewässerveränderungen (§§ 89, 90 WHG) bleibt anwendbar [thuerwg-2019, § 1 Abs. 2]. Daraus folgt (eigene Ableitung, nicht Gesetzeswortlaut): Wer einen solchen Graben verschließt, braucht keine wasserrechtliche Zulassung. Die Einstufung „untergeordnet“ legt das Gesetz nicht fest; im Zweifel klärt sie die Wasserbehörde. Im Wald gelegene Gräben und von Wald umschlossene Teiche gehören zugleich zum Wald im Sinne des Waldgesetzes [thuerwaldg-2026, § 2 Abs. 2].
+Die Haftung für schädliche Gewässerveränderungen (§§ 89, 90 WHG) bleibt anwendbar [thuerwg-2019, § 1 Abs. 2]. Daraus folgt (eigene Ableitung, nicht Gesetzeswortlaut): Wer einen solchen Graben verschließt, braucht keine wasserrechtliche Zulassung. Die Einstufung „untergeordnet“ legt das Gesetz nicht fest; im Zweifel klärt sie die Wasserbehörde. Im Wald gelegene Gräben und von Wald umschlossene Teiche gehören zugleich zum Wald im Sinne des Waldgesetzes [thuerwaldg-2026-amtlich, § 2 Abs. 2].
 
 **Benutzung: Aufstauen und Absenken.** Eine Benutzung eines Gewässers braucht eine Erlaubnis oder Bewilligung [whg-2026, § 8 Abs. 1]. Benutzungen sind unter anderem:
 

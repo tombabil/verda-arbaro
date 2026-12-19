@@ -148,12 +148,13 @@
     "groesse": "Mindestabstand von Gebäuden zum Wald",
     "wert": 30,
     "einheit": "m",
-    "bezugsjahr": 2020,
+    "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2020",
-    "fundstelle": "§ 26 Abs. 5 ThürWaldG",
+    "quelle": "thuerwaldg-2026-amtlich",
+    "fundstelle": "§ 26 Abs. 5 Satz 1 ThürWaldG",
     "status": "belegt",
-    "anmerkung": "Ausnahmen genehmigt die untere Forstbehörde; bei Baugenehmigungen gilt deren Einvernehmen als erteilt, wenn es nicht binnen 2 Monaten verweigert wird"
+    "anmerkung": "Dublette; maßgebliche Kennzahl ist recht-wald-gebaeudeabstand-wald-th in recht-wald.json. Am amtlichen Text geprüft 19.12.2026. Ausnahmen genehmigt die untere Forstbehörde; bei Baugenehmigungen gilt deren Einvernehmen als erteilt, wenn es nicht binnen 2 Monaten verweigert wird",
+    "verweis": "recht-wald.json#recht-wald-gebaeudeabstand-wald-th"
   },
   {
     "id": "alltag-vermessung-grundaufwand-brw-bis-5",
@@ -388,9 +389,9 @@
     "groesse": "Höchstbußgeld Verstöße gegen Betretungs-/Fahrregeln (§ 6), Nebennutzung, 30-m-Abstand",
     "wert": 2500,
     "einheit": "EUR",
-    "bezugsjahr": 2020,
+    "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2020",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 66 Abs. 1 Nr. 1, 2, 11, 12, 21, Abs. 2 ThürWaldG",
     "status": "belegt",
     "anmerkung": ""
@@ -400,9 +401,9 @@
     "groesse": "Höchstbußgeld Waldverunreinigung und ungenehmigte bauliche Anlagen",
     "wert": 12500,
     "einheit": "EUR",
-    "bezugsjahr": 2020,
+    "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2020",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 66 Abs. 1 Nr. 10, 20, Abs. 2 ThürWaldG",
     "status": "belegt",
     "anmerkung": "auch Waldbesitzer, der Errichtung zulässt"
@@ -412,9 +413,9 @@
     "groesse": "Höchstbußgeld u. a. ungenehmigte Umwandlung, Erstaufforstung, Kahlschlag",
     "wert": 25000,
     "einheit": "EUR",
-    "bezugsjahr": 2020,
+    "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2020",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 66 Abs. 1 Nr. 3, 9, 17, 19, Abs. 2 ThürWaldG",
     "status": "belegt",
     "anmerkung": ""
@@ -648,7 +649,7 @@
     "quelle": "thuer-5-dvo-waldg-2014",
     "fundstelle": "§ 3 Abs. 5",
     "status": "belegt",
-    "anmerkung": "ohne USt; 30 % Nachlass für FBG-Mitglieder bis 250 ha; spätere Änderungen nicht geprüft"
+    "anmerkung": "ohne USt; 30 % Nachlass für FBG-Mitglieder bis 250 ha; am amtlichen Portal 19.12.2026 bestätigt, letzte Änderung der Verordnung 2018"
   },
   {
     "id": "alltag-befoersterung-betrieb-3-10ha",
@@ -660,7 +661,7 @@
     "quelle": "thuer-5-dvo-waldg-2014",
     "fundstelle": "§ 3 Abs. 5",
     "status": "belegt",
-    "anmerkung": "ohne USt; 30 % Nachlass für FBG-Mitglieder bis 250 ha; spätere Änderungen nicht geprüft"
+    "anmerkung": "ohne USt; 30 % Nachlass für FBG-Mitglieder bis 250 ha; am amtlichen Portal 19.12.2026 bestätigt, letzte Änderung der Verordnung 2018"
   },
   {
     "id": "alltag-befoersterung-betrieb-10-50ha",
@@ -672,7 +673,7 @@
     "quelle": "thuer-5-dvo-waldg-2014",
     "fundstelle": "§ 3 Abs. 5",
     "status": "belegt",
-    "anmerkung": "ohne USt; 30 % Nachlass für FBG-Mitglieder bis 250 ha; spätere Änderungen nicht geprüft"
+    "anmerkung": "ohne USt; 30 % Nachlass für FBG-Mitglieder bis 250 ha; am amtlichen Portal 19.12.2026 bestätigt, letzte Änderung der Verordnung 2018"
   },
   {
     "id": "alltag-befoersterung-betrieb-50-100ha",
@@ -684,7 +685,7 @@
     "quelle": "thuer-5-dvo-waldg-2014",
     "fundstelle": "§ 3 Abs. 5",
     "status": "belegt",
-    "anmerkung": "ohne USt; 30 % Nachlass für FBG-Mitglieder bis 250 ha; spätere Änderungen nicht geprüft"
+    "anmerkung": "ohne USt; 30 % Nachlass für FBG-Mitglieder bis 250 ha; am amtlichen Portal 19.12.2026 bestätigt, letzte Änderung der Verordnung 2018"
   },
   {
     "id": "alltag-befoersterung-betrieb-100-200ha",
@@ -696,7 +697,7 @@
     "quelle": "thuer-5-dvo-waldg-2014",
     "fundstelle": "§ 3 Abs. 5",
     "status": "belegt",
-    "anmerkung": "ohne USt; 30 % Nachlass für FBG-Mitglieder bis 250 ha; spätere Änderungen nicht geprüft"
+    "anmerkung": "ohne USt; 30 % Nachlass für FBG-Mitglieder bis 250 ha; am amtlichen Portal 19.12.2026 bestätigt, letzte Änderung der Verordnung 2018"
   },
   {
     "id": "alltag-befoersterung-betrieb-200-500ha",
@@ -708,7 +709,7 @@
     "quelle": "thuer-5-dvo-waldg-2014",
     "fundstelle": "§ 3 Abs. 5",
     "status": "belegt",
-    "anmerkung": "ohne USt; 30 % Nachlass für FBG-Mitglieder bis 250 ha; spätere Änderungen nicht geprüft"
+    "anmerkung": "ohne USt; 30 % Nachlass für FBG-Mitglieder bis 250 ha; am amtlichen Portal 19.12.2026 bestätigt, letzte Änderung der Verordnung 2018"
   },
   {
     "id": "alltag-befoersterung-betrieb-500-1000ha",
@@ -720,7 +721,7 @@
     "quelle": "thuer-5-dvo-waldg-2014",
     "fundstelle": "§ 3 Abs. 5",
     "status": "belegt",
-    "anmerkung": "ohne USt; 30 % Nachlass für FBG-Mitglieder bis 250 ha; spätere Änderungen nicht geprüft"
+    "anmerkung": "ohne USt; 30 % Nachlass für FBG-Mitglieder bis 250 ha; am amtlichen Portal 19.12.2026 bestätigt, letzte Änderung der Verordnung 2018"
   },
   {
     "id": "alltag-befoersterung-betrieb-ueber-1000ha",
@@ -732,7 +733,7 @@
     "quelle": "thuer-5-dvo-waldg-2014",
     "fundstelle": "§ 3 Abs. 5",
     "status": "belegt",
-    "anmerkung": "ohne USt; 30 % Nachlass für FBG-Mitglieder bis 250 ha; spätere Änderungen nicht geprüft"
+    "anmerkung": "ohne USt; 30 % Nachlass für FBG-Mitglieder bis 250 ha; am amtlichen Portal 19.12.2026 bestätigt, letzte Änderung der Verordnung 2018"
   },
   {
     "id": "alltag-befoersterung-fbg-nachlass",

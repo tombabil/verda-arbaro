@@ -2,9 +2,9 @@
 titel: Waldbrand – Statistik, Risikofaktoren, Thüringen
 thema: klima-schaeden
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland, Thüringen, Brandenburg, Sachsen
-quellen: [ble-2026-waldbrandstatistik-2025, ble-2026-pm-waldbrandstatistik-2025, ble-2023-waldbrandstatistik-2022, ble-2019-waldbrandstatistik-2018, thueringenforst-2026-waldschutzinfo-waldbrand, mik-bb-2023-waldbrandbericht-2022, sachsen-2023-expertenkommission-waldbraende, mueller-2023-gutachten-waldbrand-totholz, thuerwaldg-2020, thuerwaldg-2026]
+quellen: [ble-2026-waldbrandstatistik-2025, ble-2026-pm-waldbrandstatistik-2025, ble-2023-waldbrandstatistik-2022, ble-2019-waldbrandstatistik-2018, thueringenforst-2026-waldschutzinfo-waldbrand, mik-bb-2023-waldbrandbericht-2022, sachsen-2023-expertenkommission-waldbraende, mueller-2023-gutachten-waldbrand-totholz, thuerwaldg-2026-amtlich]
 ---
 
 # Waldbrand
@@ -26,7 +26,7 @@ In Deutschland brennt es im Mittel gut 1.100-mal im Jahr auf zusammen knapp 900 
 
 ### Rechtsrahmen Thüringen
 
-Im Wald und bis 100 m Abstand ist es verboten, offenes Feuer oder Licht anzuzünden (außer an genehmigten Feuerstellen), Bodendecken abzubrennen oder glimmende Gegenstände wegzuwerfen [thuerwaldg-2026, § 12 Abs. 2]. Waldbesitzer müssen den Wald nach besten Kräften auch gegen Feuer schützen [thuerwaldg-2026, § 11 Abs. 1]. Seit 2024 nennt § 12 Abs. 7 neben Eisenbahnlinien auch Windkraftanlagen als besondere Gefahrenquellen; Eigentümer oder Betreiber müssen dort auf eigene Kosten Schutzstreifen anlegen [gvbl-th-2024-nr2-thuerwaldg; thuerwaldg-2026, § 12 Abs. 7]. Beschreibung der Normen, keine Rechtsberatung.
+Im Wald und bis 100 m Abstand ist es verboten, offenes Feuer oder Licht anzuzünden (außer an genehmigten Feuerstellen), Bodendecken abzubrennen oder glimmende Gegenstände wegzuwerfen [thuerwaldg-2026-amtlich, § 12 Abs. 2]. Waldbesitzer müssen den Wald nach besten Kräften auch gegen Feuer schützen [thuerwaldg-2026-amtlich, § 11 Abs. 1]. Seit 2024 nennt § 12 Abs. 7 neben Eisenbahnlinien auch Windkraftanlagen als besondere Gefahrenquellen; Eigentümer oder Betreiber müssen dort auf eigene Kosten Schutzstreifen anlegen [gvbl-th-2024-nr2-thuerwaldg; thuerwaldg-2026-amtlich, § 12 Abs. 7]. Beschreibung der Normen, keine Rechtsberatung.
 
 ## Zahlen
 

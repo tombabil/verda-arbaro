@@ -1,0 +1,64 @@
+---
+titel: Spätfrost – Empfindlichkeit der Baumarten, Ereignisse in Mitteldeutschland, Vorbeugung
+thema: klima-schaeden
+status: belegt
+stand: 2026-12-19
+geltung: Mitteldeutschland (Sachsen, Brandenburg als Vergleich); Empfindlichkeitsklassen aus Bayern
+quellen: [lwf-2022-merkblatt-31-spaetfrost, sachsenforst-2020-pm-spaetfrost, lfe-2024-waldschutzbericht-brandenburg-2023, thueringenforst-2026-waldschutzinfo-eichenfrassgesellschaft]
+---
+
+# Spätfrost
+
+## Kurzfassung
+
+Spätfröste im April, Mai und gelegentlich Juni lassen frisch ausgetriebene Triebe erfrieren. Junge Bäume überleben meist, bilden aber Zwiesel und bleiben im Wuchs zurück [lwf-2022-merkblatt-31-spaetfrost, S. 1]. Im Mai 2020 schädigten Spätfröste in Sachsen rund 7.500 ha Wald, fast viermal so viel wie das bisherige Maximum seit 1991; 88 % betrafen Laubbäume [sachsenforst-2020-pm-spaetfrost, S. 1]. In Brandenburg waren es 2019 und 2020 jeweils über 4.000 ha [lfe-2024-waldschutzbericht-brandenburg-2023, Tab. 1, S. 6]. Der Klimawandel verringert die Gefahr nicht: Bäume treiben früher aus, die Frostnächte bleiben [lwf-2022-merkblatt-31-spaetfrost, S. 4; sachsenforst-2020-pm-spaetfrost, S. 2].
+
+## Grundlagen
+
+- **Auslöser:** windstille, sternklare Strahlungsnächte nach dem Austrieb; Kaltluft sammelt sich in Mulden (Kaltluftseen). Altbaum- und Pionierkronen dämpfen die Abkühlung, die Schutzwirkung reicht seitlich etwa eine Baumlänge [lwf-2022-merkblatt-31-spaetfrost, S. 1–2].
+- **Empfindlichkeit** [lwf-2022-merkblatt-31-spaetfrost, S. 3]:
+  - Grad 1, sehr gering: u. a. Eberesche, Sand- und Moorbirke, Wald- und Schwarzkiefer, Aspe.
+  - Grad 2, gering bis mäßig: u. a. Bergahorn, Lärchen, Fichte, Stieleiche, Winterlinde, Roteiche.
+  - Grad 3, erhöht: u. a. Douglasie, Elsbeere, Hainbuche, Spitzahorn, Traubeneiche, Vogelkirsche.
+  - Grad 4, groß: Edelkastanie, Esche, Walnuss, Küstentanne, Rotbuche, Weißtanne, Wildapfel u. a.
+- **Schwellen für Grad 4:** Als besonders gefährdete, ungeeignete Lagen gelten Mulden, größere Verebnungen, schwach geneigte Hänge, Hänge mit Kaltluftstau und insbesondere Kahlflächen im Wald über 0,5 ha; Pflanzung nur an Hängen mit Kaltluftabfluss oder unter lockerem Schirm mit mindestens 20 % Kronenschluss [lwf-2022-merkblatt-31-spaetfrost, S. 3].
+- **Erholung:** Eichen können Schäden mit dem Johannistrieb im Juni ausgleichen; Folgen sind Zuwachsverlust, Zwiesel, höhere Anfälligkeit für Trockenheit, Verlust der Blüte und damit des Saatguts [sachsenforst-2020-pm-spaetfrost, S. 2].
+- **Wechselwirkung:** Spätfröste zählen zusammen mit Dürre und Hitze zu den abiotischen Stressfaktoren, die Eichen zusätzlich zum Raupenfraß schwächen [thueringenforst-2026-waldschutzinfo-eichenfrassgesellschaft, S. 1].
+- **Monitoring:** über den Waldschutzmeldedienst (Schadflächen in ha); ein eigenes Prognoseverfahren gibt es nicht.
+
+## Zahlen
+
+| Größe | Wert | Bezugsjahr, Geltung | Fundstelle |
+|---|---|---|---|
+| Spätfrost-Schadfläche | rund 7.500 ha | 2020, Sachsen | [sachsenforst-2020-pm-spaetfrost, S. 1] |
+| bisheriges Maximum | knapp 2.000 ha | 1991, Sachsen | ebd. |
+| Vorjahr | rund 320 ha | 2019, Sachsen | ebd. |
+| Anteil Laubbaumarten | 88 % | 2020, Sachsen | ebd. |
+| Schwerpunkte | Erzgebirge fast 2.000 ha (Buche über 500 m), Raum Leipzig knapp 1.500 ha (Eiche) | 2020, Sachsen | ebd., S. 1–2 |
+| Frostschäden | 4.136 / 4.967 / 36 / 3 / 97 ha | 2019–2023, Brandenburg | [lfe-2024-waldschutzbericht-brandenburg-2023, Tab. 1, S. 6] |
+| Spätfrost Anfang Juni | 18,6 ha | 2023, Brandenburg | ebd., S. 9 |
+| Kahlflächen über dieser Größe gelten für Grad-4-Arten als besonders gefährdete Lage | 0,5 ha | Empfehlung Bayern | [lwf-2022-merkblatt-31-spaetfrost, S. 3] |
+| Mindest-Kronenschluss Schirm | 20 % | Empfehlung Bayern | ebd. |
+
+Kennzahlen: `wissen/zahlen/schadfaktoren-klimaprojektionen.json`, Kennungen `spaetfrost-*`.
+
+## Streitpunkte
+
+- Brandenburg nennt für 2023 in Tab. 1 97 ha Frostschäden, im Text 18,6 ha Spätfrost im Juni [lfe-2024-waldschutzbericht-brandenburg-2023, S. 6, 9]; wahrscheinlich umfasst die Tabelle auch andere Monate oder Frostarten.
+- Zielkonflikt Waldumbau: Trockenheitstolerante Arten sind teils stärker spätfrostgefährdet [lwf-2022-merkblatt-31-spaetfrost, S. 4]. Spätfrostgefahr und Dürregefahr ziehen bei der Baumartenwahl in verschiedene Richtungen.
+
+## Bedeutung für Waldbesitzer
+
+Buche, Tanne, Esche und Edelkastanie nicht auf Freiflächen und in Mulden pflanzen, sondern unter Schirm oder Vorwald (Birke, Aspe). Pioniere auf Kalamitätsflächen teilweise stehen lassen.
+
+## Bedeutung für die Simulation
+
+- Ereignis mit Wahrscheinlichkeit je Jahr, abhängig von Lage (Mulde, Freifläche +; Hang, Schirm −) und Baumart (Grad 1–4).
+- Schaden: Höhenzuwachsverlust und Zwiesel bei Verjüngung; bei extremen Ereignissen (2020) auch Schäden in älteren Beständen [sachsenforst-2020-pm-spaetfrost, S. 2].
+- Größenordnung: In Sachsen seit 1991 ein Jahr über 5.000 ha (2020), sonst meist bis 2.000 ha; ein Extremereignis in rund 30 Jahren (eigene Ableitung, `schaetzung`).
+
+## Offene Fragen
+
+- Thüringer Spätfrost-Schadflächen (Zeitreihe) wurden nicht gefunden.
+- Temperaturschwellen (°C) für Triebschäden je Baumart nicht in den gelesenen Quellen.
+- Ob die Häufigkeit von Spätfrostnächten nach dem Austrieb künftig zu- oder abnimmt, beziffern die gelesenen Quellen nicht.

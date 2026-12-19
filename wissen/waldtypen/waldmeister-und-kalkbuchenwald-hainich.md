@@ -2,16 +2,16 @@
 titel: Waldmeister-Buchenwald (9130) und Orchideen-Kalkbuchenwald (9150) – Beispiel Hainich auf Muschelkalk
 thema: waldtypen
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Thüringen, Beispielraum Hainich-Dün
-quellen: [tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, nlp-hainich-2026-website, uni-goettingen-2026-hainich-untersuchungsgebiet, thuernphg-1997-hainich, thueringenforst-2015-baumartenempfehlung-tabellenwerk, dwd-2024-klimamittel-1991-2020, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, schall-2018-bewirtschaftung-biodiversitaet-buche, hessenmoeller-2018-buchenplenterwald-thueringen, nlp-hainich-2026-wildkatze, thueringenforst-2024-waldschutzinfo-eschentriebsterben, dierschke-2014-sukzession-kahlschlag, ffk-gotha-2024-bwi4-thueringen]
+quellen: [tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, nlp-hainich-2026-website, uni-goettingen-2026-hainich-untersuchungsgebiet, thuernphg-1997-hainich, thueringenforst-2015-baumartenempfehlung-tabellenwerk, dwd-2024-klimamittel-1991-2020, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, schall-2018-bewirtschaftung-biodiversitaet-buche, hessenmoeller-2018-buchenplenterwald-thueringen, nlp-hainich-2026-wildkatze, thueringenforst-2024-waldschutzinfo-eschentriebsterben, dierschke-2014-sukzession-kahlschlag, ffk-gotha-2024-bwi4-thueringen, gvbl-th-2019-nr9-naturschutzrecht, tlubn-2026-schutzgebiete-datensatz, thueringenforst-2026-forstliche-geodaten]
 ---
 
 # Waldmeister-Buchenwald und Orchideen-Kalkbuchenwald (Hainich)
 
 ## Kurzfassung
 
-Auf nährstoff- und basenreichen Böden – vor allem über Muschelkalk, aber auch auf Löss – wächst in Thüringen der **Waldmeister-Buchenwald** (FFH-LRT 9130). Auf flachgründigen, trocken-warmen Kalkhängen geht er in den lichteren **Orchideen-Kalkbuchenwald** (LRT 9150) über [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbriefe 9130 und 9150]. Das bekannteste Beispiel ist der Hainich in Nordwestthüringen: ein rund 30 km langer Muschelkalk-Höhenzug mit etwa 15.000 ha Laubwald, dessen Südteil seit dem 31.12.1997 Nationalpark ist [uni-goettingen-2026-hainich-untersuchungsgebiet; thuernphg-1997-hainich, § 2]. Beide LRT sind in der kontinentalen Region Deutschlands in günstigem Zustand [hlnug-2025-lrt-vergleich-he-de, Tabelle]. Der Eintrag ist „umstritten“, weil sich die Quellen bei Nationalparkfläche, Größe des Hainich (Universität Göttingen: etwa 15.000 ha Laubwald; Nationalpark-Website: 130 km² Fläche), Niederschlag und Zahl der Wildkatzen widersprechen (siehe Streitpunkte und Fauna).
+Auf nährstoff- und basenreichen Böden – vor allem über Muschelkalk, aber auch auf Löss – wächst in Thüringen der **Waldmeister-Buchenwald** (FFH-LRT 9130). Auf flachgründigen, trocken-warmen Kalkhängen geht er in den lichteren **Orchideen-Kalkbuchenwald** (LRT 9150) über [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbriefe 9130 und 9150]. Das bekannteste Beispiel ist der Hainich in Nordwestthüringen: ein rund 30 km langer Muschelkalk-Höhenzug mit etwa 15.000 ha bewaldeter Fläche, dessen Südteil seit dem 31.12.1997 Nationalpark ist [uni-goettingen-2026-hainich-untersuchungsgebiet; thuernphg-1997-hainich, § 2]. Beide LRT sind in der kontinentalen Region Deutschlands in günstigem Zustand [hlnug-2025-lrt-vergleich-he-de, Tabelle]. Der Eintrag ist „umstritten“, weil sich die Quellen bei der Größe des Hainich (Universität Göttingen: etwa 15.000 ha bewaldete Fläche; Nationalpark-Website: 130 km² Fläche), beim Niederschlag und bei der Zahl der Wildkatzen widersprechen (siehe Streitpunkte und Fauna). Die Nationalparkfläche ist inzwischen geklärt: laut Gesetz seit 2019 etwa 7.500 ha [gvbl-th-2019-nr9-naturschutzrecht, S. 340].
 
 ## Grundlagen
 
@@ -42,7 +42,7 @@ Auf nährstoff- und basenreichen Böden – vor allem über Muschelkalk, aber au
 
 **Fauna Hainich** [nlp-hainich-2026-website, Seiten „Tiere“, „Fledermäuse“, „Spechte“, „Holzkäfer“; nlp-hainich-2026-wildkatze]:
 - nach Schätzung von Fachleuten rund 10.000 Tier-, Pflanzen- und Pilzarten; etwa 80 % der Arten sind Insekten; rund 100 Schneckenarten;
-- Wildkatze: Die deutsche Seite nennt aktuell etwa 40 Tiere im Nationalpark und rund 600 in Thüringen, die englische Seite etwa 60 Tiere (Stand 2017) und rund 300 in Thüringen [nlp-hainich-2026-website, Seiten „Wildkatzen“ und „Wildcat“] – die Angaben widersprechen sich;
+- Wildkatze: Die deutsche Seite nennt ohne Jahresangabe („aktuell“) etwa 40 Tiere im Nationalpark und rund 600 in Thüringen, die englische Seite etwa 60 Tiere (Stand 2017) und rund 300 in Thüringen [nlp-hainich-2026-website, Seiten „Wildkatzen“ und „Wildcat“; beide am 19.12.2026 erneut gelesen] – die Angaben widersprechen sich; keine der beiden Seiten nennt eine Erhebungsmethode (siehe `../oekologie/wildkatze.md` und `../widersprueche-aufgeloest.md`);
 - 15 Fledermausarten seit 1999, u. a. Bechsteinfledermaus, Großes Mausohr, Mopsfledermaus, Großer und Kleiner Abendsegler, Braunes Langohr, Fransenfledermaus;
 - sieben Spechtarten, Mittelspecht mit 60–70 Brutpaaren;
 - Holzkäfer: vier Urwaldreliktarten, nämlich Reitters Strunk-Saftkäfer, Rötlicher Baummulm-Pochkäfer, Kurzhornschröter und Gelbbeiniger Schwamm-Pflanzenkäfer; in Bildunterschriften außerdem Kurzschröter und Sägebock (die Seite nennt keine wissenschaftlichen Namen).
@@ -55,7 +55,7 @@ Wissenschaftliche Namen der übrigen Tiere stehen nicht in diesen Quellen; siehe
 |---|---|---|---|
 | Höhenlage Hainich | 225–494 m | Nationalpark | [nlp-hainich-2026-website, Geologie und Klima] |
 | Waldfläche Höhenzug | etwa 15.000 ha | Hainich | [uni-goettingen-2026-hainich-untersuchungsgebiet] |
-| Nationalparkfläche | 7.520 ha / 7.610 ha / 75 km² | siehe Streitpunkte | [thuernphg-1997-hainich, § 2; uni-goettingen-2026-hainich-untersuchungsgebiet; nlp-hainich-2026-website, Seite Nationalpark] |
+| Nationalparkfläche | etwa 7.500 ha (Gesetz seit 2019; bis 2019 ca. 7.520 ha); Polygon 7.511,5 ha; Verwaltung 75 km² | Nationalpark Hainich | [gvbl-th-2019-nr9-naturschutzrecht, S. 340; thuernphg-1997-hainich, § 2; tlubn-2026-schutzgebiete-datensatz, eigene Berechnung; nlp-hainich-2026-website, Seite Nationalpark] |
 | Niederschlag | 590–800 mm | Hainich | siehe Streitpunkte |
 | Plenterwald Hainich-Dün | rund 10.000 ha, Zuwachs 7,2 m³/ha/Jahr, Zielvorrat 296–377 m³/ha (Tab. 1; die Zusammenfassung nennt 296–388) | Genossenschaftswälder | [hessenmoeller-2018-buchenplenterwald-thueringen, S. 668, 673, 675] |
 | Fläche LRT 9130 | 646.099 ha | Deutschland kontinental, 2025 | [hlnug-2025-lrt-vergleich-he-de, Tabelle] |
@@ -86,10 +86,10 @@ In Lücken kommen im Hainich zuerst Pionierbäume auf, später setzt sich die Bu
 
 ## Streitpunkte
 
-- **Nationalparkfläche:** Das Gesetz nennt rund 7.520 ha [thuernphg-1997-hainich, § 2], die Universität Göttingen 7.610 ha [uni-goettingen-2026-hainich-untersuchungsgebiet], die Nationalparkverwaltung 75 km² [nlp-hainich-2026-website, Seite „Nationalpark“]. Eine Verordnung von 2009 hat die Schutzzonen geändert (siehe Steckbrief thuernphg-1997-hainich); ob sie auch die Fläche änderte, ist offen.
+- **Nationalparkfläche (geklärt 19.12.2026):** Bis 2019 nannte das Gesetz ca. 7.520 ha [thuernphg-1997-hainich, § 2, Fassung 2015], seit dem Gesetz vom 30.07.2019 „etwa 7.500 Hektar“ [gvbl-th-2019-nr9-naturschutzrecht, S. 340, Art. 3 Nr. 1]. Die 75 km² der Nationalparkverwaltung [nlp-hainich-2026-website, Seite „Nationalpark“] sind dieselbe Größe, gerundet; das amtliche Schutzgebietspolygon ergibt 7.511,5 ha [tlubn-2026-schutzgebiete-datensatz, eigene Berechnung]. Die Zonenverordnung von 2009 legt nur Schutzzone 1 (5.650 ha) fest und ändert die Gesamtfläche nicht [thuernphg-1997-hainich, Ergänzung]. Die 7.610 ha der Universität Göttingen [uni-goettingen-2026-hainich-untersuchungsgebiet] sind durch keine amtliche Quelle gedeckt und gelten hier als Fehler.
 - **Niederschlag:** 600–800 mm [nlp-hainich-2026-website] gegenüber etwa 590 mm (Osten) bis 700 mm (Westen) [uni-goettingen-2026-hainich-untersuchungsgebiet]; Bezugszeitraum jeweils nicht angegeben.
-- **Größe des Hainich:** etwa 15.000 ha Laubwald [uni-goettingen-2026-hainich-untersuchungsgebiet] gegenüber 130 km² Fläche [nlp-hainich-2026-website, Seite „Nationalpark“].
-- **Wildkatzen:** etwa 40 Tiere im Nationalpark und rund 600 in Thüringen (deutsche Seite) gegenüber etwa 60 Tieren (2017) und rund 300 in Thüringen (englische Seite) [nlp-hainich-2026-website].
+- **Größe des Hainich:** etwa 15.000 ha bewaldete Fläche („wooded area“) [uni-goettingen-2026-hainich-untersuchungsgebiet] gegenüber 130 km² Fläche [nlp-hainich-2026-website, Seite „Nationalpark“]. Der Höhenzug hat keine amtliche Abgrenzung. Das FFH- und Vogelschutzgebiet Hainich umfasst 15.023 ha [tlubn-2026-schutzgebiete-datensatz, eigene Berechnung]; davon sind nach den Forsteinrichtungsdaten 12.217 ha Holzboden und weitere 2.162 ha forstlich erfasste Nichtholzbodenflächen wie Grünland, Ödland und Wildäsungsflächen (eigene Verschneidung 19.12.2026 [thueringenforst-2026-forstliche-geodaten, WALDFLAECHE]). Die 15.000 ha der Universität entsprechen damit etwa dem ganzen Natura-2000-Gebiet einschließlich Offenland, nicht der bestockten Fläche; die 130 km² liegen zwischen Holzboden und Gesamtgebiet. Welche Abgrenzung die beiden Websites meinen, sagen sie nicht.
+- **Wildkatzen:** etwa 40 Tiere im Nationalpark und rund 600 in Thüringen (deutsche Seite, ohne Jahr) gegenüber etwa 60 Tieren (2017) und rund 300 in Thüringen (englische Seite) [nlp-hainich-2026-website]. Beide Fassungen stammen von derselben Verwaltung, keine nennt eine Methode; eine unabhängige Bestandsschätzung wurde nicht gefunden. Für die Simulation: Spanne 40–60 Tiere im Nationalpark (Kennzahl `wildkatze-bestand-hainich`).
 - **Plenterung oder Altersklassenwald für die Artenvielfalt:** siehe Schall et al. 2018 gegenüber dem Leitbild Dauerwald (`../waldbau/vertiefung-kritik-dauerwald.md`).
 
 ## Bedeutung für Waldbesitzer

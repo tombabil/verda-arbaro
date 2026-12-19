@@ -1,0 +1,29 @@
+---
+id: thueringenforst-2026-waldwegebau
+titel: Waldwegebau (Webseite der ThüringenForst AöR, Rubrik Forstamtsservice)
+autoren: ThüringenForst – Anstalt öffentlichen Rechts
+jahr: 2026
+art: website
+herausgeber: ThüringenForst AöR
+url: https://www.thueringenforst.de/angebote-produkte/forstamtsservice/waldwegebau
+abgerufen: 2026-12-19
+zugang: frei
+lizenz: unbekannt
+uebernahme: nur-zusammenfassung
+verlaesslichkeit: mittel
+---
+
+## Wofür die Quelle taugt
+
+Kurze Informationsseite der Landesforstanstalt zum Waldwegebau. Sie nennt einen Thüringer Ist-Wert für die Neubaukosten je Meter Forstweg und die Länge des Wegenetzes. Die Seite trägt kein Datum. Der Kostenwert bezieht sich ausdrücklich auf 2013.
+
+## Kernaussagen (eigene Worte)
+
+- Thüringens Wälder durchzieht ein Wegenetz von rund 11.100 km. Ziel ist eine optimale Wegedichte in jedem Waldgebiet.
+- 2013 gab ThüringenForst rund 13,2 Mio. € für die Walderschließung aus. Ein Meter Wald- oder Forstweg kostete im Neubau im Mittel rund 30 €.
+- Waldwege gelten den Förstern als Wirtschaftswege. Sie werden durch schwere Forstmaschinen häufig beschädigt, vor allem bei aufgeweichtem Boden. Für die Instandhaltung fließen jedes Jahr große Beträge.
+- Bei Fällungen und Wegebauarbeiten können zeitweise Betretungsverbote gelten, die beschildert werden.
+
+## Grenzen
+
+Es ist ein einzelner Durchschnittswert ohne Angaben zu Wegeklasse, Breite, Schichtaufbau oder Gelände. Er gilt für den Staatswald 2013 und ist nicht inflationsbereinigt. Ob „rund 11.100 km“ alle Besitzarten meint oder nur den Staatswald, sagt die Seite nicht. Der PEFC-Waldbericht nennt für ganz Thüringen 13,21 Mio. lfm (siehe pefc-thueringen-2025-waldbericht).

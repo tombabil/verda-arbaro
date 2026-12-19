@@ -27,6 +27,16 @@ Jahresbericht für 2019, das zweite Dürrejahr. Er enthält Angaben zu Borkenkä
 - Schlaglichter „Holzpreisentwicklung“: Der Fichtenmarkt in Europa war überflutet, die Kapazitäten der deutschen Holzindustrie ausgeschöpft, die Preise sanken im Jahresverlauf weiter. ThüringenForst dämpfte den Preisverfall nach eigener Darstellung durch feste Großkunden, Nass- und Trockenlager (Sturmholz 2018 nass eingelagert; bis zu sechs Monate Verzögerung zwischen Anfall und Verkauf) und Rundholzexport. Wegen Kosten und Kapitalbindung werden Lager zunehmend kritisch gesehen (S. 23–24).
 - Der Landtag erweiterte 2019 das Errichtungsgesetz um jährlich 4 Mio. Euro für 2019–2022. ThüringenForst wies ein negatives Jahresergebnis von rund 11,5 Mio. Euro aus (Vorwort).
 
+**Ergänzung 19.12.2026 (Themenblock betriebsformen-versicherung-einnahmen; Seitenangaben sind PDF-Seiten):**
+
+- PDF-S. 22: 2019 brachte der Jagdbetrieb rund 1,8 Mio. € Umsatz (2018: 1,7 Mio. €), vor allem aus Wildbretverkauf, Entgelten für Jagderlaubnisse und Aufwandsentschädigungen für die ASP-Vorbeugung. Die Wildbretpreise waren gesunken. Auf derselben Seite steht die Schalenwildstrecke 2019 mit 20.501 Stück.
+- PDF-S. 27, Tabelle Umsatzerlöse: Jagd und Fischerei 1.772 TEUR (Vorjahr 1.692), das sind 1,8 % der Umsatzerlöse. Nebennutzungen 318 TEUR (Vorjahr 256).
+- PDF-S. 23: Für das 5-%-Ziel beim Nutzungsverzicht legte die Landesregierung 26.187 ha fest, davon 16.769 ha im Eigentum von ThüringenForst. Für den Nutzungsausfall auf 1.000 ha am Possen und die laufende Verwaltung erstattet das Land jährlich 295 TEUR.
+- PDF-S. 22–23: Der Bestattungswald Bad Berka lief 2019 dank hoher Nachfrage und guter Verkehrsanbindung sehr gut, die Erwartungen wurden deutlich übertroffen. Weitere Standorte waren in Prüfung, als aussichtsreich galten Rudolstadt und Fockendorf/Pahna bei Altenburg. Leistungen für Dritte (Holzernte, Verkehrssicherung, Wegebau, Gutachten, Ausgleichs- und Ersatzmaßnahmen) brachten 1,19 Mio. €.
+- PDF-S. 5: ThüringenForst ist Eigentümer von rund 200.000 ha Staatswald.
+- PDF-S. 22: Als Maßnahme gegen die Kalamität 2019 nennt der Bericht unter anderem, die Selbstwerbung und den Stockkauf zu forcieren, vor allem im Staatswald.
+- PDF-S. 31: Die neuen Geschäftsfelder, vor allem Bestattungswälder, arbeiten nach eigener Aussage gewinnbringend. Wegen restriktiver Raumplanung waren die Erwartungen an Windenergie im Wald sehr niedrig.
+
 ## Grenzen
 
 Innerhalb des Berichts stehen 2,3 Mio. fm (Vorwort) und 2,1 Mio. fm (Schlaglichter) für den Buchdrucker-Befall 2019. Abgrenzung und Stichtag unterscheiden sich vermutlich; das ist nicht geklärt. Die Seitenzahlen sind Druckseiten und nur ungefähr.

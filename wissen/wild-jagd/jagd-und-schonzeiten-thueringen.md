@@ -2,7 +2,7 @@
 titel: Jagd- und Schonzeiten für Schalenwild in Thüringen
 thema: wild-jagd
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Thüringen
 quellen: [jagdzeitv-2018, thuerjzvo-2019, thuervsrvo-2022, bjagdg-2026, tlt-2023-drs-7-7668-rehwild, thjgavo-2026, tlt-2025-drs-8-2194-muffelwild, bund-th-2026-stellungnahme-thuerjzvo]
 ---
@@ -41,6 +41,8 @@ Fundstellen: Thüringen [thuerjzvo-2019, § 2]; Bund [jagdzeitv-2018, § 1]; bef
 
 Prüfvermerk 18.12.2026: Die Thüringer Spalte wurde gegen eine ältere Gesamtfassung der ThürJZVO (Stand 2008 bis 2013) und gegen das Änderungsgesetz von 2019 (betrifft nur § 1) geprüft und stimmt damit überein. Die Änderung von § 2 durch die Verordnung vom 12.07.2013 und die aktuelle Portalfassung konnte der Prüfer nicht lesen.
 
+Prüfvermerk 19.12.2026: Die amtliche Gesamtausgabe der ThürJZVO im Landesrechtsportal (Stand: zuletzt geändert durch Art. 3 G v. 16.10.2019) wurde gelesen. Alle Daten der Thüringer Spalte stimmen mit § 2 überein; eine Vierte Änderungsverordnung war dort am 19.12.2026 nicht eingearbeitet [thuerjzvo-2019, Prüfvermerk 19.12.2026]. Die befristete Schonzeitverkürzung für Rehböcke und Schmalrehe gilt laut Portal bis 31.03.2027 [thuervsrvo-2022, Prüfvermerk 19.12.2026].
+
 Ohne Schonzeit bejagbar sind in Thüringen außerdem Marderhund, Mink, Nutria, Waschbär und Nilgans [thuerjzvo-2019, § 1]. Luchs und Wildkatze haben keine Jagdzeit [thuerjzvo-2019, § 2].
 
 ## Streitpunkte
@@ -63,5 +65,5 @@ Die Rehwildjagd im Frühjahr (ab 1. April) trifft Böcke und Schmalrehe zu der Z
 ## Offene Fragen
 
 - Wird die ThürVSRVO über den 31.03.2027 hinaus verlängert?
-- Ist die ThürJZVO nach 2019 geändert worden? Im Portal war die Fassung von 2019 die aktuellste.
-- Wurde die 2026 angehörte Vierte Änderungsverordnung zur ThürJZVO erlassen, und mit welchem Inhalt?
+- Geklärt am 19.12.2026: Das amtliche Portal zeigt keine Änderung der ThürJZVO nach dem 16.10.2019.
+- Wurde die 2026 angehörte Vierte Änderungsverordnung zur ThürJZVO erlassen, und mit welchem Inhalt? Im amtlichen Portal war sie am 19.12.2026 nicht eingearbeitet; ob sie im Gesetzblatt der letzten Wochen verkündet wurde, ist nicht geprüft.

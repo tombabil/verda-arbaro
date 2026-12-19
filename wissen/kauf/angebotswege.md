@@ -2,16 +2,16 @@
 titel: Wo Wald angeboten wird – Makler, Zwangsversteigerung, BVVG, Landgesellschaft, Kommunen, Nachbarn
 thema: kauf
 status: offen
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland
-quellen: [bgb-2026, zvg-2026, bvvg-2026-faktenbroschuere-2025, thuerwaldg-2020, akoga-2025-immobilienmarktbericht-deutschland, gutachterausschuss-th-2020-immobilienmarktbericht]
+quellen: [bgb-2026, zvg-2026, bvvg-2026-faktenbroschuere-2025, thuerwaldg-2026-amtlich, akoga-2025-immobilienmarktbericht-deutschland, gutachterausschuss-th-2020-immobilienmarktbericht]
 ---
 
 # Wo Wald angeboten wird
 
 ## Kurzfassung
 
-Für die einzelnen Angebotswege gibt es nur rechtliche Rahmenregeln, aber kaum belastbare Marktdaten. Belegt ist: Die bundeseigene **BVVG** verkauft kaum noch Wald (2025: 225 ha bundesweit, 70 ha in Thüringen) [bvvg-2026-faktenbroschuere-2025, S. 8, 13]. Bei der **Zwangsversteigerung** gelten feste Wertgrenzen von 7/10 und 5/10 des Verkehrswerts [zvg-2026, §§ 74a, 85a]. Ein **Makler** bekommt Lohn nur bei Erfolg, und die Regeln zur Teilung der Provision gelten nicht für Wald [bgb-2026, §§ 652, 656a, 656c]. **Kommunen** dürfen Wald unter bestimmten Bedingungen verbilligt an Thüringer Waldgenossenschaften abgeben [thuerwaldg-2020, § 40 Abs. 3]. Wie viele Verkäufe über welchen Weg laufen, ist nicht belegt; der Status ist deshalb „offen“.
+Für die einzelnen Angebotswege gibt es nur rechtliche Rahmenregeln, aber kaum belastbare Marktdaten. Belegt ist: Die bundeseigene **BVVG** verkauft kaum noch Wald (2025: 225 ha bundesweit, 70 ha in Thüringen) [bvvg-2026-faktenbroschuere-2025, S. 8, 13]. Bei der **Zwangsversteigerung** gelten feste Wertgrenzen von 7/10 und 5/10 des Verkehrswerts [zvg-2026, §§ 74a, 85a]. Ein **Makler** bekommt Lohn nur bei Erfolg, und die Regeln zur Teilung der Provision gelten nicht für Wald [bgb-2026, §§ 652, 656a, 656c]. **Kommunen** dürfen Wald unter bestimmten Bedingungen verbilligt an Thüringer Waldgenossenschaften abgeben [thuerwaldg-2026-amtlich, § 40 Abs. 3]. Wie viele Verkäufe über welchen Weg laufen, ist nicht belegt; der Status ist deshalb „offen“.
 
 ## Grundlagen
 
@@ -30,7 +30,7 @@ Für die einzelnen Angebotswege gibt es nur rechtliche Rahmenregeln, aber kaum b
 
 **Thüringer Landgesellschaft.** Sie hat nach § 17 Abs. 3 ThürWaldG ein forststrukturelles Vorkaufsrecht zugunsten Dritter (etwa angrenzender Betriebe), das seit 2023 aber nicht ausgeübt wird (siehe `vorkaufsrechte.md`). Ein eigenes Waldverkaufsangebot der Landgesellschaft wurde nicht recherchiert.
 
-**Kommunen und Waldgenossenschaften.** Gemeinden dürfen ihren Wald bei besonders wichtigem Grund an die örtliche Waldgenossenschaft auch unter Wert, bis hinab zum reinen Bodenwert, verkaufen; ein forstliches Wertgutachten ist nötig, Ratenzahlung ist möglich [thuerwaldg-2020, § 40 Abs. 3]. Andere kommunale Verkaufswege (Ausschreibungen) wurden nicht recherchiert.
+**Kommunen und Waldgenossenschaften.** Gemeinden dürfen ihren Wald bei besonders wichtigem Grund an die örtliche Waldgenossenschaft auch unter Wert, bis hinab zum reinen Bodenwert, verkaufen; ein forstliches Wertgutachten ist nötig, Ratenzahlung ist möglich [thuerwaldg-2026-amtlich, § 40 Abs. 3]. Andere kommunale Verkaufswege (Ausschreibungen) wurden nicht recherchiert.
 
 **Nachbarn.** Ein früheres Vorkaufsrecht angrenzender Privatwaldbesitzer gibt es in Thüringen seit dem 1.7.2008 nicht mehr (laut DNotI-Übersicht, siehe `vorkaufsrechte.md`). Ein Kauf vom Nachbarn ist daher ein normaler Privatkauf.
 

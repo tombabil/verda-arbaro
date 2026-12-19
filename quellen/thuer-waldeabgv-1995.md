@@ -29,3 +29,5 @@ Höhe und Fälligkeit der Walderhaltungsabgabe, die bei genehmigter Waldumwandlu
 ## Grenzen
 
 Nicht amtliche Fassung; ob die Verordnung nach 2018 geändert wurde und ob ihre Verweise zur heutigen Zählung des ThürWaldG passen, ist nicht geprüft. Keine Rechtsberatung.
+
+Prüfvermerk 19.12.2026 (Themenblock recht-thueringen-amtlich): Gegen die amtliche Gesamtausgabe geprüft (https://landesrecht.thueringen.de/perma?d=jlr-NNLTH00003CB7, Stand: zuletzt geändert durch Art. 73 G v. 18.12.2018, GVBl. S. 731, 782). Eine spätere Änderung zeigt das Portal nicht an. §§ 1–5 stimmen mit den Kernaussagen überein. Die Verordnung verweist auf § 10 Abs. 4 Satz 1 und 2 ThürWaldG; das passt zur geltenden Zählung (Abs. 4 Satz 1: Abgabe nach Schwere der Beeinträchtigung und Vorteil, Satz 2: Verwendung nur zur Walderhaltung).

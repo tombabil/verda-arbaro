@@ -1,0 +1,176 @@
+[
+  {
+    "id": "lit-baerenthoren-moeller-vorrat-1884",
+    "groesse": "Derbholzvorrat Bärenthoren 1884",
+    "wert": 34559,
+    "einheit": "fm",
+    "bezugsjahr": 1884,
+    "geltung": "Bärenthoren, Jagen 1–63 (666,9 ha), Kiefer, überwiegend Ertragsklasse IV–V (1884)",
+    "quelle": "moeller-1922-dauerwaldgedanke",
+    "fundstelle": "S. 43, Tabelle",
+    "status": "belegt",
+    "anmerkung": "Je ha etwa 51,8 fm (eigene Umrechnung). Pignatti nennt etwa 60 m³/ha."
+  },
+  {
+    "id": "lit-baerenthoren-moeller-vorrat-1913",
+    "groesse": "Derbholzvorrat Bärenthoren 1913 (Ist)",
+    "wert": 92371,
+    "einheit": "fm",
+    "bezugsjahr": 1913,
+    "geltung": "Bärenthoren, Jagen 1–63 (666,9 ha), Kiefer, überwiegend Ertragsklasse IV–V (1884)",
+    "quelle": "moeller-1922-dauerwaldgedanke",
+    "fundstelle": "S. 43, Tabelle",
+    "status": "belegt",
+    "anmerkung": "Je ha etwa 138,5 fm (eigene Umrechnung). Möllers Auswertung des Betriebswerks."
+  },
+  {
+    "id": "lit-baerenthoren-moeller-vorrat-soll-1913",
+    "groesse": "Derbholzvorrat Bärenthoren 1913 nach altem Kahlschlagplan (Soll)",
+    "wert": 47614,
+    "einheit": "fm",
+    "bezugsjahr": 1913,
+    "geltung": "Bärenthoren, Jagen 1–63 (666,9 ha), Kiefer, überwiegend Ertragsklasse IV–V (1884)",
+    "quelle": "moeller-1922-dauerwaldgedanke",
+    "fundstelle": "S. 43, Tabelle",
+    "status": "schaetzung",
+    "anmerkung": "Planwert, kein Messwert"
+  },
+  {
+    "id": "lit-baerenthoren-moeller-erzeugung",
+    "groesse": "Gesamterzeugung Derbholz Bärenthoren je ha und Jahr 1884–1913 (Vorratszunahme plus Nutzung)",
+    "wert": 6.31,
+    "einheit": "fm/ha/a",
+    "bezugsjahr": 1913,
+    "geltung": "Bärenthoren, Jagen 1–63 (666,9 ha), Kiefer, überwiegend Ertragsklasse IV–V (1884)",
+    "quelle": "moeller-1922-dauerwaldgedanke",
+    "fundstelle": "S. 43",
+    "status": "umstritten",
+    "anmerkung": "Möllers eigene Rechnung (121.984 fm in 29 Jahren). Schon 1922 bestritten (S. 44–47). Zur Kalibrierung höchstens als Obergrenze verwenden."
+  },
+  {
+    "id": "lit-baerenthoren-moeller-nutzung",
+    "groesse": "Genutztes Derbholz Bärenthoren 1884–1913, buchmäßig",
+    "wert": 64172,
+    "einheit": "fm",
+    "bezugsjahr": 1913,
+    "geltung": "Bärenthoren, Jagen 1–63 (666,9 ha), Kiefer, überwiegend Ertragsklasse IV–V (1884)",
+    "quelle": "moeller-1922-dauerwaldgedanke",
+    "fundstelle": "S. 43",
+    "status": "belegt",
+    "anmerkung": "Im Mittel etwa 3,3 fm/ha/a (eigene Umrechnung)"
+  },
+  {
+    "id": "lit-baerenthoren-moeller-hiebsatz-alt",
+    "groesse": "Jährlicher Gesamtabnutzungssatz nach altem Betriebsplan",
+    "wert": 1.55,
+    "einheit": "fm/ha/a",
+    "bezugsjahr": 1884,
+    "geltung": "Bärenthoren, Jagen 1–63 (666,9 ha), Kiefer, überwiegend Ertragsklasse IV–V (1884)",
+    "quelle": "moeller-1922-dauerwaldgedanke",
+    "fundstelle": "S. 43",
+    "status": "belegt",
+    "anmerkung": "Pignatti: geplant 1,5 m³/ha/a"
+  },
+  {
+    "id": "lit-baerenthoren-moeller-erzeugung-altplan",
+    "groesse": "Erzeugung bei Befolgung des alten Betriebsplans, nach Möllers Rechnung",
+    "wert": 2.2,
+    "einheit": "fm/ha/a",
+    "bezugsjahr": 1913,
+    "geltung": "Bärenthoren, Jagen 1–63 (666,9 ha), Kiefer, überwiegend Ertragsklasse IV–V (1884)",
+    "quelle": "moeller-1922-dauerwaldgedanke",
+    "fundstelle": "S. 43–44",
+    "status": "schaetzung",
+    "anmerkung": "Etwa 43.055 fm in 29 Jahren; Rechenwert Möllers"
+  },
+  {
+    "id": "lit-moeller-inventurintervall",
+    "groesse": "Abstand der Wiederaufnahme der Inventur je Wirtschaftsfigur (Vorschlag Möller)",
+    "spanne": [
+      5,
+      10
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 1922,
+    "geltung": "Dauerwaldbetriebe, Vorschlag 1922",
+    "quelle": "moeller-1922-dauerwaldgedanke",
+    "fundstelle": "S. 75–76 (Prüfung 19.12.2026; vorher irrtümlich S. 69–70)",
+    "status": "belegt",
+    "anmerkung": "Möller: der Nachfolger nimmt den Vorrat „etwa nach 5 oder 10 Jahren“ neu auf; eine fünfjährige Periode sei oft erwünscht, aber nicht gefordert (S. 75). Nach Eberbachs Vorschlag jährlich ein Fünftel bzw. ein Zehntel der Revierfläche aufnehmen (S. 76). Aufnahme des Derbholzes ab 7 cm (S. 77)."
+  },
+  {
+    "id": "lit-ccf-anteil-europa",
+    "groesse": "Anteil des Hochwalds in Europa, der als Dauerwald (CCF) bewirtschaftet wird",
+    "wert": 22,
+    "einheit": "%",
+    "bezugsjahr": 2019,
+    "geltung": "31 europäische Länder ohne Österreich und Kosovo; ohne Finnland und Schweden etwa 30 %",
+    "quelle": "mason-2022-ccf-europa",
+    "fundstelle": "S. 4",
+    "status": "schaetzung",
+    "anmerkung": "Etwa 39 Mio. ha; Hochrechnung aus Länderangaben, teils Expertenschätzungen"
+  },
+  {
+    "id": "lit-ccf-de-einzelstamm",
+    "groesse": "Anteil Einzelstammplenterung am Hochwald Deutschlands",
+    "wert": 30,
+    "einheit": "%",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland, Hochwald",
+    "quelle": "mason-2022-ccf-europa",
+    "fundstelle": "Tab. 4, S. 5",
+    "status": "schaetzung",
+    "anmerkung": "Persönliche Mitteilung P. Spathelf. Spaltenzuordnung am Textlayout nachgeprüft: 30 steht in der ersten CCF-Spalte „Single stem selection“. Andere Länder (z. B. Belgien, Frankreich) tragen dort offenbar ihren gesamten CCF-Anteil ohne Aufteilung ein; ob die 30 % für Deutschland nur Einzelstammplenterung oder den gesamten CCF-Anteil meinen, sagt die Tabelle nicht."
+  },
+  {
+    "id": "lit-ccf-de-kahlschlag",
+    "groesse": "Anteil Kahlschlag am Hochwald Deutschlands",
+    "wert": 20,
+    "einheit": "%",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland, Hochwald",
+    "quelle": "mason-2022-ccf-europa",
+    "fundstelle": "Tab. 4, S. 5",
+    "status": "schaetzung",
+    "anmerkung": "Dazu 40 % gleichförmiger Schirmschlag und 10 % sonstige Verfahren des Altersklassenwalds; Expertenschätzung"
+  },
+  {
+    "id": "lit-ccf-kahlschlaggrenze",
+    "groesse": "Flächengrenze zwischen Gruppenhieb (CCF) und Kahlschlag nach Mehrheit der Befragten",
+    "spanne": [
+      0.1,
+      0.5
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 2019,
+    "geltung": "Europa, Befragung in 33 Ländern",
+    "quelle": "mason-2022-ccf-europa",
+    "fundstelle": "S. 3",
+    "status": "schaetzung",
+    "anmerkung": "Teils über Lückenbreite definiert, z. B. höchstens zwei Baumlängen"
+  },
+  {
+    "id": "lit-wolf-losung-lausitz-reh",
+    "groesse": "Biomasseanteil Reh in Wolfslosungen der Lausitz",
+    "wert": 53,
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "Lausitz, mehr als 4000 Losungsproben",
+    "quelle": "kupferschmid-bollmann-2016-szf-wolf",
+    "fundstelle": "S. 5 (nach Wotschikowsky 2013)",
+    "status": "offen",
+    "anmerkung": "Rothirsch 21 %, Wildschwein 18 %. Wert in Kupferschmid & Bollmann 2016 am 19.12.2026 bestätigt, dort aber nur Sekundärzitat; die Primärquelle (Wotschikowsky 2013) wurde nicht gelesen, deshalb nicht „belegt“. Bezugsjahr ist das Erscheinungsjahr der zitierten Arbeit, nicht der Probenzeitraum."
+  },
+  {
+    "id": "lit-wolf-mortalitaet-lausitz",
+    "groesse": "Anteil des Wolfs an der Gesamtmortalität wildlebender Huftiere in der Lausitz",
+    "wert": 10,
+    "einheit": "%",
+    "bezugsjahr": 2009,
+    "geltung": "Lausitz",
+    "quelle": "kupferschmid-bollmann-2016-szf-wolf",
+    "fundstelle": "S. 8–9 (nach Gärtner & Noack 2009)",
+    "status": "schaetzung",
+    "anmerkung": "Langfassung nennt Gärtner & Noack 2009 als Herkunft; gleiche Größe wie jagd-wolf-anteil-huftiermortalitaet-lausitz (Netzfassung)"
+  }
+]

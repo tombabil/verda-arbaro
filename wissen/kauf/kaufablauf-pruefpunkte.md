@@ -2,9 +2,9 @@
 titel: Ablauf des Waldkaufs – Prüfpunkte, Kaufvertrag, Notar und Grundbuch
 thema: kauf
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland
-quellen: [bgb-2026, gbo-2026, gbv-2026, grestg-2026, grdstvg-2026, baugb-2026, dnoti-2026-vorkaufsrechte, thuerwaldg-2020, pefc-thueringen-2025-waldbericht, sgb-vii-2026]
+quellen: [bgb-2026, gbo-2026, gbv-2026, grestg-2026, grdstvg-2026, baugb-2026, dnoti-2026-vorkaufsrechte, thuerwaldg-2026-amtlich, pefc-thueringen-2025-waldbericht, sgb-vii-2026]
 ---
 
 # Ablauf des Waldkaufs
@@ -20,7 +20,7 @@ Ein Waldkauf muss **notariell beurkundet** werden [bgb-2026, § 311b Abs. 1]; Ei
 - **Grundbuch:** Einsicht hat, wer ein berechtigtes Interesse darlegt [gbo-2026, § 12]; in der Praxis fordert man einen Auszug über den Verkäufer oder den Notar an. Das Bestandsverzeichnis zeigt die Flurstücke. **Abteilung II** enthält alle Lasten außer Grundpfandrechten – etwa Wegerechte, Leitungsrechte, Nießbrauch, Vorkaufsrechte, Reallasten – sowie Verfügungsbeschränkungen, Vormerkungen und Vermerke über Enteignungs- oder Flurbereinigungsverfahren [gbv-2026, §§ 4, 10]. Abteilung III enthält Hypotheken und Grundschulden.
 - **Grenzen und Fläche:** Liegenschaftskataster (Flurkarte) und Grenzpunkte im Gelände; bei Kleinstparzellen sind Grenzen oft nicht erkennbar (eigene Einschätzung, nicht belegt).
 - **Erschließung und Zuwegung:** Ist das Flurstück über einen öffentlichen Weg oder nur über fremde Grundstücke erreichbar? Ein gesichertes Wegerecht steht als Dienstbarkeit in Abteilung II des belasteten Grundstücks.
-- **Bestand und Schäden:** Baumarten, Alter, Vorrat, Kalamitäten; Wiederaufforstungspflicht für kahle oder stark verlichtete Flächen binnen sechs Jahren [thuerwaldg-2020, § 23 Abs. 1] geht auf den Käufer über (eigene Folgerung).
+- **Bestand und Schäden:** Baumarten, Alter, Vorrat, Kalamitäten; Wiederaufforstungspflicht für kahle oder stark verlichtete Flächen binnen sechs Jahren [thuerwaldg-2026-amtlich, § 23 Abs. 1] geht auf den Käufer über (eigene Folgerung).
 - **Schutzgebiete:** Naturschutzgebiet, Nationalpark, Natura 2000, Biosphärenreservat, Grünes Band und Gewässer lösen naturschutz- und wasserrechtliche Vorkaufsrechte aus (siehe `vorkaufsrechte.md`) und schränken die Bewirtschaftung ein.
 - **Bauplanungsrecht:** Liegt die Fläche in einem Bebauungsplan, Sanierungs- oder Überschwemmungsgebiet, kann das gemeindliche Vorkaufsrecht greifen [baugb-2026, § 24].
 - **Altlasten:** Auskunft aus dem Altlastenkataster der unteren Bodenschutzbehörde (Rechtsgrundlage nicht gelesen).
@@ -50,7 +50,7 @@ Ein Waldkauf muss **notariell beurkundet** werden [bgb-2026, § 311b Abs. 1]; Ei
 | Entscheidung Genehmigungsbehörde GrdstVG | 1 Monat (bis 2 bzw. 3 Monate mit Zwischenbescheid) | [grdstvg-2026, § 6 Abs. 1] |
 | Ausübung Vorkaufsrecht (BGB-Regelfall, ThürWaldG, ThürNatG) | 2 Monate ab Mitteilung | [bgb-2026, § 469 Abs. 2] |
 | Ausübung Vorkaufsrecht Gemeinde nach BauGB | 3 Monate ab Mitteilung | [baugb-2026, § 28 Abs. 2] |
-| Wiederaufforstung kahler Flächen (Thüringen) | 6 Jahre | [thuerwaldg-2020, § 23 Abs. 1] |
+| Wiederaufforstung kahler Flächen (Thüringen) | 6 Jahre | [thuerwaldg-2026-amtlich, § 23 Abs. 1] |
 
 ## Streitpunkte
 

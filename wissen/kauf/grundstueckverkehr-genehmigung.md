@@ -2,9 +2,9 @@
 titel: Genehmigung nach dem Grundstückverkehrsgesetz und Freigrenzen der Länder
 thema: kauf
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland
-quellen: [grdstvg-2026, dnoti-2019-freigrenzen, tlt-2023-drs-7-9113-thuerafsg, rsiedlg-2026, thuerwaldg-2020]
+quellen: [grdstvg-2026, dnoti-2019-freigrenzen, tlt-2023-drs-7-9113-thuerafsg, rsiedlg-2026, thuerwaldg-2026-amtlich, ngrdstlwg-2022]
 ---
 
 # Genehmigung nach dem Grundstückverkehrsgesetz
@@ -21,7 +21,7 @@ Der Verkauf land- und forstwirtschaftlicher Grundstücke braucht eine behördlic
 - Gleichgestellt: Einräumung oder Veräußerung eines Miteigentumsanteils, Verkauf eines Erbanteils an Nichtmiterben, wenn der Nachlass im Wesentlichen ein land- oder forstwirtschaftlicher Betrieb ist, und die Bestellung eines Nießbrauchs (§ 2 Abs. 2).
 - Die Länder können Freigrenzen festlegen (§ 2 Abs. 3 Nr. 2).
 
-**Verfahren** [grdstvg-2026, § 6]: Entscheidung binnen eines Monats; mit Zwischenbescheid zwei Monate, bei Prüfung des siedlungsrechtlichen Vorkaufsrechts drei Monate; danach gilt die Genehmigung als erteilt. Zuständig ist in Thüringen das Landesamt für Landwirtschaft und Ländlichen Raum (TLLLR), das Waldkaufverträge zugleich der Landgesellschaft vorlegt (siehe `vorkaufsrechte.md`) [thuerwaldg-2020, § 17 Abs. 3].
+**Verfahren** [grdstvg-2026, § 6]: Entscheidung binnen eines Monats; mit Zwischenbescheid zwei Monate, bei Prüfung des siedlungsrechtlichen Vorkaufsrechts drei Monate; danach gilt die Genehmigung als erteilt. Zuständig ist in Thüringen das Landesamt für Landwirtschaft und Ländlichen Raum (TLLLR), das Waldkaufverträge zugleich der Landgesellschaft vorlegt (siehe `vorkaufsrechte.md`) [thuerwaldg-2026-amtlich, § 17 Abs. 3].
 
 **Versagungsgründe** [grdstvg-2026, § 9]:
 
@@ -48,7 +48,7 @@ Der Verkauf land- und forstwirtschaftlicher Grundstücke braucht eine behördlic
 | Hamburg | 1 ha | [dnoti-2019-freigrenzen, S. 1] |
 | Hessen | 0,25 ha | [dnoti-2019-freigrenzen, S. 1] |
 | Mecklenburg-Vorpommern | 2 ha | [dnoti-2019-freigrenzen, S. 1] |
-| Niedersachsen | 1 ha | [dnoti-2019-freigrenzen, S. 1] |
+| Niedersachsen | unter 0,5 ha seit 01.09.2022 (Erwerb durch Kommunen oder Naturschutzvereinigungen: 1 ha); DNotI-Stand 2019: 1 ha | [ngrdstlwg-2022, § 1 Abs. 1; dnoti-2019-freigrenzen, S. 1] |
 | Nordrhein-Westfalen | 1 ha | [dnoti-2019-freigrenzen, S. 2] |
 | Rheinland-Pfalz | 0,5 ha | [dnoti-2019-freigrenzen, S. 2] |
 | Saarland | 0,15 ha | [dnoti-2019-freigrenzen, S. 2] |

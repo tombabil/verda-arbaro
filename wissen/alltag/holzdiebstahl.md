@@ -2,9 +2,9 @@
 titel: Holzdiebstahl – Ausmaß, Tatmuster, Gegenmaßnahmen, Strafbarkeit
 thema: alltag
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland; amtliche Zahlen nur für Mecklenburg-Vorpommern (Landeswald) und Bayern (Staatswald)
-quellen: [landtag-mv-2023-drs-8-1766-holzdiebstahl, bayltg-2022-drs-18-24408-holz, dpa-2022-agdw-holzdiebstahl, topagrar-2025-holzdieb-zierenberg, stgb-2026]
+quellen: [landtag-mv-2023-drs-8-1766-holzdiebstahl, bayltg-2022-drs-18-24408-holz, dpa-2022-agdw-holzdiebstahl, topagrar-2025-holzdieb-zierenberg, stgb-2026, thueringenforst-geschaeftsberichte-2015-2024]
 ---
 
 # Holzdiebstahl – Ausmaß, Tatmuster, Gegenmaßnahmen, Strafbarkeit
@@ -22,6 +22,7 @@ Wie viel Holz in Deutschland gestohlen wird, weiß niemand genau: Für den Priva
 - GPS-Tracker: Die Bayerischen Staatsforsten heften sie stichprobenweise und vor allem bei Verdacht an gepolterte Stämme. In zehn Jahren wurde so ein größerer Fall überführt. Der Bestand lag bei 30 Geräten und wurde wegen sinkender Nachfrage der Forstbetriebe auf 8 reduziert [bayltg-2022-drs-18-24408-holz, Antwort 1.2]. Auch der Verband berichtet, dass immer mehr Waldbesitzer GPS-Sender und Transponder einsetzen [dpa-2022-agdw-holzdiebstahl].
 - Farbmarkierung: Polter schwächerer Sortimente (Papier- und Industrieholz) werden an den Außenrändern farbig markiert, um Schwund schnell zu sehen [bayltg-2022-drs-18-24408-holz, Antwort 1.2].
 - Wildkameras: helfen bei der Aufklärung, unterliegen aber engen Datenschutzgrenzen (siehe Eintrag „Wildkameras und Datenschutz“).
+- Thüringen (Ergänzung Runde 2): ThüringenForst setzt bei Verdacht GPS-Sender ein, die in Poltern versteckt werden und bei Erschütterung anspringen („Forsttracker“). Außerdem regeln die Verkaufsbedingungen den Gefahrübergang: Ab der Übergabe trägt der Käufer das Verlustrisiko. Fallzahlen nennen die Berichte nicht [thueringenforst-geschaeftsberichte-2015-2024, Bericht 2015 Abschnitt 5.5.3.3, Bericht 2016 Abschnitt 3.5.3.3].
 
 **Aufklärung.** In Mecklenburg-Vorpommern wurde keiner der angezeigten Fälle aufgeklärt; 40 Fm konnte die Landesforst intern klären [landtag-mv-2023-drs-8-1766-holzdiebstahl, Antworten 1 und 2]. Bayern nennt keine Aufklärungsquote [bayltg-2022-drs-18-24408-holz, Antwort 1.3].
 
@@ -56,6 +57,6 @@ Wie viel Holz in Deutschland gestohlen wird, weiß niemand genau: Für den Priva
 ## Offene Fragen
 
 - Zahlen der Polizei Sachsen-Anhalt (in Suchtreffern genannt: rund 230.000 € 2022, 200.000 € 2023) nicht in einer geöffneten Quelle bestätigt.
-- Zahlen für Thüringen: keine Quelle gefunden.
+- Zahlen für Thüringen: keine Quelle gefunden. Geprüft (Runde 2, 19.12.2026): Geschäftsberichte ThüringenForst 2015–2024 (nur qualitativ, siehe Gegenmaßnahmen), PEFC-Waldbericht Thüringen 2025 (kein Treffer), Suche in der Parlamentsdokumentation des Landtags (keine Kleine Anfrage zu Holzdiebstahl gefunden; nur eine Anfrage zu ungenehmigten Baumfällungen, Drs. 7/6145, die keinen Diebstahl betrifft). Die Polizeiliche Kriminalstatistik Thüringen wurde nicht ausgewertet; nach der Antwort aus Mecklenburg-Vorpommern lässt sich Holzdiebstahl dort ohnehin nicht automatisiert herausfiltern. Beste Ersatzquelle bleibt die Landtagsantwort Mecklenburg-Vorpommern (Landeswald); übertragbar nur als Größenordnung für Staatswald.
 - Eine Veröffentlichung der AGDW von 2022 mit eigenen Zahlen nicht gefunden; Hersteller von Holz-Trackern (z. B. „Mercer“) ohne belastbare Quelle.
 - Ein Bericht über einen Fall mit GPS-Sender im Forstbetrieb Bad Brückenau (BaySF) wurde nur als Suchtreffer gesehen.

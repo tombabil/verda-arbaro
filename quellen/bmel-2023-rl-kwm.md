@@ -20,6 +20,7 @@ Bundesförderprogramm „Klimaangepasstes Waldmanagement“ (KWM): jährliche Fl
 ## Kernaussagen (eigene Worte)
 
 - Kriterien (Nr. 2.2): Vorausverjüngung mit 5 bzw. 7 Jahren Zeitrahmen und Vorrang der Naturverjüngung; Baumartenempfehlungen der Länder; kein Kahlschlag; bei Sanitärhieben mindestens 10 % der Derbholzmasse als Totholz belassen; mindestens fünf Habitatbäume je ha; Rückegassenabstand mindestens 30 m (empfindliche Böden 40 m); keine Düngung und keine Pflanzenschutzmittel; Wasserrückhalt; nach Nr. 2.2.12 zusätzlich 5 % der Fläche natürliche Waldentwicklung (mindestens 0,3 ha, 20 Jahre), Pflicht für Betriebe über 100 ha.
+- Anlage, Begriffsbestimmungen (ergänzt 19.12.2026, Themenblock betriebsformen-versicherung-einnahmen): Zu Nr. 2.2.6 ist ein Kahlschlag eine flächenhafte Nutzung ab einer Hiebsfläche von 0,3 ha. Zu Nr. 2.2.12 dürfen naturschutzfachlich notwendige Pflege- und Erhaltungsmaßnahmen auch kulturbetonte Waldformen wie Nieder-, Mittel- und Hutewälder sowie Waldränder erhalten.
 - Nachweis über das PEFC-Zusatzmodul oder eine Bescheinigung von FSC, Naturland oder vergleichbar; der Antrag umfasst die gesamte Waldfläche des Betriebs (Nr. 4.1.2, 4.2).
 - Ausgeschlossen: Bund, Länder und Einrichtungen mit mindestens 25 % öffentlichem Kapital (Nr. 3.2); Ökopunkteflächen sind nicht förderfähig (Nr. 5.3).
 - Fördersätze (Nr. 5.4): 85 €/ha und Jahr bei Kriterien 2.2.1–2.2.11; mit Kriterium 2.2.12 gestaffelt 100 € (1.–500. ha), 80 € (501.–1.000. ha), 55 € (ab 1.001. ha); in den Jahren 11–20 100 €/ha für die stillgelegte Fläche.
@@ -28,4 +29,4 @@ Bundesförderprogramm „Klimaangepasstes Waldmanagement“ (KWM): jährliche Fl
 
 ## Grenzen
 
-Programmrichtlinie, kein Rechtsanspruch, Bewilligung nach Haushaltslage (2024 keine Neubewilligungen laut pefc-2026-jahresbericht-2025). Eine überarbeitete Richtlinie („KWM Plus“) ist angekündigt, aber hier nicht geprüft. Keine Rechtsberatung.
+Programmrichtlinie, kein Rechtsanspruch, Bewilligung nach Haushaltslage (2024 keine Neubewilligungen laut pefc-2026-jahresbericht-2025). Eine überarbeitete Richtlinie („KWM Plus“) ist angekündigt, aber hier nicht geprüft. (Nachtrag 19.12.2026: Die Richtlinie KWM PLUS vom 23.12.2024 hat einen eigenen Steckbrief, bmuv-2024-rl-kwm-plus.) Keine Rechtsberatung.

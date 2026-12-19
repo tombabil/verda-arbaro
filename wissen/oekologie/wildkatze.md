@@ -1,17 +1,17 @@
 ---
 titel: Wildkatze (Hainich und Thüringen)
 thema: oekologie
-status: belegt
-stand: 2026-12-18
+status: umstritten
+stand: 2026-12-19
 geltung: Thüringen (Hainich); Raumnutzung Mittelhessen
-quellen: [lierz-2022-wildkatze-hoerre, nlp-hainich-2026-wildkatze, moelich-2010-rettungsnetz-wildkatze]
+quellen: [lierz-2022-wildkatze-hoerre, nlp-hainich-2026-wildkatze, moelich-2010-rettungsnetz-wildkatze, gvbl-th-2019-nr9-naturschutzrecht]
 ---
 
 # Wildkatze (Hainich und Thüringen)
 
 ## Kurzfassung
 
-Die Europäische Wildkatze (*Felis silvestris*) lebt in großen, strukturreichen und störungsarmen Laub- und Mischwäldern. Der Hainich ist ein Kerngebiet: Die Nationalparkverwaltung schätzt dort etwa 60 Tiere (Stand 2017), in ganz Thüringen etwa 300. Wildkatzen brauchen Deckung, Lichtungen, Totholz und Baumhöhlen als Verstecke und Wurfplätze und meiden offenes Feld. Weibchen nutzen Streifgebiete von einigen hundert Hektar, Kater deutlich größere. Die Art steht in Anhang IV der FFH-Richtlinie und gilt in Deutschland als gefährdet.
+Die Europäische Wildkatze (*Felis silvestris*) lebt in großen, strukturreichen und störungsarmen Laub- und Mischwäldern. Der Hainich ist ein Kerngebiet. Wie viele Tiere dort leben, ist unsicher: Die Nationalparkverwaltung nennt auf ihrer deutschen Seite etwa 40 Tiere im Nationalpark und rund 600 in Thüringen (ohne Jahr), auf ihrer englischen Seite etwa 60 Tiere (Stand 2017) und rund 300 in Thüringen; eine Methode nennt keine der beiden Seiten. Der Eintrag ist deshalb „umstritten“. Wildkatzen brauchen Deckung, Lichtungen, Totholz und Baumhöhlen als Verstecke und Wurfplätze und meiden offenes Feld. Weibchen nutzen Streifgebiete von einigen hundert Hektar, Kater deutlich größere. Die Art steht in Anhang IV der FFH-Richtlinie und gilt in Deutschland als gefährdet.
 
 ## Ansprüche (messbar und qualitativ)
 
@@ -22,7 +22,8 @@ Die Europäische Wildkatze (*Felis silvestris*) lebt in großen, strukturreichen
 
 ## Zahlen
 
-- Hainich: etwa 60 Wildkatzen, Thüringen: etwa 300 (Stand 2017, ohne Methodenangabe) [nlp-hainich-2026-wildkatze].
+- Nationalpark Hainich: etwa 40 Wildkatzen, Thüringen: rund 600 (deutsche Seite, „aktuell“, ohne Jahr) [nlp-hainich-2026-wildkatze, deutsche Fassung]; dagegen etwa 60 bzw. rund 300 (englische Seite, Stand 2017) [nlp-hainich-2026-wildkatze, englische Fassung]. Beide Fassungen am 19.12.2026 erneut gelesen, keine Methodenangabe.
+- Bezogen auf die gesetzliche Nationalparkfläche von etwa 7.500 ha [gvbl-th-2019-nr9-naturschutzrecht, S. 340] entsprechen 40–60 Tiere rechnerisch etwa 0,5–0,8 Tieren je 100 ha (eigene Rechnung; die Tiere nutzen auch Flächen außerhalb des Nationalparks).
 - Streifgebiete siehe oben.
 
 ## Vorkommen und Vernetzung
@@ -36,7 +37,9 @@ Der Hainich gehört mit dem nordosthessischen Bergland, Solling, Harz und weiter
 
 ## Streitpunkte
 
-Die Angaben zur Reviergröße unterscheiden sich stark: Die Hainich-Website nennt für Katzen 2–11 km² (200–1.100 ha) und für Kater bis 40 km² [nlp-hainich-2026-wildkatze], die hessische Telemetrie für Kater im Mittel rund 19 km² mit Höchstwert 58 km² [lierz-2022-wildkatze-hoerre, S. 30]. Die Werte stammen aus verschiedenen Gebieten und Methoden; die Website nennt keine Methode.
+- **Bestand:** Die deutsche (40 Tiere im Nationalpark, 600 in Thüringen, ohne Jahr) und die englische Fassung (60 Tiere, 300 in Thüringen, Stand 2017) derselben Website widersprechen sich [nlp-hainich-2026-wildkatze]. Ob die deutsche Seite neuer ist, lässt sich der Seite nicht entnehmen; eine veröffentlichte Bestandsschätzung mit Methode (etwa Lockstock-Genetik) für den Hainich wurde nicht gefunden. Siehe `../widersprueche-aufgeloest.md`.
+
+- **Reviergröße:** Die Angaben zur Reviergröße unterscheiden sich stark: Die Hainich-Website nennt für Katzen 2–11 km² (200–1.100 ha) und für Kater bis 40 km² [nlp-hainich-2026-wildkatze], die hessische Telemetrie für Kater im Mittel rund 19 km² mit Höchstwert 58 km² [lierz-2022-wildkatze-hoerre, S. 30]. Die Werte stammen aus verschiedenen Gebieten und Methoden; die Website nennt keine Methode.
 
 ## Bedeutung für Waldbesitzer
 
@@ -46,7 +49,7 @@ Die Angaben zur Reviergröße unterscheiden sich stark: Die Hainich-Website nenn
 ## Bedeutung für die Simulation
 
 - Mindestens mehrere hundert Hektar zusammenhängender, strukturreicher Wald je Weibchen (Mittel rund 720 ha), Kater rund 1.900 ha; Offenland wirkt als Barriere, Straßen als Sterblichkeitsquelle.
-- Dichte im Hainich als Referenz: etwa 60 Tiere im Nationalpark (Fläche des Nationalparks hier nicht belegt).
+- Dichte im Hainich als Referenz: 40–60 Tiere (deutsche Seite: im Nationalpark; englische Seite: „here“, also im Hainich ohne genaue Abgrenzung), bezogen auf den Nationalpark (etwa 7.500 ha), also rund 0,5–0,8 Tiere je 100 ha; Rechenwert 50 Tiere (Mitte der Spanne, Kennzahl `wildkatze-bestand-hainich`), als unsichere Schätzung behandeln.
 
 ## Offene Fragen
 

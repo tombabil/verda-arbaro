@@ -2,7 +2,7 @@
 titel: Satellitendaten für den Wald – Copernicus Sentinel-2, Baumartenkarte Deutschland, Waldzustandsmonitor
 thema: geodaten-standort
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Europa bzw. Deutschland, anwendbar auf Thüringen
 quellen: [esa-2026-sentinel-2-mission, ec-2026-sentinel-rechtshinweis, blickensdoerfer-2024-baumartenkarte, thuenen-2026-atlas-wartung, tum-2026-waldzustandsmonitor, thueringenforst-2026-forstliche-geodaten]
 ---
@@ -39,7 +39,7 @@ Die Satelliten Sentinel-2 des europäischen Copernicus-Programms nehmen jeden Or
 | Wiederkehr (2 Satelliten) | 5 Tage | ebd. |
 | Baumartenkarte Auflösung | 10 m, Stand 2017/2018 | [blickensdoerfer-2024-baumartenkarte, Abschn. 2.2–2.3] |
 | Waldzustandsmonitor Auflösung | 231 m | [tum-2026-waldzustandsmonitor, Startseite] |
-| Waldschadfläche Thüringen 07/2019–03/2025 (Sentinel-Ableitung) | 150.139 ha (eigene Summe) | [thueringenforst-2026-forstliche-geodaten, WALDSCHAEDEN] |
+| Waldschadfläche Thüringen 07/2019–03/2025 (Sentinel-Ableitung) | 150.139 ha (eigene Summe, Polygone überlappungsfrei; alle abgestorbenen oder geräumten Flächen, alle Baumarten, auch Einzelpixel; nicht gleich der amtlichen Kalamitätsfläche von etwa 127.000 ha, siehe `../widersprueche-aufgeloest.md`) | [thueringenforst-2026-forstliche-geodaten, WALDSCHAEDEN] |
 
 ## Streitpunkte
 

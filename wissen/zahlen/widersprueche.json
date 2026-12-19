@@ -1,0 +1,128 @@
+[
+  {
+    "id": "wid-hainich-ffh-holzboden",
+    "groesse": "Holzbodenfläche innerhalb des FFH- und Vogelschutzgebiets Hainich (Forsteinrichtungsdaten)",
+    "wert": 12216.9,
+    "einheit": "ha",
+    "bezugsjahr": 2026,
+    "geltung": "FFH-Gebiet Hainich (deckungsgleich mit Vogelschutzgebiet Hainich)",
+    "quelle": "thueringenforst-2026-forstliche-geodaten",
+    "fundstelle": "WALDFLAECHE.zip (KATEGORIE „Waldfläche“), verschnitten mit Ebene FFH_Gebiet „Hainich“ aus tlubn-2026-schutzgebiete-datensatz; eigene Rechnung 19.12.2026",
+    "status": "belegt",
+    "anmerkung": "Planare Flächen in ETRS89/UTM 32N. Gesamtfläche des FFH-Gebiets 15.023 ha (geo-flaeche-ffh-hainich). Empfohlene Waldfläche des Hainich-Gebiets für die Simulation; die Angaben „etwa 15.000 ha wooded area“ (Universität Göttingen) und „130 km²“ (Nationalpark-Website) haben keine benannte Abgrenzung. Prüfung 19.12.2026: mit 10-m-Punktraster unabhängig nachgerechnet, rund 12.260 ha (Raster zählt Löcher im FFH-Polygon teilweise mit); Größenordnung bestätigt. Im Datensatz überlappen sich Wald- und Nichtwaldpolygone im FFH-Gebiet auf rund 250 ha"
+  },
+  {
+    "id": "wid-hainich-ffh-nichtholzboden",
+    "groesse": "Forstlich erfasste Nichtholzbodenflächen innerhalb des FFH-Gebiets Hainich (Grünland, Ödland, Wildäsungsflächen, Wege u. a.)",
+    "wert": 2162.4,
+    "einheit": "ha",
+    "bezugsjahr": 2026,
+    "geltung": "FFH-Gebiet Hainich",
+    "quelle": "thueringenforst-2026-forstliche-geodaten",
+    "fundstelle": "WALDFLAECHE.zip (KATEGORIE „nicht Wald“), verschnitten mit Ebene FFH_Gebiet „Hainich“ aus tlubn-2026-schutzgebiete-datensatz; eigene Rechnung 19.12.2026",
+    "status": "belegt",
+    "anmerkung": "Zusammen mit dem Holzboden 14.379 ha, also 96 % der FFH-Fläche; der Rest (rund 640 ha) ist in den Forsteinrichtungsdaten nicht erfasst. Ohne die rund 250 ha, auf denen sich Nichtwald- und Waldpolygone im Datensatz überlappen (Prüfung 19.12.2026)"
+  },
+  {
+    "id": "wid-nationalpark-hainich-holzboden",
+    "groesse": "Holzbodenfläche im Nationalpark Hainich (Forsteinrichtungsdaten)",
+    "wert": 5415.8,
+    "einheit": "ha",
+    "bezugsjahr": 2026,
+    "geltung": "Nationalpark Hainich",
+    "quelle": "thueringenforst-2026-forstliche-geodaten",
+    "fundstelle": "WALDFLAECHE.zip (KATEGORIE „Waldfläche“), verschnitten mit Ebene Nationalpark aus tlubn-2026-schutzgebiete-datensatz; eigene Rechnung 19.12.2026",
+    "status": "belegt",
+    "anmerkung": "Dazu 2.080,1 ha forstlich erfasster Nichtholzboden; Nationalparkpolygon 7.511,5 ha (geo-flaeche-nationalpark-hainich). Prüfung 19.12.2026: mit 10-m-Punktraster unabhängig nachgerechnet, rund 5.420 ha Waldfläche; bestätigt. Wald- und Nichtwaldpolygone überlappen sich im Nationalpark auf rund 250 ha; die 2.080,1 ha Nichtholzboden sind ohne diese Überlappung gerechnet"
+  },
+  {
+    "id": "wid-nationalpark-hainich-schutzzone1",
+    "groesse": "Fläche der Schutzzone 1 (Prozessschutz) im Nationalpark Hainich",
+    "wert": 5650,
+    "einheit": "ha",
+    "bezugsjahr": 2009,
+    "geltung": "Nationalpark Hainich",
+    "quelle": "thuernphg-1997-hainich",
+    "fundstelle": "Ergänzung im Steckbrief: § 1 Abs. 1 der Verordnung zur Änderung der Größe und Gliederung der Schutzzonen vom 26.06.2009 (GVBl. S. 631), gelesen in der nicht amtlichen lexaris-Fassung",
+    "status": "belegt",
+    "anmerkung": "Gegenprobe: Das Polygon der Schutzgebietszone im Datensatz tlubn-2026-schutzgebiete-datensatz (Ebene Schutzgebietszone, Hainich) misst 5.636,0 ha (eigene Rechnung 19.12.2026). Die Nationalpark-Website nennt rund 50 km² nutzungsfreien Laubwald (nlp-hainich-2026-website). Prüfung 19.12.2026: Wortlaut von § 1 Abs. 1 der Verordnung (lexaris, nicht amtlich) und Polygonfläche 5.636,0 ha nachgeprüft; amtliches GVBl. 2009 S. 631 nicht eingesehen"
+  },
+  {
+    "id": "wid-kyrill-schadflaeche-th",
+    "groesse": "Vom Sturm Kyrill geschädigte Waldfläche in Thüringen",
+    "wert": 11000,
+    "einheit": "ha",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen",
+    "quelle": "tiebel-2017-strukturelemente-samenausbreitung",
+    "fundstelle": "S. 1 (Manuskriptfassung), nach ThüringenForst-Medieninformation 04/2017",
+    "status": "schaetzung",
+    "anmerkung": "Sekundärangabe. Nicht gleich der Kahlfläche von etwa 6.300 ha (kyrill-kahlflaeche-th): nicht jede geschädigte Fläche wurde kahl"
+  },
+  {
+    "id": "wid-holzeinschlag-th-2007",
+    "groesse": "Holzeinschlag Thüringen, alle Holzarten und Eigentumsarten",
+    "wert": 4931,
+    "einheit": "1.000 m³ ohne Rinde",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen",
+    "quelle": "tls-2008-holzeinschlag-2007",
+    "fundstelle": "S. 4, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Kyrill-Jahr; davon Fichte/Tanne/Douglasie 3.817 Tsd. m³. Schadholz nicht gesondert ausgewiesen"
+  },
+  {
+    "id": "wid-holzeinschlag-th-2004-2006",
+    "groesse": "Holzeinschlag Thüringen vor Kyrill, alle Holzarten und Eigentumsarten (2004, 2005, 2006)",
+    "spanne": [
+      2519,
+      2977
+    ],
+    "einheit": "1.000 m³ ohne Rinde",
+    "bezugsjahr": "2004-2006",
+    "geltung": "Thüringen",
+    "quelle": "tls-2008-holzeinschlag-2007",
+    "fundstelle": "S. 4, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "2004: 2.519, 2005: 2.727, 2006: 2.977 Tsd. m³. Mehreinschlag 2007 gegenüber dem Mittel 2004–2006 rund 2,2 Mio. m³ (eigene Rechnung), Untergrenze für das Kyrill-Sturmholz"
+  },
+  {
+    "id": "wid-waldschaeden-kleinpolygone-th",
+    "groesse": "Anteil der Schadflächen-Summe in Polygonen bis 0,25 ha",
+    "wert": 17055,
+    "einheit": "ha",
+    "bezugsjahr": "2019-2025",
+    "geltung": "Thüringen, Schadflächen-Datensatz 01.07.2019–31.03.2025",
+    "quelle": "thueringenforst-2026-forstliche-geodaten",
+    "fundstelle": "WALDSCHAEDEN.zip, Feld AREA, eigene Rechnung 19.12.2026",
+    "status": "belegt",
+    "anmerkung": "11,4 % der Summe von 150.139 ha; bis 0,1 ha 11.442 ha, bis 1 ha 29.416 ha. Polygone überlappen sich nicht. Prüfung 19.12.2026: aus dem Feld AREA (Quadratmeter) unabhängig nachgerechnet, alle Werte bestätigt"
+  },
+  {
+    "id": "wid-buchenplenterwald-flaeche-nw-th",
+    "groesse": "Fläche der plenterartig (Einzelstammnutzung) bewirtschafteten Buchenwälder in Nordwestthüringen",
+    "spanne": [
+      5000,
+      10000
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 2018,
+    "geltung": "Region Hainich-Dün (Nordwestthüringen)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 668 (etwa 10.000 ha); untere Grenze nach schall-2018-bewirtschaftung-biodiversitaet-buche, Materials and Methods (5000 ha nach Wäldchen et al. 2013)",
+    "status": "umstritten",
+    "anmerkung": "Beide Angaben gerundet und ohne Flächennachweis; die Originalquelle Wäldchen et al. 2013 war nicht frei zugänglich. Für die Simulation keinen Einzelwert festlegen; belegte Untergrenze siehe wid-buchenplenterwald-genossenschaften-th. Beide Quellen meinen die Region Hainich-Dün (Hessenmöller et al., Abstract S. 668)"
+  },
+  {
+    "id": "wid-buchenplenterwald-genossenschaften-th",
+    "groesse": "Waldfläche der vier von Hessenmöller et al. untersuchten Plenterwald-Genossenschaften (Hainich, Niederdorla, Oberdorla, Keula)",
+    "wert": 3170,
+    "einheit": "ha",
+    "bezugsjahr": 2018,
+    "geltung": "Nordwestthüringen",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 671, Abschnitt Study area",
+    "status": "belegt",
+    "anmerkung": "Hainich 1.120 ha, Niederdorla 640 ha, Oberdorla 760 ha, Keula 650 ha (Summe eigene Rechnung)"
+  }
+]
