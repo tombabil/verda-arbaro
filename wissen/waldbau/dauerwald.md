@@ -4,7 +4,7 @@ thema: waldbau
 status: umstritten
 stand: 2026-12-19
 geltung: Deutschland und Schweiz; Leitbild von ThüringenForst für Thüringen
-quellen: [engel-2026-dauerwald-mythos, pignatti-2012-baerenthoren, anw-2024-grundsaetze, hessenforst-2021-waldbaufibel, arenhoevel-2017-fichte-thueringen, fva-2023-ueberfuehrung-buche-bu241, allgaier-2017-naturnaher-waldbau-klimawandel, knoke-2010-dauerwald-oekonomie, kehl-revermann-2024-tab-waldumbau, lenk-kenk-2007-sorten-risiken-plenterwald, hunziker-2015-dauerwald-ueben, zingg-2012-ueberall-plentern, moeller-1922-dauerwaldgedanke, mason-2022-ccf-europa]
+quellen: [engel-2026-dauerwald-mythos, pignatti-2012-baerenthoren, anw-2024-grundsaetze, hessenforst-2021-waldbaufibel, arenhoevel-2017-fichte-thueringen, fva-2023-ueberfuehrung-buche-bu241, allgaier-2017-naturnaher-waldbau-klimawandel, knoke-2010-dauerwald-oekonomie, kehl-revermann-2024-tab-waldumbau, lenk-kenk-2007-sorten-risiken-plenterwald, hunziker-2015-dauerwald-ueben, zingg-2012-ueberall-plentern, moeller-1922-dauerwaldgedanke, mason-2022-ccf-europa, thueringenforst-2015-dienstordnung-waldbau]
 ---
 
 # Dauerwald
@@ -40,7 +40,7 @@ Dauerwald ist ein bewirtschafteter Wald, der nie kahl geschlagen wird: Geerntet 
 - **HessenForst:** dauerhaft bestockter, strukturreicher Wirtschaftswald, in dem nur einzelbaum-, gruppen- oder kleinflächenweise genutzt wird; Licht- und Schattbaumarten sind beteiligt; Sonderform ist der Plenterwald [hessenforst-2021-waldbaufibel, Glossar S. 94–98].
 - **FVA Baden-Württemberg:** Wirtschaftswald ohne festgelegte Produktionszeiträume, Holzproduktion auf Dauer einzelbaum-, gruppen- oder kleinflächenweise, ohne Kahlflächen [fva-2023-ueberfuehrung-buche-bu241, Informationsblatt, Hintergrund].
 - **WSL (Schweiz):** Im Dauerwaldbetrieb wird durch Entnahme einzelner Bäume (Plenterwald) oder kleiner Gruppen (Gruppen- und Gebirgsplenterwald) verjüngt; alle Baumgenerationen stehen auf kleinster Fläche nebeneinander [allgaier-2017-naturnaher-waldbau-klimawandel, S. 2].
-- **ThüringenForst:** Leitbild für den Landeswald ist seit der Dienstordnung Waldbau vom 01.01.2015 der „naturnahe Dauerwald“: standortgerecht, baumartenreich, strukturiert, ungleichaltrig, sich selbst verjüngend und regelmäßig bewirtschaftet; Altersklassenwälder werden kontinuierlich überführt [arenhoevel-2017-fichte-thueringen, S. 85].
+- **ThüringenForst:** Leitbild für den Landeswald ist seit der Dienstordnung Waldbau vom 01.01.2015 der „naturnahe Dauerwald“: standortgerecht, baumartenreich, strukturiert, ungleichaltrig, sich selbst verjüngend und regelmäßig bewirtschaftet; Altersklassenwälder werden kontinuierlich überführt [arenhoevel-2017-fichte-thueringen, S. 85]. Inzwischen an der DO selbst nachgelesen: Dort kommen „stabil und elastisch“ hinzu, und jeder Eingriff soll ein Schritt zum Leitbild sein. Der mehrschichtige Dauerwald (Wuchsklasse 4b, plenterwaldartig) ist der Zielzustand [thueringenforst-2015-dienstordnung-waldbau, S. 6, 9]; Einzelheiten in `../oekonomie/waldbauvorgaben-thueringenforst.md`.
 - **Kleinster gemeinsamer Nenner** nach Engel: Stetigkeit durch Verzicht auf Kahlschläge; bewirtschafteter Wald, weder Natur- noch Plenterwald; Betrachtung von Einzelbaum bis Gruppe; dauerhafte Fähigkeit zur Selbstverjüngung [engel-2026-dauerwald-mythos, Folie 27].
 - In den deutschen PEFC- und FSC-Standards kommt das Wort Dauerwald nach Engel nicht vor; international gibt es für „Continuous Cover Forestry“ über 50 Beinahe-Synonyme [engel-2026-dauerwald-mythos, Folien 12–13].
 
@@ -117,4 +117,4 @@ Dauerwald verlangt regelmäßige, eher kleine Eingriffe und gute Kenntnis des ei
   - Springer: hinter Bezahlschranke.
   Nicht gelesen sind Möllers Aufsatz von 1920 in der Zeitschrift für Forst- und Jagdwesen und die Erwiderung von Weber (1924).
 - Der Anteil dauerwaldartig bewirtschafteter Wälder in Deutschland und Thüringen ist nicht belegt. Für Deutschland gibt es nur eine Expertenschätzung (30 % Einzelstammplenterung) [mason-2022-ccf-europa, Tab. 4 S. 5].
-- Die Dienstordnung Waldbau von ThüringenForst (2015) war nicht zugänglich; Aussagen stammen aus Arenhövel u. a.
+- ~~Die Dienstordnung Waldbau von ThüringenForst (2015) war nicht zugänglich; Aussagen stammen aus Arenhövel u. a.~~ Erledigt 19.12.2026: Die DO ist über das Internet Archive zugänglich und ausgewertet [thueringenforst-2015-dienstordnung-waldbau]; siehe `../oekonomie/waldbauvorgaben-thueringenforst.md`.

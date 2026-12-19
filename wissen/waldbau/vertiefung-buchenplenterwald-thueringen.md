@@ -4,7 +4,7 @@ thema: waldbau
 status: umstritten
 stand: 2026-12-19
 geltung: Thüringen (Hainich, Dün, Nordwestthüringen)
-quellen: [hessenmoeller-2018-buchenplenterwald-thueringen, schall-2018-bewirtschaftung-biodiversitaet-buche, droessler-2015-buchen-edellaubholz-hainich, droessler-2025-bergahorn-thueringen]
+quellen: [hessenmoeller-2018-buchenplenterwald-thueringen, schall-2018-bewirtschaftung-biodiversitaet-buche, droessler-2015-buchen-edellaubholz-hainich, droessler-2025-bergahorn-thueringen, fritzlar-biehl-2006-buchenplenterwald-hainich, thueringenforst-2015-dienstordnung-waldbau]
 ---
 
 # Buchenplenterwälder in Thüringen (Hainich-Dün)
@@ -41,7 +41,7 @@ Im Nordwesten Thüringens, vor allem im Hainich und im Dün, liegen Buchenplente
 ### Struktur
 
 - 13 Plenter-Versuchsflächen à 1 ha (Keula, Hainich; Aufnahme 2009): 188–413 Stämme/ha, Grundfläche 20,8–39,0 m²/ha, Oberhöhe meist 32–34 m [hessenmoeller-2018-buchenplenterwald-thueringen, Supplement 3].
-- Typische Verteilung im Hainich (nach Fritzlar und Biehl 2006): Bäume über 50 cm BHD = 5–10 % der Stämme, aber 45–50 % des Vorrats; 25–50 cm = 20–30 % der Stämme, 40–45 % des Vorrats; 7–25 cm = 60–70 % der Stämme, 10–15 % des Vorrats [schall-2018-bewirtschaftung-biodiversitaet-buche, Materials and Methods].
+- Typische Verteilung im Hainich (nach Fritzlar und Biehl 2006): Bäume über 50 cm BHD = 5–10 % der Stämme, aber 45–50 % des Vorrats; 25–50 cm = 20–30 % der Stämme, 40–45 % des Vorrats; 7–25 cm = 60–70 % der Stämme, 10–15 % des Vorrats [schall-2018-bewirtschaftung-biodiversitaet-buche, Materials and Methods]. Inzwischen an der Broschüre selbst nachgelesen: Die Anteile sind dort als Zielverteilung der Thüringer Behandlungsrichtlinie für Buchen- und Buchenmischbestände (TMLNU, 30.05.2000) angegeben [fritzlar-biehl-2006-buchenplenterwald-hainich, S. 24, Tab. 1]. Dieselbe Broschüre gibt die Zielvorräte der Richtlinie nach Oberhöhe an: bis 26 m 180–240 Vfm/ha, 26–32 m 240–300 Vfm/ha, 32–38 m 300–360 Vfm/ha; bei mehr Edellaubholz sind sie niedriger anzusetzen. Den Zieldurchmesser nennt sie mit „derzeit“ 60 cm [ebd., S. 24, Tab. 2; S. 27]. Die Richtlinie selbst wurde nicht gelesen.
 - Bäume über 65 cm BHD: im Mittel 17,9 je ha im Plenterwald gegenüber 4,5 je ha im Altersklassenwald der Region; Totholz 17,7 gegenüber 27,8 m³/ha [schall-2018-bewirtschaftung-biodiversitaet-buche, Materials and Methods].
 - Zielwerte nach Tab. 1: 409 Stämme/ha (Zieldurchmesser 65 cm) bzw. 384 (70 cm), Grundfläche etwa 24 m²/ha; Details im Eintrag `vertiefung-gleichgewicht-plenterwald` [hessenmoeller-2018-buchenplenterwald-thueringen, S. 673].
 
@@ -88,6 +88,6 @@ Im Nordwesten Thüringens, vor allem im Hainich und im Dün, liegen Buchenplente
 ## Offene Fragen
 
 - Hümpfershausen (Rhön): Kein frei zugänglicher Beleg für einen Buchenplenterwald dort gefunden. Ob der Ort zu den Thüringer Plenterwäldern zählt, bleibt offen.
-- Gerold und Biehl (1992, AFZ), Hessenmöller et al. (2012, AFZ-DerWald 12/2012), Fritzlar und Biehl (2006) und Wäldchen et al. (2013) sind grundlegend, aber nicht frei zugänglich bzw. nicht gefunden.
+- Gerold und Biehl (1992, AFZ), Hessenmöller et al. (2012, AFZ-DerWald 12/2012), Fritzlar und Biehl (2006) und Wäldchen et al. (2013) sind grundlegend, aber nicht frei zugänglich bzw. nicht gefunden. Berichtigt 19.12.2026: Fritzlar und Biehl (2006) ist frei abrufbar und ausgewertet [fritzlar-biehl-2006-buchenplenterwald-hainich]. Die Buchen-Richtlinie vom 30.05.2000 und der GE 3/2004 wurden nicht gefunden. Im Staatswald ist der mehrschichtige Bestand (Wuchsklasse 4b, „plenterwaldartig“) seit 2015 das Leitbild; dort zählen Plentergleichgewicht und Zielstärkennutzung in allen Durchmesserklassen [thueringenforst-2015-dienstordnung-waldbau, S. 9, 20–21].
 - Rechtsgrundlage der Bindung an Plenterwirtschaft (Natura-2000-Managementplan, Satzungen der Waldgenossenschaften, Thüringer Waldgesetz) nicht geprüft.
 - Aktuelle Inventurergebnisse nach 2014 und Folgen der Dürrejahre ab 2018 für die Hainich-Plenterwälder nicht gefunden.

@@ -4,7 +4,7 @@ thema: waldbau
 status: umstritten
 stand: 2026-12-18
 geltung: Deutschland und Schweiz; Fichte, Buche, Tanne-Fichte-Buche
-quellen: [hessenforst-2021-waldbaufibel, fva-2023-ueberfuehrung-buche-bu241, zingg-2012-ueberall-plentern, hunziker-2015-dauerwald-ueben, sommerfeld-hein-2017-dannecker-plenterbetrieb, knoke-2010-dauerwald-oekonomie, lenk-kenk-2007-sorten-risiken-plenterwald, lenk-kenk-2007-wachstum-plenterwald, kehl-revermann-2024-tab-waldumbau, arenhoevel-2017-fichte-thueringen, hessenmoeller-2018-buchenplenterwald-thueringen, pignatti-2012-baerenthoren]
+quellen: [hessenforst-2021-waldbaufibel, fva-2023-ueberfuehrung-buche-bu241, zingg-2012-ueberall-plentern, hunziker-2015-dauerwald-ueben, sommerfeld-hein-2017-dannecker-plenterbetrieb, knoke-2010-dauerwald-oekonomie, lenk-kenk-2007-sorten-risiken-plenterwald, lenk-kenk-2007-wachstum-plenterwald, kehl-revermann-2024-tab-waldumbau, arenhoevel-2017-fichte-thueringen, hessenmoeller-2018-buchenplenterwald-thueringen, pignatti-2012-baerenthoren, thueringenforst-2015-dienstordnung-waldbau, forstbw-2014-richtlinie-waldentwicklungstypen]
 ---
 
 # Überführung von Altersklassenwald in Dauerwald
@@ -82,6 +82,6 @@ Eine Überführung ist ein Vorhaben über Jahrzehnte und gelingt nur mit regelm�
 
 ## Offene Fragen
 
-- Die Richtlinie landesweiter Waldentwicklungstypen Baden-Württemberg 2014 (WET Buche-Dauerwald) konnte nicht geladen werden.
-- Konkrete Überführungsrichtlinien von ThüringenForst (Dienstordnung Waldbau 2015) waren nicht zugänglich.
+- ~~Die Richtlinie landesweiter Waldentwicklungstypen Baden-Württemberg 2014 (WET Buche-Dauerwald) konnte nicht geladen werden.~~ Erledigt 19.12.2026: Die Richtlinie ist gelesen. Für den Buchen-Laubbaum-Dauerwald nennt sie einen Gleichgewichtsvorrat von 250–400 Vfm/ha und zwei Eingriffe je Jahrzehnt; die Stärkeklassenanteile lehnt sie an die Thüringer Behandlungsrichtlinie 2004 an [forstbw-2014-richtlinie-waldentwicklungstypen, S. 21].
+- ~~Konkrete Überführungsrichtlinien von ThüringenForst (Dienstordnung Waldbau 2015) waren nicht zugänglich.~~ Berichtigt 19.12.2026: Die DO ist gelesen. Sie regelt die Überführung über Handlungsanleitungen je Wuchsklasse: Positivauslese und Hochdurchforstung, Zwischen- und Unterstand erhalten, zielstarke Bäume einzelstammweise ernten, kein vollflächiger Voranbau und keine Schirmräumung. Das Bestandesalter soll keine Rolle spielen [thueringenforst-2015-dienstordnung-waldbau, S. 7, 14–21]. Überführungszeiträume und Mindestvorräte gehören in die unveröffentlichten Waldbaukonzepte der Forstämter [ebd., S. 22]. Siehe `../oekonomie/waldbauvorgaben-thueringenforst.md`.
 - Kosten einer Überführung (Mehraufwand Auszeichnen, Holzernte) sind in den gelesenen Quellen nicht beziffert.

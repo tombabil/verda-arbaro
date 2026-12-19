@@ -4,7 +4,7 @@ thema: waldbau
 status: umstritten
 stand: 2026-12-18
 geltung: Deutschland (Hessen, Rheinland-Pfalz, Thüringen); Buche, z. T. alle Hauptbaumarten
-quellen: [hessenforst-2021-waldbaufibel, landesforsten-rlp-2009-qd-strategie, weller-2016-buchen-durchforstungskonzepte, arenhoevel-2017-fichte-thueringen, hessenmoeller-2018-buchenplenterwald-thueringen]
+quellen: [hessenforst-2021-waldbaufibel, landesforsten-rlp-2009-qd-strategie, weller-2016-buchen-durchforstungskonzepte, arenhoevel-2017-fichte-thueringen, hessenmoeller-2018-buchenplenterwald-thueringen, thueringenforst-2015-dienstordnung-waldbau, mund-2015-klimaschutz-wald-holz-thueringen]
 ---
 
 # Z-Baum-Verfahren und QD-Strategie
@@ -101,4 +101,4 @@ Die Z-Baum-Auswahl ist das wichtigste Werkzeug, um aus einem Jungbestand Werthol
 ## Offene Fragen
 
 - Primärliteratur zur QD-Strategie (Wilhelm und Rieger, „Naturnahe Waldwirtschaft – mit der QD-Strategie“) und Kosten der Verfahren fehlen.
-- Thüringer Z-Baum-Vorgaben (Dienstordnung Waldbau) wurden nicht gefunden.
+- ~~Thüringer Z-Baum-Vorgaben (Dienstordnung Waldbau) wurden nicht gefunden.~~ Erledigt 19.12.2026: Die DO Waldbau 2015 begrenzt die Z-Bäume im Staatswald auf 60–100 je ha im Nadelholz und 40–80 je ha im Laubholz. Die Auswahl beginnt im Laubholz bei 6–10 m astfreiem Schaft, im Nadelholz an der Derbholzgrenze. Das Kronenprozent soll bei Fichte, Tanne und Douglasie mindestens 50 %, bei Kiefer und Lärche mindestens 35 % betragen [thueringenforst-2015-dienstordnung-waldbau, S. 8]. Der ältere Erlass GE 3/2004 lag nach einer Wiedergabe durch Dritte im Mittel höher (Nadelholz 150, Douglasie 125, Buche und Eiche 100 je ha; Erlass selbst nicht gelesen) [mund-2015-klimaschutz-wald-holz-thueringen, S. 48, Tab. 8]. Einzelheiten und Widersprüche stehen in `../oekonomie/waldbauvorgaben-thueringenforst.md`. Das Thüringer Kronenprozent für Fichte (50 %) liegt über dem hessischen Wert (40 %).

@@ -4,7 +4,7 @@ thema: waldbau
 status: belegt
 stand: 2026-12-19
 geltung: Thüringen; Staatswald verbindlich, übriger Wald Empfehlung; Bezugsperiode des Klimas 2041–2070
-quellen: [thueringenforst-2015-baumartenempfehlung-tabellenwerk, thueringenforst-2015-baumartenempfehlung-erlaeuterung, thueringenforst-2026-forstliche-geodaten, baumbach-2024-synopse-baumarteneignung, arenhoevel-2017-fichte-thueringen]
+quellen: [thueringenforst-2015-baumartenempfehlung-tabellenwerk, thueringenforst-2015-baumartenempfehlung-erlaeuterung, thueringenforst-2026-forstliche-geodaten, baumbach-2024-synopse-baumarteneignung, arenhoevel-2017-fichte-thueringen, tmuenf-2025-frl-forst, thueringenforst-2015-dienstordnung-waldbau]
 ---
 
 # Baumarten- und Bestandeszieltypenwahl nach dem Thüringer Tabellenwerk
@@ -240,7 +240,7 @@ Die Gegenprobe zeigt die Lesesicherheit nur indirekt: Die Zeilen wurden maschine
 
 - Mit Wuchseinheit, Klimabereich (beim Forstamt erfragen oder grob aus Anhang A ablesen) und Standortseinheit (Open-Data-Standortskarte, Feld STD_EINH) findet man die Zeile. Die Zieltypen gelten für das Klima 2041–2070, also für heute begründete Bestände.
 - Nahe einer Bereichsgrenze auch den Nachbarbereich lesen [thueringenforst-2015-baumartenempfehlung-tabellenwerk, S. 10].
-- Für Privatwald ist das Werk eine Empfehlung. Ob Förderrichtlinien darauf verweisen, ist hier nicht geprüft (siehe `../oekonomie/waldbauvorgaben-thueringenforst.md`).
+- Für Privatwald ist das Werk eine Empfehlung. Ob Förderrichtlinien darauf verweisen, ist hier nicht geprüft (siehe `../oekonomie/waldbauvorgaben-thueringenforst.md`). Nachtrag 19.12.2026: Bei geförderten Pflanzungen und Naturverjüngungen ist Anlage 6 nach der Förderrichtlinie 2025 grundsätzlich anzuwenden. Bei der Kulturabnahme muss die Baumartenmischung dem geförderten Bestandeszieltyp entsprechen [tmuenf-2025-frl-forst, Nr. IV.7, PDF-S. 22–23].
 
 ## Bedeutung für die Simulation
 
@@ -248,7 +248,7 @@ Die Gegenprobe zeigt die Lesesicherheit nur indirekt: Die Zeilen wurden maschine
 - **Entscheidungslogik:** Arten-Rollen nach der Regeltabelle oben, Sonderstandorte vorab. Zieltypen nach der Regel „Hauptbaumart × (Haupt- oder Mischbaumart)“ aus dem BZT-Katalog. Anteile im Baumholzstadium: B 50–80 %, C 20–50 %, D bis 20 %.
 - **Fehlende Kombinationen:** Fehlt ein Paar aus Klimabereich und Standortseinheit im Tabellenwerk, sieht das Werk die systematisch ähnliche Standortseinheit vor [ebd., S. 10]. Die Regeltabelle liefert dafür einen Ersatz.
 - **Klimawandel als Zustandswechsel:** Für die Gegenwart kann die Simulation die Karte 1971–2000 nutzen, für die Zieltypen die Karte 2041–2070. Arten, die beim Übergang von B auf D oder „–“ fallen, sind Umbaukandidaten. Das gilt vor allem für die Fichte außerhalb von 25, 34 und 35.
-- **Was das Werk nicht liefert:** Wuchsleistung, Zielstärken, Pflanzzahlen und Ausfallrisiken; es nennt nur zulässige Mischungen.
+- **Was das Werk nicht liefert:** Wuchsleistung, Zielstärken, Pflanzzahlen und Ausfallrisiken; es nennt nur zulässige Mischungen. Nachtrag: Die Pflanzenzahlen stehen in Anlage 8 der DO Waldbau [thueringenforst-2015-dienstordnung-waldbau, Anlage 8] und in Anlage 3 der Förderrichtlinie (Tabelle in `../verfahren/pflanzung-und-saat.md`). Zielstärken nennt auch die DO nicht.
 
 ## Offene Fragen
 

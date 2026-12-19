@@ -92,6 +92,10 @@ Seitenangaben unten sind die **gedruckten Seitenzahlen**; im PDF liegen sie zwei
 
 Kalkung 4.500 ha pro Jahr; Fäll- und Rückeschäden unter 5 %; Naturverjüngungsanteil 85 %; neue Schälschäden Fichte und Buche unter 1 %; Verbiss der Mischbaumarten unter 25 %; Totholz im Staatswald mindestens 22 m³/ha; weitere 7.000 ha Nutzungsverzicht in zehn Jahren; 90 % zertifizierte Unternehmer bis 2020; Arbeitsunfälle um 10 % senken.
 
+### Nachtrag Waldbauvorgaben (19.12.2026)
+
+Als geltende Vorgaben werden der Grundsatzerlass „GE 3/2004 Waldbaugrundsätze – einschließlich der Behandlungsrichtlinien der Hauptbaumarten“ (S. 58, 67, 85, 94, 101, 107) und „GE 1/2004 Waldverjüngung und Ergänzungen“ (S. 58, 107) aufgeführt. Die zum 1.1.2015 in Kraft getretene DO Waldbau nennt der Bericht (Stand 05.02.2015) nicht; erwähnt werden nur die Dienstordnungen Waldbrandschutz und Jagd.
+
 ## Grenzen
 
 - Die Flächenangaben mischen Waldstatistik (544.835 ha) und BWI 3; der Bericht 2025 nutzt die BWI 4 (555.819 ha). Unterschiede zwischen den Berichten sind daher teils Methode, nicht Veränderung im Wald.

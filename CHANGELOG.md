@@ -11,6 +11,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 - Vier weitere Werke im Original ausgewertet: Rote Listen Thüringens 2021 mit Fledermausbericht (Kategorie für 290 Waldarten, 47 Waldgesellschaften, 28 Biotoptypen), Bushart & Suck 2008 (potenzielle natürliche Vegetation Thüringens, neuer Übersichtseintrag), Gutachten des Wissenschaftlichen Beirats für Waldpolitik 2021 (Klimaanpassung), Kamp 2022 (Nieder- und Mittelwald). Stand: 190 Einträge, 495 Quellen.
 - Thüringer Landesdaten ergänzt: Naturräume (Hiekel u. a. 2004, alle 45 Einheiten mit Fläche, Waldanteil und Klimawerten), Kaufpreise und Umsätze für Waldflächen 2012–2025 je Kreis (Gutachterausschüsse), forstliche Bodenrichtwerte bis Stichtag 01.01.2026 (BORIS-TH, eigene Auswertung des amtlichen Dienstes).
 - Thüringer Baumartenwahl vertieft (Schlüssel, Bestandeszieltypen und verdichtete Regeln nach dem Tabellenwerk 2015, neuer Eintrag); PEFC-Waldbericht Thüringen 2015 als Vergleichsstand; neue Einträge zu Herkunftswahl, FFH-Bewertung der Waldlebensräume und Bodendenkmalen im Wald; Verkaufsbedingungen für Holz und Unternehmer-AGB von ThüringenForst ausgewertet. Stand: 195 Einträge, 506 Quellen.
+- Dienstordnung Waldbau von ThüringenForst (2015, mit Anlagen 7–9) ausgewertet: Leitbild, Verbote, Z-Baum-Zahlen, Wuchsklassen, Maßnahmen je Phase, Pflanzverbände; der ältere Grundsatzerlass von 2004 ist nur mittelbar belegt und so gekennzeichnet. Frühere Angabe „nicht zugänglich“ berichtigt. Stand: 195 Einträge, 512 Quellen.
 
 ## [0.1.0] – 2026-12-18
 

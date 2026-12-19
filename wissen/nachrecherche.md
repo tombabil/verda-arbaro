@@ -13,7 +13,7 @@ Abkürzungen: „Eintrag“ meint eine Datei unter `wissen/`, „Steckbrief“ e
 - ~~Möller (1922): Der Dauerwaldgedanke~~ – Steckbrief `moeller-1922-dauerwaldgedanke` (gelesen im Springer-Neudruck 1935).
 - ~~Zahl der FBG in Thüringen~~ – Zeitreihe 2018–2024 in `alltag/betreuung-thueringenforst-fbg.md`.
 - ~~Eigenjagd-Mindestgrößen Berlin, Brandenburg, Hamburg, Hessen, Bayern, Baden-Württemberg, Niedersachsen, NRW, Rheinland-Pfalz, Sachsen, Sachsen-Anhalt, Schleswig-Holstein~~ – in `wild-jagd/eigenjagdbezirk-mindestgroessen.md` bestätigt (Brandenburg amtlich bei BRAVORS; Niedersachsen in den Länderblöcken; Vorbehalte zu Portalausfällen siehe 1.1).
-- ~~Thüringer Waldbauvorgaben ganz unbekannt~~ – teilweise: Anlage 6 der DO Waldbau ausgewertet (`oekonomie/waldbauvorgaben-thueringenforst.md`); Rest siehe 4.1.
+- ~~Thüringer Waldbauvorgaben ganz unbekannt~~ – teilweise: Anlage 6 der DO Waldbau ausgewertet (`oekonomie/waldbauvorgaben-thueringenforst.md`); Rest siehe 4.1. Nachtrag 19.12.2026: Hauptteil und Anlagen 7–9 der DO über das Internet Archive gefunden und ausgewertet (Steckbrief `thueringenforst-2015-dienstordnung-waldbau`, Kennzahlen `zahlen/waldbauvorgaben-thueringen.json`).
 - ~~Thüringer Holzerlöse und Kostensätze ganz unbekannt~~ – teilweise: Staatswald-Mittelwerte 2014–2024 (`oekonomie/holzpreise-thueringen.md`, `oekonomie/kostensaetze-thueringen.md`); Rest siehe 4.7.
 - ~~Ordner `wissen/arten/` leer~~ – enthält jetzt drei Einträge (Verlagerung der Artenporträts siehe 1.4).
 - ~~Freigrenze Niedersachsen im Kauf-Eintrag (1 ha nach DNotI 2019)~~ – bei der Vollständigkeitsprüfung am 19.12.2026 korrigiert: `kauf/grundstueckverkehr-genehmigung.md` nennt jetzt unter 0,5 ha seit 01.09.2022 [ngrdstlwg-2022, § 1 Abs. 1]; Kennzahl `kauf-freigrenze-grdstvg-ni` trägt `verweis` auf `rlnord-ni-freigrenze-grdstvg`.
@@ -65,7 +65,7 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - **WBW-Gutachten 2019** zur Risikovorsorge (NW-FVA-Link 404). ~~**WBW-Gutachten 2021**~~: Steckbrief `wbw-2021-anpassung-klimawandel`; eingearbeitet in `klima-schaeden/baumarteneignung-klimawandel.md`, `klima-schaeden/nichtheimische-baumarten.md`, `klima-schaeden/schadholz-kalamitaet-2018-2025.md`, `waldbau/verjuengung-naturverjuengung-saat-pflanzung-voranbau.md`, `wild-jagd/wildeinfluss-verjuengung.md`, `rewilding/wildnisziele-nbs.md`, `oekonomie/foerderung-thueringen-und-bund.md`, `oekonomie/co2-klimaschutzprojekte.md`, `alltag/versicherungen.md` (Zahlen in `zahlen/klima-schaeden.json`, `schadfaktoren-klimaprojektionen.json`, `waldbau.json`, `oekonomie.json`, `rewilding.json`).
 - **DWD-Copyright-Seite** (404): Lizenz der Klimaatlas- und ESGF-Projektionsdaten (Steckbriefe stehen auf „unbekannt“).
 - **Spitzen-van der Sluijs 2016 (EID/CDC):** Artikelseite nur mit JavaScript, Copyright-Seite 404. Lizenz „gemeinfrei“ an der Quelle bestätigen oder auf „unbekannt“ setzen.
-- **forst-erklaert.de**, ULD-Hinweise Schleswig-Holstein zu Wildkameras, FVA-Richtlinie Waldentwicklungstypen BW 2014 (404, neue Adresse suchen).
+- **forst-erklaert.de**, ULD-Hinweise Schleswig-Holstein zu Wildkameras, ~~FVA-Richtlinie Waldentwicklungstypen BW 2014 (404, neue Adresse suchen)~~ – erledigt 19.12.2026: Steckbrief `forstbw-2014-richtlinie-waldentwicklungstypen`.
 - **Bremer Förderrichtlinie Forst (GAK)** im Transparenzportal gefunden, nicht gelesen.
 
 ### 1.3 Literaturwünsche (nicht frei zugänglich, kein Steckbrief)
@@ -80,7 +80,8 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - Weber (1924): Der Dauerwaldgedanke Möllers – eine Erwiderung (DOI 10.1007/BF02391471); dazu Möllers Aufsatz 1920 (Z. f. Forst- und Jagdwesen) und die 2. Auflage „Dauerwaldwirtschaft“. Grund: zeitgenössische Kritik (Busse, Schade, Trebeljahr, Hiß) bisher nur aus Möllers eigener Darstellung.
 - Wäldchen et al. (2013). Grund: Primärquelle für 5.000 ha Buchenplenterwald im Hainich-Dün (Gegenwert 10.000 ha, siehe 2.2).
 - Wirth (2007): Diplomarbeit Schadprozente beim Vorliefern (Seilschlepper 11,5 %, Pferd 5,6 %). Grund: nur Sekundärzitat bei Runkel 2022.
-- Dienstordnung Waldbau 2.8 ThüringenForst (2015), vollständiger Text, und GE 3/2004 „Waldbaugrundsätze“. Grund: Zielstärken, Z-Baum-Zahlen, Pflanzverbände (Anlage 8), Überführungsvorgaben.
+- ~~Dienstordnung Waldbau 2.8 ThüringenForst (2015), vollständiger Text~~, und GE 3/2004 „Waldbaugrundsätze“. Grund: Zielstärken, Z-Baum-Zahlen, Pflanzverbände (Anlage 8), Überführungsvorgaben. – DO erledigt 19.12.2026 (Steckbrief `thueringenforst-2015-dienstordnung-waldbau`); GE 3/2004 weiter offen, siehe 4.1.
+- Fritzlar und Biehl (2006), Buchenplenterwald Hainich – ~~nicht gefunden~~ erledigt 19.12.2026 (Steckbrief `fritzlar-biehl-2006-buchenplenterwald-hainich`).
 - ~~FFK Gotha (2015a/b): Thüringer Tabellenwerk Baumarteneignung und Erläuterungsheft~~ – ausgewertet 2026-12-19: Steckbriefe `thueringenforst-2015-baumartenempfehlung-tabellenwerk` und `-erlaeuterung`, Eintrag `waldbau/baumartenwahl-tabellenwerk-thueringen.md` mit Schlüssel, Klimabereichs-Schwellen, BZT-Katalog und verdichteten Regeln; Kennzahlen in `zahlen/baumartenwahl-thueringen.json`. Noch offen: ThüringenForst-Standortskartieranleitung bzw. Legendenhefte. Grund: amtliche Legende der Kürzel; die Bedeutungen sind bisher aus den Klartexten des Tabellenwerks erschlossen.
 - Wilhelm, G. J.; Rieger, H.: Primärliteratur QD-Strategie.
 - Duda 2006, Berner 2016, Knoke 2009, Welle et al. 2022: Wirtschaftlichkeit Dauerwald, bisher nur aus dem TAB-Bericht.
@@ -107,7 +108,7 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - Copernicus/CDSE-Nutzungsbedingungen: Verweis auf Verordnung (EU) 2021/696 prüfen.
 - Steckbriefe mit Abschnitts- statt Seitenangaben nachtragen: WZE 2024, Waldschutz-Info 5/2025, Pheromonfallen 8/2024, BOKU-Webauftritt, BMU-Tabelle 2019.
 - Erscheinungsjahr nur aus PDF-Metadaten: Ammer & El Kateb (LWF Wissen 58), FVA-Merkblatt 20 (2003), zwei Sachsenforst-Beiträge. Impressum prüfen.
-- **Querverweise nachziehen:** `waldbau/dauerwald.md` (Offene Fragen) sagt noch, die DO Waldbau sei nicht zugänglich; auf `oekonomie/waldbauvorgaben-thueringenforst.md` verweisen. `oekonomie/holzvermarktung-zertifizierung-windenergie.md` und `oekonomie/windenergie-im-wald.md` überschneiden sich; den Windteil im ersten Eintrag auf einen Verweis kürzen.
+- **Querverweise nachziehen:** ~~`waldbau/dauerwald.md` (Offene Fragen) sagt noch, die DO Waldbau sei nicht zugänglich; auf `oekonomie/waldbauvorgaben-thueringenforst.md` verweisen.~~ (erledigt 19.12.2026) `oekonomie/holzvermarktung-zertifizierung-windenergie.md` und `oekonomie/windenergie-im-wald.md` überschneiden sich; den Windteil im ersten Eintrag auf einen Verweis kürzen.
 
 ## 2. Widersprüche zwischen Einträgen und Quellen
 
@@ -152,6 +153,7 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - **Hessen § 8 Abs. 5 und 6 HWaldG:** Verweis auf „Abs. 3 Satz 1 Nr. 1“, gemeint offenbar Abs. 4.
 - **NRW § 10 Abs. 2 LFoG** (Verbot mit Ausnahme) gegenüber § 70 Abs. 1 Nr. 4a (Kahlhieb „ohne Genehmigung“); nicht ausgelegt, im Eintrag als Streitpunkt.
 - **M-V Gesetzblatt Nr. 20/2026:** Art. 8 nennt „Gesetz vom 22. März 2026“, das Landeswasserrechtsgesetz trägt das Datum 24. März 2026 (Formfehler, inhaltlich folgenlos).
+- **Waldbauvorgaben Thüringen** (`oekonomie/waldbauvorgaben-thueringenforst.md`, Streitpunkte): (a) DO 2015 nennt sich Fortentwicklung des GE 3/2004 (S. 5), die PEFC-Berichte 2015 und 2025 führen den GE 3/2004 weiter als Vorgabe und nennen die DO nicht; (b) Z-Bäume GE 3/2004 nach Mund u. a. (Mittelwerte Nadelholz 150, Buche 100/ha) gegenüber FE-Grundsätzen 2012 (Fichte 100, Buche 80) und DO (Nadelholz 60–100, Laubholz 40–80); (c) Eingriffsstärke FE 2012 80–100 Vfm/ha gegenüber Arenhövel 50–60 fm/ha, höchstens 90; (d) Buchen-Gleichgewichtsvorrat Richtlinie 2000 180–360, ForstBW 250–400, Hessenmöller 296–377 m³/ha; (e) Pflanzverbände DO-Anlage 8 gegenüber Förderrichtlinien 2021 und 2025; (f) Wiederbewaldung DO 3 Jahre (Staatswald) gegenüber ThürWaldG 6 Jahre (kein echter Widerspruch, verschiedene Geltung). Nicht aufgelöst.
 - **Thüringer Fehlverweise ohne Auslegung:** § 19 Nr. 3, § 24 Abs. 3, § 66 Abs. 1 Nr. 3/4 ThürWaldG; § 2 Abs. 1 der 7. DVO verweist auf § 11 Abs. 5 Satz 4 statt Satz 5 ThürWaldG.
 
 ## 3. Fehlende Themen (Abgleich mit den Sollthemen)
@@ -171,7 +173,16 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 
 ### 4.1 Waldbau (Betriebsformen, Dauerwald)
 
-- DO Waldbau 2.8: Zielstärken, Z-Baum-Zahlen, Pflanzverbände (Anlage 8), Überführungsvorgaben; Inhalt und Geltung der GE 3/2004; Änderungen seit 2015 (siehe 1.3). Bei ThüringenForst oder im Landtag anfragen.
+- DO Waldbau 2.8: ~~Zielstärken, Z-Baum-Zahlen, Pflanzverbände (Anlage 8), Überführungsvorgaben~~; Inhalt und Geltung der GE 3/2004; Änderungen seit 2015 (siehe 1.3). Bei ThüringenForst oder im Landtag anfragen. – DO ausgewertet 19.12.2026: Z-Baum-Zahlen, Pflanzverbände und Handlungsanleitungen belegt; Zielstärken und Überführungszeiträume stehen bewusst nicht in der DO (Waldbaukonzepte der Forstämter). Neue offene Punkte:
+  - **GE 3/2004** „Waldbaugrundsätze einschließlich der Behandlungsrichtlinien der Hauptbaumarten“: nirgends öffentlich gefunden, Werte nur mittelbar (Mund u. a. 2015; ForstBW 2014). Antrag nach dem Thüringer Transparenzgesetz beim zuständigen Ministerium bzw. bei ThüringenForst stellen; dabei klären, ob der Erlass neben der DO noch gilt.
+  - **Behandlungsrichtlinie für Buchen- und Buchenmischbestände** (TMLNU, 30.05.2000): nur Wiedergabe bei Fritzlar und Biehl 2006.
+  - **GE 1/2004 „Waldverjüngung und Ergänzungen“**: im PEFC-Bericht 2015 genannt, nicht gefunden.
+  - **Grundsätze für die Planung der Forsteinrichtung** (ThüringenForst 2012, unveröffentlicht): nur einzelne Werte bei Mund u. a. 2015.
+  - **Waldbaukonzepte der Forstämter** (Zieldurchmesser, Mindestvorräte, Überführungszeiträume, Eingriffsstärken): kein einziges veröffentlicht gefunden; beispielhaft bei einem Forstamt anfragen.
+  - **Änderungen der DO seit 2015**: Die Förderrichtlinie 2025 nennt eine „Fachanweisung Waldbau“; klären, ob neue Fassung oder Umbenennung; Anlagen 7–9 tragen PDF-Datum 2017.
+  - **Anlagen 1–5 der DO** gibt es nur in der Broschüre von 2015; neuere Einzelfassungen nicht gefunden.
+  - **Förderrichtlinie 2021**: dauerhafte freie Online-Adresse nicht gefunden (Steckbrief `tmil-2021-frl-forst` auf „nur-gedruckt“, Fundstelle ThürStAnz Nr. 1/2021 S. 27–53).
+  - **Mund u. a. 2015 (BfN-Skripten 396)**: BfN-Seite bei der Prüfung nicht erreichbar; DOI nicht gefunden.
 - Flächenanteil des Dauerwalds in Deutschland und Thüringen (bisher nur Expertenschätzung 30 % Einzelstammplenterung bei Mason et al.); BWI-Altersklassenverteilung Thüringen; Ertragstafel-Umtriebszeiten. Die 35 LWF-Modellwerte in `waldbau.json` (Präfixe `waldbau-umtriebszeit-*`, `-kulturkosten-*`, `-nutzungsmenge-*`, `-jahresbetrag-*`) bleiben „schaetzung“.
 - Nieder- und Mittelwald (`waldbau/niederwald-mittelwald.md`): BWI-4-Flächen für Deutschland und Thüringen; Verwaltungspraxis, ob das Auf-den-Stock-Setzen als genehmigungspflichtiger Kahlschlag nach § 24 ThürWaldG gilt (bisher eigene, unsichere Lesart); belegte Kosten und Erlöse nach 2006, besonders für echten Niederwald (Liebenburg-Werte nur Näherung); MaLiWa-Ergebnisse (bis 2029) und Umsetzung in der Östlichen Hainleite.
 - Hessische Waldbaufibel, interne Widersprüche (Zielstärke Lärche 65/70 cm; Douglasie „70 cm (Stärkeklasse 4+)“; Abstand Buchen-Z-Bäume 13–9 m gegenüber 12–14 m): bei HessenForst nachfragen.

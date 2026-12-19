@@ -3,8 +3,8 @@ titel: Pflanzung und Saat – Verfahren, Leistung, Kosten, Anwuchserfolg
 thema: verfahren
 status: belegt
 stand: 2026-12-18
-geltung: Deutschland (Leistungswerte Bayern 2012–2015; Saatversuch Bayern 1997–2003; Fördersätze Thüringen 2025)
-quellen: [baysf-2012-pflanzwerkzeuge, feist-2015-zeitstudien-pflanzung-pflege, ammer-elkateb-2008-buchensaat, tmuenf-2025-frl-forst, lwf-2020-rechengrundlagen-baumarten, pefc-2020-d-1002-1-standards, thueringenforst-2026-herkunftsempfehlungen]
+geltung: Deutschland (Leistungswerte Bayern 2012–2015; Saatversuch Bayern 1997–2003; Fördersätze Thüringen 2025; Pflanzverbände Thüringen: Staatswald nach DO Waldbau, geförderte Vorhaben nach Förderrichtlinie 2021 bzw. 2025)
+quellen: [baysf-2012-pflanzwerkzeuge, feist-2015-zeitstudien-pflanzung-pflege, ammer-elkateb-2008-buchensaat, tmuenf-2025-frl-forst, lwf-2020-rechengrundlagen-baumarten, pefc-2020-d-1002-1-standards, thueringenforst-2026-herkunftsempfehlungen, thueringenforst-2015-dienstordnung-waldbau, tmil-2021-frl-forst]
 ---
 
 # Pflanzung und Saat
@@ -28,6 +28,43 @@ Wo keine Naturverjüngung kommt oder andere Baumarten eingebracht werden sollen,
 **Jahreszeit.** Die gelesenen Quellen nennen keine Pflanzzeiten; das bleibt offen.
 
 **Herkunft (Nachtrag 19.12.2026).** In Thüringen werden Pflanzungen und Saaten nur gefördert, wenn das Vermehrungsgut den Herkunftsempfehlungen von ThüringenForst entspricht; im PEFC-zertifizierten Wald sind sie ebenfalls einzuhalten. Der Preis allein soll nicht über den Lieferanten entscheiden; fehlt passendes Material, ist zuerst die Pflanzung zu verschieben [thueringenforst-2026-herkunftsempfehlungen, S. 7–8]. Einzelheiten in `wissen/waldbau/herkunftswahl-vermehrungsgut-thueringen.md`.
+
+**Pflanzverbände in Thüringen (Nachtrag 19.12.2026).** Für den Staatswald legt Anlage 8 der Dienstordnung Waldbau Pflanzenzahlen und Verbände je Baumart fest [thueringenforst-2015-dienstordnung-waldbau, Anlage 8 S. 2]. Die Zahlen gelten je Hektar Bestandesfläche und sind um Feinerschließung sowie Wald- und Wegeränder zu kürzen [ebd., Anlage 8 S. 3, Fußnote 1]. Für geförderte Pflanzungen im Privat- und Körperschaftswald gelten die Rahmenpflanzverbände der jeweiligen Förderrichtlinie, bezogen auf den Hektar Arbeitsfläche [tmil-2021-frl-forst, Nr. IV.8 und Anlage 3, PDF-S. 24 und 39; tmuenf-2025-frl-forst, Nr. IV.7 und Anlage 3, PDF-S. 22 und 37–38]. Abweichungen sind dort nur nach Bestätigung durch die Landesforstanstalt möglich [ebd.]. Weitere Vorgaben der DO: Voranbau in baumartenreinen Gruppen bis 0,1 ha, nicht vollflächig; Hiebe im Oberstand vor der Pflanzung; Feinerschließung nicht bepflanzen; seltene Arten als größere Pflanzen (ab 80 cm) in 5–10 m Abstand an Rändern und Wegen; Buche als Unterbau in Eiche nur ausnahmsweise [thueringenforst-2015-dienstordnung-waldbau, Anlage 8 S. 3]; Abstand zum Abfuhrweg mindestens 5 m; vor dem Pflanzenkauf Wildlinge und Saat prüfen; Pflanzverfahren auf Wurzelform und -größe abstimmen [ebd., S. 11–12].
+
+Pflanzenzahl je ha (Verband in m, Reihenabstand × Abstand in der Reihe). DO-Anlage 8 am Bild der Tabelle gelesen; Förderrichtlinien am Text. „wie DO“ = gleiche Zahl und gleicher Verband.
+
+| Baumart, Situation | DO Waldbau, Anlage 8 (Staatswald) | Förderrichtlinie 2021, Anlage 3 (außer Kraft) | Förderrichtlinie 2025, Anlage 3 (geltend) |
+|---|---|---|---|
+| Fichte, Normalverband | 2.500 (2,5 × 1,6) | wie DO | 2.500–3.500 (2,5 × 1,6–1,1) |
+| Fichte, Steilhang | 1.600 (2,5 × 2,5) | wie DO | wie DO |
+| Kiefer, Hügellandkiefer | 8.000 (2,5 × 0,5) | wie DO | 7.000–10.000 (2,5 × 0,6–0,4) |
+| Kiefer, Höhenkiefer | 5.000 (2,5 × 0,8) | wie DO | wie DO |
+| Lärche, Douglasie, Normalverband | 1.500–2.000 (2,5 × 2,7–2,0) | wie DO | 1.500–2.500 (2,5 × 2,7–1,6), gemeinsam mit Tannen |
+| Douglasie, Voranbau | 1.000–2.000 (2,5 × 4,0–2,0) | 1.000–2.000 (2,5 × 4,0–2,7) | 1.000–1.500 (2,5 × 4,0–2,7), auch Lärche und Tannen |
+| Weißtanne u. a. Tannen, mit Seitenschutz | 2.000 (2,5 × 2,0) | wie DO | in der Gruppe Douglasie/Lärche/Tanne 1.500–2.500; Weißtanne nur unter Schirm oder mit Seitenschutz |
+| Tannen, Voranbau (trupp- bis horstweise) | 1.000–1.500 (2,5 × 4,0–2,7) | wie DO | wie DO |
+| Douglasie, Tannen, Edellaubholz, Kirsche: Ergänzung von Naturverjüngung | 100–400 | wie DO | wie DO |
+| Trauben- und Stieleiche, Normalverband/Freifläche | 8.000 (2,5 × 0,5) | wie DO (Freifläche im Seitenschutz) | 6.000–10.000 (2,5 × 0,7–0,4) |
+| Eiche, Voranbau | 6.000 (2,5 × 0,7) | wie DO (im Wesentlichen unter Kiefer) | 4.000–6.000 (2,5 × 1,0–0,7) |
+| Eiche, Trupppflanzung (60–100 Trupps/ha) | 2.100–3.500 | 2.100 | 1.260–2.100 |
+| Roteiche | 4.000 (2,5 × 1,0) | wie DO | 4.000–6.000 (2,5 × 1,0–0,7); Voranbau 3.000–4.000 |
+| Buche, Voranbau unter stabilem Schirm | 7.000–8.000 (2,5 × 0,6–0,5) | wie DO | 6.000–8.000 (2,5 × 0,7–0,5) |
+| Buche, Voranbau als ökologische Beimischung | 1.000–2.000 (2,5 × 4,0–2,0) | wie DO | wie DO |
+| Ahorn, Ulmen (Esche), Normalverband | 2.700 (2,5 × 1,5) | wie DO | 2.500–3.500 (2,5 × 1,6–1,1), auch Hainbuche |
+| Ahorn, Ulmen (Esche), Voranbau | 1.500 (2,5 × 2,7) | wie DO | 1.500–2.500 (2,5 × 2,7–1,6) |
+| Kirsche | 2.700 (2,5 × 1,5) | wie DO | 2.000–3.500 (2,5 × 2,0–1,1), zusammen mit Wal- und Schwarznuss, Baumhasel |
+| Linde | 6.700 (2,5 × 0,6), gruppenweise | wie DO | 3.500–4.500 (2,5 × 1,1–0,9) |
+| Roterle | 2.500 (2,5 × 1,6) | wie DO | 2.500–3.500 (2,5 × 1,6–1,1), zusammen mit Birke |
+| Hainbuche (eigene Pflanzung) | nicht genannt | 4.000 (2,5 × 1,0) | siehe Ahorn |
+| Weymouths- und Schwarzkiefer | nicht genannt | 4.000 (2,5 × 1,0) | 4.000–7.000 (2,5 × 1,0–0,6) |
+| Pappel; Sorbus-Arten | nicht genannt | nicht genannt | 1.100–1.600; 1.500–2.000 |
+| Sonstige seltene Baumarten | Verband 2,5 × 2,0–1,0, trupp- bis gruppenweise, ohne Zahl | nicht genannt | nicht genannt |
+| Unterbau flächig (Hainbuche, Linde, Buche) | 1.000 (2,5 × 4,0) | wie DO | wie DO |
+| Unterbau als Z-Baum-Umfütterung | 120–240 (drei Bäume je Z-Baum) | wie DO | wie DO |
+| Umfütterung von Trupppflanzungen | 600–1.200 | wie DO | 700–1.700 |
+| Vorwald (Lärche, Erle, Birke, Eberesche, Aspe, Kirsche) | 400 (5,0 × 5,0) | wie DO | 400–1.100 (5,0 × 5,0 bis 3,0 × 3,0) |
+
+Abweichungen (eigene Auswertung): Die Förderrichtlinie 2021 übernimmt die DO-Werte fast vollständig. Abweichend sind nur der Douglasien-Voranbau (engster Verband 2,7 statt 2,0 m in der Reihe), die Eichen-Trupppflanzung (nur 2.100) sowie die zusätzlichen Zeilen für Hainbuche und Weymouths-/Schwarzkiefer. Die Richtlinie 2025 ersetzt Einzelwerte durch Spannen. Bei Linde (3.500–4.500 statt 6.700), im Eichen-Voranbau (4.000–6.000 statt 6.000) und bei Eichen-Trupps (1.260–2.100 statt 2.100–3.500) liegt sie unter der DO, bei Fichte, Roteiche, Erle und Vorwald reicht sie darüber hinaus. Pappel, Sorbus-Arten und Nussbäume sind neu.
 
 ## Zahlen
 
@@ -54,13 +91,14 @@ Wo keine Naturverjüngung kommt oder andere Baumarten eingebracht werden sollen,
 
 ## Bedeutung für Waldbesitzer
 
-Bei 2.000–6.500 Pflanzen je ha (Modellannahmen der LWF) bedeutet Handpflanzung 40–160 Arbeitsstunden je ha. Pflanzung ist teuer; Naturverjüngung und, wo geeignet, Saat sind günstigere Alternativen. Förderung in Thüringen deckt Teile der Kosten; Anträge vor Beginn stellen.
+Bei 2.000–6.500 Pflanzen je ha (Modellannahmen der LWF) bedeutet Handpflanzung 40–160 Arbeitsstunden je ha. Wer in Thüringen gefördert pflanzt, muss die Rahmenpflanzverbände der Förderrichtlinie einhalten (siehe Tabelle oben). Pflanzung ist teuer; Naturverjüngung und, wo geeignet, Saat sind günstigere Alternativen. Förderung in Thüringen deckt Teile der Kosten; Anträge vor Beginn stellen.
 
 ## Bedeutung für die Simulation
 
 - Arbeitszeit Pflanzung = Pflanzenzahl / Leistung (Kennzahlen `ve-pfl-*`, Saat `ve-saat-*`); Lohnkosten als Parameter.
 - Saat als günstigere Option mit hoher Streuung des Erfolgs; Ausfallrisiko als Zufallsgröße.
 - Förderbeträge Thüringen als Zuschuss (`foerderung-th-*` in `oekonomie.json`; Stäbe als `ve-foerderung-th-staebe`).
+- Pflanzenzahl je Baumart und Situation aus der Tabelle der Thüringer Pflanzverbände (Kennzahlen `wbvth-pflanz-*` in `zahlen/waldbauvorgaben-thueringen.json`); Staatswald nach DO-Anlage 8, geförderter Privatwald nach Förderrichtlinie 2025. Arbeitszeit und Kosten skalieren damit direkt.
 
 ## Offene Fragen
 

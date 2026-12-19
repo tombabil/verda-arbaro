@@ -15,7 +15,7 @@ verlaesslichkeit: hoch
 
 ## Wofür die Quelle taugt
 
-Die Broschüre (Stand Oktober 2015) ist der einzige frei zugängliche Teil der internen „Dienstordnung Waldbau 2.8 – Anweisungen zum Waldbau im Staatswald der Landesforstanstalt (DO Waldbau) vom 1. Januar 2015“. Sie erläutert deren Anlage 6, das Tabellenwerk mit den Baumartenempfehlungen. Sie enthält den Katalog der Bestandeszieltypen (BZT) und die Regeln für Haupt-, Misch- und Nebenbaumarten. Das Tabellenwerk selbst hat einen eigenen Steckbrief (thueringenforst-2015-baumartenempfehlung-tabellenwerk).
+Die Broschüre (Stand Oktober 2015) ist der einzige frei zugängliche Teil (berichtigt 19.12.2026: der einzige heute bei ThüringenForst abrufbare Teil; der Hauptteil und die Anlagen 7–9 waren früher öffentlich und sind über das Internet Archive erreichbar, siehe `thueringenforst-2015-dienstordnung-waldbau`) der internen „Dienstordnung Waldbau 2.8 – Anweisungen zum Waldbau im Staatswald der Landesforstanstalt (DO Waldbau) vom 1. Januar 2015“. Sie erläutert deren Anlage 6, das Tabellenwerk mit den Baumartenempfehlungen. Sie enthält den Katalog der Bestandeszieltypen (BZT) und die Regeln für Haupt-, Misch- und Nebenbaumarten. Das Tabellenwerk selbst hat einen eigenen Steckbrief (thueringenforst-2015-baumartenempfehlung-tabellenwerk).
 
 ## Kernaussagen (eigene Worte)
 
