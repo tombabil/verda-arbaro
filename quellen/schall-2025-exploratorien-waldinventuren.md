@@ -33,4 +33,11 @@ Bester gefundener offener Datensatz mit kartierten Einzelbäumen und Wiederholun
 
 ## Grenzen
 
-Gemanagte und ungenutzte Laubwälder auf Kalk im Hainich-Dün; keine Fläche außerhalb der drei Regionen. Die Verknüpfung der 3. Inventur und die Revision der 1. Inventur müssen vor einer Kalibrierung mit dem Datenhalter geklärt werden. Die Datenvereinbarung soll vor dem Herunterladen über die Weboberfläche bestätigt werden; für die Probe wurden die Dateien über die öffentliche Schnittstelle geladen.
+Gemanagte und ungenutzte Laubwälder auf Kalk im Hainich-Dün; keine Fläche außerhalb der drei Regionen. Die Verknüpfung der 3. Inventur und die Revision der 1. Inventur müssen vor einer Kalibrierung mit dem Datenhalter geklärt werden. Die Datenvereinbarung des Portals ist für dieses Projekt angenommen (19.12.2026); die sechs Datensätze wurden danach über die Downloadfunktion des Portals bezogen, alle sechs tragen in den Metadaten „CC BY 4.0“.
+
+## Pflichten bei der Nutzung in diesem Projekt
+
+- Die Datenvereinbarung gilt nach ihrem Wortlaut auch für abgeleitete Daten („If data are derived from original data, the rights of the original data are maintained and this agreement applies also to derived data.“). Koeffizienten und Auswertungen, die an diesen Daten kalibriert sind, müssen deshalb die Datensätze zitieren und diesen Hinweis weitertragen.
+- Mitautorschaft der Datenhalter ist anzubieten, wenn ein Datensatz wesentlich zur Hauptaussage eines wissenschaftlichen Artikels beiträgt; Manuskripte sollen nach Möglichkeit vorab über das Koordinationsbüro in Umlauf gegeben werden.
+- Vorgegebener Dank: „This work is based on data obtained within the DFG Priority Program 1374 ‘Biodiversity Exploratories’. We thank the staff of the three Exploratories, the BE central office and the BExIS team for their work in maintaining the plot and project infrastructure, and Markus Fischer, the late Elisabeth Kalko, Eduard Linsenmair, Dominik Hessenmöller, Jens Nieschulze, Daniel Prati, Ingo Schöning, François Buscot, Ernst-Detlef Schulze and Wolfgang W. Weisser for their role in setting up the Biodiversity Exploratories project.“
+- Rohdaten werden nicht in dieses Repositorium übernommen, nur Auswertungen.
