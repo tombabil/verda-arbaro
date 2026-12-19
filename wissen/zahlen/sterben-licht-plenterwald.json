@@ -1,0 +1,1188 @@
+[
+  {
+    "id": "slp-holzwarth-flaeche",
+    "groesse": "Größe der Inventurfläche Weberstedter Holz (Vollaufnahme ab 1 cm BHD, 1999 und 2007)",
+    "wert": 28.5,
+    "einheit": "ha",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-holzwarth-grundflaeche-1999",
+    "groesse": "Bestandesgrundfläche 1999 (alle Bäume ab 1 cm BHD)",
+    "wert": 35.9,
+    "einheit": "m²/ha",
+    "bezugsjahr": 1999,
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 3, Tab. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-holzwarth-grundflaeche-2007",
+    "groesse": "Bestandesgrundfläche 2007 (alle Bäume ab 1 cm BHD)",
+    "wert": 37.2,
+    "einheit": "m²/ha",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 3, Tab. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-holzwarth-stammzahl-1999",
+    "groesse": "Stammzahl je ha 1999 (ab 1 cm BHD)",
+    "wert": 517,
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 1999,
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 3, Tab. 1 (eigene Rechnung)",
+    "status": "belegt",
+    "anmerkung": "Eigene Rechnung: 14.726 Bäume / 28,5 ha; 2007: 13.552 Bäume (476/ha)"
+  },
+  {
+    "id": "slp-holzwarth-sterberate-stammzahl",
+    "groesse": "Jährliche Sterberate nach Stammzahl, alle Arten, ab 1 cm BHD, 1999–2007",
+    "wert": 1.5,
+    "einheit": "%/a",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 4",
+    "status": "belegt",
+    "anmerkung": "1663 tote Bäume in 8 Jahren; Hitzesommer 2003 im Zeitraum; Kluppschwelle 1 cm, nicht direkt mit Raten ab 7 cm vergleichbar"
+  },
+  {
+    "id": "slp-holzwarth-sterberate-grundflaeche",
+    "groesse": "Jährliche Sterberate nach Grundfläche, alle Arten, 1999–2007",
+    "wert": 0.66,
+    "einheit": "%/a",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 4",
+    "status": "belegt",
+    "anmerkung": "Weniger abhängig von der Kluppschwelle als die Stammzahlrate; Kalibrier- oder Prüfziel für ungenutzte Buchenbestände bei G ≈ 36 m²/ha"
+  },
+  {
+    "id": "slp-holzwarth-sterberate-buche",
+    "groesse": "Jährliche Sterberate nach Stammzahl 1999–2007, buche, ab 1 cm BHD",
+    "wert": 1.52,
+    "einheit": "%/a",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 3, Tab. 1 (eigene Rechnung)",
+    "status": "belegt",
+    "anmerkung": "Eigene Rechnung 1 − (1 − 1535/13297)^(1/8)"
+  },
+  {
+    "id": "slp-holzwarth-sterberate-esche",
+    "groesse": "Jährliche Sterberate nach Stammzahl 1999–2007, esche, ab 1 cm BHD",
+    "wert": 0.89,
+    "einheit": "%/a",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 3, Tab. 1 (eigene Rechnung)",
+    "status": "belegt",
+    "anmerkung": "Eigene Rechnung 1 − (1 − 39/564)^(1/8)"
+  },
+  {
+    "id": "slp-holzwarth-sterberate-hainbuche",
+    "groesse": "Jährliche Sterberate nach Stammzahl 1999–2007, hainbuche, ab 1 cm BHD",
+    "wert": 0.99,
+    "einheit": "%/a",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 3, Tab. 1 (eigene Rechnung)",
+    "status": "belegt",
+    "anmerkung": "Eigene Rechnung 1 − (1 − 30/391)^(1/8)"
+  },
+  {
+    "id": "slp-holzwarth-sterberate-bergahorn",
+    "groesse": "Jährliche Sterberate nach Stammzahl 1999–2007, bergahorn, ab 1 cm BHD",
+    "wert": 0.55,
+    "einheit": "%/a",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 3, Tab. 1 (eigene Rechnung)",
+    "status": "belegt",
+    "anmerkung": "Eigene Rechnung 1 − (1 − 14/322)^(1/8)"
+  },
+  {
+    "id": "slp-holzwarth-sterberate-bergulme",
+    "groesse": "Jährliche Sterberate nach Stammzahl 1999–2007, bergulme, ab 1 cm BHD",
+    "wert": 8.3,
+    "einheit": "%/a",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 3, Tab. 1 (eigene Rechnung)",
+    "status": "belegt",
+    "anmerkung": "Eigene Rechnung 1 − (1 − 35/70)^(1/8); Ursache des hohen Ulmensterbens im Artikel nicht genannt"
+  },
+  {
+    "id": "slp-holzwarth-anteil-stehend-stammzahl",
+    "groesse": "Anteil stehend abgestorbener Bäume an allen toten Bäumen (Stammzahl)",
+    "wert": 61,
+    "einheit": "%",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-holzwarth-erdrueckt-anzahl",
+    "groesse": "Zahl der von anderen Bäumen erdrückten Bäume in 8 Jahren (meist kleine Bäume)",
+    "wert": 165,
+    "einheit": "Bäume",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 4",
+    "status": "belegt",
+    "anmerkung": "von 1663 toten Bäumen"
+  },
+  {
+    "id": "slp-holzwarth-grundflaechenanteil-stehend",
+    "groesse": "Anteil an der Grundfläche der toten Bäume: stehend abgestorben",
+    "wert": 36,
+    "einheit": "%",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-holzwarth-grundflaechenanteil-geworfen-faeule",
+    "groesse": "Anteil an der Grundfläche der toten Bäume: geworfen mit Fäule",
+    "wert": 8,
+    "einheit": "%",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-holzwarth-grundflaechenanteil-geworfen",
+    "groesse": "Anteil an der Grundfläche der toten Bäume: geworfen ohne Fäule",
+    "wert": 23,
+    "einheit": "%",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-holzwarth-grundflaechenanteil-gebrochen-faeule",
+    "groesse": "Anteil an der Grundfläche der toten Bäume: gebrochen mit Fäule",
+    "wert": 17,
+    "einheit": "%",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-holzwarth-grundflaechenanteil-gebrochen",
+    "groesse": "Anteil an der Grundfläche der toten Bäume: gebrochen ohne Fäule",
+    "wert": 7,
+    "einheit": "%",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-holzwarth-buche-sterben-bhd002",
+    "groesse": "Jährliche Sterbewahrscheinlichkeit Buche bei 2 cm BHD (Modell ohne Todesarten, abgeleitet)",
+    "wert": 4.3,
+    "einheit": "%/a",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 5, Tab. 2; Abb. 1 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus dem berichteten Modell mit angenommenem Durchmesserzuwachs 0,05 cm/a (angelehnt an Abb. 2); doppelter Zuwachs senkt den Wert um höchstens ein Viertel. Bestand mit G ≈ 36 m²/ha"
+  },
+  {
+    "id": "slp-holzwarth-buche-sterben-bhd005",
+    "groesse": "Jährliche Sterbewahrscheinlichkeit Buche bei 5 cm BHD (Modell ohne Todesarten, abgeleitet)",
+    "wert": 2.5,
+    "einheit": "%/a",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 5, Tab. 2; Abb. 1 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus dem berichteten Modell mit angenommenem Durchmesserzuwachs 0,07 cm/a (angelehnt an Abb. 2); doppelter Zuwachs senkt den Wert um höchstens ein Viertel. Bestand mit G ≈ 36 m²/ha"
+  },
+  {
+    "id": "slp-holzwarth-buche-sterben-bhd010",
+    "groesse": "Jährliche Sterbewahrscheinlichkeit Buche bei 10 cm BHD (Modell ohne Todesarten, abgeleitet)",
+    "wert": 1.2,
+    "einheit": "%/a",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 5, Tab. 2; Abb. 1 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus dem berichteten Modell mit angenommenem Durchmesserzuwachs 0,1 cm/a (angelehnt an Abb. 2); doppelter Zuwachs senkt den Wert um höchstens ein Viertel. Bestand mit G ≈ 36 m²/ha"
+  },
+  {
+    "id": "slp-holzwarth-buche-sterben-bhd020",
+    "groesse": "Jährliche Sterbewahrscheinlichkeit Buche bei 20 cm BHD (Modell ohne Todesarten, abgeleitet)",
+    "wert": 0.45,
+    "einheit": "%/a",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 5, Tab. 2; Abb. 1 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus dem berichteten Modell mit angenommenem Durchmesserzuwachs 0,2 cm/a (angelehnt an Abb. 2); doppelter Zuwachs senkt den Wert um höchstens ein Viertel. Bestand mit G ≈ 36 m²/ha"
+  },
+  {
+    "id": "slp-holzwarth-buche-sterben-bhd040",
+    "groesse": "Jährliche Sterbewahrscheinlichkeit Buche bei 40 cm BHD (Modell ohne Todesarten, abgeleitet)",
+    "wert": 0.23,
+    "einheit": "%/a",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 5, Tab. 2; Abb. 1 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus dem berichteten Modell mit angenommenem Durchmesserzuwachs 0,3 cm/a (angelehnt an Abb. 2); doppelter Zuwachs senkt den Wert um höchstens ein Viertel. Bestand mit G ≈ 36 m²/ha"
+  },
+  {
+    "id": "slp-holzwarth-buche-sterben-bhd060",
+    "groesse": "Jährliche Sterbewahrscheinlichkeit Buche bei 60 cm BHD (Modell ohne Todesarten, abgeleitet)",
+    "wert": 0.36,
+    "einheit": "%/a",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 5, Tab. 2; Abb. 1 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus dem berichteten Modell mit angenommenem Durchmesserzuwachs 0,35 cm/a (angelehnt an Abb. 2); doppelter Zuwachs senkt den Wert um höchstens ein Viertel. Bestand mit G ≈ 36 m²/ha"
+  },
+  {
+    "id": "slp-holzwarth-buche-sterben-bhd080",
+    "groesse": "Jährliche Sterbewahrscheinlichkeit Buche bei 80 cm BHD (Modell ohne Todesarten, abgeleitet)",
+    "wert": 0.9,
+    "einheit": "%/a",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 5, Tab. 2; Abb. 1 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus dem berichteten Modell mit angenommenem Durchmesserzuwachs 0,35 cm/a (angelehnt an Abb. 2); doppelter Zuwachs senkt den Wert um höchstens ein Viertel. Bestand mit G ≈ 36 m²/ha"
+  },
+  {
+    "id": "slp-holzwarth-buche-sterben-bhd100",
+    "groesse": "Jährliche Sterbewahrscheinlichkeit Buche bei 100 cm BHD (Modell ohne Todesarten, abgeleitet)",
+    "wert": 2.4,
+    "einheit": "%/a",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 5, Tab. 2; Abb. 1 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus dem berichteten Modell mit angenommenem Durchmesserzuwachs 0,35 cm/a (angelehnt an Abb. 2); doppelter Zuwachs senkt den Wert um höchstens ein Viertel. Bestand mit G ≈ 36 m²/ha"
+  },
+  {
+    "id": "slp-holzwarth-buche-minimum-bhd",
+    "groesse": "BHD-Bereich mit dem geringsten Sterberisiko der Buche (U-Kurve)",
+    "spanne": [
+      30,
+      50
+    ],
+    "einheit": "cm",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 5",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-holzwarth-buche-anstieg-bhd",
+    "groesse": "BHD, ab dem das Sterberisiko der Buche wieder steigt",
+    "wert": 60,
+    "einheit": "cm",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 5",
+    "status": "belegt",
+    "anmerkung": "Brechen mit Fäule wird ab etwa 80 cm die wichtigste Todesart"
+  },
+  {
+    "id": "slp-holzwarth-buche-anteil-stehend-klein",
+    "groesse": "Anteil stehenden Absterbens am Sterben kleiner Buchen (2–10 cm BHD), Rest überwiegend Erdrücken (13–17 %)",
+    "spanne": [
+      82,
+      86
+    ],
+    "einheit": "%",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 5, Tab. 2 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Summe der Todesarten-Modelle mit angenommenem Zuwachs"
+  },
+  {
+    "id": "slp-holzwarth-buche-anteil-wind-gross",
+    "groesse": "Anteil von Werfen und Brechen am Sterben dicker Buchen (60–100 cm BHD)",
+    "spanne": [
+      78,
+      84
+    ],
+    "einheit": "%",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 5, Tab. 2 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Summe der Todesarten-Modelle"
+  },
+  {
+    "id": "slp-holzwarth-buche-auc",
+    "groesse": "Trennschärfe (AUC) des Sterbemodells Buche, Summe der Todesarten",
+    "wert": 0.73,
+    "einheit": "–",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 5, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Modell ohne Todesarten 0,72"
+  },
+  {
+    "id": "slp-holzwarth-lebensdauer-buche",
+    "groesse": "Lebensdauer der Buche (Alter, bei dem 1 % einer Kohorte ab 1,3 m Höhe überlebt), Gesamtsterben",
+    "wert": 379,
+    "spanne": [
+      319,
+      464
+    ],
+    "einheit": "Jahre",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 6",
+    "status": "belegt",
+    "anmerkung": "95 %-Intervall; Extrapolation über das beobachtete Höchstalter von 285 Jahren hinaus"
+  },
+  {
+    "id": "slp-holzwarth-lebensdauer-buche-spaet",
+    "groesse": "Lebensdauer der Buche aus den späten Todesarten (Werfen, Brechen, spätes stehendes Absterben)",
+    "wert": 405,
+    "spanne": [
+      337,
+      500
+    ],
+    "einheit": "Jahre",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 6",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-holzwarth-buche-phase-frueh",
+    "groesse": "Alter, bis zu dem bei Buche Erdrücken und stehendes Absterben vorherrschen",
+    "wert": 50,
+    "einheit": "Jahre",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 8",
+    "status": "belegt",
+    "anmerkung": "danach ruhige Phase; ab etwa 150 Jahren rasch steigendes Sterben"
+  },
+  {
+    "id": "slp-holzwarth-buche-phase-anstieg",
+    "groesse": "Alter, ab dem das Sterben der Buche rasch ansteigt",
+    "wert": 150,
+    "einheit": "Jahre",
+    "geltung": "Thüringen (Nationalpark Hainich, Weberstedter Holz; ungenutzter Buchen-Edellaubholzwald, 28,5 ha)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 8",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-holzwarth-stammscheiben-hoechstalter",
+    "groesse": "Höchstes Alter in den 90 Stammscheiben zur Altersschätzung (BHD 0,6–107 cm)",
+    "wert": 285,
+    "einheit": "Jahre",
+    "geltung": "Thüringen (Plenterwälder und ungenutzte Bestände um den Nationalpark Hainich)",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "S. 3",
+    "status": "belegt",
+    "anmerkung": "Vermutlich dieselbe Datensammlung wie vm-hoechstalter-buche-keula; nicht unabhängig"
+  },
+  {
+    "id": "slp-schuetz-gleichgewicht-grundflaeche",
+    "groesse": "Grundfläche im demographischen Gleichgewicht des reinen Buchen-Plenterwalds",
+    "wert": 21.99,
+    "einheit": "m²/ha",
+    "bezugsjahr": 1995,
+    "geltung": "Thüringen (Buchen-Plenterwald Langula, Thüringer Becken)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 98",
+    "status": "belegt",
+    "anmerkung": "Aus Gl. 6 und 7 rechnerisch 21,0 m²/ha (eigene Rechnung); Abweichung im Artikel nicht erklärt"
+  },
+  {
+    "id": "slp-schuetz-gleichgewicht-vorrat-schaft",
+    "groesse": "Vorrat im Gleichgewicht, Schaftholz ab 7 cm ohne Äste",
+    "wert": 252.7,
+    "einheit": "m³/ha",
+    "bezugsjahr": 1995,
+    "geltung": "Thüringen (Buchen-Plenterwald Langula, Thüringer Becken)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 98",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-schuetz-gleichgewicht-vorrat-mit-aesten",
+    "groesse": "Vorrat im Gleichgewicht, Schaft- und Astholz ab 7 cm",
+    "wert": 306,
+    "einheit": "m³/ha",
+    "bezugsjahr": 1995,
+    "geltung": "Thüringen (Buchen-Plenterwald Langula, Thüringer Becken)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 98",
+    "status": "belegt",
+    "anmerkung": "21 % über dem Schaftholzvorrat; mit Derbholzvorräten (mit Ästen) vergleichbar"
+  },
+  {
+    "id": "slp-schuetz-gleichgewicht-n-8-12",
+    "groesse": "Stammzahl der untersten Durchmesserstufe (8–12 cm) im Gleichgewicht; darunter reicht der Nachwuchs nicht",
+    "wert": 99,
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 1995,
+    "geltung": "Thüringen (Buchen-Plenterwald Langula, Thüringer Becken)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 98–99",
+    "status": "belegt",
+    "anmerkung": "Genau 99,16; zum Vergleich Thüringer Zielkurve N = 473,91·BHD^(−4/3): rund 90 Bäume je ha in 8–12 cm (eigene Rechnung)"
+  },
+  {
+    "id": "slp-schuetz-gleichgewicht-zuwachs",
+    "groesse": "Volumenzuwachs im Gleichgewicht (Schaftholz)",
+    "wert": 8.09,
+    "einheit": "m³/ha/a",
+    "bezugsjahr": 1995,
+    "geltung": "Thüringen (Buchen-Plenterwald Langula, Thüringer Becken)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 98",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-schuetz-wachstumsstillstand-grundflaeche",
+    "groesse": "Grundfläche, bei der der Durchmesserzuwachs des Nachwuchses (Stangen) praktisch aufhört und die Plenterstruktur verloren geht",
+    "spanne": [
+      24,
+      25
+    ],
+    "einheit": "m²/ha",
+    "geltung": "Thüringen (Buchen-Plenterwald Langula, Thüringer Becken)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 99; Abb. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-schuetz-wachstumsstillstand-vorrat",
+    "groesse": "Vorrat (Schaftholz), bei dem der Nachwuchs aufhört zu wachsen",
+    "spanne": [
+      280,
+      290
+    ],
+    "einheit": "m³/ha",
+    "geltung": "Thüringen (Buchen-Plenterwald Langula, Thüringer Becken)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 99",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-schuetz-vorrat-versuchsflaechen",
+    "groesse": "Vorrat der drei Langula-Versuchsflächen 1955–1995 (Schaftholz)",
+    "spanne": [
+      237,
+      375
+    ],
+    "einheit": "m³/ha",
+    "geltung": "Thüringen (Buchen-Plenterwald Langula, Thüringer Becken)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 96",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-schuetz-zuwachsmodell-r2",
+    "groesse": "Bestimmtheitsmaß der Durchmesserzuwachsfunktion aus ln(BHD) und GCUM³",
+    "wert": 0.881,
+    "einheit": "–",
+    "geltung": "Thüringen (Buchen-Plenterwald Langula, Thüringer Becken)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 97, Gl. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-schuetz-zuwachs-bhd10-g20",
+    "groesse": "Durchmesserzuwachs eines Baums mit 10 cm BHD bei 20 m²/ha Grundfläche (abgeleitet)",
+    "wert": 2.2,
+    "einheit": "mm/a",
+    "geltung": "Thüringen (Buchen-Plenterwald Langula, Thüringer Becken)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 97, Gl. 4 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung, BHD in cm angenommen (passt zu den Verweildauern bei Hessenmöller u. a. 2018); GCUM der untersten Stufe = G"
+  },
+  {
+    "id": "slp-schuetz-zuwachs-bhd10-g22",
+    "groesse": "Durchmesserzuwachs eines Baums mit 10 cm BHD bei 22 m²/ha Grundfläche (abgeleitet)",
+    "wert": 1.7,
+    "einheit": "mm/a",
+    "geltung": "Thüringen (Buchen-Plenterwald Langula, Thüringer Becken)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 97, Gl. 4 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung, BHD in cm angenommen (passt zu den Verweildauern bei Hessenmöller u. a. 2018); GCUM der untersten Stufe = G"
+  },
+  {
+    "id": "slp-schuetz-zuwachs-bhd10-g25",
+    "groesse": "Durchmesserzuwachs eines Baums mit 10 cm BHD bei 25 m²/ha Grundfläche (abgeleitet)",
+    "wert": 0.8,
+    "einheit": "mm/a",
+    "geltung": "Thüringen (Buchen-Plenterwald Langula, Thüringer Becken)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 97, Gl. 4 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung, BHD in cm angenommen (passt zu den Verweildauern bei Hessenmöller u. a. 2018); GCUM der untersten Stufe = G"
+  },
+  {
+    "id": "slp-schuetz-zuwachs-null-bhd10",
+    "groesse": "Grundfläche, bei der der rechnerische Durchmesserzuwachs eines 10-cm-Baums null wird",
+    "wert": 27,
+    "einheit": "m²/ha",
+    "geltung": "Thüringen (Buchen-Plenterwald Langula, Thüringer Becken)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 97, Gl. 4 (eigene Rechnung)",
+    "status": "schaetzung"
+  },
+  {
+    "id": "slp-schuetz-einwuchs-abgeleitet",
+    "groesse": "Einwuchs an der Kluppschwelle 8 cm im Gleichgewicht (abgeleitet aus Stammzahl 8–12 cm und Zuwachs)",
+    "spanne": [
+      4,
+      6
+    ],
+    "einheit": "Bäume/ha/a",
+    "geltung": "Thüringen (Buchen-Plenterwald Langula, Thüringer Becken)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 94, Gl. 1–2; S. 97–98 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung: 99 Bäume × 1,7 mm/a ÷ 40 mm Stufenbreite ≈ 4,3 je ha und Jahr Abgang aus der Stufe; Entnahme in der Stufe gering. Widerspricht dem Sollwert etwa 60 (einwuchs-bedarf-buchenplenterwald-th)"
+  },
+  {
+    "id": "slp-schuetz-entnahme-gering-bis-bhd",
+    "groesse": "BHD, bis zu dem die Entnahme im Buchen-Plenterwald gering bleibt (Pflege, Auslese); darüber exponentieller Anstieg bis zum Zieldurchmesser",
+    "spanne": [
+      50,
+      55
+    ],
+    "einheit": "cm",
+    "geltung": "Thüringen (Buchen-Plenterwald Langula, Thüringer Becken)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 97, Abb. 5",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-schuetz-n10-beobachtet-g15",
+    "groesse": "Beobachtete Stammzahl der untersten Stufe bei 15 m²/ha (Regression, R² 0,388)",
+    "wert": 157,
+    "einheit": "Bäume/ha",
+    "geltung": "Thüringen (Langula und Keula nach Landbeck 1952)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 97, Gl. 7 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "bei 20 m²/ha 109, bei 25 m²/ha 60 (eigene Rechnung)"
+  },
+  {
+    "id": "slp-schuetz-nadelplenter-gleichgewichtsvorrat",
+    "groesse": "Gleichgewichtsvorrat eines Tannen-Fichten-Plenterwalds zum Vergleich (Höhronen, Emmental)",
+    "wert": 413,
+    "einheit": "m³/ha",
+    "geltung": "Schweiz (Voralpen)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 98, Abb. 7",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-schuetz-kronenbreite-buche-fichte",
+    "groesse": "Verhältnis der Kronenbreite Buche zu Fichte bei gleichem BHD im Plenterwald",
+    "wert": 2,
+    "einheit": "–",
+    "geltung": "Mitteleuropa (Plenterwald)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 94, S. 99",
+    "status": "belegt",
+    "anmerkung": "Esche 1,8, Ahorn 2,2 (S. 99)"
+  },
+  {
+    "id": "slp-schuetz-nachwuchs-mindestzuwachs-nadel",
+    "groesse": "Grobe Faustzahl: nötiger Durchmesserzuwachs des Nachwuchses im Nadel-Plenterwald",
+    "wert": 2,
+    "einheit": "mm/a",
+    "geltung": "Mitteleuropa (Nadel-Plenterwald)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 99",
+    "status": "schaetzung",
+    "anmerkung": "nach Schütz und Röhnisch 2003, als grobe Näherung bezeichnet"
+  },
+  {
+    "id": "slp-schuetz-flaeche-buchenplenter-thueringen",
+    "groesse": "Fläche der Buchen-Plenterwälder im Thüringer Becken",
+    "wert": 5000,
+    "einheit": "ha",
+    "geltung": "Thüringen",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 94",
+    "status": "belegt",
+    "anmerkung": "Hessenmöller u. a. 2018 nennen rund 10.000 ha buchendominierte, einzelstammweise genutzte Wälder in Nordwestthüringen"
+  },
+  {
+    "id": "slp-einwuchs-massenbilanz-hessenmoeller",
+    "groesse": "Einwuchs bei 7 cm, der die Nutzung nach Tab. 1 im Gleichgewicht ersetzt (Summe der Nutzung aller Klassen je Jahr, ohne Sterben)",
+    "wert": 15.9,
+    "einheit": "Bäume/ha/a",
+    "geltung": "Thüringen (Buchenplenterwald, Zieldurchmesser 65 cm)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 673, Tab. 1 (eigene Rechnung)",
+    "status": "umstritten",
+    "anmerkung": "Eigene Rechnung: (132 + 22 + 5)/10 Jahre. Im gepflegten Plenterwald wird kaum ein Baum tot, der Einwuchs liegt also nahe 16 je ha und Jahr, nicht bei etwa 60 (S. 677). Aus der Zielkurve (35 Bäume je cm bei 7 cm) und 79 Jahren Verweildauer in 7–25 cm (mittlerer Zuwachs 2,3 mm/a) folgen sogar nur etwa 8 je ha und Jahr"
+  },
+  {
+    "id": "slp-einwuchs-noetiger-zuwachs-bei-60",
+    "groesse": "Nötiger Durchmesserzuwachs bei 7 cm, damit 60 Bäume je ha und Jahr die Kluppschwelle überschreiten (Zielkurve N = 473,91·BHD^(−4/3))",
+    "wert": 17,
+    "einheit": "mm/a",
+    "geltung": "Thüringen (Buchenplenterwald)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "S. 670–673, Gl. 9a; S. 677 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung: 60 ÷ 35,4 Bäume je cm. Das Fünf- bis Zehnfache des Zuwachses unterdrückter Buchen (Schütz 2006: 1,7 mm/a bei 22 m²/ha); der Sollwert 60 ist mit der Zielkurve kaum vereinbar"
+  },
+  {
+    "id": "slp-sonohat-b-fichte",
+    "groesse": "Grundflächenbezogener Extinktionskoeffizient b in T = exp(−b·G), fichte (Einparametermodell, Globalstrahlung)",
+    "wert": 0.0788,
+    "einheit": "ha/m²",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "S. 634–635, Tab. II",
+    "status": "belegt",
+    "anmerkung": "Standardfehler 0,0021; bereinigtes R² 0,556; Bestände 20–36 Jahre"
+  },
+  {
+    "id": "slp-sonohat-licht-fichte-g15",
+    "groesse": "Lichtdurchlass (Globalstrahlung) unter fichte bei 15 m²/ha Grundfläche (Einparametermodell)",
+    "wert": 30.7,
+    "einheit": "% des Freilands",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "Tab. II (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus b; gilt für überwiegend junge, gleichaltrige Bestände"
+  },
+  {
+    "id": "slp-sonohat-licht-fichte-g20",
+    "groesse": "Lichtdurchlass (Globalstrahlung) unter fichte bei 20 m²/ha Grundfläche (Einparametermodell)",
+    "wert": 20.7,
+    "einheit": "% des Freilands",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "Tab. II (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus b; gilt für überwiegend junge, gleichaltrige Bestände"
+  },
+  {
+    "id": "slp-sonohat-licht-fichte-g30",
+    "groesse": "Lichtdurchlass (Globalstrahlung) unter fichte bei 30 m²/ha Grundfläche (Einparametermodell)",
+    "wert": 9.4,
+    "einheit": "% des Freilands",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "Tab. II (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus b; gilt für überwiegend junge, gleichaltrige Bestände"
+  },
+  {
+    "id": "slp-sonohat-licht-fichte-g40",
+    "groesse": "Lichtdurchlass (Globalstrahlung) unter fichte bei 40 m²/ha Grundfläche (Einparametermodell)",
+    "wert": 4.3,
+    "einheit": "% des Freilands",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "Tab. II (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus b; gilt für überwiegend junge, gleichaltrige Bestände"
+  },
+  {
+    "id": "slp-sonohat-licht-fichte-g50",
+    "groesse": "Lichtdurchlass (Globalstrahlung) unter fichte bei 50 m²/ha Grundfläche (Einparametermodell)",
+    "wert": 1.9,
+    "einheit": "% des Freilands",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "Tab. II (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus b; gilt für überwiegend junge, gleichaltrige Bestände"
+  },
+  {
+    "id": "slp-sonohat-b-douglasie",
+    "groesse": "Grundflächenbezogener Extinktionskoeffizient b in T = exp(−b·G), douglasie (Einparametermodell, Globalstrahlung)",
+    "wert": 0.0903,
+    "einheit": "ha/m²",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "S. 634–635, Tab. II",
+    "status": "belegt",
+    "anmerkung": "Standardfehler 0,0027; bereinigtes R² 0,804; Bestände 18–31 Jahre"
+  },
+  {
+    "id": "slp-sonohat-licht-douglasie-g15",
+    "groesse": "Lichtdurchlass (Globalstrahlung) unter douglasie bei 15 m²/ha Grundfläche (Einparametermodell)",
+    "wert": 25.8,
+    "einheit": "% des Freilands",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "Tab. II (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus b; gilt für überwiegend junge, gleichaltrige Bestände"
+  },
+  {
+    "id": "slp-sonohat-licht-douglasie-g20",
+    "groesse": "Lichtdurchlass (Globalstrahlung) unter douglasie bei 20 m²/ha Grundfläche (Einparametermodell)",
+    "wert": 16.4,
+    "einheit": "% des Freilands",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "Tab. II (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus b; gilt für überwiegend junge, gleichaltrige Bestände"
+  },
+  {
+    "id": "slp-sonohat-licht-douglasie-g30",
+    "groesse": "Lichtdurchlass (Globalstrahlung) unter douglasie bei 30 m²/ha Grundfläche (Einparametermodell)",
+    "wert": 6.7,
+    "einheit": "% des Freilands",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "Tab. II (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus b; gilt für überwiegend junge, gleichaltrige Bestände"
+  },
+  {
+    "id": "slp-sonohat-licht-douglasie-g40",
+    "groesse": "Lichtdurchlass (Globalstrahlung) unter douglasie bei 40 m²/ha Grundfläche (Einparametermodell)",
+    "wert": 2.7,
+    "einheit": "% des Freilands",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "Tab. II (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus b; gilt für überwiegend junge, gleichaltrige Bestände"
+  },
+  {
+    "id": "slp-sonohat-licht-douglasie-g50",
+    "groesse": "Lichtdurchlass (Globalstrahlung) unter douglasie bei 50 m²/ha Grundfläche (Einparametermodell)",
+    "wert": 1.1,
+    "einheit": "% des Freilands",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "Tab. II (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus b; gilt für überwiegend junge, gleichaltrige Bestände"
+  },
+  {
+    "id": "slp-sonohat-b-laerche",
+    "groesse": "Grundflächenbezogener Extinktionskoeffizient b in T = exp(−b·G), laerche (Einparametermodell, Globalstrahlung)",
+    "wert": 0.1056,
+    "einheit": "ha/m²",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "S. 634–635, Tab. II",
+    "status": "belegt",
+    "anmerkung": "Standardfehler 0,0059; bereinigtes R² 0,623; Lärche nur in der Vegetationszeit gemessen"
+  },
+  {
+    "id": "slp-sonohat-licht-laerche-g15",
+    "groesse": "Lichtdurchlass (Globalstrahlung) unter laerche bei 15 m²/ha Grundfläche (Einparametermodell)",
+    "wert": 20.5,
+    "einheit": "% des Freilands",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "Tab. II (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus b; gilt für überwiegend junge, gleichaltrige Bestände"
+  },
+  {
+    "id": "slp-sonohat-licht-laerche-g20",
+    "groesse": "Lichtdurchlass (Globalstrahlung) unter laerche bei 20 m²/ha Grundfläche (Einparametermodell)",
+    "wert": 12.1,
+    "einheit": "% des Freilands",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "Tab. II (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus b; gilt für überwiegend junge, gleichaltrige Bestände"
+  },
+  {
+    "id": "slp-sonohat-licht-laerche-g30",
+    "groesse": "Lichtdurchlass (Globalstrahlung) unter laerche bei 30 m²/ha Grundfläche (Einparametermodell)",
+    "wert": 4.2,
+    "einheit": "% des Freilands",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "Tab. II (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus b; gilt für überwiegend junge, gleichaltrige Bestände"
+  },
+  {
+    "id": "slp-sonohat-licht-laerche-g40",
+    "groesse": "Lichtdurchlass (Globalstrahlung) unter laerche bei 40 m²/ha Grundfläche (Einparametermodell)",
+    "wert": 1.5,
+    "einheit": "% des Freilands",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "Tab. II (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus b; gilt für überwiegend junge, gleichaltrige Bestände"
+  },
+  {
+    "id": "slp-sonohat-licht-laerche-g50",
+    "groesse": "Lichtdurchlass (Globalstrahlung) unter laerche bei 50 m²/ha Grundfläche (Einparametermodell)",
+    "wert": 0.5,
+    "einheit": "% des Freilands",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "Tab. II (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus b; gilt für überwiegend junge, gleichaltrige Bestände"
+  },
+  {
+    "id": "slp-sonohat-b-kiefer",
+    "groesse": "Grundflächenbezogener Extinktionskoeffizient b in T = exp(−b·G), kiefer (Einparametermodell, Globalstrahlung)",
+    "wert": 0.0477,
+    "einheit": "ha/m²",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "S. 634–635, Tab. II",
+    "status": "belegt",
+    "anmerkung": "Standardfehler 0,002; bereinigtes R² 0,731"
+  },
+  {
+    "id": "slp-sonohat-licht-kiefer-g15",
+    "groesse": "Lichtdurchlass (Globalstrahlung) unter kiefer bei 15 m²/ha Grundfläche (Einparametermodell)",
+    "wert": 48.9,
+    "einheit": "% des Freilands",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "Tab. II (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus b; gilt für überwiegend junge, gleichaltrige Bestände"
+  },
+  {
+    "id": "slp-sonohat-licht-kiefer-g20",
+    "groesse": "Lichtdurchlass (Globalstrahlung) unter kiefer bei 20 m²/ha Grundfläche (Einparametermodell)",
+    "wert": 38.5,
+    "einheit": "% des Freilands",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "Tab. II (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus b; gilt für überwiegend junge, gleichaltrige Bestände"
+  },
+  {
+    "id": "slp-sonohat-licht-kiefer-g30",
+    "groesse": "Lichtdurchlass (Globalstrahlung) unter kiefer bei 30 m²/ha Grundfläche (Einparametermodell)",
+    "wert": 23.9,
+    "einheit": "% des Freilands",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "Tab. II (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus b; gilt für überwiegend junge, gleichaltrige Bestände"
+  },
+  {
+    "id": "slp-sonohat-licht-kiefer-g40",
+    "groesse": "Lichtdurchlass (Globalstrahlung) unter kiefer bei 40 m²/ha Grundfläche (Einparametermodell)",
+    "wert": 14.8,
+    "einheit": "% des Freilands",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "Tab. II (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus b; gilt für überwiegend junge, gleichaltrige Bestände"
+  },
+  {
+    "id": "slp-sonohat-licht-kiefer-g50",
+    "groesse": "Lichtdurchlass (Globalstrahlung) unter kiefer bei 50 m²/ha Grundfläche (Einparametermodell)",
+    "wert": 9.2,
+    "einheit": "% des Freilands",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "Tab. II (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus b; gilt für überwiegend junge, gleichaltrige Bestände"
+  },
+  {
+    "id": "slp-sonohat-3s-bstern-fichte",
+    "groesse": "Extinktionskoeffizient b* im Alter 20 Jahre (Modell 3S), fichte",
+    "wert": 0.0876,
+    "einheit": "ha/m²",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "S. 635, Tab. II",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-sonohat-3s-z-fichte",
+    "groesse": "Altersabnahme z des Extinktionskoeffizienten, b = b*·exp(−z·(Alter − 20)) (Modell 3S), fichte",
+    "wert": 0.01161,
+    "einheit": "1/a",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "S. 635, Tab. II",
+    "status": "belegt",
+    "anmerkung": "Für Fichte (20–36 Jahre) und Douglasie (18–31 Jahre) über das Datenalter hinaus nicht gedeckt"
+  },
+  {
+    "id": "slp-sonohat-3s-bstern-douglasie",
+    "groesse": "Extinktionskoeffizient b* im Alter 20 Jahre (Modell 3S), douglasie",
+    "wert": 0.0939,
+    "einheit": "ha/m²",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "S. 635, Tab. II",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-sonohat-3s-z-douglasie",
+    "groesse": "Altersabnahme z des Extinktionskoeffizienten, b = b*·exp(−z·(Alter − 20)) (Modell 3S), douglasie",
+    "wert": 0.00568,
+    "einheit": "1/a",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "S. 635, Tab. II",
+    "status": "belegt",
+    "anmerkung": "Für Fichte (20–36 Jahre) und Douglasie (18–31 Jahre) über das Datenalter hinaus nicht gedeckt"
+  },
+  {
+    "id": "slp-sonohat-3s-bstern-laerche",
+    "groesse": "Extinktionskoeffizient b* im Alter 20 Jahre (Modell 3S), laerche",
+    "wert": 0.1131,
+    "einheit": "ha/m²",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "S. 635, Tab. II",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-sonohat-3s-z-laerche",
+    "groesse": "Altersabnahme z des Extinktionskoeffizienten, b = b*·exp(−z·(Alter − 20)) (Modell 3S), laerche",
+    "wert": 0.0121,
+    "einheit": "1/a",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "S. 635, Tab. II",
+    "status": "belegt",
+    "anmerkung": "Für Fichte (20–36 Jahre) und Douglasie (18–31 Jahre) über das Datenalter hinaus nicht gedeckt"
+  },
+  {
+    "id": "slp-sonohat-3s-bstern-kiefer",
+    "groesse": "Extinktionskoeffizient b* im Alter 20 Jahre (Modell 3S), kiefer",
+    "wert": 0.0748,
+    "einheit": "ha/m²",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "S. 635, Tab. II",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-sonohat-3s-z-kiefer",
+    "groesse": "Altersabnahme z des Extinktionskoeffizienten, b = b*·exp(−z·(Alter − 20)) (Modell 3S), kiefer",
+    "wert": 0.0148,
+    "einheit": "1/a",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "S. 635, Tab. II",
+    "status": "belegt",
+    "anmerkung": "Für Fichte (20–36 Jahre) und Douglasie (18–31 Jahre) über das Datenalter hinaus nicht gedeckt"
+  },
+  {
+    "id": "slp-sonohat-3s-kiefer-alter60-100",
+    "groesse": "Extinktionskoeffizient Kiefer im Alter 60 / 100 Jahre (Modell 3S, ohne Durchforstung)",
+    "wert": 0.041,
+    "spanne": [
+      0.023,
+      0.041
+    ],
+    "einheit": "ha/m²",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "Tab. II (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Vergleich: aus Ligot u. a. 2016 abgeleitet 0,034 (vm-licht-grundflaeche-koeff-kiefer)"
+  },
+  {
+    "id": "slp-sonohat-3s-laerche-alter60-100",
+    "groesse": "Extinktionskoeffizient Lärche im Alter 60 / 100 Jahre (Modell 3S)",
+    "wert": 0.07,
+    "spanne": [
+      0.043,
+      0.07
+    ],
+    "einheit": "ha/m²",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "Tab. II (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Daten bis 92 Jahre (7 Bestände gleichen Alters)"
+  },
+  {
+    "id": "slp-sonohat-durchforstungskorrektur",
+    "groesse": "Durchforstungskorrektur des Extinktionskoeffizienten (für alle Arten): Faktor 1 − 0,3·ΔG·exp(−0,5·τ), ΔG = I/(1 − I)",
+    "wert": 0.3,
+    "einheit": "–",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "S. 637, Gl. 7",
+    "status": "belegt",
+    "anmerkung": "Wert = Vorfaktor 0,3; Abklingrate 0,5 je Jahr. Beispiel (eigene Rechnung): I = 0,3 ergibt Faktor 0,87 direkt nach dem Eingriff, 0,97 nach drei Jahren"
+  },
+  {
+    "id": "slp-sonohat-3s-r2-gepoolt",
+    "groesse": "Bereinigtes R² des Modells 3S, alle Arten",
+    "wert": 0.88,
+    "einheit": "–",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "Tab. II",
+    "status": "belegt",
+    "anmerkung": "je Art 0,73–0,87; mittlerer Fehler auf Prüfdaten 1,5–4,9 Prozentpunkte (Tab. III)"
+  },
+  {
+    "id": "slp-sonohat-anteil-g-erklaert",
+    "groesse": "Anteil der Streuung des Lichtdurchlasses, den die Grundfläche allein erklärt (Douglasie, Fichte, Lärche, Kiefer)",
+    "spanne": [
+      27,
+      71
+    ],
+    "einheit": "%",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "S. 632, Tab. I",
+    "status": "belegt",
+    "anmerkung": "Douglasie 66, Fichte 51, Lärche 27, Kiefer 71"
+  },
+  {
+    "id": "slp-sonohat-beispiel-alter-g20",
+    "groesse": "Lichtdurchlass bei 20 m²/ha in 20 gegenüber 80 Jahre alten Beständen (Modell 3S, Beispiel der Autoren)",
+    "spanne": [
+      5,
+      40
+    ],
+    "einheit": "% des Freilands",
+    "geltung": "Frankreich und Belgien (gleichaltrige Nadelholzbestände, 45–50° N)",
+    "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
+    "fundstelle": "S. 637, Abb. 6",
+    "status": "belegt",
+    "anmerkung": "von 5 % (20 Jahre) bis über 40 % (80 Jahre)"
+  },
+  {
+    "id": "slp-huelsmann-datensaetze-buche",
+    "groesse": "Datensätze Buche (davon tot) im Mortalitätsmodell",
+    "wert": 26645,
+    "einheit": "Datensätze",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "S. 524, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "4.018 tot; 40 Reservate, 118 Dauerflächen"
+  },
+  {
+    "id": "slp-huelsmann-flaechengroesse",
+    "groesse": "Größe der Dauerflächen in den Naturwaldreservaten",
+    "spanne": [
+      0.03,
+      3.47
+    ],
+    "einheit": "ha",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "S. 523",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-huelsmann-nutzungsfreie-zeit",
+    "groesse": "Dauer ohne Nutzung in den meisten Reservaten (Ausnahme Derborence und Scatle über 200 Jahre)",
+    "wert": 60,
+    "einheit": "Jahre",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "S. 533",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-huelsmann-auc-buche",
+    "groesse": "Trennschärfe (AUC) des Mortalitätsmodells Buche",
+    "wert": 0.814,
+    "einheit": "–",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "S. 529, Tab. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "slp-huelsmann-abweichung-rate-buche",
+    "groesse": "Mittlere absolute Abweichung vorhergesagter von beobachteter Jahresrate je Inventur, Buche",
+    "wert": 0.5,
+    "einheit": "Prozentpunkte",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "S. 529, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "über alle Arten 0,4–4,6 Prozentpunkte"
+  },
+  {
+    "id": "slp-huelsmann-forclim-buche-grundflaeche",
+    "groesse": "Relative Überschätzung der Buchen-Grundfläche im Waldmodell ForClim mit den neuen Mortalitätsfunktionen (Kurzzeitläufe, 28 Flächen)",
+    "wert": 33,
+    "einheit": "%",
+    "geltung": "Schweiz (13 Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "S. 530, Tab. 4",
+    "status": "belegt",
+    "anmerkung": "33,1 % (Mittelwerte der Parameter), 32,5 % (gezogene Parameter); alte Formulierung 5,7 %"
+  },
+  {
+    "id": "slp-huelsmann-forclim-buche-tote",
+    "groesse": "Unterschätzung der Zahl toter Buchen im Waldmodell ForClim mit den neuen Mortalitätsfunktionen",
+    "wert": 60,
+    "spanne": [
+      58,
+      63
+    ],
+    "einheit": "%",
+    "geltung": "Schweiz (13 Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "S. 530, Tab. 4",
+    "status": "belegt",
+    "anmerkung": "vor allem Buchen unter 20 cm BHD; Ursache: überschätzter relativer Zuwachs kleiner Buchen im Waldmodell (S. 536)"
+  },
+  {
+    "id": "slp-huelsmann-problembereich-bhd",
+    "groesse": "BHD-Bereiche, in denen die empirischen Mortalitätsfunktionen im Waldmodell besonders schlecht arbeiten (unter 10 und über 60 cm)",
+    "spanne": [
+      10,
+      60
+    ],
+    "einheit": "cm",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "S. 536",
+    "status": "belegt"
+  }
+]

@@ -31,3 +31,27 @@ Artspezifische Einzelbaum-Mortalitätsmodelle (logistisch, aus BHD und relativem
 ## Grenzen
 
 Naturwaldreservate ohne Nutzung, überwiegend Schweiz; Koeffizienten nur im nicht gelesenen Anhang. Ein Modell, das relBAI braucht, setzt ein Zuwachsmodell voraus, das auch für unterdrückte Bäume plausible Werte liefert. Die Kalibrierdaten liegen nach Suchergebnis auf EnviDat (nicht geprüft).
+
+## Ergänzungen aus dem Artikel (zweite Lesung 2026-12-19, ohne Anhang S1)
+
+Gelesen wurde der Artikel S. 522–540 einschließlich Tab. 1–4 und der Abbildungsunterschriften; der Anhang S1 (Tab. S2–S6, Abb. S1–S6, darin die Koeffizienten) und die Anhänge S2–S3 nicht.
+
+**Daten**
+
+- Dauerflächen 0,03–3,47 ha; drei Flächen mit Großereignis (mindestens 80 % der Bäume in 10 Jahren tot, Ursache eindeutig) ausgeschlossen; nur Flächen mit mindestens 20 Bäumen der Art und Arten auf mindestens 10 Flächen (S. 523–524).
+- Buche: 26.645 Datensätze (6.899 aus Niedersachsen, 19.746 aus der Schweiz), davon 4.018 tot, 40 Reservate, 118 Flächen; Fichte 12.965 / 2.209 tot; Esche 7.645 / 1.715; Hainbuche 5.789 / 1.283; Trauben-/Stieleiche 7.250 / 1.536 (S. 524, Tab. 1).
+- 8,8 % der Datensätze haben einen relativen Grundflächenzuwachs von null; 26,5 % der Bäume gehen mehrfach ein (S. 524).
+- Die meisten Reservate sind erst etwa 60 Jahre ungenutzt; nur Derborence und Scatle über 200 Jahre (S. 533).
+
+**Ergebnisse**
+
+- Am häufigsten gewählt: ln(BHD) + log10(relBAI) + quadratischer Zuwachsterm (10 Arten); bei keiner Art ein quadratischer BHD-Term, also keine U-Kurve, sondern umgekehrt J-förmig über BHD und Zuwachs (S. 527, S. 532–533).
+- Vier Muster (S. 527, S. 532–533): (1) niedrige Sterblichkeit, schwacher Einfluss von Größe und Zuwachs: Tanne, Buche, Fichte, Winterlinde u. a. (langlebige Schattbaumarten); (2) hohe Sterblichkeit auch großer Bäume, starker Zuwachseinfluss: Pioniere (Grauerle, Birke, Hasel, Mehlbeere); (3) starker Einfluss von Größe und Zuwachs: Bergahorn, Waldkiefer, Flaum- und Trauben-/Stieleiche; (4) mittlerer Einfluss: Feldahorn, Hainbuche, Esche.
+- Zusatzgrößen nur bei wenigen Arten; Grundfläche (Grauerle, Trauben-/Stieleiche) und mittlerer BHD (Fichte) erhöhen die Sterblichkeit (S. 527–529).
+- Buche: AUC 0,814, mittlere absolute Abweichung der vorhergesagten von der beobachteten Jahresrate je Inventur 0,5 Prozentpunkte (relativ 0,36); über alle Arten 0,4–4,6 Prozentpunkte (S. 529–530, Tab. 3).
+- Die Trennschärfe sinkt bei den meisten Arten mit dem BHD; die Modelle erfassen vor allem das konkurrenzbedingte Sterben kleiner Bäume (S. 530, S. 535).
+- Im Waldmodell ForClim (28 Flächen in 13 Schweizer Reservaten, mindestens 35 Jahre Beobachtung): Buchen-Grundfläche um gut 30 % überschätzt (Fehler über 11 m²/ha) gegenüber 6 % mit der alten Formulierung; Zahl toter Buchen um rund 60 % unterschätzt, vor allem unter 20 cm BHD. Ursache nach den Autoren: Das Waldmodell überschätzt den relativen Zuwachs kleiner Buchen, und ein zuwachsgesteuertes Sterbemodell übernimmt diesen Fehler (S. 530, S. 536, Tab. 4).
+- Schwierig sind Bäume unter 10 cm und über 60 cm BHD (Extrapolation; ForClim startet Bäume mit 1,27 cm, die Inventuren mit 4 bzw. 7 cm) (S. 526, S. 536).
+- In 1500-jährigen Läufen erreichten Buchen über 280 cm BHD (Bern), Fichten wurden bei 115 cm gekappt; die Autoren empfehlen für Waldmodelle eine U-förmige Funktion mit theoretischer Ergänzung (zum Beispiel einem Höchst-BHD), damit sehr große Bäume nicht unbegrenzt überleben, und eine Verfeinerung für kleine Bäume aus Verjüngungsaufnahmen (S. 531, S. 536).
+
+**Bedeutung für den Kern (eigene Wertung):** Wer das Sterben über den Zuwachs steuert, muss zuerst den Zuwachs unterdrückter Bäume treffen; sonst sterben sie zu selten. Für alte Buchen fehlt in Reservatsdaten das Ansteigen der Sterblichkeit, das Holzwarth u. a. 2013 im Hainich fanden. Kennzahlen: `slp-huelsmann-*` in `wissen/zahlen/sterben-licht-plenterwald.json`.
