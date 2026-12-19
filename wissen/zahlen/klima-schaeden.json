@@ -2518,5 +2518,123 @@
     "quelle": "thueringenforst-2022-waldschutzinfo-sturm",
     "fundstelle": "S. 1",
     "status": "belegt"
+  },
+  {
+    "id": "schadholz-kalamitaet-2018-2020-laenderschaetzung-de",
+    "groesse": "Kalamitätsholz 2018–2020, Schätzung der Länder (Stand Juni 2020)",
+    "wert": 176.8,
+    "einheit": "Mio. Efm",
+    "bezugsjahr": "2018-2020",
+    "geltung": "Deutschland",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "S. 52 (S. 38 gerundet 178 Mio. m³)",
+    "status": "schaetzung",
+    "anmerkung": "nach BMEL 2020; schließt noch nicht eingeschlagenes Holz ein, daher höher als die Summe der Einschlagsstatistik"
+  },
+  {
+    "id": "wiederbewaldungsflaeche-2018-2020-laenderschaetzung-de",
+    "groesse": "Wiederzubewaldende Fläche nach Schäden 2018–2020, Schätzung der Länder (Stand Juni 2020)",
+    "wert": 284500,
+    "einheit": "ha",
+    "bezugsjahr": "2018-2020",
+    "geltung": "Deutschland",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "S. 52 (S. 38 gerundet 285.000 ha)",
+    "status": "schaetzung"
+  },
+  {
+    "id": "schadholz-stehend-2020-08-de",
+    "groesse": "Noch im Wald stehendes Schadholz, Stand August 2020 (nach Thünen-Institut)",
+    "wert": 37,
+    "einheit": "Mio. m³",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "S. 38",
+    "status": "schaetzung"
+  },
+  {
+    "id": "schaden-wbw-gesamt-2018-2020-de",
+    "groesse": "Wirtschaftlicher Schaden der Forstbetriebe 2018–2020 (Möhring et al. 2021)",
+    "wert": 12753,
+    "einheit": "Mio. €",
+    "bezugsjahr": "2018-2020",
+    "geltung": "Deutschland, alle Eigentumsarten",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "Tab. 2, S. 53",
+    "status": "schaetzung",
+    "anmerkung": "etwa das Zehnfache des jährlichen Reinertrags von 1,32 Mrd. €; Originalstudie nicht gelesen"
+  },
+  {
+    "id": "schaden-wbw-anteil-kalamitaetsnutzung-2018-2020-de",
+    "groesse": "Anteil Mindererlöse und Mehrkosten der Kalamitätsnutzung am Schaden 2018–2020",
+    "wert": 31,
+    "einheit": "%",
+    "bezugsjahr": "2018-2020",
+    "geltung": "Deutschland",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "Tab. 2, S. 53",
+    "status": "schaetzung",
+    "anmerkung": "3.891 Mio. €"
+  },
+  {
+    "id": "schaden-wbw-anteil-unverkaeuflich-2018-2020-de",
+    "groesse": "Anteil unverkäufliches Holz am Schaden 2018–2020",
+    "wert": 9,
+    "einheit": "%",
+    "bezugsjahr": "2018-2020",
+    "geltung": "Deutschland",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "Tab. 2, S. 53",
+    "status": "schaetzung",
+    "anmerkung": "1.154 Mio. €"
+  },
+  {
+    "id": "schaden-wbw-anteil-hiebsunreife-2018-2020-de",
+    "groesse": "Anteil Hiebsunreife am Schaden 2018–2020",
+    "wert": 18,
+    "einheit": "%",
+    "bezugsjahr": "2018-2020",
+    "geltung": "Deutschland",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "Tab. 2, S. 53",
+    "status": "schaetzung",
+    "anmerkung": "2.275 Mio. €"
+  },
+  {
+    "id": "schaden-wbw-anteil-wiederbewaldung-2018-2020-de",
+    "groesse": "Anteil Mehrkosten der Wiederbewaldung am Schaden 2018–2020",
+    "wert": 11,
+    "einheit": "%",
+    "bezugsjahr": "2018-2020",
+    "geltung": "Deutschland",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "Tab. 2, S. 53",
+    "status": "schaetzung",
+    "anmerkung": "1.364 Mio. €"
+  },
+  {
+    "id": "schaden-wbw-anteil-verwaltung-2018-2020-de",
+    "groesse": "Anteil Verwaltungskosten am Schaden 2018–2020",
+    "wert": 5,
+    "einheit": "%",
+    "bezugsjahr": "2018-2020",
+    "geltung": "Deutschland",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "Tab. 2, S. 53",
+    "status": "schaetzung",
+    "anmerkung": "587 Mio. €"
+  },
+  {
+    "id": "schaden-wbw-anteil-wertzuwachs-2018-2020-de",
+    "groesse": "Anteil entgangener Wertzuwachs am Schaden 2018–2020",
+    "wert": 27,
+    "einheit": "%",
+    "bezugsjahr": "2018-2020",
+    "geltung": "Deutschland",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "Tab. 2, S. 53",
+    "status": "schaetzung",
+    "anmerkung": "3.481 Mio. €"
   }
 ]

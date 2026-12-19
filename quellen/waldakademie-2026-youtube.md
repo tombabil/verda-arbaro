@@ -24,7 +24,7 @@ Kanal der privaten Bildungseinrichtung um den Förster und Bestsellerautor Peter
 
 ## Interessenlage
 
-Kommerzielles Bildungs- und Medienunternehmen; Videos werben zugleich für Kurse, Bücher und Schutzprojekte. Fachliche Kritik an Wohllebens Darstellungen: siehe karst-2023-mykorrhiza-netzwerke, uni-goettingen-2023-pm-pflanzen-vermenschlichen, waldwissen-2017-rezension-halbe.
+Kommerzielles Bildungs- und Medienunternehmen; Videos werben zugleich für Kurse, Bücher und Schutzprojekte. Fachliche Kritik an Wohllebens Darstellungen: siehe karst-2023-mykorrhiza-netzwerke, robinson-2024-mother-trees, uni-goettingen-2023-pm-pflanzen-vermenschlichen, waldwissen-2017-rezension-halbe.
 
 ## Grenzen
 

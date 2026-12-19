@@ -3,15 +3,15 @@ titel: Feuersalamander und Salamanderpest (Bsal)
 thema: arten
 status: umstritten
 stand: 2026-12-19
-geltung: Deutschland (Rote Liste, Verbreitung); Lebensweise und Waldbau nach bayerischer Fachpresse; Bsal-Daten Niederlande, Belgien, Eifel; Thüringen nur einzelne Angaben
-quellen: [rlz-2020-feuersalamander, franz-2023-feuersalamander-blw, spitzen-van-der-sluijs-2016-bsal, castro-monzon-2022-bsal-wirte, rlz-2026-artenlisten-saeugetiere-amphibien, tmuen-2024-lage-der-natur-thueringen, lfu-lwf-2022-handbuch-lrt-bayern]
+geltung: Deutschland (Rote Liste, Verbreitung); Thüringen (Rote Liste 2021); Lebensweise und Waldbau nach bayerischer Fachpresse; Bsal-Daten Niederlande, Belgien, Eifel
+quellen: [tlubn-2021-rote-listen-thueringen, rlz-2020-feuersalamander, franz-2023-feuersalamander-blw, spitzen-van-der-sluijs-2016-bsal, castro-monzon-2022-bsal-wirte, rlz-2026-artenlisten-saeugetiere-amphibien, tmuen-2024-lage-der-natur-thueringen, lfu-lwf-2022-handbuch-lrt-bayern]
 ---
 
 # Feuersalamander (*Salamandra salamandra*) und Salamanderpest
 
 ## Kurzfassung
 
-Der Feuersalamander ist unter den heimischen Lurchen am engsten an den Wald gebunden, vor allem an feuchte Buchen- und Buchenmischwälder der Mittelgebirge mit naturnahen Quellbächen [franz-2023-feuersalamander-blw, S. 56–57]. Die Thüringer Mittelgebirge sind flächig und dicht besiedelt; Deutschland trägt für die Art eine hohe Verantwortung [rlz-2020-feuersalamander, S. 1–2]. Bundesweit steht er seit 2020 auf der Vorwarnliste [rlz-2020-feuersalamander, S. 1–2]. Die größte neue Gefahr ist die Salamanderpest, ein aus Ostasien eingeschleppter Hautpilz (*Batrachochytrium salamandrivorans*, kurz Bsal), der in den Niederlanden eine Population innerhalb von sieben Jahren um 99,9 % schrumpfen ließ [spitzen-van-der-sluijs-2016-bsal, S. 1286]. Der Status dieses Eintrags ist „umstritten“, weil die Quellen die bundesweite Gefährdung verschieden angeben (siehe Streitpunkte).
+Der Feuersalamander ist unter den heimischen Lurchen am engsten an den Wald gebunden, vor allem an feuchte Buchen- und Buchenmischwälder der Mittelgebirge mit naturnahen Quellbächen [franz-2023-feuersalamander-blw, S. 56–57]. Die Thüringer Mittelgebirge sind flächig und dicht besiedelt; Deutschland trägt für die Art eine hohe Verantwortung [rlz-2020-feuersalamander, S. 1–2]. Bundesweit steht er seit 2020 auf der Vorwarnliste [rlz-2020-feuersalamander, S. 1–2]; in Thüringen gilt er seit 2021 als gefährdet (2011 noch Vorwarnliste) [tlubn-2021-rote-listen-thueringen, S. 81]. Die größte neue Gefahr ist die Salamanderpest, ein aus Ostasien eingeschleppter Hautpilz (*Batrachochytrium salamandrivorans*, kurz Bsal), der in den Niederlanden eine Population innerhalb von sieben Jahren um 99,9 % schrumpfen ließ [spitzen-van-der-sluijs-2016-bsal, S. 1286]. Der Status dieses Eintrags ist „umstritten“, weil die Quellen die bundesweite Gefährdung verschieden angeben (siehe Streitpunkte).
 
 ## Ansprüche (messbar)
 
@@ -40,16 +40,16 @@ Der Feuersalamander ist unter den heimischen Lurchen am engsten an den Wald gebu
 
 - **Was sie ist:** Ein Chytridpilz, der eine tödliche Hauterkrankung bei Schwanzlurchen auslöst; vermutlich über den Heimtierhandel aus Ostasien eingeschleppt [spitzen-van-der-sluijs-2016-bsal, S. 1286]. Infizierte Feuersalamander sterben oft innerhalb einer Woche; Frösche und Kröten erkranken nicht, können den Pilz aber übertragen [franz-2023-feuersalamander-blw, S. 57].
 - **Wirte im Freiland (Stand 2016):** Feuersalamander, Bergmolch (*Ichthyosaura alpestris*) und Teichmolch (*Lissotriton vulgaris*) [spitzen-van-der-sluijs-2016-bsal, S. 1287]. Die meisten bekannten Wirte gehören zu den Echten Salamandern und Molchen sowie den Lungenlosen Salamandern [castro-monzon-2022-bsal-wirte, Zusammenfassung].
-- **Ausbreitung in Deutschland:** in der Eifel seit mindestens 2004; Massensterben im Ruhrgebiet; 2018 erstmals in Rheinland-Pfalz; inzwischen auch in Bayern [rlz-2020-feuersalamander, S. 2]. In Bayern seit 2020, betroffen sind der Steigerwald und das Unterallgäu [franz-2023-feuersalamander-blw, S. 57]. Ein Nachweis in Thüringen ist in den gelesenen Quellen nicht genannt.
+- **Ausbreitung in Deutschland:** in der Eifel seit mindestens 2004; Massensterben im Ruhrgebiet; 2018 erstmals in Rheinland-Pfalz; inzwischen auch in Bayern [rlz-2020-feuersalamander, S. 2]. In Bayern seit 2020, betroffen sind der Steigerwald und das Unterallgäu [franz-2023-feuersalamander-blw, S. 57]. Nach der Thüringer Roten Liste waren Schwanzlurch-Populationen in Thüringen bis zum Redaktionsschluss 2021 nicht mit Bsal befallen [tlubn-2021-rote-listen-thueringen, S. 80]. Dieselbe Stelle beziffert den Bsal-Verlust in den Niederlanden mit nahezu 95 % der Feuersalamander-Populationen (Martel et al. 2013; Spitzen-van der Sluijs et al. 2013) [tlubn-2021-rote-listen-thueringen, S. 80] – eine andere Bezugsgröße als die 99,9 % Rückgang einer einzelnen Population.
 - **Gegenmittel:** Wirksame Gegenmaßnahmen sind nicht bekannt; wichtigstes Ziel ist, die Ausbreitung zu bremsen: Amphibien nicht anfassen, auf befestigten Wegen bleiben, Hunde anleinen, Gewässer und Ufer nicht betreten [franz-2023-feuersalamander-blw, S. 57]. Hygienemaßnahmen sollen in allen Feuersalamander-Gebieten gelten [rlz-2020-feuersalamander, S. 3].
 
 ## Schutzstatus
 
 - **Rote Liste Deutschland 2020:** Vorwarnliste (V), Verschlechterung gegenüber der vorigen Liste; Bsal ist als Risikofaktor genannt, ging aber noch nicht in die Einstufung ein [rlz-2020-feuersalamander, S. 1–2; rlz-2026-artenlisten-saeugetiere-amphibien, Listenseite Amphibien].
 - **Rote Liste Bayern:** gefährdet [franz-2023-feuersalamander-blw, S. 56–57].
-- **Rote Liste Thüringen:** nicht ermittelt; die Thüringer Liste 2021 war nicht zugänglich. Nach dem Bericht zur Lage der Natur sind 13 der 19 Thüringer Lurcharten gefährdet [tmuen-2024-lage-der-natur-thueringen, S. 57]; ob der Feuersalamander dazugehört, sagt der Bericht nicht.
+- **Rote Liste Thüringen 2021:** gefährdet (3), gegenüber 2011 (Vorwarnliste) hochgestuft, ebenso der Bergmolch [tlubn-2021-rote-listen-thueringen, S. 81]. Bestand „mäßig häufig“, langfristig starker Rückgang, kurzfristig mäßige Abnahme, keine Risikofaktoren angesetzt [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]. In der Tabelle des Kapitels mit dem Zusatz „A“ (Arealrand verläuft durch Thüringen) [tlubn-2021-rote-listen-thueringen, S. 82]. Damit gehört er zu den 13 von 19 gefährdeten Lurcharten Thüringens [tmuen-2024-lage-der-natur-thueringen, S. 57; tlubn-2021-rote-listen-thueringen, S. 81]. Als einzige heimische Lurchart pflanzt er sich bevorzugt in Fließgewässern fort [tlubn-2021-rote-listen-thueringen, S. 81].
 - **Gesetzlich:** nach Bundesartenschutzverordnung und Bundesnaturschutzgesetz besonders geschützt [franz-2023-feuersalamander-blw, S. 57].
-- **Bestandstrend Thüringen:** Fachleute schätzen die Entwicklung in Thüringen negativ ein [rlz-2020-feuersalamander, S. 2]. Ein Projekt im Bundesprogramm Biologische Vielfalt im Thüringer Wald (2011–2017) hat Schutzmaßnahmen erprobt [rlz-2020-feuersalamander, S. 3; tmuen-2024-lage-der-natur-thueringen, S. 98].
+- **Bestandstrend Thüringen:** Fachleute schätzen die Entwicklung in Thüringen negativ ein [rlz-2020-feuersalamander, S. 2]; die Thüringer Liste bewertet den kurzfristigen Trend als mäßige Abnahme [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]. Langjährige Monitoringdaten gibt es nach dem Lurchkapitel für eine Population in Ostthüringen (Seifert 1991, 2005); Grundlage der Liste sind vor allem die Landesdatenbank, das FFH-Monitoring 2011–2013 und 2016–2018 und ein landesweites Amphibienmonitoring 2016–2018 im 10-km-Raster [tlubn-2021-rote-listen-thueringen, S. 80–81]. Ein Projekt im Bundesprogramm Biologische Vielfalt im Thüringer Wald (2011–2017) hat Schutzmaßnahmen erprobt [rlz-2020-feuersalamander, S. 3; tmuen-2024-lage-der-natur-thueringen, S. 98].
 
 ## Gefährdungen im Wald
 
@@ -78,7 +78,7 @@ Der Feuersalamander ist unter den heimischen Lurchen am engsten an den Wald gebu
 
 ## Offene Fragen
 
-- Thüringer Rote-Liste-Kategorie (Liste 2021) und Thüringer Verbreitungsdaten.
-- Gibt es Bsal-Nachweise in Thüringen oder ein Monitoring?
+- Thüringer Verbreitungsdaten (Rasterkarten) und Ergebnisse des Landesmonitorings Amphibien 2016–2018.
+- Gibt es seit 2021 Bsal-Nachweise in Thüringen oder ein gezieltes Bsal-Monitoring? (Stand Rote Liste 2021: kein Befall.)
 - Ergebnisse des Thüringer BPBV-Projekts (2011–2017): Maßnahmen und Wirkung.
 - Die Bsal-Übersicht von Lötters et al. (2020) wurde nicht gelesen (siehe Literaturwunsch).

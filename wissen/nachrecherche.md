@@ -50,7 +50,7 @@ Am 19.12.2026 waren landesrecht.thueringen.de (zeitweise), gesetze-im-internet.d
 
 Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an Captcha, Bot-Schutz, HTTP 403/404/429 oder Zeitüberschreitung. Keine Sperre umgehen; von Hand abrufen und dann Steckbrief anlegen oder ergänzen.
 
-- **TLUBN, Rote Listen Thüringen 2021** (Fritzlar et al. 2021, Naturschutzreport 30; Captcha): Kategorien für Brutvögel, Fledermäuse, Wildkatze, Luchs, Feuersalamander, Urwaldrelikt-Käfer, Totholzpilze und Waldgesellschaften. Ziel: `arten/rote-liste-thueringen-waldarten.md` (offen), `arten/feuersalamander.md`, Waldtypen-Einträge.
+- ~~**TLUBN, Rote Listen Thüringen 2021** (Fritzlar et al. 2021, Naturschutzreport 30): Kategorien für Brutvögel, Fledermäuse, Wildkatze, Luchs, Feuersalamander, Urwaldrelikt-Käfer, Totholzpilze und Waldgesellschaften~~ – Gesamttabelle der Gefährdungsanalyse und die Wirbeltierkapitel ausgewertet, dazu der ausführliche Fledermausbericht (Steckbriefe `tlubn-2021-rote-listen-thueringen`, `ift-2021-bericht-rote-liste-fledermaeuse`); eingearbeitet in `arten/rote-liste-thueringen-waldarten.md` (jetzt „belegt“), die Artporträts und die Waldtypen-Einträge. Neue offene Punkte siehe 4.4.
 - **Thünen-Institut:** BWI-2022-Ergebnisdatenbank und -Broschüre (Totholz nach Zersetzungsgrad und Durchmesser, Verbiss je Baumart, Vorrat je Baumart Thüringen, Altersklassen Thüringen, Flächen Nieder- und Mittelwald), Thünen-Atlas (offline bis etwa Ende Q1 2027), Baumartenkarte (nur auf Anfrage), OpenAgrar.
 - **Thüringer Ministerien hinter Captcha:** Waldzustandsberichte Thüringen 2023–2025, Landesprogramm Extremwetter (ThürStAnz Nr. 30/2024), Richtlinie Waldumweltmaßnahmen vom 24.01.2024 mit Anlagen 1–3 (Fördersätze), Hinweisschreiben TMUENF vom 05.02.2026, Seite „KlimaZukunft Thüringen“ (TLUBN), Bürgerportal zu wildem Müll (HTTP 403).
 - **TLUBN-PDFs, die HTML statt PDF lieferten:** Liste der Wald-Lebensraumtypen mit Flächen, Vergleich der Erhaltungszustände 2013/2019.
@@ -61,8 +61,8 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - **e-periodica (SZF, Bot-Verifikation):** Knoke 2009 (SZF 160: 152–161), Zingg et al. bzw. Bachofen 2009 (SZF 160(6): 162–174), U. E. Schmidt 2009.
 - **afs-journal/HAL (Captcha):** Schütz 2006, Ann. For. Sci. 63 (Werte bisher nur als Zitat aus Hessenmöller et al. 2018).
 - **Brang et al. 2014** (Forestry 87, CC BY; HTTP 403) und **Schütz 2002** (Forestry 75).
-- **Pretzsch 2014** (Europe PMC 403), **Mitchell 2005** (Wiley 403), **Robinson et al. 2024** (Kopien hinter Bot-Schutz; Lizenz cc-by-nc-nd, siehe 1.4).
-- **WBW-Gutachten 2019** zur Risikovorsorge (NW-FVA-Link 404) und **WBW-Gutachten 2021** (Bundestag-PDF beschädigt, BMEL-Abruf ohne Antwort).
+- ~~**Pretzsch 2014** (Europe PMC 403)~~ – Steckbrief `pretzsch-2014-wachstum-beschleunigt`; eingearbeitet in `oekonomie/ertragstafeln-ertragsklassen.md` und `oekonomie/zuwachs-und-nutzung-bwi4.md`. ~~**Mitchell 2005**~~ – Steckbrief `mitchell-2005-urwald-offenheit`; eingearbeitet in `rewilding/grossherbivoren-hypothese.md` (Sekundärbeleg über Zanon et al. 2018 durch Primärbeleg ergänzt, Zahlen in `zahlen/rewilding.json`). ~~**Robinson et al. 2024**~~ – Autorenfassung gelesen, Steckbrief `robinson-2024-mother-trees` (Lizenz siehe 1.4).
+- **WBW-Gutachten 2019** zur Risikovorsorge (NW-FVA-Link 404). ~~**WBW-Gutachten 2021**~~: Steckbrief `wbw-2021-anpassung-klimawandel`; eingearbeitet in `klima-schaeden/baumarteneignung-klimawandel.md`, `klima-schaeden/nichtheimische-baumarten.md`, `klima-schaeden/schadholz-kalamitaet-2018-2025.md`, `waldbau/verjuengung-naturverjuengung-saat-pflanzung-voranbau.md`, `wild-jagd/wildeinfluss-verjuengung.md`, `rewilding/wildnisziele-nbs.md`, `oekonomie/foerderung-thueringen-und-bund.md`, `oekonomie/co2-klimaschutzprojekte.md`, `alltag/versicherungen.md` (Zahlen in `zahlen/klima-schaeden.json`, `schadfaktoren-klimaprojektionen.json`, `waldbau.json`, `oekonomie.json`, `rewilding.json`).
 - **DWD-Copyright-Seite** (404): Lizenz der Klimaatlas- und ESGF-Projektionsdaten (Steckbriefe stehen auf „unbekannt“).
 - **Spitzen-van der Sluijs 2016 (EID/CDC):** Artikelseite nur mit JavaScript, Copyright-Seite 404. Lizenz „gemeinfrei“ an der Quelle bestätigen oder auf „unbekannt“ setzen.
 - **forst-erklaert.de**, ULD-Hinweise Schleswig-Holstein zu Wildkameras, FVA-Richtlinie Waldentwicklungstypen BW 2014 (404, neue Adresse suchen).
@@ -75,8 +75,8 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - Eckelt et al. (2017/2018): aktualisierte Liste der Urwaldreliktarten. Grund: `oekologie/xylobionte-kaefer-urwaldrelikte.md` und `arten/hainich-urwaldrelikt-kaefer-totholzpilze.md` beruhen auf der Liste 2005; Kategorien der vier Hainich-Reliktarten.
 - Weigel, A.; Apfel, W. (2011): Holzkäfer des Nationalparks Hainich (Erforschen Band 2). Grund: vollständige Artenliste und Rote-Liste-Status.
 - Bässler, C.; Müller, J. (2010): *Antrodiella citrinella*. Grund: EFI-Buch nennt 140, über 120 und über 100 m³/ha.
-- Robinson, Ammer, Polle et al. (2024): Trends in Plant Science 29(1): 20–31. Grund: Primärquelle der Kritik an Wohlleben und Simard; bisher nur über Pressemitteilung belegt.
-- Bushart, M.; Suck, R. (2008): Potentielle natürliche Vegetation Thüringens. Grund: PNV-Flächenanteile.
+- ~~Robinson, Ammer, Polle et al. (2024): Trends in Plant Science 29(1): 20–31. Grund: Primärquelle der Kritik an Wohlleben und Simard; bisher nur über Pressemitteilung belegt.~~ – Steckbrief `robinson-2024-mother-trees` (Seitenangaben nach der Autorenfassung); Einzelbelege in `oekologie/medien-uebersicht.md`, Abschnitt Streitpunkte. Offen: Abgleich der Seitenzahlen und der Autorenzahl (35 in der Autorenfassung, 32 laut Pressemitteilung) mit der Zeitschriftenfassung.
+- ~~Bushart, M.; Suck, R. (2008): Potentielle natürliche Vegetation Thüringens. Grund: PNV-Flächenanteile.~~ – Steckbrief `bushart-suck-2008-pnv-thueringen`; Überblickseintrag `waldtypen/pnv-thueringen.md`, PNV-Abschnitte in allen Thüringer Waldtyp-Einträgen, Kennzahlen `pnv-*` in `zahlen/waldtypen-thueringen.json`.
 - Weber (1924): Der Dauerwaldgedanke Möllers – eine Erwiderung (DOI 10.1007/BF02391471); dazu Möllers Aufsatz 1920 (Z. f. Forst- und Jagdwesen) und die 2. Auflage „Dauerwaldwirtschaft“. Grund: zeitgenössische Kritik (Busse, Schade, Trebeljahr, Hiß) bisher nur aus Möllers eigener Darstellung.
 - Wäldchen et al. (2013). Grund: Primärquelle für 5.000 ha Buchenplenterwald im Hainich-Dün (Gegenwert 10.000 ha, siehe 2.2).
 - Wirth (2007): Diplomarbeit Schadprozente beim Vorliefern (Seilschlepper 11,5 %, Pferd 5,6 %). Grund: nur Sekundärzitat bei Runkel 2022.
@@ -89,12 +89,12 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - Wotschikowsky (2013) und Gärtner & Noack (2009): Primärquellen der Lausitzer Wolfszahlen; ohne sie bleibt `lit-wolf-losung-lausitz-reh` offen.
 - Thiesmeier: Feuersalamander-Monografie. Grund: Larvenzahl, Larvenzeit, Höchstalter stehen auf „schaetzung“.
 - Lötters et al. (2020): Bsal-Übersicht.
-- Kamp (2022): Fläche aktiver Niederwälder; Reitenspieß & Borchert (2007): Mittelwald-Gutachten.
+- ~~Kamp (2022): Fläche aktiver Niederwälder~~ – Steckbrief `kamp-2022-niederwald-deutschland` (Lizenz siehe 1.4); eingearbeitet in `waldbau/niederwald-mittelwald.md` und `zahlen/betriebsformen-versicherung-einnahmen.json` (Präfix `bvei-kamp-`). Korrektur: Die bei Mölder & Schmidt 2023 zitierten „unter 12.000 ha aktiver Niederwald“ entsprechen der Summe aus rund 6.400 ha Nieder- und rund 5.000 ha Mittelwald (Kennzahl `bvei-niederwald-aktiv-de` mit `verweis`). Offen: Thüringen behandelt der Artikel nicht; seine übernommenen Mittelwald- und Länderzahlen (Vollmuth 2021, Hesmer 1937, Albrecht & Müller 2008, Borchert 2007, Helfrich & Konold 2010) sind nicht an den Vorlagen geprüft. Reitenspieß & Borchert (2007): Mittelwald-Gutachten (weiter offen).
 - DVGW-Regelwerk: Schutzstreifenbreiten für Gas- und Wasserleitungen.
 
 ### 1.4 Formales und Werkzeug
 
-- **Lizenz cc-by-nc-nd:** `quellen/dwd-2024-klimareport-mitteldeutschland.md` steht unter CC BY-NC-ND 4.0, eingetragen ist `cc-by-nc`, weil `werkzeuge/pruefe_wissen.py` (Menge `LIZENZEN`) den Wert nicht kennt. Gleiches Problem bei Robinson et al. 2024. Wert ins Werkzeug aufnehmen und Steckbriefe anpassen; nach README darf daraus nichts wörtlich übernommen werden.
+- **Lizenz cc-by-nc-nd:** `quellen/dwd-2024-klimareport-mitteldeutschland.md` steht unter CC BY-NC-ND 4.0, eingetragen ist `cc-by-nc`, weil `werkzeuge/pruefe_wissen.py` (Menge `LIZENZEN`) den Wert nicht kennt. Gleiches Problem bei Robinson et al. 2024: Das Deckblatt der Autorenfassung nennt nur „© Some rights reserved“, CC BY-NC-ND stammt aus der Vorrecherche und ist am Dokument nicht bestätigt; eingetragen ist vorläufig der strengste vorhandene Wert `urheberrechtlich-geschuetzt` (Vermerk im Steckbrief). Ebenso bei Kamp 2022 (`kamp-2022-niederwald-deutschland`, CC BY-NC-ND 4.0 laut Fußzeile S. 1, eingetragen `urheberrechtlich-geschuetzt` mit Vermerk). Wert ins Werkzeug aufnehmen und Steckbriefe anpassen; nach README darf daraus nichts wörtlich übernommen werden.
 - **Medienübersicht:** `wissen/oekologie/medien-uebersicht.md` hat `thema: medien`, liegt aber in `oekologie/`. Entscheidung des Koordinators: eigener Ordner `wissen/medien/` (dann Verweise in Leseliste, Glossar und anderen Einträgen anpassen) oder so belassen. `wissen/zahlen/youtube-kanaele.json` gibt es nicht; klären, ob jeder Block eine Kennzahlen-Datei braucht.
 - **Ordner `arten/`:** enthält jetzt Feuersalamander, Hainich-Käfer/-Pilze, Rote Liste. Entscheiden, ob die Artenporträts aus `oekologie/` (Auerhuhn, Spechte, Schwarzstorch, Fledermäuse, Wildkatze) dorthin verlagert werden; Verweise anpassen.
 - **Seitenzählung ThüringenForst-PDFs:** Der Block schadfaktoren nutzt teils „S.“ (gedruckt), teils „PDF-S.“ (gedruckt + 1, Ausnahme Lymantria 2025). Einheitlich auf eine Zählweise umstellen.
@@ -196,7 +196,8 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 
 - Nationalpark Hainich: Zonenverordnung amtlich (siehe 1.1); Verhältnis „Ganzjahresbeweidung“ (750 ha) zu § 13 Abs. 1 ThürNPHG; Wildtiermanagement; Forschungsergebnisse; Kritik von Nachbarn; aktueller Totholzvorrat nach 2012.
 - Hohe Schrecke: Waldfläche 6.500 oder 7.500 ha; ist der Kauf der rund 1.000 ha abgeschlossen (Jahresbericht 2025, PDF-S. 13 und 25)? Unabhängige Quelle (BfN-Projektdatenbank Naturschutzgroßprojekte); Ergebnisse der Holzkäfer-Untersuchungen.
-- NBS 2030: Bezugsjahr und Methode der Werte 0,6 % Wildnis und 3,1 % NWE; Thüringer Stand.
+- NBS 2030: Bezugsjahr und Methode der Werte 0,6 % Wildnis und 3,1 % NWE; Thüringer Stand. WBW 2021 nennt rund 3 % streng geschützte Waldschutzgebiete nach Engel 2019 (S. 105).
+- Naturschutzfachliche Gegenposition zur aktiven Anpassung aus Primärquelle: BfN-Positionspapier 2020 (vom WBW 2021, S. 111, referiert und kritisiert) lesen und in `rewilding/wildnisziele-nbs.md` sowie `klima-schaeden/baumarteneignung-klimawandel.md` gleichrangig darstellen.
 - DBU Naturerbe: Fläche rund 70.000 ha (2022) gegenüber 63.058 ha (2026); Artenvielfaltsstudie im Original.
 - Königsbrücker Heide: Prozessschutzanteil 80 % gegenüber „mehr als 75 %“; Bezug des Kastens mit 10.208 ha.
 - Großweidetiere: Gelten Heckrind und Wasserbüffel als „Rinder“ im Sinne der ViehVerkV? ViehVerkV für Wisente in Gehegen? Landesrecht zur Waldweide und zu Gatterwild; Tierseuchenrecht.
@@ -217,8 +218,13 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - Zersetzungsdauern von Buche, Eiche, Fichte; Entstehungsraten von Mikrohabitaten für die Simulation.
 - Auerhuhn: Lage im Thüringer Schiefergebirge, Bestände nach 2016, russische Auswilderungen 1999–2003.
 - Schwarzstorch Sachsen (Sachsenforst 2022): Autorenschaft klären, dann Steckbrief.
-- Rote-Liste-Status Thüringen 2021 für alle Waldarten (siehe 1.2); bundesweite Kategorien der Brutvögel und xylobionten Käfer (Online-Vogelliste des Rote-Liste-Zentrums zeigte keine Kategorien).
-- Feuersalamander: Thüringer Verbreitung, Bsal-Nachweise oder -Monitoring in Thüringen, Ergebnisse des BPBV-Projekts 2011–2017; Larvenzahl, Larvenzeit, Höchstalter aus begutachteter Primärquelle (Werte stehen auf „schaetzung“).
+- ~~Rote-Liste-Status Thüringen 2021 für alle Waldarten (siehe 1.2)~~ – erledigt für 290 von 309 Namen (`arten/rote-liste-thueringen-waldarten.md`). Offen bleiben bundesweite Kategorien der Brutvögel und xylobionten Käfer (Online-Vogelliste des Rote-Liste-Zentrums zeigte keine Kategorien).
+- Thüringer Status der in der Gesamttabelle 2021 fehlenden Käfer: Hirschkäfer, Kurzhornschröter, Kopfhornschröter, Eremit, *Cucujus cinnaberinus*, *Limoniscus violaceus*, *Rhysodes sulcatus*, *Carabus menetriesi*. Klären, ob es für Hirsch- und Blatthornkäfer 2021 keine Thüringer Liste gab (Inhaltsverzeichnis des Naturschutzreports 30 prüfen) oder ob sie anders benannt sind.
+- Synonymie prüfen: *Gloeoporus pannocinctus* ↔ *Ceriporiopsis pannocincta*, *Aconitum vulparia* ↔ *Aconitum lycoctonum* ssp. *lycoctonum*, *Festuca rupicola* ↔ Sippen der Thüringer Liste; fünf Pilze aus Tab. 9 des Hainich-Pilzbandes fehlen in der Gesamttabelle.
+- Hartholzaue: Rote Liste 2021 führt Biotoptyp „Hartholzauenwälder“ und Querco-Ulmetum als ausgestorben (vor 1900), die LRT-Steckbriefe beschreiben 91F0 in Thüringen. Klären, welche Flächen als 91F0 gemeldet sind und nach welchen Kriterien die Liste bewertet (Kapitel Biotoptypen und Pflanzengesellschaften des Naturschutzreports lesen).
+- Bedeutung des Zeichens „#“ hinter Biotoptypnamen der Gesamttabelle (Legende erklärt es nicht).
+- Kapiteltexte des Naturschutzreports 30 zu Pilzen, Moosen, Gefäßpflanzen, Käfern, Pflanzengesellschaften und Biotoptypen (Begründungen für Änderungen) wurden nicht gelesen.
+- Feuersalamander (Thüringer Kategorie 2021 jetzt bekannt: 3; laut Roter Liste bis 2021 kein Bsal-Befall in Thüringen): Thüringer Verbreitung, Bsal-Nachweise oder -Monitoring nach 2021, Ergebnisse des BPBV-Projekts 2011–2017; Larvenzahl, Larvenzeit, Höchstalter aus begutachteter Primärquelle (Werte stehen auf „schaetzung“).
 - Hainich-Käfer und -Pilze: Rote-Liste-Kategorien der Pilze in Tab. 9 des Pilzbandes (Spaltenzuordnung unklar); Thüringer Holzkäfer-Monitoring.
 - Gilt der Wildschaden-Wert von Förster (bis 95 % Artenverlust, Steinholz Quedlinburg, 1975/76) über Sachsen-Anhalt hinaus? Mit neueren Daten gegenprüfen.
 - Nicht nachgeprüft: Steckbriefe `mueller-2005-urwaldreliktarten` (115 von 1.377 Arten) und `droessler-2025` außer der Lochhieb-Angabe.
@@ -238,6 +244,7 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - Jagdmethoden (`wild-jagd/jagdmethoden.md`, offen): Studien zu Aufwand, Wirksamkeit, Störung und Sicherheit.
 - Wolf und Luchs: Zahl ausgewilderter Luchse seit 2024, Schalenwildmonitoring Göttingen, Thüringer Wolf-Managementplan, § 22d BJagdG am Gesetzestext bestätigen, deutsche Studie zur Wirkung auf Verbiss.
 - Thüringer Verordnung über übliche Schutzvorrichtungen nach § 45 Abs. 5 ThJG: gezielt suchen (Portalsuche fand keine).
+- WBW 2021 (S. 87, S. 134) fordert Jagdgesetzänderungen, damit Waldbesitzende Wildbestände so anpassen können, dass sich alle Baumarten ohne Schutz verjüngen. Gegenposition von Jagdverbänden (DJV, Landesjagdverband Thüringen) aus Primärquellen belegen; Stand der Thüringer Jagdgesetznovelle dazu prüfen.
 - Dienstordnung Jagd der Landesforstanstalt (Stand 2013): noch gültig? Verpachteter Anteil der Landesjagdfläche.
 
 ### 4.6 Klima, Baumarteneignung, Schäden, Großereignisse
@@ -256,6 +263,9 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - Ausbruchshäufigkeiten für die Simulation sind eigene Ableitungen aus wenigen Ereignissen (schaetzung); bessere Datengrundlage suchen.
 - Friederike: bundesweite Schadholzmenge; Vivian/Wiebke und Lothar: Windgeschwindigkeiten, Holzpreise; Fichtenpreisreihe 2018–2024 für Thüringen.
 - Artbewertungen (Klimahüllen) für Thüringen (Elsbeere, Linde, Roteiche).
+- Douglasie: Der WBW 2021 ordnet sie nach Vor et al. (2015) als „geringes, steuerbares Risiko“ ein (eigene Gruppe), `nichtheimische-baumarten.md` gibt Vor et al. mit „nicht invasiv“ wieder. Tab. 1 bei Vor et al. erneut lesen und angleichen.
+- Möhring et al. 2021 (Schadensbewertung 2018–2020, 12,75 Mrd. €) im Original lesen; bisher nur über WBW 2021, Tab. 2, S. 53.
+- Länderschätzung 2018–2020 (176,8 Mio. Efm, 284.500 ha; BMEL 2020) gegenüber Einschlagsstatistik (rund 138 Mio. m³ o. R.) und Thonfeld (295.000 ha): BMEL-Quelle selbst lesen.
 - Douglasie und Roteiche: Unionsliste nach VO (EU) 1143/2014, Verordnung nach § 54 Abs. 4 BNatSchG; § 40 BNatSchG am aktuellen Gesetzestext.
 - Waldbrand Brandenburg 2018/2022 (Falkenberg 422 gegenüber 1.050 ha; Brandzahl 2022: 521, 507, 523) und Sächsische Schweiz 2022 (tschechische Quellen, Brandursache).
 - Thonfeld 2022: Pixelzählung 501.361 ha gegenüber Stichprobe 643.735 ± 120.726 ha (beide nennen).
@@ -276,6 +286,8 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - Brennholz: Selbstwerber- und Flächenlospreise von ThüringenForst oder FBG; Brennholzertrag je ha bei Durchforstung; verlangen Thüringer Forstämter einen Motorsägenschein (`oekonomie/brennholz-selbstwerbung.md`, offen).
 - Betreuungsentgelte von ThüringenForst außer 5. DVO; Mitgliedsbeiträge Thüringer FBG; Kosten einer PEFC-, FSC- oder Naturland-Teilnahme; zertifizierte Fläche in Thüringen.
 - Nicht selbst geprüft (andere Blöcke): PEFC-Waldbericht S. 88 (100.000 ha KWM-Teilnahme), BGH KVR 38/17, Steckbrief `tls-2025-pm-holzeinschlag-2024` (82 % Schadholz 2024), FNR-Meldung zu KWM (Pressemitteilung der Ministerien lesen).
+- Honorierung von Ökosystemleistungen: Hat der Bund den WBW-Vorschlag einer zustandsbezogenen, gestuften Honorierung der Angepasstheit (WBW 2021, S. 127, S. 146) umgesetzt oder verworfen? Verhältnis zum KWM; aktuelle Förderzahl je ha im Privatwald (WBW nennt 9 €/ha für 2017, nur Privatwald > 200 ha).
+- Erholungsleistung: Elsasser et al. 2021 (211 €/ha Zahlungsbereitschaft) und Dög et al. 2016 (13 €/ha Kosten) im Original lesen.
 - Abweichungen in `oekonomie/zuwachs-und-nutzung-bwi4.md` beobachten (Zuwachs 9,4 gegenüber 9,23 m³/ha/a; Ursachen des Zuwachsrückgangs).
 
 ### 4.8 Waldkauf, Nebenkosten, Steuern
@@ -285,7 +297,9 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - Freigrenzen nach Grundstückverkehrsrecht an den aktuellen Landesgesetzen prüfen: 15 Kennzahlen `kauf-freigrenze-grdstvg-*` stehen noch auf DNotI-Stand 2019 (schaetzung; Niedersachsen trägt inzwischen einen `verweis` auf den amtlich gelesenen Wert 0,5 ha); Brandenburg ist nur in einer nicht amtlichen Lesefassung gegengelesen. Offen besonders Thüringen (0,25 ha nur bis Ende 2023 bestätigt), Hessen (auch siedlungsrechtliches Vorkaufsrecht), Bremen, Hamburg, Schleswig-Holstein, M-V, Berlin, Sachsen (0,5 / 1 ha), Sachsen-Anhalt.
 - Niedersachsen: Wird der Verzicht auf das Vorkaufsrecht nach § 59b NWG über den 31.12.2026 verlängert?
 - Grunderwerbsteuersätze aller Länder 2026 (siehe 3).
-- Neuere Thüringer Waldpreise: Immobilienmarktberichte 2021–2026, BORIS-TH (Reihe endet 2019).
+- ~~Neuere Thüringer Waldpreise: Immobilienmarktberichte 2021–2026 (Reihe endet 2019)~~ und ~~Flächen- und Geldumsatz Wald~~ – Kaufpreiskennzahlen (Median, Mittelwert, Perzentile, Fallzahl) und Umsätze 2012–2025 aus den Umsatz- und Preisübersichten 2022 und 2026 (Steckbrief `gutachterausschuss-th-2026-umsatz-preisuebersichten`), eingearbeitet in `kauf/waldpreise.md`, Kennzahlen `kauf-imb-*` in `zahlen/kauf-waldpreise-thueringen.json`. Korrigiert: Landesmedian 2019 0,57 statt 0,58 EUR/m², Kreisspanne 2019 0,435–1,39 statt 0,44–1,99 EUR/m² (Weimar 1,39 aus 2 Fällen); Seitenangaben des Berichts 2020 (93 %/Zehnjahresmittel S. 4-32, Diagramm 4-26 S. 4-31).
+- Waldpreise Thüringen, neu offen: (a) Gilt die Abgrenzung „nur Wald mit Bestand“ (Bericht 2020, S. 4-29) auch für die Tabellen 2022/2026? Erläuterungen der Online-Übersicht oder Herausgeber fragen. (b) ~~Aktuelle Bodenrichtwerte forstwirtschaftliche Fläche (Stichtage nach 31.12.2018) über BORIS-TH bzw. Geoportal~~ – alle Stichtage 2008–2026 über den BORIS-TH-WFS ausgewertet (Steckbrief `gdi-th-2026-boris-th-bodenrichtwerte`, Eintrag `oekonomie/bodenrichtwerte-forst-thueringen.md`, Kennzahlen `brw-*` in `zahlen/bodenrichtwerte.json`; Abgleich mit Bericht 2020, Tab. 7-2, stimmig). (c) Preise für Wald ohne Bestand nach 2019. (d) Preise größerer Flächen und ganzer Forstbetriebe; Bestandeswert (Vorrat, Alter, Kalamitätsflächen) als Preisbestandteil. (e) Art der großen Verkäufe Schmalkalden-Meiningen 2023/2024 (2.500 bzw. 1.026 ha) und Saale-Orla-Kreis 2020 (1.158 ha). (f) Ursachen des Kreisgefälles (bisher nur beschrieben).
+- Bodenrichtwerte Wald Thüringen, neu offen (`oekonomie/bodenrichtwerte-forst-thueringen.md`): (a) Gelten die forstlichen Bodenrichtwerte ausdrücklich „ohne Aufwuchs“? Das Merkmal ist im WFS leer; Erläuterungen der Gutachterausschüsse bzw. den Immobilienmarktbericht 2026 lesen (tlbg.thueringen.de lag hinter einer Captcha-Sperre). (b) Warum hat Erfurt keinen forstlichen Bodenrichtwert? (c) Zahl der Kauffälle hinter den kreisweit einheitlichen Werten, Umrechnungskoeffizienten (z. B. Flächengröße). (d) Gibt es neben dem WFS Shape-Downloads je Stichtag (Bericht 2020, S. 7-1)? Geoportal-Downloadseite nicht lesbar. (e) Waldflächengewichtete Auswertung: Zonen mit der Waldmaske aus ATKIS oder ALKIS verschneiden. (f) Eine Zone mehr im Bericht 2020 (753) als im WFS (752) für den Stichtag 31.12.2018, Abweichung im Raum Eisenach/Wartburgkreis.
 - Immobilienmarktbericht Deutschland 2025: Abb. 4-222 (3,2 Tsd. ha) gegenüber Zeitreihe (31.850 ha); Landes- gegenüber Bundesbericht Thüringen 2019; Datenabdeckung Thüringen in Abb. 4-269.
 - BVVG-Broschüre: Waldverkauf 2025 225 oder 220 ha; Seitenzählung der Spread-PDF.
 - Nicht recherchiert: SVLFG-Beitrag für Kleinwald im Detail, Wasser- und Bodenverbände in Thüringen, Stiftung als Waldeigentümerin, Erbengemeinschaft nach §§ 2032 ff. BGB, Altlastenauskunft, übliche Maklerprovision, Marktanteile der Angebotswege (`kauf/angebotswege.md`, offen).
@@ -326,10 +340,11 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - Kommt 91G0 in Thüringen vor? Welchem LRT werden Luzulo-Quercetum und Potentillo-Quercetum im Kyffhäuser und Saaletal zugeordnet? Thüringer Flächen der Eichen-Trockenwälder; Klimawerte 1991–2020 für die Hänge.
 - Lage der Hartholzauen und Moorwälder in Thüringen; Grundwasserflurabstände, ab denen 91E0/91F0 nicht mehr erfasst werden; Förderung der Wiedervernässung in Thüringen.
 - Tierarten, Moose und Pilze mit wissenschaftlichem Namen für 9180, Auen-, Moor- und Eichen-Trockenwälder sowie Fichten- und Kiefernforsten (`waldtypen/kiefernforst-buntsandstein.md`, offen) aus Thüringer Managementplänen.
-- Rote-Liste-Status der Waldgesellschaften nach der Thüringer Liste 2021 (Steckbriefe Stand 2003).
+- ~~Rote-Liste-Status der Waldgesellschaften nach der Thüringer Liste 2021 (Steckbriefe Stand 2003)~~ – in allen Waldtypen-Einträgen und in `arten/rote-liste-thueringen-waldarten.md` ergänzt; Verbleib von Selino-Quercetum, Vaccinio uliginosi-Betuletum, Luzulo-Abietetum, Abieti-Fagetum, Seslerio- und Taxo-Fagetum in der Liste 2021 offen.
 - Kürzel der Thüringer Standortskartierung (siehe 1.3); Auflösung der Baumartenkürzel im TLWJF-Steckbrief 9150 an einer ThüringenForst-Kürzelliste prüfen.
-- PNV-Flächenanteile (Bushart & Suck 2008); Einordnung Bergmischwald/Fichte im Thüringer Wald; NABU-Urwaldstudie.
-- Niederschlag Hainich: 600–800 mm gegenüber 590–700 mm; DWD-Stationen 1991–2020 als Referenz.
+- ~~PNV-Flächenanteile (Bushart & Suck 2008); Einordnung Bergmischwald/Fichte im Thüringer Wald~~ – erledigt mit `bushart-suck-2008-pnv-thueringen` (Buchenwald-Einheiten ≈ 88 % der Landesfläche; herrschende Fichte nur im Fichten-Moorwald S 20, 13,1 km²; Hochmontanstufe buchendominierter Wollreitgras-Fichten-Tannen-Buchenwald). Offen bleibt: NABU-Urwaldstudie.
+- PNV-Folgefragen: digitale Geometrien der PNV-Karte (Kartiereinheiten 1:250.000 bzw. 1:50.000) für die Simulation; Standortpotenzial von Schlucht- und Hangwäldern und Fichten-Moorwald (im Werk ohne Angabe); eigener Eintrag zum Linden-Buchen-Mischwald des Thüringer Beckens (N 7/N 7L, ≈ 12 % der Landesfläche, Deutung Hofmann gegen Türk); PNV-Projektion für künftiges Klima in Thüringen; Druckfehler N 41P („2,7 %“ statt 0,27 %, S. 56) bei Zitaten beachten.
+- Niederschlag Hainich: 600–800 mm gegenüber 590–700 mm; DWD-Stationen 1991–2020 als Referenz. Teilweise beantwortet: Die amtliche Naturraumbeschreibung nennt für 3.2 Hainich-Dün-Hainleite 500 bis über 720 mm, meist um 650 mm (Reihe 1961–1990; `hiekel-2004-naturraeume-thueringens`, S. 172). Das schließt beide Websitewerte ein. Werte für 1991–2020 fehlen noch.
 - Langzeitdaten zur Sukzession auf ungeräumten Borkenkäferflächen ab 2018; Vorrat je Baumart nach BWI 2022 für Thüringen (Fichte 384 Vfm/ha stammt aus BWI 3).
 - Schwarzspecht-Schwellen für Kiefer (BHD über 40 cm, 80–90 Jahre): Seitenangabe in `kiefernforst-buntsandstein.md` prüfen.
 
@@ -352,7 +367,15 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - ReKIS-Kreissteckbriefe: Beobachtungswerte 1961–1990 in allen Kreisen gleich (unplausibel); Titelzahl (siehe 2.2).
 - DGM1-Rasterweite und Zeiträume (Kennzahl `geo-aufloesung-dgm1`, schaetzung) an der amtlichen Downloadseite; Datum des Lizenzwechsels zu CC BY 4.0 (bisher OSM-Forum).
 - Naturräumliche Gliederung: Lizenz beim TLUBN klären.
-- Gipfelhöhen (Großer Beerberg, Schneekopf, Fahner Höhe) amtlich aus dem DGM.
+- ~~Naturräumliche Gliederung: Beschreibungen der Naturräume (Hiekel et al. 2004, Naturschutzreport 21) nicht verfügbar~~ – ausgewertet, Steckbrief `hiekel-2004-naturraeume-thueringens`. Eingearbeitet in `geodaten/naturraeumliche-gliederung-thueringen.md` (Tabelle aller 45 Einheiten), `waldtypen/pnv-thueringen.md`, `waldtypen/ueberblick-wuchsgebiete-thueringen.md` und `waldtypen/waldmeister-und-kalkbuchenwald-hainich.md`. Dazu 211 Kennzahlen `geo-nr-*` in `zahlen/geodaten-standort.json`. Geklärt: 38 Naturräume, mit den acht Untereinheiten von 1.3 sind es 45; die Typnamen sind jetzt aus dem Buch belegt.
+- Naturraum-Folgefragen:
+  - Waldanteil für die neun Naturräume ohne Prozentangabe im Buch (1.3.6, 2.2, 2.7, 2.9, 3.1, 3.2, 3.5, 6.5, 7.1) durch Verschneidung mit den Forsteinrichtungs-Geodaten bestimmen.
+  - Naturräume mit den forstlichen Wuchsbezirken verschneiden; das Buch nennt keine Zuordnung.
+  - Die angekündigte CD-ROM (2005) mit Naturschutzzielen je Naturraum und Schutzgebietslisten suchen.
+  - Naturraumweise Klimamittel 1991–2020 aus dem DWD-Raster berechnen; die Buchwerte beruhen auf der Reihe 1961–1990.
+  - Flächenabweichung 1.3.6 (Buch 1.148 km², Datensatz 1.136,6 km²) beim TLUBN erfragen.
+  - Hainich-Fläche: Die Bildunterschrift im Buch nennt etwa 22.000 ha [S. 175]; das ist ein dritter Wert neben 15.000 ha (Universität Göttingen) und 130 km² (Nationalpark). Siehe 4.11.
+- Gipfelhöhen (Großer Beerberg, Schneekopf, Fahner Höhe) amtlich aus dem DGM. Das Buch von Hiekel et al. 2004 nennt 982 m, 978 m und 413 m (S. 43, 185); die DGM-Prüfung steht aus.
 - Baumartenzusammensetzung je Szenarioraum (Thünen- und DLR-Baumartenkarte).
 - FFH-Stichproben hängen vom Startpunkt des 300-m-Rasters ab; für kleine Räume echte Flächenverschneidung rechnen (auch für die Hainich-Löcher, siehe 2.2); NSG-, LSG- und Biosphärenreservatsflächen amtlich lesen.
 - Klimareport Mitteldeutschland: Trockenperioden S. 4 gegenüber S. 27; DWD-Raster 1991–2020 (Auflösung, Version).
@@ -365,7 +388,7 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - Nicht durchsucht: Spotify, YouTube-Kanal „Freistaat Thüringen“, MDR- und ZDF-Mediathek, einzelne Dauerwald-Beiträge von BR „Unser Land“; Verweildauer öffentlich-rechtlicher Folgen (ARD-Verweildauerkonzept nicht abrufbar).
 - Trefferzahlen der Apple-Suche („gut 300 Treffer, rund 200 ohne Bezug“) und „57 Kurzfolgen“ bei SWR1 Wohlleben nachprüfen.
 - Videos von ANW, Thüringer Waldbesitzerverband und FFK Gotha auf anderen Plattformen.
-- Gegenposition zu Ibisch und zum Lübecker Modell belegen (WBW-Gutachten 2021); fachliche Einordnung der Thesen von Ibisch und Fähser.
+- ~~Gegenposition zu Ibisch und zum Lübecker Modell belegen (WBW-Gutachten 2021)~~: Steckbrief `wbw-2021-anpassung-klimawandel`; eingearbeitet in `rewilding/wildnisziele-nbs.md` und `oekonomie/co2-klimaschutzprojekte.md` (Prozessschutz, Leakage, Vorratsaufbau). Noch offen: fachliche Einordnung der Thesen von Ibisch und Fähser selbst. Deren Positionen sind bisher nur als Medientitel erfasst und nicht aus eigenen Texten belegt; ohne diese bleibt die Darstellung einseitig.
 - Leave Curious: Hintergrund und Finanzierung; Forst erklärt: Quellenapparat.
 - Fähser: „bis 2009 Leiter“ gegenüber „Pensionierung 2010“; Laufzeit der Forschungsprofessur Ibisch.
 - Petercord und ÖJV-NRW-Tagung 29.10.2024 schriftlich belegen.
@@ -376,7 +399,7 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 | Eintrag | Status | Was fehlt für einen höheren Status |
 |---|---|---|
 | `alltag/versicherungen.md` | offen | Prämien in €/ha aus unabhängiger Quelle (siehe 4.10) |
-| `arten/rote-liste-thueringen-waldarten.md` | offen | Thüringer Rote Listen 2021 (siehe 1.2) |
+| ~~`arten/rote-liste-thueringen-waldarten.md`~~ | ~~offen~~ belegt | erledigt mit den Roten Listen Thüringen 2021; Restpunkte siehe 4.4 |
 | `kauf/angebotswege.md` | offen | Marktanteile der Angebotswege |
 | `oekologie/medien-uebersicht.md` | offen | Bleibt Wegweiser; Videoaussagen gelten als Praxismeinung |
 | `oekonomie/bestattungswald.md` | offen | Entgelte, Erlöse, Laufzeiten; ThürBestG-Änderung 2024 |

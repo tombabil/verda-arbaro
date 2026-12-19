@@ -9,7 +9,8 @@
     "quelle": "gutachterausschuss-th-2020-immobilienmarktbericht",
     "fundstelle": "Abschnitt 4.3.5, Tab. 4-18, S. 4-29/4-30",
     "status": "belegt",
-    "anmerkung": "Median (der Bericht verwendet für alle Durchschnittswerte 'Ø' den Median, S. 2); nur Kauffälle mit Bestand im gewöhnlichen Geschäftsverkehr; Art und Alter des Bestands nicht berücksichtigt; 0,58 EUR/m² = 5.800 EUR/ha"
+    "anmerkung": "Median (der Bericht verwendet für alle Durchschnittswerte 'Ø' den Median, S. 2); nur Kauffälle mit Bestand im gewöhnlichen Geschäftsverkehr; Art und Alter des Bestands nicht berücksichtigt; 0,58 EUR/m² = 5.800 EUR/ha. Abweichung (geprüft 19.12.2026): Die Umsatz- und Preisübersichten 2022 und 2026 nennen für 2019 0,57 EUR/m² aus 684 Fällen; nach Angabe des Herausgebers gelten die neueren Werte. Für die Simulation kauf-imb-wald-th-2019-median verwenden.",
+    "verweis": "kauf-waldpreise-thueringen.json#kauf-imb-wald-th-2019-median"
   },
   {
     "id": "kauf-preis-wald-mit-bestand-kreise-2019-th",
@@ -24,7 +25,7 @@
     "quelle": "gutachterausschuss-th-2020-immobilienmarktbericht",
     "fundstelle": "Diagramm 4-25, S. 4-30",
     "status": "belegt",
-    "anmerkung": "Kreismediane; niedrigst Saalfeld-Rudolstadt, höchst Weimar (nur 4 Verträge insgesamt)"
+    "anmerkung": "Kreismediane; niedrigst Saalfeld-Rudolstadt, höchst Weimar (nur 4 Verträge insgesamt). Abweichung (geprüft 19.12.2026): Die Umsatz- und Preisübersichten 2022 und 2026 geben für 2019 Kreismediane von 0,435 (Saalfeld-Rudolstadt) bis 1,39 EUR/m² (Weimar, 2 Fälle) an; nach Angabe des Herausgebers gelten die neueren Werte. Aktuelle Kreiswerte: kauf-imb-wald-kreis-* in kauf-waldpreise-thueringen.json"
   },
   {
     "id": "kauf-preis-wald-ohne-bestand-2019-th",
@@ -46,9 +47,9 @@
     "bezugsjahr": 2010,
     "geltung": "Thüringen",
     "quelle": "gutachterausschuss-th-2020-immobilienmarktbericht",
-    "fundstelle": "Diagramm 4-26, S. 4-30/4-31",
+    "fundstelle": "Diagramm 4-26, S. 4-31",
     "status": "belegt",
-    "anmerkung": "Median; Datenbeschriftung in Diagramm 4-26; Text S. 4-31: 2019 lag 93 % über 2010"
+    "anmerkung": "Median; Datenbeschriftung in Diagramm 4-26; Text S. 4-32: 2019 lag 93 % über 2010 (Seitenangabe am 19.12.2026 von S. 4-31 korrigiert)"
   },
   {
     "id": "kauf-preis-wald-zehnjahresmittel-2010-2019-th",
@@ -58,7 +59,7 @@
     "bezugsjahr": 2019,
     "geltung": "Thüringen",
     "quelle": "gutachterausschuss-th-2020-immobilienmarktbericht",
-    "fundstelle": "S. 4-31",
+    "fundstelle": "S. 4-32",
     "status": "belegt"
   },
   {

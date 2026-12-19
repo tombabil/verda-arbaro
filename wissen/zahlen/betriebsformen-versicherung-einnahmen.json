@@ -39,7 +39,268 @@
   "quelle": "moelder-schmidt-2023-nieder-mittelwaelder-hessen",
   "fundstelle": "S. 37 (nach Kamp 2022)",
   "status": "belegt",
-  "anmerkung": "angegeben als weniger als 12.000 ha; Sekundärzitat"
+  "anmerkung": "angegeben als weniger als 12.000 ha; Sekundärzitat. Abweichung zum Primärbeleg (geprüft 19.12.2026): Kamp 2022 nennt rund 6.400 ha aktiven Niederwald (S. 5) und rund 5.000 ha aktiven Mittelwald (S. 4, 7); die 12.000 ha passen nur zur Summe beider Formen. Für die Simulation bvei-kamp-niederwald-aktiv-de-2020 verwenden.",
+  "verweis": "bvei-kamp-niederwald-aktiv-de-2020"
+ },
+ {
+  "id": "bvei-kamp-niederwald-de-1927",
+  "groesse": "Niederwaldfläche im heutigen Bundesgebiet (Hochrechnung aus der Kreiskarte von Müller-Wille 1938)",
+  "wert": 678500,
+  "spanne": [
+   518200,
+   905000
+  ],
+  "einheit": "ha",
+  "bezugsjahr": 1927,
+  "geltung": "Deutschland",
+  "quelle": "kamp-2022-niederwald-deutschland",
+  "fundstelle": "S. 4, Abschnitt 3.1",
+  "status": "belegt",
+  "anmerkung": "Median; Spanne aus Klassenunter- und -obergrenzen der klassierten Karte"
+ },
+ {
+  "id": "bvei-kamp-niederwald-aktiv-de-2020",
+  "groesse": "Aktiver Niederwald in Deutschland (Hieb in den letzten 35 Jahren)",
+  "wert": 6400,
+  "einheit": "ha",
+  "bezugsjahr": 2020,
+  "geltung": "Deutschland",
+  "quelle": "kamp-2022-niederwald-deutschland",
+  "fundstelle": "S. 5, Abschnitt 3.1, Abb. 2",
+  "status": "belegt",
+  "anmerkung": "rund; Hauberge HE/NRW rund 4.800 ha, Saarland/Rheinland-Pfalz rund 1.400 ha, Franken unter 300 ha"
+ },
+ {
+  "id": "bvei-kamp-niederwald-rueckgang-1927-2020",
+  "groesse": "Rückgang des aktiven Niederwalds in Deutschland seit 1927",
+  "wert": 99.1,
+  "spanne": [
+   98.7,
+   99.3
+  ],
+  "einheit": "%",
+  "bezugsjahr": 2020,
+  "geltung": "Deutschland",
+  "quelle": "kamp-2022-niederwald-deutschland",
+  "fundstelle": "S. 1 (Wert 99,1 %), S. 5 (Spanne 98,7–99,3 %)",
+  "status": "belegt",
+  "anmerkung": "Zeitraum 1927–2020; Spanne aus Minimal- und Maximalschätzung für 1927"
+ },
+ {
+  "id": "bvei-kamp-niederwald-hauberge-aktiv-2020",
+  "groesse": "Aktiver Niederwald Hauberge (Hessen und Nordrhein-Westfalen)",
+  "wert": 4800,
+  "einheit": "ha",
+  "bezugsjahr": 2020,
+  "geltung": "Hessen/Nordrhein-Westfalen, Hauberge",
+  "quelle": "kamp-2022-niederwald-deutschland",
+  "fundstelle": "S. 5, Abschnitt 3.1",
+  "status": "belegt",
+  "anmerkung": "rund; einzige zusammenhängende aktive Niederwaldlandschaft in Deutschland"
+ },
+ {
+  "id": "bvei-kamp-niederwald-intakt-lahn-dill",
+  "groesse": "Intaktes Niederwaldsystem (Umtrieb unter 35 Jahren, keine jüngere Umwandlung), Lahn-Dill",
+  "wert": 2000,
+  "einheit": "ha",
+  "bezugsjahr": 2020,
+  "geltung": "Hessen, Lahn-Dill-Kreis",
+  "quelle": "kamp-2022-niederwald-deutschland",
+  "fundstelle": "S. 1, S. 7",
+  "status": "belegt",
+  "anmerkung": "rund; einziges intaktes System in Deutschland"
+ },
+ {
+  "id": "bvei-kamp-niederwald-aufgegeben-de",
+  "groesse": "Überalterter und aufgegebener Niederwald in Deutschland (Untergrenze)",
+  "wert": 100000,
+  "einheit": "ha",
+  "bezugsjahr": 2020,
+  "geltung": "Deutschland",
+  "quelle": "kamp-2022-niederwald-deutschland",
+  "fundstelle": "S. 1, S. 8",
+  "status": "schaetzung",
+  "anmerkung": "angegeben als vermutlich mehr als 100.000 ha, schwer abzugrenzen; S. 8 nach Helfrich und Konold 2010 (vor 60–80 Jahren aufgegeben, potenziell wiederherstellbar)"
+ },
+ {
+  "id": "bvei-kamp-mittelwald-aktiv-de",
+  "groesse": "Aktiver Mittelwald in Deutschland (Franken)",
+  "wert": 5000,
+  "einheit": "ha",
+  "bezugsjahr": 2008,
+  "geltung": "Deutschland (Franken)",
+  "quelle": "kamp-2022-niederwald-deutschland",
+  "fundstelle": "S. 4, Abschnitt 3.1",
+  "status": "belegt",
+  "anmerkung": "rund; vom Artikel übernommen nach Albrecht und Müller 2008, nach Vollmuth 2021 seit 2008 etwa gleichbleibend; Rückgang seit 1927 laut S. 1 um 98,7 %"
+ },
+ {
+  "id": "bvei-kamp-mittelwald-de-1883",
+  "groesse": "Mittelwaldfläche in Deutschland",
+  "wert": 790000,
+  "einheit": "ha",
+  "bezugsjahr": 1883,
+  "geltung": "Deutsches Reich",
+  "quelle": "kamp-2022-niederwald-deutschland",
+  "fundstelle": "S. 4, Abschnitt 3.1",
+  "status": "belegt",
+  "anmerkung": "rund; vom Artikel übernommen nach Vollmuth 2021"
+ },
+ {
+  "id": "bvei-kamp-mittelwald-de-1927",
+  "groesse": "Mittelwaldfläche in Deutschland",
+  "wert": 440000,
+  "einheit": "ha",
+  "bezugsjahr": 1927,
+  "geltung": "Deutsches Reich (einschließlich heute polnischer und russischer Gebiete)",
+  "quelle": "kamp-2022-niederwald-deutschland",
+  "fundstelle": "S. 4, Abschnitt 3.1",
+  "status": "belegt",
+  "anmerkung": "nach Hesmer 1937; die Zusammenfassung (S. 1) rundet auf rund 400.000 ha"
+ },
+ {
+  "id": "bvei-kamp-niederwald-by-1900",
+  "groesse": "Niederwaldfläche Bayern",
+  "wert": 87000,
+  "einheit": "ha",
+  "bezugsjahr": 1900,
+  "geltung": "Bayern",
+  "quelle": "kamp-2022-niederwald-deutschland",
+  "fundstelle": "S. 5, Abschnitt 3.1",
+  "status": "belegt",
+  "anmerkung": "vom Artikel übernommen nach Borchert 2007"
+ },
+ {
+  "id": "bvei-kamp-niederwald-by-2002",
+  "groesse": "Niederwaldfläche Bayern",
+  "wert": 4200,
+  "einheit": "ha",
+  "bezugsjahr": 2002,
+  "geltung": "Bayern",
+  "quelle": "kamp-2022-niederwald-deutschland",
+  "fundstelle": "S. 5, Abschnitt 3.1",
+  "status": "belegt",
+  "anmerkung": "vom Artikel übernommen nach Borchert 2007; Rückgang seit 1900 um 95 %"
+ },
+ {
+  "id": "bvei-kamp-niederwald-rp-sl-aufgegeben",
+  "groesse": "Im 20. Jahrhundert aufgegebener Niederwald, Rheinland-Pfalz und Saarland (Untergrenze)",
+  "wert": 160000,
+  "einheit": "ha",
+  "bezugsjahr": 2010,
+  "geltung": "Rheinland-Pfalz und Saarland",
+  "quelle": "kamp-2022-niederwald-deutschland",
+  "fundstelle": "S. 5, Abschnitt 3.1",
+  "status": "schaetzung",
+  "anmerkung": "angegeben als mehr als 160.000 ha; vom Artikel übernommen nach Helfrich und Konold 2010, laut Artikel ungenau wegen fehlender Inventuren im Privatwald; Bezugsjahr = Erscheinungsjahr der Vorlage"
+ },
+ {
+  "id": "bvei-kamp-niederwald-siegen-1856",
+  "groesse": "Niederwaldfläche ehemaliger Kreis Siegen",
+  "wert": 33700,
+  "einheit": "ha",
+  "bezugsjahr": 1856,
+  "geltung": "Nordrhein-Westfalen, ehemaliger Kreis Siegen",
+  "quelle": "kamp-2022-niederwald-deutschland",
+  "fundstelle": "S. 5, Abschnitt 3.2",
+  "status": "belegt",
+  "anmerkung": "rund 52 % der Kreisfläche; aktive Fläche bis 2005 um 92 % gesunken (2005: 2.700 ha unter 35 Jahren zur Weiternutzung, 6.900 ha aufgegeben, nach LANUV 2007)"
+ },
+ {
+  "id": "bvei-kamp-niederwald-lahn-dill-rueckgang-1900-1976",
+  "groesse": "Rückgang der aktiven Niederwaldfläche Lahn-Dill (rund 3.300 auf 1.960 ha)",
+  "wert": 43,
+  "einheit": "%",
+  "bezugsjahr": 1976,
+  "geltung": "Hessen, Lahn-Dill (drei Gemeinden)",
+  "quelle": "kamp-2022-niederwald-deutschland",
+  "fundstelle": "S. 5, Abschnitt 3.2, Abb. 3",
+  "status": "belegt",
+  "anmerkung": "Zeitraum 1900–1976, Umwandlung in Fichte und Buchenhochwald; 1976–2020 keine Umwandlung, nur 22 ha (1 %) aufgegeben"
+ },
+ {
+  "id": "bvei-kamp-hauberge-schlaggroesse-he",
+  "groesse": "Mittlere Schlaggröße im Niederwald, Hauberge Hessen",
+  "wert": 4.2,
+  "spanne": [
+   0.13,
+   19.34
+  ],
+  "einheit": "ha",
+  "bezugsjahr": 2020,
+  "geltung": "Hessen, Lahn-Dill (drei Gemeinden)",
+  "quelle": "kamp-2022-niederwald-deutschland",
+  "fundstelle": "S. 6, Abschnitt 3.3",
+  "status": "belegt",
+  "anmerkung": "Mittel 4,20 ha, Standardabweichung 3,98; Spanne = kleinster und größter Schlag; Zeitraum 1986–2020"
+ },
+ {
+  "id": "bvei-kamp-hauberge-schlaggroesse-nrw",
+  "groesse": "Mittlere Schlaggröße im Niederwald, Hauberge Nordrhein-Westfalen",
+  "wert": 1.48,
+  "spanne": [
+   0.06,
+   9.96
+  ],
+  "einheit": "ha",
+  "bezugsjahr": 2020,
+  "geltung": "Nordrhein-Westfalen, Netphen, Wilnsdorf, Hilchenbach",
+  "quelle": "kamp-2022-niederwald-deutschland",
+  "fundstelle": "S. 6, Abschnitt 3.3",
+  "status": "belegt",
+  "anmerkung": "Standardabweichung 1,31; Spanne = kleinster und größter Schlag; Zeitraum 1986–2020"
+ },
+ {
+  "id": "bvei-kamp-hauberge-umtrieb-he",
+  "groesse": "Mittlerer Umtrieb (Wiederkehr des Hiebs) im Niederwald, Hauberge Hessen",
+  "wert": 25.6,
+  "spanne": [
+   20,
+   25
+  ],
+  "einheit": "Jahre",
+  "bezugsjahr": 2020,
+  "geltung": "Hessen, Lahn-Dill (drei Gemeinden)",
+  "quelle": "kamp-2022-niederwald-deutschland",
+  "fundstelle": "S. 6, Abschnitt 3.3, Abb. 6",
+  "status": "belegt",
+  "anmerkung": "Mittel über alle Dörfer; die Spanne gibt nur die zwei Gemarkungen mit konstantem Umtrieb (20 bzw. 25 Jahre) wieder, nicht die Gesamtverteilung; n = 115 Schläge mit zwei Hieben seit 1986"
+ },
+ {
+  "id": "bvei-kamp-niederwald-schwelle-ueberaltert",
+  "groesse": "Schwelle, ab der ein Niederwald ohne Hieb als überaltert bzw. nicht mehr aktiv gilt",
+  "wert": 35,
+  "einheit": "Jahre",
+  "bezugsjahr": 2022,
+  "geltung": "Deutschland",
+  "quelle": "kamp-2022-niederwald-deutschland",
+  "fundstelle": "S. 2 (Definition), S. 1",
+  "status": "belegt",
+  "anmerkung": "Arbeitsdefinition der Studie, begründet mit nachlassender Ausschlagfähigkeit der Stöcke bei längeren Umtrieben; keine Ausschlagfunktion"
+ },
+ {
+  "id": "bvei-kamp-hauberge-aufforstung-nrw",
+  "groesse": "Anteil der 1986–2020 gehauenen Niederwaldschläge, die danach aufgeforstet wurden, Hauberge Nordrhein-Westfalen",
+  "wert": 32.4,
+  "einheit": "%",
+  "bezugsjahr": 2020,
+  "geltung": "Nordrhein-Westfalen, Netphen, Wilnsdorf, Hilchenbach",
+  "quelle": "kamp-2022-niederwald-deutschland",
+  "fundstelle": "S. 6, Abschnitt 3.3, Abb. 4",
+  "status": "belegt",
+  "anmerkung": "Summe aus 12,8 % Nadelholz (200 Schläge) und 19,6 % Laubholz (307 Schläge), vom Artikel als rund ein Drittel bezeichnet; Hessen: nur ein Schlag von 2,2 ha"
+ },
+ {
+  "id": "bvei-kamp-hauberge-hiebsturnus-historisch",
+  "groesse": "Historischer Hiebsturnus im Haubergsgebiet",
+  "wert": 16,
+  "einheit": "Jahre",
+  "bezugsjahr": 1562,
+  "geltung": "Siegerland/Lahn-Dill, Hauberge",
+  "quelle": "kamp-2022-niederwald-deutschland",
+  "fundstelle": "S. 5, Abschnitt 3.2",
+  "status": "belegt",
+  "anmerkung": "seit 1562 dokumentiert, vom Artikel übernommen nach Becker 2002"
  },
  {
   "id": "bvei-niederwald-strukturen-bwi3",

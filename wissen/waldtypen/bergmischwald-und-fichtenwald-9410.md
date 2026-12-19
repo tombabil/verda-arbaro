@@ -2,9 +2,9 @@
 titel: Bergmischwald Fichte-Tanne-Buche und montane Fichtenwälder (LRT 9410) der Kammlagen
 thema: waldtypen
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Thüringen, Hoch- und Kammlagen von Thüringer Wald und Schiefergebirge
-quellen: [tlwjf-2003-steckbriefe-wald-lrt-thueringen, arenhoevel-2017-fichte-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, bmu-2020-ffh-bericht-2019-lrt, dwd-2024-klimamittel-1991-2020, huth-2020-wiederbewaldung-kyrill, ffk-gotha-2024-bwi4-thueringen, lwf-2014-kartieranleitung-auerhuhn, thueringenforst-2017-raufusshuhnbericht-mi, pefc-thueringen-2025-waldbericht]
+quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, arenhoevel-2017-fichte-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, bmu-2020-ffh-bericht-2019-lrt, dwd-2024-klimamittel-1991-2020, huth-2020-wiederbewaldung-kyrill, ffk-gotha-2024-bwi4-thueringen, lwf-2014-kartieranleitung-auerhuhn, thueringenforst-2017-raufusshuhnbericht-mi, pefc-thueringen-2025-waldbericht, bushart-suck-2008-pnv-thueringen]
 ---
 
 # Bergmischwald und montane Fichtenwälder der Kammlagen
@@ -38,6 +38,17 @@ Mai–September: eigene Summe der DWD-Monatsmittel (bei der Prüfung 2026-12-18 
 
 **Künftiges Klima.** Für die Periode 2041–2070 ordnet ThüringenForst selbst das Hohe Schiefergebirge nur noch dem Klimabereich „mäßig warm – frisch“ (34) zu und nennt dort als natürliche Waldgesellschaft auf mittleren Silikatstandorten einen Beerstrauch-Fichten-Tannenwald oder Kiefern-Tannenwald, auf ärmeren einen Hainsimsen-(Eichen-)Buchenwald, in Quellmulden einen Hainmieren-Schwarzerlen-Bachwald [thueringenforst-2015-baumartenempfehlung-tabellenwerk, S. 110–111]. Für den Mittleren Thüringer Wald gilt Klimabereich 25 „mäßig kühl – sehr frisch“ mit Beerstrauch-Fichten-Tannenwald [ebd., S. 104]. Auf den mittleren Silikatstandorten (MG2) nennt die Tabelle dort Buche, Fichte und Weißtanne als Hauptbaumarten [ebd., S. 104].
 
+**PNV nach der Thüringer PNV-Karte (Bushart & Suck 2008, heutiges Klima).** Die Hochmontanstufe beginnt in Thüringer Wald und Schiefergebirge etwa oberhalb 750–800 m; in schattigen Nordhang-Schluchten reicht sie bis etwa 600 m hinab [bushart-suck-2008-pnv-thueringen, S. 13, 47]. Zugehörige Kartiereinheiten:
+
+| Einheit | Inhalt | Standort | Fläche Thüringen | Fundstelle |
+|---|---|---|---|---|
+| L 61T Wollreitgras-Fichten-Tannen-Buchenwald | buchendominierter Mischwald, Fichte regelmäßig beigemischt, Rolle der Tanne unklar (nach Westen an ihrer Arealgrenze); örtlich Bergahorn/Esche, kleinflächig Fichten-Moorwald | Kuppen, Plateaus, steile Talhänge der Hochmontanstufe des Thüringer Waldes; grundfrische bis feuchte, mäßig basenarme Braunerden bis Podsole | 356,8 km² (2,2 %) | [bushart-suck-2008-pnv-thueringen, S. 47] |
+| L 62T dto. im Wechsel mit Fichten-Moorwald, örtlich Wollreitgras-Fichtenwald | Gipfel- und Sattellagen; potenziell buchendominierter Mischwald mit Tanne, Fichte, Eberesche; an Blockhalden Karpatenbirken-Fichten-Blockwald | saure, grusige bis blockreiche Podsole mit Rohhumus, in Mulden vergleyt bis vermoort | 29,3 km² (0,2 %) | [bushart-suck-2008-pnv-thueringen, S. 47–48] |
+| L 20S Hochmontaner Hainsimsen-Buchenwald mit Ebereschen-Buchenwald | lichter Buchenwald mit Eberesche, ohne Tanne und außerhalb des Fichtenareals | Gipfel um den Großen Inselsberg, skelett- bis blockreiche arme Braunerden | 6,0 km² (< 0,1 %) | [bushart-suck-2008-pnv-thueringen, S. 41] |
+| S 20 Fichten-Moorwald, örtlich Hoch- und Zwischenmoor | lichter Fichtenwald mit etwas Eberesche und Moorbirke, Torfmoosrasen | Kammlagen über 900 m, Verebnungen, Sättel, spätfrostgefährdete Senken; Nass- und Anmoorgleye, Torfe | 13,1 km² (< 0,1 %) | [bushart-suck-2008-pnv-thueringen, S. 59] |
+
+Reine Fichtenwälder (Wollreitgras-Fichtenwald, Fichten-Moorwald) sind dort nur kleinflächig und nur im Komplex mit dem Wollreitgras-Fichten-Tannen-Buchenwald als PNV angenommen; nur auf und um Moorstandorte verliert die Buche ihre Konkurrenzkraft [bushart-suck-2008-pnv-thueringen, S. 59]. Der Wollreitgras-Fichtenwald beginnt am Thüringer Wald südwestseitig ab etwa 900 m, nordostseitig ab etwa 800 m; sein Standortpotenzial liegt unter 0,1 % der Landesfläche [ebd., S. 128]. Als Grundeinheit nimmt der Wollreitgras-(Fichten-)Tannen-Buchenwald etwa 2,5 % der Landesfläche ein (Höhenangabe im Steckbrief 850–980 m); als Baumarten nennt das Werk Buche (vorherrschend, geringe Bonität), Tanne (nach Nordwesten ausklingend), Fichte (natürlicher Anteil unklar) und Eberesche [ebd., S. 108]. Die Werkautoren betonen, dass eine flächige natürliche Fichtenstufe umstritten ist; die Kartendarstellung ist ein Kompromiss, den v. a. H. Schlüter mit der Gegenposition eines flächigen Wollreitgras-Fichtenwaldes nicht teilte [ebd., S. 9]. Pollenanalysen sprechen nach dem Werk dafür, dass auch die höchsten Lagen des Thüringer Waldes bis ins Mittelalter von der Buche beherrscht waren [ebd., S. 8–9]. In der Rhön fehlen Tanne und Fichte von Natur aus [ebd., S. 39].
+
 ## Kennzeichnende Arten (LRT 9410)
 
 | Schicht | Arten | Quelle |
@@ -51,6 +62,8 @@ Mai–September: eigene Summe der DWD-Monatsmittel (bei der Prüfung 2026-12-18 
 
 Pflanzensoziologische Einheiten: Bazzanio-Piceetum (Peitschenmoos-Fichtenwald, RL Thüringen 3), Calamagrostio villosae-Piceetum (Wollreitgras-Fichten-Bergwald, RL: keine Angabe), Vaccinio-Abietetum (Preiselbeer-Kiefern-Tannen-Fichtenwald, RL 1) [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 9410, S. 2].
 
+**Rote Liste Thüringen 2021** [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]: Bazzanio trilobatae-Piceetum (Peitschenmoos-Fichten-Wald) V; Calamagrostio villosae-Piceetum (Wollreitgras-Fichten-Wald) ungefährdet; Vaccinio-Abietetum albae (Beerstrauch-Tannen-Höhenkiefern-Wald) 2, besser als zuvor; die Blockwälder Betula carpatica-Picea abies-Gesellschaft (Karpatenbirken-Fichten-Blockwald) und Betula pubescens-Sorbus aucuparia-Gesellschaft (Karpatenbirken-Ebereschen-Blockwald) je R (extrem selten); Calamagrostio villosae-Fagetum 2. Biotoptypen: „Fichten-/Tannen(misch)wälder und Fichten(misch)wälder“ ungefährdet, „Montane Buchen-Tannen-/Fichtenwälder (Buchenanteil > 50%)“ 3. Arten: Auerhuhn und Haselhuhn 1; Tannen-Bärlapp (*Huperzia selago*) 2; Karpaten-Birke (*Betula pubescens* ssp. *carpatica*) V. Vollständige Übersicht: `../arten/rote-liste-thueringen-waldarten.md`.
+
 **Fauna.** Das Auerhuhn (*Tetrao urogallus*) braucht altholzreiche, lichte Nadelmischwälder (Kronenüberschirmung unter 70 %) mit hoher Beerstrauchdeckung; als natürliche Lebensräume nennt die bayerische Anleitung Nadelmischwälder in den Hochlagen von Mittelgebirgen (ab etwa 1.000 m) [lwf-2014-kartieranleitung-auerhuhn, S. 3–4]. Die Thüringer Kammlagen liegen größtenteils darunter. In Thüringen sind Auer- und Haselhuhn vom Aussterben bedroht [thueringenforst-2017-raufusshuhnbericht-mi, Seite 1]. Siehe `../oekologie/auerhuhn.md`.
 
 ## Zahlen
@@ -59,6 +72,9 @@ Pflanzensoziologische Einheiten: Bazzanio-Piceetum (Peitschenmoos-Fichtenwald, R
 |---|---|---|---|
 | Fläche LRT 9410 | 479 ha | Thüringen, nach Frischbier et al. 2013 | [arenhoevel-2017-fichte-thueringen, S. 82] |
 | natürlicher Fichtenanteil | etwa 5 % der Waldfläche | Thüringen, Hofmann 1990 | [arenhoevel-2017-fichte-thueringen, S. 82] |
+| PNV L 61T + L 62T (Wollreitgras-Fichten-Tannen-Buchenwald) | 386,1 km² (2,4 % der Landesfläche; eigene Summe aus 356,8 + 29,3 km²) | Thüringen, PNV heute | [bushart-suck-2008-pnv-thueringen, S. 47–48] |
+| PNV S 20 Fichten-Moorwald | 13,1 km² (< 0,1 %) | Thüringen | [bushart-suck-2008-pnv-thueringen, S. 59] |
+| Untergrenze Hochmontanstufe | etwa 750–800 m (Schatt-Schluchten bis 600 m) | Thüringer Wald, Schiefergebirge | [bushart-suck-2008-pnv-thueringen, S. 13, 47] |
 | Tannenanteil | 0,3 % Holzboden (1.408 ha) | Thüringen 2022 | [ffk-gotha-2024-bwi4-thueringen, S. 4; pefc-thueringen-2025-waldbericht, S. 69] |
 | Bergahorn in den Wuchsgebieten der mittleren, Hoch- und Kammlagen | 0,9–1,7 % | Thüringer Wald | [huth-2020-wiederbewaldung-kyrill, S. 15] |
 | Bewertung 9410: Fichtenanteil A/B/C | ≥ 90 / ≥ 70 / ≥ 50 % | Sachsen | [lfulg-2009-kbs-wald-lrt-sachsen, S. 76] |
@@ -85,7 +101,7 @@ Auf natürlichen Fichtenstandorten dominiert nach Störungen in der Regel wieder
 
 ## Streitpunkte
 
-- **Wie natürlich ist Fichte in den Kammlagen?** PNV-Karte: natürliche Fichtenwälder nur kleinflächig (479 ha LRT) [arenhoevel-2017-fichte-thueringen, S. 82]. LRT-Steckbriefe: Fichtendominierte Wälder auf hochmontanen Sonderstandorten des Thüringer Waldes werden ausnahmsweise als Wald-LRT erfasst [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Einleitung S. 4 (PDF-S. 5), Abschnitt 3.3.1]; Fichtenwälder auf unvernässten Normalstandorten nur als Einzelfallentscheidung von TLWJF und TLUG [ebd., Steckbrief 9410, S. 2]. Beide Aussagen widersprechen sich nicht, zeigen aber, dass die Hochlagen-Fichtenwälder auf Plateaus nur „im Einzelfall“ anerkannt werden – die Grenze ist fachlich unscharf.
+- **Wie natürlich ist Fichte in den Kammlagen?** PNV-Karte: natürliche Fichtenwälder nur kleinflächig [arenhoevel-2017-fichte-thueringen, S. 82]. Korrektur 2026-12-19: Die 479 ha sind die LRT-Fläche nach Frischbier et al. 2013, keine Angabe der PNV-Karte. Die PNV-Karte selbst weist Fichten-Moorwald (S 20) auf 13,1 km² aus und Fichtenwälder sonst nur als Komplexanteil in L 62T (29,3 km²); die flächig herrschende Hochlagen-PNV ist ein buchendominierter Wollreitgras-Fichten-Tannen-Buchenwald [bushart-suck-2008-pnv-thueringen, S. 47–48, 59]. Das Werk nennt die Frage einer natürlichen Fichtenstufe selbst kontrovers [ebd., S. 9]. LRT-Steckbriefe: Fichtendominierte Wälder auf hochmontanen Sonderstandorten des Thüringer Waldes werden ausnahmsweise als Wald-LRT erfasst [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Einleitung S. 4 (PDF-S. 5), Abschnitt 3.3.1]; Fichtenwälder auf unvernässten Normalstandorten nur als Einzelfallentscheidung von TLWJF und TLUG [ebd., Steckbrief 9410, S. 2]. Beide Aussagen widersprechen sich nicht, zeigen aber, dass die Hochlagen-Fichtenwälder auf Plateaus nur „im Einzelfall“ anerkannt werden – die Grenze ist fachlich unscharf.
 
 ## Bedeutung für Waldbesitzer
 
@@ -93,7 +109,7 @@ In den Kammlagen bleibt Fichte eine geeignete Baumart, sollte aber mit Buche, Ta
 
 ## Bedeutung für die Simulation
 
-- Höhenstufe „Kamm/Hochlage“: Fichte ist hier natürliche Klimax- oder Mischbaumart; Sukzession endet wieder im Fichten- bzw. Fichten-Buchen-Tannen-Wald.
+- Höhenstufe „Kamm/Hochlage“: Fichte ist hier natürliche Klimax- oder Mischbaumart; Sukzession endet wieder im Fichten- bzw. Fichten-Buchen-Tannen-Wald. Präzisierung nach der PNV-Karte: Auf Normalstandorten der Hochmontanstufe ist die Buche führend und Fichte beigemischt; Fichtendominanz nur auf Moor-, Nass- und Kaltluftstandorten (zusammen unter etwa 0,3 % der Landesfläche) [bushart-suck-2008-pnv-thueringen, S. 47–48, 59]. Kennzahlen in `../zahlen/waldtypen-thueringen.json` (Präfix `pnv-`).
 - Klimawandel-Szenario: Verschiebung der Kammlagen in den Bereich „mäßig warm – frisch“.
 - Auerhuhn-Habitat: lichte, beerstrauchreiche Altbestände.
 

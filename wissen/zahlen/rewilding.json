@@ -601,5 +601,53 @@
     "fundstelle": "PDF-S. 64",
     "anmerkung": "Angabe der Kommission ICMO2",
     "status": "belegt"
+  },
+  {
+    "id": "rewilding-mitchell-ap-schwelle-geschlossen",
+    "groesse": "Baumpollenanteil (AP) in Moospolstern unter geschlossenem Kronendach, Untergrenze",
+    "wert": 60,
+    "einheit": "% Baumpollen an Baum- plus Nichtbaumpollen",
+    "bezugsjahr": 2005,
+    "geltung": "Europa (Polen, Deutschland, Irland, Frankreich, Spanien), heutige Moospolster",
+    "quelle": "mitchell-2005-urwald-offenheit",
+    "fundstelle": "S. 172, Abb. 3",
+    "status": "umstritten",
+    "anmerkung": "Eichschwelle: AP über 60 % zeigt geschlossenen Wald an; nur als Abbildung (Mittel ± 1 SD) veröffentlicht; Vergleichsdaten laut Autor knapp (S. 174); Bezugsjahr = Veröffentlichung"
+  },
+  {
+    "id": "rewilding-mitchell-ap-schwelle-offen",
+    "groesse": "Baumpollenanteil (AP) in Moospolstern offener Flächen, Waldränder und Dehesa, Obergrenze",
+    "wert": 50,
+    "einheit": "% Baumpollen an Baum- plus Nichtbaumpollen",
+    "bezugsjahr": 2005,
+    "geltung": "Europa, heutige Moospolster; Ausnahme offene Flächen in Spanien mit baumförmigem Gebüsch",
+    "quelle": "mitchell-2005-urwald-offenheit",
+    "fundstelle": "S. 172, Abb. 4",
+    "status": "umstritten",
+    "anmerkung": "AP bis 50 % zeigt offene oder halboffene Verhältnisse an; zwischen 50 und 60 % keine Zuordnung im Artikel; Bezugsjahr = Veröffentlichung"
+  },
+  {
+    "id": "rewilding-mitchell-ap-kleinsenken-vor-3000",
+    "groesse": "Baumpollenanteil in kleinen Waldsenken vor menschlicher Öffnung, Untergrenze",
+    "wert": 60,
+    "einheit": "% Baumpollen",
+    "bezugsjahr": -3000,
+    "geltung": "Südschweden, Dänemark, Irland (12 Standorte)",
+    "quelle": "mitchell-2005-urwald-offenheit",
+    "fundstelle": "S. 172, Abb. 5–7",
+    "status": "umstritten",
+    "anmerkung": "an allen Standorten vor rund 3000 Jahren über 60 %, also geschlossener Wald; Unterschreitungen danach mit belegten Eingriffen; Bezugsjahr symbolisch; Gegenposition Pearce 2023 (Eem)"
+  },
+  {
+    "id": "rewilding-streng-geschuetzt-wald-anteil-2019",
+    "groesse": "Anteil streng geschützter Waldschutzgebiete an der Waldfläche (nach Engel 2019)",
+    "wert": 3,
+    "einheit": "%",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "S. 105",
+    "status": "belegt",
+    "anmerkung": "Ziel der NBS 2007: 5 % bis 2020"
   }
 ]

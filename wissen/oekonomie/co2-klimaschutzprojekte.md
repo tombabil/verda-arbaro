@@ -4,7 +4,7 @@ thema: oekonomie
 status: umstritten
 stand: 2026-12-19
 geltung: Deutschland und Österreich (Wald-Klimastandard); Deutschland (KWM PLUS); allgemein (Qualitätskriterien)
-quellen: [eva-2026-wald-klimastandard, oeko-institut-2025-faq-co2-zertifikate, lfu-bayern-2026-regionaler-thg-ausgleich, bmuv-2024-rl-kwm-plus]
+quellen: [eva-2026-wald-klimastandard, oeko-institut-2025-faq-co2-zertifikate, lfu-bayern-2026-regionaler-thg-ausgleich, bmuv-2024-rl-kwm-plus, wbw-2021-anpassung-klimawandel]
 ---
 
 # CO2-Zertifikate aus dem Wald
@@ -49,6 +49,7 @@ Waldbesitzer können auf dem **freiwilligen Kohlenstoffmarkt** Zertifikate verka
 
 - **Position Standardgeber:** Der WKS sichert Qualität über Zusätzlichkeit, konservative Berechnung, Puffer, Monitoring und Register und soll Waldumbau finanzieren [eva-2026-wald-klimastandard]. Das LfU Bayern nennt ihn einen etablierten Qualitätsstandard [lfu-bayern-2026-regionaler-thg-ausgleich].
 - **Position Öko-Institut:** Wald- und Bodenzertifikate sollen wegen des Permanenzrisikos und unsicherer Referenzszenarien nicht für Kompensation, schon gar nicht fossiler Emissionen, verwendet werden, sondern höchstens als Beitrag ohne Ausgleichsversprechen [oeko-institut-2025-faq-co2-zertifikate, 3.1, 4.5, 6.1].
+- **Vorratsaufbau im Wald als Klimaschutz? (Hintergrund)** Das Klimaschutzgesetz setzt für den LULUCF-Sektor auf höhere Kohlenstoffvorräte im Wald. Der Wissenschaftliche Beirat für Waldpolitik zweifelt, ob ein solcher Vorratsaufbau angesichts vieler wenig klimaangepasster Wälder überhaupt möglich und mit der Anpassung vereinbar ist. Er verweist auf den Klimaschutzbeitrag von Bewirtschaftung und Holzverwendung und schlägt eine umfassende Folgenabschätzung des Gesetzes vor [wbw-2021-anpassung-klimawandel, S. 64]. Weniger heimische Nutzung verlagere die Holzernte ins Ausland, ohne dem Klima zu nützen [wbw-2021-anpassung-klimawandel, S. 103, S. 112–113]. Für Waldklimaprojekte am freiwilligen Kohlenstoffmarkt sieht der Beirat eine Möglichkeit privater Finanzierung, ohne Qualitätskriterien zu nennen [wbw-2021-anpassung-klimawandel, S. 153]. Diese Position steht der im Eintrag `../oekologie/medien-uebersicht.md` genannten Gegenposition („Holznutzung ist kein Klimaschutz“) gegenüber. Die Gegenposition ist dort nur als Medientitel erfasst und nicht inhaltlich belegt.
 - Beide Positionen stehen nebeneinander, deshalb hat der Eintrag den Status `umstritten`. Eine wissenschaftliche Bewertung speziell des WKS, etwa vom Thünen-Institut, habe ich nicht gefunden.
 
 ## Bedeutung für Waldbesitzer

@@ -17,7 +17,7 @@ Gesetzestext, gelesen über nu:legal (recht.nulegal.eu), konsolidierte nicht-amt
 
 ## Wofür die Quelle taugt
 
-Allgemeines Vorkaufsrecht der Gemeinde und Verfahren.
+Allgemeines Vorkaufsrecht der Gemeinde und Verfahren; Rechtsgrundlage der Bodenrichtwerte (§ 196).
 
 ## Kernaussagen (eigene Worte)
 
@@ -27,6 +27,8 @@ Allgemeines Vorkaufsrecht der Gemeinde und Verfahren.
 - § 28 Abs. 2: Ausübung binnen drei Monaten nach Mitteilung durch Verwaltungsakt.
 - § 28 Abs. 3: Liegt der Kaufpreis über dem Verkehrswert, kann die Gemeinde den Verkehrswert zahlen; der Verkäufer darf dann zurücktreten.
 - § 28 Abs. 5: Die Gemeinde kann für ihr Gebiet oder Gemarkungen generell verzichten.
+- § 196 Abs. 1 (Bodenrichtwerte; gelesen am 19.12.2026, Fassung zuletzt geändert durch Art. 8 Abs. 2 G v. 23.7.2026): Aus der Kaufpreissammlung sind flächendeckend durchschnittliche **Lagewerte für den Boden** nach Entwicklungszustand zu ermitteln; in bebauten Gebieten so, als wäre der Boden unbebaut. Zonen umfassen Gebiete mit weitgehend gleicher Art und gleichem Maß der Nutzung; die wertbeeinflussenden Merkmale des Bodenrichtwertgrundstücks sind darzustellen. Ermittlung zu Beginn jedes zweiten Kalenderjahres, sofern nichts Häufigeres bestimmt ist.
+- § 196 Abs. 3: Bodenrichtwerte sind zu veröffentlichen und an die Finanzbehörden zu übermitteln; jedermann kann von der Geschäftsstelle des Gutachterausschusses Auskunft verlangen.
 
 ## Grenzen
 

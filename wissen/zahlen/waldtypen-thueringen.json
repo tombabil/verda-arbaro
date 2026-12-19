@@ -1875,5 +1875,385 @@
   "fundstelle": "S. 1–4",
   "status": "belegt",
   "anmerkung": "49 Brände; 98,3 % Nadelholz"
+ },
+ {
+  "id": "pnv-anteil-gruppe-l",
+  "groesse": "PNV-Flächenanteil Hainsimsen-(Tannen-)Buchenwälder (Obergruppe L, Kartiereinheiten)",
+  "wert": 48.5,
+  "einheit": "% der Landesfläche",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 40–48",
+  "status": "schaetzung",
+  "anmerkung": "eigene Summe der im Werk je Kartiereinheit angegebenen km²; Bezug Landesfläche 16.202 km²; 7.858 km²"
+ },
+{
+  "id": "pnv-anteil-gruppe-n",
+  "groesse": "PNV-Flächenanteil Waldgersten-, Orchideen- und Linden-Buchen-(Misch-)Wälder (Obergruppe N)",
+  "wert": 36.3,
+  "einheit": "% der Landesfläche",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 50–59",
+  "status": "schaetzung",
+  "anmerkung": "eigene Summe der im Werk je Kartiereinheit angegebenen km²; Bezug Landesfläche 16.202 km²; 5.884 km²"
+ },
+{
+  "id": "pnv-anteil-gruppe-f",
+  "groesse": "PNV-Flächenanteil Sternmieren-Eschen-Hainbuchenwälder (Obergruppe F)",
+  "wert": 8.1,
+  "einheit": "% der Landesfläche",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 32–34",
+  "status": "schaetzung",
+  "anmerkung": "eigene Summe der im Werk je Kartiereinheit angegebenen km²; Bezug Landesfläche 16.202 km²; 1.319 km²"
+ },
+{
+  "id": "pnv-anteil-gruppe-m",
+  "groesse": "PNV-Flächenanteil Waldmeister-Buchenwälder (Obergruppe M, nur tannenfreie Einheiten kartiert)",
+  "wert": 3.1,
+  "einheit": "% der Landesfläche",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 48–49",
+  "status": "schaetzung",
+  "anmerkung": "eigene Summe der im Werk je Kartiereinheit angegebenen km²; Bezug Landesfläche 16.202 km²; 500 km²"
+ },
+{
+  "id": "pnv-anteil-gruppe-g",
+  "groesse": "PNV-Flächenanteil Labkraut-Eschen-Hainbuchenwälder (Obergruppe G)",
+  "wert": 1.6,
+  "einheit": "% der Landesfläche",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 35",
+  "status": "schaetzung",
+  "anmerkung": "eigene Summe der im Werk je Kartiereinheit angegebenen km²; Bezug Landesfläche 16.202 km²; 265 km²"
+ },
+{
+  "id": "pnv-anteil-gruppe-e",
+  "groesse": "PNV-Flächenanteil Erlen- und Erlen-Eschenwälder (Obergruppe E)",
+  "wert": 1.6,
+  "einheit": "% der Landesfläche",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 29–30",
+  "status": "schaetzung",
+  "anmerkung": "eigene Summe der im Werk je Kartiereinheit angegebenen km²; Bezug Landesfläche 16.202 km²; 252 km²"
+ },
+{
+  "id": "pnv-anteil-buchenwaelder",
+  "groesse": "PNV-Flächenanteil aller Buchenwald-Kartiereinheiten (L + M + N)",
+  "wert": 87.9,
+  "einheit": "% der Landesfläche",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 40–59",
+  "status": "schaetzung",
+  "anmerkung": "eigene Summe der im Werk je Kartiereinheit angegebenen km²; Bezug Landesfläche 16.202 km²"
+ },
+{
+  "id": "pnv-anteil-tanneneinheiten",
+  "groesse": "PNV-Flächenanteil der Kartiereinheiten mit natürlicher Tannenbeteiligung (Kürzel T)",
+  "wert": 12.4,
+  "einheit": "% der Landesfläche",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 40–59",
+  "status": "schaetzung",
+  "anmerkung": "eigene Summe der im Werk je Kartiereinheit angegebenen km²; Bezug Landesfläche 16.202 km²; 2.003 km²"
+ },
+{
+  "id": "pnv-flaeche-hochmontan-l6",
+  "groesse": "PNV-Fläche Wollreitgras-Fichten-Tannen-Buchenwald (L 61T + L 62T)",
+  "wert": 386.1,
+  "einheit": "km²",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 47–48",
+  "status": "belegt",
+  "anmerkung": "L 61T 356,8 km², L 62T 29,3 km²; Buche führend, Fichte regelmäßiger Begleiter"
+ },
+{
+  "id": "pnv-flaeche-fichtenmoorwald-s20",
+  "groesse": "PNV-Fläche Fichten-Moorwald, örtlich Hoch- und Zwischenmoor (S 20)",
+  "wert": 13.1,
+  "einheit": "km²",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 59",
+  "status": "belegt",
+  "anmerkung": "einzige Kartiereinheit mit herrschender Fichte; Kammlagen über 900 m"
+ },
+{
+  "id": "pnv-vgebiet-hainsimsen",
+  "groesse": "Vegetationsgebiet Hainsimsen-Buchenwald, Anteil",
+  "wert": 40.3,
+  "einheit": "% der Landesfläche",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 63, Tab. 3",
+  "status": "belegt"
+ },
+{
+  "id": "pnv-vgebiet-waldgerste",
+  "groesse": "Vegetationsgebiet Waldgersten-Buchenwald, Anteil",
+  "wert": 25.5,
+  "einheit": "% der Landesfläche",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 63, Tab. 3",
+  "status": "belegt"
+ },
+{
+  "id": "pnv-vgebiet-linden-buche",
+  "groesse": "Vegetationsgebiet Linden-Buchen-Mischwald, Anteil",
+  "wert": 13.1,
+  "einheit": "% der Landesfläche",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 63, Tab. 3",
+  "status": "belegt"
+ },
+{
+  "id": "pnv-vgebiet-hainsimsen-tanne",
+  "groesse": "Vegetationsgebiet Hainsimsen-Tannen-Buchenwald, Anteil",
+  "wert": 9.8,
+  "einheit": "% der Landesfläche",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 63, Tab. 3",
+  "status": "belegt"
+ },
+{
+  "id": "pnv-vgebiet-eschen-hainbuche",
+  "groesse": "Vegetationsgebiet Eschen-Hainbuchenwald, Anteil",
+  "wert": 5.3,
+  "einheit": "% der Landesfläche",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 63, Tab. 3",
+  "status": "belegt"
+ },
+{
+  "id": "pnv-vgebiet-labkraut-hainbuche",
+  "groesse": "Vegetationsgebiet Labkraut-Hainbuchenwald, Anteil",
+  "wert": 3.5,
+  "einheit": "% der Landesfläche",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 63, Tab. 3",
+  "status": "belegt"
+ },
+{
+  "id": "pnv-vgebiet-wollreitgras",
+  "groesse": "Vegetationsgebiet Wollreitgras-Tannen-Buchenwald, Anteil",
+  "wert": 2.5,
+  "einheit": "% der Landesfläche",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 63, Tab. 3",
+  "status": "belegt"
+ },
+{
+  "id": "pnv-stufe-collin-obergrenze",
+  "groesse": "Obergrenze der collinen Stufe",
+  "spanne": [
+   200,
+   250
+  ],
+  "einheit": "m ü. NN",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 12–13",
+  "status": "belegt"
+ },
+{
+  "id": "pnv-stufe-submontan",
+  "groesse": "Höhenbereich der submontanen Stufe",
+  "spanne": [
+   200,
+   500
+  ],
+  "einheit": "m ü. NN",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 12–13",
+  "status": "belegt",
+  "anmerkung": "Stufen überlappen"
+ },
+{
+  "id": "pnv-stufe-montan",
+  "groesse": "Hauptbereich der montanen Stufe",
+  "spanne": [
+   400,
+   750
+  ],
+  "einheit": "m ü. NN",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 12–13",
+  "status": "belegt"
+ },
+{
+  "id": "pnv-stufe-hochmontan-untergrenze",
+  "groesse": "Untergrenze der hochmontanen Stufe (Thüringer Wald, Schiefergebirge)",
+  "spanne": [
+   750,
+   800
+  ],
+  "einheit": "m ü. NN",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 13, 47",
+  "status": "belegt",
+  "anmerkung": "in schattigen Nordhangschluchten bis 600 m herab; Stufenumkehr in Kaltluftmulden"
+ },
+{
+  "id": "pnv-fichtenwald-untergrenze",
+  "groesse": "Untergrenze natürlicher Wollreitgras-Fichtenwälder",
+  "spanne": [
+   800,
+   900
+  ],
+  "einheit": "m ü. NN",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 128",
+  "status": "belegt",
+  "anmerkung": "Südwesten ab 900 m, Nordosten ab 800 m; Standortpotenzial unter 0,1 %"
+ },
+{
+  "id": "pnv-buche-hoehenamplitude",
+  "groesse": "Höhenamplitude der Buche in Thüringen",
+  "spanne": [
+   130,
+   900
+  ],
+  "einheit": "m ü. NN",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 38",
+  "status": "belegt",
+  "anmerkung": "über 900 m; nirgends klimatische Grenze erreicht"
+ },
+{
+  "id": "pnv-ge-waldmeister-buchenwald",
+  "groesse": "Standortpotenzial Waldmeister-Buchenwald (Grundeinheit)",
+  "wert": 26.5,
+  "einheit": "% der Landesfläche",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 112",
+  "status": "belegt",
+  "anmerkung": "250–750 m; großenteils als Komplexanteil anderer Kartiereinheiten"
+ },
+{
+  "id": "pnv-ge-flattergras-hainsimsen",
+  "groesse": "Standortpotenzial Flattergras-Hainsimsen-(Tannen-)Buchenwald einschl. Flattergras-Buchenwald (Grundeinheit)",
+  "wert": 18,
+  "einheit": "% der Landesfläche",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 105",
+  "status": "belegt",
+  "anmerkung": "150–700 m"
+ },
+{
+  "id": "pnv-ge-typ-hainsimsen",
+  "groesse": "Standortpotenzial Typischer Hainsimsen-Buchenwald (Grundeinheit)",
+  "wert": 15,
+  "einheit": "% der Landesfläche",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 102",
+  "status": "belegt"
+ },
+{
+  "id": "pnv-ge-waldgersten",
+  "groesse": "Standortpotenzial Waldgersten-(Tannen-)Buchenwald (Grundeinheit)",
+  "wert": 13.3,
+  "einheit": "% der Landesfläche",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 116",
+  "status": "belegt",
+  "anmerkung": "150–900 m"
+ },
+{
+  "id": "pnv-ge-winterlinden-buche",
+  "groesse": "Standortpotenzial Bingelkraut- und Knaulgras-Winterlinden-Buchen-Mischwald (Grundeinheit)",
+  "wert": 12,
+  "einheit": "% der Landesfläche",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 122",
+  "status": "belegt",
+  "anmerkung": "120–400 m"
+ },
+{
+  "id": "pnv-ge-hainsimsen-tanne",
+  "groesse": "Standortpotenzial Typischer Hainsimsen-Tannen-Buchenwald (Grundeinheit)",
+  "wert": 8,
+  "einheit": "% der Landesfläche",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 104",
+  "status": "belegt",
+  "anmerkung": "400–900 m"
+ },
+{
+  "id": "pnv-ge-sternmieren-eschen-hainbuche",
+  "groesse": "Standortpotenzial Sternmieren-Eschen-Hainbuchenwald (Grundeinheit)",
+  "wert": 6.8,
+  "einheit": "% der Landesfläche",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 90",
+  "status": "belegt",
+  "anmerkung": "115–600 m"
+ },
+{
+  "id": "pnv-ge-wollreitgras-tanne-buche",
+  "groesse": "Standortpotenzial Wollreitgras-(Fichten-)Tannen-Buchenwald einschl. Ebereschen-Buchenwald (Grundeinheit)",
+  "wert": 2.5,
+  "einheit": "% der Landesfläche",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 108",
+  "status": "belegt",
+  "anmerkung": "850–980 m"
  }
 ]

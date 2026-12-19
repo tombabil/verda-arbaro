@@ -4,7 +4,7 @@ thema: waldtypen
 status: umstritten
 stand: 2026-12-19
 geltung: Thüringen und angrenzendes Mitteldeutsches Trockengebiet (Standort, Vegetation); 91G0-Kriterien Sachsen; Tierarten Bayern
-quellen: [tlwjf-2003-steckbriefe-wald-lrt-thueringen, becker-2005-luzula-divulgata, foerster-2005-xerotherme-eichenmischwaelder, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, dwd-2024-klimamittel-1991-2020]
+quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, becker-2005-luzula-divulgata, foerster-2005-xerotherme-eichenmischwaelder, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, dwd-2024-klimamittel-1991-2020, bushart-suck-2008-pnv-thueringen]
 ---
 
 # Eichen-Trockenwälder und wärmeliebende Eichenmischwälder in Thüringen
@@ -32,6 +32,8 @@ Alle Flächen liegen an Südwesthängen (211–250°); die Klimawerte stammen au
 
 **Labkraut-Eichen-Hainbuchenwald (9170), trockene Ausbildung.** Primär in den wärmsten, trockensten Klimastufen des Hügellands (Vm, Vt, Vtt), meist wärmebegünstigt, niederschlagsarm und sommertrocken; die trockene Ausbildung ist geschütztes Biotop [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 9170]. Im Nationalpark Hainich nimmt 9170 nach Standarddatenbogen 210,8 ha ein [nlp-hainich-2023-nationalparkplan, S. 16, Tab. 4]; ob davon trockene Ausbildungen sind, sagt der Plan nicht.
 
+**PNV nach der Thüringer PNV-Karte (Bushart & Suck 2008).** Natürliche bodensaure Eichen-Trockenwälder sind dort auf flachgründige, steile, exponierte Silikat-Felsrippen beschränkt, wo die Buche ganz ausfällt (Habichtskraut-Eichenwald, Gruppe J); als eigene Kartiereinheit (J 13 Leimkraut-Habichtskraut-Eichenwald) nur im Saaletal südlich von Jena, 0,6 km² [bushart-suck-2008-pnv-thueringen, S. 38]. Die Grundeinheit Habichtskraut-Traubeneichenwald (einschl. Cytiso nigricantis-Quercetum) hat ein Standortpotenzial unter 0,01 % der Landesfläche (200–600 m); real ist sie als Ersatzgesellschaft bodensaurer Buchenwälder weiter verbreitet [ebd., S. 98]. Weitere Vorkommen sind Komplexanteile in L 46(T) und L 47 (Saale- und Schwarzatal) [ebd., S. 44–45]. Auf Kalk ersetzt an der Trockengrenze der Orchideen-Buchenwald den Eichenwald; die Eichen-Trockenwälder basenreicher Böden sind nach dem Werk teils nutzungsbedingt an Stelle von Orchideen-Buchenwäldern entstanden [ebd., S. 11]. Natürlich sind sie nur kleinflächig an Waldgrenzstandorten von Felshängen, wo krüppelwüchsige Fingerkraut- oder Steinsamen-Elsbeeren-Eichenwälder den Orchideen-Buchenwald ablösen können; relativ großflächig kommt dieser Komplex nur am Kyffhäuser-Südrand vor (Einheit N 45, 11,9 km², submontan an der Grenze zur collinen Stufe, Zechsteingips und Wellenkalk; dort wird vielfach die edaphische Trockengrenze des Waldes überschritten) [ebd., S. 56–57]. Fingerkraut-Eichenwald tritt außerdem örtlich in L 45P (Grabfeld) und N 22 auf [ebd., S. 44, 53]. Nach dem Werk ist es in Thüringen großklimatisch auf Normalstandorten noch nirgends zu trocken für die Buche [ebd., S. 39] – das steht in Spannung zu Försters Ellenberg-Quotient für das Mitteldeutsche Trockengebiet (siehe Streitpunkte).
+
 **Pannonische Eichen-Hainbuchenwälder (91G0*).** Der sächsische Schlüssel versteht unter 91G0 lindenreiche, subkontinentale Eichen-Hainbuchenwälder mit subkontinentalen bis submediterranen Arten wie dem Glatten Labkraut (*Galium schultesii*). Von 9170 grenzt er sie durch das Vorkommen dieses Labkrauts, eine wärmebetonte Lage mit hoher „thermischer Kontinentalität“ (mindestens 19 K) und bestimmte Landschaften im äußersten Osten Sachsens ab; ein Vorkommen in Sachsen ist nicht gesichert [lfulg-2009-kbs-wald-lrt-sachsen, S. 61–62]. 91G0 ist also eher ein Eichen-Hainbuchenwald als ein Eichen-Trockenwald im engeren Sinn. Förster nennt für subkontinentales Klima Temperaturunterschiede von 17–22 °C [foerster-2005-xerotherme-eichenmischwaelder, S. 35]. Ob Thüringer Bestände die 91G0-Kriterien erfüllen, ist in den gelesenen Quellen nicht geprüft; die Thüringer Steckbriefsammlung enthält 91G0 nicht [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Gesamtdokument: kein Steckbrief 91G0].
 
 ## Kennzeichnende Arten
@@ -39,6 +41,8 @@ Alle Flächen liegen an Südwesthängen (211–250°); die Klimawerte stammen au
 **Zwei Waldgesellschaften mit der Schlanken Hainsimse** [becker-2005-luzula-divulgata, S. 69–76]:
 - *Luzulo luzuloidis-Quercetum petraeae* (Hainsimsen-Habichtskraut-Traubeneichenwald) – im Kyffhäuser und im Saaletal; auf sauren, armen Böden (mittlerer pH 4,1, C/N 20); im Mittel 19 Gefäßpflanzenarten je Aufnahmefläche.
 - *Potentillo albae-Quercetum petraeae* (Fingerkraut-Traubeneichenwald) – im Unstruttal und auf Diabas im Bodetal; weniger sauer (pH 4,7, C/N 16); im Mittel 36 Gefäßpflanzenarten.
+
+**Rote Liste Thüringen 2021** [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]: Potentillo albae-Quercetum petraeae (Weißfingerkraut-Traubeneichen-Wald) **1**, Bestand extrem selten, kurzfristig starke Abnahme; Luzulo-Quercetum petraeae (Hainsimsen-Traubeneichen-Wald) 3; Quercetum pubescenti-petraeae (Steinsamen-Elsbeeren-Eichen-Wald) 3; Vaccinio vitis-idaeae-Quercetum petraeae (Preiselbeer-Kiefern-Traubeneichen-Wald) 3; Galio-Carpinetum, Ausbildung wechseltrockener Standorte 1. Biotoptyp „Eichen-Trockenwälder“ 2, schlechter als zuvor; „Wald- und Gehölzsäume kalkarmer trocken-warmer Standorte“ 3. Arten: Schlanke Hainsimse (*Luzula divulgata*) 2, schlechter als zuvor; Weißes Fingerkraut (*Potentilla alba*) 2; Kassuben-Wicke (*Vicia cassubica*) 2; Wild-Birne (*Pyrus pyraster*) 3; *Festuca rupicola* nicht eindeutig zuzuordnen. Vollständige Übersicht: `../arten/rote-liste-thueringen-waldarten.md`.
 
 | Schicht | Arten |
 |---|---|
@@ -49,7 +53,7 @@ Alle Flächen liegen an Südwesthängen (211–250°); die Klimawerte stammen au
 
 Der Diptam (*Dictamnus albus*) kennzeichnet eine Untereinheit des Fingerkraut-Eichenwalds auf besonders trockenen, weniger sauren Standorten (Unstruttal) [becker-2005-luzula-divulgata, S. 76]. Für den Labkraut-Eichen-Hainbuchenwald siehe die Artenliste in `eichen-hainbuchenwald-9160-9170.md`.
 
-**Tierarten (bayerische Liste für 9170)** [lfu-lwf-2022-handbuch-lrt-bayern, Anlage IV, PDF-S. 193]: Mittelspecht, Bechsteinfledermaus, Gelbbauchunke; Käfer *Agrilus biguttatus* (Zweipunktiger Eichenprachtkäfer), *Cerambyx cerdo* (Heldbock), *Osmoderma eremita* (Eremit), *Lucanus cervus* (Hirschkäfer). Für die lichten Eichen-Trockenwälder selbst nennen die gelesenen Quellen keine eigene Tierliste.
+**Tierarten (bayerische Liste für 9170)** [lfu-lwf-2022-handbuch-lrt-bayern, Anlage IV, PDF-S. 193]: Mittelspecht, Bechsteinfledermaus, Gelbbauchunke; Käfer *Agrilus biguttatus* (Zweipunktiger Eichenprachtkäfer), *Cerambyx cerdo* (Heldbock), *Osmoderma eremita* (Eremit), *Lucanus cervus* (Hirschkäfer). Für die lichten Eichen-Trockenwälder selbst nennen die gelesenen Quellen keine eigene Tierliste. Thüringer Status 2021 [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]: Heldbock (*Cerambyx cerdo*, in der Liste „Großer Eichenbock“) **0, ausgestorben** (letzter Nachweis 1993); Bechsteinfledermaus 2; Gelbbauchunke 1; Mittelspecht und *Agrilus biguttatus* ungefährdet; Eremit und Hirschkäfer stehen nicht in der Gesamttabelle.
 
 ## Zahlen
 
@@ -112,4 +116,5 @@ Eichen-Trockenwälder sind seltene, gesetzlich geschützte Bestände mit geringe
 - Ob 91G0 in Thüringen vorkommt (Kontinentalität, *Galium schultesii*).
 - Tierarten und Pilze der Eichen-Trockenwälder in Kyffhäuser und Saaletal.
 - Klimawerte der Normalperiode 1991–2020 für die Hänge (Kleinklima) statt der älteren Literaturwerte.
-- Thüringer Rote-Liste-Status des Potentillo-Quercetum und des Luzulo-Quercetum.
+- ~~Thüringer Rote-Liste-Status des Potentillo-Quercetum und des Luzulo-Quercetum~~ – erledigt: 1 bzw. 3 (Rote Liste 2021, siehe oben).
+- Bedeutung des Zeichens „#“ hinter „Eichen-Trockenwälder“ in der Biotoptypenliste 2021.

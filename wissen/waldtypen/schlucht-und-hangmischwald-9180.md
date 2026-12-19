@@ -4,7 +4,7 @@ thema: waldtypen
 status: belegt
 stand: 2026-12-19
 geltung: Thüringen (Ansprache, Arten, Hainich-Fläche); Bewertungsschwellen Sachsen; Tierarten Bayern; Erhaltungszustand kontinentale Region Deutschlands
-quellen: [tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, bmu-2020-ffh-bericht-2019-lrt, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thueringenforst-2024-waldschutzinfo-eschentriebsterben, franz-2023-feuersalamander-blw, droessler-2025-bergahorn-thueringen]
+quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, bmu-2020-ffh-bericht-2019-lrt, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thueringenforst-2024-waldschutzinfo-eschentriebsterben, franz-2023-feuersalamander-blw, droessler-2025-bergahorn-thueringen, bushart-suck-2008-pnv-thueringen]
 ---
 
 # Schlucht- und Hangmischwälder (LRT 9180*)
@@ -24,7 +24,11 @@ Schlucht- und Hangmischwälder sind Mischwälder aus Edellaubbäumen – Bergaho
 
 **Vorkommen in Thüringen** [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 9180, S. 1]: Hauptvorkommen im Harz (Naturraum D37) und im Osthessischen Bergland mit Rhön (D47); Nebenvorkommen u. a. in D17, D18 (Thüringer Becken mit Randplatten) und D48 (Thüringisch-Fränkisches Mittelgebirge). Der Bericht zur Lage der Natur nennt naturnahe Schluchtwälder beispielhaft für die Gebiete „Wartburg-Hohe Sonne“ bei Eisenach und „Schwarzatal“ [tmuen-2024-lage-der-natur-thueringen, S. 12].
 
+**PNV nach der Thüringer PNV-Karte (Bushart & Suck 2008).** Schlucht- und Hangwälder sind dort keine eigenen Kartiereinheiten, sondern nur Komplexbestandteile, v. a. in N 32 und N 32S (Kalkhänge mit Waldgersten-Buchenwald), L 46(T) und L 47 (Steilhänge des Saale- und Schwarzatals) sowie in den Basalteinheiten der Rhön (N 11, N 11F) [bushart-suck-2008-pnv-thueringen, S. 44–45, 50, 53–54]. Ein Standortpotenzial gibt das Werk für beide Grundeinheiten nicht an [ebd., S. 124, 126]. Grundeinheiten: **Spitzahorn-Sommerlinden-Hangwald** (Aceri-Tilietum, einschl. Querco-Tilietum) auf stark geneigtem Hangschutt mittlerer bis hoher Basensättigung, 200–600 m, v. a. Saaletal-Hänge und Steillagen der Kalkgebiete; **Sommerlinden-Bergulmenwald** (= Eschen-Bergahorn-Hang- und Schluchtwald, Tilio-Ulmetum, Fraxino-Aceretum) auf nicht verfestigtem Hangschutt absonniger Steilhänge und Schluchten, 200–800 m, in allen reliefreichen Mittelgebirgen und Hügelländern, in den Silikatgebirgen nur vereinzelt [ebd., S. 124, 126]. Bodenständige Baumarten: Sommer- und Winterlinde, Hainbuche, Berg-, Spitz- und Feldahorn, Esche, Elsbeere, Mehlbeere (Hangwald) bzw. Sommerlinde, Bergulme, Bergahorn, Esche, Buche (Schluchtwald) [ebd., S. 124, 126]. Beide ordnet das Werk dem LRT *9180 zu, Rote Liste Thüringen (1993) jeweils 3 [ebd., S. 124, 126].
+
 **Pflanzensoziologische Einheiten** (mit Thüringer Rote-Liste-Status der Gesellschaft, Stand der Steckbriefe 2003): Aceri-Tilietum (Ahorn-Linden-Hangschuttwald, RL 3) und Fraxino-Aceretum (Eschen-Ahorn-Schluchtwald, RL 3) [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 9180, S. 2].
+
+**Rote Liste Thüringen 2021** [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]: Aceri-Tilietum platyphylli (Spitzahorn-Sommerlinden-Hangschuttwald), Fraxino-Aceretum (Eschen-Ahorn-Schlucht- und Schatthangwald) und Adoxo-Aceretum (Moschuskraut-Bergahorn-Eschen-Wald) gelten jetzt als ungefährdet (*), alle besser eingestuft als zuvor; Carpino betuli-Ulmetum glabrae (Hainbuchen-Bergulmen-Hangwald) dagegen stark gefährdet (2). Biotoptyp „Schlucht-, Blockhalden- und Hangschuttwälder“ ungefährdet, besser als zuvor. Vollständige Übersicht: `../arten/rote-liste-thueringen-waldarten.md`.
 
 ## Kennzeichnende Arten
 

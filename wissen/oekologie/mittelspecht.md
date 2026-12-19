@@ -2,9 +2,9 @@
 titel: Mittelspecht
 thema: oekologie
 status: belegt
-stand: 2026-12-18
-geltung: Mitteleuropa; Bewertungsschwellen Bayern; Thüringen offen
-quellen: [lwf-2010-kartieranleitung-mittelspecht, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, hmluv-2025-naturschutzleitlinie-staatswald]
+stand: 2026-12-19
+geltung: Mitteleuropa; Bewertungsschwellen Bayern; Rote-Liste-Status Thüringen 2021
+quellen: [tlubn-2021-rote-listen-thueringen, lwf-2010-kartieranleitung-mittelspecht, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, hmluv-2025-naturschutzleitlinie-staatswald]
 ---
 
 # Mittelspecht
@@ -36,7 +36,7 @@ Bestand Bayern 2005 geschätzt 1.500–2.500 Brutpaare, nach der Natura-2000-Kar
 
 - Anhang I der Vogelschutzrichtlinie [lauterbach-2010-waldnaturschutz-vogelschutzgebiete, Tab. 1].
 - In Hessen sind erkennbare Spechthöhlen obligatorische Habitatbäume; bei bekannten Mittelspecht-Vorkommen in Alteichenbeständen gilt besondere Aufmerksamkeit [hmluv-2025-naturschutzleitlinie-staatswald, S. 51].
-- Thüringer Bestand und Rote-Liste-Status: nicht recherchiert.
+- Rote Liste Thüringen 2021: ungefährdet (*); Bestand „mäßig häufig“, lang- und kurzfristig gleichbleibend; streng geschützt, EU-Vogelschutzrichtlinie [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]. Die Liste führt die Art unter dem Gattungsnamen *Dendrocoptes medius* (hier *Dendrocopos medius*). Bestandszahlen nennt die Gesamttabelle nicht.
 
 ## Streitpunkte
 

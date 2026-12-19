@@ -2,16 +2,16 @@
 titel: Waldfledermäuse – Bechsteinfledermaus und Mopsfledermaus
 thema: oekologie
 status: belegt
-stand: 2026-12-18
-geltung: Mitteleuropa; Bewertungsschwellen Bayern; Thüringen offen
-quellen: [lwf-lfu-2014-kartieranleitung-bechsteinfledermaus, lwf-lfu-2014-kartieranleitung-mopsfledermaus, weber-2010-fledermausmanagement-ffh, hmluv-2025-naturschutzleitlinie-staatswald, bmel-2021-aufnahmeanweisung-bwi2022]
+stand: 2026-12-19
+geltung: Mitteleuropa; Bewertungsschwellen Bayern; Bestand und Gefährdung Thüringen (Rote Liste 2021)
+quellen: [ift-2021-bericht-rote-liste-fledermaeuse, tlubn-2021-rote-listen-thueringen, lwf-lfu-2014-kartieranleitung-bechsteinfledermaus, lwf-lfu-2014-kartieranleitung-mopsfledermaus, weber-2010-fledermausmanagement-ffh, hmluv-2025-naturschutzleitlinie-staatswald, bmel-2021-aufnahmeanweisung-bwi2022]
 ---
 
 # Waldfledermäuse – Bechsteinfledermaus und Mopsfledermaus
 
 ## Kurzfassung
 
-Bechsteinfledermaus (*Myotis bechsteinii*) und Mopsfledermaus (*Barbastella barbastellus*) sind typische Waldfledermäuse und stehen in den Anhängen II und IV der FFH-Richtlinie (Fauna-Flora-Habitat-Richtlinie der EU). Die Bechsteinfledermaus ist die am stärksten an Wald gebundene heimische Art: Sie braucht alte, strukturreiche Laub- und Mischwälder mit vielen Baumhöhlen; ein guter Lebensraum hat über 9 Höhlenbäume je Hektar. Die Mopsfledermaus wohnt im Sommer vor allem hinter abstehender Rinde und in Spalten; ein guter Lebensraum hat über 6 solcher Spaltenquartierbäume je Hektar. Beide Arten wechseln häufig das Quartier und brauchen deshalb viele geeignete Bäume nahe beieinander.
+Bechsteinfledermaus (*Myotis bechsteinii*) und Mopsfledermaus (*Barbastella barbastellus*) sind typische Waldfledermäuse und stehen in den Anhängen II und IV der FFH-Richtlinie (Fauna-Flora-Habitat-Richtlinie der EU). Die Bechsteinfledermaus ist die am stärksten an Wald gebundene heimische Art: Sie braucht alte, strukturreiche Laub- und Mischwälder mit vielen Baumhöhlen; ein guter Lebensraum hat über 9 Höhlenbäume je Hektar. Die Mopsfledermaus wohnt im Sommer vor allem hinter abstehender Rinde und in Spalten; ein guter Lebensraum hat über 6 solcher Spaltenquartierbäume je Hektar. Beide Arten wechseln häufig das Quartier und brauchen deshalb viele geeignete Bäume nahe beieinander. In Thüringen sind beide stark gefährdet (Rote Liste 2021: Kategorie 2); als Hauptgefährdung im Wald nennen die Listenautoren die Fällung von Höhlenbäumen und Sommereinschläge, bei der Mopsfledermaus ausdrücklich auch von Kalamitätsholz und stehendem Totholz [ift-2021-bericht-rote-liste-fledermaeuse, S. 35–36, 49].
 
 ## Bechsteinfledermaus
 
@@ -45,11 +45,39 @@ Bechsteinfledermaus (*Myotis bechsteinii*) und Mopsfledermaus (*Barbastella barb
 
 Die BWI erfasst an stehendem Totholz, ob Rindentaschen über 500 cm² vorhanden sind [bmel-2021-aufnahmeanweisung-bwi2022, Abschn. 5.7.7, S. 85]. Dass dieses Merkmal Mopsfledermaus-Quartieren entspricht, ist eine eigene Einschätzung, keine Aussage der Quellen.
 
+## Thüringen: Bestand und Gefährdung (Rote Liste 2021)
+
+**Bechsteinfledermaus** [ift-2021-bericht-rote-liste-fledermaeuse, S. 35–36; Tab. 9, S. 24]:
+- Kategorie 2 (stark gefährdet); 2011 noch 1. Bundesweit 2020: 2. Weltweit Vorwarnliste, europaweit gefährdet (Anlage 8, S. 80).
+- 217 Fundorte im Dezennium 2011–2020; relative Rasterfrequenz (Anteil der Messtischblatt-Quadranten mit Nachweis) 14 % bei Sommer- und Winterquartieren, 13 % außerhalb von Quartieren, Bestandsklasse „selten“. Die Zahl bekannter Vorkommen ist gegenüber dem Jahrzehnt davor gesunken, obwohl das FFH-Monitoring die Erfassung verbessert hat.
+- Kurzfristiger Trend „gleichbleibend“: Wochenstuben-Stichproben im FFH-Monitoring blieben über mehrere Kontrollen stabil, Winterquartierzählungen zeigen keinen klaren Trend; Winterbestände sind mit üblichen Kontrollen kaum erfassbar. Langfristig wird ein sehr starker Rückgang angenommen.
+- Die Rückstufung von 1 auf 2 beruht auf der besseren Datenlage; trotz Maßnahmen wie der Herausnahme von Wald aus der Nutzung gibt es keine Entwarnung [tlubn-2021-rote-listen-thueringen, S. 57].
+- Gefährdungen mit Waldbezug: Fällung von Höhlenbäumen kostet Sommerquartiere, vor allem von Wochenstuben, und verändert Jagdhabitate; außerdem Verlust höhlenreicher Streuobstwiesen und von Winterquartieren in Kellern und Höhlen.
+
+**Mopsfledermaus** [ift-2021-bericht-rote-liste-fledermaeuse, S. 49; Tab. 9, S. 24]:
+- Kategorie 2 wie 2011; bundesweit 2020: 2. Weltweit Vorwarnliste, europaweit gefährdet (Anlage 8, S. 80).
+- 1.410 Fundorte in der Landesdatenbank; relative Rasterfrequenzen 21 % (Sommerquartiere), 50 % (Winterquartiere), 39 % (außerhalb), Bestandsklasse „mäßig häufig“. Nachweise aus ganz Thüringen außer den Kammlagen der Mittelgebirge, bevorzugt unter etwa 400 m ü. NN; die wenigen bekannten Wochenstuben verteilen sich über das ganze Land.
+- Kurzfristiger Trend „mäßige Abnahme“: Die Winterquartier-Trendanalyse zeigte 2000–2009 noch einen gleichbleibenden, im letzten Jahrzehnt einen negativen Trend. Die Art dient als „Eichart“ für den langfristigen Trend der meisten anderen Arten (sehr starker Rückgang seit den 1950er-Jahren).
+- Gefährdungen mit Waldbezug: Sommereinschläge, zum Beispiel von Kalamitätsholz oder stehendem Totholz, zerstören Sommerquartiere, besonders von Wochenstuben, und verändern die Jagdhabitate; dazu Sanierung von Gebäuden und Verlust von Winterquartieren.
+
+**Weitere baumbewohnende Arten in Thüringen** [ift-2021-bericht-rote-liste-fledermaeuse, S. 33–39, 46; Tab. 9, S. 24]:
+
+| Art | Kat. Th 2021 (2011) | Bestandsklasse, Trend kurz | Gefährdung mit Waldbezug laut Bericht |
+|---|---|---|---|
+| Nymphenfledermaus (*Myotis alcathoe*) | 1 (D) | sehr selten (77 Fundorte, 1 Sommerquartier), Daten ungenügend | Einschlag von Höhlenbäumen und stehendem Totholz, Insektizide in naturnahen Laubwäldern; eng an alte Eichenwälder gebunden [tlubn-2021-rote-listen-thueringen, S. 55] |
+| Großer Abendsegler (*Nyctalus noctula*) | 1 (3) | selten (519 Vorkommen, 1 Wochenstube), Abnahme | Windenergie, besonders im Wald; Einschlag von Höhlenbäumen |
+| Kleiner Abendsegler (*Nyctalus leisleri*) | 2 (2) | selten, gleichbleibend; überwintert außerhalb Thüringens | Windenergie auf dem Zug; Einschlag von Höhlenbäumen |
+| Fransenfledermaus (*Myotis nattereri*) | 2 (3) | mäßig häufig, mäßige Abnahme | Einschlag von Höhlenbäumen (Wochenstuben); Verlust linienhafter Gehölze als Leitlinien |
+| Braunes Langohr (*Plecotus auritus*) | 3 (3) | mäßig häufig, gleichbleibend | Baumpflege und Einschlag von Höhlenbäumen |
+| Großes Mausohr (*Myotis myotis*) | 3 (3) | mäßig häufig, gleichbleibend | Verlust von Jagdgebieten, wenn geschlossene, hallenartige Wälder aufgelichtet werden |
+
+**Wald im Wandel.** Mehr Totholz nach den Dürrejahren 2018/2019 verbessert das Quartierangebot zunächst; durch Räumung und den natürlichen Zusammenbruch der Bestände erwarten die Listenautoren ab etwa 2030 einen Rückgang, der vor allem Mops-, Bechstein-, Nymphenfledermaus und beide Abendsegler träfe. Mehr Insektizideinsätze aus der Luft treffen nach dem Bericht vor allem Altholzbestände. Als formaler Risikofaktor wurde das nicht angesetzt, weil die Veränderungen schon wirken [ift-2021-bericht-rote-liste-fledermaeuse, S. 22–23]. Bechstein- und Mopsfledermaus haben in einer zitierten europäischen Auswertung mit je 4 von 6 Merkmalen das höchste klimabezogene Risikopotenzial der Thüringer Arten [ift-2021-bericht-rote-liste-fledermaeuse, Tab. 8, S. 19].
+
 ## Schutzstatus
 
 - Beide Arten: Anhang II und IV der FFH-Richtlinie [lwf-lfu-2014-kartieranleitung-bechsteinfledermaus, S. 1; lwf-lfu-2014-kartieranleitung-mopsfledermaus, S. 1].
 - Hessischer Staatswald: Bäume mit Quartieren geschützter Arten sind obligatorische Habitatbäume; Habitatbaumgruppen sollen gezielt Wochenstubenquartiere sichern, etwa für die Mopsfledermaus [hmluv-2025-naturschutzleitlinie-staatswald, S. 50, 55].
-- Vorkommen und Rote-Liste-Status in Thüringen: nicht recherchiert.
+- Rote Liste Thüringen 2021: beide Arten Kategorie 2, streng geschützt [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse; S. 59]. Bestand siehe oben.
 
 ## Bedeutung für Waldbesitzer
 
@@ -61,8 +89,9 @@ Die BWI erfasst an stehendem Totholz, ob Rindentaschen über 500 cm² vorhanden 
 - Eigene Ableitung aus den bayerischen Bewertungsstufen (keine Vorkommensschwellen der Quelle): Bechsteinfledermaus plausibel, wenn über 30 % der Waldfläche Altholz über 100 Jahre (bzw. über 45 cm BHD) mit Laubholz und mindestens etwa 5 Höhlenbäume je ha; gute Population bei über 9 je ha.
 - Mopsfledermaus: über 4 Spaltenquartierbäume je ha als Untergrenze für eine gute Bewertung; Quelle für Spaltenquartiere ist auch Kalamitätstotholz mit Rindentaschen.
 - Dichte junge Bestände unter 40 Jahren zählen nicht als Jagdhabitat.
+- Thüringer Startwerte: Bechsteinfledermaus „selten“, kurzfristig gleichbleibend; Mopsfledermaus „mäßig häufig“, kurzfristig mäßig abnehmend [ift-2021-bericht-rote-liste-fledermaeuse, S. 35–36, 49]. Räumung von Kalamitätsholz und stehendem Totholz im Sommer als Quartierverlust für die Mopsfledermaus werten.
 
 ## Offene Fragen
 
-- Nachweise und Wochenstuben in Thüringen (z. B. Hainich): nicht recherchiert.
+- Zahl und Lage der Wochenstuben in Thüringen (z. B. Hainich): Der Rote-Liste-Bericht nennt nur Fundortzahlen und Rasterfrequenzen, bei der Mopsfledermaus „wenige“ Wochenstuben [ift-2021-bericht-rote-liste-fledermaeuse, S. 49].
 - Wie lange Rindentaschen an totem Holz bestehen bleiben: nicht belegt.

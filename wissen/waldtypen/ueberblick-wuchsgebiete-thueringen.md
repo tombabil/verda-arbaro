@@ -2,9 +2,9 @@
 titel: Überblick Waldtypen Thüringens – Wuchsgebiete, Baumarten, Eigentum, Höhenstufen
 thema: waldtypen
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Thüringen
-quellen: [ffk-gotha-2024-bwi4-thueringen, pefc-thueringen-2025-waldbericht, gauer-kroiher-2012-wuchsgebiete, thueringenforst-2015-baumartenempfehlung-tabellenwerk, tlwjf-2003-steckbriefe-wald-lrt-thueringen, dwd-2024-klimamittel-1991-2020, arenhoevel-2017-fichte-thueringen, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, lux-2014-ehz-ffh-thueringen]
+quellen: [ffk-gotha-2024-bwi4-thueringen, pefc-thueringen-2025-waldbericht, gauer-kroiher-2012-wuchsgebiete, thueringenforst-2015-baumartenempfehlung-tabellenwerk, tlwjf-2003-steckbriefe-wald-lrt-thueringen, dwd-2024-klimamittel-1991-2020, arenhoevel-2017-fichte-thueringen, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, lux-2014-ehz-ffh-thueringen, bushart-suck-2008-pnv-thueringen, hiekel-2004-naturraeume-thueringens]
 ---
 
 # Überblick: Waldtypen Thüringens
@@ -47,6 +47,8 @@ Ein **Wuchsgebiet** ist ein forstlicher Großnaturraum mit ähnlichem Klima, Ges
 
 Ausführliche Beschreibungen der einzelnen Wuchsgebiete (Gauer & Aldinger 2005) waren nicht frei zugänglich (siehe offene Fragen). Für das Vogtland liegt eine Beschreibung vor: Hochfläche von etwa 650 m im Süden bis 400 m im Norden, paläozoische Schiefer, auf etwa 35 % der Thüringer Waldstandorte staunasse Böden (Pseudo- und Stagnogleye), heute fast nur Fichten- und Kiefernforsten, Waldanteil etwa 30 % [gauer-kroiher-2012-wuchsgebiete, S. 18–19].
 
+**Naturräume statt Wuchsgebiete.** Neben der forstlichen Gliederung gibt es die naturschutzfachliche Gliederung in 38 Naturräume, mit Untereinheiten 45 [hiekel-2004-naturraeume-thueringens, S. 4, 24]. Das Buch beschreibt jeden Naturraum mit Waldanteil, Baumarten und Klima. Wuchsgebiete erwähnt es nicht. Beide Gliederungen dürfen daher nicht gleichgesetzt werden, auch wenn Namen wie Hainich-Dün oder Vorderrhön in beiden vorkommen. Zum vogtländischen Waldanteil passt das Buch nur grob: Für den Naturraum 1.3.6 Ostthüringer Schiefergebirge-Vogtland nennt es keinen Prozentwert, sondern 60 % Landwirtschaft und kleine, fichtenreiche Wälder [ebd., S. 78]. Kennwerte aller Naturräume: `../geodaten/naturraeumliche-gliederung-thueringen.md`.
+
 ### Höhenstufen und Klima
 
 Die Thüringer Standortskartierung teilt das Land in **Klimastufen** bzw. Klimabereiche. Die älteren Waldlebensraum-Steckbriefe verwenden die Buchstaben K (Kammlagen), H (Hochlagen bzw. obere Berglagen), M (mittlere Berglagen), U (untere Berglagen) und V (Hügelland), jeweils mit Zusätzen wie „ff“, „f“, „m“ oder „tt“ (z. B. Kff, Hf, Hm, Vtt) [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbriefe 9110 und 9410]. Die Bedeutung dieser Zusätze wird in der Quelle nicht erklärt; vermutlich bezeichnen sie Feuchtestufen (eigene Annahme, nicht belegt). Die genauen Temperatur- und Niederschlagsgrenzen dieser Stufen wurden nicht gefunden.
@@ -76,7 +78,7 @@ Zwischen Kamm und Becken liegen also rund 4–5 °C und mehr als das Doppelte an
 
 ### Natürliche Waldgesellschaften
 
-**Potenzielle natürliche Vegetation (PNV)** ist der Wald, der sich unter heutigen Bedingungen ohne menschliche Nutzung einstellen würde. Nach der Thüringer PNV-Karte (Bushart & Suck 2008, zitiert bei Arenhövel) ist Thüringen „von Natur aus ein Land der Buchenwälder“ [arenhoevel-2017-fichte-thueringen, S. 81]. Natürliche Fichtenwälder gäbe es nur in den Hoch- und Kammlagen von Thüringer Wald und Schiefergebirge und am Rand der Hochmoore; der natürliche Fichtenanteil wird auf etwa 5 % geschätzt (nach Hofmann 1990) [arenhoevel-2017-fichte-thueringen, S. 81–82]. Die Flächenanteile der einzelnen PNV-Einheiten wurden nicht in einer frei zugänglichen Quelle gefunden.
+**Potenzielle natürliche Vegetation (PNV)** ist der Wald, der sich unter heutigen Bedingungen ohne menschliche Nutzung einstellen würde. Nach der Thüringer PNV-Karte (Bushart & Suck 2008, zitiert bei Arenhövel) ist Thüringen „von Natur aus ein Land der Buchenwälder“ [arenhoevel-2017-fichte-thueringen, S. 81]. Natürliche Fichtenwälder gäbe es nur in den Hoch- und Kammlagen von Thüringer Wald und Schiefergebirge und am Rand der Hochmoore; der natürliche Fichtenanteil wird auf etwa 5 % geschätzt (nach Hofmann 1990) [arenhoevel-2017-fichte-thueringen, S. 81–82]. Das Werk selbst bestätigt das: Die Kartiereinheiten der Buchenwälder (Gruppen L, M, N) bedecken zusammen rund 88 % der Landesfläche, davon bodensaure Hainsimsen-(Tannen-)Buchenwälder (L) rund 48,5 %, Waldmeister-Buchenwälder (M) rund 3 % und Waldgersten-, Orchideen- und Linden-Buchen-Mischwälder (N) rund 36 %; Eschen-Hainbuchenwälder (F, G) kommen auf knapp 10 %, Erlen- und Erlen-Eschenwälder (E) auf 1,6 % (eigene Summen der im Werk angegebenen Einzelflächen) [bushart-suck-2008-pnv-thueringen, S. 28–61]. Nach den Vegetationsgebieten des Werks entfallen 40,3 % auf das Hainsimsen-Buchenwald-Gebiet, 25,5 % auf das Waldgersten-Buchenwald-Gebiet, 13,1 % auf das Linden-Buchen-Mischwald-Gebiet, 9,8 % auf das Hainsimsen-Tannen-Buchenwald-Gebiet, 5,3 % auf das Eschen-Hainbuchenwald-Gebiet, 3,5 % auf das Labkraut-Hainbuchenwald-Gebiet und 2,5 % auf das Wollreitgras-Tannen-Buchenwald-Gebiet [ebd., S. 63, Tab. 3]. Korrektur zur Fichte: Als eigene Kartiereinheit mit herrschender Fichte erscheint in der Karte nur der Fichten-Moorwald der Kammlagen über 900 m (S 20, 13,1 km², unter 0,1 %); in der übrigen Hochmontanstufe ist die PNV ein buchendominierter Wollreitgras-Fichten-Tannen-Buchenwald (2,4 %) [ebd., S. 47–48, 59]. Die Schätzung von etwa 5 % natürlichem Fichtenanteil stammt nicht aus der PNV-Karte, sondern aus Hofmann 1990 (zitiert bei Arenhövel). Ausführlich: `pnv-thueringen.md`.
 
 ### FFH-Lebensraumtypen
 
@@ -152,6 +154,6 @@ Laub- zu Nadelholz 45,9 : 49,7 % [ffk-gotha-2024-bwi4-thueringen, S. 3]. Der Fic
 ## Offene Fragen
 
 - Grenzwerte (Temperatur, Niederschlag, Höhe) der Thüringer Klimastufen K/H/M/U/V und der neuen Klimabereiche.
-- Flächenanteile der PNV-Einheiten in Thüringen (Bushart & Suck 2008 nicht frei gefunden).
+- ~~Flächenanteile der PNV-Einheiten in Thüringen~~ – erledigt 2026-12-19, siehe `pnv-thueringen.md` [bushart-suck-2008-pnv-thueringen, S. 28–63].
 - Thüringer Flächen und Erhaltungszustände je Wald-LRT (Landesbericht 2019/2025; Tabellen des TLUBN waren nicht abrufbar).
 - Vorrat je Baumart in Thüringen nach BWI 4.

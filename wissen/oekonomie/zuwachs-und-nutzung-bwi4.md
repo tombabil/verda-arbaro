@@ -2,9 +2,9 @@
 titel: Holzzuwachs und Holznutzung laut vierter Bundeswaldinventur (Deutschland und Thüringen)
 thema: oekonomie
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland und Thüringen, Inventurperiode 2012–2022
-quellen: [bmel-2024-bwi4-broschuere, ffk-gotha-2024-bwi4-thueringen, bmleh-2026-holzmarktbericht-2025, tls-2025-pm-holzeinschlag-2024, albert-2025-ertragstafeln-praxistest]
+quellen: [bmel-2024-bwi4-broschuere, ffk-gotha-2024-bwi4-thueringen, bmleh-2026-holzmarktbericht-2025, tls-2025-pm-holzeinschlag-2024, albert-2025-ertragstafeln-praxistest, pretzsch-2014-wachstum-beschleunigt]
 ---
 
 # Holzzuwachs und Holznutzung laut vierter Bundeswaldinventur
@@ -58,6 +58,7 @@ Nach dem Stichtag ging der Schadholzeinschlag weiter: Thüringen schlug 2024 5,6
 ## Streitpunkte
 
 - **Ursachen des Rückgangs:** Die Bundesbroschüre nennt Ausfall der Fichte, Alterung des Waldes und Trockenheit [bmel-2024-bwi4-broschuere, S. 38]; das Thüringer Handout führt den Rückgang auf den Klimawandel zurück [ffk-gotha-2024-bwi4-thueringen, S. 9]. Wie viel auf Klima und wie viel auf Alters- und Baumartenstruktur entfällt, beziffern beide Quellen nicht.
+- **Langfristiger Anstieg gegenüber jüngstem Rückgang:** Der Rückgang 2012–2022 folgt auf eine lange Phase steigenden Wachstums. Auf Versuchsflächen in Deutschland wuchsen 75-jährige Bestände im Jahr 2000 nach Modellrechnung um 30 % (Buche) und 10 % (Fichte) mehr Volumen zu als 1960; als Ursachen nennen die Autoren vor allem höhere Temperatur, längere Vegetationszeit und Stickstoffeintrag [pretzsch-2014-wachstum-beschleunigt, S. 5, Tab. 1; S. 1; S. 6]. Diese Daten enden um 2010, stammen aus ungestörten Reinbeständen ohne Sturm- und Käferschäden und sagen ausdrücklich nichts darüber, ob der Trend unter künftigem Klima anhält [pretzsch-2014-wachstum-beschleunigt, S. 2; S. 6; S. 8]. Die BWI misst dagegen alle Bestände einschließlich Schäden und Dürrejahren. Ob der Rückgang eine Trendwende oder eine vorübergehende Einbuße ist, belegt keine der Quellen.
 - **Bilanz:** Ob der Wald „übernutzt“ wird, hängt davon ab, ob man Zuwachs mit Nutzung oder mit Abgang vergleicht und wie man die Bilanzlücke behandelt [bmel-2024-bwi4-broschuere, S. 42–43].
 
 ## Bedeutung für Waldbesitzer

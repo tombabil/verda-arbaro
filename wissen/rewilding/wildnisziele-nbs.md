@@ -2,9 +2,9 @@
 titel: Wildnisziel (2 %) und Waldziel (5 % natürliche Waldentwicklung) der Nationalen Biodiversitätsstrategie
 thema: rewilding
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland
-quellen: [bundesregierung-2007-nbs, bundesregierung-2024-nbs-2030, naturstiftung-david-2026-jahresbericht-2025]
+quellen: [bundesregierung-2007-nbs, bundesregierung-2024-nbs-2030, naturstiftung-david-2026-jahresbericht-2025, wbw-2021-anpassung-klimawandel]
 ---
 
 # Wildnisziel (2 %) und Waldziel (5 % NWE)
@@ -36,6 +36,7 @@ Die Bundesregierung hat 2007 beschlossen, dass sich bis 2020 auf 2 % der Landesf
 | Ziel NWE Wald | 5 % der Waldfläche | bis 2020 bzw. 2030 | [bundesregierung-2007-nbs, S. 17]; [bundesregierung-2024-nbs-2030, S. 30] |
 | Ziel NWE öffentlicher Wald | 10 % | bis 2020 bzw. 2030 | [bundesregierung-2007-nbs, S. 24]; [bundesregierung-2024-nbs-2030, S. 30] |
 | Stand NWE (dauerhaft gesichert) | rund 3,1 % der Waldfläche | ohne Bezugsjahr, Dokument 2024 | [bundesregierung-2024-nbs-2030, S. 23] |
+| Stand streng geschützter Waldschutzgebiete (nach Engel 2019) | rund 3 % der Waldfläche | 2019 | [wbw-2021-anpassung-klimawandel, S. 105] |
 | Ziel Biotopverbund | 15 % der Landesfläche | bis 2030 | [bundesregierung-2024-nbs-2030, S. 22] |
 
 Zur Größenordnung (eigene Rechnung, nicht aus den Quellen): Die Lücke zwischen 0,6 % und 2 % beträgt 1,4 Prozentpunkte der Landesfläche; die Landesfläche selbst wurde für diesen Eintrag nicht belegt.
@@ -44,6 +45,7 @@ Zur Größenordnung (eigene Rechnung, nicht aus den Quellen): Die Lücke zwische
 
 - Ob und wie schnell das 2-%-Ziel erreichbar ist, ist offen: Die NBS 2030 nennt das Potenzial für Gebiete über 1.000 ha selbst „begrenzt“ und lässt kleinere Flächen anrechnen [bundesregierung-2024-nbs-2030, S. 23].
 - Die Naturstiftung David (Verband, begleitet die Bundesförderung) berichtet für 2025 Haushaltskürzungen in Ländern und fehlende bundespolitische Schwerpunkte bei Wildnisentwicklung [naturstiftung-david-2026-jahresbericht-2025, PDF-S. 6].
+- **Prozessschutz im Klimawandel: Laboratorium oder Anpassungshindernis?** Der Wissenschaftliche Beirat für Waldpolitik (forstwissenschaftlich geprägtes Beratungsgremium des BMEL) sieht beides. Zum einen seien Gebiete mit Prozessschutz als vorrangigem Ziel wertvolle „Laboratorien“ für die passive Anpassung, deren Schutzziel der Klimawandel nicht gefährde (kurzes Zitat) [wbw-2021-anpassung-klimawandel, S. 138]. Zum anderen warnt er: Größere streng geschützte Flächen und vorab festgelegte Schutzziele, wie sie die EU-Biodiversitätsstrategie fordert, könnten einer aktiven und flexiblen Klimaanpassung der betroffenen Wälder erheblich im Weg stehen [wbw-2021-anpassung-klimawandel, S. 55]. Weniger heimische Holznutzung zugunsten von Biomasse- und Totholzvorräten führe sehr wahrscheinlich zu mehr Holzimporten ohne Gewinn für den Klimaschutz [wbw-2021-anpassung-klimawandel, S. 112–113]. Schutzgebiete allein reichten bei sich verschiebenden Arealen nicht; wichtiger seien Schutz auf ganzer Fläche und Durchlässigkeit der Landschaft [wbw-2021-anpassung-klimawandel, S. 105–106]. Prozessschutzgebiete sollten nicht mit Natura-2000-Status überlagert werden, es sei denn, der Prozessschutz selbst ist das Schutzziel [wbw-2021-anpassung-klimawandel, S. 107–108]. Gegenpositionen aus dem Naturschutz, die Eigendynamik für wichtiger halten als aktiven Umbau, referiert der Beirat selbst (BfN 2020) [wbw-2021-anpassung-klimawandel, S. 111]. Die Gegenposition des Prozessschutzes ist hier nicht aus Primärquellen belegt (siehe `../nachrecherche.md`).
 
 ## Bedeutung für Waldbesitzer
 

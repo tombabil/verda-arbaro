@@ -66,7 +66,7 @@ Diese Leseliste ist ein Weg durch die vorhandenen Einträge für Menschen, die n
 39. `waldbau/zielstaerkennutzung.md` – erklärt das Ernteprinzip des Dauerwalds.
 40. `oekologie/totholz-mengen.md`, `oekologie/totholz-schwellenwerte-qualitaet.md`, `oekologie/habitatbaeume-mikrohabitate.md` und `oekologie/strukturvielfalt-artenvielfalt.md` – liefern die Zahlen, wie viel Totholz und wie viele Habitatbäume die Artenvielfalt fördern.
 41. Vertiefungen für Fortgeschrittene: `waldbau/vertiefung-gleichgewicht-plenterwald.md`, `waldbau/vertiefung-buchenplenterwald-thueringen.md`, `waldbau/vertiefung-laubholz-dauerwald.md`, `waldbau/vertiefung-biodiversitaet-plenterwald.md`, `waldbau/vertiefung-wirtschaftlichkeit-dauerwald.md` und `waldbau/vertiefung-kritik-dauerwald.md` – sie zeigen Belege und Gegenargumente; die Kritik sollte man vor einer Grundsatzentscheidung gelesen haben.
-42. Artenporträts unter `oekologie/` (Schwarzspecht, Mittelspecht, Schwarzstorch, Auerhuhn, Waldfledermäuse, Wildkatze, Pilze an Totholz, xylobionte Käfer) und unter `arten/` (Feuersalamander, Urwaldrelikt-Käfer und Totholzpilze im Hainich, Rote Liste Thüringen – offen) – zeigen, auf welche Arten man bei der Bewirtschaftung Rücksicht nehmen kann.
+42. Artenporträts unter `oekologie/` (Schwarzspecht, Mittelspecht, Schwarzstorch, Auerhuhn, Waldfledermäuse, Wildkatze, Pilze an Totholz, xylobionte Käfer) und unter `arten/` (Feuersalamander, Urwaldrelikt-Käfer und Totholzpilze im Hainich, Rote Liste Thüringen 2021) – zeigen, auf welche Arten man bei der Bewirtschaftung Rücksicht nehmen kann.
 
 ## Stufe 6: Wild und Jagd
 

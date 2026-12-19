@@ -1841,5 +1841,85 @@
     "fundstelle": "Abschnitt Zufällige Nutzungen",
     "status": "belegt",
     "anmerkung": "Vergleichswerte der benachbarten Forstbezirke (Landesforstverwaltung BW 1953–2001); Hanewinkel (2004) nennt 3,0 Efm/ha/Jahr für vier Staatsforstbetriebe im Südschwarzwald 1925–2001"
+  },
+  {
+    "id": "waldbau-naturverjuengung-anteil-de",
+    "groesse": "Anteil Naturverjüngung an der Verjüngung",
+    "wert": 85,
+    "einheit": "%",
+    "bezugsjahr": 2018,
+    "geltung": "Deutschland",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "S. 76, S. 131",
+    "status": "belegt",
+    "anmerkung": "nach BMEL 2018; Rückgang erwartet"
+  },
+  {
+    "id": "waldbau-wiederbewaldungsfrist-laender-de",
+    "groesse": "Regelfrist zur Wiederbewaldung nach Landeswaldgesetzen",
+    "spanne": [
+      2,
+      3
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland (Länder)",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "S. 131–132",
+    "status": "belegt",
+    "anmerkung": "in wenigen Ländern 5–6 Jahre; Nachbesserung unvollständiger Verjüngung binnen 5 Jahren; Thüringen 6 Jahre"
+  },
+  {
+    "id": "waldbau-wiederbewaldungsfrist-empfehlung-wbw",
+    "groesse": "Vom WBW empfohlene Höchstfrist zur Wiederbewaldung",
+    "wert": 10,
+    "einheit": "Jahre",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland, Politikvorschlag",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "S. 132",
+    "status": "belegt",
+    "anmerkung": "Empfehlung, keine Rechtslage; nur wo Bodenschutz es zulässt"
+  },
+  {
+    "id": "waldbau-mindestbaumarten-verjuengung-wbw",
+    "groesse": "Empfohlene Mindestzahl standortgerechter Baumarten je Verjüngung",
+    "wert": 3,
+    "einheit": "Baumarten",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland, Empfehlung",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "S. 129",
+    "status": "belegt",
+    "anmerkung": "verschiedene funktionale Typen; Mischung als Förderbedingung vorgeschlagen"
+  },
+  {
+    "id": "waldbau-baumwanderung-geschwindigkeit",
+    "groesse": "Natürliche Wanderungsgeschwindigkeit der meisten Baumarten (Feurdean et al. 2013)",
+    "spanne": [
+      115,
+      550
+    ],
+    "einheit": "m/Jahr",
+    "bezugsjahr": 2013,
+    "geltung": "Europa",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "S. 108",
+    "status": "belegt",
+    "anmerkung": "Pionierarten schneller als Arten später Sukzession"
+  },
+  {
+    "id": "waldbau-mehrertrag-vermehrungsgut",
+    "groesse": "Berichteter Mehrertrag durch ausgewähltes, geprüftes Vermehrungsgut (BÖR 2016)",
+    "spanne": [
+      10,
+      60
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2016,
+    "geltung": "Deutschland",
+    "quelle": "wbw-2021-anpassung-klimawandel",
+    "fundstelle": "S. 97",
+    "status": "schaetzung"
   }
 ]

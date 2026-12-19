@@ -4,7 +4,7 @@ thema: klima-schaeden
 status: belegt
 stand: 2026-12-19
 geltung: Deutschland und Thüringen
-quellen: [destatis-2026-schadholz-zeitreihe, destatis-2026-pm-holzeinschlag-2025, destatis-2025-pm-holzeinschlag-2024, destatis-2021-pm-holzeinschlag-2020, tls-2026-schadholz-ursachen, tls-2020-pm-holzeinschlag-2019, tls-2024-pm-holzeinschlag-2023, tls-2025-pm-holzeinschlag-2024, thueringenforst-2025-waldschutzinfo-buchdrucker, thueringenforst-2026-waldschutzinfo-buchdrucker, thueringenforst-2020-geschaeftsbericht-2019, thonfeld-2022-kronendachverlust, arenhoevel-2017-fichte-thueringen, thuerwaldg-2026-amtlich, ffk-gotha-2024-bwi4-thueringen, thueringenforst-2026-forstliche-geodaten]
+quellen: [destatis-2026-schadholz-zeitreihe, destatis-2026-pm-holzeinschlag-2025, destatis-2025-pm-holzeinschlag-2024, destatis-2021-pm-holzeinschlag-2020, tls-2026-schadholz-ursachen, tls-2020-pm-holzeinschlag-2019, tls-2024-pm-holzeinschlag-2023, tls-2025-pm-holzeinschlag-2024, thueringenforst-2025-waldschutzinfo-buchdrucker, thueringenforst-2026-waldschutzinfo-buchdrucker, thueringenforst-2020-geschaeftsbericht-2019, thonfeld-2022-kronendachverlust, arenhoevel-2017-fichte-thueringen, thuerwaldg-2026-amtlich, ffk-gotha-2024-bwi4-thueringen, thueringenforst-2026-forstliche-geodaten, wbw-2021-anpassung-klimawandel]
 ---
 
 # Schadholz und Kahlflächen nach Dürre und Borkenkäfer 2018–2025
@@ -42,6 +42,8 @@ Einschlag und Schadholz stammen aus der Datentabelle [destatis-2026-schadholz-ze
 - Insektenschäden: 2010–2017 jährlich 0,9–6,0 Mio. m³, 2018 11,3, 2019 31,7, 2020 43,3 Mio. m³ [destatis-2021-pm-holzeinschlag-2020, Text]. 2023 27,2; 2024 16,8; 2025 7,9 Mio. m³ [destatis-2025-pm-holzeinschlag-2024, Text; destatis-2026-pm-holzeinschlag-2025, Text].
 - 2020 entfielen 88,9 % des Schadholzes auf die Baumartengruppe Fichte [destatis-2021-pm-holzeinschlag-2020, Text].
 - Trockenheit als Ursache: 2,5 Mio. m³ (2024), 1,8 Mio. m³ (2025) [destatis-2026-pm-holzeinschlag-2025, Text].
+- Schätzung der Länder für 2018–2020 (Stand Juni 2020, nach BMEL): rund 178 Mio. m³ Kalamitätsholz und rund 285.000 ha wiederzubewaldende Fläche. Im August 2020 standen nach Thünen-Angaben noch etwa 37 Mio. m³ Schadholz im Wald [wbw-2021-anpassung-klimawandel, S. 38]. An anderer Stelle nennt dasselbe Gutachten 176,8 Mio. Efm und 284.500 ha [wbw-2021-anpassung-klimawandel, S. 52]. Diese Schätzung liegt deutlich über der Summe der amtlichen Einschlagsstatistik 2018–2020 (rund 138 Mio. m³ o. R., aus der Tabelle oben errechnet). Grund ist, dass sie auch noch nicht aufgearbeitetes Holz und andere Maßeinheiten (Efm) einschließt.
+- **Wirtschaftlicher Schaden 2018–2020:** Möhring et al. (2021) schätzen den Schaden für die Forstbetriebe auf rund 12,75 Mrd. €, etwa das Zehnfache des jährlichen Reinertrags von 1,32 Mrd. €. Er setzt sich zusammen aus Mindererlösen und Mehrkosten der Kalamitätsnutzung (31 %), entgangenem Wertzuwachs (27 %), Hiebsunreife (18 %), Mehrkosten der Wiederbewaldung (11 %), unverkäuflichem Holz (9 %) und Verwaltung (5 %) (wiedergegeben in [wbw-2021-anpassung-klimawandel, Tab. 2, S. 53]; Originalstudie nicht gelesen).
 
 ### Thüringen (1.000 m³ o. R., alle Eigentumsarten)
 
@@ -69,7 +71,7 @@ Die Werte 2020–2025 stammen aus [tls-2026-schadholz-ursachen, Tabelle NT000542
 
 ## Streitpunkte
 
-- **Wie groß ist die Schadfläche?** Für Deutschland stehen drei Zahlen nebeneinander: 501.361 ha aus der Pixelzählung, 643.735 ± 120.726 ha aus der Stichprobe und eine amtlich genannte Wiederbewaldungsfläche von etwa 295.000 ha [thonfeld-2022-kronendachverlust, S. 8, 14, 15]. Die Unterschiede ergeben sich aus der Methode und aus dem, was gezählt wird (Kronendachverlust oder aufzuforstende Fläche). Laub- und Mischwaldverluste werden aus dem All eher unterschätzt [thonfeld-2022-kronendachverlust, Diskussion].
+- **Wie groß ist die Schadfläche?** Für Deutschland stehen drei Zahlen nebeneinander: 501.361 ha aus der Pixelzählung, 643.735 ± 120.726 ha aus der Stichprobe und eine amtlich genannte Wiederbewaldungsfläche von etwa 295.000 ha [thonfeld-2022-kronendachverlust, S. 8, 14, 15]. Der Wissenschaftliche Beirat für Waldpolitik nennt nach der Länderschätzung vom Juni 2020 rund 285.000 ha [wbw-2021-anpassung-klimawandel, S. 38]. Die Unterschiede ergeben sich aus der Methode und aus dem, was gezählt wird (Kronendachverlust oder aufzuforstende Fläche). Laub- und Mischwaldverluste werden aus dem All eher unterschätzt [thonfeld-2022-kronendachverlust, Diskussion].
 - **Thüringer Schadfläche: 127.000, 120.000 oder 150.139 ha?** (geprüft 19.12.2026, siehe `../widersprueche-aufgeloest.md`) 76.600 ha (07/2022), rund 120.000 ha (2024) und 127.000 ha (08/2025) stammen aus derselben kumulativen Satellitenauswertung zu verschiedenen Stichtagen [ffk-gotha-2024-bwi4-thueringen, S. 4–5; thueringenforst-2025-waldschutzinfo-buchdrucker, Abschnitt Kalamitätsflächen]. Die 150.139 ha sind eine eigene Summe über den offenen Schadflächen-Datensatz (01.07.2019–31.03.2025): Er erfasst alle abgestorbenen oder geräumten Flächen unabhängig von Baumart und Ursache bis hinunter zu einzelnen 10-m-Pixeln; die Polygone überlappen sich nicht (eigene Prüfung), 17.055 ha liegen in Polygonen bis 0,25 ha [thueringenforst-2026-forstliche-geodaten, WALDSCHAEDEN]. Die Summe misst also etwas anderes als die „Kalamitätsfläche“ und taugt nur für die räumliche Lage der Schäden.
 - **Befallsmeldung oder Einschlagsstatistik?** Für das Kalenderjahr 2024 meldete ThüringenForst etwa 3,5 Mio. Fm Buchdrucker-Befall [thueringenforst-2025-waldschutzinfo-buchdrucker, Abschnitt Befallsentwicklung]. Die Statistik weist 4,27 Mio. m³ Insekten-Schadholz aus [tls-2026-schadholz-ursachen, Tabelle NT000542]. Gemessen wird Verschiedenes: neuer Befall gegenüber geerntetem Holz, mit unterschiedlichen Zeiträumen und Maßeinheiten.
 
@@ -81,6 +83,7 @@ Schadjahre kommen gehäuft. Nach 2018 lag der Schadholzanteil in Thüringen jahr
 
 - Die Jahresreihen Deutschland und Thüringen stehen in `wissen/zahlen/klima-schaeden.json` (Kennungen `schadholz-*`, `holzeinschlag-*`).
 - Ein Kalamitätszyklus lässt sich daran eichen: Anstieg über drei Jahre (2018–2020), Plateau 2020–2023 (in Thüringen Höhepunkt 2023), Abklingen bis 2025.
+- Schadenskomponenten 2018–2020 (Anteile am Gesamtschaden von 12,75 Mrd. €, Kennungen `schaden-wbw-*`) eignen sich, um Kalamitätsfolgen im Betriebsmodell aufzuteilen [wbw-2021-anpassung-klimawandel, Tab. 2, S. 53].
 - Ein Normaljahr hat Schadholzanteile von 10–20 % [arenhoevel-2017-fichte-thueringen, S. 84]. Im Kalamitätsjahr können es über 80 % sein.
 - Kahlflächenanteil Thüringen 2025: 24 % der Holzbodenfläche (Kennung `kalamitaetsflaeche-2025-th`).
 

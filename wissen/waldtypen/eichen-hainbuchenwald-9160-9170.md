@@ -2,9 +2,9 @@
 titel: Eichen-Hainbuchenwälder (FFH-Lebensraumtypen 9160 und 9170)
 thema: waldtypen
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Thüringen (Arten und Regeln); Bewertungsschwellen Sachsen; Erhaltungszustand kontinentale Region Deutschlands
-quellen: [tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, thueringenforst-2015-baumartenempfehlung-tabellenwerk, mueller-kroehling-2014-eichenwaelder-ffh, thueringenforst-2024-waldschutzinfo-eichenprachtkaefer, ffk-gotha-2024-bwi4-thueringen, pefc-thueringen-2025-waldbericht, dwd-2024-klimamittel-1991-2020, lwf-2010-kartieranleitung-mittelspecht, lwf-lfu-2014-kartieranleitung-bechsteinfledermaus]
+quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, thueringenforst-2015-baumartenempfehlung-tabellenwerk, mueller-kroehling-2014-eichenwaelder-ffh, thueringenforst-2024-waldschutzinfo-eichenprachtkaefer, ffk-gotha-2024-bwi4-thueringen, pefc-thueringen-2025-waldbericht, dwd-2024-klimamittel-1991-2020, lwf-2010-kartieranleitung-mittelspecht, lwf-lfu-2014-kartieranleitung-bechsteinfledermaus, bushart-suck-2008-pnv-thueringen]
 ---
 
 # Eichen-Hainbuchenwälder (LRT 9160 und 9170)
@@ -25,7 +25,23 @@ Viele Eichen-Hainbuchenwälder Thüringens sind keine natürlichen Wälder, sond
 
 **Natürliche Waldgesellschaft.** Für die Klimaperiode 2041–2070 weist ThüringenForst den Waldlabkraut-Eichen-Hainbuchenwald auch auf mittleren Buntsandsteinstandorten Ostthüringens aus [thueringenforst-2015-baumartenempfehlung-tabellenwerk, S. 70]. Dass er damit im Klimawandel Fläche gewinnt, ist eine eigene Schlussfolgerung; das Tabellenwerk vergleicht nicht mit heute.
 
+**PNV nach der Thüringer PNV-Karte (Bushart & Suck 2008, heutiges Klima).** Hainbuchen-Mischwälder gelten dort nur dann als natürlich, wenn zeitweiser Wasserüberschuss oder Wassermangel die Buche so schwächt, dass sie keine eigenen Bestände mehr bildet; auf Standorten mittlerer Wasserversorgung sind sie auch in Thüringen menschgemachte Ersatzgesellschaften von Buchenwäldern und gehören nicht zur PNV [bushart-suck-2008-pnv-thueringen, S. 31–32]. Die Eichen-Hainbuchenwälder des Thüringer Beckens und seiner Randhöhen sind nach dem Werk ganz überwiegend aus Nieder- und Mittelwaldwirtschaft hervorgegangene Ersatzgesellschaften [ebd., S. 39]. Auf reicheren Böden bezweifelt das Werk sogar die natürliche Beteiligung der Eichen (keine gesicherte Verjüngung) und spricht deshalb von **Eschen-Hainbuchenwäldern** [ebd., S. 32]. Sie kommen nur collin und submontan vor [ebd., S. 32].
+
+| Einheit | Standort | Fläche Thüringen | Fundstelle |
+|---|---|---|---|
+| F 32, F 34 Sternmieren-Eschen-Hainbuchenwald mit fluss- bzw. bachbegleitenden Erlen- und Eschenwäldern (≈ 9160) | wechselfeuchte bis feuchte Auenböden der Täler, nur gelegentlich kurz überflutet, reich | 237,7 km² (1,5 %) / 939,0 km² (5,8 %) | [bushart-suck-2008-pnv-thueringen, S. 32–33] |
+| F 37 dto., örtlich Labkraut-Eschen-Hainbuchenwald | schwere Böden/Schwarzerden im Zentrum des Thüringer Beckens | 38,8 km² (0,2 %) | [bushart-suck-2008-pnv-thueringen, S. 34] |
+| F 50 Feldulmen-Eschen-Hainbuchenwald | Unstrutaue Sömmerda–Roßleben, Übergang zum Hartholz-Auenwald | 103,5 km² (0,6 %) | [bushart-suck-2008-pnv-thueringen, S. 34] |
+| G 20 Labkraut-Eschen-Hainbuchenwald (≈ 9170) | betont wechseltrockene schwere Tone (Pelosole bis Schwarzerden) im collinen Beckenzentrum, Nassphase im Frühjahr, starke Austrocknung im Spätsommer | 168,7 km² (1,0 %) | [bushart-suck-2008-pnv-thueringen, S. 35] |
+| G 23 dto. im Wechsel mit Waldgersten- oder Waldmeister-Buchenwald | Beckenränder, Grabfeld, stärker submontan | 96,2 km² (0,6 %) | [bushart-suck-2008-pnv-thueringen, S. 35] |
+
+Als Grundeinheit hat der Sternmieren-Eschen-Hainbuchenwald ein Standortpotenzial von etwa 6,8 % der Landesfläche (115–600 m), der Labkraut-Eschen- und der Labkraut-Eichen-Hainbuchenwald je unter 1 % (115–400 bzw. 200–400 m), der Sternmieren-Eichen-Hainbuchenwald (basenärmere Feuchtstandorte) unter 0,4 % [bushart-suck-2008-pnv-thueringen, S. 89–90, 94, 96]. Baumarten des Labkraut-Eschen-Hainbuchenwaldes: Esche und Hainbuche herrschend, beigemischt Winterlinde, Feldahorn, Elsbeere, vereinzelt Buche [ebd., S. 96]. Die großen Talauen des Beckens, heute Eschen-Hainbuchenwald-PNV, trugen ursprünglich wohl Hart- und Weichholzauen; durch Rodungen, Auenlehm und Flussausbau sind Auenwälder fast nirgends mehr PNV [ebd., S. 25–26]. Das Werk vermerkt ausdrücklich, dass die natürliche Struktur dieser Wälder mangels naturnaher Reste wenig geklärt ist [ebd., S. 31].
+
+Abweichung von der bisherigen Darstellung: Die Angabe des LRT-Steckbriefs, 9170 stehe primär in den wärmsten und trockensten Klimastufen des Hügellands (siehe oben), greift nach der PNV-Karte zu weit: Das Klima allein macht ihn nicht natürlich, ausgewiesen wird er nur, wo zusätzlich betont wechseltrockene Böden die Buche ausschalten; dasselbe gilt sinngemäß für Feuchtstandorte (9160); auf normalen Böden des Beckens ist die PNV ein Buchen- bzw. Winterlinden-Buchen-Mischwald (siehe `ueberblick-wuchsgebiete-thueringen.md`) [bushart-suck-2008-pnv-thueringen, S. 34, 57–58].
+
 **Pflanzensoziologische Einheiten** [tlwjf-2003-steckbriefe-wald-lrt-thueringen]: 9160 – Stellario-Carpinetum (RL Thüringen 3), Filipendulo-Carpinetum, Selino-Quercetum (RL 1); 9170 – Galio sylvatici-Carpinetum. Trockene Ausbildungen von 9170 sind gesetzlich geschützte Biotope.
+
+**Rote Liste Thüringen 2021** [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]: Stellario-Carpinetum (Sternmieren-Eichen-Hainbuchen-Wald) 3, besser als zuvor; Galio-Carpinetum (Waldlabkraut-Eichen-Hainbuchen-Wald) 3, seine Ausbildung wechseltrockener Standorte 1; Molinio caeruleae-Quercetum roboris (Pfeifengras-Hängebirken-Stieleichen-Wald) 1. Filipendulo-Carpinetum und Selino-Quercetum stehen nicht unter diesen Namen in der Liste. Biotoptypen: „Trockene bis frische Eichen-Hainbuchenwälder“ 3, „Eichen-Hainbuchenwälder staunasser bis feuchter Standorte“ 3; Nieder- und Mittelwälder als Komplex je 1, Hudewälder 0 (vor 1900). Zugehörige Tierarten: Bechsteinfledermaus 2 (verbessert von 1), Mittelspecht ungefährdet. Vollständige Übersicht: `../arten/rote-liste-thueringen-waldarten.md`.
 
 ## Kennzeichnende Arten
 

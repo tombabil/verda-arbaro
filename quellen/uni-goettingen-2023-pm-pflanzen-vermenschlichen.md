@@ -31,3 +31,5 @@ Presseinformation Nr. 136 vom 20.09.2023. Die Pressemitteilung nennt als Erschei
 ## Grenzen
 
 Pressemitteilung, nicht die Studie selbst; Einzelbelege und Seitenangaben der Studie konnten nicht geprüft werden. Gegenposition siehe simard-2025-antwort-mykorrhiza.
+
+**Nachtrag 19.12.2026:** Der Fachartikel liegt inzwischen in einer frei zugänglichen Autorenfassung vor und hat einen eigenen Steckbrief: robinson-2024-mother-trees. Die Aussage oben, der Artikel sei nicht frei zugänglich, gilt damit nur für die Zeitschriftenfassung. Abgleich mit dem Artikel: Die Kernaussagen der Pressemitteilung sind dort gedeckt; „physiologisch bedeutungslos“ ist eine Zuspitzung der Pressemitteilung, der Artikel spricht von unerheblichen Mengen und lässt offen, ob Pilznetze unter bestimmten Bedingungen doch eine Rolle spielen (robinson-2024-mother-trees, S. 5–6). Die Autorenfassung nennt 35 statt 32 Autoren. Für Einzelaussagen ist der Artikel-Steckbrief zu verwenden.

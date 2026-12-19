@@ -2,9 +2,9 @@
 titel: Baumarteneignung im Klimawandel – Verfahren, Thüringer Empfehlungen, Arten
 thema: klima-schaeden
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Thüringen (Verfahren, Empfehlungen); Bayern und Europa (Klimahüllen, Artbewertungen)
-quellen: [baumbach-2024-synopse-baumarteneignung, arenhoevel-2017-fichte-thueringen, lwf-2019-praxishilfe-baumartenwahl-1, lwf-2020-praxishilfe-baumartenwahl-2, liesebach-2021-thuenen-wp172, huth-2020-wiederbewaldung-kyrill, lwf-2022-merkblatt-52-russrinde, thueringenforst-2024-waldschutzinfo-eschentriebsterben, vor-2015-eingefuehrte-baumarten]
+quellen: [baumbach-2024-synopse-baumarteneignung, arenhoevel-2017-fichte-thueringen, lwf-2019-praxishilfe-baumartenwahl-1, lwf-2020-praxishilfe-baumartenwahl-2, liesebach-2021-thuenen-wp172, huth-2020-wiederbewaldung-kyrill, lwf-2022-merkblatt-52-russrinde, thueringenforst-2024-waldschutzinfo-eschentriebsterben, vor-2015-eingefuehrte-baumarten, wbw-2021-anpassung-klimawandel, bushart-suck-2008-pnv-thueringen]
 ---
 
 # Baumarteneignung im Klimawandel
@@ -23,7 +23,7 @@ Was heute gepflanzt wird, soll auch in 80 bis 100 Jahren noch wachsen. Thüringe
 
 ### Das Thüringer Verfahren
 
-- ThüringenForst (Forstliches Forschungs- und Kompetenzzentrum Gotha, FFK) nutzt den Klimabereich, die Bodenfeuchte- bzw. Substratfeuchtestufe, die Nährkraftstufe, die potenzielle natürliche Vegetation und gutachterliche Matrizen [baumbach-2024-synopse-baumarteneignung, Abb. 1D, Tab. 2A].
+- ThüringenForst (Forstliches Forschungs- und Kompetenzzentrum Gotha, FFK) nutzt den Klimabereich, die Bodenfeuchte- bzw. Substratfeuchtestufe, die Nährkraftstufe, die potenzielle natürliche Vegetation und gutachterliche Matrizen [baumbach-2024-synopse-baumarteneignung, Abb. 1D, Tab. 2A]. Die Thüringer PNV-Karte (Bushart & Suck 2008) bezieht sich auf das heutige Klima; sie nennt Klimaprognosen nur als mögliche Anwendung und betont die Zeitabhängigkeit der PNV [bushart-suck-2008-pnv-thueringen, S. 7–8] (siehe `../waldtypen/pnv-thueringen.md`).
 - Klimagrundlage ist der Zeitraum 2041–2070 mit dem Modell ECHAM5, regionalisiert mit WETTREG, Szenario SRES-A1B, ohne Modell-Ensemble [baumbach-2024-synopse-baumarteneignung, Tab. 2B, S. 16].
 - Ergebnis sind **Mischbestandstypen**: Baumartenkombinationen mit Mindest- und Höchstanteilen für Haupt-, Misch- und Nebenbaumarten. Die Synopse vermerkt ihre „Förderrelevanz“ [baumbach-2024-synopse-baumarteneignung, Tab. 3, S. 17].
 - Auf azonalen Standorten wird die Fichte gemieden. **Azonal** heißt: Wasser oder Fels prägen den Boden stärker als das Klima. Grundlage ist die Schadensanalyse nach Kyrill [baumbach-2024-synopse-baumarteneignung, S. 9; arenhoevel-2017-fichte-thueringen, S. 84].
@@ -48,6 +48,8 @@ Die Artbewertungen stammen aus Bayern [lwf-2019-praxishilfe-baumartenwahl-1; lwf
 | Roteiche | – | positiv; auch in trocken-warmen Gebieten risikoarm [lwf-2020-praxishilfe-baumartenwahl-2, S. 57] |
 | Elsbeere | – | sehr positiv; nur durch Basenbedarf begrenzt [lwf-2020-praxishilfe-baumartenwahl-2, S. 81] |
 
+Bundesweite Einordnung durch den Wissenschaftlichen Beirat für Waldpolitik: Bei den Nadelbäumen ist die Douglasie am trockenheitsresistentesten, gefolgt von Kiefer, Lärche und Tanne; die Fichte ist am wenigsten resistent. Bei den Laubbäumen sind Eichen und Ahorne am resistentesten. Bei der Buche ist die Lage umstritten und herkunftsabhängig [wbw-2021-anpassung-klimawandel, S. 22]. Speierling, Elsbeere, Spitz- und Feldahorn vertragen Trockenheit besser als Buche. Trockenheitstoleranz allein sei aber kein geeignetes Kriterium für die Baumartenwahl, nötig sei eine Bewertung nach mehreren Kriterien [wbw-2021-anpassung-klimawandel, S. 23]. Der Beirat empfiehlt, Verjüngungen wo möglich mit mindestens drei standortgerechten Baumarten verschiedener funktionaler Typen zu begründen, also z. B. nicht mit drei Nadelbaumarten, die alle durch Trockenheit, Hitze und Borkenkäfer gefährdet sind. Die Mischung solle Förderbedingung sein [wbw-2021-anpassung-klimawandel, S. 129]. Die Waldentwicklungstypen der Länder sollen auf Grundlage von Baumarteneignungsmodellen dynamisiert und bundesweit vergleichbar gemacht werden [wbw-2021-anpassung-klimawandel, S. 129].
+
 Ergänzend empfiehlt die Bund-Länder-Arbeitsgruppe Forstgenressourcen neun Arten mit Vorrang für Vergleichsanbauten. Darunter sind die heimischen Hainbuche, Elsbeere, Winterlinde, Spitzahorn und Flaumeiche sowie die nichtheimischen Nordmannstanne, Orientbuche, Baumhasel und Atlaszeder [liesebach-2021-thuenen-wp172, Tab. 2, S. 10].
 
 ### Risiken, die Klimahüllen nicht zeigen
@@ -64,7 +66,8 @@ Klimagrenzen und Thüringer Flächenanteile stehen in `wissen/zahlen/klima-schae
 
 - **Veraltete Klimagrundlage in Thüringen.** Das Thüringer Verfahren rechnet mit einem einzigen älteren Szenario (A1B, ECHAM5/WETTREG, ohne Ensemble). Andere Länder nutzen neuere RCP-Szenarien und Modellbündel [baumbach-2024-synopse-baumarteneignung, Tab. 2B, S. 16]. Die Thüringer Empfehlungen könnten das Risiko daher anders einschätzen als neuere Verfahren. Eine aktualisierte Thüringer Fassung wurde nicht gefunden.
 - **Unsicherheit der Klimahüllen.** Europäische Klimadaten sind gröber als die des Deutschen Wetterdienstes, Arten werden teils verwechselt, Fundorte sind ungenau. Die Schwellenwerte eignen sich zum Vergleich der Arten, nicht als scharfe Grenzen [lwf-2020-praxishilfe-baumartenwahl-2, S. 22–23]. Der Boden verschiebt die Grenzen: Ein Nordhang kann noch passen, wo der Südhang schon zu warm ist [lwf-2020-praxishilfe-baumartenwahl-2, S. 23].
-- **Fremde Baumarten:** Douglasie und Roteiche werden forstlich positiv bewertet [lwf-2019-praxishilfe-baumartenwahl-1, S. 50–51; lwf-2020-praxishilfe-baumartenwahl-2, S. 57]. Vom Bundesamt für Naturschutz werden sie als invasiv geführt (Darstellung in [vor-2015-eingefuehrte-baumarten, S. 8–9]). Details im Eintrag `nichtheimische-baumarten`.
+- **Fremde Baumarten:** Douglasie und Roteiche werden forstlich positiv bewertet [lwf-2019-praxishilfe-baumartenwahl-1, S. 50–51; lwf-2020-praxishilfe-baumartenwahl-2, S. 57]. Vom Bundesamt für Naturschutz werden sie als invasiv geführt (Darstellung in [vor-2015-eingefuehrte-baumarten, S. 8–9]). Der Wissenschaftliche Beirat für Waldpolitik ordnet die Douglasie nach Vor et al. (2015) als Art mit geringem, durch Bewirtschaftung steuerbarem Invasionsrisiko ein [wbw-2021-anpassung-klimawandel, S. 82, S. 110]. Details im Eintrag `nichtheimische-baumarten`.
+- **Wie verlässlich sind Modellprojektionen?** Laut dem Wissenschaftlichen Beirat für Waldpolitik sind Simulationen der künftigen Baumartenverbreitung unsicher, geben aber Orientierung [wbw-2021-anpassung-klimawandel, S. 23–24]. Klimamodelle bilden Extremereignisse nur unzureichend ab [wbw-2021-anpassung-klimawandel, S. 125]. Naturschutzseitig gebe es Misstrauen gegenüber solchen Modellen, und Teile des Naturschutzes halten Eigendynamik für wichtiger als gezielte Baumartenwahl. Der Beirat hält dem entgegen, dabei trete die genetische Eignung der Baumarten in den Hintergrund (Darstellung in [wbw-2021-anpassung-klimawandel, S. 111]; das zitierte BfN-Papier 2020 ist hier nicht gelesen).
 
 ## Bedeutung für Waldbesitzer
 

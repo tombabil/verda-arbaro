@@ -1748,5 +1748,65 @@
   "fundstelle": "Nachtrag 2026-12-19, Titelseite",
   "status": "umstritten",
   "anmerkung": "Tabelle desselben Steckbriefs: 2021–2050 +1,9 °C, 2071–2100 +4,5 °C; lineare Interpolation auf 2050 ergibt 2,65. Prüfung 2026-12-19: Die Lesart passt nur innerhalb der Rundung; Kreise mit identischen Tabellenwerten (1,9/4,5 °C) tragen teils +2,6 (16064 Unstrut-Hainich), teils +2,7 °C (16070 Ilm-Kreis) auf der Titelseite."
+ },
+ {
+  "id": "klima-rcp85-erwaermung-2100-de-wbw",
+  "groesse": "Erwärmung bis 2100 unter RCP8.5 (Deutschland, Küste etwa +2,0 °C)",
+  "wert": 3.8,
+  "einheit": "°C",
+  "bezugsjahr": 2100,
+  "geltung": "Deutschland",
+  "quelle": "wbw-2021-anpassung-klimawandel",
+  "fundstelle": "S. 11",
+  "status": "schaetzung",
+  "anmerkung": "Projektion, Bezugszeitraum laut Gutachten"
+ },
+ {
+  "id": "klima-erwaermung-seit-1881-de-wbw",
+  "groesse": "Erwärmung seit Beginn der Aufzeichnungen (spätes 19. Jh.)",
+  "wert": 1.6,
+  "einheit": "°C",
+  "bezugsjahr": 2019,
+  "geltung": "Deutschland",
+  "quelle": "wbw-2021-anpassung-klimawandel",
+  "fundstelle": "S. 9",
+  "status": "belegt"
+ },
+ {
+  "id": "klima-vegetationsperiode-verlaengerung-1961-2017-de-wbw",
+  "groesse": "Verlängerung der Vegetationsperiode 1961–2017",
+  "spanne": [
+   12,
+   15
+  ],
+  "einheit": "Tage",
+  "bezugsjahr": "1961-2017",
+  "geltung": "Deutschland",
+  "quelle": "wbw-2021-anpassung-klimawandel",
+  "fundstelle": "S. 10",
+  "status": "belegt"
+ },
+ {
+  "id": "spaetfrost-zuwachsverlust-max-wbw",
+  "groesse": "Möglicher Verlust an Durchmesserzuwachs nach Spätfrost (Obergrenze)",
+  "wert": 90,
+  "einheit": "%",
+  "bezugsjahr": 2021,
+  "geltung": "Mitteleuropa, Laubbäume",
+  "quelle": "wbw-2021-anpassung-klimawandel",
+  "fundstelle": "S. 15",
+  "status": "belegt",
+  "anmerkung": "über 90 % möglich; gefährdet v. a. Esche, Traubeneiche, Buche, Tanne"
+ },
+ {
+  "id": "stickstoff-schwelle-buche-wbw",
+  "groesse": "N-Eintrag, ab dem die Wirkung auf Buche von düngend zu schädigend umschlägt",
+  "wert": 30,
+  "einheit": "kg N/ha/a",
+  "bezugsjahr": 2021,
+  "geltung": "Buche, Mitteleuropa",
+  "quelle": "wbw-2021-anpassung-klimawandel",
+  "fundstelle": "S. 31",
+  "status": "schaetzung"
  }
 ]
