@@ -573,7 +573,7 @@ Anzahl bewerteter und gefährdeter Taxa je waldrelevanter Gruppe, Kategorien der
 ## Bedeutung für Waldbesitzer
 
 Eine hohe Rote-Liste-Kategorie allein schränkt die Bewirtschaftung nicht ein; rechtlich maßgeblich sind der Schutz nach Bundesnaturschutzgesetz und die FFH- und Vogelschutz-Anhänge. Die Liste zeigt aber, wo Rücksicht am meisten bewirkt:
-- Waldfledermäuse: Mops-, Bechstein-, Nymphenfledermaus und beide Abendsegler verlieren Quartiere vor allem durch die Fällung von Höhlenbäumen und durch Sommereinschläge, bei der Mopsfledermaus ausdrücklich auch von Kalamitätsholz und stehendem Totholz [ift-2021-bericht-rote-liste-fledermaeuse, S. 33, 35–36, 38–39, 49]; siehe `../oekologie/waldfledermaeuse.md`.
+- Waldfledermäuse: Mops-, Bechstein-, Nymphenfledermaus und beide Abendsegler verlieren Quartiere vor allem durch die Fällung von Höhlenbäumen und durch Sommereinschläge, bei der Mopsfledermaus ausdrücklich auch von Kalamitätsholz und stehendem Totholz [ift-2021-bericht-rote-liste-fledermaeuse, S. 33, 35–36, 38–39, 49]; siehe `../arten/waldfledermaeuse.md`.
 - Lichte, alte Eichenwälder und Eichen-Trockenwälder sind als Biotoptyp stark gefährdet und Lebensraum mehrerer stark gefährdeter oder vom Aussterben bedrohter Arten (Nymphenfledermaus, Weißfingerkraut-Traubeneichen-Wald) [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse; S. 55].
 - Moor- und Bruchwälder sowie Nieder- und Mittelwälder stehen als Biotoptypen in den Kategorien 1 und 2 [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse].
 

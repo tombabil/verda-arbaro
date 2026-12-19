@@ -24,7 +24,7 @@ Ein **Forst** ist ein vom Menschen begründeter Wirtschaftswald, dessen Baumarte
 **Arten.** Eine eigene Fachquelle mit Artenlisten der Bodenvegetation, Moose, Pilze und Tiere von Thüringer Fichtenforsten wurde nicht gefunden. Belegt sind nur:
 - Baumschicht: Fichte, beigemischt Lärche, Douglasie, Buche (Baumartenstatistik, [ffk-gotha-2024-bwi4-thueringen, S. 4]).
 - Für die natürlichen Fichtenwälder der Kammlagen nennt der Steckbrief 9410 Heidelbeere, Wolliges Reitgras, Draht-Schmiele usw. (siehe `bergmischwald-und-fichtenwald-9410.md`). Ob diese Arten in den Wirtschaftsforsten der tieferen Lagen in gleicher Weise vorkommen, ist nicht belegt.
-- Fauna: Auerhuhn und Haselhuhn sind in Thüringen vom Aussterben bedroht und brauchen nach ThüringenForst alte, lichte Wälder; ThüringenForst hat in Ostthüringer Forstämtern auf 170 ha Fichte gezielt entnommen („Entfichtung“), um lichte Strukturen zu schaffen [thueringenforst-2017-raufusshuhnbericht-mi, Seite 1]. Siehe `../oekologie/auerhuhn.md`.
+- Fauna: Auerhuhn und Haselhuhn sind in Thüringen vom Aussterben bedroht und brauchen nach ThüringenForst alte, lichte Wälder; ThüringenForst hat in Ostthüringer Forstämtern auf 170 ha Fichte gezielt entnommen („Entfichtung“), um lichte Strukturen zu schaffen [thueringenforst-2017-raufusshuhnbericht-mi, Seite 1]. Siehe `../arten/auerhuhn.md`.
 
 ## Zahlen
 

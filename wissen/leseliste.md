@@ -97,4 +97,4 @@ Diese Leseliste ist ein Weg durch die vorhandenen Einträge für Menschen, die n
 61. `rewilding/nationalpark-hainich.md`, `rewilding/hohe-schrecke.md` und `rewilding/wildnisfonds.md` – zeigen Thüringer Beispiele und den Bundesfonds, der Flächen für Wildnis kauft.
 62. Weitere Referenzprojekte unter `rewilding/` (DBU-Naturerbe, Königsbrücker Heide, Wisent im Rothaargebirge, Oostvaardersplassen, Knepp, Oderdelta, Rewilding-Europe-Gebiete) mit `rewilding/grossherbivoren-hypothese.md` und `rewilding/grossweidetiere-recht.md` – zeigen Chancen und Rechtsfragen großer Weidetiere; mehrere davon stützen sich nur auf Trägerangaben.
 63. `geodaten/` (Kataster, Orthophotos, Höhenmodelle, Standorts-, Boden- und Klimadaten, Schutzgebiete, Szenarien für reale Gegenden) – zeigen, mit welchen freien Daten man eine Kaufkandidatin am Bildschirm vorab prüfen kann.
-64. `oekologie/medien-uebersicht.md` (offen) – nennt Videos, Kanäle und Podcasts zum Weiterlernen; die Inhalte gelten als Praxismeinung, nicht als Beleg.
+64. `medien/medien-uebersicht.md` (offen) – nennt Videos, Kanäle und Podcasts zum Weiterlernen; die Inhalte gelten als Praxismeinung, nicht als Beleg.

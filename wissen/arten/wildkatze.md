@@ -1,6 +1,6 @@
 ---
 titel: Wildkatze (Hainich und Thüringen)
-thema: oekologie
+thema: arten
 status: umstritten
 stand: 2026-12-19
 geltung: Thüringen (Hainich); Raumnutzung Mittelhessen

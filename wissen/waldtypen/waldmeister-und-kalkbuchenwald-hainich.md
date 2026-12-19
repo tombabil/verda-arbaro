@@ -57,12 +57,12 @@ Die Grundeinheit Waldmeister-Buchenwald hat ein Standortpotenzial von etwa 26,5 
 
 **Fauna Hainich** [nlp-hainich-2026-website, Seiten „Tiere“, „Fledermäuse“, „Spechte“, „Holzkäfer“; nlp-hainich-2026-wildkatze]:
 - nach Schätzung von Fachleuten rund 10.000 Tier-, Pflanzen- und Pilzarten; etwa 80 % der Arten sind Insekten; rund 100 Schneckenarten;
-- Wildkatze: Die deutsche Seite nennt ohne Jahresangabe („aktuell“) etwa 40 Tiere im Nationalpark und rund 600 in Thüringen, die englische Seite etwa 60 Tiere (Stand 2017) und rund 300 in Thüringen [nlp-hainich-2026-website, Seiten „Wildkatzen“ und „Wildcat“; beide am 19.12.2026 erneut gelesen] – die Angaben widersprechen sich; keine der beiden Seiten nennt eine Erhebungsmethode (siehe `../oekologie/wildkatze.md` und `../widersprueche-aufgeloest.md`);
+- Wildkatze: Die deutsche Seite nennt ohne Jahresangabe („aktuell“) etwa 40 Tiere im Nationalpark und rund 600 in Thüringen, die englische Seite etwa 60 Tiere (Stand 2017) und rund 300 in Thüringen [nlp-hainich-2026-website, Seiten „Wildkatzen“ und „Wildcat“; beide am 19.12.2026 erneut gelesen] – die Angaben widersprechen sich; keine der beiden Seiten nennt eine Erhebungsmethode (siehe `../arten/wildkatze.md` und `../widersprueche-aufgeloest.md`);
 - 15 Fledermausarten seit 1999, u. a. Bechsteinfledermaus, Großes Mausohr, Mopsfledermaus, Großer und Kleiner Abendsegler, Braunes Langohr, Fransenfledermaus;
 - sieben Spechtarten, Mittelspecht mit 60–70 Brutpaaren;
 - Holzkäfer: vier Urwaldreliktarten, nämlich Reitters Strunk-Saftkäfer, Rötlicher Baummulm-Pochkäfer, Kurzhornschröter und Gelbbeiniger Schwamm-Pflanzenkäfer; in Bildunterschriften außerdem Kurzschröter und Sägebock (die Seite nennt keine wissenschaftlichen Namen).
 
-Wissenschaftliche Namen der übrigen Tiere stehen nicht in diesen Quellen; siehe `../oekologie/wildkatze.md`, `../oekologie/mittelspecht.md`, `../oekologie/waldfledermaeuse.md`, `../oekologie/xylobionte-kaefer-urwaldrelikte.md`.
+Wissenschaftliche Namen der übrigen Tiere stehen nicht in diesen Quellen; siehe `../arten/wildkatze.md`, `../arten/mittelspecht.md`, `../arten/waldfledermaeuse.md`, `../oekologie/xylobionte-kaefer-urwaldrelikte.md`.
 
 ## Zahlen
 

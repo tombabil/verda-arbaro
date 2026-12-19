@@ -75,7 +75,7 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - Eckelt et al. (2017/2018): aktualisierte Liste der Urwaldreliktarten. Grund: `oekologie/xylobionte-kaefer-urwaldrelikte.md` und `arten/hainich-urwaldrelikt-kaefer-totholzpilze.md` beruhen auf der Liste 2005; Kategorien der vier Hainich-Reliktarten.
 - Weigel, A.; Apfel, W. (2011): Holzkäfer des Nationalparks Hainich (Erforschen Band 2). Grund: vollständige Artenliste und Rote-Liste-Status.
 - Bässler, C.; Müller, J. (2010): *Antrodiella citrinella*. Grund: EFI-Buch nennt 140, über 120 und über 100 m³/ha.
-- ~~Robinson, Ammer, Polle et al. (2024): Trends in Plant Science 29(1): 20–31. Grund: Primärquelle der Kritik an Wohlleben und Simard; bisher nur über Pressemitteilung belegt.~~ – Steckbrief `robinson-2024-mother-trees` (Seitenangaben nach der Autorenfassung); Einzelbelege in `oekologie/medien-uebersicht.md`, Abschnitt Streitpunkte. Offen: Abgleich der Seitenzahlen und der Autorenzahl (35 in der Autorenfassung, 32 laut Pressemitteilung) mit der Zeitschriftenfassung.
+- ~~Robinson, Ammer, Polle et al. (2024): Trends in Plant Science 29(1): 20–31. Grund: Primärquelle der Kritik an Wohlleben und Simard; bisher nur über Pressemitteilung belegt.~~ – Steckbrief `robinson-2024-mother-trees` (Seitenangaben nach der Autorenfassung); Einzelbelege in `medien/medien-uebersicht.md`, Abschnitt Streitpunkte. Offen: Abgleich der Seitenzahlen und der Autorenzahl (35 in der Autorenfassung, 32 laut Pressemitteilung) mit der Zeitschriftenfassung.
 - ~~Bushart, M.; Suck, R. (2008): Potentielle natürliche Vegetation Thüringens. Grund: PNV-Flächenanteile.~~ – Steckbrief `bushart-suck-2008-pnv-thueringen`; Überblickseintrag `waldtypen/pnv-thueringen.md`, PNV-Abschnitte in allen Thüringer Waldtyp-Einträgen, Kennzahlen `pnv-*` in `zahlen/waldtypen-thueringen.json`.
 - Weber (1924): Der Dauerwaldgedanke Möllers – eine Erwiderung (DOI 10.1007/BF02391471); dazu Möllers Aufsatz 1920 (Z. f. Forst- und Jagdwesen) und die 2. Auflage „Dauerwaldwirtschaft“. Grund: zeitgenössische Kritik (Busse, Schade, Trebeljahr, Hiß) bisher nur aus Möllers eigener Darstellung.
 - Wäldchen et al. (2013). Grund: Primärquelle für 5.000 ha Buchenplenterwald im Hainich-Dün (Gegenwert 10.000 ha, siehe 2.2).
@@ -96,8 +96,8 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 ### 1.4 Formales und Werkzeug
 
 - **Lizenz cc-by-nc-nd:** `quellen/dwd-2024-klimareport-mitteldeutschland.md` steht unter CC BY-NC-ND 4.0, eingetragen ist `cc-by-nc`, weil `werkzeuge/pruefe_wissen.py` (Menge `LIZENZEN`) den Wert nicht kennt. Gleiches Problem bei Robinson et al. 2024: Das Deckblatt der Autorenfassung nennt nur „© Some rights reserved“, CC BY-NC-ND stammt aus der Vorrecherche und ist am Dokument nicht bestätigt; eingetragen ist vorläufig der strengste vorhandene Wert `urheberrechtlich-geschuetzt` (Vermerk im Steckbrief). Ebenso bei Kamp 2022 (`kamp-2022-niederwald-deutschland`, CC BY-NC-ND 4.0 laut Fußzeile S. 1, eingetragen `urheberrechtlich-geschuetzt` mit Vermerk). Wert ins Werkzeug aufnehmen und Steckbriefe anpassen; nach README darf daraus nichts wörtlich übernommen werden.
-- **Medienübersicht:** `wissen/oekologie/medien-uebersicht.md` hat `thema: medien`, liegt aber in `oekologie/`. Entscheidung des Koordinators: eigener Ordner `wissen/medien/` (dann Verweise in Leseliste, Glossar und anderen Einträgen anpassen) oder so belassen. `wissen/zahlen/youtube-kanaele.json` gibt es nicht; klären, ob jeder Block eine Kennzahlen-Datei braucht.
-- **Ordner `arten/`:** enthält jetzt Feuersalamander, Hainich-Käfer/-Pilze, Rote Liste. Entscheiden, ob die Artenporträts aus `oekologie/` (Auerhuhn, Spechte, Schwarzstorch, Fledermäuse, Wildkatze) dorthin verlagert werden; Verweise anpassen.
+- ~~**Medienübersicht:** eigener Ordner oder in `oekologie/` belassen~~ – entschieden: liegt jetzt in `wissen/medien/medien-uebersicht.md`, Verweise angepasst. Offen bleibt, ob jeder Block eine Kennzahlen-Datei braucht (`wissen/zahlen/youtube-kanaele.json` gibt es nicht).
+- ~~**Ordner `arten/`:** Artenporträts aus `oekologie/` verlagern~~ – entschieden: Auerhuhn, Mittelspecht, Schwarzspecht, Schwarzstorch, Waldfledermäuse und Wildkatze liegen jetzt in `arten/`; Artengruppen und Strukturthemen (Totholzkäfer, Pilze, Habitatbäume) bleiben in `oekologie/`. Verweise angepasst.
 - **Seitenzählung ThüringenForst-PDFs:** Der Block schadfaktoren nutzt teils „S.“ (gedruckt), teils „PDF-S.“ (gedruckt + 1, Ausnahme Lymantria 2025). Einheitlich auf eine Zählweise umstellen.
 - **FA-Wind-Analyse** (`fa-wind-solar-2025-wind-im-forst`): nur beim Landkreis Pfaffenhofen gehostet; Originaladresse bei fa-wind-solar.de suchen, Lizenz prüfen.
 - **Kupferschmid & Bollmann:** Eintrag `wild-jagd/wolf-und-luchs-thueringen.md` und Kennzahl `jagd-wolf-anteil-huftiermortalitaet-lausitz` auf den neuen Steckbrief `kupferschmid-bollmann-2016-szf-wolf` umstellen (dort werden die Lausitzer 10 % auf Gärtner & Noack 2009 zurückgeführt, S. 7–8).
@@ -438,7 +438,7 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 | `alltag/versicherungen.md` | offen | Prämien in €/ha aus unabhängiger Quelle (siehe 4.10) |
 | ~~`arten/rote-liste-thueringen-waldarten.md`~~ | ~~offen~~ belegt | erledigt mit den Roten Listen Thüringen 2021; Restpunkte siehe 4.4 |
 | `kauf/angebotswege.md` | offen | Marktanteile der Angebotswege |
-| `oekologie/medien-uebersicht.md` | offen | Bleibt Wegweiser; Videoaussagen gelten als Praxismeinung |
+| `medien/medien-uebersicht.md` | offen | Bleibt Wegweiser; Videoaussagen gelten als Praxismeinung |
 | `oekonomie/bestattungswald.md` | offen | Entgelte, Erlöse, Laufzeiten; ThürBestG-Änderung 2024 |
 | `oekonomie/brennholz-selbstwerbung.md` | offen | Selbstwerber- und Flächenlospreise |
 | `oekonomie/holzvermarktung-zertifizierung-windenergie.md` | offen | Vermarktungswege im Kleinprivatwald, Zertifizierungskosten |
@@ -469,10 +469,10 @@ Kennzahlen mit Status „offen“ (Stand 19.12.2026): 17 in `alltag.json` (Verme
 - `alltag/leitungsrechte-schutzstreifen.md`: Korridorbreiten nur vom Netzbetreiberverband VDE FNN (mittel).
 - `arten/feuersalamander.md`: Lebensweise teils aus einem Fachartikel ohne Begutachtung (Franz 2023, mittel); Larvenwerte „schaetzung“.
 - `rewilding/dbu-naturerbe.md`, `rewilding/hohe-schrecke.md`, `rewilding/oder-delta.md`, `rewilding/knepp-estate.md`, `rewilding/rewilding-europe-gebiete.md`: Angaben der Träger bzw. Selbstdarstellungen.
-- `oekologie/wildkatze.md`: Bestandszahl nur von der Nationalpark-Website ohne Methode (siehe 2.2).
+- `arten/wildkatze.md`: Bestandszahl nur von der Nationalpark-Website ohne Methode (siehe 2.2).
 - `verfahren/rueckepferd.md`, `verfahren/kombinierte-verfahren-zufaellen-koenigsbronn.md`: FVA-Bewertungsmatrix, Runkel 2022 (Fachpresse), Brieger 2021.
 - `verfahren/zaun-und-einzelschutz.md`, `wild-jagd/wildeinfluss-verjuengung.md`: Schutzkosten nur aus Göckel 2012 (mittel, Preisstand 2012).
 - `ereignisse/ereignis-friederike-2018.md`: teils ThüringenForst-Geschäftsberichte; mit DWD-Ereignisbericht und amtlicher Statistik abgleichen.
 - `geodaten/hoehenmodelle-dgm-dom-thueringen.md`, `geodaten/orthophotos-dop-thueringen.md`: DGM1-Rasterweite und Lizenzwechseldatum aus SAGA-Dokumentation und OSM-Forum (niedrig).
 - `oekonomie/holzsortierung-rvr.md`: RVR als Verbandsvereinbarung ist selbst der Standard; kein Handlungsbedarf außer Thüringer Preisen.
-- `oekologie/medien-uebersicht.md`: überwiegend Videos (niedrig) und Kanalseiten; bleibt Wegweiser.
+- `medien/medien-uebersicht.md`: überwiegend Videos (niedrig) und Kanalseiten; bleibt Wegweiser.

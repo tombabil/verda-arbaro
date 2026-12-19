@@ -1,6 +1,6 @@
 ---
 titel: Schwarzspecht und die Nachnutzer seiner Höhlen
-thema: oekologie
+thema: arten
 status: belegt
 stand: 2026-12-19
 geltung: Mitteleuropa; Bewertungsschwellen Bayern und Hessen; Rote-Liste-Status Thüringen 2021

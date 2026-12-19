@@ -53,7 +53,7 @@ Als Grundeinheiten (Standortpotenzial) nennt das Werk: Typischer Hainsimsen-Buch
 | Moosschicht | *Polytrichum formosum*, *Dicranella heteromalla*, *Dicranum scoparium*, *Hypnum cupressiforme*, *Pseudotaxiphyllum elegans* | [lfulg-2009-kbs-wald-lrt-sachsen, S. 5] (Sachsen) |
 | Pilze | keine Fachquelle mit Artenliste gefunden | – |
 
-**Fauna.** Eine LRT-spezifische Tierartenliste liegt nicht vor. Belegt ist: Der Schwarzspecht (*Dryocopus martius*) legt seine Höhlen fast überall in Buchen an, bevorzugt in langschäftigen, glattrindigen Stämmen über 35–40 cm Durchmesser in Beständen ab 80–100 Jahren [lwf-2009-kartieranleitung-schwarzspecht, S. 2–3]; seine Höhlen nutzt die Hohltaube [lauterbach-2010-waldnaturschutz-vogelschutzgebiete, S. 15, Tab. 4]. Siehe `../oekologie/schwarzspecht-hoehlennutzer.md`, `../oekologie/waldfledermaeuse.md`.
+**Fauna.** Eine LRT-spezifische Tierartenliste liegt nicht vor. Belegt ist: Der Schwarzspecht (*Dryocopus martius*) legt seine Höhlen fast überall in Buchen an, bevorzugt in langschäftigen, glattrindigen Stämmen über 35–40 cm Durchmesser in Beständen ab 80–100 Jahren [lwf-2009-kartieranleitung-schwarzspecht, S. 2–3]; seine Höhlen nutzt die Hohltaube [lauterbach-2010-waldnaturschutz-vogelschutzgebiete, S. 15, Tab. 4]. Siehe `../arten/schwarzspecht-hoehlennutzer.md`, `../arten/waldfledermaeuse.md`.
 
 ## Zahlen
 
