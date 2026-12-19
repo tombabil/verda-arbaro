@@ -2,9 +2,9 @@
 titel: Verjüngungsverfahren (Naturverjüngung, Saat, Pflanzung, Voranbau)
 thema: waldbau
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland (Hessen, Bayern, Baden-Württemberg, Thüringen)
-quellen: [hessenforst-2021-waldbaufibel, ruppert-2014-zielgerichtet-naturverjuengen, lwf-2020-rechengrundlagen-baumarten, roessler-2019-eichennaturverjuengung, arenhoevel-2017-fichte-thueringen, thuerwaldg-2020, thuerwaldg-2026, anw-2024-grundsaetze, kehl-revermann-2024-tab-waldumbau, pignatti-2012-baerenthoren]
+quellen: [hessenforst-2021-waldbaufibel, ruppert-2014-zielgerichtet-naturverjuengen, lwf-2020-rechengrundlagen-baumarten, roessler-2019-eichennaturverjuengung, arenhoevel-2017-fichte-thueringen, thuerwaldg-2026-amtlich, anw-2024-grundsaetze, kehl-revermann-2024-tab-waldumbau, pignatti-2012-baerenthoren]
 ---
 
 # Verjüngungsverfahren
@@ -23,7 +23,7 @@ Eine neue Baumgeneration kann auf vier Wegen entstehen: durch **Naturverjüngung
 - Fichte: in Reinbeständen erst Mischbaumarten voranbauen, dann vorsichtig nachlichten [ruppert-2014-zielgerichtet-naturverjuengen, S. 6]. Dichte Fichten-Naturverjüngung ohne Schirm reduziert ThüringenForst schematisch auf höchstens 1.800 Fichten je ha, bis die Pflanzen 2 m (ausnahmsweise 3 m) hoch sind [arenhoevel-2017-fichte-thueringen, S. 86].
 - Douglasie: keine Naturverjüngung aus Beständen unbekannter oder ungeeigneter Herkunft [ruppert-2014-zielgerichtet-naturverjuengen, S. 7].
 - Kiefer: Verjüngt sich in Bärenthoren ohne Störung (Bodenverwundung, Sturm, Feuer) kaum [pignatti-2012-baerenthoren, Abschnitt Friedrich von Kalitsch].
-- Rechtlich genügt in Thüringen eine Naturverjüngung mit standort- und klimafolgengerechter Baumartenzusammensetzung, um die Wiederaufforstungspflicht binnen sechs Jahren zu erfüllen; Verjüngungen sind binnen sechs Jahren flächendeckend auf die für Kulturen geforderte Pflanzenzahl je Baumart zu ergänzen [thuerwaldg-2020, § 23 Abs. 1–2]. Nach den Änderungsgesetzen bis Ende 2025 gilt § 23 unverändert [thuerwaldg-2026]. Keine Rechtsberatung.
+- Rechtlich genügt in Thüringen eine Naturverjüngung mit standort- und klimafolgengerechter Baumartenzusammensetzung, um die Wiederaufforstungspflicht binnen sechs Jahren zu erfüllen; Verjüngungen sind binnen sechs Jahren flächendeckend auf die für Kulturen geforderte Pflanzenzahl je Baumart zu ergänzen [thuerwaldg-2026-amtlich, § 23 Abs. 1–2]. § 23 gilt laut amtlicher Gesamtausgabe in der Fassung ab 01.12.2019 unverändert [thuerwaldg-2026-amtlich, § 23]. Keine Rechtsberatung.
 
 ### Saat
 
@@ -60,7 +60,7 @@ Eine neue Baumgeneration kann auf vier Wegen entstehen: durch **Naturverjüngung
 | Stammzahlreduktion Fichten-Naturverjüngung | auf höchstens 1.800 Fichten/ha bis 2 m Höhe | Thüringen (Landeswald) | [arenhoevel-2017-fichte-thueringen, S. 86] |
 | Voranbau-Pflanzenzahl | 5.000 Buchen bzw. 1.500 Douglasien je ha Teilfläche | Hessen | [hessenforst-2021-waldbaufibel, S. 40–41] |
 | Mischbaumanteil beim Umbau | etwa 30 % in 2–4 Gruppen/ha | Hessen | [hessenforst-2021-waldbaufibel, S. 41] |
-| Frist zur Wiederbewaldung | 6 Jahre | Thüringen | [thuerwaldg-2020, § 23 Abs. 1] |
+| Frist zur Wiederbewaldung | 6 Jahre | Thüringen | [thuerwaldg-2026-amtlich, § 23 Abs. 1] |
 
 ## Vor- und Nachteile
 

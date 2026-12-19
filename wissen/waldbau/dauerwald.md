@@ -2,9 +2,9 @@
 titel: Dauerwald (Möller, Bärenthoren, heutige Definitionen, ANW-Grundsätze)
 thema: waldbau
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland und Schweiz; Leitbild von ThüringenForst für Thüringen
-quellen: [engel-2026-dauerwald-mythos, pignatti-2012-baerenthoren, anw-2024-grundsaetze, hessenforst-2021-waldbaufibel, arenhoevel-2017-fichte-thueringen, fva-2023-ueberfuehrung-buche-bu241, allgaier-2017-naturnaher-waldbau-klimawandel, knoke-2010-dauerwald-oekonomie, kehl-revermann-2024-tab-waldumbau, lenk-kenk-2007-sorten-risiken-plenterwald, hunziker-2015-dauerwald-ueben, zingg-2012-ueberall-plentern]
+quellen: [engel-2026-dauerwald-mythos, pignatti-2012-baerenthoren, anw-2024-grundsaetze, hessenforst-2021-waldbaufibel, arenhoevel-2017-fichte-thueringen, fva-2023-ueberfuehrung-buche-bu241, allgaier-2017-naturnaher-waldbau-klimawandel, knoke-2010-dauerwald-oekonomie, kehl-revermann-2024-tab-waldumbau, lenk-kenk-2007-sorten-risiken-plenterwald, hunziker-2015-dauerwald-ueben, zingg-2012-ueberall-plentern, moeller-1922-dauerwaldgedanke, mason-2022-ccf-europa]
 ---
 
 # Dauerwald
@@ -20,6 +20,18 @@ Dauerwald ist ein bewirtschafteter Wald, der nie kahl geschlagen wird: Geerntet 
 - Alfred Möller, Professor in Eberswalde, lebte vom 12.08.1860 bis 04.11.1922 [engel-2026-dauerwald-mythos, Folie 2]. Er lernte 1911 den verarmten Kiefernbetrieb Bärenthoren kennen; sein Grundgedanke war die „Stetigkeit des Waldwesens“ auf der ganzen Wirtschaftsfläche statt Kahlschlagbetrieb [engel-2026-dauerwald-mythos, Folie 3; pignatti-2012-baerenthoren, Abschnitt Friedrich von Kalitsch].
 - Möller schrieb, der Dauerwaldgedanke sei unabhängig von der Frage natürlicher oder künstlicher Verjüngung; Dengler deutete die „Stetigkeit“ vor allem als dauernde Pflege der Bodenkraft und als Aufbau eines vorratsreichen Bestands [engel-2026-dauerwald-mythos, Folie 4].
 - Friedrich von Kalitsch übernahm Bärenthoren 1884: rund 600 ha Kiefer, Zuwachs etwa 2 m³/ha/Jahr, Vorrat etwa 60 m³/ha, Böden durch Streunutzung und Waldweide verarmt. Er ersetzte den Kahlschlag durch Pflegeeingriffe auf ganzer Fläche alle 1–3 Jahre („das Schlechteste fällt zuerst“), schaffte Streunutzung und Weide ab und ließ Ernterückstände im Wald; der Hiebsatz stieg von geplanten 1,5 auf über 3 m³/ha/Jahr [pignatti-2012-baerenthoren, Abschnitt Friedrich von Kalitsch].
+- **Möllers eigene Definition** (Originalschrift von 1922, Neudruck 1935): Möller hat den Ausdruck „Dauerwaldbetrieb“ im Januar 1920 eingeführt. Kennzeichen eines solchen Betriebs ist, dass er die „Stetigkeit des Waldwesens auf der ganzen Wirtschaftsfläche“ anstrebt [moeller-1922-dauerwaldgedanke, S. 23]. Dauerwaldwirtschaft darf sich danach jede Wirtschaft nennen, die diese Stetigkeit als obersten Grundsatz anerkennt [moeller-1922-dauerwaldgedanke, S. 24]. Dauerwald ist ausdrücklich nicht dasselbe wie Plenterwald, schreibt keinen Bestandesaufbau und keine Nutzungsart vor und kennt keine Umtriebszeit [moeller-1922-dauerwaldgedanke, S. 21–23]. Ziel ist die „nachhaltig größtmögliche Holzwerterzeugung“, nicht die Rückkehr zum Urwald [moeller-1922-dauerwaldgedanke, S. 25]. Das bestätigt die Darstellung bei Engel.
+- **Möllers Forderungen:**
+  - Keine Kahlschläge mehr, die Umstellung ist sofort möglich. Ausnahmen gelten etwa für Kiefernbestände mit Schwammbefall. Möller schreibt: „Der Dauerwald kennt weder Kahlschlag, noch Überhalt, noch Unterbau“ [moeller-1922-dauerwaldgedanke, S. 52–53].
+  - Jährlich mäßige Eingriffe nach dem Grundsatz „Stetigkeit ist das Gegenteil von Plötzlichkeit“. Das Holz wird als „Frucht des Waldes“ geerntet [moeller-1922-dauerwaldgedanke, S. 16, S. 32].
+  - Die ganze Jahresnutzung wird stammweise ausgezeichnet. Der Vorrat soll steigen, Einnahmeverluste in der Übergangszeit sind hinzunehmen. Den Hiebsatz darf man erst anheben, wenn der Vorrat nachweislich gestiegen ist [moeller-1922-dauerwaldgedanke, S. 53–55].
+  - Mischwald mit Buche („Mutter des Waldes“) auch auf armen Böden; seltene Baum- und Straucharten sollen erhalten bleiben [moeller-1922-dauerwaldgedanke, S. 55–57].
+  - Saat und Pflanzung bleiben erlaubt, Saat geht vor Pflanzung, Herkünfte sollen aus dem eigenen Revier stammen [moeller-1922-dauerwaldgedanke, S. 57–58].
+  - Zu viel Wild stört das Gleichgewicht [moeller-1922-dauerwaldgedanke, S. 26].
+  - Für die Forsteinrichtung: Der Abnutzungssatz entspricht dem Zuwachs, solange der Vorrat noch zu niedrig ist, bleibt er darunter. Der optimale Vorrat ist unbekannt, liegt aber über dem Normalvorrat der Ertragstafel [moeller-1922-dauerwaldgedanke, S. 68–70]. Die Wiederaufnahme des Vorrats je Wirtschaftsfigur erfolgt etwa alle 5 oder 10 Jahre; nach Eberbach wird dazu jährlich ein Fünftel oder ein Zehntel der Fläche aufgenommen [moeller-1922-dauerwaldgedanke, S. 75–76].
+- **Bärenthoren nach Möller:** Im Herbst 1911 besuchte Möller Friedrich von Kalitsch. Kalitsch durchforstete nach eigener Aussage den ganzen Wald jährlich, zeichnete selbst aus und machte keine Kahlschläge [moeller-1922-dauerwaldgedanke, S. 17]. Möllers Tabelle für die Jagen 1–63 (666,9 ha) zeigt folgende Entwicklung [moeller-1922-dauerwaldgedanke, S. 43]:
+  - Der Derbholzvorrat stieg von 34.559 fm (1884) auf 92.371 fm (1913). Nach dem alten Kahlschlagplan hätten es 1913 nur 47.614 fm sein sollen.
+  - Daraus und aus 64.172 fm genutztem Holz errechnet Möller eine Erzeugung von 6,31 fm Derbholz je ha und Jahr. Der alte Plan mit einem Abnutzungssatz von 1,55 fm/ha/a hätte nach seiner Rechnung etwa 2,2 fm/ha/a erzeugt [moeller-1922-dauerwaldgedanke, S. 43–44].
 - Ein ähnlicher Betrieb entstand ab 1902 in Hohenlübbichow (von Keudell); Keudell versuchte als Generalforstmeister ab 1934 das Dauerwaldprinzip durchzusetzen und trat 1937 zurück [engel-2026-dauerwald-mythos, Folie 8].
 - Heute stehen in Bärenthoren überwiegend reine Kiefernbestände mit 2–3 Generationen; die Kiefer verjüngt sich ohne Störung (Bodenverwundung, Sturm, Feuer) kaum, Laubholz-Einbringung blieb weitgehend erfolglos, und die nicht heimische Spätblühende Traubenkirsche breitet sich aus; die Wildbestände sind zu hoch [pignatti-2012-baerenthoren, Abschnitt Friedrich von Kalitsch, Fig. 2].
 
@@ -53,6 +65,11 @@ Dauerwald ist ein bewirtschafteter Wald, der nie kahl geschlagen wird: Geerntet 
 |---|---|---|---|
 | Bärenthoren 1884: Vorrat / Zuwachs | etwa 60 m³/ha / etwa 2 m³/ha/Jahr | Kiefer, Sachsen-Anhalt | [pignatti-2012-baerenthoren, Abschnitt Friedrich von Kalitsch] |
 | Bärenthoren: Pflegeintervall | alle 1–3 Jahre | ebd. | ebd. |
+| Bärenthoren 1884 / 1913: Derbholzvorrat (Jagen 1–63, 666,9 ha) | 34.559 fm / 92.371 fm (eigene Umrechnung: etwa 52 / 139 fm/ha) | Kiefer, Bärenthoren | [moeller-1922-dauerwaldgedanke, S. 43] |
+| Bärenthoren 1884–1913: Gesamterzeugung nach Möller | 6,31 fm Derbholz/ha/Jahr (alter Plan: etwa 2,2) | ebd.; Möllers eigene Rechnung, umstritten | [moeller-1922-dauerwaldgedanke, S. 43–44] |
+| Wiederaufnahme der Inventur nach Möller | alle 5 oder 10 Jahre | Vorschlag von 1922 | [moeller-1922-dauerwaldgedanke, S. 75–76] |
+| Anteil CCF am Hochwald Europas | etwa 22 % (ohne Finnland und Schweden etwa 30 %) | 31 Länder, Befragung 2019 | [mason-2022-ccf-europa, S. 4] |
+| Deutschland: Anteil Einzelstammplenterung / Kahlschlag (Expertenschätzung) | 30 % / 20 % (ob die 30 % den gesamten Dauerwaldanteil meinen, lässt die Tabelle offen) | Deutschland, Hochwald, Stand 2019 | [mason-2022-ccf-europa, Tab. 4 S. 5] |
 | Wiederkehr der Eingriffe im Dauerwald | 6–12 Jahre | Schweiz | [allgaier-2017-naturnaher-waldbau-klimawandel, S. 5] |
 | Habitatbäume und Totholz (Zielwert ANW) | mindestens 10 % des Vorrats | ANW-Leitlinie | [anw-2024-grundsaetze, B.11] |
 | Vorratsobergrenze Dauerwald in der TAB-Simulation | höchstens 400 Vfm/ha, Nutzung etwa 80 % des Zuwachses | Modellannahme, fiktive Betriebe Deutschland | [kehl-revermann-2024-tab-waldumbau, S. 156, Tab. 5.2] |
@@ -75,6 +92,7 @@ Dauerwald ist ein bewirtschafteter Wald, der nie kahl geschlagen wird: Geerntet 
 ## Streitpunkte
 
 - **Definition:** Möller selbst hielt die Verjüngungsart für nebensächlich und betonte die Stetigkeit [engel-2026-dauerwald-mythos, Folie 4]; die ANW verlangt heute den Vorrang der Naturverjüngung und schließt alle schlagweisen Verfahren aus [anw-2024-grundsaetze, A.2]; HessenForst zählt den Saumschlag zu den Dauerwald-Verfahren [hessenforst-2021-waldbaufibel, Glossar S. 94–98]. Der Begriff wird zudem oft nur als „dauerwaldartig“ verwendet [engel-2026-dauerwald-mythos, Folie 21].
+- **Mehrleistung Bärenthoren:** Schon 1922 war umstritten, ob Bärenthoren wirklich mehr Holz erzeugt hat. Möller referiert Kritiker wie Busse, Schade und Trebeljahr. Er zitiert auch eine Gegenrechnung von Hiß, die zu einem Vorteil von mehr als 51.000 fm kommt [moeller-1922-dauerwaldgedanke, S. 44–47]. Er räumt ein, dass sein Vergleich mit Schwappachs Ertragstafel ungeeignet war [moeller-1922-dauerwaldgedanke, S. 46]. Pignattis Angaben für 1884 (etwa 600 ha, Vorrat etwa 60 m³/ha, Zuwachs etwa 2 m³/ha/Jahr) passen in der Größenordnung zu Möllers Anfangswerten. Auch Pignattis Hiebsatz (von 1,5 auf über 3 m³/ha/Jahr) passt zu Möller: Der alte Plan sah 1,55 fm vor, tatsächlich genutzt wurden nach eigener Umrechnung im Mittel etwa 3,3 fm/ha/Jahr. Beim Altersaufbau weichen beide ab. Pignatti nennt für 1884 etwa 3 % der Fläche mit Beständen über 60 Jahre. In Möllers Tabelle sind es 67,1 von 666,9 ha, also etwa 10 % [pignatti-2012-baerenthoren, Abschnitt Friedrich von Kalitsch; moeller-1922-dauerwaldgedanke, S. 43]. Möllers Erzeugung von 6,31 fm/ha/Jahr nennt Pignatti nicht (Volltextsuche im Artikel am 19.12.2026). Die Zahl bleibt eine Einzelauswertung Möllers.
 - **Wirtschaftlichkeit:** siehe oben; die Studien widersprechen sich, vor allem je nach Verzinsung und Zeithorizont.
 - **Großflächige Umstellung:** Lenk und Kenk halten es für offen, ob Überführungen in Dauer- oder Plenterwald auf größerer Fläche empfehlenswert sind [lenk-kenk-2007-sorten-risiken-plenterwald, Zusammenfassung].
 - **Bärenthoren als Vorbild:** Das historische Vorbild ist heute überwiegend reiner Kiefernwald, dessen Verjüngung ohne Störung kaum funktioniert [pignatti-2012-baerenthoren, Abschnitt Friedrich von Kalitsch].
@@ -92,6 +110,11 @@ Dauerwald verlangt regelmäßige, eher kleine Eingriffe und gute Kenntnis des ei
 
 ## Offene Fragen
 
-- Möllers Schrift „Der Dauerwaldgedanke“ (1922) wurde nicht im Original gelesen (keine digitale Fassung gefunden).
-- Der Anteil dauerwaldartig bewirtschafteter Wälder in Deutschland und Thüringen ist nicht belegt.
+- Möllers Schrift „Der Dauerwaldgedanke“ ist jetzt im Original gelesen (Springer-Neudruck 1935). Eine frei zugängliche Digitalisierung wurde nicht gefunden. Gesucht wurde am 19.12.2026 in folgenden Katalogen und Bibliotheken:
+  - Ohne Treffer: archive.org, Wikisource, OpenLibrary (kein E-Book).
+  - Nicht prüfbar wegen Zugriffssperre oder Fehler: HathiTrust, DDB, digitale-sammlungen.de, SLUB, e-rara, zvdd, Google Books.
+  - DNB: Das Digitalisat ist zugriffsbeschränkt.
+  - Springer: hinter Bezahlschranke.
+  Nicht gelesen sind Möllers Aufsatz von 1920 in der Zeitschrift für Forst- und Jagdwesen und die Erwiderung von Weber (1924).
+- Der Anteil dauerwaldartig bewirtschafteter Wälder in Deutschland und Thüringen ist nicht belegt. Für Deutschland gibt es nur eine Expertenschätzung (30 % Einzelstammplenterung) [mason-2022-ccf-europa, Tab. 4 S. 5].
 - Die Dienstordnung Waldbau von ThüringenForst (2015) war nicht zugänglich; Aussagen stammen aus Arenhövel u. a.

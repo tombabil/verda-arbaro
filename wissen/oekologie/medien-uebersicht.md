@@ -2,9 +2,9 @@
 titel: Medienübersicht – YouTube-Kanäle, Podcasts und Vortragsreihen zu Waldbau, Dauerwald, Rewilding, Jagd und Waldbesitz
 thema: medien
 status: offen
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland (deutschsprachige Angebote); ergänzend Großbritannien und Europa (englischsprachige Rewilding-Kanäle)
-quellen: [fva-bw-2026-youtube, forstzentrum-weihenstephan-2026-youtube, stmelf-2026-youtube, thuenen-2026-youtube, fnr-2026-youtube-tagungsbeitraege, wald-und-holz-nrw-2026-youtube, naturtalente-2026-youtube, baysf-2026-youtube, waldwissen-2026-youtube, waldwissen-2026-wir-ueber-uns, agdw-2026-youtube, oejv-bayern-2026-youtube, oejv-nrw-2026-youtube, forst-erklaert-2026-youtube, uni-goettingen-2024-pm-forst-erklaert, waldakademie-2026-youtube, peter-und-der-wald-2026-podcast, karst-2023-mykorrhiza-netzwerke, uni-goettingen-2023-pm-pflanzen-vermenschlichen, simard-2025-antwort-mykorrhiza, waldwissen-2017-rezension-halbe, centre-for-econics-2026-youtube, hnee-2026-youtube, hnee-2026-profil-ibisch, luebeck-2026-youtube, luebeck-2009-naturnahe-waldnutzung, baum-2018-portrait-faehser-sturm, dauerwald-bode-2026-youtube, perlentaucher-2024-bode-waldendzeit, einmannimwald-2026-youtube, rewilding-europe-2026-youtube, rewilding-oder-delta-2026-youtube, rewilding-europe-2026-prinzipien, mossy-earth-2026-youtube, kneppflix-2026-youtube, knepp-2026-website, leave-curious-2026-youtube, youtube-2022-nutzungsbedingungen]
+quellen: [fva-bw-2026-youtube, forstzentrum-weihenstephan-2026-youtube, stmelf-2026-youtube, thuenen-2026-youtube, fnr-2026-youtube-tagungsbeitraege, wald-und-holz-nrw-2026-youtube, naturtalente-2026-youtube, baysf-2026-youtube, waldwissen-2026-youtube, waldwissen-2026-wir-ueber-uns, agdw-2026-youtube, oejv-bayern-2026-youtube, oejv-nrw-2026-youtube, forst-erklaert-2026-youtube, uni-goettingen-2024-pm-forst-erklaert, waldakademie-2026-youtube, peter-und-der-wald-2026-podcast, karst-2023-mykorrhiza-netzwerke, uni-goettingen-2023-pm-pflanzen-vermenschlichen, simard-2025-antwort-mykorrhiza, waldwissen-2017-rezension-halbe, centre-for-econics-2026-youtube, hnee-2026-youtube, hnee-2026-profil-ibisch, luebeck-2026-youtube, luebeck-2009-naturnahe-waldnutzung, baum-2018-portrait-faehser-sturm, dauerwald-bode-2026-youtube, perlentaucher-2024-bode-waldendzeit, einmannimwald-2026-youtube, rewilding-europe-2026-youtube, rewilding-oder-delta-2026-youtube, rewilding-europe-2026-prinzipien, mossy-earth-2026-youtube, kneppflix-2026-youtube, knepp-2026-website, leave-curious-2026-youtube, youtube-2022-nutzungsbedingungen, ard-sounds-2026-wald-folgen, br-2026-unser-land, lwf-2026-forstcast, sachsenforst-2024-naturwald-podcast, nlp-bayerischer-wald-2026-wildnis-schafft-wissen, wald-und-holz-nrw-2026-klimaheld-wald, mlr-bw-2026-unser-holz-podcast, bfw-2023-treecast, vsf-2026-forstkanal-1, hnee-2024-ueberflieger-podcast, forst-erklaert-2026-podcast, daub-2026-durchforstet-podcast, zabel-2026-jagdcast, dwj-2026-ueberlaeufer-podcast, jagdzeit-2026-podcast, bundstiftung-2021-goitzsche-wildnis-podcast]
 ---
 
 # Medienübersicht: Kanäle, Podcasts und Vortragsreihen
@@ -17,7 +17,12 @@ Wichtigste Befunde:
 
 - **Fachlich am verlässlichsten** sind Mitschnitte von Fachtagungen staatlicher Einrichtungen: FVA Baden-Württemberg, Forstzentrum Weihenstephan (mit der bayerischen LWF), Tagungsbeiträge der Fachagentur Nachwachsende Rohstoffe (FNR) und – mit wenigen Waldvideos – das Thünen-Institut. Diese Kanäle haben aber nur einige hundert bis gut tausend Abonnenten.
 - **Die größte Reichweite** haben Rewilding-Kanäle aus Großbritannien (Mossy Earth 745.000, Leave Curious 181.000 Abonnenten), der Arbeitstechnik-Kanal der Bayerischen Staatsforsten (84.700), der Einzelkanal EinMannimWald (81.700) sowie Forst erklärt (28.500) und Wohllebens Waldakademie (24.000).
-- **ThüringenForst, die LWF, die NW-FVA und die ANW** betreiben keinen nennenswerten eigenen YouTube-Kanal (Einzelheiten unten).
+- **ThüringenForst, die LWF, die NW-FVA und die ANW** betreiben keinen nennenswerten eigenen YouTube-Kanal (Einzelheiten unten). Die LWF hat seit Dezember 2024 aber einen Audio-Podcast („Forstcast“, Abschnitt E).
+- **Audio (Ergänzung 19.12.2026):**
+  - Unter den reinen Audio-Podcasts sind die Reihen staatlicher Einrichtungen am verlässlichsten: LWF, Nationalpark Bayerischer Wald, Sachsenforst und HNE Eberswalde.
+  - Öffentlich-rechtliche Wissenssendungen behandeln Waldumbau, Borkenkäfer und Rewilding regelmäßig, aber nur in Einzelfolgen. Dazu gehören Bayern 2 „Radiowissen“, SWR Kultur „Das Wissen“ und Deutschlandfunk Kultur „Zeitfragen“.
+  - Eine eigene öffentlich-rechtliche Reihe zu Dauerwald oder Rewilding wurde nicht gefunden.
+  - Jagd-Podcasts gibt es viele. Sie sind fast durchweg Meinungs- und Praxisangebote der Jägerschaft.
 - **Untertitel:** In sechs von sieben stichprobenhaft geprüften Videos lagen Untertitelspuren vor, meist automatisch erzeugt. Im Browser lassen sie sich ohne Zusatzsoftware über „Transkript anzeigen“ lesen. Ein direktes Herunterladen der Untertitel-Dateien gelang nicht. Ein automatisierter Massenabruf widerspräche den YouTube-Nutzungsbedingungen.
 
 ## Grundlagen: Vorgehen, Begriffe, Bewertungsmaßstab
@@ -399,6 +404,63 @@ Die Titel stehen hier so, wie YouTube sie bei deutscher Spracheinstellung anzeig
 | Europe’s Largest Mammal Is Restoring This UK Forest (mit Kent Wildlife Trust) | https://www.youtube.com/watch?v=QCgRYALy_Yw | 45:02 | nicht einzeln geprüft |
 | Einblicke in die Rewilding Farm, die Großbritanniens verlorene Tierwelt rettet | https://www.youtube.com/watch?v=LxDfrIB625k | 23:26 | nicht einzeln geprüft |
 
+## E. Audio-Podcasts und öffentlich-rechtliche Angebote (Ergänzung 19.12.2026)
+
+**Vorgehen.** Am 19.12.2026 wurden zwei Verzeichnisse durchsucht:
+- das Apple-Podcast-Verzeichnis über dessen öffentliche Suchschnittstelle, mit den Stichwörtern wald, forst, waldbesitzer, förster, jagd, jäger, rewilding, wildnis, waldumbau, dauerwald und holz (gut 300 Treffer, davon rund 200 ohne Bezug);
+- den Katalog von ARD Sounds (vormals ARD Audiothek), mit den Stichwörtern in [ard-sounds-2026-wald-folgen].
+
+Für die ausgewählten Podcasts wurde der öffentliche Feed einmal abgerufen (Beschreibung, Folgentitel, Datum der ersten und letzten Folge). **Keine Folge wurde angehört.** Spotify wurde nicht durchsucht. Alles in diesem Abschnitt ist **Praxis- und Meinungsquelle**. Taugt eine Folge als Hinweis, muss die Aussage schriftlich belegt werden, bevor sie in einen Fachartikel der Wissensbasis eingeht.
+
+**Bewertung der Dauerhaftigkeit.**
+- *Hoch:* Der Betreiber ist eine Behörde oder Anstalt, die Reihe läuft seit Jahren, und der Feed liegt bei einem großen Anbieter.
+- *Mittel:* Die Reihe läuft noch, besteht aber erst seit Kurzem oder hängt an einer Einzelperson.
+- *Gering:* Die Reihe ist abgeschlossen oder eingestellt, oder es handelt sich um öffentlich-rechtliche Folgen mit befristeter Verweildauer.
+
+Die Verweildauer öffentlich-rechtlicher Audios regeln die Telemedienkonzepte der Sender. Diese wurden nicht gelesen. Ein Ablaufdatum je Folge zeigte der Katalog nicht an.
+
+### E1. Öffentlich-rechtliche Sendungen und Mediatheken
+
+| Titel | Anbieter | Ausrichtung | Verlässlichkeit | Dauerhaftigkeit | Beleg |
+|---|---|---|---|---|---|
+| „Radiowissen“ (Bayern 2) | BR | Wissenssendung. Folgen zu Rewilding (13.09.2024), Borkenkäfer (19.04.2024), Fichte (25.12.2024), Waldameisen (23.10.2026), Stadtwald (06.10.2023) | mittel (redaktionell verantwortet, keine Primärquelle) | gering je Folge (Verweildauer befristet); Reihe selbst dauerhaft | [ard-sounds-2026-wald-folgen] |
+| „Das Wissen“ (SWR Kultur) | SWR | Wissenssendung. Rewilding (02.05.2025), Wald klimaresistent machen (04.03.2025), Harz im Klimastress (28.03.2023), Waldbrand (30.06.2026), Wildkatze (21.10.2026) | mittel | wie oben | [ard-sounds-2026-wald-folgen] |
+| „Zeitfragen. Feature“ (Deutschlandfunk Kultur) | Deutschlandradio | Feature „Der Weg zum klimastabilen Mischwald“ (03.06.2025, 32 min) | mittel | wie oben | [ard-sounds-2026-wald-folgen] |
+| „Radioreportage“ (Bayern 2) | BR | Reportagen „Wo bleibt die Natur im Waldumbau?“ (19.01.2023) und „Die Jagd in Zeiten des Waldumbaus“ (20.07.2022) | mittel | wie oben | [ard-sounds-2026-wald-folgen] |
+| „63 Hektar“ (NDR 1 Niedersachsen) | NDR | Landwirtschafts-Podcast. Folge #79 „Was soll der Wald erfüllen?“ (01.07.2026, 41 min) | mittel | wie oben | [ard-sounds-2026-wald-folgen] |
+| „Mitreden! Deutschland diskutiert“ | ARD | Hörerdiskussion „Der Wolf in Deutschland – schützen oder schießen?“ (06.10.2025, 94 min). Meinungsformat | niedrig bis mittel | wie oben | [ard-sounds-2026-wald-folgen] |
+| „Peter Wohlleben – Der mit dem Wald spricht“ (SWR1) | SWR | 57 Kurzfolgen von 2–3 min, Naturwissen nach Wohlleben (zur Kritik siehe Streitpunkte) | niedrig | mittel | [ard-sounds-2026-wald-folgen] |
+| „Unser Land“ (BR Fernsehen, ARD Mediathek) | BR | Wöchentliches Magazin für Landwirtschaft und Umwelt, Wald ist ein Thema unter vielen (z. B. Wiederaufforstung mit Drohnensaat nach Waldbrand) | mittel | Reihe dauerhaft, Beiträge befristet | [br-2026-unser-land] |
+
+### E2. Podcasts von Forschungseinrichtungen, Behörden und Schutzgebieten
+
+| Titel | Anbieter | Ausrichtung | Verlässlichkeit | Dauerhaftigkeit | Beleg |
+|---|---|---|---|---|---|
+| „Forstcast – Dein Wald-Podcast“ | LWF Bayern | Waldwissen aus der Landesanstalt: Borkenkäfer, Esche, Dürremonitor, Zukunftswald, Walddaten; 25 Folgen seit 12/2024 | mittel (Einrichtung hoch, Gesprächsformat ohne Belege) | hoch | [lwf-2026-forstcast] |
+| „Wildnis schafft Wissen“ (dazu „Wildnis G'schichtn“) | Nationalpark Bayerischer Wald | Forschung in Prozessschutzflächen (Urwaldkäfer, Biber); 25 Folgen seit 2020 | mittel; Leitbild Prozessschutz | hoch | [nlp-bayerischer-wald-2026-wildnis-schafft-wissen] |
+| „Naturwald – Der Weg zur Wildnis“ | Sachsenforst, Nationalpark Sächsische Schweiz | Hörpfad zur Entwicklung nach Käfer und Waldbrand ohne Räumung; deutsch, tschechisch und englisch | mittel | gering (abgeschlossen 2024) | [sachsenforst-2024-naturwald-podcast] |
+| „Die Überflieger – Sturmschäden im Forst erkennen“ | HNE Eberswalde | Fernerkundung von Sturmschäden (Drohnen, Satelliten, Modelle), 3 Folgen | mittel | gering (abgeschlossen 2024) | [hnee-2024-ueberflieger-podcast] |
+| „Treecast“ | BFW Österreich | Bildungsreihe für Jugendliche (Waldberufe, Biodiversität) | mittel | gering (abgeschlossen 2023) | [bfw-2023-treecast] |
+| „Forstkanal 1“ | Verband Schweizer Forstpersonal | Monatlicher Praxispodcast: Wald-Wild-Wolf, Waldbrand, Naturwaldreservate | mittel (Berufsverband) | mittel (seit 01/2026) | [vsf-2026-forstkanal-1] |
+| „Klimaheld Wald“ | Wald und Holz NRW | Live-Gespräche in Gaststätten, Öffentlichkeitsarbeit | niedrig | gering (2 Folgen) | [wald-und-holz-nrw-2026-klimaheld-wald] |
+| „Unser Holz – Gut fürs Klima, gut für Dich“ | Landwirtschaftsministerium Baden-Württemberg | Kampagne für Holznutzung und Holzbau | niedrig (Werbung) | mittel | [mlr-bw-2026-unser-holz-podcast] |
+
+Die bereits oben genannten Podcasts „FVA Podcast“ und „Karl Gayer Podcast“ sind über YouTube verzeichnet. In den Apple-Treffern tauchten sie nicht als eigene Audio-Reihen auf. Eine eigene Suche danach wurde nicht gemacht.
+
+### E3. Praxis- und Meinungspodcasts (Forst, Jagd, Wildnis)
+
+| Titel | Anbieter | Ausrichtung | Verlässlichkeit | Dauerhaftigkeit | Beleg |
+|---|---|---|---|---|---|
+| „Wie man aus dem Wald ruft…“ | Forst erklärt | Gespräche mit Gästen aus Forst und Naturschutz, unterhaltsam; 42 Folgen seit 2021 | niedrig (Praxismeinung) | mittel | [forst-erklaert-2026-podcast] |
+| „Peter und der Wald“ (Audio-Fassung) | Wohllebens Waldakademie | wie oben unter C; laut Feed 303 Folgen seit 07/2020, zuletzt 18.12.2026 | niedrig | mittel | [peter-und-der-wald-2026-podcast] |
+| „Durchforstet – der Waldpodcast“ | Gebrüder Daub (Forstunternehmen) | Waldbesitz, Holzernte, Brennholz, Digitalisierung; Unternehmersicht | niedrig | gering (seit 04/2026) | [daub-2026-durchforstet-podcast] |
+| „JAGDcast“ | Frank Zabel | Wildbiologie und Jagdpraxis mit Gästen (Wolf, Rewilding Oderdelta, Jagdethik) | niedrig | mittel (seit 2021 im Feed, Einzelperson) | [zabel-2026-jagdcast] |
+| „Jagdzeit“ | Jagdzeit Magazin | Interviews, viel Auslandsjagd; einzelne Folgen zu Wald und Wild (Herzog, Stärker, Wolf ins Jagdrecht) | niedrig | mittel | [jagdzeit-2026-podcast] |
+| „Der Überläufer – Der DWJ-Cast“ | Blätterdach GmbH | Jagdpolitik, ausdrücklich „Haltungsjournalismus“ | niedrig | mittel | [dwj-2026-ueberlaeufer-podcast] |
+| „Goitzsche-Wildnis-Podcast“ | BUNDstiftung | Wildnis auf Tagebau-Folgeflächen | niedrig | gering (eingestellt 2021) | [bundstiftung-2021-goitzsche-wildnis-podcast] |
+
+Ebenfalls im Verzeichnis, aber nicht ausgewertet: „JAGD & HUND Podcast“ (Messe Dortmund), „Bock auf Jagd“, „Teppe und Schwenen“ und „Inside Jagd“ (Jagdpraxis). Dazu kommen englischsprachige Rewilding-Podcasts wie „Rewilding the World with Ben Goldsmith“ und „Rewilding Earth Podcast“. Ein deutschsprachiger Rewilding-Podcast im engeren Sinn wurde nicht gefunden.
+
 ## Untertitel und Transkripte: Praxistest an drei Beispielvideos
 
 Getestet am 18.12.2026 an „Waldumbau im Klimawandel“ (FVA, BSSoyah1gS4), „Wildverbiss: Wie wirkt er sich auf die Verjüngung unserer Wälder aus?“ (FVA, rOC9srvKzxU) und „Knepp Rewilded – a short film“ (Kneppflix, KIYlYORu9CE). Dafür wurde jeweils einmal die öffentliche Videoseite abgerufen. Ergebnis:
@@ -433,16 +495,22 @@ Getestet am 18.12.2026 an „Waldumbau im Klimawandel“ (FVA, BSSoyah1gS4), „
 
 ## Bedeutung für die Simulation
 
-Aus dieser Übersicht werden keine Kennzahlen abgeleitet. Videos sind keine zitierfähige Datenquelle für Wachstum, Preise oder Kosten. Für die Simulation taugen sie allenfalls als Hinweis, welche Annahmen in der Öffentlichkeit verbreitet sind und welche Fragen künftige Nutzer stellen, etwa „Lohnt sich Dauerwald im Kleinwald?“. Diese Fragen muss die Simulation mit belegten Zahlen beantworten können.
+Aus dieser Übersicht werden keine Kennzahlen abgeleitet. Die Datei `wissen/zahlen/literatur-medien.json` enthält nur Zahlen aus den Literaturquellen dieses Blocks (Möller 1922, Mason et al. 2022, Kupferschmid und Bollmann 2016), keine Medienzahlen. Videos sind keine zitierfähige Datenquelle für Wachstum, Preise oder Kosten. Für die Simulation taugen sie allenfalls als Hinweis, welche Annahmen in der Öffentlichkeit verbreitet sind und welche Fragen künftige Nutzer stellen, etwa „Lohnt sich Dauerwald im Kleinwald?“. Diese Fragen muss die Simulation mit belegten Zahlen beantworten können.
 
 ## Offene Fragen
 
 - Untertitelspuren wurden nur für sieben Videos einzeln geprüft. Für die übrigen fehlt die Angabe; nachholen von Hand oder über die offizielle YouTube Data API.
-- Reine Audio-Podcasts außerhalb von YouTube (Spotify, Apple Podcasts, ARD Audiothek) wurden nicht systematisch durchsucht. Dazu gehören etwa weitere Podcasts von Landesforstbetrieben, Waldbesitzerverbänden oder Fachzeitschriften.
-- Kanäle öffentlich-rechtlicher Sender (z. B. BR „Unser Land“ mit Dauerwald- und Waldumbau-Beiträgen) und der Kanal „Freistaat Thüringen“ wurden gesichtet, aber nicht ausgewertet.
+- Audio-Podcasts wurden am 19.12.2026 im Apple-Verzeichnis und bei ARD Sounds gesucht (Abschnitt E). Offen bleiben:
+  - Spotify (nicht durchsucht);
+  - Podcasts von Waldbesitzerverbänden (im Apple-Verzeichnis nicht gefunden);
+  - der Inhalt der Folgen;
+  - die Verweildauer öffentlich-rechtlicher Folgen nach den Telemedienkonzepten.
+- BR „Unser Land“ ist mit der Sendungsseite erfasst [br-2026-unser-land]. Einzelne Dauerwald- oder Waldumbau-Beiträge wurden nicht gesucht. Der YouTube-Kanal „Freistaat Thüringen“ und die Mediatheken von MDR (Thüringen-Bezug) und ZDF wurden nicht ausgewertet.
 - Nicht geprüft: ob die ANW, der Thüringer Waldbesitzerverband oder das FFK Gotha Videos auf anderen Plattformen oder als Einbettungen auf ihren Websites anbieten.
 - Eine belegte fachliche Einordnung der Thesen von Pierre Ibisch und Lutz Fähser im Vergleich mit Positionen der forstlichen Ressortforschung fehlt noch.
 - Fachlicher Hintergrund und Finanzierung des Betreibers von Leave Curious sind ungeklärt.
 - Inhalte der genannten Videos wurden nicht angesehen oder transkribiert. Die Auswahl der „wertvollsten“ Videos stützt sich auf Titel, Länge, Vortragende und Betreiber, nicht auf eine inhaltliche Prüfung.
 
-**Prüfvermerk (unabhängige Prüfung, 18.12.2026):** Die schriftlichen Belege (Lübeck-Konzept, B.A.U.M.-Porträt, Karst et al. 2023, Göttinger Pressemitteilungen, Simard et al. 2025, waldwissen.net-Rezension und „Wir über uns“, HNEE-Profil Ibisch, Perlentaucher-Autorenangabe, ÖJV-Website, Teamseite der Waldakademie, YouTube-Nutzungsbedingungen) wurden erneut geöffnet; die Angaben stimmen. Abonnenten- und Videozahlen wurden stichprobenhaft an sieben Kanälen erneut abgelesen (Mossy Earth, Bayerische Staatsforsten, Dauerwald, EinMannimWald, Waldakademie, Wald und Holz NRW, AGDW) und stimmten überein; die übrigen Kanalangaben und alle Videolängen wurden nicht erneut abgerufen. Zu diesem Block gibt es keine Kennzahlen-Datei, weil hier bewusst keine simulationstauglichen Zahlen abgeleitet werden.
+**Prüfvermerk (unabhängige Prüfung, 18.12.2026):** Die schriftlichen Belege (Lübeck-Konzept, B.A.U.M.-Porträt, Karst et al. 2023, Göttinger Pressemitteilungen, Simard et al. 2025, waldwissen.net-Rezension und „Wir über uns“, HNEE-Profil Ibisch, Perlentaucher-Autorenangabe, ÖJV-Website, Teamseite der Waldakademie, YouTube-Nutzungsbedingungen) wurden erneut geöffnet; die Angaben stimmen. Abonnenten- und Videozahlen wurden stichprobenhaft an sieben Kanälen erneut abgelesen (Mossy Earth, Bayerische Staatsforsten, Dauerwald, EinMannimWald, Waldakademie, Wald und Holz NRW, AGDW) und stimmten überein; die übrigen Kanalangaben und alle Videolängen wurden nicht erneut abgerufen. Zu diesem Block gibt es keine Kennzahlen-Datei, weil hier bewusst keine simulationstauglichen Zahlen abgeleitet werden. (Nachtrag 19.12.2026: Inzwischen gibt es `wissen/zahlen/literatur-medien.json`; sie enthält nur Zahlen aus Literaturquellen, keine Medienzahlen.)
+
+**Prüfvermerk (unabhängige Prüfung Abschnitt E, 19.12.2026):** Alle 15 Podcast-Feeds wurden erneut abgerufen; Folgenzahl, erstes und letztes Datum, Copyright-Feld und die genannten Folgentitel stimmen mit den Steckbriefen überein, ebenso die Einträge im Apple-Verzeichnis. Berichtigt: Der Sachsenforst-Hörpfad liegt auch auf Englisch vor. Die ARD-Folgen wurden über die Suchschnittstelle von ARD Sounds stichprobenhaft mit Datum und Länge nachgeprüft (alle genannten Folgen gefunden). Die BR-Sendungsseite stimmt. Die Angabe zu „Peter und der Wald“ (303 Folgen, 06.07.2020 bis 18.12.2026) ist am Feed geprüft. Nicht nachgeprüft: die Trefferzahlen der Apple-Suche.

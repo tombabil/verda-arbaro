@@ -29,3 +29,5 @@ Einzelheiten zum Betretungsrecht nach § 6 ThürWaldG: Reiten, gesperrte Fläche
 ## Grenzen
 
 Nicht amtliche Konsolidierung; spätere Änderungen nach 2018 nicht geprüft. Keine Rechtsberatung.
+
+**Historische Fassung (Vermerk 19.12.2026):** Diese Verordnung ist außer Kraft. Die Erste Durchführungsverordnung vom 29.08.2024 (GVBl. 2024 S. 623, laut amtlichem Portal gültig ab 01.10.2024) hat sie nach ihrem § 13 aufgehoben; siehe `thuer-1-dvo-waldg-2024`. Pferdekennzeichen mit 15-€-Gebühr, die 3-m-Definition der Verjüngungsfläche, der 400-m-Umkreis um Notzeitfütterungen und die ausdrücklich jederzeit widerrufliche Sperrgenehmigung stehen in der neuen Verordnung nicht mehr. Nach der alten Verordnung aufgestellte Schilder gelten fort (§ 11 der neuen Verordnung).

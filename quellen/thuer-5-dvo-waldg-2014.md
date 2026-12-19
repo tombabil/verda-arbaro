@@ -35,3 +35,5 @@ Leistungen und Kostenbeiträge der Landesforstanstalt ThüringenForst für die B
 ## Grenzen
 
 Spätere Änderungen der Verordnung (nach 2014) sind nicht geprüft; die Sätze können inzwischen angepasst sein. Lohn- und Fahrtkosten für ausführende Unternehmer sind nicht enthalten.
+
+Prüfvermerk 19.12.2026 (Themenblock recht-thueringen-amtlich): Gegen die amtliche Gesamtausgabe im Landesrechtsportal geprüft (https://landesrecht.thueringen.de/perma?d=jlr-NNLTH00003D5A, Stand: geändert durch Art. 77 G v. 18.12.2018, GVBl. S. 731, 783). Alle oben genannten Beträge, Prozentsätze und Fristen stimmen mit dem Portaltext überein; eine Änderung der Sätze nach 2014 zeigt das Portal nicht an.

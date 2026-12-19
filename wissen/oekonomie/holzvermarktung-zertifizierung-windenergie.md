@@ -2,16 +2,16 @@
 titel: Holzvermarktung im Kleinprivatwald, Zertifizierung und Windenergie im Wald – Rahmenbedingungen in Thüringen
 thema: oekonomie
 status: offen
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland; Thüringen (Windenergie, Förderung von Zusammenschlüssen)
-quellen: [bgh-2018-kvr-38-17, bwaldg-2021, tmuenf-2025-frl-forst, pefc-2026-jahresbericht-2025, bmel-2023-rl-kwm, bverfg-2022-1-bvr-2661-21, windbg-2023]
+quellen: [bgh-2018-kvr-38-17, bwaldg-2021, tmuenf-2025-frl-forst, pefc-2026-jahresbericht-2025, bmel-2023-rl-kwm, bverfg-2022-1-bvr-2661-21, windbg-2023, tlt-2023-drs-7-9074-windenergie-thueringenforst]
 ---
 
 # Vermarktung, Zertifizierung und Windenergie
 
 ## Kurzfassung
 
-Kleine Waldbesitzer verkaufen Holz meist nicht allein, sondern über forstwirtschaftliche Zusammenschlüsse (z. B. Forstbetriebsgemeinschaften). Lange übernahmen staatliche Forstverwaltungen den Verkauf mit; ein Kartellverfahren gegen Baden-Württemberg hat diese Praxis bundesweit in Frage gestellt [bgh-2018-kvr-38-17]. Seit 2017 erlaubt das Bundeswaldgesetz ausdrücklich gemeinsame Dienstleistungen bis zur Bereitstellung des Holzes, nicht aber den gemeinsamen Verkauf selbst [bwaldg-2021, § 46]. Thüringen fördert Zusammenschlüsse, die Holz bündeln, mit bis zu 2 € je Festmeter, wenn forstlich ausgebildetes Personal eingesetzt wird [tmuenf-2025-frl-forst, C 2.3]. Rund 79 % des deutschen Waldes sind PEFC-zertifiziert [pefc-2026-jahresbericht-2025]; eine Zertifizierung ist zugleich Voraussetzung für die Bundesförderung KWM [bmel-2023-rl-kwm, Nr. 4.1.2]. Windenergie auf Waldflächen ist in Thüringen seit dem Beschluss des Bundesverfassungsgerichts von 2022 nicht mehr pauschal verboten [bverfg-2022-1-bvr-2661-21]. Status „offen“, weil Thüringer Betreuungsentgelte, Zertifizierungskosten, Pachthöhen für Windenergie und weitere Einnahmequellen nicht belegt werden konnten.
+Kleine Waldbesitzer verkaufen Holz meist nicht allein, sondern über forstwirtschaftliche Zusammenschlüsse (z. B. Forstbetriebsgemeinschaften). Lange übernahmen staatliche Forstverwaltungen den Verkauf mit; ein Kartellverfahren gegen Baden-Württemberg hat diese Praxis bundesweit in Frage gestellt [bgh-2018-kvr-38-17]. Seit 2017 erlaubt das Bundeswaldgesetz ausdrücklich gemeinsame Dienstleistungen bis zur Bereitstellung des Holzes, nicht aber den gemeinsamen Verkauf selbst [bwaldg-2021, § 46]. Thüringen fördert Zusammenschlüsse, die Holz bündeln, mit bis zu 2 € je Festmeter, wenn forstlich ausgebildetes Personal eingesetzt wird [tmuenf-2025-frl-forst, C 2.3]. Rund 79 % des deutschen Waldes sind PEFC-zertifiziert [pefc-2026-jahresbericht-2025]; eine Zertifizierung ist zugleich Voraussetzung für die Bundesförderung KWM [bmel-2023-rl-kwm, Nr. 4.1.2]. Windenergie auf Waldflächen ist in Thüringen seit dem Beschluss des Bundesverfassungsgerichts von 2022 nicht mehr pauschal verboten [bverfg-2022-1-bvr-2661-21]. Status „offen“, weil Thüringer Betreuungsentgelte und Zertifizierungskosten nicht belegt werden konnten. Windenergie (Pachterwartung, Flächenbedarf) und weitere Einnahmequellen sind seit 19.12.2026 in eigenen Einträgen in `wissen/oekonomie/` behandelt.
 
 ## Grundlagen
 
@@ -42,6 +42,7 @@ Mindestgröße 500 ha; Eigenvermarktung von 3,5 fm/ha (fichtendominiert) bzw. 2,
 - Das Bundesverfassungsgericht erklärte am 27.09.2022 § 10 Abs. 1 Satz 2 ThürWaldG (Verbot jeder Waldumwandlung für Windenergieanlagen, eingefügt am 21.12.2020) für nichtig. Der Bund habe Windenergie im Außenbereich abschließend im Baugesetzbuch geregelt; das Land habe keine Kompetenz für ein Pauschalverbot [bverfg-2022-1-bvr-2661-21, Tenor, Leitsätze].
 - Vor dem Verbot waren in Thüringen 2017 zwei Windräder im Wald in Betrieb gegangen; nach dem Verbot wurden Anträge abgelehnt [bverfg-2022-1-bvr-2661-21, Rn. 8].
 - Thüringen muss bis Ende 2027 1,8 % und bis Ende 2032 2,2 % seiner Fläche für Windenergie ausweisen [windbg-2023, Anlage]. Wald bedeckt rund 34 % der Landesfläche [bverfg-2022-1-bvr-2661-21, Rn. 7].
+- Nachtrag 19.12.2026: Pachthöhen, Flächenbedarf je Anlage und die Neufassung von § 10 ThürWaldG vom Februar 2024 sind jetzt im eigenen Eintrag `wissen/oekonomie/windenergie-im-wald.md` belegt. Die Landesregierung hielt 2023 auf Landeswald 80.000 bis 150.000 € je Anlage und Jahr für möglich [tlt-2023-drs-7-9074-windenergie-thueringenforst, S. 2].
 - Weiterhin nötig sind eine Umwandlungsgenehmigung mit Abwägung und Ersatzaufforstung bzw. Walderhaltungsabgabe (§ 10 Abs. 2–4 ThürWaldG in der vom Gericht wiedergegebenen Fassung) [bverfg-2022-1-bvr-2661-21, Rn. 3].
 
 ## Streitpunkte
@@ -53,17 +54,17 @@ Mindestgröße 500 ha; Eigenvermarktung von 3,5 fm/ha (fichtendominiert) bzw. 2,
 
 - Kleinprivatwald: Mitgliedschaft in einer Forstbetriebsgemeinschaft und ein Waldpflegevertrag sind der übliche Weg zum Holzverkauf; das Land fördert beides.
 - Zertifizierung kostet Aufwand, ist aber Eintrittskarte für die KWM-Prämie (85–100 €/ha und Jahr).
-- Windenergie kann eine hohe Pachteinnahme bringen, ist aber an Regionalplanung und Genehmigung gebunden; Höhe der Pachten wurde nicht belegt.
+- Windenergie kann eine hohe Pachteinnahme bringen, ist aber an Regionalplanung und Genehmigung gebunden. Belegt ist nur eine Erwartung der Landesregierung für den Landeswald (80.000–150.000 € je Anlage und Jahr, 2023) [tlt-2023-drs-7-9074-windenergie-thueringenforst, S. 2], keine Thüringer Vertragsdaten; Details in `windenergie-im-wald.md`.
 
 ## Bedeutung für die Simulation
 
 - Option „Mitglied einer FBG“: niedrigere Vermarktungskosten, Zugang zu Förderung; Thüringer Zuschuss je fm an den Zusammenschluss.
 - Option „Zertifizierung“: Voraussetzung für die KWM-Prämie.
-- Option „Windenergie“: nur auf Flächen in Vorranggebieten, mit Genehmigung; Pachthöhe als offener Parameter.
+- Option „Windenergie“: nur auf Flächen in Vorranggebieten, mit Genehmigung; Pachtspanne und Flächenbedarf siehe `windenergie-im-wald.md`.
 
 ## Offene Fragen
 
 - Betreuungsentgelte von ThüringenForst für Privatwald (Gebührenordnung, Stundensätze) und die heutige Organisation der Holzvermarktung in Thüringen wurden nicht belegt.
 - Kosten einer PEFC- oder FSC-Teilnahme für Kleinbesitzer sowie FSC- und Naturland-Flächen in Thüringen nicht belegt.
-- Pachthöhen für Windenergieanlagen im Wald, Stand der Thüringer Regionalpläne und eine eventuelle Neufassung von § 10 ThürWaldG nach 2022 nicht geprüft.
-- Nicht bearbeitet: Ökokonto/Ökopunkte in Thüringen, Vertragsnaturschutz im Wald, CO2-Zertifikate (Wald-Klimastandard), Jagdpacht, Bestattungswald, Brennholz-Selbstwerbung, Wertholzsubmissionen.
+- Thüringer Pachtverträge für Windenergieanlagen im Privat- und Körperschaftswald und der Stand der Regionalpläne (siehe `windenergie-im-wald.md`; die Neufassung von § 10 ThürWaldG vom Februar 2024 ist dort beschrieben).
+- Ökokonto, Vertragsnaturschutz, CO2-Zertifikate, Jagdpacht, Wildbret, Bestattungswald und Brennholz-Selbstwerbung haben seit 19.12.2026 eigene Einträge in `wissen/oekonomie/`. Nicht bearbeitet: Wertholzsubmissionen.

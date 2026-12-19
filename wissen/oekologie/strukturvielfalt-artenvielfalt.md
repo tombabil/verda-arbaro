@@ -2,7 +2,7 @@
 titel: Strukturvielfalt und Artenvielfalt – Altersklassenwald, Plenterwald und ungenutzter Wald
 thema: oekologie
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Hainich-Dün (Thüringen), Buchenwälder; Literaturübersicht weltweit
 quellen: [schall-2018-bewirtschaftung-biodiversitaet-buche, schall-2020-multidiversitaet-landschaft, nolet-2018-even-uneven-review, kraus-krumm-2013-integrative-ansaetze, lauterbach-2010-waldnaturschutz-vogelschutzgebiete]
 ---
@@ -26,7 +26,7 @@ Biologen unterscheiden die Vielfalt auf einer Fläche (Alpha-Diversität), die V
 
 ## Zahlen und Befunde
 
-- Landschaftsvielfalt (Gamma) im Altersklassenwald bei 6 von 15 Artengruppen höher (bis 77 % bei Flechten), bei 8 gleich, nur bei Bakterien im Plenterwald höher; im Mittel 15–17 % höher, bei Waldspezialisten 18–21 % [schall-2018-bewirtschaftung-biodiversitaet-buche, Results].
+- Landschaftsvielfalt (Gamma) im Altersklassenwald bei 6 von 15 Artengruppen höher (bis 77 % bei Flechten), bei 8 gleich, nur bei Bakterien im Plenterwald höher; im Mittel 15,0–17,2 % höher je nach Vielfaltsmaß (Artenzahl 0D 17,2 %, 1D 16,9 %, 2D 15,0 %), bei Waldspezialisten 18,0–20,7 % [schall-2018-bewirtschaftung-biodiversitaet-buche, Results].
 - Lokal (Alpha) kein gerichteter Unterschied; Vögel hatten im Plenterwald lokal mehr Arten [schall-2018-bewirtschaftung-biodiversitaet-buche, Results].
 - Landschaftsszenarien: Eine reine Altersklassenlandschaft erreichte 97,5 % der höchstmöglichen Gesamtvielfalt über 14 Artengruppen; reine oder gemischte Landschaften aus Plenter- und ungenutztem Wald lagen um bis zu 12,8 % niedriger, bei Waldspezialisten bis 15,3 %. Holzbewohnende Pilze waren aber im ungenutzten Wald am vielfältigsten, und Vögel profitierten von ungenutzten Flächen in Altersklassenlandschaften [schall-2020-multidiversitaet-landschaft, Abstract, Results].
 

@@ -2,16 +2,16 @@
 titel: Grenzen, Grenzsteine, Vermessungskosten und Grenzabstände in Thüringen
 thema: alltag
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Thüringen (ThürVermGeoG, ThürVwKostOVerm, ThürNRG, ThürWaldG); BGB bundesweit
-quellen: [bgb-2026, thuervermgeog-2018, thuervwkostoverm-2016, thuernrg-2024-tmmjv-broschuere, thuerwaldg-2020]
+quellen: [bgb-2026, thuervermgeog-2018, thuervwkostoverm-2016, thuernrg-2024-tmmjv-broschuere, thuerwaldg-2026-amtlich]
 ---
 
 # Grenzen, Grenzsteine, Vermessungskosten und Grenzabstände in Thüringen
 
 ## Kurzfassung
 
-Im Wald sind Grenzen oft verwachsen oder Grenzsteine verschwunden. Thüringen unterscheidet die erstmalige **Grenzfeststellung** von der **Grenzwiederherstellung** (eine bekannte Grenze wird wieder aufgesucht) und der **Abmarkung** (Setzen von Grenzzeichen) [thuervermgeog-2018, §§ 10, 13, 14]. Die Gebühren hängen vom Bodenrichtwert, der Zahl der Grenzpunkte und der Grenzlänge ab; nach der bis April 2024 geltenden Fassung der Kostenordnung begann eine Grenzwiederherstellung bei Wald mit Bodenrichtwerten unter 5 €/m² bei 540 € Grundaufwand plus Vorbereitung und Zuschlägen, alles ohne Umsatzsteuer [thuervwkostoverm-2016, Nr. 9.1.1, 10.1.2, Staffel C]. Die Kostenordnung wurde 2024 geändert; ob die Beträge noch gelten, ist nicht geprüft. Wer neuen Wald anlegt oder verjüngt, muss nach Thüringer Nachbarrecht Abstände von 1,5 m (zu Wald) bis 30 m (zu bebaubaren Grundstücken) halten [thuernrg-2024-tmmjv-broschuere, § 49 ThürNRG]; umgekehrt müssen neue Gebäude 30 m vom Wald entfernt bleiben [thuerwaldg-2020, § 26 Abs. 5].
+Im Wald sind Grenzen oft verwachsen oder Grenzsteine verschwunden. Thüringen unterscheidet die erstmalige **Grenzfeststellung** von der **Grenzwiederherstellung** (eine bekannte Grenze wird wieder aufgesucht) und der **Abmarkung** (Setzen von Grenzzeichen) [thuervermgeog-2018, §§ 10, 13, 14]. Die Gebühren hängen vom Bodenrichtwert, der Zahl der Grenzpunkte und der Grenzlänge ab; nach der bis April 2024 geltenden Fassung der Kostenordnung begann eine Grenzwiederherstellung bei Wald mit Bodenrichtwerten unter 5 €/m² bei 540 € Grundaufwand plus Vorbereitung und Zuschlägen, alles ohne Umsatzsteuer [thuervwkostoverm-2016, Nr. 9.1.1, 10.1.2, Staffel C]. Die Kostenordnung wurde 2024 geändert; ob die Beträge noch gelten, ist nicht geprüft. Wer neuen Wald anlegt oder verjüngt, muss nach Thüringer Nachbarrecht Abstände von 1,5 m (zu Wald) bis 30 m (zu bebaubaren Grundstücken) halten [thuernrg-2024-tmmjv-broschuere, § 49 ThürNRG]; umgekehrt müssen neue Gebäude 30 m vom Wald entfernt bleiben [thuerwaldg-2026-amtlich, § 26 Abs. 5].
 
 ## Grundlagen
 
@@ -38,7 +38,7 @@ Im Wald sind Grenzen oft verwachsen oder Grenzsteine verschwunden. Thüringen un
 | öffentliche Verkehrsfläche, Wirtschaftsweg | 2 m |
 | Waldfläche | 1,5 m |
 
-**Gebäudeabstand zum Wald:** 30 m; Ausnahmen genehmigt die untere Forstbehörde. Schließt eine Baugenehmigung die Ausnahme ein, braucht die Baubehörde das Einvernehmen der unteren Forstbehörde; es gilt als erteilt, wenn es nicht binnen zwei Monaten verweigert wird [thuerwaldg-2020, § 26 Abs. 5]. Verstoß: bis 2.500 € [thuerwaldg-2020, § 66 Abs. 1 Nr. 21].
+**Gebäudeabstand zum Wald:** 30 m; Ausnahmen genehmigt die untere Forstbehörde. Schließt eine Baugenehmigung die Ausnahme ein, braucht die Baubehörde das Einvernehmen der unteren Forstbehörde; es gilt als erteilt, wenn es nicht binnen zwei Monaten verweigert wird [thuerwaldg-2026-amtlich, § 26 Abs. 5]. Verstoß: bis 2.500 € [thuerwaldg-2026-amtlich, § 66 Abs. 1 Nr. 21].
 
 **Vermessungsgebühren Thüringen, Staffel C (ohne USt), Fassung bis April 2024** [thuervwkostoverm-2016, Nr. 10.1.2 mit Staffel C]. Die Kostenordnung wurde durch Verordnung vom 8. April 2024 (GVBl. S. 77) geändert; der neue Wortlaut wurde nicht gelesen. Die Beträge sind deshalb nur ein Anhalt (Status `offen`).
 

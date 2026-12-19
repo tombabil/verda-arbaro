@@ -2,9 +2,9 @@
 titel: Sturmschäden und Schneebruch
 thema: klima-schaeden
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland und Thüringen
-quellen: [gardiner-2010-destructive-storms, arenhoevel-2017-fichte-thueringen, thueringenforst-2019-geschaeftsbericht-2018, thueringenforst-2022-waldschutzinfo-sturm, tls-2026-schadholz-ursachen, huth-2020-wiederbewaldung-kyrill, baumbach-2024-synopse-baumarteneignung, lwf-2025-merkblatt-14-borkenkaefer]
+quellen: [gardiner-2010-destructive-storms, arenhoevel-2017-fichte-thueringen, thueringenforst-2019-geschaeftsbericht-2018, thueringenforst-2022-waldschutzinfo-sturm, tls-2026-schadholz-ursachen, huth-2020-wiederbewaldung-kyrill, baumbach-2024-synopse-baumarteneignung, lwf-2025-merkblatt-14-borkenkaefer, tiebel-2017-strukturelemente-samenausbreitung, tls-2008-holzeinschlag-2007]
 ---
 
 # Sturmschäden und Schneebruch
@@ -31,7 +31,7 @@ Vor der Dürre seit 2018 waren Stürme und Schneebruch die großen Schadereignis
 | Dezember 1981 Schneebruch Thüringer Wald | 5 Mio. fm | [arenhoevel-2017-fichte-thueringen, S. 83] |
 | Februar 1990 Vivian/Wiebke | 1 Mio. fm (83 % Fichte) | [arenhoevel-2017-fichte-thueringen, S. 83] |
 | Dezember 1999 Lothar | 0,05 Mio. fm | [arenhoevel-2017-fichte-thueringen, S. 83] |
-| Januar 2007 Kyrill | 2,5 bzw. 3 Mio. fm (88,5 % Fichte) | [thueringenforst-2022-waldschutzinfo-sturm, S. 2; arenhoevel-2017-fichte-thueringen, S. 83] |
+| Januar 2007 Kyrill | 3 Mio. fm (88,5 % Fichte); abweichend 2,5 Mio. fm | [arenhoevel-2017-fichte-thueringen, S. 83; tiebel-2017-strukturelemente-samenausbreitung, S. 1; abweichend thueringenforst-2022-waldschutzinfo-sturm, S. 2] |
 | Januar 2018 Friederike | 925.000 fm | [thueringenforst-2022-waldschutzinfo-sturm, S. 2] |
 | Februar 2022 Ylenia/Zeynep/Antonia | etwa 450.000 fm (vorläufig) | [thueringenforst-2022-waldschutzinfo-sturm, S. 1] |
 
@@ -50,7 +50,7 @@ In intensiv bewirtschafteten Nadelwäldern rechnet man langfristig mit etwa 1 fm
 
 ## Streitpunkte
 
-- **Kyrill in Thüringen: 2,5 oder 3 Mio. fm?** Die Waldschutzinformation 2022 nennt 2,5 Mio. fm (geschrieben „2.500.00 fm“) [thueringenforst-2022-waldschutzinfo-sturm, S. 2]. Arenhövel et al. nennen 3 Mio. fm, darunter 88,5 % Fichte [arenhoevel-2017-fichte-thueringen, S. 83]. Beide stammen von ThüringenForst. Die Schreibweise „2.500.00“ ist offensichtlich fehlerhaft; gemeint sind vermutlich 2,5 Mio. fm. Woher der Unterschied kommt (Stichtag, Abgrenzung), ist nicht geklärt.
+- **Kyrill in Thüringen: 2,5 oder 3 Mio. fm?** Die Waldschutzinformation 2022 nennt 2,5 Mio. fm (geschrieben „2.500.00 fm“) [thueringenforst-2022-waldschutzinfo-sturm, S. 2]. Arenhövel et al. nennen 3 Mio. fm, darunter 88,5 % Fichte [arenhoevel-2017-fichte-thueringen, S. 83]. Beide stammen von ThüringenForst. Die Schreibweise „2.500.00“ ist offensichtlich fehlerhaft; gemeint sind vermutlich 2,5 Mio. fm. Woher der Unterschied kommt (Stichtag, Abgrenzung), ist nicht geklärt. Die 3 Mio. fm nennen auch Tiebel et al. mit Verweis auf den Forstbericht 2007 des Landes [tiebel-2017-strukturelemente-samenausbreitung, S. 1]; sie gelten deshalb als Rechenwert. Die amtliche Statistik weist für 2007 einen Gesamteinschlag von 4,93 Mio. m³ ohne Rinde aus, rund 2 Mio. m³ mehr als 2006, aber kein Schadholz gesondert [tls-2008-holzeinschlag-2007, S. 4, Tab. 2]. Ausführlich: `../widersprueche-aufgeloest.md`.
 - **Friederike in Thüringen: 925.000 fm oder etwa 1,2 Mio. fm?** Die 1,14 Mio. fm des Geschäftsberichts umfassen alle Stürme und Schneebrüche des Jahres 2018, die 925.000 fm nur Friederike [thueringenforst-2019-geschaeftsbericht-2018, PDF-S. 24; thueringenforst-2022-waldschutzinfo-sturm, S. 2]. Das ist kein echter Widerspruch, muss aber beim Zitieren auseinandergehalten werden.
 
 ## Bedeutung für Waldbesitzer

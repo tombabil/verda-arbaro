@@ -634,7 +634,8 @@
     "quelle": "dnoti-2019-freigrenzen",
     "fundstelle": "S. 1, Übersichtstabelle",
     "status": "schaetzung",
-    "anmerkung": "Stand 01.01.2019, spätere Änderungen nicht geprüft; Quelle ist eine Verbandsübersicht (DNotI, ohne Gewähr), Landesgesetz nicht selbst geprüft"
+    "anmerkung": "Stand 01.01.2019, spätere Änderungen nicht geprüft; Quelle ist eine Verbandsübersicht (DNotI, ohne Gewähr), Landesgesetz nicht selbst geprüft; überholt: seit 01.09.2022 gilt nach § 1 Abs. 1 NGrdstLwG unter 0,5 ha (maßgeblich: rlnord-ni-freigrenze-grdstvg in recht-laender-nord.json; Vermerk Vollständigkeitsprüfung 2026-12-19)",
+    "verweis": "rlnord-ni-freigrenze-grdstvg"
   },
   {
     "id": "kauf-freigrenze-grdstvg-nw",
@@ -763,10 +764,11 @@
     "wert": 1,
     "einheit": "ha",
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2020",
-    "fundstelle": "§ 17 Abs. 3",
+    "quelle": "thuerwaldg-2026-amtlich",
+    "fundstelle": "§ 17 Abs. 3 Satz 1 ThürWaldG",
     "status": "umstritten",
-    "anmerkung": "Vorkaufsrecht seit 1.1.2023 in Kraft, wird aber seit 5.1.2023 nicht ausgeübt (siehe vorkaufsrechte.md)"
+    "anmerkung": "Dublette; maßgebliche Kennzahl ist recht-wald-vorkaufsrecht-landgesellschaft-mindestflaeche-th in recht-wald.json. Am amtlichen Text geprüft 19.12.2026. Vorkaufsrecht seit 1.1.2023 in Kraft, wird aber seit 5.1.2023 nicht ausgeübt (siehe vorkaufsrechte.md)",
+    "verweis": "recht-wald.json#recht-wald-vorkaufsrecht-landgesellschaft-mindestflaeche-th"
   },
   {
     "id": "kauf-thuerwaldg-vorkauf-frist",
@@ -774,9 +776,11 @@
     "wert": 2,
     "einheit": "Monate",
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2020",
-    "fundstelle": "§ 17 Abs. 1",
-    "status": "belegt"
+    "quelle": "thuerwaldg-2026-amtlich",
+    "fundstelle": "§ 17 Abs. 1 Satz 3 ThürWaldG",
+    "status": "belegt",
+    "verweis": "recht-wald.json#recht-wald-vorkaufsrecht-frist-th",
+    "anmerkung": "Dublette; maßgebliche Kennzahl ist recht-wald-vorkaufsrecht-frist-th in recht-wald.json. Am amtlichen Text geprüft 19.12.2026."
   },
   {
     "id": "kauf-thuerwaldg-vorkauf-verwendungsfrist",
@@ -784,9 +788,11 @@
     "wert": 6,
     "einheit": "Jahre",
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2020",
-    "fundstelle": "§ 17 Abs. 3",
-    "status": "umstritten"
+    "quelle": "thuerwaldg-2026-amtlich",
+    "fundstelle": "§ 17 Abs. 3 Satz 5 ThürWaldG",
+    "status": "umstritten",
+    "verweis": "recht-wald.json#recht-wald-vorkaufsrecht-rueckuebertragung-frist-th",
+    "anmerkung": "Dublette; maßgebliche Kennzahl ist recht-wald-vorkaufsrecht-rueckuebertragung-frist-th in recht-wald.json. Am amtlichen Text geprüft 19.12.2026."
   },
   {
     "id": "kauf-bgb-vorkauf-frist-grundstueck",
@@ -817,10 +823,11 @@
     ],
     "einheit": "Monate",
     "geltung": "Thüringen",
-    "quelle": "tlt-2018-drs-6-6500-thuernatg",
-    "fundstelle": "§ 31 Abs. 3 Entwurf, S. 35; geltende Regel bestätigt in dnoti-2026-vorkaufsrechte, S. 12 (Fn. 35: § 31 Abs. 3 S. 2 ThürNatG)",
+    "quelle": "thuernatg-2019",
+    "fundstelle": "§ 31 Abs. 3 Satz 1 und 2 ThürNatG (amtliche Gesamtausgabe)",
     "status": "belegt",
-    "anmerkung": "Entwurfsfassung; Abgabe verlängert um 2 Monate (bestätigt durch DNotI-Übersicht)"
+    "anmerkung": "2 Monate ab Zugang der Mitteilung; bei Abgabe an die obere Naturschutzbehörde 2 weitere Monate; ohne Verwaltungsakt gilt Verzicht (Satz 3). Am amtlichen Wortlaut geprüft 19.12.2026; früher nach dem Entwurf (tlt-2018-drs-6-6500-thuernatg, S. 35) und der DNotI-Übersicht (dnoti-2026-vorkaufsrechte, S. 12) belegt.",
+    "bezugsjahr": 2026
   },
   {
     "id": "kauf-wiederaufforstungsfrist-th",
@@ -828,9 +835,11 @@
     "wert": 6,
     "einheit": "Jahre",
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2020",
-    "fundstelle": "§ 23 Abs. 1",
-    "status": "belegt"
+    "quelle": "thuerwaldg-2026-amtlich",
+    "fundstelle": "§ 23 Abs. 1 ThürWaldG",
+    "status": "belegt",
+    "verweis": "recht-wald.json#recht-wald-wiederaufforstung-frist-th",
+    "anmerkung": "Dublette; maßgebliche Kennzahl ist recht-wald-wiederaufforstung-frist-th in recht-wald.json. Am amtlichen Text geprüft 19.12.2026."
   },
   {
     "id": "kauf-grest-satz-th-ab-2024",
@@ -1182,7 +1191,7 @@
     "wert": 50,
     "einheit": "ha",
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2020",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 41 Abs. 3",
     "status": "belegt",
     "anmerkung": "über 50 ha Pflicht, darunter Soll"

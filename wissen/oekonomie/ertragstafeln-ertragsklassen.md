@@ -2,9 +2,9 @@
 titel: Ertragstafeln und Ertragsklassen – was sie leisten und wo ihre Grenzen liegen
 thema: oekonomie
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Nordwestdeutschland (Tafeln der NW-FVA 2024); Übertragung auf Thüringen nur mit Vorbehalt
-quellen: [albert-2024-ertragstafeln-nwfva, albert-2025-ertragstafeln-praxistest, ffk-gotha-2024-bwi4-thueringen, thuerwaldg-2020]
+quellen: [albert-2024-ertragstafeln-nwfva, albert-2025-ertragstafeln-praxistest, ffk-gotha-2024-bwi4-thueringen, thuerwaldg-2026-amtlich]
 ---
 
 # Ertragstafeln und Ertragsklassen
@@ -67,7 +67,7 @@ Eiche und Douglasie brauchen danach keine Korrektur. Beispiel: Buche H100 36,5, 
 
 - **Gültigkeit unter Klimawandel:** Die Tafeln beruhen auf Wachstumsdaten nach 1970 bis vor die Dürrejahre [albert-2024-ertragstafeln-nwfva, S. 1–2]. Die Autoren selbst schreiben, dass Extremjahre wie 2018–2020 fehlen, und schlagen Korrekturen vor [albert-2025-ertragstafeln-praxistest]. Die BWI zeigt in Thüringen für Buche einen Rückgang des Zuwachses von 10,2 auf 6,7 m³/ha/a [ffk-gotha-2024-bwi4-thueringen, S. 9]. Ob die neuen, höheren Tafelwerte oder die gesunkenen Inventurwerte die Zukunft besser beschreiben, ist offen.
 - **Dauerwald und Mischbestände:** Tafeln gelten für gleichaltrige Reinbestände; Mischung und abweichender Bestockungsgrad machen sie ungenauer [albert-2024-ertragstafeln-nwfva, S. 17–18]. Für ungleichaltrige Dauerwälder sind sie daher nur eingeschränkt brauchbar.
-- **Rechtliche Nutzung:** Das Thüringer Waldgesetz knüpft das Kahlschlagverbot an 40 % des „Ertragstafelvorrats“ [thuerwaldg-2020, § 24 Abs. 2 und 4]. Welche Tafel dafür maßgeblich ist, steht nicht im Gesetzestext; die Wahl der Tafel kann den Grenzwert verschieben.
+- **Rechtliche Nutzung:** Das Thüringer Waldgesetz knüpft das Kahlschlagverbot an 40 % des „Ertragstafelvorrats“ [thuerwaldg-2026-amtlich, § 24 Abs. 2 und 4]. Welche Tafel dafür maßgeblich ist, steht nicht im Gesetzestext; die Wahl der Tafel kann den Grenzwert verschieben.
 
 ## Bedeutung für Waldbesitzer
 

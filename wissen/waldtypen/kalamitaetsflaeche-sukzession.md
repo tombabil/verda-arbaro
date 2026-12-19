@@ -2,16 +2,16 @@
 titel: Kalamitäts- und Kahlfläche mit Sukzession – Pionierwald aus Birke, Aspe, Eberesche und Weide
 thema: waldtypen
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Thüringen (Flächen, Kyrill-Beispiel); Ablauf aus Südniedersachsen (Göttinger Wald) und europäischen Studien
-quellen: [huth-2020-wiederbewaldung-kyrill, dierschke-2014-sukzession-kahlschlag, wagner-2022-wiederbewaldung-schadflaechen, schmidt-2019-pionierbaumarten, ffk-gotha-2024-bwi4-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, nlp-hainich-2026-website, pefc-thueringen-2025-waldbericht, arenhoevel-2017-fichte-thueringen]
+quellen: [huth-2020-wiederbewaldung-kyrill, dierschke-2014-sukzession-kahlschlag, wagner-2022-wiederbewaldung-schadflaechen, schmidt-2019-pionierbaumarten, ffk-gotha-2024-bwi4-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, nlp-hainich-2026-website, pefc-thueringen-2025-waldbericht, arenhoevel-2017-fichte-thueringen, thueringenforst-2025-waldschutzinfo-buchdrucker]
 ---
 
 # Kalamitätsfläche und Sukzession zum Pionierwald
 
 ## Kurzfassung
 
-Eine **Kalamitätsfläche** ist eine Waldfläche, deren Bäume durch Sturm, Borkenkäfer, Dürre oder Feuer großflächig abgestorben sind. Wird nicht gepflanzt, beginnt eine **Sukzession** (natürliche Abfolge von Pflanzengesellschaften): zuerst Kräuter, Gräser und Himbeer- oder Brombeergestrüpp, dann lichtliebende **Pionierbaumarten** – Sandbirke (*Betula pendula*), Aspe (*Populus tremula*), Eberesche (*Sorbus aucuparia*), Salweide (*Salix caprea*) – und später die schattentoleranten Baumarten des Schlusswaldes. In Thüringen gab es nach der Fernerkundung bis Juli 2022 rund 76.600 ha Schadfläche im Oberholz, später rund 120.000 ha, davon 79 % in Wiederbewaldung [ffk-gotha-2024-bwi4-thueringen, S. 4–5]. Kahlflächen und Blößen sind kein FFH-Lebensraumtyp [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Einleitung S. 4 (PDF-S. 5), Abschnitt 3.3.3]. Der Eintrag ist „umstritten“, weil Dauer und Ablauf der Stadien je nach Standort, Räumung und Vorverjüngung stark auseinandergehen.
+Eine **Kalamitätsfläche** ist eine Waldfläche, deren Bäume durch Sturm, Borkenkäfer, Dürre oder Feuer großflächig abgestorben sind. Wird nicht gepflanzt, beginnt eine **Sukzession** (natürliche Abfolge von Pflanzengesellschaften): zuerst Kräuter, Gräser und Himbeer- oder Brombeergestrüpp, dann lichtliebende **Pionierbaumarten** – Sandbirke (*Betula pendula*), Aspe (*Populus tremula*), Eberesche (*Sorbus aucuparia*), Salweide (*Salix caprea*) – und später die schattentoleranten Baumarten des Schlusswaldes. In Thüringen gab es nach der Fernerkundung bis Juli 2022 rund 76.600 ha Schadfläche im Oberholz, später rund 120.000 ha, davon 79 % in Wiederbewaldung [ffk-gotha-2024-bwi4-thueringen, S. 4–5]; im August 2025 meldete ThüringenForst etwa 127.000 ha Kalamitätsflächen [thueringenforst-2025-waldschutzinfo-buchdrucker, Abschnitt Kalamitätsflächen]. Die Werte sind Stände derselben kumulativen Satellitenauswertung (siehe `../widersprueche-aufgeloest.md`). Kahlflächen und Blößen sind kein FFH-Lebensraumtyp [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Einleitung S. 4 (PDF-S. 5), Abschnitt 3.3.3]. Der Eintrag ist „umstritten“, weil Dauer und Ablauf der Stadien je nach Standort, Räumung und Vorverjüngung stark auseinandergehen.
 
 ## Grundlagen
 
@@ -76,7 +76,7 @@ Pilze der Kalamitätsflächen: keine Quelle gefunden.
 
 | Größe | Wert | Bezug | Quelle |
 |---|---|---|---|
-| Schadfläche Oberholz | rund 76.600 ha (31.07.2022), später rund 120.000 ha | Thüringen | [ffk-gotha-2024-bwi4-thueringen, S. 4–5] |
+| Schadfläche Oberholz | rund 76.600 ha (31.07.2022), später rund 120.000 ha (2024), etwa 127.000 ha (08/2025) | Thüringen | [ffk-gotha-2024-bwi4-thueringen, S. 4–5; thueringenforst-2025-waldschutzinfo-buchdrucker, Abschnitt Kalamitätsflächen] |
 | Anteil in Wiederbewaldung | 79 % | Thüringen | [ffk-gotha-2024-bwi4-thueringen, S. 5] |
 | Blößen und Lücken | 23.157 ha (4,3 %) | Thüringen 2022 | [ffk-gotha-2024-bwi4-thueringen, S. 4] |
 | Kyrill-Kahlflächen | etwa 6.300 ha | Thüringer Wald, 2007 | [huth-2020-wiederbewaldung-kyrill, S. 12] |

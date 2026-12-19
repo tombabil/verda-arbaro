@@ -32,3 +32,5 @@ Verfahrensregeln der Abschussplanung in Thüringen und die amtlichen Planungsann
 ## Grenzen
 
 Lesefassung des Portals; die Gliederungsprozente in § 20 sind aus der Tabellenansicht übernommen. Die Muster-Formblätter (Anlagen) wurden nicht ausgewertet.
+
+Prüfvermerk 19.12.2026 (Themenblock recht-thueringen-amtlich): Gegen die amtliche Gesamtausgabe geprüft (https://landesrecht.thueringen.de/perma?d=jlr-NNLTH000037FD; §§ 10, 12, 21, 27, 28, 33 und Anlagen 6, 7, 10 geändert durch Art. 8 G v. 6.7.2026, GVBl. S. 150, 155). §§ 11–14, 17, 18, 20 und 21 stimmen mit den Kernaussagen überein.

@@ -2,9 +2,9 @@
 titel: Forstliche Geodaten von ThüringenForst – Standortskarte, Waldfläche, Waldschäden, Waldfunktionen
 thema: geodaten-standort
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Wald im Freistaat Thüringen (alle Eigentumsarten)
-quellen: [thueringenforst-2026-forstliche-geodaten, ffk-gotha-2024-bwi4-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen]
+quellen: [thueringenforst-2026-forstliche-geodaten, ffk-gotha-2024-bwi4-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, thueringenforst-2025-waldschutzinfo-buchdrucker]
 ---
 
 # Forstliche Geodaten von ThüringenForst
@@ -46,7 +46,7 @@ ThüringenForst veröffentlicht unter CC BY 4.0 („© GDI-Th“) mehrere Fachda
 ## Streitpunkte
 
 - **Waldfläche:** Forsteinrichtungsdaten 537.794 ha Holzboden (558.848 ha mit Nichtholzboden) gegenüber 555.819 ha Wald laut Bundeswaldinventur 2022 [ffk-gotha-2024-bwi4-thueringen, S. 2]. Unterschiedliche Verfahren (Vollerfassung gegenüber Stichprobe) und Definitionen.
-- **Schadfläche:** Die BWI-Landesauswertung nennt etwa 76.600 ha Schadfläche im Oberholz bis 31.07.2022, später rund 120.000 ha [ffk-gotha-2024-bwi4-thueringen, S. 4–5]. Die eigene Summe aus dem Schadflächen-Datensatz bis 31.03.2025 ergibt 150.139 ha. Der Unterschied kann am längeren Zeitraum liegen, aber auch an Überlappungen oder kleinen Pixelflächen (häufigste Polygongröße 100 m²); das wurde nicht geprüft. Deshalb Status „umstritten“.
+- **Schadfläche:** Die BWI-Landesauswertung nennt etwa 76.600 ha Schadfläche im Oberholz bis 31.07.2022, später rund 120.000 ha [ffk-gotha-2024-bwi4-thueringen, S. 4–5]. Die eigene Summe aus dem Schadflächen-Datensatz bis 31.03.2025 ergibt 150.139 ha. Der Unterschied kann am längeren Zeitraum liegen, aber auch an Überlappungen oder kleinen Pixelflächen (häufigste Polygongröße 100 m²); das wurde nicht geprüft. Deshalb Status „umstritten“. **Nachprüfung 19.12.2026:** Die Polygone überlappen sich nicht (114.999 Paare berühren sich nur an Kanten, Schnittfläche 0 ha; eigene Rechnung). In Polygonen bis 0,1 ha liegen 11.442 ha, bis 0,25 ha 17.055 ha, bis 1 ha 29.416 ha. Der Datensatz zählt laut Metadaten alle abgestorbenen oder geräumten Flächen unabhängig von Baumart und Ursache. ThüringenForst selbst nennt für August 2025 etwa 127.000 ha „Kalamitätsflächen“ (24 % des Holzbodens, überwiegend Fichte) [thueringenforst-2025-waldschutzinfo-buchdrucker, Abschnitt Kalamitätsflächen]. Die 150.139 ha sind deshalb eine weiter gefasste Größe (jede Räumung, alle Baumarten, auch Einzelpixel) und nicht die amtliche Kalamitätsfläche; für Flächenbilanzen gilt 127.000 ha, für die räumliche Lage der Datensatz (siehe `../widersprueche-aufgeloest.md`).
 - **Codes ohne Legende:** Die Codes der Standortskarte (Feld W_STUFE, Mesoklima) sind ohne Kartieranleitung nicht sicher lesbar.
 
 ## Bedeutung für Waldbesitzer

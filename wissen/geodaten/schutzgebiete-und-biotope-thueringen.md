@@ -2,9 +2,9 @@
 titel: Schutzgebiete, Natura 2000-Lebensraumtypen und Biotopkartierung Thüringens als Geodaten
 thema: geodaten-standort
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Freistaat Thüringen, Fachdaten TLUBN und ThüringenForst
-quellen: [tlubn-2026-schutzgebiete-datensatz, gdi-th-2026-metadaten-umweltdaten, thueringenforst-2026-forstliche-geodaten, thuernphg-1997-hainich]
+quellen: [tlubn-2026-schutzgebiete-datensatz, gdi-th-2026-metadaten-umweltdaten, thueringenforst-2026-forstliche-geodaten, thuernphg-1997-hainich, gvbl-th-2019-nr9-naturschutzrecht]
 ---
 
 # Schutzgebiete, Lebensraumtypen und Biotope
@@ -35,7 +35,7 @@ Das TLUBN stellt die Grenzen aller Schutzgebiete nach Naturschutzrecht als freie
 | Naturschutzgebiete | 254 | [tlubn-2026-schutzgebiete-datensatz, Ebene Naturschutzgebiet] |
 | Landschaftsschutzgebiete | 54 | [tlubn-2026-schutzgebiete-datensatz, Ebene Landschaftsschutzgebiet] |
 | Naturparke | 5 (z. B. Thüringer Wald 206.764 ha) | [tlubn-2026-schutzgebiete-datensatz, Ebene Naturpark] |
-| Nationalpark Hainich | 7.512 ha (Polygon) | [tlubn-2026-schutzgebiete-datensatz, Ebene Nationalpark]; Gesetz: ca. 7.520 ha [thuernphg-1997-hainich, § 2, Fassung Stand 28.06.2015] |
+| Nationalpark Hainich | 7.512 ha (Polygon) | [tlubn-2026-schutzgebiete-datensatz, Ebene Nationalpark]; Gesetz: etwa 7.500 ha seit 2019, vorher ca. 7.520 ha [gvbl-th-2019-nr9-naturschutzrecht, S. 340; thuernphg-1997-hainich, § 2, Fassung Stand 28.06.2015] |
 
 ## Streitpunkte
 

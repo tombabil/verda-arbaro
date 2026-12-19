@@ -28,6 +28,7 @@ Amtliche Auswertung des Testbetriebsnetzes (TBN) Forst: Erträge, Aufwand und Re
 - Körperschaftswald nach führender Baumart 2024 (Übersicht 4), Reinertrag II / I: Fichte 245/187; Kiefer 65/−39; Buche/Eiche 46/−6; gemischt 73/−45 €/ha.
 - Privatwald nach Größe 2024 (Übersicht 8), Reinertrag II: 200–500 ha 352; 500–1.000 ha 101; ab 1.000 ha 93 €/ha. Betriebe mit über 7,5 m³/ha Einschlag: 641 €/ha (Übersicht 10).
 - Staatswald (Übersicht 11), Reinertrag II: 2019 −67, 2020 −105, 2021 −63, 2022 105, 2023 106, 2024 62 €/ha; Reinertrag I 2024 59 €/ha; Holzerlös 2024 75,9 €/m³. Thüringen fehlt 2019–2021 und ist 2022–2024 enthalten (S. 16).
+- Erläuterungen (PDF-S. 19; ergänzt 19.12.2026, Themenblock betriebsformen-versicherung-einnahmen): Einnahmen aus Nebenerzeugnissen (Schmuckreisig, Weihnachtsbäume, Pflanzen, Kies, Sand, Brennreisig, Schlagabraum), aus Liegenschaften, aus Jagd und Fischerei (Wildbret, Abschüsse, Wildschadensersatz, Jagdpacht) und sonstige Erträge zählen zusammen als „andere Erzeugnisse“ zum Produktbereich 1. Einzeln ausgewiesen werden sie nicht.
 - Ausblick 2025: Holzpreisindex 115 (+9 %), Stammholz +10,5 % (Fichte +10,8 %, Buche +2,9 %, Eiche −0,3 %) (S. 17).
 
 ## Grenzen

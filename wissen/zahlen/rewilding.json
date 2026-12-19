@@ -242,13 +242,13 @@
   {
     "id": "rewilding-hainich-flaeche-gesetz",
     "groesse": "Fläche Nationalpark Hainich laut Gesetz",
-    "wert": 7520,
+    "wert": 7500,
     "einheit": "ha",
-    "bezugsjahr": 1997,
+    "bezugsjahr": 2019,
     "geltung": "Thüringen, NP Hainich",
-    "quelle": "thuernphg-1997-hainich",
-    "fundstelle": "§ 2",
-    "anmerkung": "Gesetzesstand 2015 gelesen; Website nennt 75 km²",
+    "quelle": "gvbl-th-2019-nr9-naturschutzrecht",
+    "fundstelle": "S. 340, Art. 3 Nr. 1 (Änderung § 2 Satz 1 ThürNPHG)",
+    "anmerkung": "Gesetz: „etwa 7.500 Hektar“ seit 2019; bis 2019 „ca. 7.520 ha“ (thuernphg-1997-hainich, § 2, Fassung 2015). Website 75 km² = gerundet dieselbe Größe; amtliches Polygon 7.511,5 ha (geo-flaeche-nationalpark-hainich, maßgeblicher Rechenwert für Flächenbezüge). Korrigiert 19.12.2026, siehe widersprueche-aufgeloest.md",
     "status": "belegt"
   },
   {

@@ -6,10 +6,10 @@
     "einheit": "Jahre",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 23 Abs. 1 ThürWaldG",
     "status": "belegt",
-    "anmerkung": "verlängerbar auf Antrag (§ 23 Abs. 4); Naturverjüngung genügt"
+    "anmerkung": "Maßgebliche Kennzahl; Dublette kauf-wiederaufforstungsfrist-th (kauf.json) verweist hierher. Maßgebliche Kennzahl; Dublette waldbau-wiederbewaldungsfrist-th (waldbau.json) verweist hierher. verlängerbar auf Antrag (§ 23 Abs. 4); Naturverjüngung genügt"
   },
   {
     "id": "recht-wald-verlichtung-schwelle-th",
@@ -18,7 +18,7 @@
     "einheit": "% des standörtlich möglichen Holzvorrats",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 23 Abs. 1 ThürWaldG",
     "status": "belegt",
     "anmerkung": "Pflicht greift unterhalb dieses Werts"
@@ -30,10 +30,10 @@
     "einheit": "Jahre",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 24 Abs. 2 ThürWaldG",
     "status": "belegt",
-    "anmerkung": "Ausnahmen: geschädigte Bestände, Endnutzung im Betriebsplan, Antrag nach § 24 Abs. 3"
+    "anmerkung": "Maßgebliche Kennzahl; Dublette waldbau-mindestalter-abtrieb-nadelholz-th (waldbau.json) verweist hierher. Ausnahmen: geschädigte Bestände, Endnutzung im Betriebsplan, Antrag nach § 24 Abs. 3"
   },
   {
     "id": "recht-wald-mindestalter-laubholz-th",
@@ -42,10 +42,10 @@
     "einheit": "Jahre",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 24 Abs. 2 ThürWaldG",
     "status": "belegt",
-    "anmerkung": "Ausnahmen wie bei Nadelholz; Weichlaubholz und Niederwald ausgenommen"
+    "anmerkung": "Maßgebliche Kennzahl; Dublette waldbau-mindestalter-abtrieb-laubholz-th (waldbau.json) verweist hierher. Ausnahmen wie bei Nadelholz; Weichlaubholz und Niederwald ausgenommen"
   },
   {
     "id": "recht-wald-kahlschlag-vorratsgrenze-th",
@@ -54,9 +54,10 @@
     "einheit": "% des Ertragstafelvorrats",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 24 Abs. 2 und 4 ThürWaldG",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Maßgebliche Kennzahl; Dublette waldbau-kahlschlag-vorratsgrenze-th (waldbau.json) verweist hierher."
   },
   {
     "id": "recht-wald-kahlschlag-flaechengrenze-th",
@@ -65,7 +66,7 @@
     "einheit": "ha (keine Untergrenze im Gesetz)",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 24 Abs. 4 ThürWaldG",
     "status": "belegt",
     "anmerkung": "Gesetz nennt keine Mindestfläche; jede flächenhafte Nutzung ist genehmigungspflichtig. Wert 0 bedeutet: keine Schwelle"
@@ -77,9 +78,10 @@
     "einheit": "Monat",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 24 Abs. 5 ThürWaldG",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Maßgebliche Kennzahl; Dublette waldbau-kahlschlag-entscheidungsfrist-th (waldbau.json) verweist hierher."
   },
   {
     "id": "recht-wald-kahlschlag-genehmigung-geltung-th",
@@ -88,9 +90,10 @@
     "einheit": "Jahre",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 24 Abs. 5 ThürWaldG",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Maßgebliche Kennzahl; Dublette waldbau-kahlschlag-genehmigung-gueltigkeit-th (waldbau.json) verweist hierher."
   },
   {
     "id": "recht-wald-ausgleichsaufforstung-frist-th",
@@ -99,7 +102,7 @@
     "einheit": "Jahre ab Bestandskraft",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 10 Abs. 3 ThürWaldG",
     "status": "belegt"
   },
@@ -110,7 +113,7 @@
     "einheit": "Jahre",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 10 Abs. 6 ThürWaldG",
     "status": "belegt"
   },
@@ -145,7 +148,7 @@
     "einheit": "ha",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 21 Abs. 1 ThürWaldG",
     "status": "belegt",
     "anmerkung": "Genehmigung gebührenfrei"
@@ -157,7 +160,7 @@
     "einheit": "Jahre",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 21 Abs. 5 ThürWaldG",
     "status": "belegt"
   },
@@ -168,7 +171,7 @@
     "einheit": "m",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 12 Abs. 2 ThürWaldG",
     "status": "belegt"
   },
@@ -179,7 +182,7 @@
     "einheit": "m",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 12 Abs. 5 Satz 1 Nr. 3 ThürWaldG",
     "status": "belegt",
     "anmerkung": "gilt nur für Nutzungsberechtigte auf ihren Grundstücken; Waldbesitzer und ihre Beschäftigten sowie Personen bei angeordneten oder genehmigten Arbeiten haben keine Abstandsvorgabe"
@@ -191,10 +194,10 @@
     "einheit": "m",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 26 Abs. 5 ThürWaldG",
     "status": "belegt",
-    "anmerkung": "Ausnahmen mit Genehmigung der Forstbehörde"
+    "anmerkung": "Maßgebliche Kennzahl; Dublette alltag-gebaeudeabstand-wald (alltag.json) verweist hierher. Ausnahmen mit Genehmigung der Forstbehörde"
   },
   {
     "id": "recht-wald-betriebsplan-privatwald-schwelle-th",
@@ -203,7 +206,7 @@
     "einheit": "ha (über)",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 20 Abs. 2 ThürWaldG",
     "status": "belegt",
     "anmerkung": "Planperiode 10 Jahre"
@@ -227,7 +230,7 @@
     "einheit": "Jahre",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 20 Abs. 1 und 2 ThürWaldG",
     "status": "belegt"
   },
@@ -238,7 +241,7 @@
     "einheit": "Monate",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 20 Abs. 4 ThürWaldG",
     "status": "belegt"
   },
@@ -249,9 +252,10 @@
     "einheit": "Monate",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 17 Abs. 1 ThürWaldG",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Maßgebliche Kennzahl; Dublette kauf-thuerwaldg-vorkauf-frist (kauf.json) verweist hierher."
   },
   {
     "id": "recht-wald-vorkaufsrecht-landgesellschaft-mindestflaeche-th",
@@ -260,10 +264,10 @@
     "einheit": "ha",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 17 Abs. 3 ThürWaldG (Fassung gültig seit 01.01.2023, durch die Änderungen 2024/2025 nicht berührt)",
     "status": "belegt",
-    "anmerkung": "Der Wert selbst ist eindeutig; umstritten ist nur, ob das Recht ausgeübt werden muss: Ausübung seit 5.1.2023 auf Weisung des Ministeriums ausgesetzt, die Verordnung nach § 17 Abs. 3 Satz 13 fehlt (siehe Eintrag thueringen-vorkaufsrecht)"
+    "anmerkung": "Maßgebliche Kennzahl; Dublette kauf-thuerwaldg-vorkauf-mindestflaeche (kauf.json) verweist hierher. Der Wert selbst ist eindeutig; umstritten ist nur, ob das Recht ausgeübt werden muss: Ausübung seit 5.1.2023 auf Weisung des Ministeriums ausgesetzt, die Verordnung nach § 17 Abs. 3 Satz 13 fehlt (siehe Eintrag thueringen-vorkaufsrecht)"
   },
   {
     "id": "recht-wald-vorkaufsrecht-rueckuebertragung-frist-th",
@@ -272,9 +276,10 @@
     "einheit": "Jahre",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 17 Abs. 3 ThürWaldG (Fassung gültig seit 01.01.2023, durch die Änderungen 2024/2025 nicht berührt)",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Maßgebliche Kennzahl; Dublette kauf-thuerwaldg-vorkauf-verwendungsfrist (kauf.json) verweist hierher."
   },
   {
     "id": "recht-wald-bussgeld-stufe1-th",
@@ -283,7 +288,7 @@
     "einheit": "EUR (Höchstbetrag)",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 66 Abs. 1 Nr. 1, 2, 6, 7, 8, 11–16, 21 und Abs. 2 ThürWaldG",
     "status": "belegt"
   },
@@ -294,7 +299,7 @@
     "einheit": "EUR (Höchstbetrag)",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 66 Abs. 1 Nr. 4, 5, 10, 18, 20, 22, 23 und Abs. 2 ThürWaldG",
     "status": "belegt"
   },
@@ -305,7 +310,7 @@
     "einheit": "EUR (Höchstbetrag)",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 66 Abs. 1 Nr. 3, 9, 17, 19 und Abs. 2 ThürWaldG",
     "status": "belegt",
     "anmerkung": "zusätzlich Einziehung des geschlagenen Holzes möglich"
@@ -317,7 +322,7 @@
     "einheit": "% des Schadens",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 29 Abs. 1 ThürWaldG",
     "status": "belegt",
     "anmerkung": "nur soweit kein Ersatz vom Schädiger"
@@ -341,7 +346,7 @@
     "einheit": "ha",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 28 Abs. 4 ThürWaldG",
     "status": "belegt",
     "anmerkung": "darüber einheitlicher Betrag; Körperschaftswald 100 ha"
@@ -353,7 +358,7 @@
     "einheit": "m",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 2 Abs. 2 ThürWaldG",
     "status": "belegt"
   },
@@ -364,7 +369,7 @@
     "einheit": "ha (bis)",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 2 Abs. 3 ThürWaldG",
     "status": "belegt"
   },
@@ -375,7 +380,7 @@
     "einheit": "cm (unter)",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 15 Abs. 4 ThürWaldG",
     "status": "belegt",
     "anmerkung": "gilt für nach der Aufarbeitung zurückgelassenes Holz; dürres oder abgefaultes Leseholz darf im Staatswald ohne Durchmessergrenze gesammelt werden"
@@ -386,10 +391,11 @@
     "wert": 3,
     "einheit": "m",
     "bezugsjahr": 2018,
-    "geltung": "Thüringen",
+    "geltung": "Thüringen (nur bis 30.09.2024)",
     "quelle": "thuer-1-dvo-waldg-1995",
     "fundstelle": "§ 4 Abs. 1 1. DVOThürWaldG",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Außer Kraft: Die 1. DVOThürWaldG von 1995 wurde durch die 1. DVOThürWaldG vom 29.08.2024 (GVBl. 2024 S. 623, gültig ab 01.10.2024) aufgehoben; die neue Verordnung enthält diese Regel nicht mehr (thuer-1-dvo-waldg-2024, §§ 1–13, geprüft 19.12.2026). Nur als historischer Wert verwenden."
   },
   {
     "id": "recht-wald-fuetterung-sperrradius-th",
@@ -397,10 +403,11 @@
     "wert": 400,
     "einheit": "m",
     "bezugsjahr": 2018,
-    "geltung": "Thüringen",
+    "geltung": "Thüringen (nur bis 30.09.2024)",
     "quelle": "thuer-1-dvo-waldg-1995",
     "fundstelle": "§ 4 Abs. 2 1. DVOThürWaldG",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Außer Kraft: Die 1. DVOThürWaldG von 1995 wurde durch die 1. DVOThürWaldG vom 29.08.2024 (GVBl. 2024 S. 623, gültig ab 01.10.2024) aufgehoben; die neue Verordnung enthält diese Regel nicht mehr (thuer-1-dvo-waldg-2024, §§ 1–13, geprüft 19.12.2026). Nur als historischer Wert verwenden."
   },
   {
     "id": "recht-wald-pferdekennzeichen-gebuehr-th",
@@ -408,10 +415,11 @@
     "wert": 15,
     "einheit": "EUR",
     "bezugsjahr": 2018,
-    "geltung": "Thüringen",
+    "geltung": "Thüringen (nur bis 30.09.2024)",
     "quelle": "thuer-1-dvo-waldg-1995",
     "fundstelle": "§ 2 Abs. 2 Satz 5 1. DVOThürWaldG",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Außer Kraft: Die 1. DVOThürWaldG von 1995 wurde durch die 1. DVOThürWaldG vom 29.08.2024 (GVBl. 2024 S. 623, gültig ab 01.10.2024) aufgehoben; die neue Verordnung enthält diese Regel nicht mehr (thuer-1-dvo-waldg-2024, §§ 1–13, geprüft 19.12.2026). Nur als historischer Wert verwenden."
   },
   {
     "id": "recht-wald-gewaesserrandstreifen-aussen-th",
@@ -423,7 +431,7 @@
     "quelle": "thuerwg-2019",
     "fundstelle": "§ 29 Abs. 1 ThürWG",
     "status": "belegt",
-    "anmerkung": "innerorts 5 m; Fassung 2019, spätere Änderungen nicht geprüft"
+    "anmerkung": "innerorts 5 m; am amtlichen Portal bestätigt (ThürWG, Stand: zuletzt geändert durch Art. 9 G v. 6.7.2026), siehe Prüfvermerk 19.12.2026 im Steckbrief thuerwg-2019"
   },
   {
     "id": "recht-wald-biotopverbund-anteil-de",
@@ -488,7 +496,7 @@
     "einheit": "Monat",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 17 Abs. 3 Satz 7 ThürWaldG",
     "status": "belegt",
     "anmerkung": "in begründeten Fällen verlängerbar; Ausübung derzeit ausgesetzt"
@@ -500,7 +508,7 @@
     "einheit": "Monate",
     "bezugsjahr": 2026,
     "geltung": "Thüringen",
-    "quelle": "thuerwaldg-2026",
+    "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 26 Abs. 5 Satz 4 ThürWaldG",
     "status": "belegt",
     "anmerkung": "im Baugenehmigungsverfahren, ab Eingang des Ersuchens der Bauaufsichtsbehörde"

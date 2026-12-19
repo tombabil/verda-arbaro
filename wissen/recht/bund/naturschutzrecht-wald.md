@@ -2,9 +2,9 @@
 titel: Naturschutzrecht im Wald – Eingriffsregelung, geschützte Biotope, Artenschutz mit forstlicher Privilegierung, Natura 2000, Schutzgebiete, Thüringer Ergänzungen
 thema: recht-wald
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland; Thüringer Landesrecht nur in Teilen
-quellen: [bnatschg-2026, ffh-richtlinie-2025, thuerwaldg-2026, tlt-2018-drs-6-6500-thuernatg, dnoti-2026-vorkaufsrechte, tlt-2024-drs-7-9635-biber]
+quellen: [bnatschg-2026, ffh-richtlinie-2025, thuerwaldg-2026-amtlich, thuernatg-2019, tlt-2018-drs-6-6500-thuernatg, dnoti-2026-vorkaufsrechte, tlt-2024-drs-7-9635-biber]
 ---
 
 # Naturschutzrecht im Wald
@@ -29,7 +29,7 @@ Normale Forstwirtschaft nach „guter fachlicher Praxis“ ist naturschutzrechtl
 - naturnahe Gewässer mit Ufern;
 - Moore, Sümpfe und Quellbereiche.
 
-[bnatschg-2026, § 30 Abs. 2] Eine Ausnahme ist möglich, wenn die Beeinträchtigung ausgeglichen werden kann [bnatschg-2026, § 30 Abs. 3]. Entsteht ein Biotop während eines Vertragsnaturschutzprogramms, darf die frühere Nutzung binnen zehn Jahren nach Programmende wieder aufgenommen werden [bnatschg-2026, § 30 Abs. 5]. Thüringen ergänzt den Katalog in § 15 ThürNatG. Darauf verweist das Waldgesetz bei abgestimmten Biotop-Pflegemaßnahmen [thuerwaldg-2026, § 10 Abs. 3]. Der Wortlaut des § 15 ThürNatG wurde nicht gelesen.
+[bnatschg-2026, § 30 Abs. 2] Eine Ausnahme ist möglich, wenn die Beeinträchtigung ausgeglichen werden kann [bnatschg-2026, § 30 Abs. 3]. Entsteht ein Biotop während eines Vertragsnaturschutzprogramms, darf die frühere Nutzung binnen zehn Jahren nach Programmende wieder aufgenommen werden [bnatschg-2026, § 30 Abs. 5]. Thüringen ergänzt den Katalog in § 15 ThürNatG, für den Wald vor allem um Moorwälder; außerdem um Bergwiesen, Streuobstwiesen, offene Felsbildungen, alte Lesesteinwälle, Hohlwege, Erdfälle und Dolinen u. a. Naturschutzfachbehörde und Landesforstanstalt erfassen die Biotope mindestens alle zwölf Jahre in Listen und Karten; die untere Naturschutzbehörde sagt Eigentümern auf Anfrage, ob auf ihrem Grundstück ein geschütztes Biotop liegt [thuernatg-2019, § 15 Abs. 1–3]. Auf § 15 ThürNatG verweist das Waldgesetz bei abgestimmten Biotop-Pflegemaßnahmen [thuerwaldg-2026-amtlich, § 10 Abs. 3].
 
 **Artenschutz und forstliche Privilegierung (§ 44).** Die Zugriffsverbote untersagen:
 
@@ -60,9 +60,11 @@ Normale Forstwirtschaft nach „guter fachlicher Praxis“ ist naturschutzrechtl
 
 **Thüringer Naturschutzgesetz.** Gelesen wurden nur Einzelpunkte:
 
-- ein abweichendes naturschutzrechtliches Vorkaufsrecht (§ 31 ThürNatG) mit Verzichts-Allgemeinverfügung seit November 2025 [dnoti-2026-vorkaufsrechte, Fn. 35; tlt-2018-drs-6-6500-thuernatg]; siehe `wissen/recht/laender/thueringen-vorkaufsrecht.md`;
+- ein abweichendes naturschutzrechtliches Vorkaufsrecht (§ 31 ThürNatG), das auch Uferstreifen, HQ-100-Überschwemmungsgebiete und Moorböden erfasst [thuernatg-2019, § 31 Abs. 1], mit Verzichts-Allgemeinverfügung seit November 2025 [dnoti-2026-vorkaufsrechte, Fn. 35]; siehe `wissen/recht/laender/thueringen-vorkaufsrecht.md`;
 - die Möglichkeit, ehrenamtliche Naturschutzbeauftragte zu bestellen (§ 28 Abs. 1 ThürNatG) [tlt-2024-drs-7-9635-biber, Antwort 2];
-- einen eigenen Biotopschutz (§ 15 ThürNatG) [thuerwaldg-2026, § 10 Abs. 3].
+- einen eigenen Biotopschutz (§ 15 ThürNatG) [thuernatg-2019, § 15; thuerwaldg-2026-amtlich, § 10 Abs. 3];
+- einen Horstschutz: Horstbäume von Großvögeln dürfen nicht beseitigt werden; um besetzte Nistplätze von Adlern, Wanderfalken, Schwarzstörchen, Kranichen, Uhus und Rotmilanen sind im Umkreis von 100 m Freistellungen verboten, Störungen in artbezogenen Brutzeiten im Umkreis von 100 m, bei Adlern und Schwarzstörchen 300 m [thuernatg-2019, § 20];
+- ein zusätzliches Einvernehmen der unteren Forstbehörde, wenn das gewerbsmäßige Sammeln wild lebender Pflanzen (§ 39 Abs. 4 BNatSchG) im Wald genehmigt wird [thuernatg-2019, § 18 Abs. 3].
 
 Zuständig für Artenschutz sind die unteren Naturschutzbehörden der Landkreise und kreisfreien Städte [tlt-2024-drs-7-9635-biber, Antwort 4].
 

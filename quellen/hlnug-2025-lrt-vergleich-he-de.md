@@ -27,8 +27,11 @@ Amtliche Tabelle, die neben den hessischen Ergebnissen auch die Ergebnisse für 
 | 9160 | 28.001 | 30.765 | U1/U1/U1/U1/U1 | sich verschlechternd |
 | 9170 | 64.526 | 59.483 | FV/U1/FV/U1/U1 | sich verschlechternd |
 | 9180 | 22.352 | 22.412 | FV/FV/FV/FV/FV | stabil |
+| 91D0 | 21.152 | 19.762 | U1/U1/U2/U2/U2 | sich verschlechternd (Lesart) |
+| 91E0 | 76.611 | 69.381 | FV/U1/U2/U2/U2 | sich verschlechternd (Lesart; 2019: sich verbessernd) |
+| 91F0 | 16.385 | 18.399 | U1/U2/U2/U2/U2 | sich verschlechternd (Lesart) |
 
-(Zeilen 9110–9180 der Tabelle; Flächen gerundet.) Für 9150 nennt die Tabelle 2007 noch 32.329 ha, 2013 22.000 ha.
+(Zeilen 9110–9180 der Tabelle, 91D0–91F0 ergänzt am 2026-12-19; Flächen gerundet. Gesamtbewertung 2019 für 91D0, 91E0 und 91F0 jeweils U2. Bei 91D0–91F0 ist der Text der PDF stark zerstückelt; die Zuordnung der Trendangaben zu den Zeilen ist eine Lesart und sollte an der BfN-Tabelle geprüft werden.) Für 9150 nennt die Tabelle 2007 noch 32.329 ha, 2013 22.000 ha.
 
 ## Grenzen
 

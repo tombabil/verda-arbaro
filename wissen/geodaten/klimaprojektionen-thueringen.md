@@ -2,9 +2,9 @@
 titel: Klimaprojektionen für Thüringen bis 2050 und 2100 – Temperatur, Niederschlag, Trockenheit
 thema: geodaten-standort
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Mitteldeutschland (Sachsen, Sachsen-Anhalt, Thüringen) und sechs Thüringer Landkreise; Bezugszeitraum 1961–1990
-quellen: [dwd-2024-klimareport-mitteldeutschland, tlubn-2025-rekis-klimasteckbriefe, struve-2020-mitteldeutsches-kernensemble, dwd-2026-gebietsmittel-bundeslaender]
+quellen: [dwd-2024-klimareport-mitteldeutschland, tlubn-2025-rekis-klimasteckbriefe, struve-2020-mitteldeutsches-kernensemble, dwd-2026-gebietsmittel-bundeslaender, dwd-2026-klimaatlas]
 ---
 
 # Klimaprojektionen für Thüringen
@@ -44,12 +44,14 @@ Für Thüringen werden Klimaprojektionen aus dem „Mitteldeutschen Kernensemble
 | Gotha (Fahner Höhe) | +1,9 | +4,5 | −14 % | +35 | −61 | −14 |
 | Schmalkalden-Meiningen (Rennsteig Südseite) | +1,8 | +4,5 | −20 % | +28 | −64 | −15 |
 
+**Neuere CMIP6-Projektion (SSP3-7.0) für Thüringen:** Der DWD-Klimaatlas (Referenz-Ensemble v2026) liefert für Thüringen gegenüber 1961–1990 bis 2071–2100 +2,4 bis +5,0 °C (Ensemble-Spanne; 15.–85. Perzentil +2,8 bis +4,7 °C) und für 2021–2050 +0,8 bis +2,2 °C [dwd-2026-klimaatlas, Thüringen P1Y/P30Y]. Einzelheiten, Niederschlag und Vergleich mit dem MDK stehen im Eintrag `wissen/geodaten/klimaprojektionen-cmip6-ssp.md`.
+
 **Trockentage:** Ein eigener Indikator fehlt. Näherungsweise: Die Zahl der Regentage (über 1 mm) sinkt bis 2071–2100 unter RCP8.5 um 13 bis 16 Tage im Jahr (Tabelle oben); die Zahl der Tage ohne nennenswerten Regen steigt also entsprechend (eigene Umrechnung).
 
 ## Streitpunkte
 
 1. **Trockenperioden:** Der Klimareport schreibt einerseits, für Trockenperioden von mindestens zehn Tagen sei seit den 1950er Jahren keine gesicherte Veränderung erkennbar [dwd-2024-klimareport-mitteldeutschland, S. 27], andererseits in der Zusammenfassung, aufeinanderfolgende Trockentage hätten vor allem im Sommer zugenommen (ebd., S. 4). Beide Aussagen stehen unaufgelöst im selben Bericht.
-2. **„+2,7 °C bis 2050“:** Die Titelseiten der Kreis-Steckbriefe nennen +2,6 bis +2,7 °C „bis zum Jahr 2050“, die Tabellen derselben Dokumente für 2021–2050 nur +1,8 bis +1,9 °C [tlubn-2025-rekis-klimasteckbriefe, jeweils S. 1 gegenüber Temperaturseite]. Der Bezug der Titelzahl ist nicht erklärt. Für die Simulation werden die Tabellenwerte verwendet.
+2. **„+2,7 °C bis 2050“:** Die Titelseiten der Kreis-Steckbriefe nennen +2,6 bis +2,7 °C „bis zum Jahr 2050“, die Tabellen derselben Dokumente für 2021–2050 nur +1,8 bis +1,9 °C [tlubn-2025-rekis-klimasteckbriefe, jeweils S. 1 gegenüber Temperaturseite]. Der Bezug der Titelzahl ist nicht erklärt. Prüfung am 19.12.2026 (eigene Rechnung an den sechs gelesenen Steckbriefen): Interpoliert man linear zwischen den Tabellenmitteln 2021–2050 (Mitte 2035,5) und 2071–2100 (Mitte 2085,5) auf das Jahr 2050, ergibt sich in allen sechs Kreisen die Titelzahl, allerdings nur innerhalb der Rundungsgenauigkeit (zum Beispiel Unstrut-Hainich-Kreis: 1,9 + (4,5 − 1,9) × 14,5/50 ≈ 2,65, Titel +2,6 °C; Kreis mit 2071–2100 = +4,6: ≈ 2,68, Titel +2,7 °C) [tlubn-2025-rekis-klimasteckbriefe, S. 1 und Temperaturseite]. Exakt ist die Übereinstimmung nicht: Unstrut-Hainich-Kreis (16064) und Ilm-Kreis (16070) haben identische gerundete Tabellenwerte (+1,9 und +4,5 °C), tragen aber auf der Titelseite +2,6 bzw. +2,7 °C (unabhängige Prüfung am 19.12.2026) [tlubn-2025-rekis-klimasteckbriefe, Titelseiten und Temperaturseiten 16064, 16070]; die Rechnung mit gerundeten Werten kann den Unterschied nicht auflösen. Möglicherweise bezeichnet die Titelzahl also die Erwärmung im Jahr 2050 gegenüber 1961–1990, die Tabelle das Mittel der Jahre 2021–2050. Beides wäre dann kein Widerspruch, sondern ein anderer Zeitbezug; bestätigt hat das TLUBN diese Lesart nicht. Für die Simulation werden die Tabellenwerte (30-Jahres-Mittel) verwendet. Nachtrag: Auch der Gemeinde-Steckbrief Hohenleuben (Titel +2,6 °C; Tabelle 2021–2050 +1,9, 2071–2100 +4,5 °C) passt zu dieser Rechnung (1,9 + 2,6 × 14,5/50 ≈ 2,65) [tlubn-2025-rekis-klimasteckbriefe, Nachtrag 2026-12-19]. Eine schriftliche Erklärung der Titelzahl wurde weiterhin nicht gefunden; der Status bleibt deshalb „umstritten“.
 3. **Beobachtungswerte der Kreis-Steckbriefe:** In allen sechs gelesenen Kreisen stehen identische „Flächenmittel“ 1961–1990 (z. B. 761 mm), was für so verschiedene Kreise unplausibel ist [tlubn-2025-rekis-klimasteckbriefe, Grenzen]. Nur die Änderungssignale werden übernommen.
 4. **Niederschlag:** Änderungen unter 10 % sind laut Klimareport nicht von natürlicher Schwankung zu unterscheiden [dwd-2024-klimareport-mitteldeutschland, S. 27]; die Jahreswerte sind also unsicher, nur die Verschiebung Sommer → Winter unter RCP8.5 ist deutlich.
 
@@ -68,4 +70,4 @@ Bäume, die heute gepflanzt werden, erleben die zweite Jahrhunderthälfte. Ob es
 - Kreisweise Werte für RCP2.6 und RCP4.5 (nur Mitteldeutschland gesamt gefunden).
 - Ein Indikator „Trockentage“ oder klimatische Wasserbilanz je Kreis.
 - Die Thüringer Fachseite „KlimaZukunft Thüringen“ und der zugehörige Vortrag waren wegen Bot-Schutz nicht lesbar.
-- Neuere Projektionen mit CMIP6/SSP-Szenarien für Thüringen nicht gefunden.
+- Neuere Projektionen mit CMIP6/SSP-Szenarien für Thüringen: am 19.12.2026 teilweise gefunden (DWD-Klimaatlas, nur SSP3-7.0, nur Temperatur und Niederschlag, Landesmittel); siehe `klimaprojektionen-cmip6-ssp.md`. Kreiswerte und SSP1-2.6 fehlen weiter.

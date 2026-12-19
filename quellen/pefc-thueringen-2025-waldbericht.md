@@ -40,6 +40,17 @@ Zertifizierungsbericht mit Indikatoren zum Thüringer Wald. Für diesen Block re
 - Klimatrend der letzten 50 Jahre: Erwärmung, am stärksten im Thüringer Becken, schwächer im Mittelgebirge; weniger Niederschlag in der ganzen Vegetationszeit, am stärksten April bis Juni; mehr Trockenperioden im Sommerhalbjahr; weniger Schneetage. Für 2041–2070 nehmen die sommerwarm-(stark) sommertrockenen Klimabereiche (42, 43) zu, die kühleren (24, 25, 33, 34) ab (S. 75, 77).
 - Verbiss in der Verjüngung laut BWI 4: Laubbäume 24,9 %, Nadelbäume 2,5 %, Kiefer 9,2 %, Fichte 2 %, Eiche 26,8 %, Buche 15 % verbissen; sonstige Laubbäume niedriger Lebensdauer 43,7 %, Birke 25,4 % (S. 80, Tab. 14).
 
+**Ergänzung Themenblock „thueringen-zahlen-alltag“ (Runde 2, gelesen am 2026-12-19):**
+
+- Wegedichte nach Tab. 6 (S. 35), Wegeinformationssystem, Kategorien A und B, Stand 24.01.2023:
+  - Bundeswald 380.000 lfm (27 lfm/ha); Landeswald 5.560.000 lfm (27 lfm/ha);
+  - Körperschaftswald 3.570.000 lfm (41 lfm/ha); Privatwald 3.700.000 lfm (14 lfm/ha);
+  - gesamt 13.210.000 lfm auf 555.087 ha (23,8 lfm/ha).
+- Berechnete kostenoptimale Zielwegedichte 25 lfm/ha, von 20 lfm/ha im Thüringer Becken bis 30 lfm/ha im Thüringer Wald (S. 35).
+- Die Wegekategorien sind in der Dienstordnung 2.3, Anlage 2 (Waldwegebau) definiert (S. 34): A = langfristig zu erhaltender Weg der Basiserschließung, B = existierender, langfristig nicht notwendiger Weg, C = geplanter Neubau, D = Anschlussweg außerhalb des Waldes. Die Summe A+B in Tab. 6 enthält also auch Wege, die langfristig nicht gebraucht werden; der Bericht spricht trotzdem von „ganzjährig befahrbaren Waldwegen“ und betont, dass ein direkter Vergleich mit dem Vorbericht nicht möglich ist (S. 34–35; Prüfvermerk 2026-12-19).
+- 2022 bewirtschaftete ThüringenForst vertraglich 95.422 ha Privatwald in 8.004 Verträgen, darunter 108 Sammelverträge mit FBG über 20.400 ha (S. 30).
+- Als Vorgaben genannt (S. 60): „GE 3/2004 Waldbaugrundsätze – einschließlich der Behandlungsrichtlinien der Hauptbaumarten“ und die Forsteinrichtungsanweisung FA 2010.
+
 ## Grenzen
 
 Verbandsbericht im Rahmen der Zertifizierung, keine eigene Erhebung. Der Inhalt des "Hochstuppenerlasses" ist nicht veröffentlicht und konnte nicht geprüft werden.

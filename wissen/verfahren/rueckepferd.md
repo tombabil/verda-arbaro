@@ -2,7 +2,7 @@
 titel: Holzrücken mit Pferden – allein und kombiniert mit Maschinen
 thema: verfahren
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland (Studien Baden-Württemberg, Rheinland-Pfalz; Praxisbeispiel und Förderung Thüringen)
 quellen: [brieger-2021-rueckepferd-vorrueckeraupe, runkel-2022-pferderueckung, thueringenforst-2018-mi-ettersberg-rueckepferde, fsc-2024-umsetzungshilfe-standard-3-1, tmuenf-2025-frl-forst, fva-2025-bewertungsmatrix-holzernte]
 ---
@@ -46,7 +46,7 @@ Rückepferde ziehen gefällte Bäume oder Stammteile über kurze Strecken. Heute
 
 ## Streitpunkte
 
-- **Kosten:** FVA-Studie (Pferd 73 % teurer als Raupe im Mittelblock) gegenüber Rheinland-Pfälzer Beispiel (Pferdeverfahren 29 % teurer als Raupenverfahren, 80 % teurer als 20-m-Harvesterverfahren). Die Systemgrenzen unterscheiden sich: Brieger et al. rechnen nur den Mittelblock im Stangenholz, Runkel das ganze Verfahren bei doppelt so starkem Holz.
+- **Kosten:** FVA-Studie (Pferd 73 % teurer als Raupe im Mittelblock) gegenüber Rheinland-Pfälzer Beispiel (Pferdeverfahren 29 % teurer als Raupenverfahren, 80 % teurer als 20-m-Harvesterverfahren). Die Systemgrenzen unterscheiden sich: Brieger et al. rechnen nur den Mittelblock im Stangenholz, Runkel das ganze Verfahren bei doppelt so starkem Holz. Bei der Prüfung am 19.12.2026 an beiden Tabellen nachgelesen: Die 62,21 €/Fm umfassen motormanuelle Arbeiten (19,54), Motorsägengeld (2,60) und Vorrücken mit Pferd (40,07 €/Fm) für Bäume von 0,12 Efm ohne Rinde und 15 cm BHD, ohne Rücken zur Waldstraße [brieger-2021-rueckepferd-vorrueckeraupe, Tab. 1 S. 61]; die 36 €/Efm sind die Gesamtkosten frei Waldstraße (motormanueller Einschlag, Pferd, Forwarder) bei 0,25 Efm je Baum und 35 Efm/ha [runkel-2022-pferderueckung, Tab. 1 S. 14]. Die beiden Zahlen widersprechen sich also nicht, sie beschreiben verschiedene Teilprozesse und Baumstärken (siehe `../widersprueche-aufgeloest.md`).
 - **Schäden:** 0,4 % (Vorrücken, FVA) gegenüber 5,6 % (Wirth 2007, Sekundärzitat). Unterschiedliche Bestände und Methoden; das Original von Wirth wurde nicht eingesehen.
 - **Wirtschaftlichkeit:** Die FVA-Autoren halten die Raupe für wirtschaftlicher [brieger-2021-rueckepferd-vorrueckeraupe, S. 63]; Runkel ordnet die Rolle des Pferdes zwischen den Extremen „gar nicht“ und „überall“ ein [runkel-2022-pferderueckung, S. 14].
 
@@ -56,7 +56,7 @@ Pferde lohnen sich vor allem dort, wo Boden und Bestand besonders geschont werde
 
 ## Bedeutung für die Simulation
 
-- Pferd als Vorrückeoption bei 40-m-Gassen, nur bis BHD 25 cm; Leistung 1,6 Fm/Std. (Gesamtverfahren), Kosten aus den Kennzahlen `ve-pferd-*`.
+- Pferd als Vorrückeoption bei 40-m-Gassen, nur bis BHD 25 cm; Leistung 1,6 Fm/Std. (Gesamtverfahren), Kosten aus den Kennzahlen `ve-pferd-*`. Rechenwerte: Fällen und Vorrücken im Schwachholz (um 0,12 Efm/Baum) 62 €/Fm ohne Rücken zur Waldstraße; Gesamtverfahren frei Waldstraße bei 0,25 Efm/Baum 36 €/Efm. Nicht mischen.
 - Bodenschaden außerhalb der Gassen ≈ 0; Bestandesschäden niedrig.
 - Förderzuschuss Thüringen als Parameter (bis 31.12.2026).
 - Verfügbarkeit von Pferdebetrieben als knappe Ressource modellieren (Annahme, nicht belegt).

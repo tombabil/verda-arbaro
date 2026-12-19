@@ -2,20 +2,20 @@
 titel: Müll im Wald – wer muss ihn beseitigen?
 thema: alltag
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland (KrWG, BVerwG); Thüringen (ThürWaldG)
-quellen: [bverwg-2026-10-c-7-24, krwg-2026, thuerwaldg-2020]
+quellen: [bverwg-2026-10-c-7-24, krwg-2026, thuerwaldg-2026-amtlich]
 ---
 
 # Müll im Wald – wer muss ihn beseitigen?
 
 ## Kurzfassung
 
-Das Bundesverwaltungsgericht hat im April 2026 entschieden: Wer Wald besitzt, den jeder betreten darf, wird nicht zum „Abfallbesitzer“ von Müll, den Unbekannte dort abladen. Beseitigen muss ihn der öffentlich-rechtliche Entsorgungsträger, also die zuständige Gebietskörperschaft [bverwg-2026-10-c-7-24, Leitsatz, Rn. 12, 16]. Lehnt der Entsorgungsträger ab und räumt der Eigentümer selbst, kann er die Kosten erstattet verlangen [bverwg-2026-10-c-7-24, Rn. 10, 25]. Thüringen verbietet die Waldverunreinigung und ahndet sie mit Bußgeld bis 12.500 € [thuerwaldg-2020, §§ 13, 66 Abs. 1 Nr. 10, Abs. 2]. Der Status ist „umstritten“, weil Behördenauskünfte in Thüringen nach einem Suchergebnis teils noch vom Gegenteil ausgehen (siehe Streitpunkte) und das Landesausführungsgesetz nicht gelesen wurde.
+Das Bundesverwaltungsgericht hat im April 2026 entschieden: Wer Wald besitzt, den jeder betreten darf, wird nicht zum „Abfallbesitzer“ von Müll, den Unbekannte dort abladen. Beseitigen muss ihn der öffentlich-rechtliche Entsorgungsträger, also die zuständige Gebietskörperschaft [bverwg-2026-10-c-7-24, Leitsatz, Rn. 12, 16]. Lehnt der Entsorgungsträger ab und räumt der Eigentümer selbst, kann er die Kosten erstattet verlangen [bverwg-2026-10-c-7-24, Rn. 10, 25]. Thüringen verbietet die Waldverunreinigung und ahndet sie mit Bußgeld bis 12.500 € [thuerwaldg-2026-amtlich, §§ 13, 66 Abs. 1 Nr. 10, Abs. 2]. Der Status ist „umstritten“, weil Behördenauskünfte in Thüringen nach einem Suchergebnis teils noch vom Gegenteil ausgehen (siehe Streitpunkte) und das Landesausführungsgesetz nicht gelesen wurde.
 
 ## Grundlagen
 
-**Begriff.** Waldverunreinigung liegt vor, wenn Gegenstände oder Stoffe, die nicht der Waldbewirtschaftung dienen, im Wald gelagert, zurückgelassen oder eingeleitet werden. Stellt die untere Forstbehörde eine Ablagerung fest, die auch gegen Abfallrecht verstößt, erfasst sie diese und informiert die Abfallbehörde. Das Thüringer Ausführungsgesetz zum Kreislaufwirtschaftsgesetz vom 23.11.2017 bleibt unberührt [thuerwaldg-2020, § 13].
+**Begriff.** Waldverunreinigung liegt vor, wenn Gegenstände oder Stoffe, die nicht der Waldbewirtschaftung dienen, im Wald gelagert, zurückgelassen oder eingeleitet werden. Stellt die untere Forstbehörde eine Ablagerung fest, die auch gegen Abfallrecht verstößt, erfasst sie diese und informiert die Abfallbehörde. Das Thüringer Ausführungsgesetz zum Kreislaufwirtschaftsgesetz vom 23.11.2017 bleibt unberührt [thuerwaldg-2026-amtlich, § 13].
 
 **Pflicht des Entsorgungsträgers.** Öffentlich-rechtliche Entsorgungsträger müssen Abfälle aus Haushalten und Abfälle zur Beseitigung in ihrem Gebiet verwerten oder beseitigen [krwg-2026, § 20 Abs. 1]. Für Fahrzeuge ohne gültige Kennzeichen, die auf öffentlichen Flächen oder außerhalb im Zusammenhang bebauter Ortsteile abgestellt sind, gilt das nach einer Monatsfrist ebenso [krwg-2026, § 20 Abs. 4].
 
@@ -23,7 +23,7 @@ Das Bundesverwaltungsgericht hat im April 2026 entschieden: Wer Wald besitzt, de
 
 ## Zahlen
 
-- Bußgeld für Waldverunreinigung in Thüringen: bis 12.500 € [thuerwaldg-2020, § 66 Abs. 1 Nr. 10, Abs. 2].
+- Bußgeld für Waldverunreinigung in Thüringen: bis 12.500 € [thuerwaldg-2026-amtlich, § 66 Abs. 1 Nr. 10, Abs. 2].
 - Erstattungsbetrag im BVerwG-Fall: 99,59 € (Einzelfall, nicht verallgemeinerbar) [bverwg-2026-10-c-7-24, Rn. 1, 2; Tenor].
 
 ## Streitpunkte

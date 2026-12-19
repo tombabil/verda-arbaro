@@ -1,0 +1,75 @@
+---
+titel: Vertragsnaturschutz und bezahlter Nutzungsverzicht im Wald – Bund (KWM, KWM PLUS) und Thüringen (Waldumweltmaßnahmen)
+thema: oekonomie
+status: belegt
+stand: 2026-12-19
+geltung: Deutschland (Bundesprogramme); Thüringen (Landesrichtlinie Waldumweltmaßnahmen, Staatswald)
+quellen: [bmel-2023-rl-kwm, bmuv-2024-rl-kwm-plus, foerderdatenbank-2026-waldumweltmassnahmen-thueringen, thueringenforst-2020-geschaeftsbericht-2019, hastreiter-2024-tbn-kleinprivatwald-bayern, pefc-thueringen-2025-waldbericht]
+---
+
+# Vertragsnaturschutz und Nutzungsverzicht
+
+Grundinformationen zum KWM und zur Thüringer Förderrichtlinie Forst stehen im Eintrag `wissen/oekonomie/foerderung-thueringen-und-bund.md`. Hier geht es um Programme, die Nutzungsverzicht und ökologische Leistungen bezahlen.
+
+## Kurzfassung
+
+Drei öffentliche Programme bezahlen Thüringer Waldbesitzer für Naturschutzleistungen. (1) Das Bundesprogramm **KWM** zahlt 85 bis 100 €/ha und Jahr für zehn Jahre, wenn ökologische Kriterien auf der ganzen Betriebsfläche eingehalten werden, darunter 5 % Stilllegung für 20 Jahre [bmel-2023-rl-kwm, Nr. 5.4, 2.2.12]. (2) Das Ergänzungsprogramm **KWM PLUS** zahlt mit strengeren Kriterien 160 bis 240 €/ha und Jahr. Dazu kommen individuell berechnete Beträge für die Stilllegung alter Laubwälder (mindestens 120 Jahre) oder für Totholz auf Kalamitätsflächen, gebunden für 20 Jahre [bmuv-2024-rl-kwm-plus, Nr. 5.2, 7.1, Anlage B-1, B-2]. (3) Die Thüringer **Waldumweltmaßnahmen** zahlen in FFH-Waldlebensräumen bis 200 €/ha und Jahr für Hiebsruhe in Altbeständen und, unabhängig von der FFH-Kulisse, bis 130 €/ha für Nieder- und Mittelwald, jeweils mit fünf Jahren Bindung [foerderdatenbank-2026-waldumweltmassnahmen-thueringen, Nr. 2, 4.2, 6.3]. Im Staatswald erstattet das Land ThüringenForst für 1.000 ha Nutzungsverzicht am Possen samt Verwaltung jährlich 295.000 € [thueringenforst-2020-geschaeftsbericht-2019, PDF-S. 23].
+
+## Grundlagen
+
+### Bund: KWM (Richtlinie 2022/2023)
+
+- Die Kriterien gelten auf der ganzen Betriebsfläche: unter anderem kein Kahlschlag ab 0,3 ha, Naturverjüngung vorrangig, fünf Habitatbäume je ha, Totholz bei Sanitärhieben, Rückegassen mindestens 30 m auseinander. Dazu kommen 5 % natürliche Waldentwicklung für 20 Jahre, Pflicht ab 100 ha [bmel-2023-rl-kwm, Nr. 2.2, Anlage].
+- 85 €/ha·a ohne, 100/80/55 €/ha·a gestaffelt mit Stilllegungskriterium. Für die Stilllegungsfläche gibt es in den Jahren 11 bis 20 weitere 100 €/ha [bmel-2023-rl-kwm, Nr. 5.4].
+- Im bayerischen Testbetriebsnetz Kleinprivatwald lag der ausgezahlte Förderzuschuss 2023 über alle Betriebe bei 110 €/ha. Das betrifft alle Förderungen, vor allem Wiederaufforstung, Schadholzbeseitigung und bayerischen Vertragsnaturschutz; KWM hatten nur vier Betriebe beantragt [hastreiter-2024-tbn-kleinprivatwald-bayern, S. 9]. Ein KWM-spezifischer Wert ist das nicht. In Thüringen nahmen laut PEFC rund 100.000 ha Nichtstaatswald teil [pefc-thueringen-2025-waldbericht, S. 88].
+
+### Bund: KWM PLUS (Richtlinie vom 23.12.2024, gültig bis 31.12.2026)
+
+- **Modul A** (ganze Betriebsfläche, 10 Jahre): 240 €/ha·a bis 500 ha, 200 € ab 500 ha, 160 € ab 1.000 ha. Für die 5 % natürliche Waldentwicklung (A-9, Pflicht ab 20 ha) gibt es in den Jahren 11 bis 20 weitere 100 €/ha [bmuv-2024-rl-kwm-plus, Nr. 5.2, Anlage A-9].
+- Die neun Kriterien gelten zusammen auf der ganzen Betriebsfläche: Baumartenwahl, Verjüngung, Waldinnenklima, Bodenzustand, Totholz, Habitatbäume, Wasserrückhaltung, Fremdstofffreiheit und natürliche Waldentwicklung [bmuv-2024-rl-kwm-plus, Nr. 2.3]. Unter anderem sind Kahlschläge über 0,3 ha verboten, ebenso ein Absenken des Kronenschlusses unter 50 % auf mehr als 0,3 ha [ebd., Anlage A-3]. Die genauen Schwellen der übrigen Kriterien (Anlagen A-1, A-2, A-4 bis A-8) habe ich nicht ausgewertet.
+- **Modul B** (Teilflächen, 20 Jahre): B-1 Stilllegung von Beständen ab 120 Jahren mit mindestens 70 % Laubholz, ohne Holzernte seit Veröffentlichung der Richtlinie, ab 1 ha. B-2 50 % des Vorrats auf Kalamitätsflächen als Totholz, ab 1 ha. Die Beträge werden individuell berechnet [bmuv-2024-rl-kwm-plus, Nr. 5.4, Anlage B-1, B-2].
+- Abgezogen werden unter anderem Flächen mit Ausgleichs- und Ersatzmaßnahmen (Ökopunkte) und Flächen, deren Nutzungsverzicht schon anderweitig öffentlich gefördert wird [bmuv-2024-rl-kwm-plus, Nr. 4.1.5.1–4.1.5.4]. Weihnachtsbaum- und Schmuckreisigkulturen sind nicht förderfähig [ebd., Nr. 3.1, 4.1].
+
+### Thüringen: Waldumweltmaßnahmen (Richtlinie vom 24.01.2024, bis 31.12.2027)
+
+- Die FFH-Maßnahmen (Nr. 2.1) gelten nur für Flächen in der Kulisse der Waldlebensraumtypen laut Fachbeitrag Wald zum Natura-2000-Managementplan: bis 50 €/ha·a für den Ausschluss nicht lebensraumtypischer Baumarten, bis 200 €/ha·a für Hiebsruhe oder Nutzungsverzicht in Altbeständen (nur Flächen auf der Planungsliste des Fachbeitrags Wald). Die Nieder- und Mittelwaldförderung (Nr. 2.2, bis 130 €/ha·a) ist nicht an diese Kulisse gebunden, verlangt aber ein von unterer Naturschutzbehörde und Forstministerium bestätigtes Fachkonzept. Bund, Länder und juristische Personen mit mindestens 25 % Kapital in deren Hand sind ausgeschlossen. Die Verpflichtung dauert fünf Jahre, der Antrag geht bis 15. Mai über PORTIA [foerderdatenbank-2026-waldumweltmassnahmen-thueringen].
+
+### Staatswald Thüringen
+
+- Für das 5-%-Ziel beim Nutzungsverzicht wurden 26.187 ha festgelegt, davon 16.769 ha bei ThüringenForst. Für 1.000 ha am Possen erstattet das Land jährlich 295 TEUR für Nutzungsausfall und Verwaltung [thueringenforst-2020-geschaeftsbericht-2019, PDF-S. 23]. Das sind rechnerisch höchstens 295 €/ha·a, die Verwaltungskosten eingeschlossen. Die Rechnung ist meine.
+
+## Zahlen
+
+| Programm | Zahlung | Bindung | Fundstelle |
+|---|---|---|---|
+| KWM (Bund) | 85 bzw. 100/80/55 €/ha·a; Stilllegungsfläche J. 11–20: 100 €/ha | 10 (+10) J. | [bmel-2023-rl-kwm, Nr. 5.4, 5.6] |
+| KWM PLUS Modul A | 240 / 200 / 160 €/ha·a (bis 500 / ab 500 / ab 1.000 ha) | 10 J.; A-9 20 J. | [bmuv-2024-rl-kwm-plus, Nr. 5.2, 7.1] |
+| KWM PLUS A-9, Jahre 11–20 | 100 €/ha·a | – | ebd. |
+| KWM PLUS Modul B | individuell je ha | 20 J. | ebd., Nr. 5.4 |
+| KWM PLUS Mindestauszahlung | 300 € je Antrag und Jahr | – | ebd., Nr. 5.5 |
+| Thüringen WUM 2.1 a (Baumarten) | bis 50 €/ha·a | 5 J. | [foerderdatenbank-2026-waldumweltmassnahmen-thueringen] |
+| Thüringen WUM 2.1 b (Hiebsruhe Altbestände) | bis 200 €/ha·a | 5 J. | ebd. |
+| Thüringen WUM 2.2 (Nieder-/Mittelwald) | bis 130 €/ha·a | 5 J. | ebd. |
+| Landeserstattung Possen (1.000 ha) | 295 TEUR/a | laufend | [thueringenforst-2020-geschaeftsbericht-2019, PDF-S. 23] |
+
+## Streitpunkte
+
+- **Höhe der Zahlungen:** Die Programme zahlen deutlich weniger als die hessische Ökopunkte-Beispielrechnung (siehe `oekokonto-ausgleich.md`), dafür mit kürzerer Bindung und sicherer Auszahlung. Ob die Sätze die entgangene Holznutzung ausgleichen, hängt vom Bestand ab. Eine Vergleichsstudie habe ich nicht gelesen.
+- **Laufzeit der Programme:** KWM PLUS ist bis 31.12.2026 befristet [bmuv-2024-rl-kwm-plus, Nr. 10.2], die Thüringer Richtlinie bis 31.12.2027 [foerderdatenbank-2026-waldumweltmassnahmen-thueringen]. Ob es Nachfolger gibt, ist offen.
+
+## Bedeutung für Waldbesitzer
+
+- KWM und KWM PLUS verlangen, dass die Kriterien auf der ganzen Betriebsfläche gelten. Das betrifft alle Hiebe (keine Kahlschläge über 0,3 ha), auch die Brennholznutzung und den Nieder- oder Mittelwald.
+- Kombinationen sind eingeschränkt: Ökopunkte schließen alles aus, und Doppelförderung derselben Leistung wird gekürzt [bmel-2023-rl-kwm, Nr. 5.5; bmuv-2024-rl-kwm-plus, Nr. 5.3].
+- Die Thüringer FFH-Waldumweltförderung (Nr. 2.1) kommt nur innerhalb der FFH-Kulisse in Frage; die Kulisse lässt sich bei ThüringenForst oder über die Fachbeiträge Wald prüfen. Nieder- und Mittelwald wird auch außerhalb gefördert.
+
+## Bedeutung für die Simulation
+
+- Förderoptionen als Verträge mit Laufzeit, jährlicher Zahlung je ha und Auflagen (Kahlschlagverbot, Habitatbäume, Stilllegungsfläche). Die Werte stehen in `wissen/zahlen/betriebsformen-versicherung-einnahmen.json`.
+- Ausschlussregeln: Ökopunkte auf einer Fläche bedeuten keine KWM-, KWM-PLUS- oder WUM-Förderung auf dieser Fläche.
+
+## Offene Fragen
+
+- Die Berechnungsanlage für KWM PLUS Modul B (€/ha nach Baumart und Vorrat).
+- Die exakten Thüringer WUM-Sätze aus Anlage 3 der Richtlinie und ob derzeit Erstanträge angenommen werden.
+- Ob KWM PLUS über 2026 hinaus verlängert wird.

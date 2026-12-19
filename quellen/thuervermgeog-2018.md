@@ -1,6 +1,6 @@
 ---
 id: thuervermgeog-2018
-titel: Thüringer Gesetz über das amtliche Vermessungswesen und das Geoinformationswesen (ThürVermGeoG), zuletzt geändert durch Art. 42 des Gesetzes vom 18.12.2018 (GVBl. S. 731, 760)
+titel: Thüringer Gesetz über das amtliche Vermessungswesen und das Geoinformationswesen (ThürVermGeoG), zuletzt geändert durch Art. 51 des Gesetzes vom 2.7.2024 (GVBl. S. 277, 291); zuerst gelesen in der Fassung nach Art. 42 G v. 18.12.2018
 autoren: Freistaat Thüringen (Gesetzgeber)
 jahr: 2018
 art: gesetz
@@ -10,7 +10,7 @@ abgerufen: 2026-12-18
 zugang: frei
 lizenz: gemeinfrei
 uebernahme: woertlich-erlaubt
-verlaesslichkeit: mittel
+verlaesslichkeit: hoch
 ---
 
 Gesetzestext (amtliches Werk). Verlässlichkeit „mittel“, weil nur über einen nicht amtlichen Anbieter lesbar; das amtliche Portal war mit den verfügbaren Werkzeugen nicht abrufbar.
@@ -30,3 +30,7 @@ Verfahren bei Grenzfeststellung, Grenzwiederherstellung und Abmarkung (Setzen vo
 ## Grenzen
 
 Änderungen nach Juni 2023 nicht geprüft (z. B. Neufassung des Berufsrechts der Öffentlich bestellten Vermessungsingenieure, GVBl. 6/2024 S. 98). Keine Rechtsberatung.
+
+Prüfvermerk 19.12.2026 (Themenblock recht-thueringen-amtlich): Die amtliche Gesamtausgabe (https://landesrecht.thueringen.de/perma?d=jlr-NNLTH000038EF, Stand: zuletzt geändert durch Art. 51 G v. 2.7.2024, GVBl. S. 277, 291) nennt in § 33 Abs. 2 unverändert Geldbußen bis 50.000 € (Abs. 1 Nr. 1) und bis 20.000 € (Nr. 2 bis 5). Andere Paragrafen wurden nicht abgeglichen.
+
+Prüfvermerk 19.12.2026 (unabhängige Prüfung Themenblock recht-thueringen-amtlich): §§ 10, 13, 14, 25 und 33 wurden in der amtlichen Gesamtausgabe (Stand Art. 51 G v. 2.7.2024) gelesen; die Kernaussagen stimmen mit dem geltenden Wortlaut überein (§ 10 Abs. 4 Satz 6: Anerkennung, wenn binnen eines Monats nach Bekanntgabe keine Einwendungen; § 13 Abs. 3 Grenzfeststellungsvertrag; § 25 Abs. 1–3; § 33 Abs. 1 Nr. 3–5, Abs. 2). Deshalb Titel auf die geltende Fassung und Verlässlichkeit auf „hoch“ gesetzt.

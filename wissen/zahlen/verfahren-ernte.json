@@ -772,8 +772,8 @@
   "geltung": "Rheinland-Pfalz, Beispielbestand 0,25 Efm/Baum, 35 Efm/ha",
   "quelle": "runkel-2022-pferderueckung",
   "fundstelle": "Tab. 1, S. 14",
-  "status": "umstritten",
-  "anmerkung": "Mehrkosten 560 €/ha; abweichend von Brieger et al. 2021"
+  "status": "schaetzung",
+  "anmerkung": "Gesamtverfahren frei Waldstraße; Mehrkosten gegenüber Harvester + Forwarder (20 m) 560 €/ha. Kein Widerspruch zu ve-pferd-kosten-gesamt (dort nur Fällen und Vorrücken im Stangenholz, 0,12 Efm/Baum). Quelle ist Fachpresse mit Daten des Forstlichen Bildungszentrums Rheinland-Pfalz. Geprüft 19.12.2026"
  },
  {
   "id": "ve-komb-mehraufwand-vorlieferung",
@@ -844,8 +844,8 @@
   "geltung": "Baden-Württemberg, Fichten-Stangenholz ca. 20 Jahre, 40-m-Gassen, Vollbäume ca. 0,12–0,13 Efm",
   "quelle": "brieger-2021-rueckepferd-vorrueckeraupe",
   "fundstelle": "Tab. 1, S. 61",
-  "status": "umstritten",
-  "anmerkung": "davon Vorrücken 40,07 €/Fm; abweichend von Runkel 2022"
+  "status": "belegt",
+  "anmerkung": "davon motormanuelle Arbeiten 19,54, Motorsägengeld 2,60, Vorrücken 40,07 €/Fm; ohne Rücken zur Waldstraße. Kein Widerspruch zu ve-pferd-runkel-gesamt-40m (andere Systemgrenze: Gesamtverfahren frei Waldstraße, doppelt so starke Bäume). Geprüft 19.12.2026"
  },
  {
   "id": "ve-pferd-kostensatz",
@@ -2195,7 +2195,7 @@
   "quelle": "schmidt-2016-forstlicher-wegebau-sachsen",
   "fundstelle": "S. 2",
   "status": "umstritten",
-  "anmerkung": "Kalkulationshilfe umfasst die Bauschritte 1–5 (Planum, Graben, Tragfähigkeitsprüfung, Schichtaufbau, Anschlüsse) ohne Durchlassrohre; 17,50 bei 10 cm, 35 bei 20 cm Aufbau; 2022 werden 60–100 €/lfm genannt"
+  "anmerkung": "Kalkulationshilfe: Flächensatz 5 €/m² je 10 cm Schichtaufbau, umgerechnet auf 3,5 m Breite; umfasst die Bauschritte 1–5 (Planum, Graben, Tragfähigkeitsprüfung, Schichtaufbau, Anschlüsse) ohne Durchlassrohre; 17,50 bei 10 cm, 35 bei 20 cm, 52,50 bei 30 cm Aufbau. Kein bloßer Materialsatz: gilt laut Quelle für alle Bauschritte 1–5, aber ohne Durchlassrohre, Planung und Preisstand nach 2016; für die Simulation als günstige Untergrenze verwenden (korrigiert bei der Prüfung 19.12.2026). 2022 werden für die Anlage 60–100 €/lfm genannt (ve-weg-neubau-praxis). Geprüft 19.12.2026"
  },
  {
   "id": "ve-weg-neubau-praxis",
@@ -2209,7 +2209,9 @@
   "geltung": "Sachsen",
   "quelle": "helbig-2022-pflege-holzabfuhrwege",
   "fundstelle": "S. 2",
-  "status": "umstritten"
+  "status": "schaetzung",
+  "wert": 80,
+  "anmerkung": "„keine Seltenheit“, ohne Aufschlüsselung; Autor ist Referent der Förder-Bewilligungsstelle bei Sachsenforst. Wert 80 = Mitte der Spanne, empfohlener Rechenwert für den Neubau (Begründung in widersprueche-aufgeloest.md). Geprüft 19.12.2026"
  },
  {
   "id": "ve-weg-pflege-ueberfahrt",

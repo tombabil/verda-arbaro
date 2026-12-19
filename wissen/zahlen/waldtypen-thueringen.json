@@ -687,7 +687,7 @@
   "quelle": "ffk-gotha-2024-bwi4-thueringen",
   "fundstelle": "S. 5",
   "status": "schaetzung",
-  "anmerkung": "'rund'; Bezugsjahr aus Erscheinungsjahr abgeleitet"
+  "anmerkung": "„rund“; Stand nach Abschluss der BWI-Außenaufnahmen (Bericht 2024), Stichtag nicht genannt. Gleiche kumulative Fernerkundungsauswertung wie kalamitaetsflaeche-2025-th (klima-schaeden.json, 127.000 ha, Stand 08/2025), die für die Simulation maßgeblich ist. Geprüft 19.12.2026"
  },
  {
   "id": "wt-schadflaeche-wiederbewaldung",
@@ -710,7 +710,9 @@
   "geltung": "Thüringer Wald",
   "quelle": "huth-2020-wiederbewaldung-kyrill",
   "fundstelle": "S. 12",
-  "status": "belegt"
+  "status": "belegt",
+  "verweis": "klima-schaeden.json#kyrill-kahlflaeche-th",
+  "anmerkung": "Dublette; maßgeblich ist kyrill-kahlflaeche-th (klima-schaeden.json). Zusammengeführt 19.12.2026"
  },
  {
   "id": "wt-klima-schmuecke-temperatur",
@@ -1325,7 +1327,7 @@
  },
  {
   "id": "wt-hainich-waldflaeche",
-  "groesse": "Waldfläche Höhenzug Hainich",
+  "groesse": "Waldfläche Höhenzug Hainich (Angabe Universität Göttingen, ohne Abgrenzung)",
   "wert": 15000,
   "einheit": "ha",
   "bezugsjahr": 2026,
@@ -1333,7 +1335,7 @@
   "quelle": "uni-goettingen-2026-hainich-untersuchungsgebiet",
   "fundstelle": "Abschnitt Wald",
   "status": "umstritten",
-  "anmerkung": "'etwa'; die Nationalpark-Website (Seite Nationalpark) nennt für den Hainich 130 km² Fläche als größtes zusammenhängendes Laubwaldgebiet Deutschlands – Abweichung zu rund 150 km² nicht aufgelöst"
+  "anmerkung": "'etwa'; Abgrenzung unklar. Nationalpark-Website: 130 km² Fläche. FFH-/Vogelschutzgebiet Hainich 15.023 ha (geo-flaeche-ffh-hainich), darin 12.217 ha Holzboden und 2.162 ha forstlich erfasster Nichtholzboden (widersprueche.json, wid-hainich-ffh-holzboden). Die 15.000 ha entsprechen damit etwa dem ganzen Natura-2000-Gebiet einschließlich Offenland, nicht der bestockten Fläche. Für die Simulation die Holzbodenfläche verwenden. Geprüft 19.12.2026, siehe widersprueche-aufgeloest.md"
  },
  {
   "id": "wt-hainich-pilzarten",
@@ -1749,7 +1751,8 @@
   "geltung": "Thüringer Wald",
   "quelle": "huth-2020-wiederbewaldung-kyrill",
   "fundstelle": "S. 12",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "Maßgebliche Kennzahl; Dublette fichte-zielstammzahl-sturmflaeche (klima-schaeden.json) verweist hierher. Empfehlung früher Pflege auf Sturmflächen in den Hochlagen des Thüringer Waldes"
  },
  {
   "id": "wt-bergahorn-anteil-hochlagen",

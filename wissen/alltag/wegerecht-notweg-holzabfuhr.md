@@ -2,16 +2,16 @@
 titel: Zufahrt, Notweg, Dienstbarkeiten und Holzabfuhr über fremde Grundstücke
 thema: alltag
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland (BGB), Thüringen (ThürWaldG)
-quellen: [bgb-2026, thuerwaldg-2020, bgh-2012-vi-zr-311-11]
+quellen: [bgb-2026, thuerwaldg-2026-amtlich, bgh-2012-vi-zr-311-11]
 ---
 
 # Zufahrt, Notweg, Dienstbarkeiten und Holzabfuhr über fremde Grundstücke
 
 ## Kurzfassung
 
-Viele kleine Waldstücke haben keinen eigenen Anschluss an einen öffentlichen Weg. Das Bundesrecht kennt dafür drei Wege: den gesetzlichen Notweg gegen Geldrente [bgb-2026, § 917], die vertraglich bestellte und im Grundbuch eingetragene Grunddienstbarkeit [bgb-2026, §§ 1018–1020] und die beschränkte persönliche Dienstbarkeit zugunsten einer Person, etwa eines Leitungsbetreibers [bgb-2026, § 1090]. Thüringen ergänzt das für den Wald: Ist das Fällen oder Abfahren von Holz sonst nicht oder nur mit unverhältnismäßigem Nachteil möglich, muss der Eigentümer oder Nutzungsberechtigte eines fremden (nicht notwendig angrenzenden) Waldgrundstücks die notwendige Benutzung gegen Schadenersatz gestatten, auch seiner Wege; ohne Einigung entscheidet die untere Forstbehörde [thuerwaldg-2020, § 26 Abs. 2].
+Viele kleine Waldstücke haben keinen eigenen Anschluss an einen öffentlichen Weg. Das Bundesrecht kennt dafür drei Wege: den gesetzlichen Notweg gegen Geldrente [bgb-2026, § 917], die vertraglich bestellte und im Grundbuch eingetragene Grunddienstbarkeit [bgb-2026, §§ 1018–1020] und die beschränkte persönliche Dienstbarkeit zugunsten einer Person, etwa eines Leitungsbetreibers [bgb-2026, § 1090]. Thüringen ergänzt das für den Wald: Ist das Fällen oder Abfahren von Holz sonst nicht oder nur mit unverhältnismäßigem Nachteil möglich, muss der Eigentümer oder Nutzungsberechtigte eines fremden (nicht notwendig angrenzenden) Waldgrundstücks die notwendige Benutzung gegen Schadenersatz gestatten, auch seiner Wege; ohne Einigung entscheidet die untere Forstbehörde [thuerwaldg-2026-amtlich, § 26 Abs. 2].
 
 ## Grundlagen
 
@@ -21,13 +21,13 @@ Viele kleine Waldstücke haben keinen eigenen Anschluss an einen öffentlichen W
 
 **Beschränkte persönliche Dienstbarkeit (§ 1090 BGB).** Gleicher Inhalt, aber zugunsten einer bestimmten Person oder Firma. So werden typischerweise Leitungsrechte für Strom, Gas oder Wasser gesichert; die Pflicht zur schonenden Ausübung gilt entsprechend [bgb-2026, § 1090]. Wie breit Schutzstreifen sind und wie hoch Entschädigungen ausfallen, steht nicht im Gesetz, sondern in den einzelnen Verträgen (hier nicht recherchiert, siehe offene Fragen).
 
-**Holzabfuhr über Nachbarwald (§ 26 Abs. 2 ThürWaldG).** Diese Thüringer Sonderregel belastet nur fremde Waldgrundstücke, nicht Äcker oder Wiesen. Die Duldungspflicht umfasst auch vorhandene befestigte und unbefestigte Wege. Der Nachbar hat Anspruch auf Ersatz entstandener Schäden und kann vorab eine Sicherheitsleistung in Höhe des voraussichtlichen Schadens verlangen [thuerwaldg-2020, § 26 Abs. 2]. Bei Gemengelage (ineinander verschachtelte Kleinparzellen) müssen die Besitzer ihre jährlichen Wirtschaftsmaßnahmen abstimmen; ohne Einigung entscheidet die untere Forstbehörde [thuerwaldg-2020, § 26 Abs. 4].
+**Holzabfuhr über Nachbarwald (§ 26 Abs. 2 ThürWaldG).** Diese Thüringer Sonderregel belastet nur fremde Waldgrundstücke, nicht Äcker oder Wiesen. Die Duldungspflicht umfasst auch vorhandene befestigte und unbefestigte Wege. Der Nachbar hat Anspruch auf Ersatz entstandener Schäden und kann vorab eine Sicherheitsleistung in Höhe des voraussichtlichen Schadens verlangen [thuerwaldg-2026-amtlich, § 26 Abs. 2]. Bei Gemengelage (ineinander verschachtelte Kleinparzellen) müssen die Besitzer ihre jährlichen Wirtschaftsmaßnahmen abstimmen; ohne Einigung entscheidet die untere Forstbehörde [thuerwaldg-2026-amtlich, § 26 Abs. 4].
 
-**Forstwege.** Neubau, wesentlicher Ausbau und Instandsetzung mit standortfremdem Material müssen der unteren Forstbehörde angezeigt werden. Die Behörde kann Unterhaltung oder Neubau anordnen (gegen Entschädigung). Wer einen Weg gemeinsam nutzt, kann die Unterhaltungskosten privatrechtlich aufteilen [thuerwaldg-2020, § 25 Abs. 2 und 3]. Forstwege sind keine öffentlichen Straßen, solange sie nicht förmlich gewidmet sind; das hat der BGH für die Haftungsfrage ausdrücklich festgehalten [bgh-2012-vi-zr-311-11, Rn. 15–17].
+**Forstwege.** Neubau, grundhafter Ausbau und Instandsetzung mit Fremdmaterial müssen der unteren Forstbehörde vor Beginn angezeigt werden [thuerwaldg-2026-amtlich, § 25 Abs. 2]. Liegt die Erschließung im öffentlichen Interesse, kann die Behörde Unterhaltung oder Neubau anordnen (gegen Entschädigung); Waldbesitzer und Dritte, die land-, forst- oder fischereiwirtschaftliche Vorteile von dem Weg haben, können dann privatrechtlich in angemessenem Umfang an den Unterhaltungskosten beteiligt werden [thuerwaldg-2026-amtlich, § 25 Abs. 3]. Eine allgemeine Kostenteilungsregel für gemeinsam genutzte Wege enthält das Waldgesetz nicht. Forstwege sind keine öffentlichen Straßen, solange sie nicht förmlich gewidmet sind; das hat der BGH für die Haftungsfrage ausdrücklich festgehalten [bgh-2012-vi-zr-311-11, Rn. 15–17].
 
 ## Zahlen
 
-Das Gesetz nennt keine Beträge. Die Höhe der Notwegrente richtet sich nach dem Einzelfall. Eine Kennzahl für die Simulation gibt es deshalb nur als Bußgeldrahmen: Wer Wegebau nicht anzeigt, riskiert bis 12.500 € [thuerwaldg-2020, § 66 Abs. 1 Nr. 20, Abs. 2].
+Das Gesetz nennt keine Beträge. Die Höhe der Notwegrente richtet sich nach dem Einzelfall. Eine Kennzahl für die Simulation gibt es deshalb nur als Bußgeldrahmen: Wer Wegebau nicht anzeigt, riskiert bis 12.500 € [thuerwaldg-2026-amtlich, § 66 Abs. 1 Nr. 20, Abs. 2].
 
 ## Streitpunkte
 

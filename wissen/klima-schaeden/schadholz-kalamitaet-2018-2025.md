@@ -2,9 +2,9 @@
 titel: Schadholz und Kahlflächen nach Dürre und Borkenkäfer 2018–2025
 thema: klima-schaeden
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland und Thüringen
-quellen: [destatis-2026-schadholz-zeitreihe, destatis-2026-pm-holzeinschlag-2025, destatis-2025-pm-holzeinschlag-2024, destatis-2021-pm-holzeinschlag-2020, tls-2026-schadholz-ursachen, tls-2020-pm-holzeinschlag-2019, tls-2024-pm-holzeinschlag-2023, tls-2025-pm-holzeinschlag-2024, thueringenforst-2025-waldschutzinfo-buchdrucker, thueringenforst-2026-waldschutzinfo-buchdrucker, thueringenforst-2020-geschaeftsbericht-2019, thonfeld-2022-kronendachverlust, arenhoevel-2017-fichte-thueringen, thuerwaldg-2020]
+quellen: [destatis-2026-schadholz-zeitreihe, destatis-2026-pm-holzeinschlag-2025, destatis-2025-pm-holzeinschlag-2024, destatis-2021-pm-holzeinschlag-2020, tls-2026-schadholz-ursachen, tls-2020-pm-holzeinschlag-2019, tls-2024-pm-holzeinschlag-2023, tls-2025-pm-holzeinschlag-2024, thueringenforst-2025-waldschutzinfo-buchdrucker, thueringenforst-2026-waldschutzinfo-buchdrucker, thueringenforst-2020-geschaeftsbericht-2019, thonfeld-2022-kronendachverlust, arenhoevel-2017-fichte-thueringen, thuerwaldg-2026-amtlich, ffk-gotha-2024-bwi4-thueringen, thueringenforst-2026-forstliche-geodaten]
 ---
 
 # Schadholz und Kahlflächen nach Dürre und Borkenkäfer 2018–2025
@@ -65,16 +65,17 @@ Die Werte 2020–2025 stammen aus [tls-2026-schadholz-ursachen, Tabelle NT000542
 ### Kahlflächen
 
 - Deutschland, Januar 2018 bis April 2021: 501.361 ha Kronendachverlust (4,9 % der Waldfläche), ermittelt aus Satellitenbildern. Gezählt werden geräumte Flächen und Flächen mit abgestorbenen, noch stehenden Bäumen [thonfeld-2022-kronendachverlust, S. 8]. Eine Stichprobenschätzung ergibt 643.735 ± 120.726 ha [thonfeld-2022-kronendachverlust, S. 14, Tab. 2].
-- Thüringen, Stand August 2025: etwa 127.000 ha Kalamitätsflächen, 24 % der Holzbodenfläche, überwiegend frühere Fichtenbestände [thueringenforst-2025-waldschutzinfo-buchdrucker, Abschnitt Kalamitätsflächen].
+- Thüringen, Stand August 2025: etwa 127.000 ha Kalamitätsflächen, 24 % der Holzbodenfläche, überwiegend frühere Fichtenbestände [thueringenforst-2025-waldschutzinfo-buchdrucker, Abschnitt Kalamitätsflächen]. Dieselbe kumulative Fernerkundungsauswertung ergab zum 31.07.2022 etwa 76.600 ha und nach Abschluss der BWI-Außenaufnahmen rund 120.000 ha Schadfläche im Oberholz, davon 79 % in Wiederbewaldung [ffk-gotha-2024-bwi4-thueringen, S. 4–5]. Die drei Werte sind eine Zeitreihe, kein Widerspruch. Maßgeblicher Wert für die Simulation: 127.000 ha (Stand 08/2025).
 
 ## Streitpunkte
 
 - **Wie groß ist die Schadfläche?** Für Deutschland stehen drei Zahlen nebeneinander: 501.361 ha aus der Pixelzählung, 643.735 ± 120.726 ha aus der Stichprobe und eine amtlich genannte Wiederbewaldungsfläche von etwa 295.000 ha [thonfeld-2022-kronendachverlust, S. 8, 14, 15]. Die Unterschiede ergeben sich aus der Methode und aus dem, was gezählt wird (Kronendachverlust oder aufzuforstende Fläche). Laub- und Mischwaldverluste werden aus dem All eher unterschätzt [thonfeld-2022-kronendachverlust, Diskussion].
+- **Thüringer Schadfläche: 127.000, 120.000 oder 150.139 ha?** (geprüft 19.12.2026, siehe `../widersprueche-aufgeloest.md`) 76.600 ha (07/2022), rund 120.000 ha (2024) und 127.000 ha (08/2025) stammen aus derselben kumulativen Satellitenauswertung zu verschiedenen Stichtagen [ffk-gotha-2024-bwi4-thueringen, S. 4–5; thueringenforst-2025-waldschutzinfo-buchdrucker, Abschnitt Kalamitätsflächen]. Die 150.139 ha sind eine eigene Summe über den offenen Schadflächen-Datensatz (01.07.2019–31.03.2025): Er erfasst alle abgestorbenen oder geräumten Flächen unabhängig von Baumart und Ursache bis hinunter zu einzelnen 10-m-Pixeln; die Polygone überlappen sich nicht (eigene Prüfung), 17.055 ha liegen in Polygonen bis 0,25 ha [thueringenforst-2026-forstliche-geodaten, WALDSCHAEDEN]. Die Summe misst also etwas anderes als die „Kalamitätsfläche“ und taugt nur für die räumliche Lage der Schäden.
 - **Befallsmeldung oder Einschlagsstatistik?** Für das Kalenderjahr 2024 meldete ThüringenForst etwa 3,5 Mio. Fm Buchdrucker-Befall [thueringenforst-2025-waldschutzinfo-buchdrucker, Abschnitt Befallsentwicklung]. Die Statistik weist 4,27 Mio. m³ Insekten-Schadholz aus [tls-2026-schadholz-ursachen, Tabelle NT000542]. Gemessen wird Verschiedenes: neuer Befall gegenüber geerntetem Holz, mit unterschiedlichen Zeiträumen und Maßeinheiten.
 
 ## Bedeutung für Waldbesitzer
 
-Schadjahre kommen gehäuft. Nach 2018 lag der Schadholzanteil in Thüringen jahrelang bei über 80 % des Einschlags [tls-2024-pm-holzeinschlag-2023; tls-2025-pm-holzeinschlag-2024]. Wer Fichte besitzt, muss mit mehreren Jahren ungeplanter Ernte rechnen, oft zu schlechten Preisen (siehe Ereignis `ereignis-duerre-borkenkaefer-2018-2022`). Nach § 23 ThürWaldG müssen Schadflächen binnen sechs Jahren wieder bewaldet sein; standortgerechte Naturverjüngung genügt [thuerwaldg-2020, § 23 Abs. 1].
+Schadjahre kommen gehäuft. Nach 2018 lag der Schadholzanteil in Thüringen jahrelang bei über 80 % des Einschlags [tls-2024-pm-holzeinschlag-2023; tls-2025-pm-holzeinschlag-2024]. Wer Fichte besitzt, muss mit mehreren Jahren ungeplanter Ernte rechnen, oft zu schlechten Preisen (siehe Ereignis `ereignis-duerre-borkenkaefer-2018-2022`). Nach § 23 ThürWaldG müssen Schadflächen binnen sechs Jahren wieder bewaldet sein; standortgerechte Naturverjüngung genügt [thuerwaldg-2026-amtlich, § 23 Abs. 1].
 
 ## Bedeutung für die Simulation
 

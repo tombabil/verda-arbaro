@@ -26,3 +26,5 @@ Beleg für die befristete Vorverlegung der Jagdzeit auf Rehböcke und Schmalrehe
 ## Grenzen
 
 Befristete Regel; ob sie verlängert wird, war am Abrufdatum nicht ersichtlich.
+
+Prüfvermerk 19.12.2026 (Themenblock recht-thueringen-amtlich): Im amtlichen Portal bestätigt (https://landesrecht.thueringen.de/perma?d=jlr-NNLTH00003FA8): Geltung vom 31.03.2022 bis 31.03.2027; eine Verlängerung war am 19.12.2026 nicht ersichtlich.

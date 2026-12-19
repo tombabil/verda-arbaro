@@ -2,7 +2,7 @@
 titel: Waldzustandserhebung – Kronenzustand in Deutschland und Thüringen
 thema: klima-schaeden
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-19
 geltung: Deutschland und Thüringen
 quellen: [bmleh-2026-wze-2025, bmel-2025-wze-2024, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-2024-waldschutzinfo-eichenprachtkaefer]
 ---
@@ -51,7 +51,7 @@ Quellen: [bmel-2025-wze-2024, Ländertabelle; bmleh-2026-wze-2025, S. 71, Tab. 1
 
 ## Streitpunkte
 
-- **Deutschland 2025: 33 % oder 35 %?** Die Ländertabelle des Bundesberichts nennt 33 % (−2 Punkte), die Anhangtabelle 35 % [bmleh-2026-wze-2025, S. 71 und S. 56–57]. Vermutlich liegt der Unterschied an den Netzen (Länder- gegenüber Bundesnetz). Erklärt wird er im Bericht nicht.
+- **Deutschland 2025: 33 % oder 35 %, Buche 35 % oder 38 %?** (geprüft 19.12.2026, siehe `../widersprueche-aufgeloest.md`) Die Zeile „Deutschland“ der Ländertabelle nennt alle Baumarten 33 % (−2 Punkte), Fichte 38 %, Kiefer 26 %, Buche 35 % (−5), Eiche 52 % [bmleh-2026-wze-2025, S. 71, Tab. 10]. Das vom Thünen-Institut auf dem bundesweiten 8 × 8-km-Netz berechnete Bundesergebnis lautet dagegen übereinstimmend in Zusammenfassung, Anhangtabellen und Genauigkeitstabelle: alle Baumarten 35 % (35,5 ± 0,7), Fichte 38 % (37,7 ± 1,5), Kiefer 31 % (31,2 ± 1,2), Buche 38 % (37,8 ± 1,6), Eiche 51 % (50,6 ± 2,2) [bmleh-2026-wze-2025, S. 6–7, S. 9, S. 56–57, S. 73, Tab. 11]. Beide Tabellen sind als Flächenanteile überschrieben; der Bericht erklärt die Abweichung nicht. Die Ländertabelle beruht auf den Landesergebnissen mit eigenen, teils verdichteten Netzen (2 × 2 bis 16 × 16 km) und fußnotierten Verdichtungen [bmleh-2026-wze-2025, S. 70–71]; ihre Deutschland-Zeile ist daher als Vergleichsmaßstab für die Länderzeilen zu lesen, nicht als Bundesergebnis. **Entscheidung:** Für Deutschland gelten 35 % und für die Buche 38 % (Bundesergebnis mit Standardfehler); wer Thüringen mit dem Bund vergleicht, vergleicht innerhalb der Ländertabelle (Thüringen 41 % gegenüber 33 %).
 - **Thüringen 2024: 48 % oder 36,6 %?** Ein Suchmaschinen-Auszug nannte für den Thüringer Landesbericht 36,6 %. Die Quelle selbst war nicht abrufbar (Zugangssperre). Gesichert ist hier nur der Bundesbericht mit 48 % [bmel-2025-wze-2024, Ländertabelle].
 - **Sinkende Fichtenwerte sind keine Erholung.** Abgestorbene Altfichten der Stichprobe werden durch jüngere Bäume ersetzt. Das senkt Verlichtung und Absterberate rechnerisch [bmleh-2026-wze-2025, S. 7].
 - Der Wechsel auf das dichtere 8 × 8-km-Netz 2025 schränkt den Vergleich mit den Vorjahren ein [bmleh-2026-wze-2025, S. 9].

@@ -28,3 +28,5 @@ Was als „waldbedrohende Forstschutzsituation“ gilt (z. B. Borkenkäfer-Masse
 ## Grenzen
 
 Nicht amtliche Grundfassung plus amtliche Änderung 2025. Keine Rechtsberatung.
+
+Prüfvermerk 19.12.2026 (Themenblock recht-thueringen-amtlich): Gegen die amtliche Gesamtausgabe geprüft (https://landesrecht.thueringen.de/perma?d=jlr-NNLTH000037F4, Stand: zuletzt geändert durch Art. 4 G v. 30.12.2025, GVBl. S. 49, 52). § 1 Abs. 3 und § 2 Abs. 2 (Landesanteil soll grundsätzlich 75 % nicht übersteigen, vollständige Kostenübernahme in begründeten Ausnahmefällen) stimmen überein. Hinweis: § 2 Abs. 1 der Verordnung verweist für die Kostenbeteiligung des Landes noch auf „§ 11 Abs. 5 Satz 4 ThürWaldG“; im geltenden Gesetz steht die Kostentragung der Waldbesitzer in Satz 4 und die Übernahme durch das Land in Satz 5 (siehe `thuerwaldg-2026-amtlich`). Nur beschrieben, nicht ausgelegt.

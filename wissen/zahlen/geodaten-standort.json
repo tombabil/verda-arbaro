@@ -1564,7 +1564,7 @@
     "quelle": "tlubn-2025-rekis-klimasteckbriefe",
     "fundstelle": "jeweils S. 1",
     "status": "umstritten",
-    "anmerkung": "Widerspricht den Tabellenwerten 2021–2050 (+1,8 bis +1,9 K); Bezug der Titelzahl nicht erklärt"
+    "anmerkung": "Wahrscheinlich anderer Zeitbezug: Die Titelzahl entspricht in allen sechs gelesenen Kreisen der linearen Interpolation zwischen den Tabellenmitteln 2021–2050 und 2071–2100 auf das Jahr 2050 (eigene Rechnung 19.12.2026), also der Erwärmung im Jahr 2050 gegenüber 1961–1990; die Tabelle nennt das Mittel 2021–2050 (+1,8 bis +1,9 K). Vom TLUBN nicht bestätigt. Für die Simulation die Tabellenmittel verwenden"
   },
   {
     "id": "geo-flaeche-ffh-thueringen",
@@ -1632,7 +1632,7 @@
     "quelle": "tlubn-2026-schutzgebiete-datensatz",
     "fundstelle": "Ebene Nationalpark, eigene Berechnung",
     "status": "belegt",
-    "anmerkung": "Gesetz nennt ca. 7.520 ha (§ 2 ThürNPHG, Fassung Stand 28.06.2015); Polygon bei der Prüfung 2026-12-18 nachgerechnet"
+    "anmerkung": "Gesetz nennt seit 2019 „etwa 7.500 Hektar“ (gvbl-th-2019-nr9-naturschutzrecht, S. 340; vorher ca. 7.520 ha nach § 2 ThürNPHG, Fassung Stand 28.06.2015); Polygon bei der Prüfung 2026-12-18 nachgerechnet und 2026-12-19 bestätigt (7.511,5 ha). Empfohlener Rechenwert für Flächenbezüge der Simulation (Begründung in widersprueche-aufgeloest.md)"
   },
   {
     "id": "geo-flaeche-naturpark-thueringer-wald",
@@ -1720,7 +1720,8 @@
     "geltung": "FFH Hainich",
     "quelle": "tlubn-2026-schutzgebiete-datensatz",
     "fundstelle": "Ebene FFH_Gebiet bzw. EU_Vogelschutzgebiet, eigene Berechnung",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Eigene planare Berechnung, 2026-12-19 bestätigt; FFH- und Vogelschutzgebiet sind deckungsgleich (nicht addieren). Davon 12.217 ha Holzboden und 2.162 ha forstlich erfasster Nichtholzboden laut Forsteinrichtungsdaten (widersprueche.json, wid-hainich-ffh-holzboden)"
   },
   {
     "id": "geo-flaeche-ffh-fahnersche-hoehe",
@@ -2012,7 +2013,7 @@
     "quelle": "thueringenforst-2026-forstliche-geodaten",
     "fundstelle": "WALDSCHAEDEN.zip, Summe AREA, eigene Rechnung",
     "status": "schaetzung",
-    "anmerkung": "Bei der Prüfung 2026-12-18 nachgerechnet: 566.690 Polygone, alle KLASSE „Schadflaeche“; Dateistand 01.09.2025; Überlappungen nicht geprüft; nicht mit amtlicher Schadstatistik abgeglichen"
+    "anmerkung": "Bei der Prüfung 2026-12-18 nachgerechnet: 566.690 Polygone, alle KLASSE „Schadflaeche“; Dateistand 01.09.2025. Am 19.12.2026 geprüft: keine Flächenüberlappungen (114.999 Polygonpaare berühren sich nur an Kanten); 11.442 ha in Polygonen bis 0,1 ha, 17.055 ha bis 0,25 ha. Erfasst alle abgestorbenen oder geräumten Flächen unabhängig von Baumart und Ursache; weiter gefasst als die amtliche Kalamitätsfläche (kalamitaetsflaeche-2025-th, 127.000 ha), daher nicht für Flächenbilanzen, nur für die räumliche Lage verwenden"
   },
   {
     "id": "geo-flaeche-standortskarte-gesamt",

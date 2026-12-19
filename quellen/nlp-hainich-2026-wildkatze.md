@@ -6,7 +6,7 @@ jahr: 2026
 art: website
 herausgeber: Nationalparkverwaltung Hainich, Bad Langensalza
 url: https://www.nationalpark-hainich.de/en/national-park/nature/animals/wildcats.html
-abgerufen: 2026-12-18
+abgerufen: 2026-12-19
 zugang: frei
 lizenz: unbekannt
 uebernahme: nur-zusammenfassung
@@ -19,7 +19,8 @@ Allgemeinverständliche Seite der Nationalparkverwaltung zur Wildkatze im Hainic
 
 ## Kernaussagen (eigene Worte)
 
-- Im Hainich leben etwa 60 Wildkatzen (Stand 2017), in ganz Thüringen schätzungsweise 300.
+- Englische Fassung: Im Hainich leben etwa 60 Wildkatzen (Stand 2017), in ganz Thüringen schätzungsweise 300. Im Original steht „around 60 animals live here“; „here“ meint nach dem Zusammenhang den Hainich als Lebensraum, nicht ausdrücklich den Nationalpark (geprüft 19.12.2026).
+- Deutsche Fassung (https://www.nationalpark-hainich.de/de/nationalpark/natur/tiere/wildkatzen.html, gelesen 19.12.2026): Im Nationalpark leben „aktuell“ etwa 40 Tiere, in ganz Thüringen ungefähr 600; ohne Jahresangabe. Die beiden Sprachfassungen widersprechen sich; Reviergrößen, Lebensraum und Todesursache stimmen überein.
 - Reviere: Kater bis 40 km², Katzen 2–11 km².
 - Benötigt strukturreiche Vegetation mit Lichtungen, Baumhöhlen und Totholz; alte Höhlenbäume dienen als Wurfplätze; meidet große offene Flächen.
 - Häufigste Todesursache ist der Straßenverkehr.

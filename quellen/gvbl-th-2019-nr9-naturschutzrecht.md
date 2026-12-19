@@ -1,0 +1,31 @@
+---
+id: gvbl-th-2019-nr9-naturschutzrecht
+titel: Thüringer Gesetz zur Neuordnung des Naturschutzrechts vom 30. Juli 2019, GVBl. 2019 Nr. 9, S. 323 ff. (hier Artikel 3, Änderung des Thüringer Gesetzes über den Nationalpark Hainich, S. 340)
+autoren: Thüringer Landtag (Gesetzgeber)
+jahr: 2019
+art: gesetz
+herausgeber: Gesetz- und Verordnungsblatt für den Freistaat Thüringen 2019 Nr. 9, ausgegeben zu Erfurt am 19. August 2019; abgerufen über die Parlamentsdokumentation des Thüringer Landtags (Dokument 72014)
+url: https://parldok.thueringer-landtag.de/ParlDok/dokument/72014/gesetz_und_verordnungsblatt_nr_9_2019.pdf
+abgerufen: 2026-12-19
+zugang: frei
+lizenz: gemeinfrei
+uebernahme: woertlich-erlaubt
+verlaesslichkeit: hoch
+---
+
+Amtliches Gesetzblatt (amtliches Werk nach § 5 UrhG). Gelesen wurde das vollständige Heft Nr. 9/2019 (64 Seiten) als PDF; ausgewertet nur Artikel 3 auf S. 340.
+
+## Wofür die Quelle taugt
+
+Amtlicher Beleg dafür, dass die Flächenangabe in § 2 Satz 1 ThürNPHG 2019 geändert wurde. Wichtig, weil ältere Lesefassungen (Stand 2015, Steckbrief `thuernphg-1997-hainich`) noch „ca. 7 520 ha“ enthalten.
+
+## Kernaussagen (eigene Worte)
+
+- Artikel 3 Nr. 1 (S. 340): In § 2 Satz 1 ThürNPHG wird die Angabe „ca. 7.520 ha“ durch „etwa 7.500 Hektar“ ersetzt. Seit Inkrafttreten dieses Gesetzes nennt das Gesetz also rund 7.500 ha als Größe des Nationalparks.
+- Artikel 3 Nr. 2 und 3 (S. 340): § 4 Abs. 3 Satz 2 verweist nun auf § 10 ThürNatG; § 8 Abs. 3 Satz 2 verbietet in Schutzzone 1 den wasserrechtlichen Gemeingebrauch und erlaubnispflichtige Gewässerbenutzungen ohne Erlaubnis oder Bewilligung.
+- Ergänzung 19.12.2026 (Themenblock betriebsformen-versicherung-einnahmen), Artikel 1, § 6 ThürNatG (S. 325–326): Bei der Kompensation sollen vorrangig vorgehaltene, gleich geeignete Maßnahmen herangezogen werden, der sogenannte Flächenpool (Abs. 2). Näheres soll eine Rechtsverordnung der obersten Naturschutzbehörde regeln, unter anderem zu Inhalt und Umfang von Ausgleich und Ersatz, zur befreienden Übertragung der Verantwortung auf Dritte, zur Bevorratung in Flächenpools und zum Kompensationsverzeichnis (Abs. 8). Kompensation für Waldumwandlungen nach § 10 ThürWaldG wird im Einvernehmen mit dem Forstministerium geregelt (Abs. 8 letzter Satz). Die Höhe der Ersatzzahlung regelt ebenfalls eine Verordnung, die Zahlung geht an die Stiftung Naturschutz Thüringen (Abs. 9). Kann ein Verursacher nicht selbst kompensieren, kann die Behörde die Maßnahmen auf seine Kosten durchführen (Abs. 7).
+- Die Grenze selbst ergibt sich weiter aus der Schutzgebietskarte 1:10.000, die Bestandteil des Gesetzes ist (§ 2 Satz 2 ThürNPHG, nicht geändert).
+
+## Grenzen
+
+Gelesen wurde nur der Artikel zum ThürNPHG; die übrigen Artikel (Neufassung des Thüringer Naturschutzgesetzes u. a.) sind hier nicht ausgewertet (Ausnahme seit 19.12.2026: § 6 ThürNatG aus Artikel 1). Ob die Verordnungen nach § 6 Abs. 8 und 9 inzwischen erlassen sind, habe ich nicht geprüft. Spätere Änderungen des ThürNPHG nach 2019 wurden nicht im Gesetzblatt geprüft; die nicht amtliche Konsolidierung bei lexaris (abgerufen 19.12.2026) führt Artikel 3 dieses Gesetzes als letzte berücksichtigte Änderung.
