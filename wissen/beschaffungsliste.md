@@ -19,7 +19,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 412**, davon 29 mit Vorrang; 212 mit DOI, 45 mit ISBN, 121 mit freier Fassung.
+**Werke gesamt: 414**, davon 30 mit Vorrang; 212 mit DOI, 45 mit ISBN, 121 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
@@ -31,33 +31,33 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 51 | 5 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 33 | 2 |
 | Arten, Totholz, Naturschutz und Rewilding | 47 | 0 |
-| Recht, Betrieb, Ökonomie und Holzernte | 44 | 0 |
+| Recht, Betrieb, Ökonomie und Holzernte | 46 | 1 |
 | Amtliche Dokumente, Daten und Landesrecht | 12 | 2 |
 
 | Nachweis | Werke |
 |---|---:|
 | verifiziert | 261 |
-| teilweise bestätigt | 106 |
+| teilweise bestätigt | 108 |
 | unbestätigt | 45 |
 
 | Hindernis | Werke |
 |---|---:|
 | Bezahlschranke | 143 |
-| nur gedruckt | 65 |
+| nur gedruckt | 66 |
 | frei, von Hand abrufbar | 144 |
 | nicht veröffentlicht | 24 |
-| Zugang ungeklärt | 36 |
+| Zugang ungeklärt | 37 |
 
 | Typ | Werke |
 |---|---:|
 | amtlich | 50 |
-| bericht | 29 |
+| bericht | 30 |
 | buch | 43 |
 | buchkapitel | 7 |
 | datensatz | 4 |
 | dissertation | 9 |
 | sonstiges | 27 |
-| zeitschriftenartikel | 243 |
+| zeitschriftenartikel | 244 |
 
 ## Legende
 
@@ -247,6 +247,14 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – DNB https://d-nb.info/1350741620.
   Anmerkung: Neuauflage gewählt. DNB nennt nur „P. Südbeck [und weitere]“; vollständige Herausgeberliste der Neuauflage nicht ermittelt. Erstausgabe: Südbeck, P.; Andretzke, H.; Fischer, S.; Gedeon, K.; Schikore, T.; Schröder, K.; Sudfeldt, C. (Hrsg.) 2005, Radolfzell, 792 S., ISBN 3-00-015261-X (DNB https://d-nb.info/975187376).
   Suche: `"Methodenstandards zur Erfassung der Brutvögel Deutschlands" Südbeck 2025 DDA` · Kennung: `suedbeck-2025-methodenstandards-brutvoegel`
+
+### Recht, Betrieb, Ökonomie und Holzernte
+
+- **Lüthy, C. (1997):** Holzrücken mit Forwarder. *Wald und Holz*, Heft 4: 33–35.
+  Hindernis: nur gedruckt (Schweizer Fachzeitschrift (Waldwirtschaft Schweiz), nicht online; Bibliothek). Wofür: Originalquelle der Korrekturfaktoren der Forwarderleistung nach mittlerer Rückeentfernung (100–1000 m), die über cremer-2008-infor-107-industrieholzbereitstellung (Tab. 39) nur aus zweiter Hand vorliegen; Grundlage des Zuschlags Rückeentfernung (sa-erntekosten-zuschlaege).
+  Nachweis: teilweise bestätigt – Literaturverzeichnis Cremer 2008, INFOR-Projekt 107 https://www.papierindustrie.de/fileadmin/0002-PAPIERINDUSTRIE/07_Dateien/2_Extranet/06_INFOR/INFOR_107_Lang.pdf.
+  Anmerkung: Dort zitiert als „LÜTHY, C. (1997b): Holzrücken mit Forwarder. Wald und Holz, Nr. 4, S. 33–35“. Begleitend genannt: Lüthy, Näf, Thees, Lemm (1997): Kalkulationsgrundlage für das Holzrücken mit Forwarder (WSL, interner Bericht).
+  Suche: `"Holzrücken mit Forwarder" Lüthy "Wald und Holz" 1997` · Kennung: `luethy-1997-holzruecken-forwarder`
 
 ### Amtliche Dokumente, Daten und Landesrecht
 
@@ -1619,6 +1627,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – LJV Thüringen https://ljv-thueringen.de/zank-ums-muffelwild/ (Meldung vom 24.03.2026).
   Anmerkung: Aktenzeichen nach Darstellung des Landesjagdverbands; Datum vor dem 24.03.2026, genaues Datum nicht ermittelt. Gegenstand: vorläufige Aussetzung der Aufhebung des Nachtjagdverbots (Allgemeinverfügung des Saale-Orla-Kreises vom November 2025). Auf dejure.org (VG Gera) nicht gelistet.
   Suche: `VG Gera 1 E 488/26 Nachtjagd Muffelwild Saale-Orla-Kreis Beschluss 2026` · Kennung: `vg-gera-2026-1-e-488-26`
+- **Wippel, Bernd (2015):** Praxisnahe Anhaltswerte für die mechanisierte Holzernte.
+  Hindernis: Zugang ungeklärt (Abschlussbericht, im Netz nicht gefunden). Wofür: Leistungs- und Kostenwerte aus 48 Holzerntemaßnahmen in Baden-Württemberg (vollmechanisiert, mit Zufällen, mit Vorrücken) mit KWF-Kostensätzen (Harvester 188,04, Forwarder 119,16 €/MAS); bisher nur über kwf-lwf-unique-2022-bestharvest (S. 9, 12) belegt.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis des BestHarvest-Schlussberichts (KWF 2022) https://kwf2020.kwf-online.de/wp-content/uploads/2022/04/Abschlussbericht-BestHarvest-2022-02-28.pdf.
+  Anmerkung: Dort zitiert als „Wippel, Bernd, et al. Praxisnahe Anhaltswerte für die mechanisierte Holzernte. 2015. Abschlussbericht.“ Mitautoren und Herausgeber unbekannt.
+  Suche: `"Praxisnahe Anhaltswerte für die mechanisierte Holzernte" Wippel 2015` · Kennung: `wippel-2015-anhaltswerte-mechanisierte-holzernte`
 - **Wirth, Julia (2007):** Pferde in der modernen Forstwirtschaft.
   Hindernis: nicht veröffentlicht (Diplomarbeit, ggf. Hochschulbibliothek Rottenburg). Wofür: Schadprozente beim Vorliefern mit Pferd und Seilschlepper.
   Nachweis: teilweise bestätigt – waldwissen.net https://www.waldwissen.net/de/technik-und-planung/forsttechnik-und-holzernte/waldarbeit/vergleich-von-vorliefermethoden.

@@ -10774,5 +10774,46 @@
     "nachweis": "verifiziert",
     "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1016/j.ecolmodel.2019.108775",
     "anmerkung": "Rechenweg frei als Ogris 2020 (MethodsX), Steckbrief ogris-2020-rity-phenologiemodell; Repositoriumsfassung nicht geöffnet."
+  },
+  {
+    "id": "luethy-1997-holzruecken-forwarder",
+    "abschnitt": "recht-betrieb",
+    "vorrang": true,
+    "autoren": [
+      "Lüthy, C."
+    ],
+    "jahr": 1997,
+    "titel": "Holzrücken mit Forwarder",
+    "typ": "zeitschriftenartikel",
+    "zeitschrift": "Wald und Holz",
+    "heft": "4",
+    "seiten": "33–35",
+    "sprache": "de",
+    "hindernis": "nur-gedruckt",
+    "hindernis_detail": "Schweizer Fachzeitschrift (Waldwirtschaft Schweiz), nicht online; Bibliothek",
+    "wofuer": "Originalquelle der Korrekturfaktoren der Forwarderleistung nach mittlerer Rückeentfernung (100–1000 m), die über cremer-2008-infor-107-industrieholzbereitstellung (Tab. 39) nur aus zweiter Hand vorliegen; Grundlage des Zuschlags Rückeentfernung (sa-erntekosten-zuschlaege)",
+    "suchhilfe": "\"Holzrücken mit Forwarder\" Lüthy \"Wald und Holz\" 1997",
+    "nachweis": "teilweise",
+    "nachweis_quelle": "Literaturverzeichnis Cremer 2008, INFOR-Projekt 107 https://www.papierindustrie.de/fileadmin/0002-PAPIERINDUSTRIE/07_Dateien/2_Extranet/06_INFOR/INFOR_107_Lang.pdf",
+    "anmerkung": "Dort zitiert als „LÜTHY, C. (1997b): Holzrücken mit Forwarder. Wald und Holz, Nr. 4, S. 33–35“. Begleitend genannt: Lüthy, Näf, Thees, Lemm (1997): Kalkulationsgrundlage für das Holzrücken mit Forwarder (WSL, interner Bericht)."
+  },
+  {
+    "id": "wippel-2015-anhaltswerte-mechanisierte-holzernte",
+    "abschnitt": "recht-betrieb",
+    "vorrang": false,
+    "autoren": [
+      "Wippel, Bernd"
+    ],
+    "jahr": 2015,
+    "titel": "Praxisnahe Anhaltswerte für die mechanisierte Holzernte",
+    "typ": "bericht",
+    "sprache": "de",
+    "hindernis": "unbekannt",
+    "hindernis_detail": "Abschlussbericht, im Netz nicht gefunden",
+    "wofuer": "Leistungs- und Kostenwerte aus 48 Holzerntemaßnahmen in Baden-Württemberg (vollmechanisiert, mit Zufällen, mit Vorrücken) mit KWF-Kostensätzen (Harvester 188,04, Forwarder 119,16 €/MAS); bisher nur über kwf-lwf-unique-2022-bestharvest (S. 9, 12) belegt",
+    "suchhilfe": "\"Praxisnahe Anhaltswerte für die mechanisierte Holzernte\" Wippel 2015",
+    "nachweis": "teilweise",
+    "nachweis_quelle": "Literaturverzeichnis des BestHarvest-Schlussberichts (KWF 2022) https://kwf2020.kwf-online.de/wp-content/uploads/2022/04/Abschlussbericht-BestHarvest-2022-02-28.pdf",
+    "anmerkung": "Dort zitiert als „Wippel, Bernd, et al. Praxisnahe Anhaltswerte für die mechanisierte Holzernte. 2015. Abschlussbericht.“ Mitautoren und Herausgeber unbekannt."
   }
 ]

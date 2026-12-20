@@ -776,3 +776,9 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 - Weiter ungeprüft, weil nur in Verordnungen geregelt: Kirrung und Fütterung, Zuwachsraten und Abschussgliederung, Nachtzieltechnik, Fallenkontrolle (Ausführungsverordnung zum Jagdgesetz, Gesamtausgabe mit Stand 6.7.2026) und die Jagdzeiten im Einzelnen (Jagdzeitenverordnung einschließlich der Änderung von 2026).
 - Offen: Anwendung von § 56 Abs. 1 Nr. 3 ThJG, der auf einen falschen Absatz verweist; Verhältnis von § 8 Abs. 2 ThürStiftG zum Stiftungsrecht des BGB seit 1.7.2023.
 - Bundeswaldgesetz: Stand des Gesetzgebungsverfahrens in der Parlamentsdatenbank nachsehen; Vorentwurf vom November 2023 und gesammelte Verbändestellungnahmen sind frei abrufbar, aber noch nicht ausgewertet.
+
+## Nach der Recherche zu den Holzerntekosten (20.12.2026)
+
+- Für das Wirtschaftsmodul: Der bisher angenommene Kostenfaktor 1,166 für die motormanuellen Sätze von 2004 liegt unter allen belegten Reihen; belegt sind 1,52 (Spanne 1,45–1,61) bis 2023 und 1,66 bis 2025. Der Entfernungszuschlag von 10 % je 100 m in der Ebene ist etwa doppelt so hoch wie belegt (rund 4 %). Der Lohnsatz des Tragschleppers hat jetzt eine eigene Kennzahl. Die Umstellung des Moduls steht aus.
+- Noch gesucht: freie deutsche Unternehmerpreistafeln nach Stückmasse; Thüringer Preise für gewöhnliche Harvesterhiebe; Aufteilung Regie und Unternehmer im Thüringer Staatswald; Leistungsentwicklung der Harvester seit 2011; Lohntabellen der Waldarbeiter 2004–2010 und 2013–2019; Umsetzkosten je Fahrt; Zuschläge für Kleinmengen, Käferholz und Entrindung.
+- Kupferstecher in Thüringen: ab 2020 nur als Differenz abgeleitet, Jahreszuordnung 2022–2024 unsicher, im Staatswald nicht aufteilbar.
