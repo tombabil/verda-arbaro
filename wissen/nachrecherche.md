@@ -608,3 +608,16 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 - Testbetriebsnetz: Wird auf dem Stock verkauftes Holz in den Sortenanteilen als Stammholz gebucht?
 - Untererfassung von Brennholz in der Thüringer Einschlagsstatistik (3–8 % Energieholz gegen 13–20 % im Bund).
 - Nicht frei zugänglich: Jochem u. a. 2015 (Einschlagsrückrechnung), Thünen Report 59, Thünen-Befragung zum Kleinprivatwald; nicht gefunden: Qualitätsstudie zu Käferholz, Clusterstudie Thüringen.
+
+## Aus der Recherche Arten an Strukturen (20.12.2026)
+
+- Dichten von Fledermäusen und Spechten im Hainich selbst: in frei zugänglichen Quellen nicht gefunden.
+- Totholz- und Altersschwellen für Thüringer Kalkbuchenwälder sind nicht veröffentlicht; die Werte aus Bergwald, Schweden und den Karpaten sind übertragen.
+- Bildungsraten der Mikrohabitate je Typ und Durchmesser: Ergänzungstabellen von Paillet u. a. 2019 (CC BY) nachlesen; Courbaud u. a. 2017/2022 nur als Zusammenfassung.
+- Häufigkeit des Zunderschwamms nach Durchmesser; Altwaldzeiger-Liste für das mitteldeutsche Bergland; Ausbreitungsraten von Waldkräutern.
+- Thüringer Habitatbaum- und Totholzkonzept 2009 und die Anweisung von 2024 im Wortlaut; § 20 ThürNatG am aktuellen amtlichen Text erneut prüfen; Auslegung von „Großvögel“.
+- Wirkungskontrollen für Habitatbaumgruppen und für die Thüringer Stilllegungsflächen fehlen.
+- Nicht frei zugänglich: Müller & Bütler 2010, Meschede & Heller 2000, Winter & Möller 2008, Larrieu & Cabanettes 2012, Courbaud u. a. 2022, Großmann u. a. 2023, Christensen u. a. 2004, Seibold u. a. 2016, Gassner u. a. 2010, Flade 1994.
+- Lizenzfeld: Die Wertliste kennt CC BY-NC-ND nicht (Müller/Boch 2019 behelfsweise als `cc-by-nd` geführt); Wertliste erweitern.
+- Hinweis zur Güte: Die meisten Quellen wurden arbeitsteilig gelesen; vor Verwendung einer Schwelle im Artenmodell die Fundstelle nachprüfen.
+- Kernmodell: Trennung stehendes/liegendes Totholz, Durchmesser- und Zersetzungsklassen und Mikrohabitate je Baum fehlen noch.
