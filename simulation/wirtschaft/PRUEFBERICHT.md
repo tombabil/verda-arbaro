@@ -1,5 +1,138 @@
 # Prüfbericht Wirtschaftsmodul
 
+## Stand 4 (20.12.2026)
+
+`node --test simulation/wirtschaft/test/`: 42 Prüfungen, 42 bestanden, keine übersprungen (Kern ladbar); neu
+`test/stand4.test.js`. `node --test` in `simulation/betrieb`: 27 von 27 bestanden.
+
+Auftrag: Das Modul sortierte zu viel Stammholz (Prüfbetrieb 64,5 % gegen 32,9 % im Testbetriebsnetz, Erlös je Fm 7–16 %
+zu hoch, erntekostenfreier Erlös der Thüringer Mischung 67,3 gegen 30–44 €/Fm). Neu: Stammholzausbeute je
+Holzartengruppe (`sa-stammholzausbeute`, `wm-th-stammholzausbeute-*`), eingestellt an der Thüringer Einschlagsstatistik
+mit der Durchmesserverteilung der in der BWI 2012–2022 genutzten Thüringer Probebäume. Preise, Güteanteile,
+Erntekosten, Aushaltungsregeln und Toleranzen sind unverändert.
+
+### Festlegung vor der Änderung
+
+Vor der ersten Rechnung mit dem geänderten Modul festgelegt:
+
+- **Einstellung** (darf die Modellgröße bestimmen): Stammholzanteil am verwerteten Einschlag in Thüringen, alle
+  Eigentumsarten, Mittel 2013–2022 (GENESIS 41261-0011), je Holzartengruppe; angewandt auf die 3.852 Probebäume der
+  BWI 2012 in Thüringen, die in der BWI 2022 als genutzt geführt sind (BHD zur Periodenmitte, Gewicht aus der
+  Winkelzählprobe). Die Durchmesserverteilung ist Eingangsgröße, kein Ziel.
+- **Zurückgehalten** (nur Prüfung): (1) Thüringer Privatwald in Normaljahren (2006, 2009, 2012–2014, 2016, 2017), gleiche
+  Statistik, daher nur schwach unabhängig; (2) TBN 2024 Privatwald gemischt, Erlös 66,8 €/m³ ± 10 % und Stammholzanteil
+  32,9 ± 10 Punkte; (3) TBN 2024 erntekostenfreier Erlös je Baumartengruppe ± 10 % des Erlöses; (4) DB I Thüringer
+  Staatswald Normaljahre 30,44–44,20 €/Fm; (5) Reinertrag I Prüfbetrieb und Größenklassen; (6) Sortentafeln Sachsen
+  (Hülle) und Erlös gegen Tafelerlös ± 10 %; (7) Sortimentsanteile Landesforstbetrieb Sachsen-Anhalt (nur Auskunft).
+- Toleranzen werden nicht geändert.
+
+Nach der Festlegung, aber vor dem Umbau der Tests, wurde die Abgrenzung von Prüfung (3) berichtigt (siehe 3.); die
+Prüfung mit der Stand-3-Rechnung steht weiter in der Diagnose. Die Kiefer fiele dort durch (37,7 gegen 46,1 ± 6,1).
+
+### Übersicht Soll / Stand 3 / Stand 4
+
+Einstellung (nicht unabhängig):
+
+| Größe | Soll | Stand 3 | Stand 4 |
+|---|---|---|---|
+| Stammholzanteil BWI-Nutzung Thüringen, Fichte / Kiefer / Buche / Eiche (Einzelbäume) | Statistik TH 2013–2022: 75,3 / 69,0 / 34,5 / 34,1 % | 87,6 / 78,2 / 54,5 / 35,2 | 75,3 / 69,0 / 34,5 / 34,1 (so eingestellt) |
+| dasselbe, verdichtete Verteilung (Klassenmitten, `stand4.test.js`) | ± 5 Punkte | 86,8 / 75,3 / 53,4 / 33,8 | 74,6 / 66,4 / 33,8 / 32,7 |
+
+Zurückgehaltene Prüfung:
+
+| Größe | Soll (Quelle, Toleranz) | Stand 3 | Stand 4 |
+|---|---|---|---|
+| Stammholzanteil Privatwald TH Normaljahre F / K / B / E (verdichtet) | 70,6 / 64,4 / 34,5 / 36,5 ± 10 | 86,8 / 75,3 / 53,4 / 33,8 (F, K, B außerhalb) | 74,6 / 66,4 / 33,8 / 32,7 (alle im Soll) |
+| dasselbe je Eigentumsart 2013–2022 (Einzelbäume, nur Bericht) | PW 73,2 / 68,8 / 38,8 / 37,9; LW 76,7 / 69,0 / 31,3 / 31,1; KW 75,5 / 69,9 / 33,5 / 34,5 | – | PW 74,7 / 67,1 / 35,2 / 25,7; LW 76,1 / 70,0 / 35,4 / 31,5; KW 73,1 / 71,3 / 30,8 / 42,3 |
+| Reinertrag I Thüringer Prüfbetrieb 250 ha | 50–130 €/ha (Wissensbasis); TBN gemischt 55 ± 43 | 63 | 45 (Wissensbasis verfehlt, jetzt bekannt; TBN im Soll) |
+| Reinertrag I, Baumarten wie TBN gemischt | wie oben | 58 | 43 |
+| Reinertrag I mit Stand-2-Aufbau (7,2 m³/ha) | – | 182 | 155 |
+| Reinertrag I je Betriebsgröße 200–500 / 500–1.000 / ab 1.000 ha | TBN 266 ± 69 / 51 ± 49 / 74 ± 50 | 293 / 122 (bekannt) / 103 | 262 / 101 (bekannt, Band neu +50 ± 25) / 84 |
+| Erlös je Fm Prüfbetrieb gegen TBN gemischt | 66,8 ± 10 % (60,1–73,5) | 77,56 (bekannt) | 73,64 (bekannt, 0,16 über der Grenze) |
+| Stammholzanteil Prüfbetrieb gegen TBN gemischt | 32,9 ± 10 Punkte | 64,5 (bekannt) | 53,4 (bekannt) |
+| Erntekostenfreier Erlös je Baumart Fichte / Kiefer / Buche-Eiche, Soll berichtigt (TBN-Zeile) | 49,2 / 35,4 / 53,1 € ± 10 % des Erlöses (± 6,9 / 6,1 / 7,2) | 57,19 / 40,19 / 62,01 (Fichte, Buche-Eiche außerhalb) | 52,18 / 37,73 / 59,05 (alle im Soll) |
+| dasselbe mit der Stand-3-Rechnung | 51,45 / 46,12 / 55,65 | 57,19 / 40,19 / 62,01 (im Soll) | 52,18 / 37,73 (außerhalb) / 59,05 |
+| Erntekostenfreier Erlös, Mischung Thüringen | DB I Staatswald 30,44–44,20 €/Fm | 67,3 (bekannt) | 62,3 (bekannt) |
+| Stammholzanteil Hiebsmix F / K / B / E gegen Bundesstatistik | 68,8 / 54,6 / 25,1 / 38,0 ± 10 | 80,3 / 76,6 / 38,8 / 39,2 (F, K, B außerhalb) | 68,9 / 67,6 / 24,7 / 38,0 (K außerhalb, bekannt) |
+| Erlös je Fm Hiebsmix F / K / B / E | – | 85,21 / 69,30 / 80,55 / 138,25 | 79,41 / 66,32 / 74,87 / 135,56 |
+| Efm/Vfm F / K / B / E | 0,8 ± 0,1 | 0,858 / 0,828 / 0,852 / 0,743 | 0,840 / 0,820 / 0,820 / 0,740 |
+| Sortentafel-Punkte außerhalb der Hülle (von 40) | 0 | 9 | 23 (Fichte ab 30 cm, Kiefer 20/60, Lärche 20/40/50/60, Buche ab 25, Eiche 20–50) |
+| Sortentafel Fichte 20 cm (Stammholz %) | Tafel 36, Hülle | 55 | 47 (in der Hülle) |
+| Erlös gegen Tafelerlös F / K / B / E | 1 ± 0,10 | 0,98 / 1,03 / 0,98 / 0,90 | 0,92 / 0,99 / 0,91 / 0,89 (Eiche außerhalb, bekannt) |
+| Beispieljahr 10 ha (Ergebnis) | – | +66 €/ha | −112 €/ha |
+| Vermögen Holz, Fichte 30 cm, 4 ha | – | 83.045 € | 74.532 € |
+
+Verbesserungen: Stammholzanteil und Erlös je Fm näher am TBN, Hiebsmix Fichte und Buche jetzt im Soll der
+Bundesstatistik, erntekostenfreier Erlös je Baumart (berichtigtes Soll) und Mischung Thüringen näher am Soll,
+Größenklassen näher am TBN. Verschlechterungen: Reinertrag I des Prüfbetriebs unter der Spanne der Wissensbasis
+(45 gegen 50–130), 14 zusätzliche Sortentafel-Punkte außerhalb der Hülle, Erlös gegen Tafelerlös Eiche außerhalb und
+Fichte/Buche knapp innerhalb. Nicht behoben: Erlös je Fm (knapp), Stammholzanteil gegen TBN, DB I Staatswald, Kiefer
+gegen Bundesstatistik, Größenklasse 500–1.000 ha.
+
+### 1. Ursachenzerlegung
+
+**(a) Durchmesserverteilung der Nutzung – nicht die Ursache.** Mit der belegten Verteilung der 2012–2022 in Thüringen
+genutzten Bäume (`wm-bwi-th-nutzung-bhd-verteilung`; Fichte zu 63 % und Buche-Gruppe zu 69 % des Volumens ab 35 cm BHD)
+sortierte das Modul nach Stand 3 87,6 / 78,2 / 54,5 / 35,2 % Stammholz (alle Gruppen 78,9 %) gegen 75,3 / 69,0 / 34,5 /
+34,1 % (67,4 %) der Thüringer Statistik. Die Hiebsmischungen der Prüfungen (80,3 / 76,6 / 38,8 / 39,2) sind also nicht zu
+stark, die echte Nutzung ist eher stärker. Empfindlichkeit: Bonität 24 oder 32 m statt 28 m ändert den Anteil um
+höchstens 1,2 Punkte, bei der Buche um −4,6; BHD 2012 statt Periodenmitte um −0,7 bis −2,1 Punkte.
+
+**(b)/(c) Aushaltung und Güte – Ursache, aber nicht trennbar.** Bei richtiger Durchmesserverteilung bleibt eine Lücke von
+12 (Fichte), 9 (Kiefer), 20 (Buche) und 1 Punkt (Eiche). Nicht jeder Abschnitt, der Zopf, Stärkeklasse und Kronenansatz
+erfüllt, wird als Stammholz verkauft (Güte unter D, Fäule, Krümmung, Schadholz, Absatz, Brennholz und Selbstwerbung).
+Ein Zopf von 18 statt 16 cm erklärt beim Nadelholz nur wenige Punkte (Sortentafel-Hülle). Welcher Anteil auf Aushaltung
+und welcher auf Güte entfällt, lässt sich mit frei zugänglichen Zahlen nicht trennen; deshalb ein gemeinsamer Faktor.
+
+**(d) Die Vergleichsgröße – zum großen Teil das Problem.**
+
+- TBN gemischt (32,9 %) beruht auf 15 Betrieben; 45,1 % des Einschlags wurden frei Stock verkauft, der Einschlag enthält
+  das unverwertbare Holz, der Erlös je m³ nicht. Bezogen auf das selbst aufgearbeitete Holz läge der Anteil bei bis zu
+  60 % (eigene Rechnung; Abgrenzung im Eintrag „Betriebsergebnisse im Testbetriebsnetz“). Mit den Baumartenanteilen der
+  Gruppe und den Stammholzanteilen der Bundesstatistik ergäben sich 49,5 %, nicht 32,9 %.
+- Bundes- und Thüringer Statistik unterscheiden sich stark (Normaljahre, alle Eigentumsarten: Kiefer 51,4 gegen 64,8 %,
+  Buche 25,4 gegen 30,2 %); länderweise reicht Kiefer von 38 % (Sachsen-Anhalt) bis 73 % (Hessen).
+- Die Thüringer Statistik weist nur 3–8 % Energieholz aus (bundesweit 13–20 %), Kleinprivatwald wird zugeschätzt; nach
+  der Einschlagsrückrechnung des Thünen-Instituts erfasst die amtliche Statistik bundesweit im Mittel rund 15 Mio. m³/a
+  zu wenig, überwiegend Brennholz. Der Thüringer Stammholzanteil ist deshalb eher eine Obergrenze. Die Einstellung an
+  dieser Statistik ist die belegte, aber nicht die einzig mögliche Wahl.
+- Kalamitätsjahre: 2019–2022 lag der Schadholzanteil am Thüringer Einschlag bei 70–85 % (2018: 47 %, Normaljahre 8–13 %);
+  der Stammholzanteil des Privatwalds war in Normaljahren bei Fichte, Kiefer und Buche 3–4 Punkte, bei Eiche 1 Punkt
+  niedriger als im Mittel 2013–2022 (Schadholz ist bei Nadelholz überwiegend starkes Holz).
+
+### 2. Was geändert wurde
+
+`sortierung.js`: je Abschnitt wird nach dem Rindenabzug der Anteil `1 − Ausbeute` dem Raumholz zugeschlagen; Übermaß,
+Güteanteile und Mängel wirken auf den verbleibenden Stammholzanteil wie bisher. Volumenerhaltung und Güteanteile sind
+geprüft (`stand4.test.js`). Neue Funktion `stammholzausbeute(zahlen, art)`. Neue Spielannahme `sa-stammholzausbeute`
+(Zuordnung der Arten zu Holzartengruppen wie beim NVD), neue Kennzahlen siehe README.
+
+### 3. Berichtigte Prüfung: erntekostenfreier Erlös je Baumart
+
+Stand 3 rechnete Verkaufserlös o. SW minus Holzernte je ha geteilt durch den ganzen Einschlag. Der Einschlag enthält aber
+Stockverkauf ohne Ernteaufwand des Betriebs (Kiefer-Gruppe 45 %); der Ernteaufwand je m³ war damit zu niedrig, das Soll
+zu hoch. Der Tabellenteil des TBN weist den erntekostenfreien Holzerlös des verwertbaren Holzes selbst aus
+(`wm-tbn-pw-*-erntekostenfrei-2024`); er ist jetzt das Soll. Die Toleranz (± 10 % des Erlöses) ist unverändert.
+
+### 4. Getestete Anpassungen bekannter Abweichungen
+
+Ohne Toleranzänderung nachgeführt: Bänder der bekannten Abweichungen (Erlös je Fm Prüfbetrieb [73,5; 78], Stammholz
+[48; 58], Größenklasse 500–1.000 ha +50 ± 25, DB I Mischung 62,3), Reinertrag I Prüfbetrieb gegen 50–130 als bekannte
+Abweichung [30; 50], Sortentafel-Punkte, Erlös gegen Tafelerlös Eiche 0,89, Hiebsmix Kiefer gegen Bundesstatistik
+[63; 73]. Die Tests von `simulation/betrieb` blieben unverändert und bestehen.
+
+### 5. Was nicht funktioniert hat und offen ist
+
+- Die Sortentafeln von 1989 (gesunde Bestände, Zopf ohne Absatzabschläge) und die heutige Statistik widersprechen sich;
+  mit der Ausbeute liegen starkes Nadel- und Laubholz jetzt unter den Tafeln. Eine durchmesserabhängige Ausbeute wäre
+  besser, ist aber nicht belegt (keine frei zugänglichen Sortenanteile nach BHD aus der Praxis gefunden).
+- Eiche: nur 82 genutzte Probebäume; die Ausbeute von 96,6 % zeigt eher, dass die Eichen-Aushaltung (Kronenansatz mit
+  Buchenkoeffizienten, Mindestklasse 3a) schon zu wenig Stammholz liefert, als dass sie belegt wäre.
+- Der Reinertrag des Prüfbetriebs fällt unter die Spanne der Wissensbasis, weil die Sortenwirkung jetzt kleiner ist,
+  die Postenfehler aus Stand 3 aber bleiben (Erntekosten höher, übriger Aufwand niedriger, sonstige Erträge fehlen).
+- Nicht frei zugänglich bzw. nicht erreicht: Jochem u. a. 2015 (Einschlagsrückrechnung, Verlagsanmeldung),
+  Thünen-Berichte zur Einschlagsrückrechnung und Kleinprivatwaldbefragung (Zugangsprüfung des Servers).
+
 ## Stand 3 (20.12.2026)
 
 `node --test simulation/wirtschaft/test/`: 39 Prüfungen, 39 bestanden, keine übersprungen (Kern ladbar).

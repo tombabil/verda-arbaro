@@ -55,11 +55,13 @@ function stammholzanteil(zahlen, art, dm) {
 // Laubholz endet am Kronenansatz (kein Zopf); dort gilt die Hülle Modell ± 10 Punkte (Streuung des Kronenansatzmodells).
 const SORTENTAFEL_BEKANNT = {
   // art: { dm: dokumentierter Stammholzanteil des Modells (Standardzopf), wenn die Tafel außerhalb der Hülle liegt }
-  // Stand 3 (mit nicht verwertetem Derbholz): Buche 60 cm und Eiche 40/50 cm liegen jetzt in der Hülle.
-  kiefer: { 20: 59, 25: 80 },
-  laerche: { 20: 51, 25: 76 },
-  buche: { 25: 7 },
-  eiche: { 20: 0, 25: 3, 30: 21, 34: 40 },
+  // Stand 4 (Stammholzausbeute nach der Thüringer Einschlagsstatistik): Das Modell liegt bei starkem Holz unter den
+  // Tafeln von 1989, die gesunde Bestände ohne Absatzabschläge beschreiben (PRUEFBERICHT.md, Stand 4).
+  fichte: { 30: 75, 34: 79, 40: 81, 50: 84, 60: 85 },
+  kiefer: { 20: 52, 60: 87 },
+  laerche: { 20: 45, 40: 85, 50: 86, 60: 87 },
+  buche: { 25: 4, 30: 21, 34: 31, 40: 38, 50: 45, 60: 44 },
+  eiche: { 20: 0, 25: 3, 30: 21, 34: 39, 40: 54, 50: 58 },
 };
 
 test('Stammholzanteil gegen Bestandessortentafeln (Soll: Tafel in der Hülle der Praxis-Zöpfe 13–18 cm o. R. ± 5 Punkte; Laubholz ± 10)', opt, (t) => {
@@ -125,7 +127,7 @@ function tafelerloes(art, hiebe) {
   return summe / menge;
 }
 
-const ERLOES_BEKANNT = {}; // Stand 3: Eiche 0,90 (vorher 0,87) liegt im Soll
+const ERLOES_BEKANNT = { eiche: 0.89 }; // Stand 4: Eiche 0,89 (Stand 3: 0,90 im Soll); Fichte 0,92, Buche 0,91 knapp im Soll
 
 test('Erlös je Fm gegen Tafelerlös (Sortentafel × Preise Sachsen-Anhalt 2022–2024; Soll: ±10 %)', opt, (t) => {
   for (const art of Object.keys(HIEBE)) {
@@ -172,7 +174,7 @@ test('Erntekostenfreier Erlös (Mischung Thüringen) gegen DB I Thüringer Staat
   const k24 = z.wert('th-erntekosten-staatswald-2024');
   t.diagnostic(`gegen 2024: Erlös ${erl.toFixed(2)} − ${e24} = ${(erl - e24).toFixed(2)}, Erntekosten ${k24} − ${ko.toFixed(2)} = ${(k24 - ko).toFixed(2)}, zusammen ${(ist - z.wert('th-db1-staatswald-2024')).toFixed(2)} €/Fm`);
   if (ist >= lo && ist <= hi) assert.fail('jetzt im Soll – bekannte Abweichung streichen');
-  bekannt(t, 'erntekostenfreier Erlös Mischung', ist, 67.3, 5);
+  bekannt(t, 'erntekostenfreier Erlös Mischung', ist, 62.3, 5); // Stand 3: 67,3
 });
 
 test('Erntemaß gegen Vorratsmaß (Soll: Efm/Vfm 0,8 ± 0,1)', opt, (t) => {

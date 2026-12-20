@@ -15,6 +15,7 @@ vorgeschlagen (Block in Klammern):
 | `wm-holzverkauf-st-{fichte, kiefer, douglasie, laerche, buche, eiche, esche, birke}` (auch ahorn, hainbuche, roterle, pappel vorhanden) | Preise je Güte und Stärkegruppe, Güteanteile, Energieholzanteil | 5_ernte_erloes (als Tabellenparameter) |
 | `wm-avzb-rindenabzug`, `wm-avzb-laengenuebermass`, `avzb-raumuebermass` | Rindenabzug, Übermaß (Ernteverlust) | 5_ernte_erloes |
 | `wm-destatis-nvd-anteil-raumholz-{fichte, kiefer, buche, eiche}` (Stand 3) | nicht verwertetes Derbholz (Ernteverlust) | 5_ernte_erloes |
+| `wm-th-stammholzausbeute-{fichte, kiefer, buche, eiche}` (Stand 4; Schätzung, eigene Einstellung) | Stammholzausbeute maßgerechter Abschnitte | 5_ernte_erloes |
 | `rvr-staerkeklasse-{1b, 2a, 3a, 3b, 5, 7}` | Stärkeklassengrenzen (1a, 2b, 4, 6 sind schon im Satz) | 5_ernte_erloes |
 | `ebm-sharma-kronenansatz-buche` | Kronenansatz, Ende des Laubholz-Stammholzes | Einzelbaummodell / Kern |
 | `wm-hf-gesamtkosten-sv-{0-13, 0-31, 0-47, 0-77, 1-2}`, `ve-hf-unternehmerzuschlag` | Harvesterkosten nach Stückmasse | 5_ernte_erloes |
@@ -35,7 +36,9 @@ Nur in den Prüfungen genutzt (Vergleichswerte, keine Rechengrößen): `wm-sorte
 `th-db1-staatswald-{2014–2017, 2022–2024}`, `tbn-*-privatwald-*-2024`, `tbn-reinertrag1-privatwald-{2020, 2022}`,
 `kpw-by-aufwand-*-2024-ohne-eigenlohn`, `pefc15-anteil-*-bwi3`, `pk-erntekosten-th-baggerharvester-stehend-2025`,
 `wm-mindestzopf-*`, `wm-rotfaeule-*`, `wm-buche-rotkernfrei-grosskronig` (Belege der Spielannahmen), `erntekosten-fva-harvester-mittelblock`, `erntekosten-fva-harvester-mit-vorruecken`,
-`alltag-svlfg-beitrag-beispiel-{1ha, 10ha, 50ha}`, `rn-kosten-grundsteuer-a-beispiel-10ha-thueringer-gebirge`.
+`alltag-svlfg-beitrag-beispiel-{1ha, 10ha, 50ha}`, `rn-kosten-grundsteuer-a-beispiel-10ha-thueringer-gebirge`,
+`wm-th-stammholzanteil-*-2013-2022`, `wm-th-pw-stammholzanteil-*-normaljahre`, `wm-bwi-th-nutzung-bhd-verteilung` (Einstellung und Prüfung der Stammholzausbeute),
+`wm-tbn-pw-*-erntekostenfrei-2024`, `wm-tbn-pw-gemischt-{stockverkauf, holzernte-osw, erloes-selbstwerber}-2024` (Stand 4).
 
 ## B. Zahlen, für die es keinen Beleg gibt (heute Spielannahme)
 
@@ -48,6 +51,7 @@ Nur in den Prüfungen genutzt (Vergleichswerte, keine Rechengrößen): `wm-sorte
 | Häufigkeit und Höhe der Rotfäule bei Fichte (Thüringen) | Merkmal von außen, Erdstück 3 m | `sa-rotfaeule-erdstueck` |
 | Rotkernanteil Buche über 70 cm (Thüringen) | 30 % rotkernfrei (BW 2002) | `sa-buche-rotkern-starkholz` |
 | Regionaler Preisabschlag bei Kalamität und Marktüberlastung | bundesweiter Erzeugerpreisindex | `sa-marktindex-sorten`, `sa-marktzustand-kalamitaetsjahr` |
+| Welche maßgerechten Abschnitte kein Stammholz werden (Anteil nach Durchmesser, Güte, Fäule, Schadholz, Absatz; Thüringen) | fester Anteil je Holzartengruppe, eingestellt an der Thüringer Einschlagsstatistik | `sa-stammholzausbeute` |
 | Grenze Industrie-/Energieholz | Verkaufsmengen | `sa-energieholzanteil-verkaufsmengen` |
 | Schwächste Stammholzklasse je Art | aus Verkaufsmengen je Klasse mit Schwelle 5 % abgelesen | `sa-stammholz-mindestklasse` |
 | Stockhöhe | 0,3 m | `sa-stockhoehe` |

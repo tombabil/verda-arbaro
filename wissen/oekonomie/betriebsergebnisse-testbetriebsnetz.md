@@ -2,9 +2,9 @@
 titel: Was ein Forstbetrieb verdient – Reinerträge im Testbetriebsnetz Forst
 thema: oekonomie
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-20
 geltung: Deutschland, Betriebe ab 200 ha Wald; Forstwirtschaftsjahre 2019–2024
-quellen: [bmleh-2026-tbn-forst-2024, bmleh-2026-holzmarktbericht-2025]
+quellen: [bmleh-2026-tbn-forst-2024, bmleh-2026-holzmarktbericht-2025, bmleh-2026-tbn-forst-2024-tabellen, bmel-2023-tbn-ausfuehrungsanweisung]
 ---
 
 # Reinerträge im Testbetriebsnetz Forst
@@ -49,6 +49,13 @@ Fichte 245 / 187; Kiefer 65 / −39; Buche und Eiche 46 / −6; gemischt 73 / �
 ### Ausblick 2025
 
 Holzpreisindex 115 (+9 %), Stammholz +10,5 %, davon Fichte +10,8 %, Buche +2,9 %, Eiche −0,3 % [bmleh-2026-tbn-forst-2024, S. 17]. Der Einschlag sank 2025 bundesweit auf 57,3 Mio. m³ [bmleh-2026-holzmarktbericht-2025, S. 4].
+
+### Wie Einschlag, Stammholzanteil und Erlös abgegrenzt sind (ergänzt 20.12.2026)
+
+- Der Holzeinschlag des TBN umfasst Stammholz, sonstiges verwertbares Holz und unverwertbares, im Wald verbleibendes Holz (geschätzt, wenn nicht gebucht); frei Stock verkauftes Holz (Selbstwerbung) und Naturalentnahmen (Eigenverbrauch, Berechtigte, Verluste) sind Teil des Einschlags [bmel-2023-tbn-ausfuehrungsanweisung, Abschn. 3, S. 3-1 bis 3-2]. Stammholz ist alles Langholz einschließlich Langholzabschnitte und Schwellen, ohne Stangen und Industrieholz lang [ebd.]. Die Holzerlöse je m³ gelten ohne Selbstwerbung und Freistockverkauf [ebd., Abschn. 4, S. 4-1].
+- Wie groß der Stockverkauf ist, zeigt nur der Tabellenteil: Privatwaldbetriebe Fichte 14,7 %, Kiefer 45,0 %, Buche/Eiche 22,9 %, gemischt 45,1 %, alle 26,0 % des Einschlags [bmleh-2026-tbn-forst-2024-tabellen, Tab. 4, PDF-S. 8]. Die Gruppe gemischt beruht auf 15 Betrieben [ebd.].
+- Der Stammholzanteil (gemischt 32,9 %) ist auf den ganzen Einschlag bezogen, der Erlös (66,8 €/m³) nur auf das nicht frei Stock verkaufte Holz. Ob Stockverkaufsholz nach Sorten gebucht wird, regelt die Anweisung nicht. Wäre darin kein Stammholz gebucht, hätte das selbst aufgearbeitete Holz der Gruppe gemischt rund 60 % Stammholz (eigene Rechnung: 32,9 ÷ (100 − 45,1)); der wahre Wert liegt zwischen beiden Lesarten. Die Gruppe mit dem niedrigsten Stammholzanteil (15,1 %) erzielte für Fichte ohne Selbstwerbung 87,6 €/m³, was zu so wenig Stammholz nicht passt [bmleh-2026-tbn-forst-2024-tabellen, Tab. 6, PDF-S. 13–14].
+- Erntekosten: Der Tabellenteil weist den Holzernteaufwand ohne Selbstwerbung je m³ (gemischt 26,9, Fichte 20,9, Kiefer 26,4, Buche/Eiche 21,7 €/m³) und den erntekostenfreien Holzerlös des verwertbaren Holzes aus (gemischt 40,8, Fichte 49,2, Kiefer 35,4, Buche/Eiche 53,1 €/m³) [bmleh-2026-tbn-forst-2024-tabellen, Tab. 4, PDF-S. 9]. Holzernte je ha geteilt durch den ganzen Einschlag (gemischt 71 ÷ 4,9 = 14,5 €/m³) unterschätzt die Erntekosten je selbst geerntetem m³ deshalb stark.
 
 ## Streitpunkte
 

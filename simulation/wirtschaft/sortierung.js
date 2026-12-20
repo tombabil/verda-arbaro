@@ -28,6 +28,12 @@
 // Stand 3: Nicht verwertetes Derbholz (NVD) nach der amtlichen Einschlagsstatistik bleibt im Bestand
 // (sa-nicht-verwertetes-derbholz, wm-destatis-nvd-anteil-raumholz-*): ein fester Anteil des Holzes oberhalb
 // des Stammholzes (Industrie-/Energieholz) wird nicht verkauft und zählt zum Ernteverlust.
+//
+// Stand 4: Stammholzausbeute (sa-stammholzausbeute, wm-th-stammholzausbeute-*). Nicht jeder nach Maß
+// stammholztaugliche Abschnitt wird als Stammholz verkauft (Güte, Fäule, Krümmung, Schadholz, Markt). Der
+// Anteil je Holzartengruppe ist an der Thüringer Einschlagsstatistik 2013–2022 eingestellt, angewandt auf die
+// in der BWI 2012–2022 genutzten Thüringer Probebäume. Der nicht ausgebeutete Teil wird Raumholz (mit NVD,
+// Raumübermaß und Aufteilung in Industrie- und Energieholz).
 
 import { passeSchaftform, volumenOhneRinde } from './schaftform.js';
 
@@ -189,6 +195,16 @@ export function nvdAnteil(zahlen, art) {
   return zahlen.wert(`wm-destatis-nvd-anteil-raumholz-${gruppe}`) / 100;
 }
 
+/**
+ * Stammholzausbeute (Stand 4): Anteil des nach Maß stammholztauglichen Holzes, der als Stammholz verkauft wird
+ * (sa-stammholzausbeute, wm-th-stammholzausbeute-*). Der Rest geht in Industrie- und Energieholz.
+ */
+export function stammholzausbeute(zahlen, art) {
+  const gruppe = zahlen.eintrag('sa-stammholzausbeute').wert[art];
+  if (!gruppe) throw new Error(`Wirtschaftsmodul: Baumart „${art}“ ist in sa-stammholzausbeute keiner Holzartengruppe zugeordnet.`);
+  return zahlen.wert(`wm-th-stammholzausbeute-${gruppe}`) / 100;
+}
+
 /** Kronenansatzhöhe nach Sharma u. a. (2017), Koeffizienten aus ebm-sharma-kronenansatz-*. */
 export function kronenansatz(zahlen, art, bhd, hoehe, kontext = {}) {
   const id = artInfo(zahlen, art).gruppe === 'laub' ? 'ebm-sharma-kronenansatz-buche' : 'ebm-sharma-kronenansatz-fichte';
@@ -289,6 +305,7 @@ export function sortiereBaum(baum, { zahlen, kontext = {}, anzahl = 1, schadursa
   const wirkung = schadwirkung(zahlen, baum, { schadursache, kaeferstadium });
   const e = energieholzanteil(zahlen, art);
   const aNvd = nvdAnteil(zahlen, art);
+  const ausbeute = stammholzausbeute(zahlen, art);
 
   let zoneOben = h7;
   let hKrone = null;
@@ -334,8 +351,11 @@ export function sortiereBaum(baum, { zahlen, kontext = {}, anzahl = 1, schadursa
       if (!gewaehlt) break;
       const { l, k } = gewaehlt;
       const vmr = schaft.volumen(h, h + l);
-      const vor = volumenOhneRinde(schaft, h, h + l, rinde);
-      verlust.rinde += vmr - vor;
+      const vorGesamt = volumenOhneRinde(schaft, h, h + l, rinde);
+      verlust.rinde += vmr - vorGesamt;
+      // Stammholzausbeute: nur dieser Anteil des stammholztauglichen Abschnitts wird Stammholz, der Rest Raumholz.
+      const vor = vorGesamt * ausbeute;
+      industrie += vorGesamt - vor;
       verlust.uebermass += vor * laengenuebermass;
       const verkauf = vor * (1 - laengenuebermass);
       const anteile = mindereGuete(rotkern(zahlen, art, k, gueteanteile(zahlen, art, k)), wirkung);
