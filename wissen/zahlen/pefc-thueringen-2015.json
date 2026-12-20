@@ -320,13 +320,14 @@
   },
   {
     "id": "pefc15-esche-geschaedigt",
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt; die Fundstelle ist Druckseite 43, nicht 44.",
     "groesse": "Anteil vom Eschentriebsterben betroffener Eschen (WZE)",
     "wert": 39,
     "einheit": "%",
     "bezugsjahr": 2014,
     "geltung": "Thüringen",
     "quelle": "pefc-thueringen-2015-waldbericht",
-    "fundstelle": "S. 44",
+    "fundstelle": "S. 43 (PDF-S. 45)",
     "status": "belegt"
   },
   {

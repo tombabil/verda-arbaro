@@ -217,12 +217,12 @@
   "groesse": "Holzernte- und Rückekosten Hangvollernter mit Hangtragschlepper",
   "wert": 21,
   "einheit": "€/Fm",
-  "bezugsjahr": 2025,
+  "bezugsjahr": 2008,
   "geltung": "Baden-Württemberg, Referenzstudien verschiedener Jahre",
   "quelle": "fva-2025-bewertungsmatrix-holzernte",
   "fundstelle": "Zeile 18",
   "status": "belegt",
-  "anmerkung": "Referenz Schmitt et al. 2008"
+  "anmerkung": "Referenz Schmitt et al. 2008. geprüft am 20.12.2026: Kostenstand der Referenzstudie Schmitt et al. 2008."
  },
  {
   "id": "ve-fva-kosten-triberger-zweiseil",

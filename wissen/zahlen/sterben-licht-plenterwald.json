@@ -1,6 +1,7 @@
 [
   {
     "id": "slp-holzwarth-flaeche",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "Größe der Inventurfläche Weberstedter Holz (Vollaufnahme ab 1 cm BHD, 1999 und 2007)",
     "wert": 28.5,
     "einheit": "ha",
@@ -11,6 +12,7 @@
   },
   {
     "id": "slp-holzwarth-grundflaeche-1999",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "Bestandesgrundfläche 1999 (alle Bäume ab 1 cm BHD)",
     "wert": 35.9,
     "einheit": "m²/ha",
@@ -22,6 +24,7 @@
   },
   {
     "id": "slp-holzwarth-grundflaeche-2007",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "Bestandesgrundfläche 2007 (alle Bäume ab 1 cm BHD)",
     "wert": 37.2,
     "einheit": "m²/ha",
@@ -41,7 +44,7 @@
     "quelle": "holzwarth-2013-mortalitaet-hainich",
     "fundstelle": "S. 3, Tab. 1 (eigene Rechnung)",
     "status": "belegt",
-    "anmerkung": "Eigene Rechnung: 14.726 Bäume / 28,5 ha; 2007: 13.552 Bäume (476/ha)"
+    "anmerkung": "Eigene Rechnung: 14.726 Bäume / 28,5 ha; 2007: 13.552 Bäume (476/ha) Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-holzwarth-sterberate-stammzahl",
@@ -53,7 +56,7 @@
     "quelle": "holzwarth-2013-mortalitaet-hainich",
     "fundstelle": "S. 4",
     "status": "belegt",
-    "anmerkung": "1663 tote Bäume in 8 Jahren; Hitzesommer 2003 im Zeitraum; Kluppschwelle 1 cm, nicht direkt mit Raten ab 7 cm vergleichbar"
+    "anmerkung": "1663 tote Bäume in 8 Jahren; Hitzesommer 2003 im Zeitraum; Kluppschwelle 1 cm, nicht direkt mit Raten ab 7 cm vergleichbar. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-holzwarth-sterberate-grundflaeche",
@@ -65,7 +68,7 @@
     "quelle": "holzwarth-2013-mortalitaet-hainich",
     "fundstelle": "S. 4",
     "status": "belegt",
-    "anmerkung": "Weniger abhängig von der Kluppschwelle als die Stammzahlrate; Kalibrier- oder Prüfziel für ungenutzte Buchenbestände bei G ≈ 36 m²/ha"
+    "anmerkung": "Weniger abhängig von der Kluppschwelle als die Stammzahlrate; Kalibrier- oder Prüfziel für ungenutzte Buchenbestände bei G ≈ 36 m²/ha. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-holzwarth-sterberate-buche",
@@ -77,7 +80,7 @@
     "quelle": "holzwarth-2013-mortalitaet-hainich",
     "fundstelle": "S. 3, Tab. 1 (eigene Rechnung)",
     "status": "belegt",
-    "anmerkung": "Eigene Rechnung 1 − (1 − 1535/13297)^(1/8)"
+    "anmerkung": "Eigene Rechnung 1 − (1 − 1535/13297)^(1/8) Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-holzwarth-sterberate-esche",
@@ -89,7 +92,7 @@
     "quelle": "holzwarth-2013-mortalitaet-hainich",
     "fundstelle": "S. 3, Tab. 1 (eigene Rechnung)",
     "status": "belegt",
-    "anmerkung": "Eigene Rechnung 1 − (1 − 39/564)^(1/8)"
+    "anmerkung": "Eigene Rechnung 1 − (1 − 39/564)^(1/8) Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-holzwarth-sterberate-hainbuche",
@@ -101,7 +104,7 @@
     "quelle": "holzwarth-2013-mortalitaet-hainich",
     "fundstelle": "S. 3, Tab. 1 (eigene Rechnung)",
     "status": "belegt",
-    "anmerkung": "Eigene Rechnung 1 − (1 − 30/391)^(1/8)"
+    "anmerkung": "Eigene Rechnung 1 − (1 − 30/391)^(1/8) Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-holzwarth-sterberate-bergahorn",
@@ -113,7 +116,7 @@
     "quelle": "holzwarth-2013-mortalitaet-hainich",
     "fundstelle": "S. 3, Tab. 1 (eigene Rechnung)",
     "status": "belegt",
-    "anmerkung": "Eigene Rechnung 1 − (1 − 14/322)^(1/8)"
+    "anmerkung": "Eigene Rechnung 1 − (1 − 14/322)^(1/8) Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-holzwarth-sterberate-bergulme",
@@ -125,10 +128,11 @@
     "quelle": "holzwarth-2013-mortalitaet-hainich",
     "fundstelle": "S. 3, Tab. 1 (eigene Rechnung)",
     "status": "belegt",
-    "anmerkung": "Eigene Rechnung 1 − (1 − 35/70)^(1/8); Ursache des hohen Ulmensterbens im Artikel nicht genannt"
+    "anmerkung": "Eigene Rechnung 1 − (1 − 35/70)^(1/8); Ursache des hohen Ulmensterbens im Artikel nicht genannt. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-holzwarth-anteil-stehend-stammzahl",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "Anteil stehend abgestorbener Bäume an allen toten Bäumen (Stammzahl)",
     "wert": 61,
     "einheit": "%",
@@ -146,10 +150,11 @@
     "quelle": "holzwarth-2013-mortalitaet-hainich",
     "fundstelle": "S. 4",
     "status": "belegt",
-    "anmerkung": "von 1663 toten Bäumen"
+    "anmerkung": "von 1663 toten Bäumen. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-holzwarth-grundflaechenanteil-stehend",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "Anteil an der Grundfläche der toten Bäume: stehend abgestorben",
     "wert": 36,
     "einheit": "%",
@@ -160,6 +165,7 @@
   },
   {
     "id": "slp-holzwarth-grundflaechenanteil-geworfen-faeule",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "Anteil an der Grundfläche der toten Bäume: geworfen mit Fäule",
     "wert": 8,
     "einheit": "%",
@@ -170,6 +176,7 @@
   },
   {
     "id": "slp-holzwarth-grundflaechenanteil-geworfen",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "Anteil an der Grundfläche der toten Bäume: geworfen ohne Fäule",
     "wert": 23,
     "einheit": "%",
@@ -180,6 +187,7 @@
   },
   {
     "id": "slp-holzwarth-grundflaechenanteil-gebrochen-faeule",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "Anteil an der Grundfläche der toten Bäume: gebrochen mit Fäule",
     "wert": 17,
     "einheit": "%",
@@ -190,6 +198,7 @@
   },
   {
     "id": "slp-holzwarth-grundflaechenanteil-gebrochen",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "Anteil an der Grundfläche der toten Bäume: gebrochen ohne Fäule",
     "wert": 7,
     "einheit": "%",
@@ -288,6 +297,7 @@
   },
   {
     "id": "slp-holzwarth-buche-minimum-bhd",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "BHD-Bereich mit dem geringsten Sterberisiko der Buche (U-Kurve)",
     "spanne": [
       30,
@@ -308,7 +318,7 @@
     "quelle": "holzwarth-2013-mortalitaet-hainich",
     "fundstelle": "S. 5",
     "status": "belegt",
-    "anmerkung": "Brechen mit Fäule wird ab etwa 80 cm die wichtigste Todesart"
+    "anmerkung": "Brechen mit Fäule wird ab etwa 80 cm die wichtigste Todesart. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-holzwarth-buche-anteil-stehend-klein",
@@ -347,7 +357,7 @@
     "quelle": "holzwarth-2013-mortalitaet-hainich",
     "fundstelle": "S. 5, Tab. 2",
     "status": "belegt",
-    "anmerkung": "Modell ohne Todesarten 0,72"
+    "anmerkung": "Modell ohne Todesarten 0,72. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-holzwarth-lebensdauer-buche",
@@ -362,10 +372,11 @@
     "quelle": "holzwarth-2013-mortalitaet-hainich",
     "fundstelle": "S. 6",
     "status": "belegt",
-    "anmerkung": "95 %-Intervall; Extrapolation über das beobachtete Höchstalter von 285 Jahren hinaus"
+    "anmerkung": "95 %-Intervall; Extrapolation über das beobachtete Höchstalter von 285 Jahren hinaus. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-holzwarth-lebensdauer-buche-spaet",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "Lebensdauer der Buche aus den späten Todesarten (Werfen, Brechen, spätes stehendes Absterben)",
     "wert": 405,
     "spanne": [
@@ -387,10 +398,11 @@
     "quelle": "holzwarth-2013-mortalitaet-hainich",
     "fundstelle": "S. 8",
     "status": "belegt",
-    "anmerkung": "danach ruhige Phase; ab etwa 150 Jahren rasch steigendes Sterben"
+    "anmerkung": "danach ruhige Phase; ab etwa 150 Jahren rasch steigendes Sterben. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-holzwarth-buche-phase-anstieg",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "Alter, ab dem das Sterben der Buche rasch ansteigt",
     "wert": 150,
     "einheit": "Jahre",
@@ -408,7 +420,7 @@
     "quelle": "holzwarth-2013-mortalitaet-hainich",
     "fundstelle": "S. 3",
     "status": "belegt",
-    "anmerkung": "Vermutlich dieselbe Datensammlung wie vm-hoechstalter-buche-keula; nicht unabhängig"
+    "anmerkung": "Vermutlich dieselbe Datensammlung wie vm-hoechstalter-buche-keula; nicht unabhängig. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-schuetz-gleichgewicht-grundflaeche",
@@ -420,10 +432,11 @@
     "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
     "fundstelle": "S. 98",
     "status": "belegt",
-    "anmerkung": "Aus Gl. 6 und 7 rechnerisch 21,0 m²/ha (eigene Rechnung); Abweichung im Artikel nicht erklärt"
+    "anmerkung": "Aus Gl. 6 und 7 rechnerisch 21,0 m²/ha (eigene Rechnung); Abweichung im Artikel nicht erklärt. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-schuetz-gleichgewicht-vorrat-schaft",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "Vorrat im Gleichgewicht, Schaftholz ab 7 cm ohne Äste",
     "wert": 252.7,
     "einheit": "m³/ha",
@@ -443,7 +456,7 @@
     "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
     "fundstelle": "S. 98",
     "status": "belegt",
-    "anmerkung": "21 % über dem Schaftholzvorrat; mit Derbholzvorräten (mit Ästen) vergleichbar"
+    "anmerkung": "21 % über dem Schaftholzvorrat; mit Derbholzvorräten (mit Ästen) vergleichbar. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-schuetz-gleichgewicht-n-8-12",
@@ -455,10 +468,11 @@
     "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
     "fundstelle": "S. 98–99",
     "status": "belegt",
-    "anmerkung": "Genau 99,16; zum Vergleich Thüringer Zielkurve N = 473,91·BHD^(−4/3): rund 90 Bäume je ha in 8–12 cm (eigene Rechnung)"
+    "anmerkung": "Genau 99,16; zum Vergleich Thüringer Zielkurve N = 473,91·BHD^(−4/3): rund 90 Bäume je ha in 8–12 cm (eigene Rechnung) Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-schuetz-gleichgewicht-zuwachs",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "Volumenzuwachs im Gleichgewicht (Schaftholz)",
     "wert": 8.09,
     "einheit": "m³/ha/a",
@@ -470,6 +484,7 @@
   },
   {
     "id": "slp-schuetz-wachstumsstillstand-grundflaeche",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "Grundfläche, bei der der Durchmesserzuwachs des Nachwuchses (Stangen) praktisch aufhört und die Plenterstruktur verloren geht",
     "spanne": [
       24,
@@ -483,6 +498,7 @@
   },
   {
     "id": "slp-schuetz-wachstumsstillstand-vorrat",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "Vorrat (Schaftholz), bei dem der Nachwuchs aufhört zu wachsen",
     "spanne": [
       280,
@@ -496,6 +512,7 @@
   },
   {
     "id": "slp-schuetz-vorrat-versuchsflaechen",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "Vorrat der drei Langula-Versuchsflächen 1955–1995 (Schaftholz)",
     "spanne": [
       237,
@@ -509,6 +526,7 @@
   },
   {
     "id": "slp-schuetz-zuwachsmodell-r2",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "Bestimmtheitsmaß der Durchmesserzuwachsfunktion aus ln(BHD) und GCUM³",
     "wert": 0.881,
     "einheit": "–",
@@ -576,6 +594,7 @@
   },
   {
     "id": "slp-schuetz-entnahme-gering-bis-bhd",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "BHD, bis zu dem die Entnahme im Buchen-Plenterwald gering bleibt (Pflege, Auslese); darüber exponentieller Anstieg bis zum Zieldurchmesser",
     "spanne": [
       50,
@@ -600,6 +619,7 @@
   },
   {
     "id": "slp-schuetz-nadelplenter-gleichgewichtsvorrat",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "Gleichgewichtsvorrat eines Tannen-Fichten-Plenterwalds zum Vergleich (Höhronen, Emmental)",
     "wert": 413,
     "einheit": "m³/ha",
@@ -617,7 +637,7 @@
     "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
     "fundstelle": "S. 94, S. 99",
     "status": "belegt",
-    "anmerkung": "Esche 1,8, Ahorn 2,2 (S. 99)"
+    "anmerkung": "Esche 1,8, Ahorn 2,2 (S. 99) Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-schuetz-nachwuchs-mindestzuwachs-nadel",
@@ -639,7 +659,7 @@
     "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
     "fundstelle": "S. 94",
     "status": "belegt",
-    "anmerkung": "Hessenmöller u. a. 2018 nennen rund 10.000 ha buchendominierte, einzelstammweise genutzte Wälder in Nordwestthüringen"
+    "anmerkung": "Hessenmöller u. a. 2018 nennen rund 10.000 ha buchendominierte, einzelstammweise genutzte Wälder in Nordwestthüringen. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-einwuchs-massenbilanz-hessenmoeller",
@@ -672,7 +692,7 @@
     "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
     "fundstelle": "S. 634–635, Tab. II",
     "status": "belegt",
-    "anmerkung": "Standardfehler 0,0021; bereinigtes R² 0,556; Bestände 20–36 Jahre"
+    "anmerkung": "Standardfehler 0,0021; bereinigtes R² 0,556; Bestände 20–36 Jahre. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-sonohat-licht-fichte-g15",
@@ -738,7 +758,7 @@
     "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
     "fundstelle": "S. 634–635, Tab. II",
     "status": "belegt",
-    "anmerkung": "Standardfehler 0,0027; bereinigtes R² 0,804; Bestände 18–31 Jahre"
+    "anmerkung": "Standardfehler 0,0027; bereinigtes R² 0,804; Bestände 18–31 Jahre. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-sonohat-licht-douglasie-g15",
@@ -804,7 +824,7 @@
     "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
     "fundstelle": "S. 634–635, Tab. II",
     "status": "belegt",
-    "anmerkung": "Standardfehler 0,0059; bereinigtes R² 0,623; Lärche nur in der Vegetationszeit gemessen"
+    "anmerkung": "Standardfehler 0,0059; bereinigtes R² 0,623; Lärche nur in der Vegetationszeit gemessen. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-sonohat-licht-laerche-g15",
@@ -870,7 +890,7 @@
     "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
     "fundstelle": "S. 634–635, Tab. II",
     "status": "belegt",
-    "anmerkung": "Standardfehler 0,002; bereinigtes R² 0,731"
+    "anmerkung": "Standardfehler 0,002; bereinigtes R² 0,731. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-sonohat-licht-kiefer-g15",
@@ -929,6 +949,7 @@
   },
   {
     "id": "slp-sonohat-3s-bstern-fichte",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "Extinktionskoeffizient b* im Alter 20 Jahre (Modell 3S), fichte",
     "wert": 0.0876,
     "einheit": "ha/m²",
@@ -946,10 +967,11 @@
     "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
     "fundstelle": "S. 635, Tab. II",
     "status": "belegt",
-    "anmerkung": "Für Fichte (20–36 Jahre) und Douglasie (18–31 Jahre) über das Datenalter hinaus nicht gedeckt"
+    "anmerkung": "Für Fichte (20–36 Jahre) und Douglasie (18–31 Jahre) über das Datenalter hinaus nicht gedeckt. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-sonohat-3s-bstern-douglasie",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "Extinktionskoeffizient b* im Alter 20 Jahre (Modell 3S), douglasie",
     "wert": 0.0939,
     "einheit": "ha/m²",
@@ -967,10 +989,11 @@
     "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
     "fundstelle": "S. 635, Tab. II",
     "status": "belegt",
-    "anmerkung": "Für Fichte (20–36 Jahre) und Douglasie (18–31 Jahre) über das Datenalter hinaus nicht gedeckt"
+    "anmerkung": "Für Fichte (20–36 Jahre) und Douglasie (18–31 Jahre) über das Datenalter hinaus nicht gedeckt. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-sonohat-3s-bstern-laerche",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "Extinktionskoeffizient b* im Alter 20 Jahre (Modell 3S), laerche",
     "wert": 0.1131,
     "einheit": "ha/m²",
@@ -988,10 +1011,11 @@
     "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
     "fundstelle": "S. 635, Tab. II",
     "status": "belegt",
-    "anmerkung": "Für Fichte (20–36 Jahre) und Douglasie (18–31 Jahre) über das Datenalter hinaus nicht gedeckt"
+    "anmerkung": "Für Fichte (20–36 Jahre) und Douglasie (18–31 Jahre) über das Datenalter hinaus nicht gedeckt. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-sonohat-3s-bstern-kiefer",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "Extinktionskoeffizient b* im Alter 20 Jahre (Modell 3S), kiefer",
     "wert": 0.0748,
     "einheit": "ha/m²",
@@ -1009,7 +1033,7 @@
     "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
     "fundstelle": "S. 635, Tab. II",
     "status": "belegt",
-    "anmerkung": "Für Fichte (20–36 Jahre) und Douglasie (18–31 Jahre) über das Datenalter hinaus nicht gedeckt"
+    "anmerkung": "Für Fichte (20–36 Jahre) und Douglasie (18–31 Jahre) über das Datenalter hinaus nicht gedeckt. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-sonohat-3s-kiefer-alter60-100",
@@ -1050,7 +1074,7 @@
     "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
     "fundstelle": "S. 637, Gl. 7",
     "status": "belegt",
-    "anmerkung": "Wert = Vorfaktor 0,3; Abklingrate 0,5 je Jahr. Beispiel (eigene Rechnung): I = 0,3 ergibt Faktor 0,87 direkt nach dem Eingriff, 0,97 nach drei Jahren"
+    "anmerkung": "Wert = Vorfaktor 0,3; Abklingrate 0,5 je Jahr. Beispiel (eigene Rechnung): I = 0,3 ergibt Faktor 0,87 direkt nach dem Eingriff, 0,97 nach drei Jahren. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-sonohat-3s-r2-gepoolt",
@@ -1061,7 +1085,7 @@
     "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
     "fundstelle": "Tab. II",
     "status": "belegt",
-    "anmerkung": "je Art 0,73–0,87; mittlerer Fehler auf Prüfdaten 1,5–4,9 Prozentpunkte (Tab. III)"
+    "anmerkung": "je Art 0,73–0,87; mittlerer Fehler auf Prüfdaten 1,5–4,9 Prozentpunkte (Tab. III) Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-sonohat-anteil-g-erklaert",
@@ -1075,7 +1099,7 @@
     "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
     "fundstelle": "S. 632, Tab. I",
     "status": "belegt",
-    "anmerkung": "Douglasie 66, Fichte 51, Lärche 27, Kiefer 71"
+    "anmerkung": "Douglasie 66, Fichte 51, Lärche 27, Kiefer 71. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-sonohat-beispiel-alter-g20",
@@ -1089,7 +1113,7 @@
     "quelle": "sonohat-2004-lichtdurchlass-nadelholz",
     "fundstelle": "S. 637, Abb. 6",
     "status": "belegt",
-    "anmerkung": "von 5 % (20 Jahre) bis über 40 % (80 Jahre)"
+    "anmerkung": "von 5 % (20 Jahre) bis über 40 % (80 Jahre) Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "slp-huelsmann-datensaetze-buche",
@@ -1153,9 +1177,9 @@
     "einheit": "%",
     "geltung": "Schweiz (13 Naturwaldreservate)",
     "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
-    "fundstelle": "S. 530, Tab. 4",
+    "fundstelle": "S. 532, Tab. 4; S. 531",
     "status": "belegt",
-    "anmerkung": "33,1 % (Mittelwerte der Parameter), 32,5 % (gezogene Parameter); alte Formulierung 5,7 %"
+    "anmerkung": "33,1 % (Mittelwerte der Parameter), 32,5 % (gezogene Parameter); alte Formulierung 5,7 %. geprüft am 20.12.2026: Werte bestätigt, Seitenangabe der Tabelle berichtigt."
   },
   {
     "id": "slp-huelsmann-forclim-buche-tote",
@@ -1168,9 +1192,9 @@
     "einheit": "%",
     "geltung": "Schweiz (13 Naturwaldreservate)",
     "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
-    "fundstelle": "S. 530, Tab. 4",
+    "fundstelle": "S. 532, Tab. 4; S. 536",
     "status": "belegt",
-    "anmerkung": "vor allem Buchen unter 20 cm BHD; Ursache: überschätzter relativer Zuwachs kleiner Buchen im Waldmodell (S. 536)"
+    "anmerkung": "vor allem Buchen unter 20 cm BHD; Ursache: überschätzter relativer Zuwachs kleiner Buchen im Waldmodell (S. 536) geprüft am 20.12.2026: Werte bestätigt, Seitenangabe der Tabelle berichtigt."
   },
   {
     "id": "slp-huelsmann-problembereich-bhd",

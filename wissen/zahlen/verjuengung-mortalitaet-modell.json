@@ -169,13 +169,13 @@
   {
     "id": "vm-licht-grundflaeche-koeff-buche",
     "groesse": "Koeffizient c der Näherung Lichtdurchlass T = exp(−c·G), G = Grundfläche in m²/ha, Buche",
-    "wert": 0.121,
+    "wert": 0.146,
     "einheit": "ha/m²",
     "geltung": "Mitteleuropa (aus Simulationswerten abgeleitet)",
     "quelle": "ligot-2016-lichtdurchlass-mischung-struktur",
     "fundstelle": "S. 5 (eigene Rechnung)",
     "status": "schaetzung",
-    "anmerkung": "Eigene Rechnung: −ln(0,048)/25 m²/ha; Mittel 4,8 % bei mittlerer Grundfläche 25 m²/ha gesetzt. Nur Größenordnung; Fichte, Tanne, Douglasie, Edellaubholz nicht belegt"
+    "anmerkung": "Eigene Rechnung: −ln(0,048)/25 m²/ha; Mittel 4,8 % bei mittlerer Grundfläche 25 m²/ha gesetzt. Nur Größenordnung; Fichte, Tanne, Douglasie, Edellaubholz nicht belegt. geprüft am 20.12.2026: Der Mittelwert 4,8 % gilt über drei Grundflächen (15, 25, 35 m²/ha); weil der Durchschnitt von Exponentialwerten über dem Wert bei mittlerer Grundfläche liegt, unterschätzt −ln(0,048)/25 den Koeffizienten. Mit dem Ansatz, dass der Durchschnitt von exp(−c·G) über die drei Grundflächen 4,8 % ergibt, folgt c ≈ 0,146 (Licht 11 % bei 15, 2,6 % bei 25, 0,6 % bei 35 m²/ha). Nur Größenordnung."
   },
   {
     "id": "vm-licht-grundflaeche-koeff-eiche",
@@ -335,6 +335,7 @@
   },
   {
     "id": "vm-ueberleben-buche-tiefschatten",
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt; gilt laut Quelle für sehr langsam wachsende Pflanzen (Jahrringbreite 20–100 µm) der Höhenklasse 131–200 cm.",
     "groesse": "Mittlere Überlebensdauer von Buchenverjüngung im tiefen Schatten (2–3 % Licht)",
     "wert": 72,
     "einheit": "Jahre",
@@ -365,7 +366,7 @@
     "quelle": "petrovska-2022-ueberleben-schatten-buche",
     "fundstelle": "S. 51, Abb. 4",
     "status": "belegt",
-    "anmerkung": "eigene Umrechnung auf ein Jahr: 1 − 0,894^(1/3) = 3,7 %/a"
+    "anmerkung": "eigene Umrechnung auf ein Jahr: 1 − 0,894^(1/3) = 3,7 %/a. geprüft am 20.12.2026: Wert bestätigt; gilt für eine Jahrringbreite von 210 µm, laut Quelle typisch für vitale Buchen der Untersuchung."
   },
   {
     "id": "vm-sterben-3j-ahorn-schatten",
@@ -379,7 +380,7 @@
     "quelle": "petrovska-2022-ueberleben-schatten-buche",
     "fundstelle": "S. 51, Abb. 4",
     "status": "belegt",
-    "anmerkung": "eigene Umrechnung: 12,1–13,8 %/a"
+    "anmerkung": "eigene Umrechnung: 12,1–13,8 %/a. geprüft am 20.12.2026: Spanne bestätigt; Jahresumrechnung genau 12,1–13,7 %/a."
   },
   {
     "id": "vm-sterben-jaehrlich-buche-schatten",
@@ -390,10 +391,11 @@
     "quelle": "petrovska-2022-ueberleben-schatten-buche",
     "fundstelle": "S. 51, Abb. 4 (eigene Rechnung)",
     "status": "schaetzung",
-    "anmerkung": "aus 10,6 % in 3 Jahren; Ahorn 12,1–13,8 %/a"
+    "anmerkung": "aus 10,6 % in 3 Jahren; Ahorn 12,1–13,8 %/a. geprüft am 20.12.2026: Umrechnung bestätigt (Ahorn genau 12,1–13,7 %/a)."
   },
   {
     "id": "vm-freistellung-buche-urwald",
+    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "groesse": "Mittlere Dauer bis zur ersten Freistellung von Buchen im Urwald (zitiert nach Trotsiuk et al. 2012)",
     "wert": 65,
     "spanne": [
@@ -500,7 +502,7 @@
     "quelle": "nussbaumer-2016-mastjahre-europa",
     "fundstelle": "Tab. 4, S. 14",
     "status": "belegt",
-    "anmerkung": "Mastjahre 1995, 1999, 2001, 2004, 2006, 2009, 2011"
+    "anmerkung": "Mastjahre 1995, 1999, 2001, 2004, 2006, 2009, 2011. geprüft am 20.12.2026: Mastjahre in NRW laut Tab. 4: 2000, 2002, 2004, 2009, 2011 (Reihe 1999–2013, 15 Jahre). Die bisher genannten Jahre 1995, 1999, 2001, 2006 gehören zur Reihe Baden-Württemberg (1995–2013: 1995, 1999, 2001, 2006, 2009, 2011; Abstand 3,17 Jahre)."
   },
   {
     "id": "vm-mastfrequenz-buche-by",
@@ -511,7 +513,7 @@
     "quelle": "nussbaumer-2016-mastjahre-europa",
     "fundstelle": "Tab. 4, S. 14",
     "status": "belegt",
-    "anmerkung": "Mastjahre 2003, 2006, 2011 (Reihe ab 2001)"
+    "anmerkung": "Mastjahre 2003, 2006, 2011 (Reihe ab 2001) geprüft am 20.12.2026: Die bayerische Reihe in Tab. 4 umfasst 1999–2008 (10 Jahre) mit den Mastjahren 2003 und 2006; 2011 gehört nicht dazu. Groesse sinngemäß 'Bayern (1999–2008)' statt '(2001–2010)'."
   },
   {
     "id": "vm-mastfrequenz-eiche",
@@ -559,9 +561,9 @@
     "bezugsjahr": 2024,
     "geltung": "Bayern",
     "quelle": "stmelf-2024-forstliches-gutachten-bayern",
-    "fundstelle": "Abb. 3, S. 16–17",
+    "fundstelle": "Abb. 3, S. 15",
     "status": "belegt",
-    "anmerkung": "1991: 9.7 %"
+    "anmerkung": "1991: 9.7 %. geprüft am 20.12.2026: Werte bestätigt, Seitenangabe berichtigt."
   },
   {
     "id": "vm-leittriebverbiss-tanne-by-2024",
@@ -571,9 +573,9 @@
     "bezugsjahr": 2024,
     "geltung": "Bayern",
     "quelle": "stmelf-2024-forstliches-gutachten-bayern",
-    "fundstelle": "Abb. 3, S. 16–17",
+    "fundstelle": "Abb. 3, S. 15",
     "status": "belegt",
-    "anmerkung": "1991: 37.1 %"
+    "anmerkung": "1991: 37.1 %. geprüft am 20.12.2026: Werte bestätigt, Seitenangabe berichtigt."
   },
   {
     "id": "vm-leittriebverbiss-kiefer-by-2024",
@@ -583,9 +585,9 @@
     "bezugsjahr": 2024,
     "geltung": "Bayern",
     "quelle": "stmelf-2024-forstliches-gutachten-bayern",
-    "fundstelle": "Abb. 3, S. 16–17",
+    "fundstelle": "Abb. 3, S. 15",
     "status": "belegt",
-    "anmerkung": "1991: 7.5 %"
+    "anmerkung": "1991: 7.5 %. geprüft am 20.12.2026: Werte bestätigt, Seitenangabe berichtigt."
   },
   {
     "id": "vm-leittriebverbiss-buche-by-2024",
@@ -595,9 +597,9 @@
     "bezugsjahr": 2024,
     "geltung": "Bayern",
     "quelle": "stmelf-2024-forstliches-gutachten-bayern",
-    "fundstelle": "Abb. 3, S. 16–17",
+    "fundstelle": "Abb. 3, S. 15",
     "status": "belegt",
-    "anmerkung": "1991: 24.1 %"
+    "anmerkung": "1991: 24.1 %. geprüft am 20.12.2026: Werte bestätigt, Seitenangabe berichtigt."
   },
   {
     "id": "vm-leittriebverbiss-eiche-by-2024",
@@ -607,9 +609,9 @@
     "bezugsjahr": 2024,
     "geltung": "Bayern",
     "quelle": "stmelf-2024-forstliches-gutachten-bayern",
-    "fundstelle": "Abb. 3, S. 16–17",
+    "fundstelle": "Abb. 3, S. 15",
     "status": "belegt",
-    "anmerkung": "1991: 46.1 %"
+    "anmerkung": "1991: 46.1 %. geprüft am 20.12.2026: Werte bestätigt, Seitenangabe berichtigt."
   },
   {
     "id": "vm-leittriebverbiss-edellaub-by-2024",
@@ -619,9 +621,9 @@
     "bezugsjahr": 2024,
     "geltung": "Bayern",
     "quelle": "stmelf-2024-forstliches-gutachten-bayern",
-    "fundstelle": "Abb. 3, S. 16–17",
+    "fundstelle": "Abb. 3, S. 15",
     "status": "belegt",
-    "anmerkung": "1991: 35.2 %"
+    "anmerkung": "1991: 35.2 %. geprüft am 20.12.2026: Werte bestätigt, Seitenangabe berichtigt."
   },
   {
     "id": "vm-verbiss-bwi4-th-eiche",
@@ -812,6 +814,7 @@
   },
   {
     "id": "vm-mortalitaet-nwr-tanne",
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt; die Datensätze beginnen in der Schweiz bei 4 cm BHD, in Niedersachsen bei 7 cm, die Artrate schließt also kleine Bäume ab 4 cm ein.",
     "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, tanne",
     "wert": 1.3,
     "einheit": "%/a",
@@ -822,6 +825,7 @@
   },
   {
     "id": "vm-mortalitaet-nwr-bergahorn",
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt; die Datensätze beginnen in der Schweiz bei 4 cm BHD, in Niedersachsen bei 7 cm, die Artrate schließt also kleine Bäume ab 4 cm ein.",
     "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, bergahorn",
     "wert": 1.7,
     "einheit": "%/a",
@@ -832,6 +836,7 @@
   },
   {
     "id": "vm-mortalitaet-nwr-birke",
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt; die Datensätze beginnen in der Schweiz bei 4 cm BHD, in Niedersachsen bei 7 cm, die Artrate schließt also kleine Bäume ab 4 cm ein.",
     "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, birke",
     "wert": 4.5,
     "einheit": "%/a",
@@ -842,6 +847,7 @@
   },
   {
     "id": "vm-mortalitaet-nwr-hainbuche",
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt; die Datensätze beginnen in der Schweiz bei 4 cm BHD, in Niedersachsen bei 7 cm, die Artrate schließt also kleine Bäume ab 4 cm ein.",
     "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, hainbuche",
     "wert": 2.2,
     "einheit": "%/a",
@@ -852,6 +858,7 @@
   },
   {
     "id": "vm-mortalitaet-nwr-buche",
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt; die Datensätze beginnen in der Schweiz bei 4 cm BHD, in Niedersachsen bei 7 cm, die Artrate schließt also kleine Bäume ab 4 cm ein.",
     "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, buche",
     "wert": 1.4,
     "einheit": "%/a",
@@ -862,6 +869,7 @@
   },
   {
     "id": "vm-mortalitaet-nwr-esche",
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt; die Datensätze beginnen in der Schweiz bei 4 cm BHD, in Niedersachsen bei 7 cm, die Artrate schließt also kleine Bäume ab 4 cm ein.",
     "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, esche",
     "wert": 2.2,
     "einheit": "%/a",
@@ -872,6 +880,7 @@
   },
   {
     "id": "vm-mortalitaet-nwr-fichte",
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt; die Datensätze beginnen in der Schweiz bei 4 cm BHD, in Niedersachsen bei 7 cm, die Artrate schließt also kleine Bäume ab 4 cm ein.",
     "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, fichte",
     "wert": 1.5,
     "einheit": "%/a",
@@ -882,6 +891,7 @@
   },
   {
     "id": "vm-mortalitaet-nwr-kiefer",
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt; die Datensätze beginnen in der Schweiz bei 4 cm BHD, in Niedersachsen bei 7 cm, die Artrate schließt also kleine Bäume ab 4 cm ein.",
     "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, kiefer",
     "wert": 1.7,
     "einheit": "%/a",
@@ -892,6 +902,7 @@
   },
   {
     "id": "vm-mortalitaet-nwr-eiche",
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt; die Datensätze beginnen in der Schweiz bei 4 cm BHD, in Niedersachsen bei 7 cm, die Artrate schließt also kleine Bäume ab 4 cm ein.",
     "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, eiche",
     "wert": 2.0,
     "einheit": "%/a",
@@ -902,6 +913,7 @@
   },
   {
     "id": "vm-mortalitaet-nwr-linde",
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt; die Datensätze beginnen in der Schweiz bei 4 cm BHD, in Niedersachsen bei 7 cm, die Artrate schließt also kleine Bäume ab 4 cm ein.",
     "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, linde",
     "wert": 1.5,
     "einheit": "%/a",
@@ -912,6 +924,7 @@
   },
   {
     "id": "vm-mortalitaet-nwr-bergulme",
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt; die Datensätze beginnen in der Schweiz bei 4 cm BHD, in Niedersachsen bei 7 cm, die Artrate schließt also kleine Bäume ab 4 cm ein.",
     "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, bergulme",
     "wert": 1.8,
     "einheit": "%/a",
@@ -922,6 +935,7 @@
   },
   {
     "id": "vm-mortalitaet-nwr-feldahorn",
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt; die Datensätze beginnen in der Schweiz bei 4 cm BHD, in Niedersachsen bei 7 cm, die Artrate schließt also kleine Bäume ab 4 cm ein.",
     "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, feldahorn",
     "wert": 2.2,
     "einheit": "%/a",
@@ -932,6 +946,7 @@
   },
   {
     "id": "vm-mortalitaet-nwr-mehlbeere",
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt; die Datensätze beginnen in der Schweiz bei 4 cm BHD, in Niedersachsen bei 7 cm, die Artrate schließt also kleine Bäume ab 4 cm ein.",
     "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, mehlbeere",
     "wert": 3.3,
     "einheit": "%/a",
@@ -1465,7 +1480,7 @@
     "quelle": "kahl-2017-zersetzungsraten-13-baumarten",
     "fundstelle": "Anhang Tab. A3-1",
     "status": "belegt",
-    "anmerkung": "eigene Rechnung Halbwertszeit 0,693/k = 173 Jahre (nur Anfangsphase, ohne Fragmentierung)"
+    "anmerkung": "eigene Rechnung Halbwertszeit 0,693/k = 173 Jahre (nur Anfangsphase, ohne Fragmentierung) geprüft am 20.12.2026: Wert bestätigt, aber 37 von 89 Stämmen zeigten eine negative Abbaurate; die Autoren werten das als Messproblem. Nur als grober Hinweis auf sehr langsamen Anfangsabbau verwenden."
   },
   {
     "id": "vm-totholz-k-frueh-douglasie",
@@ -1476,7 +1491,7 @@
     "quelle": "kahl-2017-zersetzungsraten-13-baumarten",
     "fundstelle": "Anhang Tab. A3-1",
     "status": "belegt",
-    "anmerkung": "eigene Rechnung Halbwertszeit 0,693/k = 346 Jahre (nur Anfangsphase, ohne Fragmentierung)"
+    "anmerkung": "eigene Rechnung Halbwertszeit 0,693/k = 346 Jahre (nur Anfangsphase, ohne Fragmentierung) geprüft am 20.12.2026: Wert bestätigt, aber 40 von 87 Stämmen zeigten eine negative Abbaurate; die Autoren werten das als Messproblem. Nur als grober Hinweis auf sehr langsamen Anfangsabbau verwenden."
   },
   {
     "id": "vm-totholz-treegross-laubholz",

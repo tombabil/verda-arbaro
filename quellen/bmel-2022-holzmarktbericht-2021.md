@@ -19,7 +19,7 @@ Amtlicher Jahresbericht zum Rohholzmarkt. Hier genutzt allein wegen der Tabelle 
 
 ## Kernaussagen (eigene Worte)
 
-Druckseite 11 (nach Seite „- 10 -“), Indexwerte 2015 / 2016 / 2017 / 2018 / 2019 / 2020 / 2021, Wägungsanteil in Klammern:
+Druckseite 10 (Seitenzahl im Seitenkopf „- 10 -“), Indexwerte 2015 / 2016 / 2017 / 2018 / 2019 / 2020 / 2021, Wägungsanteil in Klammern:
 
 - Rohholz insgesamt (1000): 100 / 95,4 / 95,2 / 93,6 / 81,3 / 71,6 / 82,2.
 - Stammholz insgesamt (746,11): 100 / 95,9 / 97,8 / 95,4 / 80,8 / 70,7 / 83,3.

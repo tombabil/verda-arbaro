@@ -396,26 +396,26 @@
   {
     "id": "rn-flaeche-fichtengruppe-2022-th",
     "groesse": "Fläche der Holzartengruppe Fichte/Tanne/Douglasie/sonstiges Nadelholz (begehbarer Holzboden)",
-    "wert": 186707,
+    "wert": 168774,
     "einheit": "ha",
     "bezugsjahr": 2022,
     "geltung": "Thüringen",
     "quelle": "ffk-gotha-2024-bwi4-thueringen",
     "fundstelle": "S. 2 und S. 4, Abb. 4",
     "status": "schaetzung",
-    "anmerkung": "eigene Rechnung; (31,2 + 0,5 + 0,3 + 3,4) % × 527.420 ha begehbarer Holzboden. Nenner für Schadholz je ha; die Fläche schrumpfte nach 2022 weiter."
+    "anmerkung": "eigene Rechnung; (31,2 + 0,5 + 0,3 + 3,4) % × 527.420 ha begehbarer Holzboden. Nenner für Schadholz je ha; die Fläche schrumpfte nach 2022 weiter. geprüft am 20.12.2026: Das Kürzel SLN (3,4 %) in Abb. 4 der Quelle steht für sonstiges Laubholz niedriger Lebensdauer und gehört nicht zur Fichtengruppe; Nadelholz zusammen 49,7 % laut Text der Quelle. Neu (31,2 + 0,5 + 0,3) % × 527.420 ha = 168.774 ha (bisher 186.707 ha)."
   },
   {
     "id": "rn-flaeche-buche-slh-2022-th",
     "groesse": "Fläche der Holzartengruppe Buche und sonstiges Laubholz (begehbarer Holzboden)",
-    "wert": 181960,
+    "wert": 199892,
     "einheit": "ha",
     "bezugsjahr": 2022,
     "geltung": "Thüringen",
     "quelle": "ffk-gotha-2024-bwi4-thueringen",
     "fundstelle": "S. 2 und S. 4, Abb. 4",
     "status": "schaetzung",
-    "anmerkung": "eigene Rechnung; (Buche 21,0 + Birke 4,0 + Ahorn 3,9 + Esche 3,0 + SLH 2,2 + Erle 0,4) % × 527.420 ha."
+    "anmerkung": "eigene Rechnung; (Buche 21,0 + Birke 4,0 + Ahorn 3,9 + Esche 3,0 + SLH 2,2 + Erle 0,4) % × 527.420 ha. geprüft am 20.12.2026: SLN (3,4 %, sonstiges Laubholz niedriger Lebensdauer) gehört zur Gruppe Buche/sonstiges Laubholz. Neu 37,9 % × 527.420 ha = 199.892 ha (bisher 181.960 ha)."
   },
   {
     "id": "rn-flaeche-kiefer-laerche-2022-th",
@@ -464,10 +464,10 @@
   {
     "id": "rn-insekten-je-ha-fichte-2020-2025-th",
     "groesse": "Insekten-Schadholz je ha Fichtengruppe und Jahr, Mittel 2020–2025",
-    "wert": 17.8,
+    "wert": 19.7,
     "spanne": [
-      6.4,
-      28.3
+      7.1,
+      31.3
     ],
     "einheit": "m³ o. R./(ha·a)",
     "bezugsjahr": 2025,
@@ -475,14 +475,14 @@
     "quelle": "tls-2026-schadholz-ursachen",
     "fundstelle": "Tabelle NT000542, Jahresansichten 2020–2025; Nenner rn-flaeche-fichtengruppe-2022-th",
     "status": "schaetzung",
-    "anmerkung": "eigene Rechnung; Jahreswerte 15,1 / 17,4 / 17,0 / 28,3 / 22,7 / 6,4. Fester Nenner 2022 unterschätzt die späteren Jahre."
+    "anmerkung": "eigene Rechnung; Jahreswerte 15,1 / 17,4 / 17,0 / 28,3 / 22,7 / 6,4. Fester Nenner 2022 unterschätzt die späteren Jahre. geprüft am 20.12.2026: Nenner berichtigt auf 168.774 ha (ohne SLN, das Laubholz ist); Jahreswerte 16,8 / 19,2 / 18,8 / 31,3 / 25,1 / 7,1."
   },
   {
     "id": "rn-insekten-anteil-vorrat-fichte-2020-2025-th",
     "groesse": "Insekten-Schadholz der Fichtengruppe in Prozent des Fichtenvorrats je Jahr (Größenordnung)",
     "spanne": [
-      1.7,
-      7.4
+      1.9,
+      8.2
     ],
     "einheit": "%/a",
     "bezugsjahr": 2025,
@@ -490,15 +490,15 @@
     "quelle": "tls-2026-schadholz-ursachen",
     "fundstelle": "Tabelle NT000542, Jahresansichten 2020–2025; Fichtenvorrat 384 Vfm/ha (BWI 3) aus arenhoevel-2017-fichte-thueringen, S. 82",
     "status": "schaetzung",
-    "anmerkung": "eigene Rechnung; m³ o. R. je ha ÷ 384 Vfm (m. R.) je ha ohne Rindenumrechnung; 2020 3,9 %, 2023 7,4 %, 2025 1,7 %."
+    "anmerkung": "eigene Rechnung; m³ o. R. je ha ÷ 384 Vfm (m. R.) je ha ohne Rindenumrechnung; 2020 3,9 %, 2023 7,4 %, 2025 1,7 %. geprüft am 20.12.2026: Fichtennenner berichtigt auf 168.774 ha; 2020 4,4 %, 2023 8,2 %, 2025 1,9 %."
   },
   {
     "id": "rn-schadholz-je-ha-fichte-2020-2025-th",
     "groesse": "Schadholz aller Ursachen je ha Fichtengruppe und Jahr, Mittel 2020–2025",
-    "wert": 20.1,
+    "wert": 22.3,
     "spanne": [
-      7.1,
-      30.1
+      7.8,
+      33.3
     ],
     "einheit": "m³ o. R./(ha·a)",
     "bezugsjahr": 2025,
@@ -506,7 +506,7 @@
     "quelle": "tls-2026-schadholz-ursachen",
     "fundstelle": "Tabelle NT000542, Jahresansichten 2020–2025; Nenner rn-flaeche-fichtengruppe-2022-th",
     "status": "schaetzung",
-    "anmerkung": "eigene Rechnung; Jahreswerte 20,7 / 18,9 / 20,5 / 30,1 / 23,7 / 7,1."
+    "anmerkung": "eigene Rechnung; Jahreswerte 20,7 / 18,9 / 20,5 / 30,1 / 23,7 / 7,1. geprüft am 20.12.2026: Nenner berichtigt auf 168.774 ha (ohne SLN, das Laubholz ist); Jahreswerte 22,9 / 20,9 / 22,6 / 33,3 / 26,2 / 7,8."
   },
   {
     "id": "rn-wind-je-ha-holzboden-2020-2025-th",
@@ -527,10 +527,10 @@
   {
     "id": "rn-wind-je-ha-fichte-2020-2025-th",
     "groesse": "Sturmholz je ha Fichtengruppe und Jahr, Mittel 2020–2025",
-    "wert": 0.97,
+    "wert": 1.07,
     "spanne": [
-      0.34,
-      2.33
+      0.38,
+      2.57
     ],
     "einheit": "m³ o. R./(ha·a)",
     "bezugsjahr": 2025,
@@ -538,7 +538,7 @@
     "quelle": "tls-2026-schadholz-ursachen",
     "fundstelle": "Tabelle NT000542, Jahresansichten 2020–2025; Nenner rn-flaeche-fichtengruppe-2022-th",
     "status": "schaetzung",
-    "anmerkung": "eigene Rechnung; Jahreswerte 1,12 / 0,34 / 2,33 / 0,50 / 0,91 / 0,61."
+    "anmerkung": "eigene Rechnung; Jahreswerte 1,12 / 0,34 / 2,33 / 0,50 / 0,91 / 0,61. geprüft am 20.12.2026: Nenner berichtigt auf 168.774 ha; Jahreswerte 1,24 / 0,38 / 2,57 / 0,55 / 1,00 / 0,68."
   },
   {
     "id": "rn-wind-je-ha-kiefer-2020-2025-th",
@@ -550,27 +550,27 @@
     "quelle": "tls-2026-schadholz-ursachen",
     "fundstelle": "Tabelle NT000542, Jahresansichten 2020–2025; Nenner rn-flaeche-kiefer-laerche-2022-th",
     "status": "schaetzung",
-    "anmerkung": "eigene Rechnung; 106,4 Tsd. m³ in 6 Jahren ÷ 93.353 ha."
+    "anmerkung": "eigene Rechnung; 106,4 Tsd. m³ in 6 Jahren ÷ 93.353 ha. geprüft am 20.12.2026: Summe Wind/Sturm Kiefer/Lärche 2020–2025 laut amtlicher Tabelle 99,4 Tsd. m³ (nicht 106,4); Jahreswerte 0,04/0,05/0,40/0,09/0,25/0,24, Mittel 0,177 – Wert 0,18 bleibt."
   },
   {
     "id": "rn-wind-je-ha-buche-slh-2020-2025-th",
     "groesse": "Sturmholz je ha Buche/sonstiges Laubholz und Jahr, Mittel 2020–2025",
-    "wert": 0.13,
+    "wert": 0.12,
     "einheit": "m³ o. R./(ha·a)",
     "bezugsjahr": 2025,
     "geltung": "Thüringen",
     "quelle": "tls-2026-schadholz-ursachen",
     "fundstelle": "Tabelle NT000542, Jahresansichten 2020–2025; Nenner rn-flaeche-buche-slh-2022-th",
     "status": "schaetzung",
-    "anmerkung": "eigene Rechnung; 141,5 Tsd. m³ in 6 Jahren ÷ 181.960 ha."
+    "anmerkung": "eigene Rechnung; 141,5 Tsd. m³ in 6 Jahren ÷ 181.960 ha. geprüft am 20.12.2026: Nenner berichtigt auf 199.892 ha (einschließlich SLN); 141,5 Tsd. m³ ÷ 6 ÷ 199.892 ha = 0,12."
   },
   {
     "id": "rn-trockenheit-je-ha-buche-slh-2020-2025-th",
     "groesse": "Trockenheits-Schadholz je ha Buche/sonstiges Laubholz und Jahr, Mittel 2020–2025",
-    "wert": 0.69,
+    "wert": 0.62,
     "spanne": [
-      0.05,
-      1.43
+      0.04,
+      1.31
     ],
     "einheit": "m³ o. R./(ha·a)",
     "bezugsjahr": 2025,
@@ -578,7 +578,7 @@
     "quelle": "tls-2026-schadholz-ursachen",
     "fundstelle": "Tabelle NT000542, Jahresansichten 2020–2025; Nenner rn-flaeche-buche-slh-2022-th",
     "status": "schaetzung",
-    "anmerkung": "eigene Rechnung; Jahreswerte 1,43 / 0,85 / 0,69 / 0,99 / 0,10 / 0,05. Das Dürrejahr 2019 (rund 1 Mio. fm Altbuchen, Kennung buche-altbuchen-duerre-2019-th) fehlt, weil die Ursache Trockenheit erst ab 2020 erfasst wird."
+    "anmerkung": "eigene Rechnung; Jahreswerte 1,43 / 0,85 / 0,69 / 0,99 / 0,10 / 0,05. Das Dürrejahr 2019 (rund 1 Mio. fm Altbuchen, Kennung buche-altbuchen-duerre-2019-th) fehlt, weil die Ursache Trockenheit erst ab 2020 erfasst wird. geprüft am 20.12.2026: Nenner berichtigt auf 199.892 ha (einschließlich SLN); Jahreswerte 1,31 / 0,78 / 0,63 / 0,90 / 0,09 / 0,04."
   },
   {
     "id": "rn-schnee-je-ha-holzboden-2024-2025-th",

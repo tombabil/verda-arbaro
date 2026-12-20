@@ -19,7 +19,7 @@ Ein Simulationskern, der je Bestand und Jahr würfelt, braucht Eintrittswahrsche
 
 **Weibull-Überlebensfunktion.** Staupendahl beschreibt das Überleben eines Bestandes bis zum Alter t mit S(t) = S100^((t/100)^α). S100 ist die Überlebenswahrscheinlichkeit bis Alter 100, α die Form des Risikos: unter 1 hohes Jugendrisiko, über 2 progressiv mit dem Alter steigendes Risiko [biber-2024-care4cmodel, Dokumentation und R/risk_models.R]. Die jährliche Ausfallwahrscheinlichkeit im Alter t ist h(t) = 1 − S(t+1)/S(t) (eigene Umformung).
 
-**Nenner der eigenen Rechnungen.** Holzboden Thüringen 534.416 ha, begehbarer Holzboden 527.420 ha, Waldfläche 555.819 ha, Privatwald 249.916 ha; Baumartenanteile am begehbaren Holzboden nach BWI 4 [ffk-gotha-2024-bwi4-thueringen, S. 2–4]. Daraus (eigene Rechnung): Fichte, Tanne, Douglasie und sonstiges Nadelholz 35,4 % = 186.707 ha; Buche und sonstiges Laubholz 34,5 % = 181.960 ha; Kiefer und Lärche 17,7 % = 93.353 ha. Die Gruppen entsprechen den Holzartengruppen der Einschlagsstatistik.
+**Nenner der eigenen Rechnungen.** Holzboden Thüringen 534.416 ha, begehbarer Holzboden 527.420 ha, Waldfläche 555.819 ha, Privatwald 249.916 ha; Baumartenanteile am begehbaren Holzboden nach BWI 4 [ffk-gotha-2024-bwi4-thueringen, S. 2–4]. Daraus (eigene Rechnung): Fichte, Tanne und Douglasie 32,0 % = 168.774 ha (sonstiges Nadelholz weist die Quelle nicht gesondert aus; das Kürzel SLN steht dort für sonstiges Laubholz niedriger Lebensdauer); Buche und sonstiges Laubholz einschließlich SLN 37,9 % = 199.892 ha; Kiefer und Lärche 17,7 % = 93.353 ha. Die Gruppen entsprechen den Holzartengruppen der Einschlagsstatistik.
 
 ## Zahlen
 
@@ -31,20 +31,20 @@ Güte nach der Skala des Parametersatzes: A Thüringer Wert, belegt; B belegt, a
 |---|---|---|---|---|
 | Schadholz gesamt | alle Baumarten, Kalamitätsphase | 7,5 m³ o. R./(ha·a), Spanne 2,7–11,0 (2020–2025) | eigene Rechnung [tls-2026-schadholz-ursachen; ffk-gotha-2024-bwi4-thueringen] | B |
 | Schadholz Privatwald | je ha Privatwald | 5,3 m³/(ha·a), Spanne 1,9–7,7 | eigene Rechnung, ebd. | B |
-| Borkenkäfer an Fichte | Fichtengruppe, Kalamitätsphase | 17,8 m³/(ha·a), Spanne 6,4–28,3; das sind etwa 2–7 % des Fichtenvorrats je Jahr | eigene Rechnung, ebd.; Vorrat 384 Vfm/ha [arenhoevel-2017-fichte-thueringen, S. 82] | B (Rate), C (Vorratsanteil) |
+| Borkenkäfer an Fichte | Fichtengruppe, Kalamitätsphase | 19,7 m³/(ha·a), Spanne 7,1–31,3; das sind etwa 2–8 % des Fichtenvorrats je Jahr | eigene Rechnung, ebd.; Vorrat 384 Vfm/ha [arenhoevel-2017-fichte-thueringen, S. 82] | B (Rate), C (Vorratsanteil) |
 | Fichte abgestorben | Baumzahl, Nachbarland | Normaljahre bis 2017: 0,2 %/a; Höchstwert 36 % (2023); 2024: 4,8 % | [nwfva-2024-waldzustandsbericht-st, PDF-S. 13] | B |
 | Fichtenfläche verloren | ganzes Land | 1,95 %/a (2012–2022) | eigene Rechnung [ffk-gotha-2024-bwi4-thueringen, S. 3] | B |
 | Bestandesausfall nach Alter | Weibull, Fichte α 2,78, S100 0,726 | 0,36 %/a (Alter 60), 0,60 % (80), 0,89 % (100), 1,23 % (120) | eigene Rechnung mit Parametern nach Staupendahl und Zucchini [biber-2024-care4cmodel] | C |
 | Bestandesausfall nach Alter, andere Arten | Weibull, Alter 100 | Buche 0,06 %/a, Eiche 0,08 %/a, Kiefer 0,20 %/a, Douglasie 0,28 %/a | ebd. | C |
 | Sturm, Grundlast | alle Baumarten, Jahre ohne Großsturm | 0,42 m³/(ha·a), Spanne 0,15–0,94 | eigene Rechnung [tls-2026-schadholz-ursachen] | B |
-| Sturm, Grundlast nach Baumart | Fichtengruppe / Kiefer-Lärche / Buche-Laubholz | 0,97 / 0,18 / 0,13 m³/(ha·a) | eigene Rechnung, ebd. | B |
+| Sturm, Grundlast nach Baumart | Fichtengruppe / Kiefer-Lärche / Buche-Laubholz | 1,07 / 0,18 / 0,12 m³/(ha·a) | eigene Rechnung, ebd. | B |
 | Großereignis Sturm oder Schnee (≥ rund 1 Mio. fm im Land) | Thüringen 1946–2025 | 0,063–0,075 Ereignisse/a (5–6 in 80 Jahren); Schneebruch allein 0,025/a | eigene Rechnung [arenhoevel-2017-fichte-thueringen, S. 83, Tab. 2; thueringenforst-2022-waldschutzinfo-sturm, S. 2] | C |
 | Schwere eines Großsturms | Kyrill 2007 | rund 2 % des Holzbodens geschädigt, 1,2 % Kahlfläche, 3 Mio. fm (amtlich 2007 Wind/Sturm 3,52 Mio. m³ ohne Rinde, alle Stürme des Jahres; Menge umstritten) | eigene Rechnung [tiebel-2017-strukturelemente-samenausbreitung, S. 1; arenhoevel-2017-fichte-thueringen, S. 83; destatis-2026-genesis-41261-holzeinschlag, Tabelle 41261-0012] | B |
 | Sturm nach Höhe | Oberhöhe | deutliche Zunahme ab 20 m, gleichbleibend hoch ab etwa 30 m | [kaulfuss-2012-sturmrisiko-senken, Abschnitt Baumhöhe] | B |
 | Sturm nach Höhe, Modell | Fichte, logistisch, je Aufnahmeintervall | Logit −3,65 + 0,04·h100 − 1,86·Bestockungsgrad + … ; flächiger Schaden: −21,18 + 0,339·h100 + 7,92·hd-Wert | [albrecht-2009-sturmschaden-versuchsflaechen, Tab. 9, S. 91; Tab. 11, S. 95] | C |
 | Sturm nach Baumart | gleiche Höhe | Fichte > Tanne/Douglasie > Kiefer/Lärche > Buche/Eiche | [hanewinkel-2015-windwurfschaeden, S. 119, Abb. 2; kohnle-2023-ausfaelle-douglasie-fichte, Abschnitt Sturm] | B |
 | Ausfall gesamt, bewirtschaftete Bestände | Versuchsflächen 1981–2022 | 0,8 %/a der Grundfläche | [kohnle-2023-ausfaelle-douglasie-fichte, Abschnitt Überblick] | B |
-| Trockenschäden Buche | Buche und sonstiges Laubholz | 0,69 m³/(ha·a), Spanne 0,05–1,43 (2020–2025); 2019 rund 1 Mio. fm Altbuchen | eigene Rechnung [tls-2026-schadholz-ursachen]; [thueringenforst-2020-geschaeftsbericht-2019, Vorwort] | B |
+| Trockenschäden Buche | Buche und sonstiges Laubholz | 0,62 m³/(ha·a), Spanne 0,04–1,31 (2020–2025); 2019 rund 1 Mio. fm Altbuchen | eigene Rechnung [tls-2026-schadholz-ursachen]; [thueringenforst-2020-geschaeftsbericht-2019, Vorwort] | B |
 | Buche abgestorben | Baumzahl, Nachbarland | bis 2019 höchstens 0,4 %/a, 2020 2 %, 2024 0,37 % | [nwfva-2024-waldzustandsbericht-st, PDF-S. 15] | B |
 | Kiefer, Eiche abgestorben | Baumzahl, Nachbarland | Kiefer Mittel 0,4 %/a (max. 1,7 %); Eiche Mittel 0,7 %/a (max. 2,8 %) | [nwfva-2024-waldzustandsbericht-st, PDF-S. 11, 17] | B |
 | Schneebruch, Grundlast | alle Baumarten | 0,017–0,024 m³/(ha·a) (2024, 2025) | eigene Rechnung [tls-2026-schadholz-ursachen] | B |
@@ -59,12 +59,12 @@ Güte nach der Skala des Parametersatzes: A Thüringer Wert, belegt; B belegt, a
 
 | Jahr | gesamt je ha Holzboden | Insekten je ha Fichtengruppe | Sturm je ha Fichtengruppe | Trockenheit je ha Buche/Laubholz |
 |---|---|---|---|---|
-| 2020 | 8,10 | 15,1 | 1,12 | 1,43 |
-| 2021 | 7,00 | 17,4 | 0,34 | 0,85 |
-| 2022 | 7,59 | 17,0 | 2,33 | 0,69 |
-| 2023 | 11,02 | 28,3 | 0,50 | 0,99 |
-| 2024 | 8,60 | 22,7 | 0,91 | 0,10 |
-| 2025 | 2,72 | 6,4 | 0,61 | 0,05 |
+| 2020 | 8,10 | 16,8 | 1,24 | 1,31 |
+| 2021 | 7,00 | 19,2 | 0,38 | 0,78 |
+| 2022 | 7,59 | 18,8 | 2,57 | 0,63 |
+| 2023 | 11,02 | 31,3 | 0,55 | 0,90 |
+| 2024 | 8,60 | 25,1 | 1,00 | 0,09 |
+| 2025 | 2,72 | 7,1 | 0,68 | 0,04 |
 
 Alle Werte in m³ o. R. je ha und Jahr. Rechenweg: Schadholzmenge der Holzartengruppe [tls-2026-schadholz-ursachen, Tabelle NT000542] geteilt durch die Fläche der Gruppe nach BWI 4 (Stand 2022). Weil die Fichtenfläche nach 2022 weiter geschrumpft ist, unterschätzt der feste Nenner die Werte 2023–2025.
 
@@ -76,7 +76,7 @@ Alle Werte in m³ o. R. je ha und Jahr. Rechenweg: Schadholzmenge der Holzarteng
 
 ## Bedeutung für Waldbesitzer
 
-In einer Fichtenkalamität fällt je ha Fichte rund das Doppelte des jährlichen Zuwachses als Käferholz an (eigene Gegenüberstellung: 17,8 m³ o. R. je ha und Jahr gegenüber einem Fichtenzuwachs von 11,5 m³/ha·a nach BWI 4 [ffk-gotha-2024-bwi4-thueringen, S. 9]). Laubholzbestände tragen ein Vielfaches weniger Risiko. Waldbrand ist in Thüringen selten: Rechnerisch brennt ein bestimmter Hektar im Mittel einmal in rund 40.000 Jahren (Kehrwert von 2,5·10⁻⁵, eigene Rechnung), in den Jahren 2018–2025 einmal in rund 23.000 Jahren.
+In einer Fichtenkalamität fällt je ha Fichte rund das Doppelte des jährlichen Zuwachses als Käferholz an (eigene Gegenüberstellung: 19,7 m³ o. R. je ha und Jahr gegenüber einem Fichtenzuwachs von 11,5 m³/ha·a nach BWI 4 [ffk-gotha-2024-bwi4-thueringen, S. 9]). Laubholzbestände tragen ein Vielfaches weniger Risiko. Waldbrand ist in Thüringen selten: Rechnerisch brennt ein bestimmter Hektar im Mittel einmal in rund 40.000 Jahren (Kehrwert von 2,5·10⁻⁵, eigene Rechnung), in den Jahren 2018–2025 einmal in rund 23.000 Jahren.
 
 ## Bedeutung für die Simulation
 

@@ -672,38 +672,38 @@
  {
   "id": "em-fichtenvorrat-th-2022",
   "groesse": "Vorrat der Holzartengruppe Fichte in Thüringen (Größenordnung)",
-  "wert": 71.7,
+  "wert": 64.8,
   "einheit": "Mio. m³",
   "bezugsjahr": 2022,
   "geltung": "Thüringen",
   "quelle": "arenhoevel-2017-fichte-thueringen",
   "fundstelle": "S. 82 (384 Vfm/ha); Fläche 186.707 ha aus rn-flaeche-fichtengruppe-2022-th",
   "status": "schaetzung",
-  "anmerkung": "eigene Rechnung 186.707 ha × 384 Vfm/ha; der Hektarvorrat stammt aus der Zeit vor der Kalamität und überschätzt den Vorrat 2022 vermutlich; Vfm mit Rinde"
+  "anmerkung": "eigene Rechnung 186.707 ha × 384 Vfm/ha; der Hektarvorrat stammt aus der Zeit vor der Kalamität und überschätzt den Vorrat 2022 vermutlich; Vfm mit Rinde. geprüft am 20.12.2026: Fläche der Fichtengruppe berichtigt auf 168.774 ha (ohne SLN, das Laubholz ist); 168.774 ha × 384 Vfm/ha = 64,8 Mio. m³."
  },
  {
   "id": "em-buchdrucker-befall-endemisch-anteil-th",
   "groesse": "Stehender Buchdrucker-Befall eines ruhigen Jahres (2002) als Anteil am Fichtenvorrat",
-  "wert": 9.5e-05,
+  "wert": 0.000105,
   "einheit": "Anteil/a",
   "bezugsjahr": 2002,
   "geltung": "Thüringen",
   "quelle": "thueringenforst-2026-waldschutzinfo-buchdrucker",
   "fundstelle": "S. 4 (6.800 Fm im Borkenkäferjahr 2002)",
   "status": "schaetzung",
-  "anmerkung": "eigene Rechnung 6.800 Fm ÷ (186.707 ha × 384 Vfm/ha); Nenner wie em-fichtenvorrat-th-2022"
+  "anmerkung": "eigene Rechnung 6.800 Fm ÷ (186.707 ha × 384 Vfm/ha); Nenner wie em-fichtenvorrat-th-2022. geprüft am 20.12.2026: Nenner berichtigt (168.774 ha × 384 Vfm/ha = 64,8 Mio. m³); 6.800 Fm beziehen sich auf das Borkenkäferjahr 2002."
  },
  {
   "id": "em-nadelholzanteil-holzboden-th",
   "groesse": "Anteil Nadelholz (Fichte, Tanne, Douglasie, sonstiges Nadelholz, Kiefer, Lärche) am begehbaren Holzboden",
-  "wert": 53.1,
+  "wert": 49.7,
   "einheit": "%",
   "bezugsjahr": 2022,
   "geltung": "Thüringen",
   "quelle": "ffk-gotha-2024-bwi4-thueringen",
-  "fundstelle": "S. 2–4 (Baumartenanteile BWI 4)",
-  "status": "schaetzung",
-  "anmerkung": "eigene Rechnung 35,4 % + 17,7 % (siehe ausfallraten-fuer-die-simulation, Abschnitt Grundlagen)"
+  "fundstelle": "S. 3 (Text) und S. 4, Abb. 4",
+  "status": "belegt",
+  "anmerkung": "eigene Rechnung 35,4 % + 17,7 % (siehe ausfallraten-fuer-die-simulation, Abschnitt Grundlagen) geprüft am 20.12.2026: Die Quelle nennt den Nadelholzanteil am begehbaren Holzboden direkt mit 49,7 %; der frühere Wert 53,1 % zählte die Gruppe SLN (sonstiges Laubholz niedriger Lebensdauer) als Nadelholz."
  },
  {
   "id": "em-waldbrand-nadelholzanteil-flaeche-2025-th",
@@ -756,10 +756,10 @@
  {
   "id": "em-trockenheit-je-ha-buche-slh-reihe-th",
   "groesse": "Trockenheits-Schadholz je ha Buche/sonstiges Laubholz, Jahreswerte",
-  "wert": 0.69,
+  "wert": 0.62,
   "spanne": [
-   0.05,
-   1.43
+   0.04,
+   1.31
   ],
   "einheit": "m³ o. R./(ha·a)",
   "bezugsjahr": 2025,
@@ -770,30 +770,30 @@
   "reihe": [
    [
     2020,
-    1.43
+    1.31
    ],
    [
     2021,
-    0.85
+    0.78
    ],
    [
     2022,
-    0.69
+    0.63
    ],
    [
     2023,
-    0.99
+    0.9
    ],
    [
     2024,
-    0.1
+    0.09
    ],
    [
     2025,
-    0.05
+    0.04
    ]
   ],
-  "anmerkung": "eigene Rechnung, Jahreswerte aus rn-trockenheit-je-ha-buche-slh-2020-2025-th als Reihe; wert = Mittel"
+  "anmerkung": "eigene Rechnung, Jahreswerte aus rn-trockenheit-je-ha-buche-slh-2020-2025-th als Reihe; wert = Mittel. geprüft am 20.12.2026: Nenner berichtigt auf 199.892 ha (einschließlich SLN)."
  },
  {
   "id": "em-buchdrucker-stehendbefall-reihe-th",
@@ -1104,7 +1104,8 @@
   "geltung": "Thüringen, Gesamtwald",
   "quelle": "thueringenforst-2023-geschaeftsbericht-2022",
   "fundstelle": "PDF-S. 11 (Vorjahreswert)",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "geprüft am 20.12.2026: Zahl stimmt; gemeint ist Schadholz durch Borkenkäfer an Fichte (Buchdrucker und Kupferstecher zusammen), nicht Buchdrucker allein."
  },
  {
   "id": "em-buchdrucker-befall-2022-th",
@@ -1116,7 +1117,7 @@
   "quelle": "thueringenforst-2023-geschaeftsbericht-2022",
   "fundstelle": "PDF-S. 11",
   "status": "belegt",
-  "anmerkung": "Vorwort (PDF-S. 3): rund 3,9 Mio. Fm, zunehmend auch höhere Lagen."
+  "anmerkung": "Vorwort (PDF-S. 3): rund 3,9 Mio. Fm, zunehmend auch höhere Lagen. geprüft am 20.12.2026: Zahl stimmt; Bezug Borkenkäfer an Fichte (Buchdrucker und Kupferstecher)."
  },
  {
   "id": "em-buchdrucker-befall-2023-th",
@@ -1128,7 +1129,7 @@
   "quelle": "thueringenforst-2025-geschaeftsbericht-2024",
   "fundstelle": "PDF-S. 17 (Vorjahreswert)",
   "status": "belegt",
-  "anmerkung": "Geschäftsbericht 2023 (PDF-S. 3, 13): fast 6 Mio. Fm."
+  "anmerkung": "Geschäftsbericht 2023 (PDF-S. 3, 13): fast 6 Mio. Fm. geprüft am 20.12.2026: Zahl stimmt; Bezug Fichtenborkenkäfer (Buchdrucker und Kupferstecher). Geschäftsbericht 2023 nennt „rd. 6 Mio. Fm“ auf PDF-S. 11 und 13."
  },
  {
   "id": "em-buchdrucker-befall-2024-th",
@@ -1139,7 +1140,8 @@
   "geltung": "Thüringen, Gesamtwald",
   "quelle": "thueringenforst-2025-geschaeftsbericht-2024",
   "fundstelle": "PDF-S. 17",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "geprüft am 20.12.2026: Zahl stimmt; Bezug Fichtenborkenkäfer (Buchdrucker und Kupferstecher). Zum Vergleich Waldschutz-Information 5/2025: Buchdrucker-Stehendbefall Kalenderjahr 2024 knapp 3,5 Mio. Fm, Borkenkäferjahr 2024 knapp 2,5 Mio. Fm."
  },
  {
   "id": "em-buchdrucker-befall-landeswald-2023-th",
@@ -1150,7 +1152,8 @@
   "geltung": "Thüringen, Staatswald (Landeswald)",
   "quelle": "thueringenforst-2025-geschaeftsbericht-2024",
   "fundstelle": "PDF-S. 17 (Vorjahreswert)",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "geprüft am 20.12.2026: Zahl stimmt; Bezug Käferholz der Fichtenborkenkäfer im Staatswald."
  },
  {
   "id": "em-buchdrucker-befall-landeswald-2024-th",
@@ -1161,7 +1164,8 @@
   "geltung": "Thüringen, Staatswald (Landeswald)",
   "quelle": "thueringenforst-2025-geschaeftsbericht-2024",
   "fundstelle": "PDF-S. 17",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "geprüft am 20.12.2026: Zahl stimmt; Bezug Käferholz der Fichtenborkenkäfer im Staatswald."
  },
  {
   "id": "em-buchdrucker-befall-2025-jan-sep-th",
@@ -1173,7 +1177,7 @@
   "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
   "fundstelle": "PDF-S. 30; PDF-S. 41 („knapp 0,5 Mio.“)",
   "status": "belegt",
-  "anmerkung": "Stehender Befall laut Meldewesen, Januar bis September. Nicht mit dem amtlichen Insekten-Schadholzeinschlag 2025 (1.229.800 m³ o. R., schadholz-insekten-2025-th) gleichsetzen: anderer Zeitraum, und der Einschlag enthält auch Holz, das im Vorjahr befallen wurde. Kein Widerspruch (geprüft 20.12.2026)"
+  "anmerkung": "Stehender Befall laut Meldewesen, Januar bis September. Nicht mit dem amtlichen Insekten-Schadholzeinschlag 2025 (1.229.800 m³ o. R., schadholz-insekten-2025-th) gleichsetzen: anderer Zeitraum, und der Einschlag enthält auch Holz, das im Vorjahr befallen wurde. Kein Widerspruch (geprüft 20.12.2026) Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
  },
  {
   "id": "em-buchdrucker-befall-anteil-jan-sep-th",
@@ -1201,7 +1205,7 @@
   "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
   "fundstelle": "PDF-S. 41",
   "status": "belegt",
-  "anmerkung": "Alle Fichtenborkenkäfer: mehr als 24 Mio. Fm (PDF-S. 31). Amtliche Statistik (hs-summe-schadholz-insekten-2018-2025-th): 22,2 Mio. m³ o. R. eingeschlagen."
+  "anmerkung": "Alle Fichtenborkenkäfer: mehr als 24 Mio. Fm (PDF-S. 31). Amtliche Statistik (hs-summe-schadholz-insekten-2018-2025-th): 22,2 Mio. m³ o. R. eingeschlagen. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
  },
  {
   "id": "em-sturmholz-gesamtwald-reihe-th",
@@ -1323,9 +1327,9 @@
   "bezugsjahr": "2022",
   "geltung": "Thüringen, Gesamtwald",
   "quelle": "thueringenforst-2023-geschaeftsbericht-2022",
-  "fundstelle": "PDF-S. 4",
+  "fundstelle": "PDF-S. 3 (Vorwort)",
   "status": "belegt",
-  "anmerkung": "Bericht: „über 400.000 Fm“; obere Grenze aus sturm-2022-februar-schadholz-th (450.000). Kein Widerspruch."
+  "anmerkung": "Bericht: „über 400.000 Fm“; obere Grenze aus sturm-2022-februar-schadholz-th (450.000). Kein Widerspruch. geprüft am 20.12.2026: Fundstelle ist PDF-S. 3."
  },
  {
   "id": "em-sturm-2025-th",
@@ -1461,7 +1465,8 @@
   "geltung": "Thüringen, WZE-Stichprobe (rund 3.600 Fichten 2017)",
   "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
   "fundstelle": "PDF-S. 11",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
  },
  {
   "id": "em-wze-fichtenanteil-stichprobe-th",
@@ -1473,7 +1478,7 @@
   "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
   "fundstelle": "PDF-S. 11",
   "status": "belegt",
-  "anmerkung": "1991: 46 %."
+  "anmerkung": "1991: 46 %. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
  },
  {
   "id": "em-phenips-dritte-generation-neuhaus-th",
@@ -1485,7 +1490,7 @@
   "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
   "fundstelle": "Abb. 38, PDF-S. 42",
   "status": "belegt",
-  "anmerkung": "Nur 2018. Zweite Generation in jedem Jahr."
+  "anmerkung": "Nur 2018. Zweite Generation in jedem Jahr. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
  },
  {
   "id": "em-phenips-dritte-generation-schleiz-th",
@@ -1497,7 +1502,7 @@
   "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
   "fundstelle": "Abb. 38, PDF-S. 42",
   "status": "belegt",
-  "anmerkung": "2018, 2019, 2022, 2024, 2025. Zweite Generation in jedem Jahr."
+  "anmerkung": "2018, 2019, 2022, 2024, 2025. Zweite Generation in jedem Jahr. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
  },
  {
   "id": "em-befall-nach-sturm-verzoegerung-th",
@@ -1509,7 +1514,7 @@
   "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
   "fundstelle": "PDF-S. 42",
   "status": "belegt",
-  "anmerkung": "„meist im Folgejahr“; in Dürrejahren steigt der Befall noch im selben Jahr. Die Langzeitreihe zeigt das nach Kyrill (2007 → 2008)."
+  "anmerkung": "„meist im Folgejahr“; in Dürrejahren steigt der Befall noch im selben Jahr. Die Langzeitreihe zeigt das nach Kyrill (2007 → 2008). Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
  },
  {
   "id": "em-schadflaeche-2018-2023-th",
@@ -1569,7 +1574,7 @@
   "quelle": "destatis-2026-genesis-41261-holzeinschlag",
   "fundstelle": "GENESIS-Online, Tabellen 41261-0010 und 41261-0012; eigene Rechnung aus hs-gesamteinschlag-fichte-th-reihe minus hs-schadholz-gesamt-fichte-th-reihe",
   "status": "schaetzung",
-  "anmerkung": "eigene Rechnung; Jahreswerte 931,6 / 647,9 / 511,8 / 731,7 / 590,1 / 437,3 / 471,2 / 826,9 gegenüber 1.181 im Mittel der ruhigen Jahre 2006 und 2009–2017. Bezogen auf den Fichtenvorrat in Efm o. R. (em-fichtenvorrat-th-2022 × wm-efm-vfm-verhaeltnis = 57,4 Mio.) rund 9 % in acht Jahren, mit dem Erfassungsgrad 81 % (hs-amtliche-statistik-erfassungsgrad-de) höchstens rund 11 %. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); eigene Berechnung"
+  "anmerkung": "eigene Rechnung; Jahreswerte 931,6 / 647,9 / 511,8 / 731,7 / 590,1 / 437,3 / 471,2 / 826,9 gegenüber 1.181 im Mittel der ruhigen Jahre 2006 und 2009–2017. Bezogen auf den Fichtenvorrat in Efm o. R. (em-fichtenvorrat-th-2022 × wm-efm-vfm-verhaeltnis = 57,4 Mio.) rund 9 % in acht Jahren, mit dem Erfassungsgrad 81 % (hs-amtliche-statistik-erfassungsgrad-de) höchstens rund 11 %. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); eigene Berechnung. geprüft am 20.12.2026: Wert bestätigt; mit dem berichtigten Fichtenvorrat (64,8 Mio. m³, rund 51,8 Mio. Efm o. R.) entspricht die reguläre Nutzung rund 10 % in acht Jahren, mit Erfassungsgrad 81 % höchstens rund 12 %."
  },
  {
   "id": "em-buchdrucker-neubefall-anteil-100m-npbw",
@@ -1585,7 +1590,7 @@
   "quelle": "kautz-2011-befallsausbreitung-npbw",
   "fundstelle": "Abschnitt 3.3, S. 602 (Abstract S. 598: rund 65 %)",
   "status": "belegt",
-  "anmerkung": "Mittel ± Standardabweichung über 20 Jahresschritte: 65,7 ± 13,3 %; spanne = Mittel ± SD. Im Volltext gelesen (Abdruck im Anhang der Dissertation Kautz 2013). Tatra (Potterf et al. 2019, nur Abstract): 71 %. Bewirtschaftet (Napfgebiet, Schweiz, stadelmann-2014-epidemien-schweiz): rund zwei Drittel innerhalb 300 m – flacher."
+  "anmerkung": "Mittel ± Standardabweichung über 20 Jahresschritte: 65,7 ± 13,3 %; spanne = Mittel ± SD. Im Volltext gelesen (Abdruck im Anhang der Dissertation Kautz 2013). Tatra (Potterf et al. 2019, nur Abstract): 71 %. Bewirtschaftet (Napfgebiet, Schweiz, stadelmann-2014-epidemien-schweiz): rund zwei Drittel innerhalb 300 m – flacher. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
  },
  {
   "id": "em-buchdrucker-neubefall-anteil-500m-npbw",
@@ -1601,7 +1606,7 @@
   "quelle": "kautz-2011-befallsausbreitung-npbw",
   "fundstelle": "Abschnitt 3.3, S. 602 (Abstract S. 598: rund 95 %)",
   "status": "belegt",
-  "anmerkung": "96,4 ± 5,9 %. Widerspruch: Seidl et al. 2016 zitieren Kautz et al. 2011 mit „95 % neuer Herde innerhalb 253 m“ (rs-kaefer-neubefall-distanz-95); diese Zahl steht in Kautz et al. 2011 nicht, die 100-m-Ringe lassen sie auch nicht zu. Tatra 97 % (Abstract Potterf et al. 2019); Napfgebiet rund 80 % (stadelmann-2014-epidemien-schweiz)."
+  "anmerkung": "96,4 ± 5,9 %. Widerspruch: Seidl et al. 2016 zitieren Kautz et al. 2011 mit „95 % neuer Herde innerhalb 253 m“ (rs-kaefer-neubefall-distanz-95); diese Zahl steht in Kautz et al. 2011 nicht, die 100-m-Ringe lassen sie auch nicht zu. Tatra 97 % (Abstract Potterf et al. 2019); Napfgebiet rund 80 % (stadelmann-2014-epidemien-schweiz). Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
  },
  {
   "id": "em-buchdrucker-nest-weiterwachsen-anteil-npbw",
@@ -1617,7 +1622,7 @@
   "quelle": "kautz-2013-dissertation-ausbreitung",
   "fundstelle": "Abschnitt 3.2.2, S. 38",
   "status": "belegt",
-  "anmerkung": "35,7 ± 11,8 %; bevorzugt nach Osten und Nordosten. Selbst gelesen (Volltext der Dissertation)."
+  "anmerkung": "35,7 ± 11,8 %; bevorzugt nach Osten und Nordosten. Selbst gelesen (Volltext der Dissertation). Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
  },
  {
   "id": "em-buchdrucker-befallene-fichtenflaeche-npbw-2009",
@@ -1633,7 +1638,7 @@
   "quelle": "kautz-2011-befallsausbreitung-npbw",
   "fundstelle": "Abschnitt 3.1, S. 602; Dissertation Kautz 2013, S. 35 (rund 57 % bis 2011)",
   "status": "belegt",
-  "anmerkung": "4.800 ha blieben 2009 als befallsfähige Fichtenfläche; auch ohne jede Bekämpfung blieb also knapp die Hälfte nach zwei Wellen verschont."
+  "anmerkung": "4.800 ha blieben 2009 als befallsfähige Fichtenfläche; auch ohne jede Bekämpfung blieb also knapp die Hälfte nach zwei Wellen verschont. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
  },
  {
   "id": "em-buchdrucker-flugdistanz-median-sumava",
@@ -1711,7 +1716,7 @@
   "quelle": "karvemo-2023-sturm-duerre-muster",
   "fundstelle": "Abstract",
   "status": "belegt",
-  "anmerkung": "„über 60 %“; Volltext (CC BY) nicht abrufbar, nur Abstract gelesen."
+  "anmerkung": "„über 60 %“; Volltext (CC BY) nicht abrufbar, nur Abstract gelesen. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
  },
  {
   "id": "em-buchdrucker-nester-anzahl-epidemie-npbw",
@@ -1791,12 +1796,12 @@
   "groesse": "Anteil geworfener Fichten, die innerhalb von drei Jahren vom Buchdrucker besiedelt werden",
   "wert": 72.9,
   "einheit": "% der geworfenen Fichten",
-  "bezugsjahr": "2014-2017",
+  "bezugsjahr": "2014-2016",
   "geltung": "Tatra (Slowakei), 225 Fichten nach Sturm 2014, ohne Räumung; im ersten Jahr 6 % der entwurzelten, Hauptbefall im 2. und 3. Jahr",
   "quelle": "hrosso-2020-sturmholz-besiedlung",
   "fundstelle": "Abschnitt 4.1 (164 von 225); Abschnitt 3.1, Abb. 4",
   "status": "belegt",
-  "anmerkung": "Gebrochene Fichten trocknen schneller aus und sind nach einem Jahr kaum noch bruttauglich. Volltext (CC BY) gelesen."
+  "anmerkung": "Gebrochene Fichten trocknen schneller aus und sind nach einem Jahr kaum noch bruttauglich. Volltext (CC BY) gelesen. geprüft am 20.12.2026: Erhebungszeitraum laut Quelle 2014–2016."
  },
  {
   "id": "em-buchdrucker-brutueberleben-gipfel",

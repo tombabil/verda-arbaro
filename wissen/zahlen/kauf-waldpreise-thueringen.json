@@ -672,7 +672,7 @@
     "quelle": "gutachterausschuss-th-2026-umsatz-preisuebersichten",
     "fundstelle": "IMB_TH_2026_Kaufpreise.xlsx, Blatt 4.3.5 T4-18, Zeile Gesamtergebnis",
     "status": "belegt",
-    "anmerkung": "717 ausgewertete Kauffälle; = 5.500 EUR/ha (eigene Umrechnung). Kennzahl von Kauffällen (Boden und Bestand zusammen, laut Bericht 2020 nur Wald mit Bestand); laut Herausgeber nicht für Verkehrswerte geeignet. Quellenvermerk: Immobilienmarktbericht Thüringen - Umsatz- und Preisübersichten 2026 © Zentrale Geschäftsstelle der Gutachterausschüsse für Grundstückswerte des Freistaats Thüringen"
+    "anmerkung": "717 ausgewertete Kauffälle; = 5.500 EUR/ha (eigene Umrechnung). Kennzahl von Kauffällen (Boden und Bestand zusammen, laut Bericht 2020 nur Wald mit Bestand); laut Herausgeber nicht für Verkehrswerte geeignet. Quellenvermerk: Immobilienmarktbericht Thüringen - Umsatz- und Preisübersichten 2026 © Zentrale Geschäftsstelle der Gutachterausschüsse für Grundstückswerte des Freistaats Thüringen. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "kauf-imb-wald-th-2025-mittelwert",
@@ -699,7 +699,7 @@
     "quelle": "gutachterausschuss-th-2026-umsatz-preisuebersichten",
     "fundstelle": "IMB_TH_2026_Kaufpreise.xlsx, Blatt 4.3.5 T4-18, Zeile Gesamtergebnis",
     "status": "belegt",
-    "anmerkung": "spanne = [5. Perzentil, 95. Perzentil]; 717 Kauffälle. Quellenvermerk: Immobilienmarktbericht Thüringen - Umsatz- und Preisübersichten 2026 © Zentrale Geschäftsstelle der Gutachterausschüsse für Grundstückswerte des Freistaats Thüringen"
+    "anmerkung": "spanne = [5. Perzentil, 95. Perzentil]; 717 Kauffälle. Quellenvermerk: Immobilienmarktbericht Thüringen - Umsatz- und Preisübersichten 2026 © Zentrale Geschäftsstelle der Gutachterausschüsse für Grundstückswerte des Freistaats Thüringen. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "kauf-imb-wald-th-2025-anzahl",
@@ -2075,7 +2075,7 @@
     "wert": 1067,
     "einheit": "Anzahl/Jahr",
     "fundstelle": "IMB_TH_2026_Umsaetze.xlsx, Blatt 4.3.5 T4-18, Zeile Gesamtergebnis",
-    "anmerkung": "Umsatzdatei: alle Kaufverträge über Waldflächen ohne Gemeinbedarfsflächen, ungewöhnliche Verhältnisse nicht ausgeschlossen (mehr Fälle als in der Preisauswertung). Quellenvermerk: Immobilienmarktbericht Thüringen - Umsatz- und Preisübersichten 2026 © Zentrale Geschäftsstelle der Gutachterausschüsse für Grundstückswerte des Freistaats Thüringen",
+    "anmerkung": "Umsatzdatei: alle Kaufverträge über Waldflächen ohne Gemeinbedarfsflächen, ungewöhnliche Verhältnisse nicht ausgeschlossen (mehr Fälle als in der Preisauswertung). Quellenvermerk: Immobilienmarktbericht Thüringen - Umsatz- und Preisübersichten 2026 © Zentrale Geschäftsstelle der Gutachterausschüsse für Grundstückswerte des Freistaats Thüringen. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "bezugsjahr": 2025,
     "geltung": "Thüringen",
     "quelle": "gutachterausschuss-th-2026-umsatz-preisuebersichten",
@@ -2111,7 +2111,7 @@
     "wert": 1.77,
     "einheit": "ha",
     "fundstelle": "eigene Berechnung: Flächenumsatz ÷ Verträge aus IMB_TH_2026_Umsaetze.xlsx, Blatt 4.3.5 T4-18, Zeile Gesamtergebnis",
-    "anmerkung": "Arithmetisches Mittel, von wenigen großen Verkäufen geprägt; die typische (mediane) Fläche ist deutlich kleiner (2019: 0,86 ha laut Bericht 2020). Quellenvermerk: Immobilienmarktbericht Thüringen - Umsatz- und Preisübersichten 2026 © Zentrale Geschäftsstelle der Gutachterausschüsse für Grundstückswerte des Freistaats Thüringen",
+    "anmerkung": "Arithmetisches Mittel, von wenigen großen Verkäufen geprägt; die typische (mediane) Fläche ist deutlich kleiner (2019: 0,86 ha laut Bericht 2020). Quellenvermerk: Immobilienmarktbericht Thüringen - Umsatz- und Preisübersichten 2026 © Zentrale Geschäftsstelle der Gutachterausschüsse für Grundstückswerte des Freistaats Thüringen. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
     "bezugsjahr": 2025,
     "geltung": "Thüringen",
     "quelle": "gutachterausschuss-th-2026-umsatz-preisuebersichten",
@@ -2403,6 +2403,6 @@
     "quelle": "gutachterausschuss-th-2026-umsatz-preisuebersichten",
     "fundstelle": "eigene Berechnung: mittlerer Flächenumsatz 2021–2025 (IMB_TH_2026_Umsaetze.xlsx, Blatt 4.3.5 T4-18) ÷ Waldfläche 555.819 ha (ffk-gotha-2024-bwi4-thueringen, S. 2)",
     "status": "belegt",
-    "anmerkung": "Mittlerer Flächenumsatz 2662 ha/Jahr; Summe 2021–2025 13311 ha. Quellenvermerk: Immobilienmarktbericht Thüringen - Umsatz- und Preisübersichten 2026 © Zentrale Geschäftsstelle der Gutachterausschüsse für Grundstückswerte des Freistaats Thüringen"
+    "anmerkung": "Mittlerer Flächenumsatz 2662 ha/Jahr; Summe 2021–2025 13311 ha. Quellenvermerk: Immobilienmarktbericht Thüringen - Umsatz- und Preisübersichten 2026 © Zentrale Geschäftsstelle der Gutachterausschüsse für Grundstückswerte des Freistaats Thüringen. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   }
 ]

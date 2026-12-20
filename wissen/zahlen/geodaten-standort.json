@@ -2157,7 +2157,7 @@
     "quelle": "hiekel-2004-naturraeume-thueringens",
     "fundstelle": "S. 41",
     "status": "belegt",
-    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe)"
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe) geprüft am 20.12.2026: Buchseite nicht zugänglich; der Naturraum-Datensatz des TLUBN nennt 851,6 km² und bestätigt den Wert."
   },
   {
     "id": "geo-nr-1-3-2-waldanteil",
@@ -2169,7 +2169,7 @@
     "quelle": "hiekel-2004-naturraeume-thueringens",
     "fundstelle": "S. 41",
     "status": "belegt",
-    "anmerkung": "Angabe im Text: ca. 80 %"
+    "anmerkung": "Angabe im Text: ca. 80 %. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "geo-nr-1-3-2-hoehe",
@@ -2184,7 +2184,7 @@
     "quelle": "hiekel-2004-naturraeume-thueringens",
     "fundstelle": "S. 43",
     "status": "belegt",
-    "anmerkung": "Ränder um 400 m, Großer Beerberg 982 m"
+    "anmerkung": "Ränder um 400 m, Großer Beerberg 982 m. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "geo-nr-1-3-2-niederschlag",
@@ -2199,7 +2199,7 @@
     "quelle": "hiekel-2004-naturraeume-thueringens",
     "fundstelle": "S. 50",
     "status": "belegt",
-    "anmerkung": "Ränder um 800, Kamm über 1.200 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+    "anmerkung": "Ränder um 800, Kamm über 1.200 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "geo-nr-1-3-2-temperatur",
@@ -2214,7 +2214,7 @@
     "quelle": "hiekel-2004-naturraeume-thueringens",
     "fundstelle": "S. 50",
     "status": "belegt",
-    "anmerkung": "5–6 °C (Gipfel unter 5); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+    "anmerkung": "5–6 °C (Gipfel unter 5); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "geo-nr-1-3-3-flaeche",

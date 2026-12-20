@@ -74,7 +74,7 @@ Mittlerer jährlicher Durchmesserzuwachs in mm/a nach BHD am Periodenbeginn (in 
 
 Kiefer: 2,77 → 2,51 mm/a, Eiche 3,30 → 3,04 mm/a (alle BHD). Der relative Grundflächenzuwachs der Überlebenden (Zuwachs ÷ Grundfläche) sank bei Buche kaum (0,0208 → 0,0203 je Jahr), bei Fichte deutlich (0,0349 → 0,0275) [thuenen-2026-bwi-rohdaten-api; eigene Rechnung].
 
-An der Unterstichprobe der Kohlenstoffinventur 2017 (dieselben Bäume 2012, 2017 und 2022 gemessen) wuchsen 643 Fichten 2012–2017 im Mittel 4,20 und 2017–2022 3,32 mm/a, 360 Buchen dagegen 2,98 und 3,32 mm/a (Standardfehler der Differenz je rund 0,09 mm/a) [thuenen-2026-bwi-rohdaten-api; eigene Rechnung].
+An der Unterstichprobe der Kohlenstoffinventur 2017 (dieselben Bäume 2012, 2017 und 2022 gemessen) wuchsen 643 Fichten 2012–2017 im Mittel 4,20 und 2017–2022 3,32 mm/a, 360 Buchen dagegen 2,98 und 3,32 mm/a (Standardfehler der Differenz 0,08 bzw. 0,09 mm/a) [thuenen-2026-bwi-rohdaten-api; eigene Rechnung].
 
 ### Abgang und Einwuchs
 
