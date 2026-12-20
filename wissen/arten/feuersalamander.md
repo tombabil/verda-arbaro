@@ -2,9 +2,9 @@
 titel: Feuersalamander und Salamanderpest (Bsal)
 thema: arten
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Deutschland (Rote Liste, Verbreitung); Thüringen (Rote Liste 2021); Lebensweise und Waldbau nach bayerischer Fachpresse; Bsal-Daten Niederlande, Belgien, Eifel
-quellen: [tlubn-2021-rote-listen-thueringen, rlz-2020-feuersalamander, franz-2023-feuersalamander-blw, spitzen-van-der-sluijs-2016-bsal, castro-monzon-2022-bsal-wirte, rlz-2026-artenlisten-saeugetiere-amphibien, tmuen-2024-lage-der-natur-thueringen, lfu-lwf-2022-handbuch-lrt-bayern]
+quellen: [tlubn-2021-rote-listen-thueringen, rlz-2020-feuersalamander, franz-2023-feuersalamander-blw, spitzen-van-der-sluijs-2016-bsal, castro-monzon-2022-bsal-wirte, rlz-2026-artenlisten-saeugetiere-amphibien, tmuen-2024-lage-der-natur-thueringen, lfu-lwf-2022-handbuch-lrt-bayern, schmidt-2007-feuersalamander-abwanderung, burgstaller-2021-feuersalamander-wienerwald, dieterich-schrell-2022-gelbbauchunke-wirtschaftswald]
 ---
 
 # Feuersalamander (*Salamandra salamandra*) und Salamanderpest
@@ -75,6 +75,15 @@ Der Feuersalamander ist unter den heimischen Lurchen am engsten an den Wald gebu
 - Fortpflanzung: 10–70 Larven je Weibchen, drei Monate Larvenzeit; Larvenverluste bei Austrocknung der Quellbäche und bei Starkregen.
 - Störung: Holzernte im Sommerhalbjahr und Befahrung nachts als Mortalitätsfaktor.
 - Bsal als seltenes, aber katastrophales Ereignis: Populationseinbruch bis 99,9 % in wenigen Jahren.
+
+
+## Ergänzung: Raumnutzung und Waldamphibien (Stand 2026-12-20)
+
+**Aktionsraum und Abwanderung.** In einem alten Buchen-Eichen-Wald in Westdeutschland lag der mittlere Aktionsraum adulter Feuersalamander bei 494 m², die mittlere Distanz zwischen Wiederfängen bei 64 m (4–319 m); die niedrige scheinbare Überlebensrate erklärt sich durch Abwanderung (Emigrationswahrscheinlichkeit 49 %) [schmidt-2007-feuersalamander-abwanderung, Abstract; Discussion]. Im Wienerwald waren die Aktionsräume deutlich kleiner (Median 117 bzw. 113 m², Maximum 2.329 m²) [burgstaller-2021-feuersalamander-wienerwald, Results]. Die Werte widersprechen sich teilweise (Mittel gegenüber Median, andere Fangintensität).
+
+**Dichte nach Gewässertyp.** Im Buchenwald mit Bach lebten 65 Weibchen und 67 Männchen je ha, im Eichen-Hainbuchenwald mit Tümpeln 28 bzw. 31 je ha [burgstaller-2021-feuersalamander-wienerwald, Results]. Für das Spiel taugt ein Bach im Buchenwald daher als stärkster Treiber; Tümpel tragen weniger.
+
+**Gelbbauchunke (Rote Liste Thüringen 1).** In Wirtschaftswäldern Baden-Württembergs brachten neue Fahrspurpfützen im Mittel 9,6 Metamorphlinge je Gewässer, permanente Alttümpel nur 0,3; neue Baggertümpel 19,3, aber fast nur im ersten Jahr [dieterich-schrell-2022-gelbbauchunke-wirtschaftswald, Kap. 2.3.2, S. 15]. Pfützen von etwa 25 cm Tiefe auf weniger als 10 % des Rückegassennetzes genügen; Gassen sollen rotierend alle 5–10 Jahre befahren werden [dieterich-schrell-2022-gelbbauchunke-wirtschaftswald, Kap. 3.1, S. 19–20]. Die Art ist also ein Beispiel für eine Störungsart, die von Befahrung profitiert – ein Gegenstück zu den Arten, die Bodenruhe brauchen. Im Hainich ist sie nicht als regelmäßig vorkommend belegt.
 
 ## Offene Fragen
 

@@ -2,9 +2,9 @@
 titel: Wildkatze (Hainich und Thüringen)
 thema: arten
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Thüringen (Hainich); Raumnutzung Mittelhessen
-quellen: [tlubn-2021-rote-listen-thueringen, lierz-2022-wildkatze-hoerre, nlp-hainich-2026-wildkatze, moelich-2010-rettungsnetz-wildkatze, gvbl-th-2019-nr9-naturschutzrecht]
+quellen: [tlubn-2021-rote-listen-thueringen, lierz-2022-wildkatze-hoerre, nlp-hainich-2026-wildkatze, moelich-2010-rettungsnetz-wildkatze, gvbl-th-2019-nr9-naturschutzrecht, goetz-roth-2006-wildkatze-reproduktion-suedharz, klar-2009-habitatmodell-wildkatze-bayern, westekemper-2021-wildkatze-strassen-genfluss]
 ---
 
 # Wildkatze (Hainich und Thüringen)
@@ -50,6 +50,17 @@ Der Hainich gehört mit dem nordosthessischen Bergland, Solling, Harz und weiter
 
 - Mindestens mehrere hundert Hektar zusammenhängender, strukturreicher Wald je Weibchen (Mittel rund 720 ha), Kater rund 1.900 ha; Offenland wirkt als Barriere, Straßen als Sterblichkeitsquelle.
 - Dichte im Hainich als Referenz: 40–60 Tiere (deutsche Seite: im Nationalpark; englische Seite: „here“, also im Hainich ohne genaue Abgrenzung), bezogen auf den Nationalpark (etwa 7.500 ha), also rund 0,5–0,8 Tiere je 100 ha; Rechenwert 50 Tiere (Mitte der Spanne, Kennzahl `wildkatze-bestand-hainich`), als unsichere Schätzung behandeln.
+
+
+## Ergänzung: Wurfplätze, Streifgebiete, Straßen (Stand 2026-12-20)
+
+**Wurfplätze.** Im Südharz lagen sieben beobachtete Würfe zweimal in Buchenkronenholz, je einmal in einem Holzpolter (Wurf nur vermutet), einem Langholzpolter, einer Hochsitzkanzel, in Fichtenreisig und einer Felshöhle; Wurfgröße im Mittel 4, vier von sieben Würfen im März/April [goetz-roth-2006-wildkatze-reproduktion-suedharz, Tab. 1, S. 9]. Zwei Kätzinnen wechselten bis zur 5. Lebenswoche der Jungen fünfmal den Geheckplatz, vermutlich auch wegen forstlicher Arbeiten [goetz-roth-2006-wildkatze-reproduktion-suedharz, Kap. 4.4, S. 8]. Die Jungen werden etwa September bis November selbstständig und wandern ab [goetz-roth-2006-wildkatze-reproduktion-suedharz, S. 7].
+
+Folgerung für die Simulation (Annahme): liegendes Kronenholz, Wurzelteller und Holzpolter im Frühjahr sind Wurfplatzangebot; das Abfahren von Poltern zwischen März und Juli ist ein Risiko. Die Stichprobe ist sehr klein (3 besenderte Kätzinnen); Anteile daraus sind nicht belastbar.
+
+**Streifgebiete und Habitatmodell.** Streifgebiete 200–5.000 ha, Weibchen im Mittel rund 700 ha, Männchen etwa doppelt so groß, Dichte in Kernräumen 0,3–0,5 Tiere je km² [klar-2009-habitatmodell-wildkatze-bayern, Kap. 2.2]. Ein Habitatmodell wertet eine Fläche als geeignet, wenn in einem 700-ha-Kreis mindestens 26 % geeignetes und 13 % optimales Habitat liegen und keine Siedlung [klar-2009-habitatmodell-wildkatze-bayern, Kap. 3.5]. Damit ist die Wildkatze eine Art der Landschaftsebene: Ein einzelner Bestand kann Wurfplatz und Versteck bieten, das Vorkommen entscheidet sich auf mehreren hundert Hektar.
+
+**Straßen.** Landschaftsgenetisch bremst vor allem die Dichte von Landesstraßen den Genfluss (975 Tiere) [westekemper-2021-wildkatze-strassen-genfluss, Abstract].
 
 ## Offene Fragen
 

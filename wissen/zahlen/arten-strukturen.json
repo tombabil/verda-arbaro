@@ -1,0 +1,1019 @@
+[
+ {
+  "id": "as-dreizehenspecht-grundflaeche-duerrstaender-p095",
+  "groesse": "Grundfläche stehenden Totholzes, bei der die Vorkommenswahrscheinlichkeit des Dreizehenspechts 0,95 erreicht",
+  "wert": 1.3,
+  "einheit": "m²/ha",
+  "geltung": "Schweiz, subalpine Fichtenwälder",
+  "quelle": "buetler-2004-dreizehenspecht-totholzschwellen",
+  "fundstelle": "Abstract S. 305; S. 315",
+  "status": "belegt",
+  "anmerkung": "bei 0,6 m²/ha p = 0,10; n = 12 + 12 Einheiten"
+ },
+ {
+  "id": "as-dreizehenspecht-stehend-p09",
+  "groesse": "Stehendes Totholz für eine Vorkommenswahrscheinlichkeit des Dreizehenspechts von 0,9",
+  "wert": 18,
+  "einheit": "m³/ha",
+  "geltung": "Schweiz, Fichtenwälder",
+  "quelle": "buetler-schlaepfer-2004-wie-viel-totholz",
+  "fundstelle": "Abb. 4",
+  "status": "belegt",
+  "anmerkung": "Gesamttotholz mindestens 33 m³/ha"
+ },
+ {
+  "id": "as-dreizehenspecht-gesamt-p09",
+  "groesse": "Gesamttotholz für eine Vorkommenswahrscheinlichkeit des Dreizehenspechts von 0,9",
+  "wert": 33,
+  "einheit": "m³/ha",
+  "geltung": "Schweiz, Fichtenwälder",
+  "quelle": "buetler-schlaepfer-2004-wie-viel-totholz",
+  "fundstelle": "Abb. 4",
+  "status": "belegt"
+ },
+ {
+  "id": "as-dreizehenspecht-strassendichte-kritisch",
+  "groesse": "Kritische Straßen- und Wegedichte für den Dreizehenspecht",
+  "spanne": [
+   2.6,
+   3.5
+  ],
+  "einheit": "km/km²",
+  "geltung": "Schweiz",
+  "quelle": "buetler-2004-dreizehenspecht-totholzschwellen",
+  "fundstelle": "S. 311, Tab. 4",
+  "status": "belegt",
+  "anmerkung": "Werte bei p = 0,9 bzw. 0,5"
+ },
+ {
+  "id": "as-dreizehenspecht-totholz-volle-wahrscheinlichkeit-karpaten",
+  "groesse": "Totholz (stehend und gebrochen) bei voller Vorkommenswahrscheinlichkeit des Dreizehenspechts",
+  "wert": 30,
+  "einheit": "m³/ha",
+  "geltung": "Polnische Karpaten, Bergwald",
+  "quelle": "kajtoch-2013-spechte-karpaten-strukturen",
+  "fundstelle": "Abstract; Abschn. 3.3, Fig. 1",
+  "status": "belegt",
+  "anmerkung": "zusätzlich mindestens 115 m³/ha absterbende Bäume"
+ },
+ {
+  "id": "as-weissrueckenspecht-totholz-volle-wahrscheinlichkeit-karpaten",
+  "groesse": "Totholz bei voller Vorkommenswahrscheinlichkeit des Weißrückenspechts",
+  "wert": 50,
+  "einheit": "m³/ha",
+  "geltung": "Polnische Karpaten, Bergwald",
+  "quelle": "kajtoch-2013-spechte-karpaten-strukturen",
+  "fundstelle": "Abstract; Abschn. 3.2",
+  "status": "belegt",
+  "anmerkung": "zusätzlich mindestens 35 m³/ha absterbende Bäume"
+ },
+ {
+  "id": "as-weissrueckenspecht-lwf-bewertung-a",
+  "groesse": "Totholzmenge für Bewertungsstufe A (Weißrückenspecht)",
+  "wert": 50,
+  "einheit": "m³/ha",
+  "geltung": "Bayern, Natura-2000-Bewertung",
+  "quelle": "lwf-2009-kartieranleitung-weissrueckenspecht",
+  "fundstelle": "Bewertungstabelle; S. 3",
+  "status": "belegt",
+  "anmerkung": "B 20–50, C unter 20 m³/ha; Expertenschema"
+ },
+ {
+  "id": "as-weissrueckenspecht-reviermindestflaeche",
+  "groesse": "Fläche mit mehr als 30 m³/ha Totholz, damit ein Weißrückenspecht-Revier angenommen wird",
+  "spanne": [
+   30,
+   80
+  ],
+  "einheit": "ha",
+  "geltung": "Bayerische Alpen",
+  "quelle": "lauterbach-schwaiger-2019-spechte-schirmarten",
+  "fundstelle": "S. 21 f.",
+  "status": "belegt"
+ },
+ {
+  "id": "as-dreizehenspecht-lwf-bewertung-a-stehend",
+  "groesse": "Stehendes Totholz für Bewertungsstufe A (Dreizehenspecht)",
+  "wert": 20,
+  "einheit": "m³/ha",
+  "geltung": "Bayern, Natura-2000-Bewertung",
+  "quelle": "lwf-2009-kartieranleitung-dreizehenspecht",
+  "fundstelle": "Bewertungstabelle",
+  "status": "belegt",
+  "anmerkung": "oder 30 m³/ha gesamt; B 10–20, C unter 10"
+ },
+ {
+  "id": "as-grauspecht-hoehlenbaeume-bewertung-a",
+  "groesse": "Höhlenbäume je ha für Bewertungsstufe A (Grauspecht)",
+  "wert": 6,
+  "einheit": "Bäume/ha",
+  "geltung": "Bayern, Natura-2000-Bewertung",
+  "quelle": "lwf-2009-kartieranleitung-grauspecht",
+  "fundstelle": "S. 4",
+  "status": "belegt",
+  "anmerkung": "über 6 = A, 3–6 = B, unter 3 = C"
+ },
+ {
+  "id": "as-grauspecht-revier",
+  "groesse": "Reviergröße des Grauspechts bei 4 km innerer Grenzlinie",
+  "wert": 1,
+  "einheit": "km²",
+  "geltung": "Bayern",
+  "quelle": "lwf-2009-kartieranleitung-grauspecht",
+  "fundstelle": "S. 3–4",
+  "status": "belegt",
+  "anmerkung": "Sekundärangabe in der Anleitung"
+ },
+ {
+  "id": "as-grauspecht-lichte-altholzschwelle-ueberschirmung",
+  "groesse": "Überschirmung, unter der Laub-Altholz als licht gilt (Grauspecht)",
+  "wert": 70,
+  "einheit": "%",
+  "geltung": "Bayern",
+  "quelle": "lwf-2009-kartieranleitung-grauspecht",
+  "fundstelle": "Methodik",
+  "status": "belegt"
+ },
+ {
+  "id": "as-kleinspecht-besetzung-laubwald-unter-17ha",
+  "groesse": "Anteil besetzter 200-ha-Zählflächen bei weniger als 17 ha Laubwald (Kleinspecht)",
+  "wert": 24,
+  "einheit": "%",
+  "geltung": "Süd- und Mittelschweden",
+  "quelle": "wiktander-1992-kleinspecht-laubwaldflaeche",
+  "fundstelle": "Abstract S. 113",
+  "status": "belegt",
+  "anmerkung": "17–38 ha: 62 %; über 38 ha: 80 %; n = 152"
+ },
+ {
+  "id": "as-kleinspecht-besetzung-laubwald-ueber-38ha",
+  "groesse": "Anteil besetzter 200-ha-Zählflächen bei mehr als 38 ha Laubwald (Kleinspecht)",
+  "wert": 80,
+  "einheit": "%",
+  "geltung": "Süd- und Mittelschweden",
+  "quelle": "wiktander-1992-kleinspecht-laubwaldflaeche",
+  "fundstelle": "Abstract S. 113",
+  "status": "belegt"
+ },
+ {
+  "id": "as-schwarzspecht-flaeche-je-brutpaar-burgwald",
+  "groesse": "Waldfläche je Schwarzspecht-Brutpaar",
+  "wert": 186,
+  "einheit": "ha",
+  "bezugsjahr": 2005,
+  "geltung": "Burgwald, Hessen",
+  "quelle": "hoffmann-2005-schwarzspecht-burgwald",
+  "fundstelle": "Zusammenfassung S. 67; Abschn. 4.2.1",
+  "status": "belegt"
+ },
+ {
+  "id": "as-schwarzspecht-hoehlenbaeume-dichte-burgwald",
+  "groesse": "Dichte der Schwarzspecht-Höhlenbäume",
+  "wert": 4.3,
+  "einheit": "Bäume/100 ha",
+  "bezugsjahr": 2005,
+  "geltung": "Burgwald, Hessen",
+  "quelle": "hoffmann-2005-schwarzspecht-burgwald",
+  "fundstelle": "Abschn. 4.1.1",
+  "status": "belegt"
+ },
+ {
+  "id": "as-schwarzspecht-neubaurate",
+  "groesse": "Neu angelegte Schwarzspechthöhlen je Revier und Jahr",
+  "wert": 0.14,
+  "einheit": "Höhlen/Revier/Jahr",
+  "geltung": "Burgwald, Hessen",
+  "quelle": "hoffmann-2005-schwarzspecht-burgwald",
+  "fundstelle": "Abschn. 4.1.2",
+  "status": "belegt"
+ },
+ {
+  "id": "as-schwarzspecht-hoehlenbaum-bhd-min",
+  "groesse": "Mindest-BHD der Schwarzspecht-Höhlenbuchen",
+  "wert": 50,
+  "einheit": "cm",
+  "geltung": "Burgwald, Hessen",
+  "quelle": "hoffmann-2005-schwarzspecht-burgwald",
+  "fundstelle": "Zusammenfassung; Abschn. 4.1.3",
+  "status": "belegt",
+  "anmerkung": "mittlerer BHD 65,6 cm, n = 233; Alter ab etwa 120 Jahren"
+ },
+ {
+  "id": "as-schwarzspecht-hoehlenbaum-alter-min",
+  "groesse": "Mindestalter der Schwarzspecht-Höhlenbuchen",
+  "wert": 120,
+  "einheit": "Jahre",
+  "geltung": "Burgwald, Hessen",
+  "quelle": "hoffmann-2005-schwarzspecht-burgwald",
+  "fundstelle": "Zusammenfassung; Abschn. 4.1.3",
+  "status": "belegt"
+ },
+ {
+  "id": "as-schwarzspecht-hoehlenbaum-verlust-10j",
+  "groesse": "Anteil markierter Schwarzspecht-Höhlenbäume, die in zehn Jahren verloren gingen",
+  "wert": 15.2,
+  "einheit": "%",
+  "geltung": "Schwäbische Alb",
+  "quelle": "sikora-2016-schwarzspechthoehlen-folgeuntersuchung",
+  "fundstelle": "Abschn. 3.1",
+  "status": "belegt",
+  "anmerkung": "39 von 256: 24 Sturm, 15 Fällung trotz Markierung; eigene Rechnung des Anteils"
+ },
+ {
+  "id": "as-schwarzspecht-flugloch-zuwachsen",
+  "groesse": "Zeit, bis ein Schwarzspecht-Flugloch ohne Pflege zuwächst",
+  "wert": 20,
+  "einheit": "Jahre",
+  "geltung": "Schwäbische Alb",
+  "quelle": "sikora-2016-schwarzspechthoehlen-folgeuntersuchung",
+  "fundstelle": "S. 7",
+  "status": "belegt",
+  "anmerkung": "höchstens; 83 vermessene Höhlenbäume"
+ },
+ {
+  "id": "as-hohltaube-anteil-nutzung-schwarzspechthoehlen",
+  "groesse": "Anteil der Nutzungen von Schwarzspechthöhlen durch die Hohltaube",
+  "wert": 38,
+  "einheit": "%",
+  "geltung": "Schwäbische Alb",
+  "quelle": "sikora-2016-schwarzspechthoehlen-folgeuntersuchung",
+  "fundstelle": "Abb. 4, S. 9–10",
+  "status": "belegt",
+  "anmerkung": "n = 218 Nutzungen; Dohle 10 %, Säugetiere 7 %, Schwarzspecht 5 %"
+ },
+ {
+  "id": "as-hohltaube-hoehlen-bewertung-a",
+  "groesse": "Schwarzspechthöhlen je 10 ha für Bewertungsstufe A (Hohltaube, Raufußkauz)",
+  "wert": 1,
+  "einheit": "Höhlen/10 ha",
+  "geltung": "Bayern, Natura-2000-Bewertung",
+  "quelle": "lwf-2009-kartieranleitung-hohltaube",
+  "fundstelle": "Bewertungstabelle",
+  "status": "belegt",
+  "anmerkung": "über 1 = A, 0,1–1 = B, unter 0,1 = C"
+ },
+ {
+  "id": "as-raufusskauz-dichte-bewertung-a",
+  "groesse": "Reviere je 1.000 ha für Bewertungsstufe A (Raufußkauz)",
+  "wert": 4,
+  "einheit": "Reviere/1000 ha",
+  "geltung": "Bayern, Natura-2000-Bewertung",
+  "quelle": "lwf-2009-kartieranleitung-raufusskauz",
+  "fundstelle": "Bewertungstabelle",
+  "status": "belegt"
+ },
+ {
+  "id": "as-sperlingskauz-spechthoehlen-bewertung-a",
+  "groesse": "Spechthöhlen je ha für Bewertungsstufe A (Sperlingskauz)",
+  "wert": 1,
+  "einheit": "Höhlen/ha",
+  "geltung": "Bayern, Natura-2000-Bewertung",
+  "quelle": "lwf-2009-kartieranleitung-sperlingskauz",
+  "fundstelle": "Bewertungstabelle",
+  "status": "belegt"
+ },
+ {
+  "id": "as-haselmaus-streifgebiet-maennchen",
+  "groesse": "Streifgebiet männlicher Haselmäuse",
+  "wert": 1.0,
+  "einheit": "ha",
+  "geltung": "Litauen",
+  "quelle": "juskaitis-1997-haselmaus-aktionsraum",
+  "fundstelle": "Abstract",
+  "status": "belegt",
+  "anmerkung": "Weibchen 0,8 ha"
+ },
+ {
+  "id": "as-haselmaus-abwanderung-max",
+  "groesse": "Größte Abwanderungsdistanz junger Haselmäuse",
+  "wert": 1200,
+  "einheit": "m",
+  "geltung": "Litauen",
+  "quelle": "juskaitis-1997-haselmaus-aktionsraum",
+  "fundstelle": "Abstract",
+  "status": "belegt",
+  "anmerkung": "Mittel 360 m (Würfe Mai–Juli) bzw. 130 m (August–September)"
+ },
+ {
+  "id": "as-fluchtdistanz-schwarzstorch",
+  "groesse": "Fluchtdistanz Schwarzstorch",
+  "wert": 500,
+  "einheit": "m",
+  "geltung": "Deutschland",
+  "quelle": "garniel-mierwald-2010-arbeitshilfe-voegel-strassenverkehr",
+  "fundstelle": "Tab. 19, S. 28 ff.",
+  "status": "belegt"
+ },
+ {
+  "id": "as-fluchtdistanz-rotmilan",
+  "groesse": "Fluchtdistanz Rotmilan",
+  "wert": 300,
+  "einheit": "m",
+  "geltung": "Deutschland",
+  "quelle": "garniel-mierwald-2010-arbeitshilfe-voegel-strassenverkehr",
+  "fundstelle": "Tab. 19",
+  "status": "belegt"
+ },
+ {
+  "id": "as-fluchtdistanz-habicht-wespenbussard-maeusebussard",
+  "groesse": "Fluchtdistanz Habicht, Wespenbussard, Mäusebussard",
+  "wert": 200,
+  "einheit": "m",
+  "geltung": "Deutschland",
+  "quelle": "garniel-mierwald-2010-arbeitshilfe-voegel-strassenverkehr",
+  "fundstelle": "Tab. 19",
+  "status": "belegt"
+ },
+ {
+  "id": "as-hessenforst-schwarzstorch-einschlagverbot-radius",
+  "groesse": "Radius ganzjährigen Einschlagverbots um Schwarzstorchhorste im hessischen Staatswald",
+  "wert": 200,
+  "einheit": "m",
+  "bezugsjahr": 2026,
+  "geltung": "Hessen, Staatswald",
+  "quelle": "hessenforst-2026-horste-erkennen-schuetzen",
+  "fundstelle": "S. 63",
+  "status": "belegt",
+  "anmerkung": "Februar bis August 300 m ohne Betriebsarbeiten"
+ },
+ {
+  "id": "as-greifvoegel-th-rotmilan-bestand",
+  "groesse": "Brutbestand Rotmilan Thüringen",
+  "spanne": [
+   1350,
+   1450
+  ],
+  "einheit": "Brutpaare",
+  "bezugsjahr": 2024,
+  "geltung": "Thüringen",
+  "quelle": "tlt-2024-drs-7-10306-seeadler-greifvoegel",
+  "fundstelle": "Antwort zu Greifvogelbeständen",
+  "status": "belegt"
+ },
+ {
+  "id": "as-greifvoegel-th-wespenbussard-bestand",
+  "groesse": "Brutbestand Wespenbussard Thüringen",
+  "spanne": [
+   100,
+   150
+  ],
+  "einheit": "Brutpaare",
+  "bezugsjahr": 2024,
+  "geltung": "Thüringen",
+  "quelle": "tlt-2024-drs-7-10306-seeadler-greifvoegel",
+  "fundstelle": "Antwort zu Greifvogelbeständen",
+  "status": "belegt"
+ },
+ {
+  "id": "as-greifvoegel-th-habicht-bestand",
+  "groesse": "Brutbestand Habicht Thüringen",
+  "spanne": [
+   400,
+   600
+  ],
+  "einheit": "Brutpaare",
+  "bezugsjahr": 2024,
+  "geltung": "Thüringen",
+  "quelle": "tlt-2024-drs-7-10306-seeadler-greifvoegel",
+  "fundstelle": "Antwort zu Greifvogelbeständen",
+  "status": "belegt"
+ },
+ {
+  "id": "as-fledermaus-baumhoehlen-zielwert",
+  "groesse": "Ständig vorzuhaltende Baumhöhlen je ha im etwa 120-jährigen Wirtschaftswald für Waldfledermäuse",
+  "spanne": [
+   25,
+   30
+  ],
+  "einheit": "Höhlen/ha",
+  "geltung": "Deutschland",
+  "quelle": "dvl-2001-fledermaeuse-im-wald",
+  "fundstelle": "Fazit S. 11; S. 18",
+  "status": "belegt",
+  "anmerkung": "entspricht 7–10 Höhlenbäumen je ha; Herleitung im Heft nicht dargestellt"
+ },
+ {
+  "id": "as-fledermaus-hoehlenbaeume-zielwert",
+  "groesse": "Höhlenbäume je ha als Zielwert für Waldfledermäuse",
+  "spanne": [
+   7,
+   10
+  ],
+  "einheit": "Bäume/ha",
+  "geltung": "Deutschland",
+  "quelle": "dvl-2001-fledermaeuse-im-wald",
+  "fundstelle": "Fazit S. 11",
+  "status": "belegt"
+ },
+ {
+  "id": "as-fledermaus-abstand-hoehlenzentren-max",
+  "groesse": "Höchster Abstand zwischen Höhlenzentren",
+  "wert": 1000,
+  "einheit": "m",
+  "geltung": "Deutschland",
+  "quelle": "dvl-2001-fledermaeuse-im-wald",
+  "fundstelle": "S. 18",
+  "status": "belegt"
+ },
+ {
+  "id": "as-bechstein-jagdgebiet-wochenstube",
+  "groesse": "Jagdgebiet einer Bechstein-Wochenstube von etwa 20 Weibchen",
+  "wert": 250,
+  "einheit": "ha",
+  "geltung": "Deutschland",
+  "quelle": "dvl-2001-fledermaeuse-im-wald",
+  "fundstelle": "S. 13",
+  "status": "belegt",
+  "anmerkung": "mindestens; mehrschichtiger Laubwald"
+ },
+ {
+  "id": "as-bechstein-quartierbaeume-saison-kellerwald",
+  "groesse": "Quartierbäume einer Bechstein-Kolonie je Saison",
+  "wert": 35,
+  "einheit": "Bäume",
+  "geltung": "Nordhessen, alter Buchenwald",
+  "quelle": "dietz-simon-2008-fledermaeuse-kellerwald",
+  "fundstelle": "S. 28",
+  "status": "belegt",
+  "anmerkung": "hochgerechnet; Verweildauer 2,7 Tage je Baum; Bäume bis etwa 500 m auseinander"
+ },
+ {
+  "id": "as-baumhoehlen-dichte-kellerwald",
+  "groesse": "Baumhöhlendichte im Mittel",
+  "wert": 11.7,
+  "spanne": [
+   2,
+   29
+  ],
+  "einheit": "Höhlen/ha",
+  "geltung": "Nationalpark Kellerwald-Edersee",
+  "quelle": "dietz-simon-2008-fledermaeuse-kellerwald",
+  "fundstelle": "S. 24",
+  "status": "belegt",
+  "anmerkung": "Naturwaldreservat 14,8 je ha; liegt unter dem DVL-Zielwert von 25–30"
+ },
+ {
+  "id": "as-fledermausquartiere-anteil-totholz-kellerwald",
+  "groesse": "Anteil der Fledermausquartiere in stehendem Totholz",
+  "wert": 16,
+  "einheit": "%",
+  "geltung": "Nationalpark Kellerwald-Edersee",
+  "quelle": "dietz-simon-2008-fledermaeuse-kellerwald",
+  "fundstelle": "S. 24",
+  "status": "belegt",
+  "anmerkung": "n = 54; rund zwei Drittel Stammspalten"
+ },
+ {
+  "id": "as-mausohr-entfernung-jagdgebiet",
+  "groesse": "Mittlere Entfernung Wochenstube–Jagdgebiet beim Großen Mausohr",
+  "wert": 8.9,
+  "einheit": "km",
+  "geltung": "Nordhessen",
+  "quelle": "dietz-simon-2008-fledermaeuse-kellerwald",
+  "fundstelle": "S. 39",
+  "status": "belegt",
+  "anmerkung": "Maximum 16 km, n = 10"
+ },
+ {
+  "id": "as-mausohr-jagdzeit-wald",
+  "groesse": "Anteil der Jagdzeit des Großen Mausohrs im Wald",
+  "wert": 75,
+  "einheit": "%",
+  "geltung": "Deutschland",
+  "quelle": "dvl-2001-fledermaeuse-im-wald",
+  "fundstelle": "S. 4–5",
+  "status": "belegt"
+ },
+ {
+  "id": "as-wildkatze-streifgebiet-weibchen",
+  "groesse": "Mittleres Streifgebiet weiblicher Wildkatzen",
+  "wert": 700,
+  "einheit": "ha",
+  "geltung": "Mitteleuropa, Literaturübersicht",
+  "quelle": "klar-2009-habitatmodell-wildkatze-bayern",
+  "fundstelle": "Kap. 2.2",
+  "status": "belegt",
+  "anmerkung": "Spanne der Streifgebiete 200–5.000 ha"
+ },
+ {
+  "id": "as-wildkatze-modell-anteil-geeignet",
+  "groesse": "Mindestanteil geeigneten Habitats im 700-ha-Kreis (Wildkatzen-Habitatmodell)",
+  "wert": 26,
+  "einheit": "%",
+  "geltung": "Bayern (Modell aus der Eifel)",
+  "quelle": "klar-2009-habitatmodell-wildkatze-bayern",
+  "fundstelle": "Kap. 3.5",
+  "status": "belegt",
+  "anmerkung": "zusätzlich mindestens 13 % optimales Habitat, keine Siedlung"
+ },
+ {
+  "id": "as-wildkatze-wurfplaetze-holzpolter",
+  "groesse": "Würfe in Holzpoltern unter beobachteten Würfen",
+  "wert": 2,
+  "einheit": "von 7 Würfen",
+  "geltung": "Südharz",
+  "quelle": "goetz-roth-2006-wildkatze-reproduktion-suedharz",
+  "fundstelle": "Tab. 1, S. 9",
+  "status": "belegt",
+  "anmerkung": "davon einer unsicher; zweimal Buchenkronenholz"
+ },
+ {
+  "id": "as-feuersalamander-dichte-buchenwald-bach",
+  "groesse": "Dichte adulter Feuersalamander-Weibchen im Buchenwald mit Bach",
+  "wert": 65,
+  "einheit": "Tiere/ha",
+  "geltung": "Wienerwald",
+  "quelle": "burgstaller-2021-feuersalamander-wienerwald",
+  "fundstelle": "Results",
+  "status": "belegt",
+  "anmerkung": "Eichen-Hainbuchenwald mit Tümpeln 28 je ha"
+ },
+ {
+  "id": "as-feuersalamander-aktionsraum-median",
+  "groesse": "Aktionsraum adulter Feuersalamander (Median)",
+  "wert": 117,
+  "einheit": "m²",
+  "geltung": "Wienerwald, Buchenwald",
+  "quelle": "burgstaller-2021-feuersalamander-wienerwald",
+  "fundstelle": "Results, Spatial activity",
+  "status": "belegt",
+  "anmerkung": "Spanne 4–1.012 m²"
+ },
+ {
+  "id": "as-feuersalamander-emigration",
+  "groesse": "Emigrationswahrscheinlichkeit adulter Feuersalamander",
+  "wert": 49,
+  "einheit": "%",
+  "geltung": "Westdeutschland, alter Laubwald",
+  "quelle": "schmidt-2007-feuersalamander-abwanderung",
+  "fundstelle": "Abstract; Results",
+  "status": "belegt"
+ },
+ {
+  "id": "as-gelbbauchunke-metamorphlinge-neue-fahrspur",
+  "groesse": "Metamorphlinge je neuer Fahrspurpfütze",
+  "wert": 9.6,
+  "einheit": "Tiere/Gewässer",
+  "geltung": "Baden-Württemberg",
+  "quelle": "dieterich-schrell-2022-gelbbauchunke-wirtschaftswald",
+  "fundstelle": "Kap. 2.3.2, S. 15",
+  "status": "belegt",
+  "anmerkung": "permanente Alttümpel 0,3; neue Baggertümpel 19,3 (nur im ersten Jahr)"
+ },
+ {
+  "id": "as-gelbbauchunke-anteil-gassennetz",
+  "groesse": "Anteil des Rückegassennetzes mit Pfützen, der für die Gelbbauchunke genügt",
+  "wert": 10,
+  "einheit": "%",
+  "geltung": "Baden-Württemberg",
+  "quelle": "dieterich-schrell-2022-gelbbauchunke-wirtschaftswald",
+  "fundstelle": "Kap. 3.1, S. 19–20",
+  "status": "belegt",
+  "anmerkung": "weniger als; Gassen alle 5–10 Jahre rotierend befahren"
+ },
+ {
+  "id": "as-xylobionte-kaefer-min-totholz-art",
+  "groesse": "Niedrigste mittlere Totholzmenge besiedelter Plots für eine Totholzkäferart",
+  "wert": 10,
+  "einheit": "m³/ha",
+  "geltung": "Europäische Buchenwälder",
+  "quelle": "gossner-2013-buchenwald-xylobionte-kaefer-merkmale",
+  "fundstelle": "Ergebnisse, Z. 254–256",
+  "status": "belegt",
+  "anmerkung": "keine Art darunter; die meisten Arten bei 20–60 m³/ha"
+ },
+ {
+  "id": "as-xylobionte-kaefer-mindestziel",
+  "groesse": "Empfohlenes Mindestziel Totholz im Buchen-Wirtschaftswald",
+  "wert": 20,
+  "einheit": "m³/ha",
+  "geltung": "Europäische Buchenwälder",
+  "quelle": "gossner-2013-buchenwald-xylobionte-kaefer-merkmale",
+  "fundstelle": "Diskussion, Z. 373–379",
+  "status": "belegt",
+  "anmerkung": "von derzeit 5–10 m³/ha; Arten über 60 m³/ha brauchen Totholz um 50 cm in späten Zersetzungsstadien"
+ },
+ {
+  "id": "as-urwaldrelikt-kaefer-schwelle-totholz",
+  "groesse": "Totholzschwelle für Urwaldreliktarten der Holzkäfer",
+  "wert": 34,
+  "einheit": "m³/ha",
+  "geltung": "Bayerischer Wald, Bergmischwald",
+  "quelle": "moning-mueller-2010-schluesselwerte-bergmischwald",
+  "fundstelle": "S. 25",
+  "status": "belegt"
+ },
+ {
+  "id": "as-urwaldrelikt-kaefer-schwelle-alter",
+  "groesse": "Bestandesalterschwelle für Urwaldreliktarten der Holzkäfer",
+  "wert": 160,
+  "einheit": "Jahre",
+  "geltung": "Bayerischer Wald, Bergmischwald",
+  "quelle": "moning-mueller-2010-schluesselwerte-bergmischwald",
+  "fundstelle": "S. 25",
+  "status": "belegt"
+ },
+ {
+  "id": "as-rl-holzkaefer-schwelle-totholz",
+  "groesse": "Totholzschwelle für Rote-Liste-Holzkäfer",
+  "wert": 37,
+  "einheit": "m³/ha",
+  "geltung": "Bayerischer Wald, Bergmischwald",
+  "quelle": "moning-mueller-2010-schluesselwerte-bergmischwald",
+  "fundstelle": "S. 25",
+  "status": "belegt"
+ },
+ {
+  "id": "as-totholzmoose-schwelle-liegend",
+  "groesse": "Schwelle liegendes Totholz für Totholzmoose",
+  "wert": 18,
+  "einheit": "m³/ha",
+  "geltung": "Bayerischer Wald, Bergmischwald",
+  "quelle": "moning-mueller-2010-schluesselwerte-bergmischwald",
+  "fundstelle": "S. 25",
+  "status": "belegt",
+  "anmerkung": "etwa 25 m³/ha Gesamttotholz"
+ },
+ {
+  "id": "as-korridor-totholz-artengruppen",
+  "groesse": "Totholzkorridor, ab dem viele Artengruppen profitieren",
+  "spanne": [
+   30,
+   60
+  ],
+  "einheit": "m³/ha",
+  "geltung": "Bayerischer Wald, mit Literaturwerten",
+  "quelle": "moning-mueller-2010-schluesselwerte-bergmischwald",
+  "fundstelle": "S. 25, Abb. 15",
+  "status": "belegt"
+ },
+ {
+  "id": "as-hoehlenbrueter-schwelle-totholz-licht",
+  "groesse": "Totholzschwelle Höhlenbrüter in Flächen mit abgestorbenem Altbestand",
+  "wert": 141,
+  "einheit": "m³/ha",
+  "geltung": "Bayerischer Wald",
+  "quelle": "moning-mueller-2010-schluesselwerte-bergmischwald",
+  "fundstelle": "S. 26",
+  "status": "belegt",
+  "anmerkung": "Totholz und Licht wirken zusammen; Flechten 127 m³/ha"
+ },
+ {
+  "id": "as-holzpilze-altersschwelle",
+  "groesse": "Bestandesalter, ab dem Holzpilze signifikant höhere Artendichten erreichen",
+  "wert": 235,
+  "einheit": "Jahre",
+  "geltung": "Bayerischer Wald, Bergmischwald",
+  "quelle": "moning-mueller-2010-schluesselwerte-bergmischwald",
+  "fundstelle": "S. 22",
+  "status": "belegt"
+ },
+ {
+  "id": "as-voegel-mollusken-flechten-altersschwelle",
+  "groesse": "Altersschwelle artenreicher Bestände für Vögel, Mollusken und Flechten",
+  "spanne": [
+   160,
+   220
+  ],
+  "einheit": "Jahre",
+  "geltung": "Bayerischer Wald, Bergmischwald",
+  "quelle": "moning-mueller-2010-schluesselwerte-bergmischwald",
+  "fundstelle": "S. 22",
+  "status": "belegt"
+ },
+ {
+  "id": "as-totholz-durchmesser-buche-artenreich",
+  "groesse": "Durchmesser, ab dem Buchen- und Tannentotholz artenreicher ist",
+  "wert": 50,
+  "einheit": "cm",
+  "geltung": "Bayerischer Wald",
+  "quelle": "moning-mueller-2010-schluesselwerte-bergmischwald",
+  "fundstelle": "S. 29",
+  "status": "belegt"
+ },
+ {
+  "id": "as-ebrach-totholzziel-ueber-140j",
+  "groesse": "Totholzziel in Laubbeständen über 140 Jahre (Forstbetrieb Ebrach)",
+  "wert": 40,
+  "einheit": "m³/ha",
+  "bezugsjahr": 2006,
+  "geltung": "Steigerwald, Staatswald",
+  "quelle": "doerfler-2020-totholzanreicherung-ebrach",
+  "fundstelle": "Abschn. 2.1",
+  "status": "belegt",
+  "anmerkung": "100–140 Jahre: 20 m³/ha"
+ },
+ {
+  "id": "as-ebrach-zeit-bis-kaeferwirkung",
+  "groesse": "Zeit bis zur nachweisbaren Verschiebung der Totholzkäfergemeinschaften nach Anreicherung",
+  "wert": 8,
+  "einheit": "Jahre",
+  "geltung": "Steigerwald",
+  "quelle": "doerfler-2020-totholzanreicherung-ebrach",
+  "fundstelle": "Abstract",
+  "status": "belegt"
+ },
+ {
+  "id": "as-xylobionte-ausbreitung-mrr-median",
+  "groesse": "Median der maximalen Ausbreitungsdistanz von Totholzinsekten (Fang-Wiederfang)",
+  "wert": 1000,
+  "spanne": [
+   59,
+   5300
+  ],
+  "einheit": "m",
+  "geltung": "Literaturübersicht, überwiegend Europa",
+  "quelle": "komonen-mueller-2018-ausbreitung-totholzorganismen",
+  "fundstelle": "Ergebnisse",
+  "status": "belegt",
+  "anmerkung": "n = 25 Studien"
+ },
+ {
+  "id": "as-eremit-ausbreitung-max-schweden",
+  "groesse": "Größte gemessene Ausbreitung des Eremiten in Schweden",
+  "wert": 330,
+  "einheit": "m",
+  "geltung": "Schweden",
+  "quelle": "komonen-mueller-2018-ausbreitung-totholzorganismen",
+  "fundstelle": "Ergebnisse",
+  "status": "belegt",
+  "anmerkung": "Mittel 82 m; Italien bis 1.504 m"
+ },
+ {
+  "id": "as-zunderschwamm-arthropoden-arten",
+  "groesse": "Nachgewiesene Arthropodenarten in Zunderschwamm-Fruchtkörpern",
+  "wert": 216,
+  "einheit": "Arten",
+  "geltung": "61 europäische Buchenwaldgebiete",
+  "quelle": "friess-2019-zunderschwamm-arthropoden",
+  "fundstelle": "Abschn. 3",
+  "status": "belegt",
+  "anmerkung": "geschätzter Pool 587 Arten"
+ },
+ {
+  "id": "as-indikatorpilze-buche-anzahl",
+  "groesse": "Arten der europäischen Indikatorliste holzbewohnender Pilze alter Buchenwälder",
+  "wert": 21,
+  "einheit": "Arten",
+  "geltung": "Europa",
+  "quelle": "ainsworth-2004-indikatorpilze-buchenwald",
+  "fundstelle": "Tab. 6",
+  "status": "belegt",
+  "anmerkung": "Spitzenwert 16 in slowakischen Urwäldern, bestes deutsches Gebiet 7 (Tab. 9)"
+ },
+ {
+  "id": "as-flechten-hainich-gefaehrdet-unbewirtschaftet",
+  "groesse": "Gefährdete Flechtenarten je 400-m²-Plot, unbewirtschafteter Wald Hainich-Dün",
+  "wert": 1.2,
+  "einheit": "Arten/Plot",
+  "bezugsjahr": 2008,
+  "geltung": "Hainich-Dün",
+  "quelle": "boch-2013-flechten-bewirtschaftung-exploratorien",
+  "fundstelle": "Tab. 5",
+  "status": "belegt",
+  "anmerkung": "Altersklassenwald 0,4; n = 38 bzw. 103"
+ },
+ {
+  "id": "as-mikrohabitate-buche-44cm-lebend",
+  "groesse": "Vorhergesagte Mikrohabitate je lebender Buche bei 44 cm BHD",
+  "wert": 1.68,
+  "einheit": "Mikrohabitate/Baum",
+  "geltung": "Französische Waldreservate",
+  "quelle": "paillet-2019-mikrohabitate-durchmesser-lebensstatus",
+  "fundstelle": "Tab. 3",
+  "status": "belegt",
+  "anmerkung": "tote Buche 2,27"
+ },
+ {
+  "id": "as-mikrohabitate-faktor-bhd-verdopplung",
+  "groesse": "Faktor der Mikrohabitatzahl bei Verdopplung des BHD von 50 auf 100 cm",
+  "spanne": [
+   1.2,
+   1.4
+  ],
+  "einheit": "Faktor",
+  "geltung": "Französische Waldreservate",
+  "quelle": "paillet-2019-mikrohabitate-durchmesser-lebensstatus",
+  "fundstelle": "Discussion",
+  "status": "belegt"
+ },
+ {
+  "id": "as-mikrohabitate-buche-ueber-70cm",
+  "groesse": "Mittlere Mikrohabitatzahl an Buchen über 70 cm BHD",
+  "wert": 14,
+  "einheit": "Mikrohabitate/Baum",
+  "geltung": "Südschwarzwald",
+  "quelle": "grossmann-2018-mikrohabitate-bergmischwald-schwarzwald",
+  "fundstelle": "Abschn. 3, Abb. 2",
+  "status": "belegt",
+  "anmerkung": "Katalog mit 64 Typen; nicht direkt mit anderen Katalogen vergleichbar"
+ },
+ {
+  "id": "as-mikrohabitate-verlust-kumulativ",
+  "groesse": "Mittlere kumulative Verlustinzidenz je Mikrohabitatgruppe an lebenden Bäumen",
+  "wert": 70,
+  "spanne": [
+   52,
+   88
+  ],
+  "einheit": "%",
+  "geltung": "Europa, 3–12 Jahre Intervall",
+  "quelle": "spinu-2024-mikrohabitate-zeitliche-entwicklung",
+  "fundstelle": "Results",
+  "status": "belegt",
+  "anmerkung": "über 70 % im Mittel; Beobachtereffekte nicht ausgeschlossen"
+ },
+ {
+  "id": "as-totholz-buche-stehend-standzeit-90",
+  "groesse": "Zeit, bis 90 % der stehenden toten Buchen gebrochen oder umgefallen sind",
+  "wert": 26,
+  "einheit": "Jahre",
+  "geltung": "Niedersächsische Naturwälder",
+  "quelle": "meyer-2009-managementmodul-totholz",
+  "fundstelle": "Kap. 7.1.3.3, Tab. 28",
+  "status": "belegt",
+  "anmerkung": "längste Standzeit etwa 37 Jahre; Eiche 37, Fichte 49 Jahre"
+ },
+ {
+  "id": "as-totholz-buche-liegend-abbau-linear",
+  "groesse": "Vollständiger Volumenabbau liegenden Buchentotholzes ab 20 cm (lineares Modell)",
+  "wert": 43,
+  "einheit": "Jahre",
+  "geltung": "Niedersächsische Naturwälder",
+  "quelle": "meyer-2009-managementmodul-totholz",
+  "fundstelle": "Tab. 25",
+  "status": "belegt",
+  "anmerkung": "kein signifikanter Durchmessereffekt"
+ },
+ {
+  "id": "as-totholz-nachlieferung-buchennaturwald",
+  "groesse": "Totholznachlieferung in Buchen-Naturwäldern",
+  "wert": 1.45,
+  "spanne": [
+   0.3,
+   3.36
+  ],
+  "einheit": "m³/ha/Jahr",
+  "geltung": "Niedersachsen",
+  "quelle": "meyer-2009-managementmodul-totholz",
+  "fundstelle": "Kap. 7.1.2, Tab. 23",
+  "status": "belegt",
+  "anmerkung": "0,97 stehend, 0,49 liegend"
+ },
+ {
+  "id": "as-totholz-buche-t09-7grad",
+  "groesse": "Verweilzeit bis 90 % Abbau einschließlich Umfallen, Buche bei 7 °C Jahresmittel",
+  "wert": 35,
+  "einheit": "Jahre",
+  "geltung": "Schweiz",
+  "quelle": "hararuk-2020-totholzzersetzung-schweiz",
+  "fundstelle": "Abb. 5",
+  "status": "belegt",
+  "anmerkung": "54 Jahre bei −1,9 °C, 27 Jahre bei 12 °C"
+ },
+ {
+  "id": "as-baysf-biotopbaeume-ziel",
+  "groesse": "Biotopbaum-Zielwert in naturnahen Beständen ab 100 Jahren (Bayerische Staatsforsten)",
+  "wert": 10,
+  "einheit": "Bäume/ha",
+  "bezugsjahr": 2023,
+  "geltung": "Bayern, Staatswald",
+  "quelle": "baysf-2023-naturschutzkonzept",
+  "fundstelle": "S. 7, 14–15",
+  "status": "belegt",
+  "anmerkung": "Totholz 20 m³/ha (100–139 J.) bzw. 40 m³/ha (ab 140 J.)"
+ },
+ {
+  "id": "as-forstbw-habitatbaumgruppe",
+  "groesse": "Bäume je Habitatbaumgruppe und Bezugsfläche (Alt- und Totholzkonzept BW)",
+  "wert": 15,
+  "einheit": "Bäume je 3 ha",
+  "bezugsjahr": 2017,
+  "geltung": "Baden-Württemberg, Staatswald",
+  "quelle": "forstbw-2017-alt-und-totholzkonzept",
+  "fundstelle": "Kap. 2.3.2",
+  "status": "belegt"
+ },
+ {
+  "id": "as-forstbw-habitatbaumgruppen-ist-2020",
+  "groesse": "Bäume in Habitatbaumgruppen im Staatswald BW",
+  "wert": 265007,
+  "einheit": "Bäume",
+  "bezugsjahr": 2020,
+  "geltung": "Baden-Württemberg, Staatswald",
+  "quelle": "forstbw-2021-bericht-gesamtkonzeption-waldnaturschutz",
+  "fundstelle": "S. 41–42, Tab. 8",
+  "status": "belegt",
+  "anmerkung": "24.550 Gruppen, 1.325 ha; Flächenziel um 42 % verfehlt"
+ },
+ {
+  "id": "as-nlf-habitatbaeume-ziel",
+  "groesse": "Mindestzahl Habitatbäume je ha in älteren Beständen (LÖWE)",
+  "wert": 5,
+  "einheit": "Bäume/ha",
+  "geltung": "Niedersachsen, Landeswald",
+  "quelle": "nlf-2016-25-jahre-loewe-bilanz",
+  "fundstelle": "S. 40",
+  "status": "belegt"
+ },
+ {
+  "id": "as-th-stilllegung-flaeche",
+  "groesse": "Stilllegungskulisse Wald in Thüringen",
+  "wert": 5965,
+  "einheit": "ha",
+  "bezugsjahr": 2023,
+  "geltung": "Thüringen",
+  "quelle": "tlt-2023-drs-7-7690-biodiversitaet-stilllegung",
+  "fundstelle": "Antwort",
+  "status": "belegt",
+  "anmerkung": "kein systematisches Artenmonitoring vorgesehen"
+ },
+ {
+  "id": "as-hainich-relative-beleuchtung-mittel",
+  "groesse": "Relative Beleuchtung am Waldboden alter Bestände im Nationalpark Hainich (Mittel)",
+  "wert": 1.5,
+  "spanne": [
+   0.8,
+   3.3
+  ],
+  "einheit": "%",
+  "geltung": "Nationalpark Hainich",
+  "quelle": "moelder-2014-hainich-krautschicht-licht",
+  "fundstelle": "Tab. 1",
+  "status": "belegt",
+  "anmerkung": "Göttinger Wald (bewirtschaftet) 3,6 %, Spanne 1,1–10,5"
+ },
+ {
+  "id": "as-huenstollen-krautarten-2012",
+  "groesse": "Krautschicht-Arten je Plot im Naturwald Hünstollen 2012 (1992: 30,7)",
+  "wert": 20.8,
+  "einheit": "Arten/Plot",
+  "bezugsjahr": 2012,
+  "geltung": "Göttinger Wald, ungenutzt seit 1989",
+  "quelle": "moelder-2014-hainich-krautschicht-licht",
+  "fundstelle": "Tab. 4",
+  "status": "belegt"
+ },
+ {
+  "id": "as-rueckegasse-lichtzahl-fahrspur",
+  "groesse": "Mittlere Ellenberg-Lichtzahl auf der Fahrspur im Kalkbuchenwald",
+  "wert": 4.3,
+  "einheit": "Zeigerwert",
+  "geltung": "Göttinger Wald",
+  "quelle": "ebrecht-schmidt-2003-rueckegassen-vegetation",
+  "fundstelle": "Tab. III, S. 736",
+  "status": "belegt",
+  "anmerkung": "Bestand 3,5"
+ },
+ {
+  "id": "as-frauenschuh-kronenschluss",
+  "groesse": "Empfohlener Kronenschluss für den Frauenschuh",
+  "spanne": [
+   0.5,
+   0.9
+  ],
+  "einheit": "Anteil",
+  "geltung": "Bayern",
+  "quelle": "lfu-2018-merkblatt-frauenschuh",
+  "fundstelle": "S. 2",
+  "status": "belegt"
+ },
+ {
+  "id": "as-maivogel-hiebszyklus",
+  "groesse": "Hiebszyklus im Mittelwald für den Maivogel",
+  "spanne": [
+   20,
+   28
+  ],
+  "einheit": "Jahre",
+  "geltung": "Bayern, Steigerwald",
+  "quelle": "lfu-2011-merkblatt-maivogel",
+  "fundstelle": "Maßnahmen",
+  "status": "belegt",
+  "anmerkung": "Oberholzdeckung 5–60 %"
+ },
+ {
+  "id": "as-hainich-arten-2005",
+  "groesse": "Im Nationalpark Hainich nachgewiesene Arten (Stand 31.12.2005)",
+  "wert": 7213,
+  "einheit": "Arten",
+  "bezugsjahr": 2005,
+  "geltung": "Nationalpark Hainich",
+  "quelle": "grossmann-2006-forschung-nationalpark-hainich",
+  "fundstelle": "S. 63",
+  "status": "belegt",
+  "anmerkung": "darunter 1.925 Käfer, 1.548 Pilze, 134 Flechten"
+ },
+ {
+  "id": "as-weberstedter-holz-totholz",
+  "groesse": "Totholz im Naturwald-Dauerbeobachtungsbestand Weberstedter Holz",
+  "wert": 62,
+  "einheit": "m³/ha",
+  "bezugsjahr": 1999,
+  "geltung": "Nationalpark Hainich",
+  "quelle": "huss-butler-manning-2006-weberstedter-holz",
+  "fundstelle": "S. 67",
+  "status": "belegt",
+  "anmerkung": "Lücken etwa 3 je ha, unter 4 % der Fläche"
+ }
+]
