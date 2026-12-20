@@ -787,3 +787,9 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 
 - Für das Kernmodell: Sensormessungen unter dichtem Buchenschirm liegen im Mittel bei 1,5–2,9 % Licht und sinken mit der Grundfläche weiter; die harte Lichtuntergrenze von 3,1 % ist damit nicht belegt. Vorschlag: Licht = 100·exp(−b·G) ohne Untergrenze, b für Buche 0,09–0,12 je m²/ha, gemeinsam mit der Ansamung neu kalibrieren; Keula ohne Nutzung, Weberstedter Holz und Langula als zurückgehaltene Prüfziele. Die Umstellung steht aus; die abgeleiteten b-Werte sind Schätzungen.
 - Noch gesucht: ein aus Messungen angepasster Koeffizient für Buche und Tanne; Licht je Grundflächenklasse auf den Flächen der Biodiversitäts-Exploratorien; Sterberate der Verjüngung zwischen 1 und 5 % Licht; Zeitreihe der Stämme 7–12 cm nach Nutzungsaufgabe; Licht unter Tannenschirm.
+
+## Nach der zweiten Runde des Faktenchecks (20.12.2026)
+
+- 39 Behauptungen bleiben nicht prüfbar; sie stehen nach Grund gruppiert am Ende des Haupteintrags zum Faktencheck.
+- Vom Faktencheck gemeldete Stellen der Wissensbasis, die nachzuführen sind: Waldzustand („15 % gesund“ ist ein Flächenanteil), Hohe Schrecke (Laufzeit, Summe, Fläche, Zahl der Urwaldreliktarten), Hirschkäfer in der Roten Liste Thüringen, Gassenabstand im Thüringer Staatswald (20 m oder ein Vielfaches), Thüringer Wegedichten, Kosten der Regiejagd, Flächenprämie 2021 und Förderreihe 2015–2024, Steckbrief zur bayerischen Biber-Drucksache, doppelter Steckbrief zur Drucksache 8/2329, Abgleichzeilen in den Einträgen der Praxisstimmen.
+- Nur sekundär belegt und nachzulesen: Mindestherdengröße der früheren Thüringer Herdenschutz-Richtlinie; Finanzierung der Landesforstanstalt nach Drucksache 8/2232.

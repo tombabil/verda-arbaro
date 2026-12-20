@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Faktencheck der Praxisbehauptungen, zweite Runde: 187 weitere Behauptungen geprüft (acht neue Einträge, 170 Kennzahlen, 177 Quellensteckbriefe); damit haben alle 311 gesammelten Behauptungen ein Urteil. Beschaffungsliste jetzt 463 Werke.
 - Licht und Verjüngung unter dichtem Buchenschirm: neuer Eintrag mit 75 Kennzahlen aus 26 Messarbeiten; Kennzahlen aus Holzwarth, Schütz und Sonohat am Original gegengeprüft; Kalibrierkennzahlen des Kerns nachgeführt; Beschaffungsliste jetzt 429 Werke.
 - Holzerntekosten heute: 162 Kennzahlen zu Unternehmersätzen, Maschinenkosten, Tariflöhnen und Ist-Kosten des Testbetriebsnetzes; belegter Kostenindex für die motormanuelle Ernte 2004 bis 2025; Kupferstecher und Buchdrucker in Thüringen getrennt, soweit ausgewiesen.
 - Thüringer Jagdgesetz und Thüringer Stiftungsgesetz am amtlichen Wortlaut geprüft (Fallenjagd im befriedeten Bezirk, Jagdgenossenschaft, Hegegemeinschaft, Wildschaden, Stiftungsaufsicht), 17 neue Kennzahlen; neuer Eintrag zum Referentenentwurf der Bundeswaldgesetz-Novelle 2024; Beschaffungsliste jetzt 412 Werke.
