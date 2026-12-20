@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Thüringer Jagdgesetz und Thüringer Stiftungsgesetz am amtlichen Wortlaut geprüft (Fallenjagd im befriedeten Bezirk, Jagdgenossenschaft, Hegegemeinschaft, Wildschaden, Stiftungsaufsicht), 17 neue Kennzahlen; neuer Eintrag zum Referentenentwurf der Bundeswaldgesetz-Novelle 2024; Beschaffungsliste jetzt 412 Werke.
 - Simulation: Ereignis-, Kern-, Wirtschafts- und Geländemodul auf die berichtigten Eingangswerte nachgeführt und neu kalibriert (Fichtenfläche und Schadholz je Hektar, Lichtkoeffizient der Buche, getrennte Lohnsätze für Harvester und Tragschlepper, Kostenstand der motormanuellen Verfahren, Stammholzausbeute); Prüfberichte mit Vorher-Nachher-Vergleich.
 - Wissensbasis nachgeführt: rund 30 Berichtigungen und Ergänzungen aus Faktencheck und Gegenprüfung, 60 weitere Kennzahlen, Lizenzwerte `cc-by-nc-nd`, `cc-by-nc-sa`, `mit` und `apache-2.0`; Beschaffungsliste auf 415 Werke fortgeschrieben.
 - Wissensbasis: Faktencheck der Praxisbehauptungen. 124 verbreitete Behauptungen aus Videos und Podcasts gegen Primärliteratur geprüft (drei Einträge unter `wissen/medien/`), 82 Kennzahlen, 88 Quellen-Steckbriefe.

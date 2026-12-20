@@ -769,3 +769,10 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 - Neue Spielannahmen im Wirtschaftsmodul, die einen Beleg brauchen: Kostenstand der motormanuellen Verfahren (Hochrechnung von 2004 auf 2023 mit +0,81 % im Jahr, eher eine Untergrenze; gesucht: belegter Kostenindex oder heutige Unternehmersätze); Lohnsatz des Tragschleppers als eigene Kennzahl.
 - Kennzahlen an den neuen Kalibrierstand anpassen: `kk-licht-untergrenze-laubholz`, `kk-verjuengung-hoehenzuwachsfaktor-ueber-3m`, `kk-ansamung-*`, `wm-th-stammholzausbeute-*`; Anmerkungen von `ve-hf-maschinenkosten-harvester` und `-forwarder`; Fundstelle von `em-fichtenvorrat-th-2022`; die Kennungen `em-buchdrucker-befall-2021…2024-th` meinen Buchdrucker und Kupferstecher zusammen; Bezugsgröße der Verdünnung in der Kopplungsbeschreibung des Wildmoduls.
 - Gesucht: getrennte Befallszahlen für Buchdrucker und Kupferstecher in Thüringen ab 2020.
+
+## Nach der Prüfung des Thüringer Jagd- und Stiftungsrechts (20.12.2026)
+
+- Am amtlichen Wortlaut geprüft: Thüringer Jagdgesetz (Stand der Änderung vom 30.12.2025) und Thüringer Stiftungsgesetz (Stand der Änderung vom 2.7.2024).
+- Weiter ungeprüft, weil nur in Verordnungen geregelt: Kirrung und Fütterung, Zuwachsraten und Abschussgliederung, Nachtzieltechnik, Fallenkontrolle (Ausführungsverordnung zum Jagdgesetz, Gesamtausgabe mit Stand 6.7.2026) und die Jagdzeiten im Einzelnen (Jagdzeitenverordnung einschließlich der Änderung von 2026).
+- Offen: Anwendung von § 56 Abs. 1 Nr. 3 ThJG, der auf einen falschen Absatz verweist; Verhältnis von § 8 Abs. 2 ThürStiftG zum Stiftungsrecht des BGB seit 1.7.2023.
+- Bundeswaldgesetz: Stand des Gesetzgebungsverfahrens in der Parlamentsdatenbank nachsehen; Vorentwurf vom November 2023 und gesammelte Verbändestellungnahmen sind frei abrufbar, aber noch nicht ausgewertet.
