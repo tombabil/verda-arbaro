@@ -4,7 +4,7 @@ thema: arten
 status: belegt
 stand: 2026-12-20
 geltung: Thüringen (Recht, Rote Liste); Deutschland (Bestand); Ostspanien und England (Hähersaat-Studien); Nordrhein-Westfalen (Praxis Hähersaat)
-quellen: [tlubn-2021-rote-listen-thueringen, bmu-2020-bestand-brutvoegel, bjagdg-2026, jagdzeitv-2018, thuerjzvo-2019, ljv-th-2019-thjg-lesefassung, vogelschutzrichtlinie-2019, bnatschg-2026, djv-2026-jahresstrecken-niederwild-federwild, pons-pausas-2007-eicheln-radiotelemetrie, pons-2009-dissertation-eichelhaeher, broughton-2021-passive-wiederbewaldung, preller-2010-haehersaat, dda-2025-erfassungstermine-brutvoegel]
+quellen: [thjg-2025, tlubn-2021-rote-listen-thueringen, bmu-2020-bestand-brutvoegel, bjagdg-2026, jagdzeitv-2018, thuerjzvo-2019, ljv-th-2019-thjg-lesefassung, vogelschutzrichtlinie-2019, bnatschg-2026, djv-2026-jahresstrecken-niederwild-federwild, pons-pausas-2007-eicheln-radiotelemetrie, pons-2009-dissertation-eichelhaeher, broughton-2021-passive-wiederbewaldung, preller-2010-haehersaat, dda-2025-erfassungstermine-brutvoegel]
 ---
 
 # Rabenvögel und Hähersaat
@@ -32,7 +32,7 @@ Alle vier sind in Thüringen ungefährdet; Kolkrabe und Elster haben langfristig
 
 Rote-Liste-Werte: [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]. Das Brutvogelkapitel der Roten Liste stellt fest, dass es Rabenvögeln wie Dohle, Kolkrabe und Saatkrähe „weiter bergauf“ ging [tlubn-2021-rote-listen-thueringen, S. 67].
 
-Der Eichelhäher dürfte nach der Vogelschutzrichtlinie in Deutschland bejagt werden (Anhang II B mit deutscher Markierung), weder der Bund noch Thüringen haben ihn aber dem Jagdrecht unterstellt. Thüringen könnte das per Verordnung tun, bei besonders geschützten Arten im Einvernehmen mit der obersten Naturschutzbehörde [ljv-th-2019-thjg-lesefassung, § 33 Abs. 1 Nr. 1]. Wie Rabenkrähe und Elster vor 2019 in Thüringen behandelt wurden (etwa über eine naturschutzrechtliche Ausnahmeverordnung), ist mit den gelesenen Quellen nicht belegt.
+Der Eichelhäher dürfte nach der Vogelschutzrichtlinie in Deutschland bejagt werden (Anhang II B mit deutscher Markierung), weder der Bund noch Thüringen haben ihn aber dem Jagdrecht unterstellt. Thüringen könnte das per Verordnung tun, bei besonders geschützten Arten im Einvernehmen mit der obersten Naturschutzbehörde [thjg-2025, § 33 Abs. 1 Nr. 1]. Wie Rabenkrähe und Elster vor 2019 in Thüringen behandelt wurden (etwa über eine naturschutzrechtliche Ausnahmeverordnung), ist mit den gelesenen Quellen nicht belegt.
 
 ### Biologie
 

@@ -4,7 +4,7 @@ thema: verfahren
 status: schaetzung
 stand: 2026-12-20
 geltung: Deutschland (Bayern, Sachsen, Brandenburg, Nationalpark Bayerischer Wald); Rechtsrahmen Bund und Thüringen
-quellen: [bjagdg-2026, thjg-2025, ljv-th-2019-thjg-lesefassung, bylt-2020-drs-18-9322-saufang-nachtziel, nitze-2018-schwarzwildbejagung-sachsen, fiederer-heurich-2023-huftiermonitoring-nlp-bw, keuling-stier-2009-raumnutzung-schwarzwild-mv, tierschg-2026]
+quellen: [bjagdg-2026, thjg-2025, bylt-2020-drs-18-9322-saufang-nachtziel, nitze-2018-schwarzwildbejagung-sachsen, fiederer-heurich-2023-huftiermonitoring-nlp-bw, keuling-stier-2009-raumnutzung-schwarzwild-mv, tierschg-2026]
 ---
 
 # Saufang
@@ -15,7 +15,7 @@ Ein **Saufang** ist ein Gatter oder eine Falle, in die Wildschweine mit Futter g
 
 ## Grundlagen
 
-**Recht.** Bundesrecht verbietet, Saufänge ohne Genehmigung der zuständigen Behörde anzulegen, und Fanggeräte, die nicht unversehrt fangen oder nicht sofort töten [bjagdg-2026, § 19 Abs. 1 Nr. 7 und 9; Wortlaut am 20.12.2026 über nu:legal geprüft]. Die Länder können diese Verbote erweitern oder einschränken [bjagdg-2026, § 19 Abs. 2]. In Thüringen ist die Jagd auf Wild mit Fanggeräten verboten, ausgenommen Haarraubwild und Wildkaninchen; die untere Jagdbehörde kann Ausnahmen zulassen, etwa zur Verminderung überhöhter Bestände oder zur Tierseuchenbekämpfung [thjg-2025, § 29 Abs. 3 Nr. 1, Abs. 4; Wortlaut in ljv-th-2019-thjg-lesefassung, § 29]. Tierschutzrechtlich muss das Töten ohne vermeidbare Schmerzen erfolgen [tierschg-2026].
+**Recht.** Bundesrecht verbietet, Saufänge ohne Genehmigung der zuständigen Behörde anzulegen, und Fanggeräte, die nicht unversehrt fangen oder nicht sofort töten [bjagdg-2026, § 19 Abs. 1 Nr. 7 und 9; Wortlaut am 20.12.2026 über nu:legal geprüft]. Die Länder können diese Verbote erweitern oder einschränken [bjagdg-2026, § 19 Abs. 2]. In Thüringen ist die Jagd auf Wild mit Fanggeräten verboten, ausgenommen Haarraubwild und Wildkaninchen; die untere Jagdbehörde kann in begründeten Einzelfällen Ausnahmen zulassen, insbesondere für Hegemaßnahmen, zu wissenschaftlichen Zwecken oder zur Verminderung überhöhter Wildbestände oder übermäßiger Wildschäden [thjg-2025, § 29 Abs. 3 Nr. 1, Abs. 4 Nr. 1]. Die bundesrechtlichen Verbote des § 19 BJagdG kann die oberste Jagdbehörde zudem durch Verordnung oder Einzelanordnung aus besonderen Gründen einschränken, ausdrücklich auch zur Wildseuchenbekämpfung [thjg-2025, § 29 Abs. 6 Satz 1 und 3] (am Gesetzeswortlaut geprüft, Stand 30.12.2025). Tierschutzrechtlich muss das Töten ohne vermeidbare Schmerzen erfolgen [tierschg-2026].
 
 **Ablauf.** Anfüttern über Wochen, Fang mit Fallklappe oder Fernauslösung, Kontrolle mehrfach täglich, Tötung im Fang durch Kugelschuss. Die Rotte wird möglichst vollständig gefangen.
 

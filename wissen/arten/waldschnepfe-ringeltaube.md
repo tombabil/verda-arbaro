@@ -4,7 +4,7 @@ thema: arten
 status: belegt
 stand: 2026-12-20
 geltung: Thüringen (Rote Liste, Strecken, Recht); Deutschland (Bestand, Bundesrecht); Baden-Württemberg (Balz und Monitoring Waldschnepfe)
-quellen: [tlubn-2021-rote-listen-thueringen, bmu-2020-bestand-brutvoegel, bjagdg-2026, jagdzeitv-2018, thuerjzvo-2019, ljv-th-2019-thjg-lesefassung, vogelschutzrichtlinie-2019, djv-2026-jahresstrecken-niederwild-federwild, holderried-2020-waldschnepfe-monitoring, utschick-2004-leitarten-waldvoegel]
+quellen: [thjg-2025, tlubn-2021-rote-listen-thueringen, bmu-2020-bestand-brutvoegel, bjagdg-2026, jagdzeitv-2018, thuerjzvo-2019, vogelschutzrichtlinie-2019, djv-2026-jahresstrecken-niederwild-federwild, holderried-2020-waldschnepfe-monitoring, utschick-2004-leitarten-waldvoegel]
 ---
 
 # Waldschnepfe und Ringeltaube
@@ -21,7 +21,7 @@ Beide Arten sind Federwild nach Bundesrecht [bjagdg-2026, § 2 Abs. 1 Nr. 2] und
 |---|---|---|
 | Jagdrecht Bund | Federwild [bjagdg-2026, § 2] | Federwild („Wildtauben“) [bjagdg-2026, § 2] |
 | Jagdzeit Bund | 16.10.–15.1. [jagdzeitv-2018, § 1 Abs. 1 Nr. 23] | 1.11.–20.2. [jagdzeitv-2018, § 1 Abs. 1 Nr. 17] |
-| Jagdzeit Thüringen | keine abweichende Regel in den gelesenen Teilen der ThürJZVO; damit Bundesrecht (nicht am Portalwortlaut nachgeprüft) | wie Waldschnepfe; zusätzlich darf das Land Ausnahmen vom Elterntierschutz für Ringel- und Türkentaube vorsehen [ljv-th-2019-thjg-lesefassung, § 33 Abs. 1 Nr. 3] |
+| Jagdzeit Thüringen | keine abweichende Regel in den gelesenen Teilen der ThürJZVO; damit Bundesrecht (nicht am Portalwortlaut nachgeprüft) | wie Waldschnepfe; zusätzlich darf das Land Ausnahmen vom Elterntierschutz für Ringel- und Türkentaube vorsehen [thjg-2025, § 33 Abs. 1 Nr. 3] |
 | Vogelschutzrichtlinie | Anhang II Teil A | Anhang II Teil A (die Azoren-Unterart in Anhang I) |
 | Rote Liste Thüringen 2021 | * (ungefährdet), mäßig häufig, Trends lang und kurz gleichbleibend | * , häufig, lang gleichbleibend, kurz deutliche Zunahme |
 | Fundstelle Rote Liste | [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse] | ebd. |

@@ -1,17 +1,17 @@
 ---
 titel: Fallenjagd (Fangjagd) in Thüringen – Rechtslage
 thema: wild-jagd
-status: umstritten
+status: belegt
 stand: 2026-12-20
 geltung: Thüringen
-quellen: [bjagdg-2026, ljv-th-2019-thjg-lesefassung, thjg-2025, lra-sm-2021-thjgavo-lesefassung, thjgavo-2026, djv-2024-fangjagd-laenderuebersicht, eu-1998-142-aihts, tlt-2024-drs-7-9757-asp-kadaversuchhunde]
+quellen: [bjagdg-2026, thjg-2025, ljv-th-2019-thjg-lesefassung, lra-sm-2021-thjgavo-lesefassung, thjgavo-2026, djv-2024-fangjagd-laenderuebersicht, eu-1998-142-aihts, tlt-2024-drs-7-9757-asp-kadaversuchhunde]
 ---
 
 # Fallenjagd in Thüringen
 
 ## Kurzfassung
 
-In Thüringen ist die Jagd mit Fallen nur auf Haarraubwild und Wildkaninchen erlaubt, und nur mit Fallen, die lebend fangen. Totschlagfallen sind verboten, Ausnahmen kann die untere Jagdbehörde im Einvernehmen mit der Tierschutzbehörde zulassen [ljv-th-2019-thjg-lesefassung, § 29 Abs. 3 Nr. 1 und 6, Abs. 4]. Bundesweit gilt: Fanggeräte müssen unversehrt fangen oder sofort töten; Schlingen sind verboten, Saufänge brauchen eine Genehmigung [bjagdg-2026, § 19 Abs. 1 Nr. 7–9]. Eine Thüringer Durchführungsverordnung zur Fangjagd mit Kontrollpflichten, Mindestmaßen und Fangmeldern ist zwar vorgesehen [ljv-th-2019-thjg-lesefassung, § 29 Abs. 6]. In der Ausführungsverordnung (Stand 2021) fehlt sie aber [lra-sm-2021-thjgavo-lesefassung, Prüfvermerk]. Ein eigener Fallenlehrgang ist nach DJV-Übersicht nicht vorgeschrieben, der Jagdschein genügt [djv-2024-fangjagd-laenderuebersicht, Thüringen]. Der Status ist `umstritten`: Der aktuelle amtliche Wortlaut konnte nicht geprüft werden, und Verbandsübersicht und Gesetzeslesefassung widersprechen sich in einem Punkt.
+In Thüringen darf mit Fanggeräten nur auf Haarraubwild und Wildkaninchen gejagt werden. Fanggeräte, die zum Totschlagen bestimmt sind, sind verboten [thjg-2025, § 29 Abs. 3 Nr. 1 und 6]. Ausnahmen kann die untere Jagdbehörde zulassen: von Nr. 1 in begründeten Einzelfällen, von Nr. 6 nur in besonderen Einzelfällen und im Einvernehmen mit der Tierschutzbehörde [thjg-2025, § 29 Abs. 4 Nr. 1 und 2]. Bundesweit gilt: Fanggeräte müssen unversehrt fangen oder sofort töten; Schlingen sind verboten, Saufänge brauchen eine Genehmigung [bjagdg-2026, § 19 Abs. 1 Nr. 7–9]. Eine Thüringer Verordnung zur Fangjagd mit Regeln zu Kontrollhäufigkeit und Fangmeldern ist im Gesetz vorgesehen [thjg-2025, § 29 Abs. 6], in der Ausführungsverordnung aber nicht enthalten [lra-sm-2021-thjgavo-lesefassung, Prüfvermerk]. In befriedeten Bezirken dürfen sachkundige Eigentümer oder Nutznießer Haarraubwild und Wildkaninchen ohne Jagdschein fangen [thjg-2025, § 6 Abs. 3 Satz 2 und 3]. Alle Aussagen zum Gesetz wurden am Wortlaut der amtlichen Gesamtausgabe geprüft (Stand: zuletzt geändert durch Art. 3 G v. 30.12.2025, GVBl. 2026 S. 19, 20; Abruf 20.12.2026).
 
 ## Grundlagen
 
@@ -23,19 +23,21 @@ In Thüringen ist die Jagd mit Fallen nur auf Haarraubwild und Wildkaninchen erl
 - Abs. 1 Nr. 2 Buchst. d: Kurzwaffen ab 200 Joule Mündungsenergie sind bei der Fallenjagd und für Fangschüsse erlaubt.
 - Abs. 2: Die Länder dürfen die Verbote erweitern oder einschränken.
 
-**Internationale Fangnormen (AIHTS).** Die EG hat 1998 mit Kanada und Russland ein Übereinkommen über humane Fangnormen geschlossen. Es legt technische Normen fest, die gefangene Tiere vor unnötigen Qualen schützen sollen, und knüpft an das EU-Verbot von Tellereisen an (Verordnung (EWG) Nr. 3254/91) [eu-1998-142-aihts]. Welche Arten und Fallentypen das Übereinkommen erfasst und ob Thüringen darauf verweist, wurde nicht geprüft.
+**Internationale Fangnormen (AIHTS).** Die EG hat 1998 mit Kanada und Russland ein Übereinkommen über humane Fangnormen geschlossen. Es legt technische Normen fest, die gefangene Tiere vor unnötigen Qualen schützen sollen, und knüpft an das EU-Verbot von Tellereisen an (Verordnung (EWG) Nr. 3254/91) [eu-1998-142-aihts]. Das Thüringer Jagdgesetz verweist nicht auf das Übereinkommen [thjg-2025, § 29].
 
-**Thüringer Jagdgesetz** (Lesefassung Stand 2019; amtliche Fassung 2025 für diese Paragrafen nicht erneut geprüft):
-- § 29 Abs. 3 Nr. 1: Fangjagd nur auf Haarraubwild (z. B. Fuchs, Waschbär, Marderhund, Steinmarder) und Wildkaninchen.
-- § 29 Abs. 3 Nr. 6: Fanggeräte zum Totschlagen sind verboten.
-- § 29 Abs. 4: Ausnahmen von Nr. 1 in begründeten Einzelfällen, etwa für Hege, Wissenschaft oder zur Verminderung überhöhter Bestände. Ausnahmen von Nr. 6 nur in besonderen Einzelfällen und im Einvernehmen mit der Tierschutz- und Tierseuchenbehörde.
-- § 29 Abs. 6: Die oberste Jagdbehörde wird ermächtigt, die Fangjagd per Verordnung zu regeln, insbesondere Betriebs- und Funktionssicherheit, Kennzeichnung und Kontrollhäufigkeit von Lebendfangfallen sowie den Einsatz von Fangmeldern.
-- § 6 Abs. 3: In befriedeten Bezirken (z. B. Hausgärten) dürfen sachkundige Eigentümer oder Nutznießer Haarraubwild und Wildkaninchen fangen, töten und sich aneignen, ohne Jagdschein und ohne Sachkundenachweis. Fehlt die Sachkunde zum Töten, müssen sie einen Jagdscheininhaber oder eine andere sachkundige Person beauftragen.
-- § 42 Abs. 1 Nr. 2: Jagdschutzberechtigte dürfen in Fallen gefangene Katzen nicht töten.
+**Thüringer Jagdgesetz** (amtliche Gesamtausgabe, am Wortlaut geprüft):
+- § 29 Abs. 3 Nr. 1: Verboten ist, die Jagd auf Wild mit Fanggeräten oder Fangvorrichtungen auszuüben, ausgenommen Haarraubwild (z. B. Fuchs, Waschbär, Marderhund, Steinmarder) und Wildkaninchen.
+- § 29 Abs. 3 Nr. 6: Fanggeräte oder Fangvorrichtungen, die zum Totschlagen des Wildes bestimmt sind, sind verboten.
+- § 29 Abs. 4 Nr. 1: Ausnahmen von Nr. 1 in begründeten Einzelfällen, insbesondere für Hegemaßnahmen, zu wissenschaftlichen Zwecken oder zur Verminderung überhöhter Wildbestände oder übermäßiger Wildschäden. Nr. 2: Ausnahmen von Nr. 6 (und vom Verbot von Betäubungsmitteln, Sprengstoff, Gas, Strom und Schalldämpfern nach Nr. 4) nur in besonderen Einzelfällen und im Einvernehmen mit der unteren Tierschutz- und Tierseuchenbehörde.
+- § 29 Abs. 6 Satz 1: Die oberste Jagdbehörde wird ermächtigt, das Nähere zur Fangjagd durch Verordnung zu regeln, insbesondere für Lebendfangfallen die Betriebs- und Funktionssicherheit, Kennzeichnung und Kontrollhäufigkeit sowie den Einsatz von Fangmeldetechnik.
+- § 6 Abs. 3: Die untere Jagdbehörde kann in befriedeten Bezirken eine beschränkte Jagdausübung gestatten (Satz 1). Im Fangen und Töten von Wirbeltieren sachkundige Eigentümer oder Nutznießer befriedeter Bezirke dürfen unter Beachtung des Tierschutzgesetzes Haarraubwild und Wildkaninchen fangen, töten und sich aneignen (Satz 2); dazu brauchen sie weder Jagdschein noch Sachkundenachweis (Satz 3). Fehlt ihnen die Sachkunde für die Tötung, müssen sie einen Jagdscheininhaber oder eine sachkundige Person beauftragen (Satz 4). Jagdhandlungen mit der Schusswaffe dürfen nur Jagdscheininhabern gestattet werden (Abs. 4 Satz 1).
+- § 6 Abs. 1: Befriedete Bezirke kraft Gesetzes sind u. a. bewohnte Gebäude, umfriedete Hofräume und Hausgärten, überbaute Flächen im Bebauungsplan und im Innenbereich, Friedhöfe sowie Tiergärten und Wildfarmen.
+- § 42 Abs. 1 Satz 4: Die Befugnis der Jagdschutzberechtigten, wildernde Katzen zu töten, gilt nicht gegenüber in Fallen gefangenen Katzen.
+- § 56 Abs. 1 Nr. 3 Buchst. b und g: Fangjagd entgegen dem Verbot und die Verwendung von Totschlagfallen sind Ordnungswidrigkeiten (Geldbuße bis 5.000 Euro).
 
-Alle Fundstellen: [ljv-th-2019-thjg-lesefassung, jeweilige Paragrafen].
+Alle Fundstellen: [thjg-2025, jeweilige Paragrafen]. Die Lesefassung des Landesjagdverbands von 2019 [ljv-th-2019-thjg-lesefassung] stimmt für §§ 6 und 29 Abs. 3 Nr. 1, 6 und Abs. 6 inhaltlich mit dem amtlichen Wortlaut überein; § 6 gilt in dieser Fassung seit 31.10.2019 [thjg-2025, Inhaltsverzeichnis „Gültig ab“].
 
-**Ausführungsverordnung.** Die ThJGAVO enthält in der Fassung von 2021 keine Fangjagdregeln [lra-sm-2021-thjgavo-lesefassung, Prüfvermerk]. Die Änderung von 2026 betraf andere Paragrafen [thjgavo-2026, Prüfvermerk 19.12.2026].
+**Ausführungsverordnung.** Die ThJGAVO enthält in der Fassung von 2021 keine Fangjagdregeln [lra-sm-2021-thjgavo-lesefassung, Prüfvermerk]. Die Änderung von 2026 betraf andere Paragrafen [thjgavo-2026, Prüfvermerk 19.12.2026]. Die aktuelle Gesamtausgabe der ThJGAVO wurde für diesen Eintrag nicht erneut gelesen.
 
 **Verbandsübersicht** [djv-2024-fangjagd-laenderuebersicht, Thüringen]: Totfang unzulässig. Jagdschein berechtigt zur Fallenjagd, kein zusätzlicher Lehrgang. Anzeige der Fangjagd im befriedeten Bezirk ja, im Revier nein. Keine Prüfung, Zulassung oder Registrierung von Fallen. Für Mindestmaße und Kontrollintervalle von Lebendfallen: keine Angabe. Drahtgitter- und Jungfuchsfallen zulässig.
 
@@ -43,27 +45,26 @@ Alle Fundstellen: [ljv-th-2019-thjg-lesefassung, jeweilige Paragrafen].
 
 ## Zahlen
 
-Keine belegten Thüringer Zahlen zu Fallenfängen. Die Strecken von Waschbär, Marderhund und Fuchs (alle Jagdarten zusammen) stehen in `../arten/lebewelt-saeugetiere-ohne-schalenwild.md`. Kennzahl `wa-fallen-kontrolle-th` in `../zahlen/wildarten-thueringen.json` hält fest, dass die Kontrollhäufigkeit offen ist.
+Keine belegten Thüringer Zahlen zu Fallenfängen. Die Strecken von Waschbär, Marderhund und Fuchs (alle Jagdarten zusammen) stehen in `../arten/lebewelt-saeugetiere-ohne-schalenwild.md`. Kennzahl `wa-fallen-kontrolle-th` in `../zahlen/wildarten-thueringen.json` hält fest, dass die Kontrollhäufigkeit landesrechtlich nicht geregelt ist.
 
 ## Streitpunkte
 
-- **Befriedete Bezirke.** Nach der ThJG-Lesefassung 2019 dürfen sachkundige Eigentümer in befriedeten Bezirken Haarraubwild und Wildkaninchen fangen [ljv-th-2019-thjg-lesefassung, § 6 Abs. 3]. Die DJV-Übersicht von 2024 vermerkt für Thüringen dagegen, dieser Fang sei „verboten“ [djv-2024-fangjagd-laenderuebersicht, Thüringen]. Möglich ist eine Gesetzesänderung nach 2019 oder ein Fehler in der Übersicht. Klären lässt es sich nur am amtlichen Text, und das amtliche Portal war am 20.12.2026 nicht erreichbar.
-- **Kontrollpflicht.** Eine landesrechtliche Kontrollfrist für Lebendfallen ist nicht belegt. Die DJV-Übersicht nennt für Thüringen „keine Angabe“. Die Pflicht ergibt sich daher nur allgemein aus dem Tierschutzrecht; dessen Wortlaut wurde nicht gelesen.
+- **Befriedete Bezirke – aufgelöst am Gesetzeswortlaut (20.12.2026).** Die DJV-Übersicht von 2024 vermerkt für Thüringen, der Fang von Haarraubwild und Wildkaninchen durch Eigentümer oder Nutznießer befriedeter Bezirke sei „verboten“ [djv-2024-fangjagd-laenderuebersicht, Thüringen]. Der amtliche Wortlaut erlaubt ihn sachkundigen Eigentümern und Nutznießern ausdrücklich, ohne Jagdschein [thjg-2025, § 6 Abs. 3 Satz 2 und 3]. Eine spätere Änderung gibt es nicht: § 6 gilt unverändert seit 31.10.2019 [thjg-2025, Inhaltsverzeichnis]. Die Angabe der Verbandsübersicht ist insoweit unzutreffend. Die dort genannte Anzeigepflicht im befriedeten Bezirk steht nicht im Gesetz; ob sie in einer Verordnung oder einem Erlass steht, ist offen.
+- **Kontrollpflicht.** Das Gesetz enthält keine Kontrollfrist für Lebendfallen, sondern nur die Ermächtigung, sie durch Verordnung zu regeln [thjg-2025, § 29 Abs. 6]. Die Pflicht ergibt sich daher bislang nur allgemein aus dem Tierschutzrecht; dessen Wortlaut wurde nicht gelesen.
 
 ## Bedeutung für Waldbesitzer
 
-- Fallen spielen im Wald vor allem beim Raubwild eine Rolle: Waschbär, Fuchs und Marderhund, etwa zum Schutz von Bodenbrütern oder Höhlenbrütern. Wer selbst fangen will, braucht den Jagdschein und das Jagdausübungsrecht. Er darf nur Lebendfallen verwenden und muss sie ständig betreuen.
+- Fallen spielen im Wald vor allem beim Raubwild eine Rolle: Waschbär, Fuchs und Marderhund, etwa zum Schutz von Bodenbrütern oder Höhlenbrütern. Im Jagdbezirk fängt nur, wer das Jagdausübungsrecht hat oder vom Jagdausübungsberechtigten dazu berechtigt ist [bjagdg-2026, § 19; thjg-2025, § 17]. Erlaubt sind nur Fallen, die nicht zum Totschlagen bestimmt sind [thjg-2025, § 29 Abs. 3 Nr. 6].
 - Für Wildschweine kommt nur der genehmigungspflichtige Saufang in Betracht (`../verfahren/saufang.md`).
 
 ## Bedeutung für die Simulation
 
-- **Raubwildfang** als Maßnahme mit Personalaufwand (tägliche Kontrolle als Spielannahme, da Landesrecht offen) und Fallenkosten; nur auf Haarraubwild und Kaninchen.
+- **Raubwildfang** als Maßnahme mit Personalaufwand (tägliche Kontrolle als Spielannahme, da Landesrecht keine Frist setzt) und Fallenkosten; nur auf Haarraubwild und Kaninchen.
 - **Keine Totschlagfallen** im Spiel (Thüringen verbietet sie).
 - **Saufang** als Sondergenehmigung, nur in Sonderlagen wie einem ASP-Ausbruch oder in Schutzgebieten.
 
 ## Offene Fragen
 
-- Amtlicher Wortlaut von § 6 Abs. 3, § 29 und § 42 ThJG in der Fassung 2025.
-- Gibt es inzwischen eine Fangjagd-Verordnung nach § 29 Abs. 6 ThJG?
-- Kontrollintervalle nach Tierschutzrecht und Erlasslage; Anzeigepflichten.
+- Gibt es inzwischen eine Fangjagd-Verordnung nach § 29 Abs. 6 ThJG? Aktuelle Gesamtausgabe der ThJGAVO prüfen.
+- Kontrollintervalle nach Tierschutzrecht und Erlasslage; Herkunft der von der DJV-Übersicht genannten Anzeigepflicht im befriedeten Bezirk.
 - Bezug des Thüringer Rechts zum AIHTS-Standard (Zertifizierung von Fallen).

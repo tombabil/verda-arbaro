@@ -4,7 +4,7 @@ thema: arten
 status: belegt
 stand: 2026-12-20
 geltung: Thüringen (Rote Liste, Recht, Strecken); Deutschland (Biologie, Besatzmonitoring, Bundesstrecken)
-quellen: [tlubn-2021-rote-listen-thueringen, bjagdg-2026, jagdzeitv-2018, thuerjzvo-2019, thjg-2025, ljv-th-2019-thjg-lesefassung, djv-2025-wild-bericht-2023, djv-2026-jahresstrecken-niederwild-federwild, djv-2026-jahresstrecken-raubwild-feldhase, djv-2026-jahresstrecken-laender, tlt-2022-drs-7-6034-feldhase-waschbaer]
+quellen: [tlubn-2021-rote-listen-thueringen, bjagdg-2026, jagdzeitv-2018, thuerjzvo-2019, thjg-2025, djv-2025-wild-bericht-2023, djv-2026-jahresstrecken-niederwild-federwild, djv-2026-jahresstrecken-raubwild-feldhase, djv-2026-jahresstrecken-laender, tlt-2022-drs-7-6034-feldhase-waschbaer]
 ---
 
 # Feldhase und Wildkaninchen in Thüringen
@@ -21,7 +21,7 @@ Beide Hasenartigen unterliegen dem Bundesjagdrecht [bjagdg-2026, § 2 Abs. 1 Nr.
 
 - Bund: Feldhase und Wildkaninchen sind Haarwild [bjagdg-2026, § 2 Abs. 1 Nr. 1]. Jagdzeit Feldhase 1.10.–15.1. [jagdzeitv-2018, § 1 Abs. 1 Nr. 7]; Wildkaninchen ganzjährig, vorbehaltlich § 22 Abs. 4 BJagdG [jagdzeitv-2018, § 1 Abs. 2].
 - Thüringen: Feldhase 1.10.–31.12. [thuerjzvo-2019, Kernaussagen]. Die Jagdzeitentabelle des WILD-Berichts (Stand 31.12.2024) zeigt für Thüringen ebenfalls Oktober–Dezember und für das Wildkaninchen ganzjährige Jagd [djv-2025-wild-bericht-2023, S. 58–59]. Den Wortlaut der ThürJZVO zum Kaninchen konnte der Bearbeiter am 20.12.2026 nicht selbst prüfen, weil das Landesrechtsportal nicht antwortete.
-- Thüringen erlaubt Ausnahmen vom Elterntierschutz u. a. für Wildkaninchen per Verordnung [ljv-th-2019-thjg-lesefassung, § 33 Abs. 1 Nr. 3]. Hegegemeinschaften gibt es außer für Schalenwild auch für den Feldhasen [thjg-2025, § 13].
+- Thüringen erlaubt Ausnahmen vom Elterntierschutz u. a. für Wildkaninchen per Verordnung [thjg-2025, § 33 Abs. 1 Nr. 3]. Hegegemeinschaften gibt es außer für Schalenwild auch für den Feldhasen [thjg-2025, § 13].
 - Wildschaden: Ersatzpflichtig ist Schaden durch Schalenwild, **Wildkaninchen** und Fasanen [bjagdg-2026, § 29]; der Feldhase gehört nicht dazu.
 
 ### Biologie in Zahlen (bundesweite Angaben)

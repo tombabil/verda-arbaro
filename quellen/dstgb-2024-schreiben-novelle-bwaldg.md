@@ -29,3 +29,5 @@ Beleg, dass ein Referentenentwurf zur Novelle des Bundeswaldgesetzes Anfang 2024
 ## Grenzen
 
 Interessenposition; der Entwurf selbst wurde nicht gelesen.
+
+Nachtrag 20.12.2026: Das Schreiben vom 22.02.2024 betrifft den Referentenentwurf zur Neuordnung des Bundeswaldgesetzes vom November 2023 (Vorentwurf), nicht den Entwurf eines Vierten Änderungsgesetzes vom 31.10.2024 (`bmel-2024-refe-4-aend-bwaldg`). Der spätere Entwurf greift einzelne Kritikpunkte auf: Er enthält keine Strafvorschriften mehr, nur Bußgeldtatbestände (§ 43 des Entwurfs), und ist deutlich kürzer. Einschränkungen bei der Baumartenwahl (überwiegend heimische Forstpflanzen bei Erst- und Wiederaufforstung, §§ 10a, 11a des Entwurfs) und Vegetationsgutachten (§ 9a Abs. 3) bleiben. Ob der Städte- und Gemeindebund zum Entwurf 2024 Stellung nahm, wurde nicht geprüft (die Sammlung der Verbändestellungnahmen beim Ministerium wurde nicht gelesen).

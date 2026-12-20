@@ -48,7 +48,7 @@ Prüfvermerk 19.12.2026 (Block recht-laender-nord, unabhängige Prüfung): Breme
 | Sachsen | 75 ha (Bundesrecht) | [saechsjagdg-2026, § 9 SächsJagdG] | beobachteter Stand 26.08.2026; amtliche REVOSax-Fassung gültig ab 17.10.2026 am 19.12.2026 bestätigt |
 | Sachsen-Anhalt | 75 ha (Bundesrecht) | [ljagdg-lsa-2026, § 9 LJagdG] | Gesamtausgabe Stand 13.05.2026 |
 | Schleswig-Holstein | 75 ha (Bundesrecht) | [ljagdg-sh-2024, § 5 LJagdG] | Gesamtausgabe Stand 09.01.2024 |
-| Thüringen | 75 ha | [thjg-2025, § 8 Abs. 1 ThJG] | Änderung vom 30.12.2025 |
+| Thüringen | 75 ha | [thjg-2025, § 8 Abs. 1 Satz 1 ThJG] | § 8 gültig seit 31.10.2019; Gesamtausgabe Stand 30.12.2025, am Wortlaut geprüft 20.12.2026 |
 
 „Bundesrecht“ heißt: Das Landesgesetz nennt keine eigene Zahl, deshalb gelten die 75 ha aus § 7 BJagdG.
 
