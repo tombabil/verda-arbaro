@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Wissensbasis: Praxisstimmen, zweite Runde. 66 weitere Videos und Podcastfolgen (zusammen 127), fünf neue Einträge unter `wissen/medien/` (Wasser, Moor und Biber; Wolf und Luchs; Borkenkäfer und Waldschutz; Naturschutz im Wirtschaftswald; Forstunternehmer und Holzernte), vier erweiterte Einträge, 66 Quellen-Steckbriefe. Meinungen sind als Meinungen geführt.
 - Wissensbasis: Übrige Wildarten Thüringens. 18 Einträge, darunter ausführlich Muffelwild und Waschbär, dazu Damwild, Rotwildgebiete, Sika, Gams, Wisent und Elch, Raubwild und Neozoen, Fischotter, Nieder- und Federwild, Eichelhäher, Afrikanische Schweinepest und weitere Wildkrankheiten, Wildunfälle, Wildtiermonitoring und Fallenjagd; 631 Kennzahlen, 93 Quellen-Steckbriefe.
 - Wissensbasis: Verbiss, Schäle und Verjüngung. Sieben neue Einträge unter `wissen/wild-jagd/` (Dosis-Wirkung, Verbisstoleranz der Baumarten, Streit um die Bewertung, Schäle, Fegen und Samenfraß, Äsungsangebot und Verbissdruck, Thüringer Verbiss- und Schälgutachten), Zaun und Einzelschutz ergänzt, 331 Kennzahlen, 66 neue Quellen-Steckbriefe.
 - Wissensbasis: Klanglandschaft des Waldes. Vier Einträge (Vogelstimmen nach Waldtyp, Jahres- und Tageszeit mit Tabelle für 59 Arten; weitere Waldlaute von Säugern, Lurchen, Insekten, Wetter und Forstarbeit; BirdNET und akustisches Monitoring; Tonquellen und Lizenzen), 237 Kennzahlen, 84 Quellen-Steckbriefe. Es sind keine Tondateien enthalten.
