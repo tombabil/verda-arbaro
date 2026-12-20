@@ -1,0 +1,121 @@
+---
+titel: Wolf, Schalenwild und Wald – Nahrung, Prädation, Verbiss
+thema: wild-jagd
+status: umstritten
+stand: 2026-12-20
+geltung: Mitteleuropa, Bezug Thüringen
+quellen: [blanco-sundseth-2023-wolf-eu, wolf-sachsen-nahrungsanalyse, kupferschmid-2016-wolf-waldverjuengung, kupferschmid-bollmann-2016-szf-wolf, kupferschmid-thormann-2026-wolf-verjuengung, tlt-2023-plpr-7-123-wildtierrisse, tlt-2025-drs-8-2194-muffelwild, bundestag-2026-drs-21-3546]
+---
+
+# Wolf, Schalenwild und Wald
+
+## Kurzfassung
+
+In Deutschland fressen Wölfe fast nur wildlebende Huftiere. Die Senckenberg-Losungsanalysen aus Sachsen ergeben:
+
+- 94,7 % der Biomasse stammen von Huftieren;
+- das Reh stellt über die Hälfte, Wildschwein und Rothirsch folgen;
+- Nutztiere spielen kaum eine Rolle
+
+[wolf-sachsen-nahrungsanalyse].
+
+Ein Wolf tötet im Białowieża-Urwald im Mittel 0,116 Huftiere je Tag, also rund 42 im Jahr [blanco-sundseth-2023-wolf-eu, S. 43]. In der Lausitz verursachen Wölfe nach einer Schätzung rund 10 % der Huftiersterblichkeit; den größten Teil nimmt die Jagd [kupferschmid-bollmann-2016-szf-wolf, S. 8–9].
+
+Was das für den Wald bedeutet, bleibt offen. Das Mufflon verschwindet im Flachland weitgehend. Wie sich Wölfe auf Verbiss und Schäle auswirken, ist örtlich verschieden: Teils nehmen die Schäden ab, teils zu, teils ändert sich nichts. Kausal ist das kaum vom Einfluss der Jagd zu trennen [kupferschmid-thormann-2026-wolf-verjuengung]. Für Thüringen gibt es dazu keine Untersuchung.
+
+## Grundlagen
+
+**Nahrung.** Die Losungsanalysen aus Sachsen umfassen 3.501 Losungen aus den Jahren 2001–2016. Im Rudelvergleich lagen die Anteile an der Biomasse bei:
+
+- Reh 42–50 %,
+- Wildschwein 18–29 %,
+- Rothirsch 11–34 %,
+- Hasenartige 3,4 %
+
+[wolf-sachsen-nahrungsanalyse].
+
+Für die Lausitz mit über 4.000 Proben nennen Kupferschmid und Bollmann 53 % Reh, 21 % Rothirsch und 18 % Wildschwein [kupferschmid-bollmann-2016-szf-wolf, S. 5]. Die Werte stammen aus einer Auswertung von Wotschikowsky (2013).
+
+Eine Studie über 20 Jahre (Lippitsch et al. 2024, Mammalian Biology) und die erste Auswertung (Wagner et al. 2012) waren nicht frei zugänglich. Für Westpolen nennt Nowak et al. (2024) in der Zusammenfassung 48 % Reh, 25 % Rothirsch und 18 % Wildschwein. In Białowieża überwiegt dagegen Rothirsch mit 63 % vor Wildschwein mit 28 % und Reh mit 4 % (Jędrzejewski et al. 2002, Zusammenfassung). Wölfe nutzen also, was häufig und leicht zu erbeuten ist.
+
+**Menge.** Die Rissrate von 0,116 Huftieren je Wolf und Tag stammt aus dem Białowieża-Urwald, einem Wald mit hoher Rotwilddichte [blanco-sundseth-2023-wolf-eu, S. 43]. Die tägliche Nahrungsaufnahme von 5,6 kg und der Anteil von rund 40 % am Zuwachs des Rotwilds stammen aus derselben Arbeitsgruppe. Gelesen wurde davon nur die Zusammenfassung.
+
+**Wolf und Jagd.** Jäger erlegen in Europa ein Vielfaches dessen, was Wölfe töten. In Italien war es bei Reh und Wildschwein das 8- bis 9-Fache [blanco-sundseth-2023-wolf-eu, S. 43]. Die Gesetzesbegründung des Bundes hält Folgen für den Pachtwert für nicht abschätzbar [bundestag-2026-drs-21-3546, S. 17].
+
+**Mufflon.**
+
+- Laut Kontaktbüro Sachsen ist das Mufflon in der flachen Lausitz weitgehend verschwunden [wolf-sachsen-nahrungsanalyse].
+- Die Bundesregierung erwartete 2021 nach einer Einschätzung des Thünen-Instituts, dass Restvorkommen im Flachland erlöschen. Das ist nur über eine Meldung des Bundestags bekannt (BT-Drs. 19/27420).
+- In Thüringen wurde 2023 ein Mufflon als Wolfsriss bestätigt. Die Landesregierung sieht keine Schutzmaßnahmen vor [tlt-2023-plpr-7-123-wildtierrisse].
+- Im Saale-Orla-Kreis wird Muffelwild wegen hoher Dichte verstärkt bejagt, ohne Bezug zum Wolf [tlt-2025-drs-8-2194-muffelwild].
+
+**Verbiss und Schäle.**
+
+- Kupferschmid fasst die Literatur zusammen [kupferschmid-2016-wolf-waldverjuengung; kupferschmid-bollmann-2016-szf-wolf]:
+  - In Italien entfielen 51 % der Rotwildverluste auf den Wolf, beim Reh 10 % (Gazzola et al. 2005).
+  - In der Lausitz ging die Schäle in Wolfsterritorien zurück (Gärtner und Noack 2009).
+  - In Białowieża zeigte sich ein ortsabhängiger „Landschaft der Angst“-Effekt (Kuijper et al. 2013).
+- Am Calanda in der Schweiz verlief der Verbiss nach der Rudelbildung an drei Standorten verschieden [kupferschmid-thormann-2026-wolf-verjuengung].
+- Eine Bachelorarbeit aus dem Fläming meldet weniger Verbiss. Sie ist nicht begutachtet und wurde nicht gelesen.
+
+## Zahlen
+
+Kennzahlen stehen in `wissen/zahlen/wolf.json` unter `wo-oeko-…`.
+
+| Größe | Wert | Geltung | Fundstelle |
+|---|---|---|---|
+| Rissrate | 0,116 Huftiere je Wolf und Tag (42,3 je Jahr) | Białowieża | [blanco-sundseth-2023-wolf-eu, S. 43] |
+| Anteil Huftiere an der Nahrung | 94,7 % der Biomasse | Sachsen 2001–2016 | [wolf-sachsen-nahrungsanalyse] |
+| Reh | 42–50 % | Sachsen, Rudelvergleich | [wolf-sachsen-nahrungsanalyse] |
+| Wildschwein | 18–29 % | Sachsen, Rudelvergleich | [wolf-sachsen-nahrungsanalyse] |
+| Rothirsch | 11–34 % | Sachsen, Rudelvergleich | [wolf-sachsen-nahrungsanalyse] |
+| Anteil des Wolfs an der Huftiersterblichkeit | rund 10 % | Lausitz, Schätzung | [kupferschmid-bollmann-2016-szf-wolf, S. 8–9] |
+| Jagd- zu Wolfsverlusten | 8–9 : 1 | Italien, Reh und Wildschwein | [blanco-sundseth-2023-wolf-eu, S. 43] |
+
+## Streitpunkte
+
+- **Hilft der Wolf dem Wald?**
+  - Waldbauliche Stimmen hoffen auf weniger Verbiss.
+  - Die Befunde sind gemischt: In der Lausitz nahm die Schäle ab, am Calanda änderte sich der Verbiss je nach Ort verschieden.
+  - Ohne angepasste Jagd ist keine Entlastung belegt [kupferschmid-thormann-2026-wolf-verjuengung].
+  - Der Kommissionsbericht sieht in Europa keine trophische Kaskade wie im Yellowstone [blanco-sundseth-2023-wolf-eu, S. 41].
+- **Erschwert der Wolf die Jagd?**
+  - Jägerverbände berichten, das Wild sei scheuer, stehe in Rudeln zusammen und lasse sich schwerer bejagen (Position).
+  - Die Bundesregierung hält Folgen für Strecke und Pachtwert für nicht abschätzbar [bundestag-2026-drs-21-3546, S. 17].
+  - Thüringer Streckendaten im Vergleich vor und nach Ankunft der Wölfe wurden nicht gefunden.
+- **Mufflon.** Für Artenschützer ist das Verschwinden des nicht heimischen Mufflons hinnehmbar, für Jäger ein Verlust. Beide Haltungen sind Wertungen.
+
+## Bedeutung für Waldbesitzer
+
+- Wo ein Rudel lebt, frisst es einen Teil des Schalenwilds. Der Abschussplan muss weiter erfüllt werden; nach den vorliegenden Zahlen nimmt der Wolf nur einen kleinen Teil der Strecke vorweg.
+- Verbiss kann sich räumlich verlagern. Das Wild meidet dann manche Flächen und steht dafür verstärkt auf anderen. Eine Verbissaufnahme in wolfsbesiedelten Revieren sollte das berücksichtigen.
+- Muffelwildbestände in Wolfsgebieten können erlöschen.
+
+## Bedeutung für die Simulation
+
+Die Simulation sieht einen Prädationsfaktor π für Wolf und Luchs vor. Er ist eine Eingabe mit Vorgabe 0 und durch keine Kennzahl belegt.
+
+**Mögliche Herleitung** (eigene Rechnung):
+
+- 42 Huftiere je Wolf und Jahr, mal Rudelgröße (rund 7 Tiere im Jahresmittel, Annahme) = rund 300 Huftiere je Rudel und Jahr.
+- Verteilt auf Reh, Wildschwein und Rothirsch nach den sächsischen Biomasseanteilen. Umgerechnet in Stückzahlen fällt der Rehanteil höher aus, weil Rehe leicht sind. Die Umrechnung ist eine Annahme.
+- Geteilt durch Territoriumsfläche (Annahme 200–300 km²) mal Wilddichte ergibt π je Art.
+
+**Plausibilitätsprüfung:**
+
+- Der Anteil des Wolfs an der gesamten Huftiersterblichkeit sollte in der Größenordnung von 10 % liegen (Lausitz).
+- Jagdverluste sollten ein Mehrfaches der Wolfsverluste betragen (Italien 8–9 : 1).
+
+**Spielannahmen** (nicht belegt):
+
+- verschobener Verbiss im Revier;
+- Rückgang des Mufflons auf null in einigen Jahren;
+- scheueres Wild, das die Strecke je Ansitz senkt.
+
+Sie sind im Spiel als Annahme zu kennzeichnen.
+
+## Offene Fragen
+
+- Thüringer Nahrungs- und Rissdaten fehlen.
+- Strecken in Thüringer Wolfsgebieten vor und nach der Rudelbildung, zum Beispiel Ohrdruf und Thüringer Schiefergebirge, sind nicht ausgewertet.
+- Primärstudien (Lippitsch 2024, Wagner 2012, Gärtner und Noack 2009, Kuijper 2013) wurden nicht oder nur in der Zusammenfassung gelesen.
