@@ -542,7 +542,7 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
   - Diaconu u. a. 2016 (Buche Tuttlingen)
   - Brandl u. a. 2018
 - **Effektgrößen der Wasserhaushaltsziffer in den NW-FVA-Standort-Leistungs-Modellen.** Sie stehen in einem nicht frei veröffentlichten Anhang zu Schmidt 2020.
-- **Thüringer Eichung.** Bonität der BWI-Trakte in Thüringen gegen Geländeform (0–4), Neigung und Exposition auswerten. Das ist die einzige Möglichkeit, die übertragenen Faktoren für Muschelkalk zu prüfen.
+- **Thüringer Eichung.** Erledigt für Geländeform, Neigung und Exposition an den BWI-Traktecken (siehe `waldbau/standort-aus-dem-relief.md`). Offen bleibt die Trennung von Relief und Boden (Gründigkeit je Ecke fehlt) und der Abgleich der Geländeansprache mit einem Lageindex aus dem Höhenmodell (Koordinaten der Ecken nicht frei).
 - **Feuchteindex auf Kalk.** Ob TWI oder SAGA-Feuchteindex auf klüftigem Muschelkalk etwas über die Wasserversorgung aussagen, ist ungeprüft. Ein Test mit dem Thüringer DGM1 (auf 5, 10 und 25 m vergröbert) gegen die Feuchtestufe der Standortskarte wäre ein erster Schritt.
 - **Frostmulden aus dem Geländemodell.** Keine Primärquelle mit Schwellen (Senkentiefe, Hangposition, Fläche) gefunden. Nicht frei zugänglich:
   - Lundquist u. a. 2008 (Kaltluftseen)

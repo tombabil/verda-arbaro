@@ -222,6 +222,37 @@ Innerhalb der Hangklassen hängt der Frischegrad laut Schlüssel von Neigung, Su
 
 **Laubverwehung.** Dass Wind und Hangneigung Laub von Kuppen in Mulden verlagern und das die Buchenkeimung ändert, ist plausibel. Gemessene mitteleuropäische Werte wurden nicht gefunden (siehe Nachrecherche).
 
+### Thüringer Prüfung an den Inventurpunkten (eigene Auswertung)
+
+Die übertragenen Faktoren lassen sich an den Thüringer Traktecken der Bundeswaldinventur prüfen. Dort sind Geländeform, Neigung und Exposition im Umkreis von 25 m aufgenommen [bmel-2021-aufnahmeanweisung-bwi2022, S. 42–43]; Thüringen verwendet nur die groben Geländeformen (Ebene, hügelig, Tallage, Hanglage, Hoch-/Kamm-/Plateaulage), also ohne Unter-, Mittel- und Oberhang.
+
+**Verfahren.** Höhenmessbäume des Hauptbestands der BWI 2022, Alter 20–200 Jahre, kolline bis montane Stufe [thuenen-2026-bwi-rohdaten-api]. Je Baumart eine Regression der logarithmierten Baumhöhe auf das Alter (1/Alter und 1/Alter²), die Höhenstufe, die Geländeform, die Expositionsklasse nach der niedersächsischen Kartierregel (Sonnhang 112,5–292,5°, eben bis 3°) [nfp-2007-schaetzrahmen-bergland] und die Neigung. Die Werte sind Unterschiede der Baumhöhe bei gleichem Alter in Prozent, also ein Maß für die Bonität. Vertrauensbereiche (95 %) nach Trakt gebündelt; fett = Bereich schließt null aus.
+
+| Baumart | Bäume / Ecken | Tallage | Plateau-/Kammlage | Sonnhang | Schatthang | je 10° Neigung |
+|---|---|---|---|---|---|---|
+| Fichte | 1786 / 1009 | +11,1 (−0,1 bis +23,5) | **−5,5** (−9,8 bis −0,9) | +0,3 (−3,1 bis +3,8) | +3,6 (−0,1 bis +7,5) | −0,4 (−2,4 bis +1,6) |
+| Buche | 1374 / 808 | +2,9 (−5,8 bis +12,4) | **−14,5** (−20,9 bis −7,5) | −0,6 (−5,0 bis +3,9) | **+6,1** (+1,6 bis +10,7) | **−3,4** (−5,1 bis −1,7) |
+| Kiefer | 967 / 593 | **+13,4** (+5,7 bis +21,8) | **−5,9** (−10,3 bis −1,3) | +0,5 (−4,1 bis +5,3) | +3,9 (−1,4 bis +9,5) | **−3,8** (−7,0 bis −0,6) |
+| Eiche | 553 / 353 | +6,4 (−7,8 bis +22,9) | **−11,3** (−20,0 bis −1,8) | **−7,6** (−13,4 bis −1,4) | +2,2 (−4,7 bis +9,7) | **−4,8** (−7,7 bis −1,7) |
+| Lärche | 289 / 208 | +7,7 (−0,3 bis +16,4) | **−9,8** (−18,4 bis −0,4) | +7,2 (+0,0 bis +14,9) | **+9,3** (+1,2 bis +18,1) | **−4,5** (−8,7 bis −0,1) |
+| Edellaubholz | 678 / 454 | **+14,7** (+4,6 bis +25,8) | **−22,8** (−32,9 bis −11,1) | −6,7 (−13,4 bis +0,5) | +4,3 (−2,8 bis +11,9) | **−5,8** (−9,0 bis −2,3) |
+
+Bezug für Tallage und Plateaulage sind Ebene und Hanglage zusammen; Bezug für Sonn- und Schatthang ist die ebene Lage. Tallagen sind schwach besetzt (3 bis 48 Bäume je Baumart), die Werte dort entsprechend unsicher.
+
+**Befunde.**
+- **Plateau- und Kammlagen sind bei allen sechs Baumarten schlechter:** Fichte und Kiefer um rund 6 %, Buche, Eiche und Lärche um 10 bis 15 %, Edellaubholz um rund 23 %. Der Abschlag ist bei Laubholz größer als der aus Österreich übertragene Fichtenfaktor (0,91–0,92).
+- **Tallagen sind besser,** gesichert bei Kiefer und Edellaubholz (+13 bis +15 %), bei Fichte an der Grenze (+11 %).
+- **Exposition:** Schatthänge liegen bei allen Baumarten über der ebenen Lage (+2 bis +9 %, gesichert bei Buche und Lärche); Sonnhänge fallen nur bei Eiche (−8 %) und in der Tendenz bei Edellaubholz (−7 %) ab. Der Unterschied Schatt- gegen Sonnhang beträgt bei Buche rund 7 Prozentpunkte. Das stützt die Annahme eines Optimums auf der Schattseite.
+- **Neigung:** bei Laubholz, Kiefer und Lärche 3 bis 6 % weniger Höhe je 10°, bei Fichte kein Effekt.
+
+**Gegenproben.** Mit festen Effekten je Wuchsbezirk bleiben Richtung und Größe erhalten (Plateaulage Buche −12,7 %, Fichte −6,9 %; Schatthang Buche +6,0 %). Die BWI 2012 liefert an denselben Ecken dasselbe Bild; sie ist keine unabhängige Stichprobe.
+
+**Grenzen.**
+- Boden und Gründigkeit sind nicht kontrolliert. Der Plateau-Abschlag enthält deshalb auch den Effekt flachgründiger Böden und ist kein reiner Reliefeffekt.
+- Das Alter ist je Bestandesschicht geschätzt; die Höhenmessbäume sind keine Oberhöhenbäume.
+- Die Geländeform ist eine Ansprache im Gelände, kein Wert aus dem Höhenmodell. Ob ein aus dem Höhenmodell berechneter Lageindex dieselben Klassen trifft, ist ungeprüft, weil die Koordinaten der Ecken nicht frei vorliegen.
+- Zusammenhang, kein Wirkungsnachweis: Baumartenwahl und Bewirtschaftung folgen ebenfalls dem Gelände.
+
 ## Zahlen
 
 Alle Werte mit Fundstelle stehen in `zahlen/standort-relief.json` (Kennungen `sr-…`). Die wichtigsten:
@@ -280,7 +311,7 @@ Alle Werte mit Fundstelle stehen in `zahlen/standort-relief.json` (Kennungen `sr
 - Verbiss: kein Relieffaktor [angst-kupferschmid-2023-verbiss-buchenwald].
 - Laubverwehung: kein Faktor, bis Messwerte vorliegen.
 
-**Kalibrierung.** Die Thüringer BWI-Traktecken haben Geländeform (grob), Neigung und Exposition [bmel-2021-aufnahmeanweisung-bwi2022, S. 42–43]. Damit ließe sich prüfen, ob die Kalibrierung der Bonität (H100 je Trakteck) auf Hangposition und Exposition reagiert. Das wäre die einzige Thüringer Eichung; sie ist nicht gemacht.
+**Kalibrierung.** Die Thüringer Traktecken der Bundeswaldinventur stützen die Richtung der übertragenen Faktoren (siehe „Thüringer Prüfung an den Inventurpunkten“): Plateau- und Kammlagen −6 % (Fichte, Kiefer) bis −23 % (Edellaubholz), Tallagen besser, Schatthänge etwas besser als ebene Lagen. Für die Simulation heißt das: Der Abschlag für Kuppen- und Plateaulagen darf bei Laubholz größer sein als der Fichtenfaktor, solange Boden und Relief nicht getrennt geführt werden; wird die Gründigkeit eigens abgebildet, muss der Reliefanteil kleiner angesetzt werden, sonst zählt der Boden doppelt.
 
 ## Offene Fragen
 

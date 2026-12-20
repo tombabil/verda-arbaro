@@ -1,730 +1,1210 @@
 [
-  {
-    "id": "sr-sonnhang-azimut",
-    "groesse": "Expositionsbereich Sonnhang (OSO über S bis WNW)",
-    "spanne": [
-      112.5,
-      292.5
-    ],
-    "einheit": "Grad Azimut",
-    "bezugsjahr": 2007,
-    "geltung": "Niedersachsen, Bergland (Kartierregel)",
-    "quelle": "nfp-2007-schaetzrahmen-bergland",
-    "fundstelle": "S. 5, Wasserhaushaltszahlen 21–25",
-    "status": "belegt",
-    "anmerkung": "Schatthang entsprechend WNW über N bis OSO (292,5° bis 112,5°), S. 4. Grenzwinkel aus den Himmelsrichtungen OSO und WNW umgerechnet."
-  },
-  {
-    "id": "sr-ebene-max-neigung",
-    "groesse": "Höchste Neigung, bis zu der eine Lage als eben bzw. Plateau gilt",
-    "wert": 3,
-    "einheit": "Grad",
-    "bezugsjahr": 2007,
-    "geltung": "Niedersachsen, Bergland (Kartierregel)",
-    "quelle": "nfp-2007-schaetzrahmen-bergland",
-    "fundstelle": "S. 3, Wasserhaushaltszahlen 9–11",
-    "status": "belegt",
-    "anmerkung": "Im Schlüssel: bis 5 % (3°)."
-  },
-  {
-    "id": "sr-hang-stauwasser-schwelle",
-    "groesse": "Neigung, ab der Stauwasser-Standorte als Hangstandorte (Schatt- oder Sonnhang) statt als ebene Lage verschlüsselt werden",
-    "wert": 10,
-    "einheit": "%",
-    "bezugsjahr": 2007,
-    "geltung": "Niedersachsen, Bergland (Kartierregel)",
-    "quelle": "nfp-2007-schaetzrahmen-bergland",
-    "fundstelle": "S. 3–5, Wasserhaushaltszahlen 12–15, 17, 21",
-    "status": "belegt",
-    "anmerkung": "10 % entspricht rund 5,7°."
-  },
-  {
-    "id": "sr-steilabsturz-neigung",
-    "groesse": "Neigung, ab der Steilabstürze (eigene Wasserhaushaltszahlen, nicht expositionsabhängig) ausgeschieden werden",
-    "wert": 45,
-    "einheit": "Grad",
-    "bezugsjahr": 2007,
-    "geltung": "Niedersachsen, Bergland (Kartierregel)",
-    "quelle": "nfp-2007-schaetzrahmen-bergland",
-    "fundstelle": "S. 5, Wasserhaushaltszahlen 28–29",
-    "status": "belegt"
-  },
-  {
-    "id": "sr-steilhang-h-neigung",
-    "groesse": "Neigung, ab der die Steilhanglage (Zusatz H) vergeben wird",
-    "wert": 25,
-    "einheit": "Grad",
-    "bezugsjahr": 2023,
-    "geltung": "Sachsen-Anhalt, ostdeutsches Standortserkundungsverfahren",
-    "quelle": "buresch-2023-standortserkundung-sachsen-anhalt",
-    "fundstelle": "S. 34",
-    "status": "belegt",
-    "anmerkung": "Schwellen für Sonn-/Schatthang (s, a) und Hanglage (h) nennt die Quelle nicht."
-  },
-  {
-    "id": "sr-hoehenstufe-sonnhang-kollin-obergrenze",
-    "groesse": "Obergrenze der kollinen Stufe an Sonnhängen",
-    "wert": 390,
-    "einheit": "m ü. NHN",
-    "bezugsjahr": 2015,
-    "geltung": "Niedersachsen/Schleswig-Holstein",
-    "quelle": "schmidt-2015-synopse-standortskartierung",
-    "fundstelle": "S. 22, Tab. 3 und Text",
-    "status": "belegt",
-    "anmerkung": "Die submontane Stufe beginnt an Nordhängen schon bei 230 m; Überlappung 160 m durch Exposition und Höhe."
-  },
-  {
-    "id": "sr-hoehenstufe-nordhang-submontan-untergrenze",
-    "groesse": "Untergrenze der submontanen Stufe an Nordhängen",
-    "wert": 230,
-    "einheit": "m ü. NHN",
-    "bezugsjahr": 2015,
-    "geltung": "Niedersachsen/Schleswig-Holstein",
-    "quelle": "schmidt-2015-synopse-standortskartierung",
-    "fundstelle": "S. 22, Tab. 3 und Text",
-    "status": "belegt"
-  },
-  {
-    "id": "sr-eiche-hoehengrenze-schatthang",
-    "groesse": "Höhengrenze für Eichenanbau an Schatthängen im Bergland",
-    "wert": 400,
-    "einheit": "m ü. NN",
-    "bezugsjahr": 2019,
-    "geltung": "Niedersächsische Landesforsten (Planungsvorgabe)",
-    "quelle": "nlf-2019-klimaangepasste-baumartenwahl",
-    "fundstelle": "S. 17",
-    "status": "belegt",
-    "anmerkung": "An Sonnenhängen 450 m; Setzung der Arbeitsgruppe, keine Messung."
-  },
-  {
-    "id": "sr-eiche-hoehengrenze-sonnhang",
-    "groesse": "Höhengrenze für Eichenanbau an Sonnenhängen im Bergland",
-    "wert": 450,
-    "einheit": "m ü. NN",
-    "bezugsjahr": 2019,
-    "geltung": "Niedersächsische Landesforsten (Planungsvorgabe)",
-    "quelle": "nlf-2019-klimaangepasste-baumartenwahl",
-    "fundstelle": "S. 17",
-    "status": "belegt"
-  },
-  {
-    "id": "sr-bwi-exposition-mindestneigung",
-    "groesse": "Neigung, bis zu der die BWI keine Exposition misst",
-    "wert": 3,
-    "einheit": "Grad",
-    "bezugsjahr": 2021,
-    "geltung": "Bundeswaldinventur 2022",
-    "quelle": "bmel-2021-aufnahmeanweisung-bwi2022",
-    "fundstelle": "Abschnitt 5.1.7.3, S. 43",
-    "status": "belegt",
-    "anmerkung": "Neigung und Exposition im Umkreis von 25 m gemessen."
-  },
-  {
-    "id": "sr-nfk-stufe-1",
-    "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 1 (nachhaltig frisch)",
-    "wert": 200,
-    "einheit": "mm",
-    "bezugsjahr": 2015,
-    "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
-    "quelle": "schmidt-2015-synopse-standortskartierung",
-    "fundstelle": "S. 25, Tab. 5",
-    "status": "belegt",
-    "anmerkung": "über diesem Wert Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
-  },
-  {
-    "id": "sr-nfk-stufe-2",
-    "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 2 (vorratsfrisch)",
-    "spanne": [
-      165,
-      200
-    ],
-    "einheit": "mm",
-    "bezugsjahr": 2015,
-    "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
-    "quelle": "schmidt-2015-synopse-standortskartierung",
-    "fundstelle": "S. 25, Tab. 5",
-    "status": "belegt",
-    "anmerkung": "Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
-  },
-  {
-    "id": "sr-nfk-stufe-3",
-    "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 3 (frisch)",
-    "spanne": [
-      130,
-      165
-    ],
-    "einheit": "mm",
-    "bezugsjahr": 2015,
-    "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
-    "quelle": "schmidt-2015-synopse-standortskartierung",
-    "fundstelle": "S. 25, Tab. 5",
-    "status": "belegt",
-    "anmerkung": "Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
-  },
-  {
-    "id": "sr-nfk-stufe-4",
-    "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 4 (mäßig frisch)",
-    "spanne": [
-      110,
-      130
-    ],
-    "einheit": "mm",
-    "bezugsjahr": 2015,
-    "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
-    "quelle": "schmidt-2015-synopse-standortskartierung",
-    "fundstelle": "S. 25, Tab. 5",
-    "status": "belegt",
-    "anmerkung": "Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
-  },
-  {
-    "id": "sr-nfk-stufe-5",
-    "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 5 (kaum frisch)",
-    "spanne": [
-      80,
-      110
-    ],
-    "einheit": "mm",
-    "bezugsjahr": 2015,
-    "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
-    "quelle": "schmidt-2015-synopse-standortskartierung",
-    "fundstelle": "S. 25, Tab. 5",
-    "status": "belegt",
-    "anmerkung": "Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
-  },
-  {
-    "id": "sr-nfk-stufe-6",
-    "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 6 (mäßig sommertrocken (Sachsen-Anhalt: Oberhänge, Kuppen))",
-    "spanne": [
-      70,
-      80
-    ],
-    "einheit": "mm",
-    "bezugsjahr": 2015,
-    "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
-    "quelle": "schmidt-2015-synopse-standortskartierung",
-    "fundstelle": "S. 25, Tab. 5",
-    "status": "belegt",
-    "anmerkung": "Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
-  },
-  {
-    "id": "sr-nfk-stufe-7",
-    "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 7 (mäßig sommertrocken bis trocken)",
-    "spanne": [
-      30,
-      70
-    ],
-    "einheit": "mm",
-    "bezugsjahr": 2015,
-    "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
-    "quelle": "schmidt-2015-synopse-standortskartierung",
-    "fundstelle": "S. 25, Tab. 5",
-    "status": "belegt",
-    "anmerkung": "Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
-  },
-  {
-    "id": "sr-nfk-stufe-8",
-    "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 8 (trocken)",
-    "wert": 30,
-    "einheit": "mm",
-    "bezugsjahr": 2015,
-    "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
-    "quelle": "schmidt-2015-synopse-standortskartierung",
-    "fundstelle": "S. 25, Tab. 5",
-    "status": "belegt",
-    "anmerkung": "unter diesem Wert Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
-  },
-  {
-    "id": "sr-buche-ekl-ziemlich-frisch",
-    "groesse": "Buchen-Ertragsklasse als Weiser für „ziemlich frisch“ (Hessen, Stufe 13)",
-    "wert": 2.0,
-    "einheit": "Ertragsklasse",
-    "bezugsjahr": 2015,
-    "geltung": "Hessen, Bergland (Kartierweiser)",
-    "quelle": "schmidt-2015-synopse-standortskartierung",
-    "fundstelle": "S. 25, Tab. 5",
-    "status": "belegt",
-    "anmerkung": "„mäßig frisch“ (3): II,5; Oberhang mit 20–30 cm Decksediment: III (höchstens II,5). Weiser der Kartierpraxis, keine Messstatistik."
-  },
-  {
-    "id": "sr-buche-ekl-maessig-frisch",
-    "groesse": "Buchen-Ertragsklasse als Weiser für „mäßig frisch“ (Hessen, Stufe 3)",
-    "wert": 2.5,
-    "einheit": "Ertragsklasse",
-    "bezugsjahr": 2015,
-    "geltung": "Hessen, Bergland (Kartierweiser)",
-    "quelle": "schmidt-2015-synopse-standortskartierung",
-    "fundstelle": "S. 25, Tab. 5",
-    "status": "belegt"
-  },
-  {
-    "id": "sr-buche-ekl-oberhang",
-    "groesse": "Buchen-Ertragsklasse als Weiser für mäßig frische Oberhänge mit 20–30 cm Decksediment (Hessen)",
-    "wert": 3.0,
-    "spanne": [
-      2.5,
-      3.0
-    ],
-    "einheit": "Ertragsklasse",
-    "bezugsjahr": 2015,
-    "geltung": "Hessen, Bergland (Kartierweiser)",
-    "quelle": "schmidt-2015-synopse-standortskartierung",
-    "fundstelle": "S. 25, Tab. 5",
-    "status": "belegt"
-  },
-  {
-    "id": "sr-eiche-ekl-maessig-trocken",
-    "groesse": "Eichen-Ertragsklasse als Weiser für „mäßig trocken“ (Hessen, Stufe 4)",
-    "spanne": [
-      3.0,
-      3.5
-    ],
-    "einheit": "Ertragsklasse",
-    "bezugsjahr": 2015,
-    "geltung": "Hessen, Bergland (Kartierweiser)",
-    "quelle": "schmidt-2015-synopse-standortskartierung",
-    "fundstelle": "S. 25, Tab. 5",
-    "status": "belegt",
-    "anmerkung": "„trocken“ (9): Eichen-Ertragsklasse IV."
-  },
-  {
-    "id": "sr-eiche-ekl-trocken",
-    "groesse": "Eichen-Ertragsklasse als Weiser für „trocken“ (Hessen, Stufe 9)",
-    "wert": 4.0,
-    "einheit": "Ertragsklasse",
-    "bezugsjahr": 2015,
-    "geltung": "Hessen, Bergland (Kartierweiser)",
-    "quelle": "schmidt-2015-synopse-standortskartierung",
-    "fundstelle": "S. 25, Tab. 5",
-    "status": "belegt"
-  },
-  {
-    "id": "sr-strahlung-suedhang-28grad",
-    "groesse": "Strahlung in der Vegetationszeit auf einem Südhang mit 28° Neigung relativ zur Ebene",
-    "wert": 11,
-    "einheit": "%",
-    "bezugsjahr": 2003,
-    "geltung": "Bayerische Alpen, 47,5° N, Mai–Oktober 2003",
-    "quelle": "weis-goettlein-2009-wasserhaushalt-bergwald",
-    "fundstelle": "S. 26–27",
-    "status": "belegt",
-    "anmerkung": "Ost- und Westhänge bis +9 %, Nordhänge bis −21 %. Für Thüringen (51° N) sind die Nordhangwerte stärker negativ zu erwarten (Annahme, nicht gerechnet)."
-  },
-  {
-    "id": "sr-strahlung-osthang-westhang",
-    "groesse": "Strahlung in der Vegetationszeit auf Ost- bzw. Westhängen relativ zur Ebene (Höchstwert)",
-    "wert": 9,
-    "einheit": "%",
-    "bezugsjahr": 2003,
-    "geltung": "Bayerische Alpen, 47,5° N, Mai–Oktober 2003",
-    "quelle": "weis-goettlein-2009-wasserhaushalt-bergwald",
-    "fundstelle": "S. 26–27",
-    "status": "belegt"
-  },
-  {
-    "id": "sr-strahlung-nordhang",
-    "groesse": "Strahlung in der Vegetationszeit auf Nordhängen relativ zur Ebene (stärkste Minderung)",
-    "wert": -21,
-    "einheit": "%",
-    "bezugsjahr": 2003,
-    "geltung": "Bayerische Alpen, 47,5° N, Mai–Oktober 2003",
-    "quelle": "weis-goettlein-2009-wasserhaushalt-bergwald",
-    "fundstelle": "S. 26–27",
-    "status": "belegt"
-  },
-  {
-    "id": "sr-transpiration-sued-gegen-nord",
-    "groesse": "Mehrtranspiration sonniger Südhänge gegenüber schattigen Nordhängen ohne ausgleichende Rückkopplung",
-    "wert": 33,
-    "einheit": "%",
-    "bezugsjahr": 2009,
-    "geltung": "Bayerische Alpen (Abschätzung der Autoren)",
-    "quelle": "weis-goettlein-2009-wasserhaushalt-bergwald",
-    "fundstelle": "S. 27",
-    "status": "schaetzung",
-    "anmerkung": "„etwa ein Drittel“; Abschätzung aus der Strahlungsrechnung, keine Messung."
-  },
-  {
-    "id": "sr-nfk-rendzina-ah",
-    "groesse": "Nutzbare Feldkapazität des Ah-Horizonts einer typischen Rendzina",
-    "wert": 26,
-    "einheit": "Vol.-%",
-    "bezugsjahr": 2009,
-    "geltung": "Bayerische Alpen, Einzelbestimmung",
-    "quelle": "weis-goettlein-2009-wasserhaushalt-bergwald",
-    "fundstelle": "S. 26",
-    "status": "belegt",
-    "anmerkung": "Für 100 mm Wasservorrat sind danach rund 40 cm Ah-ähnliches Material nötig."
-  },
-  {
-    "id": "sr-nfk-schwelle-ohne-trockenstress",
-    "groesse": "Nutzbare Feldkapazität, ab der bei höchstens 20 regenfreien Tagen und 3–5 mm Transpiration je Tag kein Trockenstress auftritt",
-    "wert": 100,
-    "einheit": "mm",
-    "bezugsjahr": 2009,
-    "geltung": "Bayerische Alpen (Abschätzung)",
-    "quelle": "weis-goettlein-2009-wasserhaushalt-bergwald",
-    "fundstelle": "S. 26",
-    "status": "schaetzung"
-  },
-  {
-    "id": "sr-by-anteil-trockene-standorte-1961-1990",
-    "groesse": "Anteil mäßig trockener bis sehr trockener Standorte an der Waldfläche nach modelliertem Wasserhaushalt, 1961–1990",
-    "wert": 10,
-    "einheit": "%",
-    "bezugsjahr": 1990,
-    "geltung": "Bayern",
-    "quelle": "weis-2022-wasserversorgung-klimawandel",
-    "fundstelle": "S. 10",
-    "status": "belegt",
-    "anmerkung": "1991–2020: 19 %; auf 57 % der Waldfläche wurde die Klasse trockener."
-  },
-  {
-    "id": "sr-by-anteil-trockene-standorte-1991-2020",
-    "groesse": "Anteil mäßig trockener bis sehr trockener Standorte an der Waldfläche nach modelliertem Wasserhaushalt, 1991–2020",
-    "wert": 19,
-    "einheit": "%",
-    "bezugsjahr": 2020,
-    "geltung": "Bayern",
-    "quelle": "weis-2022-wasserversorgung-klimawandel",
-    "fundstelle": "S. 10",
-    "status": "belegt"
-  },
-  {
-    "id": "sr-by-neigungsklasse-breite",
-    "groesse": "Klassenbreite der Hangneigung in der bayerischen Wasserhaushaltsmodellierung",
-    "wert": 5,
-    "einheit": "Grad",
-    "bezugsjahr": 2022,
-    "geltung": "Bayern",
-    "quelle": "weis-2022-wasserversorgung-klimawandel",
-    "fundstelle": "S. 9, Abb. 3",
-    "status": "belegt",
-    "anmerkung": "17 Klassen 0–85°; Exposition in 8 Klassen (N, NO, O, SO, S, SW, W, NW)."
-  },
-  {
-    "id": "sr-fichte-relief-bonitaet-verschiebung",
-    "groesse": "Verschiebung der Oberhöhenbonität der Fichte durch das Relief (Ober- gegen Unterhang)",
-    "spanne": [
-      1,
-      3
-    ],
-    "einheit": "m",
-    "bezugsjahr": 1980,
-    "geltung": "Österreich, Forstinventur 1971/80 und 1986/90",
-    "quelle": "schadauer-1999-oberhoehenbonitaet-fichte",
-    "fundstelle": "S. 107–109, Tab. 46–47",
-    "status": "belegt",
-    "anmerkung": "Koeffizienten auf logarithmischer Skala: Oberhang −0,08 bis −0,09, Unterhang +0,03 bis +0,10 (je nach Stratum). Relief ist mit Wasserhaushalt und Vegetation verknüpft."
-  },
-  {
-    "id": "sr-fichte-oberhang-faktor",
-    "groesse": "Faktor der Oberhöhenbonität der Fichte am Oberhang (aus dem Koeffizienten −0,08 bis −0,09 auf logarithmischer Skala)",
-    "spanne": [
-      0.91,
-      0.92
-    ],
-    "einheit": "Faktor",
-    "bezugsjahr": 1980,
-    "geltung": "Österreich, Forstinventur",
-    "quelle": "schadauer-1999-oberhoehenbonitaet-fichte",
-    "fundstelle": "S. 108, Tab. 46–47",
-    "status": "belegt",
-    "anmerkung": "Umgerechnet als exp(Koeffizient); eigene Rechnung."
-  },
-  {
-    "id": "sr-fichte-unterhang-faktor",
-    "groesse": "Faktor der Oberhöhenbonität der Fichte am Unterhang (aus dem Koeffizienten +0,03 bis +0,10 auf logarithmischer Skala)",
-    "spanne": [
-      1.03,
-      1.1
-    ],
-    "einheit": "Faktor",
-    "bezugsjahr": 1980,
-    "geltung": "Österreich, Forstinventur",
-    "quelle": "schadauer-1999-oberhoehenbonitaet-fichte",
-    "fundstelle": "S. 108, Tab. 46–47",
-    "status": "belegt",
-    "anmerkung": "Umgerechnet als exp(Koeffizient); eigene Rechnung."
-  },
-  {
-    "id": "sr-fichte-rendzina-faktor",
-    "groesse": "Faktor der Oberhöhenbonität der Fichte auf Rendzina gegenüber übrigen Kalkböden (Koeffizient −0,10 bis −0,12)",
-    "spanne": [
-      0.89,
-      0.9
-    ],
-    "einheit": "Faktor",
-    "bezugsjahr": 1980,
-    "geltung": "Österreich, Karbonat-Stratum",
-    "quelle": "schadauer-1999-oberhoehenbonitaet-fichte",
-    "fundstelle": "S. 108, Tab. 47",
-    "status": "belegt",
-    "anmerkung": "Mischboden Rendzina/Terra fusca −0,04 bis −0,06 (Faktor 0,94–0,96). Umgerechnet als exp(Koeffizient); eigene Rechnung."
-  },
-  {
-    "id": "sr-fichte-exposition-sued-nord",
-    "groesse": "Unterschied der Oberhöhenbonität der Fichte zwischen Süd- und Nordhang bei 60 % Neigung, Alter 50",
-    "wert": 2.3,
-    "einheit": "m",
-    "bezugsjahr": 1980,
-    "geltung": "Österreich, Stratum Silikat-Alpenostrand",
-    "quelle": "schadauer-1999-oberhoehenbonitaet-fichte",
-    "fundstelle": "S. 104",
-    "status": "belegt",
-    "anmerkung": "Entspricht laut Autor etwa 250 m Seehöhe. Im Stratum Silikat-Alpen nur etwa 1 m; im trockenen Mühl- und Waldviertel liegt das Optimum im Nordosten."
-  },
-  {
-    "id": "sr-fichte-exposition-silikatalpen",
-    "groesse": "Unterschied zwischen bester und schlechtester Exposition bei 60 % Neigung, Alter 50",
-    "wert": 1,
-    "einheit": "m",
-    "bezugsjahr": 1980,
-    "geltung": "Österreich, Stratum Silikat-Alpen",
-    "quelle": "schadauer-1999-oberhoehenbonitaet-fichte",
-    "fundstelle": "S. 104",
-    "status": "belegt"
-  },
-  {
-    "id": "sr-fichte-mbi-effekt-mulde",
-    "groesse": "Teileffekt des Massenbilanzindex auf die Fichtenhöhe in Mulden und Unterhängen (MBI um −2,5)",
-    "wert": 2.5,
-    "einheit": "m",
-    "bezugsjahr": 2012,
-    "geltung": "Bayern ohne Alpen, BWI 3, 1.002 Punkte",
-    "quelle": "brandl-2014-standortsindex-fichte-bayern",
-    "fundstelle": "S. 2637, Abb. 7 (eigene Ablesung)",
-    "status": "schaetzung",
-    "anmerkung": "Bei MBI über 1 (Kuppen, Oberhänge) etwa −0,5 bis −1 m. Abgelesen, deshalb Schätzung."
-  },
-  {
-    "id": "sr-esche-h50-mulde",
-    "groesse": "Oberhöhe der Esche im Alter 50 in Tälern und Mulden",
-    "wert": 27.5,
-    "einheit": "m",
-    "bezugsjahr": 1999,
-    "geltung": "Wallonien, 85 Flächen",
-    "quelle": "claessens-1999-edellaubholz-wallonie",
-    "fundstelle": "S. 178, Tab. 3",
-    "status": "belegt",
-    "anmerkung": "Plateaus und Hänge über 10°: 24,2 m. Einfaches Klassenmittel."
-  },
-  {
-    "id": "sr-esche-h50-plateau-hang",
-    "groesse": "Oberhöhe der Esche im Alter 50 auf Plateaus und Hängen über 10°",
-    "wert": 24.2,
-    "einheit": "m",
-    "bezugsjahr": 1999,
-    "geltung": "Wallonien, 85 Flächen",
-    "quelle": "claessens-1999-edellaubholz-wallonie",
-    "fundstelle": "S. 178, Tab. 3",
-    "status": "belegt"
-  },
-  {
-    "id": "sr-esche-flachgruendig-effekt",
-    "groesse": "Minderung der Eschen-Oberhöhe H50 bei Gründigkeit unter 40 cm (Mehrfachmodell)",
-    "wert": -2.5,
-    "einheit": "m",
-    "bezugsjahr": 1999,
-    "geltung": "Wallonien",
-    "quelle": "claessens-1999-edellaubholz-wallonie",
-    "fundstelle": "S. 177",
-    "status": "belegt"
-  },
-  {
-    "id": "sr-bergahorn-h50-hangfuss",
-    "groesse": "Oberhöhe des Bergahorns im Alter 50 an Hangfuß und Bachufer",
-    "wert": 23.9,
-    "einheit": "m",
-    "bezugsjahr": 1999,
-    "geltung": "Wallonien, 87 Flächen",
-    "quelle": "claessens-1999-edellaubholz-wallonie",
-    "fundstelle": "S. 178, Tab. 4",
-    "status": "belegt",
-    "anmerkung": "Plateau 20,6 m. Einfaches Klassenmittel."
-  },
-  {
-    "id": "sr-bergahorn-h50-plateau",
-    "groesse": "Oberhöhe des Bergahorns im Alter 50 auf dem Plateau",
-    "wert": 20.6,
-    "einheit": "m",
-    "bezugsjahr": 1999,
-    "geltung": "Wallonien, 87 Flächen",
-    "quelle": "claessens-1999-edellaubholz-wallonie",
-    "fundstelle": "S. 178, Tab. 4",
-    "status": "belegt"
-  },
-  {
-    "id": "sr-buche-hoehe-nordost-kalk",
-    "groesse": "Höhe herrschender Buchen am Nordosthang auf flachgründigem Kalk (Alter rund 72 Jahre)",
-    "wert": 27.6,
-    "einheit": "m",
-    "bezugsjahr": 2012,
-    "geltung": "Schwäbische Alb, Tuttlingen, 6 Bäume",
-    "quelle": "vandermaaten-2012-buche-exposition-tuttlingen",
-    "fundstelle": "Tab. 1",
-    "status": "belegt",
-    "anmerkung": "Südwesthang 22,8 m bei rund 85 Jahren."
-  },
-  {
-    "id": "sr-buche-hoehe-suedwest-kalk",
-    "groesse": "Höhe herrschender Buchen am Südwesthang auf flachgründigem Kalk (Alter rund 85 Jahre)",
-    "wert": 22.8,
-    "einheit": "m",
-    "bezugsjahr": 2012,
-    "geltung": "Schwäbische Alb, Tuttlingen, 6 Bäume",
-    "quelle": "vandermaaten-2012-buche-exposition-tuttlingen",
-    "fundstelle": "Tab. 1",
-    "status": "belegt"
-  },
-  {
-    "id": "sr-buche-jahrring-sw-gegen-no",
-    "groesse": "Verhältnis des mittleren Jahrringzuwachses herrschender Buchen am Südwest- zum Nordosthang (1,80 gegen 2,21 mm/Jahr)",
-    "wert": 0.81,
-    "einheit": "Faktor",
-    "bezugsjahr": 2012,
-    "geltung": "Schwäbische Alb, Tuttlingen",
-    "quelle": "vandermaaten-2012-buche-exposition-tuttlingen",
-    "fundstelle": "Tab. 1",
-    "status": "belegt",
-    "anmerkung": "Eigene Rechnung aus Tab. 1; mitherrschende 0,83, beherrschte 0,85."
-  },
-  {
-    "id": "sr-buche-mittelhoehe-nord-sued-inventur",
-    "groesse": "Mittlere Bestandeshöhe der Buche am Nord- gegen Südhang (Inventur 2001)",
-    "spanne": [
-      21.1,
-      26.5
-    ],
-    "einheit": "m",
-    "bezugsjahr": 2001,
-    "geltung": "Schwäbische Alb, Tuttlingen",
-    "quelle": "vandermaaten-2012-buche-exposition-tuttlingen",
-    "fundstelle": "S. 2 der Autorenfassung (zitierte Inventur)",
-    "status": "belegt",
-    "anmerkung": "Nordhang 26,5 m, Südhang 21,1 m; Grundfläche 27,0 gegen 21,0 m²/ha. Sekundärangabe aus zitierter Inventur."
-  },
-  {
-    "id": "sr-spaetfrost-mulde-gegen-hang-30cm",
-    "groesse": "Unterschied der Minimumtemperatur in 30 cm Höhe zwischen Frostmulde (Talboden) und Hang in einer Spätfrostnacht",
-    "wert": 5.4,
-    "einheit": "K",
-    "bezugsjahr": 2011,
-    "geltung": "Isergebirge (CZ), Freiflächen, 3./4. Mai 2011",
-    "quelle": "gallo-2014-spaetfrost-frostmulden",
-    "fundstelle": "S. 38, Tab. 2",
-    "status": "belegt",
-    "anmerkung": "−12,4 gegen −7,0 °C; 2012: −7,8 gegen −3,5 °C (4,3 K); in 200 cm Höhe 4,9 K."
-  },
-  {
-    "id": "sr-spaetfrost-kahlschlag-hang",
-    "groesse": "Größte Absenkung des mittleren Tagesminimums (2 m Höhe) auf einem Kahlschlag am Hang gegenüber dem Wald",
-    "wert": 0.5,
-    "einheit": "K",
-    "bezugsjahr": 2005,
-    "geltung": "Solling, 2,5 ha Kahlschlag, Vegetationszeit 2005",
-    "quelle": "radler-2010-kahlschlag-mikroklima",
-    "fundstelle": "Zusammenfassung; Ergebnisse",
-    "status": "belegt",
-    "anmerkung": "Größter Einzelwert 2,1 K; Kaltluft fließt hangabwärts ab."
-  },
-  {
-    "id": "sr-verjuengung-deckung-suedlage",
-    "groesse": "Deckung der Verjüngung auf Südlagen nach Windwurf",
-    "wert": 8,
-    "einheit": "%",
-    "bezugsjahr": 2014,
-    "geltung": "Slowenien, 900–1.290 m",
-    "quelle": "fidej-2018-verjuengung-windwurf-slowenien",
-    "fundstelle": "Ergebnisse",
-    "status": "belegt",
-    "anmerkung": "Ebene Flächen 14 %. Südlage = über 10° Neigung und SO bis W."
-  },
-  {
-    "id": "sr-verjuengung-deckung-eben",
-    "groesse": "Deckung der Verjüngung auf ebenen Flächen (bis 10°) nach Windwurf",
-    "wert": 14,
-    "einheit": "%",
-    "bezugsjahr": 2014,
-    "geltung": "Slowenien, 900–1.290 m",
-    "quelle": "fidej-2018-verjuengung-windwurf-slowenien",
-    "fundstelle": "Ergebnisse",
-    "status": "belegt"
-  },
-  {
-    "id": "sr-buche-keimlingsverlust-sommer",
-    "groesse": "Verlust an Buchenkeimlingen außerhalb des Zauns von Ende Mai bis Ende August im ersten Jahr nach Vollmast",
-    "wert": 51,
-    "einheit": "%",
-    "bezugsjahr": 2012,
-    "geltung": "Fichtelgebirge, Buchberg, 2012",
-    "quelle": "ruppert-2016-buchenverjuengung-buchberg",
-    "fundstelle": "S. 37",
-    "status": "belegt",
-    "anmerkung": "Am Südhang stärkere Abnahme als am Nordhang, Unterschied statistisch nicht gesichert."
-  },
-  {
-    "id": "sr-kleinstandort-gestoert-verjuengung",
-    "groesse": "Verjüngungsdichte auf Störstellen mit offenem Boden nach Windwurf",
-    "wert": 2.41,
-    "einheit": "Stämmchen/m²",
-    "bezugsjahr": 2000,
-    "geltung": "Schweizer Voralpen, 236 Quadrate, 2000",
-    "quelle": "wohlgemuth-2002-kleinstandorte-windwurf",
-    "fundstelle": "S. 29, Abb. 5, Tab. 5",
-    "status": "belegt",
-    "anmerkung": "Belichtete Stellen 2,15, ungestörte 0,56."
-  },
-  {
-    "id": "sr-kleinstandort-ungestoert-verjuengung",
-    "groesse": "Verjüngungsdichte auf ungestörten Kleinstandorten nach Windwurf",
-    "wert": 0.56,
-    "einheit": "Stämmchen/m²",
-    "bezugsjahr": 2000,
-    "geltung": "Schweizer Voralpen, 236 Quadrate, 2000",
-    "quelle": "wohlgemuth-2002-kleinstandorte-windwurf",
-    "fundstelle": "S. 29, Abb. 5, Tab. 5",
-    "status": "belegt"
-  },
-  {
-    "id": "sr-twi-beste-aufloesung-agren",
-    "groesse": "Rasterweite, ab der der TWI kartierte Nassflächen gut trifft",
-    "spanne": [
-      24,
-      50
-    ],
-    "einheit": "m",
-    "bezugsjahr": 2014,
-    "geltung": "Schweden, drei Gebiete, 2-m-Laserscanning vergröbert",
-    "quelle": "agren-2014-bodenfeuchte-indizes",
-    "fundstelle": "S. 3628–3629, Abb. 2–4",
-    "status": "belegt",
-    "anmerkung": "24 m in zwei, 50 m im dritten Gebiet; das 2-m-TWI traf schlecht."
-  },
-  {
-    "id": "sr-twi-beste-aufloesung-riihimaeki",
-    "groesse": "Rasterweite mit der höchsten Erklärungskraft des TWI für Bodenfeuchte über alle Algorithmen",
-    "spanne": [
-      4,
-      7
-    ],
-    "einheit": "m",
-    "bezugsjahr": 2021,
-    "geltung": "Finnland, Tundra, 5.200 Flächen",
-    "quelle": "riihimaeki-2021-twi-aufloesung",
-    "fundstelle": "S. 13, Abb. 3b (Vorabfassung)",
-    "status": "belegt",
-    "anmerkung": "Bester Einzelwert FD8 bei 2 m (23,7 % erklärte Varianz); kein Algorithmus mit Optimum bei 1 m."
-  },
-  {
-    "id": "sr-tpi-ebene-max-neigung",
-    "groesse": "Neigung, bis zu der eine Zelle mit TPI nahe 0 als Ebene statt Mittelhang gilt",
-    "wert": 5,
-    "einheit": "Grad",
-    "bezugsjahr": 2001,
-    "geltung": "Klassen nach Weiss",
-    "quelle": "weiss-2001-tpi",
-    "fundstelle": "Poster, Tabelle der Hangpositionen",
-    "status": "belegt",
-    "anmerkung": "Rücken > +1 SD, Oberhang +0,5 bis +1 SD, Mittel/Ebene ±0,5 SD, Unterhang −1 bis −0,5 SD, Tal < −1 SD."
-  }
+ {
+  "id": "sr-sonnhang-azimut",
+  "groesse": "Expositionsbereich Sonnhang (OSO über S bis WNW)",
+  "spanne": [
+   112.5,
+   292.5
+  ],
+  "einheit": "Grad Azimut",
+  "bezugsjahr": 2007,
+  "geltung": "Niedersachsen, Bergland (Kartierregel)",
+  "quelle": "nfp-2007-schaetzrahmen-bergland",
+  "fundstelle": "S. 5, Wasserhaushaltszahlen 21–25",
+  "status": "belegt",
+  "anmerkung": "Schatthang entsprechend WNW über N bis OSO (292,5° bis 112,5°), S. 4. Grenzwinkel aus den Himmelsrichtungen OSO und WNW umgerechnet."
+ },
+ {
+  "id": "sr-ebene-max-neigung",
+  "groesse": "Höchste Neigung, bis zu der eine Lage als eben bzw. Plateau gilt",
+  "wert": 3,
+  "einheit": "Grad",
+  "bezugsjahr": 2007,
+  "geltung": "Niedersachsen, Bergland (Kartierregel)",
+  "quelle": "nfp-2007-schaetzrahmen-bergland",
+  "fundstelle": "S. 3, Wasserhaushaltszahlen 9–11",
+  "status": "belegt",
+  "anmerkung": "Im Schlüssel: bis 5 % (3°)."
+ },
+ {
+  "id": "sr-hang-stauwasser-schwelle",
+  "groesse": "Neigung, ab der Stauwasser-Standorte als Hangstandorte (Schatt- oder Sonnhang) statt als ebene Lage verschlüsselt werden",
+  "wert": 10,
+  "einheit": "%",
+  "bezugsjahr": 2007,
+  "geltung": "Niedersachsen, Bergland (Kartierregel)",
+  "quelle": "nfp-2007-schaetzrahmen-bergland",
+  "fundstelle": "S. 3–5, Wasserhaushaltszahlen 12–15, 17, 21",
+  "status": "belegt",
+  "anmerkung": "10 % entspricht rund 5,7°."
+ },
+ {
+  "id": "sr-steilabsturz-neigung",
+  "groesse": "Neigung, ab der Steilabstürze (eigene Wasserhaushaltszahlen, nicht expositionsabhängig) ausgeschieden werden",
+  "wert": 45,
+  "einheit": "Grad",
+  "bezugsjahr": 2007,
+  "geltung": "Niedersachsen, Bergland (Kartierregel)",
+  "quelle": "nfp-2007-schaetzrahmen-bergland",
+  "fundstelle": "S. 5, Wasserhaushaltszahlen 28–29",
+  "status": "belegt"
+ },
+ {
+  "id": "sr-steilhang-h-neigung",
+  "groesse": "Neigung, ab der die Steilhanglage (Zusatz H) vergeben wird",
+  "wert": 25,
+  "einheit": "Grad",
+  "bezugsjahr": 2023,
+  "geltung": "Sachsen-Anhalt, ostdeutsches Standortserkundungsverfahren",
+  "quelle": "buresch-2023-standortserkundung-sachsen-anhalt",
+  "fundstelle": "S. 34",
+  "status": "belegt",
+  "anmerkung": "Schwellen für Sonn-/Schatthang (s, a) und Hanglage (h) nennt die Quelle nicht."
+ },
+ {
+  "id": "sr-hoehenstufe-sonnhang-kollin-obergrenze",
+  "groesse": "Obergrenze der kollinen Stufe an Sonnhängen",
+  "wert": 390,
+  "einheit": "m ü. NHN",
+  "bezugsjahr": 2015,
+  "geltung": "Niedersachsen/Schleswig-Holstein",
+  "quelle": "schmidt-2015-synopse-standortskartierung",
+  "fundstelle": "S. 22, Tab. 3 und Text",
+  "status": "belegt",
+  "anmerkung": "Die submontane Stufe beginnt an Nordhängen schon bei 230 m; Überlappung 160 m durch Exposition und Höhe."
+ },
+ {
+  "id": "sr-hoehenstufe-nordhang-submontan-untergrenze",
+  "groesse": "Untergrenze der submontanen Stufe an Nordhängen",
+  "wert": 230,
+  "einheit": "m ü. NHN",
+  "bezugsjahr": 2015,
+  "geltung": "Niedersachsen/Schleswig-Holstein",
+  "quelle": "schmidt-2015-synopse-standortskartierung",
+  "fundstelle": "S. 22, Tab. 3 und Text",
+  "status": "belegt"
+ },
+ {
+  "id": "sr-eiche-hoehengrenze-schatthang",
+  "groesse": "Höhengrenze für Eichenanbau an Schatthängen im Bergland",
+  "wert": 400,
+  "einheit": "m ü. NN",
+  "bezugsjahr": 2019,
+  "geltung": "Niedersächsische Landesforsten (Planungsvorgabe)",
+  "quelle": "nlf-2019-klimaangepasste-baumartenwahl",
+  "fundstelle": "S. 17",
+  "status": "belegt",
+  "anmerkung": "An Sonnenhängen 450 m; Setzung der Arbeitsgruppe, keine Messung."
+ },
+ {
+  "id": "sr-eiche-hoehengrenze-sonnhang",
+  "groesse": "Höhengrenze für Eichenanbau an Sonnenhängen im Bergland",
+  "wert": 450,
+  "einheit": "m ü. NN",
+  "bezugsjahr": 2019,
+  "geltung": "Niedersächsische Landesforsten (Planungsvorgabe)",
+  "quelle": "nlf-2019-klimaangepasste-baumartenwahl",
+  "fundstelle": "S. 17",
+  "status": "belegt"
+ },
+ {
+  "id": "sr-bwi-exposition-mindestneigung",
+  "groesse": "Neigung, bis zu der die BWI keine Exposition misst",
+  "wert": 3,
+  "einheit": "Grad",
+  "bezugsjahr": 2021,
+  "geltung": "Bundeswaldinventur 2022",
+  "quelle": "bmel-2021-aufnahmeanweisung-bwi2022",
+  "fundstelle": "Abschnitt 5.1.7.3, S. 43",
+  "status": "belegt",
+  "anmerkung": "Neigung und Exposition im Umkreis von 25 m gemessen."
+ },
+ {
+  "id": "sr-nfk-stufe-1",
+  "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 1 (nachhaltig frisch)",
+  "wert": 200,
+  "einheit": "mm",
+  "bezugsjahr": 2015,
+  "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
+  "quelle": "schmidt-2015-synopse-standortskartierung",
+  "fundstelle": "S. 25, Tab. 5",
+  "status": "belegt",
+  "anmerkung": "über diesem Wert Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
+ },
+ {
+  "id": "sr-nfk-stufe-2",
+  "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 2 (vorratsfrisch)",
+  "spanne": [
+   165,
+   200
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2015,
+  "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
+  "quelle": "schmidt-2015-synopse-standortskartierung",
+  "fundstelle": "S. 25, Tab. 5",
+  "status": "belegt",
+  "anmerkung": "Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
+ },
+ {
+  "id": "sr-nfk-stufe-3",
+  "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 3 (frisch)",
+  "spanne": [
+   130,
+   165
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2015,
+  "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
+  "quelle": "schmidt-2015-synopse-standortskartierung",
+  "fundstelle": "S. 25, Tab. 5",
+  "status": "belegt",
+  "anmerkung": "Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
+ },
+ {
+  "id": "sr-nfk-stufe-4",
+  "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 4 (mäßig frisch)",
+  "spanne": [
+   110,
+   130
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2015,
+  "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
+  "quelle": "schmidt-2015-synopse-standortskartierung",
+  "fundstelle": "S. 25, Tab. 5",
+  "status": "belegt",
+  "anmerkung": "Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
+ },
+ {
+  "id": "sr-nfk-stufe-5",
+  "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 5 (kaum frisch)",
+  "spanne": [
+   80,
+   110
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2015,
+  "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
+  "quelle": "schmidt-2015-synopse-standortskartierung",
+  "fundstelle": "S. 25, Tab. 5",
+  "status": "belegt",
+  "anmerkung": "Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
+ },
+ {
+  "id": "sr-nfk-stufe-6",
+  "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 6 (mäßig sommertrocken (Sachsen-Anhalt: Oberhänge, Kuppen))",
+  "spanne": [
+   70,
+   80
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2015,
+  "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
+  "quelle": "schmidt-2015-synopse-standortskartierung",
+  "fundstelle": "S. 25, Tab. 5",
+  "status": "belegt",
+  "anmerkung": "Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
+ },
+ {
+  "id": "sr-nfk-stufe-7",
+  "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 7 (mäßig sommertrocken bis trocken)",
+  "spanne": [
+   30,
+   70
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2015,
+  "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
+  "quelle": "schmidt-2015-synopse-standortskartierung",
+  "fundstelle": "S. 25, Tab. 5",
+  "status": "belegt",
+  "anmerkung": "Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
+ },
+ {
+  "id": "sr-nfk-stufe-8",
+  "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 8 (trocken)",
+  "wert": 30,
+  "einheit": "mm",
+  "bezugsjahr": 2015,
+  "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
+  "quelle": "schmidt-2015-synopse-standortskartierung",
+  "fundstelle": "S. 25, Tab. 5",
+  "status": "belegt",
+  "anmerkung": "unter diesem Wert Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
+ },
+ {
+  "id": "sr-buche-ekl-ziemlich-frisch",
+  "groesse": "Buchen-Ertragsklasse als Weiser für „ziemlich frisch“ (Hessen, Stufe 13)",
+  "wert": 2.0,
+  "einheit": "Ertragsklasse",
+  "bezugsjahr": 2015,
+  "geltung": "Hessen, Bergland (Kartierweiser)",
+  "quelle": "schmidt-2015-synopse-standortskartierung",
+  "fundstelle": "S. 25, Tab. 5",
+  "status": "belegt",
+  "anmerkung": "„mäßig frisch“ (3): II,5; Oberhang mit 20–30 cm Decksediment: III (höchstens II,5). Weiser der Kartierpraxis, keine Messstatistik."
+ },
+ {
+  "id": "sr-buche-ekl-maessig-frisch",
+  "groesse": "Buchen-Ertragsklasse als Weiser für „mäßig frisch“ (Hessen, Stufe 3)",
+  "wert": 2.5,
+  "einheit": "Ertragsklasse",
+  "bezugsjahr": 2015,
+  "geltung": "Hessen, Bergland (Kartierweiser)",
+  "quelle": "schmidt-2015-synopse-standortskartierung",
+  "fundstelle": "S. 25, Tab. 5",
+  "status": "belegt"
+ },
+ {
+  "id": "sr-buche-ekl-oberhang",
+  "groesse": "Buchen-Ertragsklasse als Weiser für mäßig frische Oberhänge mit 20–30 cm Decksediment (Hessen)",
+  "wert": 3.0,
+  "spanne": [
+   2.5,
+   3.0
+  ],
+  "einheit": "Ertragsklasse",
+  "bezugsjahr": 2015,
+  "geltung": "Hessen, Bergland (Kartierweiser)",
+  "quelle": "schmidt-2015-synopse-standortskartierung",
+  "fundstelle": "S. 25, Tab. 5",
+  "status": "belegt"
+ },
+ {
+  "id": "sr-eiche-ekl-maessig-trocken",
+  "groesse": "Eichen-Ertragsklasse als Weiser für „mäßig trocken“ (Hessen, Stufe 4)",
+  "spanne": [
+   3.0,
+   3.5
+  ],
+  "einheit": "Ertragsklasse",
+  "bezugsjahr": 2015,
+  "geltung": "Hessen, Bergland (Kartierweiser)",
+  "quelle": "schmidt-2015-synopse-standortskartierung",
+  "fundstelle": "S. 25, Tab. 5",
+  "status": "belegt",
+  "anmerkung": "„trocken“ (9): Eichen-Ertragsklasse IV."
+ },
+ {
+  "id": "sr-eiche-ekl-trocken",
+  "groesse": "Eichen-Ertragsklasse als Weiser für „trocken“ (Hessen, Stufe 9)",
+  "wert": 4.0,
+  "einheit": "Ertragsklasse",
+  "bezugsjahr": 2015,
+  "geltung": "Hessen, Bergland (Kartierweiser)",
+  "quelle": "schmidt-2015-synopse-standortskartierung",
+  "fundstelle": "S. 25, Tab. 5",
+  "status": "belegt"
+ },
+ {
+  "id": "sr-strahlung-suedhang-28grad",
+  "groesse": "Strahlung in der Vegetationszeit auf einem Südhang mit 28° Neigung relativ zur Ebene",
+  "wert": 11,
+  "einheit": "%",
+  "bezugsjahr": 2003,
+  "geltung": "Bayerische Alpen, 47,5° N, Mai–Oktober 2003",
+  "quelle": "weis-goettlein-2009-wasserhaushalt-bergwald",
+  "fundstelle": "S. 26–27",
+  "status": "belegt",
+  "anmerkung": "Ost- und Westhänge bis +9 %, Nordhänge bis −21 %. Für Thüringen (51° N) sind die Nordhangwerte stärker negativ zu erwarten (Annahme, nicht gerechnet)."
+ },
+ {
+  "id": "sr-strahlung-osthang-westhang",
+  "groesse": "Strahlung in der Vegetationszeit auf Ost- bzw. Westhängen relativ zur Ebene (Höchstwert)",
+  "wert": 9,
+  "einheit": "%",
+  "bezugsjahr": 2003,
+  "geltung": "Bayerische Alpen, 47,5° N, Mai–Oktober 2003",
+  "quelle": "weis-goettlein-2009-wasserhaushalt-bergwald",
+  "fundstelle": "S. 26–27",
+  "status": "belegt"
+ },
+ {
+  "id": "sr-strahlung-nordhang",
+  "groesse": "Strahlung in der Vegetationszeit auf Nordhängen relativ zur Ebene (stärkste Minderung)",
+  "wert": -21,
+  "einheit": "%",
+  "bezugsjahr": 2003,
+  "geltung": "Bayerische Alpen, 47,5° N, Mai–Oktober 2003",
+  "quelle": "weis-goettlein-2009-wasserhaushalt-bergwald",
+  "fundstelle": "S. 26–27",
+  "status": "belegt"
+ },
+ {
+  "id": "sr-transpiration-sued-gegen-nord",
+  "groesse": "Mehrtranspiration sonniger Südhänge gegenüber schattigen Nordhängen ohne ausgleichende Rückkopplung",
+  "wert": 33,
+  "einheit": "%",
+  "bezugsjahr": 2009,
+  "geltung": "Bayerische Alpen (Abschätzung der Autoren)",
+  "quelle": "weis-goettlein-2009-wasserhaushalt-bergwald",
+  "fundstelle": "S. 27",
+  "status": "schaetzung",
+  "anmerkung": "„etwa ein Drittel“; Abschätzung aus der Strahlungsrechnung, keine Messung."
+ },
+ {
+  "id": "sr-nfk-rendzina-ah",
+  "groesse": "Nutzbare Feldkapazität des Ah-Horizonts einer typischen Rendzina",
+  "wert": 26,
+  "einheit": "Vol.-%",
+  "bezugsjahr": 2009,
+  "geltung": "Bayerische Alpen, Einzelbestimmung",
+  "quelle": "weis-goettlein-2009-wasserhaushalt-bergwald",
+  "fundstelle": "S. 26",
+  "status": "belegt",
+  "anmerkung": "Für 100 mm Wasservorrat sind danach rund 40 cm Ah-ähnliches Material nötig."
+ },
+ {
+  "id": "sr-nfk-schwelle-ohne-trockenstress",
+  "groesse": "Nutzbare Feldkapazität, ab der bei höchstens 20 regenfreien Tagen und 3–5 mm Transpiration je Tag kein Trockenstress auftritt",
+  "wert": 100,
+  "einheit": "mm",
+  "bezugsjahr": 2009,
+  "geltung": "Bayerische Alpen (Abschätzung)",
+  "quelle": "weis-goettlein-2009-wasserhaushalt-bergwald",
+  "fundstelle": "S. 26",
+  "status": "schaetzung"
+ },
+ {
+  "id": "sr-by-anteil-trockene-standorte-1961-1990",
+  "groesse": "Anteil mäßig trockener bis sehr trockener Standorte an der Waldfläche nach modelliertem Wasserhaushalt, 1961–1990",
+  "wert": 10,
+  "einheit": "%",
+  "bezugsjahr": 1990,
+  "geltung": "Bayern",
+  "quelle": "weis-2022-wasserversorgung-klimawandel",
+  "fundstelle": "S. 10",
+  "status": "belegt",
+  "anmerkung": "1991–2020: 19 %; auf 57 % der Waldfläche wurde die Klasse trockener."
+ },
+ {
+  "id": "sr-by-anteil-trockene-standorte-1991-2020",
+  "groesse": "Anteil mäßig trockener bis sehr trockener Standorte an der Waldfläche nach modelliertem Wasserhaushalt, 1991–2020",
+  "wert": 19,
+  "einheit": "%",
+  "bezugsjahr": 2020,
+  "geltung": "Bayern",
+  "quelle": "weis-2022-wasserversorgung-klimawandel",
+  "fundstelle": "S. 10",
+  "status": "belegt"
+ },
+ {
+  "id": "sr-by-neigungsklasse-breite",
+  "groesse": "Klassenbreite der Hangneigung in der bayerischen Wasserhaushaltsmodellierung",
+  "wert": 5,
+  "einheit": "Grad",
+  "bezugsjahr": 2022,
+  "geltung": "Bayern",
+  "quelle": "weis-2022-wasserversorgung-klimawandel",
+  "fundstelle": "S. 9, Abb. 3",
+  "status": "belegt",
+  "anmerkung": "17 Klassen 0–85°; Exposition in 8 Klassen (N, NO, O, SO, S, SW, W, NW)."
+ },
+ {
+  "id": "sr-fichte-relief-bonitaet-verschiebung",
+  "groesse": "Verschiebung der Oberhöhenbonität der Fichte durch das Relief (Ober- gegen Unterhang)",
+  "spanne": [
+   1,
+   3
+  ],
+  "einheit": "m",
+  "bezugsjahr": 1980,
+  "geltung": "Österreich, Forstinventur 1971/80 und 1986/90",
+  "quelle": "schadauer-1999-oberhoehenbonitaet-fichte",
+  "fundstelle": "S. 107–109, Tab. 46–47",
+  "status": "belegt",
+  "anmerkung": "Koeffizienten auf logarithmischer Skala: Oberhang −0,08 bis −0,09, Unterhang +0,03 bis +0,10 (je nach Stratum). Relief ist mit Wasserhaushalt und Vegetation verknüpft."
+ },
+ {
+  "id": "sr-fichte-oberhang-faktor",
+  "groesse": "Faktor der Oberhöhenbonität der Fichte am Oberhang (aus dem Koeffizienten −0,08 bis −0,09 auf logarithmischer Skala)",
+  "spanne": [
+   0.91,
+   0.92
+  ],
+  "einheit": "Faktor",
+  "bezugsjahr": 1980,
+  "geltung": "Österreich, Forstinventur",
+  "quelle": "schadauer-1999-oberhoehenbonitaet-fichte",
+  "fundstelle": "S. 108, Tab. 46–47",
+  "status": "belegt",
+  "anmerkung": "Umgerechnet als exp(Koeffizient); eigene Rechnung."
+ },
+ {
+  "id": "sr-fichte-unterhang-faktor",
+  "groesse": "Faktor der Oberhöhenbonität der Fichte am Unterhang (aus dem Koeffizienten +0,03 bis +0,10 auf logarithmischer Skala)",
+  "spanne": [
+   1.03,
+   1.1
+  ],
+  "einheit": "Faktor",
+  "bezugsjahr": 1980,
+  "geltung": "Österreich, Forstinventur",
+  "quelle": "schadauer-1999-oberhoehenbonitaet-fichte",
+  "fundstelle": "S. 108, Tab. 46–47",
+  "status": "belegt",
+  "anmerkung": "Umgerechnet als exp(Koeffizient); eigene Rechnung."
+ },
+ {
+  "id": "sr-fichte-rendzina-faktor",
+  "groesse": "Faktor der Oberhöhenbonität der Fichte auf Rendzina gegenüber übrigen Kalkböden (Koeffizient −0,10 bis −0,12)",
+  "spanne": [
+   0.89,
+   0.9
+  ],
+  "einheit": "Faktor",
+  "bezugsjahr": 1980,
+  "geltung": "Österreich, Karbonat-Stratum",
+  "quelle": "schadauer-1999-oberhoehenbonitaet-fichte",
+  "fundstelle": "S. 108, Tab. 47",
+  "status": "belegt",
+  "anmerkung": "Mischboden Rendzina/Terra fusca −0,04 bis −0,06 (Faktor 0,94–0,96). Umgerechnet als exp(Koeffizient); eigene Rechnung."
+ },
+ {
+  "id": "sr-fichte-exposition-sued-nord",
+  "groesse": "Unterschied der Oberhöhenbonität der Fichte zwischen Süd- und Nordhang bei 60 % Neigung, Alter 50",
+  "wert": 2.3,
+  "einheit": "m",
+  "bezugsjahr": 1980,
+  "geltung": "Österreich, Stratum Silikat-Alpenostrand",
+  "quelle": "schadauer-1999-oberhoehenbonitaet-fichte",
+  "fundstelle": "S. 104",
+  "status": "belegt",
+  "anmerkung": "Entspricht laut Autor etwa 250 m Seehöhe. Im Stratum Silikat-Alpen nur etwa 1 m; im trockenen Mühl- und Waldviertel liegt das Optimum im Nordosten."
+ },
+ {
+  "id": "sr-fichte-exposition-silikatalpen",
+  "groesse": "Unterschied zwischen bester und schlechtester Exposition bei 60 % Neigung, Alter 50",
+  "wert": 1,
+  "einheit": "m",
+  "bezugsjahr": 1980,
+  "geltung": "Österreich, Stratum Silikat-Alpen",
+  "quelle": "schadauer-1999-oberhoehenbonitaet-fichte",
+  "fundstelle": "S. 104",
+  "status": "belegt"
+ },
+ {
+  "id": "sr-fichte-mbi-effekt-mulde",
+  "groesse": "Teileffekt des Massenbilanzindex auf die Fichtenhöhe in Mulden und Unterhängen (MBI um −2,5)",
+  "wert": 2.5,
+  "einheit": "m",
+  "bezugsjahr": 2012,
+  "geltung": "Bayern ohne Alpen, BWI 3, 1.002 Punkte",
+  "quelle": "brandl-2014-standortsindex-fichte-bayern",
+  "fundstelle": "S. 2637, Abb. 7 (eigene Ablesung)",
+  "status": "schaetzung",
+  "anmerkung": "Bei MBI über 1 (Kuppen, Oberhänge) etwa −0,5 bis −1 m. Abgelesen, deshalb Schätzung."
+ },
+ {
+  "id": "sr-esche-h50-mulde",
+  "groesse": "Oberhöhe der Esche im Alter 50 in Tälern und Mulden",
+  "wert": 27.5,
+  "einheit": "m",
+  "bezugsjahr": 1999,
+  "geltung": "Wallonien, 85 Flächen",
+  "quelle": "claessens-1999-edellaubholz-wallonie",
+  "fundstelle": "S. 178, Tab. 3",
+  "status": "belegt",
+  "anmerkung": "Plateaus und Hänge über 10°: 24,2 m. Einfaches Klassenmittel."
+ },
+ {
+  "id": "sr-esche-h50-plateau-hang",
+  "groesse": "Oberhöhe der Esche im Alter 50 auf Plateaus und Hängen über 10°",
+  "wert": 24.2,
+  "einheit": "m",
+  "bezugsjahr": 1999,
+  "geltung": "Wallonien, 85 Flächen",
+  "quelle": "claessens-1999-edellaubholz-wallonie",
+  "fundstelle": "S. 178, Tab. 3",
+  "status": "belegt"
+ },
+ {
+  "id": "sr-esche-flachgruendig-effekt",
+  "groesse": "Minderung der Eschen-Oberhöhe H50 bei Gründigkeit unter 40 cm (Mehrfachmodell)",
+  "wert": -2.5,
+  "einheit": "m",
+  "bezugsjahr": 1999,
+  "geltung": "Wallonien",
+  "quelle": "claessens-1999-edellaubholz-wallonie",
+  "fundstelle": "S. 177",
+  "status": "belegt"
+ },
+ {
+  "id": "sr-bergahorn-h50-hangfuss",
+  "groesse": "Oberhöhe des Bergahorns im Alter 50 an Hangfuß und Bachufer",
+  "wert": 23.9,
+  "einheit": "m",
+  "bezugsjahr": 1999,
+  "geltung": "Wallonien, 87 Flächen",
+  "quelle": "claessens-1999-edellaubholz-wallonie",
+  "fundstelle": "S. 178, Tab. 4",
+  "status": "belegt",
+  "anmerkung": "Plateau 20,6 m. Einfaches Klassenmittel."
+ },
+ {
+  "id": "sr-bergahorn-h50-plateau",
+  "groesse": "Oberhöhe des Bergahorns im Alter 50 auf dem Plateau",
+  "wert": 20.6,
+  "einheit": "m",
+  "bezugsjahr": 1999,
+  "geltung": "Wallonien, 87 Flächen",
+  "quelle": "claessens-1999-edellaubholz-wallonie",
+  "fundstelle": "S. 178, Tab. 4",
+  "status": "belegt"
+ },
+ {
+  "id": "sr-buche-hoehe-nordost-kalk",
+  "groesse": "Höhe herrschender Buchen am Nordosthang auf flachgründigem Kalk (Alter rund 72 Jahre)",
+  "wert": 27.6,
+  "einheit": "m",
+  "bezugsjahr": 2012,
+  "geltung": "Schwäbische Alb, Tuttlingen, 6 Bäume",
+  "quelle": "vandermaaten-2012-buche-exposition-tuttlingen",
+  "fundstelle": "Tab. 1",
+  "status": "belegt",
+  "anmerkung": "Südwesthang 22,8 m bei rund 85 Jahren."
+ },
+ {
+  "id": "sr-buche-hoehe-suedwest-kalk",
+  "groesse": "Höhe herrschender Buchen am Südwesthang auf flachgründigem Kalk (Alter rund 85 Jahre)",
+  "wert": 22.8,
+  "einheit": "m",
+  "bezugsjahr": 2012,
+  "geltung": "Schwäbische Alb, Tuttlingen, 6 Bäume",
+  "quelle": "vandermaaten-2012-buche-exposition-tuttlingen",
+  "fundstelle": "Tab. 1",
+  "status": "belegt"
+ },
+ {
+  "id": "sr-buche-jahrring-sw-gegen-no",
+  "groesse": "Verhältnis des mittleren Jahrringzuwachses herrschender Buchen am Südwest- zum Nordosthang (1,80 gegen 2,21 mm/Jahr)",
+  "wert": 0.81,
+  "einheit": "Faktor",
+  "bezugsjahr": 2012,
+  "geltung": "Schwäbische Alb, Tuttlingen",
+  "quelle": "vandermaaten-2012-buche-exposition-tuttlingen",
+  "fundstelle": "Tab. 1",
+  "status": "belegt",
+  "anmerkung": "Eigene Rechnung aus Tab. 1; mitherrschende 0,83, beherrschte 0,85."
+ },
+ {
+  "id": "sr-buche-mittelhoehe-nord-sued-inventur",
+  "groesse": "Mittlere Bestandeshöhe der Buche am Nord- gegen Südhang (Inventur 2001)",
+  "spanne": [
+   21.1,
+   26.5
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2001,
+  "geltung": "Schwäbische Alb, Tuttlingen",
+  "quelle": "vandermaaten-2012-buche-exposition-tuttlingen",
+  "fundstelle": "S. 2 der Autorenfassung (zitierte Inventur)",
+  "status": "belegt",
+  "anmerkung": "Nordhang 26,5 m, Südhang 21,1 m; Grundfläche 27,0 gegen 21,0 m²/ha. Sekundärangabe aus zitierter Inventur."
+ },
+ {
+  "id": "sr-spaetfrost-mulde-gegen-hang-30cm",
+  "groesse": "Unterschied der Minimumtemperatur in 30 cm Höhe zwischen Frostmulde (Talboden) und Hang in einer Spätfrostnacht",
+  "wert": 5.4,
+  "einheit": "K",
+  "bezugsjahr": 2011,
+  "geltung": "Isergebirge (CZ), Freiflächen, 3./4. Mai 2011",
+  "quelle": "gallo-2014-spaetfrost-frostmulden",
+  "fundstelle": "S. 38, Tab. 2",
+  "status": "belegt",
+  "anmerkung": "−12,4 gegen −7,0 °C; 2012: −7,8 gegen −3,5 °C (4,3 K); in 200 cm Höhe 4,9 K."
+ },
+ {
+  "id": "sr-spaetfrost-kahlschlag-hang",
+  "groesse": "Größte Absenkung des mittleren Tagesminimums (2 m Höhe) auf einem Kahlschlag am Hang gegenüber dem Wald",
+  "wert": 0.5,
+  "einheit": "K",
+  "bezugsjahr": 2005,
+  "geltung": "Solling, 2,5 ha Kahlschlag, Vegetationszeit 2005",
+  "quelle": "radler-2010-kahlschlag-mikroklima",
+  "fundstelle": "Zusammenfassung; Ergebnisse",
+  "status": "belegt",
+  "anmerkung": "Größter Einzelwert 2,1 K; Kaltluft fließt hangabwärts ab."
+ },
+ {
+  "id": "sr-verjuengung-deckung-suedlage",
+  "groesse": "Deckung der Verjüngung auf Südlagen nach Windwurf",
+  "wert": 8,
+  "einheit": "%",
+  "bezugsjahr": 2014,
+  "geltung": "Slowenien, 900–1.290 m",
+  "quelle": "fidej-2018-verjuengung-windwurf-slowenien",
+  "fundstelle": "Ergebnisse",
+  "status": "belegt",
+  "anmerkung": "Ebene Flächen 14 %. Südlage = über 10° Neigung und SO bis W."
+ },
+ {
+  "id": "sr-verjuengung-deckung-eben",
+  "groesse": "Deckung der Verjüngung auf ebenen Flächen (bis 10°) nach Windwurf",
+  "wert": 14,
+  "einheit": "%",
+  "bezugsjahr": 2014,
+  "geltung": "Slowenien, 900–1.290 m",
+  "quelle": "fidej-2018-verjuengung-windwurf-slowenien",
+  "fundstelle": "Ergebnisse",
+  "status": "belegt"
+ },
+ {
+  "id": "sr-buche-keimlingsverlust-sommer",
+  "groesse": "Verlust an Buchenkeimlingen außerhalb des Zauns von Ende Mai bis Ende August im ersten Jahr nach Vollmast",
+  "wert": 51,
+  "einheit": "%",
+  "bezugsjahr": 2012,
+  "geltung": "Fichtelgebirge, Buchberg, 2012",
+  "quelle": "ruppert-2016-buchenverjuengung-buchberg",
+  "fundstelle": "S. 37",
+  "status": "belegt",
+  "anmerkung": "Am Südhang stärkere Abnahme als am Nordhang, Unterschied statistisch nicht gesichert."
+ },
+ {
+  "id": "sr-kleinstandort-gestoert-verjuengung",
+  "groesse": "Verjüngungsdichte auf Störstellen mit offenem Boden nach Windwurf",
+  "wert": 2.41,
+  "einheit": "Stämmchen/m²",
+  "bezugsjahr": 2000,
+  "geltung": "Schweizer Voralpen, 236 Quadrate, 2000",
+  "quelle": "wohlgemuth-2002-kleinstandorte-windwurf",
+  "fundstelle": "S. 29, Abb. 5, Tab. 5",
+  "status": "belegt",
+  "anmerkung": "Belichtete Stellen 2,15, ungestörte 0,56."
+ },
+ {
+  "id": "sr-kleinstandort-ungestoert-verjuengung",
+  "groesse": "Verjüngungsdichte auf ungestörten Kleinstandorten nach Windwurf",
+  "wert": 0.56,
+  "einheit": "Stämmchen/m²",
+  "bezugsjahr": 2000,
+  "geltung": "Schweizer Voralpen, 236 Quadrate, 2000",
+  "quelle": "wohlgemuth-2002-kleinstandorte-windwurf",
+  "fundstelle": "S. 29, Abb. 5, Tab. 5",
+  "status": "belegt"
+ },
+ {
+  "id": "sr-twi-beste-aufloesung-agren",
+  "groesse": "Rasterweite, ab der der TWI kartierte Nassflächen gut trifft",
+  "spanne": [
+   24,
+   50
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2014,
+  "geltung": "Schweden, drei Gebiete, 2-m-Laserscanning vergröbert",
+  "quelle": "agren-2014-bodenfeuchte-indizes",
+  "fundstelle": "S. 3628–3629, Abb. 2–4",
+  "status": "belegt",
+  "anmerkung": "24 m in zwei, 50 m im dritten Gebiet; das 2-m-TWI traf schlecht."
+ },
+ {
+  "id": "sr-twi-beste-aufloesung-riihimaeki",
+  "groesse": "Rasterweite mit der höchsten Erklärungskraft des TWI für Bodenfeuchte über alle Algorithmen",
+  "spanne": [
+   4,
+   7
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2021,
+  "geltung": "Finnland, Tundra, 5.200 Flächen",
+  "quelle": "riihimaeki-2021-twi-aufloesung",
+  "fundstelle": "S. 13, Abb. 3b (Vorabfassung)",
+  "status": "belegt",
+  "anmerkung": "Bester Einzelwert FD8 bei 2 m (23,7 % erklärte Varianz); kein Algorithmus mit Optimum bei 1 m."
+ },
+ {
+  "id": "sr-tpi-ebene-max-neigung",
+  "groesse": "Neigung, bis zu der eine Zelle mit TPI nahe 0 als Ebene statt Mittelhang gilt",
+  "wert": 5,
+  "einheit": "Grad",
+  "bezugsjahr": 2001,
+  "geltung": "Klassen nach Weiss",
+  "quelle": "weiss-2001-tpi",
+  "fundstelle": "Poster, Tabelle der Hangpositionen",
+  "status": "belegt",
+  "anmerkung": "Rücken > +1 SD, Oberhang +0,5 bis +1 SD, Mittel/Ebene ±0,5 SD, Unterhang −1 bis −0,5 SD, Tal < −1 SD."
+ },
+ {
+  "id": "sr-bwi-th-fichte-tal",
+  "groesse": "Baumhöhe bei gleichem Alter, Fichte: Tallage (Geländeform 2) gegenüber Ebene und Hanglage",
+  "wert": 11.1,
+  "spanne": [
+   -0.1,
+   23.5
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 1786 Höhenmessbäume an 1009 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: +13,5 % (+6,1 bis +21,4). Mit festen Effekten je Wuchsbezirk (2022): +11,7 % (+1,4 bis +23,1). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-fichte-plateau",
+  "groesse": "Baumhöhe bei gleichem Alter, Fichte: Hoch-, Kamm- oder Plateaulage (Geländeform 4) gegenüber Ebene und Hanglage",
+  "wert": -5.5,
+  "spanne": [
+   -9.8,
+   -0.9
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 1786 Höhenmessbäume an 1009 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: −3,3 % (−7,5 bis +1,1). Mit festen Effekten je Wuchsbezirk (2022): −6,9 % (−11,2 bis −2,4). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-fichte-sonnhang",
+  "groesse": "Baumhöhe bei gleichem Alter, Fichte: Sonnhang (Exposition 112,5–292,5°, Neigung über 3°) gegenüber ebener Lage",
+  "wert": 0.3,
+  "spanne": [
+   -3.1,
+   3.8
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 1786 Höhenmessbäume an 1009 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: +1,1 % (−2,0 bis +4,4). Mit festen Effekten je Wuchsbezirk (2022): −2,5 % (−5,7 bis +0,9). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-fichte-schatthang",
+  "groesse": "Baumhöhe bei gleichem Alter, Fichte: Schatthang (übrige Expositionen, Neigung über 3°) gegenüber ebener Lage",
+  "wert": 3.6,
+  "spanne": [
+   -0.1,
+   7.5
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 1786 Höhenmessbäume an 1009 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: +5,8 % (+2,4 bis +9,4). Mit festen Effekten je Wuchsbezirk (2022): +1,2 % (−2,6 bis +5,0). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-fichte-neigung",
+  "groesse": "Baumhöhe bei gleichem Alter, Fichte: je 10 Grad mehr Hangneigung",
+  "wert": -0.4,
+  "spanne": [
+   -2.4,
+   1.6
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 1786 Höhenmessbäume an 1009 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: +0,2 % (−1,7 bis +2,1). Mit festen Effekten je Wuchsbezirk (2022): −0,3 % (−2,3 bis +1,7). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-buche-tal",
+  "groesse": "Baumhöhe bei gleichem Alter, Buche: Tallage (Geländeform 2) gegenüber Ebene und Hanglage",
+  "wert": 2.9,
+  "spanne": [
+   -5.8,
+   12.4
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 1374 Höhenmessbäume an 808 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: −3,6 % (−14,0 bis +8,1). Mit festen Effekten je Wuchsbezirk (2022): +1,6 % (−7,3 bis +11,2). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-buche-plateau",
+  "groesse": "Baumhöhe bei gleichem Alter, Buche: Hoch-, Kamm- oder Plateaulage (Geländeform 4) gegenüber Ebene und Hanglage",
+  "wert": -14.5,
+  "spanne": [
+   -20.9,
+   -7.5
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 1374 Höhenmessbäume an 808 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: −13,5 % (−20,7 bis −5,5). Mit festen Effekten je Wuchsbezirk (2022): −12,7 % (−19,1 bis −5,8). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-buche-sonnhang",
+  "groesse": "Baumhöhe bei gleichem Alter, Buche: Sonnhang (Exposition 112,5–292,5°, Neigung über 3°) gegenüber ebener Lage",
+  "wert": -0.6,
+  "spanne": [
+   -5.0,
+   3.9
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 1374 Höhenmessbäume an 808 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: −3,2 % (−8,1 bis +2,0). Mit festen Effekten je Wuchsbezirk (2022): −0,7 % (−4,9 bis +3,8). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-buche-schatthang",
+  "groesse": "Baumhöhe bei gleichem Alter, Buche: Schatthang (übrige Expositionen, Neigung über 3°) gegenüber ebener Lage",
+  "wert": 6.1,
+  "spanne": [
+   1.6,
+   10.7
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 1374 Höhenmessbäume an 808 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: +4,0 % (−0,6 bis +8,8). Mit festen Effekten je Wuchsbezirk (2022): +6,0 % (+1,7 bis +10,4). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-buche-neigung",
+  "groesse": "Baumhöhe bei gleichem Alter, Buche: je 10 Grad mehr Hangneigung",
+  "wert": -3.4,
+  "spanne": [
+   -5.1,
+   -1.7
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 1374 Höhenmessbäume an 808 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: −2,1 % (−4,1 bis +0,0). Mit festen Effekten je Wuchsbezirk (2022): −3,2 % (−5,0 bis −1,4). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-kiefer-tal",
+  "groesse": "Baumhöhe bei gleichem Alter, Kiefer: Tallage (Geländeform 2) gegenüber Ebene und Hanglage",
+  "wert": 13.4,
+  "spanne": [
+   5.7,
+   21.8
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 967 Höhenmessbäume an 593 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: +14,7 % (+8,5 bis +21,2). Mit festen Effekten je Wuchsbezirk (2022): +11,5 % (+3,5 bis +20,2). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-kiefer-plateau",
+  "groesse": "Baumhöhe bei gleichem Alter, Kiefer: Hoch-, Kamm- oder Plateaulage (Geländeform 4) gegenüber Ebene und Hanglage",
+  "wert": -5.9,
+  "spanne": [
+   -10.3,
+   -1.3
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 967 Höhenmessbäume an 593 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: −5,5 % (−10,7 bis +0,1). Mit festen Effekten je Wuchsbezirk (2022): −6,7 % (−11,0 bis −2,1). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-kiefer-sonnhang",
+  "groesse": "Baumhöhe bei gleichem Alter, Kiefer: Sonnhang (Exposition 112,5–292,5°, Neigung über 3°) gegenüber ebener Lage",
+  "wert": 0.5,
+  "spanne": [
+   -4.1,
+   5.3
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 967 Höhenmessbäume an 593 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: +1,3 % (−3,7 bis +6,5). Mit festen Effekten je Wuchsbezirk (2022): +0,2 % (−3,8 bis +4,4). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-kiefer-schatthang",
+  "groesse": "Baumhöhe bei gleichem Alter, Kiefer: Schatthang (übrige Expositionen, Neigung über 3°) gegenüber ebener Lage",
+  "wert": 3.9,
+  "spanne": [
+   -1.4,
+   9.5
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 967 Höhenmessbäume an 593 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: +4,9 % (−0,5 bis +10,5). Mit festen Effekten je Wuchsbezirk (2022): +2,6 % (−2,0 bis +7,4). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-kiefer-neigung",
+  "groesse": "Baumhöhe bei gleichem Alter, Kiefer: je 10 Grad mehr Hangneigung",
+  "wert": -3.8,
+  "spanne": [
+   -7.0,
+   -0.6
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 967 Höhenmessbäume an 593 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: −3,0 % (−6,2 bis +0,2). Mit festen Effekten je Wuchsbezirk (2022): −3,2 % (−5,8 bis −0,5). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-eiche-tal",
+  "groesse": "Baumhöhe bei gleichem Alter, Eiche: Tallage (Geländeform 2) gegenüber Ebene und Hanglage",
+  "wert": 6.4,
+  "spanne": [
+   -7.8,
+   22.9
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 553 Höhenmessbäume an 353 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: +10,2 % (−3,8 bis +26,3). Mit festen Effekten je Wuchsbezirk (2022): +3,7 % (−9,4 bis +18,6). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-eiche-plateau",
+  "groesse": "Baumhöhe bei gleichem Alter, Eiche: Hoch-, Kamm- oder Plateaulage (Geländeform 4) gegenüber Ebene und Hanglage",
+  "wert": -11.3,
+  "spanne": [
+   -20.0,
+   -1.8
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 553 Höhenmessbäume an 353 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: −12,8 % (−18,3 bis −6,8). Mit festen Effekten je Wuchsbezirk (2022): −8,9 % (−18,8 bis +2,1). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-eiche-sonnhang",
+  "groesse": "Baumhöhe bei gleichem Alter, Eiche: Sonnhang (Exposition 112,5–292,5°, Neigung über 3°) gegenüber ebener Lage",
+  "wert": -7.6,
+  "spanne": [
+   -13.4,
+   -1.4
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 553 Höhenmessbäume an 353 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: −5,4 % (−11,7 bis +1,2). Mit festen Effekten je Wuchsbezirk (2022): −8,4 % (−14,5 bis −1,9). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-eiche-schatthang",
+  "groesse": "Baumhöhe bei gleichem Alter, Eiche: Schatthang (übrige Expositionen, Neigung über 3°) gegenüber ebener Lage",
+  "wert": 2.2,
+  "spanne": [
+   -4.7,
+   9.7
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 553 Höhenmessbäume an 353 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: +4,4 % (−3,0 bis +12,3). Mit festen Effekten je Wuchsbezirk (2022): +2,7 % (−4,3 bis +10,1). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-eiche-neigung",
+  "groesse": "Baumhöhe bei gleichem Alter, Eiche: je 10 Grad mehr Hangneigung",
+  "wert": -4.8,
+  "spanne": [
+   -7.7,
+   -1.7
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 553 Höhenmessbäume an 353 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: −5,2 % (−8,2 bis −2,2). Mit festen Effekten je Wuchsbezirk (2022): −3,8 % (−7,1 bis −0,4). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-laerche-tal",
+  "groesse": "Baumhöhe bei gleichem Alter, Lärche: Tallage (Geländeform 2) gegenüber Ebene und Hanglage",
+  "wert": 7.7,
+  "spanne": [
+   -0.3,
+   16.4
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 289 Höhenmessbäume an 208 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: +3,7 % (−8,9 bis +18,0). Mit festen Effekten je Wuchsbezirk (2022): +7,7 % (−1,1 bis +17,3). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-laerche-plateau",
+  "groesse": "Baumhöhe bei gleichem Alter, Lärche: Hoch-, Kamm- oder Plateaulage (Geländeform 4) gegenüber Ebene und Hanglage",
+  "wert": -9.8,
+  "spanne": [
+   -18.4,
+   -0.4
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 289 Höhenmessbäume an 208 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: −18,9 % (−27,2 bis −9,6). Mit festen Effekten je Wuchsbezirk (2022): −12,3 % (−20,2 bis −3,7). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-laerche-sonnhang",
+  "groesse": "Baumhöhe bei gleichem Alter, Lärche: Sonnhang (Exposition 112,5–292,5°, Neigung über 3°) gegenüber ebener Lage",
+  "wert": 7.2,
+  "spanne": [
+   0.0,
+   14.9
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 289 Höhenmessbäume an 208 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: +1,2 % (−5,8 bis +8,7). Mit festen Effekten je Wuchsbezirk (2022): +5,2 % (−1,6 bis +12,5). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-laerche-schatthang",
+  "groesse": "Baumhöhe bei gleichem Alter, Lärche: Schatthang (übrige Expositionen, Neigung über 3°) gegenüber ebener Lage",
+  "wert": 9.3,
+  "spanne": [
+   1.2,
+   18.1
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 289 Höhenmessbäume an 208 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: +3,1 % (−4,2 bis +10,9). Mit festen Effekten je Wuchsbezirk (2022): +7,7 % (+0,6 bis +15,3). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-laerche-neigung",
+  "groesse": "Baumhöhe bei gleichem Alter, Lärche: je 10 Grad mehr Hangneigung",
+  "wert": -4.5,
+  "spanne": [
+   -8.7,
+   -0.1
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 289 Höhenmessbäume an 208 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: −1,8 % (−5,7 bis +2,2). Mit festen Effekten je Wuchsbezirk (2022): −4,0 % (−8,1 bis +0,2). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-edellaubholz-tal",
+  "groesse": "Baumhöhe bei gleichem Alter, Edellaubholz: Tallage (Geländeform 2) gegenüber Ebene und Hanglage",
+  "wert": 14.7,
+  "spanne": [
+   4.6,
+   25.8
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 678 Höhenmessbäume an 454 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: +10,5 % (+1,0 bis +20,8). Mit festen Effekten je Wuchsbezirk (2022): +17,1 % (+6,7 bis +28,6). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-edellaubholz-plateau",
+  "groesse": "Baumhöhe bei gleichem Alter, Edellaubholz: Hoch-, Kamm- oder Plateaulage (Geländeform 4) gegenüber Ebene und Hanglage",
+  "wert": -22.8,
+  "spanne": [
+   -32.9,
+   -11.1
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 678 Höhenmessbäume an 454 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: −25,1 % (−32,8 bis −16,6). Mit festen Effekten je Wuchsbezirk (2022): −18,7 % (−31,4 bis −3,6). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-edellaubholz-sonnhang",
+  "groesse": "Baumhöhe bei gleichem Alter, Edellaubholz: Sonnhang (Exposition 112,5–292,5°, Neigung über 3°) gegenüber ebener Lage",
+  "wert": -6.7,
+  "spanne": [
+   -13.4,
+   0.5
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 678 Höhenmessbäume an 454 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: −7,7 % (−15,0 bis +0,2). Mit festen Effekten je Wuchsbezirk (2022): −5,2 % (−11,8 bis +1,8). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-edellaubholz-schatthang",
+  "groesse": "Baumhöhe bei gleichem Alter, Edellaubholz: Schatthang (übrige Expositionen, Neigung über 3°) gegenüber ebener Lage",
+  "wert": 4.3,
+  "spanne": [
+   -2.8,
+   11.9
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 678 Höhenmessbäume an 454 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: +0,5 % (−8,4 bis +10,2). Mit festen Effekten je Wuchsbezirk (2022): +7,1 % (+0,4 bis +14,2). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-bwi-th-edellaubholz-neigung",
+  "groesse": "Baumhöhe bei gleichem Alter, Edellaubholz: je 10 Grad mehr Hangneigung",
+  "wert": -5.8,
+  "spanne": [
+   -9.0,
+   -2.3
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, BWI 2022, Hauptbestand, Alter 20–200 Jahre, kolline bis montane Stufe; 678 Höhenmessbäume an 454 Traktecken",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
+  "status": "schaetzung",
+  "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: −4,8 % (−8,3 bis −1,2). Mit festen Effekten je Wuchsbezirk (2022): −5,4 % (−8,8 bis −2,0). Ohne Kontrolle für Boden und Gründigkeit."
+ }
 ]
