@@ -1,0 +1,31 @@
+---
+id: lang-2010-bewegungsjagd-rehe-kastl
+titel: Zur Effizienz von Bewegungsjagden auf Rehe
+autoren: Johannes Lang, Christoph Riegert, Olaf Legeler, Andreas Jakob
+jahr: 2010
+art: fachartikel
+herausgeber: Beiträge zur Jagd- und Wildforschung 35 (2010), S. 85–92; Volltext bei ZOBODAT
+url: https://www.zobodat.at/pdf/Beitr-Jagd-Wildforschung_35_0085-0092.pdf
+abgerufen: 2026-12-20
+zugang: frei
+lizenz: unbekannt
+uebernahme: nur-zusammenfassung
+verlaesslichkeit: mittel
+---
+
+Tagungsband-Beitrag einer Fachreihe (nicht im engeren Sinn begutachtet); Volltext am 20.12.2026 gelesen.
+
+## Wofür die Quelle taugt
+
+Standkarten-Auswertung von je zwei Bewegungsjagden mit Stöberhunden pro Jahr auf Rehe in einem bayerischen Revier (Kastl, 568 ha, Dezember 2006–2009): Beobachtungen, Schüsse, Erlegungen, Mannstunden; Vergleichstabelle mit Ansitzstudien.
+
+## Kernaussagen (eigene Worte)
+
+- S. 87: Schützendichte im Mittel ein Schütze je 10 ha; Rücklauf der Standkarten mindestens 95 %; gemeldete Schüsse wurden mit im Zentrum gezählten Schüssen abgeglichen.
+- S. 88, Tab. 2: beobachtete Rehe / Schüsse / erlegte Rehe / Mannstunden je Reh: 2006 69 / 46 / 28 / 4,8; 2007 101 / 37 / 27 / 5,2; 2008 140 / 75 / 40 / 4,1; 2009 148 / 52 / 33 / 5,6. Daraus ergeben sich 1,37–1,88 Schüsse je erlegtem Reh, über vier Jahre 210 Schüsse auf 128 Rehe = 1,64 (eigene Rechnung).
+- S. 88–90: Rund 30 % der gesehenen Rehe wurden erlegt; im Mittel 4,9 Mannstunden je Reh, gegenüber 5,8–8,0 Stunden in Ansitzstudien (Tab. 3).
+- S. 89: Die Frühjahrsjagd auf Böcke könne wegen guter Sichtbarkeit und leichter Erkennbarkeit vergleichsweise sehr effizient sein, die Jagd auf weibliches Wild in Herbst und Winter sei aufwendiger (mit Literaturverweis).
+
+## Grenzen
+
+Ein Revier, vier Jahre, Selbstangaben der Schützen; Doppelzählungen bei Beobachtungen nicht ausschließbar.
