@@ -58,3 +58,7 @@ Gesetzestext, gelesen über nu:legal (recht.nulegal.eu), konsolidierte nicht-amt
 - § 43: Das BMLEH berichtet dem Bundestag bis spätestens 31.12.2030 und dann alle fünf Jahre über die Erfahrungen mit §§ 22b–22d.
 - § 22 Abs. 2 Satz 1 (unverändert): Wild ohne festgesetzte Jagdzeit ist ganzjährig zu verschonen. § 38 Abs. 1 Nr. 2 (unverändert): Wer Wild entgegen § 22 Abs. 2 Satz 1 nicht verschont, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 - Verkündung: BGBl. 2026 I Nr. 87, ausgefertigt 29.3.2026, verkündet 1.4.2026 (recht.bund.de); in Kraft am 2.4.2026 (Steckbrief `bundesregierung-2026-wolf-bjagdg`).
+
+Ergänzung 20.12.2026 (Themenblock Jagdverfahren; Wortlaut über nu:legal geprüft, zuletzt geändert durch Art. 1 G v. 29.3.2026, BGBl. I Nr. 87):
+- § 19 Abs. 1: Kein Schrot auf Schalenwild und Wölfe (Ausnahme Fangschuss/Falle bei Wölfen); Reh mit E100 ≥ 1.000 J, übriges Schalenwild ≥ 6,5 mm und E100 ≥ 2.000 J (Nr. 1–2); Schalenwild außer Schwarzwild nicht zur Nachtzeit (1,5 h nach Sonnenuntergang bis 1,5 h vor Sonnenaufgang) (Nr. 4); Licht und Nachtzielgeräte grundsätzlich verboten (Nr. 5a); Saufänge nur mit Genehmigung (Nr. 7); in Notzeiten kein Schalenwild im Umkreis von 200 m um Fütterungen (Nr. 10). Abs. 2: Länder können erweitern oder einschränken.
+- § 22a Abs. 1: Krankgeschossenes Wild ist unverzüglich zu erlegen; Abs. 2: Verfolgen in einen fremden Bezirk nur mit schriftlicher Wildfolgevereinbarung, Länder regeln Näheres.

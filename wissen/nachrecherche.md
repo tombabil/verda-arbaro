@@ -621,3 +621,14 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 - Lizenzfeld: Die Wertliste kennt CC BY-NC-ND nicht (Müller/Boch 2019 behelfsweise als `cc-by-nd` geführt); Wertliste erweitern.
 - Hinweis zur Güte: Die meisten Quellen wurden arbeitsteilig gelesen; vor Verwendung einer Schwelle im Artenmodell die Fundstelle nachprüfen.
 - Kernmodell: Trennung stehendes/liegendes Totholz, Durchmesser- und Zersetzungsklassen und Mikrohabitate je Baum fehlen noch.
+
+## Aus der Recherche Jagd (20.12.2026)
+
+- § 10 ThJGAVO in der Fassung vom 6.7.2026 (Licht und Nachtsicht) sowie §§ 37 und 39 ThJG am amtlichen Text lesen; bisher nur ältere Lesefassungen.
+- Gilt die Dienstordnung Jagd des Landeswalds von 2013 (Intervalle, Mitjäger) noch?
+- Enthält die Verbandsreihe der Rehwildstrecke Thüringen die Landesjagdbezirke (2022/23: 42.108 gegen etwa 52.900 laut Landtag)?
+- Keine Quelle gefunden: Wilddichten in Thüringen, Kosten der Regiejagd je Hektar, Jagdpachtpreise in Thüringen, Zahl der Befriedungen und der Hegegemeinschaften, Aufwand je Stück bei der Pirsch, Thüringer Telemetriedaten.
+- Wirkung der Schwerpunktbejagung bei gleichem Abschuss: keine Studie; der Faktor bleibt Spielannahme.
+- Wildbretpreis Dam- und Muffelwild (`jv-wildbret-dam-muffel-th-erfurt`) in den Parametersatz übernehmen.
+- Nicht frei zugänglich: Zusatzmaterial zu Bödeker u. a. 2023 (Dichte-Verbiss-Beziehung), Sodeikat & Pohlmeyer 2003, Keuling u. a. 2008, Jarnemo & Wikenros 2014, Bonnot u. a. 2020.
+- Wolf-Kennzahlen in `wild-jagd.json` nachziehen (siehe Abschnitt Wolf).

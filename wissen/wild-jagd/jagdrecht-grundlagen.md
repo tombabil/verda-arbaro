@@ -2,9 +2,9 @@
 titel: Jagdrecht – Grundlagen für Waldbesitzer
 thema: wild-jagd
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-20
 geltung: Deutschland, Schwerpunkt Thüringen
-quellen: [bjagdg-2026, thjg-2025, thjgavo-2026]
+quellen: [bjagdg-2026, thjg-2025, thjgavo-2026, lra-sm-2021-thjgavo-lesefassung, geratal-2023-satzung-jg-geschwenda, pefc-2020-d-1002-1-standards, ljv-th-2019-thjg-lesefassung]
 ---
 
 # Jagdrecht – Grundlagen für Waldbesitzer
@@ -32,6 +32,10 @@ Das Jagdrecht gehört in Deutschland zum Grundeigentum. Ausüben darf man es abe
 **Hegegemeinschaften.** Benachbarte Jagdbezirke können sich zu Hegegemeinschaften zusammenschließen [bjagdg-2026, § 10a]. In Thüringen gibt es sie für Rot-, Dam-, Muffel- und Rehwild sowie Feldhase [thjg-2025, § 13]. Sie können zu Abschussplänen Stellung nehmen [thjgavo-2026, § 11 Abs. 2].
 
 **Befriedung aus ethischen Gründen.** Eine natürliche Person, deren Fläche zu einem gemeinschaftlichen Jagdbezirk gehört, kann beantragen, dass dort nicht mehr gejagt wird. Sie muss glaubhaft machen, die Jagd aus ethischen Gründen abzulehnen [bjagdg-2026, § 6a Abs. 1]. Die Behörde lehnt ab, wenn das Ruhen der Jagd unter anderem einen gesunden Wildbestand, den Schutz von Land- und Forstwirtschaft vor übermäßigen Wildschäden, den Naturschutz oder den Seuchenschutz gefährdet [bjagdg-2026, § 6a Abs. 1 Satz 2]. Die Befriedung soll erst zum Ende des laufenden Pachtvertrags wirken [bjagdg-2026, § 6a Abs. 2]. Die Behörde kann trotzdem eine beschränkte Jagd anordnen, etwa gegen übermäßige Wildschäden [bjagdg-2026, § 6a Abs. 5]. Der Eigentümer trägt anteilig die Wildschäden im übrigen Jagdbezirk und hat für seine eigene Fläche keinen Ersatzanspruch [bjagdg-2026, § 6a Abs. 6 und 7]. In Thüringen wird Wildschaden auf Flächen, auf denen die Jagd nicht ausgeübt werden darf, ebenfalls nicht ersetzt [thjg-2025, § 45 Abs. 2].
+
+**Ergänzung 20.12.2026 – Mitsprache im Gemeinschaftsjagdbezirk.** Wer weniger als 75 ha besitzt, ist Pflichtmitglied der Jagdgenossenschaft; Beschlüsse brauchen die Mehrheit nach Köpfen und nach Fläche [bjagdg-2026, § 9]. Die Genossenschaft verpachtet in der Regel, kann aber auch auf eigene Rechnung durch angestellte Jäger jagen lassen [bjagdg-2026, § 10]. In Thüringen muss die Satzung mindestens die Punkte der Mustersatzung enthalten [lra-sm-2021-thjgavo-lesefassung, § 2]. Ein Thüringer Satzungsentwurf zeigt, was die Versammlung der Jagdgenossen selbst entscheidet und nicht an den Vorstand abgeben darf: Art der Jagdnutzung (Verpachtung oder Eigenbewirtschaftung), Pachtbedingungen und Zuschlag, Änderung und Verlängerung von Pachtverträgen, Jagderlaubnisscheine auf Dauer, Verwendung des Reinertrags, Anstellung eines Berufsjägers; ein Viertel der Jagdgenossen kann eine Versammlung erzwingen [geratal-2023-satzung-jg-geschwenda, §§ 6–7]. Damit kann ein Kleinwaldbesitzer Abschuss und Wildschaden nur über Mehrheiten in der Versammlung, über das Einvernehmen des Jagdvorstands zum Abschussplan [thjg-2025, § 32 Abs. 1] und über Wildschadensersatz beeinflussen. PEFC verlangt von zertifizierten Jagdgenossen, diese Einflussnahme zu dokumentieren [pefc-2020-d-1002-1-standards, Leitfaden 6].
+
+**Überjagende Hunde und Wildfolge** (Thüringen): Überjagen ist bei Anzeige mindestens sieben Tage vorher bis zu zweimal je Jagdjahr zu dulden; Wildfolge mit Kennzeichnungs- und Benachrichtigungspflicht, Fangschuss in Sichtweite über die Grenze erlaubt [ljv-th-2019-thjg-lesefassung, §§ 37 und 39]. Siehe auch `wissen/verfahren/nachsuche.md` und `wissen/verfahren/bewegungsjagd-drueckjagd.md`.
 
 ## Zahlen
 

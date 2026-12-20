@@ -2,9 +2,9 @@
 titel: Jagdmethoden auf Schalenwild – Ansitz, Pirsch, Bewegungsjagd
 thema: wild-jagd
 status: offen
-stand: 2026-12-18
+stand: 2026-12-20
 geltung: Thüringen
-quellen: [thjg-2025, tlt-2017-drs-6-4860-jagd-suedthueringen, thuerjzvo-2019]
+quellen: [thjg-2025, tlt-2017-drs-6-4860-jagd-suedthueringen, thuerjzvo-2019, svlfg-2024-vsg-4-4-jagd, svlfg-2025-pm-unfallzahlen-2024]
 ---
 
 # Jagdmethoden auf Schalenwild
@@ -23,9 +23,11 @@ Schalenwild wird vor allem auf drei Arten bejagt: vom Hochsitz (Ansitz), beim le
 
 Ansitz und Pirsch sind im Gesetz nicht eigens definiert; sie sind Formen der Einzeljagd.
 
-**Regeln.** Treibjagd auf Schalenwild ist verboten, außer auf Schwarzwild [thjg-2025, § 29 Abs. 3 Nr. 2]. Wer mit einer Langwaffe an Gesellschaftsjagden teilnimmt, auf denen Wild gezielt bewegt wird, muss einen höchstens ein Jahr alten Schießnachweis auf bewegliche Ziele vorlegen [thjg-2025, § 29 Abs. 2]. Bleihaltiger Schrot ist verboten [thjg-2025, § 29 Abs. 3 Nr. 5]. Rehböcke dürfen in Thüringen nur auf Gesellschaftsjagden auch vom 16. Oktober bis 15. Januar erlegt werden [thuerjzvo-2019, § 2].
+**Regeln.** Treibjagd auf Schalenwild ist verboten, außer auf Schwarzwild [thjg-2025, § 29 Abs. 3 Nr. 2]. Wer mit einer Langwaffe an Gesellschaftsjagden teilnimmt, auf denen Wild gezielt bewegt wird, muss einen höchstens ein Jahr alten Schießnachweis auf bewegliche Ziele vorlegen [thjg-2025, § 29 Abs. 2]. Bleihaltiger Schrot ist verboten [thjg-2025, § 29 Abs. 3 Nr. 5]; das allgemeine Verbot gilt seit 1.1.2022, vorher nur im Umkreis von 100 m um Gewässer (Ergänzung 20.12.2026, siehe Prüfvermerk in `thjg-2025`). Rehböcke dürfen in Thüringen nur auf Gesellschaftsjagden auch vom 16. Oktober bis 15. Januar erlegt werden [thuerjzvo-2019, § 2].
 
 **Beispiel aus dem Staatswald.** Im Forstamt Oberhof wurden in 16 Drückjagden (Januar 2016 bis November 2017) 239 Stück Schalenwild erlegt: 71 Rotwild, 109 Rehwild, 59 Schwarzwild. Die Landesregierung hält Drückjagden auch während der Brunft des Rotwilds für wildbiologisch unbedenklich; die Wahl der Methode liegt beim Jagdausübungsberechtigten [tlt-2017-drs-6-4860-jagd-suedthueringen, S. 2].
+
+**Verfahrens-Steckbriefe (Ergänzung 20.12.2026).** Aufwand, Erfolg, Störung, Sicherheit und Recht je Methode stehen jetzt in eigenen Einträgen unter `wissen/verfahren/`: `einzelansitz-und-gemeinschaftsansitz`, `pirsch`, `bewegungsjagd-drueckjagd`, `intervalljagd-schwerpunktbejagung`, `erntejagd-feldkante-schwarzwild`, `kirrung-thueringen`, `saufang`, `nachsuche`; das Verhalten des Wildes unter Jagddruck in `wildverhalten-jagddruck`. Die Offenen Fragen unten zu Stunden je Stück, Störwirkung und Unfallverhütungsvorschrift sind dort teilweise beantwortet: Die UVV Jagd (VSG 4.4, Ausgabe 2024) wurde gelesen [svlfg-2024-vsg-4-4-jagd]; 2024 meldete die SVLFG 449 Jagdunfälle, davon 4 tödlich [svlfg-2025-pm-unfallzahlen-2024].
 
 ## Zahlen
 

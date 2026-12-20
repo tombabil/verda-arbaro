@@ -1,0 +1,47 @@
+---
+titel: Pirsch – Einzeljagd in Bewegung
+thema: verfahren
+status: offen
+stand: 2026-12-20
+geltung: Deutschland; Rechtsrahmen Thüringen
+quellen: [sigmund-2018-schwarzwildbewirtschaftung-bw, martin-2017-bleifreie-munition-jagd, thjg-2025, svlfg-2024-vsg-4-4-jagd, tlt-2017-drs-6-4860-jagd-suedthueringen, heute-2022-rehwildprojekt-nrw]
+---
+
+# Pirsch
+
+## Kurzfassung
+
+Bei der **Pirsch** geht der Jäger langsam und leise durch das Revier und schießt, wenn er Wild ausreichend nah und ruhig antrifft. Frei zugängliche Messwerte zu Stunden je erlegtem Stück wurden nicht gefunden. In der Befragung aus Baden-Württemberg ist die Pirsch als eigene Jagdart abgefragt, der Zahlenwert steht aber nur in einer Abbildung, die sich nicht ablesen ließ [sigmund-2018-schwarzwildbewirtschaftung-bw, Abb. 3]. Der Eintrag hat deshalb den Status `offen`.
+
+## Grundlagen
+
+**Ablauf.** Pirsch gegen den Wind, oft auf Pirschpfaden oder Wegen, bevorzugt in der Dämmerung und bei feuchtem Boden. Auf Schwarzwild auch als Pirsch an Feldkanten bei Mondlicht (Praxisbeschreibung, keine Messung).
+
+**Rechtsrahmen Thüringen.** Die Pirsch ist eine Form der Einzeljagd und im ThJG nicht gesondert geregelt [thjg-2025, § 30]. Im Thüringer Landeswald heißen kleine Jagdflächen, die an Jagdgäste vergeben werden, „Pirschbezirke“ (in der Regel 50–100 ha, Entgelt mindestens 6 € je ha und Jahr) [tlt-2017-drs-6-4860-jagd-suedthueringen, Anlage DO Jagd Abschnitt 4.2.2 und Anlage 5b]; das ist ein Vergabebegriff, keine Jagdart.
+
+**Sicherheit.** Bei der Pirsch fehlt der erhöhte Stand. Der Kugelfang muss daher besonders geprüft werden; ein Schuss ist nur bei sicherem Kugelfang zulässig [svlfg-2024-vsg-4-4-jagd, § 3].
+
+**Tierschutz.** Martin et al. werteten Ansitz und Pirsch gemeinsam aus: Rehe mit Kammer- oder Kopftreffer flüchteten in 31 % der Fälle 10 m oder weiter, auf Bewegungsjagden in 47 % [martin-2017-bleifreie-munition-jagd, Results]. Getrennte Werte für die Pirsch fehlen.
+
+**Störwirkung.** Pirsch bringt Menschen in die Einstände und kann Wild häufiger beunruhigen als Ansitz. Messungen dazu wurden nicht gefunden. Im NRW-Rehwildprojekt fiel zu Beginn auf, dass Rehe im Wald oft schon unter 50 m flüchteten (Beobachtung, keine Messreihe) [heute-2022-rehwildprojekt-nrw, S. 12].
+
+## Zahlen
+
+Keine belastbaren Zahlen gefunden. Für das Spiel wird vorgeschlagen, die Pirsch beim Aufwand zwischen Ansitz und Drückjagd einzuordnen (Spielannahme, siehe `einzelansitz-und-gemeinschaftsansitz`).
+
+## Streitpunkte
+
+Ob Pirsch das Wild mehr stört als Ansitz, ist in der Praxis umstritten; Messungen fehlen.
+
+## Bedeutung für Waldbesitzer
+
+Pirsch braucht erfahrene Jäger und ruhige Reviere. Für die Verjüngungsbejagung wird meist der Ansitz an der Fläche empfohlen (Praxismeinung).
+
+## Bedeutung für die Simulation
+
+- Als eigene Jagdart nur mit Spielannahmen abbildbar: höhere Störung je Stunde als Ansitz, geringere Strecke je Stunde als Kirrungsansitz (Annahme).
+
+## Offene Fragen
+
+- Stunden je erlegtem Stück bei der Pirsch (Primärdaten der WILD-Befragung BW oder Masterarbeit FH Erfurt nicht eingesehen).
+- Fluchtdistanzen bei Begegnungen zu Fuß in bejagten und unbejagten Gebieten.
