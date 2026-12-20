@@ -1,0 +1,3103 @@
+[
+  {
+    "id": "kl-vogel-morgengesang-beginn-rotkehlchen-bayern",
+    "groesse": "Mittlerer Beginn des Morgengesangs, Rotkehlchen",
+    "wert": -57.7,
+    "einheit": "min relativ zu Sonnenaufgang (negativ = davor)",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, kleine Waldflächen, 6. Januar bis 17. April",
+    "quelle": "da-silva-2015-lichtverschmutzung-gesangsphaenologie",
+    "fundstelle": "Abschnitt 2b",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 19.1 min, n = 686 Aufnahmetage; Mittel über Spätwinter und Frühjahr"
+  },
+  {
+    "id": "kl-vogel-morgengesang-beginn-amsel-bayern",
+    "groesse": "Mittlerer Beginn des Morgengesangs, Amsel",
+    "wert": -53.2,
+    "einheit": "min relativ zu Sonnenaufgang (negativ = davor)",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, kleine Waldflächen, 6. Januar bis 17. April",
+    "quelle": "da-silva-2015-lichtverschmutzung-gesangsphaenologie",
+    "fundstelle": "Abschnitt 2b",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 17.3 min, n = 869 Aufnahmetage; Mittel über Spätwinter und Frühjahr"
+  },
+  {
+    "id": "kl-vogel-morgengesang-beginn-singdrossel-bayern",
+    "groesse": "Mittlerer Beginn des Morgengesangs, Singdrossel",
+    "wert": -49.1,
+    "einheit": "min relativ zu Sonnenaufgang (negativ = davor)",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, kleine Waldflächen, 6. Januar bis 17. April",
+    "quelle": "da-silva-2015-lichtverschmutzung-gesangsphaenologie",
+    "fundstelle": "Abschnitt 2b",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 14.8 min, n = 522 Aufnahmetage; Mittel über Spätwinter und Frühjahr"
+  },
+  {
+    "id": "kl-vogel-morgengesang-beginn-kohlmeise-bayern",
+    "groesse": "Mittlerer Beginn des Morgengesangs, Kohlmeise",
+    "wert": -31.4,
+    "einheit": "min relativ zu Sonnenaufgang (negativ = davor)",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, kleine Waldflächen, 6. Januar bis 17. April",
+    "quelle": "da-silva-2015-lichtverschmutzung-gesangsphaenologie",
+    "fundstelle": "Abschnitt 2b",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 25.6 min, n = 1018 Aufnahmetage; Mittel über Spätwinter und Frühjahr"
+  },
+  {
+    "id": "kl-vogel-morgengesang-beginn-blaumeise-bayern",
+    "groesse": "Mittlerer Beginn des Morgengesangs, Blaumeise",
+    "wert": -16.2,
+    "einheit": "min relativ zu Sonnenaufgang (negativ = davor)",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, kleine Waldflächen, 6. Januar bis 17. April",
+    "quelle": "da-silva-2015-lichtverschmutzung-gesangsphaenologie",
+    "fundstelle": "Abschnitt 2b",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 25.3 min, n = 874 Aufnahmetage; Mittel über Spätwinter und Frühjahr"
+  },
+  {
+    "id": "kl-vogel-morgengesang-beginn-buchfink-bayern",
+    "groesse": "Mittlerer Beginn des Morgengesangs, Buchfink",
+    "wert": -9.1,
+    "einheit": "min relativ zu Sonnenaufgang (negativ = davor)",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, kleine Waldflächen, 6. Januar bis 17. April",
+    "quelle": "da-silva-2015-lichtverschmutzung-gesangsphaenologie",
+    "fundstelle": "Abschnitt 2b",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 18.0 min, n = 766 Aufnahmetage; Mittel über Spätwinter und Frühjahr"
+  },
+  {
+    "id": "kl-vogel-abendgesang-ende-rotkehlchen-bayern",
+    "groesse": "Mittleres Ende des Abendgesangs, Rotkehlchen",
+    "wert": 29.8,
+    "einheit": "min relativ zu Sonnenuntergang (positiv = danach)",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, kleine Waldflächen, 6. Januar bis 17. April",
+    "quelle": "da-silva-2015-lichtverschmutzung-gesangsphaenologie",
+    "fundstelle": "Abschnitt 2b",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 20.6 min, n = 515 Aufnahmetage"
+  },
+  {
+    "id": "kl-vogel-abendgesang-ende-singdrossel-bayern",
+    "groesse": "Mittleres Ende des Abendgesangs, Singdrossel",
+    "wert": 27.5,
+    "einheit": "min relativ zu Sonnenuntergang (positiv = danach)",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, kleine Waldflächen, 6. Januar bis 17. April",
+    "quelle": "da-silva-2015-lichtverschmutzung-gesangsphaenologie",
+    "fundstelle": "Abschnitt 2b",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 11.3 min, n = 509 Aufnahmetage"
+  },
+  {
+    "id": "kl-vogel-abendgesang-ende-amsel-bayern",
+    "groesse": "Mittleres Ende des Abendgesangs, Amsel",
+    "wert": 19.3,
+    "einheit": "min relativ zu Sonnenuntergang (positiv = danach)",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, kleine Waldflächen, 6. Januar bis 17. April",
+    "quelle": "da-silva-2015-lichtverschmutzung-gesangsphaenologie",
+    "fundstelle": "Abschnitt 2b",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 14.1 min, n = 817 Aufnahmetage"
+  },
+  {
+    "id": "kl-vogel-abendgesang-ende-kohlmeise-bayern",
+    "groesse": "Mittleres Ende des Abendgesangs, Kohlmeise",
+    "wert": -16.0,
+    "einheit": "min relativ zu Sonnenuntergang (positiv = danach)",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, kleine Waldflächen, 6. Januar bis 17. April",
+    "quelle": "da-silva-2015-lichtverschmutzung-gesangsphaenologie",
+    "fundstelle": "Abschnitt 2b",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 18.8 min, n = 931 Aufnahmetage"
+  },
+  {
+    "id": "kl-vogel-abendgesang-ende-blaumeise-bayern",
+    "groesse": "Mittleres Ende des Abendgesangs, Blaumeise",
+    "wert": -20.4,
+    "einheit": "min relativ zu Sonnenuntergang (positiv = danach)",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, kleine Waldflächen, 6. Januar bis 17. April",
+    "quelle": "da-silva-2015-lichtverschmutzung-gesangsphaenologie",
+    "fundstelle": "Abschnitt 2b",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 23.7 min, n = 737 Aufnahmetage"
+  },
+  {
+    "id": "kl-vogel-abendgesang-ende-buchfink-bayern",
+    "groesse": "Mittleres Ende des Abendgesangs, Buchfink",
+    "wert": -26.0,
+    "einheit": "min relativ zu Sonnenuntergang (positiv = danach)",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, kleine Waldflächen, 6. Januar bis 17. April",
+    "quelle": "da-silva-2015-lichtverschmutzung-gesangsphaenologie",
+    "fundstelle": "Abschnitt 2b",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 22.0 min, n = 462 Aufnahmetage"
+  },
+  {
+    "id": "kl-vogel-morgenchor-einsatz-amsel-bayern",
+    "groesse": "Datum, ab dem Amsel an der Hälfte der Flächen im Morgen- bzw. Abendchor singt",
+    "wert": 52,
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, Wald",
+    "quelle": "da-silva-2015-lichtverschmutzung-gesangsphaenologie",
+    "fundstelle": "Abschnitt 2c",
+    "status": "belegt",
+    "anmerkung": "21. Februar; Kohl- und Blaumeise sangen schon ab Aufnahmebeginn im Januar"
+  },
+  {
+    "id": "kl-vogel-morgenchor-einsatz-buchfink-bayern",
+    "groesse": "Datum, ab dem Buchfink an der Hälfte der Flächen im Morgen- bzw. Abendchor singt",
+    "wert": 54,
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, Wald",
+    "quelle": "da-silva-2015-lichtverschmutzung-gesangsphaenologie",
+    "fundstelle": "Abschnitt 2c",
+    "status": "belegt",
+    "anmerkung": "23. Februar; Kohl- und Blaumeise sangen schon ab Aufnahmebeginn im Januar"
+  },
+  {
+    "id": "kl-vogel-morgenchor-einsatz-rotkehlchen-bayern",
+    "groesse": "Datum, ab dem Rotkehlchen an der Hälfte der Flächen im Morgen- bzw. Abendchor singt",
+    "wert": 60,
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, Wald",
+    "quelle": "da-silva-2015-lichtverschmutzung-gesangsphaenologie",
+    "fundstelle": "Abschnitt 2c",
+    "status": "belegt",
+    "anmerkung": "1. März; Kohl- und Blaumeise sangen schon ab Aufnahmebeginn im Januar"
+  },
+  {
+    "id": "kl-vogel-morgenchor-einsatz-singdrossel-bayern",
+    "groesse": "Datum, ab dem Singdrossel an der Hälfte der Flächen im Morgen- bzw. Abendchor singt",
+    "wert": 62,
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, Wald",
+    "quelle": "da-silva-2015-lichtverschmutzung-gesangsphaenologie",
+    "fundstelle": "Abschnitt 2c",
+    "status": "belegt",
+    "anmerkung": "3. März; Kohl- und Blaumeise sangen schon ab Aufnahmebeginn im Januar"
+  },
+  {
+    "id": "kl-vogel-morgengesang-beginn-rotkehlchen-niederlande-brutzeit",
+    "groesse": "Mittlerer Beginn des Morgengesangs zur Brutzeit, Rotkehlchen",
+    "wert": -59.3,
+    "einheit": "min relativ zu Sonnenaufgang (negativ = davor)",
+    "bezugsjahr": 2013,
+    "geltung": "Niederlande, dunkle Waldränder, 15. April bis 15. Mai",
+    "quelle": "da-silva-2017-experimentelle-beleuchtung-morgenchor",
+    "fundstelle": "Diskussion",
+    "status": "belegt",
+    "anmerkung": "± 5.5 (Streumaß laut Text)"
+  },
+  {
+    "id": "kl-vogel-morgengesang-beginn-amsel-niederlande-brutzeit",
+    "groesse": "Mittlerer Beginn des Morgengesangs zur Brutzeit, Amsel",
+    "wert": -49.2,
+    "einheit": "min relativ zu Sonnenaufgang (negativ = davor)",
+    "bezugsjahr": 2013,
+    "geltung": "Niederlande, dunkle Waldränder, 15. April bis 15. Mai",
+    "quelle": "da-silva-2017-experimentelle-beleuchtung-morgenchor",
+    "fundstelle": "Diskussion",
+    "status": "belegt",
+    "anmerkung": "± 7.1 (Streumaß laut Text)"
+  },
+  {
+    "id": "kl-vogel-morgengesang-beginn-singdrossel-niederlande-brutzeit",
+    "groesse": "Mittlerer Beginn des Morgengesangs zur Brutzeit, Singdrossel",
+    "wert": -50.1,
+    "einheit": "min relativ zu Sonnenaufgang (negativ = davor)",
+    "bezugsjahr": 2013,
+    "geltung": "Niederlande, dunkle Waldränder, 15. April bis 15. Mai",
+    "quelle": "da-silva-2017-experimentelle-beleuchtung-morgenchor",
+    "fundstelle": "Diskussion",
+    "status": "belegt",
+    "anmerkung": "± 8.2 (Streumaß laut Text)"
+  },
+  {
+    "id": "kl-vogel-morgengesang-beginn-kohlmeise-niederlande-brutzeit",
+    "groesse": "Mittlerer Beginn des Morgengesangs zur Brutzeit, Kohlmeise",
+    "wert": -34.3,
+    "einheit": "min relativ zu Sonnenaufgang (negativ = davor)",
+    "bezugsjahr": 2013,
+    "geltung": "Niederlande, dunkle Waldränder, 15. April bis 15. Mai",
+    "quelle": "da-silva-2017-experimentelle-beleuchtung-morgenchor",
+    "fundstelle": "Diskussion",
+    "status": "belegt",
+    "anmerkung": "± 5.3 (Streumaß laut Text)"
+  },
+  {
+    "id": "kl-vogel-morgengesang-beginn-blaumeise-niederlande-brutzeit",
+    "groesse": "Mittlerer Beginn des Morgengesangs zur Brutzeit, Blaumeise",
+    "wert": -18.8,
+    "einheit": "min relativ zu Sonnenaufgang (negativ = davor)",
+    "bezugsjahr": 2013,
+    "geltung": "Niederlande, dunkle Waldränder, 15. April bis 15. Mai",
+    "quelle": "da-silva-2017-experimentelle-beleuchtung-morgenchor",
+    "fundstelle": "Diskussion",
+    "status": "belegt",
+    "anmerkung": "± 14.6 (Streumaß laut Text)"
+  },
+  {
+    "id": "kl-vogel-morgengesang-beginn-buchfink-niederlande-brutzeit",
+    "groesse": "Mittlerer Beginn des Morgengesangs zur Brutzeit, Buchfink",
+    "wert": -17.3,
+    "einheit": "min relativ zu Sonnenaufgang (negativ = davor)",
+    "bezugsjahr": 2013,
+    "geltung": "Niederlande, dunkle Waldränder, 15. April bis 15. Mai",
+    "quelle": "da-silva-2017-experimentelle-beleuchtung-morgenchor",
+    "fundstelle": "Diskussion",
+    "status": "belegt",
+    "anmerkung": "± 7.7 (Streumaß laut Text)"
+  },
+  {
+    "id": "kl-vogel-fruehester-gesang-gartenrotschwanz-europa",
+    "groesse": "Frühester Gesangsbeginn, Gartenrotschwanz (Median europäischer Literaturangaben)",
+    "wert": 34,
+    "einheit": "min vor Beginn der bürgerlichen Dämmerung (positiv = davor)",
+    "geltung": "Europa, verschiedene Jahre und Orte",
+    "quelle": "kingma-2026-promiskuitaet-morgenchor",
+    "fundstelle": "Datensatz DataS2 (Zenodo), eigene Auszählung",
+    "status": "belegt",
+    "anmerkung": "n = 4 Angaben; in Thüringen beginnt die bürgerliche Dämmerung je nach Jahreszeit 33–46 min vor Sonnenaufgang (eigene Berechnung)"
+  },
+  {
+    "id": "kl-vogel-fruehester-gesang-goldammer-europa",
+    "groesse": "Frühester Gesangsbeginn, Goldammer (Median europäischer Literaturangaben)",
+    "wert": 22,
+    "einheit": "min vor Beginn der bürgerlichen Dämmerung (positiv = davor)",
+    "geltung": "Europa, verschiedene Jahre und Orte",
+    "quelle": "kingma-2026-promiskuitaet-morgenchor",
+    "fundstelle": "Datensatz DataS2 (Zenodo), eigene Auszählung",
+    "status": "belegt",
+    "anmerkung": "n = 7 Angaben; in Thüringen beginnt die bürgerliche Dämmerung je nach Jahreszeit 33–46 min vor Sonnenaufgang (eigene Berechnung)"
+  },
+  {
+    "id": "kl-vogel-fruehester-gesang-trauerschnaepper-europa",
+    "groesse": "Frühester Gesangsbeginn, Trauerschnäpper (Median europäischer Literaturangaben)",
+    "wert": 14,
+    "einheit": "min vor Beginn der bürgerlichen Dämmerung (positiv = davor)",
+    "geltung": "Europa, verschiedene Jahre und Orte",
+    "quelle": "kingma-2026-promiskuitaet-morgenchor",
+    "fundstelle": "Datensatz DataS2 (Zenodo), eigene Auszählung",
+    "status": "schaetzung",
+    "anmerkung": "n = 2 Angaben; in Thüringen beginnt die bürgerliche Dämmerung je nach Jahreszeit 33–46 min vor Sonnenaufgang (eigene Berechnung)"
+  },
+  {
+    "id": "kl-vogel-fruehester-gesang-blaumeise-europa",
+    "groesse": "Frühester Gesangsbeginn, Blaumeise (Median europäischer Literaturangaben)",
+    "wert": 9,
+    "einheit": "min vor Beginn der bürgerlichen Dämmerung (positiv = davor)",
+    "geltung": "Europa, verschiedene Jahre und Orte",
+    "quelle": "kingma-2026-promiskuitaet-morgenchor",
+    "fundstelle": "Datensatz DataS2 (Zenodo), eigene Auszählung",
+    "status": "belegt",
+    "anmerkung": "n = 7 Angaben; in Thüringen beginnt die bürgerliche Dämmerung je nach Jahreszeit 33–46 min vor Sonnenaufgang (eigene Berechnung)"
+  },
+  {
+    "id": "kl-vogel-fruehester-gesang-kohlmeise-europa",
+    "groesse": "Frühester Gesangsbeginn, Kohlmeise (Median europäischer Literaturangaben)",
+    "wert": 7,
+    "einheit": "min vor Beginn der bürgerlichen Dämmerung (positiv = davor)",
+    "geltung": "Europa, verschiedene Jahre und Orte",
+    "quelle": "kingma-2026-promiskuitaet-morgenchor",
+    "fundstelle": "Datensatz DataS2 (Zenodo), eigene Auszählung",
+    "status": "belegt",
+    "anmerkung": "n = 21 Angaben; in Thüringen beginnt die bürgerliche Dämmerung je nach Jahreszeit 33–46 min vor Sonnenaufgang (eigene Berechnung)"
+  },
+  {
+    "id": "kl-vogel-fruehester-gesang-zaunkoenig-europa",
+    "groesse": "Frühester Gesangsbeginn, Zaunkönig (Median europäischer Literaturangaben)",
+    "wert": 0,
+    "einheit": "min vor Beginn der bürgerlichen Dämmerung (positiv = davor)",
+    "geltung": "Europa, verschiedene Jahre und Orte",
+    "quelle": "kingma-2026-promiskuitaet-morgenchor",
+    "fundstelle": "Datensatz DataS2 (Zenodo), eigene Auszählung",
+    "status": "belegt",
+    "anmerkung": "n = 5 Angaben; in Thüringen beginnt die bürgerliche Dämmerung je nach Jahreszeit 33–46 min vor Sonnenaufgang (eigene Berechnung)"
+  },
+  {
+    "id": "kl-vogel-fruehester-gesang-fitis-europa",
+    "groesse": "Frühester Gesangsbeginn, Fitis (Median europäischer Literaturangaben)",
+    "wert": 0,
+    "einheit": "min vor Beginn der bürgerlichen Dämmerung (positiv = davor)",
+    "geltung": "Europa, verschiedene Jahre und Orte",
+    "quelle": "kingma-2026-promiskuitaet-morgenchor",
+    "fundstelle": "Datensatz DataS2 (Zenodo), eigene Auszählung",
+    "status": "belegt",
+    "anmerkung": "n = 3 Angaben; in Thüringen beginnt die bürgerliche Dämmerung je nach Jahreszeit 33–46 min vor Sonnenaufgang (eigene Berechnung)"
+  },
+  {
+    "id": "kl-vogel-fruehester-gesang-waldlaubsaenger-europa",
+    "groesse": "Frühester Gesangsbeginn, Waldlaubsänger (Median europäischer Literaturangaben)",
+    "wert": -5,
+    "einheit": "min vor Beginn der bürgerlichen Dämmerung (positiv = davor)",
+    "geltung": "Europa, verschiedene Jahre und Orte",
+    "quelle": "kingma-2026-promiskuitaet-morgenchor",
+    "fundstelle": "Datensatz DataS2 (Zenodo), eigene Auszählung",
+    "status": "schaetzung",
+    "anmerkung": "n = 1 Angaben; in Thüringen beginnt die bürgerliche Dämmerung je nach Jahreszeit 33–46 min vor Sonnenaufgang (eigene Berechnung)"
+  },
+  {
+    "id": "kl-vogel-fruehester-gesang-buchfink-europa",
+    "groesse": "Frühester Gesangsbeginn, Buchfink (Median europäischer Literaturangaben)",
+    "wert": -5,
+    "einheit": "min vor Beginn der bürgerlichen Dämmerung (positiv = davor)",
+    "geltung": "Europa, verschiedene Jahre und Orte",
+    "quelle": "kingma-2026-promiskuitaet-morgenchor",
+    "fundstelle": "Datensatz DataS2 (Zenodo), eigene Auszählung",
+    "status": "belegt",
+    "anmerkung": "n = 8 Angaben; in Thüringen beginnt die bürgerliche Dämmerung je nach Jahreszeit 33–46 min vor Sonnenaufgang (eigene Berechnung)"
+  },
+  {
+    "id": "kl-vogel-fruehester-gesang-neuntoeter-europa",
+    "groesse": "Frühester Gesangsbeginn, Neuntöter (Median europäischer Literaturangaben)",
+    "wert": -37,
+    "einheit": "min vor Beginn der bürgerlichen Dämmerung (positiv = davor)",
+    "geltung": "Europa, verschiedene Jahre und Orte",
+    "quelle": "kingma-2026-promiskuitaet-morgenchor",
+    "fundstelle": "Datensatz DataS2 (Zenodo), eigene Auszählung",
+    "status": "schaetzung",
+    "anmerkung": "n = 1 Angaben; in Thüringen beginnt die bürgerliche Dämmerung je nach Jahreszeit 33–46 min vor Sonnenaufgang (eigene Berechnung)"
+  },
+  {
+    "id": "kl-vogel-gesangsbeginn-mittel-78-arten",
+    "groesse": "Mittlerer frühester Gesangsbeginn über 78 Singvogelarten weltweit",
+    "wert": 18,
+    "spanne": [
+      -37,
+      103
+    ],
+    "einheit": "min vor Beginn der bürgerlichen Dämmerung",
+    "geltung": "weltweit",
+    "quelle": "kingma-2026-promiskuitaet-morgenchor",
+    "fundstelle": "Abschnitt 3.1, Abb. 1",
+    "status": "belegt",
+    "anmerkung": "Spanne der Arten: 103 min davor bis 37 min danach"
+  },
+  {
+    "id": "kl-vogel-gesangsbeginn-wiederholbarkeit",
+    "groesse": "Wiederholbarkeit des Gesangsbeginns zwischen Populationen derselben Art",
+    "wert": 0.508,
+    "spanne": [
+      0.327,
+      0.656
+    ],
+    "einheit": "Intraklassen-Korrelation",
+    "geltung": "41 Arten weltweit",
+    "quelle": "kingma-2026-promiskuitaet-morgenchor",
+    "fundstelle": "Abschnitt 3.1",
+    "status": "belegt",
+    "anmerkung": "rechtfertigt die Übertragung artspezifischer Werte auf Thüringen"
+  },
+  {
+    "id": "kl-vogel-waldschnepfe-balz-schwerpunkt-abends",
+    "groesse": "Schwerpunkt der Abendbalz (Balzflug) der Waldschnepfe",
+    "wert": 30,
+    "einheit": "min nach Sonnenuntergang",
+    "bezugsjahr": 2019,
+    "geltung": "Baden-Württemberg, Mai und Juni",
+    "quelle": "holderried-2019-waldschnepfe-citizen-science",
+    "fundstelle": "Abschnitt Zeitpunkt",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 20 min"
+  },
+  {
+    "id": "kl-vogel-waldschnepfe-balz-dauer-abends",
+    "groesse": "Dauer des abendlichen Balzgeschehens der Waldschnepfe je Standort",
+    "wert": 19,
+    "einheit": "min (Median)",
+    "bezugsjahr": 2019,
+    "geltung": "Baden-Württemberg, Mai und Juni",
+    "quelle": "holderried-2019-waldschnepfe-citizen-science",
+    "fundstelle": "Abschnitt Zeitpunkt",
+    "status": "belegt",
+    "anmerkung": "Interquartilsabstand 35 min"
+  },
+  {
+    "id": "kl-vogel-waldschnepfe-balz-morgens",
+    "groesse": "Morgendliche Balz der Waldschnepfe",
+    "spanne": [
+      10,
+      60
+    ],
+    "einheit": "min vor der Morgendämmerung",
+    "geltung": "Sachsen",
+    "quelle": "vsw-neschwitz-2023-erfassungshinweise-waldschnepfe",
+    "fundstelle": "Folie 16",
+    "status": "schaetzung",
+    "anmerkung": "Kartierhinweis ohne Messung"
+  },
+  {
+    "id": "kl-vogel-waldschnepfe-balzzeit-monate",
+    "groesse": "Balzzeit der Waldschnepfe",
+    "spanne": [
+      60,
+      243
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Sachsen",
+    "quelle": "vsw-neschwitz-2023-erfassungshinweise-waldschnepfe",
+    "fundstelle": "Folie 16",
+    "status": "schaetzung",
+    "anmerkung": "„März/April bis Juli/August“; ausgeprägte Balz Anfang April bis Ende Mai laut vsw-neschwitz-2022-erfassungshinweise-brutvoegel"
+  },
+  {
+    "id": "kl-vogel-ziegenmelker-gesang-abends",
+    "groesse": "Höchste Balz- und Gesangsaktivität des Ziegenmelkers am Abend",
+    "spanne": [
+      0,
+      60
+    ],
+    "einheit": "min nach Sonnenuntergang",
+    "geltung": "Sachsen, Mitte Mai bis Mitte Juni",
+    "quelle": "vsw-neschwitz-2022-erfassungshinweise-brutvoegel",
+    "fundstelle": "Zeile Nachtschwalbe",
+    "status": "schaetzung",
+    "anmerkung": "dazu vor Sonnenaufgang; ADEBAR-Fenster 1 h nach Sonnenuntergang bis Mitternacht"
+  },
+  {
+    "id": "kl-vogel-raufusskauz-erfassung",
+    "groesse": "Erfassungsfenster Reviergesang Raufußkauz",
+    "spanne": [
+      0,
+      180
+    ],
+    "einheit": "min nach Sonnenuntergang",
+    "bezugsjahr": 2009,
+    "geltung": "Bayern, Ende Februar bis Mitte April",
+    "quelle": "lwf-2009-kartieranleitung-raufusskauz",
+    "fundstelle": "Methodik",
+    "status": "belegt",
+    "anmerkung": "besser erst in der Dunkelheit; windstill und regenfrei"
+  },
+  {
+    "id": "kl-vogel-sperlingskauz-erfassung-abends",
+    "groesse": "Erfassungsfenster Sperlingskauz am Abend",
+    "spanne": [
+      -120,
+      60
+    ],
+    "einheit": "min relativ zu Sonnenuntergang",
+    "bezugsjahr": 2009,
+    "geltung": "Bayern, Mitte März bis Anfang Mai",
+    "quelle": "lwf-2009-kartieranleitung-sperlingskauz",
+    "fundstelle": "Methodik",
+    "status": "belegt",
+    "anmerkung": "morgens 1 h vor bis 2 h nach Sonnenaufgang"
+  },
+  {
+    "id": "kl-vogel-waldohreule-balz",
+    "groesse": "Erfassungsfenster balzende Waldohreule",
+    "spanne": [
+      0,
+      180
+    ],
+    "einheit": "min nach Sonnenuntergang",
+    "geltung": "Sachsen, März",
+    "quelle": "vsw-neschwitz-2022-erfassungshinweise-brutvoegel",
+    "fundstelle": "Zeile Waldohreule",
+    "status": "schaetzung",
+    "anmerkung": "oder 2,5 h vor Sonnenaufgang bis Dämmerung"
+  },
+  {
+    "id": "kl-vogel-eulen-erfassung-adebar",
+    "groesse": "Erfassungsfenster Eulen (ADEBAR 2)",
+    "spanne": [
+      0,
+      150
+    ],
+    "einheit": "min nach Sonnenuntergang",
+    "geltung": "Deutschland, Mitte Februar bis Mitte Juni in drei Fenstern",
+    "quelle": "dda-2026-adebar2-artspezifische-kartierhinweise",
+    "fundstelle": "S. 7",
+    "status": "belegt",
+    "anmerkung": "trockene, windarme Nächte"
+  },
+  {
+    "id": "kl-vogel-haselhuhn-erfassung",
+    "groesse": "Erfassungsfenster Haselhuhn (Lockpfeife)",
+    "spanne": [
+      0,
+      240
+    ],
+    "einheit": "min nach Sonnenaufgang",
+    "bezugsjahr": 2009,
+    "geltung": "Bayern, März bis Juni",
+    "quelle": "lwf-2009-kartieranleitung-haselhuhn",
+    "fundstelle": "Methodik, S. 1",
+    "status": "belegt",
+    "anmerkung": "windstill"
+  },
+  {
+    "id": "kl-vogel-haselhuhn-hoerweite-pfiff",
+    "groesse": "Hörweite der Haselhuhn-Lockpfeife",
+    "wert": 80,
+    "einheit": "m",
+    "bezugsjahr": 2009,
+    "geltung": "Bayern",
+    "quelle": "lwf-2009-kartieranleitung-haselhuhn",
+    "fundstelle": "Methodik, S. 1",
+    "status": "schaetzung",
+    "anmerkung": "Begangslinien-Abstand 150 m bei Hörweite 75 m"
+  },
+  {
+    "id": "kl-vogel-erfassung-grauspecht-lwf",
+    "groesse": "Erfassungszeitraum Rufe/Trommeln Grauspecht (Sonnenaufgang bis Mittag)",
+    "spanne": [
+      60,
+      120
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2009,
+    "geltung": "Bayern",
+    "quelle": "lwf-2009-kartieranleitung-grauspecht",
+    "fundstelle": "Methodik",
+    "status": "belegt",
+    "anmerkung": "Tageszeit: Sonnenaufgang bis Mittag"
+  },
+  {
+    "id": "kl-vogel-erfassung-schwarzspecht-lwf",
+    "groesse": "Erfassungszeitraum Rufe/Trommeln Schwarzspecht (Sonnenaufgang bis Mittag)",
+    "spanne": [
+      60,
+      120
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2009,
+    "geltung": "Bayern",
+    "quelle": "lwf-2009-kartieranleitung-schwarzspecht",
+    "fundstelle": "S. 1–2, Methodik",
+    "status": "belegt",
+    "anmerkung": "Tageszeit: Sonnenaufgang bis Mittag"
+  },
+  {
+    "id": "kl-vogel-erfassung-mittelspecht-lwf",
+    "groesse": "Erfassungszeitraum Rufe/Trommeln Mittelspecht (Sonnenaufgang bis Mittag)",
+    "spanne": [
+      60,
+      120
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "lwf-2010-kartieranleitung-mittelspecht",
+    "fundstelle": "Methodik",
+    "status": "belegt",
+    "anmerkung": "Tageszeit: Sonnenaufgang bis Mittag"
+  },
+  {
+    "id": "kl-vogel-erfassung-hohltaube-lwf",
+    "groesse": "Erfassungszeitraum Rufe/Trommeln Hohltaube (Sonnenaufgang bis Mittag)",
+    "spanne": [
+      60,
+      120
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2009,
+    "geltung": "Bayern",
+    "quelle": "lwf-2009-kartieranleitung-hohltaube",
+    "fundstelle": "Methodik",
+    "status": "belegt",
+    "anmerkung": "Tageszeit: Sonnenaufgang bis Mittag"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-kuckuck",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Kuckuck",
+    "wert": 474,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-hohltaube",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Hohltaube",
+    "wert": 423,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-ringeltaube",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Ringeltaube",
+    "wert": 389,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-schwarzspecht",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Schwarzspecht",
+    "wert": 308,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-pirol",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Pirol",
+    "wert": 234,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-singdrossel",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Singdrossel",
+    "wert": 197,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-kohlmeise",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Kohlmeise",
+    "wert": 197,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-sperber",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Sperber",
+    "wert": 195,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-amsel",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Amsel",
+    "wert": 166,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-heidelerche",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Heidelerche",
+    "wert": 166,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-buchfink",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Buchfink",
+    "wert": 158,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-nachtigall",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Nachtigall",
+    "wert": 158,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-haubenmeise",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Haubenmeise",
+    "wert": 157,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-zaunkoenig",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Zaunkönig",
+    "wert": 153,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-blaumeise",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Blaumeise",
+    "wert": 151,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-waldlaubsaenger",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Waldlaubsänger",
+    "wert": 150,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-waldbaumlaeufer",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Waldbaumläufer",
+    "wert": 150,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-moenchsgrasmuecke",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Mönchsgrasmücke",
+    "wert": 142,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-rotkehlchen",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Rotkehlchen",
+    "wert": 141,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-fitis",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Fitis",
+    "wert": 141,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-gartenbaumlaeufer",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Gartenbaumläufer",
+    "wert": 139,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-zilpzalp",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Zilpzalp",
+    "wert": 137,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-zwergschnaepper",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Zwergschnäpper",
+    "wert": 136,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-fichtenkreuzschnabel",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Fichtenkreuzschnabel",
+    "wert": 134,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-sumpfmeise",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Sumpfmeise",
+    "wert": 131,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-baumpieper",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Baumpieper",
+    "wert": 122,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-buntspecht",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Buntspecht",
+    "wert": 113,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-wintergoldhaehnchen",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Wintergoldhähnchen",
+    "wert": 113,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-trauerschnaepper",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Trauerschnäpper",
+    "wert": 105,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-heckenbraunelle",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Heckenbraunelle",
+    "wert": 102,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-erkennungsweite-schwanzmeise",
+    "groesse": "Entfernung mit 50 % Erkennungswahrscheinlichkeit des Reviergesangs/-rufs, Schwanzmeise",
+    "wert": 98,
+    "einheit": "m",
+    "geltung": "Polen, Kiefern- und Buchenwald, April bis Juni",
+    "quelle": "winiarska-2024-hoerweiten-waldvoegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Erkennung durch Aufnahmegerät, nicht durch Menschen; Abspielhöhe 3–9 m"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-amsel",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Amsel",
+    "spanne": [
+      80,
+      171
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "E Mär bis M Jun; gesamte Gesangszeit einschließlich schwachem Gesang: E Jan–M Jun, A Sep–E Dez; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-baumpieper",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Baumpieper",
+    "spanne": [
+      111,
+      151
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "E Apr bis E Mai; gesamte Gesangszeit einschließlich schwachem Gesang: M Apr–E Jun; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-blaumeise",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Blaumeise",
+    "spanne": [
+      11,
+      151
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "M Jan bis E Mai; gesamte Gesangszeit einschließlich schwachem Gesang: A Jan–E Mai, A Sep–E Okt; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-buchfink",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Buchfink",
+    "spanne": [
+      52,
+      201
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "E Feb bis M Jul; gesamte Gesangszeit einschließlich schwachem Gesang: A Feb–A Aug, M Sep–E Okt; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-buntspecht",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Buntspecht",
+    "spanne": [
+      60,
+      140
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "A Mär bis M Mai; gesamte Gesangszeit einschließlich schwachem Gesang: A Jan–M Jun, M Sep–E Okt; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-erlenzeisig",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Erlenzeisig",
+    "spanne": [
+      80,
+      140
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "E Mär bis M Mai; gesamte Gesangszeit einschließlich schwachem Gesang: A Jan–A Aug, A Okt–E Dez; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-fichtenkreuzschnabel",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Fichtenkreuzschnabel",
+    "spanne": [
+      1,
+      90
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "A Jan bis E Mär; gesamte Gesangszeit einschließlich schwachem Gesang: A Jan–E Dez; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-fitis",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Fitis",
+    "spanne": [
+      111,
+      181
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "E Apr bis E Jun; weitere Hauptgesangsphase M Aug–E Aug; gesamte Gesangszeit einschließlich schwachem Gesang: E Mär–M Jul, M Aug–E Aug; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-gartenbaumlaeufer",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Gartenbaumläufer",
+    "spanne": [
+      60,
+      140
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "A Mär bis M Mai; gesamte Gesangszeit einschließlich schwachem Gesang: E Jan–A Nov; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-gartengrasmuecke",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Gartengrasmücke",
+    "spanne": [
+      121,
+      161
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "A Mai bis A Jun; gesamte Gesangszeit einschließlich schwachem Gesang: M Apr–E Jul; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-gartenrotschwanz",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Gartenrotschwanz",
+    "spanne": [
+      121,
+      151
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "A Mai bis E Mai; gesamte Gesangszeit einschließlich schwachem Gesang: M Apr–E Jun, A Aug–M Sep; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-gimpel",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Gimpel",
+    "spanne": [
+      80,
+      130
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "E Mär bis A Mai; gesamte Gesangszeit einschließlich schwachem Gesang: A Jan–E Dez; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-goldammer",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Goldammer",
+    "spanne": [
+      152,
+      212
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "A Jun bis E Jul; weitere Hauptgesangsphase A Okt–E Okt; gesamte Gesangszeit einschließlich schwachem Gesang: M Jan–E Jul, A Okt–E Dez; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-grauschnaepper",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Grauschnäpper",
+    "spanne": [
+      121,
+      161
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "A Mai bis A Jun; gesamte Gesangszeit einschließlich schwachem Gesang: A Mai–M Jun; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-grauspecht",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Grauspecht",
+    "spanne": [
+      60,
+      120
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "A Mär bis E Apr; gesamte Gesangszeit einschließlich schwachem Gesang: A Feb–E Apr; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-gruenspecht",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Grünspecht",
+    "spanne": [
+      60,
+      120
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "A Mär bis E Apr; gesamte Gesangszeit einschließlich schwachem Gesang: E Jan–M Mai; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-haubenmeise",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Haubenmeise",
+    "spanne": [
+      52,
+      90
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "E Feb bis E Mär; gesamte Gesangszeit einschließlich schwachem Gesang: E Feb–E Jun; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-heckenbraunelle",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Heckenbraunelle",
+    "spanne": [
+      60,
+      130
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "A Mär bis A Mai; gesamte Gesangszeit einschließlich schwachem Gesang: M Feb–M Jul, A Sep–E Nov; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-heidelerche",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Heidelerche",
+    "spanne": [
+      70,
+      140
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "M Mär bis M Mai; gesamte Gesangszeit einschließlich schwachem Gesang: E Feb–E Okt; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-hohltaube",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Hohltaube",
+    "spanne": [
+      60,
+      151
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "A Mär bis E Mai; gesamte Gesangszeit einschließlich schwachem Gesang: M Jan–M Aug; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-kernbeisser",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Kernbeißer",
+    "spanne": [
+      42,
+      90
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "M Feb bis E Mär; gesamte Gesangszeit einschließlich schwachem Gesang: A Jan–E Mär; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-kleiber",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Kleiber",
+    "spanne": [
+      80,
+      140
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "E Mär bis M Mai; gesamte Gesangszeit einschließlich schwachem Gesang: A Jan–E Jul, A Okt–E Dez; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-kleinspecht",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Kleinspecht",
+    "spanne": [
+      60,
+      120
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "A Mär bis E Apr; gesamte Gesangszeit einschließlich schwachem Gesang: E Jan–M Mai; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-kohlmeise",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Kohlmeise",
+    "spanne": [
+      52,
+      100
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "E Feb bis A Apr; gesamte Gesangszeit einschließlich schwachem Gesang: A Jan–E Dez; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-kuckuck",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Kuckuck",
+    "spanne": [
+      111,
+      191
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "E Apr bis A Jul; gesamte Gesangszeit einschließlich schwachem Gesang: M Apr–M Jul; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-misteldrossel",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Misteldrossel",
+    "spanne": [
+      60,
+      140
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "A Mär bis M Mai; gesamte Gesangszeit einschließlich schwachem Gesang: M Feb–E Jun; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-mittelspecht",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Mittelspecht",
+    "spanne": [
+      52,
+      110
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "E Feb bis M Apr; gesamte Gesangszeit einschließlich schwachem Gesang: M Jan–A Mai; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-moenchsgrasmuecke",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Mönchsgrasmücke",
+    "spanne": [
+      101,
+      201
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "M Apr bis M Jul; gesamte Gesangszeit einschließlich schwachem Gesang: E Mär–E Jul, E Aug–M Okt; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-nachtigall",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Nachtigall",
+    "spanne": [
+      111,
+      151
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "E Apr bis E Mai; gesamte Gesangszeit einschließlich schwachem Gesang: M Apr–M Jun; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-pirol",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Pirol",
+    "spanne": [
+      121,
+      151
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "A Mai bis E Mai; weitere Hauptgesangsphase E Jul–E Aug; gesamte Gesangszeit einschließlich schwachem Gesang: E Apr–E Aug; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-rotkehlchen",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Rotkehlchen",
+    "spanne": [
+      70,
+      161
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "M Mär bis A Jun; gesamte Gesangszeit einschließlich schwachem Gesang: A Jan–E Dez; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-schwarzspecht",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Schwarzspecht",
+    "spanne": [
+      52,
+      110
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "E Feb bis M Apr; gesamte Gesangszeit einschließlich schwachem Gesang: M Jan–E Apr; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-singdrossel",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Singdrossel",
+    "spanne": [
+      91,
+      140
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "A Apr bis M Mai; gesamte Gesangszeit einschließlich schwachem Gesang: E Feb–M Jul; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-sommergoldhaehnchen",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Sommergoldhähnchen",
+    "spanne": [
+      80,
+      201
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "E Mär bis M Jul; gesamte Gesangszeit einschließlich schwachem Gesang: A Mär–E Jul; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-sumpfmeise",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Sumpfmeise",
+    "spanne": [
+      60,
+      140
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "A Mär bis M Mai; gesamte Gesangszeit einschließlich schwachem Gesang: A Jan–M Mai, M Jun–E Dez; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-tannenmeise",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Tannenmeise",
+    "spanne": [
+      80,
+      140
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "E Mär bis M Mai; gesamte Gesangszeit einschließlich schwachem Gesang: A Jan–E Dez; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-trauerschnaepper",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Trauerschnäpper",
+    "spanne": [
+      111,
+      151
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "E Apr bis E Mai; gesamte Gesangszeit einschließlich schwachem Gesang: M Apr–M Jun; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-uhu",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Uhu",
+    "spanne": [
+      32,
+      90
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "A Feb bis E Mär; gesamte Gesangszeit einschließlich schwachem Gesang: A Jan–E Apr; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-waldbaumlaeufer",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Waldbaumläufer",
+    "spanne": [
+      70,
+      100
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "M Mär bis A Apr; weitere Hauptgesangsphase E Mai–A Jun; gesamte Gesangszeit einschließlich schwachem Gesang: A Jan–M Jun, A Sep–E Nov; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-waldlaubsaenger",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Waldlaubsänger",
+    "spanne": [
+      111,
+      161
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "E Apr bis A Jun; gesamte Gesangszeit einschließlich schwachem Gesang: A Apr–E Jul; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-waldohreule",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Waldohreule",
+    "spanne": [
+      60,
+      120
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "A Mär bis E Apr; gesamte Gesangszeit einschließlich schwachem Gesang: E Jan–A Mai; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-weidenmeise",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Weidenmeise",
+    "spanne": [
+      60,
+      120
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "A Mär bis E Apr; gesamte Gesangszeit einschließlich schwachem Gesang: A Jan–E Okt; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-wintergoldhaehnchen",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Wintergoldhähnchen",
+    "spanne": [
+      70,
+      161
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "M Mär bis A Jun; weitere Hauptgesangsphase A Jul–E Jul; gesamte Gesangszeit einschließlich schwachem Gesang: A Feb–E Jul; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-zaunkoenig",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Zaunkönig",
+    "spanne": [
+      60,
+      151
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "A Mär bis E Mai; gesamte Gesangszeit einschließlich schwachem Gesang: A Jan–E Dez; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-hauptgesang-zilpzalp",
+    "groesse": "Hauptgesangszeit (bei Spechten Trommeln/Rufe), Zilpzalp",
+    "spanne": [
+      91,
+      151
+    ],
+    "einheit": "Tag im Jahr",
+    "geltung": "Nordrhein-Westfalen (nach Fünfstück 2014)",
+    "quelle": "lanuv-2016-arbeitsanleitung-revierkartierung",
+    "fundstelle": "artspezifische Zeitleiste, Zeile Gesang (dunkelgrün), eigene Auslesung",
+    "status": "schaetzung",
+    "anmerkung": "A Apr bis E Mai; gesamte Gesangszeit einschließlich schwachem Gesang: M Mär–E Mai; Bedeutung der Farbstufen ohne Legende gedeutet"
+  },
+  {
+    "id": "kl-vogel-auftreten-fitis-thueringen",
+    "groesse": "Zeitraum des Auftretens in Thüringen (früheste bis späteste Feststellungen), Fitis",
+    "spanne": [
+      70,
+      324
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Fitis",
+    "status": "belegt",
+    "anmerkung": "M Mär bis M Nov; Randwerte, nicht mittlere Ankunft"
+  },
+  {
+    "id": "kl-vogel-auftreten-waldlaubsaenger-thueringen",
+    "groesse": "Zeitraum des Auftretens in Thüringen (früheste bis späteste Feststellungen), Waldlaubsänger",
+    "spanne": [
+      80,
+      273
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Waldlaubsänger",
+    "status": "belegt",
+    "anmerkung": "E Mär bis E Sep; Randwerte, nicht mittlere Ankunft"
+  },
+  {
+    "id": "kl-vogel-auftreten-moenchsgrasmuecke-thueringen",
+    "groesse": "Zeitraum des Auftretens in Thüringen (früheste bis späteste Feststellungen), Mönchsgrasmücke",
+    "spanne": [
+      70,
+      334
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Mönchsgrasmücke",
+    "status": "belegt",
+    "anmerkung": "M Mär bis E Nov; Randwerte, nicht mittlere Ankunft"
+  },
+  {
+    "id": "kl-vogel-auftreten-gartengrasmuecke-thueringen",
+    "groesse": "Zeitraum des Auftretens in Thüringen (früheste bis späteste Feststellungen), Gartengrasmücke",
+    "spanne": [
+      91,
+      334
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Gartengrasmücke",
+    "status": "belegt",
+    "anmerkung": "A Apr bis E Nov; Randwerte, nicht mittlere Ankunft"
+  },
+  {
+    "id": "kl-vogel-auftreten-baumpieper-thueringen",
+    "groesse": "Zeitraum des Auftretens in Thüringen (früheste bis späteste Feststellungen), Baumpieper",
+    "spanne": [
+      70,
+      314
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Baumpieper",
+    "status": "belegt",
+    "anmerkung": "M Mär bis A Nov; Randwerte, nicht mittlere Ankunft"
+  },
+  {
+    "id": "kl-vogel-auftreten-trauerschnaepper-thueringen",
+    "groesse": "Zeitraum des Auftretens in Thüringen (früheste bis späteste Feststellungen), Trauerschnäpper",
+    "spanne": [
+      70,
+      324
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Trauerschnäpper",
+    "status": "belegt",
+    "anmerkung": "M Mär bis M Nov; Randwerte, nicht mittlere Ankunft"
+  },
+  {
+    "id": "kl-vogel-auftreten-zwergschnaepper-thueringen",
+    "groesse": "Zeitraum des Auftretens in Thüringen (früheste bis späteste Feststellungen), Zwergschnäpper",
+    "spanne": [
+      111,
+      283
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Zwergschnäpper",
+    "status": "belegt",
+    "anmerkung": "E Apr bis A Okt; Randwerte, nicht mittlere Ankunft"
+  },
+  {
+    "id": "kl-vogel-auftreten-nachtigall-thueringen",
+    "groesse": "Zeitraum des Auftretens in Thüringen (früheste bis späteste Feststellungen), Nachtigall",
+    "spanne": [
+      101,
+      283
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Nachtigall",
+    "status": "belegt",
+    "anmerkung": "M Apr bis A Okt; Randwerte, nicht mittlere Ankunft"
+  },
+  {
+    "id": "kl-vogel-auftreten-kuckuck-thueringen",
+    "groesse": "Zeitraum des Auftretens in Thüringen (früheste bis späteste Feststellungen), Kuckuck",
+    "spanne": [
+      91,
+      314
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Kuckuck",
+    "status": "belegt",
+    "anmerkung": "A Apr bis A Nov; Randwerte, nicht mittlere Ankunft; Ankunft meist Ende April"
+  },
+  {
+    "id": "kl-vogel-auftreten-pirol-thueringen",
+    "groesse": "Zeitraum des Auftretens in Thüringen (früheste bis späteste Feststellungen), Pirol",
+    "spanne": [
+      101,
+      314
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Pirol",
+    "status": "belegt",
+    "anmerkung": "M Apr bis A Nov; Randwerte, nicht mittlere Ankunft"
+  },
+  {
+    "id": "kl-vogel-auftreten-ziegenmelker-thueringen",
+    "groesse": "Zeitraum des Auftretens in Thüringen (früheste bis späteste Feststellungen), Ziegenmelker",
+    "spanne": [
+      101,
+      304
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Ziegenmelker",
+    "status": "belegt",
+    "anmerkung": "M Apr bis E Okt; Randwerte, nicht mittlere Ankunft"
+  },
+  {
+    "id": "kl-vogel-auftreten-wespenbussard-thueringen",
+    "groesse": "Zeitraum des Auftretens in Thüringen (früheste bis späteste Feststellungen), Wespenbussard",
+    "spanne": [
+      91,
+      304
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Wespenbussard",
+    "status": "belegt",
+    "anmerkung": "A Apr bis E Okt; Randwerte, nicht mittlere Ankunft"
+  },
+  {
+    "id": "kl-vogel-auftreten-schwarzstorch-thueringen",
+    "groesse": "Zeitraum des Auftretens in Thüringen (früheste bis späteste Feststellungen), Schwarzstorch",
+    "spanne": [
+      42,
+      324
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Schwarzstorch",
+    "status": "belegt",
+    "anmerkung": "M Feb bis M Nov; Randwerte, nicht mittlere Ankunft"
+  },
+  {
+    "id": "kl-vogel-auftreten-grauschnaepper-thueringen",
+    "groesse": "Zeitraum des Auftretens in Thüringen (früheste bis späteste Feststellungen), Grauschnäpper",
+    "spanne": [
+      101,
+      304
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Grauschnäpper",
+    "status": "belegt",
+    "anmerkung": "M Apr bis E Okt; Randwerte, nicht mittlere Ankunft"
+  },
+  {
+    "id": "kl-vogel-auftreten-gartenrotschwanz-thueringen",
+    "groesse": "Zeitraum des Auftretens in Thüringen (früheste bis späteste Feststellungen), Gartenrotschwanz",
+    "spanne": [
+      80,
+      314
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Gartenrotschwanz",
+    "status": "belegt",
+    "anmerkung": "E Mär bis A Nov; Randwerte, nicht mittlere Ankunft"
+  },
+  {
+    "id": "kl-vogel-auftreten-turteltaube-thueringen",
+    "groesse": "Zeitraum des Auftretens in Thüringen (früheste bis späteste Feststellungen), Turteltaube",
+    "spanne": [
+      101,
+      283
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Turteltaube",
+    "status": "belegt",
+    "anmerkung": "M Apr bis A Okt; Randwerte, nicht mittlere Ankunft"
+  },
+  {
+    "id": "kl-vogel-heimzug-zilpzalp-thueringen",
+    "groesse": "Hauptdurchzug im Frühjahr in Thüringen, Zilpzalp",
+    "spanne": [
+      91,
+      130
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Zilpzalp",
+    "status": "belegt",
+    "anmerkung": "A Apr bis A Mai („Dz. vor allem“)"
+  },
+  {
+    "id": "kl-vogel-heimzug-rotkehlchen-thueringen",
+    "groesse": "Hauptdurchzug im Frühjahr in Thüringen, Rotkehlchen",
+    "spanne": [
+      70,
+      130
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Rotkehlchen",
+    "status": "belegt",
+    "anmerkung": "M Mär bis A Mai („Dz. vor allem“)"
+  },
+  {
+    "id": "kl-vogel-heimzug-singdrossel-thueringen",
+    "groesse": "Hauptdurchzug im Frühjahr in Thüringen, Singdrossel",
+    "spanne": [
+      70,
+      120
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Singdrossel",
+    "status": "belegt",
+    "anmerkung": "M Mär bis E Apr („Dz. vor allem“)"
+  },
+  {
+    "id": "kl-vogel-heimzug-waldschnepfe-thueringen",
+    "groesse": "Hauptdurchzug im Frühjahr in Thüringen, Waldschnepfe",
+    "spanne": [
+      60,
+      120
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Waldschnepfe",
+    "status": "belegt",
+    "anmerkung": "A Mär bis E Apr („Dz. vor allem“)"
+  },
+  {
+    "id": "kl-vogel-heimzug-buchfink-thueringen",
+    "groesse": "Hauptdurchzug im Frühjahr in Thüringen, Buchfink",
+    "spanne": [
+      60,
+      110
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Buchfink",
+    "status": "belegt",
+    "anmerkung": "A Mär bis M Apr („Dz. vor allem“)"
+  },
+  {
+    "id": "kl-vogel-heimzug-heckenbraunelle-thueringen",
+    "groesse": "Hauptdurchzug im Frühjahr in Thüringen, Heckenbraunelle",
+    "spanne": [
+      60,
+      110
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Heckenbraunelle",
+    "status": "belegt",
+    "anmerkung": "A Mär bis M Apr („Dz. vor allem“)"
+  },
+  {
+    "id": "kl-vogel-heimzug-misteldrossel-thueringen",
+    "groesse": "Hauptdurchzug im Frühjahr in Thüringen, Misteldrossel",
+    "spanne": [
+      60,
+      100
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Misteldrossel",
+    "status": "belegt",
+    "anmerkung": "A Mär bis A Apr („Dz. vor allem“)"
+  },
+  {
+    "id": "kl-vogel-heimzug-sommergoldhaehnchen-thueringen",
+    "groesse": "Hauptdurchzug im Frühjahr in Thüringen, Sommergoldhähnchen",
+    "spanne": [
+      80,
+      130
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Sommergoldhähnchen",
+    "status": "belegt",
+    "anmerkung": "E Mär bis A Mai („Dz. vor allem“)"
+  },
+  {
+    "id": "kl-vogel-heimzug-hohltaube-thueringen",
+    "groesse": "Hauptdurchzug im Frühjahr in Thüringen, Hohltaube",
+    "spanne": [
+      60,
+      120
+    ],
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Hohltaube",
+    "status": "belegt",
+    "anmerkung": "A Mär bis E Apr („Dz. vor allem“)"
+  },
+  {
+    "id": "kl-vogel-hoehenverzoegerung-ankunft-brocken",
+    "groesse": "Verspätung der Ankunft von Zugvögeln in der Hochlage gegenüber dem Vorland",
+    "wert": 5,
+    "einheit": "Wochen",
+    "bezugsjahr": 1996,
+    "geltung": "Harz, Brocken 800–1.120 m",
+    "quelle": "hellmann-1998-brockenurwald-voegel",
+    "fundstelle": "S. 117",
+    "status": "belegt",
+    "anmerkung": "Baumpieper, Zilpzalp, Gartenrotschwanz ab Mitte Mai, Mönchsgrasmücke im Juni"
+  },
+  {
+    "id": "kl-vogel-waldkauz-dichte-hainich",
+    "groesse": "Revierdichte Waldkauz im Nationalpark Hainich",
+    "wert": 39.5,
+    "einheit": "Reviere je 100 km²",
+    "bezugsjahr": 2002,
+    "geltung": "Nationalpark Hainich (76 km²)",
+    "quelle": "rost-grimm-2004-artenliste-voegel-thueringen",
+    "fundstelle": "Artkapitel Waldkauz",
+    "status": "belegt",
+    "anmerkung": "nach J. Blank"
+  },
+  {
+    "id": "kl-vogel-regen-morgengesang-rotkehlchen",
+    "groesse": "Wirkung von Regen auf die Wahrscheinlichkeit des Morgengesangs, Rotkehlchen",
+    "wert": -0.7,
+    "einheit": "Log-Odds (Regentag gegenüber trockenem Tag)",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, Wald, Januar bis April",
+    "quelle": "da-silva-2015-lichtverschmutzung-gesangsphaenologie",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "p = 0,007; Faktor auf die Chance = e hoch Schätzwert (z. B. −1,4 ≈ 0,25)"
+  },
+  {
+    "id": "kl-vogel-regen-morgengesang-amsel",
+    "groesse": "Wirkung von Regen auf die Wahrscheinlichkeit des Morgengesangs, Amsel",
+    "wert": -1.4,
+    "einheit": "Log-Odds (Regentag gegenüber trockenem Tag)",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, Wald, Januar bis April",
+    "quelle": "da-silva-2015-lichtverschmutzung-gesangsphaenologie",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "p = <0,001; Faktor auf die Chance = e hoch Schätzwert (z. B. −1,4 ≈ 0,25)"
+  },
+  {
+    "id": "kl-vogel-regen-morgengesang-singdrossel",
+    "groesse": "Wirkung von Regen auf die Wahrscheinlichkeit des Morgengesangs, Singdrossel",
+    "wert": -0.4,
+    "einheit": "Log-Odds (Regentag gegenüber trockenem Tag)",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, Wald, Januar bis April",
+    "quelle": "da-silva-2015-lichtverschmutzung-gesangsphaenologie",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "p = 0,2 (nicht signifikant); Faktor auf die Chance = e hoch Schätzwert (z. B. −1,4 ≈ 0,25)"
+  },
+  {
+    "id": "kl-vogel-regen-morgengesang-kohlmeise",
+    "groesse": "Wirkung von Regen auf die Wahrscheinlichkeit des Morgengesangs, Kohlmeise",
+    "wert": -1.4,
+    "einheit": "Log-Odds (Regentag gegenüber trockenem Tag)",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, Wald, Januar bis April",
+    "quelle": "da-silva-2015-lichtverschmutzung-gesangsphaenologie",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "p = <0,001; Faktor auf die Chance = e hoch Schätzwert (z. B. −1,4 ≈ 0,25)"
+  },
+  {
+    "id": "kl-vogel-regen-morgengesang-blaumeise",
+    "groesse": "Wirkung von Regen auf die Wahrscheinlichkeit des Morgengesangs, Blaumeise",
+    "wert": -1.0,
+    "einheit": "Log-Odds (Regentag gegenüber trockenem Tag)",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, Wald, Januar bis April",
+    "quelle": "da-silva-2015-lichtverschmutzung-gesangsphaenologie",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "p = <0,001; Faktor auf die Chance = e hoch Schätzwert (z. B. −1,4 ≈ 0,25)"
+  },
+  {
+    "id": "kl-vogel-regen-morgengesang-buchfink",
+    "groesse": "Wirkung von Regen auf die Wahrscheinlichkeit des Morgengesangs, Buchfink",
+    "wert": -1.3,
+    "einheit": "Log-Odds (Regentag gegenüber trockenem Tag)",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, Wald, Januar bis April",
+    "quelle": "da-silva-2015-lichtverschmutzung-gesangsphaenologie",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "p = <0,001; Faktor auf die Chance = e hoch Schätzwert (z. B. −1,4 ≈ 0,25)"
+  },
+  {
+    "id": "kl-laut-rothirsch-brunft-dauer",
+    "groesse": "Dauer der Rothirschbrunft (Röhrperiode)",
+    "spanne": [
+      35,
+      56
+    ],
+    "einheit": "Tage",
+    "bezugsjahr": 2016,
+    "geltung": "Russland, 5 Bestände (2 davon deutscher Herkunft)",
+    "quelle": "rusin-2021-roehrdynamik-rothirsch",
+    "fundstelle": "S. 49–50, Tab. 2",
+    "status": "schaetzung",
+    "anmerkung": "Brjansk (wild, ungefüttert) 35–39 Tage, Belgorod/Kostroma/Chabarowsk 51–56 Tage; Aufnahmejahre je Bestand verschieden (2015–2017; Belgorod und Brjansk 2016)."
+  },
+  {
+    "id": "kl-laut-rothirsch-aktive-phase-dauer",
+    "groesse": "Dauer der aktiven Brunftphase Rothirsch",
+    "wert": 21,
+    "einheit": "Tage",
+    "bezugsjahr": 2016,
+    "geltung": "Russland, 5 Bestände",
+    "quelle": "rusin-2021-roehrdynamik-rothirsch",
+    "fundstelle": "S. 50",
+    "status": "schaetzung",
+    "anmerkung": "etwa drei Wochen, Beginn 8.–19. September; Übertragung auf Thüringen sinngemäß"
+  },
+  {
+    "id": "kl-laut-rothirsch-roehrrate-mittel-wild",
+    "groesse": "Mittlere Röhrrate über die Brunft, Wildbestand ohne bzw. mit wenig Fütterung",
+    "spanne": [
+      51,
+      117
+    ],
+    "einheit": "Rufe/h",
+    "bezugsjahr": 2016,
+    "geltung": "Brjansk, Kostroma (Russland)",
+    "quelle": "rusin-2021-roehrdynamik-rothirsch",
+    "fundstelle": "S. 50",
+    "status": "schaetzung",
+    "anmerkung": "gefütterter Bestand Belgorod 319–377, fernöstliche Unterarten 4–15 Rufe/h"
+  },
+  {
+    "id": "kl-laut-rothirsch-roehren-stille-tagesfenster",
+    "groesse": "Tagesfenster nahezu ohne Röhren (frei lebende Bestände)",
+    "spanne": [
+      10,
+      18
+    ],
+    "einheit": "Uhr (Ortszeit)",
+    "bezugsjahr": 2016,
+    "geltung": "Russland, 4 frei lebende Bestände",
+    "quelle": "rusin-2021-roehrdynamik-rothirsch",
+    "fundstelle": "S. 51, S. 54, Abb. 4",
+    "status": "schaetzung",
+    "anmerkung": "Maximum 1–3 Uhr bzw. 5–6 Uhr; Nebengipfel vor Sonnenaufgang und 19–21 Uhr"
+  },
+  {
+    "id": "kl-laut-rothirsch-roehrrate-max",
+    "groesse": "Röhrrate eines erregten Rothirschs, Höchstwert",
+    "wert": 500,
+    "einheit": "Rufe/h",
+    "bezugsjahr": null,
+    "geltung": "Alpen",
+    "quelle": "dragesco-2002-rothirsch-waldwissen",
+    "fundstelle": "Abschnitt Fortpflanzung",
+    "status": "schaetzung",
+    "anmerkung": "Populärfachliche Angabe ohne Messmethode"
+  },
+  {
+    "id": "kl-laut-rothirsch-brunft-hauptmonate",
+    "groesse": "Brunftzeit Rothirsch (Hauptzeit)",
+    "spanne": [
+      9,
+      10
+    ],
+    "einheit": "Monat",
+    "bezugsjahr": null,
+    "geltung": "Alpen",
+    "quelle": "dragesco-2002-rothirsch-waldwissen",
+    "fundstelle": "Abschnitt Fortpflanzung",
+    "status": "belegt",
+    "anmerkung": "Mitte September bis Mitte Oktober, Hauptphase erste Oktoberwoche; Norddeutschland: Röhren ab 1. September, Ende Ende Oktober (dws-2026-pm-hirschbrunft)"
+  },
+  {
+    "id": "kl-laut-damhirsch-rufrate-max",
+    "groesse": "Rufrate brunftiger Damhirsche auf dem Höhepunkt",
+    "wert": 3000,
+    "einheit": "Rufe/h",
+    "bezugsjahr": 2004,
+    "geltung": "Irland (Phoenix Park Dublin)",
+    "quelle": "sciencedaily-2009-damhirsch-rufe",
+    "fundstelle": "Pressebericht",
+    "status": "schaetzung",
+    "anmerkung": "'mehr als 3000'; Sekundärbericht zu Vannoni & McElligott 2009; Brunft im Oktober, Paarungsgipfel Ende Oktober"
+  },
+  {
+    "id": "kl-laut-reh-brunft-monate",
+    "groesse": "Paarungszeit Reh (Bellen der Böcke, Fiepen)",
+    "spanne": [
+      7,
+      8
+    ],
+    "einheit": "Monat",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland",
+    "quelle": "sdw-2020-tierfaltblatt-reh",
+    "fundstelle": "S. 2",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "kl-laut-fuchs-ranz-monate",
+    "groesse": "Ranzzeit Rotfuchs (Ranzbellen)",
+    "spanne": [
+      12,
+      14
+    ],
+    "einheit": "Monat (fortlaufend gezählt: 13 = Januar, 14 = Februar des Folgejahres)",
+    "bezugsjahr": null,
+    "geltung": "Sachsen-Anhalt",
+    "quelle": "hdw-lsa-2026-rotfuchs",
+    "fundstelle": "Folie Fortpflanzung",
+    "status": "belegt",
+    "anmerkung": "Dezember bis Februar"
+  },
+  {
+    "id": "kl-laut-luchs-ranzrufe-monate",
+    "groesse": "Hauptzeit der Luchsrufe (Ranz)",
+    "spanne": [
+      2,
+      4
+    ],
+    "einheit": "Monat",
+    "bezugsjahr": 2021,
+    "geltung": "Bayern/Deutschland",
+    "quelle": "wwf-2021-luchs-im-revier",
+    "fundstelle": "S. 14",
+    "status": "belegt",
+    "anmerkung": "meist Dämmerung oder Nacht; andere Infoblätter nennen Februar/März"
+  },
+  {
+    "id": "kl-laut-wolf-aktivitaet-anteil",
+    "groesse": "Anteil aktiver Zeit frei lebender Wölfe",
+    "wert": 45.2,
+    "einheit": "%",
+    "bezugsjahr": 1999,
+    "geltung": "Białowieża (Polen)",
+    "quelle": "theuerkauf-2003-wolf-tagesaktivitaet",
+    "fundstelle": "Abstract, S. 243",
+    "status": "belegt",
+    "anmerkung": "Gipfel in Morgen- und Abenddämmerung; Monatsmittel am höchsten im August und Februar/März"
+  },
+  {
+    "id": "kl-laut-laubfrosch-rufhoehepunkt-monate",
+    "groesse": "Höhepunkt der Rufaktivität Laubfrosch",
+    "spanne": [
+      4,
+      5
+    ],
+    "einheit": "Monat",
+    "bezugsjahr": 2009,
+    "geltung": "Thüringen",
+    "quelle": "tlug-2009-artensteckbrief-laubfrosch",
+    "fundstelle": "S. 2",
+    "status": "belegt",
+    "anmerkung": "erste Rufe ausnahmsweise ab Mitte März; Hauptlaichzeit Mai–Juni; Herbstrufer bis Ende Oktober/Anfang November"
+  },
+  {
+    "id": "kl-laut-laubfrosch-wanderschwelle-temperatur",
+    "groesse": "Temperatur, ab der Laubfrösche zum Laichgewässer wandern",
+    "wert": 10,
+    "einheit": "°C",
+    "bezugsjahr": 2009,
+    "geltung": "Thüringen",
+    "quelle": "tlug-2009-artensteckbrief-laubfrosch",
+    "fundstelle": "S. 2",
+    "status": "belegt",
+    "anmerkung": "bei Feuchtigkeit, ab Ende Februar möglich"
+  },
+  {
+    "id": "kl-laut-laubfrosch-rufrate",
+    "groesse": "Ruffolge Laubfrosch",
+    "spanne": [
+      4,
+      6
+    ],
+    "einheit": "Rufe/s",
+    "bezugsjahr": 2009,
+    "geltung": "Thüringen",
+    "quelle": "tlug-2009-artensteckbrief-laubfrosch",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "kl-laut-laubfrosch-rufer-grossvorkommen",
+    "groesse": "Ruferzahl, ab der ein Laubfroschvorkommen als Großvorkommen gilt",
+    "spanne": [
+      20,
+      200
+    ],
+    "einheit": "Rufer",
+    "bezugsjahr": 2009,
+    "geltung": "Thüringen",
+    "quelle": "tlug-2009-artensteckbrief-laubfrosch",
+    "fundstelle": "S. 3",
+    "status": "belegt",
+    "anmerkung": "meist bis 20 Rufer je Vorkommen"
+  },
+  {
+    "id": "kl-laut-grasfrosch-laichschwelle-temperatur",
+    "groesse": "Temperatur, ab der der Grasfrosch laicht",
+    "wert": 5,
+    "einheit": "°C",
+    "bezugsjahr": 2019,
+    "geltung": "Hessen",
+    "quelle": "hlnug-2019-artensteckbrief-grasfrosch",
+    "fundstelle": "S. 2",
+    "status": "belegt",
+    "anmerkung": "oft schon im Februar bei feuchter Witterung"
+  },
+  {
+    "id": "kl-laut-grasfrosch-laichzeit-monate",
+    "groesse": "Laichzeit Grasfrosch",
+    "spanne": [
+      2,
+      4
+    ],
+    "einheit": "Monat",
+    "bezugsjahr": 2019,
+    "geltung": "Hessen",
+    "quelle": "hlnug-2019-artensteckbrief-grasfrosch",
+    "fundstelle": "S. 4",
+    "status": "belegt",
+    "anmerkung": "Mitte/Ende Februar bis Anfang April"
+  },
+  {
+    "id": "kl-laut-springfrosch-laichzeit-monate",
+    "groesse": "Laichzeit Springfrosch",
+    "spanne": [
+      2,
+      3
+    ],
+    "einheit": "Monat",
+    "bezugsjahr": 2003,
+    "geltung": "Hessen",
+    "quelle": "bobbe-2003-artensteckbrief-springfrosch",
+    "fundstelle": "S. 2",
+    "status": "belegt",
+    "anmerkung": "Mitte Februar bis Mitte März; leise Rufe"
+  },
+  {
+    "id": "kl-laut-erdkroete-wanderschwelle-temperatur",
+    "groesse": "Temperatur, ab der Erdkröten am zügigsten wandern",
+    "wert": 5,
+    "einheit": "°C",
+    "bezugsjahr": 2003,
+    "geltung": "Schweiz",
+    "quelle": "karch-2003-erdkroete",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "nach Einbruch der Dunkelheit bei Regen"
+  },
+  {
+    "id": "kl-laut-erdkroete-laichzeit-dauer",
+    "groesse": "Aufenthalt der Erdkröten am Laichgewässer",
+    "spanne": [
+      2,
+      3
+    ],
+    "einheit": "Wochen",
+    "bezugsjahr": 2003,
+    "geltung": "Schweiz",
+    "quelle": "karch-2003-erdkroete",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "im März oder April"
+  },
+  {
+    "id": "kl-laut-kreuzkroete-hoerweite",
+    "groesse": "Hörweite des Kreuzkröten-Paarungsrufs",
+    "wert": 2,
+    "einheit": "km",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hlnug-2020-artensteckbrief-kreuzkroete",
+    "fundstelle": "S. 2",
+    "status": "belegt",
+    "anmerkung": "'mehr als 2 km'"
+  },
+  {
+    "id": "kl-laut-kreuzkroete-erfassungszeit-monate",
+    "groesse": "Ruf- und Laichzeit Kreuzkröte (Erfassungszeitraum)",
+    "spanne": [
+      4,
+      7
+    ],
+    "einheit": "Monat",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hlnug-2020-artensteckbrief-kreuzkroete",
+    "fundstelle": "S. 4",
+    "status": "belegt",
+    "anmerkung": "feststellbar Mitte April bis Mitte September (S. 2)"
+  },
+  {
+    "id": "kl-laut-gelbbauchunke-fortpflanzung-monate",
+    "groesse": "Fortpflanzungs- und Rufzeit Gelbbauchunke",
+    "spanne": [
+      4,
+      8
+    ],
+    "einheit": "Monat",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hlnug-2020-artensteckbrief-gelbbauchunke",
+    "fundstelle": "S. 2",
+    "status": "belegt",
+    "anmerkung": "Auslöser: Wassertemperatur, ergiebiger Regen, steigender Wasserstand"
+  },
+  {
+    "id": "kl-laut-wasserfroesche-paarung-monate",
+    "groesse": "Paarungs- und Chorzeit Wasserfrösche",
+    "spanne": [
+      4,
+      7
+    ],
+    "einheit": "Monat",
+    "bezugsjahr": 2003,
+    "geltung": "Schweiz",
+    "quelle": "karch-2003-wasserfroesche",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "Ende April bis Anfang Juli, Höhepunkt Mai/Juni"
+  },
+  {
+    "id": "kl-laut-heupferd-hoerweite",
+    "groesse": "Hörweite des Großen Grünen Heupferds",
+    "wert": 50,
+    "einheit": "m",
+    "bezugsjahr": null,
+    "geltung": "Deutschland",
+    "quelle": "nabu-2026-heuschrecken-beobachten",
+    "fundstelle": "Abschnitt nachts singende Arten",
+    "status": "schaetzung",
+    "anmerkung": "Verbandsangabe"
+  },
+  {
+    "id": "kl-laut-heuschrecken-gesang-hauptmonat",
+    "groesse": "Monat, in dem fast alle Heuschreckenarten singen",
+    "wert": 8,
+    "einheit": "Monat",
+    "bezugsjahr": null,
+    "geltung": "Deutschland",
+    "quelle": "nabu-2026-heuschrecken-beobachten",
+    "fundstelle": "Abschnitt Zeitpunkt",
+    "status": "schaetzung",
+    "anmerkung": "Aktivität April bis Oktober"
+  },
+  {
+    "id": "kl-laut-waldgrille-aktivitaet-monate",
+    "groesse": "Aktivitätszeit Waldgrille",
+    "spanne": [
+      4,
+      11
+    ],
+    "einheit": "Monat",
+    "bezugsjahr": 1988,
+    "geltung": "Thüringen (Saaletal)",
+    "quelle": "koehler-samietz-2006-waldgrille",
+    "fundstelle": "Abstract, S. 183",
+    "status": "belegt",
+    "anmerkung": "Ende April bis Mitte November, Gipfel August/September; Imagines ab Mitte August"
+  },
+  {
+    "id": "kl-laut-waldgrille-winteraktivitaet-schwelle",
+    "groesse": "Temperatur, ab der Waldgrillen im Winter aktiv werden",
+    "wert": 3,
+    "einheit": "°C",
+    "bezugsjahr": null,
+    "geltung": "Thüringen, Sachsen",
+    "quelle": "koehler-harzdorf-2011-waldgrille-winter",
+    "fundstelle": "Abstract, S. 79",
+    "status": "belegt",
+    "anmerkung": "Aktivität, nicht Gesang"
+  },
+  {
+    "id": "kl-laut-bergsingzikade-frequenz",
+    "groesse": "Gesangsfrequenz der Bergsingzikaden (Cicadetta spp.)",
+    "spanne": [
+      12,
+      18
+    ],
+    "einheit": "kHz",
+    "bezugsjahr": 2010,
+    "geltung": "Mitteldeutschland",
+    "quelle": "meineke-2012-bergsingzikaden",
+    "fundstelle": "S. 133, S. 135",
+    "status": "belegt",
+    "anmerkung": "C. cantilatrix 13–14 kHz, C. brevipennis 13–18 kHz; Ältere hören über 12 kHz meist nicht"
+  },
+  {
+    "id": "kl-laut-abendsegler-balzruf-beginn",
+    "groesse": "Beginn der Balzrufe des Großen Abendseglers aus Baumhöhlen",
+    "wert": 8,
+    "einheit": "Monat",
+    "bezugsjahr": 2004,
+    "geltung": "Würzburg",
+    "quelle": "wenger-2005-abendsegler-balzquartiere",
+    "fundstelle": "S. 181–183",
+    "status": "belegt",
+    "anmerkung": "teilweise unter 16 kHz und als Fiepen hörbar (Abb. 4)"
+  },
+  {
+    "id": "kl-laut-wind-fichte-spektrumgipfel",
+    "groesse": "Spektrumgipfel des Windrauschens am Fichtenrand",
+    "wert": 400,
+    "einheit": "Hz",
+    "bezugsjahr": 2006,
+    "geltung": "Schweden",
+    "quelle": "bolin-2006-vegetationsgeraeusch-wind",
+    "fundstelle": "Aufsatz A, Messort Edge of spruces",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "kl-laut-wind-birke-kahl-spektrumgipfel",
+    "groesse": "Spektrumgipfel des Windrauschens unbelaubter Birken",
+    "spanne": [
+      300,
+      600
+    ],
+    "einheit": "Hz",
+    "bezugsjahr": 2006,
+    "geltung": "Schweden",
+    "quelle": "bolin-2006-vegetationsgeraeusch-wind",
+    "fundstelle": "Aufsatz A, Abschnitt 2.2.1",
+    "status": "belegt",
+    "anmerkung": "zwei Gipfel bei etwa 300 und 600 Hz"
+  },
+  {
+    "id": "kl-laut-wind-vegetation-pegel",
+    "groesse": "Schallpegel des Vegetationsrauschens bei etwa 5–6 m/s Wind",
+    "spanne": [
+      47.2,
+      59.5
+    ],
+    "einheit": "dB(A)",
+    "bezugsjahr": 2006,
+    "geltung": "Schweden, 3 Waldstandorte",
+    "quelle": "bolin-2006-vegetationsgeraeusch-wind",
+    "fundstelle": "Aufsatz B, Tab. 1",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "kl-laut-motorsaege-schallpegel",
+    "groesse": "Schallpegel von Motorsägen (Herstellerangabe bzw. gemessen, am Bediener)",
+    "spanne": [
+      106,
+      112.3
+    ],
+    "einheit": "dB(A)",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland",
+    "quelle": "topagrar-2022-motorsaege-laerm",
+    "fundstelle": "Meldung",
+    "status": "belegt",
+    "anmerkung": "früher 106–108 dB(A) deklariert, schwere Fällsäge 112,3 dB(A); SVLFG-Schwelle 107 dB(A)"
+  },
+  {
+    "id": "kl-laut-harvester-kabine-schallpegel",
+    "groesse": "Schallpegel in der Harvesterkabine während der Arbeit",
+    "spanne": [
+      53.6,
+      95.3
+    ],
+    "einheit": "dB(A)",
+    "bezugsjahr": 2017,
+    "geltung": "Slowenien (Karst)",
+    "quelle": "poje-2019-harvester-laerm",
+    "fundstelle": "S. 142",
+    "status": "belegt",
+    "anmerkung": "Kabine, nicht Außenpegel"
+  },
+  {
+    "id": "kl-laut-wald-zusatzdaempfung",
+    "groesse": "Zusätzliche Schalldämpfung durch Bäume (tiefe Frequenzen)",
+    "wert": 4,
+    "einheit": "dB/100 m",
+    "bezugsjahr": 2011,
+    "geltung": "Tharandter Wald (Sachsen), Fichtenaltbestand",
+    "quelle": "ziemann-2016-schallausbreitung-tharandter-wald",
+    "fundstelle": "Abstract, S. 327",
+    "status": "belegt",
+    "anmerkung": "Modell und Messung 40–125 Hz"
+  },
+  {
+    "id": "kl-laut-schall-nacht-mittag-abweichung",
+    "groesse": "Abweichung des Pegels vom Tagesmittel: Mitternacht bzw. Mittag",
+    "spanne": [
+      -2.2,
+      1.3
+    ],
+    "einheit": "dB",
+    "bezugsjahr": 2011,
+    "geltung": "Tharandter Wald (Sachsen)",
+    "quelle": "ziemann-2016-schallausbreitung-tharandter-wald",
+    "fundstelle": "S. 334–335, Abb. 6–7",
+    "status": "belegt",
+    "anmerkung": "nachts bis +1,3 dB (Inversion), mittags bis −2,2 dB; wolkenloser Tag, tiefe Frequenzen"
+  },
+  {
+    "id": "kl-laut-laerm-reaktionsschwelle-landtiere",
+    "groesse": "Lärmpegel, ab dem Reaktionen von Landtieren dokumentiert sind",
+    "wert": 40,
+    "einheit": "dB(A)",
+    "bezugsjahr": 2013,
+    "geltung": "Literaturübersicht 1990–2013",
+    "quelle": "shannon-2016-laerm-wildtiere",
+    "fundstelle": "Abstract",
+    "status": "belegt",
+    "anmerkung": "20 % der Arbeiten fanden Wirkungen unter 50 dB(A)"
+  },
+  {
+    "id": "kl-mon-birdnet-30-klassen",
+    "groesse": "Klassenzahl BirdNET 3.0 (BirdNET+ V3.0 Global 12K)",
+    "wert": 11725,
+    "einheit": "Klassen",
+    "bezugsjahr": 2026,
+    "geltung": "weltweit",
+    "quelle": "birdnet-team-2026-birdnet-analyzer",
+    "fundstelle": "README, Abschnitt Models; Dokumentation Models",
+    "status": "belegt",
+    "anmerkung": "11.709 Arten, davon 9.788 Vögel, plus 16 Geräuschklassen; Modelldateien 3.0.1"
+  },
+  {
+    "id": "kl-mon-birdnet-30-vogelarten",
+    "groesse": "Vogelarten BirdNET 3.0",
+    "wert": 9788,
+    "einheit": "Arten",
+    "bezugsjahr": 2026,
+    "geltung": "weltweit",
+    "quelle": "birdnet-team-2026-birdnet-analyzer",
+    "fundstelle": "README, Abschnitt Models; Zenodo-Datensatz BirdNET+ V3.0",
+    "status": "belegt"
+  },
+  {
+    "id": "kl-mon-birdnet-24-klassen",
+    "groesse": "Klassenzahl BirdNET 2.4",
+    "wert": 6522,
+    "einheit": "Klassen",
+    "bezugsjahr": 2023,
+    "geltung": "weltweit",
+    "quelle": "birdnet-team-2026-birdnet-analyzer",
+    "fundstelle": "README, Abschnitt Models; Dokumentation Models",
+    "status": "belegt",
+    "anmerkung": "6.511 Arten, davon 6.421 Vögel; Juni 2023"
+  },
+  {
+    "id": "kl-mon-birdnet-segmentlaenge",
+    "groesse": "Länge eines Analyseabschnitts BirdNET (2.4 und 3.0)",
+    "wert": 3,
+    "einheit": "s",
+    "bezugsjahr": 2026,
+    "geltung": "weltweit",
+    "quelle": "birdnet-team-2026-birdnet-analyzer",
+    "fundstelle": "Dokumentation Models",
+    "status": "belegt",
+    "anmerkung": "Abtastrate 48 kHz (2.4) bzw. 32 kHz (3.0); Perch 2.0: 5 s bei 32 kHz"
+  },
+  {
+    "id": "kl-mon-birdnet-wabad-ap-30",
+    "groesse": "Mittlere Präzision (average precision) BirdNET 3.0 auf WABAD",
+    "wert": 0.552,
+    "einheit": "Anteil",
+    "bezugsjahr": 2026,
+    "geltung": "weltweit (945 Arten, 66 Orte)",
+    "quelle": "birdnet-team-2026-birdnet-analyzer",
+    "fundstelle": "Dokumentation What's new in 3.0",
+    "status": "schaetzung",
+    "anmerkung": "Herstellerangabe; BirdNET 2.4 auf demselben Datensatz 0,272"
+  },
+  {
+    "id": "kl-mon-birdnet-wabad-ap-24",
+    "groesse": "Mittlere Präzision (average precision) BirdNET 2.4 auf WABAD",
+    "wert": 0.272,
+    "einheit": "Anteil",
+    "bezugsjahr": 2026,
+    "geltung": "weltweit (945 Arten, 66 Orte)",
+    "quelle": "birdnet-team-2026-birdnet-analyzer",
+    "fundstelle": "Dokumentation What's new in 3.0",
+    "status": "schaetzung",
+    "anmerkung": "Herstellerangabe"
+  },
+  {
+    "id": "kl-mon-perch2-klassen",
+    "groesse": "Klassenzahl Perch 2.0",
+    "wert": 14795,
+    "einheit": "Klassen",
+    "bezugsjahr": 2025,
+    "geltung": "weltweit",
+    "quelle": "vanmerrienboer-2026-perch-2",
+    "fundstelle": "Abschnitt 2, Data sources",
+    "status": "belegt",
+    "anmerkung": "14.597 Arten (rund 10.000 Vögel laut Modellkarte), 198 Geräuschklassen"
+  },
+  {
+    "id": "kl-mon-birdnet-24-abdeckung-de",
+    "groesse": "Abdeckung der in Deutschland geführten Vogelarten durch BirdNET 2.4",
+    "wert": 407,
+    "einheit": "Arten (von 527)",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland",
+    "quelle": "fairbairn-2025-birdnet-experten-muenchen",
+    "fundstelle": "Introduction",
+    "status": "belegt",
+    "anmerkung": "Bezug: Artenliste der Deutschen Ornithologen-Gesellschaft, einschließlich seltener Gäste; Angabe der Autoren mit Verweis"
+  },
+  {
+    "id": "kl-mon-birdnet-f1-spanne-muenchen",
+    "groesse": "F1-Wert BirdNET 2.4 gegen Experten je nach Einstellung",
+    "spanne": [
+      0.054,
+      0.837
+    ],
+    "einheit": "F1",
+    "bezugsjahr": 2021,
+    "geltung": "München, ein Stadtstandort, 23 Arten",
+    "quelle": "fairbairn-2025-birdnet-experten-muenchen",
+    "fundstelle": "Results; Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Mittel 0,519; stärkster Einfluss: Konfidenzschwelle"
+  },
+  {
+    "id": "kl-mon-birdnet-f1-minute-optimal",
+    "groesse": "Bester F1-Wert BirdNET 2.4 auf Minutenebene",
+    "wert": 0.62,
+    "einheit": "F1",
+    "bezugsjahr": 2021,
+    "geltung": "München",
+    "quelle": "fairbairn-2025-birdnet-experten-muenchen",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Schwelle 0,54; Präzision 0,70; Recall 0,56"
+  },
+  {
+    "id": "kl-mon-birdnet-f1-datensatz-optimal",
+    "groesse": "Bester F1-Wert BirdNET 2.4 auf Ebene der Gesamtartenliste",
+    "wert": 0.84,
+    "einheit": "F1",
+    "bezugsjahr": 2021,
+    "geltung": "München",
+    "quelle": "fairbairn-2025-birdnet-experten-muenchen",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Schwelle 0,8; Präzision 0,90; Recall 0,78"
+  },
+  {
+    "id": "kl-mon-birdnet-praezision-standard-datensatz",
+    "groesse": "Präzision der Artenliste mit BirdNET-Standardeinstellung (Konfidenz 0,1)",
+    "wert": 0.25,
+    "einheit": "Anteil",
+    "bezugsjahr": 2021,
+    "geltung": "München",
+    "quelle": "fairbairn-2025-birdnet-experten-muenchen",
+    "fundstelle": "Tab. 3; Results",
+    "status": "belegt",
+    "anmerkung": "Recall 1,00; 93 gemeldete statt 23 tatsächlicher Arten"
+  },
+  {
+    "id": "kl-mon-birdnet-europa-praezision-laut",
+    "groesse": "Präzision BirdNET 2.4 je Lautäußerung, Europa (Konfidenz 0,1)",
+    "wert": 0.605,
+    "spanne": [
+      0.543,
+      0.669
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2025,
+    "geltung": "Europa (WABAD, 182 Arten)",
+    "quelle": "funosas-2026-birdnet-weltweite-bewertung",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Spanne = 95-%-Bootstrap-Vertrauensbereich"
+  },
+  {
+    "id": "kl-mon-birdnet-europa-recall-laut",
+    "groesse": "Recall BirdNET 2.4 je Lautäußerung, Europa (Konfidenz 0,1)",
+    "wert": 0.512,
+    "spanne": [
+      0.443,
+      0.572
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2025,
+    "geltung": "Europa (WABAD)",
+    "quelle": "funosas-2026-birdnet-weltweite-bewertung",
+    "fundstelle": "Tab. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "kl-mon-birdnet-europa-praezision-artenliste",
+    "groesse": "Präzision der BirdNET-2.4-Artenliste je Datensatz, Europa (Konfidenz 0,1)",
+    "wert": 0.282,
+    "spanne": [
+      0.243,
+      0.32
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2025,
+    "geltung": "Europa (WABAD)",
+    "quelle": "funosas-2026-birdnet-weltweite-bewertung",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Recall der Artenliste 0,692"
+  },
+  {
+    "id": "kl-mon-birdnet-europa-arten-erkannt",
+    "groesse": "Anteil der annotierten Arten, die BirdNET 2.4 korrekt erkannte, Europa",
+    "wert": 82,
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "Europa (WABAD, 149 von 182 Arten)",
+    "quelle": "funosas-2026-birdnet-weltweite-bewertung",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "nur 1 % der Arten nicht im Artenumfang"
+  },
+  {
+    "id": "kl-mon-birdnet-kontinente-praezision",
+    "groesse": "Präzision BirdNET 2.4 je Lautäußerung über Kontinente",
+    "spanne": [
+      0.57,
+      0.71
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2025,
+    "geltung": "weltweit",
+    "quelle": "funosas-2026-birdnet-weltweite-bewertung",
+    "fundstelle": "Zusammenfassung",
+    "status": "belegt",
+    "anmerkung": "Recall 0,24–0,52"
+  },
+  {
+    "id": "kl-mon-birdnet-geeicht-praezision90",
+    "groesse": "Anteil der Arten mit Präzision über 90 % nach örtlicher Schwellen-Eichung",
+    "wert": 80,
+    "einheit": "% (109 von 136 Arten)",
+    "bezugsjahr": 2024,
+    "geltung": "Norwegen, Taiwan, Costa Rica, Brasilien",
+    "quelle": "sethi-2024-birdnet-vier-laender",
+    "fundstelle": "Zusammenfassung",
+    "status": "belegt",
+    "anmerkung": "gerundet aus 109/136; Recall nicht bewertet"
+  },
+  {
+    "id": "kl-mon-birdnet-norwegen-praezision80",
+    "groesse": "Arten mit mindestens 80 % Präzision bei Konfidenz über 0,80",
+    "wert": 57,
+    "einheit": "Arten (von 67 geprüften)",
+    "bezugsjahr": 2022,
+    "geltung": "Norwegen",
+    "quelle": "bick-2026-akustisches-monitoring-norwegen",
+    "fundstelle": "Results, Fig. 1d",
+    "status": "belegt",
+    "anmerkung": "30 Arten mit 100 % Präzision; je 50 Zufallstreffer geprüft"
+  },
+  {
+    "id": "kl-mon-birdnet-tannenmeise-praezision",
+    "groesse": "Präzision BirdNET für die Tannenmeise",
+    "wert": 92.6,
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Navarra (Spanien), Wald",
+    "quelle": "bota-2023-birdnet-tannenmeise-gartenbaumlaeufer",
+    "fundstelle": "Zusammenfassung",
+    "status": "belegt",
+    "anmerkung": "Gartenbaumläufer 87,8 %"
+  },
+  {
+    "id": "kl-mon-merlin-experte-uebereinstimmung",
+    "groesse": "Übereinstimmung Merlin Sound ID mit Experten-Artenlisten (5-min-Zählungen)",
+    "wert": 66.6,
+    "einheit": "%",
+    "bezugsjahr": 2026,
+    "geltung": "Ostpolen, 111 Punkte",
+    "quelle": "golawski-2026-methodenwahl-artenlisten",
+    "fundstelle": "Zusammenfassung",
+    "status": "belegt",
+    "anmerkung": "ungeprüfte Automatenausgabe; BirdWeather erfasste nur 15,3 % der Kombinationen"
+  },
+  {
+    "id": "kl-mon-index-artenvielfalt-r",
+    "groesse": "Mittlerer Zusammenhang akustischer Indizes mit Vielfaltsmaßen (Meta-Analyse)",
+    "wert": 0.33,
+    "spanne": [
+      0.23,
+      0.43
+    ],
+    "einheit": "Pearson r",
+    "bezugsjahr": 2022,
+    "geltung": "weltweit, 34 Studien, 364 Effektstärken",
+    "quelle": "alcocer-2022-akustische-indizes-metaanalyse",
+    "fundstelle": "Zusammenfassung; Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Heterogenität I² = 85,1 %"
+  },
+  {
+    "id": "kl-mon-index-h-r",
+    "groesse": "Zusammenhang akustische Entropie H mit Vielfaltsmaßen",
+    "wert": 0.5,
+    "spanne": [
+      0.36,
+      0.62
+    ],
+    "einheit": "Pearson r",
+    "bezugsjahr": 2022,
+    "geltung": "weltweit",
+    "quelle": "alcocer-2022-akustische-indizes-metaanalyse",
+    "fundstelle": "Ergebnisse (Untergruppenanalyse)",
+    "status": "belegt",
+    "anmerkung": "bester Einzelindex, Vertrauensbereiche überlappen mit NDSI, ACI, ADI, BI"
+  },
+  {
+    "id": "kl-mon-index-aufnahmedauer-min",
+    "groesse": "Empfohlene Mindest-Aufnahmedauer je Ort für stabile Indexwerte",
+    "wert": 120,
+    "einheit": "h",
+    "bezugsjahr": 2019,
+    "geltung": "Panama (tropisch); als Richtwert",
+    "quelle": "bradfer-lawrence-2019-leitlinien-akustische-indizes",
+    "fundstelle": "Zusammenfassung",
+    "status": "schaetzung",
+    "anmerkung": "durchgehende Aufnahme empfohlen; Übertragbarkeit auf Mitteleuropa nicht geprüft"
+  },
+  {
+    "id": "kl-mon-avesecho-v1-arten",
+    "groesse": "Artenzahl AvesEcho v1 (europäische Vögel)",
+    "wert": 585,
+    "einheit": "Arten",
+    "bezugsjahr": 2025,
+    "geltung": "Europa",
+    "quelle": "ghani-2025-avesecho-transferlernen",
+    "fundstelle": "Methoden, Datensatztabelle",
+    "status": "belegt",
+    "anmerkung": "AvesEcho v0: 438 Arten"
+  },
+  {
+    "id": "kl-mon-avesecho-dawnchorus-map",
+    "groesse": "mAP des besten europäischen Modells auf echten Morgenchor-Klanglandschaften",
+    "wert": 0.311,
+    "einheit": "mAP",
+    "bezugsjahr": 2025,
+    "geltung": "Dawn-Chorus-Datensatz",
+    "quelle": "ghani-2025-avesecho-transferlernen",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "BirdNET mit nachtrainierter Schlussschicht; AUROC 0,836; auf Xeno-canto-Testdaten mAP um 0,7"
+  },
+  {
+    "id": "kl-mon-hawkears-arten",
+    "groesse": "Vogelarten HawkEars",
+    "wert": 381,
+    "einheit": "Arten",
+    "bezugsjahr": 2026,
+    "geltung": "Kanada und nördliche USA",
+    "quelle": "hawkears-2026-repository",
+    "fundstelle": "README, Einleitung",
+    "status": "belegt",
+    "anmerkung": "zusätzlich 15 Amphibienarten"
+  },
+  {
+    "id": "kl-ton-xc-aufnahmen-2015",
+    "groesse": "Aufnahmen in xeno-canto (Vogelstimmen)",
+    "wert": 243000,
+    "einheit": "Aufnahmen",
+    "bezugsjahr": 2015,
+    "geltung": "weltweit",
+    "quelle": "vellinga-planque-2015-xeno-canto",
+    "fundstelle": "S. 2 (Stand Mai 2015)",
+    "status": "belegt",
+    "anmerkung": "von über 9.300 Vogelarten und mehr als 2.400 Beitragenden"
+  },
+  {
+    "id": "kl-ton-xc-gbif-voegel-datensaetze",
+    "groesse": "Datensätze im GBIF-Vogeldatensatz von xeno-canto",
+    "wert": 936820,
+    "einheit": "Datensätze",
+    "bezugsjahr": 2026,
+    "geltung": "weltweit",
+    "quelle": "gbif-2026-xeno-canto-datensaetze",
+    "fundstelle": "GBIF-Abfrage 20.12.2026, Datensatz b1047888",
+    "status": "belegt",
+    "anmerkung": "nur Teilmenge der Sammlung (Aufnehmende mit Zustimmung zur Weitergabe)"
+  },
+  {
+    "id": "kl-ton-xc-gbif-voegel-de",
+    "groesse": "xeno-canto-Vogeldatensätze aus Deutschland bei GBIF",
+    "wert": 35941,
+    "einheit": "Datensätze",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "gbif-2026-xeno-canto-datensaetze",
+    "fundstelle": "GBIF-Abfrage 20.12.2026, Filter country=DE",
+    "status": "belegt",
+    "anmerkung": "Teilmenge der Sammlung"
+  },
+  {
+    "id": "kl-ton-xc-anteil-frei-stichprobe-de",
+    "groesse": "Anteil frei lizenzierter Aufnahmen (CC0, CC BY, CC BY-SA) bei xeno-canto, Stichprobe Kernarten Deutschland",
+    "wert": 1.2,
+    "einheit": "%",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "gbif-2026-xeno-canto-datensaetze",
+    "fundstelle": "eigene Auszählung von 13.017 Tonaufnahmen über die GBIF-Schnittstelle, 20.12.2026",
+    "status": "schaetzung",
+    "anmerkung": "keine Zufallsstichprobe; 77,2 % BY-NC-SA, 21,6 % BY-NC-ND, 0,6 % BY-SA, 0,5 % CC0, 0,1 % BY"
+  },
+  {
+    "id": "kl-ton-xc-anteil-frei-stichprobe-eu",
+    "groesse": "Anteil frei lizenzierter Aufnahmen bei xeno-canto, Ergänzungsstichprobe Europa",
+    "wert": 1.4,
+    "einheit": "%",
+    "bezugsjahr": 2026,
+    "geltung": "Europa",
+    "quelle": "gbif-2026-xeno-canto-datensaetze",
+    "fundstelle": "eigene Auszählung von 9.373 Tonaufnahmen, 20.12.2026",
+    "status": "schaetzung",
+    "anmerkung": "nur für Arten ohne freie Aufnahme aus Deutschland"
+  },
+  {
+    "id": "kl-ton-inat-anteil-frei-stichprobe-eu",
+    "groesse": "Anteil frei lizenzierter Tondateien (CC0, CC BY, CC BY-SA) bei iNaturalist, Stichprobe Kernarten Europa",
+    "wert": 23.4,
+    "einheit": "%",
+    "bezugsjahr": 2026,
+    "geltung": "Europa",
+    "quelle": "gbif-2026-inaturalist-research-grade",
+    "fundstelle": "eigene Auszählung von 16.594 Tondateien, 20.12.2026",
+    "status": "schaetzung",
+    "anmerkung": "76,2 % BY-NC, 20,2 % BY, 3,1 % CC0; keine Zufallsstichprobe"
+  },
+  {
+    "id": "kl-ton-inat-tonbelege-de",
+    "groesse": "iNaturalist-Beobachtungen mit Tondatei aus Deutschland (Forschungsqualität)",
+    "wert": 38267,
+    "einheit": "Beobachtungen",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "gbif-2026-inaturalist-research-grade",
+    "fundstelle": "GBIF-Abfrage 20.12.2026, mediaType=Sound, country=DE",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "kl-ton-tsa-aufnahmen",
+    "groesse": "Tonaufnahmen im Tierstimmenarchiv des Museums für Naturkunde Berlin",
+    "spanne": [
+      120000,
+      130000
+    ],
+    "einheit": "Aufnahmen",
+    "bezugsjahr": 2026,
+    "geltung": "Archivbestand",
+    "quelle": "mfn-2026-tierstimmenarchiv",
+    "fundstelle": "Sammlungsseite (über 120.000); GBIF-Datensatzbeschreibung von 2016 nennt rund 130.000 (Steckbrief gbif-2026-animal-sound-archive)",
+    "status": "belegt",
+    "anmerkung": "über 40.000 Tondokumente im Online-Katalog"
+  },
+  {
+    "id": "kl-ton-tsa-anteil-bysa-stichprobe",
+    "groesse": "Anteil CC-BY-SA-Aufnahmen im Tierstimmenarchiv, Stichprobe Kernarten",
+    "wert": 21.3,
+    "einheit": "%",
+    "bezugsjahr": 2026,
+    "geltung": "Archivbestand bei GBIF",
+    "quelle": "gbif-2026-animal-sound-archive",
+    "fundstelle": "eigene Auszählung von 4.446 Tondateien, 20.12.2026",
+    "status": "schaetzung",
+    "anmerkung": "Rest 78,5 % BY-NC-SA, 0,2 % ohne Angabe"
+  },
+  {
+    "id": "kl-ton-schutzfrist-tontraeger-erschienen",
+    "groesse": "Schutzdauer Tonträgerherstellerrecht nach Erscheinen",
+    "wert": 70,
+    "einheit": "Jahre",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "urhg-2026",
+    "fundstelle": "§ 85 Abs. 3 Satz 1 UrhG (gelesen über nu:legal 20.12.2026)",
+    "status": "belegt",
+    "anmerkung": "Fristberechnung nach § 69; bei nicht erschienenem, aber erlaubt öffentlich wiedergegebenem Tonträger 70 Jahre ab Wiedergabe"
+  },
+  {
+    "id": "kl-ton-schutzfrist-tontraeger-unveroeffentlicht",
+    "groesse": "Schutzdauer Tonträgerherstellerrecht ohne Erscheinen oder Wiedergabe",
+    "wert": 50,
+    "einheit": "Jahre ab Herstellung",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "urhg-2026",
+    "fundstelle": "§ 85 Abs. 3 Satz 3 UrhG",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "kl-ton-schutzfrist-datenbank",
+    "groesse": "Schutzdauer Datenbankherstellerrecht",
+    "wert": 15,
+    "einheit": "Jahre ab Veröffentlichung",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "urhg-2026",
+    "fundstelle": "§ 87d UrhG (gelesen über nu:legal 20.12.2026)",
+    "status": "belegt",
+    "anmerkung": "ohne Veröffentlichung 15 Jahre ab Herstellung"
+  },
+  {
+    "id": "kl-ton-kernarten-frei",
+    "groesse": "Kernarten des Thüringer Waldes mit mindestens einer frei lizenzierten Aufnahme (CC0, CC BY, CC BY-SA)",
+    "wert": 60,
+    "einheit": "Arten von 61",
+    "bezugsjahr": 2026,
+    "geltung": "Stichprobe xeno-canto, Tierstimmenarchiv, iNaturalist",
+    "quelle": "gbif-2026-inaturalist-research-grade",
+    "fundstelle": "Abdeckungstabelle im Eintrag medien/tonquellen-und-lizenzen, Sichtung 20.12.2026",
+    "status": "schaetzung",
+    "anmerkung": "unklar: Wolf; Belege vor Nutzung einzeln prüfen"
+  },
+  {
+    "id": "kl-ton-kernarten-frei-xc",
+    "groesse": "Kernarten mit mindestens einer frei lizenzierten xeno-canto-Aufnahme (GBIF-Teilmenge, Deutschland oder Europa)",
+    "wert": 51,
+    "einheit": "Arten von 61",
+    "bezugsjahr": 2026,
+    "geltung": "Europa",
+    "quelle": "gbif-2026-xeno-canto-datensaetze",
+    "fundstelle": "Abdeckungstabelle, Sichtung 20.12.2026",
+    "status": "schaetzung",
+    "anmerkung": "33 davon mit freier Aufnahme aus Deutschland; Säugetiere über GBIF nicht prüfbar"
+  }
+]

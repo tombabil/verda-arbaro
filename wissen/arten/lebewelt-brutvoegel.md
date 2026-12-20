@@ -87,7 +87,8 @@ Kennzahlen in `../zahlen/lebewelt.json` (Kennungen `lw-voegel-…`).
 - **Belegt:** Gesamtdichte 20–45 Paare je 10 ha in Altbeständen; Kahlschlag und Dickung deutlich weniger; Buchfink überall häufigste Art.
 - **Belegt:** Nach einer Störung steigt der Baumpieper nach 5–6 Jahren auf sein Maximum, Fitis und Heckenbraunelle nach 10–15 Jahren; unberäumt mehr Arten als beräumt.
 - **Belegt (Zeitfenster):** Gesangskulisse Januar–Februar nur Standvögel (Waldkauz, Kleiber, Meisen), ab Ende März Zilpzalp und Mönchsgrasmücke, ab Ende April Kuckuck, Waldlaubsänger, Pirol; ab Juli Verstummen; im Herbst Durchzug von Buchfinken.
-- **Spielannahme:** Morgenchor-Beginn je Art vor Sonnenaufgang, Herbstgesang des Rotkehlchens und Herbstbalz des Waldkauzes ohne gelesene Quelle; Verspätung der Ankunft im Thüringer Wald um etwa eine Woche je 200 m Höhe (abgeleitet aus Brocken- und DWD-Pflanzenwerten, nicht belegt).
+- **Akustik:** Morgenchor-Beginn je Art relativ zum Sonnenaufgang, Abendgesang, Eulen- und Schnepfenbalz sowie Erkennungsweiten sind seit 20.12.2026 im Eintrag `klanglandschaft-wald.md` belegt (Kennzahlen `kl-vogel-…` in `../zahlen/klanglandschaft.json`).
+- **Spielannahme:** Herbstgesang des Rotkehlchens und Herbstbalz des Waldkauzes in Thüringen ohne gelesene Quelle; Verspätung der Ankunft im Thüringer Wald um etwa eine Woche je 200 m Höhe (abgeleitet aus Brocken- und DWD-Pflanzenwerten, nicht belegt).
 
 ## Offene Fragen
 

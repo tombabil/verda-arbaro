@@ -28,6 +28,11 @@ Auslegung durch Creative Commons selbst: Fakten und Ideen unterliegen keinem Urh
 - Creative Commons empfiehlt NC- und ND-Lizenzen nicht für wissenschaftliche Datenbanken (Abschnitt zu Daten und CC-Lizenzen).
 - Ein unverändertes Auszugszitat zur Veranschaulichung ist in der Regel keine Bearbeitung; ob eine Änderung eine Bearbeitung ist, richtet sich nach dem anwendbaren Urheberrecht („When is my use considered an adaptation?“, „Can I reuse an excerpt…NoDerivs…?“).
 
+## Ergänzung 2026-12-20 (Sammlungen und Kombination, Abschnitt „Combining and adapting CC material“)
+
+- Alle CC-Lizenzen erlauben die Aufnahme lizenzierten Materials in Sammlungen wie Anthologien, Enzyklopädien und Sendungen. Für die Sammlung darf eine eigene Lizenz gewählt werden; die Lizenz des aufgenommenen Materials bleibt davon unberührt. NC-Material darf nur in nichtkommerzielle Sammlungen („If I create a collection that includes a work offered under a CC license…“).
+- Ob Material verschiedener CC-Lizenzen kombiniert werden darf, hängt zuerst davon ab, ob eine Bearbeitung entsteht. Ohne Bearbeitung genügen Namensnennung und Beachtung von NC. Bei einer Bearbeitung (Remix): ND-Material nur für private Zwecke; BY-SA-Material verlangt dieselbe oder eine kompatible Lizenz für den Remix; NC-Material darf in kommerzielle Nutzung nicht eingehen („Can I combine material under different Creative Commons licenses in my work?“).
+
 ## Grenzen
 
 Auslegungshilfe einer Organisation, kein Gesetz und keine Rechtsprechung; über das deutsche Datenbankherstellerrecht im Einzelfall sagt sie nichts.
