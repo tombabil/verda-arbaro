@@ -640,3 +640,16 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 - Erneuerung der Disposition (ρ): nicht gemessen, stärkster Hebel auf die Zukunft der Fichte im Modell.
 - Thüringer Reihe Sturmholz und Käferholz vor 2006; Bundesreihe 1990–2005.
 - Nicht frei zugänglich: Potterf u. a. 2019, Hlásny u. a. 2021, Marini u. a. 2017, Dobor u. a. 2020, Fahse & Heurich 2011, Stadelmann u. a. 2013/2014 (Fachartikel).
+
+## Aus der Recherche Betrieb und Menschen (20.12.2026)
+
+- ThürWaldG §§ 44–56 (Waldgenossenschaften) und das Thüringer Stiftungsgesetz am amtlichen Text lesen; Anpassung an die Bundesreform des Stiftungsrechts prüfen.
+- Thüringer Dienstanweisung zur Forsteinrichtung (Hiebssatz im Altersklassen- und im Dauerwald), Raster und Turnus der Kontrollstichprobe.
+- Planungskosten im Privatwald: bisher nur Lose des Körperschaftswalds als Näherung; aktueller Thüringer Fördersatz für Betriebspläne.
+- Stundensätze von Forstunternehmern in Thüringen; Waldpflegeverträge und Dienstleistermodelle; Kosten eines Einzel-FSC-Audits für 75–1.000 ha.
+- Besoldungsgruppe der Thüringer Revierleiter; Entgelttabelle des TV-Forst (bisher TV-L als Näherung).
+- Waldflurbereinigungen in Thüringen (Zahl, Dauer, Kosten); Zahl und Fläche der Waldgenossenschaften; Kirchenwald aktuell.
+- Ausstieg der Landesforstanstalt aus der Holzvermarktung für Besitzer über 100 ha zum 01.01.2026: bisher nur Verbandsangabe.
+- Einordnung des Forstbetriebs gemeinnütziger Stiftungen (Vermögensverwaltung, Zweckbetrieb oder wirtschaftlicher Geschäftsbetrieb); Anerkennung von Betriebsgutachten nach § 68 EStDV in Thüringen.
+- Thüringer Bevölkerungsbefragung zum Wald; Statistik zu Klagen gegen Forstmaßnahmen.
+- Nicht frei zugänglich: Lorenz & Elsasser 2018, Thünen Working Paper 254 und 82, KTBL-Daten.

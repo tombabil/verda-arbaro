@@ -30,3 +30,8 @@ Verschonung land- und forstwirtschaftlichen Vermögens bei Erbschaft und Schenku
 ## Grenzen
 
 Abzugsbetrag (§ 13a Abs. 2), Lohnsummen-Staffeln für kleine Betriebe im Einzelnen, § 13c und § 28a ErbStG sowie Bewertung nach §§ 158 ff. BewG nicht vollständig ausgewertet. Wann ein reiner Waldbesitz „Wirtschaftsteil“ bzw. „Stückländerei“ ist, ist nicht geklärt.
+
+## Ergänzung Themenblock „betrieb“ (gelesen 20.12.2026 über eine Rechtsdatenbank mit dem Text von gesetze-im-internet.de)
+
+- § 1 Abs. 1 Nr. 4: Der Erbschaftsteuer unterliegt auch das Vermögen einer Stiftung, die wesentlich im Interesse einer oder bestimmter Familien errichtet ist (Familienstiftung), in Abständen von je 30 Jahren (Erbersatzsteuer).
+- § 9 Abs. 1 Nr. 4: Die 30 Jahre laufen ab dem ersten Vermögensübergang auf die Stiftung; bei Übergang bis 1.1.1954 entstand die Steuer erstmals am 1.1.1984.

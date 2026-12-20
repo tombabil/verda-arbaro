@@ -56,6 +56,12 @@ Geltender Wortlaut des Thüringer Waldrechts: Waldbegriff, Betreten, geschützte
 - § 66 Abs. 1 Nr. 1–23 und Abs. 2: bis 2.500 € (Nr. 1, 2, 6, 7, 8, 11–16, 21), bis 12.500 € (Nr. 4, 5, 10, 18, 20, 22, 23), bis 25.000 € (Nr. 3, 9, 17, 19). Abs. 3: verbotswidrig geschlagenes Holz kann eingezogen werden. Abs. 4: Bußgeldbehörde ist die untere Forstbehörde.
 - § 67 (Fassung ab 23.02.2024): Evaluierungsbericht der Landesregierung zu § 10 an den Landtag bis 31.12.2026.
 
+## Ergänzung Körperschaftswald und Behördenaufgaben (gelesen 20.12.2026)
+
+- § 20 Abs. 4: Betriebspläne erstellen Forstsachverständige nach § 33 Abs. 8 Satz 2 oder staatlich anerkannte Sachverständige; die Forstbehörden überwachen den Vollzug.
+- § 33 Abs. 3: eigenes Körperschaftsforstamt möglich. Abs. 4: forsttechnische Leitung durch das Land, unentgeltlich. Abs. 5: Revierdienst; Zuschuss bis 50 % für kommunales Personal. Abs. 6: Auswahl unter drei Bewerbern. Abs. 7: Wirtschaftspläne mit Haushaltsvoranschlag, aufgestellt von der unteren Forstbehörde. Abs. 8: periodische Betriebspläne erstellt die Landesforstanstalt unentgeltlich; Übertragung auf freiberufliche Sachverständige möglich; die Körperschaft stellt Hilfskräfte.
+- § 59 Abs. 2–3: Gliederung in Forstämter und Reviere; Öffentlichkeitsarbeit und Waldpädagogik sind Aufgaben der Forstbehörden.
+
 ## Grenzen
 
 Lesefassung des amtlichen Portals; rechtsverbindlich ist allein das Gesetz- und Verordnungsblatt. Die nicht amtliche Inhaltsübersicht des Portals ist veraltet (sie führt § 16 noch als „Teilung von Waldgrundstücken“ und § 67 als „Gleichstellungsbestimmung“). Im Wortlaut stehen weiterhin Verweise, die nach früheren Neunummerierungen nicht mehr eindeutig passen: § 19 Nr. 3 verweist für den Kahlschlagbegriff auf § 24 Abs. 3 (Begriff steht in Abs. 4); § 24 Abs. 3 erlaubt Ausnahmen von „Absatz 1“ (gemeint ist erkennbar das Verbot in Abs. 2); § 66 Abs. 1 Nr. 3 und 4 verweisen auf „§ 10 Abs. 1 Satz 1 oder 3“ und „§ 10 Abs. 3 Satz 3“. Die Verweise sind hier nur beschrieben, nicht ausgelegt. Keine Rechtsberatung.

@@ -2,9 +2,9 @@
 titel: Betreuung durch ThüringenForst, Forstbetriebsgemeinschaften und Strukturprobleme im Kleinprivatwald
 thema: alltag
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Thüringen; FBG-Recht bundesweit (BWaldG)
-quellen: [thuerwaldg-2026-amtlich, thuer-5-dvo-waldg-2014, tlt-2023-drs-7-8940-befoersterung, bwaldg-2021, flurbg-2026, thueringenforst-geschaeftsberichte-2015-2024, pefc-thueringen-2015-waldbericht, thueringenforst-2016-avzb-holz, thueringenforst-2025-agb-forstbetriebsarbeiten, umwelt-online-2026-5-dvo-thuerwaldg, thueringenforst-2026-beratung-betreuung, wbv-thueringen-2023-beitragsordnung, fbg-vogtland-2024-beitraege-versicherung]
+quellen: [thuerwaldg-2026-amtlich, thuer-5-dvo-waldg-2014, tlt-2023-drs-7-8940-befoersterung, bwaldg-2021, flurbg-2026, thueringenforst-geschaeftsberichte-2015-2024, pefc-thueringen-2015-waldbericht, thueringenforst-2016-avzb-holz, thueringenforst-2025-agb-forstbetriebsarbeiten, umwelt-online-2026-5-dvo-thuerwaldg, thueringenforst-2026-beratung-betreuung, wbv-thueringen-2023-beitragsordnung, fbg-vogtland-2024-beitraege-versicherung, thueringenforst-2025-geschaeftsbericht-2024, wbv-thueringen-2025-tagung-mittlerer-privatwald, nrw-2022-entgelte-einzelleistungen-forst, harnischfeger-2021-waldgenossenschaft-trusen, naturpark-tw-2024-zuschrift-7-3379]
 ---
 
 # Betreuung durch ThüringenForst, Forstbetriebsgemeinschaften und Strukturprobleme im Kleinprivatwald
@@ -69,6 +69,14 @@ Die Holzvermarktung bündeln 2020 und 2021 drei, ab 2022 zwei Forstwirtschaftlic
 
 **Gilt die Staffel von 2014 noch? (Prüfung 19.12.2026).** Die konsolidierte Lesefassung bei umwelt-online führt als letzte Änderung der 5. DVO eine Änderung vom Dezember 2018 (GVBl. S. 731) und enthält in § 3 Abs. 1 und 5 dieselben Beträge wie die Fassung von 2014 [umwelt-online-2026-5-dvo-thuerwaldg, § 3]. ThüringenForst nennt 2026 auf seiner Seite zur Betreuung weiterhin die 5. DVO als Rechtsgrundlage und die Beratung als kostenlos, aber keine Beträge [thueringenforst-2026-beratung-betreuung]. Die Staffel gilt damit nach allem, was frei lesbar ist, unverändert seit 2015; die amtliche Gesamtausgabe war nicht abrufbar.
 
+**Ergänzung 20.12.2026: Organisation, Holzvermarktung, Vergleichssätze**
+
+- 2024 war ThüringenForst an 495.100 Fm Einschlag im Körperschaftswald und 1.194.300 Fm im Privatwald beteiligt; zwei Körperschaften haben eigene Forstverwaltungen mit zusammen rund 29.500 ha, der Waldbesitzerservice Schleiz betreut rund 30.000 ha [thueringenforst-2025-geschaeftsbericht-2024].
+- Laut Waldbesitzerverband wollte ThüringenForst zum 01.01.2026 aus der Holzvermarktung für private und körperschaftliche Besitzer über 100 ha aussteigen (Verbandsbericht, Umsetzung nicht geprüft) [wbv-thueringen-2025-tagung-mittlerer-privatwald].
+- Vergleich NRW: Der Landesbetrieb berechnet Privatwaldbesitzern 81,00 € je Stunde für Auszeichnen und gehobenen Dienst, 78,20 € für die Betreuung forstlicher Zusammenschlüsse (Stand 2022) [nrw-2022-entgelte-einzelleistungen-forst].
+- Zersplitterung: rund 100.000 ha kleinstflächig geprägter Privatwald, 28.000 ha mit ungeklärtem Eigentum [harnischfeger-2021-waldgenossenschaft-trusen]; Beispiel 45 ha mit 160 Eigentümern und 250 Flurstücken im Thüringer Wald, Flurneuordnungen dauern nach Verbandsangabe in der Regel 30 Jahre [naturpark-tw-2024-zuschrift-7-3379].
+- Vertiefung zu Personal und Reviergrößen: `wissen/betrieb/personal-rollen-tarife.md`.
+
 ## Streitpunkte
 
 Keine Widersprüche in den gelesenen Quellen. Zu beachten: Die Gebührensätze stammen aus der Verordnung vom 9. April 2014 (in Kraft seit 1.1.2015); eine Änderung wurde bei der Prüfung nicht gefunden, eine vollständige Durchsicht der Gesetzblätter seit 2014 fand aber nicht statt.
@@ -92,3 +100,4 @@ Keine Widersprüche in den gelesenen Quellen. Zu beachten: Die Gebührensätze s
 - Mitgliedsbeiträge typischer Thüringer FBG: nur ein Einzelbeispiel (FBG Vogtland) belegt.
 - Änderungen der 5. DVO nach 2014: an der Lesefassung geprüft (nur Änderung 2018, Beträge gleich); amtliche Gesamtausgabe nicht gelesen.
 - Zahl und Fläche laufender Flurbereinigungsverfahren mit Wald in Thüringen nicht ermittelt; Landtausch (§§ 103a ff. FlurbG) nicht gelesen.
+- Waldflurbereinigung: Zahl, Dauer und Kosten Thüringer Verfahren weiterhin nicht ermittelt (nur Einzelbeispiele).

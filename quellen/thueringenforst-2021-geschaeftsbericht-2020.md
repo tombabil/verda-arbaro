@@ -23,6 +23,10 @@ Jahresbericht der Landesforstanstalt für 2020. Für das Ereignismodul zählen d
 - Trockenschäden 2020 rund 1,93 Mio. fm, davon Fichte rund 1,1 Mio. fm und Buche rund 510.000 fm; 46 % davon im Staatswald (PDF-S. 11).
 - Buchdrucker 2020 rund 3,5 Mio. Fm im Gesamtwald; im Mittel rund 100 fm je Befallsstelle (PDF-S. 11). Die Prognose für 2020 hatte bei 5 Mio. Fm gelegen (PDF-S. 33).
 
+## Ergänzung Waldpädagogik (gelesen 20.12.2026)
+
+- 2020 wegen der Pandemie nur 403 Veranstaltungen mit 10.062 Teilnehmern (Abschnitt Waldpädagogik; Seite nicht notiert).
+
 ## Grenzen
 
 Seitenangaben beziehen sich auf die PDF-Seiten. Rundungen und Stichtage wechseln von Bericht zu Bericht; Folgeberichte nennen für dasselbe Jahr teils andere Werte (spätere Nachmeldungen). Der Bericht trägt einen Urheberrechtsvermerk (Veröffentlichung urheberrechtlich geschützt); übernommen werden nur einzelne Jahreswerte mit Seitenangabe und eine Zusammenfassung in eigenen Worten.

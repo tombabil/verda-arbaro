@@ -2,9 +2,9 @@
 titel: Laufende Lasten und Steuern für Waldbesitzer – Überblick mit Normen
 thema: kauf
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Deutschland; Grundsteuer-Hebesätze und Gewässerunterhaltung Thüringen
-quellen: [grstg-2026, sgb-vii-2026, estg-2026, forstschausglg-2026, ustg-2026, erbstg-2026, bewg-2026, tls-2026-realsteuervergleich-2025, tlt-2025-drs-8-1269-grundsteuer, thuerwg-2026-gewaesserunterhaltung]
+quellen: [grstg-2026, sgb-vii-2026, estg-2026, forstschausglg-2026, ustg-2026, erbstg-2026, bewg-2026, tls-2026-realsteuervergleich-2025, tlt-2025-drs-8-1269-grundsteuer, thuerwg-2026-gewaesserunterhaltung, estdv-2026, ao-2026, gewstg-2026]
 ---
 
 # Laufende Lasten und Steuern
@@ -82,6 +82,13 @@ Thüringen wendet das Bundesmodell an. Ein Gesetzentwurf von 2025 sieht nur getr
 | ErbSt-Prüfschwelle | 26 Mio. EUR | [erbstg-2026, § 13a Abs. 1] |
 | ErbSt-Behaltensfrist Regel / Option | 5 / 7 Jahre | [erbstg-2026, § 13a Abs. 6, 10] |
 
+**Ergänzung 20.12.2026: Gewinnermittlung, Buchführung, Rechtsform (keine Steuerberatung)**
+
+- Durchschnittssatzgewinn: zulässig ohne Buchführungspflicht und mit höchstens 50 ha selbst bewirtschafteter forstwirtschaftlicher Fläche (neben weiteren Grenzen); der Forstgewinn wird dann mit pauschalen Betriebsausgaben von 55 % (bzw. 20 % bei Verkauf auf dem Stock) der Holzeinnahmen ermittelt [estg-2026, § 13a Abs. 1 und 5; estdv-2026, § 51]. Auf Antrag ist für vier Wirtschaftsjahre eine andere Gewinnermittlung möglich [estg-2026, § 13a Abs. 2].
+- Nutzungssatz für Kalamitätsnutzungen: Er wird auf Grundlage eines amtlich anerkannten Betriebsgutachtens oder Betriebswerks für zehn Jahre festgesetzt [estdv-2026, § 68].
+- Buchführungspflicht ab 800.000 € Umsatz oder 80.000 € Gewinn, nach Mitteilung der Finanzbehörde [ao-2026, § 141].
+- Rechtsform: GmbH und Genossenschaft sind stets gewerbesteuerpflichtig, rechtsfähige Stiftungen und Vereine mit Forstbetrieb nicht [gewstg-2026, § 2 Abs. 2–3]. Stiftungen und Familienstiftung: siehe `wissen/betrieb/rechtsformen-stiftungen-eigentum.md`.
+
 ## Streitpunkte
 
 Keine zur Rechtslage. Ob reiner Waldbesitz ohne Hofstelle als „Wirtschaftsteil“ oder als „Stückländerei“ gilt, hängt von Einzelfall und Bewertungsrecht ab und wurde nicht geklärt.
@@ -103,5 +110,5 @@ Laufende Kosten eines kleinen Waldes sind vor allem Grundsteuer und Berufsgenoss
 - Beitragsmaßstab und typische Beitragshöhe der SVLFG für kleine Waldflächen (Satzung nicht gelesen).
 - Thüringer Grundsteuer A: Hebesatz einzelner Gemeinden (TLS-Datenbank nicht abgefragt); Rundung des Messbetrags; ob der Gesetzentwurf Drs. 8/1269 beschlossen wurde.
 - Beiträge sonstiger Wasser- und Bodenverbände in Thüringen (Wasserverbandsgesetz, Meliorationsverbände) nicht geprüft; Gewässerunterhaltung ist geklärt.
-- Stiftung als Waldeigentümerin (Stiftungsrecht, Gemeinnützigkeit, Steuerbefreiungen) – nicht recherchiert.
-- § 13a EStG (Durchschnittssatzgewinn) und § 68 EStDV (Nutzungssatz) nicht gelesen.
+- Stiftung als Waldeigentümerin: Grundzüge im Eintrag `wissen/betrieb/rechtsformen-stiftungen-eigentum.md`; Einordnung des Forstbetriebs gemeinnütziger Stiftungen im Anwendungserlass zur AO nicht gelesen.
+- § 13a EStG und §§ 51, 68 EStDV am 20.12.2026 gelesen (siehe Ergänzung); wer in Thüringen Betriebsgutachten nach § 68 EStDV amtlich anerkennt, ist offen.
