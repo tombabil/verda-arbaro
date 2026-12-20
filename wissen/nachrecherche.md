@@ -690,3 +690,10 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 - Frei, aber nicht abrufbar gewesen: Meißner u. a. 2012, Schulze u. a. 2022, Soimakallio u. a. 2022. Bezahlschranke: Knohl u. a. 2003, Herbst u. a. 2015, Luyssaert u. a. 2008, Gundersen u. a. 2021.
 - Widersprüche: Wasserspeicher an der Messstation Hainich (67 mm) gegen gemessenen Entzug (85–179 mm); Kohlenstoffsenke alter Wälder; Substitutionsfaktoren für Holzprodukte.
 - Aufräumen: Zwei Steckbriefe für dieselbe Quelle (`reif-2014-waldkalkung` und `reif-2014-waldkalkung-naturschutz`) zusammenlegen; Interzeption und Sickerung mit dem Bereich Wasser und Landschaft abgleichen; in `co2-klimaschutzprojekte.md` und `energieholz-hackschnitzel.md` auf die neuen Belege verweisen.
+
+## Aus den Praxisstimmen (20.12.2026)
+
+- Rund 117 Behauptungen aus Videos und Podcasts brauchen eine schriftliche Quelle; sie sind in den sechs Einträgen nummeriert. Vorrangig: Wirtschaftlichkeit des Lübecker Modells, Mehrzuwachs und Stammholzanteil im Dauerwald, Wirkung der Bekämpfungsverfahren bei Kalamitäten, Verbiss durch Störung statt Dichte, Kosten der Regiejagd, Großweidetiere und Brandlast.
+- Widersprüche zur Wissensbasis prüfen: Tageslänge für den Schwärmbeginn des Buchdruckers (etwa 12 gegen über 14 Stunden); Bewirtschaftungspflicht und Jagdgenossenschaft; Verkehrssicherung an Radwegen.
+- Ungleiche Lager: Sechs von acht Dauerwald-Videos stammen von einem werbenden Kanal; kritische Stimmen zu Rewilding aus Landwirtschaft, Forst und Jägerschaft fehlen.
+- Namen und Zahlen aus automatischen Untertiteln sind teils unsicher erkannt und in den Steckbriefen markiert.
