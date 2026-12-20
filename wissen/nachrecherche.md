@@ -697,3 +697,13 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 - Widersprüche zur Wissensbasis prüfen: Tageslänge für den Schwärmbeginn des Buchdruckers (etwa 12 gegen über 14 Stunden); Bewirtschaftungspflicht und Jagdgenossenschaft; Verkehrssicherung an Radwegen.
 - Ungleiche Lager: Sechs von acht Dauerwald-Videos stammen von einem werbenden Kanal; kritische Stimmen zu Rewilding aus Landwirtschaft, Forst und Jägerschaft fehlen.
 - Namen und Zahlen aus automatischen Untertiteln sind teils unsicher erkannt und in den Steckbriefen markiert.
+
+## Aus der Recherche zur Klanglandschaft (20.12.2026)
+
+- Lücken Vögel: Tageszeit der Auerhuhnbalz; Herbstbalz des Waldkauzes in Thüringen; Verspätung der Zugvögel in den Kammlagen; Siedlungsdichten für Eichen-Hainbuchen-, Au- und Plenterwald.
+- Lücken weitere Laute: Witterungseinfluss auf das Röhren; Rufzeiten von Moorfrosch, Wildschwein und Eichhörnchen; Mindesttemperatur für Heuschreckengesang; Außenpegel von Motorsäge, Harvester und Forwarder; freie Aufnahmen für Wolf (Belege möglicherweise Haushunde), Harvester und Regen im Wald.
+- Lizenzen: Nutzungsbedingungen von xeno-canto und Liste der dort gesperrten empfindlichen Arten am Wortlaut prüfen; Widerspruch bei BirdNET 2.4 (Zenodo CC BY-NC, Projektseite CC BY-NC-SA); Vereinbarkeit Apache 2.0 mit AGPL-3.0 und Überführung von BY-SA 3.0 nach 4.0 an der Primärquelle prüfen; jeder Tonbeleg vor Verwendung am Original prüfen (Lizenz, Bestimmung, Qualität).
+- Für die anwaltliche Prüfung: Tonträgerschutz von Tieraufnahmen (§ 85 UrhG), Share-Alike bei geschnittenen oder gemischten Aufnahmen, Wiedergabe im Spiel als Verbindung mit Bewegtbild.
+- Nicht frei verfügbar: Frick u. a. 2022, Brutvogelatlas Thüringen; Südbeck u. a. 2005 und Neuauflage 2025, Methodenstandards; Glutz von Blotzheim, Handbuch der Vögel Mitteleuropas; Kahl u. a. 2021 (Ecological Informatics); Pérez-Granados 2023; Nowak u. a. 2007 (Wolfsheulen); Köhler 2001, Die Heuschrecken Thüringens; Planqué und Vellinga, xeno-canto: a decade on; Kommentar zu § 85 UrhG.
+- Nur Zusammenfassung gelesen: Reby 1999, Albert 2001, Shannon 2016. Aus anderen Einträgen übernommen statt an der Primärquelle gelesen: Rote-Liste-Klassen, Jagdzeiten und Wolfsterritorien im Eintrag zu den weiteren Waldlauten.
+- Aufräumen: Erfassungszeiten in den LWF-Kartieranleitungen nachtragen; Siebenschläfer-Annahme in `lebewelt-saeugetiere-ohne-schalenwild.md` berichtigen; Laichwanderung in `lebewelt-amphibien-reptilien-wirbellose.md` und Balzrufe des Abendseglers in `waldfledermaeuse.md` ergänzen; Lizenzwerte MIT, Apache 2.0 und CC BY-NC-ND in die Werteliste des Prüfwerkzeugs aufnehmen.
