@@ -395,7 +395,7 @@
   },
   {
     "id": "vm-freistellung-buche-urwald",
-    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
+    "anmerkung": "Am Original geprüft am 20.12.2026: Wert, Spanne und Fundstelle bestätigt (S. 53, Diskussion; Petrovska u. a. geben den Wert nach Trotsiuk u. a. 2012 wieder, also sekundär für die Freistellungsdauer). Höchstes beobachtetes Alter der untersuchten Verjüngung 46 Jahre.",
     "groesse": "Mittlere Dauer bis zur ersten Freistellung von Buchen im Urwald (zitiert nach Trotsiuk et al. 2012)",
     "wert": 65,
     "spanne": [

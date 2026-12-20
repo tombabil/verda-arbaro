@@ -1,0 +1,935 @@
+[
+  {
+    "id": "lvb-licht-orseg-difn-mittel",
+    "groesse": "Relatives Diffuslicht (DIFN, LAI-2000) am Boden geschlossener reifer Misch-/Buchenbestände, Bestandesmittel",
+    "wert": 2.93,
+    "spanne": [
+      0.62,
+      10.36
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2009,
+    "geltung": "Westungarn (Őrség), 35 geschlossene Bestände mit 24–50 m²/ha, Buche im Mittel 28 % des Volumens",
+    "quelle": "kovacs-2017-mikroklima-bestandesstruktur",
+    "fundstelle": "S. 13, Z. 312–313; Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 2,21; Messung in 1,3 m Höhe, 36 Punkte je 30 × 30 m; nur diffuses Licht"
+  },
+  {
+    "id": "lvb-licht-orseg-difn-vk-innerhalb",
+    "groesse": "Variationskoeffizient des relativen Diffuslichts innerhalb eines Bestandes (36 Punkte auf 30 × 30 m)",
+    "wert": 0.51,
+    "spanne": [
+      0.12,
+      1.23
+    ],
+    "einheit": "dimensionslos",
+    "bezugsjahr": 2009,
+    "geltung": "Westungarn (Őrség), geschlossene Misch-/Buchenbestände",
+    "quelle": "kovacs-2017-mikroklima-bestandesstruktur",
+    "fundstelle": "S. 13, Z. 313–314; Tab. 3",
+    "status": "belegt",
+    "anmerkung": "VK sinkt mit mittlerem BHD (35,6 % erklärte Varianz), Grundfläche (13,5 %) und Buchenanteil (4,6 %, p = 0,09)"
+  },
+  {
+    "id": "lvb-licht-orseg-grundflaeche",
+    "groesse": "Grundfläche der Lichtmessbestände (Bäume BHD > 5 cm)",
+    "wert": 34.2,
+    "spanne": [
+      24.1,
+      49.68
+    ],
+    "einheit": "m²/ha",
+    "geltung": "Westungarn (Őrség), 35 Bestände",
+    "quelle": "kovacs-2017-mikroklima-bestandesstruktur",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Grundfläche erklärt 37,1 % der Varianz des log-DIFN (negativ); Steigung nicht veröffentlicht"
+  },
+  {
+    "id": "lvb-licht-orseg-b-implizit",
+    "groesse": "Aus Mittelwerten abgeleiteter grundflächenbezogener Extinktionskoeffizient b in T = exp(−b·G)",
+    "wert": 0.103,
+    "einheit": "je m²/ha",
+    "geltung": "geschlossene Misch-/Buchenbestände, Westungarn",
+    "quelle": "kovacs-2017-mikroklima-bestandesstruktur",
+    "fundstelle": "eigene Rechnung aus S. 13 (DIFN 2,93 %) und Tab. 1 (G 34,2 m²/ha)",
+    "status": "schaetzung",
+    "anmerkung": "Einpunkt-Rechnung mit Achsenabschnitt 100 %, nicht von den Autoren; nur Größenordnung"
+  },
+  {
+    "id": "lvb-licht-methode-difn-gleiche-flaechen",
+    "groesse": "Relatives Licht derselben 23 Bestände nach Methode: DIFN (LAI-2000)",
+    "wert": 2.75,
+    "einheit": "%",
+    "geltung": "Westungarn (Őrség), buchenreiche Mischwälder",
+    "quelle": "tinya-2009-lichtmessmethoden-vergleich",
+    "fundstelle": "S. 84, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "gleiche Flächen: Kronenmodell tRAYci 14,2 % PACL, Kugeldensiometer 10,91 % Kronenöffnung"
+  },
+  {
+    "id": "lvb-licht-methode-pacl-modell-gleiche-flaechen",
+    "groesse": "Relatives Licht derselben 23 Bestände nach Methode: Kronenmodell tRAYci (PACL)",
+    "wert": 14.2,
+    "einheit": "%",
+    "geltung": "Westungarn (Őrség), buchenreiche Mischwälder",
+    "quelle": "tinya-2009-lichtmessmethoden-vergleich",
+    "fundstelle": "S. 84, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Faktor rund 5 gegenüber DIFN; Modellwert stark von angenommener Blattflächendichte abhängig"
+  },
+  {
+    "id": "lvb-licht-badin-urwald-tst-median",
+    "groesse": "Relative Gesamtstrahlung (Hemisphärenfoto, WinScanopy) im Buchenurwald Badín, Median",
+    "wert": 4.82,
+    "spanne": [
+      1.44,
+      12.38
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Buchenurwald Badín (Slowakei), 42,3 m²/ha, 794 m³/ha, mehrschichtig",
+    "quelle": "jarcuska-2010-hemisphaerenfotos-software",
+    "fundstelle": "S. 148, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Mittel 5,80 %, SD 3,26, n = 20; Fotos gezielt über den Lichtgradienten ausgewählt (kein Zufallsmittel)"
+  },
+  {
+    "id": "lvb-licht-badin-grundflaeche",
+    "groesse": "Grundfläche Buchenurwald Badín (BHD > 7 cm)",
+    "wert": 42.3,
+    "einheit": "m²/ha",
+    "geltung": "Buchenurwald Badín (Slowakei)",
+    "quelle": "jarcuska-2010-hemisphaerenfotos-software",
+    "fundstelle": "S. 148",
+    "status": "belegt",
+    "anmerkung": "394 Bäume/ha, 794 m³/ha"
+  },
+  {
+    "id": "lvb-hemifoto-softwarefehler-buche",
+    "groesse": "Mittlere Abweichung der relativen Gesamtstrahlung zwischen zwei Auswerteprogrammen bei automatischem Schwellenwert, Buchenurwald",
+    "spanne": [
+      1.2,
+      2.5
+    ],
+    "einheit": "Prozentpunkte",
+    "geltung": "Hemisphärenfotos unter Buche (Badín)",
+    "quelle": "jarcuska-2010-hemisphaerenfotos-software",
+    "fundstelle": "S. 151, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "bei gleichem Schwellenwert nur 0,25–0,55 Punkte; Fichtenwald 3,1–3,6 Punkte"
+  },
+  {
+    "id": "lvb-hemifoto-autobelichtung-ueberschaetzung-dicht",
+    "groesse": "Überschätzung des Lückenanteils durch automatisch belichtete Hemisphärenfotos unter dichtem Dach (Lückenanteil < 15 %)",
+    "wert": 182,
+    "einheit": "%",
+    "geltung": "Hemisphärenfotografie allgemein (Messort China)",
+    "quelle": "beckschaefer-2013-belichtung-hemisphaerenfotos",
+    "fundstelle": "S. 232, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "mittlerer Lückenanteil korrekt belichtet 4,02 %, automatisch 11,35 %; Einzelfälle über 900 %; offen (> 30 %) nur rund 5 %"
+  },
+  {
+    "id": "lvb-uholka-grundflaeche-inventur",
+    "groesse": "Grundfläche lebender Bäume (BHD ≥ 6 cm) im Buchenurwald Uholka-Schyrokyj Luh",
+    "wert": 36.6,
+    "spanne": [
+      35.5,
+      37.5
+    ],
+    "einheit": "m²/ha",
+    "bezugsjahr": 2010,
+    "geltung": "Buchenurwald Uholka-Schyrokyj Luh (Ukraine), Landschaftsmittel",
+    "quelle": "commarmot-2013-uholka-inventur",
+    "fundstelle": "S. 47, Tab. 6.4",
+    "status": "belegt",
+    "anmerkung": "± 0,8 (SE); Spanne = Mittel der Teilgebiete Uholka und Schyrokyj Luh; Vorrat lebend 582 m³/ha"
+  },
+  {
+    "id": "lvb-uholka-anteil-nicht-in-luecke",
+    "groesse": "Anteil der Probekreismittelpunkte, die nicht in einer Kronenlücke liegen",
+    "wert": 61,
+    "einheit": "%",
+    "bezugsjahr": 2010,
+    "geltung": "Buchenurwald Uholka-Schyrokyj Luh",
+    "quelle": "commarmot-2013-uholka-inventur",
+    "fundstelle": "S. 48, Abb. 6.8b",
+    "status": "belegt",
+    "anmerkung": "nur 16 % der Mittelpunkte in Lücken über 200 m²"
+  },
+  {
+    "id": "lvb-licht-uholka-b-implizit",
+    "groesse": "Aus Urwald-Lichtwerten und Inventur-Grundfläche abgeleiteter Extinktionskoeffizient b in T = exp(−b·G)",
+    "wert": 0.1,
+    "spanne": [
+      0.093,
+      0.108
+    ],
+    "einheit": "je m²/ha",
+    "geltung": "Buchenurwald, tiefer Schatten",
+    "quelle": "commarmot-2013-uholka-inventur",
+    "fundstelle": "eigene Rechnung: Licht 1,9–3,3 % (petrovska-2022-ueberleben-schatten-buche, S. 45–49) und G 36,6 m²/ha (Tab. 6.4)",
+    "status": "schaetzung",
+    "anmerkung": "Grundfläche der Lichtmessflächen selbst unbekannt (Landschaftsmittel); Achsenabschnitt 100 % angenommen"
+  },
+  {
+    "id": "lvb-licht-hainich-par-mittel",
+    "groesse": "Relative PAR-Bestrahlung (Quantensensor, bedeckter Himmel) in alten Buchen-/Laubmischbeständen des Nationalparks Hainich, Mittel der Flächenmittel",
+    "wert": 1.5,
+    "spanne": [
+      0.8,
+      3.3
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2005,
+    "geltung": "Nationalpark Hainich (Thüringen), 21 Flächen à 400 m², Bestände ≥ 200 Jahre",
+    "quelle": "moelder-2014-hainich-krautschicht-licht",
+    "fundstelle": "Tab. 1; Kap. 2.3.1.3 (Methode); Diskussion (Mittel 1,5 %, SE 0,1)",
+    "status": "belegt",
+    "anmerkung": "40 Punkte je Fläche, Juli–August; Grundfläche nicht angegeben. Göttinger Wald (bewirtschaftet) 3,6 % (1,1–10,5)"
+  },
+  {
+    "id": "lvb-licht-buche-wirtschaftswald-schirm-pacl",
+    "groesse": "Relatives Licht (PACL, Hemisphärenfoto, März–Oktober) unter geschlossenem 80-jährigem Buchen-Wirtschaftswald",
+    "spanne": [
+      5,
+      10
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2002,
+    "geltung": "Börzsöny (Nordungarn), submontaner Buchenwald",
+    "quelle": "mihok-2005-luecken-licht-buche",
+    "fundstelle": "S. 28",
+    "status": "belegt",
+    "anmerkung": "Bezugszeitraum schließt unbelaubtes Frühjahr ein; Grundfläche nicht angegeben"
+  },
+  {
+    "id": "lvb-licht-luecke-klein-diffus-mitte",
+    "groesse": "Diffuses relatives Licht in der Mitte kleiner Lücken (10–15 m, Baumhöhe : Durchmesser 1 : 0,5)",
+    "wert": 15,
+    "einheit": "%",
+    "geltung": "Buchen-Wirtschaftswald Nordungarn, Bestandeshöhe 25 m",
+    "quelle": "mihok-2005-luecken-licht-buche",
+    "fundstelle": "S. 29; Tab. 1a",
+    "status": "belegt",
+    "anmerkung": "Transektmittel kleine Lücken: Gesamtlicht 8,6 % (3,9–14,8), diffus 10,3 % (4,5–16,4)"
+  },
+  {
+    "id": "lvb-licht-luecke-gross-diffus-mitte",
+    "groesse": "Diffuses relatives Licht in der Mitte großer Lücken (35–40 m, Baumhöhe : Durchmesser 1 : 1,5)",
+    "spanne": [
+      30,
+      36
+    ],
+    "einheit": "%",
+    "geltung": "Buchen-Wirtschaftswald Nordungarn, Bestandeshöhe 25 m",
+    "quelle": "mihok-2005-luecken-licht-buche",
+    "fundstelle": "S. 29; Tab. 1b",
+    "status": "belegt",
+    "anmerkung": "Transektmittel große Lücken: Gesamtlicht 16,7 % (3,8–34,6); Licht fällt 10–15 m (halbe Baumhöhe) unter dem Schirm unter 10 %"
+  },
+  {
+    "id": "lvb-licht-fichte-alt-isf",
+    "groesse": "Relatives Diffuslicht (ISF, Hemisphärenfoto) unter 110-jährigem Fichtenbestand mit 35–46 m²/ha",
+    "spanne": [
+      18,
+      21
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2012,
+    "geltung": "Slowakische Beskiden, ein Fichten-Altbestand, Oberhöhe 36–38 m",
+    "quelle": "jaloviar-2013-licht-fichte-unterbau",
+    "fundstelle": "Tab. 1, Tab. 2, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "linearer Rückgang nur rund 0,14 Prozentpunkte je m²/ha (r² 0,55); Direkt- und Gesamtlicht ohne Zusammenhang mit G"
+  },
+  {
+    "id": "lvb-licht-fichte-tanne-dauerwald-isf-median",
+    "groesse": "Median des relativen Diffuslichts (Hemisphärenfoto, 1,3 m) in Fichten-Tannen-Beständen in Überführung mit 39–47 m²/ha",
+    "spanne": [
+      12.0,
+      13.2
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "Westkarpaten (Slowakei), zwei Bestände, Tanne 13–33 % der Grundfläche",
+    "quelle": "vencurik-2020-fichte-tanne-dauerwald-licht",
+    "fundstelle": "S. 58; Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Vergleichswerte aus Fichten-Tannen-(Buchen-)Plenterwäldern 3,9–6,4 % nur sekundär zitiert (S. 61)"
+  },
+  {
+    "id": "lvb-licht-kern-vergleich-b010",
+    "groesse": "Stützwerte relatives Licht unter Buche bei b = 0,10 je m²/ha ohne Untergrenze (G = 25 / 30 / 35 / 40 m²/ha)",
+    "spanne": [
+      1.8,
+      8.2
+    ],
+    "einheit": "%",
+    "geltung": "geschlossene buchendominierte Bestände (Vorschlag)",
+    "quelle": "kovacs-2017-mikroklima-bestandesstruktur",
+    "fundstelle": "eigene Rechnung; Kalibrierpunkte Tab. 1/S. 13 und commarmot-2013-uholka-inventur Tab. 6.4 mit petrovska-2022-ueberleben-schatten-buche",
+    "status": "schaetzung",
+    "anmerkung": "8,2 / 5,0 / 3,0 / 1,8 %; Kern derzeit max(3,1; 100·exp(−0,146·G)) = 3,1 % ab 24 m²/ha. Nur zwei Kalibrierpunkte, beide Mischungs- bzw. Landschaftsmittel"
+  },
+  {
+    "id": "lvb-hoehenzuwachs-buche-schirm-haye",
+    "groesse": "Höhenzuwachs kleiner Buchen-Naturverjüngung unter geschlossenem Buchenschirm (vor Auflichtung, Licht vermutlich unter 3 %)",
+    "wert": 1.2,
+    "einheit": "cm/a",
+    "geltung": "Lothringen, Buchen-Hainbuchen-Altbestand auf Kalk; Sämlinge 5–15 Jahre, bis 0,4 m",
+    "quelle": "collet-2001-buche-kronenoeffnung-zuwachs",
+    "fundstelle": "S. 127, S. 131",
+    "status": "belegt",
+    "anmerkung": "Licht unter dem geschlossenen Schirm nicht gemessen; Autoren nennen für reife Buchenbestände meist unter 3 % (S. 128)."
+  },
+  {
+    "id": "lvb-durchmesserzuwachs-buche-schirm-haye",
+    "groesse": "Durchmesserzuwachs kleiner Buchen-Naturverjüngung unter geschlossenem Buchenschirm",
+    "wert": 0.18,
+    "einheit": "mm/a",
+    "geltung": "wie lvb-hoehenzuwachs-buche-schirm-haye",
+    "quelle": "collet-2001-buche-kronenoeffnung-zuwachs",
+    "fundstelle": "S. 127",
+    "status": "belegt",
+    "anmerkung": "Diskussion nennt 0,17 mm (S. 131)."
+  },
+  {
+    "id": "lvb-hoehenzuwachs-buche-loch-4j",
+    "groesse": "Höhenzuwachs der Buchenverjüngung vier Jahre nach Lochhieb (26–52 % Gesamtstrahlung)",
+    "wert": 9.5,
+    "einheit": "cm/a",
+    "geltung": "Lothringen, Buchen-Naturverjüngung",
+    "quelle": "collet-2001-buche-kronenoeffnung-zuwachs",
+    "fundstelle": "S. 127, Tab. I",
+    "status": "belegt",
+    "anmerkung": "Unter aufgelichtetem Schirm (5–15 %) 3,8 cm/a."
+  },
+  {
+    "id": "lvb-hoehenzuwachs-buche-auflichtung-4j",
+    "groesse": "Höhenzuwachs der Buchenverjüngung vier Jahre nach Auflichtung (5–15 % Gesamtstrahlung)",
+    "wert": 3.8,
+    "einheit": "cm/a",
+    "geltung": "Lothringen, Buchen-Naturverjüngung",
+    "quelle": "collet-2001-buche-kronenoeffnung-zuwachs",
+    "fundstelle": "S. 127, Tab. I",
+    "status": "belegt",
+    "anmerkung": "Durchmesserzuwachs 0,21 mm/a; Höhenreaktion setzt erst ab dem zweiten Jahr ein."
+  },
+  {
+    "id": "lvb-verzoegerung-hoehenreaktion-buche-freistellung",
+    "groesse": "Verzögerung der Höhenreaktion von Buchenverjüngung nach Freistellung",
+    "spanne": [
+      1,
+      2
+    ],
+    "einheit": "Jahre",
+    "geltung": "Buchen-Naturverjüngung bis 0,4 m, Lothringen",
+    "quelle": "collet-2001-buche-kronenoeffnung-zuwachs",
+    "fundstelle": "S. 127, S. 131, Abb. 1",
+    "status": "belegt",
+    "anmerkung": "Durchmesser reagiert im ersten Jahr, Höhenzuwachs bleibt im ersten Jahr gleich und steigt dann stetig über mindestens drei Jahre; Nachwirkung des früheren Lichts auf die Höhe zwei Jahre (collet-2006-buche-sterblichkeit-schirm, S. 2)."
+  },
+  {
+    "id": "lvb-mindestlicht-buche-ueberleben-kontrolliert",
+    "groesse": "Mindestlicht für das Überleben junger Buchen unter kontrollierten Bedingungen",
+    "wert": 1,
+    "einheit": "% der Gesamtstrahlung",
+    "geltung": "Topf- und Schattierversuche (Literaturübersicht)",
+    "quelle": "collet-2001-buche-kronenoeffnung-zuwachs",
+    "fundstelle": "S. 131",
+    "status": "schaetzung",
+    "anmerkung": "Nur sekundär (Collet u. a. zitieren Burschel/Huss und Watt). In Naturverjüngung überleben Buchen laut derselben Übersicht bei etwa 3–5 %."
+  },
+  {
+    "id": "lvb-mindestlicht-buche-ueberleben-natur",
+    "groesse": "Licht, bei dem Buchen-Naturverjüngung nach Literatur überlebt",
+    "spanne": [
+      3,
+      5
+    ],
+    "einheit": "% der Gesamtstrahlung",
+    "geltung": "Naturverjüngung, Mitteleuropa (Literaturübersicht)",
+    "quelle": "collet-2001-buche-kronenoeffnung-zuwachs",
+    "fundstelle": "S. 131",
+    "status": "schaetzung",
+    "anmerkung": "Nur sekundär; widerspricht teilweise Petrovska 2022 (Überleben im Mittel 72 Jahre bei 1,9–3,3 % diffusem Licht)."
+  },
+  {
+    "id": "lvb-sterbew-buche-durchmesserzuwachs-018",
+    "groesse": "Jährliche Sterbewahrscheinlichkeit von Buchen-Naturverjüngung bei 0,18 mm/a Durchmesserzuwachs (Zweijahresmittel)",
+    "wert": 0.22,
+    "einheit": "1/a",
+    "geltung": "Buchen-Naturverjüngung, Haye (Lothringen), Licht 5–100 %",
+    "quelle": "collet-2006-buche-sterblichkeit-schirm",
+    "fundstelle": "S. 2, Abb. 2a",
+    "status": "schaetzung",
+    "anmerkung": "Aus der in Abb. 2a angegebenen logistischen Gleichung gerechnet. Weitere Stützwerte: 0,05 mm → 0,37; 0,5 mm → 0,08; 1 mm → 0,03; 2 mm → unter 0,01. Beziehung laut Collet und Le Moguedec 2007 zwischen Jahren instabil."
+  },
+  {
+    "id": "lvb-sterbew-buche-durchmesserzuwachs-1mm",
+    "groesse": "Jährliche Sterbewahrscheinlichkeit von Buchen-Naturverjüngung bei 1 mm/a Durchmesserzuwachs",
+    "wert": 0.03,
+    "einheit": "1/a",
+    "geltung": "wie lvb-sterbew-buche-durchmesserzuwachs-018",
+    "quelle": "collet-2006-buche-sterblichkeit-schirm",
+    "fundstelle": "S. 2, Abb. 2a",
+    "status": "schaetzung",
+    "anmerkung": "Aus Gleichung in Abb. 2a gerechnet."
+  },
+  {
+    "id": "lvb-hoehentrieb-buche-5isf-wibbecke",
+    "groesse": "Höhentrieb Buche (0,8–6 m, Dickung) bei 5 % ISF",
+    "wert": 13,
+    "einheit": "cm/a",
+    "geltung": "Buchen-Ahorn-Eschen-Dickung unter Buchenschirm, Kalk, Südniedersachsen",
+    "quelle": "petritan-2009-buche-ahorn-esche-licht",
+    "fundstelle": "S. 65",
+    "status": "belegt",
+    "anmerkung": "Ahorn 15, Esche 18 cm/a bei 5 % ISF. Licht und Höhe eng korreliert (größere Pflanzen im Hellen)."
+  },
+  {
+    "id": "lvb-hoehentrieb-buche-50isf-wibbecke",
+    "groesse": "Höhentrieb Buche bei 50 % ISF",
+    "wert": 51,
+    "einheit": "cm/a",
+    "geltung": "wie lvb-hoehentrieb-buche-5isf-wibbecke",
+    "quelle": "petritan-2009-buche-ahorn-esche-licht",
+    "fundstelle": "S. 65",
+    "status": "belegt",
+    "anmerkung": "Ahorn 76, Esche 71 cm/a."
+  },
+  {
+    "id": "lvb-hoehentrieb-wendepunkt-buche-isf",
+    "groesse": "Licht am Wendepunkt (etwa halber Höchstzuwachs) der Höhentrieb-Licht-Kurve, Buche",
+    "wert": 17.1,
+    "einheit": "% ISF",
+    "geltung": "wie lvb-hoehentrieb-buche-5isf-wibbecke",
+    "quelle": "petritan-2009-buche-ahorn-esche-licht",
+    "fundstelle": "S. 65, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Ahorn 26,3 %, Esche 30,9 %; Asymptote Buche 53, Ahorn 89, Esche 96 cm/a."
+  },
+  {
+    "id": "lvb-jahrring-buche-5isf-wibbecke",
+    "groesse": "Jahrringbreite Buche (Dickung) bei 5 % ISF",
+    "wert": 0.3,
+    "einheit": "mm/a",
+    "geltung": "wie lvb-hoehentrieb-buche-5isf-wibbecke",
+    "quelle": "petritan-2009-buche-ahorn-esche-licht",
+    "fundstelle": "S. 65",
+    "status": "belegt",
+    "anmerkung": "Ahorn 0,33, Esche 0,27 mm; bei 50 % ISF 1,47 / 1,45 / 1,78 mm."
+  },
+  {
+    "id": "lvb-isf-ahorn-esche-hoehenvorsprung",
+    "groesse": "Mindestlicht für klaren Höhenvorsprung von Bergahorn und Esche vor Buche",
+    "wert": 20,
+    "einheit": "% ISF",
+    "geltung": "Buchen-Edellaubholz-Verjüngung, Oberhöhe 6–8 m",
+    "quelle": "petritan-2009-buche-ahorn-esche-licht",
+    "fundstelle": "S. 72",
+    "status": "belegt",
+    "anmerkung": "Unter 20 % ISF werden Ahorn und Esche langfristig verdrängt; Empfehlung 20–30 %."
+  },
+  {
+    "id": "lvb-kompensationspunkt-buche-rgr-gesetzt",
+    "groesse": "Lichtkompensationspunkt des relativen Höhenzuwachses junger Buchen (Modellannahme)",
+    "wert": 2,
+    "einheit": "% relatives PAR",
+    "geltung": "Buchen 1–4 Jahre, Topfversuch und Lochhiebe Göttinger Wald",
+    "quelle": "wagner-2009-buche-hoehenwachstum-modelle",
+    "fundstelle": "Tab. 2",
+    "status": "schaetzung",
+    "anmerkung": "Von den Autoren vorab gesetzt, nicht geschätzt."
+  },
+  {
+    "id": "lvb-rgr-buche-feld-3pct",
+    "groesse": "Relativer Höhenzuwachs vierjähriger Buchen bei 3 % relativem PAR (Lichtteil des Modells)",
+    "wert": 0.31,
+    "einheit": "1/a",
+    "geltung": "Buchen-Naturverjüngung in Lochhieben, Göttinger Wald",
+    "quelle": "wagner-2009-buche-hoehenwachstum-modelle",
+    "fundstelle": "Abb. 5, Tab. 2",
+    "status": "schaetzung",
+    "anmerkung": "Aus den Parametern der Feldkurve gerechnet; 2 % → 0, 2,5 % → 0,23, 5 % → 0,41, 10 % → 0,45, Asymptote 0,48."
+  },
+  {
+    "id": "lvb-rgr-buche-feld-asymptote",
+    "groesse": "Asymptote des relativen Höhenzuwachses vierjähriger Buchen (Feld)",
+    "wert": 0.48,
+    "einheit": "1/a",
+    "geltung": "wie lvb-rgr-buche-feld-3pct",
+    "quelle": "wagner-2009-buche-hoehenwachstum-modelle",
+    "fundstelle": "S. 706, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Zweijährige Buchen im Topfversuch 2,31; Kurvenform gleich, nur Asymptote sinkt mit Alter/Größe (S. 710–711)."
+  },
+  {
+    "id": "lvb-ueberleben-buche-saat-fichte-7j",
+    "groesse": "Überleben gesäter Buchen unter Fichtenaltbestand über sieben Jahre",
+    "spanne": [
+      86.0,
+      87.6
+    ],
+    "einheit": "%",
+    "geltung": "Gezäunte Buchensaat unter Fichte, Bayern; Licht im Mittel 6–15 %",
+    "quelle": "ammer-2008-licht-wurzelkonkurrenz-saemlinge",
+    "fundstelle": "S. 723",
+    "status": "belegt",
+    "anmerkung": "Entspricht rund 2 % Verlust je Jahr (eigene Rechnung)."
+  },
+  {
+    "id": "lvb-hoehenzuwachs-buche-saat-fichte-landshut",
+    "groesse": "Mittlerer Höhenzuwachs gesäter Buchen unter Fichte bei 6,1 % mittlerem relativem PAR (1,6–14,1 %)",
+    "wert": 10.9,
+    "einheit": "cm/a",
+    "geltung": "Landshut, Fichtenaltbestand, Jahre 1–7",
+    "quelle": "ammer-2008-licht-wurzelkonkurrenz-saemlinge",
+    "fundstelle": "S. 723, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Freising (15 % mittleres PAR) 12,6 cm/a."
+  },
+  {
+    "id": "lvb-hoehenzuwachs-buche-alpen-700cm",
+    "groesse": "Höhenzuwachs unverbissener Buchen von 7 m Höhe im Bergmischwald",
+    "spanne": [
+      15,
+      25
+    ],
+    "einheit": "cm/a",
+    "geltung": "Fichten-Tannen-Buchen-Plenterwälder, französische Alpen und Jura",
+    "quelle": "unkule-2022-fichte-tanne-buche-alpen-verjuengung",
+    "fundstelle": "S. 11",
+    "status": "belegt",
+    "anmerkung": "Potenzmodell ΔH = a·H^b·exp(c·Tmax)·O^d, Buche d = 0,077 (schwach)."
+  },
+  {
+    "id": "lvb-lichtexponent-buche-alpen",
+    "groesse": "Exponent der Kronenöffnung im Höhenzuwachsmodell, Buche",
+    "wert": 0.077,
+    "einheit": "–",
+    "geltung": "wie lvb-hoehenzuwachs-buche-alpen-700cm",
+    "quelle": "unkule-2022-fichte-tanne-buche-alpen-verjuengung",
+    "fundstelle": "Tab. 6",
+    "status": "belegt",
+    "anmerkung": "CC BY. Fichte 0,190, Tanne 0,201; Höhenexponent Buche 0,774, Fichte 1,170, Tanne 0,904; Öffnung per Densiometer, nicht Strahlung."
+  },
+  {
+    "id": "lvb-saemlingsdichte-buche-dichteklassen-karpaten",
+    "groesse": "Buchen-Sämlingsdichte (unter 0,5 m) bei geringer / mittlerer / hoher relativer Bestandesdichte (Buchen-Tannen-Bestände)",
+    "wert": 1.34,
+    "spanne": [
+      0.98,
+      1.34
+    ],
+    "einheit": "1/m²",
+    "geltung": "Westkarpaten, Buchen-Tannen-Mischwälder, Grundfläche 14–81 m²/ha",
+    "quelle": "paluch-2019-verjuengung-mischung-dichte-karpaten",
+    "fundstelle": "S. 893",
+    "status": "belegt",
+    "anmerkung": "Gering 1,07, mittel 1,34, hoch (über 90 %) 0,98 je m²; Fichtensämlinge in dichten Buchenbeständen fehlen; Tanne unabhängig von der Bestandesdichte."
+  },
+  {
+    "id": "lvb-licht-null-hoehenzuwachs-tanne",
+    "groesse": "Relatives Licht, bei dem der relative Höhenzuwachs von Tannen-Vorausverjüngung null wird (logarithmische Regression)",
+    "wert": 1.3,
+    "einheit": "% relative PPFD",
+    "geltung": "Tanne 0,8–2,2 m, Fichten-Tannen-Bergwald Ostalpen, Daten 2–32 %",
+    "quelle": "grassi-2005-fichte-tanne-licht-morphologie",
+    "fundstelle": "Abb. 2A",
+    "status": "schaetzung",
+    "anmerkung": "Aus der Gleichung in Abb. 2A gerechnet (Extrapolation knapp unter der Datenspanne); Fichte ebenfalls etwa 1,3 %."
+  },
+  {
+    "id": "lvb-rhg-tanne-2-5-20pct",
+    "groesse": "Relativer Höhenzuwachs Tanne (0,8–2,2 m) bei 2 / 5 / 20 % Licht",
+    "wert": 0.034,
+    "spanne": [
+      0.011,
+      0.069
+    ],
+    "einheit": "1/a",
+    "geltung": "wie lvb-licht-null-hoehenzuwachs-tanne",
+    "quelle": "grassi-2005-fichte-tanne-licht-morphologie",
+    "fundstelle": "Abb. 2A",
+    "status": "schaetzung",
+    "anmerkung": "wert = 5 %; 2 % → 0,011, 20 % → 0,069 (aus Gleichung in Abb. 2A). 1,5-m-Tanne: rund 2 / 5 / 10 cm/a."
+  },
+  {
+    "id": "lvb-mindestlicht-gutes-wachstum-tanne-fichte",
+    "groesse": "Grobe Mindestschwelle des Lichts für gutes Wachstum von Tannen- und Fichten-Vorausverjüngung",
+    "spanne": [
+      15,
+      20
+    ],
+    "einheit": "% relative PPFD",
+    "geltung": "wie lvb-licht-null-hoehenzuwachs-tanne",
+    "quelle": "grassi-2005-fichte-tanne-licht-morphologie",
+    "fundstelle": "S. 272",
+    "status": "belegt",
+    "anmerkung": "Abflachen aller Merkmale über 15–20 %."
+  },
+  {
+    "id": "lvb-lichtbedarf-tanne-nach-alter",
+    "groesse": "Lichtbedarf der Tanne nach Alter: erste zwei Jahre / fünfjährig in Naturbeständen / 5–15-jährig (Optimum)",
+    "wert": 5,
+    "spanne": [
+      5,
+      25
+    ],
+    "einheit": "% Freilandlicht",
+    "geltung": "Tanne, Polen (Literatur)",
+    "quelle": "robakowski-2005-tanne-schatten-herkuenfte",
+    "fundstelle": "S. 459–460",
+    "status": "schaetzung",
+    "anmerkung": "Nur sekundär nach Jaworski 1995: etwa 5 % in den ersten zwei Jahren, fünfjährige bis 8 %, mit 5–15 Jahren 10–33 % ertragen, Optimum 15–25 %."
+  },
+  {
+    "id": "lvb-einwuchs-buche-langula-g20",
+    "groesse": "Einwuchs an der Kluppschwelle 8 cm bei Grundfläche 20 m²/ha (abgeleitet: Stammzahl 8–12 cm × Durchmesserzuwachs der 10-cm-Klasse ÷ 40 mm)",
+    "wert": 6.0,
+    "einheit": "Bäume/ha/a",
+    "geltung": "Thüringen (Buchen-Plenterwald Langula)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 97, Gl. 4 und 7 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Stammzahl 8–12 cm nach Gl. 7: 109 je ha. Steiler als die Exploratorien-Beobachtung (dort > 35 m²/ha noch 3,7 je ha·a); Langula-Zuwachsfunktion erreicht null bei etwa 27 m²/ha"
+  },
+  {
+    "id": "lvb-einwuchs-buche-langula-g22",
+    "groesse": "Einwuchs an der Kluppschwelle 8 cm bei Grundfläche 22 m²/ha (abgeleitet: Stammzahl 8–12 cm × Durchmesserzuwachs der 10-cm-Klasse ÷ 40 mm)",
+    "wert": 3.9,
+    "einheit": "Bäume/ha/a",
+    "geltung": "Thüringen (Buchen-Plenterwald Langula)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 97, Gl. 4 und 7 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Stammzahl 8–12 cm nach Gl. 7: 89 je ha. Steiler als die Exploratorien-Beobachtung (dort > 35 m²/ha noch 3,7 je ha·a); Langula-Zuwachsfunktion erreicht null bei etwa 27 m²/ha"
+  },
+  {
+    "id": "lvb-einwuchs-buche-langula-g24",
+    "groesse": "Einwuchs an der Kluppschwelle 8 cm bei Grundfläche 24 m²/ha (abgeleitet: Stammzahl 8–12 cm × Durchmesserzuwachs der 10-cm-Klasse ÷ 40 mm)",
+    "wert": 2.0,
+    "einheit": "Bäume/ha/a",
+    "geltung": "Thüringen (Buchen-Plenterwald Langula)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 97, Gl. 4 und 7 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Stammzahl 8–12 cm nach Gl. 7: 70 je ha. Steiler als die Exploratorien-Beobachtung (dort > 35 m²/ha noch 3,7 je ha·a); Langula-Zuwachsfunktion erreicht null bei etwa 27 m²/ha"
+  },
+  {
+    "id": "lvb-einwuchs-buche-langula-g25",
+    "groesse": "Einwuchs an der Kluppschwelle 8 cm bei Grundfläche 25 m²/ha (abgeleitet: Stammzahl 8–12 cm × Durchmesserzuwachs der 10-cm-Klasse ÷ 40 mm)",
+    "wert": 1.2,
+    "einheit": "Bäume/ha/a",
+    "geltung": "Thüringen (Buchen-Plenterwald Langula)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 97, Gl. 4 und 7 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Stammzahl 8–12 cm nach Gl. 7: 60 je ha. Steiler als die Exploratorien-Beobachtung (dort > 35 m²/ha noch 3,7 je ha·a); Langula-Zuwachsfunktion erreicht null bei etwa 27 m²/ha"
+  },
+  {
+    "id": "lvb-einwuchs-buche-langula-g27",
+    "groesse": "Einwuchs an der Kluppschwelle 8 cm bei Grundfläche 27 m²/ha (abgeleitet: Stammzahl 8–12 cm × Durchmesserzuwachs der 10-cm-Klasse ÷ 40 mm)",
+    "wert": 0.07,
+    "einheit": "Bäume/ha/a",
+    "geltung": "Thüringen (Buchen-Plenterwald Langula)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 97, Gl. 4 und 7 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Stammzahl 8–12 cm nach Gl. 7: 41 je ha. Steiler als die Exploratorien-Beobachtung (dort > 35 m²/ha noch 3,7 je ha·a); Langula-Zuwachsfunktion erreicht null bei etwa 27 m²/ha"
+  },
+  {
+    "id": "lvb-zuwachs-stangen-10cm-langula-g20",
+    "groesse": "Durchmesserzuwachs der 10-cm-Klasse (Nachwuchs) bei Grundfläche 20 m²/ha",
+    "wert": 2.21,
+    "einheit": "mm/a",
+    "geltung": "Thüringen (Buchen-Plenterwald Langula)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 97, Gl. 4 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Zuwachs fällt mit der dritten Potenz der Grundfläche dickerer Bäume (GCUM); Quelle nennt Wachstumsstillstand bei 24–25 m²/ha (S. 99)"
+  },
+  {
+    "id": "lvb-zuwachs-stangen-10cm-langula-g24",
+    "groesse": "Durchmesserzuwachs der 10-cm-Klasse (Nachwuchs) bei Grundfläche 24 m²/ha",
+    "wert": 1.14,
+    "einheit": "mm/a",
+    "geltung": "Thüringen (Buchen-Plenterwald Langula)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 97, Gl. 4 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Zuwachs fällt mit der dritten Potenz der Grundfläche dickerer Bäume (GCUM); Quelle nennt Wachstumsstillstand bei 24–25 m²/ha (S. 99)"
+  },
+  {
+    "id": "lvb-zuwachs-stangen-10cm-langula-g25",
+    "groesse": "Durchmesserzuwachs der 10-cm-Klasse (Nachwuchs) bei Grundfläche 25 m²/ha",
+    "wert": 0.81,
+    "einheit": "mm/a",
+    "geltung": "Thüringen (Buchen-Plenterwald Langula)",
+    "quelle": "schuetz-2006-buchenplenterwald-gleichgewicht",
+    "fundstelle": "S. 97, Gl. 4 (eigene Rechnung)",
+    "status": "schaetzung",
+    "anmerkung": "Zuwachs fällt mit der dritten Potenz der Grundfläche dickerer Bäume (GCUM); Quelle nennt Wachstumsstillstand bei 24–25 m²/ha (S. 99)"
+  },
+  {
+    "id": "lvb-einwuchs-buche-weberstedter-1cm",
+    "groesse": "Einwuchs Buche über 1 cm BHD bei Grundfläche 36–37 m²/ha ohne Nutzung",
+    "wert": 1.9,
+    "einheit": "Bäume/ha/a",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen, Weberstedter Holz (Nationalpark Hainich), seit ~1950 ungenutzt",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "Tab. 1 (eigene Rechnung: Bestand 2007 − (Bestand 1999 − Tote), 28,5 ha, 8 Jahre)",
+    "status": "schaetzung",
+    "anmerkung": "435 Buchen auf 28,5 ha in 8 Jahren; alle Arten 2,1 je ha·a; 27 Bäume ohne Status (±0,1)"
+  },
+  {
+    "id": "lvb-stammzahl-buche-weberstedter-ab1cm",
+    "groesse": "Stammzahl Buche ab 1 cm BHD",
+    "wert": 467,
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 1999,
+    "geltung": "Thüringen, Weberstedter Holz (Nationalpark Hainich), seit ~1950 ungenutzt",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "Tab. 1 (eigene Rechnung: 13.297 / 28,5 ha)",
+    "status": "belegt",
+    "anmerkung": "2007: 428 je ha; Stammzahl Buche −8 % in 8 Jahren"
+  },
+  {
+    "id": "lvb-sterben-buche-weberstedter-anzahl",
+    "groesse": "Abgestorbene Buchen je ha und Jahr (alle Durchmesser ab 1 cm)",
+    "wert": 6.7,
+    "einheit": "Bäume/ha/a",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen, Weberstedter Holz (Nationalpark Hainich), seit ~1950 ungenutzt",
+    "quelle": "holzwarth-2013-mortalitaet-hainich",
+    "fundstelle": "Tab. 1 (eigene Rechnung: 1535 / 28,5 ha / 8 a)",
+    "status": "belegt",
+    "anmerkung": "Sterben übersteigt Einwuchs etwa um das 3,5-Fache"
+  },
+  {
+    "id": "lvb-keimlinge-buche-weberstedter-schirm",
+    "groesse": "Keimlinge unter geschlossenem Schirm (vor allem Buche und Esche)",
+    "wert": 35000,
+    "einheit": "Pflanzen/ha",
+    "geltung": "Thüringen, Weberstedter Holz (Nationalpark Hainich), seit ~1950 ungenutzt",
+    "quelle": "butler-manning-2007-weberstedter-holz",
+    "fundstelle": "S. 2",
+    "status": "belegt",
+    "anmerkung": "in Lücken etwa 70.000 je ha; Grundfläche 36 m²/ha"
+  },
+  {
+    "id": "lvb-hoehenstagnation-verjuengung-weberstedter",
+    "groesse": "Höhe, bei der das Wachstum von Buchen- und Eschenverjüngung unter Schirm stagniert",
+    "wert": 50,
+    "einheit": "cm",
+    "geltung": "Thüringen, Weberstedter Holz (Nationalpark Hainich), seit ~1950 ungenutzt",
+    "quelle": "butler-manning-2007-weberstedter-holz",
+    "fundstelle": "S. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "lvb-lueckenanteil-weberstedter",
+    "groesse": "Anteil der Kronendachlücken an der Fläche",
+    "spanne": [
+      2,
+      4
+    ],
+    "einheit": "%",
+    "geltung": "Thüringen, Weberstedter Holz (Nationalpark Hainich), seit ~1950 ungenutzt",
+    "quelle": "butler-manning-2007-weberstedter-holz",
+    "fundstelle": "S. 2",
+    "status": "belegt",
+    "anmerkung": "mittlere Lücke 110–130 m², größte 800 m²"
+  },
+  {
+    "id": "lvb-n7-12-plenterversuchsflaechen-2009",
+    "groesse": "Stammzahl 7–11,9 cm BHD auf 13 Plenter-Versuchsflächen (Keula, Hainich), G 20,8–39,0 m²/ha",
+    "wert": 48,
+    "spanne": [
+      21,
+      126
+    ],
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2009,
+    "geltung": "Thüringen (Buchenplenterwald)",
+    "quelle": "hessenmoeller-2018-buchenplenterwald-thueringen",
+    "fundstelle": "Supplement 4 (eigene Auswertung)",
+    "status": "belegt",
+    "anmerkung": "Median 48; Korrelation mit G r = −0,24, getragen von einer Fläche (G 39,0: 21 Stämme); ohne sie kein Trend. 7–9,9 cm: Median 28, Spanne 6–89"
+  },
+  {
+    "id": "lvb-grundflaeche-buchen-nwr-ch",
+    "groesse": "Grundfläche lebender Bäume (ab 12 cm) in Schweizer Buchen-Naturwaldreservaten nach 21 bis über 50 Jahren ohne Nutzung",
+    "wert": 40,
+    "spanne": [
+      22.9,
+      53.3
+    ],
+    "einheit": "m²/ha",
+    "geltung": "Schweiz (17 Buchen-Naturwaldreservate)",
+    "quelle": "heiri-2012-naturwaldreservate-naturnaehe",
+    "fundstelle": "Tab. 1; S. 213, Abb. 3",
+    "status": "belegt",
+    "anmerkung": "Mittel aller Reservate rund 40 m²/ha, bewirtschafteter Wald rund 30 m²/ha"
+  },
+  {
+    "id": "lvb-einwuchs-buche-faktor-g-plus10-ch",
+    "groesse": "Änderung des Buchen-Einwuchses (Schwelle 4 cm) bei +10 m²/ha Grundfläche in reiner Buche, übrige Größen konstant",
+    "wert": 0.88,
+    "einheit": "Faktor",
+    "geltung": "Schweiz (Naturwaldreservate)",
+    "quelle": "mathys-2021-einwuchs-mortalitaet-reservate",
+    "fundstelle": "Tab. 1 und 3 (eigene Rechnung: exp(−0,277·10/11,1 + 0,137·10/11,7))",
+    "status": "schaetzung",
+    "anmerkung": "schwacher G-Effekt; stärker wirken artspezifische Stammzahl (+) und relativer Grundflächenzuwachs (+)"
+  },
+  {
+    "id": "lvb-stammzahlabnahme-reservate-submontan-ch",
+    "groesse": "Abnahme der Stammzahl (ab 8 cm) je Jahrzehnt in submontanen Naturwaldreservaten",
+    "wert": 158,
+    "einheit": "Bäume/ha je Jahrzehnt",
+    "geltung": "Schweiz (Naturwaldreservate, submontan)",
+    "quelle": "mathys-2021-einwuchs-mortalitaet-reservate",
+    "fundstelle": "Abschn. 3.1, Abb. 3",
+    "status": "belegt",
+    "anmerkung": "± 7,9; obermontan 88 ± 8,5"
+  },
+  {
+    "id": "lvb-vorratszunahme-buchen-nwr-hessen",
+    "groesse": "Zunahme des lebenden Derbholzvorrats nach Nutzungsaufgabe",
+    "wert": 5.8,
+    "einheit": "m³/ha/a",
+    "geltung": "Hessen (9 Buchen-Naturwaldreservate, ~20 Jahre)",
+    "quelle": "meyer-2013-wirtschaftswald-urwald",
+    "fundstelle": "S. 12",
+    "status": "belegt",
+    "anmerkung": "bewirtschaftete Vergleichsflächen −1,5 m³/ha/a"
+  },
+  {
+    "id": "lvb-buchen-g-optimum-verjuengungsdichte-b0",
+    "groesse": "Buchen-Grundfläche mit der höchsten Dichte kleiner Buchenverjüngung (20–50 cm)",
+    "wert": 36.5,
+    "spanne": [
+      24,
+      73
+    ],
+    "einheit": "m²/ha",
+    "geltung": "Sachsen",
+    "quelle": "axer-2021-buchenverjuengung-sachsen",
+    "fundstelle": "Tab. 4 (eigene Rechnung: 0,073 / (2 · 0,001))",
+    "status": "schaetzung",
+    "anmerkung": "quadratischer Koeffizient auf 0,001 gerundet; daher breite Spanne"
+  },
+  {
+    "id": "lvb-verbiss-faktor-buchenverjuengung-50",
+    "groesse": "Faktor auf die Dichte von Buchenverjüngung über 50 cm bei 50 % Verbiss an Vogelbeere",
+    "spanne": [
+      0.64,
+      0.74
+    ],
+    "einheit": "Faktor",
+    "geltung": "Sachsen",
+    "quelle": "axer-2021-buchenverjuengung-sachsen",
+    "fundstelle": "Tab. 4 (eigene Rechnung: exp(−0,006·50) bzw. exp(−0,009·50))",
+    "status": "schaetzung",
+    "anmerkung": "0,74 für 50–130 cm, 0,64 für ab 130 cm"
+  },
+  {
+    "id": "lvb-samenfall-buche-vollmast-schirm",
+    "groesse": "Samenfall der Buche unter Schirm im Vollmastjahr",
+    "wert": 624,
+    "einheit": "Samen/m²",
+    "bezugsjahr": 2003,
+    "geltung": "Tschechien (Voděradské bučiny, reine Altbuchenbestände)",
+    "quelle": "bilek-2009-verjuengung-altbuchen",
+    "fundstelle": "S. 149–150",
+    "status": "belegt",
+    "anmerkung": "SD 276; am Bestandesrand 901 je m²; 17–19 % taub"
+  },
+  {
+    "id": "lvb-keimung-buche-bestand",
+    "groesse": "Anteil gekeimter Samen im Bestand nach Vollmast",
+    "wert": 6.8,
+    "einheit": "%",
+    "bezugsjahr": 2004,
+    "geltung": "Tschechien (Voděradské bučiny, reine Altbuchenbestände)",
+    "quelle": "bilek-2009-verjuengung-altbuchen",
+    "fundstelle": "S. 150",
+    "status": "belegt",
+    "anmerkung": "Überleben in der ersten Vegetationszeit 44 %"
+  },
+  {
+    "id": "lvb-ueberleben-mastkohorte-3j-g27",
+    "groesse": "Überleben der Mastkohorte nach 3 Jahren unter lockerem Schirm (G 27,2 m²/ha, Kronenschluss 78 %)",
+    "wert": 60,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Tschechien (Voděradské bučiny, reine Altbuchenbestände)",
+    "quelle": "bilek-2009-verjuengung-altbuchen",
+    "fundstelle": "Tab. 2 und 4 (eigene Rechnung: 168,1 / 279,8)",
+    "status": "belegt"
+  },
+  {
+    "id": "lvb-ueberleben-mastkohorte-3j-g40",
+    "groesse": "Überleben der Mastkohorte nach 3 Jahren unter geschlossenem Schirm (G 40,3 m²/ha, Kronenschluss 108 %)",
+    "wert": 21,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Tschechien (Voděradské bučiny, reine Altbuchenbestände)",
+    "quelle": "bilek-2009-verjuengung-altbuchen",
+    "fundstelle": "Tab. 2 und 4 (eigene Rechnung: 19,8 / 92,7)",
+    "status": "belegt",
+    "anmerkung": "Licht nur einmal nach Laubfall gemessen (RLI 11 % gegen 13 %), daher nicht vom Licht trennbar"
+  },
+  {
+    "id": "lvb-keimlinge-buche-dichter-schirm-g42",
+    "groesse": "Buchenkeimlinge (einjährig + ältere) unter sehr dichtem Schirm (G 42,5 m²/ha, Kronenschluss 100 %)",
+    "wert": 2900,
+    "einheit": "Pflanzen/ha",
+    "bezugsjahr": 2009,
+    "geltung": "Tschechien (Voděradské bučiny, reine Altbuchenbestände)",
+    "quelle": "pena-2010-schirmdichte-buchenverjuengung",
+    "fundstelle": "S. 585",
+    "status": "belegt",
+    "anmerkung": "800 einjährige + 2100 ältere; Vergleichsflächen G 21,6–37,7: 62.000–265.000 gesamt"
+  },
+  {
+    "id": "lvb-streudeckung-dichter-schirm",
+    "groesse": "Streudeckung des Bodens unter sehr dichtem Schirm (G 42,5 m²/ha)",
+    "wert": 93,
+    "einheit": "%",
+    "bezugsjahr": 2009,
+    "geltung": "Tschechien (Voděradské bučiny, reine Altbuchenbestände)",
+    "quelle": "pena-2010-schirmdichte-buchenverjuengung",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "übrige Flächen 54–70 %; Kräuter 0,3 % gegen 14–35 %"
+  },
+  {
+    "id": "lvb-trenching-lichtschwelle-buche",
+    "groesse": "Lichtschwelle, ab der Wurzelkappung des Schirms den Längenzuwachs junger Buchen messbar erhöht",
+    "wert": 22,
+    "einheit": "% Freilandstrahlung (TSF)",
+    "geltung": "Norddeutschland (unter Fichtenaltholz)",
+    "quelle": "petritan-2011-wurzelkappung-unterbau",
+    "fundstelle": "S. 819–820",
+    "status": "belegt",
+    "anmerkung": "Douglasie 16 %; unter der Schwelle kein Wachstumseffekt"
+  },
+  {
+    "id": "lvb-einwuchs-verhaeltnis-exploratorien-g35-g15",
+    "groesse": "Verhältnis Buchen-Einwuchs (> 7 cm) bei G > 35 zu G 15–25 m²/ha",
+    "wert": 0.35,
+    "einheit": "Verhältnis",
+    "geltung": "Thüringen (Hainich-Dün)",
+    "quelle": "schall-2025-exploratorien-waldinventuren",
+    "fundstelle": "flächenweise Einwuchswerte 2008–2018 nach G-Klasse (Werte aus dem Auftrag: 3,7 / 10,5)",
+    "status": "schaetzung",
+    "anmerkung": "Langula-Ableitung G 25 zu G 20: 0,2"
+  }
+]
