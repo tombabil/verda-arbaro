@@ -1,0 +1,376 @@
+[
+  {
+    "id": "sa-spanne-mitte",
+    "regel": "Steht für eine Größe nur eine Spanne zur Verfügung und wird ein einzelner Wert gebraucht, rechnet das Modul mit ihrer Mitte.",
+    "wert": "mitte",
+    "begruendung": "Einfachste neutrale Wahl, wie im Wirtschaftsmodul. Wo eine Spannengrenze bewusst gewählt ist, steht das bei der jeweiligen Annahme.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-zellweite",
+    "wert": 5,
+    "einheit": "m",
+    "begruendung": "Rechenraster der Geländegrößen. 1 m ist für Feuchteindex und Lageindex zu fein (sr-twi-beste-aufloesung-riihimaeki 4–7 m, sr-twi-beste-aufloesung-agren 24–50 m); der Wissenseintrag schlägt 5–10 m vor. 5 m ist die untere Grenze dieses Vorschlags und liegt im finnischen Optimum.",
+    "belege": [
+      "sr-twi-beste-aufloesung-riihimaeki",
+      "sr-twi-beste-aufloesung-agren"
+    ],
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-tpi-radien",
+    "wert": [
+      50,
+      250
+    ],
+    "einheit": "m",
+    "begruendung": "Zwei Radien des Lageindex: 50 m war in Schweden das beste Fenster für die Bodenfeuchte (Wissenseintrag Standort aus dem Relief, Abschnitt 2), der große Radius soll Täler und Rücken der Landschaft erfassen; der Wissenseintrag nennt 200–300 m, gewählt ist die Mitte.",
+    "belege": [
+      "weiss-2001-tpi",
+      "agren-2014-bodenfeuchte-indizes"
+    ],
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-tpi-schwellen",
+    "wert": {
+      "ruecken": 1,
+      "oberhang": 0.5,
+      "unterhang": -0.5,
+      "tal": -1
+    },
+    "einheit": "Standardabweichungen des TPI",
+    "begruendung": "Klassengrenzen nach Weiss (Wissenseintrag Standort aus dem Relief, Tabelle der Hangpositionen; Kennzahl sr-tpi-ebene-max-neigung nennt sie in der Anmerkung). Als eigene Kennung geführt, weil die Grenzen nur in der Anmerkung der Kennzahl stehen; die Werte selbst sind belegt, nicht angenommen.",
+    "belege": [
+      "sr-tpi-ebene-max-neigung",
+      "weiss-2001-tpi"
+    ],
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-tpi-kombination",
+    "wert": "mittel",
+    "begruendung": "Weiss bildet aus zwei Radien zehn Landformen; für sechs Hangpositionen braucht es einen Wert. Gewählt ist das Mittel der beiden standardisierten TPI: Ein kleiner Rücken auf einem großen Hang wird Oberhang, eine Mulde im Talboden Tal. Alternative „staerker“ (der betragsgrößere Wert). Beide Einzelklassen werden zusätzlich ausgegeben.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-strahlung",
+    "wert": {
+      "breite_grad": 51,
+      "tag_von": 121,
+      "tag_bis": 304,
+      "tag_schritt": 3,
+      "minuten_schritt": 10,
+      "durchlaessigkeit": 1,
+      "diffus_anteil": 0
+    },
+    "einheit": "Grad Breite; Tag des Jahres; Minuten; Durchlässigkeit im Zenit (Anteil); Diffusanteil (Anteil)",
+    "begruendung": "Breite: Mitte Thüringens (rund 50,2–51,6° N). Zeitraum 1. Mai bis 31. Oktober wie die belegte Strahlungsrechnung (sr-strahlung-suedhang-28grad, Mai–Oktober), damit der Vergleich gleich gebaut ist. Durchlässigkeit 1: reine Geometrie ohne Atmosphäre (klassische „potentielle“ Einstrahlung); mit 0,7 (übliche Lehrbuchgröße für wolkenlosen Himmel) werden tiefe Sonnenstände schwächer gewichtet, der Prüfbericht zeigt beide. Diffusanteil 0: der Auftrag verlangt die direkte Einstrahlung; der Prüfbericht zeigt die Wirkung eines Diffusanteils. Tag- und Zeitschritt (3 Tage, 10 Minuten): Rechengenauigkeit, Abweichung gegenüber 1 Tag und 1 Minute unter 0,2 Prozentpunkten (Prüfbericht).",
+    "belege": [
+      "sr-strahlung-suedhang-28grad",
+      "sr-strahlung-nordhang",
+      "sr-strahlung-osthang-westhang"
+    ],
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-strahlung-astronomie",
+    "wert": {
+      "schiefe_ekliptik_grad": 23.44,
+      "tag_fruehlingsanfang": 80,
+      "tage_jahr": 365,
+      "minuten_tag": 1440
+    },
+    "einheit": "Grad; Tag des Jahres; Tage; Minuten",
+    "begruendung": "Astronomische Größen für den Sonnenstand: Neigung der Erdachse gegen die Bahnebene, Frühlingsanfang (um den 21. März), Länge des Jahres und des Tages. Allgemein bekannte Konstanten, keine Spielannahme im eigentlichen Sinn; sie stehen hier, damit im Code keine freie Zahl steht. Die vereinfachte Deklinationsformel weicht über das Jahr um höchstens etwa 1–2 Tage vom genauen Sonnenstand ab, im Verhältnis zur Ebene unerheblich.",
+    "status": "konstante"
+  },
+  {
+    "id": "sa-strahlung-horizont",
+    "wert": {
+      "richtungen": 16,
+      "distanz_m": 500
+    },
+    "einheit": "Anzahl Richtungen; m",
+    "begruendung": "Einfache Horizontabschattung (nur auf Wunsch): Horizontwinkel in 16 Richtungen bis 500 m. In einem Mittelgebirgstal reicht der Gegenhang meist weniger als 500 m weit; eine größere Distanz kostet Rechenzeit, ohne die Wärmebelastung im Waldbestand merklich zu ändern (nicht geprüft).",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-kaltluft",
+    "wert": {
+      "neigung_stark_grad": 5,
+      "neigung_schwach_grad": 10,
+      "senke_mindesttiefe_m": 0.5
+    },
+    "einheit": "Grad; m",
+    "begruendung": "Schwellen der Kaltluftlage. Belegt ist nur die Richtung: Kaltluft fließt Hänge hinab und sammelt sich in Mulden, Verebnungen und bei Kaltluftstau; schwach geneigte Hänge sind gefährdet, Hänge mit Abfluss kaum (lwf-2022-merkblatt-31-spaetfrost; sr-spaetfrost-mulde-gegen-hang-30cm; sr-spaetfrost-kahlschlag-hang). Schwellen in Grad oder Senkentiefen fanden sich in keiner Quelle. 5° ist die Ebene-Grenze der Weiss-Klassen (sr-tpi-ebene-max-neigung), 10° eine runde Verdopplung; 0,5 m Senkentiefe liegt über der Höhengenauigkeit eines Laserscanning-Modells nach dem Vergröbern.",
+    "belege": [
+      "sr-spaetfrost-mulde-gegen-hang-30cm",
+      "sr-spaetfrost-kahlschlag-hang",
+      "lwf-2022-merkblatt-31-spaetfrost"
+    ],
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-twi",
+    "wert": {
+      "exponent": 1,
+      "mindestneigung_grad": 0.5,
+      "fuellgefaelle_m": 1e-05
+    },
+    "einheit": "Exponent; Grad; m je Zelle",
+    "begruendung": "Mehrfach-Fließrichtungen mit Exponent 1: niedrige Exponenten (0,5–2) eignen sich für die Bodenfeuchte (Wissenseintrag, Abschnitt 2, nach Sørensen u. a.); 1 ist die Mitte auf logarithmischer Skala. Mindestneigung 0,5°, damit ebene Zellen keinen unendlichen Index erhalten; Füllgefälle 0,01 mm je Zelle, damit Wasser aufgefüllte Senken überquert. Der Index dient nur als Rangfolge und ist auf verkarstetem Kalk ungeprüft.",
+    "belege": [
+      "soerensen-2006-twi-berechnung"
+    ],
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-bonitaet-artzuordnung",
+    "wert": {
+      "buche": "buche",
+      "fichte": "fichte",
+      "kiefer": "kiefer",
+      "eiche": "eiche",
+      "laerche": "laerche",
+      "alh": "edellaubholz",
+      "aln": "edellaubholz",
+      "tanne": "fichte",
+      "douglasie": "fichte"
+    },
+    "begruendung": "Zuordnung der Artengruppen des Kerns zu den Gruppen der Thüringer Prüfung (sr-bwi-th-*). ALH umfasst Esche, Ahorn, Hainbuche, Linde, also genau die Gruppe „edellaubholz“. Für ALN, Tanne und Douglasie gibt es keine Thüringer Werte (zu selten); ALN wie ALH (Laubholz), Tanne und Douglasie wie Fichte, entsprechend Spielannahme 10 des Kerns (Arten ohne eigene Gleichung nutzen die Fichte).",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-bonitaet-richtungen",
+    "wert": {
+      "plateau": -1,
+      "tal": 1,
+      "sonnhang": -1,
+      "schatthang": 1,
+      "neigung": -1
+    },
+    "einheit": "Vorzeichen",
+    "begruendung": "Erwartete Richtung der Reliefeffekte, gegen die unsichere Thüringer Schätzwerte geprüft werden. Plateau/Oberhang schlechter, Tal/Unterhang besser: Inventurmodelle Fichte Österreich (sr-fichte-oberhang-faktor, sr-fichte-unterhang-faktor) und Bayern (sr-fichte-mbi-effekt-mulde), Edellaubholz Wallonien (sr-esche-h50-mulde, sr-bergahorn-h50-hangfuss). Schatthang besser, Sonnhang schlechter: Optimum auf der Schattseite in trockenen Gebieten (sr-buche-hoehe-nordost-kalk gegen sr-buche-hoehe-suedwest-kalk; Wissenseintrag, Streitpunkt Exposition: für den Thüringer Muschelkalk als Annahme). Neigung mindernd: Thüringer Prüfung bei fünf von sechs Artengruppen gesichert.",
+    "belege": [
+      "sr-fichte-oberhang-faktor",
+      "sr-fichte-unterhang-faktor",
+      "sr-fichte-mbi-effekt-mulde",
+      "sr-esche-h50-mulde",
+      "sr-bergahorn-h50-hangfuss",
+      "sr-buche-hoehe-nordost-kalk",
+      "sr-buche-hoehe-suedwest-kalk"
+    ],
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-bonitaet-gewichtung",
+    "wert": {
+      "gesichert": 1,
+      "unsicher_gleiche_richtung": 0.5,
+      "unsicher_gegenrichtung": 0
+    },
+    "einheit": "Anteil des Schätzwerts (auf logarithmischer Skala)",
+    "begruendung": "Ein Thüringer Schätzwert gilt als gesichert, wenn sein 95-%-Vertrauensbereich (Spanne der Kennzahl) null ausschließt; dann zählt er voll. Schließt der Bereich null ein, zählt er halb, wenn die Richtung zu sa-bonitaet-richtungen passt, sonst gar nicht. So wirken nur gesicherte Effekte voll; Zufallsschwankungen gegen die belegte Richtung (z. B. Sonnhang Lärche +7 %) bleiben draußen. Die Hälfte ist eine runde Wahl.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-bonitaet-hangklassen",
+    "wert": {
+      "ruecken": {
+        "glied": "plateau",
+        "anteil": 1
+      },
+      "oberhang": {
+        "glied": "plateau",
+        "anteil": 0.5,
+        "grenze": "sr-fichte-oberhang-faktor"
+      },
+      "mittelhang": null,
+      "ebene": null,
+      "unterhang": {
+        "glied": "tal",
+        "anteil": 0.5,
+        "grenze": "sr-fichte-unterhang-faktor"
+      },
+      "tal": {
+        "glied": "tal",
+        "anteil": 1
+      },
+      "hochflaeche": {
+        "glied": "plateau",
+        "anteil": 0.5
+      }
+    },
+    "begruendung": "Zuordnung der sechs TPI-Klassen zur groben Geländeform der Thüringer Inventur, die nur Plateau-/Kammlage, Tallage, Ebene und Hanglage kennt (Bezug für Plateau und Tal: Ebene und Hanglage zusammen). Rücken = Plateau-/Kammlage, Tal = Tallage, jeweils voll; Mittelhang und Ebene = Bezug (Faktor 1). Ober- und Unterhang hat die Thüringer Inventur nicht: Sie erhalten die Hälfte des Plateau- bzw. Talwerts, höchstens aber so viel wie die einzigen belegten Teileffekte dieser Hangpositionen (Fichte, Österreich: Oberhang nicht unter der unteren Grenze von sr-fichte-oberhang-faktor 0,91, Unterhang nicht über der oberen Grenze von sr-fichte-unterhang-faktor 1,10). Ob ein aus dem Höhenmodell berechneter Lageindex dieselben Klassen trifft wie die Geländeansprache der Inventur, ist ungeprüft (Wissenseintrag, Grenzen der Thüringer Prüfung). Zusätzlich „hochflaeche“ (nur mit dem Schalter hochflaeche, siehe sa-bonitaet-hochflaeche): halber Plateauwert.",
+    "belege": [
+      "sr-fichte-oberhang-faktor",
+      "sr-fichte-unterhang-faktor"
+    ],
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-bonitaet-hochflaeche",
+    "wert": {
+      "z_gross_mindest": 0
+    },
+    "einheit": "Standardabweichungen des TPI mit großem Radius",
+    "begruendung": "Breite Hochflächen (z. B. Muschelkalkplatten) fallen im Lageindex in die Klasse „ebene“, weil ihre Umgebung gleich hoch ist; die Thüringer Inventur spricht sie als Plateaulage an, mit Abschlag. Mit dem Schalter hochflaeche gilt eine ebene Zelle mit standardisiertem TPI (großer Radius) über diesem Wert als Hochfläche und erhält den halben Plateauwert (sa-bonitaet-hangklassen). Die Erkennung ist unsicher: Auch ebene Lagen im Flachland erhalten je nach Rauschen positive Werte. Darum gedämpft und standardmäßig aus; der Prüfbericht zeigt die Wirkung.",
+    "belege": [
+      "sr-bwi-th-buche-plateau"
+    ],
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-bonitaet-neigung-obergrenze",
+    "wert": 30,
+    "einheit": "Grad",
+    "begruendung": "Der Neigungseffekt je 10° ist linear geschätzt; steilere Hänge sind an Thüringer Traktecken selten. Über 30° wird nicht weiter fortgeschrieben (Steilhanglage beginnt nach sr-steilhang-h-neigung bei 25°).",
+    "belege": [
+      "sr-steilhang-h-neigung"
+    ],
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-bonitaet-deckel",
+    "wert": [
+      0.8,
+      1.15
+    ],
+    "einheit": "Faktor auf die Bonität (H100)",
+    "begruendung": "Deckel des Produkts aller Reliefglieder, solange die Gründigkeit nicht getrennt geführt wird. Die gesicherten Thüringer Plateau-Abschläge reichen bis −23 % (Edellaubholz), weil sie den Bodeneffekt enthalten (Wissenseintrag, Kalibrierung); der Deckel lässt Abschläge bis −20 % und Zuschläge bis +15 % zu (größter gesicherter Tal-Zuschlag +14,7 %), damit sich unsichere Glieder nicht zu Werten außerhalb der Thüringer Schätzungen aufsummieren.",
+    "belege": [
+      "sr-bwi-th-edellaubholz-plateau",
+      "sr-bwi-th-edellaubholz-tal"
+    ],
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-bonitaet-boden-getrennt",
+    "wert": {
+      "anteil_relief": 0.5,
+      "deckel": [
+        0.9,
+        1.1
+      ]
+    },
+    "einheit": "Anteil; Faktor",
+    "begruendung": "Wird die Gründigkeit getrennt geführt (z. B. aus der Standortskarte), zählen Hangposition und Neigung nur zur Hälfte und der Deckel sinkt auf ±10 %, die Spanne der Mehrfachmodelle mit kontrolliertem Boden (Wissenseintrag, Spielannahmen und Kalibrierung: sonst zählt der Boden doppelt). Größenordnung: Der Thüringer Plateau-Abschlag des Laubholzes (−10 bis −23 %) ist etwa doppelt so groß wie der Oberhang-Teileffekt der Fichte bei kontrolliertem Boden (sr-fichte-oberhang-faktor, rund −8 %), während der Rendzina-Effekt allein rund −10 % beträgt (sr-fichte-rendzina-faktor). Die Exposition bleibt unverändert.",
+    "belege": [
+      "sr-fichte-oberhang-faktor",
+      "sr-fichte-rendzina-faktor"
+    ],
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-sturm-hauptwindrichtung",
+    "wert": 247.5,
+    "einheit": "Grad (Azimut, woher der Wind kommt)",
+    "begruendung": "West-Südwest. Für Thüringer Stürme (Kyrill, Friederike) ist keine Hauptwindrichtung belegt; für Lothar in Baden-Württemberg ergab sich etwa 255° (rs-sturm-lothar-hauptwindrichtung-bw), die Winterstürme kommen nach Albrecht aus W, NW und SW (rs-sturm-topex-gewicht-west). WSW ist die nächste Himmelsrichtung im 22,5°-Raster.",
+    "belege": [
+      "rs-sturm-lothar-hauptwindrichtung-bw",
+      "rs-sturm-topex-gewicht-west"
+    ],
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-sturm-luv-fenster",
+    "wert": 15,
+    "einheit": "Grad",
+    "begruendung": "Der Luv-Topex ist die Summe der Horizontwinkel in zwei Richtungen: Hauptwindrichtung ±15°. So ist der Topex in Hauptwindrichtung im Lothar-Modell gebaut (Summe der Winkel in 240° und 270° bei einer Hauptwindrichtung von etwa 255°, Wissenseintrag Relief und Störungen); übernommen ist nur der Aufbau.",
+    "belege": [
+      "rs-sturm-lothar-hauptwindrichtung-bw"
+    ],
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-sturm-topex-steigung",
+    "wert": 0.05,
+    "einheit": "je Grad Luv-Topex (Summe zweier Richtungen), auf logarithmischer Skala",
+    "begruendung": "Sturmfaktor = exp(−k · (T_luv − T_bezug)), gekappt. Belegt ist nur die Richtung: freie Lage gegen die Hauptwindrichtung erhöht das Risiko (Wissenseintrag Relief und Störungen, Abschnitt Sturm). Die Stärke ist eine eigene, runde Wahl und kein übernommener Modellkoeffizient: Mit k = 0,05 erreicht der Faktor die Kappung 2 bzw. 0,5 bei rund 14° Unterschied im Luv-Topex gegenüber dem Bezug, also innerhalb der Spanne, die zwischen Kuppe und Tal eines Mittelgebirgsreviers auftritt (Prüfbericht). Ohne die übrigen Glieder eines Sturmmodells (Baumhöhe, Windfeld) soll das Gelände den Schaden höchstens verdoppeln oder halbieren.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-sturm-kappung",
+    "wert": [
+      0.5,
+      2
+    ],
+    "einheit": "Faktor",
+    "begruendung": "Kappung des Gelände-Sturmfaktors, wie im Vorschlag des Wissenseintrags Relief und Störungen (Abschnitt Bedeutung für die Simulation): Bestandesmerkmale erklären Sturmschäden besser als das Gelände (rs-sturm-lothar-modell-devianz 23,8 % erklärte Devianz für das ganze Modell).",
+    "belege": [
+      "rs-sturm-lothar-modell-devianz"
+    ],
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-sturm-topex-bezug",
+    "wert": "median",
+    "begruendung": "Bezugswert T_bezug des Luv-Topex: der Median des übergebenen Rasters, solange kein Landeswert vorliegt. Dann ist der Faktor im Mittel des Gebiets etwa 1 und die Sturm-Grundlast des Ereignismoduls (Landesmittel) bleibt im Gebietsmittel erhalten. Ein fester Bezug kann übergeben werden.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-disposition-besonnung",
+    "wert": {
+      "neigung_grad": 28,
+      "azimut_grad": 180,
+      "sektor_grad": [
+        157.5,
+        270
+      ]
+    },
+    "einheit": "Grad",
+    "begruendung": "Besonnungsgrad s (0..1) für Käfer- und Dürredisposition: Wärmebelastung oberhalb der Ebene, skaliert so, dass s = 1 bei der Einstrahlung eines 28° steilen Südhangs erreicht ist (der Hang der belegten Strahlungsrechnung sr-strahlung-suedhang-28grad, mit dem eigenen Strahlungsmodell nachgerechnet). Gezählt nur im Sektor Süd-Südost bis West: Belegt ist, dass besonnte Süd- und Südwestränder zuerst befallen werden und Dürreschäden an Süd- und Westhängen beginnen (Wissenseintrag Relief und Störungen); das symmetrische Strahlungsmodell unterscheidet Vor- und Nachmittag nicht.",
+    "belege": [
+      "sr-strahlung-suedhang-28grad"
+    ],
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-disposition-staerken",
+    "wert": {
+      "kaefer": {
+        "besonnung": 0.3,
+        "kuppe": 0.2
+      },
+      "duerre": {
+        "besonnung": 0.3,
+        "kuppe": 0.3
+      },
+      "oberhang_anteil": 0.5,
+      "deckel": 1.5
+    },
+    "einheit": "Zuschlag auf den Faktor 1; Anteil; Faktor",
+    "begruendung": "Faktor = min(Deckel, 1 + a_Besonnung · s + a_Kuppe · k) mit k = 1 auf Rücken, 0,5 am Oberhang. Belegt sind nur die Richtungen (Buchdrucker: besonnte Süd-/Südwestränder, Einstrahlung erklärt Befall; Dürre: Kuppen, Grate, Süd- und Westhänge). Stärken fehlen in allen frei lesbaren Quellen. Zusammen höchstens 1,5, damit großräumig die Witterung bestimmend bleibt (Wissenseintrag Relief und Störungen, Vorschlag Dürre); das entspricht dem bisherigen Faktor duerre-faktor-exposition-buche des Ereignismoduls. Beim Käfer zählt die Kuppe weniger als die Besonnung, weil für ihn die Einstrahlung belegt ist, die Hangposition nur in einem Prädispositionssystem.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-spaetfrost-stufen",
+    "wert": {
+      "maessig_anteil": 0.5
+    },
+    "einheit": "Anteil des belegten Temperaturunterschieds",
+    "begruendung": "Spätfrostlage aus der Kaltluftlage: stark = Mulde/Talboden mit dem belegten Unterschied zum Hang in Pflanzenhöhe (sr-spaetfrost-mulde-gegen-hang-30cm), mäßig = die Hälfte davon. Gefährdet ist jede Zelle ab mäßig. Die Hälfte ist eine runde Wahl; Häufigkeiten je Lage fehlen.",
+    "belege": [
+      "sr-spaetfrost-mulde-gegen-hang-30cm"
+    ],
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-ernte-spannenwahl",
+    "wert": "unten",
+    "begruendung": "Für die Einsatzgrenzen der Erntetechnik, die als Spanne belegt sind (ve-fe-gassen-hangneigung-max 25–30 %, ve-hang-grenze-radmaschinen 30–35 %), gilt die untere Grenze: vorsichtig, Bodenschutz und Arbeitssicherheit gehen vor.",
+    "belege": [
+      "ve-fe-gassen-hangneigung-max",
+      "ve-hang-grenze-radmaschinen"
+    ],
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-bestand-mehrheit",
+    "wert": 0.5,
+    "einheit": "Flächenanteil",
+    "begruendung": "Für die Ja/Nein-Merkmale des Ereignismoduls (kuppe, exposition 'sued') zählt ein Bestand, wenn mindestens die Hälfte seiner Zellen das Merkmal trägt. Einfachste Mehrheitsregel.",
+    "status": "spielannahme"
+  }
+]
