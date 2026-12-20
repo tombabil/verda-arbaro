@@ -2,7 +2,7 @@
 titel: Medienübersicht – YouTube-Kanäle, Podcasts und Vortragsreihen zu Waldbau, Dauerwald, Rewilding, Jagd und Waldbesitz
 thema: medien
 status: offen
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Deutschland (deutschsprachige Angebote); ergänzend Großbritannien und Europa (englischsprachige Rewilding-Kanäle)
 quellen: [fva-bw-2026-youtube, forstzentrum-weihenstephan-2026-youtube, stmelf-2026-youtube, thuenen-2026-youtube, fnr-2026-youtube-tagungsbeitraege, wald-und-holz-nrw-2026-youtube, naturtalente-2026-youtube, baysf-2026-youtube, waldwissen-2026-youtube, waldwissen-2026-wir-ueber-uns, agdw-2026-youtube, oejv-bayern-2026-youtube, oejv-nrw-2026-youtube, forst-erklaert-2026-youtube, uni-goettingen-2024-pm-forst-erklaert, waldakademie-2026-youtube, peter-und-der-wald-2026-podcast, karst-2023-mykorrhiza-netzwerke, robinson-2024-mother-trees, uni-goettingen-2023-pm-pflanzen-vermenschlichen, simard-2025-antwort-mykorrhiza, waldwissen-2017-rezension-halbe, centre-for-econics-2026-youtube, hnee-2026-youtube, hnee-2026-profil-ibisch, luebeck-2026-youtube, luebeck-2009-naturnahe-waldnutzung, baum-2018-portrait-faehser-sturm, dauerwald-bode-2026-youtube, perlentaucher-2024-bode-waldendzeit, einmannimwald-2026-youtube, rewilding-europe-2026-youtube, rewilding-oder-delta-2026-youtube, rewilding-europe-2026-prinzipien, mossy-earth-2026-youtube, kneppflix-2026-youtube, knepp-2026-website, leave-curious-2026-youtube, youtube-2022-nutzungsbedingungen, ard-sounds-2026-wald-folgen, br-2026-unser-land, lwf-2026-forstcast, sachsenforst-2024-naturwald-podcast, nlp-bayerischer-wald-2026-wildnis-schafft-wissen, wald-und-holz-nrw-2026-klimaheld-wald, mlr-bw-2026-unser-holz-podcast, bfw-2023-treecast, vsf-2026-forstkanal-1, hnee-2024-ueberflieger-podcast, forst-erklaert-2026-podcast, daub-2026-durchforstet-podcast, zabel-2026-jagdcast, dwj-2026-ueberlaeufer-podcast, jagdzeit-2026-podcast, bundstiftung-2021-goitzsche-wildnis-podcast]
 ---
@@ -23,7 +23,7 @@ Wichtigste Befunde:
   - Öffentlich-rechtliche Wissenssendungen behandeln Waldumbau, Borkenkäfer und Rewilding regelmäßig, aber nur in Einzelfolgen. Dazu gehören Bayern 2 „Radiowissen“, SWR Kultur „Das Wissen“ und Deutschlandfunk Kultur „Zeitfragen“.
   - Eine eigene öffentlich-rechtliche Reihe zu Dauerwald oder Rewilding wurde nicht gefunden.
   - Jagd-Podcasts gibt es viele. Sie sind fast durchweg Meinungs- und Praxisangebote der Jägerschaft.
-- **Untertitel:** In sechs von sieben stichprobenhaft geprüften Videos lagen Untertitelspuren vor, meist automatisch erzeugt. Im Browser lassen sie sich ohne Zusatzsoftware über „Transkript anzeigen“ lesen. Ein direktes Herunterladen der Untertitel-Dateien gelang nicht. Ein automatisierter Massenabruf widerspräche den YouTube-Nutzungsbedingungen.
+- **Untertitel:** In sechs von sieben stichprobenhaft geprüften Videos lagen Untertitelspuren vor, meist automatisch erzeugt. Im Browser lassen sie sich ohne Zusatzsoftware über „Transkript anzeigen“ lesen. Ein direktes Herunterladen der Untertitel-Dateien gelang nicht. Ein automatisierter Massenabruf widerspräche den YouTube-Nutzungsbedingungen. Stand 20.12.2026: 61 Videos und Folgen sind inhaltlich ausgewertet (Abschnitt „Stand der Transkript-Auswertung“ und Einträge `medien/praxisstimmen-*.md`).
 
 ## Grundlagen: Vorgehen, Begriffe, Bewertungsmaßstab
 
@@ -473,6 +473,24 @@ Getestet am 18.12.2026 an „Waldumbau im Klimawandel“ (FVA, BSSoyah1gS4), „
 
 **Hinweis zur eigenen Arbeitsweise:** Die Kanalangaben dieser Übersicht wurden mit einem kleinen Skript aus den öffentlichen Kanal- und Videoseiten ausgelesen. Insgesamt waren es einige Dutzend Seitenabrufe an einem Tag, ohne Video- oder Untertitel-Downloads. Das berührt das Verbot automatisierten Zugriffs in den Nutzungsbedingungen [youtube-2022-nutzungsbedingungen]. Deshalb wurden die Untertitelspuren nicht für alle Videos einzeln abgefragt. Für künftige Aktualisierungen sollte die offizielle YouTube Data API mit eigenem Schlüssel genutzt oder von Hand gearbeitet werden.
 
+## Stand der Transkript-Auswertung (20.12.2026)
+
+Auf Wunsch des Projektverantwortlichen wurden 64 Videos und Folgen aus dieser Übersicht für eine inhaltliche Auswertung ausgewählt. Maßstab war der Nutzen für einen angehenden privaten Waldbesitzer in Thüringen. Dabei wurde auf Ausgewogenheit der Lager geachtet: staatliche Versuchsanstalten, Dauerwald-Praktiker, Prozessschutz und Wohlleben-Umfeld, forstliche Gegenstimmen, Ökologischer Jagdverband und Jägerschaft, Kleinprivatwald und Unternehmer sowie deutsche und britische Rewilding-Kanäle.
+
+- **Grundlage:**
+  - Für 52 YouTube-Videos wurde die Untertitelspur der Plattform ausgewertet, abgerufen am 20.12.2026. 11 dieser Spuren hatte der Kanal hochgeladen, 41 waren automatisch erzeugt.
+  - Drei weitere ausgewählte Videos hatten keine Untertitelspur und wurden nicht ausgewertet: „Im Wald (Folge 14)“ und „(Folge 15)“ von Wald und Holz NRW sowie „Trollards Natural Colonisation“ von Kneppflix.
+  - Hinzu kommen drei Folgen des LWF-Forstcasts mit vom Anbieter veröffentlichter Transkription.
+  - Außerdem sechs Podcastfolgen von Gebrüder Daub, Jagdzeit, DWJ und JAGDcast. Hier wurde die frei verlinkte Audiodatei maschinell verschriftet.
+- **Rohtexte:** Sie sind urheberrechtlich geschützt und nicht Teil der Wissensbasis. Je Video bzw. Folge gibt es einen Steckbrief mit Sprecher, Interessenlage und Kernaussagen samt Zeitmarken.
+- **Ergebnis:** Sechs thematische Einträge. Jeder enthält Positionen nach Lager, Faustregeln, Streitpunkte, den Abgleich mit der Wissensbasis und Behauptungen, die eine schriftliche Quelle bräuchten.
+  - Die Einträge: `medien/praxisstimmen-dauerwald.md`, `medien/praxisstimmen-naturnahe-waldnutzung-streit.md`, `medien/praxisstimmen-wiederbewaldung.md`, `medien/praxisstimmen-jagd-und-waldumbau.md`, `medien/praxisstimmen-kleinprivatwald.md` und `medien/praxisstimmen-rewilding.md`.
+  - Status ist überall `offen`, weil es sich um Praxis- und Meinungsquellen handelt. Zahlen daraus wurden nicht als Kennzahl übernommen.
+- **Berichtigung der Untertitel-Angaben oben:**
+  - Das FVA-Video „Wildverbiss“ hat zusätzlich eine vom Kanal hochgeladene deutsche Spur.
+  - Der Film „Zwei Länder, ein Oder Delta“ lag mit einer hochgeladenen polnischen Spur vor.
+- **Nicht ausgewertet:** Manuskripte öffentlich-rechtlicher Sendungen (Abschnitt E1). Für die geprüften Folgen von SWR Kultur und Deutschlandfunk Kultur wurde bei einer kurzen Suche kein veröffentlichtes Manuskript gefunden.
+
 ## Streitpunkte
 
 **Peter Wohlleben und die Fachwissenschaft (umstritten).**
@@ -517,7 +535,7 @@ Aus dieser Übersicht werden keine Kennzahlen abgeleitet. Die Datei `wissen/zahl
 - Nicht geprüft: ob die ANW, der Thüringer Waldbesitzerverband oder das FFK Gotha Videos auf anderen Plattformen oder als Einbettungen auf ihren Websites anbieten.
 - Eine belegte fachliche Einordnung der Thesen von Pierre Ibisch und Lutz Fähser im Vergleich mit Positionen der forstlichen Ressortforschung fehlt noch.
 - Fachlicher Hintergrund und Finanzierung des Betreibers von Leave Curious sind ungeklärt.
-- Inhalte der genannten Videos wurden nicht angesehen oder transkribiert. Die Auswahl der „wertvollsten“ Videos stützt sich auf Titel, Länge, Vortragende und Betreiber, nicht auf eine inhaltliche Prüfung.
+- Inhalte der genannten Videos wurden nicht angesehen oder transkribiert. Die Auswahl der „wertvollsten“ Videos stützt sich auf Titel, Länge, Vortragende und Betreiber, nicht auf eine inhaltliche Prüfung. (Nachtrag 20.12.2026: 61 Videos und Folgen sind inzwischen über ihre Untertitelspuren bzw. Transkriptionen ausgewertet, siehe Abschnitt „Stand der Transkript-Auswertung“. Die übrigen Videos dieser Übersicht sind weiterhin nicht inhaltlich geprüft.)
 
 **Prüfvermerk (unabhängige Prüfung, 18.12.2026):** Die schriftlichen Belege (Lübeck-Konzept, B.A.U.M.-Porträt, Karst et al. 2023, Göttinger Pressemitteilungen, Simard et al. 2025, waldwissen.net-Rezension und „Wir über uns“, HNEE-Profil Ibisch, Perlentaucher-Autorenangabe, ÖJV-Website, Teamseite der Waldakademie, YouTube-Nutzungsbedingungen) wurden erneut geöffnet; die Angaben stimmen. Abonnenten- und Videozahlen wurden stichprobenhaft an sieben Kanälen erneut abgelesen (Mossy Earth, Bayerische Staatsforsten, Dauerwald, EinMannimWald, Waldakademie, Wald und Holz NRW, AGDW) und stimmten überein; die übrigen Kanalangaben und alle Videolängen wurden nicht erneut abgerufen. Zu diesem Block gibt es keine Kennzahlen-Datei, weil hier bewusst keine simulationstauglichen Zahlen abgeleitet werden. (Nachtrag 19.12.2026: Inzwischen gibt es `wissen/zahlen/literatur-medien.json`; sie enthält nur Zahlen aus Literaturquellen, keine Medienzahlen.)
 
