@@ -206,6 +206,7 @@ export function kalibriereKaefer({ jahre = null, fest = {}, B = beobachtungKaefe
   return {
     H0: rund(P.H0, 4), r0: rund(P.r0, 5), rS: rund(P.rS, 5), rg: rund(P.rg, 4), delta: 0, lambda: rund(P.lambda, 4),
     m: rund(P.m, 4), omega: rund(P.omega, 4), rD: rund(P.rD, 4), kappa: Number.isFinite(P.kappa) ? rund(P.kappa, 4) : null,
+    rho: rund(P.rho ?? annahme('kaefer-dispositionserneuerung'), 4), // Spielannahme, nicht kalibriert
     einschlag: ez,
     ueberleben_2017_2025: { modell: rund(ueberleben2017bis2025(l), 4), wze_band: B.ueberlebendBand },
     fehler: rund(best[1], 4),

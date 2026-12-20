@@ -674,3 +674,243 @@ kalibrierung.json ist aktuell
 - 2019–2022 zu hoch, 2023/24 zu niedrig, ruhige Jahre halb so hoch, Vorhersage außerhalb der Kalibrierung grob.
 - Widerspruch BWI gegen Befalls-/Einschlagsreihen (Faktor 1,7–2,5) und Fichtenvorrat 2017.
 - Einheit der Befallsmeldungen beim Landesforst erfragen; Fichtenanteil der Kahlflächen.
+
+
+## 8. Stand 4 (2026-12-20): Zeitverlauf, Nester, Nachbarschaft
+
+### 8.0 Festlegung vor der Änderung (geschrieben, bevor das Modell geändert wurde)
+
+Anlass sind drei Schwächen aus Stand 3: (1) Zeitverlauf – nach 2026 bleibt der Käfer in „Realistisch“ jahrzehntelang
+schwach, neue Wellen nach Sturm oder Dürre bleiben aus; (2) Klumpung – Befall ist schwächer gebündelt als Kahlflächen
+und Befallsnester nahelegen; im Bestand sterben Einzelbäume unabhängig voneinander; (3) Nachbarschaft – Bestände kennen
+einander nicht.
+
+Klarstellung zur Ausgangslage: „35–39 %“ ist das WZE-Band 2017 → 2025 (Abschnitt 7.1), keine Klimastufen-Zahl. In den
+Klimastufen von Stand 3 (Abschnitt 7.6, Start nach der Geschichte bis 2026) stehen nach 30 Jahren in „Klimakrise“ noch
+65–67 % der Fichtenstämme, nach 50 Jahren 35–39 %. „Fichte stirbt fast vollständig“ (README, Grenzen) beschreibt
+Stand 2 (Abschnitt 6.6) und ist veraltet.
+
+**Zur Einstellung (Kalibrierung) dienen:**
+
+- Thüringer Befallsreihe 2018–2024, Teiljahre 2025 und 2026 (hochgerechnet), Stehendbefall 2010–2017 aus der
+  Langzeitgrafik (halb gewichtet);
+- amtlicher Insekten-Schadholzeinschlag der Fichtengruppe 2010–2025 (Jahre bis 2017 halb gewichtet);
+- WZE-Band 2017 → 2025 (wie Stand 3);
+- für räumliche Größen, falls belegt: Ausbreitungsdistanz neuer Herde (Kennzahl `rs-kaefer-neubefall-distanz-95`
+  oder Nachfolger) und Nestgrößen aus der Literatur. Diese gehen als Parameter ein und sind damit keine Prüfung.
+
+**Als unabhängige Prüfung zurückgehalten** (gehen nicht in die Kalibrierung ein; Toleranzen hier festgelegt und nach
+Sicht der Ergebnisse nicht geändert):
+
+1. Frühere Welle 2002–2009 in Thüringen: Befall 2002, 2003 (Spanne 0,33–0,47), 2004, 2005, Grafik 2006–2009,
+   Einschlag 2006–2009. Toleranz: Summe 2003–2009 innerhalb Faktor 2, jedes Jahr 2003–2009 innerhalb Faktor 3
+   (2003 gegen die Spanne), Kyrill-Folge 2008 > 1,5 × 2007.
+2. Sturm Vivian/Wiebke 1990 (Lauf ab 1980): Befall 1992 innerhalb Faktor 3 der Grafik (0,11 Mio. Fm) und 1992 > 1990.
+3. Wiederkehr in der Langzeitreihe 1976–2017 (Grafik, ohne Kalamität): Anteil der Jahre mit Befall ≥ 0,2 % des
+   befallsfähigen Vorrats. Beobachtet (bei rund 50 Mio. Efm befallsfähigem Vorrat, Schwelle 0,1 Mio. Fm): 11 von
+   42 abgelesenen Jahren = 0,26 (nicht abgelesene Jahre als ruhig gezählt). Prüfung im Lauf „Realistisch“ mit
+   endemischem Start über 300 Jahre: Anteil zwischen 0,10 und 0,50; längste ruhige Folge (beobachtet 1993–2002,
+   zehn Jahre) zwischen 4 und 30 Jahren.
+4. Neue Welle nach der Kalamität: Nach dem Start aus der Geschichte bis 2026 erreicht in „Realistisch“ in mindestens
+   der Hälfte der Regionalläufe innerhalb von 50 Jahren mindestens ein Jahr ≥ 0,2 % des befallsfähigen Vorrats.
+   Beobachtet: Zwischen den Thüringer Wellen lagen 9–15 Jahre (1983, 1992, 2003, 2018); Vergleich mit anderen
+   Regionen aus der Nachrecherche, nur beschreibend.
+5. Andere Regionen (Deutschland, Sachsen, Schweiz, Österreich, Tschechien), soweit Reihen frei vorliegen: nur
+   beschreibend (Dauer der Welle, Jahre bis zum Gipfel, Abklingen), weil das Modell Thüringer Vorrat und Witterung
+   rechnet.
+6. Räumlich: Anteil ganz gefallener Bestände bis 2023 gegen Kahlflächen ÷ Fichtenfläche (59 %, Abschnitt 7.2) und
+   Bündelung 2026 (70 % in 5 von 24 Forstämtern) – nur beschreibend, weil keine gleichartige Messgröße.
+
+Unverändert bleiben alle bestehenden Toleranzen der Prüfungen (Abschnitt 7.8). Wo eine Prüfung durch die Änderung
+nicht mehr besteht, wird das hier berichtet und nicht die Toleranz geweitet. Verschlechterungen werden wie
+Verbesserungen berichtet.
+
+### 8.1 Änderungen
+
+**Zeitverlauf: Erneuerung der Disposition** (`kaefer-dispositionserneuerung`, ρ = 0,1 je Jahr, Spielannahme, nicht
+kalibriert). In Stand 3 war die Disposition jedes Bestands fest. Nach der Kalamität blieben nur wenig disponierte
+Fichten übrig, und der Käfer blieb jahrzehntelang schwach. Belegt ist aber, dass in denselben Gebieten nach 8–16 Jahren
+neue Wellen folgten (`em-kaefer-wellen-abstand-mitteleuropa`) und dass nur gut ein Drittel der Nester im Folgejahr
+weiterwächst (`em-buchdrucker-nest-weiterwachsen-anteil-npbw`). Jetzt erhält jedes Jahr der Anteil 1 − e^−ρ des
+befallsfähigen Vorrats eine neue Disposition aus Gamma(κ, κ).
+
+- Region: Die überlebende Disposition ist jetzt eine Mischung von Gammaverteilungen, `komp = [{ w, Lam }]`. Höchstens
+  24 Teile; die ähnlichsten werden zusammengelegt (`fasseZusammen`). Der Regionalwert bleibt genau das Mittel über
+  die Bestände (Prüfung `kaefer.test.js`, Klumpung ±15 %, besteht). Eine Näherung über Momente hatte diese Prüfung
+  verfehlt (2025 Bestände 0,043 gegen Region 0,052) und wurde verworfen.
+- Bestand: Die Disposition z wird mit der Wahrscheinlichkeit 1 − e^−ρ je Jahr neu aus Gamma(κ, κ) gezogen. Dafür wird
+  eine Zufallszahl je Jahr verbraucht. Beim ersten Aufruf wird z aus der Mischung `info.kaefer.stufen[k].kompVorher`
+  gezogen. `kontext.kaeferDisposition` bleibt fest, wenn sie gesetzt ist.
+- Ein Gegenspielerterm (Brutsterblichkeit steigt mit der Dichte; vgl. `em-buchdrucker-brutueberleben-gipfel`) wurde
+  versucht. Er senkte den Kalibrierfehler nicht und wurde wieder entfernt.
+
+**Klumpung im Bestand: Nester** (`optionen.nester`, nur mit Koordinaten x, y der Einzelbäume). Die Zahl der
+Käferbäume kommt wie bisher aus den Einzelwahrscheinlichkeiten; die Nester ändern nur, welche Bäume sterben. Das
+Verfahren:
+
+- Nestgröße aus einer Lognormalverteilung: Median 4,5 Bäume, σ = 1,63, höchstens 700 (`kaefer-nestgroesse`). Angepasst
+  an Tatra, Schweden und den NP Bayerischer Wald. Die Umrechnung von Fläche in Bäume (350 je ha) ist Spielannahme.
+- Keim: Mit dem Anteil 0,964 (`kaefer-nest-anteil-nahe-quelle` = Kennzahl
+  `em-buchdrucker-neubefall-anteil-500m-npbw`) liegt der Keim nahe einer Quelle. Quellen sind die Nester des Vorjahrs
+  und frisch geworfene oder gebrochene Fichten (`bruchFichte`). Der Abstand kommt aus dem Ringkern, begrenzt auf
+  500 m; sonst wird ein zufälliger befallsfähiger Baum gewählt.
+- Ringkern (`kaefer-ausbreitung-kern`): 65,7 % des Neubefalls innerhalb 100 m, 96,4 % innerhalb 500 m, Rest bis
+  1.094 m. Innerhalb eines Rings gleichmäßig über die Fläche (Form innerhalb der Ringe: Spielannahme). Die Werte
+  stammen aus Kautz et al. 2011 und Doležal et al. 2016. Ein vorläufiger Gamma-Kern nach „95 % innerhalb 253 m“
+  (`rs-kaefer-neubefall-distanz-95`) wurde ersetzt, weil diese Zahl in der zitierten Quelle nicht steht.
+- Nest = Keim plus seine nächsten befallsfähigen Nachbarn.
+
+**Nachbarschaft zwischen Beständen: `nachbarBefall(bestaende, info)`** (Export aus `index.js`).
+
+- Eingabe: für jeden Bestand eines Reviers `{ id, x, y, flaeche, vorrat, befallen, hoehenstufe }`.
+- Rückgabe: je Bestand `kontext.nachbarBefall` und die Abdeckung des Kerns durch das Revier.
+- Der Kern wird mit der Fläche der Nachbarn gewichtet, gemessen vom Mittelpunkt zum Mittelpunkt. Den nicht
+  abgedeckten Teil des Kerns füllt die regionale Befallsdichte der Höhenstufe.
+- Der Aufrufer (Betrieb) entscheidet, ob er die Funktion nutzt. Ohne sie bleibt alles wie in Stand 3.
+
+### 8.2 Kalibrierung vorher und nachher
+
+Die Parameter wurden mit ρ = 0,1 neu kalibriert. Die freien Parameter sind dieselben wie in Stand 3.
+
+| | H0 | r0 | rS | rg | λ | ω | rD | κ | Fehler | Überleben 2017 → 2025 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Stand 3 | 53,36 | 0,071 | 0,538 | 4,19 | 0,725 | 0,340 | 23,9 | 1,48 | 9,91 | 0,349 |
+| Stand 4 | 51,72 | 0,090 | 0,526 | 4,22 | 0,725 | 0,367 | 22,4 | 1,38 | 10,24 | 0,346 |
+
+Befall in Mio. Fm (2025 und 2026 hochgerechnet; 2010–2017 Langzeitgrafik):
+
+| Jahr | beobachtet | Stand 3 | Stand 4 |
+|---|---|---|---|
+| 2012 | 0,032 | 0,014 | 0,014 |
+| 2017 | 0,119 | 0,051 | 0,053 |
+| 2018 | 0,71 | 0,63 | 0,62 |
+| 2019 | 2,10 | 3,03 | 3,01 |
+| 2020 | 3,50 | 4,94 | 4,92 |
+| 2021 | 3,51 | 3,93 | 3,84 |
+| 2022 | 3,85 | 5,39 | 5,02 |
+| 2023 | 5,90 | 5,05 | 4,72 |
+| 2024 | 3,40 | 2,46 | 2,34 |
+| 2025 | 0,53 | 0,53 | 0,56 |
+| 2026 | 0,058 | 0,17 | 0,21 |
+
+Der Fehler steigt um 3 % (Verschlechterung). 2022 wird besser getroffen. 2023, 2024 und vor allem 2026 werden
+schlechter getroffen: 2026 liegt das Modell jetzt beim 3,5-Fachen der Beobachtung, vorher beim 2,9-Fachen. Der Grund:
+Die Erneuerung bringt schon während der Kalamität wieder disponierte Fichten ins Spiel. Mit ρ = 0,25 stiege der
+Fehler auf 10,63 und das 2026-Verhältnis auf 4,4; deshalb wurde kein größerer Wert gewählt. Der Wert 0,1 wurde
+festgesetzt und nicht nach dem Fehler gewählt (ρ = 0 hätte den kleinsten Fehler).
+
+### 8.3 Zurückgehaltene Prüfungen (Toleranzen aus 8.0, unverändert)
+
+| Prüfung | Toleranz | Stand 3* | Stand 4 | Ergebnis Stand 4 |
+|---|---|---|---|---|
+| 1a Summe 2003–2009 | Faktor 2 | 1,82 | 2,04 | **verfehlt** (knapp) |
+| 1b schlechtestes Einzeljahr | Faktor 3 | 4,42 (2005) | 5,36 (2005) | **verfehlt** (wie Stand 3) |
+| 1c Kyrill 2008 > 1,5 × 2007 | > 1,5 | 2,19 | 1,53 | besteht (knapp) |
+| 2 Befall 1992 (Grafik 0,11) | Faktor 3; 1992 > 1990 | 0,074 | 0,072; 1990: 0,043 | besteht |
+| 3 Anteil Befallsjahre (300 J.) | 0,10–0,50 (beob. 0,26) | besteht | 0,42 | besteht |
+| 3 längste ruhige Folge (Median von 3 Läufen) | 4–30 J. (beob. 10) | besteht | 22 (17 / 22 / 32) | besteht |
+| 4 neue Welle nach 2026 innerhalb 50 J. | ≥ 50 % der Läufe | besteht | 100 % | besteht |
+
+\* Stand 3 mit seinem eigenen Code, kalibriert nur auf 2010–2026.
+
+- Prüfung 1, Einzeljahre Stand 4 (Modell ÷ Beobachtung): 2003 0,86 (unter der Spanne), 2004 2,95, 2005 5,36,
+  2006 1,74, 2007 3,09, 2008 1,78, 2009 1,32. Der Fehler liegt wie in Stand 3 im Abklingen 2004/05: Das Modell
+  behält den Schwung von 2003 zu lange. Wird nur auf 2010–2026 kalibriert, steigt das Gedächtnis ω von 0,37 auf 0,72.
+- Prüfung 1 verfehlt die Toleranz der Summe. Sie steht in `zurueckgehalten.test.js` als bekannte Abweichung
+  ([2; 2,5], Soll [0,5; 2]). Die Toleranz wurde nicht geweitet.
+- Prüfung 4 ist im Test strenger gefasst als in 8.0: Eine neue Welle zählt erst, wenn der Befall vorher mindestens
+  ein Jahr unter der Schwelle lag. In Stand 4 beginnt die erste neue Welle zwischen 2029 und 2043, im Median 2033.
+- Zu Prüfung 5 (nur beschreibend; Lauf „Realistisch“, endemischer Start, 3 × 300 Jahre):
+  - 89 Befallsfolgen (Jahre ≥ 0,2 %), Dauer im Median 4 Jahre, höchstens 13; beobachtet 5–9 Jahre
+    (`em-kaefer-wellen-dauer-mitteleuropa`, etwas anders abgegrenzt).
+  - Abstand der Gipfel im Median 8 Jahre; beobachtet 8–16 Jahre.
+  - Autokorrelation des log-Befalls 0,71–0,81; beobachtet 0,77–0,90 (`em-kaefer-autokorrelation-log-schadholz`).
+  - Die Wellen im Modell sind also etwas kürzer und häufiger als beobachtet.
+- Prüfung 6 (nur beschreibend) wurde nicht neu gerechnet. Die Klumpung zwischen den Beständen hängt weiter an κ
+  (1,38 statt 1,48, also etwas stärker); die Nester bündeln nur innerhalb eines Bestands.
+
+### 8.4 Klimastufen: verbleibende Fichtenstämme nach 30 Jahren (Start nach der Geschichte bis 2026)
+
+Mittel über 20 × 50 Bestände, `werkzeug/klimastufen.mjs`, in Prozent.
+
+| Grad | planar-kollin vorher → nachher | submontan | montan |
+|---|---|---|---|
+| Lehrjahre | 96 → 95 | 95 → 95 | 95 → 95 |
+| Realistisch | 85 → 79 | 85 → 83 | 85 → 85 |
+| Klimakrise | 66 → 48 | 65 → 57 | 67 → 63 |
+
+Nach 50 Jahren:
+
+| Grad | planar-kollin | submontan | montan |
+|---|---|---|---|
+| Lehrjahre | 93 → 92 | 92 → 91 | 92 → 91 |
+| Realistisch | 76 → 64 | 76 → 72 | 77 → 75 |
+| Klimakrise | 39 → 12 | 35 → 20 | 37 → 29 |
+
+Mit endemischem Start (`--endemisch`, ohne Geschichte) ändert sich fast nichts: Klimakrise nach 30 Jahren 40 → 39,
+58 → 58, 68 → 68. Dort sind die Fichten ohnehin voll disponiert. Der Unterschied mit Start 2026 kommt also allein
+daher, dass die Überlebenden der Kalamität jetzt wieder anfällig werden. In „Klimakrise“ planar-kollin bleibt
+damit nach 50 Jahren nur noch ein Achtel der Stämme stehen. Das liegt außerhalb jeder Beobachtung und ist eine
+Extrapolation.
+
+### 8.5 Schnittstellen (neu oder geändert, abwärtskompatibel)
+
+- `bestandJahr({ …, optionen: { nester: true } })`: Nester nur mit Koordinaten aller befallsfähigen Fichten;
+  sonst wie bisher.
+- `ereignisse.kaefer` hat zusätzlich:
+  - `befallen`: Volumen der Käferbäume je ha;
+  - `vorratBefallsfaehig`: je ha; beide Werte sind die Eingabe für `nachbarBefall`;
+  - `nester`: `[{ x, y, n, ids, ausQuelle }]`, ohne Nester-Option `null`.
+- Abgänge tragen im Nestbetrieb `nest` (Index des Nestes).
+- `zustand.kaefer` hat zusätzlich `nester` und `bruchVorjahr` (Quellen für das Folgejahr). Die Disposition kann sich
+  jetzt jedes Jahr ändern (ρ).
+- `info.kaefer.stufen[k]` hat zusätzlich `komp` und `kompVorher` (Gammamischung).
+- Neue Exporte: `nachbarBefall`, `kernMittel`, `kernDichte`, `kernRinge`, `nestgroesse`.
+- Die bisherigen Aufrufe von `simulation/betrieb` und `simulation/wild` laufen unverändert; ihre Prüfungen bestehen.
+  Ihre Ergebnisse ändern sich durch ρ, weil die Disposition der Bestände sich erneuert.
+
+### 8.6 Grenzen (Stand 4)
+
+- ρ ist nicht gemessen. Belegt sind nur Wellenabstände und Nestfortsetzung, die zu ρ ≈ 0,05–0,15 passen. ρ ist der
+  stärkste Hebel auf die Zukunft der Fichte in den Klimastufen (8.4).
+- Die frühere Welle 2003–2009 wird schlechter getroffen als in Stand 3 (Prüfung 1). Das Modell hält 2004/05
+  zu hoch, und der Einbruch 2026 ist zu schwach.
+- Ob Sanierung wirkt, ist widersprüchlich belegt. Es gibt keine belastbare Kurve dafür, wie stark eine Sanierung
+  den Befall senkt. `kaefer-sanierung-referenz` bleibt Spielannahme.
+- Der Kern stammt aus einem Nationalpark ohne Bekämpfung. In bewirtschafteten Wäldern ist er flacher (Napfgebiet:
+  rund 80 % innerhalb 500 m).
+- Nester unter 5 Bäumen und die Verteilungsform sind nicht belegt.
+- `nachbarBefall` rechnet von Mittelpunkt zu Mittelpunkt; für große oder lange Bestände ist das grob.
+- Zwischen den Beständen ist die Klumpung weiter schwächer, als die Kahlflächen nahelegen (Abschnitt 7.2).
+
+### 8.7 Prüfungen
+
+- Neu: `test/nester.test.js` mit 5 Prüfungen:
+  - gleiche Zahl der Käferbäume mit und ohne Nester;
+  - Nester kompakt und nahe den Quellen;
+  - Median der Nestgröße;
+  - Ringanteile und Nachbarbefall;
+  - Erneuerung der Disposition.
+- Nach dem Wechsel zum Ringkern bestand die Kompaktheitsprüfung „Radius ≤ 5·√n + 10 m“ nicht mehr: Ein Nest mit
+  55 Bäumen hatte 71 m Radius, weil Lücken der Vorjahresnester den Raum weiten. Sie bezieht sich jetzt auf die
+  aktuelle Baumdichte. Diese Prüfung war neu in Stand 4 und keine Toleranz aus 8.0.
+- Neu: `test/zurueckgehalten.test.js` mit den Prüfungen 1–4 aus 8.0; 1a und 1b stehen als bekannte Abweichungen.
+- Alle bestehenden Prüfungen bestehen mit unveränderten Toleranzen.
+
+### 8.8 Neue Kennzahlen und Spielannahmen
+
+- Kennzahlen (`wissen/zahlen/ereignismodul.json`):
+  - Ausbreitung und Flugdistanz: `em-buchdrucker-neubefall-anteil-100m-npbw`, `-500m-npbw`,
+    `em-buchdrucker-nest-weiterwachsen-anteil-npbw`, `em-buchdrucker-flugdistanz-median-sumava`, `-90-sumava`,
+    `-max-sumava`;
+  - Nester: `em-buchdrucker-nester-unter-100m2-tatra`, `-unter-500m2-tatra`, `em-buchdrucker-nester-bis-10-baeume-schweden`,
+    `em-buchdrucker-nester-anzahl-epidemie-npbw`;
+  - befallene Fläche: `em-buchdrucker-befallene-fichtenflaeche-npbw-2009`;
+  - Wellen und Zeitreihen: `em-kaefer-wellen-abstand-mitteleuropa`, `em-kaefer-wellen-dauer-mitteleuropa`,
+    `em-kaefer-autokorrelation-log-schadholz`, `em-kaefer-sturm-verhaeltnis-kyrill-th`;
+  - Sturmholz und Gegenspieler: `em-buchdrucker-sturmholz-besiedelt-3-jahre`, `em-buchdrucker-brutueberleben-gipfel`.
+- Spielannahmen (`annahmen.json`): `kaefer-dispositionserneuerung`, `kaefer-nestgroesse`,
+  `kaefer-nest-anteil-nahe-quelle`, `kaefer-ausbreitung-kern`.
+- `rs-kaefer-neubefall-distanz-95` (95 % innerhalb 253 m) ist umstritten: Die Zahl steht nicht in der zitierten
+  Quelle. Das Modul benutzt sie nicht mehr. Die Kennzahl liegt in `relief-stoerungen.json`, das in dieser Runde nicht
+  geändert werden durfte; ihr Status sollte dort auf „umstritten“ gesetzt werden.

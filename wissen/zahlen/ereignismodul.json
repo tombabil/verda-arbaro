@@ -1570,5 +1570,247 @@
   "fundstelle": "GENESIS-Online, Tabellen 41261-0010 und 41261-0012; eigene Rechnung aus hs-gesamteinschlag-fichte-th-reihe minus hs-schadholz-gesamt-fichte-th-reihe",
   "status": "schaetzung",
   "anmerkung": "eigene Rechnung; Jahreswerte 931,6 / 647,9 / 511,8 / 731,7 / 590,1 / 437,3 / 471,2 / 826,9 gegenüber 1.181 im Mittel der ruhigen Jahre 2006 und 2009–2017. Bezogen auf den Fichtenvorrat in Efm o. R. (em-fichtenvorrat-th-2022 × wm-efm-vfm-verhaeltnis = 57,4 Mio.) rund 9 % in acht Jahren, mit dem Erfassungsgrad 81 % (hs-amtliche-statistik-erfassungsgrad-de) höchstens rund 11 %. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); eigene Berechnung"
+ },
+ {
+  "id": "em-buchdrucker-neubefall-anteil-100m-npbw",
+  "groesse": "Anteil des Neubefalls (Fläche) innerhalb 100 m vom Befall des Vorjahrs",
+  "wert": 65.7,
+  "spanne": [
+   52.4,
+   79.0
+  ],
+  "einheit": "% der Neubefallsfläche je Jahr",
+  "bezugsjahr": "1990-2009",
+  "geltung": "Nationalpark Bayerischer Wald (130 km², ohne Bekämpfung), Befallsflächen ab 5 Bäumen, Ringe ab Rand der Vorjahresfläche",
+  "quelle": "kautz-2011-befallsausbreitung-npbw",
+  "fundstelle": "Abschnitt 3.3, S. 602 (Abstract S. 598: rund 65 %)",
+  "status": "belegt",
+  "anmerkung": "Mittel ± Standardabweichung über 20 Jahresschritte: 65,7 ± 13,3 %; spanne = Mittel ± SD. Im Volltext gelesen (Abdruck im Anhang der Dissertation Kautz 2013). Tatra (Potterf et al. 2019, nur Abstract): 71 %. Bewirtschaftet (Napfgebiet, Schweiz, stadelmann-2014-epidemien-schweiz): rund zwei Drittel innerhalb 300 m – flacher."
+ },
+ {
+  "id": "em-buchdrucker-neubefall-anteil-500m-npbw",
+  "groesse": "Anteil des Neubefalls (Fläche) innerhalb 500 m vom Befall des Vorjahrs",
+  "wert": 96.4,
+  "spanne": [
+   90.5,
+   100
+  ],
+  "einheit": "% der Neubefallsfläche je Jahr",
+  "bezugsjahr": "1990-2009",
+  "geltung": "Nationalpark Bayerischer Wald, wie em-buchdrucker-neubefall-anteil-100m-npbw",
+  "quelle": "kautz-2011-befallsausbreitung-npbw",
+  "fundstelle": "Abschnitt 3.3, S. 602 (Abstract S. 598: rund 95 %)",
+  "status": "belegt",
+  "anmerkung": "96,4 ± 5,9 %. Widerspruch: Seidl et al. 2016 zitieren Kautz et al. 2011 mit „95 % neuer Herde innerhalb 253 m“ (rs-kaefer-neubefall-distanz-95); diese Zahl steht in Kautz et al. 2011 nicht, die 100-m-Ringe lassen sie auch nicht zu. Tatra 97 % (Abstract Potterf et al. 2019); Napfgebiet rund 80 % (stadelmann-2014-epidemien-schweiz)."
+ },
+ {
+  "id": "em-buchdrucker-nest-weiterwachsen-anteil-npbw",
+  "groesse": "Anteil der Befallsflächen des Vorjahrs, die im Folgejahr direkt am Rand weiterwachsen",
+  "wert": 35.7,
+  "spanne": [
+   23.9,
+   47.5
+  ],
+  "einheit": "% je Jahr",
+  "bezugsjahr": "2002-2009",
+  "geltung": "Nationalpark Bayerischer Wald, 3.404 Fälle",
+  "quelle": "kautz-2013-dissertation-ausbreitung",
+  "fundstelle": "Abschnitt 3.2.2, S. 38",
+  "status": "belegt",
+  "anmerkung": "35,7 ± 11,8 %; bevorzugt nach Osten und Nordosten. Selbst gelesen (Volltext der Dissertation)."
+ },
+ {
+  "id": "em-buchdrucker-befallene-fichtenflaeche-npbw-2009",
+  "groesse": "Befallener Anteil der Altfichtenfläche nach rund 20 Jahren ohne Bekämpfung",
+  "wert": 55,
+  "spanne": [
+   55,
+   57
+  ],
+  "einheit": "% der Fichtenfläche 1988",
+  "bezugsjahr": "1988-2009",
+  "geltung": "Nationalpark Bayerischer Wald (Rachel-Lusen), 10.700 ha Fichte 1988",
+  "quelle": "kautz-2011-befallsausbreitung-npbw",
+  "fundstelle": "Abschnitt 3.1, S. 602; Dissertation Kautz 2013, S. 35 (rund 57 % bis 2011)",
+  "status": "belegt",
+  "anmerkung": "4.800 ha blieben 2009 als befallsfähige Fichtenfläche; auch ohne jede Bekämpfung blieb also knapp die Hälfte nach zwei Wellen verschont."
+ },
+ {
+  "id": "em-buchdrucker-flugdistanz-median-sumava",
+  "groesse": "Flugdistanz einzelner Buchdrucker, Median (Markierung und Wiederfang)",
+  "spanne": [
+   76,
+   86
+  ],
+  "einheit": "m",
+  "bezugsjahr": "2013",
+  "geltung": "Nationalpark Šumava, Epidemie; Sommer 76 m, Frühjahr 86 m",
+  "quelle": "dolezal-2016-ausbreitung-markierung",
+  "fundstelle": "Tabelle 1, S. 4",
+  "status": "belegt",
+  "anmerkung": "Selbst gelesen (CC BY)."
+ },
+ {
+  "id": "em-buchdrucker-flugdistanz-90-sumava",
+  "groesse": "Flugdistanz einzelner Buchdrucker, 90-%-Quantil",
+  "spanne": [
+   432,
+   555
+  ],
+  "einheit": "m",
+  "bezugsjahr": "2013",
+  "geltung": "Nationalpark Šumava; Sommer 432 m, Frühjahr 555 m",
+  "quelle": "dolezal-2016-ausbreitung-markierung",
+  "fundstelle": "Tabelle 1, S. 4; Text S. 5",
+  "status": "belegt",
+  "anmerkung": "Das Abstract nennt irrtümlich 55 m und 4 m; Tabelle und Text geben 555 und 432 m."
+ },
+ {
+  "id": "em-buchdrucker-flugdistanz-max-sumava",
+  "groesse": "Größte Wiederfangdistanz markierter Buchdrucker",
+  "wert": 1094,
+  "einheit": "m",
+  "bezugsjahr": "2013",
+  "geltung": "Nationalpark Šumava",
+  "quelle": "dolezal-2016-ausbreitung-markierung",
+  "fundstelle": "Abstract und S. 5",
+  "status": "belegt",
+  "anmerkung": "Einzelflüge über Kilometer sind aus anderen Arbeiten bekannt (nur aus zweiter Hand); das Modul begrenzt den Kern hier."
+ },
+ {
+  "id": "em-buchdrucker-nester-unter-100m2-tatra",
+  "groesse": "Anteil der Befallsnester kleiner als 100 m²",
+  "wert": 40,
+  "einheit": "% der Nester",
+  "bezugsjahr": "2005-2015",
+  "geltung": "Tatra-Nationalpark (Slowakei), ohne Bekämpfung, Luftbildauswertung",
+  "quelle": "potterf-2019-befallsausbreitung-tatra",
+  "fundstelle": "Abstract",
+  "status": "schaetzung",
+  "anmerkung": "Nur das Abstract von Potterf et al. 2019 gelesen; die Arbeit ist nicht frei zugänglich und hat keinen eigenen Steckbrief. Als Quelle steht Kautz et al. 2011, weil dort dieselbe Form („viele kleine, wenige große Nester, erste Klasse bis 500 m² am häufigsten“) beschrieben ist."
+ },
+ {
+  "id": "em-buchdrucker-nester-unter-500m2-tatra",
+  "groesse": "Anteil der Befallsnester kleiner als 500 m²",
+  "wert": 79,
+  "einheit": "% der Nester",
+  "bezugsjahr": "2005-2015",
+  "geltung": "Tatra-Nationalpark (Slowakei), ohne Bekämpfung",
+  "quelle": "potterf-2019-befallsausbreitung-tatra",
+  "fundstelle": "Abstract; Form bestätigt in Kautz et al. 2011, Abschnitt 3.2, S. 602 und Abb. 4 (erste Klasse bis 500 m² am häufigsten, über 99 % der Flächen unter 2 ha)",
+  "status": "schaetzung",
+  "anmerkung": "Wie em-buchdrucker-nester-unter-100m2-tatra."
+ },
+ {
+  "id": "em-buchdrucker-nester-bis-10-baeume-schweden",
+  "groesse": "Anteil der Befallsnester mit höchstens 10 Bäumen",
+  "wert": 60,
+  "einheit": "% der Nester (mehr als)",
+  "bezugsjahr": "2005-2020",
+  "geltung": "Südschweden, bewirtschaftet, nach Sturm Gudrun 2005 und Dürre 2018; nur Nester ab 5 Bäumen erfasst",
+  "quelle": "karvemo-2023-sturm-duerre-muster",
+  "fundstelle": "Abstract",
+  "status": "belegt",
+  "anmerkung": "„über 60 %“; Volltext (CC BY) nicht abrufbar, nur Abstract gelesen."
+ },
+ {
+  "id": "em-buchdrucker-nester-anzahl-epidemie-npbw",
+  "groesse": "Neue Befallsflächen (ab 5 Bäumen) je Jahr, Epidemie gegen Latenz",
+  "spanne": [
+   760,
+   2000
+  ],
+  "einheit": "Flächen je Jahr auf 130 km²",
+  "bezugsjahr": "2001-2009",
+  "geltung": "Nationalpark Bayerischer Wald; Latenz 2001–2004 rund 760, Epidemie 2005–2009 rund 2.000",
+  "quelle": "kautz-2011-befallsausbreitung-npbw",
+  "fundstelle": "Legende Abb. 4, S. 604 (n = 3.056 und 10.093); Größenverteilung zwischen den Phasen nicht verschieden (p = 0,23), S. 602",
+  "status": "schaetzung",
+  "anmerkung": "eigene Rechnung (n ÷ Jahre). Kernaussage: Eine Epidemie zeigt sich in der Zahl der Nester, nicht in ihrer Größe."
+ },
+ {
+  "id": "em-kaefer-wellen-abstand-mitteleuropa",
+  "groesse": "Abstand aufeinanderfolgender Gipfel des Buchdrucker-Schadholzes in derselben Region",
+  "spanne": [
+   8,
+   16
+  ],
+  "einheit": "Jahre",
+  "bezugsjahr": "1983-2022",
+  "geltung": "Mitteleuropa: NP Bayerischer Wald 1998 → 2006 → 2022; Schweiz 1993 → 2003 → 2019; Sachsen 1983 → 1995 → 2003/08 → 2019; Tschechien 2009 → 2020",
+  "quelle": "wohlgemuth-2023-stoerungen-alpennordseite",
+  "fundstelle": "Schweiz: Abb. Käferholz Alpennordseite 1984–2022; NP Bayerischer Wald: npbw-2025-totholzflaechen-2014-2023, Abb. 4; Tschechien: czso-2025-tezba-nahodila-hmyz, Spalte hmyzová; Sachsen: Waldschutz-Grafiken Sachsenforst",
+  "status": "schaetzung",
+  "anmerkung": "eigene Rechnung aus abgelesenen bzw. amtlichen Jahresreihen. Keine feste Periode: Die Gipfel folgen Stürmen und Dürren. Vor 1980 lagen die Gipfel in Mitteleuropa deutlich niedriger."
+ },
+ {
+  "id": "em-kaefer-wellen-dauer-mitteleuropa",
+  "groesse": "Dauer einer Buchdrucker-Welle vom Anstieg bis zur Rückkehr auf das Zwei- bis Dreifache des Vorniveaus",
+  "spanne": [
+   5,
+   9
+  ],
+  "wert": 7,
+  "einheit": "Jahre",
+  "bezugsjahr": "1990-2025",
+  "geltung": "Mitteleuropa, 13 Wellen (CH, AT, CZ, DE, Sachsen, NP Bayerischer Wald)",
+  "quelle": "wohlgemuth-2023-stoerungen-alpennordseite",
+  "fundstelle": "wie em-kaefer-wellen-abstand-mitteleuropa; Gipfel 1–4 Jahre nach dem Auslöser (Vivian 1990 → 1993, Lothar 1999 → 2003, 2018 → 2019/20)",
+  "status": "schaetzung",
+  "anmerkung": "eigene Rechnung, Median rund 7 Jahre; größter Rückgang je Jahr auf das 0,2- bis 0,4-Fache."
+ },
+ {
+  "id": "em-kaefer-autokorrelation-log-schadholz",
+  "groesse": "Autokorrelation erster Ordnung des logarithmierten jährlichen Käferschadholzes",
+  "spanne": [
+   0.77,
+   0.9
+  ],
+  "einheit": "1",
+  "bezugsjahr": "1968-2025",
+  "geltung": "DE 0,90 und TH 0,89 (2006–2025), CZ 0,87, AT 0,83, CH 0,80, NP Bayerischer Wald 0,78, Sachsen 0,77",
+  "quelle": "czso-2025-tezba-nahodila-hmyz",
+  "fundstelle": "eigene Rechnung; DE/TH aus destatis-2026-genesis-41261-holzeinschlag, CZ aus czso-2025-tezba-nahodila-hmyz, CH aus wohlgemuth-2023-stoerungen-alpennordseite",
+  "status": "schaetzung",
+  "anmerkung": "Ricker-Steigung (Wachstumsrate gegen log-Niveau des Vorjahrs) in allen Reihen negativ, −0,08 bis −0,21 (Dichteabhängigkeit). Kurze Reihen, keine Trendbereinigung."
+ },
+ {
+  "id": "em-kaefer-sturm-verhaeltnis-kyrill-th",
+  "groesse": "Insekten-Schadholz 2008–2010 im Verhältnis zum Sturmholz 2007 (Kyrill)",
+  "wert": 0.17,
+  "einheit": "1",
+  "bezugsjahr": "2007-2010",
+  "geltung": "Thüringen, alle Holzarten; Überschuss über das Niveau 2007 nur 0,03",
+  "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+  "fundstelle": "GENESIS 41261-0012, Ursachen Insekten und Wind/Sturm; eigene Rechnung",
+  "status": "schaetzung",
+  "anmerkung": "Deutschland 0,32, NRW 0,11, Hessen 0,27; Lothar (Schweiz) rund 0,6, Vivian rund 0,4, Gudrun (Schweden) rund 0,04. Datenquelle Destatis, GENESIS-Online, dl-de/by-2-0; eigene Berechnung."
+ },
+ {
+  "id": "em-buchdrucker-sturmholz-besiedelt-3-jahre",
+  "groesse": "Anteil geworfener Fichten, die innerhalb von drei Jahren vom Buchdrucker besiedelt werden",
+  "wert": 72.9,
+  "einheit": "% der geworfenen Fichten",
+  "bezugsjahr": "2014-2017",
+  "geltung": "Tatra (Slowakei), 225 Fichten nach Sturm 2014, ohne Räumung; im ersten Jahr 6 % der entwurzelten, Hauptbefall im 2. und 3. Jahr",
+  "quelle": "hrosso-2020-sturmholz-besiedlung",
+  "fundstelle": "Abschnitt 4.1 (164 von 225); Abschnitt 3.1, Abb. 4",
+  "status": "belegt",
+  "anmerkung": "Gebrochene Fichten trocknen schneller aus und sind nach einem Jahr kaum noch bruttauglich. Volltext (CC BY) gelesen."
+ },
+ {
+  "id": "em-buchdrucker-brutueberleben-gipfel",
+  "groesse": "Überleben der Buchdrucker-Brut bis zum Ausflug, erstes gegen zweites Jahr am Befallsgipfel",
+  "spanne": [
+   18,
+   46
+  ],
+  "einheit": "%",
+  "bezugsjahr": "1994-1995",
+  "geltung": "Schweiz, Fallholz nach Vivian; 46 % (1994), 18 % (1995), vor allem durch Parasitoide",
+  "quelle": "wermelinger-2002-gegenspieler",
+  "fundstelle": "Abstract, Abschnitt 3.4, Abb. 3",
+  "status": "belegt",
+  "anmerkung": "Einzelbestand; auf Regionsebene fand Marini et al. 2013 keine Regulierung durch Gegenspieler (zweite Hand). Das Modul hat keinen Gegenspielerterm (Versuch in Stand 4 ohne Gewinn, Prüfbericht 8.2)."
  }
 ]
