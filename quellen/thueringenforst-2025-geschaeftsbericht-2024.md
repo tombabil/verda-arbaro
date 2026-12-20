@@ -23,6 +23,15 @@ Jahresbericht der Landesforstanstalt für 2024. Für das Ereignismodul zählen d
 - Nur noch vereinzelt dritte Generationen; seit 2018 zusammen rund 23,1 Mio. Fm; Schwerpunkte Mittlerer Thüringer Wald und Vogtland (PDF-S. 10).
 - Schwerpunkt-Forstämter 2024: Neuhaus über 400.000 Fm; Frauenwald, Schönbrunn und Gehren je über 300.000 Fm; Schleiz, Oberhof, Finsterbergen und Neustadt je über 200.000 Fm (PDF-S. 17) – überwiegend Mittelgebirgslagen.
 
+## Ergänzung Organisation und Personal (gelesen 20.12.2026)
+
+- 24 Forstämter, 273 Flächenreviere und 2 Funktionsreviere (PDF-S. 17–18).
+- 1.419 Beschäftigte einschließlich Auszubildender, 1.301 ohne; davon 463 nach TV-Forst, 534 nach TV-L, 304 Beamte; 88 Auszubildende, 20 Anwärter, 10 Referendare (PDF-S. 17–18).
+- Personalaufwand 80.896 TEUR, rund 39 % der Aufwendungen (PDF-S. 17–18); rund 450 Forstwirte.
+- Nachwuchsgewinnung nur in Süd- und Westthüringen schwierig; Generationswechsel steht bevor. Einstellungen 2024: 24 Forstwirt-Auszubildende, 8 dual Studierende, 20 Anwärter, 5 Referendare.
+- Zwei Forstverwaltungen mit eigenem Personal auf rund 29.500 ha; Waldbesitzerservice Schleiz für rund 30.000 ha. Beteiligung der Landesforstanstalt am Einschlag: 495.100 Fm im Körperschaftswald, 1.194.300 Fm im Privatwald.
+- Die Webseite der Anstalt nennt abweichend rund 1.350 Beschäftigte.
+
 ## Grenzen
 
 Seitenangaben beziehen sich auf die PDF-Seiten. Rundungen und Stichtage wechseln von Bericht zu Bericht; Folgeberichte nennen für dasselbe Jahr teils andere Werte (spätere Nachmeldungen). Der Bericht trägt einen Urheberrechtsvermerk (Veröffentlichung urheberrechtlich geschützt); übernommen werden nur einzelne Jahreswerte mit Seitenangabe und eine Zusammenfassung in eigenen Worten.

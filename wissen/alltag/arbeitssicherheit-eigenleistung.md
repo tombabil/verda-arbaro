@@ -2,9 +2,9 @@
 titel: Arbeitssicherheit bei eigener Waldarbeit – Motorsägenkurs, Schutzausrüstung, Alleinarbeit, Unfallzahlen
 thema: alltag
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-20
 geltung: Deutschland (Unfallverhütungsvorschrift der SVLFG, bundesweite Unfallzahlen)
-quellen: [svlfg-2017-vsg-4-3, svlfg-2026-merkblatt-selbstwerber, svlfg-2025-pm-unfallzahlen-2024, svlfg-2025-fi-arbeitsschutz-fwz]
+quellen: [svlfg-2017-vsg-4-3, svlfg-2026-merkblatt-selbstwerber, svlfg-2025-pm-unfallzahlen-2024, svlfg-2025-fi-arbeitsschutz-fwz, lfb-bb-2025-motorsaegenkurs-modul-a, sachsenforst-2023-infoblatt-motorsaege, thueringenforst-2026-kurse-bildung, hohenadl-2022-waldarbeit-unfallrisiko, igbau-2026-motorsaegenentschaedigung]
 ---
 
 # Arbeitssicherheit bei eigener Waldarbeit – Motorsägenkurs, Schutzausrüstung, Alleinarbeit, Unfallzahlen
@@ -39,6 +39,14 @@ Waldarbeit gehört zu den unfallträchtigsten Tätigkeiten: 2024 meldete die SVL
 
 Meldepflichtig ist ein Unfall mit Tod oder mehr als drei Tagen Arbeitsunfähigkeit. Häufige Ursachen: herabfallende Baumteile, Stürze auf unbefestigtem Untergrund, Motorsägen und Seilwinden [svlfg-2025-pm-unfallzahlen-2024].
 
+**Ergänzung 20.12.2026: Kurse, Zuschüsse, Unfallgeschehen, Sägenkosten**
+
+- ThüringenForst bietet KWF-zertifizierte Motorsägenkurse an Forstämtern und am Forstlichen Bildungszentrum Gehren an, nennt aber keine Preise und verweist auf Wartezeiten [thueringenforst-2026-kurse-bildung].
+- Vergleichspreis Brandenburg: Modul A, 2 Tage, 370 € einschließlich MwSt. [lfb-bb-2025-motorsaegenkurs-modul-a].
+- Sachsen: Grundlehrgang für den eigenen Wald 18 Unterrichtseinheiten an 2 Tagen, Aufbaulehrgang 3 Tage; die SVLFG bezuschusst per Gutschein mit 60 € (2 Tage), 75 € (3 Tage) bzw. 105 € (5 Tage) (Stand 2023) [sachsenforst-2023-infoblatt-motorsaege].
+- Bayern: knapp 2.600 meldepflichtige und im Mittel 14 tödliche Waldunfälle je Jahr, rund die Hälfte aller deutschen Waldunfälle; in über 40 % der betrachteten Fälle einer SVLFG-Sondererhebung lag gefährliche Alleinarbeit im Privat- und Bauernwald vor [hohenadl-2022-waldarbeit-unfallrisiko].
+- Kosten einer Profisäge nach Tarifrechnung: Anschaffung 1.872,10 €, 13,45 € je Lastlaufstunde bzw. 7,13 € je Gesamtlaufstunde ohne Kraftstoff (Gewerkschaftsangabe, gültig ab 07/2026) [igbau-2026-motorsaegenentschaedigung].
+
 ## Streitpunkte
 
 Keine in den gelesenen Quellen. Eine Unfallrate je Arbeitsstunde oder je Hektar für Kleinprivatwald liefern die Quellen nicht.
@@ -56,6 +64,6 @@ Keine in den gelesenen Quellen. Eine Unfallrate je Arbeitsstunde oder je Hektar 
 
 ## Offene Fragen
 
-- Kosten und Dauer eines Motorsägenkurses (Modul A/B) in Thüringen nicht anbieterunabhängig belegt.
+- Kosten eines Motorsägenkurses in Thüringen weiter nicht belegt; Vergleichswerte Brandenburg und Sachsen siehe Ergänzung 20.12.2026.
 - Preise für Schutzausrüstung nicht belegt.
 - Unfallzahlen nur bundesweit; keine Thüringer Zahlen und keine Rate je Arbeitsstunde gefunden.

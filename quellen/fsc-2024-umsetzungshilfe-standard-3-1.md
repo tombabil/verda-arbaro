@@ -26,6 +26,14 @@ Leitfaden von FSC Deutschland, der die Indikatoren des Deutschen FSC-Standards 3
 - 10.10.12 (S. 47): Befahrung abseits nur unter mehreren Bedingungen gleichzeitig, u. a. wenn alternative Verfahren wie Pferdeeinsatz technisch nicht möglich oder finanziell nicht zumutbar sind.
 - Vorwort (S. 2): Die Regel zu Gassenabstand bzw. Befahrungsprozent (10.10.7) ist eine Neuregelung, für die viele Betriebe noch keine Nachweise haben.
 
+## Ergänzung Kriterien 6.5 und 6.6 (gelesen 20.12.2026)
+
+- 6.5.1–6.5.2 (S. 24): Alle Forstbetriebe haben Naturwaldentwicklungsflächen bzw. Flächen mit besonderer Naturschutzfunktion von zusammen mindestens 10 %; bei Gruppen Nachweis auf Gruppenebene.
+- 6.5.3 (S. 24): Spätestens fünf Jahre nach Zertifikatserteilung weisen Landes- und Bundeswald mindestens 10 %, Kommunalwald ab 1.000 ha mindestens 5 % der Holzbodenfläche als Naturwaldentwicklungsflächen nach.
+- 6.5.4 (S. 24): Privatwald und Kommunalwald unter 1.000 ha streben 5 % an, sofern ein angemessener finanzieller Ausgleich durch Dritte gezahlt wird (genannt werden u. a. Ökopunkte und Vertragsnaturschutz).
+- 6.5.5 (S. 24–25): Einzelflächen möglichst über 25 ha, mindestens 0,3 ha; Übernahme in die Planung, im öffentlichen Wald öffentliche Karten.
+- 6.6.5 (S. 26–27): betriebliche Biotop- und Totholzstrategie mit Orientierungswert von durchschnittlich zehn Biotopbäumen je ha.
+
 ## Grenzen
 
 Umsetzungshilfe, nicht der Standardtext selbst; der vollständige Standard 3-1 wurde nicht gelesen. Seitenangaben 46/47 aus der PDF-Seitenzählung erschlossen.

@@ -2,9 +2,9 @@
 titel: Besondere Eigentumsformen – Kleinstparzellen, Erbengemeinschaften, Waldgenossenschaften und Anteile in Thüringen
 thema: kauf
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Thüringen
-quellen: [thuerwaldg-2026-amtlich, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, grdstvg-2026, grestg-2026, gutachterausschuss-th-2020-immobilienmarktbericht]
+quellen: [thuerwaldg-2026-amtlich, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, grdstvg-2026, grestg-2026, gutachterausschuss-th-2020-immobilienmarktbericht, feil-2019-privatwaldeigentuemer, destatis-2022-strukturerhebung-forstbetriebe, tls-2017-agrarstruktur-betriebe-wald-2016, thueringenforst-2015-mi-waldbesitz, kirchen-th-2019-zuschrift-6-3270, harnischfeger-2021-waldgenossenschaft-trusen, tlt-2023-drs-7-8424-waldinteressentengemeinschaft]
 ---
 
 # Besondere Eigentumsformen
@@ -65,6 +65,15 @@ Laut regionalem PEFC-Waldbericht nach Zahlen der Bundeswaldinventur 4 [pefc-thue
 | Pflicht zum vereinfachten Betriebsplan Waldgenossenschaft | ab über 50 ha | – | [thuerwaldg-2026-amtlich, § 41 Abs. 3] |
 | Höchstentgelt Interessentenwaldung an Kommune | 20 % des Wirtschaftsergebnisses | – | [thuerwaldg-2026-amtlich, § 40 Abs. 3] |
 
+**Ergänzung 20.12.2026: Eigentümerzahlen, Kirchen, Waldgenossenschaften**
+
+- Bundesweit 1,82 Mio. Privatwaldeigentümer, davon 46 % Miteigentümer; Median 2 ha [feil-2019-privatwaldeigentuemer, S. 87, 93]. Verwaltungsdaten 2022: 756.988 Privatwald-Forsteinheiten [destatis-2022-strukturerhebung-forstbetriebe].
+- Thüringen: rund 180.000 Waldbesitzer, etwa 800 waldbesitzende Körperschaften [thueringenforst-2015-mi-waldbesitz]; die Agrarstrukturerhebung 2016 zählt 387 Körperschaftsbetriebe ab 10 ha und rechnet Kirchenwald zum Körperschaftswald [tls-2017-agrarstruktur-betriebe-wald-2016, Tab. 3].
+- Kirchen: über 400 waldbesitzende Kirchengemeinden und Pfarreien mit zusammen etwa 6.300 ha, im Mittel etwa 6 ha; die meisten liegen unter 75 ha und sind Mitglied einer Jagdgenossenschaft [kirchen-th-2019-zuschrift-6-3270].
+- Neugründung einer Waldgenossenschaft ist nur in Thüringen und NRW möglich; Beispiel Trusen (67 ha, ca. 400 Eigentümer, 48 Ordnungsnummern gründeten die Genossenschaft) [harnischfeger-2021-waldgenossenschaft-trusen].
+- Altrechtliche Gemeinschaften wurden 1947 aufgelöst; Nutzungsrechte erloschen ohne Geltendmachung bis 31.12.2000 [tlt-2023-drs-7-8424-waldinteressentengemeinschaft].
+- Rechtsformen und Stiftungen: `wissen/betrieb/rechtsformen-stiftungen-eigentum.md`.
+
 ## Streitpunkte
 
 - Die Tabelle der Privatwald-Größenklassen ist im PEFC-Bericht mit „Anzahl“ beschriftet, die Werte sind aber Hektar (sie summieren sich auf die Privatwaldfläche). Hier als Hektar gelesen.
@@ -83,6 +92,6 @@ Wer in Thüringen Waldflächen zusammenkaufen will, hat es mit vielen Kleinstbes
 ## Offene Fragen
 
 - Erbengemeinschaft nach BGB (§§ 2032 ff., Auseinandersetzung) und ihre Folgen für Waldverkäufe.
-- Umfang ungeklärter Eigentumsverhältnisse im Thüringer Privatwald (Drs. 7/8940 und Fachpresse nicht gelesen).
+- Umfang ungeklärter Eigentumsverhältnisse: 28.000 ha laut Fachartikel (siehe Ergänzung); amtliche aktuelle Zahl nicht gelesen.
 - Typische Preise für Anteile an Waldgenossenschaften.
-- §§ 50–56 ThürWaldG (Vorstand, Aufsicht, Auflösung) nicht ausgewertet.
+- §§ 44–56 ThürWaldG (Organe, Aufsicht, Auflösung) nicht ausgewertet; amtliches Landesrechtsportal am 20.12.2026 nicht erreichbar.

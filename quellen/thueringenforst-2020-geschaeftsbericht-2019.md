@@ -37,6 +37,10 @@ Jahresbericht für 2019, das zweite Dürrejahr. Er enthält Angaben zu Borkenkä
 - PDF-S. 22: Als Maßnahme gegen die Kalamität 2019 nennt der Bericht unter anderem, die Selbstwerbung und den Stockkauf zu forcieren, vor allem im Staatswald.
 - PDF-S. 31: Die neuen Geschäftsfelder, vor allem Bestattungswälder, arbeiten nach eigener Aussage gewinnbringend. Wegen restriktiver Raumplanung waren die Erwartungen an Windenergie im Wald sehr niedrig.
 
+## Ergänzung Waldpädagogik (gelesen 20.12.2026)
+
+- 2019 rund 1.100 waldpädagogische Veranstaltungen mit rund 59.000 Besuchern, dazu 34 Waldjugendspiele mit 9.100 Teilnehmern und rund 5.400 Gäste in Jugendwaldheimen (Abschnitt Waldpädagogik; Seite nicht notiert).
+
 ## Grenzen
 
 Innerhalb des Berichts stehen 2,3 Mio. fm (Vorwort) und 2,1 Mio. fm (Schlaglichter) für den Buchdrucker-Befall 2019. Abgrenzung und Stichtag unterscheiden sich vermutlich; das ist nicht geklärt. Die Seitenzahlen sind Druckseiten und nur ungefähr.

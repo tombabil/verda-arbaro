@@ -23,6 +23,10 @@ Jahresbericht der Landesforstanstalt für 2023. Für das Ereignismodul zählen d
 - Der Schaden verlagerte sich zunehmend in die fichtenreichen Höhenlagen; das Tief- und Hügelland hatte der Käfer in den Vorjahren schon weitgehend fichtenfrei gemacht (PDF-S. 3).
 - Schadfläche Ende 2023 rund 110.963 ha, davon 43.244 ha im Landeswald (PDF-S. 6).
 
+## Ergänzung Waldpädagogik (gelesen 20.12.2026)
+
+- 2023 1.327 waldpädagogische Angebote mit 37.603 Teilnehmern (Abschnitt Waldpädagogik; Seite nicht notiert).
+
 ## Grenzen
 
 Seitenangaben beziehen sich auf die PDF-Seiten. Rundungen und Stichtage wechseln von Bericht zu Bericht; Folgeberichte nennen für dasselbe Jahr teils andere Werte (spätere Nachmeldungen). Im Bericht ist keine Lizenz und kein Urheberrechtsvermerk zu finden; Lizenz deshalb „unbekannt“, Übernahme nur als Zusammenfassung mit einzelnen Jahreswerten.
