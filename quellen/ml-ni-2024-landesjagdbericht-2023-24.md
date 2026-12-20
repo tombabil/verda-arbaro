@@ -33,3 +33,5 @@ Amtliche Schalenwildstrecke eines Flächenlandes mit Aufteilung in erlegt, Fallw
 ## Grenzen
 
 Strecke enthält Fallwild nur, soweit gemeldet; unentdecktes Fallwild fehlt, daher ist der Fallwildanteil eine Untergrenze und keine Sterberate. Ein Landkreis fehlt in der Tabelle. Tiefland mit hoher Verkehrsdichte; für Thüringen nur als Größenordnung. Zuwachs- und Streifgebietsangaben sind Sekundärzitate ohne eigene Methode.
+
+Ergänzung 20.12.2026 (Themenblock Wildarten): S. 31 (Steckkasten Damwild): 50–125 kg je nach Standort, Geschlecht und Alter; 85–110 cm Schulterhöhe; Brunft Oktober–November; Tragzeit etwa 230 Tage; meist ein Kalb, selten zwei, im Juni; tag- und nachtaktiv; bevorzugt lichte Wälder mit hohem Wiesen- und Feldanteil; intermediärer Äsungstyp. S. 36–37 (Muffelwild): In der Wildtiererfassung meldeten 2013 noch 62 Reviere Muffelwild als Standwild, 2023 nur 16 (häufiges Wechselwild 62 bzw. 19; ohne Landesforsten und Nationalpark Harz); einzelne Vorkommen seien vom Wolf ausgelöscht oder akut gefährdet; Strecke 2023/24 185 Stück, davon 19 Fallwild; Verbiss vor allem bei Futternot oder Störung, wegen des Rudellebens örtlich groß.

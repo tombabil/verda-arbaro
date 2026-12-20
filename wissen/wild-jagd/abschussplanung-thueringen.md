@@ -42,7 +42,7 @@ Schalenwild heißt das Wild mit Hufen (Paarhufer): Rot-, Dam-, Muffel-, Reh- und
 
 **Forstliches Gutachten.** Nach der bis 2025 geltenden Fassung wurde ein forstliches Gutachten zu Waldzustand und Wildschäden alle drei Jahre auf Kreisebene erstellt, auf einem festen 150-ha-Stichprobenraster; die letzte Erhebung war im Frühjahr 2022; eine Auswertung je Jagdbezirk ist damit nicht möglich [tlt-2023-drs-7-7668-rehwild, S. 2–3]. Seit dem 13.01.2026 nennt § 32 Abs. 1 Satz 4 das dreijährliche Gutachten auf Kreisebene nicht mehr; die Worte wurden durch Art. 3 des Haushaltsbegleitgesetzes 2026/2027 gestrichen, das an diesem Tag (Tag nach der Verkündung) in Kraft trat. Die Forstbehörde äußert sich weiter im Jagdbeirat [thjg-2025, § 32 Abs. 1; gvbl-th-2026-nr1, Art. 3 und Art. 7]. Passend dazu spricht § 12 Abs. 3 Satz 2 Nr. 1 ThJGAVO jetzt von „Stellungnahmen“ statt „Gutachten“ [gvbl-th-2026-nr1, Art. 4].
 
-**Einstandsgebiete.** Für Rotwild sind vier Einstandsgebiete festgelegt, zusammen rund 331.500 ha [tlt-2023-drs-7-7755-rotwild, S. 2]. Laut Landesregierung wurde die Einstandsgebietsverordnung 2023 gerade überarbeitet; ob und wann eine neue Fassung erlassen wurde, ist nicht geprüft [tlt-2023-drs-7-7755-rotwild, S. 4].
+**Einstandsgebiete.** Für Rotwild sind vier Einstandsgebiete festgelegt, zusammen rund 331.500 ha [tlt-2023-drs-7-7755-rotwild, S. 2]. Laut Landesregierung wurde die Einstandsgebietsverordnung 2023 gerade überarbeitet; ob und wann eine neue Fassung erlassen wurde, ist nicht geprüft [tlt-2023-drs-7-7755-rotwild, S. 4]. Gebiete, Hegegemeinschaften und Rechtslage außerhalb im Einzelnen: [rotwildgebiete-thueringen](rotwildgebiete-thueringen.md) und [damwild-thueringen](../arten/damwild-thueringen.md).
 
 ## Zahlen
 
