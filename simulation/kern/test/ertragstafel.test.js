@@ -20,13 +20,13 @@ export const TOLERANZ = {
   douglasie: { ho: [-8, 12], G: [-19, 18], V: [-19, 32], iv: [-20, 36] },
 };
 
-// Bekannte Abweichungen Stand 3 (PRUEFBERICHT.md, Stand 3, Abschnitt Ertragstafeln): Zeilen außerhalb der
-// Toleranz müssen in diesem Band liegen, und es muss mindestens eine solche Zeile geben (sonst aufheben).
-// Buche: Wachstumsminderung unterdrückter Bäume (zuwachs.unterdrueckung, an der BWI geschätzt), stetiges
-// Dichtesterben und Alterssterben dicker Buchen senken G, V und iv im Alter weiter unter die Tafel.
+// Bekannte Abweichungen (PRUEFBERICHT.md, Abschnitte Stand 3 und Stand 4): Zeilen außerhalb der Toleranz müssen
+// in diesem Band liegen, und es muss mindestens eine solche Zeile geben (sonst aufheben).
+// Buche: Stand 3 brauchte G [-62, 0], V [-60, 0], iv [-42, -13]. Stand 4 (Schwelle der Wachstumsminderung auf der
+// Skala der vollständigen Baumliste, Alterssterben dicker Buchen nur ungenutzt) bringt alle Zeilen in die Toleranz
+// (schlechteste Zeile G -57, V -54, iv -37 %); der Eintrag ist aufgehoben.
 // Eiche: laufender Zuwachs in einer Zeile knapp über der Tafel (bis +1 %).
 export const BEKANNT = {
-  buche: { G: [-62, 0], V: [-60, 0], iv: [-42, -13] },
   eiche: { iv: [-16, 1] },
 };
 

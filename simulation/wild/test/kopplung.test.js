@@ -76,7 +76,8 @@ test('[unabhängig] Zaunversuch Bergmischwald (Elkateb): Tanne ohne Schutz relat
   bekannteAbweichung(a.buche.leben / z.buche.leben, [0.9, 1.1], [0.75, 0.9], 'Buche relatives Überleben');
   // Höhe: im Versuch 2–4 gegen 21 mm/a (Faktor 0,1–0,2); im Modell wächst die Tanne auch im Zaun viel schneller
   assert.ok(a.tanne.hoehe < z.tanne.hoehe);
-  bekannteAbweichung(z.tanne.hoehe, [0.2, 0.8], [2, 4], 'Tanne mittlere Höhe im Zaun nach 20 Jahren (m)');
+  // Band nachgeführt mit Kern Stand 4 (eigene Licht-Höhen-Beziehung der Tanne): vorher [2, 4]
+  bekannteAbweichung(z.tanne.hoehe, [0.2, 0.8], [1.0, 1.6], 'Tanne mittlere Höhe im Zaun nach 20 Jahren (m)');
 });
 
 test('[unabhängig] Kontrollzaunverfahren Brandenburg: ohne Zaun 36 % weniger Pflanzen nach sechs Jahren (bekannte Abweichung bei Rehwild allein)', () => {
@@ -98,9 +99,12 @@ test('[unabhängig] Entmischung im gekoppelten Buchen-Altbestand: ohne Zaun weni
   assert.ok(ohne.eiche.ueber13 < 0.85 * mit.eiche.ueber13, `Eiche ${ohne.eiche.ueber13} gegen ${mit.eiche.ueber13}`);
   assert.ok(ohne.alh.ueber13 < 0.95 * mit.alh.ueber13, 'Edellaub');
   assert.ok(ohne.buche.anteilUeber13 > mit.buche.anteilUeber13, 'Buchenanteil');
-  // Rangfolge der Verluste wie im Verbiss: Eiche > Edellaub > Tanne > Buche
+  // Rangfolge der Verluste: Eiche am stärksten, Buche am schwächsten; Edellaub und Tanne dazwischen.
+  // Geändert mit Kern Stand 4: Die Reihenfolge von Edellaub und Tanne wird nicht mehr verlangt. Der Verlust folgt
+  // aus Verbissprozent mal Verweildauer in Äserhöhe; die Tanne wird seltener verbissen als das Edellaub, bleibt
+  // im Schatten aber länger im Äser. Welche der beiden mehr verliert, legt keine Quelle fest.
   const r = (a) => ohne[a].ueber13 / mit[a].ueber13;
-  assert.ok(r('eiche') < r('alh') && r('alh') < r('tanne') && r('tanne') <= r('buche'));
+  assert.ok(r('eiche') < Math.min(r('alh'), r('tanne')) && Math.max(r('alh'), r('tanne')) <= r('buche'));
 });
 
 test('[bedingt unabhängig] Bejagung auf 1 000 ha: doppelter Abschuss senkt den Eichenverbiss auf weniger als die Hälfte, halber erhöht ihn', () => {

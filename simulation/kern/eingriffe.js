@@ -14,6 +14,7 @@ function mitVolumen(b) {
 
 function entferne(bestand, ids) {
   const weg = [];
+  if (ids.size) bestand.letzteNutzung = bestand.jahr; // Stand 4: Nutzungsgeschichte für ungenutzt()
   bestand.baeume = bestand.baeume.filter((b) => {
     if (ids.has(b.id)) {
       weg.push(mitVolumen(b));

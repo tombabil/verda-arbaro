@@ -33,6 +33,9 @@ export function erzeugeBestand({ flaeche, standort = {}, jahr = 0 }) {
     totholz,
     einwuchsSpeicher,
     protokoll: [],
+    // Stand 4: Jahr der letzten Entnahme durch einen Eingriff; ein Startbestand gilt als zuletzt im Startjahr
+    // genutzt (Wirtschaftswald), außer standort.nutzung = 'ungenutzt' (siehe ungenutzt() in schritt.js)
+    letzteNutzung: jahr,
   };
 }
 

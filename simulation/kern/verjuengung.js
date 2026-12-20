@@ -23,8 +23,13 @@ export function leereVerjuengung() {
   return v;
 }
 
-/** Höhenzuwachs (m/a) nach Ligot u. a.: iH = b·√H/(1 + exp(1 - L/c)), H in cm, iH in cm/a. */
+/**
+ * Höhenzuwachs (m/a) nach Ligot u. a.: iH = b·√H/(1 + exp(1 - L/c)), H in cm, iH in cm/a. Stand 4: Arten mit eigener
+ * Licht-Höhen-Beziehung (hoehenzuwachs_stand4, bisher Tanne) rechnen iH = b·H^e·L/(L + k).
+ */
 export function hoehenzuwachs(art, licht, h) {
+  const s4 = V.hoehenzuwachs_stand4?.arten?.[art];
+  if (s4) return (s4.b * (h * 100) ** s4.e * licht) / (licht + s4.k) / 100;
   const lz = V.ligot[V.ligot_zuordnung[art]];
   return (lz.b * Math.sqrt(h * 100)) / (1 + Math.exp(1 - licht / lz.c)) / 100;
 }

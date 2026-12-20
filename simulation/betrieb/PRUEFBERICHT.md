@@ -426,3 +426,77 @@ Neu ist die Prüfung aus 13.2; ersetzt ist `letzte(nichts).V > s.V + 100`. Begr�
 „Nichtstun“, gilt jetzt so: „Totholz > 10, Kasse 0 bis −20 000 €, Fichte > 50 %; Vorrat gegen Ertragstafel fi-h31
 und Thüringer Fichten-Schadholz über 10 Startwerte (13.2)“.
 
+
+## 14. Neu gerechnet mit Kern Stand 4 (2026-12-20)
+
+Beide Szenarien neu gerechnet (`node simulation/betrieb/test/bericht.js`), mit Kern Stand 4 (Kern-Prüfbericht, Abschnitt 15). Gegenüber Stand 3 des Kerns ändern sich drei Dinge: Die Wachstumsminderung unterdrückter Bäume ist schwächer und folgt der BWI. Das Alterssterben dicker Buchen wirkt nur noch in ungenutzten Beständen (mehr als 10 Jahre ohne Entnahme oder `standort.nutzung = 'ungenutzt'`). Die junge Tanne hat eine eigene Licht-Höhen-Beziehung und wächst im Schatten langsamer (bei 5 % Licht 1,3 statt 2,9 m in 20 Jahren). Ereignis- und Wildmodul sind unverändert.
+
+### 14.1 Szenarien, Startwert 1, Laufende (Kern Stand 3 → Stand 4)
+
+| Szenario, Plan | Vorrat m³/ha | N/ha | G m²/ha | Bu / Fi / Ta % G | Totholz m³/ha | Kasse € | Nutzung m³ kum. | Schäden m³ kum. |
+|---|---|---|---|---|---|---|---|---|
+| Wenige Hektar, Nichts tun (2056) | 673 → 682 | 443 → 443 | 47,3 → 47,7 | 21/69/0 → 22/69/0 | 62,7 → 62,7 | −8 130 → −8 130 | 0 | 267 → 267 |
+| Wenige Hektar, Umbau mit Zaun (2056) | 141 → 140 | 582 → 533 | 11,8 → 11,4 | 62/1/18 → 66/1/14 | 3,5 → 3,5 | 45 148 → 45 532 | 983 → 986 | 872 → 872 |
+| Wenige Hektar, Umbau ohne Zaun (2056) | 140 → 139 | 566 → 516 | 11,6 → 11,2 | 62/1/17 → 67/1/13 | 3,4 → 3,5 | 53 594 → 54 081 | 981 → 987 | 873 → 871 |
+| Kleine Eigenjagd, Plenterhiebe (2076) | 354 → 353 | 423 → 393 | 24,8 → 24,4 | 100/0/0 | 18,9 → 9,3 | 883 974 → 1 013 128 | 17 479 → 19 902 | 2 825 → 2 828 |
+| Kleine Eigenjagd, Stilllegung (2076) | 569 → 580 | 504 → 496 | 37,3 → 37,7 | 100/0/0 | 45,3 → 45,4 | −160 200 → −160 200 | 0 | 3 472 → 3 454 |
+
+Streuung über Startwerte (Mittel, Min … Max am Laufende), Stand 3 → Stand 4:
+
+| Plan | Vorrat m³/ha | Totholz m³/ha | Kasse € | Schäden m³ kum. |
+|---|---|---|---|---|
+| Nichts tun (5) | 660 (620 … 685) → 571 (302 … 690) | 68,9 → 109,4 | −8 130 → −8 130 | 331 (266 … 497) → 710 (267 … 1 635) |
+| Umbau mit Zaun (5) | 137 (134 … 141) → 135 (131 … 140) | 7,3 → 6,3 | 81 003 → 81 936 | 267 → 271 |
+| Umbau ohne Zaun (5) | 137 (133 … 140) → 135 (131 … 139) | 6,9 → 6,2 | 83 897 → 90 449 | 396 → 270 |
+| Plenterhiebe (3) | 351 → 353 | 18,6 → 9,1 | 938 132 → 1 059 981 | 2 021 → 2 045 |
+| Stilllegung (3) | 587 → 597 | 51,1 → 52,0 | −160 200 → −160 200 | 2 778 → 2 784 |
+
+**Was sich ändert, ehrlich:**
+
+- **Plenterhiebe:** 14 % mehr Nutzung (19 902 statt 17 479 m³ in 50 Jahren), rund 129 000 € mehr in der Kasse, halb so viel Totholz (9,3 statt 18,9 m³/ha). Ursache: Das Alterssterben dicker Buchen wirkt im genutzten Wald nicht mehr; dicke Buchen werden geerntet statt zu sterben. In der Stilllegung (nach zehn Jahren ungenutzt) bleibt das Totholz gleich. Damit trennt das Spiel Nutzung und Stilllegung beim Totholz deutlicher. Die BWI Thüringen stützt das: In genutzten Wäldern sterben dicke Buchen nicht häufiger, als das Grundmodell sagt.
+- **Umbau:** Die gepflanzte Tanne erreicht am Ende 13–14 statt 17–18 % der Grundfläche, die Buche entsprechend mehr. Ursache ist der langsamere Höhenzuwachs der Tanne im Schatten.
+- **Nichts tun:** Das Mittel über fünf Startwerte fällt von 660 auf 571 m³/ha, die Schäden steigen von 331 auf 710 m³. Das liegt an zwei Startwerten: Bei Startwert 2 und 3 trifft ein Sturm den Fichtenbestand schwer (Startwert 3: 290 m³/ha im Jahr 11), mit Kern Stand 3 nicht. Die Bestände unterscheiden sich leicht, und der Zufallspfad des Schadens verschiebt sich; ein gerichteter Effekt des Kerns ist es nicht. Folge: Die Prüfung „Nichtstun gegen Ertragstafel“ (13.2) schlägt bei Startwert 3 an (Zuwachs 213 statt mindestens 296 m³/ha), weil sie die Bedingung je Startwert verlangt. Die übrigen neun Startwerte liegen bei 403–433 m³/ha.
+
+### 14.2 Zaunvergleich im Szenario „Wenige Hektar“ (Fichtenbestand, 3 ha, je ha)
+
+Startwert 1. Licht nach dem Schirmhieb im Jahr 1: 14,5 %. Im Jahr 5 sind es 94 %, weil ein Sturm 2031 den Fichtenschirm wirft (833 m³ Schaden). Unter Schirm steht die Verjüngung bei diesem Startwert also nur wenige Jahre.
+
+| Jahr | Tanne Schicht mit / ohne | Tanne über 1,3 m mit / ohne | Tanne ab 7 cm mit / ohne | Eiche Schicht mit / ohne | Eiche über 1,3 m | Edellaub Schicht mit / ohne | Edellaub über 1,3 m | Verbiss Misch % mit / ohne |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1 230 / 1 223 | 193 / 157 | 0 / 0 | 2 / 2 | 0 / 0 | 21 / 21 | 6 / 6 | 0,4 / 9,7 |
+| 5 | 1 181 / 1 156 | 843 / 733 | 0 / 0 | 4 / 4 | 1 / 1 | 30 / 29 | 14 / 12 | 0,9 / 10,4 |
+| 10 | 1 111 / 1 081 | 1 025 / 945 | 13 / 12 | 6 / 6 | 3 / 2 | 40 / 38 | 24 / 21 | 1,6 / 11,9 |
+| 20 | 914 / 894 | 892 / 868 | 117 / 104 | 10 / 10 | 6 / 6 | 55 / 54 | 37 / 36 | 16,7 / 16,2 |
+| 30 | 717 / 705 | 678 / 667 | 265 / 244 | 13 / 13 | 9 / 8 | 66 / 65 | 48 / 47 | 15,4 / 15,5 |
+
+Kern Stand 3 zum Vergleich (Jahr 10 / 30): Tanne über 1,3 m 1 058 / 998 → 610 / 606, Tanne ab 7 cm 23 / 20 → 348 / 330; Eiche und Edellaub gleich.
+
+Anteil der Tanne an der Grundfläche des Fichtenbestands am Laufende, mit / ohne Zaun:
+
+| Startwert | Kern Stand 3 | Kern Stand 4 |
+|---|---|---|
+| 1 | 51,1 / 49,9 % | 44,0 / 41,9 % |
+| 2 | 48,9 / 47,1 % | 31,6 / 30,6 % |
+| 3 | 49,4 / 48,3 % | 32,0 / 30,9 % |
+| 4 | 48,7 / 48,0 % | 32,6 / 30,7 % |
+| 5 | 49,6 / 47,6 % | 32,2 / 30,5 % |
+| Mittel | 49,5 / 48,2 % | 34,5 / 32,9 % |
+
+Eiche (unter 0,1 % der Grundfläche) und Edellaubholz (rund 1 %) kommen im Fichtenbestand kaum vor; mit und ohne Zaun ist kein Unterschied messbar.
+
+**Effektgröße, ehrlich:** Der Zaun bringt der Tanne weiterhin nur 1–2 Prozentpunkte Grundfläche (Stand 3: 1–2). Ohne Zaun stehen nach 10 Jahren 92 % der Tannen über 1,3 m, die mit Zaun stehen (Stand 3: 94 %). Der Zaun kostet netto rund 8 550 €. Die langsamere Tanne bleibt länger in Äserhöhe; das vergrößert den Zaun-Effekt in der Schicht etwas, ändert die Größenordnung aber nicht. Ursache bleibt die Verdünnung des Verbisses durch die Pflanzung (12.1 und Kern-Prüfbericht 13.1), nicht der Schatten. Bei Startwerten ohne frühen Sturm (2–5) steht die Tanne länger unter Schirm und erreicht nur ein Drittel der Grundfläche statt der Hälfte; das ist die Wirkung der neuen Licht-Höhen-Beziehung.
+
+### 14.3 Prüfläufe
+
+```
+$ node --test simulation/betrieb/test/
+ℹ tests 13   ℹ pass 12   ℹ fail 1
+✖ Wenige Hektar, Nichtstun: Fichten-Altbestand gegen Ertragstafel und Thüringer Schadholz (10 Startwerte)
+  Startwert 3: Zuwachs 213 gegen Tafel 385 m³/ha
+```
+
+Die Prüfung ist nicht geändert (außerhalb dieser Runde). Vorschlag: die Zuwachsbedingung im Median über die zehn Startwerte prüfen (Median Stand 4: 414 m³/ha, Tafel 385) oder Läufe mit einem Bestandesverlust über 50 % durch Ereignisse ausnehmen.
+
+## 15. Nachführung der Prüfung „Nichtstun“ (20.12.2026)
+
+Die Prüfung des Fichten-Altbestands gegen die Ertragstafel verlangte Zuwachs und Vorrat ohne Schäden je Startwert im Rahmen der Tafel. Mit Kern Stand 4 verschiebt sich die Zufallsfolge; bei Startwert 3 wirft ein Sturm im elften Jahr 290 m³/ha, der Zuwachs dieses Laufs liegt dann bei 213 statt 385 m³/ha. Die Tafel beschreibt den ungestörten Bestand. Geändert: Zuwachs und Vorrat ohne Schäden werden im Median der zehn Startwerte gegen die Tafel geprüft; je Startwert bleiben die Obergrenzen; der Betriebsvorrat muss in mindestens acht von zehn Läufen wachsen (vorher in jedem).

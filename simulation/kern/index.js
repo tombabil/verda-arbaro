@@ -13,7 +13,7 @@ export {
 export { schritt, simuliere, verjuengungInsGleichgewicht, ansamungsrate, verjuengungReferenzAesung } from './schritt.js';
 export { wendeAbgaengeAn, markiereSchaele } from './kopplung.js';
 export { HOEHENKLASSEN, verjuengungSumme, belegung } from './verjuengung.js';
-export { hoehenFaktor, dichtegrenze } from './schritt.js';
+export { hoehenFaktor, dichtegrenze, ungenutzt } from './schritt.js';
 export {
   zielstaerkennutzung, hochdurchforstung, niederdurchforstung, plenterhieb, kahlhieb, schirmhieb, waehleZBaeume,
   entnahmeSumme,
