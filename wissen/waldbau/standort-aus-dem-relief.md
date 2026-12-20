@@ -235,14 +235,14 @@ Die übertragenen Faktoren lassen sich an den Thüringer Traktecken der Bundeswa
 | Kiefer | 967 / 593 | **+13,4** (+5,7 bis +21,8) | **−5,9** (−10,3 bis −1,3) | +0,5 (−4,1 bis +5,3) | +3,9 (−1,4 bis +9,5) | **−3,8** (−7,0 bis −0,6) |
 | Eiche | 553 / 353 | +6,4 (−7,8 bis +22,9) | **−11,3** (−20,0 bis −1,8) | **−7,6** (−13,4 bis −1,4) | +2,2 (−4,7 bis +9,7) | **−4,8** (−7,7 bis −1,7) |
 | Lärche | 289 / 208 | +7,7 (−0,3 bis +16,4) | **−9,8** (−18,4 bis −0,4) | +7,2 (+0,0 bis +14,9) | **+9,3** (+1,2 bis +18,1) | **−4,5** (−8,7 bis −0,1) |
-| Edellaubholz | 678 / 454 | **+14,7** (+4,6 bis +25,8) | **−22,8** (−32,9 bis −11,1) | −6,7 (−13,4 bis +0,5) | +4,3 (−2,8 bis +11,9) | **−5,8** (−9,0 bis −2,3) |
+| Esche, Ahorn, Hainbuche, Linde | 678 / 454 | **+14,7** (+4,6 bis +25,8) | **−22,8** (−32,9 bis −11,1) | −6,7 (−13,4 bis +0,5) | +4,3 (−2,8 bis +11,9) | **−5,8** (−9,0 bis −2,3) |
 
 Bezug für Tallage und Plateaulage sind Ebene und Hanglage zusammen; Bezug für Sonn- und Schatthang ist die ebene Lage. Tallagen sind schwach besetzt (3 bis 48 Bäume je Baumart), die Werte dort entsprechend unsicher.
 
 **Befunde.**
-- **Plateau- und Kammlagen sind bei allen sechs Baumarten schlechter:** Fichte und Kiefer um rund 6 %, Buche, Eiche und Lärche um 10 bis 15 %, Edellaubholz um rund 23 %. Der Abschlag ist bei Laubholz größer als der aus Österreich übertragene Fichtenfaktor (0,91–0,92).
-- **Tallagen sind besser,** gesichert bei Kiefer und Edellaubholz (+13 bis +15 %), bei Fichte an der Grenze (+11 %).
-- **Exposition:** Schatthänge liegen bei allen Baumarten über der ebenen Lage (+2 bis +9 %, gesichert bei Buche und Lärche); Sonnhänge fallen nur bei Eiche (−8 %) und in der Tendenz bei Edellaubholz (−7 %) ab. Der Unterschied Schatt- gegen Sonnhang beträgt bei Buche rund 7 Prozentpunkte. Das stützt die Annahme eines Optimums auf der Schattseite.
+- **Plateau- und Kammlagen sind bei allen sechs Baumarten schlechter:** Fichte und Kiefer um rund 6 %, Buche, Eiche und Lärche um 10 bis 15 %, übriges Laubholz (Esche, Ahorn, Hainbuche, Linde) um rund 23 %. Der Abschlag ist bei Laubholz größer als der aus Österreich übertragene Fichtenfaktor (0,91–0,92).
+- **Tallagen sind besser,** gesichert bei Kiefer und übrigem Laubholz (+13 bis +15 %), bei Fichte an der Grenze (+11 %).
+- **Exposition:** Schatthänge liegen bei allen Baumarten über der ebenen Lage (+2 bis +9 %, gesichert bei Buche und Lärche); Sonnhänge fallen nur bei Eiche (−8 %) und in der Tendenz bei übrigem Laubholz (−7 %) ab. Der Unterschied Schatt- gegen Sonnhang beträgt bei Buche rund 7 Prozentpunkte. Das stützt die Annahme eines Optimums auf der Schattseite.
 - **Neigung:** bei Laubholz, Kiefer und Lärche 3 bis 6 % weniger Höhe je 10°, bei Fichte kein Effekt.
 
 **Gegenproben.** Mit festen Effekten je Wuchsbezirk bleiben Richtung und Größe erhalten (Plateaulage Buche −12,7 %, Fichte −6,9 %; Schatthang Buche +6,0 %). Die BWI 2012 liefert an denselben Ecken dasselbe Bild; sie ist keine unabhängige Stichprobe.
@@ -311,7 +311,7 @@ Alle Werte mit Fundstelle stehen in `zahlen/standort-relief.json` (Kennungen `sr
 - Verbiss: kein Relieffaktor [angst-kupferschmid-2023-verbiss-buchenwald].
 - Laubverwehung: kein Faktor, bis Messwerte vorliegen.
 
-**Kalibrierung.** Die Thüringer Traktecken der Bundeswaldinventur stützen die Richtung der übertragenen Faktoren (siehe „Thüringer Prüfung an den Inventurpunkten“): Plateau- und Kammlagen −6 % (Fichte, Kiefer) bis −23 % (Edellaubholz), Tallagen besser, Schatthänge etwas besser als ebene Lagen. Für die Simulation heißt das: Der Abschlag für Kuppen- und Plateaulagen darf bei Laubholz größer sein als der Fichtenfaktor, solange Boden und Relief nicht getrennt geführt werden; wird die Gründigkeit eigens abgebildet, muss der Reliefanteil kleiner angesetzt werden, sonst zählt der Boden doppelt.
+**Kalibrierung.** Die Thüringer Traktecken der Bundeswaldinventur stützen die Richtung der übertragenen Faktoren (siehe „Thüringer Prüfung an den Inventurpunkten“): Plateau- und Kammlagen −6 % (Fichte, Kiefer) bis −23 % (Esche, Ahorn, Hainbuche, Linde), Tallagen besser, Schatthänge etwas besser als ebene Lagen. Für die Simulation heißt das: Der Abschlag für Kuppen- und Plateaulagen darf bei Laubholz größer sein als der Fichtenfaktor, solange Boden und Relief nicht getrennt geführt werden; wird die Gründigkeit eigens abgebildet, muss der Reliefanteil kleiner angesetzt werden, sonst zählt der Boden doppelt.
 
 ## Offene Fragen
 

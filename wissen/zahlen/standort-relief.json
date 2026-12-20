@@ -1129,7 +1129,7 @@
  },
  {
   "id": "sr-bwi-th-edellaubholz-tal",
-  "groesse": "Baumhöhe bei gleichem Alter, Edellaubholz: Tallage (Geländeform 2) gegenüber Ebene und Hanglage",
+  "groesse": "Baumhöhe bei gleichem Alter, Esche, Ahorn, Hainbuche und Linde zusammen: Tallage (Geländeform 2) gegenüber Ebene und Hanglage",
   "wert": 14.7,
   "spanne": [
    4.6,
@@ -1145,7 +1145,7 @@
  },
  {
   "id": "sr-bwi-th-edellaubholz-plateau",
-  "groesse": "Baumhöhe bei gleichem Alter, Edellaubholz: Hoch-, Kamm- oder Plateaulage (Geländeform 4) gegenüber Ebene und Hanglage",
+  "groesse": "Baumhöhe bei gleichem Alter, Esche, Ahorn, Hainbuche und Linde zusammen: Hoch-, Kamm- oder Plateaulage (Geländeform 4) gegenüber Ebene und Hanglage",
   "wert": -22.8,
   "spanne": [
    -32.9,
@@ -1161,7 +1161,7 @@
  },
  {
   "id": "sr-bwi-th-edellaubholz-sonnhang",
-  "groesse": "Baumhöhe bei gleichem Alter, Edellaubholz: Sonnhang (Exposition 112,5–292,5°, Neigung über 3°) gegenüber ebener Lage",
+  "groesse": "Baumhöhe bei gleichem Alter, Esche, Ahorn, Hainbuche und Linde zusammen: Sonnhang (Exposition 112,5–292,5°, Neigung über 3°) gegenüber ebener Lage",
   "wert": -6.7,
   "spanne": [
    -13.4,
@@ -1177,7 +1177,7 @@
  },
  {
   "id": "sr-bwi-th-edellaubholz-schatthang",
-  "groesse": "Baumhöhe bei gleichem Alter, Edellaubholz: Schatthang (übrige Expositionen, Neigung über 3°) gegenüber ebener Lage",
+  "groesse": "Baumhöhe bei gleichem Alter, Esche, Ahorn, Hainbuche und Linde zusammen: Schatthang (übrige Expositionen, Neigung über 3°) gegenüber ebener Lage",
   "wert": 4.3,
   "spanne": [
    -2.8,
@@ -1193,7 +1193,7 @@
  },
  {
   "id": "sr-bwi-th-edellaubholz-neigung",
-  "groesse": "Baumhöhe bei gleichem Alter, Edellaubholz: je 10 Grad mehr Hangneigung",
+  "groesse": "Baumhöhe bei gleichem Alter, Esche, Ahorn, Hainbuche und Linde zusammen: je 10 Grad mehr Hangneigung",
   "wert": -5.8,
   "spanne": [
    -9.0,
