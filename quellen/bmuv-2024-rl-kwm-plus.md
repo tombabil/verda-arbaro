@@ -32,6 +32,10 @@ Staatliches Programm, das Waldbesitzer für zusätzliche Klimaschutz- und Biodiv
 - Anlage B-1: Die Bestände müssen mindestens 120 Jahre alt sein und mindestens 70 % Laubholz haben, höchstens 20 % nicht heimische Arten. Seit Veröffentlichung der Richtlinie darf keine Holzernte stattgefunden haben. Die Fläche muss mindestens 1 ha groß sein. Anlage B-2: Auf Kalamitätsflächen ab 1 ha bleiben 50 % des Vorrats 20 Jahre als Totholz liegen, bei Borkenkäfer nur mit mindestens 500 m Abstand zu gefährdeten Beständen.
 - Nr. 10.2: Die Richtlinie gilt bis zum 31.12.2026.
 
+**Ergänzung Themenblock „wasser-landschaft“ (Förderkriterien-PDF am 20.12.2026 selbst gelesen):**
+
+- Kriterium A-7 „Wasserrückhaltung“ (Förderkriterien S. 4): Auf der Förderfläche sind Entwässerungsmaßnahmen zu unterlassen und zurückzubauen; die Dynamik der Fließgewässer mit natürlichem Verlauf und den Baumarten der natürlichen Waldgesellschaft ist zuzulassen; Ausnahmen bei übergeordneten Gründen vor Ort. Erfüllt sein muss das spätestens mit Ende des fünften Jahres der Bindefrist. Entwässerung zum Erhalt von Forstwegen und forstlicher Infrastruktur ist ausgenommen.
+
 ## Grenzen
 
 Die Beträge für Modul B stehen in einer Berechnungsanlage, die ich nicht gelesen habe. Ob die Richtlinie nach dem 31.12.2026 verlängert wird, war am Abrufdatum nicht geprüft.

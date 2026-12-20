@@ -653,3 +653,16 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 - Einordnung des Forstbetriebs gemeinnütziger Stiftungen (Vermögensverwaltung, Zweckbetrieb oder wirtschaftlicher Geschäftsbetrieb); Anerkennung von Betriebsgutachten nach § 68 EStDV in Thüringen.
 - Thüringer Bevölkerungsbefragung zum Wald; Statistik zu Klagen gegen Forstmaßnahmen.
 - Nicht frei zugänglich: Lorenz & Elsasser 2018, Thünen Working Paper 254 und 82, KTBL-Daten.
+
+## Aus der Recherche Wasser und Landschaft (20.12.2026)
+
+- Gemessene Grundwasseranhebung nach Grabenverschluss auf Mineralboden (bisher nur modelliert); Studie zum Wasserrückhalt bei Ruhla (AFZ 15/2025) nicht frei zugänglich.
+- Kosten je Stau bzw. Plombe und für den Totalrückbau von Schotterwegen.
+- Wie viele Tage Überstau Fichte und Buche aushalten; Torfmoos-Zeitreihen nach Vernässung im Mittelgebirge.
+- Emissionsfaktoren entwässerter Waldmoore widersprechen sich (2,6 bis 26,6 t je Hektar und Jahr je nach Quelle und Einheit).
+- Thüringer Fördersätze (ENL, NALAP, KULAP, Waldumweltmaßnahmen); Genehmigungspflicht von Himmelsteichen; Definition Bergwiese in der Biotopverordnung.
+- Moorbestand in Thüringen und Länge der Entwässerungsgräben im Thüringer Wald; Wegerückbau im Nationalpark Hainich mit Zahlen.
+- Künstliche Biberdämme: kein Projekt in deutschen Wäldern gefunden; Genehmigungsdauer unbekannt.
+- Totholz im Bach: 406 gegen 800–1.000 Euro je Kilometer, ungeklärt.
+- Feldstudien zu Sturmschäden an gestuften Waldrändern (Widerspruch zwischen zwei Landesanstalten).
+- Die Einträge `wissen/arten/biber-thueringen.md` und `wissen/wasser-landschaft/biber-im-wald.md` überschneiden sich; abgleichen und gegenseitig verweisen.

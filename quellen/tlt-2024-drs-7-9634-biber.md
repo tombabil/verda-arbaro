@@ -26,3 +26,10 @@ Amtliche Biberzahlen und Schadensausgleich 2020–2023. Selbst im Volltext geles
 ## Grenzen
 
 Hochrechnung, keine Vollerfassung.
+
+**Ergänzung (Themenblock Wasser und Landschaft, 20.12.2026):**
+
+- Bestand nach Hochrechnung des Kompetenzzentrums Wolf, Biber, Luchs aus Fundpunkten, regionalen Kartierungen und FFH-Monitoring: 2020 etwa 120–130 Reviere mit 350–400 Tieren, 2023 bis 185 Reviere mit etwa 650 Tieren.
+- 2020–2023 gingen 109 Schadensmeldungen ein; in 31 % wurden Billigkeitsleistungen gezahlt, Fördersatz je nach Fall 25–100 %.
+- Bewilligte Summen: 2020 8.411,45 € (7 Anträge), 2021 11.022,66 € (7), 2022 11.212,03 € (5), 2023 37.251,70 € (8). Gehölzschäden: 2020 4, 2021 3, 2022 1, 2023 3 Fälle.
+- Ablauf: Meldung an das Kompetenzzentrum, Begutachtung durch die untere Naturschutzbehörde, formloser Antrag auf Entschädigung oder Prävention; Leistungen bisher als Einzelfall ohne Richtlinie.

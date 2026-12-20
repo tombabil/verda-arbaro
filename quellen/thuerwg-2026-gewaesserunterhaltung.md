@@ -27,6 +27,14 @@ Klärt, ob Thüringer Waldbesitzer laufende Beiträge für die Gewässerunterhal
 - § 32 Abs. 1 und 2: Die Gewässerunterhaltungsverbände erhalten bedarfsgerechte Zuweisungen aus dem Landeshaushalt, die das Land vollständig trägt.
 - § 32 Abs. 3: § 42 Abs. 2 WHG findet keine Anwendung. (§ 42 Abs. 2 WHG: Die Behörde setzt den Umfang der Kostenbeteiligung oder -erstattung nach § 40 WHG fest, wenn sich die Beteiligten nicht einigen; gelesen bei nu:legal, Stand 19.12.2026.) Nach § 31 Abs. 7 gelten auch § 40 Abs. 1 Satz 2 und Abs. 2 WHG nicht.
 
+**Ergänzung Themenblock „wasser-landschaft“ (umwelt-online-Fassung, Stand Änderung vom 06.07.2026, am 20.12.2026 über ein Abrufwerkzeug gelesen, das die Seite zusammenfasst; Wortlaut nicht Satz für Satz geprüft):**
+
+- § 3: Gewässer erster Ordnung sind die in Anlage 1 genannten, alle übrigen sind Gewässer zweiter Ordnung. Ein Waldbach ohne Nennung in Anlage 1 ist damit Gewässer zweiter Ordnung, sofern er nicht nach § 1 Abs. 2 ganz ausgenommen ist (eigene Folgerung).
+- § 34: Die Wasserbehörde kann die Unterhaltungspflicht auf Grundstückseigentümer übertragen, die Vorteile haben oder die Unterhaltung erschweren.
+- § 37: Das eigenmächtige Ablassen von aufgestautem Wasser, das Schäden verursacht, ist verboten; Verstöße sind nach § 77 bußgeldbewehrt (bis 50.000 Euro).
+- § 59 (Zuständigkeit): untere Wasserbehörden sind die Landkreise und kreisfreien Städte; die obere Wasserbehörde (Landesamt für Umwelt, Bergbau und Naturschutz) ist u. a. für Planfeststellungen und Plangenehmigungen nach § 68 WHG zuständig.
+- Eine Erleichterung oder Bagatellgrenze für Renaturierung oder Rückbau fand sich im Gesetz nicht.
+
 ## Grenzen
 
 Nicht amtliche Lesefassungen. Andere Wasser- und Bodenverbände nach dem Wasserverbandsgesetz (etwa für Meliorationsanlagen) wurden nicht untersucht; dort können Beiträge anfallen.
