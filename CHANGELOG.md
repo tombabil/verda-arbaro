@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Simulation: Wirtschaftsmodul auf belegte Holzerntekosten mit Kostenstand 2023 umgestellt (Kostenindex der motormanuellen Ernte, Preisanpassung Harvester, Rückeentfernung nach Gelände); im Kern eine Lichtfunktion ohne Untergrenze gerechnet und nach vorab festgelegtem Kriterium verworfen (Prüfbericht).
 - Wissensbasis nachgeführt: vom Faktencheck gemeldete Stellen berichtigt und ergänzt (Waldzustand, Hohe Schrecke, Hirschkäfer, Gassenabstand und Wegedichten in Thüringen, Regiejagd und Jagdsteuer, Förderreihe und Finanzierung der Landesforstanstalt, Possen).
 - Faktencheck der Praxisbehauptungen, zweite Runde: 187 weitere Behauptungen geprüft (acht neue Einträge, 170 Kennzahlen, 177 Quellensteckbriefe); damit haben alle 311 gesammelten Behauptungen ein Urteil. Beschaffungsliste jetzt 463 Werke.
 - Licht und Verjüngung unter dichtem Buchenschirm: neuer Eintrag mit 75 Kennzahlen aus 26 Messarbeiten; Kennzahlen aus Holzwarth, Schütz und Sonohat am Original gegengeprüft; Kalibrierkennzahlen des Kerns nachgeführt; Beschaffungsliste jetzt 429 Werke.

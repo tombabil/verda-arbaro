@@ -1756,8 +1756,15 @@ def main():
                     help="nur mit --stand3: erzeugt Stand 4 (Skala und Form der Wachstumsminderung unterdrückter Bäume, "
                          "Alterssterben dicker Buchen nur ungenutzt, Licht-Höhenzuwachs der Verjüngung je Art; "
                          "werkzeuge/kalibrierung/stand4.py)")
+    ap.add_argument("--stand5", action="store_true",
+                    help="nur mit --stand4: erzeugt Stand 5 (Licht der Verjüngungsschicht ohne Restlicht-Untergrenze, "
+                         "Lichtkoeffizient Buche und Tanne auf einem Raster gemeinsam mit Ansamung und Höhenzuwachsfaktor "
+                         "über 3 m kalibriert; werkzeuge/kalibrierung/stand5.py; Versuch verworfen, Prüfbericht des Kerns 17)")
     arg = ap.parse_args()
     stand2 = arg.exploratorien is not None
+    if arg.stand5 and not arg.stand4:
+        print("--stand5 braucht --stand4", file=sys.stderr)
+        return 2
     if arg.stand4 and not arg.stand3:
         print("--stand4 braucht --stand3", file=sys.stderr)
         return 2
@@ -1990,6 +1997,11 @@ def main():
     if arg.stand4:
         print("Stand 4 ...", file=sys.stderr)
         stand4.staerke_stand4(aus, sys.modules[__name__], kz, obs, W, stand3._gmax, hz4)
+    if arg.stand5:
+        import stand5
+        print("Stand 5 ...", file=sys.stderr)
+        stand5.staerke_stand5(aus, sys.modules[__name__], stand3, kz, expl, ein_zeilen, einwuchs,
+                              dict(sorted(anteil_mittel.items())))
     text = json.dumps(rund(aus), ensure_ascii=False, indent=1) + "\n"
     os.makedirs(os.path.dirname(arg.aus), exist_ok=True)
     with open(arg.aus, "w", encoding="utf-8") as f:
