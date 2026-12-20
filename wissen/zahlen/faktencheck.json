@@ -1,0 +1,1118 @@
+[
+  {
+    "id": "fc-a-betriebsergebnis-stadtwald-luebeck-2011-2013",
+    "groesse": "Betriebsergebnis Stadtwald Lübeck (Lübecker Modell, naturnahe Waldnutzung), 4.600 ha",
+    "wert": -122,
+    "spanne": [
+      -177,
+      -37
+    ],
+    "einheit": "EUR/ha und Jahr",
+    "bezugsjahr": 2013,
+    "geltung": "Schleswig-Holstein, Stadtwald Lübeck, 2011-2013",
+    "quelle": "lrh-sh-2015-bemerkungen-kommunale-forsten",
+    "fundstelle": "S. 95, Tabelle Wirtschaftsergebnisse der Forstbetriebe",
+    "status": "belegt",
+    "anmerkung": "Jahreswerte 2011 -37, 2012 -152, 2013 -177; wert = einfaches Mittel (eigene Rechnung); vorläufige Jahresabschlüsse, Gesamtbetrieb einschließlich Gemeinwohlaufgaben; Abgrenzung von der Stadt bestritten"
+  },
+  {
+    "id": "fc-a-betriebsergebnis-kreisforsten-lauenburg-2011-2013",
+    "groesse": "Betriebsergebnis Kreisforsten Herzogtum Lauenburg (naturnah, 9.910 ha)",
+    "wert": 54,
+    "spanne": [
+      42,
+      61
+    ],
+    "einheit": "EUR/ha und Jahr",
+    "bezugsjahr": 2013,
+    "geltung": "Schleswig-Holstein, Kreisforsten Herzogtum Lauenburg, 2011-2013",
+    "quelle": "lrh-sh-2015-bemerkungen-kommunale-forsten",
+    "fundstelle": "S. 95, Tabelle Wirtschaftsergebnisse der Forstbetriebe",
+    "status": "belegt",
+    "anmerkung": "Jahreswerte 2011 42, 2012 58, 2013 61; wert = gerundetes Mittel (eigene Rechnung); Vergleichsbetrieb mit laut LRH vergleichbarer Waldstruktur"
+  },
+  {
+    "id": "fc-a-personal-forstwirte-je-1000ha-kommunalforst-sh",
+    "groesse": "Forstwirte je 1.000 ha in kommunalen Forstbetrieben (Lübeck / Lauenburg / Dithmarschen)",
+    "wert": 2.2,
+    "spanne": [
+      2.0,
+      5.0
+    ],
+    "einheit": "Vollzeitäquivalente je 1.000 ha",
+    "bezugsjahr": 2014,
+    "geltung": "Schleswig-Holstein, kommunale Forstbetriebe",
+    "quelle": "lrh-sh-2015-bemerkungen-kommunale-forsten",
+    "fundstelle": "S. 97, Tabelle Personalbestand pro 1.000 ha",
+    "status": "belegt",
+    "anmerkung": "wert = Lübeck; Lauenburg 2,0, Dithmarschen 5,0 (Kleinbetrieb, Arbeitsschutz-Mindestbesetzung); Verwaltungskräfte 1,0 / 0,7 / 0,4 VZÄ; Bezugsjahr der Prüfung nicht genau angegeben (Bericht März 2015)"
+  },
+  {
+    "id": "fc-a-revierflaeche-kommunalforst-sh",
+    "groesse": "Mittlere Reviergröße je Revierleiter (Stadtwald Lübeck / Kreisforsten Lauenburg / Landesforsten SH)",
+    "wert": 1150,
+    "spanne": [
+      1150,
+      1670
+    ],
+    "einheit": "ha je Revier",
+    "bezugsjahr": 2014,
+    "geltung": "Schleswig-Holstein",
+    "quelle": "lrh-sh-2015-bemerkungen-kommunale-forsten",
+    "fundstelle": "S. 97, Tz. 18.2",
+    "status": "belegt",
+    "anmerkung": "wert = Lübeck; Lauenburg 1.240 ha, Landesforsten 1.670 ha, Dithmarschen 750 ha (zusätzlich Privatwaldbetreuung)"
+  },
+  {
+    "id": "fc-a-hydraulische-umverteilung-anteil-transpiration-eichensaemling",
+    "groesse": "Anteil des täglichen Transpirationswassers von Eichensämlingen aus hydraulisch umverteiltem Wasser von Alteichen bei Trockenheit",
+    "wert": 29,
+    "spanne": [
+      23,
+      35
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland (Eichen-Buchen-Mischwald Bayern), Trockenperiode",
+    "quelle": "dluhosch-2026-hydraulische-umverteilung-eiche",
+    "fundstelle": "Results, Diurnal experiment (29 ± 6 %)",
+    "status": "belegt",
+    "anmerkung": "Spanne = Mittel ± Standardabweichung; Weg über den Boden, Mykorrhiza-Pfad nicht nachgewiesen; mittags bis etwa 50 % des Wurzelwassers; kleine Stichprobe"
+  },
+  {
+    "id": "fc-a-hydraulische-umverteilung-anteil-wurzelwasser-60-tage",
+    "groesse": "Anteil umverteilten Altbaumwassers am Wurzelwasser des Unterstands 60 Tage nach Markierung",
+    "wert": 20,
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Deutschland (Eichenreinbestand Brandenburg), Trockenperiode; Eiche, Spätblühende Traubenkirsche, Kleinblütiges Springkraut",
+    "quelle": "dluhosch-2026-hydraulische-umverteilung-eiche",
+    "fundstelle": "Results, Labeling experiment",
+    "status": "belegt",
+    "anmerkung": "nach 6 Tagen 16 ± 8 % (Eiche), 13 ± 7 % (Traubenkirsche), 8 ± 4 % (Springkraut); Artunterschiede nicht signifikant"
+  },
+  {
+    "id": "fc-a-sturm-plenterbestand-vorratsverlust-ohne-strukturverlust",
+    "groesse": "Sturmbedingter Vorratsverlust, den Plenterbestände nach Lothar oft ohne wesentliche Strukturänderung überstanden",
+    "spanne": [
+      30,
+      40
+    ],
+    "einheit": "% des Vorrats",
+    "bezugsjahr": 1999,
+    "geltung": "Schweiz, Orkan Lothar",
+    "quelle": "indermuehle-2005-lothar-synthese",
+    "fundstelle": "Online-Kurzfassung, Abschnitt Bestandesstruktur",
+    "status": "belegt",
+    "anmerkung": "qualitative Synthese, Einzelstudie nicht genannt; nur Kurzfassung gelesen"
+  },
+  {
+    "id": "fc-a-sturm-anfaelligkeit-fichte-tanne-gegenueber-buche",
+    "groesse": "Sturmanfälligkeit von Fichte bzw. Tanne gegenüber Buche in gleichförmigen Beständen (Lothar)",
+    "wert": 2.5,
+    "einheit": "Faktor",
+    "bezugsjahr": 1999,
+    "geltung": "Schweiz, Orkan Lothar, gleichförmige Bestände",
+    "quelle": "indermuehle-2005-lothar-synthese",
+    "fundstelle": "Online-Kurzfassung, Abschnitt Baumarten",
+    "status": "belegt",
+    "anmerkung": "Fichte nur wenig anfälliger als Tanne; 10-20 % Buche in der Oberschicht stabilisieren Nadelbestände merklich; nur Kurzfassung gelesen"
+  },
+  {
+    "id": "fc-a-sturm-erhoehtes-risiko-jahre-nach-eingriff",
+    "groesse": "Zeitraum nach einem Eingriff mit erhöhter Sturmanfälligkeit",
+    "wert": 5,
+    "einheit": "Jahre",
+    "bezugsjahr": 1999,
+    "geltung": "Schweiz, Orkan Lothar",
+    "quelle": "indermuehle-2005-lothar-synthese",
+    "fundstelle": "Online-Kurzfassung, Abschnitt Eingriffe",
+    "status": "belegt",
+    "anmerkung": "Eingriffe in den fünf Jahren vor dem Sturm erhöhten die Anfälligkeit; Stärke des Effekts nicht beziffert; lange unbehandelte Bestände ebenfalls anfälliger"
+  },
+  {
+    "id": "fc-b-trockenresistenz-rangsumme-nadelbaeume",
+    "groesse": "Rangsumme Trockenheitsresistenz (4 Modelle, max. 400) bei klimatischer Wasserbilanz −200 mm: Douglasie 356, Waldkiefer 203, Europäische Lärche 202, Weißtanne 190, Fichte 109",
+    "wert": 190,
+    "spanne": [
+      109,
+      356
+    ],
+    "einheit": "Punkte (Weißtanne als wert; Spanne Fichte bis Douglasie)",
+    "bezugsjahr": 2020,
+    "geltung": "Mitteleuropa, trockener Rand des Klimagradienten",
+    "quelle": "thurm-2020-nadelbaeume-trockenstress",
+    "fundstelle": "Abb. 3, S. 26",
+    "status": "belegt",
+    "anmerkung": "Modellbasierte Reihung; als relative Dürre-Empfindlichkeit der Nadelbäume nutzbar"
+  },
+  {
+    "id": "fc-b-tanne-rumaenien-hoehenvorsprung-5j",
+    "groesse": "Höhenvorsprung rumänischer gegenüber deutschen Weißtannenherkünften nach 5 Jahren im Feld (84 gegen 77 cm)",
+    "wert": 14,
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, 11 Versuchsflächen 25–640 m",
+    "quelle": "schirmer-2025-weisstannen-karpaten",
+    "fundstelle": "Abschnitt Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Junger Versuch; Trockenheitsanpassung offen; deutsche Vergleichsherkünfte u. a. Sonneberg (Thüringer Wald)"
+  },
+  {
+    "id": "fc-b-tanne-rumaenien-ueberleben-vorteil",
+    "groesse": "Mehr-Überleben der Karpaten-Weißtannenherkünfte gegenüber deutschen Herkünften (Mittel aller Flächen 88 %)",
+    "wert": 7,
+    "einheit": "Prozentpunkte",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, 11 Versuchsflächen",
+    "quelle": "schirmer-2025-weisstannen-karpaten",
+    "fundstelle": "Abschnitt Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Ausfälle der ersten Jahre durch Rüsselkäfer, Konkurrenzvegetation, Spätfrost; keine Dürreausfälle"
+  },
+  {
+    "id": "fc-b-wanderung-buche-postglazial",
+    "groesse": "Nacheiszeitliche Wanderungsgeschwindigkeit der Buche (nördliche bzw. südliche Refugien)",
+    "spanne": [
+      90,
+      130
+    ],
+    "einheit": "m/Jahr",
+    "bezugsjahr": 2013,
+    "geltung": "Europa",
+    "quelle": "feurdean-2013-migrationsraten-baeume",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Autoren halten den niedrigeren Wert (nördliche Refugien) für wahrscheinlicher"
+  },
+  {
+    "id": "fc-b-wanderung-buche-zukunft-modell",
+    "groesse": "Modellierte künftige Wanderungsgeschwindigkeit der Buche bis 2100 (Mittel; Höchstwert unter optimalen Bedingungen 21)",
+    "wert": 1.1,
+    "spanne": [
+      0,
+      21
+    ],
+    "einheit": "m/Jahr",
+    "bezugsjahr": 2013,
+    "geltung": "Europa",
+    "quelle": "feurdean-2013-migrationsraten-baeume",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Mittel ± 1,7 m/Jahr; für die Simulation: Buche erreicht neue Flächen praktisch nur über Samenbäume in der Nähe"
+  },
+  {
+    "id": "fc-b-herbivoren-eine-pflanzenfamilie-anteil",
+    "groesse": "Anteil pflanzenfressender Insektenarten, die an eine einzige Pflanzenfamilie gebunden sind (Raupen außerhalb der Tropen: 60 %)",
+    "wert": 76,
+    "spanne": [
+      60,
+      76
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "weltweit",
+    "quelle": "forister-2015-diet-breadth-herbivores",
+    "fundstelle": "Results",
+    "status": "belegt",
+    "anmerkung": "Familienebene; eingeführte Arten einer heimischen Familie (Douglasie: Kieferngewächse) können von heimischen Spezialisten genutzt werden"
+  },
+  {
+    "id": "fc-b-douglasie-fichte-phytophagen-aehnlichkeit",
+    "groesse": "Ähnlichkeit der Pflanzenfresser-Gemeinschaften (Käfer, Wanzen) in Douglasien- und Fichtenkronen",
+    "wert": 90,
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Bayern",
+    "quelle": "lwf-2008-wissen-59-douglasie",
+    "fundstelle": "S. 69 (Beitrag Goßner)",
+    "status": "belegt",
+    "anmerkung": "circa-Angabe nach Goßner 2004; Totholzkäfer und Winterangebot auf Douglasie geringer"
+  },
+  {
+    "id": "fc-b-douglasie-samenfernflug-max",
+    "groesse": "Fernausbreitung flugfähiger Douglasiensamen (meist innerhalb 100 m)",
+    "wert": 2,
+    "einheit": "km",
+    "bezugsjahr": 2013,
+    "geltung": "Deutschland",
+    "quelle": "nehring-2013-bfn-skript-352-invasivitaet-pflanzen",
+    "fundstelle": "S. 160",
+    "status": "belegt",
+    "anmerkung": "Fruktifikation ab 15–35 Jahren, Vollmast etwa alle 14 Jahre (ebd.); 100 m nach lwf-2008-wissen-59-douglasie, S. 67; Pufferzonen um gefährdete Biotope einige hundert m bis 2 km"
+  },
+  {
+    "id": "fc-b-sukzession-ungepflanzt-nicht-vollbestockt-10j",
+    "groesse": "Anteil ungepflanzter Sturmwurfflächen, die 10 Jahre nach dem Sturm noch nicht voll bestockt waren (15 von 30)",
+    "wert": 50,
+    "einheit": "%",
+    "bezugsjahr": 2004,
+    "geltung": "Bayern, Sturmwürfe 1990",
+    "quelle": "borchert-2004-von-nichts-kommt-nichts",
+    "fundstelle": "Abschnitt Naturverjüngung",
+    "status": "belegt",
+    "anmerkung": "Nur 7 von 30 Flächen überwiegend mit Schlusswald-Laubbäumen, 6 davon im Hochgebirge"
+  },
+  {
+    "id": "fc-b-bewaesserung-menge-je-pflanze",
+    "groesse": "Wassermenge je Pflanze und Gießgang bei Kulturbewässerung (3 l Lehm, 5 l Sand), meist 1–2 Gießgänge, nur in den ersten 1–2 Jahren",
+    "spanne": [
+      3,
+      5
+    ],
+    "einheit": "l je Pflanze und Gießgang",
+    "bezugsjahr": 2021,
+    "geltung": "Bayern",
+    "quelle": "lwf-2021-merkblatt-48-bewaesserung",
+    "fundstelle": "Abschnitt Wichtige Fragen im Vorfeld",
+    "status": "belegt",
+    "anmerkung": "Praxiswerte, keine Versuchsergebnisse zur Wirkung auf den Ausfall"
+  },
+  {
+    "id": "fc-b-esche-toleranz-nachkommen-ungeschaedigt",
+    "groesse": "Anteil ungeschädigter Nachkommen nach 3 Jahren Resistenztest (Nachkommen vorab ausgewählter, gering geschädigter Mutterbäume)",
+    "wert": 20,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Österreich, Versuchsgarten Tulln",
+    "quelle": "konrad-2024-esche-kehrt-zurueck",
+    "fundstelle": "S. 27",
+    "status": "belegt",
+    "anmerkung": "Kein Durchschnittswert für Naturverjüngung; Obergrenze für einen Toleranzanteil im Spiel"
+  },
+  {
+    "id": "fc-b-esche-mortalitaet-bestaende-alt-jung",
+    "groesse": "Mittlere Mortalität der Esche in Beständen durch das Triebsterben, Altbäume (junge Bäume 82 %)",
+    "wert": 70,
+    "spanne": [
+      70,
+      82
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2019,
+    "geltung": "Europa",
+    "quelle": "budde-2025-hoffnung-esche",
+    "fundstelle": "S. 43",
+    "status": "schaetzung",
+    "anmerkung": "Sekundär nach Coker et al. 2019 (nicht selbst gelesen); Zeitraum der Mortalität nicht angegeben"
+  },
+  {
+    "id": "fc-c-harvester-wirkungsgrad-weisse-stadien-einfach",
+    "groesse": "Minderung ausfliegender Buchdrucker durch einfache Harvester-Aufarbeitung gegenüber motormanueller Aufarbeitung, nur weiße Stadien (Ei bis Puppe)",
+    "spanne": [
+      80,
+      81
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Baden-Württemberg (Feldversuche 2018–2021)",
+    "quelle": "delb-2021-buchdrucker-vollernter",
+    "fundstelle": "Tab. 5, S. 12; Text S. 13 und S. 19",
+    "status": "belegt",
+    "anmerkung": "Sommerversuche; ein Frühjahrswert von 39 % gilt den Autoren als unplausibel. Wirkungsgrad je m² Mantelfläche, nicht Bestandeswirkung."
+  },
+  {
+    "id": "fc-c-harvester-wirkungsgrad-weisse-stadien-zweifach",
+    "groesse": "Minderung ausfliegender Buchdrucker bei zweiter, um 90° versetzter Harvester-Überfahrt, nur weiße Stadien",
+    "wert": 96,
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Baden-Württemberg (Feldversuche 2018–2021)",
+    "quelle": "delb-2021-buchdrucker-vollernter",
+    "fundstelle": "Tab. 5, S. 12; Text S. 13",
+    "status": "belegt",
+    "anmerkung": "Kostet etwa 54 % Zuschlag auf die Aufarbeitungszeit (S. 14)."
+  },
+  {
+    "id": "fc-c-harvester-wirkungsgrad-braune-stadien",
+    "groesse": "Minderung ausfliegender Buchdrucker bei mechanischer Aufarbeitung, wenn schon Jungkäfer (braune Stadien) vorhanden sind, einschließlich Käfern aus abgelöster Rinde",
+    "spanne": [
+      66,
+      88
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Baden-Württemberg (Feldversuche 2018–2021)",
+    "quelle": "delb-2021-buchdrucker-vollernter",
+    "fundstelle": "Tab. 5, S. 12; Text S. 13",
+    "status": "belegt",
+    "anmerkung": "Einfache Überfahrt 66–76 %, zweite Überfahrt 75–88 %, Entrindungsaggregat 73 %."
+  },
+  {
+    "id": "fc-c-sanitation-sturmholz-80-wirkung",
+    "groesse": "Minderung der Buchdrucker-Störungsrate bei Räumung von 80 % des Sturmholzes (gleichmäßig verteilt), Referenzklima / Klimawandel",
+    "spanne": [
+      17,
+      34
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Westkarpaten, Slowakei (Simulation iLand)",
+    "quelle": "dobor-2020-sanitation-windwurf-anordnung",
+    "fundstelle": "Abschnitt 3.2.1",
+    "status": "belegt",
+    "anmerkung": "34 % unter Referenzklima, 17 % unter Klimawandel. Modellergebnis."
+  },
+  {
+    "id": "fc-c-sanitation-sturmholz-95-wirkung",
+    "groesse": "Minderung der Buchdrucker-Störungsrate bei Räumung von 95 % des Sturmholzes (gleichmäßig verteilt), Referenzklima / Klimawandel",
+    "spanne": [
+      47,
+      67
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Westkarpaten, Slowakei (Simulation iLand)",
+    "quelle": "dobor-2020-sanitation-windwurf-anordnung",
+    "fundstelle": "Abschnitt 3.2.1",
+    "status": "belegt",
+    "anmerkung": "67 % unter Referenzklima, 47 % unter Klimawandel. Modellergebnis; als Stützpunkt einer Wirkungskurve Räumungsanteil → Befallsminderung."
+  },
+  {
+    "id": "fc-c-randbefall-schutzgebiet-reichweite",
+    "groesse": "Reichweite übergreifenden Buchdruckerbefalls beiderseits einer Nationalparkgrenze (Latenzphase)",
+    "wert": 500,
+    "einheit": "m",
+    "bezugsjahr": 2014,
+    "geltung": "Nationalpark Bayerischer Wald, Randbereich (2010–2014)",
+    "quelle": "lobinger-2015-borkenkaefer-randbereich-npbw",
+    "fundstelle": "S. 22",
+    "status": "belegt",
+    "anmerkung": "Wechselseitig; erhöhter Druck aus dem Park nur dort, wo Naturzonen bis an die Waldschutzzone reichen. Für Massenvermehrung stärkerer Druck erwartet."
+  },
+  {
+    "id": "fc-c-harz-sicherungsstreifen-befallsanteil",
+    "groesse": "Befallene Fichten im Sicherungsstreifen mit intensiver Bekämpfung gegenüber unbewirtschafteter Kernzone, Nationalpark Harz",
+    "spanne": [
+      19,
+      80
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2012,
+    "geltung": "Nationalpark Harz",
+    "quelle": "hoelling-2012-neues-leben-borkenkaefer",
+    "fundstelle": "Abschnitt Harz",
+    "status": "schaetzung",
+    "anmerkung": "19 % im Streifen, über 80 % im Kern. Tagungsbericht aus zweiter Hand; Bezugsgröße und Zeitraum nicht genannt."
+  },
+  {
+    "id": "fc-c-buchdrucker-ei-bis-jungkaefer-20c",
+    "groesse": "Entwicklungsdauer Buchdrucker vom Ei bis zum Ende der Puppenruhe / bis zum Ausflug nach Reifungsfraß bei konstant 20 °C (Labor)",
+    "spanne": [
+      30,
+      46
+    ],
+    "einheit": "Tage",
+    "bezugsjahr": 1998,
+    "geltung": "Labor (Wermelinger & Seifert 1998, Darstellung der LWF)",
+    "quelle": "lwg-temperaturabhaengigkeit-buchdrucker",
+    "fundstelle": "S. 1, linke Grafik (aus der Grafik abgelesen, ± 2 Tage)",
+    "status": "schaetzung",
+    "anmerkung": "Rund 30 Tage ohne, rund 46 Tage mit Reifungsfraß. Bei 25 °C etwa 20 bzw. 32, bei 30 °C etwa 16 bzw. 28 Tage."
+  },
+  {
+    "id": "fc-c-buchdrucker-diapause-krit-tageslaenge-tiefland",
+    "groesse": "Kritische Tageslänge für die Auslösung der fakultativen Diapause, mitteleuropäische Tieflandpopulationen",
+    "wert": 15,
+    "einheit": "h",
+    "bezugsjahr": 2017,
+    "geltung": "Mitteleuropa, Tieflagen",
+    "quelle": "schebeck-2017-diapause-fichtenborkenkaefer",
+    "fundstelle": "Abschnitt zur Diapause von I. typographus",
+    "status": "belegt",
+    "anmerkung": "Obergrenze: Diapause bei kürzerer Tageslänge und konstant unter 23 °C (nach Schopf 1989; Doležal & Sehnal 2007). PHENIPS nutzt 14,5 h (buchdrucker-diapause-tageslaenge). Gilt für den Spätsommer, nicht für den Schwärmbeginn im Frühjahr."
+  },
+  {
+    "id": "fc-c-waldbrand-ursache-allgemeinheit-2025-de",
+    "groesse": "Waldbrände mit der Ursache Fahrlässigkeit durch die Allgemeinheit (Camper, Besucher, Kinder)",
+    "wert": 148,
+    "einheit": "Brände",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland",
+    "quelle": "ble-2026-waldbrandstatistik-2025",
+    "fundstelle": "Übersicht 2 D",
+    "status": "belegt",
+    "anmerkung": "Von 1.175 Bränden (12,6 %, eigene Rechnung); 31,3 ha. Rauchen wird nicht gesondert erfasst. Thüringen 2025: 4 Brände dieser Kategorie."
+  },
+  {
+    "id": "fc-c-zigarette-zuendwahrscheinlichkeit-labor",
+    "groesse": "Zündwahrscheinlichkeit von Kiefernnadelstreu durch glimmende Zigarettenkippen (alle Laborvarianten)",
+    "wert": 2.36,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Labor, Pinus massoniana (Südchina)",
+    "quelle": "zhang-tian-2024-zigarettenkippen-zuendung",
+    "fundstelle": "Abschnitt Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Zündung nur bei Streufeuchte unter etwa 10 % und Wind über 1 m/s."
+  },
+  {
+    "id": "fc-c-verjuengung-nach-kaefer-ungeraeumt-npbw-2005",
+    "groesse": "Verjüngungsdichte 12 Jahre nach Beginn des Buchdruckerausbruchs auf ungeräumten Hochlagenflächen",
+    "wert": 4502,
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2005,
+    "geltung": "Nationalpark Bayerischer Wald, Hochlagen-Fichtenwald",
+    "quelle": "heurich-2009-verjuengung-npbw",
+    "fundstelle": "S. 49",
+    "status": "belegt",
+    "anmerkung": "1991: 978 je ha; 89 % Fichte, 7,9 % Eberesche; 45 % der Verjüngung auf oder direkt neben Totholz (S. 60)."
+  },
+  {
+    "id": "fc-d-reh-dichte-anteil-kohortenvarianz-masse",
+    "groesse": "Anteil der Unterschiede im Erwachsenengewicht zwischen Reh-Jahrgängen, der durch die Bestandsdichte im Geburtsjahr erklärt wird",
+    "wert": 35,
+    "einheit": "%",
+    "bezugsjahr": 2002,
+    "geltung": "Chizé (Westfrankreich), eingezäuntes Versuchsgebiet, Jahrgänge 1977–1996",
+    "quelle": "pettorelli-2002-reh-koerpermasse-dichte",
+    "fundstelle": "Zusammenfassung",
+    "status": "belegt",
+    "anmerkung": "nur Zusammenfassung gelesen; Niederschlag Mai/Juni ohne Wirkung"
+  },
+  {
+    "id": "fc-d-reh-adultmasse-jahrgangsunterschied-bock",
+    "groesse": "Größter berichteter Gewichtsunterschied erwachsener Rehböcke (4–10 Jahre) zwischen zwei Jahrgängen",
+    "wert": 5.2,
+    "einheit": "kg",
+    "bezugsjahr": 2002,
+    "geltung": "Chizé (Westfrankreich)",
+    "quelle": "pettorelli-2002-reh-koerpermasse-dichte",
+    "fundstelle": "Zusammenfassung",
+    "status": "belegt",
+    "anmerkung": "Jahrgang 1994 gegen 1986; Geißen 4,7 kg (1995 gegen 1982); Spanne für dichtebedingte Gewichtsänderung im Wildmodul"
+  },
+  {
+    "id": "fc-d-reh-fruchtbarkeit-schmalreh",
+    "groesse": "Anteil fruchtbarer Schmalrehe (Jährlinge)",
+    "wert": 94.1,
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "Slowenien, 76 Jagdgebiete, 2013–2015",
+    "quelle": "flajsman-2017-reh-koerpermasse-fruchtbarkeit",
+    "fundstelle": "Ergebnisse, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "jüngere bis mittelalte Geißen 98,7 %; insgesamt 97,0 %"
+  },
+  {
+    "id": "fc-d-reh-gelbkoerper-schmalreh",
+    "groesse": "Mittlere Zahl der Gelbkörper (mögliche Wurfgröße) bei Schmalrehen",
+    "wert": 1.58,
+    "einheit": "Gelbkörper je Tier",
+    "bezugsjahr": 2015,
+    "geltung": "Slowenien",
+    "quelle": "flajsman-2017-reh-koerpermasse-fruchtbarkeit",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "ältere Geißen 1,93; mögliche, nicht aufgezogene Kitze"
+  },
+  {
+    "id": "fc-d-reh-gelbkoerper-spanne-masse-schmalreh",
+    "groesse": "Mittlere Gelbkörperzahl von Schmalrehen von der leichtesten zur schwersten Gewichtsklasse",
+    "spanne": [
+      1.27,
+      1.9
+    ],
+    "einheit": "Gelbkörper je Tier",
+    "bezugsjahr": 2015,
+    "geltung": "Slowenien",
+    "quelle": "flajsman-2017-reh-koerpermasse-fruchtbarkeit",
+    "fundstelle": "Ergebnisse, Abb. 3",
+    "status": "belegt",
+    "anmerkung": "Anstieg rund 50 %, Plateau ab etwa 17 kg; jüngere Geißen +19 % (1,69–2,01, Plateau 15,5 kg), alte Geißen +4 %"
+  },
+  {
+    "id": "fc-d-reh-schmalreh-unfruchtbar-unter-10kg",
+    "groesse": "Anteil unfruchtbarer Schmalrehe unter 10 kg Körpergewicht",
+    "wert": 50,
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "Slowenien",
+    "quelle": "flajsman-2017-reh-koerpermasse-fruchtbarkeit",
+    "fundstelle": "Diskussion, Tab. S2",
+    "status": "belegt",
+    "anmerkung": "über 16 kg alle Schmalrehe fruchtbar"
+  },
+  {
+    "id": "fc-d-tanne-leittriebverbiss-nlp-bw-ohne-rehjagd",
+    "groesse": "Leittriebverbiss Weißtanne in einem Nationalpark ohne Rehwildregulierung (mit Luchs)",
+    "spanne": [
+      12,
+      16
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Nationalpark Bayerischer Wald (Rachel-Lusen- bzw. Falkenstein-Rachel-Gebiet)",
+    "quelle": "velling-2021-verbissinventur-nlp-bayerischer-wald",
+    "fundstelle": "Ergebnisse, Abb. 5–10",
+    "status": "belegt",
+    "anmerkung": "Vogelbeere 38 %, Buche 10 bzw. 21 %, Fichte 0–1 %; Rehjagd seit 2007/2012 eingestellt; Vergleichswert für unbejagte Rehbestände"
+  },
+  {
+    "id": "fc-d-verbiss-tanne-nwi-slowakei",
+    "groesse": "Verbissanteil Weißtanne an Jungbäumen bis 1,3 m in einer Landeswaldinventur",
+    "wert": 39.3,
+    "einheit": "%",
+    "bezugsjahr": 2016,
+    "geltung": "Slowakei, Nationale Waldinventur 2015–2016",
+    "quelle": "seben-konopka-2024-verbiss-nwi-slowakei",
+    "fundstelle": "Zusammenfassung, Abb. 3",
+    "status": "belegt",
+    "anmerkung": "Salweide 47,8 %, Vogelbeere 35,1 %, Fichte 13,9 %, Buche 8,1 %, Eiche 6,2 %; Pflanzung häufiger verbissen als Naturverjüngung (Werte nur in Abb. 5)"
+  },
+  {
+    "id": "fc-d-reh-unterschaetzung-faktor-kaloe",
+    "groesse": "Verhältnis von Totalabschuss zu vorheriger Bestandsschätzung beim Reh (Beispiel Kalø, 1950er Jahre)",
+    "wert": 3.5,
+    "einheit": "Faktor",
+    "bezugsjahr": 1955,
+    "geltung": "Halbinsel Kalø (Dänemark)",
+    "quelle": "graeber-strauss-2021-unterschaetztes-reh",
+    "fundstelle": "S. 13",
+    "status": "schaetzung",
+    "anmerkung": "eigene Division 213 erlegte / 60 geschätzte Rehe; nur Wiedergabe in einer Verbandszeitschrift, Originalstudie nicht gelesen; Bezugsjahr ungefähr"
+  },
+  {
+    "id": "fc-e-wolf-wachstumsrate-de-2010er",
+    "groesse": "Jährliche Wachstumsrate des Wolfsbestands (Territorien) in Deutschland in der Ausbreitungsphase",
+    "wert": 30,
+    "einheit": "% je Jahr (Untergrenze, „über 30 %“)",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland, 2010er Jahre",
+    "quelle": "dbbw-2026-statusbericht-2024-25",
+    "fundstelle": "S. 21, Abschnitt 3.4 „Warum stagniert die Bestandsentwicklung?“ (nach Reinhardt et al. 2019)",
+    "status": "belegt",
+    "anmerkung": "Danach unter 10 % je Jahr, 2024/25 Stagnation; Sättigungskurve. Selbst im PDF gelesen; im vorhandenen Steckbrief nicht vermerkt."
+  },
+  {
+    "id": "fc-e-wolf-wachstumsrate-de-zuletzt",
+    "groesse": "Jährliche Wachstumsrate des Wolfsbestands (Territorien) in Deutschland in den letzten Jahren vor 2024/25",
+    "spanne": [
+      0,
+      10
+    ],
+    "einheit": "% je Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland",
+    "quelle": "dbbw-2026-statusbericht-2024-25",
+    "fundstelle": "S. 21, Abschnitt 3.4",
+    "status": "belegt",
+    "anmerkung": "„unter 10 %“; 2024/25 erstmals keine wesentliche Änderung. Für die Spiel-Logistik: Wachstum als Sättigungskurve, nicht exponentiell."
+  },
+  {
+    "id": "fc-e-wolf-teilentnahme-hazard-ratio",
+    "groesse": "Relatives Risiko erneuter Nutztierrisse nach Teilentnahme eines Rudels gegenüber keiner Entnahme (über 5 Jahre)",
+    "wert": 0.71,
+    "einheit": "Hazard Ratio",
+    "bezugsjahr": 2015,
+    "geltung": "Montana, Idaho, Wyoming 1989–2008",
+    "quelle": "bradley-2015-wolf-entnahme-rissrueckfall",
+    "fundstelle": "Abstract",
+    "status": "belegt",
+    "anmerkung": "Entspricht −29 %; nur bei Entnahme binnen 7 Tagen nach dem Riss deutlich, nach 14 Tagen kein Unterschied (HR 0,99). Volle Rudelentnahme HR 0,21 (−79 %). Median bis zum nächsten Riss: 19 / 64 / 730 Tage (keine / Teil- / Vollentnahme)."
+  },
+  {
+    "id": "fc-e-wolf-einzelentnahme-angriffsaenderung-fr",
+    "groesse": "Änderung der Angriffsdichte auf Schafe nach legaler Entnahme eines einzelnen Wolfs",
+    "spanne": [
+      -22.5,
+      -6.3
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "Südostfrankreich 2011–2020, je nach Raumskala, 90 Tage",
+    "quelle": "grente-2025-wolf-abschuss-frankreich",
+    "fundstelle": "Ergebnisse (Einzelentnahmen)",
+    "status": "belegt",
+    "anmerkung": "Mehrfachentnahmen −13 bis −85 % (am stärksten 0–2 km, kurz nach der Entnahme). Wirkung zusätzlich zu verbreitetem Herdenschutz; Teilgruppen auch mit Zunahmen."
+  },
+  {
+    "id": "fc-e-wolf-risse-anteil-durchzuegler",
+    "groesse": "Anteil genetisch zugeordneter Nutztierrisse durch nicht sesshafte Wölfe (Durchzügler)",
+    "spanne": [
+      56,
+      59
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2022,
+    "geltung": "Schleswig-Holstein und Dänemark 2017–2021",
+    "quelle": "mayer-2022-wolf-risse-kulturlandschaft",
+    "fundstelle": "Ergebnisse, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Sesshafte Einzeltiere rund 33 %, Paare und Rudel rund 11 %. Rudelstatus und Herdenschutz gekoppelt."
+  },
+  {
+    "id": "fc-e-schafalp-abgangsrate",
+    "groesse": "Anteil der Schafe, die während der Alpsömmerung abgehen (alle Ursachen)",
+    "wert": 2.02,
+    "einheit": "% der gesömmerten Schafe",
+    "bezugsjahr": 2011,
+    "geltung": "Schweiz, Sommer 2011 (277 Alpen)",
+    "quelle": "werder-2012-schafalp-abgaenge",
+    "fundstelle": "S. 3",
+    "status": "belegt",
+    "anmerkung": "Hochgerechnet rund 4.200 Schafe je Sommer; davon 2011 rund 6,3 % (2010: 1,9 %) durch Großraubtiere (S. 18–19). Stand mit wenigen Wölfen; nicht auf Thüringer Koppelhaltung übertragbar."
+  },
+  {
+    "id": "fc-e-luchs-rehrisse-je-jahr",
+    "groesse": "Gerissene Rehe je Luchs und Jahr",
+    "spanne": [
+      46,
+      75
+    ],
+    "einheit": "Rehe je Luchs und Jahr",
+    "bezugsjahr": 2015,
+    "geltung": "Böhmerwald (Bayerischer Wald/Šumava) 2005–2012",
+    "quelle": "belotti-2015-luchs-praedation-boehmerwald",
+    "fundstelle": "Tab. 4",
+    "status": "belegt",
+    "anmerkung": "Kuder 46, Luchsin 50, subadulte Luchsin 55, Familiengruppe 75; Rothirsch zusätzlich 1,6–9,6 je Jahr. Mittelgebirge, nächstes Vergleichsgebiet zum Thüringer Wald."
+  },
+  {
+    "id": "fc-e-luchs-rehrisse-je-km2",
+    "groesse": "Gerissene Rehe je km² und Jahr in einem Luchsgebiet",
+    "spanne": [
+      0.52,
+      1.17
+    ],
+    "einheit": "Rehe je km² und Jahr",
+    "bezugsjahr": 2015,
+    "geltung": "Böhmerwald 2005–2012",
+    "quelle": "belotti-2015-luchs-praedation-boehmerwald",
+    "fundstelle": "Diskussion, Abschnitt „Quantitative aspect“",
+    "status": "belegt",
+    "anmerkung": "Je nach Zusammensetzung der Luchse im Gebiet; Jäger im Vorland erlegten das Zwei- bis Dreifache. Zum Vergleich (eigene Rechnung): Thüringer Rehstrecke 2024/25 rund 41.000 Stück auf rund 16.200 km², also rund 2,5 je km² Landesfläche."
+  },
+  {
+    "id": "fc-e-muffel-strecke-bb-2009",
+    "groesse": "Muffelwildstrecke Brandenburg, Jagdjahr 2009/10 (letzter Höchstwert)",
+    "wert": 1179,
+    "einheit": "Stück",
+    "bezugsjahr": 2009,
+    "geltung": "Brandenburg",
+    "quelle": "mluk-bb-2021-jagdbericht-2019-20",
+    "fundstelle": "Tab. 5, S. 21",
+    "status": "belegt",
+    "anmerkung": "2019/20 nur noch 348 Stück (−70 %); Ministerium führt den Rückgang auf den Wolf zurück (Abschnitt 6.3, S. 24). Vergleichskurve für ein Ereignis „Wolf im Muffelgebiet“ im Flachland."
+  },
+  {
+    "id": "fc-e-damwild-strecke-bb-2012",
+    "groesse": "Damwildstrecke Brandenburg, Jagdjahr 2012/13 (Höchstwert)",
+    "wert": 14357,
+    "einheit": "Stück",
+    "bezugsjahr": 2012,
+    "geltung": "Brandenburg",
+    "quelle": "mluk-bb-2021-jagdbericht-2019-20",
+    "fundstelle": "Tab. 5, S. 21",
+    "status": "belegt",
+    "anmerkung": "2019/20 10.899 Stück (−24 %); laut Ministerium reicht die Strecke nicht, den Bestand spürbar zu senken (Abschnitt 6.2). Kein landesweiter Einbruch."
+  },
+  {
+    "id": "fc-f-biber-artenzahl-faktor",
+    "groesse": "Artenzahl im Biberrevier im Verhältnis zur Kontrollstrecke am selben Bach (Libellen, Amphibien, Fische, Wasserpflanzen; 16 Reviere mit Damm)",
+    "wert": 2.6,
+    "spanne": [
+      1.7,
+      6.5
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2025,
+    "geltung": "Schweiz (Mittelland)",
+    "quelle": "bafu-2025-biber-synthese",
+    "fundstelle": "S. 16–17, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Spanne über die vier Reviergruppen: 1,7 (Offenland, eingetiefte Bäche) bis 6,5 (Wald, künstliche Bäche mit seitlicher Überflutung); Reviere mit bis zum Ende erhaltenen Dämmen 3,1, Reviere mit zerstörten Dämmen 1,7."
+  },
+  {
+    "id": "fc-f-biber-abundanz-faktor",
+    "groesse": "Individuenzahl im Biberrevier im Verhältnis zur Kontrollstrecke (16 Reviere mit Damm)",
+    "wert": 5.9,
+    "spanne": [
+      1.4,
+      62.1
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2025,
+    "geltung": "Schweiz (Mittelland)",
+    "quelle": "bafu-2025-biber-synthese",
+    "fundstelle": "S. 16–17, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "62,1 nur in der Waldgruppe mit großflächiger Überflutung (Kontrollen dort artenarm); 13,7 bei erhaltenen Dämmen; 1,4 (nicht signifikant) in Revieren, deren Dämme ein Hochwasser 2021 zerstörte. Für die Simulation: Wirkung an das Bestehen des Damms koppeln."
+  },
+  {
+    "id": "fc-f-biber-forellen-biomasse",
+    "groesse": "Mediane Forellenbiomasse je Untersuchungsstrecke, Biberrevier gegen Kontrollstrecke",
+    "spanne": [
+      29,
+      60.8
+    ],
+    "einheit": "kg",
+    "bezugsjahr": 2025,
+    "geltung": "Schweiz (Mittelland)",
+    "quelle": "bafu-2025-biber-synthese",
+    "fundstelle": "S. 19–20, Tab. 5",
+    "status": "belegt",
+    "anmerkung": "Kontrollstrecke 29 kg, Biberrevier 60,8 kg (etwa Faktor 2); Forellenzahl 41 gegen 55, nicht signifikant. Ein Einzelfall mit +528 % Fischreichtum (Gilebächli) ist Ausreißer."
+  },
+  {
+    "id": "fc-f-moorwald-wasserstand-kahlschlag",
+    "groesse": "Anstieg des Wasserstands nach Kahlschlag in entwässertem Fichten-Moorwald",
+    "wert": 0.2,
+    "einheit": "m",
+    "bezugsjahr": 2020,
+    "geltung": "Finnland (entwässerte, wüchsige Moorwälder); für Thüringer Waldmoore Größenordnung",
+    "quelle": "leppae-2020-moorwald-wasserstand",
+    "fundstelle": "Ergebnisse, Tab. 3 (Standort S5)",
+    "status": "belegt",
+    "anmerkung": "Teilentnahmen auf 6–17 m²/ha Restgrundfläche hoben den Wasserstand um etwa 0,01–0,18 m; Wirkung steigt mit Entnahmestärke und in trockenen Sommern."
+  },
+  {
+    "id": "fc-f-auflage-wasserspeicher-masse",
+    "groesse": "Wasserspeicherkapazität der organischen Auflage (Streu und Humus) je Masseeinheit",
+    "spanne": [
+      1.5,
+      4.4
+    ],
+    "einheit": "g Wasser je g Auflage",
+    "bezugsjahr": 2026,
+    "geltung": "Schwarzwald, buchendominierte Mischwälder (Mull bis Moder)",
+    "quelle": "paulsen-weiler-2026-streuauflage-wasserspeicher",
+    "fundstelle": "Abschn. 3.4, Tab. 4",
+    "status": "belegt",
+    "anmerkung": "Höhere Werte bei Moder. Bestätigt die Aussage „Vielfaches des Eigengewichts“ nur je Masse."
+  },
+  {
+    "id": "fc-f-auflage-wasserspeicher-flaeche",
+    "groesse": "Wasserspeicherkapazität von organischer Auflage samt oberstem Mineralboden je Fläche",
+    "spanne": [
+      23,
+      40
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2026,
+    "geltung": "Schwarzwald, buchendominierte Mischwälder",
+    "quelle": "paulsen-weiler-2026-streuauflage-wasserspeicher",
+    "fundstelle": "Tab. 4 (Mittelwerte Cmax je Standort)",
+    "status": "belegt",
+    "anmerkung": "Auflagemasse 0,82–5,03 kg/m², Dicke 5,5–8,5 cm (Tab. 1). Zum Vergleich: ein mittlerer Starkregen von 30–40 mm füllt diesen Speicher bereits."
+  },
+  {
+    "id": "fc-f-humusaufbau-dauer",
+    "groesse": "Dauer des Aufbaus mächtiger Humusauflagen bis zum Wald (Kalkalpen)",
+    "wert": 1000,
+    "einheit": "Jahre (mindestens)",
+    "bezugsjahr": 2016,
+    "geltung": "Bayerische Kalkalpen",
+    "quelle": "baier-2016-alpenhumus-lwf",
+    "fundstelle": "S. 42",
+    "status": "belegt",
+    "anmerkung": "Ein 74 cm Humusprofil war rund 5.800 Jahre alt; Kahlschlag kann bis 75 % des Auflagehumus abbauen (S. 43). Gegenstück zur Behauptung, hinter Grabenbohlen entstehe rasch dicke Humusschicht."
+  },
+  {
+    "id": "fc-f-humusverlust-kahlschlag-alpen",
+    "groesse": "Verlust an Auflagehumus nach Kahlschlag bzw. Kalamität",
+    "wert": 75,
+    "einheit": "% (bis zu)",
+    "bezugsjahr": 2016,
+    "geltung": "Bayerische Kalkalpen",
+    "quelle": "baier-2016-alpenhumus-lwf",
+    "fundstelle": "S. 43",
+    "status": "belegt",
+    "anmerkung": "Obergrenze; das Wasserspeichervermögen sank in degradierten Fichtenbeständen um 47–65 % (über 90 l/m²) gegenüber 172 l/m² im Bergmischwald (S. 43–44, Abb. 4)."
+  },
+  {
+    "id": "fc-f-ovp-abschussanteil-todesfaelle-rothirsch",
+    "groesse": "Anteil geschossener Tiere an allen Todesfällen der Rothirsche (Oostvaardersplassen, Jahreswerte 2000–2010)",
+    "spanne": [
+      40,
+      90
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2010,
+    "geltung": "Oostvaardersplassen (Niederlande)",
+    "quelle": "icmo2-2010-oostvaardersplassen",
+    "fundstelle": "PDF-S. 64–65 (Anhang Populationsdynamik)",
+    "status": "belegt",
+    "anmerkung": "Heckrinder 5–90 %, Konik 20–90 %. Geburten- und Sterberaten waren dichteabhängig; geschwächte Tiere wurden vor dem Verhungern geschossen. Zeigt, dass Selbstregulierung über Fruchtbarkeit allein nicht trägt."
+  },
+  {
+    "id": "fc-f-wisent-schaele-eiche-bialowieza",
+    "groesse": "Anteil der Stieleiche am gesamten von Wisenten geschälten Rindenmaterial (Sommerhalbjahr)",
+    "wert": 46.5,
+    "einheit": "%",
+    "bezugsjahr": 1972,
+    "geltung": "Białowieża (Polen), ohne Buche",
+    "quelle": "borowski-kossak-1972-wisent-nahrung",
+    "fundstelle": "S. 157, Tab. 7",
+    "status": "belegt",
+    "anmerkung": "Hainbuche 21,5 %, Esche 17,0 %, übrige sieben Arten 14,9 %. Im Härtsfeld wurde Hainbuche dagegen kaum geschält (fva-bw-2026-kolloquium-wisentweide, Folie 19): Präferenzen hängen vom Angebot ab."
+  },
+  {
+    "id": "fc-f-hutewald-flaeche-de",
+    "groesse": "Fläche historischer Hutewälder in Deutschland (Hochrechnung)",
+    "wert": 10000,
+    "einheit": "ha",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland",
+    "quelle": "wolbeck-2025-hutewaelder-hessen",
+    "fundstelle": "S. 1",
+    "status": "schaetzung",
+    "anmerkung": "Rund 0,1 % der Waldfläche; gesicherte Kartierung in vier nordwestdeutschen Ländern 3.709 ha (wolbeck-2025-dbu-hutewaelder, S. 17). Thüringen nicht kartiert."
+  },
+  {
+    "id": "fc-f-knepp-tourismus-umsatz",
+    "groesse": "Umsatz des Naturtourismus auf Knepp (Safaris, Camping, Glamping, Laden)",
+    "wert": 800000,
+    "einheit": "GBP je Jahr",
+    "bezugsjahr": 2021,
+    "geltung": "Knepp Estate (England, rund 1.400 ha)",
+    "quelle": "rewilding-britain-2021-knepp",
+    "fundstelle": "Abschnitt zu Einnahmen",
+    "status": "schaetzung",
+    "anmerkung": "Selbstangabe über einen Verband; Marge 22 % (rund 190.000 GBP). Agrarumweltzahlungen und Vermietung ohne Beträge."
+  },
+  {
+    "id": "fc-g-mund-gesamt-c-bilanz-hainich-nutzung-50j",
+    "groesse": "Gesamt-C-Bilanz nach 50 Jahren Simulation, Modellregion Hainich: Nutzungsszenario / Schutzszenario",
+    "wert": 257,
+    "spanne": [
+      219,
+      257
+    ],
+    "einheit": "t C/ha",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Modellregion Hainich (buchendominiert)",
+    "quelle": "mund-2015-klimaschutz-wald-holz-thueringen",
+    "fundstelle": "S. 15 (Zusammenfassung)",
+    "status": "schaetzung",
+    "anmerkung": "Modellergebnis (SILVA, Substitutionsfaktoren nach Knauf et al. 2013); wert = Nutzung 257, Schutz 219 t C/ha; Differenz rund 38 t C/ha zugunsten Nutzung; Boden in beiden Szenarien gleich gesetzt"
+  },
+  {
+    "id": "fc-g-mund-gesamt-c-bilanz-hohe-schrecke-nutzung-50j",
+    "groesse": "Gesamt-C-Bilanz nach 50 Jahren, Modellregion Hohe Schrecke: Nutzung / Schutz",
+    "wert": 286,
+    "spanne": [
+      241,
+      286
+    ],
+    "einheit": "t C/ha",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Modellregion Hohe Schrecke (buchendominiert)",
+    "quelle": "mund-2015-klimaschutz-wald-holz-thueringen",
+    "fundstelle": "S. 15",
+    "status": "schaetzung",
+    "anmerkung": "Nutzung 286, Schutz 241 t C/ha; Differenz rund 45 t C/ha zugunsten Nutzung; Biomasse zu Beginn 185 t C/ha"
+  },
+  {
+    "id": "fc-g-mund-gesamt-c-bilanz-vessertal-schutz-50j",
+    "groesse": "Gesamt-C-Bilanz nach 50 Jahren, Modellregion Vessertal: Schutz / Nutzung",
+    "wert": 257,
+    "spanne": [
+      198,
+      257
+    ],
+    "einheit": "t C/ha",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Modellregion Vessertal (fichtendominiert, Thüringer Wald)",
+    "quelle": "mund-2015-klimaschutz-wald-holz-thueringen",
+    "fundstelle": "S. 15–16",
+    "status": "schaetzung",
+    "anmerkung": "Schutz 257, Nutzung 198 t C/ha; Differenz rund 59 t C/ha zugunsten Schutz; setzt störungsfreie Fichtenbestände voraus, von den Autoren selbst als wenig wahrscheinlich bezeichnet"
+  },
+  {
+    "id": "fc-g-mund-biomasseakkumulation-vessertal-schutz",
+    "groesse": "Zunahme der Biomasse-Kohlenstoffvorräte bei Nutzungsverzicht, fichtendominierte Region",
+    "wert": 3,
+    "einheit": "t C/ha/a",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Modellregion Vessertal, 50-jährige Simulation",
+    "quelle": "mund-2015-klimaschutz-wald-holz-thueringen",
+    "fundstelle": "S. 15",
+    "status": "schaetzung",
+    "anmerkung": "Modellwert ohne Störungen; Ausgangsvorrat 108 t C/ha"
+  },
+  {
+    "id": "fc-g-mund-bodenanteil-c-laubwald-th",
+    "groesse": "Anteil des Bodenkohlenstoffs (Auflage + Mineralboden bis 50/60 cm) am Ökosystemkohlenstoff",
+    "wert": 35,
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Buchenregionen Hainich und Hohe Schrecke, Simulationsbeginn",
+    "quelle": "mund-2015-klimaschutz-wald-holz-thueringen",
+    "fundstelle": "S. 101, Tab. 29",
+    "status": "belegt",
+    "anmerkung": "Boden-C-Vorräte 88 (Hohe Schrecke, grobe Schätzung) bzw. 97 t C/ha (Hainich)"
+  },
+  {
+    "id": "fc-g-mund-bodenanteil-c-fichte-th",
+    "groesse": "Anteil des Bodenkohlenstoffs am Ökosystemkohlenstoff, Nadelwaldregion",
+    "wert": 54,
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Modellregion Vessertal (Thüringer Wald), Simulationsbeginn",
+    "quelle": "mund-2015-klimaschutz-wald-holz-thueringen",
+    "fundstelle": "S. 101, Tab. 29",
+    "status": "belegt",
+    "anmerkung": "Boden-C-Vorrat 132 t C/ha; Boden nur bis 50–60 cm"
+  },
+  {
+    "id": "fc-g-keith-anteil-c-baeume-ab-60cm-primaerwald",
+    "groesse": "Anteil des Kohlenstoffs der lebenden Biomasse in Bäumen ab 60 cm BHD",
+    "wert": 50,
+    "spanne": [
+      23,
+      75
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Europäische Primärwälder (27 Länder)",
+    "quelle": "keith-2024-kohlenstoff-primaerwaelder",
+    "fundstelle": "Abstract; Results, Baumgrößenverteilung",
+    "status": "belegt",
+    "anmerkung": "Median; diese Bäume stellen rund 15 % der Stammzahl; Spanne nach Waldtyp und Durchmesserschwelle; nicht auf Wirtschaftswald übertragbar"
+  },
+  {
+    "id": "fc-g-dieter-leakage-anteil-ersatz-ausserhalb-eu",
+    "groesse": "Anteil des EU-Rohholzrückgangs, der durch Mehrproduktion außerhalb der EU ersetzt wird",
+    "wert": 73,
+    "einheit": "%",
+    "bezugsjahr": 2050,
+    "geltung": "EU-27, Szenario Umsetzung EU-Biodiversitätsstrategie (GFPM-Modell)",
+    "quelle": "dieter-2020-leakage-biodiversitaetsstrategie",
+    "fundstelle": "Summary, S. vii",
+    "status": "schaetzung",
+    "anmerkung": "Restliche 27 % = geringerer Verbrauch; Mengen-Leakage, keine Kohlenstoffbilanz; sehr weitreichendes Szenario (EU-Rohholz −42 %)"
+  },
+  {
+    "id": "fc-g-pwc-holzmenge-nationalpark-anteil",
+    "groesse": "Verbleibende Holzmenge im Wirkraum nach Nationalparkausweisung (Umbau, Borkenkäfermanagement) im Verhältnis zur Menge ohne Nationalpark",
+    "spanne": [
+      47,
+      61
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "Nationalpark Schwarzwald, Wirkraum 11.900 ha",
+    "quelle": "pwc-oekonzept-2013-nationalpark-nordschwarzwald",
+    "fundstelle": "S. 4",
+    "status": "schaetzung",
+    "anmerkung": "Ohne Nationalpark 56.640 Efm/a, mit 26.346–34.814 Efm/a; ungünstigster Fall für Sägewerke: rund 8 Mio. € Bruttowertschöpfung, etwa 110 Arbeitsplätze"
+  },
+  {
+    "id": "fc-h-reisigmatte-empfohlene-menge",
+    "groesse": "Empfohlene Reisigauflage auf Rückegassen empfindlicher Standorte (Nadelholzreisig, Frischmasse)",
+    "spanne": [
+      15,
+      20
+    ],
+    "einheit": "kg/m²",
+    "bezugsjahr": 2012,
+    "geltung": "Kanada (New Brunswick), achträdriger Forwarder, Lastmessplattform; Übertragung auf Thüringen als Annahme",
+    "quelle": "labelle-jaeger-2012-reisigmatten",
+    "fundstelle": "S. 271",
+    "status": "belegt",
+    "anmerkung": "auf sehr empfindlichen Böden (Ton, schluffiger Ton, nass) 30 kg/m² oder mehr; unter 10 kg/m² kaum Wirkung"
+  },
+  {
+    "id": "fc-h-reisigmatte-spitzenlastminderung",
+    "groesse": "Minderung der Spitzenlast unter der Matte bei Erhöhung der Reisigmenge von 5 auf 30 kg/m²",
+    "wert": 23.5,
+    "einheit": "Prozent",
+    "bezugsjahr": 2012,
+    "geltung": "Kanada, Lastmessplattform, 12 Überfahrten",
+    "quelle": "labelle-jaeger-2012-reisigmatten",
+    "fundstelle": "Zusammenfassung, S. 249",
+    "status": "belegt",
+    "anmerkung": "ohne Reisig 97 % der Spitzendrücke über 150 kPa, mit 30 kg/m² 41 %"
+  },
+  {
+    "id": "fc-h-spurtiefe-ungeschuetzt-nass",
+    "groesse": "Mittlere Spurtiefe nach sechs beladenen Forwarder-Überfahrten ohne Bodenschutz im nassen Unterhang",
+    "spanne": [
+      0.21,
+      0.34
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2021,
+    "geltung": "Nordschweden, Moränenhänge, Kahlschlag",
+    "quelle": "ring-2021-reisig-rueckematten-hang",
+    "fundstelle": "Zusammenfassung, S. 445",
+    "status": "belegt",
+    "anmerkung": "mit 38–50 kg/m² Reisig oder Holzmatten wurde Mineralboden fast nirgends freigelegt; im trockenen, steinigen Oberhang ohne Schutz unter 0,2 m"
+  },
+  {
+    "id": "fc-h-verdichtung-lagerungsdichte",
+    "groesse": "Mittlere Zunahme der Lagerungsdichte durch Befahrung bei der Holzernte",
+    "wert": 8.9,
+    "einheit": "Prozent",
+    "bezugsjahr": 2021,
+    "geltung": "weltweit, Metaanalyse von 67 Studien",
+    "quelle": "nazari-2021-metaanalyse-bodenverdichtung",
+    "fundstelle": "Zusammenfassung; Abschnitt Soil Bulk Density",
+    "status": "belegt",
+    "anmerkung": "Tonböden 12,6 %, Sand 8,6 %, Lehm 6,4 %; keine Erholung innerhalb von 3–6 Jahren"
+  },
+  {
+    "id": "fc-h-verdichtung-wasserleitfaehigkeit",
+    "groesse": "Mittlere Abnahme der gesättigten Wasserleitfähigkeit befahrener Waldböden",
+    "wert": 40.2,
+    "einheit": "Prozent",
+    "bezugsjahr": 2021,
+    "geltung": "weltweit, Metaanalyse",
+    "quelle": "nazari-2021-metaanalyse-bodenverdichtung",
+    "fundstelle": "Zusammenfassung; Abschnitt Saturated Hydraulic Conductivity",
+    "status": "belegt",
+    "anmerkung": "nach mehr als 20 Überfahrten −45,6 %; im Unterboden unter 30 cm −55,3 %"
+  },
+  {
+    "id": "fc-h-unfallrate-motorsaege-beruflich",
+    "groesse": "Unfallhäufigkeit beruflicher Motorsägenführer bei der Holzernte",
+    "wert": 63,
+    "einheit": "Unfälle je 1 Mio. Arbeitsstunden",
+    "bezugsjahr": 1990,
+    "geltung": "Schweden",
+    "quelle": "axelsson-1998-mechanisierung-arbeitssicherheit",
+    "fundstelle": "Zusammenfassung S. 25; Diskussion S. 29",
+    "status": "belegt",
+    "anmerkung": "Maschinenführer (Harvester, Forwarder) im selben Jahr 17; nicht berufliche Motorsägennutzer geschätzt 125 (unsichere Statistik)"
+  },
+  {
+    "id": "fc-h-unfallrate-maschinenfuehrer",
+    "groesse": "Unfallhäufigkeit von Forstmaschinenführern (Harvester, Forwarder)",
+    "wert": 17,
+    "einheit": "Unfälle je 1 Mio. Arbeitsstunden",
+    "bezugsjahr": 1990,
+    "geltung": "Schweden",
+    "quelle": "axelsson-1998-mechanisierung-arbeitssicherheit",
+    "fundstelle": "Zusammenfassung S. 25; Diskussion S. 29",
+    "status": "belegt",
+    "anmerkung": "Bezug Arbeitsstunden, nicht Festmeter; etwa die Hälfte der Maschinenführer mit Beschwerden in Nacken, Schultern, Armen"
+  },
+  {
+    "id": "fc-h-traktionswinde-herstellergrenze",
+    "groesse": "Herstellergrenze der Hangneigung für radgebundene windenunterstützte Forstmaschinen",
+    "spanne": [
+      50,
+      55
+    ],
+    "einheit": "Prozent",
+    "bezugsjahr": 2019,
+    "geltung": "Österreich/Mitteleuropa (Haas 50 %, Komatsu 55 %)",
+    "quelle": "holzfeind-2019-traktionswinde-steilhang",
+    "fundstelle": "S. 282",
+    "status": "belegt",
+    "anmerkung": "in der Praxis oft überschritten; Autoren halten bei guten Bodenverhältnissen bis mindestens 70 % für sicher machbar (S. 294); 70 % entsprechen rund 35 Grad (eigene Umrechnung)"
+  },
+  {
+    "id": "fc-h-baumkontrolle-strasse-intervall",
+    "groesse": "Übliches Intervall der Sichtkontrolle von Bäumen an öffentlichen Straßen (Rechtsprechung)",
+    "wert": 2,
+    "einheit": "Kontrollen je Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Deutschland, nur öffentliche Straßen und Waldränder an Straßen, nicht Waldwege",
+    "quelle": "bgh-2004-iii-zr-225-03",
+    "fundstelle": "Entscheidungsgründe Nr. 2 b",
+    "status": "belegt",
+    "anmerkung": "Rechtsprechungslinie der Oberlandesgerichte (belaubt und unbelaubt), vom BGH referiert, nicht als feste Regel aufgestellt; am Waldrand grundsätzlich nur die erste Baumreihe (olg-hamm-2001-i-9-u-193-00, Rn. 20–23)"
+  }
+]
