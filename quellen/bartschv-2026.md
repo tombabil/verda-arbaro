@@ -1,0 +1,28 @@
+---
+id: bartschv-2026
+titel: Verordnung zum Schutz wild lebender Tier- und Pflanzenarten (Bundesartenschutzverordnung – BArtSchV) vom 16. Februar 2005, Anlage 1
+autoren: Bundesrepublik Deutschland
+jahr: 2026
+art: gesetz
+herausgeber: BGBl. I 2005, S. 258, 896; konsolidierte Lesefassung (Stand laut Lesefassung)
+url: https://www.gesetze-im-internet.de/bartschv_2005/
+abgerufen: 2026-12-20
+zugang: frei
+lizenz: gemeinfrei
+uebernahme: woertlich-erlaubt
+verlaesslichkeit: hoch
+---
+Verordnungstext, Anlage 1 (Schutzstatus) gelesen über nu:legal (recht.nulegal.eu), nicht-amtliche Lesefassung. Verbindlich ist allein das Bundesgesetzblatt.
+
+## Wofür die Quelle taugt
+
+Nationaler Schutzstatus von Arten, die nicht schon über EU-Recht geschützt sind.
+
+## Kernaussagen (eigene Worte)
+
+- Anlage 1 führt die Schröter (Lucanidae) mit allen heimischen Arten, soweit nicht einzeln aufgeführt, als besonders geschützt; eine strenge Schutzstufe ist für sie nicht vermerkt (Anlage 1, Insekten, Coleoptera).
+- Zusammen mit § 7 Abs. 2 Nr. 13 BNatSchG ergibt sich der Status „besonders geschützt“ für den Hirschkäfer.
+
+## Grenzen
+
+Nur Anlage 1 für Käfer gelesen; Änderungsstand nicht im Einzelnen geprüft.
