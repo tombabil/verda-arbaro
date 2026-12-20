@@ -13,7 +13,7 @@ uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
 
-Pressemitteilung: https://statistik.thueringen.de/presse/2026/pr_150_26.pdf. Vervielfältigung mit Quellenangabe ist laut Impressum gestattet; eine Lizenz nach Lizenzliste ist nicht angegeben. Seitenangaben sind PDF-Seiten.
+Pressemitteilung: https://statistik.thueringen.de/presse/2026/pr_150_26.pdf. Vervielfältigung mit Quellenangabe ist laut Impressum gestattet; eine Lizenz nach Lizenzliste ist nicht angegeben. Prüfung 2026-12-20: Die Copyright-Seite des Landesamts (https://statistik.thueringen.de/amt/copyright.asp) stellt Inhalte „sofern nicht anders angegeben“ unter CC BY 3.0 DE, nimmt aber Inhalte mit Copyrightvermerk aus („dürfen nur nach vorheriger Genehmigung verwendet werden“). Der Bericht trägt den Vermerk „© Thüringer Landesamt für Statistik, Erfurt, 2026“ mit dem Zusatz „Vervielfältigung und Verbreitung, auch auszugsweise, mit Quellenangabe gestattet.“ Weil die beiden Aussagen nicht zusammenpassen, bleibt die Lizenz unbekannt. Seitenangaben sind PDF-Seiten.
 
 ## Wofür die Quelle taugt
 

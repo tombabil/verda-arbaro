@@ -667,7 +667,7 @@
   "quelle": "tiebel-2017-strukturelemente-samenausbreitung",
   "fundstelle": "S. 1 der Manuskriptfassung (3 Mio. fm auf 11.000 ha)",
   "status": "schaetzung",
-  "anmerkung": "eigene Rechnung 3.000.000 fm ÷ 11.000 ha = 273 fm/ha; mit 2,5 Mio. fm (umstritten, sturm-2007-kyrill-schadholz-th) 227 fm/ha"
+  "anmerkung": "eigene Rechnung 3.000.000 fm ÷ 11.000 ha = 273 fm/ha; mit 2,5 Mio. fm (umstritten, sturm-2007-kyrill-schadholz-th) 227 fm/ha. mit dem amtlichen Sturmholz 2007 (3.524.100 m³ o. R., alle Stürme des Jahres, hs-schadholz-wind-th-reihe) 320 m³/ha (eigene Rechnung); Kyrill-Menge umstritten, siehe widersprueche-aufgeloest.md, Abschnitt 15"
  },
  {
   "id": "em-fichtenvorrat-th-2022",
@@ -1172,7 +1172,8 @@
   "geltung": "Thüringen, Gesamtwald",
   "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
   "fundstelle": "PDF-S. 30; PDF-S. 41 („knapp 0,5 Mio.“)",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "Stehender Befall laut Meldewesen, Januar bis September. Nicht mit dem amtlichen Insekten-Schadholzeinschlag 2025 (1.229.800 m³ o. R., schadholz-insekten-2025-th) gleichsetzen: anderer Zeitraum, und der Einschlag enthält auch Holz, das im Vorjahr befallen wurde. Kein Widerspruch (geprüft 20.12.2026)"
  },
  {
   "id": "em-buchdrucker-befall-anteil-jan-sep-th",
@@ -1211,7 +1212,7 @@
   "geltung": "Thüringen, Gesamtwald; Stand 17.01.2022",
   "quelle": "thueringenforst-2022-geschaeftsbericht-2021",
   "fundstelle": "Tab. 1, PDF-S. 11",
-  "status": "belegt",
+  "status": "umstritten",
   "reihe": [
    [
     2018,
@@ -1231,7 +1232,7 @@
    ]
   ],
   "reihe_einheit": "Jahr",
-  "anmerkung": "wert = 2021. Fichte: 2018 971.877, 2019 217.526, 2020 239.110, 2021 74.210 Fm (em-sturmholz-fichte-reihe-th)."
+  "anmerkung": "wert = 2021. Fichte: 2018 971.877, 2019 217.526, 2020 239.110, 2021 74.210 Fm (em-sturmholz-fichte-reihe-th). Meldewesen von ThüringenForst; liegt in allen Jahren über der amtlichen Einschlagsstatistik (Wind/Sturm plus Schnee/Duft, 1.000 m³ o. R.: 2018 955,7; 2019 216,8; 2020 229,5; 2021 78,6; hs-schadholz-wind-th-reihe, hs-schadholz-schnee-th-reihe), die Statistik also um 16–27 % darunter (eigene Rechnung). Vermutete Ursache, nicht belegt: angefallene Schadholzmenge gegen im Kalenderjahr aufgearbeitetes Holz ohne Rinde. Geprüft 20.12.2026, siehe widersprueche-aufgeloest.md, Abschnitt 15"
  },
  {
   "id": "em-sturmholz-fichte-reihe-th",
@@ -1242,7 +1243,7 @@
   "geltung": "Thüringen, Gesamtwald; Stand 17.01.2022",
   "quelle": "thueringenforst-2022-geschaeftsbericht-2021",
   "fundstelle": "Tab. 1, PDF-S. 11",
-  "status": "belegt",
+  "status": "umstritten",
   "reihe": [
    [
     2018,
@@ -1262,7 +1263,7 @@
    ]
   ],
   "reihe_einheit": "Jahr",
-  "anmerkung": "wert = 2021. Fichtenanteil 2018: 85 % (eigene Rechnung)."
+  "anmerkung": "wert = 2021. Fichtenanteil 2018: 85 % (eigene Rechnung). Amtliche Einschlagsstatistik, Wind/Sturm, Fichtengruppe (1.000 m³ o. R.): 2018 818,7; 2019 168,3; 2020 209,4; 2021 64,4 (hs-schadholz-wind-fichte-th-reihe), also 12–23 % unter dem Meldewesen (eigene Rechnung). Ursache wie bei em-sturmholz-gesamtwald-reihe-th"
  },
  {
   "id": "em-sturmholz-2015-niklas-th",
@@ -1335,8 +1336,8 @@
   "geltung": "Thüringen, Gesamtwald",
   "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
   "fundstelle": "PDF-S. 29",
-  "status": "belegt",
-  "anmerkung": "76 % Nadelholz."
+  "status": "umstritten",
+  "anmerkung": "76 % Nadelholz. Weicht stark von der amtlichen Einschlagsstatistik ab: Schadholz Wind/Sturm 2025 162.300 m³ o. R., Kalenderjahr, alle Eigentumsarten (destatis-2026-genesis-41261-holzeinschlag, Tabelle 41261-0012; schadholz-wind-2025-th). Der Waldzustandsbericht hat Stand Dezember 2025 und gibt Befallszahlen bis Ende September an; der Bezugszeitraum der 51.000 Fm ist in der Zusammenfassung nicht genannt, das Original (umwelt.thueringen.de) war für die Prüfung nicht zugänglich. Vermutete Ursache: unvollständiges Jahr und Meldewesen gegen aufgearbeitetes Holz des ganzen Kalenderjahres, nicht belegt. Für die Jahresmenge 2025 die amtliche Zahl verwenden. Geprüft 20.12.2026, siehe widersprueche-aufgeloest.md, Abschnitt 15"
  },
  {
   "id": "em-trockenschaeden-gesamtwald-reihe-th",

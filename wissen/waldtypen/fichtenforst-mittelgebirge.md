@@ -2,9 +2,9 @@
 titel: Fichtenforst im Mittelgebirge (Thüringer Wald, Schiefergebirge)
 thema: waldtypen
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Thüringen, vor allem Thüringer Gebirge und Vogtland
-quellen: [tlubn-2021-rote-listen-thueringen, ffk-gotha-2024-bwi4-thueringen, arenhoevel-2017-fichte-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, gauer-kroiher-2012-wuchsgebiete, dwd-2024-klimamittel-1991-2020, thueringenforst-2026-waldschutzinfo-buchdrucker, thueringenforst-2026-waldschutzinfo-waldbrand, thueringenforst-2017-raufusshuhnbericht-mi, huth-2020-wiederbewaldung-kyrill, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, bushart-suck-2008-pnv-thueringen]
+quellen: [tlubn-2021-rote-listen-thueringen, ffk-gotha-2024-bwi4-thueringen, arenhoevel-2017-fichte-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, gauer-kroiher-2012-wuchsgebiete, dwd-2024-klimamittel-1991-2020, thueringenforst-2026-waldschutzinfo-buchdrucker, thueringenforst-2026-waldschutzinfo-waldbrand, thueringenforst-2017-raufusshuhnbericht-mi, huth-2020-wiederbewaldung-kyrill, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, bushart-suck-2008-pnv-thueringen, destatis-2026-genesis-41261-holzeinschlag]
 ---
 
 # Fichtenforst im Mittelgebirge
@@ -46,6 +46,7 @@ Ein **Forst** ist ein vom Menschen begründeter Wirtschaftswald, dessen Baumarte
 | Neue Schälschäden Fichte (tolerierbar 1 %) | 2,9 / 4,1 / 5,2 % | 2007 / 2010 / 2013 | [pefc-thueringen-2015-waldbericht, S. 116, Tab. 4.39] |
 | Buchdrucker-Stehendbefall | 150.907 / 16.719 / 113.925 fm | 2009 / 2011 / 2013 | [pefc-thueringen-2015-waldbericht, S. 46, Tab. 4.10] |
 | Kyrill 2007 | 3 Mio. fm, 88,5 % Fichte | Thüringen | [arenhoevel-2017-fichte-thueringen, S. 83, Tab. 2] |
+| Schadholz Wind/Sturm 2007, amtlich (alle Stürme des Jahres) | 3,52 Mio. m³ ohne Rinde, Fichtengruppe 92,9 % | Thüringen | [destatis-2026-genesis-41261-holzeinschlag, Tabelle 41261-0012] |
 | Kyrill-Kahlflächen | etwa 6.300 ha | Thüringen | [huth-2020-wiederbewaldung-kyrill, S. 12] |
 | Schneebruch Thüringer Wald 12/1981 | 5 Mio. fm | Thüringen | [arenhoevel-2017-fichte-thueringen, S. 83, Tab. 2] |
 
@@ -69,7 +70,7 @@ Nach dem Absterben entsteht auf den Kalamitätsflächen meist rasch Naturverjün
 
 ## Streitpunkte
 
-- **Kyrill-Schadholz:** 3 Mio. fm [arenhoevel-2017-fichte-thueringen, S. 83] gegenüber 2,5 Mio. fm in der Waldschutzinformation 3/2022 (siehe Steckbrief thueringenforst-2022-waldschutzinfo-sturm). Ursache nicht geklärt; die 3 Mio. fm sind zweifach belegt und werden als Rechenwert verwendet (Kennzahl `sturm-2007-kyrill-schadholz-th`, Begründung in `../widersprueche-aufgeloest.md`).
+- **Kyrill-Schadholz:** 3 Mio. fm [arenhoevel-2017-fichte-thueringen, S. 83] gegenüber 2,5 Mio. fm in der Waldschutzinformation 3/2022 (siehe Steckbrief thueringenforst-2022-waldschutzinfo-sturm). Ursache nicht geklärt; die 3 Mio. fm sind zweifach belegt und werden als Rechenwert verwendet (Kennzahl `sturm-2007-kyrill-schadholz-th`, Begründung in `../widersprueche-aufgeloest.md`). Die amtliche Einschlagsstatistik verbucht für 2007 sogar 3,52 Mio. m³ ohne Rinde Sturmholz, allerdings für alle Stürme des Kalenderjahres [destatis-2026-genesis-41261-holzeinschlag, Tabelle 41261-0012]; die 3 Mio. fm sind daher eher zu niedrig.
 - **Wie viel Fichte bleibt?** ThüringenForst plant Fichte weiter als Haupt- oder Mischbaumart auf 38 % der Fläche [arenhoevel-2017-fichte-thueringen, S. 84–85] – diese Planung stammt aus der Zeit vor den Dürrejahren 2018–2022.
 
 **Rote Liste Thüringen 2021** [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]: Der Biotoptyp „Fichtenforste“ ist ungefährdet, Bestand sehr häufig, kurzfristig mäßige Abnahme. Naturnahe Fichtenwälder der Hochlagen werden getrennt bewertet (siehe `bergmischwald-und-fichtenwald-9410.md`). Vollständige Übersicht: `../arten/rote-liste-thueringen-waldarten.md`.

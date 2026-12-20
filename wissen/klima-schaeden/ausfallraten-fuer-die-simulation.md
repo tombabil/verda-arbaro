@@ -2,9 +2,9 @@
 titel: Ausfall- und Schadensraten je Bestand und Jahr für die Simulation
 thema: klima-schaeden
 status: schaetzung
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Thüringen; Ersatzwerte aus Sachsen-Anhalt, Baden-Württemberg, Rheinland-Pfalz und Deutschland
-quellen: [tls-2026-schadholz-ursachen, ffk-gotha-2024-bwi4-thueringen, ble-2011-2025-waldbrandstatistik-reihe, ble-2026-waldbrandstatistik-2025, arenhoevel-2017-fichte-thueringen, thueringenforst-2022-waldschutzinfo-sturm, tiebel-2017-strukturelemente-samenausbreitung, albrecht-2009-sturmschaden-versuchsflaechen, kaulfuss-2012-sturmrisiko-senken, kohnle-2023-ausfaelle-douglasie-fichte, hanewinkel-2015-windwurfschaeden, kohnle-2014-hd-wert-schnee, biber-2024-care4cmodel, nwfva-2024-waldzustandsbericht-st, bmleh-2026-wze-2025, fuchs-2024-eschentriebsterben-intensivflaechen, frischbier-2019-anwuchs-baumarten, thueringenforst-2020-geschaeftsbericht-2019]
+quellen: [tls-2026-schadholz-ursachen, ffk-gotha-2024-bwi4-thueringen, ble-2011-2025-waldbrandstatistik-reihe, ble-2026-waldbrandstatistik-2025, arenhoevel-2017-fichte-thueringen, thueringenforst-2022-waldschutzinfo-sturm, tiebel-2017-strukturelemente-samenausbreitung, albrecht-2009-sturmschaden-versuchsflaechen, kaulfuss-2012-sturmrisiko-senken, kohnle-2023-ausfaelle-douglasie-fichte, hanewinkel-2015-windwurfschaeden, kohnle-2014-hd-wert-schnee, biber-2024-care4cmodel, nwfva-2024-waldzustandsbericht-st, bmleh-2026-wze-2025, fuchs-2024-eschentriebsterben-intensivflaechen, frischbier-2019-anwuchs-baumarten, thueringenforst-2020-geschaeftsbericht-2019, destatis-2026-genesis-41261-holzeinschlag]
 ---
 
 # Ausfall- und Schadensraten je Bestand und Jahr
@@ -39,7 +39,7 @@ Güte nach der Skala des Parametersatzes: A Thüringer Wert, belegt; B belegt, a
 | Sturm, Grundlast | alle Baumarten, Jahre ohne Großsturm | 0,42 m³/(ha·a), Spanne 0,15–0,94 | eigene Rechnung [tls-2026-schadholz-ursachen] | B |
 | Sturm, Grundlast nach Baumart | Fichtengruppe / Kiefer-Lärche / Buche-Laubholz | 0,97 / 0,18 / 0,13 m³/(ha·a) | eigene Rechnung, ebd. | B |
 | Großereignis Sturm oder Schnee (≥ rund 1 Mio. fm im Land) | Thüringen 1946–2025 | 0,063–0,075 Ereignisse/a (5–6 in 80 Jahren); Schneebruch allein 0,025/a | eigene Rechnung [arenhoevel-2017-fichte-thueringen, S. 83, Tab. 2; thueringenforst-2022-waldschutzinfo-sturm, S. 2] | C |
-| Schwere eines Großsturms | Kyrill 2007 | rund 2 % des Holzbodens geschädigt, 1,2 % Kahlfläche, 3 Mio. fm | eigene Rechnung [tiebel-2017-strukturelemente-samenausbreitung, S. 1; arenhoevel-2017-fichte-thueringen, S. 83] | B |
+| Schwere eines Großsturms | Kyrill 2007 | rund 2 % des Holzbodens geschädigt, 1,2 % Kahlfläche, 3 Mio. fm (amtlich 2007 Wind/Sturm 3,52 Mio. m³ ohne Rinde, alle Stürme des Jahres; Menge umstritten) | eigene Rechnung [tiebel-2017-strukturelemente-samenausbreitung, S. 1; arenhoevel-2017-fichte-thueringen, S. 83; destatis-2026-genesis-41261-holzeinschlag, Tabelle 41261-0012] | B |
 | Sturm nach Höhe | Oberhöhe | deutliche Zunahme ab 20 m, gleichbleibend hoch ab etwa 30 m | [kaulfuss-2012-sturmrisiko-senken, Abschnitt Baumhöhe] | B |
 | Sturm nach Höhe, Modell | Fichte, logistisch, je Aufnahmeintervall | Logit −3,65 + 0,04·h100 − 1,86·Bestockungsgrad + … ; flächiger Schaden: −21,18 + 0,339·h100 + 7,92·hd-Wert | [albrecht-2009-sturmschaden-versuchsflaechen, Tab. 9, S. 91; Tab. 11, S. 95] | C |
 | Sturm nach Baumart | gleiche Höhe | Fichte > Tanne/Douglasie > Kiefer/Lärche > Buche/Eiche | [hanewinkel-2015-windwurfschaeden, S. 119, Abb. 2; kohnle-2023-ausfaelle-douglasie-fichte, Abschnitt Sturm] | B |

@@ -1594,7 +1594,7 @@
     "groesse": "Schadholz Kyrill",
     "spanne": [
       2.5,
-      3.0
+      3.5
     ],
     "einheit": "Mio. fm",
     "bezugsjahr": 2007,
@@ -1602,7 +1602,7 @@
     "quelle": "arenhoevel-2017-fichte-thueringen",
     "fundstelle": "S. 83, Tab. 2 (3 Mio.); gleichlautend tiebel-2017-strukturelemente-samenausbreitung S. 1 nach Forstbericht 2007; abweichend thueringenforst-2022-waldschutzinfo-sturm S. 2 (2,5 Mio.)",
     "status": "umstritten",
-    "anmerkung": "Rechenwert 3,0 Mio. fm (zweifach belegt, mit Verweis auf den amtlichen Forstbericht 2007); Spanne bis 2,5 Mio. fm wegen Waldschutzinformation 3/2022 („2.500.00 fm“, Tippfehler, ohne Beleg). Amtliche Statistik: Gesamteinschlag 2007 4,93 Mio. m³ o. R. (2006: 2,98), Schadholz nicht gesondert (tls-2008-holzeinschlag-2007, S. 4). Geprüft 19.12.2026, siehe widersprueche-aufgeloest.md",
+    "anmerkung": "Rechenwert 3,0 Mio. fm (zweifach belegt, mit Verweis auf den amtlichen Forstbericht 2007); Spanne bis 2,5 Mio. fm wegen Waldschutzinformation 3/2022 („2.500.00 fm“, Tippfehler, ohne Beleg). Amtliche Einschlagsstatistik (destatis-2026-genesis-41261-holzeinschlag, Tabelle 41261-0012; Kennzahlen hs-schadholz-wind-th-reihe und hs-kyrill-sturmholz-2007-2008-th): Schadholz Wind/Sturm 2007 3,524 Mio. m³ o. R., 2007 und 2008 zusammen 4,001 Mio. m³ o. R., jeweils alle Stürme des Kalenderjahres und alle Eigentumsarten; abzüglich der Grundlast ruhiger Jahre (0,130 Mio. m³/a, hs-mittel-schadholz-wind-ruhig-th) bleiben für Kyrill 2007 rund 3,4 Mio. m³ o. R. (eigene Rechnung, Größenordnung). Beide Werte von ThüringenForst liegen darunter. Ursache nicht belegt; in Frage kommen Einzelereignis gegen Kalenderjahr, gerundete Angabe aus dem Ereignisjahr und nicht angegebener Rindenbezug von „fm“. Der Statistische Bericht 2007 (tls-2008-holzeinschlag-2007, S. 4) weist Schadholz nicht gesondert aus, GENESIS-Online schon. Die Spanne reicht deshalb seit 20.12.2026 bis 3,5 Mio. (amtliche Jahresmenge Wind/Sturm 2007); der Rechenwert bleibt bei den 3,0 Mio. fm aus den Quellen von ThüringenForst, bis die Ursache der Abweichung geklärt ist. Geprüft 20.12.2026, siehe widersprueche-aufgeloest.md, Abschnitte 4 und 15",
     "wert": 3.0
   },
   {
@@ -1615,7 +1615,7 @@
     "quelle": "thueringenforst-2022-waldschutzinfo-sturm",
     "fundstelle": "S. 2",
     "status": "belegt",
-    "anmerkung": "Kein Widerspruch: Sturm- und Schneebruch 2018 insgesamt 1.142.000 fm (Geschäftsbericht 2018, gedruckt S. 44–45) enthalten auch Irenäus, Fabienne und Schnee."
+    "anmerkung": "Kein Widerspruch: Sturm- und Schneebruch 2018 insgesamt 1.142.000 fm (Geschäftsbericht 2018, gedruckt S. 44–45) enthalten auch Irenäus, Fabienne und Schnee. Amtliche Einschlagsstatistik 2018: Schadholz Wind/Sturm 955.700 m³ o. R., alle Stürme des Kalenderjahres und alle Eigentumsarten (hs-schadholz-wind-th-reihe); Friederike allein passt dazu. Geprüft 20.12.2026, siehe widersprueche-aufgeloest.md, Abschnitt 15"
   },
   {
     "id": "sturm-schnee-schadholz-2018-th",
@@ -1626,8 +1626,8 @@
     "geltung": "Thüringen",
     "quelle": "thueringenforst-2019-geschaeftsbericht-2018",
     "fundstelle": "PDF-S. 24 (gedruckt S. 44–45)",
-    "status": "belegt",
-    "anmerkung": "94 % Nadelholz; 2017: 166.000 fm"
+    "status": "umstritten",
+    "anmerkung": "94 % Nadelholz; 2017: 166.000 fm. Weicht von der amtlichen Einschlagsstatistik ab: 2018 Wind/Sturm 955.700 m³ o. R., Schnee/Duft 0 (destatis-2026-genesis-41261-holzeinschlag, Tabelle 41261-0012; hs-schadholz-wind-th-reihe), also rund 16 % weniger. Beide gelten für den Gesamtwald und das Jahr 2018. Vermutete Ursache, nicht belegt: Das Meldewesen von ThüringenForst erfasst die angefallene Schadholzmenge, die Statistik das im Kalenderjahr aufgearbeitete Holz ohne Rinde (2019 folgten 216.800 m³ Sturmholz). Für Mengen im Vergleich mit anderen Jahren die amtliche Reihe verwenden. Geprüft 20.12.2026, siehe widersprueche-aufgeloest.md, Abschnitt 15"
   },
   {
     "id": "sturm-2022-februar-schadholz-th",

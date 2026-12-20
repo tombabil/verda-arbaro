@@ -523,6 +523,6 @@ Kennzahlen mit Status „offen“ (Stand 19.12.2026): 17 in `alltag.json` (Verme
 - Abstand zwischen Leittriebverbiss der Bundeswaldinventur 2022 und der Thüringer Inventur 2013: echter Rückgang oder geänderter Aufnahmeschlüssel?
 - Höhenwachstum der Tanne im Schatten (im Kern derzeit wie Buche angesetzt).
 - Räumliche Klumpung des Borkenkäferbefalls zwischen Beständen; Nachwachsen des Fichtenvorrats nach der Kalamität.
-- Widersprüche zur amtlichen Holzeinschlagsstatistik in älteren Kennzahlen (Kyrill 2007, Sturmholz 2018, Bezugszeitraum 2025) bereinigen; Lizenzangabe des Thüringer Landesamts für Statistik (CC BY 3.0 DE laut dortiger Urheberrechtsseite) in den Steckbriefen nachziehen.
+- ~~Widersprüche zur amtlichen Holzeinschlagsstatistik in älteren Kennzahlen (Kyrill 2007, Sturmholz 2018, Bezugszeitraum 2025) bereinigen; Lizenzangabe des Thüringer Landesamts für Statistik (CC BY 3.0 DE laut dortiger Urheberrechtsseite) in den Steckbriefen nachziehen~~ – am 20.12.2026 erledigt, siehe `widersprueche-aufgeloest.md`, Abschnitt 15. Offen bleiben: Spanne der Kennzahl `sturm-2007-kyrill-schadholz-th` an die amtliche Größenordnung anpassen (berührt das Ereignismodul); Methodenunterschied Meldewesen von ThüringenForst gegen Einschlagsstatistik; Bezugszeitraum der 51.000 Fm Sturmholz 2025 im Waldzustandsbericht.
 - Aktuelle deutsche Kostentafel für Harvester und Forwarder; motormanuelle Kosten nach Stückmasse; Thüringer Sortimentspreise.
 

@@ -2,9 +2,9 @@
 titel: Aufgelöste und eingeordnete Widersprüche aus Runde 1
 thema: widersprueche
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Thüringen und Deutschland, je nach Punkt (siehe Abschnitte)
-quellen: [gvbl-th-2019-nr9-naturschutzrecht, thuernphg-1997-hainich, tlubn-2026-schutzgebiete-datensatz, thueringenforst-2026-forstliche-geodaten, uni-goettingen-2026-hainich-untersuchungsgebiet, nlp-hainich-2026-website, nlp-hainich-2026-wildkatze, arenhoevel-2017-fichte-thueringen, thueringenforst-2022-waldschutzinfo-sturm, tiebel-2017-strukturelemente-samenausbreitung, tls-2008-holzeinschlag-2007, ffk-gotha-2024-bwi4-thueringen, thueringenforst-2025-waldschutzinfo-buchdrucker, schall-2018-bewirtschaftung-biodiversitaet-buche, hessenmoeller-2018-buchenplenterwald-thueringen, knoke-2010-dauerwald-oekonomie, zingg-2011-warum-plentern, schmidt-2016-forstlicher-wegebau-sachsen, helbig-2022-pflege-holzabfuhrwege, brieger-2021-rueckepferd-vorrueckeraupe, runkel-2022-pferderueckung, tlubn-2025-rekis-klimasteckbriefe, bmleh-2026-wze-2025, bwaldg-2021, thuerwaldg-2020, thuerwaldg-2026-amtlich]
+quellen: [gvbl-th-2019-nr9-naturschutzrecht, thuernphg-1997-hainich, tlubn-2026-schutzgebiete-datensatz, thueringenforst-2026-forstliche-geodaten, uni-goettingen-2026-hainich-untersuchungsgebiet, nlp-hainich-2026-website, nlp-hainich-2026-wildkatze, arenhoevel-2017-fichte-thueringen, thueringenforst-2022-waldschutzinfo-sturm, tiebel-2017-strukturelemente-samenausbreitung, tls-2008-holzeinschlag-2007, ffk-gotha-2024-bwi4-thueringen, thueringenforst-2025-waldschutzinfo-buchdrucker, schall-2018-bewirtschaftung-biodiversitaet-buche, hessenmoeller-2018-buchenplenterwald-thueringen, knoke-2010-dauerwald-oekonomie, zingg-2011-warum-plentern, schmidt-2016-forstlicher-wegebau-sachsen, helbig-2022-pflege-holzabfuhrwege, brieger-2021-rueckepferd-vorrueckeraupe, runkel-2022-pferderueckung, tlubn-2025-rekis-klimasteckbriefe, bmleh-2026-wze-2025, bwaldg-2021, thuerwaldg-2020, thuerwaldg-2026-amtlich, destatis-2026-genesis-41261-holzeinschlag, thueringenforst-2019-geschaeftsbericht-2018, thueringenforst-2022-geschaeftsbericht-2021, tmuenf-2025-waldzustandsbericht-thueringen, bmleh-2026-holzmarktbericht-2025, pefc-thueringen-2015-waldbericht, tls-2026-schadholz-ursachen]
 ---
 
 # Aufgelöste und eingeordnete Widersprüche aus Runde 1
@@ -81,7 +81,7 @@ Prüfvermerk 19.12.2026 (unabhängige Nachrechnung): Die Polygonflächen (Nation
 
 **Ursache:** Die 3 Mio. fm sind zweimal belegt. Tiebel et al. nennen dieselbe Menge und verweisen auf den Forstbericht 2007 des Thüringer Landwirtschaftsministeriums [tiebel-2017-strukturelemente-samenausbreitung, S. 1]. Die 2,5 Mio. fm stehen ohne Beleg und mit Druckfehler („2.500.00 fm“) in einer Waldschutzinfo.
 
-Die amtliche Einschlagsstatistik weist Schadholz für 2007 nicht gesondert aus. Sie zeigt aber den Sprung: Der Gesamteinschlag stieg auf 4.931 Tsd. m³ ohne Rinde, nach 2.519 bis 2.977 Tsd. m³ in den Jahren 2004 bis 2006 [tls-2008-holzeinschlag-2007, S. 4, Tab. 2]. Der Mehreinschlag von gut 2 Mio. m³ ist eine Untergrenze, weil ein Teil des Sturmholzes erst 2008 aufgearbeitet wurde.
+Die amtliche Einschlagsstatistik weist Schadholz für 2007 nicht gesondert aus. (Nachtrag 20.12.2026: Das gilt nur für den Statistischen Bericht; GENESIS-Online weist das Schadholz nach Ursachen aus, siehe Abschnitt 15.) Sie zeigt aber den Sprung: Der Gesamteinschlag stieg auf 4.931 Tsd. m³ ohne Rinde, nach 2.519 bis 2.977 Tsd. m³ in den Jahren 2004 bis 2006 [tls-2008-holzeinschlag-2007, S. 4, Tab. 2]. Der Mehreinschlag von gut 2 Mio. m³ ist eine Untergrenze, weil ein Teil des Sturmholzes erst 2008 aufgearbeitet wurde.
 
 Die 11.000 ha bezeichnen die geschädigte Fläche, die 6.300 ha die entstandene Kahlfläche. Das ist kein Widerspruch.
 
@@ -245,6 +245,59 @@ Die jeweils andere Kennzahl trägt einen `verweis`. Das einheitliche Bezugsjahr 
 **Geänderte Dateien:**
 - Kennzahlen: `zahlen/waldbau.json`.
 
+## 15. Ältere Kennzahlen gegen die amtliche Holzeinschlagsstatistik (Kyrill 2007, Sturmholz 2018, Bezugszeitraum 2025)
+
+Nachtrag vom 20.12.2026. Seit die amtlichen Länderreihen aus GENESIS-Online vorliegen (Kennzahlen `hs-*` in `zahlen/holzeinschlag-schadholz-thueringen.json`), lassen sich ältere Angaben daran messen. Die Statistik zählt das im Kalenderjahr aufgearbeitete Holz in m³ ohne Rinde, getrennt nach Ursache und Eigentumsart [destatis-2026-genesis-41261-holzeinschlag, Qualitätsbericht Abschn. 1.5, 2.1.1]. Das Meldewesen von ThüringenForst erfasst dagegen Schadereignisse und angefallene Mengen. Alle Werte unten in 1.000 m³ ohne Rinde, alle Eigentumsarten, sofern nicht anders angegeben.
+
+### a) Kyrill 2007
+
+**Widerspruch:** ThüringenForst nennt 3 Mio. fm [arenhoevel-2017-fichte-thueringen, S. 83, Tab. 2; ebenso pefc-thueringen-2015-waldbericht, S. 41] oder 2,5 Mio. fm [thueringenforst-2022-waldschutzinfo-sturm, S. 2]. Die Statistik verbucht 2007 Schadholz durch Wind/Sturm von 3.524,1, Schadholz insgesamt 3.784,5; 2008 kamen 476,7 Sturmholz dazu [destatis-2026-genesis-41261-holzeinschlag, Tabelle 41261-0012]. Abschnitt 4 ging noch davon aus, die Statistik weise kein Schadholz aus. Das stimmt nur für den Statistischen Bericht 2007 [tls-2008-holzeinschlag-2007, S. 4].
+
+**Ursache:** Nicht abschließend geklärt. Die Statistik zählt alle Stürme des Kalenderjahres. In ruhigen Jahren sind das im Mittel 130,2, sodass für Kyrill rund 3,4 Mio. m³ ohne Rinde bleiben (eigene Rechnung, Größenordnung). Die 3 Mio. fm sind eine gerundete Angabe aus dem Ereignisjahr. Ob „fm“ mit oder ohne Rinde gemeint ist, sagt keine der Quellen. Beide Werte von ThüringenForst liegen unter der amtlichen Menge.
+
+**Entscheidung:** `sturm-2007-kyrill-schadholz-th` bleibt umstritten, die Anmerkung nennt jetzt beide Quellen und die amtliche Größenordnung. Wert (3,0) und Spanne (2,5–3,0) habe ich nicht geändert, weil das Ereignismodul sie über seine erzeugte Datei `simulation/ereignisse/kennzahlen.json` übernimmt. Die darf in dieser Runde nicht neu erzeugt werden. Empfehlung: Spanne auf 3,0–3,5 anheben und `kennzahlen.json` neu bauen. `pefc15-kyrill-schadholz` (gleiche 3 Mio. fm) ist jetzt umstritten und verweist auf `sturm-2007-kyrill-schadholz-th`. `em-kyrill-schadholz-je-ha-schadflaeche-th` nennt zusätzlich die amtliche Variante (320 m³/ha). `wid-holzeinschlag-th-2007` und `wid-holzeinschlag-th-2004-2006` sind berichtigt. Ihre Werte sind mit der Reihe identisch, die Untergrenze von 2,2 Mio. m³ ist überholt. Kein Wert wurde gelöscht.
+
+### b) Sturmholz 2018
+
+**Widerspruch:** Das Meldewesen nennt für 2018 1.142.000 fm Wurf und Bruch, im Staatswald etwa 617.000 fm [thueringenforst-2019-geschaeftsbericht-2018, PDF-S. 24]; der Geschäftsbericht 2021 nennt für 2018 1.144.831 Fm [thueringenforst-2022-geschaeftsbericht-2021, Tab. 1, PDF-S. 11]. Die Statistik verbucht für 2018 nur 955,7 Wind/Sturm und kein Schnee-/Duftbruchholz. Im Staatswald sind es ohne Insekten 491,1 [destatis-2026-genesis-41261-holzeinschlag, Tabelle 41261-0012; eigene Rechnung]. In allen Jahren 2018–2021 liegt die Statistik 16–27 % unter dem Meldewesen, bei der Fichte 12–23 % darunter (eigene Rechnung).
+
+**Ursache:** Wahrscheinlich die Abgrenzung, aber nicht belegt. Das Meldewesen erfasst angefallenes Schadholz. Die Statistik erfasst das im Kalenderjahr aufgearbeitete Holz ohne Rinde, ohne das, was liegen bleibt oder erst im Folgejahr eingeschlagen wird. Dass die Abweichung jedes Jahr in dieselbe Richtung geht, spricht für einen Unterschied in der Methode und gegen einen Einzelfehler.
+
+**Entscheidung:** `sturm-schnee-schadholz-2018-th`, `em-sturmholz-gesamtwald-reihe-th` und `em-sturmholz-fichte-reihe-th` sind jetzt umstritten, die Anmerkungen nennen beide Quellen und die vermutete Ursache. `sturm-2018-friederike-schadholz-th` (925.000 fm, nur Friederike) bleibt belegt. Der Wert liegt unter der amtlichen Jahresmenge und passt dazu, die Anmerkung nennt die amtliche Zahl. Ob Friederike nach der Statistik die Schwelle von 1 Mio. fm für Großereignisse erreicht, ändert sich nicht: Auch die amtliche Jahresmenge aller Stürme liegt darunter.
+
+### c) Bezugszeitraum 2025
+
+**Widerspruch 1:** `holzeinschlag-th-2025` trug die Bezeichnung „Forstwirtschaftsjahr 2025“. Die amtliche Reihe gilt für das Kalenderjahr. Die Werte (3.148; Staatswald 1.544, Körperschaftswald 396, Privatwald 1.208) sind aber identisch mit 41261-0010/-0011 (Landes- plus Bundeswald 1.544,4).
+
+**Ursache:** Nur die Bezeichnung. Der Holzmarktbericht nennt den Zeitraum „Forstwirtschaftsjahr“, definiert ihn aber als 01.01.–31.12.2025 [bmleh-2026-holzmarktbericht-2025, PDF-S. 3–4].
+
+**Entscheidung:** Bezeichnung berichtigt, `verweis` auf `hs-gesamteinschlag-th-reihe`. Textstelle in `oekonomie/zuwachs-und-nutzung-bwi4.md` angepasst.
+
+**Widerspruch 2:** `em-sturm-2025-th` nennt 51.000 Fm Sturmholz 2025 [tmuenf-2025-waldzustandsbericht-thueringen, PDF-S. 29]. Die Statistik verbucht 162,3 Wind/Sturm für das ganze Kalenderjahr [destatis-2026-genesis-41261-holzeinschlag, Tabelle 41261-0012].
+
+**Ursache:** Der Waldzustandsbericht hat Stand Dezember 2025 und rechnet beim Befall bis Ende September. Der Bezugszeitraum der 51.000 Fm ist im Steckbrief nicht festgehalten. Das Original liegt auf einem für diese Prüfung gesperrten Server und konnte nicht erneut gelesen werden. Vermutlich wurde nur ein Teil des Jahres erfasst, und das Meldewesen zählt anders als die Statistik.
+
+**Entscheidung:** Status umstritten, Anmerkung mit beiden Quellen. Für die Jahresmenge 2025 gilt `schadholz-wind-2025-th` beziehungsweise die hs-Reihe.
+
+**Kein Widerspruch:** `em-buchdrucker-befall-2025-jan-sep-th` (0,438 Mio. Fm stehender Befall, Januar bis September) misst etwas anderes als der Insekten-Schadholzeinschlag 2025 (1.229,8). Die Anmerkung sagt das jetzt. Die Kennzahlen `schadholz-*-2024-th` und `schadholz-*-2025-th` aus der TLS-Tabelle NT000542 stimmen mit der GENESIS-Reihe überein [tls-2026-schadholz-ursachen].
+
+### d) Lizenz des Thüringer Landesamts für Statistik
+
+Die Copyright-Seite des Landesamts (gelesen 20.12.2026) stellt die Inhalte der Website „sofern nicht anders angegeben“ unter CC BY 3.0 DE. Ausgenommen sind Inhalte mit eigenem Copyrightvermerk. Danach:
+- `tls-2026-schadholz-ursachen` und die drei Pressemitteilungen zum Holzeinschlag stehen jetzt auf `cc-by` mit `woertlich-erlaubt`. Sie tragen keinen eigenen Copyrightvermerk.
+- `tls-2026-realsteuervergleich-2025` bleibt `unbekannt`. Der Bericht trägt einen Copyrightvermerk.
+- `tls-2008-holzeinschlag-2007` bleibt `urheberrechtlich-geschuetzt`. Der Bericht liegt in der Statistischen Bibliothek und hat einen Rechtevorbehalt.
+
+**Geänderte Dateien:**
+- Einträge: `klima-schaeden/sturm-schneebruch.md`, `klima-schaeden/ausfallraten-fuer-die-simulation.md`, `ereignisse/ereignis-kyrill-2007.md`, `ereignisse/ereignis-friederike-2018.md`, `waldtypen/fichtenforst-mittelgebirge.md`, `oekonomie/zuwachs-und-nutzung-bwi4.md`.
+- Kennzahlen:
+  - `zahlen/klima-schaeden.json` (`sturm-2007-kyrill-schadholz-th`, `sturm-2018-friederike-schadholz-th`, `sturm-schnee-schadholz-2018-th`);
+  - `zahlen/pefc-thueringen-2015.json` (`pefc15-kyrill-schadholz`);
+  - `zahlen/ereignismodul.json` (`em-kyrill-schadholz-je-ha-schadflaeche-th`, `em-sturmholz-gesamtwald-reihe-th`, `em-sturmholz-fichte-reihe-th`, `em-sturm-2025-th`, `em-buchdrucker-befall-2025-jan-sep-th`);
+  - `zahlen/oekonomie.json` (`holzeinschlag-th-2025`);
+  - `zahlen/widersprueche.json` (`wid-holzeinschlag-th-2007`, `wid-holzeinschlag-th-2004-2006`).
+- Quellen: `quellen/tls-2020-pm-holzeinschlag-2019.md`, `quellen/tls-2024-pm-holzeinschlag-2023.md`, `quellen/tls-2025-pm-holzeinschlag-2024.md`, `quellen/tls-2026-schadholz-ursachen.md`, `quellen/tls-2026-realsteuervergleich-2025.md`, `quellen/tls-2008-holzeinschlag-2007.md`.
+
 ## An den Themenblock Recht abgegeben
 
 Nicht bearbeitet habe ich:
@@ -254,7 +307,8 @@ Nicht bearbeitet habe ich:
 ## Offene Fragen
 
 - Methode und Stand der beiden Wildkatzenzahlen der Nationalparkverwaltung.
-- Herkunft der 2,5 Mio. fm Kyrill-Schadholz.
+- Herkunft der 2,5 Mio. fm Kyrill-Schadholz, und warum beide Angaben von ThüringenForst unter dem amtlichen Sturmholz 2007 liegen.
+- Methodischer Unterschied zwischen dem Meldewesen von ThüringenForst und der Einschlagsstatistik (Sturmholz 2018–2021, vermutlich auch Borkenkäferholz); Bezugszeitraum der 51.000 Fm Sturmholz 2025 im Waldzustandsbericht.
 - Worauf sich die 130 km² für den Hainich beziehen.
 - Warum die Deutschland-Zeile der Ländertabelle von 35 % abweicht.
 - Ob die ReKIS-Titelzahl wirklich den Zeitpunkt 2050 meint (Rückfrage beim TLUBN möglich).

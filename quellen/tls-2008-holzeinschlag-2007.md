@@ -29,3 +29,5 @@ Nutzungsbedingungen laut Impressum (S. 2): Vervielfältigung und unentgeltliche 
 ## Grenzen
 
 Keine Schadholzaufschlüsselung; Mengen in m³ ohne Rinde, nicht direkt mit „fm“-Angaben der Forstverwaltung vergleichbar. Sturmholz aus Kyrill wurde teilweise erst 2008 aufgearbeitet; der Mehreinschlag 2007 ist deshalb nur eine Untergrenze für die Sturmholzmenge, und er enthält auch planmäßige Nutzung.
+
+Prüfung 2026-12-20: Die heutige Copyright-Seite des Landesamts (CC BY 3.0 DE, sofern nicht anders angegeben) gilt für dessen Website. Dieser Bericht liegt in der Statistischen Bibliothek und trägt einen eigenen Copyrightvermerk mit Rechtevorbehalt; die Lizenz bleibt deshalb unverändert. Die Werte für 2007 stehen mit Schadholz nach Ursachen auch in destatis-2026-genesis-41261-holzeinschlag.

@@ -2,9 +2,9 @@
 titel: Sturm Friederike (18. Januar 2018)
 thema: ereignisse
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-20
 geltung: Thüringen
-quellen: [thueringenforst-2019-geschaeftsbericht-2018, thueringenforst-2022-waldschutzinfo-sturm, thueringenforst-2020-geschaeftsbericht-2019]
+quellen: [thueringenforst-2019-geschaeftsbericht-2018, thueringenforst-2022-waldschutzinfo-sturm, thueringenforst-2020-geschaeftsbericht-2019, destatis-2026-genesis-41261-holzeinschlag]
 ---
 
 # Sturm Friederike 2018
@@ -24,6 +24,8 @@ Am 18. Januar 2018 traf der Wintersturm Friederike Thüringen mit Böen bis 137 
 
 - Friederike allein: 925.000 fm [thueringenforst-2022-waldschutzinfo-sturm, S. 2].
 - Alle Sturm- und Schneeschäden 2018 zusammen: 1.142.000 fm (2017: 166.000 fm), 94 % Nadelholz; davon etwa 617.000 fm im Staatswald [thueringenforst-2019-geschaeftsbericht-2018, PDF-S. 24, gedruckt S. 44–45]. Im Vorwort steht „knapp 1,2 Mio. Festmeter Sturmholz“ [thueringenforst-2019-geschaeftsbericht-2018, S. 3].
+- Amtliche Einschlagsstatistik 2018 (Kalenderjahr, alle Eigentumsarten): Schadholz durch Wind/Sturm 955.700 m³ ohne Rinde, Schnee/Duft 0; im Staatswald (Bund und Land) Schadholz aller Ursachen außer Insekten zusammen 491.100 m³ (820.900 minus 329.800; eigene Rechnung). 2019 folgten 216.800 m³ Sturmholz [destatis-2026-genesis-41261-holzeinschlag, Tabelle 41261-0012].
+- Einordnung: Friederike allein (925.000 fm) passt zur amtlichen Jahresmenge. Die Jahressumme des Meldewesens (1.142.000 fm, Staatswald 617.000 fm) liegt dagegen rund 20 % über der amtlichen Jahresmenge, im Staatswald rund 26 % (eigene Rechnung). Wahrscheinlicher Grund, aber nicht belegt: Das Meldewesen erfasst die angefallene Schadholzmenge, die Statistik das im Kalenderjahr aufgearbeitete Holz ohne Rinde; was liegen blieb oder erst 2019 eingeschlagen wurde, fehlt dort. Die Jahressumme ist deshalb als umstritten gekennzeichnet (Kennzahl `sturm-schnee-schadholz-2018-th`, siehe `../widersprueche-aufgeloest.md`, Abschnitt 15).
 - Bundesweite Menge: in den gelesenen Quellen nicht gefunden.
 
 ## Preisfolgen

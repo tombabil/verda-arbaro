@@ -2073,7 +2073,7 @@
   },
   {
     "id": "holzeinschlag-th-2025",
-    "groesse": "Holzeinschlag Thüringen, alle Besitzarten, Forstwirtschaftsjahr 2025",
+    "groesse": "Holzeinschlag Thüringen, alle Besitzarten, Kalenderjahr 2025 (im Bericht „Forstwirtschaftsjahr 2025“, definiert als 01.01.–31.12.2025)",
     "wert": 3.148,
     "einheit": "Mio. m³ o. R.",
     "bezugsjahr": 2025,
@@ -2081,7 +2081,8 @@
     "quelle": "bmleh-2026-holzmarktbericht-2025",
     "fundstelle": "S. 7",
     "status": "belegt",
-    "anmerkung": "Staatswald 1.544, Körperschaftswald 396, Privatwald 1.208 Tsd. m³ o. R.; −44,0 % gegenüber 2024"
+    "anmerkung": "Staatswald 1.544, Körperschaftswald 396, Privatwald 1.208 Tsd. m³ o. R.; −44,0 % gegenüber 2024. Der Holzmarktbericht nennt den Zeitraum „Forstwirtschaftsjahr“, definiert ihn aber als 01.01.–31.12.2025 (PDF-S. 3–4). Werte identisch mit der amtlichen Einschlagsstatistik (destatis-2026-genesis-41261-holzeinschlag, Tabelle 41261-0010/-0011: insgesamt 3.147,7; Landes- plus Bundeswald 1.498,2 + 46,2 = 1.544,4; Körperschaftswald 395,5; Privatwald 1.207,8 Tsd. m³ o. R.); maßgeblich ist hs-gesamteinschlag-th-reihe. Bezeichnung korrigiert 20.12.2026, siehe widersprueche-aufgeloest.md, Abschnitt 15",
+    "verweis": "holzeinschlag-schadholz-thueringen.json#hs-gesamteinschlag-th-reihe"
   },
   {
     "id": "holzpreis-st-fichte-b-1a-2022-2024",

@@ -2,9 +2,9 @@
 titel: Holzzuwachs und Holznutzung laut vierter Bundeswaldinventur (Deutschland und Thüringen)
 thema: oekonomie
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Deutschland und Thüringen, Inventurperiode 2012–2022
-quellen: [bmel-2024-bwi4-broschuere, ffk-gotha-2024-bwi4-thueringen, bmleh-2026-holzmarktbericht-2025, tls-2025-pm-holzeinschlag-2024, albert-2025-ertragstafeln-praxistest, pretzsch-2014-wachstum-beschleunigt]
+quellen: [bmel-2024-bwi4-broschuere, ffk-gotha-2024-bwi4-thueringen, bmleh-2026-holzmarktbericht-2025, tls-2025-pm-holzeinschlag-2024, albert-2025-ertragstafeln-praxistest, pretzsch-2014-wachstum-beschleunigt, destatis-2026-genesis-41261-holzeinschlag]
 ---
 
 # Holzzuwachs und Holznutzung laut vierter Bundeswaldinventur
@@ -53,7 +53,7 @@ Bei der Fichte übersteigen Nutzung und Absterben den Zuwachs um 63 %; ihr Vorra
 | Nutzung Teilperioden | 2012–2017: 6,6 m³/ha/a | 2017–2022: 12,1 m³/ha/a (6,363 Mio. m³/a) | [ffk-gotha-2024-bwi4-thueringen, S. 10] |
 | Vorrat | – | 325 m³/ha, rund 171 Mio. m³ (−18 m³/ha) | [ffk-gotha-2024-bwi4-thueringen, S. 9] |
 
-Nach dem Stichtag ging der Schadholzeinschlag weiter: Thüringen schlug 2024 5,6 Mio. m³ ein, davon 82 % Schadholz [tls-2025-pm-holzeinschlag-2024]; der Holzmarktbericht des Bundes nennt für Thüringen 5,618 Mio. m³ o. R. (2024) und 3,148 Mio. m³ o. R. im Forstwirtschaftsjahr 2025, ein Rückgang um 44 % [bmleh-2026-holzmarktbericht-2025, S. 7]; seit 2023 wurden mehr als 9 Mio. m³ kalamitätsbedingt entnommen [ffk-gotha-2024-bwi4-thueringen, S. 9]. Bundesweit fiel der Einschlag von 83,0 Mio. m³ (2021) auf 57,3 Mio. m³ (2025) [bmleh-2026-holzmarktbericht-2025, S. 4].
+Nach dem Stichtag ging der Schadholzeinschlag weiter: Thüringen schlug 2024 5,6 Mio. m³ ein, davon 82 % Schadholz [tls-2025-pm-holzeinschlag-2024]; der Holzmarktbericht des Bundes nennt für Thüringen 5,618 Mio. m³ o. R. (2024) und 3,148 Mio. m³ o. R. für 2025, ein Rückgang um 44 % [bmleh-2026-holzmarktbericht-2025, S. 7]. Der Bericht nennt den Zeitraum „Forstwirtschaftsjahr“, meint damit aber das Kalenderjahr (01.01.–31.12.2025) [bmleh-2026-holzmarktbericht-2025, PDF-S. 3, Inhaltsverzeichnis]; die Werte stimmen mit der amtlichen Einschlagsstatistik überein [destatis-2026-genesis-41261-holzeinschlag, Tabelle 41261-0010]; seit 2023 wurden mehr als 9 Mio. m³ kalamitätsbedingt entnommen [ffk-gotha-2024-bwi4-thueringen, S. 9]. Bundesweit fiel der Einschlag von 83,0 Mio. m³ (2021) auf 57,3 Mio. m³ (2025) [bmleh-2026-holzmarktbericht-2025, S. 4].
 
 ## Streitpunkte
 

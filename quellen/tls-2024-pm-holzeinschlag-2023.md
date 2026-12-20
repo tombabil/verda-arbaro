@@ -8,8 +8,8 @@ herausgeber: Thüringer Landesamt für Statistik (TLS)
 url: https://statistik.thueringen.de/presse/2024/pr_072_24.pdf
 abgerufen: 2026-12-18
 zugang: frei
-lizenz: unbekannt
-uebernahme: nur-zusammenfassung
+lizenz: cc-by
+uebernahme: woertlich-erlaubt
 verlaesslichkeit: hoch
 ---
 
@@ -25,3 +25,7 @@ Amtliche Holzeinschlagsstatistik Thüringens für 2023, das Rekordjahr beim Scha
 ## Grenzen
 
 Kurzmeldung. Volumen in m³ ohne Rinde.
+
+## Lizenz
+
+Lizenz geprüft am 2026-12-20 an der Copyright-Seite des Landesamts (https://statistik.thueringen.de/amt/copyright.asp): „Sofern nicht anders angegeben, stehen die Inhalte dieser Seite unter der Creative Commons Namensnennung 3.0 Deutschland - CC BY 3.0 DE“. Ausgenommen sind Inhalte mit eigenem Copyrightvermerk; die Pressemitteilung trägt keinen, nur den Satz „Verbreitung der Pressemitteilung mit Quellenangabe erwünscht.“ Daher Lizenz cc-by (CC BY 3.0 DE); Namensnennung: Thüringer Landesamt für Statistik.

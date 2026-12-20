@@ -8,8 +8,8 @@ herausgeber: Thüringer Landesamt für Statistik (TLS), Online-Datenbank
 url: https://statistik.thueringen.de/datenbank/TabAnzeige.asp?tabelle=NT000542||
 abgerufen: 2026-12-18
 zugang: frei
-lizenz: unbekannt
-uebernahme: nur-zusammenfassung
+lizenz: cc-by
+uebernahme: woertlich-erlaubt
 verlaesslichkeit: hoch
 ---
 
@@ -52,3 +52,7 @@ Am 2026-12-19 erneut abgerufen, Jahresansichten 2020–2025 (Ansicht „komplett
 ## Grenzen
 
 Datenbankabfrage, kein Dokument mit Seitenzahlen. Die Tabelle hat auch eine Spalte Schnee/Duft (alle Eigentumsarten 2025: 8,9 Tsd. m³; 2024: 12,7 Tsd. m³). Die früher angegebene Adresse (tabWMAnzeige.asp) meldete bei der Prüfung am 18.12.2026 wiederholt eine Überlastung; die Tabellenansicht TabAnzeige.asp war erreichbar. Die Datenbank ist zeitweise überlastet. Werte vor 2020 nicht aus dieser Tabelle entnommen.
+
+## Lizenz
+
+Lizenz geprüft am 2026-12-20 an der Copyright-Seite des Landesamts (https://statistik.thueringen.de/amt/copyright.asp): „Sofern nicht anders angegeben, stehen die Inhalte dieser Seite unter der Creative Commons Namensnennung 3.0 Deutschland - CC BY 3.0 DE“. Die Tabellenseite NT000542 trägt keinen abweichenden Vermerk. Daher Lizenz cc-by (CC BY 3.0 DE); Namensnennung: Thüringer Landesamt für Statistik. Die längere Reihe ab 2006 mit denselben Werten für 2020–2025 steht in destatis-2026-genesis-41261-holzeinschlag.

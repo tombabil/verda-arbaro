@@ -69,7 +69,7 @@
     "quelle": "tls-2008-holzeinschlag-2007",
     "fundstelle": "S. 4, Tab. 2",
     "status": "belegt",
-    "anmerkung": "Kyrill-Jahr; davon Fichte/Tanne/Douglasie 3.817 Tsd. m³. Schadholz nicht gesondert ausgewiesen"
+    "anmerkung": "Kyrill-Jahr; davon Fichte/Tanne/Douglasie 3.817 Tsd. m³. Im Statistischen Bericht 2007 Schadholz nicht gesondert ausgewiesen; GENESIS-Online weist es aus: Schadholz 2007 3.784,5, davon Wind/Sturm 3.524,1 Tsd. m³ o. R. (hs-schadholz-gesamt-th-reihe, hs-schadholz-wind-th-reihe). Gesamteinschlag identisch mit hs-gesamteinschlag-th-reihe (4.930,7). Ergänzt 20.12.2026"
   },
   {
     "id": "wid-holzeinschlag-th-2004-2006",
@@ -84,7 +84,7 @@
     "quelle": "tls-2008-holzeinschlag-2007",
     "fundstelle": "S. 4, Tab. 2",
     "status": "belegt",
-    "anmerkung": "2004: 2.519, 2005: 2.727, 2006: 2.977 Tsd. m³. Mehreinschlag 2007 gegenüber dem Mittel 2004–2006 rund 2,2 Mio. m³ (eigene Rechnung), Untergrenze für das Kyrill-Sturmholz"
+    "anmerkung": "2004: 2.519, 2005: 2.727, 2006: 2.977 Tsd. m³. Mehreinschlag 2007 gegenüber dem Mittel 2004–2006 rund 2,2 Mio. m³ (eigene Rechnung), Untergrenze für das Kyrill-Sturmholz. Die Untergrenze ist inzwischen durch die amtliche Ursachenstatistik überholt: Wind/Sturm 2007 3.524,1 Tsd. m³ o. R. (hs-schadholz-wind-th-reihe); der Mehreinschlag ist kleiner, weil der übrige Einschlag 2007 auf 1.146,2 Tsd. m³ o. R. sank (4.930,7 minus 3.784,5 Schadholz; eigene Rechnung). Werte 2004–2006 identisch mit hs-gesamteinschlag-th-reihe. Ergänzt 20.12.2026"
   },
   {
     "id": "wid-waldschaeden-kleinpolygone-th",

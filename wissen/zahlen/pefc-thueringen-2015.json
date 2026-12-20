@@ -290,8 +290,9 @@
     "geltung": "Thüringen",
     "quelle": "pefc-thueringen-2015-waldbericht",
     "fundstelle": "S. 41",
-    "status": "belegt",
-    "anmerkung": "zu 90 % Fichte"
+    "status": "umstritten",
+    "anmerkung": "zu 90 % Fichte. Gleiche Angabe wie arenhoevel-2017-fichte-thueringen; maßgeblich ist sturm-2007-kyrill-schadholz-th (klima-schaeden.json). Die amtliche Einschlagsstatistik nennt für 2007 3,524 Mio. m³ o. R. Sturmholz aller Stürme (hs-schadholz-wind-th-reihe), die Waldschutzinformation 3/2022 2,5 Mio. fm. Geprüft 20.12.2026, siehe widersprueche-aufgeloest.md, Abschnitt 15",
+    "verweis": "klima-schaeden.json#sturm-2007-kyrill-schadholz-th"
   },
   {
     "id": "pefc15-sturmholz-2011",
