@@ -26,7 +26,7 @@ Verfahrensregeln der Abschussplanung in Thüringen und die amtlichen Planungsann
 - § 17: Einschätzung des Frühjahrsbestands zum 1. April unter Berücksichtigung von Strecke und Vegetationszustand.
 - § 18 Abs. 2: Zuwachsraten bezogen auf den weiblichen Frühjahrsbestand: Rot-, Dam- und Muffelwild je 75 %, Rehwild 120 %; übliche Jungwildverluste bis zur Jagdzeit sind eingerechnet.
 - § 20: Richtwerte der Abschussgliederung, z. B. Rotwild 40 % Kälber, 15 % Schmaltiere, 25 % Alttiere, 12,5/2,5/5 % Hirsche der Klassen III/II/I; Damwild 40/10/25/15/7/3 %; Muffelwild 40/10/20/10/15/5 %; Rehwild 30 % Kitze, 15 % Schmalrehe, 20 % Ricken, 35 % Böcke.
-- § 21 Abs. 1–2 (geändert, gültig ab 24.07.2026): Außerhalb der Einstandsgebiete ist eine Bewirtschaftung von Rot-, Dam- und Muffelwild nicht erlaubt; Eigenjagdinhaber bzw. Jagdvorstände verantworten die Duldung. Abschuss dort ohne Zahl, männlich zu weiblich und Jungwild im Verhältnis 1 : 4; die untere Jagdbehörde kann abweichen.
+- § 21 Abs. 1 (unverändert) und Abs. 2 (neu gefasst durch Art. 8 Nr. 3 G v. 6.7.2026, gültig ab 24.07.2026): Außerhalb der Einstandsgebiete ist eine Bewirtschaftung von Rot-, Dam- und Muffelwild nicht erlaubt; Eigenjagdinhaber bzw. Jagdvorstände verantworten die Duldung. Abschuss dort ohne Zahl, männlich zu weiblich und Jungwild im Verhältnis 1 : 4; die untere Jagdbehörde kann abweichen.
 - § 14: Fütterung außerhalb der Notzeit unzulässig; Rotwild in Einstandsgebieten darf vom 16.1. bis 31.3. mit Zustimmung des Jagdvorstands bzw. Eigenjagdinhabers gefüttert werden.
 
 ## Grenzen

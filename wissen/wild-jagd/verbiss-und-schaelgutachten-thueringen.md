@@ -46,7 +46,7 @@ Zu Wolf und Luchs zeigen neuere Studien vor allem eine räumliche Verlagerung de
 - Die Leitung liegt beim FFK Gotha. Es setzt geschulte Trupps der Forstämter oder private Dienstleister ein. Waldbesitzer und Jagdpächter können teilnehmen (ebd.).
 - Das Verfahren wurde nach Angabe eines Forstamts 2007 von der obersten Jagdbehörde mit den Verbänden konzipiert und seither nicht verändert [tanna-2022-amtsblatt-02-verbiss-schaelinventur, S. 4].
 
-**Verbissaufnahme** [pefc-thueringen-2015-waldbericht, S. 114, Abschnitt 1.1]:
+**Verbissaufnahme** [pefc-thueringen-2015-waldbericht, S. 113, Abschnitt 1.1]:
 - Nur natürlich angesamte Pflanzen.
 - Aufnahmefläche mindestens 0,3 ha, nicht nahe an Fütterungen.
 - Trakt 50 m × 1 m; alle Pflanzen von 0,2 bis 2 m Höhe werden auf frischen Gipfeltriebverbiss durch Wildwiederkäuer angesprochen.
@@ -71,7 +71,7 @@ Die Verbissprozente werden außer nach Baumartengruppen auch nach der „Funktio
 - Auf einer 100-m-Geraden fünf Probepunkte im Abstand von 20 m mit je zehn Probebäumen (Transektlinienverfahren, in Thüringen seit 1994).
 - „Frisch“ ist die Sommerschäle der letzten Vegetationsperiode und die Winterschäle des unmittelbar zurückliegenden Winters; Altschäle wird getrennt erfasst.
 - Toleranzgrenzen nach Prien (Abschlussbericht 2004). Stufe A heißt innerhalb, B über der Grenze.
-- Probenumfang 2013: 1.444 Punkte mit 71.947 Bäumen, davon 74 % Fichte [pefc-thueringen-2015-waldbericht, S. 116].
+- Probenumfang 2013: 1.444 Punkte mit 71.947 Bäumen, davon 74 % Fichte [pefc-thueringen-2015-waldbericht, S. 115].
 
 **Kreisgutachten.**
 - Die Forstämter bewerten die Inventurdaten kreisweise und beziehen weitere Hinweise ein: Verjüngung auf Schadflächen, wildbezogene Forstschutzmeldungen der letzten zwei Jahre, Verjüngung in Zäunen [uhlstaedt-kirchhasel-2025-amtsblatt-03-verbissinventur, S. 5; thueringenforst-2022-pm-verbiss-schaelinventur].
@@ -113,7 +113,7 @@ Quellen: 2007–2013 [pefc-thueringen-2015-waldbericht, S. 116, Tab. 4.39]; 2016
 
 Für 2007 merkt der Bericht 2015 an, dass auch nicht mehr schälfähige Fichtenbestände aufgenommen wurden. Ab 2010 wurde der Gefährdungszeitraum der Fichte um 20 Jahre verkürzt [pefc-thueringen-2015-waldbericht, S. 116]. 2013 lag die frische Fichtenschäle in Rotwildgebieten bei 5,8 %, die aufgelaufene bei 61,5 % (ebd., Tab. 4.40).
 
-**Bewertungsstufen 2007–2013, Anteil der Aufnahmepunkte (von 100)** [pefc-thueringen-2015-waldbericht, S. 115, Tab. 4.37]:
+**Bewertungsstufen 2007–2013, Anteil der Aufnahmepunkte (von 100)** [pefc-thueringen-2015-waldbericht, S. 114, Tab. 4.37]:
 - A: 59 / 64 / 57
 - B: 33 / 33 / 42
 - C: 8 / 3 / 1
@@ -145,7 +145,7 @@ Für 2007 merkt der Bericht 2015 an, dass auch nicht mehr schälfähige Fichtenb
   - Laubbäume 24,9 %: Eiche 26,8 %, Buche 15,0 %, Ahorn 32,6 %, sonstiges Laubholz niedriger Lebensdauer 43,7 %;
   - Nadelbäume 2,5 %: Fichte 2,0 %, Kiefer 9,2 %, Lärche 20,6 %.
 - Mit Terminaltriebverbiss, ungezäunt und ohne Einzelschutz: Eiche 23,0 %, Buche 11,1 %.
-- Tanne: 0 % bei zu wenigen Pflanzen. Douglasie: 10,2 %, nur Seitentriebe, Fehler ± 177 %.
+- Tanne: kein Verbiss erfasst; Tannen machen nur rund 0,1 % der Pflanzen aus (Fehler ± 63 %). Douglasie: 10,2 %, nur Seitentriebe, Fehler ± 177 %.
 - Schäle (Stämme ab 7 cm BHD, alt und neu): Fichte 33,3 %, Tanne 17,3 %, Douglasie 20,9 %, Buche 6,3 %, alle Baumarten 14,3 %.
 - Vorratsanteil mit Schäle 13,8 % gegen 3,5 % in Deutschland, der höchste Wert aller Länder.
 
@@ -167,11 +167,11 @@ Für 2007 merkt der Bericht 2015 an, dass auch nicht mehr schälfähige Fichtenb
 ## Streitpunkte
 
 **Seit wann?** Drei Angaben stehen nebeneinander:
-- „Seit 1994“ werden Daten im Dreijahresturnus erhoben bzw. das Gutachten erstellt [pefc-thueringen-2015-waldbericht, S. 114; gdi-th-2021-schael-verbissgutachten-opendata; uhlstaedt-kirchhasel-2025-amtsblatt-03-verbissinventur, S. 4].
+- „Seit 1994“ werden Daten im Dreijahresturnus erhoben bzw. das Gutachten erstellt [pefc-thueringen-2015-waldbericht, S. 113; gdi-th-2021-schael-verbissgutachten-opendata; uhlstaedt-kirchhasel-2025-amtsblatt-03-verbissinventur, S. 4].
 - Das heutige Verfahren wurde 2007 konzipiert; 2022 lief die sechste Inventur [tanna-2022-amtsblatt-02-verbiss-schaelinventur, S. 3–4].
 - „Seit 2010“ [thueringenforst-2022-pm-verbiss-schaelinventur].
 
-Vereinbar sind die ersten beiden: Das Schältransekt wird seit 1994 verwendet, das Rasterverfahren seit 2007 (2007, 2010, 2013, 2016, 2019, 2022 = sechs Inventuren). Die Angabe „seit 2010“ passt zu keiner Quelle.
+Vereinbar sind die ersten beiden: Das Schältransekt wird seit 1994 verwendet, das Rasterverfahren seit 2007 (2007, 2010, 2013, 2016, 2019, 2022 = sechs Inventuren). Die Angabe „seit 2010“ passt zu keiner Quelle. Für „seit 1994“ spricht auch die veröffentlichte Reihe der frischen Fichtenschäle mit Inventuren 1994/95, 1998 und 2001; der Abstand von 2001 bis 2007 betrug allerdings sechs Jahre [pefc-thueringen-2015-waldbericht, S. 117, Tab. 4.41].
 
 **Was kostete das Gutachten?**
 - Gesetzentwurf: bis zu 1,25 Mio. € brutto alle drei Jahre, also bis zu rund 0,42 Mio. € im Jahr [tlt-2025-drs-8-2002-haushaltsbegleitgesetz, S. 6].

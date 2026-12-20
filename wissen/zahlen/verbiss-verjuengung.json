@@ -1,7 +1,7 @@
 [
   {
     "id": "vb-dw-rehindex-median-ch",
-    "groesse": "Rehwild-Dichteindex (erlegte und tot gefundene Rehe je km² Wald und Jahr), Median der 49 Schweizer Indikatorflächen",
+    "groesse": "Rehwild-Dichteindex (erlegte und tot gefundene Rehe je km² Wald und Jahr), Median über 379 Beobachtungen (Indikatorfläche × Jahr) der Schweizer Indikatorflächen",
     "wert": 9,
     "einheit": "Stück/km² Wald/Jahr",
     "bezugsjahr": 2011,
@@ -9,7 +9,7 @@
     "quelle": "kupferschmid-2020-ungulatendichte-verbisswahrscheinlichkeit",
     "fundstelle": "Tab. A1",
     "status": "belegt",
-    "anmerkung": "Quartile 6 und 14, Spanne 0–24; entspricht Stück je 100 ha Wald und Jahr; Strecke plus Fallwild, nicht Bestand. Bezugszeitraum 1995–2011."
+    "anmerkung": "Quartile 6 und 14, Spanne 0–24; entspricht Stück je 100 ha Wald und Jahr; Strecke plus Fallwild, nicht Bestand. Bezugszeitraum 1995–2011. geprüft am 20.12.2026: Tab. A1 bezieht den Median auf N = 379 Beobachtungen (Fläche × Jahr), nicht auf 49 Flächenmittel; Maximum in Tab. A1 24, im Text (Abschnitt 3.1) bis 27,5 Stück/km² Wald und Jahr."
   },
   {
     "id": "vb-dw-reh-steilanstieg-schwelle",
@@ -69,7 +69,11 @@
     "quelle": "kupferschmid-2020-ungulatendichte-verbisswahrscheinlichkeit",
     "fundstelle": "Abb. 5; eigene Rechnung ln(0,235/0,205)/ln(18/2)",
     "status": "schaetzung",
-    "anmerkung": "Eigene Rechnung aus abgelesenen Werten, ≈ 0,06. Zum Vergleich: p = 1 − exp(−λB) hat bei kleinem p eine Elastizität nahe 1."
+    "anmerkung": "Eigene Rechnung aus abgelesenen Werten, ≈ 0,06. Zum Vergleich: p = 1 − exp(−λB) hat bei kleinem p eine Elastizität nahe 1. geprüft am 20.12.2026: Rechnung bestätigt (0,062). Empfindlich gegenüber dem Endpunkt: Ablesung 2→15 ergibt 0,047, 2→18 ergibt 0,083, weil 18 schon im Steilstück liegt. Im Teilbild UDI (Huftier-Dichteindex aller Arten) steigt die Wahrscheinlichkeit von etwa 0,18 (UDI 1) auf 0,26 (UDI 4,5), Elastizität ≈ 0,24. Randeffekte eines Random Forest sind keine Strukturelastizität: korrelierte Größen teilen sich den Effekt, die Kurven werden gedämpft. Spanne 0,04–0,25 als Unsicherheitsbereich; nur Tanne, Index aus Strecke und Fallwild, keine Dichte.",
+    "spanne": [
+      0.04,
+      0.25
+    ]
   },
   {
     "id": "vb-dw-verbiss-41-70cm-eiche",
@@ -201,7 +205,7 @@
     "quelle": "kupferschmid-2020-ungulatendichte-verbisswahrscheinlichkeit",
     "fundstelle": "Abschnitt 3.4, Abb. S15",
     "status": "belegt",
-    "anmerkung": "Mindestens 10 %; ob relativ oder in Prozentpunkten, bleibt im Text offen. Autoren schließen nicht aus, dass Rehe in Mehrartengebieten mehr verbeißen."
+    "anmerkung": "Mindestens 10 %; ob relativ oder in Prozentpunkten, bleibt im Text offen. Autoren schließen nicht aus, dass Rehe in Mehrartengebieten mehr verbeißen. geprüft am 20.12.2026: Der Text (3.4) bezieht die ≥ 10 % auf den Unterschied zwischen „nur Reh“ und „wenige weitere Tiere“ (Rot und Gams zusammen unter 5 % des Rehs). In Abb. 5 (Tanne) liegt Kategorie 1 bei etwa 0,24, Kategorie 2 (Rot und Gams ≥ 5 %) bei 0,22 und nur Reh bei 0,21; das spricht für relativ (0,21→0,24 ≈ +14 %), aber nicht für einen mit dem Rot- und Gamsanteil wachsenden Zuschlag."
   },
   {
     "id": "vb-dw-boedeker-edellaub-unter-7",
@@ -462,7 +466,7 @@
     "quelle": "frank-2019-buche-verbisssimulation",
     "fundstelle": "Tab. 3 (H16: 118,1 gegen 135,6 cm)",
     "status": "belegt",
-    "anmerkung": "Absoluter Rückstand 17,5 cm, etwa so viel wie abgeschnitten (14,7 cm); entspricht rund 0,3–0,5 Jahreszuwächsen (eigene Rechnung)."
+    "anmerkung": "Absoluter Rückstand 17,5 cm, etwa so viel wie abgeschnitten (14,7 cm); entspricht rund 0,3–0,5 Jahreszuwächsen (eigene Rechnung). geprüft am 20.12.2026: Nachgerechnet: 17,5 cm entsprechen 0,39 (Zuwachs Kontrolle 2016: 45,0 cm) bis 0,53 (2015: 33,3 cm) Jahreszuwächsen, also rund 0,4–0,5. Die 14,7 cm sind der Abstand der behandelten Höhe (HaT14) zur Kontrolle."
   },
   {
     "id": "vb-dw-buche-hoehenverlust-leichtschnitt",
@@ -497,8 +501,8 @@
     "geltung": "Schweiz (Jura, Weidewald 1.200 m)",
     "quelle": "vandenberghe-2008-verbisssimulation-weidewald",
     "fundstelle": "Ergebnisse S. 418, Tab. 2",
-    "status": "belegt",
-    "anmerkung": "signifikant nur unter Schatten; Pflanzen 1–3 Jahre, 13–19 cm; ob relativ oder in Prozentpunkten, nicht angegeben; Rinderverbiss nachgeahmt."
+    "status": "schaetzung",
+    "anmerkung": "signifikant nur unter Schatten; Pflanzen 1–3 Jahre, 13–19 cm; ob relativ oder in Prozentpunkten, nicht angegeben; Rinderverbiss nachgeahmt. geprüft am 20.12.2026: Volltext nicht prüfbar (Zugangssperren bei Verlag und Repositorien); Status bis zur Prüfung auf Schätzung gesetzt."
   },
   {
     "id": "vb-dw-ueberleben-minus-einmalschnitt-buche",
@@ -509,8 +513,8 @@
     "geltung": "Schweiz (Jura, Weidewald 1.200 m)",
     "quelle": "vandenberghe-2008-verbisssimulation-weidewald",
     "fundstelle": "Ergebnisse S. 418, Tab. 2",
-    "status": "belegt",
-    "anmerkung": "nicht signifikant; Pflanzen 1–3 Jahre, 13–19 cm; ob relativ oder in Prozentpunkten, nicht angegeben; Rinderverbiss nachgeahmt."
+    "status": "schaetzung",
+    "anmerkung": "nicht signifikant; Pflanzen 1–3 Jahre, 13–19 cm; ob relativ oder in Prozentpunkten, nicht angegeben; Rinderverbiss nachgeahmt. geprüft am 20.12.2026: Volltext nicht prüfbar (Zugangssperren bei Verlag und Repositorien); Status bis zur Prüfung auf Schätzung gesetzt."
   },
   {
     "id": "vb-dw-ueberleben-minus-einmalschnitt-tanne",
@@ -521,8 +525,8 @@
     "geltung": "Schweiz (Jura, Weidewald 1.200 m)",
     "quelle": "vandenberghe-2008-verbisssimulation-weidewald",
     "fundstelle": "Ergebnisse S. 418, Tab. 2",
-    "status": "belegt",
-    "anmerkung": "nicht signifikant; Pflanzen 1–3 Jahre, 13–19 cm; ob relativ oder in Prozentpunkten, nicht angegeben; Rinderverbiss nachgeahmt."
+    "status": "schaetzung",
+    "anmerkung": "nicht signifikant; Pflanzen 1–3 Jahre, 13–19 cm; ob relativ oder in Prozentpunkten, nicht angegeben; Rinderverbiss nachgeahmt. geprüft am 20.12.2026: Volltext nicht prüfbar (Zugangssperren bei Verlag und Repositorien); Status bis zur Prüfung auf Schätzung gesetzt."
   },
   {
     "id": "vb-dw-ueberleben-minus-einmalschnitt-fichte",
@@ -533,8 +537,8 @@
     "geltung": "Schweiz (Jura, Weidewald 1.200 m)",
     "quelle": "vandenberghe-2008-verbisssimulation-weidewald",
     "fundstelle": "Ergebnisse S. 418, Tab. 2",
-    "status": "belegt",
-    "anmerkung": "signifikant; Pflanzen 1–3 Jahre, 13–19 cm; ob relativ oder in Prozentpunkten, nicht angegeben; Rinderverbiss nachgeahmt."
+    "status": "schaetzung",
+    "anmerkung": "signifikant; Pflanzen 1–3 Jahre, 13–19 cm; ob relativ oder in Prozentpunkten, nicht angegeben; Rinderverbiss nachgeahmt. geprüft am 20.12.2026: Volltext nicht prüfbar (Zugangssperren bei Verlag und Repositorien); Status bis zur Prüfung auf Schätzung gesetzt."
   },
   {
     "id": "vb-dw-meta-eiche-anzahl",
@@ -608,8 +612,8 @@
     "geltung": "Niederlande, arme Sandböden",
     "quelle": "ramirez-2019-ungulaten-langzeit-veluwe",
     "fundstelle": "Zusammenfassung; Methoden",
-    "status": "belegt",
-    "anmerkung": "Rot-, Reh- und Schwarzwild zusammen; Zählung 1998."
+    "status": "schaetzung",
+    "anmerkung": "Reh-, Dam-, Rot- und Schwarzwild zusammen; Zählung 1998. geprüft am 20.12.2026: Wert bestätigt, aber nur nach Kuiters & Slim (2002) zitiert; die Quelle nennt Reh, Damhirsch, Rothirsch und Wildschwein (bisher fehlte Damwild)."
   },
   {
     "id": "vb-dw-veluwe-artenzahl-zaun",
@@ -671,8 +675,8 @@
     "geltung": "Schweiz, montane Stufe, ungünstige Standorte",
     "quelle": "bafu-2010-wald-wild-grundlagen",
     "fundstelle": "S. 83, Tab. 4-3",
-    "status": "umstritten",
-    "anmerkung": "Nach Eiberle & Nigg (1987), Original wegen Zugangssperre nicht gelesen; Ammer et al. 2010 (S. 142, Tab. 8) schreiben dieselben Werte Rüegg & Nigg (2003) zu. Die WSL nennt sie nur Richtwerte (abegg-2021-lfi4-wildverbiss, S. 20–21); bei gutem Licht vermutlich höher (S. 83). Österreichisches WEM nutzt pauschal 15/30 %."
+    "status": "schaetzung",
+    "anmerkung": "Nach Eiberle & Nigg (1987), Original wegen Zugangssperre nicht gelesen; Ammer et al. 2010 (S. 142, Tab. 8) schreiben dieselben Werte Rüegg & Nigg (2003) zu. Die WSL nennt sie nur Richtwerte (abegg-2021-lfi4-wildverbiss, S. 20–21); bei gutem Licht vermutlich höher (S. 83). Österreichisches WEM nutzt pauschal 15/30 %. geprüft am 20.12.2026: Wert in BAFU 2010 (S. 83), WSL (Abegg et al. 2021, S. 20–21, „landesweite Richtwerte“) und Ammer et al. 2010 (S. 142) gleich; Original weiter ungelesen. Der vermeintliche Widerspruch 9 gegen 15 % ist keiner: 15 % ist die pauschale WEM-Grenze (Pflanzen über 30 cm, alle Arten), kein Eiberle-Grenzwert. Status daher Schätzung statt umstritten."
   },
   {
     "id": "vb-ba-grenzwert-verbissintensitaet-fichte",
@@ -683,8 +687,8 @@
     "geltung": "Schweiz, montane Stufe, ungünstige Standorte",
     "quelle": "bafu-2010-wald-wild-grundlagen",
     "fundstelle": "S. 83, Tab. 4-3",
-    "status": "umstritten",
-    "anmerkung": "Nach Eiberle & Nigg (1987), Original wegen Zugangssperre nicht gelesen; Ammer et al. 2010 (S. 142, Tab. 8) schreiben dieselben Werte Rüegg & Nigg (2003) zu. Die WSL nennt sie nur Richtwerte (abegg-2021-lfi4-wildverbiss, S. 20–21); bei gutem Licht vermutlich höher (S. 83). Österreichisches WEM nutzt pauschal 15/30 %."
+    "status": "schaetzung",
+    "anmerkung": "Nach Eiberle & Nigg (1987), Original wegen Zugangssperre nicht gelesen; Ammer et al. 2010 (S. 142, Tab. 8) schreiben dieselben Werte Rüegg & Nigg (2003) zu. Die WSL nennt sie nur Richtwerte (abegg-2021-lfi4-wildverbiss, S. 20–21); bei gutem Licht vermutlich höher (S. 83). Österreichisches WEM nutzt pauschal 15/30 %. geprüft am 20.12.2026: Wert in BAFU 2010 (S. 83), WSL (Abegg et al. 2021, S. 20–21, „landesweite Richtwerte“) und Ammer et al. 2010 (S. 142) gleich; Original weiter ungelesen. Der vermeintliche Widerspruch 9 gegen 15 % ist keiner: 15 % ist die pauschale WEM-Grenze (Pflanzen über 30 cm, alle Arten), kein Eiberle-Grenzwert. Status daher Schätzung statt umstritten."
   },
   {
     "id": "vb-ba-grenzwert-verbissintensitaet-waldfoehre",
@@ -695,8 +699,8 @@
     "geltung": "Schweiz, montane Stufe, ungünstige Standorte",
     "quelle": "bafu-2010-wald-wild-grundlagen",
     "fundstelle": "S. 83, Tab. 4-3",
-    "status": "umstritten",
-    "anmerkung": "Nach Eiberle & Nigg (1987), Original wegen Zugangssperre nicht gelesen; Ammer et al. 2010 (S. 142, Tab. 8) schreiben dieselben Werte Rüegg & Nigg (2003) zu. Die WSL nennt sie nur Richtwerte (abegg-2021-lfi4-wildverbiss, S. 20–21); bei gutem Licht vermutlich höher (S. 83). Österreichisches WEM nutzt pauschal 15/30 %."
+    "status": "schaetzung",
+    "anmerkung": "Nach Eiberle & Nigg (1987), Original wegen Zugangssperre nicht gelesen; Ammer et al. 2010 (S. 142, Tab. 8) schreiben dieselben Werte Rüegg & Nigg (2003) zu. Die WSL nennt sie nur Richtwerte (abegg-2021-lfi4-wildverbiss, S. 20–21); bei gutem Licht vermutlich höher (S. 83). Österreichisches WEM nutzt pauschal 15/30 %. geprüft am 20.12.2026: Wert in BAFU 2010 (S. 83), WSL (Abegg et al. 2021, S. 20–21, „landesweite Richtwerte“) und Ammer et al. 2010 (S. 142) gleich; Original weiter ungelesen. Der vermeintliche Widerspruch 9 gegen 15 % ist keiner: 15 % ist die pauschale WEM-Grenze (Pflanzen über 30 cm, alle Arten), kein Eiberle-Grenzwert. Status daher Schätzung statt umstritten."
   },
   {
     "id": "vb-ba-grenzwert-verbissintensitaet-laerche",
@@ -707,8 +711,8 @@
     "geltung": "Schweiz, montane Stufe, ungünstige Standorte",
     "quelle": "bafu-2010-wald-wild-grundlagen",
     "fundstelle": "S. 83, Tab. 4-3",
-    "status": "umstritten",
-    "anmerkung": "Nach Eiberle & Nigg (1987), Original wegen Zugangssperre nicht gelesen; Ammer et al. 2010 (S. 142, Tab. 8) schreiben dieselben Werte Rüegg & Nigg (2003) zu. Die WSL nennt sie nur Richtwerte (abegg-2021-lfi4-wildverbiss, S. 20–21); bei gutem Licht vermutlich höher (S. 83). Österreichisches WEM nutzt pauschal 15/30 %."
+    "status": "schaetzung",
+    "anmerkung": "Nach Eiberle & Nigg (1987), Original wegen Zugangssperre nicht gelesen; Ammer et al. 2010 (S. 142, Tab. 8) schreiben dieselben Werte Rüegg & Nigg (2003) zu. Die WSL nennt sie nur Richtwerte (abegg-2021-lfi4-wildverbiss, S. 20–21); bei gutem Licht vermutlich höher (S. 83). Österreichisches WEM nutzt pauschal 15/30 %. geprüft am 20.12.2026: Wert in BAFU 2010 (S. 83), WSL (Abegg et al. 2021, S. 20–21, „landesweite Richtwerte“) und Ammer et al. 2010 (S. 142) gleich; Original weiter ungelesen. Der vermeintliche Widerspruch 9 gegen 15 % ist keiner: 15 % ist die pauschale WEM-Grenze (Pflanzen über 30 cm, alle Arten), kein Eiberle-Grenzwert. Status daher Schätzung statt umstritten."
   },
   {
     "id": "vb-ba-grenzwert-verbissintensitaet-bergahorn",
@@ -719,8 +723,8 @@
     "geltung": "Schweiz, montane Stufe, ungünstige Standorte",
     "quelle": "bafu-2010-wald-wild-grundlagen",
     "fundstelle": "S. 83, Tab. 4-3",
-    "status": "umstritten",
-    "anmerkung": "Nach Eiberle & Nigg (1987), Original wegen Zugangssperre nicht gelesen; Ammer et al. 2010 (S. 142, Tab. 8) schreiben dieselben Werte Rüegg & Nigg (2003) zu. Die WSL nennt sie nur Richtwerte (abegg-2021-lfi4-wildverbiss, S. 20–21); bei gutem Licht vermutlich höher (S. 83). Österreichisches WEM nutzt pauschal 15/30 %."
+    "status": "schaetzung",
+    "anmerkung": "Nach Eiberle & Nigg (1987), Original wegen Zugangssperre nicht gelesen; Ammer et al. 2010 (S. 142, Tab. 8) schreiben dieselben Werte Rüegg & Nigg (2003) zu. Die WSL nennt sie nur Richtwerte (abegg-2021-lfi4-wildverbiss, S. 20–21); bei gutem Licht vermutlich höher (S. 83). Österreichisches WEM nutzt pauschal 15/30 %. geprüft am 20.12.2026: Wert in BAFU 2010 (S. 83), WSL (Abegg et al. 2021, S. 20–21, „landesweite Richtwerte“) und Ammer et al. 2010 (S. 142) gleich; Original weiter ungelesen. Der vermeintliche Widerspruch 9 gegen 15 % ist keiner: 15 % ist die pauschale WEM-Grenze (Pflanzen über 30 cm, alle Arten), kein Eiberle-Grenzwert. Status daher Schätzung statt umstritten."
   },
   {
     "id": "vb-ba-grenzwert-verbissintensitaet-esche",
@@ -731,8 +735,8 @@
     "geltung": "Schweiz, montane Stufe, ungünstige Standorte",
     "quelle": "bafu-2010-wald-wild-grundlagen",
     "fundstelle": "S. 83, Tab. 4-3",
-    "status": "umstritten",
-    "anmerkung": "Nach Eiberle & Nigg (1987), Original wegen Zugangssperre nicht gelesen; Ammer et al. 2010 (S. 142, Tab. 8) schreiben dieselben Werte Rüegg & Nigg (2003) zu. Die WSL nennt sie nur Richtwerte (abegg-2021-lfi4-wildverbiss, S. 20–21); bei gutem Licht vermutlich höher (S. 83). Österreichisches WEM nutzt pauschal 15/30 %."
+    "status": "schaetzung",
+    "anmerkung": "Nach Eiberle & Nigg (1987), Original wegen Zugangssperre nicht gelesen; Ammer et al. 2010 (S. 142, Tab. 8) schreiben dieselben Werte Rüegg & Nigg (2003) zu. Die WSL nennt sie nur Richtwerte (abegg-2021-lfi4-wildverbiss, S. 20–21); bei gutem Licht vermutlich höher (S. 83). Österreichisches WEM nutzt pauschal 15/30 %. geprüft am 20.12.2026: Wert in BAFU 2010 (S. 83), WSL (Abegg et al. 2021, S. 20–21, „landesweite Richtwerte“) und Ammer et al. 2010 (S. 142) gleich; Original weiter ungelesen. Der vermeintliche Widerspruch 9 gegen 15 % ist keiner: 15 % ist die pauschale WEM-Grenze (Pflanzen über 30 cm, alle Arten), kein Eiberle-Grenzwert. Status daher Schätzung statt umstritten."
   },
   {
     "id": "vb-ba-grenzwert-tanne-standortspanne",
@@ -1162,9 +1166,9 @@
     "bezugsjahr": 2013,
     "geltung": "Österreich",
     "quelle": "schodterer-2013-wem-steiermark",
-    "fundstelle": "S. 5",
+    "fundstelle": "S. 4 (PDF-Seite 5)",
     "status": "belegt",
-    "anmerkung": "Nur angewandt, wenn der Soll-Ist-Vergleich der Verjüngung negativ ausfällt; der BFW selbst nennt die Werte „eher moderat“ (schodterer-2010-wem-interpretation, S. 12–13)."
+    "anmerkung": "Nur angewandt, wenn der Soll-Ist-Vergleich der Verjüngung negativ ausfällt; der BFW selbst nennt die Werte „eher moderat“ (schodterer-2010-wem-interpretation, S. 12–13). geprüft am 20.12.2026: Wert bestätigt; gedruckte Seitenzahl 4, PDF-Seite 5."
   },
   {
     "id": "vb-ba-wem-schwelle-10-30cm",
@@ -1177,9 +1181,9 @@
     "bezugsjahr": 2013,
     "geltung": "Österreich",
     "quelle": "schodterer-2013-wem-steiermark",
-    "fundstelle": "S. 5",
+    "fundstelle": "S. 4 (PDF-Seite 5)",
     "status": "belegt",
-    "anmerkung": "Wie vb-ba-wem-schwelle-ueber-30cm."
+    "anmerkung": "Wie vb-ba-wem-schwelle-ueber-30cm. geprüft am 20.12.2026: Wert bestätigt; gedruckte Seitenzahl 4, PDF-Seite 5."
   },
   {
     "id": "vb-ba-bafu-sollwert-ohne-schutz-flaeche",
@@ -1213,9 +1217,9 @@
     "bezugsjahr": 2010,
     "geltung": "Schweiz",
     "quelle": "bafu-2010-vollzugshilfe-wald-wild",
-    "fundstelle": "S. 14",
+    "fundstelle": "S. 15",
     "status": "belegt",
-    "anmerkung": "Gilt bei mindestens 20 % Schutzwaldanteil; sonst 25 % der Waldfläche des Wildraums."
+    "anmerkung": "Gilt bei mindestens 20 % Schutzwaldanteil; sonst 25 % der Waldfläche des Wildraums. geprüft am 20.12.2026: Wert bestätigt, Seite 15 statt 14."
   },
   {
     "id": "vb-st-vegetationsgutachten-kosten",
@@ -1709,8 +1713,8 @@
     "geltung": "Bayern, BWI 2022",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
     "fundstelle": "Tabelle tree, bwi2022",
-    "status": "belegt",
-    "anmerkung": "Eigene Auswertung der BWI-Rohdaten (CC BY-SA 4.0): lebende Probebäume ab 7 cm BHD (Kennziffer 0/1), Gewicht je Probebaum 1/BHD² (Stammzahlanteil aus Winkelzählprobe ZF 4), alle Traktecken gleich gewichtet. Methodenprobe: Sachsen BWI 2002 Fichte 32,6 % gegen amtlich 31,6 % (lfp-sachsen-2004-bwi2-stammschaeden)."
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung der BWI-Rohdaten (CC BY-SA 4.0): lebende Probebäume ab 7 cm BHD (Kennziffer 0/1), Gewicht je Probebaum 1/BHD² (Stammzahlanteil aus Winkelzählprobe ZF 4), alle Traktecken gleich gewichtet. Methodenprobe: Sachsen BWI 2002 Fichte 32,6 % gegen amtlich 31,6 % (lfp-sachsen-2004-bwi2-stammschaeden). geprüft am 20.12.2026: Wert reproduziert; Bayern hat jedoch regional ein verdichtetes Traktnetz, die gleiche Gewichtung aller Traktecken ist dort nicht flächenrepräsentativ. Nur mit dem gleichmäßigen 16-km²-Grundnetz ergeben sich 4,9 %."
   },
   {
     "id": "vb-sc-bwi-ni-fichte-schaele-gesamt-2022",
@@ -1721,8 +1725,12 @@
     "geltung": "Niedersachsen, BWI 2022",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
     "fundstelle": "Tabelle tree, bwi2022",
-    "status": "belegt",
-    "anmerkung": "Eigene Auswertung der BWI-Rohdaten (CC BY-SA 4.0): lebende Probebäume ab 7 cm BHD (Kennziffer 0/1), Gewicht je Probebaum 1/BHD² (Stammzahlanteil aus Winkelzählprobe ZF 4), alle Traktecken gleich gewichtet. Methodenprobe: Sachsen BWI 2002 Fichte 32,6 % gegen amtlich 31,6 % (lfp-sachsen-2004-bwi2-stammschaeden)."
+    "status": "schaetzung",
+    "anmerkung": "Eigene Auswertung der BWI-Rohdaten (CC BY-SA 4.0): lebende Probebäume ab 7 cm BHD (Kennziffer 0/1), Gewicht je Probebaum 1/BHD² (Stammzahlanteil aus Winkelzählprobe ZF 4), alle Traktecken gleich gewichtet. Methodenprobe: Sachsen BWI 2002 Fichte 32,6 % gegen amtlich 31,6 % (lfp-sachsen-2004-bwi2-stammschaeden). geprüft am 20.12.2026: Niedersachsen hat regional ein verdichtetes Traktnetz; mit allen Traktecken gleich gewichtet 21,4 %, nur mit dem gleichmäßigen 16-km²-Grundnetz 25,3 %. Der Wert ist daher nur als Spanne belastbar.",
+    "spanne": [
+      21.4,
+      25.3
+    ]
   },
   {
     "id": "vb-sc-at-schaele-grundflaeche",
@@ -1839,14 +1847,14 @@
   {
     "id": "vb-sc-harz-schnee-faktor",
     "groesse": "Schälrisiko bei über 150 mm mittlerer Schneehöhe gegenüber höchstens 60 mm",
-    "wert": 8,
+    "wert": 2.3,
     "einheit": "Faktor (Odds)",
     "bezugsjahr": 2008,
     "geltung": "Westharz",
     "quelle": "kiffner-2008-schaele-harz",
-    "fundstelle": "Abschnitt 3.2",
+    "fundstelle": "Abschnitt 3.2, Tab. 2",
     "status": "belegt",
-    "anmerkung": "61–150 mm etwa 6fach; Hanglage über 50 % etwa 8fach, 21–50 % etwa 4fach; Bestandesinneres etwa 2fach gegenüber Rand"
+    "anmerkung": "61–150 mm etwa 6fach; Hanglage über 50 % etwa 8fach, 21–50 % etwa 4fach; Bestandesinneres etwa 2fach gegenüber Rand geprüft am 20.12.2026: Der Text in Abschnitt 3.2 nennt etwa achtfach, Tab. 2 gibt für über 150 mm Schnee aber ein Odds Ratio von 2,26 (95 %-KI 1,20–4,25), für 61–150 mm 1,56 (nicht signifikant), für Hang über 50 % 2,48, für 21–50 % 1,25 (nicht signifikant), für das Bestandesinnere 2,15. Die Textfaktoren 4, 6 und 8 widersprechen der Tabelle; übernommen ist der Tabellenwert."
   },
   {
     "id": "vb-sc-harz-rotwildstrecke",
@@ -2154,15 +2162,15 @@
   },
   {
     "id": "vb-sc-th-schaele-kumulativ-check",
-    "groesse": "Rechnerisch aufgelaufener Anteil geschälter Fichten nach 20 schälfähigen Jahren bei 5,2 % neuer Schäle je Jahr",
-    "wert": 65.6,
+    "groesse": "Rechnerisch aufgelaufener Anteil geschälter Fichten in 10- bis 40-jährigen Beständen der Rotwildgebiete bei 5,8 % neuer Schäle je Jahr (mittlere Gefährdungsdauer 15 Jahre)",
+    "wert": 59.2,
     "einheit": "%",
     "bezugsjahr": 2013,
     "geltung": "Thüringen, Rotwildgebiete (Plausibilitätsrechnung)",
     "quelle": "pefc-thueringen-2015-waldbericht",
-    "fundstelle": "S. 116, Tab. 4.39–4.40 (Eingangswerte); eigene Rechnung 1 − 0,948^20",
+    "fundstelle": "S. 115 (Verfahren), S. 116, Tab. 4.40 (Eingangswerte, Altersrahmen 10–40 Jahre); eigene Rechnung 1 − 0,942^15",
     "status": "schaetzung",
-    "anmerkung": "Ergebnis 65,6 % gegenüber gemessenen 61,5 % aufgelaufen in Rotwildgebieten; stützt die Lesart als Jahresrate in schälfähigen Beständen. Die Dauer von 20 Jahren folgt der Spanne bis 40 Jahre (hmulv-2008-erlass-schaelschadensaufnahme)."
+    "anmerkung": "Ergebnis 65,6 % gegenüber gemessenen 61,5 % aufgelaufen in Rotwildgebieten; stützt die Lesart als Jahresrate in schälfähigen Beständen. Die Dauer von 20 Jahren folgt der Spanne bis 40 Jahre (hmulv-2008-erlass-schaelschadensaufnahme). geprüft am 20.12.2026: Die bisherige Rechnung paarte den Landeswert 5,2 % (alle Gebiete) mit dem aufgelaufenen Wert der Rotwildgebiete (61,5 %) und setzte 20 Jahre nach dem hessischen Erlass an. Laut Tab. 4.40 gehören zu 61,5 % frische 5,8 %, zu 5,2 % aufgelaufene 54,8 %; das aufgelaufene Schälprozent bezieht sich auf alle 10- bis 40-jährigen Fichtenbestände, bei gleichmäßiger Altersverteilung also auf im Mittel 15 Gefährdungsjahre. Neu: Rotwildgebiete 1 − 0,942^15 = 59,2 % gegen gemessen 61,5 %; alle Gebiete 1 − 0,948^15 = 55,1 % gegen 54,8 %. Als Dreijahresrate gelesen ergäben sich nur rund 26 % bzw. 23 %. Annahmen: gleichmäßige Altersverteilung, über Jahrzehnte gleiche Rate, keine bevorzugte Entnahme geschälter Bäume. Die Inventur zählt nach S. 115 Sommerschäle der letzten Vegetationsperiode und Winterschäle des letzten Winters, also eine Jahresrate."
   },
   {
     "id": "vb-fe-by-anteil-verbisshoehe",
@@ -2379,7 +2387,7 @@
     "quelle": "lwf-2022-merkblatt-40-wuchshilfen",
     "fundstelle": "Abschnitt „Kosten von Wuchshüllen“, Annahmen neben der Tabelle",
     "status": "belegt",
-    "anmerkung": "Kalkulationsstand 11/2022; Bestandteile Material Zaun 3, Metallpfosten 3, Aufbau 4,50, Unterhalt 1,50 je 5 Jahre, Entsorgung 2,50 €/lfm; Lohn 40 €/h; Standdauer 5 Jahre (wi-zaun-standdauer). Annahmen einer Versuchsanstalt, keine Marktpreiserhebung."
+    "anmerkung": "Kalkulationsstand 11/2022; Bestandteile Material Zaun 3, Metallpfosten 3, Aufbau 4,50, Unterhalt 1,50 je 5 Jahre, Entsorgung 2,50 €/lfm; Lohn 40 €/h; Standdauer 5 Jahre (wi-zaun-standdauer). Annahmen einer Versuchsanstalt, keine Marktpreiserhebung. geprüft am 20.12.2026: Wert und Bestandteile bestätigt. Umrechnung je ha laut Tabelle derselben Quelle (quadratisch, Umfang zzgl. ~1 m Abstand): 1 ha 5.858 €, 0,5 ha 4.159 € (8.318 €/ha), 0,1 ha 1.891 € (18.910 €/ha) – die Kosten je ha steigen bei kleinen Flächen stark. Netto bei 19 % USt rund 12,20 €/lfm (eigene Rechnung)."
   },
   {
     "id": "vb-sm-zaun-kosten-abbau-lwf",
@@ -2461,12 +2469,12 @@
     "groesse": "Hordengatter Gesamtkosten je laufender Meter (Material 2,35, Fertigung 0,75, Aufstellung 2,25)",
     "wert": 5.35,
     "einheit": "EUR/lfm",
-    "bezugsjahr": 2019,
+    "bezugsjahr": 1998,
     "geltung": "Deutschland (Nordrhein-Westfalen)",
     "quelle": "petrak-2019-verhuetung-wildschaeden",
     "fundstelle": "S. 46–47",
     "status": "schaetzung",
-    "anmerkung": "Kalkulation nach einer älteren Vorlage, Preisstand im Dokument nicht genannt, daher nur Größenordnung. Kein Abbau nötig (Holz verrottet). Vergleich: Thüringer Förderpauschale Hordengatter foerderung-th-hordengatter."
+    "anmerkung": "Kalkulation nach einer älteren Vorlage, Preisstand im Dokument nicht genannt, daher nur Größenordnung. Kein Abbau nötig (Holz verrottet). Vergleich: Thüringer Förderpauschale Hordengatter foerderung-th-hordengatter. geprüft am 20.12.2026: Werte bestätigt; die Broschüre führt die Kalkulation auf MARX (1998) zurück (Dachlatten 160 €/m³), Preisstand daher etwa 1998; als heutiger Preis deutlich zu niedrig."
   },
   {
     "id": "vb-sm-verbissmittel-verbrauch-streichen",
@@ -2584,7 +2592,7 @@
     "quelle": "mlr-bw-2020-foerderpauschalen-nww",
     "fundstelle": "Teile A und B, Zeile „Kultursicherung“",
     "status": "belegt",
-    "anmerkung": "Vergleich Thüringen: Kultursicherung 550 €/ha und Jahr (tmuenf-2025-frl-forst)."
+    "anmerkung": "Vergleich Thüringen: Kultursicherung 550 €/ha und Jahr (tmuenf-2025-frl-forst). geprüft am 20.12.2026: Werte bestätigt. Kultursicherung ist Pflege gegen Konkurrenzvegetation, kein Wildschutz; nicht als Schutzkosten gegen Verbiss verwenden."
   },
   {
     "id": "vb-sm-wuchshuelle-hoehenzuwachs-eiche",
@@ -2639,7 +2647,7 @@
   },
   {
     "id": "vb-sm-wuchshuelle-tage-ueber-40-grad",
-    "groesse": "Tage mit Lufttemperatur über 40 °C in Kunststoff-Wuchshüllen (2022 und 2023 zusammen)",
+    "groesse": "Tage mit Lufttemperatur über 40 °C in nicht transparenten Kunststoff-Wuchshüllen (Polylactid und zwei Polypropylen; 2022 und 2023 zusammen)",
     "wert": 81,
     "einheit": "Tage",
     "bezugsjahr": 2023,
@@ -2698,7 +2706,7 @@
     "quelle": "hein-2019-douglasie-wuchshuellen",
     "fundstelle": "Ergebnisse, Abschnitt „Effekte Zäunung und Hüllentyp“",
     "status": "belegt",
-    "anmerkung": "Über alle Hüllenvarianten; Höhe im Zaun +19,4 cm nur bei Pflanzen ohne Hülle."
+    "anmerkung": "Über alle Hüllenvarianten; Höhe im Zaun +19,4 cm nur bei Pflanzen ohne Hülle. geprüft am 20.12.2026: Wert bestätigt. Die Quelle mittelt ausdrücklich nur über Wasserhaushalt und Kultursicherung; ob alle Hüllenvarianten eingehen, ist nicht eindeutig (Zäunung laut Kurzfassung „für Pflanzen ohne Hülle“). Plausibel ist auch: ohne Hülle 37 % ohne Zaun gegen rund 19–20 % im Zaun."
   },
   {
     "id": "vb-sm-kontrollzaun-noe-intakt-anteil",
@@ -2749,7 +2757,7 @@
     "quelle": "aelf-coburg-2010-wegweiser-zaunbau",
     "fundstelle": "S. 1",
     "status": "belegt",
-    "anmerkung": "Erfahrungswert; vgl. wbvth-zaun-flaeche."
+    "anmerkung": "Erfahrungswert; vgl. wbvth-zaun-flaeche. geprüft am 20.12.2026: Bestätigt. Andere Quelle nennt 2 ha (petrak-2019-verhuetung-wildschaeden, S. 44); Größenordnung 1–2 ha."
   },
   {
     "id": "vb-sm-kunststoffhuellen-nicht-zurueckgebaut",
@@ -2802,8 +2810,8 @@
     "geltung": "Erzgebirge (Sachsen), Verfahren aus Nordostdeutschland",
     "quelle": "hunger-herzog-2019-rotwild-erzgebirge",
     "fundstelle": "S. 34, Tab. 2 (Kapazität geteilt durch Fläche)",
-    "status": "umstritten",
-    "anmerkung": "Nur sekundär nach Hofmann et al. 2008 (Tabellenwert des Verfahrens, keine Messung); eigene Division aus Tab. 2. Im Text (S. 32) steht 50 kg TS/ha, Tab. 2 ergibt 26,7 – Widerspruch in der Quelle."
+    "status": "schaetzung",
+    "anmerkung": "Nur sekundär nach Hofmann et al. 2008 (Tabellenwert des Verfahrens, keine Messung); eigene Division aus Tab. 2. Im Text (S. 32) steht 50 kg TS/ha, Tab. 2 ergibt 26,7 – Widerspruch in der Quelle. geprüft am 20.12.2026: Widerspruch aufgelöst: Die gewichtete Mittelwertrechnung der Autoren (52,5 kg TS/ha, S. 32) ergibt sich nur mit 26,7 (eigene Nachrechnung; mit 50 wären es 53,7). Die 50 im Text ist daher vermutlich ein Schreibfehler; 27 gilt."
   },
   {
     "id": "vb-ae-winteraesung-laub-dichtwald",
@@ -2893,7 +2901,7 @@
     "quelle": "hunger-herzog-2019-rotwild-erzgebirge",
     "fundstelle": "S. 32",
     "status": "schaetzung",
-    "anmerkung": "Habitatwerte nur sekundär nach Hofmann et al. 2008; über alle Waldhabitattypen der Tab. 2 ergibt sich rechnerisch rund 51 kg TS/ha."
+    "anmerkung": "Habitatwerte nur sekundär nach Hofmann et al. 2008; über alle Waldhabitattypen der Tab. 2 ergibt sich rechnerisch rund 51 kg TS/ha. geprüft am 20.12.2026: 52,5 nachgerechnet (Gewichte S. 32, Buchen-Schattwald mit 26,7 aus Tab. 2, Laubdichtwald mit Laubüberstand mit 41); alle Waldhabitate der Tab. 2 zusammen 50,6 kg TS/ha."
   },
   {
     "id": "vb-ae-mast-zuschlag-laubdichtwald",
@@ -2925,11 +2933,11 @@
     "wert": 4357,
     "einheit": "Schalenwildeinheiten",
     "bezugsjahr": 2018,
-    "geltung": "Erzgebirge (Sachsen), rund 70.000 ha bewertet",
+    "geltung": "Erzgebirge (Sachsen), Hegegemeinschaft; 60.789 ha mit Habitattyp bewertet (Tab. 2), Lebensraum 92.169 ha",
     "quelle": "hunger-herzog-2019-rotwild-erzgebirge",
     "fundstelle": "S. 3–4, 35",
     "status": "schaetzung",
-    "anmerkung": "Entspricht bei 2/3 zu 1/3 rund 2.905 Rotwild und 5.810 Rehwild; Verfahren nur sekundär belegt; Folgerung der Autoren zur Wilddichte ist wertend."
+    "anmerkung": "Entspricht bei 2/3 zu 1/3 rund 2.905 Rotwild und 5.810 Rehwild; Verfahren nur sekundär belegt; Folgerung der Autoren zur Wilddichte ist wertend. geprüft am 20.12.2026: Werte bestätigt; bewertete Fläche laut Tab. 2 60.789 ha statt rund 70.000 ha (70.000 nur mit bebauter Fläche). Summe der Tab. 2 3.655.918 kg TS, Text 3.659.990 – kleine Differenz in der Quelle."
   },
   {
     "id": "vb-ae-winteraesung-gross-schoenebeck",
@@ -3362,8 +3370,8 @@
     "geltung": "Thüringen, forstliches Gutachten",
     "quelle": "pefc-thueringen-2025-waldbericht",
     "fundstelle": "S. 81, Tab. 15",
-    "status": "belegt",
-    "anmerkung": "Frischer Gipfeltriebverbiss natürlich angesamter Pflanzen 0,2-2 m (Verfahren pefc-thueringen-2015-waldbericht, S. 114). Funktion der Art (Haupt-, Misch-, sonstige Baumart) ergibt sich aus dem Verjüngungsziel der Fläche. Tabelle im Bericht als Bild, Herkunft laut Fußnote: Präsentation ThüringenForst im Obersten Jagdbeirat 20.03.2023 (Verbandsbericht gibt amtliche Zahlen wieder). Werte 2007-2013 identisch mit pefc15-/wi-Werten aus Tab. 4.38 des Berichts 2015."
+    "status": "schaetzung",
+    "anmerkung": "Frischer Gipfeltriebverbiss natürlich angesamter Pflanzen 0,2-2 m (Verfahren pefc-thueringen-2015-waldbericht, S. 113). Funktion der Art (Haupt-, Misch-, sonstige Baumart) ergibt sich aus dem Verjüngungsziel der Fläche. Tabelle im Bericht als Bild, Herkunft laut Fußnote: Präsentation ThüringenForst im Obersten Jagdbeirat 20.03.2023 (Verbandsbericht gibt amtliche Zahlen wieder). Werte 2007-2013 identisch mit pefc15-/wi-Werten aus Tab. 4.38 des Berichts 2015. geprüft am 20.12.2026: Wert im Bild der Tab. 15 bestätigt. Nur sekundär belegt (Verbandsbericht nach nicht veröffentlichter Präsentation von ThüringenForst); hoch plausibel, weil 2007–2013 mit Tab. 4.38 (2015) und der Schäle-Teil derselben Präsentation mit Drs. 7/7753 übereinstimmen. Seitenangabe zum Verfahren berichtigt: Abschnitt 1.1 steht auf Druckseite 113 (PDF-Seite 115)."
   },
   {
     "id": "vb-th-verbiss-hauptbaumart-2019",
@@ -3374,8 +3382,8 @@
     "geltung": "Thüringen, forstliches Gutachten",
     "quelle": "pefc-thueringen-2025-waldbericht",
     "fundstelle": "S. 81, Tab. 15",
-    "status": "belegt",
-    "anmerkung": "Frischer Gipfeltriebverbiss natürlich angesamter Pflanzen 0,2-2 m (Verfahren pefc-thueringen-2015-waldbericht, S. 114). Funktion der Art (Haupt-, Misch-, sonstige Baumart) ergibt sich aus dem Verjüngungsziel der Fläche. Tabelle im Bericht als Bild, Herkunft laut Fußnote: Präsentation ThüringenForst im Obersten Jagdbeirat 20.03.2023 (Verbandsbericht gibt amtliche Zahlen wieder). Werte 2007-2013 identisch mit pefc15-/wi-Werten aus Tab. 4.38 des Berichts 2015."
+    "status": "schaetzung",
+    "anmerkung": "Frischer Gipfeltriebverbiss natürlich angesamter Pflanzen 0,2-2 m (Verfahren pefc-thueringen-2015-waldbericht, S. 113). Funktion der Art (Haupt-, Misch-, sonstige Baumart) ergibt sich aus dem Verjüngungsziel der Fläche. Tabelle im Bericht als Bild, Herkunft laut Fußnote: Präsentation ThüringenForst im Obersten Jagdbeirat 20.03.2023 (Verbandsbericht gibt amtliche Zahlen wieder). Werte 2007-2013 identisch mit pefc15-/wi-Werten aus Tab. 4.38 des Berichts 2015. geprüft am 20.12.2026: Wert im Bild der Tab. 15 bestätigt. Nur sekundär belegt (Verbandsbericht nach nicht veröffentlichter Präsentation von ThüringenForst); hoch plausibel, weil 2007–2013 mit Tab. 4.38 (2015) und der Schäle-Teil derselben Präsentation mit Drs. 7/7753 übereinstimmen. Seitenangabe zum Verfahren berichtigt: Abschnitt 1.1 steht auf Druckseite 113 (PDF-Seite 115)."
   },
   {
     "id": "vb-th-verbiss-hauptbaumart-2022",
@@ -3386,8 +3394,8 @@
     "geltung": "Thüringen, forstliches Gutachten",
     "quelle": "pefc-thueringen-2025-waldbericht",
     "fundstelle": "S. 81, Tab. 15",
-    "status": "belegt",
-    "anmerkung": "Frischer Gipfeltriebverbiss natürlich angesamter Pflanzen 0,2-2 m (Verfahren pefc-thueringen-2015-waldbericht, S. 114). Funktion der Art (Haupt-, Misch-, sonstige Baumart) ergibt sich aus dem Verjüngungsziel der Fläche. Tabelle im Bericht als Bild, Herkunft laut Fußnote: Präsentation ThüringenForst im Obersten Jagdbeirat 20.03.2023 (Verbandsbericht gibt amtliche Zahlen wieder). Werte 2007-2013 identisch mit pefc15-/wi-Werten aus Tab. 4.38 des Berichts 2015."
+    "status": "schaetzung",
+    "anmerkung": "Frischer Gipfeltriebverbiss natürlich angesamter Pflanzen 0,2-2 m (Verfahren pefc-thueringen-2015-waldbericht, S. 113). Funktion der Art (Haupt-, Misch-, sonstige Baumart) ergibt sich aus dem Verjüngungsziel der Fläche. Tabelle im Bericht als Bild, Herkunft laut Fußnote: Präsentation ThüringenForst im Obersten Jagdbeirat 20.03.2023 (Verbandsbericht gibt amtliche Zahlen wieder). Werte 2007-2013 identisch mit pefc15-/wi-Werten aus Tab. 4.38 des Berichts 2015. geprüft am 20.12.2026: Wert im Bild der Tab. 15 bestätigt. Nur sekundär belegt (Verbandsbericht nach nicht veröffentlichter Präsentation von ThüringenForst); hoch plausibel, weil 2007–2013 mit Tab. 4.38 (2015) und der Schäle-Teil derselben Präsentation mit Drs. 7/7753 übereinstimmen. Seitenangabe zum Verfahren berichtigt: Abschnitt 1.1 steht auf Druckseite 113 (PDF-Seite 115)."
   },
   {
     "id": "vb-th-verbiss-mischbaumart-2016",
@@ -3398,8 +3406,8 @@
     "geltung": "Thüringen, forstliches Gutachten",
     "quelle": "pefc-thueringen-2025-waldbericht",
     "fundstelle": "S. 81, Tab. 15",
-    "status": "belegt",
-    "anmerkung": "Frischer Gipfeltriebverbiss natürlich angesamter Pflanzen 0,2-2 m (Verfahren pefc-thueringen-2015-waldbericht, S. 114). Funktion der Art (Haupt-, Misch-, sonstige Baumart) ergibt sich aus dem Verjüngungsziel der Fläche. Tabelle im Bericht als Bild, Herkunft laut Fußnote: Präsentation ThüringenForst im Obersten Jagdbeirat 20.03.2023 (Verbandsbericht gibt amtliche Zahlen wieder). Werte 2007-2013 identisch mit pefc15-/wi-Werten aus Tab. 4.38 des Berichts 2015."
+    "status": "schaetzung",
+    "anmerkung": "Frischer Gipfeltriebverbiss natürlich angesamter Pflanzen 0,2-2 m (Verfahren pefc-thueringen-2015-waldbericht, S. 113). Funktion der Art (Haupt-, Misch-, sonstige Baumart) ergibt sich aus dem Verjüngungsziel der Fläche. Tabelle im Bericht als Bild, Herkunft laut Fußnote: Präsentation ThüringenForst im Obersten Jagdbeirat 20.03.2023 (Verbandsbericht gibt amtliche Zahlen wieder). Werte 2007-2013 identisch mit pefc15-/wi-Werten aus Tab. 4.38 des Berichts 2015. geprüft am 20.12.2026: Wert im Bild der Tab. 15 bestätigt. Nur sekundär belegt (Verbandsbericht nach nicht veröffentlichter Präsentation von ThüringenForst); hoch plausibel, weil 2007–2013 mit Tab. 4.38 (2015) und der Schäle-Teil derselben Präsentation mit Drs. 7/7753 übereinstimmen. Seitenangabe zum Verfahren berichtigt: Abschnitt 1.1 steht auf Druckseite 113 (PDF-Seite 115)."
   },
   {
     "id": "vb-th-verbiss-mischbaumart-2019",
@@ -3410,8 +3418,8 @@
     "geltung": "Thüringen, forstliches Gutachten",
     "quelle": "pefc-thueringen-2025-waldbericht",
     "fundstelle": "S. 81, Tab. 15",
-    "status": "belegt",
-    "anmerkung": "Frischer Gipfeltriebverbiss natürlich angesamter Pflanzen 0,2-2 m (Verfahren pefc-thueringen-2015-waldbericht, S. 114). Funktion der Art (Haupt-, Misch-, sonstige Baumart) ergibt sich aus dem Verjüngungsziel der Fläche. Tabelle im Bericht als Bild, Herkunft laut Fußnote: Präsentation ThüringenForst im Obersten Jagdbeirat 20.03.2023 (Verbandsbericht gibt amtliche Zahlen wieder). Werte 2007-2013 identisch mit pefc15-/wi-Werten aus Tab. 4.38 des Berichts 2015."
+    "status": "schaetzung",
+    "anmerkung": "Frischer Gipfeltriebverbiss natürlich angesamter Pflanzen 0,2-2 m (Verfahren pefc-thueringen-2015-waldbericht, S. 113). Funktion der Art (Haupt-, Misch-, sonstige Baumart) ergibt sich aus dem Verjüngungsziel der Fläche. Tabelle im Bericht als Bild, Herkunft laut Fußnote: Präsentation ThüringenForst im Obersten Jagdbeirat 20.03.2023 (Verbandsbericht gibt amtliche Zahlen wieder). Werte 2007-2013 identisch mit pefc15-/wi-Werten aus Tab. 4.38 des Berichts 2015. geprüft am 20.12.2026: Wert im Bild der Tab. 15 bestätigt. Nur sekundär belegt (Verbandsbericht nach nicht veröffentlichter Präsentation von ThüringenForst); hoch plausibel, weil 2007–2013 mit Tab. 4.38 (2015) und der Schäle-Teil derselben Präsentation mit Drs. 7/7753 übereinstimmen. Seitenangabe zum Verfahren berichtigt: Abschnitt 1.1 steht auf Druckseite 113 (PDF-Seite 115)."
   },
   {
     "id": "vb-th-verbiss-mischbaumart-2022",
@@ -3422,8 +3430,8 @@
     "geltung": "Thüringen, forstliches Gutachten",
     "quelle": "pefc-thueringen-2025-waldbericht",
     "fundstelle": "S. 81, Tab. 15",
-    "status": "belegt",
-    "anmerkung": "Frischer Gipfeltriebverbiss natürlich angesamter Pflanzen 0,2-2 m (Verfahren pefc-thueringen-2015-waldbericht, S. 114). Funktion der Art (Haupt-, Misch-, sonstige Baumart) ergibt sich aus dem Verjüngungsziel der Fläche. Tabelle im Bericht als Bild, Herkunft laut Fußnote: Präsentation ThüringenForst im Obersten Jagdbeirat 20.03.2023 (Verbandsbericht gibt amtliche Zahlen wieder). Werte 2007-2013 identisch mit pefc15-/wi-Werten aus Tab. 4.38 des Berichts 2015."
+    "status": "schaetzung",
+    "anmerkung": "Frischer Gipfeltriebverbiss natürlich angesamter Pflanzen 0,2-2 m (Verfahren pefc-thueringen-2015-waldbericht, S. 113). Funktion der Art (Haupt-, Misch-, sonstige Baumart) ergibt sich aus dem Verjüngungsziel der Fläche. Tabelle im Bericht als Bild, Herkunft laut Fußnote: Präsentation ThüringenForst im Obersten Jagdbeirat 20.03.2023 (Verbandsbericht gibt amtliche Zahlen wieder). Werte 2007-2013 identisch mit pefc15-/wi-Werten aus Tab. 4.38 des Berichts 2015. geprüft am 20.12.2026: Wert im Bild der Tab. 15 bestätigt. Nur sekundär belegt (Verbandsbericht nach nicht veröffentlichter Präsentation von ThüringenForst); hoch plausibel, weil 2007–2013 mit Tab. 4.38 (2015) und der Schäle-Teil derselben Präsentation mit Drs. 7/7753 übereinstimmen. Seitenangabe zum Verfahren berichtigt: Abschnitt 1.1 steht auf Druckseite 113 (PDF-Seite 115)."
   },
   {
     "id": "vb-th-verbiss-sonstige-2016",
@@ -3434,8 +3442,8 @@
     "geltung": "Thüringen, forstliches Gutachten",
     "quelle": "pefc-thueringen-2025-waldbericht",
     "fundstelle": "S. 81, Tab. 15",
-    "status": "belegt",
-    "anmerkung": "Frischer Gipfeltriebverbiss natürlich angesamter Pflanzen 0,2-2 m (Verfahren pefc-thueringen-2015-waldbericht, S. 114). Funktion der Art (Haupt-, Misch-, sonstige Baumart) ergibt sich aus dem Verjüngungsziel der Fläche. Tabelle im Bericht als Bild, Herkunft laut Fußnote: Präsentation ThüringenForst im Obersten Jagdbeirat 20.03.2023 (Verbandsbericht gibt amtliche Zahlen wieder). Werte 2007-2013 identisch mit pefc15-/wi-Werten aus Tab. 4.38 des Berichts 2015."
+    "status": "schaetzung",
+    "anmerkung": "Frischer Gipfeltriebverbiss natürlich angesamter Pflanzen 0,2-2 m (Verfahren pefc-thueringen-2015-waldbericht, S. 113). Funktion der Art (Haupt-, Misch-, sonstige Baumart) ergibt sich aus dem Verjüngungsziel der Fläche. Tabelle im Bericht als Bild, Herkunft laut Fußnote: Präsentation ThüringenForst im Obersten Jagdbeirat 20.03.2023 (Verbandsbericht gibt amtliche Zahlen wieder). Werte 2007-2013 identisch mit pefc15-/wi-Werten aus Tab. 4.38 des Berichts 2015. geprüft am 20.12.2026: Wert im Bild der Tab. 15 bestätigt. Nur sekundär belegt (Verbandsbericht nach nicht veröffentlichter Präsentation von ThüringenForst); hoch plausibel, weil 2007–2013 mit Tab. 4.38 (2015) und der Schäle-Teil derselben Präsentation mit Drs. 7/7753 übereinstimmen. Seitenangabe zum Verfahren berichtigt: Abschnitt 1.1 steht auf Druckseite 113 (PDF-Seite 115)."
   },
   {
     "id": "vb-th-verbiss-sonstige-2019",
@@ -3446,8 +3454,8 @@
     "geltung": "Thüringen, forstliches Gutachten",
     "quelle": "pefc-thueringen-2025-waldbericht",
     "fundstelle": "S. 81, Tab. 15",
-    "status": "belegt",
-    "anmerkung": "Frischer Gipfeltriebverbiss natürlich angesamter Pflanzen 0,2-2 m (Verfahren pefc-thueringen-2015-waldbericht, S. 114). Funktion der Art (Haupt-, Misch-, sonstige Baumart) ergibt sich aus dem Verjüngungsziel der Fläche. Tabelle im Bericht als Bild, Herkunft laut Fußnote: Präsentation ThüringenForst im Obersten Jagdbeirat 20.03.2023 (Verbandsbericht gibt amtliche Zahlen wieder). Werte 2007-2013 identisch mit pefc15-/wi-Werten aus Tab. 4.38 des Berichts 2015."
+    "status": "schaetzung",
+    "anmerkung": "Frischer Gipfeltriebverbiss natürlich angesamter Pflanzen 0,2-2 m (Verfahren pefc-thueringen-2015-waldbericht, S. 113). Funktion der Art (Haupt-, Misch-, sonstige Baumart) ergibt sich aus dem Verjüngungsziel der Fläche. Tabelle im Bericht als Bild, Herkunft laut Fußnote: Präsentation ThüringenForst im Obersten Jagdbeirat 20.03.2023 (Verbandsbericht gibt amtliche Zahlen wieder). Werte 2007-2013 identisch mit pefc15-/wi-Werten aus Tab. 4.38 des Berichts 2015. geprüft am 20.12.2026: Wert im Bild der Tab. 15 bestätigt. Nur sekundär belegt (Verbandsbericht nach nicht veröffentlichter Präsentation von ThüringenForst); hoch plausibel, weil 2007–2013 mit Tab. 4.38 (2015) und der Schäle-Teil derselben Präsentation mit Drs. 7/7753 übereinstimmen. Seitenangabe zum Verfahren berichtigt: Abschnitt 1.1 steht auf Druckseite 113 (PDF-Seite 115)."
   },
   {
     "id": "vb-th-verbiss-sonstige-2022",
@@ -3458,8 +3466,8 @@
     "geltung": "Thüringen, forstliches Gutachten",
     "quelle": "pefc-thueringen-2025-waldbericht",
     "fundstelle": "S. 81, Tab. 15",
-    "status": "belegt",
-    "anmerkung": "Frischer Gipfeltriebverbiss natürlich angesamter Pflanzen 0,2-2 m (Verfahren pefc-thueringen-2015-waldbericht, S. 114). Funktion der Art (Haupt-, Misch-, sonstige Baumart) ergibt sich aus dem Verjüngungsziel der Fläche. Tabelle im Bericht als Bild, Herkunft laut Fußnote: Präsentation ThüringenForst im Obersten Jagdbeirat 20.03.2023 (Verbandsbericht gibt amtliche Zahlen wieder). Werte 2007-2013 identisch mit pefc15-/wi-Werten aus Tab. 4.38 des Berichts 2015."
+    "status": "schaetzung",
+    "anmerkung": "Frischer Gipfeltriebverbiss natürlich angesamter Pflanzen 0,2-2 m (Verfahren pefc-thueringen-2015-waldbericht, S. 113). Funktion der Art (Haupt-, Misch-, sonstige Baumart) ergibt sich aus dem Verjüngungsziel der Fläche. Tabelle im Bericht als Bild, Herkunft laut Fußnote: Präsentation ThüringenForst im Obersten Jagdbeirat 20.03.2023 (Verbandsbericht gibt amtliche Zahlen wieder). Werte 2007-2013 identisch mit pefc15-/wi-Werten aus Tab. 4.38 des Berichts 2015. geprüft am 20.12.2026: Wert im Bild der Tab. 15 bestätigt. Nur sekundär belegt (Verbandsbericht nach nicht veröffentlichter Präsentation von ThüringenForst); hoch plausibel, weil 2007–2013 mit Tab. 4.38 (2015) und der Schäle-Teil derselben Präsentation mit Drs. 7/7753 übereinstimmen. Seitenangabe zum Verfahren berichtigt: Abschnitt 1.1 steht auf Druckseite 113 (PDF-Seite 115)."
   },
   {
     "id": "vb-th-verbiss-shk-jena-fichte-2016",
@@ -3543,7 +3551,7 @@
     "quelle": "tlt-2018-drs-6-5682-thueringenforst",
     "fundstelle": "S. 2, Antwort zu Frage 5, Tabelle",
     "status": "belegt",
-    "anmerkung": "Kreisgutachten 2016; Grundlage hochgerechnet 709.200 erfasste Pflanzen (keine Stichprobengröße angegeben)."
+    "anmerkung": "Kreisgutachten 2016; Grundlage hochgerechnet 709.200 erfasste Pflanzen (keine Stichprobengröße angegeben). geprüft am 20.12.2026: Wert bestätigt; aus den Stückzahlen der Tabelle (206.600 von 709.200) folgen 29,1 %, die Quelle nennt 29,2 %."
   },
   {
     "id": "vb-th-raster-verbiss-b-b1-anteil",
@@ -3633,7 +3641,7 @@
     "quelle": "uhlstaedt-kirchhasel-2025-amtsblatt-03-verbissinventur",
     "fundstelle": "S. 4",
     "status": "belegt",
-    "anmerkung": "Quadrate 1.225 m x 1.225 m; je Quadrant eine Verbiss- und ggf. eine Schälfläche (pefc-thueringen-2015-waldbericht, S. 114; tanna-2022-amtsblatt-02-verbiss-schaelinventur, S. 4)."
+    "anmerkung": "Quadrate 1.225 m x 1.225 m; je Quadrant eine Verbiss- und ggf. eine Schälfläche (pefc-thueringen-2015-waldbericht, S. 113; tanna-2022-amtsblatt-02-verbiss-schaelinventur, S. 4). geprüft am 20.12.2026: Wert bestätigt; Seitenangabe PEFC 2015 von S. 114 auf S. 113 (Druckseite) berichtigt."
   },
   {
     "id": "vb-th-methode-hoehe",
@@ -3646,9 +3654,9 @@
     "bezugsjahr": 2013,
     "geltung": "Thüringen, forstliches Gutachten",
     "quelle": "pefc-thueringen-2015-waldbericht",
-    "fundstelle": "S. 114, Abschnitt 1.1",
+    "fundstelle": "S. 113, Abschnitt 1.1",
     "status": "belegt",
-    "anmerkung": "Trakt 50 m x 1 m, nur Naturverjüngung, Aufnahmefläche mindestens 0,3 ha. Verfahren laut tanna-2022-amtsblatt-02-verbiss-schaelinventur (S. 4) seit 2007 unverändert."
+    "anmerkung": "Trakt 50 m x 1 m, nur Naturverjüngung, Aufnahmefläche mindestens 0,3 ha. Verfahren laut tanna-2022-amtsblatt-02-verbiss-schaelinventur (S. 4) seit 2007 unverändert. geprüft am 20.12.2026: Wert bestätigt; Fundstelle von S. 114 auf S. 113 (Druckseite; PDF-Seite 115) berichtigt."
   },
   {
     "id": "vb-th-methode-vlz-schwelle",
@@ -3658,9 +3666,9 @@
     "bezugsjahr": 2013,
     "geltung": "Thüringen, forstliches Gutachten",
     "quelle": "pefc-thueringen-2015-waldbericht",
-    "fundstelle": "S. 114, Abschnitt 1.1",
+    "fundstelle": "S. 113, Abschnitt 1.1",
     "status": "belegt",
-    "anmerkung": "dyn. VLZ >= 0,2. Wie die Leitzahl aus den Höhenklassen hochgerechnet wird, beschreibt die Quelle nicht."
+    "anmerkung": "dyn. VLZ >= 0,2. Wie die Leitzahl aus den Höhenklassen hochgerechnet wird, beschreibt die Quelle nicht. geprüft am 20.12.2026: Wert bestätigt; Fundstelle von S. 114 auf S. 113 (Druckseite; PDF-Seite 115) berichtigt."
   },
   {
     "id": "vb-th-methode-schaele-baeume",
@@ -3864,7 +3872,7 @@
     "quelle": "thuenen-2026-bwi-ergebnisdatenbank",
     "fundstelle": "Tabelle 11.03",
     "status": "offen",
-    "anmerkung": "Ergebnisdatenbank Tabelle 11.03, Land Thüringen, Bäume 20-130 cm, alle Schutzzustände; „Verbiss gesamt“ = Terminal- und/oder Seitentriebverbiss. SE95 relativ in Klammern. Zu wenige Tannen in der Stichprobe; der Bericht pefc-thueringen-2025-waldbericht (S. 80) vermutet Schutz. Kein brauchbarer Tannenwert für Thüringen."
+    "anmerkung": "Ergebnisdatenbank Tabelle 11.03, Land Thüringen, Bäume 20-130 cm, alle Schutzzustände; „Verbiss gesamt“ = Terminal- und/oder Seitentriebverbiss. SE95 relativ in Klammern. Zu wenige Tannen in der Stichprobe; der Bericht pefc-thueringen-2025-waldbericht (S. 80) vermutet Schutz. Kein brauchbarer Tannenwert für Thüringen. geprüft am 20.12.2026: 0 % bestätigt; hochgerechnet rund 3,3 Mio. Tannen (0,08 % der Pflanzen 20–130 cm, Fehler ± 63 %), an keiner wurde Verbiss erfasst."
   },
   {
     "id": "vb-th-bwi2022-terminal-ungeschuetzt-eiche",
@@ -4089,7 +4097,7 @@
     "quelle": "wojcicki-borowski-2023-wolf-verbiss-polen",
     "fundstelle": "Ergebnisse, Tab. 2, Abb. 1",
     "status": "umstritten",
-    "anmerkung": "Modell passt die Daten schlecht (Hosmer-Lemeshow p = 0,0002); nur ein Gebiet ohne Wolf. Kein Beleg für eine Senkung der Gesamtverbissrate."
+    "anmerkung": "Modell passt die Daten schlecht (Hosmer-Lemeshow p = 0,0002); nur ein Gebiet ohne Wolf. Kein Beleg für eine Senkung der Gesamtverbissrate. geprüft am 20.12.2026: Bestätigt. Zusätzliche Einschränkung: Kiefernkulturen liegen nur im Wolfsgebiet Borne Sulinowo, Buchenkulturen nur in Manowo (Tab. 1); Baumart und Gebiet sind vermengt."
   },
   {
     "id": "vb-wl-stgallen-tanne-verbiss-vor",
@@ -4133,13 +4141,13 @@
   {
     "id": "vb-wl-duft-wolf-verbiss-logit",
     "groesse": "Änderung der Verbissintensität (Logit) durch Wolfsgeruch gegenüber Wasser, Rotwildgehege",
-    "wert": -0.588,
+    "wert": -0.558,
     "einheit": "Logit",
     "bezugsjahr": 2019,
     "geltung": "Deutschland, Gehege am Nationalpark Bayerischer Wald",
     "quelle": "van-beeck-calkoen-2021-duftstoffe-rotwild-verbiss",
-    "fundstelle": "Ergebnisse, Browsing intensity, Tab. 4",
+    "fundstelle": "Tab. 4 (Text Ergebnisse nennt abweichend −0,588)",
     "status": "belegt",
-    "anmerkung": "± 0,194, p = 0,004; Luchsgeruch −0,419 ± 0,194 (p = 0,031). Kurzer Gehegeversuch, nicht auf Reviere übertragbar."
+    "anmerkung": "± 0,194, p = 0,004; Luchsgeruch −0,419 ± 0,194 (p = 0,031). Kurzer Gehegeversuch, nicht auf Reviere übertragbar. geprüft am 20.12.2026: Wert korrigiert von −0,588 (Fließtext) auf −0,558 (Tab. 4); nur dieser Wert passt zu z = −2,871 und Odds Ratio 1,75 (Tab. 5). Luchs −0,419 ± 0,194 bestätigt; Daten April–Juni 2019, drei Gehege am Nationalpark Bayerischer Wald."
   }
 ]

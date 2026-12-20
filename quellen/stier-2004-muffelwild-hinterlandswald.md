@@ -26,7 +26,7 @@ Einzige gefundene frei zugängliche deutsche Telemetriestudie an Muffelwild; Rau
 - Bestand 80–100 Tiere nach Hegegemeinschaft, rund 110 berechnet, auf etwa 50 km²; Geschlechterverhältnis der Beobachtungen 42,4 : 57,6 (männlich : weiblich).
 - Strecke in 44 Jahren 915 Stück, davon 42 % weiblich und 58 % männlich.
 - Rammschäden der Widder an 80–100-jährigen Buchen seit 1975; als Gegenmaßnahme wurde das Zielalter der Widder von 6 auf 4 Jahre gesenkt.
-- Vormägen (n = 16): Buchenrinde in 56 %, Gräser in 87,5 %, Brombeere in über 80 %; Laubholz im Mittel 26 Volumenprozent (S. 39–40).
+- Vormägen (n = 16): Buchenrinde in 56 % laut Text (S. 39), in Tab. 13 (S. 38) 8 von 16 = 50 %, Gräser in 87,5 %, Brombeere in über 80 %; Laubholz im Mittel 26 Volumenprozent (S. 39–40).
 
 ## Grenzen
 

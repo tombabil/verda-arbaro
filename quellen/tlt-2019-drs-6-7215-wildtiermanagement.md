@@ -15,7 +15,7 @@ verlaesslichkeit: hoch
 
 ## Wofür die Quelle taugt
 
-Strecke in den Eigenjagdbezirken der Landesforstanstalt nach Wildarten, darunter Muffelwild, Kalenderjahre 2012–2018.
+Strecke in den Eigenjagdbezirken der Landesforstanstalt nach Wildarten, darunter Muffelwild, Jahre 2012–2018 (inklusive Fall- und Unfallwild; ob Kalender- oder Jagdjahr, sagt die Antwort nicht).
 
 ## Kernaussagen (eigene Worte)
 

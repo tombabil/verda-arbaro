@@ -90,7 +90,7 @@ Die Thüringer Planungsrichtlinien von 1992 sahen für Einstandsgebiete 2 Mufflo
 | | | | | 2023/24 | 2.187 |
 | | | | | 2024/25 | 1.918 |
 
-Fundstellen: 1993/94–2014/15 [tlt-2016-drs-6-2159-jagdstrecken, Anlage]; ab 2014/15 DJV-Reihe [djv-2026-jahresstrecken-laender], wie in `../wild-jagd/wildzuwachs-und-strecken.md`. Die Landesregierung nennt für 2017/18–2021/22 dieselben Zahlen, mit Fall- und Unfallwild [tlt-2023-drs-7-8215-muffelwild, Antwort 7]. Zum Vergleich: 2008/09 kamen in Deutschland rund 7.000 Mufflons zur Strecke, Thüringen lag mit 1.339 vor Rheinland-Pfalz mit 1.163 [duscher-2010-muffelwild-pirsch, S. 29]. 2019/20 lag Rheinland-Pfalz mit 1.768 vor Thüringen mit 1.468 [bundestag-2021-drs-19-27420-muffelwild, Tabelle 2].
+Fundstellen: 1993/94–2014/15 [tlt-2016-drs-6-2159-jagdstrecken, Anlage]; ab 2014/15 DJV-Reihe [djv-2026-jahresstrecken-laender], wie in `../wild-jagd/wildzuwachs-und-strecken.md`. Die Landesregierung nennt für 2017/18–2021/22 dieselben Zahlen, mit Fall- und Unfallwild [tlt-2023-drs-7-8215-muffelwild, Antwort 7]. Zum Vergleich: 2008/09 kamen in Deutschland rund 7.000 Mufflons zur Strecke, Thüringen lag mit 1.339 vor Rheinland-Pfalz mit 1.163 [duscher-2010-muffelwild-pirsch, S. 30]. 2019/20 lag Rheinland-Pfalz mit 1.768 vor Thüringen mit 1.468 [bundestag-2021-drs-19-27420-muffelwild, Tabelle 2].
 
 Nach Kreisen oder Hegegemeinschaften gegliederte Strecken wurden nicht veröffentlicht gefunden.
 
@@ -108,7 +108,7 @@ Nach Kreisen oder Hegegemeinschaften gegliederte Strecken wurden nicht veröffen
 
 Die Anteile sind eigene Rechnung. Es wurden also weniger Lämmer erlegt als vorgesehen und etwas mehr Schmalschafe und junge Widder.
 
-**Aufteilung 2024/25:** 1.634 Stück in privaten Eigen- und Gemeinschaftsjagdbezirken, 284 im Landeswald; Fall- und Unfallwild 5,9 % [ljv-th-2026-ig-muffelwild-versammlung]. Im Landeswald waren es 2012–2018 je Kalenderjahr 174 bis 254 Stück [tlt-2019-drs-6-7215-wildtiermanagement]. Die Landesforstanstalt schätzte den Frühjahrsbestand in ihren Revieren auf 710 (2014) und 625 Tiere (2017) [tlt-2018-drs-6-5775-wildtiere-bejagung, Frage 114].
+**Aufteilung 2024/25:** 1.634 Stück in privaten Eigen- und Gemeinschaftsjagdbezirken, 284 im Landeswald; Fall- und Unfallwild 5,9 % [ljv-th-2026-ig-muffelwild-versammlung]. Im Landeswald waren es 2012–2018 je Jahr 174 bis 254 Stück, mit Fall- und Unfallwild; ob Kalender- oder Jagdjahr, sagt die Quelle nicht [tlt-2019-drs-6-7215-wildtiermanagement]. Die Landesforstanstalt schätzte den Frühjahrsbestand in ihren Revieren auf 710 (2014) und 625 Tiere (2017) [tlt-2018-drs-6-5775-wildtiere-bejagung, Frage 114].
 
 **Beispiel eines Reviers:** Der Landesjagdbezirk Hainleite (5.510 ha) setzte 2014 einen Grundbestand von 27 Mufflons an und plante für drei Jahre 37 Abschüsse. Erlegt wurden 36 [tlt-2019-drs-6-7534-schonzeit-hainleite, Anlage 3].
 
@@ -118,14 +118,14 @@ Die Anteile sind eigene Rechnung. Es wurden also weniger Lämmer erlegt als vorg
 
 | Größe | Wert | Geltung und Quelle |
 |---|---|---|
-| Lebendgewicht | 25–55 kg je nach Lebensraum | [duscher-2010-muffelwild-pirsch, S. 29] |
+| Lebendgewicht | 25–55 kg je nach Lebensraum | [duscher-2010-muffelwild-pirsch, S. 31] |
 | Jagdgewicht Widder über 40 Monate (Gehege) | 32 kg (lebend 45 kg); Schmalschaf 18 kg | [tll-2012-richtwerte-gehegewild, Tab. 5.5] |
 | Brunft | Oktober/November | [duscher-2010-muffelwild-pirsch, S. 29]; Gehege: November [tll-2012-richtwerte-gehegewild, Tab. 2.6] |
 | Tragzeit | 147 Tage (Gehege); 5–5,5 Monate | [tll-2012-richtwerte-gehegewild, Tab. 2.6]; [mlr-bw-2018-wildtierbericht-mufflon] |
 | Setzzeit | Ende März bis Ende Mai (Thüringen) | [tlt-2025-drs-8-1758-muffelwild-saale-orla, Antwort 5] |
 | Lämmer | meist 1; Zwillinge rund 5 % | [mlr-bw-2018-wildtierbericht-mufflon]; [grauheding-2005-muffelwild-donnersberg] |
 | Geschlechtsreife | weiblich 7, männlich 13 Monate (Gehege); rund 20 % der Schaflämmer schon im ersten Herbst beschlagen | [tll-2012-richtwerte-gehegewild, Tab. 2.5]; [piegert-2022-hege-muffelwild] |
-| Zuwachs | Planwert Thüringen 75 %; Literatur 50–100 %, Faustwert 70 %; Donnersberg im Mittel 68 % | [thjgavo-2026, § 18]; [grauheding-2005-muffelwild-donnersberg] |
+| Zuwachs | Planwert Thüringen 75 %; Literatur 50–100 %, Faustwert 70 %; Donnersberg: Rechenannahme 68 % für die Einbürgerungsphase, danach rund 62 % | [thjgavo-2026, § 18]; [grauheding-2005-muffelwild-donnersberg] |
 | Geschlechterverhältnis | Abschuss 1 : 1,08, Beobachtung 1 : 1,3 (männlich : weiblich) | [grauheding-2005-muffelwild-donnersberg] |
 | Höchstalter | nur rund 2 % älter als 9 Jahre | [grauheding-2005-muffelwild-donnersberg] |
 | Aktionsraum | im Mittel 975 ha (MCP), 544 ha (Kernel 95 %); Setzgebiete 11–33 ha | [stier-2004-muffelwild-hinterlandswald] |
@@ -133,7 +133,7 @@ Die Anteile sind eigene Rechnung. Es wurden also weniger Lämmer erlegt als vorg
 | Ortstreue | sehr standorttreu | [mlr-bw-2018-wildtierbericht-mufflon] |
 | Nahrung (Ostharz) | Gräser 45 %, Laub 14 %, Nadeln 14 %, Kräuter 8 %, Früchte 7 %, Feldfrüchte 6 % | nur sekundär nach Thiele 1985 [piegert-2022-hege-muffelwild] |
 
-Sichtzählungen erfassen nach Erfahrung aus dem Donnersberg rund drei Viertel des Bestands [grauheding-2005-muffelwild-donnersberg]. Die Landesregierung hält eine Zählung des Thüringer Freilandbestands für nicht sicher möglich [tlt-2025-drs-8-2194-muffelwild, Antwort 2].
+Für den Donnersberg wurde angenommen, dass Sichtzählungen rund drei Viertel des Bestands erfassen; bei der letzten Zählung 1981/82 standen 75 gezählte Tiere 138 errechneten gegenüber [grauheding-2005-muffelwild-donnersberg, S. 13]. Die Landesregierung hält eine Zählung des Thüringer Freilandbestands für nicht sicher möglich [tlt-2025-drs-8-2194-muffelwild, Antwort 2].
 
 ### Lebensraum, Moderhinke, Schalen
 
@@ -146,7 +146,7 @@ Ein weiteres Problem sind **Einwachser**. Bei ihnen wachsen die Hörner (Schneck
 ### Wald: was speziell das Muffelwild betrifft
 
 - **Verbiss:** Muffel fressen vor allem Gras. Gehölze verbeißen sie vor allem bei Futternot (hoher Schnee) oder häufiger Störung. Weil sie in Rudeln leben, können die Schäden örtlich groß werden [ml-ni-2024-landesjagdbericht-2023-24, S. 37]. Nach Duscher verbeißen sie seltener Leittriebe als Rotwild [duscher-2010-muffelwild-pirsch, S. 31].
-- **Schäle:** Muffel schälen Rinde, besonders im Sommer an jungen Bäumen bis 10 cm Durchmesser [mlr-bw-2018-wildtierbericht-mufflon]. Auch die Thüringer Landesregierung nennt Muffel neben Rot- und Damwild als schälende Art [tlt-2023-drs-7-8217-wiwaldi, S. 2]. Im Hinterlandswald (Hessen) fand sich Buchenrinde in 56 % der untersuchten Vormägen [stier-2004-muffelwild-hinterlandswald, S. 39].
+- **Schäle:** Muffel schälen Rinde, besonders im Sommer an jungen Bäumen bis 10 cm Durchmesser [mlr-bw-2018-wildtierbericht-mufflon]. Auch die Thüringer Landesregierung nennt Muffel neben Rot- und Damwild als schälende Art [tlt-2023-drs-7-8217-wiwaldi, S. 2]. Im Hinterlandswald (Hessen) fand sich Buchenrinde in 50–56 % der 16 untersuchten Vormägen; Tabelle und Text der Studie weichen voneinander ab [stier-2004-muffelwild-hinterlandswald, S. 38–39].
 - **Rammschäden:** Widder schlagen bei Kämpfen und beim Markieren gegen Stämme. Im Hinterlandswald schädigten sie seit 1975 80–100-jährige Buchen. Gegenmaßnahme war, die Widder früher zu erlegen (Zielalter 4 statt 6 Jahre) [stier-2004-muffelwild-hinterlandswald].
 - **Saale-Orla-Kreis:** Die Behörde stützte ihre Maßnahmen seit 2015 auf Verbiss- und Schälschadensgutachten und Beschwerden aus Land- und Forstwirtschaft. In Ziegenrück und Remptendorf gab es eigene Regelungen wegen übermäßiger Wildschäden [tlt-2025-drs-8-1758-muffelwild-saale-orla, Antworten 1 und 3; tlt-2025-drs-8-2194-muffelwild, Antwort 6]. Schadenszahlen sind nicht veröffentlicht.
 - **Vergleich mit Reh und Rothirsch:** Eine Studie, die Verbiss und Schäle durch Muffel direkt mit Reh- und Rotwild am selben Ort vergleicht, habe ich nicht gefunden. Wildbiologisch gilt Muffelwild als Grasfresser mit Rudelleben. Seine Schäden sind daher eher örtlich gehäuft als flächig verteilt.
@@ -181,7 +181,7 @@ Ein reifer Widder ist also eine der teuersten Trophäen im Thüringer Landeswald
 - **Moderhinke und Boden:** Weiche, feuchte Böden als Ursache nennen das Donnersberg-Beispiel und Niedersachsen [grauheding-2005-muffelwild-donnersberg; nlt-2017-drs-17-8065-mufflon-wolf, Antwort 4]. Dagegen sieht Piegert keinen Zusammenhang mit Höhenlage, Boden oder Niederschlag [piegert-2022-hege-muffelwild]. Duscher hält den Boden für nachrangig [duscher-2010-muffelwild-pirsch, S. 29]. In Brandenburg und der Magdeburger Börde lebten Muffel auf Sand und Löss ohne Schalenprobleme [nlt-2017-drs-17-8065-mufflon-wolf, Vorbemerkung].
 - **Wie stark schält Muffelwild?** Piegert nennt Schäle an Wirtschaftsbaumarten selten [piegert-2022-hege-muffelwild]. Baden-Württemberg sieht Sommerschäle als Hauptproblem [mlr-bw-2018-wildtierbericht-mufflon]. Die hessische Studie fand Buchenrinde in mehr als der Hälfte der Mägen [stier-2004-muffelwild-hinterlandswald].
 - **Zahlen im Widerspruch:**
-  - Strecke Thüringen 2015/16: 1.447 laut Bund, 1.435 laut Land und DJV [bundestag-2021-drs-19-27420-muffelwild, Tabelle 2; tlt-2018-drs-6-5775-wildtiere-bejagung, S. 12].
+  - Strecke Thüringen 2015/16: 1.447 laut Bund, 1.435 laut Land und DJV [bundestag-2021-drs-19-27420-muffelwild, Tabelle 2; tlt-2018-drs-6-5775-wildtiere-bejagung, S. 12]. Beide Angaben gelten für das Jagdjahr; in allen anderen Jahren von 2010/11 bis 2019/20 stimmen Bund und Land überein.
   - Bestand Deutschland: über 20.000 in rund 200 Vorkommen (Piegert 2006), rund 15.600 (Duscher 2010), rund 20.000 in 171 Vorkommen (Bund 2021).
   - Ausbreitung von 18 auf über 60 Reviere im Saale-Orla-Kreis: Die Bauernzeitung schreibt die Zahl dem Landkreis zu, eine andere Zeitung dem Jagdverband.
   - Erste Aussetzung in Deutschland: 1902, 1903 oder 1906, je nach Quelle (siehe oben).

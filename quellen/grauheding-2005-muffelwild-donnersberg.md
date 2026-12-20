@@ -19,7 +19,7 @@ Langzeitdaten eines einzelnen Muffelvorkommens: Zuwachs, Geschlechterverhältnis
 
 ## Kernaussagen (eigene Worte)
 
-- Zuwachs im Donnersberg im Mittel 68 %, in den ersten 15 Jahren bis 80 %, später 62 %; die Arbeit stellt Literaturwerte von 50 bis 100 % zusammen (Faustwert rund 70 %, im Bergland rund 60 %). Zwillinge rund 5 %.
+- Zuwachs im Donnersberg: Orthwein (1986) nahm für die Bestandsrückrechnung der Einbürgerungsperiode 68 % an (S. 12), in den ersten 15 Jahren bis 80 %, später 62 %; ein Messwert über 1959–2004 ist das nicht; die Arbeit stellt Literaturwerte von 50 bis 100 % zusammen (Faustwert rund 70 %, im Bergland rund 60 %). Zwillinge rund 5 %.
 - Werte unter 70 % deutet der Autor als Folge von Sozialstruktur, Lebensraumsättigung oder Inzucht (Bestände unter 50 Tieren).
 - Sichtzählungen erfassen nach seiner Erfahrung rund 75 % des Bestands.
 - Geschlechterverhältnis im Abschuss 1 : 1,08 (n = 1.321), bei Beobachtung und Fang 1 : 1,3.

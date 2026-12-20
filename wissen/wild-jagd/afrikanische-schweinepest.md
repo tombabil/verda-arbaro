@@ -15,7 +15,7 @@ Die ASP ist eine fast immer tödliche Viruskrankheit von Haus- und Wildschweinen
 
 ## Grundlagen
 
-**Übertragung.** Ansteckung durch Kontakt mit kranken Tieren oder Kadavern, über Speisereste, Fleischwaren sowie indirekt über Fahrzeuge, Jagdausrüstung und Kleidung; Blutkontakt ist der wirksamste Weg [fli-2026-asp-lage]. Die Inkubationszeit beträgt meist etwa vier Tage (zwei bis etwa 15), bis zu 90 % der infizierten Tiere sterben [tmsgaf-2026-asp-informationen, Allgemein].
+**Übertragung.** Ansteckung durch Kontakt mit kranken Tieren oder Kadavern, über Speisereste, Fleischwaren sowie indirekt über Fahrzeuge, Jagdausrüstung und Kleidung; Blutkontakt ist der wirksamste Weg [fli-2026-asp-lage]. Die Inkubationszeit beträgt meist etwa vier Tage (zwei bis etwa 15), bis zu 90 % der infizierten Tiere sterben; beim akuten Verlauf nennt dieselbe Seite den Tod nach 6 bis 10 Tagen bei nahezu allen infizierten Tieren [tmsgaf-2026-asp-informationen, Allgemein].
 
 **EU-Recht: Restriktionszonen.** Die Durchführungsverordnung (EU) 2023/594 unterscheidet drei Zonen [eu-2023-594-asp-durchfuehrungsverordnung, Art. 2]:
 - Sperrzone I: Pufferzone, grenzt an Zone II oder III;
@@ -46,8 +46,8 @@ Das Land beschreibt das Vorgehen im Ausbruchsfall so: zuerst Jagdruhe, damit das
 | Blutprobe gesunder Wildschweine, Schwerpunktgebiete A4/A9/A38, Einzeljagd | 15 € | [tmsgaf-2026-asp-informationen, Schutzmaßnahmen Abschnitt 3] |
 | Blutprobe Gesellschaftsjagd (über 20 Teilnehmer) bzw. übrige Jagdbezirke | 8 € | ebenda |
 | ASP-Pauschale je erlegtem Wildschwein (2025) | 35 € | [fid-2025-jagdpraemie-asp] (nur sekundär) |
-| ASP-Pauschale je Hundeeinsatz, jagdbezirksübergreifende Drückjagd (2025) | 25 € | ebenda (nur sekundär) |
-| Bagatellgrenze je Antrag Schwarzwild / Hundeeinsatz | 140 € / 50 € | [thueringenforst-2026-formulare-jagd] |
+| ASP-Pauschale je Hundeeinsatz, jagdbezirksübergreifende Drückjagd (2025) | 25 € | ebenda (nur sekundär); 2018–2024 rechnerisch jedes Jahr genau 25 € je Einsatz [tlt-2025-drs-8-2210-schwarzwildpraemie, Antworten 6–7] |
+| Bagatellgrenze je Antrag Schwarzwild / Hundeeinsatz | 140 € / 50 € (Grenze seit 2021, Betrag Schwarzwild seit der Änderung 2024 = 4 × 35 €) | [thueringenforst-2026-formulare-jagd; tlt-2025-drs-8-2210-schwarzwildpraemie, Antwort 4] |
 
 **ASP-Aufwandspauschale (FR-ASP-Jagd), Kalenderjahre** [tlt-2025-drs-8-2210-schwarzwildpraemie, Antworten 6–8]:
 

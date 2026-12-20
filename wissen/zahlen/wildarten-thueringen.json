@@ -33,7 +33,7 @@
     "quelle": "pefc-thueringen-2015-waldbericht",
     "fundstelle": "S. 112",
     "status": "belegt",
-    "anmerkung": "Ergänzt die DJV-Reihe (wi-strecke-th-djv-damwild-*) um 2013/14"
+    "anmerkung": "Ergänzt die DJV-Reihe (wi-strecke-th-djv-damwild-*) um 2013/14; geprüft am 20.12.2026: Wert auch amtlich in Drs. 6/5775 (tlt-2018-drs-6-5775-wildtiere-bejagung), S. 12, Antwort 41: 1.229 Stück (525 männlich, 704 weiblich). Ob die Landeszahl wie die DJV-Reihe Fallwild enthält, sagen beide Quellen nicht; der Sprung zu 1.457 (DJV 2014/15) kann teils daran liegen. Drs. 6/5775 nennt für 2014/15 1.458 statt DJV 1.457."
   },
   {
     "id": "wa-damwild-strecke-zuwachs-2014-2024",
@@ -135,7 +135,7 @@
     "quelle": "tll-2012-richtwerte-gehegewild",
     "fundstelle": "S. 14, Tab. 2.5",
     "status": "belegt",
-    "anmerkung": ""
+    "anmerkung": "geprüft am 20.12.2026: Tab. 2.5 nennt 16 Monate für beide Geschlechter; das dort empfohlene Geschlechterverhältnis 1 : 15–20 gilt für Zuchtgehege und taugt nicht für freilebende Bestände."
   },
   {
     "id": "wa-damwild-wildbret-jagd-th-2010",
@@ -164,17 +164,14 @@
   {
     "id": "wa-damwild-wildbret-je-stueck",
     "groesse": "Wildbret je erlegtem Stück Damwild (grob)",
-    "spanne": [
-      18,
-      21
-    ],
     "einheit": "kg",
     "bezugsjahr": 2010,
     "geltung": "Thüringen",
     "quelle": "tll-2012-richtwerte-gehegewild",
-    "fundstelle": "S. 54, Tab. 9.3; geteilt durch angenommene Strecke 1.300–1.500",
+    "fundstelle": "S. 54, Tab. 9.3 (276 dt Jagd) geteilt durch Strecke 2010/11 = 1.116 Stück (pefc-thueringen-2015-waldbericht, S. 112, Abb. 4.36); eigene Rechnung",
     "status": "schaetzung",
-    "anmerkung": "Strecke 2010/11 nicht gelesen; nur Überschlag"
+    "anmerkung": "Strecke 2010/11 nicht gelesen; nur Überschlag; geprüft am 20.12.2026: Bisher 18–21 kg aus angenommener Strecke 1.300–1.500. Die Strecke 2010/11 steht im PEFC-Bericht (1.116 Stück, Quelle TMLFUN); damit 276 dt / 1.116 = 24,7 kg Jagdgewicht je Stück. Unschärfe: unklar, ob die Strecke Fallwild enthält (dann je verwertetem Stück etwas mehr). Plausibel neben Rehwild 9,6 kg und Rotwild 44,9 kg je Stück aus derselben Tabelle und derselben Streckenreihe.",
+    "wert": 24.7
   },
   {
     "id": "wa-damwild-jagdzeit-beginn",
@@ -333,7 +330,7 @@
     "quelle": "tlt-2023-drs-7-7755-rotwild",
     "fundstelle": "Anlage 2 (2014/15–2021/22)",
     "status": "belegt",
-    "anmerkung": ""
+    "anmerkung": "geprüft am 20.12.2026: Spanne stimmt (75,7 % 2014/15 bis 83,9 % 2015/16; 2021/22 76,7 %). Der niedrigste Wert 2014/15 ist unvollständig (Fußnote 2: ohne Landkreis Schmalkalden-Meiningen; Thüringer Wald ohne Ilm-Kreis; Saale-Orla und Sonneberg teils Dreijahresmittel)."
   },
   {
     "id": "wa-rotwildgebiet-anteil-landesflaeche",
@@ -3918,7 +3915,7 @@
     "quelle": "djv-2025-wild-bericht-2023",
     "fundstelle": "S. 12",
     "status": "belegt",
-    "anmerkung": ""
+    "anmerkung": "geprüft am 20.12.2026: Quelle sagt „mindestens 17,5 %“ (Untergrenze), weil aus Mecklenburg-Vorpommern, Saarland und Schleswig-Holstein nur Gesamtstrecken vorlagen; bundesweiter Wert, nicht Thüringen."
   },
   {
     "id": "wa-feldhase-unterschaetzung-revierschaetzung",
@@ -5106,7 +5103,7 @@
     "quelle": "tlt-2025-drs-8-2210-schwarzwildpraemie",
     "fundstelle": "Antworten 6 und 7, eigene Division",
     "status": "schaetzung",
-    "anmerkung": "484.415 € / 16.087 Stück; Erhöhung 2024 laut Antwort 4, unterjährig wirksam"
+    "anmerkung": "484.415 € / 16.087 Stück; Erhöhung 2024 laut Antwort 4, unterjährig wirksam; geprüft am 20.12.2026: Mischwert eines unterjährig geänderten Satzes; kein Fördersatz. Rechnerisch: 25 € × x + 35 € × y = 484.415 €, x + y = 16.087 → y ≈ 8.224 Stück zum neuen Satz; ein neuer Satz von 30 € wäre mit dem Betrag nicht vereinbar."
   },
   {
     "id": "wa-asp-pauschale-je-stueck-2025",
@@ -5118,7 +5115,7 @@
     "quelle": "fid-2025-jagdpraemie-asp",
     "fundstelle": "Meldung vom 19.05.2025",
     "status": "schaetzung",
-    "anmerkung": "nur sekundär (Meldung nach Pressemitteilung TMUENF); Richtlinientext nicht gelesen"
+    "anmerkung": "nur sekundär (Meldung nach Pressemitteilung TMUENF); Richtlinientext nicht gelesen; geprüft am 20.12.2026: Meldung nennt 35 € je erlegtem Wildschwein und 25 € je Hundeeinsatz, rund 400.000 € Mittel. Richtlinientext nicht lesbar (Bot-Schutz). Gestützt durch Drs. 8/2210: Erhöhung 2024 (Antwort 4) und Mischwert 2024 von 30,11 €/Stück, der nur mit einem neuen Satz über 30 € vereinbar ist; die Bagatellgrenze 140 € entspricht 4 × 35 €."
   },
   {
     "id": "wa-asp-pauschale-hund-2025",
@@ -5130,7 +5127,7 @@
     "quelle": "fid-2025-jagdpraemie-asp",
     "fundstelle": "Meldung vom 19.05.2025",
     "status": "schaetzung",
-    "anmerkung": "nur sekundär"
+    "anmerkung": "nur sekundär; geprüft am 20.12.2026: Für 2018 bis 2024 primär belegt: ausgezahlte Beträge geteilt durch geförderte Einsätze (Drs. 8/2210, Antworten 6 und 7) ergeben jedes Jahr genau 25,00 € je Einsatz; die 2. Änderung 2024 erhöhte nur die Schwarzwildpauschale. Bagatellgrenze 50 € = 2 Einsätze."
   },
   {
     "id": "wa-asp-haushaltsansatz-2021",
@@ -5197,12 +5194,12 @@
     "groesse": "Ausgezahlte ASP-Aufwandspauschalen im Jagdjahr 2025/26",
     "wert": 584000,
     "einheit": "EUR",
-    "bezugsjahr": 2026,
+    "bezugsjahr": 2025,
     "geltung": "Thüringen",
     "quelle": "proplanta-2026-asp-aufwandspauschale",
     "fundstelle": "dpa-Meldung 13.09.2026",
     "status": "schaetzung",
-    "anmerkung": "Presse: 'gut 584.000 Euro', rund 1.300 Anträge; Drucksache nicht gelesen"
+    "anmerkung": "Presse: 'gut 584.000 Euro', rund 1.300 Anträge; Drucksache nicht gelesen; geprüft am 20.12.2026: Meldung bestätigt; zugrunde liegende Landtagsantwort (Anfrage Nadine Hoffmann, 2026) nicht gefunden. Bezugsjahr von 2026 auf 2025 gesetzt (Jagdjahr 2025/26, Konvention Anfangsjahr wie bei den Strecken). Achtung: Jagdjahr, nicht Kalenderjahr wie die Reihe wa-asp-*-ausgezahlt-2019…2024."
   },
   {
     "id": "wa-asp-bagatellgrenze-schwarzwild",
@@ -5214,7 +5211,7 @@
     "quelle": "thueringenforst-2026-formulare-jagd",
     "fundstelle": "Formularcenter Jagd",
     "status": "belegt",
-    "anmerkung": "seit 01.01.2021"
+    "anmerkung": "Bagatellgrenze eingeführt zum 01.01.2021; der Betrag wurde mit den Änderungen der FR-ASP-Jagd 2022 und 2024 angepasst (Drs. 8/2210, Antwort 4). 140 € entspricht 4 × 35 € und gilt damit erst seit 2024; frühere Beträge nicht gelesen. geprüft am 20.12.2026: Anmerkung „seit 01.01.2021“ bezog sich nur auf die Einführung der Grenze, nicht auf den Betrag."
   },
   {
     "id": "wa-asp-bagatellgrenze-hund",
@@ -5338,7 +5335,7 @@
     "quelle": "tmsgaf-2026-asp-informationen",
     "fundstelle": "Seite Allgemein",
     "status": "belegt",
-    "anmerkung": "'bis zu 90 %'"
+    "anmerkung": "'bis zu 90 %'; geprüft am 20.12.2026: „bis zu 90 Prozent“ bestätigt. Dieselbe Seite nennt beim akuten Verlauf „Tod nach 6 bis 10 Tagen bei nahezu 100 % der infizierten Tiere“; für das Spiel ist 90–100 % die passende Spanne."
   },
   {
     "id": "wa-asp-kadaversuchhunde-th",
@@ -5719,144 +5716,144 @@
     "groesse": "Fallwild Rehwild (überwiegend Straßenverkehr)",
     "wert": 4150,
     "einheit": "Stück",
-    "bezugsjahr": 2024,
+    "bezugsjahr": 2023,
     "geltung": "Thüringen",
     "quelle": "djv-2026-wildunfallstatistik",
     "fundstelle": "Infografik Wildunfall-Statistik 2023/2024, Zeile Thüringen",
     "status": "belegt",
-    "anmerkung": "auf 10 gerundet"
+    "anmerkung": "auf 10 gerundet; geprüft am 20.12.2026: Wert bestätigt. Bezugsjahr auf 2023 gesetzt (Jagdjahr 2023/2024, Konvention Anfangsjahr wie die Streckenreihen); vorher Endjahr."
   },
   {
     "id": "wa-wildunfall-fallwild-schwarzwild-2023-24",
     "groesse": "Fallwild Schwarzwild (überwiegend Straßenverkehr)",
     "wert": 480,
     "einheit": "Stück",
-    "bezugsjahr": 2024,
+    "bezugsjahr": 2023,
     "geltung": "Thüringen",
     "quelle": "djv-2026-wildunfallstatistik",
     "fundstelle": "Infografik Wildunfall-Statistik 2023/2024, Zeile Thüringen",
     "status": "belegt",
-    "anmerkung": "auf 10 gerundet"
+    "anmerkung": "auf 10 gerundet; geprüft am 20.12.2026: Wert bestätigt. Bezugsjahr auf 2023 gesetzt (Jagdjahr 2023/2024, Konvention Anfangsjahr wie die Streckenreihen); vorher Endjahr."
   },
   {
     "id": "wa-wildunfall-fallwild-rotwild-2023-24",
     "groesse": "Fallwild Rotwild (überwiegend Straßenverkehr)",
     "wert": 170,
     "einheit": "Stück",
-    "bezugsjahr": 2024,
+    "bezugsjahr": 2023,
     "geltung": "Thüringen",
     "quelle": "djv-2026-wildunfallstatistik",
     "fundstelle": "Infografik Wildunfall-Statistik 2023/2024, Zeile Thüringen",
     "status": "belegt",
-    "anmerkung": "auf 10 gerundet"
+    "anmerkung": "auf 10 gerundet; geprüft am 20.12.2026: Wert bestätigt. Bezugsjahr auf 2023 gesetzt (Jagdjahr 2023/2024, Konvention Anfangsjahr wie die Streckenreihen); vorher Endjahr."
   },
   {
     "id": "wa-wildunfall-fallwild-damwild-2023-24",
     "groesse": "Fallwild Damwild (überwiegend Straßenverkehr)",
     "wert": 70,
     "einheit": "Stück",
-    "bezugsjahr": 2024,
+    "bezugsjahr": 2023,
     "geltung": "Thüringen",
     "quelle": "djv-2026-wildunfallstatistik",
     "fundstelle": "Infografik Wildunfall-Statistik 2023/2024, Zeile Thüringen",
     "status": "belegt",
-    "anmerkung": "auf 10 gerundet"
+    "anmerkung": "auf 10 gerundet; geprüft am 20.12.2026: Wert bestätigt. Bezugsjahr auf 2023 gesetzt (Jagdjahr 2023/2024, Konvention Anfangsjahr wie die Streckenreihen); vorher Endjahr."
   },
   {
     "id": "wa-wildunfall-fallwild-rehwild-2024-25",
     "groesse": "Fallwild Rehwild (überwiegend Straßenverkehr)",
     "wert": 4050,
     "einheit": "Stück",
-    "bezugsjahr": 2025,
+    "bezugsjahr": 2024,
     "geltung": "Thüringen",
     "quelle": "djv-2026-wildunfallstatistik",
     "fundstelle": "Infografik Wildunfall-Statistik 2024/2025, Zeile Thüringen",
     "status": "belegt",
-    "anmerkung": "auf 10 gerundet"
+    "anmerkung": "auf 10 gerundet; geprüft am 20.12.2026: Wert bestätigt. Bezugsjahr auf 2024 gesetzt (Jagdjahr 2024/2025, Konvention Anfangsjahr wie die Streckenreihen); vorher Endjahr."
   },
   {
     "id": "wa-wildunfall-fallwild-schwarzwild-2024-25",
     "groesse": "Fallwild Schwarzwild (überwiegend Straßenverkehr)",
     "wert": 520,
     "einheit": "Stück",
-    "bezugsjahr": 2025,
+    "bezugsjahr": 2024,
     "geltung": "Thüringen",
     "quelle": "djv-2026-wildunfallstatistik",
     "fundstelle": "Infografik Wildunfall-Statistik 2024/2025, Zeile Thüringen",
     "status": "belegt",
-    "anmerkung": "auf 10 gerundet"
+    "anmerkung": "auf 10 gerundet; geprüft am 20.12.2026: Wert bestätigt. Bezugsjahr auf 2024 gesetzt (Jagdjahr 2024/2025, Konvention Anfangsjahr wie die Streckenreihen); vorher Endjahr."
   },
   {
     "id": "wa-wildunfall-fallwild-rotwild-2024-25",
     "groesse": "Fallwild Rotwild (überwiegend Straßenverkehr)",
     "wert": 160,
     "einheit": "Stück",
-    "bezugsjahr": 2025,
+    "bezugsjahr": 2024,
     "geltung": "Thüringen",
     "quelle": "djv-2026-wildunfallstatistik",
     "fundstelle": "Infografik Wildunfall-Statistik 2024/2025, Zeile Thüringen",
     "status": "belegt",
-    "anmerkung": "auf 10 gerundet"
+    "anmerkung": "auf 10 gerundet; geprüft am 20.12.2026: Wert bestätigt. Bezugsjahr auf 2024 gesetzt (Jagdjahr 2024/2025, Konvention Anfangsjahr wie die Streckenreihen); vorher Endjahr."
   },
   {
     "id": "wa-wildunfall-fallwild-damwild-2024-25",
     "groesse": "Fallwild Damwild (überwiegend Straßenverkehr)",
     "wert": 100,
     "einheit": "Stück",
-    "bezugsjahr": 2025,
+    "bezugsjahr": 2024,
     "geltung": "Thüringen",
     "quelle": "djv-2026-wildunfallstatistik",
     "fundstelle": "Infografik Wildunfall-Statistik 2024/2025, Zeile Thüringen",
     "status": "belegt",
-    "anmerkung": "auf 10 gerundet"
+    "anmerkung": "auf 10 gerundet; geprüft am 20.12.2026: Wert bestätigt. Bezugsjahr auf 2024 gesetzt (Jagdjahr 2024/2025, Konvention Anfangsjahr wie die Streckenreihen); vorher Endjahr."
   },
   {
     "id": "wa-wildunfall-fallwildanteil-rehwild",
     "groesse": "Fallwild 2024/25 in Prozent der Jahresstrecke 2024/25",
     "wert": 9.9,
     "einheit": "Prozent",
-    "bezugsjahr": 2025,
+    "bezugsjahr": 2024,
     "geltung": "Thüringen",
     "quelle": "djv-2026-wildunfallstatistik",
     "fundstelle": "Zeile Thüringen; Strecke aus djv-2026-jahresstrecken-laender; eigene Rechnung",
     "status": "schaetzung",
-    "anmerkung": ""
+    "anmerkung": "geprüft am 20.12.2026: Rechnung nachvollzogen: 4050 / 41.063 = 9,86 %. Nenner ist die Strecke einschließlich Fallwild; Rundung des Fallwilds auf 10 ohne Einfluss. Vergleich 2023/24: 4.150/42.210 = 9,8 %. Bezugsjahr von 2025 auf 2024 gesetzt (Jagdjahr 2024/25, Konvention Anfangsjahr)."
   },
   {
     "id": "wa-wildunfall-fallwildanteil-schwarzwild",
     "groesse": "Fallwild 2024/25 in Prozent der Jahresstrecke 2024/25",
     "wert": 1.5,
     "einheit": "Prozent",
-    "bezugsjahr": 2025,
+    "bezugsjahr": 2024,
     "geltung": "Thüringen",
     "quelle": "djv-2026-wildunfallstatistik",
     "fundstelle": "Zeile Thüringen; Strecke aus djv-2026-jahresstrecken-laender; eigene Rechnung",
     "status": "schaetzung",
-    "anmerkung": ""
+    "anmerkung": "geprüft am 20.12.2026: Rechnung nachvollzogen: 520 / 34.934 = 1,49 %. Nenner ist die Strecke einschließlich Fallwild; Rundung des Fallwilds auf 10 ohne Einfluss. Vergleich 2023/24: 480/30.695 = 1,6 %. Bezugsjahr von 2025 auf 2024 gesetzt (Jagdjahr 2024/25, Konvention Anfangsjahr)."
   },
   {
     "id": "wa-wildunfall-fallwildanteil-rotwild",
     "groesse": "Fallwild 2024/25 in Prozent der Jahresstrecke 2024/25",
     "wert": 2.5,
     "einheit": "Prozent",
-    "bezugsjahr": 2025,
+    "bezugsjahr": 2024,
     "geltung": "Thüringen",
     "quelle": "djv-2026-wildunfallstatistik",
     "fundstelle": "Zeile Thüringen; Strecke aus djv-2026-jahresstrecken-laender; eigene Rechnung",
     "status": "schaetzung",
-    "anmerkung": ""
+    "anmerkung": "geprüft am 20.12.2026: Rechnung nachvollzogen: 160 / 6.382 = 2,51 %. Nenner ist die Strecke einschließlich Fallwild; Fallwild auf 10 gerundet, daher Spanne etwa 2,4–2,6 %. Vergleich 2023/24: 170/6.882 = 2,5 %. Bezugsjahr von 2025 auf 2024 gesetzt (Jagdjahr 2024/25, Konvention Anfangsjahr)."
   },
   {
     "id": "wa-wildunfall-fallwildanteil-damwild",
     "groesse": "Fallwild 2024/25 in Prozent der Jahresstrecke 2024/25",
     "wert": 4.6,
     "einheit": "Prozent",
-    "bezugsjahr": 2025,
+    "bezugsjahr": 2024,
     "geltung": "Thüringen",
     "quelle": "djv-2026-wildunfallstatistik",
     "fundstelle": "Zeile Thüringen; Strecke aus djv-2026-jahresstrecken-laender; eigene Rechnung",
     "status": "schaetzung",
-    "anmerkung": ""
+    "anmerkung": "geprüft am 20.12.2026: Rechnung nachvollzogen: 100 / 2.156 = 4,64 %. Nenner ist die Strecke einschließlich Fallwild; Fallwild auf 10 gerundet, daher Spanne etwa 4,4–4,9 %. Vergleich 2023/24: 70/2.173 = 3,2 %. Bezugsjahr von 2025 auf 2024 gesetzt (Jagdjahr 2024/25, Konvention Anfangsjahr)."
   },
   {
     "id": "wa-wildunfall-gdv-anzahl-2025",
@@ -6602,9 +6599,9 @@
     "bezugsjahr": 2014,
     "geltung": "Thüringen, Landeswald",
     "quelle": "tlt-2018-drs-6-5775-wildtiere-bejagung",
-    "fundstelle": "Antwort zu Frage 114",
+    "fundstelle": "S. 28, Antwort zu Frage 114",
     "status": "schaetzung",
-    "anmerkung": "Planungsgröße aus stichprobenweiser Zählung (Frage 115)."
+    "anmerkung": "Planungsgröße aus stichprobenweiser Zählung (Frage 115). geprüft am 20.12.2026: Wert bestätigt (S. 28). Die Antwort unterstellt ein Geschlechterverhältnis 1 : 1 und gliedert den Frühjahrsbestand männlich 30/15/5 %, weiblich 10/40 % (Jugend-/mittlere/obere Klasse)."
   },
   {
     "id": "wa-muffel-fruehjahrsbestand-landesforst-2017",
@@ -6614,13 +6611,13 @@
     "bezugsjahr": 2017,
     "geltung": "Thüringen, Landeswald",
     "quelle": "tlt-2018-drs-6-5775-wildtiere-bejagung",
-    "fundstelle": "Antwort zu Frage 114",
+    "fundstelle": "S. 28, Antwort zu Frage 114",
     "status": "schaetzung",
-    "anmerkung": "Planungsgröße."
+    "anmerkung": "Planungsgröße. geprüft am 20.12.2026: Wert bestätigt (S. 28). Die Antwort unterstellt ein Geschlechterverhältnis 1 : 1 und gliedert den Frühjahrsbestand männlich 30/15/5 %, weiblich 10/40 % (Jugend-/mittlere/obere Klasse)."
   },
   {
     "id": "wa-muffel-strecke-landesforst-2012",
-    "groesse": "Muffelwildstrecke in den Eigenjagdbezirken der Landesforstanstalt, Kalenderjahr 2012",
+    "groesse": "Muffelwildstrecke in den Eigenjagdbezirken der Landesforstanstalt, Jahr 2012 (inkl. Fall- und Unfallwild)",
     "wert": 180,
     "einheit": "Stück",
     "bezugsjahr": 2012,
@@ -6628,11 +6625,11 @@
     "quelle": "tlt-2019-drs-6-7215-wildtiermanagement",
     "fundstelle": "Antwort, Streckentabelle",
     "status": "belegt",
-    "anmerkung": "Kalenderjahr, nicht Jagdjahr."
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt (Drs. 6/7215, Antwort zu 5.). Die Quelle sagt „in den Jahren 2012 bis 2018“ und nennt nicht, ob Kalender- oder Jagdjahr gemeint ist; der frühere Vermerk „Kalenderjahr, nicht Jagdjahr“ war nicht belegt. Fall- und Unfallwild eingeschlossen."
   },
   {
     "id": "wa-muffel-strecke-landesforst-2013",
-    "groesse": "Muffelwildstrecke in den Eigenjagdbezirken der Landesforstanstalt, Kalenderjahr 2013",
+    "groesse": "Muffelwildstrecke in den Eigenjagdbezirken der Landesforstanstalt, Jahr 2013 (inkl. Fall- und Unfallwild)",
     "wert": 215,
     "einheit": "Stück",
     "bezugsjahr": 2013,
@@ -6640,11 +6637,11 @@
     "quelle": "tlt-2019-drs-6-7215-wildtiermanagement",
     "fundstelle": "Antwort, Streckentabelle",
     "status": "belegt",
-    "anmerkung": "Kalenderjahr, nicht Jagdjahr."
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt (Drs. 6/7215, Antwort zu 5.). Die Quelle sagt „in den Jahren 2012 bis 2018“ und nennt nicht, ob Kalender- oder Jagdjahr gemeint ist; der frühere Vermerk „Kalenderjahr, nicht Jagdjahr“ war nicht belegt. Fall- und Unfallwild eingeschlossen."
   },
   {
     "id": "wa-muffel-strecke-landesforst-2014",
-    "groesse": "Muffelwildstrecke in den Eigenjagdbezirken der Landesforstanstalt, Kalenderjahr 2014",
+    "groesse": "Muffelwildstrecke in den Eigenjagdbezirken der Landesforstanstalt, Jahr 2014 (inkl. Fall- und Unfallwild)",
     "wert": 228,
     "einheit": "Stück",
     "bezugsjahr": 2014,
@@ -6652,11 +6649,11 @@
     "quelle": "tlt-2019-drs-6-7215-wildtiermanagement",
     "fundstelle": "Antwort, Streckentabelle",
     "status": "belegt",
-    "anmerkung": "Kalenderjahr, nicht Jagdjahr."
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt (Drs. 6/7215, Antwort zu 5.). Die Quelle sagt „in den Jahren 2012 bis 2018“ und nennt nicht, ob Kalender- oder Jagdjahr gemeint ist; der frühere Vermerk „Kalenderjahr, nicht Jagdjahr“ war nicht belegt. Fall- und Unfallwild eingeschlossen."
   },
   {
     "id": "wa-muffel-strecke-landesforst-2015",
-    "groesse": "Muffelwildstrecke in den Eigenjagdbezirken der Landesforstanstalt, Kalenderjahr 2015",
+    "groesse": "Muffelwildstrecke in den Eigenjagdbezirken der Landesforstanstalt, Jahr 2015 (inkl. Fall- und Unfallwild)",
     "wert": 225,
     "einheit": "Stück",
     "bezugsjahr": 2015,
@@ -6664,11 +6661,11 @@
     "quelle": "tlt-2019-drs-6-7215-wildtiermanagement",
     "fundstelle": "Antwort, Streckentabelle",
     "status": "belegt",
-    "anmerkung": "Kalenderjahr, nicht Jagdjahr."
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt (Drs. 6/7215, Antwort zu 5.). Die Quelle sagt „in den Jahren 2012 bis 2018“ und nennt nicht, ob Kalender- oder Jagdjahr gemeint ist; der frühere Vermerk „Kalenderjahr, nicht Jagdjahr“ war nicht belegt. Fall- und Unfallwild eingeschlossen."
   },
   {
     "id": "wa-muffel-strecke-landesforst-2016",
-    "groesse": "Muffelwildstrecke in den Eigenjagdbezirken der Landesforstanstalt, Kalenderjahr 2016",
+    "groesse": "Muffelwildstrecke in den Eigenjagdbezirken der Landesforstanstalt, Jahr 2016 (inkl. Fall- und Unfallwild)",
     "wert": 199,
     "einheit": "Stück",
     "bezugsjahr": 2016,
@@ -6676,11 +6673,11 @@
     "quelle": "tlt-2019-drs-6-7215-wildtiermanagement",
     "fundstelle": "Antwort, Streckentabelle",
     "status": "belegt",
-    "anmerkung": "Kalenderjahr, nicht Jagdjahr."
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt (Drs. 6/7215, Antwort zu 5.). Die Quelle sagt „in den Jahren 2012 bis 2018“ und nennt nicht, ob Kalender- oder Jagdjahr gemeint ist; der frühere Vermerk „Kalenderjahr, nicht Jagdjahr“ war nicht belegt. Fall- und Unfallwild eingeschlossen."
   },
   {
     "id": "wa-muffel-strecke-landesforst-2017",
-    "groesse": "Muffelwildstrecke in den Eigenjagdbezirken der Landesforstanstalt, Kalenderjahr 2017",
+    "groesse": "Muffelwildstrecke in den Eigenjagdbezirken der Landesforstanstalt, Jahr 2017 (inkl. Fall- und Unfallwild)",
     "wert": 254,
     "einheit": "Stück",
     "bezugsjahr": 2017,
@@ -6688,11 +6685,11 @@
     "quelle": "tlt-2019-drs-6-7215-wildtiermanagement",
     "fundstelle": "Antwort, Streckentabelle",
     "status": "belegt",
-    "anmerkung": "Kalenderjahr, nicht Jagdjahr."
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt (Drs. 6/7215, Antwort zu 5.). Die Quelle sagt „in den Jahren 2012 bis 2018“ und nennt nicht, ob Kalender- oder Jagdjahr gemeint ist; der frühere Vermerk „Kalenderjahr, nicht Jagdjahr“ war nicht belegt. Fall- und Unfallwild eingeschlossen."
   },
   {
     "id": "wa-muffel-strecke-landesforst-2018",
-    "groesse": "Muffelwildstrecke in den Eigenjagdbezirken der Landesforstanstalt, Kalenderjahr 2018",
+    "groesse": "Muffelwildstrecke in den Eigenjagdbezirken der Landesforstanstalt, Jahr 2018 (inkl. Fall- und Unfallwild)",
     "wert": 174,
     "einheit": "Stück",
     "bezugsjahr": 2018,
@@ -6700,7 +6697,7 @@
     "quelle": "tlt-2019-drs-6-7215-wildtiermanagement",
     "fundstelle": "Antwort, Streckentabelle",
     "status": "belegt",
-    "anmerkung": "Kalenderjahr, nicht Jagdjahr."
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt (Drs. 6/7215, Antwort zu 5.). Die Quelle sagt „in den Jahren 2012 bis 2018“ und nennt nicht, ob Kalender- oder Jagdjahr gemeint ist; der frühere Vermerk „Kalenderjahr, nicht Jagdjahr“ war nicht belegt. Fall- und Unfallwild eingeschlossen."
   },
   {
     "id": "wa-muffel-strecke-privat-2024",
@@ -6720,10 +6717,11 @@
     "wert": 284,
     "einheit": "Stück",
     "bezugsjahr": 2024,
-    "geltung": "Thüringen",
+    "geltung": "Thüringen, Fiskusflächen (Landeswald)",
     "quelle": "ljv-th-2026-ig-muffelwild-versammlung",
     "fundstelle": "Bericht Mitgliederversammlung",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt. Die Quelle spricht von „Fiskusflächen“, nicht ausdrücklich von Landeswald; Jagdjahr aus der Differenz zur Vorjahresstrecke (−269) erschlossen."
   },
   {
     "id": "wa-muffel-fallwildanteil-th-2024",
@@ -6951,7 +6949,7 @@
     "quelle": "hille-2003-endoparasiten-muffelwild-thueringen",
     "fundstelle": "S. 38–40",
     "status": "schaetzung",
-    "anmerkung": "Angabe um 2001/02; „ca.“-Wert. Flächen der heutigen ThürEGVO-Gebiete nicht veröffentlicht gefunden."
+    "anmerkung": "Angabe um 2001/02; in der Quelle als genaue Zahl ohne „ca.“. Flächen der heutigen ThürEGVO-Gebiete nicht veröffentlicht gefunden. geprüft am 20.12.2026: Wert bestätigt; der frühere Vermerk „ca.-Wert“ traf hier nicht zu. Die Quelle nennt nicht ausdrücklich die Hegegemeinschaft als Urheber der Zahl."
   },
   {
     "id": "wa-muffel-bestand-vorderrhoen-2002",
@@ -7023,7 +7021,7 @@
     "quelle": "hille-2003-endoparasiten-muffelwild-thueringen",
     "fundstelle": "S. 38–40",
     "status": "schaetzung",
-    "anmerkung": "Angabe um 2001/02; „ca.“-Wert. Flächen der heutigen ThürEGVO-Gebiete nicht veröffentlicht gefunden."
+    "anmerkung": "Angabe um 2001/02; in der Quelle als genaue Zahl ohne „ca.“. Flächen der heutigen ThürEGVO-Gebiete nicht veröffentlicht gefunden. geprüft am 20.12.2026: Wert bestätigt; der frühere Vermerk „ca.-Wert“ traf hier nicht zu. Die Quelle nennt nicht ausdrücklich die Hegegemeinschaft als Urheber der Zahl."
   },
   {
     "id": "wa-muffel-bestand-reinstaedter-grund-2002",
@@ -7074,7 +7072,7 @@
     "quelle": "hille-2003-endoparasiten-muffelwild-thueringen",
     "fundstelle": "S. 38–40",
     "status": "schaetzung",
-    "anmerkung": "Angabe um 2001/02; „ca.“-Wert. Flächen der heutigen ThürEGVO-Gebiete nicht veröffentlicht gefunden."
+    "anmerkung": "Angabe um 2001/02; in der Quelle als genaue Zahl ohne „ca.“. Flächen der heutigen ThürEGVO-Gebiete nicht veröffentlicht gefunden. geprüft am 20.12.2026: Wert bestätigt; der frühere Vermerk „ca.-Wert“ traf hier nicht zu. Die Quelle nennt nicht ausdrücklich die Hegegemeinschaft als Urheber der Zahl."
   },
   {
     "id": "wa-muffel-bestand-uhlstaedter-heide-orlatal-2002",
@@ -7098,7 +7096,7 @@
     "quelle": "hille-2003-endoparasiten-muffelwild-thueringen",
     "fundstelle": "S. 38–40",
     "status": "schaetzung",
-    "anmerkung": "Angabe um 2001/02; „ca.“-Wert. Flächen der heutigen ThürEGVO-Gebiete nicht veröffentlicht gefunden."
+    "anmerkung": "Angabe um 2001/02; in der Quelle als genaue Zahl ohne „ca.“. Flächen der heutigen ThürEGVO-Gebiete nicht veröffentlicht gefunden. geprüft am 20.12.2026: Wert bestätigt; der frühere Vermerk „ca.-Wert“ traf hier nicht zu. Die Quelle nennt nicht ausdrücklich die Hegegemeinschaft als Urheber der Zahl."
   },
   {
     "id": "wa-muffel-bestand-leutenberg-2002",
@@ -7126,8 +7124,9 @@
     "bezugsjahr": 1998,
     "geltung": "Thüringen",
     "quelle": "hille-2003-endoparasiten-muffelwild-thueringen",
-    "fundstelle": "Kapitel Thüringen",
-    "status": "belegt"
+    "fundstelle": "S. 2 (Einleitung), nach ANON. 2000",
+    "status": "schaetzung",
+    "anmerkung": "geprüft am 20.12.2026: Wert steht in Hille 2003 auf S. 2, aber nur als Wiedergabe von ANON. 2000; die Fundstelle „Kapitel Thüringen“ war ungenau. Für 1993/94–1998/99 deckt sich die Spanne mit der Primärreihe aus Drs. 6/2159 (852–1.221)."
   },
   {
     "id": "wa-muffel-zuwachs-literatur",
@@ -7140,21 +7139,21 @@
     "bezugsjahr": 2005,
     "geltung": "Mitteleuropa, frei lebend",
     "quelle": "grauheding-2005-muffelwild-donnersberg",
-    "fundstelle": "Abschnitt Zuwachs",
+    "fundstelle": "S. 18 (Literaturwerte nach DJV 1998 und Haseder/Stinglwagner 1999)",
     "status": "umstritten",
     "anmerkung": "Faustwert rund 70 %, Bergland rund 60 %; Thüringer Planungswert 75 % (jagd-zuwachsrate-muffel-th). Piegert 2022 nennt 40–100 %."
   },
   {
     "id": "wa-muffel-zuwachs-donnersberg",
-    "groesse": "Mittlerer Zuwachs im Muffelvorkommen Donnersberg 1959–2004",
+    "groesse": "Angenommene mittlere Zuwachsrate im Muffelvorkommen Donnersberg während der Einbürgerungsperiode (Rechenannahme Orthwein 1986)",
     "wert": 68,
     "einheit": "% des weiblichen Bestands",
-    "bezugsjahr": 2004,
+    "bezugsjahr": 1986,
     "geltung": "Rheinland-Pfalz, Donnersberg",
     "quelle": "grauheding-2005-muffelwild-donnersberg",
-    "fundstelle": "Abschnitt Zuwachs",
-    "status": "belegt",
-    "anmerkung": "Erste 15 Jahre bis 80 %, später 62 %."
+    "fundstelle": "S. 12",
+    "status": "schaetzung",
+    "anmerkung": "Erste 15 Jahre bis 80 %, später 62 %. geprüft am 20.12.2026: Der Wert ist eine Rechenannahme von Orthwein (1986) für die Bestandsrückrechnung (Faktor 2,75 aus 68 % × 43,5 % weiblicher Abschussanteil), kein über 1959–2004 gemessenes Mittel; Größe, Bezugsjahr und Status angepasst."
   },
   {
     "id": "wa-muffel-zwillingsanteil",
@@ -7164,8 +7163,9 @@
     "bezugsjahr": 2005,
     "geltung": "Mitteleuropa",
     "quelle": "grauheding-2005-muffelwild-donnersberg",
-    "fundstelle": "Abschnitt Zuwachs",
-    "status": "schaetzung"
+    "fundstelle": "S. 18",
+    "status": "schaetzung",
+    "anmerkung": "geprüft am 20.12.2026: Wert bestätigt; steht im wiedergegebenen Text von Roeder (2001) als allgemeine Angabe ohne eigene Erhebung."
   },
   {
     "id": "wa-muffel-sichtzaehlung-erfassungsgrad",
@@ -7175,8 +7175,9 @@
     "bezugsjahr": 2005,
     "geltung": "Rheinland-Pfalz, Donnersberg",
     "quelle": "grauheding-2005-muffelwild-donnersberg",
-    "fundstelle": "Abschnitt Bestandsermittlung",
-    "status": "schaetzung"
+    "fundstelle": "S. 13",
+    "status": "schaetzung",
+    "anmerkung": "geprüft am 20.12.2026: Annahme von Orthwein (1986), kein Messwert. Bei der letzten Zählung 1981/82 standen 75 gezählte 138 errechneten Tieren gegenüber (rund 54 %); danach wurden die Zählungen eingestellt."
   },
   {
     "id": "wa-muffel-gv-abschuss-donnersberg",
@@ -7186,7 +7187,7 @@
     "bezugsjahr": 2004,
     "geltung": "Rheinland-Pfalz, Donnersberg",
     "quelle": "grauheding-2005-muffelwild-donnersberg",
-    "fundstelle": "Abschnitt Geschlechterverhältnis",
+    "fundstelle": "S. 13–14",
     "status": "belegt",
     "anmerkung": "n = 1.321; bei Beobachtung und Fang 1 : 1,3."
   },
@@ -7210,7 +7211,7 @@
     "bezugsjahr": 2002,
     "geltung": "Rheinland-Pfalz, Donnersberg (Lehmböden)",
     "quelle": "grauheding-2005-muffelwild-donnersberg",
-    "fundstelle": "Abschnitt Moderhinke",
+    "fundstelle": "S. 29",
     "status": "belegt"
   },
   {
@@ -7233,7 +7234,7 @@
     "bezugsjahr": 2003,
     "geltung": "Hessen, Hinterlandswald",
     "quelle": "stier-2004-muffelwild-hinterlandswald",
-    "fundstelle": "Ergebnisse Raumnutzung",
+    "fundstelle": "S. 41–42, Tab. 5",
     "status": "belegt",
     "anmerkung": "Spanne 849–1.081 ha; n = 5."
   },
@@ -7245,7 +7246,7 @@
     "bezugsjahr": 2003,
     "geltung": "Hessen, Hinterlandswald",
     "quelle": "stier-2004-muffelwild-hinterlandswald",
-    "fundstelle": "Ergebnisse Raumnutzung",
+    "fundstelle": "S. 41–42, Tab. 5",
     "status": "belegt",
     "anmerkung": "Spanne 388–726 ha."
   },
@@ -7284,7 +7285,7 @@
     "bezugsjahr": 2004,
     "geltung": "Rheinland-Pfalz, Donnersberg",
     "quelle": "grauheding-2005-muffelwild-donnersberg",
-    "fundstelle": "Abschnitt Sozialverhalten",
+    "fundstelle": "S. 19",
     "status": "belegt",
     "anmerkung": "Auf etwa 400 ha."
   },
@@ -7308,15 +7309,19 @@
     "bezugsjahr": 2003,
     "geltung": "Hessen, Hinterlandswald",
     "quelle": "stier-2004-muffelwild-hinterlandswald",
-    "fundstelle": "S. 39",
-    "status": "belegt",
-    "anmerkung": "n = 16; Laubholz im Mittel 26 Volumenprozent."
+    "fundstelle": "Tab. 13 (S. 38) und S. 39",
+    "status": "umstritten",
+    "anmerkung": "n = 16; Laubholz im Mittel 26 Volumenprozent. geprüft am 20.12.2026: Text S. 39: 56 %; Tab. 13 S. 38: Buchenrinde (grün) in 8 von 16 Vormägen = 50 %. Spanne statt Einzelwert.",
+    "spanne": [
+      50,
+      56
+    ]
   },
   {
     "id": "wa-muffel-nahrung-graeser-ostharz",
     "groesse": "Anteil Gräser an der Nahrung im Ostharz (nach Thiele 1985)",
     "wert": 45,
-    "einheit": "% der Nahrung",
+    "einheit": "Vol.-% der Nahrung",
     "bezugsjahr": 1985,
     "geltung": "Sachsen-Anhalt, Ostharz",
     "quelle": "piegert-2022-hege-muffelwild",
@@ -7335,7 +7340,7 @@
     "bezugsjahr": 2010,
     "geltung": "Mitteleuropa",
     "quelle": "duscher-2010-muffelwild-pirsch",
-    "fundstelle": "S. 29",
+    "fundstelle": "S. 31",
     "status": "schaetzung"
   },
   {
@@ -7455,7 +7460,7 @@
     "quelle": "bundestag-2021-drs-19-27420-muffelwild",
     "fundstelle": "Tabelle 2",
     "status": "umstritten",
-    "anmerkung": "Landes- und DJV-Zahl: 1.435 (tlt-2018-drs-6-5775-wildtiere-bejagung, S. 12)."
+    "anmerkung": "Landes- und DJV-Zahl: 1.435 (tlt-2018-drs-6-5775-wildtiere-bejagung, S. 12). geprüft am 20.12.2026: Beide Werte gelten für das Jagdjahr 2015/16 (kein Jagd-/Kalenderjahr-Unterschied); Bundestabelle inkl. Fall- und Unfallwild. Alle übrigen Jahre 2010/11–2019/20 sind in Bund und Land gleich. Für das Modell die Landeszahl 1.435 verwenden."
   },
   {
     "id": "wa-muffel-strecke-brandenburg-2010",
