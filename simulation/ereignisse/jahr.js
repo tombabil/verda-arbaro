@@ -96,7 +96,8 @@ const ARTEN = () => Object.keys(annahme('sturm-artgruppen'));
  * @param {object} [o.zustand] Zustand des Bestands aus dem Vorjahr (Rückgabe zustand)
  * @param {object} [o.aktionen] { sanierung, sturmholzAufarbeitung }: Anteile 0..1, null = Landesmittel
  * @param {() => number} o.zufall
- * @param {object} [o.optionen] { volumen(art, bhd, hoehe) } Volumenfunktion des Kerns
+ * @param {object} [o.optionen] { volumen(art, bhd, hoehe) } Volumenfunktion des Kerns; { nester: true } Käferabgänge der
+ *   Einzelbäume mit Koordinaten x, y [m] in Nestern (nester.js)
  */
 export function bestandJahr({ bestand, info, kontext = {}, zustand = {}, aktionen = {}, zufall, optionen = {} }) {
   if (typeof zufall !== 'function') throw new Error('bestandJahr braucht eine Zufallsfunktion');
@@ -114,9 +115,16 @@ export function bestandJahr({ bestand, info, kontext = {}, zustand = {}, aktione
   const auf = aktionen.sturmholzAufarbeitung == null ? sRef : aktionen.sturmholzAufarbeitung;
   const schneeFichte = schnee.abgaenge.filter((a) => a.art === 'fichte').reduce((s, a) => s + a.volumen, 0);
   const liegendFichte = (sturm.sturmholzFichte + schneeFichte) * (1 - auf);
+  // Stand 4: Befallsnester (nur mit optionen.nester und Baumkoordinaten); Quellen sind auch die frisch geworfenen Fichten
+  const nester = !!optionen.nester;
+  const lage = new Map(baeume.map((b) => [b.id, b]));
+  const bruchFichte = nester && auf < 1
+    ? [...sturm.abgaenge, ...schnee.abgaenge].filter((a) => a.art === 'fichte').map((a) => lage.get(a.id))
+      .filter((b) => b && Number.isFinite(b.x) && Number.isFinite(b.y)).map((b) => ({ x: b.x, y: b.y, n: 1 - auf }))
+    : [];
   const kaefer = kaeferBestand({
     ...gemein, region: info.kaefer, witterung: info.witterung, kontext: ktx, zustand: zustand.kaefer ?? {},
-    liegendFichte, sanierung: aktionen.sanierung ?? null,
+    liegendFichte, sanierung: aktionen.sanierung ?? null, nester, bruchFichte,
   });
   const duerre = duerreBestand({ ...gemein, D: info.duerre.D, kontext: ktx });
   const brand = brandBestand({ ...gemein, hti: info.htiGefahr ?? htiGefahr(info.witterung.hti) });
@@ -140,7 +148,11 @@ export function bestandJahr({ bestand, info, kontext = {}, zustand = {}, aktione
       grosssturm: info.grosssturm ? { name: info.grosssturm.name, getroffen: sturm.getroffen } : null,
       grossschnee: info.grossschnee ? { name: info.grossschnee.name, getroffen: schnee.getroffen } : null,
       brand: brand.brand,
-      kaefer: { druck: kaefer.druck, befallsanteil: kaefer.befallsanteil, generationen: kaefer.generationen, disposition: kaefer.disposition },
+      kaefer: {
+        druck: kaefer.druck, befallsanteil: kaefer.befallsanteil, generationen: kaefer.generationen, disposition: kaefer.disposition,
+        // Stand 4: für Nachbarschaft (nester.js → nachbarBefall) und Darstellung
+        befallen: kaefer.befallen, vorratBefallsfaehig: kaefer.vorratBefallsfaehig, nester: kaefer.nester,
+      },
       liegendFichte,
     },
     zustand: { kaefer: kaefer.zustand },

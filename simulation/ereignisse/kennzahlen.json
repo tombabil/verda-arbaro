@@ -286,6 +286,78 @@
    "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-befall-endemisch-anteil-th",
    "fundstelle": "S. 4 (6.800 Fm im Borkenkäferjahr 2002)"
   },
+  "em-buchdrucker-flugdistanz-max-sumava": {
+   "wert": 1094,
+   "spanne": null,
+   "einheit": "m",
+   "quelle": "dolezal-2016-ausbreitung-markierung",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-flugdistanz-max-sumava",
+   "fundstelle": "Abstract und S. 5"
+  },
+  "em-buchdrucker-nest-weiterwachsen-anteil-npbw": {
+   "wert": 35.7,
+   "spanne": [
+    23.9,
+    47.5
+   ],
+   "einheit": "% je Jahr",
+   "quelle": "kautz-2013-dissertation-ausbreitung",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-nest-weiterwachsen-anteil-npbw",
+   "fundstelle": "Abschnitt 3.2.2, S. 38"
+  },
+  "em-buchdrucker-nester-bis-10-baeume-schweden": {
+   "wert": 60,
+   "spanne": null,
+   "einheit": "% der Nester (mehr als)",
+   "quelle": "karvemo-2023-sturm-duerre-muster",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-nester-bis-10-baeume-schweden",
+   "fundstelle": "Abstract"
+  },
+  "em-buchdrucker-nester-unter-100m2-tatra": {
+   "wert": 40,
+   "spanne": null,
+   "einheit": "% der Nester",
+   "quelle": "potterf-2019-befallsausbreitung-tatra",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-nester-unter-100m2-tatra",
+   "fundstelle": "Abstract"
+  },
+  "em-buchdrucker-nester-unter-500m2-tatra": {
+   "wert": 79,
+   "spanne": null,
+   "einheit": "% der Nester",
+   "quelle": "potterf-2019-befallsausbreitung-tatra",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-nester-unter-500m2-tatra",
+   "fundstelle": "Abstract; Form bestätigt in Kautz et al. 2011, Abschnitt 3.2, S. 602 und Abb. 4 (erste Klasse bis 500 m² am häufigsten, über 99 % der Flächen unter 2 ha)"
+  },
+  "em-buchdrucker-neubefall-anteil-100m-npbw": {
+   "wert": 65.7,
+   "spanne": [
+    52.4,
+    79
+   ],
+   "einheit": "% der Neubefallsfläche je Jahr",
+   "quelle": "kautz-2011-befallsausbreitung-npbw",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-neubefall-anteil-100m-npbw",
+   "fundstelle": "Abschnitt 3.3, S. 602 (Abstract S. 598: rund 65 %)"
+  },
+  "em-buchdrucker-neubefall-anteil-500m-npbw": {
+   "wert": 96.4,
+   "spanne": [
+    90.5,
+    100
+   ],
+   "einheit": "% der Neubefallsfläche je Jahr",
+   "quelle": "kautz-2011-befallsausbreitung-npbw",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-neubefall-anteil-500m-npbw",
+   "fundstelle": "Abschnitt 3.3, S. 602 (Abstract S. 598: rund 95 %)"
+  },
   "em-buchdrucker-stehendbefall-reihe-th": {
    "wert": 3.43,
    "spanne": null,
@@ -1117,6 +1189,30 @@
    "status": "schaetzung",
    "herkunft": "wissen/zahlen/ereignismodul.json#em-hti-trockenjahre-1991-2020-th",
    "fundstelle": "beide Sommerdateien, Spalte Thueringen"
+  },
+  "em-kaefer-wellen-abstand-mitteleuropa": {
+   "wert": null,
+   "spanne": [
+    8,
+    16
+   ],
+   "einheit": "Jahre",
+   "quelle": "wohlgemuth-2023-stoerungen-alpennordseite",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-kaefer-wellen-abstand-mitteleuropa",
+   "fundstelle": "Schweiz: Abb. Käferholz Alpennordseite 1984–2022; NP Bayerischer Wald: npbw-2025-totholzflaechen-2014-2023, Abb. 4; Tschechien: czso-2025-tezba-nahodila-hmyz, Spalte hmyzová; Sachsen: Waldschutz-Grafiken Sachsenforst"
+  },
+  "em-kaefer-wellen-dauer-mitteleuropa": {
+   "wert": 7,
+   "spanne": [
+    5,
+    9
+   ],
+   "einheit": "Jahre",
+   "quelle": "wohlgemuth-2023-stoerungen-alpennordseite",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-kaefer-wellen-dauer-mitteleuropa",
+   "fundstelle": "wie em-kaefer-wellen-abstand-mitteleuropa; Gipfel 1–4 Jahre nach dem Auslöser (Vivian 1990 → 1993, Lothar 1999 → 2003, 2018 → 2019/20)"
   },
   "em-kalamitaet-insektenholz-2018-2025-summe-th": {
    "wert": 23.03,

@@ -1,432 +1,476 @@
 {
-  "_hinweis": "Spielannahmen des Ereignismoduls: Zahlen oder Zuordnungen, für die die Wissensbasis keinen Beleg liefert. Jede Annahme nennt ihre Begründung. Fehlende Belege stehen in FEHLENDE-PARAMETER.md.",
-  "_lizenz": "CC BY-SA 4.0",
-  "annahmen": {
-    "rindenabzug-vernachlaessigt": {
-      "wert": 1,
-      "einheit": "Faktor",
-      "bereich": "allgemein",
-      "begruendung": "Schadholz der Statistik ist in m³ ohne Rinde angegeben, Vorräte in m³ mit Rinde. Für den Rindenabzug gibt es in der Wissensbasis keine Kennzahl; beide werden gleichgesetzt. Die Schadanteile werden dadurch etwas unterschätzt. Stand 3: Für den Buchdrucker gilt das nicht mehr; dort rechnet das Modul in Efm o. R. und rechnet den Fichtenvorrat mit wm-efm-vfm-verhaeltnis um (kaefer-befall-einheit). Für Sturm, Schnee und Dürre bleibt die Gleichsetzung."
+ "_hinweis": "Spielannahmen des Ereignismoduls: Zahlen oder Zuordnungen, für die die Wissensbasis keinen Beleg liefert. Jede Annahme nennt ihre Begründung. Fehlende Belege stehen in FEHLENDE-PARAMETER.md.",
+ "_lizenz": "CC BY-SA 4.0",
+ "annahmen": {
+  "rindenabzug-vernachlaessigt": {
+   "wert": 1,
+   "einheit": "Faktor",
+   "bereich": "allgemein",
+   "begruendung": "Schadholz der Statistik ist in m³ ohne Rinde angegeben, Vorräte in m³ mit Rinde. Für den Rindenabzug gibt es in der Wissensbasis keine Kennzahl; beide werden gleichgesetzt. Die Schadanteile werden dadurch etwas unterschätzt. Stand 3: Für den Buchdrucker gilt das nicht mehr; dort rechnet das Modul in Efm o. R. und rechnet den Fichtenvorrat mit wm-efm-vfm-verhaeltnis um (kaefer-befall-einheit). Für Sturm, Schnee und Dürre bleibt die Gleichsetzung."
+  },
+  "vorrat-bezug-nicht-fichte": {
+   "wert": "vorrat-bwi4-th",
+   "einheit": "Kennung",
+   "bereich": "allgemein",
+   "begruendung": "Für Kiefer/Lärche und Buche/Laubholz fehlt ein Thüringer Hektarvorrat je Baumartengruppe. Die Schadholzraten je ha dieser Gruppen werden deshalb durch den mittleren Vorrat aller Baumarten (BWI 4) geteilt; für die Fichtengruppe gilt wt-fichte-vorrat-bwi3."
+  },
+  "hti-gewichte": {
+   "wert": [
+    1,
+    1
+   ],
+   "einheit": "Gewicht Niederschlag, Temperatur",
+   "bereich": "klima",
+   "begruendung": "Hitze-Trocken-Index HTI = max(0, −z Niederschlag Sommer) + max(0, z Temperatur Sommer), Bezug 1991–2020. Die gleiche Gewichtung beider Teile ist nicht belegt; sie ist die einfachste Wahl und trennt die dokumentierten Schadjahre 2003, 2018, 2019 und 2022 klar von den übrigen."
+  },
+  "hti-trockenjahr-schwelle": {
+   "wert": 3,
+   "einheit": "Index",
+   "bereich": "klima",
+   "begruendung": "Nur für Berichte und die Häufigkeit trockener Jahre (em-hti-trockenjahre-*): Ab HTI 3 liegen genau die als Dürrejahre beschriebenen Sommer 2003, 2018, 2019 und 2022."
+  },
+  "generationen-bezug": {
+   "wert": {
+    "generationen_bei_mittel_1991_2020": 2,
+    "jahr_mit_drei_generationen": 2018
+   },
+   "einheit": "Generationen",
+   "bereich": "kaefer",
+   "begruendung": "Ohne Gradtagsumme wird die Generationenzahl des Buchdruckers linear aus der Sommertemperatur geschätzt: 2 Generationen beim Mittel 1991–2020, 3 bei der Sommertemperatur 2018, dem Jahr, in dem sich in Thüringen erstmals fast überall eine dritte Generation bildete (thueringenforst-2019-geschaeftsbericht-2018), begrenzt auf 1 bis 3 (buchdrucker-generationen-pro-jahr). Mit Gradtagsumme gilt PHENIPS (Befallsbeginn 140 Gradtage, 557 je Generation)."
+  },
+  "temperatur-offset-hoehenstufe": {
+   "wert": {
+    "planar_kollin": null,
+    "submontan": {
+     "kennung": "wt-hainich-temperatur",
+     "bezug": "geo-klima-th-temp-1991-2020"
     },
-    "vorrat-bezug-nicht-fichte": {
-      "wert": "vorrat-bwi4-th",
-      "einheit": "Kennung",
-      "bereich": "allgemein",
-      "begruendung": "Für Kiefer/Lärche und Buche/Laubholz fehlt ein Thüringer Hektarvorrat je Baumartengruppe. Die Schadholzraten je ha dieser Gruppen werden deshalb durch den mittleren Vorrat aller Baumarten (BWI 4) geteilt; für die Fichtengruppe gilt wt-fichte-vorrat-bwi3."
-    },
-    "hti-gewichte": {
-      "wert": [
-        1,
-        1
-      ],
-      "einheit": "Gewicht Niederschlag, Temperatur",
-      "bereich": "klima",
-      "begruendung": "Hitze-Trocken-Index HTI = max(0, −z Niederschlag Sommer) + max(0, z Temperatur Sommer), Bezug 1991–2020. Die gleiche Gewichtung beider Teile ist nicht belegt; sie ist die einfachste Wahl und trennt die dokumentierten Schadjahre 2003, 2018, 2019 und 2022 klar von den übrigen."
-    },
-    "hti-trockenjahr-schwelle": {
-      "wert": 3,
-      "einheit": "Index",
-      "bereich": "klima",
-      "begruendung": "Nur für Berichte und die Häufigkeit trockener Jahre (em-hti-trockenjahre-*): Ab HTI 3 liegen genau die als Dürrejahre beschriebenen Sommer 2003, 2018, 2019 und 2022."
-    },
-    "generationen-bezug": {
-      "wert": {
-        "generationen_bei_mittel_1991_2020": 2,
-        "jahr_mit_drei_generationen": 2018
-      },
-      "einheit": "Generationen",
-      "bereich": "kaefer",
-      "begruendung": "Ohne Gradtagsumme wird die Generationenzahl des Buchdruckers linear aus der Sommertemperatur geschätzt: 2 Generationen beim Mittel 1991–2020, 3 bei der Sommertemperatur 2018, dem Jahr, in dem sich in Thüringen erstmals fast überall eine dritte Generation bildete (thueringenforst-2019-geschaeftsbericht-2018), begrenzt auf 1 bis 3 (buchdrucker-generationen-pro-jahr). Mit Gradtagsumme gilt PHENIPS (Befallsbeginn 140 Gradtage, 557 je Generation)."
-    },
-    "temperatur-offset-hoehenstufe": {
-      "wert": {
-        "planar_kollin": null,
-        "submontan": {
-          "kennung": "wt-hainich-temperatur",
-          "bezug": "geo-klima-th-temp-1991-2020"
-        },
-        "montan": {
-          "kennung": "geo-nr-1-3-2-temperatur",
-          "bezug": "geo-klima-th-temp-1961-1990"
-        }
-      },
-      "einheit": "Zuordnung",
-      "bereich": "klima",
-      "begruendung": "Örtliche Temperatur = Landesmittel plus Abstand des Beispielstandorts zum Landesmittel derselben Periode: montan wie Mittlerer Thüringer Wald (Mitte 5–6 °C gegen 7,62 °C, 1961–1990), submontan wie Hainich (Mitte 7–8 °C gegen 8,71 °C; die Periode der Hainich-Angabe ist nicht genannt, angenommen 1991–2020), planar-kollin wie Landesmittel. Die Wissensbasis enthält keinen Temperaturgradienten mit der Höhe."
-    },
-    "klima-sommerdelta-aus-jahresdelta": {
-      "wert": 1,
-      "einheit": "Faktor",
-      "bereich": "klima",
-      "begruendung": "Für den Pfad Klimakrise wird die Sommertemperatur um die projizierte Änderung der Jahresmitteltemperatur (geo-proj-mdl-rcp85-temp-2071-2100) verschoben; ein Mitteldeutschland-Wert für die Sommertemperatur unter RCP8.5 fehlt in der Wissensbasis (die CMIP6-Spanne cmip6-th-temp-sommer-2071-2100 ist ein Ensemble-Minimum bis -Maximum, kein Median)."
-    },
-    "klimakrise-rampe": {
-      "wert": [
-        2026,
-        2085
-      ],
-      "einheit": "Jahr",
-      "bereich": "klima",
-      "begruendung": "Die Klimaänderung des Pfads Klimakrise wächst linear von 0 im Jahr 2026 bis zum vollen Wert 2085 (Mitte der Projektionsperiode 2071–2100) und bleibt danach gleich."
-    },
-    "witterung-perioden": {
-      "wert": {
-        "lehrjahre": [
-          1961,
-          1990
-        ],
-        "realistisch": [
-          1990,
-          2026
-        ],
-        "klimakrise": [
-          1991,
-          2026
-        ]
-      },
-      "einheit": "Jahre",
-      "bereich": "klima",
-      "begruendung": "Der Witterungsgenerator zieht ganze Sommer (Niederschlag und Temperatur gemeinsam) mit Zurücklegen aus der DWD-Reihe. Realistisch = die beobachteten Sommer 1990–2026, also die dokumentierte Häufigkeit trockener Jahre der letzten Jahrzehnte. Lehrjahre = Referenzperiode 1961–1990. Klimakrise = 1991–2026, verschoben nach der RCP8.5-Projektion für Mitteldeutschland (Temperatur, Sommerniederschlag) gegenüber 1961–1990."
-    },
-    "sturm-artgruppen": {
-      "wert": {
-        "fichte": "fichte",
-        "tanne": "fichte",
-        "douglasie": "fichte",
-        "kiefer": "kiefer",
-        "laerche": "kiefer",
-        "buche": "buche_slh",
-        "eiche": "buche_slh",
-        "alh": "buche_slh",
-        "aln": "buche_slh"
-      },
-      "einheit": "Zuordnung",
-      "bereich": "sturm",
-      "begruendung": "Zuordnung der Artengruppen des Kerns zu den Holzartengruppen der Einschlagsstatistik, für die Sturmholz je ha berechnet ist (rn-wind-je-ha-*). Tanne und Douglasie gehören statistisch zur Fichtengruppe. Eiche ist in der Statistik eine eigene Gruppe ohne Rate in der Wissensbasis und wird wie Buche/sonstiges Laubholz behandelt; das stimmt mit der Reihung Fichte > Tanne/Douglasie > Kiefer/Lärche > Buche/Eiche (hanewinkel-2015-windwurfschaeden) überein."
-    },
-    "sturm-hoehenfaktor-unten": {
-      "wert": 0.5,
-      "einheit": "relativer Faktor",
-      "bereich": "sturm",
-      "begruendung": "Die Gefährdung nimmt ab 20 m Oberhöhe deutlich zu und ist ab 30 m gleichbleibend hoch (rn-sturm-oberhoehe-zunahme, rn-sturm-oberhoehe-plateau). Zahlen für die Stärke fehlen; die logistischen Koeffizienten von Albrecht (2009) werden aus Lizenzgründen nicht genutzt. Annahme: unter 20 m Baumhöhe halbe Gefährdung, linear bis 30 m auf volle Gefährdung."
-    },
-    "sturm-hoehenfaktor-landesmittel": {
-      "wert": 0.75,
-      "einheit": "relativer Faktor",
-      "bereich": "sturm",
-      "begruendung": "Die Thüringer Raten je ha gelten für den mittleren Bestand. Dessen Höhenfaktor ist unbekannt; angenommen wird die Mitte zwischen 0,5 und 1. Der Baumfaktor wird durch diesen Wert geteilt."
-    },
-    "sturm-faktor-vernaesst": {
-      "wert": 1.5,
-      "einheit": "Faktor",
-      "bereich": "sturm",
-      "begruendung": "Nach Kyrill waren wechselfeuchte Standorte stärker geschädigt (arenhoevel-2017-fichte-thueringen, S. 84); vernässte Standorte gelten in den Sturmmodellen als gefährdeter. Eine frei nutzbare Zahl fehlt."
-    },
-    "sturm-faktor-auflichtung": {
-      "wert": 1.5,
-      "einheit": "Faktor",
-      "bereich": "sturm",
-      "begruendung": "Frisch aufgelichtete Bestände und Bestandesränder sind gefährdeter (Eingriffsgrenze 90 fm/ha nach der Kyrill-Analyse, eingriffsstaerke-max-th; Jahre seit Eingriff als Einflussgröße bei albrecht-2009-sturmschaden-versuchsflaechen). Zahl ohne Beleg."
-    },
-    "sturm-auflichtung-grenzen": {
-      "wert": {
-        "jahre": 5,
-        "entnommener_grundflaechenanteil": 0.2
-      },
-      "einheit": "a, Anteil",
-      "bereich": "sturm",
-      "begruendung": "Ein Bestand gilt als frisch aufgelichtet, wenn in den letzten 5 Jahren mindestens 20 % der Grundfläche entnommen wurden (20 % entspricht der Standardstärke der Hochdurchforstung im Kern). Ohne Beleg."
-    },
-    "sturm-faktor-laubholzbeimischung": {
-      "wert": 0.75,
-      "einheit": "Faktor",
-      "bereich": "sturm",
-      "begruendung": "10–20 % Laubholz stabilisieren einen Nadelholzbestand deutlich (rn-sturm-laubholzbeimischung-stabil); wie stark, ist nicht beziffert. Annahme: Nadelbäume in Beständen ab 10 % Laubholz-Grundfläche ein Viertel weniger gefährdet."
-    },
-    "sturm-grossereignis-faelle": {
-      "wert": {
-        "Vivian/Wiebke 1990": "sturm-1990-schadholz-th",
-        "Kyrill 2007": "sturm-2007-kyrill-schadholz-th",
-        "Friederike 2018": "sturm-2018-friederike-schadholz-th"
-      },
-      "einheit": "Kennungen",
-      "bereich": "sturm",
-      "begruendung": "Tritt ein Großsturm ein, wird einer der drei dokumentierten Thüringer Stürme ab rund 1 Mio. fm mit gleicher Wahrscheinlichkeit gezogen; seine Schadholzmenge bestimmt die Schwere. Die Sturm- und Käferkatastrophe 1946–49 ist als Mengenangabe nicht vom Käfer zu trennen und wird nicht gezogen."
-    },
-    "sturm-schadflaeche-wie-kyrill": {
-      "wert": 1,
-      "einheit": "Faktor",
-      "bereich": "sturm",
-      "begruendung": "Die geschädigte Fläche eines Großsturms ist proportional zu seiner Schadholzmenge, mit dem Verhältnis von Kyrill (2,1 % des Holzbodens bei 3 Mio. fm; rn-kyrill-flaechenanteil-holzboden-th). In einem getroffenen Bestand fällt je ha so viel Holz wie bei Kyrill im Mittel (em-kyrill-schadholz-je-ha-schadflaeche-th), höchstens der ganze Vorrat."
-    },
-    "sturm-schadform": {
-      "wert": "wurf_bruch",
-      "einheit": "Kennzeichen",
-      "bereich": "sturm",
-      "begruendung": "Wurf und Bruch werden nicht unterschieden: Die Wissensbasis enthält keine Anteile von Wurf und Bruch je Baumart oder Sturm, nur den Massenverlust von Bruchholz (rn-bruchholz-massenverlust)."
-    },
-    "kaefer-arten": {
-      "wert": [
-        "fichte"
-      ],
-      "einheit": "Artengruppen",
-      "bereich": "kaefer",
-      "begruendung": "Buchdrucker und Kupferstecher befallen die Fichte (lwf-2025-merkblatt-14-borkenkaefer). Andere Nadelbaumarten der Artengruppen werden nicht befallen."
-    },
-    "kaefer-bhd-befallsfaehig": {
-      "wert": [
-        15,
-        25
-      ],
-      "einheit": "cm",
-      "bereich": "kaefer",
-      "begruendung": "Der Buchdrucker brütet in älteren Fichten (lwf-2025-merkblatt-14-borkenkaefer, S. 1). Annahme: Befallsbereitschaft 0 unter 15 cm BHD, linear bis 1 ab 25 cm. Der Kupferstecher an jungen Fichten ist nicht abgebildet."
-    },
-    "kaefer-sanierung-referenz": {
-      "wert": 0.5,
-      "einheit": "Anteil",
-      "bereich": "kaefer",
-      "begruendung": "Anteil befallener Fichten und frischen Fichtensturmholzes, der im Landesmittel vor dem Ausflug der Jungkäfer entfernt wird. Die Kalibrierung an der Thüringer Reihe bestimmt nur das Produkt aus Vermehrung und nicht entferntem Anteil; dieser Bezugswert legt fest, wie stark die Spieleraktion ‚saubere Waldwirtschaft‘ wirkt. Eine Thüringer Zahl fehlt."
-    },
-    "kaefer-anteil-eigenpopulation": {
-      "wert": 0.5,
-      "einheit": "Anteil",
-      "bereich": "kaefer",
-      "begruendung": "Anteil des Befallsdrucks eines Bestands, der aus seinen eigenen befallenen Bäumen und seinem eigenen liegenden Fichtenholz stammt; der Rest kommt aus der Umgebung (Landesmittel oder angegebener Nachbarbefall). Ohne Beleg."
-    },
-    "kaefer-sturmholz-brutwert": {
-      "wert": 1,
-      "einheit": "Faktor",
-      "bereich": "kaefer",
-      "begruendung": "Frisches, nicht aufgearbeitetes Fichtensturmholz ist bruttaugliches Material (lwf-2025-merkblatt-14-borkenkaefer, S. 4). Annahme: Ein m³ liegendes Fichtenholz liefert so viele Käfer wie ein m³ befallene stehende Fichte."
-    },
-    "kaefer-ernteverzug": {
-      "wert": 0.5,
-      "einheit": "Anteil",
-      "bereich": "kaefer",
-      "begruendung": "Nur für den Vergleich mit der Einschlagsstatistik: Das Insekten-Schadholz eines Kalenderjahrs besteht zur Hälfte aus Befall des Vorjahrs (Spätsommerbefall wird im Folgejahr eingeschlagen; Trockenlager bis 6 Monate, lagerverzoegerung-schadholz-max). Stand 2: Nur noch Rückfall, wenn keine Kalibrierung vorliegt. Die Kalibrierung schätzt den Verzug (kaefer.einschlag.verzug) aus dem Vergleich von Befallsreihe und amtlicher Einschlagsstatistik 2018–2024."
-    },
-    "kaefer-wiederaufbau-befallsfaehiger-vorrat": {
-      "wert": {
-        "zuwachs": "zuwachs-bwi4-th-fichte",
-        "vorrat": "wt-fichte-vorrat-bwi3"
-      },
-      "einheit": "Kennungen",
-      "bereich": "kaefer",
-      "begruendung": "Rate, mit der verlorener befallsfähiger Fichtenvorrat der Region nach der Wartezeit zurückwächst: Zuwachs ÷ Vorrat der Fichte (11,5 ÷ 384 ≈ 3 % je Jahr). Ein sofortiger Wiederaufbau mit dieser Rate passt nicht zur Thüringer Reihe (der Einbruch 2026 wäre nicht erklärbar). Einwuchs neuer Fichtenflächen und Baumartenwechsel sind nicht abgebildet."
-    },
-    "duerre-artgewichte": {
-      "wert": {
-        "buche": 1,
-        "kiefer": 0.437,
-        "eiche": 0.739,
-        "laerche": 0.436,
-        "alh": 2.104,
-        "aln": 1.263,
-        "douglasie": 0.437,
-        "tanne": 0.437,
-        "fichte": 0
-      },
-      "einheit": "relativ zur Buche",
-      "bereich": "duerre",
-      "begruendung": "Verhältnis der zusätzlichen Absterberate 2017–2022 gegenüber 2012–2017 je Art zur Buche, aus den Thüringer BWI-Teilperioden der Kohlenstoffinventur (simulation/kern/koeffizienten.json, mortalitaet.teilperioden_ci2017; eigene Rechnung). Sehr kleine Stichproben (Buche 8 Tote 2017–2022). Douglasie und Tanne ohne Thüringer Werte: wie Kiefer. Fichte 0, weil ihr Trockenschaden im Modell über den Buchdrucker läuft."
-    },
-    "duerre-swb-faktoren": {
-      "wert": {
-        "gering": 0.5,
-        "mittel": 1,
-        "hoch": 2
-      },
-      "einheit": "Faktor",
-      "bereich": "duerre",
-      "begruendung": "Die Klassen des Trockenstressrisikos nach Standortswasserbilanz sind belegt (et-trockenstress-swb-schwelle-*), ihre Wirkung auf das Absterben nicht. Annahme: halbe Rate bei geringem, doppelte bei hohem Risiko. Ohne Angabe der Wasserbilanz gilt ‚mittel‘."
-    },
-    "duerre-faktor-exposition-buche": {
-      "wert": 1.5,
-      "einheit": "Faktor",
-      "bereich": "duerre",
-      "begruendung": "Südhänge, Kuppen, Bestandesränder und aufgelichtete Buchenbestände sind besonders gefährdet (nwfva-2019-waldschutzinfo-buche, S. 1, 5). Zahl ohne Beleg."
-    },
-    "duerre-swb-artzuordnung": {
-      "wert": {
-        "fichte": "fi",
-        "tanne": "fi",
-        "douglasie": "fi",
-        "buche": "bu",
-        "alh": "bu",
-        "aln": "bu",
-        "eiche": "ei",
-        "kiefer": "ki",
-        "laerche": "ki"
-      },
-      "einheit": "Zuordnung",
-      "bereich": "duerre",
-      "begruendung": "Schwellen der Standortswasserbilanz gibt es nur für Fichte, Buche, Eiche und Kiefer; die übrigen Artengruppen nutzen die Schwellen der ähnlichsten Art."
-    },
-    "zuwachs-duerre-linear": {
-      "wert": 1,
-      "einheit": "Faktor",
-      "bereich": "duerre",
-      "begruendung": "Zuwachsminderung linear im HTI: beim HTI des Sommers 2019 die Mitte der Jahrringanomalie 2019 (et-zuwachsanomalie-2019-spanne), höchstens deren Obergrenze; Douglasie mit ihrer Anomalie 2022 beim HTI 2022 (et-zuwachsanomalie-douglasie-2022). Fichte (keine Jahrringwerte) wie die übrigen Arten. Der Faktor gilt gegenüber einem Normaljahr und darf nur mit dem Zuwachsniveau 2002–2012 des Kerns verwendet werden."
-    },
-    "brand-vollschaden": {
-      "wert": 1,
-      "einheit": "Anteil",
-      "bereich": "brand",
-      "begruendung": "Innerhalb der Brandfläche sterben alle Bäume. Zahlen zum Schadgrad Thüringer Brände fehlen; die meisten sind kleine Bodenfeuer, daher überschätzt die Annahme den Holzverlust je Brand."
-    },
-    "brand-flaechenverteilung": {
-      "wert": "exponentiell",
-      "einheit": "Verteilungsform",
-      "bereich": "brand",
-      "begruendung": "Brandfläche je Brand exponentialverteilt mit dem Thüringer Mittel (rn-waldbrand-flaeche-je-brand-2010-2025-th, mit Witterung skaliert), begrenzt auf den größten Thüringer Einzelbrand (waldbrand-einzelbrand-max-th) und die Bestandesfläche. Die Form ist nicht belegt (viele Kleinstbrände, wenige große)."
-    },
-    "brand-nadel-laub-gewicht": {
-      "wert": {
-        "nadel": [
-          "em-waldbrand-nadelholzanteil-flaeche-2025-th",
-          "em-nadelholzanteil-holzboden-th"
-        ]
-      },
-      "einheit": "Kennungen",
-      "bereich": "brand",
-      "begruendung": "Gewicht Nadelholz = Anteil an der Brandfläche ÷ Anteil am Holzboden (98,3 ÷ 53,1), Laubholz entsprechend (1,7 ÷ 46,9). Beruht auf einem einzigen Jahr (2025), das von einem Großbrand in Nadelholz geprägt ist; das Laubholz-Gewicht ist daher sehr unsicher."
-    },
-    "schnee-artfaktor-laub": {
-      "wert": 0.2,
-      "einheit": "Faktor",
-      "bereich": "schnee",
-      "begruendung": "Schneebruch trifft vor allem Fichte und Kiefer; geschädigte Birken wurden meist gebogen, nicht gebrochen (schneebruch-birke-anteil-gebogen). Laubbäume ein Fünftel der Nadelbaum-Gefährdung, ohne Beleg."
-    },
-    "schnee-hoehenfaktor-ausserhalb": {
-      "wert": 0.3,
-      "einheit": "Faktor",
-      "bereich": "schnee",
-      "begruendung": "Besonders gefährdet sind Bäume von 6–15 m Höhe (schneebruch-gefaehrdete-baumhoehe). Bäume außerhalb dieses Bereichs: 30 % der Gefährdung, ohne Beleg."
-    },
-    "schnee-lagefaktor-ausserhalb": {
-      "wert": 0.1,
-      "einheit": "Faktor",
-      "bereich": "schnee",
-      "begruendung": "Gefährdet sind Lagen von 350–900 m ü. NN (schneebruch-hoehenlage). Außerhalb: 10 % der Gefährdung, ohne Beleg. Ohne Höhenangabe gelten submontan und montan als innerhalb, planar-kollin als außerhalb."
-    },
-    "schnee-hd-plateau": {
-      "wert": 100,
-      "einheit": "h/d",
-      "bereich": "schnee",
-      "begruendung": "Die Anfälligkeit steigt mit dem h/d-Wert und erreicht ein Plateau (kohnle-2014-hd-wert-schnee); Schwellen sind nicht beziffert. Gewicht = min(1, h/d ÷ 100), ohne Beleg."
-    },
-    "schnee-gefaehrdeter-flaechenanteil": {
-      "wert": 0.5,
-      "einheit": "Anteil des Holzbodens",
-      "bereich": "schnee",
-      "begruendung": "Anteil des Thüringer Holzbodens in der gefährdeten Höhenlage, auf den die Schadfläche großer Schneebrüche bezogen wird. Nicht belegt."
-    },
-    "esche-faktor-vernaesst": {
-      "wert": 1.5,
-      "einheit": "Faktor",
-      "bereich": "weitere",
-      "begruendung": "Auf vernässten Böden ist das Zusammenbruchsrisiko höher (fuchs-2024-eschentriebsterben-intensivflaechen, S. 8–9); die Stärke ist als Zahl nicht übernommen."
-    },
-    "esche-abzug-grundsterblichkeit": {
-      "wert": 0.0035,
-      "einheit": "1/a",
-      "bereich": "weitere",
-      "begruendung": "Die Grundsterblichkeit des Kerns für ALH (Periode 2012–2017, 0,35 %/a nach simulation/kern/koeffizienten.json, mortalitaet.teilperioden_ci2017.alh) enthält das Eschentriebsterben schon teilweise. Sie wird von der Ausfallrate der Esche abgezogen."
-    },
-    "formzahl-ersatz": {
-      "wert": 0.5,
-      "einheit": "Derbholzformzahl",
-      "bereich": "allgemein",
-      "begruendung": "Nur wenn der Aufrufer keine Volumenfunktion übergibt (der Kern hat eine): Stammvolumen = 0,5 × Kreisfläche × Höhe. Die Wissensbasis enthält keine Formzahl; der Wert dient nur als Notbehelf für absolute Mengen (m³/ha). Anteile hängen nicht davon ab."
-    },
-    "schnee-gewicht-landesmittel": {
-      "wert": 0.5,
-      "einheit": "relatives Gewicht",
-      "bereich": "schnee",
-      "begruendung": "Die Thüringer Grundlast an Schneebruch gilt für den mittleren Bestand; dessen mittleres Schneebruchgewicht (Lage, Baumhöhe, Art, h/d) ist unbekannt und wird mit 0,5 angenommen. Das Baumgewicht wird durch diesen Wert geteilt."
-    },
-    "kaefer-wiederaufbau-wartezeit": {
-      "wert": 30,
-      "einheit": "a",
-      "bereich": "kaefer",
-      "begruendung": "Jahre, bis auf einer Käferfläche nachwachsende Fichten wieder befallsfähig sind (BHD um 15–25 cm, siehe kaefer-bhd-befallsfaehig). Ohne Beleg; die Größenordnung folgt aus dem Durchmesserwachstum junger Fichten. Erst danach wächst der Verlust mit der Rate kaefer-wiederaufbau-befallsfaehiger-vorrat zurück."
-    },
-    "kaefer-umgebung-dichte": {
-      "wert": "Brutpool der Höhenstufe ÷ Ausgangsvorrat der Höhenstufe",
-      "einheit": "Definition",
-      "bereich": "kaefer",
-      "begruendung": "Ein Bestand spürt als Umgebungsdruck die Käferdichte der Region, gemessen als Befall des Vorjahrs geteilt durch den Ausgangsvorrat H0, nicht den Befallsanteil am noch vorhandenen Restvorrat. Das Regionalmodell erklärt den Rückgang nach 2023 durch Erschöpfung des befallsfähigen Vorrats; ein Spielerbestand mit alten Fichten ist aber nicht der letzte, besonders anfällige Rest. Solange der Vorrat nicht erschöpft ist, sind beide Größen gleich. Stand 2: je Höhenstufe gerechnet; Brutpool = Befall des Vorjahrs + nicht aufgearbeitetes frisches Fichtenholz, gemischt mit dem Landesmittel nach dem kalibrierten Anteil m (Ausbreitung zwischen den Stufen)."
-    },
-    "kaefer-fichtenanteil-hoehenstufe": {
-      "wert": {
-        "planar_kollin": 0.2,
-        "submontan": 0.4,
-        "montan": 0.4
-      },
-      "einheit": "Anteil am befallsfähigen Fichtenvorrat",
-      "bereich": "kaefer",
-      "begruendung": "Die Wissensbasis enthält keinen Fichtenvorrat je Höhenstufe für Thüringen. Belegt ist nur die Richtung: Die Fichte steht überwiegend in den Mittelgebirgslagen (Thüringer Wald, Schiefergebirge, Vogtland); nach dem Geschäftsbericht 2023 (PDF-S. 3) war das Tief- und Hügelland bis 2023 weitgehend fichtenfrei, die Schwerpunkt-Forstämter 2024 liegen fast alle in Mittelgebirgslagen (Geschäftsbericht 2024, PDF-S. 17). Gewählt: 20 % planar-kollin, je 40 % submontan und montan. Empfindlichkeit im Prüfbericht Stand 2."
-    },
-    "kaefer-sturmholz-brut-sofortanteil": {
-      "wert": 0.25,
-      "einheit": "Anteil",
-      "bereich": "kaefer",
-      "begruendung": "Anteil des frischen, nicht aufgearbeiteten Sturm- und Bruchholzes, der schon im Sturmjahr als Brutraum wirkt; der Rest wirkt im Folgejahr. Beleg der Richtung: Nach Sturm- oder Schneebruch steigt der Befall meist erst im Folgejahr (em-befall-nach-sturm-verzoegerung-th; Langzeitreihe: Kyrill 2007 → Anstieg 2008). Eine Zahl für den Anteil liefert die Wissensbasis nicht; 0,25 (ein Viertel im Sturmjahr) ist gesetzt. Dürrejahre wirken über den Trockenstress S ohne Verzug."
-    },
-    "gefahren-hti-deckel": {
-      "wert": "historisches-maximum",
-      "einheit": "Regel",
-      "bereich": "klima",
-      "begruendung": "Käfer-, Dürre- und Brandmodell sind nur bis zum größten beobachteten Hitze-Trocken-Index kalibriert (DWD-Reihe ab 1961, Maximum 2018, HTI ≈ 4,5). Im Pfad Klimakrise erreicht der HTI deutlich höhere Werte; über den Kalibrierbereich hinaus wird nicht extrapoliert. Die Gefahrenmodelle sehen deshalb höchstens den HTI von 2018 – ein Klimakrisenjahr ist für sie höchstens so schlimm wie 2018, kann aber jedes Jahr auftreten. Die Buchdrucker-Generationen sind ohnehin auf 3 begrenzt. Zuwachs (zuwachsfaktor) bleibt ungedeckelt. Mit 'aus' wird der Deckel abgeschaltet."
-    },
-    "kaefer-einschlag-vergleich": {
-      "wert": {
-        "befall": "em-buchdrucker-stehendbefall-reihe-th",
-        "einschlag": "hs-schadholz-insekten-fichte-th-reihe",
-        "ueberlappung": [
-          2018,
-          2024
-        ]
-      },
-      "einheit": "Zuordnung",
-      "bereich": "kaefer",
-      "begruendung": "Die Kalibrierung vergleicht das Modell mit zwei Reihen: dem Stehendbefall (Befallsjahr; 2002–2005 und 2018–2024, dazu Teiljahre 2025/2026 hochgerechnet) und dem amtlich erfassten Insekten-Schadholzeinschlag der Fichtengruppe 2006–2025 (Aufarbeitungsjahr). Der Einschlag folgt dem Befall verzögert, und die amtliche Statistik erfasst nicht den ganzen Einschlag (bundesweit etwa 81 %, hs-amtliche-statistik-erfassungsgrad-de). Verzug und Verhältnis Einschlag ÷ Befall werden deshalb aus der Überlappung beider Reihen geschätzt, nicht gesetzt."
-    },
-    "duerre-unterdrueckte": {
-      "wert": {
-        "grenze_bhd_zu_dq": 0.5,
-        "verhaeltnis": "kk-sterben-hainich-2016-2022-verhaeltnis-bwi",
-        "sterberate": "kk-sterberate-hainich-ungenutzt-2009-2016",
-        "faktor_grundmodell": "kk-sterben-hainich-faktor-bwi-grundmodell",
-        "periode": [
-          2016,
-          2022
-        ]
-      },
-      "einheit": "Zuordnung",
-      "bereich": "duerre",
-      "begruendung": "Auf den ungenutzten Hainich-Flächen der Exploratorien starben in der Periode mit den Dürrejahren (Inventur 2 → 3) 3,15-mal so viele Bäume, wie das BWI-Grundmodell erwartet, vor allem Bäume unter halbem Dq (kk-sterben-hainich-2016-2022-verhaeltnis-bwi). Der Kern rechnet dieses Übersterben bewusst nicht ins Grundmodell. Das Ereignismodul gibt deshalb Bäumen mit BHD unter 0,5·Dq des Bestands einen Dürre-Zuschlag: (Verhältnis − 1) × Grundmodellrate der Hainich-Flächen (beobachtete Rate 2009–2016 ÷ Faktor beobachtet/Grundmodell), verteilt nach der Schadwirkung D des Jahres relativ zu ihrem Mittel 2016–2022. Annahmen: (1) das ganze Übersterben wird der Klasse unter 0,5·Dq zugeschrieben, als Zuschlag auf deren eigene Grundrate (das unterschätzt den Zuschlag, wenn die Klasse klein ist); (2) es gilt für alle Arten, obwohl die Flächen buchendominiert sind; (3) der volumenbezogene Dürreabgang (Altbuchen) bleibt unverändert daneben bestehen."
-    },
-    "kaefer-befall-einheit": {
-      "wert": "Efm o. R.",
-      "einheit": "Einheit",
-      "bereich": "kaefer",
-      "begruendung": "Die Befallsmeldungen des Forstschutz-Meldewesens nennen nur „Fm“. Die Wissensbasis belegt den Rindenabzug und Ernteverlust als 1 Efm o. R. ≈ 0,8 Vfm m. R. (wm-efm-vfm-verhaeltnis). Wären die Meldungen Vfm m. R., entsprächen 24 Mio. Fm Befall 2018–2025 nur 19,2 Mio. Efm, die amtliche Statistik erfasst aber schon 22,0 Mio. m³ o. R. Insektenholz der Fichtengruppe (hs-summe-schadholz-insekten-fichte-2018-2025-th), obwohl sie bundesweit nur rund 81 % des Einschlags erfasst (hs-amtliche-statistik-erfassungsgrad-de). Als Efm o. R. gelesen passen beide Reihen: Einschlag ÷ Befall = 0,94 = Erfassungsgrad × (aufgearbeiteter Anteil + Kupferstecher und andere Zusatzmengen). Das Modul führt deshalb alle Regionalmengen (H0, Befall, Sturmholz) in Efm o. R.; der Fichtenvorrat (Vfm m. R.) wird mit 0,8 umgerechnet. Im Bestand rechnet das Modul mit Anteilen (Befall ÷ Vorrat derselben Einheit) und gibt Volumen in der Einheit der Volumenfunktion des Kerns (Vfm m. R.) aus."
-    },
-    "kaefer-klumpung": {
-      "wert": "Gamma-Disposition je Bestand, Form kalibriert (kalibrierung.json → kaefer.kappa)",
-      "einheit": "Verteilung",
-      "bereich": "kaefer",
-      "begruendung": "Befall tritt geklumpt auf: Die Kalamität 2018–2023 hinterließ 110.963 ha Kahlflächen (em-schadflaeche-2018-2023-th); das Schadvolumen bis 2023 (rund 21 Mio. Efm Käfer und Sturm) entspricht auf dieser Fläche nur rund 190 Efm/ha, also weniger als einem voll bestockten Fichtenbestand (384 Vfm/ha ≈ 307 Efm/ha) – der Verlust fiel überwiegend als Totalausfall ganzer Bestände an, nicht als gleichmäßige Auflichtung aller Fichtenbestände. 2026 lagen 70 % des Befalls in fünf von 24 Forstämtern, drei davon (Frauenwald, Gehren, Neuhaus) waren schon 2024 Schwerpunkte (buchdrucker-kupferstecher.md, Befallsverlauf; em-forstaemter-anzahl-th) – die Herde sind also räumlich gebündelt und über Jahre beständig. Abbildung: Jeder Bestand hat eine feste Befallsdisposition z (Lage zu Herden, Vorschwächung), gammaverteilt mit Mittel 1 über die Bestände; die Form κ wird mit der Befallsreihe und der WZE-Überlebensrate kalibriert. Die Gammaverteilung ist gewählt, weil sie den Erwartungswert über die Bestände geschlossen liefert (Regionalmodell = Mittel der Bestände) und die Überlebenden wieder gammaverteilt sind. Die Verteilungsform selbst ist nicht belegt; Disposition fest über die Zeit ebenfalls Annahme (Herde wandern in Wirklichkeit langsam)."
-    },
-    "kaefer-wze-band": {
-      "wert": {
-        "gewicht": 100
-      },
-      "einheit": "Gewicht im Fehlermaß",
-      "bereich": "kaefer",
-      "begruendung": "Die Waldzustandserhebung zählt den Anteil der Fichten von 2017, der 2025 noch lebt (35 %, em-wze-fichte-ueberlebend-2017-2025-th), nach allen Abgängen. Käfer und Sturm allein müssen daher zwischen 0,35 und 0,35 ÷ (1 − u) überleben lassen, mit u = reguläre Nutzung der Fichtengruppe 2018–2025 (Gesamteinschlag − Schadholz, hs-gesamteinschlag-fichte-th-reihe, hs-schadholz-gesamt-fichte-th-reihe) ÷ Fichtenvorrat in Efm o. R., hochgerechnet mit dem Erfassungsgrad 81 % (ergibt 0,35–0,39). Die WZE ist eine Stichprobe von Kronendach-Fichten (Stammzahl), das Modell rechnet den befallsfähigen Vorrat; beide werden gleichgesetzt. Gewicht 100 je Einheit des quadrierten Log-Abstands außerhalb des Bands, also praktisch eine Nebenbedingung: Die WZE ist die einzige direkte Messung des Überlebens. Mit Gewicht 1 (Stand 2) wich die Kalibrierung auf 0,21 aus, mit Gewicht 10 auf 0,34; mit 100 liegt sie an der Untergrenze, und der Fehler der Reihen steigt dabei nur von 9,90 auf 9,91 (Prüfbericht Stand 3)."
+    "montan": {
+     "kennung": "geo-nr-1-3-2-temperatur",
+     "bezug": "geo-klima-th-temp-1961-1990"
     }
+   },
+   "einheit": "Zuordnung",
+   "bereich": "klima",
+   "begruendung": "Örtliche Temperatur = Landesmittel plus Abstand des Beispielstandorts zum Landesmittel derselben Periode: montan wie Mittlerer Thüringer Wald (Mitte 5–6 °C gegen 7,62 °C, 1961–1990), submontan wie Hainich (Mitte 7–8 °C gegen 8,71 °C; die Periode der Hainich-Angabe ist nicht genannt, angenommen 1991–2020), planar-kollin wie Landesmittel. Die Wissensbasis enthält keinen Temperaturgradienten mit der Höhe."
+  },
+  "klima-sommerdelta-aus-jahresdelta": {
+   "wert": 1,
+   "einheit": "Faktor",
+   "bereich": "klima",
+   "begruendung": "Für den Pfad Klimakrise wird die Sommertemperatur um die projizierte Änderung der Jahresmitteltemperatur (geo-proj-mdl-rcp85-temp-2071-2100) verschoben; ein Mitteldeutschland-Wert für die Sommertemperatur unter RCP8.5 fehlt in der Wissensbasis (die CMIP6-Spanne cmip6-th-temp-sommer-2071-2100 ist ein Ensemble-Minimum bis -Maximum, kein Median)."
+  },
+  "klimakrise-rampe": {
+   "wert": [
+    2026,
+    2085
+   ],
+   "einheit": "Jahr",
+   "bereich": "klima",
+   "begruendung": "Die Klimaänderung des Pfads Klimakrise wächst linear von 0 im Jahr 2026 bis zum vollen Wert 2085 (Mitte der Projektionsperiode 2071–2100) und bleibt danach gleich."
+  },
+  "witterung-perioden": {
+   "wert": {
+    "lehrjahre": [
+     1961,
+     1990
+    ],
+    "realistisch": [
+     1990,
+     2026
+    ],
+    "klimakrise": [
+     1991,
+     2026
+    ]
+   },
+   "einheit": "Jahre",
+   "bereich": "klima",
+   "begruendung": "Der Witterungsgenerator zieht ganze Sommer (Niederschlag und Temperatur gemeinsam) mit Zurücklegen aus der DWD-Reihe. Realistisch = die beobachteten Sommer 1990–2026, also die dokumentierte Häufigkeit trockener Jahre der letzten Jahrzehnte. Lehrjahre = Referenzperiode 1961–1990. Klimakrise = 1991–2026, verschoben nach der RCP8.5-Projektion für Mitteldeutschland (Temperatur, Sommerniederschlag) gegenüber 1961–1990."
+  },
+  "sturm-artgruppen": {
+   "wert": {
+    "fichte": "fichte",
+    "tanne": "fichte",
+    "douglasie": "fichte",
+    "kiefer": "kiefer",
+    "laerche": "kiefer",
+    "buche": "buche_slh",
+    "eiche": "buche_slh",
+    "alh": "buche_slh",
+    "aln": "buche_slh"
+   },
+   "einheit": "Zuordnung",
+   "bereich": "sturm",
+   "begruendung": "Zuordnung der Artengruppen des Kerns zu den Holzartengruppen der Einschlagsstatistik, für die Sturmholz je ha berechnet ist (rn-wind-je-ha-*). Tanne und Douglasie gehören statistisch zur Fichtengruppe. Eiche ist in der Statistik eine eigene Gruppe ohne Rate in der Wissensbasis und wird wie Buche/sonstiges Laubholz behandelt; das stimmt mit der Reihung Fichte > Tanne/Douglasie > Kiefer/Lärche > Buche/Eiche (hanewinkel-2015-windwurfschaeden) überein."
+  },
+  "sturm-hoehenfaktor-unten": {
+   "wert": 0.5,
+   "einheit": "relativer Faktor",
+   "bereich": "sturm",
+   "begruendung": "Die Gefährdung nimmt ab 20 m Oberhöhe deutlich zu und ist ab 30 m gleichbleibend hoch (rn-sturm-oberhoehe-zunahme, rn-sturm-oberhoehe-plateau). Zahlen für die Stärke fehlen; die logistischen Koeffizienten von Albrecht (2009) werden aus Lizenzgründen nicht genutzt. Annahme: unter 20 m Baumhöhe halbe Gefährdung, linear bis 30 m auf volle Gefährdung."
+  },
+  "sturm-hoehenfaktor-landesmittel": {
+   "wert": 0.75,
+   "einheit": "relativer Faktor",
+   "bereich": "sturm",
+   "begruendung": "Die Thüringer Raten je ha gelten für den mittleren Bestand. Dessen Höhenfaktor ist unbekannt; angenommen wird die Mitte zwischen 0,5 und 1. Der Baumfaktor wird durch diesen Wert geteilt."
+  },
+  "sturm-faktor-vernaesst": {
+   "wert": 1.5,
+   "einheit": "Faktor",
+   "bereich": "sturm",
+   "begruendung": "Nach Kyrill waren wechselfeuchte Standorte stärker geschädigt (arenhoevel-2017-fichte-thueringen, S. 84); vernässte Standorte gelten in den Sturmmodellen als gefährdeter. Eine frei nutzbare Zahl fehlt."
+  },
+  "sturm-faktor-auflichtung": {
+   "wert": 1.5,
+   "einheit": "Faktor",
+   "bereich": "sturm",
+   "begruendung": "Frisch aufgelichtete Bestände und Bestandesränder sind gefährdeter (Eingriffsgrenze 90 fm/ha nach der Kyrill-Analyse, eingriffsstaerke-max-th; Jahre seit Eingriff als Einflussgröße bei albrecht-2009-sturmschaden-versuchsflaechen). Zahl ohne Beleg."
+  },
+  "sturm-auflichtung-grenzen": {
+   "wert": {
+    "jahre": 5,
+    "entnommener_grundflaechenanteil": 0.2
+   },
+   "einheit": "a, Anteil",
+   "bereich": "sturm",
+   "begruendung": "Ein Bestand gilt als frisch aufgelichtet, wenn in den letzten 5 Jahren mindestens 20 % der Grundfläche entnommen wurden (20 % entspricht der Standardstärke der Hochdurchforstung im Kern). Ohne Beleg."
+  },
+  "sturm-faktor-laubholzbeimischung": {
+   "wert": 0.75,
+   "einheit": "Faktor",
+   "bereich": "sturm",
+   "begruendung": "10–20 % Laubholz stabilisieren einen Nadelholzbestand deutlich (rn-sturm-laubholzbeimischung-stabil); wie stark, ist nicht beziffert. Annahme: Nadelbäume in Beständen ab 10 % Laubholz-Grundfläche ein Viertel weniger gefährdet."
+  },
+  "sturm-grossereignis-faelle": {
+   "wert": {
+    "Vivian/Wiebke 1990": "sturm-1990-schadholz-th",
+    "Kyrill 2007": "sturm-2007-kyrill-schadholz-th",
+    "Friederike 2018": "sturm-2018-friederike-schadholz-th"
+   },
+   "einheit": "Kennungen",
+   "bereich": "sturm",
+   "begruendung": "Tritt ein Großsturm ein, wird einer der drei dokumentierten Thüringer Stürme ab rund 1 Mio. fm mit gleicher Wahrscheinlichkeit gezogen; seine Schadholzmenge bestimmt die Schwere. Die Sturm- und Käferkatastrophe 1946–49 ist als Mengenangabe nicht vom Käfer zu trennen und wird nicht gezogen."
+  },
+  "sturm-schadflaeche-wie-kyrill": {
+   "wert": 1,
+   "einheit": "Faktor",
+   "bereich": "sturm",
+   "begruendung": "Die geschädigte Fläche eines Großsturms ist proportional zu seiner Schadholzmenge, mit dem Verhältnis von Kyrill (2,1 % des Holzbodens bei 3 Mio. fm; rn-kyrill-flaechenanteil-holzboden-th). In einem getroffenen Bestand fällt je ha so viel Holz wie bei Kyrill im Mittel (em-kyrill-schadholz-je-ha-schadflaeche-th), höchstens der ganze Vorrat."
+  },
+  "sturm-schadform": {
+   "wert": "wurf_bruch",
+   "einheit": "Kennzeichen",
+   "bereich": "sturm",
+   "begruendung": "Wurf und Bruch werden nicht unterschieden: Die Wissensbasis enthält keine Anteile von Wurf und Bruch je Baumart oder Sturm, nur den Massenverlust von Bruchholz (rn-bruchholz-massenverlust)."
+  },
+  "kaefer-arten": {
+   "wert": [
+    "fichte"
+   ],
+   "einheit": "Artengruppen",
+   "bereich": "kaefer",
+   "begruendung": "Buchdrucker und Kupferstecher befallen die Fichte (lwf-2025-merkblatt-14-borkenkaefer). Andere Nadelbaumarten der Artengruppen werden nicht befallen."
+  },
+  "kaefer-bhd-befallsfaehig": {
+   "wert": [
+    15,
+    25
+   ],
+   "einheit": "cm",
+   "bereich": "kaefer",
+   "begruendung": "Der Buchdrucker brütet in älteren Fichten (lwf-2025-merkblatt-14-borkenkaefer, S. 1). Annahme: Befallsbereitschaft 0 unter 15 cm BHD, linear bis 1 ab 25 cm. Der Kupferstecher an jungen Fichten ist nicht abgebildet."
+  },
+  "kaefer-sanierung-referenz": {
+   "wert": 0.5,
+   "einheit": "Anteil",
+   "bereich": "kaefer",
+   "begruendung": "Anteil befallener Fichten und frischen Fichtensturmholzes, der im Landesmittel vor dem Ausflug der Jungkäfer entfernt wird. Die Kalibrierung an der Thüringer Reihe bestimmt nur das Produkt aus Vermehrung und nicht entferntem Anteil; dieser Bezugswert legt fest, wie stark die Spieleraktion ‚saubere Waldwirtschaft‘ wirkt. Eine Thüringer Zahl fehlt."
+  },
+  "kaefer-anteil-eigenpopulation": {
+   "wert": 0.5,
+   "einheit": "Anteil",
+   "bereich": "kaefer",
+   "begruendung": "Anteil des Befallsdrucks eines Bestands, der aus seinen eigenen befallenen Bäumen und seinem eigenen liegenden Fichtenholz stammt; der Rest kommt aus der Umgebung (Landesmittel oder angegebener Nachbarbefall). Ohne Beleg."
+  },
+  "kaefer-sturmholz-brutwert": {
+   "wert": 1,
+   "einheit": "Faktor",
+   "bereich": "kaefer",
+   "begruendung": "Frisches, nicht aufgearbeitetes Fichtensturmholz ist bruttaugliches Material (lwf-2025-merkblatt-14-borkenkaefer, S. 4). Annahme: Ein m³ liegendes Fichtenholz liefert so viele Käfer wie ein m³ befallene stehende Fichte."
+  },
+  "kaefer-ernteverzug": {
+   "wert": 0.5,
+   "einheit": "Anteil",
+   "bereich": "kaefer",
+   "begruendung": "Nur für den Vergleich mit der Einschlagsstatistik: Das Insekten-Schadholz eines Kalenderjahrs besteht zur Hälfte aus Befall des Vorjahrs (Spätsommerbefall wird im Folgejahr eingeschlagen; Trockenlager bis 6 Monate, lagerverzoegerung-schadholz-max). Stand 2: Nur noch Rückfall, wenn keine Kalibrierung vorliegt. Die Kalibrierung schätzt den Verzug (kaefer.einschlag.verzug) aus dem Vergleich von Befallsreihe und amtlicher Einschlagsstatistik 2018–2024."
+  },
+  "kaefer-wiederaufbau-befallsfaehiger-vorrat": {
+   "wert": {
+    "zuwachs": "zuwachs-bwi4-th-fichte",
+    "vorrat": "wt-fichte-vorrat-bwi3"
+   },
+   "einheit": "Kennungen",
+   "bereich": "kaefer",
+   "begruendung": "Rate, mit der verlorener befallsfähiger Fichtenvorrat der Region nach der Wartezeit zurückwächst: Zuwachs ÷ Vorrat der Fichte (11,5 ÷ 384 ≈ 3 % je Jahr). Ein sofortiger Wiederaufbau mit dieser Rate passt nicht zur Thüringer Reihe (der Einbruch 2026 wäre nicht erklärbar). Einwuchs neuer Fichtenflächen und Baumartenwechsel sind nicht abgebildet."
+  },
+  "duerre-artgewichte": {
+   "wert": {
+    "buche": 1,
+    "kiefer": 0.437,
+    "eiche": 0.739,
+    "laerche": 0.436,
+    "alh": 2.104,
+    "aln": 1.263,
+    "douglasie": 0.437,
+    "tanne": 0.437,
+    "fichte": 0
+   },
+   "einheit": "relativ zur Buche",
+   "bereich": "duerre",
+   "begruendung": "Verhältnis der zusätzlichen Absterberate 2017–2022 gegenüber 2012–2017 je Art zur Buche, aus den Thüringer BWI-Teilperioden der Kohlenstoffinventur (simulation/kern/koeffizienten.json, mortalitaet.teilperioden_ci2017; eigene Rechnung). Sehr kleine Stichproben (Buche 8 Tote 2017–2022). Douglasie und Tanne ohne Thüringer Werte: wie Kiefer. Fichte 0, weil ihr Trockenschaden im Modell über den Buchdrucker läuft."
+  },
+  "duerre-swb-faktoren": {
+   "wert": {
+    "gering": 0.5,
+    "mittel": 1,
+    "hoch": 2
+   },
+   "einheit": "Faktor",
+   "bereich": "duerre",
+   "begruendung": "Die Klassen des Trockenstressrisikos nach Standortswasserbilanz sind belegt (et-trockenstress-swb-schwelle-*), ihre Wirkung auf das Absterben nicht. Annahme: halbe Rate bei geringem, doppelte bei hohem Risiko. Ohne Angabe der Wasserbilanz gilt ‚mittel‘."
+  },
+  "duerre-faktor-exposition-buche": {
+   "wert": 1.5,
+   "einheit": "Faktor",
+   "bereich": "duerre",
+   "begruendung": "Südhänge, Kuppen, Bestandesränder und aufgelichtete Buchenbestände sind besonders gefährdet (nwfva-2019-waldschutzinfo-buche, S. 1, 5). Zahl ohne Beleg."
+  },
+  "duerre-swb-artzuordnung": {
+   "wert": {
+    "fichte": "fi",
+    "tanne": "fi",
+    "douglasie": "fi",
+    "buche": "bu",
+    "alh": "bu",
+    "aln": "bu",
+    "eiche": "ei",
+    "kiefer": "ki",
+    "laerche": "ki"
+   },
+   "einheit": "Zuordnung",
+   "bereich": "duerre",
+   "begruendung": "Schwellen der Standortswasserbilanz gibt es nur für Fichte, Buche, Eiche und Kiefer; die übrigen Artengruppen nutzen die Schwellen der ähnlichsten Art."
+  },
+  "zuwachs-duerre-linear": {
+   "wert": 1,
+   "einheit": "Faktor",
+   "bereich": "duerre",
+   "begruendung": "Zuwachsminderung linear im HTI: beim HTI des Sommers 2019 die Mitte der Jahrringanomalie 2019 (et-zuwachsanomalie-2019-spanne), höchstens deren Obergrenze; Douglasie mit ihrer Anomalie 2022 beim HTI 2022 (et-zuwachsanomalie-douglasie-2022). Fichte (keine Jahrringwerte) wie die übrigen Arten. Der Faktor gilt gegenüber einem Normaljahr und darf nur mit dem Zuwachsniveau 2002–2012 des Kerns verwendet werden."
+  },
+  "brand-vollschaden": {
+   "wert": 1,
+   "einheit": "Anteil",
+   "bereich": "brand",
+   "begruendung": "Innerhalb der Brandfläche sterben alle Bäume. Zahlen zum Schadgrad Thüringer Brände fehlen; die meisten sind kleine Bodenfeuer, daher überschätzt die Annahme den Holzverlust je Brand."
+  },
+  "brand-flaechenverteilung": {
+   "wert": "exponentiell",
+   "einheit": "Verteilungsform",
+   "bereich": "brand",
+   "begruendung": "Brandfläche je Brand exponentialverteilt mit dem Thüringer Mittel (rn-waldbrand-flaeche-je-brand-2010-2025-th, mit Witterung skaliert), begrenzt auf den größten Thüringer Einzelbrand (waldbrand-einzelbrand-max-th) und die Bestandesfläche. Die Form ist nicht belegt (viele Kleinstbrände, wenige große)."
+  },
+  "brand-nadel-laub-gewicht": {
+   "wert": {
+    "nadel": [
+     "em-waldbrand-nadelholzanteil-flaeche-2025-th",
+     "em-nadelholzanteil-holzboden-th"
+    ]
+   },
+   "einheit": "Kennungen",
+   "bereich": "brand",
+   "begruendung": "Gewicht Nadelholz = Anteil an der Brandfläche ÷ Anteil am Holzboden (98,3 ÷ 53,1), Laubholz entsprechend (1,7 ÷ 46,9). Beruht auf einem einzigen Jahr (2025), das von einem Großbrand in Nadelholz geprägt ist; das Laubholz-Gewicht ist daher sehr unsicher."
+  },
+  "schnee-artfaktor-laub": {
+   "wert": 0.2,
+   "einheit": "Faktor",
+   "bereich": "schnee",
+   "begruendung": "Schneebruch trifft vor allem Fichte und Kiefer; geschädigte Birken wurden meist gebogen, nicht gebrochen (schneebruch-birke-anteil-gebogen). Laubbäume ein Fünftel der Nadelbaum-Gefährdung, ohne Beleg."
+  },
+  "schnee-hoehenfaktor-ausserhalb": {
+   "wert": 0.3,
+   "einheit": "Faktor",
+   "bereich": "schnee",
+   "begruendung": "Besonders gefährdet sind Bäume von 6–15 m Höhe (schneebruch-gefaehrdete-baumhoehe). Bäume außerhalb dieses Bereichs: 30 % der Gefährdung, ohne Beleg."
+  },
+  "schnee-lagefaktor-ausserhalb": {
+   "wert": 0.1,
+   "einheit": "Faktor",
+   "bereich": "schnee",
+   "begruendung": "Gefährdet sind Lagen von 350–900 m ü. NN (schneebruch-hoehenlage). Außerhalb: 10 % der Gefährdung, ohne Beleg. Ohne Höhenangabe gelten submontan und montan als innerhalb, planar-kollin als außerhalb."
+  },
+  "schnee-hd-plateau": {
+   "wert": 100,
+   "einheit": "h/d",
+   "bereich": "schnee",
+   "begruendung": "Die Anfälligkeit steigt mit dem h/d-Wert und erreicht ein Plateau (kohnle-2014-hd-wert-schnee); Schwellen sind nicht beziffert. Gewicht = min(1, h/d ÷ 100), ohne Beleg."
+  },
+  "schnee-gefaehrdeter-flaechenanteil": {
+   "wert": 0.5,
+   "einheit": "Anteil des Holzbodens",
+   "bereich": "schnee",
+   "begruendung": "Anteil des Thüringer Holzbodens in der gefährdeten Höhenlage, auf den die Schadfläche großer Schneebrüche bezogen wird. Nicht belegt."
+  },
+  "esche-faktor-vernaesst": {
+   "wert": 1.5,
+   "einheit": "Faktor",
+   "bereich": "weitere",
+   "begruendung": "Auf vernässten Böden ist das Zusammenbruchsrisiko höher (fuchs-2024-eschentriebsterben-intensivflaechen, S. 8–9); die Stärke ist als Zahl nicht übernommen."
+  },
+  "esche-abzug-grundsterblichkeit": {
+   "wert": 0.0035,
+   "einheit": "1/a",
+   "bereich": "weitere",
+   "begruendung": "Die Grundsterblichkeit des Kerns für ALH (Periode 2012–2017, 0,35 %/a nach simulation/kern/koeffizienten.json, mortalitaet.teilperioden_ci2017.alh) enthält das Eschentriebsterben schon teilweise. Sie wird von der Ausfallrate der Esche abgezogen."
+  },
+  "formzahl-ersatz": {
+   "wert": 0.5,
+   "einheit": "Derbholzformzahl",
+   "bereich": "allgemein",
+   "begruendung": "Nur wenn der Aufrufer keine Volumenfunktion übergibt (der Kern hat eine): Stammvolumen = 0,5 × Kreisfläche × Höhe. Die Wissensbasis enthält keine Formzahl; der Wert dient nur als Notbehelf für absolute Mengen (m³/ha). Anteile hängen nicht davon ab."
+  },
+  "schnee-gewicht-landesmittel": {
+   "wert": 0.5,
+   "einheit": "relatives Gewicht",
+   "bereich": "schnee",
+   "begruendung": "Die Thüringer Grundlast an Schneebruch gilt für den mittleren Bestand; dessen mittleres Schneebruchgewicht (Lage, Baumhöhe, Art, h/d) ist unbekannt und wird mit 0,5 angenommen. Das Baumgewicht wird durch diesen Wert geteilt."
+  },
+  "kaefer-wiederaufbau-wartezeit": {
+   "wert": 30,
+   "einheit": "a",
+   "bereich": "kaefer",
+   "begruendung": "Jahre, bis auf einer Käferfläche nachwachsende Fichten wieder befallsfähig sind (BHD um 15–25 cm, siehe kaefer-bhd-befallsfaehig). Ohne Beleg; die Größenordnung folgt aus dem Durchmesserwachstum junger Fichten. Erst danach wächst der Verlust mit der Rate kaefer-wiederaufbau-befallsfaehiger-vorrat zurück."
+  },
+  "kaefer-umgebung-dichte": {
+   "wert": "Brutpool der Höhenstufe ÷ Ausgangsvorrat der Höhenstufe",
+   "einheit": "Definition",
+   "bereich": "kaefer",
+   "begruendung": "Ein Bestand spürt als Umgebungsdruck die Käferdichte der Region, gemessen als Befall des Vorjahrs geteilt durch den Ausgangsvorrat H0, nicht den Befallsanteil am noch vorhandenen Restvorrat. Das Regionalmodell erklärt den Rückgang nach 2023 durch Erschöpfung des befallsfähigen Vorrats; ein Spielerbestand mit alten Fichten ist aber nicht der letzte, besonders anfällige Rest. Solange der Vorrat nicht erschöpft ist, sind beide Größen gleich. Stand 2: je Höhenstufe gerechnet; Brutpool = Befall des Vorjahrs + nicht aufgearbeitetes frisches Fichtenholz, gemischt mit dem Landesmittel nach dem kalibrierten Anteil m (Ausbreitung zwischen den Stufen)."
+  },
+  "kaefer-fichtenanteil-hoehenstufe": {
+   "wert": {
+    "planar_kollin": 0.2,
+    "submontan": 0.4,
+    "montan": 0.4
+   },
+   "einheit": "Anteil am befallsfähigen Fichtenvorrat",
+   "bereich": "kaefer",
+   "begruendung": "Die Wissensbasis enthält keinen Fichtenvorrat je Höhenstufe für Thüringen. Belegt ist nur die Richtung: Die Fichte steht überwiegend in den Mittelgebirgslagen (Thüringer Wald, Schiefergebirge, Vogtland); nach dem Geschäftsbericht 2023 (PDF-S. 3) war das Tief- und Hügelland bis 2023 weitgehend fichtenfrei, die Schwerpunkt-Forstämter 2024 liegen fast alle in Mittelgebirgslagen (Geschäftsbericht 2024, PDF-S. 17). Gewählt: 20 % planar-kollin, je 40 % submontan und montan. Empfindlichkeit im Prüfbericht Stand 2."
+  },
+  "kaefer-sturmholz-brut-sofortanteil": {
+   "wert": 0.25,
+   "einheit": "Anteil",
+   "bereich": "kaefer",
+   "begruendung": "Anteil des frischen, nicht aufgearbeiteten Sturm- und Bruchholzes, der schon im Sturmjahr als Brutraum wirkt; der Rest wirkt im Folgejahr. Beleg der Richtung: Nach Sturm- oder Schneebruch steigt der Befall meist erst im Folgejahr (em-befall-nach-sturm-verzoegerung-th; Langzeitreihe: Kyrill 2007 → Anstieg 2008). Eine Zahl für den Anteil liefert die Wissensbasis nicht; 0,25 (ein Viertel im Sturmjahr) ist gesetzt. Dürrejahre wirken über den Trockenstress S ohne Verzug."
+  },
+  "gefahren-hti-deckel": {
+   "wert": "historisches-maximum",
+   "einheit": "Regel",
+   "bereich": "klima",
+   "begruendung": "Käfer-, Dürre- und Brandmodell sind nur bis zum größten beobachteten Hitze-Trocken-Index kalibriert (DWD-Reihe ab 1961, Maximum 2018, HTI ≈ 4,5). Im Pfad Klimakrise erreicht der HTI deutlich höhere Werte; über den Kalibrierbereich hinaus wird nicht extrapoliert. Die Gefahrenmodelle sehen deshalb höchstens den HTI von 2018 – ein Klimakrisenjahr ist für sie höchstens so schlimm wie 2018, kann aber jedes Jahr auftreten. Die Buchdrucker-Generationen sind ohnehin auf 3 begrenzt. Zuwachs (zuwachsfaktor) bleibt ungedeckelt. Mit 'aus' wird der Deckel abgeschaltet."
+  },
+  "kaefer-einschlag-vergleich": {
+   "wert": {
+    "befall": "em-buchdrucker-stehendbefall-reihe-th",
+    "einschlag": "hs-schadholz-insekten-fichte-th-reihe",
+    "ueberlappung": [
+     2018,
+     2024
+    ]
+   },
+   "einheit": "Zuordnung",
+   "bereich": "kaefer",
+   "begruendung": "Die Kalibrierung vergleicht das Modell mit zwei Reihen: dem Stehendbefall (Befallsjahr; 2002–2005 und 2018–2024, dazu Teiljahre 2025/2026 hochgerechnet) und dem amtlich erfassten Insekten-Schadholzeinschlag der Fichtengruppe 2006–2025 (Aufarbeitungsjahr). Der Einschlag folgt dem Befall verzögert, und die amtliche Statistik erfasst nicht den ganzen Einschlag (bundesweit etwa 81 %, hs-amtliche-statistik-erfassungsgrad-de). Verzug und Verhältnis Einschlag ÷ Befall werden deshalb aus der Überlappung beider Reihen geschätzt, nicht gesetzt."
+  },
+  "duerre-unterdrueckte": {
+   "wert": {
+    "grenze_bhd_zu_dq": 0.5,
+    "verhaeltnis": "kk-sterben-hainich-2016-2022-verhaeltnis-bwi",
+    "sterberate": "kk-sterberate-hainich-ungenutzt-2009-2016",
+    "faktor_grundmodell": "kk-sterben-hainich-faktor-bwi-grundmodell",
+    "periode": [
+     2016,
+     2022
+    ]
+   },
+   "einheit": "Zuordnung",
+   "bereich": "duerre",
+   "begruendung": "Auf den ungenutzten Hainich-Flächen der Exploratorien starben in der Periode mit den Dürrejahren (Inventur 2 → 3) 3,15-mal so viele Bäume, wie das BWI-Grundmodell erwartet, vor allem Bäume unter halbem Dq (kk-sterben-hainich-2016-2022-verhaeltnis-bwi). Der Kern rechnet dieses Übersterben bewusst nicht ins Grundmodell. Das Ereignismodul gibt deshalb Bäumen mit BHD unter 0,5·Dq des Bestands einen Dürre-Zuschlag: (Verhältnis − 1) × Grundmodellrate der Hainich-Flächen (beobachtete Rate 2009–2016 ÷ Faktor beobachtet/Grundmodell), verteilt nach der Schadwirkung D des Jahres relativ zu ihrem Mittel 2016–2022. Annahmen: (1) das ganze Übersterben wird der Klasse unter 0,5·Dq zugeschrieben, als Zuschlag auf deren eigene Grundrate (das unterschätzt den Zuschlag, wenn die Klasse klein ist); (2) es gilt für alle Arten, obwohl die Flächen buchendominiert sind; (3) der volumenbezogene Dürreabgang (Altbuchen) bleibt unverändert daneben bestehen."
+  },
+  "kaefer-befall-einheit": {
+   "wert": "Efm o. R.",
+   "einheit": "Einheit",
+   "bereich": "kaefer",
+   "begruendung": "Die Befallsmeldungen des Forstschutz-Meldewesens nennen nur „Fm“. Die Wissensbasis belegt den Rindenabzug und Ernteverlust als 1 Efm o. R. ≈ 0,8 Vfm m. R. (wm-efm-vfm-verhaeltnis). Wären die Meldungen Vfm m. R., entsprächen 24 Mio. Fm Befall 2018–2025 nur 19,2 Mio. Efm, die amtliche Statistik erfasst aber schon 22,0 Mio. m³ o. R. Insektenholz der Fichtengruppe (hs-summe-schadholz-insekten-fichte-2018-2025-th), obwohl sie bundesweit nur rund 81 % des Einschlags erfasst (hs-amtliche-statistik-erfassungsgrad-de). Als Efm o. R. gelesen passen beide Reihen: Einschlag ÷ Befall = 0,94 = Erfassungsgrad × (aufgearbeiteter Anteil + Kupferstecher und andere Zusatzmengen). Das Modul führt deshalb alle Regionalmengen (H0, Befall, Sturmholz) in Efm o. R.; der Fichtenvorrat (Vfm m. R.) wird mit 0,8 umgerechnet. Im Bestand rechnet das Modul mit Anteilen (Befall ÷ Vorrat derselben Einheit) und gibt Volumen in der Einheit der Volumenfunktion des Kerns (Vfm m. R.) aus."
+  },
+  "kaefer-klumpung": {
+   "wert": "Gamma-Disposition je Bestand, Form kalibriert (kalibrierung.json → kaefer.kappa)",
+   "einheit": "Verteilung",
+   "bereich": "kaefer",
+   "begruendung": "Befall tritt geklumpt auf: Die Kalamität 2018–2023 hinterließ 110.963 ha Kahlflächen (em-schadflaeche-2018-2023-th); das Schadvolumen bis 2023 (rund 21 Mio. Efm Käfer und Sturm) entspricht auf dieser Fläche nur rund 190 Efm/ha, also weniger als einem voll bestockten Fichtenbestand (384 Vfm/ha ≈ 307 Efm/ha) – der Verlust fiel überwiegend als Totalausfall ganzer Bestände an, nicht als gleichmäßige Auflichtung aller Fichtenbestände. 2026 lagen 70 % des Befalls in fünf von 24 Forstämtern, drei davon (Frauenwald, Gehren, Neuhaus) waren schon 2024 Schwerpunkte (buchdrucker-kupferstecher.md, Befallsverlauf; em-forstaemter-anzahl-th) – die Herde sind also räumlich gebündelt und über Jahre beständig. Abbildung: Jeder Bestand hat eine feste Befallsdisposition z (Lage zu Herden, Vorschwächung), gammaverteilt mit Mittel 1 über die Bestände; die Form κ wird mit der Befallsreihe und der WZE-Überlebensrate kalibriert. Die Gammaverteilung ist gewählt, weil sie den Erwartungswert über die Bestände geschlossen liefert (Regionalmodell = Mittel der Bestände) und die Überlebenden wieder gammaverteilt sind. Die Verteilungsform selbst ist nicht belegt; Disposition fest über die Zeit ebenfalls Annahme (Herde wandern in Wirklichkeit langsam)."
+  },
+  "kaefer-wze-band": {
+   "wert": {
+    "gewicht": 100
+   },
+   "einheit": "Gewicht im Fehlermaß",
+   "bereich": "kaefer",
+   "begruendung": "Die Waldzustandserhebung zählt den Anteil der Fichten von 2017, der 2025 noch lebt (35 %, em-wze-fichte-ueberlebend-2017-2025-th), nach allen Abgängen. Käfer und Sturm allein müssen daher zwischen 0,35 und 0,35 ÷ (1 − u) überleben lassen, mit u = reguläre Nutzung der Fichtengruppe 2018–2025 (Gesamteinschlag − Schadholz, hs-gesamteinschlag-fichte-th-reihe, hs-schadholz-gesamt-fichte-th-reihe) ÷ Fichtenvorrat in Efm o. R., hochgerechnet mit dem Erfassungsgrad 81 % (ergibt 0,35–0,39). Die WZE ist eine Stichprobe von Kronendach-Fichten (Stammzahl), das Modell rechnet den befallsfähigen Vorrat; beide werden gleichgesetzt. Gewicht 100 je Einheit des quadrierten Log-Abstands außerhalb des Bands, also praktisch eine Nebenbedingung: Die WZE ist die einzige direkte Messung des Überlebens. Mit Gewicht 1 (Stand 2) wich die Kalibrierung auf 0,21 aus, mit Gewicht 10 auf 0,34; mit 100 liegt sie an der Untergrenze, und der Fehler der Reihen steigt dabei nur von 9,90 auf 9,91 (Prüfbericht Stand 3)."
+  },
+  "kaefer-dispositionserneuerung": {
+   "wert": 0.1,
+   "einheit": "1/a",
+   "bereich": "kaefer",
+   "begruendung": "Stand 4. Anteil 1 − exp(−ρ) des befallsfähigen Vorrats (im Bestand: Wahrscheinlichkeit je Jahr) erhält jedes Jahr eine neue Befallsdisposition aus der Ausgangsverteilung Gamma(κ, κ): Herde wandern, neue Ränder entstehen, Vorschwächung wechselt. Ohne Erneuerung (Stand 3) blieben nach einer Kalamität nur wenig disponierte Fichten übrig und der Käfer jahrzehntelang schwach. Anhaltspunkte (keine Messung von ρ): In denselben Gebieten folgten Wellen im Abstand von 8–16 Jahren (NP Bayerischer Wald 1998 → 2006 → 2022, Schweiz 1993 → 2003 → 2019, Sachsen 1983 → 1995 → 2003/08 → 2019; em-kaefer-wellen-abstand-mitteleuropa), obwohl die erste Welle die anfälligsten Bestände schon genommen hatte; nur etwa ein Drittel der Befallsnester wächst im Folgejahr weiter (em-buchdrucker-nest-weiterwachsen-anteil-npbw); 2026 waren drei von fünf Schwerpunkt-Forstämtern schon 2024 Schwerpunkte. ρ = 0,1 je Jahr heißt: nach zehn Jahren hat sich die Disposition von rund 63 % des Vorrats erneuert. Der Wert ist gesetzt, nicht kalibriert; mit ρ = 0,1 steigt der Kalibrierfehler von 9,91 auf 10,24 (Prüfbericht 8.2)."
+  },
+  "kaefer-nestgroesse": {
+   "wert": {
+    "verteilung": "lognormal",
+    "median": 4.5,
+    "sigma": 1.63,
+    "maximum": 700
+   },
+   "einheit": "Bäume je Nest",
+   "bereich": "kaefer",
+   "begruendung": "Stand 4. Nur mit optionen.nester. Belegt ist die Form „viele kleine, wenige große Nester“ (kautz-2011-befallsausbreitung-npbw, Abb. 4) und: 40 % der Nester unter 100 m², 79 % unter 500 m² (em-buchdrucker-nester-unter-100m2-tatra, -500m2-tatra), über 60 % mit höchstens 10 Bäumen (em-buchdrucker-nester-bis-10-baeume-schweden), über 99 % unter 2 ha. Umrechnung Fläche → Bäume mit 350 Altfichten je ha (Spielannahme, 100 m² ≈ 3,5 Bäume, 500 m² ≈ 17 Bäume). Eine Lognormalverteilung mit P(≤ 3,5) = 0,40 und P(≤ 17) = 0,79 hat Median 4,5 und σ = 1,63 (eigene Rechnung); sie ergibt P(≤ 10) ≈ 0,69, passend zu „über 60 %“. Höchstens 700 Bäume (2 ha × 350). Verteilungsform und Nester unter 5 Bäumen sind nicht belegt (alle Erhebungen beginnen bei 5 Bäumen oder bei der Bildauflösung). Nestgröße ist in Epidemie und Latenz gleich (p = 0,23, kautz-2011-befallsausbreitung-npbw); die Epidemie zeigt sich in der Zahl der Nester – so auch im Modell."
+  },
+  "kaefer-nest-anteil-nahe-quelle": {
+   "wert": "em-buchdrucker-neubefall-anteil-500m-npbw",
+   "einheit": "Anteil (Kennung, % ÷ 100)",
+   "bereich": "kaefer",
+   "begruendung": "Stand 4. Anteil neuer Nester, deren Keim nahe einer Befallsquelle liegt (Nester des Vorjahrs im Bestand, frisch geworfene Fichten): der Anteil des Neubefalls innerhalb 500 m vom Vorjahresbefall, 96,4 % im NP Bayerischer Wald (Kautz et al. 2011). Der Rest entsteht an einem zufälligen befallsfähigen Baum (Fernflug, Zuflug von außen). Gilt nur, wenn der Bestand Quellen hat; sonst entstehen alle Nester zufällig. In bewirtschafteten Wäldern ist der Nahanteil vermutlich kleiner (Napfgebiet rund 80 % innerhalb 500 m, stadelmann-2014-epidemien-schweiz); die Übertragung ist Spielannahme."
+  },
+  "kaefer-ausbreitung-kern": {
+   "wert": {
+    "ringe": [
+     {
+      "radius": 100,
+      "anteil": "em-buchdrucker-neubefall-anteil-100m-npbw"
+     },
+     {
+      "radius": 500,
+      "anteil": "em-buchdrucker-neubefall-anteil-500m-npbw"
+     },
+     {
+      "radius": "em-buchdrucker-flugdistanz-max-sumava",
+      "anteil": null
+     }
+    ]
+   },
+   "einheit": "m, % des Neubefalls",
+   "bereich": "kaefer",
+   "begruendung": "Stand 4. Ausbreitungskern für den Abstand neuer Nester zur Quelle (Nester) und für das Gewicht der Nachbarbestände (nachbarBefall): 65,7 % des Neubefalls innerhalb 100 m, 96,4 % innerhalb 500 m vom Vorjahresbefall (Kautz et al. 2011, NP Bayerischer Wald, im Volltext gelesen), der Rest bis zur größten gemessenen Flugdistanz 1.094 m (dolezal-2016-ausbreitung-markierung). Innerhalb jedes Rings gleichmäßig über die Fläche verteilt (Spielannahme; die Quelle beschreibt eine inverse Potenzfunktion, deren Parameter nicht übernommen werden). Ersetzt die früher vorgesehene Angabe „95 % innerhalb 253 m“ (rs-kaefer-neubefall-distanz-95, nach Seidl et al. 2016), die in Kautz et al. 2011 nicht steht."
   }
+ }
 }

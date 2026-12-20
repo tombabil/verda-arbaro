@@ -12,5 +12,6 @@ export { zuwachsfaktor, duerreRate } from './duerre.js';
 export { brandRaten } from './brand.js';
 export { spaetfrost, escheRate } from './weitere.js';
 export { KENNZAHLEN, ANNAHMEN, KALIBRIERUNG } from './kennzahlen.js';
+export { nachbarBefall, kernMittel, kernDichte, kernRinge, nestgroesse } from './nester.js';
 
 export const URSACHEN = ['sturm', 'schneebruch', 'borkenkaefer', 'duerre', 'waldbrand', 'eschentriebsterben'];

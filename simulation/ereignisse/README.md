@@ -19,6 +19,7 @@ Lizenz: Code AGPL-3.0-only, Daten (`*.json`) CC BY-SA 4.0.
 | `klima.js` | Witterungsjahr, Hitze-Trocken-Index, DWD-Reihe 1961–2026, Generator, Buchdrucker-Generationen |
 | `sturm.js` | Sturm-Grundlast und Großstürme |
 | `kaefer.js` | Buchdrucker: Regionaldynamik und Befall im Bestand |
+| `nester.js` | Buchdrucker: Befallsnester im Bestand, Ausbreitungskern, Nachbarbefall zwischen Beständen (Stand 4) |
 | `duerre.js` | Dürre-Sterblichkeit, Zuwachsfaktor |
 | `brand.js` | Waldbrand |
 | `weitere.js` | Schneebruch, Eschentriebsterben, Spätfrost (Schnittstelle) |
@@ -81,6 +82,8 @@ const e = bestandJahr({ bestand, info, kontext, zustand, aktionen, zufall, optio
 - `grad`: `'lehrjahre' | 'realistisch' | 'klimakrise'`.
 - `optionen.volumen(art, bhd, hoehe)`: Volumenfunktion des Kerns (Derbholz m. R.). Ohne sie gilt ein Notbehelf
   (`formzahl-ersatz`).
+- `optionen.nester` (Stand 4, freiwillig): Käferbäume in Befallsnestern statt unabhängig voneinander. Wirkt nur, wenn
+  alle befallsfähigen Fichten Koordinaten `x`, `y` [m] tragen; die Zahl der Käferbäume bleibt gleich (siehe Buchdrucker).
 
 **Rückgabe von `bestandJahr`**
 
@@ -89,8 +92,11 @@ const e = bestandJahr({ bestand, info, kontext, zustand, aktionen, zufall, optio
   abgaenge: [{ id, art, n /* Stämme/ha */, anteil /* n ÷ n des Baums */, ganz, ursache, schadform, volumen /* m³/ha */, ereignis? }],
   summe: { ursache: { n, volumen } },
   zuwachsfaktor: { art: Faktor 0..1 },        // nur Rückgabe, siehe Dürre
-  ereignisse: { grosssturm, grossschnee, brand, kaefer: { druck, befallsanteil, generationen, disposition }, liegendFichte },
-  zustand: { kaefer: { aVorjahr, gVorjahr, disposition, liegendVorjahr } } }
+  ereignisse: { grosssturm, grossschnee, brand, liegendFichte,
+    kaefer: { druck, befallsanteil, generationen, disposition,
+              befallen /* m³/ha */, vorratBefallsfaehig /* m³/ha */, nester /* [{ x, y, n, ids, ausQuelle }] oder null */ } },
+  zustand: { kaefer: { aVorjahr, gVorjahr, disposition, liegendVorjahr, nester?, bruchVorjahr? } } }
+// im Nestbetrieb tragen Käfer-Abgänge zusätzlich nest (Index in ereignisse.kaefer.nester)
 ```
 
 `ursache` ∈ `sturm`, `schneebruch`, `borkenkaefer`, `duerre`, `waldbrand`, `eschentriebsterben`.
@@ -173,7 +179,9 @@ Sturmmodelle (Albrecht 2009 u. a.) werden nur beschrieben, ihre Koeffizienten ni
 
 ## Buchdrucker
 
-Stand 3 (2026-12-20): Klumpung zwischen den Beständen, Einheit Efm o. R., Verzugsregel auch im Bestand.
+Stand 4 (2026-12-20): Erneuerung der Disposition (neue Wellen nach der Kalamität), Befallsnester im Bestand,
+Nachbarbefall zwischen Beständen; Einzelheiten und Vorher-nachher-Vergleich in PRUEFBERICHT.md, Abschnitt 8.
+Stand 3: Klumpung zwischen den Beständen, Einheit Efm o. R., Verzugsregel auch im Bestand.
 Stand 2 teilte die Region in drei Höhenstufen; Stand 1 rechnete sie als ein Feld (Gipfel 2019 statt 2023).
 
 **Region** in drei Höhenstufen k (planar-kollin, submontan, montan); Mengen in Mio. Efm o. R.
@@ -197,6 +205,12 @@ H_k  ← H_k − V_k − L_k + Wiederaufbau (nach 30 Jahren, k = 11,5/384 je Jah
   Daraus folgt a_k geschlossen: Der Regionalwert ist genau das Mittel über die Bestände. Stark disponierte Bestände
   fallen zuerst ganz, der Rest ist weniger disponiert; der Befall bricht ein, ohne dass der Vorrat erschöpft ist.
   κ → ∞ ergibt das Mittelfeldmodell von Stand 2. Nachwachsender Vorrat hat wieder die mittlere Disposition 1.
+- **Erneuerung** (Stand 4, `kaefer-dispositionserneuerung`, ρ = 0,1/a, Spielannahme): Jedes Jahr erhält der Anteil
+  1 − e^−ρ des befallsfähigen Vorrats eine neue Disposition aus Gamma(κ, κ) – Herde wandern, neue Ränder entstehen.
+  Die überlebende Disposition ist damit eine Mischung von Gammaverteilungen `komp = [{ w, Lam }]` (höchstens 24
+  Teile); a_k = 1 − exp(−e)·Σ w·[(κ + Lam)/(κ + Lam + X_k)]^κ, jeder Teil erhält Lam + X_k. Belege: Wellenabstand
+  8–16 Jahre (`em-kaefer-wellen-abstand-mitteleuropa`), nur gut ein Drittel der Nester wächst weiter
+  (`em-buchdrucker-nest-weiterwachsen-anteil-npbw`); ρ selbst ist nicht gemessen.
 - e: endemischer Befall = Befall 2002 ÷ Fichtenvorrat in Efm o. R. (0,0068 ÷ (71,7 × 0,8) = 1,19·10⁻⁴; Stand 2
   teilte Fm durch Vfm m. R.).
 - φ = 0,2 / 0,4 / 0,4 (`kaefer-fichtenanteil-hoehenstufe`, Spielannahme), H0_k = φ_k·H0.
@@ -220,13 +234,14 @@ H_k  ← H_k − V_k − L_k + Wiederaufbau (nach 30 Jahren, k = 11,5/384 je Jah
   - Stand 3: WZE-Band. Käfer und Sturm allein lassen 2017 → 2025 zwischen 35 % und 39 % des befallsfähigen
     Vorrats stehen (35 % WZE-Überleben, korrigiert um die reguläre Nutzung `em-fichte-regulaere-nutzung-2018-2025-th`;
     `kaefer-wze-band`, Gewicht 100).
-- Werte in `kalibrierung.json`: H0 ≈ 53 Mio. Efm (93 % des Fichtenvorrats in Efm), r0 ≈ 0,07, rS ≈ 0,54,
-  rg ≈ 4,2, λ ≈ 0,72, m = 1, ω ≈ 0,34, rD ≈ 24, κ ≈ 1,5; Überleben 2017 → 2025 0,349.
+- Werte in `kalibrierung.json` (Stand 4, mit ρ = 0,1): H0 ≈ 52 Mio. Efm (90 % des Fichtenvorrats in Efm),
+  r0 ≈ 0,09, rS ≈ 0,53, rg ≈ 4,2, λ ≈ 0,72, m = 1, ω ≈ 0,37, rD ≈ 22, κ ≈ 1,4; Überleben 2017 → 2025 0,346;
+  Fehler 10,24 (Stand 3: 9,91).
   m = 1 heißt: Die Käfer mischen sich zwischen den Stufen vollständig. Die Stufen unterscheiden sich durch
   Generationenzahl und Vorrat.
 - `info.kaefer` behält die Landessummen (dichteVorjahr, L, S, a, dichte, befallMioM3, H) und `stufen[k]` mit a,
   befallMioM3, H, H0, R, X, generationen, gVorjahr, befallDichte, holzDichte, dichte; Stand 3 zusätzlich
-  `kappa`, `LamVorher` und `Lam`.
+  `kappa`, `LamVorher` und `Lam` (Stand 4: Zusammenfassung der Mischung), Stand 4 `komp` und `kompVorher`.
 
 **Bestand**:
 
@@ -239,15 +254,28 @@ liegendes Fichtenholz_wirksam = ψ · dieses Jahr + (1 − ψ) · Vorjahr       
 p_Baum   = (1 − exp(−X) − e) · w(BHD)          w = 0 unter 15 cm, 1 ab 25 cm
 ```
 
-- z: Disposition des Bestands. `kontext.kaeferDisposition`, sonst aus dem Zustand des Vorjahrs, sonst beim ersten
-  Aufruf einmal gezogen aus der Verteilung der überlebenden Fichten der Stufe, Gamma(κ, κ + Λ_k vor dem Jahr)
-  (eine Zufallszahl, Inversion). Mit Landesmittel-Aktionen ist das Mittel über viele Bestände der Befallsanteil
+- z: Disposition des Bestands. `kontext.kaeferDisposition` (bleibt fest), sonst aus dem Zustand des Vorjahrs, sonst
+  beim ersten Aufruf gezogen aus der Verteilung der überlebenden Fichten der Stufe (Stand 4: Mischung `kompVorher`;
+  eine Zufallszahl, Inversion). Stand 4: Mit Wahrscheinlichkeit 1 − e^−ρ je Jahr wird z neu aus Gamma(κ, κ) gezogen
+  (eine Zufallszahl je Jahr). Mit Landesmittel-Aktionen ist das Mittel über viele Bestände der Befallsanteil
   der Region (Prüfung `kaefer.test.js`).
 - Stand 3: Der eigene Befall des Vorjahrs (`aVorjahr`) wirkt nicht mehr auf den Druck; das beständige eigene
   Risiko steckt in z. `aVorjahr` wird weiter zurückgegeben.
 - κ_e = 0,5 (`kaefer-anteil-eigenpopulation`), s_ref = 0,5 (`kaefer-sanierung-referenz`).
 - Der Bestand merkt sich `zustand.kaefer` mit `gVorjahr`, `disposition` und `liegendVorjahr`.
 - Fehlen `stufen` in `info.kaefer` (ältere Aufrufer), rechnet der Bestand wie in Stand 1 (z = 1).
+- **Nester** (Stand 4, `optionen.nester`, `nester.js`): Die Zahl M der Käferbäume kommt aus denselben
+  Einzelwahrscheinlichkeiten wie ohne Nester; die M Bäume werden in Nester gelegt. Nestgröße lognormal, Median 4,5
+  Bäume, σ 1,63, höchstens 700 (`kaefer-nestgroesse`, nach Tatra, Schweden, NP Bayerischer Wald). Keim mit Anteil
+  0,964 (`kaefer-nest-anteil-nahe-quelle`) nahe einer Quelle (Nester des Vorjahrs, frisch geworfene/gebrochene Fichten),
+  Abstand aus dem Ringkern bis 500 m; sonst ein zufälliger befallsfähiger Baum. Ringkern (`kaefer-ausbreitung-kern`):
+  65,7 % des Neubefalls innerhalb 100 m, 96,4 % innerhalb 500 m, Rest bis 1.094 m, im Ring flächengleich verteilt
+  (Kautz et al. 2011; Doležal et al. 2016). Nest = Keim und seine nächsten befallsfähigen Nachbarn.
+- **Nachbarbefall zwischen Beständen** (Stand 4): `nachbarBefall(bestaende, info)` nimmt je Bestand eines Reviers
+  `{ id, x, y /* Mittelpunkt, m */, flaeche /* ha */, vorrat, befallen /* je ha, z. B. aus ereignisse.kaefer */,
+  hoehenstufe }` und gibt eine `Map` id → `{ nachbarBefall, abdeckung }`. Gewicht eines Nachbarn = Fläche × Kerndichte
+  im Abstand der Mittelpunkte; den vom Revier nicht abgedeckten Teil des Kerns füllt die Befallsdichte der
+  Höhenstufe aus `info`. Den Wert übergibt der Aufrufer im Folgejahr als `kontext.nachbarBefall`.
 - Liegendes Fichtenholz, Spieleraktionen und Arten wie in Stand 1. Der Kupferstecher an jungen Fichten ist
   nicht abgebildet. Volumen der Abgänge in der Einheit der Volumenfunktion (Vfm m. R.); für den Vergleich mit
   der Einschlagsstatistik × 0,8 (`wm-efm-vfm-verhaeltnis`).
@@ -332,15 +360,17 @@ die Klimaverschiebung und welcher Wert einer belegten Spanne gilt.
 
 ## Grenzen
 
-- Buchdrucker (Stand 3): Die Klumpung erklärt den Einbruch 2025/26 mit 35 % überlebendem Vorrat. 2019–2022
-  liegen 1,3- bis 1,4-fach zu hoch, 2023/24 zu niedrig, die ruhigen Jahre 2012–2017 etwa halb so hoch wie
-  beobachtet; Vorhersagen außerhalb des Kalibrierzeitraums taugen nur grob. Die Disposition eines Bestands ist
-  fest; nach der Geschichte bis 2026 sind die überlebenden Fichten wenig disponiert, der Käfer bleibt dann
-  jahrzehntelang schwach. Die Klumpung ist schwächer, als Kahlflächen und die Bündelung 2026 nahelegen.
-  Siehe PRUEFBERICHT.md, Abschnitt 7.
+- Buchdrucker (Stand 4): Die Klumpung erklärt den Einbruch 2025 mit 35 % überlebendem Vorrat; 2026 liegt das Modell
+  beim 3,5-Fachen. 2019–2022 liegen 1,3- bis 1,4-fach zu hoch, 2023/24 zu niedrig, die ruhigen Jahre 2012–2017 etwa
+  halb so hoch wie beobachtet. Die zurückgehaltene Welle 2003–2009 verfehlt die vorab festgelegte Toleranz
+  (Summe Faktor 2,04, 2005 Faktor 5,4). Die Erneuerung ρ ist Spielannahme und der stärkste Hebel auf die Zukunft der
+  Fichte. Die Klumpung zwischen Beständen ist schwächer, als Kahlflächen und die Bündelung 2026 nahelegen.
+  Siehe PRUEFBERICHT.md, Abschnitte 7 und 8.
 - Die Dürre-Artgewichte beruhen auf sehr kleinen BWI-Stichproben (Buche: 8 tote Probebäume 2017–2022).
 - Klimakrise extrapoliert die Exponentialansätze (Brand) und die Käfervermehrung über den beobachteten Bereich
-  hinaus. Fichte stirbt dort fast vollständig.
+  hinaus. Nach 30 Jahren stehen dort (Start 2026) noch 48–63 % der Fichtenstämme, nach 50 Jahren 12–29 %
+  (PRUEFBERICHT.md, Abschnitt 8.4).
 - Wurf/Bruch, Kronenfeuer/Bodenfeuer und Eis/Schnee sind nicht getrennt.
-- Sturm und Käfer kennen keine räumliche Nachbarschaft zwischen Beständen. Diese kann der Aufrufer über
-  `kontext.nachbarBefall` geben.
+- Der Sturm kennt keine räumliche Nachbarschaft zwischen Beständen. Für den Käfer rechnet `nachbarBefall()` sie aus
+  Lage und Befall der Bestände eines Reviers (Mittelpunkt zu Mittelpunkt, grob für große Bestände); der Aufrufer
+  gibt den Wert über `kontext.nachbarBefall`.
