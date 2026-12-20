@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "wl-moor-thg-boden-nass",
+    "groesse": "Treibhausgasbilanz Bodensystem bewaldeter Moore, Jahresmedian Wasserstand bis 20 cm unter Flur",
+    "wert": 5.6,
+    "einheit": "t CO2-Äq./(ha·a)",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, bewaldete Moore (42 Bilanzen)",
+    "quelle": "wellbrock-2025-waldmoore-thuenen",
+    "fundstelle": "Ergebnisteil",
+    "status": "schaetzung",
+    "anmerkung": "Autoren nennen die Werte Schätzungen; Spanne der Einzelbilanzen −16,5 bis 39,5"
+  },
+  {
+    "id": "wl-moor-thg-boden-trocken",
+    "groesse": "Treibhausgasbilanz Bodensystem bewaldeter Moore, Wasserstand tiefer als 20 cm unter Flur",
+    "wert": 14.3,
+    "einheit": "t CO2-Äq./(ha·a)",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, bewaldete Moore",
+    "quelle": "wellbrock-2025-waldmoore-thuenen",
+    "fundstelle": "Ergebnisteil",
+    "status": "schaetzung"
+  },
+  {
+    "id": "wl-moor-fichte-holzzuwachs",
+    "groesse": "Holzzuwachs feuchter Fichtenbestand auf Moor als Senke",
+    "wert": -12.5,
+    "einheit": "t CO2-Äq./(ha·a)",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland",
+    "quelle": "wellbrock-2025-waldmoore-thuenen",
+    "fundstelle": "Tab. 1",
+    "status": "schaetzung",
+    "anmerkung": "Boden im selben Bestand 14,3"
+  },
+  {
+    "id": "wl-moor-ipcc-co2-entwaessert",
+    "groesse": "Tier-1-Emissionsfaktor CO2 aus Boden, entwässerter Wald auf Moor, gemäßigte Zone",
+    "wert": 2.6,
+    "spanne": [
+      2.0,
+      3.3
+    ],
+    "einheit": "t CO2-C/(ha·a)",
+    "bezugsjahr": 2014,
+    "geltung": "gemäßigte Zone (international)",
+    "quelle": "ipcc-2014-wetlands-supplement",
+    "fundstelle": "Tab. 2.1 S. 2.11",
+    "status": "belegt",
+    "anmerkung": "entspricht etwa 9,5 t CO2 (eigene Rechnung, Faktor 44/12)"
+  },
+  {
+    "id": "wl-moor-ipcc-co2-wiedervernaesst-arm",
+    "groesse": "Tier-1-Emissionsfaktor CO2, wiedervernässtes nährstoffarmes Moor",
+    "wert": -0.23,
+    "einheit": "t CO2-C/(ha·a)",
+    "bezugsjahr": 2014,
+    "geltung": "gemäßigte Zone",
+    "quelle": "ipcc-2014-wetlands-supplement",
+    "fundstelle": "Tab. 3.1 S. 3.12",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-moor-ipcc-co2-wiedervernaesst-reich",
+    "groesse": "Tier-1-Emissionsfaktor CO2, wiedervernässtes nährstoffreiches Moor",
+    "wert": 0.5,
+    "einheit": "t CO2-C/(ha·a)",
+    "bezugsjahr": 2014,
+    "geltung": "gemäßigte Zone",
+    "quelle": "ipcc-2014-wetlands-supplement",
+    "fundstelle": "Tab. 3.1 S. 3.12",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-moor-ipcc-ch4-wiedervernaesst",
+    "groesse": "Tier-1-Emissionsfaktor CH4, wiedervernässtes Moor (arm bis reich)",
+    "spanne": [
+      92,
+      216
+    ],
+    "einheit": "kg CH4-C/(ha·a)",
+    "bezugsjahr": 2014,
+    "geltung": "gemäßigte Zone",
+    "quelle": "ipcc-2014-wetlands-supplement",
+    "fundstelle": "Tab. 3.3",
+    "status": "belegt",
+    "anmerkung": "mit GWP 28 etwa 3,4 bzw. 8,1 t CO2-Äq. (eigene Rechnung)"
+  },
+  {
+    "id": "wl-moor-nir-wald-flaeche",
+    "groesse": "Wald auf organischen Böden in Deutschland",
+    "wert": 284637,
+    "einheit": "ha",
+    "bezugsjahr": 2023,
+    "geltung": "Deutschland",
+    "quelle": "uba-2025-nir-organische-boeden",
+    "fundstelle": "Tab. 325 S. 516",
+    "status": "belegt",
+    "anmerkung": "davon 1.041 ha Gräben"
+  },
+  {
+    "id": "wl-moor-faustregel-entwaesserung",
+    "groesse": "Mehremission je 10 cm tiefere Entwässerung (Faustregel aus Offenland-Metaanalyse)",
+    "wert": 5,
+    "einheit": "t CO2/(ha·a)",
+    "bezugsjahr": 2022,
+    "geltung": "Moore allgemein (nicht waldspezifisch)",
+    "quelle": "reichelt-couwenberg-2022-gest-waldmoore",
+    "fundstelle": "Folie 15",
+    "status": "schaetzung"
+  },
+  {
+    "id": "wl-moor-poellwitz-einsparung",
+    "groesse": "Einsparung durch Vernässung flacher Muldenmoore, Pöllwitzer Wald",
+    "wert": 2,
+    "spanne": [
+      1.4,
+      2.6
+    ],
+    "einheit": "t CO2-Äq./(ha·a)",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen (Vogtland), 8,3 ha",
+    "quelle": "reichelt-couwenberg-2022-gest-waldmoore",
+    "fundstelle": "Folien 25–29",
+    "status": "schaetzung"
+  },
+  {
+    "id": "wl-moor-fichte-absterben-wasserstand",
+    "groesse": "Wasserstand, bei dem Fichte massive Zuwachseinbrüche bis Absterben zeigt",
+    "spanne": [
+      5,
+      10
+    ],
+    "einheit": "cm unter Flur",
+    "bezugsjahr": 2023,
+    "geltung": "Mitteleuropa",
+    "quelle": "dunger-2023-baumarteneignung-organische-boeden",
+    "fundstelle": "S. 19 (nach Grauer 2000, Burkhardt 2022)",
+    "status": "schaetzung",
+    "anmerkung": "Sekundärzitat"
+  },
+  {
+    "id": "wl-moor-fichte-ueberstau-kritisch",
+    "groesse": "Dauer Überstau bis kritisch für Fichte",
+    "spanne": [
+      1,
+      2
+    ],
+    "einheit": "Wochen",
+    "bezugsjahr": 2023,
+    "geltung": "Mitteleuropa",
+    "quelle": "dunger-2023-baumarteneignung-organische-boeden",
+    "fundstelle": "S. 14 (nach Baumgart 2013)",
+    "status": "schaetzung",
+    "anmerkung": "Sekundärzitat"
+  },
+  {
+    "id": "wl-moor-birke-absterben",
+    "groesse": "Wasserstand, bei dem Moorbirken sterben",
+    "spanne": [
+      10,
+      20
+    ],
+    "einheit": "cm unter Flur",
+    "bezugsjahr": 2024,
+    "geltung": "Bayern",
+    "quelle": "mueller-kroehling-2024-moorwaelder",
+    "fundstelle": "S. 81",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-moor-wasserstand-anstieg-kleine-au",
+    "groesse": "Wasserstandsanstieg nach Grabenverschluss, Moor Kleine Au (46 Dämme, etwa 10 ha)",
+    "wert": 66,
+    "einheit": "cm (Höchstwert)",
+    "bezugsjahr": 2018,
+    "geltung": "Nationalpark Bayerischer Wald",
+    "quelle": "nlp-bw-2018-life-moore",
+    "fundstelle": "S. 23–24",
+    "status": "belegt",
+    "anmerkung": "Eigenangabe der Verwaltung"
+  },
+  {
+    "id": "wl-moor-torfmoos-jahre",
+    "groesse": "Zeit bis flächiger Torfmoos-Bewuchs auf verfülltem Graben (ein Fall)",
+    "wert": 4,
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, Fichtelseemoor",
+    "quelle": "demartin-2020-klip-moore",
+    "fundstelle": "S. 26 (Bildunterschrift)",
+    "status": "schaetzung",
+    "anmerkung": "Einzelbeobachtung"
+  },
+  {
+    "id": "wl-moor-spundwand-haltbarkeit",
+    "groesse": "Alter, ab dem Spundwände nur noch teilweise wirksam waren",
+    "wert": 20,
+    "einheit": "Jahre",
+    "bezugsjahr": 2018,
+    "geltung": "Nationalpark Bayerischer Wald",
+    "quelle": "nlp-bw-2018-life-moore",
+    "fundstelle": "S. 10",
+    "status": "schaetzung",
+    "anmerkung": "Eigenangabe"
+  },
+  {
+    "id": "wl-moor-kosten-mooresax",
+    "groesse": "Kosten Moorrevitalisierung je ha mit Konzept und Monitoring, MooReSax",
+    "wert": 18000,
+    "einheit": "€/ha",
+    "bezugsjahr": 2025,
+    "geltung": "Sachsen, Westerzgebirge",
+    "quelle": "sachsenforst-2025-mooresax",
+    "fundstelle": "Medieninformationen 2021 und 2025",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rechnung 1,09 Mio. € / etwa 60 ha; Eigenangaben"
+  },
+  {
+    "id": "wl-moor-kosten-baysf-bau",
+    "groesse": "Renaturierungskosten (Bau) je ha, Bayerische Staatsforsten 2014–2018",
+    "wert": 1550,
+    "einheit": "€/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Bayern, Staatswald",
+    "quelle": "orh-bayern-2021-moorrenaturierung",
+    "fundstelle": "S. 32 ff.",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rechnung 263.477 € / etwa 170 ha"
+  },
+  {
+    "id": "wl-moor-kosten-pauschale-uba",
+    "groesse": "Pauschale technische Maßnahmen Wiedervernässung",
+    "wert": 4000,
+    "einheit": "€/ha",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland (Modell)",
+    "quelle": "scheffler-2026-uba-lulucf-kosten",
+    "fundstelle": "S. 40–42 (nach Wichmann et al. 2022)",
+    "status": "schaetzung"
+  },
+  {
+    "id": "wl-moor-vermeidungskosten",
+    "groesse": "Vermeidungskosten Wiedervernässung Waldmoore",
+    "spanne": [
+      12,
+      72
+    ],
+    "einheit": "€/t CO2-Äq.",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland (Modell)",
+    "quelle": "scheffler-2026-uba-lulucf-kosten",
+    "fundstelle": "S. 40–42",
+    "status": "schaetzung"
+  },
+  {
+    "id": "wl-moor-staue-je-ha",
+    "groesse": "Staubauwerke je ha, MooReSax",
+    "wert": 8,
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2025,
+    "geltung": "Sachsen, Westerzgebirge",
+    "quelle": "sachsenforst-2025-mooresax",
+    "fundstelle": "Medieninformation 2025",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rechnung fast 500 Staue / etwa 60 ha"
+  },
+  {
+    "id": "wl-graben-mulde-kosten",
+    "groesse": "Kosten Versickerungsmulde 10–12 m³",
+    "spanne": [
+      160,
+      275
+    ],
+    "einheit": "€ je Mulde",
+    "bezugsjahr": 2025,
+    "geltung": "Hessen",
+    "quelle": "kellner-jedicke-2025-wasserrueckhalt-forst-rheingau",
+    "fundstelle": "S. 36/41",
+    "status": "belegt",
+    "anmerkung": "Sekundärangabe aus hessischen Unterlagen"
+  },
+  {
+    "id": "wl-graben-querabschlag-kosten",
+    "groesse": "Kosten Querabschlag",
+    "spanne": [
+      35,
+      50
+    ],
+    "einheit": "€ je Stück",
+    "bezugsjahr": 2025,
+    "geltung": "Hessen",
+    "quelle": "kellner-jedicke-2025-wasserrueckhalt-forst-rheingau",
+    "fundstelle": "S. 36/41",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-graben-rigole-kosten",
+    "groesse": "Kosten Rigole",
+    "spanne": [
+      800,
+      1000
+    ],
+    "einheit": "€ je Stück",
+    "bezugsjahr": 2025,
+    "geltung": "Hessen",
+    "quelle": "kellner-jedicke-2025-wasserrueckhalt-forst-rheingau",
+    "fundstelle": "S. 36/41",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-graben-himmelsteich-kosten",
+    "groesse": "Kosten Himmelsteich etwa 100 m³",
+    "spanne": [
+      1000,
+      1500
+    ],
+    "einheit": "€ je Stück",
+    "bezugsjahr": 2025,
+    "geltung": "Hessen",
+    "quelle": "kellner-jedicke-2025-wasserrueckhalt-forst-rheingau",
+    "fundstelle": "S. 36/41",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-graben-bagger-stunde",
+    "groesse": "Baggerstunde",
+    "spanne": [
+      90,
+      120
+    ],
+    "einheit": "€/h",
+    "bezugsjahr": 2025,
+    "geltung": "Hessen",
+    "quelle": "kellner-jedicke-2025-wasserrueckhalt-forst-rheingau",
+    "fundstelle": "S. 36/41",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-graben-mulde-abstand",
+    "groesse": "Abstand Versickerungsmulden an Wegen",
+    "spanne": [
+      50,
+      100
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2025,
+    "geltung": "Baden-Württemberg",
+    "quelle": "fva-2025-steckbriefe-wasserrueckhalt",
+    "fundstelle": "Steckbrief Versickerungsmulden",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-graben-mulde-volumen",
+    "groesse": "Volumen einer Versickerungsmulde",
+    "spanne": [
+      3,
+      6
+    ],
+    "einheit": "m³",
+    "bezugsjahr": 2025,
+    "geltung": "Baden-Württemberg",
+    "quelle": "fva-2025-steckbriefe-wasserrueckhalt",
+    "fundstelle": "Steckbrief Versickerungsmulden",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-graben-hochwasser-schwelle",
+    "groesse": "Spezifisches Rückhaltevolumen für spürbare Hochwasserwirkung",
+    "wert": 3000,
+    "einheit": "m³/km²",
+    "bezugsjahr": 2025,
+    "geltung": "Baden-Württemberg",
+    "quelle": "fva-2025-steckbriefe-wasserrueckhalt",
+    "fundstelle": "Steckbrief Versickerungsmulden",
+    "status": "schaetzung",
+    "anmerkung": "entspricht etwa 3 mm"
+  },
+  {
+    "id": "wl-graben-verschluss-wasserstand-modell",
+    "groesse": "Wasserstandsanstieg nach Grabenverschluss (Modell Höllweiher)",
+    "wert": 0.23,
+    "einheit": "m",
+    "bezugsjahr": 2025,
+    "geltung": "Baden-Württemberg",
+    "quelle": "habel-wilbrand-2025-fva-wasserrueckhalt",
+    "fundstelle": "Folien 58–62",
+    "status": "schaetzung",
+    "anmerkung": "Modell, keine Messung"
+  },
+  {
+    "id": "wl-graben-stau-reichweite-5pz",
+    "groesse": "Reichweite eines 50-cm-Einstaus grabenaufwärts bei 5 % Gefälle",
+    "wert": 10,
+    "einheit": "m",
+    "bezugsjahr": 2025,
+    "geltung": "Schweiz (Aargau)",
+    "quelle": "ag-2025-pluspunkt-wiedervernaessung",
+    "fundstelle": "S. 39–40",
+    "status": "belegt",
+    "anmerkung": "bei 2 % Gefälle etwa 25 m"
+  },
+  {
+    "id": "wl-graben-verfuellen-ab-gefaelle",
+    "groesse": "Gefälle, ab dem Gräben ganz verfüllt statt angestaut werden",
+    "wert": 2,
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "Schweiz (Aargau); ähnlich Rheingau",
+    "quelle": "ag-2025-pluspunkt-wiedervernaessung",
+    "fundstelle": "S. 39–40",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-graben-kosten-mineralboden-ag",
+    "groesse": "Kosten Wiedervernässung auf Mineralboden je ha Wirkfläche",
+    "spanne": [
+      30000,
+      50000
+    ],
+    "einheit": "CHF/ha",
+    "bezugsjahr": 2025,
+    "geltung": "Schweiz (Aargau)",
+    "quelle": "ag-2025-pluspunkt-wiedervernaessung",
+    "fundstelle": "S. 48–49",
+    "status": "schaetzung"
+  },
+  {
+    "id": "wl-graben-anteil-ag",
+    "groesse": "Anteil gegrabener oder drainierter Waldfläche",
+    "wert": 4.9,
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "Schweiz (Aargau)",
+    "quelle": "ag-2025-pluspunkt-wiedervernaessung",
+    "fundstelle": "S. 3 und 9",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung 2.414 / 49.097 ha"
+  },
+  {
+    "id": "wl-graben-rueckbau-arnsberg",
+    "groesse": "Fördersumme Grabenrückbau je laufendem Meter, Arnsberger Wald",
+    "wert": 8.8,
+    "einheit": "€/lfm",
+    "bezugsjahr": 2025,
+    "geltung": "Nordrhein-Westfalen",
+    "quelle": "bmukn-2025-ank-arnsberger-wald",
+    "fundstelle": "Projektseite",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rechnung 422.400,92 € / 48 km; Eigenangabe"
+  },
+  {
+    "id": "wl-graben-kahlschlag-grundwasser",
+    "groesse": "Grundwasseranstieg nach Kahlschlag auf Mineralboden",
+    "wert": 10,
+    "einheit": "cm",
+    "bezugsjahr": 2016,
+    "geltung": "boreale Wälder",
+    "quelle": "sikstroem-hoekkae-2016-drainage-mineral",
+    "fundstelle": "Abschnitt Mineralboden",
+    "status": "schaetzung"
+  },
+  {
+    "id": "wl-biber-reviere-th-2026",
+    "groesse": "Biberreviere in Thüringen",
+    "wert": 370,
+    "einheit": "Reviere",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "dpa-2026-biber-thueringen",
+    "fundstelle": "Meldung 09.11.2026",
+    "status": "schaetzung",
+    "anmerkung": "Presse unter Berufung auf das Ministerium; etwa 1.300 Tiere"
+  },
+  {
+    "id": "wl-biber-tiere-th-2023",
+    "groesse": "Biberbestand Thüringen (Hochrechnung)",
+    "wert": 650,
+    "einheit": "Tiere",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2024-drs-7-9634-biber",
+    "fundstelle": "Antwort der Landesregierung",
+    "status": "umstritten",
+    "anmerkung": "Presse 2024 nannte 740; 2020: 350–400 Tiere"
+  },
+  {
+    "id": "wl-biber-damm-hoehe",
+    "groesse": "Höhe natürlicher Biberdämme (Mittel, 51 Dämme)",
+    "wert": 0.7,
+    "spanne": [
+      0.2,
+      1.7
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2018,
+    "geltung": "Bayern",
+    "quelle": "lfu-2018-biber-wasserrueckhalt",
+    "fundstelle": "Tab. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-biber-teich-volumen",
+    "groesse": "Volumen eines Biberteichs (Mittel)",
+    "wert": 5500,
+    "spanne": [
+      1400,
+      16000
+    ],
+    "einheit": "m³",
+    "bezugsjahr": 2018,
+    "geltung": "Bayern",
+    "quelle": "lfu-2018-biber-wasserrueckhalt",
+    "fundstelle": "Tab. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-biber-teich-flaeche",
+    "groesse": "Fläche eines Biberteichs (Mittel)",
+    "wert": 0.8,
+    "spanne": [
+      0.02,
+      2.4
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 2018,
+    "geltung": "Bayern",
+    "quelle": "lfu-2018-biber-wasserrueckhalt",
+    "fundstelle": "Tab. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-biber-faellradius",
+    "groesse": "Mittlere Fällentfernung vom Ufer in 97 % der Ansiedlungen (Obergrenze)",
+    "wert": 20,
+    "einheit": "m",
+    "bezugsjahr": 1997,
+    "geltung": "Bayern",
+    "quelle": "zahner-1997-biber-bayern-lwf",
+    "fundstelle": "S. 26–27",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-biber-grundwasser-100m",
+    "groesse": "Grundwasseranstieg in 100 m Abstand vom Biberdamm",
+    "wert": 50,
+    "einheit": "cm (mindestens)",
+    "bezugsjahr": 1997,
+    "geltung": "Bayern, Isarau",
+    "quelle": "zahner-1997-biber-bayern-lwf",
+    "fundstelle": "S. 38",
+    "status": "schaetzung",
+    "anmerkung": "Einzelfall"
+  },
+  {
+    "id": "wl-biber-hochwasser-klein",
+    "groesse": "Minderung Spitzenabfluss durch Biberdämme, 20 ha Einzugsgebiet",
+    "wert": 30,
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Großbritannien (Devon)",
+    "quelle": "puttock-2017-biber-devon",
+    "fundstelle": "Ergebnisse",
+    "status": "umstritten",
+    "anmerkung": "± 19 %; in großen Einzugsgebieten kein Effekt (ProNaHo)"
+  },
+  {
+    "id": "wl-biber-hochwasser-gross-modell",
+    "groesse": "Änderung Spitzenabfluss durch Dammkaskaden, 18–75 km², HQ5/HQ20 (Modell)",
+    "spanne": [
+      -0.5,
+      3.1
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern",
+    "quelle": "teschemacher-2020-pronaho",
+    "fundstelle": "S. 43–44",
+    "status": "umstritten"
+  },
+  {
+    "id": "wl-biber-schaden-th-2024",
+    "groesse": "Schadensausgleich und Prävention Biber, Thüringen",
+    "wert": 45502,
+    "einheit": "€/a",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2025-drs-8-2329-richtlinie-biber",
+    "fundstelle": "Antwort",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-biber-forstschaden-fall-by",
+    "groesse": "Anerkannter Forstschaden je Fall, Bayern 2022",
+    "wert": 679,
+    "einheit": "€/Fall",
+    "bezugsjahr": 2022,
+    "geltung": "Bayern",
+    "quelle": "bylt-2024-drs-19-1453-biber",
+    "fundstelle": "Anlage",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung 270.348,91 € / 398 Fälle; 2021 etwa 629 €"
+  },
+  {
+    "id": "wl-biber-ausgleich-hessen",
+    "groesse": "Ausgleichssatz Biberschäden im Privatwald",
+    "wert": 90,
+    "einheit": "%",
+    "bezugsjahr": 2026,
+    "geltung": "Hessen",
+    "quelle": "hmlu-2026-biber-billigkeitsrichtlinie",
+    "fundstelle": "Richtlinie",
+    "status": "belegt",
+    "anmerkung": "250–25.000 € je Fall"
+  },
+  {
+    "id": "wl-bda-kosten-maschinell",
+    "groesse": "Kosten künstlicher Biberdamm, maschinell durch Baufirma",
+    "spanne": [
+      1500,
+      4500
+    ],
+    "einheit": "CHF je Bauwerk",
+    "bezugsjahr": 2022,
+    "geltung": "Schweiz",
+    "quelle": "emchberger-2022-bda-faktenblatt",
+    "fundstelle": "S. 15",
+    "status": "schaetzung",
+    "anmerkung": "Eigenangabe Planungsbüro; Planung zusätzlich"
+  },
+  {
+    "id": "wl-bda-kosten-hand",
+    "groesse": "Materialkosten künstlicher Biberdamm in Handarbeit",
+    "spanne": [
+      150,
+      500
+    ],
+    "einheit": "CHF je Bauwerk",
+    "bezugsjahr": 2022,
+    "geltung": "Schweiz",
+    "quelle": "emchberger-2022-bda-faktenblatt",
+    "fundstelle": "S. 15",
+    "status": "schaetzung",
+    "anmerkung": "Eigenangabe"
+  },
+  {
+    "id": "wl-bda-wasserspiegel",
+    "groesse": "Wasserspiegelanstieg direkt nach Bau",
+    "spanne": [
+      10,
+      15
+    ],
+    "einheit": "cm",
+    "bezugsjahr": 2022,
+    "geltung": "Schweiz",
+    "quelle": "emchberger-2022-bda-faktenblatt",
+    "fundstelle": "Faktenblatt",
+    "status": "schaetzung",
+    "anmerkung": "Eigenangabe"
+  },
+  {
+    "id": "wl-bda-grundwasser-oregon",
+    "groesse": "Grundwasseranstieg gegenüber Kontrolle nach 4 Jahren",
+    "wert": 0.25,
+    "einheit": "m",
+    "bezugsjahr": 2016,
+    "geltung": "USA (Oregon)",
+    "quelle": "bouwes-2016-bda-bridge-creek",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-bda-lebensdauer-geflecht",
+    "groesse": "Lebensdauer Weidengeflecht künstlicher Biberdämme (Obergrenze meist)",
+    "wert": 10,
+    "einheit": "Jahre",
+    "bezugsjahr": 2022,
+    "geltung": "Schweiz",
+    "quelle": "emchberger-2022-bda-faktenblatt",
+    "fundstelle": "S. 11",
+    "status": "schaetzung",
+    "anmerkung": "Pfähle bis 30 Jahre"
+  },
+  {
+    "id": "wl-tuempel-kosten-bagger",
+    "groesse": "Kosten Baggertümpel",
+    "wert": 240,
+    "einheit": "€ je Tümpel",
+    "bezugsjahr": 2023,
+    "geltung": "Baden-Württemberg",
+    "quelle": "schrell-2023-gelbbauchunke-wirtschaftswald",
+    "fundstelle": "Folie 40",
+    "status": "schaetzung",
+    "anmerkung": "Angabe der FVA; effektiv 480 € wegen etwa 50 % Ausfall"
+  },
+  {
+    "id": "wl-tuempel-erfolg",
+    "groesse": "Anteil angelegter Baggertümpel, die Wasser halten",
+    "wert": 50,
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Baden-Württemberg",
+    "quelle": "schrell-2023-gelbbauchunke-wirtschaftswald",
+    "fundstelle": "Folie 40",
+    "status": "schaetzung"
+  },
+  {
+    "id": "wl-tuempel-fahrspur-erfolg",
+    "groesse": "Anteil angelegter Fahrspuren, die Wasser halten",
+    "wert": 60,
+    "einheit": "% (knapp)",
+    "bezugsjahr": 2023,
+    "geltung": "Baden-Württemberg",
+    "quelle": "schrell-2023-gelbbauchunke-wirtschaftswald",
+    "fundstelle": "Folie 40",
+    "status": "schaetzung",
+    "anmerkung": "Kosten 200–300 €"
+  },
+  {
+    "id": "wl-tuempel-baggerstunden",
+    "groesse": "Baggerstunden für Tümpel 50–100 m², 1–2 m tief",
+    "spanne": [
+      5,
+      10
+    ],
+    "einheit": "h",
+    "bezugsjahr": 2024,
+    "geltung": "Sachsen",
+    "quelle": "krueger-2024-amphibien-privatwald-sachsen",
+    "fundstelle": "Faltblatt",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-tuempel-mindestgroesse",
+    "groesse": "Mindestgröße neuer Stillgewässer",
+    "wert": 20,
+    "einheit": "m²",
+    "bezugsjahr": 2014,
+    "geltung": "Rheinland-Pfalz (Hunsrück)",
+    "quelle": "idelberger-hopf-2014-life-soonwald-stillgewaesser",
+    "fundstelle": "Leitfaden",
+    "status": "belegt",
+    "anmerkung": "Eigenangabe Projekt"
+  },
+  {
+    "id": "wl-tuempel-pflegeintervall",
+    "groesse": "Pflegeintervall temporärer Gewässer",
+    "spanne": [
+      3,
+      5
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2014,
+    "geltung": "Schweiz",
+    "quelle": "pellet-2014-temporaere-gewaesser-karch",
+    "fundstelle": "Leitfaden",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-tuempel-gelbbauchunke-wasserdauer",
+    "groesse": "Nötige Wasserführung für Gelbbauchunken-Larven",
+    "spanne": [
+      4,
+      8
+    ],
+    "einheit": "Wochen",
+    "bezugsjahr": 2021,
+    "geltung": "Bayern, Schweiz",
+    "quelle": "franz-2021-gelbbauchunke-lwf",
+    "fundstelle": "Beitrag",
+    "status": "umstritten",
+    "anmerkung": "Bayern 4–6, Aargau 6–8, Hohenheim ≥ 7–8 Wochen"
+  },
+  {
+    "id": "wl-bach-totholz-gera",
+    "groesse": "Kosten Totholzeinbringung je km Ufer, Gera-Projekt",
+    "wert": 406,
+    "einheit": "€/km",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringer Wald",
+    "quelle": "johst-2020-feuersalamander-thueringer-wald",
+    "fundstelle": "Abrechnung",
+    "status": "umstritten",
+    "anmerkung": "Eigenangabe; Steckbrief nennt 800–1.000 €/km"
+  },
+  {
+    "id": "wl-bach-totholz-steckbrief",
+    "groesse": "Kosten Totholzeinbau mit Rückepferd",
+    "spanne": [
+      800,
+      1000
+    ],
+    "einheit": "€/km",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen",
+    "quelle": "naturstiftung-david-2020-steckbriefe-waldbach",
+    "fundstelle": "Steckbrief 05",
+    "status": "umstritten",
+    "anmerkung": "Eigenangabe; 2–3 Tage je km"
+  },
+  {
+    "id": "wl-bach-furt",
+    "groesse": "Kosten Furt statt Durchlass",
+    "wert": 4000,
+    "spanne": [
+      2000,
+      8000
+    ],
+    "einheit": "€ je Bauwerk",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen",
+    "quelle": "naturstiftung-david-2020-steckbriefe-waldbach",
+    "fundstelle": "Steckbrief 07",
+    "status": "schaetzung",
+    "anmerkung": "Eigenangabe; NW-FVA 2.000–31.500 €"
+  },
+  {
+    "id": "wl-bach-rechteckdurchlass",
+    "groesse": "Kosten Rechteckdurchlass",
+    "spanne": [
+      15000,
+      20000
+    ],
+    "einheit": "€ je Bauwerk",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen",
+    "quelle": "naturstiftung-david-2020-steckbriefe-waldbach",
+    "fundstelle": "Steckbrief 08",
+    "status": "schaetzung",
+    "anmerkung": "Eigenangabe"
+  },
+  {
+    "id": "wl-bach-rohr-dn600",
+    "groesse": "Kosten Rohr DN600 einbinden",
+    "spanne": [
+      1500,
+      5000
+    ],
+    "einheit": "€ je Bauwerk",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen",
+    "quelle": "naturstiftung-david-2020-steckbriefe-waldbach",
+    "fundstelle": "Steckbrief 10",
+    "status": "schaetzung",
+    "anmerkung": "Eigenangabe"
+  },
+  {
+    "id": "wl-bach-erlenpflanzung",
+    "groesse": "Kosten Erlenpflanzung am Bach",
+    "wert": 2000,
+    "einheit": "€/km",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen",
+    "quelle": "naturstiftung-david-2020-steckbriefe-waldbach",
+    "fundstelle": "Steckbrief 04",
+    "status": "schaetzung",
+    "anmerkung": "Eigenangabe; Hochstämme etwa 12.000 €/km"
+  },
+  {
+    "id": "wl-bach-quellfassung-rueckbau",
+    "groesse": "Kosten Rückbau einer Quellfassung",
+    "spanne": [
+      500,
+      10000
+    ],
+    "einheit": "€",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen",
+    "quelle": "naturstiftung-david-2020-steckbriefe-waldbach",
+    "fundstelle": "Steckbrief 01",
+    "status": "schaetzung",
+    "anmerkung": "Eigenangabe"
+  },
+  {
+    "id": "wl-bach-struktur-faktor",
+    "groesse": "Zunahme der Strukturvielfalt durch Holzeinbau",
+    "spanne": [
+      3,
+      4
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2012,
+    "geltung": "Tieflandbach (Sachsen/Brandenburg)",
+    "quelle": "seidel-mutz-2012-holzeinbau-tieflandbach",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Makrozoobenthos binnen 2 Jahren mäßig → gut"
+  },
+  {
+    "id": "wl-bach-feuersalamander-larven",
+    "groesse": "Summe gezählter Feuersalamander-Larven, Gera-Gebiet 2019",
+    "wert": 808,
+    "einheit": "Larven",
+    "bezugsjahr": 2019,
+    "geltung": "Thüringer Wald",
+    "quelle": "johst-2020-feuersalamander-thueringer-wald",
+    "fundstelle": "Monitoring",
+    "status": "schaetzung",
+    "anmerkung": "bis 2013: 320–400; kein Kontrollgebiet; Eigenangabe"
+  },
+  {
+    "id": "wl-rand-ist-tiefe",
+    "groesse": "Mittlere Ist-Tiefe von Waldrändern (52 Abschnitte)",
+    "wert": 5.1,
+    "einheit": "m",
+    "bezugsjahr": 2016,
+    "geltung": "Baden-Württemberg",
+    "quelle": "schroeder-2016-dbu-30641-waldraender",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-rand-tagfalter-arten",
+    "groesse": "Tagfalterarten an aufgewerteten gegenüber nicht aufgewerteten Waldrändern",
+    "wert": 8.72,
+    "einheit": "Arten (Mittel)",
+    "bezugsjahr": 2022,
+    "geltung": "Schweizer Tiefland",
+    "quelle": "schlegel-2022-waldrand-tagfalter",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Vergleich 5,39; 18 Paare"
+  },
+  {
+    "id": "wl-rand-artenmaximum",
+    "groesse": "Zeit bis Artenmaximum nach Waldrandeingriff",
+    "spanne": [
+      3,
+      4
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2016,
+    "geltung": "Baden-Württemberg",
+    "quelle": "schroeder-2016-dbu-30641-waldraender",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-rand-folgeeingriff",
+    "groesse": "Intervall der Folgeeingriffe am Waldrand",
+    "wert": 7,
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Schweiz (Aargau)",
+    "quelle": "ag-2020-waldrandregeln",
+    "fundstelle": "Regeln",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-rand-ersteingriff-tiefe",
+    "groesse": "Mindesttiefe Ersteingriff Waldrandaufwertung",
+    "wert": 15,
+    "einheit": "m",
+    "bezugsjahr": 2020,
+    "geltung": "Schweiz (Aargau)",
+    "quelle": "ag-2020-waldrandregeln",
+    "fundstelle": "Regeln",
+    "status": "belegt",
+    "anmerkung": "Deutschland: Empfehlung ≥ 10 m (DBU 30641)"
+  },
+  {
+    "id": "wl-rand-beitrag-ag",
+    "groesse": "Beitrag Waldrandaufwertung je Are (ohne Zuschläge)",
+    "wert": 70,
+    "einheit": "CHF/Are",
+    "bezugsjahr": 2020,
+    "geltung": "Schweiz (Aargau)",
+    "quelle": "ag-2020-waldrandregeln",
+    "fundstelle": "Beiträge",
+    "status": "belegt",
+    "anmerkung": "plus Projektpauschale 250 CHF; Folgeeingriff 90 CHF/Are"
+  },
+  {
+    "id": "wl-rand-entbuschen",
+    "groesse": "Kosten Entbuschen",
+    "wert": 594.9,
+    "einheit": "€/ha",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "beiersdorf-ullmann-2011-kostendatei-landschaftspflege",
+    "fundstelle": "Kostendatei",
+    "status": "schaetzung",
+    "anmerkung": "Preisstand 2010"
+  },
+  {
+    "id": "wl-rand-mahd-hand",
+    "groesse": "Kosten Mahd von Hand",
+    "wert": 924,
+    "einheit": "€/ha",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "beiersdorf-ullmann-2011-kostendatei-landschaftspflege",
+    "fundstelle": "Kostendatei",
+    "status": "schaetzung",
+    "anmerkung": "Preisstand 2010; Balkenmäher 129, Schlepper 61–70 €/ha"
+  },
+  {
+    "id": "wl-rand-brache-artenverlust",
+    "groesse": "Pflanzenartenzahl einer nährstoffreichen Wiese vor und 9 Jahre nach Nutzungsaufgabe",
+    "wert": 22,
+    "einheit": "Arten (vorher 48)",
+    "bezugsjahr": 2012,
+    "geltung": "Österreich",
+    "quelle": "bohner-starlinger-2012-nutzungsaufgabe-gruenland",
+    "fundstelle": "S. 29–36",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-weg-schwarzdecke-rueckbau",
+    "groesse": "Kosten Rückbau Schwarzdecke",
+    "spanne": [
+      100,
+      130
+    ],
+    "einheit": "€/lfm",
+    "bezugsjahr": 2025,
+    "geltung": "Hessen",
+    "quelle": "kellner-jedicke-2025-wasserrueckhalt-forst-rheingau",
+    "fundstelle": "S. 36/41",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-weg-rueckegasse-lockern",
+    "groesse": "Kosten Planieren plus Lockern einer Rückegasse",
+    "wert": 1.46,
+    "einheit": "€/lfm",
+    "bezugsjahr": 2019,
+    "geltung": "Bayern",
+    "quelle": "waas-2019-sanierung-rueckegassen",
+    "fundstelle": "S. 50–52",
+    "status": "belegt"
+  },
+  {
+    "id": "wl-weg-rueckegasse-makroporen-12j",
+    "groesse": "Grobporen auf Rückegassen bis etwa 12 Jahre nach Befahrung, Anteil der Kontrolle (Obergrenze)",
+    "wert": 50,
+    "einheit": "%",
+    "bezugsjahr": 2022,
+    "geltung": "Südwestdeutschland",
+    "quelle": "schaeffer-2022-skid-trail-recovery",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "nach über 20 Jahren Oberboden 62–167 %"
+  },
+  {
+    "id": "wl-weg-erle-ueberleben",
+    "groesse": "Überleben gepflanzter Erlen auf befahrenen Rückegassen",
+    "spanne": [
+      71,
+      96
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "Baden-Württemberg (Schwäbische Alb)",
+    "quelle": "dbu-2015-ab-27766-rueckegassen",
+    "fundstelle": "S. 62–64",
+    "status": "belegt",
+    "anmerkung": "Salweide, Faulbaum 5–63 %"
+  },
+  {
+    "id": "wl-weg-np-bw-aufgegeben",
+    "groesse": "Aufgegebene Wege im Nationalpark Bayerischer Wald",
+    "wert": 110,
+    "einheit": "km (von etwa 250)",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "nlp-bw-2010-anlageband-renaturierung",
+    "fundstelle": "Anlageband",
+    "status": "belegt",
+    "anmerkung": "Eigenangabe"
+  }
+]

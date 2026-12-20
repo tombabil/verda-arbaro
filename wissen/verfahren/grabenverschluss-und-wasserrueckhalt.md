@@ -1,0 +1,75 @@
+---
+titel: Grabenverschluss und Wasserrückhalt im Wald – Plomben, Staue, Mulden, Querabschläge, Rigolen
+thema: verfahren
+status: schaetzung
+stand: 2026-12-20
+geltung: Mittelgebirge Deutschland (Baden-Württemberg, Hessen, Sachsen, NRW); Schweiz (Aargau) für Bauregeln und Kosten; Thüringen für Recht und Förderung
+quellen: [ag-2025-pluspunkt-wiedervernaessung, kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, fva-2025-steckbriefe-wasserrueckhalt, habel-wilbrand-2025-fva-wasserrueckhalt, bussmann-charran-2025-wsl-entwaesserung, sachsenforst-2024-wasserrueckhalt-wald, bickovskis-2025-ditch-maintenance-latvia, sikstroem-hoekkae-2016-drainage-mineral, bmukn-2025-ank-arnsberger-wald, lwf-2004-wissen-44-hochwasserschutz, dbu-2015-ab-29743-erzgebirgsmoore, zemke-2021-hangmoore-hunsrueck, sachsenforst-2025-mooresax, whg-2026, tmuenf-2025-frl-forst, bmuv-2024-rl-kwm-plus]
+---
+
+# Grabenverschluss und Wasserrückhalt im Wald
+
+## Kurzfassung
+
+Viele Wälder auf nassen Böden wurden im 19. und 20. Jahrhundert mit Gräben entwässert; im Aargau sind es 2.414 von 49.097 ha Wald [ag-2025-pluspunkt-wiedervernaessung, S. 3 und 9], im Arnsberger Wald etwa 1.000 km Gräben auf 21.000 ha [bmukn-2025-ank-arnsberger-wald; Eigenangabe]. Für Thüringen fand sich keine Zahl. Gräben verschließen heißt: je nach Gefälle ganz verfüllen, teilweise verfüllen oder mit einzelnen Stauen (Erdplombe, Spundwand) kammern. An Wegen halten Versickerungsmulden, Querabschläge und Rigolen Wasser im Wald, statt es in den Bach zu leiten. Kosten: eine Mulde 160–275 €, ein Querabschlag 35–50 € (hessische Angaben 2025) [kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, S. 36 und 41]; Wiedervernässung auf Mineralboden im Aargau 30.000–50.000 CHF je ha Wirkfläche [ag-2025-pluspunkt-wiedervernaessung, S. 48–49]. Die Wirkung auf den Wasserstand ist bisher vor allem modelliert. Der Eintrag ist eine Schätzung.
+
+## Grundlagen
+
+**Ablauf Grabenverschluss.**
+1. Gräben kartieren und Gefälle messen; klären, ob der Graben auch Nachbarflächen oder Wege entwässert. Sachsenforst rät, nur Gräben zu verschließen, die ausschließlich das eigene Grundstück entwässern [sachsenforst-2024-wasserrueckhalt-wald].
+2. Bauweise nach Gefälle wählen: ab etwa 2 % ganz verfüllen, bei 1–2 % teilweise verfüllen, unter 1 % punktuelle Staue [ag-2025-pluspunkt-wiedervernaessung, S. 39–40]. Ein Einstau von 50 cm wirkt bei 5 % Gefälle nur etwa 10 m grabenaufwärts, bei 2 % etwa 25 m [ebenda].
+3. Bauen: Erdwälle etwa 30 cm überhöht, Spundwände aus Lärche oder Douglasie [kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, S. 44–45]; in Mooren Eichen-Spundwände mit mindestens 60 cm seitlicher und 50 cm Sohleinbindung und einem flachen Überlauf [dbu-2015-ab-29743-erzgebirgsmoore, S. 73–79]. Im Hunsrück war die Erdplombe hydrologisch besser als Holz- oder Hackschnitzeldämme [zemke-2021-hangmoore-hunsrueck, Abschn. 3.3]. Im Erzgebirge entstanden 88 Plomben in 7 Tagen [sachsenforst-2025-mooresax; Eigenangabe].
+4. Kontrollieren: Überläufe und Umläufigkeit prüfen, besonders im ersten Winter.
+
+**Mulden, Querabschläge, Rigolen an Wegen.**
+- Versickerungsmulden alle 50–100 m an Wegen, je 3–6 m³, höchstens etwa 1 m tief, Böschung 1:2,5 bis 1:5, höchstens 5–7 m vom Weg, mit Sedimentfang von 1–1,5 m³ [fva-2025-steckbriefe-wasserrueckhalt, Steckbrief Versickerungsmulden].
+- Querabschläge (Rinnen quer über den Weg) etwa 15 cm tief, 1,2–3 m breit [fva-2025-steckbriefe-wasserrueckhalt].
+- Rigolen (mit Schotter gefüllte Gräben) für Wege bis etwa 6 % Längsneigung, mindestens 2 m lang, etwa 1 m tief, mit mindestens 75 cm Grobschlag [fva-2025-steckbriefe-wasserrueckhalt, Steckbrief Rigolen].
+- Kleinrückhalte bleiben unter 10.000 m³ und höchstens 2 m Dammhöhe [fva-2025-steckbriefe-wasserrueckhalt, Steckbrief Kleinrückhalte].
+
+**Wuchs nach Entwässerung.** Grabenpflege auf entwässertem Mineralboden blieb in Lettland meist ohne Wuchseffekt; Kiefer wuchs nahe am Graben schlechter, Fichte profitierte [bickovskis-2025-ditch-maintenance-latvia]. Auf Moor bringt Grabenpflege 0,5–1,8 m³/ha·a Mehrzuwachs [sikstroem-hoekkae-2016-drainage-mineral]. Ein Kahlschlag hebt das Grundwasser auf Mineralboden um etwa 10 cm, weil die Verdunstung der Bäume fehlt [ebenda].
+
+**Recht.** Das Wasserrecht für den Grabenverschluss steht im Eintrag „Wasserrecht für Wiedervernässung, Grabenverschluss, Tümpel und Biberdämme“. Ergänzend: Wild abfließendes Wasser darf nicht zum Nachteil tiefer liegender Grundstücke verstärkt werden [whg-2026, § 37 Abs. 1]. Mulden und Querabschläge sind Teil des Wegebaus; Neubau und Ausbau von Wegen sind der unteren Forstbehörde anzuzeigen (siehe Verfahren „Forstlicher Wegebau und Wegeunterhaltung“).
+
+**Förderung.** In Thüringen fördert die FRL Forst Wegebau mit vorbeugendem Hochwasserschutz und Durchlässen bis 70 % und investive Biotopmaßnahmen nach Fachkonzept bis 100 % [tmuenf-2025-frl-forst, S. 6, 16–17, 31, 35]. Das Bundesprogramm KWM Plus verlangt im Kriterium A-7, Entwässerung bis Ende des 5. Jahres zu unterlassen und zurückzubauen; Wegeentwässerung ist ausgenommen [bmuv-2024-rl-kwm-plus, Förderkriterien S. 4].
+
+## Zahlen
+
+| Größe | Wert | Fundstelle |
+|---|---|---|
+| Versickerungsmulde 10–12 m³ | 160–275 € (Hessen 2025) | [kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, S. 36/41] |
+| Querabschlag | 35–50 € | ebenda |
+| Himmelsteich etwa 100 m³ | 1.000–1.500 € | ebenda |
+| Rigole | 800–1.000 € | ebenda |
+| Baggerstunde | 90–120 € | ebenda |
+| Wiedervernässung Mineralboden (Aargau) | 30.000–50.000 CHF/ha | [ag-2025-pluspunkt-wiedervernaessung, S. 48–49] |
+| Wiedervernässung Hochmoor (Aargau, 30 Projekte) | im Mittel 78.000 CHF/ha (22.000–480.000) | ebenda |
+| Grabenrückbau Arnsberger Wald | 48 km für 422.400,92 € (rechnerisch 8,8 €/lfm) | [bmukn-2025-ank-arnsberger-wald; Eigenangabe] |
+| Wasserstand nach Grabenverschluss (Modell Höllweiher) | +0,23 m, 13,8 m³ Rückhalt | [habel-wilbrand-2025-fva-wasserrueckhalt, Folien 58–62] |
+| Abflussminderung 40 Mulden (5.000 m³) auf 150 ha, HQ100 | etwa −1.470 l/s über 60 min (Modell) | ebenda |
+| Rohrdurchlässe allein, gleiches Gebiet | etwa +550 l/s (Modell) | ebenda |
+| Schwelle für spürbare Hochwasserwirkung | etwa 3 mm spezifisches Volumen (3.000 m³/km²) | [fva-2025-steckbriefe-wasserrueckhalt] |
+
+## Streitpunkte
+
+- **Trockenheit gegen Hochwasser.** Die FVA sieht in Waldgräben eine jahrzehntelange Verschärfung von Trockenstress [habel-wilbrand-2025-fva-wasserrueckhalt, Folien 49–50]. Der Schweizer Leitfaden hält dagegen, dass Entwässerung auf ständig gesättigten Böden Hochwasserspitzen mindern kann, weil der Boden vor dem Regen Speicher frei hat [bussmann-charran-2025-wsl-entwaesserung]; ähnlich die bayerische Landesanstalt [lwf-2004-wissen-44-hochwasserschutz, S. 17].
+- **Wirkung bei großen Ereignissen.** Ab etwa HQ5–10 halten Mulden nicht mehr vollständig zurück [fva-2025-steckbriefe-wasserrueckhalt].
+- **Gemessene Grundwasseranhebung auf Mineralboden** fand sich nicht; die Zahlen sind Modellwerte.
+
+## Bedeutung für Waldbesitzer
+
+- Billigste Maßnahme: Gräben nicht mehr räumen. Mulden und Querabschläge lassen sich bei der Wegeunterhaltung mitbauen.
+- Risiko für Wege: Vernässung kann Wege aufweichen; Durchlässe müssen bleiben, wo Wasser quert.
+- Nachbarn und Unterlieger beachten (§ 37 WHG).
+
+## Bedeutung für die Simulation
+
+- **Belegt:** Kosten je Mulde 160–275 €, Querabschlag 35–50 €; Bauregel nach Gefälle; Reichweite eines Staus 10–25 m; Wirkung ab Jahr 2 (Hunsrück).
+- **Spielannahme:** Wasserstand auf der Wirkfläche steigt um 0,2 m (Modellwert) und verbessert die Wasserversorgung der Bäume in Trockenjahren; Fichte auf nassem Boden verliert Stabilität; Kosten je ha Wirkfläche 3.000–5.000 € in Deutschland (aus Arnsberg und Aargau grob abgeleitet, keine Quelle).
+- Kennzahlen: `wl-graben-…` in `wasser-landschaft.json`.
+
+## Offene Fragen
+
+- Thüringer Studie Ruhla (etwa 2.000 ha; AFZ 2025) nicht zugänglich.
+- Grabenlänge im Thüringer Wald und Geschichte der DDR-Entwässerung im Wald unbekannt.
+- Kosten je Stau und Plombe in Deutschland fehlen.

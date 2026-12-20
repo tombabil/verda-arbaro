@@ -52,3 +52,8 @@ Gesetzestext, gelesen über nu:legal (recht.nulegal.eu), konsolidierte nicht-amt
 - § 39 Abs. 3: Jeder darf wild lebende Blumen, Gräser, Farne, Moose, Flechten, Früchte, Pilze, Tee- und Heilkräuter sowie Zweige an Stellen ohne Betretungsverbot in geringen Mengen für den persönlichen Bedarf pfleglich entnehmen und sich aneignen. Abs. 4: Gewerbsmäßiges Entnehmen wild lebender Pflanzen braucht unbeschadet der Eigentümerrechte eine Genehmigung der Naturschutzbehörde.
 
 Prüfvermerk 19.12.2026 (unabhängige Prüfung, Block recht-laender-nord): § 39 Abs. 3–4 und § 66 über nu:legal (Stand 19.12.2026) nachgelesen und bestätigt; § 66 Abs. 1 nennt neben Nationalparken und Naturschutzgebieten auch Nationale Naturmonumente sowie Grundstücke mit Naturdenkmälern oder oberirdischen Gewässern.
+
+**Ergänzung Themenblock „wasser-landschaft“ (gelesen 20.12.2026 über nu:legal, Stand 20.12.2026; § 30 und § 39 zuletzt geändert durch Art. 1 G v. 18.8.2021):**
+
+- § 30 Abs. 2 Nr. 1 und 2: Geschützt sind auch natürliche oder naturnahe Bereiche fließender und stehender Binnengewässer einschließlich Ufer, uferbegleitender Vegetation und Verlandungsbereiche sowie Moore, Sümpfe, Röhrichte, Großseggenrieder, seggen- und binsenreiche Nasswiesen und Quellbereiche. Nr. 7: Berg-Mähwiesen und magere Flachland-Mähwiesen nach Anhang I der FFH-Richtlinie.
+- § 39 Abs. 1 Nr. 3: Verboten ist, Lebensstätten wild lebender Tiere und Pflanzen ohne vernünftigen Grund zu beeinträchtigen oder zu zerstören. Abs. 5 Satz 1 Nr. 3 und 4: Röhrichte dürfen vom 1. März bis 30. September nicht zurückgeschnitten werden; ständig wasserführende Gräben dürfen nicht mit Grabenfräsen geräumt werden, wenn dadurch die Tierwelt erheblich beeinträchtigt wird.

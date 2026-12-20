@@ -1,0 +1,69 @@
+---
+titel: Tümpel und Kleingewässer im Wald anlegen und pflegen
+thema: verfahren
+status: schaetzung
+stand: 2026-12-20
+geltung: Deutschland (Sachsen, Bayern, Rheinland-Pfalz, Baden-Württemberg); Schweiz (Maße, Preise); Thüringen für Förderung
+quellen: [krueger-2024-amphibien-privatwald-sachsen, idelberger-hopf-2014-life-soonwald-stillgewaesser, ag-pioniergewaesser-merkblatt-4410, franz-2021-gelbbauchunke-lwf, pellet-2014-temporaere-gewaesser-karch, schrell-2023-gelbbauchunke-wirtschaftswald, bilan-2024-lwf-merkblatt-49-amphibien, ullrich-kleingewaesser-im-wald-sachsenforst, bergonzoli-2016-amphibien-muecken, kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, tmuen-2023-frl-enl, stmuv-2022-lnpr, tmuenf-2025-frl-forst, lfu-bayern-2025-hygieneprotokoll]
+---
+
+# Tümpel und Kleingewässer im Wald
+
+## Kurzfassung
+
+Kleine, besonnte und fischfreie Gewässer sind Laichplätze für Molche, Frösche, Kröten und die Gelbbauchunke und Lebensraum für Libellen. Ein Baggertümpel von 50–100 m² und 1–2 m Tiefe braucht etwa 5–10 Baggerstunden [krueger-2024-amphibien-privatwald-sachsen]. Für die Gelbbauchunke reichen schon 1 m² mit handbreit Wasser, wenn es 4–6 Wochen hält [franz-2021-gelbbauchunke-lwf]. Ein Baggertümpel kostet etwa 240 €; weil etwa die Hälfte kein Wasser hält, kostet ein funktionierender etwa 480 € [schrell-2023-gelbbauchunke-wirtschaftswald, Folie 40; Angabe der FVA]. Fahrspuren auf Rückegassen zu dulden kostet nichts und wirkt gut [ebenda]. Erstbesiedler kommen im ersten Jahr, anspruchsvolle Arten erst nach Jahren [idelberger-hopf-2014-life-soonwald-stillgewaesser]. Tümpel verlanden und brauchen Pflege alle 3–5 Jahre [pellet-2014-temporaere-gewaesser-karch]. Der Eintrag ist eine Schätzung, weil Kosten und Zeitreihen nur aus wenigen Projekten stammen.
+
+## Grundlagen
+
+**Ablauf.**
+1. Standort: sonnig, auf staunassem oder lehmigem Boden, nicht im Bachbett, nicht in einem geschützten Moor oder Quellbereich. Eine vorhandene Stauschicht nicht durchstoßen; keine Folie verwenden [krueger-2024-amphibien-privatwald-sachsen].
+2. Größe und Tiefe: für Molche genügen etwa 5 × 5 m [krueger-2024-amphibien-privatwald-sachsen]; im Projekt LIFE Soonwald mindestens 20 m², ab etwa 100 m² dürfen Teile 1–1,5 m tief sein [idelberger-hopf-2014-life-soonwald-stillgewaesser]. Pioniergewässer für die Gelbbauchunke: 0,5 bis wenige m², 10–30 cm tief, mit 6–8 Wochen Wasserführung [ag-pioniergewaesser-merkblatt-4410]; eine andere Quelle nennt mindestens 7–8 Wochen [schrell-2023-gelbbauchunke-wirtschaftswald].
+3. Ufer flach mit 5–20 % Neigung [pellet-2014-temporaere-gewaesser-karch]. Keine Fische einsetzen [bilan-2024-lwf-merkblatt-49-amphibien].
+4. Bauzeit außerhalb der Laichzeit; Bagger und Stiefel desinfizieren, wenn sie von anderen Gewässern kommen, wegen des Salamanderfresserpilzes: Ethanol 70 % oder Virkon S 1 % mindestens 2 Minuten, oder 48 Stunden trocknen [lfu-bayern-2025-hygieneprotokoll].
+5. Pflege: alle 3–5 Jahre zwischen Oktober und Januar teilweise entschlammen oder freistellen [pellet-2014-temporaere-gewaesser-karch]; oder neue Tümpel daneben anlegen, weil Kleingewässer kurzlebig sind [ullrich-kleingewaesser-im-wald-sachsenforst].
+
+**Besiedlung.** Im Hunsrück kamen zuerst Grasfrosch, Bergmolch und Plattbauch-Libelle; Moorlibellen erst nach Jahren [idelberger-hopf-2014-life-soonwald-stillgewaesser; Eigenangabe]. Eine Zeitreihe der Artenzahl je Jahr fand sich nicht.
+
+**Mücken.** In der Schweiz hatten 39 von 79 Gewässern Stechmückenlarven; Spitzen gab es in sehr jungen, etwa 2 m² großen Gewässern ohne Räuber; einen Beleg für eine Plage durch solche Gewässer gab es nicht [bergonzoli-2016-amphibien-muecken].
+
+**Recht (Lesart).** Einen Tümpel herzustellen kann Gewässerausbau sein; kein Ausbau liegt vor, wenn ein Gewässer nur für begrenzte Zeit entsteht und den Wasserhaushalt nicht erheblich beeinträchtigt (siehe Recht-Eintrag „Wasserrecht für Wiedervernässung, Grabenverschluss, Tümpel und Biberdämme“). In Sachsen gilt ein Himmelsteich ohne Grundwasseranschluss und ohne Zulauf in der Praxis als genehmigungsfrei [krueger-2024-amphibien-privatwald-sachsen]; für Thüringen wurde das nicht geklärt.
+
+**Förderung.** ENL Thüringen 80–100 %, aber erst ab 25.000 € Ausgaben [tmuen-2023-frl-enl]; Teil G der FRL Forst bis 100 % mit Fachkonzept [tmuenf-2025-frl-forst, S. 16–17]. Zum Vergleich Bayern: bis 70 bzw. 90 %, ab 5.000 € [stmuv-2022-lnpr].
+
+## Zahlen
+
+| Größe | Wert | Fundstelle |
+|---|---|---|
+| Baggerstunden für 50–100 m², 1–2 m tief | 5–10 h | [krueger-2024-amphibien-privatwald-sachsen] |
+| Baggerstunde (Hessen 2025) | 90–120 € | [kellner-jedicke-2025-wasserrueckhalt-forst-rheingau] |
+| Baggertümpel / effektiv bei 50 % Ausfall | 240 € / 480 € | [schrell-2023-gelbbauchunke-wirtschaftswald, Folie 40] |
+| angelegte Fahrspuren / Anteil mit Wasser | 200–300 € / knapp 60 % | ebenda |
+| Himmelsteich etwa 100 m³ | 1.000–1.500 € | [kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, S. 36/41] |
+| Mindestgröße Tümpel (LIFE Soonwald) | 20 m² | [idelberger-hopf-2014-life-soonwald-stillgewaesser] |
+| Gelbbauchunke: Wasserführung | 4–6 bzw. 6–8 bzw. ≥ 7–8 Wochen | [franz-2021-gelbbauchunke-lwf; ag-pioniergewaesser-merkblatt-4410; schrell-2023-gelbbauchunke-wirtschaftswald] |
+| Pflegeintervall | alle 3–5 Jahre, Oktober bis Januar | [pellet-2014-temporaere-gewaesser-karch] |
+| Neuanlagen / gepflegte Gewässer LIFE Soonwald | 35 / über 50 | [idelberger-hopf-2014-life-soonwald-stillgewaesser] |
+
+Eigene Rechnung: 5–10 Baggerstunden zu 90–120 € ergeben 450–1.200 € für einen größeren Tümpel ohne Anfahrt.
+
+## Streitpunkte
+
+- **Wasserführung für die Gelbbauchunke:** 4–6 Wochen (Bayern) gegen 6–8 bzw. mindestens 7–8 Wochen (Schweiz, Hohenheim). Ursache vermutlich Temperatur und Höhenlage.
+- **Bauen oder dulden:** Schrell sieht Tümpel als „Eintagsfliegen“ und empfiehlt, Fahrspuren zu dulden; andere Leitfäden setzen auf größere, dauerhafte Gewässer. Beides schließt sich nicht aus.
+
+## Bedeutung für Waldbesitzer
+
+- Kleine Tümpel sind billig, aber die Hälfte hält kein Wasser. Vorher mit einer Probegrube prüfen, ob der Boden staut.
+- Wasserbehörde fragen, wenn Grundwasser angeschnitten wird oder ein Zulauf besteht.
+
+## Bedeutung für die Simulation
+
+- **Belegt:** Kosten 240 € (effektiv 480 €), Erfolgsquote etwa 50 %; Fahrspuren knapp 60 %; Erstbesiedlung im ersten Jahr; Pflege alle 3–5 Jahre.
+- **Spielannahme:** Ohne Pflege verlandet ein Tümpel in etwa 10 Jahren; Amphibien-Index steigt im 1. Jahr auf 50 % und im 3. Jahr auf 100 %; Mückenplage tritt nicht auf.
+- Kennzahlen: `wl-tuempel-…` in `wasser-landschaft.json`.
+
+## Offene Fragen
+
+- Thüringen: Genehmigungspflicht von Himmelsteichen nach ThürWG und ThürNatG; NALAP-Sätze.
+- Zeitreihe der Artenzahl nach Neuanlage (Höpstein & Bellstedt 2009, Thüringen, nicht zugänglich).
+- Pflegekosten je Tümpel in Euro.
