@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Beschaffungsliste umgebaut: 337 Einzelwerke mit geprüften bibliografischen Angaben, Kennungen (DOI, ISBN) und Suchzeichenfolge in der maschinenlesbaren Stammdatei `wissen/beschaffungsliste.json`; `werkzeuge/baue_beschaffungsliste.py` prüft sie und erzeugt daraus `wissen/beschaffungsliste.md`.
 - Wissensbasis: Beschaffungsliste `wissen/beschaffungsliste.md` mit allen Werken, die noch gebraucht werden und nicht frei verfügbar waren; sie wird nach jeder Recherche fortgeschrieben.
 - Wissensbasis: Gegenprüfung der Wildwerte. 564 Kennzahlen zu Verbiss, Schäle, Muffel- und Damwild unabhängig an der Fundstelle nachgelesen; 35 Werte berichtigt, weitere herabgestuft oder in der Fundstelle präzisiert.
 - Wissensbasis: Praxisstimmen, zweite Runde. 66 weitere Videos und Podcastfolgen (zusammen 127), fünf neue Einträge unter `wissen/medien/` (Wasser, Moor und Biber; Wolf und Luchs; Borkenkäfer und Waldschutz; Naturschutz im Wirtschaftswald; Forstunternehmer und Holzernte), vier erweiterte Einträge, 66 Quellen-Steckbriefe. Meinungen sind als Meinungen geführt.
