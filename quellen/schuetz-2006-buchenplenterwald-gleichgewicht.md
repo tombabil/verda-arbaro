@@ -5,9 +5,9 @@ autoren: Jean-Philippe Schütz
 jahr: 2006
 art: fachartikel
 herausgeber: Annals of Forest Science 63(1), S. 93–100, INRA / EDP Sciences; DOI 10.1051/forest:2005101
-url: https://doi.org/10.1051/forest:2005101
-abgerufen: 2026-12-19
-zugang: bezahlschranke
+url: https://hal.science/hal-00883960
+abgerufen: 2026-12-20
+zugang: frei
 lizenz: urheberrechtlich-geschuetzt
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
@@ -15,7 +15,7 @@ verlaesslichkeit: hoch
 
 ## Wofür die Quelle taugt
 
-Gleichgewichtsmodell (Stammzahlfluss durch die Durchmesserstufen) für den reinen Buchen-Plenterwald in Thüringen, kalibriert an drei Versuchsflächen in Langula. Liefert die Gleichgewichtsgrundfläche und den Gleichgewichtsvorrat, die Zahl der Bäume in der untersten Stufe, den Volumenzuwachs im Gleichgewicht und vor allem die Dichte, ab der der Nachwuchs nicht mehr wächst ("Wachstumsauslöschung"). Verlagsfassung © INRA/EDP Sciences, keine offene Lizenz; nur eigene Zusammenfassung, Modellform in Worten und einzelne Werte. Ob die Zeitschriftenfassung frei abrufbar ist, wurde nicht geprüft.
+Gleichgewichtsmodell (Stammzahlfluss durch die Durchmesserstufen) für den reinen Buchen-Plenterwald in Thüringen, kalibriert an drei Versuchsflächen in Langula. Liefert die Gleichgewichtsgrundfläche und den Gleichgewichtsvorrat, die Zahl der Bäume in der untersten Stufe, den Volumenzuwachs im Gleichgewicht und vor allem die Dichte, ab der der Nachwuchs nicht mehr wächst ("Wachstumsauslöschung"). Verlagsfassung © INRA/EDP Sciences, keine offene Lizenz; nur eigene Zusammenfassung, Modellform in Worten und einzelne Werte. Frei lesbar über das Archiv HAL (hal-00883960, Verlagsfassung, Nutzung nach den HAL-Bedingungen, keine offene Lizenz). Alle Werte am 20.12.2026 am Original gegengeprüft.
 
 ## Daten und Methode
 
@@ -32,6 +32,7 @@ Gleichgewichtsmodell (Stammzahlfluss durch die Durchmesserstufen) für den reine
 
 - Gleichgewicht bei 21,99 m²/ha Grundfläche und 99,16 Bäumen je ha in der untersten Stufe (8–12 cm) (S. 98). Gleichgewichtsvorrat 252,7 m³/ha Schaftholz ohne Äste; mit Ästen ab 7 cm 306 m³/ha (21 % mehr) (S. 98).
 - Volumenzuwachs im Gleichgewicht 8,09 m³/ha und Jahr (Schaftholz) (S. 98).
+- Ein Plenterwald mit Zieldurchmesser 55–60 cm wäre möglich, hätte aber einen deutlich niedrigeren Gleichgewichtsvorrat; die Folgen so lichter Strukturen für Wasserreiser seien nicht zu unterschätzen. Nach Altherr und Unfried gilt bei Buche eine Grundfläche von etwa 21 m²/ha als Schwelle für die Bildung und Erhaltung von Wasserreisern (S. 99).
 - Die Entnahme ist bis 50–55 cm BHD gering (Pflege und Auslese) und steigt ab 60 cm exponentiell bis zum Zieldurchmesser (S. 97, Abb. 5).
 - Der Durchmesserzuwachs der unteren Stufen fällt mit steigender Dichte scharf ab. Bei etwa 24–25 m²/ha Grundfläche (280–290 m³/ha Schaftholz) hört der Nachwuchs auf zu wachsen; die Plenterstruktur geht dann dauerhaft verloren (S. 96, S. 99, Abb. 3).
 - Fällt die Zahl der Bäume in der Stufe 8–12 cm unter etwa 99 je ha, reicht der Nachwuchs nicht mehr; dann muss der Vorrat gesenkt werden (S. 99).
@@ -40,11 +41,22 @@ Gleichgewichtsmodell (Stammzahlfluss durch die Durchmesserstufen) für den reine
 - Für Nadel-Plenterwälder wird als grobe Faustzahl ein Durchmesserzuwachs des Nachwuchses von 2 mm/a als nötig genannt (S. 99, nach Schütz und Röhnisch 2003).
 - Etwa 5000 ha Buchen-Plenterwald im Thüringer Becken; Versuchsflächen in Langula seit 1955 (S. 94).
 
+## Licht, Nachwuchs und Einwuchs
+
+Licht wird nicht gemessen; der Artikel arbeitet mit der Grundfläche als Maß für den Kronenschluss.
+
+- Je tiefer ein Baum im Bestand steht, desto dunkler und desto enger die Bedingungen für das Aufwachsen; deshalb begrenzt die Schattentoleranz die Nachhaltigkeit des Plenterwalds (S. 93).
+- Buchen-Jungbäume vertragen weniger Schatten als Nadelbäume, ohne ihre Wuchsform zu verlieren: Sie bilden im Schatten plagiotrope (waagerechte) Verzweigung und erholen sich danach qualitativ schlecht (S. 94).
+- Die untere Stufe (8–12 cm) dient als Maß für den Einwuchs: Die beobachtete Stammzahl dieser Stufe fällt mit der Grundfläche (Gl. 7: etwa 157 / 109 / 60 Bäume je ha bei 15 / 20 / 25 m²/ha; eigene Rechnung, R² nur 0,388) (S. 97).
+- Der Durchmesserzuwachs der untersten Stufen fällt mit steigender Grundfläche der stärkeren Bäume scharf ab; der Schnitt mit der Nulllinie wirkt wie eine Tragfähigkeitsschwelle für den Nachwuchs ("Wachstumsauslöschung") (S. 96). Sie liegt bei etwa 24–25 m²/ha (S. 99, Abb. 3).
+- Unter 99 Bäumen je ha in der Stufe 8–12 cm reicht der Nachwuchs nicht mehr (S. 99).
+- Eine Einwuchsrate je Jahr nennt der Artikel nicht; sie lässt sich nur aus Stammzahl und Zuwachs der untersten Stufe ableiten (unten).
+
 ## Abgeleitete Stützpunkte (eigene Rechnung)
 
 - Aus der Zuwachsgleichung (BHD in cm; diese Einheit passt zu den mittleren Verweildauern bei Hessenmöller u. a. 2018, die Annahme "BHD in mm" nicht): Ein Baum mit 10 cm BHD wächst bei 20 / 22 / 25 m²/ha Grundfläche etwa 2,2 / 1,7 / 0,8 mm im Jahr; bei etwa 27 m²/ha wird der Zuwachs null. Kennzahlen `slp-schuetz-*`.
 - Einwuchs im Gleichgewicht: 99 Bäume in der Stufe 8–12 cm mal Abgangsrate 1,7 mm/a ÷ 40 mm ergibt etwa 4–5 Bäume je ha und Jahr, die die Stufe nach oben verlassen; weil die Entnahme in dieser Stufe gering ist, ist der Zugang bei 8 cm von derselben Größe (etwa 4–6 je ha und Jahr).
-- Aus den Gleichungen 6 und 7 ergibt sich der Schnittpunkt rechnerisch bei 21,0 m²/ha und 99,1 Bäumen; der Artikel nennt 21,99 m²/ha bei gleicher Baumzahl. Die Abweichung von 1 m²/ha ist im Artikel nicht erklärt.
+- Aus den Gleichungen 6 und 7 ergibt sich der Schnittpunkt rechnerisch bei 21,0 m²/ha und 99,1 Bäumen; der Artikel nennt 21,99 m²/ha bei 99,16 Bäumen (S. 98), Zusammenfassung und Diskussion runden auf 22 m². Die Abweichung klärt das Original nicht. Die genannte Baumzahl passt zum rechnerischen Schnittpunkt bei 21,0 m²/ha; bei 21,99 m²/ha ergäbe die beobachtete Beziehung (Gl. 7) nur 89,5, die simulierte (Gl. 6) 120,5 Bäume je ha. Vermutlich ein Druck- oder Rundungsfehler bei der Grundfläche; die Kennzahl behält den Artikelwert. Auch der Gleichgewichtsvorrat erscheint auf S. 98 einmal als 252,7, einmal als 254 und in der Diskussion als 253 m³/ha.
 - Beobachtete Beziehung (Gl. 7, R² nur 0,388): bei 15 / 20 / 25 m²/ha etwa 157 / 109 / 60 Bäume je ha in der untersten Stufe.
 
 ## Geltungsbereich

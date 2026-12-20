@@ -258,14 +258,14 @@
  {
   "id": "kk-ansamung-buchen-dauerwald",
   "groesse": "Ansamung der Verjüngungsschicht (Pflanzen in die Klasse 0,1-0,5 m) für buchendominierte Bestände, kalibriert am Exploratorien-Einwuchs",
-  "wert": 42.1,
+  "wert": 109.0,
   "einheit": "Pflanzen/ha/a",
   "bezugsjahr": 2016,
   "geltung": "Hainich-Dün (Thüringen)",
   "quelle": "schall-2025-exploratorien-waldinventuren",
   "fundstelle": "eigene Auswertung (Verhältnisschätzer mit dem Gleichgewichtsfluss der Verjüngungsschicht des Kerns)",
   "status": "belegt",
-  "anmerkung": "Modellgröße, keine Keimlingszählung; ungenutzte Flächen allein 55,1, genutzte 35,6; BWI-Wert 69,6"
+  "anmerkung": "Nachgeführt am 20.12.2026 auf den Kalibrierstand mit c Buche 0,146 (simulation/kern/koeffizienten.json, Prüfbericht Abschnitt 16.2); vorher 42,1. Wert des Stand-2-Schätzers (koeffizienten.json verjuengung.ansamung_buchen_dauerwald.ansamung_pflanzen_ha_a_stand2 = 108,976); im Kern ersetzt durch kk-ansamung-buchen-dauerwald-stand3. Modellgröße, keine Keimlingszählung; ungenutzte Flächen allein 136,4, genutzte 94,2."
  },
  {
   "id": "kk-einwuchs-hainich-g-steigung",
@@ -305,51 +305,51 @@
  },
  {
   "id": "kk-licht-untergrenze-laubholz",
-  "groesse": "Restlicht-Untergrenze unter Laubholz in der Verjüngungsschicht des Kerns (Stand 3), gewählt im Bereich vm-licht-tiefschatten-urwald nach der Poisson-Devianz des Buchen-Einwuchses",
-  "wert": 3.3,
+  "groesse": "Restlicht-Untergrenze unter Laubholz in der Verjüngungsschicht des Kerns (Stand 3, mit c Buche 0,146), gewählt im Bereich vm-licht-tiefschatten-urwald nach der Poisson-Devianz des Buchen-Einwuchses",
+  "wert": 3.1,
   "einheit": "% Freilandlicht",
   "bezugsjahr": 2016,
   "geltung": "Hainich-Dün (Thüringen)",
   "quelle": "schall-2025-exploratorien-waldinventuren",
-  "fundstelle": "eigene Kalibrierung (werkzeuge/kalibrierung/stand3.py) an 37 buchendominierten Flächen",
+  "fundstelle": "eigene Kalibrierung (werkzeuge/kalibrierung/stand3.py) an 37 buchendominierten Flächen; koeffizienten.json verjuengung.kalibrierung_stand3",
   "status": "belegt",
-  "anmerkung": "Randlösung am oberen Ende des belegten Bereichs 1,9–3,3 %; Devianz 1 215 gegen 1 922 ohne Untergrenze; Modellgröße"
+  "anmerkung": "Nachgeführt am 20.12.2026 auf den Kalibrierstand mit c Buche 0,146 (simulation/kern/koeffizienten.json, Prüfbericht Abschnitt 16.2); vorher 3,3 (Randlösung). Jetzt innen im belegten Bereich 1,9–3,3 %, aber schwach bestimmt: Devianz 1 210,7 bei 3,1; 1 211,8 bei 3,2; 1 215,5 bei 3,3; 1 213,4 bei 2,8; 1 554,6 bei 1,9; 1 867,0 ohne Untergrenze. Unter reiner Buche wird die Untergrenze ab 23,8 m²/ha erreicht. Modellgröße, kein Messwert."
  },
  {
   "id": "kk-verjuengung-hoehenzuwachsfaktor-ueber-3m",
   "groesse": "Faktor auf den Höhenzuwachs der Verjüngung ab 3 m (Ligot-Form), so dass der Gleichgewichtsvorrat über 3 m im Thüringer Buchenplenterwald 890 je ha erreicht",
-  "wert": 0.305,
+  "wert": 0.295,
   "einheit": "1",
   "bezugsjahr": 2016,
   "geltung": "Thüringen (Buchenplenterwald)",
   "quelle": "schall-2025-exploratorien-waldinventuren",
-  "fundstelle": "eigene Kalibrierung (werkzeuge/kalibrierung/stand3.py) mit verjuengung-buchenplenterwald-th und grundflaeche-buchenplenterwald-ziel-th",
+  "fundstelle": "eigene Kalibrierung (werkzeuge/kalibrierung/stand3.py) mit verjuengung-buchenplenterwald-th und grundflaeche-buchenplenterwald-ziel-th; koeffizienten.json verjuengung.hoehenzuwachs_faktor_ueber_3m",
   "status": "belegt",
-  "anmerkung": "Modellgröße; gemeinsam mit Untergrenze und Ansamung geschätzt"
+  "anmerkung": "Nachgeführt am 20.12.2026 auf den Kalibrierstand mit c Buche 0,146 (simulation/kern/koeffizienten.json, Prüfbericht Abschnitt 16.2); vorher 0,305 (genau 0,294948). Modellgröße; gemeinsam mit Untergrenze und Ansamung geschätzt."
  },
  {
   "id": "kk-ansamung-buchen-dauerwald-stand3",
   "groesse": "Ansamung der Verjüngungsschicht in wirklichen Pflanzen je ha und Jahr, die 0,1 m erreichen, buchendominierte Bestände (Stand 3)",
-  "wert": 72.1,
+  "wert": 109.5,
   "einheit": "Pflanzen/ha/a",
   "bezugsjahr": 2016,
   "geltung": "Hainich-Dün (Thüringen)",
   "quelle": "schall-2025-exploratorien-waldinventuren",
-  "fundstelle": "eigene Auswertung (Verhältnisschätzer mit dem Gleichgewichtsfluss der Verjüngungsschicht des Kerns, Stand 3)",
+  "fundstelle": "eigene Auswertung (Verhältnisschätzer mit dem Gleichgewichtsfluss der Verjüngungsschicht des Kerns, Stand 3); koeffizienten.json verjuengung.ansamung_buchen_dauerwald.ansamung_pflanzen_ha_a",
   "status": "belegt",
-  "anmerkung": "ersetzt im Kern kk-ansamung-buchen-dauerwald (42,1, wirksame Zahl Stand 2); Einwuchs nach G-Klasse 15–25/25–30/30–35/ab 35 m²/ha beobachtet 10,5/7,7/4,6/3,7, Modell 12,8/6,3/4,9/4,9"
+  "anmerkung": "Nachgeführt am 20.12.2026 auf den Kalibrierstand mit c Buche 0,146 (simulation/kern/koeffizienten.json, Prüfbericht Abschnitt 16.2); vorher 72,1 (genau 109,456). Ersetzt im Kern kk-ansamung-buchen-dauerwald (Stand 2). Einwuchs Buche nach G-Klasse 15–25/25–30/30–35/ab 35 m²/ha beobachtet 10,5/7,7/4,6/3,7 je ha und Jahr, Modell 9,1/5,9/5,9/5,9 (ab 25 m²/ha flach, weil das Licht unter reiner Buche auf der Untergrenze liegt). Mehr Ansamung als vorher, weil bei dunklerem Licht mehr Pflanzen nötig sind, um denselben Einwuchs zu erzeugen; Modellgröße, keine Keimlingszählung."
  },
  {
   "id": "kk-ansamung-bwi-thueringen-stand3",
   "groesse": "Ansamung der Verjüngungsschicht in wirklichen Pflanzen je ha und Jahr, die 0,1 m erreichen, Thüringer Mittel (Stand 3)",
-  "wert": 24.0,
+  "wert": 25.57,
   "einheit": "Pflanzen/ha/a",
   "bezugsjahr": 2022,
   "geltung": "Thüringen (BWI)",
   "quelle": "thuenen-2026-bwi-rohdaten-api",
-  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2002–2022, Verhältnisschätzer über 4 426 Traktecken mit Licht und Artenmischung je Ecke",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2002–2022, Verhältnisschätzer über 4 426 Traktecken mit Licht und Artenmischung je Ecke; koeffizienten.json verjuengung.ansamung_pflanzen_ha_a",
   "status": "belegt",
-  "anmerkung": "mittlerer Einwuchs 5,8 Stämme/ha/a wie Stand 2; nach G-Klasse 0–12/12–20/20–28/28–36/ab 36 m²/ha beobachtet 18,8/12,6/8,1/4,0/2,0, Modell 15,4/14,3/8,6/3,8/1,7"
+  "anmerkung": "Nachgeführt am 20.12.2026 auf den Kalibrierstand mit c Buche 0,146 (simulation/kern/koeffizienten.json, Prüfbericht Abschnitt 16.2); vorher 24,0 (genau 25,565). Mittlerer Einwuchs 5,83 Stämme/ha/a (beobachtet 5,93); mittleres Licht der Thüringer Mischung 7,1 % (c 0,0849). Nach G-Klasse 0–12/12–20/20–28/28–36/ab 36 m²/ha beobachtet 18,8/12,6/8,1/4,0/2,0, Modell 16,2/13,9/8,5/3,8/1,7."
  },
  {
   "id": "kk-dichtesterben-lambda-max",

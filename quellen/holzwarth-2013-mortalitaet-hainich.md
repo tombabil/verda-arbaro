@@ -15,7 +15,7 @@ verlaesslichkeit: hoch
 
 ## Wofür die Quelle taugt
 
-Einzige gelesene Arbeit mit Sterberaten nach Baumgröße **und** Todesart (stehend abgestorben, geworfen, gebrochen, erdrückt) aus einem ungenutzten Buchenmischwald in Thüringen. Liefert die Form der Größenabhängigkeit (U-Kurve) für Buche und Hainbuche, die Rolle des Zuwachses und eine Abschätzung der Lebensdauer der Buche. Verlagsfassung © 2012 The Authors / British Ecological Society, keine offene Lizenz; deshalb nur eigene Zusammenfassung, Modellform in Worten und einzelne Werte. Seitenangaben beziehen sich auf die Seitenzählung 1–11 der gelesenen Fassung (Zeitschriftenseiten 220–230). Die Zusatzmaterialien (Anhang S1, Abb. S1–S3, Tab. S1–S4, darunter die Zuwachs-Hilfsgleichung S12) wurden nicht gelesen.
+Einzige gelesene Arbeit mit Sterberaten nach Baumgröße **und** Todesart (stehend abgestorben, geworfen, gebrochen, erdrückt) aus einem ungenutzten Buchenmischwald in Thüringen. Liefert die Form der Größenabhängigkeit (U-Kurve) für Buche und Hainbuche, die Rolle des Zuwachses und eine Abschätzung der Lebensdauer der Buche. Verlagsfassung © 2012 The Authors / British Ecological Society, keine offene Lizenz; deshalb nur eigene Zusammenfassung, Modellform in Worten und einzelne Werte. Seitenangaben beziehen sich auf die Seitenzählung 1–11 der gelesenen Fassung (Zeitschriftenseiten 220–230). Die Werte wurden am 20.12.2026 am Original gegengeprüft (Vorzeichen der Modellkoeffizienten an Tab. 2). OpenAlex führt die Verlagsfassung als frei lesbar; der Verlagsserver ließ eine Prüfung ohne Zugangsprüfung nicht zu, deshalb bleibt `zugang` vorerst `bezahlschranke`. Die Zusatzmaterialien (Anhang S1, Abb. S1–S3, Tab. S1–S4, darunter die Zuwachs-Hilfsgleichung S12) wurden nicht gelesen.
 
 ## Daten und Methode
 
@@ -41,9 +41,20 @@ Einzige gelesene Arbeit mit Sterberaten nach Baumgröße **und** Todesart (stehe
 
 ## Abgeleitete Stützpunkte (eigene Rechnung)
 
-Aus dem berichteten Modell ohne Todesarten für Buche (Tab. 2, S. 5; natürlicher Logarithmus, geprüft an der Plausibilität der Rate) mit angenommenem Durchmesserzuwachs von 0,05 cm/a (BHD 2 cm) bis 0,35 cm/a (ab 60 cm), angelehnt an Abb. 2: jährliche Sterbewahrscheinlichkeit etwa 4,3 % bei 2 cm, 2,5 % bei 5 cm, 1,2 % bei 10 cm, 0,45 % bei 20 cm, 0,23 % bei 40 cm (Minimum), 0,36 % bei 60 cm, 0,9 % bei 80 cm und 2,4 % bei 100 cm BHD. Eine Verdopplung des angenommenen Zuwachses senkt die Werte um höchstens etwa ein Viertel (am stärksten bei 20–30 cm); die Annahme ist also wenig kritisch. Summe der Todesarten-Modelle: bei 2–10 cm entfallen etwa 82–86 % auf stehendes Absterben und 13–17 % auf Erdrücken; bei 60–100 cm entfallen 78–84 % auf Werfen und Brechen. Kennzahlen: `slp-holzwarth-*` in `wissen/zahlen/sterben-licht-plenterwald.json`.
+Aus dem berichteten Modell ohne Todesarten für Buche (Tab. 2, S. 5; natürlicher Logarithmus, geprüft an der Plausibilität der Rate) mit angenommenem Durchmesserzuwachs von 0,05 cm/a (BHD 2 cm) bis 0,35 cm/a (ab 60 cm), angelehnt an Abb. 2: jährliche Sterbewahrscheinlichkeit etwa 4,3 % bei 2 cm, 2,5 % bei 5 cm, 1,2 % bei 10 cm, 0,45 % bei 20 cm, 0,23 % bei 40 cm (Minimum), 0,36 % bei 60 cm, 0,9 % bei 80 cm und 2,4 % bei 100 cm BHD. Eine Verdopplung des angenommenen Zuwachses senkt die Werte um höchstens etwa ein Viertel (am stärksten bei 20–30 cm); die Annahme ist also wenig kritisch. Summe der Todesarten-Modelle: bei 2–10 cm entfallen etwa 82–86 % auf stehendes Absterben und 13–17 % auf Erdrücken; bei 60–100 cm entfallen 83–86 % auf Werfen und Brechen (am 20.12.2026 nachgerechnet; zuvor hier 78–84 %). Kennzahlen: `slp-holzwarth-*` in `wissen/zahlen/sterben-licht-plenterwald.json`.
 
 Je Art aus Tab. 1 (eigene Rechnung, 1 − (1 − Tote/Bäume 1999)^(1/8)): Buche 1,52 %/a, Esche 0,89, Hainbuche 0,99, Bergahorn 0,55, Bergulme 8,3 %/a (35 von 70 Bäumen; Ursache im Artikel nicht genannt).
+
+## Licht, Nachwuchs und Sterben kleiner Bäume
+
+Lichtmessungen enthält die Arbeit nicht. Was sie zum Nachwuchs unter dem Schirm sagt:
+
+- Die kleinsten Bäume wuchsen am langsamsten; die Autoren deuten sie als beschattete Bäume, die kaum eine positive Kohlenstoffbilanz halten können, und sehen darin einen Grund für das hohe Sterben kleiner Bäume (S. 7).
+- Nur beim stehenden Absterben sinkt das Risiko mit steigendem Zuwachs; Erdrücken und die übrigen Todesarten hängen nicht vom Zuwachs ab (S. 4–5, Abb. 2). Die Größe allein (BHD) erklärt einen großen Teil des Musters (S. 7).
+- Bei 2–10 cm BHD liegt die jährliche Sterbewahrscheinlichkeit der Buche nach dem Modell ohne Todesarten bei etwa 4 % bis 1 % (eigene Rechnung oben); Bezugsbestand mit 36–37 m²/ha Grundfläche.
+- Esche und Hainbuche sterben in kleinen Durchmessern häufiger als Buche; die Autoren verweisen auf die geringere Schattentoleranz (Esche am wenigsten, Hainbuche mittel) und auf Arbeiten, nach denen diese Arten im Vergleich zur Buche schlechter wachsen bzw. als Jungpflanzen bei wenig Licht häufiger sterben (S. 8). Rehverbiss benachteiligt zusätzlich die Nicht-Buchen (S. 8).
+- Bei Hainbuche erreichte im Zeitraum kein Jungbaum die Kluppschwelle in 1,3 m Höhe; die Autoren halten sie im Bestand für eine Reliktart ohne Zukunft (S. 8).
+- Einwuchsraten (neu über 1 cm BHD) nennt der Artikel nicht; die Stammzahl sank von 14.726 auf 13.552 Bäume (Tab. 1, S. 3).
 
 ## Geltungsbereich
 
