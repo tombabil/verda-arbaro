@@ -54,3 +54,10 @@ Zertifizierungsbericht mit Indikatoren zum Thüringer Wald. Für diesen Block re
 ## Grenzen
 
 Verbandsbericht im Rahmen der Zertifizierung, keine eigene Erhebung. Der Inhalt des "Hochstuppenerlasses" ist nicht veröffentlicht und konnte nicht geprüft werden.
+
+## Ergänzung (Verbiss und Schäle aus dem Thüringer Gutachten 2007–2022, gelesen 2026-12-20)
+
+- S. 81, Tab. 15 (als Bild eingebunden; Quelle laut Fußnote 157: Präsentation von ThüringenForst im Obersten Jagdbeirat, 20.03.2023): Verbissprozent nach Mischungsform 2007 / 2010 / 2013 / 2016 / 2019 / 2022 – Hauptbaumart 8,1 / 10,5 / 12,4 / 5,9 / 8,3 / 14,0; Mischbaumart 30,1 / 40,4 / 44,2 / 25,9 / 19,5 / 29,0; sonstige Baumart 42,7 / 32,6 / 45,9 / 36,5 / 27,4 / 15,2.
+- S. 81, Abb. 30 (gleiche Herkunft): Schälprozente je Baumartengruppe 2007–2022 mit Tendenz 2019/2022; die Werte 2016–2022 stimmen mit `tlt-2023-drs-7-7753-rotwild-schaele` (S. 3) überein, die Werte 2007–2013 mit `pefc-thueringen-2015-waldbericht` (Tab. 4.39). Tendenz laut Abbildung: Fichte und sonstiges Hartlaubholz fallend, Eiche steigend, übrige gleichbleibend.
+- S. 81: Der Bericht folgert, das tolerierbare Schälprozent werde nur noch bei Fichte und Edellaubholz überschritten; die Fichte sei weiter zu hoch belastet, mit fallender Tendenz.
+- S. 80, Tab. 14: Die BWI-4-Werte entsprechen in der Ergebnisdatenbank der Spalte „Verbiss gesamt“ (Terminal- und Seitentriebverbiss, alle Schutzzustände) der Tabelle 11.03, nicht dem reinen Leittriebverbiss (eigener Abgleich mit `thuenen-2026-bwi-ergebnisdatenbank`). Der Bericht weist selbst darauf hin, dass die BWI-Werte nicht nach Schutz unterscheiden (S. 80).

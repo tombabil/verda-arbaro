@@ -2,7 +2,7 @@
 titel: Wildeinfluss auf die Waldverjüngung – Verbiss, Schäle, Fegen, Schutzkosten und der Streit „Wald vor Wild“
 thema: wild-jagd
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Deutschland, Thüringen
 quellen: [bauhus-2024-einordnung-bwi-2022, tlt-2023-drs-7-8217-wiwaldi, tlt-2023-drs-7-7668-rehwild, tlt-2023-drs-7-7755-rotwild, tlt-2017-drs-6-4860-jagd-suedthueringen, thjg-2025, goeckel-2012-wuchshuellen-kostenvergleich, wbw-2021-anpassung-klimawandel, pefc-thueringen-2015-waldbericht, pefc-thueringen-2025-waldbericht]
 ---
@@ -50,7 +50,7 @@ Quelle der Tabelle: [pefc-thueringen-2015-waldbericht, S. 115, Tab. 4.38]. Neue 
 | Wuchshülle mit Stab, ohne Abbau (brutto) | 2,77 € je Pflanze |
 | Wuchshülle mit Abbau und Entsorgung (brutto) | 4,55 € je Pflanze |
 
-Der Zaun lohnt sich danach gegenüber Wuchshüllen mit Abbau ab etwa 650 zu schützenden Pflanzen je ha, gegenüber Hüllen ohne Abbau ab etwa 1.300 Pflanzen je ha. Die Preise sind seitdem gestiegen; aktuelle, frei zugängliche Kostensätze wurden nicht gefunden.
+Der Zaun lohnt sich danach gegenüber Wuchshüllen mit Abbau ab etwa 650 zu schützenden Pflanzen je ha, gegenüber Hüllen ohne Abbau ab etwa 1.300 Pflanzen je ha. Die Preise sind seitdem gestiegen; Neuere Kostensätze (LWF, Preisstand 2022) und Förderpauschalen der Länder stehen im Eintrag `zaun-und-einzelschutz`.
 
 ## Zahlen
 
@@ -67,7 +67,7 @@ Der Zaun lohnt sich danach gegenüber Wuchshüllen mit Abbau ab etwa 650 zu sch�
 
 - *Position für den Vorrang des Waldes:* Das Thüringer Jagdgesetz verlangt, bei der Abschussplanung vorrangig den Zustand der Vegetation, besonders Verbiss und Schäle, zu berücksichtigen [thjg-2025, § 32 Abs. 1]. Die Dienstordnung der Landesforstanstalt erklärt den Waldzustand zum vorrangigen Kriterium der Jagd und stellt die Senkung von Waldschäden über kurzfristige Jagderträge [tlt-2017-drs-6-4860-jagd-suedthueringen, Anlage Nr. 1]. Der Wissenschaftliche Beirat für Waldpolitik hält neben waldbaulichen Investitionen eine jagdliche Steuerung für nötig, damit auf Störungsflächen nicht wieder Baumarten vorherrschen, die nicht mehr standortgerecht sind, vor allem Fichte [bauhus-2024-einordnung-bwi-2022, S. 12]. Schon in seinem Gutachten von 2021 nannte der Beirat die gestiegenen Schalenwildbestände vielerorts das Haupthindernis für artenreiche Naturverjüngung. Die gesellschaftliche und politische Debatte habe die Lage bisher nicht wesentlich verändert. Er empfahl drei Dinge: Zaunbau im Privat- und Körperschaftswald fördern, Anreize für artenreiche Verjüngung ohne Zaun schaffen und generelle Zaunverbote im Staatswald aufheben. Außerdem sollten die Jagdgesetze so geändert werden, dass Waldbesitzende die Wildbestände so weit anpassen können, dass sich alle Baumarten ohne Schutz verjüngen [wbw-2021-anpassung-klimawandel, S. 134]. In der Analyse heißt es, ob intensivere Jagd und Gesetzesänderungen helfen, werde kontrovers diskutiert, eine Einigung sei nicht in Sicht. Für Waldbesitzende, die den Umbau anstreben und selbst jagen, sollten alle technischen und zeitlichen Beschränkungen fallen, die einer tierschutzgerechten, wirksamen Reduktion im Weg stehen. Im Gegenzug solle man akzeptieren, dass manche Waldbesitzende höhere Huftierbestände wollen. Im kleinteiligen Privatwald mit Jagdgenossenschaft und Pacht gebe es erhebliche soziale und faktische Hindernisse; Wildschadensersatz im Wald unterbleibe oft. Lokal sei der Zaun oft die einzig schnelle Lösung. Ein generelles Zaunverbot sei zwar wünschenswert, aber vielerorts unrealistisch. Voraussetzung sei ein eigentumsübergreifendes, objektives Verjüngungsmonitoring [wbw-2021-anpassung-klimawandel, S. 87]. Die Verbissinventuren der Länder sollen bundesweit zu einem einheitlichen Verjüngungsmonitoring zusammengeführt werden [wbw-2021-anpassung-klimawandel, S. 149].
 - *Gegenpositionen im Landtag:* Abgeordnete fragten, ob häufige Drückjagden den Rot- und Rehwildbestand erheblich dezimieren und Familienverbände des Rotwilds zerstören. Die Landesregierung verneinte das und nannte Drückjagden auch in der Brunft wildbiologisch unbedenklich [tlt-2017-drs-6-4860-jagd-suedthueringen, S. 2]. Weitere Anfragen stellten die Schonzeitverkürzung beim Rehwild und die Wirkung auf Verbiss in Frage; eine Wirkung konnte mangels jagdbezirksbezogener Daten weder belegt noch widerlegt werden [tlt-2023-drs-7-7668-rehwild, S. 2–3].
-- *Grenzen der Datenlage:* Selbst die BWI-Daten zeigen kaum Unterschiede zwischen Zaun und Nicht-Zaun [bauhus-2024-einordnung-bwi-2022, S. 14]. Das kann an der Aufnahmemethode liegen; die Quelle sagt das nicht ausdrücklich. Aussagekräftige Wirkungsstudien (Abschusshöhe → Verbissrate) wurden in dieser Recherche nicht frei zugänglich gefunden.
+- *Grenzen der Datenlage:* Selbst die BWI-Daten zeigen kaum Unterschiede zwischen Zaun und Nicht-Zaun [bauhus-2024-einordnung-bwi-2022, S. 14]. Das kann an der Aufnahmemethode liegen; die Quelle sagt das nicht ausdrücklich. Wirkungsstudien zu Abschuss bzw. Wilddichte und Verbissrate (Weisergatter Bödeker u. a. 2023, Schweizer Indikatorflächen) sind im Eintrag `verbiss-dosis-wirkung` ausgewertet; sie zeigen eine flache bzw. stufenförmige Beziehung.
 
 Status deshalb `umstritten`: Die Höhe des Verbisses ist bundesweit belegt; wie stark Jagd ihn senkt und welcher Wildbestand „angepasst“ ist, bleibt Gegenstand des Streits.
 
@@ -83,10 +83,20 @@ Status deshalb `umstritten`: Die Höhe des Verbisses ist bundesweit belegt; wie 
 - Schutzoptionen mit Kosten (Preisstand 2012, als Untergrenze verwenden).
 - Modellvorschlag für Verbiss als Zuwachsverlust (ein Jahr Höhenzuwachs je Leittriebverbiss, Tanne zwei) und bayerische Vergleichsreihe 1991–2024: `wissen/waldbau/verjuengung-und-mortalitaet-im-einzelbaummodell.md`.
 
+## Vertiefende Einträge
+
+- `verbiss-dosis-wirkung`: Wilddichte bzw. Abschuss → Verbiss → Höhenverlust und Sterben.
+- `verbiss-baumarten-toleranz`: Beliebtheit, Reaktion auf Verbiss, Grenzwerte, Entwachsen.
+- `verbiss-bewertung-streit`: Positionen zu Verbissgutachten und „Wald vor Wild“.
+- `verbiss-und-schaelgutachten-thueringen`: Thüringer Verfahren und Ergebnisse 2007–2022, Wolf und Luchs.
+- `schaele`, `fegen-und-samenfrass`: Schäle, Fegen, Samen- und Keimlingsfraß.
+- `aesungsangebot-und-verbissdruck`: Äsung, Schnee, Verdünnung.
+- `zaun-und-einzelschutz` (Verfahren): Schutz, Wirksamkeit, Kosten.
+
 ## Offene Fragen
 
-- Ergebnisse des Thüringer forstlichen Gutachtens nach 2013, zuletzt 2022 (Verbiss- und Schälprozente je Kreis, je Baumart); Landesmittel liegen bisher nur bis 2013 vor (PEFC-Bericht 2015).
+- Verbissprozente je Baumart und vollständige Kreiswerte des Thüringer forstlichen Gutachtens nach 2013; Landesmittel nach Mischungsform 2007–2022 und Schälprozente 2016–2022 stehen im Eintrag `verbiss-und-schaelgutachten-thueringen`.
 - Offizielle BWI-2022-Tabelle zum Verbiss je Baumart (Thünen-Portal beim Abruf gesperrt).
-- Aktuelle Kosten für Zaunbau und Einzelschutz in Thüringen.
+- Aktuelle Vollkosten für Zaunbau und Einzelschutz in Thüringen (bisher nur Förderpauschalen und bayerische Kalkulationswerte, siehe `zaun-und-einzelschutz`).
 - Die vom Wissenschaftlichen Beirat für Waldpolitik vorgeschlagene Änderung der Jagdgesetze ist im Gutachten nur für selbst jagende Eigentümer skizziert (Wegfall technischer und zeitlicher Beschränkungen). Für Jagdgenossenschaften im Kleinprivatwald nennt es keine konkrete Lösung [wbw-2021-anpassung-klimawandel, S. 87, S. 134].
-- Studien zum Zusammenhang von Wilddichte, Abschuss und Verbissrate in Mitteleuropa.
+- Studien zum Zusammenhang von Wilddichte, Abschuss und Verbissrate für deutsche Verhältnisse mit gemessener Dichte (Stand siehe `verbiss-dosis-wirkung`).

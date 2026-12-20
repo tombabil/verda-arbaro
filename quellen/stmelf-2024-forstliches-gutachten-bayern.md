@@ -30,3 +30,12 @@ Amtliche Verjüngungsinventur Bayerns (14. Aufnahme seit 1986, Frühjahr 2024, 2
 ## Grenzen
 
 Bayern, nicht Thüringen; Verbissprozente sind Momentaufnahmen des Frühjahrs und keine Sterbe- oder Zuwachsraten; gezäunte Flächen fehlen in der Stichprobe.
+
+## Ergänzung (Fegeschäden)
+
+- Aufnahme: Pflanzen von 20 cm bis zur maximalen Verbisshöhe werden auf Verbiss und Fegeschaden angesprochen, alle Pflanzen über der maximalen Verbisshöhe in denselben Probekreisen nur auf Fegeschaden (Tab. 1, S. 9).
+- 2024 waren 0,3 % der Pflanzen zwischen 20 cm und Verbisshöhe verfegt (2021: 0,3 %), von den Pflanzen über Verbisshöhe 3,8 % (2021: 3,5 %), vor allem Lärche und Douglasie; Fegeschäden spielen landesweit keine große Rolle, können aber örtlich ein Problem sein (Abschnitt 3.2.3, S. 14).
+- Sonstige Nadelbäume (v. a. Lärche, Douglasie, Eibe): 7,0 % (20 cm bis Verbisshöhe) und 17,5 % (über Verbisshöhe; 2021: 7,9 % bzw. 16,3 %); auf einzelnen Flächen bis zum Verlust dieser Arten (S. 18).
+- Fegeanteile über Verbisshöhe nach Baumartengruppe (Anlage, S. 32): Fichte 1,2 %, Tanne 2,6 %, Kiefer 9,0 %, sonstige Nadelbäume 17,5 %, Buche 1,7 %, Eiche 4,4 %, Edellaubbäume 5,9 %, sonstige Laubbäume 7,2 %. Zwischen 20 cm und Verbisshöhe: Kiefer 3,1 %, sonstige Nadelbäume 7,0 %, alle Laubbaumgruppen 0,1–0,3 %.
+- Schälschäden werden im Gutachten ausdrücklich nicht erfasst (S. 14).
+- Grenze: Der Fegeschaden ist ein Zustandsmerkmal bei der Aufnahme, keine Jahresrate; ob gefegte Pflanzen absterben, wird nicht erhoben.

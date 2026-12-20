@@ -31,3 +31,16 @@ Downloadseite erneut gelesen; Lizenzen (Ergebnisse CC BY 4.0, Roh- und abgeleite
 ## Grenzen
 
 Für kleine Gebiete (z. B. ein FFH-Gebiet) sind BWI-Ergebnisse wegen der Stichprobendichte statistisch unsicher; auf der Seite nicht quantifiziert.
+
+## Ergänzung (Verbiss und Schäle Thüringen, BWI 2022, abgefragt 2026-12-20)
+
+Abgefragt über die Tabellenseiten https://bwi.info/inhalt1.3.aspx?Text=11.03&prrolle=public&prInv=BWI2022&prKapitel=11.03 und …&Text=3.10…&prKapitel=3.10 mit Filter Land Thüringen; Stichprobenfehler (SE95, relativ) wurden mit abgefragt.
+
+- Tabelle 11.03 (Wildverbiss, Bäume 20–130 cm Höhe, Prozent der Pflanzenzahl, alle Schutzzustände): Verbiss gesamt (einfacher Terminaltrieb + nur Seitentriebe + Seiten- und Terminaltrieb) Eiche 26,8 % (± 42,8 % rel.), Buche 15,0 (± 26,6 %), Esche 21,7, Ahorn 32,6, sonstiges Laubholz hoher Lebensdauer 35,2, Birke 25,4, Erle 40,4, sonstiges Laubholz niedriger Lebensdauer 43,7, alle Laubbäume 24,9 (± 11,3 %), Fichte 2,0 (± 46,6 %), Tanne 0 (zu wenige Pflanzen), Douglasie 10,2 (± 177 %), Kiefer 9,2 (± 57,6 %), Lärche 20,6, alle Nadelbäume 2,5, alle Baumarten 18,6 % (± 12,3 %).
+- Davon mit Terminaltriebverbiss (einfach + mit Seitentrieben): Eiche 8,0 + 14,1, Buche 3,3 + 7,9, Esche 11,2 + 6,7, Ahorn 12,0 + 12,7, alle Laubbäume 8,7 + 11,1, Fichte 0,4 + 0,3, Kiefer 3,3 + 1,6, Douglasie 0 (nur Seitentriebe), alle Baumarten 6,4 + 8,1 %.
+- Nur ungezäunt und ohne Einzelschutz: Verbiss gesamt Eiche 27,7, Buche 14,9, alle Laubbäume 24,9, Fichte 2,1, Douglasie 10,7, Kiefer 9,6, alle Baumarten 18,7 %; mit Terminaltrieb Eiche 23,0, Buche 11,1 %.
+- Ländervergleich Verbiss gesamt, alle Baumarten: Thüringen 18,6, Bayern 24,5, Hessen 25,5, Sachsen 13,8, Sachsen-Anhalt 22,6, Niedersachsen 23,4, Deutschland 23,5 %; Tanne Deutschland 22,3 %.
+- Tabelle 3.10 (Stammschäden, Bäume ab 7 cm BHD): Anteil der Stammzahl mit Schälschäden (jünger und älter als 12 Monate) in Thüringen: Fichte 33,3 % (± 11,3 % rel.; davon jünger 0,9), Tanne 17,3, Douglasie 20,9, Buche 6,3, sonstiges Laubholz hoher Lebensdauer 4,9, Ahorn 3,4, Esche 2,1, Lärche 1,9, Kiefer 0,9, Eiche 0,2, alle Laubbäume 4,0, alle Nadelbäume 23,4, alle Baumarten 14,3 % (± 12,4 %). Fichte zum Vergleich: Deutschland 10,7, Hessen 20,0, Sachsen 19,9, Bayern 4,9 %.
+- Tabelle 3.10, Anteil am Vorrat mit Schälschäden, alle Baumarten: Thüringen 13,8 % (jünger 0,1, älter 13,7) gegen Deutschland 3,5 %; höchster Wert aller Länder (Sachsen 8,1, Niedersachsen 4,6, Hessen 4,1, Bayern 2,2 %).
+
+Grenzen: Für Tanne, Douglasie, Erle und Birke beruhen die Verbisswerte auf sehr wenigen Pflanzen (Fehler über ± 50 % oder nicht ausgewiesen). Die Datenbank liefert je Abfrage gerundete Tabellen; Abfragen hintereinander in derselben Sitzung lieferten teils zwischengespeicherte Ergebnisse und wurden einzeln wiederholt.

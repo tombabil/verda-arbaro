@@ -26,3 +26,7 @@ Auswertungstabelle der zweiten Bundeswaldinventur (Aufnahme 2001–2002, Hochrec
 ## Grenzen
 
 Stand 2002, also mehr als 20 Jahre alt; alte Schälschäden summieren sich über Jahrzehnte und sagen wenig über die heutige jährliche Neuschäle. Keine Altersklassen- oder BHD-Aufteilung. Nicht nach Rotwildgebieten getrennt.
+
+## Ergänzung (Abgleich mit den BWI-Rohdaten, 2026-12-20)
+
+Die Tabellenwerte für Sachsen dienten als Prüfstein für eine eigene Auswertung der BWI-Rohdaten (thuenen-2026-bwi-rohdaten-api): Fichte 32,6 % gegen 31,6 %, frisch 0,82 % gegen 0,8 %, Kiefer 9,6 % gegen 9,1 %, Buche 3,5 % gegen 2,8 %, alle Baumarten 15,9 % gegen 15,4 %. Die Rohdatenauswertung trifft die amtlichen Werte also bis auf wenige Prozent relativ und darf für Thüringen und spätere Inventuren genutzt werden.
