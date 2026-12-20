@@ -53,10 +53,12 @@ test('NVD: Anteil am Raumholz wie in der Einschlagsstatistik, Stammholz unverän
   assert.throws(() => W.nvdAnteil(z, 'unbekannt'));
 });
 
-// Erntekostenfreier Erlös je Baumart gegen Privatwaldbetriebe mit dieser führenden Baumart (TBN 2024, Übersicht 9):
-// Verkaufserlös o. SW − Aufwand Holzernte ÷ Einschlag. Toleranz ±10 % des Verkaufserlöses (Jahresbewegung 2023→2024: −12 %).
-// Einschränkung: Der Ernteaufwand je m³ ist durch Selbstwerbung (Einschlag ohne eigenen Ernteaufwand) eher zu niedrig.
-const ERNTEKOSTENFREI_BEKANNT = {}; // Modell − TBN in €/Fm; Stand 3: keine
+// Erntekostenfreier Erlös je Baumart gegen Privatwaldbetriebe mit dieser führenden Baumart (TBN 2024, Tabellenteil Tab. 4:
+// „Erntekostenfr. Holzerl. (Berichtsj., nur verwertb. Holz)“, wm-tbn-pw-*-erntekostenfrei-2024). Toleranz unverändert ±10 % des
+// Verkaufserlöses (Jahresbewegung 2023→2024: −12 %). Stand 4: Soll berichtigt. Stand 3 rechnete Verkaufserlös o. SW − Aufwand
+// Holzernte ÷ gesamter Einschlag; der Einschlag enthält aber Stockverkauf (bis 45 %) ohne Ernteaufwand des Betriebs, der
+// Ernteaufwand je m³ war damit zu niedrig (die alte Rechnung steht weiter in der Diagnose).
+const ERNTEKOSTENFREI_BEKANNT = {}; // Modell − TBN in €/Fm; Stand 4: keine
 
 test('Erntekostenfreier Erlös je Baumart gegen TBN-Betriebsgruppen (Soll: TBN ± 10 % des Erlöses)', opt, (t) => {
   const gruppen = {
@@ -66,7 +68,8 @@ test('Erntekostenfreier Erlös je Baumart gegen TBN-Betriebsgruppen (Soll: TBN �
   };
   for (const [g, { arten, tbn }] of Object.entries(gruppen)) {
     const w = (k) => z.wert(`${tbn}-${k}-2024`);
-    const soll = w('erloes') - w('holzernte') / w('einschlag');
+    const sollAlt = w('erloes') - w('holzernte') / w('einschlag');
+    const soll = w('erntekostenfrei');
     let ist = 0;
     let erl = 0;
     let ko = 0;
@@ -80,7 +83,7 @@ test('Erntekostenfreier Erlös je Baumart gegen TBN-Betriebsgruppen (Soll: TBN �
     }
     ist /= summe;
     const tol = 0.1 * w('erloes');
-    t.diagnostic(`${g}: Modell Erlös ${(erl / summe).toFixed(2)} − Ernte ${(ko / summe).toFixed(2)} = ${ist.toFixed(2)} €/Fm; TBN ${w('erloes')} − ${(w('holzernte') / w('einschlag')).toFixed(2)} = ${soll.toFixed(2)} €/m³ (± ${tol.toFixed(1)})`);
+    t.diagnostic(`${g}: Modell Erlös ${(erl / summe).toFixed(2)} − Ernte ${(ko / summe).toFixed(2)} = ${ist.toFixed(2)} €/Fm; TBN ${soll.toFixed(2)} €/m³ (± ${tol.toFixed(1)}); Stand-3-Rechnung ${w('erloes')} − ${(w('holzernte') / w('einschlag')).toFixed(2)} = ${sollAlt.toFixed(2)}`);
     const band = ERNTEKOSTENFREI_BEKANNT[g];
     if (band) bekannteAbweichung(ist - soll, [-tol, tol], band, `erntekostenfreier Erlös ${g} (Modell − TBN)`);
     else assert.ok(Math.abs(ist - soll) <= tol, `${g}: ${ist.toFixed(2)} gegen ${soll.toFixed(2)} ± ${tol.toFixed(1)}`);
@@ -89,8 +92,10 @@ test('Erntekostenfreier Erlös je Baumart gegen TBN-Betriebsgruppen (Soll: TBN �
 
 // Sortimentsanteile im Prüfbetrieb-Hiebsmix gegen die bundesweite Einschlagsstatistik 2024/2025 (Stammholz am verwerteten
 // Einschlag). Soll ±10 Punkte: Die Statistik mischt alle Hiebsarten, Besitzarten und Schadholz; der Hiebsmix ist eine
-// Testannahme. Bekannt (Stand 3): Fichte, Kiefer und Buche liefern mehr Stammholz als die Statistik.
-const STAMMHOLZ_BEKANNT = { fichte: [78, 86], kiefer: [72, 82], buche: [36, 46] };
+// Testannahme. Bekannt (Stand 4): Kiefer liefert mehr Stammholz als die bundesweite Statistik (Thüringen: 69 %, siehe
+// stand4.test.js). Die Stammholzausbeute ist an der Thüringer Statistik eingestellt; diese Prüfung ist dafür nicht ganz
+// unabhängig (gleiche Erhebung, anderes Gebiet und andere Jahre).
+const STAMMHOLZ_BEKANNT = { kiefer: [63, 73] }; // Stand 4; Stand 3: fichte [78, 86], kiefer [72, 82], buche [36, 46]
 
 test('Stammholzanteil Hiebsmix gegen Einschlagsstatistik (Soll: Statistik ± 10 Punkte)', opt, (t) => {
   for (const art of Object.keys(HIEBE)) {

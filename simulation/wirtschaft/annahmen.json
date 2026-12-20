@@ -404,5 +404,22 @@
     },
     "begruendung": "Stand 2 verkaufte das gesamte Derbholz bis 7 cm. Die amtliche Einschlagsstatistik weist 2024/2025 nicht verwertetes Holz von rund 3 % (Kiefer/Lärche) bis knapp 10 % (Laubholz) des gesamten Einschlags aus, das sind 6 % (Kiefer/Lärche), 12 % (Fichte-Gruppe, Buche-Gruppe) und 14 % (Eiche) des Einschlags ohne Stammholz. Annahme: NVD stammt aus dem Industrie-/Energieholzteil (Zopfstücke, Kronenderbholz, Bruchstücke), nicht aus dem Stammholz; die Quelle sagt nicht, welcher Teil des Baums liegen bleibt. Ein fester Anteil am Raumholz statt am ganzen Baum verhindert, dass bei starken Bäumen mit wenig Kronenholz das ganze Raumholz verschwindet. Die Anteile enthalten Schadholzjahre und gelten bundesweit für alle Besitzarten.",
     "status": "spielannahme"
+  },
+  {
+    "id": "sa-stammholzausbeute",
+    "regel": "Von jedem nach Maß stammholztauglichen Abschnitt (Mindestzopf, Mindestklasse, Laubholz bis Kronenansatz) wird nur der Anteil wm-th-stammholzausbeute-<gruppe> als Stammholz verkauft; der Rest wird Raumholz und durchläuft wie das übrige Raumholz nicht verwertetes Derbholz, Raumübermaß und die Aufteilung in Industrie- und Energieholz. Der Anteil gilt gleich für alle Abschnitte eines Baums, alle Durchmesser und alle Schadursachen. Zuordnung der Baumarten des Kerns zu den Holzartengruppen der Einschlagsstatistik in `wert`.",
+    "wert": {
+      "fichte": "fichte",
+      "tanne": "fichte",
+      "douglasie": "fichte",
+      "kiefer": "kiefer",
+      "laerche": "kiefer",
+      "buche": "buche",
+      "alh": "buche",
+      "aln": "buche",
+      "eiche": "eiche"
+    },
+    "begruendung": "Stand 4. Mit der belegten Durchmesserverteilung der Thüringer Nutzung 2012–2022 (BWI-Probebäume) sortierte das Modul nach Maß 88 % (Fichte-Gruppe), 78 % (Kiefer/Lärche), 54 % (Buche-Gruppe) und 35 % (Eiche) Stammholz, die Thüringer Einschlagsstatistik derselben Jahre weist 75 / 69 / 35 / 34 % aus. Der Abstand liegt also nicht an zu starken Hiebsdurchmessern, sondern daran, dass nicht jeder maßgerechte Abschnitt als Stammholz verkauft wird (Güte, Fäule, Krümmung, Schadholz, Marktlage). Welche Abschnitte das sind, sagt keine frei zugängliche Quelle; belegt ist nur die Summe je Holzartengruppe. Daher: ein Anteil je Gruppe, gleich verteilt über die Abschnitte (Spielannahme), Höhe eingestellt an der Statistik (Kennzahlen wm-th-stammholzausbeute-*, eigene Rechnung). Die Güteanteile des verbleibenden Stammholzes bleiben die der Verkaufsmengen (sie beschreiben verkauftes Stammholz). Nicht belegt: Abhängigkeit vom Durchmesser, vom Schadholzanteil und von der Besitzart.",
+    "status": "spielannahme"
   }
 ]

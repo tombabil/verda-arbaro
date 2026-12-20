@@ -1,0 +1,29 @@
+---
+id: bmleh-2026-tbn-forst-2024-tabellen
+titel: Tabellenteil zur Broschüre „Die wirtschaftliche Lage der forstwirtschaftlichen Betriebe 2024“ – Buchführungsergebnisse Forstwirtschaftsjahr 2024
+autoren: Bundesministerium für Landwirtschaft, Ernährung und Heimat (BMLEH)
+jahr: 2026
+art: statistik
+herausgeber: BMLEH, Statistik (bmel-statistik.de), Dokument 3110102-2024
+url: https://www.bmel-statistik.de/fileadmin/daten/3110102-2024.pdf
+abgerufen: 2026-12-20
+zugang: frei
+lizenz: unbekannt
+uebernahme: nur-zusammenfassung
+verlaesslichkeit: hoch
+---
+
+## Wofür die Quelle taugt
+
+Tabellenteil des Testbetriebsnetzes (TBN) Forst 2024 zum Textteil `bmleh-2026-tbn-forst-2024`. Er enthält je Betriebsgruppe Zeilen, die der Textteil nicht zeigt: Zahl der Betriebe, Anteil Stockverkauf am Einschlag, Erlös für Selbstwerberholz, Holzernteaufwand ohne Selbstwerbung je m³ und den erntekostenfreien Holzerlös. Damit lässt sich prüfen, ob Stammholzanteil, Erlös und Erntekosten der Übersichten gleich abgegrenzt sind.
+
+## Kernaussagen (eigene Worte, einzelne Werte)
+
+- Privatwald nach führender Baumart (Tabelle 4, PDF-S. 8–9; Spalten Fichte / Kiefer / Buche, Eiche / Sonstige / zusammen; „Sonstige“ heißt im Textteil „gemischt“): Zahl der Betriebe 19 / 14 / 34 / 15 / 82; Anteil Stockverkauf am Einschlag 14,7 / 45,0 / 22,9 / 45,1 / 26,0 %; Stammholzanteil 76,2 / 29,5 / 46,4 / 32,9 / 55,4 % des Einschlags; Energieholz 12,1 / 7,3 / 11,5 / 20,1 / 11,9 %.
+- Gleiche Tabelle, Erlöse und Ernte (PDF-S. 9): Verkaufserlös ohne Selbstwerbung 69,2 / 60,7 / 71,8 / 66,8 / 68,3 €/m³; Verkaufserlös Selbstwerberholz 42,4 / 34,2 / 42,8 / 47,9 / 40,7 €/m³; erntekostenfreier Holzerlös (nur verwertbares Holz) 49,2 / 35,4 / 53,1 / 40,8 / 47,2 €/m³; Aufwand Holzernte ohne Selbstwerbung, nur verwertbares Holz 20,9 / 26,4 / 21,7 / 26,9 / 22,4 €/m³ Einschlag. Holzertrag gemischt 273 €/ha, davon Selbstwerberholz 104 €/ha.
+- Tabelle 6 (Privatwald nach Stammholzanteil): Die Gruppe mit dem niedrigsten Stammholzanteil (15,1 %, 10 Betriebe) hat 37,4 % Stockverkauf und nur 3,9 % Energieholz, erzielt aber für Fichte ohne Selbstwerbung 87,6 €/m³ – ein Preis, der zu einem so geringen Stammholzanteil nicht passt.
+- Tabelle 1: Stockverkauf Staatswald 4,6 %, Körperschaftswald 22,6 %, Privatwald 26,0 %.
+
+## Grenzen
+
+Kleine Stichprobe (Gruppe gemischt 15 Betriebe), nur Betriebe ab 200 ha. Der Tabellenteil nennt für den Stammholzanteil nur „% Einschlag“; nach der Ausführungsanweisung (`bmel-2023-tbn-ausfuehrungsanweisung`) enthält der Einschlag Stockverkauf, Naturalentnahmen und unverwertbares Holz. Ob Stockverkaufsholz als Stammholz gebucht wird, regelt die Anweisung nicht ausdrücklich. Keine Lizenzangabe; das Impressum des Textteils erlaubt unentgeltliche Abgabe. Daher nur einzelne Werte mit Fundstelle.

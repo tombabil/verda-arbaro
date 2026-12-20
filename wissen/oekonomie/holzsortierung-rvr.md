@@ -2,9 +2,9 @@
 titel: Holzsortimente, Güte- und Stärkeklassen nach der Rahmenvereinbarung für den Rohholzhandel (RVR)
 thema: oekonomie
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Deutschland, RVR 5. Auflage (Stand 1.12.2023)
-quellen: [dfwr-dhwr-2023-rvr, tmuenf-2025-frl-forst, lzw-st-2025-holzpreisstatistik, thueringenforst-2016-avzb-holz]
+quellen: [dfwr-dhwr-2023-rvr, tmuenf-2025-frl-forst, lzw-st-2025-holzpreisstatistik, thueringenforst-2016-avzb-holz, destatis-2022-fachserie-holzeinschlag-2021, destatis-2026-genesis-41261-holzeinschlag, thuenen-2026-bwi-rohdaten-api]
 ---
 
 # Holzsortierung nach RVR
@@ -50,6 +50,12 @@ A ausgezeichnet; B normal mit wenigen Merkmalen; C normal mit mehr oder stärker
 - 1 t atro = Eiche 1,4; Buche 1,5; Fichte/Tanne 2,2; Kiefer 2,1; Douglasie 2,1; Lärche 1,8; Pappel 2,2 Fm o. R. [dfwr-dhwr-2023-rvr, S. 17, Tab. 6].
 - Die Thüringer Förderrichtlinie verwendet vereinfachte Faktoren: Raummeter × 0,7, Schüttraummeter × 0,4, t atro × 1,5 [tmuenf-2025-frl-forst, C 4.3, S. 10].
 - **Thüringer Landesforstanstalt (AVZB, Anlage 1), Nachtrag 19.12.2026:** Die Verkaufsbedingungen verweisen für Messung und Sortierung auf die RVR in der jeweils geltenden Fassung, setzen aber eigene Umrechnungswerte [thueringenforst-2016-avzb-holz, § 4, S. 5]. Raummeter mit Rinde in Fm o. R. für 0,5–1,49 / 1,5–2,49 / 2,5–3,0 m Länge: Laubholz 0,65 / 0,58 / 0,56; Nadelholz außer Kiefer und Lärche 0,67 / 0,65 / 0,60; Kiefer und Lärche 0,65 / 0,62 / 0,58 [ebd., Anlage 1, S. 14]. Das liegt bei Laubholz deutlich unter den RVR-Werten (0,70 / 0,65 / 0,60 für 1 / 2 / 3 m); bei Nadelholz (außer Kiefer/Lärche) und 3 m stimmen beide überein. t atro: weitgehend wie RVR, aber Pappel 2,4 statt 2,2 Fm, dazu sonstiges Hartlaubholz 1,6 und sonstiges Weichlaubholz 1,9 [ebd., S. 15]. 1 Fm = 2,5 SRm entspricht dem RVR-Wert 1 SRm = 0,4 Fm [ebd., S. 15]. Hinzu kommen ein Raumübermaß von 4 % bei Industrie- und Schichtholz (Volumen × 0,96), ein Längenübermaß bei Langholz von mindestens 1 % (in der Regel 10 cm) und Rindenabzüge je Baumart und Stärkeklasse, z. B. Fichte bis 3a 1 cm, ab 3b 2 cm [ebd., S. 13–14]. Ob die Abweichungen bei Laubholz an einer anderen Rindenannahme liegen, erklärt die Quelle nicht.
+
+### Wie viel Stammholz tatsächlich anfällt (amtliche Einschlagsstatistik, ergänzt 20.12.2026)
+
+- Die Einschlagsstatistik zählt seit 2015 nach RVR: Stammholz umfasst Stammholz lang und Abschnitte bis 6 m, alle Güteklassen A–D sowie Sondersortimente wie Paletten- und Parkettholz; Energieholz umfasst jede Aufarbeitungsform für energetische Nutzung einschließlich Brennholz; nicht verwertetes Holz ist Derbholz, das dauerhaft im Wald bleibt, und darf geschätzt werden [destatis-2022-fachserie-holzeinschlag-2021, Erläuterungen S. 4–6]. Der Holzeinschlag im Kleinprivatwald unter 10 ha wird in den meisten Ländern zugeschätzt, die größten Schätzfehler liegen im Privatwald [destatis-2026-genesis-41261-holzeinschlag, Qualitätsbericht Abschn. 3.1 und 4.1].
+- Thüringen, Stammholz am verwerteten Einschlag, Mittel 2013–2022 (eigene Rechnung aus GENESIS 41261-0011): Fichte-Gruppe 75,3 %, Kiefer/Lärche 69,0 %, Buche und sonstiges Laubholz 34,5 %, Eiche 34,1 %; Privatwald in den Jahren mit wenig Schadholz (2006, 2009, 2012–2014, 2016, 2017): 70,6 / 64,4 / 34,5 / 36,5 % [destatis-2026-genesis-41261-holzeinschlag; Kennzahlen `wm-th-stammholzanteil-*`, `wm-th-pw-stammholzanteil-*`]. Bundesweit liegen Kiefer und Buche deutlich niedriger (Normaljahre etwa 51 bzw. 25 %); Energieholz ist in Thüringen mit 3–8 % des Einschlags auffällig gering ausgewiesen (bundesweit 13–20 %), was auf eine Untererfassung von Brennholz hindeuten kann (eigene Rechnung, Ursache nicht belegt).
+- Durchmesser der genutzten Bäume: Von dem in Thüringen 2012–2022 genutzten Derbholz entfielen bei der Fichte rund 63 % auf Bäume ab 35 cm BHD (zur Periodenmitte), bei der Buche-Gruppe rund 69 % (eigene Auswertung der BWI-Probebäume, `wm-bwi-th-nutzung-bhd-verteilung`) [thuenen-2026-bwi-rohdaten-api]. Eine Aushaltung nur nach Maß (Zopf, Stärkeklasse, Kronenansatz) ergibt für diese Bäume 88 / 78 / 54 / 35 % Stammholz, mehr als die Statistik. Nicht jeder maßgerechte Abschnitt wird also als Stammholz verkauft; welche Abschnitte es nicht werden (Güte, Fäule, Krümmung, Schadholz, Markt), ist in frei zugänglichen Quellen nicht beziffert.
 
 ### Was Güte und Stärke im Preis ausmachen (Beispiel Sachsen-Anhalt 2022–2024)
 

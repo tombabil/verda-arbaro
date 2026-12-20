@@ -76,6 +76,13 @@ Näherung, kein BDAT (siehe `LIZENZEN-DRITTER.md`).
    `sa-laub-stammholz-bis-kronenansatz`).
 3. Durchmesser ohne Rinde = mit Rinde minus doppelte Rindenstärke nach AVZB je Stärkeklasse
    (`wm-avzb-rindenabzug`); Volumen ohne Rinde numerisch (Simpson).
+   Stammholzausbeute (Stand 4, `sa-stammholzausbeute`): Von jedem maßgerechten Abschnitt wird nur der Anteil
+   `wm-th-stammholzausbeute-*` Stammholz (Fichte-Gruppe 84,2 %, Kiefer/Lärche 87,4 %, Buche/ALH/ALN 61,3 %, Eiche
+   96,6 %), der Rest Raumholz (Schritt 5). Die Anteile sind so eingestellt, dass das Modul auf den in der BWI 2012–2022
+   genutzten Thüringer Probebäumen den Stammholzanteil der Thüringer Einschlagsstatistik 2013–2022 trifft
+   (`wm-bwi-th-nutzung-bhd-verteilung`, `wm-th-stammholzanteil-*-2013-2022`). Sie stehen für alles, was einen
+   maßgerechten Abschnitt nicht zu Stammholz macht (Güte, Fäule, Krümmung, Schadholz, Absatz, Brennholz), und gelten
+   nur zusammen mit den Aushaltungsregeln der Schritte 1–2.
 4. Güte A–D je Abschnitt nach den Mengenanteilen der Güten in der Stärkegruppe des Abschnitts
    (`wm-gueteanteile-st-*`, `sa-gueteanteile-staerkegruppe`; nicht belegte Gruppen: über alle Stärken,
    `wm-holzverkauf-st-*`). Danach Mängel: Schadursache des Baums (`sa-schadholz-guete`: Käfer je Stadium höchstens
@@ -197,6 +204,10 @@ Eigene neue Kennzahlen des Moduls liegen in `wissen/zahlen/wirtschaftsmodul.json
 | `wm-rotfaeule-*`, `wm-buche-rotkernfrei-grosskronig` | Rotfäule-Schwellen (steuerlich), rotkernfreier Anteil starker Buchen | Merkblatt Finanzverwaltung BW 2025, FVA 2002 |
 | `wm-frl-th-*` | Fristen, Höchstflächen, Bagatellgrenzen, Sondersätze | Thüringer Förderrichtlinie vom 29.07.2025 |
 | `wm-destatis-nvd-anteil-raumholz-*`, `wm-destatis-stammholzanteil-*` (Stand 3) | nicht verwertetes Holz am Raumholz (im Modell), Stammholzanteil am verwerteten Einschlag (nur Prüfung); eigene Rechnung, Mittel 2024/2025 | Destatis, Holzeinschlag nach Holzsorten |
+| `wm-th-stammholzanteil-*-2013-2022`, `wm-th-pw-stammholzanteil-*-normaljahre` (Stand 4) | Stammholzanteil am verwerteten Einschlag in Thüringen, alle Eigentumsarten 2013–2022 (Einstellung der Ausbeute) und Privatwald in Normaljahren (nur Prüfung); eigene Rechnung, mit Jahresreihe | Destatis, GENESIS 41261-0011 |
+| `wm-bwi-th-nutzung-bhd-verteilung` (Stand 4) | Durchmesserverteilung des 2012–2022 in Thüringen genutzten Derbholzes je Holzartengruppe (Einstellung und Prüfung); eigene Auswertung | Thünen-Institut, BWI-Rohdaten |
+| `wm-th-stammholzausbeute-*` (Stand 4) | Stammholzausbeute je Holzartengruppe (im Modell); eigene Einstellung, Schätzung | aus den beiden Zeilen darüber |
+| `wm-tbn-pw-*-erntekostenfrei-2024`, `wm-tbn-pw-gemischt-{stockverkauf, holzernte-osw, erloes-selbstwerber}-2024` (Stand 4) | erntekostenfreier Holzerlös des verwertbaren Holzes je Betriebsgruppe, Stockverkaufsanteil, Ernteaufwand ohne Selbstwerbung (nur Prüfung und Abgrenzung) | BMLEH, Tabellenteil der Testbetriebe Forst 2024 |
 | `wm-tbn-pw-*` (Stand 3) | Testbetriebsnetz Forst 2024, Privatwald: Einschlag, Stammholzanteil, Erlös, Aufwand, Holzernte, Ertrag, Reinerträge je Größenklasse und führender Baumart, Baumartenanteile (nur Prüfung) | BMLEH, Buchführungsergebnisse der Testbetriebe Forst 2024 |
 
 Welche genutzten Kennzahlen noch nicht im Parametersatz stehen, listet `FEHLENDE-PARAMETER.md`.
@@ -204,7 +215,7 @@ Welche genutzten Kennzahlen noch nicht im Parametersatz stehen, listet `FEHLENDE
 ## Spielannahmen
 
 Alle in `annahmen.json`, jede mit Begründung: Spannenmitte, Stockhöhe, Abschnittslänge, Mindestlänge,
-Mindestzopf, Stammholz-Mindestklasse je Art, nicht verwertetes Derbholz (Stand 3), Güteanteile je Stärkegruppe, Gütewirkung von Schadholz, rotfaules
+Mindestzopf, Stammholz-Mindestklasse je Art, nicht verwertetes Derbholz (Stand 3), Stammholzausbeute (Stand 4), Güteanteile je Stärkegruppe, Gütewirkung von Schadholz, rotfaules
 Erdstück, Rotkern starker Buchen, Indexsorten und Kalamitätsjahr für den Marktzustand, Harvester-Preisanpassung,
 Geltungsbereich der Harvestertafel, Zuschläge Hang und Rückeentfernung, Stellvertreter-Bündelung, Laub-Stammholz bis Kronenansatz, Kronenansatz-Standardkontext, Güteanteile und
 Energieholzanteil aus Verkaufsmengen, Artenzuordnung, Verfahrenswahl, Schwachholzgrenze motormanuell, Stückmasse
@@ -220,12 +231,16 @@ vereinfachter Abtriebswert.
 - Marktzustand nur über den bundesweiten Erzeugerpreisindex (Staatsforsten); der Preisdruck regionaler Kalamitäten
   kann stärker sein. Ohne Angabe von außen gibt es keinen Marktabschlag.
 - Aushaltung: ein Mindestzopf je Art, keine Langholzaushaltung, keine Längenoptimierung nach Preis.
-  Kiefer und Lärche um 20–25 cm liefern mehr Stammholz als die Sortentafeln von 1989; Eiche deutlich weniger.
-- Sortimentsanteile (Stand 3, PRUEFBERICHT.md): Im Hiebsmix der Prüfbetriebe liefert das Modell mehr Stammholz als
-  Testbetriebsnetz und Einschlagsstatistik (Fichte 80 gegen 69 %, Kiefer 77 gegen 55 %, Buche 39 gegen 25 %); der
-  Holzerlös je Fm liegt deshalb 7–16 % über dem Testbetriebsnetz. Der Reinertrag trifft das Testbetriebsnetz nur, weil
-  zugleich die Erntekosten höher, die übrigen Aufwände niedriger und sonstige Erträge (Jagd, Nebennutzungen) nicht
-  modelliert sind. Wer Reinerträge vergleicht, muss den Einschlag der Vergleichsgruppe ansetzen.
+  Kiefer und Lärche um 20 cm liefern mehr Stammholz als die Sortentafeln von 1989; Eiche, Buche und starkes Nadelholz
+  weniger.
+- Sortimentsanteile (Stand 4, PRUEFBERICHT.md): Die Stammholzausbeute ist an der Thüringer Einschlagsstatistik
+  eingestellt, die für Fichte und Kiefer deutlich mehr Stammholz ausweist als TBN und Bundesstatistik und Brennholz
+  vermutlich untererfasst. Gegen das Testbetriebsnetz (gemischt 32,9 %, bezogen auf einen Einschlag mit 45 %
+  Stockverkauf) liegt das Modell mit 53 % weiter darüber, der Holzerlös je Fm 10 % (Stand 3: 16 %). Welche Abschnitte
+  kein Stammholz werden, ist nicht modelliert: Die Ausbeute ist ein fester Anteil je Holzartengruppe, unabhängig von
+  Durchmesser, Schadursache und Markt (Schadursache und Markt wirken weiter über die Güte). Gegen die Sortentafeln
+  von 1989 liefert das Modell bei starkem Holz jetzt weniger Stammholz. Wer Reinerträge vergleicht, muss den
+  Einschlag der Vergleichsgruppe ansetzen.
 - Fixkosten ohne eigenes Personal und Verwaltung eines größeren Betriebs; Betreuung zum verbilligten Kostenbeitrag.
 - Preise aus Sachsen-Anhalt, nicht Thüringen; Harvesterkosten auf heute angepasst über einen österreichischen
   Stundensatz; Pflanzkosten aus sächsischen Förderbeträgen.
