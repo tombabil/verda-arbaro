@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Simulation: Ereignis-, Kern-, Wirtschafts- und Geländemodul auf die berichtigten Eingangswerte nachgeführt und neu kalibriert (Fichtenfläche und Schadholz je Hektar, Lichtkoeffizient der Buche, getrennte Lohnsätze für Harvester und Tragschlepper, Kostenstand der motormanuellen Verfahren, Stammholzausbeute); Prüfberichte mit Vorher-Nachher-Vergleich.
 - Wissensbasis nachgeführt: rund 30 Berichtigungen und Ergänzungen aus Faktencheck und Gegenprüfung, 60 weitere Kennzahlen, Lizenzwerte `cc-by-nc-nd`, `cc-by-nc-sa`, `mit` und `apache-2.0`; Beschaffungsliste auf 415 Werke fortgeschrieben.
 - Wissensbasis: Faktencheck der Praxisbehauptungen. 124 verbreitete Behauptungen aus Videos und Podcasts gegen Primärliteratur geprüft (drei Einträge unter `wissen/medien/`), 82 Kennzahlen, 88 Quellen-Steckbriefe.
 - Wissensbasis: Gegenprüfung der Modellwerte. 1.652 Kennzahlen der Simulationsmodule unabhängig an der Fundstelle nachgelesen; 16 Werte berichtigt (unter anderem Fichtenfläche und Schadholz je Hektar in Thüringen, Lohnkostensatz der Holzernte, Lichtkoeffizient der Buche), viele Fundstellen und Bezugsjahre präzisiert; Parametersatz neu erzeugt.
