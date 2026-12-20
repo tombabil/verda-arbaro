@@ -94,6 +94,15 @@ Eine JSON-Datei pro Themenblock (`wissen/zahlen/oekonomie.json`), Inhalt eine Li
 
 `wissen/beschaffungsliste.md` nennt alle Werke, die gebraucht werden, aber noch nicht im Volltext vorliegen (Bezahlschranke, nur gedruckt, nicht veröffentlicht oder hinter einer Zugangsprüfung). Sie wird nach jeder Recherche fortgeschrieben; ausgewertete Werke werden gestrichen.
 
+Stammdatei ist die maschinenlesbare Fassung `wissen/beschaffungsliste.json`: eine Liste von Objekten, genau ein Werk je Objekt. Felder:
+
+- Pflicht: `id` (kebab-case, `erstautor-jahr-stichwort`), `abschnitt` (`waldbau`, `wachstum-standort`, `boden-wasser`, `stoerungen`, `wild-jagd`, `wildarten`, `voegel-klang`, `arten-naturschutz`, `recht-betrieb`, `amtlich-thueringen`), `vorrang` (true/false), `titel` (Originaltitel), `typ` (`zeitschriftenartikel`, `buch`, `buchkapitel`, `dissertation`, `bericht`, `amtlich`, `datensatz`, `sonstiges`), `sprache`, `hindernis` (`bezahlschranke`, `nur-gedruckt`, `frei-von-hand`, `nicht-veroeffentlicht`, `unbekannt`), `wofuer`, `suchhilfe` (fertige Suchzeichenfolge), `nachweis` (`verifiziert`, `teilweise`, `unbestaetigt`), dazu mindestens eines von `autoren`, `herausgeber` (Listen „Nachname, Vorname“) oder `koerperschaft`; `nachweis_quelle` (wo geprüft, mit Webadresse), außer bei `unbestaetigt`.
+- Bibliografisch: `jahr`, `untertitel`, `zeitschrift`, `band`, `heft`, `seiten`, `verlag`, `ort`, `auflage`, `reihe`, `hochschule`, bei Kapiteln `in` (Objekt mit `herausgeber`, `titel`, `verlag`, `ort`).
+- Kennungen und Fundorte: `doi`, `isbn`, `issn`, `urn`, `dnb_idn`, `zdb_id`, `openalex`, `pmid`, `url_verlag`, `url_frei` (nur legale freie Fassungen).
+- Sonst: `hindernis_detail`, `anmerkung`.
+
+Die Markdown-Datei wird nicht von Hand bearbeitet, sondern mit `python3 werkzeuge/baue_beschaffungsliste.py` aus der Stammdatei erzeugt (nach einer Fortschreibung mit `--stand JJJJ-MM-TT`). Das Skript prüft vorher Pflichtfelder, eindeutige Kennungen, zulässige Werte und die Form von DOI, ISBN (mit Prüfziffer) und ISSN. `--pruefen` meldet nur, ob die Markdown-Datei aktuell ist (Rückgabewert ≠ 0, wenn nicht).
+
 ## Lizenz der Inhalte
 
 Die Wissensbasis steht unter CC BY-SA 4.0. Deshalb darf nichts hinein, was sich damit nicht verträgt: keine wörtlichen Übernahmen aus geschützten Werken über das Zitatrecht hinaus, kein Material mit Nicht-kommerziell- oder Keine-Bearbeitung-Klausel.
