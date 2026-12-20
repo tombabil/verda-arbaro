@@ -2,9 +2,9 @@
 titel: Wildnisziel (2 %) und Waldziel (5 % natürliche Waldentwicklung) der Nationalen Biodiversitätsstrategie
 thema: rewilding
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Deutschland
-quellen: [bundesregierung-2007-nbs, bundesregierung-2024-nbs-2030, naturstiftung-david-2026-jahresbericht-2025, wbw-2021-anpassung-klimawandel]
+quellen: [bundesregierung-2007-nbs, bundesregierung-2024-nbs-2030, naturstiftung-david-2026-jahresbericht-2025, wbw-2021-anpassung-klimawandel, tlt-2025-drs-8-411-wildnisziele]
 ---
 
 # Wildnisziel (2 %) und Waldziel (5 % NWE)
@@ -39,6 +39,8 @@ Die Bundesregierung hat 2007 beschlossen, dass sich bis 2020 auf 2 % der Landesf
 | Stand streng geschützter Waldschutzgebiete (nach Engel 2019) | rund 3 % der Waldfläche | 2019 | [wbw-2021-anpassung-klimawandel, S. 105] |
 | Ziel Biotopverbund | 15 % der Landesfläche | bis 2030 | [bundesregierung-2024-nbs-2030, S. 22] |
 
+**Thüringen (ergänzt 20.12.2026):** Nach dem 2-%-Ziel sind in Thüringen keine Wildnisgebiete benannt; über künftige Gebiete hat die Landesregierung nicht entschieden. Für das 5-%-Ziel hat das Land 26.513 ha nutzungsfreien Wald festgelegt; weitere Stilllegungen sind nicht geplant [tlt-2025-drs-8-411-wildnisziele, S. 1–3]. Einzelheiten in [nutzungsfreie-waelder-thueringen](nutzungsfreie-waelder-thueringen.md) und [rewilding-in-thueringen](rewilding-in-thueringen.md).
+
 Zur Größenordnung (eigene Rechnung, nicht aus den Quellen): Die Lücke zwischen 0,6 % und 2 % beträgt 1,4 Prozentpunkte der Landesfläche; die Landesfläche selbst wurde für diesen Eintrag nicht belegt.
 
 ## Streitpunkte
@@ -58,4 +60,4 @@ Zielwerte 2 % (Land) und 5 %/10 % (Wald) und Ausgangswerte 0,6 % bzw. 3,1 % kön
 ## Offene Fragen
 
 - Bezugsjahr und Methode der Werte 0,6 % und 3,1 % (vermutlich BfN-Erhebungen) sind nicht angegeben.
-- Stand für Thüringen (Anteil Wildnis/NWE) noch zu recherchieren.
+- Thüringen: Anteil der Kulisse, der heute tatsächlich ungenutzt ist (Naturerbeflächen ohne Zeitangabe).

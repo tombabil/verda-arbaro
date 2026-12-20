@@ -30,6 +30,17 @@ Amtlicher Gesamtbericht der Landesregierung zum Zustand von Natur und Artenvielf
 - Ein Projekt zum Feuersalamander im Bundesprogramm Biologische Vielfalt lief 2011–2017 (S. 98).
 - Die Hohe Schrecke (größtes Naturschutzgebiet Thüringens, bis zu 200 Jahre alte Bäume) bietet nach Untersuchungen im dortigen Naturschutzgroßprojekt zahlreichen „Urwaldreliktarten“ Lebensraum; ein mehrjähriges Monitoring erfasst derzeit die Holzkäferfauna Thüringens (S. 60).
 
+- Ergänzt 20.12.2026 (Rewilding-Bestandsaufnahme): Mehr als 530.000 ha Wald; Totalreservatskonzept 1996 mit 19.000 ha, Koalitionsziel 2009 25.000 ha, 2014 5 % bzw. 26.187 ha; Mitte 2019 waren 26.513 ha (5,06 %) identifiziert, davon ThüringenForst 16.770 ha (rund 62 %) (S. 81–82); „bereits rund 26.500 Hektar“ sich selbst überlassen (S. 60).
+- Nationales Naturerbe in Thüringen rund 14.500 ha (etwa 9 % der bundesweiten Kulisse): 19 ehemalige Militärflächen mit 9.410 ha, knapp 4.000 ha Grünes Band, 1.179 ha BVVG-Flächen; Westliche Hainleite seit 2005 ohne Nutzung; mit der vierten Tranche kommen rund 1.300 ha hinzu (S. 84–85).
+- Grünes Band: 763 km in Thüringen; Ende 2008 rund 4.000 ha an die Stiftung Naturschutz übertragen; Nationales Naturmonument seit Gesetz vom 11.12.2018 mit 6.500 ha (S. 46–47).
+- Biosphärenreservat Rhön: Thüringer Anteil 48.810 ha (20 %), 66 % Offenland; Kernzone bisher 1,6 %, Entwurf 3,1 %; MAB-Vorgabe Kernzone mindestens 3 % (S. 40).
+- Biber seit etwa 1850 verschollen, erstes Revier 2007 an der Saale; Januar 2023 185 Reviere, rund 650 Tiere (S. 59). Fischotter seit 1974 als ausgestorben geführt, Wiederfund 1996, heute in allen großen Einzugsgebieten, aber nicht stabil; bis Ende 2019 24 Brücken otterfreundlich umgebaut (S. 58).
+- Luchsprojekt: ENL/ELER-Förderung 2,83 Mio. Euro, 2023–2027; bis zu 20 Luchse 2024–2027, etwa zur Hälfte Wildfänge aus Rumänien, zur Hälfte aus Zoos (S. 61).
+- Landesprogramm Gewässerschutz 2022–2027: 3.100 Maßnahmen, davon 1.400 Durchgängigkeit und 460 naturnahe Entwicklung, 970 km Fließgewässer; Beispiel Hörsel: Wehr 2018/19 zur Sohlgleite umgebaut, im Juli 2020 15 Fischarten (S. 75–76).
+- Moorschutzkonzept seit 2001, 2.660 Moorvorkommen (S. 14); Grabenverschluss im Hangquellmoor für das Kleine Zweiblatt, 152.000 Euro, 2023–2026 (S. 82).
+- Bundesförderung: 21 laufende Projekte (vier chance.natur, 16 Bundesprogramm Biologische Vielfalt, ein E+E-Vorhaben), 52,6 Mio. Euro, Bundesanteil etwa 41 Mio. Euro (Stand 11/2023); seit 1996 79,1 Mio. Euro; Naturschutzgroßprojekt Hohe Schrecke 2009–2023; „Bäche, Moore und Bergwiesen im Thüringer Wald“ 2021–2025 Planungsphase, 1,88 Mio. Euro, Träger Naturstiftung David, 550 km Bäche, 75 Moorkörper, 1.500 ha Bergwiesen, 6.500 ha Projektgebiet (S. 98–100).
+- Wildkatzenwälder von morgen (BUND, Bundesprogramm Biologische Vielfalt): 9,15 Mio. Euro, davon Thüringen 1,31 Mio. Euro, 2022–2028 (S. 102).
+
 ## Grenzen
 
 Keine Flächen und keine Erhaltungszustände je FFH-Lebensraumtyp. Rote-Liste-Kategorien nur für einzelne, im Text hervorgehobene Arten; für eine vollständige Übersicht braucht es den Sammelband (Fritzlar et al. 2021, Naturschutzreport 30).

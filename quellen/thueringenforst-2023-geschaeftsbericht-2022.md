@@ -23,6 +23,9 @@ Jahresbericht der Landesforstanstalt für 2022. Für das Ereignismodul zählen d
 - Die Februarstürme 2022 warfen über 400.000 Fm im Gesamtwald (PDF-S. 4).
 - Schadholz 2022 insgesamt rund 5,1 Mio. Fm, davon 3,9 Mio. Fm biotisch (PDF-S. 13).
 
+- Ergänzt 20.12.2026: Dritte Vereinbarung mit der Naturstiftung David über Nutzungsverzicht auf rund 17 ha im Naturschutzgroßprojekt Hohe Schrecke, Entschädigung 251.500 Euro (PDF-S. 11).
+- Auerhuhn 2022: 37 Tiere aus der Station Langenschade ausgewildert; 40 Hennen aus Schweden im Schiefergebirge freigelassen; Luchsgehege in Hütscheroda für die Auswilderung erweitert (PDF-S. 11).
+
 ## Grenzen
 
 Seitenangaben beziehen sich auf die PDF-Seiten. Rundungen und Stichtage wechseln von Bericht zu Bericht; Folgeberichte nennen für dasselbe Jahr teils andere Werte (spätere Nachmeldungen). Im Bericht ist keine Lizenz und kein Urheberrechtsvermerk zu finden; Lizenz deshalb „unbekannt“, Übernahme nur als Zusammenfassung mit einzelnen Jahreswerten.

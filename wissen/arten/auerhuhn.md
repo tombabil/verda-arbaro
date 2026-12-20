@@ -2,9 +2,9 @@
 titel: Auerhuhn (Thüringen)
 thema: arten
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Thüringen; Habitatschwellen Bayern
-quellen: [tlubn-2021-rote-listen-thueringen, lwf-2014-kartieranleitung-auerhuhn, tlt-2023-drs-7-7080-auerwild, thueringenforst-2017-raufusshuhnbericht-mi, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, bnatschg-2026]
+quellen: [tlubn-2021-rote-listen-thueringen, lwf-2014-kartieranleitung-auerhuhn, tlt-2023-drs-7-7080-auerwild, thueringenforst-2017-raufusshuhnbericht-mi, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, tlt-2026-drs-8-3458-auerwild-antrag, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, bnatschg-2026]
 ---
 
 # Auerhuhn (Thüringen)
@@ -35,6 +35,7 @@ Nach der bayerischen Kartieranleitung [lwf-2014-kartieranleitung-auerhuhn, S. 3�
 - 2014 wurde der Bestand auf 4–5 Individuen geschätzt, Ende 2016 etwa auf das Fünffache; 2016 gab es 136 Nachweise (2015: 111) [thueringenforst-2017-raufusshuhnbericht-mi, S. 1].
 - Die mittlere Überlebensdauer betrug rund 22 Monate, einzelne Hähne wurden bis 1.048 Tage alt; aus dem Zusammenhang geht es um ausgewilderte Zuchtvögel [thueringenforst-2017-raufusshuhnbericht-mi, S. 1–2].
 - Lebensraummaßnahmen 2016 in den betroffenen Ostthüringer Forstämtern: Entnahme von Fichten zur Schaffung von Sommerlebensräumen auf etwa 170 ha (2015: 97 ha), Durchforstung auf 526 ha (2015: 110 ha) [thueringenforst-2017-raufusshuhnbericht-mi, S. 1].
+- Ergänzt 20.12.2026: Laut Geschäftsberichten der Landesforstanstalt wurden 2022 37 Tiere aus der Station Langenschade ausgewildert und 40 Hennen aus Schweden im Schiefergebirge freigelassen [thueringenforst-2023-geschaeftsbericht-2022, PDF-S. 11]; 2023 27 Volierenvögel und 50 schwedische Wildfang-Hennen [thueringenforst-2024-geschaeftsbericht-2023, PDF-S. 15]. Ein Fraktionsantrag von 2026 behauptet, der Bestand trage sich weiter nicht selbst (keine Regierungsangabe) [tlt-2026-drs-8-3458-auerwild-antrag, S. 1].
 - 2022 wurden Vögel aus Schweden und aus Langenschade ausgewildert; nach jüngstem Monitoring ist eine sich selbst tragende Population noch nicht erreicht; Maßnahmen der letzten zehn Jahre: Habitatkartierung und -verbesserung, Auswilderung, Umsiedlung schwedischer Wildvögel, Schalenwild- und Raubwildmanagement, Monitoring; die Maßnahmen konzentrieren sich auf EU-Vogelschutzgebiete [tlt-2023-drs-7-7080-auerwild, S. 1–2].
 
 ## Schutzstatus
@@ -58,6 +59,6 @@ Die bayerische Anleitung beschreibt als natürliche Lebensräume Nadelmischwäld
 
 ## Offene Fragen
 
-- Aktuelle Bestandszahlen nach 2016 und genaue Lage der Thüringer Auerhuhngebiete; dass die Vorkommen im Thüringer Schiefergebirge liegen, steht in keiner der gelesenen Quellen.
+- Aktuelle Bestandszahlen nach 2016. Das Schiefergebirge als Auswilderungsraum nennt der Geschäftsbericht 2022 der Landesforstanstalt (PDF-S. 11); genauere Lagen werden hier bewusst nicht angegeben.
 - Der vollständige Raufußhuhnbericht von ThüringenForst wurde nicht gefunden.
 - Frühere Auswilderungsprogramme (Angaben in Suchergebnissen über Vögel aus Russland um 1999–2003) wurden nicht geprüft.

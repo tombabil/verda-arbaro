@@ -23,6 +23,8 @@ Jahresbericht der Landesforstanstalt für 2024. Für das Ereignismodul zählen d
 - Nur noch vereinzelt dritte Generationen; seit 2018 zusammen rund 23,1 Mio. Fm; Schwerpunkte Mittlerer Thüringer Wald und Vogtland (PDF-S. 10).
 - Schwerpunkt-Forstämter 2024: Neuhaus über 400.000 Fm; Frauenwald, Schönbrunn und Gehren je über 300.000 Fm; Schleiz, Oberhof, Finsterbergen und Neustadt je über 200.000 Fm (PDF-S. 17) – überwiegend Mittelgebirgslagen.
 
+- Ergänzt 20.12.2026: Die Erstattung für den Nutzungsausfall im Possen (rund 1.000 ha) und die Verwaltungskosten der stillgelegten Waldflächen bleibt bis 2025 befristet (PDF-S. 17).
+
 ## Grenzen
 
 Seitenangaben beziehen sich auf die PDF-Seiten. Rundungen und Stichtage wechseln von Bericht zu Bericht; Folgeberichte nennen für dasselbe Jahr teils andere Werte (spätere Nachmeldungen). Der Bericht trägt einen Urheberrechtsvermerk (Veröffentlichung urheberrechtlich geschützt); übernommen werden nur einzelne Jahreswerte mit Seitenangabe und eine Zusammenfassung in eigenen Worten.
