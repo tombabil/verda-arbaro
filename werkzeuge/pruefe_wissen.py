@@ -20,7 +20,8 @@ ARTEN = {"fachartikel", "bericht", "statistik", "gesetz", "amtlich", "buch",
          "verband", "praxis", "presse", "video", "website"}
 ZUGANG = {"frei", "bezahlschranke", "nur-gedruckt"}
 LIZENZEN_FREI = {"gemeinfrei", "cc0", "cc-by", "cc-by-sa", "dl-de-by-2.0", "dl-de-zero-2.0"}
-LIZENZEN = LIZENZEN_FREI | {"cc-by-nc", "cc-by-nd", "urheberrechtlich-geschuetzt", "unbekannt"}
+LIZENZEN = LIZENZEN_FREI | {"cc-by-nc", "cc-by-nd", "cc-by-nc-nd", "cc-by-nc-sa", "mit", "apache-2.0",
+                            "urheberrechtlich-geschuetzt", "unbekannt"}
 UEBERNAHME = {"woertlich-erlaubt", "nur-zusammenfassung"}
 VERLAESSLICHKEIT = {"hoch", "mittel", "niedrig"}
 OHNE_KOPF = {"README.md", "nachrecherche.md"}

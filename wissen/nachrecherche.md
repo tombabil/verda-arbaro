@@ -689,7 +689,7 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 - Kohlenstoffvorräte je Waldtyp und Alter für Thüringen; Auenböden und Pelosole; Erholung verdichteter Böden auf Muschelkalk.
 - Frei, aber nicht abrufbar gewesen: Meißner u. a. 2012, Schulze u. a. 2022, Soimakallio u. a. 2022. Bezahlschranke: Knohl u. a. 2003, Herbst u. a. 2015, Luyssaert u. a. 2008, Gundersen u. a. 2021.
 - Widersprüche: Wasserspeicher an der Messstation Hainich (67 mm) gegen gemessenen Entzug (85–179 mm); Kohlenstoffsenke alter Wälder; Substitutionsfaktoren für Holzprodukte.
-- Aufräumen: Zwei Steckbriefe für dieselbe Quelle (`reif-2014-waldkalkung` und `reif-2014-waldkalkung-naturschutz`) zusammenlegen; Interzeption und Sickerung mit dem Bereich Wasser und Landschaft abgleichen; in `co2-klimaschutzprojekte.md` und `energieholz-hackschnitzel.md` auf die neuen Belege verweisen.
+- Aufräumen: Interzeption und Sickerung mit dem Bereich Wasser und Landschaft abgleichen; in `co2-klimaschutzprojekte.md` und `energieholz-hackschnitzel.md` auf die neuen Belege verweisen.
 
 ## Aus den Praxisstimmen (20.12.2026)
 
@@ -756,3 +756,9 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 - Widerspruch aufnehmen: Betriebsergebnis des Lübecker Stadtwalds 2011 (Fallbeispiel gegen Landesrechnungshof).
 - Restliste: 187 Behauptungen sind noch ungeprüft. Nicht prüfbar blieben neun, unter anderem Umsetzkosten und Mindestmengen beim Harvester.
 - Thüringer Datenlücken: Wirkung der Bekämpfungspflicht 2018–2024, Befall an den Rändern von Nutzungsverzichtsflächen, Brandverhalten auf Käferflächen, gemessene Rehdichten.
+
+## Stand der Nachführung (20.12.2026)
+
+- Erledigt: die im Faktencheck gemeldeten Fehler der Wissensbasis (unter anderem Schwärmbeginn des Buchdruckers, Baumwanderungsgeschwindigkeit, Erstattung Possen, Abschussfrage beim Wolf, Gassenabstand als Förderschwerpunkt, Biber-Synthese), die doppelten Steckbriefe zur Waldkalkung, die Kennzahlen zum Streckenaufbau von Muffel- und Damwild und zum Terminaltriebverbiss Thüringen, die erweiterten Lizenzwerte.
+- Noch offen: Abgleichzeilen in den Einträgen der Praxisstimmen nachführen; Possen-Angabe im Faktencheck-Eintrag zu Schutz und Recht; doppelte Steckbriefe zur Drucksache 8/2329; Abendsegler-Zeitraum in der Tabelle der Waldlaute; Wortlaut des Thüringer Jagdgesetzes zur Jagdgenossenschaft am amtlichen Text; Entscheidung, ob Texte unter MIT- oder Apache-Lizenz wörtlich übernommen werden dürfen.
+- Für das Ereignismodul: Der Schwärmbeginn des Buchdruckers hängt an Temperatur und Wärmesumme, nicht an der Tageslänge.
