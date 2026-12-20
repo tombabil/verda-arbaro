@@ -1,0 +1,106 @@
+---
+titel: Wasserhaushalt von Waldstandorten – Bodenwasserspeicher, Trockenstressmaße, Interzeption, Sickerung und Zuwachs
+thema: boden
+status: belegt
+stand: 2026-12-20
+geltung: Deutschland (BZE-II-Modellierung, Intensivmonitoring Nordwestdeutschland, Lysimeter Brandenburg); Thüringer Messnetz und Hainich im Detail
+quellen: [wellbrock-2016-bze2-thuenen-report-43, ffk-gotha-2026-bodenfeuchte-august, ahrends-2013-interzeption-bestandesstruktur, loesch-2024-kiefernumbau-sickerwasser, natkhin-2022-tiefenversickerung-britz, klinck-2012-stoffaustraege-sickerwasser, weis-2023-standortsfaktor-wasserhaushalt-ffb224, weis-2022-wasserversorgung-klimawandel, albert-schmidt-2010-standort-leistung, kraemer-2010-hainich-bodenwasser, kohlhepp-2017-hainich-grundwasser, herbst-2014-bewirtschaftung-buche-egu, pohl-2026-duerre-2018-2022-jahrringe, brandl-2014-standortsindex-fichte-bayern, schadauer-1999-oberhoehenbonitaet-fichte]
+---
+
+# Wasserhaushalt von Waldstandorten
+
+Wie viel Wasser ein Baum bekommt, hängt vom Niederschlag, von dem, was die Krone abfängt (Interzeption), vom Speicher des Bodens und von der Verdunstung ab. Der Boden selbst ist in `waldboeden-thueringen.md` beschrieben, die Wirkung von Exposition und Hangposition in `../waldbau/standort-aus-dem-relief.md`.
+
+## Kurzfassung
+
+- **Trockenstressmaße:** Gebräuchlich sind die relative Bodenwasserverfügbarkeit (REW, Schwelle 40 %) und die Transpirationsdifferenz (Median über 50 mm je 100 Tage gilt als mäßig trocken). An etwa 20 % der BZE-Punkte fiel die REW 1981–2010 in mindestens jedem zweiten Jahr unter 40 %, gehäuft unter anderem in Thüringen [wellbrock-2016-bze2-thuenen-report-43, S. I-368–370].
+- **Was das Wachstum am besten erklärt:** Transpirationsbasierte Maße erklären 85–89 % der Varianz der maximalen Baumhöhe, die REW nur 59 % [weis-2023-standortsfaktor-wasserhaushalt-ffb224, Kap. 7, S. 85].
+- **Interzeption:** Fichte fängt im Mittel 304 mm/a ab, Buche 188, Kiefer 167, Eiche 149 (Nordwestdeutschland, 937 mm Niederschlag) [ahrends-2013-interzeption-bestandesstruktur, Tab. 2]. Bei sonst gleichen Bedingungen liegt die Fichte etwa 48 mm über der Buche [ebenda, Tab. 6].
+- **Sickerung:** Unter Buche versickert mehr als unter Nadelholz; gemessen 72 gegen 10 mm/a (Lysimeter Britz, Sand) [natkhin-2022-tiefenversickerung-britz, Tab. 1], modelliert 310 gegen 190 mm/a (Elze) [loesch-2024-kiefernumbau-sickerwasser, Tab. 1].
+- **Hainich:** Im Laubmischwald 20–41 % Interzeption; im Sommer 2006 entzogen die Bäume 85–179 mm aus dem ganzen Profil [kraemer-2010-hainich-bodenwasser, Tab. 2.3, PDF-S. 67].
+
+## Grundlagen
+
+**Begriffe.**
+- *REW (relative extractable water):* aktueller pflanzenverfügbarer Bodenwasservorrat in Prozent der nFK. Unter 40 % schließen Bäume nach Bréda & Granier (1996) ihre Spaltöffnungen zunehmend [wellbrock-2016-bze2-thuenen-report-43, S. I-370].
+- *Transpirationsdifferenz:* potenzielle minus tatsächliche Transpiration, in mm je Vegetationszeit oder je 100 Tage. Über 50 mm je 100 Tage (Median) gilt nach Falk et al. (2008) als mäßig trocken und für Fichtenreinbestände ungeeignet [wellbrock-2016-bze2-thuenen-report-43, S. I-369].
+- *T/Tp:* Verhältnis tatsächlicher zu potenzieller Transpiration; Phasen mit T/Tp unter 0,8 gelten im WHH-KW-Projekt als Trockenstress [weis-2023-standortsfaktor-wasserhaushalt-ffb224, Kap. 11].
+- Das Thüringer Messnetz bewertet Bodenfeuchte in Prozent der nFK: nass über 100 %, normal 40–100 %, trocken 20–40 %, sehr trocken unter 20 % [ffk-gotha-2026-bodenfeuchte-august, S. 4].
+
+**Modellierung für ganz Deutschland.** Für alle BZE-II-Punkte wurde der Wasserhaushalt 1981–2010 mit LWF-Brook90 für einen Standardbestand gerechnet [wellbrock-2016-bze2-thuenen-report-43, S. I-368–370]:
+- Evapotranspiration in der Vegetationszeit an rund 85 % der Punkte 300–500 mm.
+- Transpirationsdifferenz über 50 mm je 100 Tage an etwa 40 % der Punkte; in Südbrandenburg 70–100 mm, im Hochgebirge unter 5 mm.
+- Sickerung meist 50–400 mm/a; an etwa 20 % der Punkte unter 100 mm/a, an 5 % keine. Sehr geringe Neubildung (unter 25 mm/a) vor allem in Brandenburg und Sachsen-Anhalt und kleinräumig in Ostthüringen.
+- REW unter 40 % mindestens einmal an etwa 70 % der Punkte, in mindestens der Hälfte der Jahre an etwa 20 %, in drei Vierteln der Jahre an 10 %.
+
+Bayern rechnet den Wasserhaushalt inzwischen flächendeckend mit LWF-Brook90 aus Klima, Hangneigung, Exposition und Bodeneinheit und bildet sieben Klassen nach T/Tp; dort wurde auf 57 % der Waldfläche die Klasse 1991–2020 trockener als 1961–1990 [weis-2022-wasserversorgung-klimawandel, S. 10].
+
+### Interzeption und Sickerung je Baumart
+
+| Größe | Fichte | Buche | Kiefer | Eiche | Beleg |
+|---|---|---|---|---|---|
+| Interzeption, Mittel gemessener Jahreswerte | 304 mm | 188 mm | 167 mm | 149 mm | [ahrends-2013-interzeption-bestandesstruktur, Tab. 2] |
+| Mehr-Interzeption gegenüber Buche bei gleichen Bedingungen | +47,8 mm | 0 | +18,3 (n. s.) | +10,4 (n. s.) | [ahrends-2013-interzeption-bestandesstruktur, Tab. 6] |
+| Tiefensickerung Lysimeter Britz 2010–2021 (674 mm/a) | – | 72 mm | 10 mm | 260 mm (junge Eiche) | [natkhin-2022-tiefenversickerung-britz, Tab. 1] |
+
+- Die Rohmittel von Ahrends et al. stammen aus unterschiedlich nassen Lagen; die Autoren warnen davor, sie direkt zu vergleichen [ahrends-2013-interzeption-bestandesstruktur, S. 43]. Stammabfluss ist nur bei Buche berücksichtigt.
+- Elze (Sand, 645 mm/a, modelliert und kalibriert): Kiefer 90 Jahre Interzeption 29 %, Sickerung 190 mm; Buche 30 Jahre Interzeption 15 %, Sickerung 310 mm (+63 %). Kiefer mit Douglasie darunter versickert 9 % weniger als die reine Kiefer (Wibbese) [loesch-2024-kiefernumbau-sickerwasser, Tab. 1].
+- Im Dürrejahr 2019 sickerte unter allen älteren Lysimeterbeständen in Britz nichts [natkhin-2022-tiefenversickerung-britz, Tab. 1].
+- Buche auf Muschelkalk im Göttinger Wald (dem Hainich standörtlich ähnlich): Sickerwasser in 100 cm 1994–2009 zwischen 170 und 325 mm/a, im Mittel rund 235 mm/a (eigene Rechnung aus der Tabelle) [klinck-2012-stoffaustraege-sickerwasser, Tab. 11.1].
+- Im Hainich lag die Interzeption im Laubmischwald bei 20–41 % [kraemer-2010-hainich-bodenwasser, Tab. 2.3]. Der ungenutzte Hainich verdunstete 549 mm/a, der bewirtschaftete Buchenwald Leinefelde 504 mm/a, vermutlich wegen höherer Interzeption im dichteren Kronendach des ungenutzten Bestands [herbst-2014-bewirtschaftung-buche-egu].
+- Nach der Räumung der Fichtenfläche Großer Eisenberg (Juni 2026) stieg die gemessene Bodenfeuchte deutlich [ffk-gotha-2026-bodenfeuchte-august, S. 7].
+
+### Zuwachs und Wasserverfügbarkeit
+
+- **Jahrringe der BZE II:** Wasserkovariablen erklären 48 % (Eiche) bis 100 % (Fichte) der erklärten Varianz. Die Buche hängt am stärksten vom Bodenwasser ab, die Eiche von tieferen Schichten (30–90 cm), die Kiefer vom Niederschlag, die Tanne zeigt ein Temperatursignal [wellbrock-2016-bze2-thuenen-report-43, S. I-375–377].
+- **Schwellen:** Kiefer in Brandenburg: Der Durchmesserzuwachs sinkt unter 60 % REW (0–50 cm) und stoppt unter 40 % [wellbrock-2016-bze2-thuenen-report-43, S. I-378]. Junge Eichen im Lysimeter: 3,5 mm Zuwachs ohne Trockenstress gegen 1,5 mm nach 75 Tagen unter 50 % REW [ebenda, Tab. I-10-8, S. I-380].
+- **Höhenwachstum:** Transpirationsbasierte Trockenstressmaße erklären 84,8–88,7 % der Varianz der maximalen Baumhöhe (131.907 Bäume), Klima- und Standortswasserbilanz 74,2 %, REW 58,8 %, Bodenwasserpotenzial 44,4 % [weis-2023-standortsfaktor-wasserhaushalt-ffb224, Kap. 7, S. 85].
+- **nFK und Bonität:** Im Standort-Leistungs-Modell für ganz Deutschland steigt die Höhenbonität der Buche um etwa 0,5 m je 100 mm nFK (eigene Umrechnung des Koeffizienten); der Effekt ist klein gegenüber Temperatursumme und klimatischer Wasserbilanz [albert-schmidt-2010-standort-leistung, Tab. 3a, S. 72].
+- **Dürre 2018–2022:** Jahrringdaten zeigen Zuwachseinbrüche von 21–42 % im Jahr 2019 und große Unterschiede zwischen nahe beieinander liegenden Flächen je nach Grundwasseranschluss (siehe `../waldbau/wachstumsmodelle-ertragstafeln.md`) [pohl-2026-duerre-2018-2022-jahrringe].
+- **Harz (Sachsen-Anhalt):** Die mittlere Dauer der längsten Trockenstressphase der Fichte stieg von 3,4 Tagen (1961–1990) auf 16,7 Tage (2018–2020); auf den trockensten Standorten 2018–2020 dauerte sie bei Buche 73 und bei Eiche 71 Tage [weis-2023-standortsfaktor-wasserhaushalt-ffb224, Kap. 11, S. 146–148].
+
+### Relief und Gründigkeit getrennt?
+
+Der Relief-Eintrag konnte in der Thüringer Inventurauswertung Relief und Gründigkeit nicht trennen. Belegt ist dazu:
+- Im Hainich ist die Bodenmächtigkeit nicht mit der Hangneigung korreliert [kohlhepp-2017-hainich-grundwasser, Kap. 4.2.2]. Beide Größen tragen dort also getrennte Information.
+- Ein Modell, das beide Größen gleichzeitig mit Effektgrößen enthält, ist Schadauer (1999) für Fichte in Österreich; Brandl et al. (2014) fanden für Bayern, dass Reliefindizes modellierte Bodenwasserwerte übertreffen [schadauer-1999-oberhoehenbonitaet-fichte; brandl-2014-standortsindex-fichte-bayern]. Einzelheiten in `../waldbau/standort-aus-dem-relief.md`.
+- Das deutschlandweite Standort-Leistungs-Modell enthält die nFK, aber kein Relief [albert-schmidt-2010-standort-leistung].
+
+## Zahlen
+
+| Größe | Wert | Beleg |
+|---|---|---|
+| REW-Schwelle für Trockenstress | 40 % | [wellbrock-2016-bze2-thuenen-report-43, S. I-370] |
+| Anteil BZE-Punkte mit REW < 40 % in ≥ 50 % der Jahre | etwa 20 % | [wellbrock-2016-bze2-thuenen-report-43, S. I-370] |
+| Transpirationsdifferenz „mäßig trocken“ | > 50 mm/100 d | [wellbrock-2016-bze2-thuenen-report-43, S. I-369] |
+| Sickerung an den meisten BZE-Punkten | 50–400 mm/a | [wellbrock-2016-bze2-thuenen-report-43, S. I-369–370] |
+| Interzeption Fichte / Buche | 304 / 188 mm/a | [ahrends-2013-interzeption-bestandesstruktur, Tab. 2] |
+| Tiefensickerung Buche / Kiefer (Lysimeter) | 72 / 10 mm/a | [natkhin-2022-tiefenversickerung-britz, Tab. 1] |
+| Interzeption Hainich (Laubmischwald) | 20–41 % | [kraemer-2010-hainich-bodenwasser, Tab. 2.3] |
+| Erklärte Höhenvarianz: Transpirationsmaße / REW | 85–89 / 59 % | [weis-2023-standortsfaktor-wasserhaushalt-ffb224, S. 85] |
+| Bonitätseffekt nFK, Buche | ca. 0,5 m je 100 mm | [albert-schmidt-2010-standort-leistung, Tab. 3a] |
+
+## Streitpunkte
+
+- **Interzeption der Kiefer:** 167 mm bzw. rund 18 % des Freilandniederschlags im nordwestdeutschen Mittel (eigene Umrechnung) [ahrends-2013-interzeption-bestandesstruktur, Tab. 2], 21–30 % in 90-jährigen Beständen auf Sand [loesch-2024-kiefernumbau-sickerwasser, Tab. 1]. Interzeption hängt stark von Niederschlag, Alter und Dichte ab; Prozentwerte sind nicht übertragbar.
+- **Größe des Laubholzvorteils bei der Sickerung:** gemessen 72 gegen 10 mm/a in Britz, modelliert +63 % in Elze, im Solling nach eigener Rechnung rund 576 gegen 440 mm/a [natkhin-2022-tiefenversickerung-britz; loesch-2024-kiefernumbau-sickerwasser; klinck-2012-stoffaustraege-sickerwasser]. Die Richtung ist einheitlich, die Größe nicht.
+- **Welches Trockenmaß?** REW ist einfach zu rechnen, erklärt das Wachstum aber schlechter als transpirationsbasierte Maße [weis-2023-standortsfaktor-wasserhaushalt-ffb224, S. 85].
+
+## Bedeutung für Waldbesitzer
+
+- Der Wasserspeicher des Bodens ist auf Kalk oft der knappste Faktor. Wer Nadelholz auf flachgründigem Kalk hat, hat das höchste Trockenrisiko.
+- Laubholz lässt mehr Wasser in den Boden und ins Grundwasser als Fichte oder Kiefer; das zählt in trockenen Lagen auch für Quellen und Brunnen.
+- Thüringen veröffentlicht monatliche Bodenfeuchteberichte der Messstationen [ffk-gotha-2026-bodenfeuchte-august]; die Station Hainich ist für den Spielausschnitt die nächste.
+
+## Bedeutung für die Simulation
+
+- Eine einfache jährliche Wasserbilanz je Standort genügt (Annahme): Niederschlag minus baumartabhängige Interzeption, Speicher bis nWSK, Entzug bis zur REW-Schwelle. Die Interzeptionswerte je Baumart liegen belegt vor.
+- Als Trockenstressmaß eignet sich ein Transpirationsdefizit besser als die REW allein (belegt durch Weis et al. 2023); als einfache Ersatzgröße kann die Zahl der Tage unter 40 % REW dienen.
+- Zuwachsschwellen sind nur für Kiefer (60/40 % REW) und junge Eiche belegt; für Buche und Fichte fehlen gemessene Schwellen in freien Quellen.
+
+## Offene Fragen
+
+- Messreihen der Thüringer Messstationen in Tabellenform (Bodenwasser, Sickerung) sind frei nicht gefunden; nur Grafiken in den Monatsberichten.
+- Interzeption der Douglasie in Deutschland: nur Modellparameter, kein freier Messwert.
+- Wasseraufnahmetiefe der Bäume im Hainich (Meißner et al. 2012, Biogeosciences, frei) wurde aus technischen Gründen nicht abgerufen.
+- Gemessene REW-Schwellen des Zuwachses für Buche und Fichte.

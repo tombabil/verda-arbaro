@@ -1,0 +1,2637 @@
+[
+  {
+    "id": "bo-nfk-klasse-a",
+    "groesse": "nFK-Klasse a „äußerst gering“ (bis 90 cm Tiefe)",
+    "spanne": [
+      0,
+      50
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE II, Berg- und Hügelland",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-2, S. I-59",
+    "status": "belegt",
+    "anmerkung": "Untergrenze 0 und Obergrenze 300 sind Platzhalter; die Quelle nennt nur < 50 bzw. > 190 mm. Im Tiefland gelten doppelte Werte bis 160 cm Tiefe."
+  },
+  {
+    "id": "bo-nfk-klasse-b",
+    "groesse": "nFK-Klasse b „sehr gering“ (bis 90 cm Tiefe)",
+    "spanne": [
+      50,
+      80
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE II, Berg- und Hügelland",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-2, S. I-59",
+    "status": "belegt",
+    "anmerkung": "Im Tiefland gelten doppelte Werte bis 160 cm Tiefe."
+  },
+  {
+    "id": "bo-nfk-klasse-c",
+    "groesse": "nFK-Klasse c „gering“ (bis 90 cm Tiefe)",
+    "spanne": [
+      80,
+      90
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE II, Berg- und Hügelland",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-2, S. I-59",
+    "status": "belegt",
+    "anmerkung": "Im Tiefland gelten doppelte Werte bis 160 cm Tiefe."
+  },
+  {
+    "id": "bo-nfk-klasse-d",
+    "groesse": "nFK-Klasse d „mäßig gering“ (bis 90 cm Tiefe)",
+    "spanne": [
+      90,
+      110
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE II, Berg- und Hügelland",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-2, S. I-59",
+    "status": "belegt",
+    "anmerkung": "Im Tiefland gelten doppelte Werte bis 160 cm Tiefe."
+  },
+  {
+    "id": "bo-nfk-klasse-e",
+    "groesse": "nFK-Klasse e „mäßig“ (bis 90 cm Tiefe)",
+    "spanne": [
+      110,
+      130
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE II, Berg- und Hügelland",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-2, S. I-59",
+    "status": "belegt",
+    "anmerkung": "Im Tiefland gelten doppelte Werte bis 160 cm Tiefe."
+  },
+  {
+    "id": "bo-nfk-klasse-f",
+    "groesse": "nFK-Klasse f „leicht erhöht“ (bis 90 cm Tiefe)",
+    "spanne": [
+      130,
+      150
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE II, Berg- und Hügelland",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-2, S. I-59",
+    "status": "belegt",
+    "anmerkung": "Im Tiefland gelten doppelte Werte bis 160 cm Tiefe."
+  },
+  {
+    "id": "bo-nfk-klasse-g",
+    "groesse": "nFK-Klasse g „erhöht“ (bis 90 cm Tiefe)",
+    "spanne": [
+      150,
+      170
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE II, Berg- und Hügelland",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-2, S. I-59",
+    "status": "belegt",
+    "anmerkung": "Im Tiefland gelten doppelte Werte bis 160 cm Tiefe."
+  },
+  {
+    "id": "bo-nfk-klasse-h",
+    "groesse": "nFK-Klasse h „hoch“ (bis 90 cm Tiefe)",
+    "spanne": [
+      170,
+      190
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE II, Berg- und Hügelland",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-2, S. I-59",
+    "status": "belegt",
+    "anmerkung": "Im Tiefland gelten doppelte Werte bis 160 cm Tiefe."
+  },
+  {
+    "id": "bo-nfk-klasse-i",
+    "groesse": "nFK-Klasse i „sehr hoch“ (bis 90 cm Tiefe)",
+    "spanne": [
+      190,
+      300
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE II, Berg- und Hügelland",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-2, S. I-59",
+    "status": "belegt",
+    "anmerkung": "Untergrenze 0 und Obergrenze 300 sind Platzhalter; die Quelle nennt nur < 50 bzw. > 190 mm. Im Tiefland gelten doppelte Werte bis 160 cm Tiefe."
+  },
+  {
+    "id": "bo-karbonat-anteil-punkte",
+    "groesse": "Anteil der BZE-Punkte auf Böden aus verwittertem Karbonatgestein",
+    "wert": 9,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-5, S. I-61",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-karbonat-ton",
+    "groesse": "Tongehalt 0–30 cm, Böden aus verwittertem Karbonatgestein",
+    "wert": 30.8,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-5, S. I-61",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-karbonat-skelett",
+    "groesse": "Skelettgehalt 0–30 cm, Böden aus verwittertem Karbonatgestein",
+    "wert": 17.0,
+    "einheit": "Masse-%",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-5, S. I-61",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-karbonat-ph",
+    "groesse": "pH(KCl) 0–30 cm, Böden aus verwittertem Karbonatgestein",
+    "wert": 5.87,
+    "einheit": "pH",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-5, S. I-61",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-karbonat-bs",
+    "groesse": "Basensättigung 0–30 cm, Böden aus verwittertem Karbonatgestein",
+    "wert": 89.6,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-5, S. I-61",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-karbonat-cn",
+    "groesse": "C/N-Verhältnis 0–30 cm, Böden aus verwittertem Karbonatgestein",
+    "wert": 13.5,
+    "einheit": "1",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-5, S. I-61",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-basenarm-fest-anteil",
+    "groesse": "Anteil der BZE-Punkte auf basenarmem Festgestein",
+    "wert": 42,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-5, S. I-61",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-basenarm-fest-ph",
+    "groesse": "pH(KCl) 0–30 cm, basenarmes Festgestein",
+    "wert": 3.7,
+    "einheit": "pH",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-5, S. I-61",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-basenarm-fest-bs",
+    "groesse": "Basensättigung 0–30 cm, basenarmes Festgestein",
+    "wert": 18.0,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-5, S. I-61",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-basenarm-fest-skelett",
+    "groesse": "Skelettgehalt 0–30 cm, basenarmes Festgestein",
+    "wert": 18.0,
+    "einheit": "Masse-%",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-5, S. I-61",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-basenarm-fest-cn",
+    "groesse": "C/N-Verhältnis 0–30 cm, basenarmes Festgestein",
+    "wert": 18.5,
+    "einheit": "1",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-5, S. I-61",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-rendzina-ton",
+    "groesse": "Tongehalt 0–30 cm, Rendzinen (n = 84)",
+    "wert": 34.9,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-8, S. I-66",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-rendzina-skelett",
+    "groesse": "Skelettgehalt 0–30 cm, Rendzinen",
+    "wert": 23.6,
+    "einheit": "Masse-%",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-8, S. I-66",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-rendzina-trd",
+    "groesse": "Trockenrohdichte Feinboden 0–30 cm, Rendzinen",
+    "wert": 0.86,
+    "einheit": "g/cm³",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-8, S. I-66",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-rendzina-ph",
+    "groesse": "pH(KCl) 0–30 cm, Rendzinen",
+    "wert": 6.69,
+    "einheit": "pH",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-8, S. I-66",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-rendzina-bs",
+    "groesse": "Basensättigung 0–30 cm, Rendzinen",
+    "wert": 99.4,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-8, S. I-66",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-rendzina-cn",
+    "groesse": "C/N-Verhältnis 0–30 cm, Rendzinen",
+    "wert": 14.2,
+    "einheit": "1",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-8, S. I-66",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-terra-calcis-bs",
+    "groesse": "Basensättigung 0–30 cm, Terrae calcis (Terra fusca/rossa)",
+    "wert": 92.3,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-7, S. I-65",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-terra-calcis-ph",
+    "groesse": "pH(KCl) 0–30 cm, Terrae calcis",
+    "wert": 5.68,
+    "einheit": "pH",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-7, S. I-65",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-terra-calcis-ton",
+    "groesse": "Tongehalt 0–30 cm, Terrae calcis",
+    "wert": 29.9,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-7, S. I-65",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-braunerde-anteil",
+    "groesse": "Anteil Braunerden an den BZE-Punkten",
+    "wert": 55,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-7, S. I-65",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-braunerde-bs",
+    "groesse": "Basensättigung 0–30 cm, Braunerden gesamt",
+    "wert": 23,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-7, S. I-65",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-braunerde-ph",
+    "groesse": "pH(KCl) 0–30 cm, Braunerden gesamt",
+    "wert": 3.86,
+    "einheit": "pH",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-7, S. I-65",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-braunerde-basenarm-bs",
+    "groesse": "Basensättigung 0–30 cm, basenarme Braunerden",
+    "wert": 16.2,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-8, S. I-66",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-braunerde-basenreich-bs",
+    "groesse": "Basensättigung 0–30 cm, basenreiche Braunerden",
+    "wert": 41.5,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-8, S. I-66",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-braunerde-basenarm-anteil",
+    "groesse": "Anteil basenarmer Braunerden an allen Braunerden",
+    "wert": 73,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-66",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-podsol-bs",
+    "groesse": "Basensättigung 0–30 cm, Podsole",
+    "wert": 15.1,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-7, S. I-65",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-podsol-ph",
+    "groesse": "pH(KCl) 0–30 cm, Podsole",
+    "wert": 3.55,
+    "einheit": "pH",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-7, S. I-65",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-podsol-cn",
+    "groesse": "C/N-Verhältnis 0–30 cm, Podsole",
+    "wert": 27.5,
+    "einheit": "1",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-7, S. I-65",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-stauwasser-anteil",
+    "groesse": "Anteil Stauwasserböden an den BZE-Punkten",
+    "wert": 11,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-3-7, S. I-65",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-wurzeltiefe-median",
+    "groesse": "Effektive Durchwurzelungstiefe, Median aller Bestandestypen",
+    "wert": 60,
+    "einheit": "cm",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-362",
+    "status": "belegt",
+    "anmerkung": "Auf Kalkverwitterungsböden geringer (ohne Zahl)."
+  },
+  {
+    "id": "bo-td-maessig-trocken-schwelle",
+    "groesse": "Transpirationsdifferenz (Median) ab der ein Standort als mäßig trocken gilt",
+    "wert": 50,
+    "einheit": "mm je 100 Tage",
+    "bezugsjahr": 2010,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-368–370",
+    "status": "belegt",
+    "anmerkung": "Schwelle nach Falk et al. 2008; dort für Fichtenreinbestände ungeeignet."
+  },
+  {
+    "id": "bo-td-anteil-ueber-50",
+    "groesse": "Anteil BZE-Punkte mit Transpirationsdifferenz über 50 mm/100 d (Median 1981–2010)",
+    "wert": 40,
+    "einheit": "%",
+    "bezugsjahr": 2010,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-368–370",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-rew-schwelle",
+    "groesse": "Schwelle der relativen Bodenwasserverfügbarkeit (REW) für Trockenstress",
+    "wert": 40,
+    "einheit": "%",
+    "bezugsjahr": 2010,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-368–370",
+    "status": "belegt",
+    "anmerkung": "Nach Bréda & Granier 1996."
+  },
+  {
+    "id": "bo-rew-unter-40-halbe-jahre",
+    "groesse": "Anteil BZE-Punkte mit REW < 40 % in mindestens der Hälfte der Jahre 1981–2010",
+    "wert": 20,
+    "einheit": "%",
+    "bezugsjahr": 2010,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-368–370",
+    "status": "belegt",
+    "anmerkung": "Gehäuft in Teilen Brandenburgs, Thüringens und Sachsen-Anhalts und auf flachgründigen Bergstandorten."
+  },
+  {
+    "id": "bo-rew-unter-40-dreiviertel",
+    "groesse": "Anteil BZE-Punkte mit REW < 40 % in drei Vierteln der Jahre",
+    "wert": 10,
+    "einheit": "%",
+    "bezugsjahr": 2010,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-368–370",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-rew-unter-40-einmal",
+    "groesse": "Anteil BZE-Punkte mit REW < 40 % mindestens einmal 1981–2010",
+    "wert": 70,
+    "einheit": "%",
+    "bezugsjahr": 2010,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-368–370",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-sickerung-spanne",
+    "groesse": "Sickerung (Grundwasserneubildung) an den meisten BZE-Punkten",
+    "spanne": [
+      50,
+      400
+    ],
+    "einheit": "mm/a",
+    "bezugsjahr": 2010,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-368–370",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-sickerung-unter-100",
+    "groesse": "Anteil BZE-Punkte mit Sickerung unter 100 mm/a",
+    "wert": 20,
+    "einheit": "%",
+    "bezugsjahr": 2010,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-368–370",
+    "status": "belegt",
+    "anmerkung": "5 % ohne Sickerung; unter 25 mm/a u. a. kleinräumig in Ostthüringen."
+  },
+  {
+    "id": "bo-et-vegzeit",
+    "groesse": "Evapotranspiration in der Vegetationszeit an rund 85 % der BZE-Punkte",
+    "spanne": [
+      300,
+      500
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2010,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-368–370",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-kiefer-rew-zuwachs-bremse",
+    "groesse": "REW (0–50 cm), unter der der Durchmesserzuwachs der Kiefer abnimmt",
+    "wert": 60,
+    "einheit": "%",
+    "bezugsjahr": 2010,
+    "geltung": "Brandenburg, Kiefer",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-378",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-kiefer-rew-zuwachs-stopp",
+    "groesse": "REW (0–50 cm), unter der der Durchmesserzuwachs der Kiefer stoppt",
+    "wert": 40,
+    "einheit": "%",
+    "bezugsjahr": 2010,
+    "geltung": "Brandenburg, Kiefer",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-378",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-eiche-lysimeter-kontrolle",
+    "groesse": "Durchmesserzuwachs junger Eichen, Lysimeter-Kontrolle (0 Tage < 50 % REW)",
+    "wert": 3.5,
+    "einheit": "mm",
+    "geltung": "Lysimeterversuch, junge Eichen",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-10-8, S. I-380",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-eiche-lysimeter-trocken",
+    "groesse": "Durchmesserzuwachs junger Eichen, Trockenvariante (75 Tage < 50 % REW)",
+    "wert": 1.5,
+    "einheit": "mm",
+    "geltung": "Lysimeterversuch, junge Eichen",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "Tab. I-10-8, S. I-380",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-jahrring-varianz-fichte",
+    "groesse": "Erklärte Varianz des Jahrringzuwachses, Fichte (Boosted Regression Trees)",
+    "wert": 19.3,
+    "einheit": "%",
+    "geltung": "Deutschland, BZE-II-Jahrringstichprobe",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-375",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-jahrring-varianz-buche",
+    "groesse": "Erklärte Varianz des Jahrringzuwachses, Buche (Boosted Regression Trees)",
+    "wert": 35.1,
+    "einheit": "%",
+    "geltung": "Deutschland, BZE-II-Jahrringstichprobe",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-375",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-jahrring-varianz-kiefer",
+    "groesse": "Erklärte Varianz des Jahrringzuwachses, Kiefer (Boosted Regression Trees)",
+    "wert": 37.1,
+    "einheit": "%",
+    "geltung": "Deutschland, BZE-II-Jahrringstichprobe",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-375",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-jahrring-varianz-tanne",
+    "groesse": "Erklärte Varianz des Jahrringzuwachses, Tanne (Boosted Regression Trees)",
+    "wert": 26.0,
+    "einheit": "%",
+    "geltung": "Deutschland, BZE-II-Jahrringstichprobe",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-375",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-jahrring-varianz-eiche",
+    "groesse": "Erklärte Varianz des Jahrringzuwachses, Eiche (Boosted Regression Trees)",
+    "wert": 61.6,
+    "einheit": "%",
+    "geltung": "Deutschland, BZE-II-Jahrringstichprobe",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-375",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-clnut-n-mittel",
+    "groesse": "Critical Load Nährstoff-Stickstoff, Mittel (modifizierte Methode)",
+    "wert": 17,
+    "einheit": "kg N/ha/a",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-173–175",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-cl-n-empirisch",
+    "groesse": "Empirische Critical Loads für Stickstoff, Wälder",
+    "spanne": [
+      5,
+      15
+    ],
+    "einheit": "kg N/ha/a",
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-173–175",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-cl-ueberschreitung-2007",
+    "groesse": "Anteil BZE-Punkte mit Überschreitung des CLnut(N) 2007",
+    "wert": 59,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-173–175",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-cl-ueberschreitung-2015",
+    "groesse": "Anteil BZE-Punkte mit Überschreitung des CLnut(N) 2015",
+    "wert": 52,
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-173–175",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-cl-ueberschreitung-kiefer-2015",
+    "groesse": "Anteil Kiefernreinbestände mit CL-Überschreitung 2015",
+    "wert": 90,
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-173–175",
+    "status": "belegt",
+    "anmerkung": "1990: 100 %, 2007: 93 %."
+  },
+  {
+    "id": "bo-cl-ueberschreitung-buche-eiche-2015",
+    "groesse": "Anteil Buchen- und Eichenbestände mit CL-Überschreitung 2015",
+    "spanne": [
+      35,
+      40
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-173–175",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-n-aufnahme-bestand",
+    "groesse": "Mittlere N-Aufnahme in den Bestand (Zuwachs)",
+    "wert": 5.6,
+    "einheit": "kg N/ha/a",
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-171",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-kalkung-dosis",
+    "groesse": "Übliche Dosis der Bodenschutzkalkung (meist dolomitisch)",
+    "spanne": [
+      2,
+      5
+    ],
+    "einheit": "t/ha",
+    "geltung": "Deutschland",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-122",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-kalkung-ziel-bs",
+    "groesse": "Ziel-Basensättigung der Bodenschutzkalkung",
+    "spanne": [
+      15,
+      20
+    ],
+    "einheit": "%",
+    "geltung": "Deutschland",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-122–123",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-boden-c-mittel",
+    "groesse": "Bodenkohlenstoff (Humusauflage + 0–90 cm), Mittel",
+    "wert": 117.1,
+    "einheit": "t C/ha",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-183",
+    "status": "belegt",
+    "anmerkung": "Verteilung: 18 % Auflage, 59 % 0–30 cm, 18 % 30–60 cm, 9 % 60–90 cm (Rundungswerte der Quelle). 46 % der Standorte unter 100 t C/ha, vor allem flachgründige."
+  },
+  {
+    "id": "bo-boden-c-aenderung",
+    "groesse": "Änderung des Bodenkohlenstoffs BZE I → BZE II",
+    "wert": 0.75,
+    "einheit": "t C/ha/a",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-185",
+    "status": "belegt",
+    "anmerkung": "± 0,09 t C/ha/a; rund 11,3 t C/ha in 15 Jahren."
+  },
+  {
+    "id": "bo-auflage-c-karbonat",
+    "groesse": "Kohlenstoff in der Humusauflage, Substrat Karbonatgestein",
+    "wert": 6.2,
+    "einheit": "t C/ha",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-193",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-auflage-c-basenarm-locker",
+    "groesse": "Kohlenstoff in der Humusauflage, basenarmes Lockergestein",
+    "wert": 29.6,
+    "einheit": "t C/ha",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-193",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-mineralboden-c-0-30",
+    "groesse": "Kohlenstoff im Mineralboden 0–30 cm nach Substrat (basenarmes Festgestein bis Alpen)",
+    "spanne": [
+      60.9,
+      110.9
+    ],
+    "einheit": "t C/ha",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-193",
+    "status": "belegt",
+    "anmerkung": "Moore 216,6 t C/ha."
+  },
+  {
+    "id": "bo-auflage-c-bestandestyp",
+    "groesse": "Kohlenstoff in der Humusauflage nach Bestandestyp (sonstiges Laubholz bis Kiefer)",
+    "spanne": [
+      7.8,
+      31.4
+    ],
+    "einheit": "t C/ha",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-191",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-kalkung-auflage-c",
+    "groesse": "Änderung des Auflage-Kohlenstoffs auf gekalkten Standorten",
+    "wert": -0.19,
+    "einheit": "t C/ha/a",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, BZE-II-Punkte",
+    "quelle": "wellbrock-2016-bze2-thuenen-report-43",
+    "fundstelle": "S. I-205",
+    "status": "belegt",
+    "anmerkung": "Der Mineralboden gewinnt; Profiländerung gekalkt etwa +9 %, ungekalkt etwa +6 % (S. I-205–207)."
+  },
+  {
+    "id": "bo-ci17-biomasse-c",
+    "groesse": "Kohlenstoffvorrat lebende Bäume (ober- und unterirdisch)",
+    "wert": 113.7,
+    "einheit": "t C/ha",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland, Kohlenstoffinventur 2017",
+    "quelle": "riedel-2019-kohlenstoffinventur-2017",
+    "fundstelle": "S. 14",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-ci17-totholz-c",
+    "groesse": "Kohlenstoffvorrat Totholz",
+    "wert": 3.1,
+    "einheit": "t C/ha",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland, Kohlenstoffinventur 2017",
+    "quelle": "riedel-2019-kohlenstoffinventur-2017",
+    "fundstelle": "S. 14–15",
+    "status": "belegt",
+    "anmerkung": "33,6 Mio. t C insgesamt; Zunahme 0,08 t C/ha/a."
+  },
+  {
+    "id": "bo-ci17-senke-biomasse",
+    "groesse": "Kohlenstoffbindung lebende Biomasse 2012–2017",
+    "wert": 1.1,
+    "einheit": "t C/ha/a",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland, Kohlenstoffinventur 2017",
+    "quelle": "riedel-2019-kohlenstoffinventur-2017",
+    "fundstelle": "S. 14–15",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-ci17-senke-holzboden",
+    "groesse": "Kohlenstoffbindung auf verbleibender Waldfläche 2012–2017",
+    "wert": 1.15,
+    "einheit": "t C/ha/a",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland, Kohlenstoffinventur 2017",
+    "quelle": "riedel-2019-kohlenstoffinventur-2017",
+    "fundstelle": "S. 17",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-ci17-senke-ak2",
+    "groesse": "Kohlenstoffbindung in Altersklasse II (21–40 Jahre)",
+    "wert": 4.43,
+    "einheit": "t C/ha/a",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland, Kohlenstoffinventur 2017",
+    "quelle": "riedel-2019-kohlenstoffinventur-2017",
+    "fundstelle": "S. 15",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-ci17-senke-kleinprivatwald",
+    "groesse": "Kohlenstoffbindung im Kleinprivatwald bis 20 ha",
+    "wert": 1.5,
+    "einheit": "t C/ha/a",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland, Kohlenstoffinventur 2017",
+    "quelle": "riedel-2019-kohlenstoffinventur-2017",
+    "fundstelle": "S. 17",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-ci17-aufforstung",
+    "groesse": "Kohlenstoffbindung Erstaufforstung, erste 20 Jahre",
+    "wert": 3.64,
+    "einheit": "t C/ha/a",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland, Kohlenstoffinventur 2017",
+    "quelle": "riedel-2019-kohlenstoffinventur-2017",
+    "fundstelle": "S. 17",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-ci17-co2-faktor",
+    "groesse": "Umrechnungsfaktor Kohlenstoff → CO2",
+    "wert": 3.66,
+    "einheit": "t CO2/t C",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland, Kohlenstoffinventur 2017",
+    "quelle": "riedel-2019-kohlenstoffinventur-2017",
+    "fundstelle": "S. 15",
+    "status": "belegt",
+    "anmerkung": "Schluhe et al. 2018 verwenden 3,67 (44/12)."
+  },
+  {
+    "id": "bo-ci17-anteil-alt",
+    "groesse": "Anteil des C-Vorrats in Beständen über 120 Jahre",
+    "wert": 21,
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland, Kohlenstoffinventur 2017",
+    "quelle": "riedel-2019-kohlenstoffinventur-2017",
+    "fundstelle": "S. 15",
+    "status": "belegt",
+    "anmerkung": "1–60 Jahre 31 %, 61–120 Jahre 48 %."
+  },
+  {
+    "id": "bo-bwi22-biomasse-c",
+    "groesse": "Kohlenstoffvorrat lebende Bäume",
+    "wert": 108,
+    "einheit": "t C/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland, BWI 2022",
+    "quelle": "bmel-2024-bwi4-broschuere",
+    "fundstelle": "PDF-S. 7",
+    "status": "belegt",
+    "anmerkung": "1.184 Mio. t C; Totholz 46,1 Mio. t C."
+  },
+  {
+    "id": "bo-bwi22-c-verlust",
+    "groesse": "Abnahme des Kohlenstoffvorrats lebender Bäume 2017–2022",
+    "wert": 41.5,
+    "einheit": "Mio. t C",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland, BWI 2022",
+    "quelle": "bmel-2024-bwi4-broschuere",
+    "fundstelle": "PDF-S. 7",
+    "status": "belegt",
+    "anmerkung": "Minus 3 %; der Wald war in dieser Periode eine Kohlenstoffquelle."
+  },
+  {
+    "id": "bo-raumdichte-buche",
+    "groesse": "Raumdichte Buche",
+    "wert": 0.5543,
+    "einheit": "t Trockenmasse/m³",
+    "geltung": "Deutschland, Baumartengruppe",
+    "quelle": "schluhe-2018-klimarechner-forstbetriebe",
+    "fundstelle": "Tab. 1, S. 71",
+    "status": "belegt",
+    "anmerkung": "Nach Knigge & Schulz 1966 und Pretzsch 2009; bezogen auf Derbholzvolumen."
+  },
+  {
+    "id": "bo-raumdichte-eiche",
+    "groesse": "Raumdichte Eiche",
+    "wert": 0.5611,
+    "einheit": "t Trockenmasse/m³",
+    "geltung": "Deutschland, Baumartengruppe",
+    "quelle": "schluhe-2018-klimarechner-forstbetriebe",
+    "fundstelle": "Tab. 1, S. 71",
+    "status": "belegt",
+    "anmerkung": "Nach Knigge & Schulz 1966 und Pretzsch 2009; bezogen auf Derbholzvolumen."
+  },
+  {
+    "id": "bo-raumdichte-alh",
+    "groesse": "Raumdichte Ahorn, Esche, Ulme (ALh)",
+    "wert": 0.5473,
+    "einheit": "t Trockenmasse/m³",
+    "geltung": "Deutschland, Baumartengruppe",
+    "quelle": "schluhe-2018-klimarechner-forstbetriebe",
+    "fundstelle": "Tab. 1, S. 71",
+    "status": "belegt",
+    "anmerkung": "Nach Knigge & Schulz 1966 und Pretzsch 2009; bezogen auf Derbholzvolumen."
+  },
+  {
+    "id": "bo-raumdichte-aln",
+    "groesse": "Raumdichte Erle, Pappel, Weide (ALn)",
+    "wert": 0.4556,
+    "einheit": "t Trockenmasse/m³",
+    "geltung": "Deutschland, Baumartengruppe",
+    "quelle": "schluhe-2018-klimarechner-forstbetriebe",
+    "fundstelle": "Tab. 1, S. 71",
+    "status": "belegt",
+    "anmerkung": "Nach Knigge & Schulz 1966 und Pretzsch 2009; bezogen auf Derbholzvolumen."
+  },
+  {
+    "id": "bo-raumdichte-fichte",
+    "groesse": "Raumdichte Fichte",
+    "wert": 0.3771,
+    "einheit": "t Trockenmasse/m³",
+    "geltung": "Deutschland, Baumartengruppe",
+    "quelle": "schluhe-2018-klimarechner-forstbetriebe",
+    "fundstelle": "Tab. 1, S. 71",
+    "status": "belegt",
+    "anmerkung": "Nach Knigge & Schulz 1966 und Pretzsch 2009; bezogen auf Derbholzvolumen."
+  },
+  {
+    "id": "bo-raumdichte-kiefer",
+    "groesse": "Raumdichte Kiefer",
+    "wert": 0.4307,
+    "einheit": "t Trockenmasse/m³",
+    "geltung": "Deutschland, Baumartengruppe",
+    "quelle": "schluhe-2018-klimarechner-forstbetriebe",
+    "fundstelle": "Tab. 1, S. 71",
+    "status": "belegt",
+    "anmerkung": "Nach Knigge & Schulz 1966 und Pretzsch 2009; bezogen auf Derbholzvolumen."
+  },
+  {
+    "id": "bo-raumdichte-laerche",
+    "groesse": "Raumdichte Lärche",
+    "wert": 0.4873,
+    "einheit": "t Trockenmasse/m³",
+    "geltung": "Deutschland, Baumartengruppe",
+    "quelle": "schluhe-2018-klimarechner-forstbetriebe",
+    "fundstelle": "Tab. 1, S. 71",
+    "status": "belegt",
+    "anmerkung": "Nach Knigge & Schulz 1966 und Pretzsch 2009; bezogen auf Derbholzvolumen."
+  },
+  {
+    "id": "bo-raumdichte-douglasie",
+    "groesse": "Raumdichte Douglasie",
+    "wert": 0.4124,
+    "einheit": "t Trockenmasse/m³",
+    "geltung": "Deutschland, Baumartengruppe",
+    "quelle": "schluhe-2018-klimarechner-forstbetriebe",
+    "fundstelle": "Tab. 1, S. 71",
+    "status": "belegt",
+    "anmerkung": "Nach Knigge & Schulz 1966 und Pretzsch 2009; bezogen auf Derbholzvolumen."
+  },
+  {
+    "id": "bo-c-anteil-trockenmasse",
+    "groesse": "Kohlenstoffanteil an der Holztrockenmasse",
+    "wert": 50,
+    "einheit": "%",
+    "geltung": "Deutschland",
+    "quelle": "schluhe-2018-klimarechner-forstbetriebe",
+    "fundstelle": "S. 71",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-subst-stofflich",
+    "groesse": "Stofflicher Substitutionsfaktor (Klimarechner)",
+    "wert": 1.5,
+    "einheit": "t C/t C",
+    "geltung": "Deutschland",
+    "quelle": "schluhe-2018-klimarechner-forstbetriebe",
+    "fundstelle": "S. 76",
+    "status": "umstritten",
+    "anmerkung": "Nach Knauf et al. 2013; Metastudie Sathre & O'Connor 2010: 2,1."
+  },
+  {
+    "id": "bo-subst-energetisch",
+    "groesse": "Energetischer Substitutionsfaktor (Klimarechner)",
+    "wert": 0.67,
+    "einheit": "t C/t C",
+    "geltung": "Deutschland",
+    "quelle": "schluhe-2018-klimarechner-forstbetriebe",
+    "fundstelle": "S. 76",
+    "status": "umstritten"
+  },
+  {
+    "id": "bo-vfm-efm",
+    "groesse": "Umrechnung Vorratsfestmeter → Erntefestmeter",
+    "wert": 0.8,
+    "einheit": "1",
+    "geltung": "Deutschland",
+    "quelle": "schluhe-2018-klimarechner-forstbetriebe",
+    "fundstelle": "S. 71",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-th-station-dillstaedt-nfk",
+    "groesse": "Nutzbare Feldkapazität bis 1 m, WMS Dillstädt",
+    "wert": 105,
+    "einheit": "mm",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, WMS Dillstädt (Südthüringischer Buntsandstein)",
+    "quelle": "ffk-gotha-2026-bodenfeuchte-august",
+    "fundstelle": "Steckbrief S. 6",
+    "status": "belegt",
+    "anmerkung": "Hauptbaumart Fichte; 470 m ü. NHN (im Original mit Einheit mm); Geologie Mittlerer/Unterer Buntsandstein; Bodentyp Normbraunerde; Humusform mullartiger Moder."
+  },
+  {
+    "id": "bo-th-station-grosser-eisenberg-nfk",
+    "groesse": "Nutzbare Feldkapazität bis 1 m, HMS Großer Eisenberg",
+    "wert": 54,
+    "einheit": "mm",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, HMS Großer Eisenberg (Mittlerer Thüringer Wald)",
+    "quelle": "ffk-gotha-2026-bodenfeuchte-august",
+    "fundstelle": "Steckbrief S. 7",
+    "status": "belegt",
+    "anmerkung": "Hauptbaumart Fichte; 870 m ü. NHN (im Original mit Einheit mm); Geologie Tuffe/Rhyolithe; Bodentyp Normbraunerde; Humusform rohhumusartiger Moder."
+  },
+  {
+    "id": "bo-th-station-hainich-nfk",
+    "groesse": "Nutzbare Feldkapazität bis 1 m, WMS Hainich",
+    "wert": 67,
+    "einheit": "mm",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, WMS Hainich (Hainich-Dün)",
+    "quelle": "ffk-gotha-2026-bodenfeuchte-august",
+    "fundstelle": "Steckbrief S. 8",
+    "status": "belegt",
+    "anmerkung": "Hauptbaumart Rotbuche; 440 m ü. NHN (im Original mit Einheit mm); Geologie Oberer Muschelkalk; Bodentyp Normfahlerde; Humusform F-Mull."
+  },
+  {
+    "id": "bo-th-station-harz-nfk",
+    "groesse": "Nutzbare Feldkapazität bis 1 m, WMS Harz",
+    "wert": 142,
+    "einheit": "mm",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, WMS Harz (Harz)",
+    "quelle": "ffk-gotha-2026-bodenfeuchte-august",
+    "fundstelle": "Steckbrief S. 9",
+    "status": "belegt",
+    "anmerkung": "Hauptbaumart Rotbuche; 580 m ü. NHN (im Original mit Einheit mm); Geologie Rhyolithe und Trachyandesite; Bodentyp Normbraunerde; Humusform mullartiger Moder."
+  },
+  {
+    "id": "bo-th-station-hohe-sonne-nfk",
+    "groesse": "Nutzbare Feldkapazität bis 1 m, WMS Hohe Sonne",
+    "wert": 112,
+    "einheit": "mm",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, WMS Hohe Sonne (Nordwestlicher Thüringer Wald)",
+    "quelle": "ffk-gotha-2026-bodenfeuchte-august",
+    "fundstelle": "Steckbrief S. 10",
+    "status": "belegt",
+    "anmerkung": "Hauptbaumart Rotbuche; 470 m ü. NHN (im Original mit Einheit mm); Geologie Konglomerate; Bodentyp Normbraunerde; Humusform feinhumusreicher Moder."
+  },
+  {
+    "id": "bo-th-station-holzland-nfk",
+    "groesse": "Nutzbare Feldkapazität bis 1 m, HMS Holzland",
+    "wert": 167,
+    "einheit": "mm",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, HMS Holzland (Ostthüringischer Buntsandstein)",
+    "quelle": "ffk-gotha-2026-bodenfeuchte-august",
+    "fundstelle": "Steckbrief S. 11",
+    "status": "belegt",
+    "anmerkung": "Hauptbaumart Kiefer; 370 m ü. NHN (im Original mit Einheit mm); Geologie Mittlerer Buntsandstein; Bodentyp Braunerde-Podsol; Humusform rohhumusartiger Moder."
+  },
+  {
+    "id": "bo-th-station-kyffhaeuser-nfk",
+    "groesse": "Nutzbare Feldkapazität bis 1 m, WMS Kyffhäuser",
+    "wert": 284,
+    "einheit": "mm",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, WMS Kyffhäuser (Kyffhäuser)",
+    "quelle": "ffk-gotha-2026-bodenfeuchte-august",
+    "fundstelle": "Steckbrief S. 12",
+    "status": "belegt",
+    "anmerkung": "Hauptbaumart Rotbuche; 310 m ü. NHN (im Original mit Einheit mm); Geologie Anhydrit/Gips; Bodentyp Normrendzina; Humusform mullartiger Moder."
+  },
+  {
+    "id": "bo-th-station-lehesten-nfk",
+    "groesse": "Nutzbare Feldkapazität bis 1 m, WMS Lehesten",
+    "wert": 143,
+    "einheit": "mm",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, WMS Lehesten (Nordabdachung des Schiefergebirges)",
+    "quelle": "ffk-gotha-2026-bodenfeuchte-august",
+    "fundstelle": "Steckbrief S. 13",
+    "status": "belegt",
+    "anmerkung": "Hauptbaumart Fichte; 560 m ü. NHN (im Original mit Einheit mm); Geologie Ton-/Dachschiefer; Bodentyp Normregosol; Humusform rohhumusartiger Moder."
+  },
+  {
+    "id": "bo-th-station-leinawald-nfk",
+    "groesse": "Nutzbare Feldkapazität bis 1 m, WMS Leinawald",
+    "wert": 156,
+    "einheit": "mm",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, WMS Leinawald (Altenburg-Zeitzer Löss-Hügelland)",
+    "quelle": "ffk-gotha-2026-bodenfeuchte-august",
+    "fundstelle": "Steckbrief S. 14",
+    "status": "belegt",
+    "anmerkung": "Hauptbaumart Eiche; 210 m ü. NHN (im Original mit Einheit mm); Geologie Löss (Grundmoräne); Bodentyp Fahlerde-Haftpseudogley; Humusform mullartiger Moder."
+  },
+  {
+    "id": "bo-th-station-neuaergerniss-nfk",
+    "groesse": "Nutzbare Feldkapazität bis 1 m, WMS Neuärgerniß",
+    "wert": 176,
+    "einheit": "mm",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, WMS Neuärgerniß (Unteres Vogtland)",
+    "quelle": "ffk-gotha-2026-bodenfeuchte-august",
+    "fundstelle": "Steckbrief S. 15",
+    "status": "belegt",
+    "anmerkung": "Hauptbaumart Kiefer; 400 m ü. NHN (im Original mit Einheit mm); Geologie Phycodenschiefer; Bodentyp Fahlerde-Gley-Pseudogley; Humusform feinhumusreicher Moder."
+  },
+  {
+    "id": "bo-th-station-paulinzella-nfk",
+    "groesse": "Nutzbare Feldkapazität bis 1 m, WMS Paulinzella",
+    "wert": 143,
+    "einheit": "mm",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, WMS Paulinzella (Heydaer und Paulinzellaer Buntsandstein)",
+    "quelle": "ffk-gotha-2026-bodenfeuchte-august",
+    "fundstelle": "Steckbrief S. 16",
+    "status": "belegt",
+    "anmerkung": "Hauptbaumart Kiefer; 440 m ü. NHN (im Original mit Einheit mm); Geologie Mittlerer/Unterer Buntsandstein; Bodentyp Normpodsol; Humusform feinhumusarmer Rohhumus."
+  },
+  {
+    "id": "bo-th-station-possen-nfk",
+    "groesse": "Nutzbare Feldkapazität bis 1 m, HMS Possen",
+    "wert": 159,
+    "einheit": "mm",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, HMS Possen (Hainleite)",
+    "quelle": "ffk-gotha-2026-bodenfeuchte-august",
+    "fundstelle": "Steckbrief S. 17",
+    "status": "belegt",
+    "anmerkung": "Hauptbaumart Rotbuche; 410 m ü. NHN (im Original mit Einheit mm); Geologie Oberer Muschelkalk; Bodentyp Pseudogley-Fahlerde; Humusform F-Mull."
+  },
+  {
+    "id": "bo-th-station-steiger-nfk",
+    "groesse": "Nutzbare Feldkapazität bis 1 m, WMS Steiger",
+    "wert": 176,
+    "einheit": "mm",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, WMS Steiger (Thüringer Keuper-Becken)",
+    "quelle": "ffk-gotha-2026-bodenfeuchte-august",
+    "fundstelle": "Steckbrief S. 18",
+    "status": "belegt",
+    "anmerkung": "Hauptbaumart Eiche; 330 m ü. NHN (im Original mit Einheit mm); Geologie Löss/Kalkmergelstein; Bodentyp pseudovergleyte Braunerde-Parabraunerde; Humusform F-Mull."
+  },
+  {
+    "id": "bo-th-station-vessertal-nfk",
+    "groesse": "Nutzbare Feldkapazität bis 1 m, WMS Vessertal",
+    "wert": 92,
+    "einheit": "mm",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, WMS Vessertal (Schleuse-Täler)",
+    "quelle": "ffk-gotha-2026-bodenfeuchte-august",
+    "fundstelle": "Steckbrief S. 19",
+    "status": "belegt",
+    "anmerkung": "Hauptbaumart Rotbuche; 800 m ü. NHN (im Original mit Einheit mm); Geologie Trachyandesite; Bodentyp Normbraunerde; Humusform feinhumusreicher Moder."
+  },
+  {
+    "id": "bo-th-bodenfeuchte-trocken",
+    "groesse": "Bodenfeuchte-Bewertung „trocken“ (Thüringer Messnetz)",
+    "spanne": [
+      20,
+      40
+    ],
+    "einheit": "% nFK",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen, Wald- und Hauptmessstationen",
+    "quelle": "ffk-gotha-2026-bodenfeuchte-august",
+    "fundstelle": "S. 4",
+    "status": "belegt",
+    "anmerkung": "Sehr trocken unter 20 %, normal 40–100 %, nass über 100 % nFK."
+  },
+  {
+    "id": "bo-interzeption-fichte",
+    "groesse": "Interzeption Fichte, Mittel gemessener Jahreswerte",
+    "wert": 304,
+    "einheit": "mm/a",
+    "geltung": "Nordwestdeutschland (NI, HE, ST), Intensivmonitoring 1981–2011",
+    "quelle": "ahrends-2013-interzeption-bestandesstruktur",
+    "fundstelle": "Tab. 2, S. 43",
+    "status": "belegt",
+    "anmerkung": "Mittel aller Bestände bei 937 mm Freilandniederschlag (Tab. 1). Rohmittel; die Baumarten stehen in unterschiedlich nassen Lagen."
+  },
+  {
+    "id": "bo-interzeption-buche",
+    "groesse": "Interzeption Buche, Mittel gemessener Jahreswerte",
+    "wert": 188,
+    "einheit": "mm/a",
+    "geltung": "Nordwestdeutschland (NI, HE, ST), Intensivmonitoring 1981–2011",
+    "quelle": "ahrends-2013-interzeption-bestandesstruktur",
+    "fundstelle": "Tab. 2, S. 43",
+    "status": "belegt",
+    "anmerkung": "Mittel aller Bestände bei 937 mm Freilandniederschlag (Tab. 1). Rohmittel; die Baumarten stehen in unterschiedlich nassen Lagen. Stammabfluss nur bei Buche berücksichtigt."
+  },
+  {
+    "id": "bo-interzeption-kiefer",
+    "groesse": "Interzeption Kiefer, Mittel gemessener Jahreswerte",
+    "wert": 167,
+    "einheit": "mm/a",
+    "geltung": "Nordwestdeutschland (NI, HE, ST), Intensivmonitoring 1981–2011",
+    "quelle": "ahrends-2013-interzeption-bestandesstruktur",
+    "fundstelle": "Tab. 2, S. 43",
+    "status": "belegt",
+    "anmerkung": "Mittel aller Bestände bei 937 mm Freilandniederschlag (Tab. 1). Rohmittel; die Baumarten stehen in unterschiedlich nassen Lagen."
+  },
+  {
+    "id": "bo-interzeption-eiche",
+    "groesse": "Interzeption Eiche, Mittel gemessener Jahreswerte",
+    "wert": 149,
+    "einheit": "mm/a",
+    "geltung": "Nordwestdeutschland (NI, HE, ST), Intensivmonitoring 1981–2011",
+    "quelle": "ahrends-2013-interzeption-bestandesstruktur",
+    "fundstelle": "Tab. 2, S. 43",
+    "status": "belegt",
+    "anmerkung": "Mittel aller Bestände bei 937 mm Freilandniederschlag (Tab. 1). Rohmittel; die Baumarten stehen in unterschiedlich nassen Lagen."
+  },
+  {
+    "id": "bo-interzeption-fichte-minus-buche",
+    "groesse": "Mehr-Interzeption der Fichte gegenüber Buche bei sonst gleichen Bedingungen (Regressionsmodell)",
+    "wert": 47.8,
+    "einheit": "mm/a",
+    "geltung": "Nordwestdeutschland, Intensivmonitoring",
+    "quelle": "ahrends-2013-interzeption-bestandesstruktur",
+    "fundstelle": "Tab. 6, S. 50",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-sickerung-elze-kiefer",
+    "groesse": "Tiefensickerung 90-jähriger Kiefern-Reinbestand, Elze (Sand, 645 mm/a)",
+    "wert": 190,
+    "einheit": "mm/a",
+    "geltung": "Niedersachsen, Tiefland, 2019–2022 (LWF-Brook90, kalibriert)",
+    "quelle": "loesch-2024-kiefernumbau-sickerwasser",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Interzeption 190 mm (29 %)."
+  },
+  {
+    "id": "bo-sickerung-elze-buche",
+    "groesse": "Tiefensickerung 30-jähriger Buchenreinbestand, Elze",
+    "wert": 310,
+    "einheit": "mm/a",
+    "geltung": "Niedersachsen, Tiefland, 2019–2022 (LWF-Brook90, kalibriert)",
+    "quelle": "loesch-2024-kiefernumbau-sickerwasser",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "+63 % gegenüber Kiefer; Interzeption 95 mm (15 %)."
+  },
+  {
+    "id": "bo-lysimeter-britz-buche",
+    "groesse": "Gemessene Tiefensickerung (5 m) unter Buche (Pflanzung 1974), Britz",
+    "wert": 72,
+    "einheit": "mm/a",
+    "geltung": "Brandenburg, Sand, Lysimeter 2010–2021, 674 mm/a",
+    "quelle": "natkhin-2022-tiefenversickerung-britz",
+    "fundstelle": "Tab. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-lysimeter-britz-kiefer",
+    "groesse": "Gemessene Tiefensickerung (5 m) unter Kiefer (Pflanzung 1974), Britz",
+    "wert": 10,
+    "einheit": "mm/a",
+    "geltung": "Brandenburg, Sand, Lysimeter 2010–2021, 674 mm/a",
+    "quelle": "natkhin-2022-tiefenversickerung-britz",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "2019 unter allen Altbeständen 0 mm."
+  },
+  {
+    "id": "bo-sickerung-goettinger-wald",
+    "groesse": "Sickerwasser 100 cm, Buche auf Muschelkalk, Göttinger Wald, 1994–2009",
+    "wert": 235,
+    "spanne": [
+      170,
+      325
+    ],
+    "einheit": "mm/a",
+    "geltung": "Südniedersachsen, Muschelkalk (modelliert)",
+    "quelle": "klinck-2012-stoffaustraege-sickerwasser",
+    "fundstelle": "Tab. 11.1, S. 152",
+    "status": "schaetzung",
+    "anmerkung": "Mittel eigene Rechnung aus den Jahreswerten der Tabelle; Spanne aus der Tabelle."
+  },
+  {
+    "id": "bo-indikator-hoehe-transpiration",
+    "groesse": "Erklärte Varianz der maximalen Baumhöhe durch transpirationsbasierte Trockenstressindikatoren",
+    "spanne": [
+      84.8,
+      88.7
+    ],
+    "einheit": "%",
+    "geltung": "Deutschland (Projektländer), 131.907 Bäume",
+    "quelle": "weis-2023-standortsfaktor-wasserhaushalt-ffb224",
+    "fundstelle": "Kap. 7, S. 85",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-indikator-hoehe-rew",
+    "groesse": "Erklärte Varianz der maximalen Baumhöhe durch REW",
+    "wert": 58.8,
+    "einheit": "%",
+    "geltung": "Deutschland (Projektländer), 131.907 Bäume",
+    "quelle": "weis-2023-standortsfaktor-wasserhaushalt-ffb224",
+    "fundstelle": "Kap. 7, S. 85",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-harz-trockenstress-fichte-2018-2020",
+    "groesse": "Mittlere Dauer der längsten Trockenstressphase (T/Tp < 0,8), Fichte, Harz 2018–2020",
+    "wert": 16.7,
+    "einheit": "Tage",
+    "geltung": "Sachsen-Anhalt, Harz (827 km² Wald)",
+    "quelle": "weis-2023-standortsfaktor-wasserhaushalt-ffb224",
+    "fundstelle": "Kap. 11, S. 146",
+    "status": "belegt",
+    "anmerkung": "1961–1990: 3,4 Tage; 1991–2020: 5,7 Tage."
+  },
+  {
+    "id": "bo-buche-nfk-bonitaet",
+    "groesse": "Effekt der nFK auf die Höhenbonität (Alter 100) der Buche",
+    "wert": 0.52,
+    "einheit": "m je 100 mm nFK",
+    "geltung": "Deutschland, GAM Standort-Leistung",
+    "quelle": "albert-schmidt-2010-standort-leistung",
+    "fundstelle": "Tab. 3a",
+    "status": "belegt",
+    "anmerkung": "Koeffizient 5,229·10⁻³ m je mm, auf 100 mm umgerechnet (eigene Umrechnung)."
+  },
+  {
+    "id": "bo-hainich-gruendigkeit-rendzina",
+    "groesse": "Mittlere Bodenmächtigkeit im Hainich, Rendzina",
+    "wert": 21,
+    "einheit": "cm",
+    "geltung": "Thüringen, Hainich-Westflanke (Hainich CZE)",
+    "quelle": "kohlhepp-2017-hainich-grundwasser",
+    "fundstelle": "Kap. 4.1.2",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-hainich-gruendigkeit-rendzina-cambisol",
+    "groesse": "Mittlere Bodenmächtigkeit im Hainich, Rendzina–cambisol",
+    "wert": 32,
+    "einheit": "cm",
+    "geltung": "Thüringen, Hainich-Westflanke (Hainich CZE)",
+    "quelle": "kohlhepp-2017-hainich-grundwasser",
+    "fundstelle": "Kap. 4.1.2",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-hainich-gruendigkeit-cambisol",
+    "groesse": "Mittlere Bodenmächtigkeit im Hainich, Cambisol",
+    "wert": 66,
+    "einheit": "cm",
+    "geltung": "Thüringen, Hainich-Westflanke (Hainich CZE)",
+    "quelle": "kohlhepp-2017-hainich-grundwasser",
+    "fundstelle": "Kap. 4.1.2",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-hainich-gruendigkeit-chromic-cambisol",
+    "groesse": "Mittlere Bodenmächtigkeit im Hainich, Chromic–cambisol",
+    "wert": 54,
+    "einheit": "cm",
+    "geltung": "Thüringen, Hainich-Westflanke (Hainich CZE)",
+    "quelle": "kohlhepp-2017-hainich-grundwasser",
+    "fundstelle": "Kap. 4.1.2",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-hainich-gruendigkeit-luvisol",
+    "groesse": "Mittlere Bodenmächtigkeit im Hainich, Luvisol",
+    "wert": 71,
+    "einheit": "cm",
+    "geltung": "Thüringen, Hainich-Westflanke (Hainich CZE)",
+    "quelle": "kohlhepp-2017-hainich-grundwasser",
+    "fundstelle": "Kap. 4.1.2",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-hainich-gruendigkeit-stagnosol",
+    "groesse": "Mittlere Bodenmächtigkeit im Hainich, Stagnosol",
+    "wert": 91,
+    "einheit": "cm",
+    "geltung": "Thüringen, Hainich-Westflanke (Hainich CZE)",
+    "quelle": "kohlhepp-2017-hainich-grundwasser",
+    "fundstelle": "Kap. 4.1.2",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-hainich-gruendigkeit-colluvisol",
+    "groesse": "Mittlere Bodenmächtigkeit im Hainich, Colluvisol",
+    "wert": 78,
+    "einheit": "cm",
+    "geltung": "Thüringen, Hainich-Westflanke (Hainich CZE)",
+    "quelle": "kohlhepp-2017-hainich-grundwasser",
+    "fundstelle": "Kap. 4.1.2",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-hainich-senke-2000-2001",
+    "groesse": "Kohlenstoffsenke Hainich (Eddy-Kovarianz und Inventur, 2000/2001)",
+    "wert": 4.9,
+    "einheit": "t C/ha/a",
+    "geltung": "Thüringen, Hainich (DE-Hai, ungenutzter Buchenmischwald)",
+    "quelle": "knohl-2003-poster-hainich-senke",
+    "fundstelle": "Tab. A/B",
+    "status": "umstritten",
+    "anmerkung": "Netto-Ökosystemproduktion nach Eddy-Kovarianz 5,0, aus Bodenmessungen 4,8 t C/ha/a. Gegenbefund: Mund et al. 2006."
+  },
+  {
+    "id": "bo-hainich-vorrat-gesamt",
+    "groesse": "Kohlenstoffvorrat Ökosystem Hainich (Biomasse, Totholz, Auflage, Mineralboden)",
+    "wert": 337,
+    "einheit": "t C/ha",
+    "geltung": "Thüringen, Hainich (DE-Hai, ungenutzter Buchenmischwald)",
+    "quelle": "knohl-2003-poster-hainich-senke",
+    "fundstelle": "Tab. A",
+    "status": "belegt",
+    "anmerkung": "Oberirdisch 178, unterirdisch 34,3, Totholz 13,5, Auflage 1,2, Mineralboden 110 t C/ha."
+  },
+  {
+    "id": "bo-hainich-totholz-c",
+    "groesse": "Kohlenstoff im Totholz, Hainich-Messfläche",
+    "wert": 13.5,
+    "einheit": "t C/ha",
+    "geltung": "Thüringen, Hainich (DE-Hai, ungenutzter Buchenmischwald)",
+    "quelle": "knohl-2003-poster-hainich-senke",
+    "fundstelle": "Tab. A",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-hainich-bilanz-2004-korrigiert",
+    "groesse": "Netto-Aufnahme Hainich 2004 nach Abgleich mit Bottom-up-Modell",
+    "spanne": [
+      300,
+      380
+    ],
+    "einheit": "g C/m²/a",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen, Hainich (DE-Hai, ungenutzter Buchenmischwald)",
+    "quelle": "mund-2006-hainich-bilanz-egu",
+    "fundstelle": "Abstract",
+    "status": "umstritten",
+    "anmerkung": "Standardauswertung 380 g C/m²/a; 2000–2002 450–500. Inventuren bestätigten die hohe Senke vorläufig nicht (Advektion vermutet)."
+  },
+  {
+    "id": "bo-hai-lnf-senke-hai",
+    "groesse": "Mittlere Netto-CO2-Aufnahme DE-Hai (ungenutzt), rund 25 Jahre",
+    "wert": 512,
+    "einheit": "g C/m²/a",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen, Hainich (DE-Hai, ungenutzter Buchenmischwald)",
+    "quelle": "klosterhalfen-2025-co2-fluesse-hainich-leinefelde",
+    "fundstelle": "Abstract",
+    "status": "belegt",
+    "anmerkung": "± 89 g C/m²/a; 2018 −27 % gegenüber 2002–2017."
+  },
+  {
+    "id": "bo-hai-lnf-senke-lnf",
+    "groesse": "Mittlere Netto-CO2-Aufnahme DE-Lnf (bewirtschaftet, Leinefelde), rund 25 Jahre",
+    "wert": 590,
+    "einheit": "g C/m²/a",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen, Leinefelde (DE-Lnf, bewirtschafteter Buchenwald)",
+    "quelle": "klosterhalfen-2025-co2-fluesse-hainich-leinefelde",
+    "fundstelle": "Abstract",
+    "status": "belegt",
+    "anmerkung": "± 190 g C/m²/a; 2018 −64 %."
+  },
+  {
+    "id": "bo-hai-lnf-2014-bewirtschaftet",
+    "groesse": "Netto-Aufnahme bewirtschafteter Buchenwald (Leinefelde), 23 Standortjahre gesamt",
+    "wert": 508,
+    "einheit": "g C/m²/a",
+    "geltung": "Thüringen, Leinefelde",
+    "quelle": "herbst-2014-bewirtschaftung-buche-egu",
+    "fundstelle": "Abstract",
+    "status": "belegt",
+    "anmerkung": "Ungenutzt (Hainich) 483 g C/m²/a; Unterschied nicht signifikant."
+  },
+  {
+    "id": "bo-hai-gpp-2018",
+    "groesse": "Direkte Minderung der Bruttoprimärproduktion DE-Hai im Dürrejahr 2018",
+    "wert": 21.0,
+    "einheit": "%",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen, Hainich (DE-Hai, ungenutzter Buchenmischwald)",
+    "quelle": "yu-2022-duerre-nachwirkung-gpp-hainich",
+    "fundstelle": "Abschn. 4.6, S. 4321",
+    "status": "belegt",
+    "anmerkung": "Nachwirkung 2020: 23,5–29,6 %."
+  },
+  {
+    "id": "bo-old-growth-senke-luyssaert",
+    "groesse": "Senke alter Wälder (über 200 Jahre) nach Luyssaert et al. 2008",
+    "wert": 2.4,
+    "einheit": "t C/ha/a",
+    "geltung": "gemäßigte und boreale Zone",
+    "quelle": "luyssaert-2008-old-growth-senken",
+    "fundstelle": "Abstract; Wert nach Gundersen et al. 2021",
+    "status": "umstritten",
+    "anmerkung": "± 0,8; Gundersen et al. 2021 halten den Wert für mindestens ein Drittel zu hoch."
+  },
+  {
+    "id": "bo-nir-raumdichte-fichte",
+    "groesse": "Raumdichte Derbholz und Wurzel, Fichte (Treibhausgasinventar)",
+    "wert": 0.38,
+    "einheit": "t/m³",
+    "geltung": "Deutschland, Inventarmethodik (Umrechnung der ostdeutschen Daten 1993)",
+    "quelle": "uba-2025-nationaler-inventarbericht",
+    "fundstelle": "Tab. 354, PDF-S. 590",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-nir-raumdichte-tanne",
+    "groesse": "Raumdichte Derbholz und Wurzel, Tanne (Treibhausgasinventar)",
+    "wert": 0.36,
+    "einheit": "t/m³",
+    "geltung": "Deutschland, Inventarmethodik (Umrechnung der ostdeutschen Daten 1993)",
+    "quelle": "uba-2025-nationaler-inventarbericht",
+    "fundstelle": "Tab. 354, PDF-S. 590",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-nir-raumdichte-douglasie",
+    "groesse": "Raumdichte Derbholz und Wurzel, Douglasie (Treibhausgasinventar)",
+    "wert": 0.41,
+    "einheit": "t/m³",
+    "geltung": "Deutschland, Inventarmethodik (Umrechnung der ostdeutschen Daten 1993)",
+    "quelle": "uba-2025-nationaler-inventarbericht",
+    "fundstelle": "Tab. 354, PDF-S. 590",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-nir-raumdichte-kiefer",
+    "groesse": "Raumdichte Derbholz und Wurzel, Kiefer (Treibhausgasinventar)",
+    "wert": 0.43,
+    "einheit": "t/m³",
+    "geltung": "Deutschland, Inventarmethodik (Umrechnung der ostdeutschen Daten 1993)",
+    "quelle": "uba-2025-nationaler-inventarbericht",
+    "fundstelle": "Tab. 354, PDF-S. 590",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-nir-raumdichte-laerche",
+    "groesse": "Raumdichte Derbholz und Wurzel, Laerche (Treibhausgasinventar)",
+    "wert": 0.49,
+    "einheit": "t/m³",
+    "geltung": "Deutschland, Inventarmethodik (Umrechnung der ostdeutschen Daten 1993)",
+    "quelle": "uba-2025-nationaler-inventarbericht",
+    "fundstelle": "Tab. 354, PDF-S. 590",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-nir-raumdichte-buche",
+    "groesse": "Raumdichte Derbholz und Wurzel, Buche (Treibhausgasinventar)",
+    "wert": 0.56,
+    "einheit": "t/m³",
+    "geltung": "Deutschland, Inventarmethodik (Umrechnung der ostdeutschen Daten 1993)",
+    "quelle": "uba-2025-nationaler-inventarbericht",
+    "fundstelle": "Tab. 354, PDF-S. 590",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-nir-raumdichte-eiche",
+    "groesse": "Raumdichte Derbholz und Wurzel, Eiche (Treibhausgasinventar)",
+    "wert": 0.57,
+    "einheit": "t/m³",
+    "geltung": "Deutschland, Inventarmethodik (Umrechnung der ostdeutschen Daten 1993)",
+    "quelle": "uba-2025-nationaler-inventarbericht",
+    "fundstelle": "Tab. 354, PDF-S. 590",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-nir-raumdichte-hartlaub",
+    "groesse": "Raumdichte Derbholz und Wurzel, Hartlaub (Treibhausgasinventar)",
+    "wert": 0.56,
+    "einheit": "t/m³",
+    "geltung": "Deutschland, Inventarmethodik (Umrechnung der ostdeutschen Daten 1993)",
+    "quelle": "uba-2025-nationaler-inventarbericht",
+    "fundstelle": "Tab. 354, PDF-S. 590",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-nir-raumdichte-weichlaub",
+    "groesse": "Raumdichte Derbholz und Wurzel, Weichlaub (Treibhausgasinventar)",
+    "wert": 0.46,
+    "einheit": "t/m³",
+    "geltung": "Deutschland, Inventarmethodik (Umrechnung der ostdeutschen Daten 1993)",
+    "quelle": "uba-2025-nationaler-inventarbericht",
+    "fundstelle": "Tab. 354, PDF-S. 590",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-nir-vef-buche-alt",
+    "groesse": "Volumenexpansionsfaktor Derbholz plus Wurzel → Baumholz, Buche über 160 Jahre",
+    "wert": 1.39,
+    "einheit": "1",
+    "geltung": "Deutschland, Inventarmethodik",
+    "quelle": "uba-2025-nationaler-inventarbericht",
+    "fundstelle": "Tab. 355, PDF-S. 590",
+    "status": "belegt",
+    "anmerkung": "21–40 Jahre 1,69; Fichte 1,65 bis 1,48; 0–20 Jahre einheitlich 4; Fehler pauschal 50 %."
+  },
+  {
+    "id": "bo-nir-wurzelprozent",
+    "groesse": "Wurzelvolumen in Prozent des Derbholzes, Bäume über 20 Jahre",
+    "wert": 25,
+    "einheit": "%",
+    "geltung": "Deutschland, Inventarmethodik",
+    "quelle": "uba-2025-nationaler-inventarbericht",
+    "fundstelle": "Tab. 354, PDF-S. 590",
+    "status": "belegt",
+    "anmerkung": "Fichte 30 %; bis 20 Jahre 100 %."
+  },
+  {
+    "id": "bo-nir-ef-biomasse-2017",
+    "groesse": "Biomasseänderung im verbleibenden Wald 2017",
+    "wert": 1.02,
+    "einheit": "t C/ha",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "uba-2025-nationaler-inventarbericht",
+    "fundstelle": "Tab. 349, PDF-S. 586",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-nir-ef-biomasse-2018",
+    "groesse": "Biomasseänderung im verbleibenden Wald 2018",
+    "wert": -0.81,
+    "einheit": "t C/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Deutschland",
+    "quelle": "uba-2025-nationaler-inventarbericht",
+    "fundstelle": "Tab. 349, PDF-S. 586",
+    "status": "belegt",
+    "anmerkung": "2023: −0,63 t C/ha."
+  },
+  {
+    "id": "bo-nir-absterbeflaeche-2018-2022",
+    "groesse": "Abgestorbene Waldfläche 2018–2022",
+    "wert": 540000,
+    "einheit": "ha",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland",
+    "quelle": "uba-2025-nationaler-inventarbericht",
+    "fundstelle": "PDF-S. 586",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-co2-je-m3-fichte",
+    "groesse": "CO2 im Derbholz je m³ Fichte (Raumdichte × 0,5 × 44/12)",
+    "wert": 0.69,
+    "einheit": "t CO2/m³",
+    "geltung": "Deutschland, eigene Rechnung",
+    "quelle": "schluhe-2018-klimarechner-forstbetriebe",
+    "fundstelle": "Tab. 1 und S. 71",
+    "status": "schaetzung",
+    "anmerkung": "0,3771 × 0,5 × 3,67; nur Derbholz ohne Äste und Wurzeln."
+  },
+  {
+    "id": "bo-co2-je-m3-buche",
+    "groesse": "CO2 im Derbholz je m³ Buche (Raumdichte × 0,5 × 44/12)",
+    "wert": 1.02,
+    "einheit": "t CO2/m³",
+    "geltung": "Deutschland, eigene Rechnung",
+    "quelle": "schluhe-2018-klimarechner-forstbetriebe",
+    "fundstelle": "Tab. 1 und S. 71",
+    "status": "schaetzung",
+    "anmerkung": "0,5543 × 0,5 × 3,67; Eiche 1,03, Kiefer 0,79, Douglasie 0,76, Lärche 0,89 t CO2/m³."
+  },
+  {
+    "id": "bo-hwp-halbwertszeit-schnittholz",
+    "groesse": "Standard-Halbwertszeit Schnittholz im Holzproduktspeicher",
+    "wert": 35,
+    "einheit": "Jahre",
+    "bezugsjahr": 2018,
+    "geltung": "EU",
+    "quelle": "eu-2018-841-lulucf-verordnung",
+    "fundstelle": "Anhang V",
+    "status": "belegt",
+    "anmerkung": "Holzwerkstoffe 25, Papier 2 Jahre."
+  },
+  {
+    "id": "bo-hwp-halbwertszeit-holzwerkstoffe",
+    "groesse": "Standard-Halbwertszeit Holzwerkstoffe",
+    "wert": 25,
+    "einheit": "Jahre",
+    "bezugsjahr": 2018,
+    "geltung": "EU",
+    "quelle": "eu-2018-841-lulucf-verordnung",
+    "fundstelle": "Anhang V",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-hwp-halbwertszeit-papier",
+    "groesse": "Standard-Halbwertszeit Papier",
+    "wert": 2,
+    "einheit": "Jahre",
+    "bezugsjahr": 2018,
+    "geltung": "EU",
+    "quelle": "eu-2018-841-lulucf-verordnung",
+    "fundstelle": "Anhang V",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-subst-leskinen-mittel",
+    "groesse": "Mittlerer Substitutionsfaktor von Holzprodukten (Literaturauswertung)",
+    "wert": 1.2,
+    "spanne": [
+      -0.7,
+      5.1
+    ],
+    "einheit": "t C/t C",
+    "geltung": "international, 51 Studien",
+    "quelle": "leskinen-2018-substitution-efi",
+    "fundstelle": "S. 11–12",
+    "status": "umstritten",
+    "anmerkung": "Spanne = 95 % der 433 Werte."
+  },
+  {
+    "id": "bo-speichersaldo-wald",
+    "groesse": "Kohlenstoff-Speichersaldo im Wald je m³ entnommenem Holz",
+    "spanne": [
+      0.25,
+      1.15
+    ],
+    "einheit": "t CO2-Äq./m³",
+    "geltung": "Deutschland",
+    "quelle": "fehrenbach-2022-missing-limb",
+    "fundstelle": "Abstract",
+    "status": "umstritten"
+  },
+  {
+    "id": "bo-uba-wald-2018",
+    "groesse": "Treibhausgasbilanz Wald 2018 (Datenstand Juli 2026)",
+    "wert": 7354.6,
+    "einheit": "kt CO2-Äq.",
+    "bezugsjahr": 2018,
+    "geltung": "Deutschland",
+    "quelle": "uba-2026-lulucf-tabelle",
+    "fundstelle": "Tabelle",
+    "status": "belegt",
+    "anmerkung": "Positiv = Quelle; 2017 −42.020,3; 2025 −19.286,1."
+  },
+  {
+    "id": "bo-uba-hwp-2024",
+    "groesse": "Treibhausgasbilanz Holzprodukte 2024 (Datenstand Juli 2026)",
+    "wert": 407.6,
+    "einheit": "kt CO2-Äq.",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland",
+    "quelle": "uba-2026-lulucf-tabelle",
+    "fundstelle": "Tabelle",
+    "status": "belegt",
+    "anmerkung": "Erstmals Quelle; 2005 −14.966,4."
+  },
+  {
+    "id": "bo-kalkung-th-2015-2023",
+    "groesse": "Bodenschutzkalkung Thüringen, Mittel 2015–2023",
+    "wert": 1355,
+    "einheit": "ha/a",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen",
+    "quelle": "pefc-thueringen-2025-waldbericht",
+    "fundstelle": "PDF-S. 53–54, Abb. 15",
+    "status": "belegt",
+    "anmerkung": "0 ha (2015) bis 2.916 ha (2022); 0,24 % der Waldfläche je Jahr; 2009–2014 im Mittel 4.800 ha/a."
+  },
+  {
+    "id": "bo-kalkung-th-1997-2007",
+    "groesse": "Rückgang der Bodenschutzkalkung Thüringen 1997 → 2007",
+    "spanne": [
+      900,
+      12700
+    ],
+    "einheit": "ha/a",
+    "geltung": "Thüringen",
+    "quelle": "burse-2010-waldbodenzustandsbericht-thueringen",
+    "fundstelle": "PDF-S. 236",
+    "status": "belegt",
+    "anmerkung": "12.700 ha (1997), 900 ha (2007)."
+  },
+  {
+    "id": "bo-kalkung-th-dosis",
+    "groesse": "Dosis der Bodenschutzkalkung in Thüringen (kohlensaurer Magnesiumkalk, Hubschrauber)",
+    "wert": 3,
+    "einheit": "t/ha",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen",
+    "quelle": "thueringenforst-2018-mi-waldkalkung",
+    "fundstelle": "S. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-kalkung-summe-th",
+    "groesse": "Summierte Kalkungsfläche 1980–2016 in Prozent der Waldfläche Thüringens",
+    "wert": 47,
+    "einheit": "%",
+    "bezugsjahr": 2016,
+    "geltung": "Thüringen",
+    "quelle": "laenderag-2018-bodenschutzkalkung-poster",
+    "fundstelle": "Poster",
+    "status": "belegt",
+    "anmerkung": "Einschließlich Wiederholungen; nicht mit Jahresflächen verwechseln."
+  },
+  {
+    "id": "bo-kalkung-kosten-sachsen",
+    "groesse": "Gesamtkosten Bodenschutzkalkung je ha, Sachsen 2023",
+    "wert": 420,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2023,
+    "geltung": "Sachsen",
+    "quelle": "sachsen-2023-pm-bodenschutzkalkung",
+    "fundstelle": "Medieninformation",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung: 2,5 Mio. € / 5.935 ha."
+  },
+  {
+    "id": "bo-kalkung-materialpreis",
+    "groesse": "Kalkpreis frei Waldboden, Durchschnitt Sachsen 1991–2016",
+    "wert": 59,
+    "einheit": "EUR/t",
+    "bezugsjahr": 2016,
+    "geltung": "Sachsen",
+    "quelle": "laenderag-2018-bodenschutzkalkung-poster",
+    "fundstelle": "Poster",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-vollbaum-mehrentzug",
+    "groesse": "Mehrentzug an Nährelementen bei Vollbaum- statt Derbholznutzung",
+    "spanne": [
+      17,
+      111
+    ],
+    "einheit": "%",
+    "geltung": "Niedersachsen, Szenariorechnung",
+    "quelle": "meiwes-2012-vollbaumnutzung-export",
+    "fundstelle": "S. 89",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-krone-nutzung-erloes",
+    "groesse": "Erlösanteil des Kronenmaterials bei Kronennutzung (Fichte)",
+    "wert": 10,
+    "einheit": "%",
+    "geltung": "Bayern, Waldklimastationen",
+    "quelle": "weis-2016-kronennutzung-naehrstoffe",
+    "fundstelle": "S. 17",
+    "status": "belegt",
+    "anmerkung": "Höchstens; der Nährelementexport verdoppelt sich mindestens."
+  },
+  {
+    "id": "bo-jahresbedarf-ca-buche",
+    "groesse": "Mittlerer Calciumbedarf für den Zuwachs, Buche",
+    "wert": 19.3,
+    "einheit": "kg/ha/a",
+    "geltung": "Bayern",
+    "quelle": "weis-goettlein-2012-naehrstoffnachhaltige-biomassenutzung",
+    "fundstelle": "S. 46",
+    "status": "belegt",
+    "anmerkung": "Fichte 15,3 kg/ha/a."
+  },
+  {
+    "id": "bo-ca-bilanz-deposition",
+    "groesse": "Calcium-Deposition auf Silikat-Dauerbeobachtungsflächen (Median)",
+    "wert": 2.9,
+    "einheit": "kg/ha/a",
+    "geltung": "Niedersachsen",
+    "quelle": "meiwes-2012-vollbaumnutzung-export",
+    "fundstelle": "Tab. 1, S. 91",
+    "status": "belegt",
+    "anmerkung": "Verwitterung 0,3, Zuwachs 5,3, Sickerwasser 1,7 kg/ha/a."
+  },
+  {
+    "id": "bo-streu-k-esche",
+    "groesse": "Umsatzrate der Streuauflage, Esche",
+    "wert": 0.8,
+    "einheit": "1/a",
+    "geltung": "Dänemark, Baumartenversuche (6 Standorte)",
+    "quelle": "schelfhout-2017-baumart-regenwuermer",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Kehrwert = mittlere Verweildauer (eigene Rechnung)."
+  },
+  {
+    "id": "bo-streu-k-ahorn",
+    "groesse": "Umsatzrate der Streuauflage, Ahorn",
+    "wert": 0.68,
+    "einheit": "1/a",
+    "geltung": "Dänemark, Baumartenversuche (6 Standorte)",
+    "quelle": "schelfhout-2017-baumart-regenwuermer",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Kehrwert = mittlere Verweildauer (eigene Rechnung)."
+  },
+  {
+    "id": "bo-streu-k-linde",
+    "groesse": "Umsatzrate der Streuauflage, Linde",
+    "wert": 0.6,
+    "einheit": "1/a",
+    "geltung": "Dänemark, Baumartenversuche (6 Standorte)",
+    "quelle": "schelfhout-2017-baumart-regenwuermer",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Kehrwert = mittlere Verweildauer (eigene Rechnung)."
+  },
+  {
+    "id": "bo-streu-k-eiche",
+    "groesse": "Umsatzrate der Streuauflage, Eiche",
+    "wert": 0.35,
+    "einheit": "1/a",
+    "geltung": "Dänemark, Baumartenversuche (6 Standorte)",
+    "quelle": "schelfhout-2017-baumart-regenwuermer",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Kehrwert = mittlere Verweildauer (eigene Rechnung)."
+  },
+  {
+    "id": "bo-streu-k-buche",
+    "groesse": "Umsatzrate der Streuauflage, Buche",
+    "wert": 0.23,
+    "einheit": "1/a",
+    "geltung": "Dänemark, Baumartenversuche (6 Standorte)",
+    "quelle": "schelfhout-2017-baumart-regenwuermer",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Kehrwert = mittlere Verweildauer (eigene Rechnung)."
+  },
+  {
+    "id": "bo-streu-k-fichte",
+    "groesse": "Umsatzrate der Streuauflage, Fichte",
+    "wert": 0.11,
+    "einheit": "1/a",
+    "geltung": "Dänemark, Baumartenversuche (6 Standorte)",
+    "quelle": "schelfhout-2017-baumart-regenwuermer",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Kehrwert = mittlere Verweildauer (eigene Rechnung)."
+  },
+  {
+    "id": "bo-streuauflage-fichte",
+    "groesse": "Streuauflage unter Fichte",
+    "wert": 37,
+    "einheit": "t/ha",
+    "geltung": "Dänemark, Baumartenversuche",
+    "quelle": "schelfhout-2017-baumart-regenwuermer",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Buche 8,1, Eiche 6,0, Linde und Ahorn 1,7, Esche 0,57 t/ha."
+  },
+  {
+    "id": "bo-humus-auflage-mull",
+    "groesse": "Feinhumusvorrat der Auflage, Mull",
+    "wert": 3.8,
+    "einheit": "t/ha",
+    "geltung": "Bayern, BZE II",
+    "quelle": "lwf-2015-bze2-waldboeden-bayern",
+    "fundstelle": "Tab. 2, S. 15",
+    "status": "belegt",
+    "anmerkung": "Mächtigkeit 2,0 cm."
+  },
+  {
+    "id": "bo-humus-auflage-moder",
+    "groesse": "Feinhumusvorrat der Auflage, Moder",
+    "wert": 34.5,
+    "einheit": "t/ha",
+    "geltung": "Bayern, BZE II",
+    "quelle": "lwf-2015-bze2-waldboeden-bayern",
+    "fundstelle": "Tab. 2, S. 15",
+    "status": "belegt",
+    "anmerkung": "Mächtigkeit 4,9 cm."
+  },
+  {
+    "id": "bo-humus-auflage-rohhumus",
+    "groesse": "Feinhumusvorrat der Auflage, Rohhumus",
+    "wert": 82.8,
+    "einheit": "t/ha",
+    "geltung": "Bayern, BZE II",
+    "quelle": "lwf-2015-bze2-waldboeden-bayern",
+    "fundstelle": "Tab. 2, S. 15",
+    "status": "belegt",
+    "anmerkung": "Mächtigkeit 8,8 cm."
+  },
+  {
+    "id": "bo-hainich-ca-buche",
+    "groesse": "Austauschbares Calcium 0–30 cm unter Buche, Hainich",
+    "wert": 620,
+    "einheit": "kg/ha",
+    "geltung": "Thüringen, Nationalpark Hainich",
+    "quelle": "guckland-2009-hainich-boden-buchenanteil",
+    "fundstelle": "PDF-S. 31",
+    "status": "belegt",
+    "anmerkung": "Mischbestände 6.660–9.650 kg/ha auf gleichem Substrat."
+  },
+  {
+    "id": "bo-regenwurm-max-biomasse",
+    "groesse": "Höchste Regenwurmbiomasse in Baumartenversuchen",
+    "wert": 202,
+    "einheit": "g/m²",
+    "geltung": "Dänemark, Baumartenversuche",
+    "quelle": "schelfhout-2017-baumart-regenwuermer",
+    "fundstelle": "Ergebnisse 3.2",
+    "status": "belegt",
+    "anmerkung": "Unter Fichte auf der Hälfte der Flächen keine Regenwürmer."
+  },
+  {
+    "id": "bo-mykorrhiza-trocken",
+    "groesse": "Mykorrhizierungsgrad der Feinwurzeln nach fünf Trockensommern",
+    "wert": 25,
+    "einheit": "%",
+    "geltung": "Bayern, Kranzberger Forst (Buche, Fichte)",
+    "quelle": "danzberger-2023-mykorrhiza-trockenheit",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Knapp unter 25 %; bis 35 Tage nach Wiederbewässerung signifikant unter der Kontrolle."
+  },
+  {
+    "id": "bo-kahlschlag-boden-c-gesamt",
+    "groesse": "Änderung des Bodenkohlenstoffs nach Kahlschlag, gemäßigte Zone (Gesamtprofil)",
+    "wert": -8,
+    "einheit": "%",
+    "geltung": "gemäßigte Zone, Synthese",
+    "quelle": "mayer-2020-tamm-review-bodenkohlenstoff",
+    "fundstelle": "S. 6",
+    "status": "belegt",
+    "anmerkung": "Auflage −30 %, Laubwald −36 %, Nadel- und Mischwald −20 %; Erholung nach 1–5 Jahrzehnten."
+  },
+  {
+    "id": "bo-ernte-boden-c-meta",
+    "groesse": "Mittlere Änderung des Bodenkohlenstoffs nach Holzernte (Metaanalyse)",
+    "wert": -11.2,
+    "spanne": [
+      -14.1,
+      -8.5
+    ],
+    "einheit": "%",
+    "geltung": "international, 112 Publikationen",
+    "quelle": "james-harrison-2016-ernte-bodenkohlenstoff",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "Auflage −30,2 %."
+  },
+  {
+    "id": "bo-intensiv-ernte-auflage-c",
+    "groesse": "Änderung des Auflage-Kohlenstoffs bei intensiver Biomasseernte",
+    "wert": -37,
+    "einheit": "%",
+    "geltung": "international, Metaanalyse",
+    "quelle": "achat-2015-biomasseernte-bodenkohlenstoff",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Konventionelle Ernte −22 %."
+  },
+  {
+    "id": "bo-kahlschlag-nitrat-mehraustrag",
+    "groesse": "Zusätzlicher Nitrat-N-Austrag im 2. und 3. Jahr nach 1-ha-Fichtenkahlschlag",
+    "wert": 35,
+    "einheit": "kg N/ha",
+    "geltung": "Niedersachsen, Solling",
+    "quelle": "klinck-2013-fichten-kahlschlag-stoffaustrag",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Im 4. Jahr kein Unterschied mehr."
+  },
+  {
+    "id": "bo-verdichtung-erholung-oberboden",
+    "groesse": "Zeit bis zur beginnenden Strukturerholung befahrener Böden (nur oberste ~10 cm)",
+    "wert": 10,
+    "einheit": "Jahre",
+    "geltung": "Baden-Württemberg, Schluff- und Lehmböden",
+    "quelle": "schaeffer-2022-verdichtung-erholung",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Darunter auch nach bis 37 Jahren keine vollständige Erholung."
+  },
+  {
+    "id": "bo-verdichtung-erholung-kalk",
+    "groesse": "Erholung befahrener Kalk-Braunerden (Regenerationsindex ~1)",
+    "wert": 30,
+    "einheit": "Jahre",
+    "geltung": "Südniedersachsen, Göttinger Wald",
+    "quelle": "gaertig-2023-physikalischer-bodenschutz",
+    "fundstelle": "Folien, nach Ebeling et al. 2017",
+    "status": "belegt",
+    "anmerkung": "Nach 10 Jahren Index 0,4–0,6; saurer Heidestandort nach 30–40 Jahren erst 0,5–0,6."
+  },
+  {
+    "id": "bo-th-bze-160006-nwsk90",
+    "groesse": "Nutzbare Wasserspeicherkapazität 0–90 cm, BZE-Punkt 160006 NP Hainich",
+    "wert": 141,
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen, BZE-II-Punkt NP Hainich, Standortseinheit RC2",
+    "quelle": "thueringenforst-2016-bze2-punktsteckbriefe",
+    "fundstelle": "Steckbrief Punkt 160006, S. 23",
+    "status": "belegt",
+    "anmerkung": "Braunerde-Terra fusca. Summe der Schichtwerte (eigene Rechnung). 0–60 cm 117 mm. 0–140 cm 182 mm."
+  },
+  {
+    "id": "bo-th-bze-160007-nwsk90",
+    "groesse": "Nutzbare Wasserspeicherkapazität 0–90 cm, BZE-Punkt 160007 Heiligenstadt",
+    "wert": 109,
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen, BZE-II-Punkt Heiligenstadt, Standortseinheit RC3",
+    "quelle": "thueringenforst-2016-bze2-punktsteckbriefe",
+    "fundstelle": "Steckbrief Punkt 160007",
+    "status": "belegt",
+    "anmerkung": "Braunerde-Rendzina. Summe der Schichtwerte (eigene Rechnung). 0–140 cm 148 mm."
+  },
+  {
+    "id": "bo-th-bze-160009-nwsk90",
+    "groesse": "Nutzbare Wasserspeicherkapazität 0–90 cm, BZE-Punkt 160009 Kleinberndten",
+    "wert": 77,
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen, BZE-II-Punkt Kleinberndten, Standortseinheit RC3",
+    "quelle": "thueringenforst-2016-bze2-punktsteckbriefe",
+    "fundstelle": "Steckbrief Punkt 160009",
+    "status": "belegt",
+    "anmerkung": "Normrendzina. Summe der Schichtwerte (eigene Rechnung). 0–140 cm 129 mm."
+  },
+  {
+    "id": "bo-th-bze-160008-nwsk90",
+    "groesse": "Nutzbare Wasserspeicherkapazität 0–90 cm, BZE-Punkt 160008 Keula",
+    "wert": 85,
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen, BZE-II-Punkt Keula, Standortseinheit RLL2",
+    "quelle": "thueringenforst-2016-bze2-punktsteckbriefe",
+    "fundstelle": "Steckbrief Punkt 160008",
+    "status": "belegt",
+    "anmerkung": "Normparabraunerde (Schlufflehm über Muschelkalk). Summe der Schichtwerte (eigene Rechnung)."
+  },
+  {
+    "id": "bo-th-bze-160012-nwsk90",
+    "groesse": "Nutzbare Wasserspeicherkapazität 0–90 cm, BZE-Punkt 160012 Horsmar",
+    "wert": 199,
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen, BZE-II-Punkt Horsmar, Standortseinheit RLL2w",
+    "quelle": "thueringenforst-2016-bze2-punktsteckbriefe",
+    "fundstelle": "Steckbrief Punkt 160012",
+    "status": "belegt",
+    "anmerkung": "Parabraunerde-Pseudogley (Schlufflehm über Muschelkalk). Summe der Schichtwerte (eigene Rechnung). 0–140 cm 257 mm."
+  },
+  {
+    "id": "bo-th-bze-160013-nwsk90",
+    "groesse": "Nutzbare Wasserspeicherkapazität 0–90 cm, BZE-Punkt 160013 Kammerforst",
+    "wert": 121,
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen, BZE-II-Punkt Kammerforst, Standortseinheit RL2",
+    "quelle": "thueringenforst-2016-bze2-punktsteckbriefe",
+    "fundstelle": "Steckbrief Punkt 160013",
+    "status": "belegt",
+    "anmerkung": "Braunerde-Parabraunerde (Schlufflehm über Muschelkalk). Summe der Schichtwerte (eigene Rechnung)."
+  },
+  {
+    "id": "bo-th-bze-160005-nwsk90",
+    "groesse": "Nutzbare Wasserspeicherkapazität 0–90 cm, BZE-Punkt 160005 Sollstedt",
+    "wert": 15,
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen, BZE-II-Punkt Sollstedt, Standortseinheit RC2",
+    "quelle": "thueringenforst-2016-bze2-punktsteckbriefe",
+    "fundstelle": "Steckbrief Punkt 160005",
+    "status": "belegt",
+    "anmerkung": "Braunerde-Rendzina (bis 95 % Grobboden). Summe der Schichtwerte (eigene Rechnung)."
+  },
+  {
+    "id": "bo-th-bze-substrat-c-nwsk90",
+    "groesse": "nWSK 0–90 cm der Thüringer BZE-Punkte mit Substratkürzel C (Median)",
+    "wert": 78,
+    "spanne": [
+      15,
+      143
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen, BZE II, 19 Punkte",
+    "quelle": "thueringenforst-2016-bze2-punktsteckbriefe",
+    "fundstelle": "alle Punktsteckbriefe, eigene Auswertung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Gruppierung nach dem Substratbuchstaben der Standortseinheit (C Carbonat, G Gestein/Skelett, S Sand, L Lehm, LL Lösslehm); Spanne = Minimum bis Maximum."
+  },
+  {
+    "id": "bo-th-bze-substrat-g-nwsk90",
+    "groesse": "nWSK 0–90 cm der Thüringer BZE-Punkte mit Substratkürzel G (Median)",
+    "wert": 61,
+    "spanne": [
+      14,
+      139
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen, BZE II, 34 Punkte",
+    "quelle": "thueringenforst-2016-bze2-punktsteckbriefe",
+    "fundstelle": "alle Punktsteckbriefe, eigene Auswertung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Gruppierung nach dem Substratbuchstaben der Standortseinheit (C Carbonat, G Gestein/Skelett, S Sand, L Lehm, LL Lösslehm); Spanne = Minimum bis Maximum."
+  },
+  {
+    "id": "bo-th-bze-substrat-s-nwsk90",
+    "groesse": "nWSK 0–90 cm der Thüringer BZE-Punkte mit Substratkürzel S (Median)",
+    "wert": 134,
+    "spanne": [
+      66,
+      186
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen, BZE II, 19 Punkte",
+    "quelle": "thueringenforst-2016-bze2-punktsteckbriefe",
+    "fundstelle": "alle Punktsteckbriefe, eigene Auswertung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Gruppierung nach dem Substratbuchstaben der Standortseinheit (C Carbonat, G Gestein/Skelett, S Sand, L Lehm, LL Lösslehm); Spanne = Minimum bis Maximum."
+  },
+  {
+    "id": "bo-th-bze-substrat-l-nwsk90",
+    "groesse": "nWSK 0–90 cm der Thüringer BZE-Punkte mit Substratkürzel L (Median)",
+    "wert": 144,
+    "spanne": [
+      121,
+      202
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen, BZE II, 9 Punkte",
+    "quelle": "thueringenforst-2016-bze2-punktsteckbriefe",
+    "fundstelle": "alle Punktsteckbriefe, eigene Auswertung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Gruppierung nach dem Substratbuchstaben der Standortseinheit (C Carbonat, G Gestein/Skelett, S Sand, L Lehm, LL Lösslehm); Spanne = Minimum bis Maximum."
+  },
+  {
+    "id": "bo-th-bze-substrat-ll-nwsk90",
+    "groesse": "nWSK 0–90 cm der Thüringer BZE-Punkte mit Substratkürzel LL (Median)",
+    "wert": 179,
+    "spanne": [
+      72,
+      220
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen, BZE II, 11 Punkte",
+    "quelle": "thueringenforst-2016-bze2-punktsteckbriefe",
+    "fundstelle": "alle Punktsteckbriefe, eigene Auswertung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Gruppierung nach dem Substratbuchstaben der Standortseinheit (C Carbonat, G Gestein/Skelett, S Sand, L Lehm, LL Lösslehm); Spanne = Minimum bis Maximum."
+  },
+  {
+    "id": "bo-th-bze-feuchte1-nwsk90",
+    "groesse": "nWSK 0–90 cm der Thüringer BZE-Punkte mit Feuchteziffer 1 (Median)",
+    "wert": 155,
+    "spanne": [
+      126,
+      220
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen, BZE II, 8 Punkte",
+    "quelle": "thueringenforst-2016-bze2-punktsteckbriefe",
+    "fundstelle": "alle Punktsteckbriefe, eigene Auswertung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Gruppierung nach der Ziffer der Standortseinheit; Spanne = Minimum bis Maximum."
+  },
+  {
+    "id": "bo-th-bze-feuchte2-nwsk90",
+    "groesse": "nWSK 0–90 cm der Thüringer BZE-Punkte mit Feuchteziffer 2 (Median)",
+    "wert": 106,
+    "spanne": [
+      14,
+      199
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen, BZE II, 46 Punkte",
+    "quelle": "thueringenforst-2016-bze2-punktsteckbriefe",
+    "fundstelle": "alle Punktsteckbriefe, eigene Auswertung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Gruppierung nach der Ziffer der Standortseinheit; Spanne = Minimum bis Maximum."
+  },
+  {
+    "id": "bo-th-bze-feuchte3-nwsk90",
+    "groesse": "nWSK 0–90 cm der Thüringer BZE-Punkte mit Feuchteziffer 3 (Median)",
+    "wert": 82,
+    "spanne": [
+      16,
+      188
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen, BZE II, 40 Punkte",
+    "quelle": "thueringenforst-2016-bze2-punktsteckbriefe",
+    "fundstelle": "alle Punktsteckbriefe, eigene Auswertung",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Gruppierung nach der Ziffer der Standortseinheit; Spanne = Minimum bis Maximum."
+  },
+  {
+    "id": "bo-th-bze-trophie-r-nwsk90",
+    "groesse": "nWSK 0–90 cm der Thüringer BZE-Punkte mit Trophie R (Median)",
+    "wert": 114,
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen, BZE II, 39 Punkte",
+    "quelle": "thueringenforst-2016-bze2-punktsteckbriefe",
+    "fundstelle": "alle Punktsteckbriefe, eigene Auswertung",
+    "status": "schaetzung"
+  },
+  {
+    "id": "bo-th-bze-trophie-m-nwsk90",
+    "groesse": "nWSK 0–90 cm der Thüringer BZE-Punkte mit Trophie M (Median)",
+    "wert": 105,
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen, BZE II, 48 Punkte",
+    "quelle": "thueringenforst-2016-bze2-punktsteckbriefe",
+    "fundstelle": "alle Punktsteckbriefe, eigene Auswertung",
+    "status": "schaetzung"
+  },
+  {
+    "id": "bo-th-bze-trophie-z-nwsk90",
+    "groesse": "nWSK 0–90 cm der Thüringer BZE-Punkte mit Trophie Z (Median)",
+    "wert": 66,
+    "einheit": "mm",
+    "bezugsjahr": 2007,
+    "geltung": "Thüringen, BZE II, 11 Punkte",
+    "quelle": "thueringenforst-2016-bze2-punktsteckbriefe",
+    "fundstelle": "alle Punktsteckbriefe, eigene Auswertung",
+    "status": "schaetzung"
+  },
+  {
+    "id": "bo-th-bze-rendzinen",
+    "groesse": "Anzahl Rendzinen unter den 98 Thüringer BZE-II-Punkten",
+    "wert": 12,
+    "einheit": "Punkte",
+    "geltung": "Thüringen, BZE II",
+    "quelle": "burse-2010-waldbodenzustandsbericht-thueringen",
+    "fundstelle": "PDF-S. 23",
+    "status": "belegt",
+    "anmerkung": "45 Braunerden, 11 Parabraunerden, 11 Podsole, 10 Pseudogleye, 5 Pararendzinen, 2 Terrae fuscae, 2 Gleye."
+  },
+  {
+    "id": "bo-th-bze-bs-silikat",
+    "groesse": "Basensättigung 10–30 cm, Median auf Schiefer, Rotliegendem und Buntsandstein",
+    "wert": 8,
+    "einheit": "%",
+    "geltung": "Thüringen, BZE II",
+    "quelle": "burse-2010-waldbodenzustandsbericht-thueringen",
+    "fundstelle": "Tab. 108, PDF-S. 186",
+    "status": "belegt",
+    "anmerkung": "Lösslehm 37 %. Carbonatwerte dieser Tabelle sind im Entwurf offensichtlich fehlerhaft."
+  },
+  {
+    "id": "bo-hainich-bodenwasser-entzug",
+    "groesse": "Im Sommer entzogenes Bodenwasser, ganzes Profil, Nationalpark Hainich 2006",
+    "spanne": [
+      85,
+      179
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2006,
+    "geltung": "Thüringen, Nationalpark Hainich (Löss über Muschelkalk)",
+    "quelle": "kraemer-2010-hainich-bodenwasser",
+    "fundstelle": "PDF-S. 67",
+    "status": "belegt",
+    "anmerkung": "0–45 cm 54–94 mm."
+  },
+  {
+    "id": "bo-hainich-interzeption",
+    "groesse": "Interzeption im Laubmischwald des Hainich",
+    "spanne": [
+      20,
+      41
+    ],
+    "einheit": "%",
+    "geltung": "Thüringen, Nationalpark Hainich",
+    "quelle": "kraemer-2010-hainich-bodenwasser",
+    "fundstelle": "Tab. 2.3, PDF-S. 37",
+    "status": "belegt"
+  },
+  {
+    "id": "bo-substratfeuchte-speicherduerr",
+    "groesse": "nFK-Spanne der Substratfeuchtestufe „speicherduerr“ (80 cm Bewertungstiefe)",
+    "spanne": [
+      0,
+      50
+    ],
+    "einheit": "mm",
+    "geltung": "Sachsen/Thüringen, Standortserkundung",
+    "quelle": "petzold-2016-altdaten-bodenwasserspeicher",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Bei 40 cm halbe, bei 160 cm doppelte Grenzen; haftfeucht über 190 mm."
+  },
+  {
+    "id": "bo-substratfeuchte-sehr-speichertrocken",
+    "groesse": "nFK-Spanne der Substratfeuchtestufe „sehr speichertrocken“ (80 cm Bewertungstiefe)",
+    "spanne": [
+      50,
+      80
+    ],
+    "einheit": "mm",
+    "geltung": "Sachsen/Thüringen, Standortserkundung",
+    "quelle": "petzold-2016-altdaten-bodenwasserspeicher",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Bei 40 cm halbe, bei 160 cm doppelte Grenzen; haftfeucht über 190 mm."
+  },
+  {
+    "id": "bo-substratfeuchte-speichertrocken",
+    "groesse": "nFK-Spanne der Substratfeuchtestufe „speichertrocken“ (80 cm Bewertungstiefe)",
+    "spanne": [
+      80,
+      90
+    ],
+    "einheit": "mm",
+    "geltung": "Sachsen/Thüringen, Standortserkundung",
+    "quelle": "petzold-2016-altdaten-bodenwasserspeicher",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Bei 40 cm halbe, bei 160 cm doppelte Grenzen; haftfeucht über 190 mm."
+  },
+  {
+    "id": "bo-substratfeuchte-maessig-speichertrocken",
+    "groesse": "nFK-Spanne der Substratfeuchtestufe „maessig speichertrocken“ (80 cm Bewertungstiefe)",
+    "spanne": [
+      90,
+      110
+    ],
+    "einheit": "mm",
+    "geltung": "Sachsen/Thüringen, Standortserkundung",
+    "quelle": "petzold-2016-altdaten-bodenwasserspeicher",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Bei 40 cm halbe, bei 160 cm doppelte Grenzen; haftfeucht über 190 mm."
+  },
+  {
+    "id": "bo-substratfeuchte-maessig-speicherfrisch",
+    "groesse": "nFK-Spanne der Substratfeuchtestufe „maessig speicherfrisch“ (80 cm Bewertungstiefe)",
+    "spanne": [
+      110,
+      130
+    ],
+    "einheit": "mm",
+    "geltung": "Sachsen/Thüringen, Standortserkundung",
+    "quelle": "petzold-2016-altdaten-bodenwasserspeicher",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Bei 40 cm halbe, bei 160 cm doppelte Grenzen; haftfeucht über 190 mm."
+  },
+  {
+    "id": "bo-substratfeuchte-speicherfrisch",
+    "groesse": "nFK-Spanne der Substratfeuchtestufe „speicherfrisch“ (80 cm Bewertungstiefe)",
+    "spanne": [
+      130,
+      150
+    ],
+    "einheit": "mm",
+    "geltung": "Sachsen/Thüringen, Standortserkundung",
+    "quelle": "petzold-2016-altdaten-bodenwasserspeicher",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Bei 40 cm halbe, bei 160 cm doppelte Grenzen; haftfeucht über 190 mm."
+  },
+  {
+    "id": "bo-substratfeuchte-maessig-haftfrisch",
+    "groesse": "nFK-Spanne der Substratfeuchtestufe „maessig haftfrisch“ (80 cm Bewertungstiefe)",
+    "spanne": [
+      150,
+      170
+    ],
+    "einheit": "mm",
+    "geltung": "Sachsen/Thüringen, Standortserkundung",
+    "quelle": "petzold-2016-altdaten-bodenwasserspeicher",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Bei 40 cm halbe, bei 160 cm doppelte Grenzen; haftfeucht über 190 mm."
+  },
+  {
+    "id": "bo-substratfeuchte-haftfrisch",
+    "groesse": "nFK-Spanne der Substratfeuchtestufe „haftfrisch“ (80 cm Bewertungstiefe)",
+    "spanne": [
+      170,
+      190
+    ],
+    "einheit": "mm",
+    "geltung": "Sachsen/Thüringen, Standortserkundung",
+    "quelle": "petzold-2016-altdaten-bodenwasserspeicher",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Bei 40 cm halbe, bei 160 cm doppelte Grenzen; haftfeucht über 190 mm."
+  }
+]
