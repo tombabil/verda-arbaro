@@ -19,6 +19,7 @@ import thueringenforst from '../../wissen/zahlen/thueringenforst-downloads.json'
 import betriebsformen from '../../wissen/zahlen/betriebsformen-versicherung-einnahmen.json' with { type: 'json' };
 import bodenrichtwerte from '../../wissen/zahlen/bodenrichtwerte.json' with { type: 'json' };
 import pefcThueringen from '../../wissen/zahlen/pefc-thueringen-2015.json' with { type: 'json' };
+import holzerntekosten from '../../wissen/zahlen/holzerntekosten.json' with { type: 'json' };
 import { erzeugeZahlen } from './zahlen.js';
 
 export const KENNZAHLENDATEIEN = {
@@ -34,6 +35,7 @@ export const KENNZAHLENDATEIEN = {
   'betriebsformen-versicherung-einnahmen.json': betriebsformen,
   'bodenrichtwerte.json': bodenrichtwerte,
   'pefc-thueringen-2015.json': pefcThueringen,
+  'holzerntekosten.json': holzerntekosten,
 };
 
 /** Zahlenzugriff mit Parametersatz Thüringen, Kennzahlen und Spielannahmen. */

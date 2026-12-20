@@ -176,7 +176,9 @@ test('Erntekostenfreier Erlös (Mischung Thüringen) gegen DB I Thüringer Staat
   const k24 = z.wert('th-erntekosten-staatswald-2024');
   t.diagnostic(`gegen 2024: Erlös ${erl.toFixed(2)} − ${e24} = ${(erl - e24).toFixed(2)}, Erntekosten ${k24} − ${ko.toFixed(2)} = ${(k24 - ko).toFixed(2)}, zusammen ${(ist - z.wert('th-db1-staatswald-2024')).toFixed(2)} €/Fm`);
   if (ist >= lo && ist <= hi) assert.fail('jetzt im Soll – bekannte Abweichung streichen');
-  bekannt(t, 'erntekostenfreier Erlös Mischung', ist, 62.3, 5); // Stand 3: 67,3
+  // Stand 6: offene Abweichung, Band [54,4; 59,4] vor dem Lauf aus dem Erntekostenanstieg festgelegt (Überschlag 56,4–57,4 €/Fm,
+  // PRUEFBERICHT.md, Stand 6); Stand 4/5: 62,3 ± 5.
+  bekannt(t, 'erntekostenfreier Erlös Mischung', ist, 56.9, 2.5); // Stand 3: 67,3
 });
 
 test('Erntemaß gegen Vorratsmaß (Soll: Efm/Vfm 0,8 ± 0,1)', opt, (t) => {
@@ -191,11 +193,13 @@ test('Erntemaß gegen Vorratsmaß (Soll: Efm/Vfm 0,8 ± 0,1)', opt, (t) => {
 // Harvesterkosten 0,47 Fm: Soll zwischen dem FVA-Wert im Mittelblock (15 €/Fm, Bewertungsmatrix) und dem oberen Wert der
 // Thüringer Ausschreibung 2025 für Gebirgsharvester (30,12 €/Efm) – die Spanne der belegten Sätze für hiebsreife
 // Nadelholzbestände; ein Radharvester auf befahrbarem Gelände soll nicht teurer sein als der teuerste Gebirgsharvester.
+// Stand 6: Untergrenze auf den Kostenstand 2023 gebracht (FVA-Satz 15 €/Fm, Kostenstand 2016, × Kostenindex Mittelblock 1,29);
+// bis Stand 5 der Rohwert 15 €/Fm. Obergrenze unverändert (Kostenstand 2025).
 test('Harvesterkosten bei 0,47 Fm Stückvolumen (Soll: FVA-Mittelblock bis Thüringer Ausschreibung 2025)', (t) => {
   const r = W.harvesterkosten(z, 0.47);
-  const lo = z.wert('erntekosten-fva-harvester-mittelblock');
+  const lo = W.fvaSatz(z, 'erntekosten-fva-harvester-mittelblock');
   const hi = z.spanne('pk-erntekosten-th-gebirgsharvester-2025')[1];
-  t.diagnostic(`Modell ${r.satz.toFixed(2)} €/Fm (Preisanpassung ×${r.preisanpassung.toFixed(3)}), Soll ${lo}–${hi} €/Fm; Baggerharvester TH 2025 ${z.wert('pk-erntekosten-th-baggerharvester-stehend-2025')} €/Efm`);
+  t.diagnostic(`Modell ${r.satz.toFixed(2)} €/Fm (Preisanpassung ×${r.preisanpassung.toFixed(3)}), Soll ${lo.toFixed(2)}–${hi} €/Fm; Baggerharvester TH 2025 ${z.wert('pk-erntekosten-th-baggerharvester-stehend-2025')} €/Efm`);
   assert.ok(r.satz >= lo && r.satz <= hi);
 });
 

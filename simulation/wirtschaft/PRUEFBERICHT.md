@@ -1,5 +1,189 @@
 # Prüfbericht Wirtschaftsmodul
 
+## Stand 6 (20.12.2026): belegte Holzerntekosten
+
+`node --test simulation/wirtschaft/test/`: 50 Prüfungen, 50 bestanden, keine übersprungen (Kern ladbar); neu
+`test/stand6.test.js`. `node --test` im Modulordner zählt 101, 101 bestanden. Gerechnet mit dem Kern-Koeffizientensatz
+`simulation/kern/koeffizienten.json`, SHA-256 `d50e8bbbf78a2f48e0a202345baa57e31d59a5a51bca97e4b430dcf6582818a7`.
+
+Auftrag: Die Erntekosten auf die belegten Werte des Eintrags `wissen/oekonomie/holzerntekosten-heute.md` und der Kennzahlen
+`wissen/zahlen/holzerntekosten.json` (`hk-…`) umstellen: Kostenindex je Verfahren statt Fortschreibung mit 0,81 %/a,
+Tragschlepper-Lohn aus der Kennzahl, Harvester-Preisanpassung mit belegter Spanne, Rückeentfernung nach Gelände, Kostenstand
+einheitlich 2023. Preise, Güteanteile, Aushaltungsregeln, Stammholzausbeute, Fixkosten und alle Toleranzen sind unverändert.
+`daten.js` lädt dafür zusätzlich `holzerntekosten.json`; der Parametersatz ist nicht geändert (der Zahlenzugriff liest die
+Kennzahlen direkt aus der Wissensbasis).
+
+### Festlegung vor der Änderung
+
+Vor der ersten Rechnung mit dem geänderten Modul festgelegt (Planungsnotiz, nichts nach Ansicht der Ergebnisse geändert):
+
+- **Einstellung**: keine. Die Stammholzausbeute (einzige Einstellgröße) hängt nicht von den Erntekosten ab und wird nicht neu
+  eingestellt. Erntekosten sind Eingangswerte.
+- **Zurückgehalten** (nur Prüfung, Toleranzen wie Stand 5): (1) Thüringer Privatwald Normaljahre ±10 Punkte; (2) TBN gemischt
+  Erlös ±10 %, Stammholzanteil ±10 Punkte; (3) TBN erntekostenfreier Erlös je Baumart ±10 % des Erlöses; (4) DB I Thüringer
+  Staatswald Normaljahre; (5) Reinertrag I Prüfbetrieb (50–130 €/ha; TBN ±10 % des Ertrags) und Größenklassen; (6) Sortentafeln
+  (Hülle) und Erlös gegen Tafelerlös ±10 %; (7) Hiebsmix gegen Bundesstatistik ±10 Punkte; Efm/Vfm 0,8 ± 0,1; Harvester 0,47 Fm.
+- **Überschlag** (nur aus Eingangsgrößen und Stand-5-Werten): Faktor neu ÷ alt je Verfahren Harvester-Tafel 1,211/1,102 = 1,099,
+  motormanuell und Schwachholzdeckel 1,52/1,166 = 1,303, Königsbronner 1,46/1,138 = 1,283. Mit den Hiebsmix-Erntekosten von Stand 5
+  gewichtet: Erntekosten +18,6 bis +23,6 % (Mischung Thüringen) bzw. bis +26,5 % (TBN-Mischungen). Erlöse, Sortimente,
+  Sortentafeln und Efm/Vfm sind unberührt.
+- **Bänder offener Abweichungen**, vorab aus dem Überschlag festgelegt (Überschlag ± 5 €/ha bzw. ± 2 €/Fm): Reinertrag I
+  Prüfbetrieb gegen die Spanne der Wissensbasis [7; 23] €/ha (Überschlag 12–18, ersetzt [30; 50]); nur falls das Soll verfehlt
+  würde: Reinertrag I gegen TBN gemischt Modell − TBN [−48; −32], 200–500 ha Modell − TBN [−81; −53] €/ha, erntekostenfreier
+  Erlös Kiefer Modell − TBN [−10; −3] €/Fm; erntekostenfreier Erlös Mischung Thüringen [54,4; 59,4] €/Fm (Überschlag 56,4–57,4,
+  ersetzt 62,3 ± 5). Alle übrigen Prüfungen ohne Band: Verfehlen bliebe rot.
+
+### 1. Eingangswerte vorher / nachher
+
+| Größe | Kennung | Stand 5 | Stand 6 |
+|---|---|---|---|
+| Kostenstand FVA motormanuell Nadel / Laub / Schwachholz (2004) | `sa-fva-kostenstand` → `hk-kostenindex-holzernte-motormanuell-2004-2023` | ×1,166 (1,00–1,34) | ×1,52 (1,45–1,61) |
+| Königsbronner Verfahren (2007) | → `hk-kostenindex-holzernte-koenigsbronner-2007-2023` | ×1,138 | ×1,46 (1,38–1,52) |
+| Hangvollernter (2008) | → `hk-kostenindex-holzernte-hangvollernter-2008-2023` | ×1,129 | ×1,40 (1,34–1,44) |
+| Starkholz am Hang motormanuell (2012) | → `hk-kostenindex-holzernte-starkholz-hang-2012-2023` | ×1,093 | ×1,29 (1,26–1,34) |
+| Harvester im Mittelblock (2016) | → `hk-kostenindex-holzernte-mittelblock-2016-2023` | ×1,058 | ×1,29 (1,23–1,37) |
+| Lohnkosten Tragschlepper je MAS | `sa-hf-lohnkosten-tragschlepper` → `hk-hf-lohnkosten-je-mas-tragschlepper-2011` | 39,22 | 39,22 (gleicher Wert, jetzt Kennzahl) |
+| Harvester-Preisanpassung (Tafel 2011 → 2023) | `sa-harvester-preisanpassung` | 1,102 (1,002–1,202, Gewinnannahme) | 1,211 (1,102–1,32) |
+| Rückeentfernung, Mehrkosten je 100 m über 150 m | `sa-erntekosten-zuschlaege`, `hk-rueck-forwarder-mehrkosten-je-100m-ebene` | 10 % pauschal | eben (bis 10 % Neigung) 4 % (3,5–5), befahrbarer Hang (bis 20 %) 10 %, steil 20 % |
+| Rückepferd, Gesamtverfahren | `th-pferd-gesamtverfahren-runkel` → `sa-pferd-kostenstand` | 36 €/Efm (2022) | 39 €/Efm (2023; Spanne 36–62,21) |
+| Seilkran | `pk-erntekosten-th-seilkran-gebirgsharvester-2023-mittel` | 45,87 €/Efm (2023) | unverändert (Spanne 43,7–52,0) |
+| Gebirgsharvester | `pk-erntekosten-th-gebirgsharvester-2025` | 25,54 €/Efm (2025) | unverändert, Kostenstand 2025 (Spanne 20,95–30,12) |
+
+**Kostenindex.** Die Faktoren stehen als Kennzahlen in der Wissensbasis (Status `schaetzung`, Herleitung im Eintrag:
+Personalkostenanteil des Verfahrens laut FVA-Matrix × Lohnfaktor TV-Forst/Tarifindex + Rest × Maschinen- und Kraftstoffindex,
+Leistung konstant). Das Modul liest Wert und Spanne über `KOSTENINDEX` (Zuordnung FVA-Satz → Index-Kennung) und bricht ab,
+wenn das Anfangsjahr des Index nicht zum Bezugsjahr des FVA-Satzes passt. Der motormanuelle Index gilt laut Kennzahl auch für
+Schwachholz (Personalkostenanteil 81 % statt 74 % ergibt ebenfalls 1,52).
+
+**Harvester-Preisanpassung.** Für die vollmechanisierte Ernte gibt es keinen Index 2011 → 2023 als Kennzahl. Der Eintrag
+empfiehlt den Faktor 1,10–1,32, Mitte 1,20: Marktbelege (österreichischer Verbandssatz 2023, Thüringer Staatswald 2014–2024 fast
+unverändert) als Untergrenze, Kostenindex bei gleicher Leistung (rund 1,32, nur im Eintragstext) als Obergrenze. Das Modul übernimmt
+diese Herleitung: Untergrenze wie bisher aus den Kennzahlen (1,102), Obergrenze 1,32 als Spielannahme, Faktor = Mitte 1,211
+(der Eintrag rundet auf 1,20; Unterschied 0,9 %).
+
+**Rückeentfernung.** Bezug laut Eintrag und Kennzahl: Prozent der Rückekosten je 100 m zusätzlicher mittlerer Rückeentfernung;
+das Modul wendet sie wie bisher auf den Rückeanteil der Harvester-/Forwarderkosten (Leistungstafel, Bezugsentfernung 150 m) über
+150 m an. Das Modul kennt das Gelände nur über die Hangneigung (`gelaende.hangneigung`, %). Klassengrenzen 10 % und 20 % sind eigene
+Wahl (keine Hangneigungsklassen der Rückeleistung in der Wissensbasis); 20 % so, dass die steilen Gassen der österreichischen
+Studie (Mittel 22 %) in „steil“ fallen. Der Steilsatz 20 % liegt unter der Mehrzeit von 22 % je 100 m
+(`hk-rueck-forwarder-mehrzeit-je-100m-steil-2007`, laut Kennzahl Obergrenze), der Hangsatz 10 % steht nur im Eintragstext.
+Seilkran, Gebirgsharvester und Pferd erhalten keinen Entfernungszuschlag (wie bisher).
+
+### 2. Erntekosten je Verfahren vorher / nachher (€/Fm)
+
+| Fall | Stand 5 | Stand 6 (Spanne) |
+|---|---|---|
+| Harvester 0,2 / 0,31 / 0,47 / 0,77 / 1,2 Fm | 45,10 / 32,84 / 24,02 / 16,86 / 11,78 | 49,57 / 36,09 / 26,40 (24,02–28,78) / 18,53 / 12,95 |
+| Harvester 0,13 / 0,15 Fm | 61,61 / 55,54 | 67,71 / 61,05 |
+| Harvester 0,1 Fm | 64,12 (Schwachholzdeckel) | 81,87 (Harvester, Tafel fortgesetzt) |
+| Harvester 0,08 Fm (Deckel motormanuell Schwachholz) | 64,12 | 83,60 (79,75–88,55) |
+| Grenze Harvester → motormanuell | rund 0,124 Fm | rund 0,098 Fm |
+| über 1,2 Fm (Königsbronner) | 15,93 | 20,44 (19,32–21,28) |
+| motormanuell Nadel / Laub / unter 20 cm BHD | 24,48 / 23,31 / 64,12 | 31,92 / 30,40 / 83,60 (Nadel 30,45–33,81, Laub 29,00–32,20) |
+| Hangzuschlag Harvester (Fichte 0,5 Fm: eben → 33 %) | 22,98 → 30,81 (+7,83) | 25,25 → 35,30 (+10,05) |
+| motormanuell am Hang 33 % (Nadel / Laub) | 28,41 (+3,93 / +5,10) | 33,54 (+1,62 / +3,14) |
+| Rückeanteil 0,13 / 0,47 / 1,2 Fm | 0,274 / 0,255 / 0,310 | unverändert |
+| Harvester 0,5 Fm, 450 m Rückeentfernung | 24,76 (×1,077, jedes Gelände) | eben 26,04 (×1,031), Hang 15 % 27,21 (×1,077), steil 25 % 29,16 (×1,155) |
+| Seilkran / Gebirgsharvester / Pferd | 45,87 / 25,54 / 36,00 | 45,87 / 25,54 / 39,00 |
+| Erntekosten Hiebsmix Fichte / Kiefer / Buche / Eiche; Mischung Thüringen | 18,41 / 19,12 / 23,50 / 23,46; 20,23 | 21,93 / 22,61 / 30,64 / 30,58; 24,96 |
+| Erntekosten Prüfbetrieb 250 ha (je verkauften Fm) | 23,47 | 28,29 |
+
+Der Anstieg im Prüfbetrieb (+20,5 %) liegt im Überschlag (+18,6 bis +23,6 %). Die Mischung liegt jetzt nahe an den Ist-Kosten des
+Thüringer Staatswalds 2024 (27,68 €/Fm; Abstand 2,72 statt 7,45 €/Fm).
+
+### 3. Einstellung vorher / nachher
+
+Keine Einstellung. Stammholzanteil BWI-Nutzung Thüringen F / K / B / E (verdichtet) unverändert 75,3 / 69,0 / 34,5 / 33,75 (Soll
+75,3 / 69,0 / 34,5 / 34,1 ± 5); Ausbeute unverändert 85,1 / 91,1 / 62,6 / 100 %.
+
+### 4. Zurückgehaltene Prüfungen vorher / nachher
+
+| Größe | Soll (Toleranz) | Stand 5 | Stand 6 | Wertung |
+|---|---|---|---|---|
+| Stammholzanteil Privatwald TH Normaljahre F / K / B / E | 70,6 / 64,4 / 34,5 / 36,5 ± 10 | 75,3 / 69,0 / 34,5 / 33,8 | gleich | gleich (im Soll) |
+| Reinertrag I Thüringer Prüfbetrieb 250 ha | 50–130 (Wissensbasis); TBN 55 ± 42,6 | 39 (bekannt, Band [30; 50]; TBN im Soll) | 15,3 (offene Abweichung, Band [7; 23]; TBN im Soll, 2,9 €/ha über der Grenze 12,4) | schlechter |
+| Reinertrag I, Baumarten wie TBN gemischt | wie oben (nur Auskunft) | 38 | 14 | schlechter |
+| Reinertrag I mit Stand-2-Aufbau (7,2 m³/ha) | – | 147 | 112 | – |
+| Reinertrag I je Betriebsgröße 200–500 / 500–1.000 / ab 1.000 ha | TBN 266 ± 69,4 / 51 ± 48,6 / 74 ± 49,5 | 251 / 94 / 77 (−15 / +43 / +3) | 204 / 64 / 48 (−62 / +13 / −26) | 200–500 und ab 1.000 schlechter (im Soll, 200–500 nur 7 €/ha vor der Grenze), 500–1.000 besser |
+| Erlös je Fm Prüfbetrieb gegen TBN gemischt | 66,8 ± 10 % | 74,03 (bekannt, Band [73,5; 78]) | gleich | gleich |
+| Stammholzanteil Prüfbetrieb gegen TBN gemischt | 32,9 ± 10 | 54,3 (bekannt, Band [48; 58]) | gleich | gleich |
+| Erntekostenfreier Erlös je Baumart F / K / B-E | 49,2 ± 6,9 / 35,4 ± 6,1 / 53,1 ± 7,2 | 51,95 / 37,91 / 56,17 | 48,62 / 34,37 / 48,87 | F und K besser (Abstand 2,75 → 0,58 bzw. 2,51 → 1,03), B-E schlechter (+3,07 → −4,23); alle im Soll |
+| Erntekostenfreier Erlös, Mischung Thüringen | DB I 30,44–44,20 | 61,1 (bekannt, 62,3 ± 5) | 56,4 (offene Abweichung, Band [54,4; 59,4]) | besser, weiter außerhalb |
+| Stammholzanteil Hiebsmix F / K / B / E gegen Bundesstatistik | 68,8 / 54,6 / 25,1 / 38,0 ± 10 | 69,6 / 70,3 / 25,2 / 39,2 (K bekannt, Band [63; 73]) | gleich | gleich |
+| Erlös je Fm Hiebsmix F / K / B / E | – | 79,75 / 67,20 / 75,07 / 138,25 | gleich | – |
+| Efm/Vfm F / K / B / E | 0,8 ± 0,1 | 0,841 / 0,822 / 0,821 / 0,743 | gleich | gleich |
+| Sortentafel-Punkte außerhalb der Hülle (von 40) | 0 | 19 | 19 (dieselben) | gleich |
+| Erlös gegen Tafelerlös F / K / B / E | 1 ± 0,10 | 0,92 / 1,00 / 0,91 / 0,90 | gleich | gleich |
+| Harvester 0,47 Fm | FVA-Mittelblock bis 30,12 (Stand 5: 15; Stand 6 umgestellt: 19,35) | 24,02 | 26,40 | im Soll |
+| Beispieljahr 10 ha (Ergebnis) | – | −139 €/ha | −243 €/ha (Ernte Buche 23,31 → 30,40 €/Fm) | – |
+| Vermögen Holz, Fichte 30 cm, 4 ha | – | 74.999 € | 72.371 € | – |
+
+Offene Abweichungen (je mit dem vorab festgelegten Band):
+
+- **Reinertrag I Prüfbetrieb gegen 50–130 €/ha**: 15,3 €/ha, Band [7; 23] (Überschlag 12–18). Ursache: Erntekosten +23,6 €/ha bei
+  4,9 Fm/ha. Der Abstand zum TBN (55 €/ha) zerlegt sich jetzt in Sortimente +37, Erntekosten −68, übriger Aufwand +46, sonstige
+  Erträge −54 €/ha: Die Erntekosten des Modells (28,29 €/Fm) liegen deutlich über dem Ernteaufwand der TBN-Gruppe (71 €/ha); der
+  TBN-Einschlag enthält aber 45 % Stockverkauf ohne Ernteaufwand des Betriebs (Stand 4). Das Soll 50–130 €/ha ist eine Spanne der
+  Wissensbasis für gemischten Privatwald im Normaljahr, nicht die TBN-Gruppe; gegen die TBN-Gruppe ist das Soll erfüllt.
+- **Erntekostenfreier Erlös, Mischung Thüringen**: 56,4 €/Fm, Band [54,4; 59,4] (Überschlag 56,4–57,4). Der Wert hat sich zum Soll hin
+  bewegt; der verbleibende Abstand zum DB I ist vor allem Erlös (Modell 81,36 gegen 64,14 €/Fm 2024).
+- Die nur bedingt festgelegten Bänder (Reinertrag gegen TBN, 200–500 ha, erntekostenfreier Erlös Kiefer) wurden nicht gebraucht:
+  Alle drei liegen im Soll.
+
+Verbessert: erntekostenfreier Erlös Fichte und Kiefer gegen TBN, 500–1.000 ha, erntekostenfreier Erlös der Mischung gegen DB I,
+Abstand der Erntekosten zum Thüringer Staatswald. Verschlechtert: Reinertrag I des Prüfbetriebs (39 → 15 €/ha), 200–500 ha
+(−15 → −62 €/ha, Grenze −69,4), ab 1.000 ha (+3 → −26), erntekostenfreier Erlös Buche-Eiche (jetzt unter dem TBN). Ursache in allen
+Fällen: höhere Erntekosten, vor allem motormanuelles Laubholz (+30 %).
+
+### 5. Umgestellte Prüfungen (nur Eingangswerte) und nachgeführte Abweichungen
+
+- `stand5.test.js`, Lohnkosten: Tragschleppersatz `z.wert('sa-hf-lohnkosten-tragschlepper')` → `z.wert('hk-hf-lohnkosten-je-mas-tragschlepper-2011')`
+  (gleicher Wert 39,22); Marktbeleg der Preisanpassung `pa.spanne[1]` → `pa.markt[1]` (die Spanne ist jetzt Marktbeleg bis Index).
+  Kennungen `hk-hf-lohnkosten-je-mas-tragschlepper-2011`, `sa-harvester-preisanpassung`.
+- `stand5.test.js`, Kostenstand FVA: Die Formel `F^((2023 − J)/12)` und die Probe mit Basis- und Zieljahr entfallen mit
+  `sa-fva-kostenstand`; geprüft werden weiter Bezugsjahre, Zieljahr 2023 und die Verwendung im Verfahren (Faktor jetzt in
+  `stand6.test.js`). Pferd `z.wert('th-pferd-gesamtverfahren-runkel')` (36) → `sa-pferd-kostenstand` (39).
+- `stand2.test.js`, „Zuschläge“: Rückeentfernung `a.rueckeanteil_mehr_je_100m` (0,10) → `hk-rueck-forwarder-mehrkosten-je-100m-ebene` / 100
+  (0,04; Fall ohne Hangneigung = eben). Kennungen `sa-erntekosten-zuschlaege`, `hk-rueck-forwarder-mehrkosten-je-100m-ebene`.
+- `plausibilitaet.test.js`, Harvester 0,47 Fm: Untergrenze `z.wert('erntekosten-fva-harvester-mittelblock')` (15, Kostenstand 2016) →
+  `W.fvaSatz(z, …)` (19,35, Kostenstand 2023), damit Soll und Modell denselben Kostenstand haben. Kennungen
+  `erntekosten-fva-harvester-mittelblock`, `hk-kostenindex-holzernte-mittelblock-2016-2023`. Die Prüfung wird dadurch strenger.
+- `betriebsebene.test.js`, Reinertrag I Prüfbetrieb gegen 50–130 €/ha: Band [30; 50] → offene Abweichung [7; 23] (vorab festgelegt).
+- `plausibilitaet.test.js`, erntekostenfreier Erlös Mischung: 62,3 ± 5 → offene Abweichung 56,9 ± 2,5 (vorab festgelegt, enger).
+- Neu `stand6.test.js`: Kostenindex je Verfahren aus der Kennzahl (Wert, Spanne, Bezugsjahr, Herkunft), Tragschlepper-Lohn aus der
+  Kennzahl, Preisanpassung mit Spanne, Rückeentfernungszuschlag nach Geländeklasse, Kostenstand und Spanne je Verfahren, Spanne der
+  Erntekosten eines Hiebs.
+- Unverändert gültig: `einheiten.test.js` (Tafel × 1,2 × Preisanpassung, Faktor = Mitte der Spanne).
+- Toleranzen und Soll-Werte: keine geändert (außer der Harvester-Untergrenze, siehe oben, auf den Kostenstand gebracht).
+
+### 6. Kostenstand je Größe
+
+Siehe README, Tabelle „Kostenstand je Größe“. Befund: Die Erntekosten stehen jetzt alle auf 2023 außer dem Gebirgsharvester
+(Thüringer Vergabe 2025; ein Index 2023 → 2025 für vollmechanisierte Verfahren ist keine Kennzahl, laut Anmerkung der
+Mittelblock-Kennzahl wären es rund +4 %). Die Holzpreise sind Mittel 2022–2024 (Preisjahr-Kennung 2024) und haben damit im Mittel
+den Stand 2023; sie werden nicht umgerechnet. Die übrigen Kosten (Kultur, Schutz, Wege, Fixkosten) haben den Stand ihrer Quelle
+(2006–2027) und sind nicht auf 2023 gebracht; ein belegter Index dafür liegt nicht vor (Zaun und Wuchshülle 2012, Wegeneubau 2013,
+FBG-Beitrag 2006 sind die ältesten).
+
+### 7. Was sich für frühere Aussagen verschiebt
+
+- „Motormanuell 24,48 / 23,31 / 64,12 €/Fm“ (Stand 5) gilt jetzt als 31,92 / 30,40 / 83,60 €/Fm; „Harvester 0,47 Fm 24,02 €/Fm,
+  Preisanpassung 1,10“ als 26,40 €/Fm, 1,21. Der Harvester ist ab rund 0,39 Fm Stückmasse billiger als motormanuelles Laubholz (Stand 5: rund 0,5 Fm).
+- Stand 5, „Reinertrag 39 €/ha“ → 15 €/ha; „500–1.000 ha +43“ → +13; „erntekostenfreier Erlös Mischung 61,1“ → 56,4.
+- Stand 5, „Ein belegter Kostenindex fehlt (`sa-fva-kostenstand`)“: erledigt (Kennzahlen `hk-kostenindex-holzernte-*`).
+- Rückeentfernung: Auf ebenem Gelände ist der Zuschlag nur noch zwei Fünftel so groß, am steilen Hang doppelt so groß.
+
+### 8. Offen
+
+- Harvester/Forwarder: Obergrenze der Preisanpassung (Index 2011 → 2023, 1,32) nur im Eintragstext; Leistungsentwicklung seit 2011
+  nicht belegt.
+- Gebirgsharvester auf Kostenstand 2025; Pferd 39 €/Efm nur im Eintragstext (Fortschreibung dort nicht hergeleitet).
+- Hangneigungsklassen der Rückeleistung (10 / 20 %) und der Hangsatz 10 % ohne Kennzahl.
+- Kultur-, Schutz-, Wege- und Fixkosten nicht auf 2023 gebracht.
+- Wissensbasis (nicht geändert, gemeldet): Kennzahl für den Kostenindex der vollmechanisierten Ernte 2011 → 2023 (Harvester,
+  Forwarder) mit Spanne; Kennzahl für das Pferdeverfahren auf Kostenstand 2023 mit Herleitung; Kennzahlen für die Mehrkosten je
+  100 m am befahrbaren Hang und steil mit Hangneigungsklassen; die Bezeichnung „Mitte 1,20“ im Eintrag (rechnerisch 1,21).
+
 ## Stand 5 (20.12.2026): Nachführung auf die Gegenprüfung der Modellwerte
 
 `node --test simulation/wirtschaft/test/`: 44 Prüfungen, 44 bestanden, keine übersprungen (Kern ladbar); neu
