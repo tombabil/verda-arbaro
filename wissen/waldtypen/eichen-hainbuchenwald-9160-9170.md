@@ -2,9 +2,9 @@
 titel: Eichen-Hainbuchenwälder (FFH-Lebensraumtypen 9160 und 9170)
 thema: waldtypen
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Thüringen (Arten und Regeln); Bewertungsschwellen Sachsen; Erhaltungszustand kontinentale Region Deutschlands
-quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, thueringenforst-2015-baumartenempfehlung-tabellenwerk, mueller-kroehling-2014-eichenwaelder-ffh, thueringenforst-2024-waldschutzinfo-eichenprachtkaefer, ffk-gotha-2024-bwi4-thueringen, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, dwd-2024-klimamittel-1991-2020, lwf-2010-kartieranleitung-mittelspecht, lwf-lfu-2014-kartieranleitung-bechsteinfledermaus, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, tmlnu-2009-positivliste-natura2000-wald]
+quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, thueringenforst-2015-baumartenempfehlung-tabellenwerk, mueller-kroehling-2014-eichenwaelder-ffh, thueringenforst-2024-waldschutzinfo-eichenprachtkaefer, ffk-gotha-2024-bwi4-thueringen, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, dwd-2024-klimamittel-1991-2020, lwf-2010-kartieranleitung-mittelspecht, lwf-lfu-2014-kartieranleitung-bechsteinfledermaus, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, tmlnu-2009-positivliste-natura2000-wald, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, utschick-2004-leitarten-waldvoegel, nussbaumer-2016-mastjahre-europa, dwd-2026-phaenologie-jahresmelder, kutscheidt-martens-2023-pilzwurzeln]
 ---
 
 # Eichen-Hainbuchenwälder (LRT 9160 und 9170)
@@ -91,6 +91,17 @@ Sekundäre Eichen-Hainbuchenwälder auf Buchenstandorten wandeln sich ohne Nutzu
 ## Streitpunkte
 
 - **Eichenwälder ohne Pflege oder mit Pflege?** Naturschutz will alte Eichen erhalten; ohne Eingriffe setzt sich aber die Buche durch [mueller-kroehling-2014-eichenwaelder-ffh, S. 67]. Prozessschutz und Erhalt des LRT können sich hier widersprechen.
+
+## Lebewelt (Ergänzung 2026-12-20)
+
+Übersicht in den Einträgen `../arten/lebewelt-*.md`. Hier nur, was diesen Waldtyp betrifft.
+
+- **Zeigerwerte (eigene Auswertung):** EIVE-Mittel der kennzeichnenden Krautschicht-Arten: Sternmieren-Eichen-Hainbuchenwald (9160) L 4,7, M 5,3, R 6,3, N 5,8; Labkraut-Eichen-Hainbuchenwald (9170) L 4,8, M 4,3, R 6,4, N 4,6 [dengler-2023-eive, Ergänzungsmaterial 8]. Große Sternmiere und Wald-Labkraut haben je die Ellenberg-Werte L 5, F 5, R 6, N 5 [schmidt-2011-waldartenliste-gefaesspflanzen, Tab. 2].
+- **Vögel:** Leitarten nach Flade für Eichen-Hainbuchenwälder sind u. a. Kleiber, Sumpfmeise, Gartenbaumläufer, Mittelspecht, Waldlaubsänger, Trauerschnäpper und Pirol [utschick-2004-leitarten-waldvoegel, Tab. 1]. Der Kernbeißer wird diesem Waldtyp zugeordnet [ebd., Fußzeile]. Siedlungsdichten für Thüringen wurden nicht gefunden.
+- **Mast:** Eichen tragen in Mittel- und Nordeuropa im Mittel alle 2,1–3,7 Jahre eine Mast [nussbaumer-2016-mastjahre-europa, S. 14]. Gelbhalsmäuse und Eichelhäher nutzen die Eicheln. Zahlen zur Gelbhalsmaus fehlen (siehe `../arten/lebewelt-saeugetiere-ohne-schalenwild.md`).
+- **Jahreslauf:** Die Stiel-Eiche entfaltet in Thüringen ihre Blätter im Mittel 2011–2024 am Tag 121, sechs Tage nach der Buche. Ihre Früchte reifen ab Tag 265 [dwd-2026-phaenologie-jahresmelder].
+- **Lichtwald:** Wegen der lichteren Kronen gibt es mehr Lichtarten als im Buchenwald. Tagfalter lichter Wälder sind in Thüringen nicht mit Daten belegt.
+- **Pilze:** Eiche und Hainbuche bilden Ektomykorrhiza [kutscheidt-martens-2023-pilzwurzeln]. Belegte Partnerpilze wurden nicht gefunden.
 
 ## Bedeutung für Waldbesitzer
 

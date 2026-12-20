@@ -2,9 +2,9 @@
 titel: Schlucht- und Hangmischwälder (FFH-Lebensraumtyp 9180*)
 thema: waldtypen
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Thüringen (Ansprache, Arten, Hainich-Fläche); Bewertungsschwellen Sachsen; Tierarten Bayern; Erhaltungszustand kontinentale Region Deutschlands
-quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, bmu-2020-ffh-bericht-2019-lrt, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thueringenforst-2024-waldschutzinfo-eschentriebsterben, franz-2023-feuersalamander-blw, droessler-2025-bergahorn-thueringen, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen]
+quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, bmu-2020-ffh-bericht-2019-lrt, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thueringenforst-2024-waldschutzinfo-eschentriebsterben, franz-2023-feuersalamander-blw, droessler-2025-bergahorn-thueringen, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, kutscheidt-martens-2023-pilzwurzeln]
 ---
 
 # Schlucht- und Hangmischwälder (LRT 9180*)
@@ -81,6 +81,15 @@ Auf rutschenden Hängen und Blockschutt hält die natürliche Störung den Wald 
 
 - **Erhaltungszustand:** Bundesweit günstig, obwohl die Esche als Hauptbaumart stark geschädigt ist [hlnug-2025-lrt-vergleich-he-de, Tabelle; thueringenforst-2024-waldschutzinfo-eschentriebsterben, S. 2]. Die gelesenen Quellen erklären diesen Gegensatz nicht.
 - **Ansprache:** Thüringen erfasst schon Bestände ab 0,3 ha und mit über 10 % Edellaubholz im Oberstand, Sachsen erst ab 0,5 ha und mit eigenen Schwellen; derselbe Bestand kann also je nach Land verschieden eingestuft werden.
+
+## Lebewelt (Ergänzung 2026-12-20)
+
+Übersicht in den Einträgen `../arten/lebewelt-*.md`. Hier nur, was diesen Waldtyp betrifft.
+
+- **Zeigerwerte (eigene Auswertung):** Das EIVE-Mittel der kennzeichnenden Krautschicht-Arten liegt bei L 4,0, M 4,8, R 6,6 und N 6,3 [dengler-2023-eive, Ergänzungsmaterial 8]. Das Ausdauernde Silberblatt (*Lunaria rediviva*) hat die Ellenberg-Werte L 4, F 6, R 7, N 8, das Große Springkraut F 7, N 6 [schmidt-2011-waldartenliste-gefaesspflanzen, Tab. 2].
+- **Pilze:** Ahorn, Esche und Ulme bilden arbuskuläre Mykorrhiza. Unter ihnen wachsen deshalb kaum Mykorrhiza-Hutpilze [kutscheidt-martens-2023-pilzwurzeln].
+- **Amphibien:** Der Feuersalamander lebt in Bachschluchten. Siehe `../arten/feuersalamander.md`.
+- **Vögel und Säuger:** Für Thüringer Schluchtwälder wurden keine eigenen Daten gefunden.
 
 ## Bedeutung für Waldbesitzer
 

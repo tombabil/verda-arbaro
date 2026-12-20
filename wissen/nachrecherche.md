@@ -666,3 +666,16 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 - Totholz im Bach: 406 gegen 800–1.000 Euro je Kilometer, ungeklärt.
 - Feldstudien zu Sturmschäden an gestuften Waldrändern (Widerspruch zwischen zwei Landesanstalten).
 - Die Einträge `wissen/arten/biber-thueringen.md` und `wissen/wasser-landschaft/biber-im-wald.md` überschneiden sich; abgleichen und gegenseitig verweisen.
+
+## Aus der Recherche Lebewelt je Waldgesellschaft (20.12.2026)
+
+- Siedlungsdichten der Brutvögel für Hainich, Thüringer Wald und Kiefernforste; Leitarten für Nadelforste und Kahlschläge (Flade 1994, nur als Buch); Atlas der Brutvögel Thüringens 2022 (Kaufwerk).
+- Gelbhalsmaus und Haselmaus: Dichten und Reaktion auf Eichenmast; Baummarder, Iltis, Hermelin, Eichhörnchen in Thüringen.
+- Lichtschwellen und kritische Deckung für Land-Reitgras und Wolliges Reitgras; Verjüngungsausfall je Deckungsgrad der Konkurrenzvegetation.
+- Thüringer Liste der Altwaldzeiger; Übertragbarkeit der Tieflandliste auf das Bergland.
+- Waldameisen, Laufkäfer, Schnecken, Tagfalter lichter Wälder in Thüringen; Amphibienphänologie (Naturschutzreport 31/2025, gesperrte Landesseite).
+- Fruchtungsmonate der Pilze je Gattung; Partnerpilze von Eiche, Hainbuche und Douglasie.
+- Thüringer Fruktifikationsreihe der Buche (Waldzustandsbericht); Schutzgebietsverordnungen mit Sperrzeiten für die Holzernte.
+- Widersprüche: Waschbärstrecke 2023/24 (12.956 laut Landtag, 15.364 laut Verband); Mast und Hitze; Ursache des Insektenrückgangs im Wald (Landnutzung oder Wetter).
+- Erscheinungsjahr von LWF Wissen 86 am Heft prüfen (Steckbrief `blaschke-2022-pilze-buche`).
+- Nicht frei zugänglich: Seibold u. a. 2019 (Volltext), Müller u. a. 2023, Schall u. a. 2018, Nussbaumer u. a. 2020, Südbeck u. a. 2005/2025, Ellenberg u. a. 2001.

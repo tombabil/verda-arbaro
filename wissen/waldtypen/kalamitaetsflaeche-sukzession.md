@@ -2,9 +2,9 @@
 titel: Kalamitäts- und Kahlfläche mit Sukzession – Pionierwald aus Birke, Aspe, Eberesche und Weide
 thema: waldtypen
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Thüringen (Flächen, Kyrill-Beispiel); Ablauf aus Südniedersachsen (Göttinger Wald) und europäischen Studien
-quellen: [tlubn-2021-rote-listen-thueringen, huth-2020-wiederbewaldung-kyrill, dierschke-2014-sukzession-kahlschlag, wagner-2022-wiederbewaldung-schadflaechen, schmidt-2019-pionierbaumarten, ffk-gotha-2024-bwi4-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, nlp-hainich-2026-website, pefc-thueringen-2025-waldbericht, arenhoevel-2017-fichte-thueringen, thueringenforst-2025-waldschutzinfo-buchdrucker]
+quellen: [tlubn-2021-rote-listen-thueringen, huth-2020-wiederbewaldung-kyrill, dierschke-2014-sukzession-kahlschlag, wagner-2022-wiederbewaldung-schadflaechen, schmidt-2019-pionierbaumarten, ffk-gotha-2024-bwi4-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, nlp-hainich-2026-website, pefc-thueringen-2025-waldbericht, arenhoevel-2017-fichte-thueringen, thueringenforst-2025-waldschutzinfo-buchdrucker, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, henkel-1989-schneebruchflaechen-thueringer-gebirge, schreiner-2001-brombeeren-nadelwald, gaudio-2011-licht-unterwuchs, boehmer-2010-etablierungsblockaden, graser-2023-stoerung-harz-voegel, tiebel-2017-strukturelemente-voegel, mey-1997-thueringer-wald-offenlandvoegel, mueller-kroehling-2005-reptilien-wald, hartel-2025-gelbbauchunke-fahrspuren, fuerjes-miko-2025-waldameisen]
 ---
 
 # Kalamitätsfläche und Sukzession zum Pionierwald
@@ -119,6 +119,18 @@ Im Hainich kommen in Lücken zuerst Pionierbäume, später setzt sich die Buche 
 - **Räumen oder liegen lassen:** Räumung fördert Pioniere, senkt aber Schlusswaldarten [wagner-2022-wiederbewaldung-schadflaechen].
 
 **Rote Liste Thüringen 2021** [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]: Die Schlagfluren (Epilobio-Atropetum, Epilobio-Digitalietum, Senecioni-Epilobietum), die Vorwaldgesellschaften Senecio fuchsii-Sambucetum racemosae, Salicetum capreae und die Rubus idaeus-Gesellschaft sind ungefährdet. Biotoptypen: „Kahlschläge und Fluren der Lichtungen“ auf kalkarmem Standort ungefährdet, auf kalkreichem Standort V; „Vorwälder“ ungefährdet. Auch die Pionierbaumarten (Hänge-Birke, Sal-Weide, Eberesche) sind ungefährdet. Vollständige Übersicht: `../arten/rote-liste-thueringen-waldarten.md`.
+
+## Lebewelt (Ergänzung 2026-12-20)
+
+Übersicht in den Einträgen `../arten/lebewelt-*.md`. Hier nur, was diesen Waldtyp betrifft.
+
+- **Zeigerwerte (eigene Auswertung):** Das EIVE-Mittel der Schlagflur-Arten (u. a. Weidenröschen, Himbeere, Fingerhut, Land-Reitgras) liegt bei L 6,3, M 4,7, R 5,1 und N 6,2. Licht- und Stickstoffwerte sind damit deutlich höher als im geschlossenen Wald [dengler-2023-eive, Ergänzungsmaterial 8]. Das Schmalblättrige Weidenröschen hat die Ellenberg-Werte L 8, N 8, die Himbeere L 7, N 6 [schmidt-2011-waldartenliste-gefaesspflanzen, Tab. 2].
+- **Abfolge (Thüringer Wald, Fichte):** Auf Weidenröschen und Greiskraut folgen nach 3–5 Jahren Binsen und Seggen auf verdichteten Flächen bzw. Himbeere auf besseren Böden [henkel-1989-schneebruchflaechen-thueringer-gebirge, S. 275–278].
+- **Konkurrenz:** Brombeere bildet erste Ranken ab 3 %, dichte Decken ab 10 % relativem Licht [schreiner-2001-brombeeren-nadelwald]. Die Himbeere fehlt unter 10 % Licht und ist bei etwa 45 % am stärksten [gaudio-2011-licht-unterwuchs, Introduction]. Gegen Brombeere wirkt ein Schnitt nur im Juli bis Anfang August [boehmer-2010-etablierungsblockaden, S. 19].
+- **Vögel:** Unberäumte Störungsflächen sind artenreicher als beräumte und als vitale Fichte. Der Baumpieper erreicht sein Maximum 5–6 Jahre nach der Störung, Fitis und Heckenbraunelle nach 10–15 Jahren [graser-2023-stoerung-harz-voegel]. Auf Kyrill-Flächen im Thüringer Wald fanden sich unter belassenen Hochstubben und Wurzeltellern in 22,6 % der Kotfallen Vogelkot, ohne sie nur in 7,8 % [tiebel-2017-strukturelemente-voegel, Abb. 3]. Nach den Kahlschlägen der 1940er-Jahre besiedelte die Feldlerche vorübergehend die Hochlagen des Thüringer Waldes [mey-1997-thueringer-wald-offenlandvoegel, S. 115].
+- **Reptilien:** Die Waldeidechse besiedelt neue Lichtungen rasch [mueller-kroehling-2005-reptilien-wald, S. 3].
+- **Amphibien:** Pfützen in Fahrspuren können Gelbbauchunken-Populationen tragen. Im Dürrejahr 2022 entstanden dort aber rund 90 % weniger Gewässer [hartel-2025-gelbbauchunke-fahrspuren, Abstract].
+- **Waldameisen:** Wo Kahlschlag unvermeidbar ist, wird empfohlen, die Nester umzusiedeln [fuerjes-miko-2025-waldameisen].
 
 ## Bedeutung für Waldbesitzer
 

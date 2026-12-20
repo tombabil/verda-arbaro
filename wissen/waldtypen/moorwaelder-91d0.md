@@ -2,9 +2,9 @@
 titel: Moorwälder (FFH-Lebensraumtyp 91D0*)
 thema: waldtypen
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Thüringen (Ansprache, Arten); Erfassung, Untertypen und Beeinträchtigungen Sachsen; Tierarten Bayern; Erhaltungszustand kontinentale Region Deutschlands
-quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, rlz-2026-artenlisten-saeugetiere-amphibien, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen]
+quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, rlz-2026-artenlisten-saeugetiere-amphibien, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, utschick-2004-leitarten-waldvoegel, mueller-kroehling-2005-reptilien-wald, weckesser-schmidt-2004-luzulo-fagetum]
 ---
 
 # Moorwälder (LRT 91D0*)
@@ -81,6 +81,15 @@ Moorbirkenwälder auf Torf können nach Brand oder Kahlschlag als Übergangsstad
 
 - **Erlen-Birken-Moorwald:** Thüringen führt den Torfmoos-Birken-Erlenbruchwald (Alno-Betuletum) teilweise unter 91D0 und erfasst Erlen-Birken-Mischwälder auf Torf, wenn die Birke über 30 % im Oberstand erreicht [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 91D0, S. 1–2]; Sachsen schließt erlendominierte Bestände aus 91D1 aus [lfulg-2009-kbs-wald-lrt-sachsen, S. 32]. Die Abgrenzung ist zwischen den Ländern also verschieden.
 - **Sekundäre Fichten-Moorwälder:** Ein durch Entwässerung entstandener Fichtenbestand kann LRT sein, obwohl er Folge einer Beeinträchtigung ist [lfulg-2009-kbs-wald-lrt-sachsen, S. 43–44]. Ob Wiedervernässung ihn dann gefährdet oder verbessert, beantworten die gelesenen Quellen nicht.
+
+## Lebewelt (Ergänzung 2026-12-20)
+
+Übersicht in den Einträgen `../arten/lebewelt-*.md`. Hier nur, was diesen Waldtyp betrifft.
+
+- **Zeigerwerte (eigene Auswertung):** Das EIVE-Mittel der kennzeichnenden Krautschicht-Arten liegt bei L 5,6, M 6,0, R 3,3 und N 2,9. Das zeigt nasse, saure und nährstoffarme Böden [dengler-2023-eive, Ergänzungsmaterial 8]. Das Pfeifengras hat die Ellenberg-Werte L 7, F 7, N 2, die Preiselbeere N 1 [schmidt-2011-waldartenliste-gefaesspflanzen, Tab. 2].
+- **Vögel:** Waldschnepfe und Berglaubsänger werden dem Moorwald zugeordnet, die Weidenmeise dem Moor- und Bruchwald [utschick-2004-leitarten-waldvoegel, Tab. 1, Fußzeile].
+- **Reptilien:** Waldeidechse und Kreuzotter leben auch in Mooren und an feuchten Säumen [mueller-kroehling-2005-reptilien-wald, S. 3–5]. In Thüringen ist die Kreuzotter vom Aussterben bedroht, die Waldeidechse gefährdet [tlubn-2021-rote-listen-thueringen, Gesamttabelle].
+- **Stickstoff:** Wälder nährstoffarmer Standorte sind am wenigsten widerstandsfähig gegen Eutrophierung (Befunde aus Wiederholungsaufnahmen im Solling) [weckesser-schmidt-2004-luzulo-fagetum, S. 201–203].
 
 ## Bedeutung für Waldbesitzer
 

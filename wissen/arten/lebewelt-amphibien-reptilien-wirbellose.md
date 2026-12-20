@@ -1,0 +1,77 @@
+---
+titel: Amphibien, Reptilien, Insekten und Weichtiere im Wald – Lebensräume, Rückgangsbefunde, Waldameisen, Falter
+thema: arten
+status: belegt
+stand: 2026-12-20
+geltung: Deutschland, Exploratorien (darunter Hainich-Dün in Thüringen); einzelne Befunde aus Bayern, Mitteleuropa und Rumänien
+quellen: [seibold-2019-arthropodenrueckgang, staab-2023-insektenrueckgang-wald, pollierer-2025-bodenfauna-exploratorien, mueller-kroehling-2005-reptilien-wald, hartel-2025-gelbbauchunke-fahrspuren, fuerjes-miko-2025-waldameisen, tlt-2024-drs-7-10467-waschbaer, tlubn-2021-rote-listen-thueringen, rlz-2026-artenlisten-saeugetiere-amphibien]
+---
+
+# Amphibien, Reptilien, Insekten und Weichtiere im Wald
+
+## Kurzfassung
+
+Für die Wirbellosen des Waldes gibt es aus Thüringen vor allem die Messreihen der Biodiversitäts-Exploratorien (Hainich-Dün). Danach nahmen Biomasse und Artenzahl der Fluginsekten (Käfer, Wanzen, Spinnen u. a.) im Wald von 2008 bis 2017 deutlich ab: Biomasse um 41 %, Artenzahl um 36 % [seibold-2019-arthropodenrueckgang]. Am stärksten verloren große und räuberische Arten; der Rückgang war stärker bei vielen gebietsfremden Bäumen und hoher früherer Holzentnahme [staab-2023-insektenrueckgang-wald]. Die Bodenfauna ging dagegen nicht zurück [pollierer-2025-bodenfauna-exploratorien]. Reptilien und viele Amphibien des Waldes sind auf Lichtungen, Säume und kleine, besonnte Gewässer angewiesen, auch auf Fahrspuren. Eichenprozessionsspinner siehe `../klima-schaeden/eichenprozessionsspinner.md`; Zecken werden hier nicht behandelt.
+
+## Grundlagen
+
+### Amphibien
+
+- Typische Waldamphibien in Thüringen und ihr Status nach der Thüringer Roten Liste 2021: Feuersalamander (*Salamandra salamandra*) gefährdet, Bergmolch (*Ichthyosaura alpestris*) gefährdet, Grasfrosch (*Rana temporaria*) ungefährdet, Gelbbauchunke (*Bombina variegata*) vom Aussterben bedroht [tlubn-2021-rote-listen-thueringen, Gesamttabelle; Übersicht in `rote-liste-thueringen-waldarten.md`]. Erdkröte (*Bufo bufo*) und Fadenmolch (*Lissotriton helveticus*) sind bundesweit ungefährdet [rlz-2026-artenlisten-saeugetiere-amphibien, Amphibien].
+- Gelbbauchunke: In einem rumänischen Waldgebiet trugen allein 157 Wegpfützen und Fahrspuren die Population (etwa 25 Gewässer/km² in feuchten Jahren); im Dürrejahr 2022 entstanden rund 90 % weniger Gewässer [hartel-2025-gelbbauchunke-fahrspuren, Abstract]. Waschbär-Prädation gilt lokal als Gefahr [tlt-2024-drs-7-10467-waschbaer, Anlage S. 1].
+- Feuersalamander siehe den eigenen Eintrag `feuersalamander.md`.
+
+### Reptilien
+
+- „Waldreptilien“ (kälteresistent, lebendgebärend): Waldeidechse (*Zootoca vivipara*), Blindschleiche (*Anguis fragilis*), Kreuzotter (*Vipera berus*). „Saumreptilien“ (wärmebedürftig): Zauneidechse (*Lacerta agilis*), Schlingnatter (*Coronella austriaca*), Ringelnatter (*Natrix natrix*) [mueller-kroehling-2005-reptilien-wald, S. 1–3].
+- Die Waldeidechse besiedelt neue Lichtungen rasch; die Blindschleiche lebt in unterholzreichem Laubwald mit liegendem Totholz; die Kreuzotter verliert Lebensraum, wenn Lichtungen an Winterquartieren und Paarungsplätzen aufgeforstet werden [ebd., S. 3–5].
+- Thüringen 2021: Kreuzotter vom Aussterben bedroht, Waldeidechse gefährdet [tlubn-2021-rote-listen-thueringen, Gesamttabelle].
+
+### Insektenrückgang im Wald (Exploratorien, Thüringen beteiligt)
+
+| Befund | Zeitraum | Zahl | Beleg |
+|---|---|---|---|
+| Arthropoden-Biomasse Wald (30 Flächen) | 2008–2017 | −41 % | [seibold-2019-arthropodenrueckgang, Abstract] |
+| Arthropoden-Artenzahl Wald | 2008–2017 | −36 % | [seibold-2019-arthropodenrueckgang, Abstract] |
+| Abundanz Wald | 2008–2017 | nicht signifikant | [seibold-2019-arthropodenrueckgang, Abstract] |
+| Grünland zum Vergleich: Biomasse / Arten / Abundanz | 2008–2017 | −67 % / −34 % / −78 % | [seibold-2019-arthropodenrueckgang, Abstract] |
+| Käfer und Wanzen, 140 Waldflächen: Korrelation Artenzahl bzw. Biomasse mit der Zeit | 2008–2017 | r = −0,18 bzw. −0,15 | [staab-2023-insektenrueckgang-wald, Fig. 1] |
+| Räuber (Abundanz) / Pflanzenfresser (Abundanz) | 2008–2017 | r = −0,30 / +0,39 | [staab-2023-insektenrueckgang-wald, Results] |
+| Bodenfauna, 48 Wälder | 2008–2020 | kein Rückgang | [pollierer-2025-bodenfauna-exploratorien, Abstract] |
+
+- Treiber nach Staab et al.: stärkerer Rückgang auf Flächen mit hohem Anteil gebietsfremder Baumarten und mit hoher Holzentnahme in den 10–15 Jahren vor Messbeginn [staab-2023-insektenrueckgang-wald, Discussion].
+
+### Waldameisen
+
+- Rote Waldameisen (*Formica rufa*-Gruppe) ernähren sich zu großen Teilen von Honigtau (42–70 % je nach Studie) und Insekten (33–45 %) [fuerjes-miko-2025-waldameisen, Ernährung]. Ein Volk mit 200.000 Arbeiterinnen trug 1.000–10.000 Larven der Kleinen Fichtenblattwespe am Tag ein [ebd.].
+- Kolonien brauchen Jahrzehnte bis zur vollen Wirkung; Dachs und Wildschwein graben Nester auf; bei unvermeidbarem Kahlschlag wird Umsiedlung empfohlen [ebd.].
+- Hügeldichten je Hektar für Thüringen oder Mitteldeutschland: nicht gefunden (offen).
+
+### Tagfalter lichter Wälder
+
+- Für Tagfalter lichter Wälder wurde keine Thüringer Quelle gelesen. Als Spielauswahl (Annahme, ohne Beleg) dienen Großer und Kleiner Schillerfalter (*Apatura iris*, *A. ilia*), Kleiner Eisvogel (*Limenitis camilla*), Kaisermantel (*Argynnis paphia*) und Waldbrettspiel (*Pararge aegeria*); zu Lichtwaldarten allgemein siehe `../waldtypen/eichen-trockenwaelder-thueringen.md`.
+
+## Zahlen
+
+Kennzahlen in `../zahlen/lebewelt.json` (Kennungen `lw-insekten-…`, `lw-gelbbauchunke-…`, `lw-waldameise-…`).
+
+## Streitpunkte
+
+- **Ursache des Insektenrückgangs:** Seibold et al. und Staab et al. sehen Landnutzung und Waldbewirtschaftung als Mitursache. Eine Neuauswertung der Krefelder Daten (Müller et al. 2023, Nature 628: 349–354, Bezahlschranke, nur Zusammenfassung über Europe PMC gelesen, kein Steckbrief) erklärt Rückgang und Wiederanstieg der Biomasse allein mit dem Wetter; ein Preprint widerspricht dem. Keine Waldstudie.
+- **Über und unter dem Boden:** Rückgang bei Fluginsekten, kein Rückgang bei Bodenfauna. Kein Widerspruch, sondern verschiedene Tiergruppen.
+
+## Bedeutung für Waldbesitzer
+
+- Fahrspuren und Pfützen auf Rückegassen können Laichgewässer der Gelbbauchunke sein; Instandsetzung im Sommer kann Laich vernichten (Folgerung).
+- Besonnte Lichtungen, Säume und liegendes Totholz fördern Reptilien; Aufforstung von Lichtungen kann Kreuzottervorkommen beenden.
+
+## Bedeutung für die Simulation
+
+- **Belegt:** Arthropoden-Biomasse im Wirtschaftswald 2008–2017 −41 %; im Spiel als Hintergrundtrend, nicht als Folge einzelner Spielerhandlungen.
+- **Belegt (Korrelation):** Hoher Anteil gebietsfremder Baumarten und starke Holzentnahme gehen mit stärkerem Insektenrückgang einher.
+- **Spielannahme:** Reptilien sichtbar nur auf Lichtungen, Kalamitätsflächen und Säumen von April bis September; Amphibien-Laichwanderung März bis April bei feuchtem Wetter über 5 °C (Annahme, keine Thüringer Quelle gelesen).
+
+## Offene Fragen
+
+- Thüringer Amphibien- und Reptilienatlas (Naturschutzreport 2025 auf gesperrter Seite), Laichzeiten nach Monaten.
+- Waldameisen-Hügeldichten, Laufkäfer als Zeiger für Waldkontinuität, Schnecken im Kalkbuchenwald.

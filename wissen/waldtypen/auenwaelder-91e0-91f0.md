@@ -2,9 +2,9 @@
 titel: Auenwälder – Erlen-Eschen- und Weichholzauen (91E0*) sowie Hartholzauen (91F0)
 thema: waldtypen
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Thüringen (Ansprache, Arten, Hainich-Fläche); Erfassung und Wasserhaushalt Sachsen; Tierarten Bayern; Erhaltungszustand kontinentale Region Deutschlands
-quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thueringenforst-2024-waldschutzinfo-eschentriebsterben, bushart-suck-2008-pnv-thueringen, pefc-thueringen-2015-waldbericht, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen]
+quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thueringenforst-2024-waldschutzinfo-eschentriebsterben, bushart-suck-2008-pnv-thueringen, pefc-thueringen-2015-waldbericht, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, wartena-ewald-2020-sonderstandorte-hainich, utschick-2004-leitarten-waldvoegel, djv-2026-jahresstrecken-raubwild-feldhase, tlt-2024-drs-7-10467-waschbaer, kutscheidt-martens-2023-pilzwurzeln]
 ---
 
 # Auenwälder (LRT 91E0* und 91F0)
@@ -101,6 +101,16 @@ Beide Typen hängen am Wasserregime des Gewässers: Weichholzauen brauchen ein i
 - **Überflutung bei 91F0 (nach Prüfung kein echter Widerspruch):** Die Angabe „ein- bis zweimal kurzfristig“ stammt aus den allgemeinen BfN-Angaben im Thüringer Steckbrief, der ausdrücklich auch seltenere lange Überflutungen nennt; Sachsen beschreibt die Dauer (einige Tage bis Wochen), nicht die Häufigkeit. Beide Angaben sind miteinander vereinbar.
 - **Trend 2025:** Die Trendangaben für 91D0–91F0 sind in der hessischen Vergleichstabelle schlecht lesbar; die hier genannten Trends sind eine Lesart und an der BfN-Originaltabelle zu prüfen.
 - **Fläche 91F0 gestiegen, 91E0 gesunken:** Die Tabelle erklärt nicht, ob das echte Veränderungen oder Methodenwechsel sind.
+
+## Lebewelt (Ergänzung 2026-12-20)
+
+Übersicht in den Einträgen `../arten/lebewelt-*.md`. Hier nur, was diesen Waldtyp betrifft.
+
+- **Zeigerwerte (eigene Auswertung):** EIVE-Mittel der kennzeichnenden Krautschicht-Arten: Erlen-Eschen- und Weichholzaue (91E0) L 5,0, M 6,0, R 6,2, N 6,6; Hartholzaue (91F0) L 4,7, M 5,8, R 7,0, N 6,9. Beide sind die feuchtesten und nährstoffreichsten Laubwälder der Auswertung [dengler-2023-eive, Ergänzungsmaterial 8]. Die Brennnessel hat die Ellenberg-Stickstoffzahl 9, der Märzenbecher N 8 [schmidt-2011-waldartenliste-gefaesspflanzen, Tab. 2].
+- **Veränderung:** Im Nationalpark Hainich stieg die Artenzahl im Brennnessel-Erlenwald 2002–2018 von 35 auf 52, darunter Stickstoffzeiger wie Kletten-Labkraut, Dreinervige Nabelmiere und Gewöhnliches Rispengras [wartena-ewald-2020-sonderstandorte-hainich, S. 66].
+- **Vögel:** Leitarten nach Flade für die Hartholzaue sind u. a. Kleiber, Sumpfmeise, Gartenbaumläufer, Mittel-, Grau-, Grün- und Kleinspecht, Pirol, Waldkauz, Nachtigall und Schwarzmilan [utschick-2004-leitarten-waldvoegel, Tab. 1]. Die Weidenmeise wird der Weichholzaue zugeordnet [ebd., Fußzeile].
+- **Neozoen:** Der Marderhund lebt vor allem in feuchten Niederungen (Folgerung). Seine Strecke in Thüringen stieg von 57 Stück (2014/15) auf 496 Stück (2024/25) [djv-2026-jahresstrecken-raubwild-feldhase]. Der Waschbär gefährdet lokal Amphibien und Gewässerbrüter [tlt-2024-drs-7-10467-waschbaer, Anlage S. 1].
+- **Pilze:** Erle, Weide und Pappel bilden beide Mykorrhizatypen, Esche nur arbuskuläre Mykorrhiza [kutscheidt-martens-2023-pilzwurzeln].
 
 ## Bedeutung für Waldbesitzer
 
