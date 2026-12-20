@@ -1,5 +1,173 @@
 # Prüfbericht Wirtschaftsmodul
 
+## Stand 5 (20.12.2026): Nachführung auf die Gegenprüfung der Modellwerte
+
+`node --test simulation/wirtschaft/test/`: 44 Prüfungen, 44 bestanden, keine übersprungen (Kern ladbar); neu
+`test/stand5.test.js`. `node --test` im Modulordner zählt 89 (jede Prüfdatei läuft zweimal, einmal über `test/index.js`,
+dazu `hilfen.js` als leere Datei), 89 bestanden.
+
+Auftrag: Die unabhängige Gegenprüfung (`wissen/nachrecherche.md`, Abschnitt „Aus der Gegenprüfung der Modellwerte“)
+hat drei Eingangsgrößen des Moduls berichtigt: die Lohnkosten der Harvestertafel (je Maschine getrennt), den
+Kostenstand der FVA-Sätze (motormanuelle Verfahren 2004 statt 2025) und die Einstellwerte der Stammholzausbeute
+(gegenüber dem Modulstand veraltet). Preise, Güteanteile, Aushaltungsregeln, Fixkosten und alle Toleranzen sind
+unverändert.
+
+### Festlegung vor der Änderung
+
+Vor der ersten Rechnung mit dem geänderten Modul festgelegt (aus Stand 4 übernommen, nichts nach Ansicht der Ergebnisse
+geändert):
+
+- **Einstellung** (darf die Modellgröße bestimmen): nur die Stammholzausbeute je Holzartengruppe, Ziel Stammholzanteil
+  Thüringen alle Eigentumsarten 2013–2022 (`wm-th-stammholzanteil-*-2013-2022`: 75,3 / 69,0 / 34,5 / 34,1 %) auf der
+  Durchmesserverteilung der BWI-Nutzung (`wm-bwi-th-nutzung-bhd-verteilung`). Neu: eingestellt an der verdichteten
+  Verteilung (Klassenmitten, wie `stand4.test.js`), weil die 3.852 Einzelbäume, an denen Stand 4 eingestellt hat, nicht
+  im Repository liegen; die Gegenprüfung hat ebenfalls an der verdichteten Verteilung nachgerechnet. Prüftoleranz
+  unverändert ±5 Punkte. Reinertrag und Erlös sind keine Einstellgrößen (zurückgehalten, siehe unten).
+- **Erntekosten**: keine Einstellung; Lohnkosten und Kostenstand sind Eingangswerte.
+- **Zurückgehalten** (nur Prüfung, Toleranzen wie Stand 4): (1) Thüringer Privatwald Normaljahre ±10 Punkte; (2) TBN
+  gemischt Erlös ±10 %, Stammholzanteil ±10 Punkte; (3) TBN erntekostenfreier Erlös je Baumart ±10 % des Erlöses;
+  (4) DB I Thüringer Staatswald Normaljahre; (5) Reinertrag I Prüfbetrieb (50–130 €/ha; TBN ±10 % des Ertrags) und
+  Größenklassen; (6) Sortentafeln (Hülle) und Erlös gegen Tafelerlös ±10 %; (7) Hiebsmix gegen Bundesstatistik ±10
+  Punkte; Efm/Vfm 0,8 ± 0,1; Harvester 0,47 Fm zwischen 15 und 30,12 €/Fm.
+- Verfehlt ein Ziel seine Toleranz, bleibt es bekannte Abweichung mit dokumentiertem Band; behobene Abweichungen werden
+  gestrichen.
+
+### 1. Eingangswerte vorher / nachher
+
+| Größe | Kennung | Stand 4 | Stand 5 |
+|---|---|---|---|
+| Lohnkosten Harvester je MAS (Lohn mit Nebenkosten + Umsetzen) | `wm-hf-lohnkosten-je-mas-2011` | 43,2 (gemeinsam für beide Maschinen, eigene Rückrechnung) | 46,35 (40,30 + 6,05) |
+| Lohnkosten Tragschlepper je MAS | Anmerkung von `wm-hf-lohnkosten-je-mas-2011` → `sa-hf-lohnkosten-tragschlepper` | 43,2 | 39,22 (34,10 + 5,12) |
+| Harvester-Preisanpassung (Spanne mit/ohne Gewinn, Mitte) | `sa-harvester-preisanpassung` | 1,017–1,221, 1,119 | 1,002–1,202, 1,102 |
+| Kostenstand motormanuell Nadel / Laub / Schwachholz | `erntekosten-fva-motormanuell-*` (Bezugsjahr 2004) | 21 / 20 / 55 €/Fm als heutige Sätze | ×1,166 → 24,48 / 23,31 / 64,12 €/Fm |
+| Königsbronner Verfahren (über 1,2 Fm) | `erntekosten-fva-koenigsbronner-harvester` (2007) | 14 | ×1,138 → 15,93 |
+| Hangvollernter / Harvester Mittelblock (Hangzuschlag) | `ve-fva-kosten-hangvollernter` (2008), `erntekosten-fva-harvester-mittelblock` (2016) | 21 − 15 = 6 | 23,70 − 15,87 = 7,83 |
+| Starkholz am Hang motormanuell (Hangzuschlag) | `erntekosten-fva-starkholz-hang-motormanuell` (2012) | 26 − 21 / 20 = 5 / 6 | 28,41 − 24,48 / 23,31 = 3,93 / 5,10 |
+| Stammholzausbeute Fichte / Kiefer / Buche / Eiche | `wm-th-stammholzausbeute-*` → `sa-stammholzausbeute.ausbeute_prozent` | 84,2 / 87,4 / 61,3 / 96,6 % | 85,1 / 91,1 / 62,6 / 100 % |
+
+Herkunft der Bezugsjahre (je Kennzahl einzeln gelesen, Anmerkung „geprüft am 20.12.2026“): motormanuell Forbrig 2004,
+Königsbronner Heindl & Pausch 2007, Hangvollernter Schmitt u. a. 2008, Starkholz am Hang Sauter u. a. 2012, Harvester
+im Mittelblock Harrer u. a. 2016. Unverändert genutzt (eigener Kostenstand): Seilkran 2023, Gebirgsharvester 2025
+(Thüringer Vergaben), Pferd 2022.
+
+**Kostenstand: kein belegter Index.** In `wissen/zahlen/` gibt es keinen Lohn-, Tarif-, Verbraucherpreis- oder
+Dienstleistungsindex für 2004–2023 (gesucht nach Index, Tarif, TV-Forst, Lohn, Entgelt, Stundensatz, Erzeugerpreis;
+vorhanden sind nur Einzelwerte anderer Abgrenzung, z. B. Entgeltgruppen TV-Forst 2026 ohne Vergleichsjahr). Neue
+Spielannahme `sa-fva-kostenstand`: das Indexverfahren des Moduls (heutiger Dienstleistungssatz ÷ Satz 2011, Mitte 1,102)
+als mittlere Jahressteigerung (0,81 %/a) auf die Jahre seit der Referenzstudie übertragen,
+Faktor = 1,102^((2023 − Bezugsjahr)/12). Das ist eher eine Untergrenze: Die Preisanpassung ist für eine kapitalintensive
+Maschine abgeleitet, motormanuelle Verfahren sind lohnintensiv. Spanne nach der Gewinnannahme der Preisanpassung:
+2004 → 2023 ×1,00 bis ×1,34.
+
+**Lohnkosten.** Mit den getrennten Sätzen ergibt sich die Gesamtkostentafel an allen fünf Stützstellen auf 0,01 €/Fm
+(Prüfung `stand5.test.js`); der frühere gemeinsame Satz mischte beide Maschinen. Der Tragschleppersatz steht in der
+Wissensbasis nur in einer Anmerkung; deshalb die Übernahme als Spielannahme mit Beleg (`sa-hf-lohnkosten-tragschlepper`).
+Die Preisanpassung vergleicht den heutigen Harvestersatz nur mit dem Harvester 2011; der Tragschleppersatz wirkt nur
+auf den Rückeanteil (Zuschlag Rückeentfernung).
+
+### 2. Erntekosten je Verfahren vorher / nachher (€/Fm)
+
+| Fall | Stand 4 | Stand 5 |
+|---|---|---|
+| Harvester 0,2 / 0,31 / 0,47 / 0,77 / 1,2 Fm | 45,81 / 33,36 / 24,40 / 17,12 / 11,96 | 45,10 / 32,84 / 24,02 / 16,86 / 11,78 |
+| Harvester 0,13 / 0,15 Fm | 55,00 / 55,00 (motormanuell-Schwachholz-Deckel) | 61,61 / 55,54 (Harvester, unter dem Deckel) |
+| Harvester 0,08–0,1 Fm (Deckel motormanuell Schwachholz) | 55,00 | 64,12 |
+| Grenze Harvester → motormanuell | rund 0,15 Fm | rund 0,12 Fm |
+| über 1,2 Fm (Königsbronner) | 14,00 | 15,93 |
+| motormanuell Nadel / Laub / unter 20 cm BHD | 21,00 / 20,00 / 55,00 | 24,48 / 23,31 / 64,12 |
+| Hangzuschlag Harvester (Fichte 0,5 Fm: eben → 33 %) | 23,34 → 29,34 (+6) | 22,98 → 30,81 (+7,83) |
+| motormanuell am Hang 33 % (Nadel / Laub) | 26,00 / 26,00 | 28,41 / 28,41 |
+| Rückeanteil 0,13 / 0,47 / 1,2 Fm | 0,285 / 0,266 / 0,321 | 0,274 / 0,255 / 0,310 |
+| Harvester 0,5 Fm, 450 m Rückeentfernung | 25,22 | 24,76 |
+| Seilkran / Gebirgsharvester / Pferd | 45,87 / 25,54 / 36,00 | unverändert |
+| Erntekosten Hiebsmix Fichte / Kiefer / Buche / Eiche (Plausibilitätsprüfung) | 17,27 / 18,02 / 20,16 / 20,12 (Zwischenstand mit Lohn 46,35); Mischung Thüringen 18,37 | 18,41 / 19,12 / 23,50 / 23,46; Mischung 20,23 |
+
+### 3. Einstellung vorher / nachher
+
+| Größe | Soll | Stand 4 (Einstellwerte an aktuellem Modul) | Stand 5 |
+|---|---|---|---|
+| Stammholzanteil BWI-Nutzung Thüringen F / K / B / E (verdichtet) | 75,3 / 69,0 / 34,5 / 34,1 ± 5 | 74,6 / 66,4 / 33,8 / 32,7 | 75,3 / 69,0 / 34,5 / 33,75 |
+| dasselbe ohne Ausbeute (100 %) | – | 86,8 / 75,3 / 53,4 / 33,8 | unverändert |
+
+Eiche: Das Ziel ist nicht erreichbar. Auch wenn jeder maßgerechte Abschnitt Stammholz wird, liefert die Eichen-Aushaltung
+(Mindestklasse 3a, Kronenansatz mit Buchenkoeffizienten) nur 33,75 % (Ziel 34,1 %, innerhalb ±5). Die Ausbeute von 100 %
+ist kein Befund über Eichenholz, sondern zeigt die bekannte Schwäche der Eichen-Aushaltung (82 Probebäume).
+
+### 4. Zurückgehaltene Prüfungen vorher / nachher
+
+| Größe | Soll (Toleranz) | Stand 4 (Bericht) | Stand 5 |
+|---|---|---|---|
+| Stammholzanteil Privatwald TH Normaljahre F / K / B / E | 70,6 / 64,4 / 34,5 / 36,5 ± 10 | 74,6 / 66,4 / 33,8 / 32,7 (im Soll) | 75,3 / 69,0 / 34,5 / 33,8 (im Soll) |
+| Reinertrag I Thüringer Prüfbetrieb 250 ha | 50–130 (Wissensbasis); TBN 55 ± 43 | 45 (bekannt, Band [30; 50]; TBN im Soll) | 39 (bekannt, im Band; TBN im Soll) |
+| Reinertrag I, Baumarten wie TBN gemischt | wie oben | 43 | 38 |
+| Reinertrag I mit Stand-2-Aufbau (7,2 m³/ha) | – | 155 | 147 |
+| Reinertrag I je Betriebsgröße 200–500 / 500–1.000 / ab 1.000 ha | TBN 266 ± 69 / 51 ± 49 / 74 ± 50 | 262 / 101 (bekannt) / 84 | 251 / 94 (im Soll, +43 ± 48,6) / 77 |
+| Erlös je Fm Prüfbetrieb gegen TBN gemischt | 66,8 ± 10 % (60,1–73,5) | 73,64 (bekannt) | 74,03 (bekannt, im Band [73,5; 78]) |
+| Stammholzanteil Prüfbetrieb gegen TBN gemischt | 32,9 ± 10 | 53,4 (bekannt) | 54,3 (bekannt, im Band [48; 58]) |
+| Erntekostenfreier Erlös je Baumart F / K / B-E | 49,2 / 35,4 / 53,1 ± 6,9 / 6,1 / 7,2 | 52,18 / 37,73 / 59,05 (im Soll) | 51,95 / 37,91 / 56,17 (im Soll) |
+| Erntekostenfreier Erlös, Mischung Thüringen | DB I 30,44–44,20 | 62,3 (bekannt) | 61,1 (bekannt, ±5 um 62,3) |
+| Stammholzanteil Hiebsmix F / K / B / E gegen Bundesstatistik | 68,8 / 54,6 / 25,1 / 38,0 ± 10 | 68,9 / 67,6 / 24,7 / 38,0 (K bekannt) | 69,6 / 70,3 / 25,2 / 39,2 (K bekannt, Band [63; 73]) |
+| Erlös je Fm Hiebsmix F / K / B / E | – | 79,41 / 66,32 / 74,87 / 135,56 | 79,75 / 67,20 / 75,07 / 138,25 |
+| Efm/Vfm F / K / B / E | 0,8 ± 0,1 | 0,840 / 0,820 / 0,820 / 0,740 | 0,841 / 0,822 / 0,821 / 0,743 |
+| Sortentafel-Punkte außerhalb der Hülle (von 40) | 0 | 23 | 19 (Kiefer 60, Lärche 40/50, Eiche 40/50 jetzt in der Hülle; Lärche 25 neu außerhalb) |
+| Erlös gegen Tafelerlös F / K / B / E | 1 ± 0,10 | 0,92 / 0,99 / 0,91 / 0,89 (E bekannt) | 0,92 / 1,00 / 0,91 / 0,90 (alle im Soll) |
+| Harvester 0,47 Fm | 15–30,12 | 24,40 | 24,02 |
+| Beispieljahr 10 ha (Ergebnis) | – | −112 €/ha | −139 €/ha (Ernte Buche 20,00 → 23,31 €/Fm) |
+| Vermögen Holz, Fichte 30 cm, 4 ha | – | 74.532 € | 74.999 € |
+
+Stand-4-Spalte: Werte des Prüfberichts Stand 4 (Lohn 43,2 €/MAS). Zwischen Stand 4 und dieser Nachführung liefen die
+neuen Kennzahlen teils schon durch den alten Code (Lohnkosten 46,35 als gemeinsamer Satz): Reinertrag 46, Größenklassen
+263 / 102 / 85, Harvester 0,47 Fm 24,02 €/Fm.
+
+Verbessert: 500–1.000 ha wieder im Soll (bekannte Abweichung aufgehoben), Eiche gegen Tafelerlös im Soll (aufgehoben),
+4 Sortentafel-Punkte weniger außerhalb, Einstellung trifft die Statistik wieder (außer Eiche, siehe 3.), erntekostenfreier
+Erlös Buche-Eiche näher am TBN. Verschlechtert: Reinertrag I des Prüfbetriebs 45 → 39 €/ha (weiter unter 50–130, im TBN-Soll
+55 ± 43 nur noch mit 16 €/ha Abstand zur Grenze), 200–500 ha 262 → 251 (im Soll), Stammholzanteil Hiebsmix Kiefer gegen
+Bundesstatistik 67,6 → 70,3 (im Band), Erlös je Fm Prüfbetrieb 73,64 → 74,03, Lärche 25 cm neu außerhalb der Sortentafel-Hülle.
+Ursachen: höhere motormanuelle Sätze (Laubholz im Standardverfahren +16,6 %), höherer Schwachholzdeckel; Ausbeute bei
+Kiefer/Lärche +3,7 Punkte.
+
+### 5. Umgestellte Prüfungen (nur Eingangswerte) und nachgeführte bekannte Abweichungen
+
+- `stand2.test.js`, „Erntekosten außerhalb der Leistungstafel“: Obergrenze `z.wert('erntekosten-fva-motormanuell-schwachholz')`
+  (55) → `W.fvaSatz(z, …)` (64,12); Starkholzsatz `z.wert('erntekosten-fva-koenigsbronner-harvester')` (14) → `W.fvaSatz(z, …)`
+  (15,93). Kennungen `erntekosten-fva-motormanuell-schwachholz`, `erntekosten-fva-koenigsbronner-harvester`, `sa-fva-kostenstand`.
+- `stand2.test.js`, „Zuschläge“: Hangzuschlag Harvester `21 − 15` (Rohwerte) → Differenz der umgerechneten Werte 23,70 − 15,87.
+  Kennungen `ve-fva-kosten-hangvollernter`, `erntekosten-fva-harvester-mittelblock`, `sa-fva-kostenstand`.
+- `stand4.test.js`: „ohne Ausbeute“ setzte die Kennzahlen `wm-th-stammholzausbeute-*` auf 100 → setzt jetzt
+  `sa-stammholzausbeute.ausbeute_prozent` auf 100; Diagnose liest die Ausbeute über `W.stammholzausbeute`. Mechanikprüfung
+  „mehr Raumholz“: bei Ausbeute 100 % (Eiche, neuer Eingangswert) wird „Raumholz gleich“ geprüft statt „größer“.
+- `plausibilitaet.test.js`, Sortentafel: gestrichen Kiefer 60 (87), Lärche 40 (85), Lärche 50 (86), Eiche 40 (54), Eiche 50
+  (58) – jetzt in der Hülle; neu Lärche 25 (70); nachgeführt Lärche 60 (87 → 90). Erlös gegen Tafelerlös: Eiche (0,89)
+  gestrichen, jetzt 0,90 im Soll.
+- `betriebsebene.test.js`, Größenklassen: Band 500–1.000 ha (+50 ± 25) gestrichen, jetzt +43 im Soll (± 48,6).
+- Neu `stand5.test.js`: Lohnkosten je Maschine reproduzieren die Tafel; Kostenstandfaktor je Bezugsjahr; Verwendung in
+  den Verfahren.
+- Toleranzen und Soll-Werte: keine geändert.
+
+### 6. Was sich für frühere Aussagen verschiebt
+
+- „Harvester 0,47 Fm: 24,40 €/Fm, Preisanpassung 1,12“ (Stand 2–4) gilt jetzt als 24,02 €/Fm, 1,10.
+- „Motormanuell 21 / 20 / 55 €/Fm“ waren Kostenstand 2004; das Modul rechnet jetzt 24,48 / 23,31 / 64,12 €/Fm. Der Harvester
+  ist damit schon ab rund 0,5 Fm Stückmasse billiger als motormanuelles Laubholz (vorher ab rund 0,6 Fm). Im Hiebsmix
+  verliert Buche 3,2 €/Fm erntekostenfreien Erlös (Erntekosten +3,3 €/Fm), Eiche nur 0,7 €/Fm, weil ihr Erlös mit der
+  Ausbeute 100 % steigt.
+- Stand 3, Kiefer: Die hohen Harvesterkosten im schwachen Holz steigen nochmals (Deckel 64 statt 55 €/Fm).
+- Stand 4, „Reinertrag 45 €/ha“ → 39 €/ha; „500–1.000 ha bekannt“ → im Soll; „Eiche gegen Tafelerlös außerhalb“ → im Soll;
+  „23 Sortentafel-Punkte außerhalb“ → 19.
+- Abstand zum Thüringer Staatswald bei den Erntekosten (Mischung 20,23 gegen 27,68 €/Fm 2024) kleiner (vorher 18,37).
+
+### 7. Offen
+
+- Ein belegter Kostenindex 2004–2023 oder heutige motormanuelle Unternehmersätze fehlen (`sa-fva-kostenstand`).
+- Eiche: Aushaltung zu streng; Ausbeute 100 % ist ein Behelf.
+- Einstellung an der verdichteten statt an der Einzelbaumverteilung; mit den Einzelbäumen wären die Werte leicht anders
+  (Stand 4: Unterschied der Modellanteile bis 2,6 Punkte bei Kiefer).
+- Wissensbasis (nicht geändert, gemeldet): `wm-th-stammholzausbeute-*` auf die neuen Werte nachführen oder streichen;
+  Tragschlepper-Lohnsatz als eigene Kennzahl; Anmerkungen von `ve-hf-maschinenkosten-harvester` / `-forwarder` („plus Lohn
+  40,30 €/Std., 1,3 Lohnstunden je MAS“) widersprechen der berichtigten Lesart (40,30 € je MAS einschließlich Faktor;
+  nur so ergibt sich die Tafel).
+
 ## Stand 4 (20.12.2026)
 
 `node --test simulation/wirtschaft/test/`: 42 Prüfungen, 42 bestanden, keine übersprungen (Kern ladbar); neu

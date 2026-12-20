@@ -29,14 +29,19 @@ export function beobachtungKaefer() {
   // Stand 3: ruhige Jahre und Kyrill-Folge aus der Langzeitgrafik (2006–2017), halb gewichtet (Ableseunsicherheit)
   const grafik = {};
   for (let j = 2006; j <= 2017; j++) if (lang.has(j)) grafik[j] = lang.get(j);
+  // 20.12.2026: Die Kalamitätsjahre 2018–2024 sind einheitlich „Borkenkäfer an Fichte gesamt“ (Buchdrucker und
+  // Kupferstecher). 2021–2024 (em-buchdrucker-befall-*) sind laut Gegenprüfung so abgegrenzt; 2018–2020 kommen
+  // deshalb aus der gleich abgegrenzten Reihe em-borkenkaefer-fichte-schadholz-reihe-th (vorher 2018/2019 Buchdrucker
+  // allein). Kein Abschlag; ruhige Jahre, 2025 und 2026 bleiben Buchdrucker-Meldungen.
+  const gesamt = reihe('em-borkenkaefer-fichte-schadholz-reihe-th'); // Fm
   return {
     befall: { // Mio. m³ befallenes Holz (Befallsjahr)
       2002: wert('buchdrucker-befall-2002-th') / 1e6,
       2004: lang.get(2004),
       2005: lang.get(2005),
-      2018: wert('em-buchdrucker-befall-2018-gb-th') / 1e6,
-      2019: wert('em-buchdrucker-befall-2019-gb-th') / 1e6,
-      2020: wert('em-buchdrucker-befall-2020-th'),
+      2018: gesamt.get(2018) / 1e6,
+      2019: gesamt.get(2019) / 1e6,
+      2020: gesamt.get(2020) / 1e6,
       2021: wert('em-buchdrucker-befall-2021-th'),
       2022: wert('em-buchdrucker-befall-2022-th'),
       2023: wert('em-buchdrucker-befall-2023-th'),

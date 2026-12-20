@@ -45,7 +45,7 @@ export const BENOETIGT = {
     'em-buchdrucker-befall-2018-gb-th', 'em-buchdrucker-befall-2019-gb-th', 'em-buchdrucker-befall-2020-th',
     'em-buchdrucker-befall-2021-th', 'em-buchdrucker-befall-2022-th', 'em-buchdrucker-befall-2023-th',
     'em-buchdrucker-befall-2024-th', 'em-buchdrucker-befall-2025-jan-sep-th', 'em-buchdrucker-befall-anteil-jan-sep-th',
-    'em-buchdrucker-befall-2018-2025-summe-th', 'em-befall-nach-sturm-verzoegerung-th',
+    'em-buchdrucker-befall-2018-2025-summe-th', 'em-befall-nach-sturm-verzoegerung-th', 'em-borkenkaefer-fichte-schadholz-reihe-th',
     'em-wze-ausfallrate-fichte-reihe-th', 'em-wze-fichte-ueberlebend-2017-2025-th', 'em-phenips-dritte-generation-neuhaus-th', 'em-phenips-dritte-generation-schleiz-th',
     'hs-schadholz-insekten-fichte-th-reihe', 'hs-schadholz-insekten-th-reihe', 'hs-amtliche-statistik-erfassungsgrad-de',
     'wm-efm-vfm-verhaeltnis', 'hs-gesamteinschlag-fichte-th-reihe', 'hs-schadholz-gesamt-fichte-th-reihe', 'hs-schadholz-wind-fichte-th-reihe',

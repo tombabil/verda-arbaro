@@ -119,7 +119,8 @@ test('Marktzustand: Faktor aus dem Erzeugerpreisindex, zusätzlich zum Preisfakt
 });
 
 test('Erntekosten außerhalb der Leistungstafel: Schwachholz motormanuell statt Randwert, Starkholz kombiniertes Verfahren', () => {
-  const mm = z.wert('erntekosten-fva-motormanuell-schwachholz');
+  // Stand 5: FVA-Sätze auf dem Kostenstand der Harvesterkosten (sa-fva-kostenstand); bis Stand 4 Rohwerte (55 bzw. 14 €/Fm).
+  const mm = W.fvaSatz(z, 'erntekosten-fva-motormanuell-schwachholz');
   let alt = 0;
   for (const sv of [1.2, 0.77, 0.47, 0.31, 0.2, 0.13, 0.08, 0.03]) {
     const r = W.harvesterkosten(z, sv);
@@ -131,14 +132,15 @@ test('Erntekosten außerhalb der Leistungstafel: Schwachholz motormanuell statt 
   assert.ok(W.harvesterkosten(z, 0.08).ausserhalb);
   const r2 = W.harvesterkosten(z, 2);
   assert.equal(r2.verfahren, 'kombiniert-starkholz');
-  assert.equal(r2.satz, z.wert('erntekosten-fva-koenigsbronner-harvester'));
+  assert.equal(r2.satz, W.fvaSatz(z, 'erntekosten-fva-koenigsbronner-harvester'));
 });
 
 test('Zuschläge: Hang über der Gassengrenze und Rückeentfernung über 150 m verteuern die Ernte', () => {
   const b = { art: 'fichte', bhd: 30, stueckmasse: 0.5 };
   const eben = W.erntekostensatz(z, 'harvester', b, { hangneigung: 10 }).satz;
   const hang = W.erntekostensatz(z, 'harvester', b, { hangneigung: 33 }).satz;
-  nah(hang - eben, z.wert('ve-fva-kosten-hangvollernter') - z.wert('erntekosten-fva-harvester-mittelblock'), 1e-9);
+  // Stand 5: Differenz der auf den Kostenstand 2023 gebrachten FVA-Sätze (Kostenstand 2008 bzw. 2016); bis Stand 4 Rohwerte 21 − 15.
+  nah(hang - eben, W.fvaSatz(z, 've-fva-kosten-hangvollernter') - W.fvaSatz(z, 'erntekosten-fva-harvester-mittelblock'), 1e-9);
   const weit = W.erntekostensatz(z, 'harvester', b, { rueckeentfernung: 450 }).satz;
   const a = z.eintrag('sa-erntekosten-zuschlaege').wert;
   nah(weit / eben, 1 + W.rueckeanteil(z, 0.5) * a.rueckeanteil_mehr_je_100m * 3, 1e-9);

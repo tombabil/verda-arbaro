@@ -13,7 +13,7 @@ export {
 } from './sortierung.js';
 export { preis, erloese, kalibrierfaktorThueringen, PREISJAHR, marktfaktor, preisindex, indexsorte, staerkegruppe } from './erloese.js';
 export {
-  erntekosten, erntekostensatz, harvesterkosten, harvesterPreisanpassung, erntezuschlaege, rueckeanteil, waehleVerfahren, pruefeVerfahren, vermarktungskosten,
+  erntekosten, erntekostensatz, harvesterkosten, harvesterPreisanpassung, lohnkostenJeMas, fvaKostenstand, fvaSatz, erntezuschlaege, rueckeanteil, waehleVerfahren, pruefeVerfahren, vermarktungskosten,
   massnahmenkosten, zaunlaenge, weglaenge, grundsteuer, berufsgenossenschaft, betreuung, fixkosten,
   steuerhinweis, VERFAHREN,
 } from './kosten.js';

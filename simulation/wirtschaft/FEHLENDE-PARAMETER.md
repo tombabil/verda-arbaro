@@ -1,6 +1,6 @@
 # Fehlende Parameter des Wirtschaftsmoduls
 
-Stand: 20.12.2026 (Stand 3). Das Modul holt jede Zahl über ihre Kennung: zuerst aus dem Parametersatz
+Stand: 20.12.2026 (Stand 5; Nachführung auf die Gegenprüfung der Modellwerte). Das Modul holt jede Zahl über ihre Kennung: zuerst aus dem Parametersatz
 `simulation/parameter/thueringen.json`, sonst aus den Kennzahlen der Wissensbasis, Spielannahmen nur aus
 `annahmen.json`. Welche Kennung woher kam, steht nach jedem Lauf in `zahlen.protokoll` bzw. im Feld
 `verwendeteZahlen` des Jahresabschlusses.
@@ -15,11 +15,12 @@ vorgeschlagen (Block in Klammern):
 | `wm-holzverkauf-st-{fichte, kiefer, douglasie, laerche, buche, eiche, esche, birke}` (auch ahorn, hainbuche, roterle, pappel vorhanden) | Preise je Güte und Stärkegruppe, Güteanteile, Energieholzanteil | 5_ernte_erloes (als Tabellenparameter) |
 | `wm-avzb-rindenabzug`, `wm-avzb-laengenuebermass`, `avzb-raumuebermass` | Rindenabzug, Übermaß (Ernteverlust) | 5_ernte_erloes |
 | `wm-destatis-nvd-anteil-raumholz-{fichte, kiefer, buche, eiche}` (Stand 3) | nicht verwertetes Derbholz (Ernteverlust) | 5_ernte_erloes |
-| `wm-th-stammholzausbeute-{fichte, kiefer, buche, eiche}` (Stand 4; Schätzung, eigene Einstellung) | Stammholzausbeute maßgerechter Abschnitte | 5_ernte_erloes |
+| ~~`wm-th-stammholzausbeute-{fichte, kiefer, buche, eiche}`~~ (Stand 4; laut Gegenprüfung veraltet, ab Stand 5 nicht mehr gelesen; Werte jetzt in `sa-stammholzausbeute`, Abschnitt B) | – | Kennzahlen in der Wissensbasis auf 85,1 / 91,1 / 62,6 / 100 % nachführen oder streichen |
 | `rvr-staerkeklasse-{1b, 2a, 3a, 3b, 5, 7}` | Stärkeklassengrenzen (1a, 2b, 4, 6 sind schon im Satz) | 5_ernte_erloes |
 | `ebm-sharma-kronenansatz-buche` | Kronenansatz, Ende des Laubholz-Stammholzes | Einzelbaummodell / Kern |
 | `wm-hf-gesamtkosten-sv-{0-13, 0-31, 0-47, 0-77, 1-2}`, `ve-hf-unternehmerzuschlag` | Harvesterkosten nach Stückmasse | 5_ernte_erloes |
-| `wm-hf-dienstleistungssatz-harvester-2023`, `wm-hf-lohnkosten-je-mas-2011`, `ve-hf-maschinenkosten-{harvester, forwarder}`, `ve-hf-leistung-{harvester, forwarder}-sv-*` | Preisanpassung der Harvestertafel, Rückeanteil | 5_ernte_erloes |
+| `wm-hf-dienstleistungssatz-harvester-2023`, `wm-hf-lohnkosten-je-mas-2011`, `ve-hf-maschinenkosten-{harvester, forwarder}`, `ve-hf-leistung-{harvester, forwarder}-sv-*` | Preisanpassung der Harvestertafel, Rückeanteil, Kostenstand der FVA-Sätze (Stand 5) | 5_ernte_erloes |
+| Lohnkosten Tragschlepper 39,22 €/MAS (Stand 5; nur in der Anmerkung von `wm-hf-lohnkosten-je-mas-2011`, deshalb als `sa-hf-lohnkosten-tragschlepper` geführt) | Rückeanteil | eigene Kennzahl in der Wissensbasis anlegen, dann 5_ernte_erloes |
 | `erntekosten-fva-motormanuell-schwachholz`, `erntekosten-fva-koenigsbronner-harvester`, `ve-fva-kosten-hangvollernter`, `erntekosten-fva-harvester-mittelblock`, `erntekosten-fva-starkholz-hang-motormanuell`, `ve-fe-gassen-hangneigung-max` | Harvester außerhalb der Tafel, Hangzuschlag | 5_ernte_erloes |
 | `wm-gueteanteile-st-{fichte, kiefer, douglasie, laerche, buche, eiche, esche, pappel}` | Güteanteile je Stärkegruppe | 5_ernte_erloes (als Tabellenparameter) |
 | `holzpreisindex-*`, `pk-holzpreisindex-*` | Marktzustand (nur auf Verlangen) | 5_ernte_erloes |
@@ -51,7 +52,7 @@ Nur in den Prüfungen genutzt (Vergleichswerte, keine Rechengrößen): `wm-sorte
 | Häufigkeit und Höhe der Rotfäule bei Fichte (Thüringen) | Merkmal von außen, Erdstück 3 m | `sa-rotfaeule-erdstueck` |
 | Rotkernanteil Buche über 70 cm (Thüringen) | 30 % rotkernfrei (BW 2002) | `sa-buche-rotkern-starkholz` |
 | Regionaler Preisabschlag bei Kalamität und Marktüberlastung | bundesweiter Erzeugerpreisindex | `sa-marktindex-sorten`, `sa-marktzustand-kalamitaetsjahr` |
-| Welche maßgerechten Abschnitte kein Stammholz werden (Anteil nach Durchmesser, Güte, Fäule, Schadholz, Absatz; Thüringen) | fester Anteil je Holzartengruppe, eingestellt an der Thüringer Einschlagsstatistik | `sa-stammholzausbeute` |
+| Welche maßgerechten Abschnitte kein Stammholz werden (Anteil nach Durchmesser, Güte, Fäule, Schadholz, Absatz; Thüringen) | fester Anteil je Holzartengruppe, eingestellt an der Thüringer Einschlagsstatistik (Stand 5: 85,1 / 91,1 / 62,6 / 100 %) | `sa-stammholzausbeute` |
 | Grenze Industrie-/Energieholz | Verkaufsmengen | `sa-energieholzanteil-verkaufsmengen` |
 | Schwächste Stammholzklasse je Art | aus Verkaufsmengen je Klasse mit Schwelle 5 % abgelesen | `sa-stammholz-mindestklasse` |
 | Stockhöhe | 0,3 m | `sa-stockhoehe` |
@@ -61,8 +62,9 @@ Nur in den Prüfungen genutzt (Vergleichswerte, keine Rechengrößen): `wm-sorte
 | Pflanzkosten Thüringen (Lücke 27 im Parametersatz) | sächsische Förder-Festbeträge | `sa-pflanzkosten-ersatz-sachsen` |
 | Kosten Bodenvorbereitung und Ausbringen der Saat | Thüringer Förderpauschalen | `sa-pauschale-als-kosten` |
 | Harvesterkosten nach Stückmasse, aktueller Preisstand (Thüringen, Deutschland) | Bayern 2011 × Verhältnis österreichischer Satz 2023 / Satz 2011 | `sa-harvester-preisanpassung` (ersetzt `sa-harvester-preisstand-2011`) |
-| Preisindex forstlicher Dienstleistungen | nicht gefunden | – |
-| Kosten motormanueller Schwachholzernte nach Stückmasse | fester Satz 55 €/Fm | `sa-harvester-geltungsbereich` |
+| Preisindex forstlicher Dienstleistungen bzw. Kostenindex 2004–2023 (Tarif TV-Forst, Lohnkosten) | nicht gefunden; FVA-Sätze mit der mittleren Jahressteigerung der Harvester-Preisanpassung auf 2023 gebracht (2004: ×1,166) | `sa-fva-kostenstand` (Stand 5) |
+| Heutige motormanuelle Unternehmersätze (Thüringen) | FVA-Sätze mit Kostenstand 2004, umgerechnet | `sa-fva-kostenstand` |
+| Kosten motormanueller Schwachholzernte nach Stückmasse | fester Satz 64,12 €/Fm (FVA 55 €/Fm, Kostenstand 2004, umgerechnet) | `sa-harvester-geltungsbereich`, `sa-fva-kostenstand` |
 | Forwarderleistung nach Rückeentfernung | +10 % Rückekosten je 100 m über 150 m | `sa-erntekosten-zuschlaege` |
 | Anteil Stellvertreter-Fehler bei anderen Klassenbreiten | gemessen nur für 1 cm / 1 m | `sa-stellvertreter-hieb` |
 | Kosten Seilkran, Gebirgsharvester, Pferd nach Stückmasse | feste Sätze | – |

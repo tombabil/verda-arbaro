@@ -115,8 +115,8 @@ zählt, hat drei Gründe:
    In der BWI erscheint es als *genutzt*, nicht als *abgestorben*. Die Kalibrierung des Kerns behandelt genutzte
    Bäume als zensiert. Das Schadholz steckt also nicht in der Grundsterblichkeit. Überlappen kann nur der Teil
    der Ereignisopfer, der im Wald bleibt. In ruhigen Jahren ist das wenig.
-2. **Der endemische Buchdruckerbefall** (Befall 2002 ÷ befallsfähiger Vorrat, `em-buchdrucker-befall-endemisch-anteil-th`)
-   gehört zur Grundsterblichkeit. Das Modul meldet nur den Befall darüber.
+2. **Der endemische Buchdruckerbefall** (Befall 2002 ÷ Fichtenvorrat, im Modul in Efm o. R. gerechnet, siehe Buchdrucker;
+   Kennzahl in Vfm `em-buchdrucker-befall-endemisch-anteil-th`) gehört zur Grundsterblichkeit. Das Modul meldet nur den Befall darüber.
 3. **Eschentriebsterben:** Von der Ausfallrate 4,3 %/a wird die ALH-Grundsterblichkeit 2012–2017 abgezogen.
 
 Die Prüfung `test/doppelzaehlung.test.js` vergleicht Kern + Ereignisse mit dem beobachteten Gesamtverlust.
@@ -160,8 +160,8 @@ Ein eigenes Klimamodell kann statt des Generators Witterungsjahre liefern.
 
 1. **Grundlast**, jedes Jahr, je Baum:
    `p = r_G / V_G · f_H(h) / 0,75 · f_Standort · f_Laub`
-   - r_G ist das Sturmholz je ha der Gruppe 2020–2025: Fichte 0,97, Kiefer/Lärche 0,18, Buche/sLh 0,13 m³/(ha·a)
-     (`rn-wind-je-ha-*`). Die Zuordnung steht in `sturm-artgruppen`.
+   - r_G ist das Sturmholz je ha der Gruppe 2020–2025: Fichte 1,07, Kiefer/Lärche 0,18, Buche/sLh 0,12 m³/(ha·a)
+     (`rn-wind-je-ha-*`; seit 20.12.2026 mit der berichtigten Fichtenfläche, vorher 0,97 und 0,13). Die Zuordnung steht in `sturm-artgruppen`.
    - V_G ist der Vorrat: Fichte 384 (`wt-fichte-vorrat-bwi3`), sonst 325 m³/ha (`vorrat-bwi4-th`, `vorrat-bezug-nicht-fichte`).
    - f_H steigt linear von 0,5 bei 20 m auf 1 bei 30 m (`rn-sturm-oberhoehe-*`, `sturm-hoehenfaktor-*`).
    - f_Standort: vernässt ×1,5; aufgelichtet oder Rand ×1,5.
@@ -189,7 +189,7 @@ Stand 2 teilte die Region in drei Höhenstufen; Stand 1 rechnete sie als ein Fel
 
 ```
 S_t   = max(min(HTI_t, HTI_max), λ·S_{t−1})                 Trockenstress mit Gedächtnis, HTI gedeckelt
-L_k   = Fichtensturmholz_t · H_k/ΣH + Grundlast · φ_k        frisches liegendes Fichtenholz; Grundlast = 0,97 m³/ha × 186.707 ha
+L_k   = Fichtensturmholz_t · H_k/ΣH + Grundlast · φ_k        frisches liegendes Fichtenholz; Grundlast = 1,07 m³/ha × 168.774 ha
 B_k   = V_k,t−1 + (1 − s)·[ψ·L_k,t + (1 − ψ)·L_k,t−1]        Brutpool (Vorjahresbefall + nicht aufgearbeitetes Holz)
 d_k   = B_k / H0_k ;  d̄ = ΣB / ΣH0                           Käferdichte der Stufe und des Landes
 G_k   = ω·g_k,t−1 + (1 − ω)·g_k,t                            wirksame Generationen
@@ -211,8 +211,9 @@ H_k  ← H_k − V_k − L_k + Wiederaufbau (nach 30 Jahren, k = 11,5/384 je Jah
   Teile); a_k = 1 − exp(−e)·Σ w·[(κ + Lam)/(κ + Lam + X_k)]^κ, jeder Teil erhält Lam + X_k. Belege: Wellenabstand
   8–16 Jahre (`em-kaefer-wellen-abstand-mitteleuropa`), nur gut ein Drittel der Nester wächst weiter
   (`em-buchdrucker-nest-weiterwachsen-anteil-npbw`); ρ selbst ist nicht gemessen.
-- e: endemischer Befall = Befall 2002 ÷ Fichtenvorrat in Efm o. R. (0,0068 ÷ (71,7 × 0,8) = 1,19·10⁻⁴; Stand 2
-  teilte Fm durch Vfm m. R.).
+- e: endemischer Befall = Befall 2002 ÷ Fichtenvorrat in Efm o. R. (0,0068 ÷ (64,8 × 0,8) = 1,31·10⁻⁴; bis 20.12.2026
+  mit 71,7 Mio. m³: 1,19·10⁻⁴; Stand 2 teilte Fm durch Vfm m. R., wie die Kennzahl
+  `em-buchdrucker-befall-endemisch-anteil-th` = 1,05·10⁻⁴).
 - φ = 0,2 / 0,4 / 0,4 (`kaefer-fichtenanteil-hoehenstufe`, Spielannahme), H0_k = φ_k·H0.
 - ψ = 0,25 (`kaefer-sturmholz-brut-sofortanteil`): Nach Sturm steigt der Befall meist erst im Folgejahr
   (`em-befall-nach-sturm-verzoegerung-th`).
@@ -223,20 +224,25 @@ H_k  ← H_k − V_k − L_k + Wiederaufbau (nach 30 Jahren, k = 11,5/384 je Jah
 - rD: Je dichter die Käfer, desto leichter überwinden sie die Abwehr.
 - Kalibriert sind H0, r0, rS, rg, λ, m, ω, rD und κ; δ ist fest 0. Obergrenze für H0: 1,2 × Fichtenvorrat in
   Efm o. R. Die Kalibrierung minimiert die Summe quadrierter Log-Abweichungen. Ziele:
-  - Stehendbefall 2002, 2004, 2005 und 2018–2024 (`em-buchdrucker-*`, `buchdrucker-befall-2002-th`);
+  - Stehendbefall 2002, 2004, 2005 und 2018–2024 (`em-buchdrucker-*`, `buchdrucker-befall-2002-th`). Seit 20.12.2026
+    sind 2018–2024 einheitlich „Borkenkäfer an Fichte gesamt“ (Buchdrucker und Kupferstecher): 2021–2024 sind laut
+    Gegenprüfung so abgegrenzt, 2018–2020 kommen aus der gleich abgegrenzten Reihe
+    `em-borkenkaefer-fichte-schadholz-reihe-th` (vorher 2018/2019 Buchdrucker allein). Kein Abschlag; die ruhigen Jahre,
+    2025 und 2026 bleiben Buchdrucker-Meldungen;
   - Stand 3: Stehendbefall 2006–2017 aus der Langzeitgrafik (`em-buchdrucker-stehendbefall-reihe-th`), halb gewichtet;
   - 2003 als Spanne 0,33–0,47 Mio. Fm (umstritten);
   - die Teiljahre 2025 und 2026, mit dem Anteil Januar–September 0,82 hochgerechnet;
   - der amtliche Insekten-Schadholzeinschlag der Fichtengruppe 2006–2025 (`hs-schadholz-insekten-fichte-th-reihe`,
     Jahre bis 2017 halb gewichtet). Er wird als ε·((1 − φ_E)·Befall_t + φ_E·Befall_{t−1}) verglichen. Verzug
-    φ_E = 0,27 und Verhältnis ε = 0,944 sind aus der Überlappung von Befalls- und Einschlagsreihe 2018–2024
+    φ_E = 0,33 und Verhältnis ε = 0,929 (bis 20.12.2026: 0,27 und 0,944) sind aus der Überlappung von Befalls- und Einschlagsreihe 2018–2024
     geschätzt (`kaefer-einschlag-vergleich`);
-  - Stand 3: WZE-Band. Käfer und Sturm allein lassen 2017 → 2025 zwischen 35 % und 39 % des befallsfähigen
+  - Stand 3: WZE-Band. Käfer und Sturm allein lassen 2017 → 2025 zwischen 35 % und 40 % des befallsfähigen
     Vorrats stehen (35 % WZE-Überleben, korrigiert um die reguläre Nutzung `em-fichte-regulaere-nutzung-2018-2025-th`;
     `kaefer-wze-band`, Gewicht 100).
-- Werte in `kalibrierung.json` (Stand 4, mit ρ = 0,1): H0 ≈ 52 Mio. Efm (90 % des Fichtenvorrats in Efm),
-  r0 ≈ 0,09, rS ≈ 0,53, rg ≈ 4,2, λ ≈ 0,72, m = 1, ω ≈ 0,37, rD ≈ 22, κ ≈ 1,4; Überleben 2017 → 2025 0,346;
-  Fehler 10,24 (Stand 3: 9,91).
+- Werte in `kalibrierung.json` (20.12.2026, berichtigte Eingangswerte, mit ρ = 0,1): H0 ≈ 52 Mio. Efm (101 % des
+  berichtigten Fichtenvorrats 2022 in Efm, 51,8 Mio.), r0 ≈ 0,08, rS ≈ 0,54, rg ≈ 4,2, λ ≈ 0,73, m = 1, ω ≈ 0,33,
+  rD ≈ 21, κ ≈ 1,4; Überleben 2017 → 2025 0,347; Fehler 10,18 (Stand 4: 10,24 mit den alten Zielen; Stand 3: 9,91).
+  Vorher-nachher in PRUEFBERICHT.md, Abschnitt 9.
   m = 1 heißt: Die Käfer mischen sich zwischen den Stufen vollständig. Die Stufen unterscheiden sich durch
   Generationenzahl und Vorrat.
 - `info.kaefer` behält die Landessummen (dichteVorjahr, L, S, a, dichte, befallMioM3, H) und `stufen[k]` mit a,
@@ -277,7 +283,8 @@ p_Baum   = (1 − exp(−X) − e) · w(BHD)          w = 0 unter 15 cm, 1 ab 25
   im Abstand der Mittelpunkte; den vom Revier nicht abgedeckten Teil des Kerns füllt die Befallsdichte der
   Höhenstufe aus `info`. Den Wert übergibt der Aufrufer im Folgejahr als `kontext.nachbarBefall`.
 - Liegendes Fichtenholz, Spieleraktionen und Arten wie in Stand 1. Der Kupferstecher an jungen Fichten ist
-  nicht abgebildet. Volumen der Abgänge in der Einheit der Volumenfunktion (Vfm m. R.); für den Vergleich mit
+  nicht eigens abgebildet; seit 20.12.2026 stecken seine Mengen in den Kalibrierzielen 2018–2024 (siehe oben), der
+  gemeldete Käferabgang ist also im Kalamitätszeitraum „Borkenkäfer an Fichte gesamt“, aber nur an Bäumen ab 15 cm. Volumen der Abgänge in der Einheit der Volumenfunktion (Vfm m. R.); für den Vergleich mit
   der Einschlagsstatistik × 0,8 (`wm-efm-vfm-verhaeltnis`).
 
 ## Dürre und Hitze
@@ -288,8 +295,9 @@ p_Baum = q·D_t / 325 · w_Art · f_SWB · f_Exposition
 ```
 
 - θ, μ und q sind kalibriert auf das Trockenheits-Schadholz Buche/sLh 2020–2025
-  (`em-trockenheit-je-ha-buche-slh-reihe-th`) und die Altbuchen 2019 (1,05 Mio. Fm ÷ 181.960 ha,
-  `buche-altbuchen-duerre-2019-th`). Ergebnis: θ = 4,1, μ = 0,3, q ≈ 14,3 m³/ha. Schäden entstehen also nur
+  (`em-trockenheit-je-ha-buche-slh-reihe-th`) und die Altbuchen 2019 (1,05 Mio. Fm ÷ 199.892 ha,
+  `buche-altbuchen-duerre-2019-th`, `rn-flaeche-buche-slh-2022-th`). Ergebnis: θ = 4,1, μ = 0,3, q ≈ 13,0 m³/ha
+  (bis 20.12.2026 mit 181.960 ha und der alten Reihe: 14,3). Schäden entstehen also nur
   nach Sommern wie 2003, 2018 und 2022.
 - w_Art ist das Verhältnis der zusätzlichen Absterberate 2017–2022 je Art zur Buche (BWI-Teilperioden;
   `duerre-artgewichte`). Fichte ist 0, weil ihr Trockenschaden über den Buchdrucker läuft.
@@ -318,13 +326,14 @@ Stand 2: Das Brandmodell sieht den gedeckelten HTI (`info.htiGefahr`, `gefahren-
 
 ```
 Brände je 1.000 ha  n = cN·exp(βN·HTI)       Fläche je Brand  A = cA·exp(βA·HTI)
-P(Brand im Bestand) = 1 − exp(−n·F/1000·w)    w = Σ Grundflächenanteil · (Nadel 1,85 | Laub 0,036)
+P(Brand im Bestand) = 1 − exp(−n·F/1000·w)    w = Σ Grundflächenanteil · (Nadel 1,98 | Laub 0,034)
 ```
 
 - β sind so bestimmt, dass die Mittel 2018–2025 und 2010–2017 im Verhältnis der Spannen stehen
   (`rn-waldbrand-je-1000ha-2010-2025-th` 0,037 → 0,076; Fläche je Brand aus `rn-waldbrand-flaechenanteil-2010-2025-th`).
 - c sind so bestimmt, dass das Mittel 2010–2025 die Werte 0,056 Brände/1.000 ha und 0,0025 %/a trifft.
-- Die Gewichte sind Anteil an der Brandfläche 2025 ÷ Anteil am Holzboden.
+- Die Gewichte sind Anteil an der Brandfläche 2025 ÷ Anteil am Holzboden (`em-waldbrand-nadelholzanteil-flaeche-2025-th`
+  ÷ `em-nadelholzanteil-holzboden-th` = 98,3 ÷ 49,7; bis 20.12.2026 mit 53,1 %: 1,85 und 0,036).
 - Die Brandfläche ist exponentialverteilt, höchstens 82,5 ha (`waldbrand-einzelbrand-max-th`) und höchstens
   der Bestand. In ihr gilt Vollschaden.
 
@@ -360,16 +369,19 @@ die Klimaverschiebung und welcher Wert einer belegten Spanne gilt.
 
 ## Grenzen
 
-- Buchdrucker (Stand 4): Die Klumpung erklärt den Einbruch 2025 mit 35 % überlebendem Vorrat; 2026 liegt das Modell
-  beim 3,5-Fachen. 2019–2022 liegen 1,3- bis 1,4-fach zu hoch, 2023/24 zu niedrig, die ruhigen Jahre 2012–2017 etwa
-  halb so hoch wie beobachtet. Die zurückgehaltene Welle 2003–2009 verfehlt die vorab festgelegte Toleranz
-  (Summe Faktor 2,04, 2005 Faktor 5,4). Die Erneuerung ρ ist Spielannahme und der stärkste Hebel auf die Zukunft der
-  Fichte. Die Klumpung zwischen Beständen ist schwächer, als Kahlflächen und die Bündelung 2026 nahelegen.
-  Siehe PRUEFBERICHT.md, Abschnitte 7 und 8.
+- Buchdrucker (Stand 4, neu kalibriert am 20.12.2026): Die Klumpung erklärt den Einbruch 2025 mit 35 % überlebendem
+  Vorrat; 2026 liegt das Modell beim 3,6-Fachen. 2019, 2020 und 2022 liegen 1,3- bis 1,4-fach zu hoch, 2023/24 zu
+  niedrig (0,79 und 0,67), die ruhigen Jahre 2012–2017 etwa halb so hoch wie beobachtet. Die zurückgehaltene Welle
+  2003–2009 trifft die vorab festgelegte Summentoleranz jetzt knapp (Faktor 1,98, vorher 2,04; die Verschiebung kommt
+  aus der einheitlichen Zielreihe „Borkenkäfer gesamt“, nicht aus besserem Modellverhalten), das schlechteste
+  Einzeljahr verfehlt sie weiter (2005 Faktor 5,1). Der Kupferstecher ist nicht abgebildet, steckt aber in den
+  Kalibrierzielen 2018–2024. Die Erneuerung ρ ist Spielannahme und der stärkste Hebel auf die Zukunft der Fichte.
+  Die Klumpung zwischen Beständen ist schwächer, als Kahlflächen und die Bündelung 2026 nahelegen.
+  Siehe PRUEFBERICHT.md, Abschnitte 7, 8 und 9.
 - Die Dürre-Artgewichte beruhen auf sehr kleinen BWI-Stichproben (Buche: 8 tote Probebäume 2017–2022).
 - Klimakrise extrapoliert die Exponentialansätze (Brand) und die Käfervermehrung über den beobachteten Bereich
-  hinaus. Nach 30 Jahren stehen dort (Start 2026) noch 48–63 % der Fichtenstämme, nach 50 Jahren 12–29 %
-  (PRUEFBERICHT.md, Abschnitt 8.4).
+  hinaus. Nach 30 Jahren stehen dort (Start 2026) noch 45–60 % der Fichtenstämme, nach 50 Jahren 11–27 %
+  (PRUEFBERICHT.md, Abschnitte 8.4 und 9).
 - Wurf/Bruch, Kronenfeuer/Bodenfeuer und Eis/Schnee sind nicht getrennt.
 - Der Sturm kennt keine räumliche Nachbarschaft zwischen Beständen. Für den Käfer rechnet `nachbarBefall()` sie aus
   Lage und Befall der Bestände eines Reviers (Mittelpunkt zu Mittelpunkt, grob für große Bestände); der Aufrufer

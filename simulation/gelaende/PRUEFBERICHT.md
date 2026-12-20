@@ -166,7 +166,7 @@ Wirkung ist spürbar, aber nicht größer als der Faktor selbst.
 | `sa-bonitaet-artzuordnung` | ALH/ALN → Edellaubholz, Tanne/Douglasie → Fichte | keine Thüringer Werte für ALN, Tanne, Douglasie |
 | `sa-bonitaet-richtungen` | Plateau −, Tal +, Sonnhang −, Schatthang +, Neigung − | Belege der Richtung in der Datei |
 | `sa-bonitaet-gewichtung` | gesichert 1, unsicher gleiche Richtung 0,5, Gegenrichtung 0 | nur gesicherte Effekte voll |
-| `sa-bonitaet-hangklassen` | Rücken = Plateau, Tal = Tallage, Ober-/Unterhang halb (Grenzen 0,91/1,10) | Inventur ohne Ober-/Unterhang |
+| `sa-bonitaet-hangklassen` | Rücken = Plateau, Tal = Tallage, Ober-/Unterhang halb (Grenzen 0,91/1,09) | Inventur ohne Ober-/Unterhang |
 | `sa-bonitaet-hochflaeche` | TPI groß > 0 SD (Schalter, aus) | Hochflächen sonst ohne Abschlag |
 | `sa-bonitaet-neigung-obergrenze` | 30° | keine Fortschreibung ins Steile |
 | `sa-bonitaet-deckel` | 0,80–1,15 | innerhalb der gesicherten Thüringer Schätzungen |
@@ -197,3 +197,21 @@ Wirkung ist spürbar, aber nicht größer als der Faktor selbst.
 - Kaltluftlage gegen Frostbeobachtungen; Feuchte-Rangfolge gegen Bodenfeuchte.
 - Horizontabschattung gegen gemessene Strahlung.
 - Lauf im Browser (nur Node geprüft; das Modul nutzt nur Sprachmittel, die auch im Browser vorhanden sind).
+
+## 9. Nachführung nach der Gegenprüfung der Modellwerte (2026-12-20)
+
+**Geändert in der Wissensbasis** (nicht in diesem Modul): `sr-fichte-unterhang-faktor` Spanne 1,03–1,10 → 1,03–1,09
+(der frühere Höchstwert war der standardisierte Beta-Wert, nicht der Koeffizient). Nebenbei: `sr-fichte-oberhang-faktor`
+Spanne 0,91–0,92 → 0,91–0,96; das Modul nutzt davon nur die untere Grenze 0,91, die unverändert ist.
+`sr-spaetfrost-mulde-gegen-hang-30cm` (5,4 K) wurde bestätigt.
+
+**Im Modul.** Der Code liest die Grenze zur Laufzeit aus der Kennzahl (`spanne('sr-fichte-unterhang-faktor')[1]`); er
+rechnet daher schon mit 1,09. Nachgeführt wurden nur die Texte: Begründung von `sa-bonitaet-hangklassen` in
+`annahmen.json`, README (Abschnitt Bonität) und die Tabelle der Spielannahmen in Abschnitt 6 (Grenzen 0,91/1,09).
+Kein Test enthielt den Wert 1,10; kein Test wurde umgestellt.
+
+**Wirkung.** Keine. Der halbe Thüringer Tallagenwert bleibt bei allen Artengruppen unter beiden Grenzen; die
+Unterhang-Faktoren (Ebene, ohne Neigung) sind unverändert: Buche 1,0072, Fichte/Tanne/Douglasie 1,0267, Kiefer 1,0649,
+Eiche 1,0156, Lärche 1,0187, Edellaubholz (ALH/ALN) 1,0710. Die Grenze würde erst bei einem Tallagenwert über 1,188
+greifen (vorher 1,21). Die Ergebnisse in den Abschnitten 1–4 gelten weiter. Andere vom Modul gelesene Kennzahlen wurden
+durch die Gegenprüfung nicht verändert.
