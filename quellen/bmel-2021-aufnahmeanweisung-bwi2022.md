@@ -31,3 +31,8 @@ Verbindliche Feldanweisung der BWI 2022. Definiert, was die BWI als Totholz zäh
 ## Grenzen
 
 Methodendokument, enthält keine Ergebnisse. Im extrahierten Text fehlen durch Schriftkodierung einzelne Buchstaben ("cm" erscheint als "m"); die Maßeinheiten wurden am Zusammenhang und an den Tabellen geprüft.
+
+## Ergänzung (Schälschäden)
+
+- An jedem Probebaum der Winkelzählprobe (ab 7 cm BHD) werden als Schadmerkmale vorhanden/nicht vorhanden erfasst: Schälschaden jünger als 12 Monate, Schälschaden älter als 12 Monate, Rücke- oder Fällschaden, Harzlachten, Pilzkonsolen, Käferbohrlöcher, sich lösende Rinde und sonstige Beschädigungen (Abschnitt 5.3.14, S. 64).
+- Damit ist die BWI-Neuschäle eine Jahresrate bezogen auf alle Probebäume ab 7 cm BHD, nicht nur auf schälfähige Bestände; Größe und Höhe der Wunde werden nicht erfasst.

@@ -40,3 +40,10 @@ Einzige gefundene frei lizenzierte Quelle für Einzelbaumdaten mit Wiederholungs
 - Stichprobe nach Winkelzählprobe: starke Bäume sind überrepräsentiert, jeder Probebaum steht für 4 m²/ha. Die Positionen beschreiben nur die Probebäume (Thüringen 2022: Median 5,5 m, 95 % innerhalb 12,4 m, höchstens 28 m vom Trakteck; eigene Auszählung), nicht den vollständigen Bestand; für abstandsabhängige Konkurrenzindizes reicht das nur näherungsweise.
 - Kronenmaße werden nicht erhoben; Höhen nur an einer Teilstichprobe.
 - Verjüngung (Tabelle regeneration) liegt nur als Zählung in Größenklassen auf kleinen Probekreisen vor, ohne Einzelbaumverfolgung.
+
+## Ergänzung (Schäle an Probebäumen, Auswertung 2026-12-20)
+
+- Die Tabelle tree enthält je Probebaum ab 7 cm BHD die Merkmale „Schälschaden jünger als 12 Monate“ (damage_peel_new) und „älter als 12 Monate“ (damage_peel_old), in allen Inventuren 2002, 2012, 2022 belegt; Definition siehe bmel-2021-aufnahmeanweisung-bwi2022.
+- Eigene Auswertung für Thüringen und fünf Nachbarländer (lebende Probebäume, Gewicht 1/BHD² für Stammzahlanteile): Anteil geschälter Fichten in Thüringen 33,1 % (2002), 38,4 % (2012), 34,5 % (2022); Buche 1,5 / 5,2 / 6,6 %; Edellaubholz 2,0 / 4,5 / 3,5 %; Kiefer, Lärche, Eiche unter 2,5 %; Douglasie um 20 % bei nur 37–105 Probebäumen. Frische Schäle (unter 12 Monate) an Fichte 1,85 / 0,61 / 0,99 %, an Buche 0 / 0,79 / 0,23 % der Stammzahl.
+- Methodenprobe: Für Sachsen 2002 ergibt dasselbe Verfahren bei Fichte 32,6 % (amtlich 31,6 %), frisch 0,82 % (amtlich 0,8 %), Kiefer 9,6 % (9,1 %), alle Baumarten 15,9 % (15,4 %) (lfp-sachsen-2004-bwi2-stammschaeden). Die Abweichung von etwa 3 % relativ dürfte von der Hochrechnung der amtlichen Tabelle herrühren.
+- Grenze: Frische Schäle ist an wenigen Probebäumen erfasst (Thüringen 2012: 13 Fichten und 4 Buchen; 2022: 16 Fichten, je 1 Buche, Edellaubbaum, Tanne); Werte einzelner Inventuren schwanken entsprechend. Bäume unter 7 cm BHD, in denen ein großer Teil der Neuschäle stattfindet, sind nicht enthalten.

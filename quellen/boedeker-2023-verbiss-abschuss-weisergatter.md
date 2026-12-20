@@ -32,3 +32,16 @@ Begutachteter Open-Access-Artikel (CC BY 4.0) mit dem bisher besten frei verfüg
 ## Grenzen
 
 Die tatsächliche Wilddichte war unbekannt; die Abschusswirkung lässt sich daher nicht allein einer Dichtesenkung zuschreiben (Diskussion). Abschusswerte je Revier (Minimum, Maximum, Mittel) und Modellkoeffizienten stehen nicht im Haupttext, sondern nur als Randeffekt-Abbildungen im Zusatzmaterial. Bäumchen unter 50 cm sind nicht erfasst. Keine Aussage zu Schnee und keine Sterberaten. Das Regime war nicht kontrolliert, sondern beruhte auf Absichtserklärungen.
+
+## Ergänzung (Dosis-Wirkung, Zusatzmaterial)
+
+Gelesen: Zusatzmaterial (Supplementary Information File mit Abb. S1–S2 und Tab. S1–S3; Supplement 2 und 3 mit Randeffekt-Abbildungen der Verbissmodelle für Regime A und B), Abruf 2026-12-20 beim Verlag.
+
+- Erklärungsgrößen (Tab. S1) umfassen neben dem Rehwildabschuss je 100 ha auch den Abschuss aller Huftiere je 100 ha, die Zahl der Monate mit Rehwildjagd, den Abschuss je aktivem Jagdmonat und die Pflanzendichte je 100 m².
+- Edellaubbäume bestanden vor allem aus Ahorn (1.701 Beobachtungen), Hainbuche (1.206), Esche (441), Eiche (188) und Linde (135); sonstige Laubbäume vor allem aus Vogelbeere, Kreuzdorn, Heckenkirsche und Birke; Nadelbäume aus Tanne (928) und Douglasie (547) (Tab. S2).
+- Regime A, Edellaub (Supplement 2, S. 1, erstes Teilbild): Der Randeffekt des Rehwildabschusses liegt bei etwa 0,53 Verbisswahrscheinlichkeit unter rund 7 Rehen je 100 ha und Jahr, fällt zwischen 7 und 8 stufenartig auf etwa 0,41 und bleibt darüber flach. Die beobachteten Abschüsse reichen von nahe 0 bis etwa 31 je 100 ha, die meisten Reviere liegen unter 15 (Strichmarken an der Achse). Werte aus der Abbildung abgelesen, ± 0,01.
+- Regime A, sonstiges Laub (Supplement 2, S. 2): etwa 0,44 unter 7, etwa 0,32–0,33 zwischen 9 und 12 und etwa 0,35 darüber.
+- Regime A, Edellaub: Mehr als etwa 6–7 Monate Rehwildjagd im Jahr senken den Randeffekt nur von etwa 0,50 auf 0,47; bei sonstigem Laub kaum (Supplement 2, S. 1–2).
+- Die Pflanzendichte hat unter Regime A beim Edellaub praktisch keinen Randeffekt (etwa 0,48 über die ganze Spanne); unter Regime B sinkt der Randeffekt beim Edellaub von etwa 0,54 bei sehr geringer Dichte auf etwa 0,50 ab rund 150 Pflanzen je 100 m² (Supplement 2, S. 1; Supplement 3, S. 1).
+- Regime B, Edellaub: Die Abschüsse liegen nur zwischen etwa 3,5 und 9 Rehen je 100 ha; der Randeffekt bleibt flach bei etwa 0,53 (Supplement 3, S. 1). Unter Regime B wurde die Abschusshöhe, ab der unter Regime A der Verbiss sinkt, also kaum erreicht.
+- Folgerung für die Auswertung: Der „Abschusseffekt“ ist eine Stufe, keine stetige Funktion; Jagdregime und Abschusshöhe sind miteinander verwoben.

@@ -1,0 +1,123 @@
+---
+titel: Dosis und Wirkung – Wilddichte, Verbissprozent, Höhenverlust und Sterblichkeit der Verjüngung
+thema: wild-jagd
+status: umstritten
+stand: 2026-12-20
+geltung: Mitteleuropa (Schweiz, Deutschland), mit Vergleichen aus Nordwesteuropa
+quellen: [kupferschmid-2020-ungulatendichte-verbisswahrscheinlichkeit, boedeker-2023-verbiss-abschuss-weisergatter, kolly-kupferschmid-2014-tanne-mehrfachverbiss, kupferschmid-heiri-2019-tanne-fichte-erholung, frank-2019-buche-verbisssimulation, kupferschmid-2018-tanne-verbissintensitaet, vandenberghe-2008-verbisssimulation-weidewald, bernes-2018-ungulaten-herbivorie-review, ramirez-2019-ungulaten-langzeit-veluwe, barrere-2024-eiche-verbiss-simulation, ammer-2010-wald-wild-konflikt, elkateb-2009-wild-weide-bergmischwald, schwegmann-2023-rehverbiss-schwarzwald, bmluk-2026-wildschadensbericht-2025, kupferschmid-2020-verbisseinfluss-beurteilen, bafu-2010-wald-wild-grundlagen]
+---
+
+# Dosis und Wirkung: von der Wilddichte zum Ausfall der Verjüngung
+
+## Kurzfassung
+
+Die Wirkungskette hat drei Glieder: (1) Wilddichte oder Jagd → Verbissprozent, (2) Verbissprozent → Höhenverlust, (3) wiederholter Verbiss → Sterben und Entmischung. Für jedes Glied gibt es jetzt frei lesbare Zahlen, aber keine Quelle deckt die ganze Kette für eine Baumart ab.
+
+- **Glied 1 ist flach und gestuft, nicht proportional.** In 49 Schweizer Indikatorflächen stieg die Verbisswahrscheinlichkeit der Tanne zwischen rund 2 und 18 erlegten oder tot gefundenen Rehen je km² Wald und Jahr nur von etwa 0,21 auf 0,24. Erst über etwa 20 sprang sie auf rund 0,30 [kupferschmid-2020-ungulatendichte-verbisswahrscheinlichkeit, Abschnitt 4.2, Abb. 5]. In deutschen Weisergattern sank der Verbiss nur unter einem Jagdregime mit dem Ziel Verbissminderung. Dort ging er stufenartig zurück, sobald mehr als etwa 7–8 Rehe je 100 ha und Jahr erlegt wurden, und blieb bei höherem Abschuss flach [boedeker-2023-verbiss-abschuss-weisergatter, Ergänzung, Supplement 2].
+- **Glied 2 hängt davon ab, wie viel vom Trieb verloren geht.** Nach einem einzigen Verbiss verlor die Tanne auf der Freifläche etwa einen Jahreszuwachs [kupferschmid-heiri-2019-tanne-fichte-erholung, Tab. 1], die Buche nur etwa das abgebissene Stück [frank-2019-buche-verbisssimulation, Tab. 3]. Die Fichte verlor nichts Messbares. Wurde nur die Knospe abgefressen, kostete das keinen Zuwachs [kupferschmid-2018-tanne-verbissintensitaet, Ergebnisse]. Bei kleinen Tannen im Schatten hielt der Verlust dagegen mindestens vier Jahre an [kolly-kupferschmid-2014-tanne-mehrfachverbiss, S. 202].
+- **Glied 3 bleibt die schwächste Stelle (Lücke 11).** Für die Tanne gibt es zwei Versuche mit Sterbezahlen. Für Ahorn und Buche gibt es nur einen Schnittversuch an sehr jungen Pflanzen: Ein einmaliger Schnitt senkte das Überleben beim Ahorn um 25 %, bei der Buche um 5 % [vandenberghe-2008-verbisssimulation-weidewald, S. 418]. Für die Eiche fand sich kein frei lesbarer Datensatz mit Verbissprozent und Überleben. Bei der Eiche ist aber die Abnahme der Pflanzenzahl ohne Zaun weltweit die einzige signifikante unter den mitteleuropäischen Gattungen [bernes-2018-ungulaten-herbivorie-review, Abb. 4].
+
+## Grundlagen
+
+**Begriffe.** *Verbissprozent* (Verbissintensität) ist der Anteil der Bäumchen, meist 10–130 cm hoch, deren Endtrieb im letzten Jahr verbissen wurde [kupferschmid-2020-verbisseinfluss-beurteilen, Abschnitt „Das Verbissprozent“]. *Verbissstärke* ist der Gewebeverlust am einzelnen Trieb: nur die Knospe, der Jahrestrieb oder mehrjährige Triebe [kupferschmid-2018-tanne-verbissintensitaet, Methoden]. *Dichteindex* heißt in den Schweizer Studien die Zahl der jährlich erlegten und tot gefundenen Tiere je km² Wald. Das ist eine Streckengröße und kein gezählter Bestand [kupferschmid-2020-ungulatendichte-verbisswahrscheinlichkeit, Tab. A1].
+
+**Warum die Kette schwer zu messen ist.** Die Wilddichte lässt sich kaum bestimmen. Deshalb arbeiten fast alle mitteleuropäischen Studien mit Abschuss oder Strecke als Ersatzgröße [kupferschmid-2020-ungulatendichte-verbisswahrscheinlichkeit, Abschnitt 2; boedeker-2023-verbiss-abschuss-weisergatter, Grenzen]. Experimente mit festgelegter Wilddichte in Gattern gibt es nur aus Nordamerika. Ammer et al. referieren aus solchen Weißwedelhirsch-Gattern einen negativ-exponentiellen Zusammenhang zwischen Dichte und Höhenwachstum bzw. Dichte der Balsamtanne auf Kahlflächen. Unter Schirm war nur das Überleben betroffen [ammer-2010-wald-wild-konflikt, S. 43, nur sekundär]. Sterblichkeit lässt sich nur mit markierten Einzelpflanzen oder Kontrollzäunen erfassen [kupferschmid-2020-verbisseinfluss-beurteilen, Abschnitt „Durch Wild bedingte Mortalität“]. Die große Metaanalyse von Zaunversuchen fand zu wenige Überlebensdaten für eine eigene Auswertung [bernes-2018-ungulaten-herbivorie-review, S. 16].
+
+**Licht als Verstärker.** Verbiss bremst das Wachstum vor allem dort, wo die Pflanze ohne Verbiss gut wachsen würde. Bei wenig Licht ist das Licht der begrenzende Faktor [ammer-2010-wald-wild-konflikt, S. 43–44]. Zugleich sterben verbissene kleine Tannen gerade bei sehr wenig und bei viel Licht am häufigsten [kolly-kupferschmid-2014-tanne-mehrfachverbiss, Abb. 4, Tab. 1]. Langsam wachsende Bäumchen bleiben länger in Äserhöhe. Bei 10 % Verbiss je Jahr und zehn Jahren Durchwuchszeit trifft im Mittel ein Verbiss jede Pflanze, bei 50 Jahren sind es fünf [kupferschmid-2020-verbisseinfluss-beurteilen, Abschnitt „Höhenzuwachs und Durchwuchszeit“].
+
+## Zahlen
+
+### Glied 1: Wilddichte bzw. Abschuss → Verbissprozent
+
+**Schweiz, 49 Indikatorflächen, 1995–2011** [kupferschmid-2020-ungulatendichte-verbisswahrscheinlichkeit]:
+
+| Größe | Wert | Fundstelle |
+|---|---|---|
+| Rehwild-Dichteindex, Median (Quartile; Spanne) | 9 (6–14; 0–24) Stück/km² Wald und Jahr | Tab. A1 |
+| Form zwischen 1. und 9. Dezil | nahezu linear, flach | Abschnitt 3.3 |
+| Tanne, Randeffekt bei rund 2 / 18 / über 20 Rehen | ≈ 0,21 / 0,23–0,24 / 0,30 | Abb. 5 (abgelesen ± 0,01) |
+| Steiler Anstieg ab | ≈ 20 Rehe/km² und Jahr (unter 10 % der Daten) | Abschnitt 4.2 |
+| Bei ≈ 18 Rehen/km² und Jahr | Fichte und Buche nur gelegentlich verbissen, etwa jede vierte Tanne und jede dritte Vogelbeere | Abschnitt 4.2 |
+| Zuschlag bei Anwesenheit von Rothirsch/Gämse | ≥ 10 % der Verbisswahrscheinlichkeit (Tanne, Ahorn, Esche, Vogelbeere) | Abschnitt 3.4 |
+
+Aus den abgelesenen Werten ergibt sich für die Tanne im häufigen Dichtebereich eine Elastizität von nur rund 0,06 (eigene Rechnung, Kennzahl `vb-dw-tanne-elastizitaet-rehindex`). Eine Verdopplung des Dichteindex hebt die Verbisswahrscheinlichkeit also nur um etwa 4 %.
+
+Beobachtete Verbissanteile nach Höhenklasse (10–40 / 41–70 / 71–100 / 101–130 cm) zeigen, dass alle Arten in 41–100 cm am stärksten verbissen werden: Eiche 37/67/67/30 %, Ahorn 27/51/43/27 %, Esche 23/44/42/24 %, Vogelbeere 34/52/55/45 %, Tanne 21/33/22/11 %, Buche 10/15/13/8 %, Fichte 4/7/7/7 % [kupferschmid-2020-ungulatendichte-verbisswahrscheinlichkeit, Tab. A2]. Gegenüber 10–40 cm sind die Chancen in 41–70 cm 1,92-mal, in 71–100 cm 1,59-mal und in 101–130 cm 0,73-mal so hoch [ebd., Tab. A3].
+
+**Deutschland, 248 Weisergatterpaare 2016–2020** [boedeker-2023-verbiss-abschuss-weisergatter, Ergänzung]:
+
+| Größe | Regime A (Ziel Verbissminderung) | Regime B (herkömmlich) |
+|---|---|---|
+| Abschussspanne der Reviere | ≈ 0–31 Rehe/100 ha und Jahr, meist unter 15 | ≈ 3,5–9 |
+| Edellaub, Randeffekt unter ≈ 7 / über ≈ 8 Rehen | ≈ 0,53 / ≈ 0,41 | flach ≈ 0,53 |
+| Sonstiges Laub, unter ≈ 7 / 9–12 Rehe | ≈ 0,44 / ≈ 0,33 (über 13: ≈ 0,35) | – |
+| Mehr als 6–7 Monate Rehwildjagd (Edellaub) | ≈ −0,03 | – |
+| Pflanzendichte (Edellaub) | kein Effekt | ≈ 0,54 → 0,50 ab ≈ 150 Pflanzen je 100 m² |
+
+Unter Regime B wurde die Abschusshöhe, ab der unter Regime A der Verbiss sinkt, kaum erreicht. Ob das Regime selbst oder nur die Abschusshöhe wirkt, lässt sich deshalb nicht trennen.
+
+**Weitere Hinweise.** In Schadensschwerpunkten der Österreichischen Bundesforste sank das Verbissprozent nach fünf Jahren Bejagung durch Berufsjäger von 34 auf 18 %. Das ist ein Vorher-nachher-Vergleich ohne Vergleichsgebiet und ohne Abschusszahlen [bmluk-2026-wildschadensbericht-2025, S. 70]. Im Südschwarzwald hing der Verbiss nur bei der Tanne mit der Rehhäufigkeit aus Fotofallen zusammen, bei Buche, Esche und Fichte nicht [schwegmann-2023-rehverbiss-schwarzwald, Tab. 3]. Eine weltweite Übersicht nennt eine Schwelle, ab der Huftiere die Verjüngung beeinträchtigen. Sie liegt nach der Wiedergabe der Autoren bei „über 10–23“ bzw. „10–13“ Rehen je km² (beide Angaben stehen im selben Text) und ist auf produktiven Standorten höher [ramirez-2019-ungulaten-langzeit-veluwe, Abschnitte 4 und 4.5; Originalübersicht Ramirez et al. 2018 nicht gelesen].
+
+### Glied 2: Verbiss → Höhenverlust je Ereignis
+
+| Art, Bedingung | Höhenverlust nach einem Ereignis | Fundstelle |
+|---|---|---|
+| Tanne, Freifläche, 5-jährig, leichter oder starker Schnitt | Höhe 18–21 % geringer nach 1 und 2 Jahren; Zuwachs nur im 1. Jahr gemindert; etwa 1 Jahreszuwachs (eigene Rechnung) | [kupferschmid-heiri-2019-tanne-fichte-erholung, Tab. 1, Abschnitt 3.1] |
+| Fichte, gleicher Versuch | nicht signifikant | [ebd., Abschnitt 3.2] |
+| Buche, 3-jährig, starker Schnitt (alle Vorjahrestriebe) | Höhe nach 2 Jahren 12,9 % geringer (118,1 gegen 135,6 cm), Rückstand ≈ abgeschnittenes Stück, ≈ 0,3–0,5 Jahreszuwächse (eigene Rechnung) | [frank-2019-buche-verbisssimulation, Tab. 3] |
+| Buche, leichter Schnitt (nur Knospen) | −3,5 %, nicht signifikant | [ebd.] |
+| Tanne, Naturverjüngung, nur Knospe verbissen | kein Zuwachsverlust, eher höhere Wuchsrate (wüchsige Pflanzen werden bevorzugt) | [kupferschmid-2018-tanne-verbissintensitaet, Ergebnisse, Diskussion] |
+| Tanne, gepflanzt, ≈ 25 cm, Schatten, starker Gamsverbiss | Zuwachs im 4. Jahr nach einmaligem Verbiss 4,3 statt 6,2 cm (≈ 0,69); nach späterem Verbiss 2,3 cm; Rückstand 14 cm | [kolly-kupferschmid-2014-tanne-mehrfachverbiss, S. 201–202] |
+| Edellaub und sonstiges Laub, Weisergatter | Höhenverlust insgesamt ≈ 25 % bzw. ≈ 20 % | [boedeker-2023-verbiss-abschuss-weisergatter, Diskussion] |
+| Modellannahme Frankreich (Eiche, Buche, Hainbuche) | 5 cm je Biss (unveröffentlichte Pansendaten) | [barrere-2024-eiche-verbiss-simulation, Abschnitt 3.1] |
+
+Sekundär referiert sind eine Wuchsverzögerung von etwa einem Jahr durch Leittriebverbiss bei Sitkafichte, 30–55 % geringere Sprosshöhe verbissener Pflanzen und halb so hohe Eichen und Buchen ohne Zaun nach mehreren Jahren [ammer-2010-wald-wild-konflikt, Tab. 2, S. 60–62].
+
+### Glied 3: wiederholter Verbiss → Sterblichkeit
+
+| Art | Befund | Fundstelle |
+|---|---|---|
+| Tanne, gepflanzt, Gamsverbiss | ungezäunt 16,9 % tot in ≈ 3,75 Jahren gegen 1,1 % im Zaun; ≈ 4,5 %/Jahr zusätzlich (eigene Rechnung); unter Verbissenen 18 %, unter Unverbissenen 14 % tot; nie gezäunte Fläche 72 % tot in 6 Jahren (≈ 19 %/Jahr) | [kolly-kupferschmid-2014-tanne-mehrfachverbiss, Tab. 1, S. 201] |
+| Tanne, gepflanzt, Bergmischwald, 20 Jahre | 88 % Überleben im Zaun, 12 % ohne Zaun (schon als `wi-tanne-zusatzsterben-dauerverbiss` erfasst) | [elkateb-2009-wild-weide-bergmischwald, S. 16–17] |
+| Buche, gleicher Versuch | 29 % verbissen, kein Überlebensunterschied | [elkateb-2009-wild-weide-bergmischwald, S. 18] |
+| Ahorn, gleicher Versuch | ohne Schutz signifikant weniger Überlebende (Zahlen nur in Abbildung) | [elkateb-2009-wild-weide-bergmischwald, S. 17] |
+| Ahorn / Buche / Tanne / Fichte, 1–3-jährig, ein Sommerschnitt | Überleben nach 2 Jahren −25 / −5 / −2 / −20 %; signifikant nur Fichte und Ahorn unter Schatten | [vandenberghe-2008-verbisssimulation-weidewald, S. 418, Tab. 2] |
+| Tanne, nach mehrmaligem Verbiss | 21,4 % ohne neuen Endtrieb (nach einmaligem 4,5–7 %) | [kolly-kupferschmid-2014-tanne-mehrfachverbiss, Tab. 2] |
+| Eiche, Metaanalyse Zaunversuche | Pflanzenzahl signifikant geringer (SMD −0,34); Höhe −1,06, nicht signifikant | [bernes-2018-ungulaten-herbivorie-review, Abb. 4] |
+| Buche, Metaanalyse | Pflanzenzahl −0,27, nicht signifikant | [ebd.] |
+| Ahorn, Metaanalyse | Höhe signifikant geringer (SMD −0,80) | [ebd.] |
+
+**Entmischung.** Auf armen Sandböden der Veluwe (mittlere Huftierdichte 13,6 je km²) hatten Zaunflächen nach 1–33 Jahren 4,5 statt 2,7 Baumarten. In den Zäunen kamen schmackhafte Laubbäume wie die Stieleiche auf; ungezäunt waren 77 % der Stieleichen verbissen [ramirez-2019-ungulaten-langzeit-veluwe, Zusammenfassung, Abb. 2]. Weil die Bäumchenzahl sich nicht unterschied, zeigt sich die Wirkung dort als Entmischung und nicht als Ausfall der Verjüngung. Nach einer Literaturübersicht sterben Keimlinge meist schon nach einmaligem Verbiss. Ältere Pflanzen sterben eher indirekt, weil sie gegen unverbissene Nachbarn zurückfallen [ammer-2010-wald-wild-konflikt, S. 63, nur sekundär]. Die Schweizer Grundlagen nennen Tod durch Verbiss als Regel nur bei Keimlingen und kleinen Sämlingen. Bei der Tanne folge auf eine geringe Überschreitung des Grenzwerts eine erhebliche Mortalität, die Eiche verhalte sich ähnlich [bafu-2010-wald-wild-grundlagen, S. 20, S. 82–83].
+
+## Streitpunkte
+
+- **Steuert die Dichte den Verbiss stetig oder nur in Stufen?** In der Schweiz wirkt die Dichte stetig, aber flach [kupferschmid-2020-ungulatendichte-verbisswahrscheinlichkeit, Abschnitt 3.3]. Die Weisergatter zeigen eine Stufe bei einem Abschuss von etwa 8 Rehen je 100 ha [boedeker-2023-verbiss-abschuss-weisergatter, Ergänzung]. Im Schwarzwald gibt es außer bei der Tanne keinen nachweisbaren Zusammenhang [schwegmann-2023-rehverbiss-schwarzwald, Tab. 3]. Beide Studien mit Ersatzgrößen beruhen auf Random-Forest-Randeffekten. Diese mitteln über alle anderen Größen und flachen Wirkungen eher ab.
+- **Wie viel Zuwachs kostet ein Verbiss?** Verwaltungsangaben und das Modell rechnen mit einem Jahr, bei Tanne zwei (siehe `verjuengung-und-mortalitaet-im-einzelbaummodell.md`). Die Versuche zeigen eine breite Spanne: bei der Buche weniger als ein halbes Jahr [frank-2019-buche-verbisssimulation, Tab. 3], bei der Tanne auf der Freifläche etwa ein Jahr [kupferschmid-heiri-2019-tanne-fichte-erholung, Tab. 1], bei kleinen Tannen im Schatten deutlich mehr [kolly-kupferschmid-2014-tanne-mehrfachverbiss, S. 202]. Bei reinem Knospenverbiss ist der Verlust null [kupferschmid-2018-tanne-verbissintensitaet, Diskussion].
+- **Tötet Verbiss oder schwächt er nur?** Ammer et al. geben die Literatur so wieder, dass zwischen Verbissanteil und Mortalität ein sehr enger Zusammenhang bestehe (nach Eiberle 1989, nicht gelesen) [ammer-2010-wald-wild-konflikt, S. 65]. Dagegen fand der Zaunversuch im Bergmischwald bei 29 % verbissenen Buchen keinen Überlebensunterschied [elkateb-2009-wild-weide-bergmischwald, S. 18]. Ein schwedischer Versuch fand bei Eiche und Kiefer halbe Höhe, aber gleiches Überleben (nur sekundär referiert) [ammer-2010-wald-wild-konflikt, Tab. 2]. Auch unverbissene Tannen starben ohne Zaun öfter als im Zaun (14 gegen 1 %), etwa durch Mäuse, Tritt und Trockenheit [kolly-kupferschmid-2014-tanne-mehrfachverbiss, Tab. 1]. Ein reiner Verbisseffekt ist also kleiner als der Zauneffekt.
+- **Dichte-Schwelle.** Die einzige frei gelesene Zahl zu einer weltweiten Dichte-Schwelle ist in sich widersprüchlich (10–23 gegen 10–13 Rehe je km²) [ramirez-2019-ungulaten-langzeit-veluwe, Abschnitte 4 und 4.5].
+
+Status deshalb `umstritten`.
+
+## Bedeutung für Waldbesitzer
+
+- Ein mäßig höherer Abschuss senkt den Verbiss oft kaum messbar. Wirkung zeigte sich in den Weisergattern erst, wenn gezielt und deutlich mehr gejagt wurde (über etwa 8 Rehe je 100 ha und Jahr) [boedeker-2023-verbiss-abschuss-weisergatter, Ergänzung]. Die Schweizer Autoren raten zu Schwerpunktbejagung über Jahrzehnte statt über wenige Jahre [kupferschmid-2020-ungulatendichte-verbisswahrscheinlichkeit, Abschnitt 5].
+- Wo Rothirsch oder Gämse vorkommen, ist der Verbiss bei gleicher Rehdichte höher [kupferschmid-2020-ungulatendichte-verbisswahrscheinlichkeit, Abschnitt 3.4].
+- Am stärksten gefährdet sind Eiche und Tanne. Die Eiche wird am häufigsten verbissen, die Tanne bleibt am längsten in Äserhöhe. Die Buche verträgt einzelne Verbisse gut, verliert aber an Qualität [frank-2019-buche-verbisssimulation, Zusammenfassung].
+- Für die Beurteilung zählt die Verbissstärke, also ob nur die Knospe oder der ganze Trieb fehlt, nicht nur das Verbissprozent [kupferschmid-2018-tanne-verbissintensitaet, Zusammenfassung].
+
+## Bedeutung für die Simulation
+
+1. **Form der Dichte-Verbiss-Beziehung (Lücke 2, `sa-dichte-verbiss-form`).** p = 1 − exp(−λ·B) ist bei kleinem p fast proportional zur Dichte (Elastizität ≈ 1). Die Schweizer Daten zeigen im üblichen Bereich eine Elastizität von nur ≈ 0,06 und darüber einen Sprung (`vb-dw-tanne-elastizitaet-rehindex`, `vb-dw-reh-steilanstieg-schwelle`). Vorschlag: Grundverbiss plus flacher Dichteanteil plus Schwelle, etwa p = p₀ · (B/B_ref)^ε mit ε ≈ 0,1 unter der Schwelle und deutlich steiler darüber. Die heutige Form überschätzt die Steuerbarkeit über die Dichte. Das bestätigt den Befund im Prüfbericht, Abschnitt 3.
+2. **Abschusswirkung (Lücke 19, `sa-schwerpunktbejagung-faktor`).** Ein belegter Faktor für Schwerpunktbejagung auf der Fläche fehlt weiter. Nächstliegende Werte: Regime A gegen B 0,79 (Edellaub, 46/58 %) bzw. 0,81 (sonstiges Laub, 39/48 %) aus den vorhandenen Kennzahlen `wi-verbiss-regime-*`; Stufe von 0,53 auf 0,41 (Faktor ≈ 0,77) ab etwa 8 Rehen je 100 ha (`vb-dw-boedeker-edellaub-*`); Bundesforste 34 → 18 % (Faktor ≈ 0,53, `wi-verbiss-regiejagd-at-*`). Der Spielwert 0,8 liegt am vorsichtigen Ende dieser Spanne und kann bleiben. Er sollte aber als Wirkung von „Regime A“ gelten (deutlich mehr Abschuss), nicht als Zusatz zum normalen Abschuss.
+3. **Höhenverlust je Ereignis (L = 1 Jahr).** Für die Buche ist L ≈ 0,3–0,5 Jahre belegt (`vb-dw-buche-hoehenverlust-starkschnitt`), für die Tanne auf der Freifläche L ≈ 1 (`vb-dw-tanne-hoehenverlust-einmalschnitt`), für die Fichte L ≈ 0. Für Tanne im Schatten ist L ≥ 2 wahrscheinlich (`vb-dw-tanne-zuwachs-nach-einmal-verbiss-rel`). Vorschlag: L artweise setzen (Buche 0,5, Tanne 1 bis 2 je nach Licht, Fichte 0,3); für Eiche und Edellaub keine Einzelereignis-Versuche gelesen, daher L = 1 beibehalten (Spielannahme).
+4. **Zusatzsterben c·p² (Lücke 11, `sa-mehrfachverbiss-dauerverbiss-p`).** Der zweite Tannenversuch ergibt ≈ 4,5 %/Jahr Zusatzsterben ungezäunt gegenüber Zaun (`vb-dw-tanne-zusatzsterben-jahr-kolly`). Nach c·p² mit c ≈ 0,19 bräuchte es dafür p ≈ 0,49. Gemessen wurden 59 % in einem einzigen Winter und danach wenig (eigene Rechnung). Die Größenordnung von c passt also, wenn p als Verbiss in einem Starkjahr gelesen wird; bei gleichmäßigem p von 0,2 unterschätzt c·p² (0,8 %/a) diesen Versuch. Für Ahorn deutet der Schnittversuch auf eine ähnliche Empfindlichkeit wie bei der Fichte hin, für Buche auf eine sehr geringe (`vb-dw-ueberleben-minus-einmalschnitt-*`; Elkateb: kein Unterschied bei 29 % Verbiss). Vorschlag: c artweise skalieren, etwa Buche 0,2 × c, Ahorn 1 × c, Tanne 1 × c; Eiche vorläufig wie Ahorn (Spielannahme, gestützt nur auf die Metaanalyse `vb-dw-meta-eiche-anzahl`).
+5. **Verdünnung.** Die Weisergatter zeigen für Edellaub unter Regime A keinen und unter Regime B nur einen kleinen Effekt der Pflanzendichte (`vb-dw-boedeker-pflanzendichte-effekt-b`). Das stützt die schwache Verdünnung aus der BWI (`wi-bwi2022-verbiss-elastizitaet-pflanzenzahl`, Prüfbericht Abschnitt 8.2).
+6. **Höhenfenster.** Die Verbisswahrscheinlichkeit ist in 41–100 cm am höchsten und über 100 cm geringer (`vb-dw-chance-hoehenklasse-*`). Ein konstantes p bis 130 cm überschätzt den Verbiss großer Pflanzen leicht.
+
+## Offene Fragen
+
+- Datensätze mit Verbissprozent je Jahr, Pflanzenzahl und Überleben markierter Einzelpflanzen für Eiche, Ahorn und Buche (Lücke 11). Die Schweizer Simulationsversuche von Kupferschmid und Mitarbeitern zu Tanne (2013, 2014 in Forest Ecology and Management, 2015 im European Journal of Forest Research) und zu Ahorn und Esche (Kupferschmid und Bugmann 2008, Plant Ecology) waren wegen Zugangssperren nicht lesbar.
+- Eiberle (1989), „Über den Einfluss des Wildverbisses auf die Mortalität von jungen Waldbäumen in der oberen Montanstufe“ (Schweizerische Zeitschrift für Forstwesen 140): frei digitalisiert, aber hinter einer Prüfseite; nicht gelesen.
+- Überlebensmodelle nach Kennel (2000) und Clasen et al. (2015, Ecological Modelling 305), die Verbissprozent, Durchwuchszeit und Toleranz verknüpfen. Bei Clasen et al. wurde nur die Kurzfassung gelesen: Dort ist der Leittriebverbiss negativ-binomial verteilt, also geklumpt, und sagt mehr Schaden voraus als eine Zufallsverteilung.
+- Dichte-Verbiss-Beziehung mit gezählten Wilddichten (Fotofallen, Kotzählung) in Deutschland, besonders für Rot-, Dam- und Muffelwild.
+- Wirkung von Schwerpunktbejagung mit Vergleichsflächen (Lücke 19).
