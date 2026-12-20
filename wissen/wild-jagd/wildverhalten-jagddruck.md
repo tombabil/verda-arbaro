@@ -1,0 +1,68 @@
+---
+titel: Wildverhalten unter Jagddruck – Aktivität, Raumnutzung, Flucht, Sichtbarkeit
+thema: wild-jagd
+status: schaetzung
+stand: 2026-12-20
+geltung: Mitteleuropa (Telemetrie aus Deutschland, Frankreich, Tschechien/Schweden); keine Thüringer Telemetriestudie gefunden
+quellen: [johann-2020-aktivitaet-wildschwein, johann-2020-tagesstreifgebiete-wildschwein, keuling-stier-2009-raumnutzung-schwarzwild-mv, olejarz-2024-fluchtverhalten-wildschwein-jagd, chassagneux-2020-rotwild-drueckjagd-flucht, coppes-2017-rotwild-wege-erholung, fiederer-heurich-2023-huftiermonitoring-nlp-bw, heute-2022-rehwildprojekt-nrw, hohmann-2018-jagdruhe-pfaelzerwald, franke-ebert-2020-befliegung-reinhardswald, troeger-hohmann-2021-drohne-waermebild, servanty-2011-schwarzwild-jagddruck-demografie, linderoth-2010-schwarzwildprojekt-boeblingen, lvwa-st-2024-pm-jagdstrecke-2023-24, nitze-2018-schwarzwildbejagung-sachsen, ml-ni-2024-landesjagdbericht-2023-24]
+---
+
+# Wildverhalten unter Jagddruck
+
+## Kurzfassung
+
+Jagd verschiebt die Aktivität von Schalenwild in die Nacht, lässt es nach Bewegungsjagden für ein bis zwei Tage ein bis zwei Kilometer ausweichen und lässt es Wege und Besucher am Tag meiden. Wildschweine sind rund 41 % des Tages aktiv, Tages-Streifgebiete messen im Median unter 50 ha [johann-2020-aktivitaet-wildschwein, Results; johann-2020-tagesstreifgebiete-wildschwein, Tab. 2]. Nach Drückjagden flohen Sauen im Mittel 1,8 km und kehrten nach rund 26 h zurück, Rotwild-Alttiere im Median 1,45 km mit Rückkehr nach 34 h [olejarz-2024-fluchtverhalten-wildschwein-jagd, Fig. 2; chassagneux-2020-rotwild-drueckjagd-flucht, Results]. Starke Bejagung geht bei Wildschweinen mit früherer und höherer Fortpflanzung einher [servanty-2011-schwarzwild-jagddruck-demografie, Tab. 1]. Für Thüringen fehlen eigene Messungen; Status `schaetzung`.
+
+## Grundlagen
+
+**Aktivität.**
+- Wildschwein, Baden-Württemberg: aktiv 41,3 % des Tages, im Juni 46,2 %, im Januar/Februar 35,1 %; Gipfel um Mitternacht; in einer Jagdruhezone tagsüber aktiver, außer im Dezember und Januar [johann-2020-aktivitaet-wildschwein, Results].
+- Wildschwein, Mecklenburg: Tagaktivität 12,1 % im Jahresmittel; nach Jagdart 8,0 % (Drück- und Einzeljagd) bis 18,1 % (nur Einzeljagd im Wald); im Winter 9:45 h Aktivität und rund 4 km Wegstrecke je Nacht [keuling-stier-2009-raumnutzung-schwarzwild-mv, Kap. 3.4 und Zusammenfassung].
+- Nationalpark Bayerischer Wald: In Zonen mit Regulierung verschob sich die Aktivität in die Nacht [fiederer-heurich-2023-huftiermonitoring-nlp-bw].
+- Rotwild mied Wege am Tag und nutzte sie nachts; Besucheraufkommen mittags rund 6 Personen je Stunde [coppes-2017-rotwild-wege-erholung, Tab. 4–5].
+
+**Raumnutzung.** Wildschwein-Jahresstreifgebiet (MCP 100) 4.485 ± 4.062 ha, Monatsgebiet 1.289 ha [johann-2020-aktivitaet-wildschwein, Results]; Tagesraum 69,7 ha im Mittel, Median unter 48 ha [johann-2020-tagesstreifgebiete-wildschwein, Tab. 2]. Saisonale Streifgebiete in Mecklenburg 123–406 ha je nach Jagdart [keuling-stier-2009-raumnutzung-schwarzwild-mv, Kap. 3.5.5]. Die vorhandenen Werte `wi-streifgebiet-*` in `wildmodul.json` bleiben gültig; die neuen Zahlen zeigen, wie stark die Werte nach Methode (MCP gegen Kernel) und Zeitfenster schwanken.
+
+**Flucht und Rückkehr nach Jagden.**
+
+| Art | Reaktion | Fundstelle |
+|---|---|---|
+| Wildschwein (CZ/SE) | Flucht im Mittel 1,80 km, maximale Entfernung 2,2 km, Rückkehr nach 25,8 h; 60 % nur begrenzte Flucht; Tagesstrecke +0,59 km je erlebter Jagd | [olejarz-2024-fluchtverhalten-wildschwein-jagd, Fig. 2, Tab. 1–2] (nur Einzelwerte, Lizenz NC-ND) |
+| Wildschwein (MV) | Tageseinstand nach Erlegung 1.318 m statt 747 m vom Erlegungsort; kein messbarer Effekt von Drückjagden auf die Streifgebietsgröße; Kirrung nach 1–12 Tagen wieder besucht | [keuling-stier-2009-raumnutzung-schwarzwild-mv, Kap. 3.5.4–3.5.5] |
+| Rotwild-Alttiere (FR, gezäunt) | 68 % flohen; Median 1.452 m; Rückkehr Median 34 h (jagdfrei 17 h); 38 % nach 6 Tagen nicht zurück | [chassagneux-2020-rotwild-drueckjagd-flucht, Results] |
+| Rotwild (RLP) | Ansitzaufwand außerhalb einer Jagdruhezone von 38 auf 22 Ansitze je Erlegung gesunken | [hohmann-2018-jagdruhe-pfaelzerwald, S. 84] |
+| Reh (NRW) | Fluchtdistanz zu Projektbeginn oft unter 50 m (Beobachtung) | [heute-2022-rehwildprojekt-nrw, S. 12] |
+
+**Sichtbarkeit.** Für Wärmebildzählungen aus der Luft nahmen Gutachter für Rotwild Entdeckungswahrscheinlichkeiten von 1,0 (Offenland) bis 0,6 (Nadelwald) an, im Mittel 0,82 [franke-ebert-2020-befliegung-reinhardswald, Tab. 6]. In Versuchen mit versteckten Personen und Hunden sank die Entdeckungsrate von über 90 % (bis 50 % Überschirmung) auf 74 % (76–100 %) [troeger-hohmann-2021-drohne-waermebild, Tab. 2]. Vom Ansitz sah man im NRW-Revier bei 38–47 % der Ansitze mindestens ein Reh [heute-2022-rehwildprojekt-nrw, Abb. 3].
+
+**Jagddruck und Fortpflanzung (Schwarzwild).**
+- Stark gegen schwach bejagt: Anteil fortpflanzender Frischlings-/Jährlingsbachen 0,51 gegen 0,14, Wurfgröße 3,88 gegen 1,17; Überlebensrate 0,484 gegen 0,745 [servanty-2011-schwarzwild-jagddruck-demografie, Tab. 1].
+- Böblingen: nach Mast 2001/02 trächtig Frischlinge 14 %, Überläufer 75 %, Bachen 75 %, Föten 3,7 / 5,6 / 8,0; nach Fehlmast 2002/03 nur 6 % aller untersuchten weiblichen Stücke; im Mittel 5,82 Embryonen je trächtiger Bache [linderoth-2010-schwarzwildprojekt-boeblingen, Kap. 4.1.4–4.1.5, Tab. 6].
+- Frischlingsanteil an der Strecke: Böblingen über 70 % in Zuwachsjahren, 56–59 % sonst [linderoth-2010-schwarzwildprojekt-boeblingen, Tab. 34]; Niedersachsen 2023/24 47,6 % (eigene Division aus [ml-ni-2024-landesjagdbericht-2023-24, Tab. 3]); Sachsen-Anhalt 2023/24 43 % bei Zielwert 60 % [lvwa-st-2024-pm-jagdstrecke-2023-24]; Sachsen: Zielwert 70 % in keinem Projektrevier erreicht, höchstens 67 % [nitze-2018-schwarzwildbejagung-sachsen, S. 35–36].
+
+## Zahlen
+
+Maschinenwerte: `wissen/zahlen/wild-jagd.json`, Kennungen `wi-aktivitaet-*`, `wi-flucht-*`, `wi-sicht-*`, `wi-sw-repro-*`, `wi-frischlingsanteil-*`.
+
+## Streitpunkte
+
+- **Nachtaktivität durch welche Jagdart?** Baden-Württemberg (Jagdruhe macht tagaktiver) und Mecklenburg (reine Einzeljagd mit höchster Tagaktivität) messen Verschiedenes; der Widerspruch wird nicht aufgelöst.
+- **Fluchtdistanzen.** Gezäuntes Gebiet (Chambord) gegen offene Landschaften (CZ/SE) – die Rückkehrzeiten sind ähnlich (26–34 h), die Anteile nicht zurückgekehrter Tiere nicht vergleichbar.
+- **Jagddruck und Zuwachs.** Servanty vergleicht zwei Populationen mit verschiedener Nahrung und Klima; der Jagdeffekt ist nicht sauber getrennt.
+
+## Bedeutung für Waldbesitzer
+
+Jagd verändert, wann und wo Wild frisst. Ruhe in Verjüngungsflächen bei gleichzeitig hohem Abschuss ist schwer zu vereinbaren; kurze, seltene Bewegungsjagden stören nach diesen Daten etwa ein bis zwei Tage.
+
+## Bedeutung für die Simulation
+
+- Stündliche Aktivitätskurve: Schwarzwild nachtbetont (Tagaktivität 8–18 % je nach Jagd), Reh und Rot dämmerungsbetont (Form nicht belegt, Annahme).
+- Nach Bewegungsjagd: Wild der betroffenen Zellen für 1–2 Tage um 1,5–2 km verschieben; Sichtbarkeit in Folgetagen senken (Annahme).
+- Sichtbarkeit vom Stand: Faktor nach Bestandestyp 0,6–1,0 (übertragen aus Luftzählung, Spielannahme).
+- Schwarzwild-Fortpflanzung nach Mast (Böblingen) und Jagddruck (Servanty) als Spanne für gap 7.
+
+## Offene Fragen
+
+- Telemetrie oder Fotofallen-Aktivität aus Thüringen.
+- Fluchtdistanzen von Reh und Rotwild bei Begegnungen mit Erholungssuchenden (nur Abstracts gefunden, siehe Bericht).
+- Aktivitätskurven für Dam- und Muffelwild.

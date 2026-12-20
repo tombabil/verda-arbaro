@@ -2,9 +2,9 @@
 titel: Wildzuwachs, Abschussgliederung und Jagdstrecken in Thüringen
 thema: wild-jagd
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-20
 geltung: Thüringen
-quellen: [thjgavo-2026, tlt-2023-drs-7-7755-rotwild, tlt-2023-drs-7-8489-rehwildstrecke, tlt-2017-drs-6-4860-jagd-suedthueringen]
+quellen: [thjgavo-2026, tlt-2023-drs-7-7755-rotwild, tlt-2023-drs-7-8489-rehwildstrecke, tlt-2017-drs-6-4860-jagd-suedthueringen, djv-2026-jahresstrecken-laender]
 ---
 
 # Wildzuwachs, Abschussgliederung und Jagdstrecken in Thüringen
@@ -58,6 +58,24 @@ Beispiel (eigene Rechnung nach dieser Regel): 10 Ricken im Frühjahr ergeben 12 
 Die Summen der Anlage 1 beruhen auf 2.856 von 2.902 Tabellenzeilen; Zeilen mit Verweisen oder fehlenden Angaben fehlen, die Werte sind daher eher etwas zu niedrig. Die Werte der Anlage 2 (Landesjagdbezirke) wurden bei der Prüfung am 18.12.2026 über alle 268 Bezirke neu summiert; zwei Bezirke haben keine Flächenangabe, die Dichte bezieht sich auf die 266 Bezirke mit Fläche. Ob die Landesjagdbezirke in Anlage 1 ganz fehlen, sagt die Drucksache nicht ausdrücklich; die Flächensummen passen aber zu dieser Annahme.
 
 **Drückjagd-Beispiel.** In den Landesjagdbezirken des Forstamts Oberhof (Forstamtsfläche 27.760 ha) wurden in 16 Drückjagden von Januar 2016 bis November 2017 insgesamt 239 Stück erlegt, im Mittel rund 15 Stück je Jagd [tlt-2017-drs-6-4860-jagd-suedthueringen, S. 2].
+
+**Jahresstrecken Thüringen 2014/15–2024/25 nach DJV (einschließlich Fallwild, Ergänzung 20.12.2026)** [djv-2026-jahresstrecken-laender, Zeile Thüringen]:
+
+| Jagdjahr | Schwarzwild | Rehwild | Rotwild | Damwild | Muffelwild |
+|---|---|---|---|---|---|
+| 2014/15 | 25.831 | 35.464 | 5.293 | 1.457 | 1.588 |
+| 2015/16 | 31.232 | 38.732 | 5.780 | 1.442 | 1.435 |
+| 2016/17 | 31.052 | 40.355 | 6.041 | 1.524 | 1.476 |
+| 2017/18 | 41.897 | 39.161 | 6.287 | 1.542 | 1.432 |
+| 2018/19 | 29.458 | 40.121 | 6.042 | 1.524 | 1.410 |
+| 2019/20 | 45.814 | 40.970 | 5.832 | 1.735 | 1.468 |
+| 2020/21 | 38.556 | 42.926 | 5.860 | 1.857 | 1.825 |
+| 2021/22 | 35.358 | 40.668 | 6.081 | 1.843 | 1.723 |
+| 2022/23 | 27.216 | 42.108 | 6.500 | 1.995 | 1.857 |
+| 2023/24 | 30.695 | 42.210 | 6.882 | 2.173 | 2.187 |
+| 2024/25 | 34.934 | 41.063 | 6.382 | 2.156 | 1.918 |
+
+Widersprüche: Beim Rotwild stimmen DJV und Landtag 2015/16–2021/22 überein, 2014/15 nicht (5.293 gegen 5.544). Beim Rehwild liegt der DJV-Wert 2022/23 (42.108) nahe der Landtagssumme **ohne** Landesjagdbezirke (41.549) und weit unter der Gesamtsumme (~52.900). Ob der DJV den Landeswald nicht mitzählt oder die Landtagszahlen anders abgegrenzt sind, ist ungeklärt; die Differenz wird nicht geglättet. Die DJV-Reihe ist deshalb für Trends, nicht für absolute Rehwildzahlen zu verwenden. Kennungen `wi-strecke-th-djv-*` in `wissen/zahlen/wild-jagd.json`.
 
 ## Streitpunkte
 

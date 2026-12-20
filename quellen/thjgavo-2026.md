@@ -34,3 +34,5 @@ Verfahrensregeln der Abschussplanung in Thüringen und die amtlichen Planungsann
 Lesefassung des Portals; die Gliederungsprozente in § 20 sind aus der Tabellenansicht übernommen. Die Muster-Formblätter (Anlagen) wurden nicht ausgewertet.
 
 Prüfvermerk 19.12.2026 (Themenblock recht-thueringen-amtlich): Gegen die amtliche Gesamtausgabe geprüft (https://landesrecht.thueringen.de/perma?d=jlr-NNLTH000037FD; §§ 10, 12, 21, 27, 28, 33 und Anlagen 6, 7, 10 geändert durch Art. 8 G v. 6.7.2026, GVBl. S. 150, 155). §§ 11–14, 17, 18, 20 und 21 stimmen mit den Kernaussagen überein.
+
+Ergänzung 20.12.2026 (Themenblock Jagdverfahren): Den Wortlaut der nicht 2026 geänderten §§ 13–16, 24 und 25 (Notzeit, Fütterung, Kirrung, Verbote, Schweißhundeführer) gibt der juris-Ausdruck mit Stand 11.09.2021 wieder, siehe `lra-sm-2021-thjgavo-lesefassung`. § 10 (künstliche Lichtquellen, Nachtzielgeräte) wurde durch Art. 8 G v. 6.7.2026 geändert; der neue Wortlaut wurde am 20.12.2026 nicht gelesen (amtliches Portal antwortete nicht).

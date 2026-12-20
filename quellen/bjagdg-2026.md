@@ -44,3 +44,7 @@ Gesetzestext, gelesen über nu:legal (recht.nulegal.eu), konsolidierte nicht-amt
 - § 32 Abs. 2: Kein Ersatz für Schäden an Forstkulturen mit anderen als den im Jagdbezirk vorkommenden Hauptholzarten, wenn übliche Schutzvorrichtungen fehlen.
 - § 34: Anmeldung binnen einer Woche; bei forstlich genutzten Flächen genügt Anmeldung zweimal jährlich zum 1. Mai und 1. Oktober.
 - § 35: Die Länder können ein behördliches Vorverfahren vorschreiben.
+
+Ergänzung 20.12.2026 (Themenblock Jagdverfahren; Wortlaut über nu:legal geprüft, zuletzt geändert durch Art. 1 G v. 29.3.2026, BGBl. I Nr. 87):
+- § 19 Abs. 1: Kein Schrot auf Schalenwild und Wölfe (Ausnahme Fangschuss/Falle bei Wölfen); Reh mit E100 ≥ 1.000 J, übriges Schalenwild ≥ 6,5 mm und E100 ≥ 2.000 J (Nr. 1–2); Schalenwild außer Schwarzwild nicht zur Nachtzeit (1,5 h nach Sonnenuntergang bis 1,5 h vor Sonnenaufgang) (Nr. 4); Licht und Nachtzielgeräte grundsätzlich verboten (Nr. 5a); Saufänge nur mit Genehmigung (Nr. 7); in Notzeiten kein Schalenwild im Umkreis von 200 m um Fütterungen (Nr. 10). Abs. 2: Länder können erweitern oder einschränken.
+- § 22a Abs. 1: Krankgeschossenes Wild ist unverzüglich zu erlegen; Abs. 2: Verfolgen in einen fremden Bezirk nur mit schriftlicher Wildfolgevereinbarung, Länder regeln Näheres.

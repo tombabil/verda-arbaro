@@ -2,9 +2,9 @@
 titel: Jagdpacht, Eigenbewirtschaftung und Jagderlaubnis
 thema: wild-jagd
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Deutschland, Schwerpunkt Thüringen
-quellen: [bjagdg-2026, thjg-2025, hjagdg-2026, ljagdg-bln-2018, ljg-rp-2025, tlt-2017-drs-6-4860-jagd-suedthueringen, gera-2025-jagdverpachtung]
+quellen: [bjagdg-2026, thjg-2025, hjagdg-2026, ljagdg-bln-2018, ljg-rp-2025, tlt-2017-drs-6-4860-jagd-suedthueringen, gera-2025-jagdverpachtung, hohmann-2013-sauenproblem, baysf-2025-statistikband, baysf-2023-jagdangebot, beimgraben-2025-eigenbewirtschaftete-jagden, pefc-2020-d-1002-1-standards, thueringenforst-2026-wildbret-erfurt-willrode, thueringenforst-2026-wildbret-finsterbergen, baysf-2023-wildbretpreise-ruhpolding, herbst-2018-runder-tisch-schwarzwild, slf-2017-trichinengebuehren, tlt-2022-drs-7-6121-trichinen, walch-2023-pirsch-hundeentschaedigung, goltz-2022-biowild-schlussbericht]
 ---
 
 # Jagdpacht, Eigenbewirtschaftung und Jagderlaubnis
@@ -49,6 +49,40 @@ Wer einen Jagdbezirk innehat, kann die Jagd verpachten, selbst ausüben oder dur
 | Typischer Pachtpreis Thüringen | nicht belegt | – |
 | Mindestgebot kommunale Niederwildjagd Gera (2026–2035) | 10 €/ha·a zzgl. MwSt. | [gera-2025-jagdverpachtung] |
 | Mindestentgelt Pirschbezirk Landeswald (DO Jagd 2013) | 6 €/ha·a netto | [tlt-2017-drs-6-4860-jagd-suedthueringen, Anlage 5b] |
+
+**Ergänzung 20.12.2026 – Regiejagd gegen Verpachtung (Zahlen aus anderen Ländern):**
+
+| Größe | Wert | Fundstelle |
+|---|---|---|
+| Durchschnittliche Pachtpreise in fünf Kreisen Rheinland-Pfalz (Telefonabfrage, 945 Bezirke) | 8–16 €/ha·a | [hohmann-2013-sauenproblem, Tab. 2] |
+| Reviere ohne Pächter (RLP) | rund 3 je Jahr (0,3 %) | [hohmann-2013-sauenproblem, S. 17] |
+| BaySF Jagdfläche / davon verpachtet | 821.934 ha / 79.190 ha (2024/25) | [baysf-2025-statistikband, S. 17] |
+| BaySF Strecke Regiejagd | 65.686 Stück Schalenwild 2024/25 (rund 8,8 je 100 ha Regiefläche, eigene Division) | ebenda |
+| BaySF entgeltliche Jagderlaubnisscheinnehmer | rund 4.800 | ebenda |
+| BaySF Umsatz Jagd / davon Wildbret | 8,4 Mio. € / 3,4 Mio. € (2025) | [baysf-2025-statistikband, S. 5 und 18] |
+| BaySF Entgelt Jagderlaubnis 3 Wochen–3 Monate | 200 €, je weiteren Monat 75 €, bis 90 % Ermäßigung | [baysf-2023-jagdangebot, Abschnitt 2.2] |
+| BaySF Einzelabschuss / Erlaubnis bis 3 Wochen | 150 € | [baysf-2023-jagdangebot, Abschnitt 2.1] |
+| Eigenbewirtschaftete Jagden in BW | über 60 Kommunen und Jagdgenossenschaften, 81–8.500 ha | [beimgraben-2025-eigenbewirtschaftete-jagden, Folie 6] |
+| Mitjäger im Pirschbezirk Landeswald TH | 1 je angefangene 50 ha (DO Jagd 2013) | [tlt-2017-drs-6-4860-jagd-suedthueringen, Anlage 4.2.2] |
+
+**Wildbret und Nebenkosten (Ergänzung 20.12.2026):**
+
+| Größe | Wert | Fundstelle |
+|---|---|---|
+| ThüringenForst Erfurt-Willrode: Reh bis 10 kg / ab 10,1 kg | 10 € je Stück / 4,50 €/kg netto | [thueringenforst-2026-wildbret-erfurt-willrode] |
+| ebenda: Schwarzwild bis 20 kg / ab 20,1 kg | 20 € je Stück / 3,00 €/kg, zzgl. 11,50 € Trichinenprobe | ebenda |
+| ebenda: Dam- und Muffelwild | 4,50 €/kg (Jungtiere) / 3,50 €/kg | ebenda |
+| ThüringenForst Finsterbergen: Rot / Reh / Schwarz | 4,00 / 2,00–5,00 / 1,00–3,00 €/kg | [thueringenforst-2026-wildbret-finsterbergen] |
+| BaySF Ruhpolding: Reh / Rotwild | 4,60–5,50 / 4,00–5,50 €/kg | [baysf-2023-wildbretpreise-ruhpolding, S. 1] |
+| Erlöse Schwarzwild in BW (Befragung) | 60 % der Antworten über 3 €/kg | [herbst-2018-runder-tisch-schwarzwild, Abb. 5] |
+| Trichinenuntersuchung Wildschwein (Saalfeld-Rudolstadt) | 10 €, mit Probenahme 15 € | [slf-2017-trichinengebuehren] |
+| Trichinenuntersuchungen TH 2015–2021 | 193.222 ohne positiven Befund | [tlt-2022-drs-7-6121-trichinen] |
+| Hundegeld ThüringenForst (Presse) | 30 € je Tag und Hund | [walch-2023-pirsch-hundeentschaedigung] |
+| Wildkammer mit Kühlzellen (Interviewangabe) | rund 100.000 € | [goltz-2022-biowild-schlussbericht, S. 87] |
+
+Die Dam- und Muffelpreise aus Erfurt-Willrode schließen die Lücke „Wildbret Dam/Muffel“ (gap 18) mit einem Thüringer Preisanker; Kennungen `jv-wildbret-*` in `wissen/zahlen/wild-jagd.json`.
+
+**Kosten der Regiejagd je ha** wurden weiterhin nicht gefunden. Die BaySF-Zahlen erlauben nur eine Erlösseite (rund 10 € Umsatz Jagd je ha Jagdfläche, eigene Division 8,4 Mio. € / 821.934 ha).
 
 ## Streitpunkte
 

@@ -29,3 +29,9 @@ Leitfaden von FSC Deutschland, der die Indikatoren des Deutschen FSC-Standards 3
 ## Grenzen
 
 Umsetzungshilfe, nicht der Standardtext selbst; der vollständige Standard 3-1 wurde nicht gelesen. Seitenangaben 46/47 aus der PDF-Seitenzählung erschlossen.
+
+Ergänzung 20.12.2026 (Themenblock Jagdverfahren):
+- 6.6.1 (S. 25–26): Wildbestände werden so angepasst, dass sich die Baumarten der natürlichen Waldgesellschaft ohne Hilfsmittel verjüngen; Verbiss und Schäle werden regelmäßig mit anerkannten Methoden erfasst, die Abschussplanung bezieht sich darauf.
+- 6.6.2 (S. 26): In Eigenjagdbezirken stellt der Waldbesitzer bleifreie Büchsenmunition sicher (Pachtvertrag, Jagderlaubnisschein oder Jagdleitung in der Regiejagd); in gemeinschaftlichen Bezirken setzt er sich nachweislich dafür ein.
+- 6.6.3 (S. 26): Als FSC-zertifiziert vermarktetes Wildbret muss bleifrei erlegt sein. 6.6.4: Beeinträchtigt die Jagd seltene Arten oder Biotope, wirkt der Betrieb auf Anpassung hin.
+- 10.2.5 e: Künstliche Verjüngung bei ausbleibender Naturverjüngung nur, wenn nicht Wildverbiss die Ursache ist.

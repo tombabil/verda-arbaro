@@ -30,3 +30,7 @@ Verbindlicher Zertifizierungsstandard von PEFC Deutschland (privatrechtlich, kei
 ## Grenzen
 
 Freiwilliger Standard; Einhaltung wird stichprobenartig auditiert. Wortlaut maßgeblich ist das normative Dokument, nicht die Praxishilfen.
+
+Ergänzung 20.12.2026 (Themenblock Jagdverfahren; gelesen in der Fassung mit Änderungsmarkierungen 2014/2020, deshalb sind einzelne Aufzählungsbuchstaben doppelt):
+- Ziff. 4.11 (S. 9 der PDF-Fassung): Angepasste Wildbestände sind Grundvoraussetzung; der einzelne Waldbesitzer wirkt im Rahmen seiner persönlichen und rechtlichen Möglichkeiten darauf hin und schöpft rechtliche Möglichkeiten wie Wildschadensersatz aus. Angepasst heißt: Hauptbaumarten verjüngen sich ohne Schutz, Nebenbaumarten mit vertretbarem Aufwand, keine großflächigen frischen Schälschäden an Hauptbaumarten (Ziff. 4.11 a).
+- Leitfaden 6 (S. 16–17): mindestens jährlicher, dokumentierter Waldbegang; für neue Pachtverträge u. a. Festlegung der Hauptbaumarten, Wildschadensersatz im gesetzlichen Umfang, Option körperlicher Nachweis, Option Weisergatter, Vertragsstrafe bei Abschusserfüllung unter einer Schwelle (z. B. 80 %), vorzeitiges Kündigungsrecht bei unzureichender Erfüllung oder überhöhtem Verbiss, Option auf Mindestabschuss beim Rehwild. Jagdgenossen in gemeinschaftlichen Bezirken dokumentieren ihre Einflussnahme auf Abschuss und Pachtverträge sowie ihr Hinwirken auf einen Waldbegang. Alternative zur Verpachtung: Jagd auf eigene Rechnung durch angestellte Jäger (§ 10 Abs. 2 BJagdG) oder Jagderlaubnisse.

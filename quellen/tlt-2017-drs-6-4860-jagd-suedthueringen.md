@@ -31,3 +31,7 @@ Zahlenbeispiel zu Drückjagden im Staatswald und Wortlaut der Jagd-Dienstordnung
 ## Grenzen
 
 Die Dienstordnung hat den Stand 2013; ob sie noch gilt, wurde nicht geprüft. Die Drückjagdzahlen sind ein Einzelbeispiel ohne Aufwands- oder Vergleichsdaten.
+
+Ergänzung 20.12.2026 (Themenblock Jagdverfahren; Anlage DO Jagd, Stand 26.03.2013):
+- Abschnitt 4.2.1 (Anlage S. 5): Zwei Jagdintervalle in den Landesjagdbezirken. Außerhalb von Rotwild-Einstandsgebieten Erlegung 1.5.–31.5. und 16.7.–15.1., Jagdruhe 1.6.–15.7. und 16.1.–30.4.; in Rotwild-Einstandsgebieten Erlegung 1.5.–31.5. und 1.8.–31.12., Ruhe 1.6.–31.7. und 1.1.–30.4. Ausnahmen für Raubwild in Vogelschutzgebieten und verstärkte Winterbejagung von Schwarzwild außerhalb der Rotwildgebiete. Freigaben ohne Zahlbegrenzung bis zur Planerfüllung (außer männlichem Rot-, Dam- und Muffelwild ab Jugendklasse); bei 90 % Erfüllung Abstimmung mit der Zentrale; Hirsche und Widder für Dritte nur nach vorherigem Abschuss weiblichen Wildes und Jungwildes.
+- Abschnitt 4.2.2 (Anlage S. 5–6): Pirschbezirke in der Regel 50–100 ha, jährlich verlängerbar; je angefangene 50 ha ein unentgeltlicher Mitjäger.
