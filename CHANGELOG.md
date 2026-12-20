@@ -6,6 +6,8 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Wissensbasis: Faktencheck der Praxisbehauptungen. 124 verbreitete Behauptungen aus Videos und Podcasts gegen Primärliteratur geprüft (drei Einträge unter `wissen/medien/`), 82 Kennzahlen, 88 Quellen-Steckbriefe.
+- Wissensbasis: Gegenprüfung der Modellwerte. 1.652 Kennzahlen der Simulationsmodule unabhängig an der Fundstelle nachgelesen; 16 Werte berichtigt (unter anderem Fichtenfläche und Schadholz je Hektar in Thüringen, Lohnkostensatz der Holzernte, Lichtkoeffizient der Buche), viele Fundstellen und Bezugsjahre präzisiert; Parametersatz neu erzeugt.
 - Beschaffungsliste umgebaut: 337 Einzelwerke mit geprüften bibliografischen Angaben, Kennungen (DOI, ISBN) und Suchzeichenfolge in der maschinenlesbaren Stammdatei `wissen/beschaffungsliste.json`; `werkzeuge/baue_beschaffungsliste.py` prüft sie und erzeugt daraus `wissen/beschaffungsliste.md`.
 - Wissensbasis: Beschaffungsliste `wissen/beschaffungsliste.md` mit allen Werken, die noch gebraucht werden und nicht frei verfügbar waren; sie wird nach jeder Recherche fortgeschrieben.
 - Wissensbasis: Gegenprüfung der Wildwerte. 564 Kennzahlen zu Verbiss, Schäle, Muffel- und Damwild unabhängig an der Fundstelle nachgelesen; 35 Werte berichtigt, weitere herabgestuft oder in der Fundstelle präzisiert.
