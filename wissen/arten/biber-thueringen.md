@@ -4,7 +4,7 @@ thema: arten
 status: umstritten
 stand: 2026-12-20
 geltung: Thüringen
-quellen: [tmuen-2024-lage-der-natur-thueringen, tlt-2024-drs-7-9634-biber, tlt-2024-drs-7-9635-biber, tlt-2025-drs-8-2329-biber-richtlinie, nnz-2025-biber, proplanta-2026-biber-thueringen]
+quellen: [tmuen-2024-lage-der-natur-thueringen, tlt-2024-drs-7-9634-biber, tlt-2024-drs-7-9635-biber, tlt-2025-drs-8-2329-richtlinie-biber, nnz-2025-biber, proplanta-2026-biber-thueringen]
 ---
 
 # Biber in Thüringen
@@ -18,7 +18,7 @@ Der Biber galt in Thüringen seit etwa 1850 als verschollen. Das erste Revier wu
 - 2023: bis zu 185 Reviere mit geschätzt 650 Tieren [tlt-2024-drs-7-9634-biber, S. 1]
 - November 2026: etwa 1.300 Biber in 370 Revieren, laut einer Agenturmeldung, die sich auf das Umweltministerium beruft [proplanta-2026-biber-thueringen]
 
-Der Biber ist das wirksamste „Rewilding von selbst“ an Thüringer Gewässern. Er staut Bäche auf, vernässt Auen und fällt Bäume. Den Schadensausgleich leistet das Land bisher als Billigkeitsleistung ohne Richtlinie. Eine Förderrichtlinie war für voraussichtlich das erste Quartal 2026 angekündigt [tlt-2025-drs-8-2329-biber-richtlinie, S. 1]; ihr Erlass ist nicht belegt.
+Der Biber ist das wirksamste „Rewilding von selbst“ an Thüringer Gewässern. Er staut Bäche auf, vernässt Auen und fällt Bäume. Den Schadensausgleich leistet das Land bisher als Billigkeitsleistung ohne Richtlinie. Eine Förderrichtlinie war für voraussichtlich das erste Quartal 2026 angekündigt [tlt-2025-drs-8-2329-richtlinie-biber, S. 1]; ihr Erlass ist nicht belegt.
 
 ## Grundlagen
 
@@ -27,8 +27,8 @@ Der Biber ist das wirksamste „Rewilding von selbst“ an Thüringer Gewässern
   - 109 Schadensmeldungen, in 31 % der Fälle Billigkeitsleistungen
   - Bewilligt wurden 8.411,45 € im Jahr 2020 und 37.251,70 € im Jahr 2023
   - Fördersatz 25–100 %
-- Im Mittel gehen etwa 35 Schadensmeldungen pro Jahr ein, etwa 15 werden bewilligt [tlt-2025-drs-8-2329-biber-richtlinie, S. 1–2].
-- 2024 wurden 45.502 € für Ausgleich und Prävention gebunden. 2025 lagen bis Mitte Oktober Anträge über 66.983 € vor [tlt-2025-drs-8-2329-biber-richtlinie, S. 2].
+- Im Mittel gehen etwa 35 Schadensmeldungen pro Jahr ein, etwa 15 werden bewilligt [tlt-2025-drs-8-2329-richtlinie-biber, S. 2].
+- 2024 wurden 45.502 € für Ausgleich und Prävention gebunden. 2025 lagen bis Mitte Oktober Anträge über 66.983 € vor [tlt-2025-drs-8-2329-richtlinie-biber, S. 2].
 - Anfang 2024 gab es 37 ehrenamtliche Biberberater [tlt-2024-drs-7-9635-biber]. Ein Pressebericht nennt später 77 [nnz-2025-biber].
 
 ## Zahlen
@@ -44,8 +44,8 @@ Der Biber ist das wirksamste „Rewilding von selbst“ an Thüringer Gewässern
 ## Streitpunkte
 
 - **Sprünge in den Zahlen.** Der Bestand soll sich von 2024 bis November 2026 von rund 800 auf rund 1.300 Tiere erhöht haben. Das ist mit einer Methodenänderung ebenso erklärbar wie mit echtem Wachstum. Belegt ist keins von beidem.
-- **Ausgleichssummen.** Für 2024 stehen zwei verschiedene Werte nebeneinander: 21.511 € für 11 bewilligte Fälle [nnz-2025-biber] und 45.502 € gebunden für Ausgleich und Prävention [tlt-2025-drs-8-2329-biber-richtlinie, S. 2]. Sie messen verschiedene Dinge.
-- **Kein Rechtsanspruch.** Ohne Richtlinie gibt es keinen Anspruch auf Ausgleich. Das De-minimis-Beihilferecht begrenzt die Zahlungen an Betriebe [tlt-2025-drs-8-2329-biber-richtlinie, S. 1].
+- **Ausgleichssummen.** Für 2024 stehen zwei verschiedene Werte nebeneinander: 21.511 € für 11 bewilligte Fälle [nnz-2025-biber] und 45.502 € gebunden für Ausgleich und Prävention [tlt-2025-drs-8-2329-richtlinie-biber, S. 2]. Sie messen verschiedene Dinge.
+- **Kein Rechtsanspruch.** Ohne Richtlinie gibt es keinen Anspruch auf Ausgleich. Das De-minimis-Beihilferecht begrenzt die Zahlungen an Betriebe [tlt-2025-drs-8-2329-richtlinie-biber, S. 1].
 
 ## Bedeutung für Waldbesitzer
 

@@ -130,7 +130,7 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen.
 - **Urteil:** umstritten
 - **Begründung:**
   - Für die Behauptung spricht: Die klassischen Fälle, in denen eine Baumart praktisch verschwand, sind Pilzkrankheiten. Ein Beispiel ist der Kastanienrindenkrebs, der die reifen Kastanien in den USA praktisch eliminiert hat [lovett-2016-invasive-schaedlinge-usa, Tab. 1].
-  - In Europa sind mindestens 47 exotische Phytophthora-Arten in Baumschulen und Pflanzungen etabliert [wbw-2026-unterstuetzte-migration, S. 12].
+  - In Europa sind mindestens 47 exotische Phytophthora-Arten in Baumschulen und Pflanzungen etabliert [wbw-2026-unterstuetzte-migration, S. 13].
   - Dagegen spricht: Auch Insekten erreichen solche Wirkungen. Der Asiatische Eschenprachtkäfer tötet die meisten Eschen, die Hemlock-Wollaus über 90 % der Hemlocktannen [lovett-2016-invasive-schaedlinge-usa, Tab. 1].
   - Der Kiefernholznematode wird nur durch Bockkäfer übertragen.
   - Eine allgemeine Rangfolge belegt keine gelesene Quelle. Nach US-Daten richten Pathogene im Verhältnis häufiger schwere Schäden an, Insekten sind aber zahlreicher (Aukema et al. 2010, nur Zusammenfassung gelesen; Wunschliste).
@@ -393,7 +393,7 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen.
     - Geschnitten wird nur bis 4 mm Wurzeldurchmesser, weil darüber das Fäulerisiko steigt [lwf-2020-merkblatt-18-starke-wurzeln, S. 4].
   - Der Grundsatz der Versuchsanstalt ist aber umgekehrt: Das Loch wird nach der vorhandenen, nicht zurechtgeschnittenen Wurzel gegraben, 5–10 cm tiefer als die längste Wurzel [lwf-2020-merkblatt-18-starke-wurzeln, S. 3–4].
   - Das Werkzeug wird nach der Wurzel gewählt, nicht die Wurzel nach dem Werkzeug [baysf-2012-pflanzwerkzeuge, S. 4].
-  - Die Pfahlwurzel der Eiche geht durch Anzucht und Pflanzung meist verloren und regeneriert kaum. Bei Saat bildeten über drei Viertel eine Pfahlwurzel [noerr-baumer-2002-pflanzung-bestandesstabilitaet, PDF-S. 46, 48].
+  - Die Pfahlwurzel der Eiche geht durch Anzucht und Pflanzung meist verloren und regeneriert kaum. Bei Naturverjüngung bildeten über drei Viertel eine Pfahlwurzel; die Abbildung fasst Naturverjüngung und Saat zusammen [noerr-baumer-2002-pflanzung-bestandesstabilitaet, PDF-S. 46, 48].
   - Wo die Pfahlwurzel nicht unterzubringen ist, wären ein kleineres Sortiment oder Eichensaat fachlich besser.
 - **Warum plausibel:** Auf steinigen Böden ist ein tiefes Loch mühsam, und Wurzelschnitt ist verbreitete Praxis.
 - **Spielfolge (Vorschlag):** Wurzelschnitt über 20 % senkt im Spiel das Anwachsen und die spätere Standfestigkeit. Eichensaat ist billiger und stabiler, braucht aber Wildschutz.
@@ -405,7 +405,7 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen.
 - **Lager:** Wissenschaftlicher Beirat für Waldpolitik (Seminar eines Waldbesitzerverbands)
 - **Urteil:** stimmt
 - **Begründung:**
-  - Die Stellungnahme des Beirats gibt die Studie korrekt wieder: Insektenlarven in etwa 30 % der gehandelten Saatgutpartien, Pilze in allen untersuchten Partien, davon 30–50 % potenzielle Krankheitserreger [wbw-2026-unterstuetzte-migration, S. 12].
+  - Die Stellungnahme des Beirats gibt die Studie korrekt wieder: Insektenlarven in etwa 30 % der gehandelten Saatgutpartien, Pilze in allen untersuchten Partien, davon 30–50 % potenzielle Krankheitserreger [wbw-2026-unterstuetzte-migration, S. 13].
   - Die Originalstudie umfasst 58 Partien von 11 Baumarten. Ihr Volltext war nicht zugänglich (Wunschliste).
   - Die Autoren betonen, dass nur wenige der gefundenen Arten pflanzengesundheitlich bedeutsam sind (nach der Zusammenfassung).
 - **Warum plausibel:** Die Aussage gibt eine begutachtete Studie wieder.

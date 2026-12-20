@@ -4,7 +4,7 @@ thema: oekonomie
 status: belegt
 stand: 2026-12-20
 geltung: Deutschland (Bundesprogramme); Thüringen (Landesrichtlinie Waldumweltmaßnahmen, Staatswald)
-quellen: [bmel-2023-rl-kwm, bmuv-2024-rl-kwm-plus, foerderdatenbank-2026-waldumweltmassnahmen-thueringen, thueringenforst-2020-geschaeftsbericht-2019, hastreiter-2024-tbn-kleinprivatwald-bayern, pefc-thueringen-2025-waldbericht, thueringenforst-2024-geschaeftsbericht-2023]
+quellen: [bmel-2023-rl-kwm, bmuv-2024-rl-kwm-plus, foerderdatenbank-2026-waldumweltmassnahmen-thueringen, thueringenforst-2020-geschaeftsbericht-2019, hastreiter-2024-tbn-kleinprivatwald-bayern, pefc-thueringen-2025-waldbericht, thueringenforst-2024-geschaeftsbericht-2023, gvbl-th-2026-nr1]
 ---
 
 # Vertragsnaturschutz und Nutzungsverzicht
@@ -50,7 +50,7 @@ Drei öffentliche Programme bezahlen Thüringer Waldbesitzer für Naturschutzlei
 | Thüringen WUM 2.1 a (Baumarten) | bis 50 €/ha·a | 5 J. | [foerderdatenbank-2026-waldumweltmassnahmen-thueringen] |
 | Thüringen WUM 2.1 b (Hiebsruhe Altbestände) | bis 200 €/ha·a | 5 J. | ebd. |
 | Thüringen WUM 2.2 (Nieder-/Mittelwald) | bis 130 €/ha·a | 5 J. | ebd. |
-| Landeserstattung an ThüringenForst: Nutzungsausfall Possen (rund 1.000 ha) und Verwaltung aller stillgelegten Flächen außerhalb des Nationalparks | 295 TEUR/a (2019) | bis 2025 befristet | [thueringenforst-2020-geschaeftsbericht-2019, PDF-S. 23; thueringenforst-2024-geschaeftsbericht-2023, PDF-S. 13] |
+| Landeserstattung an ThüringenForst: Nutzungsausfall Possen (rund 1.000 ha) und Verwaltung aller stillgelegten Flächen außerhalb des Nationalparks | 295 TEUR/a zusammen (2019); seit 2026 getrennt: 295 TEUR/a Nutzungsausfall Possen plus 473,5 TEUR/a Verwaltungskosten (ab 2026 +2 %/a) | 2019 befristet bis 2025; seit 2026 dauerhaft | [thueringenforst-2020-geschaeftsbericht-2019, PDF-S. 23; thueringenforst-2024-geschaeftsbericht-2023, PDF-S. 13; gvbl-th-2026-nr1, S. 51] |
 
 ## Streitpunkte
 

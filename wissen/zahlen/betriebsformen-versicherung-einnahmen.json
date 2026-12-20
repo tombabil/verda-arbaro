@@ -509,7 +509,31 @@
   "quelle": "thueringenforst-2020-geschaeftsbericht-2019",
   "fundstelle": "PDF-S. 23",
   "status": "belegt",
-  "anmerkung": "Bezugsfläche berichtigt 2026-12-20: Die Verwaltungskosten betreffen alle aus der Nutzung genommenen Flächen außer im Nationalpark Hainich (§ 12 Abs. 3 LForstAG TH), bis 2025 befristet (thueringenforst-2024-geschaeftsbericht-2023, PDF-S. 13). Kein Hektarsatz ableitbar; die frühere Rechnung ≤ 295 €/ha·a entfällt."
+  "anmerkung": "Bezugsfläche berichtigt 2026-12-20: Die Verwaltungskosten betreffen alle aus der Nutzung genommenen Flächen außer im Nationalpark Hainich (§ 12 Abs. 3 LForstAG TH), bis 2025 befristet (thueringenforst-2024-geschaeftsbericht-2023, PDF-S. 13). Kein Hektarsatz ableitbar; die frühere Rechnung ≤ 295 €/ha·a entfällt. Seit 2026 getrennt und dauerhaft geregelt: 295.000 €/a allein für den Possen-Nutzungsausfall (bvei-possen-nutzungsausfall-erstattung-2026), 473.500 €/a Verwaltungskosten (bvei-verwaltungskosten-nutzungsfrei-erstattung-2025)."
+ },
+ {
+  "id": "bvei-possen-nutzungsausfall-erstattung-2026",
+  "groesse": "Landeserstattung an ThüringenForst für den Nutzungsausfall auf etwa 1.000 ha am Possen",
+  "wert": 295000,
+  "einheit": "€/a",
+  "bezugsjahr": 2026,
+  "geltung": "Thüringen, Staatswald, Possen",
+  "quelle": "gvbl-th-2026-nr1",
+  "fundstelle": "S. 51, Art. 1 Nr. 9 (§ 12 Abs. 3 Satz 1 ThürLForstAG)",
+  "status": "belegt",
+  "anmerkung": "dauerhaft ab 2026; rund 295 €/ha·a (eigene Rechnung); Anspruch entfällt bei Wiederaufnahme der Nutzung (Begründung tlt-2025-drs-8-2232-landesforstanstalt, S. 13)"
+ },
+ {
+  "id": "bvei-verwaltungskosten-nutzungsfrei-erstattung-2025",
+  "groesse": "Landeserstattung an ThüringenForst für die laufenden Verwaltungskosten aller nutzungsfreien Waldflächen außerhalb des Nationalparks Hainich",
+  "wert": 473500,
+  "einheit": "€/a",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen, Staatswald",
+  "quelle": "gvbl-th-2026-nr1",
+  "fundstelle": "S. 51, Art. 1 Nr. 9 (§ 12 Abs. 3 Satz 2–3 ThürLForstAG)",
+  "status": "belegt",
+  "anmerkung": "ab 2026 jährlich um 2 % steigend"
  },
  {
   "id": "bvei-wind-pacht-th-erwartung",

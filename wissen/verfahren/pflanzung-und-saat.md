@@ -4,7 +4,7 @@ thema: verfahren
 status: belegt
 stand: 2026-12-20
 geltung: Deutschland (Leistungswerte Bayern 2012–2015; Saatversuch Bayern 1997–2003; Fördersätze Thüringen 2025; Pflanzverbände Thüringen: Staatswald nach DO Waldbau, geförderte Vorhaben nach Förderrichtlinie 2021 bzw. 2025)
-quellen: [baysf-2012-pflanzwerkzeuge, feist-2015-zeitstudien-pflanzung-pflege, ammer-elkateb-2008-buchensaat, tmuenf-2025-frl-forst, lwf-2020-rechengrundlagen-baumarten, pefc-2020-d-1002-1-standards, thueringenforst-2026-herkunftsempfehlungen, thueringenforst-2015-dienstordnung-waldbau, tmil-2021-frl-forst]
+quellen: [baysf-2012-pflanzwerkzeuge, feist-2015-zeitstudien-pflanzung-pflege, ammer-elkateb-2008-buchensaat, tmuenf-2025-frl-forst, lwf-2020-rechengrundlagen-baumarten, pefc-2020-d-1002-1-standards, thueringenforst-2026-herkunftsempfehlungen, thueringenforst-2015-dienstordnung-waldbau, tmil-2021-frl-forst, lwf-2020-merkblatt-18-starke-wurzeln, noerr-baumer-2002-pflanzung-bestandesstabilitaet]
 ---
 
 # Pflanzung und Saat
@@ -16,6 +16,8 @@ Wo keine Naturverjüngung kommt oder andere Baumarten eingebracht werden sollen,
 ## Grundlagen
 
 **Handpflanzverfahren.** Bei der **Klemmpflanzung** wird mit dem Werkzeug ein Pflanzspalt geöffnet, die Pflanze tief hineingeschoben und der Spalt mit einem Schließstich geschlossen; sie passt zu flach („zweidimensional“) gewachsenen Wurzeln. Die **Lochpflanzung** ist für räumlich („dreidimensional“) verzweigte Wurzeln gedacht, die **Topfpflanzung** für Pflanzen mit Substratballen und folgt weitgehend der Lochpflanzung [baysf-2012-pflanzwerkzeuge, Tabelle S. 4; S. 6–7]. Grundsatz: Das Werkzeug wird nach Wurzel und Standort gewählt, nicht die Wurzel auf das Werkzeug zurechtgeschnitten [ebenda, S. 4]. Die Buchenbühler Schrägpflanzhaue ist am schnellsten, verlangt aber viel Übung [ebenda, S. 7].
+
+**Pflanzloch und Wurzelschnitt (ergänzt 20.12.2026).** Das Pflanzloch wird nach der vorhandenen, nicht zurechtgeschnittenen Wurzel gegraben, 5–10 cm tiefer als die längste Wurzel [lwf-2020-merkblatt-18-starke-wurzeln, S. 3–4]. Beim Ausheben in der Baumschule gehen schon etwa 50 % der Feinwurzelmasse verloren; ein Wurzelschnitt soll deshalb höchstens weitere 20 % entfernen, nur Wurzeln bis 4 mm Durchmesser kappen (darüber steigt das Fäulerisiko stark) und nur an der Einzelpflanze mit der Bypassschere erfolgen [ebenda, S. 4]. Gepflanzte Bäume haben nach Grabungen der LWF an über 8.000 Bäumen viermal so häufig Wurzeldeformationen wie gesäte oder natürlich verjüngte; die Deformationen wachsen sich kaum aus und mindern die Standfestigkeit [ebenda, S. 2]. Bei der Eiche geht die Pfahlwurzel durch Anzucht und Pflanzung meist verloren und bildet sich kaum neu; bei Naturverjüngung bildeten über drei Viertel der Pflanzen eine Pfahlwurzel [noerr-baumer-2002-pflanzung-bestandesstabilitaet, PDF-S. 46, 48, Abb. 58]. Wo eine lange Wurzel nicht ins Loch passt, sind ein kleineres Sortiment oder Saat fachlich besser als ein starker Rückschnitt. Siehe Faktencheck FC-I24 (`../medien/praxisbehauptungen-im-faktencheck-waldschutz-und-klima.md`).
 
 **Maschinelle Pflanzung.** Schlepper mit Pflanzmaschine und zwei Pflanzern auf Wiese bzw. Erstaufforstungsfläche; die Leistung hängt stark von der Reihenlänge ab (etwa 600 Pflanzen/Std. bei 50 m, 1.200 bei 200 m); die Wurzelausrichtung ist schlechter als bei guter Handpflanzung [feist-2015-zeitstudien-pflanzung-pflege, S. 46].
 

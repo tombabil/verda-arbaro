@@ -2,9 +2,9 @@
 titel: Rote-Liste-Status der in der Wissensbasis genannten Waldarten (Thüringen und Deutschland)
 thema: arten
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Thüringen (Rote Listen 2021, Gesamttabelle der Gefährdungsanalyse); Deutschland (Rote Listen 2020, nur Säugetiere und Lurche); Waldgesellschaften Thüringen 2021 mit Vergleich zum Stand der TLWJF-Steckbriefe 2003
-quellen: [tlubn-2021-rote-listen-thueringen, ift-2021-bericht-rote-liste-fledermaeuse, tmuen-2024-lage-der-natur-thueringen, rlz-2026-artenlisten-saeugetiere-amphibien, rlz-2020-feuersalamander, franz-2023-feuersalamander-blw, gminder-2021-pilze-nationalpark-hainich, tlwjf-2003-steckbriefe-wald-lrt-thueringen]
+quellen: [tlubn-2021-rote-listen-thueringen, ift-2021-bericht-rote-liste-fledermaeuse, tmuen-2024-lage-der-natur-thueringen, rlz-2026-artenlisten-saeugetiere-amphibien, rlz-2020-feuersalamander, franz-2023-feuersalamander-blw, gminder-2021-pilze-nationalpark-hainich, tlwjf-2003-steckbriefe-wald-lrt-thueringen, tlug-2010-artensteckbrief-hirschkaefer]
 ---
 
 # Rote-Liste-Status der Waldarten in dieser Wissensbasis
@@ -13,7 +13,7 @@ quellen: [tlubn-2021-rote-listen-thueringen, ift-2021-bericht-rote-liste-flederm
 
 Thüringen erneuert seine Roten Listen etwa alle zehn Jahre; der Sammelband von 2021 (Naturschutzreport Heft 30) bewertet 16.023 Arten, rund 40 % davon gelten als gefährdet [tmuen-2024-lage-der-natur-thueringen, S. 30]. Grundlage dieses Eintrags ist jetzt der Sammelband selbst mit seiner Gesamttabelle der Gefährdungsanalyse [tlubn-2021-rote-listen-thueringen]. Abgeglichen wurden 309 Artnamen aus der Wissensbasis: alle wissenschaftlichen Namen aus Einträgen und Kennzahlen, die in der Gesamttabelle vorkommen, alle nur deutsch genannten Wirbeltiere und Käfer mit eindeutigem Namen sowie gezielt die Arten der Artporträts und der Tierlisten in den Waldtypen. 290 Namen wurden gefunden (287 Taxa, weil drei Arten in der Wissensbasis unter zwei Namen vorkommen), 19 nicht. Außereuropäische oder nur außerhalb Thüringens behandelte Arten wurden nicht gesucht.
 
-Wichtigste Befunde: Auerhuhn und Haselhuhn sind vom Aussterben bedroht, das Birkhuhn ist seit 1995 verschollen; Mittel-, Schwarz- und Grauspecht sowie Schwarzstorch sind dagegen in Thüringen **ungefährdet**, der Raufußkauz steht neu auf der Vorwarnliste. Mops- und Bechsteinfledermaus sind stark gefährdet (die Bechsteinfledermaus 2011 noch vom Aussterben bedroht). Die Wildkatze ist gefährdet und gegenüber 2011 besser eingestuft, der Luchs vom Aussterben bedroht. Feuersalamander und Bergmolch wurden von der Vorwarnliste auf „gefährdet“ hochgestuft. Der Heldbock (*Cerambyx cerdo*) gilt seit 1993 als ausgestorben; der Hochmoor-Gelbling und die Moor-Kiefer sind ebenfalls ausgestorben. Hirschkäfer, Eremit und mehrere Urwaldrelikt-Käfer fehlen in der Gesamttabelle. Bei den Waldgesellschaften sind Hartholzauenwald und Eichen-Eschen-Ulmen-Auenwald als ausgestorben eingestuft.
+Wichtigste Befunde: Auerhuhn und Haselhuhn sind vom Aussterben bedroht, das Birkhuhn ist seit 1995 verschollen; Mittel-, Schwarz- und Grauspecht sowie Schwarzstorch sind dagegen in Thüringen **ungefährdet**, der Raufußkauz steht neu auf der Vorwarnliste. Mops- und Bechsteinfledermaus sind stark gefährdet (die Bechsteinfledermaus 2011 noch vom Aussterben bedroht). Die Wildkatze ist gefährdet und gegenüber 2011 besser eingestuft, der Luchs vom Aussterben bedroht. Feuersalamander und Bergmolch wurden von der Vorwarnliste auf „gefährdet“ hochgestuft. Der Heldbock (*Cerambyx cerdo*) gilt seit 1993 als ausgestorben; der Hochmoor-Gelbling und die Moor-Kiefer sind ebenfalls ausgestorben. Hirschkäfer, Eremit und mehrere Urwaldrelikt-Käfer fehlen in der Gesamttabelle; für den Hirschkäfer gilt daher weiter die Thüringer Kategorie 2 aus dem amtlichen Artensteckbrief 2010 [tlug-2010-artensteckbrief-hirschkaefer, S. 1]. Bei den Waldgesellschaften sind Hartholzauenwald und Eichen-Eschen-Ulmen-Auenwald als ausgestorben eingestuft.
 
 ## Grundlagen
 
@@ -435,7 +435,7 @@ Diese in der Wissensbasis genannten Arten stehen nicht oder nicht eindeutig in d
 
 | Art in der Wissensbasis | Wo genannt | Befund |
 |---|---|---|
-| *Lucanus cervus* (Hirschkäfer) | Eichen-Trockenwälder (bayerische Liste) | nicht gefunden; auch keine anderen Hirschkäfer- oder Blatthornkäfer-Gattungen in der Tabelle |
+| *Lucanus cervus* (Hirschkäfer) | Eichen-Trockenwälder (bayerische Liste) | nicht neu bewertet: Die Gesamttabelle 2021 enthält keine Hirsch- oder Blatthornkäfer, also auch keine Einstufung des Hirschkäfers. Letzter amtlicher Thüringer Stand ist **Kategorie 2 (stark gefährdet)** im Artensteckbrief der TLUG von 2010, ebenso bundesweit [tlug-2010-artensteckbrief-hirschkaefer, S. 1]; siehe Faktencheck FC-O10 (`../medien/praxisbehauptungen-im-faktencheck-naturschutz-im-wirtschaftswald.md`) |
 | *Osmoderma eremita* (Eremit) | Eichen-Trockenwälder, Urwaldrelikt-Käfer | nicht gefunden |
 | *Aesalus scarabaeoides* (Kurzhornschröter) | Hainich-Urwaldrelikte | nicht gefunden |
 | *Sinodendron cylindricum* (Kopfhornschröter) | Hainich-Holzkäfer | nicht gefunden |
@@ -586,7 +586,7 @@ Eine hohe Rote-Liste-Kategorie allein schränkt die Bewirtschaftung nicht ein; r
 
 ## Offene Fragen
 
-- Thüringer Status der in der Gesamttabelle fehlenden Käfer (Hirschkäfer, Eremit, Urwaldrelikte) – gab es 2021 keine Liste der Hirsch- und Blatthornkäfer, oder stehen sie unter anderem Namen?
+- Thüringer Status der in der Gesamttabelle fehlenden Käfer (Eremit, Urwaldrelikte) – gab es 2021 für ihre Familien keine Liste, oder stehen sie unter anderem Namen? Für die Hirsch- und Blatthornkäfer ist geklärt, dass die Gesamttabelle 2021 keine enthält; der Hirschkäfer bleibt bei Kategorie 2 (Stand 2010).
 - Synonymie von *Gloeoporus pannocinctus*, *Aconitum vulparia* und *Festuca rupicola* mit Sippen der Thüringer Liste.
 - Kapiteltexte zu Pilzen, Moosen, Gefäßpflanzen, Käfern und Pflanzengesellschaften (Begründungen, Änderungen gegenüber 2011) wurden nicht gelesen.
 - Verbleib von Selino-Quercetum und Vaccinio uliginosi-Betuletum pubescentis in der Liste der Pflanzengesellschaften 2021.

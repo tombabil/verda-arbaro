@@ -2,9 +2,9 @@
 titel: Forstlicher Wegebau und Wegeunterhaltung
 thema: verfahren
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Deutschland (Kostenangaben Sachsen 2016 und 2022; Rückewegebau Bayern 2017; Recht und Förderung Thüringen)
-quellen: [schmidt-2016-forstlicher-wegebau-sachsen, helbig-2022-pflege-holzabfuhrwege, lwf-2017-merkblatt-38-feinerschliessung, thuerwaldg-2026-amtlich, tmuenf-2025-frl-forst]
+quellen: [schmidt-2016-forstlicher-wegebau-sachsen, helbig-2022-pflege-holzabfuhrwege, lwf-2017-merkblatt-38-feinerschliessung, thuerwaldg-2026-amtlich, tmuenf-2025-frl-forst, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht]
 ---
 
 # Forstlicher Wegebau und Wegeunterhaltung
@@ -26,6 +26,12 @@ Die Walderschließung hat drei Ebenen: **Holzabfuhrwege** (befestigt, für 40-t-
 
 - Abstand in der Regel 80–120 m; Längsneigung bis etwa 25 %, mindestens 2 %; Fahrbahn etwa 3,5 m; Aufhieb mindestens etwa 4,5 m (bis 7 m bei über 50 % Hang); Entwässerung am Hang alle 20–40 m; Bau etwa ein Jahr vor dem ersten Hieb, damit sich der Weg setzt [lwf-2017-merkblatt-38-feinerschliessung, S. 4–5]. Ab 60 % Hangneigung werden keine Rückewege mehr gebaut [ebenda, S. 2].
 
+### Wegedichte in Thüringen
+
+- Nach dem Wegeinformationssystem (Stand Januar 2023, nur ganzjährig Lkw-befahrbare Wege der Kategorien A und B) hat der Staatswald des Landes 27 lfm/ha, der Bundeswald ebenfalls 27, der Körperschaftswald 41 und der Privatwald 14 lfm/ha; landesweit sind es 23,8 lfm/ha [pefc-thueringen-2025-waldbericht, Abschn. 4.1.7, Tab. 6, S. 36]. Die kostenoptimale Zielwegedichte liegt bei 25 lfm/ha, von 20 im Thüringer Becken bis 30 im Thüringer Wald; landesweit ist der Zielwert damit fast erreicht [ebenda, S. 36].
+- Zum Vergleich der Vorbericht (Stand 2014): ThüringenForst 23,0, Körperschaftswald 30,9, Privatwald 13,6, alle 20,2 lfm/ha [pefc-thueringen-2015-waldbericht, S. 54, Tab. 4.14]. Die Zunahme kann auch an der Erfassung liegen; das wurde nicht geprüft.
+- Behauptungen von „80 lfm/ha im Staatswald“ sind damit nicht gedeckt; siehe Faktencheck FC-K08 (`../medien/praxisbehauptungen-im-faktencheck-holzernte-und-holzmarkt.md`).
+
 ### Recht und Förderung in Thüringen
 
 - Waldwege sind so zu planen, zu bauen und zu unterhalten, dass Landschaftsbild, Waldboden und Nachbarbestände nur so weit beeinträchtigt werden, wie es für die Erschließung unbedingt nötig ist [thuerwaldg-2026-amtlich, § 25 Abs. 1].
@@ -37,6 +43,8 @@ Die Walderschließung hat drei Ebenen: **Holzabfuhrwege** (befestigt, für 40-t-
 | Größe | Wert | Fundstelle |
 |---|---|---|
 | Wegedichte Abfuhrwege Sachsen, alle Eigentumsarten / Privatwald | rund 20 / rund 8 m/ha (Kartierung 2008) | [schmidt-2016-forstlicher-wegebau-sachsen, S. 1] |
+| Wegedichte Thüringen (ganzjährig Lkw-befahrbare Wege, WIS-Kategorien A+B, Stand 24.01.2023): Staatswald Land / Bund / Körperschaftswald / Privatwald / alle | 27 / 27 / 41 / 14 / 23,8 lfm/ha | [pefc-thueringen-2025-waldbericht, Abschn. 4.1.7, Tab. 6, S. 36] |
+| Zielwegedichte Thüringen (kostenoptimal aus Rücke-, Transport-, Bau- und Unterhaltskosten) | 25 lfm/ha; 20 (Thüringer Becken) bis 30 (Thüringer Wald) | [pefc-thueringen-2025-waldbericht, S. 36] |
 | Kalkulationshilfe Wegebau (Bauschritte 1–5 ohne Durchlassrohre) | 5 / 10 / 15 €/m² bei 10 / 20 / 30 cm Schichtstärke | [schmidt-2016-forstlicher-wegebau-sachsen, S. 2] |
 | Daraus: 1.000 m × 3,5 m | 17.500 € (10 cm) bzw. 35.000 € (20 cm) (= 17,50 bzw. 35 €/lfm) | ebenda |
 | Neubau Holzabfuhrweg | 60–100 €/lfm „keine Seltenheit“ | [helbig-2022-pflege-holzabfuhrwege, S. 2] |
@@ -59,7 +67,7 @@ Gute Wege sind Voraussetzung für Holzverkauf (Lkw-Abfuhr) und Waldschutz (schne
 
 - Neubaukosten: Rechenwert 80 €/lfm (Spanne 60–100 €/lfm, Kennzahl `ve-weg-neubau-praxis`); günstige Untergrenze 17,50–52,50 €/lfm (Preisstand 2016, ohne Durchlässe; Kennzahlen `ve-weg-neubau-kalkulation`, `ve-weg-aufbau-kosten-m2`); Pflege 0,1–1 €/lfm und Jahr.
 - Zustand des Wegs verfällt ohne Pflege; nach etwa zehn Jahren Reparaturfall (qualitativ belegt bei Schmidt 2016).
-- Wegedichte als Parameter (Sachsen 8–20 m/ha); Thüringer Förderobergrenze 35 lfm/ha.
+- Wegedichte als Parameter mit Thüringer Startwerten je Besitzart: Staatswald 27, Körperschaftswald 41, Privatwald 14 lfm/ha (Kennzahlen `fc-k-wegedichte-th-*`), Zielwert 25 lfm/ha (`fc-k-zielwegedichte-th`); Thüringer Förderobergrenze 35 lfm/ha. Zum Vergleich Sachsen 8–20 m/ha.
 
 ## Offene Fragen
 

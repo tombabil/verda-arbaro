@@ -1,6 +1,6 @@
 ---
 id: waldakademie-2026-video-podcast-ibisch-holznutzung
-titel: „Deshalb ist Holznutzung kein Klimaschutz – mit Prof. Prierre Ibisch“ (Video, Kanal „Peter und der Wald Podcast“)
+titel: „Deshalb ist Holznutzung kein Klimaschutz – mit Prof. Prierre [sic] Ibisch“ (Video, Kanal „Peter und der Wald Podcast“)
 autoren: Kanal „Peter und der Wald Podcast“; Sprecher: Peter Wohlleben (Moderation), Pierre Ibisch (HNE Eberswalde)
 jahr: 2026
 art: video

@@ -2,9 +2,9 @@
 titel: Förderung für Waldbesitzer in Thüringen und vom Bund (Stand Dezember 2026)
 thema: oekonomie
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Thüringen (Landesrichtlinie 2025) und Deutschland (Bundesprogramm KWM)
-quellen: [tmuenf-2025-frl-forst, bmel-2023-rl-kwm, fnr-2026-kwm-meldung, pefc-2026-jahresbericht-2025, pefc-thueringen-2025-waldbericht, bmleh-2026-tbn-forst-2024, wbw-2021-anpassung-klimawandel, thueringenforst-2026-herkunftsempfehlungen]
+quellen: [tmuenf-2025-frl-forst, bmel-2023-rl-kwm, fnr-2026-kwm-meldung, pefc-2026-jahresbericht-2025, pefc-thueringen-2025-waldbericht, bmleh-2026-tbn-forst-2024, wbw-2021-anpassung-klimawandel, thueringenforst-2026-herkunftsempfehlungen, thueringenforst-geschaeftsberichte-2015-2024, lforstag-th-2021, tlt-2025-drs-8-2232-landesforstanstalt, abgeordnetenwatch-2025-gesetz-landesforstanstalt, gvbl-th-2026-nr1]
 ---
 
 # Förderung in Thüringen und vom Bund
@@ -43,6 +43,28 @@ Wichtige Bedingungen: Kulturen brauchen mindestens 40 % Laubholz; Kahlschläge o
 
 Herkunft (Nachtrag 19.12.2026): Nach den Herkunftsempfehlungen von ThüringenForst werden öffentlich geförderte Wiederaufforstungen und Erstaufforstungen nur bezuschusst, wenn das Vermehrungsgut diesen Empfehlungen entspricht [thueringenforst-2026-herkunftsempfehlungen, S. 8]; ob die Förderrichtlinie 2025 das selbst ausdrücklich verlangt, wurde nicht geprüft. Siehe `wissen/waldbau/herkunftswahl-vermehrungsgut-thueringen.md`.
 
+### Förderreihe Thüringen 2015–2024 und Flächenprämie 2021
+
+Von der Bewilligungsstelle der Landesforstanstalt ausgezahlte Fördermittel (einschließlich Fischereiförderung) [thueringenforst-geschaeftsberichte-2015-2024, Berichte 2015 PDF-S. 64, 2016 PDF-S. 35, 2017 PDF-S. 20, 2018 PDF-S. 27, 2019 PDF-S. 26, 2020 PDF-S. 7, 2021 PDF-S. 20, 2022 PDF-S. 12, 2023 PDF-S. 14, 2024 PDF-S. 18]:
+
+| 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
+|---|---|---|---|---|---|---|---|---|---|
+| 2,81 | 4,99 | 5,39 | 5,95 | 7,19 | 18,4 | 35,2 | 21,5 | 17,6 | 15,9 Mio. € |
+
+- Die Spitze 2021 enthält einmalig die **Thüringer Flächenprämie** mit rund 15 Mio. €: Regelsatz 125 €/ha bei mindestens 50 % Laubholz im Oberstand und Zertifizierung, je fehlender Bedingung 10 % Abzug; Staats- und Bundeswald sowie Betriebe mit mindestens 25 % öffentlichem Kapital waren ausgeschlossen [thueringenforst-geschaeftsberichte-2015-2024, Bericht 2021, PDF-S. 8–9]; laut Vorwort wurden fast 15 Mio. € ausgezahlt [ebenda, PDF-S. 3]. Der Bund hatte schon 2020/21 eine eigene „Nachhaltigkeitsprämie Wald“ mit 500 Mio. € [wbw-2021-anpassung-klimawandel, S. 145–146].
+- Gegenüber 2015 lagen die Auszahlungen 2024 beim gut Fünffachen; die Behauptung „seit 2015 verdoppelt“ ist damit eher untertrieben. Prüfung im Faktencheck, Eintrag FC-P20 (`../medien/praxisbehauptungen-im-faktencheck-wasser-biber-luchs-und-landesforst.md`); Kennzahlen `fc-p-foerdermittel-ausgezahlt-th-*`, `fc-p-flaechenpraemie-th-2021-*`.
+
+### Landesmittel für die Landesforstanstalt ThüringenForst
+
+Die Landesforstanstalt soll ihre Kosten decken; für hoheitliche und übertragene Aufgaben erhält sie eine Finanzzuführung, ab 2023 30.145.700 € jährlich, ab 2024 um 2 % je Jahr steigend; dazu 2021–2036 jährlich 11 Mio. € für den klimabedingten Waldumbau [lforstag-th-2021, § 12 Abs. 1, 2 und 5]. 2024 erhielt sie 30,749 Mio. € Finanzzuführung für hoheitliche Aufgaben [thueringenforst-geschaeftsberichte-2015-2024, Bericht 2024, PDF-S. 17], insgesamt 42,05 Mio. € Zuführungen nach dem Errichtungsgesetz (2023: 43,457 Mio. €). Der hoheitliche Bereich schloss 2024 mit −23,9 Mio. € ab und wird aus dem Betrieb querfinanziert; der Jahresüberschuss der Anstalt von 25,3 Mio. € wurde vorgetragen [ebenda, PDF-S. 18]. Eine Pflicht, Überschüsse an das Land abzuführen, enthält das Gesetz nicht [lforstag-th-2021, § 11 Abs. 4, § 12]. Siehe Faktencheck FC-P22.
+
+**Neuregelung ab 2026.** Das Thüringer Gesetz zur Weiterentwicklung der Landesforstanstalt und zur waldbedrohenden Forstschutzsituation (Entwurf der Regierungsfraktionen, Drucksache 8/2232 vom 22.10.2025; beschlossen am 17.12.2025 [abgeordnetenwatch-2025-gesetz-landesforstanstalt], verkündet im Gesetzblatt vom 12.01.2026, in Kraft mit Wirkung vom 1.1.2026) regelt [gvbl-th-2026-nr1, S. 51–52; Begründung: tlt-2025-drs-8-2232-landesforstanstalt, S. 13–14]:
+- Erstattung für den Nutzungsausfall auf etwa 1.000 ha am Possen dauerhaft 295.000 € im Jahr; daneben für die Verwaltungskosten aller nutzungsfreien Flächen außerhalb des Nationalparks Hainich ab 2025 473.500 € im Jahr, ab 2026 jährlich um 2 % steigend; der Anspruch entfällt, wenn die Flächen wieder genutzt werden;
+- bis zu 2 Mio. € im Jahr für touristische Infrastruktur, ab 2026 um 2 % je Jahr steigend;
+- Ausgleichsleistungen des Landes nach Maßgabe des Haushalts, wenn Extremwetterschäden die wirtschaftliche Leistungsfähigkeit der Anstalt übersteigen; Rücklagen aus Betriebsüberschüssen mit Zinsausgleich ab 50 Mio. € Guthaben; Kredite für Investitionen einschließlich Waldkauf bis 30 Mio. € mit Genehmigung;
+- im Waldgesetz: Das Land kann die Kosten angeordneter Forstschutzmaßnahmen im Allgemeininteresse ganz oder teilweise tragen, vollständig aber nur bei einer vom Forstministerium bestätigten waldbedrohenden Forstschutzsituation größeren Umfangs [gvbl-th-2026-nr1, S. 52, Art. 3].
+Die hoheitliche Finanzzuführung und die Waldumbaumittel bleiben unverändert.
+
 ### Bundesprogramm KWM
 
 | Fall | Prämie | Fundstelle |
@@ -69,6 +91,7 @@ Für einen 10-ha-Privatwald ergibt KWM bei 85 €/ha rund 850 € im Jahr, gebun
 ## Bedeutung für die Simulation
 
 - Fördersätze als Parameter (ids `foerderung-th-*`, `kwm-*` in `wissen/zahlen/oekonomie.json`).
+- Einmalige Flächenprämie als Ereignis „Prämienjahr“ (Vorbild 2021: 125 €/ha mit Abschlägen); das Fördervolumen schwankt stark mit Kalamitäten (2015–2024: 2,8–35,2 Mio. € im Jahr).
 - KWM als jährliche Flächenprämie mit Bedingungen (kein Kahlschlag, Totholz, Habitatbäume); bei Regelverstoß Rückforderung. Landesförderung als anteilige Erstattung von Kulturkosten, nur bei mindestens 40 % Laubholz.
 
 ## Offene Fragen

@@ -2,9 +2,9 @@
 titel: Referenzprojekt Oderdelta (Deutschland/Polen)
 thema: rewilding
 status: schaetzung
-stand: 2026-12-18
+stand: 2026-12-20
 geltung: Vorpommern und Westpommern (Oderdelta, Stettiner Haff)
-quellen: [rewilding-europe-2026-landschaften]
+quellen: [rewilding-europe-2026-landschaften, skorupski-2022-luchs-westpommern, mkis-2026-interpelacja-16428-zubr, mluk-bb-2020-wisent-wanderschaft]
 ---
 
 # Oderdelta
@@ -29,11 +29,15 @@ Einzige Quelle ist die Selbstdarstellung von Rewilding Europe (Verband); alle Za
 - Elchbestand in Westpolen von etwa 400 (2016) auf rund 800 (2020).
 - 2021 erhielt das Projekt 1 Mio. Euro aus der Postcode-Lotterie.
 
-**Ergebnisse.** Unabhängige Erfolgskontrollen wurden nicht gefunden.
+**Ergebnisse aus unabhängigen Quellen (ergänzt 20.12.2026).**
+
+- **Luchs:** Nach einer begutachteten Auswertung wurden in Westpommern von Januar 2019 bis Juli 2021 61 in Gehegen geborene Luchse baltischer Herkunft ausgewildert. Belegt sind zehn sichere Fortpflanzungsfälle (acht Weibchen mit mindestens einem Wurf) und 15 Todesfälle in freier Wildbahn, vor allem durch Räude und Verkehr; die Überlebensrate lag bei rund 71 % [skorupski-2022-luchs-westpommern, Abstract; Ergebnisse].
+- **Wisent:** Das polnische Umweltministerium nennt für 2024 465 frei lebende Wisente in der Woiwodschaft Westpommern (2015: 184) [mkis-2026-interpelacja-16428-zubr, S. 1]; 2019 zählte die Gruppe östlich von Stettin 111 Tiere [mluk-bb-2020-wisent-wanderschaft, S. 6]. Ein Projekt seit Oktober 2024 soll mindestens 500 Tiere bei einer Dichte unter 3 Tieren je 1.000 ha halten und mindestens 15 % besendern [mkis-2026-interpelacja-16428-zubr, S. 2]. Die Wisente sind kein Projekt des Rewilding-Vereins, prägen aber dieselbe Landschaft.
+- Beide Angaben sind im Faktencheck geprüft, Einträge FC-N07 und FC-N08 (`../medien/praxisbehauptungen-im-faktencheck-rewilding-ausland.md`). Eine Gesamtbilanz der Luchs-Auswilderung nach 2021 und Erfolgskontrollen der Wiedervernässung wurden nicht gefunden.
 
 ## Zahlen
 
-Siehe oben; alle Werte Selbstangaben ohne Methodik.
+Siehe oben; die Werte unter „Maßnahmen und Meilensteine“ sind Selbstangaben ohne Methodik, Luchs- und Wisentzahlen stammen aus Fachartikel bzw. amtlicher Quelle.
 
 ## Streitpunkte
 

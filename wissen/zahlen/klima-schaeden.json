@@ -2517,7 +2517,7 @@
   },
   {
     "id": "wze-gesund-2019-th",
-    "groesse": "Anteil gesunder Bäume (WZE Thüringen)",
+    "groesse": "Als gesund eingestufter Waldflächenanteil (WZE Thüringen)",
     "wert": 15,
     "einheit": "%",
     "bezugsjahr": 2019,
@@ -2525,7 +2525,31 @@
     "quelle": "thueringenforst-2020-geschaeftsbericht-2019",
     "fundstelle": "Vorwort",
     "status": "belegt",
-    "anmerkung": "53 % stark beeinträchtigt oder geschädigt"
+    "anmerkung": "53 % stark beeinträchtigt oder geschädigt; die Quelle spricht von Bäumen, die WZE schätzt aber Flächenanteile (tmuenf-2025-waldzustandsbericht-thueringen, PDF-S. 54)"
+  },
+  {
+    "id": "wze-gesund-2024-th",
+    "groesse": "Als gesund eingestufter Waldflächenanteil (WZE Thüringen)",
+    "wert": 19,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen",
+    "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+    "fundstelle": "PDF-S. 8, Abb. 2",
+    "status": "belegt",
+    "anmerkung": "Flächenanteil, nicht Anteil der Bäume (PDF-S. 54)"
+  },
+  {
+    "id": "wze-gesund-2025-th",
+    "groesse": "Als gesund eingestufter Waldflächenanteil (WZE Thüringen)",
+    "wert": 22,
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+    "fundstelle": "PDF-S. 8, Abb. 2",
+    "status": "belegt",
+    "anmerkung": "Flächenanteil, nicht Anteil der Bäume (PDF-S. 54)"
   },
   {
     "id": "ylenia-zeynep-boee-th",

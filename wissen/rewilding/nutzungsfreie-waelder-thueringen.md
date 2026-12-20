@@ -4,7 +4,7 @@ thema: rewilding
 status: belegt
 stand: 2026-12-20
 geltung: Thüringen
-quellen: [tlt-2025-drs-8-411-wildnisziele, tlt-2022-drs-7-6807-flaechennutzung, tmuen-2024-lage-der-natur-thueringen, tmuen-2026-naturwaldwandel, thueringenforst-2026-wilde-waelder, thuerwaldg-2026-amtlich, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, thueringenforst-2025-geschaeftsbericht-2024, thueringenforst-2020-geschaeftsbericht-2019, naturstiftung-david-2018-militaerwildnis, bundesregierung-2024-nbs-2030, ffk-gotha-2024-bwi4-thueringen]
+quellen: [tlt-2025-drs-8-411-wildnisziele, tlt-2022-drs-7-6807-flaechennutzung, tmuen-2024-lage-der-natur-thueringen, tmuen-2026-naturwaldwandel, thueringenforst-2026-wilde-waelder, thuerwaldg-2026-amtlich, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, thueringenforst-2025-geschaeftsbericht-2024, thueringenforst-2020-geschaeftsbericht-2019, naturstiftung-david-2018-militaerwildnis, bundesregierung-2024-nbs-2030, ffk-gotha-2024-bwi4-thueringen, gvbl-th-2026-nr1, tlt-2025-drs-8-2232-landesforstanstalt]
 ---
 
 # Nutzungsfreie Wälder in Thüringen
@@ -43,8 +43,8 @@ Bei der Landesforstanstalt sind 649 ha Habitatbäume und 444 ha übertragene Nat
 Dazu [thueringenforst-2026-wilde-waelder, Unterseite „von A bis Z“]. Eine vollständige, aktuelle Liste der Naturwaldparzellen mit Flächen war nicht frei zugänglich. Der Geodatensatz liegt auf einem gesperrten Landesportal.
 
 **Kosten im Staatswald.**
-- Das Land erstattet der Landesforstanstalt den Nutzungsausfall auf rund 1.000 ha im Possen und die laufenden Verwaltungskosten aller aus der Nutzung genommenen Flächen außerhalb des Nationalparks Hainich (§ 12 Abs. 3 LForstAG TH), derzeit bis 2025 befristet [thueringenforst-2024-geschaeftsbericht-2023, PDF-S. 13]. 2019 waren das zusammen 295.000 € im Jahr [thueringenforst-2020-geschaeftsbericht-2019, PDF-S. 23]. Der Betrag ist also kein Hektarsatz für die 1.000 ha im Possen; die Aufteilung ist nicht veröffentlicht.
-- Diese Erstattung war in den Berichten 2023 und 2024 bis 2025 befristet [thueringenforst-2024-geschaeftsbericht-2023, PDF-S. 13; thueringenforst-2025-geschaeftsbericht-2024, PDF-S. 17].
+- Das Land erstattet der Landesforstanstalt den Nutzungsausfall auf rund 1.000 ha im Possen und die laufenden Verwaltungskosten aller aus der Nutzung genommenen Flächen außerhalb des Nationalparks Hainich (§ 12 Abs. 3 LForstAG TH), bis 2025 befristet [thueringenforst-2024-geschaeftsbericht-2023, PDF-S. 13]. 2019 waren das zusammen 295.000 € im Jahr [thueringenforst-2020-geschaeftsbericht-2019, PDF-S. 23]. **Seit 2026 dauerhaft und getrennt geregelt** (Gesetz vom 30.12.2025, in Kraft mit Wirkung vom 1.1.2026): 295.000 € im Jahr allein für den Nutzungsausfall auf etwa 1.000 ha am Possen und 473.500 € im Jahr (ab 2025; ab 2026 jährlich um 2 % steigend) für die Verwaltungskosten aller nutzungsfreien Flächen außerhalb des Nationalparks Hainich; der Anspruch entfällt, wenn Flächen wieder genutzt werden [gvbl-th-2026-nr1, S. 51; tlt-2025-drs-8-2232-landesforstanstalt, Begründung S. 13]. Für den Possen ergibt das rund 295 € je ha und Jahr Nutzungsausfall (eigene Rechnung); für den Gesamtbetrag 2019 lässt sich kein Hektarsatz ableiten. Nach der Gesetzesbegründung änderte sich die Erstattung bis Ende 2025 gegenüber dem alten Recht nicht; zusammen ergibt das für 2025 rund 0,77 Mio. €.
+- Diese Erstattung war in den Berichten 2023 und 2024 bis 2025 befristet [thueringenforst-2024-geschaeftsbericht-2023, PDF-S. 13; thueringenforst-2025-geschaeftsbericht-2024, PDF-S. 17]; die Neuregelung 2026 hat die Befristung aufgehoben (siehe oben).
 - Einzelne Verzichtsvereinbarungen werden einmalig entschädigt:
   - 2022: rund 17 ha mit der Naturstiftung David für 251.500 € [thueringenforst-2023-geschaeftsbericht-2022, PDF-S. 11]
   - 2023: rund 46 ha mit dem Umweltministerium für 479.000 € [thueringenforst-2024-geschaeftsbericht-2023, PDF-S. 15]
@@ -97,6 +97,6 @@ Dazu [thueringenforst-2026-wilde-waelder, Unterseite „von A bis Z“]. Eine vo
 ## Offene Fragen
 
 - Vollständige Gebietsliste mit Flächen und Lage, aus dem Geodatensatz „Waldflächen mit Nutzungsverzicht“. Das Landesportal ist gesperrt.
-- Wurde die Possen-Erstattung über 2025 hinaus verlängert?
+- Possen-Erstattung über 2025 hinaus: geklärt, seit 2026 dauerhaft (295.000 € Nutzungsausfall plus 473.500 € Verwaltungskosten, letztere indexiert) [gvbl-th-2026-nr1, S. 51].
 - Welche der 1.285 ha von Kommunen und Privaten sind vertraglich und wie lange gesichert?
 - Gibt es Ergebnisse eines Monitorings, etwa zu Holzkäfern oder Totholz, für die Kulissenflächen?

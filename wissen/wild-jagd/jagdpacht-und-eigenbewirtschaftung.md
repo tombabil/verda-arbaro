@@ -4,7 +4,7 @@ thema: wild-jagd
 status: belegt
 stand: 2026-12-20
 geltung: Deutschland, Schwerpunkt Thüringen
-quellen: [bjagdg-2026, thjg-2025, hjagdg-2026, ljagdg-bln-2018, ljg-rp-2025, tlt-2017-drs-6-4860-jagd-suedthueringen, gera-2025-jagdverpachtung, hohmann-2013-sauenproblem, baysf-2025-statistikband, baysf-2023-jagdangebot, beimgraben-2025-eigenbewirtschaftete-jagden, pefc-2020-d-1002-1-standards, thueringenforst-2026-wildbret-erfurt-willrode, thueringenforst-2026-wildbret-finsterbergen, baysf-2023-wildbretpreise-ruhpolding, herbst-2018-runder-tisch-schwarzwild, slf-2017-trichinengebuehren, tlt-2022-drs-7-6121-trichinen, walch-2023-pirsch-hundeentschaedigung, goltz-2022-biowild-schlussbericht]
+quellen: [bjagdg-2026, thjg-2025, hjagdg-2026, ljagdg-bln-2018, ljg-rp-2025, tlt-2017-drs-6-4860-jagd-suedthueringen, gera-2025-jagdverpachtung, hohmann-2013-sauenproblem, baysf-2025-statistikband, baysf-2023-jagdangebot, beimgraben-2025-eigenbewirtschaftete-jagden, pefc-2020-d-1002-1-standards, thueringenforst-2026-wildbret-erfurt-willrode, thueringenforst-2026-wildbret-finsterbergen, baysf-2023-wildbretpreise-ruhpolding, herbst-2018-runder-tisch-schwarzwild, slf-2017-trichinengebuehren, tlt-2022-drs-7-6121-trichinen, walch-2023-pirsch-hundeentschaedigung, goltz-2022-biowild-schlussbericht, kurzenhaeuser-2024-pefc-jagd-eigenbewirtschaftung, hfr-2026-handbuch-regiejagd, georgenthal-jagdsteuersatzung, roemhild-2015-jagdsteuersatzung, bdst-2026-jagdsteuer-auslaufmodell]
 ---
 
 # Jagdpacht, Eigenbewirtschaftung und Jagderlaubnis
@@ -82,7 +82,18 @@ Wer einen Jagdbezirk innehat, kann die Jagd verpachten, selbst ausüben oder dur
 
 Die Dam- und Muffelpreise aus Erfurt-Willrode schließen die Lücke „Wildbret Dam/Muffel“ (gap 18) mit einem Thüringer Preisanker; Kennungen `jv-wildbret-*` in `wissen/zahlen/wild-jagd.json`.
 
-**Kosten der Regiejagd je ha** wurden weiterhin nicht gefunden. Die BaySF-Zahlen erlauben nur eine Erlösseite (rund 10 € Umsatz Jagd je ha Jagdfläche, eigene Division 8,4 Mio. € / 821.934 ha).
+**Kosten der Regiejagd je ha (Ergänzung 20.12.2026, nach Faktencheck FC-L02).** Es gibt nur Richtwerte aus einzelnen Beispielbetrieben, keine Erhebung und keine Thüringer Zahl:
+
+| Größe | Wert | Fundstelle |
+|---|---|---|
+| Ergebnis kommunaler Regiejagden in Baden-Württemberg | −92,70 bis +9,38 €/ha·a (ein starker Ausreißer nach unten) | [kurzenhaeuser-2024-pefc-jagd-eigenbewirtschaftung, Folie 23] |
+| Ergebnis bäuerlicher Genossenschaftsjagden in Eigenregie, Oberbayern | +0,66 bis +4,96 €/ha·a | ebenda |
+| Kassenbericht einer Jagdgenossenschaft mit 3.000 ha: Aufwand / Ertrag | 1,89 / 5,27 €/ha·a (Ertrag v. a. Jagderlaubnisscheine 10.230 €, Wildbret 6.695 €) | [kurzenhaeuser-2024-pefc-jagd-eigenbewirtschaftung, Folie 24] |
+| Jagderlaubnisschein in der Regiejagd | typisch mittlerer dreistelliger Betrag je Person und Jahr | [hfr-2026-handbuch-regiejagd, S. 21–23] |
+
+Das Handbuch der Hochschule Rottenburg hält eine pauschale Aussage zur Wirtschaftlichkeit für unmöglich: Genossenschaftsjagden mit Ehrenamt erzielen regelmäßig kleine Überschüsse, Betriebe mit bezahltem Personal sind teils defizitär; das Ehrenamt ist in diesen Rechnungen nicht bewertet [hfr-2026-handbuch-regiejagd, S. 21–23]. Für die Erlösseite eines großen Regiebetriebs: Die BaySF setzen mit der Jagd rund 10 € je ha Jagdfläche um (eigene Division 8,4 Mio. € / 821.934 ha) [baysf-2025-statistikband, S. 5 und 17]. Eine Wildkammer mit Kühlzellen kostet nach einer Interviewangabe rund 100.000 € [goltz-2022-biowild-schlussbericht, S. 87]. Prüfung im Faktencheck: FC-L01, FC-L02 (`../medien/praxisbehauptungen-im-faktencheck-jagdpraxis-und-verbiss.md`); Kennzahlen `fc-l-regiejagd-ergebnis-kommunal-bw`, `fc-l-regiejagd-ergebnis-jg-oberbayern`.
+
+**Jagdsteuer (Ergänzung 20.12.2026, nach Faktencheck FC-M09).** In Thüringen ist die Jagdsteuer eine örtliche Gemeindesteuer nach Kommunalabgabenrecht, keine Landes- oder Kreissteuer. Beispiele: Georgenthal erhebt 10 % des Jagdwerts; der Jagdwert umfasst die Pacht samt vertraglicher und freiwilliger Nebenleistungen, Staatsjagden in Eigenregie sind steuerfrei [georgenthal-jagdsteuersatzung, §§ 3, 4, 7]. Römhild erhebt seit 1. April 2013 ebenfalls 10 % des Jahreswerts der Jagd [roemhild-2015-jagdsteuersatzung]. Eine Übersicht, wie viele Thüringer Gemeinden die Steuer erheben, gibt es nicht; ob die Satzung von Georgenthal (zitierter Gesetzesstand 2005) noch angewandt wird, ist nicht geprüft. Bundesweit wird die Steuer nach dem Steuerzahlerbund nur noch in 69 Kreisen erhoben, in Rheinland-Pfalz mit 15–20 % der Jahrespacht; seine Länderliste nennt die Thüringer Gemeindesatzungen nicht [bdst-2026-jagdsteuer-auslaufmodell]. Für den Verpächter bedeutet die Steuer ein etwas niedrigeres erzielbares Pachtgebot, weil der Pächter sie trägt (Einordnung). Kennzahlen `fc-m-jagdsteuer-thueringen-gemeinde`, `fc-m-jagdsteuer-rlp`.
 
 ## Streitpunkte
 
@@ -96,7 +107,8 @@ Die Dam- und Muffelpreise aus Erfurt-Willrode schließen die Lücke „Wildbret 
 
 ## Bedeutung für die Simulation
 
-- Optionen je Jagdbezirk: Verpachten (Einnahme, wenig Steuerung), Regiejagd (Aufwand, volle Steuerung), Jagderlaubnisse (mittlere Steuerung).
+- Optionen je Jagdbezirk: Verpachten (Einnahme, wenig Steuerung), Regiejagd (Aufwand, volle Steuerung), Jagderlaubnisse (mittlere Steuerung). Regiejagd als Baukasten: mit Ehrenamt und Jagderlaubnissen etwa kostendeckend (0 bis +5 €/ha·a), mit bezahltem Personal bis rund −90 €/ha·a (Richtwerte, FC-L02).
+- Jagdsteuer in Thüringer Gemeinden mit Satzung: 10 % auf Pacht und Nebenleistungen, vom Pächter getragen; Eigenregie im Staatswald steuerfrei.
 - Pachtlaufzeit 9 Jahre (Thüringen) als Bindungsdauer.
 - Für die Simulation (Ergänzung 19.12.2026): Thüringer Preisanker sind nur Untergrenzen: 6 €/ha·a für Pirschbezirke im Landeswald (2013) und 10 €/ha·a Mindestgebot für stadtnahe Niederwildjagden (Gera 2026). Kennzahlen `rn-kosten-pirschbezirk-entgelt-min-th`, `rn-kosten-jagdpacht-mindestgebot-gera-2026` in `wissen/zahlen/risikoraten-nebenkosten.json`. Als Spanne für Thüringen 6–25 €/ha·a mit dem MV-Landeswald-Mittel als Obergrenze verwenden (Modellannahme).
 
@@ -104,4 +116,5 @@ Die Dam- und Muffelpreise aus Erfurt-Willrode schließen die Lücke „Wildbret 
 
 - Aktueller Wortlaut von § 13 LJagdG Bln (Mindestpachtzeit) – bei der Prüfung nicht abrufbar.
 - Übliche (erzielte) Jagdpachtpreise je ha in Thüringen und Deutschland aus amtlicher oder wissenschaftlicher Quelle; bisher nur Mindestgebote und Mindestentgelte.
-- Kosten und Aufwand der Regiejagd je ha.
+- Kosten und Aufwand der Regiejagd je ha in Thüringen; bisher nur Richtwerte aus Baden-Württemberg und Oberbayern (siehe oben).
+- Zahl der Thüringer Gemeinden mit Jagdsteuersatzung.

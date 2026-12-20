@@ -39,3 +39,9 @@ Die lange Befallsreihe gibt es nur als Grafik; abgelesene Werte sind Schätzunge
 - Abb. 22 (PDF-S. 30) teilt den Buchdrucker-Befall in Januar–September und Oktober–Dezember. Der Herbstanteil liegt 2019–2024 bei 11–20 %, 2018 bei 32 %. 2024 erreicht hier 3,410 Mio. Fm, etwas weniger als in Abb. 39.
 - Kupferstecher und Furchenflügeliger Fichtenborkenkäfer werden über die Schadfläche bewertet, nicht über die Holzmenge: 2025 217 ha, nahezu doppelt so viel wie im Vorjahr, vor allem im Jungwald (PDF-S. 30).
 - Fichtenborkenkäfer stellen 98,8 % des gesamten Rindenbrüter-Schadholzes seit 2018 (PDF-S. 31).
+
+## Ergänzung Vitalitätsstufen Gesamtwald (gelesen 2026-12-20)
+
+- Alle Baumarten: Der als gesund eingestufte Waldflächenanteil stieg von 19 % (2024) auf 22 % (2025), der Flächenanteil mit deutlichen Vitalitätsverlusten sank von 48 % auf 41 % (PDF-S. 5 und S. 8, Abb. 2). Der Rückgang beruht vor allem auf dem Ersatz ausgefallener Fichten durch vitalere junge Probebäume (PDF-S. 8).
+- Fichte: deutliche Vitalitätsverluste 41 % (2024) → 28 % (2025) (PDF-S. 12, Abb. 5).
+- Methodik (Abschnitt 5.2.3, PDF-S. 54): Alle WZE-Schätzungen beziehen sich auf die Fläche, nicht auf Stammzahlen; „nur jeder fünfte Baum gesund“ ist keine zulässige Lesart, richtig wäre „nur 20 % der Waldfläche gesund“.

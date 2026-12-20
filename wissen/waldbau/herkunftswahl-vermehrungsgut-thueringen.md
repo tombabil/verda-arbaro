@@ -2,9 +2,9 @@
 titel: Herkunftswahl bei Saat und Pflanzung – Thüringer Herkunftsempfehlungen für forstliches Vermehrungsgut
 thema: waldbau
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Thüringen (Herkunftsempfehlungen Stand 01.07.2026)
-quellen: [thueringenforst-2026-herkunftsempfehlungen, tmlnu-2009-positivliste-natura2000-wald]
+quellen: [thueringenforst-2026-herkunftsempfehlungen, tmlnu-2009-positivliste-natura2000-wald, ffk-gotha-2024-bwi4-thueringen]
 ---
 
 # Herkunftswahl bei Saat und Pflanzung
@@ -37,6 +37,7 @@ Ist die Baumart gewählt, bleibt die Frage, woher Saatgut oder Pflanzen stammen 
 | Grauerle, Esskastanie, Roteiche, Robinie, Küstentanne, Japanische Lärche, Sitkafichte, Schwarzkiefer | je 1 | ebd. |
 | Hybridlärche | nur Plantagen (geprüft), in Thüringen bis 600 m | ebd., ab S. 97 |
 | angestrebter Douglasienanteil in Thüringen | etwa 5 % | ebd., ab S. 124 |
+| heutiger Douglasien- / Tannenanteil Thüringen (BWI 4, 2022) | 0,5 % / 0,3 % des begehbaren Holzbodens | [ffk-gotha-2024-bwi4-thueringen, S. 3–4, Abb. 4]; siehe Faktencheck FC-J09 |
 | Fichte als Hauptbaumart | nicht unter 500 m | ebd., ab S. 104 |
 
 ## Aussagen zum Klimawandel

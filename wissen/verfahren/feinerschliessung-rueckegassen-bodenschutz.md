@@ -4,7 +4,7 @@ thema: verfahren
 status: umstritten
 stand: 2026-12-20
 geltung: Deutschland; Thüringer Recht und Förderung gesondert gekennzeichnet; Zertifizierung PEFC und FSC bundesweit
-quellen: [lwf-2017-merkblatt-38-feinerschliessung, lwf-2012-merkblatt-22-bodenschutz, pefc-2020-d-1002-1-standards, fsc-2024-umsetzungshilfe-standard-3-1, hartmann-2017-aktive-regeneration-bodenschaeden, schack-kirchner-2015-dbu-regeneration-waldboeden, runkel-2022-pferderueckung, thuerwaldg-2026-amtlich, tmuenf-2025-frl-forst, thueringenforst-2018-mi-ettersberg-rueckepferde, fva-2025-bewertungsmatrix-holzernte, lwf-2012-vollmechanisierte-nadelholzernte, lfog-nrw-2026-amtlich]
+quellen: [lwf-2017-merkblatt-38-feinerschliessung, lwf-2012-merkblatt-22-bodenschutz, pefc-2020-d-1002-1-standards, fsc-2024-umsetzungshilfe-standard-3-1, hartmann-2017-aktive-regeneration-bodenschaeden, schack-kirchner-2015-dbu-regeneration-waldboeden, runkel-2022-pferderueckung, thuerwaldg-2026-amtlich, tmuenf-2025-frl-forst, thueringenforst-2018-mi-ettersberg-rueckepferde, fva-2025-bewertungsmatrix-holzernte, lwf-2012-vollmechanisierte-nadelholzernte, lfog-nrw-2026-amtlich, thueringenforst-2015-dienstordnung-waldbau, statistikportal-2025-fsc-pefc-flaechen]
 ---
 
 # Feinerschließung, Rückegassen und Bodenschutz
@@ -34,7 +34,9 @@ Unter **Feinerschließung** versteht man das Netz der unbefestigten Fahrlinien i
 - Zum Vergleich Nordrhein-Westfalen: Das Landesforstgesetz zählt großflächige Verdichtung ausdrücklich zu den Beeinträchtigungen des Waldbodens, neben Streunutzung, Plaggenhieb, Stockrodung, Ganzbaumentnahme, Tiefenfräsung und Erosion [lfog-nrw-2026-amtlich, § 10 Abs. 1 Satz 3]. Einen Gassenabstand nennt auch diese Vorschrift nicht.
 - Die Förderrichtlinie Forst unterstützt bodenschonende Holzernte mit Seilkran oder Pferden (Mehrausgaben bis zu 65 %; Pferderückung als Festbetrag von 10,40 €/fm für Rücken bis zum Polter bzw. 5,60 €/fm für Vorliefern; befristet bis 31.12.2026) und die Anlage von Rückewegen in kalamitätsgefährdeten Gebieten [tmuenf-2025-frl-forst, A 2.4, Nr. V.2, F 2.1, Anlage 1 S. 31].
 - ThüringenForst plante 2018 am Ettersberg das Gassennetz für Rückepferde auf 40 m Abstand um [thueringenforst-2018-mi-ettersberg-rueckepferde, S. 1].
-- Eine eigene, öffentlich zugängliche Thüringer Feinerschließungsrichtlinie wurde bei der Recherche nicht gefunden (siehe offene Fragen).
+- **Staatswald:** Die Waldbauanweisung der Landesforstanstalt verlangt, vorhandene und geeignete Feinerschließung des Vorbestands möglichst zu übernehmen und bei Neuanlage Arbeitsfelder von 20 m bzw. einem Vielfachen vorzusehen [thueringenforst-2015-dienstordnung-waldbau, S. 12]. 20 m ist damit das Grundmaß, 40 m ausdrücklich zulässig.
+- **Privat- und Körperschaftswald:** Eine amtliche Vorgabe gibt es nicht. Über die PEFC-Zertifizierung (mindestens 20 m, gemessen von Gassenmitte zu Gassenmitte) [pefc-2020-d-1002-1-standards, Ziff. 2.5 S. 8–9] ist der größte Teil des Thüringer Waldes gebunden: PEFC deckt 74,9 % der Thüringer Waldfläche ab [statistikportal-2025-fsc-pefc-flaechen]. Eine Erhebung der tatsächlichen Abstände im Privatwald fehlt. Einordnung im Faktencheck, Einträge FC-K18 und FC-K22 (`../medien/praxisbehauptungen-im-faktencheck-holzernte-und-holzmarkt.md`).
+- Eine eigene, öffentlich zugängliche Thüringer Feinerschließungsrichtlinie über die Dienstordnung hinaus wurde nicht gefunden.
 
 ### Bodenschutz bei der Befahrung
 
@@ -55,6 +57,7 @@ Unter **Feinerschließung** versteht man das Netz der unbefestigten Fahrlinien i
 | Gassenbreite | mindestens 4 m | [lwf-2017-merkblatt-38-feinerschliessung, S. 3] |
 | Gassenabstand üblich | 20–40 m (Bayern meist 30 m) | ebenda |
 | Mindestabstand PEFC | 20 m | [pefc-2020-d-1002-1-standards, Ziff. 2.5 S. 8–9] |
+| Arbeitsfeldbreite bei Neuanlage, Thüringer Staatswald | 20 m oder ein Vielfaches | [thueringenforst-2015-dienstordnung-waldbau, S. 12] |
 | FSC Befahrungsanteil Ziel / Obergrenze | 10 % / 13,5 % der Holzbodenfläche | [fsc-2024-umsetzungshilfe-standard-3-1, 10.10.6–10.10.7 S. 46] |
 | Befahrener Anteil bei 20 m / 40 m | rund 20 % / rund 10 % | [runkel-2022-pferderueckung, S. 13] |
 | Rückewegeabstand am Hang | 80–120 m | [lwf-2017-merkblatt-38-feinerschliessung, S. 4] |
@@ -82,6 +85,6 @@ Ein einmal angelegtes, gut markiertes Gassennetz ist eine langfristige Investiti
 
 ## Offene Fragen
 
-- Gibt es eine verbindliche Feinerschließungsrichtlinie für den Thüringer Staatswald (ThüringenForst) und welche Gassenabstände schreibt sie vor? Öffentlich nicht gefunden.
+- Für den Thüringer Staatswald ist das Grundmaß geklärt (Dienstordnung Waldbau: 20 m oder ein Vielfaches); offen bleibt, wie verbreitet 40 m inzwischen ist und welche Abstände im Privatwald tatsächlich bestehen.
 - Messdaten zur Regeneration auf Thüringer Standorten fehlen.
 - Ebeling et al. (2016) zur Bodenverdichtung auf Rückegassen konnte wegen Bezahlschranke nicht gelesen werden.

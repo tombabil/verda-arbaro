@@ -33,7 +33,7 @@ Spaltenschema wie in `klanglandschaft-wald.md`. Spalte Waldtyp: BU Buchen-Hallen
 | Heulen, Wolf (*Canis lupus*) | Rudelterritorien (z. B. Ohrdruf, Schiefergebirge, Hainich, Südharz) | Sommer bis Frühherbst; Jan–Mär selten | Aktivität mit Gipfeln in Morgen- und Abenddämmerung | es (7 Territorien 2025/26, siehe `../wild-jagd/wolf-thueringen.md`) | – | [schmidt-2008-wolf-fortpflanzung-bialowieza, Abschnitt Mating]; [theuerkauf-2003-wolf-tagesaktivitaet, S. 243] |
 | Ranzruf, Luchs (*Lynx lynx*) | große Waldgebiete (Südharz, Eichsfeld, Thüringer Wald) | Feb (Feb–Apr) | Dämmerung, Nacht | es | „weit“, nicht beziffert | [wwf-2021-luchs-im-revier, S. 14] |
 | Kreischen, Quieken, Siebenschläfer (*Glis glis*) | BU, EH, TH | Ende Jun (Mai–Sep, aktiv nur außerhalb des Winterschlafs Okt–Mai) | Nacht | mh | – | [nabu-2026-siebenschlaefer-portraet] (Einzelbeobachtung) |
-| Balzruf, Großer Abendsegler (*Nyctalus noctula*), teilweise hörbar | TH, BU, EH (Höhlenbäume) | Aug–Okt | Nacht | s | gering | [wenger-2005-abendsegler-balzquartiere, S. 181–183, Abb. 4] |
+| Balzruf, Großer Abendsegler (*Nyctalus noctula*), teilweise hörbar | TH, BU, EH (Höhlenbäume) | ab Aug (belegt nur August; späteres Ende nicht belegt) | Nacht | s | gering | [wenger-2005-abendsegler-balzquartiere, S. 181–183, Abb. 4] |
 | Warnruf, Eichhörnchen (*Sciurus vulgaris*) | ALLE* | ganzjährig* | Tag* | mh | – | kein Beleg gelesen (offen) |
 | **Lurche** | | | | | | |
 | Paarungsruf, Laubfrosch (*Hyla arborea*), sehr laut | GW an WR, AU; nicht im Inneren dichter Wälder | Apr–Mai (Mitte Mär–Jun, Herbstrufer bis Anfang Nov) | Abend und Nacht* | – (RL 3 im Jahr 2009); Schwerpunkt Ostthüringen, fehlt weitgehend im Thüringer Gebirge | „weithin“ | [tlug-2009-artensteckbrief-laubfrosch, S. 1–3] |

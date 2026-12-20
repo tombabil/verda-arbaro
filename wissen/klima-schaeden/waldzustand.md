@@ -2,9 +2,9 @@
 titel: Waldzustandserhebung – Kronenzustand in Deutschland und Thüringen
 thema: klima-schaeden
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Deutschland und Thüringen
-quellen: [bmleh-2026-wze-2025, bmel-2025-wze-2024, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-2024-waldschutzinfo-eichenprachtkaefer]
+quellen: [bmleh-2026-wze-2025, bmel-2025-wze-2024, tmuenf-2025-waldzustandsbericht-thueringen, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-2024-waldschutzinfo-eichenprachtkaefer]
 ---
 
 # Waldzustandserhebung
@@ -46,13 +46,14 @@ Quelle: [bmleh-2026-wze-2025, S. 56–57, Anhangtabelle]. 2025: Warnstufe 44 %, 
 
 Quellen: [bmel-2025-wze-2024, Ländertabelle; bmleh-2026-wze-2025, S. 71, Tab. 10].
 
-- 2019 galten in Thüringen nur 15 % der Bäume als gesund, 53 % als stark beeinträchtigt oder geschädigt [thueringenforst-2020-geschaeftsbericht-2019, Vorwort].
+- **Landesbericht Thüringen 2025:** Der als gesund eingestufte Waldflächenanteil (ohne Schäden) stieg von 19 % (2024) auf 22 % (2025), der Flächenanteil mit deutlichen Vitalitätsverlusten sank von 48 % auf 41 % [tmuenf-2025-waldzustandsbericht-thueringen, PDF-S. 5 und S. 8, Abb. 2]. Der Anstieg geht vor allem darauf zurück, dass ausgefallene Altfichten der Stichprobe durch vitalere junge Ersatzbäume ersetzt werden [ebenda, PDF-S. 8]. Die Werte decken sich mit der Ländertabelle des Bundesberichts (48 % bzw. 41 %).
+- **Flächenanteile, nicht Baumanteile:** Alle Schätzwerte der WZE beziehen sich auf die Waldfläche. „Nur jeder fünfte Baum ist gesund“ lässt sich daraus nicht ableiten; richtig ist „nur rund 20 % der Waldfläche gesund“ [tmuenf-2025-waldzustandsbericht-thueringen, PDF-S. 54, Abschnitt 5.2.3]. Das gilt auch für die älteren Werte: 2019 waren nach dem Geschäftsbericht der Landesforstanstalt nur 15 % „der Bäume“ gesund und 53 % stark beeinträchtigt oder geschädigt [thueringenforst-2020-geschaeftsbericht-2019, Vorwort], gemeint ist der Flächenanteil. Reihe des gesunden Flächenanteils: 15 % (2019, 2020), 20 % (2021), 18 % (2023), 19 % (2024), 22 % (2025); Belege im Faktencheck, Eintrag FC-I21 (`../medien/praxisbehauptungen-im-faktencheck-waldschutz-und-klima.md`).
 - Eiche Thüringen 2023: zwei Drittel mit deutlichem Vitalitätsverlust, nur 9 % gesund. Auf 46 % der Eichenfläche wurden Trockenschäden festgestellt (nach dem Waldzustandsbericht 2023, zitiert in [thueringenforst-2024-waldschutzinfo-eichenprachtkaefer, PDF-S. 2]).
 
 ## Streitpunkte
 
 - **Deutschland 2025: 33 % oder 35 %, Buche 35 % oder 38 %?** (geprüft 19.12.2026, siehe `../widersprueche-aufgeloest.md`) Die Zeile „Deutschland“ der Ländertabelle nennt alle Baumarten 33 % (−2 Punkte), Fichte 38 %, Kiefer 26 %, Buche 35 % (−5), Eiche 52 % [bmleh-2026-wze-2025, S. 71, Tab. 10]. Das vom Thünen-Institut auf dem bundesweiten 8 × 8-km-Netz berechnete Bundesergebnis lautet dagegen übereinstimmend in Zusammenfassung, Anhangtabellen und Genauigkeitstabelle: alle Baumarten 35 % (35,5 ± 0,7), Fichte 38 % (37,7 ± 1,5), Kiefer 31 % (31,2 ± 1,2), Buche 38 % (37,8 ± 1,6), Eiche 51 % (50,6 ± 2,2) [bmleh-2026-wze-2025, S. 6–7, S. 9, S. 56–57, S. 73, Tab. 11]. Beide Tabellen sind als Flächenanteile überschrieben; der Bericht erklärt die Abweichung nicht. Die Ländertabelle beruht auf den Landesergebnissen mit eigenen, teils verdichteten Netzen (2 × 2 bis 16 × 16 km) und fußnotierten Verdichtungen [bmleh-2026-wze-2025, S. 70–71]; ihre Deutschland-Zeile ist daher als Vergleichsmaßstab für die Länderzeilen zu lesen, nicht als Bundesergebnis. **Entscheidung:** Für Deutschland gelten 35 % und für die Buche 38 % (Bundesergebnis mit Standardfehler); wer Thüringen mit dem Bund vergleicht, vergleicht innerhalb der Ländertabelle (Thüringen 41 % gegenüber 33 %).
-- **Thüringen 2024: 48 % oder 36,6 %?** Ein Suchmaschinen-Auszug nannte für den Thüringer Landesbericht 36,6 %. Die Quelle selbst war nicht abrufbar (Zugangssperre). Gesichert ist hier nur der Bundesbericht mit 48 % [bmel-2025-wze-2024, Ländertabelle].
+- **Thüringen 2024: 48 % oder 36,6 %?** (geklärt 20.12.2026) Ein Suchmaschinen-Auszug nannte für den Thüringer Landesbericht 36,6 %. Der Landesbericht 2025 nennt für 2024 selbst 48 % Flächenanteil mit deutlichen Vitalitätsverlusten [tmuenf-2025-waldzustandsbericht-thueringen, PDF-S. 8], in Übereinstimmung mit dem Bundesbericht [bmel-2025-wze-2024, Ländertabelle]. Die 36,6 % sind nicht belegt.
 - **Sinkende Fichtenwerte sind keine Erholung.** Abgestorbene Altfichten der Stichprobe werden durch jüngere Bäume ersetzt. Das senkt Verlichtung und Absterberate rechnerisch [bmleh-2026-wze-2025, S. 7].
 - Der Wechsel auf das dichtere 8 × 8-km-Netz 2025 schränkt den Vergleich mit den Vorjahren ein [bmleh-2026-wze-2025, S. 9].
 
@@ -62,11 +63,11 @@ Die WZE zeigt den Trend, nicht den Zustand des eigenen Bestands. Für Eiche und 
 
 ## Bedeutung für die Simulation
 
-- Ein Vitalitätswert je Baumart kann an den WZE-Anteilen geeicht werden (Kennungen `wze-*` in `wissen/zahlen/klima-schaeden.json`).
+- Ein Vitalitätswert je Baumart kann an den WZE-Anteilen geeicht werden (Kennungen `wze-*` in `wissen/zahlen/klima-schaeden.json`). Die WZE-Anteile sind Flächenanteile; eine Spielanzeige „gesunde Waldfläche“ steigt nach Kalamitäten scheinbar, weil junge Ersatzbäume nachrücken.
 - Ältere Bäume sind deutlich stärker betroffen als jüngere (44 % gegenüber 17 % im Jahr 2025). Der Vitalitätswert sollte deshalb vom Alter abhängen.
 - Absterberaten (0,3–0,86 % pro Jahr bundesweit) eignen sich als Grundmortalität in Stressjahren.
 
 ## Offene Fragen
 
-- Der Waldzustandsbericht Thüringen 2024/2025 des TMIL konnte nicht gelesen werden (CAPTCHA-Sperre).
+- Der Waldzustandsbericht Thüringen 2025 ist ausgewertet (siehe oben); der Landesbericht 2024 wurde nicht gelesen.
 - Seitenzahlen des Bundesberichts 2024 wurden nicht notiert.

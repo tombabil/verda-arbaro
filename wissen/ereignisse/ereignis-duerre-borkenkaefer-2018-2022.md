@@ -2,7 +2,7 @@
 titel: Dürre und Borkenkäferkalamität 2018–2022 (mit Ausläufern bis 2025)
 thema: ereignisse
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-20
 geltung: Deutschland und Thüringen
 quellen: [destatis-2026-schadholz-zeitreihe, destatis-2021-pm-holzeinschlag-2020, destatis-2026-pm-holzeinschlag-2025, tls-2026-schadholz-ursachen, tls-2020-pm-holzeinschlag-2019, tls-2024-pm-holzeinschlag-2023, thueringenforst-2019-geschaeftsbericht-2018, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-2025-waldschutzinfo-buchdrucker, thueringenforst-2026-waldschutzinfo-buchdrucker, thonfeld-2022-kronendachverlust, bmleh-2026-wze-2025, nwfva-2019-waldschutzinfo-buche]
 ---
@@ -16,7 +16,7 @@ Von 2018 bis 2020 folgten in Mitteleuropa mehrere ungewöhnlich trockene und hei
 ## Ablauf
 
 - **2018:** Sturm Friederike im Januar, dann der trockenste Sommer seit 1881 in Thüringen (86,8 mm). Erstmals bildete sich fast überall eine vollständige dritte Buchdrucker-Generation; es war die größte Borkenkäferkalamität seit 1946/47 [thueringenforst-2019-geschaeftsbericht-2018, PDF-S. 3, 10, 12]. Ab Juli verfärbten sich Buchenblätter vorzeitig [nwfva-2019-waldschutzinfo-buche, S. 2].
-- **2019:** Lang anhaltende Hitze und Trockenheit von 2018 bis April 2019 [nwfva-2019-waldschutzinfo-buche, S. 4–5]. In Thüringen 2,1–2,3 Mio. fm Buchdrucker-Befall und rund 1,0 bis 1,1 Mio. fm dürres Buchenholz [thueringenforst-2020-geschaeftsbericht-2019, Vorwort und Schlaglichter]. Nur 15 % der Bäume galten in Thüringen als gesund [thueringenforst-2020-geschaeftsbericht-2019, Vorwort].
+- **2019:** Lang anhaltende Hitze und Trockenheit von 2018 bis April 2019 [nwfva-2019-waldschutzinfo-buche, S. 4–5]. In Thüringen 2,1–2,3 Mio. fm Buchdrucker-Befall und rund 1,0 bis 1,1 Mio. fm dürres Buchenholz [thueringenforst-2020-geschaeftsbericht-2019, Vorwort und Schlaglichter]. Nur 15 % galten in Thüringen als gesund [thueringenforst-2020-geschaeftsbericht-2019, Vorwort]; die WZE schätzt dabei Flächenanteile, nicht Anteile der Bäume [tmuenf-2025-waldzustandsbericht-thueringen, PDF-S. 54].
 - **2020:** Bundesweiter Höhepunkt mit 60,1 Mio. m³ Schadholz, 43,3 Mio. m³ davon durch Insekten [destatis-2026-schadholz-zeitreihe, Datentabelle; destatis-2021-pm-holzeinschlag-2020, Text].
 - **2021–2023:** Bundesweit langsamer Rückgang. In Thüringen blieb das Schadholz hoch und stieg 2023 auf 5,9 Mio. m³ [tls-2026-schadholz-ursachen, Tabelle NT000542].
 - **2024–2026:** Rückgang. Thüringen 2025: 1,45 Mio. m³ Schadholz [tls-2026-schadholz-ursachen, Tabelle NT000542]. 2026 meldeten die Forstämter bis Oktober nur 47.900 Fm neuen Befall, so wenig wie zuletzt 2012 [thueringenforst-2026-waldschutzinfo-buchdrucker, Abschnitt Befall].

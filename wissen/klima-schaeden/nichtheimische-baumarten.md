@@ -2,9 +2,9 @@
 titel: Nichtheimische Baumarten – Debatte um Douglasie, Roteiche und Co.
 thema: klima-schaeden
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Deutschland
-quellen: [vor-2015-eingefuehrte-baumarten, bundestag-wd-2018-fremdlaendische-baumarten, lwf-2019-praxishilfe-baumartenwahl-1, lwf-2020-praxishilfe-baumartenwahl-2, liesebach-2021-thuenen-wp172, arenhoevel-2017-fichte-thueringen, bnatschg-2026, wbw-2021-anpassung-klimawandel]
+quellen: [vor-2015-eingefuehrte-baumarten, bundestag-wd-2018-fremdlaendische-baumarten, lwf-2019-praxishilfe-baumartenwahl-1, lwf-2020-praxishilfe-baumartenwahl-2, liesebach-2021-thuenen-wp172, arenhoevel-2017-fichte-thueringen, bnatschg-2026, wbw-2021-anpassung-klimawandel, ffk-gotha-2024-bwi4-thueringen, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, thueringenforst-2026-herkunftsempfehlungen]
 ---
 
 # Nichtheimische Baumarten
@@ -20,7 +20,9 @@ Mit dem Ausfall der Fichte setzen Forstbetriebe stärker auf Baumarten aus ander
 
 ## Zahlen
 
-Keine simulationsrelevanten Zahlen. Die Bund-Länder-Arbeitsgruppe nennt neun prioritäre Arten für Vergleichsanbauten. Vier davon sind in Deutschland nicht heimisch: Nordmannstanne, Orientbuche und Baumhasel (Kategorie „Europa-heimisch“) sowie Atlaszeder (Kategorie „außereuropäisch“) [liesebach-2021-thuenen-wp172, Tab. 2, S. 10].
+**Heutiger Anteil in Thüringen (BWI 4, Stichjahr 2022):** Douglasie 0,5 % des begehbaren Holzbodens, Weißtanne 0,3 % [ffk-gotha-2024-bwi4-thueringen, S. 3–4, Abb. 4]; im Hauptbestand 2.849 ha Douglasie und 1.408 ha Tanne [pefc-thueringen-2025-waldbericht, S. 69, Abb. 22]. 2012 (BWI 3) lagen die Anteile an der Waldfläche bei 0,4 % bzw. 0,1 % [pefc-thueringen-2015-waldbericht, S. 95, Text zu Abb. 4.27]. Die Douglasie ist überwiegend erst nach 1990 eingebracht und daher jung [pefc-thueringen-2025-waldbericht, PDF-S. 49]. ThüringenForst strebt etwa 5 % Douglasie an, rund das Zehnfache des heutigen Anteils [thueringenforst-2026-herkunftsempfehlungen, Kapitel Douglasie ab S. 124]. Geprüft im Faktencheck, Einträge FC-J09 und FC-J18 (`../medien/praxisbehauptungen-im-faktencheck-waldbau-und-baumarten.md`).
+
+Sonst keine simulationsrelevanten Zahlen. Die Bund-Länder-Arbeitsgruppe nennt neun prioritäre Arten für Vergleichsanbauten. Vier davon sind in Deutschland nicht heimisch: Nordmannstanne, Orientbuche und Baumhasel (Kategorie „Europa-heimisch“) sowie Atlaszeder (Kategorie „außereuropäisch“) [liesebach-2021-thuenen-wp172, Tab. 2, S. 10].
 
 ## Streitpunkte
 
