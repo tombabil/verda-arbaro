@@ -217,3 +217,212 @@ $ node --test simulation/betrieb/test/
 ```
 
 Das Wirtschaftsmodul wird parallel überarbeitet (Preistabellen nach Stärkegruppen, Schnittstelle unverändert). Die Geldbeträge in Abschnitt 3 können sich danach verschieben; Bilanzen und Tests hängen nicht von den Beträgen ab.
+
+## 12. Stand 3 (Reparatur des Kerns, 2026-12-20)
+
+Der Kern rechnet jetzt mit Stand 3 (`../kern/PRUEFBERICHT.md`, Abschnitt 13). Für den Betrieb wichtig: Die Verjüngungsschicht zählt wirkliche Pflanzen je ha (Pflanzungen ohne Umrechnung, `annahmen.json → sa-pflanzung-hoehenklasse` angepasst), Fichte, Douglasie und Lärche haben gemessene Lichtkoeffizienten, und es gibt die Eingriffsregel `schirmhieb` (in `betrieb.js → REGELN`). Im Szenario „Wenige Hektar“ ersetzt der Schirmhieb die Niederdurchforstungen: Jahr 1 auf 15 % Bodenlicht, Jahr 8 und 15 nur Fichte auf 25 und 40 % (`szenarien/wenige-hektar.json`). Übrige Pläne unverändert. Zahlen aus `node simulation/betrieb/test/bericht.js --startwerte 3`, Startwert 1.
+
+**Achtung, Vergleich mit Abschnitt 3:** Das Ereignismodul wurde parallel neu kalibriert. Der Borkenkäfer beim Nichtstun liegt jetzt bei rund 960 statt 218 m³ in 30 Jahren; mit den Kern-Koeffizienten von Stand 2 ergibt derselbe Lauf 483 m³/ha Endvorrat und 902 m³ Käferholz. Unterschiede beim Nichtstun gehen deshalb überwiegend auf das Ereignismodul zurück, nicht auf den Kern.
+
+### 12.1 Wenige Hektar
+
+| Plan | Jahr | Vorrat m³/ha | N/ha | G m²/ha | Bu/Fi/Ta % G | Totholz m³/ha | Kasse € | Nutzung m³ kum. | Schäden m³ kum. | Verbiss Misch % |
+|---|---|---|---|---|---|---|---|---|---|---|
+| alle | Start | 402 | 536 | 33,9 | 20/71/0 | 0 | 0 | – | – | – |
+| Nichts tun | 2036 | 310 | 346 | 23,9 | 33/54/0 | 169 | −2 710 | 0 | 921 | 36,6 |
+| | 2046 | 378 | 332 | 27,2 | 33/53/0 | 143 | −5 420 | 0 | 1 002 | 35,7 |
+| | 2056 | 453 | 320 | 30,7 | 33/53/0 | 129 | −8 130 | 0 | 1 117 | 36,1 |
+| Umbau mit Zaun | 2027 | 299 | 382 | 24,5 | 28/60/0 | 1 | 7 449 | 553 | 6 | 15,1 |
+| | 2036 | 263 | 295 | 20,2 | 32/56/0 | 7 | 30 131 | 1 002 | 69 | 16,1 |
+| | 2046 | 231 | 387 | 17,1 | 38/46/2 | 9 | 53 493 | 1 454 | 103 | 33,5 |
+| | 2056 | 138 | 516 | 11,0 | 64/1/15 | 7 | 89 190 | 2 096 | 121 | 29,7 |
+| Umbau ohne Zaun | 2027 | 299 | 382 | 24,5 | 28/60/0 | 1 | 15 948 | 553 | 6 | 17,6 |
+| | 2036 | 263 | 294 | 20,2 | 32/56/0 | 7 | 38 630 | 1 002 | 69 | 23,9 |
+| | 2046 | 231 | 381 | 17,0 | 38/46/2 | 9 | 62 002 | 1 453 | 105 | 33,0 |
+| | 2056 | 138 | 504 | 10,8 | 64/1/14 | 7 | 97 644 | 2 095 | 123 | 29,7 |
+
+Schäden über 30 Jahre: Nichts tun Käfer 962, Sturm 98, Dürre 55 m³; Umbau mit Zaun Sturm 59, Dürre 37, Käfer 24 m³.
+
+**Zaun und Tanne im Fichtenbestand (3 ha, je ha, Startwert 1).** Licht nach dem Schirmhieb: Jahr 1 14,6 %, Jahr 8 24,1 %, Jahr 15 36,5 %.
+
+| Jahr | Tanne in der Schicht mit / ohne Zaun | Tanne über 1,3 m mit / ohne | Tanne-Bäume ab 7 cm mit / ohne | Verbiss Misch % mit / ohne | Angebot (ohne Zaun) |
+|---|---|---|---|---|---|
+| 1 | 1 230 / 1 224 | 332 / 304 | 0 / 0 | 15,1 / 17,6 | 20,4 |
+| 5 | 1 130 / 1 114 | 885 / 830 | 1 / 1 | 15,2 / 19,2 | 6,7 |
+| 10 | 1 031 / 1 013 | 983 / 941 | 18 / 17 | 16,1 / 23,9 | 2,4 |
+| 20 | 806 / 795 | 799 / 786 | 142 / 135 | 33,5 / 33,0 | 1,3 |
+| 30 | 601 / 595 | 563 / 558 | 306 / 293 | 29,7 / 29,7 | 1,2 |
+
+**Effektgröße, ehrlich:** Ohne Zaun stehen nach 10 Jahren 98 % der Tannen, die mit Zaun stehen (über 1,3 m: 96 %); am Ende hat die Tanne 14 statt 15 % der Grundfläche. Eiche kommt im Fichtenbestand kaum vor (unter 15 Pflanzen/ha), ein Zaun-Effekt bei Eiche ist hier nicht messbar. Der Zaun kostet netto rund 8 450 €. Ursache wie in Stand 1, nur kleiner: Die Pflanzung (2 750/ha) treibt das Äsungsangebot auf das 20-Fache der Bezugsgröße (142 wirkliche Pflanzen/ha in Äserhöhe beim Thüringer Mittel), die Verdünnung des Verbisses erreicht ihre Untergrenze. Die Bezugsgröße ist klein, weil die kalibrierte Ansamung nur Pflanzen enthält, die später einwachsen; gemessene Pflanzenzahlen in Äserhöhe fehlen (Kern-Prüfbericht 13.1). Gelöst ist dagegen der Schatten: Die Tanne stirbt unter dem Schirm nicht mehr ab (Stand 1: 730 → 174 Pflanzen/ha über 5 ha).
+
+### 12.2 Kleine Eigenjagd
+
+| Plan | Jahr | Vorrat m³/ha | N/ha | G m²/ha | Totholz m³/ha | Kasse € | Nutzung m³ kum. | Schäden m³ kum. |
+|---|---|---|---|---|---|---|---|---|
+| beide | Start | 294 | 389 | 22,9 | 0 | 0 | – | – |
+| Plenter | 2036 | 329 | 428 | 24,8 | 7,3 | 66 279 | 1 708 | 288 |
+| | 2056 | 332 | 408 | 24,2 | 15,2 | 472 324 | 8 980 | 2 594 |
+| | 2076 | 353 | 422 | 24,8 | 19,0 | 885 043 | 17 491 | 2 831 |
+| Stilllegung | 2036 | 351 | 454 | 26,2 | 10,2 | −32 040 | 0 | 291 |
+| | 2056 | 441 | 464 | 30,7 | 43,0 | −96 120 | 0 | 3 066 |
+| | 2076 | 569 | 503 | 37,3 | 45,1 | −160 200 | 0 | 3 445 |
+
+Gegen Stand 1: Die Stilllegung erreicht 569 statt 654 m³/ha (stetiges Dichtesterben, Alterssterben dicker Buchen), das Totholz steigt (45 statt 27 m³/ha). Der Plenterwald bleibt stabil (353 statt 364 m³/ha).
+
+### 12.3 Streuung über Startwerte (Laufende)
+
+| Plan | Läufe | Vorrat m³/ha | Totholz m³/ha | Kasse € | Schäden m³ kum. | Fichte % G |
+|---|---|---|---|---|---|---|
+| Nichts tun | 3 | 475 (379 … 595) | 144 (107 … 197) | −8 130 | 1 081 (638 … 1 489) | 54 (45 … 66) |
+| Umbau mit Zaun | 3 | 136 (135 … 138) | 7,6 (6,9 … 8,9) | 89 836 (89 094 … 91 223) | 130 (121 … 142) | 1 |
+| Umbau ohne Zaun | 3 | 136 (135 … 138) | 6,8 (6,7 … 7,0) | 89 156 (70 096 … 99 729) | 341 (123 … 774) | 1 |
+| Plenter | 3 | 351 (349 … 353) | 18,6 (18,4 … 19,0) | 938 423 (885 043 … 973 543) | 2 026 (1 266 … 2 831) | 0 |
+| Stilllegung | 3 | 587 (569 … 600) | 51 (45 … 57) | −160 200 | 2 785 (1 988 … 3 445) | 0 |
+
+### 12.4 Laufzeit
+
+Ein Jahr (Mittel über drei Jahre mit Hieb, Node 24): 5 ha 22 ms (Stand 1: 304), 80 ha 197 ms (410), hochgerechnet 1 000 ha rund 2,5 s (5,1). Beigetragen haben die vorbereitete Höhenkurve des Kerns (Kernläufe 2,7-mal schneller, Ergebnis bitgleich) und Änderungen der Nachbarmodule; die Anteile sind nicht getrennt gemessen. Die Heap-Werte des Berichts schwanken durch die Speicherbereinigung und sind ohne `--expose-gc` nicht aussagekräftig.
+
+### 12.5 Stand der Punkte aus Abschnitt 8
+
+- Punkt 1 (Einheiten): umgesetzt; der Zaun bleibt trotzdem schwach (12.1).
+- Punkt 5 (Schirmhieb, Tanne unter Schirm): umgesetzt; die Tanne überlebt unter dem Schirm.
+- Punkt 6 (Einwuchs im Plenterwald): Der Sollwert 60 ist umstritten; belegbar sind 4–17, der Kern liefert etwa 10 (Kern-Prüfbericht 13.6).
+- Abschnitt 6.6 (Hochdurchforstung für Schirmhiebe ungeeignet): durch `schirmhieb` erledigt.
+
+### 12.6 Prüfläufe
+
+```
+$ node --test simulation/betrieb/test/
+ℹ tests 12   ℹ pass 11   ℹ fail 1   (28 s)
+✖ Wenige Hektar: Plausibilität – assert.ok(letzte(nichts).V > s.V + 100)
+```
+
+Ursache: Beim Nichtstun wächst der Vorrat nicht mehr um 100 m³/ha (453 statt über 502), weil der Borkenkäfer im neu kalibrierten Ereignismodul rund viermal so viel Holz wirft; mit den Kern-Koeffizienten von Stand 2 scheitert die Prüfung ebenso (483). Die Grenze ist nicht geändert; über sie muss nach Abschluss der Ereignis-Kalibrierung entschieden werden.
+
+## 13. Stand 4 (Käfermodell Stand 3, 2026-12-20)
+
+Das Ereignismodul rechnet den Buchdrucker jetzt mit Klumpung zwischen den Beständen, in Efm o. R. und mit der
+Verzugsregel auch im Bestand (`../ereignisse/PRUEFBERICHT.md`, Abschnitt 7). Für den Betrieb wichtig: Jeder
+Fichtenbestand erhält beim ersten Jahr eine feste Befallsdisposition, gezogen aus der Verteilung der Fichten, die die
+Kalamität bis 2026 überlebt haben (`kontext.kaeferDisposition` setzt sie fest). Der Betrieb selbst ist unverändert.
+Abschnitt 12 bleibt als Stand 3 stehen.
+
+Alle Zahlen: 10 Startwerte je Plan (1–10), Median und Spanne (kleinster … größter Wert), Grad „realistisch“,
+Regionalzustand nach der Geschichte bis 2026. Gerechnet mit `laufSzenario` (`vorratswertAlle: 0`, sonst wie im Test).
+
+### 13.1 Szenarien
+
+**Wenige Hektar (5 ha, 30 Jahre), Ende 2056**
+
+| Plan | Vorrat m³/ha | Totholz m³/ha | Kasse € | Nutzung m³ | Schäden m³ | davon Käfer m³ | Fichte % G | Bu+Ta % G |
+|---|---|---|---|---|---|---|---|---|
+| Nichts tun | 666 (620 … 685) | 65,1 (57,1 … 86,7) | −8.130 | 0 | 276 (266 … 497) | 50 (7 … 245) | 69 (66 … 70) | 22 (21 … 23) |
+| Umbau mit Zaun | 136 (127 … 142) | 7,6 (3,5 … 9,7) | 90.120 (45.149 … 91.625) | 2.104 (983 … 2.149) | 134 (85 … 872) | 4 (1 … 21) | 1 | 78 (76 … 80) |
+| Umbau ohne Zaun | 136 (126 … 142) | 7,8 (3,4 … 9,5) | 98.769 (53.610 … 100.160) | 2.113 (981 … 2.145) | 124 (75 … 872) | 4 (0 … 24) | 1 | 78 (77 … 80) |
+
+| Plan | Vorrat Jahr 5 | Jahr 10 | Jahr 20 | Jahr 30 |
+|---|---|---|---|---|
+| Nichts tun | 447 (424 … 455) | 487 (455 … 500) | 576 (538 … 598) | 666 (620 … 685) |
+| Umbau mit Zaun | 304 (120 … 307) | 264 (133 … 273) | 225 (128 … 239) | 136 (127 … 142) |
+| Umbau ohne Zaun | 304 (120 … 307) | 267 (133 … 273) | 228 (136 … 240) | 136 (126 … 142) |
+
+Startvorrat 402 m³/ha (Fichte 456, Buche 323). Der untere Rand beim Umbau (Startwert 1: 120 m³/ha im Jahr 5,
+Kasse 45.149 €) ist ein Großsturm der Kyrill-Klasse im Jahr 2, der den frisch aufgelichteten Fichtenschirm trifft
+(272 m³/ha); danach fällt weniger Holz zur Nutzung an.
+
+**Kleine Eigenjagd (80 ha, 50 Jahre), Ende 2076**
+
+| Plan | Vorrat m³/ha | Totholz m³/ha | Kasse € | Nutzung m³ | Schäden m³ | Bu+Ta % G |
+|---|---|---|---|---|---|---|
+| Plenter | 353 (347 … 357) | 18,6 (16,9 … 19,8) | 956.194 (883.976 … 980.963) | 19.631 (17.479 … 20.695) | 1.619 (791 … 2.825) | 100 |
+| Stilllegung | 599 (567 … 619) | 49,7 (42,3 … 56,6) | −160.200 | 0 | 2.265 (919 … 3.621) | 100 |
+
+| Plan | Vorrat Jahr 5 | Jahr 10 | Jahr 20 | Jahr 30 | Jahr 40 | Jahr 50 |
+|---|---|---|---|---|---|---|
+| Plenter | 318 (313 … 322) | 331 (325 … 334) | 338 (328 … 342) | 344 (331 … 347) | 349 (340 … 354) | 353 (347 … 357) |
+| Stilllegung | 323 (316 … 328) | 353 (346 … 359) | 415 (395 … 426) | 481 (441 … 492) | 542 (504 … 558) | 599 (567 … 619) |
+
+Die Eigenjagd hat keine Fichte; der Käfer ändert dort nichts. Ihre Werte entsprechen Abschnitt 12.3 (3 Startwerte:
+Plenter 351, Stilllegung 587 m³/ha); die Schäden sind Sturm (rund 40 %) und Dürre.
+
+**Gegen Stand 3 (Abschnitt 12.3, 3 Startwerte):** Beim Nichtstun steigt der Endvorrat von 475 (379 … 595) auf
+666 (620 … 685) m³/ha, das Käferholz fällt von rund 960 auf 50 m³ (Median, 5 ha), das Totholz von 144 auf 65 m³/ha.
+Die Umbaupläne ändern sich kaum (der Fichtenschirm wird ohnehin geräumt).
+
+### 13.2 Die Prüfung „Nichtstun: Endvorrat > Startvorrat + 100 m³/ha“
+
+In Stand 3 scheiterte `assert.ok(letzte(nichts).V > s.V + 100)` (453 gegen 502). Mit dem Käfer von Stand 3 bestünde
+sie wieder (666 im Startwert 1, 620 im kleinsten Lauf). Sie wird trotzdem ersetzt: Die 100 m³/ha hatten keinen Beleg,
+und ein einzelner Startwert prüft eher den Zufall der Großereignisse als die Kopplung. Neu (Test „Wenige Hektar,
+Nichtstun: Fichten-Altbestand gegen Ertragstafel und Thüringer Schadholz (10 Startwerte)“), für den Fichten-Altbestand
+(fi-h31, Alter 80 → 110):
+
+| Aussage | Beleg | Grenze | Modell (10 Startwerte) |
+|---|---|---|---|
+| Zuwachs + Einwuchs des Kerns wie die Ertragstafel | Summe `et-fi-h31-lfd-zuwachs`, Alter 85–110 (5-Jahres-Mittel): 385 m³/ha | Faktor 1,3 je Lauf | 397 … 423 m³/ha (× 1,03–1,10) |
+| Vorrat ohne Schadereignisse (Endvorrat + Schäden) liegt zwischen durchforstetem Tafelbestand und „kein Abgang“ | `et-fi-h31-vorrat` mit 110 Jahren: 639; Startvorrat + 1,3 × Tafelzuwachs: 956 | je Lauf | 799 … 823 m³/ha |
+| Schäden wie das Thüringer Fichten-Schadholz 2006–2017 (Kyrill eingeschlossen) | `hs-schadholz-gesamt-fichte-th-reihe` ÷ `rn-flaeche-fichtengruppe-2022-th` ÷ `wm-efm-vfm-verhaeltnis` = 3,98 Vfm/ha·a | Median, Faktor 2 | 2,63 (2,13 … 4,73) Vfm/ha·a (× 0,66) |
+| Ohne Nutzung wächst der Vorrat des Betriebs | Tafelzuwachs (≈ 12,8 m³/ha·a) übersteigt das Schadholzmittel (≈ 4 m³/ha·a) | jeder Lauf | 620 … 685 gegen 402 m³/ha |
+
+Die übrigen Aussagen der Plausibilitätsprüfung bleiben (Totholz > 10, Kasse nur Fixkosten, keine Nutzung, Fichte > 50 %).
+Gegenproben, nur im Bericht: Käferholz im Fichtenbestand 16 (2 … 82) m³/ha in 30 Jahren gegen 25 m³/ha aus dem
+Insekten-Schadholz der Fichte 2006–2017 (`hs-schadholz-insekten-fichte-th-reihe`, gleiche Umrechnung); Sturm 58
+(50 … 66) m³/ha gegen 27 (ohne das Kyrill-Jahr) bzw. 80 m³/ha (mit). In keinem der zehn Läufe traf ein Großsturm den
+Fichtenbestand (erwartet rund 3 % je Großsturm, Abschnitt 13.4).
+
+Die Schadensgrenze ist ein Landesmittel über alle Alter; ein 80- bis 110-jähriger Altbestand ist gefährdeter als der
+Durchschnitt. Dass das Modell unter dem Mittel liegt, kommt vor allem vom Käfer (13.3).
+
+### 13.3 Was die Klumpung für das Spiel bedeutet
+
+Der Fichten-Altbestand des Szenarios ist ein Bestand, der die Kalamität bis 2026 überstanden hat; seine gezogene
+Disposition ist klein (in den Läufen 0,05–0,66; Mittel der überlebenden Fichten 2026: planar 0,24, submontan 0,45, montan 0,66). Gibt man
+ihm die Disposition eines durchschnittlichen Bestands vor der Kalamität, steigt der Käfer:
+
+| Disposition des Fichtenbestands | Käferholz m³/ha in 30 Jahren | Endvorrat Fichtenbestand m³/ha |
+|---|---|---|
+| gezogen (Standard) | 16 (2 … 82) | 736 (664 … 750) |
+| 1 (Mittel vor 2018) | 77 (46 … 119) | 682 (624 … 708) |
+| 2 (stark disponiert) | 150 (96 … 205) | 600 (534 … 661) |
+
+Für das Spiel heißt das: Nach der Geschichte bis 2026 ist Nichtstun im submontanen Fichten-Altbestand in
+„realistisch“ fast risikolos, solange kein Großsturm trifft. Ob das gewollt ist, ist eine Gestaltungsfrage
+(Ereignis-Prüfbericht 7.10); belegt ist nur, dass die Kalamität 2025/26 abgeklungen ist. Ein Szenario kann über
+`kontext.kaeferDisposition` einen anfälligen Bestand vorgeben.
+
+### 13.4 Befund 6.3 nach der Verzugsregel
+
+Befund 6.3 (Startwert 3, 2037: Großsturm wirft 865 m³, der Käfer im selben Sommer weitere 489 m³) lässt sich nicht mehr
+mit demselben Startwert nachstellen: Die Ziehung der Disposition verschiebt die Zufallsfolge des Bestands; 2037 tritt
+Kyrill regional wieder auf, trifft den Fichtenbestand aber nicht. Geprüft wurde deshalb über 200 Startwerte (Nichts
+tun, 30 Jahre): 287 regionale Großstürme, sechsmal getroffen (erwartet rund 2–6 % je Sturm nach Schwere).
+
+| Startwert, Jahr, Sturm | Vorrat vorher | Sturm | Käfer im Sturmjahr | Käfer im Folgejahr | Vorrat nach 2 Jahren |
+|---|---|---|---|---|---|
+| 99, 2040, Wiebke | 591 | 266 | 3 | 10 | 336 |
+| 110, 2045, Wiebke | 635 | 275 | 12 | 17 | 357 |
+| 145, 2035, Kyrill | 535 | 279 | 3 | 5 | 272 |
+| 149, 2027, Kyrill | 456 | 272 | 5 | 9 | 190 |
+| 168, 2047, Kyrill | 650 | 270 | 27 | 33 | 348 |
+| 198, 2046, Kyrill | 342 | 281 | 7 | 48 | 9 |
+
+(m³/ha im Fichtenbestand.) Ergebnis: Der Käfer folgt jetzt im Folgejahr und schwächer (3–27 m³/ha im Sturmjahr gegen
+163 m³/ha in Befund 6.3). Den Bestand in einem Jahr vernichtet nur noch der Sturm selbst, wenn sein Vorrat schon klein
+ist: Im getroffenen Bestand fällt so viel Holz je ha wie bei Kyrill (`em-kyrill-schadholz-je-ha-schadflaeche-th`,
+rund 270–280 m³/ha). Startwert 198: Der Bestand hatte 342 m³/ha, nach dem Sturm 56; das liegende Holz ist gemessen am
+kleinen Rest viel, im Folgejahr befällt der Käfer 81 % des Rests. Das ist die Folge der Rechnung „liegendes Holz ÷
+befallsfähiger Vorrat“ im Bestand und plausibel (Restbäume am Sturmrand), aber nicht gesondert belegt. Befund 6.3 ist
+damit erledigt; die Untergrenze 150 m³/ha der Startwert-Prüfung bleibt wegen des Sturms.
+
+### 13.5 Prüfläufe
+
+```
+$ node --test simulation/betrieb/test/
+ℹ tests 13   ℹ pass 13   ℹ fail 0   (33 s)
+```
+
+Neu ist die Prüfung aus 13.2; ersetzt ist `letzte(nichts).V > s.V + 100`. Begründungstabelle (Abschnitt 9), Zeile
+„Nichtstun“, gilt jetzt so: „Totholz > 10, Kasse 0 bis −20 000 €, Fichte > 50 %; Vorrat gegen Ertragstafel fi-h31
+und Thüringer Fichten-Schadholz über 10 Startwerte (13.2)“.
+

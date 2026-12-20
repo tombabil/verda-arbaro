@@ -165,6 +165,7 @@ export function hainichLauf({ standort = {}, jahre = 50 } = {}) {
     zuwachs: zuwachs / jahre,
     einwuchs: einwuchs / jahre,
     mortalitaetProzent: (100 * toteN) / nJahre,
+    mortalitaetN: toteN / jahre,
     nutzungV: nutzungV / jahre,
     nutzungKlassenJeJahrzehnt: nutzungKlassen.map((v) => (v * 10) / jahre),
   };
@@ -217,4 +218,22 @@ export function keulaLauf({ nutzung, jahre }) {
     rekonstruktion, start: { N: k0.N, V: k0.V }, ende: { N: k1.N, V: k1.V, G: k1.G }, verlauf,
     mortalitaetProzent: (100 * toteN) / nJahre,
   };
+}
+
+/**
+ * Bekannte Abweichung (Stand 3): Der Sollbereich bleibt der ursprüngliche. Der Test erwartet, dass das Modell
+ * in der dokumentierten Höhe abweicht (PRUEFBERICHT.md, Stand 3, Abschnitt "Bekannte Abweichungen"), und schlägt an,
+ * wenn der Wert schlechter wird (außerhalb des dokumentierten Bands) oder sich unbemerkt ändert (Band verlassen
+ * oder Sollbereich erreicht: dann ist die Abweichung behoben und der Eintrag aufzuheben).
+ * @param {number} x Modellwert
+ * @param {[number, number]} soll ursprünglicher Sollbereich
+ * @param {[number, number]} dokumentiert Band der dokumentierten Abweichung (außerhalb des Sollbereichs)
+ */
+export function bekannteAbweichung(x, soll, dokumentiert, text) {
+  if (x >= soll[0] && x <= soll[1]) {
+    throw new Error(`${text}: ${x.toFixed(3)} liegt jetzt im Sollbereich [${soll[0]}, ${soll[1]}] – bekannte Abweichung im Prüfbericht aufheben`);
+  }
+  if (!(x >= dokumentiert[0] && x <= dokumentiert[1])) {
+    throw new Error(`${text}: ${x.toFixed(3)} außerhalb der dokumentierten Abweichung [${dokumentiert[0]}, ${dokumentiert[1]}] (Soll [${soll[0]}, ${soll[1]}])`);
+  }
 }

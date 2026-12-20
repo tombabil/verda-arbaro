@@ -1,798 +1,1573 @@
 [
-  {
-    "id": "em-dwd-th-niederschlag-sommer-reihe",
-    "groesse": "Niederschlag im Sommer (Juni–August), Gebietsmittel Thüringen, Jahresreihe",
-    "wert": 216.8,
-    "einheit": "mm",
-    "bezugsjahr": "1961-2026",
-    "geltung": "Thüringen (Flächenmittel)",
-    "quelle": "dwd-2026-gebietsmittel-sommer",
-    "fundstelle": "regional_averages_rr_summer.txt, Spalte Thueringen (Datei erstellt 2026-09-02)",
-    "status": "belegt",
-    "reihe": [
-      [
-        1961,
-        225.0
-      ],
-      [
-        1962,
-        161.9
-      ],
-      [
-        1963,
-        266.3
-      ],
-      [
-        1964,
-        132.6
-      ],
-      [
-        1965,
-        233.1
-      ],
-      [
-        1966,
-        290.7
-      ],
-      [
-        1967,
-        193.9
-      ],
-      [
-        1968,
-        227.7
-      ],
-      [
-        1969,
-        253.7
-      ],
-      [
-        1970,
-        236.3
-      ],
-      [
-        1971,
-        179.2
-      ],
-      [
-        1972,
-        301.0
-      ],
-      [
-        1973,
-        168.5
-      ],
-      [
-        1974,
-        248.3
-      ],
-      [
-        1975,
-        205.1
-      ],
-      [
-        1976,
-        110.8
-      ],
-      [
-        1977,
-        288.1
-      ],
-      [
-        1978,
-        193.9
-      ],
-      [
-        1979,
-        191.8
-      ],
-      [
-        1980,
-        254.3
-      ],
-      [
-        1981,
-        265.1
-      ],
-      [
-        1982,
-        124.4
-      ],
-      [
-        1983,
-        149.2
-      ],
-      [
-        1984,
-        213.2
-      ],
-      [
-        1985,
-        218.5
-      ],
-      [
-        1986,
-        197.3
-      ],
-      [
-        1987,
-        272.2
-      ],
-      [
-        1988,
-        148.0
-      ],
-      [
-        1989,
-        161.5
-      ],
-      [
-        1990,
-        195.6
-      ],
-      [
-        1991,
-        154.2
-      ],
-      [
-        1992,
-        275.6
-      ],
-      [
-        1993,
-        246.5
-      ],
-      [
-        1994,
-        220.9
-      ],
-      [
-        1995,
-        228.2
-      ],
-      [
-        1996,
-        234.1
-      ],
-      [
-        1997,
-        233.1
-      ],
-      [
-        1998,
-        202.5
-      ],
-      [
-        1999,
-        237.2
-      ],
-      [
-        2000,
-        203.1
-      ],
-      [
-        2001,
-        204.8
-      ],
-      [
-        2002,
-        236.2
-      ],
-      [
-        2003,
-        122.7
-      ],
-      [
-        2004,
-        233.2
-      ],
-      [
-        2005,
-        203.4
-      ],
-      [
-        2006,
-        202.1
-      ],
-      [
-        2007,
-        312.9
-      ],
-      [
-        2008,
-        174.9
-      ],
-      [
-        2009,
-        203.2
-      ],
-      [
-        2010,
-        282.1
-      ],
-      [
-        2011,
-        254.3
-      ],
-      [
-        2012,
-        249.1
-      ],
-      [
-        2013,
-        151.3
-      ],
-      [
-        2014,
-        276.3
-      ],
-      [
-        2015,
-        199.4
-      ],
-      [
-        2016,
-        182.7
-      ],
-      [
-        2017,
-        324.1
-      ],
-      [
-        2018,
-        86.8
-      ],
-      [
-        2019,
-        138.0
-      ],
-      [
-        2020,
-        231.9
-      ],
-      [
-        2021,
-        309.0
-      ],
-      [
-        2022,
-        98.0
-      ],
-      [
-        2023,
-        258.3
-      ],
-      [
-        2024,
-        218.9
-      ],
-      [
-        2025,
-        176.9
-      ],
-      [
-        2026,
-        175.0
-      ]
-    ],
-    "reihe_einheit": "Jahr",
-    "anmerkung": "wert = Mittel 1991–2020 (eigene Rechnung aus der Reihe); 2018: 86,8 mm, gleich niederschlag-sommer-2018-th"
-  },
-  {
-    "id": "em-dwd-th-temperatur-sommer-reihe",
-    "groesse": "Lufttemperatur im Sommer (Juni–August), Gebietsmittel Thüringen, Jahresreihe",
-    "wert": 17.11,
-    "einheit": "°C",
-    "bezugsjahr": "1961-2026",
-    "geltung": "Thüringen (Flächenmittel)",
-    "quelle": "dwd-2026-gebietsmittel-sommer",
-    "fundstelle": "regional_averages_tm_summer.txt, Spalte Thueringen (Datei erstellt 2026-09-02)",
-    "status": "belegt",
-    "reihe": [
-      [
-        1961,
-        15.09
-      ],
-      [
-        1962,
-        14.49
-      ],
-      [
-        1963,
-        16.06
-      ],
-      [
-        1964,
-        16.84
-      ],
-      [
-        1965,
-        14.73
-      ],
-      [
-        1966,
-        15.54
-      ],
-      [
-        1967,
-        16.15
-      ],
-      [
-        1968,
-        15.76
-      ],
-      [
-        1969,
-        16.23
-      ],
-      [
-        1970,
-        16.11
-      ],
-      [
-        1971,
-        16.18
-      ],
-      [
-        1972,
-        15.42
-      ],
-      [
-        1973,
-        16.43
-      ],
-      [
-        1974,
-        14.82
-      ],
-      [
-        1975,
-        16.77
-      ],
-      [
-        1976,
-        17.17
-      ],
-      [
-        1977,
-        15.43
-      ],
-      [
-        1978,
-        14.49
-      ],
-      [
-        1979,
-        15.32
-      ],
-      [
-        1980,
-        14.86
-      ],
-      [
-        1981,
-        15.47
-      ],
-      [
-        1982,
-        17.28
-      ],
-      [
-        1983,
-        17.74
-      ],
-      [
-        1984,
-        14.85
-      ],
-      [
-        1985,
-        14.99
-      ],
-      [
-        1986,
-        15.84
-      ],
-      [
-        1987,
-        14.91
-      ],
-      [
-        1988,
-        16.0
-      ],
-      [
-        1989,
-        16.16
-      ],
-      [
-        1990,
-        16.23
-      ],
-      [
-        1991,
-        16.33
-      ],
-      [
-        1992,
-        17.78
-      ],
-      [
-        1993,
-        15.48
-      ],
-      [
-        1994,
-        17.97
-      ],
-      [
-        1995,
-        16.99
-      ],
-      [
-        1996,
-        15.51
-      ],
-      [
-        1997,
-        16.88
-      ],
-      [
-        1998,
-        16.15
-      ],
-      [
-        1999,
-        16.41
-      ],
-      [
-        2000,
-        16.29
-      ],
-      [
-        2001,
-        16.71
-      ],
-      [
-        2002,
-        17.5
-      ],
-      [
-        2003,
-        19.26
-      ],
-      [
-        2004,
-        16.32
-      ],
-      [
-        2005,
-        16.21
-      ],
-      [
-        2006,
-        17.42
-      ],
-      [
-        2007,
-        16.75
-      ],
-      [
-        2008,
-        17.23
-      ],
-      [
-        2009,
-        16.57
-      ],
-      [
-        2010,
-        17.36
-      ],
-      [
-        2011,
-        16.47
-      ],
-      [
-        2012,
-        16.74
-      ],
-      [
-        2013,
-        17.3
-      ],
-      [
-        2014,
-        16.6
-      ],
-      [
-        2015,
-        18.19
-      ],
-      [
-        2016,
-        17.55
-      ],
-      [
-        2017,
-        17.58
-      ],
-      [
-        2018,
-        19.06
-      ],
-      [
-        2019,
-        18.97
-      ],
-      [
-        2020,
-        17.81
-      ],
-      [
-        2021,
-        17.35
-      ],
-      [
-        2022,
-        18.98
-      ],
-      [
-        2023,
-        18.16
-      ],
-      [
-        2024,
-        18.29
-      ],
-      [
-        2025,
-        17.92
-      ],
-      [
-        2026,
-        19.05
-      ]
-    ],
-    "reihe_einheit": "Jahr",
-    "anmerkung": "wert = Mittel 1991–2020 (eigene Rechnung aus der Reihe)"
-  },
-  {
-    "id": "em-dwd-th-niederschlag-sommer-sd-1991-2020",
-    "groesse": "Standardabweichung des Sommerniederschlags (JJA) 1991–2020, Gebietsmittel Thüringen",
-    "wert": 53.1,
-    "einheit": "mm",
-    "bezugsjahr": "1991-2020",
-    "geltung": "Thüringen (Flächenmittel)",
-    "quelle": "dwd-2026-gebietsmittel-sommer",
-    "fundstelle": "regional_averages_rr_summer.txt, Spalte Thueringen",
-    "status": "schaetzung",
-    "anmerkung": "eigene Rechnung (Stichproben-Standardabweichung, 30 Jahre)"
-  },
-  {
-    "id": "em-dwd-th-temperatur-sommer-sd-1991-2020",
-    "groesse": "Standardabweichung der Sommertemperatur (JJA) 1991–2020, Gebietsmittel Thüringen",
-    "wert": 0.952,
-    "einheit": "K",
-    "bezugsjahr": "1991-2020",
-    "geltung": "Thüringen (Flächenmittel)",
-    "quelle": "dwd-2026-gebietsmittel-sommer",
-    "fundstelle": "regional_averages_tm_summer.txt, Spalte Thueringen",
-    "status": "schaetzung",
-    "anmerkung": "eigene Rechnung (Stichproben-Standardabweichung, 30 Jahre)"
-  },
-  {
-    "id": "em-hti-trockenjahre-1991-2020-th",
-    "groesse": "Anteil der Sommer mit Hitze-Trocken-Index ≥ 3 (Summe der standardisierten Abweichungen Niederschlag nach unten und Temperatur nach oben, Bezug 1991–2020)",
-    "wert": 0.1,
-    "einheit": "Anteil der Jahre",
-    "bezugsjahr": "1991-2020",
-    "geltung": "Thüringen (Flächenmittel)",
-    "quelle": "dwd-2026-gebietsmittel-sommer",
-    "fundstelle": "beide Sommerdateien, Spalte Thueringen",
-    "status": "schaetzung",
-    "anmerkung": "eigene Rechnung; Index ist eine Definition dieses Modells (siehe simulation/ereignisse/README.md); 1991–2020: 2003, 2018, 2019 (3 von 30 Jahren)"
-  },
-  {
-    "id": "em-hti-trockenjahre-1990-2026-th",
-    "groesse": "Anteil der Sommer mit Hitze-Trocken-Index ≥ 3 (Definition wie em-hti-trockenjahre-1991-2020-th)",
-    "wert": 0.1081,
-    "einheit": "Anteil der Jahre",
-    "bezugsjahr": "1990-2026",
-    "geltung": "Thüringen (Flächenmittel)",
-    "quelle": "dwd-2026-gebietsmittel-sommer",
-    "fundstelle": "beide Sommerdateien, Spalte Thueringen",
-    "status": "schaetzung",
-    "anmerkung": "eigene Rechnung; 2003, 2018, 2019, 2022 (4 von 37 Jahren)"
-  },
-  {
-    "id": "em-hti-mittel-2010-2017-th",
-    "groesse": "Mittlerer Hitze-Trocken-Index der Sommer 2010–2017",
-    "wert": 0.592,
-    "einheit": "Index",
-    "bezugsjahr": "2010-2017",
-    "geltung": "Thüringen (Flächenmittel)",
-    "quelle": "dwd-2026-gebietsmittel-sommer",
-    "fundstelle": "beide Sommerdateien, Spalte Thueringen",
-    "status": "schaetzung",
-    "anmerkung": "eigene Rechnung; Bezugszeitraum der Waldbrand-Spannenuntergrenze in rn-waldbrand-flaechenanteil-2010-2025-th"
-  },
-  {
-    "id": "em-hti-mittel-2018-2025-th",
-    "groesse": "Mittlerer Hitze-Trocken-Index der Sommer 2018–2025",
-    "wert": 2.13,
-    "einheit": "Index",
-    "bezugsjahr": "2018-2025",
-    "geltung": "Thüringen (Flächenmittel)",
-    "quelle": "dwd-2026-gebietsmittel-sommer",
-    "fundstelle": "beide Sommerdateien, Spalte Thueringen",
-    "status": "schaetzung",
-    "anmerkung": "eigene Rechnung; Bezugszeitraum der Waldbrand-Spannenobergrenze"
-  },
-  {
-    "id": "em-grosssturm-haeufigkeit-1946-2025-th",
-    "groesse": "Häufigkeit großer Stürme mit rund 1 Mio. fm Schadholz oder mehr (ohne Schneebruch)",
-    "wert": 0.05,
-    "spanne": [
-      0.0375,
-      0.05
-    ],
-    "einheit": "Ereignisse/a",
-    "bezugsjahr": "1946-2025",
-    "geltung": "Thüringen",
-    "quelle": "arenhoevel-2017-fichte-thueringen",
-    "fundstelle": "S. 83, Tab. 2; Friederike aus thueringenforst-2022-waldschutzinfo-sturm, S. 2",
-    "status": "schaetzung",
-    "anmerkung": "eigene Rechnung aus rn-grossschaden-haeufigkeit-1946-2025-th ohne die Schneebrüche 1980 und 1981: 1946–49, 1990, 2007 und Friederike 2018 (0,925 Mio. fm) = 4 in 80 Jahren; ohne Friederike 3 (0,0375/a). Alle vier Stürme lagen im Winter (Januar bis Februar)."
-  },
-  {
-    "id": "em-grossschnee-haeufigkeit-1946-2025-th",
-    "groesse": "Häufigkeit großer Schneebruchereignisse mit mindestens rund 1 Mio. fm Schadholz",
-    "wert": 0.025,
-    "einheit": "Ereignisse/a",
-    "bezugsjahr": "1946-2025",
-    "geltung": "Thüringen",
-    "quelle": "arenhoevel-2017-fichte-thueringen",
-    "fundstelle": "S. 83, Tab. 2",
-    "status": "schaetzung",
-    "anmerkung": "eigene Rechnung; April 1980 (1,5 Mio. fm) und Dezember 1981 (5 Mio. fm) = 2 in 80 Jahren; steht so auch in der Anmerkung von rn-grossschaden-haeufigkeit-1946-2025-th"
-  },
-  {
-    "id": "em-kyrill-schadholz-je-ha-schadflaeche-th",
-    "groesse": "Schadholz je ha geschädigter Fläche, Sturm Kyrill 2007",
-    "wert": 273,
-    "einheit": "fm/ha",
-    "bezugsjahr": 2007,
-    "geltung": "Thüringen",
-    "quelle": "tiebel-2017-strukturelemente-samenausbreitung",
-    "fundstelle": "S. 1 der Manuskriptfassung (3 Mio. fm auf 11.000 ha)",
-    "status": "schaetzung",
-    "anmerkung": "eigene Rechnung 3.000.000 fm ÷ 11.000 ha = 273 fm/ha; mit 2,5 Mio. fm (umstritten, sturm-2007-kyrill-schadholz-th) 227 fm/ha"
-  },
-  {
-    "id": "em-fichtenvorrat-th-2022",
-    "groesse": "Vorrat der Holzartengruppe Fichte in Thüringen (Größenordnung)",
-    "wert": 71.7,
-    "einheit": "Mio. m³",
-    "bezugsjahr": 2022,
-    "geltung": "Thüringen",
-    "quelle": "arenhoevel-2017-fichte-thueringen",
-    "fundstelle": "S. 82 (384 Vfm/ha); Fläche 186.707 ha aus rn-flaeche-fichtengruppe-2022-th",
-    "status": "schaetzung",
-    "anmerkung": "eigene Rechnung 186.707 ha × 384 Vfm/ha; der Hektarvorrat stammt aus der Zeit vor der Kalamität und überschätzt den Vorrat 2022 vermutlich; Vfm mit Rinde"
-  },
-  {
-    "id": "em-buchdrucker-befall-endemisch-anteil-th",
-    "groesse": "Stehender Buchdrucker-Befall eines ruhigen Jahres (2002) als Anteil am Fichtenvorrat",
-    "wert": 9.5e-05,
-    "einheit": "Anteil/a",
-    "bezugsjahr": 2002,
-    "geltung": "Thüringen",
-    "quelle": "thueringenforst-2026-waldschutzinfo-buchdrucker",
-    "fundstelle": "S. 4 (6.800 Fm im Borkenkäferjahr 2002)",
-    "status": "schaetzung",
-    "anmerkung": "eigene Rechnung 6.800 Fm ÷ (186.707 ha × 384 Vfm/ha); Nenner wie em-fichtenvorrat-th-2022"
-  },
-  {
-    "id": "em-nadelholzanteil-holzboden-th",
-    "groesse": "Anteil Nadelholz (Fichte, Tanne, Douglasie, sonstiges Nadelholz, Kiefer, Lärche) am begehbaren Holzboden",
-    "wert": 53.1,
-    "einheit": "%",
-    "bezugsjahr": 2022,
-    "geltung": "Thüringen",
-    "quelle": "ffk-gotha-2024-bwi4-thueringen",
-    "fundstelle": "S. 2–4 (Baumartenanteile BWI 4)",
-    "status": "schaetzung",
-    "anmerkung": "eigene Rechnung 35,4 % + 17,7 % (siehe ausfallraten-fuer-die-simulation, Abschnitt Grundlagen)"
-  },
-  {
-    "id": "em-waldbrand-nadelholzanteil-flaeche-2025-th",
-    "groesse": "Anteil Nadelholz an der Waldbrandfläche",
-    "wert": 98.3,
-    "einheit": "%",
-    "bezugsjahr": 2025,
-    "geltung": "Thüringen",
-    "quelle": "thueringenforst-2026-waldschutzinfo-waldbrand",
-    "fundstelle": "Seite 4",
-    "status": "belegt",
-    "anmerkung": "steht im Eintrag waldbrand.md und in der Anmerkung von wt-waldbrand-2025-flaeche; ein Jahr, von einem Einzelbrand (82,5 ha) geprägt"
-  },
-  {
-    "id": "em-kalamitaet-insektenholz-2018-2025-summe-th",
-    "groesse": "Summe Buchdrucker-Befall 2018–2019 (Meldewesen) und Insekten-Schadholz 2020–2025 (Einschlagsstatistik)",
-    "wert": 23.03,
-    "einheit": "Mio. m³",
-    "bezugsjahr": "2018-2025",
-    "geltung": "Thüringen",
-    "quelle": "tls-2026-schadholz-ursachen",
-    "fundstelle": "Tabelle NT000542 (2020–2025); 2018 und 2019 aus buchdrucker-befall-2018-th und buchdrucker-befall-2019-th (Mitte der Spanne 2,2 Mio. Fm)",
-    "status": "schaetzung",
-    "anmerkung": "eigene Rechnung 0,704 + 2,2 + 2,867 + 3,268 + 3,188 + 5,301 + 4,269 + 1,230; mischt Befallsmeldung (Fm) und Einschlag (m³ o. R.); nur als Vergleichswert der Größenordnung"
-  },
-  {
-    "id": "em-kyrill-fichtenanteil-schadholz-th",
-    "groesse": "Anteil der Fichte am Schadholz des Sturms Kyrill",
-    "wert": 88.5,
-    "einheit": "%",
-    "bezugsjahr": 2007,
-    "geltung": "Thüringen",
-    "quelle": "arenhoevel-2017-fichte-thueringen",
-    "fundstelle": "S. 83, Tab. 2",
-    "status": "belegt",
-    "anmerkung": "steht im Eintrag sturm-schneebruch.md; Vivian/Wiebke 1990: 83 % Fichte (gleiche Tabelle)"
-  },
-  {
-    "id": "em-holzboden-th",
-    "groesse": "Holzbodenfläche",
-    "wert": 534416,
-    "einheit": "ha",
-    "bezugsjahr": 2022,
-    "geltung": "Thüringen",
-    "quelle": "ffk-gotha-2024-bwi4-thueringen",
-    "fundstelle": "S. 2",
-    "status": "belegt",
-    "anmerkung": "im Eintrag ausfallraten-fuer-die-simulation als Nenner genannt; begehbarer Holzboden 527.420 ha"
-  },
-  {
-    "id": "em-trockenheit-je-ha-buche-slh-reihe-th",
-    "groesse": "Trockenheits-Schadholz je ha Buche/sonstiges Laubholz, Jahreswerte",
-    "wert": 0.69,
-    "spanne": [
-      0.05,
-      1.43
-    ],
-    "einheit": "m³ o. R./(ha·a)",
-    "bezugsjahr": 2025,
-    "geltung": "Thüringen",
-    "quelle": "tls-2026-schadholz-ursachen",
-    "fundstelle": "Tabelle NT000542, Jahresansichten 2020–2025; Nenner rn-flaeche-buche-slh-2022-th",
-    "status": "schaetzung",
-    "reihe": [
-      [
-        2020,
-        1.43
-      ],
-      [
-        2021,
-        0.85
-      ],
-      [
-        2022,
-        0.69
-      ],
-      [
-        2023,
-        0.99
-      ],
-      [
-        2024,
-        0.1
-      ],
-      [
-        2025,
-        0.05
-      ]
-    ],
-    "anmerkung": "eigene Rechnung, Jahreswerte aus rn-trockenheit-je-ha-buche-slh-2020-2025-th als Reihe; wert = Mittel"
-  }
+ {
+  "id": "em-dwd-th-niederschlag-sommer-reihe",
+  "groesse": "Niederschlag im Sommer (Juni–August), Gebietsmittel Thüringen, Jahresreihe",
+  "wert": 216.8,
+  "einheit": "mm",
+  "bezugsjahr": "1961-2026",
+  "geltung": "Thüringen (Flächenmittel)",
+  "quelle": "dwd-2026-gebietsmittel-sommer",
+  "fundstelle": "regional_averages_rr_summer.txt, Spalte Thueringen (Datei erstellt 2026-09-02)",
+  "status": "belegt",
+  "reihe": [
+   [
+    1961,
+    225.0
+   ],
+   [
+    1962,
+    161.9
+   ],
+   [
+    1963,
+    266.3
+   ],
+   [
+    1964,
+    132.6
+   ],
+   [
+    1965,
+    233.1
+   ],
+   [
+    1966,
+    290.7
+   ],
+   [
+    1967,
+    193.9
+   ],
+   [
+    1968,
+    227.7
+   ],
+   [
+    1969,
+    253.7
+   ],
+   [
+    1970,
+    236.3
+   ],
+   [
+    1971,
+    179.2
+   ],
+   [
+    1972,
+    301.0
+   ],
+   [
+    1973,
+    168.5
+   ],
+   [
+    1974,
+    248.3
+   ],
+   [
+    1975,
+    205.1
+   ],
+   [
+    1976,
+    110.8
+   ],
+   [
+    1977,
+    288.1
+   ],
+   [
+    1978,
+    193.9
+   ],
+   [
+    1979,
+    191.8
+   ],
+   [
+    1980,
+    254.3
+   ],
+   [
+    1981,
+    265.1
+   ],
+   [
+    1982,
+    124.4
+   ],
+   [
+    1983,
+    149.2
+   ],
+   [
+    1984,
+    213.2
+   ],
+   [
+    1985,
+    218.5
+   ],
+   [
+    1986,
+    197.3
+   ],
+   [
+    1987,
+    272.2
+   ],
+   [
+    1988,
+    148.0
+   ],
+   [
+    1989,
+    161.5
+   ],
+   [
+    1990,
+    195.6
+   ],
+   [
+    1991,
+    154.2
+   ],
+   [
+    1992,
+    275.6
+   ],
+   [
+    1993,
+    246.5
+   ],
+   [
+    1994,
+    220.9
+   ],
+   [
+    1995,
+    228.2
+   ],
+   [
+    1996,
+    234.1
+   ],
+   [
+    1997,
+    233.1
+   ],
+   [
+    1998,
+    202.5
+   ],
+   [
+    1999,
+    237.2
+   ],
+   [
+    2000,
+    203.1
+   ],
+   [
+    2001,
+    204.8
+   ],
+   [
+    2002,
+    236.2
+   ],
+   [
+    2003,
+    122.7
+   ],
+   [
+    2004,
+    233.2
+   ],
+   [
+    2005,
+    203.4
+   ],
+   [
+    2006,
+    202.1
+   ],
+   [
+    2007,
+    312.9
+   ],
+   [
+    2008,
+    174.9
+   ],
+   [
+    2009,
+    203.2
+   ],
+   [
+    2010,
+    282.1
+   ],
+   [
+    2011,
+    254.3
+   ],
+   [
+    2012,
+    249.1
+   ],
+   [
+    2013,
+    151.3
+   ],
+   [
+    2014,
+    276.3
+   ],
+   [
+    2015,
+    199.4
+   ],
+   [
+    2016,
+    182.7
+   ],
+   [
+    2017,
+    324.1
+   ],
+   [
+    2018,
+    86.8
+   ],
+   [
+    2019,
+    138.0
+   ],
+   [
+    2020,
+    231.9
+   ],
+   [
+    2021,
+    309.0
+   ],
+   [
+    2022,
+    98.0
+   ],
+   [
+    2023,
+    258.3
+   ],
+   [
+    2024,
+    218.9
+   ],
+   [
+    2025,
+    176.9
+   ],
+   [
+    2026,
+    175.0
+   ]
+  ],
+  "reihe_einheit": "Jahr",
+  "anmerkung": "wert = Mittel 1991–2020 (eigene Rechnung aus der Reihe); 2018: 86,8 mm, gleich niederschlag-sommer-2018-th"
+ },
+ {
+  "id": "em-dwd-th-temperatur-sommer-reihe",
+  "groesse": "Lufttemperatur im Sommer (Juni–August), Gebietsmittel Thüringen, Jahresreihe",
+  "wert": 17.11,
+  "einheit": "°C",
+  "bezugsjahr": "1961-2026",
+  "geltung": "Thüringen (Flächenmittel)",
+  "quelle": "dwd-2026-gebietsmittel-sommer",
+  "fundstelle": "regional_averages_tm_summer.txt, Spalte Thueringen (Datei erstellt 2026-09-02)",
+  "status": "belegt",
+  "reihe": [
+   [
+    1961,
+    15.09
+   ],
+   [
+    1962,
+    14.49
+   ],
+   [
+    1963,
+    16.06
+   ],
+   [
+    1964,
+    16.84
+   ],
+   [
+    1965,
+    14.73
+   ],
+   [
+    1966,
+    15.54
+   ],
+   [
+    1967,
+    16.15
+   ],
+   [
+    1968,
+    15.76
+   ],
+   [
+    1969,
+    16.23
+   ],
+   [
+    1970,
+    16.11
+   ],
+   [
+    1971,
+    16.18
+   ],
+   [
+    1972,
+    15.42
+   ],
+   [
+    1973,
+    16.43
+   ],
+   [
+    1974,
+    14.82
+   ],
+   [
+    1975,
+    16.77
+   ],
+   [
+    1976,
+    17.17
+   ],
+   [
+    1977,
+    15.43
+   ],
+   [
+    1978,
+    14.49
+   ],
+   [
+    1979,
+    15.32
+   ],
+   [
+    1980,
+    14.86
+   ],
+   [
+    1981,
+    15.47
+   ],
+   [
+    1982,
+    17.28
+   ],
+   [
+    1983,
+    17.74
+   ],
+   [
+    1984,
+    14.85
+   ],
+   [
+    1985,
+    14.99
+   ],
+   [
+    1986,
+    15.84
+   ],
+   [
+    1987,
+    14.91
+   ],
+   [
+    1988,
+    16.0
+   ],
+   [
+    1989,
+    16.16
+   ],
+   [
+    1990,
+    16.23
+   ],
+   [
+    1991,
+    16.33
+   ],
+   [
+    1992,
+    17.78
+   ],
+   [
+    1993,
+    15.48
+   ],
+   [
+    1994,
+    17.97
+   ],
+   [
+    1995,
+    16.99
+   ],
+   [
+    1996,
+    15.51
+   ],
+   [
+    1997,
+    16.88
+   ],
+   [
+    1998,
+    16.15
+   ],
+   [
+    1999,
+    16.41
+   ],
+   [
+    2000,
+    16.29
+   ],
+   [
+    2001,
+    16.71
+   ],
+   [
+    2002,
+    17.5
+   ],
+   [
+    2003,
+    19.26
+   ],
+   [
+    2004,
+    16.32
+   ],
+   [
+    2005,
+    16.21
+   ],
+   [
+    2006,
+    17.42
+   ],
+   [
+    2007,
+    16.75
+   ],
+   [
+    2008,
+    17.23
+   ],
+   [
+    2009,
+    16.57
+   ],
+   [
+    2010,
+    17.36
+   ],
+   [
+    2011,
+    16.47
+   ],
+   [
+    2012,
+    16.74
+   ],
+   [
+    2013,
+    17.3
+   ],
+   [
+    2014,
+    16.6
+   ],
+   [
+    2015,
+    18.19
+   ],
+   [
+    2016,
+    17.55
+   ],
+   [
+    2017,
+    17.58
+   ],
+   [
+    2018,
+    19.06
+   ],
+   [
+    2019,
+    18.97
+   ],
+   [
+    2020,
+    17.81
+   ],
+   [
+    2021,
+    17.35
+   ],
+   [
+    2022,
+    18.98
+   ],
+   [
+    2023,
+    18.16
+   ],
+   [
+    2024,
+    18.29
+   ],
+   [
+    2025,
+    17.92
+   ],
+   [
+    2026,
+    19.05
+   ]
+  ],
+  "reihe_einheit": "Jahr",
+  "anmerkung": "wert = Mittel 1991–2020 (eigene Rechnung aus der Reihe)"
+ },
+ {
+  "id": "em-dwd-th-niederschlag-sommer-sd-1991-2020",
+  "groesse": "Standardabweichung des Sommerniederschlags (JJA) 1991–2020, Gebietsmittel Thüringen",
+  "wert": 53.1,
+  "einheit": "mm",
+  "bezugsjahr": "1991-2020",
+  "geltung": "Thüringen (Flächenmittel)",
+  "quelle": "dwd-2026-gebietsmittel-sommer",
+  "fundstelle": "regional_averages_rr_summer.txt, Spalte Thueringen",
+  "status": "schaetzung",
+  "anmerkung": "eigene Rechnung (Stichproben-Standardabweichung, 30 Jahre)"
+ },
+ {
+  "id": "em-dwd-th-temperatur-sommer-sd-1991-2020",
+  "groesse": "Standardabweichung der Sommertemperatur (JJA) 1991–2020, Gebietsmittel Thüringen",
+  "wert": 0.952,
+  "einheit": "K",
+  "bezugsjahr": "1991-2020",
+  "geltung": "Thüringen (Flächenmittel)",
+  "quelle": "dwd-2026-gebietsmittel-sommer",
+  "fundstelle": "regional_averages_tm_summer.txt, Spalte Thueringen",
+  "status": "schaetzung",
+  "anmerkung": "eigene Rechnung (Stichproben-Standardabweichung, 30 Jahre)"
+ },
+ {
+  "id": "em-hti-trockenjahre-1991-2020-th",
+  "groesse": "Anteil der Sommer mit Hitze-Trocken-Index ≥ 3 (Summe der standardisierten Abweichungen Niederschlag nach unten und Temperatur nach oben, Bezug 1991–2020)",
+  "wert": 0.1,
+  "einheit": "Anteil der Jahre",
+  "bezugsjahr": "1991-2020",
+  "geltung": "Thüringen (Flächenmittel)",
+  "quelle": "dwd-2026-gebietsmittel-sommer",
+  "fundstelle": "beide Sommerdateien, Spalte Thueringen",
+  "status": "schaetzung",
+  "anmerkung": "eigene Rechnung; Index ist eine Definition dieses Modells (siehe simulation/ereignisse/README.md); 1991–2020: 2003, 2018, 2019 (3 von 30 Jahren)"
+ },
+ {
+  "id": "em-hti-trockenjahre-1990-2026-th",
+  "groesse": "Anteil der Sommer mit Hitze-Trocken-Index ≥ 3 (Definition wie em-hti-trockenjahre-1991-2020-th)",
+  "wert": 0.1081,
+  "einheit": "Anteil der Jahre",
+  "bezugsjahr": "1990-2026",
+  "geltung": "Thüringen (Flächenmittel)",
+  "quelle": "dwd-2026-gebietsmittel-sommer",
+  "fundstelle": "beide Sommerdateien, Spalte Thueringen",
+  "status": "schaetzung",
+  "anmerkung": "eigene Rechnung; 2003, 2018, 2019, 2022 (4 von 37 Jahren)"
+ },
+ {
+  "id": "em-hti-mittel-2010-2017-th",
+  "groesse": "Mittlerer Hitze-Trocken-Index der Sommer 2010–2017",
+  "wert": 0.592,
+  "einheit": "Index",
+  "bezugsjahr": "2010-2017",
+  "geltung": "Thüringen (Flächenmittel)",
+  "quelle": "dwd-2026-gebietsmittel-sommer",
+  "fundstelle": "beide Sommerdateien, Spalte Thueringen",
+  "status": "schaetzung",
+  "anmerkung": "eigene Rechnung; Bezugszeitraum der Waldbrand-Spannenuntergrenze in rn-waldbrand-flaechenanteil-2010-2025-th"
+ },
+ {
+  "id": "em-hti-mittel-2018-2025-th",
+  "groesse": "Mittlerer Hitze-Trocken-Index der Sommer 2018–2025",
+  "wert": 2.13,
+  "einheit": "Index",
+  "bezugsjahr": "2018-2025",
+  "geltung": "Thüringen (Flächenmittel)",
+  "quelle": "dwd-2026-gebietsmittel-sommer",
+  "fundstelle": "beide Sommerdateien, Spalte Thueringen",
+  "status": "schaetzung",
+  "anmerkung": "eigene Rechnung; Bezugszeitraum der Waldbrand-Spannenobergrenze"
+ },
+ {
+  "id": "em-grosssturm-haeufigkeit-1946-2025-th",
+  "groesse": "Häufigkeit großer Stürme mit rund 1 Mio. fm Schadholz oder mehr (ohne Schneebruch)",
+  "wert": 0.05,
+  "spanne": [
+   0.0375,
+   0.05
+  ],
+  "einheit": "Ereignisse/a",
+  "bezugsjahr": "1946-2025",
+  "geltung": "Thüringen",
+  "quelle": "arenhoevel-2017-fichte-thueringen",
+  "fundstelle": "S. 83, Tab. 2; Friederike aus thueringenforst-2022-waldschutzinfo-sturm, S. 2",
+  "status": "schaetzung",
+  "anmerkung": "eigene Rechnung aus rn-grossschaden-haeufigkeit-1946-2025-th ohne die Schneebrüche 1980 und 1981: 1946–49, 1990, 2007 und Friederike 2018 (0,925 Mio. fm) = 4 in 80 Jahren; ohne Friederike 3 (0,0375/a). Alle vier Stürme lagen im Winter (Januar bis Februar)."
+ },
+ {
+  "id": "em-grossschnee-haeufigkeit-1946-2025-th",
+  "groesse": "Häufigkeit großer Schneebruchereignisse mit mindestens rund 1 Mio. fm Schadholz",
+  "wert": 0.025,
+  "einheit": "Ereignisse/a",
+  "bezugsjahr": "1946-2025",
+  "geltung": "Thüringen",
+  "quelle": "arenhoevel-2017-fichte-thueringen",
+  "fundstelle": "S. 83, Tab. 2",
+  "status": "schaetzung",
+  "anmerkung": "eigene Rechnung; April 1980 (1,5 Mio. fm) und Dezember 1981 (5 Mio. fm) = 2 in 80 Jahren; steht so auch in der Anmerkung von rn-grossschaden-haeufigkeit-1946-2025-th"
+ },
+ {
+  "id": "em-kyrill-schadholz-je-ha-schadflaeche-th",
+  "groesse": "Schadholz je ha geschädigter Fläche, Sturm Kyrill 2007",
+  "wert": 273,
+  "einheit": "fm/ha",
+  "bezugsjahr": 2007,
+  "geltung": "Thüringen",
+  "quelle": "tiebel-2017-strukturelemente-samenausbreitung",
+  "fundstelle": "S. 1 der Manuskriptfassung (3 Mio. fm auf 11.000 ha)",
+  "status": "schaetzung",
+  "anmerkung": "eigene Rechnung 3.000.000 fm ÷ 11.000 ha = 273 fm/ha; mit 2,5 Mio. fm (umstritten, sturm-2007-kyrill-schadholz-th) 227 fm/ha"
+ },
+ {
+  "id": "em-fichtenvorrat-th-2022",
+  "groesse": "Vorrat der Holzartengruppe Fichte in Thüringen (Größenordnung)",
+  "wert": 71.7,
+  "einheit": "Mio. m³",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen",
+  "quelle": "arenhoevel-2017-fichte-thueringen",
+  "fundstelle": "S. 82 (384 Vfm/ha); Fläche 186.707 ha aus rn-flaeche-fichtengruppe-2022-th",
+  "status": "schaetzung",
+  "anmerkung": "eigene Rechnung 186.707 ha × 384 Vfm/ha; der Hektarvorrat stammt aus der Zeit vor der Kalamität und überschätzt den Vorrat 2022 vermutlich; Vfm mit Rinde"
+ },
+ {
+  "id": "em-buchdrucker-befall-endemisch-anteil-th",
+  "groesse": "Stehender Buchdrucker-Befall eines ruhigen Jahres (2002) als Anteil am Fichtenvorrat",
+  "wert": 9.5e-05,
+  "einheit": "Anteil/a",
+  "bezugsjahr": 2002,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2026-waldschutzinfo-buchdrucker",
+  "fundstelle": "S. 4 (6.800 Fm im Borkenkäferjahr 2002)",
+  "status": "schaetzung",
+  "anmerkung": "eigene Rechnung 6.800 Fm ÷ (186.707 ha × 384 Vfm/ha); Nenner wie em-fichtenvorrat-th-2022"
+ },
+ {
+  "id": "em-nadelholzanteil-holzboden-th",
+  "groesse": "Anteil Nadelholz (Fichte, Tanne, Douglasie, sonstiges Nadelholz, Kiefer, Lärche) am begehbaren Holzboden",
+  "wert": 53.1,
+  "einheit": "%",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen",
+  "quelle": "ffk-gotha-2024-bwi4-thueringen",
+  "fundstelle": "S. 2–4 (Baumartenanteile BWI 4)",
+  "status": "schaetzung",
+  "anmerkung": "eigene Rechnung 35,4 % + 17,7 % (siehe ausfallraten-fuer-die-simulation, Abschnitt Grundlagen)"
+ },
+ {
+  "id": "em-waldbrand-nadelholzanteil-flaeche-2025-th",
+  "groesse": "Anteil Nadelholz an der Waldbrandfläche",
+  "wert": 98.3,
+  "einheit": "%",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2026-waldschutzinfo-waldbrand",
+  "fundstelle": "Seite 4",
+  "status": "belegt",
+  "anmerkung": "steht im Eintrag waldbrand.md und in der Anmerkung von wt-waldbrand-2025-flaeche; ein Jahr, von einem Einzelbrand (82,5 ha) geprägt"
+ },
+ {
+  "id": "em-kalamitaet-insektenholz-2018-2025-summe-th",
+  "groesse": "Summe Buchdrucker-Befall 2018–2019 (Meldewesen) und Insekten-Schadholz 2020–2025 (Einschlagsstatistik)",
+  "wert": 23.03,
+  "einheit": "Mio. m³",
+  "bezugsjahr": "2018-2025",
+  "geltung": "Thüringen",
+  "quelle": "tls-2026-schadholz-ursachen",
+  "fundstelle": "Tabelle NT000542 (2020–2025); 2018 und 2019 aus buchdrucker-befall-2018-th und buchdrucker-befall-2019-th (Mitte der Spanne 2,2 Mio. Fm)",
+  "status": "schaetzung",
+  "anmerkung": "eigene Rechnung 0,704 + 2,2 + 2,867 + 3,268 + 3,188 + 5,301 + 4,269 + 1,230; mischt Befallsmeldung (Fm) und Einschlag (m³ o. R.); nur als Vergleichswert der Größenordnung"
+ },
+ {
+  "id": "em-kyrill-fichtenanteil-schadholz-th",
+  "groesse": "Anteil der Fichte am Schadholz des Sturms Kyrill",
+  "wert": 88.5,
+  "einheit": "%",
+  "bezugsjahr": 2007,
+  "geltung": "Thüringen",
+  "quelle": "arenhoevel-2017-fichte-thueringen",
+  "fundstelle": "S. 83, Tab. 2",
+  "status": "belegt",
+  "anmerkung": "steht im Eintrag sturm-schneebruch.md; Vivian/Wiebke 1990: 83 % Fichte (gleiche Tabelle)"
+ },
+ {
+  "id": "em-holzboden-th",
+  "groesse": "Holzbodenfläche",
+  "wert": 534416,
+  "einheit": "ha",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen",
+  "quelle": "ffk-gotha-2024-bwi4-thueringen",
+  "fundstelle": "S. 2",
+  "status": "belegt",
+  "anmerkung": "im Eintrag ausfallraten-fuer-die-simulation als Nenner genannt; begehbarer Holzboden 527.420 ha"
+ },
+ {
+  "id": "em-trockenheit-je-ha-buche-slh-reihe-th",
+  "groesse": "Trockenheits-Schadholz je ha Buche/sonstiges Laubholz, Jahreswerte",
+  "wert": 0.69,
+  "spanne": [
+   0.05,
+   1.43
+  ],
+  "einheit": "m³ o. R./(ha·a)",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen",
+  "quelle": "tls-2026-schadholz-ursachen",
+  "fundstelle": "Tabelle NT000542, Jahresansichten 2020–2025; Nenner rn-flaeche-buche-slh-2022-th",
+  "status": "schaetzung",
+  "reihe": [
+   [
+    2020,
+    1.43
+   ],
+   [
+    2021,
+    0.85
+   ],
+   [
+    2022,
+    0.69
+   ],
+   [
+    2023,
+    0.99
+   ],
+   [
+    2024,
+    0.1
+   ],
+   [
+    2025,
+    0.05
+   ]
+  ],
+  "anmerkung": "eigene Rechnung, Jahreswerte aus rn-trockenheit-je-ha-buche-slh-2020-2025-th als Reihe; wert = Mittel"
+ },
+ {
+  "id": "em-buchdrucker-stehendbefall-reihe-th",
+  "groesse": "Buchdrucker-Stehendbefall im Gesamtwald, Jahresreihe (nur Jahre mit ablesbarer Säule)",
+  "wert": 3.43,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": "1976-2024",
+  "geltung": "Thüringen, Gesamtwald (alle Eigentumsarten), Kalenderjahr",
+  "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+  "fundstelle": "Abb. 39, PDF-S. 43",
+  "status": "schaetzung",
+  "reihe": [
+   [
+    1976,
+    0.063
+   ],
+   [
+    1977,
+    0.041
+   ],
+   [
+    1983,
+    0.136
+   ],
+   [
+    1984,
+    0.058
+   ],
+   [
+    1986,
+    0.05
+   ],
+   [
+    1987,
+    0.037
+   ],
+   [
+    1988,
+    0.015
+   ],
+   [
+    1992,
+    0.11
+   ],
+   [
+    1993,
+    0.063
+   ],
+   [
+    1994,
+    0.054
+   ],
+   [
+    1995,
+    0.05
+   ],
+   [
+    1996,
+    0.037
+   ],
+   [
+    1997,
+    0.015
+   ],
+   [
+    1998,
+    0.032
+   ],
+   [
+    1999,
+    0.019
+   ],
+   [
+    2000,
+    0.015
+   ],
+   [
+    2001,
+    0.006
+   ],
+   [
+    2002,
+    0.006
+   ],
+   [
+    2003,
+    0.33
+   ],
+   [
+    2004,
+    0.3
+   ],
+   [
+    2005,
+    0.119
+   ],
+   [
+    2006,
+    0.223
+   ],
+   [
+    2007,
+    0.141
+   ],
+   [
+    2008,
+    0.374
+   ],
+   [
+    2009,
+    0.18
+   ],
+   [
+    2010,
+    0.032
+   ],
+   [
+    2011,
+    0.015
+   ],
+   [
+    2012,
+    0.032
+   ],
+   [
+    2013,
+    0.102
+   ],
+   [
+    2014,
+    0.097
+   ],
+   [
+    2015,
+    0.063
+   ],
+   [
+    2016,
+    0.08
+   ],
+   [
+    2017,
+    0.119
+   ],
+   [
+    2018,
+    0.707
+   ],
+   [
+    2019,
+    2.12
+   ],
+   [
+    2020,
+    3.55
+   ],
+   [
+    2021,
+    3.51
+   ],
+   [
+    2022,
+    3.87
+   ],
+   [
+    2023,
+    5.92
+   ],
+   [
+    2024,
+    3.43
+   ]
+  ],
+  "reihe_einheit": "Jahr",
+  "anmerkung": "aus Grafik abgelesen, ± Ableseunsicherheit (etwa ±0,01–0,02 Mio. Fm je Säule); wert = 2024. Die Grafik zeigt keine Säule für 2025. 2003 widerspricht buchdrucker-befall-2003-th (473.400 Fm), siehe em-buchdrucker-befall-2003-grafik-th. Nach Kyrill (Januar 2007) steigt der Befall erst 2008 deutlich (0,14 → 0,37)."
+ },
+ {
+  "id": "em-buchdrucker-befall-2003-grafik-th",
+  "groesse": "Buchdrucker-Stehendbefall 2003 nach der Langzeitgrafik",
+  "wert": 0.33,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": "2003",
+  "geltung": "Thüringen, Gesamtwald",
+  "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+  "fundstelle": "Abb. 39, PDF-S. 43",
+  "status": "umstritten",
+  "anmerkung": "aus Grafik abgelesen, ± Ableseunsicherheit (± 0,02 Mio. Fm). Widerspricht buchdrucker-befall-2003-th (473.400 Fm, Waldschutzinformation 2026, S. 4); die Ursache (anderer Stichtag oder anderer Umfang) ist nicht geklärt. Die Kalibrierung nutzt 2003 deshalb nicht als harten Zielwert."
+ },
+ {
+  "id": "em-buchdrucker-befall-2015-jun-dez-th",
+  "groesse": "Buchdrucker-Stehendbefall Juni–Dezember 2015",
+  "wert": 54400,
+  "einheit": "fm",
+  "bezugsjahr": "2015",
+  "geltung": "Thüringen, vermutlich Gesamtwald (Bezug im Bericht nicht ausdrücklich)",
+  "quelle": "thueringenforst-2016-geschaeftsbericht-2015",
+  "fundstelle": "PDF-S. 71",
+  "status": "belegt"
+ },
+ {
+  "id": "em-buchdrucker-befall-2016-th",
+  "groesse": "Buchdrucker-Stehendbefall 2016",
+  "wert": 80000,
+  "einheit": "fm",
+  "bezugsjahr": "2016",
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2018-geschaeftsbericht-2017",
+  "fundstelle": "PDF-S. 18",
+  "status": "belegt",
+  "anmerkung": "Vorjahreswert im Geschäftsbericht 2017."
+ },
+ {
+  "id": "em-buchdrucker-befall-2017-th",
+  "groesse": "Buchdrucker-Stehendbefall 2017",
+  "wert": 120000,
+  "einheit": "fm",
+  "bezugsjahr": "2017",
+  "geltung": "Thüringen; Schwerpunkt Osten und Südosten",
+  "quelle": "thueringenforst-2018-geschaeftsbericht-2017",
+  "fundstelle": "PDF-S. 18",
+  "status": "belegt"
+ },
+ {
+  "id": "em-borkenkaefer-fichte-schadholz-reihe-th",
+  "groesse": "Schadholz durch Borkenkäfer an Fichte (Buchdrucker und Kupferstecher), Jahresreihe",
+  "wert": 3532493,
+  "einheit": "Fm",
+  "bezugsjahr": "2018-2021",
+  "geltung": "Thüringen, Gesamtwald; Stand 17.01.2022",
+  "quelle": "thueringenforst-2022-geschaeftsbericht-2021",
+  "fundstelle": "Tab. 1, PDF-S. 11",
+  "status": "belegt",
+  "reihe": [
+   [
+    2018,
+    795789
+   ],
+   [
+    2019,
+    2300139
+   ],
+   [
+    2020,
+    3606571
+   ],
+   [
+    2021,
+    3532493
+   ]
+  ],
+  "reihe_einheit": "Jahr",
+  "anmerkung": "wert = 2021. Schließt den Kupferstecher ein und liegt deshalb über den reinen Buchdruckerwerten (2018: 711.456 Fm, 2019: 2.104.143 Fm nach dem Geschäftsbericht 2019)."
+ },
+ {
+  "id": "em-buchdrucker-befall-2018-gb-th",
+  "groesse": "Buchdrucker-Befall 2018 (ohne Kupferstecher)",
+  "wert": 711456,
+  "einheit": "Fm",
+  "bezugsjahr": "2018",
+  "geltung": "Thüringen, Gesamtwald",
+  "quelle": "thueringenforst-2020-geschaeftsbericht-2019",
+  "fundstelle": "Tabelle PDF-S. 11",
+  "status": "belegt",
+  "anmerkung": "Kupferstecher 2018: 84.333 Fm. Passt zu buchdrucker-befall-2018-th (704.000 fm, früherer Stand)."
+ },
+ {
+  "id": "em-buchdrucker-befall-2019-gb-th",
+  "groesse": "Buchdrucker-Befall 2019 (ohne Kupferstecher)",
+  "wert": 2104143,
+  "einheit": "Fm",
+  "bezugsjahr": "2019",
+  "geltung": "Thüringen, Gesamtwald",
+  "quelle": "thueringenforst-2020-geschaeftsbericht-2019",
+  "fundstelle": "Tabelle PDF-S. 11",
+  "status": "belegt",
+  "anmerkung": "Kupferstecher 2019: 176.194 Fm. Erklärt die Spanne 2,1–2,3 Mio. in buchdrucker-befall-2019-th: 2,1 Mio. Buchdrucker allein, 2,3 Mio. mit Kupferstecher."
+ },
+ {
+  "id": "em-buchdrucker-befall-landeswald-2019-th",
+  "groesse": "Buchdrucker- und Kupferstecher-Schadholz 2019 im Staatswald",
+  "wert": 1.23,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": "2019",
+  "geltung": "Thüringen, Staatswald (Landeswald)",
+  "quelle": "thueringenforst-2020-geschaeftsbericht-2019",
+  "fundstelle": "PDF-S. 23",
+  "status": "belegt",
+  "anmerkung": "Gesamtwald im selben Satz 2,28 Mio. Fm."
+ },
+ {
+  "id": "em-buchdrucker-befall-2020-th",
+  "groesse": "Buchdrucker-Befall 2020",
+  "wert": 3.5,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": "2020",
+  "geltung": "Thüringen, Gesamtwald",
+  "quelle": "thueringenforst-2021-geschaeftsbericht-2020",
+  "fundstelle": "PDF-S. 11",
+  "status": "belegt",
+  "anmerkung": "Prognose für 2020 war 5 Mio. Fm (PDF-S. 33)."
+ },
+ {
+  "id": "em-buchdrucker-befall-2021-th",
+  "groesse": "Buchdrucker-Befall 2021",
+  "wert": 3.51,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": "2021",
+  "geltung": "Thüringen, Gesamtwald",
+  "quelle": "thueringenforst-2023-geschaeftsbericht-2022",
+  "fundstelle": "PDF-S. 11 (Vorjahreswert)",
+  "status": "belegt"
+ },
+ {
+  "id": "em-buchdrucker-befall-2022-th",
+  "groesse": "Buchdrucker-Befall 2022",
+  "wert": 3.85,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": "2022",
+  "geltung": "Thüringen, Gesamtwald",
+  "quelle": "thueringenforst-2023-geschaeftsbericht-2022",
+  "fundstelle": "PDF-S. 11",
+  "status": "belegt",
+  "anmerkung": "Vorwort (PDF-S. 3): rund 3,9 Mio. Fm, zunehmend auch höhere Lagen."
+ },
+ {
+  "id": "em-buchdrucker-befall-2023-th",
+  "groesse": "Buchdrucker-Befall 2023",
+  "wert": 5.9,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": "2023",
+  "geltung": "Thüringen, Gesamtwald",
+  "quelle": "thueringenforst-2025-geschaeftsbericht-2024",
+  "fundstelle": "PDF-S. 17 (Vorjahreswert)",
+  "status": "belegt",
+  "anmerkung": "Geschäftsbericht 2023 (PDF-S. 3, 13): fast 6 Mio. Fm."
+ },
+ {
+  "id": "em-buchdrucker-befall-2024-th",
+  "groesse": "Buchdrucker-Befall 2024",
+  "wert": 3.4,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": "2024",
+  "geltung": "Thüringen, Gesamtwald",
+  "quelle": "thueringenforst-2025-geschaeftsbericht-2024",
+  "fundstelle": "PDF-S. 17",
+  "status": "belegt"
+ },
+ {
+  "id": "em-buchdrucker-befall-landeswald-2023-th",
+  "groesse": "Buchdrucker-Befall 2023 im Staatswald",
+  "wert": 3.1,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": "2023",
+  "geltung": "Thüringen, Staatswald (Landeswald)",
+  "quelle": "thueringenforst-2025-geschaeftsbericht-2024",
+  "fundstelle": "PDF-S. 17 (Vorjahreswert)",
+  "status": "belegt"
+ },
+ {
+  "id": "em-buchdrucker-befall-landeswald-2024-th",
+  "groesse": "Buchdrucker-Befall 2024 im Staatswald",
+  "wert": 1.9,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": "2024",
+  "geltung": "Thüringen, Staatswald (Landeswald)",
+  "quelle": "thueringenforst-2025-geschaeftsbericht-2024",
+  "fundstelle": "PDF-S. 17",
+  "status": "belegt"
+ },
+ {
+  "id": "em-buchdrucker-befall-2025-jan-sep-th",
+  "groesse": "Buchdrucker-Befall Januar bis September 2025",
+  "wert": 0.438,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": "2025",
+  "geltung": "Thüringen, Gesamtwald",
+  "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+  "fundstelle": "PDF-S. 30; PDF-S. 41 („knapp 0,5 Mio.“)",
+  "status": "belegt"
+ },
+ {
+  "id": "em-buchdrucker-befall-anteil-jan-sep-th",
+  "groesse": "Anteil des Befalls Januar–September am Jahresbefall",
+  "wert": 0.82,
+  "spanne": [
+   0.68,
+   0.89
+  ],
+  "einheit": "Anteil",
+  "bezugsjahr": "2018-2024",
+  "geltung": "Thüringen, Gesamtwald",
+  "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+  "fundstelle": "Abb. 22, PDF-S. 30",
+  "status": "schaetzung",
+  "anmerkung": "aus Grafik abgelesen, ± Ableseunsicherheit; eigene Rechnung: Mittel der sieben Jahresanteile (Spanne = kleinster/größter Jahresanteil). Dient zur Hochrechnung von Teiljahren (2025, 2026)."
+ },
+ {
+  "id": "em-buchdrucker-befall-2018-2025-summe-th",
+  "groesse": "Buchdrucker-Befall seit 2018, Summe",
+  "wert": 23.5,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": "2018-2025 (bis 30.09.2025)",
+  "geltung": "Thüringen, Gesamtwald",
+  "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+  "fundstelle": "PDF-S. 41",
+  "status": "belegt",
+  "anmerkung": "Alle Fichtenborkenkäfer: mehr als 24 Mio. Fm (PDF-S. 31). Amtliche Statistik (hs-summe-schadholz-insekten-2018-2025-th): 22,2 Mio. m³ o. R. eingeschlagen."
+ },
+ {
+  "id": "em-sturmholz-gesamtwald-reihe-th",
+  "groesse": "Schadholz durch Wurf und Bruch (Sturm, Schnee), Jahresreihe",
+  "wert": 105539,
+  "einheit": "Fm",
+  "bezugsjahr": "2018-2021",
+  "geltung": "Thüringen, Gesamtwald; Stand 17.01.2022",
+  "quelle": "thueringenforst-2022-geschaeftsbericht-2021",
+  "fundstelle": "Tab. 1, PDF-S. 11",
+  "status": "belegt",
+  "reihe": [
+   [
+    2018,
+    1144831
+   ],
+   [
+    2019,
+    295890
+   ],
+   [
+    2020,
+    286379
+   ],
+   [
+    2021,
+    105539
+   ]
+  ],
+  "reihe_einheit": "Jahr",
+  "anmerkung": "wert = 2021. Fichte: 2018 971.877, 2019 217.526, 2020 239.110, 2021 74.210 Fm (em-sturmholz-fichte-reihe-th)."
+ },
+ {
+  "id": "em-sturmholz-fichte-reihe-th",
+  "groesse": "Schadholz durch Wurf und Bruch an Fichte, Jahresreihe",
+  "wert": 74210,
+  "einheit": "Fm",
+  "bezugsjahr": "2018-2021",
+  "geltung": "Thüringen, Gesamtwald; Stand 17.01.2022",
+  "quelle": "thueringenforst-2022-geschaeftsbericht-2021",
+  "fundstelle": "Tab. 1, PDF-S. 11",
+  "status": "belegt",
+  "reihe": [
+   [
+    2018,
+    971877
+   ],
+   [
+    2019,
+    217526
+   ],
+   [
+    2020,
+    239110
+   ],
+   [
+    2021,
+    74210
+   ]
+  ],
+  "reihe_einheit": "Jahr",
+  "anmerkung": "wert = 2021. Fichtenanteil 2018: 85 % (eigene Rechnung)."
+ },
+ {
+  "id": "em-sturmholz-2015-niklas-th",
+  "groesse": "Sturmholz durch Sturmtief Niklas (31.03.2015), bis Ende April",
+  "wert": 191800,
+  "einheit": "fm",
+  "bezugsjahr": "2015",
+  "geltung": "Thüringen, vermutlich Gesamtwald",
+  "quelle": "thueringenforst-2016-geschaeftsbericht-2015",
+  "fundstelle": "PDF-S. 71",
+  "status": "belegt"
+ },
+ {
+  "id": "em-schadholz-2015-th",
+  "groesse": "Schadholz insgesamt im Kalenderjahr 2015",
+  "wert": 341100,
+  "einheit": "fm",
+  "bezugsjahr": "2015",
+  "geltung": "Thüringen, vermutlich Gesamtwald",
+  "quelle": "thueringenforst-2016-geschaeftsbericht-2015",
+  "fundstelle": "PDF-S. 71",
+  "status": "belegt",
+  "anmerkung": "Laut Bericht der vierthöchste Wert der vorangegangenen 15 Jahre."
+ },
+ {
+  "id": "em-sturm-schnee-2016-th",
+  "groesse": "Schadholz durch Sturm und Schnee 2016",
+  "wert": 67106,
+  "einheit": "fm",
+  "bezugsjahr": "2016",
+  "geltung": "Thüringen, vermutlich Gesamtwald",
+  "quelle": "thueringenforst-2017-geschaeftsbericht-2016",
+  "fundstelle": "PDF-S. 40",
+  "status": "belegt",
+  "anmerkung": "Davon Nadelholz 56.443 fm."
+ },
+ {
+  "id": "em-sturm-schnee-2017-th",
+  "groesse": "Schadholz durch Sturm und Schnee 2017",
+  "wert": 166000,
+  "einheit": "fm",
+  "bezugsjahr": "2017",
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2018-geschaeftsbericht-2017",
+  "fundstelle": "PDF-S. 18",
+  "status": "belegt",
+  "anmerkung": "92 % Nadelholz, überwiegend Sturm Herwart."
+ },
+ {
+  "id": "em-sturm-2022-februar-gb-th",
+  "groesse": "Sturmholz der Februarstürme 2022",
+  "spanne": [
+   400000,
+   450000
+  ],
+  "einheit": "Fm",
+  "bezugsjahr": "2022",
+  "geltung": "Thüringen, Gesamtwald",
+  "quelle": "thueringenforst-2023-geschaeftsbericht-2022",
+  "fundstelle": "PDF-S. 4",
+  "status": "belegt",
+  "anmerkung": "Bericht: „über 400.000 Fm“; obere Grenze aus sturm-2022-februar-schadholz-th (450.000). Kein Widerspruch."
+ },
+ {
+  "id": "em-sturm-2025-th",
+  "groesse": "Sturmholz 2025",
+  "wert": 51000,
+  "einheit": "Fm",
+  "bezugsjahr": "2025",
+  "geltung": "Thüringen, Gesamtwald",
+  "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+  "fundstelle": "PDF-S. 29",
+  "status": "belegt",
+  "anmerkung": "76 % Nadelholz."
+ },
+ {
+  "id": "em-trockenschaeden-gesamtwald-reihe-th",
+  "groesse": "Schadholz durch Trockenheit, Jahresreihe",
+  "wert": 538887,
+  "einheit": "Fm",
+  "bezugsjahr": "2019-2021",
+  "geltung": "Thüringen, Gesamtwald; Stand 17.01.2022",
+  "quelle": "thueringenforst-2022-geschaeftsbericht-2021",
+  "fundstelle": "Tab. 1, PDF-S. 11",
+  "status": "belegt",
+  "reihe": [
+   [
+    2019,
+    2092772
+   ],
+   [
+    2020,
+    1930560
+   ],
+   [
+    2021,
+    538887
+   ]
+  ],
+  "reihe_einheit": "Jahr",
+  "anmerkung": "wert = 2021. Meldewesen der Forstverwaltung; die amtliche Statistik weist Trockenheit erst ab 2020 getrennt aus (hs-schadholz-trockenheit-th-reihe: 2020 987.400 m³ o. R.), die Unterschiede sind groß."
+ },
+ {
+  "id": "em-trockenschaeden-fichte-reihe-th",
+  "groesse": "Schadholz durch Trockenheit an Fichte, Jahresreihe",
+  "wert": 246283,
+  "einheit": "Fm",
+  "bezugsjahr": "2019-2021",
+  "geltung": "Thüringen, Gesamtwald; Stand 17.01.2022",
+  "quelle": "thueringenforst-2022-geschaeftsbericht-2021",
+  "fundstelle": "Tab. 1, PDF-S. 11",
+  "status": "belegt",
+  "reihe": [
+   [
+    2019,
+    848762
+   ],
+   [
+    2020,
+    1074654
+   ],
+   [
+    2021,
+    246283
+   ]
+  ],
+  "reihe_einheit": "Jahr",
+  "anmerkung": "wert = 2021. Geschäftsbericht 2020 (PDF-S. 11): 2020 Fichte rund 1,1 Mio., Buche rund 510.000 fm."
+ },
+ {
+  "id": "em-wze-ausfallrate-fichte-reihe-th",
+  "groesse": "Ausfallrate der Fichte in der Waldzustandserhebung (abgestorbene und entnommene Stichprobenbäume), Jahresreihe",
+  "wert": 9.3,
+  "einheit": "% je Jahr",
+  "bezugsjahr": "2015-2025",
+  "geltung": "Thüringen, WZE-Stichprobe (Kronendach)",
+  "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+  "fundstelle": "Abb. 4, PDF-S. 11; 2024 und 2025 im Text",
+  "status": "schaetzung",
+  "reihe": [
+   [
+    2015,
+    0.56
+   ],
+   [
+    2016,
+    0.0
+   ],
+   [
+    2017,
+    0.44
+   ],
+   [
+    2018,
+    0.34
+   ],
+   [
+    2019,
+    3.54
+   ],
+   [
+    2020,
+    9.44
+   ],
+   [
+    2021,
+    11.08
+   ],
+   [
+    2022,
+    11.36
+   ],
+   [
+    2023,
+    17.0
+   ],
+   [
+    2024,
+    20.5
+   ],
+   [
+    2025,
+    9.3
+   ]
+  ],
+  "reihe_einheit": "Jahr",
+  "anmerkung": "aus Grafik abgelesen, ± Ableseunsicherheit für 2015–2023 (± 0,1 Prozentpunkte); 2024 und 2025 Textwerte. wert = 2025. Mittel 2018–2022 etwa 7,2 % je Jahr (eigene Rechnung) gegenüber 2,2 % je Jahr Absterberate der Fichte nach BWI 2017–2022 – die Größen sind verschieden (WZE: Kronendach-Stichprobenbäume einschließlich Entnahmen; BWI: alle Stämme ab 7 cm BHD)."
+ },
+ {
+  "id": "em-wze-fichte-ueberlebend-2017-2025-th",
+  "groesse": "Anteil der WZE-Fichten von 2017, der 2025 noch lebt",
+  "wert": 0.35,
+  "einheit": "Anteil",
+  "bezugsjahr": "2017-2025",
+  "geltung": "Thüringen, WZE-Stichprobe (rund 3.600 Fichten 2017)",
+  "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+  "fundstelle": "PDF-S. 11",
+  "status": "belegt"
+ },
+ {
+  "id": "em-wze-fichtenanteil-stichprobe-th",
+  "groesse": "Fichtenanteil der WZE-Stichprobe",
+  "wert": 26,
+  "einheit": "%",
+  "bezugsjahr": "2025",
+  "geltung": "Thüringen, WZE-Stichprobe",
+  "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+  "fundstelle": "PDF-S. 11",
+  "status": "belegt",
+  "anmerkung": "1991: 46 %."
+ },
+ {
+  "id": "em-phenips-dritte-generation-neuhaus-th",
+  "groesse": "Jahre mit angelegter dritter Buchdrucker-Generation in den letzten zehn Jahren, Station Neuhaus (845 m)",
+  "wert": 1,
+  "einheit": "Jahre von 10",
+  "bezugsjahr": "2016-2025",
+  "geltung": "Thüringen, montane Lage (Station Neuhaus am Rennweg, 845 m)",
+  "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+  "fundstelle": "Abb. 38, PDF-S. 42",
+  "status": "belegt",
+  "anmerkung": "Nur 2018. Zweite Generation in jedem Jahr."
+ },
+ {
+  "id": "em-phenips-dritte-generation-schleiz-th",
+  "groesse": "Jahre mit angelegter dritter Buchdrucker-Generation in den letzten zehn Jahren, Station Schleiz (501 m)",
+  "wert": 5,
+  "einheit": "Jahre von 10",
+  "bezugsjahr": "2016-2025",
+  "geltung": "Thüringen, submontane Lage (Station Schleiz, 501 m)",
+  "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+  "fundstelle": "Abb. 38, PDF-S. 42",
+  "status": "belegt",
+  "anmerkung": "2018, 2019, 2022, 2024, 2025. Zweite Generation in jedem Jahr."
+ },
+ {
+  "id": "em-befall-nach-sturm-verzoegerung-th",
+  "groesse": "Verzögerung des Befallsanstiegs nach Sturm- oder Schneebruch",
+  "wert": 1,
+  "einheit": "Jahre",
+  "bezugsjahr": "1970-2025",
+  "geltung": "Thüringen",
+  "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+  "fundstelle": "PDF-S. 42",
+  "status": "belegt",
+  "anmerkung": "„meist im Folgejahr“; in Dürrejahren steigt der Befall noch im selben Jahr. Die Langzeitreihe zeigt das nach Kyrill (2007 → 2008)."
+ },
+ {
+  "id": "em-schadflaeche-2018-2023-th",
+  "groesse": "Schadfläche (Kahlflächen durch Sturm, Dürre, Käfer) Ende 2023",
+  "wert": 110963,
+  "einheit": "ha",
+  "bezugsjahr": "2023",
+  "geltung": "Thüringen, Gesamtwald",
+  "quelle": "thueringenforst-2024-geschaeftsbericht-2023",
+  "fundstelle": "PDF-S. 6",
+  "status": "belegt",
+  "anmerkung": "Davon Landeswald 43.244 ha."
+ },
+ {
+  "id": "em-schadholz-2023-th",
+  "groesse": "Schadholz insgesamt 2023",
+  "wert": 6.75,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": "2023",
+  "geltung": "Thüringen, Gesamtwald",
+  "quelle": "thueringenforst-2024-geschaeftsbericht-2023",
+  "fundstelle": "PDF-S. 17",
+  "status": "belegt",
+  "anmerkung": "Davon biotisch 6,01 Mio. Fm. Käferschwerpunkt in den fichtenreichen Höhenlagen; das Tief- und Hügelland war nach dem Bericht schon weitgehend fichtenfrei (PDF-S. 3)."
+ },
+ {
+  "id": "em-forstaemter-anzahl-th",
+  "groesse": "Zahl der Forstämter der Landesforstanstalt ThüringenForst",
+  "wert": 24,
+  "einheit": "Forstämter",
+  "bezugsjahr": "2024",
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2024-waldschutzinfo-pheromonfallen",
+  "fundstelle": "Abschnitt Eichenprozessionsspinner („in 21 von 24 Forstämtern“)",
+  "status": "belegt",
+  "anmerkung": "Bezugsgröße für die Bündelung des Befalls 2026 (em-buchdrucker-befall-2026-anteil-fuenf-forstaemter-th)."
+ },
+ {
+  "id": "em-buchdrucker-befall-2026-anteil-fuenf-forstaemter-th",
+  "groesse": "Anteil der fünf am stärksten betroffenen Forstämter am Buchdrucker-Befall Januar–Oktober 2026",
+  "wert": 70,
+  "einheit": "%",
+  "bezugsjahr": "2026",
+  "geltung": "Thüringen, Gesamtwald",
+  "quelle": "thueringenforst-2026-waldschutzinfo-buchdrucker",
+  "fundstelle": "Abschnitt Befall",
+  "status": "belegt",
+  "anmerkung": "Forstämter Finsterbergen, Frauenwald, Gehren, Neuhaus, Schleiz, also 5 von 24 (em-forstaemter-anzahl-th). Frauenwald, Gehren und Neuhaus waren schon 2024 Schwerpunkte (thueringenforst-2025-geschaeftsbericht-2024, PDF-S. 17): Befallsherde sind räumlich gebündelt und über Jahre beständig."
+ },
+ {
+  "id": "em-fichte-regulaere-nutzung-2018-2025-th",
+  "groesse": "Reguläre Nutzung der Fichtengruppe 2018–2025 (Gesamteinschlag minus Schadholzeinschlag), Summe",
+  "wert": 5148.5,
+  "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+  "bezugsjahr": "2018-2025",
+  "geltung": "Thüringen, alle Eigentumsarten, Holzartengruppe Fichte/Tanne/Douglasie/sonstiges Nadelholz",
+  "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+  "fundstelle": "GENESIS-Online, Tabellen 41261-0010 und 41261-0012; eigene Rechnung aus hs-gesamteinschlag-fichte-th-reihe minus hs-schadholz-gesamt-fichte-th-reihe",
+  "status": "schaetzung",
+  "anmerkung": "eigene Rechnung; Jahreswerte 931,6 / 647,9 / 511,8 / 731,7 / 590,1 / 437,3 / 471,2 / 826,9 gegenüber 1.181 im Mittel der ruhigen Jahre 2006 und 2009–2017. Bezogen auf den Fichtenvorrat in Efm o. R. (em-fichtenvorrat-th-2022 × wm-efm-vfm-verhaeltnis = 57,4 Mio.) rund 9 % in acht Jahren, mit dem Erfassungsgrad 81 % (hs-amtliche-statistik-erfassungsgrad-de) höchstens rund 11 %. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); eigene Berechnung"
+ }
 ]

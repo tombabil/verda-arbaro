@@ -2,7 +2,7 @@
 
 Stand: 2026-12-19. Koeffizienten: `koeffizienten.json`, erzeugt mit `werkzeuge/kalibrierung/kalibriere_kern.py` aus den BWI-Rohdaten (Länder: Thüringen; für Douglasie und Tanne zusätzlich Niedersachsen, Hessen, Bayern, Sachsen und Sachsen-Anhalt). Alle Zahlen in diesem Bericht lassen sich mit `node simulation/kern/test/bericht.js` und der Koeffizientendatei nachrechnen. Wo der Kern abweicht, steht es hier; die Tests prüfen gegen diese dokumentierten Toleranzen.
 
-**Zwei Stände.** Die Abschnitte 1–10 beschreiben **Stand 1** (nur BWI, Bonität aus einem Messbaum); sie bleiben zum Vergleich unverändert stehen. **Stand 2** (Nachschärfung vom selben Tag, jetzt in `koeffizienten.json`) steht in Abschnitt 11, in den Tabellen von Abschnitt 5 und bei den Toleranzen als eigene Spalte bzw. Zeile daneben. Stand 1 entsteht mit `kalibriere_kern.py DATENORDNER`, Stand 2 mit zusätzlich `--exploratorien ORDNER`.
+**Zwei Stände.** Die Abschnitte 1–10 beschreiben **Stand 1** (nur BWI, Bonität aus einem Messbaum); sie bleiben zum Vergleich unverändert stehen. **Stand 2** (Nachschärfung vom selben Tag, jetzt in `koeffizienten.json`) steht in Abschnitt 11, in den Tabellen von Abschnitt 5 und bei den Toleranzen als eigene Spalte bzw. Zeile daneben. Stand 1 entsteht mit `kalibriere_kern.py DATENORDNER`, Stand 2 mit zusätzlich `--exploratorien ORDNER`. **Stand 3** (Reparaturrunde vom 2026-12-20, jetzt in `koeffizienten.json`) steht in Abschnitt 13; er entsteht mit `--exploratorien ORDNER --stand3`. Abschnitte 1–12 bleiben stehen.
 
 ## Kurzfassung
 
@@ -753,3 +753,186 @@ Für das Betriebsmodul (`../betrieb/`) hat der Kern optionale Eingänge erhalten
 - `../betrieb/test/kopplung.test.js`: `schritt` ohne Optionen, mit `{}`, mit `wild: null` und mit einem Wild ohne Wirkung (Faktor 1, Zusatzsterblichkeit 0) ergibt denselben Bestand; Zuwachsfaktor 1 ändert nichts.
 
 **Kenngröße für die Verdünnung.** `verjuengungReferenzAesung` hängt nur vom Standort (Ansamungsquelle, Samenhintergrund) ab: für den BWI-Standardstandort rund 410 Pflanzen/ha, für buchendominierte Bestände mit Exploratorien-Ansamung und Hainich-Samenhintergrund rund 290 Pflanzen/ha. Weil die Pflanzenzahlen der Schicht ein wirksamer Parameter und viel kleiner als wirkliche Keimlingszahlen sind, ist nur das Verhältnis zur Bezugsgröße sinnvoll, nicht die absolute Zahl. Eine Pflanzung mit wirklichen Stückzahlen (Tausende je ha) treibt das Verhältnis weit über die Bezugsgröße; der Verbiss wird dann stark verdünnt (Betriebsmodul, Prüfbericht).
+
+## 13. Stand 3: Reparaturrunde
+
+Stand: 2026-12-20. Koeffizienten `--exploratorien ORDNER --stand3` (`werkzeuge/kalibrierung/stand3.py`, setzt auf Stand 2 auf). Zwei Läufe ergeben dieselbe Datei (SHA-256 gleich); Stand 2 ist weiter erzeugbar. Vorher = Stand 2 (Code und Koeffizienten vor dieser Runde), nachher = Stand 3.
+
+### 13.1 Einheit der Verjüngungsschicht
+
+Die Schicht zählt jetzt **wirkliche Pflanzen je ha ab 0,1 m**. Pflanzungen gehen ohne Umrechnung hinein. Neu kalibriert (gemeinsam, `verjuengung.kalibrierung_stand3`):
+
+| Größe | Stand 2 | Stand 3 | Herkunft |
+|---|---|---|---|
+| Restlicht-Untergrenze unter Laubholz L_min | – | 3,3 % (Randlösung, Bereich 1,9–3,3) | Raster im Bereich `vm-licht-tiefschatten-urwald`, kleinste Poisson-Devianz des Buchen-Einwuchses an 37 Exploratorien-Flächen (1 215 gegen 1 922 ohne Untergrenze) |
+| Höhenzuwachsfaktor ab 3 m | 1 | 0,305 | Gleichgewichtsvorrat über 3 m = 890/ha bei 23,8 m²/ha (`verjuengung-buchenplenterwald-th`, `grundflaeche-buchenplenterwald-ziel-th`) |
+| Ansamung buchendominiert | 42,1 (wirksam) | 72,1 Pflanzen/ha/a | Verhältnisschätzer Exploratorien (`kk-ansamung-buchen-dauerwald-stand3`) |
+| Ansamung BWI | 69,6 (wirksam) | 24,0 Pflanzen/ha/a | Verhältnisschätzer über 4 426 Traktecken mit Licht und Artenmischung je Ecke (`kk-ansamung-bwi-thueringen-stand3`); mittlerer Einwuchs unverändert 5,8 |
+| Selbstausdünnung | – | N_max = 230 000·(h/0,1)^−0,758 | Sicherung aus `waldbau-eichensaemlinge-ansamung-bw`, `waldbau-eichen-ende-ruhephase-bw` |
+| Gleichgewicht Hainich-Start (Buche, 5 Klassen) | 176/172/190/177/111 | 302/295/324/649/283 | |
+| Bezugsgröße Äsung BWI-Standard / Hainich | 410 / 312 | 142 / 483 | |
+
+Einwuchs nach G-Klasse (je ha und Jahr, beobachtet / Modell): Exploratorien Buche 15–25: 10,5/12,8; 25–30: 7,7/6,3; 30–35: 4,6/4,9; ab 35: 3,7/4,9. BWI Thüringen 0–12: 18,8/15,4; 12–20: 12,6/14,3; 20–28: 8,1/8,6; 28–36: 4,0/3,8; ab 36: 2,0/1,7. Stand 2 überschätzte den Einwuchs je Traktecke um das 3,5-Fache, weil die Ansamung beim mittleren G kalibriert war (Jensen-Ungleichung); der Verhältnisschätzer je Ecke behebt das.
+
+**Wildkopplung (Prüfsteine).** Die Wildtests (Zaunversuch Tanne relatives Überleben etwa 0,14, Entmischung) laufen weiter (33/33), sie rechnen mit Angebot 1. Im gekoppelten Betrieb mit wirklichen Einheiten (`zaun`-Versuch: Fichtenschirm nach Schirmhieb, gepflanzte Tanne, Reh und Rotwild bei Bezugsdichte, 20 Jahre) ist das relative Überleben der Tanne ohne gegen mit Zaun: 1 000 gepflanzt 0,79–0,86 (G 35–15), 100 gepflanzt 0,67, 2 750 gepflanzt 0,89; mit Angebot 1 (ohne Verdünnung) 0,51–0,58. Entmischung (Buchenbestand, Ansamung 2 000, 30 Jahre): Anteile Buche/Eiche/ALH in der Schicht ohne Zaun 0,89/0,05/0,06, mit Zaun 0,85/0,05/0,10. Edellaubholz reagiert sichtbar, Eiche kaum. Im Szenario „Wenige Hektar“ ist der Zaun weiter fast wirkungslos (Betriebs-Prüfbericht, Stand 3). **Ursache:** Die Bezugsgröße der Verdünnung ist jetzt eine wirkliche Zahl, aber klein (142 Pflanzen/ha in Äserhöhe beim Thüringer Mittel), weil die kalibrierte Ansamung nur die Pflanzen enthält, die bis zum Einwuchs überleben; das frühe Keimlingssterben steckt nicht in der Schicht. Eine Pflanzung von 2 750/ha treibt das Angebot auf das 20-Fache, die Verdünnung erreicht ihre Untergrenze 0,25. Behebbar wäre das nur mit gemessenen Pflanzenzahlen in Äserhöhe (BWI-Verjüngungsaufnahme); die geladenen BWI-Rohdaten enthalten sie nicht. Nicht auf einen Wunschwert kalibriert.
+
+### 13.2 Licht
+
+| Art | c Stand 2 | c Stand 3 | Herkunft | Licht bei 20 / 40 m²/ha, Modell | Soll (Testfall 18) |
+|---|---|---|---|---|---|
+| Fichte | 0,121 (wie Buche) | 0,0788 | `slp-sonohat-b-fichte` | 20,7 / 4,3 % | 21 / 4 |
+| Douglasie | 0,121 (wie Buche) | 0,0903 | `slp-sonohat-b-douglasie` | 16,4 / 2,7 % | 16 / 3 |
+| Lärche | 0,034 (wie Kiefer) | 0,1056 | `slp-sonohat-b-laerche` | 12,1 / 1,5 % | 12 / 1,5 |
+| Kiefer | 0,034 | 0,034 | `vm-licht-grundflaeche-koeff-kiefer` | 50,7 / 25,7 % | 39 / 15 |
+| Tanne | 0,121 | 0,121 (Spielannahme wie Buche) | – | – | – |
+| Buche, Eiche, ALH, ALN | unverändert | unverändert, mit Untergrenze | | Buche 8,9 / 3,3 % | |
+
+Kiefer: Sonohat misst in 20–35 Jahre alten Beständen 0,048, im Alter 60–100 aber 0,041–0,023 (`slp-sonohat-3s-kiefer-alter60-100`). Der Kernwert 0,034 liegt in diesem Bereich und ist für ältere Kiefern bestätigt; für junge Kiefern ist der Kern zu hell (bekannte Abweichung Testfall 18). Die Untergrenze gilt nur für den Laubholzanteil (Douglasie und Lärche bei 40 m²/ha folgen sonst nicht Sonohat). Testfall 12 (Buche bei 28 m²/ha unter 5 %) bleibt erfüllt (3,4 %).
+
+**Tanne unter Schirm.** Der Befund „Tanne stirbt unter Schirm bei 4,5–5 % Licht“ (Betriebs-Prüfbericht Stand 1, 6.2) kam aus dem Fichtenlicht wie Buche und aus der Niederdurchforstung. Mit dem Fichtenkoeffizienten nach Sonohat und dem Schirmhieb auf 15 % Licht stehen im Szenario nach 10 Jahren noch 1 031 von 1 250 gepflanzten Tannen (Stand 1: 730 → 174 über 5 ha gemittelt). Unter Buche (3,3 % Untergrenze, Kompensationspunkt der Buche 3,5 %) stirbt Tanne weiter mit der Schattenrate der Buche; das entspricht ihrer Schattentoleranz im Kern (Spielannahme 2), Tanne-eigene Werte fehlen.
+
+### 13.3 Sterben
+
+**(a) Stetiges Dichtesterben** statt harter Grenze: `λ = λmax·(BAL/G)·exp(q·(G/Gmax − 1))`, λmax = 0,0252/a, q = 31 (Maximum-Likelihood an 22 ungenutzten Hainich-Flächen, Log-Likelihood −634,96 gegen −637,33 nur BWI; G 35–40: Tote beobachtet 84, BWI 66, mit Zusatz 76). Die harte Grenze greift nur noch über 1,1·Gmax. Testfall 9: Buche höchstens 43,2, Mittel ab 30 m Oberhöhe 42,4 m²/ha; Fichte 61,3 / 58,7.
+
+**(b) Alterssterben dicker Buchen:** `exp(a + b·(BHD − 80)/10)`, a = −4,948, b = 0,522, an `slp-holzwarth-buche-sterben-bhd060/080/100` minus BWI-Grundmodell. Prüfung an den ungenutzten Exploratorien-Flächen, Buchen ab 40 cm: beobachtet 13 Tote, BWI-Modell 12, mit Zusatz etwa 32. **Widerspruch:** Im Hainich (Exploratorien) sterben dicke Buchen nicht häufiger als das BWI-Modell sagt, im Weberstedter Holz (Holzwarth) deutlich häufiger. Die Stichprobe der Exploratorien ist klein (2009–2016, wenige dicke Bäume); übernommen ist Holzwarth, weil nur dort die Größenform gemessen ist.
+
+| BHD (Bestand G 36, ungenutzt) | Stand 2 %/a | Stand 3 %/a | Holzwarth | Exploratorien (ungenutzt) |
+|---|---|---|---|---|
+| 10 cm | 0,67 | 0,81 (Bestand) / 0,69 | 1,2 | 0,47 (7–12 cm) |
+| 20 cm | 0,23 | 0,26 | 0,45 | 0,28 (12–20 cm) |
+| 40 cm | 0,12 | 0,21 | 0,23 | 0,10 (20–40 cm) |
+| 60 cm | 0,13 | 0,38 | 0,36 | 0,16 (ab 40 cm) |
+| 80 cm | 0,21 | 0,92 | 0,9 | |
+| 100 cm | 0,41 | 2,40 | 2,4 | |
+
+**Widerspruch dünne Buchen:** Holzwarth 1,2 %/a bei 10 cm (Spanne bis 1,8 in den kleinsten Klassen) gegen 0,47 %/a in den ungenutzten Exploratorien-Flächen (`kk-sterberate-hainich-buche-7-12cm`). Das Modell (BWI-Grundmodell plus Dichtesterben) liegt bei 0,7–0,8 %/a, also dazwischen; in Testfall 15 am unteren Rand der Toleranz (Faktor 1,5). Nicht aufgelöst; beide Quellen sind Thüringer Buchenwälder ohne Nutzung, aber verschiedene Bestände und Perioden.
+
+**(c) Kippschwelle Schütz.** BWI-Prüfung: Eine Wachstumsminderung stark unterdrückter dünner Bäume ist in der BWI signifikant (`zuwachs.unterdrueckung`, γ Buche −0,553 ± 0,203, Fichte −0,424, Kiefer −0,764, Douglasie −0,804, Tanne wie Douglasie; Eiche, ALH, ALN nicht signifikant, γ = 0) und ist übernommen. Eine scharfe Schwelle bei 25–27 m²/ha stützt die BWI nicht: Stark unterdrückte 10-cm-Buchen wachsen bei 32–40 m²/ha noch etwa 1,2 mm/a.
+
+| 10-cm-Buche, BAL = G | 20 | 22 | 25 | 27 m²/ha |
+|---|---|---|---|---|
+| Schütz (Soll) | 2,2 | 1,7 | 0,8 | etwa 0 |
+| Stand 2 | 2,47 | 2,40 | 2,29 | 2,22 |
+| Stand 3 | 1,69 | 1,64 | 1,56 | 1,52 |
+
+Bekannte Abweichung bei 25 und 27 m²/ha (Testfall 17). Kosten: Die Unterdrückung senkt Buche und Kiefer in den Ertragstafel-Läufen um 6–7 Prozentpunkte bei G (Abschnitt 13.5).
+
+### 13.4 Höhenfortschreibung
+
+Kalibriert an den wiederholt gemessenen Höhen der BWI Thüringen 2012–2022 (Verhältnisschätzer, Klassen nach der **Kurvenhöhe** am Periodenanfang, nicht nach der gemessenen Höhe: Klassen nach gemessener Höhe erzeugen durch den Messfehler eine Regression zur Mitte, die den Befund „Buche 15–28 m 20–50 % zu langsam“ aus Stand 2 erklärt). Verhältnis beobachtet / Kurvenverschiebung (0–15 / 15–22 / 22–28 / ab 28 m): Buche 0,93/1,08/0,99/0,80; Fichte (auch Tanne, Douglasie) 1,10/1,15/1,21/1,30; Kiefer 1,07/1,32/1,50/1,41; Eiche 1,01/1,34/1,46/1,26; Lärche 1,31/1,35/1,71; ALH 0,86/0,97/1,07/1,14; ALN 1,10/1,24/1,05.
+
+Wirkung (Ertragstafel-Läufe, mittlere Abweichung der Oberhöhe): ohne Korrektur Buche −2, Fichte −2, Eiche +2, Kiefer 0, Douglasie +3 %; mit Korrektur −2 / +6 / +14 / +12 / +16 % (Fichte 85 Jahre 35,5 statt 32,7 m). BWI: Ohne Korrektur bleibt der Höhenzuwachs der Nadelbäume und der Eiche 10–33 % unter den BWI-Höhenpaaren, bei Buche über 28 m 25 % darüber. **Entscheidung:** Die Korrektur steht in den Koeffizienten (`hoehe.zuwachskorrektur`, `aktiv: false`) und wird nicht angewendet; Tafeln und BWI-Höhenpaare widersprechen sich, die Tafeln sind die unabhängige Prüfung. Mögliche Ursache: Der Kern hat keinen Alterseinfluss; junge Bäume guter Standorte wachsen bei gleicher Kurvenhöhe schneller.
+
+### 13.5 Ertragstafeln (Ertragsklasse I, mittlere Abweichung über den Lauf, %)
+
+| Art | Oberhöhe vorher / nachher | G | V | iv |
+|---|---|---|---|---|
+| Buche | −0 / −2 | −29 / −38 | −25 / −36 | −24 / −33 |
+| Fichte | −2 / −2 | −2 / −4 | −5 / −9 | +3 / −2 |
+| Eiche | +2 / +2 | −5 / −5 | −3 / −3 | −2 / −2 |
+| Kiefer | +1 / −0 | −22 / −27 | −22 / −27 | −23 / −29 |
+| Douglasie | +4 / +3 | +1 / −4 | +11 / +5 | +16 / +12 |
+
+Buche verschlechtert sich deutlich (Unterdrückung, Dichtesterben, Alterssterben dicker Buchen), Kiefer etwas (Unterdrückung); Douglasie und Fichte rücken näher an die Tafel. Spannweite je Zeile Buche: G −59,8 bis −6,6, V −57,6 bis −2,6, iv −39,4 bis −21,2 (bekannte Abweichung, Abschnitt 13.7).
+
+### 13.6 Dauerwald-Testfälle (vorher / nachher)
+
+| Prüfung | Soll | Stand 2 | Stand 3 | Kennzeichnung |
+|---|---|---|---|---|
+| 1 Hainich Zuwachs m³/ha/a | 7,2 (6,7–7,7) | 8,3 | 7,9 | unabhängig |
+| 1 Hainich Vorrat Ende/Start | 0,9–1,1 | 1,108 | 1,099 | unabhängig |
+| 1 Hainich Einwuchs je ha/a | 4 bis Nutzung + Sterben (≈ 17,6) | 12,8 | 10,1 | bedingt unabhängig |
+| 1 Verjüngung über 3 m bei 23,8 m²/ha | 890 | – | 890 | Kalibrierziel |
+| 1 Nutzung je Jahrzehnt 7–24/25–49/ab 50 | 132/22/5 | 93/10/10 | 67/8/9 | Befund |
+| 2 Keula ohne Nutzung Vorrat | 775 | 655 | 587 | unabhängig |
+| 2 Keula ohne Nutzung N | 232 | 555 | 576 | unabhängig |
+| 2 Keula Einwuchs erste → letzte 5 Jahre | Einbruch (unter 25 %) | 15,8 → 1,9 | 13,3 → 5,5 | unabhängig |
+| 3 Keula mit Nutzung Vorrat | 377 ± 15 % | 361 | 358 | unabhängig |
+| 7 Strukturverlust (Jahr) | 20–50 | 35 | keiner in 45 Jahren | unabhängig |
+| 8 Sterberate ungenutzt %/a | 1,0–2,0 | 0,46 | 0,54 | unabhängig |
+| 9 Dichtegrenze Buche / Fichte (Höchstwert) | ≈ 42,7 / 60,1 | 42,7 / 60,1 (hart) | 43,2 / 61,3 (stetig) | Modellregel |
+| 15 Sterben Buche 80 / 100 cm %/a | 0,9 / 2,4 | 0,21 / 0,41 | 0,92 / 2,40 | Kalibrierziel |
+| 15 Sterben Buche 40 cm / 10 cm | 0,23 / 1,2 | 0,12 / 0,67 | 0,21 / 0,81 | unabhängig |
+| 16 Langula stabil (G, N) | ± 10 % | stabil | stabil | bedingt unabhängig |
+| 16 Langula N 8–12 cm | 99 | 69 | 64 | bedingt unabhängig |
+| 16 Langula Zuwachs (Derbholz) | 8,1 Schaft, etwa 9,8 Derbholz | 7,2 | 6,8 | unabhängig |
+| 16 Langula Einwuchs | 4–6 | 14,1 | 12,3 | bedingt unabhängig |
+| 17 Kippschwelle 20/22/25/27 | 2,2/1,7/0,8/≈0 | 2,47/2,40/2,29/2,22 | 1,69/1,64/1,56/1,52 | unabhängig |
+| 18 Licht Fichte/Douglasie/Lärche | Sonohat | 8,9/8,9/50,7 bei 20 | 20,7/16,4/12,1 | Kalibrierziel (übernommen) |
+| 18 Licht Kiefer 20 / 40 | 39 / 15 | 50,7 / 25,7 | 50,7 / 25,7 | unabhängig |
+
+Langula: Die Thüringer Zielkurve, auf 22 m²/ha skaliert, hat schon am Start nur 61 Bäume in 8–12 cm; der Abstand zu 99 liegt zum Teil in der Startstruktur. Der Einwuchs-Sollwert 4–6 ist eine eigene Rechnung aus Schütz.
+
+### 13.7 Tests: Änderungen und bekannte Abweichungen
+
+Kennzeichnung jedes Dauerwald-Tests im Titel: [unabhängig], [bedingt unabhängig] oder [Kalibrierziel]. `test/hilfen.js → bekannteAbweichung(x, soll, dokumentiert)` prüft den Sollbereich und das dokumentierte Band und schlägt an, sobald die Abweichung verschwindet.
+
+Zurückgesetzt (in Stand 2 geweitet): Eiche Ertragstafel V +5 → 0 und iv +5 → 0; Hainich Vorrat 1,12 → 1,1; Hintergrundsterblichkeit Untergrenze 0,3 → 1,0. Entfernt: „Einwuchs mit an den Testfall kalibrierter Ansamung“ (prüfte nur die Linearität); ersetzt durch den Kalibrierziel-Test Verjüngungsvorrat über 3 m. Hainich-Einwuchs: statt 10–60 die Bilanzspanne 4 (`slp-schuetz-einwuchs-abgeleitet`) bis `slp-einwuchs-massenbilanz-hessenmoeller` + Sterben im Lauf. Testfall 9 umgestellt (Begründung: Die Regel ist jetzt stetig; Höchstwert unter der Sicherung 1,1·Gmax, Mittel ab 30 m Oberhöhe höchstens 3 % über der Grenze; vorher Höchstwert ≤ Grenze + 0,5).
+
+| Bekannte Abweichung | Soll | Modell | dokumentiertes Band | Mechanismus |
+|---|---|---|---|---|
+| Ertragstafel Buche G / V / iv (einzelne Zeilen) | −58…0 / −55…0 / −38…−13 | bis −59,8 / −57,6 / −39,4 | −62…0 / −60…0 / −42…−13 | Unterdrückung (BWI), Dichte- und Alterssterben |
+| Ertragstafel Eiche iv (eine Zeile) | −16…0 | +0,2 | −16…+1 | laufender Zuwachs knapp über der Tafel |
+| Keula ohne Nutzung Vorrat / Soll | 0,9–1,1 | 0,76 | 0,7–0,8 | stetiges Dichtesterben ab etwa 35 m²/ha, Alterssterben dicker Buchen |
+| Keula Einwuchs letzte/erste 5 Jahre | unter 0,25 | 0,41 | 0,25–0,5 | Restlicht-Untergrenze; Exploratorien zeigen bei G über 35 noch 3,7/ha/a |
+| Strukturverlust ohne Nutzung | 20–50 Jahre | keiner | kleinstes Verhältnis 0,25–0,5 | wie oben |
+| Sterberate ungenutzt %/a | 1,0–2,0 | 0,54 | 0,4–1,0 | Exploratorien selbst 0,26 %/a (Widerspruch der Quellen) |
+| Langula N 8–12 / Zuwachs / Einwuchs | 99 / 7,3–10,8 / 4–6 | 64 / 6,8 / 12,3 | 50–75 / 5,5–7,5 / 8–15 | Startkurve, Zuwachs der BWI, Restlicht |
+| Kippschwelle 25 / 27 m²/ha | 0,8 / ≈ 0 | 1,56 / 1,52 | 1,2–2,0 | BWI stützt keine scharfe Schwelle |
+| Licht Kiefer 20 / 40 m²/ha | 39 / 15 ± 5 | 50,7 / 25,7 | 45–55 / 20–30 | Kernwert für ältere Kiefern |
+| Keula ohne Nutzung N | 232 | 576 | bis 3-fach (unverändert) | |
+
+Knapp bestanden (kein Band, ehrlich vermerkt): Hainich Vorrat 1,099 (Grenze 1,1); Sterben 10-cm-Buche 0,81 %/a (Grenze 0,8).
+
+### 13.8 Schirmhieb
+
+`schirmhieb(b, { zielG | zielLicht, von, nurArten })` (`eingriffe.js`): Zielgrundfläche direkt oder aus dem Ziellicht über `G = −ln(L/100)/c` mit c der jetzigen Mischung; Entnahme gleichmäßig über die Durchmesserverteilung (Standard) oder von unten; Z-Bäume bleiben. Im Szenario „Wenige Hektar“ ersetzt er die Niederdurchforstungen (Jahr 1 auf 15 %, Jahr 8 und 15 nur Fichte auf 25 und 40 % Licht). Ergebnis Jahr 1: G 33,9 → 24,4 m²/ha im Fichtenbestand, Licht 14,6 % (vorher 4,5–5,2 %).
+
+### 13.9 Laufzeit
+
+Höhenkurve je Art, Bonität und Jahr vorbereitet (`hoehenkurveVorbereitet`): die bestandsbezogenen Teile von a und b einmal je Jahr, je Baum nur der ln(BHD/Dq)-Term, Summation in derselben Reihenfolge wie vorher. Prüfung: 20 412 Kurvenwerte bitgleich (`Object.is`); Fingerabdruck (SHA-256 über Ertragstafel-, Hainich-, Keula- und Plenterläufe) vor und nach der Änderung gleich, mit einem Zwischenstand und mit den endgültigen Stand-3-Koeffizienten (`bb793642…`). Rechenzeit derselben Läufe 4,4–4,8 s → 1,6–1,7 s.
+
+### 13.10 Neue Spielannahmen (Stand 3)
+
+Kern-README, Spielannahmen 1 (neu gefasst) und 20–25: Tanne-Licht wie Buche; Untergrenze nur unter Laubholz; Faktor über 3 m für alle Arten; Selbstausdünnung mit Eichen-Stützpunkten für alle Arten; Dichtesterben mit Gmax bei 30 m Oberhöhe geschätzt, Sicherung beim 1,1-Fachen; Alterssterben dicker Bäume nur Buche, außerhalb 60–100 cm fortgeschrieben; Schwelle 0,7 und Bezug 7 cm der Unterdrückung gesetzt; Schirmhieb ohne Restlicht-Untergrenze in der Zielrechnung.
+
+### 13.11 Was in Stand 3 nicht gelungen ist
+
+- Zaun und Jagd bleiben im gekoppelten Betrieb schwach (13.1); es fehlen gemessene Pflanzenzahlen in Äserhöhe.
+- Kippschwelle und Strukturverlust ohne Nutzung werden nicht wiedergegeben; Keula ohne Nutzung bleibt 24 % unter dem Vorrat.
+- Die Restlicht-Untergrenze liegt am oberen Rand des belegten Bereichs (Randlösung); mit einem weiteren Bereich wäre sie höher.
+- Die Höhenkorrektur aus der BWI widerspricht den Tafeln und ist nicht aktiv.
+- Buche im Ertragstafel-Lauf weiter verschlechtert.
+- Widersprüche Holzwarth gegen Exploratorien (dünne und dicke Buchen) offen.
+
+### 13.12 Ausgaben der Prüfwerkzeuge (Stand 3)
+
+```
+$ python3 werkzeuge/pruefe_wissen.py
+200 Einträge, 654 Quellen, 0 Fehler, 0 Warnungen
+
+$ python3 werkzeuge/pruefe_parameter.py
+1 Datei(en), 834 Parameter, 4950 Kennzahlen, 0 Fehler
+
+$ node --test simulation/kern/test/
+ℹ tests 57   ℹ pass 57   ℹ fail 0   (2,6 s)
+
+$ node --test simulation/wild/test/
+ℹ tests 33   ℹ pass 33   ℹ fail 0   (0,3 s)
+
+$ node --test simulation/betrieb/test/
+ℹ tests 12   ℹ pass 11   ℹ fail 1   (28 s; Ursache: Ereignismodul, Betriebs-Prüfbericht 12.6)
+```
+
+Kalibrierung: zwei Läufe mit `--stand3` byte-gleich; ein Lauf ohne `--stand3` ergibt byte-gleich die Stand-2-Datei.
+
+## 14. Wildkopplung 2 (2026-12-20)
+
+Die schwache Wirkung von Zaun und Jagd (13.1) ist im Wildmodul neu gefasst (`../wild/PRUEFBERICHT.md`, Abschnitt 8; `../wild/KOPPLUNG.md`, Punkt 4). Am Kern ist nur ein Kommentar geändert (`verjuengungReferenzAesung`): Die Bezugsgröße bleibt die Gleichgewichtsschicht des Standorts; das Wildmodul zieht sie von der gemessenen Pflanzenzahl in Äserhöhe ab (BWI 2022 Thüringen: 5 043 Pflanzen 20–130 cm je ha, Kern im Gleichgewicht 142), um die Pflanzen zu schätzen, die die Schicht nicht führt. Koeffizienten, Rechnung und Fingerabdruck des Kerns unverändert; 57/57 Tests.
+
+Befunde für den Kern aus den gekoppelten Läufen:
+
+- Die Kernschicht enthält im Gleichgewicht rund ein Fünfunddreißigstel der gemessenen Pflanzen in Äserhöhe (die kalibrierte Ansamung zählt nur später einwachsende Pflanzen). Für Verbiss und Gutachten-Gewichte ist das jetzt berücksichtigt; für andere Zwecke (Äsung, Biodiversität) wäre eine Schicht mit gemessenen Keimlingszahlen nötig.
+- Tanne wächst bei 5 % Licht im Kern auch im Zaun in 20 Jahren auf 2,8 m mittlere Höhe; im Zaunversuch Elkateb (Bergmischwald unter Altholz) waren es rund 0,7 m (21 mm/a). Ursache: Höhenzuwachs Tanne wie Buche (Spielannahme 2) und Restlicht. Damit bleibt die Tanne zu kurz in Äserhöhe, der Zaun wirkt im Schatten zu schwach.
+- Bei 15–20 % Licht wachsen die Pflanzen in 3–5 Jahren aus der Äserhöhe; das deckt sich mit 18–19 cm/a in den Weisergattern von Bödeker u. a. (2023).

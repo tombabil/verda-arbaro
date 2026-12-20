@@ -22,6 +22,7 @@ export const REGELN = {
   niederdurchforstung: K.niederdurchforstung,
   plenterhieb: K.plenterhieb,
   kahlhieb: K.kahlhieb,
+  schirmhieb: K.schirmhieb,
 };
 
 let wirtschaftsZahlen = null;

@@ -30,13 +30,26 @@ Beide Skripte brauchen nur die Python-Standardbibliothek (ab Python 3.8).
 - Konkurrenz (BAL, G) wird aus der Winkelzählprobe am Trakteck gerechnet. Waldränder werden nicht gespiegelt, Bäume außerhalb des Bestandes fehlen.
 - Die Regression schätzt Standardfehler so, als wären alle Bäume unabhängig. Bäume am selben Trakteck sind es nicht; die wahren Unsicherheiten sind größer.
 
+## Verjüngung und Verbiss (Wildkopplung)
+
+```
+python3 lade_bwi_verjuengung.py PLOTORDNER ZIELORDNER 16 bwi2012 bwi2022
+python3 bwi_verjuengung.py PLOTORDNER ZIELORDNER --laender 16,6,9,14,15,3 --json verjuengung.json
+```
+
+Das erste Skript lädt für die Traktecken, die `lade_bwi_api.py` schon geholt hat, die Verjüngungsaufnahme (`inventory_archive.regeneration`: Baumart, Größenklasse 20–50 / 50–130 cm / über 130 cm bis 4,9 cm BHD / 5–6,9 cm BHD, Verbiss, Einzelschutz, Anzahl) und die vom Thünen-Institut berechneten Pflanzen je ha (`derived.regeneration.trees_per_hectare`; je Pflanze 795,8/ha, Probekreis r = 2 m). Der Zaun steht an der Traktecke (`plot.fence_regeneration`). Nacheinander mit Pausen; Bayern braucht etwa 20 Minuten.
+
+Das zweite wertet aus (nur Standardbibliothek, deterministisch): Pflanzen je ha nach Art, Größenklasse, Grundfläche des Oberstands und Bestandestyp; Leittriebverbiss (2022: Schlüssel 1 oder 4; 2012: Schlüssel 1, mehrfacher Verbiss getrennt) nach Art und Klasse, ungezäunt, gezäunt und mit Einzelschutz; logistische Regression des Leittriebverbisses auf die Pflanzenzahl am Trakteck und den Anteil der Art (Standardfehler nach Traktecken geclustert). Grundgesamtheit: begehbarer Holzboden (`forest_status` 5, `accessibility` 1). Die verdichteten Werte stehen als `wi-bwi2022-*` in `wissen/zahlen/wildmodul.json`. Zwei Läufe ergeben eine byte-gleiche Datei. Lizenz der abgeleiteten Werte: CC BY-SA 4.0, Thünen-Institut.
+
 ## Koeffizienten des Simulationskerns
 
 ```
-python3 kalibriere_kern.py DATENORDNER [--exploratorien ORDNER] [--aus DATEI] [--datum JJJJ-MM-TT]
+python3 kalibriere_kern.py DATENORDNER [--exploratorien ORDNER [--stand3]] [--aus DATEI] [--datum JJJJ-MM-TT]
 ```
 
 Ohne `--exploratorien` entsteht Stand 1 (byte-gleich mit dem früheren Stand). Mit dem Argument entsteht Stand 2, die Datei im Repository: Bonität aus mehreren Höhenmessbäumen mit Regressionskalibrierung, Sterbe- und Einwuchsauswertung der Biodiversitäts-Exploratorien, Diagnosen. `ORDNER` enthält die BExIS-Datensätze 31718, 21426, 31487, 22846, 23368 und 32375, entweder als heruntergeladene ZIP-Dateien oder entpackt (`BExIS_<Kennung>_*_data.csv` und `_metadata.txt`, auch in Unterordnern). Das Skript liest sie nur. Die Datensätze stehen unter CC BY 4.0; ihre Datenvereinbarung (Zitat der Datensätze, Dank) gilt auch für die abgeleiteten Werte. Bezug und Bedingungen: `quellen/schall-2025-exploratorien-waldinventuren.md`. Ein Lauf mit Stand 2 dauert etwa sechs Minuten.
+
+Mit `--exploratorien ORDNER --stand3` entsteht Stand 3, die Datei im Repository (`stand3.py`, setzt auf Stand 2 auf; Stand 1 und 2 bleiben unverändert erzeugbar): Verjüngungsschicht in wirklichen Pflanzen je ha (Restlicht-Untergrenze, Höhenzuwachsfaktor über 3 m, Ansamung für Buchen-Dauerwald und BWI, Selbstausdünnung), Lichtkoeffizienten je Art, Wachstumsminderung unterdrückter Bäume, stetiges Dichtesterben, Alterssterben dicker Buchen, Höhenzuwachskorrektur aus BWI-Höhenpaaren (nicht aktiv). Etwa sieben Minuten.
 
 Erzeugt `simulation/kern/koeffizienten.json` (oder `--aus`). Erwartet im Datenordner die Dateien von `lade_bwi_api.py` für Thüringen (`16`: bwi2002, bwi2012, ci2017, bwi2022). Liegen dort auch die Nachbarländer 3, 6, 9, 14 und 15 mit allen drei Bundeswaldinventuren, nutzt das Skript sie für Douglasie und Tanne, die in Thüringen zu selten sind; alle anderen Arten bleiben bei Thüringen. Die Wissensbasis (`wissen/zahlen/*.json`) liest das Skript aus dem Repository.
 

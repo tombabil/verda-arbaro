@@ -8,6 +8,7 @@
 // Optional wirkt Wild (Verbiss, Fegen) je Art und Höhenklasse über Faktoren aus dem Wildmodul
 // (simulation/wild/KOPPLUNG.md): Überleben × (1 − zusatzsterberate), Höhenzuwachs × zuwachsfaktor.
 // Ohne Wildangabe rechnet die Schicht genau wie zuvor.
+// Einheit (Stand 3): wirkliche Pflanzen je ha ab 0,1 m Höhe; gepflanzte Pflanzen zählen in derselben Einheit.
 
 import { KOEFFIZIENTEN as K, ARTEN } from './arten.js';
 
@@ -26,6 +27,36 @@ export function leereVerjuengung() {
 export function hoehenzuwachs(art, licht, h) {
   const lz = V.ligot[V.ligot_zuordnung[art]];
   return (lz.b * Math.sqrt(h * 100)) / (1 + Math.exp(1 - licht / lz.c)) / 100;
+}
+
+/**
+ * Höhenzuwachs (m/a) der Klasse k (Klassenmitte); ab der Klassenuntergrenze hoehenzuwachs_faktor_ab_m mit dem
+ * kalibrierten Faktor hoehenzuwachs_faktor_ueber_3m (Stand 3; ohne Angabe 1).
+ */
+function klassenZuwachs(art, licht, k) {
+  const [lo, hiRoh] = HOEHENKLASSEN[k];
+  const hi = hiRoh == null ? H_SCHWELLE : hiRoh;
+  const f = V.hoehenzuwachs_faktor_ueber_3m != null && lo >= V.hoehenzuwachs_faktor_ab_m ? V.hoehenzuwachs_faktor_ueber_3m : 1;
+  return hoehenzuwachs(art, licht, (lo + hi) / 2) * f;
+}
+
+/**
+ * Belegung der Schicht für die Selbstausdünnung (Stand 3): D = Σ n / N_max(Klassenmitte) über Arten und Klassen,
+ * N_max(h) = n_max_bei_h0 · (h/h0)^(−exponent). Ohne Angabe 0 (keine Ausdünnung).
+ */
+export function belegung(verj) {
+  const sd = V.selbstduennung;
+  if (!sd) return 0;
+  let d = 0;
+  for (let k = 0; k < HOEHENKLASSEN.length; k++) {
+    const [lo, hiRoh] = HOEHENKLASSEN[k];
+    const hm = (lo + (hiRoh == null ? H_SCHWELLE : hiRoh)) / 2;
+    const nMax = sd.n_max_bei_h0 * (hm / sd.h0_m) ** -sd.exponent;
+    let n = 0;
+    for (const a of ARTEN) n += verj[a][k].n;
+    d += n / nMax;
+  }
+  return d;
 }
 
 /**
@@ -79,6 +110,8 @@ export function ansamungsanteile(anteileOrt, hintergrund) {
  */
 export function verjuengungsJahr(verj, licht, anteile, ansamung, wild = null) {
   const einwuchs = {};
+  const D = belegung(verj);
+  const ausduennung = D > 1 ? 1 / D : 1;
   for (const a of ARTEN) {
     const klassen = verj[a];
     const m = sterberate(a, licht);
@@ -88,8 +121,8 @@ export function verjuengungsJahr(verj, licht, anteile, ansamung, wild = null) {
       const hi = hiRoh == null ? H_SCHWELLE : hiRoh;
       const kl = klassen[k];
       const w = wildFaktor(wild, a, k);
-      let ueberlebt = kl.n * (1 - m);
-      let iH = hoehenzuwachs(a, licht, (lo + hi) / 2);
+      let ueberlebt = kl.n * (1 - m) * ausduennung;
+      let iH = klassenZuwachs(a, licht, k);
       if (w) {
         ueberlebt *= 1 - w.sterben;
         iH *= w.zuwachs;
@@ -131,7 +164,7 @@ export function verjuengungGleichgewicht(verj, licht, anteile, ansamung, wild = 
       const [lo, hiRoh] = HOEHENKLASSEN[k];
       const hi = hiRoh == null ? H_SCHWELLE : hiRoh;
       const w = wildFaktor(wild, a, k);
-      let iH = hoehenzuwachs(a, licht, (lo + hi) / 2);
+      let iH = klassenZuwachs(a, licht, k);
       let ueberleben = 1 - m0;
       if (w) {
         iH *= w.zuwachs;
@@ -164,7 +197,9 @@ export function ansamungsrate(st) {
  * Bezugsgröße für die Verdünnung im Wildmodul (KOPPLUNG.md, Punkt 4): Pflanzen je ha in den Höhenklassen 1–2
  * (0,1–1,3 m, Äserhöhe) der Gleichgewichtsschicht im Kalibrierzustand der Ansamung (mittlere Thüringer
  * Grundfläche und Artenmischung, `verjuengung.ansamung_kalibrierung`), mit der Ansamung und dem
- * Samenhintergrund dieses Standorts. Die Zahl ist wie die Schicht selbst eine wirksame Pflanzenzahl.
+ * Samenhintergrund dieses Standorts. Einheit wie die Schicht: ab Stand 3 wirkliche Pflanzen je ha.
+ * Seit der Wildkopplung 2 ist das nicht mehr der Nenner des Angebots: Das Wildmodul zieht sie von der gemessenen
+ * Pflanzenzahl in Äserhöhe (BWI 2022) ab, um die Pflanzen zu schätzen, die die Schicht nicht führt (wild/KOPPLUNG.md).
  */
 export function verjuengungReferenzAesung(standort = {}) {
   const kal = V.ansamung_kalibrierung;

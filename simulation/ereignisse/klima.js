@@ -47,6 +47,21 @@ export function hti(niederschlagSommer, temperaturSommer) {
   return gN * Math.max(0, -zN) + gT * Math.max(0, zT);
 }
 
+/** Größter HTI der beobachteten DWD-Reihe (eigene Rechnung aus der Reihe; 2018). */
+export const HTI_HISTORISCH_MAX = (() => {
+  let m = 0;
+  for (const j of NIEDERSCHLAG.keys()) m = Math.max(m, hti(NIEDERSCHLAG.get(j), TEMPERATUR.get(j)));
+  return m;
+})();
+
+/**
+ * HTI für die Gefahrenmodelle (Käfer, Dürre, Brand): nach Spielannahme gefahren-hti-deckel auf das
+ * beobachtete Maximum begrenzt, damit Zukunftsszenarien nicht über den Kalibrierbereich hinaus extrapolieren.
+ */
+export function htiGefahr(h) {
+  return annahme('gefahren-hti-deckel') === 'historisches-maximum' ? Math.min(h, HTI_HISTORISCH_MAX) : h;
+}
+
 /** Beobachtetes Witterungsjahr aus der DWD-Reihe (1961 bis zum letzten Sommer der Reihe). */
 export function witterungHistorisch(jahr) {
   if (!NIEDERSCHLAG.has(jahr)) throw new Error(`Kein DWD-Sommer für ${jahr} in der Reihe`);

@@ -1748,8 +1748,15 @@ def main():
                     help="Ordner mit den Exploratorien-Datensätzen (ZIP oder entpackte CSV); erzeugt Stand 2 "
                          "(Bonität aus mehreren Höhenmessbäumen mit Regressionskalibrierung, Sterbe- und "
                          "Einwuchsauswertung der Exploratorien). Ohne das Argument entsteht Stand 1.")
+    ap.add_argument("--stand3", action="store_true",
+                    help="nur mit --exploratorien: erzeugt Stand 3 (Verjüngungsschicht in wirklichen Pflanzen, "
+                         "Licht unter Nadelholz und Untergrenze, Dichte- und Alterssterben, Zuwachs unterdrückter "
+                         "Bäume, Korrektur der Höhenfortschreibung; werkzeuge/kalibrierung/stand3.py)")
     arg = ap.parse_args()
     stand2 = arg.exploratorien is not None
+    if arg.stand3 and not stand2:
+        print("--stand3 braucht --exploratorien", file=sys.stderr)
+        return 2
 
     kz = lade_kennzahlen()
     daten = {}
@@ -1961,6 +1968,13 @@ def main():
     }
     if stand2:
         staerke_stand2(aus, expl, vk, rk_info, M_baeume, diagnose, bwi_tafel, hoehenzuwachs)
+    if arg.stand3:
+        import stand3
+        import exploratorien as ex
+        print("Stand 3 ...", file=sys.stderr)
+        stand3.staerke_stand3(aus, sys.modules[__name__], ex, kz, arg.exploratorien, expl, obs,
+                              {k: v for k, v in ohne_ci.items() if k[0] == "16"}, si, ein_zeilen, einwuchs,
+                              dict(sorted(anteil_mittel.items())))
     text = json.dumps(rund(aus), ensure_ascii=False, indent=1) + "\n"
     os.makedirs(os.path.dirname(arg.aus), exist_ok=True)
     with open(arg.aus, "w", encoding="utf-8") as f:

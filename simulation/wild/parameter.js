@@ -193,12 +193,19 @@ export function erzeugeParameter(ueberschreibungen = {}) {
       anteilRotwildgebiete: flaecheRotwildgebiete / jagdflaeche,
     },
     verbiss: {
-      referenz: verbissReferenz(),
+      // Kalibrierziel: Leittriebverbiss BWI 2022 (Verdichtung werkzeuge/kalibrierung/bwi_verjuengung.py);
+      // die Thüringer Verbissinventur 2013 bleibt als Vergleichswert (referenz2013, nicht im Rechenweg).
+      referenz: verbissReferenzBwi(),
+      referenz2013: verbissReferenz(),
       hoehenverlustJahre: z('vm-hoehenverlust-leittriebverbiss'),
       hoehenverlustJahreTanne: ez('vm-hoehenverlust-leittriebverbiss').spanne[1],
       gewichtExponent: z('sa-verbissgewicht-exponent'),
-      verduennungExponent: z('sa-verduennung-exponent'),
+      // δ = −Elastizität des Leittriebverbisses nach der Pflanzenzahl am Trakteck (BWI 2022, logistisch);
+      // Form V = Angebot^(−δ) und Grenzen bleiben Spielannahmen (sa-verduennung-exponent, sa-verduennung-form-bwi)
+      verduennungExponent: (BENUTZT.add('sa-verduennung-form-bwi'), -z('wi-bwi2022-verbiss-elastizitaet-pflanzenzahl')),
       verduennungGrenzen: ez('sa-verduennung-exponent').grenzen,
+      // gemessene Pflanzen 20–130 cm je ha (Bezug des Angebots; sa-aesung-verborgene-pflanzen)
+      aesungspflanzenBwi: (BENUTZT.add('sa-aesung-verborgene-pflanzen'), z('wi-bwi2022-aesungspflanzen-th')),
       winter: { mild: z('sa-winterfaktor-mild'), normal: 1, streng: z('sa-winterfaktor-streng') },
       // c so, dass c · p_D² die zusätzliche Tannensterblichkeit des Elkateb-Versuchs ergibt
       mehrfachSterben: pz('wi-tanne-zusatzsterben-dauerverbiss') / z('sa-mehrfachverbiss-dauerverbiss-p') ** 2,
@@ -257,6 +264,23 @@ export function erzeugeParameter(ueberschreibungen = {}) {
     Object.assign(P[block], werte);
   }
   return P;
+
+  function verbissReferenzBwi() {
+    // Thüringen, ungezäunt, ohne Einzelschutz; Arten mit zu wenigen Thüringer Pflanzen aus sechs Ländern
+    const p = {
+      buche: pz('wi-bwi2022-leittriebverbiss-th-buche'),
+      fichte: pz('wi-bwi2022-leittriebverbiss-th-fichte'),
+      kiefer: pz('wi-bwi2022-leittriebverbiss-th-kiefer'),
+      eiche: pz('wi-bwi2022-leittriebverbiss-th-eiche'),
+      alh: pz('wi-bwi2022-leittriebverbiss-th-alh'),
+      aln: pz('wi-bwi2022-leittriebverbiss-th-aln'),
+      laerche: pz('wi-bwi2022-leittriebverbiss-6l-laerche'),
+      tanne: pz('wi-bwi2022-leittriebverbiss-6l-tanne'),
+      douglasie: pz('wi-bwi2022-leittriebverbiss-6l-douglasie'),
+    };
+    BENUTZT.add('sa-verbiss-referenz-bwi2022');
+    return p;
+  }
 
   function verbissReferenz() {
     // Leittriebverbiss Thüringen 2013 je Artengruppe des Kerns; Zuordnung als Spielannahme.

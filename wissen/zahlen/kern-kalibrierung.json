@@ -302,5 +302,113 @@
   "fundstelle": "eigene Auswertung der Einzelbauminventuren 1 und 2 (Datensätze 31718, 21426)",
   "status": "belegt",
   "anmerkung": "48 Flächen, mittlere Grundfläche 31,4 m²/ha; nicht in der Kalibrierung"
+ },
+ {
+  "id": "kk-licht-untergrenze-laubholz",
+  "groesse": "Restlicht-Untergrenze unter Laubholz in der Verjüngungsschicht des Kerns (Stand 3), gewählt im Bereich vm-licht-tiefschatten-urwald nach der Poisson-Devianz des Buchen-Einwuchses",
+  "wert": 3.3,
+  "einheit": "% Freilandlicht",
+  "bezugsjahr": 2016,
+  "geltung": "Hainich-Dün (Thüringen)",
+  "quelle": "schall-2025-exploratorien-waldinventuren",
+  "fundstelle": "eigene Kalibrierung (werkzeuge/kalibrierung/stand3.py) an 37 buchendominierten Flächen",
+  "status": "belegt",
+  "anmerkung": "Randlösung am oberen Ende des belegten Bereichs 1,9–3,3 %; Devianz 1 215 gegen 1 922 ohne Untergrenze; Modellgröße"
+ },
+ {
+  "id": "kk-verjuengung-hoehenzuwachsfaktor-ueber-3m",
+  "groesse": "Faktor auf den Höhenzuwachs der Verjüngung ab 3 m (Ligot-Form), so dass der Gleichgewichtsvorrat über 3 m im Thüringer Buchenplenterwald 890 je ha erreicht",
+  "wert": 0.305,
+  "einheit": "1",
+  "bezugsjahr": 2016,
+  "geltung": "Thüringen (Buchenplenterwald)",
+  "quelle": "schall-2025-exploratorien-waldinventuren",
+  "fundstelle": "eigene Kalibrierung (werkzeuge/kalibrierung/stand3.py) mit verjuengung-buchenplenterwald-th und grundflaeche-buchenplenterwald-ziel-th",
+  "status": "belegt",
+  "anmerkung": "Modellgröße; gemeinsam mit Untergrenze und Ansamung geschätzt"
+ },
+ {
+  "id": "kk-ansamung-buchen-dauerwald-stand3",
+  "groesse": "Ansamung der Verjüngungsschicht in wirklichen Pflanzen je ha und Jahr, die 0,1 m erreichen, buchendominierte Bestände (Stand 3)",
+  "wert": 72.1,
+  "einheit": "Pflanzen/ha/a",
+  "bezugsjahr": 2016,
+  "geltung": "Hainich-Dün (Thüringen)",
+  "quelle": "schall-2025-exploratorien-waldinventuren",
+  "fundstelle": "eigene Auswertung (Verhältnisschätzer mit dem Gleichgewichtsfluss der Verjüngungsschicht des Kerns, Stand 3)",
+  "status": "belegt",
+  "anmerkung": "ersetzt im Kern kk-ansamung-buchen-dauerwald (42,1, wirksame Zahl Stand 2); Einwuchs nach G-Klasse 15–25/25–30/30–35/ab 35 m²/ha beobachtet 10,5/7,7/4,6/3,7, Modell 12,8/6,3/4,9/4,9"
+ },
+ {
+  "id": "kk-ansamung-bwi-thueringen-stand3",
+  "groesse": "Ansamung der Verjüngungsschicht in wirklichen Pflanzen je ha und Jahr, die 0,1 m erreichen, Thüringer Mittel (Stand 3)",
+  "wert": 24.0,
+  "einheit": "Pflanzen/ha/a",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen (BWI)",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2002–2022, Verhältnisschätzer über 4 426 Traktecken mit Licht und Artenmischung je Ecke",
+  "status": "belegt",
+  "anmerkung": "mittlerer Einwuchs 5,8 Stämme/ha/a wie Stand 2; nach G-Klasse 0–12/12–20/20–28/28–36/ab 36 m²/ha beobachtet 18,8/12,6/8,1/4,0/2,0, Modell 15,4/14,3/8,6/3,8/1,7"
+ },
+ {
+  "id": "kk-dichtesterben-lambda-max",
+  "groesse": "Höchstes Zusatzrisiko des Dichtesterbens bei G = Gmax und BAL = G (Form λmax·(BAL/G)·exp(q·(G/Gmax − 1)))",
+  "wert": 0.0252,
+  "einheit": "1/a",
+  "bezugsjahr": 2016,
+  "geltung": "Hainich-Dün (Thüringen)",
+  "quelle": "schall-2025-exploratorien-waldinventuren",
+  "fundstelle": "eigene Auswertung der Einzelbauminventuren 1 und 2 (Datensätze 31718, 21426, 22846, 23368); Gleichgewicht bei Gmax",
+  "status": "belegt",
+  "anmerkung": "q = 31 nach Maximum-Likelihood an 22 ungenutzten Flächen (8 235 Bäume, 129 Tote); Log-Likelihood −634,96 gegen −637,33 nur BWI"
+ },
+ {
+  "id": "kk-sterben-buche-dick-steigung",
+  "groesse": "Steigung b des Alterssterbens dicker Buchen exp(a + b·(BHD − 80)/10) über dem BWI-Grundmodell",
+  "wert": 0.522,
+  "einheit": "je 10 cm",
+  "bezugsjahr": 2007,
+  "geltung": "ungenutzter Buchenwald, Thüringen",
+  "quelle": "holzwarth-2013-mortalitaet-hainich",
+  "fundstelle": "eigene Rechnung aus slp-holzwarth-buche-sterben-bhd060/080/100 abzüglich BWI-Grundmodell",
+  "status": "schaetzung",
+  "anmerkung": "a = −4,948; Prüfung an den ungenutzten Exploratorien-Flächen (Buchen ab 40 cm): beobachtet 13 Tote, BWI-Modell 12, mit Zusatz etwa 32 (Widerspruch, kleine Stichprobe)"
+ },
+ {
+  "id": "kk-unterdrueckung-gamma-buche",
+  "groesse": "Wachstumsminderung stark unterdrückter dünner Buchen: γ in ig·exp(γ·u), u = max(0, (BAL/G − 0,7)/0,3)·7/BHD",
+  "wert": -0.553,
+  "einheit": "1",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen (BWI)",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten, Grundflächenzuwachs mit dem Zuwachsmodell als Offset (Quasi-Poisson-PML, Trakt-Cluster)",
+  "status": "belegt",
+  "anmerkung": "Standardfehler 0,203; Fichte −0,424, Kiefer −0,764, Douglasie −0,804 (für Tanne übernommen), Eiche, ALH, ALN nicht signifikant"
+ },
+ {
+  "id": "kk-sterberate-hainich-buche-7-12cm",
+  "groesse": "Sterberate dünner Buchen (7–12 cm BHD) auf Exploratorien-Waldflächen ohne Nutzung in der Periode, Hainich-Dün",
+  "wert": 0.47,
+  "einheit": "%/a",
+  "bezugsjahr": 2016,
+  "geltung": "Hainich-Dün (Thüringen)",
+  "quelle": "schall-2025-exploratorien-waldinventuren",
+  "fundstelle": "eigene Auswertung der Einzelbauminventuren 1 und 2 (Datensätze 31718, 21426, 22846, 23368)",
+  "status": "belegt",
+  "anmerkung": "1 565 Buchen, 46 Tote; 12–20 cm 0,28, 20–40 cm 0,10, ab 40 cm 0,16 %/a"
+ },
+ {
+  "id": "kk-hoehenzuwachs-bwi-verhaeltnis-kurve",
+  "groesse": "Verhältnis des gemessenen Höhenzuwachses zur Verschiebung der Höhenkurve des Kerns, Fichte, Kurvenhöhe ab 28 m",
+  "wert": 1.3,
+  "einheit": "1",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen (BWI)",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der wiederholt gemessenen Höhen 2012–2022, Verhältnisschätzer je Klasse der Kurvenhöhe",
+  "status": "belegt",
+  "anmerkung": "Kurvenhöhe 0–15/15–22/22–28/ab 28 m: Fichte 1,10/1,15/1,21/1,30, Kiefer 1,07/1,32/1,50/1,41, Eiche 1,01/1,34/1,46/1,26, Buche 0,93/1,08/0,99/0,80; im Kern nicht angewendet, weil die Oberhöhe der Ertragstafel-Läufe dann deutlich über der Tafel liegt"
  }
 ]

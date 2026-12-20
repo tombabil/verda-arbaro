@@ -51,8 +51,12 @@ test('Zahlen stammen unverändert aus Parametersatz und Kennzahlen', () => {
   nah(P.arten.reh.zuwachsrate, eintrag('jagd-zuwachsrate-reh-th').wert / 100);
   nah(P.arten.rot.zuwachsrate, 0.75);
   nah(P.recht.eigenjagdMindestgroesse, 75);
-  nah(P.verbiss.referenz.eiche, 0.414);
-  nah(P.verbiss.referenz.alh, 0.566);
+  // Wildkopplung 2: Rechenweg mit BWI 2022 (Kalibrierziel), Verbissinventur 2013 nur noch als Vergleichswert
+  nah(P.verbiss.referenz2013.eiche, 0.414);
+  nah(P.verbiss.referenz2013.alh, 0.566);
+  nah(P.verbiss.referenz.eiche, eintrag('wi-bwi2022-leittriebverbiss-th-eiche').wert / 100);
+  nah(P.verbiss.referenz.tanne, eintrag('wi-bwi2022-leittriebverbiss-6l-tanne').wert / 100);
+  nah(P.verbiss.verduennungExponent, -eintrag('wi-bwi2022-verbiss-elastizitaet-pflanzenzahl').wert);
   nah(P.schaele.referenz.fichte, 0.052);
   assert.equal(herkunft('jagd-eigenjagd-mindestgroesse-th'), 'parametersatz');
   assert.equal(herkunft('wi-streifgebiet-reh-sommer'), 'kennzahl');
@@ -162,10 +166,14 @@ test('Verbiss: steigt mit der Dichte, Schwarzwild verbeißt nicht, über Äserh�
   assert.ok(rot.arten.eiche[2].verbiss > 0 && rot.arten.eiche[3].verbiss === 0);
 });
 
-test('Verbiss: Präferenz Edellaub > Eiche > Tanne/Buche > Fichte', () => {
+// Wildkopplung 2 (PRUEFBERICHT 8.4): vorher „Edellaub > Eiche > Tanne/Buche > Fichte“ nach der Verbissinventur 2013
+// und dem bayerischen Verhältnis Tanne/Buche. Die BWI 2022 misst in Thüringen sonstiges Laubholz > Eiche > Edellaub
+// > Buche ≈ Tanne > Fichte; die Prüfung folgt jetzt dem Kalibrierziel.
+test('[Kalibrierziel] Verbiss: Präferenz sonstiges Laubholz > Eiche > Edellaub > Buche ≈ Tanne > Fichte (BWI 2022)', () => {
   const v = W.verbiss({ dichte: { reh: P.arten.reh.referenzdichte } }).arten;
   const p = (a) => v[a][0].verbiss;
-  assert.ok(p('alh') > p('eiche') && p('eiche') > p('tanne') && p('tanne') > p('buche') && p('buche') > p('fichte'));
+  assert.ok(p('aln') > p('eiche') && p('eiche') > p('alh') && p('alh') > p('buche') && p('buche') > p('fichte'));
+  assert.ok(Math.abs(p('tanne') - p('buche')) < 0.03 && p('tanne') > p('fichte'));
 });
 
 test('Verdünnung, Winter, Schwerpunktbejagung wirken in die erwartete Richtung', () => {

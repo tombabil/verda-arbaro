@@ -1,6 +1,6 @@
 # Prüfbericht Ereignismodul
 
-Stand: 2026-12-19. Alle Werte lassen sich mit `node --test simulation/ereignisse/test/` und
+Stand 1: 2026-12-19 (Abschnitte 1–5). Stand 2: 2026-12-20 (Abschnitt 6). Stand 3: 2026-12-20 (Abschnitt 7, am Ende). Alle Werte lassen sich mit `node --test simulation/ereignisse/test/` und
 `kalibrierung.json` (Abschnitt `vergleich`) nachvollziehen. Die Toleranzen der Prüfungen sind bewusst weit.
 Sie fangen grobe Fehler ab, beweisen aber keine Güte. Die Abweichungen stehen hier offen.
 
@@ -137,3 +137,540 @@ gegenüber 2012–2017 (`simulation/kern/koeffizienten.json`, Teilperioden).
   der Volltext war nicht abrufbar. Dobor et al. 2020 ist nur als Kurzfassung bekannt.
 - Waldbrandstatistik Thüringen je Jahr. Bisher gibt es nur zwei Teilperioden.
 - Belege für alle Einträge in `FEHLENDE-PARAMETER.md`.
+
+
+## 6. Stand 2 (2026-12-20)
+
+Neu gegenüber Stand 1:
+
+- Befallsreihe aus den Geschäftsberichten 2015–2024 und dem Waldzustandsbericht 2025;
+- die amtliche Einschlagsstatistik 2006–2025 als Hauptvergleich für den zeitlichen Verlauf;
+- ein Käfermodell in drei Höhenstufen mit Sturmverzug, Dichteterm und HTI-Deckel;
+- ein Dürre-Zuschlag für unterdrückte Bäume.
+
+Kennzahlen: `wissen/zahlen/ereignismodul.json` (`em-buchdrucker-*`, `em-borkenkaefer-*`, `em-sturm*`, `em-trockenschaeden-*`, `em-wze-*`, `em-phenips-*`) und `holzeinschlag-schadholz-thueringen.json` (`hs-*`, nur gelesen).
+
+### 6.1 Beobachtungsreihen
+
+| Reihe | Quelle | Sicherheit |
+|---|---|---|
+| Stehendbefall Gesamtwald 1976–2024 | Waldzustandsbericht 2025, Abb. 39 | aus Grafik abgelesen, ± 0,01–0,02 Mio. Fm |
+| Befall 2015 (Jun–Dez), 2016, 2017 | Geschäftsberichte 2015, 2017 | Textwerte, Bezug 2015 nicht ausdrücklich |
+| Befall 2018, 2019 (Buchdrucker allein) | Geschäftsbericht 2019, Tabelle S. 11 | Tabellenwerte |
+| Befall 2020–2024 | Geschäftsberichte 2020, 2022, 2024 | Textwerte, gerundet |
+| Borkenkäfer an Fichte 2018–2021 (mit Kupferstecher), Wurf/Bruch, Trockenheit | Geschäftsbericht 2021, Tab. 1 | Tabellenwerte |
+| Befall 2025 Jan–Sep, Anteil Jan–Sep 2018–2024 | Waldzustandsbericht 2025, S. 30, Abb. 22 | Text; Anteil aus Grafik abgelesen |
+| WZE-Ausfallrate Fichte 2015–2025, Überlebende 2017 → 2025 | Waldzustandsbericht 2025, Abb. 4, S. 11 | 2015–2023 aus Grafik abgelesen (± 0,1 Prozentpunkte), 2024/25 Text |
+| Insekten-Schadholzeinschlag Fichtengruppe 2006–2025 | amtliche Statistik (`hs-schadholz-insekten-fichte-th-reihe`) | Tabellenwerte |
+
+Widersprüche:
+
+- **2003:** Grafik etwa 0,33 Mio. Fm, Waldschutzinformation 473.400 Fm. Kennzahl `em-buchdrucker-befall-2003-grafik-th` ist als „umstritten“ geführt; die Kalibrierung nimmt 2003 als Spanne.
+- **2019:** Die Spanne 2,1–2,3 Mio. löst sich auf: 2,1 Mio. ist der Buchdrucker allein, 2,3 Mio. mit Kupferstecher.
+- **Befall gegen Einschlag:** Der Einschlag ist das 0,944-Fache des Befalls, mit 27 % Verzug ins Folgejahr (Schätzung aus der Überlappung 2018–2024). Bundesweit erfasst die Statistik nur etwa 81 % des Einschlags (`hs-amtliche-statistik-erfassungsgrad-de`). In Thüringen liegt der Einschlag also näher am Befall, als dieser Erfassungsgrad erwarten ließe. Mögliche Gründe sind m³ ohne gegen mit Rinde, Kupferstecher im Einschlag und abweichende Stichtage. Ungeklärt.
+- **WZE gegen BWI:** Die Ausfallrate der Fichte lag 2018–2022 im Mittel bei etwa 7,2 %/a (WZE, Kronendach, einschließlich Entnahmen), die BWI-Rate bei 2,2 %/a (alle Stämme ab 7 cm). Damit ist die Stand-1-Einschätzung „planar fünfmal zu hoch“ nicht mehr haltbar. Gegen die WZE liegt das Modell im Faktor 2.
+
+### 6.2 Käfer: Nachrechnung Soll / Stand 1 / Stand 2
+
+Befall in Mio. m³ (Fm). Soll: Befallsreihe, 2004–2008 aus Grafik, 2025/2026 Teiljahre ÷ 0,82. Stand 1: Befall laut der damaligen `kalibrierung.json`.
+
+| Jahr | Soll | Stand 1 | Stand 2 |
+|---|---|---|---|
+| 2002 | 0,007 | 0,022 | 0,017 |
+| 2003 | 0,33–0,47 (umstritten) | 0,58 | 0,33 |
+| 2004 | 0,30 | 0,31 | 0,37 |
+| 2005 | 0,12 | 0,17 | 0,20 |
+| 2006 | 0,22 | 0,25 | 0,15 |
+| 2007 (Kyrill) | 0,14 | 1,14 | 0,23 |
+| 2008 | 0,37 | 0,59 | 0,61 |
+| 2018 | 0,71 | 2,36 | 0,62 |
+| 2019 | 2,10 | 5,13 | 2,80 |
+| 2020 | 3,50 | 3,66 | 4,37 |
+| 2021 | 3,51 | 1,82 | 3,60 |
+| 2022 | 3,85 | 3,35 | 5,51 |
+| 2023 | 5,90 | 1,78 | 5,10 |
+| 2024 | 3,40 | 0,85 | 2,50 |
+| 2025 | ≈ 0,53 | 0,30 | 0,51 |
+| 2026 | ≈ 0,058 | 0,22 | 0,14 |
+| Summe 2018–2025 | 23,5 | 19,3 | 25,0 |
+
+Einschlag Insektenholz Fichtengruppe (Mio. m³ o. R.), amtlich gegen Stand 2 (ε·((1 − 0,27)·B_t + 0,27·B_{t−1})):
+
+| Jahr | 2008 | 2013 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| amtlich | 0,37 | 0,11 | 0,12 | 0,61 | 1,43 | 2,83 | 3,24 | 3,17 | 5,28 | 4,24 | 1,20 |
+| Stand 2 | 0,48 | 0,03 | 0,04 | 0,43 | 2,09 | 3,72 | 3,60 | 4,72 | 4,92 | 3,02 | 0,99 |
+
+Summe 2018–2025: amtlich 22,0, Stand 2 23,5. Stand 1 lag gegen das Insektenholz aller Arten 2020–2025 bei 4,40 / 2,74 / 2,58 / 2,56 / 1,31 / 0,57 gegen 2,87 / 3,27 / 3,19 / 5,30 / 4,27 / 1,23.
+
+Lesart:
+
+- **Zeitlicher Verlauf.** Der Befallsgipfel liegt jetzt 2022/2023 (Stand 1: 2019), der Einschlagsgipfel 2023 wie beobachtet.
+  - 2018 liegt im Faktor 0,87 (Stand 1: 3,3).
+  - 2023–2025 liegen im Faktor 0,74–0,96 (Stand 1: 0,25–0,57).
+  - 2022 ist um den Faktor 1,4 zu hoch (Befall 5,5 gegen 3,85).
+  - Der Einbruch 2026 wird erreicht (0,14 gegen ≈ 0,06; Faktor 2,4).
+- **Kyrill.** Der Befall steigt erst 2008 (Modell 0,23 → 0,61; Soll 0,14 → 0,37). Das ist der beobachtete Verzug ins Folgejahr. Stand 1 hatte den Gipfel schon 2007 (1,14).
+- **Ruhige Jahre.** Der Einschlag 2012–2017 ist im Modell 2- bis 4-mal zu klein (0,01–0,06 gegen 0,05–0,12). Dort enthält das Insektenholz vermutlich auch andere Käfer und zufällige Funde; deshalb gehen diese Jahre nur halb gewichtet ein. 2004–2009 ist das Modell etwas zu hoch.
+- **Parameter** (`kalibrierung.json`): H0 = 43,4, rS = 0,522, rg = 3,98, λ = 0,77, m = 1, ω = 0,25, rD = 19,2; Fehler 7,44.
+  - rD (Massenbefall überwindet die Abwehr) ist der wichtigste neue Term: In der Vorstudie stieg der Fehler ohne ihn von 6,1 auf 10,7.
+  - m = 1: Das Modell mischt die Käfer zwischen den Stufen vollständig. Die Stufen unterscheiden sich dann nur über Generationenzahl und Vorrat.
+- **Untere Schranke WZE verfehlt.** Laut WZE leben 35 % der Fichten von 2017 im Jahr 2025 noch. Im Modell stehen nur 19 % des befallsfähigen Vorrats von 2017 noch. Das Modell erschöpft den befallsfähigen Vorrat also zu stark. Der Einbruch 2025/26 wird über diese Erschöpfung erklärt, weil die Witterung 2026 (HTI 2,8, drei Generationen planar) keinen Einbruch hergibt. Eine stärkere Gewichtung der Schranke (Faktor 100) hebt H0 nur auf 47, und der Fehler steigt auf 8,6. Bekannte Abweichung.
+
+### 6.3 Höhenstufen
+
+Regionaler Befall je Stufe (Mio. m³), Gipfeljahre:
+
+| Stufe | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Gipfel |
+|---|---|---|---|---|---|---|---|---|---|
+| planar-kollin | 0,25 | 1,18 | 1,95 | 1,37 | 0,91 | 0,21 | 0,02 | 0,00 | 2020 |
+| submontan | 0,24 | 1,06 | 1,65 | 1,56 | 2,91 | 2,73 | 1,06 | 0,16 | 2022 |
+| montan | 0,13 | 0,55 | 0,76 | 0,67 | 1,69 | 2,17 | 1,42 | 0,36 | 2023 |
+
+Das entspricht der Beschreibung der Quellen: 2018/19 Schwerpunkt im Tief- und Hügelland, ab 2020 Verlagerung nach Thüringer Wald und Schiefergebirge, 2023 das Tiefland weitgehend fichtenfrei, 2024 Schwerpunkte in Mittelgebirgs-Forstämtern.
+
+Bestandsebene: reiner Fichtenbestand (35 und 45 cm, alles befallsfähig), Käferabgang in % der Stämme je Jahr, 100 Läufe, mitgeführter Bestandszustand:
+
+| Stufe | 2018–2022 | 2023–2025 |
+|---|---|---|
+| planar-kollin | 58 | 70 |
+| submontan | 18 | 57 |
+| montan | 5 | 23 |
+
+- Landesmittel nach φ (0,2/0,4/0,4) für 2018–2022: etwa 21 %/a für voll befallsfähige Bestände. WZE: 7,2 %/a für alle Kronendach-Fichten einschließlich nicht befallsfähiger.
+- Ein planarer Altfichtenbestand stirbt im Modell 2019–2021 fast ganz ab. Das deckt sich mit „Tief- und Hügelland weitgehend fichtenfrei“, ist für ein Spiel aber hart.
+- Der regionale Befallsanteil am noch vorhandenen befallsfähigen Vorrat lag 2022 planar bei 72 %. Die eigene Population im Bestand (κ) verstärkt das um etwa ein Viertel.
+- PHENIPS-Probe: Das Modell legt submontan in 3 von 10 Jahren (2016–2025) eine dritte Generation an (g > 2), beobachtet in Schleiz sind 5. Montan legt das Modell keine an, beobachtet in Neuhaus ist eine (2018). Das Modell ist in der Höhe um etwa 0,1–0,2 Generationen zu kühl.
+
+### 6.4 Verzug Sturm → Massenbefall, Eingriffe aus Stand 1
+
+- **Verzug.** Belegt ist „meist im Folgejahr; in Dürrejahren noch im selben Jahr“ (`em-befall-nach-sturm-verzoegerung-th`). Wie viel schon im Sturmjahr wirkt, ist Spielannahme: ψ = 0,25 (`kaefer-sturmholz-brut-sofortanteil`). Dürre wirkt über S ohne Verzug.
+- **Bezug auf den Anfangsvorrat** (Umgebung = Befall ÷ H0): beibehalten, jetzt je Stufe (B_k ÷ H0_k). In der Region ist das genau der Normierer der kalibrierten Dynamik; Region und Bestand rechnen damit gleich.
+- **Sturmholz gegen H0:** beibehalten, aber nur der nicht aufgearbeitete Teil (1 − s_ref) geht in den Brutpool, und zwar verzögert. Das Sturmholz verteilt sich nach dem vorhandenen Vorrat auf die Stufen. Der Vorrat verliert das ganze Sturmholz.
+- **Wiederaufbau nach 30 Jahren:** beibehalten, je Stufe; für die Kalibrierung unerheblich. Die Kalamitätsverluste 2019–2024 werden 2049–2054 wieder befallsfähig; das erzeugt in den Langzeitläufen eine zweite Welle (planar, realistisch). Der Waldumbau pflanzt weniger Fichte (nach dem Geschäftsbericht 2023 deutlich weniger Fichtenpflanzen); die Annahme überschätzt den Wiederaufbau deshalb eher.
+
+### 6.5 Vorhersageprüfung
+
+Kalibriert auf einem Teil der Jahre, Rest vorhergesagt (dieselbe Modellstruktur):
+
+| Kalibrierung | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|---|
+| Soll | 0,71 | 2,10 | 3,50 | 3,51 | 3,85 | 5,90 | 3,40 | ≈ 0,53 | ≈ 0,058 |
+| bis 2022 (2023–2026 vorhergesagt) | 0,64 | 2,63 | 3,41 | 2,52 | 4,95 | **3,75** | **1,70** | **0,73** | **0,88** |
+| ohne 2018–2022 (vorhergesagt) | 0,70 | **6,69** | **16,6** | **9,22** | **8,13** | 7,17 | 2,51 | 0,45 | 0,10 |
+
+- Ohne die letzten Jahre trifft das Modell 2023 und 2024 nur zur Hälfte bis zu zwei Dritteln. Den Einbruch 2026 verfehlt es um den Faktor 15: Ohne diese Jahre ist H0 nicht bestimmt (85,6, nahe der Obergrenze), und es gibt keine Erschöpfung.
+- Ohne 2018–2022 schießt der Gipfel um den Faktor 2–5 über (H0 an der Obergrenze, rg = 14).
+- Ergebnis: Die Parameter sind nur mit der ganzen Kalamität bestimmt. Für Vorhersagen außerhalb des Kalibrierbereichs taugt das Modell nur grob.
+- Vorstudie zur Aufteilung φ: Mit 0,3/0,4/0,3 sank der Fehler, aber der Gipfel lag dann planar 2023. Das widerspricht den Quellen; deshalb bleibt es bei 0,2/0,4/0,4.
+
+### 6.6 Klimastufen: Fichte über 50 Jahre
+
+Reiner Fichtenbestand (350 Stämme/ha, 35 cm, 28 m), ohne Kern-Wachstum, Abgänge angewandt, 20 Läufe. Die Region startet nach der beobachteten Geschichte bis 2026. Werte: verbleibende Stämme in % nach 10 … 50 Jahren; in Klammern die Anteile der Abgangsursachen in % der Ausgangsstämme nach 50 Jahren.
+
+**Lehrjahre**
+
+| Stufe | 10 | 20 | 30 | 40 | 50 | Ursachen |
+|---|---|---|---|---|---|---|
+| planar-kollin | 98 | 97 | 95 | 94 | 92 | Sturm 5, Käfer 3 |
+| submontan | 98 | 97 | 96 | 95 | 93 | Sturm 5, Käfer 1 |
+| montan | 98 | 97 | 96 | 95 | 93 | Sturm 5, Käfer 1 |
+
+**Realistisch**
+
+| Stufe | 10 | 20 | 30 | 40 | 50 | Ursachen |
+|---|---|---|---|---|---|---|
+| planar-kollin | 81 | 62 | 45 | 32 | 27 | Sturm 15, Käfer 58 |
+| submontan | 90 | 85 | 79 | 74 | 70 | Sturm 15, Käfer 15 |
+| montan | 92 | 88 | 84 | 80 | 76 | Sturm 16, Käfer 8 |
+
+**Klimakrise**
+
+| Stufe | 10 | 20 | 30 | 40 | 50 | Ursachen |
+|---|---|---|---|---|---|---|
+| planar-kollin | 56 | 9 | 0 | 0 | 0 | Sturm 11, Käfer 89 |
+| submontan | 80 | 55 | 15 | 2 | 0 | Sturm 19, Käfer 81 |
+| montan | 86 | 73 | 51 | 26 | 2 | Sturm 30, Käfer 68 |
+
+Mit endemischem Start (ohne die Erschöpfung von 2019–2025) sind die Verluste in den ersten 20 Jahren größer:
+
+| Stufe | Realistisch 20 J. | Realistisch 50 J. | Klimakrise 20 J. | Klimakrise 50 J. |
+|---|---|---|---|---|
+| planar-kollin | 33 | 9 | 0 | 0 |
+| submontan | 67 | 45 | 12 | 0 |
+| montan | 79 | 63 | 27 | 0 |
+
+Begründung des Verlaufs in der Klimakrise:
+
+- Gefahren sehen höchstens den HTI von 2018 (`gefahren-hti-deckel`; in Klimakrise liegt der HTI in 11–13 % der Jahre darüber, bis 7,4). Die Generationen sind auf 3 begrenzt. Kein Jahr ist für den Käfer also schlimmer als 2018 im Tiefland.
+- Durch die Erwärmung (Ziel +4,3 K bis 2085) erreichen submontane und montane Lagen nach und nach die Generationenzahl des Tieflands. Dort wiederholt sich, was 2018–2023 im Tiefland beobachtet wurde. Landesweit lebten laut WZE nach acht Jahren noch 35 % der Fichten.
+- Gegen Stand 1 („submontan nach 22–26 Jahren halbiert, nach 45 fast leer“) ändert sich wenig: submontan halbiert nach etwa 20 Jahren, leer nach etwa 40; montan halbiert nach etwa 30 Jahren.
+- Der Deckel greift selten, weil die Erwärmung vor allem über die Generationenzahl wirkt.
+- Ob das für das Spiel zu hart ist, ist eine Gestaltungsfrage. Die Jahresraten liegen nicht über den im Modell nachgerechneten Raten 2018–2025 der jeweils wärmsten Stufe (planar bis 100 %/a).
+- Die Rangfolge Lehrjahre < Realistisch < Klimakrise gilt für jede Art (`langzeit.test.js`).
+
+### 6.7 Dürre und Größe
+
+Vorher: gleiche Wahrscheinlichkeit je Baum, unabhängig von Größe und Stellung. Die Kalibrierung lief am Volumen (Altbuchen 2019, Trockenheitsholz Buche/sLh); damit trafen die Abgänge vor allem Volumen, nicht die Unterschicht.
+
+Neu (`duerre-unterdrueckte`):
+
+- Bäume unter 0,5·Dq bekommen einen Zuschlag von (3,15 − 1) × 0,26 %/a ÷ 0,75 × D ÷ 0,079. Das sind 3,7 %/a im Jahr nach 2018 und im Mittel 2016–2022 0,75 %/a.
+- Beleg: Übersterben im Hainich in der Dürreperiode, vor allem unter halbem Dq (`kk-sterben-hainich-2016-2022-verhaeltnis-bwi`).
+- Annahmen: Das ganze Übersterben wird dieser Klasse zugeschrieben, als Zuschlag auf ihre Grundrate; es gilt für alle Arten.
+- Der Kern rechnet dieses Übersterben bewusst nicht in die Grundsterblichkeit (Kern-Prüfbericht, Abschnitt 11.2); doppelt gezählt wird also nichts.
+- Prüfung: In `einheiten.test.js` stirbt im Dürrejahr die 10-cm-Buche mehr als 1,5-mal so oft wie die 45-cm-Buche.
+
+### 6.8 Prüfungen und bekannte Abweichungen
+
+`node --test simulation/ereignisse/test/`: 45 Prüfungen, 43 bestanden, 2 als offen (todo) markiert, 0 fehlgeschlagen. Geändert gegenüber Stand 1, ohne Toleranzen zu erweitern:
+
+- Die Käfer-Nachrechnung prüft gegen die neue Befallsreihe statt gegen Schadholz 2020–2025 (Toleranzen unverändert: Summe 2018–2022 Faktor 1,6; 2018–2025 Faktor 1,3; jedes Jahr Faktor 5; 2003 Faktor 2 um die Spanne; 2026 Faktor 10).
+- Kyrill: Der Anstieg wird jetzt im Folgejahr 2008 geprüft statt im Sturmjahr 2007, weil die neue Reihe und der Waldzustandsbericht den Verzug belegen.
+- Neu:
+  - Einschlagsstatistik 2018–2025 (Summe Faktor 1,3, jedes Jahr Faktor 2);
+  - Wanderung des Gipfels von planar nach montan;
+  - Summe der Stufen gleich Landeswert;
+  - Fichte gegen WZE (Faktor 2,5);
+  - Dürre nach Größe.
+- **Bekannte Abweichung (todo):** Doppelzählungsprüfung Fichte gegen BWI.
+  - Kern + Ereignisse 12,2 %/a gegen 2,24 %/a im submontanen Mischbestand (Stand 1: 3,9).
+  - Gewichtet über alle Arten 3,5 gegen 0,83 %/a.
+  - Die Prüfungen laufen weiter und sind sichtbar als offen markiert. Ohne Fichte bestehen beide mit unveränderter Toleranz (Kiefer 1,13/0,65, Buche 0,97/0,64, Eiche 1,74/1,24, Lärche 1,12/0,64, ALH 1,82/1,23, ALN 2,17/1,64 %/a).
+  - Gegen die WZE-Ausfallrate (7,2 %/a) liegt Fichte im Faktor 1,7.
+- **Betrieb:** `node --test simulation/betrieb/test/` meldet 11 von 12 bestanden. „Wenige Hektar: Plausibilität“ schlägt fehl (`letzte(nichts).V > s.V + 100`, Fichtenbestand ohne Eingriff). Vermutlich eine Folge des stärkeren Käferbefalls in Stand 2. Nicht repariert, da außerhalb des Moduls.
+
+### 6.9 Offene Punkte (Stand 2)
+
+- Fichtenvorrat je Höhenstufe für Thüringen (heute Spielannahme φ).
+- Klärung Befall 2003 (0,33 gegen 0,47 Mio. Fm) und des Verhältnisses Befall ÷ Einschlag in Thüringen.
+- Ursache des Einbruchs 2025/26 jenseits der Erschöpfung (Gegenspieler, Hitze über 30 °C). Mit ihr ließe sich die WZE-Schranke einhalten.
+- Befallstabelle 2004–2017 statt Grafikablesung.
+- Größenklassen des Hainich-Übersterbens als Kennzahl (Anteil der Bäume unter 0,5·Dq), damit der Dürrezuschlag nicht die ganze Übersterblichkeit einer Klasse zuschreiben muss.
+
+
+## 7. Stand 3 (2026-12-20): Käfer mit Klumpung, Einheiten, Vergleichsgrößen
+
+Anlass: Befunde aus Stand 2 – das Modell ließ 2025 nur 19 % des befallsfähigen Fichtenvorrats von 2017 stehen
+(WZE: 35 % leben), zwei Fichtenprüfungen gegen die BWI standen als offen (todo), die Vorhersageprüfung war schwach,
+das Verhältnis Einschlag ÷ Befall (0,944) war ungeklärt, und im Betrieb scheiterte eine Plausibilitätsprüfung.
+Abschnitt 6 bleibt als Stand 2 stehen.
+
+### 7.1 Ursachen
+
+**(d) Einheiten von Befall und Einschlag.** Die Befallsmeldungen nennen „Fm“, die Einschlagsstatistik
+Erntefestmeter ohne Rinde (Efm o. R.), der Fichtenvorrat Vorratsfestmeter mit Rinde (Vfm m. R.). Die Wissensbasis
+setzt 1 Efm o. R. ≈ 0,8 Vfm m. R. (`wm-efm-vfm-verhaeltnis`, Faustwert).
+
+| Lesart der Befallsmeldung | Befall 2018–2025 in Efm o. R. | amtlich erfasst | erfasst ÷ Befall | hochgerechnet mit 81 % ÷ Befall |
+|---|---|---|---|---|
+| Vfm m. R. | 23,9 × 0,8 = 19,1 | 22,0 | 1,15 | 1,42 |
+| Efm o. R. | 23,9 | 22,0 | 0,92 | 1,14 |
+
+(23,9 = Buchdrucker 23,5 + Kupferstecher 2018–2021 rund 0,4 Mio. Fm.) Als Vfm m. R. gelesen hätte die Statistik
+schon ohne Hochrechnung mehr Holz erfasst, als befallen war. Als Efm o. R. passen beide Reihen: erfasst 92 % des
+gemeldeten Befalls, hochgerechnet 14 % mehr (Restbefall Oktober–Dezember 2025, Mitnahme umstehender Bäume,
+Trockenholz). Das Modul liest die Befallsmeldungen deshalb als Efm o. R. (`kaefer-befall-einheit`, Spielannahme mit
+Begründung). Folgen im Code: Der endemische Anteil e ist jetzt Befall 2002 ÷ Fichtenvorrat in Efm (1,19·10⁻⁴ statt
+9,5·10⁻⁵, Stand 2 teilte Fm durch Vfm), die Obergrenze von H0 ist 1,2 × 57,4 = 68,8 statt 86 Mio. Im Bestand rechnet
+das Modul mit Anteilen, die Einheit kürzt sich; Abgangsvolumen bleiben Vfm m. R. (Volumenfunktion des Kerns).
+
+**(a) Zu viel Fichte verloren.** Die Einheiten erklären (a) nicht: Das Überleben H₂₀₂₅ ÷ H₂₀₁₇ ist ein Verhältnis
+derselben Einheit. Ursachen:
+
+1. Struktur: Im Mittelfeldmodell sieht jeder Rest-Fichtenbestand den Landesdruck. Der Einbruch 2025/26 (3,4 → 0,53
+   → 0,058 Mio. Fm) bei mittlerer Witterung (2026 HTI 2,8, planar drei Generationen) ließ sich nur durch Erschöpfung
+   des Vorrats erklären, also mit 19 % Überleben.
+2. Gewichtung: Die WZE-Schranke ging mit Gewicht 1 ein und verlor gegen die Reihen.
+3. Bestand: Jeder Bestand erlitt jedes Jahr den Landesdruck, verstärkt um die eigene Population des Vorjahrs
+   (`aVorjahr`, rund +25 %), bei vollständiger Mischung zwischen den Stufen (m = 1). Ein planarer Altbestand verlor so
+   58–70 % der Stämme je Jahr.
+
+Prüfung, ob WZE und Reihen zugleich erfüllbar sind: Die WZE zählt nach allen Abgängen. Die reguläre Nutzung der
+Fichtengruppe 2018–2025 betrug 5,15 Mio. Efm (`em-fichte-regulaere-nutzung-2018-2025-th`), 9,0 % des Vorrats in Efm,
+hochgerechnet höchstens 11,1 %. Käfer und Sturm allein müssen also 35–39 % stehen lassen (`kaefer-wze-band`).
+Gegenprobe ohne Modell: Schadholz und reguläre Nutzung der Fichte 2018–2025 zusammen 31,2 Mio. Efm erfasst, 54 % des
+Vorrats in Efm, hochgerechnet 67 % – passend zu 65 % Ausfall in der WZE. Die Reihen und die WZE widersprechen sich
+also nicht; das Mittelfeldmodell konnte beide nur nicht zugleich treffen. Mit WZE-Band (Gewicht 100):
+
+| Modell | Fehler Reihen | Überleben 2017 → 2025 | Fehler gesamt |
+|---|---|---|---|
+| Stand 2 (Parameter von Stand 2 im neuen Fehlermaß) | 9,85 | 0,19 | 46,3 |
+| Mittelfeld (κ = ∞) mit WZE-Band, neu kalibriert | 10,68 | 0,343 | 10,68 |
+| Stand 3, Klumpung κ = 1,48 | 9,91 | 0,349 | 9,91 |
+
+Die Klumpung erfüllt die WZE, ohne die Reihen schlechter zu treffen als Stand 2. Was die Modellgröße trifft: Das
+Modell trifft das Überleben des befallsfähigen Vorrats durch Käfer und Sturm (Vorratsanteil); die WZE ist eine
+Stammzahl-Stichprobe des Kronendachs. Beide werden gleichgesetzt; dazu passt, dass das Mittel über viele Bestände
+(Stammzahl der Bäume ab 25 cm) 0,356 ergibt.
+
+**(b) Doppelzählung Fichte gegen BWI.** Was womit vergleichbar ist:
+
+- Die BWI-Teilperioden (`teilperioden_ci2017`) zählen Probebäume der Winkelzählprobe, also grundflächengewichtet,
+  alle Fichten ab 7 cm im ganzen Land, als Periodenrate (Abgang ÷ Probebäume 2017 ÷ Jahre). Schadholz erscheint als
+  genutzt; die Prüfung rechnet „tot + zusätzlich genutzt gegenüber 2012–2017“.
+- Stand 2 verglich damit einen einzelnen submontanen Bestand, nach Stammzahl, jedes Jahr vom vollen Bestand neu
+  gerechnet (12,2 %/a). Das ist eine andere Größe: kein Landesmittel, keine Höhenstufen, kein abnehmender Bestand.
+- Vergleichbar ist das Landesmittel über viele Bestände mit eigener Disposition und über die Höhenstufen (φ),
+  grundflächengewichtet, mit abnehmendem Bestand (`test/hilfen.js → fichteLandesmittel`, Kohorten 15/30/45 cm).
+- Dieselbe Größe folgt modellfrei aus den Reihen: (Befall 13,68 + Wind-Schadholz Fichte 1,70 Mio.) ÷ 57,4 Mio. Efm ÷
+  5 Jahre = 5,36 %/a.
+
+| 2017/18–2022, Fichte | %/a |
+|---|---|
+| Modell, Landesmittel (Kern 0,18 + Ereignisse 8,43) | 8,61 |
+| Reihen (Befall + Wind) ÷ Vorrat, plus Kern | 5,54 |
+| BWI, Formel des Tests (tot + zusätzlich genutzt) | 2,24 |
+| BWI mit verdrängter regulärer Nutzung (reguläre Nutzung 2018–2022 nur 58 % des ruhigen Mittels) | 3,29 |
+| WZE-Ausfallrate 2018–2022 (Jahresrate der Lebenden) | 7,15 (Modell als Jahresrate: 10,8) |
+
+- Modell gegen Reihen: Faktor 1,55. Zusammengesetzt aus dem Überschuss 2019–2022 (Befall 17,9 statt 13,7, ×1,31)
+  und einem zu kleinen befallsfähigen Vorrat 2017 in der Region (44 statt 53 Mio. Efm, ×1,2; der Regionalvorrat
+  wächst zwischen den Kalamitäten nicht nach, FEHLENDE-PARAMETER). Prüfung mit der Toleranz der Reihensumme
+  2018–2022 (Faktor 1,6): bestanden.
+- Die Reihen liegen selbst um den Faktor 2,5 über der BWI-Formel (1,7 mit verdrängter Nutzung). Mögliche Gründe:
+  BWI-Aufnahme 2021/22 (die Verluste 2022 fehlen zum Teil), Vorrat 2017 unterschätzt (BWI-3-Hektarvorrat × BWI-4-Fläche),
+  kleine Stichprobe (1.141 Fichten-Probebäume). Das ist ein Widerspruch zwischen den Quellen, kein Modellfehler.
+- Ergebnis: Die BWI-Prüfungen sind keine offenen Punkte mehr, sondern bekannte Abweichungen mit dokumentiertem Wert
+  (Muster `bekannteAbweichung`, Kopie in `test/hilfen.js`): Fichte ÷ BWI 3,85 (dokumentiert 3,3–4,4, Soll 0,4–2,5);
+  alle Arten gewichtet 2012–2022 3,05 (dokumentiert 2,4–3,4, Soll 0,5–2). Ohne Fichte bestehen alle Arten wie bisher
+  (gewichtet 1,44). Neu bestehbare Prüfungen: Fichte gegen die Reihen (Faktor 1,6), gegen die WZE-Ausfallrate
+  (1,51, Faktor 2,5) und das WZE-Band 2018–2025 (0,356 in 0,35–0,39).
+
+### 7.2 Klumpung (`kaefer-klumpung`)
+
+Belege, dass Befall geklumpt auftritt: 110.963 ha Kahlflächen bis Ende 2023 (`em-schadflaeche-2018-2023-th`) bei rund
+21 Mio. Efm Käfer- und Sturmholz – nur rund 190 Efm/ha, weniger als ein voll bestockter Fichtenbestand (≈ 307 Efm/ha):
+Der Verlust fiel überwiegend als Totalausfall ganzer Bestände an. 2026 lagen 70 % des Befalls in 5 von 24 Forstämtern
+(`em-buchdrucker-befall-2026-anteil-fuenf-forstaemter-th`, `em-forstaemter-anzahl-th`); drei davon waren schon 2024
+Schwerpunkte, die Herde sind also beständig.
+
+Abbildung: feste Disposition z je Bestand, Gamma(κ, κ) über die Bestände (Mittel 1); die Überlebenden einer Stufe
+nach dem aufsummierten Druck Λ sind Gamma(κ, κ + Λ). Der Regionalbefall ist damit genau das Mittel über die Bestände
+(Prüfung: je Stufe und Jahr 2019–2025 innerhalb ± 15 %; gemessen 0–3 %, 2018 wegen des endemischen Abzugs 20 %
+darunter). κ ist kalibriert (1,48); mit κ fest 0,5 / 0,7 / 1,0 steigt der Fehler auf 11,9 / 10,3 / 9,99.
+
+Verteilung zwischen den Beständen 2018–2025 (reiner Fichtenbestand 35 cm, 400 Bestände je Stufe, Käferverlust
+kumuliert in % der Ausgangsstämme):
+
+| Stufe | verschont (< 10 %) | teilweise | ganz (≥ 90 %) | Median des Verlusts | 10 % / 90 % der Bestände |
+|---|---|---|---|---|---|
+| planar-kollin | 1 | 39 | 60 | 95 | 51 / 99 |
+| submontan | 2 | 75 | 23 | 72 | 26 / 95 |
+| montan | 8 | 90 | 2 | 41 | 12 / 74 |
+
+Bekannte Abweichungen (nur im Bericht, keine gleichartige Messgröße):
+
+- Bis Ende 2023 ganz gefallen (< 10 % stehen): planar 59 %, submontan 16 %, montan 1 %, nach φ gewichtet 19 % der
+  Fichtenbestände. Kahlflächen 2023 ÷ Fichtenfläche (BWI 4) = 59 %, allerdings einschließlich Kahlflächen anderer
+  Baumarten und mit unsicherem Nenner. Das Modell verteilt den Verlust also gleichmäßiger, als die Kahlflächen
+  nahelegen (grob Faktor 2,5).
+- 2026 tragen die 21 % am stärksten befallenen Bestände im Modell 36 % des Befalls; beobachtet tragen 21 % der
+  Forstämter 70 %. Die Zahlen messen Verschiedenes (Forstamt gegen Bestand, Höhenstufe eingeschlossen), zeigen aber
+  dieselbe Richtung.
+- Stärkere Klumpung verträgt die Befallsreihe nicht: Mit κ ≤ 0,7 überschießt 2020–2022 auf das 1,5- bis 1,9-Fache.
+
+### 7.3 Nachrechnung Soll / Stand 2 / Stand 3
+
+Befall in Mio. Fm (Efm o. R.); Soll wie in 6.2, 2006–2017 aus der Langzeitgrafik.
+
+| Jahr | Soll | Stand 2 | Stand 3 |
+|---|---|---|---|
+| 2002 | 0,007 | 0,017 | 0,024 |
+| 2003 | 0,33–0,47 | 0,33 | 0,34 |
+| 2004 | 0,30 | 0,37 | 0,45 |
+| 2005 | 0,12 | 0,20 | 0,23 |
+| 2006 | 0,22 | 0,15 | 0,14 |
+| 2007 (Kyrill) | 0,14 | 0,23 | 0,21 |
+| 2008 | 0,37 | 0,61 | 0,58 |
+| 2009 | 0,18 | – | 0,17 |
+| 2010 | 0,032 | – | 0,052 |
+| 2011 | 0,015 | – | 0,020 |
+| 2012 | 0,032 | – | 0,014 |
+| 2013 | 0,10 | – | 0,039 |
+| 2014 | 0,097 | – | 0,033 |
+| 2015 | 0,063 | – | 0,067 |
+| 2016 | 0,080 | – | 0,072 |
+| 2017 | 0,12 | – | 0,051 |
+| 2018 | 0,71 | 0,62 | 0,63 |
+| 2019 | 2,10 | 2,80 | 3,03 |
+| 2020 | 3,50 | 4,37 | 4,94 |
+| 2021 | 3,51 | 3,60 | 3,93 |
+| 2022 | 3,85 | 5,51 | 5,39 |
+| 2023 | 5,90 | 5,10 | 5,05 |
+| 2024 | 3,40 | 2,50 | 2,46 |
+| 2025 | ≈ 0,53 | 0,51 | 0,53 |
+| 2026 | ≈ 0,058 | 0,14 | 0,17 |
+| Summe 2018–2025 | 23,5 | 25,0 | 26,0 |
+
+Einschlag Insektenholz Fichtengruppe (Mio. m³ o. R.), amtlich / Stand 2 / Stand 3:
+
+| Jahr | 2008 | 2013 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Summe 18–25 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| amtlich | 0,37 | 0,11 | 0,12 | 0,61 | 1,43 | 2,83 | 3,24 | 3,17 | 5,28 | 4,24 | 1,20 | 22,0 |
+| Stand 2 | 0,48 | 0,03 | 0,04 | 0,43 | 2,09 | 3,72 | 3,60 | 4,72 | 4,92 | 3,02 | 0,99 | 23,5 |
+| Stand 3 | 0,45 | 0,03 | 0,05 | 0,45 | 2,25 | 4,18 | 3,97 | 4,71 | 4,85 | 2,98 | 0,99 | 24,4 |
+
+Lesart: Die Reihen trifft Stand 3 so gut oder so schlecht wie Stand 2 (Fehleranteil Reihen 9,91 gegen 9,85). Weiter
+offen: 2019–2022 um den Faktor 1,3–1,4 zu hoch, 2023/24 zu niedrig (0,86 / 0,72), 2026 Faktor 2,9 zu hoch.
+
+**Ruhige Jahre (c).** Befallsgrafik und amtlicher Einschlag stimmen 2012–2017 überein (0,03–0,12 Mio.); die
+Annahme „Fremdanteile im Insektenholz“ aus Stand 2 trägt also nicht. Neu gehen die Grafikwerte 2006–2017 halb
+gewichtet ein, r0 ist frei (0,07). Ergebnis: Einschlag 2012–2017 im Modell 0,46-mal so groß wie amtlich (Stand 2 rund
+0,3); 2015/16 passen, 2012–2014 und 2017 liegen beim 0,35- bis 0,4-Fachen. Bekannte Abweichung (`kaefer.test.js`,
+Soll Faktor 2, dokumentiert 0,38–0,5). Die Sprünge 2012 → 2013 und 2016 → 2017 erklärt die Witterung des Modells nicht.
+
+### 7.4 Höhenstufen und Bestand
+
+Regionaler Befall je Stufe (Mio. Fm):
+
+| Stufe | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Gipfel |
+|---|---|---|---|---|---|---|---|---|---|
+| planar-kollin | 0,26 | 1,26 | 2,12 | 1,42 | 1,05 | 0,53 | 0,16 | 0,03 | 2020 |
+| submontan | 0,24 | 1,17 | 1,93 | 1,74 | 2,68 | 2,50 | 1,09 | 0,21 | 2022 |
+| montan | 0,13 | 0,61 | 0,89 | 0,77 | 1,66 | 2,02 | 1,21 | 0,30 | 2023 |
+
+Reiner Fichtenbestand (350 Stämme/ha, 35 cm), Käferabgang in % der lebenden Stämme je Jahr, 2.000 Bestände je Stufe:
+
+| Stufe | Stand 2: 2018–2022 / 2023–2025 | Stand 3 Mittel: 2018–2022 / 2023–2025 | Stand 3 Median der Bestände | Überleben 2025 Mittel / Median |
+|---|---|---|---|---|
+| planar-kollin | 58 / 70 | 20 / 18 | 23 / 42 | 13 / 4 % |
+| submontan | 18 / 57 | 10 / 18 | 10 / 25 | 31 / 24 % |
+| montan | 5 / 23 | 5 / 11 | 4 / 11 | 54 / 56 % |
+
+Nach φ gewichtet überleben 36 % (WZE 35 %).
+
+### 7.5 Vorhersageprüfung
+
+| Kalibrierung | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|---|
+| Soll | 0,71 | 2,10 | 3,50 | 3,51 | 3,85 | 5,90 | 3,40 | ≈ 0,53 | ≈ 0,058 |
+| alle Jahre (Stand 3) | 0,63 | 3,03 | 4,94 | 3,93 | 5,39 | 5,05 | 2,46 | 0,53 | 0,17 |
+| bis 2022, κ frei (→ 279, also Mittelfeld) | 0,65 | 2,50 | 3,38 | 2,79 | 4,51 | **2,73** | **1,32** | **0,72** | **0,90** |
+| bis 2022, κ = 1,48 fest | 0,64 | 2,54 | 3,36 | 2,52 | 4,06 | **3,56** | **2,06** | **0,89** | **0,79** |
+| ohne 2018–2022 (κ → 1,0) | 0,78 | **4,22** | **7,45** | **5,86** | **7,96** | 6,67 | 2,75 | 0,44 | 0,12 |
+
+Stand 2 zum Vergleich: bis 2022 → 3,75 / 1,70 / 0,73 / 0,88; ohne 2018–2022 → 6,69 / 16,6 / 9,22 / 8,13.
+
+- Bis 2022 kalibriert verfehlt das Modell 2023 und 2024 um den Faktor 2–2,6 nach unten und 2026 um den Faktor 15
+  nach oben – schlechter als Stand 2 für 2023. Ohne WZE (veröffentlicht 2025) und ohne die Jahre nach dem Gipfel ist
+  die Klumpung nicht bestimmt (κ läuft gegen ∞) und H0 an die Obergrenze. Auch mit fest vorgegebenem κ bleibt der
+  Einbruch 2026 unvorhersagbar.
+- Ohne 2018–2022 liegt der Gipfel 1,7- bis 2,1-fach zu hoch (Stand 2: 2- bis 5-fach).
+- Beide Fälle stehen als bekannte Abweichungen in `test/vorhersage.test.js` (2023 0,46; 2024 0,39; 2026 15,4; ohne
+  2018–2022 höchstens 2,13). Ergebnis unverändert: Die Parameter sind nur mit der ganzen Kalamität bestimmt.
+
+### 7.6 Klimastufen: Fichte über 50 Jahre
+
+`node simulation/ereignisse/werkzeug/klimastufen.mjs` (Region nach der Geschichte bis 2026, 20 Regionalläufe × 50
+Bestände je Stufe, reiner Fichtenbestand 350/ha, 35 cm, ohne Kern-Wachstum). Erwartungswert = Mittel der
+verbleibenden Stämme in %; Verteilung: verschont (≥ 90 % stehen) / teilweise / ganz gefallen (< 10 %), dazu nur Käfer.
+
+**Realistisch**
+
+| Stufe | 10 | 20 | 30 | 40 | 50 | Median 50 | Ursachen nach 50 J. |
+|---|---|---|---|---|---|---|---|
+| planar-kollin | 95 | 90 | 85 | 80 | 76 | 82 | Sturm 18, Käfer 6 |
+| submontan | 95 | 90 | 85 | 80 | 76 | 82 | Sturm 18, Käfer 5, Schnee 1 |
+| montan | 95 | 91 | 85 | 80 | 77 | 83 | Sturm 18, Käfer 4, Schnee 1 |
+
+| Stufe | alle Ursachen: verschont / teilweise / ganz nach 10 J. | 30 J. | 50 J. | nur Käfer: 10 J. | 30 J. | 50 J. |
+|---|---|---|---|---|---|---|
+| planar-kollin | 98 / 3 / 0 | 29 / 71 / 0 | 0 / 99 / 1 | 100 / 0 / 0 | 96 / 4 / 0 | 87 / 13 / 0 |
+| submontan | 98 / 2 / 0 | 34 / 66 / 0 | 0 / 99 / 1 | 100 / 0 / 0 | 98 / 2 / 0 | 91 / 9 / 0 |
+| montan | 98 / 2 / 0 | 37 / 63 / 0 | 0 / 99 / 1 | 100 / 0 / 0 | 98 / 2 / 0 | 93 / 7 / 0 |
+
+**Klimakrise**
+
+| Stufe | 10 | 20 | 30 | 40 | 50 | Median 50 | Ursachen nach 50 J. |
+|---|---|---|---|---|---|---|---|
+| planar-kollin | 88 | 77 | 66 | 51 | 39 | 42 | Sturm 35, Käfer 26 |
+| submontan | 88 | 78 | 65 | 49 | 35 | 38 | Sturm 35, Käfer 28, Schnee 1 |
+| montan | 89 | 79 | 67 | 51 | 37 | 40 | Sturm 36, Käfer 26, Schnee 1 |
+
+| Stufe | alle Ursachen: verschont / teilweise / ganz nach 10 J. | 30 J. | 50 J. | nur Käfer: 10 J. | 30 J. | 50 J. |
+|---|---|---|---|---|---|---|
+| planar-kollin | 61 / 39 / 0 | 0 / 97 / 3 | 0 / 88 / 13 | 96 / 5 / 0 | 59 / 41 / 0 | 18 / 83 / 0 |
+| submontan | 67 / 33 / 0 | 0 / 96 / 4 | 0 / 85 / 15 | 97 / 3 / 0 | 63 / 37 / 0 | 16 / 84 / 0 |
+| montan | 74 / 26 / 0 | 0 / 97 / 3 | 0 / 86 / 14 | 98 / 2 / 0 | 72 / 28 / 0 | 19 / 81 / 0 |
+
+**Lehrjahre**: alle Stufen 98 / 97 / 95–96 / 93–94 / 92–93 % nach 10–50 Jahren (Sturm 6, Käfer 1); 96–98 %
+der Bestände verschont.
+
+Mit endemischem Start (`--endemisch`, ohne die Kalamität 2018–2025) – Erwartungswert nach 10 / 30 / 50 Jahren, nur
+Käfer verschont / teilweise / ganz nach 50 Jahren:
+
+| Stufe | Realistisch | Käfer 50 J. | Klimakrise | Käfer 50 J. |
+|---|---|---|---|---|
+| planar-kollin | 63 / 40 / 29 (Käfer 61) | 5 / 70 / 25 | 35 / 11 / 6 (Käfer 82) | 1 / 47 / 52 |
+| submontan | 78 / 58 / 47 (Käfer 38) | 17 / 77 / 6 | 50 / 23 / 11 (Käfer 70) | 2 / 74 / 25 |
+| montan | 84 / 68 / 58 (Käfer 26) | 30 / 68 / 2 | 60 / 36 / 19 (Käfer 56) | 4 / 84 / 12 |
+
+Lesart:
+
+- Nach der Geschichte bis 2026 ist der Käfer in „Realistisch“ jahrzehntelang schwach (Käfer 4–6 % in 50 Jahren;
+  Stand 2: planar 58 %). Grund: Die überlebenden Fichten sind wenig disponiert (mittlere Disposition 2026: planar
+  0,24, submontan 0,45, montan 0,66) und die Disposition eines Bestands ist fest. Erst der nachwachsende Vorrat (ab etwa 2050) bringt wieder
+  disponierte Fichten in die Region. Das ist eine Folge der Spielannahme `kaefer-klumpung` (feste Disposition);
+  ob Herde in Wirklichkeit wandern und alte Restbestände wieder anfällig werden, ist nicht belegt (offener Punkt).
+- Sturm (Grundlast und Großstürme) trifft im Modell alle Bestände anteilig; deshalb ist nach 30–50 Jahren kaum ein
+  Bestand „verschont“, aber auch keiner ganz gefallen. Für den Käfer allein gibt es ganz gefallene Bestände nur mit
+  endemischem Start.
+- Klimakrise: Die Erwärmung hebt die Generationenzahl; der Käfer nimmt nach 50 Jahren 26–28 % (Stand 2: 68–89 %).
+  Mit endemischem Start fallen planar die Hälfte der Bestände ganz.
+- Rangfolge Lehrjahre < Realistisch < Klimakrise gilt weiter (`langzeit.test.js`).
+
+### 7.7 Verzugsregel im Bestand (Befund Betrieb „Großsturm und Käfer vernichten den Bestand in einem Jahr“)
+
+Die Region rechnete schon in Stand 2 mit ψ = 0,25 (ein Viertel des Sturmholzes im Sturmjahr brutwirksam), der
+Bestand aber nicht: Dort wirkte das ganze liegende Holz im selben Sommer. Stand 3 wendet ψ auch im Bestand an
+(`zustand.kaefer.liegendVorjahr`). Prüfung in `kaefer.test.js`: Im Sturmjahr steigt der Befall wenig, im Folgejahr
+stärker (mehr als das 1,5-Fache des Bestands ohne Sturm); Aufarbeitung senkt beides. Wirkung im Betrieb (Prüfbericht des
+Betriebs, Abschnitt 13.4): In sechs Großsturmtreffern über 200 Startwerte befiel der Käfer im Sturmjahr 3–27 m³/ha,
+im Folgejahr 5–48 m³/ha (Befund Stand 2: 163 m³/ha im Sturmjahr).
+
+### 7.8 Prüfungen
+
+```
+$ python3 werkzeuge/pruefe_wissen.py
+200 Einträge, 655 Quellen, 0 Fehler, 0 Warnungen
+$ python3 werkzeuge/pruefe_parameter.py
+1 Datei(en), 834 Parameter, 4987 Kennzahlen, 0 Fehler
+$ node --test simulation/ereignisse/test/
+ℹ tests 52   ℹ pass 52   ℹ fail 0   ℹ todo 0   (26 s)
+$ node simulation/ereignisse/werkzeug/kalibriere.mjs --pruefen
+kalibrierung.json ist aktuell
+```
+
+- Ersetzt (nicht geweitet): die beiden offenen Fichte-gegen-BWI-Prüfungen durch bekannte Abweichungen mit
+  dokumentiertem Wert und eine bestehbare Prüfung gegen die Reihen (7.1); die WZE-Prüfung rechnet jetzt das
+  Landesmittel statt eines submontanen Bestands.
+- Kopplung Sturm → Käfer: Anstieg im Folgejahr statt im Sturmjahr (Verzugsregel, 7.7).
+- Sturm-Grundlast (`langzeit.test.js`): Disposition fest auf 1, damit die Zufallsfolge unverändert bleibt. Befund:
+  Die Prüfung hängt an der Folge; in 10 von 40 Startwerten trifft ein Großsturm den Bestand, dann liegt die Rate beim
+  2,53-Fachen der Grundlast und die Prüfung (Faktor 2) schlägt an. Nicht geändert; offener Punkt.
+- Neu: Klumpung (Mittel der Bestände = Region; Streuung zwischen den Beständen), WZE-Band, Fichte gegen Reihen,
+  ruhige Jahre (bekannte Abweichung), Vorhersageprüfung (bekannte Abweichungen, `vorhersage.test.js`).
+- Unverändert bestanden: Nachrechnung (Summen Faktor 1,6 / 1,3, jedes Jahr Faktor 5, Einschlag jedes Jahr Faktor 2),
+  Kyrill-Folge 2008, Wanderung des Gipfels, alle übrigen Arten.
+
+### 7.9 Neue Spielannahmen und Kennzahlen
+
+- `kaefer-befall-einheit` (Befallsmeldungen als Efm o. R.), `kaefer-klumpung` (Gamma-Disposition, κ kalibriert),
+  `kaefer-wze-band` (Gewicht 100); `rindenabzug-vernachlaessigt` gilt nicht mehr für den Käfer.
+- Kennzahlen (`wissen/zahlen/ereignismodul.json`, angehängt): `em-forstaemter-anzahl-th`,
+  `em-buchdrucker-befall-2026-anteil-fuenf-forstaemter-th`, `em-fichte-regulaere-nutzung-2018-2025-th`; neu geladen:
+  `wm-efm-vfm-verhaeltnis`, `hs-gesamteinschlag-fichte-th-reihe`, `hs-schadholz-gesamt-fichte-th-reihe`,
+  `hs-schadholz-wind-fichte-th-reihe`.
+
+### 7.10 Offene Punkte (Stand 3)
+
+- Klumpung schwächer als beobachtet (Kahlflächen, Bündelung 2026); stärkere Klumpung verträgt die Reihe nicht. Eine
+  Form mit verschonten Beständen (Anteil nie erreichter Bestände) oder wandernde Herde wären zu prüfen; Belege für die
+  Verteilung des Befalls zwischen Beständen fehlen.
+- Feste Disposition: Nach 2026 bleibt der Käfer in „Realistisch“ jahrzehntelang schwach. Ob das so gewollt ist, ist
+  eine Gestaltungsfrage; belegt ist es nicht.
+- Kein Zuwachs des überlebenden befallsfähigen Vorrats in der Region (Regionalvorrat 2017 = 82 % von H0).
+- 2019–2022 zu hoch, 2023/24 zu niedrig, ruhige Jahre halb so hoch, Vorhersage außerhalb der Kalibrierung grob.
+- Widerspruch BWI gegen Befalls-/Einschlagsreihen (Faktor 1,7–2,5) und Fichtenvorrat 2017.
+- Einheit der Befallsmeldungen beim Landesforst erfragen; Fichtenanteil der Kahlflächen.

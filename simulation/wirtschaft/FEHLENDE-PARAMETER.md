@@ -1,6 +1,6 @@
 # Fehlende Parameter des Wirtschaftsmoduls
 
-Stand: 19.12.2026. Das Modul holt jede Zahl über ihre Kennung: zuerst aus dem Parametersatz
+Stand: 19.12.2026 (Stand 2). Das Modul holt jede Zahl über ihre Kennung: zuerst aus dem Parametersatz
 `simulation/parameter/thueringen.json`, sonst aus den Kennzahlen der Wissensbasis, Spielannahmen nur aus
 `annahmen.json`. Welche Kennung woher kam, steht nach jedem Lauf in `zahlen.protokoll` bzw. im Feld
 `verwendeteZahlen` des Jahresabschlusses.
@@ -17,6 +17,10 @@ vorgeschlagen (Block in Klammern):
 | `rvr-staerkeklasse-{1b, 2a, 3a, 3b, 5, 7}` | Stärkeklassengrenzen (1a, 2b, 4, 6 sind schon im Satz) | 5_ernte_erloes |
 | `ebm-sharma-kronenansatz-buche` | Kronenansatz, Ende des Laubholz-Stammholzes | Einzelbaummodell / Kern |
 | `wm-hf-gesamtkosten-sv-{0-13, 0-31, 0-47, 0-77, 1-2}`, `ve-hf-unternehmerzuschlag` | Harvesterkosten nach Stückmasse | 5_ernte_erloes |
+| `wm-hf-dienstleistungssatz-harvester-2023`, `wm-hf-lohnkosten-je-mas-2011`, `ve-hf-maschinenkosten-{harvester, forwarder}`, `ve-hf-leistung-{harvester, forwarder}-sv-*` | Preisanpassung der Harvestertafel, Rückeanteil | 5_ernte_erloes |
+| `erntekosten-fva-motormanuell-schwachholz`, `erntekosten-fva-koenigsbronner-harvester`, `ve-fva-kosten-hangvollernter`, `erntekosten-fva-harvester-mittelblock`, `erntekosten-fva-starkholz-hang-motormanuell`, `ve-fe-gassen-hangneigung-max` | Harvester außerhalb der Tafel, Hangzuschlag | 5_ernte_erloes |
+| `wm-gueteanteile-st-{fichte, kiefer, douglasie, laerche, buche, eiche, esche, pappel}` | Güteanteile je Stärkegruppe | 5_ernte_erloes (als Tabellenparameter) |
+| `holzpreisindex-*`, `pk-holzpreisindex-*` | Marktzustand (nur auf Verlangen) | 5_ernte_erloes |
 | `ve-hang-grenze-radmaschinen`, `ve-seil-einsatz-hangneigung`, `ve-pferd-grenze-bhd` | Verfahrenswahl, Einsatzgrenzen | 5_ernte_erloes |
 | `alltag-befoersterung-betrieb-{0-5-3ha, 10-50ha, 50-100ha, 100-200ha, 200-500ha, 500-1000ha, ueber-1000ha}` | Betreuungsstaffel (nur 3–10 ha ist im Satz) | 6_betriebskosten |
 | `alltag-svlfg-bundesmittel-quote-2025`, `alltag-svlfg-bundesmittel-untergrenze` | SVLFG-Beitrag nach Bundesmitteln | 6_betriebskosten |
@@ -27,7 +31,9 @@ vorgeschlagen (Block in Klammern):
 | `wm-frl-th-*` (14 Kennungen: Zweckbindung, Abnahmezeiträume, Kultursicherungsjahre, NV-Höchstfläche, Befristung bodenschonend, Bagatellgrenzen, Bodenverwundung NV, Sätze für standortheimisches Pflanzgut und strukturschwache Wegebaugebiete) | Förderregeln (Antragspflicht, Fristen) | 10_naturschutz_foerderung |
 
 Nur in den Prüfungen genutzt (Vergleichswerte, keine Rechengrößen): `wm-sortentafel-*`, `wm-efm-vfm-verhaeltnis`,
-`th-db1-staatswald-2024`, `erntekosten-fva-harvester-mittelblock`, `erntekosten-fva-harvester-mit-vorruecken`,
+`th-db1-staatswald-{2014–2017, 2022–2024}`, `tbn-*-privatwald-*-2024`, `tbn-reinertrag1-privatwald-{2020, 2022}`,
+`kpw-by-aufwand-*-2024-ohne-eigenlohn`, `pefc15-anteil-*-bwi3`, `pk-erntekosten-th-baggerharvester-stehend-2025`,
+`wm-mindestzopf-*`, `wm-rotfaeule-*`, `wm-buche-rotkernfrei-grosskronig` (Belege der Spielannahmen), `erntekosten-fva-harvester-mittelblock`, `erntekosten-fva-harvester-mit-vorruecken`,
 `alltag-svlfg-beitrag-beispiel-{1ha, 10ha, 50ha}`, `rn-kosten-grundsteuer-a-beispiel-10ha-thueringer-gebirge`.
 
 ## B. Zahlen, für die es keinen Beleg gibt (heute Spielannahme)
@@ -35,7 +41,12 @@ Nur in den Prüfungen genutzt (Vergleichswerte, keine Rechengrößen): `wm-sorte
 | Lücke | heute | Spielannahme |
 |---|---|---|
 | Holzpreise Thüringen nach Güte und Stärkeklasse | Sachsen-Anhalt 2022–2024 | (Daten, keine Annahme; Übertragbarkeit offen) |
-| Gütesortierung am Einzelbaum (Anteil A/B/C/D je Baum und Stärke) | Güteanteile eines Landesbetriebs über alle Stärken | `sa-gueteanteile-verkaufsmengen` |
+| Gütesortierung am Einzelbaum (Anteil A/B/C/D je Baum nach Astigkeit, Wuchsform, Alter) | Güteanteile eines Landesbetriebs je Stärkegruppe | `sa-gueteanteile-staerkegruppe`, `sa-gueteanteile-verkaufsmengen` |
+| Mindestzopf und Längen der Thüringer Abnehmer | Praxisspanne 13–18 cm o. R. aus Bayern und einem Sägewerk | `sa-mindestzopf-stammholz` |
+| Gütewirkung von Käfer-, Dürre-, Bruch-, Brandholz (Anteile je Güte im Schadholz) | Zuordnung nach RVR-Merkmalen | `sa-schadholz-guete` |
+| Häufigkeit und Höhe der Rotfäule bei Fichte (Thüringen) | Merkmal von außen, Erdstück 3 m | `sa-rotfaeule-erdstueck` |
+| Rotkernanteil Buche über 70 cm (Thüringen) | 30 % rotkernfrei (BW 2002) | `sa-buche-rotkern-starkholz` |
+| Regionaler Preisabschlag bei Kalamität und Marktüberlastung | bundesweiter Erzeugerpreisindex | `sa-marktindex-sorten`, `sa-marktzustand-kalamitaetsjahr` |
 | Grenze Industrie-/Energieholz | Verkaufsmengen | `sa-energieholzanteil-verkaufsmengen` |
 | Schwächste Stammholzklasse je Art | aus Verkaufsmengen je Klasse mit Schwelle 5 % abgelesen | `sa-stammholz-mindestklasse` |
 | Stockhöhe | 0,3 m | `sa-stockhoehe` |
@@ -44,7 +55,11 @@ Nur in den Prüfungen genutzt (Vergleichswerte, keine Rechengrößen): `wm-sorte
 | Preise Tanne, ALH, ALN; Rindenabzug Lärche | Ersatzarten | `sa-artzuordnung` |
 | Pflanzkosten Thüringen (Lücke 27 im Parametersatz) | sächsische Förder-Festbeträge | `sa-pflanzkosten-ersatz-sachsen` |
 | Kosten Bodenvorbereitung und Ausbringen der Saat | Thüringer Förderpauschalen | `sa-pauschale-als-kosten` |
-| Harvesterkosten nach Stückmasse, aktueller Preisstand | Bayern 2011 | `sa-harvester-preisstand-2011` |
+| Harvesterkosten nach Stückmasse, aktueller Preisstand (Thüringen, Deutschland) | Bayern 2011 × Verhältnis österreichischer Satz 2023 / Satz 2011 | `sa-harvester-preisanpassung` (ersetzt `sa-harvester-preisstand-2011`) |
+| Preisindex forstlicher Dienstleistungen | nicht gefunden | – |
+| Kosten motormanueller Schwachholzernte nach Stückmasse | fester Satz 55 €/Fm | `sa-harvester-geltungsbereich` |
+| Forwarderleistung nach Rückeentfernung | +10 % Rückekosten je 100 m über 150 m | `sa-erntekosten-zuschlaege` |
+| Anteil Stellvertreter-Fehler bei anderen Klassenbreiten | gemessen nur für 1 cm / 1 m | `sa-stellvertreter-hieb` |
 | Kosten Seilkran, Gebirgsharvester, Pferd nach Stückmasse | feste Sätze | – |
 | Durchmessergrenze Schwachholz motormanuell | 20 cm | `sa-motormanuell-schwachholz-bhd` |
 | Unternehmerstundensätze Thüringen | bayerischer Eigenlohn | `sa-lohnsatz-eigenlohn` |

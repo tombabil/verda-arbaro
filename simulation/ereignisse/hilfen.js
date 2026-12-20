@@ -83,3 +83,60 @@ export function bestandsgroessen(baeume) {
 export function begrenze(x, a, b) {
   return Math.min(b, Math.max(a, x));
 }
+
+function lnGamma(x) {
+  // Lanczos-Näherung (g = 7, n = 9)
+  const c = [0.99999999999980993, 676.5203681218851, -1259.1392167224028, 771.32342877765313, -176.61502916214059,
+    12.507343278686905, -0.13857109526572012, 9.9843695780195716e-6, 1.5056327351493116e-7];
+  if (x < 0.5) return Math.log(Math.PI / Math.sin(Math.PI * x)) - lnGamma(1 - x);
+  const y = x - 1;
+  let a = c[0];
+  const t = y + 7.5;
+  for (let i = 1; i < 9; i++) a += c[i] / (y + i);
+  return 0.5 * Math.log(2 * Math.PI) + (y + 0.5) * Math.log(t) - t + Math.log(a);
+}
+
+/** Regularisierte untere unvollständige Gammafunktion P(k, x). */
+export function gammaP(k, x) {
+  if (x <= 0) return 0;
+  const lg = lnGamma(k);
+  if (x < k + 1) {
+    let s = 1 / k;
+    let t = s;
+    for (let n = 1; n < 500; n++) { t *= x / (k + n); s += t; if (Math.abs(t) < Math.abs(s) * 1e-14) break; }
+    return Math.min(1, s * Math.exp(-x + k * Math.log(x) - lg));
+  }
+  // Kettenbruch für Q (Lentz)
+  let b = x + 1 - k;
+  let c = 1e300;
+  let d = 1 / b;
+  let h = d;
+  for (let i = 1; i < 500; i++) {
+    const an = -i * (i - k);
+    b += 2;
+    d = an * d + b; if (Math.abs(d) < 1e-300) d = 1e-300;
+    c = b + an / c; if (Math.abs(c) < 1e-300) c = 1e-300;
+    d = 1 / d;
+    const del = d * c;
+    h *= del;
+    if (Math.abs(del - 1) < 1e-14) break;
+  }
+  return Math.max(0, 1 - Math.exp(-x + k * Math.log(x) - lg) * h);
+}
+
+/**
+ * Quantil der Gammaverteilung mit Form k und Rate r (Mittel k/r) zum Wahrscheinlichkeitswert u (0..1).
+ * Eine Zufallszahl je Ziehung (Inversion), damit die Zahl der Ziehungen fest bleibt.
+ */
+export function gammaQuantil(u, k, r = 1) {
+  const p = begrenze(u, 1e-12, 1 - 1e-12);
+  let lo = 0;
+  let hi = Math.max(1, k) * 4;
+  while (gammaP(k, hi) < p) hi *= 2;
+  for (let i = 0; i < 100; i++) {
+    const m = (lo + hi) / 2;
+    if (gammaP(k, m) < p) lo = m; else hi = m;
+    if (hi - lo < 1e-12 * Math.max(1, hi)) break;
+  }
+  return (lo + hi) / 2 / r;
+}

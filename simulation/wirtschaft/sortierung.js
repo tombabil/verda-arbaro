@@ -12,11 +12,33 @@
 // Verkauft und bezahlt werden Stamm-, Industrie- und Energieholz nach Abzug des Übermaßes; Stock, Rinde
 // und Übermaß bilden den Ernteverlust („X-Holz“ im weiteren Sinn). Die Summe aller Teile ist gleich dem
 // Derbholzvolumen des Kerns (Volumenerhaltung, geprüft in den Tests).
+//
+// Stand 2 der Aushaltung:
+//   - Ein Stammholzabschnitt muss am schwächeren Ende den Mindestzopf ohne Rinde erreichen
+//     (sa-mindestzopf-stammholz, Praxis der Abnehmer; die RVR selbst setzt keinen Zopf) und mit seinem
+//     Mittendurchmesser mindestens die schwächste Stammholzklasse der Art. Reicht die Regellänge nicht,
+//     wird in ganzen Metern bis zur Mindestlänge gekürzt.
+//   - Güte je Abschnitt nach den Güteanteilen der Stärkegruppe (wm-gueteanteile-st-*), dazu Mängel:
+//     Schadursache des Baums (Käfer, Dürre, Bruch, Brand) nach den Gütemerkmalen der RVR (Anlage III),
+//     Rotfäule (rotfaules Erdstück wird Industrieholz), Rotkern starker Buchen.
+//   - Merkmal `geschaelt` ändert die Sortierung nicht: Den Wertverlust geschälter Bäume setzt das
+//     Betriebsmodul als Preisfaktor an (sa-schaele-erloes dort); doppelt gezählt würde sonst.
 
 import { passeSchaftform, volumenOhneRinde } from './schaftform.js';
 
 export const KLASSEN = ['1a', '1b', '2a', '2b', '3a', '3b', '4', '5', '6', '7'];
 const GUETEN = ['A', 'B', 'C', 'D'];
+
+// Zwischenspeicher je Zahlenzugriff (die Daten ändern sich nach dem Erzeugen nicht).
+const CACHE = new WeakMap();
+function cache(zahlen) {
+  let c = CACHE.get(zahlen);
+  if (!c) {
+    c = { rinde: new Map(), guete: new Map(), grenzen: null };
+    CACHE.set(zahlen, c);
+  }
+  return c;
+}
 
 /** Artenzuordnung (Spielannahme sa-artzuordnung). */
 export function artInfo(zahlen, art) {
@@ -26,15 +48,29 @@ export function artInfo(zahlen, art) {
   return info;
 }
 
+function klassengrenzen(zahlen) {
+  const c = cache(zahlen);
+  if (!c.grenzen) {
+    c.grenzen = {
+      liste: KLASSEN.map((k) => [...zahlen.spanne(`rvr-staerkeklasse-${k}`), k]),
+      hi7: zahlen.spanne('rvr-staerkeklasse-7')[1],
+    };
+  } else {
+    // Herkunft auch bei Treffern im Zwischenspeicher protokollieren
+    for (const k of KLASSEN) zahlen.eintrag(`rvr-staerkeklasse-${k}`);
+  }
+  return c.grenzen;
+}
+
 /** Stärkeklasse nach RVR zum Mittendurchmesser o. R. (cm, auf volle cm abgerundet). */
 export function staerkeklasse(zahlen, dOhneRinde) {
+  return klasseAus(klassengrenzen(zahlen), dOhneRinde);
+}
+
+function klasseAus(g, dOhneRinde) {
   const d = Math.floor(dOhneRinde);
-  for (const k of KLASSEN) {
-    const [lo, hi] = zahlen.spanne(`rvr-staerkeklasse-${k}`);
-    if (d >= lo && d <= hi) return k;
-  }
-  const [, hi7] = zahlen.spanne('rvr-staerkeklasse-7');
-  if (d > hi7) return '8';
+  for (const [lo, hi, k] of g.liste) if (d >= lo && d <= hi) return k;
+  if (d > g.hi7) return '8';
   return null; // unter 1a
 }
 
@@ -49,8 +85,13 @@ export function verkaufstabelle(zahlen, art) {
 
 /** Doppelte Rindenstärke (cm) zum Durchmesser mit Rinde, AVZB-Tabelle (wm-avzb-rindenabzug). */
 export function rindenabzugFunktion(zahlen, art) {
-  const gruppe = zahlen.eintrag('wm-avzb-rindenabzug').tabelle.gruppen[artInfo(zahlen, art).rinde];
+  const c = cache(zahlen);
+  const gruppenName = artInfo(zahlen, art).rinde;
+  zahlen.eintrag('wm-avzb-rindenabzug');
+  if (c.rinde.has(gruppenName)) return c.rinde.get(gruppenName);
+  const gruppe = zahlen.eintrag('wm-avzb-rindenabzug').tabelle.gruppen[gruppenName];
   if (!gruppe) throw new Error(`Wirtschaftsmodul: Rindengruppe für „${art}“ fehlt in wm-avzb-rindenabzug.`);
+  const g = klassengrenzen(zahlen);
   const abzugFuerKlasse = (k) => {
     if (!k) return gruppe[0][gruppe[0].length - 1]; // unter 1a: Wert der schwächsten Stufe
     const r = rang(k);
@@ -63,10 +104,12 @@ export function rindenabzugFunktion(zahlen, art) {
     throw new Error(`Wirtschaftsmodul: Rindenabzug für Klasse ${k} nicht bestimmbar.`);
   };
   // Die Stärkeklasse richtet sich nach dem Durchmesser ohne Rinde; zweimal einsetzen genügt.
-  return (dmr) => {
-    const r1 = abzugFuerKlasse(staerkeklasse(zahlen, dmr));
-    return abzugFuerKlasse(staerkeklasse(zahlen, dmr - r1));
+  const f = (dmr) => {
+    const r1 = abzugFuerKlasse(klasseAus(g, dmr));
+    return abzugFuerKlasse(klasseAus(g, dmr - r1));
   };
+  c.rinde.set(gruppenName, f);
+  return f;
 }
 
 /** Schwächste Stammholzklasse der Artengruppe (Spielannahme sa-stammholz-mindestklasse). */
@@ -77,15 +120,54 @@ export function mindestklasse(zahlen, art) {
 }
 
 /**
- * Güteanteile eines Stammholzabschnitts: Mengenanteile der Güten am Stammholz der Artengruppe
- * (wm-holzverkauf-st-*, Spielannahme sa-gueteanteile-verkaufsmengen). Gleich für alle Stärkeklassen;
- * auf Summe 1 normiert, weil die Prozentwerte gerundet sind.
+ * Mindestzopf eines Stammholzabschnitts in cm ohne Rinde (Spielannahme sa-mindestzopf-stammholz) oder null,
+ * wenn für die Art keiner gilt (Laubholz: Ende am Kronenansatz).
  */
-export function gueteanteile(zahlen, art) {
-  zahlen.eintrag('sa-gueteanteile-verkaufsmengen');
-  const a = verkaufstabelle(zahlen, art).anteil_guete_stammholz_prozent;
+export function mindestzopf(zahlen, art) {
+  const w = zahlen.eintrag('sa-mindestzopf-stammholz').wert;
+  const v = w[artInfo(zahlen, art).preistabelle];
+  return v == null ? null : v;
+}
+
+/** Stärkegruppe der Preistabelle zu einer RVR-Klasse; Klasse 7 und stärker zählt zu 4–6. */
+export function staerkegruppe(tabelle, klasse) {
+  const k = ['7', '8'].includes(klasse) ? '6' : klasse;
+  const g = Object.entries(tabelle.staerkegruppen).find(([, kl]) => kl.includes(k));
+  if (!g) throw new Error(`Wirtschaftsmodul: Stärkeklasse ${klasse} keiner Stärkegruppe zugeordnet.`);
+  return g[0];
+}
+
+function normiere(a) {
   const summe = GUETEN.reduce((s, g) => s + (a[g] || 0), 0);
   return Object.fromEntries(GUETEN.map((g) => [g, (a[g] || 0) / summe]));
+}
+
+/**
+ * Güteanteile eines Stammholzabschnitts, auf Summe 1 normiert (die Prozentwerte sind gerundet).
+ * Ohne Klasse: Mengenanteile über alle Stärken (wm-holzverkauf-st-*, sa-gueteanteile-verkaufsmengen).
+ * Mit Klasse: Anteile der Stärkegruppe (wm-gueteanteile-st-*), wenn die Gruppe belegt ist, sonst über alle
+ * Stärken (sa-gueteanteile-staerkegruppe).
+ */
+export function gueteanteile(zahlen, art, klasse = null) {
+  const tab = artInfo(zahlen, art).preistabelle;
+  const c = cache(zahlen);
+  const schluessel = `${tab}|${klasse}`;
+  if (klasse) zahlen.eintrag('sa-gueteanteile-staerkegruppe');
+  zahlen.eintrag('sa-gueteanteile-verkaufsmengen');
+  if (c.guete.has(schluessel)) {
+    if (klasse && zahlen.hat(`wm-gueteanteile-st-${tab}`)) zahlen.eintrag(`wm-gueteanteile-st-${tab}`);
+    return c.guete.get(schluessel);
+  }
+  let a = null;
+  if (klasse && zahlen.hat(`wm-gueteanteile-st-${tab}`)) {
+    const t = zahlen.eintrag(`wm-gueteanteile-st-${tab}`).tabelle;
+    const gr = staerkegruppe(t, klasse);
+    const zeile = t.anteil_guete_prozent[gr];
+    if (zeile) a = normiere(zeile);
+  }
+  if (!a) a = normiere(verkaufstabelle(zahlen, art).anteil_guete_stammholz_prozent);
+  c.guete.set(schluessel, a);
+  return a;
 }
 
 /** Anteil Energieholz am Derbholz oberhalb des Stammholzes (sa-energieholzanteil-verkaufsmengen). */
@@ -106,16 +188,84 @@ export function kronenansatz(zahlen, art, bhd, hoehe, kontext = {}) {
   return hoehe / (1 + Math.exp(c.b1 + c.b2 * bhd + c.b3 * hoehe + c.b4 * hdom + c.b5 * bal + c.b6 * anteil));
 }
 
+// ---------------------------------------------------------------- Mängel
+
+/**
+ * Gütewirkung einer Schadursache (Spielannahme sa-schadholz-guete nach RVR Anlage III).
+ * @returns {{ hoechstens: string|null, stufen: number, regel: string }|null}
+ */
+export function schadwirkung(zahlen, baum, o = {}) {
+  const ursache = baum.ursache ?? baum.schadursache ?? o.schadursache ?? null;
+  if (!ursache) return null;
+  const tafel = zahlen.eintrag('sa-schadholz-guete').wert;
+  const regel = tafel[ursache];
+  if (!regel) return { hoechstens: null, stufen: 0, regel: `${ursache}: keine Gütewirkung hinterlegt` };
+  const gruppe = artInfo(zahlen, baum.art).gruppe;
+  let r = regel[gruppe] ?? regel.alle ?? regel;
+  if (r.stadien) {
+    const stadium = baum.kaeferstadium ?? o.kaeferstadium ?? r.standard;
+    r = r.stadien[stadium];
+    if (!r) throw new Error(`Wirtschaftsmodul: Käferstadium „${stadium}“ unbekannt (sa-schadholz-guete).`);
+  }
+  if (r.schadform) {
+    const sf = baum.schadform ?? null;
+    r = r.schadform[sf] ?? r.schadform.sonst ?? {};
+  }
+  return { hoechstens: r.hoechstens ?? null, stufen: r.stufen ?? 0, regel: ursache };
+}
+
+/** Wendet eine Gütewirkung auf Güteanteile an (Summe bleibt 1). */
+export function mindereGuete(anteile, wirkung) {
+  if (!wirkung || (!wirkung.hoechstens && !wirkung.stufen)) return anteile;
+  const a = { ...anteile };
+  for (let s = 0; s < (wirkung.stufen || 0); s++) {
+    a.D += a.C;
+    a.C = a.B;
+    a.B = a.A;
+    a.A = 0;
+  }
+  if (wirkung.hoechstens) {
+    const grenze = GUETEN.indexOf(wirkung.hoechstens);
+    for (let i = 0; i < grenze; i++) {
+      a[wirkung.hoechstens] += a[GUETEN[i]];
+      a[GUETEN[i]] = 0;
+    }
+  }
+  return a;
+}
+
+/** Rotkern starker Buchen: Anteil B, der bei Klasse 7 und stärker nach C wechselt (sa-buche-rotkern-starkholz). */
+function rotkern(zahlen, art, klasse, anteile) {
+  if (artInfo(zahlen, art).preistabelle !== 'buche' || rang(klasse) < rang('7')) return anteile;
+  const frei = zahlen.eintrag('sa-buche-rotkern-starkholz').wert;
+  const a = { ...anteile };
+  const wechsel = a.B * (1 - frei);
+  a.B -= wechsel;
+  a.C += wechsel;
+  return a;
+}
+
+/** Mögliche Abschnittslängen: die verfügbare Länge (höchstens Regellänge), dann ganze Meter abwärts bis zur Mindestlänge. */
+function laengen(lMax, lMin) {
+  const out = [];
+  if (lMax + 1e-9 < lMin) return out;
+  out.push(lMax);
+  for (let l = Math.ceil(lMax - 1e-9) - 1; l >= lMin - 1e-9; l--) if (l < lMax - 1e-9) out.push(l);
+  return out;
+}
+
 /**
  * Sortiert einen Baum. Volumen je Stamm; Stückzahl über `anzahl`.
+ * Optionale Baummerkmale: `ursache`/`schadform` (Schadholz aus dem Kern), `kaeferstadium`, `rotfaul` (true).
  * @param {{ art: string, bhd: number, hoehe: number, volumen: number }} baum
- * @param {{ zahlen: object, kontext?: object, anzahl?: number }} o
+ * @param {{ zahlen: object, kontext?: object, anzahl?: number, schadursache?: string, kaeferstadium?: string }} o
  */
-export function sortiereBaum(baum, { zahlen, kontext = {}, anzahl = 1 }) {
+export function sortiereBaum(baum, { zahlen, kontext = {}, anzahl = 1, schadursache = null, kaeferstadium = null } = {}) {
   const { art, bhd, hoehe, volumen } = baum;
   const info = artInfo(zahlen, art);
   const schaft = passeSchaftform(bhd, hoehe, volumen);
   const rinde = rindenabzugFunktion(zahlen, art);
+  const g = klassengrenzen(zahlen);
   const hStock = Math.min(zahlen.wert('sa-stockhoehe'), schaft.derbholzhoehe);
   const h7 = schaft.derbholzhoehe;
   const laenge = zahlen.wert('sa-abschnittslaenge');
@@ -123,6 +273,9 @@ export function sortiereBaum(baum, { zahlen, kontext = {}, anzahl = 1 }) {
   const laengenuebermass = zahlen.wert('wm-avzb-laengenuebermass') / 100;
   const raumuebermass = zahlen.wert('avzb-raumuebermass') / 100;
   const minKlasse = mindestklasse(zahlen, art);
+  const zopf = mindestzopf(zahlen, art);
+  const wirkung = schadwirkung(zahlen, baum, { schadursache, kaeferstadium });
+  const e = energieholzanteil(zahlen, art);
 
   let zoneOben = h7;
   let hKrone = null;
@@ -134,35 +287,57 @@ export function sortiereBaum(baum, { zahlen, kontext = {}, anzahl = 1 }) {
 
   const posten = [];
   const verlust = { stock: schaft.volumen(0, hStock), rinde: 0, uebermass: 0 };
+  let industrie = 0; // Industrie-/Energieholz o. R. vor Übermaß
+  const raumstueck = (h1, h2) => {
+    if (h2 <= h1) return;
+    const vmr = schaft.volumen(h1, h2);
+    const vor = volumenOhneRinde(schaft, h1, h2, rinde);
+    verlust.rinde += vmr - vor;
+    industrie += vor;
+  };
+
   let h = hStock;
+  // Rotfäule: Das faule Erdstück wird als Industrieholz (Qualität K nach RVR Anlage IV) ausgehalten.
+  let hFaul = null;
+  if (baum.rotfaul) {
+    hFaul = Math.min(h7, h + zahlen.wert('sa-rotfaeule-erdstueck'));
+    raumstueck(h, hFaul);
+    h = hFaul;
+  }
   if (minKlasse) {
-    while (h + mindestlaenge <= zoneOben + 1e-9) {
-      const l = Math.min(laenge, zoneOben - h);
-      if (l < mindestlaenge) break;
-      const dMitte = schaft.d(h + l / 2);
-      const k = staerkeklasse(zahlen, dMitte - rinde(dMitte));
-      if (!k || rang(k) < rang(minKlasse)) break;
+    for (;;) {
+      let gewaehlt = null;
+      for (const l of laengen(Math.min(laenge, zoneOben - h), mindestlaenge)) {
+        const dMitte = schaft.d(h + l / 2);
+        const k = klasseAus(g, dMitte - rinde(dMitte));
+        if (!k || rang(k) < rang(minKlasse)) continue;
+        if (zopf != null) {
+          const dZopf = schaft.d(h + l);
+          if (dZopf - rinde(dZopf) < zopf) continue;
+        }
+        gewaehlt = { l, k };
+        break;
+      }
+      if (!gewaehlt) break;
+      const { l, k } = gewaehlt;
       const vmr = schaft.volumen(h, h + l);
       const vor = volumenOhneRinde(schaft, h, h + l, rinde);
       verlust.rinde += vmr - vor;
       verlust.uebermass += vor * laengenuebermass;
       const verkauf = vor * (1 - laengenuebermass);
-      const anteile = gueteanteile(zahlen, art);
-      for (const g of GUETEN) {
-        if (anteile[g] > 0) posten.push({ art, sortiment: 'stammholz', guete: g, klasse: k, volumen: verkauf * anteile[g] });
+      const anteile = mindereGuete(rotkern(zahlen, art, k, gueteanteile(zahlen, art, k)), wirkung);
+      for (const gu of GUETEN) {
+        if (anteile[gu] > 0) posten.push({ art, sortiment: 'stammholz', guete: gu, klasse: k, volumen: verkauf * anteile[gu] });
       }
       h += l;
     }
   }
   const hStamm = h;
   // Rest bis zur Derbholzgrenze: Industrie- und Energieholz
-  if (h7 > h) {
-    const vmr = schaft.volumen(h, h7);
-    const vor = volumenOhneRinde(schaft, h, h7, rinde);
-    verlust.rinde += vmr - vor;
-    verlust.uebermass += vor * raumuebermass;
-    const verkauf = vor * (1 - raumuebermass);
-    const e = energieholzanteil(zahlen, art);
+  raumstueck(h, h7);
+  if (industrie > 0) {
+    verlust.uebermass += industrie * raumuebermass;
+    const verkauf = industrie * (1 - raumuebermass);
     posten.push({ art, sortiment: 'industrieholz', guete: null, klasse: null, volumen: verkauf * (1 - e) });
     posten.push({ art, sortiment: 'energieholz', guete: null, klasse: null, volumen: verkauf * e });
   }
@@ -177,7 +352,8 @@ export function sortiereBaum(baum, { zahlen, kontext = {}, anzahl = 1 }) {
     hoehe,
     posten,
     verlust,
-    schaft: { p: schaft.p, angepasst: schaft.angepasst, stammholzBis: hStamm, kronenansatz: hKrone, derbholzhoehe: h7 },
+    schaden: wirkung ? wirkung.regel : null,
+    schaft: { p: schaft.p, angepasst: schaft.angepasst, stammholzBis: hStamm, kronenansatz: hKrone, derbholzhoehe: h7, faulBis: hFaul },
   };
 }
 

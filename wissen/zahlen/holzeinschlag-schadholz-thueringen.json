@@ -1,0 +1,3492 @@
+[
+  {
+    "id": "hs-gesamteinschlag-th-reihe",
+    "groesse": "Holzeinschlag insgesamt, alle Holzartengruppen, Jahresreihe",
+    "wert": 3147.7,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "1998-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0010 (Holzeinschlag: Bundesländer, Jahre, Holzartengruppen), Land Thüringen, Holzartengruppen insgesamt",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); 1998–2001 Forstwirtschaftsjahr (Okt. Vorjahr bis Sept.), 2002 teils Forstwirtschafts-, teils Kalenderjahr, ab 2003 Kalenderjahr (Tabellenfußnote 41261-0010)",
+    "reihe": [
+      [
+        1998,
+        1430.0
+      ],
+      [
+        1999,
+        1449.0
+      ],
+      [
+        2000,
+        1310.2
+      ],
+      [
+        2001,
+        1613.0
+      ],
+      [
+        2002,
+        1870.2
+      ],
+      [
+        2003,
+        2232.5
+      ],
+      [
+        2004,
+        2519.3
+      ],
+      [
+        2005,
+        2726.7
+      ],
+      [
+        2006,
+        2976.7
+      ],
+      [
+        2007,
+        4930.7
+      ],
+      [
+        2008,
+        2388.6
+      ],
+      [
+        2009,
+        2200.9
+      ],
+      [
+        2010,
+        2400.9
+      ],
+      [
+        2011,
+        2756.3
+      ],
+      [
+        2012,
+        2575.9
+      ],
+      [
+        2013,
+        2502.9
+      ],
+      [
+        2014,
+        2543.7
+      ],
+      [
+        2015,
+        2524.6
+      ],
+      [
+        2016,
+        2382.8
+      ],
+      [
+        2017,
+        2799.5
+      ],
+      [
+        2018,
+        3367.8
+      ],
+      [
+        2019,
+        3705.4
+      ],
+      [
+        2020,
+        5120.9
+      ],
+      [
+        2021,
+        4857.6
+      ],
+      [
+        2022,
+        5175.0
+      ],
+      [
+        2023,
+        6829.6
+      ],
+      [
+        2024,
+        5618.2
+      ],
+      [
+        2025,
+        3147.7
+      ]
+    ]
+  },
+  {
+    "id": "hs-gesamteinschlag-fichte-th-reihe",
+    "groesse": "Holzeinschlag insgesamt, Holzartengruppe Fichte, Tanne, Douglasie und sonstiges Nadelholz, Jahresreihe",
+    "wert": 2147.3,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "1998-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0010 (Holzeinschlag: Bundesländer, Jahre, Holzartengruppen), Land Thüringen, Holzartengruppe Fichte, Tanne, Douglasie und sonstiges Nadelholz",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); 1998–2001 Forstwirtschaftsjahr (Okt. Vorjahr bis Sept.), 2002 teils Forstwirtschafts-, teils Kalenderjahr, ab 2003 Kalenderjahr (Tabellenfußnote 41261-0010)",
+    "reihe": [
+      [
+        1998,
+        760.0
+      ],
+      [
+        1999,
+        761.0
+      ],
+      [
+        2000,
+        659.3
+      ],
+      [
+        2001,
+        825.1
+      ],
+      [
+        2002,
+        1043.0
+      ],
+      [
+        2003,
+        1337.3
+      ],
+      [
+        2004,
+        1525.3
+      ],
+      [
+        2005,
+        1594.2
+      ],
+      [
+        2006,
+        1723.0
+      ],
+      [
+        2007,
+        3817.1
+      ],
+      [
+        2008,
+        1495.9
+      ],
+      [
+        2009,
+        1308.7
+      ],
+      [
+        2010,
+        1409.4
+      ],
+      [
+        2011,
+        1513.2
+      ],
+      [
+        2012,
+        1424.7
+      ],
+      [
+        2013,
+        1432.8
+      ],
+      [
+        2014,
+        1421.6
+      ],
+      [
+        2015,
+        1433.3
+      ],
+      [
+        2016,
+        1396.3
+      ],
+      [
+        2017,
+        1577.4
+      ],
+      [
+        2018,
+        2363.8
+      ],
+      [
+        2019,
+        2750.7
+      ],
+      [
+        2020,
+        4372.1
+      ],
+      [
+        2021,
+        4254.1
+      ],
+      [
+        2022,
+        4408.3
+      ],
+      [
+        2023,
+        6053.8
+      ],
+      [
+        2024,
+        4892.2
+      ],
+      [
+        2025,
+        2147.3
+      ]
+    ]
+  },
+  {
+    "id": "hs-gesamteinschlag-kiefer-th-reihe",
+    "groesse": "Holzeinschlag insgesamt, Holzartengruppe Kiefer und Lärche, Jahresreihe",
+    "wert": 386.1,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "1998-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0010 (Holzeinschlag: Bundesländer, Jahre, Holzartengruppen), Land Thüringen, Holzartengruppe Kiefer und Lärche",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); 1998–2001 Forstwirtschaftsjahr (Okt. Vorjahr bis Sept.), 2002 teils Forstwirtschafts-, teils Kalenderjahr, ab 2003 Kalenderjahr (Tabellenfußnote 41261-0010)",
+    "reihe": [
+      [
+        1998,
+        186.0
+      ],
+      [
+        1999,
+        202.0
+      ],
+      [
+        2000,
+        193.2
+      ],
+      [
+        2001,
+        247.7
+      ],
+      [
+        2002,
+        317.0
+      ],
+      [
+        2003,
+        347.2
+      ],
+      [
+        2004,
+        364.1
+      ],
+      [
+        2005,
+        365.9
+      ],
+      [
+        2006,
+        391.4
+      ],
+      [
+        2007,
+        332.8
+      ],
+      [
+        2008,
+        237.1
+      ],
+      [
+        2009,
+        320.7
+      ],
+      [
+        2010,
+        379.3
+      ],
+      [
+        2011,
+        480.1
+      ],
+      [
+        2012,
+        447.5
+      ],
+      [
+        2013,
+        413.2
+      ],
+      [
+        2014,
+        398.3
+      ],
+      [
+        2015,
+        361.3
+      ],
+      [
+        2016,
+        357.9
+      ],
+      [
+        2017,
+        455.5
+      ],
+      [
+        2018,
+        284.2
+      ],
+      [
+        2019,
+        134.9
+      ],
+      [
+        2020,
+        101.6
+      ],
+      [
+        2021,
+        131.5
+      ],
+      [
+        2022,
+        209.2
+      ],
+      [
+        2023,
+        158.4
+      ],
+      [
+        2024,
+        185.6
+      ],
+      [
+        2025,
+        386.1
+      ]
+    ]
+  },
+  {
+    "id": "hs-gesamteinschlag-buche-th-reihe",
+    "groesse": "Holzeinschlag insgesamt, Holzartengruppe Buche und sonstiges Laubholz, Jahresreihe",
+    "wert": 557.8,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "1998-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0010 (Holzeinschlag: Bundesländer, Jahre, Holzartengruppen), Land Thüringen, Holzartengruppe Buche und sonstiges Laubholz",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); 1998–2001 Forstwirtschaftsjahr (Okt. Vorjahr bis Sept.), 2002 teils Forstwirtschafts-, teils Kalenderjahr, ab 2003 Kalenderjahr (Tabellenfußnote 41261-0010)",
+    "reihe": [
+      [
+        1998,
+        457.0
+      ],
+      [
+        1999,
+        454.0
+      ],
+      [
+        2000,
+        424.9
+      ],
+      [
+        2001,
+        490.8
+      ],
+      [
+        2002,
+        460.8
+      ],
+      [
+        2003,
+        492.6
+      ],
+      [
+        2004,
+        571.9
+      ],
+      [
+        2005,
+        688.9
+      ],
+      [
+        2006,
+        781.5
+      ],
+      [
+        2007,
+        720.6
+      ],
+      [
+        2008,
+        592.8
+      ],
+      [
+        2009,
+        521.2
+      ],
+      [
+        2010,
+        556.7
+      ],
+      [
+        2011,
+        695.4
+      ],
+      [
+        2012,
+        638.3
+      ],
+      [
+        2013,
+        597.3
+      ],
+      [
+        2014,
+        654.7
+      ],
+      [
+        2015,
+        656.6
+      ],
+      [
+        2016,
+        560.5
+      ],
+      [
+        2017,
+        683.6
+      ],
+      [
+        2018,
+        655.7
+      ],
+      [
+        2019,
+        765.7
+      ],
+      [
+        2020,
+        617.7
+      ],
+      [
+        2021,
+        439.0
+      ],
+      [
+        2022,
+        511.4
+      ],
+      [
+        2023,
+        569.7
+      ],
+      [
+        2024,
+        496.8
+      ],
+      [
+        2025,
+        557.8
+      ]
+    ]
+  },
+  {
+    "id": "hs-gesamteinschlag-eiche-th-reihe",
+    "groesse": "Holzeinschlag insgesamt, Holzartengruppe Eiche und Roteiche, Jahresreihe",
+    "wert": 56.5,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "1998-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0010 (Holzeinschlag: Bundesländer, Jahre, Holzartengruppen), Land Thüringen, Holzartengruppe Eiche und Roteiche",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); 1998–2001 Forstwirtschaftsjahr (Okt. Vorjahr bis Sept.), 2002 teils Forstwirtschafts-, teils Kalenderjahr, ab 2003 Kalenderjahr (Tabellenfußnote 41261-0010)",
+    "reihe": [
+      [
+        1998,
+        28.0
+      ],
+      [
+        1999,
+        33.0
+      ],
+      [
+        2000,
+        32.7
+      ],
+      [
+        2001,
+        49.3
+      ],
+      [
+        2002,
+        49.5
+      ],
+      [
+        2003,
+        55.4
+      ],
+      [
+        2004,
+        58.1
+      ],
+      [
+        2005,
+        77.6
+      ],
+      [
+        2006,
+        80.8
+      ],
+      [
+        2007,
+        60.2
+      ],
+      [
+        2008,
+        62.8
+      ],
+      [
+        2009,
+        50.3
+      ],
+      [
+        2010,
+        55.5
+      ],
+      [
+        2011,
+        67.5
+      ],
+      [
+        2012,
+        65.4
+      ],
+      [
+        2013,
+        59.7
+      ],
+      [
+        2014,
+        69.0
+      ],
+      [
+        2015,
+        73.3
+      ],
+      [
+        2016,
+        68.1
+      ],
+      [
+        2017,
+        82.9
+      ],
+      [
+        2018,
+        64.0
+      ],
+      [
+        2019,
+        54.2
+      ],
+      [
+        2020,
+        29.5
+      ],
+      [
+        2021,
+        33.0
+      ],
+      [
+        2022,
+        46.1
+      ],
+      [
+        2023,
+        47.7
+      ],
+      [
+        2024,
+        43.7
+      ],
+      [
+        2025,
+        56.5
+      ]
+    ]
+  },
+  {
+    "id": "hs-gesamteinschlag-landeswald-th-reihe",
+    "groesse": "Holzeinschlag insgesamt, Landeswald, alle Holzartengruppen, Jahresreihe",
+    "wert": 1498.2,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, Landeswald",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0011 (Holzeinschlag: Bundesländer, Jahre, Holzsorten, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Holzsorten insgesamt, Waldeigentumsart Landeswald",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2006,
+        1490.2
+      ],
+      [
+        2007,
+        2625.1
+      ],
+      [
+        2008,
+        1119.0
+      ],
+      [
+        2009,
+        1129.5
+      ],
+      [
+        2010,
+        1225.9
+      ],
+      [
+        2011,
+        1324.5
+      ],
+      [
+        2012,
+        1256.2
+      ],
+      [
+        2013,
+        1219.2
+      ],
+      [
+        2014,
+        1275.3
+      ],
+      [
+        2015,
+        1307.3
+      ],
+      [
+        2016,
+        1331.0
+      ],
+      [
+        2017,
+        1294.5
+      ],
+      [
+        2018,
+        1464.0
+      ],
+      [
+        2019,
+        1627.0
+      ],
+      [
+        2020,
+        2473.5
+      ],
+      [
+        2021,
+        2256.9
+      ],
+      [
+        2022,
+        2541.6
+      ],
+      [
+        2023,
+        3441.4
+      ],
+      [
+        2024,
+        2891.2
+      ],
+      [
+        2025,
+        1498.2
+      ]
+    ]
+  },
+  {
+    "id": "hs-gesamteinschlag-bundeswald-th-reihe",
+    "groesse": "Holzeinschlag insgesamt, Bundeswald, alle Holzartengruppen, Jahresreihe",
+    "wert": 46.2,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, Bundeswald",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0011 (Holzeinschlag: Bundesländer, Jahre, Holzsorten, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Holzsorten insgesamt, Waldeigentumsart Bundeswald",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2006,
+        82.2
+      ],
+      [
+        2007,
+        117.0
+      ],
+      [
+        2008,
+        63.9
+      ],
+      [
+        2009,
+        56.5
+      ],
+      [
+        2010,
+        51.4
+      ],
+      [
+        2011,
+        39.8
+      ],
+      [
+        2012,
+        44.2
+      ],
+      [
+        2013,
+        45.4
+      ],
+      [
+        2014,
+        22.0
+      ],
+      [
+        2015,
+        20.2
+      ],
+      [
+        2016,
+        19.5
+      ],
+      [
+        2017,
+        18.7
+      ],
+      [
+        2018,
+        21.4
+      ],
+      [
+        2019,
+        22.1
+      ],
+      [
+        2020,
+        23.7
+      ],
+      [
+        2021,
+        28.2
+      ],
+      [
+        2022,
+        156.3
+      ],
+      [
+        2023,
+        243.7
+      ],
+      [
+        2024,
+        275.0
+      ],
+      [
+        2025,
+        46.2
+      ]
+    ]
+  },
+  {
+    "id": "hs-gesamteinschlag-koerperschaftswald-th-reihe",
+    "groesse": "Holzeinschlag insgesamt, Körperschaftswald, alle Holzartengruppen, Jahresreihe",
+    "wert": 395.5,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, Körperschaftswald",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0011 (Holzeinschlag: Bundesländer, Jahre, Holzsorten, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Holzsorten insgesamt, Waldeigentumsart Körperschaftswald",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2006,
+        497.8
+      ],
+      [
+        2007,
+        788.0
+      ],
+      [
+        2008,
+        394.7
+      ],
+      [
+        2009,
+        419.4
+      ],
+      [
+        2010,
+        394.7
+      ],
+      [
+        2011,
+        426.2
+      ],
+      [
+        2012,
+        416.2
+      ],
+      [
+        2013,
+        405.0
+      ],
+      [
+        2014,
+        383.1
+      ],
+      [
+        2015,
+        384.2
+      ],
+      [
+        2016,
+        361.9
+      ],
+      [
+        2017,
+        439.5
+      ],
+      [
+        2018,
+        511.9
+      ],
+      [
+        2019,
+        551.9
+      ],
+      [
+        2020,
+        672.8
+      ],
+      [
+        2021,
+        662.0
+      ],
+      [
+        2022,
+        632.5
+      ],
+      [
+        2023,
+        795.6
+      ],
+      [
+        2024,
+        583.7
+      ],
+      [
+        2025,
+        395.5
+      ]
+    ]
+  },
+  {
+    "id": "hs-gesamteinschlag-privatwald-th-reihe",
+    "groesse": "Holzeinschlag insgesamt, Privatwald, alle Holzartengruppen, Jahresreihe",
+    "wert": 1207.8,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, Privatwald",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0011 (Holzeinschlag: Bundesländer, Jahre, Holzsorten, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Holzsorten insgesamt, Waldeigentumsart Privatwald",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); Privatwald: Kleinprivatwald teils geschätzt bzw. zugeschätzt (Qualitätsbericht 41261, Abschn. 3.1 und 4.1)",
+    "reihe": [
+      [
+        2006,
+        906.5
+      ],
+      [
+        2007,
+        1400.6
+      ],
+      [
+        2008,
+        811.0
+      ],
+      [
+        2009,
+        595.5
+      ],
+      [
+        2010,
+        728.9
+      ],
+      [
+        2011,
+        965.8
+      ],
+      [
+        2012,
+        859.2
+      ],
+      [
+        2013,
+        833.3
+      ],
+      [
+        2014,
+        863.3
+      ],
+      [
+        2015,
+        812.8
+      ],
+      [
+        2016,
+        670.4
+      ],
+      [
+        2017,
+        1046.8
+      ],
+      [
+        2018,
+        1370.4
+      ],
+      [
+        2019,
+        1504.3
+      ],
+      [
+        2020,
+        1951.0
+      ],
+      [
+        2021,
+        1910.5
+      ],
+      [
+        2022,
+        1844.6
+      ],
+      [
+        2023,
+        2348.9
+      ],
+      [
+        2024,
+        1868.2
+      ],
+      [
+        2025,
+        1207.8
+      ]
+    ]
+  },
+  {
+    "id": "hs-schadholz-gesamt-th-reihe",
+    "groesse": "Schadholzeinschlag insgesamt (alle Ursachen), alle Holzartengruppen, Jahresreihe",
+    "wert": 1454.7,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Einschlagsursache insgesamt",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Schadholzeinschlag ist Teil des Gesamteinschlags (aufgearbeitetes Holz, nicht befallene Menge). Reihe beginnt in GENESIS 2006. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2006,
+        387.9
+      ],
+      [
+        2007,
+        3784.5
+      ],
+      [
+        2008,
+        870.4
+      ],
+      [
+        2009,
+        236.7
+      ],
+      [
+        2010,
+        533.5
+      ],
+      [
+        2011,
+        636.1
+      ],
+      [
+        2012,
+        233.6
+      ],
+      [
+        2013,
+        282.9
+      ],
+      [
+        2014,
+        199.8
+      ],
+      [
+        2015,
+        414.5
+      ],
+      [
+        2016,
+        212.3
+      ],
+      [
+        2017,
+        286.8
+      ],
+      [
+        2018,
+        1580.1
+      ],
+      [
+        2019,
+        2614.1
+      ],
+      [
+        2020,
+        4331.1
+      ],
+      [
+        2021,
+        3739.4
+      ],
+      [
+        2022,
+        4053.6
+      ],
+      [
+        2023,
+        5887.4
+      ],
+      [
+        2024,
+        4596.4
+      ],
+      [
+        2025,
+        1454.7
+      ]
+    ]
+  },
+  {
+    "id": "hs-schadholz-insekten-th-reihe",
+    "groesse": "Schadholzeinschlag durch Insekten, alle Holzartengruppen, Jahresreihe",
+    "wert": 1229.8,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Einschlagsursache Insekten",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2006,
+        198.4
+      ],
+      [
+        2007,
+        160.6
+      ],
+      [
+        2008,
+        374.8
+      ],
+      [
+        2009,
+        181.2
+      ],
+      [
+        2010,
+        43.6
+      ],
+      [
+        2011,
+        27.0
+      ],
+      [
+        2012,
+        47.7
+      ],
+      [
+        2013,
+        117.0
+      ],
+      [
+        2014,
+        114.4
+      ],
+      [
+        2015,
+        81.9
+      ],
+      [
+        2016,
+        80.8
+      ],
+      [
+        2017,
+        124.8
+      ],
+      [
+        2018,
+        623.9
+      ],
+      [
+        2019,
+        1455.8
+      ],
+      [
+        2020,
+        2867.3
+      ],
+      [
+        2021,
+        3268.4
+      ],
+      [
+        2022,
+        3187.6
+      ],
+      [
+        2023,
+        5301.1
+      ],
+      [
+        2024,
+        4269.1
+      ],
+      [
+        2025,
+        1229.8
+      ]
+    ]
+  },
+  {
+    "id": "hs-schadholz-wind-th-reihe",
+    "groesse": "Schadholzeinschlag durch Wind/Sturm, alle Holzartengruppen, Jahresreihe",
+    "wert": 162.3,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Einschlagsursache Wind/Sturm",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Kyrill (18.01.2007) erscheint in 2007 (3.524,1) und 2008 (476,7). Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2006,
+        151.0
+      ],
+      [
+        2007,
+        3524.1
+      ],
+      [
+        2008,
+        476.7
+      ],
+      [
+        2009,
+        28.5
+      ],
+      [
+        2010,
+        258.3
+      ],
+      [
+        2011,
+        129.9
+      ],
+      [
+        2012,
+        83.7
+      ],
+      [
+        2013,
+        98.6
+      ],
+      [
+        2014,
+        49.0
+      ],
+      [
+        2015,
+        289.8
+      ],
+      [
+        2016,
+        53.9
+      ],
+      [
+        2017,
+        159.6
+      ],
+      [
+        2018,
+        955.7
+      ],
+      [
+        2019,
+        216.8
+      ],
+      [
+        2020,
+        229.5
+      ],
+      [
+        2021,
+        78.6
+      ],
+      [
+        2022,
+        502.4
+      ],
+      [
+        2023,
+        131.9
+      ],
+      [
+        2024,
+        227.1
+      ],
+      [
+        2025,
+        162.3
+      ]
+    ]
+  },
+  {
+    "id": "hs-schadholz-schnee-th-reihe",
+    "groesse": "Schadholzeinschlag durch Schnee/Duft, alle Holzartengruppen, Jahresreihe",
+    "wert": 8.9,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Einschlagsursache Schnee/Duft",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Wert „-“ (genau null) als 0 übernommen. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2006,
+        7.3
+      ],
+      [
+        2007,
+        61.9
+      ],
+      [
+        2008,
+        5.9
+      ],
+      [
+        2009,
+        3.6
+      ],
+      [
+        2010,
+        219.8
+      ],
+      [
+        2011,
+        448.4
+      ],
+      [
+        2012,
+        67.3
+      ],
+      [
+        2013,
+        24.2
+      ],
+      [
+        2014,
+        6.1
+      ],
+      [
+        2015,
+        12.4
+      ],
+      [
+        2016,
+        2.9
+      ],
+      [
+        2017,
+        0.1
+      ],
+      [
+        2018,
+        0.0
+      ],
+      [
+        2019,
+        0.0
+      ],
+      [
+        2020,
+        0.0
+      ],
+      [
+        2021,
+        0.0
+      ],
+      [
+        2022,
+        0.0
+      ],
+      [
+        2023,
+        0.0
+      ],
+      [
+        2024,
+        12.7
+      ],
+      [
+        2025,
+        8.9
+      ]
+    ]
+  },
+  {
+    "id": "hs-schadholz-trockenheit-th-reihe",
+    "groesse": "Schadholzeinschlag durch Trockenheit, alle Holzartengruppen, Jahresreihe (erst ab 2020 erfasst)",
+    "wert": 12.0,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2020-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Einschlagsursache Trockenheit",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Trockenheit ist erst ab Berichtsjahr 2020 eigene Ursache; bis 2019 in „Sonstiges“ enthalten (Tabellenfußnote; Qualitätsbericht 41261, Abschn. 6.2). Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2020,
+        987.4
+      ],
+      [
+        2021,
+        392.3
+      ],
+      [
+        2022,
+        362.3
+      ],
+      [
+        2023,
+        454.3
+      ],
+      [
+        2024,
+        19.5
+      ],
+      [
+        2025,
+        12.0
+      ]
+    ]
+  },
+  {
+    "id": "hs-schadholz-sonstige-th-reihe",
+    "groesse": "Schadholzeinschlag durch sonstige Ursachen, alle Holzartengruppen, Jahresreihe",
+    "wert": 41.7,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Einschlagsursache Sonstiges",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Bruch 2019/2020: bis 2019 einschließlich Trockenheit und „neuartiger Waldschäden“ (2019: 941,5 – überwiegend Dürrefolgen, nicht getrennt ausgewiesen). Wert „-“ (genau null) als 0 übernommen. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2006,
+        31.2
+      ],
+      [
+        2007,
+        38.0
+      ],
+      [
+        2008,
+        13.0
+      ],
+      [
+        2009,
+        23.4
+      ],
+      [
+        2010,
+        11.9
+      ],
+      [
+        2011,
+        30.8
+      ],
+      [
+        2012,
+        34.9
+      ],
+      [
+        2013,
+        43.1
+      ],
+      [
+        2014,
+        30.3
+      ],
+      [
+        2015,
+        30.5
+      ],
+      [
+        2016,
+        74.7
+      ],
+      [
+        2017,
+        2.4
+      ],
+      [
+        2018,
+        0.4
+      ],
+      [
+        2019,
+        941.5
+      ],
+      [
+        2020,
+        246.9
+      ],
+      [
+        2021,
+        0.1
+      ],
+      [
+        2022,
+        1.3
+      ],
+      [
+        2023,
+        0.1
+      ],
+      [
+        2024,
+        67.9
+      ],
+      [
+        2025,
+        41.7
+      ]
+    ]
+  },
+  {
+    "id": "hs-schadholz-gesamt-fichte-th-reihe",
+    "groesse": "Schadholzeinschlag insgesamt, Holzartengruppe Fichte/Tanne/Douglasie/sonst. Nadelholz, Jahresreihe",
+    "wert": 1320.4,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Holzartengruppe Fichte, Tanne, Douglasie und sonstiges Nadelholz, Ursache insgesamt",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2006,
+        353.9
+      ],
+      [
+        2007,
+        3486.8
+      ],
+      [
+        2008,
+        821.3
+      ],
+      [
+        2009,
+        219.4
+      ],
+      [
+        2010,
+        388.4
+      ],
+      [
+        2011,
+        471.9
+      ],
+      [
+        2012,
+        181.4
+      ],
+      [
+        2013,
+        232.3
+      ],
+      [
+        2014,
+        179.3
+      ],
+      [
+        2015,
+        347.1
+      ],
+      [
+        2016,
+        185.6
+      ],
+      [
+        2017,
+        267.3
+      ],
+      [
+        2018,
+        1432.2
+      ],
+      [
+        2019,
+        2102.8
+      ],
+      [
+        2020,
+        3860.3
+      ],
+      [
+        2021,
+        3522.4
+      ],
+      [
+        2022,
+        3818.2
+      ],
+      [
+        2023,
+        5616.5
+      ],
+      [
+        2024,
+        4421.0
+      ],
+      [
+        2025,
+        1320.4
+      ]
+    ]
+  },
+  {
+    "id": "hs-schadholz-insekten-fichte-th-reihe",
+    "groesse": "Schadholzeinschlag durch Insekten, Holzartengruppe Fichte/Tanne/Douglasie/sonst. Nadelholz, Jahresreihe",
+    "wert": 1196.9,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Holzartengruppe Fichte, Tanne, Douglasie und sonstiges Nadelholz, Ursache Insekten",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Ursache Insekten ist nicht nach Käferart getrennt; in der Fichtengruppe praktisch Buchdrucker/Kupferstecher (fachliche Einordnung, nicht Teil der Statistik). Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2006,
+        195.3
+      ],
+      [
+        2007,
+        155.9
+      ],
+      [
+        2008,
+        370.5
+      ],
+      [
+        2009,
+        179.0
+      ],
+      [
+        2010,
+        39.7
+      ],
+      [
+        2011,
+        24.3
+      ],
+      [
+        2012,
+        45.1
+      ],
+      [
+        2013,
+        114.5
+      ],
+      [
+        2014,
+        111.6
+      ],
+      [
+        2015,
+        75.9
+      ],
+      [
+        2016,
+        78.6
+      ],
+      [
+        2017,
+        124.5
+      ],
+      [
+        2018,
+        613.2
+      ],
+      [
+        2019,
+        1430.4
+      ],
+      [
+        2020,
+        2827.2
+      ],
+      [
+        2021,
+        3241.7
+      ],
+      [
+        2022,
+        3174.0
+      ],
+      [
+        2023,
+        5279.5
+      ],
+      [
+        2024,
+        4240.7
+      ],
+      [
+        2025,
+        1196.9
+      ]
+    ]
+  },
+  {
+    "id": "hs-schadholz-wind-fichte-th-reihe",
+    "groesse": "Schadholzeinschlag durch Wind/Sturm, Holzartengruppe Fichte/Tanne/Douglasie/sonst. Nadelholz, Jahresreihe",
+    "wert": 114.1,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Holzartengruppe Fichte, Tanne, Douglasie und sonstiges Nadelholz, Ursache Wind/Sturm",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2006,
+        125.7
+      ],
+      [
+        2007,
+        3274.5
+      ],
+      [
+        2008,
+        436.8
+      ],
+      [
+        2009,
+        23.7
+      ],
+      [
+        2010,
+        223.9
+      ],
+      [
+        2011,
+        101.0
+      ],
+      [
+        2012,
+        65.6
+      ],
+      [
+        2013,
+        67.0
+      ],
+      [
+        2014,
+        38.7
+      ],
+      [
+        2015,
+        239.2
+      ],
+      [
+        2016,
+        40.7
+      ],
+      [
+        2017,
+        140.6
+      ],
+      [
+        2018,
+        818.7
+      ],
+      [
+        2019,
+        168.3
+      ],
+      [
+        2020,
+        209.4
+      ],
+      [
+        2021,
+        64.4
+      ],
+      [
+        2022,
+        434.3
+      ],
+      [
+        2023,
+        92.7
+      ],
+      [
+        2024,
+        169.2
+      ],
+      [
+        2025,
+        114.1
+      ]
+    ]
+  },
+  {
+    "id": "hs-schadholz-trockenheit-fichte-th-reihe",
+    "groesse": "Schadholzeinschlag durch Trockenheit, Holzartengruppe Fichte/Tanne/Douglasie/sonst. Nadelholz, Jahresreihe (ab 2020)",
+    "wert": 1.6,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2020-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Holzartengruppe Fichte, Tanne, Douglasie und sonstiges Nadelholz, Ursache Trockenheit",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Erst ab 2020 erfasst. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2020,
+        659.0
+      ],
+      [
+        2021,
+        216.3
+      ],
+      [
+        2022,
+        208.5
+      ],
+      [
+        2023,
+        244.2
+      ],
+      [
+        2024,
+        0.2
+      ],
+      [
+        2025,
+        1.6
+      ]
+    ]
+  },
+  {
+    "id": "hs-schadholz-gesamt-kiefer-th-reihe",
+    "groesse": "Schadholzeinschlag insgesamt, Holzartengruppe Kiefer und Lärche, Jahresreihe",
+    "wert": 39.3,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Holzartengruppe Kiefer und Lärche, Ursache insgesamt",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2006,
+        15.5
+      ],
+      [
+        2007,
+        155.3
+      ],
+      [
+        2008,
+        28.2
+      ],
+      [
+        2009,
+        4.5
+      ],
+      [
+        2010,
+        125.2
+      ],
+      [
+        2011,
+        147.6
+      ],
+      [
+        2012,
+        36.2
+      ],
+      [
+        2013,
+        28.4
+      ],
+      [
+        2014,
+        7.2
+      ],
+      [
+        2015,
+        37.7
+      ],
+      [
+        2016,
+        10.7
+      ],
+      [
+        2017,
+        10.2
+      ],
+      [
+        2018,
+        98.9
+      ],
+      [
+        2019,
+        94.8
+      ],
+      [
+        2020,
+        96.3
+      ],
+      [
+        2021,
+        41.1
+      ],
+      [
+        2022,
+        67.1
+      ],
+      [
+        2023,
+        43.0
+      ],
+      [
+        2024,
+        44.8
+      ],
+      [
+        2025,
+        39.3
+      ]
+    ]
+  },
+  {
+    "id": "hs-schadholz-insekten-kiefer-th-reihe",
+    "groesse": "Schadholzeinschlag durch Insekten, Holzartengruppe Kiefer und Lärche, Jahresreihe",
+    "wert": 14.4,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Holzartengruppe Kiefer und Lärche, Ursache Insekten",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Wert „-“ (genau null) als 0 übernommen. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2006,
+        2.0
+      ],
+      [
+        2007,
+        3.1
+      ],
+      [
+        2008,
+        3.9
+      ],
+      [
+        2009,
+        1.6
+      ],
+      [
+        2010,
+        2.7
+      ],
+      [
+        2011,
+        2.2
+      ],
+      [
+        2012,
+        1.7
+      ],
+      [
+        2013,
+        1.8
+      ],
+      [
+        2014,
+        1.8
+      ],
+      [
+        2015,
+        3.8
+      ],
+      [
+        2016,
+        1.7
+      ],
+      [
+        2017,
+        0.2
+      ],
+      [
+        2018,
+        10.4
+      ],
+      [
+        2019,
+        21.1
+      ],
+      [
+        2020,
+        28.7
+      ],
+      [
+        2021,
+        21.6
+      ],
+      [
+        2022,
+        9.4
+      ],
+      [
+        2023,
+        14.2
+      ],
+      [
+        2024,
+        18.7
+      ],
+      [
+        2025,
+        14.4
+      ]
+    ]
+  },
+  {
+    "id": "hs-schadholz-gesamt-buche-th-reihe",
+    "groesse": "Schadholzeinschlag insgesamt, Holzartengruppe Buche und sonstiges Laubholz, Jahresreihe",
+    "wert": 85.2,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Holzartengruppe Buche und sonstiges Laubholz, Ursache insgesamt",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2006,
+        16.7
+      ],
+      [
+        2007,
+        136.5
+      ],
+      [
+        2008,
+        17.9
+      ],
+      [
+        2009,
+        12.3
+      ],
+      [
+        2010,
+        18.6
+      ],
+      [
+        2011,
+        14.5
+      ],
+      [
+        2012,
+        12.5
+      ],
+      [
+        2013,
+        18.8
+      ],
+      [
+        2014,
+        11.6
+      ],
+      [
+        2015,
+        23.9
+      ],
+      [
+        2016,
+        15.3
+      ],
+      [
+        2017,
+        8.9
+      ],
+      [
+        2018,
+        41.2
+      ],
+      [
+        2019,
+        403.0
+      ],
+      [
+        2020,
+        350.8
+      ],
+      [
+        2021,
+        167.3
+      ],
+      [
+        2022,
+        154.9
+      ],
+      [
+        2023,
+        210.2
+      ],
+      [
+        2024,
+        119.5
+      ],
+      [
+        2025,
+        85.2
+      ]
+    ]
+  },
+  {
+    "id": "hs-schadholz-insekten-buche-th-reihe",
+    "groesse": "Schadholzeinschlag durch Insekten, Holzartengruppe Buche und sonstiges Laubholz, Jahresreihe",
+    "wert": 12.2,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Holzartengruppe Buche und sonstiges Laubholz, Ursache Insekten",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Wert „-“ (genau null) als 0 übernommen. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2006,
+        1.0
+      ],
+      [
+        2007,
+        1.3
+      ],
+      [
+        2008,
+        0.3
+      ],
+      [
+        2009,
+        0.6
+      ],
+      [
+        2010,
+        1.1
+      ],
+      [
+        2011,
+        0.4
+      ],
+      [
+        2012,
+        0.2
+      ],
+      [
+        2013,
+        0.3
+      ],
+      [
+        2014,
+        0.7
+      ],
+      [
+        2015,
+        1.8
+      ],
+      [
+        2016,
+        0.4
+      ],
+      [
+        2017,
+        0.0
+      ],
+      [
+        2018,
+        0.1
+      ],
+      [
+        2019,
+        2.9
+      ],
+      [
+        2020,
+        8.5
+      ],
+      [
+        2021,
+        2.7
+      ],
+      [
+        2022,
+        0.5
+      ],
+      [
+        2023,
+        1.5
+      ],
+      [
+        2024,
+        2.9
+      ],
+      [
+        2025,
+        12.2
+      ]
+    ]
+  },
+  {
+    "id": "hs-schadholz-gesamt-eiche-th-reihe",
+    "groesse": "Schadholzeinschlag insgesamt, Holzartengruppe Eiche und Roteiche, Jahresreihe",
+    "wert": 9.8,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Holzartengruppe Eiche und Roteiche, Ursache insgesamt",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2006,
+        1.8
+      ],
+      [
+        2007,
+        5.8
+      ],
+      [
+        2008,
+        2.9
+      ],
+      [
+        2009,
+        0.6
+      ],
+      [
+        2010,
+        1.3
+      ],
+      [
+        2011,
+        2.1
+      ],
+      [
+        2012,
+        3.5
+      ],
+      [
+        2013,
+        3.3
+      ],
+      [
+        2014,
+        1.8
+      ],
+      [
+        2015,
+        5.9
+      ],
+      [
+        2016,
+        0.7
+      ],
+      [
+        2017,
+        0.5
+      ],
+      [
+        2018,
+        7.7
+      ],
+      [
+        2019,
+        13.5
+      ],
+      [
+        2020,
+        23.7
+      ],
+      [
+        2021,
+        8.6
+      ],
+      [
+        2022,
+        13.5
+      ],
+      [
+        2023,
+        17.7
+      ],
+      [
+        2024,
+        11.1
+      ],
+      [
+        2025,
+        9.8
+      ]
+    ]
+  },
+  {
+    "id": "hs-schadholz-insekten-eiche-th-reihe",
+    "groesse": "Schadholzeinschlag durch Insekten, Holzartengruppe Eiche und Roteiche, Jahresreihe",
+    "wert": 6.4,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Holzartengruppe Eiche und Roteiche, Ursache Insekten",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Wert „-“ (genau null) als 0 übernommen. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2006,
+        0.2
+      ],
+      [
+        2007,
+        0.2
+      ],
+      [
+        2008,
+        0.1
+      ],
+      [
+        2009,
+        0.0
+      ],
+      [
+        2010,
+        0.1
+      ],
+      [
+        2011,
+        0.1
+      ],
+      [
+        2012,
+        0.7
+      ],
+      [
+        2013,
+        0.4
+      ],
+      [
+        2014,
+        0.3
+      ],
+      [
+        2015,
+        0.4
+      ],
+      [
+        2016,
+        0.1
+      ],
+      [
+        2017,
+        0.0
+      ],
+      [
+        2018,
+        0.3
+      ],
+      [
+        2019,
+        1.4
+      ],
+      [
+        2020,
+        2.9
+      ],
+      [
+        2021,
+        2.4
+      ],
+      [
+        2022,
+        3.7
+      ],
+      [
+        2023,
+        5.9
+      ],
+      [
+        2024,
+        6.8
+      ],
+      [
+        2025,
+        6.4
+      ]
+    ]
+  },
+  {
+    "id": "hs-schadholz-trockenheit-buche-th-reihe",
+    "groesse": "Schadholzeinschlag durch Trockenheit, Holzartengruppe Buche und sonstiges Laubholz, Jahresreihe (ab 2020)",
+    "wert": 8.7,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2020-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Holzartengruppe Buche und sonstiges Laubholz, Ursache Trockenheit",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. 2019 steckt der Dürreanteil in „Sonstiges“ (Buche 2019: 380,1). Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2020,
+        260.9
+      ],
+      [
+        2021,
+        155.4
+      ],
+      [
+        2022,
+        125.5
+      ],
+      [
+        2023,
+        179.9
+      ],
+      [
+        2024,
+        17.8
+      ],
+      [
+        2025,
+        8.7
+      ]
+    ]
+  },
+  {
+    "id": "hs-schadholz-gesamt-staatswald-th-reihe",
+    "groesse": "Schadholzeinschlag insgesamt, Staatswald (Bundes- und Landeswald), alle Holzartengruppen, Jahresreihe",
+    "wert": 767.1,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, Staatswald (Bundes- und Landeswald)",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Waldeigentumsart Staatswald (Bundes- und Landeswald), Ursache insgesamt",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2006,
+        138.5
+      ],
+      [
+        2007,
+        1992.7
+      ],
+      [
+        2008,
+        442.2
+      ],
+      [
+        2009,
+        103.8
+      ],
+      [
+        2010,
+        211.6
+      ],
+      [
+        2011,
+        280.6
+      ],
+      [
+        2012,
+        99.3
+      ],
+      [
+        2013,
+        110.0
+      ],
+      [
+        2014,
+        68.4
+      ],
+      [
+        2015,
+        173.6
+      ],
+      [
+        2016,
+        62.0
+      ],
+      [
+        2017,
+        131.7
+      ],
+      [
+        2018,
+        820.9
+      ],
+      [
+        2019,
+        1271.0
+      ],
+      [
+        2020,
+        2301.1
+      ],
+      [
+        2021,
+        1896.9
+      ],
+      [
+        2022,
+        2225.0
+      ],
+      [
+        2023,
+        3254.6
+      ],
+      [
+        2024,
+        2757.7
+      ],
+      [
+        2025,
+        767.1
+      ]
+    ]
+  },
+  {
+    "id": "hs-schadholz-insekten-staatswald-th-reihe",
+    "groesse": "Schadholzeinschlag durch Insekten, Staatswald (Bundes- und Landeswald), alle Holzartengruppen, Jahresreihe",
+    "wert": 649.7,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, Staatswald (Bundes- und Landeswald)",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Waldeigentumsart Staatswald (Bundes- und Landeswald), Ursache Insekten",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2006,
+        68.7
+      ],
+      [
+        2007,
+        64.5
+      ],
+      [
+        2008,
+        160.7
+      ],
+      [
+        2009,
+        80.0
+      ],
+      [
+        2010,
+        19.7
+      ],
+      [
+        2011,
+        14.3
+      ],
+      [
+        2012,
+        24.4
+      ],
+      [
+        2013,
+        48.0
+      ],
+      [
+        2014,
+        45.3
+      ],
+      [
+        2015,
+        36.1
+      ],
+      [
+        2016,
+        29.9
+      ],
+      [
+        2017,
+        55.8
+      ],
+      [
+        2018,
+        329.8
+      ],
+      [
+        2019,
+        772.5
+      ],
+      [
+        2020,
+        1618.2
+      ],
+      [
+        2021,
+        1693.2
+      ],
+      [
+        2022,
+        1792.0
+      ],
+      [
+        2023,
+        2964.0
+      ],
+      [
+        2024,
+        2570.6
+      ],
+      [
+        2025,
+        649.7
+      ]
+    ]
+  },
+  {
+    "id": "hs-schadholz-gesamt-koerperschaftswald-th-reihe",
+    "groesse": "Schadholzeinschlag insgesamt, Körperschaftswald, alle Holzartengruppen, Jahresreihe",
+    "wert": 215.5,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, Körperschaftswald",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Waldeigentumsart Körperschaftswald, Ursache insgesamt",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2006,
+        53.4
+      ],
+      [
+        2007,
+        619.9
+      ],
+      [
+        2008,
+        108.7
+      ],
+      [
+        2009,
+        40.4
+      ],
+      [
+        2010,
+        84.2
+      ],
+      [
+        2011,
+        53.6
+      ],
+      [
+        2012,
+        40.3
+      ],
+      [
+        2013,
+        42.1
+      ],
+      [
+        2014,
+        30.3
+      ],
+      [
+        2015,
+        69.7
+      ],
+      [
+        2016,
+        22.9
+      ],
+      [
+        2017,
+        42.2
+      ],
+      [
+        2018,
+        207.4
+      ],
+      [
+        2019,
+        360.4
+      ],
+      [
+        2020,
+        532.8
+      ],
+      [
+        2021,
+        470.0
+      ],
+      [
+        2022,
+        519.3
+      ],
+      [
+        2023,
+        705.5
+      ],
+      [
+        2024,
+        477.4
+      ],
+      [
+        2025,
+        215.5
+      ]
+    ]
+  },
+  {
+    "id": "hs-schadholz-insekten-koerperschaftswald-th-reihe",
+    "groesse": "Schadholzeinschlag durch Insekten, Körperschaftswald, alle Holzartengruppen, Jahresreihe",
+    "wert": 180.6,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, Körperschaftswald",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Waldeigentumsart Körperschaftswald, Ursache Insekten",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2006,
+        24.1
+      ],
+      [
+        2007,
+        19.7
+      ],
+      [
+        2008,
+        52.4
+      ],
+      [
+        2009,
+        28.7
+      ],
+      [
+        2010,
+        7.5
+      ],
+      [
+        2011,
+        6.5
+      ],
+      [
+        2012,
+        6.0
+      ],
+      [
+        2013,
+        17.5
+      ],
+      [
+        2014,
+        15.6
+      ],
+      [
+        2015,
+        9.9
+      ],
+      [
+        2016,
+        11.4
+      ],
+      [
+        2017,
+        18.6
+      ],
+      [
+        2018,
+        79.3
+      ],
+      [
+        2019,
+        181.2
+      ],
+      [
+        2020,
+        334.3
+      ],
+      [
+        2021,
+        401.7
+      ],
+      [
+        2022,
+        400.5
+      ],
+      [
+        2023,
+        628.6
+      ],
+      [
+        2024,
+        439.0
+      ],
+      [
+        2025,
+        180.6
+      ]
+    ]
+  },
+  {
+    "id": "hs-schadholz-gesamt-privatwald-th-reihe",
+    "groesse": "Schadholzeinschlag insgesamt, Privatwald, alle Holzartengruppen, Jahresreihe",
+    "wert": 472.1,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, Privatwald",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Waldeigentumsart Privatwald, Ursache insgesamt",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2006,
+        195.9
+      ],
+      [
+        2007,
+        1171.9
+      ],
+      [
+        2008,
+        319.4
+      ],
+      [
+        2009,
+        92.5
+      ],
+      [
+        2010,
+        237.7
+      ],
+      [
+        2011,
+        301.9
+      ],
+      [
+        2012,
+        94.0
+      ],
+      [
+        2013,
+        130.7
+      ],
+      [
+        2014,
+        101.1
+      ],
+      [
+        2015,
+        171.3
+      ],
+      [
+        2016,
+        127.4
+      ],
+      [
+        2017,
+        113.0
+      ],
+      [
+        2018,
+        551.9
+      ],
+      [
+        2019,
+        982.8
+      ],
+      [
+        2020,
+        1497.2
+      ],
+      [
+        2021,
+        1372.5
+      ],
+      [
+        2022,
+        1309.3
+      ],
+      [
+        2023,
+        1927.2
+      ],
+      [
+        2024,
+        1361.3
+      ],
+      [
+        2025,
+        472.1
+      ]
+    ]
+  },
+  {
+    "id": "hs-schadholz-insekten-privatwald-th-reihe",
+    "groesse": "Schadholzeinschlag durch Insekten, Privatwald, alle Holzartengruppen, Jahresreihe",
+    "wert": 399.5,
+    "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, Privatwald",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Waldeigentumsart Privatwald, Ursache Insekten",
+    "status": "belegt",
+    "anmerkung": "Wert = 2025. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0)",
+    "reihe": [
+      [
+        2006,
+        105.6
+      ],
+      [
+        2007,
+        76.4
+      ],
+      [
+        2008,
+        161.7
+      ],
+      [
+        2009,
+        72.5
+      ],
+      [
+        2010,
+        16.3
+      ],
+      [
+        2011,
+        6.2
+      ],
+      [
+        2012,
+        17.3
+      ],
+      [
+        2013,
+        51.6
+      ],
+      [
+        2014,
+        53.5
+      ],
+      [
+        2015,
+        35.8
+      ],
+      [
+        2016,
+        39.4
+      ],
+      [
+        2017,
+        50.4
+      ],
+      [
+        2018,
+        214.9
+      ],
+      [
+        2019,
+        502.1
+      ],
+      [
+        2020,
+        914.9
+      ],
+      [
+        2021,
+        1173.6
+      ],
+      [
+        2022,
+        995.1
+      ],
+      [
+        2023,
+        1708.6
+      ],
+      [
+        2024,
+        1259.6
+      ],
+      [
+        2025,
+        399.5
+      ]
+    ]
+  },
+  {
+    "id": "hs-insekten-je-ha-holzboden-th-reihe",
+    "groesse": "Insekten-Schadholzeinschlag je ha Holzboden und Jahr, alle Holzarten und Eigentumsarten, Jahresreihe",
+    "wert": 2.301,
+    "einheit": "m³ o. R./(ha·a)",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen und 41261-0010; Holzboden 534.416 ha (BWI 2022) aus ffk-gotha-2024-bwi4-thueringen, S. 2",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rechnung: Insektenholz (1.000 m³) × 1.000 ÷ 534.416 ha. Fester Nenner (Holzboden 2022) für alle Jahre; Wert = 2025. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); eigene Berechnung",
+    "reihe": [
+      [
+        2006,
+        0.371
+      ],
+      [
+        2007,
+        0.301
+      ],
+      [
+        2008,
+        0.701
+      ],
+      [
+        2009,
+        0.339
+      ],
+      [
+        2010,
+        0.082
+      ],
+      [
+        2011,
+        0.051
+      ],
+      [
+        2012,
+        0.089
+      ],
+      [
+        2013,
+        0.219
+      ],
+      [
+        2014,
+        0.214
+      ],
+      [
+        2015,
+        0.153
+      ],
+      [
+        2016,
+        0.151
+      ],
+      [
+        2017,
+        0.234
+      ],
+      [
+        2018,
+        1.167
+      ],
+      [
+        2019,
+        2.724
+      ],
+      [
+        2020,
+        5.365
+      ],
+      [
+        2021,
+        6.116
+      ],
+      [
+        2022,
+        5.965
+      ],
+      [
+        2023,
+        9.919
+      ],
+      [
+        2024,
+        7.988
+      ],
+      [
+        2025,
+        2.301
+      ]
+    ]
+  },
+  {
+    "id": "hs-insekten-je-ha-holzboden-ruhig-th",
+    "groesse": "Insekten-Schadholzeinschlag je ha Holzboden und Jahr, Mittel der ruhigen Jahre 2006 und 2009–2017",
+    "wert": 0.19,
+    "spanne": [
+      0.051,
+      0.371
+    ],
+    "einheit": "m³ o. R./(ha·a)",
+    "bezugsjahr": "2006-2017",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen und 41261-0010; Holzboden 534.416 ha (BWI 2022) aus ffk-gotha-2024-bwi4-thueringen, S. 2",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rechnung; Mittel von 10 Jahren (2006, 2009–2017, Kyrill-Jahre 2007/08 ausgenommen): 101,7 Tsd. m³/a ÷ 534.416 ha. Spanne = kleinster/größter Jahreswert (2011 / 2006). Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); eigene Berechnung"
+  },
+  {
+    "id": "hs-insekten-je-ha-holzboden-2018-2025-th",
+    "groesse": "Insekten-Schadholzeinschlag je ha Holzboden und Jahr, Mittel 2018–2025",
+    "wert": 5.19,
+    "spanne": [
+      1.17,
+      9.92
+    ],
+    "einheit": "m³ o. R./(ha·a)",
+    "bezugsjahr": "2018-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen und 41261-0010; Holzboden 534.416 ha (BWI 2022) aus ffk-gotha-2024-bwi4-thueringen, S. 2",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rechnung; 22.203,0 Tsd. m³ ÷ 8 Jahre ÷ 534.416 ha. Spanne = Jahreswerte 2018 bzw. 2023. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); eigene Berechnung"
+  },
+  {
+    "id": "hs-anteil-insekten-am-einschlag-th-reihe",
+    "groesse": "Anteil des Insekten-Schadholzes am Gesamteinschlag, Jahresreihe",
+    "wert": 39.1,
+    "einheit": "%",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen und 41261-0010",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung; Wert = 2025. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); eigene Berechnung",
+    "reihe": [
+      [
+        2006,
+        6.7
+      ],
+      [
+        2007,
+        3.3
+      ],
+      [
+        2008,
+        15.7
+      ],
+      [
+        2009,
+        8.2
+      ],
+      [
+        2010,
+        1.8
+      ],
+      [
+        2011,
+        1.0
+      ],
+      [
+        2012,
+        1.9
+      ],
+      [
+        2013,
+        4.7
+      ],
+      [
+        2014,
+        4.5
+      ],
+      [
+        2015,
+        3.2
+      ],
+      [
+        2016,
+        3.4
+      ],
+      [
+        2017,
+        4.5
+      ],
+      [
+        2018,
+        18.5
+      ],
+      [
+        2019,
+        39.3
+      ],
+      [
+        2020,
+        56.0
+      ],
+      [
+        2021,
+        67.3
+      ],
+      [
+        2022,
+        61.6
+      ],
+      [
+        2023,
+        77.6
+      ],
+      [
+        2024,
+        76.0
+      ],
+      [
+        2025,
+        39.1
+      ]
+    ]
+  },
+  {
+    "id": "hs-anteil-schadholz-am-einschlag-th-reihe",
+    "groesse": "Anteil des Schadholzes (alle Ursachen) am Gesamteinschlag, Jahresreihe",
+    "wert": 46.2,
+    "einheit": "%",
+    "bezugsjahr": "2006-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen und 41261-0010",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung; Wert = 2025. Gegenprobe Pressemitteilungen TLS: 2023 86 %, 2024 82 % (stimmt). Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); eigene Berechnung",
+    "reihe": [
+      [
+        2006,
+        13.0
+      ],
+      [
+        2007,
+        76.8
+      ],
+      [
+        2008,
+        36.4
+      ],
+      [
+        2009,
+        10.8
+      ],
+      [
+        2010,
+        22.2
+      ],
+      [
+        2011,
+        23.1
+      ],
+      [
+        2012,
+        9.1
+      ],
+      [
+        2013,
+        11.3
+      ],
+      [
+        2014,
+        7.9
+      ],
+      [
+        2015,
+        16.4
+      ],
+      [
+        2016,
+        8.9
+      ],
+      [
+        2017,
+        10.2
+      ],
+      [
+        2018,
+        46.9
+      ],
+      [
+        2019,
+        70.5
+      ],
+      [
+        2020,
+        84.6
+      ],
+      [
+        2021,
+        77.0
+      ],
+      [
+        2022,
+        78.3
+      ],
+      [
+        2023,
+        86.2
+      ],
+      [
+        2024,
+        81.8
+      ],
+      [
+        2025,
+        46.2
+      ]
+    ]
+  },
+  {
+    "id": "hs-summe-schadholz-insekten-2018-2025-th",
+    "groesse": "Summe Schadholzeinschlag durch Insekten 2018–2025",
+    "wert": 22203.0,
+    "einheit": "1.000 m³ o. R.",
+    "bezugsjahr": "2018-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung (Summe der Jahreswerte). Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); eigene Berechnung"
+  },
+  {
+    "id": "hs-mittel-schadholz-insekten-ruhig-th",
+    "groesse": "Mittlerer jährlicher Schadholzeinschlag durch Insekten, ruhige Jahre 2006 und 2009–2017",
+    "wert": 101.7,
+    "spanne": [
+      27.0,
+      198.4
+    ],
+    "einheit": "1.000 m³ o. R./a",
+    "bezugsjahr": "2006-2017",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung; arithmetisches Mittel über 10 Jahre (ohne Kyrill-Jahre 2007/08); Spanne = kleinster/größter Jahreswert. Mittel 2006–2017 einschließlich Kyrill: 129,3. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); eigene Berechnung"
+  },
+  {
+    "id": "hs-summe-schadholz-gesamt-2018-2025-th",
+    "groesse": "Summe Schadholzeinschlag insgesamt (alle Ursachen) 2018–2025",
+    "wert": 28256.8,
+    "einheit": "1.000 m³ o. R.",
+    "bezugsjahr": "2018-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung (Summe der Jahreswerte). Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); eigene Berechnung"
+  },
+  {
+    "id": "hs-mittel-schadholz-gesamt-ruhig-th",
+    "groesse": "Mittlerer jährlicher Schadholzeinschlag insgesamt (alle Ursachen), ruhige Jahre 2006 und 2009–2017",
+    "wert": 342.4,
+    "spanne": [
+      199.8,
+      636.1
+    ],
+    "einheit": "1.000 m³ o. R./a",
+    "bezugsjahr": "2006-2017",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung; arithmetisches Mittel über 10 Jahre (ohne Kyrill-Jahre 2007/08); Spanne = kleinster/größter Jahreswert. Mittel 2006–2017 einschließlich Kyrill: 673,2. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); eigene Berechnung"
+  },
+  {
+    "id": "hs-summe-schadholz-wind-2018-2025-th",
+    "groesse": "Summe Schadholzeinschlag durch Wind/Sturm 2018–2025",
+    "wert": 2504.3,
+    "einheit": "1.000 m³ o. R.",
+    "bezugsjahr": "2018-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung (Summe der Jahreswerte). Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); eigene Berechnung"
+  },
+  {
+    "id": "hs-mittel-schadholz-wind-ruhig-th",
+    "groesse": "Mittlerer jährlicher Schadholzeinschlag durch Wind/Sturm, ruhige Jahre 2006 und 2009–2017",
+    "wert": 130.2,
+    "spanne": [
+      28.5,
+      289.8
+    ],
+    "einheit": "1.000 m³ o. R./a",
+    "bezugsjahr": "2006-2017",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung; arithmetisches Mittel über 10 Jahre (ohne Kyrill-Jahre 2007/08); Spanne = kleinster/größter Jahreswert. Mittel 2006–2017 einschließlich Kyrill: 441,9. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); eigene Berechnung"
+  },
+  {
+    "id": "hs-summe-schadholz-insekten-fichte-2018-2025-th",
+    "groesse": "Summe Schadholzeinschlag durch Insekten, Fichtengruppe 2018–2025",
+    "wert": 22003.6,
+    "einheit": "1.000 m³ o. R.",
+    "bezugsjahr": "2018-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung (Summe der Jahreswerte). Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); eigene Berechnung"
+  },
+  {
+    "id": "hs-mittel-schadholz-insekten-fichte-ruhig-th",
+    "groesse": "Mittlerer jährlicher Schadholzeinschlag durch Insekten, Fichtengruppe, ruhige Jahre 2006 und 2009–2017",
+    "wert": 98.8,
+    "spanne": [
+      24.3,
+      195.3
+    ],
+    "einheit": "1.000 m³ o. R./a",
+    "bezugsjahr": "2006-2017",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung; arithmetisches Mittel über 10 Jahre (ohne Kyrill-Jahre 2007/08); Spanne = kleinster/größter Jahreswert. Mittel 2006–2017 einschließlich Kyrill: 126,2. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); eigene Berechnung"
+  },
+  {
+    "id": "hs-mittel-gesamteinschlag-ruhig-th",
+    "groesse": "Mittlerer jährlicher Gesamteinschlag, ruhige Jahre 2006 und 2009–2017",
+    "wert": 2566.4,
+    "spanne": [
+      2200.9,
+      2976.7
+    ],
+    "einheit": "1.000 m³ o. R./a",
+    "bezugsjahr": "2006-2017",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0010 (Holzeinschlag: Bundesländer, Jahre, Holzartengruppen), Land Thüringen",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung; 10 Jahre ohne 2007/08; Spanne = kleinster/größter Jahreswert. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); eigene Berechnung"
+  },
+  {
+    "id": "hs-kyrill-sturmholz-2007-2008-th",
+    "groesse": "Schadholzeinschlag Wind/Sturm 2007 und 2008 zusammen (Kyrill und Folgestürme)",
+    "wert": 4000.8,
+    "einheit": "1.000 m³ o. R.",
+    "bezugsjahr": "2007-2008",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Ursache Wind/Sturm, Jahre 2007 und 2008",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung 3.524,1 + 476,7. Enthält auch andere Stürme beider Jahre (z. B. Emma, März 2008); Fichtengruppe 2007: 3.274,5 (92,9 %). Widerspricht dem Rechenwert 3,0 Mio. fm (sturm-2007-kyrill-schadholz-th), siehe Steckbrief. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); eigene Berechnung"
+  },
+  {
+    "id": "hs-anteil-fichte-am-insektenholz-2018-2025-th",
+    "groesse": "Anteil der Fichtengruppe am Insekten-Schadholz 2018–2025",
+    "wert": 99.1,
+    "einheit": "%",
+    "bezugsjahr": "2018-2025",
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+    "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung 22.003,6 ÷ 22.203,0. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); eigene Berechnung"
+  },
+  {
+    "id": "hs-amtliche-statistik-erfassungsgrad-de",
+    "groesse": "Erfassungsgrad der amtlichen Holzeinschlagsstatistik gegenüber der Thünen-Einschlagsrückrechnung (Deutschland, Mittel 1995–2022)",
+    "wert": 81,
+    "einheit": "%",
+    "bezugsjahr": "1995-2022",
+    "geltung": "Deutschland",
+    "quelle": "uba-2025-forstwirtschaft",
+    "fundstelle": "Abschnitt „Holzeinschlag“ (Seite „Forstwirtschaft“, zuletzt aktualisiert 08.07.2025)",
+    "status": "belegt",
+    "anmerkung": "Amtliche Statistik erfasst nach der Rückrechnung nur rund 81 % des tatsächlichen Einschlags; Lücke im Mittel 1995–2022 rund 13,0 Mio. m³/a, 2023 rund 14,2 Mio. m³. Bundeswert, für Thüringen nicht beziffert; Primärquelle (Thünen) nicht selbst gelesen."
+  },
+  {
+    "id": "hs-fachserie-schadholz-2021-th",
+    "groesse": "Schadholzeinschlag insgesamt 2021 laut Fachserie (Gegenprobe zu GENESIS)",
+    "wert": 3739.4,
+    "einheit": "1.000 m³ o. R.",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen, alle Waldeigentumsarten",
+    "quelle": "destatis-2022-fachserie-holzeinschlag-2021",
+    "fundstelle": "Fachserie 3 R. 3.3.1, Berichtsjahr 2021, Tab. 2.1 (Gesamteinschlag nach Einschlagursachen, Waldeigentumsarten und Ländern), Zeile Thüringen",
+    "status": "belegt",
+    "anmerkung": "Davon Wind/Sturm 78,6, Insekten 3.268,4, Trockenheit 392,3, Sonstige 0,1; Gesamteinschlag 4.857,6. Identisch mit GENESIS 41261-0012/-0010."
+  }
+]

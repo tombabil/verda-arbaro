@@ -73,7 +73,7 @@
     "tafeln": "Ertragstafeln NW-FVA 2024 (Kennungen et-fi-h31-*, et-bu-h285-*, et-ei-h24-*), jeweils die Tafel nächst der Thüringer Mittelbonität der Art (Kern: bonitaet_mittel_thueringen_m). ALH nach der Buchentafel (Kern, Spielannahme 9).",
     "mischung": "Stammzahlanteile 70/20/10 % im Buchen-Mischbestand sind eine Vorgabe des Szenarios, keine Naturzahl.",
     "wuchsgebiet": "Vogtland (54), submontane Fichtenlage; bestimmt nur die Grundsteuer.",
-    "plan": "Eingriffsstärken, Jahre und Zaundauer sind Spielerentscheidungen. Schirmstellung und Schirmlichtung als Niederdurchforstung der Fichte (die Hochdurchforstung des Kerns schützt einmal gewählte Z-Bäume dauerhaft und kann den Schirm deshalb nicht weiter lichten), Räumung als Kahlhieb nur der Fichte. Pflanzenzahlen aus der DO Waldbau Anlage 8 (wbvth-pflanz-buche-beimischung, wbvth-pflanz-tanne-voranbau)."
+    "plan": "Eingriffsstärken, Jahre und Zaundauer sind Spielerentscheidungen. Schirmstellung (Jahr 1) und Schirmlichtungen (Jahre 8 und 15) als Schirmhieb der Fichte auf einen Ziel-Lichtwert von 15, 25 und 40 % des Freilands (Grundfläche aus dem Lichtkoeffizienten der Fichte, slp-sonohat-b-fichte; Entnahme gleichmäßig über die Durchmesserverteilung), Räumung als Kahlhieb nur der Fichte. Pflanzenzahlen aus der DO Waldbau Anlage 8 (wbvth-pflanz-buche-beimischung, wbvth-pflanz-tanne-voranbau); sie zählen in der Verjüngungsschicht des Kerns als wirkliche Pflanzen je ha (Stand 3). Bis Stand 2 standen hier Niederdurchforstungen 0,4 / 0,3 / 0,4."
   },
   "plaene": {
     "nichts_tun": {
@@ -91,9 +91,9 @@
           ],
           "eingriff": {
             "bestand": "fichte",
-            "regel": "niederdurchforstung",
+            "regel": "schirmhieb",
             "optionen": {
-              "staerke": 0.4
+              "zielLicht": 15
             }
           }
         },
@@ -165,12 +165,12 @@
           ],
           "eingriff": {
             "bestand": "fichte",
-            "regel": "niederdurchforstung",
+            "regel": "schirmhieb",
             "nurArten": [
               "fichte"
             ],
             "optionen": {
-              "staerke": 0.3
+              "zielLicht": 25
             }
           }
         },
@@ -180,12 +180,12 @@
           ],
           "eingriff": {
             "bestand": "fichte",
-            "regel": "niederdurchforstung",
+            "regel": "schirmhieb",
             "nurArten": [
               "fichte"
             ],
             "optionen": {
-              "staerke": 0.4
+              "zielLicht": 40
             }
           }
         },
@@ -227,9 +227,9 @@
           ],
           "eingriff": {
             "bestand": "fichte",
-            "regel": "niederdurchforstung",
+            "regel": "schirmhieb",
             "optionen": {
-              "staerke": 0.4
+              "zielLicht": 15
             }
           }
         },
@@ -281,12 +281,12 @@
           ],
           "eingriff": {
             "bestand": "fichte",
-            "regel": "niederdurchforstung",
+            "regel": "schirmhieb",
             "nurArten": [
               "fichte"
             ],
             "optionen": {
-              "staerke": 0.3
+              "zielLicht": 25
             }
           }
         },
@@ -296,12 +296,12 @@
           ],
           "eingriff": {
             "bestand": "fichte",
-            "regel": "niederdurchforstung",
+            "regel": "schirmhieb",
             "nurArten": [
               "fichte"
             ],
             "optionen": {
-              "staerke": 0.4
+              "zielLicht": 40
             }
           }
         },

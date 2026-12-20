@@ -9,13 +9,13 @@ export { standardZahlen, KENNZAHLENDATEIEN } from './daten.js';
 export { passeSchaftform, volumenOhneRinde, DERBHOLZGRENZE_CM } from './schaftform.js';
 export {
   sortiereBaum, summen, fasseZusammen, staerkeklasse, mindestklasse, gueteanteile, energieholzanteil,
-  kronenansatz, rindenabzugFunktion, artInfo, KLASSEN,
+  kronenansatz, rindenabzugFunktion, artInfo, KLASSEN, mindestzopf, schadwirkung, mindereGuete,
 } from './sortierung.js';
-export { preis, erloese, kalibrierfaktorThueringen, PREISJAHR } from './erloese.js';
+export { preis, erloese, kalibrierfaktorThueringen, PREISJAHR, marktfaktor, preisindex, indexsorte, staerkegruppe } from './erloese.js';
 export {
-  erntekosten, erntekostensatz, harvesterkosten, waehleVerfahren, pruefeVerfahren, vermarktungskosten,
+  erntekosten, erntekostensatz, harvesterkosten, harvesterPreisanpassung, erntezuschlaege, rueckeanteil, waehleVerfahren, pruefeVerfahren, vermarktungskosten,
   massnahmenkosten, zaunlaenge, weglaenge, grundsteuer, berufsgenossenschaft, betreuung, fixkosten,
   steuerhinweis, VERFAHREN,
 } from './kosten.js';
 export { REGELN, regel, pruefeBedingungen, foerderbetrag, bagatellgrenze, antrag } from './foerderung.js';
-export { sortiereBaeume, hiebAuswerten, jahresabschluss, vermoegen, AUSGABEGRUPPEN, EINNAHMEGRUPPEN } from './betrieb.js';
+export { sortiereBaeume, buendle, hiebAuswerten, jahresabschluss, vermoegen, AUSGABEGRUPPEN, EINNAHMEGRUPPEN } from './betrieb.js';

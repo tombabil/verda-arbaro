@@ -2,9 +2,9 @@
 titel: Buchdrucker und Kupferstecher – Biologie, Befallsverlauf, Bekämpfung, Pflichten
 thema: klima-schaeden
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Mitteleuropa (Biologie); Thüringen (Befall, Recht)
-quellen: [lwf-2025-merkblatt-14-borkenkaefer, lwg-temperaturabhaengigkeit-buchdrucker, boku-phenips-modell, boku-2021-kfv-info-borkenkaefermonitoring, thueringenforst-2026-waldschutzinfo-buchdrucker, thueringenforst-2025-waldschutzinfo-buchdrucker, thueringenforst-2019-geschaeftsbericht-2018, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-2022-waldschutzinfo-sturm, tls-2026-schadholz-ursachen, thuerwaldg-2026-amtlich, gvbl-th-2026-nr1, ffk-gotha-2024-bwi4-thueringen, nwfva-2024-waldzustandsbericht-st]
+quellen: [lwf-2025-merkblatt-14-borkenkaefer, lwg-temperaturabhaengigkeit-buchdrucker, boku-phenips-modell, boku-2021-kfv-info-borkenkaefermonitoring, thueringenforst-2026-waldschutzinfo-buchdrucker, thueringenforst-2025-waldschutzinfo-buchdrucker, thueringenforst-2019-geschaeftsbericht-2018, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-2022-waldschutzinfo-sturm, tls-2026-schadholz-ursachen, thuerwaldg-2026-amtlich, gvbl-th-2026-nr1, ffk-gotha-2024-bwi4-thueringen, nwfva-2024-waldzustandsbericht-st, tmuenf-2025-waldzustandsbericht-thueringen, thueringenforst-2016-geschaeftsbericht-2015, thueringenforst-2018-geschaeftsbericht-2017, thueringenforst-2021-geschaeftsbericht-2020, thueringenforst-2022-geschaeftsbericht-2021, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, thueringenforst-2025-geschaeftsbericht-2024]
 ---
 
 # Buchdrucker und Kupferstecher
@@ -41,6 +41,12 @@ PHENIPS ist ein an der Universität für Bodenkultur Wien entwickeltes Modell. E
 - 2018: etwa 704.000 fm stehender Befall, der höchste Wert seit 50 Jahren [thueringenforst-2019-geschaeftsbericht-2018, PDF-S. 24]. Erstmals bildete sich fast überall eine vollständige dritte Generation [thueringenforst-2019-geschaeftsbericht-2018, PDF-S. 12].
 - 2019: 2,1 bis 2,3 Mio. fm, ein historischer Höchststand [thueringenforst-2020-geschaeftsbericht-2019, Vorwort und Schlaglichter].
 - 2024: etwa 3,5 Mio. Fm im Kalenderjahr (58 % von 2023) und etwa 2,5 Mio. Fm im Borkenkäferjahr. Nach dem sehr starken Schwärmgipfel Mitte Juni 2024 blieb die erwartete weitere Schwärmwelle im August aus [thueringenforst-2025-waldschutzinfo-buchdrucker, Abschnitte Befallsentwicklung und Monitoring].
+- **Lange Reihe (Ergänzung 2026-12-20).** Der Waldzustandsbericht 2025 zeigt den Stehendbefall im Gesamtwald seit 1970 als Grafik [tmuenf-2025-waldzustandsbericht-thueringen, Abb. 39, PDF-S. 43]. Aus der Grafik abgelesen (± etwa 0,01–0,02 Mio. Fm): vor 2018 nie über 0,4 Mio. Fm; Spitzen 1983 (etwa 0,14), 2003/2004 (je etwa 0,3), 2006 (etwa 0,22) und 2008 (etwa 0,37 Mio. Fm). Die Jahre 2010–2017 lagen zwischen etwa 0,015 und 0,12 Mio. Fm; die Geschäftsberichte nennen 2016 rund 80.000 und 2017 rund 120.000 fm [thueringenforst-2018-geschaeftsbericht-2017, PDF-S. 18], 2015 von Juni bis Dezember 54.400 fm [thueringenforst-2016-geschaeftsbericht-2015, PDF-S. 71].
+- **Kalamität 2018–2024 (Gesamtwald).** Buchdrucker 2018 711.456 Fm und 2019 2.104.143 Fm, mit Kupferstecher 2,28 Mio. Fm (2019) [thueringenforst-2020-geschaeftsbericht-2019, PDF-S. 11 und 23]; 2020 rund 3,5 Mio. Fm [thueringenforst-2021-geschaeftsbericht-2020, PDF-S. 11]; 2021 3,51 und 2022 3,85 Mio. Fm [thueringenforst-2023-geschaeftsbericht-2022, PDF-S. 11]; 2023 5,9 und 2024 3,4 Mio. Fm, im Staatswald 3,1 und 1,9 Mio. Fm [thueringenforst-2025-geschaeftsbericht-2024, PDF-S. 17]. 2025 bis Ende September 0,44 Mio. Fm; seit 2018 zusammen rund 23,5 Mio. Fm [tmuenf-2025-waldzustandsbericht-thueringen, PDF-S. 30 und 41]. Der Gipfel lag also 2023, nicht 2019.
+- **Wanderung in die Höhe.** 2018 und 2019 lagen die Schwerpunkte im Norden und im Tief- und Hügelland, ab 2020 verlagerten sie sich nach Süden in Thüringer Wald und Schiefergebirge [tmuenf-2025-waldzustandsbericht-thueringen, Abb. 26, PDF-S. 32]. 2022 waren zunehmend die höheren Lagen betroffen [thueringenforst-2023-geschaeftsbericht-2022, PDF-S. 3]; 2023 war das Tief- und Hügelland nach dem Geschäftsbericht schon weitgehend fichtenfrei [thueringenforst-2024-geschaeftsbericht-2023, PDF-S. 3]. 2024 lagen die Schwerpunkte in Mittelgebirgs-Forstämtern wie Neuhaus, Frauenwald, Schönbrunn und Gehren [thueringenforst-2025-geschaeftsbericht-2024, PDF-S. 17].
+- **Generationen nach Höhe.** An der PHENIPS-Station Schleiz (501 m) wurde in den zehn Jahren bis 2025 fünfmal eine dritte Generation angelegt, in Neuhaus (845 m) nur 2018 [tmuenf-2025-waldzustandsbericht-thueringen, Abb. 38, PDF-S. 42].
+- **Sturm und Befall.** Nach Sturm- oder Schneebruch steigt der Befall meist erst im Folgejahr, in Dürrejahren schon im selben Jahr; 2018 kam beides zusammen [tmuenf-2025-waldzustandsbericht-thueringen, PDF-S. 42]. Die Langzeitreihe zeigt das nach Kyrill: 2007 etwa 0,14, 2008 etwa 0,37 Mio. Fm.
+- **Fichten der Waldzustandserhebung.** Die jährliche Ausfallrate der Fichte stieg von unter 1 % (bis 2018) auf etwa 9–11 % (2020–2022), 17 % (2023) und 20,5 % (2024) und fiel 2025 auf 9,3 %. Von den Fichten der Stichprobe 2017 lebten 2025 noch 35 % [tmuenf-2025-waldzustandsbericht-thueringen, Abb. 4 und Text, PDF-S. 11].
 - 2026: Januar bis Oktober 47.900 Fm, der niedrigste Wert seit 2012 (10,3 % von 2025, 1,5 % von 2024). 70 % des Befalls entfielen auf fünf Forstämter (Finsterbergen, Frauenwald, Gehren, Neuhaus, Schleiz) [thueringenforst-2026-waldschutzinfo-buchdrucker, Abschnitt Befall].
 
 ### Bekämpfung
@@ -57,13 +63,16 @@ Das Thüringer Waldgesetz verpflichtet Waldbesitzer, den Wald nach besten Kräft
 
 ## Zahlen
 
-Alle Werte stehen in `wissen/zahlen/klima-schaeden.json` (Kennungen `buchdrucker-*`, `kupferstecher-*`, `pheromonfalle-*`, `befallsholz-*`).
+Alle Werte stehen in `wissen/zahlen/klima-schaeden.json` (Kennungen `buchdrucker-*`, `kupferstecher-*`, `pheromonfalle-*`, `befallsholz-*`). Die Jahresreihen aus Geschäftsberichten und Waldzustandsbericht stehen in `wissen/zahlen/ereignismodul.json` (`em-buchdrucker-*`, `em-borkenkaefer-*`, `em-wze-*`, `em-phenips-*`, `em-sturm*`, `em-trockenschaeden-*`).
 
 ## Streitpunkte
 
 - **Befallsmeldung und Statistik passen nicht zusammen.** Die Forstämter melden neu befallene stehende Fichten (Fm). Die Holzeinschlagsstatistik erfasst geerntetes Insekten-Schadholz (m³ o. R.). 2024 standen 3,5 Mio. Fm Befall [thueringenforst-2025-waldschutzinfo-buchdrucker, Abschnitt Befallsentwicklung] 4,27 Mio. m³ Insektenholz gegenüber [tls-2026-schadholz-ursachen, Tabelle NT000542].
 - **Befall 2019:** Der Geschäftsbericht nennt im Vorwort 2,3 Mio. fm, im Hauptteil 2,1 Mio. fm [thueringenforst-2020-geschaeftsbericht-2019, Vorwort und Schlaglichter].
-- **Warum brach der Befall 2025/26 ein?** Genannt werden Hitze über 30 °C, die den Flug bremst [thueringenforst-2026-waldschutzinfo-buchdrucker, Abschnitt Witterung]. Ein weiterer naheliegender Grund ist, dass kaum noch ältere Fichten übrig sind. Diesen Anteil quantifiziert keine der gelesenen Quellen.
+- **Befall 2003:** Die Langzeitgrafik zeigt für 2003 etwa 0,33 Mio. Fm [tmuenf-2025-waldzustandsbericht-thueringen, Abb. 39], die Waldschutzinformation 473.400 Fm [thueringenforst-2026-waldschutzinfo-buchdrucker, S. 4]. Ungeklärt; Kennzahl als „umstritten“ geführt.
+- **Befall 2019, aufgelöst:** 2,1 Mio. Fm ist der Buchdrucker allein, 2,3 Mio. Fm schließt den Kupferstecher ein [thueringenforst-2020-geschaeftsbericht-2019, PDF-S. 11].
+- **WZE gegen BWI.** Die WZE-Ausfallrate der Fichte lag 2018–2022 im Mittel bei etwa 7 % je Jahr, die Absterberate der BWI 2017–2022 bei 2,2 % je Jahr. Die WZE zählt Stichprobenbäume des Kronendachs einschließlich entnommener Bäume, die BWI alle Stämme ab 7 cm BHD. Für alte Fichten ist die WZE die passendere Größe; das ist eigene Einordnung, keine Aussage der Quellen.
+- **Warum brach der Befall 2025/26 ein?** Genannt werden Hitze über 30 °C, die den Flug bremst [thueringenforst-2026-waldschutzinfo-buchdrucker, Abschnitt Witterung]. Ein weiterer naheliegender Grund ist, dass kaum noch ältere Fichten übrig sind. Diesen Anteil quantifiziert keine der gelesenen Quellen. Der Waldzustandsbericht 2025 nennt beides: Die befallsfähige Fläche ist durch das Absterben stark geschrumpft, und die Witterung war seit 2023 weniger günstig [tmuenf-2025-waldzustandsbericht-thueringen, PDF-S. 43].
 
 ## Bedeutung für Waldbesitzer
 
@@ -81,5 +90,6 @@ Von April bis September sollten Fichtenbestände regelmäßig auf Bohrmehl am St
 ## Offene Fragen
 
 - Die Originalarbeiten zu Temperaturschwellen und PHENIPS (Wermelinger & Seifert 1998; Baier et al. 2007) und das Buch von Hoch, Schopf und Weizer (2019) sind nicht frei zugänglich und stehen auf der Literatur-Wunschliste.
-- Die vollständige Thüringer Befallsreihe 2004–2017 wurde nicht gefunden.
+- Die Thüringer Befallsreihe 2004–2017 liegt nur als Grafik vor (abgelesene Werte in `em-buchdrucker-stehendbefall-reihe-th`); eine Tabelle wurde nicht gefunden.
+- Ein Fichtenvorrat je Höhenstufe für Thüringen wurde nicht gefunden.
 - § 11 Abs. 5 ThürWaldG wurde zum 1.1.2026 geändert (Kostenübernahme durch das Land). Ob und in welchem Umfang das Land davon schon Gebrauch gemacht hat, wurde nicht gefunden. Das amtliche Landesrechtsportal zeigt zum 19.12.2026 keine spätere Änderung des ThürWaldG.

@@ -14,7 +14,7 @@ Verweis im Code und löscht die Annahme.
 | Anteil Wurf und Bruch je Baumart | für die Schadform und das liegende Brutmaterial | nicht unterschieden (`sturm-schadform`) |
 | Sturmholz je ha Eiche | eigene Gruppe der Einschlagsstatistik | wie Buche/sonstiges Laubholz (`sturm-artgruppen`) |
 | Hektarvorrat Kiefer/Lärche und Buche/Laubholz in Thüringen | Nenner der Raten je ha | mittlerer Vorrat aller Arten (`vorrat-bezug-nicht-fichte`) |
-| Rindenabzug | Umrechnung m³ o. R. ↔ m³ m. R. | nicht berücksichtigt (`rindenabzug-vernachlaessigt`) |
+| Rindenabzug | Umrechnung m³ o. R. ↔ m³ m. R. für Sturm, Schnee, Dürre | nicht berücksichtigt (`rindenabzug-vernachlaessigt`); Stand 3: beim Buchdrucker mit `wm-efm-vfm-verhaeltnis` (0,8, Faustwert) |
 | Schadholz je ha Schadfläche anderer Großstürme als Kyrill | Schwere je getroffenem Bestand | wie Kyrill (`sturm-schadflaeche-wie-kyrill`) |
 
 ## Buchdrucker
@@ -28,10 +28,18 @@ Verweis im Code und löscht die Annahme.
 | Anteil des Befalls aus dem eigenen Bestand gegenüber Zuflug | Kopplung Bestand ↔ Umgebung | 0,5 (`kaefer-anteil-eigenpopulation`) |
 | BHD-Schwelle der Befallsbereitschaft | welche Fichten befallen werden | 0 unter 15 cm, 1 ab 25 cm (`kaefer-bhd-befallsfaehig`) |
 | Brutwert liegenden Sturmholzes je m³ | Kopplung Sturm → Käfer | wie stehende befallene Fichte (`kaefer-sturmholz-brutwert`) |
-| Zeit zwischen Befall und Einschlag | Vergleich mit der Einschlagsstatistik | Hälfte im Folgejahr (`kaefer-ernteverzug`) |
-| Befall 2020–2025 als Befallsmenge (nicht Schadholz) | saubere Nachrechnung | Schadholz Insekten mit Ernteverzug |
+| Zeit zwischen Befall und Einschlag | Vergleich mit der Einschlagsstatistik | Stand 2: aus den Reihen geschätzt (27 % im Folgejahr, `kaefer-einschlag-vergleich`); `kaefer-ernteverzug` nur noch Rückfall |
+| Befall 2020–2025 als Befallsmenge (nicht Schadholz) | saubere Nachrechnung | Stand 2: erledigt (Geschäftsberichte 2020–2024, Waldzustandsbericht 2025) |
 | Nachwachsen befallsfähiger Fichten | Wiederkehr der Kalamität | 30 Jahre Wartezeit, dann Zuwachs ÷ Vorrat (`kaefer-wiederaufbau-*`) |
-| Befallsmengen 2004–2017 in Thüringen | Prüfung der ruhigen Jahre und der Kyrill-Folge 2007/08 | nur obere Schranke (Befall 2018) |
+| Befallsmengen 2004–2017 in Thüringen | Prüfung der ruhigen Jahre und der Kyrill-Folge 2007/08 | Stand 2: aus Grafik abgelesen (`em-buchdrucker-stehendbefall-reihe-th`) und amtliche Einschlagsreihe 2006–2025; eine Tabelle fehlt |
+| Fichtenvorrat (befallsfähig) je Höhenstufe in Thüringen | Aufteilung der Regionaldynamik | 0,2 / 0,4 / 0,4 (`kaefer-fichtenanteil-hoehenstufe`) |
+| Anteil des Sturmholzes, der schon im Sturmjahr brutwirksam ist | Verzug Sturm → Massenbefall | 0,25 (`kaefer-sturmholz-brut-sofortanteil`); belegt ist nur „meist im Folgejahr“ |
+| Befall bei Trockenstress über dem beobachteten Maximum (HTI > 2018) | Pfad Klimakrise | gedeckelt auf den HTI 2018 (`gefahren-hti-deckel`) |
+| Einheit der Befallsmeldungen (Fm: Vfm m. R. oder Efm o. R.?) und Erfassungsgrad der Thüringer Einschlagsstatistik | Deutung des Verhältnisses Befall ÷ Einschlag (0,94) | Stand 3: Efm o. R. (`kaefer-befall-einheit`); als Vfm m. R. gelesen läge der erfasste Einschlag über dem befallenen Holz |
+| Verteilung des Befallsrisikos zwischen Beständen (Form, räumliche Korrelation, Beständigkeit über die Jahre) | Klumpung, Anteil verschonter und ganz gefallener Bestände | Gammaverteilung, Form an Befallsreihe und WZE kalibriert, fest über die Zeit (`kaefer-klumpung`); belegt sind nur Kahlflächen 2018–2023 und die Bündelung 2026 auf fünf Forstämter |
+| Kahlflächen nach Ursache und Baumart (Anteil Fichte an den 110.963 ha) | Prüfung der Klumpung | nur qualitativ verwendet |
+| Fichtenvorrat und -fläche 2017 (vor der Kalamität) | Bezug für Überleben und BWI-Vergleich | BWI-3-Hektarvorrat × BWI-4-Fläche (`em-fichtenvorrat-th-2022`) |
+| Zuwachs des überlebenden befallsfähigen Vorrats in der Region | Höhe des befallsfähigen Vorrats 2017 | nicht abgebildet; der Regionalvorrat sinkt 1995–2017 um 18 % (Kyrill, Befall 2003–2008) |
 
 ## Dürre und Hitze
 
@@ -43,6 +51,7 @@ Verweis im Code und löscht die Annahme.
 | Expositionsfaktor Buche (Süd, Kuppe, Rand) | Standortfaktor | 1,5 (`duerre-faktor-exposition-buche`) |
 | Douglasie und Tanne: Absterben bei Dürre | Artgewicht | wie Kiefer |
 | Zuwachsreaktion der Fichte | Zuwachsfaktor | wie die übrigen Arten (`zuwachs-duerre-linear`) |
+| Dürre-Übersterben unterdrückter Bäume je Größenklasse (Anteil der Bäume unter 0,5·Dq, Rate je Klasse) | Größenabhängigkeit des Dürreabgangs | ganzes Übersterben des Hainichs auf die Klasse unter 0,5·Dq, für alle Arten (`duerre-unterdrueckte`) |
 | Sommertemperatur Mitteldeutschland unter RCP8.5 (Median) | Pfad Klimakrise | Änderung der Jahresmitteltemperatur (`klima-sommerdelta-aus-jahresdelta`) |
 
 ## Waldbrand

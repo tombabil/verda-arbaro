@@ -4,8 +4,9 @@
 // Jahresablauf: einmal je Jahr die Region (Großereignisse, Käferdynamik, Dürre-Gedächtnis), dann je Bestand
 // die Abgangsliste. Reihenfolge im Jahr: Sturm (Winter) → Schneebruch (Winter) → Buchdrucker (Sommer, nutzt
 // das frische Sturm- und Bruchholz) → Dürre → Waldbrand → Eschentriebsterben.
+// Käfer, Dürre und Brand sehen den gedeckelten HTI (htiGefahr, Spielannahme gefahren-hti-deckel).
 
-import { normalisiereWitterung, witterungHistorisch, generationen, REIHE_JAHRE } from './klima.js';
+import { normalisiereWitterung, witterungHistorisch, generationen, htiGefahr, REIHE_JAHRE } from './klima.js';
 import { schwierigkeit } from './schwierigkeit.js';
 import { grosssturm, sturmBestand, inMioFm, sturmAusMenge } from './sturm.js';
 import { grossschnee, schneeBestand } from './weitere.js';
@@ -48,15 +49,18 @@ export function regionJahr(region, witterung, grad, zufall, o = {}) {
   const gsch = o.grossschnee !== undefined ? o.grossschnee : grossschnee(g, zufall);
   const gen = generationen(w);
   const k = regionKaeferJahr(region.kaefer, {
-    hti: w.hti, g: gen, sturmholzFichte: gs ? gs.sturmholzFichteMioM3 : 0, grundlast: grundlastSturmholzRegion(g.raten),
+    hti: w.hti, g: gen, witterung: w, sturmholzFichte: gs ? gs.sturmholzFichteMioM3 : 0, grundlast: grundlastSturmholzRegion(g.raten),
   }, o.kaefer);
   const D = duerreStress(region.duerre.D, region.duerre.htiVorjahr, o.duerre);
-  const neu = { jahr, kaefer: k.zustand, duerre: { D, htiVorjahr: w.hti } };
+  const neu = { jahr, kaefer: k.zustand, duerre: { D, htiVorjahr: htiGefahr(w.hti) } };
   return {
     region: neu,
     info: {
-      jahr, witterung: w, grad: g.id, grosssturm: gs, grossschnee: gsch, generationen: gen,
-      kaefer: { dichteVorjahr: region.kaefer.dichte ?? region.kaefer.a, L: k.L, S: k.S, a: k.a, dichte: k.dichte, befallMioM3: k.V, H: k.zustand.H },
+      jahr, witterung: w, grad: g.id, grosssturm: gs, grossschnee: gsch, generationen: gen, htiGefahr: htiGefahr(w.hti),
+      kaefer: {
+        dichteVorjahr: region.kaefer.dichte ?? region.kaefer.a, L: k.L, S: k.S, a: k.a, dichte: k.dichte, befallMioM3: k.V, H: k.zustand.H,
+        stufen: k.stufen, dichteLand: k.dichteLand,
+      },
       duerre: { D },
     },
   };
@@ -88,7 +92,7 @@ const ARTEN = () => Object.keys(annahme('sturm-artgruppen'));
  * @param {object} o.bestand Bestand des Kerns { flaeche, standort, baeume: [{ id, art, bhd, hoehe, alter, n, baumart? }] }
  * @param {object} o.info   info aus regionJahr für dieses Jahr
  * @param {object} [o.kontext] Lage: { hoehenstufe, hoeheUeberNN, vernaesst, randlage, jahreSeitEingriff,
- *   entnommenerGrundflaechenanteil, exposition, kuppe, swb, nachbarBefall, temperaturOffset }
+ *   entnommenerGrundflaechenanteil, exposition, kuppe, swb, nachbarBefall, temperaturOffset, kaeferDisposition }
  * @param {object} [o.zustand] Zustand des Bestands aus dem Vorjahr (Rückgabe zustand)
  * @param {object} [o.aktionen] { sanierung, sturmholzAufarbeitung }: Anteile 0..1, null = Landesmittel
  * @param {() => number} o.zufall
@@ -115,7 +119,7 @@ export function bestandJahr({ bestand, info, kontext = {}, zustand = {}, aktione
     liegendFichte, sanierung: aktionen.sanierung ?? null,
   });
   const duerre = duerreBestand({ ...gemein, D: info.duerre.D, kontext: ktx });
-  const brand = brandBestand({ ...gemein, hti: info.witterung.hti });
+  const brand = brandBestand({ ...gemein, hti: info.htiGefahr ?? htiGefahr(info.witterung.hti) });
   const esche = escheBestand({ ...gemein, kontext: ktx });
 
   const abgaenge = [...sturm.abgaenge, ...schnee.abgaenge, ...kaefer.abgaenge, ...duerre.abgaenge, ...brand.abgaenge, ...esche.abgaenge];
@@ -136,7 +140,7 @@ export function bestandJahr({ bestand, info, kontext = {}, zustand = {}, aktione
       grosssturm: info.grosssturm ? { name: info.grosssturm.name, getroffen: sturm.getroffen } : null,
       grossschnee: info.grossschnee ? { name: info.grossschnee.name, getroffen: schnee.getroffen } : null,
       brand: brand.brand,
-      kaefer: { druck: kaefer.druck, befallsanteil: kaefer.befallsanteil, generationen: kaefer.generationen },
+      kaefer: { druck: kaefer.druck, befallsanteil: kaefer.befallsanteil, generationen: kaefer.generationen, disposition: kaefer.disposition },
       liegendFichte,
     },
     zustand: { kaefer: kaefer.zustand },

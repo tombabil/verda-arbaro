@@ -7,7 +7,7 @@
 // mit oder ohne Förderantrag), sonstigen Einnahmen und den jährlichen Fixkosten. Alle Buchungen landen in
 // einer Liste; Einnahmen, Ausgaben nach Gruppen, Deckungsbeitrag je Bestand und Kasse werden daraus summiert.
 
-import { sortiereBaum, summen, fasseZusammen } from './sortierung.js';
+import { sortiereBaum, summen, fasseZusammen, artInfo } from './sortierung.js';
 import { erloese } from './erloese.js';
 import { erntekosten, vermarktungskosten, massnahmenkosten, fixkosten, steuerhinweis } from './kosten.js';
 import { antrag } from './foerderung.js';
@@ -21,24 +21,75 @@ function stammzahl(baum, flaeche) {
 }
 
 /**
- * Sortiert eine Baumliste aus dem Kern (Volumen je Stamm, n je ha).
- * @param {object[]} baeume Bäume mit art, bhd, hoehe, n, volumen
+ * Sortiert eine Baumliste aus dem Kern einzeln (Volumen je Stamm, n je ha).
+ * @param {object[]} baeume Bäume mit art, bhd, hoehe, n, volumen (optional ursache, schadform, kaeferstadium, rotfaul)
  * @param {number} flaeche Bestandesfläche in ha
+ * @param {object} [o] { schadursache?, kaeferstadium? } für alle Bäume ohne eigenes Merkmal
  */
-export function sortiereBaeume(baeume, flaeche, zahlen, kontext = {}) {
+export function sortiereBaeume(baeume, flaeche, zahlen, kontext = {}, o = {}) {
   return baeume
     .filter((b) => b.volumen > 0 && b.bhd > 7)
-    .map((b) => sortiereBaum(b, { zahlen, kontext, anzahl: stammzahl(b, flaeche) }));
+    .map((b) => sortiereBaum(b, { zahlen, kontext, anzahl: stammzahl(b, flaeche), ...o }));
+}
+
+/**
+ * Bündelt Bäume zu Stellvertretern: gleiche Art, Schadmerkmale (ursache, schadform, kaeferstadium, rotfaul)
+ * und Klasse von BHD (Breite `bhdKlasse` cm) und Höhe (Breite `hoehenKlasse` m). Stellvertreter: nach
+ * Stammzahl gewichtete Mittel von BHD und Höhe, Volumen = Summe(Volumen × Stammzahl) / Summe Stammzahl, damit
+ * das Derbholz erhalten bleibt. Das Merkmal `geschaelt` wird nicht unterschieden (die Sortierung nutzt es nicht).
+ * @returns {object[]} Stellvertreter mit `anzahl` (wirkliche Stückzahl) und `n` = anzahl / flaeche
+ */
+export function buendle(baeume, flaeche, { bhdKlasse = 1, hoehenKlasse = 1 } = {}) {
+  const m = new Map();
+  for (const b of baeume) {
+    if (!(b.volumen > 0 && b.bhd > 7)) continue;
+    const w = stammzahl(b, flaeche);
+    if (!(w > 0)) continue;
+    const key = [b.art, Math.floor(b.bhd / bhdKlasse), Math.floor(b.hoehe / hoehenKlasse), b.ursache ?? '', b.schadform ?? '', b.kaeferstadium ?? '', b.rotfaul ? 1 : 0].join('|');
+    let g = m.get(key);
+    if (!g) {
+      g = { art: b.art, w: 0, bhd: 0, hoehe: 0, v: 0, ursache: b.ursache, schadform: b.schadform, kaeferstadium: b.kaeferstadium, rotfaul: !!b.rotfaul };
+      m.set(key, g);
+    }
+    g.w += w;
+    g.bhd += w * b.bhd;
+    g.hoehe += w * b.hoehe;
+    g.v += w * b.volumen;
+  }
+  const out = [];
+  for (const g of m.values()) {
+    const t = { art: g.art, bhd: g.bhd / g.w, hoehe: g.hoehe / g.w, volumen: g.v / g.w, anzahl: g.w, n: g.w / flaeche };
+    if (g.ursache != null) t.ursache = g.ursache;
+    if (g.schadform != null) t.schadform = g.schadform;
+    if (g.kaeferstadium != null) t.kaeferstadium = g.kaeferstadium;
+    if (g.rotfaul) t.rotfaul = true;
+    out.push(t);
+  }
+  return out;
 }
 
 /**
  * Wertet einen Hieb aus.
- * @param {object} h { bestand, flaeche, entnommen, verfahren?, gelaende?, preisFaktor?, kostenFaktor?, provisionProzent?, kontext? }
+ * @param {object} h { bestand, flaeche, entnommen, verfahren?, gelaende?, preisFaktor?, kostenFaktor?, provisionProzent?, kontext?,
+ *   marktzustand?, schadursache?, kaeferstadium?, rotfaeuleAnteil?, einzelbaum?, buendelung? }
+ *   Neu und zusätzlich (Stand 2): marktzustand (siehe erloese.marktfaktor), schadursache/kaeferstadium (für Bäume ohne
+ *   eigenes Merkmal ursache), rotfaeuleAnteil (Anteil rotfauler Stämme bei Nadelholz ohne eigenes Merkmal rotfaul),
+ *   einzelbaum: true sortiert jeden Baum einzeln statt über Stellvertreter (sa-stellvertreter-hieb).
  */
 export function hiebAuswerten(zahlen, h) {
-  const sortiert = sortiereBaeume(h.entnommen, h.flaeche, zahlen, h.kontext);
+  let liste = h.entnommen;
+  if (h.rotfaeuleAnteil > 0) liste = teileRotfaul(zahlen, liste, h.rotfaeuleAnteil);
+  const o = { schadursache: h.schadursache ?? null, kaeferstadium: h.kaeferstadium ?? null };
+  let sortiert;
+  if (h.einzelbaum) {
+    sortiert = sortiereBaeume(liste, h.flaeche, zahlen, h.kontext, o);
+  } else {
+    const k = zahlen.eintrag('sa-stellvertreter-hieb').wert;
+    const vertreter = buendle(liste, h.flaeche, { ...k, ...(h.buendelung || {}) });
+    sortiert = vertreter.map((b) => sortiereBaum(b, { zahlen, kontext: h.kontext, anzahl: b.anzahl, ...o }));
+  }
   const posten = fasseZusammen(sortiert);
-  const erl = erloese(posten, { zahlen, preisFaktor: h.preisFaktor ?? 1 });
+  const erl = erloese(posten, { zahlen, preisFaktor: h.preisFaktor ?? 1, marktzustand: h.marktzustand ?? null });
   const ek = erntekosten(sortiert, { zahlen, verfahren: h.verfahren ?? null, gelaende: h.gelaende ?? {}, kostenFaktor: h.kostenFaktor ?? 1 });
   const vk = h.provisionProzent != null ? vermarktungskosten(zahlen, erl.summe, h.provisionProzent) : 0;
   const s = summen(sortiert);
@@ -51,6 +102,20 @@ export function hiebAuswerten(zahlen, h) {
     erntekostenfrei: erl.summe - ek.summe - vk,
     erntekostenfreiJeFm: s.verkauf > 0 ? (erl.summe - ek.summe - vk) / s.verkauf : 0,
   };
+}
+
+/** Teilt Nadelbäume ohne Merkmal rotfaul in einen rotfaulen und einen gesunden Teil (Stammzahl n anteilig). */
+function teileRotfaul(zahlen, liste, anteil) {
+  const out = [];
+  for (const b of liste) {
+    if (b.rotfaul != null || artInfo(zahlen, b.art).gruppe !== 'nadel') {
+      out.push(b);
+      continue;
+    }
+    const n = b.n ?? 1;
+    out.push({ ...b, n: n * (1 - anteil) }, { ...b, n: n * anteil, rotfaul: true });
+  }
+  return out;
 }
 
 /**

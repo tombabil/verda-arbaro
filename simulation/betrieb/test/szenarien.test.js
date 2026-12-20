@@ -9,6 +9,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { laufSzenario, SZENARIEN } from '../szenarien/index.js';
+import { zahl, reihe } from '../daten.js';
+import { kennzahl as kennzahlEreignisse, wert as wertEreignisse } from '../../ereignisse/kennzahlen.js';
 
 const laeufe = new Map();
 function lauf(id, plan, o = {}) {
@@ -90,8 +92,7 @@ test('Wenige Hektar: Plausibilität', () => {
       assert.ok(z.V > 50 && z.V < 900, `${z.jahr} Vorrat ${z.V}`);
     }
   }
-  // Nichtstun: Vorrat und Totholz steigen, die Kasse sinkt um die Fixkosten, die Fichte bleibt
-  assert.ok(letzte(nichts).V > s.V + 100);
+  // Nichtstun: Totholz steigt, die Kasse sinkt um die Fixkosten, die Fichte bleibt (Vorrat: eigene Prüfung unten)
   assert.ok(letzte(nichts).totholz > 10);
   assert.ok(letzte(nichts).kasse < 0 && letzte(nichts).kasse > -20000, `Kasse ${letzte(nichts).kasse}`);
   assert.ok(nichts.zeitreihe.every((z) => z.nutzungM3 === 0));
@@ -114,6 +115,65 @@ test('Wenige Hektar: Plausibilität', () => {
   assert.deepEqual(nichts.zeitreihe.map((z) => z.hti), zaun.zeitreihe.map((z) => z.hti));
 });
 
+// Stand 4 (Prüfbericht 13.2): ersetzt „Endvorrat Nichtstun > Startvorrat + 100 m³/ha“ (ein Lauf, ohne Beleg).
+// Der Fichten-Altbestand (fi-h31, Alter 80 → 110) wird gegen die Ertragstafel und gegen das Thüringer
+// Fichten-Schadholz geprüft, über zehn Startwerte (Median), weil ein einzelner Lauf vom Zufall der Großereignisse abhängt.
+const STARTWERTE_NICHTS = Array.from({ length: 10 }, (_, i) => i + 1);
+
+/** Summe des laufenden Tafelzuwachses (5-Jahres-Mittel) von Alter a0 bis a1, m³/ha. */
+function tafelZuwachs(tafel, a0, a1) {
+  const z = reihe(`et-${tafel}-lfd-zuwachs`);
+  let s = 0;
+  for (let a = a0 + 5; a <= a1; a += 5) s += 5 * z.get(a);
+  return s;
+}
+
+/** Mittleres Fichten-Schadholz Thüringens 2006–2017 in Vfm m. R. je ha Fichtenfläche und Jahr. */
+function schadholzFichteJeHa() {
+  const r = new Map(kennzahlEreignisse('hs-schadholz-gesamt-fichte-th-reihe').reihe);
+  let s = 0;
+  for (let j = 2006; j <= 2017; j++) s += r.get(j);
+  return (s / 12) * 1000 / zahl('rn-flaeche-fichtengruppe-2022-th') / wertEreignisse('wm-efm-vfm-verhaeltnis');
+}
+
+const median = (a) => { const b = [...a].sort((x, y) => x - y); const n = b.length; return n % 2 ? b[(n - 1) / 2] : (b[n / 2 - 1] + b[n / 2]) / 2; };
+
+test('Wenige Hektar, Nichtstun: Fichten-Altbestand gegen Ertragstafel und Thüringer Schadholz (10 Startwerte)', () => {
+  const alter0 = SZENARIEN['wenige-hektar'].betrieb.bestaende.find((b) => b.id === 'fichte').start.alter;
+  const jahre = SZENARIEN['wenige-hektar'].jahre;
+  const zTafel = tafelZuwachs('fi-h31', alter0, alter0 + jahre);
+  const vTafelEnde = reihe('et-fi-h31-vorrat').get(alter0 + jahre);
+  const sollSchaden = schadholzFichteJeHa();
+  const werte = STARTWERTE_NICHTS.map((startwert) => {
+    const r = lauf('wenige-hektar', 'nichts_tun', { startwert });
+    const jahrB = r.protokolle.map((p) => p.bestaende.find((b) => b.id === 'fichte'));
+    const F = jahrB[0].flaeche;
+    const summe = (f) => jahrB.reduce((t, b) => t + f(b), 0) / F;
+    return {
+      startwert,
+      v0: jahrB[0].anfang.V / F,
+      v1: jahrB.at(-1).ende.V / F,
+      zuwachs: summe((b) => b.zuwachs.volumen + b.einwuchs.volumen),
+      schaden: summe((b) => b.schaden.volumen),
+      betriebV: letzte(r).V,
+      betriebV0: r.start.groessen.jeHa.V,
+    };
+  });
+  for (const w of werte) {
+    // Zuwachs des Kerns im Rahmen der Tafel (Faktor 1,3): Summe des laufenden Zuwachses fi-h31, Alter 80–110
+    assert.ok(w.zuwachs > zTafel / 1.3 && w.zuwachs < zTafel * 1.3, `Startwert ${w.startwert}: Zuwachs ${w.zuwachs.toFixed(0)} gegen Tafel ${zTafel.toFixed(0)} m³/ha`);
+    // Vorrat ohne Schadereignisse (Endvorrat + Schäden): mindestens der Tafelvorrat des durchforsteten Bestands
+    // mit 110 Jahren, höchstens Startvorrat + 1,3 × Tafelzuwachs (kein Abgang außer Schäden)
+    const ohne = w.v1 + w.schaden;
+    assert.ok(ohne > vTafelEnde && ohne < w.v0 + 1.3 * zTafel, `Startwert ${w.startwert}: Vorrat ohne Schäden ${ohne.toFixed(0)} (Tafel ${vTafelEnde}, Obergrenze ${(w.v0 + 1.3 * zTafel).toFixed(0)})`);
+    // Tafelzuwachs (≈ 12,8 m³/ha·a) übersteigt das mittlere Schadholz (≈ 4 m³/ha·a): ohne Nutzung wächst der Vorrat
+    assert.ok(w.betriebV > w.betriebV0, `Startwert ${w.startwert}: Betriebsvorrat ${w.betriebV.toFixed(0)} ≤ Start ${w.betriebV0.toFixed(0)}`);
+  }
+  // Schäden im Median der Startwerte innerhalb Faktor 2 des Thüringer Fichten-Schadholzes 2006–2017 (mit Kyrill)
+  const m = median(werte.map((w) => w.schaden / jahre));
+  assert.ok(m > sollSchaden / 2 && m < sollSchaden * 2, `Schäden Median ${m.toFixed(2)} gegen ${sollSchaden.toFixed(2)} m³/ha·a`);
+});
+
 test('Wenige Hektar: deterministisch bei gleichem Startwert', () => {
   const a = laufSzenario('wenige-hektar', 'fichtenumbau_ohne_zaun', { jahre: 8, startwert: 3 });
   const b = laufSzenario('wenige-hektar', 'fichtenumbau_ohne_zaun', { jahre: 8, startwert: 3 });
@@ -127,8 +187,8 @@ test('Wenige Hektar: Bilanzen und Grenzen bei weiteren Startwerten', () => {
   for (const startwert of [2, 3, 4]) {
     const r = lauf('wenige-hektar', 'nichts_tun', { startwert });
     pruefeBilanzen(r, `nichts_tun/${startwert}`);
-    // Untergrenze weit: Ein Großsturm mit Käferfolge kann den Fichtenbestand ohne Aufarbeitung in einem Jahr
-    // fast ganz werfen (Startwert 3: Kyrill-Lage 2037, Prüfbericht).
+    // Untergrenze weit: Ein Großsturm der Kyrill-Klasse wirft im getroffenen Fichtenbestand rund 270 m³/ha;
+    // der Käfer folgt seit Stand 4 erst im Folgejahr und schwächer (Prüfbericht 6.3 und 13.4).
     assert.ok(letzte(r).V > 150 && letzte(r).V < 900, `Startwert ${startwert}: Vorrat ${letzte(r).V}`);
     const r2 = lauf('wenige-hektar', 'fichtenumbau_ohne_zaun', { startwert });
     pruefeBilanzen(r2, `umbau/${startwert}`);

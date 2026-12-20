@@ -37,7 +37,7 @@
     "wert": 1,
     "einheit": "Index der Höhenklasse des Kerns (0 = 0,1–0,5 m, 1 = 0,5–1,3 m)",
     "regel": "Gepflanzte Pflanzen kommen als wirkliche Pflanzen in die Höhenklasse 0,5–1,3 m der Verjüngungsschicht des Kerns; ihr Alter zählt ab der Pflanzung. Danach gelten Lichtsterben, Höhenzuwachs und Wildfaktoren des Kerns.",
-    "begruendung": "Übliche Forstpflanzen sind mehrjährig und über 0,5 m hoch (kein Beleg in der Wissensbasis, daher Spielannahme). Die Ansamung des Kerns ist eine wirksame Zahl, die das hohe Keimlingssterben schon enthält (Kern-README); gepflanzte Pflanzen überspringen diese Phase und werden deshalb nicht umgerechnet.",
+    "begruendung": "Übliche Forstpflanzen sind mehrjährig und über 0,5 m hoch (kein Beleg in der Wissensbasis, daher Spielannahme). Seit Stand 3 des Kerns zählt die Verjüngungsschicht wirkliche Pflanzen je ha ab 0,1 m (Kern-README, Verjüngungsschicht); Pflanzungen gehen deshalb ohne Umrechnung hinein.",
     "ersetzen_durch": "Anwuchsraten von Pflanzungen unter Schirm und auf der Freifläche (Thüringen).",
     "status": "spielannahme"
   },

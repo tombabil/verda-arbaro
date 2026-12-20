@@ -33,8 +33,8 @@
    "9_bwi2012": 63195,
    "9_bwi2022": 85428
   },
-  "hinweis": "Zwei Läufe mit denselben Daten ergeben dieselbe Datei. Stand 2: BWI-Ordner und --exploratorien; ohne das Argument entsteht Stand 1.",
-  "stand": 2
+  "hinweis": "Zwei Läufe mit denselben Daten ergeben dieselbe Datei. Stand 3: BWI-Ordner, --exploratorien und --stand3; ohne --stand3 entsteht Stand 2, ohne --exploratorien Stand 1.",
+  "stand": 3
  },
  "arten": {
   "buche": {
@@ -5288,7 +5288,397 @@
    }
   },
   "datenquelle": "Bundeswaldinventur (BWI 2002, 2012, 2022, Kohlenstoffinventur 2017), Rohdaten der Web-API des Thünen-Instituts; Thüringen, für Douglasie und Tanne mit Nachbarländern",
-  "lizenz": "CC BY-SA 4.0"
+  "lizenz": "CC BY-SA 4.0",
+  "unterdrueckung": {
+   "form": "ig × exp(gamma_Art · u), u = max(0, (BAL/G - 0,7)/0,3) · 7/BHD",
+   "regel": "gamma geschätzt mit dem Zuwachsmodell als Offset (Quasi-Poisson-PML, Trakt-Cluster); übernommen, wenn gamma < 0 und |gamma| > 2 Standardfehler",
+   "gamma": {
+    "alh": 0.0,
+    "aln": 0.0,
+    "buche": -0.553034,
+    "douglasie": -0.80397,
+    "eiche": 0.0,
+    "fichte": -0.423975,
+    "kiefer": -0.764,
+    "laerche": 0.0,
+    "tanne": -0.755251
+   },
+   "schaetzung": {
+    "alh": {
+     "gamma_geschaetzt": 0.190361,
+     "se_trakt": 0.319194,
+     "baeume_mit_u_groesser_0": 503,
+     "gamma": 0.0,
+     "uebernommen": false,
+     "nach_u": [
+      {
+       "u": [
+        0.0,
+        0.01
+       ],
+       "n": 1222,
+       "ig_beob": 20.2446,
+       "ig_vorh_ohne": 20.168,
+       "ig_vorh_mit": 20.168
+      },
+      {
+       "u": [
+        0.01,
+        0.4
+       ],
+       "n": 458,
+       "ig_beob": 8.4321,
+       "ig_vorh_ohne": 8.62153,
+       "ig_vorh_mit": 8.62153
+      },
+      {
+       "u": [
+        0.4,
+        0.7
+       ],
+       "n": 38,
+       "ig_beob": 1.43058,
+       "ig_vorh_ohne": 1.61149,
+       "ig_vorh_mit": 1.61149
+      }
+     ]
+    },
+    "aln": {
+     "gamma_geschaetzt": 0.0884702,
+     "se_trakt": 0.422138,
+     "baeume_mit_u_groesser_0": 195,
+     "gamma": 0.0,
+     "uebernommen": false,
+     "nach_u": [
+      {
+       "u": [
+        0.0,
+        0.01
+       ],
+       "n": 656,
+       "ig_beob": 16.3203,
+       "ig_vorh_ohne": 16.3398,
+       "ig_vorh_mit": 16.3398
+      },
+      {
+       "u": [
+        0.01,
+        0.4
+       ],
+       "n": 180,
+       "ig_beob": 7.94673,
+       "ig_vorh_ohne": 7.86017,
+       "ig_vorh_mit": 7.86017
+      },
+      {
+       "u": [
+        0.4,
+        0.7
+       ],
+       "n": 11,
+       "ig_beob": 1.00525,
+       "ig_vorh_ohne": 1.25779,
+       "ig_vorh_mit": 1.25779
+      }
+     ]
+    },
+    "buche": {
+     "gamma_geschaetzt": -0.553034,
+     "se_trakt": 0.203474,
+     "baeume_mit_u_groesser_0": 1266,
+     "gamma": -0.553034,
+     "uebernommen": true,
+     "nach_u": [
+      {
+       "u": [
+        0.0,
+        0.01
+       ],
+       "n": 4111,
+       "ig_beob": 25.0726,
+       "ig_vorh_ohne": 25.0981,
+       "ig_vorh_mit": 25.0969
+      },
+      {
+       "u": [
+        0.01,
+        0.4
+       ],
+       "n": 1155,
+       "ig_beob": 11.9528,
+       "ig_vorh_ohne": 11.7849,
+       "ig_vorh_mit": 11.1982
+      },
+      {
+       "u": [
+        0.4,
+        0.7
+       ],
+       "n": 57,
+       "ig_beob": 1.27708,
+       "ig_vorh_ohne": 2.83896,
+       "ig_vorh_mit": 2.18505
+      }
+     ]
+    },
+    "douglasie": {
+     "gamma_geschaetzt": -0.80397,
+     "se_trakt": 0.275824,
+     "baeume_mit_u_groesser_0": 369,
+     "gamma": -0.80397,
+     "uebernommen": true,
+     "nach_u": [
+      {
+       "u": [
+        0.0,
+        0.01
+       ],
+       "n": 2030,
+       "ig_beob": 47.8663,
+       "ig_vorh_ohne": 47.6997,
+       "ig_vorh_mit": 47.6993
+      },
+      {
+       "u": [
+        0.01,
+        0.4
+       ],
+       "n": 353,
+       "ig_beob": 15.8706,
+       "ig_vorh_ohne": 16.7886,
+       "ig_vorh_mit": 15.5444
+      },
+      {
+       "u": [
+        0.4,
+        0.7
+       ],
+       "n": 12,
+       "ig_beob": 2.08734,
+       "ig_vorh_ohne": 3.26999,
+       "ig_vorh_mit": 2.22712
+      }
+     ]
+    },
+    "eiche": {
+     "gamma_geschaetzt": 0.301881,
+     "se_trakt": 0.49126,
+     "baeume_mit_u_groesser_0": 337,
+     "gamma": 0.0,
+     "uebernommen": false,
+     "nach_u": [
+      {
+       "u": [
+        0.0,
+        0.01
+       ],
+       "n": 1529,
+       "ig_beob": 23.9185,
+       "ig_vorh_ohne": 24.031,
+       "ig_vorh_mit": 24.031
+      },
+      {
+       "u": [
+        0.01,
+        0.4
+       ],
+       "n": 318,
+       "ig_beob": 9.54053,
+       "ig_vorh_ohne": 9.01677,
+       "ig_vorh_mit": 9.01677
+      }
+     ]
+    },
+    "fichte": {
+     "gamma_geschaetzt": -0.423975,
+     "se_trakt": 0.163876,
+     "baeume_mit_u_groesser_0": 1515,
+     "gamma": -0.423975,
+     "uebernommen": true,
+     "nach_u": [
+      {
+       "u": [
+        0.0,
+        0.01
+       ],
+       "n": 5657,
+       "ig_beob": 25.8579,
+       "ig_vorh_ohne": 25.7896,
+       "ig_vorh_mit": 25.7889
+      },
+      {
+       "u": [
+        0.01,
+        0.4
+       ],
+       "n": 1402,
+       "ig_beob": 11.9152,
+       "ig_vorh_ohne": 12.1518,
+       "ig_vorh_mit": 11.64
+      },
+      {
+       "u": [
+        0.4,
+        0.7
+       ],
+       "n": 65,
+       "ig_beob": 1.85319,
+       "ig_vorh_ohne": 2.68887,
+       "ig_vorh_mit": 2.20283
+      }
+     ]
+    },
+    "kiefer": {
+     "gamma_geschaetzt": -0.764,
+     "se_trakt": 0.341648,
+     "baeume_mit_u_groesser_0": 651,
+     "gamma": -0.764,
+     "uebernommen": true,
+     "nach_u": [
+      {
+       "u": [
+        0.0,
+        0.01
+       ],
+       "n": 3650,
+       "ig_beob": 14.2572,
+       "ig_vorh_ohne": 14.2165,
+       "ig_vorh_mit": 14.2162
+      },
+      {
+       "u": [
+        0.01,
+        0.4
+       ],
+       "n": 617,
+       "ig_beob": 7.28189,
+       "ig_vorh_ohne": 7.47717,
+       "ig_vorh_mit": 6.9505
+      },
+      {
+       "u": [
+        0.4,
+        0.7
+       ],
+       "n": 19,
+       "ig_beob": 1.05441,
+       "ig_vorh_ohne": 2.53291,
+       "ig_vorh_mit": 1.78185
+      }
+     ]
+    },
+    "laerche": {
+     "gamma_geschaetzt": 0.00183294,
+     "se_trakt": 0.592552,
+     "baeume_mit_u_groesser_0": 77,
+     "gamma": 0.0,
+     "uebernommen": false,
+     "nach_u": [
+      {
+       "u": [
+        0.0,
+        0.01
+       ],
+       "n": 704,
+       "ig_beob": 22.5513,
+       "ig_vorh_ohne": 22.6548,
+       "ig_vorh_mit": 22.6548
+      },
+      {
+       "u": [
+        0.01,
+        0.4
+       ],
+       "n": 73,
+       "ig_beob": 8.45975,
+       "ig_vorh_ohne": 7.4462,
+       "ig_vorh_mit": 7.4462
+      }
+     ]
+    },
+    "tanne": {
+     "gamma_geschaetzt": -0.755251,
+     "se_trakt": 0.270526,
+     "baeume_mit_u_groesser_0": 570,
+     "gamma": -0.755251,
+     "uebernommen": true,
+     "nach_u": [
+      {
+       "u": [
+        0.0,
+        0.01
+       ],
+       "n": 2004,
+       "ig_beob": 43.323,
+       "ig_vorh_ohne": 43.1688,
+       "ig_vorh_mit": 43.1667
+      },
+      {
+       "u": [
+        0.01,
+        0.4
+       ],
+       "n": 516,
+       "ig_beob": 16.5731,
+       "ig_vorh_ohne": 17.0706,
+       "ig_vorh_mit": 15.8812
+      },
+      {
+       "u": [
+        0.4,
+        0.7
+       ],
+       "n": 32,
+       "ig_beob": 2.33284,
+       "ig_vorh_ohne": 3.96263,
+       "ig_vorh_mit": 2.80763
+      }
+     ]
+    }
+   },
+   "vergleich_schuetz_buche_10cm": [
+    {
+     "g_m2_ha": 20,
+     "variante": "ohne",
+     "id_mm_a": 2.47403
+    },
+    {
+     "g_m2_ha": 20,
+     "variante": "mit",
+     "id_mm_a": 1.68644
+    },
+    {
+     "g_m2_ha": 22,
+     "variante": "ohne",
+     "id_mm_a": 2.39985
+    },
+    {
+     "g_m2_ha": 22,
+     "variante": "mit",
+     "id_mm_a": 1.63569
+    },
+    {
+     "g_m2_ha": 25,
+     "variante": "ohne",
+     "id_mm_a": 2.29268
+    },
+    {
+     "g_m2_ha": 25,
+     "variante": "mit",
+     "id_mm_a": 1.56239
+    },
+    {
+     "g_m2_ha": 27,
+     "variante": "ohne",
+     "id_mm_a": 2.22388
+    },
+    {
+     "g_m2_ha": 27,
+     "variante": "mit",
+     "id_mm_a": 1.51534
+    }
+   ]
+  }
  },
  "hoehe": {
   "modell": "H = 1,3 + (BHD/(a + b·BHD))^p; a = Summe a_i·x_i, b = Summe b_i·x_i; x: 1, bonitaet (H100 - Bezug), G (m²/ha), ln(BHD/Dq); im Kern wächst jeder Baum um die Differenz der Kurve zwischen altem BHD (alte G, Dq) und neuem BHD (neue G, Dq)",
@@ -7518,6 +7908,896 @@
      ]
     }
    }
+  },
+  "zuwachskorrektur": {
+   "form": "Höhenzuwachs = max(0, Kurvendifferenz) · k(h_K); h_K = Höhe der Höhenkurve beim BHD und den Bestandeswerten am Jahresanfang; k stückweise linear zwischen den Stützstellen, außerhalb konstant",
+   "aktiv": false,
+   "begruendung_inaktiv": "Mit k steigt die Oberhöhe in den Ertragstafel-Läufen bei Fichte, Eiche, Kiefer und Douglasie im Mittel um 8 bis 14 Prozentpunkte über die Tafel (unabhängige Prüfung), ohne k liegt sie innerhalb von 3 %. Die BWI-Höhenpaare und die Tafeln widersprechen sich hier; k bleibt als Befund stehen und wird nicht angewendet (Prüfbericht Stand 3).",
+   "arten": {
+    "buche": {
+     "quelle_art": "buche",
+     "stuetz_hoehe_m": [
+      11.2525,
+      19.2557,
+      25.2906,
+      32.1155
+     ],
+     "faktor": [
+      0.927867,
+      1.08171,
+      0.992875,
+      0.799253
+     ],
+     "klassen_kurvenhoehe": [
+      {
+       "kurvenhoehe_m": [
+        0,
+        15
+       ],
+       "n": 119,
+       "h_kurve_mittel": 11.2525,
+       "ih_beob": 0.257136,
+       "ih_kern": 0.277126,
+       "faktor": 0.927867
+      },
+      {
+       "kurvenhoehe_m": [
+        15,
+        22
+       ],
+       "n": 244,
+       "h_kurve_mittel": 19.2557,
+       "ih_beob": 0.212136,
+       "ih_kern": 0.196112,
+       "faktor": 1.08171
+      },
+      {
+       "kurvenhoehe_m": [
+        22,
+        28
+       ],
+       "n": 574,
+       "h_kurve_mittel": 25.2906,
+       "ih_beob": 0.12318,
+       "ih_kern": 0.124064,
+       "faktor": 0.992875
+      },
+      {
+       "kurvenhoehe_m": [
+        28,
+        60
+       ],
+       "n": 785,
+       "h_kurve_mittel": 32.1155,
+       "ih_beob": 0.073351,
+       "ih_kern": 0.0917745,
+       "faktor": 0.799253
+      }
+     ],
+     "zum_vergleich_klassen_gemessene_hoehe": [
+      {
+       "hoehe_gemessen_m": [
+        0,
+        15
+       ],
+       "n": 127,
+       "ih_beob": 0.306597,
+       "ih_kern": 0.276852
+      },
+      {
+       "hoehe_gemessen_m": [
+        15,
+        22
+       ],
+       "n": 294,
+       "ih_beob": 0.269969,
+       "ih_kern": 0.186426
+      },
+      {
+       "hoehe_gemessen_m": [
+        22,
+        28
+       ],
+       "n": 420,
+       "ih_beob": 0.162428,
+       "ih_kern": 0.124542
+      },
+      {
+       "hoehe_gemessen_m": [
+        28,
+        60
+       ],
+       "n": 881,
+       "ih_beob": 0.0273757,
+       "ih_kern": 0.0928581
+      }
+     ]
+    },
+    "fichte": {
+     "quelle_art": "fichte",
+     "stuetz_hoehe_m": [
+      11.0981,
+      18.983,
+      25.0652,
+      31.3376
+     ],
+     "faktor": [
+      1.10349,
+      1.15244,
+      1.21009,
+      1.29566
+     ],
+     "klassen_kurvenhoehe": [
+      {
+       "kurvenhoehe_m": [
+        0,
+        15
+       ],
+       "n": 280,
+       "h_kurve_mittel": 11.0981,
+       "ih_beob": 0.46113,
+       "ih_kern": 0.417883,
+       "faktor": 1.10349
+      },
+      {
+       "kurvenhoehe_m": [
+        15,
+        22
+       ],
+       "n": 467,
+       "h_kurve_mittel": 18.983,
+       "ih_beob": 0.33292,
+       "ih_kern": 0.288883,
+       "faktor": 1.15244
+      },
+      {
+       "kurvenhoehe_m": [
+        22,
+        28
+       ],
+       "n": 794,
+       "h_kurve_mittel": 25.0652,
+       "ih_beob": 0.238259,
+       "ih_kern": 0.196894,
+       "faktor": 1.21009
+      },
+      {
+       "kurvenhoehe_m": [
+        28,
+        60
+       ],
+       "n": 562,
+       "h_kurve_mittel": 31.3376,
+       "ih_beob": 0.195578,
+       "ih_kern": 0.150949,
+       "faktor": 1.29566
+      }
+     ],
+     "zum_vergleich_klassen_gemessene_hoehe": [
+      {
+       "hoehe_gemessen_m": [
+        0,
+        15
+       ],
+       "n": 311,
+       "ih_beob": 0.493592,
+       "ih_kern": 0.425732
+      },
+      {
+       "hoehe_gemessen_m": [
+        15,
+        22
+       ],
+       "n": 433,
+       "ih_beob": 0.335065,
+       "ih_kern": 0.272984
+      },
+      {
+       "hoehe_gemessen_m": [
+        22,
+        28
+       ],
+       "n": 737,
+       "ih_beob": 0.251878,
+       "ih_kern": 0.201855
+      },
+      {
+       "hoehe_gemessen_m": [
+        28,
+        60
+       ],
+       "n": 622,
+       "ih_beob": 0.159901,
+       "ih_kern": 0.15066
+      }
+     ]
+    },
+    "kiefer": {
+     "quelle_art": "kiefer",
+     "stuetz_hoehe_m": [
+      11.3437,
+      19.1562,
+      24.8449,
+      31.1509
+     ],
+     "faktor": [
+      1.07,
+      1.31515,
+      1.50232,
+      1.41354
+     ],
+     "klassen_kurvenhoehe": [
+      {
+       "kurvenhoehe_m": [
+        0,
+        15
+       ],
+       "n": 111,
+       "h_kurve_mittel": 11.3437,
+       "ih_beob": 0.482295,
+       "ih_kern": 0.450744,
+       "faktor": 1.07
+      },
+      {
+       "kurvenhoehe_m": [
+        15,
+        22
+       ],
+       "n": 491,
+       "h_kurve_mittel": 19.1562,
+       "ih_beob": 0.234578,
+       "ih_kern": 0.178367,
+       "faktor": 1.31515
+      },
+      {
+       "kurvenhoehe_m": [
+        22,
+        28
+       ],
+       "n": 625,
+       "h_kurve_mittel": 24.8449,
+       "ih_beob": 0.212796,
+       "ih_kern": 0.141645,
+       "faktor": 1.50232
+      },
+      {
+       "kurvenhoehe_m": [
+        28,
+        60
+       ],
+       "n": 224,
+       "h_kurve_mittel": 31.1509,
+       "ih_beob": 0.193916,
+       "ih_kern": 0.137185,
+       "faktor": 1.41354
+      }
+     ],
+     "zum_vergleich_klassen_gemessene_hoehe": [
+      {
+       "hoehe_gemessen_m": [
+        0,
+        15
+       ],
+       "n": 150,
+       "ih_beob": 0.421081,
+       "ih_kern": 0.36296
+      },
+      {
+       "hoehe_gemessen_m": [
+        15,
+        22
+       ],
+       "n": 451,
+       "ih_beob": 0.284364,
+       "ih_kern": 0.186458
+      },
+      {
+       "hoehe_gemessen_m": [
+        22,
+        28
+       ],
+       "n": 560,
+       "ih_beob": 0.234718,
+       "ih_kern": 0.149801
+      },
+      {
+       "hoehe_gemessen_m": [
+        28,
+        60
+       ],
+       "n": 290,
+       "ih_beob": 0.0768795,
+       "ih_kern": 0.118769
+      }
+     ]
+    },
+    "eiche": {
+     "quelle_art": "eiche",
+     "stuetz_hoehe_m": [
+      12.3174,
+      19.4841,
+      24.7466,
+      31.4267
+     ],
+     "faktor": [
+      1.00833,
+      1.33539,
+      1.46207,
+      1.26254
+     ],
+     "klassen_kurvenhoehe": [
+      {
+       "kurvenhoehe_m": [
+        0,
+        15
+       ],
+       "n": 71,
+       "h_kurve_mittel": 12.3174,
+       "ih_beob": 0.195174,
+       "ih_kern": 0.193561,
+       "faktor": 1.00833
+      },
+      {
+       "kurvenhoehe_m": [
+        15,
+        22
+       ],
+       "n": 269,
+       "h_kurve_mittel": 19.4841,
+       "ih_beob": 0.148632,
+       "ih_kern": 0.111303,
+       "faktor": 1.33539
+      },
+      {
+       "kurvenhoehe_m": [
+        22,
+        28
+       ],
+       "n": 340,
+       "h_kurve_mittel": 24.7466,
+       "ih_beob": 0.118602,
+       "ih_kern": 0.0811194,
+       "faktor": 1.46207
+      },
+      {
+       "kurvenhoehe_m": [
+        28,
+        60
+       ],
+       "n": 118,
+       "h_kurve_mittel": 31.4267,
+       "ih_beob": 0.1238,
+       "ih_kern": 0.0980569,
+       "faktor": 1.26254
+      }
+     ],
+     "zum_vergleich_klassen_gemessene_hoehe": [
+      {
+       "hoehe_gemessen_m": [
+        0,
+        15
+       ],
+       "n": 85,
+       "ih_beob": 0.261361,
+       "ih_kern": 0.180621
+      },
+      {
+       "hoehe_gemessen_m": [
+        15,
+        22
+       ],
+       "n": 238,
+       "ih_beob": 0.235948,
+       "ih_kern": 0.112639
+      },
+      {
+       "hoehe_gemessen_m": [
+        22,
+        28
+       ],
+       "n": 306,
+       "ih_beob": 0.11404,
+       "ih_kern": 0.0880676
+      },
+      {
+       "hoehe_gemessen_m": [
+        28,
+        60
+       ],
+       "n": 169,
+       "ih_beob": -0.026598,
+       "ih_kern": 0.0812133
+      }
+     ]
+    },
+    "laerche": {
+     "quelle_art": "laerche",
+     "stuetz_hoehe_m": [
+      19.18,
+      24.8361,
+      31.3253
+     ],
+     "faktor": [
+      1.31413,
+      1.35255,
+      1.70663
+     ],
+     "klassen_kurvenhoehe": [
+      {
+       "kurvenhoehe_m": [
+        0,
+        15
+       ],
+       "n": 19,
+       "faktor": 1.0,
+       "hinweis": "zu wenige Paare"
+      },
+      {
+       "kurvenhoehe_m": [
+        15,
+        22
+       ],
+       "n": 74,
+       "h_kurve_mittel": 19.18,
+       "ih_beob": 0.318765,
+       "ih_kern": 0.242568,
+       "faktor": 1.31413
+      },
+      {
+       "kurvenhoehe_m": [
+        22,
+        28
+       ],
+       "n": 155,
+       "h_kurve_mittel": 24.8361,
+       "ih_beob": 0.224775,
+       "ih_kern": 0.166186,
+       "faktor": 1.35255
+      },
+      {
+       "kurvenhoehe_m": [
+        28,
+        60
+       ],
+       "n": 117,
+       "h_kurve_mittel": 31.3253,
+       "ih_beob": 0.160278,
+       "ih_kern": 0.0939148,
+       "faktor": 1.70663
+      }
+     ],
+     "zum_vergleich_klassen_gemessene_hoehe": [
+      {
+       "hoehe_gemessen_m": [
+        0,
+        15
+       ],
+       "n": 29,
+       "ih_beob": 0.486205,
+       "ih_kern": 0.399954
+      },
+      {
+       "hoehe_gemessen_m": [
+        15,
+        22
+       ],
+       "n": 74,
+       "ih_beob": 0.364655,
+       "ih_kern": 0.20056
+      },
+      {
+       "hoehe_gemessen_m": [
+        22,
+        28
+       ],
+       "n": 132,
+       "ih_beob": 0.222013,
+       "ih_kern": 0.162441
+      },
+      {
+       "hoehe_gemessen_m": [
+        28,
+        60
+       ],
+       "n": 130,
+       "ih_beob": 0.122534,
+       "ih_kern": 0.110068
+      }
+     ]
+    },
+    "douglasie": {
+     "quelle_art": "fichte",
+     "stuetz_hoehe_m": [
+      11.0981,
+      18.983,
+      25.0652,
+      31.3376
+     ],
+     "faktor": [
+      1.10349,
+      1.15244,
+      1.21009,
+      1.29566
+     ],
+     "klassen_kurvenhoehe": [
+      {
+       "kurvenhoehe_m": [
+        0,
+        15
+       ],
+       "n": 280,
+       "h_kurve_mittel": 11.0981,
+       "ih_beob": 0.46113,
+       "ih_kern": 0.417883,
+       "faktor": 1.10349
+      },
+      {
+       "kurvenhoehe_m": [
+        15,
+        22
+       ],
+       "n": 467,
+       "h_kurve_mittel": 18.983,
+       "ih_beob": 0.33292,
+       "ih_kern": 0.288883,
+       "faktor": 1.15244
+      },
+      {
+       "kurvenhoehe_m": [
+        22,
+        28
+       ],
+       "n": 794,
+       "h_kurve_mittel": 25.0652,
+       "ih_beob": 0.238259,
+       "ih_kern": 0.196894,
+       "faktor": 1.21009
+      },
+      {
+       "kurvenhoehe_m": [
+        28,
+        60
+       ],
+       "n": 562,
+       "h_kurve_mittel": 31.3376,
+       "ih_beob": 0.195578,
+       "ih_kern": 0.150949,
+       "faktor": 1.29566
+      }
+     ],
+     "zum_vergleich_klassen_gemessene_hoehe": [
+      {
+       "hoehe_gemessen_m": [
+        0,
+        15
+       ],
+       "n": 311,
+       "ih_beob": 0.493592,
+       "ih_kern": 0.425732
+      },
+      {
+       "hoehe_gemessen_m": [
+        15,
+        22
+       ],
+       "n": 433,
+       "ih_beob": 0.335065,
+       "ih_kern": 0.272984
+      },
+      {
+       "hoehe_gemessen_m": [
+        22,
+        28
+       ],
+       "n": 737,
+       "ih_beob": 0.251878,
+       "ih_kern": 0.201855
+      },
+      {
+       "hoehe_gemessen_m": [
+        28,
+        60
+       ],
+       "n": 622,
+       "ih_beob": 0.159901,
+       "ih_kern": 0.15066
+      }
+     ]
+    },
+    "tanne": {
+     "quelle_art": "fichte",
+     "stuetz_hoehe_m": [
+      11.0981,
+      18.983,
+      25.0652,
+      31.3376
+     ],
+     "faktor": [
+      1.10349,
+      1.15244,
+      1.21009,
+      1.29566
+     ],
+     "klassen_kurvenhoehe": [
+      {
+       "kurvenhoehe_m": [
+        0,
+        15
+       ],
+       "n": 280,
+       "h_kurve_mittel": 11.0981,
+       "ih_beob": 0.46113,
+       "ih_kern": 0.417883,
+       "faktor": 1.10349
+      },
+      {
+       "kurvenhoehe_m": [
+        15,
+        22
+       ],
+       "n": 467,
+       "h_kurve_mittel": 18.983,
+       "ih_beob": 0.33292,
+       "ih_kern": 0.288883,
+       "faktor": 1.15244
+      },
+      {
+       "kurvenhoehe_m": [
+        22,
+        28
+       ],
+       "n": 794,
+       "h_kurve_mittel": 25.0652,
+       "ih_beob": 0.238259,
+       "ih_kern": 0.196894,
+       "faktor": 1.21009
+      },
+      {
+       "kurvenhoehe_m": [
+        28,
+        60
+       ],
+       "n": 562,
+       "h_kurve_mittel": 31.3376,
+       "ih_beob": 0.195578,
+       "ih_kern": 0.150949,
+       "faktor": 1.29566
+      }
+     ],
+     "zum_vergleich_klassen_gemessene_hoehe": [
+      {
+       "hoehe_gemessen_m": [
+        0,
+        15
+       ],
+       "n": 311,
+       "ih_beob": 0.493592,
+       "ih_kern": 0.425732
+      },
+      {
+       "hoehe_gemessen_m": [
+        15,
+        22
+       ],
+       "n": 433,
+       "ih_beob": 0.335065,
+       "ih_kern": 0.272984
+      },
+      {
+       "hoehe_gemessen_m": [
+        22,
+        28
+       ],
+       "n": 737,
+       "ih_beob": 0.251878,
+       "ih_kern": 0.201855
+      },
+      {
+       "hoehe_gemessen_m": [
+        28,
+        60
+       ],
+       "n": 622,
+       "ih_beob": 0.159901,
+       "ih_kern": 0.15066
+      }
+     ]
+    },
+    "alh": {
+     "quelle_art": "alh",
+     "stuetz_hoehe_m": [
+      11.0498,
+      18.7309,
+      24.7119,
+      30.2334
+     ],
+     "faktor": [
+      0.861598,
+      0.974706,
+      1.0651,
+      1.14036
+     ],
+     "klassen_kurvenhoehe": [
+      {
+       "kurvenhoehe_m": [
+        0,
+        15
+       ],
+       "n": 125,
+       "h_kurve_mittel": 11.0498,
+       "ih_beob": 0.239369,
+       "ih_kern": 0.277819,
+       "faktor": 0.861598
+      },
+      {
+       "kurvenhoehe_m": [
+        15,
+        22
+       ],
+       "n": 268,
+       "h_kurve_mittel": 18.7309,
+       "ih_beob": 0.162306,
+       "ih_kern": 0.166518,
+       "faktor": 0.974706
+      },
+      {
+       "kurvenhoehe_m": [
+        22,
+        28
+       ],
+       "n": 245,
+       "h_kurve_mittel": 24.7119,
+       "ih_beob": 0.119703,
+       "ih_kern": 0.112387,
+       "faktor": 1.0651
+      },
+      {
+       "kurvenhoehe_m": [
+        28,
+        60
+       ],
+       "n": 71,
+       "h_kurve_mittel": 30.2334,
+       "ih_beob": 0.151093,
+       "ih_kern": 0.132496,
+       "faktor": 1.14036
+      }
+     ],
+     "zum_vergleich_klassen_gemessene_hoehe": [
+      {
+       "hoehe_gemessen_m": [
+        0,
+        15
+       ],
+       "n": 133,
+       "ih_beob": 0.291322,
+       "ih_kern": 0.278204
+      },
+      {
+       "hoehe_gemessen_m": [
+        15,
+        22
+       ],
+       "n": 243,
+       "ih_beob": 0.198702,
+       "ih_kern": 0.16254
+      },
+      {
+       "hoehe_gemessen_m": [
+        22,
+        28
+       ],
+       "n": 208,
+       "ih_beob": 0.150419,
+       "ih_kern": 0.128428
+      },
+      {
+       "hoehe_gemessen_m": [
+        28,
+        60
+       ],
+       "n": 125,
+       "ih_beob": -0.0387497,
+       "ih_kern": 0.104678
+      }
+     ]
+    },
+    "aln": {
+     "quelle_art": "aln",
+     "stuetz_hoehe_m": [
+      11.8373,
+      18.8577,
+      24.3477
+     ],
+     "faktor": [
+      1.09544,
+      1.24286,
+      1.0476
+     ],
+     "klassen_kurvenhoehe": [
+      {
+       "kurvenhoehe_m": [
+        0,
+        15
+       ],
+       "n": 111,
+       "h_kurve_mittel": 11.8373,
+       "ih_beob": 0.286517,
+       "ih_kern": 0.261554,
+       "faktor": 1.09544
+      },
+      {
+       "kurvenhoehe_m": [
+        15,
+        22
+       ],
+       "n": 215,
+       "h_kurve_mittel": 18.8577,
+       "ih_beob": 0.194145,
+       "ih_kern": 0.156208,
+       "faktor": 1.24286
+      },
+      {
+       "kurvenhoehe_m": [
+        22,
+        28
+       ],
+       "n": 63,
+       "h_kurve_mittel": 24.3477,
+       "ih_beob": 0.133492,
+       "ih_kern": 0.127426,
+       "faktor": 1.0476
+      },
+      {
+       "kurvenhoehe_m": [
+        28,
+        60
+       ],
+       "n": 17,
+       "faktor": 1.0,
+       "hinweis": "zu wenige Paare"
+      }
+     ],
+     "zum_vergleich_klassen_gemessene_hoehe": [
+      {
+       "hoehe_gemessen_m": [
+        0,
+        15
+       ],
+       "n": 116,
+       "ih_beob": 0.337783,
+       "ih_kern": 0.290306
+      },
+      {
+       "hoehe_gemessen_m": [
+        15,
+        22
+       ],
+       "n": 159,
+       "ih_beob": 0.235697,
+       "ih_kern": 0.165088
+      },
+      {
+       "hoehe_gemessen_m": [
+        22,
+        28
+       ],
+       "n": 102,
+       "ih_beob": 0.114172,
+       "ih_kern": 0.105812
+      },
+      {
+       "hoehe_gemessen_m": [
+        28,
+        60
+       ],
+       "n": 29,
+       "ih_beob": -0.189553,
+       "ih_kern": 0.0648998
+      }
+     ]
+    }
+   }
   }
  },
  "mortalitaet": {
@@ -7873,7 +9153,783 @@
    "hinweis_lizenz": "Abgeleitet aus Daten der Biodiversitäts-Exploratorien (DFG-Schwerpunktprogramm 1374), lizenziert CC BY 4.0. Die Datenvereinbarung der Exploratorien (Namensnennung, Zitat der Datensätze, Dank) gilt auch für abgeleitete Daten wie die Koeffizienten in dieser Datei."
   },
   "datenquelle": "Bundeswaldinventur (BWI 2002, 2012, 2022, Kohlenstoffinventur 2017), Rohdaten der Web-API des Thünen-Instituts; Thüringen, für Douglasie und Tanne mit Nachbarländern",
-  "lizenz": "CC BY-SA 4.0"
+  "lizenz": "CC BY-SA 4.0",
+  "dichtesterben": {
+   "form": "lambda_dichte = lambda_max · (BAL/G) · exp(q · (G/G_max - 1)); G_max wie die Dichtegrenze des Kerns (vm-gmax-*, grundflächengewichtet, Oberhöhe des Bestands); zusätzlich zur Grundsterblichkeit",
+   "lambda_max": 0.025179,
+   "q": 31.0,
+   "sicherung_faktor": 1.1,
+   "sicherung": "Die harte Grenze (schwächste Bäume entfernen) greift nur noch über sicherung_faktor · G_max (Spielannahme, nur Schutz gegen unmögliche Dichten)",
+   "oberhoehe_annahme_flaechen_m": 30.0,
+   "gleichgewicht_je_flaeche": [
+    {
+     "ep": "HEW01",
+     "g": 43.7668,
+     "g_max": 55.1725,
+     "lambda_max": 0.0224723
+    },
+    {
+     "ep": "HEW04",
+     "g": 2.30284,
+     "g_max": 42.7,
+     "lambda_max": 0.0637627
+    },
+    {
+     "ep": "HEW05",
+     "g": 25.8851,
+     "g_max": 42.7,
+     "lambda_max": 0.0326185
+    },
+    {
+     "ep": "HEW10",
+     "g": 35.6833,
+     "g_max": 42.1113,
+     "lambda_max": 0.0223092
+    },
+    {
+     "ep": "HEW11",
+     "g": 36.5923,
+     "g_max": 42.5899,
+     "lambda_max": 0.0224265
+    },
+    {
+     "ep": "HEW12",
+     "g": 37.2036,
+     "g_max": 42.6992,
+     "lambda_max": 0.0197493
+    },
+    {
+     "ep": "HEW15",
+     "g": 10.088,
+     "g_max": 42.1141,
+     "lambda_max": 0.0306463
+    },
+    {
+     "ep": "HEW20",
+     "g": 31.2262,
+     "g_max": 42.8534,
+     "lambda_max": 0.0281695
+    },
+    {
+     "ep": "HEW24",
+     "g": 27.655,
+     "g_max": 42.7,
+     "lambda_max": 0.0166671
+    },
+    {
+     "ep": "HEW26",
+     "g": 28.2127,
+     "g_max": 42.7,
+     "lambda_max": 0.0166889
+    },
+    {
+     "ep": "HEW28",
+     "g": 22.2786,
+     "g_max": 42.7,
+     "lambda_max": 0.0223863
+    },
+    {
+     "ep": "HEW34",
+     "g": 36.2656,
+     "g_max": 42.7,
+     "lambda_max": 0.0243424
+    },
+    {
+     "ep": "HEW35",
+     "g": 33.4971,
+     "g_max": 42.7,
+     "lambda_max": 0.0281883
+    },
+    {
+     "ep": "HEW36",
+     "g": 30.7484,
+     "g_max": 42.7,
+     "lambda_max": 0.0250102
+    },
+    {
+     "ep": "HEW37",
+     "g": 38.6327,
+     "g_max": 42.7,
+     "lambda_max": 0.0195776
+    },
+    {
+     "ep": "HEW38",
+     "g": 36.9895,
+     "g_max": 42.6129,
+     "lambda_max": 0.0202494
+    },
+    {
+     "ep": "HEW39",
+     "g": 34.5745,
+     "g_max": 41.5005,
+     "lambda_max": 0.0173428
+    },
+    {
+     "ep": "HEW40",
+     "g": 39.1053,
+     "g_max": 42.3052,
+     "lambda_max": 0.0242421
+    },
+    {
+     "ep": "HEW41",
+     "g": 31.4063,
+     "g_max": 42.5852,
+     "lambda_max": 0.0228264
+    },
+    {
+     "ep": "HEW42",
+     "g": 33.3687,
+     "g_max": 42.5482,
+     "lambda_max": 0.0194564
+    },
+    {
+     "ep": "HEW47",
+     "g": 35.8616,
+     "g_max": 41.7715,
+     "lambda_max": 0.0240631
+    },
+    {
+     "ep": "HEW50",
+     "g": 26.3457,
+     "g_max": 42.7,
+     "lambda_max": 0.0307421
+    }
+   ],
+   "loglik_raster": [
+    {
+     "q": 0.0,
+     "loglik": -1371.56
+    },
+    {
+     "q": 0.5,
+     "loglik": -1260.1
+    },
+    {
+     "q": 1.0,
+     "loglik": -1169.84
+    },
+    {
+     "q": 1.5,
+     "loglik": -1095.73
+    },
+    {
+     "q": 2.0,
+     "loglik": -1034.13
+    },
+    {
+     "q": 2.5,
+     "loglik": -982.397
+    },
+    {
+     "q": 3.0,
+     "loglik": -938.557
+    },
+    {
+     "q": 3.5,
+     "loglik": -901.12
+    },
+    {
+     "q": 4.0,
+     "loglik": -868.943
+    },
+    {
+     "q": 4.5,
+     "loglik": -841.135
+    },
+    {
+     "q": 5.0,
+     "loglik": -816.989
+    },
+    {
+     "q": 5.5,
+     "loglik": -795.94
+    },
+    {
+     "q": 6.0,
+     "loglik": -777.528
+    },
+    {
+     "q": 6.5,
+     "loglik": -761.373
+    },
+    {
+     "q": 7.0,
+     "loglik": -747.163
+    },
+    {
+     "q": 7.5,
+     "loglik": -734.635
+    },
+    {
+     "q": 8.0,
+     "loglik": -723.569
+    },
+    {
+     "q": 8.5,
+     "loglik": -713.776
+    },
+    {
+     "q": 9.0,
+     "loglik": -705.096
+    },
+    {
+     "q": 9.5,
+     "loglik": -697.393
+    },
+    {
+     "q": 10.0,
+     "loglik": -690.549
+    },
+    {
+     "q": 10.5,
+     "loglik": -684.46
+    },
+    {
+     "q": 11.0,
+     "loglik": -679.04
+    },
+    {
+     "q": 11.5,
+     "loglik": -674.209
+    },
+    {
+     "q": 12.0,
+     "loglik": -669.901
+    },
+    {
+     "q": 12.5,
+     "loglik": -666.057
+    },
+    {
+     "q": 13.0,
+     "loglik": -662.625
+    },
+    {
+     "q": 13.5,
+     "loglik": -659.559
+    },
+    {
+     "q": 14.0,
+     "loglik": -656.818
+    },
+    {
+     "q": 14.5,
+     "loglik": -654.369
+    },
+    {
+     "q": 15.0,
+     "loglik": -652.178
+    },
+    {
+     "q": 15.5,
+     "loglik": -650.219
+    },
+    {
+     "q": 16.0,
+     "loglik": -648.467
+    },
+    {
+     "q": 16.5,
+     "loglik": -646.9
+    },
+    {
+     "q": 17.0,
+     "loglik": -645.499
+    },
+    {
+     "q": 17.5,
+     "loglik": -644.246
+    },
+    {
+     "q": 18.0,
+     "loglik": -643.126
+    },
+    {
+     "q": 18.5,
+     "loglik": -642.126
+    },
+    {
+     "q": 19.0,
+     "loglik": -641.232
+    },
+    {
+     "q": 19.5,
+     "loglik": -640.435
+    },
+    {
+     "q": 20.0,
+     "loglik": -639.725
+    },
+    {
+     "q": 20.5,
+     "loglik": -639.092
+    },
+    {
+     "q": 21.0,
+     "loglik": -638.53
+    },
+    {
+     "q": 21.5,
+     "loglik": -638.03
+    },
+    {
+     "q": 22.0,
+     "loglik": -637.588
+    },
+    {
+     "q": 22.5,
+     "loglik": -637.196
+    },
+    {
+     "q": 23.0,
+     "loglik": -636.851
+    },
+    {
+     "q": 23.5,
+     "loglik": -636.547
+    },
+    {
+     "q": 24.0,
+     "loglik": -636.281
+    },
+    {
+     "q": 24.5,
+     "loglik": -636.049
+    },
+    {
+     "q": 25.0,
+     "loglik": -635.847
+    },
+    {
+     "q": 25.5,
+     "loglik": -635.672
+    },
+    {
+     "q": 26.0,
+     "loglik": -635.522
+    },
+    {
+     "q": 26.5,
+     "loglik": -635.395
+    },
+    {
+     "q": 27.0,
+     "loglik": -635.287
+    },
+    {
+     "q": 27.5,
+     "loglik": -635.198
+    },
+    {
+     "q": 28.0,
+     "loglik": -635.124
+    },
+    {
+     "q": 28.5,
+     "loglik": -635.066
+    },
+    {
+     "q": 29.0,
+     "loglik": -635.02
+    },
+    {
+     "q": 29.5,
+     "loglik": -634.987
+    },
+    {
+     "q": 30.0,
+     "loglik": -634.963
+    },
+    {
+     "q": 30.5,
+     "loglik": -634.95
+    },
+    {
+     "q": 31.0,
+     "loglik": -634.944
+    },
+    {
+     "q": 31.5,
+     "loglik": -634.946
+    },
+    {
+     "q": 32.0,
+     "loglik": -634.955
+    },
+    {
+     "q": 32.5,
+     "loglik": -634.969
+    },
+    {
+     "q": 33.0,
+     "loglik": -634.989
+    },
+    {
+     "q": 33.5,
+     "loglik": -635.014
+    },
+    {
+     "q": 34.0,
+     "loglik": -635.042
+    },
+    {
+     "q": 34.5,
+     "loglik": -635.074
+    },
+    {
+     "q": 35.0,
+     "loglik": -635.109
+    },
+    {
+     "q": 35.5,
+     "loglik": -635.146
+    },
+    {
+     "q": 36.0,
+     "loglik": -635.186
+    },
+    {
+     "q": 36.5,
+     "loglik": -635.227
+    },
+    {
+     "q": 37.0,
+     "loglik": -635.27
+    },
+    {
+     "q": 37.5,
+     "loglik": -635.314
+    },
+    {
+     "q": 38.0,
+     "loglik": -635.36
+    },
+    {
+     "q": 38.5,
+     "loglik": -635.406
+    },
+    {
+     "q": 39.0,
+     "loglik": -635.452
+    },
+    {
+     "q": 39.5,
+     "loglik": -635.499
+    },
+    {
+     "q": 40.0,
+     "loglik": -635.546
+    },
+    {
+     "q": 40.5,
+     "loglik": -635.593
+    },
+    {
+     "q": 41.0,
+     "loglik": -635.64
+    },
+    {
+     "q": 41.5,
+     "loglik": -635.687
+    },
+    {
+     "q": 42.0,
+     "loglik": -635.733
+    },
+    {
+     "q": 42.5,
+     "loglik": -635.779
+    },
+    {
+     "q": 43.0,
+     "loglik": -635.825
+    },
+    {
+     "q": 43.5,
+     "loglik": -635.869
+    },
+    {
+     "q": 44.0,
+     "loglik": -635.914
+    },
+    {
+     "q": 44.5,
+     "loglik": -635.957
+    },
+    {
+     "q": 45.0,
+     "loglik": -636.0
+    },
+    {
+     "q": 45.5,
+     "loglik": -636.042
+    },
+    {
+     "q": 46.0,
+     "loglik": -636.083
+    },
+    {
+     "q": 46.5,
+     "loglik": -636.123
+    },
+    {
+     "q": 47.0,
+     "loglik": -636.162
+    },
+    {
+     "q": 47.5,
+     "loglik": -636.201
+    },
+    {
+     "q": 48.0,
+     "loglik": -636.238
+    },
+    {
+     "q": 48.5,
+     "loglik": -636.275
+    },
+    {
+     "q": 49.0,
+     "loglik": -636.311
+    },
+    {
+     "q": 49.5,
+     "loglik": -636.345
+    },
+    {
+     "q": 50.0,
+     "loglik": -636.379
+    },
+    {
+     "q": 50.5,
+     "loglik": -636.412
+    },
+    {
+     "q": 51.0,
+     "loglik": -636.444
+    },
+    {
+     "q": 51.5,
+     "loglik": -636.475
+    },
+    {
+     "q": 52.0,
+     "loglik": -636.505
+    },
+    {
+     "q": 52.5,
+     "loglik": -636.535
+    },
+    {
+     "q": 53.0,
+     "loglik": -636.563
+    },
+    {
+     "q": 53.5,
+     "loglik": -636.59
+    },
+    {
+     "q": 54.0,
+     "loglik": -636.617
+    },
+    {
+     "q": 54.5,
+     "loglik": -636.643
+    },
+    {
+     "q": 55.0,
+     "loglik": -636.668
+    },
+    {
+     "q": 55.5,
+     "loglik": -636.692
+    },
+    {
+     "q": 56.0,
+     "loglik": -636.715
+    },
+    {
+     "q": 56.5,
+     "loglik": -636.738
+    },
+    {
+     "q": 57.0,
+     "loglik": -636.76
+    },
+    {
+     "q": 57.5,
+     "loglik": -636.781
+    },
+    {
+     "q": 58.0,
+     "loglik": -636.802
+    },
+    {
+     "q": 58.5,
+     "loglik": -636.821
+    },
+    {
+     "q": 59.0,
+     "loglik": -636.84
+    },
+    {
+     "q": 59.5,
+     "loglik": -636.859
+    },
+    {
+     "q": 60.0,
+     "loglik": -636.876
+    }
+   ],
+   "loglik_nur_bwi": -637.328,
+   "flaechen": 22,
+   "baeume": 8235,
+   "tote": 129,
+   "tote_nach_g": {
+    "mit_dichtesterben": [
+     {
+      "g_m2_ha": [
+       0,
+       30
+      ],
+      "n": 2329,
+      "tote_beob": 7,
+      "tote_vorh": 50.0201
+     },
+     {
+      "g_m2_ha": [
+       30,
+       35
+      ],
+      "n": 2396,
+      "tote_beob": 32,
+      "tote_vorh": 50.5551
+     },
+     {
+      "g_m2_ha": [
+       35,
+       40
+      ],
+      "n": 3227,
+      "tote_beob": 84,
+      "tote_vorh": 76.4593
+     },
+     {
+      "g_m2_ha": [
+       40,
+       100
+      ],
+      "n": 283,
+      "tote_beob": 6,
+      "tote_vorh": 5.28547
+     }
+    ],
+    "nur_bwi": [
+     {
+      "g_m2_ha": [
+       0,
+       30
+      ],
+      "n": 2329,
+      "tote_beob": 7,
+      "tote_vorh": 50.0186
+     },
+     {
+      "g_m2_ha": [
+       30,
+       35
+      ],
+      "n": 2396,
+      "tote_beob": 32,
+      "tote_vorh": 50.2149
+     },
+     {
+      "g_m2_ha": [
+       35,
+       40
+      ],
+      "n": 3227,
+      "tote_beob": 84,
+      "tote_vorh": 66.3779
+     },
+     {
+      "g_m2_ha": [
+       40,
+       100
+      ],
+      "n": 283,
+      "tote_beob": 6,
+      "tote_vorh": 5.24098
+     }
+    ]
+   },
+   "datenquelle": "Biodiversitäts-Exploratorien, Hainich-Dün; vm-gmax-*",
+   "lizenz": "CC BY 4.0 (Exploratorien)"
+  },
+  "buche_dick": {
+   "form": "lambda_dick = exp(a + b·(BHD - 80)/10), nur Buche, zusätzlich zur Grundsterblichkeit",
+   "a": -4.94807,
+   "b": 0.522144,
+   "stuetzpunkte": [
+    {
+     "bhd_cm": 60,
+     "hazard_holzwarth": 0.0036065,
+     "hazard_bwi": 0.00110404,
+     "rest": 0.00250246
+    },
+    {
+     "bhd_cm": 80,
+     "hazard_holzwarth": 0.00904074,
+     "hazard_bwi": 0.0019702,
+     "rest": 0.00707054
+    },
+    {
+     "bhd_cm": 100,
+     "hazard_holzwarth": 0.0242927,
+     "hazard_bwi": 0.00408931,
+     "rest": 0.0202034
+    }
+   ],
+   "g_bestand_m2_ha": 35.9,
+   "kennzahlen": [
+    "slp-holzwarth-buche-sterben-bhd060",
+    "slp-holzwarth-buche-sterben-bhd080",
+    "slp-holzwarth-buche-sterben-bhd100",
+    "slp-holzwarth-grundflaeche-1999"
+   ],
+   "pruefung_exploratorien_ungenutzt": [
+    {
+     "bhd_cm": [
+      40,
+      60
+     ],
+     "n": 987,
+     "tote_beob": 6,
+     "tote_vorh_bwi": 7.78863,
+     "tote_vorh_mit_dick": 16.0229
+    },
+    {
+     "bhd_cm": [
+      60,
+      80
+     ],
+     "n": 354,
+     "tote_beob": 6,
+     "tote_vorh_bwi": 3.5153,
+     "tote_vorh_mit_dick": 11.5731
+    },
+    {
+     "bhd_cm": [
+      80,
+      200
+     ],
+     "n": 56,
+     "tote_beob": 1,
+     "tote_vorh_bwi": 0.91047,
+     "tote_vorh_mit_dick": 4.30133
+    }
+   ]
+  }
  },
  "einwuchs": {
   "daten": "Thüringen, Traktecken mit Probebäumen in beiden Inventuren",
@@ -8120,6 +10176,43 @@
    "aln": 2.49251
   },
   "licht_c_je_art": {
+   "alh": 0.078,
+   "aln": 0.034,
+   "buche": 0.121,
+   "douglasie": 0.0903,
+   "eiche": 0.078,
+   "fichte": 0.0788,
+   "kiefer": 0.034,
+   "laerche": 0.1056,
+   "tanne": 0.121
+  },
+  "licht_c_zuordnung": {
+   "alh": "vm-licht-grundflaeche-koeff-eiche",
+   "aln": "vm-licht-grundflaeche-koeff-kiefer",
+   "buche": "vm-licht-grundflaeche-koeff-buche",
+   "douglasie": "slp-sonohat-b-douglasie",
+   "eiche": "vm-licht-grundflaeche-koeff-eiche",
+   "fichte": "slp-sonohat-b-fichte",
+   "kiefer": "vm-licht-grundflaeche-koeff-kiefer",
+   "laerche": "slp-sonohat-b-laerche",
+   "tanne": "vm-licht-grundflaeche-koeff-buche"
+  },
+  "licht_c_kennzahlen": [
+   "slp-sonohat-b-douglasie",
+   "slp-sonohat-b-fichte",
+   "slp-sonohat-b-laerche",
+   "vm-licht-grundflaeche-koeff-buche",
+   "vm-licht-grundflaeche-koeff-eiche",
+   "vm-licht-grundflaeche-koeff-kiefer"
+  ],
+  "licht_c_offen": [
+   "tanne",
+   "alh",
+   "aln"
+  ],
+  "datenquelle": "Bundeswaldinventur (BWI 2002, 2012, 2022, Kohlenstoffinventur 2017), Rohdaten der Web-API des Thünen-Instituts; Thüringen, für Douglasie und Tanne mit Nachbarländern",
+  "lizenz": "CC BY-SA 4.0",
+  "licht_c_je_art_stand2": {
    "buche": 0.121,
    "fichte": 0.121,
    "kiefer": 0.034,
@@ -8130,32 +10223,19 @@
    "alh": 0.078,
    "aln": 0.034
   },
-  "licht_c_zuordnung": {
-   "buche": "buche",
-   "eiche": "eiche",
-   "kiefer": "kiefer",
-   "fichte": "buche",
-   "tanne": "buche",
-   "douglasie": "buche",
-   "alh": "eiche",
-   "laerche": "kiefer",
-   "aln": "kiefer"
+  "licht_c_spielannahmen": {
+   "tanne": "wie Buche (schattenertragende, dichte Krone; kein Messwert in der Wissensbasis)",
+   "alh": "wie Eiche (Edellaubholz, kein eigener Messwert)",
+   "aln": "wie Kiefer (lichte Kronen von Birke, Erle, Aspe; kein eigener Messwert)"
   },
-  "licht_c_kennzahlen": [
-   "vm-licht-grundflaeche-koeff-buche",
-   "vm-licht-grundflaeche-koeff-eiche",
-   "vm-licht-grundflaeche-koeff-kiefer"
-  ],
-  "licht_c_offen": [
-   "fichte",
-   "tanne",
-   "douglasie",
+  "licht_untergrenze_prozent": 3.3,
+  "licht_untergrenze_arten": [
+   "buche",
+   "eiche",
    "alh",
-   "laerche",
    "aln"
   ],
-  "datenquelle": "Bundeswaldinventur (BWI 2002, 2012, 2022, Kohlenstoffinventur 2017), Rohdaten der Web-API des Thünen-Instituts; Thüringen, für Douglasie und Tanne mit Nachbarländern",
-  "lizenz": "CC BY-SA 4.0"
+  "licht_form": "L = max(licht_untergrenze_prozent · Laubholzanteil, 100 · exp(-c·G)), c und Laubholzanteil (licht_untergrenze_arten) grundflächengewichtet; Untergrenze im belegten Bereich vm-licht-tiefschatten-urwald (Buchenurwald) an den Exploratorien kalibriert (Flächen mit mindestens 70 % Buche, als reine Laubwälder gerechnet; Feld verjuengung.kalibrierung_stand3); unter Nadelholz gelten die gemessenen Koeffizienten ohne Untergrenze"
  },
  "verjuengung": {
   "hoehenklassen_m": [
@@ -8254,16 +10334,18 @@
    "Sterberate 1 %/a ab 20 % Licht, linear zwischen Kompensationspunkt und 20 %",
    "unter dem Kompensationspunkt steigt die Sterberate bis zum Doppelten",
    "Ligot-Funktion mit alpha = 0 und über 3 m Höhe extrapoliert",
-   "Höhenklassen 0,1-0,5-1,3-3-6 m und Derbholzschwelle bei der Höhe der Höhenkurve für 7 cm"
+   "Höhenklassen 0,1-0,5-1,3-3-6 m und Derbholzschwelle bei der Höhe der Höhenkurve für 7 cm",
+   "Stand 3: Höhenzuwachs der Klassen ab 3 m = Ligot-Wert × hoehenzuwachs_faktor_ueber_3m (Form gesetzt, Faktor kalibriert am Bestand über 3 m im Thüringer Buchenplenterwald bei dessen Ziel-Grundfläche, Buche rein)",
+   "Stand 3: Selbstausdünnung der Schicht mit Eichen-Stützpunkten für alle Arten (nur Sicherung)"
   ],
-  "ansamung_pflanzen_ha_a": 69.5925,
+  "ansamung_pflanzen_ha_a": 24.0189,
   "ansamung_kalibrierung": {
    "ziel_einwuchs_stamm_ha_a": 5.8352,
    "g_mittel_m2_ha": 31.089,
-   "licht_prozent": 5.38357,
-   "c_mischung": 0.0939824,
+   "licht_prozent": 8.44868,
+   "c_mischung": 0.0794866,
    "hoehe_derbholzschwelle_m_annahme": 9.0,
-   "durchlass_gewichtet": 0.0838481,
+   "durchlass_gewichtet": 0.0627347,
    "artenanteile_mittel": {
     "alh": 0.0743513,
     "aln": 0.0464747,
@@ -8275,55 +10357,55 @@
     "laerche": 0.0328092,
     "tanne": 0.000707712
    },
-   "bedeutung": "Pflanzen je ha und Jahr, die in die Höhenklasse 0,1-0,5 m eintreten, verteilt nach der Artenmischung des Einwuchses; so kalibriert, dass der Gleichgewichtsfluss der Verjüngungsschicht bei mittlerer Thüringer Grundfläche und Artenmischung den mittleren BWI-Einwuchs beider Perioden trifft"
+   "bedeutung": "Stand 3: wirkliche Pflanzen je ha und Jahr, die 0,1 m erreichen; Verhältnisschätzer über alle Thüringer Traktecken (mittlerer vorhergesagter Einwuchs = mittlerer BWI-Einwuchs). licht_prozent und artenanteile_mittel beschreiben den mittleren Zustand (Bezug der Äsungs-Referenz)"
   },
   "vergleich_gleichgewicht_bwi": [
    {
     "g_m2_ha": 5,
-    "licht_prozent": 62.5057,
-    "verjuengungsschicht_gleichgewicht": 55.7162,
+    "licht_prozent": 67.2043,
+    "verjuengungsschicht_gleichgewicht": 15.3997,
     "bwi_modell_G": 20.5868
    },
    {
     "g_m2_ha": 10,
-    "licht_prozent": 39.0697,
-    "verjuengungsschicht_gleichgewicht": 55.5416,
+    "licht_prozent": 45.1642,
+    "verjuengungsschicht_gleichgewicht": 15.3514,
     "bwi_modell_G": 15.1632
    },
    {
     "g_m2_ha": 15,
-    "licht_prozent": 24.4208,
-    "verjuengungsschicht_gleichgewicht": 54.9019,
+    "licht_prozent": 30.3522,
+    "verjuengungsschicht_gleichgewicht": 15.1763,
     "bwi_modell_G": 11.1684
    },
    {
     "g_m2_ha": 20,
-    "licht_prozent": 15.2644,
-    "verjuengungsschicht_gleichgewicht": 26.0172,
+    "licht_prozent": 20.398,
+    "verjuengungsschicht_gleichgewicht": 14.7786,
     "bwi_modell_G": 8.2261
    },
    {
     "g_m2_ha": 25,
-    "licht_prozent": 9.54111,
-    "verjuengungsschicht_gleichgewicht": 12.2029,
+    "licht_prozent": 13.7083,
+    "verjuengungsschicht_gleichgewicht": 3.67952,
     "bwi_modell_G": 6.05893
    },
    {
     "g_m2_ha": 30,
-    "licht_prozent": 5.96374,
-    "verjuengungsschicht_gleichgewicht": 6.60174,
+    "licht_prozent": 9.21259,
+    "verjuengungsschicht_gleichgewicht": 1.73845,
     "bwi_modell_G": 4.4627
    },
    {
     "g_m2_ha": 35,
-    "licht_prozent": 3.72768,
-    "verjuengungsschicht_gleichgewicht": 3.89024,
+    "licht_prozent": 6.19125,
+    "verjuengungsschicht_gleichgewicht": 0.922755,
     "bwi_modell_G": 3.287
    },
    {
     "g_m2_ha": 40,
-    "licht_prozent": 2.33001,
-    "verjuengungsschicht_gleichgewicht": 1.27131,
+    "licht_prozent": 4.16079,
+    "verjuengungsschicht_gleichgewicht": 0.519425,
     "bwi_modell_G": 2.42104
    }
   ],
@@ -8462,15 +10544,294 @@
      }
     ]
    },
-   "ansamung_pflanzen_ha_a": 42.1193,
+   "ansamung_pflanzen_ha_a": 72.0856,
    "bedeutung": "Ansamung (Pflanzen/ha/a) für buchendominierte Bestände (Standortoption ansamungQuelle = 'buchen_dauerwald'); Verhältnisschätzer an den Hainich-Flächen der Exploratorien (Einwuchs Buche über 7 cm, 1. -> 2. Inventur) mit demselben Gleichgewichtsfluss der Verjüngungsschicht wie im Kern; ersetzt dort den BWI-Wert ansamung_pflanzen_ha_a",
    "c_buche": 0.121,
    "datenquelle": "Biodiversitäts-Exploratorien, Hainich-Dün, Datensätze 31718, 21426, 22846",
    "lizenz": "CC BY 4.0",
-   "hinweis_lizenz": "Abgeleitet aus Daten der Biodiversitäts-Exploratorien (DFG-Schwerpunktprogramm 1374), lizenziert CC BY 4.0. Die Datenvereinbarung der Exploratorien (Namensnennung, Zitat der Datensätze, Dank) gilt auch für abgeleitete Daten wie die Koeffizienten in dieser Datei."
+   "hinweis_lizenz": "Abgeleitet aus Daten der Biodiversitäts-Exploratorien (DFG-Schwerpunktprogramm 1374), lizenziert CC BY 4.0. Die Datenvereinbarung der Exploratorien (Namensnennung, Zitat der Datensätze, Dank) gilt auch für abgeleitete Daten wie die Koeffizienten in dieser Datei.",
+   "ansamung_pflanzen_ha_a_stand2": 42.1193,
+   "stand3": "gemeinsam mit Lichtuntergrenze und Höhenzuwachsfaktor kalibriert (verjuengung.kalibrierung_stand3)"
   },
   "datenquelle": "Literaturkennzahlen der Wissensbasis (Kennungen je Wert); Ansamung ansamung_pflanzen_ha_a an den BWI-Einwuchs, ansamung_buchen_dauerwald an den Exploratorien-Einwuchs kalibriert",
-  "lizenz": "BWI-Anteil CC BY-SA 4.0; ansamung_buchen_dauerwald CC BY 4.0 (Exploratorien)"
+  "lizenz": "BWI-Anteil CC BY-SA 4.0; ansamung_buchen_dauerwald CC BY 4.0 (Exploratorien)",
+  "einheit": "wirkliche Pflanzen je ha ab 0,1 m Höhe (Stand 3); Ansamung = Pflanzen je ha und Jahr, die 0,1 m erreichen. Gepflanzte Pflanzen zählen in derselben Einheit (Stück je ha).",
+  "ansamung_pflanzen_ha_a_stand2": 69.5925,
+  "hoehenzuwachs_faktor_ueber_3m": 0.304634,
+  "hoehenzuwachs_faktor_ab_m": 3.0,
+  "selbstduennung": {
+   "n_max_bei_h0": 230000,
+   "h0_m": 0.1,
+   "exponent": 0.758057,
+   "form": "N_max(h) = n_max_bei_h0 · (h/h0)^(-exponent); Belegung D = Summe über Arten und Klassen n/N_max(Klassenmitte); bei D > 1 überleben alle Pflanzen der Schicht zusätzlich mit 1/D",
+   "kennzahlen": [
+    "waldbau-eichensaemlinge-ansamung-bw",
+    "waldbau-eichen-ende-ruhephase-bw"
+   ],
+   "spielannahme": "Stützpunkte Eiche (Sämlinge nach Ansamung bei 0,1 m, Ende der Ruhephase bei 8 m Oberhöhe) für alle Arten; nur Sicherung gegen unmögliche Dichten"
+  },
+  "kalibrierung_stand3": {
+   "verfahren": "L_min auf dem Raster 0,1 % im belegten Bereich vm-licht-tiefschatten-urwald; je L_min wird f so gelöst, dass der Gleichgewichtsbestand über 3 m bei der Ziel-Grundfläche die Kennzahl verjuengung-buchenplenterwald-th trifft, die Ansamung als Verhältnisschätzer am Exploratorien-Einwuchs; gewählt wird die kleinste Poisson-Devianz der Flächen",
+   "ziel_pflanzen_ueber_3m": 890,
+   "g_ziel_m2_ha": 23.8,
+   "flaechen_exploratorien": 37,
+   "raster": [
+    {
+     "l_min": 1.9,
+     "f_ueber_3m": 0.409768,
+     "ansamung": 80.7472,
+     "devianz": 1669.86
+    },
+    {
+     "l_min": 2.0,
+     "f_ueber_3m": 0.404884,
+     "ansamung": 80.3379,
+     "devianz": 1585.53
+    },
+    {
+     "l_min": 2.1,
+     "f_ueber_3m": 0.399295,
+     "ansamung": 79.8704,
+     "devianz": 1518.41
+    },
+    {
+     "l_min": 2.2,
+     "f_ueber_3m": 0.393114,
+     "ansamung": 79.3541,
+     "devianz": 1462.6
+    },
+    {
+     "l_min": 2.3,
+     "f_ueber_3m": 0.386212,
+     "ansamung": 78.7788,
+     "devianz": 1416.71
+    },
+    {
+     "l_min": 2.4,
+     "f_ueber_3m": 0.378629,
+     "ansamung": 78.1481,
+     "devianz": 1383.62
+    },
+    {
+     "l_min": 2.5,
+     "f_ueber_3m": 0.370583,
+     "ansamung": 77.4805,
+     "devianz": 1345.64
+    },
+    {
+     "l_min": 2.6,
+     "f_ueber_3m": 0.362363,
+     "ansamung": 76.8003,
+     "devianz": 1313.43
+    },
+    {
+     "l_min": 2.7,
+     "f_ueber_3m": 0.354106,
+     "ansamung": 76.1192,
+     "devianz": 1290.25
+    },
+    {
+     "l_min": 2.8,
+     "f_ueber_3m": 0.345854,
+     "ansamung": 75.4404,
+     "devianz": 1275.18
+    },
+    {
+     "l_min": 2.9,
+     "f_ueber_3m": 0.337641,
+     "ansamung": 74.7671,
+     "devianz": 1267.37
+    },
+    {
+     "l_min": 3.0,
+     "f_ueber_3m": 0.329497,
+     "ansamung": 74.1018,
+     "devianz": 1266.07
+    },
+    {
+     "l_min": 3.1,
+     "f_ueber_3m": 0.321241,
+     "ansamung": 73.4297,
+     "devianz": 1255.41
+    },
+    {
+     "l_min": 3.2,
+     "f_ueber_3m": 0.312868,
+     "ansamung": 72.7507,
+     "devianz": 1232.11
+    },
+    {
+     "l_min": 3.3,
+     "f_ueber_3m": 0.304634,
+     "ansamung": 72.0856,
+     "devianz": 1215.12
+    }
+   ],
+   "ohne_untergrenze": {
+    "l_min": 0.0,
+    "f_ueber_3m": 0.419056,
+    "ansamung": 81.5269,
+    "devianz": 1921.91
+   },
+   "exploratorien_nach_g": [
+    {
+     "g_m2_ha": [
+      15,
+      25
+     ],
+     "flaechen": 4,
+     "einwuchs_buche_beob": 10.4652,
+     "einwuchs_buche_vorh": 12.7676,
+     "licht_prozent_mittel": 6.61872
+    },
+    {
+     "g_m2_ha": [
+      25,
+      30
+     ],
+     "flaechen": 13,
+     "einwuchs_buche_beob": 7.6712,
+     "einwuchs_buche_vorh": 6.26439,
+     "licht_prozent_mittel": 3.79535
+    },
+    {
+     "g_m2_ha": [
+      30,
+      35
+     ],
+     "flaechen": 10,
+     "einwuchs_buche_beob": 4.64869,
+     "einwuchs_buche_vorh": 4.86413,
+     "licht_prozent_mittel": 3.3
+    },
+    {
+     "g_m2_ha": [
+      35,
+      100
+     ],
+     "flaechen": 10,
+     "einwuchs_buche_beob": 3.70202,
+     "einwuchs_buche_vorh": 4.86413,
+     "licht_prozent_mittel": 3.3
+    }
+   ],
+   "buchenplenterwald_gleichgewicht_je_klasse": [
+    316.984,
+    305.078,
+    329.065,
+    627.519,
+    262.481
+   ],
+   "buchenplenterwald_licht_prozent": 5.6146,
+   "bwi": {
+    "verfahren": "Verhältnisschätzer über alle Thüringer Traktecken beider Perioden (Gewicht Periodenlänge), Licht und Artenmischung der Ansamung je Traktecke",
+    "einwuchs_beob_mittel": 5.92865,
+    "einwuchs_vorh_mittel": 5.833,
+    "traktecken": 4426,
+    "ziel_einwuchs": 5.8352,
+    "g_mittel": 31.089,
+    "c_mischung": 0.0794866,
+    "licht_prozent": 8.44868,
+    "durchlass_gewichtet": 0.0627347,
+    "vergleich_gleichgewicht_bwi": [
+     {
+      "g_m2_ha": 5,
+      "licht_prozent": 67.2043,
+      "verjuengungsschicht_gleichgewicht": 15.3997,
+      "bwi_modell_G": 20.5868
+     },
+     {
+      "g_m2_ha": 10,
+      "licht_prozent": 45.1642,
+      "verjuengungsschicht_gleichgewicht": 15.3514,
+      "bwi_modell_G": 15.1632
+     },
+     {
+      "g_m2_ha": 15,
+      "licht_prozent": 30.3522,
+      "verjuengungsschicht_gleichgewicht": 15.1763,
+      "bwi_modell_G": 11.1684
+     },
+     {
+      "g_m2_ha": 20,
+      "licht_prozent": 20.398,
+      "verjuengungsschicht_gleichgewicht": 14.7786,
+      "bwi_modell_G": 8.2261
+     },
+     {
+      "g_m2_ha": 25,
+      "licht_prozent": 13.7083,
+      "verjuengungsschicht_gleichgewicht": 3.67952,
+      "bwi_modell_G": 6.05893
+     },
+     {
+      "g_m2_ha": 30,
+      "licht_prozent": 9.21259,
+      "verjuengungsschicht_gleichgewicht": 1.73845,
+      "bwi_modell_G": 4.4627
+     },
+     {
+      "g_m2_ha": 35,
+      "licht_prozent": 6.19125,
+      "verjuengungsschicht_gleichgewicht": 0.922755,
+      "bwi_modell_G": 3.287
+     },
+     {
+      "g_m2_ha": 40,
+      "licht_prozent": 4.16079,
+      "verjuengungsschicht_gleichgewicht": 0.519425,
+      "bwi_modell_G": 2.42104
+     }
+    ],
+    "nach_g_klasse": [
+     {
+      "g_klasse": [
+       0,
+       12
+      ],
+      "traktecken": 293,
+      "einwuchs_beob": 18.8352,
+      "verjuengungsschicht_vorh": 15.3801
+     },
+     {
+      "g_klasse": [
+       12,
+       20
+      ],
+      "traktecken": 515,
+      "einwuchs_beob": 12.6338,
+      "verjuengungsschicht_vorh": 14.2825
+     },
+     {
+      "g_klasse": [
+       20,
+       28
+      ],
+      "traktecken": 820,
+      "einwuchs_beob": 8.07699,
+      "verjuengungsschicht_vorh": 8.6071
+     },
+     {
+      "g_klasse": [
+       28,
+       36
+      ],
+      "traktecken": 1002,
+      "einwuchs_beob": 4.0164,
+      "verjuengungsschicht_vorh": 3.79088
+     },
+     {
+      "g_klasse": [
+       36,
+       200
+      ],
+      "traktecken": 1796,
+      "einwuchs_beob": 1.98637,
+      "verjuengungsschicht_vorh": 1.72535
+     }
+    ]
+   }
+  }
  },
  "volumen": {
   "bu": {
@@ -9326,9 +11687,9 @@
    "bonitaet": 26.0,
    "hoehenstufe": "planar_kollin",
    "Dq": 30.0,
-   "ig": 3.82809,
+   "ig": 3.31675,
    "hoehe": 12.7909,
-   "p_tod": 0.00453744
+   "p_tod": 0.00474024
   },
   {
    "art": "buche",
@@ -9340,7 +11701,7 @@
    "Dq": 32.0,
    "ig": 20.0389,
    "hoehe": 25.8421,
-   "p_tod": 0.00108156
+   "p_tod": 0.00175769
   },
   {
    "art": "buche",
@@ -9352,7 +11713,7 @@
    "Dq": 40.0,
    "ig": 40.4552,
    "hoehe": 35.6356,
-   "p_tod": 0.00121793
+   "p_tod": 0.00370955
   },
   {
    "art": "fichte",
@@ -9362,7 +11723,7 @@
    "bonitaet": 29.4,
    "hoehenstufe": "planar_kollin",
    "Dq": 30.0,
-   "ig": 4.66511,
+   "ig": 4.1795,
    "hoehe": 11.386,
    "p_tod": 0.00898487
   },
@@ -9398,7 +11759,7 @@
    "bonitaet": 25.2,
    "hoehenstufe": "planar_kollin",
    "Dq": 30.0,
-   "ig": 3.2939,
+   "ig": 2.70202,
    "hoehe": 17.2463,
    "p_tod": 0.00852969
   },
@@ -9506,7 +11867,7 @@
    "bonitaet": 36.7,
    "hoehenstufe": "planar_kollin",
    "Dq": 30.0,
-   "ig": 5.49255,
+   "ig": 4.45914,
    "hoehe": 13.8031,
    "p_tod": 0.00282641
   },
@@ -9542,7 +11903,7 @@
    "bonitaet": 26.6,
    "hoehenstufe": "planar_kollin",
    "Dq": 30.0,
-   "ig": 7.17393,
+   "ig": 5.8982,
    "hoehe": 9.72469,
    "p_tod": 0.00361046
   },
@@ -11322,5 +13683,32 @@
   "lizenz": "CC BY 4.0",
   "hinweis_lizenz": "Abgeleitet aus Daten der Biodiversitäts-Exploratorien (DFG-Schwerpunktprogramm 1374), lizenziert CC BY 4.0. Die Datenvereinbarung der Exploratorien (Namensnennung, Zitat der Datensätze, Dank) gilt auch für abgeleitete Daten wie die Koeffizienten in dieser Datei.",
   "dank": "This work is based on data obtained within the DFG Priority Program 1374 ‘Biodiversity Exploratories’. We thank the staff of the three Exploratories, the BE central office and the BExIS team for their work in maintaining the plot and project infrastructure, and Markus Fischer, the late Elisabeth Kalko, Eduard Linsenmair, Dominik Hessenmöller, Jens Nieschulze, Daniel Prati, Ingo Schöning, François Buscot, Ernst-Detlef Schulze and Wolfgang W. Weisser for their role in setting up the Biodiversity Exploratories project."
+ },
+ "stand3": {
+  "teile": [
+   "verjuengung (Einheit, Ansamung, Faktor über 3 m, Selbstausdünnung, kalibrierung_stand3)",
+   "einwuchs.licht_c_je_art, einwuchs.licht_untergrenze_prozent",
+   "zuwachs.unterdrueckung",
+   "mortalitaet.dichtesterben",
+   "mortalitaet.buche_dick",
+   "hoehe.zuwachskorrektur"
+  ],
+  "kennzahlen": [
+   "grundflaeche-buchenplenterwald-ziel-th",
+   "slp-holzwarth-buche-sterben-bhd060",
+   "slp-holzwarth-buche-sterben-bhd080",
+   "slp-holzwarth-buche-sterben-bhd100",
+   "slp-holzwarth-grundflaeche-1999",
+   "slp-sonohat-b-douglasie",
+   "slp-sonohat-b-fichte",
+   "slp-sonohat-b-laerche",
+   "verjuengung-buchenplenterwald-th",
+   "vm-licht-grundflaeche-koeff-buche",
+   "vm-licht-grundflaeche-koeff-eiche",
+   "vm-licht-grundflaeche-koeff-kiefer",
+   "vm-licht-tiefschatten-urwald",
+   "waldbau-eichen-ende-ruhephase-bw",
+   "waldbau-eichensaemlinge-ansamung-bw"
+  ]
  }
 }
