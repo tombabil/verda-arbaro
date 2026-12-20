@@ -410,5 +410,113 @@
   "fundstelle": "eigene Auswertung der wiederholt gemessenen Höhen 2012–2022, Verhältnisschätzer je Klasse der Kurvenhöhe",
   "status": "belegt",
   "anmerkung": "Kurvenhöhe 0–15/15–22/22–28/ab 28 m: Fichte 1,10/1,15/1,21/1,30, Kiefer 1,07/1,32/1,50/1,41, Eiche 1,01/1,34/1,46/1,26, Buche 0,93/1,08/0,99/0,80; im Kern nicht angewendet, weil die Oberhöhe der Ertragstafel-Läufe dann deutlich über der Tafel liegt"
+ },
+ {
+  "id": "kk-hoehe-licht-tanne-a",
+  "groesse": "Faktor a der Höhenzuwachs-Gleichung junger Weißtannen (vorwüchsige Pflanzen)",
+  "wert": 0.249,
+  "einheit": "cm^(1−b) / %^c",
+  "bezugsjahr": 2018,
+  "geltung": "Belgische Ardennen (Nadelholzbestände im Umbau, 400–600 m ü. NN)",
+  "quelle": "ligot-2020-umbau-nadelholz-verjuengung-licht",
+  "fundstelle": "Tabelle 3 (Gleichung 1: Trieblänge = (a + a_s) · Höhe^b · PACL^c)",
+  "status": "belegt",
+  "anmerkung": "SE 0,089; 52 Tannen, PACL 1,7–21,5 %, Höhe 0–407 cm (Tabelle 2)"
+ },
+ {
+  "id": "kk-hoehe-licht-tanne-a-unterdrueckt",
+  "groesse": "Zuschlag a_s auf a für unterdrückte junge Weißtannen",
+  "wert": -0.058,
+  "einheit": "cm^(1−b) / %^c",
+  "bezugsjahr": 2018,
+  "geltung": "Belgische Ardennen (Nadelholzbestände im Umbau, 400–600 m ü. NN)",
+  "quelle": "ligot-2020-umbau-nadelholz-verjuengung-licht",
+  "fundstelle": "Tabelle 3 (Gleichung 1: Trieblänge = (a + a_s) · Höhe^b · PACL^c)",
+  "status": "belegt",
+  "anmerkung": "SE 0,038; der Kern nimmt a + a_s/2 (Mittel aus vorwüchsig und unterdrückt)"
+ },
+ {
+  "id": "kk-hoehe-licht-tanne-b",
+  "groesse": "Höhenexponent b der Höhenzuwachs-Gleichung junger Weißtannen",
+  "wert": 0.541,
+  "einheit": "1",
+  "bezugsjahr": 2018,
+  "geltung": "Belgische Ardennen (Nadelholzbestände im Umbau, 400–600 m ü. NN)",
+  "quelle": "ligot-2020-umbau-nadelholz-verjuengung-licht",
+  "fundstelle": "Tabelle 3 (Gleichung 1: Trieblänge = (a + a_s) · Höhe^b · PACL^c)",
+  "status": "belegt",
+  "anmerkung": "SE 0,047"
+ },
+ {
+  "id": "kk-hoehe-licht-tanne-c",
+  "groesse": "Lichtexponent c der Höhenzuwachs-Gleichung junger Weißtannen",
+  "wert": 0.6,
+  "einheit": "1",
+  "bezugsjahr": 2018,
+  "geltung": "Belgische Ardennen (Nadelholzbestände im Umbau, 400–600 m ü. NN)",
+  "quelle": "ligot-2020-umbau-nadelholz-verjuengung-licht",
+  "fundstelle": "Tabelle 3 (Gleichung 1: Trieblänge = (a + a_s) · Höhe^b · PACL^c)",
+  "status": "belegt",
+  "anmerkung": "SE 0,141; ohne Sättigung, nur im Datenbereich 1,7–21,5 % PACL verwenden"
+ },
+ {
+  "id": "kk-verjuengung-anteil-ueber-130cm-th-buche",
+  "groesse": "Anteil der Pflanzen über 130 cm Höhe (bis 4,9 cm BHD) an den jungen Bäumen ab 20 cm, Buche, alle Traktecken",
+  "wert": 0.419,
+  "einheit": "1",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen (BWI)",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der Verjüngungsaufnahme 2022 (werkzeuge/kalibrierung/bwi_verjuengung.py), Anteil an den Pflanzen 20 cm Höhe bis 4,9 cm BHD",
+  "status": "belegt",
+  "anmerkung": "20–50 / 50–130 / über 130 cm: 0,199 / 0,382 / 0,419; 2731 Pflanzen/ha; Prüfgröße der Höhenverteilung der Verjüngungsschicht"
+ },
+ {
+  "id": "kk-verjuengung-anteil-ueber-130cm-th-fichte",
+  "groesse": "Anteil der Pflanzen über 130 cm Höhe (bis 4,9 cm BHD) an den jungen Bäumen ab 20 cm, Fichte, alle Traktecken",
+  "wert": 0.231,
+  "einheit": "1",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen (BWI)",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der Verjüngungsaufnahme 2022 (werkzeuge/kalibrierung/bwi_verjuengung.py), Anteil an den Pflanzen 20 cm Höhe bis 4,9 cm BHD",
+  "status": "belegt",
+  "anmerkung": "20–50 / 50–130 / über 130 cm: 0,309 / 0,460 / 0,231; 1874 Pflanzen/ha; Prüfgröße der Höhenverteilung der Verjüngungsschicht"
+ },
+ {
+  "id": "kk-verjuengung-anteil-ueber-130cm-th-alh",
+  "groesse": "Anteil der Pflanzen über 130 cm Höhe (bis 4,9 cm BHD) an den jungen Bäumen ab 20 cm, Edellaubholz (andere Laubbäume hoher Lebensdauer), alle Traktecken",
+  "wert": 0.183,
+  "einheit": "1",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen (BWI)",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der Verjüngungsaufnahme 2022 (werkzeuge/kalibrierung/bwi_verjuengung.py), Anteil an den Pflanzen 20 cm Höhe bis 4,9 cm BHD",
+  "status": "belegt",
+  "anmerkung": "20–50 / 50–130 / über 130 cm: 0,449 / 0,368 / 0,183; 1635 Pflanzen/ha; Prüfgröße der Höhenverteilung der Verjüngungsschicht"
+ },
+ {
+  "id": "kk-verjuengung-anteil-ueber-130cm-th-eiche",
+  "groesse": "Anteil der Pflanzen über 130 cm Höhe (bis 4,9 cm BHD) an den jungen Bäumen ab 20 cm, Eiche, alle Traktecken",
+  "wert": 0.091,
+  "einheit": "1",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen (BWI)",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der Verjüngungsaufnahme 2022 (werkzeuge/kalibrierung/bwi_verjuengung.py), Anteil an den Pflanzen 20 cm Höhe bis 4,9 cm BHD",
+  "status": "belegt",
+  "anmerkung": "20–50 / 50–130 / über 130 cm: 0,600 / 0,309 / 0,091; 165 Pflanzen/ha; Prüfgröße der Höhenverteilung der Verjüngungsschicht"
+ },
+ {
+  "id": "kk-verjuengung-anteil-ueber-130cm-6l-tanne-ungezaeunt",
+  "groesse": "Anteil der Pflanzen über 130 cm Höhe (bis 4,9 cm BHD) an den jungen Bäumen ab 20 cm, Weißtanne, ungezäunte Traktecken",
+  "wert": 0.2,
+  "einheit": "1",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, Sachsen, Bayern, Sachsen-Anhalt, Hessen, Niedersachsen (BWI)",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der Verjüngungsaufnahme 2022 (werkzeuge/kalibrierung/bwi_verjuengung.py), Anteil an den Pflanzen 20 cm Höhe bis 4,9 cm BHD, Thüringen und Nachbarländer zusammen",
+  "status": "belegt",
+  "anmerkung": "20–50 / 50–130 / über 130 cm: 0,483 / 0,317 / 0,200 (29 / 19 / 12 Pflanzen/ha); gezäunt 0,374 / 0,396 / 0,230 (52 / 55 / 32 Pflanzen/ha, 855 gezäunte Traktecken)"
  }
 ]

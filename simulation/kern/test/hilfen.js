@@ -177,7 +177,7 @@ export function hainichLauf({ standort = {}, jahre = 50 } = {}) {
  * gewählt, dass der Vorrat 296 m³/ha am nächsten kommt (Rekonstruktion, die Originalverteilung
  * ist nicht veröffentlicht).
  */
-export function keulaStart({ startwert = 11 } = {}) {
+export function keulaStart({ startwert = 11, nutzung = null } = {}) {
   let best = null;
   for (let zd = 40; zd <= 100; zd++) {
     const n1 = S.plenterKlassen(1, zd, 'buche').reduce((s, k) => s + k.n, 0);
@@ -188,15 +188,19 @@ export function keulaStart({ startwert = 11 } = {}) {
   }
   const zufall = S.erzeugeZufall(startwert);
   const b = S.ausVerteilung({
-    flaeche: 4, zufall, klassen: S.plenterKlassen(best.a, best.zd, 'buche'), standort: { ansamungHintergrund: { buche: 1 }, ansamungQuelle: 'buchen_dauerwald' },
+    flaeche: 4, zufall, klassen: S.plenterKlassen(best.a, best.zd, 'buche'),
+    standort: { ansamungHintergrund: { buche: 1 }, ansamungQuelle: 'buchen_dauerwald', ...(nutzung ? { nutzung } : {}) },
   });
   S.verjuengungInsGleichgewicht(b);
   return { b, zufall, rekonstruktion: best };
 }
 
-/** Keula-Lauf ohne oder mit Plenternutzung (Turnus 5 Jahre, Zielkurve 65 cm). */
+/**
+ * Keula-Lauf ohne oder mit Plenternutzung (Turnus 5 Jahre, Zielkurve 65 cm). Stand 4: Ohne Nutzung gilt der Bestand
+ * von Anfang an als ungenutzt (Keula ist seit 1957 ungenutzt), mit Nutzung als genutzt.
+ */
 export function keulaLauf({ nutzung, jahre }) {
-  const { b, zufall, rekonstruktion } = keulaStart();
+  const { b, zufall, rekonstruktion } = keulaStart({ nutzung: nutzung ? 'genutzt' : 'ungenutzt' });
   const k0 = S.kenngroessen(b);
   const einwuchs = [];
   const verlauf = [];

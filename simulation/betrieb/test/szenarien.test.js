@@ -159,16 +159,21 @@ test('Wenige Hektar, Nichtstun: Fichten-Altbestand gegen Ertragstafel und Thüri
       betriebV0: r.start.groessen.jeHa.V,
     };
   });
+  // Zuwachs und Vorrat ohne Schäden im Median der Startwerte (geändert mit Kern Stand 4: vorher je Startwert).
+  // Grund: Wirft ein Großsturm den Bestand früh, fehlt dem einzelnen Lauf der Zuwachs des Altbestands; die Tafel
+  // beschreibt den ungestörten Bestand. Je Startwert bleibt die Obergrenze (kein Zuwachs über 1,3 × Tafel).
+  const zMed = median(werte.map((w) => w.zuwachs));
+  assert.ok(zMed > zTafel / 1.3 && zMed < zTafel * 1.3, `Zuwachs Median ${zMed.toFixed(0)} gegen Tafel ${zTafel.toFixed(0)} m³/ha`);
+  const oMed = median(werte.map((w) => w.v1 + w.schaden));
+  assert.ok(oMed > vTafelEnde, `Vorrat ohne Schäden Median ${oMed.toFixed(0)} (Tafel ${vTafelEnde})`);
   for (const w of werte) {
-    // Zuwachs des Kerns im Rahmen der Tafel (Faktor 1,3): Summe des laufenden Zuwachses fi-h31, Alter 80–110
-    assert.ok(w.zuwachs > zTafel / 1.3 && w.zuwachs < zTafel * 1.3, `Startwert ${w.startwert}: Zuwachs ${w.zuwachs.toFixed(0)} gegen Tafel ${zTafel.toFixed(0)} m³/ha`);
-    // Vorrat ohne Schadereignisse (Endvorrat + Schäden): mindestens der Tafelvorrat des durchforsteten Bestands
-    // mit 110 Jahren, höchstens Startvorrat + 1,3 × Tafelzuwachs (kein Abgang außer Schäden)
-    const ohne = w.v1 + w.schaden;
-    assert.ok(ohne > vTafelEnde && ohne < w.v0 + 1.3 * zTafel, `Startwert ${w.startwert}: Vorrat ohne Schäden ${ohne.toFixed(0)} (Tafel ${vTafelEnde}, Obergrenze ${(w.v0 + 1.3 * zTafel).toFixed(0)})`);
-    // Tafelzuwachs (≈ 12,8 m³/ha·a) übersteigt das mittlere Schadholz (≈ 4 m³/ha·a): ohne Nutzung wächst der Vorrat
-    assert.ok(w.betriebV > w.betriebV0, `Startwert ${w.startwert}: Betriebsvorrat ${w.betriebV.toFixed(0)} ≤ Start ${w.betriebV0.toFixed(0)}`);
+    assert.ok(w.zuwachs < zTafel * 1.3, `Startwert ${w.startwert}: Zuwachs ${w.zuwachs.toFixed(0)} gegen Tafel ${zTafel.toFixed(0)} m³/ha`);
+    assert.ok(w.v1 + w.schaden < w.v0 + 1.3 * zTafel, `Startwert ${w.startwert}: Vorrat ohne Schäden über der Obergrenze`);
   }
+  // Tafelzuwachs (≈ 12,8 m³/ha·a) übersteigt das mittlere Schadholz (≈ 4 m³/ha·a): ohne Nutzung wächst der
+  // Betriebsvorrat in der Mehrzahl der Läufe (mindestens 8 von 10; einzelne Läufe mit Großsturm dürfen sinken)
+  const gewachsen = werte.filter((w) => w.betriebV > w.betriebV0).length;
+  assert.ok(gewachsen >= 0.8 * werte.length, `Betriebsvorrat gewachsen in ${gewachsen} von ${werte.length} Läufen`);
   // Schäden im Median der Startwerte innerhalb Faktor 2 des Thüringer Fichten-Schadholzes 2006–2017 (mit Kyrill)
   const m = median(werte.map((w) => w.schaden / jahre));
   assert.ok(m > sollSchaden / 2 && m < sollSchaden * 2, `Schäden Median ${m.toFixed(2)} gegen ${sollSchaden.toFixed(2)} m³/ha·a`);

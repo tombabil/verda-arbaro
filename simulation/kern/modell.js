@@ -92,8 +92,9 @@ export function grundflaechenzuwachs(baum, kontext) {
   const z = K.zuwachs.arten[za];
   let eta = 0;
   for (const name of z.variablen) eta += z.b[name] * zuwachsMerkmal(name, baum, kontext, z.bonitaet_bezug_m);
-  const gamma = K.zuwachs.unterdrueckung?.gamma?.[za];
-  if (gamma) eta += gamma * unterdrueckung(baum.bhd, kontext.bal, kontext.G);
+  const ud = K.zuwachs.unterdrueckung;
+  const gamma = ud?.gamma?.[za];
+  if (gamma) eta += gamma * Math.max(0, unterdrueckung(baum.bhd, kontext.bal, kontext.G) - (ud.schwelle_u ?? 0));
   return Math.exp(Math.min(8, eta));
 }
 
@@ -101,6 +102,8 @@ export function grundflaechenzuwachs(baum, kontext) {
  * Maß der starken Unterdrückung (Stand 3): u = max(0, (BAL/G − 0,7)/0,3) · 7/BHD; 0 für herrschende und
  * dicke Bäume, 1 für den dünnsten Baum an der Derbholzschwelle unter vollem Schirm. Wirkt als
  * Faktor exp(γ·u) auf den Grundflächenzuwachs (γ je Art an BWI-Daten, koeffizienten.json → zuwachs.unterdrueckung).
+ * Stand 4: Faktor exp(γ·max(0, u − u0)) mit der Schwelle u0 = zuwachs.unterdrueckung.schwelle_u (Formwahl an der BWI,
+ * Prüfbericht Stand 4); ohne Angabe u0 = 0 (Form von Stand 3).
  */
 export function unterdrueckung(d, bal, G) {
   if (!(G > 0)) return 0;
@@ -212,9 +215,10 @@ export function sterbewahrscheinlichkeit(baum, kontext) {
   let lambda = Math.exp(eta) * m.faktor_grundsterblichkeit;
   const zus = m.zusatz_exploratorien;
   if (zus && zus.aktiv) lambda += Math.exp(zusatzEta(zus, baum, kontext));
-  // Stand 3: Bruch und Wurf dicker Buchen (eigene log-lineare Form an slp-holzwarth-buche-sterben-*)
+  // Stand 3: Bruch und Wurf dicker Buchen (eigene log-lineare Form an slp-holzwarth-buche-sterben-*); Stand 4: nur
+  // in ungenutzten Beständen (kontext.ungenutzt), weil das BWI-Grundmodell genutzte dicke Buchen schon trifft
   const dick = m.buche_dick;
-  if (dick && baum.art === 'buche') lambda += Math.exp(dick.a + (dick.b * (baum.bhd - 80)) / 10);
+  if (dick && baum.art === 'buche' && (!dick.nur_ungenutzt || kontext.ungenutzt)) lambda += Math.exp(dick.a + (dick.b * (baum.bhd - 80)) / 10);
   // Stand 3: stetiges Dichtesterben der Unterschicht, wenn der Kontext die Dichtegrenze kennt
   const dichte = m.dichtesterben;
   if (dichte && kontext.gmax > 0 && kontext.G > 0) {
@@ -308,5 +312,6 @@ export function baumKontext(baum, kon, standort) {
     hoehenstufe: hoehenstufe(standort),
     niveau2012: standort && standort.zuwachsniveau === '2012-2022',
     gmax: kon.gmax ?? 0,
+    ungenutzt: kon.ungenutzt ?? (standort?.nutzung === 'ungenutzt'),
   };
 }

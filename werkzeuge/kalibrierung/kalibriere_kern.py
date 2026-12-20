@@ -1752,8 +1752,15 @@ def main():
                     help="nur mit --exploratorien: erzeugt Stand 3 (Verjüngungsschicht in wirklichen Pflanzen, "
                          "Licht unter Nadelholz und Untergrenze, Dichte- und Alterssterben, Zuwachs unterdrückter "
                          "Bäume, Korrektur der Höhenfortschreibung; werkzeuge/kalibrierung/stand3.py)")
+    ap.add_argument("--stand4", action="store_true",
+                    help="nur mit --stand3: erzeugt Stand 4 (Skala und Form der Wachstumsminderung unterdrückter Bäume, "
+                         "Alterssterben dicker Buchen nur ungenutzt, Licht-Höhenzuwachs der Verjüngung je Art; "
+                         "werkzeuge/kalibrierung/stand4.py)")
     arg = ap.parse_args()
     stand2 = arg.exploratorien is not None
+    if arg.stand4 and not arg.stand3:
+        print("--stand4 braucht --stand3", file=sys.stderr)
+        return 2
     if arg.stand3 and not stand2:
         print("--stand3 braucht --exploratorien", file=sys.stderr)
         return 2
@@ -1971,10 +1978,18 @@ def main():
     if arg.stand3:
         import stand3
         import exploratorien as ex
+        hz4 = None
+        if arg.stand4:
+            import stand4
+            hz4 = stand4.verjuengung_hoehenzuwachs(kz)
+            stand4.installiere_hoehenzuwachs(stand3, hz4)
         print("Stand 3 ...", file=sys.stderr)
         stand3.staerke_stand3(aus, sys.modules[__name__], ex, kz, arg.exploratorien, expl, obs,
                               {k: v for k, v in ohne_ci.items() if k[0] == "16"}, si, ein_zeilen, einwuchs,
                               dict(sorted(anteil_mittel.items())))
+    if arg.stand4:
+        print("Stand 4 ...", file=sys.stderr)
+        stand4.staerke_stand4(aus, sys.modules[__name__], kz, obs, W, stand3._gmax, hz4)
     text = json.dumps(rund(aus), ensure_ascii=False, indent=1) + "\n"
     os.makedirs(os.path.dirname(arg.aus), exist_ok=True)
     with open(arg.aus, "w", encoding="utf-8") as f:

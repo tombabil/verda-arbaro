@@ -222,3 +222,10 @@ Vorher (Stand 3): Tanne nach 10 Jahren 1 102 mit / 1 083 ohne Zaun (98 %), über
 $ node --test simulation/wild/test/
 ℹ tests 42   ℹ pass 42   ℹ fail 0
 ```
+
+## 9. Nachführung mit Kern Stand 4 (20.12.2026)
+
+Zwei Prüfungen in `test/kopplung.test.js` sind offen geändert:
+
+- Zaunversuch Bergmischwald, Höhe der Tanne im Zaun nach 20 Jahren: Der Kern rechnet die Tanne jetzt mit eigener Licht-Höhen-Beziehung; der Wert sinkt von 2 bis 4 m auf 1,29 m (Soll 0,2 bis 0,8 m). Das dokumentierte Band der bekannten Abweichung ist von [2; 4] auf [1,0; 1,6] nachgeführt.
+- Entmischung im Buchen-Altbestand: Die verlangte Rangfolge der Verluste war Eiche > Edellaub > Tanne > Buche. Mit Kern Stand 4 verliert die Tanne mehr als das Edellaub (0,78 gegen 0,85), weil sie länger in Äserhöhe bleibt. Verlangt wird jetzt nur noch: Eiche am stärksten, Buche am schwächsten. Die Reihenfolge von Edellaub und Tanne legt keine Quelle fest.

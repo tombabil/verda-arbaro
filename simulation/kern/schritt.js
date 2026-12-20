@@ -28,6 +28,21 @@ export function dichtegrenze(kon, ho) {
 }
 
 /**
+ * Stand 4: Gilt der Bestand im Jahr `jahr` als ungenutzt? standort.nutzung = 'ungenutzt' oder 'genutzt' legt es fest;
+ * sonst ungenutzt, wenn seit der letzten Entnahme durch einen Eingriff (bestand.letzteNutzung, beim Erzeugen das
+ * Startjahr) mehr als mortalitaet.buche_dick.ruhe_jahre Jahre vergangen sind (Spielannahme). Ohne Nutzungsgeschichte:
+ * genutzt (Wirtschaftswald, Gültigkeitsbereich des Kerns).
+ */
+export function ungenutzt(bestand, jahr) {
+  const n = bestand.standort?.nutzung;
+  if (n === 'ungenutzt') return true;
+  if (n === 'genutzt') return false;
+  const ruhe = K.mortalitaet.buche_dick?.ruhe_jahre;
+  if (ruhe == null || bestand.letzteNutzung == null) return false;
+  return jahr - bestand.letzteNutzung > ruhe;
+}
+
+/**
  * Korrekturfaktor der Höhenfortschreibung (Stand 3, koeffizienten.json → hoehe.zuwachskorrektur): stückweise
  * linear in der Höhe der Höhenkurve am Jahresanfang (h) zwischen den Stützstellen, außerhalb konstant; ohne Angabe
  * oder mit `aktiv: false` (Stand 3, siehe Prüfbericht) 1.
@@ -66,6 +81,7 @@ export function schritt(bestand, jahr, zufall, optionen = {}) {
   }
   const kon = konkurrenz(bestand.baeume);
   kon.gmax = dichtegrenze(kon, oberhoehe(bestand.baeume));
+  kon.ungenutzt = ungenutzt(bestand, jahr);
 
   // --- Zuwachs und Höhe --------------------------------------------------------------
   let zuwachsV = 0;
