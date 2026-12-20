@@ -588,3 +588,72 @@ $ cd simulation/betrieb && node --test
 ℹ pass 27
 ℹ fail 0
 ```
+
+## 17. Neu gerechnet nach belegten Holzerntekosten und dem Lichtversuch im Kern (2026-12-20)
+
+Am Betriebsmodul ist kein Code und kein Test geändert. Festgelegt vor der Rechnung: gedeutet werden Mittel, Minimum und
+Maximum über mehrere Startwerte (Wenige Hektar 20, Kleine Eigenjagd 10), nicht Einzelläufe; die Zerlegung nach Modul
+läuft über Kombinationen alter und neuer Module; kein Test wird umgestellt, für das Betriebsmodul ist keine offene
+Abweichung vorgesehen.
+
+**Was beim Betrieb ankommt:**
+
+- Wirtschaft Stand 6 (Prüfbericht Wirtschaft): Erntekosten auf Kostenstand 2023 mit belegtem Kostenindex
+  (`hk-kostenindex-holzernte-*`, motormanuell 2004 → 2023 ×1,52 statt ×1,166 aus `sa-fva-kostenstand`), Harvester-
+  Preisanpassung 1,10 → 1,21, Rückeentfernung nach Gelände (eben 4 %, Hang 10 %, steil 20 % je 100 m statt 10 %),
+  Pferd 36 → 39 €/Efm. Motormanuell Laub 23,31 → 30,40 €/Fm, Nadel 24,48 → 31,92 €/Fm, Harvester 0,47 Fm 24,02 →
+  26,40 €/Fm. Erlöse unverändert.
+- Kern Abschnitt 17: Der Versuch mit einer Lichtfunktion ohne Untergrenze wurde nach der vorab festgelegten Regel
+  verworfen (Testfall 12 und Hainich-Vorrat fielen aus ihrer Toleranz). `koeffizienten.json` ist unverändert; die neue
+  Option `licht_sicherung_prozent` in `bodenlicht` ist ohne Wirkung. Nachgewiesen: Die Läufe mit dem Endstand sind in
+  allen Größen und Startwerten gleich den Läufen mit dem alten Kern (größte Differenz 0).
+
+### 17.1 Szenarien über Startwerte (Mittel, Min … Max am Laufende; vorher → nachher)
+
+„Vorher“ ist der Stand vor dieser Runde (Abschnitt 16), mit demselben Rechenweg neu gerechnet.
+
+| Szenario, Plan (Läufe) | Kasse € vorher | Kasse € nachher | Kassenzuwachs €/ha·a vorher → nachher | Nutzung m³ kum. |
+|---|---|---|---|---|
+| Wenige Hektar, Nichts tun (20) | −8 130 | −8 130 | −54,2 → −54,2 | 0 |
+| Wenige Hektar, Umbau mit Zaun (20) | 74 473 (58 250 … 83 638) | 66 786 (50 954 … 74 092) | 496,5 → 445,2 (−10,3 %) | 2 059 (unverändert) |
+| Wenige Hektar, Umbau ohne Zaun (20) | 83 937 (67 190 … 92 703) | 76 223 (59 889 … 83 140) | 559,6 → 508,2 (−9,2 %) | 2 090 (unverändert) |
+| Kleine Eigenjagd, Plenterhiebe (10) | 810 132 (769 643 … 846 582) | 673 426 (636 294 … 707 204) | 202,5 → 168,4 (−16,9 %) | 21 681 (unverändert) |
+| Kleine Eigenjagd, Stilllegung (10) | −160 200 | −160 200 | −40,0 → −40,0 | 0 |
+
+Vorrat, Stammzahl, Grundfläche, Schäden, Baumartenanteile, Verjüngungsschicht und Einwuchs sind in allen Plänen und
+Startwerten gleich (vorher = nachher), z. B. Nichts tun 635 (280 … 693) m³/ha, Fichte 65 % G, Fichtenanteil der
+Verjüngungsschicht 29,9 %; Umbau mit Zaun Tanne 7,7 % G, Fichtenanteil der Verjüngungsschicht 17,5 %; Plenterhiebe
+355 m³/ha, 384 Stämme/ha. Die Holzerntekosten ändern Kasse und Bewertung, nicht den Hiebsplan.
+
+### 17.2 Zerlegung nach Modul
+
+| Plan | alles alt | Wirtschaft neu, Kern alt | Kern neu (Endstand) | Anteil Wirtschaft |
+|---|---|---|---|---|
+| Umbau mit Zaun, Kasse Mittel | 74 473 | 66 786 | 66 786 | 100 % |
+| Umbau ohne Zaun | 83 937 | 76 223 | 76 223 | 100 % |
+| Plenterhiebe | 810 132 | 673 426 | 673 426 | 100 % |
+
+- **Plenterhiebe −136 700 € in 50 Jahren (−6,3 € je genutztem m³):** Buche wird motormanuell gefällt, der Satz steigt
+  mit dem belegten Index um 30 % (23,31 → 30,40 €/Fm). Die Kasse des Plenterbetriebs nach 50 Jahren liegt jetzt bei
+  rund 670 000 € (vorher 810 000 €), der Kassenzuwachs bei 168 statt 203 €/ha·a.
+- **Umbau −7 700 € (−10 %):** Fichtennutzung im Harvesterverfahren, Preisanpassung 1,10 → 1,21 und höherer
+  Schwachholzdeckel; der Zaunvorteil bleibt (Abstand ohne/mit Zaun 9 437 statt 9 464 €).
+- **Kern:** keine Wirkung (Versuch verworfen).
+
+Nur zur Auskunft, was der verworfene Kern-Kandidat (b = 0,090, ohne Untergrenze) im Betrieb verschoben hätte (zehn
+bzw. zwanzig Startwerte, Wirtschaft neu): Plenterhiebe Kasse 673 426 → 670 635 €, Stammzahl 384 → 409/ha, lebende
+eingewachsene Bäume 149 → 176/ha; Umbau mit Zaun Tanne 7,7 → 5,3 % G, Stammzahl 418 → 335/ha, Kasse 66 786 →
+64 361 €; Nichts tun eingewachsene Bäume 12 → 25/ha, Fichtenanteil daran 4,6 → 6,5 %. Diese Werte gelten nicht.
+
+### 17.3 Prüfläufe
+
+```
+$ cd simulation/betrieb && node --test
+ℹ tests 27
+ℹ pass 27
+ℹ fail 0
+ℹ skipped 0
+```
+
+Abschnitt 16 nennt noch `sa-fva-kostenstand`; die Spielannahme ist seit Wirtschaft Stand 6 durch die Kennzahlen
+`hk-kostenindex-holzernte-*` ersetzt.

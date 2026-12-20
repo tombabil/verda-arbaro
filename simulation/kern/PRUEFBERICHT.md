@@ -1240,3 +1240,217 @@ $ cd simulation/wild && node --test
 ```
 
 Kalibrierung: Lauf mit c = 0,121 byte-gleich zur bisherigen Datei; zwei Läufe mit c = 0,146 byte-gleich (SHA-256 `d50e8bbb…`).
+
+## 17. Versuch: Licht unter Schirm ohne harte Untergrenze (2026-12-20)
+
+Ergebnis vorweg: **verworfen.** Die Kalibrierdevianz wird knapp besser, aber zwei bisher bestandene Prüfungen fallen aus ihrer Toleranz (Testfall 12 und Hainich-Vorrat). `koeffizienten.json` bleibt die Datei von Stand 4 (SHA-256 `d50e8bbb…`). Das Rechenverhalten des Kerns ist unverändert. Geblieben sind zwei Dinge, die ohne Stand-5-Datei nichts bewirken: die Werkzeugoption `--stand5` und die Unterstützung der Lichtform ohne Untergrenze in `bodenlicht`.
+
+### 17.1 Plan (vor der Rechnung festgelegt)
+
+- **Modell (Kandidat Stand 5):** L = max(L_sich, 100·exp(−c·G)) ohne Restlicht-Untergrenze. L_sich = 0,5 % ist eine feste numerische Sicherung für jede Mischung, nicht kalibriert. c Buche = b; c Tanne = b (Spielannahme 1: Tanne wie Buche). Alle anderen Koeffizienten bleiben, ebenso `einwuchs.licht_c_je_art_stand2` (Einwuchsmodelle Stand 2, weiter 0,146 nach `vm-licht-grundflaeche-koeff-buche`): Der Rechenweg von Stand 5 braucht diese Modelle nicht, K4 rechnet über die Verjüngungsschicht.
+- **Kalibrierung, gemeinsam wie 16.1:**
+  - b auf dem festen Raster 0,090 / 0,095 / … / 0,120 (7 Werte).
+  - Je b: K1 (Faktor über 3 m, 890/ha über 3 m bei 23,8 m²/ha) und K3 (Ansamung buchendominiert, Verhältnisschätzer an 37 Exploratorien-Flächen).
+  - Gewählt wird die kleinste Poisson-Devianz D. Danach K4 (BWI-Ansamung).
+- **Zurückgehalten (nur Prüfung):**
+  - Keula ohne Nutzung: Einwuchsverhältnis, Vorrat, Stammzahl, Sterben.
+  - Strukturverlust (Testfall 7).
+  - Weberstedter Holz: Gleichgewichts-Einwuchs reiner Buche bei 36,55 m²/ha, dem Mittel aus `slp-holzwarth-grundflaeche-1999/-2007`, gegen 1,9/ha·a.
+  - Langula: Gleichgewichts-Einwuchs reiner Buche bei 20 / 24 / 25 m²/ha gegen 6,0 / 2,0 / 1,2; dazu Testfall 16.
+  - Hainich, Testfall 1.
+  - Licht reiner Buche gegen Hainich 1,5 % bei 36,55 m²/ha und gegen Őrség 2,93 % bei 34,2 m²/ha. Die Hainich-Lichtflächen haben keine Grundfläche; genommen ist die des Weberstedter Holzes im selben Nationalpark. Őrség ist ein Mischbestand und wird hier als reine Buche gerechnet.
+  - BWI-Einwuchs nach G-Klasse.
+  - Alle Tests des Kerns und des Wildmoduls mit den bestehenden Toleranzen.
+
+  Gleichgewichts-Einwuchs heißt hier: Fluss aus der obersten Klasse der Gleichgewichtsschicht (`verjuengungGleichgewicht`, Ansamung `buchen_dauerwald`).
+- **Entscheidungsregel (vom Auftraggeber vorab festgelegt, wörtlich):**
+  - (i) Kalibrierdevianz D_neu (bestes b auf dem Raster, gemeinsam mit Ansamung) ≤ 1 210,7 → erfüllt. Liegt D_neu in (1 210,7; 1 271,2] (höchstens +5 %), gilt (i) nur als erfüllt, wenn die zurückgehaltenen Ziele klar besser werden: mindestens drei der folgenden vier verbessern sich und keines wird schlechter: (a) Keula-Einwuchsverhältnis ≤ 0,50 (vorher 0,66); (b) Langula-Einwuchs: mittlerer absoluter Fehler über 20/24/25 m²/ha kleiner als vorher; (c) Licht: mittlerer absoluter relativer Fehler gegen Hainich 1,5 % und Őrség 2,9 % kleiner als vorher; (d) Weberstedter Holz: Abstand des Buchen-Einwuchses bei 36–37 m²/ha zu 1,9 /ha·a kleiner als vorher. D_neu > 1 271,2 → (i) nicht erfüllt.
+  - (ii) Keine bisher bestandene Validierung (jeder heute grüne Test mit Sollbereich, auch Testfall 12 „Buche bei 28 m²/ha unter 5 % Licht“, Wild-Tests) fällt außerhalb ihrer Toleranz. Ein Wert in einem Band „bekannter Abweichung“, der das Band in Richtung schlechter verlässt, zählt als Verletzung; verlässt er es Richtung Soll, ist das eine Verbesserung (Band darf dann entfallen oder durch ein nicht breiteres Band ersetzt werden, das ganz zwischen altem Band und Soll liegt).
+  - Übernahme nur bei (i) UND (ii).
+
+Reproduktion vor der Rechnung: Der Lauf `kalibriere_kern.py DATENORDNER --exploratorien ORDNER --stand3 --stand4 --datum 2026-12-20` ergibt die Repo-Datei byte-gleich (SHA-256 `d50e8bbb…`). Mit dem erweiterten Werkzeug ohne `--stand5` entsteht dieselbe Datei.
+
+### 17.2 Devianz je b
+
+| b (je m²/ha) | Devianz D | Faktor über 3 m | Ansamung buchendominiert (/ha/a) | Licht reine Buche bei 23,8 m²/ha (%) |
+|---|---|---|---|---|
+| **0,090** | **1 205,8** | 0,216 | 44,2 | 11,7 |
+| 0,095 | 1 255,7 | 0,238 | 49,4 | 10,4 |
+| 0,100 | 1 365,2 | 0,264 | 54,8 | 9,3 |
+| 0,105 | 1 532,8 | 0,296 | 60,6 | 8,2 |
+| 0,110 | 1 690,7 | 0,332 | 66,9 | 7,3 |
+| 0,115 | 1 801,7 | 0,371 | 73,4 | 6,5 |
+| 0,120 | 1 903,4 | 0,411 | 80,1 | 5,7 |
+| Stand 4 (c 0,146, L_min 3,1) | 1 210,7 | 0,295 | 109,5 | 3,1 |
+
+Das Minimum liegt am Rand des Rasters (b = 0,090, Randlösung). Die Devianz fällt zu kleinem b hin weiter. Das Raster wurde wie festgelegt nicht erweitert. Werte unter 0,09 liegen auch unter allen aus Messungen abgeleiteten Buchenwerten der Wissensbasis (0,093–0,12).
+
+### 17.3 Kalibrierung vorher / nachher (Kandidat)
+
+| Größe | vorher (Stand 4) | Kandidat Stand 5 |
+|---|---|---|
+| c Buche, c Tanne | 0,146 | 0,090 |
+| Restlicht-Untergrenze unter Laubholz | 3,1 % | keine (Sicherung 0,5 % für jede Mischung) |
+| c Stand 2 (`licht_c_je_art_stand2`) | 0,146 | 0,146 (unverändert) |
+| Höhenzuwachsfaktor ab 3 m (K1) | 0,295 | 0,216 |
+| Ansamung buchendominiert (K3, /ha/a) | 109,5 | 44,2 |
+| Ansamung BWI (K4, /ha/a) | 25,57 | 25,91 (mittlerer Einwuchs 5,84, beobachtet 5,93) |
+| mittleres Licht der BWI-Kalibrierung (c der Mischung) | 7,1 % (0,0849) | 10,4 % (0,0728) |
+| Gleichgewicht Buche 23,8 m²/ha je Klasse (/ha) | 595/513/481/679/211 | 143/151/184/596/294 |
+| Bezugsgröße Äsung BWI-Standard / Hainich | 151 / 760 | 155 / 287 |
+| Devianz D | 1 210,7 | 1 205,8 |
+
+Licht unter Buche (% des Freilandlichts, vorher / Kandidat):
+
+| G (m²/ha) | 10 | 15 | 20 | 23,8 | 25 | 28 | 30 | 35 | 40 |
+|---|---|---|---|---|---|---|---|---|---|
+| reine Buche | 23,2 / 40,7 | 11,2 / 25,9 | 5,4 / 16,5 | 3,1 / 11,7 | 3,1 / 10,5 | 3,1 / 8,0 | 3,1 / 6,7 | 3,1 / 4,3 | 3,1 / 2,7 |
+| Buche/Fichte 50:50 | | | 10,6 / 18,5 | | 6,0 / 12,1 | | 3,4 / 7,9 | 2,0 / 5,2 | 1,6 / 3,4 |
+| Buche/Eiche 50:50 | | | 10,6 / 18,6 | | 6,1 / 12,2 | | 3,5 / 8,0 | | |
+| reine Tanne | | | 5,4 / 16,5 | | | | 1,3 / 6,7 | | 0,3 / 2,7 |
+| Fichte/Tanne 70:30 | | | 13,8 / 19,3 | | | | 5,1 / 8,5 | | 1,9 / 3,7 |
+
+Einwuchs Buche nach G-Klasse, Exploratorien (Kalibrierziel; je ha und Jahr, beobachtet / vorher / Kandidat):
+
+| G-Klasse (m²/ha) | beobachtet | vorher | Kandidat |
+|---|---|---|---|
+| 15–25 | 10,5 | 9,1 | 14,1 |
+| 25–30 | 7,7 | 5,9 | 8,2 |
+| 30–35 | 4,6 | 5,9 | 4,1 |
+| ab 35 | 3,7 | 5,9 | 2,5 |
+
+Vorher war der Verlauf flach. Der Kandidat bildet den Gradienten ab, überzeichnet ihn aber: Bei geringer Grundfläche liegt er zu hoch, über 35 m²/ha zu niedrig.
+
+Einwuchs aller Arten, BWI Thüringen (je ha und Jahr, beobachtet / vorher / Kandidat):
+
+| G-Klasse (m²/ha) | beobachtet | vorher | Kandidat |
+|---|---|---|---|
+| 0–12 | 18,8 | 16,2 | 14,7 |
+| 12–20 | 12,6 | 13,9 | 14,5 |
+| 20–28 | 8,1 | 8,5 | 9,3 |
+| 28–36 | 4,0 | 3,8 | 3,7 |
+| ab 36 | 2,0 | 1,7 | 1,5 |
+
+In allen fünf Klassen liegt der Kandidat weiter vom beobachteten Wert entfernt.
+
+### 17.4 Zurückgehaltene Ziele vorher / Kandidat
+
+| Ziel | Soll | vorher | Kandidat | Wertung |
+|---|---|---|---|---|
+| (a) Keula ohne Nutzung, Einwuchsverhältnis letzte/erste 5 Jahre | unter 0,25 | 0,66 (9,8 → 6,5) | **0,27** (15,1 → 4,1) | besser, verlässt das Band 0,5–0,8 Richtung Soll |
+| (b) Langula, Gleichgewichts-Einwuchs 20 / 24 / 25 m²/ha | 6,0 / 2,0 / 1,2 | 14,4 / 5,9 / 5,9 (mittlerer Fehler 5,7) | 19,0 / 11,8 / 10,5 (mittlerer Fehler 10,7) | **schlechter** |
+| (c) Licht reine Buche: Hainich (36,55 m²/ha) / Őrség (34,2 m²/ha) | 1,5 / 2,93 % | 3,1 / 3,1 (mittlerer relativer Fehler 0,56) | 3,7 / 4,6 (1,03) | **schlechter** |
+| (d) Weberstedter Holz, Gleichgewichts-Einwuchs bei 36,55 (36 / 37) m²/ha | 1,9 | 5,9 (5,9 / 5,9), Abstand 4,0 | 2,5 (2,7 / 2,4), Abstand 0,6 | besser |
+| Strukturverlust (Testfall 7), kleinstes Einwuchsverhältnis | unter 0,25 in 20–50 Jahren | 0,66 | 0,27 (kein Jahr unter 0,25) | besser, verlässt das Band Richtung Soll |
+| Keula ohne Nutzung, Vorrat / Soll | 0,9–1,1 (Band 0,7–0,8) | 0,75 (580 m³/ha) | 0,76 (589) | im Band |
+| Keula ohne Nutzung, Stammzahl | 232 (höchstens 3-fach) | 552 | 596 | erfüllt, etwas schlechter |
+| Keula ohne Nutzung, Sterberate %/a | 1,0–2,0 (Band 0,4–1,0) | 0,57 | 0,60 | im Band |
+| Keula mit Plenternutzung, Vorrat / Stammzahl | 377 ± 15 % / 262 (bis 2,2-fach) | 355 / 398 | 358 / 423 | erfüllt |
+| 1 Hainich, Zuwachs | 6,7–9,0 | 7,95 | 8,00 | erfüllt |
+| 1 Hainich, Vorrat Ende/Start | 0,9–1,1 | 1,088 | **1,108** | **verfehlt** (vorher erfüllt) |
+| 1 Hainich, Stammzahl Ende/Start | 0,9–1,1 | 0,972 | 0,974 | erfüllt |
+| 1 Hainich, Einwuchs | 4 bis ≈ 17,5 | 7,0 | 12,0 | erfüllt |
+| 1 Hainich, Verjüngung über 3 m | 0,98–1,02 (Kalibrierziel) | 1,00 | 1,00 | erfüllt |
+| 1 Hainich, Nutzung je Jahrzehnt 7–24 / 25–49 / ab 50 cm | 132 / 22 / 5 (Befund) | 37 / 10 / 10 | 87 / 9 / 10 | näher am Soll |
+| 12 Buche bei 28 m²/ha | unter 5 % | 3,1 % | **8,0 %** | **verfehlt** (vorher erfüllt) |
+| 12 Eiche 15 / 35 m²/ha | 24–34 / 5–11 % | 31,0 / 6,5 | unverändert | erfüllt |
+| 16 Langula, G / N Ende/Start | 0,9–1,1 | 0,987 / 0,970 | 0,969 / 0,978 | erfüllt |
+| 16 Langula, N 8–12 cm | 99 ± 25 % (Band 50–75) | 58,4 | 58,0 | im Band |
+| 16 Langula, Zuwachs | Band 5,5–7,5 | 6,83 | 6,88 | im Band |
+| 16 Langula, Einwuchs | 4–6 (Band 8–15) | 8,7 | 13,9 | im Band, schlechter |
+| 9, 10, 11, 11b, 13, 15, 17, 18, Ertragstafeln, BWI-Prüfwerte, Einheiten | | bestanden | bestanden | unverändert (nicht lichtabhängig, Ansamung 0 in den Tafelläufen) |
+| Wildmodul | alle Tests | 87/87 | 87/87 | erfüllt |
+
+Verlauf Keula ohne Nutzung (Kandidat):
+
+| Jahr | N | N 7–24 cm | G | V | Einwuchs (5 Jahre) |
+|---|---|---|---|---|---|
+| 5 | 390 | 268 | 23,5 | 323 | 15,1 |
+| 15 | 495 | 358 | 27,3 | 386 | 12,2 |
+| 25 | 559 | 408 | 31,1 | 450 | 8,8 |
+| 35 | 592 | 426 | 34,8 | 518 | 6,0 |
+| 45 | 596 | 416 | 38,5 | 589 | 4,1 |
+
+### 17.5 Entscheidung
+
+- **(i) erfüllt.** D_neu = 1 205,8 ≤ 1 210,7. Die Zusatzbedingung für den Bereich bis +5 % greift damit nicht. Zur Einordnung trotzdem: (a) und (d) werden besser, (b) und (c) schlechter.
+- **(ii) verletzt.** Zwei bisher bestandene Validierungen fallen aus ihrer Toleranz:
+  1. Testfall 12 „Buche mittlerer Dichte unter 5 %“: 8,0 % bei 28 m²/ha. Mit b = 0,090 bleibt reine Buche erst ab 33,3 m²/ha unter 5 %. Erfüllen ließe sich der Test erst mit b über 0,107; dort liegt die Devianz bei mindestens 1 532,8, und (i) wäre verfehlt.
+  2. Hainich-Vorrat Ende/Start: 1,108 statt höchstens 1,1. Der höhere Einwuchs im Plenterwald (12,0 statt 7,0) treibt den Vorrat.
+- Keula-Einwuchsverhältnis und Strukturverlust verlassen ihr Band Richtung Soll; das ist nach der Regel eine Verbesserung, keine Verletzung. Wäre der Kandidat übernommen worden, hätten beide Tests ein engeres Band ganz zwischen altem Band und Soll bekommen.
+
+**Übernahme nur bei (i) und (ii): nicht übernommen.** Kein Test wurde umgestellt, keine Toleranz und kein Band geändert.
+
+Was fehlt (Befund):
+
+- Die Exploratorien verlangen ein helleres Kronendach, als die Messungen zeigen. Beim besten b liegt reine Buche bei 34–37 m²/ha bei 3,7–4,6 % Licht, gemessen sind 1,5–2,9 %. Bei 28 m²/ha liegt sie mit 8 % über dem Prüfwert 5 %.
+- Mit den gemessenen Lichtwerten erzeugen die Antwortfunktionen der Verjüngung (Ligot-Höhenzuwachs, Schattensterben bis zum Doppelten unter dem Kompensationspunkt) zu wenig Einwuchs unter dichter Buche. Mit dem kalibrierten b erzeugen sie zu viel bei mittlerer Grundfläche (Langula, BWI 0–28 m²/ha, Exploratorien 15–25 m²/ha).
+- Eine reine Änderung der Lichtform reicht deshalb nicht. Nötig wären:
+  - eine Lichtverteilung innerhalb des Bestands, damit Einwuchs aus hellen Stellen kommt (Wissensbasis, Vorschlag 2);
+  - oder belegte Antwortfunktionen der Buchenverjüngung zwischen 1 und 5 % Licht (Sterberate, Höhenzuwachs; offene Fragen der Wissensbasis);
+  - dazu ein gemessener Lichtkoeffizient der Buche mit Grundflächenangabe.
+- Die Randlösung bei 0,090 zeigt: Die Devianz allein würde ein noch kleineres b wählen, das keine Messung stützt.
+
+### 17.6 Wirkung auf Spielaussagen (nur Kandidat, nicht übernommen)
+
+Die Aussagen des Kerns bleiben die von Abschnitt 16. Bei Übernahme hätte sich Folgendes verschoben:
+
+- **Mischbestand Buche/Fichte 50:50** (Thüringer Plenterkurve, 4 ha, Ansamung BWI, 30 Jahre ohne Eingriff, G 22,9 → 36,8 bzw. 37,6 m²/ha; eigenes Prüfskript; die vorher-Werte weichen leicht von 16.5 ab, weil Startbestand und Zufallsfolge nicht genau dieselben sind):
+
+  | Größe | vorher | Kandidat |
+  |---|---|---|
+  | Licht im ersten / letzten Jahr | 7,2 / 1,8 % | 13,8 / 4,3 % |
+  | Einwuchs in 30 Jahren (/ha): Buche / Fichte / Edellaubholz / Tanne | 30,3 / 2,8 / 0,5 / 0 | 60,8 / 18,3 / 3,8 / 0,5 |
+  | Fichtenanteil am Einwuchs | 8,2 % | 21,9 % |
+  | Fichtenanteil an der Schicht | 23,7 % | 29,3 % |
+- **Schirmhieb** (Buchen-Altbestand H100 28,5 m, 110 Jahre, G 27,0 m²/ha):
+  - Licht vor dem Hieb: vorher 3,1 %, Kandidat 8,8 %.
+  - Ziel 15 % Licht: G nach dem Hieb vorher 13,1, Kandidat 21,3 m²/ha.
+  - Ziel 20 % Licht: vorher 11,2, Kandidat 17,9 m²/ha.
+  - Für dasselbe Ziellicht hätte der Kandidat also viel weniger entnommen. Der Schirmhieb rechnet nur mit c; die Untergrenze geht nicht ein (Spielannahme 25).
+- **Tanne unter Buche:**
+
+  | G (m²/ha) | Licht (%) vorher / Kandidat | Schattensterben Tanne (%/a) vorher / Kandidat | Höhenzuwachs Tanne in 20 Jahren (m) vorher / Kandidat |
+  |---|---|---|---|
+  | 25 | 3,1 / 10,5 | 4,2 / 2,5 | 0,78 / 2,40 |
+  | 30 | 3,1 / 6,7 | 4,2 / 3,2 | 0,78 / 1,65 |
+  | 35 | 3,1 / 4,3 | 4,2 / 3,6 | 0,78 / 1,08 |
+
+  Reine Tannenbestände wären deutlich heller geworden: bei 30 m²/ha vorher 1,3 %, Kandidat 6,7 %.
+- **Bezugsgröße Äsung** (`verjuengungReferenzAesung`): Bleibt 151 (BWI-Standard) und 760 (Hainich). Der Kandidat hätte 155 / 287 ergeben; im Hainich wäre sie wegen der kleineren Ansamung um 62 % gefallen.
+
+### 17.7 Spielannahmen, Wissensbasis, Werkzeug
+
+- **Spielannahmen:** keine neue und keine entfallene. Die Restlicht-Untergrenze und Spielannahme 1 bleiben, die Begründung „im Buchenurwald belegt“ eingeschlossen.
+- **Wissensbasis:** Die Kennzahlen der Kern-Kalibrierung (`kk-licht-untergrenze-laubholz` 3,1, `kk-verjuengung-hoehenzuwachsfaktor-ueber-3m` 0,295, `kk-ansamung-buchen-dauerwald-stand3` 109,5, `kk-ansamung-bwi-thueringen-stand3` 25,57, `kk-ansamung-buchen-dauerwald` 109,0) stehen schon auf dem Stand von 16.2; der Hinweis in 16.7 ist damit erledigt. Eine Kennzahl für b ist nicht angelegt, weil b nicht übernommen ist. `vm-licht-grundflaeche-koeff-buche` ist unverändert.
+- **Werkzeug:** `werkzeuge/kalibrierung/stand5.py`, Option `--stand5` (nur mit `--stand4`). Ohne die Option entsteht Stand 4 byte-gleich. Ein zweiter Lauf mit `--stand5` ergibt dieselbe Datei.
+- **Kern:** `modell.js → bodenlicht` liest zusätzlich `einwuchs.licht_sicherung_prozent` (ohne das Feld gilt 0). Mit einer Datei ohne Untergrenze (`licht_untergrenze_prozent` null) rechnet der Kern die Form ohne Untergrenze. Mit der Stand-4-Datei sind alle Prüfwerte gleich: Prüfskript-Ausgabe byte-gleich, 118/118 Tests.
+
+### 17.8 Ausgaben der Prüfwerkzeuge (20.12.2026)
+
+```
+$ python3 werkzeuge/pruefe_wissen.py
+301 Einträge, 1650 Quellen, 0 Fehler, 1 Warnungen   (Warnung: ein unbenutzter Steckbrief unter quellen/, nicht aus diesem Abschnitt)
+$ python3 werkzeuge/pruefe_parameter.py
+1 Datei(en), 834 Parameter, 7826 Kennzahlen, 0 Fehler
+$ cd simulation/kern && node --test        (zählt die Prüfdateien doppelt: einzeln und über test/index.js)
+ℹ tests 118   ℹ pass 118   ℹ fail 0   (Stand 4, wie vor dem Versuch)
+$ cd simulation/wild && node --test
+ℹ tests 87   ℹ pass 87   ℹ fail 0
+```
+
+Kandidat Stand 5 in einer Kopie des Repositorys (nicht übernommen):
+
+```
+$ cd simulation/kern && node --test
+ℹ tests 118   ℹ pass 110   ℹ fail 8
+✖ 1 Hainich-Gleichgewicht: Vorrat und Stammzahl stabil: Vorrat Ende/Start: 1.11 nicht in [0.9, 1.1]
+✖ 2 Keula ohne Nutzung: Einwuchs 15.1 → 4.0, Verhältnis: 0.269 außerhalb der dokumentierten Abweichung [0.5, 0.8] (Soll [0, 0.25])
+✖ 7 Strukturverlust: kleinstes Einwuchsverhältnis: 0.269 außerhalb der dokumentierten Abweichung [0.5, 0.8] (Soll [0, 0.25])
+✖ 12 Lichtdurchlass: assert.ok(licht('buche', 28) < 5)
+   (je doppelt gezählt)
+$ cd simulation/wild && node --test
+ℹ tests 87   ℹ pass 87   ℹ fail 0
+```
+
+Kalibrierung: Lauf `--stand3 --stand4` mit dem erweiterten Werkzeug byte-gleich zur Repo-Datei (SHA-256 `d50e8bbb…`); zwei Läufe mit `--stand5` byte-gleich (SHA-256 `edfc000a…`, nicht im Repository).

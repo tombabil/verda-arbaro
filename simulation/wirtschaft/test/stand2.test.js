@@ -119,7 +119,7 @@ test('Marktzustand: Faktor aus dem Erzeugerpreisindex, zusätzlich zum Preisfakt
 });
 
 test('Erntekosten außerhalb der Leistungstafel: Schwachholz motormanuell statt Randwert, Starkholz kombiniertes Verfahren', () => {
-  // Stand 5: FVA-Sätze auf dem Kostenstand der Harvesterkosten (sa-fva-kostenstand); bis Stand 4 Rohwerte (55 bzw. 14 €/Fm).
+  // Stand 5: FVA-Sätze auf dem Kostenstand der Harvesterkosten (Stand 6: Kostenstand 2023 über die Kostenindizes); bis Stand 4 Rohwerte (55 bzw. 14 €/Fm).
   const mm = W.fvaSatz(z, 'erntekosten-fva-motormanuell-schwachholz');
   let alt = 0;
   for (const sv of [1.2, 0.77, 0.47, 0.31, 0.2, 0.13, 0.08, 0.03]) {
@@ -139,11 +139,11 @@ test('Zuschläge: Hang über der Gassengrenze und Rückeentfernung über 150 m v
   const b = { art: 'fichte', bhd: 30, stueckmasse: 0.5 };
   const eben = W.erntekostensatz(z, 'harvester', b, { hangneigung: 10 }).satz;
   const hang = W.erntekostensatz(z, 'harvester', b, { hangneigung: 33 }).satz;
-  // Stand 5: Differenz der auf den Kostenstand 2023 gebrachten FVA-Sätze (Kostenstand 2008 bzw. 2016); bis Stand 4 Rohwerte 21 − 15.
+  // Stand 5: Differenz der auf den Kostenstand 2023 gebrachten FVA-Sätze (Kostenstand 2008 bzw. 2016; Stand 6 über die Kostenindizes); bis Stand 4 Rohwerte 21 − 15.
   nah(hang - eben, W.fvaSatz(z, 've-fva-kosten-hangvollernter') - W.fvaSatz(z, 'erntekosten-fva-harvester-mittelblock'), 1e-9);
   const weit = W.erntekostensatz(z, 'harvester', b, { rueckeentfernung: 450 }).satz;
-  const a = z.eintrag('sa-erntekosten-zuschlaege').wert;
-  nah(weit / eben, 1 + W.rueckeanteil(z, 0.5) * a.rueckeanteil_mehr_je_100m * 3, 1e-9);
+  // Stand 6: Mehrkosten je 100 m nach Geländeklasse, eben aus der Kennzahl (4 %); bis Stand 5 pauschal 10 % (sa-erntekosten-zuschlaege).
+  nah(weit / eben, 1 + W.rueckeanteil(z, 0.5) * (z.wert('hk-rueck-forwarder-mehrkosten-je-100m-ebene') / 100) * 3, 1e-9);
   assert.equal(W.erntekostensatz(z, 'harvester', b, { rueckeentfernung: 100 }).satz, eben);
   const r = W.rueckeanteil(z, 0.5);
   assert.ok(r > 0.2 && r < 0.4);

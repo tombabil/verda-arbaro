@@ -266,13 +266,15 @@ export function volumen(art, d, h) {
 }
 
 /**
- * Relativer Lichtgenuss am Boden (%) nach T = exp(-c·G), c als grundflächengewichtetes Mittel der Arten;
- * unter Laubholz nicht unter der Restlicht-Untergrenze (koeffizienten.json → einwuchs.licht_untergrenze_prozent,
- * Stand 3, anteilig nach dem Laubholzanteil).
+ * Relativer Lichtgenuss am Boden (%) nach T = exp(-c·G), c als grundflächengewichtetes Mittel der Arten.
+ * Stand 3/4: unter Laubholz nicht unter der Restlicht-Untergrenze (koeffizienten.json →
+ * einwuchs.licht_untergrenze_prozent, anteilig nach dem Laubholzanteil). Stand 5: keine Untergrenze
+ * (licht_untergrenze_prozent null), nur die feste numerische Sicherung einwuchs.licht_sicherung_prozent für jede
+ * Mischung. Fehlt ein Feld, gilt 0.
  */
 export function bodenlicht(kon) {
   const c = mischC(kon.anteile);
-  return Math.max(lichtUntergrenze(kon.anteile), 100 * Math.exp(-c * kon.G));
+  return Math.max(lichtUntergrenze(kon.anteile), K.einwuchs.licht_sicherung_prozent ?? 0, 100 * Math.exp(-c * kon.G));
 }
 
 /** Restlicht-Untergrenze (%): Wert aus koeffizienten.json × Grundflächenanteil der Laubbaumarten (Stand 3; sonst 0). */

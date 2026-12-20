@@ -1,6 +1,6 @@
 # Fehlende Parameter des Wirtschaftsmoduls
 
-Stand: 20.12.2026 (Stand 5; Nachführung auf die Gegenprüfung der Modellwerte). Das Modul holt jede Zahl über ihre Kennung: zuerst aus dem Parametersatz
+Stand: 20.12.2026 (Stand 6; belegte Holzerntekosten). Das Modul holt jede Zahl über ihre Kennung: zuerst aus dem Parametersatz
 `simulation/parameter/thueringen.json`, sonst aus den Kennzahlen der Wissensbasis, Spielannahmen nur aus
 `annahmen.json`. Welche Kennung woher kam, steht nach jedem Lauf in `zahlen.protokoll` bzw. im Feld
 `verwendeteZahlen` des Jahresabschlusses.
@@ -19,8 +19,11 @@ vorgeschlagen (Block in Klammern):
 | `rvr-staerkeklasse-{1b, 2a, 3a, 3b, 5, 7}` | Stärkeklassengrenzen (1a, 2b, 4, 6 sind schon im Satz) | 5_ernte_erloes |
 | `ebm-sharma-kronenansatz-buche` | Kronenansatz, Ende des Laubholz-Stammholzes | Einzelbaummodell / Kern |
 | `wm-hf-gesamtkosten-sv-{0-13, 0-31, 0-47, 0-77, 1-2}`, `ve-hf-unternehmerzuschlag` | Harvesterkosten nach Stückmasse | 5_ernte_erloes |
-| `wm-hf-dienstleistungssatz-harvester-2023`, `wm-hf-lohnkosten-je-mas-2011`, `ve-hf-maschinenkosten-{harvester, forwarder}`, `ve-hf-leistung-{harvester, forwarder}-sv-*` | Preisanpassung der Harvestertafel, Rückeanteil, Kostenstand der FVA-Sätze (Stand 5) | 5_ernte_erloes |
-| Lohnkosten Tragschlepper 39,22 €/MAS (Stand 5; nur in der Anmerkung von `wm-hf-lohnkosten-je-mas-2011`, deshalb als `sa-hf-lohnkosten-tragschlepper` geführt) | Rückeanteil | eigene Kennzahl in der Wissensbasis anlegen, dann 5_ernte_erloes |
+| `wm-hf-dienstleistungssatz-harvester-2023`, `wm-hf-lohnkosten-je-mas-2011`, `ve-hf-maschinenkosten-{harvester, forwarder}`, `ve-hf-leistung-{harvester, forwarder}-sv-*` | Preisanpassung der Harvestertafel (Untergrenze), Rückeanteil | 5_ernte_erloes |
+| `hk-hf-lohnkosten-je-mas-tragschlepper-2011` (Stand 6; ersetzt `sa-hf-lohnkosten-tragschlepper`) | Rückeanteil | 5_ernte_erloes |
+| `hk-kostenindex-holzernte-{motormanuell-2004, koenigsbronner-2007, hangvollernter-2008, starkholz-hang-2012, mittelblock-2016}-2023` (Stand 6; ersetzt `sa-fva-kostenstand`) | Kostenstand 2023 der FVA-Sätze, mit Spanne | 5_ernte_erloes |
+| `hk-rueck-forwarder-mehrkosten-je-100m-ebene`, `hk-rueck-forwarder-mehrzeit-je-100m-steil-2007` (Stand 6) | Zuschlag Rückeentfernung (eben; Obergrenze steil) | 5_ernte_erloes |
+| `th-pferd-mittelblock-brieger` (Stand 6) | Obergrenze der Spanne Pferd | 5_ernte_erloes |
 | `erntekosten-fva-motormanuell-schwachholz`, `erntekosten-fva-koenigsbronner-harvester`, `ve-fva-kosten-hangvollernter`, `erntekosten-fva-harvester-mittelblock`, `erntekosten-fva-starkholz-hang-motormanuell`, `ve-fe-gassen-hangneigung-max` | Harvester außerhalb der Tafel, Hangzuschlag | 5_ernte_erloes |
 | `wm-gueteanteile-st-{fichte, kiefer, douglasie, laerche, buche, eiche, esche, pappel}` | Güteanteile je Stärkegruppe | 5_ernte_erloes (als Tabellenparameter) |
 | `holzpreisindex-*`, `pk-holzpreisindex-*` | Marktzustand (nur auf Verlangen) | 5_ernte_erloes |
@@ -37,6 +40,7 @@ Nur in den Prüfungen genutzt (Vergleichswerte, keine Rechengrößen): `wm-sorte
 `th-db1-staatswald-{2014–2017, 2022–2024}`, `tbn-*-privatwald-*-2024`, `tbn-reinertrag1-privatwald-{2020, 2022}`,
 `kpw-by-aufwand-*-2024-ohne-eigenlohn`, `pefc15-anteil-*-bwi3`, `pk-erntekosten-th-baggerharvester-stehend-2025`,
 `wm-mindestzopf-*`, `wm-rotfaeule-*`, `wm-buche-rotkernfrei-grosskronig` (Belege der Spielannahmen), `erntekosten-fva-harvester-mittelblock`, `erntekosten-fva-harvester-mit-vorruecken`,
+`hk-hf-systemkosten-{harvester, tragschlepper}-2011` (Stand 6),
 `alltag-svlfg-beitrag-beispiel-{1ha, 10ha, 50ha}`, `rn-kosten-grundsteuer-a-beispiel-10ha-thueringer-gebirge`,
 `wm-th-stammholzanteil-*-2013-2022`, `wm-th-pw-stammholzanteil-*-normaljahre`, `wm-bwi-th-nutzung-bhd-verteilung` (Einstellung und Prüfung der Stammholzausbeute),
 `wm-tbn-pw-*-erntekostenfrei-2024`, `wm-tbn-pw-gemischt-{stockverkauf, holzernte-osw, erloes-selbstwerber}-2024` (Stand 4).
@@ -61,11 +65,13 @@ Nur in den Prüfungen genutzt (Vergleichswerte, keine Rechengrößen): `wm-sorte
 | Preise Tanne, ALH, ALN; Rindenabzug Lärche | Ersatzarten | `sa-artzuordnung` |
 | Pflanzkosten Thüringen (Lücke 27 im Parametersatz) | sächsische Förder-Festbeträge | `sa-pflanzkosten-ersatz-sachsen` |
 | Kosten Bodenvorbereitung und Ausbringen der Saat | Thüringer Förderpauschalen | `sa-pauschale-als-kosten` |
-| Harvesterkosten nach Stückmasse, aktueller Preisstand (Thüringen, Deutschland) | Bayern 2011 × Verhältnis österreichischer Satz 2023 / Satz 2011 | `sa-harvester-preisanpassung` (ersetzt `sa-harvester-preisstand-2011`) |
-| Preisindex forstlicher Dienstleistungen bzw. Kostenindex 2004–2023 (Tarif TV-Forst, Lohnkosten) | nicht gefunden; FVA-Sätze mit der mittleren Jahressteigerung der Harvester-Preisanpassung auf 2023 gebracht (2004: ×1,166) | `sa-fva-kostenstand` (Stand 5) |
-| Heutige motormanuelle Unternehmersätze (Thüringen) | FVA-Sätze mit Kostenstand 2004, umgerechnet | `sa-fva-kostenstand` |
-| Kosten motormanueller Schwachholzernte nach Stückmasse | fester Satz 64,12 €/Fm (FVA 55 €/Fm, Kostenstand 2004, umgerechnet) | `sa-harvester-geltungsbereich`, `sa-fva-kostenstand` |
-| Forwarderleistung nach Rückeentfernung | +10 % Rückekosten je 100 m über 150 m | `sa-erntekosten-zuschlaege` |
+| Harvesterkosten nach Stückmasse, aktueller Preisstand (Thüringen, Deutschland); Kostenindex 2011 → 2023 der vollmechanisierten Ernte | Bayern 2011 × Faktor zwischen Marktbeleg (österreichischer Satz 2023 / Satz 2011, 1,10) und Index bei gleicher Leistung (1,32, nur Eintragstext); Mitte 1,21 | `sa-harvester-preisanpassung` (Stand 6: Obergrenze) |
+| Heutige motormanuelle Unternehmersätze (Thüringen) | FVA-Sätze mit Kostenstand 2004 × Kostenindex 1,52 (Kennzahl, Schätzung) | – (Stand 6: `sa-fva-kostenstand` entfallen) |
+| Kosten motormanueller Schwachholzernte nach Stückmasse | fester Satz 83,60 €/Fm (FVA 55 €/Fm, Kostenstand 2004, × 1,52) | `sa-harvester-geltungsbereich` |
+| Forwarderleistung nach Rückeentfernung am Hang; Hangneigungsklassen | eben 4 % je 100 m belegt; befahrbarer Hang 10 %, steil 20 % nach Eintragstext; Klassengrenzen 10 / 20 % eigene Wahl | `sa-erntekosten-zuschlaege` |
+| Pferdeverfahren auf Kostenstand 2023 | 39 €/Efm nach Eintragstext (36 € von 2022 fortgeschrieben, ohne Herleitung) | `sa-pferd-kostenstand` (Stand 6) |
+| Kostenindex 2023 → 2025 für Gebirgsharvester | nicht vorhanden; Satz bleibt auf Kostenstand 2025 | – |
+| Kostenindex für Kultur-, Schutz-, Wege- und Fixkosten | nicht vorhanden; Sätze mit dem Stand ihrer Quelle (README, „Kostenstand je Größe“) | – |
 | Anteil Stellvertreter-Fehler bei anderen Klassenbreiten | gemessen nur für 1 cm / 1 m | `sa-stellvertreter-hieb` |
 | Kosten Seilkran, Gebirgsharvester, Pferd nach Stückmasse | feste Sätze | – |
 | Durchmessergrenze Schwachholz motormanuell | 20 cm | `sa-motormanuell-schwachholz-bhd` |
