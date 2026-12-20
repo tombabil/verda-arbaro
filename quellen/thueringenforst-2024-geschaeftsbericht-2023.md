@@ -23,6 +23,9 @@ Jahresbericht der Landesforstanstalt für 2023. Für das Ereignismodul zählen d
 - Der Schaden verlagerte sich zunehmend in die fichtenreichen Höhenlagen; das Tief- und Hügelland hatte der Käfer in den Vorjahren schon weitgehend fichtenfrei gemacht (PDF-S. 3).
 - Schadfläche Ende 2023 rund 110.963 ha, davon 43.244 ha im Landeswald (PDF-S. 6).
 
+- Ergänzt 20.12.2026: Vereinbarung mit dem Umweltministerium über Nutzungsverzicht auf rund 46 ha, Entschädigung 479.000 Euro; 2023 27 Volierenvögel und 50 schwedische Wildfang-Hennen ausgewildert; Vorbereitung des Luchsprojekts (PDF-S. 15).
+- Die Landeserstattung für den Nutzungsausfall auf rund 1.000 ha im Possen und die Verwaltungskosten aller stillgelegten Waldflächen außerhalb des Nationalparks ist bis 2025 befristet (PDF-S. 13).
+
 ## Grenzen
 
 Seitenangaben beziehen sich auf die PDF-Seiten. Rundungen und Stichtage wechseln von Bericht zu Bericht; Folgeberichte nennen für dasselbe Jahr teils andere Werte (spätere Nachmeldungen). Im Bericht ist keine Lizenz und kein Urheberrechtsvermerk zu finden; Lizenz deshalb „unbekannt“, Übernahme nur als Zusammenfassung mit einzelnen Jahreswerten.

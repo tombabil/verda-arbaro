@@ -1,0 +1,69 @@
+---
+titel: Luchs in Thüringen – Bestand und Wiederansiedlungsprojekt „Luchs Thüringen“
+thema: arten
+status: umstritten
+stand: 2026-12-20
+geltung: Thüringen
+quellen: [tlt-2022-drs-7-6103-luchs, tlt-2024-drs-7-9668-luchs, tmuen-2024-lage-der-natur-thueringen, wwf-2026-luchse-thueringen, bund-th-2026-pm-luchsweibchen, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023]
+---
+
+# Luchs in Thüringen
+
+Zum Thema Wolf und zum Zusammenspiel der großen Beutegreifer mit der Jagd siehe `../wild-jagd/wolf-und-luchs-thueringen.md`. Dieser Eintrag behandelt nur die Wiederansiedlung des Luchses.
+
+## Kurzfassung
+
+Vor dem Projekt lebten in Thüringen nur wenige Luchse. Im Monitoringjahr 2020/21 waren es acht territoriale Tiere im Südharz und im Eichsfeld. Dazu kam eine einzelne Luchsin weiter östlich [tlt-2022-drs-7-6103-luchs, S. 1]. Das Projekt „Luchs Thüringen“ soll von 2024 bis 2027 bis zu 20 Luchse im Thüringer Wald freilassen. Ziel ist ein Bindeglied zwischen Harz und Bayerischem Wald [tlt-2024-drs-7-9668-luchs, S. 2; tmuen-2024-lage-der-natur-thueringen, S. 61]. Bis August 2026 wurden neun Luchse ausgewildert. Im Oktober 2026 meldeten die Träger erstmals Nachwuchs von Projekttieren [wwf-2026-luchse-thueringen; bund-th-2026-pm-luchsweibchen]. Es ist die einzige aktive Wiederansiedlung einer großen Säugetierart in Thüringen. Sie ist das deutlichste Beispiel für Rewilding im engeren Sinn.
+
+## Grundlagen
+
+**Ausgangslage.**
+- Ein Luchs wurde illegal erschossen [tlt-2022-drs-7-6103-luchs, S. 1].
+- Ein Populationsmodell erwartet, dass sich die Vorkommen ohne Ansiedlung binnen 25 Jahren nicht vernetzen [tlt-2022-drs-7-6103-luchs, S. 2].
+- Mit bis zu 20 angesiedelten Tieren erwarten die Modellrechnungen nach 25 Jahren eine dauerhafte Besiedlung [tlt-2024-drs-7-9668-luchs, S. 2].
+
+**Projekt.**
+- Förderung über die Landesrichtlinie Entwicklung von Natur und Landschaft (ENL) mit ELER-Mitteln: 2,83 Mio. €, Laufzeit 2023–2027 [tmuen-2024-lage-der-natur-thueringen, S. 61].
+- Partner laut Lagebericht: WWF, Wildtierland Hainich, ThüringenForst, BUND Thüringen, eine rumänische Partnerorganisation, die rumänische Staatsforstverwaltung und die Universität Göttingen [tmuen-2024-lage-der-natur-thueringen, S. 61]. Der WWF nennt inzwischen zehn Partner [wwf-2026-luchse-thueringen]. Der BUND zählt auch den Landesjagdverband und das Biosphärenreservat dazu [bund-th-2026-pm-luchsweibchen].
+- Herkunft der Tiere:
+  - Geplant war etwa je zur Hälfte aus Wildfängen in Rumänien und aus Zoos [tmuen-2024-lage-der-natur-thueringen, S. 61].
+  - Die jüngsten Tiere stammen aus der europäischen Zoo-Erhaltungszucht. Sie verbrachten rund sechs Monate im Gehege [bund-th-2026-pm-luchsweibchen].
+  - Die Landesforstanstalt hat dafür 2022 das Luchsgehege in Hütscheroda erweitert [thueringenforst-2023-geschaeftsbericht-2022, PDF-S. 11; thueringenforst-2024-geschaeftsbericht-2023, PDF-S. 15].
+- Monitoring:
+  - GPS-Halsbänder, Fotofallen, Genetik [tlt-2024-drs-7-9668-luchs, S. 2]
+  - Halsbänder etwa ein Jahr lang [wwf-2026-luchse-thueringen]
+
+## Zahlen
+
+| Größe | Wert | Stand | Fundstelle | Güte |
+|---|---|---|---|---|
+| Territoriale Luchse vor Projektbeginn | 8 (+1 Einzeltier) | 2020/21 | [tlt-2022-drs-7-6103-luchs, S. 1] | amtlich |
+| sichere Nachweise (C1), Jan.–Jul. 2022 | 44 | 2022 | [tlt-2022-drs-7-6103-luchs, S. 2] | amtlich |
+| Ziel Auswilderung | bis zu 20 Tiere bis 2027 | Plan | [tmuen-2024-lage-der-natur-thueringen, S. 61] | amtlich |
+| Fördersumme | 2,83 Mio. € | 2023–2027 | [tmuen-2024-lage-der-natur-thueringen, S. 61] | amtlich |
+| ausgewildert | 9 | 13.08.2026 | [wwf-2026-luchse-thueringen; bund-th-2026-pm-luchsweibchen] | Eigenangabe |
+| bekannte Verluste | 1 Projekttier (Bahn, 09/2025) | 2026 | [wwf-2026-luchse-thueringen] | Eigenangabe |
+| Zustimmung in Umfrage | 87 % | ohne Jahr | [wwf-2026-luchse-thueringen] | Eigenangabe, Methode unbekannt |
+
+## Streitpunkte
+
+- Die Zahl der derzeit selbstständig lebenden Luchse ist nicht amtlich veröffentlicht. Eine Meldung vom April 2026 („mindestens acht“) wurde nicht gelesen.
+- Wirkungen auf Reh- und Muffelwild und auf die Jagdstrecke sind nicht untersucht. Siehe den Eintrag zu Wolf und Luchs.
+- Die Herkunft der Tiere hat sich gegenüber dem Plan offenbar zu Zoo-Tieren verschoben. Belegt sind nur die Herkünfte der zuletzt freigelassenen Tiere.
+
+## Bedeutung für Waldbesitzer
+
+- Der Luchs ist streng geschützt. Ihn zu töten ist strafbar [tlt-2024-drs-7-9668-luchs, S. 2].
+- Waldbesitzer haben keine Pflichten, solange keine Baue oder Würfe betroffen sind (eigene Einordnung).
+- Ob der Luchs den Verbiss mindert, ist für Thüringen nicht belegt.
+
+## Bedeutung für die Simulation
+
+- Möglich ist ein Ereignis „Luchs im Revier“ mit niedriger Eintrittswahrscheinlichkeit im Thüringer Wald.
+- Die Wirkung auf den Rehwildbestand bleibt eine Annahme und ist als solche zu kennzeichnen.
+
+## Offene Fragen
+
+- Amtlicher Monitoringbericht 2025/26 mit Zahl der Tiere und Reproduktion.
+- Raumnutzung und Beutespektrum der Projekttiere, aus den Veröffentlichungen der Universität Göttingen.
+- Wie geht es nach 2027 weiter, und wie wird das Projekt finanziert?
