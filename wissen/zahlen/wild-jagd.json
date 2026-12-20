@@ -172,12 +172,12 @@
     "groesse": "Mindestgröße Eigenjagdbezirk Thüringen",
     "wert": 75,
     "einheit": "ha",
-    "bezugsjahr": 2025,
+    "bezugsjahr": 2026,
     "geltung": "Thüringen",
     "quelle": "thjg-2025",
-    "fundstelle": "§ 8 Abs. 1 ThJG",
+    "fundstelle": "§ 8 Abs. 1 Satz 1 ThJG",
     "status": "belegt",
-    "anmerkung": "eigene Landesregel. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
+    "anmerkung": "eigene Landesregel; das Merkmal „zusammenhängend“ und die Nutzbarkeit stehen in § 7 Abs. 1 BJagdG, § 8 ThJG nennt nur die Größe; am Gesetzeswortlaut geprüft (amtliche Gesamtausgabe, Stand: zuletzt geändert durch Art. 3 G v. 30.12.2025, GVBl. 2026 S. 19, 20; Prüfung 20.12.2026)"
   },
   {
     "id": "jagd-eigenjagd-mindestgroesse-by-hochgebirge",
@@ -236,12 +236,12 @@
     "groesse": "Mindestgröße gemeinschaftlicher Jagdbezirk Thüringen",
     "wert": 250,
     "einheit": "ha",
-    "bezugsjahr": 2025,
+    "bezugsjahr": 2026,
     "geltung": "Thüringen",
     "quelle": "thjg-2025",
-    "fundstelle": "§ 10 ThJG",
+    "fundstelle": "§ 10 Abs. 1 Satz 1 ThJG",
     "status": "belegt",
-    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
+    "anmerkung": "befriedete Bezirke zählen mit (§ 10 Abs. 1 Satz 2); Unterschreitung durch Abrundung in begründeten Ausnahmefällen bis 20 % (§ 4 Abs. 1 Satz 4); am Gesetzeswortlaut geprüft (amtliche Gesamtausgabe, Stand: zuletzt geändert durch Art. 3 G v. 30.12.2025, GVBl. 2026 S. 19, 20; Prüfung 20.12.2026)"
   },
   {
     "id": "jagd-pacht-hoechstflaeche",
@@ -253,7 +253,7 @@
     "quelle": "bjagdg-2026",
     "fundstelle": "§ 11 Abs. 3 BJagdG",
     "status": "belegt",
-    "anmerkung": "entgeltliche Jagderlaubnisse werden angerechnet; ThJG § 16 gleichlautend"
+    "anmerkung": "entgeltliche Jagderlaubnisse werden angerechnet; § 16 Abs. 1 ThJG gleichlautend (am Gesetzeswortlaut geprüft 20.12.2026; dort für Mitpächter Anrechnung Bezirksfläche geteilt durch Zahl der Mitpächter, § 16 Abs. 2)"
   },
   {
     "id": "jagd-pacht-mindestdauer-bund",
@@ -272,12 +272,12 @@
     "groesse": "Mindestpachtdauer Jagdpacht (Soll)",
     "wert": 9,
     "einheit": "Jahre",
-    "bezugsjahr": 2025,
+    "bezugsjahr": 2026,
     "geltung": "Thüringen",
     "quelle": "thjg-2025",
-    "fundstelle": "§ 14 Abs. 2 ThJG",
+    "fundstelle": "§ 14 Abs. 2 Satz 1 ThJG",
     "status": "belegt",
-    "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
+    "anmerkung": "Soll-Vorschrift; kürzere Pachtzeit ausnahmsweise mit Zulassung der unteren Jagdbehörde (Teilverpachtung an Nachbarn, Aufnahme eines Mitpächters, besondere Gründe, § 14 Abs. 2 Satz 2); am Gesetzeswortlaut geprüft (amtliche Gesamtausgabe, Stand: zuletzt geändert durch Art. 3 G v. 30.12.2025, GVBl. 2026 S. 19, 20; Prüfung 20.12.2026)"
   },
   {
     "id": "jagd-pacht-mindestdauer-he",
@@ -323,12 +323,12 @@
     "groesse": "Höchstzahl Pächter je Jagdbezirk bis 250 ha",
     "wert": 2,
     "einheit": "Personen",
-    "bezugsjahr": 2025,
+    "bezugsjahr": 2026,
     "geltung": "Thüringen",
     "quelle": "thjg-2025",
-    "fundstelle": "§ 15 ThJG",
+    "fundstelle": "§ 15 Abs. 1 ThJG",
     "status": "belegt",
-    "anmerkung": "je weitere angefangene 150 ha eine Person mehr"
+    "anmerkung": "je weitere angefangene 150 ha eine Person mehr; gilt entsprechend für verantwortliche Personen (§ 7 Abs. 2 Satz 2) und angestellte Jäger (§ 12 Abs. 2); am Gesetzeswortlaut geprüft (amtliche Gesamtausgabe, Stand: zuletzt geändert durch Art. 3 G v. 30.12.2025, GVBl. 2026 S. 19, 20; Prüfung 20.12.2026)"
   },
   {
     "id": "jagd-zuwachsrate-rot-th",
@@ -503,12 +503,12 @@
     "groesse": "Laufzeit eines Abschussplans",
     "wert": 3,
     "einheit": "Jagdjahre",
-    "bezugsjahr": 2025,
+    "bezugsjahr": 2026,
     "geltung": "Thüringen",
     "quelle": "thjg-2025",
-    "fundstelle": "§ 32 Abs. 1 ThJG; § 11 Abs. 2 ThJGAVO",
+    "fundstelle": "§ 32 Abs. 1 Satz 2 ThJG; § 11 Abs. 2 ThJGAVO",
     "status": "belegt",
-    "anmerkung": "in der Regel; jährlich ein Drittel, ±30 % je Jahr (§ 12 Abs. 1 ThJGAVO)"
+    "anmerkung": "in der Regel; getrennt nach Wildart, Geschlecht und Altersklassen; jährlich ein Drittel, ±30 % je Jahr (§ 12 Abs. 1 ThJGAVO, nicht am aktuellen Wortlaut geprüft); Gesetzesteil am Gesetzeswortlaut geprüft (amtliche Gesamtausgabe, Stand: zuletzt geändert durch Art. 3 G v. 30.12.2025, GVBl. 2026 S. 19, 20; Prüfung 20.12.2026)"
   },
   {
     "id": "jagd-abschussplan-jahresabweichung-th",
@@ -884,12 +884,12 @@
     "groesse": "Höchstgröße gezäunter Forstkulturen für behördliche Abschussanordnung eingewechselten Wildes",
     "wert": 10,
     "einheit": "ha",
-    "bezugsjahr": 2025,
+    "bezugsjahr": 2026,
     "geltung": "Thüringen",
     "quelle": "thjg-2025",
     "fundstelle": "§ 44 ThJG",
     "status": "belegt",
-    "anmerkung": "nur Flächen mit üblichen Schutzvorrichtungen; Anordnung auf Antrag des Eigentümers oder Nutzungsberechtigten. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
+    "anmerkung": "nur Forstkulturen und Verjüngungsflächen mit üblichen Schutzvorrichtungen (§ 32 Abs. 2 BJagdG); Anordnung auf Antrag des Eigentümers oder Nutzungsberechtigten, Erlegung eingewechselten Wildes unabhängig von Schonzeiten binnen Frist; Mitteilung an den Jagdbeirat; am Gesetzeswortlaut geprüft (amtliche Gesamtausgabe, Stand: zuletzt geändert durch Art. 3 G v. 30.12.2025, GVBl. 2026 S. 19, 20; Prüfung 20.12.2026)"
   },
   {
     "id": "jagd-wildschaden-anmeldefrist",
@@ -902,6 +902,150 @@
     "fundstelle": "§ 34 Satz 1 BJagdG",
     "status": "belegt",
     "anmerkung": "Forstflächen: Sammelanmeldung zum 1. Mai und 1. Oktober zulässig"
+  },
+  {
+    "id": "jagd-thjg-bussgeld-max-th",
+    "groesse": "Höchstbetrag der Geldbuße für Ordnungswidrigkeiten nach dem Thüringer Jagdgesetz",
+    "wert": 5000,
+    "einheit": "EUR (Höchstbetrag)",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjg-2025",
+    "fundstelle": "§ 56 Abs. 1 ThJG",
+    "status": "belegt",
+    "anmerkung": "u. a. Verstöße gegen sachliche Verbote (§ 29), Nichterfüllung des Schalenwild-Abschussplans, Streckenliste, Wildfolge, Jagdhunde; zusätzlich Jagdverbot 1 bis 6 Monate möglich (§ 57 Abs. 1) und Einziehung (§ 58); zuständig untere Jagdbehörde (§ 56 Abs. 2); am Gesetzeswortlaut geprüft (amtliche Gesamtausgabe, Stand: zuletzt geändert durch Art. 3 G v. 30.12.2025, GVBl. 2026 S. 19, 20; Prüfung 20.12.2026)"
+  },
+  {
+    "id": "jagd-verbot-jagdausuebung-max-th",
+    "groesse": "Höchstdauer des Verbots der Jagdausübung neben einer Geldbuße",
+    "wert": 6,
+    "einheit": "Monate",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjg-2025",
+    "fundstelle": "§ 57 Abs. 1 ThJG",
+    "status": "belegt",
+    "anmerkung": "Mindestdauer 1 Monat; nur bei grober oder beharrlicher Pflichtverletzung; am Gesetzeswortlaut geprüft (amtliche Gesamtausgabe, Stand: zuletzt geändert durch Art. 3 G v. 30.12.2025, GVBl. 2026 S. 19, 20; Prüfung 20.12.2026)"
+  },
+  {
+    "id": "jagd-gesellschaftsjagd-schwelle-th",
+    "groesse": "Teilnehmerzahl, ab der eine Jagd als Gesellschaftsjagd gilt",
+    "wert": 5,
+    "einheit": "Jagdausübende (mindestens)",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjg-2025",
+    "fundstelle": "§ 30 Abs. 1 ThJG",
+    "status": "belegt",
+    "anmerkung": "Gesetz: „mehr als vier Jagdausübende“; am Gesetzeswortlaut geprüft (amtliche Gesamtausgabe, Stand: zuletzt geändert durch Art. 3 G v. 30.12.2025, GVBl. 2026 S. 19, 20; Prüfung 20.12.2026)"
+  },
+  {
+    "id": "jagd-schiessnachweis-alter-max-th",
+    "groesse": "Höchstalter des Schießnachweises für Bewegungsjagden",
+    "wert": 1,
+    "einheit": "Jahre",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjg-2025",
+    "fundstelle": "§ 29 Abs. 2 ThJG",
+    "status": "belegt",
+    "anmerkung": "für jeden mit Langwaffe Teilnehmenden an Gesellschaftsjagden, zu denen Wild gezielt in Bewegung gebracht wird; Bestätigung einer Schießstätte über Übungsschießen auf bewegliche Ziele; am Gesetzeswortlaut geprüft (amtliche Gesamtausgabe, Stand: zuletzt geändert durch Art. 3 G v. 30.12.2025, GVBl. 2026 S. 19, 20; Prüfung 20.12.2026)"
+  },
+  {
+    "id": "jagd-streckenliste-abgabefrist-th",
+    "groesse": "Frist zur Einreichung der Streckenliste nach Quartalsende",
+    "wert": 7,
+    "einheit": "Tage",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjg-2025",
+    "fundstelle": "§ 32 Abs. 4 Satz 2 ThJG",
+    "status": "belegt",
+    "anmerkung": "„spätestens eine Woche nach Quartalsende“; am Gesetzeswortlaut geprüft (amtliche Gesamtausgabe, Stand: zuletzt geändert durch Art. 3 G v. 30.12.2025, GVBl. 2026 S. 19, 20; Prüfung 20.12.2026)"
+  },
+  {
+    "id": "jagd-wildschaden-klagefrist-th",
+    "groesse": "Notfrist für die Klage gegen den Wildschaden-Vorbescheid der Gemeinde",
+    "wert": 14,
+    "einheit": "Tage",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjg-2025",
+    "fundstelle": "§ 48a Abs. 1 ThJG",
+    "status": "belegt",
+    "anmerkung": "zwei Wochen ab Zustellung; Amtsgericht am Sitz der Gemeinde; am Gesetzeswortlaut geprüft (amtliche Gesamtausgabe, Stand: zuletzt geändert durch Art. 3 G v. 30.12.2025, GVBl. 2026 S. 19, 20; Prüfung 20.12.2026)"
+  },
+  {
+    "id": "jagd-schadensschaetzer-landkreis-min-th",
+    "groesse": "Mindestzahl bestellter Wildschadensschätzer je Landkreis",
+    "wert": 5,
+    "einheit": "Personen",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjg-2025",
+    "fundstelle": "§ 47 Abs. 1 Satz 1 ThJG",
+    "status": "belegt",
+    "anmerkung": "kreisfreie Städte mindestens 2; Bestellung auf 5 Jahre; Wildschaden im Wald schätzt ein von der unteren Jagdbehörde bestimmter Forstsachverständiger (§ 47 Abs. 2); am Gesetzeswortlaut geprüft (amtliche Gesamtausgabe, Stand: zuletzt geändert durch Art. 3 G v. 30.12.2025, GVBl. 2026 S. 19, 20; Prüfung 20.12.2026)"
+  },
+  {
+    "id": "jagd-ueberjagen-anzeigefrist-th",
+    "groesse": "Frist für die Anzeige einer Jagd mit überjagenden Hunden an die Nachbarn",
+    "wert": 7,
+    "einheit": "Tage vor Beginn",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjg-2025",
+    "fundstelle": "§ 39 Abs. 3 Satz 1 ThJG",
+    "status": "belegt",
+    "anmerkung": "schriftlich oder elektronisch; dann ist Überjagen zu dulden; am Gesetzeswortlaut geprüft (amtliche Gesamtausgabe, Stand: zuletzt geändert durch Art. 3 G v. 30.12.2025, GVBl. 2026 S. 19, 20; Prüfung 20.12.2026)"
+  },
+  {
+    "id": "jagd-ueberjagen-anzahl-je-jagdjahr-th",
+    "groesse": "Zahl der duldungspflichtigen angezeigten Jagden mit Überjagen je Jagdjahr",
+    "wert": 2,
+    "einheit": "Jagden",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjg-2025",
+    "fundstelle": "§ 39 Abs. 3 Satz 3 ThJG",
+    "status": "belegt",
+    "anmerkung": "vorbehaltlich anderer Vereinbarung; fällt eine Jagd aus, kann eine weitere angezeigt werden (Satz 4); am Gesetzeswortlaut geprüft (amtliche Gesamtausgabe, Stand: zuletzt geändert durch Art. 3 G v. 30.12.2025, GVBl. 2026 S. 19, 20; Prüfung 20.12.2026)"
+  },
+  {
+    "id": "jagd-wildernde-katze-abstand-th",
+    "groesse": "Mindestabstand zum nächsten bewohnten Gebäude, ab dem eine Katze als wildernd gilt",
+    "wert": 200,
+    "einheit": "m",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjg-2025",
+    "fundstelle": "§ 42 Abs. 1 Satz 6 ThJG",
+    "status": "belegt",
+    "anmerkung": "nur wenn dem Wild nachstellend angetroffen; nicht für in Fallen gefangene Katzen (Satz 4); Tötung nur, wenn mildere Maßnahmen nicht erfolgversprechend sind (Satz 2); am Gesetzeswortlaut geprüft (amtliche Gesamtausgabe, Stand: zuletzt geändert durch Art. 3 G v. 30.12.2025, GVBl. 2026 S. 19, 20; Prüfung 20.12.2026)"
+  },
+  {
+    "id": "jagd-angliederungsgenossenschaft-schwelle-th",
+    "groesse": "Zahl der Eigentümer angegliederter Grundstücke, ab der eine Angliederungsgenossenschaft entsteht",
+    "wert": 6,
+    "einheit": "Eigentümer (mindestens)",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjg-2025",
+    "fundstelle": "§ 11 Abs. 7 Satz 1 ThJG",
+    "status": "belegt",
+    "anmerkung": "Gesetz: „mehr als fünf Personen“; am Gesetzeswortlaut geprüft (amtliche Gesamtausgabe, Stand: zuletzt geändert durch Art. 3 G v. 30.12.2025, GVBl. 2026 S. 19, 20; Prüfung 20.12.2026)"
+  },
+  {
+    "id": "jagd-schalldaempfer-e100-min-th",
+    "groesse": "Mindest-Auftreffenergie auf 100 m, ab der Schalldämpfer bei der Jagd zulässig sind",
+    "wert": 1000,
+    "einheit": "J",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjg-2025",
+    "fundstelle": "§ 29 Abs. 3 Nr. 4 ThJG",
+    "status": "belegt",
+    "anmerkung": "Büchsenpatronen mit E100 über 1000 Joule; Waffenrecht bleibt unberührt; am Gesetzeswortlaut geprüft (amtliche Gesamtausgabe, Stand: zuletzt geändert durch Art. 3 G v. 30.12.2025, GVBl. 2026 S. 19, 20; Prüfung 20.12.2026)"
   },
   {
     "id": "jagd-wolf-territorien-th-2024",

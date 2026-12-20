@@ -4,14 +4,14 @@ thema: betrieb
 status: belegt
 stand: 2026-12-20
 geltung: Bundesrecht (BGB, AO, GewStG, ErbStG, EStG); Thüringen (ThürWaldG, ThürStiftG, Beispiele)
-quellen: [bgb-2026, ao-2026, gewstg-2026, erbstg-2026, estg-2026, estdv-2026, thuerwaldg-2026-amtlich, thuerstiftg-2023-abdruck, harnischfeger-2021-waldgenossenschaft-trusen, tlt-2023-drs-7-8424-waldinteressentengemeinschaft, tlt-2025-drs-8-411-wildnisziele, thueringenforst-2015-mi-waldbesitz, kirchen-th-2019-zuschrift-6-3270, ekm-2014-waldkonzept, tls-2017-agrarstruktur-betriebe-wald-2016, klosterkammer-2021-flyer-klosterforsten, klosterkammer-2019-jahresbericht-2018, naturstiftung-david-2026-jahresbericht-2025, feil-2019-privatwaldeigentuemer]
+quellen: [bgb-2026, ao-2026, gewstg-2026, erbstg-2026, estg-2026, estdv-2026, thuerwaldg-2026-amtlich, thuerstiftg-2024, harnischfeger-2021-waldgenossenschaft-trusen, tlt-2023-drs-7-8424-waldinteressentengemeinschaft, tlt-2025-drs-8-411-wildnisziele, thueringenforst-2015-mi-waldbesitz, kirchen-th-2019-zuschrift-6-3270, ekm-2014-waldkonzept, tls-2017-agrarstruktur-betriebe-wald-2016, klosterkammer-2021-flyer-klosterforsten, klosterkammer-2019-jahresbericht-2018, naturstiftung-david-2026-jahresbericht-2025, feil-2019-privatwaldeigentuemer]
 ---
 
 # Rechtsformen und Eigentümer – Hinweise
 
 ## Kurzfassung
 
-Dieser Eintrag ordnet nur ein; er ist **keine Rechts- oder Steuerberatung**. Die meisten Waldbesitzer sind Einzelpersonen oder Erbengemeinschaften – 46 % der Privatwaldeigentümer sind Miteigentümer [feil-2019-privatwaldeigentuemer, Frage 8.11]. Größere Betriebe gehören Familien (oft als Personengesellschaft oder Familienstiftung), Kommunen, Kirchen oder Stiftungen. Steuerlich entscheidet die Rechtsform über Gewerbesteuer und Erbschaftsteuer: Eine GmbH ist stets gewerbesteuerpflichtig, auch wenn sie nur Wald bewirtschaftet [gewstg-2026, § 2 Abs. 2]; eine rechtsfähige Stiftung mit Forstbetrieb nicht [gewstg-2026, § 2 Abs. 3]. Eine Familienstiftung zahlt alle 30 Jahre Erbersatzsteuer [erbstg-2026, § 1 Abs. 1 Nr. 4, § 9 Abs. 1 Nr. 4]. In Thüringen ist das Landesverwaltungsamt Stiftungsaufsicht [thuerstiftg-2023-abdruck, § 4 Abs. 1].
+Dieser Eintrag ordnet nur ein; er ist **keine Rechts- oder Steuerberatung**. Die meisten Waldbesitzer sind Einzelpersonen oder Erbengemeinschaften – 46 % der Privatwaldeigentümer sind Miteigentümer [feil-2019-privatwaldeigentuemer, Frage 8.11]. Größere Betriebe gehören Familien (oft als Personengesellschaft oder Familienstiftung), Kommunen, Kirchen oder Stiftungen. Steuerlich entscheidet die Rechtsform über Gewerbesteuer und Erbschaftsteuer: Eine GmbH ist stets gewerbesteuerpflichtig, auch wenn sie nur Wald bewirtschaftet [gewstg-2026, § 2 Abs. 2]; eine rechtsfähige Stiftung mit Forstbetrieb nicht [gewstg-2026, § 2 Abs. 3]. Eine Familienstiftung zahlt alle 30 Jahre Erbersatzsteuer [erbstg-2026, § 1 Abs. 1 Nr. 4, § 9 Abs. 1 Nr. 4]. In Thüringen erkennt das Innenministerium Stiftungen an, das Landesverwaltungsamt führt die Aufsicht [thuerstiftg-2024, § 4 Abs. 1].
 
 ## Grundlagen
 
@@ -30,7 +30,18 @@ Dieser Eintrag ordnet nur ein; er ist **keine Rechts- oder Steuerberatung**. Die
 **Stiftung.** Eine Stiftung ist eine mitgliederlose juristische Person mit Vermögen zur dauernden Erfüllung eines Zwecks; ihr Grundstockvermögen ist ungeschmälert zu erhalten, der Zweck wird aus den Erträgen erfüllt [bgb-2026, §§ 80, 83c]. Wald passt dazu, weil er Vermögen und laufenden Ertrag verbindet. Wichtige Unterscheidungen:
 - *Gemeinnützige Stiftung* (etwa Naturschutz, [ao-2026, § 52 Abs. 2 Nr. 8]): Ein Forstbetrieb, der über Vermögensverwaltung hinausgeht, ist ein wirtschaftlicher Geschäftsbetrieb oder – wenn er dem Zweck dient – ein Zweckbetrieb [ao-2026, §§ 14, 65]. Wie Eigenbewirtschaftung von Wald hier einzuordnen ist, wurde nicht im Verwaltungserlass belegt.
 - *Familienstiftung:* nicht gemeinnützig, wenn der begünstigte Kreis abgeschlossen ist [ao-2026, § 52 Abs. 1]; Erbersatzsteuer alle 30 Jahre [erbstg-2026, § 1 Abs. 1 Nr. 4].
-- *Thüringer Aufsicht:* Anerkennung durch das Innenministerium, Rechtsaufsicht durch das Landesverwaltungsamt; Jahresbericht binnen sechs Monaten erstellen, binnen neun Monaten vorlegen; für steuerbegünstigte Stiftungen keine Verwaltungsgebühren; kirchliche Stiftungen unter Kirchenaufsicht [thuerstiftg-2023-abdruck, §§ 4, 8, 12, 16].
+- *Thüringer Aufsicht:* Anerkennung durch das Innenministerium, Rechtsaufsicht durch das Landesverwaltungsamt; für steuerbegünstigte Stiftungen keine Verwaltungsgebühren [thuerstiftg-2024, § 4]; kirchliche Stiftungen stehen unter Kirchenaufsicht, wenn die Kirche gleichwertige Regeln hat [thuerstiftg-2024, § 16 Abs. 2].
+
+**Stiftungsrecht für die Einstiegsstufe „Stiftungsbesitz“ (Darstellung des Gesetzesinhalts, am Wortlaut geprüft 20.12.2026).** Bundesrecht: BGB in der seit 1.7.2023 geltenden Fassung; Landesrecht: ThürStiftG, Stand zuletzt geändert durch Art. 46 G v. 2.7.2024.
+
+- *Entstehung und Anerkennung.* Eine Stiftung entsteht durch Stiftungsgeschäft und Anerkennung der zuständigen Behörde des Sitzlandes [bgb-2026, § 80 Abs. 2]. Sie ist anzuerkennen, wenn das Stiftungsgeschäft den gesetzlichen Anforderungen genügt und die dauernde und nachhaltige Erfüllung des Zwecks gesichert erscheint, außer sie gefährdet das Gemeinwohl; eine Verbrauchsstiftung muss auf mindestens zehn Jahre angelegt sein [bgb-2026, § 82]. In Thüringen entscheidet das Innenministerium schriftlich; nach sechs Monaten ohne Entscheidung kann der Stifter eine Begründung verlangen; die Anerkennung ergeht ohne Auflagen oder Bedingungen [thuerstiftg-2024, §§ 4 Abs. 1, 7].
+- *Vermögenserhalt.* Bei einer Stiftung auf unbestimmte Zeit besteht das Vermögen aus Grundstockvermögen (gewidmetes Vermögen, Zustiftungen, von der Stiftung dazu bestimmtes Vermögen) und sonstigem Vermögen [bgb-2026, § 83b Abs. 1 und 2]. Das Grundstockvermögen ist ungeschmälert zu erhalten, der Zweck wird mit den Nutzungen erfüllt; Umschichtungsgewinne dürfen für den Zweck verwendet werden, soweit die Satzung das nicht ausschließt und der Erhalt gewährleistet ist [bgb-2026, § 83c Abs. 1]. Die Satzung kann einen Verbrauch von Teilen erlauben, wenn sie zur Wiederauffüllung in absehbarer Zeit verpflichtet [bgb-2026, § 83c Abs. 2]. Das Thüringer Gesetz verlangt ebenfalls den Bestandserhalt, getrennten Nachweis des Stiftungsvermögens und sparsame Verwaltung nach den Regeln ordentlicher Wirtschaftsführung [thuerstiftg-2024, § 8 Abs. 1–3]; seine Ausnahmeregel in § 8 Abs. 2 ist nicht an § 83c BGB angepasst. Für ein Waldgut heißt das: Der Wald gehört typischerweise zum Grundstockvermögen; Holzerlöse sind Nutzungen, ein Verkauf von Waldflächen ist eine Umschichtung: Der Gegenwert muss als Grundstockvermögen erhalten bleiben, nur ein Zuwachs aus der Umschichtung darf unter den Bedingungen des § 83c Abs. 1 Satz 3 BGB für den Zweck verwendet werden (eigene Einordnung des Gesetzeswortlauts, keine Rechtsberatung).
+- *Aufsicht und Berichte.* Das Landesverwaltungsamt soll sicherstellen, dass die Stiftung nach Gesetz, Satzung und Stifterwillen verwaltet wird [thuerstiftg-2024, § 12 Abs. 1]. Der Vorstand erstellt binnen sechs Monaten nach Geschäftsjahresende einen Jahresbericht über Vermögen und Mittelverwendung und einen Bericht über die Zweckerfüllung [thuerstiftg-2024, § 8 Abs. 4] und legt beides binnen neun Monaten der Aufsicht vor [thuerstiftg-2024, § 12 Abs. 2]. Die Aufsicht kann Auskünfte und Unterlagen verlangen, die Kassenführung prüfen, einen HGB-Jahresabschluss verlangen, rechtswidrige Beschlüsse beanstanden und aufheben und Organmitglieder bei grober Pflichtverletzung abberufen [thuerstiftg-2024, § 12 Abs. 3–5]. Verstöße gegen Mitteilungs- und Vorlagepflichten kosten bis 2.500 Euro Geldbuße [thuerstiftg-2024, § 19].
+- *Genehmigungspflichten.* Satzungsänderungen beschließt der Vorstand oder ein anderes in der Satzung bestimmtes Organ; sie brauchen die Genehmigung der nach Landesrecht zuständigen Behörde [bgb-2026, § 85a Abs. 1]. In Thüringen genehmigt die Anerkennungsbehörde (Innenministerium) schriftlich [thuerstiftg-2024, § 9 Abs. 3]. Ein Stifter ist zu Lebzeiten anzuhören [thuerstiftg-2024, § 9 Abs. 2]. Ein eigenständiges Genehmigungserfordernis für Grundstücksgeschäfte enthält das Thüringer Gesetz nicht.
+- *Zweckänderung.* Der Zweck darf nur geändert oder erheblich beschränkt werden, wenn er nicht mehr dauernd und nachhaltig erfüllt werden kann oder das Gemeinwohl gefährdet, und nur, wenn der neue Zweck dauerhaft erfüllbar erscheint; andere prägende Bestimmungen (Name, Sitz, Art der Zweckerfüllung, Verwaltung des Grundstockvermögens) nur bei wesentlich veränderten Verhältnissen [bgb-2026, § 85 Abs. 1 und 2]. Der Stifter kann Änderungen ausschließen oder hinreichend bestimmt zulassen [bgb-2026, § 85 Abs. 4].
+- *Auflösung, Zulegung.* Der Vorstand soll die Stiftung auflösen, wenn sie ihren Zweck endgültig nicht mehr dauernd und nachhaltig erfüllen kann und eine Satzungsänderung nicht hilft; die Auflösung braucht die Genehmigung der Landesbehörde [bgb-2026, § 87 Abs. 1 und 3]. Eine Stiftung kann einer anderen mit im Wesentlichen gleichem Zweck zugelegt werden [bgb-2026, § 86]. Allein der Wegfall der Gemeinnützigkeit ist nach Thüringer Recht kein Auflösungsgrund [thuerstiftg-2024, § 11 Abs. 4].
+- *Kommunale und kirchliche Stiftungen.* Kommunale Stiftungen werden von den Organen der Gemeinde oder des Landkreises verwaltet und stehen unter der Stiftungsaufsicht; ohne Anfallberechtigten fällt ihr Vermögen an die Kommune [thuerstiftg-2024, § 15]. Kirchliche Stiftungen brauchen für Anerkennung, Satzungsänderung und Aufhebung die Zustimmung der Kirche [thuerstiftg-2024, § 16 Abs. 1 und 2].
+- *Stiftungsverzeichnis.* Das Landesverwaltungsamt führt ein öffentlich einsehbares Verzeichnis; Änderungen sind binnen eines Monats mitzuteilen; die Eintragungen haben keinen öffentlichen Glauben [thuerstiftg-2024, § 5]. Ein bundesweites Stiftungsregister ist gesetzlich vorgesehen; nach der Lesefassung ist bisher nur die Verordnungsermächtigung des Stiftungsregistergesetzes in Kraft (nicht weiter geprüft).
 
 **Beispiele für Stiftungswald mit Thüringen-Bezug.**
 - Nationales Naturerbe (DBU und Bundesanstalt für Immobilienaufgaben) trägt 7.003 ha der Thüringer 5-%-Wildniskulisse, die Stiftung Naturschutz Thüringen 163 ha [tlt-2025-drs-8-411-wildnisziele, Antwort 5]. Zur DBU siehe `wissen/rewilding/dbu-naturerbe.md`.
@@ -44,15 +55,17 @@ Dieser Eintrag ordnet nur ein; er ist **keine Rechts- oder Steuerberatung**. Die
 | Anteil Miteigentümer | 46 % | Deutschland, Privatwald | [feil-2019-privatwaldeigentuemer, Frage 8.11] |
 | Kirchenwald | ca. 6.300 ha, > 400 Gemeinden/Pfarreien | Thüringen 2019 | [kirchen-th-2019-zuschrift-6-3270] |
 | Erbersatzsteuer Familienstiftung | alle 30 Jahre | Deutschland | [erbstg-2026, § 9 Abs. 1 Nr. 4] |
-| Frist Jahresbericht Stiftung | 6 Monate erstellen, 9 Monate vorlegen | Thüringen | [thuerstiftg-2023-abdruck, §§ 8, 12] |
-| Bußgeld Verstoß Melde-/Vorlagepflicht | bis 2.500 € | Thüringen | [thuerstiftg-2023-abdruck, § 19] |
+| Frist Jahresbericht Stiftung | 6 Monate erstellen, 9 Monate vorlegen | Thüringen | [thuerstiftg-2024, § 8 Abs. 4, § 12 Abs. 2] |
+| Mitteilung von Änderungen an das Stiftungsverzeichnis | binnen 1 Monat | Thüringen | [thuerstiftg-2024, § 5 Abs. 3] |
+| Mindestdauer Verbrauchsstiftung | 10 Jahre | Deutschland | [bgb-2026, § 82] |
+| Bußgeld Verstoß Melde-/Vorlagepflicht | bis 2.500 € | Thüringen | [thuerstiftg-2024, § 19 Abs. 2] |
 | Genehmigungspflicht Verkauf Körperschaftswald | ab 1 ha | Thüringen | [thuerwaldg-2026-amtlich, § 33 Abs. 2] |
 | Stiftsforstbetrieb Ilfeld | 1.600 ha | Thüringen | [klosterkammer-2021-flyer-klosterforsten] |
 
 ## Streitpunkte
 
 - **Kirchenwald:** 6.000 ha nur evangelisch und 2015 [thueringenforst-2015-mi-waldbesitz] gegenüber 6.300 ha beider Kirchen 2019 [kirchen-th-2019-zuschrift-6-3270] – kein echter Widerspruch.
-- **Stiftungsrecht Thüringen:** Der gelesene Abdruck (Stand 06.12.2023) ist erkennbar nicht an die Bundesreform vom 01.07.2023 angepasst; ob ein Änderungsgesetz folgte, ist offen.
+- **Stiftungsrecht Thüringen:** Auch die amtliche Gesamtausgabe (Stand Art. 46 G v. 2.7.2024) ist nicht an die Bundesreform vom 01.07.2023 angepasst; §§ 4 und 11 verweisen auf §§ 87, 88 BGB in der alten Zählung, § 8 Abs. 2 hat eine eigene Ausnahme vom Vermögenserhalt. Maßgeblich ist insoweit das BGB (Art. 31 GG) [thuerstiftg-2024, §§ 4, 8, 11; bgb-2026, §§ 83c, 85–87].
 - **Klosterforsten-Fläche:** 25.000 ha (2021), 26.000 ha (2018) bzw. 26.600 ha (Webseite) – Abgrenzung unklar.
 
 ## Bedeutung für Waldbesitzer
@@ -62,14 +75,14 @@ Dieser Eintrag ordnet nur ein; er ist **keine Rechts- oder Steuerberatung**. Die
 
 ## Bedeutung für die Simulation
 
-- Einstiegsstufe 5 (Stiftungsgut): Satzungszweck als Spielziel (etwa Naturschutz plus Mindestertrag), Jahresbericht als Pflicht, Aufsicht als Figur.
+- Einstiegsstufe 5 (Stiftungsgut): Satzungszweck als Spielziel (etwa Naturschutz plus Mindestertrag); Grundstock (Waldfläche) darf im Wert nicht schrumpfen, ausgeben darf der Spieler nur Erträge (und Umschichtungsgewinne); Flächenverkauf nur als Umschichtung mit Wiederanlage; Jahresbericht nach 6 Monaten, Vorlage nach 9 Monaten, sonst Bußgeldrisiko bis 2.500 €; Satzungs- oder Zweckänderung als seltenes Ereignis mit Genehmigungsvorbehalt; Aufsicht (Landesverwaltungsamt) als Figur, die beanstanden kann.
 - Erbengemeinschaft als Startproblem der Stufe 1: Entscheidungen brauchen Zustimmung der Miterben.
 - Waldgenossenschaft als Weg, Nachbarflächen zu bündeln.
 
 ## Offene Fragen
 
 - §§ 44–56 ThürWaldG (Aufsicht über Waldgenossenschaften) nicht gelesen; amtliches Landesrechtsportal war nicht erreichbar.
-- Ist das ThürStiftG nach 2023 geändert worden? Wird das Stiftungsverzeichnis online geführt?
+- Wird das Thüringer Stiftungsverzeichnis online geführt (Verordnung nach § 5 Abs. 7 ThürStiftG)? Plant das Land eine Anpassung an das Bundesstiftungsrecht?
 - Wie die Finanzverwaltung den Forstbetrieb einer gemeinnützigen Stiftung einordnet (Vermögensverwaltung, Zweckbetrieb, wirtschaftlicher Geschäftsbetrieb), wurde nicht im Erlass gelesen.
 - Gesamtzahl und Fläche der Thüringer Waldgenossenschaften.
 - Hat das Bistum Erfurt Wald? Aktuelle Fläche des EKM-Waldes in Thüringen.

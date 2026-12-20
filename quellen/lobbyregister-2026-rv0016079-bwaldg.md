@@ -27,3 +27,5 @@ Beleg, dass zu einem Referentenentwurf zur Änderung des Bundeswaldgesetzes Stel
 ## Grenzen
 
 Verbandsangabe; über Datum, Inhalt und weiteres Schicksal des Referentenentwurfs sagt der Eintrag nichts Verlässliches. Die genaue Detailseite war nur als PDF-Ausdruck verfügbar; die URL führt auf die Startseite des Registers.
+
+Nachtrag 20.12.2026: Der Eintrag dürfte sich auf den Entwurf eines Vierten Gesetzes zur Änderung des Bundeswaldgesetzes vom 31.10.2024 beziehen (`bmel-2024-refe-4-aend-bwaldg`); ein zweiter Registereintrag des Deutschen Forstwirtschaftsrats (`lobbyregister-2025-rv0017166-dfwr-bwaldg`) nennt für dasselbe Vorhaben das Veröffentlichungsdatum 31.10.2024 und die Fundstelle beim Ministerium. Die Zuordnung ist eine Schlussfolgerung, weil der hier gelesene Eintrag kein Datum des Entwurfs nennt.

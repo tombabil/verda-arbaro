@@ -29,3 +29,5 @@ Zuständigkeit, Berichtspflichten und Aufsicht für Stiftungen in Thüringen.
 ## Grenzen
 
 Gesetzestext gemeinfrei, der Abdruck ist ein privater Nachdruck; amtliche Fassung auf dem Landesportal war technisch nicht erreichbar. Eine Anpassung an die Bundesreform des Stiftungsrechts (1.7.2023) ist im Abdruck nicht erkennbar.
+
+Hinweis 20.12.2026: In der Wissensbasis ersetzt durch die amtliche Gesamtausgabe `thuerstiftg-2024` (Stand: zuletzt geändert durch Art. 46 G v. 2.7.2024). Abgleich: Die hier genannten Kernaussagen (§§ 4, 5, 8, 12, 16, 19) stimmen mit dem amtlichen Wortlaut überein; der Abdruck enthält nur die Änderung vom 2.7.2024 (§§ 20, 21: Schriftform, Gleichstellung, gültig ab 1.1.2025) noch nicht.

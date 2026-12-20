@@ -2,9 +2,9 @@
 titel: Bundeswaldgesetz – Waldbegriff, Erhaltung, Umwandlung, Erstaufforstung, Betreten (§ 14) und Stand der Novellierungsdebatte
 thema: recht-wald
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Deutschland
-quellen: [bwaldg-2021, thuerwaldg-2026-amtlich, bgh-2012-vi-zr-311-11, koalitionsvertrag-2025, lobbyregister-2026-rv0016079-bwaldg, nabu-2024-bundeswaldgesetz-novelle, dstgb-2024-schreiben-novelle-bwaldg, kehl-revermann-2024-tab-waldumbau]
+quellen: [bwaldg-2021, thuerwaldg-2026-amtlich, bgh-2012-vi-zr-311-11, koalitionsvertrag-2025, lobbyregister-2026-rv0016079-bwaldg, nabu-2024-bundeswaldgesetz-novelle, dstgb-2024-schreiben-novelle-bwaldg, kehl-revermann-2024-tab-waldumbau, bmel-2024-refe-4-aend-bwaldg]
 ---
 
 # Bundeswaldgesetz
@@ -54,8 +54,8 @@ Das Bundeswaldgesetz (BWaldG) von 1975 ist ein Rahmengesetz. Es bestimmt, was Wa
 
 **Novellierungsdebatte.** Belegt ist der folgende Verlauf:
 
-- Ende 2023 wurde ein Referentenentwurf für eine Vollnovelle bekannt. Er wurde wieder verworfen. 2024 folgte ein Entwurf für ein begrenztes Änderungsgesetz. Mit dem Ende der Ampel-Koalition 2024 scheiterte das Vorhaben. So stellt es der NABU dar, eine Verbandsquelle [nabu-2024-bundeswaldgesetz-novelle].
-- Waldbesitzende Kommunen lehnten den Entwurf im Februar 2024 entschieden ab. Sie kritisierten Einschränkungen bei der Baumartenwahl, mehr Bürokratie und Strafvorschriften, und die Zahl der Paragrafen hätte sich fast verdoppelt. Sie forderten, den Entwurf zurückzunehmen [dstgb-2024-schreiben-novelle-bwaldg]. Naturschutzverbände forderten dagegen eine starke Novelle. Ein im Lobbyregister eingetragener Verband hält eine Neuregelung mit dem Leitbild resilienter, naturnah bewirtschafteter Wälder und unbewirtschafteter Referenzflächen für „sehr dringend“ [lobbyregister-2026-rv0016079-bwaldg]. Der NABU fordert, die Modernisierung wieder aufzunehmen [nabu-2024-bundeswaldgesetz-novelle].
+- Ende 2023 wurde ein Referentenentwurf für eine Vollnovelle bekannt. Er wurde wieder verworfen. 2024 folgte ein Entwurf für ein begrenztes Änderungsgesetz. Mit dem Ende der Ampel-Koalition 2024 scheiterte das Vorhaben. So stellt es der NABU dar, eine Verbandsquelle [nabu-2024-bundeswaldgesetz-novelle]. Der Entwurf vom 31.10.2024 („Viertes Gesetz zur Änderung des Bundeswaldgesetzes“) ist amtlich veröffentlicht und gelesen; Inhalt, Streit und Verbleib beschreibt `bwaldg-novelle-entwurf-2024.md` [bmel-2024-refe-4-aend-bwaldg].
+- Waldbesitzende Kommunen lehnten den Vorentwurf von 2023 im Februar 2024 entschieden ab. Sie kritisierten Einschränkungen bei der Baumartenwahl, mehr Bürokratie und Strafvorschriften, und die Zahl der Paragrafen hätte sich fast verdoppelt. Sie forderten, den Entwurf zurückzunehmen [dstgb-2024-schreiben-novelle-bwaldg]. Naturschutzverbände forderten dagegen eine starke Novelle. Ein im Lobbyregister eingetragener Verband hält eine Neuregelung mit dem Leitbild resilienter, naturnah bewirtschafteter Wälder und unbewirtschafteter Referenzflächen für „sehr dringend“ [lobbyregister-2026-rv0016079-bwaldg]. Der NABU fordert, die Modernisierung wieder aufzunehmen [nabu-2024-bundeswaldgesetz-novelle].
 - Der Koalitionsvertrag von CDU, CSU und SPD für die 21. Wahlperiode kündigt keine Novelle an. Er setzt auf Förderung über GAK und ANK und auf Entlastungen bei EU-Vorgaben [koalitionsvertrag-2025, Z. 1266–1278].
 - Ein amtliches Dokument, ob das Ministerium in der laufenden Wahlperiode einen neuen Entwurf vorbereitet, wurde nicht gefunden.
 
@@ -67,10 +67,10 @@ Für den Alltag sind die Landesgesetze maßgeblich. Das Bundesrecht setzt aber d
 
 ## Bedeutung für die Simulation
 
-- Bundesrecht ändert sich im Simulationszeitraum standardmäßig nicht. Ein Szenario „BWaldG-Novelle“ könnte als optionales Politikereignis modelliert werden, ohne belegte Inhalte.
+- Bundesrecht ändert sich im Simulationszeitraum standardmäßig nicht. Ein Szenario „BWaldG-Novelle“ könnte als optionales Politikereignis modelliert werden; belegte Entwurfsinhalte stehen in `bwaldg-novelle-entwurf-2024.md`.
 - Waldbegriff: Kahlflächen bleiben rechtlich Wald.
 
 ## Offene Fragen
 
 - Bereitet das Bundeslandwirtschaftsministerium in der 21. Wahlperiode einen neuen Entwurf vor? Keine amtliche Quelle gefunden.
-- Die Referentenentwürfe von 2023 und 2024 selbst wurden nicht gelesen. Kopien auf Fachpresseseiten lagen hinter Bezahlschranken oder ließen sich nicht abrufen.
+- Der Vorentwurf vom November 2023 wurde nicht gelesen. Der Entwurf vom 31.10.2024 ist ausgewertet (`bwaldg-novelle-entwurf-2024.md`).

@@ -19,7 +19,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 415**, davon 29 mit Vorrang; 212 mit DOI, 45 mit ISBN, 124 mit freier Fassung.
+**Werke gesamt: 412**, davon 29 mit Vorrang; 212 mit DOI, 45 mit ISBN, 121 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
@@ -31,26 +31,26 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 51 | 5 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 33 | 2 |
 | Arten, Totholz, Naturschutz und Rewilding | 47 | 0 |
-| Recht, Betrieb, Ökonomie und Holzernte | 46 | 0 |
-| Amtliche Dokumente, Daten und Landesrecht | 13 | 2 |
+| Recht, Betrieb, Ökonomie und Holzernte | 44 | 0 |
+| Amtliche Dokumente, Daten und Landesrecht | 12 | 2 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 263 |
-| teilweise bestätigt | 107 |
+| verifiziert | 261 |
+| teilweise bestätigt | 106 |
 | unbestätigt | 45 |
 
 | Hindernis | Werke |
 |---|---:|
 | Bezahlschranke | 143 |
 | nur gedruckt | 65 |
-| frei, von Hand abrufbar | 147 |
+| frei, von Hand abrufbar | 144 |
 | nicht veröffentlicht | 24 |
 | Zugang ungeklärt | 36 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 53 |
+| amtlich | 50 |
 | bericht | 29 |
 | buch | 43 |
 | buchkapitel | 7 |
@@ -1473,7 +1473,7 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 - **Bundesministerium für Ernährung und Landwirtschaft (BMEL) (2023):** Referentenentwurf zur Änderung des Bundeswaldgesetzes (Fassung 2023).
   Hindernis: nicht veröffentlicht (nur inoffiziell bekannt gewordene Fassung, keine amtliche Veröffentlichung gefunden). Wofür: Entwicklung der geplanten Neufassung des Bundeswaldgesetzes.
   Nachweis: unbestätigt.
-  Anmerkung: Arbeitstitel. Ein Entwurf von 2023 wird nur in der Presse (Tagesspiegel Background, „Leak“) erwähnt; auf den Ministeriumsseiten ist nur der Entwurf von 2024 veröffentlicht.
+  Anmerkung: Arbeitstitel („Neuordnung des Bundeswaldgesetzes“, Bearbeitungsstand November 2023). Ein Entwurf von 2023 wird in der Presse (Tagesspiegel Background, „Leak“) und im Schreiben des DStGB vom 22.02.2024 erwähnt; auf den Ministeriumsseiten ist nur der Entwurf vom 31.10.2024 veröffentlicht (ausgewertet, Steckbrief bmel-2024-refe-4-aend-bwaldg). Nur für die Vorgeschichte nötig, kein Vorrang.
   Suche: `Referentenentwurf Bundeswaldgesetz BMEL 2023 Entwurf Novelle` · Kennung: `bmel-2023-referentenentwurf-bwaldg`
 - **Clemm, Hermann; Etzbach, Ernst; Faßbender, Hermann Josef; Messerschmidt, Burkhard; Schmidt-Räntsch, Johanna (Hrsg.) (o. J.):** Rechtshandbuch Vermögen und Investitionen in der ehemaligen DDR: RVI. München: C.H. Beck.
   DNB <https://d-nb.info/940512866>
@@ -2321,12 +2321,6 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
 
 ### Recht, Betrieb, Ökonomie und Holzernte
 
-- **Bundesministerium für Ernährung und Landwirtschaft (BMEL) (2024):** Entwurf eines Vierten Gesetzes zur Änderung des Bundeswaldgesetzes: Referentenentwurf.
-  freie Fassung <https://www.bmel.de/SharedDocs/Downloads/DE/Glaeserne-Gesetze/Referentenentwuerfe/4-gesetz-aend-bundeswaldgesetz.html>
-  Hindernis: frei, von Hand abrufbar (frei auf der Ministeriumsseite (heute BMLEH, Rubrik Gläserne Gesetze)). Wofür: Inhalt der geplanten Neufassung des Bundeswaldgesetzes.
-  Nachweis: verifiziert – BMLEH https://www.bmel.de/SharedDocs/Downloads/DE/Glaeserne-Gesetze/Referentenentwuerfe/4-gesetz-aend-bundeswaldgesetz.html.
-  Anmerkung: Datum laut Lobbyregister (RV0017166) 31.10.2024; ein früherer Bearbeitungsstand 19.07.2024 kursiert als Pressekopie (table.media). Stellungnahmen der Verbände im Lobbyregister.
-  Suche: `"Entwurf eines Vierten Gesetzes zur Änderung des Bundeswaldgesetzes" Referentenentwurf BMEL` · Kennung: `bmel-2024-referentenentwurf-bwaldg`
 - **Bundesministerium für Verbraucherschutz, Ernährung und Landwirtschaft (BMVEL) (2002):** Verordnung über die Zulassung von Ausgangsmaterial für forstliches Vermehrungsgut (Forstvermehrungsgut-Zulassungsverordnung – FoVZV). (BGBl. I 2002, S. 4721 (2003 I S. 50)).
   freie Fassung <https://www.gesetze-im-internet.de/fovzv/>
   Hindernis: frei, von Hand abrufbar (frei bei gesetze-im-internet.de; Server antwortete bei mehreren Versuchen nicht). Wofür: Anlagen 1 und 2: Mindestanforderungen an Erntebestände (u. a. Mindestbaumzahl und Merkmale) für die Zulassung von forstlichem Vermehrungsgut.
@@ -2345,12 +2339,6 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – EUR-Lex/CELLAR https://eur-lex.europa.eu/eli/C/2026/3896/oj.
   Anmerkung: CELEX 52026XC03896; Berichtigung 52026XC03896R(01) vom 7.8.2026 (nicht die deutsche Fassung). Frühere Fassungen: C/2024/6789, C/2025/4524.
   Suche: `CELEX 52026XC03896 Leitlinien Verordnung (EU) 2023/1115` · Kennung: `eu-kom-2026-eudr-leitlinien`
-- **Freistaat Thüringen (2008):** Thüringer Stiftungsgesetz (ThürStiftG) vom 16. Dezember 2008 (GVBl. S. 561).
-  freie Fassung <https://landesrecht.thueringen.de/bsth/search?query=ThürStiftG>
-  Hindernis: frei, von Hand abrufbar (Landesrechtsportal technisch nicht erreichbar). Wofür: Amtlicher Wortlaut des Landesstiftungsrechts.
-  Nachweis: teilweise bestätigt – lexaris (Gesamtausgabe Stand 12.06.2023) https://www.lexaris.de/book/version/documentflat/head/1321473.
-  Anmerkung: Verkündet als Art. 1 des Thüringer Gesetzes zur Neuregelung des Stiftungswesens; zuletzt geändert durch Art. 9 des Gesetzes vom 6. Juni 2018 (GVBl. S. 229, 261) laut lexaris. Ob nach der Bundesstiftungsrechtsreform (1.7.2023) geändert, offen. Steckbrief thuerstiftg-2023-abdruck beruht auf einem privaten Abdruck.
-  Suche: `Thüringer Stiftungsgesetz ThürStiftG Gliederungs-Nr. 403-2 landesrecht.thueringen.de` · Kennung: `thuerstiftg-2008`
 - **Gutachterausschüsse für Grundstückswerte in Thüringen / TLBG (o. J.):** Erläuterungen zu den Bodenrichtwerten für forstwirtschaftliche Flächen (BORIS-TH).
   Hindernis: frei, von Hand abrufbar (Geoportal und TLBG-Seiten mit Captcha). Wofür: Bedeutung und Abgrenzung der forstlichen Bodenrichtwerte (mit/ohne Aufwuchs).
   Nachweis: unbestätigt.
@@ -2422,12 +2410,6 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: teilweise bestätigt – Lacerta-Bibliografie https://www.lacerta.de/AF/Bibliografie/BIB_17584.pdf.
   Anmerkung: Titel ist Arbeitstitel (Haupttitel nicht bestätigt). Enthält u. a. Beiträge zum Fadenmolch, zu Feuersalamander-Gewässern und zur Gefährdung durch den Klimawandel. Ob eine freie PDF-Fassung besteht, ist offen.
   Suche: `Naturschutzreport Heft 31 2025 Jena Amphibien Reptilien Thüringen` · Kennung: `ars-2025-naturschutzreport-31`
-- **Freistaat Thüringen (2025):** Thüringer Jagdgesetz (ThJG) in der Fassung vom 28. Juni 2006 (GVBl. S. 313), zuletzt geändert durch Art. 3 des Gesetzes vom 30.12.2025 (GVBl. 2026 S. 19).
-  freie Fassung <https://landesrecht.thueringen.de/perma?d=jlr-NNLTH000037FE>
-  Hindernis: frei, von Hand abrufbar (Landesrechtsportal maschinell nicht lesbar). Wofür: Amtlicher Wortlaut der jagdrechtlichen Kernvorschriften.
-  Nachweis: verifiziert – Landesrechtsportal https://landesrecht.thueringen.de/perma?d=jlr-NNLTH000037FE.
-  Anmerkung: Benötigt: §§ 6, 29, 37, 39, 42. Steckbrief thjg-2025 prüfte die Portalfassung nicht maschinell; § 29 ist dort belegt, §§ 6, 37, 39, 42 nicht.
-  Suche: `Thüringer Jagdgesetz ThJG landesrecht.thueringen.de jlr-NNLTH000037FE` · Kennung: `thjg-2025`
 - **Thüringer Landesamt für Umwelt, Bergbau und Naturschutz (TLUBN) (o. J.):** Liste der FFH-Lebensraumtypen in Thüringen mit Flächenangaben (Wald-Lebensraumtypen).
   Hindernis: frei, von Hand abrufbar (TLUBN-PDF lieferte beim automatischen Abruf HTML statt PDF). Wofür: Flächen der Wald-Lebensraumtypen in Thüringen.
   Nachweis: unbestätigt.

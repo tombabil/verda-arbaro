@@ -4,7 +4,7 @@ thema: verfahren
 status: schaetzung
 stand: 2026-12-20
 geltung: Deutschland (Messwerte aus Baden-Württemberg, Rheinland-Pfalz, Brandenburg, Nordrhein-Westfalen, Berlin, Bayern; Vergleichswerte Schweiz, Österreich, Frankreich, Tschechien/Schweden); Rechtsrahmen Thüringen
-quellen: [thjg-2025, ljv-th-2019-thjg-lesefassung, thuerjzvo-2019, linderoth-2008-aufwand-schwarzwildjagd, sigmund-2018-schwarzwildbewirtschaftung-bw, hohmann-2018-jagdruhe-pfaelzerwald, spichale-engel-2010-ansitzdrueckjagd, heute-2022-rehwildprojekt-nrw, hupe-2020-bejagungsstrategien-berlin, goltz-2022-biowild-schlussbericht, voelk-2010-bewegungsjagd-oebf, thueringenforst-2026-allgemeines-jagd, nlphh-2026-wildtierregulierung, bylt-2020-drs-18-9322-saufang-nachtziel, bylt-2023-drs-18-29990-strecken-baysf, baysf-2023-grundsaetze-jagd, simon-2022-alttierbejagung, baumann-2003-bewegungsjagd-solothurn, martin-2017-bleifreie-munition-jagd, kelle-2013-6000-nachsuchen, keuling-stier-2009-raumnutzung-schwarzwild-mv, olejarz-2024-fluchtverhalten-wildschwein-jagd, chassagneux-2020-rotwild-drueckjagd-flucht, svlfg-2024-vsg-4-4-jagd, walch-2023-pirsch-hundeentschaedigung, tlt-2017-drs-6-4860-jagd-suedthueringen]
+quellen: [thjg-2025, thuerjzvo-2019, linderoth-2008-aufwand-schwarzwildjagd, sigmund-2018-schwarzwildbewirtschaftung-bw, hohmann-2018-jagdruhe-pfaelzerwald, spichale-engel-2010-ansitzdrueckjagd, heute-2022-rehwildprojekt-nrw, hupe-2020-bejagungsstrategien-berlin, goltz-2022-biowild-schlussbericht, voelk-2010-bewegungsjagd-oebf, thueringenforst-2026-allgemeines-jagd, nlphh-2026-wildtierregulierung, bylt-2020-drs-18-9322-saufang-nachtziel, bylt-2023-drs-18-29990-strecken-baysf, baysf-2023-grundsaetze-jagd, simon-2022-alttierbejagung, baumann-2003-bewegungsjagd-solothurn, martin-2017-bleifreie-munition-jagd, kelle-2013-6000-nachsuchen, keuling-stier-2009-raumnutzung-schwarzwild-mv, olejarz-2024-fluchtverhalten-wildschwein-jagd, chassagneux-2020-rotwild-drueckjagd-flucht, svlfg-2024-vsg-4-4-jagd, walch-2023-pirsch-hundeentschaedigung, tlt-2017-drs-6-4860-jagd-suedthueringen]
 ---
 
 # Bewegungsjagd (Drückjagd, Stöberjagd, Ansitzdrückjagd)
@@ -19,7 +19,7 @@ Bei einer **Bewegungsjagd** bringen wenige Durchgeher und Hunde das Wild in Bewe
 - *Drückjagd:* wenige Personen und kurzjagende Hunde beunruhigen das Wild, das den Schützen meist ruhig zuwechselt [thjg-2025, § 30].
 - *Stöberjagd:* Hunde suchen selbständig in den Einständen; in Thüringen rechtlich eine Drückjagd.
 - *Ansitzdrückjagd:* viele Schützen auf Drückjagdständen, wenig oder keine Beunruhigung; Brandenburger Staatsforsten mit im Mittel 18 Stück je Jagd [spichale-engel-2010-ansitzdrueckjagd].
-- *Revierübergreifend:* mehrere Reviere jagen am selben Tag; Hunde dürfen überjagen, wenn die Jagd mindestens sieben Tage vorher den Nachbarn angezeigt wurde, ohne Vereinbarung bis zu zweimal je Jagdjahr [ljv-th-2019-thjg-lesefassung, § 39 Abs. 3].
+- *Revierübergreifend:* mehrere Reviere jagen am selben Tag; Hunde dürfen überjagen, wenn die Jagd mindestens sieben Tage vorher den Nachbarn angezeigt wurde, ohne Vereinbarung bis zu zweimal je Jagdjahr [thjg-2025, § 39 Abs. 3].
 
 **Ablauf (typisch).** Jagdruhe vorher, Ansprache mit Sicherheitsbelehrung, Abstellen, zwei bis drei Stunden Jagd, Hahn in Ruh, Bergung, Strecke, Nachsuchen. In Rheinland-Pfalz und im NRW-Rehwildprojekt wurden die Ansitze rund zwei Wochen vor Drückjagden eingestellt [nlphh-2026-wildtierregulierung, Abschnitt 3d; heute-2022-rehwildprojekt-nrw, S. 12].
 
@@ -31,7 +31,7 @@ Bei einer **Bewegungsjagd** bringen wenige Durchgeher und Hunde das Wild in Bewe
 
 **Häufigkeit.** Im Thüringer Landeswald entfallen etwa 40 % der Schalenwildstrecke auf Bewegungsjagden [thueringenforst-2026-allgemeines-jagd]. Der Nationalpark Hunsrück-Hochwald hielt 2015–2025 jährlich 6 bis 12 große Drückjagden mit 40–60 Teilnehmern ab [nlphh-2026-wildtierregulierung, Tab. 5]. An Bewegungsjagden und Sammelansitzen der Bayerischen Staatsforsten nehmen jährlich rund 8.500 Jäger teil [baysf-2023-grundsaetze-jagd].
 
-**Rechtsrahmen Thüringen.** Gesellschaftsjagd ab mehr als vier Jägern; Schießnachweis höchstens ein Jahr alt für alle Teilnehmer mit Langwaffe [thjg-2025, §§ 29 Abs. 2 und 30]. Brauchbare Hunde in genügender Zahl sind Pflicht [ljv-th-2019-thjg-lesefassung, § 39 Abs. 1]. Rehböcke nur auf Gesellschaftsjagden auch vom 16.10. bis 15.1. [thuerjzvo-2019, § 2]. Bleihaltiger Schrot ist verboten [thjg-2025, § 29 Abs. 3 Nr. 5]; für Schalenwild ist ohnehin nur die Kugel zulässig.
+**Rechtsrahmen Thüringen.** Gesellschaftsjagd ab mehr als vier Jägern; Schießnachweis höchstens ein Jahr alt für alle Teilnehmer mit Langwaffe [thjg-2025, §§ 29 Abs. 2 und 30]. Brauchbare Hunde in genügender Zahl sind Pflicht [thjg-2025, § 39 Abs. 1]. Rehböcke nur auf Gesellschaftsjagden auch vom 16.10. bis 15.1. [thuerjzvo-2019, § 2]. Bleihaltiger Schrot ist verboten [thjg-2025, § 29 Abs. 3 Nr. 5]; für Schalenwild ist ohnehin nur die Kugel zulässig.
 
 **Sicherheit (UVV Jagd).** Jagdleiter bestimmt Ablauf und Regeln; Laden erst am Stand; Schussbereich festgelegt, nicht in das Treiben schießen; Treiber, Hundeführer und Schützen tragen Signalfarbe; bei schlechter Sicht einstellen [svlfg-2024-vsg-4-4-jagd, § 4]. Feste Mindestabstände zwischen Ständen nennt die Vorschrift nicht.
 

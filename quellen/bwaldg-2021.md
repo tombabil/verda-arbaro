@@ -40,3 +40,5 @@ Bundesrahmen für Wald und Forstwirtschaft. Hier genutzt für die kartellrechtli
 ## Grenzen
 
 Nicht amtliche konsolidierte Lesefassung; verbindlich ist das Bundesgesetzblatt. Keine Rechtsberatung.
+
+Prüfvermerk 20.12.2026 (Themenblock BWaldG-Novelle): § 43 BWaldG lautet nach der Lesefassung mit Abgleich vom 20.12.2026 unverändert (Ordnungswidrigkeit nur bei Verletzung der Auskunftspflicht nach § 42 Abs. 1, Geldbuße bis 10.000 Euro; Text unverändert seit mindestens 10.06.2019). Die im Referentenentwurf vom 31.10.2024 vorgesehene Neufassung (`bmel-2024-refe-4-aend-bwaldg`) ist also nicht Gesetz geworden.
