@@ -5,7 +5,7 @@
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { kennzahl } from '../kennzahlen.js';
+import { kennzahl, wert } from '../kennzahlen.js';
 import { inMioFm, gruppenrate, gruppenvorrat } from '../sturm.js';
 import { regionStart, regionJahr, bestandJahr, witterungHistorisch } from '../index.js';
 import { bestandAus, zufallAus, VOL } from './hilfen.js';
@@ -54,9 +54,13 @@ test('Sturmmengen werden einheitlich in Mio. fm geführt', () => {
   assert.ok(inMioFm('sturm-2022-februar-schadholz-th') < 1);
 });
 
-test('Sturm-Grundlast als Vorratsanteil: Fichte 0,97 ÷ 384 je Jahr', () => {
-  assert.ok(Math.abs(gruppenrate('fichte') / gruppenvorrat('fichte') - 0.97 / 384) < 1e-12);
-  assert.ok(Math.abs(gruppenrate('buche') / gruppenvorrat('buche') - 0.13 / 325) < 1e-12);
+// 20.12.2026: Sollwerte aus den Kennzahlen statt fest (vorher 0,97 ÷ 384 und 0,13 ÷ 325; jetzt 1,07 ÷ 384 und
+// 0,12 ÷ 325 nach der Berichtigung der Fichtenfläche, Prüfbericht Abschnitt 9)
+test('Sturm-Grundlast als Vorratsanteil: Sturmholz je ha der Gruppe ÷ Hektarvorrat je Jahr', () => {
+  const fichte = wert('rn-wind-je-ha-fichte-2020-2025-th') / wert('wt-fichte-vorrat-bwi3');
+  const buche = wert('rn-wind-je-ha-buche-slh-2020-2025-th') / wert('vorrat-bwi4-th');
+  assert.ok(Math.abs(gruppenrate('fichte') / gruppenvorrat('fichte') - fichte) < 1e-12);
+  assert.ok(Math.abs(gruppenrate('buche') / gruppenvorrat('buche') - buche) < 1e-12);
 });
 
 test('Abgänge: Stämme je ha, Anteil 0..1, Volumen = Stückvolumen · Stämme je ha', () => {

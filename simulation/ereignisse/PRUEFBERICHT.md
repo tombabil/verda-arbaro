@@ -1,6 +1,6 @@
 # Prüfbericht Ereignismodul
 
-Stand 1: 2026-12-19 (Abschnitte 1–5). Stand 2: 2026-12-20 (Abschnitt 6). Stand 3: 2026-12-20 (Abschnitt 7, am Ende). Alle Werte lassen sich mit `node --test simulation/ereignisse/test/` und
+Stand 1: 2026-12-19 (Abschnitte 1–5). Stand 2: 2026-12-20 (Abschnitt 6). Stand 3: 2026-12-20 (Abschnitt 7). Stand 4: 2026-12-20 (Abschnitt 8). Nachführung auf berichtigte Eingangswerte: 2026-12-20 (Abschnitt 9, am Ende). Alle Werte lassen sich mit `node --test simulation/ereignisse/test/` und
 `kalibrierung.json` (Abschnitt `vergleich`) nachvollziehen. Die Toleranzen der Prüfungen sind bewusst weit.
 Sie fangen grobe Fehler ab, beweisen aber keine Güte. Die Abweichungen stehen hier offen.
 
@@ -914,3 +914,240 @@ Extrapolation.
 - `rs-kaefer-neubefall-distanz-95` (95 % innerhalb 253 m) ist umstritten: Die Zahl steht nicht in der zitierten
   Quelle. Das Modul benutzt sie nicht mehr. Die Kennzahl liegt in `relief-stoerungen.json`, das in dieser Runde nicht
   geändert werden durfte; ihr Status sollte dort auf „umstritten“ gesetzt werden.
+
+## 9. Nachführung auf berichtigte Eingangswerte (20.12.2026)
+
+Anlass: Eine unabhängige Gegenprüfung hat Eingangswerte der Wissensbasis berichtigt (`wissen/nachrecherche.md`,
+„Aus der Gegenprüfung der Modellwerte (20.12.2026)“). Das Modell selbst ist unverändert; geändert sind
+`kennzahlen.json` (neu gebaut), die Abgrenzung der Befallsziele 2018–2020 (9.2) und daraus `kalibrierung.json`.
+
+### 9.0 Festlegung vor der Änderung
+
+Geschrieben, bevor neu gebaut und kalibriert wurde. Kalibrierziele, freie Parameter, zurückgehaltene Prüfungen und
+alle Toleranzen bleiben wie in 8.0 und 7.5:
+
+- Kalibrierung: Befall 2002, 2004, 2005, 2018–2024, 2003 als Spanne, Teiljahre 2025/2026; Langzeitgrafik 2006–2017
+  (halb); Insekten-Schadholzeinschlag 2006–2025 (bis 2017 halb); WZE-Band (Gewicht 100); Dürre und Brand wie bisher.
+- Zurückgehalten (Toleranzen unverändert): (1) Welle 2003–2009: Summe Faktor 2, jedes Jahr Faktor 3, Kyrill 2008 >
+  1,5 × 2007; (2) Befall 1992 Faktor 3 und > 1990; (3) Anteil Befallsjahre 0,10–0,50, längste ruhige Folge 4–30 J.;
+  (4) neue Welle nach 2026 in ≥ 50 % der Läufe. Vorhersage (7.5): Faktor 2 je Jahr.
+- Verfehlt ein Ziel die Toleranz, bleibt es bekannte Abweichung mit dokumentiertem Bereich; tritt eine bekannte
+  Abweichung in den Sollbereich, wird sie aufgehoben.
+- Abgrenzung der Befallsziele (9.2) vor der Kalibrierung festgelegt.
+
+### 9.1 Eingangswerte vorher → nachher
+
+| Kennzahl | vorher | nachher | Wirkung im Modul |
+|---|---|---|---|
+| `rn-flaeche-fichtengruppe-2022-th` | 186.707 ha | 168.774 ha | Nenner der Fichten-Raten je ha; Grundlast Fichtensturmholz der Region |
+| `rn-flaeche-buche-slh-2022-th` | 181.960 ha | 199.892 ha | Dürreziel Altbuchen 2019 |
+| `em-fichtenvorrat-th-2022` | 71,7 Mio. m³ | 64,8 Mio. m³ | Fichtenvorrat in Efm, endemischer Befall, Obergrenze H0, WZE-Band |
+| `em-nadelholzanteil-holzboden-th` | 53,1 % (Schätzung) | 49,7 % (belegt) | Brandgewichte |
+| `rn-wind-je-ha-fichte-2020-2025-th` | 0,97 [0,34; 2,33] | 1,07 [0,38; 2,57] | Sturm-Grundlast Fichtengruppe |
+| `rn-wind-je-ha-buche-slh-2020-2025-th` | 0,13 | 0,12 | Sturm-Grundlast Buche/sLh/Eiche |
+| `em-trockenheit-je-ha-buche-slh-reihe-th` (= `rn-trockenheit-je-ha-buche-slh-2020-2025-th`) | 1,43 / 0,85 / 0,69 / 0,99 / 0,10 / 0,05 (Mittel 0,69) | 1,31 / 0,78 / 0,63 / 0,90 / 0,09 / 0,04 (Mittel 0,62) | Dürre-Kalibrierung |
+| `em-buchdrucker-befall-endemisch-anteil-th` | 0,95·10⁻⁴ | 1,05·10⁻⁴ | vom Modell nicht benutzt (Vfm-Bezug); siehe e unten |
+| `rn-insekten-anteil-vorrat-fichte-2020-2025-th` | Spanne 1,7–7,4 % | 1,9–8,2 % | nur geladen, nicht verwendet |
+| neu geladen: `em-borkenkaefer-fichte-schadholz-reihe-th` | – | 2018 0,796; 2019 2,300; 2020 3,607; 2021 3,532 Mio. Fm | Befallsziele 2018–2020 (9.2) |
+
+Daraus abgeleitet (im Code aus den Kennungen gerechnet, nichts fest eingetragen):
+
+| Größe | vorher | nachher |
+|---|---|---|
+| Fichtenvorrat in Efm o. R. (`fichtenvorratEfm`) | 57,36 Mio. | 51,84 Mio. |
+| endemischer Befall e = 6.800 Fm ÷ Vorrat in Efm | 1,19·10⁻⁴ | 1,31·10⁻⁴ |
+| Obergrenze H0 (1,2 × Vorrat in Efm) | 68,8 Mio. Efm | 62,2 Mio. Efm |
+| Grundlast Fichtensturmholz der Region (Rate × Fläche) | 0,1811 Mio. m³/a | 0,1806 Mio. m³/a (praktisch gleich: dieselbe Sturmholzmenge, nur anders auf ha bezogen) |
+| Sturm-Grundlast je Baum, Fichte bei Landesmittel-Höhe (Rate ÷ 384) | 0,253 %/a | 0,279 %/a (+10 %) |
+| Sturm-Grundlast Buche/sLh/Eiche (Rate ÷ 325) | 0,040 %/a | 0,037 %/a (−8 %) |
+| Brandgewicht Nadel / Laub | 1,85 / 0,036 | 1,98 / 0,034 |
+| WZE-Band 2017 → 2025 (reguläre Nutzung ÷ Vorrat) | 0,350–0,394 (u = 0,090) | 0,350–0,399 (u = 0,099) |
+| Dürreziel 2019 (Altbuchen ÷ Fläche Buche/sLh) | 5,77 m³/ha | 5,25 m³/ha |
+
+### 9.2 Befallsziele: Buchdrucker und Kupferstecher
+
+Die Gegenprüfung stellt fest: `em-buchdrucker-befall-2021-th` bis `-2024-th` meinen Borkenkäfer an Fichte, also
+Buchdrucker und Kupferstecher zusammen; als reines Buchdrucker-Ziel lägen sie etwa 5–10 % zu hoch. Bisher waren
+2018/2019 Buchdrucker allein (`em-buchdrucker-befall-2018-gb-th`, `-2019-gb-th`), 2021–2024 aber gesamt – die Zielreihe
+wechselte also mitten in der Kalamität die Abgrenzung, und der Anstieg 2019 → 2021 war um den Kupferstecher überzeichnet.
+
+Gewählt ist die belegte Variante ohne Abschlag: Das Ziel 2018–2024 heißt „Borkenkäfer an Fichte gesamt“.
+- 2021–2024 unverändert (`em-buchdrucker-befall-2021…2024-th`).
+- 2018–2020 aus der gleich abgegrenzten Reihe `em-borkenkaefer-fichte-schadholz-reihe-th` (Geschäftsbericht 2021,
+  Tab. 1): 0,711 → 0,796, 2,104 → 2,300, 3,50 → 3,607 Mio. Fm. Für 2020 war die Abgrenzung von 3,5 Mio. Fm
+  (`em-buchdrucker-befall-2020-th`) nicht angegeben.
+- Ruhige Jahre (2002–2017), 2025 und 2026 bleiben Buchdrucker-Meldungen; der Kupferstecher ist dort nicht beziffert.
+- Ein Abschlag auf ein reines Buchdrucker-Ziel ist nur für 2018/2019 belegt (Kupferstecher 11 % und 8 %), nicht für
+  2020–2024. Er wurde nicht eingeführt; damit ist auch keine neue Spielannahme nötig.
+- Folge: Der Modellbefall bedeutet im Kalamitätszeitraum „Borkenkäfer an Fichte gesamt“, obwohl das Modell nur
+  Bäume ab 15 cm befällt (Kupferstecher an jungen Fichten nicht eigens abgebildet). Die modellfreie Fichtenrate in
+  `doppelzaehlung.test.js` nimmt denselben Befall wie die Kalibrierung.
+
+Getrennte Wirkung (Kalibrierung „nur Eingangswerte“ mit den alten Zielen 2018–2020, nur zum Vergleich gerechnet):
+siehe die Spalten in 9.3 und 9.4.
+
+### 9.3 Kalibrierung vorher und nachher
+
+| | H0 | r0 | rS | rg | λ | ω | rD | κ | Fehler | Überleben 2017 → 2025 | φ_E | ε |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Stand 4 | 51,72 | 0,090 | 0,526 | 4,22 | 0,725 | 0,367 | 22,4 | 1,38 | 10,24 | 0,346 | 0,27 | 0,944 |
+| nur Eingangswerte (alte Ziele 2018–2020) | 51,50 | 0,090 | 0,528 | 4,24 | 0,725 | 0,379 | 21,7 | 1,45 | 10,17 | 0,347 | 0,27 | 0,944 |
+| **neu** (Eingangswerte + Ziele „gesamt“) | 52,19 | 0,076 | 0,544 | 4,23 | 0,725 | 0,335 | 21,4 | 1,42 | 10,18 | 0,347 | 0,33 | 0,929 |
+
+H0 liegt jetzt bei 101 % des berichtigten Fichtenvorrats 2022 in Efm (vorher 90 % des alten). Das ist nicht
+unplausibel – H0 ist der befallsfähige Vorrat vor 1995, die Fläche 2022 ist schon nach der Kalamität gemessen –,
+zeigt aber, dass der kleinere Vorrat den Spielraum nach oben verengt (Obergrenze 62,2 statt 68,8 Mio. Efm). Der
+Fehler ist wegen der geänderten Ziele nicht streng mit Stand 4 vergleichbar.
+
+Befall in Mio. Fm (2025, 2026 hochgerechnet; 2012, 2017 Langzeitgrafik):
+
+| Jahr | Ziel Stand 4 | Ziel neu | Modell Stand 4 | Modell neu | Verhältnis neu |
+|---|---|---|---|---|---|
+| 2012 | 0,032 | 0,032 | 0,014 | 0,014 | 0,44 |
+| 2017 | 0,119 | 0,119 | 0,053 | 0,054 | 0,45 |
+| 2018 | 0,711 | 0,796 | 0,62 | 0,66 | 0,83 |
+| 2019 | 2,104 | 2,300 | 3,01 | 3,17 | 1,38 |
+| 2020 | 3,50 | 3,607 | 4,92 | 5,04 | 1,40 |
+| 2021 | 3,51 | 3,51 | 3,84 | 3,82 | 1,09 |
+| 2022 | 3,85 | 3,85 | 5,02 | 5,13 | 1,33 |
+| 2023 | 5,90 | 5,90 | 4,72 | 4,69 | 0,79 |
+| 2024 | 3,40 | 3,40 | 2,34 | 2,28 | 0,67 |
+| 2025 | 0,53 | 0,53 | 0,56 | 0,53 | 0,99 |
+| 2026 | 0,058 | 0,058 | 0,21 | 0,21 | 3,56 |
+| Summe 2018–2022 | 13,68 | 14,06 | 17,42 | 17,83 | 1,27 (vorher 1,27) |
+| Summe 2018–2025 | 23,51 | 23,90 | 25,03 | 25,32 | 1,06 (vorher 1,06) |
+
+Der Verlauf ist praktisch unverändert. 2019/2020 liegen weiter zu hoch, 2023/24 zu niedrig, 2026 beim 3,6-Fachen.
+
+**Dürre:** θ = 4,1 und μ = 0,3 unverändert, q 14,30 → 13,02 m³/ha (−9 %, wie die berichtigte Reihe), Fehler 0,81 →
+0,68. Modell gegen Ziel 2019 5,10 gegen 5,25 (vorher 5,60 gegen 5,77), 2020 1,53 gegen 1,31, 2022 0,14 gegen 0,63,
+2024 0,39 gegen 0,09. Der Zuschlag für unterdrückte Bäume (D̄ = 0,079) ist unverändert.
+
+**Waldbrand:** cN, βN, cA, βA unverändert (ihre Kennzahlen haben sich nicht geändert). Zahl und Fläche je 1.000 ha im
+Landesmittel bleiben also gleich (Prüfung `langzeit.test.js` unverändert bestanden). Geändert ist nur die Verteilung
+auf die Bestände: Ein reiner Nadelbestand brennt 7 % häufiger (1,98 statt 1,85), ein reiner Laubbestand 7 % seltener
+(0,034 statt 0,036). Gewichtet mit dem berichtigten Holzbodenanteil ergeben beide Gewichte zusammen wieder 1.
+
+**Sturm:** Die Grundlast der Fichte steigt je Baum um 10 % (0,279 statt 0,253 %/a des Vorrats bei Landesmittel-Höhe),
+weil dieselbe Sturmholzmenge auf weniger Fichtenfläche fällt; Buche/sLh/Eiche sinkt um 8 %. Langzeitlauf
+(`langzeit.test.js`, 200 Jahre, Realistisch): Sturmrate Fichte = 1,00 × Grundlast, Buche 1,00 × Grundlast – besteht
+(Soll 0,99–2). Langzeitabgang reiner Fichtenbestand Realistisch 1,19 → 1,25 %/a (Sturm 0,53 → 0,56, Käfer 0,66 →
+0,69).
+
+### 9.4 Zurückgehaltene Prüfungen und Vorhersage (Toleranzen aus 8.0 und 7.5, unverändert)
+
+| Prüfung | Toleranz | Stand 4 | nur Eingangswerte | neu | Ergebnis |
+|---|---|---|---|---|---|
+| 1a Summe 2003–2009 | Faktor 2 | 2,03 (8.3: 2,04) | 2,04 | **1,98** | besteht knapp (vorher verfehlt) |
+| 1b schlechtestes Einzeljahr | Faktor 3 | 5,36 (2005) | 5,39 (2005) | 5,09 (2005) | verfehlt (bekannte Abweichung) |
+| 1c Kyrill 2008 ÷ 2007 | > 1,5 | 1,53 | 1,53 | 1,57 | besteht |
+| 2 Befall 1992 (Grafik 0,11) | Faktor 3; > 1990 | 0,072; 0,043 | – | 0,075; 0,044 | besteht |
+| 3 Anteil Befallsjahre / längste ruhige Folge | 0,10–0,50 / 4–30 J. | 0,42 / 22 | – | 0,42 / 22 (17 / 22 / 32) | besteht |
+| 4 neue Welle nach 2026 | ≥ 50 % | 100 %, Median 2033 | – | 100 %, 2029–2043, Median 2031 | besteht |
+| Vorhersage bis 2022 → 2023 | Faktor 2 | 0,43 | 0,34 | **0,36** | verfehlt (bekannte Abweichung) |
+| → 2024 | Faktor 2 | 0,36 | 0,33 | 0,39 | verfehlt (bekannte Abweichung) |
+| → 2025 | Faktor 2 | 1,25 | 1,20 | 1,38 | besteht |
+| → 2026 | Faktor 2 | 14,5 | 13,7 | 16,1 | verfehlt (bekannte Abweichung) |
+| Vorhersage ohne 2018–2022: größtes Verhältnis 2019–2022 | Faktor 2 | 2,20 (2020) | 2,03 | **1,95** (2020) | besteht knapp (vorher verfehlt) |
+| → Summe 2019–2022 | Faktor 2,5 | 2,01 | 1,76 | 1,72 | besteht |
+| → 2018 | Faktor 2 | 1,09 | 0,98 | 0,91 | besteht |
+
+Wie sich die Aussagen verschieben:
+
+- **Welle 2003–2009 (Summenfaktor):** 2,04 → 1,98. Die Toleranz Faktor 2 wird jetzt knapp getroffen. Mit den
+  berichtigten Eingangswerten allein bliebe es bei 2,04; die Verschiebung kommt aus der einheitlichen Zielreihe
+  „Borkenkäfer gesamt“ 2018–2020 (höhere Ziele 2018–2020 → kleineres Gedächtnis ω in der Kalibrierung 2010–2026,
+  0,65 statt 0,72; das Abklingen 2004/05 wird etwas weniger überschätzt). Das ist keine Modellverbesserung und hängt
+  an 1 % Abstand zur Grenze. Einzeljahre (Modell ÷ Beobachtung): 2003 0,77 (unter der Spanne, Faktor 1,07), 2004
+  2,85, 2005 5,09, 2006 1,69, 2007 2,96, 2008 1,75, 2009 1,26.
+- **Vorhersage 2023–2026** (kalibriert bis 2022): 2023 0,43 → 0,36 (schlechter; mit den Eingangswerten allein 0,34),
+  2024 0,36 → 0,39, 2026 14,5 → 16,1. κ läuft wie bisher gegen das Mittelfeld (1.000), H0 an die – jetzt kleinere –
+  Obergrenze 62,2. Der kleinere Fichtenvorrat begrenzt den Vorrat, den die Kalibrierung bis 2022 für die späten Jahre
+  bereithalten kann; 2023 wird deshalb noch stärker unterschätzt. Aussage unverändert: Ohne die Jahre nach dem Gipfel
+  ist der Einbruch nicht vorhersagbar.
+- **Vorhersage 2018–2022** (kalibriert ohne diese Jahre): größtes Verhältnis 2,20 → 1,95, Summe 2,01 → 1,72. Beide
+  Teile (Eingangswerte 2,03, Ziele „gesamt“ 1,95) tragen dazu bei; die Grenze 2 wird knapp eingehalten.
+- **Sturm-Grundlast:** Fichte +10 % je Baum (siehe 9.3), regional unverändert.
+- **Brandraten:** Landesmittel unverändert; Nadelbestände +7 %, Laubbestände −7 %.
+- **Klimastufen** (`werkzeug/klimastufen.mjs`, Start nach der Geschichte bis 2026, verbleibende Fichtenstämme in %,
+  planar-kollin / submontan / montan):
+
+| Grad | nach 30 J. vorher | nach 30 J. neu | nach 50 J. vorher | nach 50 J. neu |
+|---|---|---|---|---|
+| Lehrjahre | 95 / 95 / 95 | 95 / 94 / 94 | 92 / 91 / 91 | 91 / 90 / 90 |
+| Realistisch | 79 / 83 / 85 | 77 / 82 / 84 | 64 / 72 / 75 | 62 / 70 / 73 |
+| Klimakrise | 48 / 57 / 63 | 45 / 54 / 60 | 12 / 20 / 29 | 11 / 18 / 27 |
+
+  Die Fichte verliert in allen Stufen 1–3 Prozentpunkte mehr, vor allem durch die höhere Sturm-Grundlast je Baum
+  (Realistisch nach 50 J.: Sturm 16–17 → 18–19 %).
+- **Doppelzählung:** Fichte im Landesmittel gegen die Reihen 2018–2022 1,58 → 1,42 (Soll Faktor 1,6; vorher knapp an
+  der Grenze, jetzt mit Abstand), weil die modellfreie Rate mit kleinerem Vorrat und Zielen „gesamt“ steigt (5,4 →
+  6,1 %/a). Gegen BWI 3,92 → 3,99 (bekannte Abweichung [3,3; 4,4]); Reihen ÷ BWI 2,48 → 2,80. WZE-Ausfallrate 1,57 →
+  1,61 (Soll Faktor 2,5). Überleben 2018–2025 im Landesmittel 0,353 → 0,351 (Band 0,350–0,399). Kiefer 0,55 %/a,
+  Eiche 1,02 %/a, Mischbestand 0,83 %/a – praktisch unverändert.
+
+### 9.5 Umgestellte Prüfungen (einzeln)
+
+1. `test/einheiten.test.js`, „Sturm-Grundlast als Vorratsanteil: Fichte 0,97 ÷ 384 je Jahr“ → „Sturm-Grundlast als
+   Vorratsanteil: Sturmholz je ha der Gruppe ÷ Hektarvorrat je Jahr“. Soll vorher fest 0,97 ÷ 384 und 0,13 ÷ 325, jetzt
+   aus den Kennzahlen `rn-wind-je-ha-fichte-2020-2025-th` ÷ `wt-fichte-vorrat-bwi3` (1,07 ÷ 384) und
+   `rn-wind-je-ha-buche-slh-2020-2025-th` ÷ `vorrat-bwi4-th` (0,12 ÷ 325). Reine Eingangswert-Umstellung.
+2. `test/doppelzaehlung.test.js`, Hilfsfunktion `datenRate1822` (Prüfungen „Fichte im Landesmittel gegen die
+   Befalls- und Sturmholzreihe“ und „gegen BWI – bekannte Abweichung“): Befall 2018–2022 vorher aus
+   `em-buchdrucker-befall-2018-gb-th`, `-2019-gb-th`, `-2020-th`, `-2021-th`, `-2022-th` (13,68 Mio. Fm), jetzt aus
+   `beobachtungKaefer()` wie die Kalibrierung (14,06 Mio. Fm, 9.2). Toleranzen unverändert.
+3. `test/zurueckgehalten.test.js`, „Zurückgehalten 1“: bekannte Abweichung der Summe 2003–2009 (dokumentiert [2; 2,5])
+   aufgehoben, weil der Wert (1,98) im Sollbereich liegt; jetzt gewöhnliche Prüfung Soll (0,5; 2). Toleranz
+   unverändert. Die bekannte Abweichung des größten Jahresfaktors ([3; 6,5], 5,09) bleibt.
+4. `test/vorhersage.test.js`, „Vorhersage: kalibriert bis 2022, vorhergesagt 2023–2026“: dokumentierter Bereich der
+   bekannten Abweichung 2023 [0,38; 0,55] → [0,30; 0,45] (Wert 0,36); Soll [0,5; 2] unverändert. 2024 ([0,30; 0,48],
+   0,39) und 2026 ([11; 20], 16,1) unverändert.
+5. `test/vorhersage.test.js`, „Vorhersage: kalibriert ohne 2018–2022“: bekannte Abweichung des größten Verhältnisses
+   2019–2022 (dokumentiert [2,0; 2,6]) aufgehoben, weil der Wert (1,95) im Sollbereich liegt; jetzt gewöhnliche
+   Prüfung Soll (0,5; 2).
+6. `test/nester.test.js`, „Nester: Bäume eines Nestes liegen beieinander …“: Die Kompaktheitsgrenze (Radius ≤
+   2·√(n·Fläche je Baum ÷ π) + 15 m) wird nach der Neukalibrierung von einem Nest mit 7 Bäumen überschritten (44 m
+   gegen 37 m, Verhältnis 1,19). Ursache ist die verschobene Zufallsfolge, nicht das Nestverfahren: Mit dem alten Stand
+   überschreiten 2 von 10 Startwerten (11–20) die Grenze (größtes Verhältnis 1,32), mit dem neuen ebenfalls 2 von 10
+   (1,24); Startwert 11 lag vorher zufällig darunter (0,94). Betroffen sind kleine Nester in Lücken der
+   Vorjahresnester. Jetzt bekannte Abweichung: größtes Verhältnis Radius ÷ Grenze, Soll [0; 1] unverändert,
+   dokumentiert [1; 1,4]. Startwert nicht gewechselt.
+
+### 9.6 Spielannahmen
+
+Keine neue Spielannahme. Geänderte Begründungstexte in `annahmen.json`: `brand-nadel-laub-gewicht` (98,3 ÷ 49,7 und
+1,7 ÷ 50,3), `kaefer-wze-band` (Band 0,35–0,40), `kaefer-einschlag-vergleich` (Ziele 2018–2024 „gesamt“),
+`kaefer-befall-einheit` (ε = 0,93).
+
+### 9.7 Was schlechter wurde, was offen bleibt
+
+- Schlechter: Vorhersage 2023 (0,43 → 0,36), 2026 (14,5 → 16,1); H0 liegt jetzt über dem berichtigten
+  Fichtenvorrat 2022; Fichte in den Klimastufen 1–3 Punkte weniger.
+- Besser oder knapp innerhalb: Summe der Welle 2003–2009 (1,98), Vorhersage ohne 2018–2022 (1,95), Fichte gegen Reihen
+  (1,42). Alle drei liegen nahe an ihrer Grenze; das ist kein Gütebeleg.
+- Offen: getrennte Befallszahlen Buchdrucker/Kupferstecher ab 2020 und für ruhige Jahre (FEHLENDE-PARAMETER.md);
+  `em-fichtenvorrat-th-2022` bleibt Schätzung (BWI-3-Hektarvorrat × BWI-4-Fläche); die Kompaktheitsprüfung der Nester
+  hängt am Startwert (eine Prüfung über mehrere Startwerte wäre robuster, ist aber eine neue Prüfung).
+- `em-buchdrucker-befall-endemisch-anteil-th` (Vfm-Bezug, 1,05·10⁻⁴) und das e des Moduls (Efm-Bezug, 1,31·10⁻⁴)
+  unterscheiden sich um den Faktor 0,8 – gewollt, aber leicht zu verwechseln.
+
+### 9.8 Prüfungen
+
+```
+$ node simulation/ereignisse/werkzeug/baue_kennzahlen.mjs --pruefen
+kennzahlen.json ist aktuell
+$ node simulation/ereignisse/werkzeug/kalibriere.mjs --pruefen
+kalibrierung.json ist aktuell
+$ cd simulation/ereignisse && node --test
+ℹ tests 123   ℹ pass 123   ℹ fail 0   ℹ cancelled 0   ℹ skipped 0   ℹ todo 0   (122 s)
+```
+
+- 61 Prüfungen; `node --test` im Modulordner führt jede zweimal aus (einmal direkt, einmal über `test/index.js`), dazu
+  `test/index.js` selbst.
+- Vor dem Neubau schlug nur „kennzahlen.json entspricht der Wissensbasis und den Parametern“ fehl (Kennzahlenkopie
+  bewusst alt). Nach dem Neubau ohne Nachführung schlugen zusätzlich die Sturm-Grundlast „0,97 ÷ 384“, „kalibrierung.json
+  ist reproduzierbar“ und die Vorhersage bis 2022 fehl; nach der Neukalibrierung außerdem die Nester-Kompaktheit
+  (9.5, Punkt 6). Alle sind wie in 9.5 beschrieben behandelt.
+- `langzeit.test.js` und `doppelzaehlung.test.js` lesen `simulation/kern/koeffizienten.json` (nur die
+  Sterblichkeits-Teilperioden). Der Kern wird parallel geändert (Lichtkoeffizient Buche/Tanne); ein Schwanken dieser
+  Prüfungen wurde in diesem Lauf nicht beobachtet.

@@ -29,12 +29,12 @@ test('1 Hainich-Gleichgewicht: Zuwachs (Soll 7,2 m³/ha/a, Spanne 6,7–7,7; bek
   innen(hainich.zuwachs, soll.spanne[0], soll.wert * 1.25, 'Zuwachs');
 });
 
-test('1 Hainich-Gleichgewicht: Vorrat und Stammzahl stabil (± 10 % über 50 Jahre; bekannte Abweichung Vorrat: 1,10–1,13) [unabhängig]', () => {
+test('1 Hainich-Gleichgewicht: Vorrat und Stammzahl stabil (± 10 % über 50 Jahre) [unabhängig]', () => {
   // Stand 2 hatte die Vorratsgrenze auf 1,12 geweitet; Stand 3 setzte sie auf den Sollwert zurück (1,098).
-  // Stand 4: Das Alterssterben dicker Buchen gilt nur ungenutzt (BWI Thüringen: in genutzten Wäldern sagt es
-  // fast doppelt so viele tote dicke Buchen voraus wie beobachtet); der genutzte Plenterwald erreicht 1,108
-  // (Prüfbericht Stand 4).
-  bekannteAbweichung(hainich.ende.V / hainich.start.V, [0.9, 1.1], [1.1, 1.13], 'Vorrat Ende/Start');
+  // Stand 4: Das Alterssterben dicker Buchen gilt nur ungenutzt; der genutzte Plenterwald erreichte 1,108
+  // (bekannte Abweichung 1,10–1,13). 20.12.2026 (Lichtkoeffizient Buche 0,146): 1,088, wieder im Sollbereich;
+  // die bekannte Abweichung ist aufgehoben (Prüfbericht Abschnitt 16).
+  innen(hainich.ende.V / hainich.start.V, 0.9, 1.1, 'Vorrat Ende/Start');
   innen(hainich.ende.N / hainich.start.N, 0.9, 1.1, 'Stammzahl Ende/Start');
 });
 
@@ -71,12 +71,15 @@ test('2 Keula ohne Nutzung: Vorrat nach 45 Jahren (Soll 775 m³/ha ± 10 %; beka
   bekannteAbweichung(ohne.ende.V / soll, [0.9, 1.1], [0.7, 0.8], 'Vorrat/Soll');
 });
 
-test('2 Keula ohne Nutzung: Einwuchs bricht ein (Soll unter 25 % des Anfangs; bekannte Abweichung Stand 3: 25–50 %) [unabhängig]', () => {
+test('2 Keula ohne Nutzung: Einwuchs bricht ein (Soll unter 25 % des Anfangs; bekannte Abweichung seit 20.12.2026: 50–80 %) [unabhängig]', () => {
   // Mechanismus: Restlicht-Untergrenze unter Laubholz (vm-licht-tiefschatten-urwald) hält die Schicht am
   // Leben; die Exploratorien zeigen bei G über 35 m²/ha noch etwa 3,7 Einwüchse je ha und Jahr.
+  // Stand 3/4: Band 25–50 % (0,42). 20.12.2026: Mit c Buche 0,146 liegt reine Buche schon ab G = 23,8 m²/ha
+  // auf der Untergrenze (3,1 %); Keula startet bei 23,4 m²/ha, der Einwuchs hängt danach kaum noch von G ab
+  // (0,66). Verschlechterung, Sollbereich unverändert (Prüfbericht Abschnitt 16).
   const erst = ohne.verlauf[0].einwuchs5;
   const letzt = ohne.verlauf[ohne.verlauf.length - 1].einwuchs5;
-  bekannteAbweichung(letzt / erst, [0, 0.25], [0.25, 0.5], `Einwuchs ${erst.toFixed(1)} → ${letzt.toFixed(1)}, Verhältnis`);
+  bekannteAbweichung(letzt / erst, [0, 0.25], [0.5, 0.8], `Einwuchs ${erst.toFixed(1)} → ${letzt.toFixed(1)}, Verhältnis`);
 });
 
 test('2 Keula ohne Nutzung: Stammzahl (Soll 232/ha; bekannte Abweichung: Modell deutlich höher, höchstens 3fach)', () => {
@@ -90,8 +93,9 @@ test('3 Keula mit Plenternutzung 1957–2011: Vorrat (Soll 377 m³/ha, ± 15 %)'
   innen(r.ende.N, 262, 2.2 * 262, 'Stammzahl');
 });
 
-test('7 Strukturverlust ohne Nutzung nach 20–50 Jahren (Maß: Einwuchs unter 25 % des Ausgangswerts; bekannte Abweichung Stand 3: kein Verlust in 45 Jahren) [unabhängig]', () => {
+test('7 Strukturverlust ohne Nutzung nach 20–50 Jahren (Maß: Einwuchs unter 25 % des Ausgangswerts; bekannte Abweichung: kein Verlust in 45 Jahren, kleinstes Verhältnis seit 20.12.2026 50–80 %) [unabhängig]', () => {
   // Gleicher Mechanismus wie Testfall 2 (Einwuchs). Geprüft wird das kleinste Verhältnis zum Anfang.
+  // Band Stand 3/4: 25–50 %; 20.12.2026 (c Buche 0,146): 50–80 %, siehe Testfall 2.
   const s = wert('strukturverlust-ohne-nutzung-plenter-ch').spanne;
   const erst = ohne.verlauf[0].einwuchs5;
   const jahr = ohne.verlauf.find((v) => v.einwuchs5 < 0.25 * erst)?.jahr;
@@ -100,7 +104,7 @@ test('7 Strukturverlust ohne Nutzung nach 20–50 Jahren (Maß: Einwuchs unter 2
     throw new Error(`Strukturverlust im Jahr ${jahr} – bekannte Abweichung im Prüfbericht aufheben`);
   }
   const kleinst = Math.min(...ohne.verlauf.map((v) => v.einwuchs5)) / erst;
-  bekannteAbweichung(kleinst, [0, 0.25], [0.25, 0.5], 'kleinstes Einwuchsverhältnis');
+  bekannteAbweichung(kleinst, [0, 0.25], [0.5, 0.8], 'kleinstes Einwuchsverhältnis');
 });
 
 test('8 Hintergrundsterblichkeit ungenutzt (Soll 1,0–2,0 %/a; bekannte Abweichung: 0,4–1,0 %/a) [unabhängig]', () => {

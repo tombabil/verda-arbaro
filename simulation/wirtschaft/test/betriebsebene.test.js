@@ -165,8 +165,9 @@ test('Betriebsebene: Thüringer Prüfbetrieb 250 ha, Einschlag gemischter Betrie
 
 // Größenklassen (Übersicht 8): Fläche = mittlere Holzbodenfläche der Klasse, Einschlag der Klasse, Baumartenanteile aller
 // Privatwaldbetriebe (die Klassen weichen davon um höchstens 12 Punkte ab).
-const GROESSEN = { '200-500ha': null, '500-1000ha': [25, 75], 'ab-1000ha': null }; // Band: dokumentiert +50 ± 25 €/ha (Stand 3: +71)
-// Bekannt (Stand 4, wie Stand 3): 500–1.000 ha: Modell über dem Soll (dokumentiertes Band in GROESSEN).
+const GROESSEN = { '200-500ha': null, '500-1000ha': null, 'ab-1000ha': null }; // Stand 4: 500–1.000 ha bekannt, Band +50 ± 25 €/ha (Stand 3: +71)
+// Stand 5: 500–1.000 ha wieder im Soll (+43 gegen ± 48,6 €/ha), weil die motormanuellen Erntekosten jetzt auf dem Kostenstand
+// der Harvesterkosten stehen; bekannte Abweichung aufgehoben.
 
 test('Betriebsebene: Reinertrag I je Betriebsgröße gegen TBN-Größenklassen (Soll: TBN ± 10 % des Ertrags)', opt, (t) => {
   for (const [g, band] of Object.entries(GROESSEN)) {

@@ -2,7 +2,7 @@
 
 Erster Simulationskern von Verda Arbaro. Er rechnet einen Bestand Jahr für Jahr als Liste von Einzelbäumen, ohne Abstände zwischen den Bäumen (abstandsunabhängig). Die Lage der Bäume (x, y in m) gibt es nur für die spätere Darstellung; sie ändert sich nie, auch nicht beim Entnehmen (der Stock bleibt, wo der Baum stand). Ökonomie, Schadereignisse und Grafik gehören nicht zum Kern.
 
-Stand: erste Fassung. Wie gut der Kern trifft, steht in [PRUEFBERICHT.md](PRUEFBERICHT.md).
+Stand: erste Fassung (Koeffizienten Stand 4, am 20.12.2026 mit dem berichtigten Lichtkoeffizienten der Buche 0,146 neu erzeugt). Wie gut der Kern trifft, steht in [PRUEFBERICHT.md](PRUEFBERICHT.md).
 
 ## Aufbau
 
@@ -155,7 +155,8 @@ Jede Literaturzahl steht mit Wert, Spanne, Einheit und Quelle in `koeffizienten.
 - Buche und Kiefer wachsen auf Ertragsklasse I deutlich langsamer als in den NW-FVA-Tafeln, Fichte und Eiche passen.
 - Die Sterbegleichung stammt aus genutzten Wäldern: Unterdrückte kleine Bäume sterben im Modell kaum. Ohne Nutzung bleibt deshalb zu lange eine dichte Unterschicht stehen, bis die Dichteobergrenze greift. Auf den ungenutzten Hainich-Flächen der Exploratorien (G 22–44 m²/ha, 2009–2016) trifft das BWI-Modell das beobachtete Sterben allerdings (eher zu hoch); ein Zusatz verbessert die Vorhersage nicht. Für Bestände über etwa 40 m²/ha (Keula) gibt es dort kaum Daten. In der Periode mit den Dürrejahren starben auf denselben Flächen dreimal so viele Bäume, vor allem unterdrückte.
 - Die Dichteobergrenze (Döbbeler, Nordwestdeutschland) erlaubt der Buche nur etwa 43 m²/ha; im ungenutzten Keula wurden höhere Vorräte gemessen. Stand 3 macht daraus ein stetiges Dichtesterben, die Grenze hält aber im Mittel; Keula ohne Nutzung bleibt rund 25 % unter dem gemessenen Vorrat.
-- Einwuchs: Im Buchenplenterwald etwa 10 je ha und Jahr. Der alte Sollwert 60 ist umstritten; belegbar sind etwa 4–17 (Wissensbasis, Testfall 1). Die Restlicht-Untergrenze hält die Verjüngung auch unter dichtem Buchenschirm am Leben; der Einwuchs bricht ohne Nutzung deshalb nicht so stark ein, wie Keula und Zingg es beschreiben (Exploratorien: bei G über 35 m²/ha noch etwa 3,7 je ha und Jahr).
+- Einwuchs: Im Buchenplenterwald etwa 7 je ha und Jahr (bis 19.12.2026: 10). Der alte Sollwert 60 ist umstritten; belegbar sind etwa 4–17 (Wissensbasis, Testfall 1). Die Restlicht-Untergrenze hält die Verjüngung auch unter dichtem Buchenschirm am Leben; der Einwuchs bricht ohne Nutzung deshalb nicht so stark ein, wie Keula und Zingg es beschreiben (Exploratorien: bei G über 35 m²/ha noch etwa 3,7 je ha und Jahr).
+- Licht unter Buche (seit 20.12.2026, c = 0,146): Reine Buche erreicht die Restlicht-Untergrenze (3,1 %) schon bei 23,8 m²/ha, also bei der Grundfläche des Thüringer Plenterwalds. Darüber hängen Bodenlicht, Verjüngung und Einwuchs unter reiner Buche nicht mehr von der Grundfläche ab; der Einbruch des Einwuchses ohne Nutzung (Keula) ist noch schwächer als vorher (Prüfbericht Abschnitt 16). Der Lichtkoeffizient selbst ist eine eigene Rechnung aus Simulationswerten („nur Größenordnung“).
 - Die Kippschwelle des Nachwuchses nach Schütz (10-cm-Buche bei 25–27 m²/ha nahe null) gibt der Kern nicht wieder: Er folgt der BWI, in der stark unterdrückte dünne Buchen noch etwa 1,2–1,6 mm/a wachsen.
 - Abstandsunabhängig: Z-Baum-Freistellung entnimmt die stärksten Nicht-Z-Bäume, nicht die räumlichen Nachbarn.
 - Lichtkoeffizienten fehlen für Tanne, ALH und ALN (siehe Spielannahmen). Kiefer nutzt einen Wert für ältere Bestände; in 20–35 Jahre alten Kiefernbeständen ist es dunkler (Testfall 18).
@@ -163,7 +164,7 @@ Jede Literaturzahl steht mit Wert, Spanne, Einheit und Quelle in `koeffizienten.
 
 ## Spielannahmen
 
-1. Arten ohne eigenen Lichtkoeffizienten (Stand 3): Tanne wie Buche (0,121; schattenertragende, dichte Krone); ALH wie Eiche (0,078); ALN wie Kiefer (0,034). Fichte, Douglasie und Lärche haben seit Stand 3 gemessene Werte (`slp-sonohat-b-*`). Die Restlicht-Untergrenze gilt nur für den Laubholzanteil (Buche, Eiche, ALH, ALN), weil sie im Buchenurwald belegt ist.
+1. Arten ohne eigenen Lichtkoeffizienten (Stand 3): Tanne wie Buche (seit 20.12.2026 0,146, vorher 0,121; schattenertragende, dichte Krone); ALH wie Eiche (0,078); ALN wie Kiefer (0,034). Fichte, Douglasie und Lärche haben seit Stand 3 gemessene Werte (`slp-sonohat-b-*`). Die Restlicht-Untergrenze gilt nur für den Laubholzanteil (Buche, Eiche, ALH, ALN), weil sie im Buchenurwald belegt ist.
 2. Verjüngung: Höhenzuwachs Fichte, Douglasie, ALH wie Buche (Tanne bis Stand 3 ebenfalls, seit Stand 4 eigene Beziehung, Spielannahme 28); Kiefer, Lärche, ALN wie Eiche. Schattensterben Tanne wie Buche, alle übrigen wie Ahorn. Kompensationspunkt wie bei der Zuordnung des Höhenzuwachses.
 3. Verjüngung: 1 %/a Sterben ab 20 % Licht, linear zwischen Kompensationspunkt und 20 %; unter dem Kompensationspunkt steigt die Rate bis zum Doppelten.
 4. Ligot-Funktion mit α = 0 und über 3 m Höhe hinaus verwendet; Derbholzschwelle in der Verjüngungsschicht bei 9 m Höhe.

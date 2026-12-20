@@ -16,10 +16,12 @@ import { parametersatz, annahmen } from '../daten.js';
 const z = W.standardZahlen();
 const opt = KERN ? {} : { skip: KERN_GRUND };
 const GRUPPEN = ['fichte', 'kiefer', 'buche', 'eiche'];
+// Stand 5: Die Ausbeute steht in der Spielannahme sa-stammholzausbeute (ausbeute_prozent), nicht mehr in den Kennzahlen
+// wm-th-stammholzausbeute-* (veraltet laut Gegenprüfung 20.12.2026); „ohne Ausbeute“ setzt daher die Annahme auf 100 %.
 const ohneAusbeute = W.erzeugeZahlen({
   parametersatz,
-  kennzahlen: Object.values(W.KENNZAHLENDATEIEN).flat().map((e) => (e.id?.startsWith('wm-th-stammholzausbeute-') ? { ...e, wert: 100 } : e)),
-  annahmen,
+  kennzahlen: Object.values(W.KENNZAHLENDATEIEN).flat(),
+  annahmen: annahmen.map((e) => (e.id === 'sa-stammholzausbeute' ? { ...e, ausbeute_prozent: Object.fromEntries(Object.keys(e.ausbeute_prozent).map((g) => [g, 100])) } : e)),
 });
 
 /** Stammholzanteil am Verkauf für die BWI-Nutzungsverteilung einer Gruppe (ein Baum je Klasse und Art, Klassenmitte). */
@@ -43,14 +45,15 @@ function nutzungsmix(zahlen, gruppe) {
   return (100 * st) / ve;
 }
 
-// (1) Einstellung, verdichtet: Die Ausbeute wurde an den Einzelbäumen eingestellt; mit der verdichteten Verteilung
-// (Klassenmitten) muss die Statistik bis auf ±5 Punkte getroffen werden (Klassenbildung). Keine unabhängige Prüfung.
+// (1) Einstellung, verdichtet: Stand 4 stellte die Ausbeute an den Einzelbäumen ein, Stand 5 an dieser verdichteten
+// Verteilung (Klassenmitten; die Einzelbäume liegen nicht im Repository). Toleranz unverändert ±5 Punkte. Keine
+// unabhängige Prüfung. Eiche: Ziel auch mit 100 % Ausbeute nicht exakt erreichbar (33,75 gegen 34,1 %).
 test('Einstellung: BWI-Nutzungsmix Thüringen gegen Einschlagsstatistik Thüringen 2013–2022 (Soll ±5 Punkte, nicht unabhängig)', opt, (t) => {
   for (const g of GRUPPEN) {
     const ist = nutzungsmix(z, g);
     const ohne = nutzungsmix(ohneAusbeute, g);
     const soll = z.wert(`wm-th-stammholzanteil-${g}-2013-2022`);
-    t.diagnostic(`${g}: Modell ${ist.toFixed(1)} % (ohne Ausbeute ${ohne.toFixed(1)} %), Statistik ${soll} %, Ausbeute ${z.wert(`wm-th-stammholzausbeute-${g}`)} %`);
+    t.diagnostic(`${g}: Modell ${ist.toFixed(1)} % (ohne Ausbeute ${ohne.toFixed(1)} %), Statistik ${soll} %, Ausbeute ${(100 * W.stammholzausbeute(z, g)).toFixed(1)} %`);
     assert.ok(Math.abs(ist - soll) <= 5, `${g}: ${ist.toFixed(1)} gegen ${soll}`);
   }
 });
@@ -80,10 +83,12 @@ test('Stammholzausbeute: Stammholz = Ausbeute × maßgerechtes Stammholz, Rest R
     const ohne = W.sortiereBaum(baum, { zahlen: ohneAusbeute });
     const s = W.summen(mit);
     const s0 = W.summen(ohne);
-    assert.ok(Math.abs(s.verkauf + s.verlust - s.derbholz) < 1e-9, `${art}: Volumenerhaltung`);
     const a = W.stammholzausbeute(z, art);
+    assert.ok(Math.abs(s.verkauf + s.verlust - s.derbholz) < 1e-9, `${art}: Volumenerhaltung`);
     assert.ok(Math.abs(s.stammholz - a * s0.stammholz) < 1e-9, `${art}: Stammholz × Ausbeute`);
-    assert.ok(s.industrieholz + s.energieholz > s0.industrieholz + s0.energieholz, `${art}: mehr Raumholz`);
+    // Stand 5: Eiche hat die Ausbeute 100 % (sa-stammholzausbeute); dann bleibt das Raumholz gleich statt größer.
+    if (a < 1) assert.ok(s.industrieholz + s.energieholz > s0.industrieholz + s0.energieholz, `${art}: mehr Raumholz`);
+    else assert.ok(Math.abs(s.industrieholz + s.energieholz - (s0.industrieholz + s0.energieholz)) < 1e-12, `${art}: Raumholz gleich bei Ausbeute 100 %`);
     for (const g of ['A', 'B', 'C', 'D']) {
       const anteil = (x) => x.posten.filter((p) => p.sortiment === 'stammholz' && p.guete === g).reduce((q, p) => q + p.volumen, 0) / W.summen(x).stammholz;
       if (s.stammholz > 0) assert.ok(Math.abs(anteil(mit) - anteil(ohne)) < 1e-9, `${art}: Güteanteil ${g}`);

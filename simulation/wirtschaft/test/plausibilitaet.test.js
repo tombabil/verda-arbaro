@@ -58,10 +58,12 @@ const SORTENTAFEL_BEKANNT = {
   // Stand 4 (Stammholzausbeute nach der Thüringer Einschlagsstatistik): Das Modell liegt bei starkem Holz unter den
   // Tafeln von 1989, die gesunde Bestände ohne Absatzabschläge beschreiben (PRUEFBERICHT.md, Stand 4).
   fichte: { 30: 75, 34: 79, 40: 81, 50: 84, 60: 85 },
-  kiefer: { 20: 52, 60: 87 },
-  laerche: { 20: 45, 40: 85, 50: 86, 60: 87 },
+  // Stand 5 (Ausbeute neu eingestellt): Kiefer 60, Lärche 40/50 und Eiche 40/50 jetzt in der Hülle (Stand 4: 87; 85, 86;
+  // 54, 58), Lärche 25 neu außerhalb, Lärche 60 nachgeführt (Stand 4: 87).
+  kiefer: { 20: 52 },
+  laerche: { 20: 45, 25: 70, 60: 90 },
   buche: { 25: 4, 30: 21, 34: 31, 40: 38, 50: 45, 60: 44 },
-  eiche: { 20: 0, 25: 3, 30: 21, 34: 39, 40: 54, 50: 58 },
+  eiche: { 20: 0, 25: 3, 30: 21, 34: 39 },
 };
 
 test('Stammholzanteil gegen Bestandessortentafeln (Soll: Tafel in der Hülle der Praxis-Zöpfe 13–18 cm o. R. ± 5 Punkte; Laubholz ± 10)', opt, (t) => {
@@ -127,7 +129,7 @@ function tafelerloes(art, hiebe) {
   return summe / menge;
 }
 
-const ERLOES_BEKANNT = { eiche: 0.89 }; // Stand 4: Eiche 0,89 (Stand 3: 0,90 im Soll); Fichte 0,92, Buche 0,91 knapp im Soll
+const ERLOES_BEKANNT = {}; // Stand 5: keine (Eiche 0,90 wieder im Soll); Stand 4: Eiche 0,89 (Stand 3: 0,90 im Soll); Fichte 0,92, Buche 0,91 knapp im Soll
 
 test('Erlös je Fm gegen Tafelerlös (Sortentafel × Preise Sachsen-Anhalt 2022–2024; Soll: ±10 %)', opt, (t) => {
   for (const art of Object.keys(HIEBE)) {

@@ -11,8 +11,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { regionAusGeschichte, bestandJahr } from '../index.js';
 import { bestandAus, zufallAus, bekannteAbweichung, fichteLandesmittel } from './hilfen.js';
-import { wert, reihe, annahme } from '../kennzahlen.js';
+import { reihe, annahme } from '../kennzahlen.js';
 import { fichtenvorratEfm } from '../kaefer.js';
+import { beobachtungKaefer } from '../werkzeug/kalibriere.mjs';
 import KERN from '../../kern/koeffizienten.json' with { type: 'json' };
 
 const TP = KERN.mortalitaet.teilperioden_ci2017;
@@ -71,8 +72,10 @@ const LM1322 = fichteLandesmittel({ von: 2013, bis: 2022, verlauf: VERLAUF26, ph
 
 /** Modellfreie Periodenrate 2018–2022 aus Befall und Wind-Schadholz der Fichtengruppe (Anteil des Vorrats je Jahr). */
 function datenRate1822() {
-  const befall = wert('em-buchdrucker-befall-2018-gb-th') / 1e6 + wert('em-buchdrucker-befall-2019-gb-th') / 1e6
-    + wert('em-buchdrucker-befall-2020-th') + wert('em-buchdrucker-befall-2021-th') + wert('em-buchdrucker-befall-2022-th');
+  // 20.12.2026: Befall wie das Kalibrierziel (Borkenkäfer an Fichte gesamt, Buchdrucker und Kupferstecher)
+  const B = beobachtungKaefer().befall;
+  let befall = 0;
+  for (let j = 2018; j <= 2022; j++) befall += B[j];
   const w = reihe('hs-schadholz-wind-fichte-th-reihe');
   let wind = 0;
   for (let j = 2018; j <= 2022; j++) wind += w.get(j) / 1000;

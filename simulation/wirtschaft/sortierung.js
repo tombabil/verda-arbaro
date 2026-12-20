@@ -29,11 +29,13 @@
 // (sa-nicht-verwertetes-derbholz, wm-destatis-nvd-anteil-raumholz-*): ein fester Anteil des Holzes oberhalb
 // des Stammholzes (Industrie-/Energieholz) wird nicht verkauft und zählt zum Ernteverlust.
 //
-// Stand 4: Stammholzausbeute (sa-stammholzausbeute, wm-th-stammholzausbeute-*). Nicht jeder nach Maß
+// Stand 4: Stammholzausbeute (sa-stammholzausbeute). Nicht jeder nach Maß
 // stammholztaugliche Abschnitt wird als Stammholz verkauft (Güte, Fäule, Krümmung, Schadholz, Markt). Der
 // Anteil je Holzartengruppe ist an der Thüringer Einschlagsstatistik 2013–2022 eingestellt, angewandt auf die
-// in der BWI 2012–2022 genutzten Thüringer Probebäume. Der nicht ausgebeutete Teil wird Raumholz (mit NVD,
-// Raumübermaß und Aufteilung in Industrie- und Energieholz).
+// in der BWI 2012–2022 genutzten Thüringer Probebäume (Stand 5: neu eingestellt an der verdichteten Verteilung
+// wm-bwi-th-nutzung-bhd-verteilung; Werte in sa-stammholzausbeute.ausbeute_prozent, weil die Kennzahlen
+// wm-th-stammholzausbeute-* laut Gegenprüfung vom 20.12.2026 veraltet sind). Der nicht ausgebeutete Teil wird
+// Raumholz (mit NVD, Raumübermaß und Aufteilung in Industrie- und Energieholz).
 
 import { passeSchaftform, volumenOhneRinde } from './schaftform.js';
 
@@ -196,13 +198,17 @@ export function nvdAnteil(zahlen, art) {
 }
 
 /**
- * Stammholzausbeute (Stand 4): Anteil des nach Maß stammholztauglichen Holzes, der als Stammholz verkauft wird
- * (sa-stammholzausbeute, wm-th-stammholzausbeute-*). Der Rest geht in Industrie- und Energieholz.
+ * Stammholzausbeute (Stand 4, Stand 5 neu eingestellt): Anteil des nach Maß stammholztauglichen Holzes, der als
+ * Stammholz verkauft wird (sa-stammholzausbeute: Zuordnung der Art in `wert`, Anteil je Holzartengruppe in
+ * `ausbeute_prozent`). Der Rest geht in Industrie- und Energieholz.
  */
 export function stammholzausbeute(zahlen, art) {
-  const gruppe = zahlen.eintrag('sa-stammholzausbeute').wert[art];
+  const a = zahlen.eintrag('sa-stammholzausbeute');
+  const gruppe = a.wert[art];
   if (!gruppe) throw new Error(`Wirtschaftsmodul: Baumart „${art}“ ist in sa-stammholzausbeute keiner Holzartengruppe zugeordnet.`);
-  return zahlen.wert(`wm-th-stammholzausbeute-${gruppe}`) / 100;
+  const p = a.ausbeute_prozent?.[gruppe];
+  if (typeof p !== 'number') throw new Error(`Wirtschaftsmodul: sa-stammholzausbeute nennt keine Ausbeute für die Gruppe „${gruppe}“.`);
+  return p / 100;
 }
 
 /** Kronenansatzhöhe nach Sharma u. a. (2017), Koeffizienten aus ebm-sharma-kronenansatz-*. */

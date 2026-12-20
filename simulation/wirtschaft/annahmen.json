@@ -352,8 +352,8 @@
   },
   {
     "id": "sa-harvester-preisanpassung",
-    "regel": "Die Harvester-/Forwarderkosten der Leistungstafel (Preisstand 2011, mit 20 % Unternehmergewinn) werden mit dem Verhältnis des heutigen Dienstleistungssatzes eines Harvesters (wm-hf-dienstleistungssatz-harvester-2023) zum Satz 2011 angepasst. Satz 2011 = Maschinenkosten Harvester (ve-hf-maschinenkosten-harvester) + Lohnkosten je Maschinenstunde (wm-hf-lohnkosten-je-mas-2011), einmal mit, einmal ohne Unternehmergewinn; gerechnet wird mit der Mitte beider Verhältnisse (rund 1,02 und 1,22, Mitte 1,12). Derselbe Faktor gilt für den Forwarder.",
-    "begruendung": "Eine aktuelle, frei zugängliche Kostentafel nach Stückvolumen gibt es nicht; ein amtlicher Preisindex für forstliche Dienstleistungen wurde nicht gefunden. Die Kalkulation des österreichischen Lohnunternehmerverbands (2023) ergibt 244 €/h netto bei Maschinenkosten von rund 143 €/h – fast so viel wie 2011 in Bayern (156,67 €/h): Die Maschinenkosten sind kaum gestiegen, die Lohn- und Gemeinkosten deutlich. Ob die 244 €/h einen Gewinn enthalten, sagt die Quelle nicht (Gemeinkosten 13–15 %, Risiko 3–5 % sind genannt). Dazu passt, dass die mittleren Erntekosten des Thüringer Staatswalds 2014–2024 kaum gestiegen sind (27,25 → 27,68 €/Fm). Österreichischer Satz für Thüringen ist eine Übertragung.",
+    "regel": "Die Harvester-/Forwarderkosten der Leistungstafel (Preisstand 2011, mit 20 % Unternehmergewinn) werden mit dem Verhältnis des heutigen Dienstleistungssatzes eines Harvesters (wm-hf-dienstleistungssatz-harvester-2023) zum Satz 2011 angepasst. Satz 2011 = Maschinenkosten Harvester (ve-hf-maschinenkosten-harvester) + Lohnkosten des Harvesters je Maschinenstunde (wm-hf-lohnkosten-je-mas-2011, 46,35 €/MAS), einmal mit, einmal ohne Unternehmergewinn; gerechnet wird mit der Mitte beider Verhältnisse (rund 1,00 und 1,20, Mitte 1,10; bis Stand 4 mit dem gemeinsamen zurückgerechneten Lohn 43,2 €/MAS: 1,02 und 1,22, Mitte 1,12). Derselbe Faktor gilt für den Forwarder.",
+    "begruendung": "Eine aktuelle, frei zugängliche Kostentafel nach Stückvolumen gibt es nicht; ein amtlicher Preisindex für forstliche Dienstleistungen wurde nicht gefunden. Die Kalkulation des österreichischen Lohnunternehmerverbands (2023) ergibt 244 €/h netto bei Maschinenkosten von rund 143 €/h – fast so viel wie 2011 in Bayern (156,67 €/h): Die Maschinenkosten sind kaum gestiegen, die Lohn- und Gemeinkosten deutlich. Ob die 244 €/h einen Gewinn enthalten, sagt die Quelle nicht (Gemeinkosten 13–15 %, Risiko 3–5 % sind genannt). Dazu passt, dass die mittleren Erntekosten des Thüringer Staatswalds 2014–2024 kaum gestiegen sind (27,25 → 27,68 €/Fm). Österreichischer Satz für Thüringen ist eine Übertragung. Stand 5: Der heutige Satz ist ein Harvestersatz, verglichen wird deshalb nur mit dem Harvestersatz 2011 (Lohn 40,30 + Umsetzen 6,05 €/MAS laut Gegenprüfung); der Tragschleppersatz geht nur in den Rückeanteil ein. Derselbe Faktor bestimmt über sa-fva-kostenstand auch den Kostenstand der FVA-Sätze.",
     "status": "spielannahme",
     "belege": [
       "wm-hf-dienstleistungssatz-harvester-2023",
@@ -364,8 +364,8 @@
   },
   {
     "id": "sa-harvester-geltungsbereich",
-    "regel": "Die Leistungstafel wird unter 0,13 Fm Stückvolumen log-log fortgesetzt. Wo die so gerechneten Harvesterkosten (mit Gewinn und Preisanpassung) über dem Satz für motormanuelles Schwachholz liegen (erntekosten-fva-motormanuell-schwachholz), gilt dieser – auch innerhalb der Tafel (nach heutigem Preisstand ab etwa 0,15 Fm abwärts): Verfahrenswahl nach Kosten. Über 1,2 Fm gilt das kombinierte Starkholzverfahren (motormanuelle Fällung, Aufarbeitung mit Harvester; erntekosten-fva-koenigsbronner-harvester) statt des Randwerts.",
-    "begruendung": "Bisher galt außerhalb der Tafel der Randwert. Schwachholz: Die Tafelkosten steigen zur kleinsten Stückmasse steil (46,60 €/Fm bei 0,13 Fm, Preisstand 2011 ohne Gewinn; heute rund 63 €/Fm); die motormanuelle Ernte ist mit 55 €/Fm (FVA-Matrix) dort billiger und damit die belegte Obergrenze. Ein mit sinkender Stückmasse weiter steigender Satz für motormanuelles Schwachholz ist nicht belegt; deshalb bleibt der Satz unterhalb der Grenze konstant (fehlender Parameter). Sehr starkes Holz überschreitet die Aggregatgröße üblicher Harvester (Werke begrenzen den Stockdurchmesser oft auf 60 cm); dafür nennt die FVA-Matrix das Königsbronner Verfahren mit 14 €/Fm. An der Grenze 1,2 Fm springt der Satz von rund 12 auf 14 €/Fm; das ist hingenommen.",
+    "regel": "Die Leistungstafel wird unter 0,13 Fm Stückvolumen log-log fortgesetzt. Wo die so gerechneten Harvesterkosten (mit Gewinn und Preisanpassung) über dem Satz für motormanuelles Schwachholz liegen (erntekosten-fva-motormanuell-schwachholz), gilt dieser (auf den Kostenstand der Harvesterkosten gebracht, sa-fva-kostenstand) – auch innerhalb der Tafel: Verfahrenswahl nach Kosten. Über 1,2 Fm gilt das kombinierte Starkholzverfahren (motormanuelle Fällung, Aufarbeitung mit Harvester; erntekosten-fva-koenigsbronner-harvester, ebenfalls umgerechnet) statt des Randwerts.",
+    "begruendung": "Bisher galt außerhalb der Tafel der Randwert. Schwachholz: Die Tafelkosten steigen zur kleinsten Stückmasse steil (46,60 €/Fm bei 0,13 Fm, Preisstand 2011 ohne Gewinn; heute rund 63 €/Fm); die motormanuelle Ernte ist mit 55 €/Fm (FVA-Matrix) dort billiger und damit die belegte Obergrenze. Ein mit sinkender Stückmasse weiter steigender Satz für motormanuelles Schwachholz ist nicht belegt; deshalb bleibt der Satz unterhalb der Grenze konstant (fehlender Parameter). Sehr starkes Holz überschreitet die Aggregatgröße üblicher Harvester (Werke begrenzen den Stockdurchmesser oft auf 60 cm); dafür nennt die FVA-Matrix das Königsbronner Verfahren mit 14 €/Fm. An der Grenze 1,2 Fm springt der Satz von rund 12 auf 14 €/Fm; das ist hingenommen. Stand 5: Der FVA-Satz für motormanuelles Schwachholz hat den Kostenstand 2004 (Referenzstudie Forbrig 2004), der Satz des Königsbronner Verfahrens den Kostenstand 2007 (Heindl & Pausch 2007); beide werden mit sa-fva-kostenstand auf den Kostenstand 2023 der Harvesterkosten gebracht (rund 64 bzw. 16 €/Fm statt 55 bzw. 14 €/Fm). Die Grenze, unter der motormanuell billiger ist, rückt damit zu kleineren Stückmassen (rund 0,12 statt 0,15 Fm); der Sprung an der Grenze 1,2 Fm wird größer (rund 11,8 auf 15,9 €/Fm).",
     "status": "spielannahme"
   },
   {
@@ -374,7 +374,7 @@
       "bezugsentfernung_m": 150,
       "rueckeanteil_mehr_je_100m": 0.1
     },
-    "regel": "Hang: Liegt die Hangneigung über der oberen Grenze für Rückegassen (ve-fe-gassen-hangneigung-max), kommen beim Harvester die Mehrkosten des Hangvollernters gegenüber dem Harvester im Mittelblock (FVA: 21 − 15 €/Fm), beim motormanuellen Verfahren die Mehrkosten der Starkholzernte am Hang gegenüber dem Standardverfahren (FVA: 26 − 21 bzw. 20 €/Fm) hinzu. Rückeentfernung: Über der Bezugsentfernung der Leistungstafel (150 m) steigen die Rückekosten um 10 % je 100 m; der Rückeanteil an den Gesamtkosten kommt aus Maschinenkosten und Leistung der Tafel (rund 27–32 %).",
+    "regel": "Hang: Liegt die Hangneigung über der oberen Grenze für Rückegassen (ve-fe-gassen-hangneigung-max), kommen beim Harvester die Mehrkosten des Hangvollernters gegenüber dem Harvester im Mittelblock (FVA: 21 €/Fm, Kostenstand 2008, − 15 €/Fm, Kostenstand 2016), beim motormanuellen Verfahren die Mehrkosten der Starkholzernte am Hang gegenüber dem Standardverfahren (FVA: 26 €/Fm, Kostenstand 2012, − 21 bzw. 20 €/Fm, Kostenstand 2004) hinzu; Stand 5: beide Werte jeder Differenz zuerst mit sa-fva-kostenstand auf den Kostenstand 2023 gebracht. Rückeentfernung: Über der Bezugsentfernung der Leistungstafel (150 m) steigen die Rückekosten um 10 % je 100 m; der Rückeanteil an den Gesamtkosten kommt aus Maschinen- und Lohnkosten (Stand 5 getrennt: Harvester 46,35, Tragschlepper 39,22 €/MAS) und Leistung der Tafel (rund 27–32 %).",
     "begruendung": "Hangzuschlag: Differenzen der FVA-Bewertungsmatrix (Studien verschiedener Jahre), auf andere Stückmassen übertragen – eigene Vereinfachung. Rückeentfernung: In der Wissensbasis gibt es keine belegte Abhängigkeit der Forwarderleistung von der Entfernung; 10 % je 100 m ist eine eigene Abschätzung (ein Forwarderspiel mit Laden, Fahren, Abladen dauert rund eine halbe Stunde, 200 m zusätzliche Fahrstrecke bei Schrittgeschwindigkeit einige Minuten). Ohne Angabe der Entfernung kein Zuschlag. Ersetzen durch eine belegte Forwarder-Leistungstafel nach Rückeentfernung.",
     "status": "spielannahme"
   },
@@ -407,7 +407,7 @@
   },
   {
     "id": "sa-stammholzausbeute",
-    "regel": "Von jedem nach Maß stammholztauglichen Abschnitt (Mindestzopf, Mindestklasse, Laubholz bis Kronenansatz) wird nur der Anteil wm-th-stammholzausbeute-<gruppe> als Stammholz verkauft; der Rest wird Raumholz und durchläuft wie das übrige Raumholz nicht verwertetes Derbholz, Raumübermaß und die Aufteilung in Industrie- und Energieholz. Der Anteil gilt gleich für alle Abschnitte eines Baums, alle Durchmesser und alle Schadursachen. Zuordnung der Baumarten des Kerns zu den Holzartengruppen der Einschlagsstatistik in `wert`.",
+    "regel": "Von jedem nach Maß stammholztauglichen Abschnitt (Mindestzopf, Mindestklasse, Laubholz bis Kronenansatz) wird nur der Anteil ausbeute_prozent[<gruppe>] als Stammholz verkauft; der Rest wird Raumholz und durchläuft wie das übrige Raumholz nicht verwertetes Derbholz, Raumübermaß und die Aufteilung in Industrie- und Energieholz. Der Anteil gilt gleich für alle Abschnitte eines Baums, alle Durchmesser und alle Schadursachen. Zuordnung der Baumarten des Kerns zu den Holzartengruppen der Einschlagsstatistik in `wert`. Ausbeute je Holzartengruppe in `ausbeute_prozent`.",
     "wert": {
       "fichte": "fichte",
       "tanne": "fichte",
@@ -419,7 +419,49 @@
       "aln": "buche",
       "eiche": "eiche"
     },
-    "begruendung": "Stand 4. Mit der belegten Durchmesserverteilung der Thüringer Nutzung 2012–2022 (BWI-Probebäume) sortierte das Modul nach Maß 88 % (Fichte-Gruppe), 78 % (Kiefer/Lärche), 54 % (Buche-Gruppe) und 35 % (Eiche) Stammholz, die Thüringer Einschlagsstatistik derselben Jahre weist 75 / 69 / 35 / 34 % aus. Der Abstand liegt also nicht an zu starken Hiebsdurchmessern, sondern daran, dass nicht jeder maßgerechte Abschnitt als Stammholz verkauft wird (Güte, Fäule, Krümmung, Schadholz, Marktlage). Welche Abschnitte das sind, sagt keine frei zugängliche Quelle; belegt ist nur die Summe je Holzartengruppe. Daher: ein Anteil je Gruppe, gleich verteilt über die Abschnitte (Spielannahme), Höhe eingestellt an der Statistik (Kennzahlen wm-th-stammholzausbeute-*, eigene Rechnung). Die Güteanteile des verbleibenden Stammholzes bleiben die der Verkaufsmengen (sie beschreiben verkauftes Stammholz). Nicht belegt: Abhängigkeit vom Durchmesser, vom Schadholzanteil und von der Besitzart.",
-    "status": "spielannahme"
+    "ausbeute_prozent": {
+      "fichte": 85.1,
+      "kiefer": 91.1,
+      "buche": 62.6,
+      "eiche": 100.0
+    },
+    "begruendung": "Stand 4. Mit der belegten Durchmesserverteilung der Thüringer Nutzung 2012–2022 (BWI-Probebäume) sortierte das Modul nach Maß 88 % (Fichte-Gruppe), 78 % (Kiefer/Lärche), 54 % (Buche-Gruppe) und 35 % (Eiche) Stammholz, die Thüringer Einschlagsstatistik derselben Jahre weist 75 / 69 / 35 / 34 % aus. Der Abstand liegt also nicht an zu starken Hiebsdurchmessern, sondern daran, dass nicht jeder maßgerechte Abschnitt als Stammholz verkauft wird (Güte, Fäule, Krümmung, Schadholz, Marktlage). Welche Abschnitte das sind, sagt keine frei zugängliche Quelle; belegt ist nur die Summe je Holzartengruppe. Daher: ein Anteil je Gruppe, gleich verteilt über die Abschnitte (Spielannahme), Höhe eingestellt an der Statistik (Kennzahlen wm-th-stammholzausbeute-*, eigene Rechnung). Die Güteanteile des verbleibenden Stammholzes bleiben die der Verkaufsmengen (sie beschreiben verkauftes Stammholz). Nicht belegt: Abhängigkeit vom Durchmesser, vom Schadholzanteil und von der Besitzart. Stand 5 (20.12.2026): Neu eingestellt, weil die Gegenprüfung die Einstellwerte der Kennzahlen wm-th-stammholzausbeute-* (84,2 / 87,4 / 61,3 / 96,6 %) gegenüber dem Modulstand als veraltet gekennzeichnet hat (das Modul traf damit an der verdichteten Verteilung nur 74,6 / 66,4 / 33,8 / 32,7 %). Die Kennzahlen werden nicht mehr gelesen; die Werte stehen hier. Einstellung jetzt an der verdichteten, im Repository vorliegenden Verteilung wm-bwi-th-nutzung-bhd-verteilung (Klassenmitten, ein Stellvertreterbaum je Klasse und Art, Bonität 28 m) statt an den 3.852 Einzelbäumen (nicht im Repository): Bisektion, auf eine Nachkommastelle gerundet. Ergebnis 85,1 / 91,1 / 62,6 / 100 % (Modell 75,3 / 69,0 / 34,5 / 33,75 % gegen Ziel 75,3 / 69,0 / 34,5 / 34,1 %). Eiche: Ziel nicht erreichbar; selbst wenn jeder maßgerechte Abschnitt Stammholz wird, liefert die Eichen-Aushaltung (Mindestklasse 3a, Kronenansatz mit Buchenkoeffizienten) nur 33,75 %; eine Ausbeute von 100 % ist kein Befund über die Eiche, sondern zeigt die Schwäche der Aushaltung (Toleranz der Prüfung ±5 Punkte eingehalten).",
+    "status": "spielannahme",
+    "quelle_einstellung": [
+      "wm-th-stammholzanteil-fichte-2013-2022",
+      "wm-th-stammholzanteil-kiefer-2013-2022",
+      "wm-th-stammholzanteil-buche-2013-2022",
+      "wm-th-stammholzanteil-eiche-2013-2022",
+      "wm-bwi-th-nutzung-bhd-verteilung"
+    ]
+  },
+  {
+    "id": "sa-hf-lohnkosten-tragschlepper",
+    "wert": 39.22,
+    "einheit": "€/MAS (Tragschlepper: Lohn einschl. Lohnnebenkosten 34,10 + Umsetzen 5,12)",
+    "regel": "Lohnkosten je Maschinenarbeitsstunde des Tragschleppers (Forwarder) in der bayerischen Leistungstafel 2011, einschließlich Umsetzen. Genutzt für den Rückeanteil (Zuschlag Rückeentfernung); der Harvester rechnet mit wm-hf-lohnkosten-je-mas-2011 (46,35 €/MAS).",
+    "begruendung": "Kein eigener Wert, sondern Übernahme: Der Satz ist belegt (LWF 2012, Tab. 1, S. 75: Tragschlepper Maschine 62,87 €/MAS, Lohn mit Lohnnebenkosten 34,10 €, Umsetzen 5,12 €/MAS), steht in der Wissensbasis aber nur in der Anmerkung der Kennzahl wm-hf-lohnkosten-je-mas-2011 (Gegenprüfung vom 20.12.2026: „Für den Tragschlepper gelten 39,22 €/MAS (Lohn 34,10 + Umsetzen 5,12); das Modul sollte für das Rücken diesen Satz verwenden.“) und als Lohnbetrag in der Anmerkung von ve-hf-maschinenkosten-forwarder. Mit beiden Sätzen ergeben sich die Gesamtkosten der Tafel an allen fünf Stützstellen auf 0,01 €/Fm (Prüfung in stand5.test.js). Bis Stand 4 rechnete das Modul für beide Maschinen mit einem gemeinsamen zurückgerechneten Satz (43,2 €/MAS). Ersetzen durch eine eigene Kennzahl, sobald die Wissensbasis eine führt.",
+    "status": "spielannahme",
+    "belege": [
+      "wm-hf-lohnkosten-je-mas-2011",
+      "ve-hf-maschinenkosten-forwarder"
+    ]
+  },
+  {
+    "id": "sa-fva-kostenstand",
+    "regel": "Kostensätze der FVA-Bewertungsmatrix (erntekosten-fva-*, ve-fva-kosten-*) haben den Kostenstand ihrer Referenzstudie (Feld bezugsjahr der Kennzahl). Bevor das Modul sie nutzt, werden sie auf den Kostenstand der angepassten Harvesterkosten gebracht (Bezugsjahr von wm-hf-dienstleistungssatz-harvester-2023, 2023): Faktor = F^((2023 − Bezugsjahr)/(2023 − 2011)), F = Mitte der Harvester-Preisanpassung (sa-harvester-preisanpassung, Satz 2011 → 2023, Basisjahr = Bezugsjahr von ve-hf-maschinenkosten-harvester). Betroffen: motormanuell Nadelholz, Laubholz, Schwachholz (2004), Königsbronner Verfahren (2007), Hangvollernter (2008), Starkholz am Hang motormanuell (2012), Harvester im Mittelblock (2016, nur im Hangzuschlag). Die Thüringer Vergabewerte (Seilkran 2023, Gebirgsharvester 2025) und das Pferdeverfahren (2022) bleiben auf ihrem eigenen Kostenstand.",
+    "begruendung": "Die Gegenprüfung vom 20.12.2026 hat die Bezugsjahre der FVA-Sätze berichtigt: Die Matrix (2025) übernimmt die Kostenwerte ihrer Referenzstudien unverändert (motormanuelle Verfahren Forbrig 2004, „Lohnniveau seither deutlich gestiegen“). Bis Stand 4 standen diese Sätze unverändert neben den auf 2023 angepassten Harvesterkosten. Ein belegter Kostenindex für 2004–2023 (Lohn-, Tarif-, Verbraucherpreis- oder Dienstleistungsindex) ist in wissen/zahlen/ nicht vorhanden. Gewählt: das Indexverfahren, das das Modul schon nutzt (Verhältnis heutiger Dienstleistungssatz zu Satz 2011), als mittlere jährliche Steigerung (Mitte rund 0,81 %/Jahr) auf die Jahre seit der Referenzstudie übertragen. Ergebnis 2004 → 2023: Faktor rund 1,166 (motormanuell Nadelholz 21 → 24,5, Laubholz 20 → 23,3, Schwachholz 55 → 64,1 €/Fm). Einschränkungen: (1) Die Harvester-Preisanpassung beruht auf einem österreichischen Kalkulationsbeispiel und ist für eine Maschine mit hohem Kapitalanteil abgeleitet; motormanuelle Verfahren sind lohnintensiv, ihre Kosten sind vermutlich stärker gestiegen – der Faktor ist eher eine Untergrenze. (2) Die Übertragung über 2011 hinaus zurück (2004–2011) ist nicht belegt. (3) Spanne nach Gewinnannahme der Preisanpassung (1,00 bzw. 1,20): Faktor 2004 → 2023 rund 1,00 bis 1,34. Ersetzen durch einen belegten Index (z. B. Tarifentwicklung TV-Forst oder Erzeugerpreisindex forstlicher Dienstleistungen) oder durch heutige motormanuelle Unternehmersätze.",
+    "status": "spielannahme",
+    "belege": [
+      "erntekosten-fva-motormanuell-nadelholz",
+      "erntekosten-fva-motormanuell-laubholz",
+      "erntekosten-fva-motormanuell-schwachholz",
+      "erntekosten-fva-koenigsbronner-harvester",
+      "erntekosten-fva-harvester-mittelblock",
+      "erntekosten-fva-starkholz-hang-motormanuell",
+      "ve-fva-kosten-hangvollernter",
+      "wm-hf-dienstleistungssatz-harvester-2023",
+      "ve-hf-maschinenkosten-harvester"
+    ]
   }
 ]

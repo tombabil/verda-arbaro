@@ -500,3 +500,91 @@ Die Prüfung ist nicht geändert (außerhalb dieser Runde). Vorschlag: die Zuwac
 ## 15. Nachführung der Prüfung „Nichtstun“ (20.12.2026)
 
 Die Prüfung des Fichten-Altbestands gegen die Ertragstafel verlangte Zuwachs und Vorrat ohne Schäden je Startwert im Rahmen der Tafel. Mit Kern Stand 4 verschiebt sich die Zufallsfolge; bei Startwert 3 wirft ein Sturm im elften Jahr 290 m³/ha, der Zuwachs dieses Laufs liegt dann bei 213 statt 385 m³/ha. Die Tafel beschreibt den ungestörten Bestand. Geändert: Zuwachs und Vorrat ohne Schäden werden im Median der zehn Startwerte gegen die Tafel geprüft; je Startwert bleiben die Obergrenzen; der Betriebsvorrat muss in mindestens acht von zehn Läufen wachsen (vorher in jedem).
+
+## 16. Neu gerechnet nach der Gegenprüfung der Modellwerte (2026-12-20)
+
+Die Gegenprüfung hat Eingangswerte berichtigt; Kern, Ereignis-, Wirtschafts- und Geländemodul sind nachgeführt (je
+Modul eigener Abschnitt im Prüfbericht vom 20.12.2026). Am Betriebsmodul selbst ist kein Code und kein Test geändert.
+
+**Was beim Betrieb ankommt:**
+
+- Kern: Lichtkoeffizient Buche und Tanne 0,121 → 0,146 (`vm-licht-grundflaeche-koeff-buche`), Verjüngung neu
+  kalibriert (Lichtuntergrenze 3,3 → 3,1 %, Ansamung). Unter Buche ab etwa 24 m²/ha bestimmt die Untergrenze das Licht.
+  Ein Schirmhieb auf ein Ziellicht senkt G in Buchen- und Tannenbeständen tiefer.
+- Ereignisse: Fichtenfläche 186.707 → 168.774 ha, Fichtenvorrat 71,7 → 64,8 Mio. m³, Sturm-Grundlast Fichte je Baum
+  +10 %, Laubholz −8 %, Brandgewichte Nadel/Laub 1,98/0,034, Käferziele 2018–2024 als „Borkenkäfer gesamt“, neu
+  kalibriert. Die Zufallsfolge der Ereignisse verschiebt sich dadurch.
+- Wirtschaft: getrennte Lohnsätze Harvester/Tragschlepper, motormanuelle FVA-Sätze auf Kostenstand 2023 hochgerechnet
+  (Laub 20 → 23,31, Nadel 21 → 24,48 €/Fm; Spielannahme `sa-fva-kostenstand`), Stammholzausbeute neu eingestellt.
+- Gelände: Unterhang-Grenze 1,10 → 1,09, ohne Wirkung.
+
+**Prüfung „Nichtstun“ (Zeile um 136).** `schadholzFichteJeHa()` liest `rn-flaeche-fichtengruppe-2022-th` über
+`daten.js` direkt aus der Wissensbasis. Das Soll stand deshalb schon vor dieser Runde auf 4,40 Vfm/ha·a (mit der alten
+Fläche 3,98, Abschnitt 13); kein Test musste umgestellt werden. Zehn Startwerte, vorher → nachher:
+
+| Größe | Soll | vorher | nachher |
+|---|---|---|---|
+| Zuwachs + Einwuchs, Median | Tafel 385 m³/ha, Faktor 1,3 | 421 | 418 |
+| Schäden, Median (Min … Max) | 4,40 Vfm/ha·a, Faktor 2 | 3,94 (2,63 … 8,33) | 3,64 (2,72 … 18,25) |
+| Betriebsvorrat gewachsen | mindestens 8 von 10 | 10 | 9 |
+
+Bei Startwert 3 wirft jetzt ein Großsturm den Fichtenbestand (Zuwachs 199 m³/ha, Schäden 18,3 Vfm/ha·a); das ist die
+verschobene Zufallsfolge, die Abschnitt 15 schon vorsieht.
+
+### 16.1 Szenarien, Startwert 1, Laufende (vorher → nachher)
+
+„Vorher“ ist der Stand unmittelbar vor dieser Runde (alte Module, berichtigte Wissensbasis), gerechnet mit
+`node simulation/betrieb/test/bericht.js` auf einer Kopie; er weicht von Abschnitt 14 ab, weil seither Wirtschaft
+Stand 5 und weitere Kennzahlen eingegangen sind.
+
+| Szenario, Plan | Vorrat m³/ha | N/ha | G m²/ha | Bu / Fi / Ta % G | Totholz m³/ha | Kasse € | Nutzung m³ kum. | Schäden m³ kum. |
+|---|---|---|---|---|---|---|---|---|
+| Wenige Hektar, Nichts tun (2056) | 668 → 661 | 435 → 425 | 46,7 → 46,1 | 22/69/0 → 23/68/0 | 70,1 → 73,8 | −8 130 → −8 130 | 0 | 335 → 358 |
+| Wenige Hektar, Umbau mit Zaun (2056) | 139 → 133 | 534 → 416 | 11,3 → 10,0 | 66/1/14 → 70/1/7 | 3,5 → 6,8 | 36 933 → 75 399 | 986 → 2 116 | 875 → 124 |
+| Wenige Hektar, Umbau ohne Zaun (2056) | 138 → 133 | 516 → 402 | 11,1 → 9,8 | 67/1/13 → 71/1/7 | 3,4 → 6,8 | 45 476 → 83 887 | 987 → 2 116 | 874 → 124 |
+| Kleine Eigenjagd, Plenterhiebe (2076) | 353 → 354 | 393 → 377 | 24,4 → 24,4 | 100/0/0 | 9,3 → 9,3 | 824 258 → 769 643 | 19 899 → 20 140 | 2 827 → 2 480 |
+| Kleine Eigenjagd, Stilllegung (2076) | 580 → 584 | 496 → 497 | 37,7 → 37,9 | 100/0/0 | 45,5 → 44,6 | −160 200 → −160 200 | 0 | 3 445 → 3 137 |
+
+Streuung über Startwerte (Mittel, Min … Max am Laufende), vorher → nachher:
+
+| Plan | Vorrat m³/ha | Totholz m³/ha | Kasse € | Schäden m³ kum. | Fichte % G |
+|---|---|---|---|---|---|
+| Nichts tun (5) | 647 (618 … 668) → 575 (280 … 669) | 84,8 → 101,6 | −8 130 → −8 130 | 439 (335 … 641) → 685 (345 … 1 704) | 68 → 58 (21 … 69) |
+| Umbau mit Zaun (5) | 134 → 113 (32 … 139) | 6,3 → 6,0 | 66 258 → 70 913 | 372 → 404 | 1 → 2 |
+| Umbau ohne Zaun (5) | 135 → 112 (32 … 138) | 6,0 → 6,2 | 74 782 → 82 796 | 358 → 317 | 1 → 2 |
+| Plenterhiebe (3) | 353 → 353 | 9,1 → 9,1 | 862 847 → 805 665 | 2 045 → 1 865 | 0 |
+| Stilllegung (3) | 597 → 600 | 51,9 → 51,1 | −160 200 → −160 200 | 2 775 → 2 540 | 0 |
+
+Vorratswert am Start (Stellvertreter): Wenige Hektar 89 522 → 87 300 €, Kleine Eigenjagd 96 173 → 89 857 €.
+
+### 16.2 Woher die Verschiebungen kommen
+
+Zerlegt durch Läufe, in denen jeweils ein Modul auf dem alten Stand blieb (Startwert 1, Kasse am Laufende):
+
+| Plan | alles alt | alles neu | Wirtschaft alt | Kern alt | Ereignisse alt |
+|---|---|---|---|---|---|
+| Umbau mit Zaun | 36 933 | 75 399 | 77 666 | 74 925 | 35 516 |
+| Plenterhiebe | 824 258 | 769 643 | 827 168 | 767 825 | 768 226 |
+
+- **Plenterhiebe −54 600 € (−6,6 %) in 50 Jahren** kommen fast ganz aus dem Wirtschaftsmodul: Im Buchenbetrieb wird
+  motormanuell gefällt, die Sätze steigen mit dem Kostenstand 2004 → 2023 um 16,6 %. Mit altem Wirtschaftsmodul bliebe
+  die Kasse bei 827 168 €. Die Nutzung ändert sich kaum (+1 %).
+- **Umbau: Kasse verdoppelt, Tanne halbiert (14 → 7 % G)** kommen aus dem Ereignismodul, und zwar aus der verschobenen
+  Zufallsfolge: Im alten Lauf warf 2031 ein Sturm den Fichtenschirm (875 m³ Schäden), danach wuchs die Tanne im Licht;
+  im neuen Lauf bleibt der Schirm stehen, er wird planmäßig genutzt (2 116 statt 986 m³) und die Tanne steht länger im
+  Schatten. Ein gerichteter Effekt ist das nicht; über fünf Startwerte steigt die Kasse nur um 7–11 %.
+- **Nichts tun:** Mittel über fünf Startwerte 647 → 575 m³/ha, weil bei zwei Startwerten jetzt ein Großsturm den
+  Fichtenbestand trifft (Zufallsfolge von Kern und Ereignissen zusammen; mit altem Kern oder alten Ereignissen allein
+  573 bzw. 596). Die höhere Sturm-Grundlast der Fichte (+10 %) zeigt sich in den Schäden bei Startwert 1 (335 → 358 m³).
+- **Kern:** Im Plenterwald (Buche, G ≈ 24 m²/ha) und in der Stilllegung kaum Wirkung auf Vorrat und Kasse; die
+  Stammzahl im Plenterwald sinkt etwas (393 → 377/ha), weil die Buchenverjüngung unter der Lichtuntergrenze stärker
+  ausfällt.
+
+### 16.3 Prüfläufe
+
+```
+$ cd simulation/betrieb && node --test
+ℹ tests 27
+ℹ pass 27
+ℹ fail 0
+```

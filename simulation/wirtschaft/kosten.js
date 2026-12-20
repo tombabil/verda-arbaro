@@ -33,16 +33,61 @@ function stuetzstellen(zahlen, prefix) {
 }
 
 /**
+ * Lohnkosten je Maschinenarbeitsstunde (einschließlich Umsetzen) der Leistungstafel 2011, getrennt nach Maschine
+ * (Stand 5). Harvester: Kennzahl wm-hf-lohnkosten-je-mas-2011 (Lohn mit Lohnnebenkosten 40,30 + Umsetzen 6,05 =
+ * 46,35 €/MAS). Tragschlepper: 34,10 + 5,12 = 39,22 €/MAS; dieser Satz steht nur in der Anmerkung derselben
+ * Kennzahl (Gegenprüfung 20.12.2026, LWF 2012, Tab. 1) und wird deshalb über sa-hf-lohnkosten-tragschlepper geführt.
+ * @param {'harvester'|'forwarder'} maschine
+ */
+export function lohnkostenJeMas(zahlen, maschine) {
+  if (maschine === 'harvester') return zahlen.wert('wm-hf-lohnkosten-je-mas-2011');
+  if (maschine === 'forwarder') return zahlen.wert('sa-hf-lohnkosten-tragschlepper');
+  throw new Error(`Wirtschaftsmodul: unbekannte Maschine „${maschine}“ (erlaubt: harvester, forwarder).`);
+}
+
+/** Bezugsjahr einer Kennzahl als Zahl (Fehler, wenn keines angegeben ist). */
+function bezugsjahr(zahlen, kennung) {
+  const j = Number(zahlen.eintrag(kennung).bezugsjahr);
+  if (!Number.isFinite(j)) throw new Error(`Wirtschaftsmodul: Kennzahl „${kennung}“ hat kein Bezugsjahr; Kostenstand nicht umrechenbar.`);
+  return j;
+}
+
+/**
+ * Kostenstand der FVA-Sätze (Stand 5, Spielannahme sa-fva-kostenstand): Die Kostensätze der FVA-Bewertungsmatrix
+ * haben den Kostenstand ihrer Referenzstudie (Bezugsjahr der Kennzahl, z. B. 2004 für die motormanuellen Verfahren).
+ * Sie werden auf den Kostenstand der angepassten Harvesterkosten gebracht (Bezugsjahr des heutigen
+ * Dienstleistungssatzes, 2023), mit der mittleren jährlichen Steigerung aus dem Indexverfahren des Moduls
+ * (harvesterPreisanpassung, Satz 2011 → 2023, Mitte):
+ *   faktor = F ^ ((Zieljahr − Bezugsjahr) / (Zieljahr − Basisjahr)),  F = Preisanpassung, Basisjahr 2011, Zieljahr 2023.
+ * Einen belegten Kostenindex für 2004–2023 enthält die Wissensbasis nicht.
+ * @returns {{ faktor: number, bezugsjahr: number, zieljahr: number }}
+ */
+export function fvaKostenstand(zahlen, kennung) {
+  zahlen.eintrag('sa-fva-kostenstand');
+  const basis = bezugsjahr(zahlen, 've-hf-maschinenkosten-harvester');
+  const ziel = bezugsjahr(zahlen, 'wm-hf-dienstleistungssatz-harvester-2023');
+  const jahr = bezugsjahr(zahlen, kennung);
+  const { faktor: F } = harvesterPreisanpassung(zahlen);
+  return { faktor: F ** ((ziel - jahr) / (ziel - basis)), bezugsjahr: jahr, zieljahr: ziel };
+}
+
+/** FVA-Kostensatz in €/Fm auf dem Kostenstand der Harvesterkosten (sa-fva-kostenstand). */
+export function fvaSatz(zahlen, kennung) {
+  return zahlen.wert(kennung) * fvaKostenstand(zahlen, kennung).faktor;
+}
+
+/**
  * Preisanpassung der Harvester-/Forwarderkosten vom Preisstand 2011 auf heute (sa-harvester-preisanpassung):
  * Dienstleistungssatz Harvester heute ÷ Satz 2011 (Maschinenkosten + Lohnkosten je Stunde, mit bzw. ohne
  * Unternehmergewinn). Ob der heutige Satz einen Gewinn enthält, sagt die Quelle nicht; daher die Spanne und
- * deren Mitte.
+ * deren Mitte. Der heutige Satz ist ein Harvestersatz; verglichen wird daher nur mit dem Harvester 2011
+ * (Lohnkosten des Harvesters, Stand 5: 46,35 €/MAS).
  * @returns {{ faktor: number, spanne: [number, number] }}
  */
 export function harvesterPreisanpassung(zahlen) {
   zahlen.eintrag('sa-harvester-preisanpassung');
   const heute = zahlen.wert('wm-hf-dienstleistungssatz-harvester-2023');
-  const satz2011 = zahlen.wert('ve-hf-maschinenkosten-harvester') + zahlen.wert('wm-hf-lohnkosten-je-mas-2011');
+  const satz2011 = zahlen.wert('ve-hf-maschinenkosten-harvester') + lohnkostenJeMas(zahlen, 'harvester');
   const zuschlag = zahlen.wert('ve-hf-unternehmerzuschlag') / 100;
   const spanne = [heute / (satz2011 * (1 + zuschlag)), heute / satz2011];
   return { faktor: (spanne[0] + spanne[1]) / 2, spanne };
@@ -56,6 +101,7 @@ export function harvesterPreisanpassung(zahlen) {
  *   - Schwachholz: Tafel (unter 0,13 Fm log-log fortgesetzt), höchstens der Satz für motormanuelles Schwachholz;
  *     das gilt auch innerhalb der Tafel, wo der Harvester teurer wäre (Verfahrenswahl nach Kosten);
  *   - über 1,2 Fm: kombiniertes Starkholzverfahren (Königsbronner Verfahren) statt Randwert.
+ * Beide Ersatzsätze sind FVA-Werte und werden auf den Kostenstand der Harvesterkosten gebracht (sa-fva-kostenstand).
  */
 export function harvesterkosten(zahlen, stueckmasse) {
   zahlen.eintrag('sa-stueckmasse-vfm');
@@ -67,31 +113,35 @@ export function harvesterkosten(zahlen, stueckmasse) {
   const lo = punkte[0][0];
   const hi = punkte[punkte.length - 1][0];
   if (stueckmasse > hi) {
-    return { satz: zahlen.wert('erntekosten-fva-koenigsbronner-harvester'), ausserhalb: true, verfahren: 'kombiniert-starkholz', preisanpassung: faktor };
+    return { satz: fvaSatz(zahlen, 'erntekosten-fva-koenigsbronner-harvester'), ausserhalb: true, verfahren: 'kombiniert-starkholz', preisanpassung: faktor };
   }
   const ausserhalb = stueckmasse < lo;
   const harv = tafel(stueckmasse);
   // Schwachholz: Wird der Harvester teurer als motormanuelle Schwachholzernte, gilt diese (Verfahrenswahl nach Kosten).
-  const mm = zahlen.wert('erntekosten-fva-motormanuell-schwachholz');
+  const mm = fvaSatz(zahlen, 'erntekosten-fva-motormanuell-schwachholz');
   if (harv > mm) return { satz: mm, ausserhalb, verfahren: 'motormanuell-schwachholz', preisanpassung: faktor };
   return { satz: harv, ausserhalb, verfahren: ausserhalb ? 'harvester-fortgesetzt' : 'harvester', preisanpassung: faktor };
 }
 
-/** Anteil des Rückens (Forwarder) an den Harvester-/Forwarderkosten bei gegebenem Stückvolumen (Leistungstafel 2011). */
+/**
+ * Anteil des Rückens (Forwarder) an den Harvester-/Forwarderkosten bei gegebenem Stückvolumen (Leistungstafel 2011).
+ * Stand 5: Lohnkosten je Maschine getrennt (Harvester 46,35, Tragschlepper 39,22 €/MAS); bis Stand 4 ein gemeinsamer
+ * zurückgerechneter Satz (43,2 €/MAS) für beide.
+ */
 export function rueckeanteil(zahlen, stueckmasse) {
-  const lohn = zahlen.wert('wm-hf-lohnkosten-je-mas-2011');
   const sv = Math.min(Math.max(stueckmasse, 0.13), 1.2);
   const pH = interpoliereLogLog(stuetzstellen(zahlen, 've-hf-leistung-harvester-sv-'), sv);
   const pF = interpoliereLogLog(stuetzstellen(zahlen, 've-hf-leistung-forwarder-sv-'), sv);
-  const kH = (zahlen.wert('ve-hf-maschinenkosten-harvester') + lohn) / pH;
-  const kF = (zahlen.wert('ve-hf-maschinenkosten-forwarder') + lohn) / pF;
+  const kH = (zahlen.wert('ve-hf-maschinenkosten-harvester') + lohnkostenJeMas(zahlen, 'harvester')) / pH;
+  const kF = (zahlen.wert('ve-hf-maschinenkosten-forwarder') + lohnkostenJeMas(zahlen, 'forwarder')) / pF;
   return kF / (kH + kF);
 }
 
 /**
  * Zuschläge für Gelände (sa-erntekosten-zuschlaege): Hang über der Grenze für Rückegassen bis zur Grenze der
- * Radmaschinen (Differenz Hangvollernter − Harvester bzw. Starkholz am Hang − motormanuell nach FVA) und
- * Rückeentfernung über der Bezugsentfernung der Leistungstafel.
+ * Radmaschinen (Differenz Hangvollernter − Harvester bzw. Starkholz am Hang − motormanuell nach FVA; Stand 5: beide
+ * Werte zuerst auf den Kostenstand der Harvesterkosten gebracht, sa-fva-kostenstand, weil ihre Referenzstudien
+ * verschiedene Jahre haben) und Rückeentfernung über der Bezugsentfernung der Leistungstafel.
  * @returns {{ betrag: number, faktor: number, teile: string[] }} additiv €/Fm und Faktor auf den Satz
  */
 export function erntezuschlaege(zahlen, verfahren, { art, stueckmasse }, gelaende = {}) {
@@ -102,8 +152,8 @@ export function erntezuschlaege(zahlen, verfahren, { art, stueckmasse }, gelaend
   if (['harvester', 'motormanuell'].includes(verfahren) && neigung > zahlen.spanne('ve-fe-gassen-hangneigung-max')[1]) {
     zahlen.eintrag('sa-erntekosten-zuschlaege');
     const z = verfahren === 'harvester'
-      ? zahlen.wert('ve-fva-kosten-hangvollernter') - zahlen.wert('erntekosten-fva-harvester-mittelblock')
-      : zahlen.wert('erntekosten-fva-starkholz-hang-motormanuell') - zahlen.wert(artInfo(zahlen, art).gruppe === 'nadel' ? 'erntekosten-fva-motormanuell-nadelholz' : 'erntekosten-fva-motormanuell-laubholz');
+      ? fvaSatz(zahlen, 've-fva-kosten-hangvollernter') - fvaSatz(zahlen, 'erntekosten-fva-harvester-mittelblock')
+      : fvaSatz(zahlen, 'erntekosten-fva-starkholz-hang-motormanuell') - fvaSatz(zahlen, artInfo(zahlen, art).gruppe === 'nadel' ? 'erntekosten-fva-motormanuell-nadelholz' : 'erntekosten-fva-motormanuell-laubholz');
     betrag += z;
     teile.push(`Hang ${neigung} %: +${z.toFixed(2)} €/Fm`);
   }
@@ -157,11 +207,12 @@ function grundsatz(zahlen, verfahren, { art, bhd, stueckmasse }) {
     case 'harvester':
       return { ...harvesterkosten(zahlen, stueckmasse), kennung: 've-hf-*' };
     case 'motormanuell': {
+      // FVA-Sätze mit Kostenstand 2004, auf den Kostenstand der Harvesterkosten gebracht (sa-fva-kostenstand).
       if (bhd < zahlen.wert('sa-motormanuell-schwachholz-bhd')) {
-        return { satz: zahlen.wert('erntekosten-fva-motormanuell-schwachholz'), kennung: 'erntekosten-fva-motormanuell-schwachholz' };
+        return { satz: fvaSatz(zahlen, 'erntekosten-fva-motormanuell-schwachholz'), kennung: 'erntekosten-fva-motormanuell-schwachholz' };
       }
       const id = artInfo(zahlen, art).gruppe === 'nadel' ? 'erntekosten-fva-motormanuell-nadelholz' : 'erntekosten-fva-motormanuell-laubholz';
-      return { satz: zahlen.wert(id), kennung: id };
+      return { satz: fvaSatz(zahlen, id), kennung: id };
     }
     case 'seilkran':
       return { satz: zahlen.wert('pk-erntekosten-th-seilkran-gebirgsharvester-2023-mittel'), kennung: 'pk-erntekosten-th-seilkran-gebirgsharvester-2023-mittel' };

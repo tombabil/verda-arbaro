@@ -36,8 +36,9 @@ test('Zurückgehalten 1: frühere Welle 2003–2009, Kalibrierung nur 2010–202
     fmax = Math.max(fmax, faktor(m, [u, o]));
   }
   // Soll: Summe innerhalb Faktor 2; jedes Jahr innerhalb Faktor 3; Kyrill-Folge 2008 > 1,5 × 2007
-  // Toleranz Faktor 2 (Prüfbericht 8.0) verfehlt: Stand 4 liegt knapp darüber (8.3), Stand 3 lag bei 1,82
-  bekannteAbweichung(sm / so, [0.5, 2], [2, 2.5], `frühere Welle: Summe 2003–2009 ${sm.toFixed(2)} gegen ${so.toFixed(2)}`);
+  // Summe: Stand 4 verfehlte Faktor 2 knapp (2,04, Prüfbericht 8.3). 20.12.2026 (Abschnitt 9): 1,98, knapp innerhalb;
+  // die bekannte Abweichung ist aufgehoben (ihr eigener Test meldete den Eintritt in den Sollbereich).
+  assert.ok(sm / so > 0.5 && sm / so < 2, `frühere Welle: Summe 2003–2009 ${sm.toFixed(2)} gegen ${so.toFixed(2)}`);
   bekannteAbweichung(fmax, [1, 3], [3, 6.5], 'frühere Welle: größter Jahresfaktor 2003–2009');
   assert.ok(k.vergleich[2008].befall > 1.5 * k.vergleich[2007].befall, 'Kyrill-Folge');
 });

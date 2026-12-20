@@ -148,6 +148,33 @@
    "herkunft": "wissen/zahlen/ereignismodul.json#em-befall-nach-sturm-verzoegerung-th",
    "fundstelle": "PDF-S. 42"
   },
+  "em-borkenkaefer-fichte-schadholz-reihe-th": {
+   "wert": 3532493,
+   "spanne": null,
+   "einheit": "Fm",
+   "quelle": "thueringenforst-2022-geschaeftsbericht-2021",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-borkenkaefer-fichte-schadholz-reihe-th",
+   "fundstelle": "Tab. 1, PDF-S. 11",
+   "reihe": [
+    [
+     2018,
+     795789
+    ],
+    [
+     2019,
+     2300139
+    ],
+    [
+     2020,
+     3606571
+    ],
+    [
+     2021,
+     3532493
+    ]
+   ]
+  },
   "em-buchdrucker-befall-2003-grafik-th": {
    "wert": 0.33,
    "spanne": null,
@@ -278,7 +305,7 @@
    "fundstelle": "Abb. 22, PDF-S. 30"
   },
   "em-buchdrucker-befall-endemisch-anteil-th": {
-   "wert": 0.000095,
+   "wert": 0.000105,
    "spanne": null,
    "einheit": "Anteil/a",
    "quelle": "thueringenforst-2026-waldschutzinfo-buchdrucker",
@@ -1107,7 +1134,7 @@
    "fundstelle": "GENESIS-Online, Tabellen 41261-0010 und 41261-0012; eigene Rechnung aus hs-gesamteinschlag-fichte-th-reihe minus hs-schadholz-gesamt-fichte-th-reihe"
   },
   "em-fichtenvorrat-th-2022": {
-   "wert": 71.7,
+   "wert": 64.8,
    "spanne": null,
    "einheit": "Mio. m³",
    "quelle": "arenhoevel-2017-fichte-thueringen",
@@ -1242,13 +1269,13 @@
    "fundstelle": "S. 1 der Manuskriptfassung (3 Mio. fm auf 11.000 ha)"
   },
   "em-nadelholzanteil-holzboden-th": {
-   "wert": 53.1,
+   "wert": 49.7,
    "spanne": null,
    "einheit": "%",
    "quelle": "ffk-gotha-2024-bwi4-thueringen",
-   "status": "schaetzung",
+   "status": "belegt",
    "herkunft": "wissen/zahlen/ereignismodul.json#em-nadelholzanteil-holzboden-th",
-   "fundstelle": "S. 2–4 (Baumartenanteile BWI 4)"
+   "fundstelle": "S. 3 (Text) und S. 4, Abb. 4"
   },
   "em-phenips-dritte-generation-neuhaus-th": {
    "wert": 1,
@@ -1278,10 +1305,10 @@
    "fundstelle": "PDF-S. 6"
   },
   "em-trockenheit-je-ha-buche-slh-reihe-th": {
-   "wert": 0.69,
+   "wert": 0.62,
    "spanne": [
-    0.05,
-    1.43
+    0.04,
+    1.31
    ],
    "einheit": "m³ o. R./(ha·a)",
    "quelle": "tls-2026-schadholz-ursachen",
@@ -1291,27 +1318,27 @@
    "reihe": [
     [
      2020,
-     1.43
+     1.31
     ],
     [
      2021,
-     0.85
+     0.78
     ],
     [
      2022,
-     0.69
+     0.63
     ],
     [
      2023,
-     0.99
+     0.9
     ],
     [
      2024,
-     0.1
+     0.09
     ],
     [
      2025,
-     0.05
+     0.04
     ]
    ]
   },
@@ -2145,7 +2172,7 @@
    "guete": "C"
   },
   "rn-flaeche-buche-slh-2022-th": {
-   "wert": 181960,
+   "wert": 199892,
    "spanne": null,
    "einheit": "ha",
    "quelle": "ffk-gotha-2024-bwi4-thueringen",
@@ -2154,7 +2181,7 @@
    "fundstelle": "S. 2 und S. 4, Abb. 4"
   },
   "rn-flaeche-fichtengruppe-2022-th": {
-   "wert": 186707,
+   "wert": 168774,
    "spanne": null,
    "einheit": "ha",
    "quelle": "ffk-gotha-2024-bwi4-thueringen",
@@ -2174,8 +2201,8 @@
   "rn-insekten-anteil-vorrat-fichte-2020-2025-th": {
    "wert": null,
    "spanne": [
-    1.7,
-    7.4
+    1.9,
+    8.2
    ],
    "einheit": "%/a",
    "quelle": "tls-2026-schadholz-ursachen",
@@ -2252,10 +2279,10 @@
    "guete": "B"
   },
   "rn-trockenheit-je-ha-buche-slh-2020-2025-th": {
-   "wert": 0.69,
+   "wert": 0.62,
    "spanne": [
-    0.05,
-    1.43
+    0.04,
+    1.31
    ],
    "einheit": "m³ o. R./(ha·a)",
    "quelle": "tls-2026-schadholz-ursachen",
@@ -2310,7 +2337,7 @@
    "guete": "C"
   },
   "rn-wind-je-ha-buche-slh-2020-2025-th": {
-   "wert": 0.13,
+   "wert": 0.12,
    "spanne": null,
    "einheit": "m³ o. R./(ha·a)",
    "quelle": "tls-2026-schadholz-ursachen",
@@ -2320,10 +2347,10 @@
    "guete": "C"
   },
   "rn-wind-je-ha-fichte-2020-2025-th": {
-   "wert": 0.97,
+   "wert": 1.07,
    "spanne": [
-    0.34,
-    2.33
+    0.38,
+    2.57
    ],
    "einheit": "m³ o. R./(ha·a)",
    "quelle": "tls-2026-schadholz-ursachen",

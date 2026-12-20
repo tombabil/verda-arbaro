@@ -290,7 +290,7 @@
    },
    "einheit": "Kennungen",
    "bereich": "brand",
-   "begruendung": "Gewicht Nadelholz = Anteil an der Brandfläche ÷ Anteil am Holzboden (98,3 ÷ 53,1), Laubholz entsprechend (1,7 ÷ 46,9). Beruht auf einem einzigen Jahr (2025), das von einem Großbrand in Nadelholz geprägt ist; das Laubholz-Gewicht ist daher sehr unsicher."
+   "begruendung": "Gewicht Nadelholz = Anteil an der Brandfläche ÷ Anteil am Holzboden (98,3 ÷ 49,7 = 1,98), Laubholz entsprechend (1,7 ÷ 50,3 = 0,034); bis 20.12.2026 mit dem berichtigten Nadelholzanteil 53,1 % statt 49,7 % (1,85 und 0,036). Beide Gewichte rechnet brand.js aus den Kennungen. Beruht auf einem einzigen Jahr (2025), das von einem Großbrand in Nadelholz geprägt ist; das Laubholz-Gewicht ist daher sehr unsicher."
   },
   "schnee-artfaktor-laub": {
    "wert": 0.2,
@@ -391,7 +391,7 @@
    },
    "einheit": "Zuordnung",
    "bereich": "kaefer",
-   "begruendung": "Die Kalibrierung vergleicht das Modell mit zwei Reihen: dem Stehendbefall (Befallsjahr; 2002–2005 und 2018–2024, dazu Teiljahre 2025/2026 hochgerechnet) und dem amtlich erfassten Insekten-Schadholzeinschlag der Fichtengruppe 2006–2025 (Aufarbeitungsjahr). Der Einschlag folgt dem Befall verzögert, und die amtliche Statistik erfasst nicht den ganzen Einschlag (bundesweit etwa 81 %, hs-amtliche-statistik-erfassungsgrad-de). Verzug und Verhältnis Einschlag ÷ Befall werden deshalb aus der Überlappung beider Reihen geschätzt, nicht gesetzt."
+   "begruendung": "Die Kalibrierung vergleicht das Modell mit zwei Reihen: dem Stehendbefall (Befallsjahr; 2002–2005 und 2018–2024, dazu Teiljahre 2025/2026 hochgerechnet) und dem amtlich erfassten Insekten-Schadholzeinschlag der Fichtengruppe 2006–2025 (Aufarbeitungsjahr). Der Einschlag folgt dem Befall verzögert, und die amtliche Statistik erfasst nicht den ganzen Einschlag (bundesweit etwa 81 %, hs-amtliche-statistik-erfassungsgrad-de). Verzug und Verhältnis Einschlag ÷ Befall werden deshalb aus der Überlappung beider Reihen geschätzt, nicht gesetzt. Seit 20.12.2026 ist der Befall 2018–2024 einheitlich „Borkenkäfer an Fichte gesamt“ (Buchdrucker und Kupferstecher): 2021–2024 sind laut Gegenprüfung so abgegrenzt, 2018–2020 kommen deshalb aus der gleich abgegrenzten Reihe em-borkenkaefer-fichte-schadholz-reihe-th (vorher 2018/2019 Buchdrucker allein). Kein Abschlag; die ruhigen Jahre, 2025 und 2026 bleiben Buchdrucker-Meldungen."
   },
   "duerre-unterdrueckte": {
    "wert": {
@@ -412,7 +412,7 @@
    "wert": "Efm o. R.",
    "einheit": "Einheit",
    "bereich": "kaefer",
-   "begruendung": "Die Befallsmeldungen des Forstschutz-Meldewesens nennen nur „Fm“. Die Wissensbasis belegt den Rindenabzug und Ernteverlust als 1 Efm o. R. ≈ 0,8 Vfm m. R. (wm-efm-vfm-verhaeltnis). Wären die Meldungen Vfm m. R., entsprächen 24 Mio. Fm Befall 2018–2025 nur 19,2 Mio. Efm, die amtliche Statistik erfasst aber schon 22,0 Mio. m³ o. R. Insektenholz der Fichtengruppe (hs-summe-schadholz-insekten-fichte-2018-2025-th), obwohl sie bundesweit nur rund 81 % des Einschlags erfasst (hs-amtliche-statistik-erfassungsgrad-de). Als Efm o. R. gelesen passen beide Reihen: Einschlag ÷ Befall = 0,94 = Erfassungsgrad × (aufgearbeiteter Anteil + Kupferstecher und andere Zusatzmengen). Das Modul führt deshalb alle Regionalmengen (H0, Befall, Sturmholz) in Efm o. R.; der Fichtenvorrat (Vfm m. R.) wird mit 0,8 umgerechnet. Im Bestand rechnet das Modul mit Anteilen (Befall ÷ Vorrat derselben Einheit) und gibt Volumen in der Einheit der Volumenfunktion des Kerns (Vfm m. R.) aus."
+   "begruendung": "Die Befallsmeldungen des Forstschutz-Meldewesens nennen nur „Fm“. Die Wissensbasis belegt den Rindenabzug und Ernteverlust als 1 Efm o. R. ≈ 0,8 Vfm m. R. (wm-efm-vfm-verhaeltnis). Wären die Meldungen Vfm m. R., entsprächen 24 Mio. Fm Befall 2018–2025 nur 19,2 Mio. Efm, die amtliche Statistik erfasst aber schon 22,0 Mio. m³ o. R. Insektenholz der Fichtengruppe (hs-summe-schadholz-insekten-fichte-2018-2025-th), obwohl sie bundesweit nur rund 81 % des Einschlags erfasst (hs-amtliche-statistik-erfassungsgrad-de). Als Efm o. R. gelesen passen beide Reihen: Einschlag ÷ Befall = 0,93 (bis 20.12.2026, als 2018/2019 noch ohne Kupferstecher zählten: 0,94) = Erfassungsgrad × (aufgearbeiteter Anteil + andere Zusatzmengen). Das Modul führt deshalb alle Regionalmengen (H0, Befall, Sturmholz) in Efm o. R.; der Fichtenvorrat (Vfm m. R.) wird mit 0,8 umgerechnet. Im Bestand rechnet das Modul mit Anteilen (Befall ÷ Vorrat derselben Einheit) und gibt Volumen in der Einheit der Volumenfunktion des Kerns (Vfm m. R.) aus."
   },
   "kaefer-klumpung": {
    "wert": "Gamma-Disposition je Bestand, Form kalibriert (kalibrierung.json → kaefer.kappa)",
@@ -426,7 +426,7 @@
    },
    "einheit": "Gewicht im Fehlermaß",
    "bereich": "kaefer",
-   "begruendung": "Die Waldzustandserhebung zählt den Anteil der Fichten von 2017, der 2025 noch lebt (35 %, em-wze-fichte-ueberlebend-2017-2025-th), nach allen Abgängen. Käfer und Sturm allein müssen daher zwischen 0,35 und 0,35 ÷ (1 − u) überleben lassen, mit u = reguläre Nutzung der Fichtengruppe 2018–2025 (Gesamteinschlag − Schadholz, hs-gesamteinschlag-fichte-th-reihe, hs-schadholz-gesamt-fichte-th-reihe) ÷ Fichtenvorrat in Efm o. R., hochgerechnet mit dem Erfassungsgrad 81 % (ergibt 0,35–0,39). Die WZE ist eine Stichprobe von Kronendach-Fichten (Stammzahl), das Modell rechnet den befallsfähigen Vorrat; beide werden gleichgesetzt. Gewicht 100 je Einheit des quadrierten Log-Abstands außerhalb des Bands, also praktisch eine Nebenbedingung: Die WZE ist die einzige direkte Messung des Überlebens. Mit Gewicht 1 (Stand 2) wich die Kalibrierung auf 0,21 aus, mit Gewicht 10 auf 0,34; mit 100 liegt sie an der Untergrenze, und der Fehler der Reihen steigt dabei nur von 9,90 auf 9,91 (Prüfbericht Stand 3)."
+   "begruendung": "Die Waldzustandserhebung zählt den Anteil der Fichten von 2017, der 2025 noch lebt (35 %, em-wze-fichte-ueberlebend-2017-2025-th), nach allen Abgängen. Käfer und Sturm allein müssen daher zwischen 0,35 und 0,35 ÷ (1 − u) überleben lassen, mit u = reguläre Nutzung der Fichtengruppe 2018–2025 (Gesamteinschlag − Schadholz, hs-gesamteinschlag-fichte-th-reihe, hs-schadholz-gesamt-fichte-th-reihe) ÷ Fichtenvorrat in Efm o. R., hochgerechnet mit dem Erfassungsgrad 81 % (ergibt 0,35–0,40; vor der Berichtigung des Fichtenvorrats am 20.12.2026 0,35–0,39). Die WZE ist eine Stichprobe von Kronendach-Fichten (Stammzahl), das Modell rechnet den befallsfähigen Vorrat; beide werden gleichgesetzt. Gewicht 100 je Einheit des quadrierten Log-Abstands außerhalb des Bands, also praktisch eine Nebenbedingung: Die WZE ist die einzige direkte Messung des Überlebens. Mit Gewicht 1 (Stand 2) wich die Kalibrierung auf 0,21 aus, mit Gewicht 10 auf 0,34; mit 100 liegt sie an der Untergrenze, und der Fehler der Reihen steigt dabei nur von 9,90 auf 9,91 (Prüfbericht Stand 3)."
   },
   "kaefer-dispositionserneuerung": {
    "wert": 0.1,

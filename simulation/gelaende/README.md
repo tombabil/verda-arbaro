@@ -123,7 +123,7 @@ faktor = begrenze( exp( Σ Gewicht · ln(1 + p/100) · Anteil ), Deckel )
 - **Hangposition** (`sa-bonitaet-hangklassen`): Rücken = Plateau-/Kammlage voll, Tal = Tallage voll, Mittelhang und
   Ebene = Bezug. Ober- und Unterhang (in Thüringen nicht erhoben): halber Plateau- bzw. Talwert, höchstens so stark wie
   die belegten Fichtenfaktoren (`sr-fichte-oberhang-faktor` untere Grenze 0,91, `sr-fichte-unterhang-faktor` obere
-  Grenze 1,10).
+  Grenze 1,09; bis 20.12.2026 stand dort 1,10).
 - **Exposition**: Sonn- bzw. Schatthang gegenüber eben. **Neigung**: je 10°, über 30° nicht weiter
   (`sa-bonitaet-neigung-obergrenze`).
 - **Deckel** (`sa-bonitaet-deckel`): 0,80–1,15.
