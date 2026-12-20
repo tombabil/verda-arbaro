@@ -679,3 +679,14 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 - Widersprüche: Waschbärstrecke 2023/24 (12.956 laut Landtag, 15.364 laut Verband); Mast und Hitze; Ursache des Insektenrückgangs im Wald (Landnutzung oder Wetter).
 - Erscheinungsjahr von LWF Wissen 86 am Heft prüfen (Steckbrief `blaschke-2022-pilze-buche`).
 - Nicht frei zugänglich: Seibold u. a. 2019 (Volltext), Müller u. a. 2023, Schall u. a. 2018, Nussbaumer u. a. 2020, Südbeck u. a. 2005/2025, Ellenberg u. a. 2001.
+
+## Aus der Recherche Boden, Wasserhaushalt, Kohlenstoff (20.12.2026)
+
+- Grenzwerte der Thüringer Nährkraftstufen und die Tabelle des nutzbaren Wasserspeichers je Lokalbodenform: nicht veröffentlicht bzw. nur gedruckt (Standortserkundungsanweisung, Forstliche Standortsaufnahme 2016).
+- Ergebnisse der dritten Bodenzustandserhebung für Thüringen abwarten.
+- Schwellen des Bodenwassers für den Zuwachs von Buche und Fichte; Funktion Basensättigung zu Zuwachs; Interzeption der Douglasie.
+- Aktueller Thüringer Fördersatz und Kriterien der Bodenschutzkalkung; Depositions- und Bodenwasserreihen der Thüringer Stationen als Zahlen.
+- Kohlenstoffvorräte je Waldtyp und Alter für Thüringen; Auenböden und Pelosole; Erholung verdichteter Böden auf Muschelkalk.
+- Frei, aber nicht abrufbar gewesen: Meißner u. a. 2012, Schulze u. a. 2022, Soimakallio u. a. 2022. Bezahlschranke: Knohl u. a. 2003, Herbst u. a. 2015, Luyssaert u. a. 2008, Gundersen u. a. 2021.
+- Widersprüche: Wasserspeicher an der Messstation Hainich (67 mm) gegen gemessenen Entzug (85–179 mm); Kohlenstoffsenke alter Wälder; Substitutionsfaktoren für Holzprodukte.
+- Aufräumen: Zwei Steckbriefe für dieselbe Quelle (`reif-2014-waldkalkung` und `reif-2014-waldkalkung-naturschutz`) zusammenlegen; Interzeption und Sickerung mit dem Bereich Wasser und Landschaft abgleichen; in `co2-klimaschutzprojekte.md` und `energieholz-hackschnitzel.md` auf die neuen Belege verweisen.
