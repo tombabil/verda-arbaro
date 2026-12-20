@@ -4,7 +4,7 @@ thema: arten
 status: belegt
 stand: 2026-12-20
 geltung: Thüringen (Strecken, Besatz, Rötelmaus-Fänge bei Gotha); Deutschland und Österreich (Dichten, Bilche)
-quellen: [reil-2017-roetelmaus-dichte, reil-2015-buchenmast-roetelmaus, hotopp-2022-kleinsaeuger-wald, hochleitner-2026-siebenschlaefer-mast, tlt-2022-drs-7-6034-feldhase-waschbaer, tlt-2024-drs-7-10467-waschbaer, djv-2026-jahresstrecken-raubwild-feldhase, fuerjes-miko-2025-waldameisen, tlubn-2021-rote-listen-thueringen, thuerjzvo-2019]
+quellen: [reil-2017-roetelmaus-dichte, reil-2015-buchenmast-roetelmaus, hotopp-2022-kleinsaeuger-wald, hochleitner-2026-siebenschlaefer-mast, tlt-2022-drs-7-6034-feldhase-waschbaer, tlt-2024-drs-7-10467-waschbaer, djv-2026-jahresstrecken-raubwild-feldhase, fuerjes-miko-2025-waldameisen, tlubn-2021-rote-listen-thueringen, thuerjzvo-2019, fid-2024-jagdjahr-thueringen-2023-24]
 ---
 
 # Säugetiere des Waldes ohne Schalenwild und Großraubtiere
@@ -41,6 +41,7 @@ Die Kleinsäuger des Laubwaldes werden von der **Rötelmaus** (*Myodes glareolus
 - Waschbär, Marderhund und weitere gebietsfremde Raubsäuger haben in Thüringen keine Schonzeit [thuerjzvo-2019, § 1]; zu beachten bleibt der Elterntierschutz [tlt-2024-drs-7-10467-waschbaer, S. 1].
 - Feldhasenbesatz Thüringen (WILD-Monitoring) 2020: 6,9 Tiere/100 ha im Frühjahr, 5,26 im Herbst; vorläufig 2021: 7,42 bzw. 7,9. Bundesmittel 2020: 14,79 bzw. 18,2 [tlt-2022-drs-7-6034-feldhase-waschbaer, S. 1]. Zum Feldhasen im Wald fand sich keine Quelle.
 - Baummarder (*Martes martes*), Iltis, Hermelin, Eichhörnchen (*Sciurus vulgaris*): keine Thüringer Dichten oder Strecken gefunden (offen).
+- Vertiefung (Stand 20.12.2026): Waschbär mit vollständiger Streckenreihe 2010/11–2024/25, Bundesreihe, Freilandbiologie und EU-Management in `waschbaer-thueringen.md`; Fuchs, Dachs, Marder, Iltis, Hermelin und Mauswiesel mit Thüringer Jagdzeiten in `raubwild-fuchs-dachs-marder.md`; Marderhund, Mink, Nutria, Bisam und Goldschakal in `neozoen-marderhund-mink-nutria-bisam-goldschakal.md`; Fischotter in `fischotter.md`. Die Waschbärstrecke 2023/24 ist geklärt: Das Ministerium selbst nannte im September 2024 15.364 Stück [fid-2024-jagdjahr-thueringen-2023-24].
 - Dachs und Wildschwein graben Waldameisennester auf [fuerjes-miko-2025-waldameisen, Abschnitt Prädatoren].
 
 ## Zahlen
@@ -49,7 +50,7 @@ Kennzahlen in `../zahlen/lebewelt.json` (Kennungen `lw-roetelmaus-…`, `lw-sieb
 
 ## Streitpunkte
 
-- **Waschbärstrecke 2023/24:** 12.956 Stück nach der Landtagsantwort vom August 2024 [tlt-2024-drs-7-10467-waschbaer, S. 2], 15.364 nach dem DJV-Handbuch 2026 [djv-2026-jahresstrecken-raubwild-feldhase]. Vermutlich vorläufiger gegenüber nachgemeldetem Stand; nicht geklärt. Ebenso 2021/22: vorläufig 12.375 [tlt-2022-drs-7-6034-feldhase-waschbaer], später 12.619.
+- **Waschbärstrecke 2023/24:** 12.956 Stück nach der Landtagsantwort vom August 2024 [tlt-2024-drs-7-10467-waschbaer, S. 2], 15.364 nach dem DJV-Handbuch 2026 [djv-2026-jahresstrecken-raubwild-feldhase]. Geklärt: Das Ministerium nannte im September 2024 selbst 15.364 [fid-2024-jagdjahr-thueringen-2023-24]; die Landtagszahl war vorläufig. Ebenso 2021/22: vorläufig 12.375 [tlt-2022-drs-7-6034-feldhase-waschbaer], später 12.619.
 - **Wirkung des Waschbären:** Die Fachgrundlage nennt lokale Gefährdungen (Sumpfschildkröte, Gelbbauchunke, Höhlenbrüter), findet aber in Gebieten mit seit Langem hoher Dichte keine großräumigen Bestandseinbußen [tlt-2024-drs-7-10467-waschbaer, Anlage S. 1–2]. Wie stark die Bejagung den Bestand senkt, ist nicht belegt.
 
 ## Bedeutung für Waldbesitzer

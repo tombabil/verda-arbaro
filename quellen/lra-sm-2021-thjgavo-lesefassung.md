@@ -31,3 +31,5 @@ Wortlaut der Kirrungs-, Fütterungs-, Notzeit- und Schweißhunderegeln der ThJGA
 ## Grenzen
 
 juris-Ausdruck über eine Kreisbehörde, nicht die amtliche Gesamtausgabe; Stand 2021.
+
+Prüfvermerk 20.12.2026 (Themenblock Fallenjagd): Die Lesefassung (Stand 27.09.2021) enthält keine Vorschriften zur Fangjagd (Fallentypen, Kontrollpflichten, Sachkunde); von der Ermächtigung in § 29 Abs. 6 ThJG war in dieser Fassung kein Gebrauch gemacht. Ob die Änderung durch Art. 8 G v. 6.7.2026 Fangjagdregeln einfügt, ist nicht geprüft (geändert wurden laut thjgavo-2026 §§ 10, 12, 21, 27, 28, 33).

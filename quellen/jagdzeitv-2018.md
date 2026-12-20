@@ -25,3 +25,7 @@ Bundesrechtlicher Rahmen der Jagdzeiten. Die Länder können nach § 22 Abs. 1 B
 ## Grenzen
 
 Nur der Bundesrahmen; die Landesverordnungen gehen vor, soweit sie abweichen.
+
+Ergänzung 20.12.2026 (Themenblock Raubwild und Neozoen; § 1 über nu:legal gelesen, Stand: zuletzt geändert durch Art. 2 V v. 7.3.2018, am 20.12.2026 mit gesetze-im-internet.de abgeglichen): § 1 Abs. 1 Nr. 8–12: Stein- und Baummarder 16.10.–28.2., Iltisse, Hermeline und Mauswiesel je 1.8.–28.2., Dachse 1.8.–31.10. § 1 Abs. 2: Füchse (wie Schwarzwild und Wildkaninchen) ganzjährig, vorbehaltlich § 22 Abs. 4 BJagdG (Elterntierschutz). § 1 Abs. 3: Jagdzeiten gelten nur, wenn keine Verwechslungsgefahr besteht.
+
+Ergänzung 20.12.2026 (Themenblock Niederwild und Federwild; § 1 über nu:legal gelesen, gleicher Stand): § 1 Abs. 1 Nr. 7 Feldhasen 1.10.–15.1.; Nr. 13 Rebhühner 1.9.–15.12.; Nr. 14 Fasanen 1.10.–15.1.; Nr. 17 Ringel- und Türkentauben 1.11.–20.2.; Nr. 23 Waldschnepfen 16.10.–15.1.; Nr. 24 Blässhühner 11.9.–20.2. Für Graureiher, Kolkrabe, Haselwild, Birkwild und Auerwild setzt die Verordnung keine Jagdzeit fest (sie stehen in § 2 BJagdG, sind also ganzjährig zu verschonen, § 22 Abs. 2 Satz 1 BJagdG).

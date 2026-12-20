@@ -1,0 +1,78 @@
+---
+titel: Wildkrankheiten und Seuchen mit Betriebsfolgen (ohne ASP)
+thema: wild-jagd
+status: belegt
+stand: 2026-12-20
+geltung: Thüringen
+quellen: [tlt-2022-drs-7-6121-trichinen, tlt-2024-drs-7-9757-asp-kadaversuchhunde, tlt-2025-drs-8-2210-schwarzwildpraemie, eu-2015-1375-trichinen, tlt-2023-drs-7-7567-fuchsbandwurm, schwarz-2012-fuchsbandwurm-marderhund, nds-lt-2016-drs-17-6513-fuchspopulation, fli-2021-faq-aujeszky, rki-2026-ratgeber-tularaemie, vetinst-2026-cwd-norwegen-2025, eu-2017-1972-cwd-ueberwachung, fli-2026-blauzunge, tmsgaf-2026-asp-informationen]
+---
+
+# Wildkrankheiten und Seuchen mit Betriebsfolgen
+
+Die Afrikanische Schweinepest hat einen eigenen Eintrag (`afrikanische-schweinepest.md`). Die Moderhinke beim Muffelwild wird im Teilbereich Muffelwild behandelt.
+
+## Kurzfassung
+
+Für einen Thüringer Waldbetrieb mit Jagd zählen vor allem vier Punkte. Erstens die Trichinenuntersuchung jedes Wildschweins: Sie ist Pflicht und kostet je nach Kreis 0 bis über 20 €. In Thüringen war sie 2015–2023 bei rund 249.000 Proben stets negativ. Zweitens Zoonosen, die Jäger selbst treffen können: Fuchsbandwurm und Tularämie. Drittens die Aujeszkysche Krankheit, die für Jagdhunde tödlich ist. Viertens Seuchen, die es hier noch nicht gibt, die aber Jagd und Wildbretvermarktung lahmlegen könnten: die Chronic Wasting Disease (CWD), bisher nur in Skandinavien. Für Staupe, Räude und die Blauzungenkrankheit bei Wildwiederkäuern fehlen Thüringer Zahlen.
+
+## Grundlagen
+
+**Trichinen.** Jeder Wildschweinkörper ist im Rahmen der Fleischuntersuchung auf Trichinen zu beproben, eine Probe je Stück, untersucht in einem behördlich benannten Labor [eu-2015-1375-trichinen, Art. 2 Abs. 2]. In Thüringen dürfen beauftragte Jäger die Probe selbst nehmen; 1.936 Jäger hatten diese Erlaubnis [tlt-2022-drs-7-6121-trichinen; tlt-2025-drs-8-2210-schwarzwildpraemie, Antwort 12].
+
+**Fuchsbandwurm (Echinococcus multilocularis).** Füchse sind Hauptendwirt, Marderhunde können es ebenfalls sein [schwarz-2012-fuchsbandwurm-marderhund, S. 199, 202]. Ein gesetzlich vorgeschriebenes Monitoring gibt es in Thüringen nicht. Füchse, Marderhunde und Waschbären, die nach der Tollwutverordnung eingesandt werden, untersucht das TLV zusätzlich auf Echinokokken [tlt-2023-drs-7-7567-fuchsbandwurm, Antwort 1]. Beim Menschen verläuft die alveoläre Echinokokkose unbehandelt meist tödlich; die Inkubationszeit beträgt durchschnittlich etwa zehn Jahre [schwarz-2012-fuchsbandwurm-marderhund, S. 199].
+
+**Tularämie (Hasenpest).** Der Erreger ist Francisella tularensis, wichtigste Ansteckungsquelle in Mitteleuropa ist der Feldhase. Jäger stecken sich vor allem beim Abbalgen an; empfohlen sind Handschuhe und das Einsenden auffälliger Tiere [rki-2026-ratgeber-tularaemie].
+
+**Aujeszkysche Krankheit.** Hausschweine in Deutschland gelten seit 2003 als frei. Im Schwarzwild kommt der Erreger aber weiter vor, meist ohne Krankheitszeichen [fli-2021-faq-aujeszky, S. 1]. Für Hunde endet die Infektion immer tödlich. Typische Ansteckungswege sind roher Aufbruch, das „Schärfen“ am Stück und die Nachsuche. Einen Impfstoff für Hunde gibt es nicht [fli-2021-faq-aujeszky, S. 1–2]. Insgesamt ist die Krankheit bei Jagdhunden ein seltenes Ereignis [fli-2021-faq-aujeszky, S. 3]. Fallwild kann am TLV auch auf Aujeszky untersucht werden [tmsgaf-2026-asp-informationen, Schutzmaßnahmen Abschnitt 1].
+
+**Staupe und Räude.** Thüringer Zahlen fehlen. Zum Vergleich Niedersachsen: Staupe trat bei Fuchs, Dachs, Marder, zunehmend bei Waschbär und Marderhund auf. Rund ein Viertel der eingesandten Proben war positiv, beim Fuchs etwa 35 %. Die Proben sind aber vorausgewählt (krank erlegte oder tot gefundene Tiere) und erlauben keinen Schluss auf die Häufigkeit in der Population [nds-lt-2016-drs-17-6513-fuchspopulation, Antwort 5]. Räudemilben können beim Menschen eine kurzzeitige Scheinräude auslösen [nds-lt-2016-drs-17-6513-fuchspopulation, Antwort 4].
+
+**CWD (Chronic Wasting Disease).** Eine tödliche Prionenkrankheit der Hirschartigen. In Europa wurde sie erstmals 2016 in Norwegen nachgewiesen [vetinst-2026-cwd-norwegen-2025, Introduction]. Bei Rentieren verläuft sie ansteckend. Bei Elch und Rothirsch tritt sie sporadisch bei alten Tieren auf, mit wenig Hinweisen auf Übertragung [vetinst-2026-cwd-norwegen-2025, Introduction, Discussion]. Sporadische Fälle bei alten Elchkühen gibt es seit 2018 auch in Finnland und Schweden [vetinst-2026-cwd-norwegen-2025, Introduction]. Die EU-Überwachung 2018–2020 umfasste nur Estland, Finnland, Lettland, Litauen, Polen und Schweden, nicht Deutschland [eu-2017-1972-cwd-ueberwachung, Anhang Nr. 1.1].
+
+**Blauzungenkrankheit (BTV-3).** Seit 2024 hat sie sich stark ausgebreitet, betroffen sind vor allem Schaf und Rind. Im Gnitzenjahr 2025/26 gab es deutlich weniger Ausbrüche [fli-2026-blauzunge]. Zu Wildwiederkäuern äußert sich die Seite nicht. Ihre Rolle in Thüringen ist offen.
+
+## Zahlen
+
+**Trichinenuntersuchungen bei Wildschweinen in Thüringen** (alle negativ):
+
+| Zeitraum | Untersuchungen | Fundstelle |
+|---|---|---|
+| 2015–2021 (Summe) | 193.222 | [tlt-2022-drs-7-6121-trichinen] |
+| 2022 | 27.472 | [tlt-2024-drs-7-9757-asp-kadaversuchhunde, Tab. 1] |
+| 2023 | 28.633 | ebenda |
+
+Gebühr für die Probenahme 2025 je Kreis: 0 € (Probenahme durch beauftragte Jäger oder Befreiung, z. B. Gotha, Schmalkalden-Meiningen, Eichsfeld, Greiz) bis 22,40 € (Wartburgkreis, nur bei amtlicher Probenahme); Saale-Orla-Kreis 15 €, Unstrut-Hainich-Kreis 19 €, Sonneberg 10 € [tlt-2025-drs-8-2210-schwarzwildpraemie, Anlage 3]. Die Kosten der Untersuchung selbst können hinzukommen; sie sind in Anlage 3 nicht getrennt ausgewiesen.
+
+**Fuchsbandwurm, positive Füchse in Thüringen** [tlt-2023-drs-7-7567-fuchsbandwurm, Antwort 2]: 2015: 197, 2016: 144, 2017: 99, 2018: 53, 2019: 59, 2020: 67, 2021: 70, 2022: 70. Ohne die Zahl der untersuchten Tiere lässt sich keine Prävalenz angeben. Sekundär: 11,9 % (1990) und 42,0 % (2005) befallene Füchse in Thüringen nach Staubach et al. 2011 [schwarz-2012-fuchsbandwurm-marderhund, S. 199]. Diese Primärarbeit wurde nicht gelesen. Beim Menschen wurden 2015–2023 fünf alveoläre Echinokokkosen gemeldet [tlt-2023-drs-7-7567-fuchsbandwurm, Antwort 3].
+
+**Tularämie Deutschland:** seit 2020 jährlich 65–214 gemeldete Fälle, meist von Juni bis Oktober [rki-2026-ratgeber-tularaemie].
+
+**CWD Norwegen** [vetinst-2026-cwd-norwegen-2025]: 2016–2025 21 Rentiere, 17 Elche, 3 Rothirsche. 2025 wurden 11.612 Tiere untersucht, 3 Elche waren positiv. Bei Elchen 17 Fälle auf rund 42.000 Tests, bei Rothirschen 3 auf über 39.000.
+
+Kennzahlen: `../zahlen/wildarten-thueringen.json`, Kennungen `wa-trichinen-*`, `wa-fuchsbandwurm-*`, `wa-tularaemie-*`, `wa-cwd-*`.
+
+## Streitpunkte
+
+- **Fuchsbandwurm-Trend.** Die Zahl positiver Füchse sank von 197 (2015) auf 53–70 (2018–2022) [tlt-2023-drs-7-7567-fuchsbandwurm]. Ob das an weniger Befall oder an weniger Einsendungen liegt, sagt die Quelle nicht. Die Fuchsstrecke ist ohne Trend (siehe `../arten/lebewelt-saeugetiere-ohne-schalenwild.md`). Ein Rückgang der Prävalenz ist damit nicht belegt.
+- **Trichinengebühren.** Die Kreise handhaben die Gebühren sehr unterschiedlich: von Befreiung als Anreiz zur Bejagung bis zu kostendeckenden Gebühren [tlt-2025-drs-8-2210-schwarzwildpraemie, Anlagen 1 und 3].
+
+## Bedeutung für Waldbesitzer
+
+- Jedes Wildschwein, das vermarktet oder verzehrt wird, braucht eine Trichinenprobe. Die Kosten hängen vom Kreis ab und mindern den Wildbreterlös.
+- Gesundheitsschutz bei der Arbeit: Handschuhe beim Aufbrechen und Abbalgen (Tularämie, Fuchsbandwurm). Rohen Schwarzwildaufbruch nicht an Hunde verfüttern (Aujeszky).
+- Eine CWD in Deutschland würde vor allem Rot- und Rehwild betreffen. Wie sie sich auf Vermarktung und Abschussplanung auswirken würde, ist nicht belegt.
+
+## Bedeutung für die Simulation
+
+- **Trichinenkosten** als Betriebskosten je erlegtem Wildschwein: Spanne 0–22,40 € je nach Kreis. Für den Thüringer Musterbetrieb bietet sich ein mittlerer Wert (z. B. 5–15 €) als Spielannahme an.
+- **Positiver Trichinenbefund** als sehr seltenes Ereignis (Thüringen 2015–2023: 0 von über 249.000), Folge: Verlust des Stücks.
+- **Zoonose bei Jäger oder Hund** als seltenes Ereignis (Arbeitsausfall, Verlust eines Jagdhunds); Wahrscheinlichkeiten nicht belegt.
+- **CWD, Staupe, Räude, Blauzunge:** höchstens als Nachrichten oder Hintergrund, ohne eigene Mechanik.
+
+## Offene Fragen
+
+- Thüringer Untersuchungszahlen und Befunde zu Staupe, Räude, Tularämie und Aujeszky (TLV-Jahresberichte nicht gefunden).
+- Zahl der auf Fuchsbandwurm untersuchten Füchse je Jahr (für eine Prävalenz).
+- Primärarbeit Staubach et al. 2011 (Prävalenz Thüringen 1990–2009).
+- BTV-3 bei Rot-, Dam-, Reh- und Muffelwild: Fälle und Folgen in Deutschland.
+- Gesamtkosten der Trichinenuntersuchung (Probenahme plus Untersuchung) je Kreis.

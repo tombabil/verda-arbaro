@@ -26,3 +26,5 @@ Thüringer Waschbärstrecken 2014/15–2023/24 und die bundesweite Fachgrundlage
 ## Grenzen
 
 Die Strecke 2023/24 weicht von der späteren DJV-Angabe (15.364) ab; vermutlich vorläufiger Stand.
+
+Prüfvermerk 20.12.2026 (Themenblock Raubwild und Neozoen): Antworttext erneut gelesen. Ergänzend: Strecke 2021/22 12.619, 2022/23 13.179 (S. 2); Begründung für fehlende Bestandszahlen: eine wissenschaftliche Dichteschätzung sei für so große Gebiete nicht verlässlich möglich (S. 1). Die Trichinenprobe darf beim Waschbär nicht vom Jäger genommen werden, das Tier ist dem Veterinäramt vollständig vorzulegen; Thüringen hat sich 2024 für eine Erweiterung der Regel auf den Waschbär ausgesprochen; die gebührenpflichtige Untersuchung wird vom Land nicht bezuschusst (S. 2–3). Die Anlage ist das bundesweite Management- und Maßnahmenblatt (eigener Steckbrief `lana-2018-mmb-waschbaer`). Die Abweichung 2023/24 (12.956 vorläufig) zur DJV-Zahl 15.364 ist geklärt: Das Ministerium selbst nannte im September 2024 15.364 (`fid-2024-jagdjahr-thueringen-2023-24`).

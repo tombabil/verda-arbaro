@@ -28,3 +28,7 @@ Schutzstatus von Tierarten, die im Wald wichtig sind, insbesondere des Bibers.
 ## Grenzen
 
 Nur Anhang IV gelesen; Anhänge II und V und die Artikel 12 und 16 (Schutzsystem und Ausnahmen) sind nicht ausgewertet.
+
+Prüfvermerk 20.12.2026 (Themenblock Wildarten): Anhänge II, IV und V der Fassung 01992L0043-20250714 über den EUR-Lex-Dienst gelesen. Huftiere: *Bison bonasus* steht in Anhang II als prioritäre Art (Sternchen) und in Anhang IV. *Ovis gmelini musimon* steht in Anhang II und IV nur für die natürlichen Populationen auf Korsika und Sardinien; ausgesetzte Mufflons in Deutschland fallen nicht darunter. *Rupicapra rupicapra* (außer drei Unterarten) steht in Anhang V. *Alces alces*, *Dama dama*, *Cervus nippon* und *Cervus elaphus* (außer *C. e. corsicanus*) stehen in keinem der Anhänge.
+
+Prüfvermerk 20.12.2026 (Themenblock Raubwild und Neozoen): In derselben Fassung stehen *Lutra lutra* (Fischotter) in Anhang II und IV, *Martes martes* (Baummarder), *Mustela putorius* (Iltis) und *Canis aureus* (Goldschakal) in Anhang V. *Vulpes vulpes*, *Meles meles*, *Martes foina*, *Mustela erminea* und *Mustela nivalis* stehen in keinem der Anhänge II, IV oder V.

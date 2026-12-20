@@ -26,3 +26,5 @@ Amtliche Zahlen zum Feldhasenbesatz in Thüringen (WILD-Monitoring) und zur Wasc
 ## Grenzen
 
 Strecken sind keine Bestandszahlen; die Zahl 2021/22 war vorläufig.
+
+Prüfvermerk 20.12.2026 (Themenblock Raubwild und Neozoen): Tab. 1 (S. 3) vollständig gelesen: Waschbärstrecke 2010/11 4.963; 2011/12 6.409; 2012/13 8.603; 2013/14 7.935; 2014/15 10.100; 2015/16 10.799; 2016/17 11.166; 2017/18 12.389; 2018/19 10.767; 2019/20 13.266; 2020/21 13.364; 2021/22 12.375 (vorläufig). Der Waschbär steht nach der Antwort seit 2016 auf der Unionsliste; bekämpft wird er durch Bejagung (S. 3).
