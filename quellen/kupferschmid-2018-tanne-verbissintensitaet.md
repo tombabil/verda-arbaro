@@ -8,14 +8,14 @@ herausgeber: Forest Ecology and Management 429, 317–326 (Elsevier); doi 10.101
 url: https://doi.org/10.1016/j.foreco.2018.06.046
 abgerufen: 2026-12-20
 zugang: frei
-lizenz: cc-by-nd
+lizenz: cc-by-nc-nd
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
 
 ## Wofür die Quelle taugt
 
-Feldaufnahme an natürlich verjüngten Tannen in 24 Schweizer Indikatorflächen (St. Gallen, Graubünden). Zeigt, dass für den Zuwachsverlust nicht das Ereignis „verbissen“ zählt, sondern wie viel vom Leittrieb verloren geht. Das angenommene Manuskript steht unter CC BY-NC-ND 4.0; in der Werteliste der Wissensbasis als `cc-by-nd` geführt, nur zusammengefasst.
+Feldaufnahme an natürlich verjüngten Tannen in 24 Schweizer Indikatorflächen (St. Gallen, Graubünden). Zeigt, dass für den Zuwachsverlust nicht das Ereignis „verbissen“ zählt, sondern wie viel vom Leittrieb verloren geht. Das angenommene Manuskript steht unter CC BY-NC-ND 4.0; nur zusammengefasst.
 
 ## Kernaussagen (eigene Worte)
 

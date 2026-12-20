@@ -56,8 +56,8 @@ verlaesslichkeit: hoch
 
 - `art`: `fachartikel`, `bericht`, `statistik`, `gesetz`, `amtlich`, `buch`, `verband`, `praxis`, `presse`, `video`, `website`.
 - `zugang`: `frei`, `bezahlschranke`, `nur-gedruckt`.
-- `lizenz`: `gemeinfrei` (zum Beispiel amtliche Werke nach § 5 UrhG), `cc0`, `cc-by`, `cc-by-sa`, `dl-de-by-2.0`, `dl-de-zero-2.0`, `cc-by-nc`, `cc-by-nd`, `urheberrechtlich-geschuetzt`, `unbekannt`. Nur die tatsächlich an der Quelle angegebene Lizenz eintragen; im Zweifel `unbekannt`.
-- `uebernahme`: `woertlich-erlaubt` nur bei `gemeinfrei`, `cc0`, `cc-by`, `cc-by-sa`, `dl-de-by-2.0`, `dl-de-zero-2.0`; sonst `nur-zusammenfassung`.
+- `lizenz`: `gemeinfrei` (zum Beispiel amtliche Werke nach § 5 UrhG), `cc0`, `cc-by`, `cc-by-sa`, `dl-de-by-2.0`, `dl-de-zero-2.0`, `cc-by-nc`, `cc-by-nd`, `cc-by-nc-nd`, `cc-by-nc-sa`, `mit`, `apache-2.0` (die beiden letzten für Software und Modelle), `urheberrechtlich-geschuetzt`, `unbekannt`. Nur die tatsächlich an der Quelle angegebene Lizenz eintragen; im Zweifel `unbekannt`.
+- `uebernahme`: `woertlich-erlaubt` nur bei `gemeinfrei`, `cc0`, `cc-by`, `cc-by-sa`, `dl-de-by-2.0`, `dl-de-zero-2.0`; sonst `nur-zusammenfassung` (auch bei `mit` und `apache-2.0`, deren Vereinbarkeit mit CC BY-SA für Textübernahmen nicht geprüft ist).
 - `verlaesslichkeit`: `hoch` (begutachtet, amtlich, Versuchsanstalt), `mittel` (Fachverband, Fachpresse), `niedrig` (Einzelmeinung, Video, Werbung).
 
 Im Text des Steckbriefs: wofür die Quelle taugt, Kernaussagen in eigenen Worten mit Seitenangabe, Grenzen der Quelle.

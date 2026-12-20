@@ -27,4 +27,4 @@ Grobe Einnahmestruktur von Knepp nach Selbstangaben.
 
 ## Grenzen
 
-Keine geprüften Abschlüsse; Fleischmenge weicht von der Betriebswebsite ab (75 t Lebendgewicht, knepp-2026-website); Tourismuszahlen vor oder während der Pandemie.
+Keine geprüften Abschlüsse; Fleischmenge ohne Angabe, ob Lebend- oder Schlachtgewicht gemeint ist; die Betriebswebsite nennt 75 t ausdrücklich als Lebendgewicht (knepp-2026-website), die 35 t passen größenordnungsmäßig zu einem Schlachtgewicht (eigene Einordnung); Tourismuszahlen vor oder während der Pandemie.

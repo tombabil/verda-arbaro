@@ -2,9 +2,9 @@
 titel: Abschussplanung für Schalenwild in Thüringen
 thema: wild-jagd
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-20
 geltung: Thüringen (Bundesrahmen Deutschland)
-quellen: [bjagdg-2026, thjg-2025, thjgavo-2026, tlt-2023-drs-7-7668-rehwild, tlt-2023-drs-7-7755-rotwild, gvbl-th-2026-nr1, gvbl-th-2026-nr6-entlastungsgesetz]
+quellen: [bjagdg-2026, thjg-2025, thjgavo-2026, tlt-2023-drs-7-7668-rehwild, tlt-2023-drs-7-7755-rotwild, gvbl-th-2026-nr1, gvbl-th-2026-nr6-entlastungsgesetz, tlt-2025-drs-8-2002-haushaltsbegleitgesetz]
 ---
 
 # Abschussplanung für Schalenwild in Thüringen
@@ -40,7 +40,7 @@ Schalenwild heißt das Wild mit Hufen (Paarhufer): Rot-, Dam-, Muffel-, Reh- und
 
 **Bestandseinschätzung.** Grundlage ist die Einschätzung des Frühjahrsbestands zum 1. April durch den Jagdbezirksinhaber, unter Berücksichtigung von Strecke und Vegetationszustand [thjgavo-2026, § 17]. Die Verordnung gibt Zuwachsraten und Richtwerte für die Gliederung des Abschusses vor (siehe Eintrag `wildzuwachs-und-strecken`).
 
-**Forstliches Gutachten.** Nach der bis 2025 geltenden Fassung wurde ein forstliches Gutachten zu Waldzustand und Wildschäden alle drei Jahre auf Kreisebene erstellt, auf einem festen 150-ha-Stichprobenraster; die letzte Erhebung war im Frühjahr 2022; eine Auswertung je Jagdbezirk ist damit nicht möglich [tlt-2023-drs-7-7668-rehwild, S. 2–3]. Seit dem 13.01.2026 nennt § 32 Abs. 1 Satz 4 das dreijährliche Gutachten auf Kreisebene nicht mehr; die Worte wurden durch Art. 3 des Haushaltsbegleitgesetzes 2026/2027 gestrichen, das an diesem Tag (Tag nach der Verkündung) in Kraft trat. Die Forstbehörde äußert sich weiter im Jagdbeirat [thjg-2025, § 32 Abs. 1; gvbl-th-2026-nr1, Art. 3 und Art. 7]. Passend dazu spricht § 12 Abs. 3 Satz 2 Nr. 1 ThJGAVO jetzt von „Stellungnahmen“ statt „Gutachten“ [gvbl-th-2026-nr1, Art. 4].
+**Forstliches Gutachten.** Nach der bis 2025 geltenden Fassung wurde ein forstliches Gutachten zu Waldzustand und Wildschäden alle drei Jahre auf Kreisebene erstellt, auf einem festen 150-ha-Stichprobenraster; die letzte Erhebung war im Frühjahr 2022; eine Auswertung je Jagdbezirk ist damit nicht möglich [tlt-2023-drs-7-7668-rehwild, S. 2–3]. Seit dem 13.01.2026 nennt § 32 Abs. 1 Satz 4 das dreijährliche Gutachten auf Kreisebene nicht mehr; die Worte wurden durch Art. 3 des Haushaltsbegleitgesetzes 2026/2027 gestrichen, das an diesem Tag (Tag nach der Verkündung) in Kraft trat. Die Forstbehörde äußert sich weiter im Jagdbeirat [thjg-2025, § 32 Abs. 1; gvbl-th-2026-nr1, Art. 3 und Art. 7]. Passend dazu spricht § 12 Abs. 3 Satz 2 Nr. 1 ThJGAVO jetzt von „Stellungnahmen“ statt „Gutachten“ [gvbl-th-2026-nr1, Art. 4]. Damit ist das Kreisgutachten (forstliches Gutachten auf Kreisebene, Verbiss- und Schälgutachten) als gesetzliche Grundlage der Abschussplanung abgeschafft. Begründet wurde das mit einer Entlastung der Landesforstanstalt um bis zu 1,25 Mio. € brutto je Dreijahresturnus; Verbiss und Schäle bleiben nach der Begründung vorrangig zu berücksichtigen [tlt-2025-drs-8-2002-haushaltsbegleitgesetz, S. 6, S. 21]. Verfahren, Ergebnisse und die letzte Aufnahme 2025 stehen in `verbiss-und-schaelgutachten-thueringen.md`.
 
 **Einstandsgebiete.** Für Rotwild sind vier Einstandsgebiete festgelegt, zusammen rund 331.500 ha [tlt-2023-drs-7-7755-rotwild, S. 2]. Laut Landesregierung wurde die Einstandsgebietsverordnung 2023 gerade überarbeitet; ob und wann eine neue Fassung erlassen wurde, ist nicht geprüft [tlt-2023-drs-7-7755-rotwild, S. 4]. Gebiete, Hegegemeinschaften und Rechtslage außerhalb im Einzelnen: [rotwildgebiete-thueringen](rotwildgebiete-thueringen.md) und [damwild-thueringen](../arten/damwild-thueringen.md).
 
@@ -52,7 +52,7 @@ Schalenwild heißt das Wild mit Hufen (Paarhufer): Rot-, Dam-, Muffel-, Reh- und
 
 ## Streitpunkte
 
-Wie hoch der Abschuss sein muss, ist im Einzelfall oft umstritten. Der Plan beruht auf einer Bestandsschätzung des Jägers; Bestände lassen sich im Wald kaum zählen. Das Gesetz löst das, indem es den Vegetationszustand vorrangig macht [thjg-2025, § 32 Abs. 1]. Ein Datensatz zu Verbissprozenten je Kreis aus dem forstlichen Gutachten war öffentlich nicht auffindbar.
+Wie hoch der Abschuss sein muss, ist im Einzelfall oft umstritten. Der Plan beruht auf einer Bestandsschätzung des Jägers; Bestände lassen sich im Wald kaum zählen. Das Gesetz löst das, indem es den Vegetationszustand vorrangig macht [thjg-2025, § 32 Abs. 1]. Ein Datensatz zu Verbissprozenten je Kreis aus dem forstlichen Gutachten war öffentlich nicht auffindbar. Seit dem Wegfall des Kreisgutachtens am 13.01.2026 fehlt zudem eine landesweit einheitliche amtliche Verbisserhebung als Maßstab; wie die Forstbehörden ihre Stellungnahmen künftig stützen, ist offen.
 
 ## Bedeutung für Waldbesitzer
 
@@ -65,6 +65,7 @@ Wie hoch der Abschuss sein muss, ist im Einzelfall oft umstritten. Der Plan beru
 - Ein Planungszyklus von drei Jahren mit Frist 1. März, Fiktion 1. Mai.
 - Jahresziel = ein Drittel, Toleranz ±30 %; bei Untererfüllung Anordnung und Zwangsgeld als Ereignis.
 - Planhöhe aus Frühjahrsbestand × Zuwachsrate (siehe `wildzuwachs-und-strecken`), korrigiert durch Verbisszustand.
+- Ab 2026 gibt es kein amtliches Kreisgutachten mehr; der Verbisszustand muss im Spiel aus eigener Aufnahme oder der Stellungnahme der Forstbehörde kommen.
 
 ## Offene Fragen
 

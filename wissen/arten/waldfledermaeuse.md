@@ -4,7 +4,7 @@ thema: arten
 status: belegt
 stand: 2026-12-20
 geltung: Mitteleuropa; Bewertungsschwellen Bayern; Bestand und Gefährdung Thüringen (Rote Liste 2021)
-quellen: [ift-2021-bericht-rote-liste-fledermaeuse, tlubn-2021-rote-listen-thueringen, lwf-lfu-2014-kartieranleitung-bechsteinfledermaus, lwf-lfu-2014-kartieranleitung-mopsfledermaus, weber-2010-fledermausmanagement-ffh, hmluv-2025-naturschutzleitlinie-staatswald, bmel-2021-aufnahmeanweisung-bwi2022, dvl-2001-fledermaeuse-im-wald, dietz-simon-2008-fledermaeuse-kellerwald]
+quellen: [ift-2021-bericht-rote-liste-fledermaeuse, tlubn-2021-rote-listen-thueringen, lwf-lfu-2014-kartieranleitung-bechsteinfledermaus, lwf-lfu-2014-kartieranleitung-mopsfledermaus, weber-2010-fledermausmanagement-ffh, hmluv-2025-naturschutzleitlinie-staatswald, bmel-2021-aufnahmeanweisung-bwi2022, dvl-2001-fledermaeuse-im-wald, dietz-simon-2008-fledermaeuse-kellerwald, wenger-2005-abendsegler-balzquartiere]
 ---
 
 # Waldfledermäuse – Bechsteinfledermaus und Mopsfledermaus
@@ -105,6 +105,8 @@ Die BWI erfasst an stehendem Totholz, ob Rindentaschen über 500 cm² vorhanden 
 **Großes Mausohr** (Rote Liste Thüringen 3): verbringt rund 75 % der Jagdzeit im Wald und jagt bevorzugt in hallenartigen Beständen mit freiem Luftraum in Bodennähe und offenem Boden [dvl-2001-fledermaeuse-im-wald, S. 4–5]. Mittlere Entfernung Wochenstube–Jagdgebiet 8,9 km, höchstens 16 km (n = 10) [dietz-simon-2008-fledermaeuse-kellerwald, S. 39]. Wochenstuben liegen in Gebäuden; der Wald ist Jagdraum. Ein dunkler, unterwuchsarmer Buchenhallenwald ist für diese Art günstig – ein Zielkonflikt mit Arten, die Licht und Unterwuchs brauchen.
 
 **Großer Abendsegler** (Rote Liste Thüringen 1): Wochenstuben 20–50 Weibchen, Quartierwechsel unter Umständen alle 2–3 Tage, Quartiere oft 10 km und weiter vom Jagdgebiet; Kleiner Abendsegler bis 70 Weibchen [dvl-2001-fledermaeuse-im-wald, S. 7]. Für eine Bestandessimulation zählt beim Abendsegler vor allem das Angebot an Spechthöhlen in starken Bäumen; das Jagdgebiet liegt meist außerhalb.
+
+**Balzrufe des Großen Abendseglers.** Ab August besetzen Männchen Baumhöhlen als Paarungsquartiere und rufen von dort regelmäßig, um Weibchen anzulocken und das Quartier abzugrenzen; Balz und Paarung fallen in die Zeit der beginnenden Rückwanderung in die Winterquartiere [wenger-2005-abendsegler-balzquartiere, S. 181–183]. Anders als die Ortungsrufe reichen Teile des Balzrufs unter etwa 16 kHz und sind als hohes Fiepen ohne Detektor hörbar [wenger-2005-abendsegler-balzquartiere, Abb. 4]. Beobachtet wurde das in einem Würzburger Stadtpark an 14 Stellen im August 2004; Rufhäufigkeiten fehlen. Einbindung in die Klangkulisse im Eintrag `waldlaute-saeuger-amphibien-insekten-umwelt.md`.
 
 **Widersprüche.** Koloniegröße der Mopsfledermaus: oft nicht mehr als 10–15 Weibchen [dvl-2001-fledermaeuse-im-wald, S. 10], in totholzreichen Wäldern anderswo deutlich größere Gruppen (Sekundärangabe, hier nicht belegt). Quartierwechsel der Bechsteinfledermaus: alle zwei Tage (DVL) gegenüber 2,7 Tagen (Kellerwald). Fledermausdaten aus dem Hainich selbst wurden in frei zugänglichen Quellen nicht gefunden.
 

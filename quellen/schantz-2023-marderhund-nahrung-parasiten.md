@@ -8,14 +8,14 @@ herausgeber: International Journal for Parasitology: Parasites and Wildlife 22; 
 url: https://doi.org/10.1016/j.ijppaw.2023.10.004
 abgerufen: 2026-12-20
 zugang: frei
-lizenz: cc-by-nd
+lizenz: cc-by-nc-nd
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
 
 ## Wofür die Quelle taugt
 
-Begutachtete Nahrungs- und Parasitenstudie an Marderhunden aus Deutschland. Gelesen wurde nur die Zusammenfassung (Europe PMC, PMC10585636); Lizenz dort CC BY-NC-ND, hier als `cc-by-nd` eingetragen.
+Begutachtete Nahrungs- und Parasitenstudie an Marderhunden aus Deutschland. Gelesen wurde nur die Zusammenfassung (Europe PMC, PMC10585636); Lizenz dort CC BY-NC-ND.
 
 ## Kernaussagen (eigene Worte, Zusammenfassung)
 

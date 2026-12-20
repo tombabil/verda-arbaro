@@ -6,7 +6,7 @@ jahr: 2015
 art: bericht
 herausgeber: Bundesamt für Naturschutz (BfN), Bonn; BfN-Skripten 396; ISBN 978-3-89624-131-3; Ergebnis des F+E-Vorhabens FKZ 3511 84 0200
 url: https://www.bfn.de/publikationen/bfn-schriften/bfn-schriften-396-klimaschutzwirkung-des-wald-und-holzsektors-schutz
-abgerufen: 2026-12-19
+abgerufen: 2026-12-20
 zugang: frei
 lizenz: urheberrechtlich-geschuetzt
 uebernahme: nur-zusammenfassung
@@ -30,9 +30,22 @@ Forschungsbericht der Universität Göttingen und von ThüringenForst (Gotha) im
 - Weitere Angaben aus ThüringenForst (2012) nach dem Bericht: Bearbeitungsintervall 5–7 Jahre anstreben; je Eingriff möglichst etwa 80–100 Vfm/ha entnehmen, weil schwächere Eingriffe weniger effizient sind; im sehr steilen Seilkrangelände ein einziger starker Eingriff im Jahrzehnt mit mindestens 100 Vfm/ha; über etwa 100 Vfm/ha im normal befahrbaren Gelände lieber zwei schwächere Eingriffe im Jahrzehnt; auf bereits verjüngten Flächen kann auf die Nutzung von Restvorräten unter etwa 50 Vfm/ha verzichtet werden (S. 49).
 - Die gewählte Einstellung ergab einen periodischen Zugang starken Totholzes von bis zu 5 Efm/ha in fünf Jahren (S. 49–50). Andere Verfahren (Schirmschlag, Plenterung) wurden nicht verglichen (S. 50).
 
+## Ergebnisse (Ergänzung 2026-12-20, eigene Worte)
+
+- **Gesamt-C-Bilanz nach 50 Jahren** (Waldbestand, Holzprodukte und Substitution zusammen): In allen drei Regionen ist sie in beiden Szenarien positiv (S. 15).
+- **Laubwaldregionen.** Im Hainich und in der Hohen Schrecke lag die Bilanz der Nutzung am Ende bei 257 bzw. 286 t C/ha, die des Schutzes bei 219 bzw. 241 t C/ha, also um rund 38 bzw. 45 t C/ha zugunsten der Nutzung. Die Ausgangsvorräte der Biomasse waren mit 152 bzw. 185 t C/ha schon hoch. Auch bei ungünstigsten Annahmen zur Holzverwendung holte die Nutzung den Schutz spätestens nach 50 Jahren ein (S. 15). Reihenfolge der Regionen wie im Original.
+- **Nadelwaldregion Vessertal.** Hier lag die Nutzung (198 t C/ha) nach 50 Jahren rund 59 t C/ha unter dem Schutz (257 t C/ha), ab spätestens 20 Jahren war der Schutz vorn. Gründe: hoher Anteil kurzlebiger Produkte ohne Materialsubstitution (Zellstoff, Papier, Pappe), niedriger Ausgangsvorrat (108 t C/ha) und ein Vorratszuwachs von rund 3 t C/ha und Jahr bei Nutzungsverzicht. Selbst bei rein stofflicher Verwendung wäre die Nutzung um 16 t C/ha unterlegen. Die Autoren nennen ausdrücklich die Voraussetzung, dass die Fichten auch im hohen Alter von Störungen verschont bleiben, und halten sie für wenig wahrscheinlich (S. 15–16).
+- **Lebende Bestandesbiomasse (BHD ab 7 cm, Tab. 19, S. 89).** Start: Hohe Schrecke 148, Hainich 173, Vessertal 106 t C/ha. Nach 50 Jahren Schutz 200, 209 und 247 t C/ha; Nutzung 133, 127 und 108 t C/ha. Mittlere Festlegung im Schutz 1,0, 0,7 und 2,8 t C/ha und Jahr; in der Nutzung −0,3, −0,9 und 0,04 t C/ha und Jahr.
+- **Schlussfolgerungen der Autoren (S. 16).** Synergien zwischen Klima- und Biodiversitätsschutz gebe es, wenn auf kleiner Fläche Strukturreichtum angestrebt wird, wie in ungleichaltrigen, bewirtschafteten Laubmischwäldern. Konflikte entstünden beim Prozessschutz ohne Holznutzung. Klimaschutz sei kein geeignetes Argument für Stilllegungen; über Schutzflächen solle das primäre Schutzziel entscheiden. Die Klimawirkung der Holzverwendung solle durch langlebige Produkte und Kaskadennutzung erhöht werden. Die Ergebnisse hingen stark von lokalen Faktoren ab; Abschätzungen sollten flächengenau mit regionalen Daten erfolgen (S. 16).
+- **Boden.** Für mäßige, nachhaltige Bewirtschaftung ohne Bodenbearbeitung seien bisher keine messbaren oder anhaltenden Wirkungen auf die Boden-C-Vorräte nachgewiesen. Eine Festlegung von 0,01 bis 1,6 t C/ha und Jahr in deutschen Waldböden gelte vermutlich für bewirtschaftete und unbewirtschaftete Wälder gleichermaßen. Deshalb wurde der Boden in beiden Szenarien gleich angesetzt (S. 76).
+- **Boden-C-Vorräte (Tab. 29, S. 101).** Auflage und Mineralboden zusammen: Hohe Schrecke 88, Hainich 97, Vessertal 132 t C/ha. Das sind in den Laubwaldregionen rund 35 %, im Vessertal rund 54 % des Ökosystemkohlenstoffs zu Simulationsbeginn. Die Werte für die Hohe Schrecke sind nur eine grobe Schätzung.
+- **Substitutionsfaktoren (S. 87–88, Tab. 18).** Verwendet wurden die Faktoren von Knauf et al. (2013): energetisch 0,67 t C/t C (auch für Papier und Zellstoff), stofflich 1,50 plus abschließend energetisch 0,67 t C/t C. Zum Vergleich nennt der Bericht Gesamt-Substitutionsfaktoren von 1,12 (Rock und Bolte 2011), etwa 1,25 für Thüringen 2001–2009 (Profft 2010) und 1,35 t C/t C bei Einrechnung nicht gebuchter Energieholzmengen (Rock 2013).
+- **Holzprodukte (S. 103).** Nach 50 Jahren waren im Produktspeicher in allen Regionen ähnliche Mengen gebunden: Hohe Schrecke und Vessertal 20, Hainich 25 t C/ha.
+
 ## Grenzen
 
 - **Tab. 8 ist eine Modellparametrisierung, keine Wiedergabe des Erlasses.** Es sind Mittelwerte aus Spannweiten, die der Bericht nicht nennt; Altbestands- und Endnutzungsregeln wurden für alle Baumarten gleich gesetzt. Der Erlass GE 3/2004 selbst wurde nicht gelesen.
 - ThüringenForst (2012) ist unveröffentlicht und nur über diese Wiedergabe bekannt.
 - Mitautoren waren bei ThüringenForst beschäftigt; die Wiedergabe ist insofern sachkundig, aber nicht unabhängig.
+- Die Ergebnisse sind Modellrechnungen ohne Störungen (Sturm, Dürre, Borkenkäfer); für das Vessertal ist das seit 2018 überholt (eigene Einordnung).
 - Das Impressum weist das Werk als urheberrechtlich geschützt aus; nur Zusammenfassung.

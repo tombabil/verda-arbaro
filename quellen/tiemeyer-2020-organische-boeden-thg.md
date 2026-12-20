@@ -8,11 +8,11 @@ herausgeber: Ecological Indicators 109, 105838
 url: https://doi.org/10.1016/j.ecolind.2019.105838
 abgerufen: 2026-12-20
 zugang: frei
-lizenz: cc-by-nc
+lizenz: cc-by-nc-nd
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
-Begutachteter Artikel, im Volltext gelesen. Lizenz CC BY-NC-ND 4.0 (hier als cc-by-nc eingetragen, da das Feld nur einen Wert erlaubt); deshalb werden keine Koeffizienten der Wasserstandsfunktionen übernommen, nur einzelne Werte als Tatsachen.
+Begutachteter Artikel, im Volltext gelesen. Lizenz CC BY-NC-ND 4.0; deshalb werden keine Koeffizienten der Wasserstandsfunktionen übernommen, nur einzelne Werte als Tatsachen.
 
 ## Wofür die Quelle taugt
 

@@ -920,7 +920,19 @@
     "quelle": "lwf-2025-merkblatt-14-borkenkaefer",
     "fundstelle": "S. 2",
     "status": "belegt",
-    "anmerkung": "dazu trocken, Tageslänge über 14 h"
+    "anmerkung": "dazu trockenes Wetter. Die Merkblattangabe „Tageslänge über 14 h“ ist für den Frühjahrsflug nicht belegt: PHENIPS und RITY-2 steuern den Schwärmbeginn nur über Temperatur (boku-phenips-modell; ogris-2020-rity-phenologiemodell, Gl. 10–11); die Tageslängenschwelle gilt für die Diapause im Spätsommer (buchdrucker-diapause-tageslaenge)."
+  },
+  {
+    "id": "buchdrucker-flugschwelle-rity2-slowenien",
+    "groesse": "Tageshöchsttemperatur, ab der der Buchdrucker im Modell RITY-2 schwärmt (Rechenbeginn 7. März, Wärmesumme 53,0 Gradtage über 8,3 °C bis zum Schwärmen, 155,6 bis zum Befall)",
+    "wert": 14.5,
+    "einheit": "°C",
+    "bezugsjahr": 2020,
+    "geltung": "Slowenien (Modell)",
+    "quelle": "ogris-2020-rity-phenologiemodell",
+    "fundstelle": "Abschnitt Phenology model of I. typographus, Gl. 10 und 11",
+    "status": "belegt",
+    "anmerkung": "Regional geeichte Variante von PHENIPS (dort 16,5 °C, Rechenbeginn 1. April). Zeigt, dass Flugschwelle und Rechenbeginn je Region zu eichen sind; für Thüringen nicht geeicht."
   },
   {
     "id": "buchdrucker-gradtage-befallsbeginn",

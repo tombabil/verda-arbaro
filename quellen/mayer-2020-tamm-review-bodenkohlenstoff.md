@@ -8,14 +8,14 @@ herausgeber: Forest Ecology and Management 466, 118127; frei lesbare Fassung im 
 url: https://agritrop.cirad.fr/595481/
 abgerufen: 2026-12-20
 zugang: frei
-lizenz: cc-by-nc
+lizenz: cc-by-nc-nd
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
 
 ## Wofür die Quelle taugt
 
-Begutachtete Synthese zur Wirkung forstlicher Maßnahmen auf den Bodenkohlenstoff. Lizenz CC BY-NC-ND 4.0, hier als cc-by-nc geführt; nur Fakten übernommen.
+Begutachtete Synthese zur Wirkung forstlicher Maßnahmen auf den Bodenkohlenstoff. Lizenz CC BY-NC-ND 4.0; nur Fakten übernommen.
 
 ## Kernaussagen (eigene Worte)
 

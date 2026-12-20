@@ -8,7 +8,7 @@ herausgeber: GitHub
 url: https://github.com/tphakala/birdnet-go
 abgerufen: 2026-12-20
 zugang: frei
-lizenz: unbekannt
+lizenz: cc-by-nc-sa
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: mittel
 ---

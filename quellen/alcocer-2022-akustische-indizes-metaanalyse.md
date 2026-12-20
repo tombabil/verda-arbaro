@@ -8,13 +8,13 @@ herausgeber: Biological Reviews 97 (6), S. 2209–2236; DOI 10.1111/brv.12890
 url: https://doi.org/10.1111/brv.12890
 abgerufen: 2026-12-20
 zugang: frei
-lizenz: cc-by-nc
+lizenz: cc-by-nc-nd
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
 ## Wofür die Quelle taugt
 
-Erste statistische Gesamtschau zur Frage, ob akustische Indizes die Artenvielfalt abbilden. Im Volltext gelesen (frei zugängliche Fassung in PubMed Central). Die Lizenz ist CC BY-NC-ND 4.0; da die Liste der Wissensbasis diese Kombination nicht kennt, ist `cc-by-nc` eingetragen.
+Erste statistische Gesamtschau zur Frage, ob akustische Indizes die Artenvielfalt abbilden. Im Volltext gelesen (frei zugängliche Fassung in PubMed Central). Die Lizenz ist CC BY-NC-ND 4.0; im Kopf `cc-by-nc-nd`.
 
 ## Kernaussagen (eigene Worte)
 

@@ -8,7 +8,7 @@ herausgeber: Kaggle (Google)
 url: https://www.kaggle.com/models/google/bird-vocalization-classifier
 abgerufen: 2026-12-20
 zugang: frei
-lizenz: unbekannt
+lizenz: apache-2.0
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---

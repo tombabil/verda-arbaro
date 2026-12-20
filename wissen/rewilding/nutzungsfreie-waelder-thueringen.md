@@ -43,7 +43,7 @@ Bei der Landesforstanstalt sind 649 ha Habitatbäume und 444 ha übertragene Nat
 Dazu [thueringenforst-2026-wilde-waelder, Unterseite „von A bis Z“]. Eine vollständige, aktuelle Liste der Naturwaldparzellen mit Flächen war nicht frei zugänglich. Der Geodatensatz liegt auf einem gesperrten Landesportal.
 
 **Kosten im Staatswald.**
-- Das Land erstattet der Landesforstanstalt den Nutzungsausfall auf rund 1.000 ha im Possen und die Verwaltungskosten aller stillgelegten Flächen außerhalb des Nationalparks. 2019 waren das 295.000 € im Jahr [thueringenforst-2020-geschaeftsbericht-2019, PDF-S. 23].
+- Das Land erstattet der Landesforstanstalt den Nutzungsausfall auf rund 1.000 ha im Possen und die laufenden Verwaltungskosten aller aus der Nutzung genommenen Flächen außerhalb des Nationalparks Hainich (§ 12 Abs. 3 LForstAG TH), derzeit bis 2025 befristet [thueringenforst-2024-geschaeftsbericht-2023, PDF-S. 13]. 2019 waren das zusammen 295.000 € im Jahr [thueringenforst-2020-geschaeftsbericht-2019, PDF-S. 23]. Der Betrag ist also kein Hektarsatz für die 1.000 ha im Possen; die Aufteilung ist nicht veröffentlicht.
 - Diese Erstattung war in den Berichten 2023 und 2024 bis 2025 befristet [thueringenforst-2024-geschaeftsbericht-2023, PDF-S. 13; thueringenforst-2025-geschaeftsbericht-2024, PDF-S. 17].
 - Einzelne Verzichtsvereinbarungen werden einmalig entschädigt:
   - 2022: rund 17 ha mit der Naturstiftung David für 251.500 € [thueringenforst-2023-geschaeftsbericht-2022, PDF-S. 11]

@@ -4,14 +4,14 @@ thema: arten
 status: belegt
 stand: 2026-12-20
 geltung: Thüringen (Nationalpark Hainich, Rhön); Bayern, Schweiz, Europa
-quellen: [gminder-2021-pilze-nationalpark-hainich, blaschke-2022-pilze-buche, blaschke-helfer-2007-pilze-kiefer, helfer-2000-pilze-birke, peter-treindl-2022-mykorrhizapilze, kutscheidt-martens-2023-pilzwurzeln, van-der-linde-2018-ektomykorrhiza, reif-2014-waldkalkung, bnatschg-2026]
+quellen: [gminder-2021-pilze-nationalpark-hainich, blaschke-2022-pilze-buche, blaschke-helfer-2007-pilze-kiefer, helfer-2000-pilze-birke, peter-treindl-2022-mykorrhizapilze, kutscheidt-martens-2023-pilzwurzeln, van-der-linde-2018-ektomykorrhiza, reif-2014-waldkalkung-naturschutz, bnatschg-2026]
 ---
 
 # Pilze außerhalb des Totholzes
 
 ## Kurzfassung
 
-Die meisten Waldbäume leben in Symbiose mit Mykorrhizapilzen. Buche, Eiche, Hainbuche, Fichte, Kiefer, Birke und Lärche bilden Ektomykorrhiza mit Hutpilzen (Täublinge, Milchlinge, Röhrlinge, Schleierlinge). Ahorn, Esche, Kirsche und Eberesche haben arbuskuläre Mykorrhiza ohne sichtbare Fruchtkörper [kutscheidt-martens-2023-pilzwurzeln]. Im Nationalpark Hainich sind 1.632 Pilzarten nachgewiesen, davon 445 Mykorrhizapilze [gminder-2021-pilze-nationalpark-hainich, S. 32–33]; Thüringen hat etwa 4.400 Pilzarten [gminder-2021-pilze-nationalpark-hainich, S. 49]. Ein Bestand trägt meist 40–60 Mykorrhizaarten an den Wurzeln [peter-treindl-2022-mykorrhizapilze]. Stickstoffeintrag verändert die Gemeinschaften schon ab etwa 5,8 kg N/ha und Jahr [van-der-linde-2018-ektomykorrhiza, Z. 153]. Kalkung verschiebt sie ebenfalls [reif-2014-waldkalkung]. Totholzpilze siehe `hainich-urwaldrelikt-kaefer-totholzpilze.md`. Zum Sammeln siehe die Handstraußregel [bnatschg-2026, § 39 Abs. 3] und `../recht/laender/thueringen-betretungsrecht.md`.
+Die meisten Waldbäume leben in Symbiose mit Mykorrhizapilzen. Buche, Eiche, Hainbuche, Fichte, Kiefer, Birke und Lärche bilden Ektomykorrhiza mit Hutpilzen (Täublinge, Milchlinge, Röhrlinge, Schleierlinge). Ahorn, Esche, Kirsche und Eberesche haben arbuskuläre Mykorrhiza ohne sichtbare Fruchtkörper [kutscheidt-martens-2023-pilzwurzeln]. Im Nationalpark Hainich sind 1.632 Pilzarten nachgewiesen, davon 445 Mykorrhizapilze [gminder-2021-pilze-nationalpark-hainich, S. 32–33]; Thüringen hat etwa 4.400 Pilzarten [gminder-2021-pilze-nationalpark-hainich, S. 49]. Ein Bestand trägt meist 40–60 Mykorrhizaarten an den Wurzeln [peter-treindl-2022-mykorrhizapilze]. Stickstoffeintrag verändert die Gemeinschaften schon ab etwa 5,8 kg N/ha und Jahr [van-der-linde-2018-ektomykorrhiza, Z. 153]. Kalkung verschiebt sie ebenfalls [reif-2014-waldkalkung-naturschutz, S. 14–15]. Totholzpilze siehe `hainich-urwaldrelikt-kaefer-totholzpilze.md`. Zum Sammeln siehe die Handstraußregel [bnatschg-2026, § 39 Abs. 3] und `../recht/laender/thueringen-betretungsrecht.md`.
 
 ## Grundlagen
 
@@ -40,7 +40,7 @@ Die meisten Waldbäume leben in Symbiose mit Mykorrhizapilzen. Buche, Eiche, Hai
 ### Stickstoff und Kalkung
 
 - Wichtigste Einflüsse auf Ektomykorrhiza-Gemeinschaften in Europa: der Wirtsbaum erklärt 23 % der Unterschiede, Boden und Deposition 21 %, die Geographie 14 %, das Klima 12 %. Deutliche Abnahmen setzen ab 5,8 kg N/ha und Jahr ein. Die Autoren schlagen vor, die kritische Belastung von 10–20 auf 5–6 kg N/ha und Jahr zu senken [van-der-linde-2018-ektomykorrhiza, Z. 130–135, 153, 287–291].
-- Kalkung verschiebt die Mykorrhiza-Gemeinschaften deutlich [reif-2014-waldkalkung].
+- Kalkung verschiebt die Mykorrhiza-Gemeinschaften deutlich: Säureliebende Ektomykorrhizapilze werden seltener, stickstoffliebende, weit verbreitete Arten nehmen zu [reif-2014-waldkalkung-naturschutz, S. 14–15, Abb. 7].
 
 ### Fruchtungszeit
 

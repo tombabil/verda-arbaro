@@ -2,7 +2,7 @@
 titel: Kosten von Holzernte, Rücken und Kulturbegründung
 thema: oekonomie
 status: schaetzung
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Deutschland (Referenzstudien überwiegend aus Süddeutschland, Bayern als Datengrundlage für Kulturkosten); Thüringer Förderpauschalen als Richtwerte; Thüringer Vergabepreise 2023–2025 für Seilkran, Gebirgsharvester und Kulturpflege; sächsische Festbeträge nach Baumart
 quellen: [fva-2025-bewertungsmatrix-holzernte, lwf-2012-vollmechanisierte-nadelholzernte, lwf-2020-rechengrundlagen-baumarten, tmuenf-2025-frl-forst, bmleh-2026-tbn-forst-2024, ted-2023-2025-thueringenforst-vergaben, tlt-2023-drs-7-8373-saatgut, smul-2026-festbetraege-frl-wuf, wbv-thueringen-2022-2024-der-waldbesitzer, thueringenforst-geschaeftsberichte-2015-2024]
 ---
@@ -57,7 +57,7 @@ Privatwald ab 200 ha: Holzernte 119 €/ha bei 7,2 m³/ha Einschlag; Körperscha
 | Baumart | Pflanzung | Naturverjüngung | Fundstelle |
 |---|---|---|---|
 | Fichte | 5.000 €/ha (2.000 Pflanzen) | 1.500 €/ha | [lwf-2020-rechengrundlagen-baumarten] |
-| Buche | 13.000 €/ha + Zaun 6.000 €/ha ≈ 20.000 €/ha | 3.000 €/ha | ebd. |
+| Buche | 20.000 €/ha (Pflanzung 13.000 + Zaun 6.000 + Ausschneiden 500 + Jugendpflege 500 €/ha) | 3.000 €/ha | ebd., Tabelle Buche |
 | Douglasie | 12.000 €/ha | 4.000 €/ha | ebd. |
 | Tanne | 16.000 €/ha | 2.000 €/ha | ebd. |
 

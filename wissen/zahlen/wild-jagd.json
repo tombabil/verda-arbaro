@@ -917,15 +917,15 @@
   },
   {
     "id": "jagd-wolf-territorien-th-2025",
-    "groesse": "Wolfsterritorien Thüringen, Monitoringjahr 2025/26 (vorläufig)",
+    "groesse": "Bestätigte Wolfsterritorien Thüringen, Monitoringjahr 2025/26",
     "wert": 7,
     "einheit": "Territorien",
     "bezugsjahr": 2025,
     "geltung": "Thüringen",
     "quelle": "dbbw-2026-wolfsterritorien",
-    "fundstelle": "Abfrage Monitoringjahr 2025/26, Thüringen",
-    "status": "schaetzung",
-    "anmerkung": "laut DBBW vorläufig und unvollständig; 5 Rudel, 2 Paare"
+    "fundstelle": "Abfrage Monitoringjahr 2025/26, Thüringen (20.12.2026)",
+    "status": "belegt",
+    "anmerkung": "5 Rudel, 2 Paare, 0 territoriale Einzeltiere; Reproduktion in 5 Territorien mit 14 Welpen. Berichtigt 20.12.2026: Das Monitoringjahr ist abgeschlossen und seit Herbst 2026 veröffentlicht (vorher hier als vorläufig/Schätzung geführt); per Datenbankabfrage am 20.12.2026 nachgeprüft, gleichlautend wo-th-territorien-2025. Laufendes Jahr 2026/27 vorläufig: wo-th-territorien-2026-vorl."
   },
   {
     "id": "jagd-wolf-territorien-de-2024",
@@ -935,9 +935,9 @@
     "bezugsjahr": 2024,
     "geltung": "Deutschland",
     "quelle": "dbbw-2026-wolfsterritorien",
-    "fundstelle": "Abfrage Monitoringjahr 2024/25, alle Länder",
+    "fundstelle": "Abfrage Monitoringjahr 2024/25, alle Länder (20.12.2026)",
     "status": "belegt",
-    "anmerkung": "223 Rudel, 62 Paare, 15 Einzeltiere"
+    "anmerkung": "223 Rudel, 62 Paare, 15 Einzeltiere; Reproduktion in 207 Territorien mit 789 Welpen. Stand nach nachträglicher Korrektur (DBBW, Nov. 2026); die Erstveröffentlichung (Stand Nov. 2025) nannte 276 Territorien (wo-de-territorien-2024-erst). Für Jahresvergleiche den Stand der Erstveröffentlichung verwenden; per Datenbankabfrage am 20.12.2026 nachgeprüft."
   },
   {
     "id": "jagd-wolf-anteil-huftiermortalitaet-lausitz",

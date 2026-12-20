@@ -4,7 +4,7 @@ thema: arten
 status: belegt
 stand: 2026-12-20
 geltung: Deutschland, Exploratorien (darunter Hainich-Dün in Thüringen); einzelne Befunde aus Bayern, Mitteleuropa und Rumänien
-quellen: [seibold-2019-arthropodenrueckgang, staab-2023-insektenrueckgang-wald, pollierer-2025-bodenfauna-exploratorien, mueller-kroehling-2005-reptilien-wald, hartel-2025-gelbbauchunke-fahrspuren, fuerjes-miko-2025-waldameisen, tlt-2024-drs-7-10467-waschbaer, tlubn-2021-rote-listen-thueringen, rlz-2026-artenlisten-saeugetiere-amphibien]
+quellen: [seibold-2019-arthropodenrueckgang, staab-2023-insektenrueckgang-wald, pollierer-2025-bodenfauna-exploratorien, mueller-kroehling-2005-reptilien-wald, hartel-2025-gelbbauchunke-fahrspuren, fuerjes-miko-2025-waldameisen, tlt-2024-drs-7-10467-waschbaer, tlubn-2021-rote-listen-thueringen, rlz-2026-artenlisten-saeugetiere-amphibien, bobbe-2003-artensteckbrief-springfrosch, hlnug-2019-artensteckbrief-grasfrosch, karch-2003-erdkroete, tlug-2009-artensteckbrief-laubfrosch]
 ---
 
 # Amphibien, Reptilien, Insekten und Weichtiere im Wald
@@ -69,7 +69,8 @@ Kennzahlen in `../zahlen/lebewelt.json` (Kennungen `lw-insekten-…`, `lw-gelbba
 
 - **Belegt:** Arthropoden-Biomasse im Wirtschaftswald 2008–2017 −41 %; im Spiel als Hintergrundtrend, nicht als Folge einzelner Spielerhandlungen.
 - **Belegt (Korrelation):** Hoher Anteil gebietsfremder Baumarten und starke Holzentnahme gehen mit stärkerem Insektenrückgang einher.
-- **Spielannahme:** Reptilien sichtbar nur auf Lichtungen, Kalamitätsflächen und Säumen von April bis September; Amphibien-Laichwanderung März bis April bei feuchtem Wetter über 5 °C (Annahme, keine Thüringer Quelle gelesen).
+- **Spielannahme:** Reptilien sichtbar nur auf Lichtungen, Kalamitätsflächen und Säumen von April bis September; Amphibien-Laichwanderung bei feuchtem Wetter über 5 °C, artweise gestaffelt (siehe nächster Punkt).
+- **Belegt (Artensteckbriefe, überwiegend außerhalb Thüringens):** Laichwanderung und Laichzeit sind artweise verschieden. Springfrosch wandert Ende Januar bis Anfang März und laicht Mitte Februar bis Mitte März [bobbe-2003-artensteckbrief-springfrosch, S. 2]; der Grasfrosch laicht oft schon im Februar ab etwa 5 °C bei feuchter Witterung, meist binnen weniger Tage [hlnug-2019-artensteckbrief-grasfrosch, S. 2]; die Erdkröte sammelt sich im März oder April für 2–3 Wochen am Laichgewässer und wandert am zügigsten ab etwa 5 °C nachts bei Regen, aus Winterquartieren meist in umliegenden Wäldern [karch-2003-erdkroete, S. 1]; der Laubfrosch (Thüringer Steckbrief) wandert bei Feuchte und etwa 10 °C ab Ende Februar und laicht vor allem im Mai und Juni [tlug-2009-artensteckbrief-laubfrosch, S. 2–3]. Die Spanne „März bis April“ trifft damit für die Erdkröte zu; Braunfrösche beginnen oft schon im Februar. Rufe und Hörbarkeit der Lurche im Eintrag `waldlaute-saeuger-amphibien-insekten-umwelt.md`, Klangkulisse insgesamt in `klanglandschaft-wald.md`.
 
 ## Offene Fragen
 

@@ -9,16 +9,16 @@ quellen: [tmuen-2024-lage-der-natur-thueringen, tlt-2024-drs-7-9634-biber, tlt-2
 
 # Biber in Thüringen
 
-Zu Wasserrecht und Wiedervernässung siehe `../recht/bund/wasserrecht-wiedervernaessung-biber.md`.
+Zu Wasserrecht und Wiedervernässung siehe `../recht/bund/wasserrecht-wiedervernaessung-biber.md`. Dämme, Wasserrückhalt, Fällverhalten, Artenvielfalt und Ausgleich in anderen Ländern stehen im Eintrag `../wasser-landschaft/biber-im-wald.md`.
 
 ## Kurzfassung
 
 Der Biber galt in Thüringen seit etwa 1850 als verschollen. Das erste Revier wurde 2007 an der Saale nachgewiesen [tmuen-2024-lage-der-natur-thueringen, S. 59]. Seither breitet er sich ohne aktive Ansiedlung rasch aus. Die Zahlen:
 - 2020: 120–130 Reviere mit 350–400 Tieren
 - 2023: bis zu 185 Reviere mit geschätzt 650 Tieren [tlt-2024-drs-7-9634-biber, S. 1]
-- Ende 2026: etwa 1.300 Biber in 370 Revieren, laut einer Agenturmeldung, die sich auf das Umweltministerium beruft [proplanta-2026-biber-thueringen]
+- November 2026: etwa 1.300 Biber in 370 Revieren, laut einer Agenturmeldung, die sich auf das Umweltministerium beruft [proplanta-2026-biber-thueringen]
 
-Der Biber ist das wirksamste „Rewilding von selbst“ an Thüringer Gewässern. Er staut Bäche auf, vernässt Auen und fällt Bäume. Den Schadensausgleich leistet das Land bisher als Billigkeitsleistung ohne Richtlinie. Eine Förderrichtlinie war für Anfang 2026 angekündigt [tlt-2025-drs-8-2329-biber-richtlinie, S. 1].
+Der Biber ist das wirksamste „Rewilding von selbst“ an Thüringer Gewässern. Er staut Bäche auf, vernässt Auen und fällt Bäume. Den Schadensausgleich leistet das Land bisher als Billigkeitsleistung ohne Richtlinie. Eine Förderrichtlinie war für voraussichtlich das erste Quartal 2026 angekündigt [tlt-2025-drs-8-2329-biber-richtlinie, S. 1]; ihr Erlass ist nicht belegt.
 
 ## Grundlagen
 
@@ -39,11 +39,11 @@ Der Biber ist das wirksamste „Rewilding von selbst“ an Thüringer Gewässern
 | 2020 | 120–130 | 350–400 | [tlt-2024-drs-7-9634-biber, S. 1] | amtlich, Hochrechnung |
 | 2023 | bis 185 | ca. 650 | [tlt-2024-drs-7-9634-biber, S. 1] | amtlich, Hochrechnung |
 | 2024 | ca. 260 | ca. 800 | [nnz-2025-biber] | Presse, gibt Regierungsantwort wieder |
-| Ende 2026 | ca. 370 | ca. 1.300 | [proplanta-2026-biber-thueringen] | Agentur, beruft sich auf Ministerium |
+| Nov. 2026 | ca. 370 | ca. 1.300 | [proplanta-2026-biber-thueringen] | Agentur, beruft sich auf Ministerium |
 
 ## Streitpunkte
 
-- **Sprünge in den Zahlen.** Der Bestand soll sich von 2024 bis 2026 von rund 800 auf rund 1.300 Tiere erhöht haben. Das ist mit einer Methodenänderung ebenso erklärbar wie mit echtem Wachstum. Belegt ist keins von beidem.
+- **Sprünge in den Zahlen.** Der Bestand soll sich von 2024 bis November 2026 von rund 800 auf rund 1.300 Tiere erhöht haben. Das ist mit einer Methodenänderung ebenso erklärbar wie mit echtem Wachstum. Belegt ist keins von beidem.
 - **Ausgleichssummen.** Für 2024 stehen zwei verschiedene Werte nebeneinander: 21.511 € für 11 bewilligte Fälle [nnz-2025-biber] und 45.502 € gebunden für Ausgleich und Prävention [tlt-2025-drs-8-2329-biber-richtlinie, S. 2]. Sie messen verschiedene Dinge.
 - **Kein Rechtsanspruch.** Ohne Richtlinie gibt es keinen Anspruch auf Ausgleich. Das De-minimis-Beihilferecht begrenzt die Zahlungen an Betriebe [tlt-2025-drs-8-2329-biber-richtlinie, S. 1].
 

@@ -8,7 +8,7 @@ herausgeber: GitHub
 url: https://github.com/kitzeslab/bioacoustics-model-zoo
 abgerufen: 2026-12-20
 zugang: frei
-lizenz: unbekannt
+lizenz: mit
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: mittel
 ---

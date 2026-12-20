@@ -8,14 +8,14 @@ herausgeber: Deutscher Wetterdienst, Offenbach; ISBN 978-3-88148-554-8 (Print); 
 url: https://rekis.hydro.tu-dresden.de/wp-content/uploads/2025/01/klimareport_mdl_2024_download.pdf
 abgerufen: 2026-12-18
 zugang: frei
-lizenz: cc-by-nc
+lizenz: cc-by-nc-nd
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
 
 ## Wofür die Quelle taugt
 
-Amtlicher Bericht zu beobachteter Klimaentwicklung und Projektionen für Mitteldeutschland mit Szenarienvergleich RCP2.6, RCP4.5 und RCP8.5 aus dem Mitteldeutschen Kernensemble. Lizenz laut Impressum der Online-Ausgabe: **CC BY-NC-ND 4.0** (das Prüfwerkzeug kennt diese Kombination nicht, daher „cc-by-nc“ eingetragen; Inhalte nur in eigenen Worten).
+Amtlicher Bericht zu beobachteter Klimaentwicklung und Projektionen für Mitteldeutschland mit Szenarienvergleich RCP2.6, RCP4.5 und RCP8.5 aus dem Mitteldeutschen Kernensemble. Lizenz laut Impressum der Online-Ausgabe: **CC BY-NC-ND 4.0** (Inhalte nur in eigenen Worten).
 
 ## Kernaussagen (eigene Worte; Seitenzahlen = PDF-Seiten)
 

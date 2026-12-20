@@ -2,9 +2,9 @@
 titel: Referenzprojekt Knepp Estate (West Sussex, England)
 thema: rewilding
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-20
 geltung: England, Tonboden des Low Weald
-quellen: [knepp-2026-website, perino-2019-rewilding]
+quellen: [knepp-2026-website, perino-2019-rewilding, rewilding-britain-2021-knepp]
 ---
 
 # Knepp Estate
@@ -24,7 +24,7 @@ Alle Angaben stammen aus der Selbstdarstellung des Betriebs (Praxisquelle, niedr
 
 **Anlass.** Der Betrieb verkaufte im Februar 2000 Milchviehherden und Maschinen und vergab den Ackerbau an Lohnunternehmer, weil die Bewirtschaftung auf schwerem Ton nicht wirtschaftlich war und Schulden aufliefen; Anregung war Frans Veras Buch zu Weidegang und Waldgeschichte [knepp-2026-website, Background].
 
-**Maßnahmen.** Frei laufende Pflanzenfresser verschiedener Arten; Bestände werden durch Entnahme reguliert und das Fleisch vermarktet, jährlich rund 75 t Lebendgewicht [knepp-2026-website, Free-Roaming Herbivores]. Finanzierung über Agrarumweltprogramme (Countryside Stewardship 2001, Higher Level Stewardship 2010) [knepp-2026-website, Background] sowie über den Fleischverkauf [knepp-2026-website, Free-Roaming Herbivores].
+**Maßnahmen.** Frei laufende Pflanzenfresser verschiedener Arten; Bestände werden durch Entnahme reguliert und das Fleisch vermarktet, laut Betrieb jährlich 75 t, ausdrücklich als Lebendgewicht angegeben [knepp-2026-website, Free-Roaming Herbivores]. Ein Verband nennt rund 35 t Fleisch je Jahr aus Weidetieren und Wild, überwiegend im Großhandel verkauft, ohne anzugeben, ob Lebend- oder Schlachtgewicht gemeint ist [rewilding-britain-2021-knepp]. Die Werte widersprechen sich nicht zwingend: Da das Schlachtgewicht deutlich unter dem Lebendgewicht liegt, passen 35 t als Fleisch- oder Schlachtgewicht größenordnungsmäßig zu 75 t Lebendgewicht (eigene Einordnung; ein Umrechnungsfaktor ist in der Wissensbasis nicht belegt). Für die Simulation ist mit 75 t Lebendgewicht zu rechnen. Finanzierung über Agrarumweltprogramme (Countryside Stewardship 2001, Higher Level Stewardship 2010) [knepp-2026-website, Background] sowie über den Fleischverkauf [knepp-2026-website, Free-Roaming Herbivores].
 
 **Ergebnisse (Selbstangaben, Rückblick 2026)** [knepp-2026-website, Review]:
 

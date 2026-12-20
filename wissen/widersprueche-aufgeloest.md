@@ -4,7 +4,7 @@ thema: widersprueche
 status: umstritten
 stand: 2026-12-20
 geltung: Thüringen und Deutschland, je nach Punkt (siehe Abschnitte)
-quellen: [gvbl-th-2019-nr9-naturschutzrecht, thuernphg-1997-hainich, tlubn-2026-schutzgebiete-datensatz, thueringenforst-2026-forstliche-geodaten, uni-goettingen-2026-hainich-untersuchungsgebiet, nlp-hainich-2026-website, nlp-hainich-2026-wildkatze, arenhoevel-2017-fichte-thueringen, thueringenforst-2022-waldschutzinfo-sturm, tiebel-2017-strukturelemente-samenausbreitung, tls-2008-holzeinschlag-2007, ffk-gotha-2024-bwi4-thueringen, thueringenforst-2025-waldschutzinfo-buchdrucker, schall-2018-bewirtschaftung-biodiversitaet-buche, hessenmoeller-2018-buchenplenterwald-thueringen, knoke-2010-dauerwald-oekonomie, zingg-2011-warum-plentern, schmidt-2016-forstlicher-wegebau-sachsen, helbig-2022-pflege-holzabfuhrwege, brieger-2021-rueckepferd-vorrueckeraupe, runkel-2022-pferderueckung, tlubn-2025-rekis-klimasteckbriefe, bmleh-2026-wze-2025, bwaldg-2021, thuerwaldg-2020, thuerwaldg-2026-amtlich, destatis-2026-genesis-41261-holzeinschlag, thueringenforst-2019-geschaeftsbericht-2018, thueringenforst-2022-geschaeftsbericht-2021, tmuenf-2025-waldzustandsbericht-thueringen, bmleh-2026-holzmarktbericht-2025, pefc-thueringen-2015-waldbericht, tls-2026-schadholz-ursachen]
+quellen: [gvbl-th-2019-nr9-naturschutzrecht, thuernphg-1997-hainich, tlubn-2026-schutzgebiete-datensatz, thueringenforst-2026-forstliche-geodaten, uni-goettingen-2026-hainich-untersuchungsgebiet, nlp-hainich-2026-website, nlp-hainich-2026-wildkatze, arenhoevel-2017-fichte-thueringen, thueringenforst-2022-waldschutzinfo-sturm, tiebel-2017-strukturelemente-samenausbreitung, tls-2008-holzeinschlag-2007, ffk-gotha-2024-bwi4-thueringen, thueringenforst-2025-waldschutzinfo-buchdrucker, schall-2018-bewirtschaftung-biodiversitaet-buche, hessenmoeller-2018-buchenplenterwald-thueringen, knoke-2010-dauerwald-oekonomie, zingg-2011-warum-plentern, schmidt-2016-forstlicher-wegebau-sachsen, helbig-2022-pflege-holzabfuhrwege, brieger-2021-rueckepferd-vorrueckeraupe, runkel-2022-pferderueckung, tlubn-2025-rekis-klimasteckbriefe, bmleh-2026-wze-2025, bwaldg-2021, thuerwaldg-2020, thuerwaldg-2026-amtlich, destatis-2026-genesis-41261-holzeinschlag, thueringenforst-2019-geschaeftsbericht-2018, thueringenforst-2022-geschaeftsbericht-2021, tmuenf-2025-waldzustandsbericht-thueringen, bmleh-2026-holzmarktbericht-2025, pefc-thueringen-2015-waldbericht, tls-2026-schadholz-ursachen, teeb-de-2012-stadtwald-luebeck, lrh-sh-2015-bemerkungen-kommunale-forsten]
 ---
 
 # Aufgelöste und eingeordnete Widersprüche aus Runde 1
@@ -14,7 +14,7 @@ quellen: [gvbl-th-2019-nr9-naturschutzrecht, thuernphg-1997-hainich, tlubn-2026-
 In Runde 1 standen in mehreren Einträgen verschiedene Zahlen für dieselbe Sache, oder dieselbe Zahl stand doppelt in verschiedenen Kennzahlen-Dateien. Für jeden Punkt habe ich beide Quellen erneut gelesen, die Ursache gesucht und die betroffenen Einträge und Kennzahlen angeglichen. Doppelte Kennzahlen bleiben erhalten, eine davon trägt aber jetzt ein Feld `verweis` auf die maßgebliche. Wo sich der Widerspruch nicht klären ließ, bleibt der Status „umstritten“; dann ist ein Rechenwert für die Simulation mit Begründung angegeben. Neue Rechenwerte und Hilfsgrößen stehen in `zahlen/widersprueche.json`.
 
 Die Ursachen verteilen sich so:
-- **Andere Systemgrenze oder Abgrenzung:** Rückepferd, Wegebau (nur teilweise), Schadfläche, Hainich-Größe, Erntekosten. Bei der Plenterwaldfläche ist die Ursache offen.
+- **Andere Systemgrenze oder Abgrenzung:** Rückepferd, Wegebau (nur teilweise), Schadfläche, Hainich-Größe, Erntekosten, wahrscheinlich auch das Wirtschaftsergebnis des Stadtwalds Lübeck (Abschnitt 16). Bei der Plenterwaldfläche ist die Ursache offen.
 - **Anderer Stand der Quelle:** Nationalparkfläche (Gesetzesänderung 2019), Schadfläche als Zeitreihe.
 - **Anderer Zeitbezug:** ReKIS-Titelzahl.
 - **Rundung:** 75 km², Gamma-Diversität 15–17 %.
@@ -298,6 +298,21 @@ Die Copyright-Seite des Landesamts (gelesen 20.12.2026) stellt die Inhalte der W
   - `zahlen/widersprueche.json` (`wid-holzeinschlag-th-2007`, `wid-holzeinschlag-th-2004-2006`).
 - Quellen: `quellen/tls-2020-pm-holzeinschlag-2019.md`, `quellen/tls-2024-pm-holzeinschlag-2023.md`, `quellen/tls-2025-pm-holzeinschlag-2024.md`, `quellen/tls-2026-schadholz-ursachen.md`, `quellen/tls-2026-realsteuervergleich-2025.md`, `quellen/tls-2008-holzeinschlag-2007.md`.
 
+## 16. Wirtschaftsergebnis des Stadtwalds Lübeck 2011 (TEEB-Fallbeispiel gegen Landesrechnungshof)
+
+Nachtrag vom 20.12.2026 aus dem Faktencheck der Praxisstimmen.
+
+**Widerspruch:**
+- Das TEEB-Fallbeispiel nennt für 2011 einen Gewinn der Lübecker Forstwirtschaft für die Stadt von über 250.000 € und im Mittel 17.000 m³ Holzverkauf je Jahr [teeb-de-2012-stadtwald-luebeck, S. 1].
+- Der Landesrechnungshof Schleswig-Holstein weist für den Stadtwald Lübeck (4.600 ha) 2011 ein Wirtschaftsergebnis von −37 €/ha aus, 2012 −152 und 2013 −177 €/ha [lrh-sh-2015-bemerkungen-kommunale-forsten, S. 95, Tabelle]. Auf 4.600 ha sind das 2011 rund −170.000 € (eigene Rechnung). Den Einschlag beziffert er mit 11.000 Festmetern je Jahr [ebd., S. 96].
+
+**Ursache:** Wahrscheinlich eine andere Abgrenzung, nicht abschließend belegt. Der Rechnungshof unterscheidet den „Kernbereich Waldwirtschaft“ (Holzernte und Waldpflege) vom Gesamtbetrieb mit Service und Gemeinwohl. Nach eigener Rechnung des Stadtwalds war der Kernbereich positiv. Der Rechnungshof hält diese Rechnung für zu günstig, weil sie den Personalaufwand pauschal nur mit 35 % ansetzt und Abschreibungen sowie zentrale Dienste weglässt. Der Gesamtbetrieb blieb nach seiner Prüfung defizitär, mit steigender Tendenz [lrh-sh-2015-bemerkungen-kommunale-forsten, S. 96]. Die 250.000 € im TEEB-Text sind eine Angabe des Stadtwalds ohne Rechenweg; sie passen zu einem Kernbereichsergebnis, nicht zum Gesamtergebnis. Für 2011–2013 lagen nur vorläufige Jahresabschlüsse vor [ebd., S. 96]. Auch die Mengen sind verschieden abgegrenzt: 17.000 m³ „Verkauf“ im Mittel gegenüber 11.000 Festmetern Einschlag; welche Jahre und Einheiten dahinterstehen, sagt keine der beiden Quellen.
+
+**Entscheidung:** Für Aussagen zur Wirtschaftlichkeit des Lübecker Modells gilt das Gesamtergebnis des Rechnungshofs (Kennzahl `fc-a-betriebsergebnis-stadtwald-luebeck-2011-2013`). Die TEEB-Angabe wird nur als Selbstauskunft des Betriebs über den Kernbereich geführt. Der Punkt bleibt umstritten, weil Stadt und Unterstützer die Vergleichbarkeit der Buchführung bestreiten und das dafür genannte Gutachten von 2015 nicht gelesen wurde (siehe Steckbrief `lrh-sh-2015-bemerkungen-kommunale-forsten`, Grenzen). Neue Kennzahlen sind nicht nötig.
+
+**Geänderte Dateien:**
+- Eintrag: `widersprueche-aufgeloest.md` (dieser Abschnitt).
+
 ## An den Themenblock Recht abgegeben
 
 Nicht bearbeitet habe ich:
@@ -313,3 +328,4 @@ Nicht bearbeitet habe ich:
 - Warum die Deutschland-Zeile der Ländertabelle von 35 % abweicht.
 - Ob die ReKIS-Titelzahl wirklich den Zeitpunkt 2050 meint (Rückfrage beim TLUBN möglich).
 - Flächennachweis für den Buchenplenterwald; die Originalquelle Wäldchen et al. 2013 ist nicht frei zugänglich.
+- Ergebnis des Stadtwalds Lübeck in endgültigen Jahresabschlüssen und Abgrenzung des „Kernbereichs“; das von der Stadt genannte Gutachten von 2015 zur Vergleichbarkeit der Buchführung.

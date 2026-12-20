@@ -8,14 +8,14 @@ herausgeber: Forest Ecology and Management 363, S. 237–251; DOI 10.1016/j.fore
 url: https://www.dora.lib4ri.ch/wsl/dload/wsl:5485/PDF2/view
 abgerufen: 2026-12-19
 zugang: frei
-lizenz: cc-by-nc
+lizenz: cc-by-nc-nd
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
 
 ## Wofür die Quelle taugt
 
-Auswertung der Fruktifikationsaufnahmen des europäischen Waldmonitorings (ICP Forests) und weiterer Datensätze aus Dänemark, Deutschland (Nordrhein-Westfalen, Baden-Württemberg, Bayern), Flandern und der Schweiz für Buche, Eiche, Fichte und Kiefer über zwei bis drei Jahrzehnte. Liefert Mastjahr-Reihen und Mastfrequenzen. Das Manuskript steht laut Titelblatt unter CC BY-NC-ND 4.0 (Feld `lizenz` mangels eigenem Wert `cc-by-nc`); nur Zusammenfassung und Einzelwerte. Seitenangaben nach Manuskriptseiten.
+Auswertung der Fruktifikationsaufnahmen des europäischen Waldmonitorings (ICP Forests) und weiterer Datensätze aus Dänemark, Deutschland (Nordrhein-Westfalen, Baden-Württemberg, Bayern), Flandern und der Schweiz für Buche, Eiche, Fichte und Kiefer über zwei bis drei Jahrzehnte. Liefert Mastjahr-Reihen und Mastfrequenzen. Das Manuskript steht laut Titelblatt unter CC BY-NC-ND 4.0; nur Zusammenfassung und Einzelwerte. Seitenangaben nach Manuskriptseiten.
 
 ## Kernaussagen (eigene Worte)
 

@@ -171,7 +171,8 @@
     "geltung": "Bayern, Modell",
     "quelle": "lwf-2020-rechengrundlagen-baumarten",
     "fundstelle": "Tabelle Buche",
-    "status": "schaetzung"
+    "status": "schaetzung",
+    "anmerkung": "Summe aus Pflanzung 13.000, Zaun 6.000, Ausschneiden/Schlagpflege 500 und Jugendpflege 500 €/ha."
   },
   {
     "id": "waldbau-kulturkosten-buche-nv-by",
@@ -1895,18 +1896,18 @@
   },
   {
     "id": "waldbau-baumwanderung-geschwindigkeit",
-    "groesse": "Natürliche Wanderungsgeschwindigkeit der meisten Baumarten (Feurdean et al. 2013)",
+    "groesse": "Nacheiszeitliche Wanderungsgeschwindigkeit europäischer Baumgattungen unter Annahme nördlicher Refugien (von den Autoren für wahrscheinlicher gehalten)",
     "spanne": [
-      115,
-      550
+      60,
+      260
     ],
     "einheit": "m/Jahr",
     "bezugsjahr": 2013,
     "geltung": "Europa",
-    "quelle": "wbw-2021-anpassung-klimawandel",
-    "fundstelle": "S. 108",
+    "quelle": "feurdean-2013-migrationsraten-baeume",
+    "fundstelle": "Abstract; Tab. 2",
     "status": "belegt",
-    "anmerkung": "Pionierarten schneller als Arten später Sukzession"
+    "anmerkung": "Berichtigt 2026-12-20: vorher 115–550 m/Jahr nach wbw-2021-anpassung-klimawandel, S. 108. Diese Spanne gilt nur bei Wanderung allein aus südlichen Refugien; Feurdean et al. halten 60–260 m/Jahr für wahrscheinlicher. Pionierarten wandern schneller als Arten mittlerer und später Sukzession. Für die Zukunft modellierte Raten liegen bei schattentoleranten Arten etwa eine Größenordnung darunter (Buche im Mittel rund 1 m/Jahr, Tab. 2)."
   },
   {
     "id": "waldbau-mehrertrag-vermehrungsgut",

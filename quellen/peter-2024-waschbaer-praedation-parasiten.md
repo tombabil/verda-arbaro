@@ -8,14 +8,14 @@ herausgeber: International Journal for Parasitology: Parasites and Wildlife 24, 
 url: https://doi.org/10.1016/j.ijppaw.2024.100935
 abgerufen: 2026-12-20
 zugang: frei
-lizenz: cc-by-nd
+lizenz: cc-by-nc-nd
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
 
 ## Wofür die Quelle taugt
 
-Begutachteter Primärbeleg aus dem ZOWIAC-Projekt, dass Waschbären an Laichgewässern regelmäßig Amphibien und Reptilien fressen. Gelesen wurde nur die Zusammenfassung (Europe PMC, PMC11024658); der Volltext war über die frei zugänglichen Wege nicht abrufbar (Bot-Schutz bzw. Serverfehler). Lizenz laut Europe PMC CC BY-NC-ND; hier als `cc-by-nd` eingetragen, weil die Werteliste keine Kombination kennt.
+Begutachteter Primärbeleg aus dem ZOWIAC-Projekt, dass Waschbären an Laichgewässern regelmäßig Amphibien und Reptilien fressen. Gelesen wurde nur die Zusammenfassung (Europe PMC, PMC11024658); der Volltext war über die frei zugänglichen Wege nicht abrufbar (Bot-Schutz bzw. Serverfehler). Lizenz laut Europe PMC CC BY-NC-ND.
 
 ## Kernaussagen (eigene Worte, Zusammenfassung)
 

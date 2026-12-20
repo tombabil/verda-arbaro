@@ -8,14 +8,14 @@ herausgeber: Die Bodenkultur – Journal of Land Management, Food and Environmen
 url: https://reference-global.com/article/10.2478/boku-2022-0010
 abgerufen: 2026-12-20
 zugang: frei
-lizenz: cc-by-nd
+lizenz: cc-by-nc-nd
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
 
 ## Wofür die Quelle taugt
 
-Übersicht zu Prädispositionssystemen (PAS) für Borkenkäfer. Hier nur für die Liste der Geländegrößen genutzt, die in der Hohen Tatra die Befallsdisposition anzeigten. Lizenz laut PDF: CC BY-NC-ND 3.0 (im Schema als `cc-by-nd` geführt); deshalb nur Zusammenfassung. Im Volltext gelesen.
+Übersicht zu Prädispositionssystemen (PAS) für Borkenkäfer. Hier nur für die Liste der Geländegrößen genutzt, die in der Hohen Tatra die Befallsdisposition anzeigten. Lizenz laut PDF: CC BY-NC-ND 3.0; deshalb nur Zusammenfassung. Im Volltext gelesen.
 
 ## Kernaussagen (eigene Worte)
 

@@ -4,7 +4,7 @@ thema: wild-jagd
 status: umstritten
 stand: 2026-12-20
 geltung: Europa
-quellen: [blanco-sundseth-2023-wolf-eu, di-bernardi-2025-wolves-europe, jarausch-2021-dispersal-de, wabakken-2026-ulv-skandinavien, naturvardsverket-2026-licensjakt-2027, ofb-2026-loups-2025-26, bafu-2026-regulierung-wolf, kupferschmid-thormann-2026-wolf-verjuengung, rl-eu-2025-1237-wolf]
+quellen: [blanco-sundseth-2023-wolf-eu, di-bernardi-2025-wolves-europe, jarausch-2021-dispersal-de, wabakken-2026-ulv-skandinavien, naturvardsverket-2026-licensjakt-2027, ofb-2026-loups-2025-26, bafu-2026-regulierung-wolf, kupferschmid-thormann-2026-wolf-verjuengung, rl-eu-2025-1237-wolf, wielgus-peebles-2014-wolf-abschuss-risse, poudyal-2016-wolf-abschuss-gegenanalyse, bradley-2015-wolf-entnahme-rissrueckfall, grente-2025-wolf-abschuss-frankreich]
 ---
 
 # Wolf in Europa
@@ -94,7 +94,9 @@ Die Zahlen sind nicht vergleichbar. Frankreich und Skandinavien schätzen den Be
 - **Herdenschutz oder Abschuss?**
   - Nach dem Kommissionsbericht scheint Prävention in Deutschland die Schäden zu senken; in Frankreich ist kein klarer Effekt erkennbar [blanco-sundseth-2023-wolf-eu, S. 51].
   - Frankreich führt den jüngsten Rückgang der Schäden auf Zäune und Hunde zurück [ofb-2026-loups-2025-26]. Die Schweiz nennt Herdenschutz und Regulierung gemeinsam [bafu-2026-regulierung-wolf].
-  - Ob Abschüsse Rissschäden senken, ist in der Forschung umstritten: Wielgus und Peebles fanden für die USA mehr Schäden nach Abschüssen, Kompaniyets und Evans widersprachen. Beide Arbeiten wurden nur in der Zusammenfassung gelesen.
+  - Ob Abschüsse Rissschäden senken, war lange umstritten. Wielgus und Peebles fanden auf Ebene ganzer US-Bundesstaaten im Folgejahr mehr Risse je getötetem Wolf [wielgus-peebles-2014-wolf-abschuss-risse, Ergebnisse]; eine Nachrechnung derselben Daten mit Zeittrend kehrt das Vorzeichen um [poudyal-2016-wolf-abschuss-gegenanalyse, Ergebnisse] (die Kritik von Kompaniyets und Evans ist nur aus der Zusammenfassung bekannt).
+  - Feinere Auswertungen auf Rudel- bzw. Ortsebene sprechen inzwischen für eine örtliche, mäßige und zeitnahe Wirkung: In Montana, Idaho und Wyoming (1989–2008, 156 Rudel) verlängerte sich die mittlere Zeit bis zum nächsten Riss von 19 Tagen ohne Entnahme auf 64 Tage nach Teilentnahme und 730 Tage nach Entnahme des ganzen Rudels; Teilentnahmen wirkten nur, wenn sie binnen etwa einer Woche erfolgten [bradley-2015-wolf-entnahme-rissrueckfall, S. 1337 (Abstract), S. 1340 f.]. In den französischen Alpen (2011–2020, Vorher-nachher-Kontroll-Vergleich) senkte die Entnahme eines Wolfs die Angriffsdichte meist nur mäßig (je nach Raumskala etwa 6–23 %), Mehrfachentnahmen stärker, vor allem im Umkreis weniger Kilometer und in den ersten Wochen; die Wirkung kommt dort zum flächig verbreiteten Herdenschutz hinzu [grente-2025-wolf-abschuss-frankreich, Ergebnisse, Diskussion].
+  - Übertragbarkeit: Beide Studien stammen aus Weidesystemen mit anderer Herdenschutzlage; welche Entnahmen in Deutschland zulässig sind, steht in `wolf-recht.md`.
 - **Wirkung auf Wild und Wald:** Örtliche Rückgänge von Muffel und Rotwild und weniger Verbiss sind beschrieben. Kausal belegte Effekte auf großer Fläche fehlen; die Jagd überlagert die Wirkung des Wolfs.
 - **Gefahr für Menschen:** In der EU wurde in 40 Jahren kein tödlicher Wolfsangriff registriert [blanco-sundseth-2023-wolf-eu, S. 9]. Einzelne auffällige Annäherungen kommen vor (Beispiel Thüringen 2025, siehe `wolf-thueringen.md`).
 

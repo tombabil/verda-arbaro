@@ -8,7 +8,7 @@ herausgeber: GitHub
 url: https://github.com/jhuus/HawkEars
 abgerufen: 2026-12-20
 zugang: frei
-lizenz: unbekannt
+lizenz: mit
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: mittel
 ---

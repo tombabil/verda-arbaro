@@ -8,13 +8,13 @@ herausgeber: GitHub (birdnet-team/BirdNET-Analyzer, birdnet-team/model-converter
 url: https://github.com/birdnet-team/BirdNET-Analyzer
 abgerufen: 2026-12-20
 zugang: frei
-lizenz: unbekannt
+lizenz: mit
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
 ## Wofür die Quelle taugt
 
-Maßgebliche Primärquelle für Funktionsumfang, Modellversionen und Lizenzlage von BirdNET. Gelesen am 20.12.2026: README.md und LICENSE im Hauptzweig von birdnet-team/BirdNET-Analyzer; MODEL_LICENSE.md und ACCEPTABLE_USE.md im Repository birdnet-team/model-converter (dorthin verlinkt der README-Abschnitt „License“); die Dokumentationsseiten „Models“ und „What's new in 3.0“ (birdnet-team.github.io/BirdNET-Analyzer/stable/); die Zenodo-Datensätze „BirdNET Model V2.4“ (Datensatz 15050749) und „BirdNET+ V3.0 model files“ (Datensatz 24362980). Die Lizenzangabe dieses Steckbriefs bezieht sich auf die Texte selbst: Das Repository steht unter MIT-Lizenz, die in der Lizenzliste der Wissensbasis nicht vorkommt; deshalb `unbekannt` und nur Zusammenfassung mit kurzen Zitaten der Lizenzsätze.
+Maßgebliche Primärquelle für Funktionsumfang, Modellversionen und Lizenzlage von BirdNET. Gelesen am 20.12.2026: README.md und LICENSE im Hauptzweig von birdnet-team/BirdNET-Analyzer; MODEL_LICENSE.md und ACCEPTABLE_USE.md im Repository birdnet-team/model-converter (dorthin verlinkt der README-Abschnitt „License“); die Dokumentationsseiten „Models“ und „What's new in 3.0“ (birdnet-team.github.io/BirdNET-Analyzer/stable/); die Zenodo-Datensätze „BirdNET Model V2.4“ (Datensatz 15050749) und „BirdNET+ V3.0 model files“ (Datensatz 24362980). Die Lizenzangabe dieses Steckbriefs bezieht sich auf die Texte selbst: Das Repository steht unter MIT-Lizenz (`mit`); nur Zusammenfassung mit kurzen Zitaten der Lizenzsätze.
 
 ## Kernaussagen (eigene Worte)
 

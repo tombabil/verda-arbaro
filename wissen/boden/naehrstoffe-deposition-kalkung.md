@@ -41,7 +41,7 @@ Dieser Eintrag behandelt die chemische Seite des Waldbodens: was aus der Luft ko
 
 | Frage | Befürworter | Kritiker |
 |---|---|---|
-| Warum kalken? | Ungekalkte Buntsandsteinstandorte in Hessen verloren 1990–2007 etwa die Hälfte ihres Calcium- und 20 % ihres Magnesiumvorrats; Ziel Basensättigung über 15 % in 30–60 cm [heitkamp-2024-bodenschutzkalkung-hessen] | Säureeinträge sind stark gesunken; Bayern, Brandenburg und Mecklenburg-Vorpommern kalken kaum, die Schweiz gar nicht [reif-2014-waldkalkung-naturschutz, S. 10] |
+| Warum kalken? | Ungekalkte Buntsandsteinstandorte in Hessen verloren 1990–2007 etwa die Hälfte ihres Calcium- und 20 % ihres Magnesiumvorrats; Ziel Basensättigung über 15 % in 30–60 cm [heitkamp-2024-bodenschutzkalkung-hessen] | Säureeinträge sind stark gesunken; Bayern, Brandenburg und Mecklenburg-Vorpommern kalken kaum, die Schweiz gar nicht [reif-2014-waldkalkung-naturschutz, S. 5, 9] |
 | Tiefenwirkung | Wiederholungskalkung alle 15–20 Jahre wirkt bis 60 cm [heitkamp-2024-bodenschutzkalkung-hessen] | – |
 | Humus und Kohlenstoff | Auflage sinkt erst nach Wiederholung signifikant; Mineralboden gewinnt Kohlenstoff [heitkamp-2024-bodenschutzkalkung-hessen]. Bundesweit: Auflage −0,19 t C/ha/a, Profil gekalkt +9 %, ungekalkt +6 % [wellbrock-2016-bze2-thuenen-report-43, S. I-205–207] | 20 Jahre nach einer Kalkung in Südbayern war die Hälfte des Kohlenstoffs der Moderauflage umgesetzt [reif-2014-waldkalkung-naturschutz, S. 8] |
 | Nitrat | Anstieg kurzfristig und unbedenklich [heitkamp-2024-bodenschutzkalkung-hessen] | Auf stickstoffgesättigten Standorten Nitrataustrag; das räumt auch ThüringenForst ein [reif-2014-waldkalkung-naturschutz, S. 11; thueringenforst-2018-mi-waldkalkung] |

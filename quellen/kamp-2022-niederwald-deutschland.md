@@ -8,7 +8,7 @@ herausgeber: Trees, Forests and People 8, Artikel 100227 (Elsevier); DOI 10.1016
 url: https://doi.org/10.1016/j.tfp.2022.100227
 abgerufen: 2026-12-19
 zugang: frei
-lizenz: urheberrechtlich-geschuetzt
+lizenz: cc-by-nc-nd
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
@@ -21,7 +21,7 @@ Begutachteter Originalartikel (Universität Göttingen, Naturschutzbiologie) zur
 
 **Begriffe.** „Simple coppice“ übersetzt der Artikel selbst mit Niederwald, „coppice with standards“ mit Mittelwald (S. 2). Als **aktiv** gilt eine Fläche, die in den letzten 35 Jahren regelmäßig gehauen wurde, weil die Ausschlagfähigkeit der Stöcke bei längeren Umtrieben nachlässt; Bestände über 35 Jahre ohne Hieb heißen „überaltert“ oder aufgegeben (S. 1–2).
 
-**Lizenz.** Laut Fußzeile der ersten Seite steht der Artikel unter CC BY-NC-ND 4.0 (S. 1). Das Prüfwerkzeug kennt den Wert `cc-by-nc-nd` nicht (siehe `wissen/nachrecherche.md`, Abschnitt 1.4). Eingetragen ist deshalb, wie bei robinson-2024-mother-trees, der strengste vorhandene Wert `urheberrechtlich-geschuetzt`: keine Bearbeitung, keine wörtliche Übernahme über kurze, gekennzeichnete Zitate hinaus, nur Zusammenfassung in eigenen Worten. Übernommen werden nur Tatsachen und Zahlen.
+**Lizenz.** Laut Fußzeile der ersten Seite steht der Artikel unter CC BY-NC-ND 4.0 (S. 1). Eingetragen ist `cc-by-nc-nd`: keine Bearbeitung, keine wörtliche Übernahme über kurze, gekennzeichnete Zitate hinaus, nur Zusammenfassung in eigenen Worten. Übernommen werden nur Tatsachen und Zahlen.
 
 ## Kernaussagen (eigene Worte)
 

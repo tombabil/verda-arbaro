@@ -2,9 +2,9 @@
 titel: Pflanzenschutzmittel im Wald – rechtlicher Rahmen, Luftausbringung und praktische Grenzen
 thema: klima-schaeden
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Bundesrecht (PflSchG); Praxisbeispiele aus Thüringen, Brandenburg und dem Saarland
-quellen: [pflschg-2012, lfe-2024-waldschutzbericht-brandenburg-2023, thueringenforst-2026-waldschutzinfo-eps, thueringenforst-2026-waldschutzinfo-kiefernprachtkaefer, thueringenforst-2026-waldschutzinfo-eichenfrassgesellschaft, thueringenforst-2024-waldschutzinfo-maeuse, wenk-2023-blaue-kiefernprachtkaefer, ovg-saarland-2023-2-a-137-22]
+quellen: [pflschg-2012, lfe-2024-waldschutzbericht-brandenburg-2023, thueringenforst-2026-waldschutzinfo-eps, thueringenforst-2026-waldschutzinfo-kiefernprachtkaefer, thueringenforst-2026-waldschutzinfo-eichenfrassgesellschaft, thueringenforst-2024-waldschutzinfo-maeuse, wenk-2023-blaue-kiefernprachtkaefer, ovg-saarland-2023-2-a-137-22, wbw-2021-anpassung-klimawandel, hlasny-2019-living-with-bark-beetles, pefc-thueringen-2015-waldbericht]
 ---
 
 # Pflanzenschutzmittel im Wald
@@ -21,6 +21,7 @@ Pflanzenschutzmittel dürfen im Wald nur eingesetzt werden, wenn sie zugelassen 
 - **Luftausbringung:** verboten ohne Genehmigung; genehmigungsfähig nur in Steillagen des Weinbaus und im Kronenbereich von Wäldern, wenn keine vergleichbare Alternative besteht oder eindeutige Vorteile gegenüber dem Boden bestehen; Auflagen u. a. zum Schutz von Wohngebieten; nur mit vom BVL für die Luftausbringung zugelassenen oder nach § 18 Abs. 4 genehmigten Mitteln [ebd., § 18 Abs. 1–4].
 - **Gute fachliche Praxis:** Bekämpfung grundsätzlich nur bei drohendem wirtschaftlichem Schaden; mechanische und biotechnische Verfahren vor chemischen [wenk-2023-blaue-kiefernprachtkaefer, S. 22, mit Bezug auf PflSchG 2009]. Thüringen nennt bei Mäusen Rodentizide als letztes Mittel nach § 3 PflSchG [thueringenforst-2024-waldschutzinfo-maeuse, PDF-S. 3].
 - **Zertifizierung:** Auf FSC-Flächen sind Insektizide grundsätzlich verboten (Ausnahme behördliche Anordnung); PEFC erlaubt sie als letztes Mittel auf Grundlage eines schriftlichen Gutachtens [wenk-2023-blaue-kiefernprachtkaefer, S. 22, Stand der zitierten Standards 2009].
+- **Borkenkäfer (Ergänzung 2026-12-20):** Gegen Borkenkäfer und andere Käfer haben sich Pflanzenschutzmittel nach dem Gutachten des Wissenschaftlichen Beirats „in der Regel“ als nicht effektiv oder nicht wirtschaftlich vertretbar erwiesen [wbw-2021-anpassung-klimawandel, S. 86]. Pauschal wirkungslos sind sie nicht: Aus befallenem, gelagertem Holz lässt sich der Ausflug der Käfer durch Spritzen der Polter oder Abdecken mit insektizidbehandelten Netzen verhindern (Polterschutz) [hlasny-2019-living-with-bark-beetles, S. 22]. In Thüringen wurden 2009–2013 jährlich rund 50.000–59.000 fm Schadholz so behandelt, überwiegend im Staatswald; der Rückgang wird mit schnellerer Abfuhr erklärt [pefc-thueringen-2015-waldbericht, S. 82, Tab. 4.26]. Gegen bereits befallene stehende Fichten gibt es kein Mittelverfahren; dort bleibt nur die rechtzeitige Entnahme. Polterbehandlung kann Zertifizierungsregeln (FSC, PEFC) widersprechen [hlasny-2019-living-with-bark-beetles, S. 22].
 - **Gesundheitsschutz (EPS):** Maßnahmen gegen Eichenprozessionsspinner zum Schutz von Menschen liegen in Thüringen allein bei den Gesundheitsbehörden [thueringenforst-2026-waldschutzinfo-eps, S. 1]. Im Saarland-Fall stützte sich die Anordnung gegen den Eigentümer auf die polizeiliche Generalklausel [ovg-saarland-2023-2-a-137-22, Rn. 27]. Das Biozidrecht wurde hier nicht gelesen.
 
 ## Praxisfälle
@@ -30,6 +31,7 @@ Pflanzenschutzmittel dürfen im Wald nur eingesetzt werden, wenn sie zugelassen 
 | Kiefernbuschhornblattwespe, Brandenburg 2023, etwa 400 ha | Ausnahmegenehmigung nach § 22 PflSchG nötig, weil das Mittel nur gegen frei fressende Schmetterlingsraupen zugelassen ist; Antrag Anfang Mai wegen weiterer artenschutzrechtlicher Forderungen abgelehnt | [lfe-2024-waldschutzbericht-brandenburg-2023, S. 11] |
 | Schwammspinner, Thüringen 2020 | lokale Pflanzenschutzmaßnahmen zum Schutz stark gefährdeter Eichenbestände | [thueringenforst-2026-waldschutzinfo-eichenfrassgesellschaft, S. 1] |
 | Eichenprozessionsspinner, Brandenburg 2019–2023 | fünf Jahre in Folge kein Insektizid im Wald | [lfe-2024-waldschutzbericht-brandenburg-2023, S. 10] |
+| Insektizidbehandlung von Schadholzpoltern, Thüringen 2009–2013 | jährlich rund 50.000–59.000 fm (2013: 51.498 fm, davon 47.835 fm im Staatswald), rückläufig wegen schnellerer Abfuhr | [pefc-thueringen-2015-waldbericht, S. 82, Tab. 4.26] |
 | Kiefernprachtkäfer, Thüringen 2026 | Mitteleinsatz nach Zulassungslage nicht möglich; mechanische Sanierung | [thueringenforst-2026-waldschutzinfo-kiefernprachtkaefer, S. 3] |
 
 ## Zahlen
@@ -47,7 +49,7 @@ Ein privater Waldbesitzer kann Insektizide aus der Luft praktisch nur über die 
 ## Bedeutung für die Simulation
 
 - Chemische Bekämpfung als seltene, genehmigungspflichtige Option mit Verzögerung und Ablehnungsrisiko modellieren; bei FSC-Zertifizierung ausgeschlossen.
-- Mittel nur bei Kahlfraßgefahr durch frei fressende Raupen (Nonne, Schwammspinner, Kiefernspinner, Forleule, Kiefernspanner) denkbar; nicht bei Prachtkäfern, Diplodia, Eschentriebsterben.
+- Mittel nur bei Kahlfraßgefahr durch frei fressende Raupen (Nonne, Schwammspinner, Kiefernspinner, Forleule, Kiefernspanner) denkbar; nicht bei Prachtkäfern, Diplodia, Eschentriebsterben. Beim Buchdrucker nur als Polterschutz für gelagertes Holz (Alternative zur schnellen Abfuhr), nicht gegen stehenden Befall.
 
 ## Offene Fragen
 

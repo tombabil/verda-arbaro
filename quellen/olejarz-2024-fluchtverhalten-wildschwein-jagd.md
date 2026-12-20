@@ -8,12 +8,12 @@ herausgeber: Scientific Reports, doi 10.1038/s41598-024-71098-8
 url: https://doi.org/10.1038/s41598-024-71098-8
 abgerufen: 2026-12-20
 zugang: frei
-lizenz: cc-by-nd
+lizenz: cc-by-nc-nd
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
 
-Volltext in der Recherche vom 20.12.2026 gelesen. Die Lizenz ist CC BY-NC-ND 4.0 (im Kopf als cc-by-nd erfasst, weil die Prüfliste keinen kombinierten Wert kennt). Deshalb werden nur einzelne Messwerte als Tatsachen mit Fundstelle übernommen, keine Tabellen oder Koeffizientensätze. Originaltitel und vollständige Autorenliste nicht wörtlich geprüft.
+Volltext in der Recherche vom 20.12.2026 gelesen. Die Lizenz ist CC BY-NC-ND 4.0. Deshalb werden nur einzelne Messwerte als Tatsachen mit Fundstelle übernommen, keine Tabellen oder Koeffizientensätze. Originaltitel und vollständige Autorenliste nicht wörtlich geprüft.
 
 ## Wofür die Quelle taugt
 

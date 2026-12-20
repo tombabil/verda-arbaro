@@ -4,7 +4,7 @@ thema: wild-jagd
 status: umstritten
 stand: 2026-12-20
 geltung: Mitteleuropa, Bezug Thüringen
-quellen: [blanco-sundseth-2023-wolf-eu, wolf-sachsen-nahrungsanalyse, kupferschmid-2016-wolf-waldverjuengung, kupferschmid-bollmann-2016-szf-wolf, kupferschmid-thormann-2026-wolf-verjuengung, tlt-2023-plpr-7-123-wildtierrisse, tlt-2025-drs-8-2194-muffelwild, bundestag-2026-drs-21-3546]
+quellen: [blanco-sundseth-2023-wolf-eu, wolf-sachsen-nahrungsanalyse, kupferschmid-2016-wolf-waldverjuengung, kupferschmid-bollmann-2016-szf-wolf, kupferschmid-thormann-2026-wolf-verjuengung, tlt-2023-plpr-7-123-wildtierrisse, tlt-2025-drs-8-2194-muffelwild, bundestag-2026-drs-21-3546, bundestag-2021-drs-19-27420-muffelwild]
 ---
 
 # Wolf, Schalenwild und Wald
@@ -45,7 +45,7 @@ Eine Studie über 20 Jahre (Lippitsch et al. 2024, Mammalian Biology) und die er
 **Mufflon.**
 
 - Laut Kontaktbüro Sachsen ist das Mufflon in der flachen Lausitz weitgehend verschwunden [wolf-sachsen-nahrungsanalyse].
-- Die Bundesregierung erwartete 2021 nach einer Einschätzung des Thünen-Instituts, dass Restvorkommen im Flachland erlöschen. Das ist nur über eine Meldung des Bundestags bekannt (BT-Drs. 19/27420).
+- Die Bundesregierung erwartete 2021 nach einer Einschätzung des Thünen-Instituts, dass die Restvorkommen in Brandenburg und Sachsen-Anhalt binnen fünf Jahren erlöschen und einige in Niedersachsen, Nordhessen und im nördlichen Nordrhein-Westfalen folgen; in Ausbreitungsgebieten des Wolfs brächen Flachlandvorkommen regelmäßig zusammen [bundestag-2021-drs-19-27420-muffelwild, S. 4–5]. Bis dahin waren nach einer unveröffentlichten Erhebung 26 Vorkommen erloschen, 9 davon in Brandenburg [bundestag-2021-drs-19-27420-muffelwild, S. 4, Antwort 4]. Thüringer Zahlen stehen in `../arten/muffelwild-thueringen.md`.
 - In Thüringen wurde 2023 ein Mufflon als Wolfsriss bestätigt. Die Landesregierung sieht keine Schutzmaßnahmen vor [tlt-2023-plpr-7-123-wildtierrisse].
 - Im Saale-Orla-Kreis wird Muffelwild wegen hoher Dichte verstärkt bejagt, ohne Bezug zum Wolf [tlt-2025-drs-8-2194-muffelwild].
 
@@ -57,6 +57,7 @@ Eine Studie über 20 Jahre (Lippitsch et al. 2024, Mammalian Biology) und die er
   - In Białowieża zeigte sich ein ortsabhängiger „Landschaft der Angst“-Effekt (Kuijper et al. 2013).
 - Am Calanda in der Schweiz verlief der Verbiss nach der Rudelbildung an drei Standorten verschieden [kupferschmid-thormann-2026-wolf-verjuengung].
 - Eine Bachelorarbeit aus dem Fläming meldet weniger Verbiss. Sie ist nicht begutachtet und wurde nicht gelesen.
+- Neuere Befunde aus Polen, dem Nationalpark Bayerischer Wald und der Luchsansiedlung St. Gallen sowie die Folgerungen für Thüringen stehen im Abschnitt „Wolf und Luchs: neuere Befunde zum Verbiss“ in `verbiss-und-schaelgutachten-thueringen.md`.
 
 ## Zahlen
 

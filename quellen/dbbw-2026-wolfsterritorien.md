@@ -21,6 +21,7 @@ Bundesweit abgestimmte Zahl der bestätigten Wolfsterritorien je Land und Monito
 
 - Abfrage am 18.12.2026, Monitoringjahr 2024/25 (abgeschlossen): Thüringen 2 Rudel, 4 Paare, 1 territoriales Einzeltier, zusammen 7 Territorien; Reproduktion in 2 Territorien mit 13 Welpen. Deutschland: 223 Rudel, 62 Paare, 15 Einzeltiere, 300 Territorien, 789 Welpen.
 - Monitoringjahr 2025/26 (laut Seite vorläufig, abgestimmte Ergebnisse erst im Herbst): Thüringen 5 Rudel, 2 Paare, 7 Territorien, Reproduktion in 5 Territorien mit 14 Welpen; Deutschland 238 Rudel, 38 Paare, 12 Einzeltiere, 288 Territorien.
+- Nachprüfung 20.12.2026: 2025/26 ist inzwischen das jüngste abgeschlossene Monitoringjahr (Ergebnisse im Herbst 2026 veröffentlicht, auf der Seite voreingestellt); die Zahlen sind unverändert (Thüringen 7 Territorien, 14 Welpen; Deutschland 288 Territorien, 818 Welpen). 2024/25 unverändert: Deutschland 300, Thüringen 7. Die 300 Territorien 2024/25 sind der nachträglich korrigierte Stand; die Erstveröffentlichung nannte 276 (siehe dbbw-2026-statusbericht-2024-25, S. 20).
 
 ## Grenzen
 

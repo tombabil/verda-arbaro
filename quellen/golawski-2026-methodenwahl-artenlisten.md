@@ -8,13 +8,13 @@ herausgeber: Environmental Monitoring and Assessment (2026); PubMed Central PMC1
 url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13870038/
 abgerufen: 2026-12-20
 zugang: frei
-lizenz: cc-by-nc
+lizenz: cc-by-nc-nd
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
 ## Wofür die Quelle taugt
 
-Vergleich Feldbeobachter, Experte am Tonmitschnitt, Merlin Sound ID und BirdWeather (BirdNET-basiert) an 111 Punkten in Ostpolen. Zusammenfassung gelesen. Lizenz CC BY-NC-ND 4.0; eingetragen als `cc-by-nc`, da die Liste die Kombination nicht kennt.
+Vergleich Feldbeobachter, Experte am Tonmitschnitt, Merlin Sound ID und BirdWeather (BirdNET-basiert) an 111 Punkten in Ostpolen. Zusammenfassung gelesen. Lizenz CC BY-NC-ND 4.0.
 
 ## Kernaussagen (eigene Worte)
 

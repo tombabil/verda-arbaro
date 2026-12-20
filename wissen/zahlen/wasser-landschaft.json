@@ -561,7 +561,7 @@
     "bezugsjahr": 2017,
     "geltung": "Großbritannien (Devon)",
     "quelle": "puttock-2017-biber-devon",
-    "fundstelle": "Ergebnisse",
+    "fundstelle": "S. 434–435 (Abschnitt 3.2)",
     "status": "umstritten",
     "anmerkung": "± 19 %; in großen Einzugsgebieten kein Effekt (ProNaHo)"
   },
@@ -580,15 +580,28 @@
     "status": "umstritten"
   },
   {
+    "id": "wl-biber-nitrat-feuchtgebiet-sommer",
+    "groesse": "Änderung der Nitratkonzentration unterhalb von Biberdämmen mit direkt angebundenem Feuchtgebiet, Sommer (Median)",
+    "wert": -3.56,
+    "einheit": "mg/l",
+    "bezugsjahr": 2025,
+    "geltung": "Schweiz",
+    "quelle": "bafu-2025-biber-synthese",
+    "fundstelle": "S. 30, Kap. 5",
+    "status": "belegt",
+    "anmerkung": "14 von 164 beprobten Dammabschnitten; Winter −0,17 mg/l. Über alle Abschnitte sank Nitrat im Sommer in 104 von 158, im Winter in 89 von 158 Messungen; ohne Überflutung der Aue kein messbarer Effekt (S. 29)."
+  },
+  {
     "id": "wl-biber-schaden-th-2024",
-    "groesse": "Schadensausgleich und Prävention Biber, Thüringen",
+    "groesse": "Für Schadensausgleich und Prävention Biber gebundene Mittel, Thüringen",
     "wert": 45502,
     "einheit": "€/a",
     "bezugsjahr": 2024,
     "geltung": "Thüringen",
     "quelle": "tlt-2025-drs-8-2329-richtlinie-biber",
-    "fundstelle": "Antwort",
-    "status": "belegt"
+    "fundstelle": "S. 2, Antwort zu Frage 4",
+    "status": "belegt",
+    "anmerkung": "Gebundene Mittel einschließlich Prävention, nicht ausgezahlter Schadensausgleich; ein Pressebericht nennt für 2024 21.511 € für 11 bewilligte Schadensfälle (nnz-2025-biber)."
   },
   {
     "id": "wl-biber-forstschaden-fall-by",

@@ -8,7 +8,7 @@ herausgeber: GitHub
 url: https://github.com/joeweiss/birdnetlib
 abgerufen: 2026-12-20
 zugang: frei
-lizenz: unbekannt
+lizenz: apache-2.0
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: mittel
 ---

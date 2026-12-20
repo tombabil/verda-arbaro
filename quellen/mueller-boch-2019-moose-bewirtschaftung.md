@@ -8,14 +8,14 @@ herausgeber: Forest Ecology and Management 432: 850–859; DOI 10.1016/j.foreco.
 url: https://www.dora.lib4ri.ch/wsl/dload/wsl:18668/PDF2/view
 abgerufen: 2026-12-20
 zugang: frei
-lizenz: cc-by-nd
+lizenz: cc-by-nc-nd
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
 
 ## Wofür die Quelle taugt
 
-Großer Moosdatensatz der Biodiversitäts-Exploratorien mit Gegenbefund zur Erwartung, dass unbewirtschaftete Wälder artenreicher sind; im Volltext gelesen (Manuskript, Recherche 2026-12-20). Lizenz laut Manuskript CC BY-NC-ND 4.0 (im Kopf als cc-by-nd erfasst, weil die Wertliste keine Kombination vorsieht); daher nur Einzelwerte.
+Großer Moosdatensatz der Biodiversitäts-Exploratorien mit Gegenbefund zur Erwartung, dass unbewirtschaftete Wälder artenreicher sind; im Volltext gelesen (Manuskript, Recherche 2026-12-20). Lizenz laut Manuskript CC BY-NC-ND 4.0; daher nur Einzelwerte.
 
 ## Kernaussagen (eigene Worte)
 

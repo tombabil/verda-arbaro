@@ -2633,5 +2633,62 @@
     "fundstelle": "Tab. 2",
     "status": "belegt",
     "anmerkung": "Bei 40 cm halbe, bei 160 cm doppelte Grenzen; haftfeucht über 190 mm."
+  },
+  {
+    "id": "bo-c-bilanz-nutzung-minus-schutz-laubwald-th",
+    "groesse": "Vorsprung der Gesamt-C-Bilanz (Wald, Holzprodukte, Substitution) der Nutzung vor dem Nutzungsverzicht nach 50 Jahren, buchenreiche Modellregionen Hainich und Hohe Schrecke",
+    "spanne": [
+      38,
+      45
+    ],
+    "einheit": "t C/ha",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Modellregionen Hainich und Hohe Schrecke (Simulation SILVA, 50 Jahre)",
+    "quelle": "mund-2015-klimaschutz-wald-holz-thueringen",
+    "fundstelle": "S. 15 (Zusammenfassung)",
+    "status": "belegt",
+    "anmerkung": "Nutzung 257 bzw. 286, Schutz 219 bzw. 241 t C/ha (Reihenfolge Hainich, Hohe Schrecke wie im Original). Modell ohne Störungen; Boden in beiden Szenarien gleich."
+  },
+  {
+    "id": "bo-c-bilanz-nutzung-minus-schutz-vessertal-th",
+    "groesse": "Vorsprung der Gesamt-C-Bilanz der Nutzung vor dem Nutzungsverzicht nach 50 Jahren, fichtenreiche Modellregion Vessertal (negativ = Schutz vorn)",
+    "wert": -59,
+    "einheit": "t C/ha",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Modellregion Vessertal (Simulation SILVA, 50 Jahre)",
+    "quelle": "mund-2015-klimaschutz-wald-holz-thueringen",
+    "fundstelle": "S. 15–16 (Zusammenfassung)",
+    "status": "belegt",
+    "anmerkung": "Nutzung 198, Schutz 257 t C/ha; bei rein stofflicher Verwendung −16 t C/ha. Annahme störungsfreier Altfichten, von den Autoren selbst als wenig wahrscheinlich bezeichnet."
+  },
+  {
+    "id": "bo-c-boden-vorrat-modellregionen-th",
+    "groesse": "Boden-C-Vorrat (Auflage und Mineralboden 0–50/60 cm) der Modellregionen Hohe Schrecke, Hainich, Vessertal",
+    "spanne": [
+      88,
+      132
+    ],
+    "einheit": "t C/ha",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, drei Modellregionen",
+    "quelle": "mund-2015-klimaschutz-wald-holz-thueringen",
+    "fundstelle": "S. 101, Tab. 29",
+    "status": "belegt",
+    "anmerkung": "Hohe Schrecke 88 (grobe Schätzung), Hainich 97, Vessertal 132 t C/ha; Anteil am Ökosystemkohlenstoff rund 35 % (Laubwald) bzw. 54 % (Vessertal)."
+  },
+  {
+    "id": "bo-c-festlegung-biomasse-schutz-th",
+    "groesse": "Mittlere C-Festlegung in der lebenden Bestandesbiomasse (BHD ab 7 cm) bei Nutzungsverzicht über 50 Jahre, Hainich bis Vessertal",
+    "spanne": [
+      0.7,
+      2.8
+    ],
+    "einheit": "t C/(ha·a)",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, drei Modellregionen (Simulation)",
+    "quelle": "mund-2015-klimaschutz-wald-holz-thueringen",
+    "fundstelle": "S. 89, Tab. 19",
+    "status": "belegt",
+    "anmerkung": "Hainich 0,7, Hohe Schrecke 1,0, Vessertal 2,8 t C/(ha·a); bei Nutzung −0,9, −0,3 und 0,04."
   }
 ]

@@ -4,7 +4,7 @@ thema: arten
 status: belegt
 stand: 2026-12-20
 geltung: Thüringen (Strecken, Besatz, Rötelmaus-Fänge bei Gotha); Deutschland und Österreich (Dichten, Bilche)
-quellen: [reil-2017-roetelmaus-dichte, reil-2015-buchenmast-roetelmaus, hotopp-2022-kleinsaeuger-wald, hochleitner-2026-siebenschlaefer-mast, tlt-2022-drs-7-6034-feldhase-waschbaer, tlt-2024-drs-7-10467-waschbaer, djv-2026-jahresstrecken-raubwild-feldhase, fuerjes-miko-2025-waldameisen, tlubn-2021-rote-listen-thueringen, thuerjzvo-2019, fid-2024-jagdjahr-thueringen-2023-24]
+quellen: [reil-2017-roetelmaus-dichte, reil-2015-buchenmast-roetelmaus, hotopp-2022-kleinsaeuger-wald, hochleitner-2026-siebenschlaefer-mast, tlt-2022-drs-7-6034-feldhase-waschbaer, tlt-2024-drs-7-10467-waschbaer, djv-2026-jahresstrecken-raubwild-feldhase, fuerjes-miko-2025-waldameisen, tlubn-2021-rote-listen-thueringen, thuerjzvo-2019, fid-2024-jagdjahr-thueringen-2023-24, nabu-2026-siebenschlaefer-portraet]
 ---
 
 # Säugetiere des Waldes ohne Schalenwild und Großraubtiere
@@ -61,7 +61,8 @@ Kennzahlen in `../zahlen/lebewelt.json` (Kennungen `lw-roetelmaus-…`, `lw-sieb
 ## Bedeutung für die Simulation
 
 - **Belegt:** Rötelmausdichte im Jahr nach einer Buchenvollmast 60–120 Tiere/ha (Sommer), nach Fehlmast im Frühjahr 0–20 Tiere/ha.
-- **Belegt (Österreich, übertragen):** Siebenschläfer reproduzieren nur in Mastjahren; im Spiel nur nach Buchenmast Jungtiere und nächtliche Rufe.
+- **Belegt (Österreich, übertragen):** Siebenschläfer pflanzen sich im Mastjahr selbst fort, nicht erst im Jahr danach: Der Anteil reproduzierender Weibchen folgt der Buchenmast desselben Jahres, in Fehlmastjahren setzt die Population aus [hochleitner-2026-siebenschlaefer-mast, Introduction; Fig. 1B, Fig. 3]. Im Spiel daher Jungtiere nur in Buchenmastjahren, nicht im Folgejahr.
+- **Laute (schwach belegt):** Nächtliche Rufe (Kreischen, Quieken) gehören zur aktiven Zeit von etwa Mai bis September, also in jedes Jahr außerhalb des Winterschlafs (etwa Oktober bis Mai); nur das laute Paarungsverhalten, beobachtet Ende Juni, ist an Fortpflanzungsjahre gebunden [nabu-2026-siebenschlaefer-portraet] (Einzelbeobachtung; Bindung an Mastjahre eigene Folgerung). Siehe Klang-Eintrag `waldlaute-saeuger-amphibien-insekten-umwelt.md`.
 - **Belegt:** Thüringer Strecke Waschbär 2024/25 etwa 18.700, Marderhund etwa 500; je 100 ha Landesfläche (16.200 km²) rund 1,15 bzw. 0,03 Stück (eigene Rechnung).
 - **Spielannahme:** Wahrscheinlichkeit, einen Waschbären oder seine Spuren im Revier zu sehen, steigt mit der Nähe zu Siedlung und Gewässer; Marderhund vor allem in feuchten Niederungen. Keine Quelle für Dichten im Wald.
 

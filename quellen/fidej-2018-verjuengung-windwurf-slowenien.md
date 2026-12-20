@@ -8,14 +8,14 @@ herausgeber: Forest Ecology and Management 409, S. 378–389; DOI 10.1016/j.fore
 url: https://repozitorij.uni-lj.si/Dokument.php?id=109086
 abgerufen: 2026-12-20
 zugang: frei
-lizenz: cc-by-nc
+lizenz: cc-by-nc-nd
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
 
 ## Wofür die Quelle taugt
 
-Eine der wenigen Verjüngungsstudien in Mitteleuropa, die Exposition als eigene Klasse prüft (Buchen-Tannen- und Fichtengebiete, 900–1.290 m). Das angenommene Manuskript steht unter CC BY-NC-ND 4.0 (im Kopf als cc-by-nc geführt, weil die Feldliste keine Kombination kennt); deshalb nur einzelne Ergebnisse als Tatsachen, keine Modellkoeffizienten.
+Eine der wenigen Verjüngungsstudien in Mitteleuropa, die Exposition als eigene Klasse prüft (Buchen-Tannen- und Fichtengebiete, 900–1.290 m). Das angenommene Manuskript steht unter CC BY-NC-ND 4.0; deshalb nur einzelne Ergebnisse als Tatsachen, keine Modellkoeffizienten.
 
 ## Kernaussagen (eigene Worte)
 

@@ -8,14 +8,14 @@ herausgeber: Forest Ecology and Management 432, 478–488 (Elsevier); doi 10.101
 url: https://doi.org/10.1016/j.foreco.2018.09.049
 abgerufen: 2026-12-20
 zugang: frei
-lizenz: cc-by-nd
+lizenz: cc-by-nc-nd
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
 
 ## Wofür die Quelle taugt
 
-Zaun-Kontrollflächen-Paare (27 Paare, 1–33 Jahre alt) auf armen Sandböden der Veluwe (Niederlande) bei bekannter mittlerer Huftierdichte. Taugt als Langzeitbeleg für Entmischung bei mäßiger Dichte und als (sekundäre) Quelle für eine Dichte-Schwelle aus der Übersicht Ramirez et al. 2018. Das Manuskript steht unter CC BY-NC-ND; in der Werteliste als `cc-by-nd` geführt, nur zusammengefasst.
+Zaun-Kontrollflächen-Paare (27 Paare, 1–33 Jahre alt) auf armen Sandböden der Veluwe (Niederlande) bei bekannter mittlerer Huftierdichte. Taugt als Langzeitbeleg für Entmischung bei mäßiger Dichte und als (sekundäre) Quelle für eine Dichte-Schwelle aus der Übersicht Ramirez et al. 2018. Das Manuskript steht unter CC BY-NC-ND; nur zusammengefasst.
 
 ## Kernaussagen (eigene Worte)
 

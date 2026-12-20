@@ -2,9 +2,9 @@
 titel: Energieholz und Waldhackschnitzel – Bereitstellung mit Hacker
 thema: verfahren
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-20
 geltung: Deutschland (Daten Bayern, Kosten Preisstand um 2013)
-quellen: [lwf-2025-merkblatt-10-hackschnitzel, schulmeyer-huettl-2014-hacken, pefc-2020-d-1002-1-standards, fva-2025-bewertungsmatrix-holzernte]
+quellen: [lwf-2025-merkblatt-10-hackschnitzel, schulmeyer-huettl-2014-hacken, pefc-2020-d-1002-1-standards, fva-2025-bewertungsmatrix-holzernte, meiwes-2012-vollbaumnutzung-export, weis-2016-kronennutzung-naehrstoffe, achat-2015-biomasseernte-bodenkohlenstoff, eu-2018-841-lulucf-verordnung, fehrenbach-2022-missing-limb, mund-2015-klimaschutz-wald-holz-thueringen]
 ---
 
 # Energieholz und Waldhackschnitzel
@@ -42,7 +42,8 @@ Waldhackschnitzel entstehen, wenn Kronen, Äste („Waldrestholz“) oder schwac
 
 ## Streitpunkte
 
-- Nährstoffentzug durch Kronennutzung wird in Zertifizierung und Merkblättern begrenzt; wie stark, hängt vom Standort ab. Eine quantitative Nährstoffbilanz wurde für diesen Eintrag nicht recherchiert.
+- Nährstoffentzug durch Kronennutzung wird in Zertifizierung und Merkblättern begrenzt; wie stark, hängt vom Standort ab. Zahlen dazu stehen inzwischen im Eintrag `../boden/naehrstoffe-deposition-kalkung.md` (Ergänzung 2026-12-20): Vollbaumnutzung entzieht 17–111 % mehr Nährelemente als Derbholznutzung [meiwes-2012-vollbaumnutzung-export, S. 89]; Kronennutzung verdoppelt den Export mindestens und bringt unter 10 % des Erlöses [weis-2016-kronennutzung-naehrstoffe, S. 17]. Intensive Biomasseernte mit Kronen und Reisig senkte den Kohlenstoff der Humusauflage im Mittel um 37 % [achat-2015-biomasseernte-bodenkohlenstoff]; weitere Belege in `../boden/bodenleben-verdichtung-kahlschlag.md`.
+- **Klimabilanz.** In der Treibhausgasbilanz gilt Energieholz als sofort oxidiert [eu-2018-841-lulucf-verordnung, Anhang V]. Der energetische Substitutionsfaktor liegt nach der in Thüringen verwendeten Annahme bei 0,67 t C je t C im Holz, also unter dem stofflichen [mund-2015-klimaschutz-wald-holz-thueringen, S. 88, Tab. 18]. Wird der Vorratsverlust im Wald gegengerechnet, kann Energieholz zur Netto-Quelle werden [fehrenbach-2022-missing-limb]. Einzelheiten und Gegenpositionen in `../boden/kohlenstoff-wald.md` und `../oekonomie/co2-klimaschutzprojekte.md`.
 
 ## Bedeutung für Waldbesitzer
 
@@ -56,4 +57,4 @@ Hackschnitzel können Schwachholz und Kronen verwerten, die sonst im Wald bleibe
 ## Offene Fragen
 
 - Aktuelle Hackschnitzelpreise und Bereitstellungskosten für Thüringen wurden nicht recherchiert.
-- Nährstoffentzug je Sortiment nicht quantifiziert.
+- Nährstoffentzug je Sortiment für Thüringer Standorte nicht quantifiziert (allgemeine Werte in `../boden/naehrstoffe-deposition-kalkung.md`).

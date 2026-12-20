@@ -2,7 +2,7 @@
 titel: Pflanzung und Saat – Verfahren, Leistung, Kosten, Anwuchserfolg
 thema: verfahren
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-20
 geltung: Deutschland (Leistungswerte Bayern 2012–2015; Saatversuch Bayern 1997–2003; Fördersätze Thüringen 2025; Pflanzverbände Thüringen: Staatswald nach DO Waldbau, geförderte Vorhaben nach Förderrichtlinie 2021 bzw. 2025)
 quellen: [baysf-2012-pflanzwerkzeuge, feist-2015-zeitstudien-pflanzung-pflege, ammer-elkateb-2008-buchensaat, tmuenf-2025-frl-forst, lwf-2020-rechengrundlagen-baumarten, pefc-2020-d-1002-1-standards, thueringenforst-2026-herkunftsempfehlungen, thueringenforst-2015-dienstordnung-waldbau, tmil-2021-frl-forst]
 ---
@@ -82,7 +82,7 @@ Abweichungen (eigene Auswertung): Die Förderrichtlinie 2021 übernimmt die DO-W
 | Förderung Thüringen: Pflanzung / Wildlinge / Stäbe | 0,47 / 0,21 / 0,60 € je Stück | [tmuenf-2025-frl-forst, Anlage 1 S. 30] |
 | Förderung Thüringen: Saat / Kulturvorbereitung / Streifenmulchen | 510 / 530 / 1.300 €/ha | ebenda |
 | Förderung Pflanzgut | bis 75 %, nur standortheimische Arten bis 85 % | ebenda |
-| Modellannahme Kulturkosten Buche (Bayern) | 6.500 Pflanzen/ha; Pflanzung 13.000 €/ha + Zaun 6.000 €/ha | [lwf-2020-rechengrundlagen-baumarten, Tabelle Buche] |
+| Modellannahme Kulturkosten Buche (Bayern) | 6.500 Pflanzen/ha; Pflanzung 13.000 €/ha + Zaun 6.000 €/ha + Ausschneiden und Jugendpflege je 500 €/ha = 20.000 €/ha Kulturkosten | [lwf-2020-rechengrundlagen-baumarten, Tabelle Buche] |
 
 ## Streitpunkte
 

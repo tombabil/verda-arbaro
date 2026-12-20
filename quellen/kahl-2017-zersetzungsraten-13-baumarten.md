@@ -8,14 +8,14 @@ herausgeber: Forest Ecology and Management 391, S. 86–95; DOI 10.1016/j.foreco
 url: https://www.dora.lib4ri.ch/wsl/dload/wsl:12795/PDF2/view
 abgerufen: 2026-12-19
 zugang: frei
-lizenz: cc-by-nc
+lizenz: cc-by-nc-nd
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
 
 ## Wofür die Quelle taugt
 
-Feldexperiment mit Stammabschnitten von 13 Baumarten(-gattungen), ausgelegt 2009 in 30 Beständen der drei Biodiversitäts-Exploratorien (Schorfheide-Chorin, Hainich-Dün, Schwäbische Alb). Liefert frühe Abbauraten (Dichteverlust nach 6,5 Jahren) auch für Hainbuche, Linde, Ahorn, Esche, Eiche, Lärche und Douglasie. Das Manuskript steht laut Kopfzeile unter "CC-BY-NC-ND 4.0"; das Feld `lizenz` führt mangels eigenem Wert `cc-by-nc`. Deshalb nur Zusammenfassung und Einzelwerte als Tatsachen.
+Feldexperiment mit Stammabschnitten von 13 Baumarten(-gattungen), ausgelegt 2009 in 30 Beständen der drei Biodiversitäts-Exploratorien (Schorfheide-Chorin, Hainich-Dün, Schwäbische Alb). Liefert frühe Abbauraten (Dichteverlust nach 6,5 Jahren) auch für Hainbuche, Linde, Ahorn, Esche, Eiche, Lärche und Douglasie. Das Manuskript steht laut Kopfzeile unter "CC-BY-NC-ND 4.0". Deshalb nur Zusammenfassung und Einzelwerte als Tatsachen.
 
 ## Kernaussagen (eigene Worte)
 

@@ -8,7 +8,7 @@ herausgeber: Python Package Index (pypi.org); Version vom 30.11.2026, Paketlizen
 url: https://pypi.org/project/xenocanto-api/
 abgerufen: 2026-12-20
 zugang: frei
-lizenz: unbekannt
+lizenz: mit
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: niedrig
 ---

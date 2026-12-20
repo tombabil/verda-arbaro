@@ -501,15 +501,15 @@
  },
  {
   "id": "bvei-nutzungsverzicht-possen-erstattung",
-  "groesse": "Landeserstattung an ThüringenForst für 1.000 ha Nutzungsverzicht am Possen (Nutzungsausfall und Verwaltung)",
+  "groesse": "Landeserstattung an ThüringenForst für den Nutzungsausfall auf rund 1.000 ha am Possen und die laufenden Verwaltungskosten aller stillgelegten Flächen außerhalb des Nationalparks Hainich",
   "wert": 295000,
   "einheit": "€/a",
   "bezugsjahr": 2019,
-  "geltung": "Thüringen, Staatswald Possen",
+  "geltung": "Thüringen, Staatswald (Possen und übrige nutzungsfreie Flächen außerhalb des Nationalparks)",
   "quelle": "thueringenforst-2020-geschaeftsbericht-2019",
   "fundstelle": "PDF-S. 23",
   "status": "belegt",
-  "anmerkung": "295 TEUR/a; rechnerisch ≤ 295 €/ha·a inkl. Verwaltung (eigene Rechnung)"
+  "anmerkung": "Bezugsfläche berichtigt 2026-12-20: Die Verwaltungskosten betreffen alle aus der Nutzung genommenen Flächen außer im Nationalpark Hainich (§ 12 Abs. 3 LForstAG TH), bis 2025 befristet (thueringenforst-2024-geschaeftsbericht-2023, PDF-S. 13). Kein Hektarsatz ableitbar; die frühere Rechnung ≤ 295 €/ha·a entfällt."
  },
  {
   "id": "bvei-wind-pacht-th-erwartung",

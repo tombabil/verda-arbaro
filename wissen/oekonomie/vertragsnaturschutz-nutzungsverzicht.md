@@ -2,9 +2,9 @@
 titel: Vertragsnaturschutz und bezahlter Nutzungsverzicht im Wald – Bund (KWM, KWM PLUS) und Thüringen (Waldumweltmaßnahmen)
 thema: oekonomie
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Deutschland (Bundesprogramme); Thüringen (Landesrichtlinie Waldumweltmaßnahmen, Staatswald)
-quellen: [bmel-2023-rl-kwm, bmuv-2024-rl-kwm-plus, foerderdatenbank-2026-waldumweltmassnahmen-thueringen, thueringenforst-2020-geschaeftsbericht-2019, hastreiter-2024-tbn-kleinprivatwald-bayern, pefc-thueringen-2025-waldbericht]
+quellen: [bmel-2023-rl-kwm, bmuv-2024-rl-kwm-plus, foerderdatenbank-2026-waldumweltmassnahmen-thueringen, thueringenforst-2020-geschaeftsbericht-2019, hastreiter-2024-tbn-kleinprivatwald-bayern, pefc-thueringen-2025-waldbericht, thueringenforst-2024-geschaeftsbericht-2023]
 ---
 
 # Vertragsnaturschutz und Nutzungsverzicht
@@ -36,7 +36,7 @@ Drei öffentliche Programme bezahlen Thüringer Waldbesitzer für Naturschutzlei
 
 ### Staatswald Thüringen
 
-- Für das 5-%-Ziel beim Nutzungsverzicht wurden 26.187 ha festgelegt, davon 16.769 ha bei ThüringenForst. Für 1.000 ha am Possen erstattet das Land jährlich 295 TEUR für Nutzungsausfall und Verwaltung [thueringenforst-2020-geschaeftsbericht-2019, PDF-S. 23]. Das sind rechnerisch höchstens 295 €/ha·a, die Verwaltungskosten eingeschlossen. Die Rechnung ist meine.
+- Für das 5-%-Ziel beim Nutzungsverzicht wurden 26.187 ha festgelegt, davon 16.769 ha bei ThüringenForst. Das Land erstattet der Landesforstanstalt jährlich 295 TEUR [thueringenforst-2020-geschaeftsbericht-2019, PDF-S. 23]. Der Betrag deckt zweierlei: den Nutzungsausfall auf rund 1.000 ha im Possen und die laufenden Verwaltungskosten aller aus der Nutzung genommenen Flächen der Landesforstanstalt außerhalb des Nationalparks Hainich (§ 12 Abs. 3 LForstAG TH); die Erstattung ist bis 2025 befristet [thueringenforst-2024-geschaeftsbericht-2023, PDF-S. 13]. Ein Satz je Hektar lässt sich daraus nicht ableiten, weil die Aufteilung zwischen Nutzungsausfall und Verwaltung nicht veröffentlicht ist. (Berichtigt 2026-12-20; vorher als „höchstens 295 €/ha·a“ allein auf die 1.000 ha bezogen.)
 
 ## Zahlen
 
@@ -50,7 +50,7 @@ Drei öffentliche Programme bezahlen Thüringer Waldbesitzer für Naturschutzlei
 | Thüringen WUM 2.1 a (Baumarten) | bis 50 €/ha·a | 5 J. | [foerderdatenbank-2026-waldumweltmassnahmen-thueringen] |
 | Thüringen WUM 2.1 b (Hiebsruhe Altbestände) | bis 200 €/ha·a | 5 J. | ebd. |
 | Thüringen WUM 2.2 (Nieder-/Mittelwald) | bis 130 €/ha·a | 5 J. | ebd. |
-| Landeserstattung Possen (1.000 ha) | 295 TEUR/a | laufend | [thueringenforst-2020-geschaeftsbericht-2019, PDF-S. 23] |
+| Landeserstattung an ThüringenForst: Nutzungsausfall Possen (rund 1.000 ha) und Verwaltung aller stillgelegten Flächen außerhalb des Nationalparks | 295 TEUR/a (2019) | bis 2025 befristet | [thueringenforst-2020-geschaeftsbericht-2019, PDF-S. 23; thueringenforst-2024-geschaeftsbericht-2023, PDF-S. 13] |
 
 ## Streitpunkte
 

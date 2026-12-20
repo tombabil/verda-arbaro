@@ -2,9 +2,9 @@
 titel: Verjüngung, Licht, Verbiss und Mortalität im Einzelbaummodell
 thema: waldbau
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Mitteleuropa, Bezug Thüringen; Belege überwiegend aus Deutschland, der Schweiz, Belgien und einem Karpaten-Urwald
-quellen: [hansen-nagel-2014-treegross, ligot-2016-lichtdurchlass-mischung-struktur, ligot-2014-strahlungsmodelle-wald, ligot-2013-hoehenwachstum-eiche-buche-licht, petrovska-2022-ueberleben-schatten-buche, nussbaumer-2016-mastjahre-europa, ammer-elkateb-2008-buchensaat, stmelf-2024-forstliches-gutachten-bayern, pefc-thueringen-2015-waldbericht, pefc-thueringen-2025-waldbericht, etzold-2019-mortalitaet-schweiz, huelsmann-2018-mortalitaetsmodelle-18-arten, herrmann-2015-totholzabbau-buche-fichte-kiefer, kahl-2017-zersetzungsraten-13-baumarten, roessler-2019-eichennaturverjuengung, hessenmoeller-2018-buchenplenterwald-thueringen, lenk-kenk-2007-wachstum-plenterwald, lenk-kenk-2007-sorten-risiken-plenterwald, zingg-2011-warum-plentern, holzwarth-2013-mortalitaet-hainich, schuetz-2006-buchenplenterwald-gleichgewicht, sonohat-2004-lichtdurchlass-nadelholz]
+quellen: [hansen-nagel-2014-treegross, ligot-2016-lichtdurchlass-mischung-struktur, ligot-2014-strahlungsmodelle-wald, ligot-2013-hoehenwachstum-eiche-buche-licht, petrovska-2022-ueberleben-schatten-buche, nussbaumer-2016-mastjahre-europa, ammer-elkateb-2008-buchensaat, stmelf-2024-forstliches-gutachten-bayern, pefc-thueringen-2015-waldbericht, pefc-thueringen-2025-waldbericht, etzold-2019-mortalitaet-schweiz, huelsmann-2018-mortalitaetsmodelle-18-arten, herrmann-2015-totholzabbau-buche-fichte-kiefer, kahl-2017-zersetzungsraten-13-baumarten, roessler-2019-eichennaturverjuengung, hessenmoeller-2018-buchenplenterwald-thueringen, lenk-kenk-2007-wachstum-plenterwald, lenk-kenk-2007-sorten-risiken-plenterwald, zingg-2011-warum-plentern, holzwarth-2013-mortalitaet-hainich, schuetz-2006-buchenplenterwald-gleichgewicht, sonohat-2004-lichtdurchlass-nadelholz, frank-2019-buche-verbisssimulation, kupferschmid-heiri-2019-tanne-fichte-erholung, kolly-kupferschmid-2014-tanne-mehrfachverbiss, kupferschmid-2018-tanne-verbissintensitaet, kupferschmid-2020-ungulatendichte-verbisswahrscheinlichkeit, boedeker-2023-verbiss-abschuss-weisergatter, thuenen-2026-bwi-ergebnisdatenbank]
 ---
 
 ## Kurzfassung
@@ -89,13 +89,13 @@ Grenzfall tiefer Schatten: Unter geschlossenem Buchenurwald kommen nur 1,9–3,3
 
 ### 4. Wildverbiss
 
-- **Thüringen:** Der Leittriebverbiss 2013 betrug bei Fichte 7,1 %, Kiefer 13,1 %, Buche 16,9 %, Eiche 41,4 % und Edellaubholz 56,6 % [pefc-thueringen-2015-waldbericht, S. 115, Tab. 4.38]. Laut BWI 4 waren verbissen: Eiche 26,8 %, Buche 15 %, Fichte 2 %, Kiefer 9,2 %, Birke 25,4 % und sonstige Laubbäume niedriger Lebensdauer 43,7 % [pefc-thueringen-2025-waldbericht, S. 80, Tab. 14]. Weitere Werte stehen in `wildeinfluss-verjuengung.md`.
+- **Thüringen:** Der Leittriebverbiss 2013 betrug bei Fichte 7,1 %, Kiefer 13,1 %, Buche 16,9 %, Eiche 41,4 % und Edellaubholz 56,6 % [pefc-thueringen-2015-waldbericht, S. 115, Tab. 4.38]. Laut BWI 4 waren verbissen: Eiche 26,8 %, Buche 15 %, Fichte 2 %, Kiefer 9,2 %, Birke 25,4 % und sonstige Laubbäume niedriger Lebensdauer 43,7 % [pefc-thueringen-2025-waldbericht, S. 80, Tab. 14]. Das ist der BWI-Wert „Verbiss gesamt“ einschließlich reinem Seitentriebverbiss, kein Leittriebverbiss; mit Verbiss der Terminalknospe waren es Eiche 22,1 %, Buche 11,2 %, Fichte 0,7 %, Kiefer 4,9 %, alle Baumarten 14,5 % [thuenen-2026-bwi-ergebnisdatenbank, Tab. 11.03] (Kennzahlen `vb-th-bwi2022-terminal-*`). Weitere Werte stehen in `wildeinfluss-verjuengung.md`.
 - **Bayern 2024 als längste Zeitreihe** (Leittriebverbiss, in Klammern 1991): Fichte 1,7 % (9,7), Tanne 11,6 % (37,1), Kiefer 4,1 % (7,5), Buche 11,7 % (24,1), Eiche 23,2 % (46,1), Edellaubbäume 18,6 % (35,2) [stmelf-2024-forstliches-gutachten-bayern, Abb. 3, S. 16–17]. 17,4 % der Verjüngungsflächen waren vollständig geschützt, meist durch Zaun [ebd., S. 6–7].
-- **Wirkung:** Ein Leittriebverbiss kostet in der Regel den Höhenzuwachs eines Jahres, bei Tanne oft zwei Jahre. Wiederholter Verbiss lässt Tanne, Eiche und Edellaubbäume zurückfallen, bis weniger verbissene Arten sie überwachsen und verdrängen [stmelf-2024-forstliches-gutachten-bayern, S. 14–15].
-- **Empfohlene Modellform (B/C):** Jährliche Verbisswahrscheinlichkeit je Baumart gleich dem Leittriebverbissprozent, solange die Pflanze unter der Äserhöhe (etwa 1,3 m, Spielannahme) bleibt. Ein Verbiss streicht den Höhenzuwachs des Jahres, bei Tanne den von zwei Jahren. Ein Wildfaktor (Spielregler) skaliert die Prozente. Im Zaun ist der Verbiss null. Verbiss als direkte Todesursache ist in den gelesenen Quellen nicht beziffert. Spielannahme: zusätzliche Sterberate nur bei mehrfachem Verbiss in Folge.
-- **Unbelegt:** Der Zusammenhang zwischen Wilddichte oder Abschuss und Verbissprozent sowie Messzahlen aus Weisergattern.
+- **Wirkung:** Nach der bayerischen Verwaltung kostet ein Leittriebverbiss in der Regel den Höhenzuwachs eines Jahres, bei Tanne oft zwei Jahre [stmelf-2024-forstliches-gutachten-bayern, S. 14–15]. Diese Faustregel ist eine Verwaltungsaussage; Versuche zeigen, dass der Verlust stark von Baumart, Licht und Verbissstärke abhängt: Buche nach starkem Schnitt nur etwa 0,3–0,5 Jahreszuwächse [frank-2019-buche-verbisssimulation, Tab. 3], Tanne auf der Freifläche etwa ein Jahreszuwachs [kupferschmid-heiri-2019-tanne-fichte-erholung, Tab. 1], kleine Tannen im Schatten deutlich mehr (Rückstand noch im vierten Jahr) [kolly-kupferschmid-2014-tanne-mehrfachverbiss, S. 202], Fichte kein messbarer Verlust [kupferschmid-heiri-2019-tanne-fichte-erholung, Abschnitt 3.2], reiner Knospenverbiss kein Verlust [kupferschmid-2018-tanne-verbissintensitaet, Ergebnisse]. Einzelheiten und Kennzahlen in `../wild-jagd/verbiss-dosis-wirkung.md`. Wiederholter Verbiss lässt Tanne, Eiche und Edellaubbäume zurückfallen, bis weniger verbissene Arten sie überwachsen und verdrängen [stmelf-2024-forstliches-gutachten-bayern, S. 14–15].
+- **Empfohlene Modellform (B/C):** Jährliche Verbisswahrscheinlichkeit je Baumart gleich dem Leittriebverbissprozent, solange die Pflanze unter der Äserhöhe (etwa 1,3 m, Spielannahme) bleibt. Ein Verbiss streicht einen artabhängigen Anteil L des Jahreszuwachses; der Vorschlag aus `../wild-jagd/verbiss-dosis-wirkung.md` lautet Buche 0,5, Tanne 1 bis 2 je nach Licht, Fichte 0,3, Eiche und Edellaub vorerst 1 (Spielannahme mangels Einzelereignis-Versuchen). Ein Wildfaktor (Spielregler) skaliert die Prozente. Im Zaun ist der Verbiss null. Verbiss als direkte Todesursache ist in den gelesenen Quellen nicht beziffert. Spielannahme: zusätzliche Sterberate nur bei mehrfachem Verbiss in Folge.
+- **Wilddichte bzw. Abschuss → Verbissprozent:** Inzwischen ausgewertet in `../wild-jagd/verbiss-dosis-wirkung.md`: Der Zusammenhang ist flach und gestuft, nicht proportional [kupferschmid-2020-ungulatendichte-verbisswahrscheinlichkeit, Abschnitt 4.2, Abb. 5; boedeker-2023-verbiss-abschuss-weisergatter, Abb. 5A].
 
-**Qualität:** A für die Verbissprozente, B für den Zuwachsverlust (Verwaltungsaussage), C für den Wildfaktor.
+**Qualität:** A für die Verbissprozente, B für den Zuwachsverlust (Verwaltungsaussage, durch Versuche nur artweise gestützt), C für den Wildfaktor.
 
 ### 5. Mortalität
 
@@ -294,8 +294,8 @@ Jeder Fall folgt dem Schema Eingangszustand → erwartetes Verhalten → Quelle.
 - Schattentoleranz in Zahlen für Tanne, Douglasie, Hainbuche, Linde, Esche, Fichte, Kiefer und Birke, etwa nach Niinemets und Valladares 2006 oder Petritan et al. 2009: nicht gelesen.
 - Samenmengen je ha, Ausbreitungskurven und Konkurrenz der Bodenvegetation in Zahlen.
 - Pflanzenzahlen je ha aus der BWI 4 für Thüringen.
-- Thüringer Forstliche Gutachten nach 2013.
-- Messdaten aus Weisergattern.
-- Zusammenhang zwischen Wilddichte und Verbiss.
+- Thüringer Forstliche Gutachten nach 2013 (das Kreisgutachten ist seit 13.01.2026 nicht mehr vorgeschrieben, siehe `../wild-jagd/verbiss-und-schaelgutachten-thueringen.md`).
+- Messdaten aus Weisergattern und Zusammenhang zwischen Wilddichte und Verbiss: teilweise beantwortet in `../wild-jagd/verbiss-dosis-wirkung.md`; Thüringer Einzeldaten fehlen weiter.
+- Höhenverlust je Verbiss für Eiche und Edellaub (keine Einzelereignis-Versuche gelesen).
 - Gemessener Einwuchs je ha in Schweizer und Schwarzwälder Plenterwäldern.
 - Dauer vom Sämling bis 7 cm BHD als Messwert.

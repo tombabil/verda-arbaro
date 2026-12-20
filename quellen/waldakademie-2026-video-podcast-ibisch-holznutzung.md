@@ -23,7 +23,7 @@ verlaesslichkeit: niedrig
 ## Sprecher und Interessenlage
 
 - Peter Wohlleben moderiert und kommentiert ausführlich.
-- Pierre Ibisch, Professor an der HNE Eberswalde (neuer Studiengang „Sozialökologisches Waldmanagement“) und am Centre for Econics, stellt eine Literaturstudie vor, die er mit einem freien Mitarbeiter als Erstautor erstellt hat (Name in der Spur „Axel Schwick“, Erkennung unsicher, 2:19).
+- Pierre Ibisch, Professor an der HNE Eberswalde (neuer Studiengang „Sozialökologisches Waldmanagement“) und am Centre for Econics, stellt eine Literaturstudie vor, die er mit einem freien Mitarbeiter als Erstautor erstellt hat (2:19). Der Erstautor heißt Axel Schick; die automatische Untertitelspur gibt den Namen falsch als „Schwick“ wieder. Die Studie ist schick-ibisch-2026-klimaschutz-waelder (Berichtigung 2026-12-20).
 - **Interessenlage:** Die Studie entstand im Auftrag der NABU-Stiftung Nationales Naturerbe (0:38–1:45). Ibisch ist in Naturschutzgremien tätig (siehe Kanal-Steckbrief); der Podcast gehört zur kommerziellen Waldakademie. Beide treten erkennbar als Vertreter der Prozessschutz- und Naturschutzposition auf. Die Gegenseite, vor allem der Waldbesitzerverband AGDW, kommt nicht selbst zu Wort; ihre Einwände werden nur aus Sicht der Gesprächspartner wiedergegeben.
 
 ## Kernaussagen (eigene Worte, Zeitmarken nach Untertitelspur)

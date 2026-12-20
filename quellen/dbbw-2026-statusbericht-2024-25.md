@@ -26,6 +26,8 @@ Amtliche Bundesauswertung des Wolfsmonitorings: Territorien, Individuen, Genetik
 - S. 19: Vorkommensgebiet 2024/25: 1.173 besetzte 10 × 10-km-Rasterzellen (knapp +5 %).
 - S. 20: Erstveröffentlichung 2024/25: 219 Rudel, 43 Paare, 14 Einzeltiere (276 Territorien); die Zahl der Territorien stagniert danach erstmals seit Beginn der Wiederbesiedlung. 2023/24 wurde nachträglich von 274 auf 285 Territorien erhöht.
 - S. 21: Die Ausbreitung nach Westen und Süden geht langsamer voran, als nach dem Habitatmodell (Kramer-Schadt et al. 2020) zu erwarten wäre.
+- S. 21: Zum Vergleich der Jahre zählt der Stand der Erstveröffentlichung: 274 Territorien 2023/24 (Stand Nov. 2024) gegenüber 276 im Jahr 2024/25, also fast unverändert.
+- S. 21: Wachstumsraten: Die Zahl der Territorien wuchs in den 2010er Jahren um mehr als 30 % im Jahr (unter Berufung auf Reinhardt et al. 2019), danach deutlich langsamer, zuletzt unter 10 % im Jahr; 2024/25 erstmals keine wesentliche Änderung bei Territorien und Individuen. Die DBBW deutet den Verlauf als Sättigungskurve (Gründe: flächige Besiedlung im Nordosten, schlechtere Resthabitate, mehr Konkurrenz, höhere Sterblichkeit).
 - Totfunde 2024/25 (Stand Dez. 2025): 163, davon 124 Verkehr, 16 illegal, 3 Management, 7 natürlich.
 
 ## Grenzen
