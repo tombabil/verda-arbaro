@@ -153,11 +153,11 @@
     },
     {
       "id": "sa-referenz-verbiss-dichte",
-      "groesse": "Bezug der Thüringer Verbissprozente 2013 auf die landesübliche Dichte",
+      "groesse": "Bezug der Verbissprozente (seit Wildkopplung 2: Leittriebverbiss BWI 2022 Thüringen) auf die landesübliche Dichte",
       "wert": "Verbissdruck 1 = Referenzdichte Reh + Flächenanteil der Rotwild-Einstandsgebiete × Referenzdichte Rot × Gewicht Rot",
       "einheit": "–",
       "status": "spielannahme",
-      "begruendung": "Der Eintrag verjuengung-und-mortalitaet-im-einzelbaummodell schlägt einen Wildfaktor 1 = Thüringer Mittel 2013 vor. Die Referenzdichten stammen aus Strecken 2021/22 bzw. 2022/23; die Rehwildstrecke 2013/14 war mit 36.681 Stück niedriger (pefc15-strecke-reh). Ob die Dichte gleich war, ist nicht belegt; Strecke misst auch den Jagddruck.",
+      "begruendung": "Verbissdruck 1 soll die landesübliche Lage abbilden. Kalibriert wird an der BWI 2022 (Aufnahme 2021–2022), also im selben Zeitraum wie die Strecken 2021/22–2022/23, aus denen die Referenzdichten stammen; bis zur Wildkopplung 2 waren es die Thüringer Verbissprozente 2013 (Rehwildstrecke 2013/14 mit 36.681 Stück niedriger, pefc15-strecke-reh). Ob die Dichte im Mittel der BWI-Traktecken der Referenzdichte entspricht, ist nicht belegt; Strecke misst auch den Jagddruck.",
       "ersetzen_durch": "Verbissinventur und gemessene Dichten aus demselben Jahr"
     },
     {
@@ -270,12 +270,12 @@
     },
     {
       "id": "sa-verduennung-exponent",
-      "groesse": "Exponent δ des Verdünnungseffekts V = Angebot^(−δ), begrenzt auf [0,25; 4]",
-      "wert": 0.5,
+      "groesse": "Grenzen des Verdünnungsfaktors V = Angebot^(−δ); bis zur Wildkopplung 2 auch δ selbst",
+      "wert": "Grenzen [0,25; 4]; δ seit Wildkopplung 2 aus der BWI (wi-bwi2022-verbiss-elastizitaet-pflanzenzahl), früher 0,5",
       "einheit": "–",
       "status": "spielannahme",
-      "begruendung": "Belegt ist nur die Richtung: einzeln stehende Tannen werden häufiger verbissen als Tannen in Gruppen (schwegmann-2023-rehverbiss-schwarzwald, Tab. 3). δ = 1 hieße feste Zahl an Bissen je Reh, verteilt auf alle Pflanzen; Ausweichäsung (Kräuter, Brombeere) spricht für weniger. 0,5 liegt dazwischen.",
-      "ersetzen_durch": "Studie zum Verbissprozent in Abhängigkeit von der Pflanzendichte",
+      "begruendung": "Die Grenzen verhindern, dass ein extremes Angebot den Verbiss auf null drückt oder vervielfacht. Mit dem gemessenen δ (rund 0,1) werden sie erst bei mehr als dem 10⁶-Fachen bzw. einem Millionstel des Bezugsangebots erreicht, wirken also praktisch nicht. Früher (δ = 0,5, Spielannahme) erreichte eine Pflanzung von 2 750/ha die Untergrenze; die BWI-Verjüngungsaufnahme zeigt keinen so starken Verdünnungseffekt.",
+      "ersetzen_durch": "Messungen des Verbissprozents bei sehr hohen und sehr niedrigen Pflanzenzahlen (über 100 000 bzw. unter 500 je ha)",
       "grenzen": [
         0.25,
         4
@@ -377,6 +377,33 @@
       "status": "spielannahme",
       "begruendung": "Aus der belegten Artenliste (wi-fegen-baumarten: Lärche, Douglasie, Tanne, Kiefer; Esche, Ahorn, Linde → ALH; Pappel, Weide, Vogelbeere → ALN). Eiche, Buche und Fichte stehen nicht auf der Liste.",
       "ersetzen_durch": "–"
+    },
+    {
+      "id": "sa-verbiss-referenz-bwi2022",
+      "groesse": "Wahl und Zuordnung der Kalibrierziele des Verbisses",
+      "wert": "Leittriebverbiss BWI 2022 (Schlüssel 1 oder 4), ungezäunt ohne Einzelschutz, 20–130 cm; Buche, Fichte, Kiefer, Eiche, ALH, ALN aus Thüringen, Lärche, Tanne, Douglasie aus Thüringen und Nachbarländern",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Die BWI-Verjüngungsaufnahme misst den Verbiss der Terminalknospe in den letzten zwölf Monaten, also die Jahresrate, die das Modul braucht, und das im Zeitraum der Referenzdichten. Ungezäunte Pflanzen ohne Einzelschutz entsprechen dem Zustand ‚ohne Schutz‘ des Moduls. In Thüringen stehen nur 25 Lärchen, 14 Tannen und 18 Douglasien in der Stichprobe; für sie gilt der Wert der sechs Länder (Pflanzen gleich gewichtet). Die Gruppen der BWI (ALH, ALN) entsprechen den Kerngruppen direkt. Die Thüringer Verbissinventur 2013 liegt deutlich höher (Edellaub 56,6 gegen 25,7 %); sie misst auf Verjüngungsflächen bis zur Äserhöhe und ist ein anderer Zeitpunkt, deshalb nur Vergleichswert.",
+      "ersetzen_durch": "Thüringer Verbissinventur nach 2013 mit Jahreswerten je Baumart und gemessenen Dichten aus demselben Jahr"
+    },
+    {
+      "id": "sa-verduennung-form-bwi",
+      "groesse": "Übertragung der Logit-Elastizität der BWI auf die Form V = Angebot^(−δ)",
+      "wert": "δ = −Elastizität (Logit des Leittriebverbisses nach ln Pflanzenzahl am Trakteck)",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Für kleine Verbissprozente sind Logit und ln(−ln(1 − p)) nahezu gleich; die Elastizität der Rate entspricht dann der des Logits. Die Querschnittsauswertung vergleicht Traktecken mit unterschiedlicher Pflanzenzahl, nicht dieselbe Fläche vor und nach einer Pflanzung; Ausweichäsung und Wilddichte können mit der Pflanzenzahl zusammenhängen. Der gemessene Effekt ist klein (rund 0,1), das Vorzeichen in allen Auswertungen negativ.",
+      "ersetzen_durch": "Versuch mit Pflanzungen unterschiedlicher Dichte bei gleicher Wilddichte"
+    },
+    {
+      "id": "sa-aesung-verborgene-pflanzen",
+      "groesse": "Äsungsangebot aus der Kernschicht: Pflanzen, die die Kernschicht nicht führt",
+      "wert": "Angebot = (S + max(0, N_BWI − S_ref)) / N_BWI",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Die kalibrierte Ansamung des Kerns enthält nur Pflanzen, die später einwachsen (Kern-Prüfbericht 13.1); im Gleichgewicht stehen deshalb rund 140–480 Pflanzen/ha in Äserhöhe, gemessen sind im Thüringer Mittel 5 043 (wi-bwi2022-aesungspflanzen-th). Die Differenz zählt als Äsung, die der Kern nicht abbildet. Pflanzungen und Naturverjüngung über dem Gleichgewicht kommen hinzu. Die gemessene Pflanzenzahl hängt in Thüringen kaum von der Grundfläche ab (3 842–6 116/ha), deshalb ein fester Wert.",
+      "ersetzen_durch": "Kernschicht mit gemessenen Keimlings- und Jungpflanzenzahlen (Ansamung und frühes Sterben getrennt kalibriert)"
     }
   ]
 }

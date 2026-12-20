@@ -926,3 +926,13 @@ $ node --test simulation/betrieb/test/
 ```
 
 Kalibrierung: zwei Läufe mit `--stand3` byte-gleich; ein Lauf ohne `--stand3` ergibt byte-gleich die Stand-2-Datei.
+
+## 14. Wildkopplung 2 (2026-12-20)
+
+Die schwache Wirkung von Zaun und Jagd (13.1) ist im Wildmodul neu gefasst (`../wild/PRUEFBERICHT.md`, Abschnitt 8; `../wild/KOPPLUNG.md`, Punkt 4). Am Kern ist nur ein Kommentar geändert (`verjuengungReferenzAesung`): Die Bezugsgröße bleibt die Gleichgewichtsschicht des Standorts; das Wildmodul zieht sie von der gemessenen Pflanzenzahl in Äserhöhe ab (BWI 2022 Thüringen: 5 043 Pflanzen 20–130 cm je ha, Kern im Gleichgewicht 142), um die Pflanzen zu schätzen, die die Schicht nicht führt. Koeffizienten, Rechnung und Fingerabdruck des Kerns unverändert; 57/57 Tests.
+
+Befunde für den Kern aus den gekoppelten Läufen:
+
+- Die Kernschicht enthält im Gleichgewicht rund ein Fünfunddreißigstel der gemessenen Pflanzen in Äserhöhe (die kalibrierte Ansamung zählt nur später einwachsende Pflanzen). Für Verbiss und Gutachten-Gewichte ist das jetzt berücksichtigt; für andere Zwecke (Äsung, Biodiversität) wäre eine Schicht mit gemessenen Keimlingszahlen nötig.
+- Tanne wächst bei 5 % Licht im Kern auch im Zaun in 20 Jahren auf 2,8 m mittlere Höhe; im Zaunversuch Elkateb (Bergmischwald unter Altholz) waren es rund 0,7 m (21 mm/a). Ursache: Höhenzuwachs Tanne wie Buche (Spielannahme 2) und Restlicht. Damit bleibt die Tanne zu kurz in Äserhöhe, der Zaun wirkt im Schatten zu schwach.
+- Bei 15–20 % Licht wachsen die Pflanzen in 3–5 Jahren aus der Äserhöhe; das deckt sich mit 18–19 cm/a in den Weisergattern von Bödeker u. a. (2023).

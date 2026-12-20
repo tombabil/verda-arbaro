@@ -97,7 +97,7 @@ Jeder Eingriff verändert den Bestand und gibt die entnommenen Bäume zurück (m
 
 ## Kopplung
 
-Optionale Eingänge für das Betriebsmodul (ohne sie rechnet der Kern wie bisher): `schritt(bestand, jahr, zufall, { wild, zuwachsfaktor })` mit Wildfaktoren je Art und Höhenklasse der Verjüngung und Dürre-Zuwachsfaktor (nur beim Zuwachsniveau 2002–2012); `wendeAbgaengeAn()` für Abgangslisten des Ereignismoduls; `markiereSchaele()` für das Baummerkmal `geschaelt`; `verjuengungReferenzAesung(standort)` als Bezugsgröße des Äsungsangebots. Einzelheiten: Prüfbericht, Abschnitt 12.
+Optionale Eingänge für das Betriebsmodul (ohne sie rechnet der Kern wie bisher): `schritt(bestand, jahr, zufall, { wild, zuwachsfaktor })` mit Wildfaktoren je Art und Höhenklasse der Verjüngung und Dürre-Zuwachsfaktor (nur beim Zuwachsniveau 2002–2012); `wendeAbgaengeAn()` für Abgangslisten des Ereignismoduls; `markiereSchaele()` für das Baummerkmal `geschaelt`; `verjuengungReferenzAesung(standort)` als Bezugsgröße des Äsungsangebots (seit der Wildkopplung 2 zusammen mit der gemessenen Pflanzenzahl der BWI, `../wild/KOPPLUNG.md`). Einzelheiten: Prüfbericht, Abschnitte 12 und 14.
 
 ## Kenngrößen
 

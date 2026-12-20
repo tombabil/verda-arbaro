@@ -5,6 +5,8 @@
 //
 //   Verbissdruck  B_k = Σ_a D_a · g_a · R_a(k) / B_ref        g_a = (Masse_a / Masse_Reh)^0,75
 //   Verbissrate   λ = −ln(1 − p_ref,Art) · B_k · V · W · S     p = 1 − exp(−λ)
+//                 p_ref = Leittriebverbiss BWI 2022 Thüringen (ungezäunt, ohne Einzelschutz), V = Angebot^(−δ),
+//                 δ aus der BWI-Verjüngungsaufnahme (Verbiss hängt nur schwach von der Pflanzenzahl ab)
 //   Schutz        p_Zaun = p · (1 − w_Zaun(t)),   p_Einzel = p · (1 − Anteil · w_Einzel)
 //   Wirkung       Zuwachsfaktor = max(0, 1 − p · L_Art),   Zusatzsterben = c · p² + Fegen · s_Fegen
 //
@@ -66,14 +68,20 @@ export function zaunWirksamkeit(alterJahre, gewartet = false, P = PARAMETER) {
 }
 
 /**
- * Angebotsfaktor aus der Verjüngungsschicht des Kerns: Pflanzen in Äserhöhe (Klassen 1–2) relativ zu
- * einer Referenzsumme (z. B. der Gleichgewichtsschicht bei mittlerer Grundfläche).
+ * Angebotsfaktor aus der Verjüngungsschicht des Kerns (Stand Wildkopplung 2):
+ *   Angebot = (S + max(0, N_BWI − S_ref)) / N_BWI
+ * S = Pflanzen der Schicht in Äserhöhe (Klassen 1–2), S_ref = dieselbe Summe der Gleichgewichtsschicht des
+ * Standorts (Kern: verjuengungReferenzAesung), N_BWI = gemessene mittlere Pflanzenzahl 20–130 cm der BWI 2022
+ * Thüringen. Die Kernschicht enthält nur Pflanzen, die bis zum Einwuchs überleben; die übrigen gemessenen
+ * Pflanzen in Äserhöhe (N_BWI − S_ref) stehen als Äsung trotzdem da (sa-aesung-verborgene-pflanzen).
+ * Ohne Bezugsgröße gilt 1. Eine Pflanzung von 2 750/ha ergibt damit etwa 1,5, nicht 20.
  */
-export function angebotsfaktorAusVerjuengung(verjuengung, referenzSumme) {
+export function angebotsfaktorAusVerjuengung(verjuengung, referenzSumme, P = PARAMETER) {
   if (!verjuengung || !(referenzSumme > 0)) return 1;
   let s = 0;
   for (const art of Object.keys(verjuengung)) for (let k = 0; k < 2; k++) s += verjuengung[art][k]?.n || 0;
-  return s / referenzSumme;
+  const nBwi = P.verbiss.aesungspflanzenBwi;
+  return (s + Math.max(0, nBwi - referenzSumme)) / nBwi;
 }
 
 /**

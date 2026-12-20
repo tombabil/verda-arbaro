@@ -516,3 +516,13 @@ Kennzahlen mit Status „offen“ (Stand 19.12.2026): 17 in `alltag.json` (Verme
 - Widerspruch beim Sterben dünner Buchen (Holzwarth 1999–2007 gegen Exploratorien 2009–2016).
 - Lichtdurchlass unter älteren Fichten- und Douglasienbeständen, unter Tanne und Edellaubholz; Anhang S1 zu Hülsmann 2018; Zusatzmaterial zu Holzwarth 2013.
 - Thüringer Sortimentspreise, Pflanz- und Lohnkosten; Harvesterkosten mit aktuellem Preisstand.
+
+## Aus der Reparaturrunde 1 (20.12.2026)
+
+- Datensatz, der Verbiss, Pflanzenzahl und Überleben je Baumart zusammen enthält (Zusatzsterben durch Verbiss); Thüringer Verbiss- und Schälgutachten nach 2013 mit Werten.
+- Abstand zwischen Leittriebverbiss der Bundeswaldinventur 2022 und der Thüringer Inventur 2013: echter Rückgang oder geänderter Aufnahmeschlüssel?
+- Höhenwachstum der Tanne im Schatten (im Kern derzeit wie Buche angesetzt).
+- Räumliche Klumpung des Borkenkäferbefalls zwischen Beständen; Nachwachsen des Fichtenvorrats nach der Kalamität.
+- Widersprüche zur amtlichen Holzeinschlagsstatistik in älteren Kennzahlen (Kyrill 2007, Sturmholz 2018, Bezugszeitraum 2025) bereinigen; Lizenzangabe des Thüringer Landesamts für Statistik (CC BY 3.0 DE laut dortiger Urheberrechtsseite) in den Steckbriefen nachziehen.
+- Aktuelle deutsche Kostentafel für Harvester und Forwarder; motormanuelle Kosten nach Stückmasse; Thüringer Sortimentspreise.
+

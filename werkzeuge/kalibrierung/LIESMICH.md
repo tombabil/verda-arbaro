@@ -30,6 +30,17 @@ Beide Skripte brauchen nur die Python-Standardbibliothek (ab Python 3.8).
 - Konkurrenz (BAL, G) wird aus der Winkelzählprobe am Trakteck gerechnet. Waldränder werden nicht gespiegelt, Bäume außerhalb des Bestandes fehlen.
 - Die Regression schätzt Standardfehler so, als wären alle Bäume unabhängig. Bäume am selben Trakteck sind es nicht; die wahren Unsicherheiten sind größer.
 
+## Verjüngung und Verbiss (Wildkopplung)
+
+```
+python3 lade_bwi_verjuengung.py PLOTORDNER ZIELORDNER 16 bwi2012 bwi2022
+python3 bwi_verjuengung.py PLOTORDNER ZIELORDNER --laender 16,6,9,14,15,3 --json verjuengung.json
+```
+
+Das erste Skript lädt für die Traktecken, die `lade_bwi_api.py` schon geholt hat, die Verjüngungsaufnahme (`inventory_archive.regeneration`: Baumart, Größenklasse 20–50 / 50–130 cm / über 130 cm bis 4,9 cm BHD / 5–6,9 cm BHD, Verbiss, Einzelschutz, Anzahl) und die vom Thünen-Institut berechneten Pflanzen je ha (`derived.regeneration.trees_per_hectare`; je Pflanze 795,8/ha, Probekreis r = 2 m). Der Zaun steht an der Traktecke (`plot.fence_regeneration`). Nacheinander mit Pausen; Bayern braucht etwa 20 Minuten.
+
+Das zweite wertet aus (nur Standardbibliothek, deterministisch): Pflanzen je ha nach Art, Größenklasse, Grundfläche des Oberstands und Bestandestyp; Leittriebverbiss (2022: Schlüssel 1 oder 4; 2012: Schlüssel 1, mehrfacher Verbiss getrennt) nach Art und Klasse, ungezäunt, gezäunt und mit Einzelschutz; logistische Regression des Leittriebverbisses auf die Pflanzenzahl am Trakteck und den Anteil der Art (Standardfehler nach Traktecken geclustert). Grundgesamtheit: begehbarer Holzboden (`forest_status` 5, `accessibility` 1). Die verdichteten Werte stehen als `wi-bwi2022-*` in `wissen/zahlen/wildmodul.json`. Zwei Läufe ergeben eine byte-gleiche Datei. Lizenz der abgeleiteten Werte: CC BY-SA 4.0, Thünen-Institut.
+
 ## Koeffizienten des Simulationskerns
 
 ```

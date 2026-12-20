@@ -198,6 +198,8 @@ export function ansamungsrate(st) {
  * (0,1–1,3 m, Äserhöhe) der Gleichgewichtsschicht im Kalibrierzustand der Ansamung (mittlere Thüringer
  * Grundfläche und Artenmischung, `verjuengung.ansamung_kalibrierung`), mit der Ansamung und dem
  * Samenhintergrund dieses Standorts. Einheit wie die Schicht: ab Stand 3 wirkliche Pflanzen je ha.
+ * Seit der Wildkopplung 2 ist das nicht mehr der Nenner des Angebots: Das Wildmodul zieht sie von der gemessenen
+ * Pflanzenzahl in Äserhöhe (BWI 2022) ab, um die Pflanzen zu schätzen, die die Schicht nicht führt (wild/KOPPLUNG.md).
  */
 export function verjuengungReferenzAesung(standort = {}) {
   const kal = V.ansamung_kalibrierung;
