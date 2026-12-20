@@ -600,3 +600,11 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 - Die Rissrate (42,3 Huftiere je Wolf und Jahr) ist ein Sekundärwert aus dem EU-Bericht.
 - Wolf-Kennzahlen in `wild-jagd.json` nachziehen: Territorien Thüringen 2025/26 sind amtlich (7); bei Deutschland 2024/25 den Datenstand nennen (erstveröffentlicht 276, später 300).
 - Hinweis zur Güte: Ein Teil der Quellen zu Deutschland und Thüringen wurde in dieser Recherche arbeitsteilig gelesen; vor einer Verwendung als Kennzahl im Modell die Fundstelle nachprüfen.
+
+## Aus dem Wirtschaftsmodul Stand 4 (20.12.2026)
+
+- Stammholzausbeute nach Durchmesser: nicht belegt, bisher fester Faktor je Baumartengruppe. Gesucht sind Sortenanteile nach Brusthöhendurchmesser aus der Praxis.
+- Eiche: nur 82 genutzte Probebäume; die hohe Ausbeute deutet auf eine zu schwache Eichen-Aushaltung im Modell.
+- Testbetriebsnetz: Wird auf dem Stock verkauftes Holz in den Sortenanteilen als Stammholz gebucht?
+- Untererfassung von Brennholz in der Thüringer Einschlagsstatistik (3–8 % Energieholz gegen 13–20 % im Bund).
+- Nicht frei zugänglich: Jochem u. a. 2015 (Einschlagsrückrechnung), Thünen Report 59, Thünen-Befragung zum Kleinprivatwald; nicht gefunden: Qualitätsstudie zu Käferholz, Clusterstudie Thüringen.
