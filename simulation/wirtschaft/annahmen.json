@@ -387,5 +387,22 @@
     "regel": "Vor der Sortierung werden die entnommenen Bäume eines Hiebs zu Stellvertretern gebündelt: gleiche Art und Schadmerkmale, BHD-Klassen von 1 cm, Höhenklassen von 1 m; Stellvertreter mit stammzahlgewichtetem Mittel von BHD und Höhe und mittlerem Volumen (Derbholz bleibt exakt erhalten). Mit einzelbaum: true wird jeder Baum einzeln sortiert.",
     "begruendung": "Laufzeit: Die Einzelbaumsortierung war der größte Einzelposten der Wirtschaft im Betriebsjahr. Gemessene Abweichung gegenüber der Einzelbaumrechnung: siehe Prüfbericht (Stand 2), Ziel unter 0,5 % bei Erlös, Erntekosten und Stammholzmenge. Klassenbreiten sind gewählt, nicht belegt; die Abweichung wird in den Prüfungen gemessen.",
     "status": "spielannahme"
+  },
+  {
+    "id": "sa-nicht-verwertetes-derbholz",
+    "regel": "Von jedem gefällten Baum bleibt ein Teil des Derbholzes unverwertet im Bestand (nicht verwertetes Holz, NVD): ein fester Anteil des Holzes o. R. oberhalb des Stammholzes (Industrie- und Energieholz vor Raumübermaß), je Holzartengruppe nach wm-destatis-nvd-anteil-raumholz-*. Es zählt zum Ernteverlust (verlust.nvd); Stammholz bleibt unberührt. Zuordnung der Baumarten des Kerns zu den Gruppen in `wert`.",
+    "wert": {
+      "fichte": "fichte",
+      "tanne": "fichte",
+      "douglasie": "fichte",
+      "kiefer": "kiefer",
+      "laerche": "kiefer",
+      "buche": "buche",
+      "alh": "buche",
+      "aln": "buche",
+      "eiche": "eiche"
+    },
+    "begruendung": "Stand 2 verkaufte das gesamte Derbholz bis 7 cm. Die amtliche Einschlagsstatistik weist 2024/2025 nicht verwertetes Holz von rund 3 % (Kiefer/Lärche) bis knapp 10 % (Laubholz) des gesamten Einschlags aus, das sind 6 % (Kiefer/Lärche), 12 % (Fichte-Gruppe, Buche-Gruppe) und 14 % (Eiche) des Einschlags ohne Stammholz. Annahme: NVD stammt aus dem Industrie-/Energieholzteil (Zopfstücke, Kronenderbholz, Bruchstücke), nicht aus dem Stammholz; die Quelle sagt nicht, welcher Teil des Baums liegen bleibt. Ein fester Anteil am Raumholz statt am ganzen Baum verhindert, dass bei starken Bäumen mit wenig Kronenholz das ganze Raumholz verschwindet. Die Anteile enthalten Schadholzjahre und gelten bundesweit für alle Besitzarten.",
+    "status": "spielannahme"
   }
 ]

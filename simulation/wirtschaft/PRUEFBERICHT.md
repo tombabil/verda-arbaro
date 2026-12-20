@@ -1,6 +1,146 @@
 # Prüfbericht Wirtschaftsmodul
 
-## Stand 2 (20.12.2026)
+## Stand 3 (20.12.2026)
+
+`node --test simulation/wirtschaft/test/`: 39 Prüfungen, 39 bestanden, keine übersprungen (Kern ladbar).
+Neu: Zerlegung der Überschätzung, nicht verwertetes Derbholz (NVD) nach der amtlichen Einschlagsstatistik,
+Prüfbetriebe mit dem Einschlag ihrer Vergleichsgruppe, Reinertrag je Betriebsgröße, erntekostenfreier Erlös je
+Baumart gegen das Testbetriebsnetz, Sortimentsanteile gegen die Einschlagsstatistik. Neue Kennzahlen
+`wm-destatis-*` und `wm-tbn-pw-*`, neue Quelle `destatis-2026-holzeinschlag-holzsorten`, neue Spielannahme
+`sa-nicht-verwertetes-derbholz`. Preise, Erntekosten und Fixkostensätze sind unverändert.
+
+**Vorbehalt zur Aussagekraft.** Die Toleranzen der neuen Prüfungen (±10 % bei Ertrag und Erlös, ±10 Punkte beim
+Stammholzanteil) wurden festgelegt, nachdem die ersten Ergebnisse vorlagen. Dass Werte „im Soll“ liegen, ist deshalb
+ein schwächerer Beleg als bei vorab festgelegten Grenzen; mehrere Werte liegen nur knapp innerhalb. Dass der Reinertrag
+des Prüfbetriebs trifft, entsteht aus Posten, die sich gegenseitig aufheben, und ist kein Beleg für die einzelnen Posten.
+
+**Gemessen und angenommen.** Alle Zahlen in diesem Abschnitt sind mit dem Modell gerechnet oder stammen aus den
+genannten Kennzahlen. Annahmen sind als solche bezeichnet: die Hiebsdurchmesser und Hiebsmischungen der
+Prüfbetriebe, die Zuordnung des NVD zum Raumholz und die Lesart der TBN-Spalten (Verkaufserlös o. SW × Einschlag
+als Holzerlös je ha).
+
+### Übersicht Soll / Stand 2 / Stand 3
+
+| Größe | Soll (Quelle, Toleranz) | Stand 2 | Stand 3 |
+|---|---|---|---|
+| Reinertrag I Thüringer Prüfbetrieb 250 ha | 50–130 €/ha (Wissensbasis); TBN 2024 gemischt 55 ± 43 (10 % des Ertrags) | 177 (bekannt), Einschlag 7,2 m³/ha | 63 (Einschlag gemischter Betriebe 4,9 m³/ha); mit Stand-2-Aufbau 182 |
+| Reinertrag I je Betriebsgröße 200–500 / 500–1.000 / ab 1.000 ha | TBN 266 ± 69 / 51 ± 49 / 74 ± 50 | – | 293 / 122 (bekannt) / 103 |
+| Erlös je Fm Prüfbetrieb gegen TBN gemischt | 66,8 ± 10 % | 76,80 | 77,56 (bekannt) |
+| Stammholzanteil Prüfbetrieb gegen TBN gemischt | 32,9 ± 10 Punkte | 62,7 | 64,5 (bekannt) |
+| Erntekostenfreier Erlös je Baumart Fichte / Kiefer / Buche-Eiche gegen TBN-Betriebsgruppen | 51,45 / 46,12 / 55,65 €/m³ ± 10 % des Erlöses | – | 57,19 / 40,19 / 62,01 (alle im Soll, Fichte und Buche-Eiche knapp) |
+| Erntekostenfreier Erlös, Mischung Thüringen (gleiche Stammzahl) | DB I Thüringer Staatswald, Normaljahre 30,44–44,20 €/Fm | 66,2 (bekannt) | 67,3 (bekannt) |
+| Stammholzanteil Hiebsmix Fichte / Kiefer / Buche / Eiche gegen Einschlagsstatistik | 68,8 / 54,6 / 25,1 / 38,0 ± 10 | – | 80,3 / 76,6 / 38,8 (bekannt) / 39,2 |
+| Sortentafel Fichte 20 cm (Stammholz %) | Tafel 36, Hülle Zopf 13–18 cm ± 5 | 52 (in der Hülle) | 55 (in der Hülle) |
+| Sortentafel-Punkte außerhalb der Hülle (von 40) | 0 | 12 | 9 (Kiefer 20/25, Lärche 20/25, Buche 25, Eiche 20/25/30/34) |
+| Erlös gegen Tafelerlös Fichte / Kiefer / Buche / Eiche | Faktor 1 ± 0,10 | 0,98 / 1,03 / 0,97 / 0,87 | 0,98 / 1,03 / 0,98 / 0,90 |
+
+### 1. Zerlegung der Überschätzung
+
+**Reinertrag 250 ha (Stand 2: 177 gegen Soll 55).** Die Gegenprobe in Stand 2 ließ den Prüfbetrieb 7,2 m³/ha
+ernten, den Einschlag aller Privatwaldbetriebe des Testbetriebsnetzes 2024, und verglich mit dem Reinertrag der
+gemischten Betriebe. Diese ernteten aber nur 4,9 m³/ha (Übersicht 9; Hiebsatz 5,2). Der Mittelwert 7,2 wird von den
+Fichtenbetrieben mit 15,1 m³/ha Schadholz-Einschlag getragen. Rechnung mit dem Stand-2-Modell (ohne NVD), sonst
+gleicher Prüfbetrieb: 7,2 m³/ha → 177 €/ha, 4,9 m³/ha → 59 €/ha. Die Einschlagsmenge erklärt also 118 der 122 €/ha
+Abstand; je zusätzlichem Festmeter bringt das Modell 76,80 − 21,94 = 54,86 € erntekostenfrei. Das ist ein Fehler
+im Prüfaufbau, nicht im Modul. Stand 3 nimmt für jeden Vergleich den Einschlag der Vergleichsgruppe.
+
+Bei gleichem Einschlag bleibt ein kleiner Abstand (Stand 3: 63 gegen 55), der aus sich aufhebenden Posten besteht
+(Test `betriebsebene.test.js`, Zerlegung in €/ha, Summe = Abstand):
+
+| Posten | Stand 3, Thüringer Mischung | Baumarten wie TBN gemischt | Ursache |
+|---|---|---|---|
+| Sortimente (Modell-Stammholzanteil 64,5 % statt 32,9 %, zu Modellpreisen) | +53 | +55 | Sortierung und Hiebsmix: zu viel Stammholz |
+| Preis/Rest (Modell mit TBN-Stammholzanteil gegen 66,8 €/m³) | 0 | −5 | Preise je Sortiment treffen das Niveau |
+| Erntekosten (21,9 €/Fm gegen 71 €/ha ÷ 4,9 = 14,5 €/m³) | −36 | −39 | Modell teurer; TBN-Wert je m³ durch Selbstwerbung gedrückt |
+| übriger Aufwand (210 gegen 255 €/ha) | +45 | +45 | Fixkosten: kein eigenes Personal, keine Verwaltung |
+| sonstige Erträge (Jagd, Nebennutzungen; im Modell 0) | −54 | −54 | nicht modelliert |
+| Summe = Abstand | +8 | +3 | |
+
+Die Übereinstimmung des Reinertrags ist damit kein Beleg für die Posten: Der Holzerlös je Fm liegt 16 % über dem
+TBN-Wert und bleibt bekannte Abweichung, ebenso der Stammholzanteil.
+
+**Sortierung.** Bei gleichem BHD liegt das Modell bei Fichte in der Sortentafel-Hülle, bei Kiefer und Lärche um
+20–25 cm 22–36 Punkte darüber (Sortentafel-Prüfung). Im Hiebsmix der Prüfbetriebe (je halb Durchforstung und
+Endnutzung, Testannahme) sortiert das Modell 80 % (Fichte), 77 % (Kiefer), 39 % (Buche) und 39 % (Eiche) Stammholz,
+die Einschlagsstatistik 2024/2025 bundesweit 69 / 55 / 25 / 38 %, die TBN-Kieferbetriebe 29,5 %. Welcher Teil davon
+an der Aushaltung und welcher an den angenommenen Hiebsdurchmessern liegt, lässt sich ohne belegte
+Durchmesserverteilung der Einschläge nicht trennen. Fehlende Teile der Sortierung bis Stand 2: Industrieholz und
+X-Holz waren vorhanden, nicht verwertetes Derbholz fehlte (jetzt ergänzt, siehe 2.); Rinde und Übermaß sind
+Ernteverlust; Kalamitätsabschläge kommen nur auf Verlangen (`marktzustand`) und sind im Normaljahr 0.
+
+**Preise.** Das Modul nimmt keine Leitsortimente, sondern Preise je Güte und Stärkegruppe mit den Güteanteilen der
+Verkaufsmengen. Der Preisstand 2022–2024 liegt nahe am Preisstand 2024 (Erzeugerpreisindex 2024 ÷ Mittel 2022–2024:
+Fichte B 0,989, Kiefer B 0,989, Buche B 0,993, Eiche B 0,995; Prüfbetrieb mit `marktzustand: { jahr: 2024 }`
+177,6 statt 176,7 €/ha). Bewertet man den Modellhiebsmix mit dem Stammholzanteil der TBN-Gruppe, trifft der
+Preis den TBN-Erlös (Posten Preis/Rest 0 bzw. −5 €/ha). Der Preis ist also nicht die Ursache, der Sortimentsanteil schon.
+
+**Erntekosten.** Das Modell ist teurer als das Testbetriebsnetz (21,9 gegen 14,5 €/m³), aber billiger als der
+Thüringer Staatswald (18,45 gegen 27,68 €/Fm im Plausibilitäts-Hiebsmix). Beide Vergleichswerte sind verzerrt
+(Selbstwerbung im TBN-Einschlag ohne Ernteaufwand; Seilkran- und Schadholzanteil im Staatswald). Ohne einen
+Vergleichswert gleicher Abgrenzung wurde an den Erntekosten nichts geändert.
+
+**Fixkosten.** Fixkosten des 250-ha-Betriebs im Modell 49,7 €/ha (Grundsteuer 5,72, Berufsgenossenschaft 23,85,
+Betreuung 17,50, FBG 1,50, Haftpflicht 0,89, PEFC 0,22), Vermarktung 19, übrige Aufwände (Ersatzwerte
+Kleinprivatwald Bayern) 141 €/ha; zusammen 210 gegen 255 €/ha im TBN (gemischt, Aufwand ohne Holzernte). Das TBN
+weist für gemischte Betriebe 17,2 % des Unternehmensaufwands als Gehälter und 14,8 % als Löhne aus; ein
+Forstbetrieb ab 200 ha mit eigenem Personal hat diese Kosten, der Prüfbetrieb mit Betreuung durch die
+Landesforstanstalt nicht. Wie hoch sie in Euro je ha sind, sagt die Quelle nicht (Bezugsgröße „Unternehmensaufwand“
+nicht erläutert). Außerdem enthält der Reinertrag I des TBN die nicht bezahlte Betreuung als kalkulatorischen
+Aufwand; das Modell rechnet den tatsächlich gezahlten, verbilligten Kostenbeitrag. Nicht ergänzt, weil kein Wert
+belegt ist; als Grund für den Posten „übriger Aufwand“ dokumentiert.
+
+**Erntekostenfreier Erlös gegen DB I Thüringen (67,3 gegen 30,44–44,20).** Zerlegung gegen 2024 (36,46): Erlös
+85,76 gegen 64,14 (+21,62), Erntekosten 18,45 gegen 27,68 (+9,23). Davon (Rechnung mit dem Modell):
+Hiebsmix gleiche Stammzahl statt gleicher Menge (Starkholz der Endnutzung überwiegt) −11,5 €/Fm (55,8);
+Stammholzanteil der Einschlagsstatistik statt Modellsortierung −4,5 €/Fm (51,3); Rest +14,8 €/Fm, davon Erlös
++9,1 (Preise Sachsen-Anhalt 2022–2024 gegen Staatswald Thüringen 2024; gegen das Thüringer Mittel 2022–2024 von
+69,0 €/Fm nur +4,3) und Erntekosten +5,7 (Staatswald teurer). Der Plausibilitäts-Hiebsmix ist eine Testannahme; er
+bleibt unverändert, die Abweichung bleibt bekannt.
+
+### 2. Nicht verwertetes Derbholz
+
+Die amtliche Einschlagsstatistik (Destatis, Stand April 2026) weist nicht verwertetes Holz aus: Fichte-Gruppe 4,4 /
+3,9 %, Kiefer/Lärche 3,0 / 2,7 %, Buche-Gruppe 9,8 / 9,5 %, Eiche 9,7 / 8,8 % des Einschlags (2024 / 2025). Bezogen
+auf den Einschlag ohne Stammholz: 12,2 / 6,0 / 12,5 / 14,1 % (Mittel beider Jahre, `wm-destatis-nvd-anteil-raumholz-*`).
+Umsetzung (`sa-nicht-verwertetes-derbholz`): Dieser Anteil des Raumholzes eines Baums wird nicht verkauft und zählt
+zum Ernteverlust (`verlust.nvd`); Stammholz bleibt unverändert. Ein erster Ansatz (Anteil am ganzen Baum, vom
+Raumholz abgezogen) ließ bei starken Nadelbäumen fast kein Raumholz übrig (Kiefer 60 cm 99,9 % Stammholz gegen
+Tafel 93) und wurde verworfen.
+
+Wirkung: Der Erlös je verkauftem Fm steigt (weniger billiges Raumholz), der Erlös je ha bei gleichem Derbholz sinkt.
+Bei festem Verkaufsvolumen, wie in den Prüfbetrieben, steigt der Reinertrag leicht (Stand-2-Aufbau 177 → 182 €/ha);
+die Überschätzung wird dadurch nicht kleiner. Die Sortentafel-Prüfung reagiert, weil sie Stammholz am Verkauf misst:
+Buche 60 cm und Eiche 40/50 cm liegen jetzt in der Hülle, Eiche-Erlös im Soll (0,90). Ob die Tafelspalten X und R
+nicht verwertetes Holz meinen, sagt die Quelle nicht; die Verbesserung bei Eiche ist deshalb teilweise eine Frage
+der Bezugsgröße, nicht der Aushaltung.
+
+### 3. Recherche
+
+- Gefunden und genutzt: Testbetriebsnetz Forst 2024 mit Übersichten nach Größe und führender Baumart (Einschlag,
+  Stammholzanteil, Erlös, Aufwand, Holzernte, Ertrag, Reinerträge; `wm-tbn-pw-*`); Destatis-Tabelle zum Einschlag nach
+  Holzsorten (`wm-destatis-*`).
+- Gesucht, nicht frei gefunden: Sortentafeln nach BHD für Kiefer, Lärche, Eiche, Buche über die vorhandene sächsische
+  Tafel hinaus (die Kieferntafel der NW-FVA war unter der bekannten Adresse nicht abrufbar); Thüringer
+  Sortimentspreise (die Geschäftsberichte nennen nur Durchschnittserlöse); eine aktuelle deutsche Harvester- und
+  Forwarder-Kostentabelle nach Stückvolumen (nur die LWF-Tafel von 2012 und die FVA-Bewertungsmatrix mit
+  Einzelwerten aus Studien 2004–2023).
+
+### 4. Was nicht funktioniert hat
+
+- Der Holzerlös je Fm bleibt 7–16 % über dem Testbetriebsnetz, weil Modell und Hiebsmix zu viel Stammholz liefern.
+  Eine Korrektur der Aushaltung für Kiefer und Lärche (Güte, Krümmung, Ästigkeit) bräuchte belegte Anteile
+  stammholztauglicher Abschnitte je Stärkeklasse; die gibt es in den frei zugänglichen Quellen nicht. An die
+  Sortentafel oder die Statistik anzupassen hätte die Prüfung entwertet.
+- 500–1.000 ha: Modell 122 gegen 51 €/ha. Erlös je Fm (+50 €/ha Preis/Rest bei TBN-Stammholzanteil) und
+  übriger Aufwand (+37) tragen den Abstand; die TBN-Gruppe hat den niedrigsten Erlös (65,3 €/m³) und hohen
+  Personalaufwand.
+- 200–500 ha: Der Posten „sonstige Erträge“ wird positiv (+41 €/ha), d. h. Verkaufserlös o. SW × Einschlag ist dort
+  größer als der Ertrag ohne Förderung. Ein Teil des Einschlags wird offenbar über Selbstwerbung billiger verkauft;
+  die Zerlegung ist für diese Gruppe nur grob.
+- Kiefer: erntekostenfreier Erlös 5,9 €/m³ unter dem TBN (Toleranz 6,1), weil die Harvesterkosten im schwachen
+  Holz hoch sind (24,5 €/Fm).
+
+## Stand 2 (20.12.2026, unverändert)
 
 `node --test simulation/wirtschaft/test/`: 35 Prüfungen, 35 bestanden, keine übersprungen (Kern ladbar).
 Neu: Aushaltung mit Mindestzopf, Güte je Stärkegruppe und nach Mängeln, Schadholz und Marktzustand, Erntekosten auf

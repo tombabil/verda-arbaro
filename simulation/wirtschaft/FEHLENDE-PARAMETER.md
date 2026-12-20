@@ -1,6 +1,6 @@
 # Fehlende Parameter des Wirtschaftsmoduls
 
-Stand: 19.12.2026 (Stand 2). Das Modul holt jede Zahl über ihre Kennung: zuerst aus dem Parametersatz
+Stand: 20.12.2026 (Stand 3). Das Modul holt jede Zahl über ihre Kennung: zuerst aus dem Parametersatz
 `simulation/parameter/thueringen.json`, sonst aus den Kennzahlen der Wissensbasis, Spielannahmen nur aus
 `annahmen.json`. Welche Kennung woher kam, steht nach jedem Lauf in `zahlen.protokoll` bzw. im Feld
 `verwendeteZahlen` des Jahresabschlusses.
@@ -14,6 +14,7 @@ vorgeschlagen (Block in Klammern):
 |---|---|---|
 | `wm-holzverkauf-st-{fichte, kiefer, douglasie, laerche, buche, eiche, esche, birke}` (auch ahorn, hainbuche, roterle, pappel vorhanden) | Preise je Güte und Stärkegruppe, Güteanteile, Energieholzanteil | 5_ernte_erloes (als Tabellenparameter) |
 | `wm-avzb-rindenabzug`, `wm-avzb-laengenuebermass`, `avzb-raumuebermass` | Rindenabzug, Übermaß (Ernteverlust) | 5_ernte_erloes |
+| `wm-destatis-nvd-anteil-raumholz-{fichte, kiefer, buche, eiche}` (Stand 3) | nicht verwertetes Derbholz (Ernteverlust) | 5_ernte_erloes |
 | `rvr-staerkeklasse-{1b, 2a, 3a, 3b, 5, 7}` | Stärkeklassengrenzen (1a, 2b, 4, 6 sind schon im Satz) | 5_ernte_erloes |
 | `ebm-sharma-kronenansatz-buche` | Kronenansatz, Ende des Laubholz-Stammholzes | Einzelbaummodell / Kern |
 | `wm-hf-gesamtkosten-sv-{0-13, 0-31, 0-47, 0-77, 1-2}`, `ve-hf-unternehmerzuschlag` | Harvesterkosten nach Stückmasse | 5_ernte_erloes |

@@ -46,3 +46,17 @@ export function pruefbestand(art, dm, stammzahl = 100) {
   }
   return baeume;
 }
+
+/**
+ * Bekannte Abweichung (wie simulation/kern/test/hilfen.js): Der Wert liegt außerhalb des Solls und innerhalb des
+ * dokumentierten Bands. Liegt er im Soll, schlägt die Prüfung an (Abweichung behoben, Eintrag streichen); liegt er
+ * außerhalb des Bands, ebenfalls (Prüfbericht nachführen).
+ */
+export function bekannteAbweichung(x, soll, dokumentiert, text) {
+  if (x >= soll[0] && x <= soll[1]) {
+    throw new Error(`${text}: ${x.toFixed(3)} liegt jetzt im Sollbereich [${soll[0]}, ${soll[1]}] – bekannte Abweichung im Prüfbericht aufheben`);
+  }
+  if (!(x >= dokumentiert[0] && x <= dokumentiert[1])) {
+    throw new Error(`${text}: ${x.toFixed(3)} außerhalb der dokumentierten Abweichung [${dokumentiert[0]}, ${dokumentiert[1]}] (Soll [${soll[0]}, ${soll[1]}])`);
+  }
+}

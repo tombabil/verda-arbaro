@@ -81,12 +81,16 @@ Näherung, kein BDAT (siehe `LIZENZEN-DRITTER.md`).
    `wm-holzverkauf-st-*`). Danach Mängel: Schadursache des Baums (`sa-schadholz-guete`: Käfer je Stadium höchstens
    B/C/D, Dürre, Brand, Eschentriebsterben D, Bruch eine Klasse tiefer), Rotkern bei Buche ab Klasse 7
    (`sa-buche-rotkern-starkholz`). Rotfaule Bäume: das Erdstück (`sa-rotfaeule-erdstueck`) wird Industrieholz.
-5. Rest bis 7 cm: Industrie- und Energieholz im Verhältnis ihrer Mengenanteile (`sa-energieholzanteil-verkaufsmengen`).
+5. Rest bis 7 cm: Raumholz. Davon bleibt nicht verwertetes Derbholz (NVD) im Bestand (Stand 3,
+   `sa-nicht-verwertetes-derbholz`): 12,2 % (Fichte, Tanne, Douglasie), 6,0 % (Kiefer, Lärche), 12,5 % (Buche, ALH,
+   ALN), 14,1 % (Eiche) des Raumholzes o. R. nach der amtlichen Einschlagsstatistik 2024/2025
+   (`wm-destatis-nvd-anteil-raumholz-*`). Der Rest wird Industrie- und Energieholz im Verhältnis ihrer Mengenanteile
+   (`sa-energieholzanteil-verkaufsmengen`).
 6. Übermaß: Stammholz 1 % (`wm-avzb-laengenuebermass`), Industrie-/Energieholz 4 % (`avzb-raumuebermass`).
 
-Volumenerhaltung: Stock + Rinde + Übermaß + Stammholz + Industrieholz + Energieholz = Derbholzvolumen des Kerns
-(geprüft auf 10⁻⁹). „X-Holz“ im Sinne der Sortentafeln ist der nicht verwertbare Anteil; im Modell sind das
-Stock, Rinde und Übermaß.
+Volumenerhaltung: Stock + Rinde + Übermaß + NVD + Stammholz + Industrieholz + Energieholz = Derbholzvolumen des
+Kerns (geprüft auf 10⁻⁹). „X-Holz“ im Sinne der Sortentafeln ist der nicht verwertbare Anteil; im Modell sind das
+Stock, Rinde, Übermaß und NVD (`mengen.nvd`, Teil von `mengen.verlust`).
 
 **Stellvertreter.** `hiebAuswerten` bündelt die entnommenen Bäume vor der Sortierung je Art, Schadmerkmal,
 1-cm-BHD- und 1-m-Höhenklasse (`sa-stellvertreter-hieb`); Derbholz bleibt exakt erhalten, Erlös und Stammholz
@@ -192,13 +196,15 @@ Eigene neue Kennzahlen des Moduls liegen in `wissen/zahlen/wirtschaftsmodul.json
 | `wm-mindestzopf-*` | Mindestzopf in Aushaltungsvorgaben (Praxisspanne) | Merkblatt FBG 2020, Sägewerk 2020 |
 | `wm-rotfaeule-*`, `wm-buche-rotkernfrei-grosskronig` | Rotfäule-Schwellen (steuerlich), rotkernfreier Anteil starker Buchen | Merkblatt Finanzverwaltung BW 2025, FVA 2002 |
 | `wm-frl-th-*` | Fristen, Höchstflächen, Bagatellgrenzen, Sondersätze | Thüringer Förderrichtlinie vom 29.07.2025 |
+| `wm-destatis-nvd-anteil-raumholz-*`, `wm-destatis-stammholzanteil-*` (Stand 3) | nicht verwertetes Holz am Raumholz (im Modell), Stammholzanteil am verwerteten Einschlag (nur Prüfung); eigene Rechnung, Mittel 2024/2025 | Destatis, Holzeinschlag nach Holzsorten |
+| `wm-tbn-pw-*` (Stand 3) | Testbetriebsnetz Forst 2024, Privatwald: Einschlag, Stammholzanteil, Erlös, Aufwand, Holzernte, Ertrag, Reinerträge je Größenklasse und führender Baumart, Baumartenanteile (nur Prüfung) | BMLEH, Buchführungsergebnisse der Testbetriebe Forst 2024 |
 
 Welche genutzten Kennzahlen noch nicht im Parametersatz stehen, listet `FEHLENDE-PARAMETER.md`.
 
 ## Spielannahmen
 
 Alle in `annahmen.json`, jede mit Begründung: Spannenmitte, Stockhöhe, Abschnittslänge, Mindestlänge,
-Mindestzopf, Stammholz-Mindestklasse je Art, Güteanteile je Stärkegruppe, Gütewirkung von Schadholz, rotfaules
+Mindestzopf, Stammholz-Mindestklasse je Art, nicht verwertetes Derbholz (Stand 3), Güteanteile je Stärkegruppe, Gütewirkung von Schadholz, rotfaules
 Erdstück, Rotkern starker Buchen, Indexsorten und Kalamitätsjahr für den Marktzustand, Harvester-Preisanpassung,
 Geltungsbereich der Harvestertafel, Zuschläge Hang und Rückeentfernung, Stellvertreter-Bündelung, Laub-Stammholz bis Kronenansatz, Kronenansatz-Standardkontext, Güteanteile und
 Energieholzanteil aus Verkaufsmengen, Artenzuordnung, Verfahrenswahl, Schwachholzgrenze motormanuell, Stückmasse
@@ -215,6 +221,12 @@ vereinfachter Abtriebswert.
   kann stärker sein. Ohne Angabe von außen gibt es keinen Marktabschlag.
 - Aushaltung: ein Mindestzopf je Art, keine Langholzaushaltung, keine Längenoptimierung nach Preis.
   Kiefer und Lärche um 20–25 cm liefern mehr Stammholz als die Sortentafeln von 1989; Eiche deutlich weniger.
+- Sortimentsanteile (Stand 3, PRUEFBERICHT.md): Im Hiebsmix der Prüfbetriebe liefert das Modell mehr Stammholz als
+  Testbetriebsnetz und Einschlagsstatistik (Fichte 80 gegen 69 %, Kiefer 77 gegen 55 %, Buche 39 gegen 25 %); der
+  Holzerlös je Fm liegt deshalb 7–16 % über dem Testbetriebsnetz. Der Reinertrag trifft das Testbetriebsnetz nur, weil
+  zugleich die Erntekosten höher, die übrigen Aufwände niedriger und sonstige Erträge (Jagd, Nebennutzungen) nicht
+  modelliert sind. Wer Reinerträge vergleicht, muss den Einschlag der Vergleichsgruppe ansetzen.
+- Fixkosten ohne eigenes Personal und Verwaltung eines größeren Betriebs; Betreuung zum verbilligten Kostenbeitrag.
 - Preise aus Sachsen-Anhalt, nicht Thüringen; Harvesterkosten auf heute angepasst über einen österreichischen
   Stundensatz; Pflanzkosten aus sächsischen Förderbeträgen.
 - Erntekosten: Rückeentfernung mit unbelegtem Zuschlag; Sortimentszahl und Bestandesdichte gehen nicht ein;

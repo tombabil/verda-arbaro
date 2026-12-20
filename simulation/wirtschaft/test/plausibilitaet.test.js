@@ -31,7 +31,7 @@ function hiebsmix(art) {
   };
 }
 
-// Bekannte Abweichungen (Stand 2, PRUEFBERICHT.md): dokumentierter Wert und erlaubte Änderung.
+// Bekannte Abweichungen (Stand 3, PRUEFBERICHT.md): dokumentierter Wert und erlaubte Änderung.
 function bekannt(t, name, ist, dokumentiert, aenderung) {
   t.diagnostic(`bekannte Abweichung ${name}: ist ${ist.toFixed(2)}, dokumentiert ${dokumentiert}`);
   assert.ok(Math.abs(ist - dokumentiert) <= aenderung, `${name}: ${ist.toFixed(2)} weicht vom dokumentierten Stand ${dokumentiert} um mehr als ${aenderung} ab – Prüfbericht nachführen`);
@@ -55,10 +55,11 @@ function stammholzanteil(zahlen, art, dm) {
 // Laubholz endet am Kronenansatz (kein Zopf); dort gilt die Hülle Modell ± 10 Punkte (Streuung des Kronenansatzmodells).
 const SORTENTAFEL_BEKANNT = {
   // art: { dm: dokumentierter Stammholzanteil des Modells (Standardzopf), wenn die Tafel außerhalb der Hülle liegt }
-  kiefer: { 20: 58, 25: 79 },
-  laerche: { 20: 50, 25: 75 },
-  buche: { 25: 6, 60: 66 },
-  eiche: { 20: 0, 25: 2, 30: 19, 34: 36, 40: 52, 50: 56 },
+  // Stand 3 (mit nicht verwertetem Derbholz): Buche 60 cm und Eiche 40/50 cm liegen jetzt in der Hülle.
+  kiefer: { 20: 59, 25: 80 },
+  laerche: { 20: 51, 25: 76 },
+  buche: { 25: 7 },
+  eiche: { 20: 0, 25: 3, 30: 21, 34: 40 },
 };
 
 test('Stammholzanteil gegen Bestandessortentafeln (Soll: Tafel in der Hülle der Praxis-Zöpfe 13–18 cm o. R. ± 5 Punkte; Laubholz ± 10)', opt, (t) => {
@@ -124,7 +125,7 @@ function tafelerloes(art, hiebe) {
   return summe / menge;
 }
 
-const ERLOES_BEKANNT = { eiche: 0.87 };
+const ERLOES_BEKANNT = {}; // Stand 3: Eiche 0,90 (vorher 0,87) liegt im Soll
 
 test('Erlös je Fm gegen Tafelerlös (Sortentafel × Preise Sachsen-Anhalt 2022–2024; Soll: ±10 %)', opt, (t) => {
   for (const art of Object.keys(HIEBE)) {
@@ -157,8 +158,21 @@ test('Erntekostenfreier Erlös (Mischung Thüringen) gegen DB I Thüringer Staat
   const lo = Math.min(...werte);
   const hi = Math.max(...werte);
   t.diagnostic(`Mischung: ${ist.toFixed(2)} €/Fm; DB I Normaljahre ${lo}–${hi} €/Fm`);
+  // Zerlegung gegen 2024 (Stand 3): Erlös- und Kostenteil getrennt
+  let erl = 0;
+  let ko = 0;
+  for (const art of Object.keys(HIEBE)) {
+    const m = hiebsmix(art);
+    erl += z.wert(anteil[art]) * m.erloes;
+    ko += z.wert(anteil[art]) * m.kosten;
+  }
+  erl /= gewicht;
+  ko /= gewicht;
+  const e24 = z.wert('th-holzerloes-staatswald-2024');
+  const k24 = z.wert('th-erntekosten-staatswald-2024');
+  t.diagnostic(`gegen 2024: Erlös ${erl.toFixed(2)} − ${e24} = ${(erl - e24).toFixed(2)}, Erntekosten ${k24} − ${ko.toFixed(2)} = ${(k24 - ko).toFixed(2)}, zusammen ${(ist - z.wert('th-db1-staatswald-2024')).toFixed(2)} €/Fm`);
   if (ist >= lo && ist <= hi) assert.fail('jetzt im Soll – bekannte Abweichung streichen');
-  bekannt(t, 'erntekostenfreier Erlös Mischung', ist, 66.5, 5);
+  bekannt(t, 'erntekostenfreier Erlös Mischung', ist, 67.3, 5);
 });
 
 test('Erntemaß gegen Vorratsmaß (Soll: Efm/Vfm 0,8 ± 0,1)', opt, (t) => {

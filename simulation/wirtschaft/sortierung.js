@@ -8,6 +8,7 @@
 //                   +  Stammholz o. R.  (Abschnitte, Güte A–D, Stärkeklasse nach Mittendurchmesser o. R.)
 //                   +  Industrieholz o. R. + Energieholz o. R.
 //                   +  Übermaß (Längenübermaß Stammholz, Raumübermaß Industrie-/Energieholz)
+//                   +  nicht verwertetes Derbholz o. R. (bleibt im Bestand, Stand 3)
 //
 // Verkauft und bezahlt werden Stamm-, Industrie- und Energieholz nach Abzug des Übermaßes; Stock, Rinde
 // und Übermaß bilden den Ernteverlust („X-Holz“ im weiteren Sinn). Die Summe aller Teile ist gleich dem
@@ -23,6 +24,10 @@
 //     Rotfäule (rotfaules Erdstück wird Industrieholz), Rotkern starker Buchen.
 //   - Merkmal `geschaelt` ändert die Sortierung nicht: Den Wertverlust geschälter Bäume setzt das
 //     Betriebsmodul als Preisfaktor an (sa-schaele-erloes dort); doppelt gezählt würde sonst.
+//
+// Stand 3: Nicht verwertetes Derbholz (NVD) nach der amtlichen Einschlagsstatistik bleibt im Bestand
+// (sa-nicht-verwertetes-derbholz, wm-destatis-nvd-anteil-raumholz-*): ein fester Anteil des Holzes oberhalb
+// des Stammholzes (Industrie-/Energieholz) wird nicht verkauft und zählt zum Ernteverlust.
 
 import { passeSchaftform, volumenOhneRinde } from './schaftform.js';
 
@@ -177,6 +182,13 @@ export function energieholzanteil(zahlen, art) {
   return a.energieholz / (a.industrieholz + a.energieholz);
 }
 
+/** Anteil nicht verwerteten Derbholzes am Derbholz o. R. oberhalb des Stammholzes (sa-nicht-verwertetes-derbholz). */
+export function nvdAnteil(zahlen, art) {
+  const gruppe = zahlen.eintrag('sa-nicht-verwertetes-derbholz').wert[art];
+  if (!gruppe) throw new Error(`Wirtschaftsmodul: Baumart „${art}“ ist in sa-nicht-verwertetes-derbholz keiner Holzartengruppe zugeordnet.`);
+  return zahlen.wert(`wm-destatis-nvd-anteil-raumholz-${gruppe}`) / 100;
+}
+
 /** Kronenansatzhöhe nach Sharma u. a. (2017), Koeffizienten aus ebm-sharma-kronenansatz-*. */
 export function kronenansatz(zahlen, art, bhd, hoehe, kontext = {}) {
   const id = artInfo(zahlen, art).gruppe === 'laub' ? 'ebm-sharma-kronenansatz-buche' : 'ebm-sharma-kronenansatz-fichte';
@@ -276,6 +288,7 @@ export function sortiereBaum(baum, { zahlen, kontext = {}, anzahl = 1, schadursa
   const zopf = mindestzopf(zahlen, art);
   const wirkung = schadwirkung(zahlen, baum, { schadursache, kaeferstadium });
   const e = energieholzanteil(zahlen, art);
+  const aNvd = nvdAnteil(zahlen, art);
 
   let zoneOben = h7;
   let hKrone = null;
@@ -286,7 +299,7 @@ export function sortiereBaum(baum, { zahlen, kontext = {}, anzahl = 1, schadursa
   }
 
   const posten = [];
-  const verlust = { stock: schaft.volumen(0, hStock), rinde: 0, uebermass: 0 };
+  const verlust = { stock: schaft.volumen(0, hStock), rinde: 0, uebermass: 0, nvd: 0 };
   let industrie = 0; // Industrie-/Energieholz o. R. vor Übermaß
   const raumstueck = (h1, h2) => {
     if (h2 <= h1) return;
@@ -335,6 +348,12 @@ export function sortiereBaum(baum, { zahlen, kontext = {}, anzahl = 1, schadursa
   const hStamm = h;
   // Rest bis zur Derbholzgrenze: Industrie- und Energieholz
   raumstueck(h, h7);
+  // Nicht verwertetes Derbholz: fester Anteil des Holzes o. R. oberhalb des Stammholzes (Industrie-/Energieholz).
+  if (industrie > 0 && aNvd > 0) {
+    const nvd = aNvd * industrie;
+    verlust.nvd += nvd;
+    industrie -= nvd;
+  }
   if (industrie > 0) {
     verlust.uebermass += industrie * raumuebermass;
     const verkauf = industrie * (1 - raumuebermass);
@@ -360,7 +379,7 @@ export function sortiereBaum(baum, { zahlen, kontext = {}, anzahl = 1, schadursa
 /** Summen eines Sortierergebnisses (oder einer Liste davon). */
 export function summen(ergebnisse) {
   const liste = Array.isArray(ergebnisse) ? ergebnisse : [ergebnisse];
-  const s = { derbholz: 0, stammholz: 0, industrieholz: 0, energieholz: 0, verkauf: 0, stock: 0, rinde: 0, uebermass: 0, verlust: 0 };
+  const s = { derbholz: 0, stammholz: 0, industrieholz: 0, energieholz: 0, verkauf: 0, stock: 0, rinde: 0, uebermass: 0, nvd: 0, verlust: 0 };
   for (const e of liste) {
     s.derbholz += e.derbholz;
     for (const p of e.posten) {

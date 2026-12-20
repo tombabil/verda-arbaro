@@ -31,3 +31,7 @@ Tabellen aus Quellen mit Lizenz „unbekannt“ sind verdichtet:
 - Rindenabzüge der Thüringer Verkaufsbedingungen (`wm-avzb-rindenabzug`): vollständig, aber klein (5 Gruppen,
   15 Regeln mit 15 Abzugswerten). Das Modul nutzt alle fünf Gruppen und alle Stärkebereiche (Eichengruppe für
   Eiche, Edel-/Weichlaubholzgruppe für ALH und ALN); eine Kürzung ist daher weder nötig noch möglich.
+- Stand 3: Einschlag nach Holzsorten (Destatis, `wm-destatis-*`): keine Mengen, nur eigene Anteile (nicht verwertetes
+  Holz am Raumholz, Stammholz am verwerteten Einschlag) für vier Holzartengruppen, Mittel 2024/2025. Testbetriebsnetz
+  Forst 2024 (`wm-tbn-pw-*`): einzelne Kennwerte der Übersichten 6, 8 und 9 mit Fundstelle, nur soweit für die
+  Prüfungen gebraucht (keine Personalanteile, keine Vorjahresspalten außer dem Stammholzanteil in der Anmerkung).
