@@ -90,6 +90,10 @@ Eine JSON-Datei pro Themenblock (`wissen/zahlen/oekonomie.json`), Inhalt eine Li
 
 `wissen/nachrecherche.md` sammelt offene Fragen, unbelegte Aussagen und Widersprüche. Die Liste wird laufend abgearbeitet.
 
+## Beschaffungsliste
+
+`wissen/beschaffungsliste.md` nennt alle Werke, die gebraucht werden, aber noch nicht im Volltext vorliegen (Bezahlschranke, nur gedruckt, nicht veröffentlicht oder hinter einer Zugangsprüfung). Sie wird nach jeder Recherche fortgeschrieben; ausgewertete Werke werden gestrichen.
+
 ## Lizenz der Inhalte
 
 Die Wissensbasis steht unter CC BY-SA 4.0. Deshalb darf nichts hinein, was sich damit nicht verträgt: keine wörtlichen Übernahmen aus geschützten Werken über das Zitatrecht hinaus, kein Material mit Nicht-kommerziell- oder Keine-Bearbeitung-Klausel.
