@@ -1,0 +1,370 @@
+[
+ {
+  "id": "rs-sturm-topex-grenzdistanz",
+  "groesse": "Grenzdistanz des Horizontwinkels für den Topex im Lothar-Modell (beste von 1.000, 2.000, 3.000 m)",
+  "wert": 1000,
+  "einheit": "m",
+  "bezugsjahr": 1999,
+  "geltung": "Baden-Württemberg (BWI-2-Probepunkte, Sturm Lothar)",
+  "quelle": "schmidt-2009-sturmrisiko-lothar-inventur",
+  "fundstelle": "S. 77",
+  "status": "belegt",
+  "anmerkung": "Volltext gelesen. Ebenso bei Albrecht 2009, S. 35. Gilt für ein 25-m-Geländemodell."
+ },
+ {
+  "id": "rs-sturm-topex-raster",
+  "groesse": "Rasterweite des Geländemodells, auf dem der Topex im Lothar-Modell berechnet wurde",
+  "wert": 25,
+  "einheit": "m",
+  "bezugsjahr": 1999,
+  "geltung": "Baden-Württemberg",
+  "quelle": "schmidt-2009-sturmrisiko-lothar-inventur",
+  "fundstelle": "S. 76",
+  "status": "belegt",
+  "anmerkung": "Volltext gelesen. Ein 1-m-Geländemodell muss für vergleichbare Werte vergröbert oder über die Grenzdistanz gemittelt werden (eigene Folgerung)."
+ },
+ {
+  "id": "rs-sturm-lothar-hauptwindrichtung-bw",
+  "groesse": "Mittlere Hauptwindrichtung des Orkans Lothar in Baden-Württemberg, aus der besten Topex-Richtung geschätzt",
+  "wert": 255,
+  "einheit": "Grad (Azimut)",
+  "bezugsjahr": 1999,
+  "geltung": "Baden-Württemberg",
+  "quelle": "schmidt-2009-sturmrisiko-lothar-inventur",
+  "fundstelle": "S. 77",
+  "status": "belegt",
+  "anmerkung": "Volltext gelesen. Topex-Richtungen 250° und 260° reduzierten die Streuung am stärksten."
+ },
+ {
+  "id": "rs-sturm-topex-koeffizient-luv",
+  "groesse": "Logistisches Lothar-Modell: Koeffizient des Topex in Hauptwindrichtung (Summe der Horizontwinkel in 240° und 270°), je Grad Horizontwinkel",
+  "wert": -0.0622,
+  "einheit": "Logit je Grad",
+  "bezugsjahr": 1999,
+  "geltung": "Baden-Württemberg, Einzelbäume aller Baumarten",
+  "quelle": "schmidt-2009-sturmrisiko-lothar-inventur",
+  "fundstelle": "S. 79, Tab. 2",
+  "status": "belegt",
+  "anmerkung": "Volltext gelesen. Angegeben ist −0,00622 je Einheit Grad × 10; hier auf 1 Grad umgerechnet (eigene Umrechnung). Negativ: freie Sicht (kleiner Horizontwinkel) in Luv erhöht das Risiko. Gilt nur zusammen mit der räumlichen Glättung des Windfelds und den übrigen drei Topex-Größen; Lizenz der Quelle unbekannt, der übrige Koeffizientensatz wird nicht übernommen."
+ },
+ {
+  "id": "rs-sturm-topex-chancenverhaeltnis-10grad",
+  "groesse": "Chancenverhältnis für Sturmschaden je 10 Grad mehr Horizontüberhöhung in Hauptwindrichtung (Summe der Horizontwinkel in 240° und 270°, Lothar-Modell)",
+  "wert": 0.54,
+  "einheit": "Faktor",
+  "bezugsjahr": 1999,
+  "geltung": "Baden-Württemberg",
+  "quelle": "schmidt-2009-sturmrisiko-lothar-inventur",
+  "fundstelle": "S. 79, Tab. 2",
+  "status": "belegt",
+  "anmerkung": "Eigene Umrechnung exp(−0,622) aus rs-sturm-topex-koeffizient-luv. Umgekehrt: 10 Grad weniger Horizontschutz in Luv etwa ×1,86 auf die Chance. Nur innerhalb der Wertespanne der Daten gültig, die im Text nicht als Zahl angegeben ist."
+ },
+ {
+  "id": "rs-sturm-exponiertheit-west-ost",
+  "groesse": "Stärke des Einflusses der Exponiertheit nach Westen im Verhältnis zur Exponiertheit nach Osten (Lothar)",
+  "wert": 3,
+  "einheit": "Faktor",
+  "bezugsjahr": 1999,
+  "geltung": "Baden-Württemberg",
+  "quelle": "schmidt-2009-sturmrisiko-lothar-inventur",
+  "fundstelle": "S. 78, Abb. 1",
+  "status": "belegt",
+  "anmerkung": "Volltext gelesen; Angabe „ca. 3-fach“ in der Bildunterschrift, nach dem Betrag der Koeffizienten."
+ },
+ {
+  "id": "rs-sturm-lothar-modell-devianz",
+  "groesse": "Erklärte Devianz des Lothar-Einzelbaummodells (Baumart, BHD, Höhe, vier Topex-Größen, räumliche Glättung)",
+  "wert": 23.8,
+  "einheit": "Prozent",
+  "bezugsjahr": 1999,
+  "geltung": "Baden-Württemberg, n = 63.452 Bäume",
+  "quelle": "schmidt-2009-sturmrisiko-lothar-inventur",
+  "fundstelle": "S. 79, Tab. 2",
+  "status": "belegt",
+  "anmerkung": "Volltext gelesen; bereinigtes R² 0,212."
+ },
+ {
+  "id": "rs-sturm-bwi-modell-varianz-versuchsflaechen",
+  "groesse": "Auf Versuchsflächen erklärte Varianz des BWI-Lothar-Modells (Höhe, Durchmesser, Baumart, Topex, räumlicher Trend), ohne und mit waldbaulichen Größen",
+  "wert": 15,
+  "spanne": [
+   15,
+   20
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 1999,
+  "geltung": "Baden-Württemberg (Versuchsflächen)",
+  "quelle": "albrecht-2009-sturmschaden-versuchsflaechen",
+  "fundstelle": "S. 123",
+  "status": "belegt",
+  "anmerkung": "Volltext gelesen. Gelände und Wind sind also nur ein Teil der erklärbaren Streuung; mit zufälligen Flächeneffekten 73 %."
+ },
+ {
+  "id": "rs-sturm-topex-koeffizient-tanne",
+  "groesse": "Logistisches Modell Auftreten von Sturmschaden je Aufnahmeintervall, Tanne: Koeffizient des westgewichteten Topex",
+  "wert": -0.02,
+  "einheit": "Logit je Topex-Einheit",
+  "bezugsjahr": 2009,
+  "geltung": "Baden-Württemberg (Versuchsflächen)",
+  "quelle": "albrecht-2009-sturmschaden-versuchsflaechen",
+  "fundstelle": "S. 91, Tab. 9",
+  "status": "belegt",
+  "anmerkung": "Volltext gelesen. Höhere (geschütztere) Werte senken das Risiko. Bei Fichte wurde der Topex nicht ausgewählt. Topex: 1.000 m, 8 Richtungen, W ×3, NW und SW ×2 (S. 35)."
+ },
+ {
+  "id": "rs-sturm-topex-gewicht-west",
+  "groesse": "Gewicht der Westrichtung im Topex von Albrecht (Nordwest und Südwest je 2, übrige Richtungen 1)",
+  "wert": 3,
+  "einheit": "Faktor",
+  "bezugsjahr": 2009,
+  "geltung": "Baden-Württemberg",
+  "quelle": "albrecht-2009-sturmschaden-versuchsflaechen",
+  "fundstelle": "S. 35",
+  "status": "belegt",
+  "anmerkung": "Volltext gelesen. Begründet mit den Zugrichtungen der Winterstürme der letzten 200 Jahre aus W, NW und SW."
+ },
+ {
+  "id": "rs-sturm-staunaesse-chancenverhaeltnis-fichte",
+  "groesse": "Chancenverhältnis für das Auftreten von Sturmschaden je Aufnahmeintervall, Fichte, vernässende gegenüber nicht vernässenden Standorten",
+  "wert": 1.77,
+  "einheit": "Faktor",
+  "bezugsjahr": 2009,
+  "geltung": "Baden-Württemberg (Versuchsflächen)",
+  "quelle": "albrecht-2009-sturmschaden-versuchsflaechen",
+  "fundstelle": "S. 91, Tab. 9",
+  "status": "belegt",
+  "anmerkung": "Eigene Umrechnung exp(0,57) aus rn-sturm-logit-fichte-nicht-vernaesst. Vernässung: deutliche Staunässe oder starke Wechselfeuchte bis 70 cm (S. 36). Flachgründigkeit (bis 40 cm) wurde getestet, aber nicht ausgewählt."
+ },
+ {
+  "id": "rs-sturm-flaechig-douglasie-kalk-chancenverhaeltnis",
+  "groesse": "Chancenverhältnis für flächigen Sturmschaden bei Douglasie mit freiem Kalk im Oberboden (30 cm) gegenüber ohne",
+  "wert": 12,
+  "einheit": "Faktor",
+  "bezugsjahr": 2009,
+  "geltung": "Baden-Württemberg (Versuchsflächen)",
+  "quelle": "albrecht-2009-sturmschaden-versuchsflaechen",
+  "fundstelle": "S. 95, Tab. 11",
+  "status": "umstritten",
+  "anmerkung": "Eigene Umrechnung exp(2,494); p = 0,065, also nicht signifikant auf 5-%-Niveau, und sehr wenige flächige Schäden. Nur als Hinweis auf Kalkstandorte, nicht als Rechenwert."
+ },
+ {
+  "id": "rs-sturm-leewirbel-distanz",
+  "groesse": "Hauptwirkungsbereich von Verwirbelungen leeseitig eines Geländehindernisses",
+  "spanne": [
+   300,
+   600
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2009,
+  "geltung": "Mitteleuropa (Literaturangabe)",
+  "quelle": "albrecht-2009-sturmschaden-versuchsflaechen",
+  "fundstelle": "S. 19",
+  "status": "offen",
+  "anmerkung": "Nur Sekundärzitat (Hütte 1967, Müller 2002); Primärquellen nicht gelesen. Keine Effektgröße für den Schaden."
+ },
+ {
+  "id": "rs-windigkeit-dams-r2",
+  "groesse": "Bereinigtes R² des britischen Windigkeitsmodells aus Ort, Höhe, Topex und Sektor-Topex (DAMS); mit einfacher Exposition (SAMS) 0,587",
+  "wert": 0.603,
+  "einheit": "Anteil",
+  "bezugsjahr": 1993,
+  "geltung": "Großbritannien (1.173 Fahnenstandorte)",
+  "quelle": "quine-1993-windiness-scores",
+  "fundstelle": "S. 1",
+  "status": "belegt",
+  "anmerkung": "Gelesen per Texterkennung. Zielgröße ist die Zerreißrate von Fahnen, nicht Schaden; zeigt, wie viel Windigkeit Gelände allein erklärt."
+ },
+ {
+  "id": "rs-sturm-bayern-geworfene-baeume-anteil",
+  "groesse": "Anteil als geworfen erfasster Bäume in den Betriebsinventuren des bayerischen Staatswalds 1995–2006 (rund 33.000 von 730.000)",
+  "wert": 4.5,
+  "einheit": "Prozent",
+  "bezugsjahr": 2006,
+  "geltung": "Bayern ohne Alpen, Staatswald",
+  "quelle": "froehlich-2012-sturmwurfgefaehrdung-bayern",
+  "fundstelle": "S. 38",
+  "status": "belegt",
+  "anmerkung": "Eigene Rechnung aus den gerundeten Zahlen; über 10.000 von 68.156 Probepunkten mit Sturmschaden."
+ },
+ {
+  "id": "rs-sturm-bayern-gefaehrdung-niedrige-bestaende",
+  "groesse": "Modellierte Wurfgefährdung bei einem 20-jährigen Sturmereignis, auf die sie bei niedrigeren Beständen vielfach sinkt (außer in exponierten, verebneten Lagen mit hohen Böen und ungünstigem Boden)",
+  "wert": 25,
+  "einheit": "Prozent",
+  "bezugsjahr": 2012,
+  "geltung": "Bayern, Staatswald",
+  "quelle": "froehlich-2012-sturmwurfgefaehrdung-bayern",
+  "fundstelle": "S. 40",
+  "status": "belegt",
+  "anmerkung": "Volltext gelesen. Obergrenze „unter 25 %“; Vergleich 40 m gegen 30 m hohe Fichtenreinbestände."
+ },
+ {
+  "id": "rs-sturm-sachsen-fichtenvorrat-erhoehtes-risiko",
+  "groesse": "Anteil des sächsischen Fichtenvorrats mit erhöhtem Sturmrisiko vor Kyrill nach GIS-Index (davon sehr hoch: 3 %)",
+  "wert": 27,
+  "einheit": "Prozent",
+  "bezugsjahr": 2007,
+  "geltung": "Sachsen",
+  "quelle": "martens-2008-sturmrisiko-fichte-sachsen",
+  "fundstelle": "S. 4",
+  "status": "belegt",
+  "anmerkung": "Index aus Spitzenwind (Tiefland bis Kamm), Boden und Baumhöhe; auf Bestandesebene deutliche Fehleinschätzungen (S. 5)."
+ },
+ {
+  "id": "rs-schnee-hoehenlage-mitteleuropa",
+  "groesse": "Höhenlage mit den meisten Schneeschäden in Mitteleuropa",
+  "spanne": [
+   500,
+   900
+  ],
+  "einheit": "m ü. NN",
+  "bezugsjahr": 1985,
+  "geltung": "Mitteleuropa",
+  "quelle": "nykaenen-1997-schneeschaeden",
+  "fundstelle": "S. 200",
+  "status": "belegt",
+  "anmerkung": "Volltext gelesen; nach Rottmann 1985. Die FVA nennt für Schneebruch 350–900 m (schneebruch-eisanhang.md)."
+ },
+ {
+  "id": "rs-schnee-hoehe-obergrenze",
+  "groesse": "Höhe, oberhalb der Schneeschäden in Mitteleuropa unwahrscheinlich sind",
+  "wert": 1000,
+  "einheit": "m ü. NN",
+  "bezugsjahr": 1985,
+  "geltung": "Mitteleuropa",
+  "quelle": "nykaenen-1997-schneeschaeden",
+  "fundstelle": "S. 200",
+  "status": "belegt",
+  "anmerkung": "Volltext gelesen; nach Rottmann 1985. Für Thüringen ohne Bedeutung (höchste Lagen unter 1.000 m)."
+ },
+ {
+  "id": "rs-schnee-nordeuropa-hoehenschwelle",
+  "groesse": "Höhe, ab der das Schneeschadrisiko in Nordeuropa steigt (anfälligste Lagen über 150–200 m)",
+  "wert": 100,
+  "einheit": "m ü. NN",
+  "bezugsjahr": 1997,
+  "geltung": "Nordeuropa",
+  "quelle": "nykaenen-1997-schneeschaeden",
+  "fundstelle": "S. 200",
+  "status": "belegt",
+  "anmerkung": "Volltext gelesen. Zeigt, dass die Schwelle regional verschieden ist und nicht übertragen werden darf."
+ },
+ {
+  "id": "rs-duerre-fruehwelke-flaeche-2018",
+  "groesse": "Waldfläche mit Frühwelke (vorzeitige Verfärbung, Laubfall) im Sommer 2018",
+  "wert": 21500,
+  "spanne": [
+   18700,
+   24300
+  ],
+  "einheit": "km²",
+  "bezugsjahr": 2018,
+  "geltung": "Mitteleuropa (Sentinel-2)",
+  "quelle": "brun-2020-fruehwelke-2018",
+  "fundstelle": "Abstract",
+  "status": "belegt",
+  "anmerkung": "± 2.800 km²; Schwerpunkt Mittel- und Ostdeutschland, Tschechien."
+ },
+ {
+  "id": "rs-duerre-fruehwelke-hangneigung-walensee",
+  "groesse": "Hangneigung, in der die Frühwelke 2018 in der Region Walensee steil anstieg (großräumig nahm sie mit der Neigung ab)",
+  "spanne": [
+   30,
+   50
+  ],
+  "einheit": "Grad",
+  "bezugsjahr": 2018,
+  "geltung": "Schweiz, Region Walensee",
+  "quelle": "brun-2020-fruehwelke-2018",
+  "fundstelle": "Abschnitt 3.2, Abb. 4g",
+  "status": "belegt",
+  "anmerkung": "Über PubMed Central gelesen; Widerspruch zwischen regionaler und großräumiger Wirkung der Neigung."
+ },
+ {
+  "id": "rs-duerre-fruehwelke-kronenhoehe",
+  "groesse": "Kronenhöhe mit der höchsten Frühwelke-Wahrscheinlichkeit 2018 (regionale Modelle)",
+  "spanne": [
+   10,
+   25
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2018,
+  "geltung": "Schweiz, drei Regionen",
+  "quelle": "brun-2020-fruehwelke-2018",
+  "fundstelle": "Abschnitt 3.2, Abb. 4e",
+  "status": "belegt",
+  "anmerkung": "Unimodal; auf Schweizer Ebene schwach negativ."
+ },
+ {
+  "id": "rs-duerre-fruehwelke-devianz",
+  "groesse": "Erklärte Devianz der Frühwelke-Modelle 2018: Mitteleuropa 35 %, Schweiz 42 %, Regionen 26 bis über 50 %",
+  "wert": 35,
+  "spanne": [
+   26,
+   50
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2018,
+  "geltung": "Mitteleuropa, Schweiz",
+  "quelle": "brun-2020-fruehwelke-2018",
+  "fundstelle": "Abschnitt 3.2, Abb. 4",
+  "status": "belegt",
+  "anmerkung": "Großräumig dominieren Niederschlag und Temperatur, Gelände und Boden erst regional."
+ },
+ {
+  "id": "rs-buche-mortalitaet-2018-2021-fruehverfaerbt",
+  "groesse": "Kumulative Mortalität 2018–2021 von Buchen mit vorzeitiger Laubverfärbung 2018 (Vergleichsbuchen 1,3 %)",
+  "wert": 7.2,
+  "spanne": [
+   3.8,
+   10.3
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2021,
+  "geltung": "Nordschweiz (Basel, Schaffhausen, Zürich; 271–817 m)",
+  "quelle": "frei-2022-buchensterben-nordschweiz",
+  "fundstelle": "Abschnitt Tree mortality, Abb. 3",
+  "status": "belegt",
+  "anmerkung": "± 1,1 %; je Region 3,8 % (Zürich) bis 10,3 % (Schaffhausen). Gefällte Bäume (21,2 %) ausgeschlossen."
+ },
+ {
+  "id": "rs-buche-kronenabsterben-2020-fruehverfaerbt",
+  "groesse": "Mittleres Kronenabsterben 2020 bei Buchen mit vorzeitiger Laubverfärbung 2018 (Vergleichsbuchen Höchstwert 8,1 % im Jahr 2019)",
+  "wert": 29.2,
+  "spanne": [
+   22.3,
+   35.4
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2020,
+  "geltung": "Nordschweiz",
+  "quelle": "frei-2022-buchensterben-nordschweiz",
+  "fundstelle": "Abschnitt Crown dieback",
+  "status": "belegt",
+  "anmerkung": "Danach erste Erholung; je Region 22,3–35,4 %."
+ },
+ {
+  "id": "rs-kaefer-neubefall-distanz-95",
+  "groesse": "Distanz zum früheren Befall, innerhalb der 95 % der neuen Buchdrucker-Befallsherde entstehen",
+  "wert": 253,
+  "einheit": "m",
+  "bezugsjahr": 2011,
+  "geltung": "Nationalpark Bayerischer Wald",
+  "quelle": "seidl-2016-buchdrucker-treiber",
+  "fundstelle": "Abschnitt Landschaftsebene",
+  "status": "offen",
+  "anmerkung": "Nach Kautz et al. 2011, dort nicht selbst gelesen; Seidl et al. nutzen den Wert als Schwelle. Nationalpark ohne Bekämpfung."
+ },
+ {
+  "id": "rs-kaefer-tatra-befallsflaeche-anteil",
+  "groesse": "Anteil der Fichtenwaldfläche der Hohen Tatra, der 2005–2014 nach dem Sturm von 2004 vom Buchdrucker befallen wurde (8.945 von 28.532 ha)",
+  "wert": 31,
+  "einheit": "Prozent",
+  "bezugsjahr": 2014,
+  "geltung": "Hohe Tatra (700–1.700 m)",
+  "quelle": "mezei-2019-einstrahlung-buchdrucker",
+  "fundstelle": "Abschnitt 3",
+  "status": "belegt",
+  "anmerkung": "Eigene Rechnung; zeigt die Größenordnung nach einem Großsturm ohne flächige Aufarbeitung."
+ }
+]

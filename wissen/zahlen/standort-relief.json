@@ -1,0 +1,730 @@
+[
+  {
+    "id": "sr-sonnhang-azimut",
+    "groesse": "Expositionsbereich Sonnhang (OSO über S bis WNW)",
+    "spanne": [
+      112.5,
+      292.5
+    ],
+    "einheit": "Grad Azimut",
+    "bezugsjahr": 2007,
+    "geltung": "Niedersachsen, Bergland (Kartierregel)",
+    "quelle": "nfp-2007-schaetzrahmen-bergland",
+    "fundstelle": "S. 5, Wasserhaushaltszahlen 21–25",
+    "status": "belegt",
+    "anmerkung": "Schatthang entsprechend WNW über N bis OSO (292,5° bis 112,5°), S. 4. Grenzwinkel aus den Himmelsrichtungen OSO und WNW umgerechnet."
+  },
+  {
+    "id": "sr-ebene-max-neigung",
+    "groesse": "Höchste Neigung, bis zu der eine Lage als eben bzw. Plateau gilt",
+    "wert": 3,
+    "einheit": "Grad",
+    "bezugsjahr": 2007,
+    "geltung": "Niedersachsen, Bergland (Kartierregel)",
+    "quelle": "nfp-2007-schaetzrahmen-bergland",
+    "fundstelle": "S. 3, Wasserhaushaltszahlen 9–11",
+    "status": "belegt",
+    "anmerkung": "Im Schlüssel: bis 5 % (3°)."
+  },
+  {
+    "id": "sr-hang-stauwasser-schwelle",
+    "groesse": "Neigung, ab der Stauwasser-Standorte als Hangstandorte (Schatt- oder Sonnhang) statt als ebene Lage verschlüsselt werden",
+    "wert": 10,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Niedersachsen, Bergland (Kartierregel)",
+    "quelle": "nfp-2007-schaetzrahmen-bergland",
+    "fundstelle": "S. 3–5, Wasserhaushaltszahlen 12–15, 17, 21",
+    "status": "belegt",
+    "anmerkung": "10 % entspricht rund 5,7°."
+  },
+  {
+    "id": "sr-steilabsturz-neigung",
+    "groesse": "Neigung, ab der Steilabstürze (eigene Wasserhaushaltszahlen, nicht expositionsabhängig) ausgeschieden werden",
+    "wert": 45,
+    "einheit": "Grad",
+    "bezugsjahr": 2007,
+    "geltung": "Niedersachsen, Bergland (Kartierregel)",
+    "quelle": "nfp-2007-schaetzrahmen-bergland",
+    "fundstelle": "S. 5, Wasserhaushaltszahlen 28–29",
+    "status": "belegt"
+  },
+  {
+    "id": "sr-steilhang-h-neigung",
+    "groesse": "Neigung, ab der die Steilhanglage (Zusatz H) vergeben wird",
+    "wert": 25,
+    "einheit": "Grad",
+    "bezugsjahr": 2023,
+    "geltung": "Sachsen-Anhalt, ostdeutsches Standortserkundungsverfahren",
+    "quelle": "buresch-2023-standortserkundung-sachsen-anhalt",
+    "fundstelle": "S. 34",
+    "status": "belegt",
+    "anmerkung": "Schwellen für Sonn-/Schatthang (s, a) und Hanglage (h) nennt die Quelle nicht."
+  },
+  {
+    "id": "sr-hoehenstufe-sonnhang-kollin-obergrenze",
+    "groesse": "Obergrenze der kollinen Stufe an Sonnhängen",
+    "wert": 390,
+    "einheit": "m ü. NHN",
+    "bezugsjahr": 2015,
+    "geltung": "Niedersachsen/Schleswig-Holstein",
+    "quelle": "schmidt-2015-synopse-standortskartierung",
+    "fundstelle": "S. 22, Tab. 3 und Text",
+    "status": "belegt",
+    "anmerkung": "Die submontane Stufe beginnt an Nordhängen schon bei 230 m; Überlappung 160 m durch Exposition und Höhe."
+  },
+  {
+    "id": "sr-hoehenstufe-nordhang-submontan-untergrenze",
+    "groesse": "Untergrenze der submontanen Stufe an Nordhängen",
+    "wert": 230,
+    "einheit": "m ü. NHN",
+    "bezugsjahr": 2015,
+    "geltung": "Niedersachsen/Schleswig-Holstein",
+    "quelle": "schmidt-2015-synopse-standortskartierung",
+    "fundstelle": "S. 22, Tab. 3 und Text",
+    "status": "belegt"
+  },
+  {
+    "id": "sr-eiche-hoehengrenze-schatthang",
+    "groesse": "Höhengrenze für Eichenanbau an Schatthängen im Bergland",
+    "wert": 400,
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2019,
+    "geltung": "Niedersächsische Landesforsten (Planungsvorgabe)",
+    "quelle": "nlf-2019-klimaangepasste-baumartenwahl",
+    "fundstelle": "S. 17",
+    "status": "belegt",
+    "anmerkung": "An Sonnenhängen 450 m; Setzung der Arbeitsgruppe, keine Messung."
+  },
+  {
+    "id": "sr-eiche-hoehengrenze-sonnhang",
+    "groesse": "Höhengrenze für Eichenanbau an Sonnenhängen im Bergland",
+    "wert": 450,
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2019,
+    "geltung": "Niedersächsische Landesforsten (Planungsvorgabe)",
+    "quelle": "nlf-2019-klimaangepasste-baumartenwahl",
+    "fundstelle": "S. 17",
+    "status": "belegt"
+  },
+  {
+    "id": "sr-bwi-exposition-mindestneigung",
+    "groesse": "Neigung, bis zu der die BWI keine Exposition misst",
+    "wert": 3,
+    "einheit": "Grad",
+    "bezugsjahr": 2021,
+    "geltung": "Bundeswaldinventur 2022",
+    "quelle": "bmel-2021-aufnahmeanweisung-bwi2022",
+    "fundstelle": "Abschnitt 5.1.7.3, S. 43",
+    "status": "belegt",
+    "anmerkung": "Neigung und Exposition im Umkreis von 25 m gemessen."
+  },
+  {
+    "id": "sr-nfk-stufe-1",
+    "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 1 (nachhaltig frisch)",
+    "wert": 200,
+    "einheit": "mm",
+    "bezugsjahr": 2015,
+    "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
+    "quelle": "schmidt-2015-synopse-standortskartierung",
+    "fundstelle": "S. 25, Tab. 5",
+    "status": "belegt",
+    "anmerkung": "über diesem Wert Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
+  },
+  {
+    "id": "sr-nfk-stufe-2",
+    "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 2 (vorratsfrisch)",
+    "spanne": [
+      165,
+      200
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2015,
+    "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
+    "quelle": "schmidt-2015-synopse-standortskartierung",
+    "fundstelle": "S. 25, Tab. 5",
+    "status": "belegt",
+    "anmerkung": "Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
+  },
+  {
+    "id": "sr-nfk-stufe-3",
+    "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 3 (frisch)",
+    "spanne": [
+      130,
+      165
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2015,
+    "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
+    "quelle": "schmidt-2015-synopse-standortskartierung",
+    "fundstelle": "S. 25, Tab. 5",
+    "status": "belegt",
+    "anmerkung": "Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
+  },
+  {
+    "id": "sr-nfk-stufe-4",
+    "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 4 (mäßig frisch)",
+    "spanne": [
+      110,
+      130
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2015,
+    "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
+    "quelle": "schmidt-2015-synopse-standortskartierung",
+    "fundstelle": "S. 25, Tab. 5",
+    "status": "belegt",
+    "anmerkung": "Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
+  },
+  {
+    "id": "sr-nfk-stufe-5",
+    "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 5 (kaum frisch)",
+    "spanne": [
+      80,
+      110
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2015,
+    "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
+    "quelle": "schmidt-2015-synopse-standortskartierung",
+    "fundstelle": "S. 25, Tab. 5",
+    "status": "belegt",
+    "anmerkung": "Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
+  },
+  {
+    "id": "sr-nfk-stufe-6",
+    "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 6 (mäßig sommertrocken (Sachsen-Anhalt: Oberhänge, Kuppen))",
+    "spanne": [
+      70,
+      80
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2015,
+    "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
+    "quelle": "schmidt-2015-synopse-standortskartierung",
+    "fundstelle": "S. 25, Tab. 5",
+    "status": "belegt",
+    "anmerkung": "Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
+  },
+  {
+    "id": "sr-nfk-stufe-7",
+    "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 7 (mäßig sommertrocken bis trocken)",
+    "spanne": [
+      30,
+      70
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 2015,
+    "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
+    "quelle": "schmidt-2015-synopse-standortskartierung",
+    "fundstelle": "S. 25, Tab. 5",
+    "status": "belegt",
+    "anmerkung": "Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
+  },
+  {
+    "id": "sr-nfk-stufe-8",
+    "groesse": "Rahmenwert nutzbare Feldkapazität je 10 dm Boden für die synoptische Geländewasserhaushaltsstufe 8 (trocken)",
+    "wert": 30,
+    "einheit": "mm",
+    "bezugsjahr": 2015,
+    "geltung": "terrestrische Berglandstandorte Niedersachsen, Hessen, Sachsen-Anhalt",
+    "quelle": "schmidt-2015-synopse-standortskartierung",
+    "fundstelle": "S. 25, Tab. 5",
+    "status": "belegt",
+    "anmerkung": "unter diesem Wert Die nFK ist nur eine Teilgröße; durch die Geländelage kann ein Standort in einer anderen Stufe stehen (S. 26)."
+  },
+  {
+    "id": "sr-buche-ekl-ziemlich-frisch",
+    "groesse": "Buchen-Ertragsklasse als Weiser für „ziemlich frisch“ (Hessen, Stufe 13)",
+    "wert": 2.0,
+    "einheit": "Ertragsklasse",
+    "bezugsjahr": 2015,
+    "geltung": "Hessen, Bergland (Kartierweiser)",
+    "quelle": "schmidt-2015-synopse-standortskartierung",
+    "fundstelle": "S. 25, Tab. 5",
+    "status": "belegt",
+    "anmerkung": "„mäßig frisch“ (3): II,5; Oberhang mit 20–30 cm Decksediment: III (höchstens II,5). Weiser der Kartierpraxis, keine Messstatistik."
+  },
+  {
+    "id": "sr-buche-ekl-maessig-frisch",
+    "groesse": "Buchen-Ertragsklasse als Weiser für „mäßig frisch“ (Hessen, Stufe 3)",
+    "wert": 2.5,
+    "einheit": "Ertragsklasse",
+    "bezugsjahr": 2015,
+    "geltung": "Hessen, Bergland (Kartierweiser)",
+    "quelle": "schmidt-2015-synopse-standortskartierung",
+    "fundstelle": "S. 25, Tab. 5",
+    "status": "belegt"
+  },
+  {
+    "id": "sr-buche-ekl-oberhang",
+    "groesse": "Buchen-Ertragsklasse als Weiser für mäßig frische Oberhänge mit 20–30 cm Decksediment (Hessen)",
+    "wert": 3.0,
+    "spanne": [
+      2.5,
+      3.0
+    ],
+    "einheit": "Ertragsklasse",
+    "bezugsjahr": 2015,
+    "geltung": "Hessen, Bergland (Kartierweiser)",
+    "quelle": "schmidt-2015-synopse-standortskartierung",
+    "fundstelle": "S. 25, Tab. 5",
+    "status": "belegt"
+  },
+  {
+    "id": "sr-eiche-ekl-maessig-trocken",
+    "groesse": "Eichen-Ertragsklasse als Weiser für „mäßig trocken“ (Hessen, Stufe 4)",
+    "spanne": [
+      3.0,
+      3.5
+    ],
+    "einheit": "Ertragsklasse",
+    "bezugsjahr": 2015,
+    "geltung": "Hessen, Bergland (Kartierweiser)",
+    "quelle": "schmidt-2015-synopse-standortskartierung",
+    "fundstelle": "S. 25, Tab. 5",
+    "status": "belegt",
+    "anmerkung": "„trocken“ (9): Eichen-Ertragsklasse IV."
+  },
+  {
+    "id": "sr-eiche-ekl-trocken",
+    "groesse": "Eichen-Ertragsklasse als Weiser für „trocken“ (Hessen, Stufe 9)",
+    "wert": 4.0,
+    "einheit": "Ertragsklasse",
+    "bezugsjahr": 2015,
+    "geltung": "Hessen, Bergland (Kartierweiser)",
+    "quelle": "schmidt-2015-synopse-standortskartierung",
+    "fundstelle": "S. 25, Tab. 5",
+    "status": "belegt"
+  },
+  {
+    "id": "sr-strahlung-suedhang-28grad",
+    "groesse": "Strahlung in der Vegetationszeit auf einem Südhang mit 28° Neigung relativ zur Ebene",
+    "wert": 11,
+    "einheit": "%",
+    "bezugsjahr": 2003,
+    "geltung": "Bayerische Alpen, 47,5° N, Mai–Oktober 2003",
+    "quelle": "weis-goettlein-2009-wasserhaushalt-bergwald",
+    "fundstelle": "S. 26–27",
+    "status": "belegt",
+    "anmerkung": "Ost- und Westhänge bis +9 %, Nordhänge bis −21 %. Für Thüringen (51° N) sind die Nordhangwerte stärker negativ zu erwarten (Annahme, nicht gerechnet)."
+  },
+  {
+    "id": "sr-strahlung-osthang-westhang",
+    "groesse": "Strahlung in der Vegetationszeit auf Ost- bzw. Westhängen relativ zur Ebene (Höchstwert)",
+    "wert": 9,
+    "einheit": "%",
+    "bezugsjahr": 2003,
+    "geltung": "Bayerische Alpen, 47,5° N, Mai–Oktober 2003",
+    "quelle": "weis-goettlein-2009-wasserhaushalt-bergwald",
+    "fundstelle": "S. 26–27",
+    "status": "belegt"
+  },
+  {
+    "id": "sr-strahlung-nordhang",
+    "groesse": "Strahlung in der Vegetationszeit auf Nordhängen relativ zur Ebene (stärkste Minderung)",
+    "wert": -21,
+    "einheit": "%",
+    "bezugsjahr": 2003,
+    "geltung": "Bayerische Alpen, 47,5° N, Mai–Oktober 2003",
+    "quelle": "weis-goettlein-2009-wasserhaushalt-bergwald",
+    "fundstelle": "S. 26–27",
+    "status": "belegt"
+  },
+  {
+    "id": "sr-transpiration-sued-gegen-nord",
+    "groesse": "Mehrtranspiration sonniger Südhänge gegenüber schattigen Nordhängen ohne ausgleichende Rückkopplung",
+    "wert": 33,
+    "einheit": "%",
+    "bezugsjahr": 2009,
+    "geltung": "Bayerische Alpen (Abschätzung der Autoren)",
+    "quelle": "weis-goettlein-2009-wasserhaushalt-bergwald",
+    "fundstelle": "S. 27",
+    "status": "schaetzung",
+    "anmerkung": "„etwa ein Drittel“; Abschätzung aus der Strahlungsrechnung, keine Messung."
+  },
+  {
+    "id": "sr-nfk-rendzina-ah",
+    "groesse": "Nutzbare Feldkapazität des Ah-Horizonts einer typischen Rendzina",
+    "wert": 26,
+    "einheit": "Vol.-%",
+    "bezugsjahr": 2009,
+    "geltung": "Bayerische Alpen, Einzelbestimmung",
+    "quelle": "weis-goettlein-2009-wasserhaushalt-bergwald",
+    "fundstelle": "S. 26",
+    "status": "belegt",
+    "anmerkung": "Für 100 mm Wasservorrat sind danach rund 40 cm Ah-ähnliches Material nötig."
+  },
+  {
+    "id": "sr-nfk-schwelle-ohne-trockenstress",
+    "groesse": "Nutzbare Feldkapazität, ab der bei höchstens 20 regenfreien Tagen und 3–5 mm Transpiration je Tag kein Trockenstress auftritt",
+    "wert": 100,
+    "einheit": "mm",
+    "bezugsjahr": 2009,
+    "geltung": "Bayerische Alpen (Abschätzung)",
+    "quelle": "weis-goettlein-2009-wasserhaushalt-bergwald",
+    "fundstelle": "S. 26",
+    "status": "schaetzung"
+  },
+  {
+    "id": "sr-by-anteil-trockene-standorte-1961-1990",
+    "groesse": "Anteil mäßig trockener bis sehr trockener Standorte an der Waldfläche nach modelliertem Wasserhaushalt, 1961–1990",
+    "wert": 10,
+    "einheit": "%",
+    "bezugsjahr": 1990,
+    "geltung": "Bayern",
+    "quelle": "weis-2022-wasserversorgung-klimawandel",
+    "fundstelle": "S. 10",
+    "status": "belegt",
+    "anmerkung": "1991–2020: 19 %; auf 57 % der Waldfläche wurde die Klasse trockener."
+  },
+  {
+    "id": "sr-by-anteil-trockene-standorte-1991-2020",
+    "groesse": "Anteil mäßig trockener bis sehr trockener Standorte an der Waldfläche nach modelliertem Wasserhaushalt, 1991–2020",
+    "wert": 19,
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern",
+    "quelle": "weis-2022-wasserversorgung-klimawandel",
+    "fundstelle": "S. 10",
+    "status": "belegt"
+  },
+  {
+    "id": "sr-by-neigungsklasse-breite",
+    "groesse": "Klassenbreite der Hangneigung in der bayerischen Wasserhaushaltsmodellierung",
+    "wert": 5,
+    "einheit": "Grad",
+    "bezugsjahr": 2022,
+    "geltung": "Bayern",
+    "quelle": "weis-2022-wasserversorgung-klimawandel",
+    "fundstelle": "S. 9, Abb. 3",
+    "status": "belegt",
+    "anmerkung": "17 Klassen 0–85°; Exposition in 8 Klassen (N, NO, O, SO, S, SW, W, NW)."
+  },
+  {
+    "id": "sr-fichte-relief-bonitaet-verschiebung",
+    "groesse": "Verschiebung der Oberhöhenbonität der Fichte durch das Relief (Ober- gegen Unterhang)",
+    "spanne": [
+      1,
+      3
+    ],
+    "einheit": "m",
+    "bezugsjahr": 1980,
+    "geltung": "Österreich, Forstinventur 1971/80 und 1986/90",
+    "quelle": "schadauer-1999-oberhoehenbonitaet-fichte",
+    "fundstelle": "S. 107–109, Tab. 46–47",
+    "status": "belegt",
+    "anmerkung": "Koeffizienten auf logarithmischer Skala: Oberhang −0,08 bis −0,09, Unterhang +0,03 bis +0,10 (je nach Stratum). Relief ist mit Wasserhaushalt und Vegetation verknüpft."
+  },
+  {
+    "id": "sr-fichte-oberhang-faktor",
+    "groesse": "Faktor der Oberhöhenbonität der Fichte am Oberhang (aus dem Koeffizienten −0,08 bis −0,09 auf logarithmischer Skala)",
+    "spanne": [
+      0.91,
+      0.92
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 1980,
+    "geltung": "Österreich, Forstinventur",
+    "quelle": "schadauer-1999-oberhoehenbonitaet-fichte",
+    "fundstelle": "S. 108, Tab. 46–47",
+    "status": "belegt",
+    "anmerkung": "Umgerechnet als exp(Koeffizient); eigene Rechnung."
+  },
+  {
+    "id": "sr-fichte-unterhang-faktor",
+    "groesse": "Faktor der Oberhöhenbonität der Fichte am Unterhang (aus dem Koeffizienten +0,03 bis +0,10 auf logarithmischer Skala)",
+    "spanne": [
+      1.03,
+      1.1
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 1980,
+    "geltung": "Österreich, Forstinventur",
+    "quelle": "schadauer-1999-oberhoehenbonitaet-fichte",
+    "fundstelle": "S. 108, Tab. 46–47",
+    "status": "belegt",
+    "anmerkung": "Umgerechnet als exp(Koeffizient); eigene Rechnung."
+  },
+  {
+    "id": "sr-fichte-rendzina-faktor",
+    "groesse": "Faktor der Oberhöhenbonität der Fichte auf Rendzina gegenüber übrigen Kalkböden (Koeffizient −0,10 bis −0,12)",
+    "spanne": [
+      0.89,
+      0.9
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 1980,
+    "geltung": "Österreich, Karbonat-Stratum",
+    "quelle": "schadauer-1999-oberhoehenbonitaet-fichte",
+    "fundstelle": "S. 108, Tab. 47",
+    "status": "belegt",
+    "anmerkung": "Mischboden Rendzina/Terra fusca −0,04 bis −0,06 (Faktor 0,94–0,96). Umgerechnet als exp(Koeffizient); eigene Rechnung."
+  },
+  {
+    "id": "sr-fichte-exposition-sued-nord",
+    "groesse": "Unterschied der Oberhöhenbonität der Fichte zwischen Süd- und Nordhang bei 60 % Neigung, Alter 50",
+    "wert": 2.3,
+    "einheit": "m",
+    "bezugsjahr": 1980,
+    "geltung": "Österreich, Stratum Silikat-Alpenostrand",
+    "quelle": "schadauer-1999-oberhoehenbonitaet-fichte",
+    "fundstelle": "S. 104",
+    "status": "belegt",
+    "anmerkung": "Entspricht laut Autor etwa 250 m Seehöhe. Im Stratum Silikat-Alpen nur etwa 1 m; im trockenen Mühl- und Waldviertel liegt das Optimum im Nordosten."
+  },
+  {
+    "id": "sr-fichte-exposition-silikatalpen",
+    "groesse": "Unterschied zwischen bester und schlechtester Exposition bei 60 % Neigung, Alter 50",
+    "wert": 1,
+    "einheit": "m",
+    "bezugsjahr": 1980,
+    "geltung": "Österreich, Stratum Silikat-Alpen",
+    "quelle": "schadauer-1999-oberhoehenbonitaet-fichte",
+    "fundstelle": "S. 104",
+    "status": "belegt"
+  },
+  {
+    "id": "sr-fichte-mbi-effekt-mulde",
+    "groesse": "Teileffekt des Massenbilanzindex auf die Fichtenhöhe in Mulden und Unterhängen (MBI um −2,5)",
+    "wert": 2.5,
+    "einheit": "m",
+    "bezugsjahr": 2012,
+    "geltung": "Bayern ohne Alpen, BWI 3, 1.002 Punkte",
+    "quelle": "brandl-2014-standortsindex-fichte-bayern",
+    "fundstelle": "S. 2637, Abb. 7 (eigene Ablesung)",
+    "status": "schaetzung",
+    "anmerkung": "Bei MBI über 1 (Kuppen, Oberhänge) etwa −0,5 bis −1 m. Abgelesen, deshalb Schätzung."
+  },
+  {
+    "id": "sr-esche-h50-mulde",
+    "groesse": "Oberhöhe der Esche im Alter 50 in Tälern und Mulden",
+    "wert": 27.5,
+    "einheit": "m",
+    "bezugsjahr": 1999,
+    "geltung": "Wallonien, 85 Flächen",
+    "quelle": "claessens-1999-edellaubholz-wallonie",
+    "fundstelle": "S. 178, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Plateaus und Hänge über 10°: 24,2 m. Einfaches Klassenmittel."
+  },
+  {
+    "id": "sr-esche-h50-plateau-hang",
+    "groesse": "Oberhöhe der Esche im Alter 50 auf Plateaus und Hängen über 10°",
+    "wert": 24.2,
+    "einheit": "m",
+    "bezugsjahr": 1999,
+    "geltung": "Wallonien, 85 Flächen",
+    "quelle": "claessens-1999-edellaubholz-wallonie",
+    "fundstelle": "S. 178, Tab. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "sr-esche-flachgruendig-effekt",
+    "groesse": "Minderung der Eschen-Oberhöhe H50 bei Gründigkeit unter 40 cm (Mehrfachmodell)",
+    "wert": -2.5,
+    "einheit": "m",
+    "bezugsjahr": 1999,
+    "geltung": "Wallonien",
+    "quelle": "claessens-1999-edellaubholz-wallonie",
+    "fundstelle": "S. 177",
+    "status": "belegt"
+  },
+  {
+    "id": "sr-bergahorn-h50-hangfuss",
+    "groesse": "Oberhöhe des Bergahorns im Alter 50 an Hangfuß und Bachufer",
+    "wert": 23.9,
+    "einheit": "m",
+    "bezugsjahr": 1999,
+    "geltung": "Wallonien, 87 Flächen",
+    "quelle": "claessens-1999-edellaubholz-wallonie",
+    "fundstelle": "S. 178, Tab. 4",
+    "status": "belegt",
+    "anmerkung": "Plateau 20,6 m. Einfaches Klassenmittel."
+  },
+  {
+    "id": "sr-bergahorn-h50-plateau",
+    "groesse": "Oberhöhe des Bergahorns im Alter 50 auf dem Plateau",
+    "wert": 20.6,
+    "einheit": "m",
+    "bezugsjahr": 1999,
+    "geltung": "Wallonien, 87 Flächen",
+    "quelle": "claessens-1999-edellaubholz-wallonie",
+    "fundstelle": "S. 178, Tab. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "sr-buche-hoehe-nordost-kalk",
+    "groesse": "Höhe herrschender Buchen am Nordosthang auf flachgründigem Kalk (Alter rund 72 Jahre)",
+    "wert": 27.6,
+    "einheit": "m",
+    "bezugsjahr": 2012,
+    "geltung": "Schwäbische Alb, Tuttlingen, 6 Bäume",
+    "quelle": "vandermaaten-2012-buche-exposition-tuttlingen",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Südwesthang 22,8 m bei rund 85 Jahren."
+  },
+  {
+    "id": "sr-buche-hoehe-suedwest-kalk",
+    "groesse": "Höhe herrschender Buchen am Südwesthang auf flachgründigem Kalk (Alter rund 85 Jahre)",
+    "wert": 22.8,
+    "einheit": "m",
+    "bezugsjahr": 2012,
+    "geltung": "Schwäbische Alb, Tuttlingen, 6 Bäume",
+    "quelle": "vandermaaten-2012-buche-exposition-tuttlingen",
+    "fundstelle": "Tab. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "sr-buche-jahrring-sw-gegen-no",
+    "groesse": "Verhältnis des mittleren Jahrringzuwachses herrschender Buchen am Südwest- zum Nordosthang (1,80 gegen 2,21 mm/Jahr)",
+    "wert": 0.81,
+    "einheit": "Faktor",
+    "bezugsjahr": 2012,
+    "geltung": "Schwäbische Alb, Tuttlingen",
+    "quelle": "vandermaaten-2012-buche-exposition-tuttlingen",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Eigene Rechnung aus Tab. 1; mitherrschende 0,83, beherrschte 0,85."
+  },
+  {
+    "id": "sr-buche-mittelhoehe-nord-sued-inventur",
+    "groesse": "Mittlere Bestandeshöhe der Buche am Nord- gegen Südhang (Inventur 2001)",
+    "spanne": [
+      21.1,
+      26.5
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2001,
+    "geltung": "Schwäbische Alb, Tuttlingen",
+    "quelle": "vandermaaten-2012-buche-exposition-tuttlingen",
+    "fundstelle": "S. 2 der Autorenfassung (zitierte Inventur)",
+    "status": "belegt",
+    "anmerkung": "Nordhang 26,5 m, Südhang 21,1 m; Grundfläche 27,0 gegen 21,0 m²/ha. Sekundärangabe aus zitierter Inventur."
+  },
+  {
+    "id": "sr-spaetfrost-mulde-gegen-hang-30cm",
+    "groesse": "Unterschied der Minimumtemperatur in 30 cm Höhe zwischen Frostmulde (Talboden) und Hang in einer Spätfrostnacht",
+    "wert": 5.4,
+    "einheit": "K",
+    "bezugsjahr": 2011,
+    "geltung": "Isergebirge (CZ), Freiflächen, 3./4. Mai 2011",
+    "quelle": "gallo-2014-spaetfrost-frostmulden",
+    "fundstelle": "S. 38, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "−12,4 gegen −7,0 °C; 2012: −7,8 gegen −3,5 °C (4,3 K); in 200 cm Höhe 4,9 K."
+  },
+  {
+    "id": "sr-spaetfrost-kahlschlag-hang",
+    "groesse": "Größte Absenkung des mittleren Tagesminimums (2 m Höhe) auf einem Kahlschlag am Hang gegenüber dem Wald",
+    "wert": 0.5,
+    "einheit": "K",
+    "bezugsjahr": 2005,
+    "geltung": "Solling, 2,5 ha Kahlschlag, Vegetationszeit 2005",
+    "quelle": "radler-2010-kahlschlag-mikroklima",
+    "fundstelle": "Zusammenfassung; Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Größter Einzelwert 2,1 K; Kaltluft fließt hangabwärts ab."
+  },
+  {
+    "id": "sr-verjuengung-deckung-suedlage",
+    "groesse": "Deckung der Verjüngung auf Südlagen nach Windwurf",
+    "wert": 8,
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Slowenien, 900–1.290 m",
+    "quelle": "fidej-2018-verjuengung-windwurf-slowenien",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Ebene Flächen 14 %. Südlage = über 10° Neigung und SO bis W."
+  },
+  {
+    "id": "sr-verjuengung-deckung-eben",
+    "groesse": "Deckung der Verjüngung auf ebenen Flächen (bis 10°) nach Windwurf",
+    "wert": 14,
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Slowenien, 900–1.290 m",
+    "quelle": "fidej-2018-verjuengung-windwurf-slowenien",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt"
+  },
+  {
+    "id": "sr-buche-keimlingsverlust-sommer",
+    "groesse": "Verlust an Buchenkeimlingen außerhalb des Zauns von Ende Mai bis Ende August im ersten Jahr nach Vollmast",
+    "wert": 51,
+    "einheit": "%",
+    "bezugsjahr": 2012,
+    "geltung": "Fichtelgebirge, Buchberg, 2012",
+    "quelle": "ruppert-2016-buchenverjuengung-buchberg",
+    "fundstelle": "S. 37",
+    "status": "belegt",
+    "anmerkung": "Am Südhang stärkere Abnahme als am Nordhang, Unterschied statistisch nicht gesichert."
+  },
+  {
+    "id": "sr-kleinstandort-gestoert-verjuengung",
+    "groesse": "Verjüngungsdichte auf Störstellen mit offenem Boden nach Windwurf",
+    "wert": 2.41,
+    "einheit": "Stämmchen/m²",
+    "bezugsjahr": 2000,
+    "geltung": "Schweizer Voralpen, 236 Quadrate, 2000",
+    "quelle": "wohlgemuth-2002-kleinstandorte-windwurf",
+    "fundstelle": "S. 29, Abb. 5, Tab. 5",
+    "status": "belegt",
+    "anmerkung": "Belichtete Stellen 2,15, ungestörte 0,56."
+  },
+  {
+    "id": "sr-kleinstandort-ungestoert-verjuengung",
+    "groesse": "Verjüngungsdichte auf ungestörten Kleinstandorten nach Windwurf",
+    "wert": 0.56,
+    "einheit": "Stämmchen/m²",
+    "bezugsjahr": 2000,
+    "geltung": "Schweizer Voralpen, 236 Quadrate, 2000",
+    "quelle": "wohlgemuth-2002-kleinstandorte-windwurf",
+    "fundstelle": "S. 29, Abb. 5, Tab. 5",
+    "status": "belegt"
+  },
+  {
+    "id": "sr-twi-beste-aufloesung-agren",
+    "groesse": "Rasterweite, ab der der TWI kartierte Nassflächen gut trifft",
+    "spanne": [
+      24,
+      50
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2014,
+    "geltung": "Schweden, drei Gebiete, 2-m-Laserscanning vergröbert",
+    "quelle": "agren-2014-bodenfeuchte-indizes",
+    "fundstelle": "S. 3628–3629, Abb. 2–4",
+    "status": "belegt",
+    "anmerkung": "24 m in zwei, 50 m im dritten Gebiet; das 2-m-TWI traf schlecht."
+  },
+  {
+    "id": "sr-twi-beste-aufloesung-riihimaeki",
+    "groesse": "Rasterweite mit der höchsten Erklärungskraft des TWI für Bodenfeuchte über alle Algorithmen",
+    "spanne": [
+      4,
+      7
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2021,
+    "geltung": "Finnland, Tundra, 5.200 Flächen",
+    "quelle": "riihimaeki-2021-twi-aufloesung",
+    "fundstelle": "S. 13, Abb. 3b (Vorabfassung)",
+    "status": "belegt",
+    "anmerkung": "Bester Einzelwert FD8 bei 2 m (23,7 % erklärte Varianz); kein Algorithmus mit Optimum bei 1 m."
+  },
+  {
+    "id": "sr-tpi-ebene-max-neigung",
+    "groesse": "Neigung, bis zu der eine Zelle mit TPI nahe 0 als Ebene statt Mittelhang gilt",
+    "wert": 5,
+    "einheit": "Grad",
+    "bezugsjahr": 2001,
+    "geltung": "Klassen nach Weiss",
+    "quelle": "weiss-2001-tpi",
+    "fundstelle": "Poster, Tabelle der Hangpositionen",
+    "status": "belegt",
+    "anmerkung": "Rücken > +1 SD, Oberhang +0,5 bis +1 SD, Mittel/Ebene ±0,5 SD, Unterhang −1 bis −0,5 SD, Tal < −1 SD."
+  }
+]

@@ -526,3 +526,53 @@ Kennzahlen mit Status „offen“ (Stand 19.12.2026): 17 in `alltag.json` (Verme
 - ~~Widersprüche zur amtlichen Holzeinschlagsstatistik in älteren Kennzahlen (Kyrill 2007, Sturmholz 2018, Bezugszeitraum 2025) bereinigen; Lizenzangabe des Thüringer Landesamts für Statistik (CC BY 3.0 DE laut dortiger Urheberrechtsseite) in den Steckbriefen nachziehen~~ – am 20.12.2026 erledigt, siehe `widersprueche-aufgeloest.md`, Abschnitt 15. Offen bleiben: Spanne der Kennzahl `sturm-2007-kyrill-schadholz-th` an die amtliche Größenordnung anpassen (berührt das Ereignismodul); Methodenunterschied Meldewesen von ThüringenForst gegen Einschlagsstatistik; Bezugszeitraum der 51.000 Fm Sturmholz 2025 im Waldzustandsbericht.
 - Aktuelle deutsche Kostentafel für Harvester und Forwarder; motormanuelle Kosten nach Stückmasse; Thüringer Sortimentspreise.
 
+
+## Aus der Recherche Standort aus dem Relief (20.12.2026)
+
+Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.json`.
+
+- **Thüringer Kartieranleitung.** Legende der Felder W_STUFE und MESOKLIMA der offenen Standortskarte, dazu die Schwellen für sonnseitig (s), schattseitig (a) und hängig (h) im ostdeutschen Verfahren. Frei zugänglich war nur die Steilhangschwelle von 25° (Sachsen-Anhalt). Nicht frei zugänglich:
+  - Kopp & Schwanecke, „Standörtlich-naturräumliche Grundlagen ökologiegerechter Forstwirtschaft“, 1994 (Buch)
+  - Arbeitskreis Standortskartierung, „Forstliche Standortsaufnahme“, 6. Aufl. 2003 und 7. Aufl. 2016 (Buch)
+  - die Standortserkundungsanweisung (SEA 95) selbst
+- **Wuchsleistung nach Relief für Buche, Eiche, Tanne, Kiefer und Douglasie.** Gesucht sind große Stichproben mit Hangposition und Exposition. Frei lesbar war nur die Fichte (Österreich, Bayern), Edellaubholz (Wallonien, Klassenmittel) und ein Buchen-Einzelfall (Tuttlingen). Nur als Zusammenfassung gesehen, Volltext nicht frei:
+  - Seynave u. a. 2005 (Fichte Frankreich, Wölbung und Gründigkeit)
+  - Pinto u. a. 2008 (Tanne Vogesen, Ostexposition)
+  - Bergès u. a. 2005 (Traubeneiche, topographische Lage)
+  - Diaconu u. a. 2016 (Buche Tuttlingen)
+  - Brandl u. a. 2018
+- **Effektgrößen der Wasserhaushaltsziffer in den NW-FVA-Standort-Leistungs-Modellen.** Sie stehen in einem nicht frei veröffentlichten Anhang zu Schmidt 2020.
+- **Thüringer Eichung.** Bonität der BWI-Trakte in Thüringen gegen Geländeform (0–4), Neigung und Exposition auswerten. Das ist die einzige Möglichkeit, die übertragenen Faktoren für Muschelkalk zu prüfen.
+- **Feuchteindex auf Kalk.** Ob TWI oder SAGA-Feuchteindex auf klüftigem Muschelkalk etwas über die Wasserversorgung aussagen, ist ungeprüft. Ein Test mit dem Thüringer DGM1 (auf 5, 10 und 25 m vergröbert) gegen die Feuchtestufe der Standortskarte wäre ein erster Schritt.
+- **Frostmulden aus dem Geländemodell.** Keine Primärquelle mit Schwellen (Senkentiefe, Hangposition, Fläche) gefunden. Nicht frei zugänglich:
+  - Lundquist u. a. 2008 (Kaltluftseen)
+  - Böhner & Antonić 2009 (Geländeklimatologie in SAGA)
+  - Brang 1998 (Frost und Verjüngung)
+- **Verjüngung nach Exposition unter Schirm.** Mitteleuropäische Messungen von Keimung und Überleben getrennt nach Nord- und Südhang fehlen. Nicht frei zugänglich: Diaci 2014; Tuttlinger Verjüngungsarbeiten (u. a. Dittmar 2006 und andere Arbeiten zum Versuch Tuttlingen).
+- **Laubverwehung.** Keine Messungen gefunden, wie Laub von Kuppen in Mulden verlagert wird und wie das die Buchenkeimung ändert. Nicht frei zugänglich: Sayer 2006 (Übersicht Streu und Verjüngung).
+- **Weitere Originalarbeiten, nicht frei zugänglich.** Nur indirekt über Rückblicke oder Quelltext erschlossen:
+  - Beven & Kirkby 1979
+  - Böhner u. a. 2002 und Böhner & Selige 2006 (SAGA-Feuchteindex)
+  - Kopecký, Macek & Wild 2021 (TWI-Algorithmen in Wäldern)
+  - Kopecký & Čížková 2010
+  - Sørensen & Seibert 2007
+  - Beers u. a. 1966
+  - Guisan u. a. 1999
+  - De Reu u. a. 2013
+- **Northness und Eastness.** Primärquelle für die Definition (cos und sin der Exposition) suchen.
+
+## Aus der Recherche Relief und Störungen (20.12.2026)
+
+- **Sturm in Thüringen nach Relief.** Auswertung der Schäden durch Kyrill 2007 und Friederike 2018 nach Exposition, Horizontschutz und Kuppenlage fehlt. Nicht frei zugänglich: Clasen u. a. 2008 (Kyrill-Analysebericht).
+- **Hauptwindrichtung der Schadstürme in Thüringen.** Für Kyrill, Friederike und Vivian/Wiebke nicht belegt; ohne sie lässt sich der Horizontschutz in Windrichtung nicht ausrichten.
+- **Wertespannen des Topex im Lothar-Modell.** Quantile fehlen; ohne sie lässt sich der Koeffizient nicht begründet begrenzen. Nicht frei zugänglich: Schmidt u. a. 2010 (Canadian Journal of Forest Research 40).
+- **Widerspruch Topex.** Stark im Inventurmodell (Schmidt 2009), schwach auf den Versuchsflächen (Albrecht 2009).
+- **Widerspruch Flachgründigkeit und Sturm.** In der Literatur als labil geführt, in den Daten von Albrecht 2009 für Fichte nicht ausgewählt. Für Rendzinen auf Muschelkalk offen.
+- **Buchdrucker und Gelände.** Effektgrößen für Einstrahlung, Süd- und Südwestränder und Hangposition fehlen. Nicht frei zugänglich: Kautz u. a. 2013, Overbeck & Schmidt 2012, Stadelmann u. a. 2013 und 2014, Mezei u. a. 2014.
+- **Ausbreitungsdistanz des Buchdruckers.** 95 % der neuen Herde innerhalb 253 m nur aus zweiter Hand; Kautz u. a. 2011 im Original prüfen.
+- **Buchen-Mortalität 2018–2020 nach Relief.** Effektgrößen für Exposition und Hangposition fehlen; keine Auswertung für Hainich oder Thüringen gefunden. Nicht frei zugänglich: Obladen u. a. 2021.
+- **Widersprüche bei Dürre.** Gründigkeit (Brun 2020 regional schützend, Frei 2022 nicht signifikant, Thierfelder 2020 Absterben auch auf Löss); Bestandesrand (NW-FVA 2019 und Thierfelder 2020 betroffen, Frei 2022 nicht signifikant); Hangneigung (Brun 2020 großräumig abnehmend, am Walensee zwischen 30 und 50° steigend).
+- **Schneebruch und Exposition.** Nord- und Ostlagen gegen Luv- oder Leehang; keine Effektgröße. Nicht frei zugänglich: Dobbertin 2002.
+- **Spätfrost.** Neigungsschwelle für Kaltluftlagen in Grad und Häufigkeit je Lage fehlen.
+- **Ernte am Hang.** Erosionsraten auf Rückegassen in der Falllinie und Thüringer Vorgaben zu Hangneigung und Ernteverfahren nicht gefunden.
+- **Lizenz von Schmidt u. a. 2009 klären,** bevor der Topex-Koeffizient in der Simulation verwendet wird.

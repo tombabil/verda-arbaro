@@ -26,6 +26,7 @@ Verbindliche Feldanweisung der BWI 2022. Definiert, was die BWI als Totholz zäh
 - Typen: liegend (ganzer Baum, Stammstück mit Wurzelanlauf, Teilstück), stehend (ganzer Baum, Bruchstück ab 1,3 m), Wurzelstock (unter 1,3 m), Abfuhrrest (Abschnitt 5.7.3, S. 83).
 - Vier Zersetzungsgrade: 1 unzersetzt (Rinde noch am Stamm), 2 beginnend (Holz noch beilfest), 3 fortgeschritten (Splint weich), 4 stark vermodert (beim Betreten einbrechend) (Abschnitt 5.7.6, S. 85).
 - Bei stehendem Totholz wird zusätzlich erfasst, ob Rindentaschen über 500 cm² mit mindestens 10 cm Breite vorhanden sind (Abschnitt 5.7.7, S. 85).
+- Ergänzung 2026-12-20 (Geländemerkmale, Abschnitt 5.1.7, S. 42–43): Geländeform 0 Ebene, 1 hügelig/wellig, 2 Tallage (optional 21 ohne, 22 mit Kaltluftstau), 3 Hanglage (optional 31 untere, 32 mittlere, 33 obere), 4 Hoch-, Kamm-, Plateaulage. Thüringen verwendet nur die einstelligen Codes 0/1/2/3/4; Bayern, Sachsen und Sachsen-Anhalt die feinste Gliederung. Neigung in Grad und Exposition (Kompass, 400 gon) werden im Umkreis von 25 m in Richtung des Hauptgefälles gemessen; bis 3° Neigung entfällt die Exposition. Die Geländemerkmale gelten als dauerhaft und werden nur bei der Erstaufnahme erhoben.
 
 ## Grenzen
 
