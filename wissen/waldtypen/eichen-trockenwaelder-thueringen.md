@@ -2,9 +2,9 @@
 titel: Eichen-Trockenwälder und wärmeliebende Eichenmischwälder (9170 trockene Ausbildung, 91G0; Kyffhäuser, Saale- und Unstruttal)
 thema: waldtypen
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Thüringen und angrenzendes Mitteldeutsches Trockengebiet (Standort, Vegetation); 91G0-Kriterien Sachsen; Tierarten Bayern
-quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, becker-2005-luzula-divulgata, foerster-2005-xerotherme-eichenmischwaelder, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, dwd-2024-klimamittel-1991-2020, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen]
+quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, becker-2005-luzula-divulgata, foerster-2005-xerotherme-eichenmischwaelder, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, dwd-2024-klimamittel-1991-2020, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, mueller-kroehling-2005-reptilien-wald, utschick-2004-leitarten-waldvoegel, weckesser-schmidt-2004-luzulo-fagetum]
 ---
 
 # Eichen-Trockenwälder und wärmeliebende Eichenmischwälder in Thüringen
@@ -100,6 +100,16 @@ Die Schlanke Hainsimse wird als Relikt eines früher größeren Areals gedeutet,
 - **Zuordnung der Saaletal-Bestände (Widerspruch innerhalb der Quelle):** Becker stellt die Bestände im Saaletal im Text und in Tabelle 3 zum Hainsimsen-Eichenwald (Luzulo-Quercetum), in Tabelle 5 dagegen zum Fingerkraut-Eichenwald (Potentillo-Quercetum) [becker-2005-luzula-divulgata, S. 69, 71, 73]. Dieser Eintrag folgt dem Text; die Strukturwerte für das Saaletal (z. B. 12,7 m Baumhöhe) gelten unabhängig davon für die dort untersuchten Bestände.
 - **Verschiedene Ordnungen bei gleichem Standort:** Hainsimsen- und Fingerkraut-Eichenwald gehören zu verschiedenen pflanzensoziologischen Ordnungen, obwohl sich ihre Standorte nach Becker nicht grundlegend unterscheiden [becker-2005-luzula-divulgata, S. 71].
 - **FFH-Zuordnung:** Ob bodensaure Eichen-Trockenwälder im Kyffhäuser und Saaletal als 9170, als anderer LRT oder gar nicht als LRT erfasst werden, ist in den gelesenen Quellen nicht geklärt.
+
+## Lebewelt (Ergänzung 2026-12-20)
+
+Übersicht in den Einträgen `../arten/lebewelt-*.md`. Hier nur, was diesen Waldtyp betrifft.
+
+- **Zeigerwerte (eigene Auswertung):** Das EIVE-Mittel der kennzeichnenden Krautschicht-Arten liegt bei L 6,4, M 3,7, R 4,8 und N 2,8. Das ist der hellste und trockenste Waldtyp der Auswertung [dengler-2023-eive, Ergänzungsmaterial 8]. Das Blaugras (*Sesleria caerulea*) hat die EIVE-Werte L 7,0, R 8,7, N 2,5, die Weiße Segge die Ellenberg-Werte R 8, N 2 [dengler-2023-eive]; [schmidt-2011-waldartenliste-gefaesspflanzen, Tab. 2].
+- **Reptilien:** Zauneidechse und Schlingnatter leben an Waldrändern und in lichten Trockenwäldern [mueller-kroehling-2005-reptilien-wald, S. 1–3].
+- **Insekten:** Thüringer Daten zu Tagfaltern lichter Wälder wurden nicht gefunden. Arten wie Schillerfalter, Eisvögel und Kaisermantel sind eine Spielannahme (siehe `../arten/lebewelt-amphibien-reptilien-wirbellose.md`).
+- **Vögel:** Die Leitarten nach Flade für Eichenwälder enthalten Mittelspecht, Pirol und Gartenbaumläufer [utschick-2004-leitarten-waldvoegel, Tab. 1]. Für Thüringer Trockenwälder wurden keine Dichten gefunden.
+- **Stickstoff:** Stickstoffarme Standorte verlieren durch Eutrophierung am ehesten ihre Licht- und Magerkeitszeiger [weckesser-schmidt-2004-luzulo-fagetum, S. 201–203] (übertragen vom Solling).
 
 ## Bedeutung für Waldbesitzer
 

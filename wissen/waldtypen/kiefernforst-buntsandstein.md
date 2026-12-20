@@ -2,16 +2,16 @@
 titel: Kiefernforst auf Sand und Buntsandstein (Ostthüringen)
 thema: waldtypen
 status: offen
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Thüringen, vor allem Ostthüringisches Trias-Hügelland und Vogtland
-quellen: [tlubn-2021-rote-listen-thueringen, ffk-gotha-2024-bwi4-thueringen, pefc-thueringen-2025-waldbericht, thueringenforst-2015-baumartenempfehlung-tabellenwerk, tlwjf-2003-steckbriefe-wald-lrt-thueringen, gauer-kroiher-2012-wuchsgebiete, dwd-2024-klimamittel-1991-2020, arenhoevel-2017-fichte-thueringen, thueringenforst-2026-waldschutzinfo-waldbrand, lwf-2009-kartieranleitung-schwarzspecht, lwf-lfu-2014-kartieranleitung-bechsteinfledermaus, bushart-suck-2008-pnv-thueringen]
+quellen: [tlubn-2021-rote-listen-thueringen, ffk-gotha-2024-bwi4-thueringen, pefc-thueringen-2025-waldbericht, thueringenforst-2015-baumartenempfehlung-tabellenwerk, tlwjf-2003-steckbriefe-wald-lrt-thueringen, gauer-kroiher-2012-wuchsgebiete, dwd-2024-klimamittel-1991-2020, arenhoevel-2017-fichte-thueringen, thueringenforst-2026-waldschutzinfo-waldbrand, lwf-2009-kartieranleitung-schwarzspecht, lwf-lfu-2014-kartieranleitung-bechsteinfledermaus, bushart-suck-2008-pnv-thueringen, marstaller-2012-moose-uhlstaedter-heide, gruettner-heinze-2003-calamagrostis, sachsenforst-2016-naturverjuengung, gaudio-2011-licht-unterwuchs, leikauf-2019-poellwitzer-wald-brutvoegel, mueller-kroehling-2005-reptilien-wald, blaschke-helfer-2007-pilze-kiefer]
 ---
 
 # Kiefernforst auf Sand und Buntsandstein
 
 ## Kurzfassung
 
-Die Waldkiefer (*Pinus sylvestris*) ist mit 14,2 % des Holzbodens (74.790 ha Hauptbestand) die dritthäufigste Baumart Thüringens [ffk-gotha-2024-bwi4-thueringen, S. 4; pefc-thueringen-2025-waldbericht, S. 69, Abb. 22]. Kiefernforsten stehen vor allem auf den armen, sandigen Böden des Buntsandsteins in Ost- und Nordthüringen und im Vogtland. Auf den ärmsten Sandsteinstandorten sieht ThüringenForst für die Zukunft sogar einen natürlichen **Kiefernwald** (Beerstrauch-, Heidelbeer- oder Weißmoos-Kiefernwald), auf etwas besseren Standorten einen Eichen-Hainbuchenwald [thueringenforst-2015-baumartenempfehlung-tabellenwerk, S. 70–71, 88]. Der Eintrag hat den Status **offen**: Eine Thüringer Fachquelle zu Bodenvegetation, Moosen, Pilzen und Tieren der Kiefernforsten wurde nicht gefunden.
+Die Waldkiefer (*Pinus sylvestris*) ist mit 14,2 % des Holzbodens (74.790 ha Hauptbestand) die dritthäufigste Baumart Thüringens [ffk-gotha-2024-bwi4-thueringen, S. 4; pefc-thueringen-2025-waldbericht, S. 69, Abb. 22]. Kiefernforsten stehen vor allem auf den armen, sandigen Böden des Buntsandsteins in Ost- und Nordthüringen und im Vogtland. Auf den ärmsten Sandsteinstandorten sieht ThüringenForst für die Zukunft sogar einen natürlichen **Kiefernwald** (Beerstrauch-, Heidelbeer- oder Weißmoos-Kiefernwald), auf etwas besseren Standorten einen Eichen-Hainbuchenwald [thueringenforst-2015-baumartenempfehlung-tabellenwerk, S. 70–71, 88]. Zu Bodenvegetation und Moosschicht gibt es eine Thüringer Quelle aus der Uhlstädter Heide; Pilze und Tiere sind nur aus übertragbaren Quellen belegt (Abschnitt „Lebewelt“).
 
 ## Grundlagen
 
@@ -29,7 +29,7 @@ Buchen- und Fichten-Zieltypen werden für diese Standorte im Ostthüringer Bunts
 
 **PNV heute (Bushart & Suck 2008).** Für das heutige Klima weist die Thüringer PNV-Karte auf dem Buntsandstein ganz überwiegend Hainsimsen-Buchenwälder aus (Typischer Hainsimsen-Buchenwald L 20 auf den ärmeren, Flattergras-Hainsimsen-Buchenwald L 30 auf etwas reicheren lehmigen Böden); einen zonalen Kiefernwald enthält sie nicht [bushart-suck-2008-pnv-thueringen, S. 40–42, 64–65]. Das Werk schreibt ausdrücklich, dass auf bodensauren, durch Streunutzung degradierten Standorten heute Kiefernforsten an der Stelle der Hainsimsen-Buchenwälder stehen [ebd., S. 25]; Saale-Sandsteinplatte und Südthüringer Buntsandstein-Waldland sind zu etwa 80 % bewaldet, überwiegend mit Kiefern- und Fichtenforsten [ebd., S. 65]. Natürliche Kiefernbeteiligung sieht es nur kleinflächig: im Birkenbruchwald des „Holzlands“ um Bad Klosterlausnitz und im Plothener Teichgebiet (C 24, 73,3 ha; nach Osten zunehmend Waldkiefer), als Beimischung im bodensauren Eichenwald sehr armer Substrate wie Sandstein („Preiselbeer-Kiefern-Eichenwald“, natürlicher Anteil schwer abschätzbar), im Maiglöckchen-Hainsimsen-Buchenwald als Pionierwald-Relikt im Osten [ebd., S. 28–29, 38, 101]. Auf feuchten, armen Standorten des Plothener Teichgebietes ist Pfeifengras-Stieleichenwald PNV (H 52; dort stehen heute Pfeifengras-Kiefernforsten) [ebd., S. 37]. Abweichung zum Tabellenwerk: Dessen Kiefernwälder und Eichen-Hainbuchenwälder gelten für 2041–2070, die PNV-Karte nennt für heute Buchenwälder; beide Angaben dürfen nicht vermischt werden.
 
-**Arten.** Belegt ist nur die Baumschicht: Hauptbaumarten Eiche und Kiefer; Mischbaumarten je nach Standort Buche, Weißtanne, Linde, Hainbuche, Weichlaubholz und Lärche (auf den ärmsten Standorten nur Weichlaubholz); Nebenbaumarten u. a. Eberesche, Birke, Aspe, Fichte und Douglasie [thueringenforst-2015-baumartenempfehlung-tabellenwerk, S. 70–71]. Bodenvegetation, Moose und Pilze: keine Quelle gefunden. Die Namen der Waldgesellschaften („Heidelbeer-“, „Weißmoos-Kiefernwald“) deuten auf Heidelbeere und Weißmoos als prägende Arten hin – das ist eine Ableitung aus dem Namen, kein Quellenbeleg.
+**Arten.** Belegt ist nur die Baumschicht: Hauptbaumarten Eiche und Kiefer; Mischbaumarten je nach Standort Buche, Weißtanne, Linde, Hainbuche, Weichlaubholz und Lärche (auf den ärmsten Standorten nur Weichlaubholz); Nebenbaumarten u. a. Eberesche, Birke, Aspe, Fichte und Douglasie [thueringenforst-2015-baumartenempfehlung-tabellenwerk, S. 70–71]. Bodenvegetation und Moose siehe Abschnitt „Lebewelt (Ergänzung 2026-12-20)“: Heidelbeere, Adlerfarn und Weißmoos sind tatsächlich prägend.
 
 **Fauna.** Belegt sind nur Teilaspekte aus Bayern: Der Schwarzspecht (*Dryocopus martius*) baut seine Höhlen fast überall in Buche, daneben in Kiefer; potenzielle Höhlenbäume sind Kiefern über 40 cm Durchmesser in Beständen ab 80–90 Jahren [lwf-2009-kartieranleitung-schwarzspecht, S. 2–3]. Reine Kiefern- oder Fichtenbestände gelten dagegen nicht als Quartierhabitat der Bechsteinfledermaus [lwf-lfu-2014-kartieranleitung-bechsteinfledermaus, S. 1].
 
@@ -66,6 +66,17 @@ Keine Widersprüche gefunden, weil kaum Quellen vorliegen.
 
 **Rote Liste Thüringen 2021** [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]: Der Biotoptyp „Kiefernforste“ ist ungefährdet, Bestand sehr häufig, kurzfristig mäßige Abnahme. Naturnahe Kiefernwälder sind dagegen gefährdet: Leucobryo-Pinetum (Weißmoos-Kiefern-Wald) 3, Cladonio-Pinetum (Flechten-Kiefernwald) 1; ungefährdet sind die Sanguisorba minor-Pinus sylvestris-Gesellschaft (Kalk-Waldkiefern-Wald) und der Biotoptyp „Trockene Fels-Kiefernwälder“. Vollständige Übersicht: `../arten/rote-liste-thueringen-waldarten.md`.
 
+## Lebewelt (Ergänzung 2026-12-20)
+
+Übersicht in den Einträgen `../arten/lebewelt-*.md`. Hier nur, was diesen Waldtyp betrifft.
+
+- **Bodenvegetation und Moose (Ostthüringer Buntsandstein, Uhlstädter Heide):** Laubholzarme Kiefernforste haben eine sehr üppige Moosschicht aus Rotstängelmoos (*Pleurozium schreberi*), Etagenmoos (*Hylocomium splendens*), *Polytrichum formosum*, *Dicranum scoparium*, *D. polysetum* und an Westhängen Weißmoos (*Leucobryum glaucum*). Die Krautschicht beherrschen Heidelbeere oder Adlerfarn, auf sehr trockenen Böden die Preiselbeere. Auf Pseudogley mit Pfeifengras wachsen Torfmoose [marstaller-2012-moose-uhlstaedter-heide, S. 37]. Damit bestätigt sich die Ableitung aus den Gesellschaftsnamen (Heidelbeer- und Weißmoos-Kiefernwald). Auf großen Flächen wandert die Buche ein, die Bestände entwickeln sich allmählich zu Buchenwald [ebd.].
+- **Reitgras:** In Kiefernforsten auf Sand bilden Bestände des Land-Reitgrases wenig Biomasse, aber viele Ausläufer [gruettner-heinze-2003-calamagrostis, S. 235]. Im Kiefern-Tiefland förderte der Stickstoffeintrag Drahtschmiele, Reitgras, Him- und Brombeere. Kiefer und Birke laufen erst nach Bodenverwundung zahlreich auf [sachsenforst-2016-naturverjuengung].
+- **Adlerfarn:** Schon bei 6 % Licht erreicht er 75 % Deckung. Über den Kronenschluss lässt er sich kaum steuern [gaudio-2011-licht-unterwuchs, Z. 263].
+- **Vögel:** Im Kiefern-Fichten-Mischwald des Pöllwitzer Waldes (Ostthüringen) waren 2018 die häufigsten wertgebenden Arten Baumpieper (29 Reviere), Misteldrossel (27), Goldammer (19) und Waldlaubsänger (14) auf 1.893 ha. Junge Windwurf- und Käferlichtungen erreichen Revierdichten wie Offenland [leikauf-2019-poellwitzer-wald-brutvoegel, Tab. 1, S. 160].
+- **Reptilien:** Lichte, verheidete Kiefernbestände sind Lebensraum von Waldeidechse, Schlingnatter und Kreuzotter [mueller-kroehling-2005-reptilien-wald, S. 3–5].
+- **Pilze:** An der Kiefer sind 69–93 % der Wurzelspitzen mykorrhiziert. Typische Partner sind Kuhröhrling, Sandröhrling, Butterpilz, Edel-Reizker und Kiefern-Steinpilz [blaschke-helfer-2007-pilze-kiefer, S. 62–63].
+
 ## Bedeutung für Waldbesitzer
 
 Kiefernforsten auf armem Buntsandstein gehören zu den wenigen Standorten, auf denen ThüringenForst die Kiefer auch künftig als Hauptbaumart empfiehlt – aber nur in Mischung mit Eiche oder Laubholz. Brandschutz ist in Ostthüringen ein reales Thema.
@@ -78,6 +89,6 @@ Kiefernforsten auf armem Buntsandstein gehören zu den wenigen Standorten, auf d
 
 ## Offene Fragen
 
-- Bodenvegetation, Moose, Pilze und Tierwelt Thüringer Kiefernforsten.
+- Stetigkeit und Deckung der Gefäßpflanzen sowie Pilze und Tierwelt Thüringer Kiefernforsten (nur ein Schutzgebiet mit Moosaufnahmen belegt).
 - Verteilung der Kiefernfläche auf Wuchsgebiete; Kiefernvorrat nach BWI 4.
 - Brandfläche nach Baumart in Ostthüringen.

@@ -4,7 +4,7 @@ thema: waldtypen
 status: belegt
 stand: 2026-12-20
 geltung: Thüringen, vor allem Thüringer Gebirge und Vogtland
-quellen: [tlubn-2021-rote-listen-thueringen, ffk-gotha-2024-bwi4-thueringen, arenhoevel-2017-fichte-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, gauer-kroiher-2012-wuchsgebiete, dwd-2024-klimamittel-1991-2020, thueringenforst-2026-waldschutzinfo-buchdrucker, thueringenforst-2026-waldschutzinfo-waldbrand, thueringenforst-2017-raufusshuhnbericht-mi, huth-2020-wiederbewaldung-kyrill, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, bushart-suck-2008-pnv-thueringen, destatis-2026-genesis-41261-holzeinschlag]
+quellen: [tlubn-2021-rote-listen-thueringen, ffk-gotha-2024-bwi4-thueringen, arenhoevel-2017-fichte-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, gauer-kroiher-2012-wuchsgebiete, dwd-2024-klimamittel-1991-2020, thueringenforst-2026-waldschutzinfo-buchdrucker, thueringenforst-2026-waldschutzinfo-waldbrand, thueringenforst-2017-raufusshuhnbericht-mi, huth-2020-wiederbewaldung-kyrill, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, bushart-suck-2008-pnv-thueringen, destatis-2026-genesis-41261-holzeinschlag, zerbe-1994-fichtenforstgesellschaft, marstaller-2012-moose-uhlstaedter-heide, weckesser-schmidt-2004-luzulo-fagetum, henkel-1989-schneebruchflaechen-thueringer-gebirge, oelke-1981-fichtenwald-westharz-voegel, graser-2023-stoerung-harz-voegel, peter-treindl-2022-mykorrhizapilze, kutscheidt-martens-2023-pilzwurzeln, staab-2023-insektenrueckgang-wald, fuerjes-miko-2025-waldameisen]
 ---
 
 # Fichtenforst im Mittelgebirge
@@ -21,7 +21,7 @@ Ein **Forst** ist ein vom Menschen begründeter Wirtschaftswald, dessen Baumarte
 
 **PNV auf Fichtenforst-Standorten (Bushart & Suck 2008, heutiges Klima).** Die PNV-Karte selbst bestätigt das Bild und präzisiert es: Im Thüringer Wald und Schiefergebirge wäre bis etwa 750–800 m überwiegend Hainsimsen-Tannen-Buchenwald (L 20T, 7,5 % der Landesfläche, v. a. 400–900 m) bzw. Flattergras-Hainsimsen-Buchenwald PNV, darüber Wollreitgras-Fichten-Tannen-Buchenwald mit beigemischter Fichte (L 61T/L 62T, 2,4 %); Fichtendominanz nur in Fichten-Moorwäldern und um sie herum (S 20, 13,1 km²) [bushart-suck-2008-pnv-thueringen, S. 41, 47–48, 59, 104]. Das Werk nennt als aktuelle Vegetation auf diesen PNV-Flächen ausdrücklich Fichtenforsten; im Thüringer Wald und Schiefergebirge seien nach der Aufforstung degradierter Böden großflächig Fichtenforsten an die Stelle des Wollreitgras-Fichten-Tannen-Buchenwaldes getreten [ebd., S. 25, 47]. Auch die Buntsandstein-Hügelländer tragen heute strukturarme Fichten- und Kiefernforsten auf Hainsimsen-Buchenwald-Standorten [ebd., S. 15, 64–65]. Pollenanalysen zeigen nach dem Werk, dass selbst die höchsten Lagen bis ins Mittelalter buchenbeherrscht waren [ebd., S. 8–9].
 
-**Arten.** Eine eigene Fachquelle mit Artenlisten der Bodenvegetation, Moose, Pilze und Tiere von Thüringer Fichtenforsten wurde nicht gefunden. Belegt sind nur:
+**Arten.** Zur Bodenvegetation, zu Moosen, Vögeln und Pilzen siehe den Abschnitt „Lebewelt (Ergänzung 2026-12-20)“ (u. a. Wiederholungsaufnahmen im Mittleren Thüringer Wald). Darüber hinaus belegt:
 - Baumschicht: Fichte, beigemischt Lärche, Douglasie, Buche (Baumartenstatistik, [ffk-gotha-2024-bwi4-thueringen, S. 4]).
 - Für die natürlichen Fichtenwälder der Kammlagen nennt der Steckbrief 9410 Heidelbeere, Wolliges Reitgras, Draht-Schmiele usw. (siehe `bergmischwald-und-fichtenwald-9410.md`). Ob diese Arten in den Wirtschaftsforsten der tieferen Lagen in gleicher Weise vorkommen, ist nicht belegt.
 - Fauna: Auerhuhn und Haselhuhn sind in Thüringen vom Aussterben bedroht und brauchen nach ThüringenForst alte, lichte Wälder; ThüringenForst hat in Ostthüringer Forstämtern auf 170 ha Fichte gezielt entnommen („Entfichtung“), um lichte Strukturen zu schaffen [thueringenforst-2017-raufusshuhnbericht-mi, Seite 1]. Siehe `../arten/auerhuhn.md`.
@@ -75,6 +75,18 @@ Nach dem Absterben entsteht auf den Kalamitätsflächen meist rasch Naturverjün
 
 **Rote Liste Thüringen 2021** [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]: Der Biotoptyp „Fichtenforste“ ist ungefährdet, Bestand sehr häufig, kurzfristig mäßige Abnahme. Naturnahe Fichtenwälder der Hochlagen werden getrennt bewertet (siehe `bergmischwald-und-fichtenwald-9410.md`). Vollständige Übersicht: `../arten/rote-liste-thueringen-waldarten.md`.
 
+## Lebewelt (Ergänzung 2026-12-20)
+
+Übersicht in den Einträgen `../arten/lebewelt-*.md`. Hier nur, was diesen Waldtyp betrifft.
+
+- **Bodenvegetation:** Fichtenforsten auf Standorten des Hainsimsen-Buchenwaldes wurden u. a. im Mittleren Thüringer Wald wiederholt aufgenommen (22 Aufnahmen, 460–790 m). Ab etwa 65 Jahren liegt die Deckung der Baumschicht meist unter 75 %. Dann bildet sich eine typische Kraut- und Moosschicht aus Harz-Labkraut, Breitblättrigem Dornfarn, Heidelbeere, Drahtschmiele und Moosen wie *Dicranum scoparium*, *Plagiothecium curvifolium* und *Pohlia nutans* [zerbe-1994-fichtenforstgesellschaft, S. 76]. Die Drahtschmiele erreicht in Altbeständen bis 100 % Deckung. Auf sonnseitigen Hängen des Thüringer Waldes liegt Rohhumus bis 12 cm dick [ebd., S. 76–77]. Ebereschen-Verjüngung ist hochstet, die Fichte verjüngt sich gut [ebd.]. Junge Stangenhölzer sind fast moosfrei [marstaller-2012-moose-uhlstaedter-heide, S. 38].
+- **Licht und Artenzahl:** Unter 113-jähriger Fichte kommen etwa 11,6 % des Freilandlichts am Boden an, unter 39-jähriger nur 2,3 % [weckesser-schmidt-2004-luzulo-fagetum, S. 201]. Im Solling stieg die Artenzahl der Krautschicht unter Fichte 1966–2000 von 16 auf 29 [ebd., S. 197].
+- **Nach Schneebruch und Kahlschlag (Thüringer Wald, 650–750 m):** Zuerst wachsen Weidenröschen und Greiskraut. Nach 3–5 Jahren breiten sich Flatter- und Knäuelbinse (10–25 % Deckung), Seggen (8–30 %) und Kleiner Ampfer (10–30 %) aus. Die Binsen häufen sich auf Rückelinien und zeigen dort Bodenverdichtung an. Auf Rotliegendem entstehen stattdessen Himbeer-Schlagfluren [henkel-1989-schneebruchflaechen-thueringer-gebirge, S. 275–278].
+- **Vögel:** Fichtenwälder tragen 25–45 Revierpaare je 10 ha. Am häufigsten sind Buchfink (11,7 je 10 ha), Wintergoldhähnchen, Rotkehlchen und Tannenmeise [oelke-1981-fichtenwald-westharz-voegel, Tab. 15]. Auf Störungsflächen gewinnen Baumpieper, Fitis und Heckenbraunelle, während Tannenmeise und Buchfink verlieren. Unberäumte Flächen sind artenreicher als beräumte [graser-2023-stoerung-harz-voegel].
+- **Pilze:** Die Fichte bildet Ektomykorrhiza, etwa mit Ocker-Täubling und Steinpilz [peter-treindl-2022-mykorrhizapilze]. Nach dem Absterben der Fichte bleibt kaum Mykorrhiza im Boden [kutscheidt-martens-2023-pilzwurzeln].
+- **Insekten:** Ein hoher Anteil gebietsfremder Baumarten ging in den Exploratorien mit stärkerem Insektenrückgang einher [staab-2023-insektenrueckgang-wald, Discussion].
+- **Waldameisen:** Rote Waldameisen tragen in Massenjahren bis zu 1 Mio. Larven der Kleinen Fichtenblattwespe je Volk ein [fuerjes-miko-2025-waldameisen].
+
 ## Bedeutung für Waldbesitzer
 
 Fichtenforst ist der Waldtyp mit dem höchsten Zuwachs, aber auch dem höchsten Ausfallrisiko. Wer heute einen Fichtenbestand besitzt, sollte Mischbaumarten (Buche, Tanne, Bergahorn, Douglasie je nach Standort) einbringen; die Empfehlungen je Standort stehen im Thüringer Tabellenwerk.
@@ -87,6 +99,6 @@ Fichtenforst ist der Waldtyp mit dem höchsten Zuwachs, aber auch dem höchsten 
 
 ## Offene Fragen
 
-- Bodenvegetation, Moose, Pilze und Fauna von Thüringer Fichtenforsten (keine Fachquelle gefunden).
+- Thüringer Siedlungsdichten von Vögeln und Kleinsäugern in Fichtenforsten; Bodenvegetation nach den Kalamitäten seit 2018.
 - Fichtenfläche je Wuchsgebiet und Höhenstufe.
 - Aktueller Fichtenvorrat nach BWI 4.

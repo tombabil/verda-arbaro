@@ -2,9 +2,9 @@
 titel: Bergmischwald Fichte-Tanne-Buche und montane Fichtenwälder (LRT 9410) der Kammlagen
 thema: waldtypen
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Thüringen, Hoch- und Kammlagen von Thüringer Wald und Schiefergebirge
-quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, arenhoevel-2017-fichte-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, bmu-2020-ffh-bericht-2019-lrt, dwd-2024-klimamittel-1991-2020, huth-2020-wiederbewaldung-kyrill, ffk-gotha-2024-bwi4-thueringen, lwf-2014-kartieranleitung-auerhuhn, thueringenforst-2017-raufusshuhnbericht-mi, pefc-thueringen-2025-waldbericht, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen]
+quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, arenhoevel-2017-fichte-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, bmu-2020-ffh-bericht-2019-lrt, dwd-2024-klimamittel-1991-2020, huth-2020-wiederbewaldung-kyrill, ffk-gotha-2024-bwi4-thueringen, lwf-2014-kartieranleitung-auerhuhn, thueringenforst-2017-raufusshuhnbericht-mi, pefc-thueringen-2025-waldbericht, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, sachsenforst-2016-naturverjuengung, hellmann-1998-brockenurwald-voegel, dwd-2026-phaenologie-jahresmelder, van-der-linde-2018-ektomykorrhiza]
 ---
 
 # Bergmischwald und montane Fichtenwälder der Kammlagen
@@ -104,6 +104,17 @@ Auf natürlichen Fichtenstandorten dominiert nach Störungen in der Regel wieder
 ## Streitpunkte
 
 - **Wie natürlich ist Fichte in den Kammlagen?** PNV-Karte: natürliche Fichtenwälder nur kleinflächig [arenhoevel-2017-fichte-thueringen, S. 82]. Korrektur 2026-12-19: Die 479 ha sind die LRT-Fläche nach Frischbier et al. 2013, keine Angabe der PNV-Karte. Die PNV-Karte selbst weist Fichten-Moorwald (S 20) auf 13,1 km² aus und Fichtenwälder sonst nur als Komplexanteil in L 62T (29,3 km²); die flächig herrschende Hochlagen-PNV ist ein buchendominierter Wollreitgras-Fichten-Tannen-Buchenwald [bushart-suck-2008-pnv-thueringen, S. 47–48, 59]. Das Werk nennt die Frage einer natürlichen Fichtenstufe selbst kontrovers [ebd., S. 9]. LRT-Steckbriefe: Fichtendominierte Wälder auf hochmontanen Sonderstandorten des Thüringer Waldes werden ausnahmsweise als Wald-LRT erfasst [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Einleitung S. 4 (PDF-S. 5), Abschnitt 3.3.1]; Fichtenwälder auf unvernässten Normalstandorten nur als Einzelfallentscheidung von TLWJF und TLUG [ebd., Steckbrief 9410, S. 2]. Beide Aussagen widersprechen sich nicht, zeigen aber, dass die Hochlagen-Fichtenwälder auf Plateaus nur „im Einzelfall“ anerkannt werden – die Grenze ist fachlich unscharf.
+
+## Lebewelt (Ergänzung 2026-12-20)
+
+Übersicht in den Einträgen `../arten/lebewelt-*.md`. Hier nur, was diesen Waldtyp betrifft.
+
+- **Zeigerwerte (eigene Auswertung):** Das EIVE-Mittel der kennzeichnenden Krautschicht-Arten des montanen Fichtenwaldes (9410) liegt bei L 4,0, M 4,8, R 2,7 und N 3,1 [dengler-2023-eive, Ergänzungsmaterial 8]. Das Wollige Reitgras hat die Ellenberg-Werte L 6, F 7, R 2, N 2 [schmidt-2011-waldartenliste-gefaesspflanzen, Tab. 2].
+- **Reitgras:** In den sächsischen Kammlagen entstanden nach immissionsbedingter Auflichtung und starkem Verbiss dichte Decken des Wolligen Reitgrases. Sie hemmen die Verjüngung bis heute [sachsenforst-2016-naturverjuengung].
+- **Vögel:** Im montanen Fichten-Naturwald am Brocken leben im Mittel 20,4 Brutpaare je 10 ha. Am häufigsten sind Buchfink, Rotkehlchen, Tannenmeise, Zaunkönig und Wintergoldhähnchen; dazu kommen Ringdrossel und Sperlingskauz. Die Dichte schwankt mit der Fichtensamenernte um bis zu 50 %. Zugvögel kommen etwa 5 Wochen später an als im Vorland [hellmann-1998-brockenurwald-voegel, Tab. 9, S. 117].
+- **Jahreslauf:** In Thüringen setzen Blüte und Austrieb je 100 m Höhe 1,5 bis 6 Tage später ein, die Buchen-Blattentfaltung 1,5 Tage, die Haselblüte 5,9 Tage [dwd-2026-phaenologie-jahresmelder].
+- **Pilze:** Nadelbäume haben mehr Spezialisten unter den Mykorrhizapilzen als Laubbäume. Ab etwa 5,8 kg N/ha und Jahr verändern sich die Gemeinschaften deutlich [van-der-linde-2018-ektomykorrhiza, Z. 142–153].
+- **Auerhuhn:** siehe `../arten/auerhuhn.md`.
 
 ## Bedeutung für Waldbesitzer
 
