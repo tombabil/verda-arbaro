@@ -352,8 +352,8 @@
   "geltung": "Nationalpark Bayerischer Wald",
   "quelle": "seidl-2016-buchdrucker-treiber",
   "fundstelle": "Abschnitt Landschaftsebene",
-  "status": "offen",
-  "anmerkung": "Nach Kautz et al. 2011, dort nicht selbst gelesen; Seidl et al. nutzen den Wert als Schwelle. Nationalpark ohne Bekämpfung."
+  "status": "umstritten",
+  "anmerkung": "Nach Kautz et al. 2011, dort nicht selbst gelesen; Seidl et al. nutzen den Wert als Schwelle. Nationalpark ohne Bekämpfung. Der Wert steht nicht in der dort zitierten Primärarbeit (Kautz u. a. 2011); diese nennt 65,7 % innerhalb 100 m und 96,4 % innerhalb 500 m. Siehe em-buchdrucker-neubefall-anteil-100m-npbw."
  },
  {
   "id": "rs-kaefer-tatra-befallsflaeche-anteil",

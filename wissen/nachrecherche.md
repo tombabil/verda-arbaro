@@ -632,3 +632,11 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 - Wildbretpreis Dam- und Muffelwild (`jv-wildbret-dam-muffel-th-erfurt`) in den Parametersatz übernehmen.
 - Nicht frei zugänglich: Zusatzmaterial zu Bödeker u. a. 2023 (Dichte-Verbiss-Beziehung), Sodeikat & Pohlmeyer 2003, Keuling u. a. 2008, Jarnemo & Wikenros 2014, Bonnot u. a. 2020.
 - Wolf-Kennzahlen in `wild-jagd.json` nachziehen (siehe Abschnitt Wolf).
+
+## Aus dem Ereignismodul Stand 4, Buchdrucker (20.12.2026)
+
+- Wirkungskurve der Sanierung (Entnahme befallener Bäume): keine belastbare Quelle; Hinweise nur aus Kurzfassungen (Wirkung erst ab 80–95 % Entnahme in Modellstudien).
+- Ausbreitungskern und Nestgrößen in bewirtschafteten Wäldern, möglichst Thüringen; der verwendete Kern stammt aus einem Nationalpark ohne Bekämpfung.
+- Erneuerung der Disposition (ρ): nicht gemessen, stärkster Hebel auf die Zukunft der Fichte im Modell.
+- Thüringer Reihe Sturmholz und Käferholz vor 2006; Bundesreihe 1990–2005.
+- Nicht frei zugänglich: Potterf u. a. 2019, Hlásny u. a. 2021, Marini u. a. 2017, Dobor u. a. 2020, Fahse & Heurich 2011, Stadelmann u. a. 2013/2014 (Fachartikel).
