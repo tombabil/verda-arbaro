@@ -576,3 +576,16 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 - **Spätfrost.** Neigungsschwelle für Kaltluftlagen in Grad und Häufigkeit je Lage fehlen.
 - **Ernte am Hang.** Erosionsraten auf Rückegassen in der Falllinie und Thüringer Vorgaben zu Hangneigung und Ernteverfahren nicht gefunden.
 - **Lizenz von Schmidt u. a. 2009 klären,** bevor der Topex-Koeffizient in der Simulation verwendet wird.
+
+## Aus der Recherche Rewilding in Thüringen (20.12.2026)
+
+- Amtliche Gebietsliste der 5-%-Kulisse nutzungsfreier Wälder mit Flächen (Karte zu Landtagsdrucksache 8/411 oder Geodatensatz „Waldflächen mit Nutzungsverzicht“).
+- Possen: Wurde die Erstattung an die Landesforstanstalt über 2025 hinaus verlängert?
+- Förderrichtlinie Biber: erlassen, und mit welchen Sätzen?
+- Amtlicher Luchs-Monitoringbericht 2025/26 (Tierzahl, Reproduktion, Verluste).
+- Zweite Wiederholungsinventur im Nationalpark Hainich (2019–2023), besonders Totholz nach der Dürre; Inventurband „Erforschen“ Bd. 3 (2012) nur käuflich.
+- Auerhuhn: Bestandszahl nach 2016; Antwort der Landesregierung auf Drucksache 8/3458.
+- Noch nicht recherchiert: Wildkatzen-Rettungsnetz, Schwarzstorch, Uhu, Wanderfalke, Habichtskauz, Lachs in der Werra; Auenrenaturierung an Werra, Saale und Unstrut (Flächenbilanz); weitere Ganzjahresweiden und KULAP-Sätze für Ganzjahresbeweidung.
+- Hohe Schrecke: rechtliche Sicherung der 766,7 ha nach dem Kauf; widersprüchliche Flächenangaben (2.000 bis knapp 3.000 ha Wildnis).
+- Kommunen und Private in der Kulisse (1.285 ha): Art und Dauer der vertraglichen Sicherung; Entschädigung für Private.
+- Widersprüche: Datum des Kabinettsbeschlusses (23.11. oder 04.12.2018); Biberbestand 800 (2024) gegen 1.300 (2026); Moorprojekt Thüringer Wald 42 Moore/6.100 ha gegen 75 Moorkörper/6.500 ha.
