@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Wissensbasis: Beschaffungsliste `wissen/beschaffungsliste.md` mit allen Werken, die noch gebraucht werden und nicht frei verfügbar waren; sie wird nach jeder Recherche fortgeschrieben.
 - Wissensbasis: Gegenprüfung der Wildwerte. 564 Kennzahlen zu Verbiss, Schäle, Muffel- und Damwild unabhängig an der Fundstelle nachgelesen; 35 Werte berichtigt, weitere herabgestuft oder in der Fundstelle präzisiert.
 - Wissensbasis: Praxisstimmen, zweite Runde. 66 weitere Videos und Podcastfolgen (zusammen 127), fünf neue Einträge unter `wissen/medien/` (Wasser, Moor und Biber; Wolf und Luchs; Borkenkäfer und Waldschutz; Naturschutz im Wirtschaftswald; Forstunternehmer und Holzernte), vier erweiterte Einträge, 66 Quellen-Steckbriefe. Meinungen sind als Meinungen geführt.
 - Wissensbasis: Übrige Wildarten Thüringens. 18 Einträge, darunter ausführlich Muffelwild und Waschbär, dazu Damwild, Rotwildgebiete, Sika, Gams, Wisent und Elch, Raubwild und Neozoen, Fischotter, Nieder- und Federwild, Eichelhäher, Afrikanische Schweinepest und weitere Wildkrankheiten, Wildunfälle, Wildtiermonitoring und Fallenjagd; 631 Kennzahlen, 93 Quellen-Steckbriefe.
