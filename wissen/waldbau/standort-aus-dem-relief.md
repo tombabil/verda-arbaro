@@ -25,7 +25,7 @@ Dieser Eintrag behandelt, wie das Relief den Wasserhaushalt, das Wachstum und di
   - Bayerische Inventur: bis etwa 2,5 m mehr Höhe in Mulden und an Unterhängen (eigene Ablesung) [brandl-2014-standortsindex-fichte-bayern, S. 2636–2637, Abb. 7].
   - Die Exposition wirkt schwächer und nicht überall in dieselbe Richtung: 1–2,3 m bei der Fichte, je nach Region ein anderes Optimum [schadauer-1999-oberhoehenbonitaet-fichte, S. 104].
   - Nur auf steilen, flachgründigen Kalkhängen gibt es große Unterschiede. Bei der Buche in Tuttlingen wuchsen herrschende Bäume am Südwesthang 4,8 m niedriger und rund 19 % langsamer in die Dicke als am Nordosthang [vandermaaten-2012-buche-exposition-tuttlingen, Tab. 1].
-- **Verjüngung.** In Pflanzenhöhe sind Frostmulden in einer Spätfrostnacht rund 4–5 K kälter als ein nahe gelegener Hang [gallo-2014-spaetfrost-frostmulden, S. 38, Tab. 2].
+- **Verjüngung.** In Pflanzenhöhe sind Frostmulden in einer Spätfrostnacht rund 4–5 K kälter als ein nahe gelegener Hang [gallo-2014-spaetfrost-frostmulden, S. 37, Tab. 2].
   - Auf Südlagen ist die Verjüngung lückiger [fidej-2018-verjuengung-windwurf-slowenien, Ergebnisse], die Gesamtdichte hing aber nicht von der Exposition ab.
   - Hangneigung beeinflusste den Verbiss in einer Schweizer Studie nicht [angst-kupferschmid-2023-verbiss-buchenwald, Abschnitt 3.3].
 - **Geländekennwerte.** Für die Simulation reichen wenige Größen: Hangposition (TPI oder Wölbung), Wärmebelastung aus Exposition und Neigung (Heat Load Index), ein Feuchteindex und die Gründigkeit aus der Standortskarte.
@@ -155,7 +155,7 @@ Innerhalb der Hangklassen hängt der Frischegrad laut Schlüssel von Neigung, Su
 
 **Hangposition: der verlässlichste Reliefeffekt.**
 - **Österreich, Fichte** [schadauer-1999-oberhoehenbonitaet-fichte, S. 107–109, Tab. 46–47]:
-  - Oberhang: Faktor 0,91–0,92 auf die Oberhöhenbonität. Unterhang: Faktor 1,03–1,10.
+  - Oberhang: Faktor 0,91–0,96 auf die Oberhöhenbonität. Unterhang: Faktor 1,03–1,09.
   - Der Autor fasst zusammen: Das Relief verschiebt die Oberhöhenbonität um 1–3 m.
   - Mit dem Relief ändern sich oft auch Wasserhaushalt und Vegetation, was die Unterschiede verstärkt.
 - **Bayern, Fichte, 1.002 BWI-Punkte.**
@@ -200,7 +200,7 @@ Innerhalb der Hangklassen hängt der Frischegrad laut Schlüssel von Neigung, Su
 ### 4. Wirkung auf die Verjüngung
 
 **Spätfrost in Mulden: gut belegt.**
-- **Mulde gegen Hang.** Isergebirge, Frostnacht im Mai 2011, Minimum in 30 cm Höhe [gallo-2014-spaetfrost-frostmulden, S. 38, Tab. 2]:
+- **Mulde gegen Hang.** Isergebirge, Frostnacht im Mai 2011, Minimum in 30 cm Höhe [gallo-2014-spaetfrost-frostmulden, S. 37, Tab. 2]:
   - Talboden −12,4 °C, Hang −7,0 °C, also 5,4 K Unterschied.
   - 2012: 4,3 K.
 - **Bodennähe.** In 30 cm Höhe gibt es deutlich mehr Froststunden als in 2 m. Hänge und Rücken wenige Meter über dem Talboden erleben kaum Spätfrost [ebd., S. 38–40].
@@ -240,7 +240,7 @@ Die übertragenen Faktoren lassen sich an den Thüringer Traktecken der Bundeswa
 Bezug für Tallage und Plateaulage sind Ebene und Hanglage zusammen; Bezug für Sonn- und Schatthang ist die ebene Lage. Tallagen sind schwach besetzt (3 bis 48 Bäume je Baumart), die Werte dort entsprechend unsicher.
 
 **Befunde.**
-- **Plateau- und Kammlagen sind bei allen sechs Baumarten schlechter:** Fichte und Kiefer um rund 6 %, Buche, Eiche und Lärche um 10 bis 15 %, übriges Laubholz (Esche, Ahorn, Hainbuche, Linde) um rund 23 %. Der Abschlag ist bei Laubholz größer als der aus Österreich übertragene Fichtenfaktor (0,91–0,92).
+- **Plateau- und Kammlagen sind bei allen sechs Baumarten schlechter:** Fichte und Kiefer um rund 6 %, Buche, Eiche und Lärche um 10 bis 15 %, übriges Laubholz (Esche, Ahorn, Hainbuche, Linde) um rund 23 %. Der Abschlag ist bei Laubholz größer als der aus Österreich übertragene Fichtenfaktor (0,91–0,96).
 - **Tallagen sind besser,** gesichert bei Kiefer und übrigem Laubholz (+13 bis +15 %), bei Fichte an der Grenze (+11 %).
 - **Exposition:** Schatthänge liegen bei allen Baumarten über der ebenen Lage (+2 bis +9 %, gesichert bei Buche und Lärche); Sonnhänge fallen nur bei Eiche (−8 %) und in der Tendenz bei übrigem Laubholz (−7 %) ab. Der Unterschied Schatt- gegen Sonnhang beträgt bei Buche rund 7 Prozentpunkte. Das stützt die Annahme eines Optimums auf der Schattseite.
 - **Neigung:** bei Laubholz, Kiefer und Lärche 3 bis 6 % weniger Höhe je 10°, bei Fichte kein Effekt.
@@ -263,7 +263,7 @@ Alle Werte mit Fundstelle stehen in `zahlen/standort-relief.json` (Kennungen `sr
 | eben bis | 3° (5 %) | [nfp-2007-schaetzrahmen-bergland, S. 3] |
 | Steilhanglage H (ostdeutsches Verfahren) | über 25° | [buresch-2023-standortserkundung-sachsen-anhalt, S. 34] |
 | Strahlung Süd 28° / Ost-West / Nord (Vegetationszeit, 47,5° N) | +11 % / bis +9 % / bis −21 % | [weis-goettlein-2009-wasserhaushalt-bergwald, S. 26–27] |
-| Oberhöhenbonität Fichte, Ober- gegen Unterhang | 1–3 m; Faktor 0,91–0,92 bzw. 1,03–1,10 | [schadauer-1999-oberhoehenbonitaet-fichte, S. 107–109] |
+| Oberhöhenbonität Fichte, Ober- gegen Unterhang | 1–3 m; Faktor 0,91–0,96 bzw. 1,03–1,09 | [schadauer-1999-oberhoehenbonitaet-fichte, S. 107–109] |
 | Fichte auf Rendzina | Faktor 0,89–0,90 | [schadauer-1999-oberhoehenbonitaet-fichte, Tab. 47] |
 | Exposition Fichte (60 % Neigung) | 1–2,3 m, Optimum regional verschieden | [schadauer-1999-oberhoehenbonitaet-fichte, S. 104] |
 | Buche flachgründiger Kalk, SW gegen NO | −4,8 m Höhe; Jahrring Faktor 0,81 | [vandermaaten-2012-buche-exposition-tuttlingen, Tab. 1] |
@@ -298,7 +298,7 @@ Alle Werte mit Fundstelle stehen in `zahlen/standort-relief.json` (Kennungen `sr
 4. **Gründigkeit und Feuchtestufe** aus der Thüringer Standortskarte (Feld STD_EINH, Feuchtestufe 1–4/X; Zusatz U, v) [thueringenforst-2026-forstliche-geodaten]. Wo die Karte eine Feuchtestufe hat, geht sie vor; das Relief verfeinert nur innerhalb eines Polygons.
 
 **Belegte Faktoren (Spannen, nicht Punktwerte).**
-- Bonität Oberhang/Kuppe: Faktor 0,91–0,92; Unterhang/Mulde: 1,03–1,10 (Fichte, Österreich) [schadauer-1999-oberhoehenbonitaet-fichte, Tab. 46–47].
+- Bonität Oberhang/Kuppe: Faktor 0,91–0,96; Unterhang/Mulde: 1,03–1,09 (Fichte, Österreich) [schadauer-1999-oberhoehenbonitaet-fichte, Tab. 46–47].
 - Bonität auf Rendzina gegenüber tiefgründigem Kalkboden: 0,89–0,90 (Fichte) [ebd., Tab. 47].
 - Exposition: höchstens ±1 m auf mäßig geneigten Hängen; bis etwa 2–2,5 m nur bei steilen Hängen (60 % Neigung) [schadauer-1999-oberhoehenbonitaet-fichte, S. 104].
 - Spätfrost: Mulden und Täler (TPI-Klasse „Tal“, geringe Neigung) in Pflanzenhöhe 4–5 K kälter als Hänge [gallo-2014-spaetfrost-frostmulden, Tab. 2]. Auf Hängen kein Zuschlag, auch nicht auf Kahlflächen [radler-2010-kahlschlag-mikroklima].

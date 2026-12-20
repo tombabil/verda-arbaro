@@ -7,9 +7,9 @@
     "bezugsjahr": 2015,
     "geltung": "Thüringen, Staatswald der Landesforstanstalt (DO Waldbau ab 1.1.2015); Privatwald nur Orientierung",
     "quelle": "thueringenforst-2015-dienstordnung-waldbau",
-    "fundstelle": "S. 6; S. 12, 18, 21 (Schranken)",
+    "fundstelle": "S. 6; S. 12, 19, 21 (Schranken)",
     "status": "belegt",
-    "anmerkung": "Unterschreitung gilt als Mangel. Gleicher Wert für Fichte nach Arenhövel: klima-schaeden.json#mischungsanteil-min-fichte-th"
+    "anmerkung": "Unterschreitung gilt als Mangel. Gleicher Wert für Fichte nach Arenhövel: klima-schaeden.json#mischungsanteil-min-fichte-th. geprüft am 20.12.2026: Wert am Text bestätigt; Schrankentabellen stehen auf S. 19 und 21."
   },
   {
     "id": "wbvth-hauptbaumart-max",

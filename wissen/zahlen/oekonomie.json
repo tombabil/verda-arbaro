@@ -3254,12 +3254,12 @@
     "groesse": "Holzernte- und Rückekosten, Verfahren harvester-mittelblock",
     "wert": 15,
     "einheit": "€/Fm",
-    "bezugsjahr": 2025,
+    "bezugsjahr": 2016,
     "geltung": "Deutschland, Referenzstudien 2004–2023 (überwiegend Süddeutschland)",
     "quelle": "fva-2025-bewertungsmatrix-holzernte",
     "fundstelle": "Bewertungsmatrix, Kostenspalte",
     "status": "belegt",
-    "anmerkung": "Referenzstudie 2016"
+    "anmerkung": "Referenzstudie 2016. geprüft am 20.12.2026: Kostenwert der Matrix stammt aus der Referenzstudie Harrer et al. 2016 und hat deren Kostenstand; die Matrix (2025) rechnet nicht auf heutige Preise um."
   },
   {
     "id": "erntekosten-fva-harvester-mit-vorruecken",
@@ -3277,19 +3277,20 @@
     "groesse": "Holzernte- und Rückekosten, Verfahren koenigsbronner-harvester",
     "wert": 14,
     "einheit": "€/Fm",
-    "bezugsjahr": 2025,
+    "bezugsjahr": 2007,
     "geltung": "Deutschland, Referenzstudien 2004–2023 (überwiegend Süddeutschland)",
     "quelle": "fva-2025-bewertungsmatrix-holzernte",
     "fundstelle": "Bewertungsmatrix, Kostenspalte",
     "status": "belegt",
-    "anmerkung": "Referenzstudie 2007"
+    "anmerkung": "Referenzstudie 2007. geprüft am 20.12.2026: Kostenwert aus Heindl & Pausch 2007 (Kostenstand 2007), von der Matrix 2025 unverändert übernommen."
   },
   {
     "id": "erntekosten-fva-motormanuell-laubholz",
+    "anmerkung": "geprüft am 20.12.2026: Referenzstudie der Matrix ist Forbrig (2004); Kostenstand 2004, Lohnniveau seither deutlich gestiegen.",
     "groesse": "Holzernte- und Rückekosten, Verfahren motormanuell-laubholz",
     "wert": 20,
     "einheit": "€/Fm",
-    "bezugsjahr": 2025,
+    "bezugsjahr": 2004,
     "geltung": "Deutschland, Referenzstudien 2004–2023 (überwiegend Süddeutschland)",
     "quelle": "fva-2025-bewertungsmatrix-holzernte",
     "fundstelle": "Bewertungsmatrix, Kostenspalte",
@@ -3297,10 +3298,11 @@
   },
   {
     "id": "erntekosten-fva-motormanuell-nadelholz",
+    "anmerkung": "geprüft am 20.12.2026: Referenzstudie der Matrix ist Forbrig (2004); Kostenstand 2004.",
     "groesse": "Holzernte- und Rückekosten, Verfahren motormanuell-nadelholz",
     "wert": 21,
     "einheit": "€/Fm",
-    "bezugsjahr": 2025,
+    "bezugsjahr": 2004,
     "geltung": "Deutschland, Referenzstudien 2004–2023 (überwiegend Süddeutschland)",
     "quelle": "fva-2025-bewertungsmatrix-holzernte",
     "fundstelle": "Bewertungsmatrix, Kostenspalte",
@@ -3311,12 +3313,12 @@
     "groesse": "Holzernte- und Rückekosten, Verfahren motormanuell-schwachholz",
     "wert": 55,
     "einheit": "€/Fm",
-    "bezugsjahr": 2025,
+    "bezugsjahr": 2004,
     "geltung": "Deutschland, Referenzstudien 2004–2023 (überwiegend Süddeutschland)",
     "quelle": "fva-2025-bewertungsmatrix-holzernte",
     "fundstelle": "Bewertungsmatrix, Kostenspalte",
     "status": "belegt",
-    "anmerkung": "Referenzstudie 2004"
+    "anmerkung": "Referenzstudie 2004. geprüft am 20.12.2026: Kostenstand der Referenzstudie Forbrig 2004; Vergleich mit preisangepassten Harvesterkosten nur nach eigener Preisanpassung sinnvoll."
   },
   {
     "id": "erntekosten-fva-roh-roh-laubholz",
@@ -3335,12 +3337,12 @@
     "groesse": "Holzernte- und Rückekosten, Verfahren starkholz-hang-motormanuell",
     "wert": 26,
     "einheit": "€/Fm",
-    "bezugsjahr": 2025,
+    "bezugsjahr": 2012,
     "geltung": "Deutschland, Referenzstudien 2004–2023 (überwiegend Süddeutschland)",
     "quelle": "fva-2025-bewertungsmatrix-holzernte",
     "fundstelle": "Bewertungsmatrix, Kostenspalte",
     "status": "belegt",
-    "anmerkung": "Referenzstudie 2012"
+    "anmerkung": "Referenzstudie 2012. geprüft am 20.12.2026: Kostenstand der Referenzstudie Sauter et al. 2012."
   },
   {
     "id": "erntekosten-fva-seilkran",

@@ -769,6 +769,7 @@
   },
   {
     "id": "buchdrucker-befall-2003-th",
+    "anmerkung": "geprüft am 20.12.2026: Die Menge gilt für das Borkenkäferjahr 2003 (ab Mai), nicht für das Kalenderjahr; das erklärt wahrscheinlich die Abweichung zur Kalenderjahresgrafik des Waldzustandsberichts (rund 0,33 Mio. Fm).",
     "groesse": "Buchdrucker, stehender Befall (Meldewesen)",
     "wert": 473400,
     "einheit": "Fm",
@@ -780,6 +781,7 @@
   },
   {
     "id": "buchdrucker-befall-2002-th",
+    "anmerkung": "geprüft am 20.12.2026: Bezug ist das Borkenkäferjahr 2002 (ab Mai), nicht das Kalenderjahr.",
     "groesse": "Buchdrucker, stehender Befall (Meldewesen)",
     "wert": 6800,
     "einheit": "Fm",

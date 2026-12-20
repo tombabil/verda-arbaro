@@ -26,7 +26,7 @@ Qualitätsstufen in diesem Eintrag: **A** = gelesene Messdaten aus Mitteleuropa,
 
 | Bestand | c (ha/m²) | Rechenweg |
 |---|---|---|
-| Buche | ≈ 0,12 | −ln(0,048)/25 |
+| Buche | ≈ 0,15 | c so gewählt, dass der Durchschnitt von exp(−c·G) über G = 15, 25 und 35 m²/ha 4,8 % ergibt (die einfache Rechnung −ln(0,048)/25 = 0,12 unterschätzt c, weil 4,8 % ein Mittel über drei Grundflächen ist) |
 | Eiche | ≈ 0,078 | Mittel aus −ln(0,287)/15 und −ln(0,076)/35 |
 | Kiefer | ≈ 0,034 | −ln(0,43)/25 |
 
@@ -37,7 +37,7 @@ Mischbestände liegen um 3,6 Prozentpunkte (zwei Arten) bis 9,2 Prozentpunkte (d
 
 **Nadelholz, gemessen (A für junge Bestände):** Unter 204 Messflächen in gleichaltrigen Nadelholzbeständen Frankreichs und Belgiens folgt der Durchlass der Globalstrahlung derselben Form T = exp(−b·G). Gemessene b-Werte: Fichte 0,079, Douglasie 0,090, Lärche (Vegetationszeit) 0,106, Kiefer 0,048 je m²/ha [sonohat-2004-lichtdurchlass-nadelholz, S. 634–635, Tab. II]. Daraus folgen bei 20 / 30 / 40 m²/ha etwa 21 / 9 / 4 % Licht unter Fichte, 16 / 7 / 3 % unter Douglasie, 12 / 4 / 1,5 % unter Lärche und 39 / 24 / 15 % unter Kiefer (eigene Rechnung, `slp-sonohat-licht-*`). Mit dem Alter wird b kleiner: im vereinfachten Modell um 1,2–1,5 % je Jahr über 20 Jahre (Fichte, Lärche, Kiefer), bei Douglasie um 0,6 % [ebd., Tab. II]. Bei 20 m²/ha liegt der Durchlass in 20 Jahre alten Beständen bei 5 %, in 80 Jahre alten bei über 40 % [ebd., S. 637, Abb. 6]. Nach einer Durchforstung lassen Fichte und Douglasie bei gleicher Grundfläche einige Jahre mehr Licht durch [ebd., S. 634, Gl. 7].
 
-- **Widerspruch zu den bisherigen Spielannahmen des Kerns (status umstritten):** Fichte und Douglasie lassen nach diesen Messungen mehr Licht durch als die Buche in der Ligot-Näherung (b 0,079–0,090 statt 0,121), Lärche im Sommer dagegen deutlich weniger als Kiefer (0,106 statt 0,034). Die Kiefer bestätigt die Ligot-Ableitung: im Alter 60–100 Jahre ergibt das Altersmodell 0,023–0,041 [ebd., Tab. II, eigene Rechnung], Ligot 0,034.
+- **Widerspruch zu den bisherigen Spielannahmen des Kerns (status umstritten):** Fichte und Douglasie lassen nach diesen Messungen mehr Licht durch als die Buche in der Ligot-Näherung (b 0,079–0,090 statt rund 0,146), Lärche im Sommer dagegen deutlich weniger als Kiefer (0,106 statt 0,034). Die Kiefer bestätigt die Ligot-Ableitung: im Alter 60–100 Jahre ergibt das Altersmodell 0,023–0,041 [ebd., Tab. II, eigene Rechnung], Ligot 0,034.
 - **Grenzen:** Fichte nur 20–36, Douglasie 18–31 Jahre alt; gemessen wurde Globalstrahlung, PAR wird stärker zurückgehalten [ebd., S. 630–631, S. 638]. Für die alten Fichtenbestände Thüringens ist die Alterskorrektur nicht gedeckt.
 - **Untergrenze des Lichts:** Andere Arbeiten fanden oberhalb von 15–30 m²/ha einen sehr niedrigen, von G unabhängigen Durchlass; bei Sonohat zeigen auch die dunkelsten Flächen noch einen G-Zusammenhang [ebd., S. 638–639]. Unter geschlossenem Buchenurwald kommen 1,9–3,3 % an (unten).
 

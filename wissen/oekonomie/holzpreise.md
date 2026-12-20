@@ -49,7 +49,7 @@ Holzpreise schwanken stark. Als 2018–2020 Stürme, Dürre und Borkenkäfer rie
 
 [bmleh-2026-holzmarktbericht-2025, S. 14]
 
-**Nachtrag 2026-12-19: Jahre vor der Kalamität (2015 = 100).** Der Holzmarktbericht 2021 zeigt dieselbe Indexreihe ab 2015 [bmel-2022-holzmarktbericht-2021, Druckseite 11]:
+**Nachtrag 2026-12-19: Jahre vor der Kalamität (2015 = 100).** Der Holzmarktbericht 2021 zeigt dieselbe Indexreihe ab 2015 [bmel-2022-holzmarktbericht-2021, Druckseite 10]:
 
 | Sorte | 2016 | 2017 | 2018 | 2019 |
 |---|---|---|---|---|
@@ -65,7 +65,7 @@ Holzpreise schwanken stark. Als 2018–2020 Stürme, Dürre und Borkenkäfer rie
 | Industrieholz Buche | 95,7 | 87,4 | 89,2 | 94,1 |
 | Brennholz Buche | 96,9 | 94,0 | 97,1 | 94,6 |
 
-Industrieholz Kiefer lag danach bei 61,4 (2020), 70,2 (2021) [bmel-2022-holzmarktbericht-2021, Druckseite 11], 95,0 (2022), 114,6 (2023), 99,2 (2024) und 112,9 (2025) [bmleh-2026-holzmarktbericht-2025, S. 14]. Damit liegt eine durchgehende Jahresreihe 2015–2025 vor. Die Werte 2019–2021 stimmen in beiden Berichten überein.
+Industrieholz Kiefer lag danach bei 61,4 (2020), 70,2 (2021) [bmel-2022-holzmarktbericht-2021, Druckseite 10], 95,0 (2022), 114,6 (2023), 99,2 (2024) und 112,9 (2025) [bmleh-2026-holzmarktbericht-2025, S. 14]. Damit liegt eine durchgehende Jahresreihe 2015–2025 vor. Die Werte 2019–2021 stimmen in beiden Berichten überein.
 
 ### Euro-Preise Landesbetrieb Sachsen-Anhalt (€/Fm o. R.)
 

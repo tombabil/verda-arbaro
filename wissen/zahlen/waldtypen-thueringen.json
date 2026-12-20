@@ -2109,6 +2109,7 @@
  },
 {
   "id": "pnv-stufe-collin-obergrenze",
+  "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
   "groesse": "Obergrenze der collinen Stufe",
   "spanne": [
    200,
@@ -2134,10 +2135,11 @@
   "quelle": "bushart-suck-2008-pnv-thueringen",
   "fundstelle": "S. 12–13",
   "status": "belegt",
-  "anmerkung": "Stufen überlappen"
+  "anmerkung": "Stufen überlappen. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
  },
 {
   "id": "pnv-stufe-montan",
+  "anmerkung": "Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus.",
   "groesse": "Hauptbereich der montanen Stufe",
   "spanne": [
    400,
@@ -2163,7 +2165,7 @@
   "quelle": "bushart-suck-2008-pnv-thueringen",
   "fundstelle": "S. 13, 47",
   "status": "belegt",
-  "anmerkung": "in schattigen Nordhangschluchten bis 600 m herab; Stufenumkehr in Kaltluftmulden"
+  "anmerkung": "in schattigen Nordhangschluchten bis 600 m herab; Stufenumkehr in Kaltluftmulden. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
  },
 {
   "id": "pnv-fichtenwald-untergrenze",
@@ -2178,7 +2180,7 @@
   "quelle": "bushart-suck-2008-pnv-thueringen",
   "fundstelle": "S. 128",
   "status": "belegt",
-  "anmerkung": "Südwesten ab 900 m, Nordosten ab 800 m; Standortpotenzial unter 0,1 %"
+  "anmerkung": "Südwesten ab 900 m, Nordosten ab 800 m; Standortpotenzial unter 0,1 %. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
  },
 {
   "id": "pnv-buche-hoehenamplitude",

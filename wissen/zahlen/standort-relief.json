@@ -418,10 +418,10 @@
  },
  {
   "id": "sr-fichte-oberhang-faktor",
-  "groesse": "Faktor der Oberhöhenbonität der Fichte am Oberhang (aus dem Koeffizienten −0,08 bis −0,09 auf logarithmischer Skala)",
+  "groesse": "Faktor der Oberhöhenbonität der Fichte am Oberhang (aus den Koeffizienten −0,04 bis −0,09 auf logarithmischer Skala)",
   "spanne": [
    0.91,
-   0.92
+   0.96
   ],
   "einheit": "Faktor",
   "bezugsjahr": 1980,
@@ -429,14 +429,14 @@
   "quelle": "schadauer-1999-oberhoehenbonitaet-fichte",
   "fundstelle": "S. 108, Tab. 46–47",
   "status": "belegt",
-  "anmerkung": "Umgerechnet als exp(Koeffizient); eigene Rechnung."
+  "anmerkung": "Umgerechnet als exp(Koeffizient); eigene Rechnung. geprüft am 20.12.2026: In Tab. 46–47 stehen für den Oberhang −0,08, −0,09, −0,04 und −0,08; ein Validierungsmodell (Intermediär) hat unplausibel +0,07. Spanne daher 0,91–0,96 statt 0,91–0,92."
  },
  {
   "id": "sr-fichte-unterhang-faktor",
-  "groesse": "Faktor der Oberhöhenbonität der Fichte am Unterhang (aus dem Koeffizienten +0,03 bis +0,10 auf logarithmischer Skala)",
+  "groesse": "Faktor der Oberhöhenbonität der Fichte am Unterhang (aus den Koeffizienten +0,03 bis +0,09 auf logarithmischer Skala)",
   "spanne": [
    1.03,
-   1.1
+   1.09
   ],
   "einheit": "Faktor",
   "bezugsjahr": 1980,
@@ -444,7 +444,7 @@
   "quelle": "schadauer-1999-oberhoehenbonitaet-fichte",
   "fundstelle": "S. 108, Tab. 46–47",
   "status": "belegt",
-  "anmerkung": "Umgerechnet als exp(Koeffizient); eigene Rechnung."
+  "anmerkung": "Umgerechnet als exp(Koeffizient); eigene Rechnung. geprüft am 20.12.2026: Der frühere Höchstwert +0,10 war der standardisierte Beta-Wert, nicht der Koeffizient; größter Unterhang-Koeffizient in Tab. 46–47 ist +0,09 (Karbonat, Validierungsmodell)."
  },
  {
   "id": "sr-fichte-rendzina-faktor",
@@ -611,9 +611,9 @@
   "bezugsjahr": 2011,
   "geltung": "Isergebirge (CZ), Freiflächen, 3./4. Mai 2011",
   "quelle": "gallo-2014-spaetfrost-frostmulden",
-  "fundstelle": "S. 38, Tab. 2",
+  "fundstelle": "S. 37, Tab. 2",
   "status": "belegt",
-  "anmerkung": "−12,4 gegen −7,0 °C; 2012: −7,8 gegen −3,5 °C (4,3 K); in 200 cm Höhe 4,9 K."
+  "anmerkung": "−12,4 gegen −7,0 °C; 2012: −7,8 gegen −3,5 °C (4,3 K); in 200 cm Höhe 4,9 K. geprüft am 20.12.2026: Werte bestätigt; Tab. 2 steht auf S. 37. Die Tabelle gibt die Minima von Mai und Juni je Station an; für den Hang ist die Nacht nicht ausdrücklich genannt."
  },
  {
   "id": "sr-spaetfrost-kahlschlag-hang",

@@ -9,7 +9,7 @@
     "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 23 Abs. 1 ThürWaldG",
     "status": "belegt",
-    "anmerkung": "Maßgebliche Kennzahl; Dublette kauf-wiederaufforstungsfrist-th (kauf.json) verweist hierher. Maßgebliche Kennzahl; Dublette waldbau-wiederbewaldungsfrist-th (waldbau.json) verweist hierher. verlängerbar auf Antrag (§ 23 Abs. 4); Naturverjüngung genügt"
+    "anmerkung": "Maßgebliche Kennzahl; Dublette kauf-wiederaufforstungsfrist-th (kauf.json) verweist hierher. Maßgebliche Kennzahl; Dublette waldbau-wiederbewaldungsfrist-th (waldbau.json) verweist hierher. verlängerbar auf Antrag (§ 23 Abs. 4); Naturverjüngung genügt. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "recht-wald-verlichtung-schwelle-th",
@@ -21,7 +21,7 @@
     "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 23 Abs. 1 ThürWaldG",
     "status": "belegt",
-    "anmerkung": "Pflicht greift unterhalb dieses Werts"
+    "anmerkung": "Pflicht greift unterhalb dieses Werts. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "recht-wald-mindestalter-nadelholz-th",
@@ -33,7 +33,7 @@
     "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 24 Abs. 2 ThürWaldG",
     "status": "belegt",
-    "anmerkung": "Maßgebliche Kennzahl; Dublette waldbau-mindestalter-abtrieb-nadelholz-th (waldbau.json) verweist hierher. Ausnahmen: geschädigte Bestände, Endnutzung im Betriebsplan, Antrag nach § 24 Abs. 3"
+    "anmerkung": "Maßgebliche Kennzahl; Dublette waldbau-mindestalter-abtrieb-nadelholz-th (waldbau.json) verweist hierher. Ausnahmen: geschädigte Bestände, Endnutzung im Betriebsplan, Antrag nach § 24 Abs. 3. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "recht-wald-mindestalter-laubholz-th",
@@ -45,7 +45,7 @@
     "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 24 Abs. 2 ThürWaldG",
     "status": "belegt",
-    "anmerkung": "Maßgebliche Kennzahl; Dublette waldbau-mindestalter-abtrieb-laubholz-th (waldbau.json) verweist hierher. Ausnahmen wie bei Nadelholz; Weichlaubholz und Niederwald ausgenommen"
+    "anmerkung": "Maßgebliche Kennzahl; Dublette waldbau-mindestalter-abtrieb-laubholz-th (waldbau.json) verweist hierher. Ausnahmen wie bei Nadelholz; Weichlaubholz und Niederwald ausgenommen. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "recht-wald-kahlschlag-vorratsgrenze-th",
@@ -57,7 +57,7 @@
     "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 24 Abs. 2 und 4 ThürWaldG",
     "status": "belegt",
-    "anmerkung": "Maßgebliche Kennzahl; Dublette waldbau-kahlschlag-vorratsgrenze-th (waldbau.json) verweist hierher."
+    "anmerkung": "Maßgebliche Kennzahl; Dublette waldbau-kahlschlag-vorratsgrenze-th (waldbau.json) verweist hierher. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "recht-wald-kahlschlag-flaechengrenze-th",
@@ -69,7 +69,7 @@
     "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 24 Abs. 4 ThürWaldG",
     "status": "belegt",
-    "anmerkung": "Gesetz nennt keine Mindestfläche; jede flächenhafte Nutzung ist genehmigungspflichtig. Wert 0 bedeutet: keine Schwelle"
+    "anmerkung": "Gesetz nennt keine Mindestfläche; jede flächenhafte Nutzung ist genehmigungspflichtig. Wert 0 bedeutet: keine Schwelle. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "recht-wald-kahlschlag-entscheidungsfrist-th",
@@ -81,7 +81,7 @@
     "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 24 Abs. 5 ThürWaldG",
     "status": "belegt",
-    "anmerkung": "Maßgebliche Kennzahl; Dublette waldbau-kahlschlag-entscheidungsfrist-th (waldbau.json) verweist hierher."
+    "anmerkung": "Maßgebliche Kennzahl; Dublette waldbau-kahlschlag-entscheidungsfrist-th (waldbau.json) verweist hierher. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "recht-wald-kahlschlag-genehmigung-geltung-th",
@@ -93,7 +93,7 @@
     "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 24 Abs. 5 ThürWaldG",
     "status": "belegt",
-    "anmerkung": "Maßgebliche Kennzahl; Dublette waldbau-kahlschlag-genehmigung-gueltigkeit-th (waldbau.json) verweist hierher."
+    "anmerkung": "Maßgebliche Kennzahl; Dublette waldbau-kahlschlag-genehmigung-gueltigkeit-th (waldbau.json) verweist hierher. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "recht-wald-ausgleichsaufforstung-frist-th",
@@ -255,7 +255,7 @@
     "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 17 Abs. 1 ThürWaldG",
     "status": "belegt",
-    "anmerkung": "Maßgebliche Kennzahl; Dublette kauf-thuerwaldg-vorkauf-frist (kauf.json) verweist hierher."
+    "anmerkung": "Maßgebliche Kennzahl; Dublette kauf-thuerwaldg-vorkauf-frist (kauf.json) verweist hierher. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "recht-wald-vorkaufsrecht-landgesellschaft-mindestflaeche-th",
@@ -267,7 +267,7 @@
     "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 17 Abs. 3 ThürWaldG (Fassung gültig seit 01.01.2023, durch die Änderungen 2024/2025 nicht berührt)",
     "status": "belegt",
-    "anmerkung": "Maßgebliche Kennzahl; Dublette kauf-thuerwaldg-vorkauf-mindestflaeche (kauf.json) verweist hierher. Der Wert selbst ist eindeutig; umstritten ist nur, ob das Recht ausgeübt werden muss: Ausübung seit 5.1.2023 auf Weisung des Ministeriums ausgesetzt, die Verordnung nach § 17 Abs. 3 Satz 13 fehlt (siehe Eintrag thueringen-vorkaufsrecht)"
+    "anmerkung": "Maßgebliche Kennzahl; Dublette kauf-thuerwaldg-vorkauf-mindestflaeche (kauf.json) verweist hierher. Der Wert selbst ist eindeutig; umstritten ist nur, ob das Recht ausgeübt werden muss: Ausübung seit 5.1.2023 auf Weisung des Ministeriums ausgesetzt, die Verordnung nach § 17 Abs. 3 Satz 13 fehlt (siehe Eintrag thueringen-vorkaufsrecht) Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "recht-wald-vorkaufsrecht-rueckuebertragung-frist-th",
@@ -325,7 +325,7 @@
     "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 29 Abs. 1 ThürWaldG",
     "status": "belegt",
-    "anmerkung": "nur soweit kein Ersatz vom Schädiger"
+    "anmerkung": "nur soweit kein Ersatz vom Schädiger. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "recht-wald-forstschutz-landesanteil-th",
@@ -383,7 +383,7 @@
     "quelle": "thuerwaldg-2026-amtlich",
     "fundstelle": "§ 15 Abs. 4 ThürWaldG",
     "status": "belegt",
-    "anmerkung": "gilt für nach der Aufarbeitung zurückgelassenes Holz; dürres oder abgefaultes Leseholz darf im Staatswald ohne Durchmessergrenze gesammelt werden"
+    "anmerkung": "gilt für nach der Aufarbeitung zurückgelassenes Holz; dürres oder abgefaultes Leseholz darf im Staatswald ohne Durchmessergrenze gesammelt werden. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
   },
   {
     "id": "recht-wald-verjuengungsflaeche-hoehe-th",
