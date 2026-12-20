@@ -27,3 +27,11 @@ Jahresbericht der Landesforstanstalt für 2015. Für das Ereignismodul zählen d
 ## Grenzen
 
 Seitenangaben beziehen sich auf die PDF-Seiten. Rundungen und Stichtage wechseln von Bericht zu Bericht; Folgeberichte nennen für dasselbe Jahr teils andere Werte (spätere Nachmeldungen). Der Bericht trägt einen Urheberrechtsvermerk (Veröffentlichung urheberrechtlich geschützt); übernommen werden nur einzelne Jahreswerte mit Seitenangabe und eine Zusammenfassung in eigenen Worten.
+
+## Ergänzung Thema holzerntekosten (gelesen 2026-12-20)
+
+- **Unfallgeschehen Staatswald, Tabelle 4.2.4 (PDF-S. 43):** Anzahl Forstwirte 2006 850, 2010 815, 2013 700, 2014 614, 2015 575 (2014 und 2015 ohne Altersteilzeit). Meldepflichtige Unfälle 2006 147, 2007 138, 2008 107, 2009 87, 2010 95, 2011 97, 2012 87, 2013 77, 2014 71, 2015 54; davon Arbeitsunfälle 143, 133, 104, 85, 90, 94, 82, 71, 66, 50; Rest Wegeunfälle.
+- Die Kennzahl „Unfallquote“ der Tabelle ist Forstwirte geteilt durch Arbeitsunfälle (2015: 11,5, also etwa jeder zwölfte Forstwirt mit meldepflichtigem Arbeitsunfall). Umgerechnet: 2015 rund 87 meldepflichtige Arbeitsunfälle je 1.000 Forstwirte, 2006 rund 168 (eigene Rechnung).
+- Grafik daneben: Unfälle je 1 Mio. produktiver Arbeitsstunden der Forstwirte 2006 125, 2007 114, 2008 93, 2009 70, 2010 80, 2011 103, 2012 85, 2013 77, 2014 75, 2015 60 (PDF-S. 43, Werte an den Säulen).
+- Personalbestand 31.12.2015 nach TV-Forst 574 aktiv, 627 einschließlich Altersteilzeit-Freistellung, 676 einschließlich Ausbildung (PDF-S. 57).
+- Aufwand für bezogene Leistungen 22.321 TEUR (2014: 20.172 TEUR), Anstieg vor allem wegen höherer Holzerntekosten (PDF-S. 65–66).

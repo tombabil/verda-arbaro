@@ -104,6 +104,10 @@ Kleine Bäume und schwieriges Gelände machen die Ernte teuer; Durchforstungen i
 - Nachtrag 2026-12-19, für die Simulation: Für Steilhang und Seilkran gibt es Thüringer Ist-Preise: `pk-erntekosten-th-seilkran-gebirgsharvester-2023-mittel` (45,87 €/Efm, Spanne 43,70–52,00) und `pk-erntekosten-th-seilkran-2025` (55,05 €/Efm); für Gebirgsharvester `pk-erntekosten-th-gebirgsharvester-2025` (20,95–30,12 €/Efm). Sie sind Unternehmerpreise frei LKW-Weg (gepoltert), ohne Holzaufnahme, Vermarktung und Betreuung. Für befahrbare Flächen bleibt das Thüringer Staatswaldmittel (27,68 €/Fm 2024) die Kalibriergröße, die Abstufung nach Stückvolumen kommt weiter aus der LWF-Tabelle.
 - Kulturpflege: `pk-kulturpflege-th-unternehmer-2025` (762–940 €/ha und Jahr) als Thüringer Ist-Preis neben der Förderpauschale. Pflanzen je Baumart und Sortiment: die sächsischen Festbeträge (`pk-foerderung-sn-pflanze-*`) eignen sich als Verhältniszahlen zwischen den Baumarten. Als absolute Kosten taugen sie nicht, weil sie Förderbeträge sind.
 
+## Nachtrag 2026-12-20: aktuelle Sätze und Kostenindex
+
+Heutige Holzerntekosten, die Berichtigung der LWF-Lohnsätze und ein belegter Kostenindex 2004 → 2023/2025 (motormanuell Faktor rund 1,52 statt 1,17) stehen im Eintrag `oekonomie/holzerntekosten-heute.md`.
+
 ## Offene Fragen
 
 - Thüringer Unternehmerpreise für normale Harvesterhiebe, Pflanzung und Zaunbau wurden nicht gefunden. Die europaweiten Vergaben der Landesforstanstalt nennen Werte nur für Seilkran- und Gebirgsharvesterlose und für die Kulturpflege; Pflanzungsverträge (z. B. Forstamt Bad Salzungen 2022) haben einen Gesamtwert, aber keine Mengen.

@@ -27,3 +27,7 @@ Tabellenteil des Testbetriebsnetzes (TBN) Forst 2024 zum Textteil `bmleh-2026-tb
 ## Grenzen
 
 Kleine Stichprobe (Gruppe gemischt 15 Betriebe), nur Betriebe ab 200 ha. Der Tabellenteil nennt für den Stammholzanteil nur „% Einschlag“; nach der Ausführungsanweisung (`bmel-2023-tbn-ausfuehrungsanweisung`) enthält der Einschlag Stockverkauf, Naturalentnahmen und unverwertbares Holz. Ob Stockverkaufsholz als Stammholz gebucht wird, regelt die Anweisung nicht ausdrücklich. Keine Lizenzangabe; das Impressum des Textteils erlaubt unentgeltliche Abgabe. Daher nur einzelne Werte mit Fundstelle.
+
+## Ergänzung Thema holzerntekosten (gelesen 2026-12-20)
+
+- Tabelle 1 (Forstbetriebe nach Besitzarten, PDF-S. 3), Spalten Staatswald / Körperschaftswald / Privatwald: Aufwand Holzernte 240 / 184 / 119 €/ha Holzboden; Aufwand Holzernte ohne Selbstwerbung, nur verwertbares Holz 39,7 / 37,1 / 22,4 €/m³ Einschlag. Zusammen mit den Tabellenbänden 2009–2023 (Steckbriefe bmel-20xx-tbn-forst-20yy-tabellen) ergibt das eine bundesweite Ist-Kostenreihe je m³ seit 2009.

@@ -27,3 +27,10 @@ Kostenstruktur großer Forstbetriebe (Vergleich Österreich).
 ## Grenzen
 
 Schlusskapitel enthalten Forderungen der Betriebe (Interessenposition). Werte je Größenklasse nur in Tabellenbeilagen, nicht gelesen.
+
+## Ergänzung Thema holzerntekosten (gelesen 2026-12-20)
+
+- Tab. 7 (S. 21–22), Holzerntekosten je Festmeter Hiebsatz 2020 / 2021 / 2022 / 2023 / 2024 (Mittel 2015–2024): Fällung und Rückung 24,40 / 25,07 / 27,47 / 29,73 / 31,46 (25,98); Holztransport 2,80 … 3,82; Holzernte gesamt 27,83 / 28,46 / 31,41 / 34,07 / 36,15 (29,66) €/fm.
+- Tab. 8 (S. 22), tatsächliche Stückkosten für Fällung und Rückung ohne Transport und Aufbereitung: 2020 26,04; 2021 25,44; 2022 27,83; 2023 30,22; 2024 31,82 €/fm; Mittel 2015–2024 27,37. Von 2023 auf 2024 sind das plus 5,3 %.
+- Abb. 14 (S. 24), Stückkosten der Holzernte nach Produktionsgebieten 2023 → 2024 (€/Efm Einschlag, aus den Datenbeschriftungen abgelesen): Alpenvorland 28,0 → 29,2; Wald- und Mühlviertel 25,2 → 24,7; Östliches Flach- und Hügelland 26,3 → 24,5; Alpenostrand 30,0 → 31,9; Kalkalpen 36,3 → 41,0; Zentralalpen 34,0 → 36,6; gesamt 30,0 → 32,2. Im Text steht: Hochgebirge mit hohem Seilanteil bis 41 €/fm; Vornutzungen und Schadholz deutlich teurer; im Flach- und Hügelland häufiger Harvester, seltener Seilkran (S. 24).
+- Grenze: Die Werte in Abb. 14 (gesamt 32,2) weichen leicht von Tab. 8 (31,82) ab; die Bezugsgrößen sind nicht erläutert.

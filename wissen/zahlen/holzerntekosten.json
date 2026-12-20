@@ -1,0 +1,2523 @@
+[
+ {
+  "id": "hk-tv-forst-eg5-st3-jahresmittel-2025",
+  "groesse": "Tarifliches Monatsentgelt TV-Forst (Länder), Entgeltgruppe 5 (Forstwirt) Stufe 3, Jahresmittel aus den Gültigkeitszeiträumen der Tabellen",
+  "wert": 3316.52,
+  "einheit": "€/Monat brutto",
+  "bezugsjahr": 2025,
+  "geltung": "Deutschland, Forstwirte im Landesdienst (TV-Forst, auch Sachsen/Thüringen)",
+  "quelle": "bayern-2025-tv-l-forst-anlage-b",
+  "fundstelle": "Anlage B (Tabellen 10/2023–10/2024, 11/2024–01/2025, ab 02/2025); frühere Jahre: stmf-2009-fmbl-tv-forst-entgelttabellen (FMBl. 13/2009 S. 411), stmf-2011-fmbl-tv-forst-entgelttabellen (FMBl. 12/2011 S. 369), lsf-2020-tv-forst-entgelttabelle, tdl-2022-aetv9-tv-l-forst",
+  "status": "belegt",
+  "reihe": [
+   [
+    2010,
+    2153.43
+   ],
+   [
+    2011,
+    2181.97
+   ],
+   [
+    2012,
+    2248.67
+   ],
+   [
+    2020,
+    2826.79
+   ],
+   [
+    2021,
+    2876.79
+   ],
+   [
+    2022,
+    2883.5
+   ],
+   [
+    2023,
+    2957.34
+   ],
+   [
+    2024,
+    2990.67
+   ],
+   [
+    2025,
+    3316.52
+   ]
+  ],
+  "anmerkung": "Jahresmittel selbst gerechnet (monatsgewichtet): 2010 = 2 Monate 2.132,10 + 10 Monate 2.157,69; 2011 = 3 × 2.157,69 + 9 × 2.190,06; 2022 = 11 × 2.876,79 + 1 × 2.957,34; 2024 = 10 × 2.957,34 + 2 × 3.157,34; 2025 = 1 × 3.157,34 + 11 × 3.330,99. Ohne Jahressonderzahlung, Zulagen, Inflationsausgleichsprämie und Arbeitgeberanteile. Anstieg 2011 → 2023 Faktor 1,355, 2011 → 2025 Faktor 1,520. Tabellen 2013–2019 nicht gelesen."
+ },
+ {
+  "id": "hk-tv-forst-eg5-st3-monat-2025",
+  "groesse": "Tarifliches Monatsentgelt TV-Forst, EG 5 Stufe 3, gültig ab 01.02.2025",
+  "wert": 3330.99,
+  "einheit": "€/Monat brutto",
+  "bezugsjahr": 2025,
+  "geltung": "Deutschland, Landesdienst",
+  "quelle": "bayern-2025-tv-l-forst-anlage-b",
+  "fundstelle": "Anlage B, Tabelle „gültig ab 1. Februar 2025“",
+  "status": "belegt",
+  "anmerkung": "Ab 01.04.2026 +2,8 % (igbau-2026-tarifergebnis-tv-forst). Zum Vergleich EG 5 Stufe 3: 01.03.2009 2.132,10 €; 01.04.2011 2.190,06 €; 01.01.2012 2.248,67 €; 2020 2.826,79 €; 01.12.2022 2.957,34 €."
+ },
+ {
+  "id": "hk-tarifindex-oeffentliche-verwaltung-stunde-2022",
+  "groesse": "Index der tariflichen Stundenverdienste ohne Sonderzahlungen, WZ O Öffentliche Verwaltung, Verteidigung, Sozialversicherung",
+  "wert": 102.4,
+  "einheit": "Index 2020 = 100",
+  "bezugsjahr": 2022,
+  "geltung": "Deutschland",
+  "quelle": "destatis-2023-tarifindex-lange-reihe",
+  "fundstelle": "Tabellenblatt 2.1.1 (Stundenverdienste nach Jahren), Spalte O",
+  "status": "belegt",
+  "reihe": [
+   [
+    2004,
+    70.5
+   ],
+   [
+    2007,
+    70.8
+   ],
+   [
+    2008,
+    74.3
+   ],
+   [
+    2010,
+    77.6
+   ],
+   [
+    2011,
+    78.3
+   ],
+   [
+    2012,
+    81.0
+   ],
+   [
+    2016,
+    89.0
+   ],
+   [
+    2020,
+    100
+   ],
+   [
+    2021,
+    101.4
+   ],
+   [
+    2022,
+    102.4
+   ]
+  ],
+  "anmerkung": "Dient als Brücke 2004 → 2010 für die Forstwirt-Löhne (MTW/TV-Forst folgten den Abschlüssen der Länder): Faktor 2004 → 2010 = 1,101. Monatsindex O (Blatt 4.1.1): 2004 69,8, 2010 77,6."
+ },
+ {
+  "id": "hk-tarifindex-land-forstwirtschaft-stunde-2022",
+  "groesse": "Index der tariflichen Stundenverdienste ohne Sonderzahlungen, WZ 01–02 Land- und Forstwirtschaft",
+  "wert": 103.3,
+  "einheit": "Index 2020 = 100",
+  "bezugsjahr": 2022,
+  "geltung": "Deutschland",
+  "quelle": "destatis-2023-tarifindex-lange-reihe",
+  "fundstelle": "Tabellenblatt 2.1.1, Spalte 01-02",
+  "status": "belegt",
+  "reihe": [
+   [
+    2010,
+    78.2
+   ],
+   [
+    2011,
+    79.7
+   ],
+   [
+    2012,
+    81.8
+   ],
+   [
+    2016,
+    89.0
+   ],
+   [
+    2020,
+    100
+   ],
+   [
+    2021,
+    101.3
+   ],
+   [
+    2022,
+    103.3
+   ]
+  ],
+  "anmerkung": "Erst ab 2010; landwirtschaftlich dominiert. Fortschreibung nach 2022 nur in GENESIS (Anmeldung nötig)."
+ },
+ {
+  "id": "hk-tarifindex-gesamtwirtschaft-stunde-veraenderung-2025",
+  "groesse": "Index der tariflichen Stundenverdienste ohne Sonderzahlungen, Gesamtwirtschaft, Veränderung zum Vorjahr",
+  "wert": 4.7,
+  "einheit": "%",
+  "bezugsjahr": 2025,
+  "geltung": "Deutschland",
+  "quelle": "destatis-2026-tarifindex-konjunkturindikator",
+  "fundstelle": "Tabelle tar101j, Spalte Stundenverdienste ohne Sonderzahlungen",
+  "status": "belegt",
+  "reihe": [
+   [
+    2020,
+    2.4
+   ],
+   [
+    2021,
+    1.4
+   ],
+   [
+    2022,
+    1.4
+   ],
+   [
+    2023,
+    2.5
+   ],
+   [
+    2024,
+    4.3
+   ],
+   [
+    2025,
+    4.7
+   ]
+  ],
+  "anmerkung": "Verkettet mit der langen Reihe (A–S 2022 = 102,8; vor 2010 B–F): 2004 ≈ 68,2; 2011 79,3; 2023 ≈ 105,4; 2025 ≈ 115,1 (2020 = 100); Faktor 2004 → 2023 ≈ 1,54, 2004 → 2025 ≈ 1,69."
+ },
+ {
+  "id": "hk-vpi-2025",
+  "groesse": "Verbraucherpreisindex für Deutschland, Jahresdurchschnitt",
+  "wert": 121.9,
+  "einheit": "Index 2020 = 100",
+  "bezugsjahr": 2025,
+  "geltung": "Deutschland",
+  "quelle": "destatis-2026-vpi-jahresdurchschnitte",
+  "fundstelle": "vpi101a (2021–2025); 2004–2020 aus destatis-2023-vpi-lange-reihen, Blatt JD_Index (Basis 2015) ÷ 1,058",
+  "status": "belegt",
+  "reihe": [
+   [
+    2004,
+    80.2
+   ],
+   [
+    2007,
+    84.7
+   ],
+   [
+    2008,
+    86.9
+   ],
+   [
+    2010,
+    88.1
+   ],
+   [
+    2011,
+    90.0
+   ],
+   [
+    2012,
+    91.8
+   ],
+   [
+    2016,
+    95.0
+   ],
+   [
+    2020,
+    100.0
+   ],
+   [
+    2021,
+    103.1
+   ],
+   [
+    2022,
+    110.2
+   ],
+   [
+    2023,
+    116.7
+   ],
+   [
+    2024,
+    119.3
+   ],
+   [
+    2025,
+    121.9
+   ]
+  ],
+  "anmerkung": "Werte vor 2021 selbst auf 2020 = 100 umbasiert (Basis-2015-Wert ÷ 105,8 × 100). Faktor 2004 → 2023 = 1,454; 2004 → 2025 = 1,519 (Untergrenze der Kostenindex-Spanne)."
+ },
+ {
+  "id": "hk-hicp-kraftstoffe-de-2025",
+  "groesse": "Harmonisierter Verbraucherpreisindex, Kraft- und Schmierstoffe für Fahrzeuge (CP0722), Jahresdurchschnitt",
+  "wert": 130.3,
+  "einheit": "Index 2015 = 100",
+  "bezugsjahr": 2025,
+  "geltung": "Deutschland",
+  "quelle": "eurostat-2026-hicp-jahresdaten",
+  "fundstelle": "prc_hicp_aind, geo=DE, unit=INX_A_AVG, coicop=CP0722",
+  "status": "belegt",
+  "reihe": [
+   [
+    2004,
+    82.2
+   ],
+   [
+    2007,
+    97.7
+   ],
+   [
+    2008,
+    103.6
+   ],
+   [
+    2010,
+    102.6
+   ],
+   [
+    2011,
+    113.8
+   ],
+   [
+    2012,
+    120.1
+   ],
+   [
+    2016,
+    92.8
+   ],
+   [
+    2020,
+    94.1
+   ],
+   [
+    2021,
+    115.2
+   ],
+   [
+    2022,
+    145.7
+   ],
+   [
+    2023,
+    138.1
+   ],
+   [
+    2024,
+    133.8
+   ],
+   [
+    2025,
+    130.3
+   ]
+  ],
+  "anmerkung": "Verbraucherpreise mit Steuern; Diesel allein (CP07221) erst ab 2015: 2023 148,3; 2025 139,1. Faktor CP0722 2004 → 2023 = 1,68; 2004 → 2025 = 1,59."
+ },
+ {
+  "id": "hk-erzeugerpreis-maschinenbau-de-2025",
+  "groesse": "Erzeugerpreisindex gewerblicher Produkte, Inlandsabsatz, C28 Maschinenbau",
+  "wert": 121.4,
+  "einheit": "Index 2021 = 100",
+  "bezugsjahr": 2025,
+  "geltung": "Deutschland",
+  "quelle": "eurostat-2026-erzeugerpreise-inland-jahresdaten",
+  "fundstelle": "sts_inppd_a, geo=DE, nace_r2=C28, unit=I21",
+  "status": "belegt",
+  "reihe": [
+   [
+    2004,
+    77.2
+   ],
+   [
+    2007,
+    81.5
+   ],
+   [
+    2008,
+    83.4
+   ],
+   [
+    2010,
+    85.9
+   ],
+   [
+    2011,
+    87.5
+   ],
+   [
+    2012,
+    89.2
+   ],
+   [
+    2016,
+    93.0
+   ],
+   [
+    2020,
+    98.0
+   ],
+   [
+    2021,
+    100
+   ],
+   [
+    2022,
+    108.4
+   ],
+   [
+    2023,
+    116.3
+   ],
+   [
+    2024,
+    119.2
+   ],
+   [
+    2025,
+    121.4
+   ]
+  ],
+  "anmerkung": "Ersatz für den nicht frei verfügbaren Index Land- und Forstmaschinen (C2830 für DE nicht ausgewiesen). Faktor 2004 → 2023 = 1,51; 2004 → 2025 = 1,57."
+ },
+ {
+  "id": "hk-erzeugerpreis-mineraloel-de-2025",
+  "groesse": "Erzeugerpreisindex gewerblicher Produkte, Inlandsabsatz, C192 Mineralölerzeugnisse",
+  "wert": 114.0,
+  "einheit": "Index 2021 = 100",
+  "bezugsjahr": 2025,
+  "geltung": "Deutschland",
+  "quelle": "eurostat-2026-erzeugerpreise-inland-jahresdaten",
+  "fundstelle": "sts_inppd_a, geo=DE, nace_r2=C192, unit=I21",
+  "status": "belegt",
+  "reihe": [
+   [
+    2004,
+    66.2
+   ],
+   [
+    2007,
+    84.0
+   ],
+   [
+    2008,
+    94.8
+   ],
+   [
+    2010,
+    89.9
+   ],
+   [
+    2011,
+    104.3
+   ],
+   [
+    2012,
+    111.3
+   ],
+   [
+    2016,
+    77.3
+   ],
+   [
+    2020,
+    78.3
+   ],
+   [
+    2021,
+    100
+   ],
+   [
+    2022,
+    142.5
+   ],
+   [
+    2023,
+    125.8
+   ],
+   [
+    2024,
+    120.6
+   ],
+   [
+    2025,
+    114.0
+   ]
+  ],
+  "anmerkung": "Netto-Erzeugerebene, schwankt stärker als der Verbraucherindex. Faktor 2004 → 2023 = 1,90; 2004 → 2025 = 1,72."
+ },
+ {
+  "id": "hk-tbn-holzernte-je-m3-koerperschaftswald-2024",
+  "groesse": "Aufwand Holzernte ohne Selbstwerbung, nur verwertbares Holz, je m³ Einschlag – Körperschaftswald (Testbetriebsnetz Forst, Betriebe ab 200 ha)",
+  "wert": 37.1,
+  "einheit": "€/m³",
+  "bezugsjahr": 2024,
+  "geltung": "Deutschland (Thüringen 2009–2021 ohne Daten bzw. nicht im Staatswald)",
+  "quelle": "bmleh-2026-tbn-forst-2024-tabellen",
+  "fundstelle": "Tabelle 1 nach Besitzarten, Zeile „Aufwand Holzernte, o. Selbstw., nur verwertb. Holz“: 2024 PDF-S. 3; Vorjahre aus bmel-2011-tbn-forst-2009-tabellen, bmel-2012-tbn-forst-2010-tabellen, bmel-2012-tbn-forst-2011-tabellen, bmel-2014-tbn-forst-2012-tabellen, bmel-2018-tbn-forst-2016-tabellen, bmel-2021-tbn-forst-2020-tabellen (je PDF-S. 2), bmel-2024-tbn-forst-2022-tabellen, bmel-2025-tbn-forst-2023-tabellen (je PDF-S. 3)",
+  "status": "belegt",
+  "reihe": [
+   [
+    2009,
+    25.0
+   ],
+   [
+    2010,
+    24.7
+   ],
+   [
+    2011,
+    25.0
+   ],
+   [
+    2012,
+    24.8
+   ],
+   [
+    2016,
+    27.3
+   ],
+   [
+    2020,
+    24.5
+   ],
+   [
+    2022,
+    28.8
+   ],
+   [
+    2023,
+    35.2
+   ],
+   [
+    2024,
+    37.1
+   ]
+  ],
+  "anmerkung": "Ist-Kosten (Regie + Unternehmer) je m³ ohne Selbstwerber; enthalten Verfahrensmix, Schadholz- und Mechanisierungsgrad des Jahres – kein Preisindex, sondern Plausibilitätsreihe. Stichprobe ab 2019 nur bedingt vergleichbar. Für 2004–2008 im Tabellenteil nicht frei gefunden (Textberichte 2007/2008 nennen nur €/ha)."
+ },
+ {
+  "id": "hk-tbn-holzernte-je-m3-privatwald-2024",
+  "groesse": "Aufwand Holzernte ohne Selbstwerbung, nur verwertbares Holz, je m³ Einschlag – Privatwald (Testbetriebsnetz Forst, Betriebe ab 200 ha)",
+  "wert": 22.4,
+  "einheit": "€/m³",
+  "bezugsjahr": 2024,
+  "geltung": "Deutschland (Thüringen 2009–2021 ohne Daten bzw. nicht im Staatswald)",
+  "quelle": "bmleh-2026-tbn-forst-2024-tabellen",
+  "fundstelle": "Tabelle 1 nach Besitzarten, Zeile „Aufwand Holzernte, o. Selbstw., nur verwertb. Holz“: 2024 PDF-S. 3; Vorjahre aus bmel-2011-tbn-forst-2009-tabellen, bmel-2012-tbn-forst-2010-tabellen, bmel-2012-tbn-forst-2011-tabellen, bmel-2014-tbn-forst-2012-tabellen, bmel-2018-tbn-forst-2016-tabellen, bmel-2021-tbn-forst-2020-tabellen (je PDF-S. 2), bmel-2024-tbn-forst-2022-tabellen, bmel-2025-tbn-forst-2023-tabellen (je PDF-S. 3)",
+  "status": "belegt",
+  "reihe": [
+   [
+    2009,
+    18.5
+   ],
+   [
+    2010,
+    18.5
+   ],
+   [
+    2011,
+    19.6
+   ],
+   [
+    2012,
+    19.9
+   ],
+   [
+    2016,
+    21.4
+   ],
+   [
+    2020,
+    21.6
+   ],
+   [
+    2022,
+    22.9
+   ],
+   [
+    2023,
+    25.7
+   ],
+   [
+    2024,
+    22.4
+   ]
+  ],
+  "anmerkung": "Ist-Kosten (Regie + Unternehmer) je m³ ohne Selbstwerber; enthalten Verfahrensmix, Schadholz- und Mechanisierungsgrad des Jahres – kein Preisindex, sondern Plausibilitätsreihe. Stichprobe ab 2019 nur bedingt vergleichbar. Für 2004–2008 im Tabellenteil nicht frei gefunden (Textberichte 2007/2008 nennen nur €/ha)."
+ },
+ {
+  "id": "hk-tbn-holzernte-je-m3-staatswald-2024",
+  "groesse": "Aufwand Holzernte ohne Selbstwerbung, nur verwertbares Holz, je m³ Einschlag – Staatswald (Testbetriebsnetz Forst, Betriebe ab 200 ha)",
+  "wert": 39.7,
+  "einheit": "€/m³",
+  "bezugsjahr": 2024,
+  "geltung": "Deutschland (Thüringen 2009–2021 ohne Daten bzw. nicht im Staatswald)",
+  "quelle": "bmleh-2026-tbn-forst-2024-tabellen",
+  "fundstelle": "Tabelle 1 nach Besitzarten, Zeile „Aufwand Holzernte, o. Selbstw., nur verwertb. Holz“: 2024 PDF-S. 3; Vorjahre aus bmel-2011-tbn-forst-2009-tabellen, bmel-2012-tbn-forst-2010-tabellen, bmel-2012-tbn-forst-2011-tabellen, bmel-2014-tbn-forst-2012-tabellen, bmel-2018-tbn-forst-2016-tabellen, bmel-2021-tbn-forst-2020-tabellen (je PDF-S. 2), bmel-2024-tbn-forst-2022-tabellen, bmel-2025-tbn-forst-2023-tabellen (je PDF-S. 3)",
+  "status": "belegt",
+  "reihe": [
+   [
+    2009,
+    23.5
+   ],
+   [
+    2010,
+    24.3
+   ],
+   [
+    2011,
+    25.1
+   ],
+   [
+    2012,
+    25.2
+   ],
+   [
+    2016,
+    30.9
+   ],
+   [
+    2020,
+    28.0
+   ],
+   [
+    2022,
+    30.9
+   ],
+   [
+    2023,
+    34.1
+   ],
+   [
+    2024,
+    39.7
+   ]
+  ],
+  "anmerkung": "Ist-Kosten (Regie + Unternehmer) je m³ ohne Selbstwerber; enthalten Verfahrensmix, Schadholz- und Mechanisierungsgrad des Jahres – kein Preisindex, sondern Plausibilitätsreihe. Stichprobe ab 2019 nur bedingt vergleichbar. Für 2004–2008 im Tabellenteil nicht frei gefunden (Textberichte 2007/2008 nennen nur €/ha)."
+ },
+ {
+  "id": "hk-lwf-holzernte-privatwald-bayern-2024",
+  "groesse": "Holzerntekosten (Regie und Unternehmer) je Festmeter, Privatwald Bayern, Testbetriebsnetz (Betriebe ab 200 ha)",
+  "wert": 29.2,
+  "einheit": "€/Fm",
+  "bezugsjahr": 2024,
+  "geltung": "Bayern",
+  "quelle": "lwf-2025-tbn-mittelwerte-2024",
+  "fundstelle": "2024: S. 1, Spalte alle; 2005: schreiber-2007-tbn-2005-lwf-aktuell (Abschnitt Holzerntekosten); 2007/2008: baer-2010-tbn-2008-lwf-aktuell; 2009: wuehr-2011-tbn-2009-lwf-aktuell; 2010: wuehr-2012-tbn-2010-lwf-aktuell; 2017: wuehr-2019-tbn-forst-lwf-aktuell (Abb. 6)",
+  "status": "belegt",
+  "reihe": [
+   [
+    2005,
+    20
+   ],
+   [
+    2007,
+    22
+   ],
+   [
+    2008,
+    23
+   ],
+   [
+    2009,
+    26
+   ],
+   [
+    2010,
+    23
+   ],
+   [
+    2017,
+    26.1
+   ],
+   [
+    2024,
+    29.2
+   ]
+  ],
+  "anmerkung": "Kleine Stichproben (15–18 Betriebe); 2005 „rund 20“. Faktor 2005 → 2024 = 1,46."
+ },
+ {
+  "id": "hk-lwf-holzernte-koerperschaftswald-bayern-2024",
+  "groesse": "Holzerntekosten (Regie und Unternehmer) je Festmeter, Körperschaftswald Bayern, Testbetriebsnetz",
+  "wert": 36.6,
+  "einheit": "€/Fm",
+  "bezugsjahr": 2024,
+  "geltung": "Bayern",
+  "quelle": "lwf-2025-tbn-mittelwerte-2024",
+  "fundstelle": "wie hk-lwf-holzernte-privatwald-bayern-2024",
+  "status": "belegt",
+  "reihe": [
+   [
+    2005,
+    24
+   ],
+   [
+    2007,
+    24
+   ],
+   [
+    2008,
+    25
+   ],
+   [
+    2009,
+    25
+   ],
+   [
+    2010,
+    23
+   ],
+   [
+    2017,
+    27.9
+   ],
+   [
+    2024,
+    36.6
+   ]
+  ],
+  "anmerkung": "24–26 Betriebe; höherer Regieanteil als im Privatwald. Faktor 2005 → 2024 = 1,53."
+ },
+ {
+  "id": "hk-lwf-gesamtlohnkosten-koerperschaftswald-bayern-2024",
+  "groesse": "Gesamtlohnkosten (Lohn und Lohnnebenkosten) je Arbeitskraftstunde, Körperschaftswald Bayern",
+  "wert": 39.0,
+  "einheit": "€/AKh",
+  "bezugsjahr": 2024,
+  "geltung": "Bayern",
+  "quelle": "lwf-2025-tbn-mittelwerte-2024",
+  "fundstelle": "S. 1, Spalte alle; 2017: wuehr-2019-tbn-forst-lwf-aktuell, Abb. 6",
+  "status": "belegt",
+  "reihe": [
+   [
+    2017,
+    32
+   ],
+   [
+    2024,
+    39.0
+   ]
+  ],
+  "anmerkung": "Privatwald: 2017 26, 2024 29,6 €/AKh. Anstieg Körperschaftswald 2017 → 2024 +22 %, etwas mehr als die TV-Forst-Tabelle (EG 5/3, 2017 über Tarifindex O verkettet ≈ 2.546 € → 2024 2.991 €, +17 %); Differenz: Lohnnebenkosten, Zulagen, Gruppenmix."
+ },
+ {
+  "id": "hk-kostenindex-holzernte-motormanuell-2004-2023",
+  "groesse": "Kostenindex Holzernte motormanuell (Personalkostenanteil 74 %), Faktor 2004 → 2023",
+  "wert": 1.52,
+  "spanne": [
+   1.45,
+   1.61
+  ],
+  "einheit": "Faktor (dimensionslos)",
+  "bezugsjahr": 2023,
+  "geltung": "Deutschland, Kostenstand Westdeutschland (FVA-Sätze Baden-Württemberg)",
+  "quelle": "destatis-2023-tarifindex-lange-reihe",
+  "fundstelle": "abgeleitet; Eingangsreihen siehe Herleitung",
+  "status": "schaetzung",
+  "anmerkung": "Herleitung (20.12.2026): Laspeyres-artiger Kostenindex I = P × Lohnfaktor + (1 − P) × [0,7 × Maschinenfaktor + 0,3 × Kraftstofffaktor], Produktivität konstant. Lohnfaktor = Forstwirt EG 5 Stufe 3 TV-Forst (Jahresmittel, hk-tv-forst-eg5-st3-jahresmittel-2025) ab 2010, 2004–2010 verkettet mit Tarifindex öffentliche Verwaltung (Stundenverdienste, hk-tarifindex-oeffentliche-verwaltung-stunde-2022); Maschinenfaktor = Erzeugerpreise Maschinenbau (hk-erzeugerpreis-maschinenbau-de-2025); Kraftstoff = HICP Kraft- und Schmierstoffe (hk-hicp-kraftstoffe-de-2025). P = Personalkostenanteil laut FVA-Bewertungsmatrix (fva-2025-bewertungsmatrix-holzernte). Spanne: P ± 0,05, Lohnreihe alternativ Tarifindex Gesamtwirtschaft oder TV-Forst mit Inflationsausgleichsprämie (1.800 € 12/2023, 10 × 120 € 2024, für TV-Forst nicht gelesen), Kraftstoff alternativ Erzeugerpreise Mineralöl, Kraftstoffanteil 0,2–0,4; Untergrenze zusätzlich VPI. Rechenweg im Eintrag oekonomie/holzerntekosten-heute.md. Personalkostenanteil hier P = 0,74. FVA-Sätze 2004: Nadel 21 → 32,0 (30,5–33,8), Laub 20 → 30,5 (29,1–32,2) €/Fm; Schwachholz (P 81 %) 55 → 83,6 (80,0–88,4) €/Fm. Entspricht 2,2 %/a statt bisher 0,81 %/a (sa-fva-kostenstand, Faktor 1,166)."
+ },
+ {
+  "id": "hk-kostenindex-holzernte-motormanuell-2004-2025",
+  "groesse": "Kostenindex Holzernte motormanuell, Faktor 2004 → 2025",
+  "wert": 1.66,
+  "spanne": [
+   1.52,
+   1.68
+  ],
+  "einheit": "Faktor (dimensionslos)",
+  "bezugsjahr": 2025,
+  "geltung": "Deutschland, Kostenstand Westdeutschland (FVA-Sätze Baden-Württemberg)",
+  "quelle": "destatis-2023-tarifindex-lange-reihe",
+  "fundstelle": "abgeleitet; Eingangsreihen siehe Herleitung",
+  "status": "schaetzung",
+  "anmerkung": "Herleitung (20.12.2026): Laspeyres-artiger Kostenindex I = P × Lohnfaktor + (1 − P) × [0,7 × Maschinenfaktor + 0,3 × Kraftstofffaktor], Produktivität konstant. Lohnfaktor = Forstwirt EG 5 Stufe 3 TV-Forst (Jahresmittel, hk-tv-forst-eg5-st3-jahresmittel-2025) ab 2010, 2004–2010 verkettet mit Tarifindex öffentliche Verwaltung (Stundenverdienste, hk-tarifindex-oeffentliche-verwaltung-stunde-2022); Maschinenfaktor = Erzeugerpreise Maschinenbau (hk-erzeugerpreis-maschinenbau-de-2025); Kraftstoff = HICP Kraft- und Schmierstoffe (hk-hicp-kraftstoffe-de-2025). P = Personalkostenanteil laut FVA-Bewertungsmatrix (fva-2025-bewertungsmatrix-holzernte). Spanne: P ± 0,05, Lohnreihe alternativ Tarifindex Gesamtwirtschaft oder TV-Forst mit Inflationsausgleichsprämie (1.800 € 12/2023, 10 × 120 € 2024, für TV-Forst nicht gelesen), Kraftstoff alternativ Erzeugerpreise Mineralöl, Kraftstoffanteil 0,2–0,4; Untergrenze zusätzlich VPI. Rechenweg im Eintrag oekonomie/holzerntekosten-heute.md. Personalkostenanteil hier P = 0,74. Nadel 21 → 35,0 (31,9–35,3), Laub 20 → 33,3 (30,4–33,6), Schwachholz 55 → 92,0 (83,5–92,8) €/Fm; 2,5 %/a. Sprung 2024 → 2025 durch Tariferhöhung 02/2025 (+5,5 %)."
+ },
+ {
+  "id": "hk-kostenindex-holzernte-koenigsbronner-2007-2023",
+  "groesse": "Kostenindex Holzernte, Königsbronner Starkholzverfahren (P 45 %), Faktor 2007 → 2023",
+  "wert": 1.46,
+  "spanne": [
+   1.38,
+   1.52
+  ],
+  "einheit": "Faktor (dimensionslos)",
+  "bezugsjahr": 2023,
+  "geltung": "Deutschland, Kostenstand Westdeutschland (FVA-Sätze Baden-Württemberg)",
+  "quelle": "destatis-2023-tarifindex-lange-reihe",
+  "fundstelle": "abgeleitet; Eingangsreihen siehe Herleitung",
+  "status": "schaetzung",
+  "anmerkung": "Herleitung (20.12.2026): Laspeyres-artiger Kostenindex I = P × Lohnfaktor + (1 − P) × [0,7 × Maschinenfaktor + 0,3 × Kraftstofffaktor], Produktivität konstant. Lohnfaktor = Forstwirt EG 5 Stufe 3 TV-Forst (Jahresmittel, hk-tv-forst-eg5-st3-jahresmittel-2025) ab 2010, 2004–2010 verkettet mit Tarifindex öffentliche Verwaltung (Stundenverdienste, hk-tarifindex-oeffentliche-verwaltung-stunde-2022); Maschinenfaktor = Erzeugerpreise Maschinenbau (hk-erzeugerpreis-maschinenbau-de-2025); Kraftstoff = HICP Kraft- und Schmierstoffe (hk-hicp-kraftstoffe-de-2025). P = Personalkostenanteil laut FVA-Bewertungsmatrix (fva-2025-bewertungsmatrix-holzernte). Spanne: P ± 0,05, Lohnreihe alternativ Tarifindex Gesamtwirtschaft oder TV-Forst mit Inflationsausgleichsprämie (1.800 € 12/2023, 10 × 120 € 2024, für TV-Forst nicht gelesen), Kraftstoff alternativ Erzeugerpreise Mineralöl, Kraftstoffanteil 0,2–0,4; Untergrenze zusätzlich VPI. Rechenweg im Eintrag oekonomie/holzerntekosten-heute.md. Personalkostenanteil hier P = 0,45. 2007 → 2025: 1,55 (1,44–1,58). Kostenstand 2007 laut sa-fva-kostenstand; die Matrix zitiert FVA 2021 – bei Kostenstand 2021 wäre der Faktor viel kleiner (2021 → 2023 rund 1,1)."
+ },
+ {
+  "id": "hk-kostenindex-holzernte-hangvollernter-2008-2023",
+  "groesse": "Kostenindex Holzernte, Hangvollernter mit Hangtragschlepper (P 44 %), Faktor 2008 → 2023",
+  "wert": 1.4,
+  "spanne": [
+   1.34,
+   1.44
+  ],
+  "einheit": "Faktor (dimensionslos)",
+  "bezugsjahr": 2023,
+  "geltung": "Deutschland, Kostenstand Westdeutschland (FVA-Sätze Baden-Württemberg)",
+  "quelle": "destatis-2023-tarifindex-lange-reihe",
+  "fundstelle": "abgeleitet; Eingangsreihen siehe Herleitung",
+  "status": "schaetzung",
+  "anmerkung": "Herleitung (20.12.2026): Laspeyres-artiger Kostenindex I = P × Lohnfaktor + (1 − P) × [0,7 × Maschinenfaktor + 0,3 × Kraftstofffaktor], Produktivität konstant. Lohnfaktor = Forstwirt EG 5 Stufe 3 TV-Forst (Jahresmittel, hk-tv-forst-eg5-st3-jahresmittel-2025) ab 2010, 2004–2010 verkettet mit Tarifindex öffentliche Verwaltung (Stundenverdienste, hk-tarifindex-oeffentliche-verwaltung-stunde-2022); Maschinenfaktor = Erzeugerpreise Maschinenbau (hk-erzeugerpreis-maschinenbau-de-2025); Kraftstoff = HICP Kraft- und Schmierstoffe (hk-hicp-kraftstoffe-de-2025). P = Personalkostenanteil laut FVA-Bewertungsmatrix (fva-2025-bewertungsmatrix-holzernte). Spanne: P ± 0,05, Lohnreihe alternativ Tarifindex Gesamtwirtschaft oder TV-Forst mit Inflationsausgleichsprämie (1.800 € 12/2023, 10 × 120 € 2024, für TV-Forst nicht gelesen), Kraftstoff alternativ Erzeugerpreise Mineralöl, Kraftstoffanteil 0,2–0,4; Untergrenze zusätzlich VPI. Rechenweg im Eintrag oekonomie/holzerntekosten-heute.md. Personalkostenanteil hier P = 0,44. 2008 → 2025: 1,49 (1,40–1,51)."
+ },
+ {
+  "id": "hk-kostenindex-holzernte-starkholz-hang-2012-2023",
+  "groesse": "Kostenindex Holzernte, motormanuelle Starkholzernte am Hang mit Traktionswinde (P 59 %), Faktor 2012 → 2023",
+  "wert": 1.29,
+  "spanne": [
+   1.26,
+   1.34
+  ],
+  "einheit": "Faktor (dimensionslos)",
+  "bezugsjahr": 2023,
+  "geltung": "Deutschland, Kostenstand Westdeutschland (FVA-Sätze Baden-Württemberg)",
+  "quelle": "destatis-2023-tarifindex-lange-reihe",
+  "fundstelle": "abgeleitet; Eingangsreihen siehe Herleitung",
+  "status": "schaetzung",
+  "anmerkung": "Herleitung (20.12.2026): Laspeyres-artiger Kostenindex I = P × Lohnfaktor + (1 − P) × [0,7 × Maschinenfaktor + 0,3 × Kraftstofffaktor], Produktivität konstant. Lohnfaktor = Forstwirt EG 5 Stufe 3 TV-Forst (Jahresmittel, hk-tv-forst-eg5-st3-jahresmittel-2025) ab 2010, 2004–2010 verkettet mit Tarifindex öffentliche Verwaltung (Stundenverdienste, hk-tarifindex-oeffentliche-verwaltung-stunde-2022); Maschinenfaktor = Erzeugerpreise Maschinenbau (hk-erzeugerpreis-maschinenbau-de-2025); Kraftstoff = HICP Kraft- und Schmierstoffe (hk-hicp-kraftstoffe-de-2025). P = Personalkostenanteil laut FVA-Bewertungsmatrix (fva-2025-bewertungsmatrix-holzernte). Spanne: P ± 0,05, Lohnreihe alternativ Tarifindex Gesamtwirtschaft oder TV-Forst mit Inflationsausgleichsprämie (1.800 € 12/2023, 10 × 120 € 2024, für TV-Forst nicht gelesen), Kraftstoff alternativ Erzeugerpreise Mineralöl, Kraftstoffanteil 0,2–0,4; Untergrenze zusätzlich VPI. Rechenweg im Eintrag oekonomie/holzerntekosten-heute.md. Personalkostenanteil hier P = 0,59. Satz 26 €/Fm (2012) → 2023: 33,6 (32,9–34,9); → 2025: Faktor 1,39 (1,33–1,41), 36,2 (34,4–36,8) €/Fm."
+ },
+ {
+  "id": "hk-kostenindex-holzernte-mittelblock-2016-2023",
+  "groesse": "Kostenindex Holzernte, Vollernter mit Zufällen aus dem Mittelblock (P 24 %), Faktor 2016 → 2023",
+  "wert": 1.29,
+  "spanne": [
+   1.23,
+   1.37
+  ],
+  "einheit": "Faktor (dimensionslos)",
+  "bezugsjahr": 2023,
+  "geltung": "Deutschland, Kostenstand Westdeutschland (FVA-Sätze Baden-Württemberg)",
+  "quelle": "destatis-2023-tarifindex-lange-reihe",
+  "fundstelle": "abgeleitet; Eingangsreihen siehe Herleitung",
+  "status": "schaetzung",
+  "anmerkung": "Herleitung (20.12.2026): Laspeyres-artiger Kostenindex I = P × Lohnfaktor + (1 − P) × [0,7 × Maschinenfaktor + 0,3 × Kraftstofffaktor], Produktivität konstant. Lohnfaktor = Forstwirt EG 5 Stufe 3 TV-Forst (Jahresmittel, hk-tv-forst-eg5-st3-jahresmittel-2025) ab 2010, 2004–2010 verkettet mit Tarifindex öffentliche Verwaltung (Stundenverdienste, hk-tarifindex-oeffentliche-verwaltung-stunde-2022); Maschinenfaktor = Erzeugerpreise Maschinenbau (hk-erzeugerpreis-maschinenbau-de-2025); Kraftstoff = HICP Kraft- und Schmierstoffe (hk-hicp-kraftstoffe-de-2025). P = Personalkostenanteil laut FVA-Bewertungsmatrix (fva-2025-bewertungsmatrix-holzernte). Spanne: P ± 0,05, Lohnreihe alternativ Tarifindex Gesamtwirtschaft oder TV-Forst mit Inflationsausgleichsprämie (1.800 € 12/2023, 10 × 120 € 2024, für TV-Forst nicht gelesen), Kraftstoff alternativ Erzeugerpreise Mineralöl, Kraftstoffanteil 0,2–0,4; Untergrenze zusätzlich VPI. Rechenweg im Eintrag oekonomie/holzerntekosten-heute.md. Personalkostenanteil hier P = 0,24. 2016 → 2025: 1,34 (1,28–1,37). Hoher Kraftstoffanteil macht diesen Faktor 2022/23 empfindlich für den Dieselpreis."
+ },
+ {
+  "id": "hk-hf-lohnkosten-je-mas-tragschlepper-2011",
+  "groesse": "Lohnkosten je Maschinenarbeitsstunde Tragschlepper (Forwarder) einschließlich Umsetzen",
+  "wert": 39.22,
+  "einheit": "€/MAS",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern, Raupenharvester-Tragschlepper-Verfahren, Lohn- und Preisstand 2011",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75, Zeile Kostensätze",
+  "status": "belegt",
+  "anmerkung": "Zerlegung: Lohn mit Lohnnebenkosten 34,10 € je MAS (= 1,1 Lohnstunden je MAS × 31,00 €) + Umsetzen 5,12 €/MAS. In der Tabelle steht beim Lohn die Einheit „€/Std.“, nachgerechnet sind 34,10 € aber schon je MAS: (62,87 + 34,10 + 5,12) / 8 Fm/MAS = 12,76 €/Fm, genau der Tabellenwert. Ohne 20 % Unternehmergewinn."
+ },
+ {
+  "id": "hk-hf-lohnsatz-je-lohnstunde-2011",
+  "groesse": "Lohnsatz einschließlich Lohnnebenkosten je Lohnstunde, Harvester- und Tragschlepperfahrer",
+  "wert": 31.0,
+  "einheit": "€/Lohnstunde",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern, Lohnstand 2011",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75 (rechnerisch)",
+  "status": "schaetzung",
+  "anmerkung": "Steht so nicht in der Quelle, ist aber rechnerisch eindeutig: 40,30 / 1,3 = 34,10 / 1,1 = 31,00. Die Lohnkosten je MAS sind also 40,30 € (Harvester, 1,3 Lohnstunden je MAS) und 34,10 € (Tragschlepper, 1,1)."
+ },
+ {
+  "id": "hk-hf-systemkosten-harvester-2011",
+  "groesse": "Systemkosten Raupenharvester je MAS (Maschine 156,67 + Lohn 40,30 + Umsetzen 6,05), ohne Unternehmergewinn",
+  "wert": 203.02,
+  "einheit": "€/MAS",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75 (Summe, an den Kostenzeilen nachgeprüft)",
+  "status": "belegt",
+  "anmerkung": "Mit 20 % Unternehmergewinn 243,62 €/MAS"
+ },
+ {
+  "id": "hk-hf-systemkosten-tragschlepper-2011",
+  "groesse": "Systemkosten Tragschlepper je MAS (Maschine 62,87 + Lohn 34,10 + Umsetzen 5,12), ohne Unternehmergewinn",
+  "wert": 102.09,
+  "einheit": "€/MAS",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75 (Summe, an den Kostenzeilen nachgeprüft)",
+  "status": "belegt",
+  "anmerkung": "Mit 20 % Unternehmergewinn 122,51 €/MAS"
+ },
+ {
+  "id": "hk-hf-baeume-je-mas-sv-0-13-2011",
+  "groesse": "Vom Raupenharvester bearbeitete Bäume je MAS bei Stückvolumen 0,13 Fm",
+  "wert": 46,
+  "einheit": "Bäume/MAS",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern, 90 % Fichte, eben",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75",
+  "status": "belegt"
+ },
+ {
+  "id": "hk-hf-baeume-je-mas-sv-0-31-2011",
+  "groesse": "Vom Raupenharvester bearbeitete Bäume je MAS bei Stückvolumen 0,31 Fm",
+  "wert": 35,
+  "einheit": "Bäume/MAS",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern, 90 % Fichte, eben",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75",
+  "status": "belegt"
+ },
+ {
+  "id": "hk-hf-baeume-je-mas-sv-0-47-2011",
+  "groesse": "Vom Raupenharvester bearbeitete Bäume je MAS bei Stückvolumen 0,47 Fm",
+  "wert": 32,
+  "einheit": "Bäume/MAS",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern, 90 % Fichte, eben",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75",
+  "status": "belegt"
+ },
+ {
+  "id": "hk-hf-baeume-je-mas-sv-0-77-2011",
+  "groesse": "Vom Raupenharvester bearbeitete Bäume je MAS bei Stückvolumen 0,77 Fm",
+  "wert": 29,
+  "einheit": "Bäume/MAS",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern, 90 % Fichte, eben",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75",
+  "status": "belegt"
+ },
+ {
+  "id": "hk-hf-baeume-je-mas-sv-1-2-2011",
+  "groesse": "Vom Raupenharvester bearbeitete Bäume je MAS bei Stückvolumen 1,2 Fm",
+  "wert": 28,
+  "einheit": "Bäume/MAS",
+  "bezugsjahr": 2011,
+  "geltung": "Bayern, 90 % Fichte, eben",
+  "quelle": "lwf-2012-vollmechanisierte-nadelholzernte",
+  "fundstelle": "Tab. 1, S. 75",
+  "status": "belegt"
+ },
+ {
+  "id": "hk-rueck-forwarder-faktor-200m-1997",
+  "groesse": "Korrekturfaktor der Forwarderleistung (Rundholz) bei 200 m mittlerer Rückeentfernung, bezogen auf 100 m",
+  "wert": 0.97,
+  "einheit": "Faktor",
+  "bezugsjahr": 1997,
+  "geltung": "Schweiz/Mitteleuropa, Forwarder, Rundholz",
+  "quelle": "cremer-2008-infor-107-industrieholzbereitstellung",
+  "fundstelle": "Tab. 39, S. 90",
+  "status": "belegt",
+  "anmerkung": "Nach Lüthy (1997b), Wald und Holz 4/1997; nur aus zweiter Hand (Original nicht gelesen). Leistung bei d = Leistung bei 100 m × Faktor; die Kosten je Fm steigen mit dem Kehrwert."
+ },
+ {
+  "id": "hk-rueck-forwarder-faktor-250m-1997",
+  "groesse": "Korrekturfaktor der Forwarderleistung (Rundholz) bei 250 m mittlerer Rückeentfernung, bezogen auf 100 m",
+  "wert": 0.95,
+  "einheit": "Faktor",
+  "bezugsjahr": 1997,
+  "geltung": "Schweiz/Mitteleuropa, Forwarder, Rundholz",
+  "quelle": "cremer-2008-infor-107-industrieholzbereitstellung",
+  "fundstelle": "Tab. 39, S. 90",
+  "status": "belegt",
+  "anmerkung": "Nach Lüthy (1997b), Wald und Holz 4/1997; nur aus zweiter Hand (Original nicht gelesen). Leistung bei d = Leistung bei 100 m × Faktor; die Kosten je Fm steigen mit dem Kehrwert."
+ },
+ {
+  "id": "hk-rueck-forwarder-faktor-300m-1997",
+  "groesse": "Korrekturfaktor der Forwarderleistung (Rundholz) bei 300 m mittlerer Rückeentfernung, bezogen auf 100 m",
+  "wert": 0.93,
+  "einheit": "Faktor",
+  "bezugsjahr": 1997,
+  "geltung": "Schweiz/Mitteleuropa, Forwarder, Rundholz",
+  "quelle": "cremer-2008-infor-107-industrieholzbereitstellung",
+  "fundstelle": "Tab. 39, S. 90",
+  "status": "belegt",
+  "anmerkung": "Nach Lüthy (1997b), Wald und Holz 4/1997; nur aus zweiter Hand (Original nicht gelesen). Leistung bei d = Leistung bei 100 m × Faktor; die Kosten je Fm steigen mit dem Kehrwert."
+ },
+ {
+  "id": "hk-rueck-forwarder-faktor-400m-1997",
+  "groesse": "Korrekturfaktor der Forwarderleistung (Rundholz) bei 400 m mittlerer Rückeentfernung, bezogen auf 100 m",
+  "wert": 0.89,
+  "einheit": "Faktor",
+  "bezugsjahr": 1997,
+  "geltung": "Schweiz/Mitteleuropa, Forwarder, Rundholz",
+  "quelle": "cremer-2008-infor-107-industrieholzbereitstellung",
+  "fundstelle": "Tab. 39, S. 90",
+  "status": "belegt",
+  "anmerkung": "Nach Lüthy (1997b), Wald und Holz 4/1997; nur aus zweiter Hand (Original nicht gelesen). Leistung bei d = Leistung bei 100 m × Faktor; die Kosten je Fm steigen mit dem Kehrwert."
+ },
+ {
+  "id": "hk-rueck-forwarder-faktor-500m-1997",
+  "groesse": "Korrekturfaktor der Forwarderleistung (Rundholz) bei 500 m mittlerer Rückeentfernung, bezogen auf 100 m",
+  "wert": 0.86,
+  "einheit": "Faktor",
+  "bezugsjahr": 1997,
+  "geltung": "Schweiz/Mitteleuropa, Forwarder, Rundholz",
+  "quelle": "cremer-2008-infor-107-industrieholzbereitstellung",
+  "fundstelle": "Tab. 39, S. 90",
+  "status": "belegt",
+  "anmerkung": "Nach Lüthy (1997b), Wald und Holz 4/1997; nur aus zweiter Hand (Original nicht gelesen). Leistung bei d = Leistung bei 100 m × Faktor; die Kosten je Fm steigen mit dem Kehrwert."
+ },
+ {
+  "id": "hk-rueck-forwarder-faktor-700m-1997",
+  "groesse": "Korrekturfaktor der Forwarderleistung (Rundholz) bei 700 m mittlerer Rückeentfernung, bezogen auf 100 m",
+  "wert": 0.8,
+  "einheit": "Faktor",
+  "bezugsjahr": 1997,
+  "geltung": "Schweiz/Mitteleuropa, Forwarder, Rundholz",
+  "quelle": "cremer-2008-infor-107-industrieholzbereitstellung",
+  "fundstelle": "Tab. 39, S. 90",
+  "status": "belegt",
+  "anmerkung": "Nach Lüthy (1997b), Wald und Holz 4/1997; nur aus zweiter Hand (Original nicht gelesen). Leistung bei d = Leistung bei 100 m × Faktor; die Kosten je Fm steigen mit dem Kehrwert."
+ },
+ {
+  "id": "hk-rueck-forwarder-faktor-900m-1997",
+  "groesse": "Korrekturfaktor der Forwarderleistung (Rundholz) bei 900 m mittlerer Rückeentfernung, bezogen auf 100 m",
+  "wert": 0.75,
+  "einheit": "Faktor",
+  "bezugsjahr": 1997,
+  "geltung": "Schweiz/Mitteleuropa, Forwarder, Rundholz",
+  "quelle": "cremer-2008-infor-107-industrieholzbereitstellung",
+  "fundstelle": "Tab. 39, S. 90",
+  "status": "belegt",
+  "anmerkung": "Nach Lüthy (1997b), Wald und Holz 4/1997; nur aus zweiter Hand (Original nicht gelesen). Leistung bei d = Leistung bei 100 m × Faktor; die Kosten je Fm steigen mit dem Kehrwert."
+ },
+ {
+  "id": "hk-rueck-forwarder-faktor-1000m-1997",
+  "groesse": "Korrekturfaktor der Forwarderleistung (Rundholz) bei 1000 m mittlerer Rückeentfernung, bezogen auf 100 m",
+  "wert": 0.72,
+  "einheit": "Faktor",
+  "bezugsjahr": 1997,
+  "geltung": "Schweiz/Mitteleuropa, Forwarder, Rundholz",
+  "quelle": "cremer-2008-infor-107-industrieholzbereitstellung",
+  "fundstelle": "Tab. 39, S. 90",
+  "status": "belegt",
+  "anmerkung": "Nach Lüthy (1997b), Wald und Holz 4/1997; nur aus zweiter Hand (Original nicht gelesen). Leistung bei d = Leistung bei 100 m × Faktor; die Kosten je Fm steigen mit dem Kehrwert."
+ },
+ {
+  "id": "hk-rueck-forwarder-mehrkosten-je-100m-ebene",
+  "groesse": "Mehrkosten beim Rücken je 100 m zusätzlicher mittlerer Rückeentfernung (Forwarder, Rundholz), abgeleitet aus den Lüthy-Faktoren",
+  "wert": 4,
+  "spanne": [
+   3.5,
+   5
+  ],
+  "einheit": "Prozent der Rückekosten",
+  "bezugsjahr": 1997,
+  "geltung": "Mitteleuropa, befahrbares Gelände",
+  "quelle": "cremer-2008-infor-107-industrieholzbereitstellung",
+  "fundstelle": "Tab. 39, S. 90 (abgeleitet)",
+  "status": "schaetzung",
+  "anmerkung": "Kehrwerte der Faktoren: 150 → 250 m +3,7 %, 250 → 350 m +4,4 %, 400 → 500 m +3,5 %, 500 → 700 m +3,8 % je 100 m, 700 → 1000 m +3,6 % je 100 m. Gerundet 4 % (Spanne 3,5–5 %)."
+ },
+ {
+  "id": "hk-rueck-hepromo-abschlag-fahrentfernung",
+  "groesse": "Abschlag auf die Schlepper-/Forwarderleistung im HeProMo-Modell (nach Bort et al. 1992) bei 201–400 m bzw. über 400 m mittlerer Fahrentfernung",
+  "spanne": [
+   0.1,
+   0.2
+  ],
+  "einheit": "Efm/MAS",
+  "bezugsjahr": 2007,
+  "geltung": "Schweiz/Baden-Württemberg",
+  "quelle": "cremer-2008-infor-107-industrieholzbereitstellung",
+  "fundstelle": "S. 7",
+  "status": "belegt",
+  "anmerkung": "0,1 Efm/MAS (201–400 m) bzw. 0,2 Efm/MAS (über 400 m), reine Tabellenwerte; nur aus zweiter Hand"
+ },
+ {
+  "id": "hk-cremer-stundensatz-waldarbeiter-2008",
+  "groesse": "Kalkulationsstundensatz einschließlich Lohn und Lohnnebenkosten: Waldarbeiter (motormanueller Einschlag)",
+  "wert": 30,
+  "einheit": "€/h GAZ",
+  "bezugsjahr": 2004,
+  "geltung": "Baden-Württemberg/Deutschland, Kostenstand etwa 2002–2004",
+  "quelle": "cremer-2008-infor-107-industrieholzbereitstellung",
+  "fundstelle": "Tab. 8, S. 37",
+  "status": "belegt",
+  "anmerkung": "Angelehnt an Lohntarifvertrag Waldarbeiter 2003, KWF 2004 und RP Freiburg 2002; Bezugsjahr als Mitte angesetzt"
+ },
+ {
+  "id": "hk-cremer-stundensatz-harvester-2008",
+  "groesse": "Kalkulationsstundensatz einschließlich Lohn und Lohnnebenkosten: Harvester",
+  "wert": 120,
+  "einheit": "€/MAS",
+  "bezugsjahr": 2004,
+  "geltung": "Baden-Württemberg/Deutschland, Kostenstand etwa 2002–2004",
+  "quelle": "cremer-2008-infor-107-industrieholzbereitstellung",
+  "fundstelle": "Tab. 8, S. 37",
+  "status": "belegt",
+  "anmerkung": "Angelehnt an Lohntarifvertrag Waldarbeiter 2003, KWF 2004 und RP Freiburg 2002; Bezugsjahr als Mitte angesetzt"
+ },
+ {
+  "id": "hk-cremer-stundensatz-motormanuell-seilschlepper-2008",
+  "groesse": "Kalkulationsstundensatz einschließlich Lohn und Lohnnebenkosten: motormanuelles Fällen und Vorliefern mit Seilschlepper, Zwei-Mann-Rotte",
+  "wert": 75,
+  "einheit": "€/h GAZ",
+  "bezugsjahr": 2004,
+  "geltung": "Baden-Württemberg/Deutschland, Kostenstand etwa 2002–2004",
+  "quelle": "cremer-2008-infor-107-industrieholzbereitstellung",
+  "fundstelle": "Tab. 8, S. 37",
+  "status": "belegt",
+  "anmerkung": "Angelehnt an Lohntarifvertrag Waldarbeiter 2003, KWF 2004 und RP Freiburg 2002; Bezugsjahr als Mitte angesetzt"
+ },
+ {
+  "id": "hk-cremer-stundensatz-forstspezialschlepper-2008",
+  "groesse": "Kalkulationsstundensatz einschließlich Lohn und Lohnnebenkosten: Forstspezialschlepper",
+  "wert": 55,
+  "einheit": "€/MAS",
+  "bezugsjahr": 2004,
+  "geltung": "Baden-Württemberg/Deutschland, Kostenstand etwa 2002–2004",
+  "quelle": "cremer-2008-infor-107-industrieholzbereitstellung",
+  "fundstelle": "Tab. 8, S. 37",
+  "status": "belegt",
+  "anmerkung": "Angelehnt an Lohntarifvertrag Waldarbeiter 2003, KWF 2004 und RP Freiburg 2002; Bezugsjahr als Mitte angesetzt"
+ },
+ {
+  "id": "hk-cremer-stundensatz-forwarder-2008",
+  "groesse": "Kalkulationsstundensatz einschließlich Lohn und Lohnnebenkosten: Forwarder",
+  "wert": 65,
+  "einheit": "€/MAS",
+  "bezugsjahr": 2004,
+  "geltung": "Baden-Württemberg/Deutschland, Kostenstand etwa 2002–2004",
+  "quelle": "cremer-2008-infor-107-industrieholzbereitstellung",
+  "fundstelle": "Tab. 8, S. 37",
+  "status": "belegt",
+  "anmerkung": "Angelehnt an Lohntarifvertrag Waldarbeiter 2003, KWF 2004 und RP Freiburg 2002; Bezugsjahr als Mitte angesetzt"
+ },
+ {
+  "id": "hk-rueck-forwarder-zeit-je-m-steil-2007",
+  "groesse": "Zusätzliche Spielzeit des Forwarders je Meter mittlerer Rückeentfernung",
+  "wert": 0.076,
+  "einheit": "min/m",
+  "bezugsjahr": 2007,
+  "geltung": "Südösterreich, Gassenneigung im Mittel 22 % (5–40 %), Rückeentfernung 4–280 m, Ladung im Mittel 10 m³",
+  "quelle": "ghaffariyan-2007-forwarding-austria",
+  "fundstelle": "S. 172, Regressionsgleichung",
+  "status": "belegt",
+  "anmerkung": "Regressionsmodell mit R² = 0,32"
+ },
+ {
+  "id": "hk-rueck-forwarder-mehrzeit-je-100m-steil-2007",
+  "groesse": "Verlängerung des mittleren Forwarderspiels (33,7 min) durch 100 m mehr Rückeentfernung",
+  "wert": 22,
+  "einheit": "Prozent",
+  "bezugsjahr": 2007,
+  "geltung": "Südösterreich, steile Rückegassen",
+  "quelle": "ghaffariyan-2007-forwarding-austria",
+  "fundstelle": "S. 172–173 (abgeleitet)",
+  "status": "schaetzung",
+  "anmerkung": "0,076 min/m × 100 m = 7,6 min auf 33,72 min. Obergrenze für Hanglagen, nicht für ebenes Gelände."
+ },
+ {
+  "id": "hk-rueck-forwarder-leistung-steil-2007",
+  "groesse": "Forwarderleistung je produktiver Systemstunde",
+  "wert": 17.9,
+  "einheit": "m³/PSH0",
+  "bezugsjahr": 2007,
+  "geltung": "Südösterreich, Stückvolumen 0,14 m³, Rückeentfernung im Mittel 97 m, Gassenneigung im Mittel 22 %",
+  "quelle": "ghaffariyan-2007-forwarding-austria",
+  "fundstelle": "S. 171; Tab. 6, S. 173",
+  "status": "belegt"
+ },
+ {
+  "id": "hk-rueck-forwarder-geschwindigkeit-steil-2007",
+  "groesse": "Fahrgeschwindigkeit des Forwarders beladen bzw. leer (beladen bergab)",
+  "spanne": [
+   26.3,
+   35.9
+  ],
+  "einheit": "m/min",
+  "bezugsjahr": 2007,
+  "geltung": "Südösterreich, steile Gassen",
+  "quelle": "ghaffariyan-2007-forwarding-austria",
+  "fundstelle": "S. 171",
+  "status": "belegt",
+  "anmerkung": "beladen 35,9, leer 26,3 m/min"
+ },
+ {
+  "id": "hk-rueck-forwarder-kosten-steil-2007",
+  "groesse": "Rückekosten Forwarder bei 120 €/h Systemkosten",
+  "wert": 6.72,
+  "einheit": "€/m³",
+  "bezugsjahr": 2005,
+  "geltung": "Südösterreich, Kostenstand etwa 2005",
+  "quelle": "ghaffariyan-2007-forwarding-austria",
+  "fundstelle": "S. 171",
+  "status": "belegt"
+ },
+ {
+  "id": "hk-at-stueckkosten-faellung-rueckung-2014",
+  "groesse": "Stückkosten für Fällung und Rückung, Forstbetriebe über 500 ha, Österreich 2014",
+  "wert": 26.7,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2014,
+  "geltung": "Österreich, Testbetriebe über 500 ha, alle Verfahren",
+  "quelle": "rothleitner-sekot-2024-forstbericht-2023",
+  "fundstelle": "Abb. S. 34 oben",
+  "status": "belegt",
+  "anmerkung": "Ist-Kosten der Betriebe (Eigen- und Fremdleistung); Wert aus der Datenbeschriftung der Grafik"
+ },
+ {
+  "id": "hk-at-stueckkosten-faellung-rueckung-2015",
+  "groesse": "Stückkosten für Fällung und Rückung, Forstbetriebe über 500 ha, Österreich 2015",
+  "wert": 26.5,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2015,
+  "geltung": "Österreich, Testbetriebe über 500 ha, alle Verfahren",
+  "quelle": "rothleitner-sekot-2024-forstbericht-2023",
+  "fundstelle": "Abb. S. 34 oben",
+  "status": "belegt",
+  "anmerkung": "Ist-Kosten der Betriebe (Eigen- und Fremdleistung); Wert aus der Datenbeschriftung der Grafik"
+ },
+ {
+  "id": "hk-at-stueckkosten-faellung-rueckung-2016",
+  "groesse": "Stückkosten für Fällung und Rückung, Forstbetriebe über 500 ha, Österreich 2016",
+  "wert": 26.3,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2016,
+  "geltung": "Österreich, Testbetriebe über 500 ha, alle Verfahren",
+  "quelle": "rothleitner-sekot-2024-forstbericht-2023",
+  "fundstelle": "Abb. S. 34 oben",
+  "status": "belegt",
+  "anmerkung": "Ist-Kosten der Betriebe (Eigen- und Fremdleistung); Wert aus der Datenbeschriftung der Grafik"
+ },
+ {
+  "id": "hk-at-stueckkosten-faellung-rueckung-2017",
+  "groesse": "Stückkosten für Fällung und Rückung, Forstbetriebe über 500 ha, Österreich 2017",
+  "wert": 26.0,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2017,
+  "geltung": "Österreich, Testbetriebe über 500 ha, alle Verfahren",
+  "quelle": "rothleitner-sekot-2024-forstbericht-2023",
+  "fundstelle": "Abb. S. 34 oben",
+  "status": "belegt",
+  "anmerkung": "Ist-Kosten der Betriebe (Eigen- und Fremdleistung); Wert aus der Datenbeschriftung der Grafik"
+ },
+ {
+  "id": "hk-at-stueckkosten-faellung-rueckung-2018",
+  "groesse": "Stückkosten für Fällung und Rückung, Forstbetriebe über 500 ha, Österreich 2018",
+  "wert": 26.2,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2018,
+  "geltung": "Österreich, Testbetriebe über 500 ha, alle Verfahren",
+  "quelle": "rothleitner-sekot-2024-forstbericht-2023",
+  "fundstelle": "Abb. S. 34 oben",
+  "status": "belegt",
+  "anmerkung": "Ist-Kosten der Betriebe (Eigen- und Fremdleistung); Wert aus der Datenbeschriftung der Grafik"
+ },
+ {
+  "id": "hk-at-stueckkosten-faellung-rueckung-2019",
+  "groesse": "Stückkosten für Fällung und Rückung, Forstbetriebe über 500 ha, Österreich 2019",
+  "wert": 27.3,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2019,
+  "geltung": "Österreich, Testbetriebe über 500 ha, alle Verfahren",
+  "quelle": "rothleitner-sekot-2024-forstbericht-2023",
+  "fundstelle": "Abb. S. 34 oben",
+  "status": "belegt",
+  "anmerkung": "Ist-Kosten der Betriebe (Eigen- und Fremdleistung); Wert aus der Datenbeschriftung der Grafik"
+ },
+ {
+  "id": "hk-at-stueckkosten-faellung-rueckung-2020",
+  "groesse": "Stückkosten für Fällung und Rückung, Forstbetriebe über 500 ha, Österreich 2020",
+  "wert": 26.04,
+  "einheit": "€/fm",
+  "bezugsjahr": 2020,
+  "geltung": "Österreich, Testbetriebe über 500 ha, alle Verfahren",
+  "quelle": "bmluk-2025-forstbericht-2024",
+  "fundstelle": "Tab. 8, S. 22",
+  "status": "belegt",
+  "anmerkung": "Ohne Transport und Aufbereitung; Mittel 2015–2024 27,37 €/fm. Forstbericht 2023 (Abb. S. 34) nennt für 2020–2023 gerundet 26,0 / 25,4 / 27,9 / 30,3."
+ },
+ {
+  "id": "hk-at-stueckkosten-faellung-rueckung-2021",
+  "groesse": "Stückkosten für Fällung und Rückung, Forstbetriebe über 500 ha, Österreich 2021",
+  "wert": 25.44,
+  "einheit": "€/fm",
+  "bezugsjahr": 2021,
+  "geltung": "Österreich, Testbetriebe über 500 ha, alle Verfahren",
+  "quelle": "bmluk-2025-forstbericht-2024",
+  "fundstelle": "Tab. 8, S. 22",
+  "status": "belegt",
+  "anmerkung": "Ohne Transport und Aufbereitung; Mittel 2015–2024 27,37 €/fm. Forstbericht 2023 (Abb. S. 34) nennt für 2020–2023 gerundet 26,0 / 25,4 / 27,9 / 30,3."
+ },
+ {
+  "id": "hk-at-stueckkosten-faellung-rueckung-2022",
+  "groesse": "Stückkosten für Fällung und Rückung, Forstbetriebe über 500 ha, Österreich 2022",
+  "wert": 27.83,
+  "einheit": "€/fm",
+  "bezugsjahr": 2022,
+  "geltung": "Österreich, Testbetriebe über 500 ha, alle Verfahren",
+  "quelle": "bmluk-2025-forstbericht-2024",
+  "fundstelle": "Tab. 8, S. 22",
+  "status": "belegt",
+  "anmerkung": "Ohne Transport und Aufbereitung; Mittel 2015–2024 27,37 €/fm. Forstbericht 2023 (Abb. S. 34) nennt für 2020–2023 gerundet 26,0 / 25,4 / 27,9 / 30,3."
+ },
+ {
+  "id": "hk-at-stueckkosten-faellung-rueckung-2023",
+  "groesse": "Stückkosten für Fällung und Rückung, Forstbetriebe über 500 ha, Österreich 2023",
+  "wert": 30.22,
+  "einheit": "€/fm",
+  "bezugsjahr": 2023,
+  "geltung": "Österreich, Testbetriebe über 500 ha, alle Verfahren",
+  "quelle": "bmluk-2025-forstbericht-2024",
+  "fundstelle": "Tab. 8, S. 22",
+  "status": "belegt",
+  "anmerkung": "Ohne Transport und Aufbereitung; Mittel 2015–2024 27,37 €/fm. Forstbericht 2023 (Abb. S. 34) nennt für 2020–2023 gerundet 26,0 / 25,4 / 27,9 / 30,3."
+ },
+ {
+  "id": "hk-at-stueckkosten-faellung-rueckung-2024",
+  "groesse": "Stückkosten für Fällung und Rückung, Forstbetriebe über 500 ha, Österreich 2024",
+  "wert": 31.82,
+  "einheit": "€/fm",
+  "bezugsjahr": 2024,
+  "geltung": "Österreich, Testbetriebe über 500 ha, alle Verfahren",
+  "quelle": "bmluk-2025-forstbericht-2024",
+  "fundstelle": "Tab. 8, S. 22",
+  "status": "belegt",
+  "anmerkung": "Ohne Transport und Aufbereitung; Mittel 2015–2024 27,37 €/fm. Forstbericht 2023 (Abb. S. 34) nennt für 2020–2023 gerundet 26,0 / 25,4 / 27,9 / 30,3."
+ },
+ {
+  "id": "hk-at-stueckkosten-holzernte-alpenvorland-2024",
+  "groesse": "Stückkosten der Holzernte (Fällung und Rückung), Produktionsgebiet Alpenvorland",
+  "wert": 29.2,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2024,
+  "geltung": "Österreich, Alpenvorland, Forstbetriebe über 500 ha",
+  "quelle": "bmluk-2025-forstbericht-2024",
+  "fundstelle": "Abb. 14, S. 24",
+  "status": "belegt",
+  "anmerkung": "Aus der Datenbeschriftung abgelesen; Gebirgslagen mit hohem Seilkrananteil, Flachland mit hohem Harvesteranteil (S. 24)"
+ },
+ {
+  "id": "hk-at-stueckkosten-holzernte-wald-muehlviertel-2024",
+  "groesse": "Stückkosten der Holzernte (Fällung und Rückung), Produktionsgebiet Wald- und Mühlviertel",
+  "wert": 24.7,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2024,
+  "geltung": "Österreich, Wald- und Mühlviertel, Forstbetriebe über 500 ha",
+  "quelle": "bmluk-2025-forstbericht-2024",
+  "fundstelle": "Abb. 14, S. 24",
+  "status": "belegt",
+  "anmerkung": "Aus der Datenbeschriftung abgelesen; Gebirgslagen mit hohem Seilkrananteil, Flachland mit hohem Harvesteranteil (S. 24)"
+ },
+ {
+  "id": "hk-at-stueckkosten-holzernte-flach-huegelland-2024",
+  "groesse": "Stückkosten der Holzernte (Fällung und Rückung), Produktionsgebiet Östliches Flach- und Hügelland",
+  "wert": 24.5,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2024,
+  "geltung": "Österreich, Östliches Flach- und Hügelland, Forstbetriebe über 500 ha",
+  "quelle": "bmluk-2025-forstbericht-2024",
+  "fundstelle": "Abb. 14, S. 24",
+  "status": "belegt",
+  "anmerkung": "Aus der Datenbeschriftung abgelesen; Gebirgslagen mit hohem Seilkrananteil, Flachland mit hohem Harvesteranteil (S. 24)"
+ },
+ {
+  "id": "hk-at-stueckkosten-holzernte-alpenostrand-2024",
+  "groesse": "Stückkosten der Holzernte (Fällung und Rückung), Produktionsgebiet Alpenostrand",
+  "wert": 31.9,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2024,
+  "geltung": "Österreich, Alpenostrand, Forstbetriebe über 500 ha",
+  "quelle": "bmluk-2025-forstbericht-2024",
+  "fundstelle": "Abb. 14, S. 24",
+  "status": "belegt",
+  "anmerkung": "Aus der Datenbeschriftung abgelesen; Gebirgslagen mit hohem Seilkrananteil, Flachland mit hohem Harvesteranteil (S. 24)"
+ },
+ {
+  "id": "hk-at-stueckkosten-holzernte-kalkalpen-2024",
+  "groesse": "Stückkosten der Holzernte (Fällung und Rückung), Produktionsgebiet Kalkalpen",
+  "wert": 41.0,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2024,
+  "geltung": "Österreich, Kalkalpen, Forstbetriebe über 500 ha",
+  "quelle": "bmluk-2025-forstbericht-2024",
+  "fundstelle": "Abb. 14, S. 24",
+  "status": "belegt",
+  "anmerkung": "Aus der Datenbeschriftung abgelesen; Gebirgslagen mit hohem Seilkrananteil, Flachland mit hohem Harvesteranteil (S. 24)"
+ },
+ {
+  "id": "hk-at-stueckkosten-holzernte-zentralalpen-2024",
+  "groesse": "Stückkosten der Holzernte (Fällung und Rückung), Produktionsgebiet Zentralalpen",
+  "wert": 36.6,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2024,
+  "geltung": "Österreich, Zentralalpen, Forstbetriebe über 500 ha",
+  "quelle": "bmluk-2025-forstbericht-2024",
+  "fundstelle": "Abb. 14, S. 24",
+  "status": "belegt",
+  "anmerkung": "Aus der Datenbeschriftung abgelesen; Gebirgslagen mit hohem Seilkrananteil, Flachland mit hohem Harvesteranteil (S. 24)"
+ },
+ {
+  "id": "hk-at-hangdifferenz-gebirge-flachland-2024",
+  "groesse": "Mehrkosten der Holzernte im Gebirge (Kalk- und Zentralalpen) gegenüber Flach- und Hügelland bzw. Wald- und Mühlviertel",
+  "spanne": [
+   11.9,
+   16.5
+  ],
+  "einheit": "€/Efm",
+  "bezugsjahr": 2024,
+  "geltung": "Österreich, Forstbetriebe über 500 ha",
+  "quelle": "bmluk-2025-forstbericht-2024",
+  "fundstelle": "Abb. 14, S. 24 (abgeleitet)",
+  "status": "schaetzung",
+  "anmerkung": "36,6 bzw. 41,0 minus 24,5 bzw. 24,7 €/Efm; Mittel aller Verfahren und Nutzungsarten, kein Verfahrensvergleich"
+ },
+ {
+  "id": "hk-at-anschaffung-harvester-2023",
+  "groesse": "Anschaffungspreis Harvester",
+  "wert": 650000,
+  "einheit": "€",
+  "bezugsjahr": 2023,
+  "geltung": "Österreich",
+  "quelle": "rothleitner-sekot-2024-forstbericht-2023",
+  "fundstelle": "S. 33",
+  "status": "belegt",
+  "anmerkung": "Forwarder rund 370.000 €, leistungsfähiger Seilkran rund 900.000 €"
+ },
+ {
+  "id": "hk-at-erntekosten-vornutzung-2023",
+  "groesse": "Erntekosten von Vornutzungen (Durchforstungen) in großen Forstbetrieben",
+  "spanne": [
+   50,
+   60
+  ],
+  "einheit": "€/fm",
+  "bezugsjahr": 2023,
+  "geltung": "Österreich",
+  "quelle": "rothleitner-sekot-2024-forstbericht-2023",
+  "fundstelle": "S. 33",
+  "status": "belegt",
+  "anmerkung": "„können die 50-Euro-Marke überschreiten“; kleinflächige Kalamitäten ebenfalls oft über 50 €/fm (S. 35)"
+ },
+ {
+  "id": "hk-est-geldfaktor-arbeiter-2026",
+  "groesse": "EST-Geldfaktor Waldarbeiter (kommunal, TVöD-Wald BaWü)",
+  "wert": 28.13,
+  "einheit": "Cent je EST-Minute",
+  "bezugsjahr": 2026,
+  "geltung": "Baden-Württemberg, Kommunalwald, ab 01.07.2026",
+  "quelle": "kwf-2026-geldtafel-est-kav-bawue",
+  "fundstelle": "S. 1",
+  "status": "belegt",
+  "anmerkung": "Motorsäge 20,3 Cent/min; Verdienstobergrenze 26,19 €/h"
+ },
+ {
+  "id": "hk-est-geldsatz-fi-l1a-2026",
+  "groesse": "EST-Geldsatz Aufarbeitung Stammholz lang unentrindet, Fichte L1a (13–14 cm): Arbeiterverdienst",
+  "wert": 18.85,
+  "einheit": "€/Fm o. R.",
+  "bezugsjahr": 2026,
+  "geltung": "Baden-Württemberg, Kommunalwald (TVöD-Wald), ab 01.07.2026",
+  "quelle": "kwf-2026-geldtafel-est-kav-bawue",
+  "fundstelle": "S. 2, Tabelle Stammholz (ue)",
+  "status": "belegt",
+  "anmerkung": "Dazu Motorsägengeldsatz 5,89 €/Fm. Grundgeldsatz vor Zu- und Abschlägen; Bruttoverdienst ohne Lohnnebenkosten, Rücken und Gemeinkosten."
+ },
+ {
+  "id": "hk-est-geldsatz-fi-l2a-2026",
+  "groesse": "EST-Geldsatz Aufarbeitung Stammholz lang unentrindet, Fichte L2a: Arbeiterverdienst",
+  "wert": 10.13,
+  "einheit": "€/Fm o. R.",
+  "bezugsjahr": 2026,
+  "geltung": "Baden-Württemberg, Kommunalwald (TVöD-Wald), ab 01.07.2026",
+  "quelle": "kwf-2026-geldtafel-est-kav-bawue",
+  "fundstelle": "S. 2, Tabelle Stammholz (ue)",
+  "status": "belegt",
+  "anmerkung": "Dazu Motorsägengeldsatz 2,84 €/Fm. Grundgeldsatz vor Zu- und Abschlägen; Bruttoverdienst ohne Lohnnebenkosten, Rücken und Gemeinkosten."
+ },
+ {
+  "id": "hk-est-geldsatz-fi-l3a-2026",
+  "groesse": "EST-Geldsatz Aufarbeitung Stammholz lang unentrindet, Fichte L3a: Arbeiterverdienst",
+  "wert": 7.31,
+  "einheit": "€/Fm o. R.",
+  "bezugsjahr": 2026,
+  "geltung": "Baden-Württemberg, Kommunalwald (TVöD-Wald), ab 01.07.2026",
+  "quelle": "kwf-2026-geldtafel-est-kav-bawue",
+  "fundstelle": "S. 2, Tabelle Stammholz (ue)",
+  "status": "belegt",
+  "anmerkung": "Dazu Motorsägengeldsatz 1,83 €/Fm. Grundgeldsatz vor Zu- und Abschlägen; Bruttoverdienst ohne Lohnnebenkosten, Rücken und Gemeinkosten."
+ },
+ {
+  "id": "hk-est-geldsatz-fi-l4-2026",
+  "groesse": "EST-Geldsatz Aufarbeitung Stammholz lang unentrindet, Fichte L4: Arbeiterverdienst",
+  "wert": 4.78,
+  "einheit": "€/Fm o. R.",
+  "bezugsjahr": 2026,
+  "geltung": "Baden-Württemberg, Kommunalwald (TVöD-Wald), ab 01.07.2026",
+  "quelle": "kwf-2026-geldtafel-est-kav-bawue",
+  "fundstelle": "S. 2, Tabelle Stammholz (ue)",
+  "status": "belegt",
+  "anmerkung": "Dazu Motorsägengeldsatz 1,22 €/Fm. Grundgeldsatz vor Zu- und Abschlägen; Bruttoverdienst ohne Lohnnebenkosten, Rücken und Gemeinkosten."
+ },
+ {
+  "id": "hk-est-geldsatz-ki-l2a-2026",
+  "groesse": "EST-Geldsatz Aufarbeitung Stammholz lang unentrindet, Kiefer L2a: Arbeiterverdienst",
+  "wert": 7.6,
+  "einheit": "€/Fm o. R.",
+  "bezugsjahr": 2026,
+  "geltung": "Baden-Württemberg, Kommunalwald (TVöD-Wald), ab 01.07.2026",
+  "quelle": "kwf-2026-geldtafel-est-kav-bawue",
+  "fundstelle": "S. 2, Tabelle Stammholz (ue)",
+  "status": "belegt",
+  "anmerkung": "Dazu Motorsägengeldsatz 1,62 €/Fm. Grundgeldsatz vor Zu- und Abschlägen; Bruttoverdienst ohne Lohnnebenkosten, Rücken und Gemeinkosten."
+ },
+ {
+  "id": "hk-est-geldsatz-bu-l1b-2026",
+  "groesse": "EST-Geldsatz Aufarbeitung Stammholz lang unentrindet, Buche L1b (17–19 cm): Arbeiterverdienst",
+  "wert": 9.85,
+  "einheit": "€/Fm o. R.",
+  "bezugsjahr": 2026,
+  "geltung": "Baden-Württemberg, Kommunalwald (TVöD-Wald), ab 01.07.2026",
+  "quelle": "kwf-2026-geldtafel-est-kav-bawue",
+  "fundstelle": "S. 2, Tabelle Stammholz (ue)",
+  "status": "belegt",
+  "anmerkung": "Dazu Motorsägengeldsatz 2,23 €/Fm. Grundgeldsatz vor Zu- und Abschlägen; Bruttoverdienst ohne Lohnnebenkosten, Rücken und Gemeinkosten."
+ },
+ {
+  "id": "hk-est-geldsatz-bu-l2a-2026",
+  "groesse": "EST-Geldsatz Aufarbeitung Stammholz lang unentrindet, Buche L2a: Arbeiterverdienst",
+  "wert": 8.16,
+  "einheit": "€/Fm o. R.",
+  "bezugsjahr": 2026,
+  "geltung": "Baden-Württemberg, Kommunalwald (TVöD-Wald), ab 01.07.2026",
+  "quelle": "kwf-2026-geldtafel-est-kav-bawue",
+  "fundstelle": "S. 2, Tabelle Stammholz (ue)",
+  "status": "belegt",
+  "anmerkung": "Dazu Motorsägengeldsatz 1,83 €/Fm. Grundgeldsatz vor Zu- und Abschlägen; Bruttoverdienst ohne Lohnnebenkosten, Rücken und Gemeinkosten."
+ },
+ {
+  "id": "hk-est-geldsatz-bu-l3b-2026",
+  "groesse": "EST-Geldsatz Aufarbeitung Stammholz lang unentrindet, Buche L3b: Arbeiterverdienst",
+  "wert": 5.34,
+  "einheit": "€/Fm o. R.",
+  "bezugsjahr": 2026,
+  "geltung": "Baden-Württemberg, Kommunalwald (TVöD-Wald), ab 01.07.2026",
+  "quelle": "kwf-2026-geldtafel-est-kav-bawue",
+  "fundstelle": "S. 2, Tabelle Stammholz (ue)",
+  "status": "belegt",
+  "anmerkung": "Dazu Motorsägengeldsatz 1,02 €/Fm. Grundgeldsatz vor Zu- und Abschlägen; Bruttoverdienst ohne Lohnnebenkosten, Rücken und Gemeinkosten."
+ },
+ {
+  "id": "hk-est-geldsatz-bu-l5-2026",
+  "groesse": "EST-Geldsatz Aufarbeitung Stammholz lang unentrindet, Buche L5: Arbeiterverdienst",
+  "wert": 3.94,
+  "einheit": "€/Fm o. R.",
+  "bezugsjahr": 2026,
+  "geltung": "Baden-Württemberg, Kommunalwald (TVöD-Wald), ab 01.07.2026",
+  "quelle": "kwf-2026-geldtafel-est-kav-bawue",
+  "fundstelle": "S. 2, Tabelle Stammholz (ue)",
+  "status": "belegt",
+  "anmerkung": "Dazu Motorsägengeldsatz 0,81 €/Fm. Grundgeldsatz vor Zu- und Abschlägen; Bruttoverdienst ohne Lohnnebenkosten, Rücken und Gemeinkosten."
+ },
+ {
+  "id": "hk-est-geldsatz-ei-l2a-2026",
+  "groesse": "EST-Geldsatz Aufarbeitung Stammholz lang unentrindet, Eiche L2a: Arbeiterverdienst",
+  "wert": 10.97,
+  "einheit": "€/Fm o. R.",
+  "bezugsjahr": 2026,
+  "geltung": "Baden-Württemberg, Kommunalwald (TVöD-Wald), ab 01.07.2026",
+  "quelle": "kwf-2026-geldtafel-est-kav-bawue",
+  "fundstelle": "S. 2, Tabelle Stammholz (ue)",
+  "status": "belegt",
+  "anmerkung": "Dazu Motorsägengeldsatz 2,64 €/Fm. Grundgeldsatz vor Zu- und Abschlägen; Bruttoverdienst ohne Lohnnebenkosten, Rücken und Gemeinkosten."
+ },
+ {
+  "id": "hk-est-geldsatz-ei-l4-2026",
+  "groesse": "EST-Geldsatz Aufarbeitung Stammholz lang unentrindet, Eiche L4: Arbeiterverdienst",
+  "wert": 5.91,
+  "einheit": "€/Fm o. R.",
+  "bezugsjahr": 2026,
+  "geltung": "Baden-Württemberg, Kommunalwald (TVöD-Wald), ab 01.07.2026",
+  "quelle": "kwf-2026-geldtafel-est-kav-bawue",
+  "fundstelle": "S. 2, Tabelle Stammholz (ue)",
+  "status": "belegt",
+  "anmerkung": "Dazu Motorsägengeldsatz 1,42 €/Fm. Grundgeldsatz vor Zu- und Abschlägen; Bruttoverdienst ohne Lohnnebenkosten, Rücken und Gemeinkosten."
+ },
+ {
+  "id": "hk-bh-kostensatz-harvester-2021",
+  "groesse": "Kalkulierter Kostensatz Harvester (vier Maschinen der Fallstudien), ohne Unternehmergewinn",
+  "spanne": [
+   131,
+   152
+  ],
+  "einheit": "€/PMH15",
+  "bezugsjahr": 2021,
+  "geltung": "Deutschland (Bayern, Baden-Württemberg, Thüringen), Kostenstand 2020/21",
+  "quelle": "kwf-lwf-unique-2022-bestharvest",
+  "fundstelle": "S. 29 (Methode); S. 41, 53, 74, 78",
+  "status": "belegt",
+  "anmerkung": "John Deere 1270 138, Rottne H14 131, Komatsu 941 142, Ponsse Bear 152; Methode Ackermann et al. 2014"
+ },
+ {
+  "id": "hk-bh-kostensatz-forwarder-2021",
+  "groesse": "Kalkulierter Kostensatz Forwarder, ohne Unternehmergewinn",
+  "spanne": [
+   92,
+   98
+  ],
+  "einheit": "€/PMH15",
+  "bezugsjahr": 2021,
+  "geltung": "Deutschland, Kostenstand 2020/21",
+  "quelle": "kwf-lwf-unique-2022-bestharvest",
+  "fundstelle": "S. 48, 84",
+  "status": "belegt",
+  "anmerkung": "Kranrückeschlepper Kotschenreuther K175 84 €/PMH15"
+ },
+ {
+  "id": "hk-bh-arbeitskosten-forstwirt-2020",
+  "groesse": "Angesetzte Arbeitskosten Forstwirt (deutscher Durchschnitt der Arbeitskosten 2020)",
+  "wert": 36.7,
+  "einheit": "€/h",
+  "bezugsjahr": 2020,
+  "geltung": "Deutschland",
+  "quelle": "kwf-lwf-unique-2022-bestharvest",
+  "fundstelle": "S. 29",
+  "status": "belegt",
+  "anmerkung": "Motorsägenentschädigung 5,07 €/h (TdL/IG BAU 2021)"
+ },
+ {
+  "id": "hk-bh-harvester-jdf-thueringen-kosten-2021",
+  "groesse": "Harvesterkosten Jungdurchforstung Kiefer/Fichte, BHD 18 cm, rund 0,23 Efm je Baum",
+  "wert": 29.18,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2021,
+  "geltung": "Thüringer Schiefergebirge, Hangneigung 4 %, 20-m-Gassen",
+  "quelle": "kwf-lwf-unique-2022-bestharvest",
+  "fundstelle": "Tab. 12, S. 39; S. 40–41",
+  "status": "belegt",
+  "anmerkung": "Harvester 4,7 Efm/PMH15 bei 138 €/PMH; Forwarder 7,3 Efm/h (Zeitaufschrieb); ohne Rücken, ohne Gewinn"
+ },
+ {
+  "id": "hk-bh-harvester-altdf-0-6-kosten-2021",
+  "groesse": "Harvesterkosten Altdurchforstung Fichte/Buche, 0,6 Efm je Baum",
+  "wert": 6.24,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2021,
+  "geltung": "Mittelschwaben, eben, 20-m-Gassen",
+  "quelle": "kwf-lwf-unique-2022-bestharvest",
+  "fundstelle": "S. 55–56",
+  "status": "belegt",
+  "anmerkung": "21 Efm/PMH15; ohne Rücken, ohne Gewinn"
+ },
+ {
+  "id": "hk-bh-harvester-vjn-1-5-kosten-2021",
+  "groesse": "Harvesterkosten Verjüngungsnutzung Fichte/Buche, 1,5 Efm je Baum",
+  "wert": 10.4,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2021,
+  "geltung": "Mittelschwaben, eben, 30-m-Gassen",
+  "quelle": "kwf-lwf-unique-2022-bestharvest",
+  "fundstelle": "S. 52–53",
+  "status": "belegt",
+  "anmerkung": "12,6 Efm/PMH15 bei 131 €/PMH15; mit Zufällen durch Forstwirte 13,11 €/Efm ohne Rücken"
+ },
+ {
+  "id": "hk-bh-motormanuell-laub-0-6-2021",
+  "groesse": "Kosten motormanuelles Fällen und Aufarbeiten (nur Arbeit und Motorsäge), Buche/Eiche (Fränkische Platte), 0,6 Efm je Baum",
+  "wert": 9.52,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2021,
+  "geltung": "Deutschland, Laubholz, Kostenstand 2020/21",
+  "quelle": "kwf-lwf-unique-2022-bestharvest",
+  "fundstelle": "S. 44–45",
+  "status": "belegt",
+  "anmerkung": "Leistung 4,0 Efm je Arbeitsstunde; Arbeitskosten 36,70 €/h; ohne Rücken, Gemeinkosten, Gewinn"
+ },
+ {
+  "id": "hk-bh-motormanuell-buche-steil-1-5-2021",
+  "groesse": "Kosten motormanuelles Fällen und Aufarbeiten (nur Arbeit und Motorsäge), Buche am Steilhang (27 %), überwiegend mit Schlagschrauber-Fällkeil, 1,52 Efm je Baum",
+  "wert": 4.71,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2021,
+  "geltung": "Deutschland, Laubholz, Kostenstand 2020/21",
+  "quelle": "kwf-lwf-unique-2022-bestharvest",
+  "fundstelle": "Tab. 24 und S. 59–60",
+  "status": "belegt",
+  "anmerkung": "Leistung 8,3 Efm je Arbeitsstunde; Arbeitskosten 36,70 €/h; ohne Rücken, Gemeinkosten, Gewinn. Vorrücken mit Kranrückeschlepper nicht enthalten"
+ },
+ {
+  "id": "hk-bh-motormanuell-laub-2-0-2021",
+  "groesse": "Kosten motormanuelles Fällen und Aufarbeiten (nur Arbeit und Motorsäge), Buche/Eiche (Rhön), 2 Efm je Baum",
+  "wert": 7.62,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2021,
+  "geltung": "Deutschland, Laubholz, Kostenstand 2020/21",
+  "quelle": "kwf-lwf-unique-2022-bestharvest",
+  "fundstelle": "S. 63–64",
+  "status": "belegt",
+  "anmerkung": "Leistung 5,2 Efm je Arbeitsstunde; Arbeitskosten 36,70 €/h; ohne Rücken, Gemeinkosten, Gewinn"
+ },
+ {
+  "id": "hk-bh-motormanuell-laub-4-1-2021",
+  "groesse": "Kosten motormanuelles Fällen und Aufarbeiten (nur Arbeit und Motorsäge), Buche/Eiche (Nordspessart), BHD 60, 4,1 Efm je Baum",
+  "wert": 5.19,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2021,
+  "geltung": "Deutschland, Laubholz, Kostenstand 2020/21",
+  "quelle": "kwf-lwf-unique-2022-bestharvest",
+  "fundstelle": "S. 47–48",
+  "status": "belegt",
+  "anmerkung": "Leistung 8,5 Efm je Arbeitsstunde; Arbeitskosten 36,70 €/h; ohne Rücken, Gemeinkosten, Gewinn. Mit Rücken (Kranrückeschlepper 84 €/PMH15, Forwarder 92 €/PMH15) insgesamt 9,19 €/Efm"
+ },
+ {
+  "id": "hk-bh-motormanuell-buche-3-3-2021",
+  "groesse": "Kosten motormanuelles Fällen und Aufarbeiten (nur Arbeit und Motorsäge), Buche (Südliche Schwäbische Alb), BHD 50, 3,3 Efm je Baum",
+  "wert": 9.83,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2021,
+  "geltung": "Deutschland, Laubholz, Kostenstand 2020/21",
+  "quelle": "kwf-lwf-unique-2022-bestharvest",
+  "fundstelle": "S. 82–84",
+  "status": "belegt",
+  "anmerkung": "Leistung 3,9 Efm je Arbeitsstunde; Arbeitskosten 36,70 €/h; ohne Rücken, Gemeinkosten, Gewinn. Forwarder 11 Efm/PMH15 bei 98 €/PMH15, Rückekosten 8,90 €/Efm"
+ },
+ {
+  "id": "hk-bh-kwf-kostensatz-harvester-2015",
+  "groesse": "KWF-Kostensatz Harvester in Wippel et al. (2015)",
+  "wert": 188.04,
+  "einheit": "€/MAS",
+  "bezugsjahr": 2015,
+  "geltung": "Baden-Württemberg",
+  "quelle": "kwf-lwf-unique-2022-bestharvest",
+  "fundstelle": "S. 9",
+  "status": "offen",
+  "anmerkung": "Nur aus zweiter Hand; Forwarder 119,16 €/MAS, Vorliefermannschaft 101,80 €/h; daraus vollmechanisiert im Mittel 23,16 (Harvester) + 12,57 (Forwarder) = 35,73 €/Efm bei ungünstigen, schwachen Beständen"
+ },
+ {
+  "id": "hk-bh-mehrkosten-pferd-vorruecken-2017",
+  "groesse": "Mehrkosten Vorrücken mit Pferd (Fichtenschwachholz, 48-m-Gassen) gegenüber vollmechanisiert",
+  "wert": 12.71,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2017,
+  "geltung": "Deutschland",
+  "quelle": "kwf-lwf-unique-2022-bestharvest",
+  "fundstelle": "S. 12",
+  "status": "offen",
+  "anmerkung": "Findeisen (2017), nur aus zweiter Hand; +41 %. Mit Kranseilschlepper im Laubmischwald +7,04 €/Efm (+43 %)."
+ },
+ {
+  "id": "hk-th-bezogene-leistungen-staatswald-2014",
+  "groesse": "Aufwand für bezogene Leistungen (Fremdleistungen) der Landesforstanstalt",
+  "wert": 20172,
+  "einheit": "TEUR",
+  "bezugsjahr": 2014,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2015, PDF-S. 66 (Vorjahr)",
+  "status": "belegt",
+  "anmerkung": "Enthält Holzernte durch Unternehmer, aber auch Waldbau-, Wiederbewaldungs- und Wegeleistungen; keine Aufteilung veröffentlicht."
+ },
+ {
+  "id": "hk-th-bezogene-leistungen-staatswald-2015",
+  "groesse": "Aufwand für bezogene Leistungen (Fremdleistungen) der Landesforstanstalt",
+  "wert": 22321,
+  "einheit": "TEUR",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2015, PDF-S. 66",
+  "status": "belegt",
+  "anmerkung": "Enthält Holzernte durch Unternehmer, aber auch Waldbau-, Wiederbewaldungs- und Wegeleistungen; keine Aufteilung veröffentlicht."
+ },
+ {
+  "id": "hk-th-bezogene-leistungen-staatswald-2016",
+  "groesse": "Aufwand für bezogene Leistungen (Fremdleistungen) der Landesforstanstalt",
+  "wert": 22510,
+  "einheit": "TEUR",
+  "bezugsjahr": 2016,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2016, PDF-S. 37",
+  "status": "belegt",
+  "anmerkung": "Enthält Holzernte durch Unternehmer, aber auch Waldbau-, Wiederbewaldungs- und Wegeleistungen; keine Aufteilung veröffentlicht."
+ },
+ {
+  "id": "hk-th-bezogene-leistungen-staatswald-2017",
+  "groesse": "Aufwand für bezogene Leistungen (Fremdleistungen) der Landesforstanstalt",
+  "wert": 21953,
+  "einheit": "TEUR",
+  "bezugsjahr": 2017,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2017, PDF-S. 22",
+  "status": "belegt",
+  "anmerkung": "Enthält Holzernte durch Unternehmer, aber auch Waldbau-, Wiederbewaldungs- und Wegeleistungen; keine Aufteilung veröffentlicht."
+ },
+ {
+  "id": "hk-th-bezogene-leistungen-staatswald-2018",
+  "groesse": "Aufwand für bezogene Leistungen (Fremdleistungen) der Landesforstanstalt",
+  "wert": 28628,
+  "einheit": "TEUR",
+  "bezugsjahr": 2018,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2018, PDF-S. 29",
+  "status": "belegt",
+  "anmerkung": "Enthält Holzernte durch Unternehmer, aber auch Waldbau-, Wiederbewaldungs- und Wegeleistungen; keine Aufteilung veröffentlicht."
+ },
+ {
+  "id": "hk-th-bezogene-leistungen-staatswald-2019",
+  "groesse": "Aufwand für bezogene Leistungen (Fremdleistungen) der Landesforstanstalt",
+  "wert": 33493,
+  "einheit": "TEUR",
+  "bezugsjahr": 2019,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2019, PDF-S. 28",
+  "status": "belegt",
+  "anmerkung": "Enthält Holzernte durch Unternehmer, aber auch Waldbau-, Wiederbewaldungs- und Wegeleistungen; keine Aufteilung veröffentlicht."
+ },
+ {
+  "id": "hk-th-bezogene-leistungen-staatswald-2020",
+  "groesse": "Aufwand für bezogene Leistungen (Fremdleistungen) der Landesforstanstalt",
+  "wert": 49333,
+  "einheit": "TEUR",
+  "bezugsjahr": 2020,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2020, PDF-S. 30",
+  "status": "belegt",
+  "anmerkung": "Enthält Holzernte durch Unternehmer, aber auch Waldbau-, Wiederbewaldungs- und Wegeleistungen; keine Aufteilung veröffentlicht."
+ },
+ {
+  "id": "hk-th-bezogene-leistungen-staatswald-2021",
+  "groesse": "Aufwand für bezogene Leistungen (Fremdleistungen) der Landesforstanstalt",
+  "wert": 45655,
+  "einheit": "TEUR",
+  "bezugsjahr": 2021,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2021, PDF-S. 27, Tabelle 5",
+  "status": "belegt",
+  "anmerkung": "Enthält Holzernte durch Unternehmer, aber auch Waldbau-, Wiederbewaldungs- und Wegeleistungen; keine Aufteilung veröffentlicht. Text S. 20 nennt abweichend 49,6 Mio. € „ohne RHB“; Bericht 2022 S. 9 bestätigt 45,66 Mio. €."
+ },
+ {
+  "id": "hk-th-bezogene-leistungen-staatswald-2022",
+  "groesse": "Aufwand für bezogene Leistungen (Fremdleistungen) der Landesforstanstalt",
+  "wert": 64344,
+  "einheit": "TEUR",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2022, PDF-S. 9",
+  "status": "belegt",
+  "anmerkung": "Enthält Holzernte durch Unternehmer, aber auch Waldbau-, Wiederbewaldungs- und Wegeleistungen; keine Aufteilung veröffentlicht."
+ },
+ {
+  "id": "hk-th-bezogene-leistungen-staatswald-2023",
+  "groesse": "Aufwand für bezogene Leistungen (Fremdleistungen) der Landesforstanstalt",
+  "wert": 88008,
+  "einheit": "TEUR",
+  "bezugsjahr": 2023,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2023, PDF-S. 13",
+  "status": "belegt",
+  "anmerkung": "Enthält Holzernte durch Unternehmer, aber auch Waldbau-, Wiederbewaldungs- und Wegeleistungen; keine Aufteilung veröffentlicht."
+ },
+ {
+  "id": "hk-th-bezogene-leistungen-staatswald-2024",
+  "groesse": "Aufwand für bezogene Leistungen (Fremdleistungen) der Landesforstanstalt",
+  "wert": 73730,
+  "einheit": "TEUR",
+  "bezugsjahr": 2024,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2024, PDF-S. 18",
+  "status": "belegt",
+  "anmerkung": "Enthält Holzernte durch Unternehmer, aber auch Waldbau-, Wiederbewaldungs- und Wegeleistungen; keine Aufteilung veröffentlicht."
+ },
+ {
+  "id": "hk-th-einschlag-staatswald-gb-2014",
+  "groesse": "Eingeschlagene bzw. aufgearbeitete Holzmenge laut Geschäftsbericht",
+  "wert": 1.22,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": 2014,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2015, PDF-S. 56",
+  "status": "belegt",
+  "anmerkung": "Bezugsgröße für eigene Hochrechnung des Holzernteaufwands; amtliche Einschlagsstatistik Landeswald siehe hs-gesamteinschlag-landeswald-th-reihe."
+ },
+ {
+  "id": "hk-th-einschlag-staatswald-gb-2015",
+  "groesse": "Eingeschlagene bzw. aufgearbeitete Holzmenge laut Geschäftsbericht",
+  "wert": 1.25,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2015, PDF-S. 56",
+  "status": "belegt",
+  "anmerkung": "Bezugsgröße für eigene Hochrechnung des Holzernteaufwands; amtliche Einschlagsstatistik Landeswald siehe hs-gesamteinschlag-landeswald-th-reihe."
+ },
+ {
+  "id": "hk-th-einschlag-staatswald-gb-2016",
+  "groesse": "Eingeschlagene bzw. aufgearbeitete Holzmenge laut Geschäftsbericht",
+  "wert": 1.28,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": 2016,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2016, PDF-S. 31",
+  "status": "belegt",
+  "anmerkung": "Bericht 2017 nennt für 2016 1,30 Mio. Fm. Bezugsgröße für eigene Hochrechnung des Holzernteaufwands; amtliche Einschlagsstatistik Landeswald siehe hs-gesamteinschlag-landeswald-th-reihe."
+ },
+ {
+  "id": "hk-th-einschlag-staatswald-gb-2017",
+  "groesse": "Eingeschlagene bzw. aufgearbeitete Holzmenge laut Geschäftsbericht",
+  "wert": 1.25,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": 2017,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2017, PDF-S. 16",
+  "status": "belegt",
+  "anmerkung": "Bezugsgröße für eigene Hochrechnung des Holzernteaufwands; amtliche Einschlagsstatistik Landeswald siehe hs-gesamteinschlag-landeswald-th-reihe."
+ },
+ {
+  "id": "hk-th-einschlag-staatswald-gb-2018",
+  "groesse": "Eingeschlagene bzw. aufgearbeitete Holzmenge laut Geschäftsbericht",
+  "wert": 1.42,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": 2018,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2018, PDF-S. 23",
+  "status": "belegt",
+  "anmerkung": "Bezugsgröße für eigene Hochrechnung des Holzernteaufwands; amtliche Einschlagsstatistik Landeswald siehe hs-gesamteinschlag-landeswald-th-reihe."
+ },
+ {
+  "id": "hk-th-einschlag-staatswald-gb-2019",
+  "groesse": "Eingeschlagene bzw. aufgearbeitete Holzmenge laut Geschäftsbericht",
+  "wert": 1.62,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": 2019,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2019, PDF-S. 21",
+  "status": "belegt",
+  "anmerkung": "Bezugsgröße für eigene Hochrechnung des Holzernteaufwands; amtliche Einschlagsstatistik Landeswald siehe hs-gesamteinschlag-landeswald-th-reihe."
+ },
+ {
+  "id": "hk-th-einschlag-staatswald-gb-2020",
+  "groesse": "Eingeschlagene bzw. aufgearbeitete Holzmenge laut Geschäftsbericht",
+  "wert": 2.31,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": 2020,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2020, PDF-S. 23",
+  "status": "belegt",
+  "anmerkung": "Bezugsgröße für eigene Hochrechnung des Holzernteaufwands; amtliche Einschlagsstatistik Landeswald siehe hs-gesamteinschlag-landeswald-th-reihe."
+ },
+ {
+  "id": "hk-th-einschlag-staatswald-gb-2021",
+  "groesse": "Eingeschlagene bzw. aufgearbeitete Holzmenge laut Geschäftsbericht",
+  "wert": 1.99,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": 2021,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2021, PDF-S. 20",
+  "status": "belegt",
+  "anmerkung": "Bezugsgröße für eigene Hochrechnung des Holzernteaufwands; amtliche Einschlagsstatistik Landeswald siehe hs-gesamteinschlag-landeswald-th-reihe."
+ },
+ {
+  "id": "hk-th-einschlag-staatswald-gb-2022",
+  "groesse": "Eingeschlagene bzw. aufgearbeitete Holzmenge laut Geschäftsbericht",
+  "wert": 2.28,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2022, PDF-S. 9",
+  "status": "belegt",
+  "anmerkung": "Bezugsgröße für eigene Hochrechnung des Holzernteaufwands; amtliche Einschlagsstatistik Landeswald siehe hs-gesamteinschlag-landeswald-th-reihe."
+ },
+ {
+  "id": "hk-th-einschlag-staatswald-gb-2023",
+  "groesse": "Eingeschlagene bzw. aufgearbeitete Holzmenge laut Geschäftsbericht",
+  "wert": 3.12,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": 2023,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2023, PDF-S. 13",
+  "status": "belegt",
+  "anmerkung": "Derselbe Bericht nennt auf S. 14 „realisierten Einschlag“ 3,41 Mio. Fm. Bezugsgröße für eigene Hochrechnung des Holzernteaufwands; amtliche Einschlagsstatistik Landeswald siehe hs-gesamteinschlag-landeswald-th-reihe."
+ },
+ {
+  "id": "hk-th-einschlag-staatswald-gb-2024",
+  "groesse": "Eingeschlagene bzw. aufgearbeitete Holzmenge laut Geschäftsbericht",
+  "wert": 2.59,
+  "einheit": "Mio. Fm",
+  "bezugsjahr": 2024,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2024, PDF-S. 17",
+  "status": "belegt",
+  "anmerkung": "Bezugsgröße für eigene Hochrechnung des Holzernteaufwands; amtliche Einschlagsstatistik Landeswald siehe hs-gesamteinschlag-landeswald-th-reihe."
+ },
+ {
+  "id": "hk-th-holzernteaufwand-staatswald-hochrechnung-2017",
+  "groesse": "Holzernteaufwand gesamt, hochgerechnet aus Erntekosten je Fm × aufgearbeiteter Menge",
+  "wert": 32.7,
+  "einheit": "Mio. €",
+  "bezugsjahr": 2017,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Erntekosten th-erntekosten-staatswald-2017; Menge hk-th-einschlag-staatswald-gb-2017",
+  "status": "schaetzung",
+  "anmerkung": "Eigene Rechnung 26.16 €/Fm × 1.25 Mio. Fm. Ob die Erntekosten je eingeschlagenem oder verkauftem Fm gerechnet sind und ob eigenes Personal enthalten ist, sagen die Berichte nicht. Vergleich: bezogene Leistungen 22.0 Mio. €."
+ },
+ {
+  "id": "hk-th-holzernteaufwand-staatswald-hochrechnung-2020",
+  "groesse": "Holzernteaufwand gesamt, hochgerechnet aus Erntekosten je Fm × aufgearbeiteter Menge",
+  "wert": 63.0,
+  "einheit": "Mio. €",
+  "bezugsjahr": 2020,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Erntekosten th-erntekosten-staatswald-2020; Menge hk-th-einschlag-staatswald-gb-2020",
+  "status": "schaetzung",
+  "anmerkung": "Eigene Rechnung 27.26 €/Fm × 2.31 Mio. Fm. Ob die Erntekosten je eingeschlagenem oder verkauftem Fm gerechnet sind und ob eigenes Personal enthalten ist, sagen die Berichte nicht. Vergleich: bezogene Leistungen 49.3 Mio. €."
+ },
+ {
+  "id": "hk-th-holzernteaufwand-staatswald-hochrechnung-2023",
+  "groesse": "Holzernteaufwand gesamt, hochgerechnet aus Erntekosten je Fm × aufgearbeiteter Menge",
+  "wert": 90.8,
+  "einheit": "Mio. €",
+  "bezugsjahr": 2023,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Erntekosten th-erntekosten-staatswald-2023; Menge hk-th-einschlag-staatswald-gb-2023",
+  "status": "schaetzung",
+  "anmerkung": "Eigene Rechnung 29.1 €/Fm × 3.12 Mio. Fm. Ob die Erntekosten je eingeschlagenem oder verkauftem Fm gerechnet sind und ob eigenes Personal enthalten ist, sagen die Berichte nicht. Vergleich: bezogene Leistungen 88.0 Mio. €."
+ },
+ {
+  "id": "hk-th-kalamitaet-mehrkosten-2018-2019-risikobericht",
+  "groesse": "Mehrkosten der Holzernte im Kalamitätsjahr gegenüber Mittel 2015–2017 (Angabe Risikobericht)",
+  "spanne": [
+   3,
+   4
+  ],
+  "einheit": "€/Fm",
+  "bezugsjahr": 2019,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2018, PDF-S. 31; Bericht 2019, PDF-S. 30 (Risikobericht)",
+  "status": "umstritten",
+  "anmerkung": "Aus den Lageberichtswerten gerechnet: Mittel 2015–2017 26,56 €/Fm; 2018 +2,68, 2019 +0,90 €/Fm. Die 3–4 €/Fm passen nur grob zu 2018 und nicht zu 2019; ggf. anderer Bezug (z. B. nur Kalamitätsholz). Siehe hk-th-kalamitaet-mehrkosten-2018-gerechnet."
+ },
+ {
+  "id": "hk-th-kalamitaet-mehrkosten-2018-gerechnet",
+  "groesse": "Holzerntekosten 2018 minus Mittel 2015–2017, Staatswald",
+  "wert": 2.68,
+  "einheit": "€/Fm",
+  "bezugsjahr": 2018,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Lageberichte 2015 S. 59, 2016 S. 33, 2017 S. 18, 2018 S. 24",
+  "status": "belegt",
+  "anmerkung": "Eigene Rechnung 29,24 − (28,02+25,51+26,16)/3 = 29,24 − 26,56. Entspricht +10 %. 2019: +0,90 €/Fm; 2023 (Höchststand Menge): +2,54 €/Fm."
+ },
+ {
+  "id": "hk-th-fremdleistungen-holzernte-ungeplant-2018",
+  "groesse": "Ungeplant höhere Fremdleistungen in der Holzernte im ersten Kalamitätsjahr",
+  "wert": 5,
+  "einheit": "Mio. €",
+  "bezugsjahr": 2018,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2018, PDF-S. 28 (Liquidität); Plan/Ist bezogene Leistungen 22,6/28,6 Mio. € S. 23",
+  "status": "belegt",
+  "anmerkung": "„ca. 5 Mio. Euro“"
+ },
+ {
+  "id": "hk-th-trockenlager-kapazitaet-2021",
+  "groesse": "Kapazität der Trockenlagerplätze der Landesforstanstalt (10 Plätze)",
+  "wert": 600000,
+  "einheit": "Fm",
+  "bezugsjahr": 2021,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2021, PDF-S. 30",
+  "status": "belegt",
+  "anmerkung": "„mehr als 600.000 Fm“; Kosten je Fm nicht genannt."
+ },
+ {
+  "id": "hk-th-tv-forst-beschaeftigte-2015",
+  "groesse": "Beschäftigte nach TV-Forst (Forstwirte, Maschinenführer, Forstwirtschaftsmeister), aktiver Bestand 31.12.",
+  "wert": 574,
+  "einheit": "Personen",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2015, PDF-S. 57, Personaltabelle",
+  "status": "belegt",
+  "anmerkung": "Ohne Altersteilzeit-Freistellungsphase und ohne Auszubildende. Forstwirte allein laut Landtag siehe bt-tf-forstwirte-*."
+ },
+ {
+  "id": "hk-th-tv-forst-beschaeftigte-2016",
+  "groesse": "Beschäftigte nach TV-Forst (Forstwirte, Maschinenführer, Forstwirtschaftsmeister), aktiver Bestand 31.12.",
+  "wert": 569,
+  "einheit": "Personen",
+  "bezugsjahr": 2016,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2016, PDF-S. 32, Personaltabelle",
+  "status": "belegt",
+  "anmerkung": "Ohne Altersteilzeit-Freistellungsphase und ohne Auszubildende. Forstwirte allein laut Landtag siehe bt-tf-forstwirte-*."
+ },
+ {
+  "id": "hk-th-tv-forst-beschaeftigte-2017",
+  "groesse": "Beschäftigte nach TV-Forst (Forstwirte, Maschinenführer, Forstwirtschaftsmeister), aktiver Bestand 31.12.",
+  "wert": 546,
+  "einheit": "Personen",
+  "bezugsjahr": 2017,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2018, PDF-S. 23 (Vorjahresspalte), Personaltabelle",
+  "status": "belegt",
+  "anmerkung": "Ohne Altersteilzeit-Freistellungsphase und ohne Auszubildende. Forstwirte allein laut Landtag siehe bt-tf-forstwirte-*."
+ },
+ {
+  "id": "hk-th-tv-forst-beschaeftigte-2018",
+  "groesse": "Beschäftigte nach TV-Forst (Forstwirte, Maschinenführer, Forstwirtschaftsmeister), aktiver Bestand 31.12.",
+  "wert": 517,
+  "einheit": "Personen",
+  "bezugsjahr": 2018,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2018, PDF-S. 23, Personaltabelle",
+  "status": "belegt",
+  "anmerkung": "Ohne Altersteilzeit-Freistellungsphase und ohne Auszubildende. Forstwirte allein laut Landtag siehe bt-tf-forstwirte-*."
+ },
+ {
+  "id": "hk-th-tv-forst-beschaeftigte-2019",
+  "groesse": "Beschäftigte nach TV-Forst (Forstwirte, Maschinenführer, Forstwirtschaftsmeister), aktiver Bestand 31.12.",
+  "wert": 494,
+  "einheit": "Personen",
+  "bezugsjahr": 2019,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2019, PDF-S. 21, Personaltabelle",
+  "status": "belegt",
+  "anmerkung": "Ohne Altersteilzeit-Freistellungsphase und ohne Auszubildende. Forstwirte allein laut Landtag siehe bt-tf-forstwirte-*."
+ },
+ {
+  "id": "hk-th-tv-forst-beschaeftigte-2020",
+  "groesse": "Beschäftigte nach TV-Forst (Forstwirte, Maschinenführer, Forstwirtschaftsmeister), aktiver Bestand 31.12.",
+  "wert": 476,
+  "einheit": "Personen",
+  "bezugsjahr": 2020,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2020, PDF-S. 23, Personaltabelle",
+  "status": "belegt",
+  "anmerkung": "Ohne Altersteilzeit-Freistellungsphase und ohne Auszubildende. Forstwirte allein laut Landtag siehe bt-tf-forstwirte-*."
+ },
+ {
+  "id": "hk-th-tv-forst-beschaeftigte-2021",
+  "groesse": "Beschäftigte nach TV-Forst (Forstwirte, Maschinenführer, Forstwirtschaftsmeister), aktiver Bestand 31.12.",
+  "wert": 459,
+  "einheit": "Personen",
+  "bezugsjahr": 2021,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2021, PDF-S. 21, Personaltabelle",
+  "status": "belegt",
+  "anmerkung": "Ohne Altersteilzeit-Freistellungsphase und ohne Auszubildende. Forstwirte allein laut Landtag siehe bt-tf-forstwirte-*."
+ },
+ {
+  "id": "hk-th-tv-forst-beschaeftigte-2022",
+  "groesse": "Beschäftigte nach TV-Forst (Forstwirte, Maschinenführer, Forstwirtschaftsmeister), aktiver Bestand 31.12.",
+  "wert": 463,
+  "einheit": "Personen",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2022, PDF-S. 10, Personaltabelle",
+  "status": "belegt",
+  "anmerkung": "Ohne Altersteilzeit-Freistellungsphase und ohne Auszubildende. Forstwirte allein laut Landtag siehe bt-tf-forstwirte-*."
+ },
+ {
+  "id": "hk-th-tv-forst-beschaeftigte-2023",
+  "groesse": "Beschäftigte nach TV-Forst (Forstwirte, Maschinenführer, Forstwirtschaftsmeister), aktiver Bestand 31.12.",
+  "wert": 455,
+  "einheit": "Personen",
+  "bezugsjahr": 2023,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2023, PDF-S. 14, Personaltabelle",
+  "status": "belegt",
+  "anmerkung": "Ohne Altersteilzeit-Freistellungsphase und ohne Auszubildende. Forstwirte allein laut Landtag siehe bt-tf-forstwirte-*."
+ },
+ {
+  "id": "hk-th-tv-forst-beschaeftigte-2024",
+  "groesse": "Beschäftigte nach TV-Forst (Forstwirte, Maschinenführer, Forstwirtschaftsmeister), aktiver Bestand 31.12.",
+  "wert": 463,
+  "einheit": "Personen",
+  "bezugsjahr": 2024,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "Bericht 2024, PDF-S. 18, Personaltabelle",
+  "status": "belegt",
+  "anmerkung": "Ohne Altersteilzeit-Freistellungsphase und ohne Auszubildende. Forstwirte allein laut Landtag siehe bt-tf-forstwirte-*."
+ },
+ {
+  "id": "hk-th-holzernte-je-tv-forst-beschaeftigtem-2017",
+  "groesse": "Aufgearbeitete Menge Staatswald je TV-Forst-Beschäftigtem (Normaljahr)",
+  "wert": 2289,
+  "einheit": "Fm/Person/Jahr",
+  "bezugsjahr": 2017,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-geschaeftsberichte-2015-2024",
+  "fundstelle": "hk-th-einschlag-staatswald-gb-2017 / hk-th-tv-forst-beschaeftigte-2017",
+  "status": "schaetzung",
+  "anmerkung": "Eigene Rechnung 1,25 Mio. Fm / 546. Keine Arbeitsproduktivität: Unternehmer, Maschinenstützpunkte und Selbstwerber sind enthalten, Waldarbeiter arbeiten auch in Pflege, Pflanzung, Verkehrssicherung. Nur als Obergrenze/Größenordnung."
+ },
+ {
+  "id": "hk-th-unfaelle-meldepflichtig-staatswald-2006",
+  "groesse": "Meldepflichtige Unfälle der Forstwirte im Staatswald (Arbeits- und Wegeunfälle)",
+  "wert": 147,
+  "einheit": "Unfälle",
+  "bezugsjahr": 2006,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-2016-geschaeftsbericht-2015",
+  "fundstelle": "PDF-S. 43, Tabelle 4.2.4",
+  "status": "belegt",
+  "anmerkung": "Davon Arbeitsunfälle 143; Forstwirte 850. Volle Reihe 2006–2015 im Steckbrief."
+ },
+ {
+  "id": "hk-th-unfaelle-je-mio-std-staatswald-2006",
+  "groesse": "Unfälle je 1 Mio. produktiver Arbeitsstunden, Forstwirte Staatswald",
+  "wert": 125,
+  "einheit": "Unfälle/Mio. h",
+  "bezugsjahr": 2006,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-2016-geschaeftsbericht-2015",
+  "fundstelle": "PDF-S. 43, Grafik",
+  "status": "belegt"
+ },
+ {
+  "id": "hk-th-unfaelle-meldepflichtig-staatswald-2010",
+  "groesse": "Meldepflichtige Unfälle der Forstwirte im Staatswald (Arbeits- und Wegeunfälle)",
+  "wert": 95,
+  "einheit": "Unfälle",
+  "bezugsjahr": 2010,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-2016-geschaeftsbericht-2015",
+  "fundstelle": "PDF-S. 43, Tabelle 4.2.4",
+  "status": "belegt",
+  "anmerkung": "Davon Arbeitsunfälle 90; Forstwirte 815. Volle Reihe 2006–2015 im Steckbrief."
+ },
+ {
+  "id": "hk-th-unfaelle-je-mio-std-staatswald-2010",
+  "groesse": "Unfälle je 1 Mio. produktiver Arbeitsstunden, Forstwirte Staatswald",
+  "wert": 80,
+  "einheit": "Unfälle/Mio. h",
+  "bezugsjahr": 2010,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-2016-geschaeftsbericht-2015",
+  "fundstelle": "PDF-S. 43, Grafik",
+  "status": "belegt"
+ },
+ {
+  "id": "hk-th-unfaelle-meldepflichtig-staatswald-2014",
+  "groesse": "Meldepflichtige Unfälle der Forstwirte im Staatswald (Arbeits- und Wegeunfälle)",
+  "wert": 71,
+  "einheit": "Unfälle",
+  "bezugsjahr": 2014,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-2016-geschaeftsbericht-2015",
+  "fundstelle": "PDF-S. 43, Tabelle 4.2.4",
+  "status": "belegt",
+  "anmerkung": "Davon Arbeitsunfälle 66; Forstwirte 614 (ohne ATZ). Volle Reihe 2006–2015 im Steckbrief."
+ },
+ {
+  "id": "hk-th-unfaelle-je-mio-std-staatswald-2014",
+  "groesse": "Unfälle je 1 Mio. produktiver Arbeitsstunden, Forstwirte Staatswald",
+  "wert": 75,
+  "einheit": "Unfälle/Mio. h",
+  "bezugsjahr": 2014,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-2016-geschaeftsbericht-2015",
+  "fundstelle": "PDF-S. 43, Grafik",
+  "status": "belegt"
+ },
+ {
+  "id": "hk-th-unfaelle-meldepflichtig-staatswald-2015",
+  "groesse": "Meldepflichtige Unfälle der Forstwirte im Staatswald (Arbeits- und Wegeunfälle)",
+  "wert": 54,
+  "einheit": "Unfälle",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-2016-geschaeftsbericht-2015",
+  "fundstelle": "PDF-S. 43, Tabelle 4.2.4",
+  "status": "belegt",
+  "anmerkung": "Davon Arbeitsunfälle 50; Forstwirte 575 (ohne ATZ). Volle Reihe 2006–2015 im Steckbrief."
+ },
+ {
+  "id": "hk-th-unfaelle-je-mio-std-staatswald-2015",
+  "groesse": "Unfälle je 1 Mio. produktiver Arbeitsstunden, Forstwirte Staatswald",
+  "wert": 60,
+  "einheit": "Unfälle/Mio. h",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-2016-geschaeftsbericht-2015",
+  "fundstelle": "PDF-S. 43, Grafik",
+  "status": "belegt"
+ },
+ {
+  "id": "hk-th-arbeitsunfaelle-je-1000-forstwirte-2015",
+  "groesse": "Meldepflichtige Arbeitsunfälle je 1.000 Forstwirte, Staatswald",
+  "wert": 87,
+  "einheit": "Unfälle/1.000 Forstwirte",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-2016-geschaeftsbericht-2015",
+  "fundstelle": "PDF-S. 43, Tabelle 4.2.4",
+  "status": "belegt",
+  "anmerkung": "Eigene Rechnung 50/575×1000. 2006: 143/850 = 168."
+ },
+ {
+  "id": "hk-th-unfaelle-thueringenforst-2019",
+  "groesse": "Unfälle bei ThüringenForst (Forstwirte), davon tödlich 0",
+  "wert": 58,
+  "einheit": "Unfälle",
+  "bezugsjahr": 2019,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-2020-geschaeftsbericht-2019",
+  "fundstelle": "PDF-S. 15, Schlaglicht „Sichere Waldarbeit“",
+  "status": "belegt"
+ },
+ {
+  "id": "hk-th-unfaelle-je-mio-std-staatswald-2019",
+  "groesse": "Arbeitsunfälle je 1 Mio. produktiver Arbeitsstunden, Forstwirte ThüringenForst",
+  "wert": 75,
+  "einheit": "Unfälle/Mio. h",
+  "bezugsjahr": 2019,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-2020-geschaeftsbericht-2019",
+  "fundstelle": "PDF-S. 15",
+  "status": "belegt",
+  "anmerkung": "2018: 67."
+ },
+ {
+  "id": "hk-th-unfaelle-anteil-holzernte-2019",
+  "groesse": "Anteil der Holzernte am Unfallaufkommen der Forstwirte",
+  "wert": 66,
+  "einheit": "%",
+  "bezugsjahr": 2019,
+  "geltung": "Thüringen, Staatswald (ThüringenForst AöR)",
+  "quelle": "thueringenforst-2020-geschaeftsbericht-2019",
+  "fundstelle": "PDF-S. 15",
+  "status": "belegt",
+  "anmerkung": "Schwerpunkte Baumaufsuchen, Fällen, Entasten."
+ },
+ {
+  "id": "hk-de-svlfg-forstunfaelle-je-mio-m3-2024",
+  "groesse": "Meldepflichtige Forstunfälle (SVLFG) je 1 Mio. m³ Holzeinschlag Deutschland",
+  "wert": 85,
+  "einheit": "Unfälle/Mio. m³",
+  "bezugsjahr": 2024,
+  "geltung": "Deutschland, bei der SVLFG versicherte Forstbetriebe und -unternehmer",
+  "quelle": "svlfg-2025-pm-unfallzahlen-2024",
+  "fundstelle": "Unfallzahl aus svlfg-2025-pm-unfallzahlen-2024; Einschlag 61,2 Mio. m³ aus holzeinschlag-de-2024 (bmleh-2026-holzmarktbericht-2025, S. 4)",
+  "status": "schaetzung",
+  "anmerkung": "Eigene Rechnung 5.188/61,2. Zähler ohne Staatsforstbeschäftigte (Unfallkassen der Länder), Nenner mit Staatswald – Quote daher eher zu niedrig; Selbstwerber und Brennholz eingeschlossen. 2023: 4.941/70,6 = 70. Tödlich 2024: 35/61,2 = 0,57 je Mio. m³."
+ },
+ {
+  "id": "hk-de-svlfg-forstunfaelle-toedlich-je-mio-m3-2024",
+  "groesse": "Tödliche Forstunfälle (SVLFG) je 1 Mio. m³ Holzeinschlag Deutschland",
+  "wert": 0.57,
+  "einheit": "Unfälle/Mio. m³",
+  "bezugsjahr": 2024,
+  "geltung": "Deutschland, SVLFG-Versicherte",
+  "quelle": "svlfg-2025-pm-unfallzahlen-2024",
+  "fundstelle": "wie hk-de-svlfg-forstunfaelle-je-mio-m3-2024",
+  "status": "schaetzung",
+  "anmerkung": "35/61,2; 2023: 36/70,6 = 0,51."
+ },
+ {
+  "id": "hk-th-anschaffung-harvester-forwarder-2017",
+  "groesse": "Kaufpreis fabrikneues Holzerntesystem Harvester + Forwarder (Zuschlag ThüringenForst)",
+  "wert": 722932,
+  "einheit": "€",
+  "bezugsjahr": 2017,
+  "geltung": "Thüringen, Maschinenstützpunkt Gehren",
+  "quelle": "ted-2017-2025-thueringenforst-maschinenkaeufe",
+  "fundstelle": "350349-2017, Abschnitt V.2.4",
+  "status": "belegt",
+  "anmerkung": "Netto nach Formular (bis 2022). 4 Angebote. Ausstattung nicht identisch."
+ },
+ {
+  "id": "hk-th-anschaffung-harvester-forwarder-2019",
+  "groesse": "Kaufpreis fabrikneues Holzerntesystem Harvester + Forwarder (Zuschlag ThüringenForst)",
+  "wert": 783000,
+  "einheit": "€",
+  "bezugsjahr": 2019,
+  "geltung": "Thüringen, Maschinenstützpunkt Gehren",
+  "quelle": "ted-2017-2025-thueringenforst-maschinenkaeufe",
+  "fundstelle": "377063-2019, Abschnitt V.2.4",
+  "status": "belegt",
+  "anmerkung": "Netto nach Formular (bis 2022). Optionen außerhalb des gewerteten Werts. Ausstattung nicht identisch."
+ },
+ {
+  "id": "hk-th-anschaffung-harvester-forwarder-2020",
+  "groesse": "Kaufpreis fabrikneues Holzerntesystem Harvester + Forwarder (Zuschlag ThüringenForst)",
+  "wert": 808900,
+  "einheit": "€",
+  "bezugsjahr": 2020,
+  "geltung": "Thüringen, Maschinenstützpunkt Gehren",
+  "quelle": "ted-2017-2025-thueringenforst-maschinenkaeufe",
+  "fundstelle": "204244-2020, Abschnitt V.2.4 (Los 1 Harvester 469.900, Los 2 Forwarder 339.000)",
+  "status": "belegt",
+  "anmerkung": "Netto nach Formular (bis 2022). Einzelpreise: Harvester 469.900 €, Forwarder 339.000 €. Ausstattung nicht identisch."
+ },
+ {
+  "id": "hk-th-anschaffung-harvester-forwarder-2022",
+  "groesse": "Kaufpreis fabrikneues Holzerntesystem Harvester + Forwarder (Zuschlag ThüringenForst)",
+  "wert": 896000,
+  "einheit": "€",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, Maschinenstützpunkt Gehren",
+  "quelle": "ted-2017-2025-thueringenforst-maschinenkaeufe",
+  "fundstelle": "456390-2022, Abschnitt V.2.4",
+  "status": "belegt",
+  "anmerkung": "Netto nach Formular (bis 2022). 3 Angebote. Ausstattung nicht identisch."
+ },
+ {
+  "id": "hk-th-anschaffung-harvester-forwarder-2025",
+  "groesse": "Kaufpreis fabrikneues Holzerntesystem Harvester + Forwarder (Zuschlag ThüringenForst)",
+  "wert": 1007000,
+  "einheit": "€",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen, Maschinenstützpunkt Gehren",
+  "quelle": "ted-2017-2025-thueringenforst-maschinenkaeufe",
+  "fundstelle": "482373-2025, Ergebnis/LotTender",
+  "status": "belegt",
+  "anmerkung": "Netto nach Formular (bis 2022). eForms, Umsatzsteuer nicht erwähnt; 4 Angebote. Ausstattung nicht identisch."
+ },
+ {
+  "id": "hk-th-anschaffung-harvester-2020",
+  "groesse": "Kaufpreis fabrikneuer Harvester (Radharvester, befahrbare Lagen)",
+  "wert": 469900,
+  "einheit": "€",
+  "bezugsjahr": 2020,
+  "geltung": "Thüringen, ThüringenForst",
+  "quelle": "ted-2017-2025-thueringenforst-maschinenkaeufe",
+  "fundstelle": "204244-2020, Los 1, V.2.4",
+  "status": "belegt",
+  "anmerkung": "ohne MwSt. nach Formular"
+ },
+ {
+  "id": "hk-th-anschaffung-forwarder-2020",
+  "groesse": "Kaufpreis fabrikneuer Forwarder",
+  "wert": 339000,
+  "einheit": "€",
+  "bezugsjahr": 2020,
+  "geltung": "Thüringen, ThüringenForst",
+  "quelle": "ted-2017-2025-thueringenforst-maschinenkaeufe",
+  "fundstelle": "204244-2020, Los 2, V.2.4",
+  "status": "belegt",
+  "anmerkung": "ohne MwSt. nach Formular"
+ },
+ {
+  "id": "hk-th-anschaffung-gebirgsharvester-2019",
+  "groesse": "Kaufpreis fabrikneuer Gebirgsharvester (teilmechanisierte Holzernte im Steilhang)",
+  "wert": 485000,
+  "einheit": "€",
+  "bezugsjahr": 2019,
+  "geltung": "Thüringen, ThüringenForst",
+  "quelle": "ted-2017-2025-thueringenforst-maschinenkaeufe",
+  "fundstelle": "600018-2019, V.2.4",
+  "status": "belegt",
+  "anmerkung": "Gesamtwert II.1.7 abweichend 450.000 €"
+ },
+ {
+  "id": "hk-th-anschaffung-gebirgsharvester-2023",
+  "groesse": "Kaufpreis fabrikneuer Gebirgsharvester (teilmechanisierte Holzernte im Steilhang)",
+  "wert": 595000,
+  "einheit": "€",
+  "bezugsjahr": 2023,
+  "geltung": "Thüringen, ThüringenForst",
+  "quelle": "ted-2017-2025-thueringenforst-maschinenkaeufe",
+  "fundstelle": "403250-2023, V.2.4",
+  "status": "belegt",
+  "anmerkung": "1 Angebot"
+ },
+ {
+  "id": "hk-th-anschaffung-gebirgsharvester-2025",
+  "groesse": "Kaufpreis fabrikneuer Gebirgsharvester (teilmechanisierte Holzernte im Steilhang)",
+  "wert": 665000,
+  "einheit": "€",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen, ThüringenForst",
+  "quelle": "ted-2017-2025-thueringenforst-maschinenkaeufe",
+  "fundstelle": "716679-2025, Ergebnis/LotTender",
+  "status": "belegt",
+  "anmerkung": "eForms, Umsatzsteuer nicht erwähnt"
+ },
+ {
+  "id": "hk-th-anschaffung-kombirueckemaschine-2020",
+  "groesse": "Kaufpreis fabrikneue Kombinationsrückemaschine",
+  "wert": 399420,
+  "einheit": "€",
+  "bezugsjahr": 2020,
+  "geltung": "Thüringen, ThüringenForst",
+  "quelle": "ted-2017-2025-thueringenforst-maschinenkaeufe",
+  "fundstelle": "624097-2020, V.2.4",
+  "status": "belegt",
+  "anmerkung": "für Verkehrssicherung und Holzernte; 2 Angebote"
+ },
+ {
+  "id": "hk-th-preisanstieg-harvester-forwarder-2017-2025",
+  "groesse": "Preisanstieg Harvester+Forwarder-System 2017 bis 2025 (Zuschläge ThüringenForst)",
+  "wert": 39,
+  "einheit": "%",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen",
+  "quelle": "ted-2017-2025-thueringenforst-maschinenkaeufe",
+  "fundstelle": "350349-2017 und 482373-2025",
+  "status": "schaetzung",
+  "anmerkung": "Eigene Rechnung 1.007.000/722.932 − 1; Ausstattung und Hersteller verschieden; 2025 Umsatzsteuer nicht ausdrücklich ausgeschlossen."
+ },
+ {
+  "id": "hk-th-unternehmerpreis-baggerharvester-stehend-2026",
+  "groesse": "Unternehmerpreis Holzernte Baggerharvester mit Stehendentnahme über Verjüngung inkl. Forwarderrückung (AV 103), Lose 1–3",
+  "wert": 19.7,
+  "spanne": [
+   19.48,
+   19.85
+  ],
+  "einheit": "€/Efm",
+  "bezugsjahr": 2026,
+  "geltung": "Thüringen, Staatswald, Forstamt Finsterbergen",
+  "quelle": "ted-2023-2025-thueringenforst-vergaben",
+  "fundstelle": "Ergänzung: 401339-2026, LotTender Lose 1–3",
+  "status": "belegt",
+  "anmerkung": "Angebotswert / Grundmenge (Los 1 und 3: 39.690 €/2.000 Efm; Los 2: 44.805,60 €/2.300 Efm laut Mengenfeld, Text nennt 4.350 Efm). Los 4 (700 Efm): 25,90 €/Efm. Gesamt 142.316,10 € / 7.000 Efm = 20,33 €/Efm. MwSt. nicht erwähnt. Vergleich 2025 (pk-erntekosten-th-baggerharvester-stehend-2025): ~24 €/Efm."
+ }
+]

@@ -26,3 +26,8 @@ Jahresbericht der Landesforstanstalt für 2021. Für das Ereignismodul zählen d
 ## Grenzen
 
 Seitenangaben beziehen sich auf die PDF-Seiten. Rundungen und Stichtage wechseln von Bericht zu Bericht; Folgeberichte nennen für dasselbe Jahr teils andere Werte (spätere Nachmeldungen). Der Bericht trägt einen Urheberrechtsvermerk (Veröffentlichung urheberrechtlich geschützt); übernommen werden nur einzelne Jahreswerte mit Seitenangabe und eine Zusammenfassung in eigenen Worten.
+
+## Ergänzung Thema Borkenkäfer-Artenanteile (gelesen 2026-12-20)
+
+- Tab. 1 (PDF-S. 11) nennt nur die Zeile „Borkenkäfer Fichte“, also Buchdrucker und Kupferstecher zusammen. Der Wert 2018 (795.789 Fm) ist genau die Summe beider Arten aus dem Geschäftsbericht 2019.
+- Der Text daneben nennt nur den Buchdrucker: seit 2018 rund 9,9 Mio. Fm, 2020 und 2021 je rund 3,5 Mio. Fm „Käfer-Schadholz“ mit Verweis auf Abb. 3 (Buchdrucker-Stehendbefall). Tabelle minus Buchdrucker-Werte ergibt für den Kupferstecher rund 59.000 Fm (2020) und rund 20.000 Fm (2021) (eigene Rechnung, Buchdrucker-Werte aus dem Waldzustandsbericht 2025, Abb. 39).

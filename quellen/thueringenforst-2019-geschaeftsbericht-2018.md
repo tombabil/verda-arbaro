@@ -29,3 +29,7 @@ Jahresbericht der Landesforstanstalt für 2018, das erste Jahr der Schadensserie
 ## Grenzen
 
 Seitenangaben beziehen sich auf die PDF-Seiten. Lizenz nicht angegeben.
+
+## Ergänzung Thema Borkenkäfer-Artenanteile (gelesen 2026-12-20)
+
+- Bis Jahresende 2018 waren rund 787.000 Fm Fichtenholz vom Buchdrucker oder Kupferstecher befallen (PDF-S. 11). Für den Buchdrucker allein nennt der Bericht rund 704.000 Fm (PDF-S. 24). Auf den Kupferstecher entfallen damit rund 83.000 Fm (eigene Rechnung). Die Karte auf PDF-S. 12 zeigt den Buchdrucker-Stehendbefall vom 01.06. bis 31.12.2018.

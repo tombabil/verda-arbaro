@@ -33,3 +33,7 @@ Jahresbericht der Landesforstanstalt für 2023. Für das Ereignismodul zählen d
 ## Grenzen
 
 Seitenangaben beziehen sich auf die PDF-Seiten. Rundungen und Stichtage wechseln von Bericht zu Bericht; Folgeberichte nennen für dasselbe Jahr teils andere Werte (spätere Nachmeldungen). Im Bericht ist keine Lizenz und kein Urheberrechtsvermerk zu finden; Lizenz deshalb „unbekannt“, Übernahme nur als Zusammenfassung mit einzelnen Jahreswerten.
+
+## Ergänzung Thema Borkenkäfer-Artenanteile (gelesen 2026-12-20)
+
+- Für 2023 nennt der Bericht nur Sammelbegriffe, keine Artzahlen: „Käferschadholzmenge“ von rund 6 Mio. Fm im Gesamtwald (2022: 4 Mio. Fm) (PDF-S. 11, 13); „Borkenkäferschadholz in der Fichte“ fast 6 Mio. Fm, davon 3,1 Mio. Fm im Wald der Landesforstanstalt (PDF-S. 14); im Vorwort knapp sechs Millionen Fm Schadholz (PDF-S. 3). Der Buchdrucker allein bringt es 2023 auf 5,92 Mio. Fm (Waldzustandsbericht 2025, Abb. 39). Der Unterschied liegt innerhalb der Rundung.

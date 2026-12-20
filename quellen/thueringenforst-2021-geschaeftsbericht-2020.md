@@ -30,3 +30,7 @@ Jahresbericht der Landesforstanstalt für 2020. Für das Ereignismodul zählen d
 ## Grenzen
 
 Seitenangaben beziehen sich auf die PDF-Seiten. Rundungen und Stichtage wechseln von Bericht zu Bericht; Folgeberichte nennen für dasselbe Jahr teils andere Werte (spätere Nachmeldungen). Der Bericht trägt einen Urheberrechtsvermerk (Veröffentlichung urheberrechtlich geschützt); übernommen werden nur einzelne Jahreswerte mit Seitenangabe und eine Zusammenfassung in eigenen Worten.
+
+## Ergänzung Thema Borkenkäfer-Artenanteile (gelesen 2026-12-20)
+
+- Die 3,5 Mio. Fm für 2020 (PDF-S. 11) heißen im Wortlaut „Buchdrucker-Schadholzmenge“, gemeint ist also nur der Buchdrucker. Eine Zahl für den Kupferstecher fehlt im Bericht. Die Grafik auf derselben Seite zeigt den Buchdrucker-Stehendbefall der letzten Jahrzehnte.

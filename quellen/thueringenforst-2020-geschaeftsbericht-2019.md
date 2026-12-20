@@ -44,3 +44,16 @@ Jahresbericht für 2019, das zweite Dürrejahr. Er enthält Angaben zu Borkenkä
 ## Grenzen
 
 Innerhalb des Berichts stehen 2,3 Mio. fm (Vorwort) und 2,1 Mio. fm (Schlaglichter) für den Buchdrucker-Befall 2019. Abgrenzung und Stichtag unterscheiden sich vermutlich; das ist nicht geklärt. Die Seitenzahlen sind Druckseiten und nur ungefähr.
+
+## Ergänzung Thema holzerntekosten (gelesen 2026-12-20)
+
+- **Arbeitssicherheit (Schlaglicht „Sichere Waldarbeit“, PDF-S. 15):** 2019 gab es bei ThüringenForst 58 Unfälle und keinen Todesfall. Die relative Unfallhäufigkeit (Arbeitsunfälle je 1 Mio. produktiver Arbeitsstunden der Forstwirte) stieg von 67 (2018) auf 75 (2019). Auf die Holzernte entfielen 66 % aller Unfälle; Schwerpunkte waren Baumaufsuchen, Fällen und Entasten.
+- Im trockengeschädigten Laubholz ist Keilarbeit mit Axt oder Spalthammer im Staatswald für eigene Beschäftigte und Unternehmer untersagt; als sicherstes Verfahren gelten Harvester oder Bagger, sonst seilwindenunterstützte Fällung oder ferngesteuerte Fällkeile (PDF-S. 15).
+- Aufarbeitungskosten 27,46 €/Fm, weiterhin über dem Durchschnitt eines Normaljahres; bezogene Leistungen 33,5 Mio. € (Plan 25,2 Mio. €) (PDF-S. 21–22). Risikobericht: Holzerntekosten 2019 auf dem Niveau von 2018, 3–4 €/Fm über dem Mittel 2015–2017 (PDF-S. 30).
+- TV-Forst-Beschäftigte aktiv 31.12.2019: 494 (2018: 517) (PDF-S. 21).
+
+## Ergänzung Thema Borkenkäfer-Artenanteile (gelesen 2026-12-20)
+
+- Die Tabelle „Schadholz nach Schädlingsart [im Gesamtwald]“ (PDF-S. 11) trennt die Arten: Buchdrucker 711.456 Fm (2018) und 2.104.143 Fm (2019), Kupferstecher 84.333 und 176.194 Fm. Dazu kommen Lärchenborkenkäfer, Kiefern- und Laubholzschädlinge. Summe aller Arten: 809.928 und 2.340.927 Fm.
+- Damit ist der Widerspruch unter „Grenzen“ geklärt. Die 2,3 Mio. Fm im Vorwort (PDF-S. 3) und die 2,28 Mio. Fm auf PDF-S. 23 („Buchdrucker und Kupferstecher“, davon 1,23 Mio. Fm Staatswald) umfassen beide Arten (2.280.337 Fm). Die 2,1 Mio. Fm (PDF-S. 9) gelten nur für den Buchdrucker. Die Abbildung „Auflaufende Schadholzmenge durch Buchdrucker & Kupferstecher“ (PDF-S. 9) zeigt beide Arten zusammen.
+- Anteil des Kupferstechers an beiden Arten: 10,6 % (2018) und 7,7 % (2019) (eigene Rechnung).

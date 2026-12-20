@@ -61,6 +61,8 @@ Wer einen Unternehmer beauftragt, sollte vorher das Gassennetz markieren, eine M
 - Einsatzbedingung: Hangneigung ≤ 30 % (ohne Winde), Boden befahrbar (trocken oder gefroren).
 - Mittelblock: Bei Gassenabstand > 20 m wird ein Zusatzverfahren nötig (Kosten aus dem Eintrag „Kombinierte Verfahren“).
 
+Heutige Kostensätze und Kostenindex: Eintrag `oekonomie/holzerntekosten-heute.md` (Nachtrag 2026-12-20).
+
 ## Offene Fragen
 
 - Aktuelle (nach 2020) Kostensätze für Thüringen fehlen.

@@ -37,3 +37,8 @@ Jahresbericht der Landesforstanstalt für 2024. Für das Ereignismodul zählen d
 ## Grenzen
 
 Seitenangaben beziehen sich auf die PDF-Seiten. Rundungen und Stichtage wechseln von Bericht zu Bericht; Folgeberichte nennen für dasselbe Jahr teils andere Werte (spätere Nachmeldungen). Der Bericht trägt einen Urheberrechtsvermerk (Veröffentlichung urheberrechtlich geschützt); übernommen werden nur einzelne Jahreswerte mit Seitenangabe und eine Zusammenfassung in eigenen Worten.
+
+## Ergänzung Thema Borkenkäfer-Artenanteile (gelesen 2026-12-20)
+
+- Der Waldschutzteil (PDF-S. 10) nennt seit 2018 rund 23,1 Mio. Fm „Schadholz durch Buchdrucker“. Das entspricht der Summe der Buchdrucker-Säulen 2018–2024 im Waldzustandsbericht 2025 (Abb. 39, 23,12 Mio. Fm). Grafik 2 zeigt den jährlichen Buchdrucker-Schadholzanfall.
+- Die 3,4 Mio. Fm (2024) und 5,9 Mio. Fm (2023) auf PDF-S. 15 und 17 heißen „Schadholzanfall … der Fichtenborkenkäfer“, also Buchdrucker und Kupferstecher. Im Staatswald heißt es „Käferholzanfall“: 1,9 Mio. Fm (2023: 3,1 Mio. Fm). Das Vorwort (PDF-S. 3) nennt fast 3,5 Mio. Fm Schadholz durch Borkenkäferbefall. Der Kupferstecher macht 2024 nur rund 0,5 % aus, die Zahlen für „Buchdrucker“ und „Fichtenborkenkäfer“ liegen daher fast gleich.

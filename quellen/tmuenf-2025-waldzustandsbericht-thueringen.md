@@ -31,3 +31,11 @@ Amtlicher Jahresbericht zur Waldzustandserhebung (WZE) mit Kapiteln zu Witterung
 ## Grenzen
 
 Die lange Befallsreihe gibt es nur als Grafik; abgelesene Werte sind Schätzungen. Für 2003 zeigt die Grafik etwa 0,33 Mio. Fm, die Waldschutzinformation 2026 nennt 473.400 Fm; der Unterschied ist ungeklärt. Die WZE-Ausfallrate bezieht sich auf die Stichprobenbäume des Kronendachs (einschließlich entnommener Bäume) und ist nicht mit der Absterberate der Bundeswaldinventur (alle Stämme ab 7 cm) gleichzusetzen. Seitenangaben beziehen sich auf die PDF-Seiten. Im Impressum (PDF-S. 56) ist keine Lizenz genannt; deshalb „unbekannt“ und nur Zusammenfassung.
+
+## Ergänzung Thema Borkenkäfer-Artenanteile (gelesen 2026-12-20)
+
+- Abb. 24 (PDF-S. 31) ist eine gestapelte Summenkurve „Kupferstecher“ über „Buchdrucker“ (Stand 30.09.2025). Aus den Vektordaten der Grafik: Endwert gesamt rund 24,0 Mio. Fm, Buchdrucker rund 23,5 Mio. Fm, Kupferstecher also rund 0,48 Mio. Fm (etwa 2 %). Gut die Hälfte davon fiel 2018–2019 an. Die Jahreszuordnung der Kurve weicht von Abb. 39 ab (z. B. 2021/2022), Mehrjahressummen stimmen.
+- Abb. 39 (PDF-S. 43) zeigt nur den Buchdrucker: Die Säule 2018 entspricht dem reinen Buchdrucker-Wert (rund 711.000 Fm). Säulenwerte aus den Vektordaten: 2019 2,124, 2020 3,548, 2021 3,512, 2022 3,870, 2023 5,916, 2024 3,436 Mio. Fm.
+- Abb. 22 (PDF-S. 30) teilt den Buchdrucker-Befall in Januar–September und Oktober–Dezember. Der Herbstanteil liegt 2019–2024 bei 11–20 %, 2018 bei 32 %. 2024 erreicht hier 3,410 Mio. Fm, etwas weniger als in Abb. 39.
+- Kupferstecher und Furchenflügeliger Fichtenborkenkäfer werden über die Schadfläche bewertet, nicht über die Holzmenge: 2025 217 ha, nahezu doppelt so viel wie im Vorjahr, vor allem im Jungwald (PDF-S. 30).
+- Fichtenborkenkäfer stellen 98,8 % des gesamten Rindenbrüter-Schadholzes seit 2018 (PDF-S. 31).

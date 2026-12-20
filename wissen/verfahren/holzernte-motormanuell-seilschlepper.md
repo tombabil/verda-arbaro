@@ -60,6 +60,8 @@ Für kleine Hiebe, Brennholz und Einzelbäume ist das Verfahren oft die einzige 
 - Einsatzbedingung: Hangneigung ≤ 35 % ohne Rückewege, bis 50 % mit Rückewegen.
 - Unfallrisiko als qualitativer Malus, nicht quantifiziert.
 
+Heutige Kostensätze und Kostenindex: Eintrag `oekonomie/holzerntekosten-heute.md` (Nachtrag 2026-12-20).
+
 ## Offene Fragen
 
 - Aktuelle Leistungs- und Kostenwerte (Lohn, Maschinen) für Thüringen wurden nicht gefunden.

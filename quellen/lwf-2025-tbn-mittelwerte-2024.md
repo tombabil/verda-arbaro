@@ -27,3 +27,7 @@ Arbeitsstunden, Lohnkosten, Holzerntekosten und Verwaltungskosten großer bayeri
 ## Grenzen
 
 Sehr kleine Stichprobe je Klasse; Bayern.
+
+## Ergänzung Thema holzerntekosten (gelesen 2026-12-20)
+
+- S. 1, Spalte „alle“: Privatwald (15 Betriebe) Gesamtlohnkosten 29,6 €/AKh, Holzerntekosten 29,2 €/fm; Körperschaftswald Bayern (24 Betriebe, Klassen unter 500 / 500–1.000 / ab 1.000 ha / alle) Gesamtlohnkosten 29,9 / 39,0 / 42,0 / 39,0 €/AKh, Holzerntekosten 33,6 / 36,4 / 39,5 / 36,6 €/fm, Holzernte 206 €/ha (Mittel).
