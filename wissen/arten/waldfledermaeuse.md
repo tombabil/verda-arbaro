@@ -2,9 +2,9 @@
 titel: Waldfledermäuse – Bechsteinfledermaus und Mopsfledermaus
 thema: arten
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Mitteleuropa; Bewertungsschwellen Bayern; Bestand und Gefährdung Thüringen (Rote Liste 2021)
-quellen: [ift-2021-bericht-rote-liste-fledermaeuse, tlubn-2021-rote-listen-thueringen, lwf-lfu-2014-kartieranleitung-bechsteinfledermaus, lwf-lfu-2014-kartieranleitung-mopsfledermaus, weber-2010-fledermausmanagement-ffh, hmluv-2025-naturschutzleitlinie-staatswald, bmel-2021-aufnahmeanweisung-bwi2022]
+quellen: [ift-2021-bericht-rote-liste-fledermaeuse, tlubn-2021-rote-listen-thueringen, lwf-lfu-2014-kartieranleitung-bechsteinfledermaus, lwf-lfu-2014-kartieranleitung-mopsfledermaus, weber-2010-fledermausmanagement-ffh, hmluv-2025-naturschutzleitlinie-staatswald, bmel-2021-aufnahmeanweisung-bwi2022, dvl-2001-fledermaeuse-im-wald, dietz-simon-2008-fledermaeuse-kellerwald]
 ---
 
 # Waldfledermäuse – Bechsteinfledermaus und Mopsfledermaus
@@ -90,6 +90,23 @@ Die BWI erfasst an stehendem Totholz, ob Rindentaschen über 500 cm² vorhanden 
 - Mopsfledermaus: über 4 Spaltenquartierbäume je ha als Untergrenze für eine gute Bewertung; Quelle für Spaltenquartiere ist auch Kalamitätstotholz mit Rindentaschen.
 - Dichte junge Bestände unter 40 Jahren zählen nicht als Jagdhabitat.
 - Thüringer Startwerte: Bechsteinfledermaus „selten“, kurzfristig gleichbleibend; Mopsfledermaus „mäßig häufig“, kurzfristig mäßig abnehmend [ift-2021-bericht-rote-liste-fledermaeuse, S. 35–36, 49]. Räumung von Kalamitätsholz und stehendem Totholz im Sommer als Quartierverlust für die Mopsfledermaus werten.
+
+
+## Ergänzung: Quartierangebot, Mausohr und Abendsegler (Stand 2026-12-20)
+
+**Zielwert Baumhöhlen.** Das bundesweite F+E-Vorhaben 1996–1998 kommt zu dem Schluss, dass im etwa 120-jährigen Wirtschaftswald ständig mindestens 25–30 Baumhöhlen je ha geeigneten Bestands vorhanden sein müssen, das entspreche 7–10 Höhlenbäumen je ha [dvl-2001-fledermaeuse-im-wald, Fazit S. 11; S. 18]. Höhlenzentren sollen höchstens 1.000 m auseinanderliegen [dvl-2001-fledermaeuse-im-wald, S. 18]. Die Herleitung steht nicht im Heft, sondern im nicht frei zugänglichen Buch von Meschede & Heller (2000).
+
+**Gegenbefund aus einem alten Buchenwald.** Im Nationalpark Kellerwald-Edersee wurden im Mittel nur 11,7 Baumhöhlen je ha gemessen (2–29), im Naturwaldreservat 14,8 [dietz-simon-2008-fledermaeuse-kellerwald, S. 24] – also weniger als der DVL-Zielwert, obwohl dort viele Fledermausarten vorkommen. Der Zielwert ist daher als Vorsorgewert zu lesen, nicht als gemessene Schwelle. Unterschied in der Bezugsgröße beachten: Höhlen gegenüber Höhlenbäumen.
+
+**Welche Bäume Quartiere bieten.** Von 54 Quartierbäumen im Kellerwald lagen nur rund 16 % in stehendem Totholz; etwa zwei Drittel waren Stammspalten mit 2–6 cm Öffnung, Einflughöhe meist 10–15 m, alle Bäume deutlich über 20 cm BHD, überwiegend bis und über 60 cm [dietz-simon-2008-fledermaeuse-kellerwald, S. 24]. Für das Modell heißt das: Quartiere hängen vor allem an starken, lebenden Buchen mit Spalten und Höhlen, weniger an Dürrständern.
+
+**Bechsteinfledermaus, Raumbedarf.** Wochenstuben meist um 20 Weibchen, Quartierwechsel im Mittel alle zwei Tage, Jagdgebiet mindestens 250 ha mehrschichtiger Laubwald je Wochenstube [dvl-2001-fledermaeuse-im-wald, S. 13]. Im Kellerwald nutzte eine Kolonie je Saison einen Verbund von 35 Quartierbäumen, die höchstens etwa 500 m auseinanderlagen; Verweildauer 2,7 Tage je Baum [dietz-simon-2008-fledermaeuse-kellerwald, S. 28].
+
+**Großes Mausohr** (Rote Liste Thüringen 3): verbringt rund 75 % der Jagdzeit im Wald und jagt bevorzugt in hallenartigen Beständen mit freiem Luftraum in Bodennähe und offenem Boden [dvl-2001-fledermaeuse-im-wald, S. 4–5]. Mittlere Entfernung Wochenstube–Jagdgebiet 8,9 km, höchstens 16 km (n = 10) [dietz-simon-2008-fledermaeuse-kellerwald, S. 39]. Wochenstuben liegen in Gebäuden; der Wald ist Jagdraum. Ein dunkler, unterwuchsarmer Buchenhallenwald ist für diese Art günstig – ein Zielkonflikt mit Arten, die Licht und Unterwuchs brauchen.
+
+**Großer Abendsegler** (Rote Liste Thüringen 1): Wochenstuben 20–50 Weibchen, Quartierwechsel unter Umständen alle 2–3 Tage, Quartiere oft 10 km und weiter vom Jagdgebiet; Kleiner Abendsegler bis 70 Weibchen [dvl-2001-fledermaeuse-im-wald, S. 7]. Für eine Bestandessimulation zählt beim Abendsegler vor allem das Angebot an Spechthöhlen in starken Bäumen; das Jagdgebiet liegt meist außerhalb.
+
+**Widersprüche.** Koloniegröße der Mopsfledermaus: oft nicht mehr als 10–15 Weibchen [dvl-2001-fledermaeuse-im-wald, S. 10], in totholzreichen Wäldern anderswo deutlich größere Gruppen (Sekundärangabe, hier nicht belegt). Quartierwechsel der Bechsteinfledermaus: alle zwei Tage (DVL) gegenüber 2,7 Tagen (Kellerwald). Fledermausdaten aus dem Hainich selbst wurden in frei zugänglichen Quellen nicht gefunden.
 
 ## Offene Fragen
 

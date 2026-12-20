@@ -2,9 +2,9 @@
 titel: Schwarzspecht und die Nachnutzer seiner Höhlen
 thema: arten
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-20
 geltung: Mitteleuropa; Bewertungsschwellen Bayern und Hessen; Rote-Liste-Status Thüringen 2021
-quellen: [tlubn-2021-rote-listen-thueringen, lwf-2009-kartieranleitung-schwarzspecht, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, hmluv-2025-naturschutzleitlinie-staatswald, buetler-2020-taschenfuehrer-baummikrohabitate, kraus-krumm-2013-integrative-ansaetze]
+quellen: [tlubn-2021-rote-listen-thueringen, lwf-2009-kartieranleitung-schwarzspecht, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, hmluv-2025-naturschutzleitlinie-staatswald, buetler-2020-taschenfuehrer-baummikrohabitate, kraus-krumm-2013-integrative-ansaetze, hoffmann-2005-schwarzspecht-burgwald, sikora-2016-schwarzspechthoehlen-folgeuntersuchung, juskaitis-1997-haselmaus-aktionsraum]
 ---
 
 # Schwarzspecht und die Nachnutzer seiner Höhlen
@@ -52,6 +52,17 @@ Der Schwarzspecht (*Dryocopus martius*) ist der größte heimische Specht. Er zi
 - Eigene Ableitung aus den bayerischen Bewertungsstufen (keine in der Quelle genannte Vorkommensschwelle): Schwarzspecht plausibel ab etwa 500 ha zusammenhängendem Wald (Stufe B; Stufe A ab 1.500 ha) und über 10 % Altholz ab 100 Jahren; ein Paar braucht 150–800 ha.
 - Höhlenentstehung nur an Buche oder Kiefer über 40 cm BHD, astfrei über 4–10 m; jede Höhle erhöht die Chance auf Hohltaube, Raufußkauz und Fledermäuse.
 - Fällung eines Höhlenbaums zwischen März und August: Störereignis.
+
+
+## Ergänzung: Dichte, Brutbäume, Höhlendynamik (Stand 2026-12-20)
+
+**Gemessene Werte aus dem Burgwald (Hessen).** 66 Brutpaare auf 12.274 ha, also rund 186 ha je Brutpaar; 4,3 Höhlenbäume je 100 ha Wald; neue Höhlen etwa 0,14 je Revier und Jahr [hoffmann-2005-schwarzspecht-burgwald, Zusammenfassung S. 67; Abschn. 4.1.1–4.2.1]. Brutbäume waren ausschließlich Buchen ab etwa 120 Jahren und mindestens 50 cm BHD (Mittel 65,6 cm, n = 233), Höhlen mindestens 8 m hoch [hoffmann-2005-schwarzspecht-burgwald, Abschn. 4.1.3, 4.1.5]. Nachnutzer im selben Gebiet: 86 Brutpaare Dohle, mindestens 72 Hohltaube, 48 Raufußkauz [hoffmann-2005-schwarzspecht-burgwald, Abschn. 5.1.9].
+
+**Höhlen vergehen.** Auf der Schwäbischen Alb gingen von 256 markierten Höhlenbäumen in zehn Jahren 39 verloren, 24 durch Sturm und 15 durch Fällung trotz Markierung [sikora-2016-schwarzspechthoehlen-folgeuntersuchung, Abschn. 3.1]. Ein Flugloch wächst ohne Pflege spätestens in 20 Jahren zu [sikora-2016-schwarzspechthoehlen-folgeuntersuchung, S. 7]. Nutzung der kontrollierten Höhlen: Hohltaube 38 %, Bienen 18 %, Dohle 10 %, Säugetiere 7 % (darunter Siebenschläfer), Schwarzspecht selbst 5 % [sikora-2016-schwarzspechthoehlen-folgeuntersuchung, Abb. 4, S. 9–10].
+
+**Bilche.** Der Siebenschläfer nutzt Schwarzspechthöhlen (siehe oben). Die Haselmaus (Rote Liste Thüringen 3) braucht dagegen vor allem Strauchschicht: Streifgebiete rund 1,0 ha (Männchen) und 0,8 ha (Weibchen), Abwanderung der Jungtiere im Mittel 130–360 m, höchstens 1.200 m [juskaitis-1997-haselmaus-aktionsraum, Abstract]. In dunklen Buchenhallenwäldern fehlt ihr diese Schicht weitgehend.
+
+**Für die Simulation.** Höhlenbäume entstehen langsam (eine neue Höhle je Revier etwa alle sieben Jahre) und gehen durch Sturm, Fällung und Überwallung wieder verloren. Ein Höhlenbaum-Bestand sollte daher als Fluss modelliert werden: Zugang an Buchen ab 50 cm BHD und 120 Jahren, Abgang durch Mortalität, Ernte und eine Nutzungsdauer von höchstens etwa 20 Jahren (die Raten selbst sind Annahme, nur die genannten Einzelwerte sind belegt).
 
 ## Offene Fragen
 

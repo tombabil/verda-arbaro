@@ -1,0 +1,55 @@
+---
+titel: Schwellen für Totholz, Bestandesalter und Ausbreitung nach Artengruppen
+thema: oekologie
+status: belegt
+stand: 2026-12-20
+geltung: Mitteleuropäische Buchen- und Bergmischwälder; einzelne Werte aus den Biodiversitäts-Exploratorien einschließlich Hainich-Dün
+quellen: [moning-mueller-2010-schluesselwerte-bergmischwald, gossner-2013-buchenwald-xylobionte-kaefer-merkmale, doerfler-2020-totholzanreicherung-ebrach, doerfler-weisser-2019-mehr-totholz-artenvielfalt, haeler-2021-totholz-menge-isolation-sihlwald, komonen-mueller-2018-ausbreitung-totholzorganismen, gossner-2016-totholzanreicherung-baumarten-kaefer, friess-2019-zunderschwamm-arthropoden, ainsworth-2004-indikatorpilze-buchenwald, schmidt-meyer-langer-2012-holzpilze-naturnaehezeiger, boch-2013-flechten-bewirtschaftung-exploratorien, mueller-boch-2019-moose-bewirtschaftung, kraus-krumm-2013-integrative-ansaetze]
+---
+
+# Schwellen für Totholz, Bestandesalter und Ausbreitung nach Artengruppen
+
+Ergänzt die Einträge „Totholz – Schwellenwerte und Qualität“ und „Xylobionte Käfer und Urwaldrelikte“ um Primärquellen mit Zahlen, um Altersschwellen und um die Frage, wie schnell Arten neue Strukturen erreichen.
+
+## Kurzfassung
+
+Gemessene Totholzschwellen für anspruchsvolle Totholzkäfer liegen meist zwischen 20 und 60 m³/ha; keine Käferart wurde im Mittel unter 10 m³/ha gefunden, Spezialisten brauchen über 60 m³/ha und starkes, stark zersetztes Holz um 50 cm [gossner-2013-buchenwald-xylobionte-kaefer-merkmale, Ergebnisse, Z. 254–259]. Im Bayerischen Wald traten Urwaldreliktkäfer ab 34 m³/ha und rund 160 Jahren Bestandesalter häufiger auf; Holzpilze erst ab 235 Jahren [moning-mueller-2010-schluesselwerte-bergmischwald, S. 22; S. 25]. Anreicherung wirkt messbar nach etwa acht Jahren bei Käfern [doerfler-2020-totholzanreicherung-ebrach, Abstract]. Pilze, Moose und Flechten hängen stärker an Isolation und Kontinuität als Käfer [haeler-2021-totholz-menge-isolation-sihlwald, Abstract].
+
+## Grundlagen
+
+**Käfer.** Europaweiter Datensatz (242 Bestände, darunter Hainich-Dün): die meisten Arten bei 20–60 m³/ha; Empfehlung, Totholz im Wirtschaftswald von 5–10 auf über 20 m³/ha anzuheben und Reservate für über 60 m³/ha zu erhalten [gossner-2013-buchenwald-xylobionte-kaefer-merkmale, Diskussion, Z. 373–379]. Bergmischwald: Urwaldrelikte 34 m³/ha, Rote-Liste-Holzkäfer 37 m³/ha [moning-mueller-2010-schluesselwerte-bergmischwald, S. 25]. Aus Projekt- und Literaturwerten ergibt sich ein Korridor von 30–60 m³/ha [moning-mueller-2010-schluesselwerte-bergmischwald, S. 25, Abb. 15]. Je Stamm unterschieden sich Käfergemeinschaften im bewirtschafteten und unbewirtschafteten Buchenwald nicht; Kronenschluss und Temperatur wirken als Filter, Hainbuche ist besonders artenreich [gossner-2016-totholzanreicherung-baumarten-kaefer, Abstract]. Das spricht dafür, dass Menge, Durchmesser, Besonnung und Baumart des Totholzes wichtiger sind als das Etikett „unbewirtschaftet“.
+
+**Licht und Höhlenbrüter.** Höhlenbrüter (141 m³/ha) und Flechten (127 m³/ha) zeigten Schwellen nur in Flächen mit abgestorbenem Altbestand, wo Totholz und Licht zusammenwirken [moning-mueller-2010-schluesselwerte-bergmischwald, S. 26]. Diese Werte sind keine Ziele für geschlossene Wälder.
+
+**Alter.** Für Vögel, Mollusken und Flechten liegt die Altersschwelle bei 160–220 Jahren, für Holzpilze bei 235 Jahren; Buchen- und Tannentotholz entsteht auch ungenutzt erst in über 200 Jahre alten Beständen in nennenswertem Umfang [moning-mueller-2010-schluesselwerte-bergmischwald, S. 22; S. 26]. Totholz ab 50 cm ist bei Buche artenreicher [moning-mueller-2010-schluesselwerte-bergmischwald, S. 29].
+
+**Pilze.** Die europäische Indikatorliste alter Buchenwälder umfasst 21 holzbewohnende Pilzarten, darunter den Ästigen Stachelbart; Spitzenwerte 16 von 21 in slowakischen Urwäldern, bestes deutsches Gebiet der Tabelle 7 [ainsworth-2004-indikatorpilze-buchenwald, Tab. 6; Tab. 9]. Für belastbare Werte braucht es mehrere Begehungen je Jahr über mindestens zwei Jahre [ainsworth-2004-indikatorpilze-buchenwald, Abschn. zur Methode]. Bundesweit gelten 68 Holzpilze als Naturnähezeiger [schmidt-meyer-langer-2012-holzpilze-naturnaehezeiger, S. 19–20]. Der Zunderschwamm beherbergt mindestens 216 Arthropodenarten (geschätzt 587), darunter vier Urwaldreliktkäfer [friess-2019-zunderschwamm-arthropoden, Abschn. 3].
+
+**Epiphyten.** In unbewirtschafteten Wäldern der Exploratorien fanden sich 22 % mehr gefährdete Flechtenarten als in Altersklassenwäldern; in Hainich-Dün 1,2 gegenüber 0,4 gefährdete Arten je Plot [boch-2013-flechten-bewirtschaftung-exploratorien, Results; Tab. 5]. Bei Moosen dagegen war der Buchen-Plenterwald am artenreichsten und unbewirtschaftete Buchenwälder lagen unter den Altersklassenwäldern – die Autoren erklären das mit der kurzen Zeit seit Nutzungsaufgabe (meist etwa 20 Jahre) [mueller-boch-2019-moose-bewirtschaftung, Abstract; Diskussion].
+
+**Ausbreitung und Zeitverzug.** Fang-Wiederfang-Studien an Totholzinsekten ergeben im Median 1.000 m maximale Distanz (59–5.300 m), der Eremit in Schweden höchstens 330 m; genetisch zeigt sich dagegen Austausch über große Distanzen; begrenzend seien Besiedlung und Etablierung [komonen-mueller-2018-ausbreitung-totholzorganismen, Ergebnisse; Abstract]. Nach der Totholzanreicherung im Steigerwald (seit 2006) verschoben sich die Käfergemeinschaften nach acht Jahren, die Pilzartenzahl stieg [doerfler-2020-totholzanreicherung-ebrach, Abstract; Diskussion]. Biotopbäume zeigten dort keinen nachweisbaren Effekt [doerfler-weisser-2019-mehr-totholz-artenvielfalt].
+
+## Zahlen
+
+Kennungen `as-xylobionte-…`, `as-urwaldrelikt-…`, `as-rl-holzkaefer-…`, `as-totholzmoose-…`, `as-korridor-…`, `as-hoehlenbrueter-…`, `as-holzpilze-…`, `as-voegel-mollusken-flechten-…`, `as-ebrach-…`, `as-eremit-…`, `as-zunderschwamm-…`, `as-indikatorpilze-…`, `as-flechten-hainich-…` in `wissen/zahlen/arten-strukturen.json`.
+
+## Streitpunkte
+
+- Bergmischwald-Schwellen (Bayerischer Wald) sind nicht ohne Weiteres auf Kalkbuchenwälder übertragbar.
+- Unbewirtschaftet ist nicht automatisch artenreicher: Moose zeigen einen Gegenbefund, Käfer je Stamm keinen Unterschied; die Zeit seit Nutzungsaufgabe ist oft zu kurz.
+- Direkt gemessene Ausbreitung (wenige Kilometer) und genetische Befunde (Fernausbreitung) widersprechen sich.
+
+## Bedeutung für Waldbesitzer
+
+Totholzmenge über etwa 20–30 m³/ha, starkes Totholz um 50 cm und sehr alte Bäume sind die wirksamsten Stellgrößen; einzelne Biotopbäume allein zeigen in Kurzzeitstudien kaum Wirkung.
+
+## Bedeutung für die Simulation
+
+- Totholzbewohnende Käfer: Totholz je ha (gesamt und über 50 cm), Anteil stark zersetzt, Besonnung; Besiedlung mit Verzug von Jahren, Nachbarschaft bis etwa 1 km.
+- Holzpilze und Urwaldrelikte: zusätzlich Bestandesalter (160–235 Jahre) und Habitatkontinuität (Annahme: Zeit seit letzter Räumung).
+- Epiphyten: Altbäume über Jahrzehnte; Moose reagieren langsam.
+
+## Offene Fragen
+
+- Schwellen für Kalkbuchenwälder Thüringens selbst sind nicht veröffentlicht.
+- Häufigkeit des Zunderschwamms nach Baumdurchmesser wurde in frei zugänglichen Quellen nicht gefunden.
