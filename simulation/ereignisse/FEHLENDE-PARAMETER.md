@@ -14,7 +14,7 @@ Verweis im Code und löscht die Annahme.
 | Anteil Wurf und Bruch je Baumart | für die Schadform und das liegende Brutmaterial | nicht unterschieden (`sturm-schadform`) |
 | Sturmholz je ha Eiche | eigene Gruppe der Einschlagsstatistik | wie Buche/sonstiges Laubholz (`sturm-artgruppen`) |
 | Hektarvorrat Kiefer/Lärche und Buche/Laubholz in Thüringen | Nenner der Raten je ha | mittlerer Vorrat aller Arten (`vorrat-bezug-nicht-fichte`) |
-| Rindenabzug | Umrechnung m³ o. R. ↔ m³ m. R. | nicht berücksichtigt (`rindenabzug-vernachlaessigt`) |
+| Rindenabzug | Umrechnung m³ o. R. ↔ m³ m. R. für Sturm, Schnee, Dürre | nicht berücksichtigt (`rindenabzug-vernachlaessigt`); Stand 3: beim Buchdrucker mit `wm-efm-vfm-verhaeltnis` (0,8, Faustwert) |
 | Schadholz je ha Schadfläche anderer Großstürme als Kyrill | Schwere je getroffenem Bestand | wie Kyrill (`sturm-schadflaeche-wie-kyrill`) |
 
 ## Buchdrucker
@@ -35,7 +35,11 @@ Verweis im Code und löscht die Annahme.
 | Fichtenvorrat (befallsfähig) je Höhenstufe in Thüringen | Aufteilung der Regionaldynamik | 0,2 / 0,4 / 0,4 (`kaefer-fichtenanteil-hoehenstufe`) |
 | Anteil des Sturmholzes, der schon im Sturmjahr brutwirksam ist | Verzug Sturm → Massenbefall | 0,25 (`kaefer-sturmholz-brut-sofortanteil`); belegt ist nur „meist im Folgejahr“ |
 | Befall bei Trockenstress über dem beobachteten Maximum (HTI > 2018) | Pfad Klimakrise | gedeckelt auf den HTI 2018 (`gefahren-hti-deckel`) |
-| Grund für den Abstand Befall ÷ Einschlag in Thüringen (0,94) gegenüber dem bundesweiten Erfassungsgrad (81 %) | Deutung der Einschlagsstatistik | offen; möglich sind m³ mit gegen ohne Rinde und Doppelerfassung |
+| Einheit der Befallsmeldungen (Fm: Vfm m. R. oder Efm o. R.?) und Erfassungsgrad der Thüringer Einschlagsstatistik | Deutung des Verhältnisses Befall ÷ Einschlag (0,94) | Stand 3: Efm o. R. (`kaefer-befall-einheit`); als Vfm m. R. gelesen läge der erfasste Einschlag über dem befallenen Holz |
+| Verteilung des Befallsrisikos zwischen Beständen (Form, räumliche Korrelation, Beständigkeit über die Jahre) | Klumpung, Anteil verschonter und ganz gefallener Bestände | Gammaverteilung, Form an Befallsreihe und WZE kalibriert, fest über die Zeit (`kaefer-klumpung`); belegt sind nur Kahlflächen 2018–2023 und die Bündelung 2026 auf fünf Forstämter |
+| Kahlflächen nach Ursache und Baumart (Anteil Fichte an den 110.963 ha) | Prüfung der Klumpung | nur qualitativ verwendet |
+| Fichtenvorrat und -fläche 2017 (vor der Kalamität) | Bezug für Überleben und BWI-Vergleich | BWI-3-Hektarvorrat × BWI-4-Fläche (`em-fichtenvorrat-th-2022`) |
+| Zuwachs des überlebenden befallsfähigen Vorrats in der Region | Höhe des befallsfähigen Vorrats 2017 | nicht abgebildet; der Regionalvorrat sinkt 1995–2017 um 18 % (Kyrill, Befall 2003–2008) |
 
 ## Dürre und Hitze
 

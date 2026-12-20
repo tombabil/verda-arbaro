@@ -92,7 +92,7 @@ const ARTEN = () => Object.keys(annahme('sturm-artgruppen'));
  * @param {object} o.bestand Bestand des Kerns { flaeche, standort, baeume: [{ id, art, bhd, hoehe, alter, n, baumart? }] }
  * @param {object} o.info   info aus regionJahr für dieses Jahr
  * @param {object} [o.kontext] Lage: { hoehenstufe, hoeheUeberNN, vernaesst, randlage, jahreSeitEingriff,
- *   entnommenerGrundflaechenanteil, exposition, kuppe, swb, nachbarBefall, temperaturOffset }
+ *   entnommenerGrundflaechenanteil, exposition, kuppe, swb, nachbarBefall, temperaturOffset, kaeferDisposition }
  * @param {object} [o.zustand] Zustand des Bestands aus dem Vorjahr (Rückgabe zustand)
  * @param {object} [o.aktionen] { sanierung, sturmholzAufarbeitung }: Anteile 0..1, null = Landesmittel
  * @param {() => number} o.zufall
@@ -140,7 +140,7 @@ export function bestandJahr({ bestand, info, kontext = {}, zustand = {}, aktione
       grosssturm: info.grosssturm ? { name: info.grosssturm.name, getroffen: sturm.getroffen } : null,
       grossschnee: info.grossschnee ? { name: info.grossschnee.name, getroffen: schnee.getroffen } : null,
       brand: brand.brand,
-      kaefer: { druck: kaefer.druck, befallsanteil: kaefer.befallsanteil, generationen: kaefer.generationen },
+      kaefer: { druck: kaefer.druck, befallsanteil: kaefer.befallsanteil, generationen: kaefer.generationen, disposition: kaefer.disposition },
       liegendFichte,
     },
     zustand: { kaefer: kaefer.zustand },

@@ -157,6 +157,15 @@
    "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-befall-2003-grafik-th",
    "fundstelle": "Abb. 39, PDF-S. 43"
   },
+  "em-buchdrucker-befall-2016-th": {
+   "wert": 80000,
+   "spanne": null,
+   "einheit": "fm",
+   "quelle": "thueringenforst-2018-geschaeftsbericht-2017",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-befall-2016-th",
+   "fundstelle": "PDF-S. 18"
+  },
   "em-buchdrucker-befall-2017-th": {
    "wert": 120000,
    "spanne": null,
@@ -246,6 +255,15 @@
    "status": "belegt",
    "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-befall-2025-jan-sep-th",
    "fundstelle": "PDF-S. 30; PDF-S. 41 („knapp 0,5 Mio.“)"
+  },
+  "em-buchdrucker-befall-2026-anteil-fuenf-forstaemter-th": {
+   "wert": 70,
+   "spanne": null,
+   "einheit": "%",
+   "quelle": "thueringenforst-2026-waldschutzinfo-buchdrucker",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-befall-2026-anteil-fuenf-forstaemter-th",
+   "fundstelle": "Abschnitt Befall"
   },
   "em-buchdrucker-befall-anteil-jan-sep-th": {
    "wert": 0.82,
@@ -1007,6 +1025,15 @@
    "herkunft": "wissen/zahlen/ereignismodul.json#em-dwd-th-temperatur-sommer-sd-1991-2020",
    "fundstelle": "regional_averages_tm_summer.txt, Spalte Thueringen"
   },
+  "em-fichte-regulaere-nutzung-2018-2025-th": {
+   "wert": 5148.5,
+   "spanne": null,
+   "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+   "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-fichte-regulaere-nutzung-2018-2025-th",
+   "fundstelle": "GENESIS-Online, Tabellen 41261-0010 und 41261-0012; eigene Rechnung aus hs-gesamteinschlag-fichte-th-reihe minus hs-schadholz-gesamt-fichte-th-reihe"
+  },
   "em-fichtenvorrat-th-2022": {
    "wert": 71.7,
    "spanne": null,
@@ -1015,6 +1042,15 @@
    "status": "schaetzung",
    "herkunft": "wissen/zahlen/ereignismodul.json#em-fichtenvorrat-th-2022",
    "fundstelle": "S. 82 (384 Vfm/ha); Fläche 186.707 ha aus rn-flaeche-fichtengruppe-2022-th"
+  },
+  "em-forstaemter-anzahl-th": {
+   "wert": 24,
+   "spanne": null,
+   "einheit": "Forstämter",
+   "quelle": "thueringenforst-2024-waldschutzinfo-pheromonfallen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-forstaemter-anzahl-th",
+   "fundstelle": "Abschnitt Eichenprozessionsspinner („in 21 von 24 Forstämtern“)"
   },
   "em-grossschnee-haeufigkeit-1946-2025-th": {
    "wert": 0.025,
@@ -1135,6 +1171,15 @@
    "status": "belegt",
    "herkunft": "wissen/zahlen/ereignismodul.json#em-phenips-dritte-generation-schleiz-th",
    "fundstelle": "Abb. 38, PDF-S. 42"
+  },
+  "em-schadflaeche-2018-2023-th": {
+   "wert": 110963,
+   "spanne": null,
+   "einheit": "ha",
+   "quelle": "thueringenforst-2024-geschaeftsbericht-2023",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#em-schadflaeche-2018-2023-th",
+   "fundstelle": "PDF-S. 6"
   },
   "em-trockenheit-je-ha-buche-slh-reihe-th": {
    "wert": 0.69,
@@ -1381,6 +1426,220 @@
    "herkunft": "wissen/zahlen/holzeinschlag-schadholz-thueringen.json#hs-amtliche-statistik-erfassungsgrad-de",
    "fundstelle": "Abschnitt „Holzeinschlag“ (Seite „Forstwirtschaft“, zuletzt aktualisiert 08.07.2025)"
   },
+  "hs-gesamteinschlag-fichte-th-reihe": {
+   "wert": 2147.3,
+   "spanne": null,
+   "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+   "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/holzeinschlag-schadholz-thueringen.json#hs-gesamteinschlag-fichte-th-reihe",
+   "fundstelle": "GENESIS-Online, Tabelle 41261-0010 (Holzeinschlag: Bundesländer, Jahre, Holzartengruppen), Land Thüringen, Holzartengruppe Fichte, Tanne, Douglasie und sonstiges Nadelholz",
+   "reihe": [
+    [
+     1998,
+     760
+    ],
+    [
+     1999,
+     761
+    ],
+    [
+     2000,
+     659.3
+    ],
+    [
+     2001,
+     825.1
+    ],
+    [
+     2002,
+     1043
+    ],
+    [
+     2003,
+     1337.3
+    ],
+    [
+     2004,
+     1525.3
+    ],
+    [
+     2005,
+     1594.2
+    ],
+    [
+     2006,
+     1723
+    ],
+    [
+     2007,
+     3817.1
+    ],
+    [
+     2008,
+     1495.9
+    ],
+    [
+     2009,
+     1308.7
+    ],
+    [
+     2010,
+     1409.4
+    ],
+    [
+     2011,
+     1513.2
+    ],
+    [
+     2012,
+     1424.7
+    ],
+    [
+     2013,
+     1432.8
+    ],
+    [
+     2014,
+     1421.6
+    ],
+    [
+     2015,
+     1433.3
+    ],
+    [
+     2016,
+     1396.3
+    ],
+    [
+     2017,
+     1577.4
+    ],
+    [
+     2018,
+     2363.8
+    ],
+    [
+     2019,
+     2750.7
+    ],
+    [
+     2020,
+     4372.1
+    ],
+    [
+     2021,
+     4254.1
+    ],
+    [
+     2022,
+     4408.3
+    ],
+    [
+     2023,
+     6053.8
+    ],
+    [
+     2024,
+     4892.2
+    ],
+    [
+     2025,
+     2147.3
+    ]
+   ]
+  },
+  "hs-schadholz-gesamt-fichte-th-reihe": {
+   "wert": 1320.4,
+   "spanne": null,
+   "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+   "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/holzeinschlag-schadholz-thueringen.json#hs-schadholz-gesamt-fichte-th-reihe",
+   "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Holzartengruppe Fichte, Tanne, Douglasie und sonstiges Nadelholz, Ursache insgesamt",
+   "reihe": [
+    [
+     2006,
+     353.9
+    ],
+    [
+     2007,
+     3486.8
+    ],
+    [
+     2008,
+     821.3
+    ],
+    [
+     2009,
+     219.4
+    ],
+    [
+     2010,
+     388.4
+    ],
+    [
+     2011,
+     471.9
+    ],
+    [
+     2012,
+     181.4
+    ],
+    [
+     2013,
+     232.3
+    ],
+    [
+     2014,
+     179.3
+    ],
+    [
+     2015,
+     347.1
+    ],
+    [
+     2016,
+     185.6
+    ],
+    [
+     2017,
+     267.3
+    ],
+    [
+     2018,
+     1432.2
+    ],
+    [
+     2019,
+     2102.8
+    ],
+    [
+     2020,
+     3860.3
+    ],
+    [
+     2021,
+     3522.4
+    ],
+    [
+     2022,
+     3818.2
+    ],
+    [
+     2023,
+     5616.5
+    ],
+    [
+     2024,
+     4421
+    ],
+    [
+     2025,
+     1320.4
+    ]
+   ]
+  },
   "hs-schadholz-insekten-fichte-th-reihe": {
    "wert": 1196.9,
    "spanne": null,
@@ -1562,6 +1821,106 @@
      1229.8
     ]
    ]
+  },
+  "hs-schadholz-wind-fichte-th-reihe": {
+   "wert": 114.1,
+   "spanne": null,
+   "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+   "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/holzeinschlag-schadholz-thueringen.json#hs-schadholz-wind-fichte-th-reihe",
+   "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen, Holzartengruppe Fichte, Tanne, Douglasie und sonstiges Nadelholz, Ursache Wind/Sturm",
+   "reihe": [
+    [
+     2006,
+     125.7
+    ],
+    [
+     2007,
+     3274.5
+    ],
+    [
+     2008,
+     436.8
+    ],
+    [
+     2009,
+     23.7
+    ],
+    [
+     2010,
+     223.9
+    ],
+    [
+     2011,
+     101
+    ],
+    [
+     2012,
+     65.6
+    ],
+    [
+     2013,
+     67
+    ],
+    [
+     2014,
+     38.7
+    ],
+    [
+     2015,
+     239.2
+    ],
+    [
+     2016,
+     40.7
+    ],
+    [
+     2017,
+     140.6
+    ],
+    [
+     2018,
+     818.7
+    ],
+    [
+     2019,
+     168.3
+    ],
+    [
+     2020,
+     209.4
+    ],
+    [
+     2021,
+     64.4
+    ],
+    [
+     2022,
+     434.3
+    ],
+    [
+     2023,
+     92.7
+    ],
+    [
+     2024,
+     169.2
+    ],
+    [
+     2025,
+     114.1
+    ]
+   ]
+  },
+  "hs-summe-schadholz-insekten-fichte-2018-2025-th": {
+   "wert": 22003.6,
+   "spanne": null,
+   "einheit": "1.000 m³ o. R.",
+   "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/holzeinschlag-schadholz-thueringen.json#hs-summe-schadholz-insekten-fichte-2018-2025-th",
+   "fundstelle": "GENESIS-Online, Tabelle 41261-0012 (Schadholzeinschlag: Bundesländer, Jahre, Einschlagsursache, Holzartengruppen, Waldeigentumsarten), Land Thüringen"
   },
   "kk-sterben-hainich-2016-2022-verhaeltnis-bwi": {
    "wert": 3.15,
@@ -2151,6 +2510,15 @@
    "herkunft": "simulation/parameter/thueringen.json#waldbrand_groesster_einzelbrand",
    "fundstelle": "Seite 2",
    "guete": "B"
+  },
+  "wm-efm-vfm-verhaeltnis": {
+   "wert": 0.8,
+   "spanne": null,
+   "einheit": "Efm o. R. je Vfm m. R.",
+   "quelle": "lwf-2005-bwi2-glossar",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/wirtschaftsmodul.json#wm-efm-vfm-verhaeltnis",
+   "fundstelle": "Stichwörter Erntefestmeter und Vorratsfestmeter"
   },
   "wt-fichte-vorrat-bwi3": {
    "wert": 384,

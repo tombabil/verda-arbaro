@@ -28,7 +28,7 @@ Ohne Abhängigkeiten außer diesen Modulen, als ES-Modul in Node und im Browser 
 
 - Stammdaten: `flaeche`, `stammdaten.wuchsgebiet` (Grundsteuer), Fixkostenangaben des Wirtschaftsmoduls (`betreuung`, `fbg`, `wbv`, `versicherung`, `zertifizierung`, `wegeunterhalt`), `startjahr`, `jahr` (zuletzt gerechnetes Jahr).
 - `grad`: Schwierigkeitsgrad des Ereignismoduls (`lehrjahre`, `realistisch`, `klimakrise`); er bestimmt Witterung und Kalamitäten.
-- `bestaende[]`: je Bestand `id`, Kern-`bestand` (mit `standort`: Höhenstufe, Bonität, Zuwachsniveau, Ansamung), `kontext` für das Ereignismodul (z. B. `randlage`), Schutz (Zaun mit Baujahr und Wartung, Einzelschutz je Art), Ereigniszustand des Bestands (Käfer-Vorjahr, Sturmholz), letzter Eingriff (Jahr, entnommener Grundflächenanteil).
+- `bestaende[]`: je Bestand `id`, Kern-`bestand` (mit `standort`: Höhenstufe, Bonität, Zuwachsniveau, Ansamung), `kontext` für das Ereignismodul (z. B. `randlage`; `kaeferDisposition` gibt die Befallsdisposition des Bestands vor, sonst zieht das Ereignismodul sie einmal, Prüfbericht 13.3), Schutz (Zaun mit Baujahr und Wartung, Einzelschutz je Art), Ereigniszustand des Bestands (Käfer-Vorjahr, Disposition, liegendes Sturmholz des Vorjahrs), letzter Eingriff (Jahr, entnommener Grundflächenanteil).
 - `revier`: Wildrevier (Jagdrechtsform Eigenjagd ab 75 ha zusammenhängend, sonst Jagdgenossenschaft; Rotwildgebiet), mit Wilddichten.
 - `region`: Regionalzustand des Ereignismoduls (Buchdrucker, Dürregedächtnis), am Spielbeginn nach der beobachteten Geschichte bis zum Vorjahr (`sa-region-start`).
 - `kasse` (€).

@@ -6,7 +6,7 @@
       "wert": 1,
       "einheit": "Faktor",
       "bereich": "allgemein",
-      "begruendung": "Schadholz der Statistik ist in m³ ohne Rinde angegeben, Vorräte in m³ mit Rinde. Für den Rindenabzug gibt es in der Wissensbasis keine Kennzahl; beide werden gleichgesetzt. Die Schadanteile werden dadurch etwas unterschätzt."
+      "begruendung": "Schadholz der Statistik ist in m³ ohne Rinde angegeben, Vorräte in m³ mit Rinde. Für den Rindenabzug gibt es in der Wissensbasis keine Kennzahl; beide werden gleichgesetzt. Die Schadanteile werden dadurch etwas unterschätzt. Stand 3: Für den Buchdrucker gilt das nicht mehr; dort rechnet das Modul in Efm o. R. und rechnet den Fichtenvorrat mit wm-efm-vfm-verhaeltnis um (kaefer-befall-einheit). Für Sturm, Schnee und Dürre bleibt die Gleichsetzung."
     },
     "vorrat-bezug-nicht-fichte": {
       "wert": "vorrat-bwi4-th",
@@ -407,6 +407,26 @@
       "einheit": "Zuordnung",
       "bereich": "duerre",
       "begruendung": "Auf den ungenutzten Hainich-Flächen der Exploratorien starben in der Periode mit den Dürrejahren (Inventur 2 → 3) 3,15-mal so viele Bäume, wie das BWI-Grundmodell erwartet, vor allem Bäume unter halbem Dq (kk-sterben-hainich-2016-2022-verhaeltnis-bwi). Der Kern rechnet dieses Übersterben bewusst nicht ins Grundmodell. Das Ereignismodul gibt deshalb Bäumen mit BHD unter 0,5·Dq des Bestands einen Dürre-Zuschlag: (Verhältnis − 1) × Grundmodellrate der Hainich-Flächen (beobachtete Rate 2009–2016 ÷ Faktor beobachtet/Grundmodell), verteilt nach der Schadwirkung D des Jahres relativ zu ihrem Mittel 2016–2022. Annahmen: (1) das ganze Übersterben wird der Klasse unter 0,5·Dq zugeschrieben, als Zuschlag auf deren eigene Grundrate (das unterschätzt den Zuschlag, wenn die Klasse klein ist); (2) es gilt für alle Arten, obwohl die Flächen buchendominiert sind; (3) der volumenbezogene Dürreabgang (Altbuchen) bleibt unverändert daneben bestehen."
+    },
+    "kaefer-befall-einheit": {
+      "wert": "Efm o. R.",
+      "einheit": "Einheit",
+      "bereich": "kaefer",
+      "begruendung": "Die Befallsmeldungen des Forstschutz-Meldewesens nennen nur „Fm“. Die Wissensbasis belegt den Rindenabzug und Ernteverlust als 1 Efm o. R. ≈ 0,8 Vfm m. R. (wm-efm-vfm-verhaeltnis). Wären die Meldungen Vfm m. R., entsprächen 24 Mio. Fm Befall 2018–2025 nur 19,2 Mio. Efm, die amtliche Statistik erfasst aber schon 22,0 Mio. m³ o. R. Insektenholz der Fichtengruppe (hs-summe-schadholz-insekten-fichte-2018-2025-th), obwohl sie bundesweit nur rund 81 % des Einschlags erfasst (hs-amtliche-statistik-erfassungsgrad-de). Als Efm o. R. gelesen passen beide Reihen: Einschlag ÷ Befall = 0,94 = Erfassungsgrad × (aufgearbeiteter Anteil + Kupferstecher und andere Zusatzmengen). Das Modul führt deshalb alle Regionalmengen (H0, Befall, Sturmholz) in Efm o. R.; der Fichtenvorrat (Vfm m. R.) wird mit 0,8 umgerechnet. Im Bestand rechnet das Modul mit Anteilen (Befall ÷ Vorrat derselben Einheit) und gibt Volumen in der Einheit der Volumenfunktion des Kerns (Vfm m. R.) aus."
+    },
+    "kaefer-klumpung": {
+      "wert": "Gamma-Disposition je Bestand, Form kalibriert (kalibrierung.json → kaefer.kappa)",
+      "einheit": "Verteilung",
+      "bereich": "kaefer",
+      "begruendung": "Befall tritt geklumpt auf: Die Kalamität 2018–2023 hinterließ 110.963 ha Kahlflächen (em-schadflaeche-2018-2023-th); das Schadvolumen bis 2023 (rund 21 Mio. Efm Käfer und Sturm) entspricht auf dieser Fläche nur rund 190 Efm/ha, also weniger als einem voll bestockten Fichtenbestand (384 Vfm/ha ≈ 307 Efm/ha) – der Verlust fiel überwiegend als Totalausfall ganzer Bestände an, nicht als gleichmäßige Auflichtung aller Fichtenbestände. 2026 lagen 70 % des Befalls in fünf von 24 Forstämtern, drei davon (Frauenwald, Gehren, Neuhaus) waren schon 2024 Schwerpunkte (buchdrucker-kupferstecher.md, Befallsverlauf; em-forstaemter-anzahl-th) – die Herde sind also räumlich gebündelt und über Jahre beständig. Abbildung: Jeder Bestand hat eine feste Befallsdisposition z (Lage zu Herden, Vorschwächung), gammaverteilt mit Mittel 1 über die Bestände; die Form κ wird mit der Befallsreihe und der WZE-Überlebensrate kalibriert. Die Gammaverteilung ist gewählt, weil sie den Erwartungswert über die Bestände geschlossen liefert (Regionalmodell = Mittel der Bestände) und die Überlebenden wieder gammaverteilt sind. Die Verteilungsform selbst ist nicht belegt; Disposition fest über die Zeit ebenfalls Annahme (Herde wandern in Wirklichkeit langsam)."
+    },
+    "kaefer-wze-band": {
+      "wert": {
+        "gewicht": 100
+      },
+      "einheit": "Gewicht im Fehlermaß",
+      "bereich": "kaefer",
+      "begruendung": "Die Waldzustandserhebung zählt den Anteil der Fichten von 2017, der 2025 noch lebt (35 %, em-wze-fichte-ueberlebend-2017-2025-th), nach allen Abgängen. Käfer und Sturm allein müssen daher zwischen 0,35 und 0,35 ÷ (1 − u) überleben lassen, mit u = reguläre Nutzung der Fichtengruppe 2018–2025 (Gesamteinschlag − Schadholz, hs-gesamteinschlag-fichte-th-reihe, hs-schadholz-gesamt-fichte-th-reihe) ÷ Fichtenvorrat in Efm o. R., hochgerechnet mit dem Erfassungsgrad 81 % (ergibt 0,35–0,39). Die WZE ist eine Stichprobe von Kronendach-Fichten (Stammzahl), das Modell rechnet den befallsfähigen Vorrat; beide werden gleichgesetzt. Gewicht 100 je Einheit des quadrierten Log-Abstands außerhalb des Bands, also praktisch eine Nebenbedingung: Die WZE ist die einzige direkte Messung des Überlebens. Mit Gewicht 1 (Stand 2) wich die Kalibrierung auf 0,21 aus, mit Gewicht 10 auf 0,34; mit 100 liegt sie an der Untergrenze, und der Fehler der Reihen steigt dabei nur von 9,90 auf 9,91 (Prüfbericht Stand 3)."
     }
   }
 }

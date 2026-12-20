@@ -73,7 +73,8 @@ const e = bestandJahr({ bestand, info, kontext, zustand, aktionen, zufall, optio
   oder `{ jahr, hti }`. Bezug ist das Flächenmittel für Thüringen.
 - `kontext` (alles freiwillig): `hoehenstufe`, `hoeheUeberNN`, `vernaesst`, `randlage`, `jahreSeitEingriff`,
   `entnommenerGrundflaechenanteil`, `exposition: 'sued'`, `kuppe`, `aufgelichtet`, `swb` [mm Standortswasserbilanz],
-  `nachbarBefall` [Befallsanteil der Nachbarschaft im Vorjahr, 0..1], `temperaturOffset` [K].
+  `nachbarBefall` [Befallsanteil der Nachbarschaft im Vorjahr, 0..1], `temperaturOffset` [K],
+  `kaeferDisposition` [Befallsdisposition z ≥ 0 des Bestands; fehlt sie, wird sie einmal gezogen, siehe Buchdrucker].
 - `aktionen` (Spieler): `sanierung` = Anteil befallener Fichten, die vor dem Ausflug entfernt werden;
   `sturmholzAufarbeitung` = Anteil frischen Fichten-Sturm- und Bruchholzes, der vor der Brut aufgearbeitet wird
   (jeweils 0..1; fehlt der Wert, gilt das Landesmittel `kaefer-sanierung-referenz`).
@@ -88,8 +89,8 @@ const e = bestandJahr({ bestand, info, kontext, zustand, aktionen, zufall, optio
   abgaenge: [{ id, art, n /* Stämme/ha */, anteil /* n ÷ n des Baums */, ganz, ursache, schadform, volumen /* m³/ha */, ereignis? }],
   summe: { ursache: { n, volumen } },
   zuwachsfaktor: { art: Faktor 0..1 },        // nur Rückgabe, siehe Dürre
-  ereignisse: { grosssturm, grossschnee, brand, kaefer: { druck, befallsanteil, generationen }, liegendFichte },
-  zustand: { kaefer: { aVorjahr } } }
+  ereignisse: { grosssturm, grossschnee, brand, kaefer: { druck, befallsanteil, generationen, disposition }, liegendFichte },
+  zustand: { kaefer: { aVorjahr, gVorjahr, disposition, liegendVorjahr } } }
 ```
 
 `ursache` ∈ `sturm`, `schneebruch`, `borkenkaefer`, `duerre`, `waldbrand`, `eschentriebsterben`.
@@ -172,9 +173,11 @@ Sturmmodelle (Albrecht 2009 u. a.) werden nur beschrieben, ihre Koeffizienten ni
 
 ## Buchdrucker
 
-Stand 2 (2026-12-20). Stand 1 rechnete die Region als ein Feld; dessen Gipfel lag 2019 statt 2023.
+Stand 3 (2026-12-20): Klumpung zwischen den Beständen, Einheit Efm o. R., Verzugsregel auch im Bestand.
+Stand 2 teilte die Region in drei Höhenstufen; Stand 1 rechnete sie als ein Feld (Gipfel 2019 statt 2023).
 
-**Region** in drei Höhenstufen k (planar-kollin, submontan, montan); Mengen in Mio. m³:
+**Region** in drei Höhenstufen k (planar-kollin, submontan, montan); Mengen in Mio. Efm o. R.
+(`kaefer-befall-einheit`):
 
 ```
 S_t   = max(min(HTI_t, HTI_max), λ·S_{t−1})                 Trockenstress mit Gedächtnis, HTI gedeckelt
@@ -183,10 +186,19 @@ B_k   = V_k,t−1 + (1 − s)·[ψ·L_k,t + (1 − ψ)·L_k,t−1]        Brutpo
 d_k   = B_k / H0_k ;  d̄ = ΣB / ΣH0                           Käferdichte der Stufe und des Landes
 G_k   = ω·g_k,t−1 + (1 − ω)·g_k,t                            wirksame Generationen
 R_k   = (r0 + rS·S + rD·d_k) · rg^(G_k − 2) · exp(−δ·d̄)
-a_k   = 1 − exp(−[e + R_k·((1 − m)·d_k + m·d̄)]) ;  V_k = a_k·H_k
+X_k   = R_k·((1 − m)·d_k + m·d̄)                              Druck auf einen Bestand mittlerer Disposition
+a_k   = 1 − exp(−e) · [(κ + Λ_k)/(κ + Λ_k + X_k)]^κ ;  V_k = a_k·H_k ;  Λ_k ← Λ_k + X_k
 H_k  ← H_k − V_k − L_k + Wiederaufbau (nach 30 Jahren, k = 11,5/384 je Jahr, höchstens bis H0_k)
 ```
 
+- **Klumpung** (`kaefer-klumpung`): Jeder Bestand hat eine feste Befallsdisposition z, über die Bestände
+  gammaverteilt mit Mittel 1 und Form κ. Ein Bestand erleidet den Druck z·X_k. Nach dem aufsummierten Druck Λ_k
+  sind die überlebenden Fichten wieder gammaverteilt, Gamma(κ, Rate κ + Λ_k), mit mittlerer Disposition κ/(κ + Λ_k).
+  Daraus folgt a_k geschlossen: Der Regionalwert ist genau das Mittel über die Bestände. Stark disponierte Bestände
+  fallen zuerst ganz, der Rest ist weniger disponiert; der Befall bricht ein, ohne dass der Vorrat erschöpft ist.
+  κ → ∞ ergibt das Mittelfeldmodell von Stand 2. Nachwachsender Vorrat hat wieder die mittlere Disposition 1.
+- e: endemischer Befall = Befall 2002 ÷ Fichtenvorrat in Efm o. R. (0,0068 ÷ (71,7 × 0,8) = 1,19·10⁻⁴; Stand 2
+  teilte Fm durch Vfm m. R.).
 - φ = 0,2 / 0,4 / 0,4 (`kaefer-fichtenanteil-hoehenstufe`, Spielannahme), H0_k = φ_k·H0.
 - ψ = 0,25 (`kaefer-sturmholz-brut-sofortanteil`): Nach Sturm steigt der Befall meist erst im Folgejahr
   (`em-befall-nach-sturm-verzoegerung-th`).
@@ -194,41 +206,51 @@ H_k  ← H_k − V_k − L_k + Wiederaufbau (nach 30 Jahren, k = 11,5/384 je Jah
   aufgearbeitet.
 - g_k aus der Sommertemperatur mit dem Temperaturabstand der Stufe (`temperatur-offset-hoehenstufe`).
 - HTI_max ist der größte HTI der DWD-Reihe (2018, `gefahren-hti-deckel`).
-- rD: Je dichter die Käfer, desto leichter überwinden sie die Abwehr. Ohne diesen Term steigt der
-  Kalibrierfehler von 7,4 auf etwa 10,7 (Vorstudie).
-- Kalibriert sind H0, rS, rg, λ, m, ω und rD; r0 und δ sind fest 0 (sie liefen schon in Stand 1 an die Grenze).
-  Die Kalibrierung minimiert die Summe quadrierter Log-Abweichungen. Ziele:
+- rD: Je dichter die Käfer, desto leichter überwinden sie die Abwehr.
+- Kalibriert sind H0, r0, rS, rg, λ, m, ω, rD und κ; δ ist fest 0. Obergrenze für H0: 1,2 × Fichtenvorrat in
+  Efm o. R. Die Kalibrierung minimiert die Summe quadrierter Log-Abweichungen. Ziele:
   - Stehendbefall 2002, 2004, 2005 und 2018–2024 (`em-buchdrucker-*`, `buchdrucker-befall-2002-th`);
+  - Stand 3: Stehendbefall 2006–2017 aus der Langzeitgrafik (`em-buchdrucker-stehendbefall-reihe-th`), halb gewichtet;
   - 2003 als Spanne 0,33–0,47 Mio. Fm (umstritten);
   - die Teiljahre 2025 und 2026, mit dem Anteil Januar–September 0,82 hochgerechnet;
   - der amtliche Insekten-Schadholzeinschlag der Fichtengruppe 2006–2025 (`hs-schadholz-insekten-fichte-th-reihe`,
     Jahre bis 2017 halb gewichtet). Er wird als ε·((1 − φ_E)·Befall_t + φ_E·Befall_{t−1}) verglichen. Verzug
     φ_E = 0,27 und Verhältnis ε = 0,944 sind aus der Überlappung von Befalls- und Einschlagsreihe 2018–2024
     geschätzt (`kaefer-einschlag-vergleich`);
-  - untere Schranke: Mindestens 35 % des befallsfähigen Vorrats von 2017 stehen 2025 noch
-    (`em-wze-fichte-ueberlebend-2017-2025-th`). Diese Schranke wird verfehlt (Modell 19 %), siehe Prüfbericht.
-- Werte in `kalibrierung.json`: H0 ≈ 43 Mio. m³, rS ≈ 0,52, rg ≈ 4,0, λ = 0,77, m = 1, ω = 0,25, rD ≈ 19.
+  - Stand 3: WZE-Band. Käfer und Sturm allein lassen 2017 → 2025 zwischen 35 % und 39 % des befallsfähigen
+    Vorrats stehen (35 % WZE-Überleben, korrigiert um die reguläre Nutzung `em-fichte-regulaere-nutzung-2018-2025-th`;
+    `kaefer-wze-band`, Gewicht 100).
+- Werte in `kalibrierung.json`: H0 ≈ 53 Mio. Efm (93 % des Fichtenvorrats in Efm), r0 ≈ 0,07, rS ≈ 0,54,
+  rg ≈ 4,2, λ ≈ 0,72, m = 1, ω ≈ 0,34, rD ≈ 24, κ ≈ 1,5; Überleben 2017 → 2025 0,349.
   m = 1 heißt: Die Käfer mischen sich zwischen den Stufen vollständig. Die Stufen unterscheiden sich durch
   Generationenzahl und Vorrat.
-- `info.kaefer` behält die Landessummen (dichteVorjahr, L, S, a, dichte, befallMioM3, H). Neu hinzugekommen:
-  `stufen[k]` mit a, befallMioM3, H, H0, R, X, generationen, gVorjahr, befallDichte, holzDichte und dichte;
-  außerdem `dichteLand`.
+- `info.kaefer` behält die Landessummen (dichteVorjahr, L, S, a, dichte, befallMioM3, H) und `stufen[k]` mit a,
+  befallMioM3, H, H0, R, X, generationen, gVorjahr, befallDichte, holzDichte, dichte; Stand 3 zusätzlich
+  `kappa`, `LamVorher` und `Lam`.
 
 **Bestand**:
 
 ```
-X = e + R_ort · [(1 − κ)·Umgebung + κ·Eigen]
+X = e + z · R_ort · [(1 − κ_e)·Umgebung + κ_e·Eigen]
 R_ort    = (r0 + rS·S + rD·d_k) · rg^(G_ort − 2),   G_ort = ω·g_ort,Vorjahr + (1 − ω)·g_ort
 Umgebung = befallDichte_k (oder kontext.nachbarBefall) + holzDichte_k        k = Höhenstufe des Bestands
-Eigen    = (eigener Befallsanteil im Vorjahr + liegendes Fichtenholz ÷ befallsfähiger Vorrat) · (1 − s)/(1 − s_ref)
+Eigen    = (befallDichte_k + liegendes Fichtenholz_wirksam ÷ befallsfähiger Vorrat) · (1 − s)/(1 − s_ref)
+liegendes Fichtenholz_wirksam = ψ · dieses Jahr + (1 − ψ) · Vorjahr          Verzugsregel wie in der Region
 p_Baum   = (1 − exp(−X) − e) · w(BHD)          w = 0 unter 15 cm, 1 ab 25 cm
 ```
 
-- κ = 0,5 (`kaefer-anteil-eigenpopulation`), s_ref = 0,5 (`kaefer-sanierung-referenz`).
-- Der Bestand merkt sich `zustand.kaefer.gVorjahr`; das Feld ist neu und optional.
-- Fehlen `stufen` in `info.kaefer` (ältere Aufrufer), rechnet der Bestand wie in Stand 1.
+- z: Disposition des Bestands. `kontext.kaeferDisposition`, sonst aus dem Zustand des Vorjahrs, sonst beim ersten
+  Aufruf einmal gezogen aus der Verteilung der überlebenden Fichten der Stufe, Gamma(κ, κ + Λ_k vor dem Jahr)
+  (eine Zufallszahl, Inversion). Mit Landesmittel-Aktionen ist das Mittel über viele Bestände der Befallsanteil
+  der Region (Prüfung `kaefer.test.js`).
+- Stand 3: Der eigene Befall des Vorjahrs (`aVorjahr`) wirkt nicht mehr auf den Druck; das beständige eigene
+  Risiko steckt in z. `aVorjahr` wird weiter zurückgegeben.
+- κ_e = 0,5 (`kaefer-anteil-eigenpopulation`), s_ref = 0,5 (`kaefer-sanierung-referenz`).
+- Der Bestand merkt sich `zustand.kaefer` mit `gVorjahr`, `disposition` und `liegendVorjahr`.
+- Fehlen `stufen` in `info.kaefer` (ältere Aufrufer), rechnet der Bestand wie in Stand 1 (z = 1).
 - Liegendes Fichtenholz, Spieleraktionen und Arten wie in Stand 1. Der Kupferstecher an jungen Fichten ist
-  nicht abgebildet.
+  nicht abgebildet. Volumen der Abgänge in der Einheit der Volumenfunktion (Vfm m. R.); für den Vergleich mit
+  der Einschlagsstatistik × 0,8 (`wm-efm-vfm-verhaeltnis`).
 
 ## Dürre und Hitze
 
@@ -310,10 +332,12 @@ die Klimaverschiebung und welcher Wert einer belegten Spanne gilt.
 
 ## Grenzen
 
-- Der Buchdrucker in der Region ist ein Mittelfeldmodell. Es erklärt den Einbruch nach 2023 durch Erschöpfung
-  des befallsfähigen Vorrats und setzt den Höhepunkt zu früh (2019 statt 2023). Siehe PRUEFBERICHT.md.
-- Im Bestand überschätzt der Käfer planar-kollin deutlich und trifft montan ungefähr. Thüringer Fichten stehen
-  überwiegend submontan und montan.
+- Buchdrucker (Stand 3): Die Klumpung erklärt den Einbruch 2025/26 mit 35 % überlebendem Vorrat. 2019–2022
+  liegen 1,3- bis 1,4-fach zu hoch, 2023/24 zu niedrig, die ruhigen Jahre 2012–2017 etwa halb so hoch wie
+  beobachtet; Vorhersagen außerhalb des Kalibrierzeitraums taugen nur grob. Die Disposition eines Bestands ist
+  fest; nach der Geschichte bis 2026 sind die überlebenden Fichten wenig disponiert, der Käfer bleibt dann
+  jahrzehntelang schwach. Die Klumpung ist schwächer, als Kahlflächen und die Bündelung 2026 nahelegen.
+  Siehe PRUEFBERICHT.md, Abschnitt 7.
 - Die Dürre-Artgewichte beruhen auf sehr kleinen BWI-Stichproben (Buche: 8 tote Probebäume 2017–2022).
 - Klimakrise extrapoliert die Exponentialansätze (Brand) und die Käfervermehrung über den beobachteten Bereich
   hinaus. Fichte stirbt dort fast vollständig.

@@ -1533,5 +1533,41 @@
   "fundstelle": "PDF-S. 17",
   "status": "belegt",
   "anmerkung": "Davon biotisch 6,01 Mio. Fm. Käferschwerpunkt in den fichtenreichen Höhenlagen; das Tief- und Hügelland war nach dem Bericht schon weitgehend fichtenfrei (PDF-S. 3)."
+ },
+ {
+  "id": "em-forstaemter-anzahl-th",
+  "groesse": "Zahl der Forstämter der Landesforstanstalt ThüringenForst",
+  "wert": 24,
+  "einheit": "Forstämter",
+  "bezugsjahr": "2024",
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2024-waldschutzinfo-pheromonfallen",
+  "fundstelle": "Abschnitt Eichenprozessionsspinner („in 21 von 24 Forstämtern“)",
+  "status": "belegt",
+  "anmerkung": "Bezugsgröße für die Bündelung des Befalls 2026 (em-buchdrucker-befall-2026-anteil-fuenf-forstaemter-th)."
+ },
+ {
+  "id": "em-buchdrucker-befall-2026-anteil-fuenf-forstaemter-th",
+  "groesse": "Anteil der fünf am stärksten betroffenen Forstämter am Buchdrucker-Befall Januar–Oktober 2026",
+  "wert": 70,
+  "einheit": "%",
+  "bezugsjahr": "2026",
+  "geltung": "Thüringen, Gesamtwald",
+  "quelle": "thueringenforst-2026-waldschutzinfo-buchdrucker",
+  "fundstelle": "Abschnitt Befall",
+  "status": "belegt",
+  "anmerkung": "Forstämter Finsterbergen, Frauenwald, Gehren, Neuhaus, Schleiz, also 5 von 24 (em-forstaemter-anzahl-th). Frauenwald, Gehren und Neuhaus waren schon 2024 Schwerpunkte (thueringenforst-2025-geschaeftsbericht-2024, PDF-S. 17): Befallsherde sind räumlich gebündelt und über Jahre beständig."
+ },
+ {
+  "id": "em-fichte-regulaere-nutzung-2018-2025-th",
+  "groesse": "Reguläre Nutzung der Fichtengruppe 2018–2025 (Gesamteinschlag minus Schadholzeinschlag), Summe",
+  "wert": 5148.5,
+  "einheit": "1.000 m³ o. R. (Erntefestmeter Derbholz ohne Rinde)",
+  "bezugsjahr": "2018-2025",
+  "geltung": "Thüringen, alle Eigentumsarten, Holzartengruppe Fichte/Tanne/Douglasie/sonstiges Nadelholz",
+  "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+  "fundstelle": "GENESIS-Online, Tabellen 41261-0010 und 41261-0012; eigene Rechnung aus hs-gesamteinschlag-fichte-th-reihe minus hs-schadholz-gesamt-fichte-th-reihe",
+  "status": "schaetzung",
+  "anmerkung": "eigene Rechnung; Jahreswerte 931,6 / 647,9 / 511,8 / 731,7 / 590,1 / 437,3 / 471,2 / 826,9 gegenüber 1.181 im Mittel der ruhigen Jahre 2006 und 2009–2017. Bezogen auf den Fichtenvorrat in Efm o. R. (em-fichtenvorrat-th-2022 × wm-efm-vfm-verhaeltnis = 57,4 Mio.) rund 9 % in acht Jahren, mit dem Erfassungsgrad 81 % (hs-amtliche-statistik-erfassungsgrad-de) höchstens rund 11 %. Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Abruf 2026-12-19; Datenlizenz by-2-0 (www.govdata.de/dl-de/by-2-0); eigene Berechnung"
  }
 ]
