@@ -19,7 +19,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 463**, davon 44 mit Vorrang; 241 mit DOI, 48 mit ISBN, 122 mit freier Fassung.
+**Werke gesamt: 462**, davon 43 mit Vorrang; 241 mit DOI, 48 mit ISBN, 122 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
@@ -32,25 +32,25 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Vögel, Klanglandschaft und akustisches Monitoring | 33 | 2 |
 | Arten, Totholz, Naturschutz und Rewilding | 50 | 0 |
 | Recht, Betrieb, Ökonomie und Holzernte | 47 | 1 |
-| Amtliche Dokumente, Daten und Landesrecht | 18 | 4 |
+| Amtliche Dokumente, Daten und Landesrecht | 17 | 3 |
 
 | Nachweis | Werke |
 |---|---:|
 | verifiziert | 292 |
-| teilweise bestätigt | 117 |
+| teilweise bestätigt | 116 |
 | unbestätigt | 54 |
 
 | Hindernis | Werke |
 |---|---:|
 | Bezahlschranke | 172 |
 | nur gedruckt | 68 |
-| frei, von Hand abrufbar | 149 |
+| frei, von Hand abrufbar | 148 |
 | nicht veröffentlicht | 30 |
 | Zugang ungeklärt | 44 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 56 |
+| amtlich | 55 |
 | bericht | 34 |
 | buch | 45 |
 | buchkapitel | 8 |
@@ -326,11 +326,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Open-Data-Standortskarte mit codierten Feldern ohne Legende: WMS „FORST“ https://www.geoproxy.geoportal-th.de/geoproxy/services/forst/FORST?REQUEST=GetCapabilities&service=WMS&version=1.3.0.
   Anmerkung: Genaue Bezeichnung und Fassung der Thüringer Anleitung nicht ermittelt; Titel ist Arbeitstitel. Thüringen kartiert nach dem ostdeutschen Verfahren für Mittelgebirge/Hügelland.
   Suche: `Anleitung forstliche Standortskartierung Thüringen Legende Standortskarte Nährkraftstufe ThüringenForst FFK Gotha` · Kennung: `thueringenforst-laufend-kartieranleitung-standort`
-- **Thüringer Landtag, 8. Wahlperiode (2025):** Thüringer Gesetz zur Weiterentwicklung der Landesforstanstalt und zur waldbedrohenden Forstschutzsituation (Gesetzentwurf Drucksache 8/2232 mit Beschlussempfehlung).
-  Hindernis: frei, von Hand abrufbar (in der Parlamentsdokumentation des Landtags abrufbar, in dieser Runde nicht geöffnet). Wofür: neue Finanzierungsregeln der Landesforstanstalt ab 2026 (dauerhafte Ausgleichszahlungen, Forstschutzkosten, Rücklagen, erneuerbare Energien im Staatswald); ersetzt den Stand des Errichtungsgesetzes von 2021.
-  Nachweis: teilweise bestätigt – abgeordnetenwatch.de, Abstimmung vom 17.12.2025 https://www.abgeordnetenwatch.de/node/6493.
-  Anmerkung: Beschlossene Fassung und Verkündung im GVBl. nicht ermittelt.
-  Suche: `Thüringer Landtag Drucksache 8/2232 Weiterentwicklung der Landesforstanstalt waldbedrohende Forstschutzsituation` · Kennung: `tlt-2025-drs-8-2232-landesforstanstalt`
 - **Thüringer Ministerium für Landwirtschaft, Naturschutz und Umwelt (TMLNU), Landesforstverwaltung (2004):** Grundsatzerlass GE 3/2004 „Waldbaugrundsätze für den Staatswald Thüringens einschließlich der Behandlungsrichtlinien der Hauptbaumarten“.
   Hindernis: nicht veröffentlicht (interner Erlass, nur auf Anfrage bei ThüringenForst oder dem Ministerium). Wofür: Zielstärken und Behandlung je Hauptbaumart im Thüringer Staatswald.
   Nachweis: teilweise bestätigt – Genannt im PEFC-Waldbericht Thüringen 2015 https://www.pefc.de/media/filer_public/a0/80/a0802368-433c-48e7-a8a3-4cab01d19653/rag_thueringen_pefc-waldbericht_2015.pdf und in der Dienstordnung Waldbau ThüringenForst (S. 5) http://web.archive.org/web/20191015093854/https://www.thueringenforst.de/fileadmin/user_upload/Download/WaldGesetz/DO-Waldbau-ThueringenForst.pdf.
