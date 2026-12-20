@@ -589,3 +589,14 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 - Hohe Schrecke: rechtliche Sicherung der 766,7 ha nach dem Kauf; widersprüchliche Flächenangaben (2.000 bis knapp 3.000 ha Wildnis).
 - Kommunen und Private in der Kulisse (1.285 ha): Art und Dauer der vertraglichen Sicherung; Entschädigung für Private.
 - Widersprüche: Datum des Kabinettsbeschlusses (23.11. oder 04.12.2018); Biberbestand 800 (2024) gegen 1.300 (2026); Moorprojekt Thüringer Wald 42 Moore/6.100 ha gegen 75 Moorkörper/6.500 ha.
+
+## Aus der Recherche Wolf (20.12.2026)
+
+- Thüringen: Änderung der Jagdzeitenverordnung (Wolf 1.7.–31.10., Entwurf Juli 2026 in der Anhörung) und Managementplan verfolgen; Ende 2026 gibt es keinen Plan und keinen Termin.
+- Text der Thüringer Förderrichtlinie Wolf/Luchs vom 20.12.2024 im Original (bisher nur über den DBBW-Bericht), besonders der Ausgleich für Jagdhunde.
+- Gerichtsentscheidungen zu § 22d Abs. 3 und 4 BJagdG (20-km-Regel, Rudelentnahme); Vereinbarkeit der Bejagung bei ungünstigem Erhaltungszustand mit EuGH C-436/22.
+- Strecken und Muffelwild in Thüringer Wolfsgebieten vor und nach der Rudelbildung.
+- Primärstudien zu Nahrung, Rissrate und Verbiss nicht frei zugänglich bzw. nur in der Zusammenfassung gelesen: Jędrzejewski u. a. 2002, Wagner u. a. 2012, Lippitsch u. a. 2024, Kuijper u. a. 2013, Kaczensky u. a. 2024 (LCIE), BfN-Skripten 556 (Habitatmodell).
+- Die Rissrate (42,3 Huftiere je Wolf und Jahr) ist ein Sekundärwert aus dem EU-Bericht.
+- Wolf-Kennzahlen in `wild-jagd.json` nachziehen: Territorien Thüringen 2025/26 sind amtlich (7); bei Deutschland 2024/25 den Datenstand nennen (erstveröffentlicht 276, später 300).
+- Hinweis zur Güte: Ein Teil der Quellen zu Deutschland und Thüringen wurde in dieser Recherche arbeitsteilig gelesen; vor einer Verwendung als Kennzahl im Modell die Fundstelle nachprüfen.
