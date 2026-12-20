@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Licht und Verjüngung unter dichtem Buchenschirm: neuer Eintrag mit 75 Kennzahlen aus 26 Messarbeiten; Kennzahlen aus Holzwarth, Schütz und Sonohat am Original gegengeprüft; Kalibrierkennzahlen des Kerns nachgeführt; Beschaffungsliste jetzt 429 Werke.
 - Holzerntekosten heute: 162 Kennzahlen zu Unternehmersätzen, Maschinenkosten, Tariflöhnen und Ist-Kosten des Testbetriebsnetzes; belegter Kostenindex für die motormanuelle Ernte 2004 bis 2025; Kupferstecher und Buchdrucker in Thüringen getrennt, soweit ausgewiesen.
 - Thüringer Jagdgesetz und Thüringer Stiftungsgesetz am amtlichen Wortlaut geprüft (Fallenjagd im befriedeten Bezirk, Jagdgenossenschaft, Hegegemeinschaft, Wildschaden, Stiftungsaufsicht), 17 neue Kennzahlen; neuer Eintrag zum Referentenentwurf der Bundeswaldgesetz-Novelle 2024; Beschaffungsliste jetzt 412 Werke.
 - Simulation: Ereignis-, Kern-, Wirtschafts- und Geländemodul auf die berichtigten Eingangswerte nachgeführt und neu kalibriert (Fichtenfläche und Schadholz je Hektar, Lichtkoeffizient der Buche, getrennte Lohnsätze für Harvester und Tragschlepper, Kostenstand der motormanuellen Verfahren, Stammholzausbeute); Prüfberichte mit Vorher-Nachher-Vergleich.

@@ -19,12 +19,12 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 414**, davon 30 mit Vorrang; 212 mit DOI, 45 mit ISBN, 121 mit freier Fassung.
+**Werke gesamt: 429**, davon 38 mit Vorrang; 226 mit DOI, 45 mit ISBN, 122 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
-| Waldbau, Dauerwald und Plenterwald | 37 | 4 |
-| Wachstum, Ertrag, Standort und Relief | 34 | 0 |
+| Waldbau, Dauerwald und Plenterwald | 51 | 12 |
+| Wachstum, Ertrag, Standort und Relief | 35 | 0 |
 | Boden, Wasser und Kohlenstoff | 22 | 1 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 56 | 7 |
 | Wild, Jagd, Verbiss und Schäle | 76 | 8 |
@@ -36,15 +36,15 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 261 |
-| teilweise bestätigt | 108 |
+| verifiziert | 275 |
+| teilweise bestätigt | 109 |
 | unbestätigt | 45 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 143 |
+| Bezahlschranke | 157 |
 | nur gedruckt | 66 |
-| frei, von Hand abrufbar | 144 |
+| frei, von Hand abrufbar | 145 |
 | nicht veröffentlicht | 24 |
 | Zugang ungeklärt | 37 |
 
@@ -57,7 +57,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | datensatz | 4 |
 | dissertation | 9 |
 | sonstiges | 27 |
-| zeitschriftenartikel | 244 |
+| zeitschriftenartikel | 259 |
 
 ## Legende
 
@@ -83,11 +83,27 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ### Waldbau, Dauerwald und Plenterwald
 
+- **Balandier, Philippe; Marquier, André; Perret, Sandrine; Collet, Catherine; Courbaud, Benoît (2010):** Comment estimer la lumière dans le sous-bois forestier à partir des caractéristiques dendrométriques des peuplements. *Rendez-vous techniques ONF*: 52–58.
+  freie Fassung <https://hal.inrae.fr/hal-02642817v1/document>
+  Hindernis: frei, von Hand abrufbar (Volltext im Repositorium HAL INRAE (hal-02642817), automatischer Abruf durch Bot-Prüfung gesperrt; im Browser von Hand abrufbar). Wofür: Gemessene Beziehungen Lichtdurchlass ~ Grundfläche für französische Laub- und Nadelbestände (vermutlich mit Buche, Eiche, Tanne): Koeffizienten b je Baumart als direkter Ersatz bzw. Prüfung des Buchenkoeffizienten 0,146 und des Tannenkoeffizienten im Kern.
+  Nachweis: teilweise bestätigt – Literaturangabe in Gaudio-Arbeiten und HAL-Eintrag https://hal.inrae.fr/hal-02642817 (Seite selbst nicht abrufbar, Bot-Prüfung).
+  Anmerkung: Heftnummer (vermutlich 27–28) nicht verifiziert.
+  Suche: `Balandier Marquier Perret Collet Courbaud 2010 "Comment estimer la lumière dans le sous-bois forestier"` · Kennung: `balandier-2010-licht-sous-bois-dendrometrie`
+- **Emborg, Jens (1998):** Understorey light conditions and regeneration with respect to the structural dynamics of a near-natural temperate deciduous forest in Denmark. *Forest Ecology and Management* 106(2–3): 83–95.
+  DOI [10.1016/S0378-1127(97)00299-5](<https://doi.org/10.1016/S0378-1127(97)00299-5>) · ISSN 0378-1127 · Fundort <https://doi.org/10.1016/S0378-1127(97)00299-5>
+  Hindernis: Bezahlschranke (Elsevier, kein freies Manuskript gefunden). Wofür: Gemessenes relatives Licht unter Buchen-Naturwald (Suserup, Dänemark) je Entwicklungsphase, Lichtwerte unter geschlossenem Dach (häufig als 'unter 6 %' zitiert) und Lichtschwellen der Buchenverjüngung; Prüfung der Untergrenze im Kern.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/S0378-1127(97)00299-5.
+  Suche: `"Understorey light conditions and regeneration with respect to the structural dynamics" Emborg 1998` · Kennung: `emborg-1998-licht-verjuengung-naturwald`
 - **Gerold, D.; Biehl, R. (1992):** Vergleich zwischen Buchenplenterwald und Buchenbetriebsklasse. *Allgemeine Forstzeitschrift (AFZ)*: 91–94.
   Hindernis: nur gedruckt (Jahrgang 1992 nicht online; Bibliothek oder Fernleihe). Wofür: Zielvorräte und Stammzahlkurven der Thüringer Buchenplenterwälder.
   Nachweis: teilweise bestätigt – Zitiert in Hessenmöller u. a. 2018, Literaturliste laut Crossref https://api.crossref.org/works/10.1080/02827581.2018.1453081.
   Anmerkung: Nur sekundär belegt; Jahrgangsband und Heft der AFZ 1992 nicht ermittelt. Vornamen nicht ermittelt.
   Suche: `"Vergleich zwischen Buchenplenterwald und Buchenbetriebsklasse" Gerold Biehl 1992 AFZ` · Kennung: `gerold-1992-buchenplenterwald-betriebsklasse`
+- **Heiri, Caroline; Wolf, Annett; Rohrer, Lisa; Bugmann, Harald (2009):** Forty years of natural dynamics in Swiss beech forests: structure, composition, and the influence of former management. *Ecological Applications* 19(7): 1920–1934.
+  DOI [10.1890/08-0516.1](<https://doi.org/10.1890/08-0516.1>) · ISSN 1051-0761
+  Hindernis: Bezahlschranke (Wiley, laut OpenAlex closed, keine Repositoriumsfassung gefunden). Wofür: Zeitreihen über rund 40 Jahre aus sechs Schweizer Buchenreservaten: Entwicklung der Stammzahl in kleinen Durchmessern, Grundfläche und Durchmesserverteilung nach Nutzungsaufgabe – Prüfgröße für den Einwuchsrückgang ohne Nutzung im Modell.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1890/08-0516.1 und OpenAlex https://api.openalex.org/works/doi:10.1890/08-0516.1.
+  Suche: `"Forty years of natural dynamics in Swiss beech forests" Heiri 2009 Ecological Applications` · Kennung: `heiri-2009-buchenreservate-dynamik`
 - **Hessenmöller, Dominik; Fritzlar, Dirk; Schulze, Ernst-Detlef (2012):** Buchenplenterwälder in Thüringen. *AFZ-DerWald*, Heft 12/2012: 4–7.
   Hindernis: Bezahlschranke (Fachzeitschrift, Archiv nur für Abonnenten). Wofür: Inventur- und Strukturdaten der Thüringer Buchenplenterwälder.
   Nachweis: teilweise bestätigt – Zitiert in Hessenmöller u. a. 2018, Literaturliste laut Crossref https://api.crossref.org/works/10.1080/02827581.2018.1453081 („Beech selection forests in Thuringia. AFZ-DerWald, 12/2012, p. 4–7“).
@@ -99,11 +115,37 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB-Katalog (SRU-Abfrage) https://d-nb.info/1392223156; OpenAlex https://api.openalex.org/works/doi:10.34657/25425.
   Anmerkung: Frei abrufbar (Open Access). Förderkennzeichen laut Faktencheck 2218WK14A4 (im Katalog nicht geprüft); Verbund u. a. mit ThüringenForst. Reihenfolge der Mitautoren nach DNB-Datensatz.
   Suche: `"sensFORclim" Schlussbericht Klimasensitivität von Forstgenressourcen 2024 TIB` · Kennung: `janssen-2024-sensforclim-schlussbericht`
+- **Kunstler, Georges; Curt, Thomas; Bouchaud, Monique; Lepart, Jacques (2005):** Growth, mortality, and morphological response of European beech and downy oak along a light gradient in sub-Mediterranean forest. *Canadian Journal of Forest Research* 35(7): 1657–1668.
+  DOI [10.1139/x05-097](<https://doi.org/10.1139/x05-097>) · ISSN 0045-5067
+  Hindernis: Bezahlschranke (Canadian Science Publishing; HAL-Eintrag hal-02586474 ohne Datei). Wofür: Verknüpfung von Licht-Wachstums- und Wachstums-Sterbe-Funktion (SORTIE-Ansatz) für Buche: Sterberate der Buchenverjüngung bei wenig Licht. Für eine Sterbefunktion der Buchenverjüngung in Abhängigkeit vom Licht.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1139/x05-097.
+  Suche: `Kunstler Curt Bouchaud Lepart 2005 beech downy oak light gradient mortality` · Kennung: `kunstler-2005-buche-flaumeiche-licht-sterblichkeit`
+- **Petriţan, Any Mary; von Lüpke, Burghard; Petriţan, Ion Catalin (2007):** Effects of shade on growth and mortality of maple (Acer pseudoplatanus), ash (Fraxinus excelsior) and beech (Fagus sylvatica) saplings. *Forestry* 80(4): 397–412.
+  DOI [10.1093/forestry/cpm030](<https://doi.org/10.1093/forestry/cpm030>) · ISSN 0015-752X
+  Hindernis: Bezahlschranke (Oxford Academic, kein freier Volltext gefunden; das Göttinger Repositorium blockt automatische Abrufe). Wofür: Sterberaten von Buche, Bergahorn und Esche bei wenig Licht (bis 33 % ISF) unter Buchenschirm bei Göttingen; einzige gefundene Quelle mit einer Sterbe-Licht-Beziehung für diese drei Arten in Mitteleuropa. Für die lichtabhängige Sterblichkeit der Verjüngung unter dichtem Schirm.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1093/forestry/cpm030.
+  Anmerkung: Begleitstudie zu Petriţan u. a. 2009 (EJFR, Steckbrief petritan-2009-buche-ahorn-esche-licht).
+  Suche: `"Effects of shade on growth and mortality of maple" Petritan 2007 Forestry` · Kennung: `petritan-2007-schatten-ahorn-esche-buche-sterblichkeit`
+- **Rozenbergar, Dušan; Mikac, Stjepan; Anić, Igor; Diaci, Jurij (2007):** Gap regeneration patterns in relationship to light heterogeneity in two old-growth beech–fir forest reserves in South East Europe. *Forestry* 80(4): 431–443.
+  DOI [10.1093/forestry/cpm037](<https://doi.org/10.1093/forestry/cpm037>) · ISSN 0015-752X · Fundort <https://doi.org/10.1093/forestry/cpm037>
+  Hindernis: Bezahlschranke (Oxford Academic; Kopie im Repositorium der Universität Zagreb hinter Bot-Prüfung). Wofür: Gemessene Lichtverteilung (Hemisphärenfotos) in Lücken und unter geschlossenem Dach der Buchen-Tannen-Urwälder Rajhenavski Rog und Čorkova Uvala; Lichtwerte unter Tannen-Buchen-Schirm für den Tannenkoeffizienten.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1093/forestry/cpm037.
+  Suche: `Rozenbergar Mikac Anic Diaci 2007 gap regeneration light heterogeneity beech-fir Forestry` · Kennung: `rozenbergar-2007-luecken-licht-buche-tanne-urwald`
 - **Schütz, Jean-Philippe (2001):** Der Plenterwald und weitere Formen strukturierter und gemischter Wälder. Berlin: Parey.
   ISBN 978-3-8263-3347-7 · DNB <https://d-nb.info/961384719>
   Hindernis: nur gedruckt (vergriffen, antiquarisch oder Bibliothek). Wofür: Gleichgewichtstheorie, Plentermodelle und Überführung.
   Nachweis: verifiziert – DNB https://d-nb.info/961384719.
   Suche: `"Der Plenterwald und weitere Formen strukturierter und gemischter Wälder" Schütz 2001 Parey` · Kennung: `schuetz-2001-plenterwald`
+- **Stancioiu, Petru Tudor; O'Hara, Kevin L. (2006):** Regeneration growth in different light environments of mixed species, multiaged, mountainous forests of Romania. *European Journal of Forest Research* 125(2): 151–162.
+  DOI [10.1007/s10342-005-0069-3](<https://doi.org/10.1007/s10342-005-0069-3>) · ISSN 1612-4669
+  Hindernis: Bezahlschranke (Springer, nicht frei). Wofür: Höhenzuwachs von Buche, Tanne und Fichte gegen Licht und Grundfläche im Bergmischwald; für den Vergleich Tanne/Buche im Schatten und die Frage, ob der Kern Tanne im Schatten wie Buche behandeln darf.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10342-005-0069-3.
+  Suche: `Stancioiu O'Hara 2006 "Regeneration growth in different light environments"` · Kennung: `stancioiu-2006-verjuengung-licht-karpaten`
+- **Szwagrzyk, Jerzy; Szewczyk, Janusz; Bodziarczyk, Jan (2001):** Dynamics of seedling banks in beech forest: results of a 10-year study on germination, growth and survival. *Forest Ecology and Management* 141(3): 237–250.
+  DOI [10.1016/S0378-1127(00)00332-7](<https://doi.org/10.1016/S0378-1127(00)00332-7>) · ISSN 0378-1127
+  Hindernis: Bezahlschranke (Elsevier). Wofür: Zehnjährige Verfolgung von Keimung, Wachstum und Überleben einer Buchen-Sämlingsbank (mit Tanne/Fichte) in Polen in Abhängigkeit vom Licht; für getrennte Schwellen von Etablierung und Überleben und jährliche Sterberaten im tiefen Schatten.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/s0378-1127(00)00332-7.
+  Suche: `"Dynamics of seedling banks in beech forest" Szwagrzyk 2001` · Kennung: `szwagrzyk-2001-buche-saemlingsbank-10-jahre`
 
 ### Boden, Wasser und Kohlenstoff
 
@@ -293,6 +335,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB (Katalogeintrag IDN 967890713, SRU-Abfrage).
   Anmerkung: Jahr in der bisherigen Liste offen; neueste Auflage gewählt (3., unveränd. Aufl. 2003 = textgleich mit 2. Aufl., Parey 1997, ISBN 978-3-8263-3045-2, DNB https://d-nb.info/946120803).
   Suche: `"Grundriss des Waldbaus" Burschel Huss Ulmer 2003` · Kennung: `burschel-2003-grundriss-waldbau`
+- **Collet, Catherine; Le Moguedec, Gilles (2007):** Individual seedling mortality as a function of size, growth and competition in naturally regenerated beech seedlings. *Forestry* 80(4): 359–370.
+  DOI [10.1093/forestry/cpm016](<https://doi.org/10.1093/forestry/cpm016>) · ISSN 0015-752X
+  Hindernis: Bezahlschranke (Oxford Academic; HAL-Eintrag hal-02663450 nur mit Zusammenfassung). Wofür: Logistische Sterbemodelle für Buchen-Naturverjüngung aus Größe, Zuwachs und Konkurrenz mit Parametern und Prüfung der Stabilität; die Kurzfassung ist als Steckbrief collet-2006-buche-sterblichkeit-schirm ausgewertet.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1093/forestry/cpm016.
+  Suche: `"Individual seedling mortality as a function of size, growth and competition" Collet Le Moguedec` · Kennung: `collet-2007-buche-saemlingssterblichkeit-groesse`
 - **Dittmar, O. (1990):** Untersuchungen im Buchen-Plenterwald Keula. *Forst und Holz*: 419–423.
   Hindernis: nur gedruckt (Fachzeitschrift, nur Bibliothek). Wofür: Frühe Strukturuntersuchung im Thüringer Buchenplenterwald.
   Nachweis: teilweise bestätigt – Literaturverzeichnis Hessenmöller u. a. 2018 (Crossref https://api.crossref.org/works/10.1080/02827581.2018.1453081, CIT0011).
@@ -309,6 +356,21 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (Oxford University Press, Lizenz). Wofür: Methodenkritik des wirtschaftlichen Vergleichs.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1093/forestry/75.4.473.
   Suche: `"Comparative economic investigations of even-aged and uneven-aged silvicultural systems" Hanewinkel 2002` · Kennung: `hanewinkel-2002-comparative-economic`
+- **Lieffers, Victor J.; Messier, Christian; Stadt, Kenneth J.; Gendron, France; Comeau, Philip G. (1999):** Predicting and managing light in the understory of boreal forests. *Canadian Journal of Forest Research* 29(6): 796–811.
+  DOI [10.1139/x98-165](<https://doi.org/10.1139/x98-165>) · ISSN 0045-5067 · Fundort <https://doi.org/10.1139/x98-165>
+  Hindernis: Bezahlschranke. Wofür: Übersicht zu Lichtmessverfahren und Modellen Licht ~ Grundfläche/LAI, Sättigung bei hoher Dichte und Lichtverteilung (Lichtflecken); methodische Grundlage für die Bewertung der Untergrenze.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1139/x98-165.
+  Suche: `Lieffers Messier Stadt Gendron Comeau 1999 predicting and managing light understory boreal` · Kennung: `lieffers-1999-licht-unterstand-vorhersage`
+- **Machado, José-Luis; Reich, Peter B. (1999):** Evaluation of several measures of canopy openness as predictors of photosynthetic photon flux density in deeply shaded conifer-dominated forest understory. *Canadian Journal of Forest Research* 29(9): 1438–1444.
+  DOI [10.1139/x99-102](<https://doi.org/10.1139/x99-102>) · ISSN 0045-5067 · Fundort <https://doi.org/10.1139/x99-102>
+  Hindernis: Bezahlschranke. Wofür: Prüft Hemisphärenfotos, LAI-2000 und Densiometer gegen PAR-Sensoren im tiefen Schatten (wenige Prozent Licht): Klärung, ob eine Lichtuntergrenze um 2–3 % ein Messartefakt ist.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1139/x99-102.
+  Suche: `Machado Reich 1999 canopy openness predictors PPFD deeply shaded understory` · Kennung: `machado-reich-1999-kronenoffenheit-tiefschatten`
+- **Madsen, Palle; Larsen, Jørgen Bo (1997):** Natural regeneration of beech (Fagus sylvatica L.) with respect to canopy density, soil moisture and soil carbon content. *Forest Ecology and Management* 97(2): 95–105.
+  DOI [10.1016/S0378-1127(97)00091-1](<https://doi.org/10.1016/S0378-1127(97)00091-1>) · ISSN 0378-1127 · Fundort <https://doi.org/10.1016/S0378-1127(97)00091-1>
+  Hindernis: Bezahlschranke. Wofür: Beziehung relatives Licht ~ Kronendichte/Bestandesdichte in dänischen Buchen-Schirmschlägen mit Verjüngungserfolg; zweiter Messdatensatz für Licht ~ G unter Buche.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/S0378-1127(97)00091-1.
+  Suche: `Madsen Larsen 1997 natural regeneration beech canopy density soil moisture` · Kennung: `madsen-larsen-1997-buchenverjuengung-kronendichte`
 - **Mathes (1910):** Der gemischte Buchenplenterwald auf Muschelkalk in Thüringen. *Allgemeine Forst- und Jagdzeitung*, Heft 21: 149–164.
   Hindernis: nur gedruckt (historische Zeitschrift; ggf. Digitalisat in Bibliotheken (Archive.org/BHL) prüfen). Wofür: Historische Grundlagenarbeit zum Thüringer Buchenplenterwald.
   Nachweis: teilweise bestätigt – Literaturverzeichnis Hessenmöller u. a. 2018 (Crossref https://api.crossref.org/works/10.1080/02827581.2018.1453081, CIT0027).
@@ -358,6 +420,16 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Arbeitstitel aus der bisherigen Liste. Gesucht: Crossref (Suchomel 2013 coppice biodiversity), Websuche. „Suchomel et al. 2013“ wird bei Mölder & Schmidt 2023 (NW-FVA, Nieder- und Mittelwälder) zitiert; dort Vollzitat nachschlagen. Kandidaten ohne Biodiversitätsbezug: Pyttel, Fischer, Suchomel u. a. 2013, Forest Ecology and Management 289: 18–27 (DOI 10.1016/j.foreco.2012.09.046, Stockausschlag). Steckbrief moelder-schmidt-2023-nieder-mittelwaelder-hessen vorhanden.
   Suche: `Suchomel 2013 Niederwald coppice biodiversity` · Kennung: `suchomel-2013-niederwald-artenvielfalt`
+- **Trotsiuk, Volodymyr; Hobi, Martina L.; Commarmot, Brigitte (2012):** Age structure and disturbance dynamics of the relic virgin beech forest Uholka (Ukrainian Carpathians). *Forest Ecology and Management* 265: 181–190.
+  DOI [10.1016/j.foreco.2011.10.042](<https://doi.org/10.1016/j.foreco.2011.10.042>) · ISSN 0378-1127
+  Hindernis: Bezahlschranke (Elsevier; im WSL-Repositorium keine freie Fassung gefunden). Wofür: Dauer der Unterdrückung von Buchen vor der ersten Freistellung (laut Petrovska 2022 im Mittel 65 Jahre, 21–177) und Zuwachsreaktion nach Freistellung im Buchenurwald; für Wartestellung und Freistellungsreaktion.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.foreco.2011.10.042.
+  Suche: `"Age structure and disturbance dynamics of the relic virgin beech forest Uholka"` · Kennung: `trotsiuk-2012-uholka-altersstruktur-stoerung`
+- **Wagner, Sven; Collet, Catherine; Madsen, Palle; Nakashizuka, Tohru; Nyland, Ralph D.; Sagheb-Talebi, Khosro (2010):** Beech regeneration research: From ecological to silvicultural aspects. *Forest Ecology and Management* 259(11): 2172–2182.
+  DOI [10.1016/j.foreco.2010.02.029](<https://doi.org/10.1016/j.foreco.2010.02.029>) · ISSN 0378-1127
+  Hindernis: Bezahlschranke. Wofür: Übersicht zu Samenproduktion, Ausbreitung, Keimung, Licht-, Wurzel- und Verbisswirkung auf Buchenverjüngung – Einordnung der Einflussgrößen neben Licht.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.foreco.2010.02.029.
+  Suche: `"Beech regeneration research: From ecological to silvicultural aspects" Wagner 2010` · Kennung: `wagner-2010-buchenverjuengung-uebersicht`
 - **Weber, Heinrich Wilhelm (1924):** Der Dauerwaldgedanke Möllers: Eine Erwiderung. *Forstwissenschaftliches Centralblatt* 46(1): 13–25.
   DOI [10.1007/BF02391471](<https://doi.org/10.1007/BF02391471>) · ISSN 0015-8003 · Fundort <https://doi.org/10.1007/BF02391471>
   Hindernis: Bezahlschranke (Springer, Lizenz). Wofür: Zeitgenössische Gegenposition zum Dauerwaldgedanken.
@@ -436,6 +508,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/s0166-2481(08)00008-1.
   Anmerkung: Kapitel 8. Herausgeber des Bandes (Hengl, Reuter) nicht in Crossref, daher nicht eingetragen.
   Suche: `"Land-Surface Parameters Specific to Topo-Climatology" Böhner Antonić 2009` · Kennung: `boehner-2009-topo-climatology`
+- **Coomes, David A.; Grubb, Peter J. (2000):** Impacts of root competition in forests and woodlands: a theoretical framework and review of experiments. *Ecological Monographs* 70(2): 171–207.
+  DOI [10.1890/0012-9615(2000)070\[0171:IORCIF\]2.0.CO;2](<https://doi.org/10.1890/0012-9615(2000)070[0171:IORCIF]2.0.CO;2>) · ISSN 0012-9615
+  Hindernis: Bezahlschranke. Wofür: Übersicht der Wurzelkappungsversuche: unter welchen Licht- und Standortbedingungen die Wurzelkonkurrenz des Altbestands Überleben und Wachstum der Verjüngung begrenzt; Grundlage, um Wurzelkonkurrenz im Modell vom Licht zu trennen.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1890/0012-9615(2000)070%5B0171:IORCIF%5D2.0.CO;2.
+  Anmerkung: Nur sekundär zitiert in Petriţan et al. 2011 und Ammer et al. 2008.
+  Suche: `"Impacts of root competition in forests and woodlands" Coomes Grubb 2000` · Kennung: `coomes-grubb-2000-wurzelkonkurrenz`
 - **De Reu, Jeroen; Bourgeois, Jean; Bats, Machteld; Zwertvaegher, Ann; Gelorini, Vanessa; De Smedt, Philippe; Chu, Wei; Antrop, Marc; De Maeyer, Philippe; Finke, Peter; Van Meirvenne, Marc; Verniers, Jacques; Crombé, Philippe (2013):** Application of the topographic position index to heterogeneous landscapes. *Geomorphology* 186: 39–49.
   DOI [10.1016/j.geomorph.2012.12.015](<https://doi.org/10.1016/j.geomorph.2012.12.015>) · Fundort <https://doi.org/10.1016/j.geomorph.2012.12.015>
   Hindernis: Bezahlschranke (nur über Bibliothekslizenz). Wofür: topographischer Lageindex (TPI) aus dem Geländemodell.
