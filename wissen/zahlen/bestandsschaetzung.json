@@ -1,0 +1,945 @@
+[
+  {
+    "id": "bs-losung-defaekation-reh-eberswalde",
+    "groesse": "Defäkationsrate Reh (Eberswalder Losungszählverfahren)",
+    "wert": 14,
+    "einheit": "Losungshaufen je Tier und Tag",
+    "bezugsjahr": 2015,
+    "geltung": "Ostdeutschland",
+    "quelle": "voth-meyer-2015-losungszaehlung-mv",
+    "fundstelle": "S. 98",
+    "status": "belegt",
+    "anmerkung": "Nur sekundär (dort nach Tottewitz u. a. 1996). Rotwild 19, Damwild 24, Muffel 14. Widerspricht britischen Werten (bs-losung-defaekation-reh-uk)."
+  },
+  {
+    "id": "bs-losung-defaekation-rotwild-eberswalde",
+    "groesse": "Defäkationsrate Rotwild (Eberswalder Losungszählverfahren)",
+    "wert": 19,
+    "einheit": "Losungshaufen je Tier und Tag",
+    "bezugsjahr": 2015,
+    "geltung": "Ostdeutschland",
+    "quelle": "voth-meyer-2015-losungszaehlung-mv",
+    "fundstelle": "S. 98",
+    "status": "belegt",
+    "anmerkung": "Nur sekundär, nach Tottewitz u. a. 1996."
+  },
+  {
+    "id": "bs-losung-defaekation-damwild-eberswalde",
+    "groesse": "Defäkationsrate Damwild (Eberswalder Losungszählverfahren)",
+    "wert": 24,
+    "einheit": "Losungshaufen je Tier und Tag",
+    "bezugsjahr": 2015,
+    "geltung": "Ostdeutschland",
+    "quelle": "voth-meyer-2015-losungszaehlung-mv",
+    "fundstelle": "S. 98",
+    "status": "belegt",
+    "anmerkung": "Nur sekundär, nach Tottewitz u. a. 1996."
+  },
+  {
+    "id": "bs-losung-defaekation-reh-uk",
+    "groesse": "Defäkationsrate Reh (britische Anleitung)",
+    "wert": 20,
+    "spanne": [
+      17,
+      23
+    ],
+    "einheit": "Losungshaufen je Tier und Tag",
+    "bezugsjahr": 1999,
+    "geltung": "Großbritannien",
+    "quelle": "mayle-1999-how-many-deer",
+    "fundstelle": "S. 88, Tab. A8.1",
+    "status": "belegt",
+    "anmerkung": "Rotwild 25, Damwild 21,4. Deutsche Rate (14) ergibt bei gleicher Haufenzahl rund 40 % höhere Rehdichte."
+  },
+  {
+    "id": "bs-losung-zerfall-faktor",
+    "groesse": "Spanne der errechneten Dichte allein durch unterschiedliche Zerfallszeiten der Losung (12, 95, 450 Tage)",
+    "spanne": [
+      8,
+      37.5
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 1999,
+    "geltung": "Großbritannien",
+    "quelle": "mayle-1999-how-many-deer",
+    "fundstelle": "S. 78–80",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-losung-zerfall-reh-tage",
+    "groesse": "Zerfallszeit Rehlosung (Grünland bis nasses Nadelholz)",
+    "spanne": [
+      64,
+      500
+    ],
+    "einheit": "Tage",
+    "bezugsjahr": 1999,
+    "geltung": "Großbritannien",
+    "quelle": "mayle-1999-how-many-deer",
+    "fundstelle": "S. 82, Tab. A7.2",
+    "status": "belegt",
+    "anmerkung": "Nadelholz über 500 Tage."
+  },
+  {
+    "id": "bs-losung-genauigkeit-100-haufen",
+    "groesse": "Statistische Genauigkeit der Losungszählung bei mindestens 100 gezählten Haufen",
+    "wert": 20,
+    "einheit": "± %",
+    "bezugsjahr": 1999,
+    "geltung": "Großbritannien",
+    "quelle": "mayle-1999-how-many-deer",
+    "fundstelle": "S. 47",
+    "status": "belegt",
+    "anmerkung": "±10 % ab 400 Haufen."
+  },
+  {
+    "id": "bs-losung-jahresschwankung-rotwild",
+    "groesse": "Sprung des errechneten Rotwildbestands von Winter zu Winter (Losungszählung, Beeskow bzw. Müritz)",
+    "spanne": [
+      -60,
+      62
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Brandenburg, Mecklenburg-Vorpommern",
+    "quelle": "voth-meyer-2015-losungszaehlung-mv",
+    "fundstelle": "S. 113–115",
+    "status": "belegt",
+    "anmerkung": "Witterungsbedingt; Verfahren in MV 2007 beendet; nur Nadelwald und Reihen ab 5 Jahren brauchbar."
+  },
+  {
+    "id": "bs-losung-freiwillige-findrate",
+    "groesse": "Anteil der von Freiwilligen gefundenen Losungshaufen gegenüber Fachleuten",
+    "wert": 68,
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Großbritannien",
+    "quelle": "buesching-2014-freiwillige-losungszaehlung",
+    "fundstelle": "S. 597",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-losung-kosten-ha",
+    "groesse": "Kosten Losungszählung",
+    "wert": 0.5,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2015,
+    "geltung": "Deutschland",
+    "quelle": "ehrhart-2016-wildmanagement-nationalparke",
+    "fundstelle": "S. 42–43",
+    "status": "belegt",
+    "anmerkung": "Für 10.000 ha; Bezugsjahr nicht genannt, etwa 2011–2015."
+  },
+  {
+    "id": "bs-losung-aufwand-revier-th",
+    "groesse": "Aufwand Anlage und Zählung Losungstrakte je Revier (Thüringen)",
+    "spanne": [
+      0.5,
+      1
+    ],
+    "einheit": "Personentage",
+    "bezugsjahr": 1995,
+    "geltung": "Thüringen",
+    "quelle": "tottewitz-1996-losungszaehlung-thueringen",
+    "fundstelle": "S. 116",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-losung-trakte-forstamt-th",
+    "groesse": "Ausreichende Zahl Losungstrakte je Forstamt (Raster 600 m)",
+    "spanne": [
+      140,
+      250
+    ],
+    "einheit": "Trakte",
+    "bezugsjahr": 1996,
+    "geltung": "Thüringen",
+    "quelle": "tottewitz-1996-rasterflaechennetz-losungszaehlung",
+    "fundstelle": "S. 112–113",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-losung-rotwild-dichte-th-1998",
+    "groesse": "Rotwilddichte aus landesweiter Losungszählung, Winter 1997/98",
+    "wert": 3.7,
+    "spanne": [
+      0.7,
+      10.6
+    ],
+    "einheit": "Stück je 100 ha",
+    "bezugsjahr": 1998,
+    "geltung": "Thüringen (Rotwildgebiete, rund 264.000 ha)",
+    "quelle": "tottewitz-1999-losungszaehlung-thueringen-landesweit",
+    "fundstelle": "S. 215–218, Tab. 1–3",
+    "status": "belegt",
+    "anmerkung": "Zieldichte 2,0. Damwild 1,2 je 100 ha."
+  },
+  {
+    "id": "bs-losung-rotwild-dichte-sued-th-1995",
+    "groesse": "Rotwilddichte Forstämter Ilmenau, Schmiedefeld, Schleusingen nach Absenkung (Losungszählung 1994/95)",
+    "spanne": [
+      2.9,
+      7.1
+    ],
+    "einheit": "Stück je 100 ha",
+    "bezugsjahr": 1995,
+    "geltung": "Thüringen (25.000 ha)",
+    "quelle": "tottewitz-1996-losungszaehlung-thueringen",
+    "fundstelle": "S. 120–124, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Vorher 5,3–15,7. Korrelation Schäle zu Dichte 0,8."
+  },
+  {
+    "id": "bs-genetik-kosten-probe",
+    "groesse": "Kosten Kotgenetik je analysierter Probe inkl. Feldarbeit (Rotwild)",
+    "spanne": [
+      40,
+      45
+    ],
+    "einheit": "EUR je Probe",
+    "bezugsjahr": 2016,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "ebert-2021-rotwild-kot-dna-dichte",
+    "fundstelle": "S. 11",
+    "status": "belegt",
+    "anmerkung": "75–80 % Laborkosten."
+  },
+  {
+    "id": "bs-genetik-kosten-ha",
+    "groesse": "Kosten Kotgenetik je ha",
+    "spanne": [
+      4,
+      6
+    ],
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2015,
+    "geltung": "Deutschland",
+    "quelle": "graeber-2016-dbu-methodenvergleich-huftiere",
+    "fundstelle": "S. 96",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-genetik-genotypisierungserfolg-rotwild",
+    "groesse": "Anteil erfolgreich genotypisierter Rotwild-Kotproben",
+    "spanne": [
+      67.6,
+      72.6
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2016,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "ebert-2021-rotwild-kot-dna-dichte",
+    "fundstelle": "Tab. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-genetik-rotwild-pfaelzerwald",
+    "groesse": "Rotwilddichte aus Kotgenetik, Pfälzerwald 2016",
+    "wert": 3.3,
+    "spanne": [
+      2.5,
+      4.4
+    ],
+    "einheit": "Stück je km²",
+    "bezugsjahr": 2016,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "ebert-2021-rotwild-kot-dna-dichte",
+    "fundstelle": "Tab. 1, S. 3–8",
+    "status": "belegt",
+    "anmerkung": "Hunsrück 2012: 8,5 (6,4–11,3); Soonwald 2015: 7,4 (5,4–10,2)."
+  },
+  {
+    "id": "bs-genetik-transekt-km-je-100ha",
+    "groesse": "Transektlänge Kotgenetik Rotwild",
+    "spanne": [
+      4.1,
+      8.2
+    ],
+    "einheit": "km je 100 ha",
+    "bezugsjahr": 2016,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "ebert-2021-rotwild-kot-dna-dichte",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Eigene Umrechnung aus 466–818 km je 100–115 km²."
+  },
+  {
+    "id": "bs-genetik-rotwild-hainich-2018",
+    "groesse": "Rothirschdichte aus Kotgenetik, Nationalpark Hainich 2018",
+    "wert": 3.4,
+    "einheit": "Stück je 100 ha",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Nationalpark Hainich, 7.500 ha)",
+    "quelle": "ebert-klamm-2022-kotgenotypisierung-hainich",
+    "fundstelle": "S. 19–20",
+    "status": "belegt",
+    "anmerkung": "277 Tiere, Wiederfang 46 %. Damhirsch: keine Schätzung möglich. Vertrauensbereich nicht gelesen."
+  },
+  {
+    "id": "bs-genetik-reh-hunsrueck",
+    "groesse": "Rehdichte aus Kotgenetik, Hunsrück 2014",
+    "wert": 6.5,
+    "spanne": [
+      6.2,
+      7.2
+    ],
+    "einheit": "Rehe je 100 ha",
+    "bezugsjahr": 2014,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "graeber-2016-dbu-methodenvergleich-huftiere",
+    "fundstelle": "S. 56",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-genetik-schwarzwild-strecke-anteil",
+    "groesse": "Jagdstrecke Schwarzwild in % des genetisch geschätzten Sommerbestands, Pfälzerwald",
+    "wert": 31,
+    "spanne": [
+      18,
+      48
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "ebert-2012-wildschwein-kot-dna-pfaelzerwald",
+    "fundstelle": "S. 148–149",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-genetik-schwarzwild-foerster-faktor",
+    "groesse": "Untere Grenze des genetischen Vertrauensbereichs Schwarzwild als Vielfaches der Bestandsannahme der Förster",
+    "spanne": [
+      3,
+      4
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2007,
+    "geltung": "Rheinland-Pfalz (Pfälzerwald)",
+    "quelle": "kolodziej-2012-wildschwein-genotypisierung-diss",
+    "fundstelle": "S. 35–36",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-genetik-kosten-probe-schwarzwild",
+    "groesse": "Kosten Kotgenetik Schwarzwild je Probe (Labor und Personal)",
+    "wert": 69,
+    "einheit": "EUR je Probe",
+    "bezugsjahr": 2010,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "kolodziej-2012-wildschwein-genotypisierung-diss",
+    "fundstelle": "S. 28–36",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-genetik-eichintervall",
+    "groesse": "Empfohlener Abstand für Kotgenetik zur Eichung billigerer Verfahren",
+    "spanne": [
+      5,
+      10
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2021,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "ebert-2021-rotwild-kot-dna-dichte",
+    "fundstelle": "S. 11",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-genetik-mindestflaeche-rotwild",
+    "groesse": "Mindestfläche Kotgenetik Rotwild",
+    "wert": 10000,
+    "einheit": "ha",
+    "bezugsjahr": 2015,
+    "geltung": "Deutschland",
+    "quelle": "ehrhart-2016-wildmanagement-nationalparke",
+    "fundstelle": "S. 54–55",
+    "status": "belegt",
+    "anmerkung": "Reh und Schwarzwild 3.000–5.000 ha."
+  },
+  {
+    "id": "bs-scheinwerfer-erfassung-kahlwild",
+    "groesse": "Erfassungsrate Rotwild-Kahlwild bei Scheinwerferzählung (gegen Kotgenetik)",
+    "wert": 0.6,
+    "spanne": [
+      0.55,
+      0.7
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2014,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "graeber-2016-dbu-methodenvergleich-huftiere",
+    "fundstelle": "S. 86–89",
+    "status": "belegt",
+    "anmerkung": "Jahr-zu-Jahr-Schwankung 0,1–0,2."
+  },
+  {
+    "id": "bs-scheinwerfer-erfassung-hirsche",
+    "groesse": "Erfassungsrate Rothirsche (männlich) bei Scheinwerferzählung",
+    "wert": 0.3,
+    "einheit": "Anteil",
+    "bezugsjahr": 2014,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "graeber-2016-dbu-methodenvergleich-huftiere",
+    "fundstelle": "S. 86–87",
+    "status": "belegt",
+    "anmerkung": "Eine Übersicht nennt etwa 0,4 (ehrhart-2016, S. 45–47)."
+  },
+  {
+    "id": "bs-scheinwerfer-kosten-ha",
+    "groesse": "Kosten Scheinwerferzählung Rotwild",
+    "spanne": [
+      0.5,
+      1.3
+    ],
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2015,
+    "geltung": "Deutschland",
+    "quelle": "graeber-2016-dbu-methodenvergleich-huftiere",
+    "fundstelle": "S. 91",
+    "status": "belegt",
+    "anmerkung": "Mit freiwilligen Helfern; ehrhart-2016 nennt 0,50–1,00."
+  },
+  {
+    "id": "bs-scheinwerfer-team-flaeche",
+    "groesse": "Fläche je Zählteam (4 Personen) Scheinwerferzählung",
+    "spanne": [
+      2000,
+      4000
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 2015,
+    "geltung": "Deutschland",
+    "quelle": "graeber-2016-dbu-methodenvergleich-huftiere",
+    "fundstelle": "S. 11",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-scheinwerfer-nacht-abweichung",
+    "groesse": "Ergebnis der dritten Zählnacht in % der ersten (Hunsrück 2014)",
+    "wert": 73,
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "graeber-2016-dbu-methodenvergleich-huftiere",
+    "fundstelle": "S. 39",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-waermebild-boden-kosten-ha",
+    "groesse": "Kosten nächtliche Wärmebildzählung vom Fahrzeug mit Distance Sampling",
+    "spanne": [
+      1,
+      3
+    ],
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2015,
+    "geltung": "Deutschland",
+    "quelle": "graeber-2016-dbu-methodenvergleich-huftiere",
+    "fundstelle": "S. 93",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-waermebild-boden-entdeckung-reh",
+    "groesse": "Mittlere Entdeckungswahrscheinlichkeit Reh, Wärmebild vom Fahrzeug",
+    "spanne": [
+      0.47,
+      0.71
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2015,
+    "geltung": "Deutschland",
+    "quelle": "graeber-2016-dbu-methodenvergleich-huftiere",
+    "fundstelle": "S. 35, 46, 68",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-waermebild-boden-gegen-genetik",
+    "groesse": "Rehdichte aus Wärmebild-Distance in % der Kotgenetik (Hunsrück, Bienwald)",
+    "spanne": [
+      58,
+      88
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "graeber-2016-dbu-methodenvergleich-huftiere",
+    "fundstelle": "S. 46–47, 56, 68–69",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung aus 4,4–4,6 gegen 5,2–6,6 und 5,9 gegen 10,2 Rehe je 100 ha; Jahre teils verschieden."
+  },
+  {
+    "id": "bs-befliegung-kosten-ha",
+    "groesse": "Kosten Wärmebild-Befliegung (Ultraleichtflugzeug), Stichprobe bis Vollaufnahme",
+    "spanne": [
+      1.6,
+      5
+    ],
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2015,
+    "geltung": "Deutschland",
+    "quelle": "graeber-2016-dbu-methodenvergleich-huftiere",
+    "fundstelle": "S. 95",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-befliegung-flugzeug-stundensatz",
+    "groesse": "Betriebskosten Ultraleichtflugzeug (ohne Kameratechnik)",
+    "wert": 100,
+    "einheit": "EUR je Flugstunde",
+    "bezugsjahr": 2010,
+    "geltung": "Deutschland",
+    "quelle": "franke-2012-ir-vis-befliegung-huftiere",
+    "fundstelle": "S. 286",
+    "status": "belegt",
+    "anmerkung": "Hubschrauber rund 1.000 €/h."
+  },
+  {
+    "id": "bs-befliegung-erfassung-rotwild-roh",
+    "groesse": "Rohe Erfassung Rotwild durch Befliegung gegen Kotgenetik",
+    "wert": 0.6,
+    "einheit": "Anteil",
+    "bezugsjahr": 2015,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "graeber-2016-dbu-methodenvergleich-huftiere",
+    "fundstelle": "S. 89",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-befliegung-cv-hainich-2009",
+    "groesse": "Variationskoeffizient dreier Befliegungen Nationalpark Hainich, März 2009",
+    "wert": 52,
+    "einheit": "%",
+    "bezugsjahr": 2009,
+    "geltung": "Thüringen (Nationalpark Hainich)",
+    "quelle": "franke-2012-ir-vis-befliegung-huftiere",
+    "fundstelle": "Tab. 2, S. 290",
+    "status": "belegt",
+    "anmerkung": "Kellerwald 10 %. Anbieter nennt heute ±5–10 % (franke-2025-befliegung-burgwald-kellerwald)."
+  },
+  {
+    "id": "bs-befliegung-entdeckung-junge-fichte",
+    "groesse": "Entdeckungsrate Testhund unter junger Fichte bei Wärmebild-Befliegung",
+    "wert": 0,
+    "einheit": "%",
+    "bezugsjahr": 2012,
+    "geltung": "Deutschland",
+    "quelle": "franke-2012-ir-vis-befliegung-huftiere",
+    "fundstelle": "S. 292, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Offenland 100 %, Altbuche ohne Laub 88–94 %, Altfichte 50–63 %."
+  },
+  {
+    "id": "bs-drohne-kosten-ha",
+    "groesse": "Kosten Wärmebilddrohne, Vollerfassung",
+    "spanne": [
+      3.2,
+      4.3
+    ],
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "troeger-hohmann-2021-drohne-waermebild",
+    "fundstelle": "Tab. 5, S. 41",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-drohne-flaechenleistung",
+    "groesse": "Flächenleistung Wärmebilddrohne nachts",
+    "wert": 77,
+    "einheit": "ha je Flugstunde",
+    "bezugsjahr": 2021,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "troeger-hohmann-2021-drohne-waermebild",
+    "fundstelle": "S. 22–24",
+    "status": "belegt",
+    "anmerkung": "Bis etwa 500 ha je Nacht."
+  },
+  {
+    "id": "bs-drohne-entdeckung-dichter-kronenschluss",
+    "groesse": "Entdeckungsrate versteckter Ziele bei 76–100 % Überschirmung (Drohne, Wärmebild, nachts)",
+    "wert": 74,
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "troeger-hohmann-2021-drohne-waermebild",
+    "fundstelle": "S. 19, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Pauschal 88 %."
+  },
+  {
+    "id": "bs-zaehltreiben-spanne-rotwild-2je100ha",
+    "groesse": "Spannweite des Zähltreibenergebnisses in % des wahren Bestands bei 2 Rotwild je 100 ha (Simulation)",
+    "spanne": [
+      19,
+      203
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2011,
+    "geltung": "Polen (Simulation)",
+    "quelle": "borkowski-2011-zaehltreiben-simulation",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Reh 42–169 %; bei 22 Tieren je 100 ha Rotwild 72–132 %, Reh 81–118 %."
+  },
+  {
+    "id": "bs-zaehltreiben-stunden-je-ha",
+    "groesse": "Arbeitsaufwand Zähltreiben Reh (inkl. Vorbereitung)",
+    "wert": 6.8,
+    "einheit": "Arbeitsstunden je ha",
+    "bezugsjahr": 2019,
+    "geltung": "Italien (Apennin)",
+    "quelle": "marcon-2019-reh-zaehlmethoden-vergleich",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "3.564 h für 523,8 ha, 70–90 Personen; Variationskoeffizient 58 %. Eigene Division."
+  },
+  {
+    "id": "bs-schneefaehrte-faktor-rotwild",
+    "groesse": "Unterschätzung durch Fährtenzählung gegen Zähltreiben, Rotwild (Białowieża)",
+    "wert": 2.6,
+    "spanne": [
+      1.73,
+      3.0
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 1993,
+    "geltung": "Polen (Białowieża)",
+    "quelle": "jedrzejewska-1997-bialowieza-huftiere-dichte",
+    "fundstelle": "S. 443",
+    "status": "belegt",
+    "anmerkung": "Reh 2,9 (2,2–3,5; 1968: 8), Schwarzwild 1,7 (1,1–2,2)."
+  },
+  {
+    "id": "bs-schneefaehrte-faktor-reh",
+    "groesse": "Unterschätzung durch Fährtenzählung gegen Zähltreiben, Reh (Białowieża)",
+    "wert": 2.9,
+    "spanne": [
+      2.23,
+      3.5
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 1993,
+    "geltung": "Polen (Białowieża)",
+    "quelle": "jedrzejewska-1997-bialowieza-huftiere-dichte",
+    "fundstelle": "S. 445",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-schneefaehrte-faktor-schwarzwild",
+    "groesse": "Unterschätzung durch Fährtenzählung gegen Zähltreiben, Schwarzwild (Białowieża)",
+    "wert": 1.7,
+    "spanne": [
+      1.11,
+      2.24
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 1993,
+    "geltung": "Polen (Białowieża)",
+    "quelle": "jedrzejewska-1997-bialowieza-huftiere-dichte",
+    "fundstelle": "S. 447",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-kilometerindex-reh-schwelle",
+    "groesse": "Rehdichte, unter der der Kilometerindex kaum noch reagiert",
+    "wert": 12,
+    "einheit": "Rehe je 100 ha",
+    "bezugsjahr": 1991,
+    "geltung": "Frankreich",
+    "quelle": "vincent-1991-reh-kilometerindex",
+    "fundstelle": "S. 324–325",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-dunkelziffer-rotwildzaehlung-ch",
+    "groesse": "Dunkelziffer der Rotwildzählung (Schweizer Planungshilfe)",
+    "spanne": [
+      20,
+      50
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2022,
+    "geltung": "Schweiz",
+    "quelle": "jfk-2022-jagdplanung-rothirsch-schweiz",
+    "fundstelle": "S. 3–4",
+    "status": "belegt",
+    "anmerkung": "Mindestens 20 %, kantonal verschieden."
+  },
+  {
+    "id": "bs-zaehlung-gegen-schaetzung-gr-2026",
+    "groesse": "Gezählter Rotwildbestand in % des geschätzten, Graubünden 2026",
+    "wert": 64,
+    "einheit": "%",
+    "bezugsjahr": 2026,
+    "geltung": "Schweiz (Graubünden)",
+    "quelle": "ajf-gr-2026-jagdplanung-rothirsch",
+    "fundstelle": "S. 1–2",
+    "status": "belegt",
+    "anmerkung": "8.597 gezählt, 13.485 geschätzt; eigene Rechnung."
+  },
+  {
+    "id": "bs-ansitz-mindestbeobachtungen",
+    "groesse": "Mindestzahl Beobachtungen für Zuwachs und Geschlechterverhältnis aus Ansitzbögen",
+    "wert": 100,
+    "einheit": "Beobachtungen",
+    "bezugsjahr": 2022,
+    "geltung": "Nordrhein-Westfalen",
+    "quelle": "petrak-2022-beobachtungen-im-revier",
+    "fundstelle": "S. 27–28",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-kohorte-verzug-jahre",
+    "groesse": "Zeitverzug, ab dem die Kohortenanalyse Rotwild den Zählungen verlässlich folgt",
+    "wert": 7,
+    "einheit": "Jahre",
+    "bezugsjahr": 2019,
+    "geltung": "Italien (Alpen)",
+    "quelle": "donini-2021-rotwild-kohortenanalyse",
+    "fundstelle": "S. 677–678",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-kohorte-praettigau-faktor",
+    "groesse": "Kohortenbestand Rotwild als Vielfaches der Zählung, Prättigau 2021",
+    "wert": 1.56,
+    "einheit": "Faktor",
+    "bezugsjahr": 2021,
+    "geltung": "Schweiz (Graubünden)",
+    "quelle": "jfk-2022-jagdplanung-rothirsch-schweiz",
+    "fundstelle": "Anhang 1, S. 10",
+    "status": "belegt",
+    "anmerkung": "600 gegen 385; eigene Rechnung."
+  },
+  {
+    "id": "bs-kohorte-mindestflaeche",
+    "groesse": "Empfohlene Mindestfläche für Streckenrückrechnung",
+    "wert": 10000,
+    "einheit": "ha",
+    "bezugsjahr": 2015,
+    "geltung": "Deutschland",
+    "quelle": "ehrhart-2016-wildmanagement-nationalparke",
+    "fundstelle": "S. 42",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-koerperweiser-mindestzahl",
+    "groesse": "Mindestzahl gewogener Jungtiere je Einheit für körperliche Weiser",
+    "wert": 30,
+    "einheit": "Tiere",
+    "bezugsjahr": 2015,
+    "geltung": "Frankreich",
+    "quelle": "chevrier-2015-ice-fiches-techniques",
+    "fundstelle": "S. 39–41",
+    "status": "belegt",
+    "anmerkung": "Unter 10 keine Auslegung; Auslegung über mindestens 4–5 Jahre."
+  },
+  {
+    "id": "bs-koerperweiser-aufwand",
+    "groesse": "Aufwand Erhebung körperlicher Weiser",
+    "wert": 1,
+    "einheit": "Personentage je 30 Tiere",
+    "bezugsjahr": 2015,
+    "geltung": "Frankreich",
+    "quelle": "chevrier-2015-ice-fiches-techniques",
+    "fundstelle": "S. 53–54",
+    "status": "belegt",
+    "anmerkung": "Gerät 70–270 €."
+  },
+  {
+    "id": "bs-kaloe-unterschaetzung-faktor",
+    "groesse": "Totalabschuss Reh Kalø: erlegt als Vielfaches der Vorabschätzung",
+    "wert": 3,
+    "einheit": "Faktor",
+    "bezugsjahr": 1950,
+    "geltung": "Dänemark (Kalø)",
+    "quelle": "andersen-1953-reh-kaloe-totalabschuss",
+    "fundstelle": "S. 133",
+    "status": "belegt",
+    "anmerkung": "213 erlegt gegen etwa 70 geschätzt."
+  },
+  {
+    "id": "bs-spiel-formblatt-erfassungsfaktor",
+    "groesse": "Spielannahme: Formblattschätzung des Revierinhabers in % des wahren Bestands",
+    "wert": 0.5,
+    "spanne": [
+      0.33,
+      0.8
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2026,
+    "geltung": "Spiel",
+    "quelle": "andersen-1953-reh-kaloe-totalabschuss",
+    "fundstelle": "S. 133 (Anker), dazu kolodziej-2012 und ajf-gr-2026",
+    "status": "schaetzung",
+    "anmerkung": "Spielannahme aus Kalø (≈0,33), Graubünden-Zählung (≈0,64) und Schwarzwild (≤0,33)."
+  },
+  {
+    "id": "bs-wg-foerderung-by",
+    "groesse": "Förderpauschale Weiserfläche Bayern",
+    "wert": 600,
+    "einheit": "EUR je Weiserfläche",
+    "bezugsjahr": 2022,
+    "geltung": "Bayern",
+    "quelle": "stmelf-2022-merkblatt-foerderung-weiserflaechen",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "Höchstens 2.500 € im Jahr; 5 Jahre Bindung; keine Pflanzung/Pflege."
+  },
+  {
+    "id": "bs-wg-bau-personenstunden",
+    "groesse": "Bauaufwand Weisergatter (3–4 Personen, halber Tag)",
+    "spanne": [
+      6,
+      8
+    ],
+    "einheit": "Personenstunden",
+    "bezugsjahr": 2016,
+    "geltung": "Sachsen",
+    "quelle": "ullrich-martens-2016-weiserflaechen-sachsen",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "Eigene Umrechnung."
+  },
+  {
+    "id": "bs-wg-aufnahme-minuten",
+    "groesse": "Aufnahmezeit je Vergleichsflächenpaar ohne Weg (Kurzvariante bis Vollerhebung)",
+    "spanne": [
+      45,
+      70
+    ],
+    "einheit": "Minuten",
+    "bezugsjahr": 2014,
+    "geltung": "Österreich",
+    "quelle": "reimoser-2014-wem-methodenvergleich",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Meist 2 Personen."
+  },
+  {
+    "id": "bs-wg-dichte-bayern",
+    "groesse": "Empfohlene Dichte Weisergatter in größeren Revieren (Bayern)",
+    "spanne": [
+      100,
+      250
+    ],
+    "einheit": "ha Wald je Paar",
+    "bezugsjahr": 2013,
+    "geltung": "Bayern",
+    "quelle": "lwf-2013-merkblatt-25-weiserflaechen",
+    "fundstelle": "S. 2",
+    "status": "belegt",
+    "anmerkung": "Mindestens 1 je Revier; BW 5–10 je Revier; Vorarlberg 1 je 50 ha."
+  },
+  {
+    "id": "bs-wg-mindestpaare-statistik",
+    "groesse": "Mindestzahl Vergleichsflächenpaare je Aussageeinheit für statistische Aussage",
+    "wert": 30,
+    "einheit": "Paare",
+    "bezugsjahr": 2014,
+    "geltung": "Österreich",
+    "quelle": "reimoser-2014-wem-methodenvergleich",
+    "fundstelle": "Tab. 2, S. 25",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-wg-intakt-niederoesterreich",
+    "groesse": "Anteil intakter Kontrollzaunpaare nach rund 10 Jahren (Niederösterreich)",
+    "wert": 90,
+    "einheit": "%",
+    "bezugsjahr": 2003,
+    "geltung": "Niederösterreich",
+    "quelle": "reimoser-2007-kontrollzaeune-niederoesterreich",
+    "fundstelle": "S. 8",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-wg-intakt-duerrenstein",
+    "groesse": "Anteil intakter Kontrollzaunpaare nach 9 Jahren (Gebirge, Dürrenstein)",
+    "wert": 52,
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "Niederösterreich (Gebirge)",
+    "quelle": "reimoser-2015-duerrenstein-kontrollzaeune",
+    "fundstelle": "S. 79–80",
+    "status": "belegt",
+    "anmerkung": "15 von 29; Schneedruck 2005/06."
+  },
+  {
+    "id": "bs-wg-biomasse-aussen-anteil",
+    "groesse": "Biomassezuwachs ungezäunt in % von gezäunt (BioWild, 248 Paare)",
+    "spanne": [
+      22.0,
+      33.6
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland (BW, NRW, SL, ST, TH)",
+    "quelle": "goltz-2022-biowild-schlussbericht",
+    "fundstelle": "S. 25",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-vi-stichprobe-5pp",
+    "groesse": "Pflanzenzahl, um eine Änderung des Verbissprozents um 5 Prozentpunkte zu erkennen",
+    "spanne": [
+      882,
+      1000
+    ],
+    "einheit": "Pflanzen",
+    "bezugsjahr": 2021,
+    "geltung": "Bayern (Nationalpark Bayerischer Wald, Vogelbeere)",
+    "quelle": "boedeker-2021-verbiss-stichprobenumfang",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-vi-stichprobe-8pp",
+    "groesse": "Pflanzenzahl für ±8 Prozentpunkte",
+    "spanne": [
+      382,
+      399
+    ],
+    "einheit": "Pflanzen",
+    "bezugsjahr": 2021,
+    "geltung": "Bayern (Nationalpark Bayerischer Wald, Vogelbeere)",
+    "quelle": "boedeker-2021-verbiss-stichprobenumfang",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-vi-stichprobe-15pp",
+    "groesse": "Pflanzenzahl für ±15 Prozentpunkte",
+    "wert": 190,
+    "einheit": "Pflanzen",
+    "bezugsjahr": 2021,
+    "geltung": "Bayern (Nationalpark Bayerischer Wald, Vogelbeere)",
+    "quelle": "boedeker-2021-verbiss-stichprobenumfang",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt"
+  },
+  {
+    "id": "bs-vi-trakt-gegen-inventur",
+    "groesse": "Leittriebverbiss im gutachterlichen Trakt gegen Rasterinventur (Schliersee 2022)",
+    "wert": 14,
+    "einheit": "%",
+    "bezugsjahr": 2022,
+    "geltung": "Bayern",
+    "quelle": "baier-beck-2007-traktverfahren-baysf",
+    "fundstelle": "Ergänzung (BaySF-Übersicht Traktergebnisse Schliersee, Stand 06/2024, S. 1–2)",
+    "status": "belegt",
+    "anmerkung": "Inventur 20 %."
+  },
+  {
+    "id": "bs-vi-pflanzen-je-flaeche-by",
+    "groesse": "Pflanzen je Verjüngungsfläche im bayerischen Gutachten (5 Punkte × 15)",
+    "wert": 75,
+    "einheit": "Pflanzen",
+    "bezugsjahr": 2024,
+    "geltung": "Bayern",
+    "quelle": "stmelf-2024-anweisung-forstliches-gutachten",
+    "fundstelle": "PDF-S. 4–8",
+    "status": "belegt",
+    "anmerkung": "30–40 Flächen je Hegegemeinschaft."
+  }
+]

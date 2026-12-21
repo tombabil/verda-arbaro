@@ -2,16 +2,16 @@
 titel: Wildtiermonitoring in Thüringen (WILD, Krankheits- und Schalenwildmonitoring)
 thema: wild-jagd
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringen
-quellen: [djv-2025-wild-bericht-2023, uni-goettingen-2026-schalenwildmonitoring-thueringer-wald, tmsgaf-2026-asp-informationen, tlt-2023-drs-7-7567-fuchsbandwurm, djv-2026-wildunfallstatistik]
+quellen: [tottewitz-1999-losungszaehlung-thueringen-landesweit, ebert-klamm-2022-kotgenotypisierung-hainich, franke-2012-ir-vis-befliegung-huftiere, thjgavo-2026, djv-2025-wild-bericht-2023, uni-goettingen-2026-schalenwildmonitoring-thueringer-wald, tmsgaf-2026-asp-informationen, tlt-2023-drs-7-7567-fuchsbandwurm, djv-2026-wildunfallstatistik]
 ---
 
 # Wildtiermonitoring in Thüringen
 
 ## Kurzfassung
 
-In Thüringen gibt es kein landeseigenes, flächendeckendes Zählprogramm für Wildtiere. Bestandswissen entsteht aus vier Quellen. Erstens WILD, das bundesweite Monitoring der Jägerschaft: Revierinhaber schätzen alle zwei Jahre ein, welche Arten vorkommen; dazu kommen Zählungen des Feldhasen in Referenzgebieten. Thüringen war 2023 mit 1.251 Jagdbezirken und 44 % der Jagdfläche beteiligt [djv-2025-wild-bericht-2023, S. 6]. Zweitens Jagd- und Fallwildstrecken. Drittens das Seuchenmonitoring an Fallwild und erlegten Tieren am Landesamt für Verbraucherschutz [tmsgaf-2026-asp-informationen; tlt-2023-drs-7-7567-fuchsbandwurm]. Viertens Einzelprojekte, etwa das Fotofallen-Monitoring von Reh- und Rotwild im Thüringer Wald, das die Luchsansiedlung begleitet [uni-goettingen-2026-schalenwildmonitoring-thueringer-wald].
+In Thüringen gibt es kein landeseigenes, flächendeckendes Zählprogramm für Wildtiere. Bestandswissen entsteht aus vier Quellen. Erstens WILD, das bundesweite Monitoring der Jägerschaft: Revierinhaber schätzen alle zwei Jahre ein, welche Arten vorkommen; dazu kommen Zählungen des Feldhasen in Referenzgebieten. Thüringen war 2023 mit 1.251 Jagdbezirken und 44 % der Jagdfläche beteiligt [djv-2025-wild-bericht-2023, S. 6]. Zweitens Jagd- und Fallwildstrecken. Drittens das Seuchenmonitoring an Fallwild und erlegten Tieren am Landesamt für Verbraucherschutz [tmsgaf-2026-asp-informationen; tlt-2023-drs-7-7567-fuchsbandwurm]. Viertens Einzelprojekte, etwa die Kotgenetik-Schätzung im Nationalpark Hainich 2018 (rund 3,4 Rothirsche je 100 ha) [ebert-klamm-2022-kotgenotypisierung-hainich, S. 19–20] oder das Fotofallen-Monitoring von Reh- und Rotwild im Thüringer Wald, das die Luchsansiedlung begleitet [uni-goettingen-2026-schalenwildmonitoring-thueringer-wald].
 
 ## Grundlagen
 
@@ -23,6 +23,10 @@ In Thüringen gibt es kein landeseigenes, flächendeckendes Zählprogramm für W
 In Thüringen liefern der Landesjagdverband und das zuständige Ministerium die Daten zu („Wildtiererfassung Thüringen“) [djv-2025-wild-bericht-2023, Datenquellen].
 
 **Schalenwild.** Für Reh-, Rot-, Dam- und Muffelwild schätzen Behörden und Jäger den Frühjahrsbestand im Rahmen der Abschussplanung (siehe `abschussplanung-thueringen.md` und `wildzuwachs-und-strecken.md`). Ein Fotofallen-Monitoring der Universität Göttingen erfasst im Thüringer Wald Dichte und Aktivität von Reh- und Rotwild vor, während und nach der Luchsansiedlung. Ergebnisse liegen auf der Projektseite nicht vor [uni-goettingen-2026-schalenwildmonitoring-thueringer-wald]. Zu Wolf und Luchs siehe die eigenen Einträge.
+
+**Frühere landesweite Losungszählung (Ergänzung 21.12.2026).** Von 1996 an war in allen Thüringer Rot- und Damwildgebieten eine Losungszählung gesetzlich vorgeschrieben; Revierleiter zählten im 600-m-Raster, die Landesanstalt in Gotha wertete aus. Im Winter 1997/98 ergab sie 3,7 Stück Rotwild je 100 ha (0,7–10,6) und 1,2 Stück Damwild [tottewitz-1999-losungszaehlung-thueringen-landesweit, S. 215–218]. Ob das Verfahren nach 1998 weiterlief, ist offen. Die Aussage der Kurzfassung, es gebe kein landeseigenes Zählprogramm, gilt deshalb nur für die Gegenwart, soweit die Quellen reichen. Ein Befliegungstest mit Wärmebild im Hainich (März 2009) schwankte zwischen drei Flügen stark (Variationskoeffizient 52 %) [franke-2012-ir-vis-befliegung-huftiere, Tab. 2].
+
+**Verfahren des Revierinhabers.** Welche Verfahren es gibt, wie genau und teuer sie sind und was Thüringen amtlich verlangt (Einschätzung des Frühjahrsbestands nach § 17 ThJGAVO [thjgavo-2026, § 17]), steht in `bestandsschaetzung-verfahren.md`; die Messung der Wildwirkung (Weisergatter, Verbissaufnahme) in `weisergatter-und-verbissaufnahme.md`. Wildkameras behandelt ein eigener Eintrag.
 
 **Krankheitsmonitoring.** Das passive ASP-Monitoring untersucht Fallwild, Unfallwild und krank erlegte Wildschweine. Das aktive Monitoring nimmt Blutproben erlegter Wildschweine, mit Schwerpunkt entlang der A4, A9 und A38 [tmsgaf-2026-asp-informationen, Schutzmaßnahmen Abschnitte 1, 3]. Nach der Tollwutverordnung eingesandte Füchse, Marderhunde und Waschbären werden zusätzlich auf den Fuchsbandwurm untersucht [tlt-2023-drs-7-7567-fuchsbandwurm, Antwort 1].
 
@@ -52,10 +56,10 @@ Kennzahlen: `../zahlen/wildarten-thueringen.json`, Kennungen `wa-monitoring-*`.
 ## Bedeutung für die Simulation
 
 - Bestände sollten im Spiel **nicht exakt bekannt** sein. Der Spieler erhält Schätzungen mit Unsicherheit: aus der Strecke, aus Fallwild und optional aus einem gekauften Monitoring wie Fotofallen.
-- Eine Monitoring-Maßnahme mit Kosten (Fotofallen, Scheinwerferzählung) könnte die Unsicherheit verringern; Kosten und Genauigkeit wären Spielannahmen.
+- Monitoring-Maßnahmen mit Kosten verringern die Unsicherheit. Belegte Kosten, Zeitbedarf und Fehlerspannen je Verfahren und ein Vorschlag für die Messinstrumente stehen in `bestandsschaetzung-verfahren.md` und `weisergatter-und-verbissaufnahme.md` (Kennzahlen `bs-*`).
 
 ## Offene Fragen
 
 - Thüringer Ergebnisse der Flächendeckenden Erfassung nach Arten, über das WILD-Portal (nicht ausgewertet).
 - Ergebnisse des Schalenwild-Fotofallenmonitorings im Thüringer Wald.
-- Gibt es ein landeseigenes Wildtiermonitoring Thüringens außerhalb von WILD?
+- Gibt es heute ein landeseigenes Wildtiermonitoring Thüringens außerhalb von WILD? Belegt ist nur die Losungszählung ab 1996; ihr Ende ist offen.

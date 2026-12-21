@@ -30,3 +30,14 @@ Projektbericht einer Versuchsanstalt (Stand 21. Juli 2023, 208 Seiten) zum Rotwi
 ## Grenzen
 
 Nur ein Rotwildgebiet in Baden-Württemberg. Der Dichteindex ist ausdrücklich keine Zahl je 100 ha. Keine Angaben zu Fäule, Fäulefortschritt oder Wertverlust. Abweichung zwischen Tab. 19 und Fließtext bei den Werten für 2019.
+
+## Ergänzung 21.12.2026 (Bestandsschätzung)
+
+Kapitel zur Frischkot-Genotypisierung nachgelesen (S. 95–104):
+
+- Vier Teilgebiete von je etwa 8.000–13.000 ha, je vier Sammeltage im Frühjahr nach der Schneeschmelze; analysiert wurden je 1.000 Proben (2014, 2016, 2019) bzw. 1.500 (2018), jeweils eine gleichmäßig verteilte Auswahl der frischesten (S. 95–96, 99).
+- Nach 2014 wurde das Sammeldesign geändert: Statt fester West-Ost-Transekte suchte jede Person einen Quadratkilometer acht Stunden lang frei ab; so kam man mit etwa einem Drittel weniger Personal auf mehr Funde (S. 97–98).
+- Erfolgreich genotypisierte Proben und geschätzter Bestand (SECR): 2014 727 / 456, 2016 621 / 628, 2018 857 / 435, 2019 446 / 418 Tiere (S. 99, Tab. 10). Dichten 4,90, 7,51, 2,86 und 4,27 Rotwild je 100 ha (S. 99, Tab. 11).
+- Weibchenanteil der genetisch erfassten Tiere 41 %, 47 %, 49 % und 56 % je Teilgebiet (S. 99–100, Tab. 10). Der in der Zusammenfassung genannte Wert von etwa 70 % ist also kein Ergebnis der Genetik.
+- Der Erfolg der Probenahme hing vom Wetter ab; das beeinflusst die Genauigkeit, nicht die Richtigkeit (S. 100).
+- Eine flächige genetische Untersuchung des ganzen Gebiets war wegen der hohen Kosten nicht machbar; für die Hochrechnung auf rund 117.400 ha wurden Fotofallen-Verhältnisse genutzt, das ergab etwa 3.350 Tiere bzw. 2,8 je 100 ha (S. 102–104; Kostenaussage S. 102).
