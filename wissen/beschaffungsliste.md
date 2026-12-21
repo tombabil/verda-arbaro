@@ -19,45 +19,45 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 651**, davon 198 mit Vorrang; 252 mit DOI, 72 mit ISBN, 97 mit freier Fassung.
+**Werke gesamt: 690**, davon 220 mit Vorrang; 280 mit DOI, 76 mit ISBN, 98 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
 | Waldbau, Dauerwald und Plenterwald | 35 | 8 |
 | Wachstum, Ertrag, Standort und Relief | 23 | 1 |
-| Boden, Wasser und Kohlenstoff | 33 | 11 |
+| Boden, Wasser und Kohlenstoff | 34 | 11 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 37 | 12 |
-| Wild, Jagd, Verbiss und Schäle | 179 | 66 |
-| Wolf, Luchs, Muffelwild und weitere Wildarten | 72 | 25 |
-| Vögel, Klanglandschaft und akustisches Monitoring | 21 | 3 |
+| Wild, Jagd, Verbiss und Schäle | 195 | 77 |
+| Wolf, Luchs, Muffelwild und weitere Wildarten | 85 | 34 |
+| Vögel, Klanglandschaft und akustisches Monitoring | 22 | 3 |
 | Arten, Totholz, Naturschutz und Rewilding | 118 | 40 |
-| Recht, Betrieb, Ökonomie und Holzernte | 77 | 10 |
+| Recht, Betrieb, Ökonomie und Holzernte | 85 | 12 |
 | Amtliche Dokumente, Daten und Landesrecht | 56 | 22 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 340 |
-| teilweise bestätigt | 226 |
+| verifiziert | 373 |
+| teilweise bestätigt | 232 |
 | unbestätigt | 85 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 185 |
-| nur gedruckt | 123 |
-| frei, von Hand abrufbar | 190 |
-| nicht veröffentlicht | 42 |
-| Zugang ungeklärt | 111 |
+| Bezahlschranke | 202 |
+| nur gedruckt | 127 |
+| frei, von Hand abrufbar | 204 |
+| nicht veröffentlicht | 43 |
+| Zugang ungeklärt | 114 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 99 |
-| bericht | 67 |
-| buch | 73 |
+| amtlich | 100 |
+| bericht | 70 |
+| buch | 76 |
 | buchkapitel | 20 |
 | datensatz | 13 |
 | dissertation | 17 |
 | sonstiges | 42 |
-| zeitschriftenartikel | 320 |
+| zeitschriftenartikel | 352 |
 
 ## Legende
 
@@ -271,6 +271,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10344-005-0018-y.
   Anmerkung: Online erschienen Dezember 2005, Heft 2006.
   Suche: `"Does culling reduce fox" Baker Harris 2006 European Journal of Wildlife Research commercial forests Wales` · Kennung: `baker-harris-2006-fuchsbejagung-wales`
+- **Bastianelli, Matteo Luca; von Hoermann, Christian; Kirchner, Katrin; Signer, Johannes; Dupke, Claudia; Henrich, Maik; Wielgus, Elodie; Fiderer, Christian; Belotti, Elisa; Bufka, Luděk; Ciuti, Simone; Dormann, Carsten F.; Kuemmerle, Tobias; Storch, Ilse; Grilo, Clara; Heurich, Marco (2024):** Risk response towards roads is consistent across multiple species in a temperate forest ecosystem. *Oikos* 2024(7): e10433.
+  DOI [10.1111/oik.10433](<https://doi.org/10.1111/oik.10433>) · Fundort <https://doi.org/10.1111/oik.10433>
+  Hindernis: frei, von Hand abrufbar (Laut Crossref unter CC BY 3.0 frei; das Verlags-PDF verweigert den automatischen Abruf (HTTP 403); nicht in Europe PMC.). Wofür: GPS-Daten von Rotwild, Reh, Schwarzwild und Luchs im Böhmerwald: Meidung von Straßen, Querungszeiten in der Dämmerung, Unterschiede nach Verkehrsaufkommen. Nötig für Querungsraten und Straßenwirkung im Wildmodul (Thema Barrieren), für die keine Rotwild-Zahl vorliegt.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/oik.10433 (Titel, Autoren, Artikelnummer, Lizenz).
+  Suche: `"Risk response towards roads is consistent across multiple species" Bastianelli Oikos 2024` · Kennung: `bastianelli-2024-strassen-risiko-huftiere`
 - **Bieber, Claudia; Ruf, Thomas (2005):** Population dynamics in wild boar Sus scrofa: ecology, elasticity of growth rate and implications for the management of pulsed resource consumers. *Journal of Applied Ecology* 42(6): 1203–1213.
   DOI [10.1111/j.1365-2664.2005.01094.x](<https://doi.org/10.1111/j.1365-2664.2005.01094.x>) · freie Fassung <https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1365-2664.2005.01094.x>
   Hindernis: frei, von Hand abrufbar (Verlagsfassung frei (bronze), automatischer Abruf lieferte Cloudflare-Prüfseite). Wofür: Lebenstafeln (Überleben, Reproduktion) für schlechte/mittlere/gute Bedingungen; Matrixmodell des Wildmoduls; Empfehlung gegen Zufütterung.
@@ -334,6 +339,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke. Wofür: Variationskoeffizienten und Kosten verschiedener Rotwild-Zählmethoden (Zählungen vom Boden und aus der Luft) in Schottland; Vergleichswerte für Präzision und Kosten je Hektar.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1365-2907.2006.00091.x; OpenAlex meldet keinen freien Zugang.
   Suche: `"Estimating red deer Cervus elaphus populations" Daniels 2006 Mammal Review cost-effectiveness` · Kennung: `daniels-2006-rotwild-zaehlmethoden-kosten`
+- **de Boer, Hanneke Y.; van Breukelen, Leo; Hootsmans, Michiel J. M.; van Wieren, Sipke E. (2004):** Flight distance in roe deer Capreolus capreolus and fallow deer Dama dama as related to hunting and other factors. *Wildlife Biology* 10(1): 35-41.
+  DOI [10.2981/wlb.2004.007](<https://doi.org/10.2981/wlb.2004.007>) · ISSN 1903-220X · Fundort <https://doi.org/10.2981/wlb.2004.007>
+  Hindernis: frei, von Hand abrufbar (Laut Verlag frei zugänglich, die Seite war aber nur hinter einer Browser-Prüfung erreichbar.). Wofür: Gemessene Fluchtdistanzen des Rehs gegenüber Fußgängern in vier niederländischen Gebieten nach Jagdregime, Deckung und Wind – für die Fluchtschwelle im Störmodell (Fußgänger).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2981/wlb.2004.007.
+  Suche: `"Flight distance in roe deer" de Boer 2004 Wildlife Biology` · Kennung: `deboer-2004-reh-damwild-fluchtdistanz`
 - **Degenhardt, A.; Blaško, L.; Dobiáš, K.; Stähr, F. (2011):** Der Einfluss des Wildes auf die Entwicklung der Naturverjüngung im Landeswald Brandenburgs – Ergebnisse aus dem Kontrollzaunverfahren. *Archiv für Forstwesen und Landschaftsökologie* 45: 73–81.
   Hindernis: nur gedruckt (kein freier Volltext gefunden; Zeitschrift nicht in Crossref; Bibliothek oder Fernleihe). Wofür: Einzige gefundene ostdeutsche Auswertung eines landesweiten Kontrollzaunverfahrens (Kiefern- und Mischwald, Brandenburg): Anzahl der Zäune, Effektgrößen, Ausfälle – nächster Vergleich für Thüringer Flachlandreviere.
   Nachweis: teilweise bestätigt – Literaturangabe [2] in Meyer & Richter 2013, AFZ-DerWald 3/2013, https://www.nw-fva.de/fileadmin/nwfva/publikationen/pdf/meyer_2013_einfluss_des.pdf.
@@ -436,6 +446,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Band und Seiten nicht geprüft; Titel nach OpenAlex-Treffer.
   Suche: `Jerina Dajčman Adamič 2008 lupljenje smreke krmišča Pohorje Zbornik gozdarstva in lesarstva` · Kennung: `jerina-2008-schaele-fuetterungsplaetze-pohorje`
+- **Keuling, Oliver; Stier, Norman; Roth, Mechthild (2009):** Commuting, shifting or remaining? *Mammalian Biology* 74(2): 145–152.
+  DOI [10.1016/j.mambio.2008.05.007](<https://doi.org/10.1016/j.mambio.2008.05.007>) · ISSN 1616-5047 · Fundort <https://doi.org/10.1016/j.mambio.2008.05.007>
+  Hindernis: Bezahlschranke (Elsevier, keine freie Fassung geprüft). Wofür: Anteile der Rotten, die im Sommer zwischen Wald und Feld pendeln, ins Feld umziehen oder im Wald bleiben; Kern des Feld-Wald-Wechsels im Modell.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.mambio.2008.05.007.
+  Anmerkung: Crossref führt nur den Kurztitel; ein Untertitel zu Wald- und Feldnutzung im Sommer ist beim Verlag zu prüfen.
+  Suche: `"Commuting, shifting or remaining" Keuling Stier Roth 2009` · Kennung: `keuling-2009-wildschwein-feld-wald-sommer`
 - **Keuling, Oliver; Sange, Marie; Acevedo, Pelayo; Podgorski, Tomasz; Smith, Graham; Scandura, Massimo; Apollonio, Marco; Ferroglio, Ezio; Vicente, Joaquín (2018):** Guidance on estimation of wild boar population abundance and density: methods, challenges, possibilities. ENETWILD consortium. EFSA Supporting Publications 15(7). EN-1449.
   DOI [10.2903/sp.efsa.2018.EN-1449](<https://doi.org/10.2903/sp.efsa.2018.EN-1449>) · ISSN 2397-8325 · Fundort <https://doi.org/10.2903/sp.efsa.2018.EN-1449>
   Hindernis: frei, von Hand abrufbar (EFSA-Seiten und Wiley (EFSA Supporting Publications) hinter Cloudflare; Zweitfassungen bei IRIS Torino ebenfalls Cloudflare). Wofür: Europäischer Methodenleitfaden zur Wildschweindichte (Kamerafallen, Drückjagdzählung, Genetik, Strecke) mit Bewertung von Aufwand und Genauigkeit; Referenz für die Standards.
@@ -456,6 +472,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: frei, von Hand abrufbar (zobodat.at liefert eine Bot-Prüfung (Anubis-Rechenaufgabe), WebFetch HTTP 403; nicht umgangen). Wofür: Deutsche Primärquelle zur Kohortenanalyse beim Rotwild (Pfälzerwald) mit Vergleich zu Genetik (vgl. ebert-2021); Routineanwendung in hessischen Rotwildgebieten; Zeitverzug und Mindestbestand.
   Nachweis: teilweise bestätigt – zobodat-Dateiname und Suchtreffer mit Titel und Autoren (Websuche 21.12.2026); Zitat „Lang et al. (2016)“ in ebert-2021 (Eur J Wildl Res 67:27).
   Suche: `"Möglichkeiten und Grenzen der Wildbestandsschätzung für Rotwild" Lang Huckschlag Simon` · Kennung: `lang-2016-rotwild-kohortenanalyse-pfaelzerwald`
+- **Lemel, Jonas; Truvé, Johan; Söderberg, Bo (2003):** Variation in ranging and activity behaviour of European wild boar Sus scrofa in Sweden. *Wildlife Biology* 9(s1): 29–36.
+  DOI [10.2981/wlb.2003.061](<https://doi.org/10.2981/wlb.2003.061>) · ISSN 1903-220X · Fundort <https://doi.org/10.2981/wlb.2003.061>
+  Hindernis: frei, von Hand abrufbar (wie Truvé & Lemel 2003: automatischer Abruf gesperrt, von Hand prüfen). Wofür: Streifgebiete und Aktivität im Jahreslauf aus Skandinavien; Vergleich mit mitteleuropäischen Werten.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2981/wlb.2003.061.
+  Suche: `"Variation in ranging and activity behaviour of European wild boar" Lemel 2003` · Kennung: `lemel-2003-wildschwein-streifgebiet-aktivitaet`
 - **Mateo-Tomás, Patricia; Olea, Pedro P.; Moleón, Marcos; Vicente, Joaquín; Botella, Francisco; Selva, Nuria; Viñuela, Javier; Sánchez-Zapata, José Antonio (2015):** From regional to global patterns in vertebrate scavenger communities subsidized by big game hunting. *Diversity and Distributions* 21(8): 913–924.
   DOI [10.1111/ddi.12330](<https://doi.org/10.1111/ddi.12330>) · ISSN 1366-9516 · Fundort <https://doi.org/10.1111/ddi.12330>
   Hindernis: Bezahlschranke (OpenAlex: closed). Wofür: Artenspektrum und Verzehranteile an Jagdresten (Aufbruch) in Europa und weltweit, inkl. Mitteleuropa; Besucherwahrscheinlichkeiten für Luderplätze.
@@ -466,6 +487,18 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: frei, von Hand abrufbar (Verlagsseite (Wiley) und Repositorien mit Cloudflare-Prüfung („Just a moment“); nicht umgangen; CC BY laut OpenAlex; Dissertation der Erstautorin (ScholarWorks Montana) ebenfalls hinter Cloudflare). Wofür: Raum-Zeit-Modelle ohne Individualerkennung (space-to-event, time-to-event, instantaneous sampling): Annahmen, nötige Eingaben (Sichtfläche, Momentaufnahmen), Genauigkeit in Simulation und Feld (Wapiti).
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/ecs2.2331; OpenAlex (Lizenz cc-by) https://api.openalex.org/works/doi:10.1002/ecs2.2331.
   Suche: `"Three novel methods to estimate abundance of unmarked animals using remote cameras" Moeller Lukacs Horne` · Kennung: `moeller-2018-ste-tte-kamerafallen`
+- **Mols, Bjorn; Lambers, Evert; Cromsigt, Joris P. G. M.; Kuijper, Dries P. J.; Smit, Christian (2022):** Recreation and hunting differentially affect deer behaviour and sapling performance. *Oikos* 2022(1): e08448.
+  DOI [10.1111/oik.08448](<https://doi.org/10.1111/oik.08448>) · Fundort <https://doi.org/10.1111/oik.08448>
+  Hindernis: frei, von Hand abrufbar (Open Access (CC BY 3.0) beim Verlag; Verlagsseite beim Abruf hinter Bot-Prüfung). Wofür: Einziger gefundener Beleg, wie Erholungsnutzung über das Verhalten von Hirschen den Verbiss an Jungbäumen verändert – im Vergleich zur Jagd. Kernstück für die Spielkette Besucher → Wildverteilung → Verjüngung.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/oik.08448.
+  Anmerkung: Crossref nennt Erscheinen online am 02.12.2021, Jahrgang 2022.
+  Suche: `"Recreation and hunting differentially affect deer behaviour and sapling performance" Mols Oikos` · Kennung: `mols-2022-erholung-jagd-verbiss-jungbaeume`
+- **Morelle, Kevin; Podgórski, Tomasz; Prévot, Céline; Keuling, Oliver; Lehaire, François; Lejeune, Philippe (2015):** Towards understanding wild boar Sus scrofa movement: a synthetic movement ecology approach. *Mammal Review* 45(1): 15–29.
+  DOI [10.1111/mam.12028](<https://doi.org/10.1111/mam.12028>) · ISSN 0305-1838 · Fundort <https://doi.org/10.1111/mam.12028>
+  Hindernis: Bezahlschranke (Wiley, keine freie Fassung geprüft). Wofür: Übersicht über Streifgebiete, Tagesstrecken und Bewegungszustände aus vielen Studien; Rahmen für Zustandsmodell Ruhen/Äsen/Ziehen/Flucht.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/mam.12028.
+  Anmerkung: Online 2014, Heft 2015.
+  Suche: `"Towards understanding wild boar Sus scrofa movement" Morelle 2015 Mammal Review` · Kennung: `morelle-2015-wildschwein-bewegungsoekologie-review`
 - **Morellet, Nicolas; Gaillard, Jean-Michel; Hewison, A. J. Mark; Ballon, Philippe; Boscardin, Yves; Duncan, Patrick; Klein, François; Maillard, Daniel (2007):** Indicators of ecological change: new tools for managing populations of large herbivores. *Journal of Applied Ecology* 44(3): 634–643.
   DOI [10.1111/j.1365-2664.2007.01307.x](<https://doi.org/10.1111/j.1365-2664.2007.01307.x>) · ISSN 0021-8901 · Fundort <https://doi.org/10.1111/j.1365-2664.2007.01307.x>
   Hindernis: Bezahlschranke (Wiley-Volltext beim Abruf gesperrt (HTTP 403); HAL hal-00185966 ohne Datei (openAccess false)). Wofür: Wissenschaftliche Begründung des französischen ICE-Systems (Körperweiser, Abundanzindizes, Verbissindizes statt Zählung); Zeitverzug und Störgrößen der Weiser; Grundlage für das Spiel-Messinstrument Körperweiser.
@@ -518,6 +551,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/rse2.67; OpenAlex (Lizenz cc-by-nc) https://api.openalex.org/works/doi:10.1002/rse2.67.
   Anmerkung: Gebiet in Schweden, nicht Mitteleuropa.
   Suche: `"Pictures or pellets? Comparing camera trapping and dung counts" Pfeffer 2018` · Kennung: `pfeffer-2018-kamerafallen-losungszaehlung`
+- **Podgórski, Tomasz; Baś, Grzegorz; Jędrzejewska, Bogumiła; Sönnichsen, Leif; Śnieżko, Stanisław; Jędrzejewski, Włodzimierz; Okarma, Henryk (2013):** Spatiotemporal behavioral plasticity of wild boar (Sus scrofa) under contrasting conditions of human pressure: primeval forest and metropolitan area. *Journal of Mammalogy* 94(1): 109–119.
+  DOI [10.1644/12-MAMM-A-038.1](<https://doi.org/10.1644/12-MAMM-A-038.1>) · ISSN 0022-2372 · Fundort <https://doi.org/10.1644/12-MAMM-A-038.1>
+  Hindernis: Zugang ungeklärt (Oxford University Press; Zugang nicht geprüft). Wofür: Tagesstrecken, Aktivität und Tag-Nacht-Verschiebung im Urwald Białowieża gegenüber Stadtrand Krakau; mitteleuropäischer Vergleichswert zu Menschendruck.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1644/12-MAMM-A-038.1.
+  Suche: `"Spatiotemporal behavioral plasticity of wild boar" Podgórski 2013` · Kennung: `podgorski-2013-wildschwein-verhalten-stadt-urwald`
 - **Reimoser, F.; Suchant, R. (1992):** Systematische Kontrollzäune zur Feststellung des Wildeinflusses auf die Waldvegetation. *Allgemeine Forst- und Jagdzeitung* 163: 27–31.
   Hindernis: nur gedruckt (Jahrgang 1992 nicht frei online gefunden; weder bei Crossref noch bei OpenAlex verzeichnet; Bibliothek oder Fernleihe). Wofür: Grundverfahren der Vergleichsflächenpaare (Weisergatter), auf das sich BioWild, Hessen-Forst und das Brandenburger Kontrollzaunverfahren berufen; Primärbeleg für Anlage, Paarung und Auswertung.
   Nachweis: teilweise bestätigt – Literaturverzeichnis in Ammer u. a. 2010, Der Wald-Wild-Konflikt, https://doi.org/10.17875/gup2010-280; zitiert im BioWild-Schlussbericht (Abb. 4), https://www.anw-deutschland.de/eip/eip_media.php?f=Biowild+Schlussbericht+Endf.pdf&m=1164&i=0&d=5e0&fl=43072105.
@@ -534,6 +572,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.3188/szf.2003.0314.
   Anmerkung: Zweite DOI bei e-periodica: 10.5169/seals-1098190.
   Suche: `"Mehrstufige Verjüngungskontrollen und Grenzwerte für die Verbissintensität" Rüegg Nigg 2003` · Kennung: `rueegg-2003-verjuengungskontrollen-grenzwerte`
+- **Stankowich, Theodore (2008):** Ungulate flight responses to human disturbance: A review and meta-analysis. *Biological Conservation* 141(9): 2159–2173.
+  DOI [10.1016/j.biocon.2008.06.026](<https://doi.org/10.1016/j.biocon.2008.06.026>) · Fundort <https://doi.org/10.1016/j.biocon.2008.06.026>
+  Hindernis: Bezahlschranke (Elsevier, kein freier Volltext gefunden). Wofür: Standard-Metaanalyse zu Fluchtdistanzen von Huftieren (Einfluss von Jagd, Hund, Annäherungsart, Abseits des Weges); Grundlage für Spielwerte der Fluchtdistanz Reh/Rothirsch/Gämse.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.biocon.2008.06.026.
+  Suche: `"Ungulate flight responses to human disturbance" Stankowich 2008` · Kennung: `stankowich-2008-huftiere-fluchtreaktion-metaanalyse`
 - **Stehr, Ferdinand Paul; Kauffert, Johanna; Baumgartner, Elias; Wiesel, Tamara; Thurner, Stefan; Mačuhová, Juliana; Menzel, Annette; König, Andreas (2025):** Visual-acoustic wildlife deterrents as a supporting measure to prevent mowing-related mortality in roe deer fawns. *Ecological Solutions and Evidence* 6(3): e70100.
   DOI [10.1002/2688-8319.70100](<https://doi.org/10.1002/2688-8319.70100>) · Fundort <https://doi.org/10.1002/2688-8319.70100>
   Hindernis: frei, von Hand abrufbar (Open Access (CC BY 4.0 laut Crossref); Verlagsseite beim automatischen Abruf durch Zugangsprüfung gesperrt, nicht umgangen). Wofür: Neuere bayerische Feldmessung zur Wirkung von Vergrämung und zur Zahl vermähter Kitze; Fortsetzung von lfl-2020-wildtierrettung-maehtod.
@@ -569,6 +612,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Genaue amtliche Bezeichnung und Fassung nicht ermittelt; belegt ist nur das Verfahren (150-ha-Raster, Dreijahresturnus) laut PEFC-Waldbericht Thüringen 2015, S. 114. Titel ist Arbeitstitel.
   Suche: `Arbeitsanleitung forstliches Gutachten Thüringen Verbissinventur Schälinventur FFK Gotha` · Kennung: `thueringenforst-laufend-arbeitsanleitung-forstliches-gutachten`
+- **Truvé, Johan; Lemel, Jonas (2003):** Timing and distance of natal dispersal for wild boar Sus scrofa in Sweden. *Wildlife Biology* 9(s1): 51–57.
+  DOI [10.2981/wlb.2003.056](<https://doi.org/10.2981/wlb.2003.056>) · ISSN 1903-220X · Fundort <https://doi.org/10.2981/wlb.2003.056>
+  Hindernis: frei, von Hand abrufbar (Zeitschrift gilt als frei zugänglich; automatischer Abruf über BioOne (Bot-Schutz) und Wiley (HTTP 403) gesperrt, von Hand prüfen). Wofür: Alter beim Abwandern und Abwanderungsdistanzen nach Geschlecht (Primärquelle der sekundär zitierten Werte ♂ 16,6 km, ♀ 4,5 km); für Ausbreitung junger Keiler im Modell.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2981/wlb.2003.056.
+  Suche: `"Timing and distance of natal dispersal for wild boar" Truvé Lemel 2003 Wildlife Biology` · Kennung: `truve-2003-wildschwein-abwanderung`
 - **Ueckermann, Erhard (1971):** Ergebnisse 17jähriger Versuche mit technischen Schälschutzmaßnahmen in der Revierförsterei Gauchsberg, Forstamt Sobernheim. *Zeitschrift für Jagdwissenschaft* 17(4): 243–246.
   DOI [10.1007/BF01901784](<https://doi.org/10.1007/BF01901784>)
   Hindernis: Bezahlschranke. Wofür: Langzeitwirkung von Schälschutzverfahren (Kratzen, Hobeln, Grüneinband, chemisch) an Fichte; Wirkungsgrade für den Schälschutz im Spiel.
@@ -605,11 +653,23 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Zugang ungeklärt (Tagungsband der Tagung für die Jägerschaft 1999 (Bundesanstalt für alpenländische Landwirtschaft Gumpenstein); kein frei abrufbarer Volltext gefunden). Wofür: Österreichische Übersicht, ob Äsungsflächen Verbiss und Schäle mindern; Nahrungsmengen im Wald (Prossholz, Verbissgehölze) aus der Primärquelle statt nur sekundär.
   Nachweis: teilweise bestätigt – Literaturliste in Hettich & Hohmann 2014, FAWF Rheinland-Pfalz, S. 8: https://fawf.wald.rlp.de/index.php?eID=dumpFile&t=f&f=5075&token=30829128599f8ca5da41b5c5e4742949fd90c760.
   Suche: `Völk 1999 Äsungsflächen als Wildschadensprophylaxe Tagung für die Jägerschaft Gumpenstein` · Kennung: `voelk-1999-aesungsflaechen-wildschadensprophylaxe`
+- **Westekemper, Katharina; Reinecke, Horst; Signer, Johannes; Meißner, Marcus; Herzog, Sven; Balkenhol, Niko (2018):** Stay on trails – effects of human recreation on the spatiotemporal behavior of red deer Cervus elaphus in a German national park. *Wildlife Biology* 2018(1): 1–9.
+  DOI [10.2981/wlb.00403](<https://doi.org/10.2981/wlb.00403>) · Fundort <https://doi.org/10.2981/wlb.00403>
+  Hindernis: frei, von Hand abrufbar (Open Access (CC BY 4.0), Verlagsseite beim Abruf hinter Bot-Prüfung; im Browser frei). Wofür: Deutscher Nationalpark: Abstand des Rotwilds zu Wegen und zeitliche Verschiebung bei Besucherbetrieb; wichtigster deutscher Beleg für Wegemeidung im Wald.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2981/wlb.00403.
+  Anmerkung: Lizenz laut Crossref CC BY 4.0; nach Beschaffung Steckbrief mit wörtlicher Übernahme möglich.
+  Suche: `"Stay on trails" Westekemper red deer Wildlife Biology 2018` · Kennung: `westekemper-2018-rotwild-wege-nationalpark`
 - **Widén, Anna; Jarnemo, Anders; Månsson, Johan; Lilja, Johan; Morel, Julien; Felton, Annika M. (2022):** Nutrient balancing or spring flush – What determines spruce bark stripping level by red deer? *Forest Ecology and Management* 520: 120414.
   DOI [10.1016/j.foreco.2022.120414](<https://doi.org/10.1016/j.foreco.2022.120414>) · ISSN 0378-1127 · Fundort <https://doi.org/10.1016/j.foreco.2022.120414>
   Hindernis: frei, von Hand abrufbar (OpenAlex: hybrid (beim Verlag frei); ScienceDirect-Abruf HTTP 403 (Bot-Schutz), nicht umgangen). Wofür: Messung, ob Ergänzungsfutter (Nährstoffbalance) oder Frühjahrsaustrieb die Fichtenschäle durch Rotwild steuert; klärt den Widerspruch Putman/Milner zur Wirkung faserarmen Futters.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.foreco.2022.120414.
   Suche: `"Nutrient balancing or spring flush" bark stripping red deer` · Kennung: `widen-2022-schaele-naehrstoffbalance-fruehjahr`
+- **Wielgus, Elodie; Henrich, Maik; Fiderer, Christian; Töws, Ariana; Michel, Jan-Niklas; Kronthaler, Franz; Heurich, Marco (2024):** Frequent flight responses, but low escape distance of wild boar to nonlethal human disturbance. *Ecological Solutions and Evidence* 5(2): e12331.
+  DOI [10.1002/2688-8319.12331](<https://doi.org/10.1002/2688-8319.12331>) · Fundort <https://doi.org/10.1002/2688-8319.12331>
+  Hindernis: frei, von Hand abrufbar (Open Access (CC BY-NC-ND 4.0) beim Verlag; Verlagsseite beim Abruf hinter Bot-Prüfung). Wofür: Gemessene Flucht- und Ausweichdistanzen von Wildschweinen gegenüber Menschen im Nationalpark Bayerischer Wald; schließt die Lücke zu Wildschwein-Fluchtdistanzen im Wald.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/2688-8319.12331.
+  Anmerkung: Lizenz NC-ND: nach Beschaffung nur Einzelwerte übernehmen.
+  Suche: `"Frequent flight responses, but low escape distance of wild boar" Wielgus 2024` · Kennung: `wielgus-2024-wildschwein-fluchtreaktion`
 
 ### Wolf, Luchs, Muffelwild und weitere Wildarten
 
@@ -624,11 +684,27 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: frei, von Hand abrufbar (Beim Verlag frei lesbar (Bronze-OA laut Semantic Scholar), automatischer Abruf durch Bot-Schutz gesperrt; von Hand im Browser laden). Wofür: Achtjähriger Kreuzversuch auf 11 Feuchtgrünland-Reservaten: Fuchs −40 %, Krähe −56 %, Wirkung auf Nestverluste nur bei hoher Prädatorendichte; Bedingung „wirkt nur, wo viele Prädatoren sind“ für das Spielmodell.
   Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.1111/j.1365-2664.2007.01288.x.
   Suche: `"The impact of predator control on lapwing Vanellus vanellus breeding success on wet grassland nature reserves" Bolton 2007` · Kennung: `bolton-2007-kiebitz-praedatorenkontrolle`
+- **Borkowski, Jakub; Pudełko, Marta (2007):** Forest habitat use and home-range size in radio-collared fallow deer. *Annales Zoologici Fennici* 44: 107–114.
+  ISSN 0003-455X · Fundort <https://www.annzool.net/>
+  Hindernis: Zugang ungeklärt (Früher als freies PDF auf annzool.net (Pfad PDF/anzf44/anzf44-107.pdf); die Adresse liefert derzeit HTTP 404. Keine DOI für diesen Jahrgang.). Wofür: Streifgebiete und 24-Stunden-Habitatnutzung von freilebendem Damwild in einem rund 4 000 ha großen Waldgebiet in Polen; Vergleich mit Sichtbeobachtungen. Ergänzt die Brandenburger Damwildstudien für waldreiche Gebiete.
+  Nachweis: teilweise bestätigt – Suchtreffer mit Titelangaben (Ann. Zool. Fennici 44: 107–114, ISSN 0003-455X, 25. April 2007) zur Verlagsadresse https://www.annzool.net/PDF/anzf44/anzf44-107.pdf; Volltext nicht erreichbar.
+  Anmerkung: Vorname der Zweitautorin nicht geprüft.
+  Suche: `"Forest habitat use and home-range size in radio-collared fallow deer" Borkowski Pudełko 2007` · Kennung: `borkowski-2007-damwild-streifgebiet-wald`
 - **Bos, Daan; Ydenberg, Ron (2011):** Evaluation of alternative management strategies of muskrat Ondatra zibethicus population control using a population model. *Wildlife Biology* 17(2): 143–155.
   DOI [10.2981/09-115](<https://doi.org/10.2981/09-115>) · ISSN 1903-220X · Fundort <https://doi.org/10.2981/09-115>
   Hindernis: frei, von Hand abrufbar (Verlagsplattform BioOne hinter Bot-Schutz (Incapsula); automatischer Abruf nicht möglich). Wofür: Populationsmodell des Bisams mit Zuwachs-, Sterblichkeits- und Fangraten; Grundlage einer Bestandsgleichung Bisam mit Fangaufwand.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2981/09-115.
   Suche: `"Evaluation of alternative management strategies of muskrat" Bos Ydenberg 2011 Wildlife Biology` · Kennung: `bos-2011-bisam-populationsmodell`
+- **Breitenmoser-Würsten, Christine; Zimmermann, Fridolin; Molinari-Jobin, Anja; Molinari, Paolo; Capt, Simon; Vandel, Jean-Michel; Stahl, Philippe; Breitenmoser, Urs (2007):** Spatial and social stability of a Eurasian lynx Lynx lynx population: an assessment of 10 years of observation in the Jura Mountains. *Wildlife Biology* 13(4): 365–380.
+  DOI [10.2981/0909-6396(2007)13\[365:SASSOA\]2.0.CO;2](<https://doi.org/10.2981/0909-6396(2007)13[365:SASSOA]2.0.CO;2>) · ISSN 0909-6396 · Fundort <https://doi.org/10.2981/0909-6396(2007)13[365:SASSOA]2.0.CO;2>
+  Hindernis: frei, von Hand abrufbar (Verlagsplattform beim Prüfabruf hinter Bot-Schutz). Wofür: Streifgebiete, Überlappung von Jahr zu Jahr und Standorttreue des Luchses im Schweizer Jura (Mittelgebirge, Reh und Gämse); westeuropäischer Vergleich zu Böhmerwald und Białowieża.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2981/0909-6396(2007)13%5B365:SASSOA%5D2.0.CO;2.
+  Suche: `"Spatial and social stability of a Eurasian lynx" Jura Breitenmoser-Würsten 2007` · Kennung: `breitenmoser-wuersten-2007-luchs-jura-raumstabilitaet`
+- **Cagnacci, Francesca; Focardi, Stefano; Heurich, Marco; Stache, Anja; Hewison, A. J. Mark; Morellet, Nicolas; Kjellander, Petter; Linnell, John D. C.; Mysterud, Atle; Neteler, Markus; Delucchi, Luca; Ossi, Federico (2011):** Partial migration in roe deer: migratory and resident tactics are end points of a behavioural gradient determined by ecological factors. *Oikos* 120(12): 1790-1802.
+  DOI [10.1111/j.1600-0706.2011.19441.x](<https://doi.org/10.1111/j.1600-0706.2011.19441.x>) · ISSN 0030-1299 · Fundort <https://doi.org/10.1111/j.1600-0706.2011.19441.x>
+  Hindernis: Bezahlschranke (Verlagsseite kostenpflichtig; HAL nur Nachweis.). Wofür: Anteil wandernder Rehe, Wanderdistanzen und Zeitpunkte zwischen Sommer- und Wintergebiet in Mitteleuropa (u. a. Bayerischer Wald) und Auslöser (Schnee, Gelände) – für saisonale Ortswechsel im Bewegungsmodell.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1600-0706.2011.19441.x.
+  Suche: `"Partial migration in roe deer" Cagnacci 2011 Oikos` · Kennung: `cagnacci-2011-reh-teilwanderung`
 - **Cunze, Sarah; Schneider, Gaby; Peter, Norbert; Klimpel, Sven (2025):** Linking patterns to processes: Using hunting bag data to classify raccoon (Procyon lotor) invasion stages. *Ecological Indicators* 175: 113568.
   DOI [10.1016/j.ecolind.2025.113568](<https://doi.org/10.1016/j.ecolind.2025.113568>) · ISSN 1470-160X · Fundort <https://doi.org/10.1016/j.ecolind.2025.113568>
   Hindernis: frei, von Hand abrufbar (Laut Crossref CC BY 4.0; Volltextschnittstelle verlangt Zugangsschlüssel, Verlagsseite nicht automatisch abrufbar). Wofür: Einordnung der Thüringer Landkreise in Invasionsstadien nach Jagdstrecken; Streckenverlauf als Bestandsanzeiger.
@@ -645,6 +721,21 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke. Wofür: Otterburn-Kreuzversuch (Fuchs und Krähe) mit Bruterfolg und Brutbestandsänderung von Kiebitz, Brachvogel, Goldregenpfeifer, Moorschneehuhn und Wiesenpieper; Effektgröße, Fangaufwand je Fläche und Verzögerung der Wirkung.
   Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.1111/j.1365-2664.2010.01793.x.
   Suche: `"Changes in breeding success and abundance of ground-nesting moorland birds in relation to the experimental deployment of legal predator control" Fletcher 2010` · Kennung: `fletcher-2010-otterburn-praedatorenkontrolle`
+- **Jerosch, Saskia; Götz, Malte; Roth, Mechthild (2017):** Spatial organisation of European wildcats (Felis silvestris silvestris) in an agriculturally dominated landscape in Central Europe. *Mammalian Biology* 82: 8–16.
+  DOI [10.1016/j.mambio.2016.10.003](<https://doi.org/10.1016/j.mambio.2016.10.003>) · ISSN 1616-5047 · Fundort <https://doi.org/10.1016/j.mambio.2016.10.003>
+  Hindernis: Bezahlschranke (keine freie Fassung nachgewiesen (OpenAlex ohne Open-Access-Fundort)). Wofür: Streifgebiete beider Geschlechter, Überlappung und Raumnutzung besenderter Wildkatzen in einer Agrarlandschaft am Harzrand (Mitteldeutschland); fehlende Kätzinnen-Werte und Bewegungsdaten für Thüringen-nahe Verhältnisse.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.mambio.2016.10.003.
+  Suche: `"Spatial organisation of European wildcats" Jerosch Götz Roth 2017` · Kennung: `jerosch-2017-wildkatze-raumorganisation`
+- **Jędrzejewski, Włodzimierz; Schmidt, Krzysztof; Theuerkauf, Jörn; Jędrzejewska, Bogumiła; Okarma, Henryk (2001):** Daily movements and territory use by radio-collared wolves (Canis lupus) in Bialowieza Primeval Forest in Poland. *Canadian Journal of Zoology* 79(11): 1993–2004.
+  DOI [10.1139/z01-147](<https://doi.org/10.1139/z01-147>) · ISSN 0008-4301 · Fundort <https://doi.org/10.1139/z01-147>
+  Hindernis: Bezahlschranke (Verlagsangebot kostenpflichtig; keine freie Fassung beim Institut gefunden). Wofür: Primärquelle der Tagesstrecken von Wölfen in Mitteleuropa (Jahresmittel und Paarungszeit, nach Geschlecht), Rotation durch das Territorium und Anteil des Territoriums je Tag; bisher nur sekundär über schmidt-2008-wolf-fortpflanzung-bialowieza belegt.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1139/z01-147.
+  Suche: `"Daily movements and territory use by radio-collared wolves" Jedrzejewski 2001 Canadian Journal of Zoology` · Kennung: `jedrzejewski-2001-wolf-tageswege-bialowieza`
+- **Jędrzejewski, Włodzimierz; Spaedtke, Holger; Kamler, Jan F.; Jędrzejewska, Bogumiła; Stenkewitz, Ute (2006):** Group Size Dynamics of Red Deer in Białowieża Primeval Forest, Poland. *Journal of Wildlife Management* 70(4): 1054–1059.
+  DOI [10.2193/0022-541X(2006)70\[1054:GSDORD\]2.0.CO;2](<https://doi.org/10.2193/0022-541X(2006)70[1054:GSDORD]2.0.CO;2>) · Fundort <https://doi.org/10.2193/0022-541X(2006)70[1054:GSDORD]2.0.CO;2>
+  Hindernis: Bezahlschranke (Bei Wiley/BioOne nur gegen Bezahlung; keine freie Fassung gefunden.). Wofür: Rudelgrößen von Rotwild nach Monat und Geschlecht in einem großen Waldgebiet mit Wolf (1986–2003). Für die Rudelgrößen im Jahreslauf fehlt bisher jede gemessene Zahl; nötig für Gruppenbildung und Sichtbarkeit im Wildmodul.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2193/0022-541x(2006)70[1054:gsdord]2.0.co;2 (Titel, Autoren, Band, Heft, Seiten).
+  Suche: `"Group Size Dynamics of Red Deer in Białowieża Primeval Forest" Journal of Wildlife Management 2006` · Kennung: `jedrzejewski-2006-rotwild-rudelgroesse-bialowieza`
 - **Kersting, Anna-Lena; Schönfeld, Fiona; Neumann, Matthias (2022):** Zur Situation der Moderhinke in ausgewählten Thüringer Muffelwildbeständen. *Beiträge zur Jagd- und Wildforschung* 47: 305–314.
   ISSN 1436-3895 · Fundort <https://agris.fao.org/search/en/records/67a0c58520478411b0270fc0>
   Hindernis: frei, von Hand abrufbar (Bände der Reihe als Digitalisat bei ZOBODAT, automatischer Abruf durch Bot-Schutz verhindert; sonst nur gedruckt). Wofür: Einzige Thüringer Quelle zu Häufigkeit und Verlauf der Moderhinke beim Muffelwild.
@@ -665,6 +756,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: nur gedruckt. Wofür: Deutsche Standardübersicht zu Prädation und Prädationsmanagement bei Bodenbrütern (Kleinsäugerdichte, Wasserstand, Jagd, Zäune); in fast allen gelesenen deutschen Quellen zitiert.
   Nachweis: teilweise bestätigt – Zitiert in Geertz u. a. 2024 (Corax 25) und Wildtierschutz Deutschland 2025, Literaturlisten; https://www.wildtierschutz-deutschland.de/_files/ugd/173a38_f52d66fdf63b44158a5bdc29ff8f0e54.pdf.
   Suche: `"Prädation und der Schutz bodenbrütender Vogelarten in Deutschland" Langgemach Bellebaum Vogelwelt 126` · Kennung: `langgemach-bellebaum-2005-praedation-bodenbrueter`
+- **Le Pendu, Yvonnick; Maublanc, Marie-Line; Briedermann, Lutz; Dubois, Michel (1996):** Spatial structure and activity in groups of Mediterranean mouflon (Ovis gmelini): a comparative study. *Applied Animal Behaviour Science* 46(3-4): 201–216.
+  DOI [10.1016/0168-1591(95)00660-5](<https://doi.org/10.1016/0168-1591(95)00660-5>) · ISSN 0168-1591 · Fundort <https://doi.org/10.1016/0168-1591(95)00660-5>
+  Hindernis: Bezahlschranke (Elsevier, keine freie Fassung geprüft). Wofür: Vergleich von Gruppenstruktur und Aktivität mehrerer Mufflonbestände; Lücke Gruppengrößen und Aktivität mitteleuropäischer Mufflons.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/0168-1591(95)00660-5.
+  Suche: `"Spatial structure and activity in groups of Mediterranean mouflon" Le Pendu 1996` · Kennung: `le-pendu-1996-mufflon-gruppen-aktivitaet`
 - **Madden, Christine F.; Arroyo, Beatriz; Amar, Arjun (2015):** A review of the impacts of corvids on bird productivity and abundance. *Ibis* 157(1): 1–16.
   DOI [10.1111/ibi.12223](<https://doi.org/10.1111/ibi.12223>) · ISSN 0019-1019 · freie Fassung <https://digital.csic.es/handle/10261/141755>
   Hindernis: frei, von Hand abrufbar (Freie Fassung im Repositorium des CSIC (digital.csic.es, Handle 10261/141755); am 21.12.2026 Serverfehler 502). Wofür: Übersicht zur Wirkung von Krähe, Elster und anderen Rabenvögeln auf Bruterfolg und Bestand anderer Vögel, inklusive Entnahmeversuchen nur gegen Rabenvögel; Grundlage für das Ereignis Krähen-/Elsterbejagung.
@@ -713,6 +809,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke. Wofür: Metaanalyse zur Wirkung der Prädatorenentnahme auf Schlupferfolg, Bruterfolg und Brutbestand von Vögeln; Durchschnittseffekte und Moderatoren (Prädatorart, Habitat) für die Parametrierung.
   Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.1111/j.1523-1739.2009.01421.x.
   Suche: `"Effectiveness of Predator Removal for Enhancing Bird Populations" Smith 2010` · Kennung: `smith-2010-praedatorenentnahme-metaanalyse`
+- **Stache, Anja; Heller, Elizabeth; Hothorn, Torsten; Heurich, Marco (2013):** Activity patterns of European roe deer (Capreolus capreolus) are strongly influenced by individual behaviour. *Folia Zoologica* 62(1): 67-75.
+  DOI [10.25225/fozo.v62.i1.a10.2013](<https://doi.org/10.25225/fozo.v62.i1.a10.2013>) · ISSN 0139-7893 · Fundort <https://doi.org/10.25225/fozo.v62.i1.a10.2013>
+  Hindernis: frei, von Hand abrufbar (Verlagsseite hinter Browser-Prüfung; im Universitätsrepositorium nur Nachweis ohne Volltext.). Wofür: Stündliche Aktivitätsanteile des Rehs je Jahreszeit aus Aktivitätssensoren im Nationalpark Bayerischer Wald, Einfluss von Geschlecht, Alter und Wetter – Kern der Tageskurve im Bewegungsmodell.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.25225/fozo.v62.i1.a10.2013.
+  Suche: `"Activity patterns of European roe deer" Stache Heurich 2013 Folia Zoologica` · Kennung: `stache-2013-reh-aktivitaet-nlp-bw`
 - **Summers, R. W.; Green, R. E.; Proctor, R.; Dugan, D.; Lambie, D.; Moncrieff, R.; Moss, R.; Baines, D. (2004):** An experimental study of the effects of predation on the breeding productivity of capercaillie and black grouse. *Journal of Applied Ecology* 41(3): 513–525.
   DOI [10.1111/j.0021-8901.2004.00891.x](<https://doi.org/10.1111/j.0021-8901.2004.00891.x>) · ISSN 0021-8901
   Hindernis: Bezahlschranke. Wofür: Einziger Kreuzversuch zur Prädatorenkontrolle bei Auerhuhn und Birkhuhn (Schottland); Effektgröße für das Auerhuhnmodul.
@@ -745,6 +846,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/967624622.
   Anmerkung: Ältere Auflagen: 3. Aufl. Parey 1995 (DNB 944893902), 2. Aufl. Parey 1982 (DNB 820716618). Nicht zu verwechseln mit van Haaften 1974, „Das Muffelwild des Mittelmeergebietes“ (Z. Jagdwiss. 20: 181–184), der bereits ausgewertet ist; gesucht ist das Buch.
   Suche: `"Das Muffelwild" Tomiczek Türcke Kosmos 2003` · Kennung: `tomiczek-2003-muffelwild`
+- **Vorel, Aleš; Kadlec, Ivo; Toulec, Tadeáš; Selimovic, Aldin; Horníček, Jan; Vojtěch, Oldřich; Mokrý, Jan; Pavlačík, Lukáš; Arnold, Walter; Cornils, Jessica; Kutal, Miroslav; Duľa, Martin; Žák, Lukáš; Barták, Vojtěch (2024):** Home range and habitat selection of wolves recolonising central European human-dominated landscapes. *Wildlife Biology* 2024(6).
+  DOI [10.1002/wlb3.01245](<https://doi.org/10.1002/wlb3.01245>) · ISSN 1903-220X · Fundort <https://doi.org/10.1002/wlb3.01245>
+  Hindernis: frei, von Hand abrufbar (Open Access (CC BY), Verlagsseite und Vorabfassung beim Prüfabruf hinter Bot-Schutz (HTTP 403 bzw. Browserprüfung)). Wofür: Streifgebiete und Habitatwahl (Siedlungs- und Straßenabstand) GPS-besenderter Wölfe in Tschechien, Deutschland, Österreich und der Slowakei; mitteleuropäischer Vergleich zur Lausitz.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/wlb3.01245.
+  Suche: `"Home range and habitat selection of wolves recolonising central European human-dominated landscapes" Wildlife Biology 2024` · Kennung: `vorel-2024-wolf-streifgebiet-mitteleuropa`
 
 ### Vögel, Klanglandschaft und akustisches Monitoring
 
@@ -977,6 +1083,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ### Recht, Betrieb, Ökonomie und Holzernte
 
+- **Bartelheimer, Peter; Baier, Matthias (1991):** Belastungen der Forstbetriebe aus der Schutz- und Erholungsfunktion des Waldes. Münster-Hiltrup: Landwirtschaftsverlag. (Angewandte Wissenschaft 399). S. 150.
+  ISBN 3-7843-0399-4 · DNB <https://d-nb.info/920741053>
+  Hindernis: nur gedruckt (kein Digitalisat gefunden; Bibliothek). Wofür: Mehrkosten und Mindererträge aus Erholungsnutzung getrennt nach Verdichtungsräumen, Kurz- und Ferienerholungsgebieten und sonstigen Gebieten; nach Dög u. a. 2016 Spannen 17–24 €/ha·a (Privatwald) und 33–153 €/ha·a (Körperschaftswald), 70–78 % der Erholung zugeordnet. Würde einen Zuschlag für stadtnahe Reviere im Spiel begründen.
+  Nachweis: verifiziert – DNB https://d-nb.info/920741053.
+  Anmerkung: Zitiert in doeg-2016-belastungen-schutz-erholung, S. 84–85 und Literaturverzeichnis.
+  Suche: `"Belastungen der Forstbetriebe aus der Schutz- und Erholungsfunktion des Waldes" Bartelheimer Baier 1991 Angewandte Wissenschaft 399` · Kennung: `bartelheimer-baier-1991-belastungen-schutz-erholung`
 - **Belau, Till; Fröba, Norbert; Klug, Uwe; Köhler, Kristof; Krön, Katharina; Lange, Kurt; Lüttmann, Ralf; Oelkers, Bernd; Sauer, Norbert; Schroers, Jan Ole; Seils, Nils; Strübbe, Holger; Uhte, Ralf (2019):** Weihnachtsbaumanbau: Betriebswirtschaftliche und produktionstechnische Kalkulationen. Kuratorium für Technik und Bauwesen in der Landwirtschaft e. V. (KTBL), Darmstadt. Darmstadt: KTBL. (KTBL-Datensammlung).
   Fundort <https://www.ktbl.de/>
   Hindernis: Bezahlschranke (Gedruckte Datensammlung (rund 280 Seiten, laut Fachpresse 2019 für 26 € beim KTBL); frei ist nur eine 15-seitige Leseprobe. Die begleitende Excel-Anwendung soll kostenlos auf ktbl.de liegen, wurde aber nicht gefunden.). Wofür: Leistungen, Direktkosten, Arbeitserledigungskosten, direktkostenfreie Leistung und Annuität je ha für Nordmanntanne und Blaufichte (konventionell, ökologisch, Hanglage) als Grundlage der Simulationsoption Weihnachtsbaumkultur und der Schnittgrünerlöse; laufende Pflegekosten der Kulturjahre 2–10.
@@ -1003,6 +1115,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Pressemitteilung https://www.thuenen.de/media/ti/Newsroom/Presse/Pressemitteilungen/2025/20250701_WEHAM/20250702_PM_WEHAM.pdf (nicht abrufbar); Fachpresse top agrar 03.07.2025.
   Anmerkung: Autorenschaft und genauer Titel nicht am Original geprüft.
   Suche: `Thünen WEHAM 2022 Basisszenario "2023 bis 2062" Waldentwicklung Holzaufkommen` · Kennung: `dunger-2025-weham-2023-2062`
+- **Elsasser, Peter; Weller, Priska (2013):** Aktuelle und potentielle Erholungsleistung der Wälder in Deutschland: monetärer Nutzen der Erholung im Wald aus Sicht der Bevölkerung. *Allgemeine Forst- und Jagdzeitung* 184(3-4): 84–96.
+  Hindernis: Bezahlschranke (Verlagszeitschrift (Sauerländer), kein freier Volltext gefunden). Wofür: Primärquelle der bundesweit repräsentativen Befragung 2011: Anteil Waldbesucher (rund drei Viertel), Besuchshäufigkeit (knapp einmal pro Monat), Entfernung zum Wald; bisher nur sekundär über Thünen Working Paper 152 belegt. Zugleich Ausgangsbefragung der Zahlungsbereitschaft (2,4 Mrd. €/a; 2023 3,9 Mrd. €/a).
+  Nachweis: teilweise bestätigt – Literaturverzeichnis von Thünen Working Paper 152 (doi 10.3220/WP1598533026000) und Publikationsliste Elsasser am Thünen-Institut https://thuenen.de/de/fachinstitute/waldwirtschaft/personal/wissenschaftliches-personal/dir-und-prof-dr-peter-elsasser/referierte-artikel-von-dr-peter-elsasser-am-thuenen-institut; Crossref ohne Treffer; Literaturverzeichnis kempe-2026-thuenen-wp300-waldleistungen (184(3-4):84–96); elsasser-2021-forest-ecosystem-services-germany nennt S. 83–95.
+  Anmerkung: Seitenangaben der Thünen-Zitate weichen um eine Seite ab (84–96 bzw. 83–95). Vorname der Zweitautorin nicht an bibliografischer Quelle geprüft.
+  Suche: `"Aktuelle und potentielle Erholungsleistung der Wälder in Deutschland" Elsasser Weller 2013` · Kennung: `elsasser-weller-2013-erholungsleistung`
 - **Gutachterausschuss im Landkreis Traunstein (2025):** Immobilienmarktbericht Wald 2025 (mit Auswertung Flächengröße und Kaufpreis 2019–2025).
   Hindernis: Zugang ungeklärt (Bisherige Download-Adressen auf traunstein.com liefern HTTP 404 (Dokument entfernt oder verschoben)). Wofür: Einziger gefundener amtlicher Bericht mit Preis je m² nach Flächengröße; prüft, ob Kleinflächen teurer sind (FC-Q06, FC-AA10).
   Nachweis: teilweise bestätigt – https://www.traunstein.com/sites/default/files/marktbericht_wald.pdf (HTTP 404 am 21.12.2026).
@@ -1410,6 +1527,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Erwähnt in: Niedersächsische Landesforsten (2016), 25 Jahre ökologische Waldentwicklung, Aus dem Walde Heft 60, S. 15 und S. 67, https://www.ml.niedersachsen.de/download/109760/.
   Anmerkung: Ebenda genannt: Merkblatt zur Vermeidung von Wasserschäden im Bergland.
   Suche: `Niedersächsische Landesforsten Bodenschutzmerkblatt Risikostufen Spurtiefe Befahrungsrisikokarte` · Kennung: `nlf-bodenschutzmerkblatt-befahrung`
+- **Pickering, Catherine Marina; Hill, Wendy; Newsome, David; Leung, Yu-Fai (2010):** Comparing hiking, mountain biking and horse riding impacts on vegetation and soils in Australia and the United States of America. *Journal of Environmental Management* 91(3): 551–562.
+  DOI [10.1016/j.jenvman.2009.09.025](<https://doi.org/10.1016/j.jenvman.2009.09.025>) · Fundort <https://doi.org/10.1016/j.jenvman.2009.09.025>
+  Hindernis: Bezahlschranke (Elsevier, kein freier Volltext gefunden). Wofür: Vergleich der Trittschäden durch Wandern, Mountainbiken und Reiten; Grundlage für unterschiedliche Abnutzungsraten je Nutzerart im Spiel.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.jenvman.2009.09.025.
+  Suche: `"Comparing hiking, mountain biking and horse riding impacts on vegetation and soils"` · Kennung: `pickering-2010-wandern-mtb-reiten-vergleich`
 - **Reichardt, M. (2002):** Bodenschäden durch Forstmaschinen: Erfassung von natürlichen Regenerationsprozessen auf einer befahrenen Fläche.
   Hindernis: nicht veröffentlicht (Abschlussarbeit, nicht im Handel; ggf. über die Universität Trier). Wofür: Primärwerte zur Minderung der Versickerung nach einer und fünf Überfahrten (−26 % / −58 %, bisher nur sekundär).
   Nachweis: teilweise bestätigt – Literaturverzeichnis in Müller 2024, Mitteilungen FAWF Nr. 90/23 (https://repository.publisso.de/resource/frl:6483926/data); Vorname nicht ermittelt.
@@ -1570,6 +1692,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Zugang ungeklärt (Freie Fassung nicht gesucht/geprüft). Wofür: Kälber- und Jährlingsgewichte beim Rotwild (La Petite Pierre) in Abhängigkeit von der Dichte; Rotwild-Gegenstück zu pettorelli-2002 für den Körperweiser.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1034/j.1600-0587.2002.250407.x.
   Suche: `"Sex- and age-dependent effects of population density on life history traits of red deer" Bonenfant` · Kennung: `bonenfant-2002-rotwild-dichte-lebenslauf`
+- **Bonnot, Nadège C.; Hewison, A. J. Mark; Morellet, Nicolas; Gaillard, Jean-Michel; Debeffe, Lucie; Couriot, Ophélie; Cargnelutti, Bruno; Chaval, Yannick; Lourtet, Bruno; Kjellander, Petter; Vanpé, Cécile (2017):** Stick or twist: roe deer adjust their flight behaviour to the perceived trade-off between risk and reward. *Animal Behaviour* 124: 35-46.
+  DOI [10.1016/j.anbehav.2016.11.031](<https://doi.org/10.1016/j.anbehav.2016.11.031>) · ISSN 0003-3472 · Fundort <https://doi.org/10.1016/j.anbehav.2016.11.031>
+  Hindernis: Bezahlschranke. Wofür: Entdeckungs- und Fluchtauslösedistanzen besenderter Rehe bei Annäherung eines Menschen, abhängig von Offenheit, Nähe zu Straßen/Häusern und Äsungsqualität.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.anbehav.2016.11.031.
+  Suche: `"Stick or twist: roe deer adjust their flight behaviour" Bonnot 2017` · Kennung: `bonnot-2017-reh-fluchtverhalten`
 - **Bradshaw, Elizabeth L.; Bateson, Patrick (2000):** Welfare implications of culling red deer (Cervus elaphus). *Animal Welfare* 9: 3-24.
   DOI [10.1017/S0962728600022211](<https://doi.org/10.1017/S0962728600022211>)
   Hindernis: Bezahlschranke. Wofür: Anteil Rotwild mit zwei oder mehr Schüssen, Zeit bis zum Verenden und Anteil verletzt entkommener Stücke bei der Pirsch (nach Hinweis rund 11 %, 7 %, 2 %); Abgleich mit Aebischer 2014.
@@ -1697,6 +1824,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (Springer, kein freier Volltext gefunden). Wofür: Primärquelle der Äsungstypen (Konzentratselektierer, Mischäser, Grasfresser) für Reh und Rothirsch; Prüfung der Behauptung, beide seien ursprünglich Offenlandtiere (FC-Y21).
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/BF00378733.
   Suche: `Hofmann 1989 Oecologia ruminants concentrate selectors intermediate feeders` · Kennung: `hofmann-1989-aesungstypen-wiederkaeuer`
+- **Hothorn, Torsten; Müller, Jörg; Held, Leonhard; Möst, Lisa; Mysterud, Atle (2015):** Temporal patterns of deer–vehicle collisions consistent with deer activity pattern and density increase but not general accident risk. *Accident Analysis & Prevention* 81: 143-152.
+  DOI [10.1016/j.aap.2015.04.037](<https://doi.org/10.1016/j.aap.2015.04.037>) · ISSN 0001-4575 · Fundort <https://doi.org/10.1016/j.aap.2015.04.037>
+  Hindernis: Bezahlschranke. Wofür: Rehwildunfälle in Bayern nach Uhrzeit, Wochentag und Jahreszeit im Vergleich zur Aktivität – für die stündliche Unfallwahrscheinlichkeit bei Straßenquerung.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.aap.2015.04.037.
+  Anmerkung: Ergänzend: Steiner, Leisch, Hackländer 2014, Accident Analysis & Prevention 66:168–181, doi 10.1016/j.aap.2014.01.020 (Übersicht zu Monat, Tageszeit, Mond).
+  Suche: `"Temporal patterns of deer-vehicle collisions consistent with deer activity pattern" Hothorn 2015` · Kennung: `hothorn-2015-wildunfall-tageszeit-reh`
 - **Hupe, K.; Lang, Johannes (2012):** Stöberhunde im Einsatz: Schützenlust und Hundefrust. *Unsere Jagd*, Heft 12: 40–43.
   Hindernis: nur gedruckt (Zeitschriftenjahrgang 2012 nicht frei online gefunden). Wofür: GPS-Auswertung von Stöberhunden und Schützenverhalten auf Bewegungsjagden; Hundezahl und Rückkehrzeiten für die Simulation.
   Nachweis: teilweise bestätigt – Zitiert in Lang 2014, Beitr. Jagd- u. Wildforsch. 39, Literaturliste S. 344, https://www.zobodat.at/pdf/Beitr-Jagd-Wildforschung_39_0337-0345.pdf.
@@ -1727,6 +1860,18 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (Springer). Wofür: Aktivität und Raumnutzung von Wildschweinen unter Jagddruck.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10344-008-0204-9.
   Suche: `"How does hunting influence activity and spatial usage in wild boar" Keuling 2008` · Kennung: `keuling-2008-jagd-aktivitaet-wildschwein`
+- **Keuling, Oliver; Stier, Norman; Roth, Mechthild (2008):** Annual and seasonal space use of different age classes of female wild boar Sus scrofa L. *European Journal of Wildlife Research* 54(3): 403–412.
+  DOI [10.1007/s10344-007-0157-4](<https://doi.org/10.1007/s10344-007-0157-4>) · ISSN 1612-4642 · Fundort <https://doi.org/10.1007/s10344-007-0157-4>
+  Hindernis: Bezahlschranke (Springer, keine freie Fassung geprüft). Wofür: Begutachtete Fassung der Streifgebietswerte aus dem Abschlussbericht Mecklenburg; zur Prüfung der dort genannten Zahlen.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10344-007-0157-4.
+  Anmerkung: Online 2007, Heft 2008.
+  Suche: `"Annual and seasonal space use of different age classes of female wild boar" Keuling` · Kennung: `keuling-2008-wildschwein-streifgebiete-bachen`
+- **Keuling, Oliver; Lauterbach, Kirstin; Stier, Norman; Roth, Mechthild (2010):** Hunter feedback of individually marked wild boar Sus scrofa L.: dispersal and efficiency of hunting in northeastern Germany. *European Journal of Wildlife Research* 56(2): 159–167.
+  DOI [10.1007/s10344-009-0296-x](<https://doi.org/10.1007/s10344-009-0296-x>) · ISSN 1612-4642 · Fundort <https://doi.org/10.1007/s10344-009-0296-x>
+  Hindernis: Bezahlschranke (Springer, keine freie Fassung geprüft). Wofür: Abwanderungsdistanzen markierter Sauen; begutachtete Fassung der Berichtswerte.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10344-009-0296-x.
+  Anmerkung: Online 2009, Heft 2010.
+  Suche: `"Hunter feedback of individually marked wild boar" Keuling 2010` · Kennung: `keuling-2010-wildschwein-rueckmeldung-abwanderung`
 - **Kroth, Werner (1984):** Arbeit zur Bewertung von Schälschäden (Arbeitstitel).
   Hindernis: Zugang ungeklärt (Werk nicht eindeutig ermittelt). Wofür: Wertverlust geschälter Bestände (Bewertungsverfahren).
   Nachweis: unbestätigt.
@@ -2001,6 +2146,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/910311722.
   Anmerkung: 146, [51], 6 Bl.; Diss. A 1990.
   Suche: `"Beitrag zur Kenntnis der Ursachen des Schalenauswachsens beim Muffelwild" Dobiáš 1990` · Kennung: `dobias-1990-schalenauswachsen-muffelwild`
+- **Dubois, Michel; Gerard, Jean-François; Maublanc, Marie-Line (1992):** Seasonal movements of female Corsican mouflon (Ovis ammon) in a Mediterranean mountain range, southern France. *Behavioural Processes* 26(2-3): 155–165.
+  DOI [10.1016/0376-6357(92)90010-B](<https://doi.org/10.1016/0376-6357(92)90010-B>) · ISSN 0376-6357 · Fundort <https://doi.org/10.1016/0376-6357(92)90010-B>
+  Hindernis: Bezahlschranke (Elsevier, keine freie Fassung geprüft). Wofür: Jahreszeitliche Verlagerungen der Mufflonschafe; Vergleich mit den Wechseln zwischen Sommer- und Wintereinständen.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/0376-6357(92)90010-B.
+  Suche: `"Seasonal movements of female Corsican mouflon" Dubois 1992` · Kennung: `dubois-1992-mufflon-saisonale-wanderungen`
 - **Edelhoff, Hendrik; Zachos, Frank E. (2020):** Genetische Untersuchung des Rotwilds in Schleswig-Holstein (Titel ungeprüft).
   Hindernis: Zugang ungeklärt. Wofür: Genfluss und effektive Populationsgröße des Rotwilds in Schleswig-Holstein; Vergleich mit Thüringer Einstandsgebieten.
   Nachweis: unbestätigt.
@@ -2021,6 +2171,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/1160333394.
   Anmerkung: Neueste Auflage gewählt (4. Aufl. [2018], 200 S.; mit einem Beitrag von B. Böer). Frühere Auflagen 2001, 2005, 2011.
   Suche: `"Der Waschbär" Hohmann Bartussek 2018 Oertel Spörer` · Kennung: `hohmann-2018-waschbaer`
+- **Jędrzejewski, Włodzimierz; Schmidt, Krzysztof; Okarma, Henryk; Kowalczyk, Rafał (2002):** Movement pattern and home range use by the Eurasian lynx in Bialowieza Primeval Forest (Poland). *Annales Zoologici Fennici* 39: 29–41.
+  ISSN 0003-455X · Fundort <https://www.sekj.org/PDF/anzf39/anzf39-029p.pdf>
+  Hindernis: Zugang ungeklärt (frei angegebene Datei beim Prüfabruf nicht erreichbar (HTTP 404)). Wofür: Tagesstrecken, Geschwindigkeit und täglich genutzter Anteil des Streifgebiets des Luchses nach Jahreszeit und Riss; einzige bekannte Primärquelle zur Tagesstrecke des Luchses in Mitteleuropa.
+  Nachweis: teilweise bestätigt – Suchtreffer mit Verlagsadresse https://www.sekj.org/PDF/anzf39/anzf39-029p.pdf; Crossref ohne DOI-Eintrag.
+  Suche: `"Movement pattern and home range use by the Eurasian lynx" Annales Zoologici Fennici 39 2002` · Kennung: `jedrzejewski-2002-luchs-bewegung-bialowieza`
 - **Kéry, Marc; Gardner, Beth; Stoeckle, Tabea; Weber, Darius; Royle, J. Andrew (2011):** Use of Spatial Capture-Recapture Modeling and DNA Data to Estimate Densities of Elusive Animals. *Conservation Biology* 25(2): 356–364.
   DOI [10.1111/j.1523-1739.2010.01616.x](<https://doi.org/10.1111/j.1523-1739.2010.01616.x>) · ISSN 0888-8892 · Fundort <https://doi.org/10.1111/j.1523-1739.2010.01616.x>
   Hindernis: Bezahlschranke. Wofür: Wildkatzendichte aus Lockstock-Genetik mit räumlichem Fang-Wiederfang (Basler Jura, 29 je 100 km² laut Maronde u. a. 2020); Gegenstück zur Kamera-Methode.
@@ -2115,6 +2270,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/ps.4270.
   Anmerkung: Online 2016 erschienen, Heft 2017.
   Suche: `"A historical perspective on the effects of trapping and controlling the muskrat"` · Kennung: `vanloon-2017-bisam-fang-historisch`
+- **Wahlström, L. Kjell; Liberg, Olof (1995):** Patterns of dispersal and seasonal migration in roe deer (Capreolus capreolus). *Journal of Zoology* 235(3): 455-467.
+  DOI [10.1111/j.1469-7998.1995.tb01762.x](<https://doi.org/10.1111/j.1469-7998.1995.tb01762.x>) · ISSN 0952-8369 · Fundort <https://doi.org/10.1111/j.1469-7998.1995.tb01762.x>
+  Hindernis: Bezahlschranke. Wofür: Klassische Werte zu Abwanderungsanteil, -alter und -distanz von Jährlingen nach Geschlecht sowie saisonaler Wanderung (Schweden) – Vergleich zu den französischen Werten.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1469-7998.1995.tb01762.x.
+  Suche: `"Patterns of dispersal and seasonal migration in roe deer" Wahlström Liberg 1995 Journal of Zoology` · Kennung: `wahlstroem-liberg-1995-reh-abwanderung-wanderung`
 - **Wotschikowsky, Ulrich (2013):** Rückkehr der Wölfe – werden die Jäger überflüssig?
   Hindernis: Zugang ungeklärt (Vortragsunterlage zum Wald-Wild-Kurs 2013 des Schweizerischen Forstvereins; frühere Webadresse beim Forstverein liefert 404). Wofür: Wolfszahlen und Wirkung auf Schalenwildstrecken in der Lausitz.
   Nachweis: teilweise bestätigt – Literaturverzeichnis von Kupferschmid & Bollmann 2016, https://www.dora.lib4ri.ch/wsl/dload/wsl:5484/PDF/view.
@@ -2173,6 +2333,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/454318510.
   Anmerkung: 68 S. Die Angabe „Scheer (1951/52)“ umfasst vermutlich auch die vorläufige Mitteilung Scheer, G. (1951), Die Vogelwarte 16: 13–15, zur Zeitdifferenz zwischen Erwachen und Gesangsbeginn (frei bei Zobodat: https://www.zobodat.at/pdf/Vogelwarte_16_1951_0013-0015.pdf) und die zugrunde liegende Darmstädter Dissertation „Der Frühgesang der Vögel in seiner Abhängigkeit von äusseren und inneren Faktoren“ (1952, Maschinenschrift, DNB https://d-nb.info/480269351).
   Suche: `Scheer "Abhängigkeit des Frühgesanges der Vögel" Biologische Abhandlungen 1952` · Kennung: `scheer-1952-fruehgesang`
+- **Thiel, Dominik; Jenni-Eiermann, Susanne; Braunisch, Veronika; Palme, Rupert; Jenni, Lukas (2008):** Ski tourism affects habitat use and evokes a physiological stress response in capercaillie Tetrao urogallus: a new methodological approach. *Journal of Applied Ecology* 45(3): 845–853.
+  DOI [10.1111/j.1365-2664.2008.01465.x](<https://doi.org/10.1111/j.1365-2664.2008.01465.x>) · Fundort <https://doi.org/10.1111/j.1365-2664.2008.01465.x>
+  Hindernis: Bezahlschranke (Wiley, Abonnement). Wofür: Meidungsabstände und Stresshormone des Auerhuhns gegenüber Wintersport im Schwarzwald; Primärquelle für Werte, die Coppes 2018 aufgreift.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1365-2664.2008.01465.x.
+  Suche: `"Ski tourism affects habitat use and evokes a physiological stress response in capercaillie"` · Kennung: `thiel-2008-skitourismus-auerhuhn`
 - **Vellinga, Willem-Pier; Planqué, Robert; Pieterse, S.; Jongsma, J. (2017):** www.xeno-canto.org: a decade on. *Neotropical Birding* 21: 40–47.
   Hindernis: Zugang ungeklärt (Mitgliederzeitschrift des Neotropical Bird Club; freie Fassung nicht gefunden). Wofür: Geschichte, Umfang und Nutzungsbedingungen der Tonsammlung xeno-canto.
   Nachweis: teilweise bestätigt – Literaturangabe im GBIF-Datensatz „Xeno-canto – Bird sounds from around the world“ https://api.gbif.org/v1/dataset/b1047888-ae52-4179-9dd5-5448ea342a24.
@@ -2516,6 +2681,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/940512866.
   Anmerkung: Loseblattwerk seit 1991. Die bisherige Angabe „Zimmermann (Hrsg.)“ trifft nicht zu: Herausgeber sind laut DNB Clemm, Etzbach (DNB schreibt „Etzcach“), Faßbender, Messerschmidt und Schmidt-Räntsch; Zimmermann ist vermutlich Bearbeiter der Kommentierung zu § 9 GBBerG (nicht geprüft).
   Suche: `"Rechtshandbuch Vermögen und Investitionen in der ehemaligen DDR" § 9 GBBerG Beck Loseblatt` · Kennung: `clemm-laufend-rechtshandbuch-vermoegen-ddr`
+- **Dahm, Stefan; Elsasser, Peter; Englert, Hermann; Küppers, Johannes-Gustav; Thoroe, Carsten (1999):** Belastungen der Forstbetriebe aus der Schutz- und Erholungsfunktion des Waldes. Münster-Hiltrup: Landwirtschaftsverlag. (Angewandte Wissenschaft 478). S. 75.
+  ISBN 3-7843-0478-8 · DNB <https://d-nb.info/95644511X>
+  Hindernis: nur gedruckt (kein Digitalisat gefunden; Bibliothek). Wofür: Zwischenstand der Belastungsrechnung Ende der 1990er-Jahre (nach Dög u. a. 2016 rund 3,4–3,8 €/ha); erklärt den methodischen Bruch zu den älteren Studien.
+  Nachweis: verifiziert – DNB https://d-nb.info/95644511X.
+  Anmerkung: Autorenliste nach dem Literaturverzeichnis von Dög u. a. 2016; DNB nennt nur Dahm als Mitwirkenden.
+  Suche: `"Belastungen der Forstbetriebe aus der Schutz- und Erholungsfunktion des Waldes" Dahm Elsasser Englert Küppers Thoroe 1999` · Kennung: `dahm-1999-belastungen-schutz-erholung`
 - **Deutsche Vereinigung für Wasserwirtschaft, Abwasser und Abfall (DWA) (o. J.):** Arbeitsblatt DWA-A 904-1: Richtlinien für den Ländlichen Wegebau (RLW), Teil 1. DWA, Hennef.
   Hindernis: Bezahlschranke. Wofür: Technische Regeln für Wegeentwässerung, Durchlässe, Mulden und Querabschläge, auf die GAK-Rahmenplan und Förderrichtlinien verweisen.
   Nachweis: teilweise bestätigt – GAK-Rahmenplan 2026–2029, FB 5 B 1.4.2 (S. 138) verweist auf „DWA-A 904“.
@@ -2585,6 +2756,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke. Wofür: Risikogerechte Versicherungsprämien für Nadelholzbestände in Südwestdeutschland nach Alter und Baumart; Grundlage für eine Prämienkalkulation in der Simulation (alltag/versicherungen.md).
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.forpol.2004.05.009.
   Suche: `Holecy Hanewinkel 2006 forest management risk insurance model southwest Germany` · Kennung: `holecy-2006-forest-risk-insurance-model`
+- **Job, Hubert; Woltering, Manuel; Harrer, Bernhard (2009):** Regionalökonomische Effekte des Tourismus in deutschen Nationalparken. Münster: BfN-Schriftenvertrieb im Landwirtschaftsverlag. (Naturschutz und Biologische Vielfalt 76).
+  ISBN 978-3-7843-3976-4 · DNB <https://d-nb.info/999172530>
+  Hindernis: nur gedruckt (Verkaufsband (DNB: kart., 18 EUR); kein freier Volltext gefunden). Wofür: Ausführliche Ergebnisse der Zählung und Befragung 2007 im Nationalpark Hainich (Standorte, Tagesgang, Wochenende, Hochrechnung auf 290.000 Besuchstage), die BfN-Skripten 431 nur zusammengefasst wiedergibt.
+  Nachweis: verifiziert – DNB SRU https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&query=tit%3D%22Regional%C3%B6konomische%20Effekte%20des%20Tourismus%20in%20deutschen%20Nationalparken%22.
+  Suche: `"Regionalökonomische Effekte des Tourismus in deutschen Nationalparken" Job Woltering Harrer 2009` · Kennung: `job-2009-regionaloekonomische-effekte-nationalparke`
 - **Kaiser, B.; Sturm, K. (1999):** Betriebsvergleich Stadtwald Lübeck (Arbeitstitel).
   Hindernis: Zugang ungeklärt (Fundort und Veröffentlichungsform unbekannt). Wofür: Früher Wirtschaftlichkeitsvergleich des Lübecker Konzepts der naturnahen Waldnutzung.
   Nachweis: unbestätigt.
@@ -2607,6 +2783,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/550388222.
   Anmerkung: Loseblattsammlung seit 1977, laufend ergänzt (zuletzt 2026, Lfg. 1, DNB 1428161163). DNB nennt „Karl-Günther Kolodziejcok [und 5 weitere]“; laut bisheriger Angabe gehören Endres, Krohn und Bendomir-Kahlo zu den Bearbeitern (Vornamen nicht geprüft).
   Suche: `"Naturschutz, Landschaftspflege und einschlägige Regelungen des Jagd- und Forstrechts" Kolodziejcok Loseblatt Erich Schmidt` · Kennung: `kolodziejcok-laufend-naturschutz-jagd-forstrecht`
+- **Kroth, Werner; Fischer, Hubert; Bartelheimer, Peter (1984):** Belastungen der Forstwirtschaft aus der Schutz- und Erholungsfunktion: Untersuchung der Belastungen der Forstbetriebe aus der Schutz- und Erholungsfunktion des Waldes. Münster-Hiltrup: Landwirtschaftsverlag. (Angewandte Wissenschaft 298). S. 83.
+  ISBN 3-7843-0298-X · DNB <https://d-nb.info/840940610>
+  Hindernis: nur gedruckt (kein Digitalisat gefunden; Bibliothek). Wofür: Erste bundesweite Erhebung der Belastungen aus Erholungs- und Schutzfunktion; Vergleichspunkt für die Entwicklung seit den 1980er-Jahren.
+  Nachweis: verifiziert – DNB https://d-nb.info/840940610.
+  Anmerkung: Nicht identisch mit dem Eintrag kroth-1984-schaelschaeden-bewertung (dort nur in der Anmerkung erwähnt).
+  Suche: `"Belastungen der Forstwirtschaft aus der Schutz- und Erholungsfunktion" Kroth Fischer Bartelheimer 1984 Angewandte Wissenschaft 298` · Kennung: `kroth-1984-belastungen-schutz-erholung`
 - **Kuratorium für Technik und Bauwesen in der Landwirtschaft e. V. (KTBL) (2018):** Faustzahlen für die Landwirtschaft. Darmstadt: KTBL.
   ISBN 978-3-945088-59-3 · DNB <https://d-nb.info/1168921643>
   Hindernis: Bezahlschranke (Kaufwerk (Listenpreis laut DNB 30 €); XIV, 1385 Seiten). Wofür: Investitionsbedarf und Nutzungsdauer landwirtschaftlicher Betriebsgebäude (Maschinenhalle, Lagerhalle, Unterstand) als deutsche Vergleichswerte zu NHK 2010 und den österreichischen Pauschalkostensätzen.
@@ -2636,6 +2818,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/1103695991.
   Anmerkung: Sonderheft der AFZ-DerWald vom 30.05.2016, 119 S.
   Suche: `17. KWF-Tagung Tagungsführer Roding 2016 AFZ-DerWald 10/11` · Kennung: `kwf-2016-tagungsfuehrer-17`
+- **Landesbetrieb HessenForst (2016):** Geschäftsanweisung 04/2016 (Abschnitt N 55.7: Veranstaltungen im Staatswald, Kostenpauschalen).
+  Hindernis: nicht veröffentlicht (interne Dienstanweisung; nur auszugsweise in einem Rechtsgutachten wiedergegeben). Wofür: Original der Veranstaltungspauschalen (60/100/250 €) im hessischen Staatswald; prüfen, ob noch gültig.
+  Nachweis: teilweise bestätigt – erdel-2023-rechtsgutachten-wanderveranstaltungen-hessen, S. 1–2 (wörtliche Wiedergabe).
+  Anmerkung: Eventuell über Anfrage nach dem Hessischen Informationsfreiheitsrecht oder eine Landtagsanfrage zugänglich.
+  Suche: `HessenForst Geschäftsanweisung 04/2016 N 55.7 Veranstaltungen Pauschale` · Kennung: `hessenforst-2016-ga-04-2016-veranstaltungen`
 - **Landesforsten Rheinland-Pfalz (2022):** Standardkostensätze Wegeinstandsetzung je Schadstufe (Anlage 2 zum Handbuch Walderschließung 1.2).
   Hindernis: nicht veröffentlicht (Im veröffentlichten Handbuch nicht abgedruckt; interne Anlage). Wofür: Kostensätze je Laufmeter für Instandsetzung nach Wegezustand; würde die Lücke zwischen Zustandsklassen (KWF-Merkblatt 26) und Kosten schließen.
   Nachweis: teilweise bestätigt – Handbuch Walderschließung 1.2, S. 38–39 (https://lms.wald.rlp.de/pluginfile.php/9097/mod_resource/content/1/20220826_Handbuch_Walderschlie%C3%9Fung_1.2_freigegeben.pdf).
@@ -3082,6 +3269,12 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Hindernis: frei, von Hand abrufbar (Open Access (CC BY-NC-ND 4.0), Verlagsseite beim automatischen Abruf hinter einer Browserprüfung). Wofür: Anteil der vorbeiziehenden Tiere, die eine Kamera tatsächlich auslösen, und Einfluss der Montagehöhe; für eine Fehlerquote 'Tier da, aber kein Bild'.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/rse2.81.
   Suche: `"An evaluation of camera trap performance" Jacobs Ausband 2018` · Kennung: `jacobs-2018-kamerafallen-leistung-hoehe`
+- **Jayakody, Sevvandi; Sibbald, Angela M.; Gordon, Iain J.; Lambin, Xavier (2008):** Red deer Cervus elephus vigilance behaviour differs with habitat and type of human disturbance. *Wildlife Biology* 14(1): 81–91.
+  DOI [10.2981/0909-6396(2008)14\[81:RDCEVB\]2.0.CO;2](<https://doi.org/10.2981/0909-6396(2008)14[81:RDCEVB]2.0.CO;2>) · Fundort <https://doi.org/10.2981/0909-6396(2008)14[81:RDCEVB]2.0.CO;2>
+  Hindernis: frei, von Hand abrufbar (Wildlife Biology ist seit Langem frei zugänglich; die Plattform BioOne verweigert aber den automatischen Abruf (Bot-Schutz). Lizenz in Crossref nicht angegeben.). Wofür: Wachsamkeit und Reaktion von Rotwild auf Wanderer, Fahrzeuge und andere Störquellen nach Habitattyp (Schottland). Ergänzt meisingset-2022 und sibbald-2011 um Werte für unterschiedliche Störungsarten, besonders Fahrzeuge.
+  Nachweis: verifiziert – Crossref-Suche https://api.crossref.org/works/10.2981/0909-6396(2008)14[81:rdcevb]2.0.co;2 (Titel, Autoren, Band, Heft, Seiten).
+  Anmerkung: Schreibfehler „elephus“ steht so im Originaltitel.
+  Suche: `"Red deer Cervus elephus vigilance behaviour differs with habitat and type of human disturbance" Jayakody 2008` · Kennung: `jayakody-2008-rotwild-wachsamkeit-stoerung`
 - **Kanton St. Gallen (2020):** Handbuch Wildschadenverhütungsmassnahmen.
   Hindernis: frei, von Hand abrufbar (Server sg.ch antwortete auf automatische Abrufe nicht (Zeitüberschreitung); von Hand versuchen). Wofür: Kosten und Haltbarkeiten von Einzelschutzmitteln aus Schweizer Praxis, Ergänzung zu Zürcher Wald 2014 und Aargau 2025.
   Nachweis: unbestätigt.
@@ -3277,6 +3470,12 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Hindernis: frei, von Hand abrufbar (frei auf eDiss Göttingen, automatischer Abruf früher abgewiesen). Wofür: Genetische Isolation von Rotwildvorkommen durch Zerschneidung (auch Thüringer Vorkommen).
   Nachweis: verifiziert – DNB https://d-nb.info/1255847034.
   Suche: `"Impacts of landscape fragmentation on red deer" Westekemper Dissertation Göttingen 2022` · Kennung: `westekemper-2022-landschaftsgenetik-rotwild`
+- **Černe, Blaž; Hafner, Miran (2015):** Vplivi okoljskih dejavnikov na velikost skupin jelenjadi (Cervus elaphus L.) v vzhodnih Karavankah in Kamniško-Savinjskih Alpah: Impacts of environmental factors of red deer (Cervus elaphus L.) group size in the eastern Karavanke and the Kamnik Savinian Alps. *Gozdarski vestnik* 73(3): 155–169.
+  ISSN 0017-2723 · URN URN:NBN:SI:DOC-RSVSZ6YI · Fundort <https://www.dlib.si/details/URN:NBN:SI:DOC-RSVSZ6YI>
+  Hindernis: frei, von Hand abrufbar (Digitalisat in der Slowenischen Digitalen Bibliothek (dLib), Rechtehinweis „In Copyright“; der PDF-Link liefert beim automatischen Abruf nur eine HTML-Seite.). Wofür: 3 695 Rudelbeobachtungen von Rotwild in den Ostalpen: Rudelgrößen nach Jahreszeit und Rudeltyp (Kahlwild, Hirsche, gemischt) und Einflussgrößen (Äsung, Deckung, Dichte, Jagd). Liefert Rudelgrößen im Jahreslauf, die bisher fehlen.
+  Nachweis: verifiziert – dLib-Metadaten https://dlib.si/URN:NBN:SI:DOC-RSVSZ6YI/EDM/JSON (Titel, Autoren, Band 73, Heft 3, S. 155–169, ISSN, Rechtehinweis).
+  Anmerkung: Reihenfolge der Autoren in den dLib-Metadaten alphabetisch, im Artikel möglicherweise Hafner vor Černe; Kennung bei Bedarf anpassen.
+  Suche: `"velikost skupin jelenjadi" Gozdarski vestnik 2015 Karavanke` · Kennung: `cerne-2015-rotwild-rudelgroesse-slowenien`
 
 ### Vögel, Klanglandschaft und akustisches Monitoring
 
@@ -3436,6 +3635,11 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
 
 ### Recht, Betrieb, Ökonomie und Holzernte
 
+- **Altenbrunn, Kerstin; Elsasser, Peter (2021):** Technische Dokumentation des Modells ReWaLe (Thünen Working Paper 178). (Thünen Working Paper 178).
+  Hindernis: frei, von Hand abrufbar (frei bei openagrar.de bzw. thuenen.de; beim Abruf Zeitüberschreitung bzw. 429). Wofür: Abschnitt zur ReWaLe-Befragung zum Erholungsverhalten (Besuchshäufigkeit, Entfernungsverteilung der Waldbesuche) für ein Modell der Besucher je Wald aus dem Einzugsgebiet.
+  Nachweis: teilweise bestätigt – Websuche (Kurzbeschreibung auf thuenen.de/openagrar.de); Titel sinngemäß, nicht am Dokument geprüft.
+  Anmerkung: Titel sinngemäß aus der Kurzbeschreibung.
+  Suche: `Thünen Working Paper 178 Altenbrunn Elsasser ReWaLe` · Kennung: `altenbrunn-2021-thuenen-wp-178-rewale`
 - **Bayerisches Staatsministerium für Umwelt und Verbraucherschutz / StMELF (2022):** Vertragsnaturschutzprogramm Wald – Merkblatt mit Fördersätzen (Biotopbäume, Totholz, Nutzungsverzicht).
   Hindernis: frei, von Hand abrufbar (Merkblatt-PDF liefert bei automatischem Abruf HTML; Förderdatenbank leitet auf eine Bot-Prüfung um). Wofür: Euro-Beträge je Biotopbaum nach Baumart und BHD prüfen (FC-AA22) und mit Thüringer Vertragsnaturschutz vergleichen.
   Nachweis: teilweise bestätigt – Richtlinie VNPWaldR 2021 (Steckbrief stmuv-stmelf-2021-vnpwaldr) verweist auf die Beträge.
@@ -3445,6 +3649,12 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: unbestätigt – Fachpresse top agrar 24.06.2021 (Vorgängerausgabe).
   Anmerkung: Maklerauswertung, Methode offenlegen lassen.
   Suche: `Colliers "Forst-Marktbericht" 2023 2024 PDF` · Kennung: `colliers-2023-forst-marktbericht`
+- **Elsasser, Peter (2020):** Thünen Report 79 (regionalisierte Bewertung der Waldleistungen in Deutschland). Johann Heinrich von Thünen-Institut. (Thünen Report 79).
+  freie Fassung <https://www.thuenen.de/media/publikationen/thuenen-report/Thuenen_Report_79.pdf>
+  Hindernis: frei, von Hand abrufbar (Server des Thünen-Instituts antwortete beim Abruf mit 429 (zu viele Anfragen) bzw. Weiterleitungsschleife; Repositorium openagrar.de nicht erreichbar (Zeitüberschreitung)). Wofür: Anteil der Waldbesucher an der Bevölkerung, Besuchshäufigkeit und Entfernung zum Wald je Gemeinde; Grundlage für Besucherzahlen je Wald aus der Bevölkerung im Umkreis.
+  Nachweis: teilweise bestätigt – Adresse und Kurzbeschreibung aus Websuche (thuenen.de, Thuenen_Report_79.pdf); Titel und Autorenliste nicht am Dokument geprüft.
+  Anmerkung: Genauer Titel und weitere Autoren offen.
+  Suche: `Thünen Report 79 Elsasser 2020 Waldleistungen Bewertung` · Kennung: `elsasser-2020-thuenen-report-79`
 - **Europäische Kommission (2026):** Frequently Asked Questions: Implementation of the EU Deforestation Regulation: Version 5 – April 2026.
   freie Fassung <https://transition-pathways.europa.eu/system/files/media/document/2026-08/FAQ-UPDATE-5th-Iteration-EN.pdf>
   Hindernis: frei, von Hand abrufbar (frei auf einem Portal der Europäischen Kommission). Wofür: Antworten der Kommissionsdienststellen zu Pflichten von Waldbesitzern und Zusammenschlüssen nach EUDR.

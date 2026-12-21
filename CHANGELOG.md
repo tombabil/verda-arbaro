@@ -6,6 +6,8 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Besucher im Wald: Zahlen, Wirkung auf Wild, Wege und Brandrisiko, Lenkung und Einnahmen (91 Kennzahlen).
+- Raumnutzung und Bewegung des Wilds: Streifgebiete, Tagesgang, Fluchtverhalten und Vorschlag für ein Bewegungsmodell (65 Kennzahlen).
 - Jagdablauf: Aufwand und Erfolg, Organisation der Bewegungsjagd, Jäger und Entgelte, Jagdtechnik (87 Kennzahlen).
 - Tageswetter in Thüringen: Auswertung von sieben Wetterstationen, Auslöseschwellen, Arbeitswetter, Wetter und Wild; Werkzeuge für Auswertung und Wettergenerator (642 Kennzahlen).
 - Praxisstimmen: zehn weitere Videos ausgewertet (260 insgesamt), vor allem zum Wasserrückhalt.

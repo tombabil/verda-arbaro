@@ -321,7 +321,7 @@ Alle folgenden Quellen sind nach Angabe der Bearbeiter frei, scheiterten aber an
 - Betreuungsentgelte von ThüringenForst außer 5. DVO; Mitgliedsbeiträge Thüringer FBG (teilweise 19.12.2026: Einzelbeispiel FBG Vogtland, Beitragsordnung 2006, `rn-kosten-fbg-*`; Waldbesitzerverband `rn-kosten-wbv-th-*`); Kosten einer PEFC-, FSC- oder Naturland-Teilnahme (teilweise: PEFC-Gebührenordnung 2026 `rn-kosten-pefc-*`, FSC nur Schätzung `rn-kosten-fsc-gruppe`, Naturland offen); zertifizierte Fläche in Thüringen (Stand Oktober 2014 belegt: 356.230 ha PEFC = 69 %, 619 Teilnehmer, Kennzahlen `pefc15-zertifiziert-*`; aktueller Wert und FSC-Fläche fehlen).
 - Nicht selbst geprüft (andere Blöcke): PEFC-Waldbericht S. 88 (100.000 ha KWM-Teilnahme), BGH KVR 38/17, Steckbrief `tls-2025-pm-holzeinschlag-2024` (82 % Schadholz 2024), FNR-Meldung zu KWM (Pressemitteilung der Ministerien lesen).
 - Honorierung von Ökosystemleistungen: Hat der Bund den WBW-Vorschlag einer zustandsbezogenen, gestuften Honorierung der Angepasstheit (WBW 2021, S. 127, S. 146) umgesetzt oder verworfen? Verhältnis zum KWM; aktuelle Förderzahl je ha im Privatwald (WBW nennt 9 €/ha für 2017, nur Privatwald > 200 ha).
-- Erholungsleistung: Elsasser et al. 2021 (211 €/ha Zahlungsbereitschaft) und Dög et al. 2016 (13 €/ha Kosten) im Original lesen.
+- Erholungsleistung: Elsasser et al. 2021 (211 €/ha Zahlungsbereitschaft) und Dög et al. 2016 (13 €/ha Kosten) im Original lesen. Teilweise erledigt am 21.12.2026: Elsasser u. a. 2021 nennen als Mittel der Kreise 9,9 Tsd. €/km² im Jahr, die 211 €/ha stehen so nicht im Artikel; die 13 €/ha entsprechen nur dem verbuchten Erholungsaufwand im Körperschaftswald (2011: 12,59 €/ha), die Gesamtbelastung durch Schutz und Erholung liegt bei 45–52 €/ha. Stellen, die die alten Werte nennen, sind noch anzupassen.
 - Abweichungen in `oekonomie/zuwachs-und-nutzung-bwi4.md` beobachten (Zuwachs 9,4 gegenüber 9,23 m³/ha/a; Ursachen des Zuwachsrückgangs).
 - PEFC-Bericht 2015: Abgrenzung des Durchschnittserlöses 2004–2013 (Tab. 4.50, S. 148: 2013 59,0 €/fm, Erntekosten 23,00 €/fm) gegenüber der Lageberichtsreihe ab 2015 („ohne Selbstwerbung“) klären, bevor beide als eine Zeitreihe genutzt werden.
 - Beförsterung 2014: PEFC-Bericht 2015 (S. 48) 9.684 Verträge / rund 183.000 ha, Landtagsantwort Drs. 7/8940 für 2014 zusammen 9.116 Verträge / 175.300 ha; Stichtage klären (`alltag/betreuung-thueringenforst-fbg.md`).
@@ -1015,4 +1015,22 @@ Vier Einträge (Jagdaufwand und Erfolg; Organisation und Zahlen der Bewegungsjag
 - **Berichtigt:** Signalkleidung und Kugelfang stehen in der Unfallverhütungsvorschrift Jagd nur im Hinweis, verbindlich sind das farbliche Abheben aller Beteiligten und das Schießen erst, wenn niemand gefährdet wird; die 27 % guter Schüsse stammen aus einer zweiten Studie; Nachtflug von Drohnen ist mit grünem Blinklicht erlaubt.
 - **Zu beachten:** Der Vorschlag für die Erfolgswahrscheinlichkeit je Ansitz kombiniert belegte Faktoren (Dichte, Monat, Entfernung, Flucht) mit gekennzeichneten Annahmen (Ort, Bestand, Wetter, Jagddruck). Jägerzahl, Altersdurchschnitt und Ausbildungskosten sind Verbandsangaben.
 - **Nicht belegt:** Stunden je Stück bei der Pirsch und nach Tageszeit, Wetter und Mond; ein kontrollierter Vergleich von Regiejagd, Pacht und Begehungsschein; Zeitstudien zu Aufbrechen und Bergen; Jagdunfälle nach Jagdart in Deutschland; Verkehrssicherung bei Bewegungsjagden in Thüringen; heutige Entgelte von ThüringenForst; Wirkung von Nachtsichttechnik und Schalldämpfern auf Strecke und Störung.
+
+## Nach der Recherche zu Besuchern im Wald (21.12.2026)
+
+Zwei Einträge (Besucherzahlen und Wirkung; Besucherlenkung), 91 Kennzahlen, 60 Quellen.
+
+- **Berichtigt:** Die 7 % gestörter Waldbesucher beziehen sich auf Störung durch irgendetwas; durch die jeweils andere Nutzergruppe fühlten sich nur 2,6–2,7 % gestört. Autorenzeile eines Steckbriefs korrigiert; Brandursachen in Thüringen um die Bundesstatistik 2025 ergänzt.
+- **Zu beachten:** Für Thüringen gibt es kaum Zählungen (Hainich nur 2007 und 2008, Rennsteig keine veröffentlichte Sommerzählung). Wie die Besucherzahl je Wegabschnitt mit der Entfernung zum Parkplatz abnimmt, ist eine Annahme. Der Anteil der Besucher an den Brandursachen ist eine eigene Rechnung aus den Bundesübersichten.
+- **Zu prüfen:** Vorname der Erstautorin eines Steckbriefs zur bayerischen Bevölkerungsbefragung.
+- **Nicht belegt:** Fluchtdistanz des Rehs in Mitteleuropa; ein direkter Nachweis, dass Erholung den Verbiss erhöht; Zahl wilder Trails und Sanierungskosten; Müll je km Weg; Wirkung von Parkgebühren; Thüringer Gebühren für Veranstaltungsgenehmigungen und Entgelte für Mountainbike-Strecken.
+
+## Nach der Recherche zu Raumnutzung und Bewegung des Wilds (21.12.2026)
+
+Ein Eintrag mit Kennwerten je Art und einem Vorschlag für ein Bewegungsmodell, 65 Kennzahlen, 65 Quellen.
+
+- **Berichtigt:** Tagesgang des Rotwilds jetzt durch Telemetrie belegt; Fluchtdistanzen für Rotwild und Muffel am Volltext gelesen; Wolfsterritorien in der Lausitz 2019–2021 nur noch 139 km².
+- **Widersprüche zu den Annahmen des Wildmoduls, beim Modulumbau zu beheben:** Die Spanne des Reh-Streifgebiets mischt Kerngebiet und Gesamtgebiet, und der Wert von 351 ha gilt nur für geringe Dichte im Nationalpark (in Agrar- und Mischlandschaft 53–181 ha), der Austausch mit dem Umland wird dadurch zu stark; für Rotwild gibt es Thüringer Werte (Hirsche 3.198 ha, Alttiere 720 ha, andere Methode); Wildschwein 460 ha statt 700 ha aus einem Literaturzitat; die Begründung „keine Streifgebietsgröße“ für Dam- und Muffelwild ist überholt.
+- **Zu beachten:** Die Form des Bewegungsmodells (vier Zustände, Zug zur Gebietsmitte, Verhältnis Äsen zu Ziehen, Abstand Einstand–Äsung) ist eine Annahme; Tagaktivitätswerte des Wildschweins aus verschiedenen Studien messen verschiedene Größen. In jagdfreien Gebieten waren Rehe überwiegend tagaktiv.
+- **Nicht belegt:** Fluchtdistanzen von Reh, Damwild und Wildschwein; Rudelgrößen des Rotwilds nach Monat; Abstand und Uhrzeit des Wechsels zwischen Einstand und Äsung; Telemetrie in Thüringen außer Rotwild; Nutzung von Suhle, Salzlecke und Wildacker.
 
