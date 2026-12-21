@@ -2,9 +2,9 @@
 titel: Wasser und Landschaft – Überblick über die Eingriffe eines Waldbesitzers (Recht, Förderung, Spieleignung)
 thema: wasser-landschaft
 status: schaetzung
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringen; Deutschland (Bundesrecht und Bundesförderung); Vergleichswerte aus Bayern, Sachsen, Hessen, Baden-Württemberg und der Schweiz
-quellen: [whg-2026, bnatschg-2026, thuerwg-2026-gewaesserunterhaltung, thuerwaldg-2026-amtlich, tmuenf-2025-frl-forst, bmuv-2024-rl-kwm-plus, bmukn-2026-frl-ank-auen, bmukn-2026-frl-palu, bmuv-2024-frl-1000-moore, tmuen-2023-frl-enl, tmuenf-2026-frl-aktion-fluss, tmuenf-frl-fliessgewaesserdurchgaengigkeit-dritte, tlt-2025-drs-8-2329-richtlinie-biber, bundesregierung-2022-moorschutzstrategie]
+quellen: [whg-2026, thuerwg-2021-juris-gesamtausgabe, bnatschg-2026, thuerwg-2026-gewaesserunterhaltung, thuerwaldg-2026-amtlich, tmuenf-2025-frl-forst, bmuv-2024-rl-kwm-plus, bmukn-2026-frl-ank-auen, bmukn-2026-frl-palu, bmuv-2024-frl-1000-moore, tmuen-2023-frl-enl, tmuenf-2026-frl-aktion-fluss, tmuenf-frl-fliessgewaesserdurchgaengigkeit-dritte, tlt-2025-drs-8-2329-richtlinie-biber, bundesregierung-2022-moorschutzstrategie]
 ---
 
 # Wasser und Landschaft – Überblick
@@ -15,6 +15,7 @@ Dieser Ordner beschreibt sieben Gruppen von Eingriffen, mit denen ein Waldbesitz
 
 - Waldmoore: „Waldmoore – Wiedervernässung, Treibhausgase, Bäume“ (dieser Ordner)
 - Biber: „Biber im Wald“ (dieser Ordner)
+- Wasserrückhalt (dieser Ordner, ergänzt 2026-12-21): „Wasserhaushalt nach Baumart und Bestandesstruktur“ (`wasserhaushalt-nach-baumart-und-bestandesstruktur.md`), „Wald und Hochwasser – Abflussbildung“ (`wald-und-hochwasser-abflussbildung.md`), „Wege, Rückegassen und Befahrung als Abflusswege“ (`wege-rueckegassen-befahrung-als-abflusswege.md`), „Maßnahmen des dezentralen Wasserrückhalts – Wirksamkeit, Kosten, Nebenwirkungen“ (`massnahmen-dezentraler-wasserrueckhalt-wirksamkeit.md`), „Dezentraler Wasserrückhalt – Recht und Förderung in Thüringen“ (`dezentraler-wasserrueckhalt-recht-und-foerderung-thueringen.md`) und „Wasserrückhalt in Thüringen – Projekte und Messungen“ (`wasserrueckhalt-thueringen-projekte-und-messungen.md`)
 - Verfahren (Ordner verfahren): „Grabenverschluss und Wasserrückhalt im Wald“, „Künstliche Biberdämme“, „Tümpel anlegen und pflegen“, „Waldbach und Quelle renaturieren“, „Waldrand, Lichtung und Waldwiese“, „Wegerückbau und Regeneration von Rückegassen“
 
 Das Recht ist für Wiedervernässung, Grabenverschluss, Tümpel und Biber bereits im Eintrag „Wasserrecht für Wiedervernässung, Grabenverschluss, Tümpel und Biberdämme“ (Ordner recht/bund) dargestellt; hier stehen nur die Ergänzungen. Der Eintrag ist eine Schätzung, weil Kosten und Wirkungen aus vielen Regionen zusammengetragen sind und Thüringer Fördersätze teils fehlen.
@@ -29,7 +30,7 @@ Das Recht ist für Wiedervernässung, Grabenverschluss, Tümpel und Biber bereit
 - Gewässerrandstreifen sind bundesrechtlich 5 m breit; die Länder können abweichen; die Entnahme von Bäumen und Sträuchern ist dort nur im Rahmen ordnungsgemäßer Forstwirtschaft erlaubt [whg-2026, § 38]. Thüringen hat 10 m im Außenbereich (siehe Recht-Eintrag).
 - Die Gewässerunterhaltung umfasst auch die Erhaltung und Förderung der ökologischen Funktionsfähigkeit [whg-2026, § 39]; Anlieger und Eigentümer müssen Unterhaltungsarbeiten dulden [whg-2026, § 41].
 - Wer Stoffe in ein Gewässer einbringt oder es so verändert, dass dessen Beschaffenheit nachteilig verändert wird, haftet für den Schaden [whg-2026, § 89].
-- In Thüringen sind alle Gewässer, die nicht in Anlage 1 stehen, Gewässer zweiter Ordnung [thuerwg-2026-gewaesserunterhaltung, § 3]. Das eigenmächtige Ablassen von aufgestautem Wasser ist verboten [thuerwg-2026-gewaesserunterhaltung, § 37]; Bußgelder reichen bis 50.000 € [thuerwg-2026-gewaesserunterhaltung, § 77]. Für Planfeststellung und Plangenehmigung nach § 68 WHG ist die obere Wasserbehörde zuständig, sonst die untere Wasserbehörde beim Landkreis [thuerwg-2026-gewaesserunterhaltung, § 59]. Eine Bagatellgrenze für Renaturierungen fand sich nicht.
+- In Thüringen sind alle Gewässer, die nicht in Anlage 1 stehen, Gewässer zweiter Ordnung [thuerwg-2026-gewaesserunterhaltung, § 3]. Das eigenmächtige Ablassen von aufgestautem Wasser ist verboten [thuerwg-2026-gewaesserunterhaltung, § 37]; Bußgelder reichen bis 50.000 € [thuerwg-2026-gewaesserunterhaltung, § 77]. Zuständig ist grundsätzlich die untere Wasserbehörde beim Landkreis; die obere Wasserbehörde (TLUBN) ist für Planfeststellung und Plangenehmigung nach § 68 WHG, Stauerlaubnisse und Anlagengenehmigungen nur zuständig, soweit Gewässer erster Ordnung betroffen sind [thuerwg-2021-juris-gesamtausgabe, § 61 Abs. 1 und Abs. 2 Nr. 3]. Für Waldbäche und -gräben zweiter Ordnung bleibt es also beim Landkreis (Einzelheiten: „Dezentraler Wasserrückhalt im Wald – Recht und Förderung in Thüringen“). Eine Bagatellgrenze für Renaturierungen fand sich nicht.
 
 **Naturschutzrecht, ergänzt.** Natürliche oder naturnahe Bereiche fließender und stehender Gewässer, Quellbereiche, Moore, Sümpfe und Berg-Mähwiesen sind gesetzlich geschützte Biotope; Handlungen, die sie zerstören oder erheblich beeinträchtigen können, sind verboten [bnatschg-2026, § 30 Abs. 2 Nr. 1, 2 und 7]. Röhricht darf vom 1. März bis 30. September nicht zurückgeschnitten werden; ständig wasserführende Gräben dürfen nicht mit Grabenfräsen unterhalten werden, wenn dadurch der Naturhaushalt, insbesondere die Tierwelt, erheblich beeinträchtigt wird [bnatschg-2026, § 39 Abs. 5 Nr. 3 und 4]. Forstliche Bodennutzung gilt nicht als Eingriff, soweit sie die Ziele des Naturschutzes berücksichtigt [bnatschg-2026, § 14 Abs. 2].
 

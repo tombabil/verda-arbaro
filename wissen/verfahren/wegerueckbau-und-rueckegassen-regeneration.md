@@ -2,9 +2,9 @@
 titel: Wegerückbau und Regeneration von Rückegassen
 thema: verfahren
 status: schaetzung
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Deutschland (Nationalpark Bayerischer Wald, Baden-Württemberg, Bayern); Thüringen für Recht
-quellen: [nlp-bw-2010-anlageband-renaturierung, bmleh-2025-gak-rahmenplan-2025-2028, schaeffer-2022-skid-trail-recovery, dbu-2015-ab-27766-rueckegassen, waas-2019-sanierung-rueckegassen, kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, fva-2025-steckbriefe-wasserrueckhalt, lwf-2004-wissen-44-hochwasserschutz, habel-wilbrand-2025-fva-wasserrueckhalt, thuerwaldg-2026-amtlich, tmuenf-2025-frl-forst]
+quellen: [nlp-bw-2010-anlageband-renaturierung, bmleh-2025-gak-rahmenplan-2025-2028, schaeffer-2022-skid-trail-recovery, dbu-2015-ab-27766-rueckegassen, waas-2019-sanierung-rueckegassen, kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, fva-2025-steckbriefe-wasserrueckhalt, lwf-2004-wissen-44-hochwasserschutz, habel-wilbrand-2025-fva-wasserrueckhalt, thuerwaldg-2026-amtlich, tmuenf-2025-frl-forst, seibert-auerswald-2020-hochwasserminderung, zemke-2015-diss-wege-abfluss-erosion]
 ---
 
 # Wegerückbau und Regeneration von Rückegassen
@@ -17,6 +17,7 @@ Waldwege schneiden Hangwasser an und leiten es schneller ab [lwf-2004-wissen-44-
 
 **Wege zurückbauen.**
 - Stufen: Weg aufgeben und zuwachsen lassen; Durchlässe öffnen und Querabschläge einbauen; Decke aufreißen; ganz zurückbauen (Material abfahren, Böschungen anlegen). Im Bayerischen Wald wurden 24 km umgebaut, 28 km sich selbst überlassen [nlp-bw-2010-anlageband-renaturierung].
+- Was Rückbau hydrologisch bringt: Auf Wegen versickerten bei Beregnungsversuchen in der Eifel nur 7–14 % des Wassers, auf Waldboden etwa 96 % [zemke-2015-diss-wege-abfluss-erosion, Zusammenfassung]. Abflussbeiwerte bei Starkregen: Asphalt 0,98, wassergebundene Decke 0,92, Schotterrasen 0,86; ein Spurweg mindert versiegelte Fläche und Abfluss um etwa 30 % [seibert-auerswald-2020-hochwasserminderung, Tab. 6.10, S. 152]. Eigene Folgerung: Der Umbau einer Asphaltdecke zur wassergebundenen Decke bringt bei Starkregen wenig, erst der Rückbau zu Waldboden viel. Eine Verrohrung beschleunigt den Abfluss gegenüber einem geräumten Graben um etwa 40 % [ebenda, S. 146–147]. Mehr im Eintrag `../wasser-landschaft/wege-rueckegassen-befahrung-als-abflusswege.md`.
 - Rohrdurchlässe verstärken Hochwasserspitzen: In einem Modell auf 150 ha erhöhten sie den Abfluss um etwa 550 l/s [habel-wilbrand-2025-fva-wasserrueckhalt]. Querabschläge und Mulden am Weg siehe Verfahren „Grabenverschluss und Wasserrückhalt im Wald“.
 - Recht in Thüringen: Neubau, grundhafter Ausbau und Instandsetzung mit Fremdmaterial sind der unteren Forstbehörde anzuzeigen [thuerwaldg-2026-amtlich, § 25]; eine ausdrückliche Pflicht zur Anzeige oder Genehmigung des Rückbaus fand sich nicht. Wege dürfen nur auf Anordnung oder mit Genehmigung der unteren Forstbehörde gesperrt werden [thuerwaldg-2026-amtlich, § 6 Abs. 8]. Der Rückbau markierter oder öffentlich genutzter Wege berührt daher die Erholung und die Kennzeichnung von Wanderwegen, die zu dulden ist [thuerwaldg-2026-amtlich, § 6 Abs. 5] (eigene Ableitung, keine Rechtsberatung).
 

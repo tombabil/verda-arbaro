@@ -2,16 +2,16 @@
 titel: Grabenverschluss und Wasserrückhalt im Wald – Plomben, Staue, Mulden, Querabschläge, Rigolen
 thema: verfahren
 status: schaetzung
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Mittelgebirge Deutschland (Baden-Württemberg, Hessen, Sachsen, NRW); Schweiz (Aargau) für Bauregeln und Kosten; Thüringen für Recht und Förderung
-quellen: [ag-2025-pluspunkt-wiedervernaessung, kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, fva-2025-steckbriefe-wasserrueckhalt, habel-wilbrand-2025-fva-wasserrueckhalt, bussmann-charran-2025-wsl-entwaesserung, sachsenforst-2024-wasserrueckhalt-wald, bickovskis-2025-ditch-maintenance-latvia, sikstroem-hoekkae-2016-drainage-mineral, bmukn-2025-ank-arnsberger-wald, lwf-2004-wissen-44-hochwasserschutz, dbu-2015-ab-29743-erzgebirgsmoore, zemke-2021-hangmoore-hunsrueck, sachsenforst-2025-mooresax, whg-2026, tmuenf-2025-frl-forst, bmuv-2024-rl-kwm-plus]
+quellen: [ag-2025-pluspunkt-wiedervernaessung, morgner-2025-ruhla-masterarbeit, kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, fva-2025-steckbriefe-wasserrueckhalt, habel-wilbrand-2025-fva-wasserrueckhalt, bussmann-charran-2025-wsl-entwaesserung, sachsenforst-2024-wasserrueckhalt-wald, bickovskis-2025-ditch-maintenance-latvia, sikstroem-hoekkae-2016-drainage-mineral, bmukn-2025-ank-arnsberger-wald, lwf-2004-wissen-44-hochwasserschutz, dbu-2015-ab-29743-erzgebirgsmoore, zemke-2021-hangmoore-hunsrueck, sachsenforst-2025-mooresax, whg-2026, tmuenf-2025-frl-forst, bmuv-2024-rl-kwm-plus, kreiter-2007-diss-dezentrale-retention, seibert-auerswald-2020-hochwasserminderung, burgess-gamble-2018-wwnp-evidenzverzeichnis]
 ---
 
 # Grabenverschluss und Wasserrückhalt im Wald
 
 ## Kurzfassung
 
-Viele Wälder auf nassen Böden wurden im 19. und 20. Jahrhundert mit Gräben entwässert; im Aargau sind es 2.414 von 49.097 ha Wald [ag-2025-pluspunkt-wiedervernaessung, S. 3 und 9], im Arnsberger Wald etwa 1.000 km Gräben auf 21.000 ha [bmukn-2025-ank-arnsberger-wald; Eigenangabe]. Für Thüringen fand sich keine Zahl. Gräben verschließen heißt: je nach Gefälle ganz verfüllen, teilweise verfüllen oder mit einzelnen Stauen (Erdplombe, Spundwand) kammern. An Wegen halten Versickerungsmulden, Querabschläge und Rigolen Wasser im Wald, statt es in den Bach zu leiten. Kosten: eine Mulde 160–275 €, ein Querabschlag 35–50 € (hessische Angaben 2025) [kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, S. 36 und 41]; Wiedervernässung auf Mineralboden im Aargau 30.000–50.000 CHF je ha Wirkfläche [ag-2025-pluspunkt-wiedervernaessung, S. 48–49]. Die Wirkung auf den Wasserstand ist bisher vor allem modelliert. Der Eintrag ist eine Schätzung.
+Viele Wälder auf nassen Böden wurden im 19. und 20. Jahrhundert mit Gräben entwässert; im Aargau sind es 2.414 von 49.097 ha Wald [ag-2025-pluspunkt-wiedervernaessung, S. 3 und 9], im Arnsberger Wald etwa 1.000 km Gräben auf 21.000 ha [bmukn-2025-ank-arnsberger-wald; Eigenangabe]. Für Thüringen fand sich keine Zahl zur Grabenlänge. Gräben verschließen heißt: je nach Gefälle ganz verfüllen, teilweise verfüllen oder mit einzelnen Stauen (Erdplombe, Spundwand) kammern. An Wegen halten Versickerungsmulden, Querabschläge und Rigolen Wasser im Wald, statt es in den Bach zu leiten. Kosten: eine Mulde 160–275 €, ein Querabschlag 35–50 € (hessische Angaben 2025) [kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, S. 36 und 41]; Wiedervernässung auf Mineralboden im Aargau 30.000–50.000 CHF je ha Wirkfläche [ag-2025-pluspunkt-wiedervernaessung, S. 48–49]. Die Wirkung auf den Wasserstand ist bisher vor allem modelliert. Der Eintrag ist eine Schätzung.
 
 ## Grundlagen
 
@@ -49,11 +49,14 @@ Viele Wälder auf nassen Böden wurden im 19. und 20. Jahrhundert mit Gräben en
 | Abflussminderung 40 Mulden (5.000 m³) auf 150 ha, HQ100 | etwa −1.470 l/s über 60 min (Modell) | ebenda |
 | Rohrdurchlässe allein, gleiches Gebiet | etwa +550 l/s (Modell) | ebenda |
 | Schwelle für spürbare Hochwasserwirkung | etwa 3 mm spezifisches Volumen (3.000 m³/km²) | [fva-2025-steckbriefe-wasserrueckhalt] |
+| Mindestvolumen Kleinrückhalt je Standort / je Einzugsgebiet (Modell, Saarland und Rheinland-Pfalz) | etwa 1.000 m³ / etwa 2 mm | [kreiter-2007-diss-dezentrale-retention, S. XXIV] |
+| Abflussgeschwindigkeit verkrauteter Graben / flache Mulde gegenüber geräumtem Graben (Rechnung) | 30 % / 62 % langsamer | [seibert-auerswald-2020-hochwasserminderung, S. 146–147] |
 
 ## Streitpunkte
 
-- **Trockenheit gegen Hochwasser.** Die FVA sieht in Waldgräben eine jahrzehntelange Verschärfung von Trockenstress [habel-wilbrand-2025-fva-wasserrueckhalt, Folien 49–50]. Der Schweizer Leitfaden hält dagegen, dass Entwässerung auf ständig gesättigten Böden Hochwasserspitzen mindern kann, weil der Boden vor dem Regen Speicher frei hat [bussmann-charran-2025-wsl-entwaesserung]; ähnlich die bayerische Landesanstalt [lwf-2004-wissen-44-hochwasserschutz, S. 17].
-- **Wirkung bei großen Ereignissen.** Ab etwa HQ5–10 halten Mulden nicht mehr vollständig zurück [fva-2025-steckbriefe-wasserrueckhalt].
+- **Trockenheit gegen Hochwasser.** Die FVA sieht in Waldgräben eine jahrzehntelange Verschärfung von Trockenstress [habel-wilbrand-2025-fva-wasserrueckhalt, Folien 49–50]. Der Schweizer Leitfaden hält dagegen, dass Entwässerung auf ständig gesättigten Böden Hochwasserspitzen mindern kann, weil der Boden vor dem Regen Speicher frei hat [bussmann-charran-2025-wsl-entwaesserung]. Die bayerische Landesanstalt räumt diesen Speichereffekt nur ein und hält fest, dass Dränungen in der Mehrzahl der Fälle den Direktabfluss verschärfen; im langjährigen Moorversuch der Chiemseemoore hatte die entwässerte Moorwiese bei allen Ereignisgrößen höhere Spitzen als das ungestörte Hochmoor [lwf-2004-wissen-44-hochwasserschutz, S. 18 und S. 32–33]. Welche Wirkung überwiegt, hängt vom Boden ab (siehe „Wege, Rückegassen und Befahrung als Abflusswege“).
+- **Wirkung bei großen Ereignissen.** Ab etwa HQ5–10 halten Mulden nicht mehr vollständig zurück [fva-2025-steckbriefe-wasserrueckhalt]. Modellrechnungen für Mittelgebirge stützen das: Einzelbecken unter etwa 1.000 m³ und ein Gesamtvolumen unter etwa 2 mm des Einzugsgebiets mindern Hochwasser nicht nennenswert; 1,9–2,5 mm senkten die Scheitel in zwei Flussgebieten um 2–5 % [kreiter-2007-diss-dezentrale-retention, S. XXIV–XXV]. Ein Becken, das nur 10 % der abflussliefernden Fläche erfasst, senkt den Gebietsscheitel nur um etwa ein Zehntel seiner Wirkung am Auslass [seibert-auerswald-2020-hochwasserminderung, S. 135]. Vergleich aller Maßnahmen mit Wirksamkeit, Kosten und Nebenwirkungen im Eintrag `../wasser-landschaft/massnahmen-dezentraler-wasserrueckhalt-wirksamkeit.md`.
+- **Grabenverschluss im Moor und Hochwasser.** In Großbritannien senkte er die Spitzen wiederhergestellter Moorflächen um etwa 33 %; ob das flussabwärts wirkt, ist unklar [burgess-gamble-2018-wwnp-evidenzverzeichnis, S. 118].
 - **Gemessene Grundwasseranhebung auf Mineralboden** fand sich nicht; die Zahlen sind Modellwerte.
 
 ## Bedeutung für Waldbesitzer
@@ -70,6 +73,6 @@ Viele Wälder auf nassen Böden wurden im 19. und 20. Jahrhundert mit Gräben en
 
 ## Offene Fragen
 
-- Thüringer Studie Ruhla (etwa 2.000 ha; AFZ 2025) nicht zugänglich.
+- Die AFZ-Fassung der Thüringer Studie Ruhla ist nicht frei zugänglich; die zugrunde liegende Masterarbeit ist frei und ausgewertet (Modellrechnung, Stückkosten Thüringen 2024: Kleinbecken etwa 180 €, Querabschlag 30–45 €, Rigole etwa 450 €) [morgner-2025-ruhla-masterarbeit, Kap. 4.2 und 5.1.2]; Einzelheiten in „Wasserrückhalt in Thüringen – Projekte und Messungen“. Historische Gräben außerhalb der Moore sind in Thüringen nach dieser Arbeit nicht kartiert.
 - Grabenlänge im Thüringer Wald und Geschichte der DDR-Entwässerung im Wald unbekannt.
 - Kosten je Stau und Plombe in Deutschland fehlen.
