@@ -37,6 +37,8 @@ Ob Pirsch das Wild mehr stört als Ansitz, ist in der Praxis umstritten; Messung
 
 Pirsch braucht erfahrene Jäger und ruhige Reviere. Für die Verjüngungsbejagung wird meist der Ansitz an der Fläche empfohlen (Praxismeinung).
 
+**Pirschwege (Ergänzung 21.12.2026).** Anlage und Flächenbedarf von Pirschwegen und Schussschneisen: siehe `../wild-jagd/reviereinrichtungen-ansitz.md`.
+
 ## Bedeutung für die Simulation
 
 - Als eigene Jagdart nur mit Spielannahmen abbildbar: höhere Störung je Stunde als Ansitz, geringere Strecke je Stunde als Kirrungsansitz (Annahme).

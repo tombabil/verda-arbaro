@@ -111,6 +111,8 @@ Prozentuale Wertverluste nennt die Konvention nicht. Zitiert werden 5–15 % fü
 - Für eine im Alter 30 geschälte Fichte (I. Ertragsklasse) setzt die Konvention nur wenige Euro Entschädigung an; bei flächiger Schäle summiert sich das auf mehrere Tausend Euro je ha. Für eine im Alter 40 geschälte Buche sind es weniger als 2,50 € je Baum.
 - Bei Durchforstungsrückstand können geschälte Bäume entnommen werden, was den Anspruch mindert [dfwr-2013-bewertungskonvention-konzept, S. 12, Fußnote 16].
 
+**Fütterung und Schäle (Ergänzung 21.12.2026).** Was die gelesenen Übersichten und Feldstudien zur Wirkung von Winterfütterung auf Schäle und Verbiss sagen (Nahwirkung bis rund 1 km, widersprüchliche Befunde zu faserarmem Kraftfutter), steht in `kirrung-fuetterung-luderplatz.md`; Äsungsflächen und Prossholz in `aesungsflaechen-salzlecken-suhlen.md`.
+
 ## Bedeutung für die Simulation
 
 - **`sa-schaele-bezug`:** Lesart als Jahresrate beibehalten (`vb-sc-th-schaele-kumulativ-check`, `vb-sc-harz-winterschaele-fichte`, `vb-sc-wallonien-winterschaele`, `vb-sc-he-grenzwert-fichte`), aber Bezug einschränken: Die Rate gilt nur für schälfähige Bäume (BHD- und Altersbereich unten) in Rotwildgebieten, nicht für alle Bäume des Bestands. Dann überschätzt das Modul die Schäle nicht um einen Periodenfaktor. Die Thüringer Inventur zählt nach ihrer Verfahrensbeschreibung ebenfalls Sommer- und Winterschäle der letzten 12 Monate [pefc-thueringen-2015-waldbericht, S. 115–116]; Einzelheiten und Ergebnisse 2016–2022 im Eintrag `verbiss-und-schaelgutachten-thueringen`.

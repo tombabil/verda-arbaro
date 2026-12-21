@@ -31,3 +31,5 @@ Zusammenfassung der kontinentaleuropäischen Fütterungsliteratur (überwiegend 
 ## Grenzen
 
 Fast alle Wirkungszahlen sind referiert; schottische Umfrage nur überflogen.
+
+Ergänzung 21.12.2026 (Themenblock Jagdeinrichtungen): Kostenangaben für Österreich (S. 298–299, nach unveröffentlichter Quelle): Futter und Arbeit rund 12 ATS je Stück und Tag; rund 800 ATS je Stück und Winter, wenn Naturäsung vorhanden ist; in Westösterreich bei 180 Fütterungstagen rund 2.500 ATS, in Wintergattern sehr viel mehr. Fütterungsdauer in Österreich 150–200 Tage. Gewichtsangaben gefütterten Rotwilds S. 289–291 (referiert); Futterplatzbesuch in Schottland: 46–82 % des örtlichen Bestands kamen, nicht alle fraßen (S. 296–297, referiert). Faserarmes Futter erhöht nach dieser Übersicht die Schäle (S. 289) – Gegensatz zu einer bei milner-2014-fuetterung-huftiere (S. 5) referierten Studie.

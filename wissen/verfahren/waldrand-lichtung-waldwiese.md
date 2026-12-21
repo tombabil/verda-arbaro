@@ -58,6 +58,8 @@ Eigene Rechnung: 100 m × 15 m = 15 Are ergeben im Aargau 250 + 15 × 70 = 1.300
 - Ein Waldrand kostet Holzfläche am Rand, bringt aber beim Ersteingriff Holz. Frei gestellte Buchen können Sonnenbrand bekommen.
 - Waldwiesen brauchen einen Mäher oder Weidetiere; ohne Pflege wachsen sie zu.
 
+**Wildwiese und Wildacker (Ergänzung 21.12.2026).** Jagdliche Äsungsflächen, Flächenanteile und Länderregeln (z. B. Hessen: kein Mais, keine Hackfrüchte und kein Getreide in Reinsaat auf Äsungsflächen im Wald; Wildäcker im Wald nach der nordrhein-westfälischen Forschungsstelle in mehreren Ländern unzulässig) stehen in `../wild-jagd/aesungsflaechen-salzlecken-suhlen.md`. Für Thüringen wurde keine entsprechende Regel gefunden.
+
 ## Bedeutung für die Simulation
 
 - **Belegt:** Tagfalter +62 %; Artenmaximum nach 3–4 Jahren; Eingriff alle 7 Jahre; Entbuschen etwa 600 €/ha; Mahd 60–920 €/ha (2010); Brache verliert Hälfte der Arten in 9 Jahren.

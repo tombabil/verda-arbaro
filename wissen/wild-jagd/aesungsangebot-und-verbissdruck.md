@@ -78,6 +78,8 @@ Eigene Umrechnungen (keine Quellenaussagen): Bei kleinem Verbissanteil entsprich
 
 Waldbesitzer können den Verbissdruck auch ohne Zaun beeinflussen: Viele Jungpflanzen (Naturverjüngung, Pflanzung in Gruppen statt einzeln) verteilen den Verbiss; Schlagflora mit Brombeere und Himbeere bietet Ausweichäsung; lichte Strukturen und Waldwiesen erhöhen das Angebot. Dunkle, dichte Fichten- und Laubholzdickungen bieten im Winter dagegen kaum Äsung – dort konzentriert sich der Druck auf die wenigen vorhandenen Jungbäume. Ruhe im Einstand senkt nach Ansicht der Wildbiologen Schäle und Verbiss. Ohne angepasste Bejagung reicht all das meist nicht; es verstärkt aber deren Wirkung.
 
+**Einrichtungen (Ergänzung 21.12.2026).** Anlage, Flächenanteil und gemessene Wirkung von Äsungsflächen, Prossholz und Salzlecken stehen in `aesungsflaechen-salzlecken-suhlen.md`; Fütterung, Ablenkfütterung und Kirrung in `kirrung-fuetterung-luderplatz.md`.
+
 ## Bedeutung für die Simulation
 
 - **Verdünnung (Spielannahmen `sa-verduennung-form-bwi`, `sa-verduennung-exponent`):** Der BWI-Wert 0,119 wird durch die schwedische Landesstudie in der Größenordnung bestätigt (`vb-ae-verduennung-exponent-elch-kiefer` 0,20, KI 0,13–0,27). Die schwedische Studie schätzt genau die Form ln(−ln(1 − F)), auf die `sa-verduennung-form-bwi` die BWI-Elastizität überträgt; ihr Exponent ist damit unmittelbar mit δ vergleichbar. Vorschlag: δ = 0,119 (`wi-bwi2022-verbiss-elastizitaet-pflanzenzahl`) als Standard beibehalten und 0,20 als oberen Plausibilitätswert in der Begründung nennen; die Grenzen [0,25; 4] des Verdünnungsfaktors bleiben davon unberührt.

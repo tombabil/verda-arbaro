@@ -83,6 +83,8 @@ Kennzahlen: `../zahlen/wildarten-thueringen.json`, Kennungen `wa-asp-*`.
 - Im Ausbruchsfall können in der Restriktionszone für bis zu sechs Monate (verlängerbar) Holzernte, Rücken und Pflanzung untersagt werden. Das Betreten des Waldes kann beschränkt werden. Die Jagd ruht zunächst, danach kann verstärkte Bejagung bis zur vollständigen Tötung angeordnet werden [schwpestv-2026, § 14d]. Ersatz gibt es nach § 6 Abs. 8–9 und § 39a TierGesG.
 - Wildbret aus Sperrzonen ist praktisch nicht vermarktbar [eu-2023-594-asp-durchfuehrungsverordnung, Art. 49, 52].
 
+**Kirrung und Aufbruch in Sperrzonen (Ergänzung 21.12.2026).** Aufbruch erlegter Wildschweine ist in ASP-Zonen als Material der Kategorie 1 zu beseitigen [schwpestv-2026, § 14e Abs. 1]; Kirrregeln in Sperrzonen und das Liegenlassen von Aufbruch außerhalb davon: siehe `kirrung-fuetterung-luderplatz.md`.
+
 ## Bedeutung für die Simulation
 
 - **Ereignis, keine eigene Population.** Die ASP sollte als seltenes Zufallsereignis mit Ortsbezug auftreten (Sperrzone um den Fundort). Eine Eintrittswahrscheinlichkeit für Thüringen ist nicht belegt; sie wäre eine Spielannahme.

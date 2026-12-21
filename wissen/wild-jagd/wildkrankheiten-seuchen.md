@@ -62,6 +62,8 @@ Kennzahlen: `../zahlen/wildarten-thueringen.json`, Kennungen `wa-trichinen-*`, `
 - Gesundheitsschutz bei der Arbeit: Handschuhe beim Aufbrechen und Abbalgen (Tularämie, Fuchsbandwurm). Rohen Schwarzwildaufbruch nicht an Hunde verfüttern (Aujeszky).
 - Eine CWD in Deutschland würde vor allem Rot- und Rehwild betreffen. Wie sie sich auf Vermarktung und Abschussplanung auswirken würde, ist nicht belegt.
 
+**Futterstellen als Ansteckungsorte (Ergänzung 21.12.2026).** Zur Ansammlung von Wild an Fütterungen und Kirrungen und zum Krankheitsrisiko (auch Salzlecken): `kirrung-fuetterung-luderplatz.md`, `aesungsflaechen-salzlecken-suhlen.md`.
+
 ## Bedeutung für die Simulation
 
 - **Trichinenkosten** als Betriebskosten je erlegtem Wildschwein: Spanne 0–22,40 € je nach Kreis. Für den Thüringer Musterbetrieb bietet sich ein mittlerer Wert (z. B. 5–15 €) als Spielannahme an.

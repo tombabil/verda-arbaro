@@ -41,6 +41,8 @@ Ein **Saufang** ist ein Gatter oder eine Falle, in die Wildschweine mit Futter g
 
 Für Privatwald kaum relevant: Genehmigung, Fachkunde und Kontrolle mehrmals täglich sind aufwendig. In Schutzgebieten und bei Tierseuchen (Afrikanische Schweinepest) kann der Fang ein Mittel sein.
 
+**Anfüttern (Ergänzung 21.12.2026).** Ob das Anfüttern am Saufang als Kirrung nach § 15 ThJGAVO mit deren Mengen- und Abstandsregeln gilt, wurde nicht geklärt; Kirrungsregeln und Ländervergleich: `kirrung-thueringen.md`, `../wild-jagd/kirrung-fuetterung-luderplatz.md`.
+
 ## Bedeutung für die Simulation
 
 - Als Sondermaßnahme mit Genehmigung: 16 Stück je Anlage und Saison, Aufwand rund 6 h je Stück (aus Modellrechnung).

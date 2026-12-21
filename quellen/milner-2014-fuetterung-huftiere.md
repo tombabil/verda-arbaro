@@ -32,3 +32,5 @@ Maßgebliche Auswertung, ob Ergänzungs- und Ablenkungsfütterung ihre Ziele err
 ## Grenzen
 
 Zählung von Studien mit und ohne Wirkung, keine Effektgrößen; viele Studien aus Nordamerika und zu Elch und Weißwedel. Teile zu Krankheiten und anderen Artengruppen nur überflogen.
+
+Ergänzung 21.12.2026 (Themenblock Jagdeinrichtungen): Weitere Zählungen aus Tab. 1 und 2: Aufenthalt an der Fütterung konzentriert 8 von 8 Studien, Aggregation 2/2, kleinere Streifgebiete 3/8, Rückgang von Sträuchern und Gehölzen 4/4, Wirkung auf Nichtzielarten 6/7, mehr Parasiten oder Krankheit 10/14. Ablenkfütterung senkte Verkehrsunfälle in zwei Studien um bis zu 40 % (S. 4). Faserarmes Kraftfutter kann nach einer referierten Studie die Schäle beim Rotwild senken (S. 5). Konkrete Entfernungen zum Verbissgradienten stehen nur in der Zusatztabelle S3 (nicht gelesen). Fundstellenhinweis: In der Online-Fassung steht Tab. 2 auf S. 3 und der Text dazu auf S. 6; die obige Angabe „Tab. 2, S. 7“ und die Zählung „mehr Parasiten 6 von 7“ sollten gegen die Tabelle geprüft werden.

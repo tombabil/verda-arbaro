@@ -87,6 +87,8 @@ Rotwild-Alttiere: 18 % der Strecke, auf der Einzeljagd 15 %, auf Bewegungsjagden
 
 Eine Drückjagd auf 400–1.000 ha bindet 20–60 Schützen, Durchgeher und Hunde für einen halben Tag und bringt je nach Dichte 1–3 Stück je 100 ha. Für den Waldbesitzer zählt besonders, dass viel weibliches Wild und Jungwild erlegt wird – also die Klassen, die den Zuwachs bestimmen. Kosten entstehen für Hundegeld, Bewirtung, Wildbrethygiene und Organisation; Einnahmen über Standgeld und Wildbret.
 
+**Ständebau und Grenzabstand (Ergänzung 21.12.2026).** Bauart, Prüfpflicht, Baurecht und Dichte der Drückjagdböcke stehen im Eintrag `../wild-jagd/reviereinrichtungen-ansitz.md`. Die VSG 4.4 nennt keine Mindestabstände, das Landesjagdgesetz Nordrhein-Westfalen aber einen Abstand jagdlicher Einrichtungen von 75 m zur Reviergrenze (siehe dort, `laender-2026-jagdgesetze-jagdeinrichtungen`); in Thüringen wurde keine solche Regel gefunden.
+
 ## Bedeutung für die Simulation
 
 - Jagdtag-Ereignis „Bewegungsjagd“: Fläche, Stände (10–20 je 100 ha), Hunde (4–15 je 100 ha), Dauer 3 h.
