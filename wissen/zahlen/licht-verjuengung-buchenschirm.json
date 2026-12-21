@@ -432,7 +432,7 @@
     "quelle": "petritan-2009-buche-ahorn-esche-licht",
     "fundstelle": "S. 72",
     "status": "belegt",
-    "anmerkung": "Unter 20 % ISF werden Ahorn und Esche langfristig verdrängt; Empfehlung 20–30 %."
+    "anmerkung": "Unter 20 % ISF werden Ahorn und Esche langfristig verdrängt; Empfehlung 20–30 %. Bestätigt durch petritan-2007-schatten-ahorn-esche-buche-sterblichkeit (S. 409–410: über etwa 20 % ISF Höhenvorsprung, Einleitung unter 5–10 % Licht, dann Öffnung auf mindestens 20 %)."
   },
   {
     "id": "lvb-kompensationspunkt-buche-rgr-gesetzt",
@@ -1033,5 +1033,71 @@
     "fundstelle": "Abb. 2",
     "status": "belegt",
     "anmerkung": "Verjüngung verschwand bis 1994 nur auf drei Flächen unter geschlossenem Dach (LAI über 3,5; im Text „relatives Licht unter 10 %“, S. 99–102). Nach der Gleichung in Abb. 2 entspricht LAI 3,5 etwa 4 % Licht (eigene Rechnung). Keine Grundfläche angegeben."
+  },
+  {
+    "id": "lvb-sterben-3j-buche-5isf-goettingen",
+    "groesse": "Sterbewahrscheinlichkeit Buchenverjüngung in drei Jahren bei 5 % ISF",
+    "wert": 0.32,
+    "einheit": "Anteil je 3 Jahre",
+    "geltung": "Buchen-Ahorn-Eschen-Dickung (0,4–8 m) unter Buchenschirm, Kalk, Göttinger Wald",
+    "quelle": "petritan-2007-schatten-ahorn-esche-buche-sterblichkeit",
+    "fundstelle": "S. 405, Abb. 6",
+    "status": "belegt",
+    "anmerkung": "Modelliert aus Radialzuwachs und Absterben (Verfahren nach Kobe). Eigene Umrechnung: etwa 0,12 je Jahr. Dichte, sich selbst ausdünnende Dickung; Licht und Pflanzengröße eng korreliert."
+  },
+  {
+    "id": "lvb-sterben-3j-esche-5isf-goettingen",
+    "groesse": "Sterbewahrscheinlichkeit Eschenverjüngung in drei Jahren bei 5 % ISF",
+    "wert": 0.4,
+    "einheit": "Anteil je 3 Jahre",
+    "geltung": "wie lvb-sterben-3j-buche-5isf-goettingen",
+    "quelle": "petritan-2007-schatten-ahorn-esche-buche-sterblichkeit",
+    "fundstelle": "S. 405, Abb. 6",
+    "status": "belegt",
+    "anmerkung": "Eigene Umrechnung: etwa 0,16 je Jahr."
+  },
+  {
+    "id": "lvb-sterben-3j-ahorn-5isf-goettingen",
+    "groesse": "Sterbewahrscheinlichkeit Bergahornverjüngung in drei Jahren bei 5 % ISF",
+    "wert": 0.57,
+    "einheit": "Anteil je 3 Jahre",
+    "geltung": "wie lvb-sterben-3j-buche-5isf-goettingen",
+    "quelle": "petritan-2007-schatten-ahorn-esche-buche-sterblichkeit",
+    "fundstelle": "S. 405, Abb. 6",
+    "status": "belegt",
+    "anmerkung": "Wert aus der Abbildung abgelesen (etwa). Eigene Umrechnung: etwa 0,25 je Jahr. Früherer Verbiss kann die Sterblichkeit von Ahorn und Esche erhöht haben (S. 408)."
+  },
+  {
+    "id": "lvb-sterben-3j-buche-10isf-goettingen",
+    "groesse": "Sterbewahrscheinlichkeit Buchenverjüngung in drei Jahren bei 10 % ISF",
+    "wert": 0.03,
+    "einheit": "Anteil je 3 Jahre",
+    "geltung": "wie lvb-sterben-3j-buche-5isf-goettingen",
+    "quelle": "petritan-2007-schatten-ahorn-esche-buche-sterblichkeit",
+    "fundstelle": "S. 405, Abb. 6",
+    "status": "belegt",
+    "anmerkung": "Esche 0,08, Bergahorn 0,13 bei 10 % ISF; über 15 % ISF bei allen drei Arten nahe null. Eigene Umrechnung je Jahr: Buche 0,01, Esche 0,03, Ahorn 0,05."
+  },
+  {
+    "id": "lvb-ueberleben-3j-buche-3isf-goettingen",
+    "groesse": "Überleben der Buchenverjüngung über drei Jahre bei 3 % ISF",
+    "wert": 0.5,
+    "einheit": "Anteil",
+    "geltung": "wie lvb-sterben-3j-buche-5isf-goettingen",
+    "quelle": "petritan-2007-schatten-ahorn-esche-buche-sterblichkeit",
+    "fundstelle": "S. 410",
+    "status": "belegt",
+    "anmerkung": "Esche 0,43, Bergahorn 0,30. Eigene Umrechnung der Sterberate je Jahr: Buche etwa 0,21, Esche 0,25, Ahorn 0,33. Widerspricht in der Höhe dem Urwaldwert von Petrovska u. a. (Buche rund 11 % Sterben in drei Jahren bei 2–3 % Diffuslicht); siehe Eintrag licht-und-verjuengung-unter-buchenschirm."
+  },
+  {
+    "id": "lvb-sterben-3j-buche-radialzuwachs-0-2mm",
+    "groesse": "Sterbewahrscheinlichkeit Buchenverjüngung in drei Jahren bei 0,2 mm Jahrring",
+    "wert": 0.18,
+    "einheit": "Anteil je 3 Jahre",
+    "geltung": "wie lvb-sterben-3j-buche-5isf-goettingen",
+    "quelle": "petritan-2007-schatten-ahorn-esche-buche-sterblichkeit",
+    "fundstelle": "S. 404, Abb. 4",
+    "status": "belegt",
+    "anmerkung": "Esche 0,28, Bergahorn 0,48 bei 0,2 mm; ab etwa 0,6 mm Jahrring vernachlässigbar."
   }
 ]

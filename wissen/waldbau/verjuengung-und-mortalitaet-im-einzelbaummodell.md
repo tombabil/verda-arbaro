@@ -2,9 +2,9 @@
 titel: Verjüngung, Licht, Verbiss und Mortalität im Einzelbaummodell
 thema: waldbau
 status: umstritten
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Mitteleuropa, Bezug Thüringen; Belege überwiegend aus Deutschland, der Schweiz, Belgien und einem Karpaten-Urwald
-quellen: [hansen-nagel-2014-treegross, ligot-2016-lichtdurchlass-mischung-struktur, ligot-2014-strahlungsmodelle-wald, ligot-2013-hoehenwachstum-eiche-buche-licht, petrovska-2022-ueberleben-schatten-buche, nussbaumer-2016-mastjahre-europa, ammer-elkateb-2008-buchensaat, stmelf-2024-forstliches-gutachten-bayern, pefc-thueringen-2015-waldbericht, pefc-thueringen-2025-waldbericht, etzold-2019-mortalitaet-schweiz, huelsmann-2018-mortalitaetsmodelle-18-arten, herrmann-2015-totholzabbau-buche-fichte-kiefer, kahl-2017-zersetzungsraten-13-baumarten, roessler-2019-eichennaturverjuengung, hessenmoeller-2018-buchenplenterwald-thueringen, lenk-kenk-2007-wachstum-plenterwald, lenk-kenk-2007-sorten-risiken-plenterwald, zingg-2011-warum-plentern, holzwarth-2013-mortalitaet-hainich, schuetz-2006-buchenplenterwald-gleichgewicht, sonohat-2004-lichtdurchlass-nadelholz, frank-2019-buche-verbisssimulation, kupferschmid-heiri-2019-tanne-fichte-erholung, kolly-kupferschmid-2014-tanne-mehrfachverbiss, kupferschmid-2018-tanne-verbissintensitaet, kupferschmid-2020-ungulatendichte-verbisswahrscheinlichkeit, boedeker-2023-verbiss-abschuss-weisergatter, thuenen-2026-bwi-ergebnisdatenbank]
+quellen: [hansen-nagel-2014-treegross, ligot-2016-lichtdurchlass-mischung-struktur, ligot-2014-strahlungsmodelle-wald, ligot-2013-hoehenwachstum-eiche-buche-licht, petrovska-2022-ueberleben-schatten-buche, nussbaumer-2016-mastjahre-europa, ammer-elkateb-2008-buchensaat, stmelf-2024-forstliches-gutachten-bayern, pefc-thueringen-2015-waldbericht, pefc-thueringen-2025-waldbericht, etzold-2019-mortalitaet-schweiz, huelsmann-2018-mortalitaetsmodelle-18-arten, herrmann-2015-totholzabbau-buche-fichte-kiefer, kahl-2017-zersetzungsraten-13-baumarten, roessler-2019-eichennaturverjuengung, hessenmoeller-2018-buchenplenterwald-thueringen, lenk-kenk-2007-wachstum-plenterwald, lenk-kenk-2007-sorten-risiken-plenterwald, zingg-2011-warum-plentern, holzwarth-2013-mortalitaet-hainich, schuetz-2006-buchenplenterwald-gleichgewicht, sonohat-2004-lichtdurchlass-nadelholz, frank-2019-buche-verbisssimulation, kupferschmid-heiri-2019-tanne-fichte-erholung, kolly-kupferschmid-2014-tanne-mehrfachverbiss, kupferschmid-2018-tanne-verbissintensitaet, kupferschmid-2020-ungulatendichte-verbisswahrscheinlichkeit, boedeker-2023-verbiss-abschuss-weisergatter, thuenen-2026-bwi-ergebnisdatenbank, petritan-2007-schatten-ahorn-esche-buche-sterblichkeit, dieler-2017-bewirtschaftung-produktivitaet]
 ---
 
 ## Kurzfassung
@@ -64,7 +64,7 @@ Grenzfall tiefer Schatten: Unter geschlossenem Buchenurwald kommen nur 1,9–3,3
 - Größere Pflanzen sterben deutlich seltener. Von der Höhenklasse 61–90 cm zur Klasse 201–500 cm sinkt die Rate der Buche von 0,1 auf 0,003 Ereignisse je drei Jahre [ebd., S. 51, Abb. 5].
 - Im tiefen Schatten überleben langsam wachsende Pflanzen länger. Eine Regel "geringer Zuwachs = hohes Sterberisiko" passt daher für die Verjüngung nicht [ebd., S. 52–53].
 
-**Ranking der Schattentoleranz (Spielannahme, C):** Tanne ≥ Buche > Hainbuche, Linde > Berg- und Spitzahorn > Fichte, Douglasie > Esche (jung schattentolerant) > Eiche > Lärche, Kiefer, Birke. Belegt sind nur Buche > Ahorn (Petrovska) und Buche > Eiche (Ligot). Die Reihenfolge der übrigen Arten ist aus der waldbaulichen Lehrmeinung gesetzt und nicht aus einer gelesenen Quelle.
+**Ranking der Schattentoleranz (Spielannahme, C):** Tanne ≥ Buche > Hainbuche, Linde > Berg- und Spitzahorn > Fichte, Douglasie > Esche (jung schattentolerant) > Eiche > Lärche, Kiefer, Birke. Belegt sind Buche > Ahorn (Petrovska), Buche > Eiche (Ligot) und in dichten Dickungen unter Buchenschirm Buche > Esche > Bergahorn: bei 5 % ISF sterben in drei Jahren etwa 32 / 40 / 57 % [petritan-2007-schatten-ahorn-esche-buche-sterblichkeit, S. 405, Abb. 6]. Das widerspricht der Spielannahme, die Ahorn vor Esche stellt; Petriţan u. a. weisen allerdings darauf hin, dass früherer Verbiss die Sterblichkeit von Ahorn und Esche erhöht haben kann (S. 408). Die Reihenfolge der übrigen Arten ist aus der waldbaulichen Lehrmeinung gesetzt und nicht aus einer gelesenen Quelle.
 
 **Zeit bis zum Einwuchs bei 7 cm BHD:**
 
@@ -288,10 +288,10 @@ Jeder Fall folgt dem Schema Eingangszustand → erwartetes Verhalten → Quelle.
 ## Offene Fragen
 
 - Koeffizienten der Mortalitätsmodelle von Hülsmann et al. 2018: Anhang S1 und die Daten auf EnviDat sind nicht gelesen.
-- Reineke-SDI und Mischungseffekte (Pretzsch und Biber 2005 und 2016), Archambeau et al. 2020: nicht gelesen wegen Bot-Sperren der Verlage. Holzwarth et al. 2013 ist gelesen; deren Zusatzmaterial (Zuwachs-Hilfsgleichung, Todesarten je Durchmesser) nicht.
+- Reineke-SDI und Mischungseffekte (Pretzsch und Biber 2005 und 2016), Archambeau et al. 2020: nicht gelesen wegen Bot-Sperren der Verlage. Eine Metaanalyse über 53 Versuchsflächen gibt einen mittleren Mehrzuwachs der Mischung von 1,19–1,24 gegenüber Reinbeständen gleicher Anteile, mit großer Streuung (−29 bis +153 %) [dieler-2017-bewirtschaftung-produktivitaet, Abb. 4]; für einen Mischungsterm im Zuwachs fehlen damit weiter die Formen, nicht mehr die Größenordnung. Holzwarth et al. 2013 ist gelesen; deren Zusatzmaterial (Zuwachs-Hilfsgleichung, Todesarten je Durchmesser) nicht.
 - Lichtdurchlass unter älteren Fichten- und Douglasienbeständen (über 40 Jahre), unter Tanne und unter Edellaubholz, möglichst als PAR.
 - Herkunft des Sollwerts "etwa 60 Einwüchse je ha und Jahr" (Gräbedünkel 2015) und gemessener Einwuchs auf den Thüringer Plenter-Versuchsflächen.
-- Schattentoleranz in Zahlen für Tanne, Douglasie, Hainbuche, Linde, Esche, Fichte, Kiefer und Birke, etwa nach Niinemets und Valladares 2006 oder Petritan et al. 2009: nicht gelesen.
+- Schattentoleranz in Zahlen für Tanne, Douglasie, Hainbuche, Linde, Esche, Fichte, Kiefer und Birke, etwa nach Niinemets und Valladares 2006: nicht gelesen. Petriţan u. a. 2009 (Wachstum) und 2007 (Sterben) sind gelesen und decken nur Buche, Bergahorn und Esche ab.
 - Samenmengen je ha, Ausbreitungskurven und Konkurrenz der Bodenvegetation in Zahlen.
 - Pflanzenzahlen je ha aus der BWI 4 für Thüringen.
 - Thüringer Forstliche Gutachten nach 2013 (das Kreisgutachten ist seit 13.01.2026 nicht mehr vorgeschrieben, siehe `../wild-jagd/verbiss-und-schaelgutachten-thueringen.md`).

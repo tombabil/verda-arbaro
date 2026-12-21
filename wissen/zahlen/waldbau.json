@@ -1922,5 +1922,20 @@
     "quelle": "wbw-2021-anpassung-klimawandel",
     "fundstelle": "S. 97",
     "status": "schaetzung"
+  },
+  {
+    "id": "waldbau-mischbestand-mehrzuwachs-metaanalyse",
+    "groesse": "Volumenzuwachs von Mischbeständen im Verhältnis zu Reinbeständen gleicher Anteile (Mittel über Versuchsflächen)",
+    "spanne": [
+      1.19,
+      1.24
+    ],
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2017,
+    "geltung": "Voll bestockte Versuchsflächen in Deutschland, der Schweiz und Polen; Fichte–Buche, Eiche–Buche, Tanne–Fichte–Buche",
+    "quelle": "dieler-2017-bewirtschaftung-produktivitaet",
+    "fundstelle": "Abschnitt Ergebnisse, Abb. 4",
+    "status": "belegt",
+    "anmerkung": "Eiche–Buche 1,24, Fichte–Buche 1,19, Tanne–Fichte–Buche 1,20; einzelne Versuche −29 bis +153 %. Mischungsgewinn nach früheren Arbeiten der Gruppe auf armen Standorten am größten. Daten stammen von den Versuchsflächen der Autorengruppe."
   }
 ]
