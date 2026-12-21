@@ -914,3 +914,14 @@ Offenland: sieben Einträge unter `offenland/` (Überblick mit 37 Flächenarten 
 - **Streitpunkte:** gesetzlicher Schutz von Hecken in Thüringen (Kartierdaten gegen Gesetzeswortlaut); Unfallversicherungsschutz von Hundeführern.
 - **Offen:** Thüringer Flächen und Erhaltungszustände je Offenland-Lebensraumtyp; Flächenverluste seit 2000; Thüringer Sukzessionsmessungen außer einem Gebiet; Kosten für Plaggen, Brennen und Trassenpflege; Wildschäden auf Wiesen und Äckern am Waldrand; Thüringer Nachsuchenzahlen und Erfolgsquoten; deutsche Verletzungsraten von Jagdhunden; Wirkung von Schutzwesten.
 
+## Nach den Recherchen zu Bestandsschätzung, Wildschutz und jagdlichen Einrichtungen (21.12.2026)
+
+Bestandsschätzung: zwei Einträge (Zählverfahren; Weisergatter und Verbissaufnahme), 71 Kennzahlen. Zaun und Einzelschutz: vorhandener Eintrag vertieft, 65 Kennzahlen. Jagdliche Einrichtungen: drei Einträge (Ansitzeinrichtungen; Kirrung, Fütterung, Luderplatz; Äsungsflächen, Salzlecken, Suhlen), 96 Kennzahlen.
+
+- **Berichtigt:** Thüringen hatte 1996–1998 eine landesweite Losungszählung (vorher „kein landeseigenes Zählprogramm“); Prüfpflicht für Hochsitze und Ursachen tödlicher Jagdunfälle im Ansitz-Eintrag; Rechtsstand und Abstände im Kirrungs-Eintrag; Pfahlhaltbarkeit, Rückbauquote von Wuchshüllen und Standdauer von Zäunen (Praxis rund 13–17 Jahre) im Zaun-Eintrag; die Schwelle Zaun gegen Einzelschutz ist eine Spanne (auf 1 ha rund 470 bis 3.250 Pflanzen), keine feste Zahl.
+- **Noch zu prüfen:** Fundstelle und eine Zählung im Steckbrief zu Milner u. a. 2014; Ergänzung des Steckbriefs zu Hunger und Herzog 2019 um die Seiten 57–59; Paragrafen des Jagdgesetzes zu Jagdhunden am amtlichen Wortlaut.
+- **Für die Module:** Die Kostenwerte für Zaun (4.080 €/ha) und Wuchshülle (2,77 €) im Wirtschaftsmodul haben Preisstand 2012 und liegen am unteren Rand der belegten Kosten; Umstellungsvorschlag im Eintrag. Jedes Zählverfahren ist als Messinstrument mit Kosten, Wartezeit, Erfassungsfaktor und Streuung beschrieben.
+- **Nicht belegt:** Stückpreise und Lebensdauer von Kanzeln und Drückjagdböcken; Breite, Pflege und Kosten von Schussschneisen und Pirschwegen; gemessener Verbiss um Kirrungen; Wirkung von Äsungsflächen, Prossholz und Salzlecken auf Verbiss und Schäle; Jagderfolg an Luderplätzen; gemessene Undichtigkeit von Zäunen; Verlagerung des Verbisses durch Zäune; Wirksamkeit von Verbissschutzmitteln und Hüllen in Prozent; ob die Thüringer Losungszählung nach 1998 weiterlief.
+- **Rechtlich offen für Thüringen:** Zustimmung des Grundeigentümers und Grenzabstand für Ansitzeinrichtungen; Regel für Luderplätze; Zulässigkeit von Wildäckern im Wald; ob das Anfüttern am Saufang als Kirrung gilt.
+- **Streitstände:** Kraftfutter und Schäle; Flächenanteil von Äsungsflächen (0,25 bis 5 %); Pflege im Weisergatter (Bayern verbietet, Baden-Württemberg verlangt sie); Genauigkeit des Zähltreibens.
+
