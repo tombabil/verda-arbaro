@@ -29,4 +29,4 @@ Thüringer Vertragsnaturschutz im Wald: Ausgleich für Nutzungseinschränkungen 
 
 ## Grenzen
 
-Die Seite gibt den Richtlinientext wieder, ist aber keine amtliche Veröffentlichung; die Anlagen 1 bis 3 (Detailsätze) fehlen. Die Obergrenzen sind keine festen Sätze. Ob 2026 noch Erstanträge möglich sind, geht aus der Seite nicht hervor.
+Die Seite gibt den Richtlinientext wieder, ist aber keine amtliche Veröffentlichung; die Anlagen 1 bis 3 (Detailsätze) fehlen. Die Kurzfassung nennt die Beträge als Obergrenzen („bis zu“); nach Anlage 3 der Richtlinie selbst sind 50, 200 und 130 €/ha und Jahr feste Beträge (Festbetragsfinanzierung, Nr. 5.2), siehe Steckbrief tmil-2024-richtlinie-waldumweltmassnahmen. Ob 2026 noch Erstanträge möglich sind, geht aus der Seite nicht hervor.

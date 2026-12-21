@@ -2,9 +2,9 @@
 titel: Versicherungen für Waldbesitzer – Haftpflicht, Waldbrand, Sturm, Rechtsschutz, Unfall, Rücklage
 thema: alltag
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-21
 geltung: Deutschland (Produkte, Steuerrecht), Thüringen (Waldbrandbeihilfe, FBG-Gruppentarif), Bayern (Testbetriebsnetz)
-quellen: [fbg-vogtland-2024-beitraege-versicherung, vsdw-2026-sammelversicherung-fvn-2027, vsdw-2017-versicherungsinformationen, sachsenforst-2019-waldpost-versicherung, spellmann-2020-folien-risikovorsorge, hastreiter-2024-tbn-kleinprivatwald-bayern, thuerwaldg-2026-amtlich, forstschausglg-2026, svlfg-2026-merkblatt-selbstwerber, wbw-2021-anpassung-klimawandel, wbv-thueringen-2023-beitragsordnung]
+quellen: [fbg-vogtland-2024-beitraege-versicherung, vsdw-2026-sammelversicherung-fvn-2027, vsdw-2017-versicherungsinformationen, sachsenforst-2019-waldpost-versicherung, spellmann-2020-folien-risikovorsorge, wbw-2019-risikovorsorge, hastreiter-2024-tbn-kleinprivatwald-bayern, thuerwaldg-2026-amtlich, forstschausglg-2026, svlfg-2026-merkblatt-selbstwerber, wbw-2021-anpassung-klimawandel, wbv-thueringen-2023-beitragsordnung]
 ---
 
 # Versicherungen für Waldbesitzer
@@ -42,7 +42,7 @@ Für Waldbesitzer gibt es vier Arten von Absicherung. Die **Waldbesitzer-Haftpfl
 ### Selbstversicherung über Rücklage
 
 - Betriebe mit Bilanzierung (§ 4 Abs. 1 EStG) dürfen eine gewinnmindernde Rücklage bilden. Sie darf höchstens 100 % der durchschnittlichen nutzungssatzmäßigen Einnahmen der drei Vorjahre betragen, die jährliche Zuführung höchstens 25 %. Dafür muss ein gleich hoher Betrag auf einem Sonderkonto oder in bestimmten Wertpapieren liegen. Verwendet werden darf die Rücklage nur für bestimmte Schadensfolgen [forstschausglg-2026, § 3 Abs. 1–3].
-- Der Wissenschaftliche Beirat für Waldpolitik empfahl 2019 laut einer Vortragsfolie, Rücklagen rechtlich zu erleichtern, Waldschadensversicherungen anteilig zu fördern und das Forstschäden-Ausgleichsgesetz anzupassen [spellmann-2020-folien-risikovorsorge, Folie 34]. Das Gutachten von 2019 selbst konnte ich nicht lesen. Im Gutachten von 2021, das im Original vorliegt, wiederholt der Beirat diese Linie. Private Forstbetriebe sollen zur Eigenvorsorge eine steuerfreie Rücklage bilden können, und wann sie sie steuerpflichtig auflösen, solle ihnen überlassen bleiben. Die Übertragung seltener, existenzgefährdender Risiken auf Versicherungen solle gefördert werden. Eine anteilige Förderung von Waldschadensversicherungen erhöhe die Abschlussbereitschaft deutlich und sei verwaltungsmäßig einfacher als Hilfen, die nach jedem Kalamitätsereignis politisch neu ausgehandelt werden [wbw-2021-anpassung-klimawandel, S. 135–136]. In einer Umfrage im Winter 2019/20 hatten nur 14 % der befragten Privatforstbetriebe eine steuerfreie Rücklage, im Mittel rund 80 €/ha. Der Beirat erklärt das unter anderem damit, dass Zinserträge der Rücklage voll versteuert werden und sie deshalb wenig attraktiv ist [wbw-2021-anpassung-klimawandel, S. 65].
+- Der Wissenschaftliche Beirat für Waldpolitik hat 2019 in einer Stellungnahme zur Risikovorsorge (im Original gelesen) die Schwächen der heutigen Rücklage benannt: Sie setzt eine Gewinnermittlung durch Betriebsvermögensvergleich voraus, die meist nur größere Betriebe haben, und darf nur unter engen Bedingungen aufgelöst werden, etwa wenn eine Einschlagsbeschränkung die Erlöse mindert. Im Kalamitätsjahr 2018 gab es keine solche Beschränkung, die Regel hätte also nicht geholfen. Er empfahl, auch Betrieben mit Einnahme-Überschuss-Rechnung eine steuerfreie Rücklage zu erlauben und die steuerpflichtige Auflösung ihnen zu überlassen; öffentliche Forstbetriebe sollten über ihre Errichtungsgesetze Rücklagen bilden dürfen, um in Kalamitätsjahren den Frischholzeinschlag zurückzuhalten [wbw-2019-risikovorsorge, PDF-S. 4–5]. Eine Vortragsfolie gibt diese Empfehlungen verkürzt wieder [spellmann-2020-folien-risikovorsorge, Folie 34]. Im Gutachten von 2021 wiederholt der Beirat diese Linie. Private Forstbetriebe sollen zur Eigenvorsorge eine steuerfreie Rücklage bilden können, und wann sie sie steuerpflichtig auflösen, solle ihnen überlassen bleiben. Die Übertragung seltener, existenzgefährdender Risiken auf Versicherungen solle gefördert werden. Eine anteilige Förderung von Waldschadensversicherungen erhöhe die Abschlussbereitschaft deutlich und sei verwaltungsmäßig einfacher als Hilfen, die nach jedem Kalamitätsereignis politisch neu ausgehandelt werden [wbw-2021-anpassung-klimawandel, S. 135–136]. In einer Umfrage im Winter 2019/20 hatten nur 14 % der befragten Privatforstbetriebe eine steuerfreie Rücklage, im Mittel rund 80 €/ha. Der Beirat erklärt das unter anderem damit, dass Zinserträge der Rücklage voll versteuert werden und sie deshalb wenig attraktiv ist [wbw-2021-anpassung-klimawandel, S. 65].
 
 ## Zahlen
 
@@ -64,7 +64,7 @@ Für Waldbesitzer gibt es vier Arten von Absicherung. Die **Waldbesitzer-Haftpfl
 
 ## Streitpunkte
 
-- Ob sich eine Sturm- oder Brandversicherung für kleine Privatwälder lohnt, lässt sich ohne Prämien- und Schadensdaten nicht beurteilen. Die Anbieterunterlagen werben, unabhängige Auswertungen habe ich nicht gefunden. Ob die öffentliche Hand Versicherungen fördern soll, wird nach der WBW-Empfehlung zumindest diskutiert [spellmann-2020-folien-risikovorsorge, Folie 34]. Der Beirat bekräftigt die Förderempfehlung 2021 [wbw-2021-anpassung-klimawandel, S. 135–136]. Belege, dass Versicherungen für kleine Betriebe wirtschaftlich sind, liefert er nicht.
+- Ob sich eine Sturm- oder Brandversicherung für kleine Privatwälder lohnt, lässt sich ohne Prämien- und Schadensdaten nicht beurteilen. Die Anbieterunterlagen werben, unabhängige Auswertungen habe ich nicht gefunden. Der Wissenschaftliche Beirat hielt 2019 eine anteilige Förderung von Waldschadensversicherungen für grundsätzlich sinnvoll, vor allem gegen Brand und Schäden an Jungbeständen (Trocknis, Kupferstecher), weil dort keine Holzerlöse die Kosten decken. Als Vorbild nennt er Niedersachsen, das Privatwaldbesitzern nach § 22 NWaldLG 50 % einer angemessenen Waldbrandversicherung bezuschusst [wbw-2019-risikovorsorge, PDF-S. 5; Gesetzestext hier nicht nachgelesen]. Der Beirat bekräftigt die Förderempfehlung 2021 [wbw-2021-anpassung-klimawandel, S. 135–136]. Belege, dass Versicherungen für kleine Betriebe wirtschaftlich sind, liefert er nicht.
 
 ## Bedeutung für Waldbesitzer
 
@@ -85,4 +85,3 @@ Für Waldbesitzer gibt es vier Arten von Absicherung. Die **Waldbesitzer-Haftpfl
 - Welche weiteren Thüringer FBG Gruppentarife anbieten; die Beitragsordnung des Waldbesitzerverbands für Thüringen nennt keine Versicherung [wbv-thueringen-2023-beitragsordnung].
 - Versicherungsdichte im deutschen Privatwald (Anteil versicherter Fläche) und Schadensstatistik.
 - Gibt es Rechtsschutzversicherungen speziell für Waldbesitzer, und was kosten sie?
-- WBW-Gutachten 2019 im Original (Link der NW-FVA am Abrufdatum 404).

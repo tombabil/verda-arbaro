@@ -1,11 +1,11 @@
 ---
 id: tmil-2024-richtlinie-waldumweltmassnahmen
-titel: Richtlinie zur Förderung von Waldumweltmaßnahmen (Erhaltung und Entwicklung von Waldflächen mit besonderem Naturschutzwert) vom 24. Januar 2024
+titel: Förderrichtlinie „Waldumweltmaßnahmen“ (Thüringen) vom 24. Januar 2024, mit Anlagen 1–3
 autoren: Thüringer Ministerium für Infrastruktur und Landwirtschaft
 jahr: 2024
 art: amtlich
-herausgeber: Freistaat Thüringen; Wortlaut ohne Anlagen auch in der Förderdatenbank des Bundes
-url: https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Thueringen/waldumweltmassnahmen.html
+herausgeber: Freistaat Thüringen, TMIL; Wortlaut ohne Anlagen auch in der Förderdatenbank des Bundes
+url: https://umwelt.thueringen.de/fileadmin/Forst_und_Jagd_Fischerei/Forstwirtschaft/Waldbesitzer/Richtlinie_WUM_2024.pdf
 abgerufen: 2026-12-21
 zugang: frei
 lizenz: unbekannt
@@ -13,21 +13,27 @@ uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
 
+Ganz gelesen (13 Seiten: Nr. 1–12 und Anlagen 1–3), unterzeichnet in Erfurt am 24.01.2024. Der Text der Nr. 1–11 stimmt mit der zuvor in der Förderdatenbank gelesenen Fassung überein. Das Dokument selbst trägt nur die Überschrift „Förderrichtlinie ‚Waldumweltmaßnahmen‘“; der längere Titel mit dem Zusatz „Erhaltung und Entwicklung von Waldflächen mit besonderem Naturschutzwert“ steht nicht darin. Seitenangaben nach der Seitenzählung des Dokuments.
+
 ## Wofür die Quelle taugt
 
-Wortlaut der Thüringer Förderrichtlinie für Waldumweltmaßnahmen (GAP-Strategieplan 2023–2027, Intervention EL-0107), Nr. 1 bis 11. Taugt für Voraussetzungen, Ausschlüsse, Kombinationsregeln und Verfahren. Die Anlagen 1 bis 3 (Mindestanteile lebensraumtypischer Baumarten, Baumartenlisten, Fördersätze) und Nr. 12 (Inkrafttreten, Geltungsdauer) wurden nicht ausgewertet; die Fördersätze stehen nur in Anlage 3.
+Wortlaut der Thüringer Förderrichtlinie für Waldumweltmaßnahmen (GAP-Strategieplan 2023–2027, Intervention EL-0107) einschließlich der Fördersätze. Taugt für Voraussetzungen, Ausschlüsse, Kombinationsregeln, Verfahren, Mindestanteile lebensraumtypischer Baumarten und die jährlichen Zahlungen je Hektar.
 
 ## Kernaussagen (eigene Worte)
 
-- Gefördert werden (Nr. 2): in FFH-Waldlebensräumen a) der Ausschluss oder die Begrenzung nicht lebensraumtypischer Baumarten und b) Hiebsruhe oder Nutzungsverzicht in Altbeständen; außerdem die Bewirtschaftung als Nieder- oder Mittelwald nach einem Konzept.
-- Antragsberechtigt sind private und öffentlich-rechtliche Waldbesitzer und forstwirtschaftliche Zusammenschlüsse; Bund, Länder und Gesellschaften mit mindestens 25 % deren Kapital sind ausgeschlossen (Nr. 3).
-- Ab 50 ha Betriebsgröße ist ein Waldbewirtschaftungsplan nach § 20 ThürWaldG nötig; die Fachbeiträge Wald zur Natura-2000-Planung und bestätigte Nieder- und Mittelwaldkonzepte gelten als gleichwertig (Nr. 4.1).
-- Baumartenauflage (2.1 a): Ziel ist der Anteil lebensraumtypischer Baumarten der Bewertungsstufe B; auf nicht standortheimische Nadelbäume wie Douglasie und Lärche wird verzichtet; nicht lebensraumtypische Arten höchstens 20 %, in prioritären Lebensraumtypen 10 % (Nr. 4.2.1.1).
-- Hiebsruhe (2.1 b) nur auf Flächen, die in der Planungsliste des Fachbeitrags Wald so vorgesehen sind (Nr. 4.2.1.2). Nieder- und Mittelwald braucht ein Fachkonzept mit Schlagfolge, Umtrieb und Baumarten, bestätigt von unterer Naturschutzbehörde und Forstministerium (Nr. 4.2.2).
-- Festbetrag je Jahr; Höhe nach Anlage 3 (Nr. 5). Verpflichtung fünf Jahre ab 1. Januar nach der Antragstellung (Nr. 6.3). Antrag bis 15. Mai mit dem Sammelantrag über PORTIA; Auszahlung im Dezember; Bewilligung durch das Forstamt Frauenwald (Nr. 7.1).
-- Ausschlüsse: Pflichten aus Schutzgebietsverordnungen, unentgeltlich für den Naturschutz übertragene Flächen, Doppelförderung sowie Ausgleichs- und Ersatzmaßnahmen (Nr. 6.1).
-- Kombination: 2.1 a und 2.2 auf derselben Fläche möglich; 2.1 b schließt beide aus (Nr. 7.1.2). Bei Verkauf kann der Erwerber die Verpflichtung übernehmen (Nr. 6.5).
+- Gefördert werden (Nr. 2, S. 3): in FFH-Waldlebensräumen a) der Ausschluss oder die Begrenzung nicht lebensraumtypischer Baumarten und b) Hiebsruhe oder Nutzungsverzicht in Altbeständen; außerdem die Bewirtschaftung als Nieder- oder Mittelwald nach einem Konzept.
+- Antragsberechtigt sind private und öffentlich-rechtliche Waldbesitzer und forstwirtschaftliche Zusammenschlüsse; Bund, Länder und Gesellschaften mit mindestens 25 % deren Kapital sind ausgeschlossen (Nr. 3, S. 3).
+- Ab 50 ha Betriebsgröße ist ein Waldbewirtschaftungsplan nach § 20 ThürWaldG nötig; die Fachbeiträge Wald zur Natura-2000-Planung und bestätigte Nieder- und Mittelwaldkonzepte gelten als gleichwertig (Nr. 4.1, S. 4). Gefördert wird nur, was über die ordnungsgemäße Bewirtschaftung nach dem Waldgesetz hinausgeht und Kosten oder Einkommensverluste verursacht.
+- Baumartenauflage (2.1 a, Nr. 4.2.1.1, S. 4–5): Ziel ist der Anteil lebensraumtypischer Haupt- und Mischbaumarten der Bewertungsstufe B; auf nicht standortheimische Nadelbäume wie Douglasie und Lärche wird verzichtet; nicht lebensraumtypische Arten höchstens 20 %, in prioritären Lebensraumtypen 10 %.
+- Hiebsruhe (2.1 b) nur auf Flächen, die in der Planungsliste des Fachbeitrags Wald so vorgesehen sind (Nr. 4.2.1.2, S. 5). Nieder- und Mittelwald braucht ein Fachkonzept mit Schlagfolge, Umtrieb und Baumarten, bestätigt von unterer Naturschutzbehörde und Forstministerium (Nr. 4.2.2, S. 5).
+- Jährlicher Zuschuss als Festbetrag (Nr. 5.2, S. 5). Verpflichtung fünf Jahre ab 1. Januar nach der Antragstellung (Nr. 6.3, S. 6). Antrag bis 15. Mai mit dem Sammelantrag über PORTIA; Auszahlung im Dezember des Antragsjahres; Bewilligung durch das Forstamt Frauenwald (Nr. 7.1.1–7.1.4, S. 7–8). Vor-Ort-Kontrollen als Stichprobe, Kontrolle der Grundanforderungen bei mindestens 1 % der Empfänger (Nr. 7.2, S. 8).
+- Ausschlüsse: Pflichten aus Schutzgebietsverordnungen, unentgeltlich für den Naturschutz übertragene Flächen, Doppelförderung sowie Ausgleichs- und Ersatzmaßnahmen (Nr. 6.1, S. 6).
+- Kombination: 2.1 a und 2.2 auf derselben Fläche möglich; 2.1 b schließt beide aus (Nr. 7.1.2, S. 8). Bei Verkauf kann der Erwerber die Verpflichtung übernehmen; bei Anzeige bis 15. Mai ist er im selben Jahr antragsberechtigt (Nr. 6.5, S. 6–7). Höhere Gewalt ist binnen 15 Werktagen anzuzeigen (Nr. 7.5, S. 9).
+- Geltung: in Kraft am Tag nach der Unterzeichnung, außer Kraft mit Ablauf des 31.12.2027 (Nr. 12, S. 10).
+- **Anlage 1 (S. 11), Mindestanteil lebensraumtypischer Haupt- und Mischbaumarten:** über 60 % in den Lebensraumtypen 9110, 9130, 9150, 9160, 9170, 91F0 und 9410; über 70 % in den prioritären Typen 9180*, 91D0* und 91E0*.
+- **Anlage 2 (S. 12):** Haupt- und Mischbaumarten je Lebensraumtyp und Höhenstufe, z. B. Hainsimsen-Buchenwald kollin bis submontan Buche und Eiche, in Ostthüringen Kiefer nur als Mischbaumart; Moorwälder Birke, Fichte, Kiefer, Roterle. Hauptbaumart heißt ab 50 % Anteil, Mischbaumart über 20 bis unter 50 %.
+- **Anlage 3 (S. 13), Fördersätze je ha und Jahr:** 2.1 a Begrenzung des Baumartenwechsels, vor allem Verzicht auf Nadelbaumanbau, 50 €; 2.1 b Hiebsruhe bzw. Nutzungsverzicht in Altbeständen 200 €; 2.2 Nieder- und Mittelwald 130 €. Die Anlage nennt feste Beträge, kein „bis zu“.
 
 ## Grenzen
 
-Ohne Anlagen: Fördersätze, Mindestanteile und Baumartenlisten fehlen. Die Angaben „bis 50 / 200 / 130 €/ha und Jahr“ stammen aus der Kurzfassung der Förderdatenbank, nicht aus dem Richtlinientext. Geltungsdauer (Nr. 12) im ausgewerteten Text nicht enthalten.
+Ob 2026 noch Erstanträge angenommen werden, geht aus der Richtlinie nicht hervor. Die Fundstelle im Thüringer Staatsanzeiger ist im Dokument nicht angegeben.

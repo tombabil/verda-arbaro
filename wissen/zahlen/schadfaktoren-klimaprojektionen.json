@@ -1408,6 +1408,30 @@
   "anmerkung": "„ca. 400 ha“. Vorab Ausnahmegenehmigung nach § 22 PflSchG (Anwendung außerhalb des zugelassenen Anwendungsgebiets); der Antrag der Waldbesitzer wurde Anfang Mai vom Pflanzenschutzdienst (LELF) abgelehnt. Kahlfraß blieb aus."
  },
  {
+  "id": "psm-einsatzflaeche-anteil-wald-2011-2015-de",
+  "groesse": "Jährlich mit Pflanzenschutzmitteln behandelter Anteil der Waldfläche, Mittel 2011–2015",
+  "wert": 0.1,
+  "einheit": "% der Waldfläche je Jahr",
+  "bezugsjahr": 2015,
+  "geltung": "Deutschland",
+  "quelle": "wbw-2019-risikovorsorge",
+  "fundstelle": "Kap. 4, PDF-S. 6",
+  "status": "belegt",
+  "anmerkung": "Der Beirat stützt sich auf eine unveröffentlichte BMEL-Zusammenstellung (BMEL 2016); Primärdaten nicht eingesehen. Die Wissensbasis zitiert denselben Wert auch aus wbw-2021-anpassung-klimawandel, S. 86 (dort hier nicht nachgeprüft)."
+ },
+ {
+  "id": "psm-anwendungsgebiete-drei-wirkstoffgruppen-forst",
+  "groesse": "Anteil der forstlichen Anwendungsgebiete mit mindestens drei verfügbaren Wirkstoffgruppen (Ziel des Nationalen Aktionsplans: 80 % bis 2023)",
+  "wert": 20,
+  "einheit": "%",
+  "bezugsjahr": 2018,
+  "geltung": "Deutschland, Forst",
+  "quelle": "wbw-2019-risikovorsorge",
+  "fundstelle": "Kap. 4, PDF-S. 6",
+  "status": "belegt",
+  "anmerkung": "nach Wick et al. 2018 (Journal für Kulturpflanzen), dort nicht selbst gelesen; Resistenzmanagement daher kaum möglich"
+ },
+ {
   "id": "cmip6-th-temp-jahr-2021-2050",
   "groesse": "Änderung Jahresmitteltemperatur (Ensemble Min–Max)",
   "spanne": [

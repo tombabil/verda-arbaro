@@ -4,7 +4,7 @@ thema: verfahren
 status: schaetzung
 stand: 2026-12-21
 geltung: Deutschland (Kostenvergleich Baden-Württemberg 2012; Kalkulation Bayern 2022; Fördersätze Thüringen 2025, Bayern 2025, Sachsen 2023/2026, Baden-Württemberg 2020; Versuche Bayern und Baden-Württemberg; Kontrollzäune Niederösterreich)
-quellen: [goeckel-2012-wuchshuellen-kostenvergleich, tmuenf-2025-frl-forst, pefc-2020-d-1002-1-standards, lwf-2020-rechengrundlagen-baumarten, lwf-2022-merkblatt-40-wuchshilfen, stmelf-2025-waldfoepr, smul-2023-frl-wuf, smul-2026-festbetraege-frl-wuf, mlr-bw-2020-foerderpauschalen-nww, petrak-2019-verhuetung-wildschaeden, aelf-coburg-2010-wegweiser-zaunbau, schuldt-2024-wuchshuellen-mikroklima, hein-2019-douglasie-wuchshuellen, reimoser-2007-kontrollzaeune-niederoesterreich, kudernatsch-2015-verbiss-ausschlussversuch, mueller-2020-abwehr-wildverbiss, lfp-sachsen-2004-bwi2-verbiss-schutz, sachsenforst-2014-bwi3-mehrfachverbiss-schutz, pellerin-2010-verbiss-totholz-schutz, kupferschmid-2005-mikrostandorte-totholz-verbiss-fichte]
+quellen: [goeckel-2012-wuchshuellen-kostenvergleich, tmuenf-2025-frl-forst, pefc-2020-d-1002-1-standards, lwf-2020-rechengrundlagen-baumarten, lwf-2022-merkblatt-40-wuchshilfen, stmelf-2025-waldfoepr, smul-2023-frl-wuf, smul-2026-festbetraege-frl-wuf, mlr-bw-2020-foerderpauschalen-nww, petrak-2019-verhuetung-wildschaeden, aelf-coburg-2010-wegweiser-zaunbau, schuldt-2024-wuchshuellen-mikroklima, hein-2019-douglasie-wuchshuellen, reimoser-2007-kontrollzaeune-niederoesterreich, kudernatsch-2015-verbiss-ausschlussversuch, mueller-2020-abwehr-wildverbiss, lfp-sachsen-2004-bwi2-verbiss-schutz, sachsenforst-2014-bwi3-mehrfachverbiss-schutz, pellerin-2010-verbiss-totholz-schutz, kupferschmid-2005-mikrostandorte-totholz-verbiss-fichte, tmil-2024-landesprogramm-extremwetter]
 ---
 
 # Wildschutzzaun und Einzelschutz
@@ -45,6 +45,8 @@ Ergänzung (Stand 20.12.2026): Eine neuere Kalkulation der bayerischen Landesans
 | Förderpauschale Zaun Rehwild / Rotwild / Hordengatter (Thüringen) | 5,40 / 7,70 / 10,30 €/lfm | [tmuenf-2025-frl-forst, Anlage 1 S. 31] |
 | Förderpauschale Einzelschutz 120–150 cm / ab 180 cm | 3,50 / 4,50 € je Stück | ebenda |
 | Förderpauschale Kultursicherung | 550 €/ha und Jahr, erste fünf Jahre | ebenda |
+| Landesprogramm Extremwetter Thüringen (nur Wiederbewaldung nach Kalamität, Besitz bis 20 ha; 2024–2027): Zaun Rehwild / Rotwild / Hordengatter | 7,00 / 10,00 / 13,50 €/lfm | [tmil-2024-landesprogramm-extremwetter, Anlage 1, PDF-S. 16] |
+| ebenda: Einzelschutz ohne Kunststoff 1,20–1,50 m / ab 1,80 m; Kultursicherung | 4,60 / 6,00 € je Stück; 700 €/ha und Jahr, erste fünf Jahre | ebenda |
 | Modellannahme Zaun für Buchenpflanzung (Bayern) | 6.000 €/ha | [lwf-2020-rechengrundlagen-baumarten, Tabelle Buche] |
 | Zaun gesamt über 5 Jahre (Material 6, Aufbau 4,50, Unterhalt 1,50, Entsorgung 2,50), brutto | 14,50 €/lfm (Stand 11/2022) | [lwf-2022-merkblatt-40-wuchshilfen, Abschnitt „Kosten von Wuchshüllen“] |
 | Wuchshilfe gesamt (Material mit Pfosten 7,00, Aufbau 2,50, Unterhalt 1,50, Entsorgung 1,50), brutto | 12,50 € je Stück (Stand 11/2022) | ebenda |

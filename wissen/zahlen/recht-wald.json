@@ -545,7 +545,7 @@
     "bezugsjahr": 2024,
     "geltung": "Thüringen",
     "quelle": "tmil-2024-richtlinie-waldumweltmassnahmen",
-    "fundstelle": "Nr. 4.1",
+    "fundstelle": "Nr. 4.1, S. 4",
     "status": "belegt",
     "anmerkung": "Fachbeitrag Wald zur Natura-2000-Planung oder bestätigtes Nieder-/Mittelwaldkonzept gilt als gleichwertig; bei Zusammenschlüssen zählt der Einzelbetrieb."
   },
@@ -557,8 +557,31 @@
     "bezugsjahr": 2024,
     "geltung": "Thüringen, FFH-Waldlebensräume",
     "quelle": "tmil-2024-richtlinie-waldumweltmassnahmen",
-    "fundstelle": "Nr. 4.2.1.1",
+    "fundstelle": "Nr. 4.2.1.1, S. 5",
     "status": "belegt",
     "anmerkung": "In prioritären Waldlebensraumtypen 10 %; auf nicht standortheimische Nadelbäume wie Douglasie und Lärche wird verzichtet."
+  },
+  {
+    "id": "recht-wald-wum-th-mindestanteil-lrt",
+    "groesse": "Mindestanteil lebensraumtypischer Haupt- und Mischbaumarten bei der Thüringer Baumarten-Waldumweltmaßnahme (nicht prioritäre Waldlebensraumtypen)",
+    "wert": 60,
+    "einheit": "% (mehr als)",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen, FFH-Waldlebensraumtypen 9110, 9130, 9150, 9160, 9170, 91F0, 9410",
+    "quelle": "tmil-2024-richtlinie-waldumweltmassnahmen",
+    "fundstelle": "Anlage 1, S. 11",
+    "status": "belegt",
+    "anmerkung": "Maßstab ist die Bewertungsstufe B des Erhaltungszustands (Nr. 4.2.1.1)."
+  },
+  {
+    "id": "recht-wald-wum-th-mindestanteil-lrt-prioritaer",
+    "groesse": "Mindestanteil lebensraumtypischer Haupt- und Mischbaumarten bei der Thüringer Baumarten-Waldumweltmaßnahme (prioritäre Waldlebensraumtypen)",
+    "wert": 70,
+    "einheit": "% (mehr als)",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen, prioritäre FFH-Waldlebensraumtypen 9180*, 91D0*, 91E0*",
+    "quelle": "tmil-2024-richtlinie-waldumweltmassnahmen",
+    "fundstelle": "Anlage 1, S. 11",
+    "status": "belegt"
   }
 ]
