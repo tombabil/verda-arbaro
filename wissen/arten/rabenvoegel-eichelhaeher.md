@@ -4,7 +4,7 @@ thema: arten
 status: belegt
 stand: 2026-12-21
 geltung: Thüringen (Recht, Rote Liste); Deutschland (Bestand); Ostspanien, Südspanien, Niederlande, Polen, Baden-Württemberg, Sachsen und England (Hähersaat-Studien); Nordrhein-Westfalen (Praxis Hähersaat)
-quellen: [thjg-2025, tlubn-2021-rote-listen-thueringen, bmu-2020-bestand-brutvoegel, bjagdg-2026, jagdzeitv-2018, thuerjzvo-2019, ljv-th-2019-thjg-lesefassung, vogelschutzrichtlinie-2019, bnatschg-2026, djv-2026-jahresstrecken-niederwild-federwild, pons-pausas-2007-eicheln-radiotelemetrie, pons-2009-dissertation-eichelhaeher, broughton-2021-passive-wiederbewaldung, preller-2010-haehersaat, dda-2025-erfassungstermine-brutvoegel, bossema-1979-jays-and-oaks, kollmann-1996-eiche-hasel-ausbreitung, gomez-2003-eichelausbreitung-haeher, mosandl-1998-haehersaat-eiche-kiefer, kurek-2018-haeher-eicheln-larder, pesendorfer-2016-corviden-samenausbreitung]
+quellen: [thjg-2025, tlubn-2021-rote-listen-thueringen, bmu-2020-bestand-brutvoegel, bjagdg-2026, jagdzeitv-2018, thuerjzvo-2019, ljv-th-2019-thjg-lesefassung, vogelschutzrichtlinie-2019, bnatschg-2026, djv-2026-jahresstrecken-niederwild-federwild, pons-pausas-2007-eicheln-radiotelemetrie, pons-2009-dissertation-eichelhaeher, broughton-2021-passive-wiederbewaldung, preller-2010-haehersaat, dda-2025-erfassungstermine-brutvoegel, bossema-1979-jays-and-oaks, kollmann-1996-eiche-hasel-ausbreitung, gomez-2003-eichelausbreitung-haeher, mosandl-1998-haehersaat-eiche-kiefer, kurek-2018-haeher-eicheln-larder, pesendorfer-2016-corviden-samenausbreitung, tlt-2025-drs-8-550-feldhase-rebhuhn, djv-2025-wild-bericht-2023, djv-2014-hintergrundpapier-rabenvoegel, kaemmerle-2019-fuchsbejagung-kunstnester]
 ---
 
 # Rabenvögel und Hähersaat
@@ -32,7 +32,7 @@ Alle vier sind in Thüringen ungefährdet; Kolkrabe und Elster haben langfristig
 
 Rote-Liste-Werte: [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]. Das Brutvogelkapitel der Roten Liste stellt fest, dass es Rabenvögeln wie Dohle, Kolkrabe und Saatkrähe „weiter bergauf“ ging [tlubn-2021-rote-listen-thueringen, S. 67].
 
-Der Eichelhäher dürfte nach der Vogelschutzrichtlinie in Deutschland bejagt werden (Anhang II B mit deutscher Markierung), weder der Bund noch Thüringen haben ihn aber dem Jagdrecht unterstellt. Thüringen könnte das per Verordnung tun, bei besonders geschützten Arten im Einvernehmen mit der obersten Naturschutzbehörde [thjg-2025, § 33 Abs. 1 Nr. 1]. Wie Rabenkrähe und Elster vor 2019 in Thüringen behandelt wurden (etwa über eine naturschutzrechtliche Ausnahmeverordnung), ist mit den gelesenen Quellen nicht belegt.
+Der Eichelhäher dürfte nach der Vogelschutzrichtlinie in Deutschland bejagt werden (Anhang II B mit deutscher Markierung), weder der Bund noch Thüringen haben ihn aber dem Jagdrecht unterstellt. Thüringen könnte das per Verordnung tun, bei besonders geschützten Arten im Einvernehmen mit der obersten Naturschutzbehörde [thjg-2025, § 33 Abs. 1 Nr. 1]. Vor 2019 erlaubte die Thüringer Jagdzeitenverordnung die Jagd auf Rabenkrähe und Elster vom 1.8. bis 15.2. ausdrücklich „abweichend von § 1 der Bundesartenschutzverordnung“, also als Ausnahme vom Artenschutzrecht, und setzte für den Kolkraben keine Jagdzeit fest [thuerjzvo-2019, Ergänzung Niederwild: Fassung 2008–2013, § 2 Nr. 2 und 3]. (Bis 21.12.2026 stand hier, die Rechtslage vor 2019 sei nicht belegt.)
 
 ### Biologie
 
@@ -54,7 +54,17 @@ Fundstelle [bmu-2020-bestand-brutvoegel, S. 33]. Thüringer Brutbestände wurden
 
 ### Strecken
 
-Für Rabenkrähe und Elster in Thüringen wurde keine veröffentlichte Streckenreihe gefunden; die DJV-Bundesübersicht 2024/25 führt Rabenvögel nicht [djv-2026-jahresstrecken-niederwild-federwild].
+Thüringer Strecken (Stück) nach Landesregierung [tlt-2025-drs-8-550-feldhase-rebhuhn, S. 3]:
+
+| Jagdjahr | Rabenkrähe | Elster |
+|---|---|---|
+| 2019/20 | 2.615 | 2.437 |
+| 2020/21 | 2.759 | 2.365 |
+| 2021/22 | 2.319 | 1.956 |
+| 2022/23 | 2.228 | 1.603 |
+| 2023/24 | 1.977 | 1.632 |
+
+Beide Strecken fallen; je 100 ha Jagdbezirksfläche sind das 2023/24 rund 0,14 Rabenkrähen und 0,11 Elstern (eigene Rechnung mit 1.434.169 ha [djv-2025-wild-bericht-2023, S. 6]). Die DJV-Bundesübersicht 2024/25 führt Rabenvögel nicht [djv-2026-jahresstrecken-niederwild-federwild]. (Bis 21.12.2026 stand hier, eine Thüringer Reihe sei nicht gefunden.)
 
 ### Hähersaat: Eichelverbreitung durch den Eichelhäher
 
@@ -96,7 +106,7 @@ Kennzahlen in `../zahlen/wildarten-thueringen.json` (Kennungen `wa-kolkrabe-…`
 
 ## Streitpunkte
 
-- **Rabenkrähen- und Elsterbejagung:** Thüringen hat sie 2019 dem Jagdrecht unterstellt [ljv-th-2019-thjg-lesefassung, Art. 3], obwohl beide Arten ungefährdet und bestandsstabil sind [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]. Begründet wird das üblicherweise mit Niederwild- und Bodenbrüterschutz; eine Thüringer Wirkungsprüfung wurde nicht gefunden.
+- **Rabenkrähen- und Elsterbejagung:** Thüringen hat sie 2019 dem Jagdrecht unterstellt [ljv-th-2019-thjg-lesefassung, Art. 3], obwohl beide Arten ungefährdet und bestandsstabil sind [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]. Begründet wird das üblicherweise mit Niederwild- und Bodenbrüterschutz; eine Thüringer Wirkungsprüfung wurde nicht gefunden. Nach einem Hintergrundpapier des Jagdverbands wirkte in den dort zitierten Versuchen die Entnahme von Rabenvögeln allein kaum, weil andere Prädatoren die Lücke füllten, und deutsche Studien fanden nach Rabenvogelbejagung keine Zunahme anderer Singvögel (alles nur sekundär) [djv-2014-hintergrundpapier-rabenvoegel, PDF-S. 4–5]. Im Südschwarzwald spielten Rabenvögel an Kunstnestern nur eine Nebenrolle neben Fuchs und Marder [kaemmerle-2019-fuchsbejagung-kunstnester, S. 5]. Die Übersichtsarbeit von Madden u. a. (2015) steht auf der Wunschliste.
 - **Kolkrabe:** steigt im Bestand, ist aber ganzjährig geschont; Konflikte mit Weidetierhaltung werden andernorts diskutiert, Thüringer Belege fehlen.
 - **Wirkung der Hähersaat:** Die mediterranen Entfernungen [pons-pausas-2007-eicheln-radiotelemetrie] stammen aus Frühjahrs- und Winterversuchen an Futterstellen; die Autoren halten sie für leicht überschätzt [ebd., S. 909–910]. Der Praxisangabe „3.000 Sämlinge/ha“ [preller-2010-haehersaat] fehlt eine Methode. Ob die Saat ankommt, hängt stark vom Wildverbiss ab; Verbiss wird im Eintrag `../wild-jagd/wildeinfluss-verjuengung.md` behandelt.
 
@@ -116,6 +126,6 @@ Kennzahlen in `../zahlen/wildarten-thueringen.json` (Kennungen `wa-kolkrabe-…`
 ## Offene Fragen
 
 - Überleben von Häher-Eicheln bis zum gesicherten Bäumchen unter mitteleuropäischem Wildverbiss; die gelesenen Arbeiten messen Keimung (Kollmann & Schill), Sämlingsdichten (Bossema; Mosandl & Kleinert) oder Überleben ohne Mäuse und Wild (Kurek u. a.), aber keine durchgehende Kette.
-- Thüringer Strecken von Rabenkrähe und Elster seit 2019.
+- Thüringer Strecken von Rabenkrähe und Elster 2024/25 (2019/20–2023/24 jetzt belegt).
 - Thüringer Brutbestände (Brutvogelatlas 2022).
-- Rechtslage für Rabenkrähe und Elster in Thüringen vor 2019.
+- Geklärt 21.12.2026: Rechtslage vor 2019 (Ausnahme vom Artenschutzrecht in der ThürJZVO).

@@ -26,6 +26,13 @@ Begutachteter Primärbeleg aus dem ZOWIAC-Projekt, dass Waschbären an Laichgew�
 
 ## Grenzen
 
-Stichprobe bewusst aus amphibienreichen Schutzgebieten; keine Bestandsmessung der Beutearten. Zahlen zu Anteilen nicht gelesen (Volltext gesperrt).
+Stichprobe bewusst aus amphibienreichen Schutzgebieten; keine Bestandsmessung der Beutearten. Zahlen zu Anteilen bis 20.12.2026 nicht gelesen (siehe Prüfvermerk).
 
 Ergänzung 21.12.2026 (Faktencheck Runde 3, Block S): Tab. 3 des Volltexts über PubMed Central gelesen. Häufigkeit des Vorkommens (F %) im Mageninhalt, je 36 Tiere: Amphibien Hessen 74,29 %, Brandenburg 20,59 %, Sachsen-Anhalt nicht nachgewiesen; Reptilien 5,71 % / 2,94 % / nicht nachgewiesen; Vögel 22,86 % (Hessen), 11,43 % (Sachsen-Anhalt), 8,82 % (Brandenburg). Die hessischen und brandenburgischen Tiere stammten überwiegend aus Frühjahr und Sommer (Abschn. 4.1); eine Aufgliederung nach Jahreszeit fehlt.
+
+Prüfvermerk 21.12.2026 (Themenblock Niederwild und Raubwild): Volltext jetzt über Europe PMC (PMC11024658) gelesen.
+- Tab. 3: Gewichtsanteil (W %) der Amphibien am Mageninhalt in Hessen 36,83 %, Brandenburg 3,61 %, Sachsen-Anhalt 0; Früchte und Getreide 25,28 % (HE), 73,95 % (ST), 63,19 % (BB); Vögel 3,07 % (HE), 1,11 % (ST), 2,03 % (BB).
+- Tab. 2: Waschbärspulwurm (*Baylisascaris procyonis*) bei 91,7 % (HE), 88,9 % (ST) und 19,4 % (BB) der Tiere.
+- Abschn. 3.2: nachgewiesene Beute u. a. Gelbbauchunke, Teichmolch, Erdkröte, Grasfrosch, Ringelnatter, Blaumeise, Star, Singdrossel.
+- Abschn. 4.1: Einzelbeobachtung von über 400 gehäuteten Erdkröten an einem Tag an einem rund 2.000 m² großen Gewässer im Spessart.
+- Die Unterschiede zwischen den Ländern spiegeln das Angebot: In den Gebieten Sachsen-Anhalts und Brandenburgs überwog pflanzliche Nahrung.

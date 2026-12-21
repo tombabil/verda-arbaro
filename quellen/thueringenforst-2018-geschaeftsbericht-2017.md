@@ -25,3 +25,5 @@ Jahresbericht der Landesforstanstalt für 2017. Für das Ereignismodul zählen d
 ## Grenzen
 
 Seitenangaben beziehen sich auf die PDF-Seiten. Rundungen und Stichtage wechseln von Bericht zu Bericht; Folgeberichte nennen für dasselbe Jahr teils andere Werte (spätere Nachmeldungen). Der Bericht trägt einen Urheberrechtsvermerk (Veröffentlichung urheberrechtlich geschützt); übernommen werden nur einzelne Jahreswerte mit Seitenangabe und eine Zusammenfassung in eigenen Worten.
+
+Prüfvermerk 21.12.2026 (Themenblock Niederwild und Raubwild): Im Prädatorenmanagement 68 Fallensysteme im Staatswald und 8 im Privatwald (PDF-S. 19).

@@ -1,0 +1,149 @@
+---
+titel: Prädatorenbejagung und Niederwild – Wirkung auf Bodenbrüter, Feldhase und Rebhuhn, Zäune und Lebensraum im Vergleich, Bestandsgleichungen für das Spiel
+thema: wild-jagd
+status: umstritten
+stand: 2026-12-21
+geltung: Deutschland (Freilandstudien, Fachbehörden, Thüringer Auerhuhnprojekt); Frankreich, Niederlande, Großbritannien (Versuche zu Kompensation und Wirkung); Spielmodell für Thüringen
+quellen: [kaemmerle-2019-fuchsbejagung-kunstnester, lieury-2015-kompensation-fuchsbejagung, pepin-2025-fuchsmanagement-jura, gottschalk-beeke-2013-rebhuhnschutzprojekt-goettingen, langgemach-watzke-2013-grosstrappe-schutzprogramm, geertz-2024-gelegeschutzzaeune-kiebitz-uferschnepfe, laidlaw-2017-habitat-nestpraedation-watvoegel, litzbarski-2008-kiebitz-bruterfolg-havelland, litzbarski-2022-foerderverein-grosstrappenschutz, nlwkn-2024-baustein-v-praedationsmanagement, krueger-suedbeck-2004-wiesenvogelschutz-niedersachsen, bwlt-2025-drs-17-9923-wildtiermanagement, hopgood-dimbleby-2023-gwct-praedationsmanagement, wildtierschutz-2025-infodienst-praedationsmanagement, djv-2014-hintergrundpapier-rabenvoegel, lana-2018-mmb-waschbaer, heineanum-2021-horstbaum-manschetten-waschbaer, peter-2024-waschbaer-praedation-parasiten, michler-2016-waschbaer-populationsbiologie-mueritz, bos-2019-bisam-fang-wirkung, lehmann-2009-raubwildfang-roehrenfalle, djv-2018-wild-bericht-2016, djv-2021-wild-bericht-2019, tlt-2025-drs-8-550-feldhase-rebhuhn, thueringenforst-2016-geschaeftsbericht-2015, thueringenforst-2017-geschaeftsbericht-2016, oja-2015-fuetterung-bodennester]
+---
+
+# Prädatorenbejagung und Niederwild
+
+Dieser Eintrag bündelt die Frage, ob und wann die Jagd auf Fuchs, Marder, Rabenvögel, Waschbär und Marderhund Bodenbrütern und Niederwild hilft, und stellt sie neben Zäune und Lebensraumpflege. Am Ende stehen einfache Bestandsgleichungen für das Spiel, mit gekennzeichneten Annahmen. Die Arten selbst stehen in `../arten/raubwild-fuchs-dachs-marder.md`, `../arten/waschbaer-thueringen.md`, `../arten/neozoen-marderhund-mink-nutria-bisam-goldschakal.md`, `../arten/niederwild-feldhase-kaninchen.md`, `../arten/rebhuhn-fasan-thueringen.md`, `../arten/rabenvoegel-eichelhaeher.md` und `../arten/auerhuhn.md`; Fallenrecht in `fallenjagd-thueringen.md`, Luderplatz in `kirrung-fuetterung-luderplatz.md`. Keine Rechtsberatung.
+
+## Kurzfassung
+
+- **Prädation ist bei Bodenbrütern die Hauptverlustursache.** Im Havelland gingen 63 % der verlorenen Kiebitzgelege auf Prädation zurück, 69 % davon nachts (Fuchs, Marderhund) [litzbarski-2008-kiebitz-bruterfolg-havelland, S. 77, 84]. Im Göttinger Rebhuhnprojekt starben besenderte Rebhühner fast nur durch Beutegreifer, vor allem den Fuchs [gottschalk-beeke-2013-rebhuhnschutzprojekt-goettingen, S. 109]. Im Bergmischwald wurden rund 40 % der Kunstnester in drei Wochen ausgeraubt, zu 43 % vom Fuchs und zu rund 38 % von Mardern [kaemmerle-2019-fuchsbejagung-kunstnester, S. 5].
+- **Fuchsbejagung wird weitgehend ausgeglichen.** In Nordfrankreich mussten rund 45 % des Frühjahrsbestands im Jahr entnommen werden, um die Dichte zu halten; Entnahmen von Februar bis Juni wurden bis zum nächsten Februar ganz ausgeglichen [lieury-2015-kompensation-fuchsbejagung, S. 425, 430]. Revierweise, freiwillige Fuchsjagd senkte im Südschwarzwald das Nestraubrisiko nicht [kaemmerle-2019-fuchsbejagung-kunstnester, S. 5–6]. Fuchsprämien in Brandenburg brachten keine Wirkung auf den Nachwuchs der Großtrappe (nur sekundär) [litzbarski-2008-kiebitz-bruterfolg-havelland, S. 78].
+- **Intensive, großflächige, professionelle Kontrolle kann wirken.** Britische Kontrollversuche fanden beim Rebhuhn 2,6- bis 3,5-fache Dichten (nur sekundär, Originale auf der Wunschliste) [gottschalk-beeke-2013-rebhuhnschutzprojekt-goettingen, S. 110]. Die niedersächsische Fachbehörde verlangt dafür mehr als 500 ha, Fallen, Berufsjäger und Dauerbetrieb [nlwkn-2024-baustein-v-praedationsmanagement, S. 1–2].
+- **Zäune wirken sofort, aber nur kleinflächig.** Kiebitzgelege schlüpften im Zaun zu 87,5 %, außerhalb zu 40,5 % [geertz-2024-gelegeschutzzaeune-kiebitz-uferschnepfe, S. 496]. Großtrappennachwuchs entsteht fast nur in fuchssicheren Einfriedungen von 15–30 ha [langgemach-watzke-2013-grosstrappe-schutzprogramm, S. 121].
+- **Lebensraum senkt die Prädation auch ohne Jagd.** Rebhuhnnester überlebten in breiten Blühflächen zu 50 %, in Hecken und Rainen zu 25 % [gottschalk-beeke-2013-rebhuhnschutzprojekt-goettingen, S. 109].
+- Status **umstritten**: Die Messungen sind belegt, ihre Verallgemeinerung ist zwischen Jagd, Naturschutz und Tierschutz strittig. Für Thüringen gibt es keine veröffentlichte Wirkungsmessung.
+
+## Grundlagen
+
+### Warum Bejagung oft verpufft: Kompensation
+
+- **Zuwanderung und Fortpflanzung:** In fünf französischen Gebieten (je rund 250 km²) lag die Tragfähigkeit im Mittel bei 1,5 Füchsen je km², die höchste jährliche Wachstumsrate einschließlich Zuwanderung bei 1,56. Die Bejagung drückte die Spätwinterdichte nie unter 25–32 % der Tragfähigkeit. Wird nur nach der Abwanderung der Jungfüchse (Juli bis Januar) gejagt, genügen rund 25 % Entnahme je Jahr, um die Dichte zu halten [lieury-2015-kompensation-fuchsbejagung, S. 425, 429–430, Tab. 1–2].
+- **Raum:** Im Südschwarzwald hing das Nestraubrisiko an der Fuchshäufigkeit im Umkreis von 1,6 km, nicht an der Strecke des eigenen Reviers; die Strecke bestand nach Jägerangaben bis zu fünfmal mehr aus Rüden als Fähen, also vor allem aus Durchziehern [kaemmerle-2019-fuchsbejagung-kunstnester, S. 5–7]. In einem Revier in Mecklenburg-Vorpommern blieben die Fuchsfänge über vier Jahre gleich; gefangen wurden vor allem zuwandernde Jungfüchse und Rüden aus einem Einzugsgebiet von 1.000–2.000 ha [lehmann-2009-raubwildfang-roehrenfalle, S. 397–399].
+- **Geringe Entnahmeraten:** Im französischen Jura reichten Entnahmen von unter 10 % bis 16 % des Bestands nicht, um die Fuchsdichte messbar zu senken; ein Schutzstatus des Fuchses änderte auch die Geflügelschäden nicht [pepin-2025-fuchsmanagement-jura, Discussion, Tab. 5].
+- **Prädatorenwechsel:** Nach Rabenvogelentnahme füllten andere Prädatoren die Lücke (nur sekundär) [djv-2014-hintergrundpapier-rabenvoegel, PDF-S. 4–5]; am Dümmer nahmen nach Fuchsreduktion die Wiesel zu (Verbandsangabe, nur sekundär) [wildtierschutz-2025-infodienst-praedationsmanagement, S. 4].
+- **Bisam als Gegenbeispiel:** Bei einem kurzlebigen Nager im linearen Gewässernetz hielt Dauerfang den Bestand sehr niedrig (Fangindex 0,54 gegen 25,8 Lebendfänge je 100 Fallennächte); nach Ende des Fangs verdreifachte er sich in drei Jahren [bos-2019-bisam-fang-wirkung, S. 6, 8].
+
+### Was gemessen wurde
+
+| Maßnahme | Befund | Geltung | Fundstelle |
+|---|---|---|---|
+| Revierweise Fuchsjagd (0–5 Füchse/100 ha·Jahr) | kein Effekt auf Nestraub an Kunstnestern | Südschwarzwald, Bergwald, 2017–2018 | [kaemmerle-2019-fuchsbejagung-kunstnester, S. 5–6] |
+| Fuchsentnahme 30–176 % des Bestands/Jahr | Dichte nicht unter 25–32 % der Tragfähigkeit; Frühjahrsentnahme voll ausgeglichen | Nordfrankreich, Agrarland, 2002–2012 | [lieury-2015-kompensation-fuchsbejagung, S. 428–430] |
+| Fuchsprämien 1992–2002, rund 12.000 ha | keine Wirkung auf Nachwuchsrate; nur knapp 20 % der Jäger beteiligt | Brandenburg (nur sekundär) | [litzbarski-2008-kiebitz-bruterfolg-havelland, S. 78] |
+| Jagd zum Großtrappenschutz | Bruterfolg nicht erhöht | Brandenburg | [langgemach-watzke-2013-grosstrappe-schutzprogramm, S. 121] |
+| Intensive Raubsäugerkontrolle Fiener Bruch (3.700 ha) | Einrichtung 92.300 €, laufend 34.790 €/Jahr; kein durchgreifender Erfolg außerhalb der Zäune | Sachsen-Anhalt | [lana-2018-mmb-waschbaer, S. 8] |
+| Prädatorenkontrolle Salisbury Plain | Rebhuhndichte 2,6- bis 3,5-fach (nur sekundär, Angaben in den Zweitquellen nicht deckungsgleich) | England | [gottschalk-beeke-2013-rebhuhnschutzprojekt-goettingen, S. 110; hopgood-dimbleby-2023-gwct-praedationsmanagement, S. 6] |
+| Fuchs- und Krähenkontrolle Otterburn | Bruterfolg Watvögel rund dreifach; nach Ende Rückgang (Prognose 10 Jahre: Brachvogel −47 %, Kiebitz −81 %) | England (nur sekundär, Lagerpapier) | [hopgood-dimbleby-2023-gwct-praedationsmanagement, S. 3] |
+| Elektrozaun 12,7–37 ha | Kiebitz geschlüpft 87,5 % innen / 40,5 % außen (Modell 78,5 / 24,3 %); Uferschnepfe 100 % / 15,4 % | Schleswig-Holstein 2022 | [geertz-2024-gelegeschutzzaeune-kiebitz-uferschnepfe, S. 489, 496, 499] |
+| Fuchssichere Einfriedung 15–30 ha | Großtrappennachwuchs fast nur dort; Mitnutzer Wiesenweihe (2,2 Junge je Brut), Rebhuhn | Brandenburg | [langgemach-watzke-2013-grosstrappe-schutzprogramm, S. 121] |
+| Breite Blühflächen statt Raine | Nestüberleben Rebhuhn 50 % statt 25 % | Südniedersachsen 2009–2012 | [gottschalk-beeke-2013-rebhuhnschutzprojekt-goettingen, S. 109] |
+| Vernässung und Randstreifen (Modell) | Kiebitz-Nestprädation von rund 70 % auf rund 50 % | England, Feuchtgrünland | [laidlaw-2017-habitat-nestpraedation-watvoegel, S. 1219, 1228] |
+| Kletterschutz an Horstbäumen | Bruterfolg Greifvögel 88,5 % statt 75,2 % | Sachsen-Anhalt 2019–2020 | [heineanum-2021-horstbaum-manschetten-waschbaer, Tab. 11] |
+| Große Futterstellen (Schwarzwild) | 92,5 % der Kunstnester bis 600 m ausgeraubt | Estland | [oja-2015-fuetterung-bodennester, S. 6–7] |
+
+### Aufwand und Kosten
+
+- **Niedersachsen 2024:** Grundgerüst 1–2 Betonrohrfallen je 100 ha, rund 1.000 € je Betonrohrfalle, 400–600 € je Kasten- oder Kunstbaufalle mit Fangmelder; Fläche über 500 ha und über die Brutgebiete hinaus; Höchstintensität im Herbst und Winter; Berufsjäger (TV-L EG 8 bis 10) oder entschädigte Privatjäger mit Koordinator; Zäune bis rund 20 ha mit über 6.000 V [nlwkn-2024-baustein-v-praedationsmanagement, S. 1–4].
+- **Thüringer Auerhuhnprojekt:** Berufsjäger seit 2013; 75 Fallensysteme auf rund 2.000 ha (2015), 83 auf rund 2.500 ha (2016), also 3–4 je 100 ha (eigene Rechnung); 2015 wurden 129 Füchse, 9 Steinmarder und 8 Waschbären erlegt, 25 € Aufwandsentschädigung je Stück [thueringenforst-2016-geschaeftsbericht-2015, PDF-S. 60; thueringenforst-2017-geschaeftsbericht-2016, PDF-S. 10, 34; djv-2018-wild-bericht-2016, S. 10–11]. Eine Wirkungsmessung wurde nicht veröffentlicht.
+- **Fänge je Falle:** rund 9,4 Stück Raubwild je Röhrenfalle und Jahr im raubwildreichen Feld-Wald-Revier [lehmann-2009-raubwildfang-roehrenfalle, S. 394].
+- **Zaunkosten:** rund 42.000 € je km Prädatorenzaun mit Untergrabe- und Überkletterschutz; Manschette rund 30 € je Baum [lana-2018-mmb-waschbaer, S. 5].
+- **Personalstunden** je 100 ha und Jahr nennt keine gelesene Quelle (offen).
+
+### Thüringer Lage
+
+- Das Ministerium sieht die Prädatorenbejagung als „einen Baustein“ zum Schutz von Feldhase und Rebhuhn; entscheidend seien Lebensraum und Witterung. Das Projekt „Wilde Feldflur“ im Thüringer Becken verbindet beides; Ergebnisse lagen im Februar 2025 nicht vor [tlt-2025-drs-8-550-feldhase-rebhuhn, S. 4].
+- Strecken der Beutegreifer 2023/24: Fuchs 17.497, Waschbär 15.364, Dachs 2.686, Rabenkrähe 1.977, Elster 1.632, Steinmarder 953, Marderhund 419 [tlt-2025-drs-8-550-feldhase-rebhuhn, S. 3].
+- Baden-Württemberg erlaubt Hegegemeinschaften zum Schutz von Bodenbrütern und Feldhase revierübergreifende Fuchsjagden und lässt die Wirkung des Prädatorenmanagements beim Auerhuhn bis 2028 untersuchen [bwlt-2025-drs-17-9923-wildtiermanagement, S. 4, 7]. Eine vergleichbare Thüringer Regel wurde nicht gefunden.
+
+## Datenlage je Art (Stand 21.12.2026)
+
+„Belegt“ heißt an einer Primärquelle oder amtlich gelesen; „Schätzung“ eigene Rechnung; „offen“ nicht gefunden. Jagdzeiten siehe `jagd-und-schonzeiten-thueringen.md`.
+
+| Art | Dichte | Zuwachs, Sterblichkeit | Strecke Thüringen (Reihe) | Jagdmethoden, Aufwand | Verwertung | Krankheiten | Wichtigste Lücke |
+|---|---|---|---|---|---|---|---|
+| Fuchs | belegt: 0,71 Gehecke/100 ha (TH 2019); Schätzung ≈ 1,8 Altfüchse/100 ha | belegt: λmax 1,56, Kompensation (Frankreich); Welpen 4–5 nur sekundär | belegt 2014/15–2024/25 | teilweise: Fangjagd 10 % der Strecke, Fänge je Falle; Ansitz-, Bau-, Lockjagdaufwand offen | belegt: Balg praktisch 0 € | Tollwutfrei seit 2008; Bandwurm TH bis 2009 und Positivzahlen bis 2022; Räude, Staupe nur außerhalb TH | Überlebensraten, Thüringer Bandwurmprävalenz |
+| Dachs | belegt: 0,42 Gehecke/100 ha (TH) | Würfe 2–5; Fall- und Unfallwild 28 % (Bund) | belegt | Fangjagd 10 % (Bund) | Trichinen 11 €/Probe (2022) | Staupe nur vermutet | Sterblichkeit |
+| Steinmarder | offen | Würfe 2–4 | belegt 2019/20–2023/24 | – | Balg 0 € | – | Dichte |
+| Baummarder | offen | Würfe 2–4 | keine Jagdzeit | – | – | – | Dichte |
+| Iltis, Hermelin, Mauswiesel | offen | Iltis Würfe 4–8 | offen | – | – | – | Rote-Liste-Kategorien TH, Strecken |
+| Waschbär | belegt: 3,8–5,7/100 ha (Müritz) | belegt: +20 %/Jahr bis Kapazität, Überleben 0,85–0,90 | belegt 2010/11–2024/25 | Fangjagd 40 % der Strecke (Bund) | Balg 0 €; Trichinen nur am ganzen Tier | Staupe, Spulwurm | Wirkung flächiger Jagd |
+| Marderhund | offen (Streifgebiet Paar 700–2.200 ha, Skandinavien) | Wurfgröße offen | belegt | – | – | Bandwurm-Endwirt | Wurfgröße, Dichte |
+| Mink | offen | offen | offen | – | – | – | alles |
+| Nutria | offen | belegt: 6,94 Embryonen, 47–90 % trächtig (Slowakei) | belegt | – | – | – | Wintersterblichkeit |
+| Bisam | belegt: 2,2–3,0/km Gewässer ohne Fang (NL) | belegt: Halbjahresüberleben 0,24–0,38 | offen (kein Wild) | Fang durch Gewässerunterhaltung | – | – | Thüringer Zuständigkeit |
+| Goldschakal | – | – | nicht jagdbar | – | – | – | Thüringer Nachweise |
+| Feldhase | belegt: 5,8–9,9 Frühjahr, 5,3–13,5 Herbst je 100 ha (TH 2020–2024) | belegt: Nettozuwachs −24 bis +37 %; Junghasen 0,35 im 1. Monat | belegt | – | Wildbret (siehe Arteintrag) | EBHS, Tularämie TH belegt; Myxomatose NRW | Wintersterblichkeit |
+| Wildkaninchen | belegt: < 0,2/100 ha | Biologie belegt | belegt | – | – | RHD, RHDV2, Myxomatose | Thüringer Seuchenanteil |
+| Rebhuhn | belegt: 0,22–0,39 Paare/100 ha Offenland; 850–1.100 Paare | Nestüberleben 25–50 % (Göttingen) | belegt | – | – | – | Kükenüberleben |
+| Fasan | belegt: ≤ 0,3 Hähne/100 ha | Aussetzungsüberleben nur sekundär | belegt | – | – | – | Aussetzen in TH |
+| Stockente, Wasservögel | offen (TH) | offen | belegt (Enten gesamt) | – | – | – | Brutbiologie |
+| Ringeltaube, Waldschnepfe | Bund belegt, TH offen | offen | belegt | – | – | – | Brutbestand TH |
+| Rabenkrähe, Elster | Bund belegt, TH offen | offen | belegt 2019/20–2023/24 | – | – | – | Wirkung der Bejagung (nur sekundär) |
+| Wildkatze | belegt grob (Hainich 0,5–0,8/100 ha, umstritten) | Würfe ≈ 4 | geschützt | – | – | – | Bestandsschätzung mit Methode |
+
+Fundstellen stehen in den Arteinträgen.
+
+## Streitpunkte
+
+Dargestellt sind Positionen von Lagern, nicht Urteile über Personen.
+
+- **Lager „Bejagung wirkt, wenn intensiv, großflächig und professionell“:** britische Versuche (nur sekundär), das britische Wildforschungsinstitut [hopgood-dimbleby-2023-gwct-praedationsmanagement], der Großtrappen-Förderverein mit der Forderung nach Berufsjägern, Fallen und Baujagd [litzbarski-2008-kiebitz-bruterfolg-havelland, S. 86–87; litzbarski-2022-foerderverein-grosstrappenschutz], die niedersächsische Fachbehörde 2024 [nlwkn-2024-baustein-v-praedationsmanagement], das baden-württembergische Ministerium [bwlt-2025-drs-17-9923-wildtiermanagement, S. 7], der Jagdverband [djv-2018-wild-bericht-2016, S. 15].
+- **Lager „Revier- und Prämienjagd bringt nichts, Lebensraum und Zäune zuerst“:** Messungen im Schwarzwald, in Frankreich und im Jura [kaemmerle-2019-fuchsbejagung-kunstnester; lieury-2015-kompensation-fuchsbejagung; pepin-2025-fuchsmanagement-jura], die niedersächsische Fachbehörde 2004 [krueger-suedbeck-2004-wiesenvogelschutz-niedersachsen, S. 119], das Großtrappenprogramm [langgemach-watzke-2013-grosstrappe-schutzprogramm, S. 121], Zaunmessungen [geertz-2024-gelegeschutzzaeune-kiebitz-uferschnepfe], das Göttinger Rebhuhnprojekt [gottschalk-beeke-2013-rebhuhnschutzprojekt-goettingen], ein Tierschutzverein auch mit ethischen Gründen [wildtierschutz-2025-infodienst-praedationsmanagement].
+- **Gemeinsamer Nenner:** Prädation ist die Hauptverlustursache bei Gelegen; Lebensraum ist Voraussetzung; unkoordinierte Revierjagd wird durch Zuwanderung ausgeglichen; Zäune wirken sofort, aber kleinflächig; Bejagung ist, wenn überhaupt, eine Daueraufgabe. Die Positionen unterscheiden sich in der Gewichtung, nicht in diesen Befunden.
+- **Behördenwandel:** Die niedersächsische Fachbehörde hielt 2004 die Erfolge intensivierter Bejagung für eher gering und kannte keinen Fall nachhaltiger Dichtesenkung durch Prämien [krueger-suedbeck-2004-wiesenvogelschutz-niedersachsen, S. 119]; 2024 nennt sie die Entnahme als Maßnahmentyp, aber nur großflächig und professionell [nlwkn-2024-baustein-v-praedationsmanagement, S. 1–2].
+- **Rabenvögel:** Für eine Wirkung der Krähen- und Elsterbejagung auf Bodenbrüter gibt es in den gelesenen Quellen nur Sekundärangaben, überwiegend ohne Effekt [djv-2014-hintergrundpapier-rabenvoegel, PDF-S. 4–5].
+
+## Bedeutung für Waldbesitzer
+
+- Fuchsjagd im eigenen, mittelgroßen Revier schützt Bodenbrüter kaum, solange die Nachbarn nicht mitziehen. Wer Auerhuhn, Haselhuhn oder Wiesenbrüter fördern will, braucht eine Hegegemeinschaft oder ein Projekt über mehrere hundert Hektar, mit Fallen und Personal.
+- Günstiger und sicherer sind Lebensraummaßnahmen (breite, lichte Säume, Vernässung, Beerstrauch- und Krautschicht), Manschetten an Horst- und Höhlenbäumen und auf kleinen Flächen Zäune.
+- Als Verpächter kann der Waldbesitzer eine koordinierte Raubwildbejagung im Pachtvertrag anregen; Erlöse bringt sie nicht (Bälge praktisch unverkäuflich), sie kostet.
+
+## Bedeutung für die Simulation
+
+Alle Gleichungen gelten je 100 ha Jagdbezirksfläche (bei Bisam je km Gewässer) und Jahr. **A** kennzeichnet Spielannahmen ohne direkte Messung, **B** belegte Werte (Quelle oben oder im Arteintrag).
+
+### Bestandsgleichungen
+
+1. **Fuchs** (Frühjahr zu Frühjahr):
+   N(t+1) = N(t) + 0,56 · N(t) · (1 − N(t)/K) − w · E(t), mindestens 0,28 · K.
+   - 0,56 = λmax − 1 einschließlich Zuwanderung (**B**, Frankreich). K = 2,5 (Spanne 2–3) (**A**; untere Grenze aus 1,8 Altfüchsen je 100 ha nach WILD Thüringen, **B**). Startwert 1,8.
+   - E = Entnahme; w = 1 für Entnahme Juli bis Januar, w = 0 für Februar bis Juni (**B**, Frankreich).
+   - Revierkopplung (**A**): Die wirksame Entnahme wird mit dem Anteil koordiniert bejagter Fläche im Umkreis von 1,6 km multipliziert (Einzelrevier ohne Nachbarn ≈ 0,2; Hegegemeinschaft über 500 ha ≈ 1). Untergrenze 0,25–0,32 · K (**B**).
+   - Seuchenereignis (**A**, Größen nur sekundär): Staupe −50 %, Räude-Epidemie bis −90 %, Wahrscheinlichkeit offen.
+2. **Dachs:** N(t+1) = N(t) + r · N(t) · (1 − N(t)/K) − E(t); r = 0,3 (**A**, offen), K = 1,2 (**A**; kontinentales Mittel 0,63, **B**), Start 0,84 (**Schätzung** aus WILD). Thüringer Strecke 0,18 (**B**), davon ein Viertel Fall- und Unfallwild (Bundeswert, **B**).
+3. **Waschbär:** N(t+1) = N(t) · (1 + 0,20 · (1 − N(t)/K)) − E(t); 0,20 (**B**, Müritz); K = 4–6 im gewässerreichen Laubwald (**B**), halb so viel im trockenen Mittelgebirgswald (**A**). Jagd wirkt nur als Dauereingriff an „Inseln“ wie Teichgebieten (**A**).
+4. **Bisam** (je km Gewässer): nach drei Jahren ohne Fang 2,2–3,0 Tiere (**B**, Niederlande); unter Dauerfang fast 50-mal niedrigerer Fangindex, also rund 0,05 Tiere (**A**, aus dem Indexverhältnis); nach Fangende Faktor rund 1,45 je Jahr (**A**, aus der rund dreifachen Fangrate nach drei Jahren). Fangertrag unter Dauerfang 0,23–0,69 Tiere je km und Jahr (**B**).
+5. **Feldhase:** Herbst = Frühjahr · (1 + z); z = z0 + 0,1 · (Blüh- und Bracheanteil in %) − 0,005 · (Waldanteil in %) mit z0 aus der Thüringer Reihe (Mittel +0,15, Spanne −0,24 bis +0,37) (**B** für z0, **A** für die Koeffizienten). Frühjahr(t+1) = Herbst · 0,85 − Strecke (**A**, so gewählt, dass die Thüringer Reihe im Mittel stabil bleibt). Seuchen EBHS, Tularämie, Myxomatose als Ereignisse (**A**).
+6. **Rebhuhn** (Paare je 100 ha Offenland): P(t+1) = P(t) · λ; λ = 1,0 bei unter 1 % Blüh- und Bracheanteil am Acker, 1,2 bei 3–5 %, bis 2,1 bei 7 % (Zehnfaches in drei Jahren) (**B** Göttinger Werte, als Stufen **A**). Obergrenze rund 100 Paare je 100 ha geeigneter Struktur (**A**). Zuschlag koordinierte Prädatorenkontrolle: λ · 1,4 für drei Jahre (aus 2,6- bis 3,5-facher Dichte nach drei Jahren, nur sekundär, **A**), nur wenn die Fuchsgleichung tatsächlich unter 0,6 · K sinkt.
+
+### Wirkung auf Zeigerarten
+
+- **Nestverlust von Bodenbrütern** (Auerhuhn, Haselhuhn, Waldschnepfe, Kiebitz, Rebhuhn): p = p0 · (0,43 · NFuchs/K + 0,57) (**A**; Gewichte aus dem Anteil des Fuchses an den Kunstnestverlusten im Bergwald, **B**). p0 = 0,40 in drei Wochen im Bergwald (**B**, Kunstnester), 0,60–0,75 für Kiebitzgelege im Offenland ohne Zaun (**B**). Der Rest (0,57) steht für Marder, Rabenvögel, Wildschwein und wird durch Fuchsjagd nicht gesenkt.
+- **Zaun** (bis 20–37 ha): Schlupf Kiebitz von rund 25–40 % auf rund 80–88 % im ersten Jahr (**B**); Kosten rund 42 € je laufendem Meter fester Zaun (**B**), mobile Zäune günstiger (offen).
+- **Lebensraum:** breite Blühflächen statt schmaler Raine verdoppeln das Nestüberleben des Rebhuhns (25 % → 50 %, **B**); Vernässung und Randstreifen senken die Kiebitz-Nestprädation um rund 20 Prozentpunkte (**B**, Modell).
+- **Höhlen- und Horstbrüter:** Manschetten heben den Bruterfolg um rund 13 Prozentpunkte (**B**); Waschbärverlust an Jungvögeln von Höhlenbrütern 0,8–6,2 % (**B**, Müritz).
+- **Amphibien an Laichgewässern:** Waschbärdruck je Gewässer aus Waschbärdichte; Amphibienanteil an der Nahrung 0–37 % je nach Gebiet (**B**); Bestandswirkung auf Amphibien offen (**A**: nur Ereignis „geplündertes Laichgewässer“).
+- **Großflächige Futterstellen** erhöhen den Nestraub bis 600 m (**B**, siehe `kirrung-fuetterung-luderplatz.md`).
+
+### Aktionen und Kosten
+
+- „Koordinierte Raubwildbejagung“: 1–4 Fallen je 100 ha (Kosten 400–1.000 € je Falle, **B**), Fangertrag bis rund 9 Stück je Falle und Jahr (**B**), Berufsjäger als Personalkosten (Entgeltgruppe **B**, Stunden **A**); Wirkung nur über die Fuchsgleichung mit Revierkopplung.
+- „Einzelrevier-Fuchsjagd“: Strecke steigt, Wirkung auf Bodenbrüter nahe null (**B**, Schwarzwald).
+- Berater-Ereignis: „Naturschutz gegen Jagd“ mit den beiden Lagern oben.
+
+## Offene Fragen
+
+- Primärzahlen der britischen Kontrollversuche und Übersichten (Tapper u. a. 1996, Fletcher u. a. 2010, Bolton u. a. 2007, Smith u. a. 2010, Roos u. a. 2018, Kämmerle & Storch 2019, Madden u. a. 2015) – auf der Wunschliste.
+- Wirkung des Thüringer Prädatorenmanagements im Auerhuhngebiet und im Projekt „Wilde Feldflur“.
+- Personalstunden je 100 ha und Jahr für koordinierte Raubwildbejagung.
+- Rückfall nach Ende der Bejagung aus Primärquellen.
+- Dümmer-Ergebnisse als Primärquelle.
+- Ergebnisse der baden-württembergischen Erfolgskontrolle (bis 2028).
