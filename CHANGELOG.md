@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Faktencheck, dritte Runde: 216 weitere Praxisbehauptungen geprüft (acht neue Einträge, 122 Kennzahlen, 101 Quellensteckbriefe); in allen Einträgen der Praxisstimmen trägt jede Behauptung jetzt ihr Urteil; Thüringer Wolf-Managementplan 2025 eingearbeitet. Beschaffungsliste fortgeschrieben.
 - Praxisstimmen, dritte Runde: 78 weitere Podcast-Folgen ausgewertet (gesamt 205 Beiträge), zwei neue Einträge zu Holzmarkt und Waldbesitz sowie zu Muffel, Dam und Neozoen, 78 Quellensteckbriefe.
 - Simulation: Wirtschaftsmodul auf belegte Holzerntekosten mit Kostenstand 2023 umgestellt (Kostenindex der motormanuellen Ernte, Preisanpassung Harvester, Rückeentfernung nach Gelände); im Kern eine Lichtfunktion ohne Untergrenze gerechnet und nach vorab festgelegtem Kriterium verworfen (Prüfbericht).
 - Wissensbasis nachgeführt: vom Faktencheck gemeldete Stellen berichtigt und ergänzt (Waldzustand, Hohe Schrecke, Hirschkäfer, Gassenabstand und Wegedichten in Thüringen, Regiejagd und Jagdsteuer, Förderreihe und Finanzierung der Landesforstanstalt, Possen).

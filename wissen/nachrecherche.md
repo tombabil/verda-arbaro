@@ -804,3 +804,9 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 - Schieflagen: keine eigene Folge zu Versicherung, Erbe und Generationswechsel; zum Muffelwild keine staatliche Wildbiologie und keine Stimme mit Thüringer Bezug; zum Luchs keine selbst sprechende kritische Jäger- oder Schafhalterstimme; zum Dauerwald weiter keine deutsche forstliche Gegenstimme; ThüringenForst, Waldbesitzerverbände und der Ökologische Jagdverband ohne eigene Sprecher; traditionelle Jagdstimmen schwächer als geplant, weil ein Anbieter den Abruf sperrte (sieben Folgen ausgefallen).
 - Die in Runde 3 gesammelten Behauptungen und Widersprüche zur Wissensbasis sind noch nicht geprüft; die Abgleichzeilen der Einträge sind noch nicht auf den Stand des Faktenchecks gebracht.
 - Der Thüringer Wolf-Managementplan 2025 fehlt in der Wissensbasis.
+
+## Nach der dritten Runde des Faktenchecks (21.12.2026)
+
+- Erledigt: Die Behauptungen der dritten Runde der Praxisstimmen sind geprüft, die Abgleichzeilen aller Einträge nachgeführt, der Thüringer Wolf-Managementplan 2025 (Stand 15.08.2025) ist eingearbeitet. Er ist kein Managementplan nach § 22d BJagdG; frühere Aussagen dieser Datei zu einem fehlenden Plan betreffen nur diesen.
+- 109 Behauptungen aus drei Runden bleiben nicht prüfbar (Listen im Haupteintrag zum Faktencheck).
+- Noch nachzuführen: Waschbär Thüringen (Peter 2024, Volmer und Müller 2020); Mischungsbelege beim Buchdrucker; Folgebefall nach Schneebruch; Privatwaldanteil 45 % nach Bundeswaldinventur 2022 im Betriebsgrößenvergleich; Wasserstandsanstieg nach Kahlschlag im Moorwald; Kleinprivatwaldanteil im Steckbrief zur Bundeswaldinventur; Nachtjagd nach der geänderten Ausführungsverordnung; Zahl der Thüringer Rudel; drei Faustregeln im Rewilding-Eintrag der Praxisstimmen; Änderung der Pflanzgutförderung zum 1.8.2023.

@@ -2,7 +2,7 @@
 titel: Beschaffungsliste – Literatur, die dem Projekt noch fehlt
 thema: beschaffungsliste
 status: offen
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Deutschland, Schwerpunkt Thüringen
 quellen: []
 ---
@@ -15,49 +15,49 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 **Regel.** Die Liste wird nach jeder Recherche fortgeschrieben. Neue Lücken kommen hinzu; beschaffte und ausgewertete Werke werden gestrichen und erhalten einen Quellensteckbrief unter `quellen/`. Inhaltliche offene Fragen stehen weiter in `nachrecherche.md`; hier steht nur, was zu beschaffen ist.
 
-**Stand:** 20.12.2026.
+**Stand:** 21.12.2026.
 
 ## Zählung
 
-**Werke gesamt: 462**, davon 43 mit Vorrang; 241 mit DOI, 48 mit ISBN, 122 mit freier Fassung.
+**Werke gesamt: 476**, davon 48 mit Vorrang; 248 mit DOI, 48 mit ISBN, 125 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
 | Waldbau, Dauerwald und Plenterwald | 54 | 14 |
-| Wachstum, Ertrag, Standort und Relief | 39 | 0 |
-| Boden, Wasser und Kohlenstoff | 26 | 1 |
-| Störungen: Käfer, Sturm, Dürre, Klima | 59 | 7 |
-| Wild, Jagd, Verbiss und Schäle | 81 | 9 |
-| Wolf, Luchs, Muffelwild und weitere Wildarten | 56 | 6 |
+| Wachstum, Ertrag, Standort und Relief | 40 | 0 |
+| Boden, Wasser und Kohlenstoff | 28 | 2 |
+| Störungen: Käfer, Sturm, Dürre, Klima | 61 | 8 |
+| Wild, Jagd, Verbiss und Schäle | 82 | 9 |
+| Wolf, Luchs, Muffelwild und weitere Wildarten | 58 | 7 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 33 | 2 |
-| Arten, Totholz, Naturschutz und Rewilding | 50 | 0 |
-| Recht, Betrieb, Ökonomie und Holzernte | 47 | 1 |
-| Amtliche Dokumente, Daten und Landesrecht | 17 | 3 |
+| Arten, Totholz, Naturschutz und Rewilding | 51 | 0 |
+| Recht, Betrieb, Ökonomie und Holzernte | 50 | 1 |
+| Amtliche Dokumente, Daten und Landesrecht | 19 | 5 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 292 |
-| teilweise bestätigt | 116 |
-| unbestätigt | 54 |
+| verifiziert | 299 |
+| teilweise bestätigt | 119 |
+| unbestätigt | 58 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 172 |
+| Bezahlschranke | 177 |
 | nur gedruckt | 68 |
-| frei, von Hand abrufbar | 148 |
+| frei, von Hand abrufbar | 152 |
 | nicht veröffentlicht | 30 |
-| Zugang ungeklärt | 44 |
+| Zugang ungeklärt | 49 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 55 |
-| bericht | 34 |
+| amtlich | 57 |
+| bericht | 36 |
 | buch | 45 |
 | buchkapitel | 8 |
-| datensatz | 5 |
+| datensatz | 6 |
 | dissertation | 9 |
-| sonstiges | 29 |
-| zeitschriftenartikel | 277 |
+| sonstiges | 30 |
+| zeitschriftenartikel | 285 |
 
 ## Legende
 
@@ -160,6 +160,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ### Boden, Wasser und Kohlenstoff
 
+- **Forstliche Versuchs- und Forschungsanstalt Baden-Württemberg (FVA) (o. J.):** Auswertung der Bodenzustandserhebung BZE II Baden-Württemberg zu Verformungs- und Befahrungsschäden der Waldböden (Bericht oder Fachartikel, Titel nicht ermittelt).
+  Hindernis: Zugang ungeklärt (Originalveröffentlichung der Zahl „nur etwa ein Drittel frei von Verformungsschäden“ nicht gefunden). Wofür: Anteil verformter Waldböden im Original mit Methode und Definition prüfen (FC-V17, Behauptung „70 % kaputt gefahren“); Startwert für Altschäden im Bodenmodell.
+  Nachweis: unbestätigt.
+  Anmerkung: Zitiert in hartmann-2017-aktive-regeneration-bodenschaeden (Einleitung). Verwandt, aber nicht gleich: vonwilpert-2006-soil-compaction-recovery steht bereits auf der Liste.
+  Suche: `BZE II Baden-Württemberg Verformung Befahrung Anteil Waldboden FVA Schäffer von Wilpert` · Kennung: `fva-bw-bze2-verformungsschaeden-waldboeden`
 - **Schulze, G. (1997):** Anweisung für die forstliche Standortserkundung in den Wäldern des Landes Mecklenburg-Vorpommern: SEA 95, Teil A – Standortsformen, Teil B – Praktisches Arbeitsverfahren, Teil C – Forstliche Auswertung und Teil D – Bodenformenkatalog. Landesamt für Forstplanung Mecklenburg-Vorpommern. Malchin: Landesamt für Forstplanung Mecklenburg-Vorpommern.
   DNB <https://d-nb.info/1075469783>
   Hindernis: nur gedruckt (Dienstanweisung, nur in Bibliotheken). Wofür: Definitionen der Nährkraft- und Feuchtestufen des ostdeutschen Standortserkundungsverfahrens.
@@ -185,6 +190,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/1236225856.
   Anmerkung: Autoren laut DNB: Baier, Hoch, Kirisits, Netherer, Schebeck, Schopf, Wegensteiner, Weizer. 2. Auflage 2020, ISBN 978-3-903258-28-0 (DNB https://d-nb.info/1215362560); die neuere Auflage ist vorzuziehen.
   Suche: `"Der Buchdrucker" "Biologie, Ökologie, Management" Hoch Schopf Weizer BFW` · Kennung: `hoch-2019-buchdrucker`
+- **Jactel, Hervé; Bauhus, Jürgen; Boberg, Johanna; Bonal, Damien; Castagneyrol, Bastien; Gardiner, Barry; Gonzalez-Olabarria, Jose Ramon; Koricheva, Julia; Meurisse, Nicolas; Brockerhoff, Eckehard G. (2017):** Tree Diversity Drives Forest Stand Resistance to Natural Disturbances. *Current Forestry Reports* 3(3): 223–243.
+  DOI [10.1007/s40725-017-0064-1](<https://doi.org/10.1007/s40725-017-0064-1>) · ISSN 2198-6436 · Fundort <https://link.springer.com/article/10.1007/s40725-017-0064-1>
+  Hindernis: Bezahlschranke (Verlagsseite verlangt Cookie-Anmeldung; HAL-Fassung (hal-01608422) hinter Bot-Schutz; OpenAlex meldet keine freie Fassung). Wofür: Übersicht, wie stark Baumartenmischung Bestände gegen Insekten (Buchdrucker), Sturm und Feuer schützt; Mischungseffekt im Käfermodul (FC-W06).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s40725-017-0064-1.
+  Suche: `"Tree Diversity Drives Forest Stand Resistance to Natural Disturbances" Jactel 2017 doi:10.1007/s40725-017-0064-1` · Kennung: `jactel-2017-baumvielfalt-resistenz`
 - **Meyer, P.; Spînu, A. P.; Mölder, A.; Bauhus, J. (2022):** Management alters drought-induced mortality patterns in European beech (Fagus sylvatica L.) forests. *Plant Biology* 24(7): 1157–1170.
   DOI [10.1111/plb.13396](<https://doi.org/10.1111/plb.13396>) · ISSN 1435-8603 · PMID 35137514 · Fundort <https://doi.org/10.1111/plb.13396> · freie Fassung <https://freidok.uni-freiburg.de/data/243608>
   Hindernis: frei, von Hand abrufbar (Open Access (CC BY-NC-ND); Wiley sperrt automatische Abrufe, NW-FVA-Kopie lieferte 404, Zweitkopie bei FreiDok (Universität Freiburg)). Wofür: Zentrale Gegenstudie zur Frage, ob Bewirtschaftung das dürrebedingte Buchensterben verstärkt.
@@ -274,6 +284,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/962328464.
   Anmerkung: Es gibt eine 2., überarbeitete und erweiterte Auflage (DSV-Verlag, Hamburg 2005, 277 S., DNB https://d-nb.info/976386216); die neuere Auflage ist für die Beschaffung vorzuziehen, wenn erhältlich.
   Suche: `"Der Europäische Mufflon" Piegert Uloth DSV-Verlag` · Kennung: `piegert-2000-europaeische-mufflon`
+- **Robel, Robert J.; Barnes, Nancy A.; Fox, Lloyd B. (1990):** Raccoon Populations: Does Human Disturbance Increase Mortality? *Transactions of the Kansas Academy of Science* 93(1/2): 22–27.
+  DOI [10.2307/3628125](<https://doi.org/10.2307/3628125>) · ISSN 0022-8443
+  Hindernis: Bezahlschranke (Nur über JSTOR mit Zugang; kein freier Volltext gefunden). Wofür: Ursprung der These, Bejagung steigere die Fortpflanzung von Waschbären; prüfen, was die Studie tatsächlich zeigt und wie groß die Stichproben sind (Faktencheck FC-S18, FC-S19).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2307/3628125 (Titel, Autoren, Bd. 93, Heft 1/2, S. 22, ISSN).
+  Anmerkung: Endseite 27 nach dem Frage-Antwort-Papier des DJV; Crossref nennt nur die Anfangsseite.
+  Suche: `"Raccoon Populations: Does Human Disturbance Increase Mortality?" Robel 1990` · Kennung: `robel-1990-waschbaer-stoerung-sterblichkeit`
 - **Thüringer Jagdbehörden (oberste Jagdbehörde im Thüringer Ministerium für Umwelt, Energie, Naturschutz und Forsten; untere Jagdbehörden der Landkreise) (o. J.):** Jagdstrecke Muffelwild je Landkreis (Thüringer Jagdstatistik).
   Hindernis: nicht veröffentlicht (kreisweise Strecken nur auf Anfrage; landesweite Summen veröffentlicht). Wofür: Muffelwildstrecke je Kreis in Thüringen als Maß für Verbreitung und Entwicklung.
   Nachweis: teilweise bestätigt – Kreisbezogene Streckenangaben in Kleiner Anfrage Drs. 8/2194 https://parldok.thueringer-landtag.de/ParlDok/dokument/104351/entwicklung_und_steuerung_der_muffelwildpopulation_im_saale_orla_kreis_nachgefragt.pdf.
@@ -326,6 +342,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Open-Data-Standortskarte mit codierten Feldern ohne Legende: WMS „FORST“ https://www.geoproxy.geoportal-th.de/geoproxy/services/forst/FORST?REQUEST=GetCapabilities&service=WMS&version=1.3.0.
   Anmerkung: Genaue Bezeichnung und Fassung der Thüringer Anleitung nicht ermittelt; Titel ist Arbeitstitel. Thüringen kartiert nach dem ostdeutschen Verfahren für Mittelgebirge/Hügelland.
   Suche: `Anleitung forstliche Standortskartierung Thüringen Legende Standortskarte Nährkraftstufe ThüringenForst FFK Gotha` · Kennung: `thueringenforst-laufend-kartieranleitung-standort`
+- **Thüringer Ministerium für Infrastruktur und Landwirtschaft (TMIL) (2023):** Thüringer Richtlinie zur Förderung forstwirtschaftlicher Maßnahmen vom 1. April 2023, geändert am 1. August 2023 (mit Anlage 1 Fördersätze).
+  Hindernis: Zugang ungeklärt (Richtlinientext in der Förderdatenbank des Bundes ohne Anlage 1; amtliche Fassung im Thüringer Staatsanzeiger 2023 nicht online gefunden). Wofür: Prüfen, ob 2024 Pflanzgut für die Wiederbewaldung in Thüringen zu 100 % gefördert wurde (Aussage der Landesregierung 2024, FC-Q01); Vergleich der Fördersätze 2023 und 2025.
+  Nachweis: teilweise bestätigt – Förderdatenbank des Bundes, https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Thueringen/forstwirtschaftliche-massnahmen.html.
+  Anmerkung: Datum und Änderungsdatum laut Förderdatenbank; Staatsanzeiger-Fundstelle nicht ermittelt. Vorgänger: tmil-2021-frl-forst; Nachfolger: tmuenf-2025-frl-forst.
+  Suche: `"Thüringer Richtlinie zur Förderung forstwirtschaftlicher Maßnahmen" "1. April 2023" Anlage 1 Staatsanzeiger` · Kennung: `tmil-2023-frl-forst`
 - **Thüringer Ministerium für Landwirtschaft, Naturschutz und Umwelt (TMLNU), Landesforstverwaltung (2004):** Grundsatzerlass GE 3/2004 „Waldbaugrundsätze für den Staatswald Thüringens einschließlich der Behandlungsrichtlinien der Hauptbaumarten“.
   Hindernis: nicht veröffentlicht (interner Erlass, nur auf Anfrage bei ThüringenForst oder dem Ministerium). Wofür: Zielstärken und Behandlung je Hauptbaumart im Thüringer Staatswald.
   Nachweis: teilweise bestätigt – Genannt im PEFC-Waldbericht Thüringen 2015 https://www.pefc.de/media/filer_public/a0/80/a0802368-433c-48e7-a8a3-4cab01d19653/rag_thueringen_pefc-waldbericht_2015.pdf und in der Dienstordnung Waldbau ThüringenForst (S. 5) http://web.archive.org/web/20191015093854/https://www.thueringenforst.de/fileadmin/user_upload/Download/WaldGesetz/DO-Waldbau-ThueringenForst.pdf.
@@ -335,6 +356,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Zugang ungeklärt (Ministeriums-PDF lieferte HTML statt Dokument; Thüringer Staatsanzeiger nicht frei durchsuchbar). Wofür: Förderbedingungen für Herdenschutzhunde (Mindestherdengröße, Hundezahl) und Zäune in Thüringen.
   Nachweis: teilweise bestätigt – Thüringer Landtag Drs. 7/6942 (Datum 23. Mai 2022) und 7/8205 (vormalige Fassungen).
   Suche: `"Richtlinie Wolf/Luchs" Thüringer Staatsanzeiger 2018 2019 2022` · Kennung: `tmuen-richtlinie-wolf-luchs-fruehere-fassungen`
+- **Thüringer Ministerium für Umwelt, Energie, Naturschutz und Forsten (TMUENF), Kompetenzzentrum Wolf, Biber, Luchs (o. J.):** Monitoringbericht Wolf und Luchs in Thüringen (halbjährlich).
+  Hindernis: frei, von Hand abrufbar (Veröffentlichung auf umwelt.thueringen.de; die Seite ist für automatischen Abruf durch eine Zugangsprüfung (Captcha) gesperrt). Wofür: Territorien, Individuen, Totfunde mit Ursache, Nutztier- und Wildtierrisse in Thüringen je Halbjahr; Abgleich mit DBBW-Zahlen; amtliche Webfassung des Managementplans 2025 bei derselben Stelle prüfen (FC-T01 bis FC-T07).
+  Nachweis: teilweise bestätigt – Managementplan für den Wolf in Thüringen 2025, S. 13 und 45 (halbjährlicher Bericht auf der KWBL-Seite angekündigt): https://www.dbb-wolf.de/files/media/Management/Managementplaene/TH_Wolfsmanagementplan_2025.pdf.
+  Anmerkung: Genauer Titel und Erscheinungsdaten nicht ermittelt; Titel ist Arbeitstitel.
+  Suche: `Monitoringbericht Wolf Luchs Thüringen Kompetenzzentrum Wolf Biber Luchs umwelt.thueringen.de` · Kennung: `tmuenf-laufend-monitoringbericht-wolf-luchs`
 
 ## 2. Waldbau, Dauerwald und Plenterwald
 
@@ -878,6 +904,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (Nature, kostenpflichtig). Wofür: Geschwindigkeit der Verschiebung der Klimazonen (km je Jahrzehnt) im Vergleich zur Wanderungsgeschwindigkeit von Baumarten.
   Nachweis: verifiziert – https://api.crossref.org/works/10.1038/nature08649.
   Suche: `"The velocity of climate change" Loarie 2009 Nature` · Kennung: `loarie-2009-velocity-climate-change`
+- **Lobinger (1998):** Veröffentlichung zu Eichenausfällen nach Kombinationsfraß von Schwammspinner und Eichenwickler 1993 in Franken (Titel nicht ermittelt).
+  Hindernis: Zugang ungeklärt (Titel, Zeitschrift und Zugang nicht ermittelt; vermutlich LWF-Bericht oder Forstzeitschrift). Wofür: Ausfallraten der Eiche auf sechs Beobachtungsflächen nach Kombinationsfraß (22–77 %) im Original prüfen; Grundlage für ein Kombinationsfraß-Ereignis im Spiel (FC-V02).
+  Nachweis: unbestätigt.
+  Anmerkung: Nur als Zitat „nach Lobinger 1998“ in lemme-2026-eichenkronen-2027 belegt; Vorname nicht ermittelt.
+  Suche: `Lobinger 1998 Schwammspinner Eichenwickler Absterben Eiche Franken LWF` · Kennung: `lobinger-1998-schwammspinner-eichenausfall`
 - **Mezei, Pavel; Grodzki, Wojciech; Blaženec, Miroslav; Jakuš, Rastislav (2014):** Factors influencing the wind–bark beetles’ disturbance system in the course of an Ips typographus outbreak in the Tatra Mountains. *Forest Ecology and Management* 312: 67-77.
   DOI [10.1016/j.foreco.2013.10.020](<https://doi.org/10.1016/j.foreco.2013.10.020>) · ISSN 0378-1127 · Fundort <https://doi.org/10.1016/j.foreco.2013.10.020>
   Hindernis: Bezahlschranke (nur über Verlag/Bibliothekslizenz). Wofür: Gelände- und Bestandesfaktoren (u. a. Hangposition, Einstrahlung) im Sturm-Käfer-System.
@@ -977,6 +1008,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (nur über Verlagslizenz). Wofür: Verbiss und Verjüngung im Bergmischwald.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/S0378-1127(96)03808-X.
   Suche: `"Impact of ungulates on structure and dynamics of natural regeneration of mixed mountain forests in the Bavarian Alps" Ammer 1996` · Kennung: `ammer-1996-bergmischwald-verjuengung`
+- **Arnold, W.; Ruf, T.; Reimoser, S.; Tataruch, F.; Onderscheka, K.; Schober, F. (2004):** Nocturnal hypometabolism as an overwintering strategy of red deer (Cervus elaphus). *American Journal of Physiology – Regulatory, Integrative and Comparative Physiology 286(1)*: R174–R181.
+  DOI [10.1152/ajpregu.00593.2002](<https://doi.org/10.1152/ajpregu.00593.2002>)
+  Hindernis: Bezahlschranke (Verlagsseite antwortete mit 403; kein freier Volltext gefunden). Wofür: Winterruhe des Rotwilds belegen oder widerlegen (FC-U11); Störwirkung von Jagd und Holzernte im Spätwinter.
+  Nachweis: verifiziert – Crossref-Datensatz zur DOI, abgerufen 2026-12-21.
+  Anmerkung: Faktencheck Runde 3, Block U.
+  Suche: `DOI 10.1152/ajpregu.00593.2002; Forschungsinstitut für Wildtierkunde und Ökologie Wien` · Kennung: `arnold-2004-rothirsch-hypometabolismus`
 - **Bayerische Landesanstalt für Wald und Forstwirtschaft (LWF) (o. J.):** Prüfberichte zu Verbissschutzmitteln.
   Hindernis: Zugang ungeklärt (kein bestimmter Bericht ermittelt). Wofür: Wirksamkeit und Kosten chemischer Verbissschutzmittel.
   Nachweis: unbestätigt.
@@ -1296,6 +1333,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/930300769.
   Anmerkung: 175 S.
   Suche: `"Unser Muffelwild" Briedermann 1993 Neumann-Neudamm` · Kennung: `briedermann-1993-unser-muffelwild`
+- **Coltman, David W.; O'Donoghue, Paul; Jorgenson, Jon T.; Hogg, John T.; Strobeck, Curtis; Festa-Bianchet, Marco (2003):** Undesirable evolutionary consequences of trophy hunting. *Nature* 426(6967): 655–658.
+  DOI [10.1038/nature02177](<https://doi.org/10.1038/nature02177>) · ISSN 0028-0836
+  Hindernis: Bezahlschranke (Nature-Bezahlschranke; kein freier Volltext gefunden). Wofür: Genetische Folgen selektiver Jagd auf starke Widder bei Wildschafen (Dickhornschaf); Einordnung der Behauptung, Trophäenjagd auf Muffelwidder habe keine Wirkung (Faktencheck FC-S09).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1038/nature02177 (Titel, Autoren, Bd. 426, Heft 6967, S. 655–658).
+  Anmerkung: Nordamerikanisches Dickhornschaf, nicht Mufflon; Übertragbarkeit wäre zu prüfen.
+  Suche: `"Undesirable evolutionary consequences of trophy hunting" Coltman 2003 Nature` · Kennung: `coltman-2003-trophaeenjagd-evolution`
 - **Dobiáš, Kornelia (1990):** Beitrag zur Kenntnis der Ursachen des Schalenauswachsens beim Muffelwild. Dissertation, Akademie der Landwirtschaftswissenschaften der DDR, Berlin.
   DNB <https://d-nb.info/910311722> · Fundort <https://d-nb.info/910311722>
   Hindernis: nur gedruckt (Dissertation A, Maschinenschrift, nicht für den Austausch; nur in wenigen Bibliotheken). Wofür: Ursachen auswachsender Schalen (Schalenerkrankungen) beim Muffelwild.
@@ -1620,6 +1663,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Hohe Schrecke Journal Nr. 10, PDF-S. 2 https://www.naturstiftung-david.de/fileadmin/Medien/Downloads/Hohe_Schrecke/HS_Journal/Schrecke-Journal_10.pdf.
   Anmerkung: Anfrage beim Projektbüro wäre der Weg; die Evaluation des Bundes ist ebenfalls nicht gelesen.
   Suche: `Pflege- und Entwicklungsplan Hohe Schrecke Naturschutzgroßprojekt PEPL Naturstiftung David` · Kennung: `naturstiftung-david-pepl-hohe-schrecke`
+- **Paillet, Yoan; Bergès, Laurent; Hjältén, Joakim; Ódor, Péter; Avon, Catherine; Bernhardt-Römermann, Markus (2010):** Biodiversity Differences between Managed and Unmanaged Forests: Meta-Analysis of Species Richness in Europe. *Conservation Biology* 24(1): 101–112.
+  DOI [10.1111/j.1523-1739.2009.01399.x](<https://doi.org/10.1111/j.1523-1739.2009.01399.x>) · ISSN 0888-8892
+  Hindernis: Bezahlschranke (Die von OpenAlex genannte freie Fassung (Universität Debrecen) ist nur die spätere Erwiderung auf Halme u. a., nicht die Metaanalyse). Wofür: Artenzahlen genutzter und ungenutzter Wälder nach Organismengruppe und Zeit seit Nutzungsaufgabe; Prüfung der Aussage „stillgelegte Buchenwälder werden artenarm“ (FC-W08).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1523-1739.2009.01399.x.
+  Anmerkung: Weitere Autoren laut Crossref (u. a. Bijlsma, De Bruyn, Fuhr, Grandin, Kanka, Lundin) hier gekürzt.
+  Suche: `"Biodiversity Differences between Managed and Unmanaged Forests" Paillet 2010 Conservation Biology` · Kennung: `paillet-2010-metaanalyse-genutzt-ungenutzt`
 - **Scherzinger, Wolfgang (1996):** Naturschutz im Wald: Qualitätsziele einer dynamischen Waldentwicklung. Stuttgart: Ulmer. (Praktischer Naturschutz).
   ISBN 978-3-8001-3356-7 · DNB <https://d-nb.info/946155127>
   Hindernis: nur gedruckt (nur gedruckt (447 S.); Bibliothek, Fernleihe oder Antiquariat). Wofür: Grundlagenwerk zu Prozessschutz und dynamischen Naturschutzzielen im Wald.
@@ -1738,6 +1787,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/1232937134.
   Anmerkung: 623 Seiten; E-Book-Ausgabe DNB https://d-nb.info/1247408612 (Jahr 2021).
   Suche: `"Bundeswaldgesetz" Kommentar Endres 2. Auflage Erich Schmidt 978-3-503-19432-2` · Kennung: `endres-2022-bwaldg-kommentar`
+- **Forstliche Versuchs- und Forschungsanstalt Baden-Württemberg (FVA), Abteilung Waldnutzung (o. J.):** Untersuchung zu Unfallgeschehen und Sicherheitskultur in der Waldarbeit (Rolle der Führungskräfte), Titel nicht ermittelt.
+  Hindernis: Zugang ungeklärt (Im Podcast der FVA erwähnt, Veröffentlichung nicht gefunden). Wofür: Unfallreihe ab etwa 2000 und Wirkung von Führungsentscheidungen auf das Unfallrisiko prüfen (FC-V28); Grundlage für eine Spielentscheidung „Sicherheit zuerst“.
+  Nachweis: unbestätigt.
+  Anmerkung: Herkunft: fva-bw-2025-astrein-21-arbeitssicherheit, 27:37–30:46.
+  Suche: `FVA Arbeitssicherheit Waldarbeit Sicherheitskultur Führungskräfte Unfälle ForstBW Studie` · Kennung: `fva-bw-sicherheitskultur-waldarbeit-fuehrung`
 - **Gebhard, Hugo (2008):** „Auf eigene Gefahr“ – Relevanz des §14 Abs. 1 Satz 3 Bundeswaldgesetz für die Verkehrssicherungspflicht im Wald. *Natur und Recht* 30(11): 754–764.
   DOI [10.1007/s10357-008-1566-1](<https://doi.org/10.1007/s10357-008-1566-1>) · ISSN 0172-1631 · Fundort <https://doi.org/10.1007/s10357-008-1566-1>
   Hindernis: Bezahlschranke (Springer, nur über Lizenz). Wofür: Verkehrssicherungspflicht im Wald und waldtypische Gefahren.
@@ -1811,6 +1865,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – DNB https://d-nb.info/955692172.
   Anmerkung: Bisher als „Forbrig, A. (KWF) (2004)“ angegeben; in der DNB ist nur die Ausgabe 1998 (110 S.) mit Morat, Forbrig und Graupner nachgewiesen. Eine Fassung von 2004 wurde nicht gefunden; 2004 erschien der von Forbrig redigierte Tagungsführer zur 14. KWF-Tagung (DNB https://d-nb.info/977729990).
   Suche: `"Holzernteverfahren" vergleichende Erhebung Beurteilung Morat Forbrig Graupner KWF Bericht 25` · Kennung: `morat-1998-holzernteverfahren`
+- **Möhring, Bernhard; Waldthausen, Albrecht von (2022):** Fortschreibung der Schadensbewertung der Extremwetterereignisse in der deutschen Forstwirtschaft unter Einbezug des Jahres 2021 (Arbeitstitel).
+  Hindernis: Zugang ungeklärt. Wofür: Beleg der oft genannten rund 15 Mrd. € Kalamitätsschaden bis 2021 (FC-Q10, FC-Q11); Fortschreibung von moehring-2021-schadenssumme-hz.
+  Nachweis: unbestätigt.
+  Anmerkung: Nur als Zitat in einem Suchtreffer (openagrar, Abruf an Zugangsprüfung gescheitert) gesehen; Titel, Zeitschrift und Vorname des Zweitautors nicht geprüft.
+  Suche: `Möhring Waldthausen 2022 Schadensbewertung Extremwetter Forstwirtschaft 15 Mrd` · Kennung: `moehring-2022-schadensbewertung-fortschreibung`
 - **PricewaterhouseCoopers; ö:konzept (2013):** Gutachten zum potenziellen Nationalpark im Nordschwarzwald.
   Hindernis: Zugang ungeklärt (nur die Kurzfassung ist online auffindbar; Gesamtgutachten (Langfassung) nicht gefunden). Wofür: Methodik hinter den Holz- und Arbeitsplatzzahlen (Kapitel Forst- und Holzwirtschaft) bei Nationalparkausweisung.
   Nachweis: teilweise bestätigt – Kurzfassung (April 2013) https://www.nationalpark-schwarzwald.de/fileadmin/Mediendatenbank_Nationalpark/05_Mitmachen/Beteiligung/Gebietsgliederung/Anhang3_Gutachten_pwc_kurzfassung_BF.pdf.
@@ -1997,6 +2056,11 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – Thünen-Institut https://bwi.info/Download/de/.
   Anmerkung: Laufender Datenbestand (Lizenz CC BY 4.0). Steckbrief thuenen-2026-bwi-ergebnisdatenbank belegt nur die Downloadseite, nicht die gesuchten Tabellen. Die BWI-Broschüre 2024 ist bereits ausgewertet (siehe Bericht).
   Suche: `bwi.info Ergebnisdatenbank BWI 2022 Totholz Zersetzungsgrad Niederwald Mittelwald` · Kennung: `thuenen-laufend-bwi-ergebnisdatenbank`
+- **Schmidt, Martin; Lischeid, Gunnar; Nendel, Claas (2019):** Microclimate and matter dynamics in transition zones of forest to arable land. *Agricultural and Forest Meteorology* 268: 1–10.
+  DOI [10.1016/j.agrformet.2019.01.001](<https://doi.org/10.1016/j.agrformet.2019.01.001>) · ISSN 0168-1923 · freie Fassung <https://www.sciencedirect.com/science/article/pii/S0168192319300012>
+  Hindernis: frei, von Hand abrufbar (Laut OpenAlex frei (hybrid) bei ScienceDirect, der automatische Abruf wird aber vom Bot-Schutz des Verlags abgewiesen). Wofür: Gemessene Reichweite von Luftfeuchte- und Temperaturgradienten an Waldrändern in Brandenburg; Randeffekt um Windenergierodungen und Wege (FC-W07).
+  Nachweis: verifiziert – Crossref-Suche https://api.crossref.org/works/10.1016/j.agrformet.2019.01.001; OpenAlex W2910217579.
+  Suche: `"Microclimate and matter dynamics in transition zones of forest to arable land" Schmidt Lischeid Nendel 2019` · Kennung: `schmidt-2019-randklima-wald-acker`
 - **Thüringer Landesamt für Bodenmanagement und Geoinformation (TLBG) (o. J.):** Digitales Geländemodell 1 m (DGM1) – Produktbeschreibung im Geoportal Thüringen (Kachelgröße, Genauigkeit, Befliegungsjahre).
   freie Fassung <https://www.geoportal-th.de>
   Hindernis: frei, von Hand abrufbar (Geoportal und TLBG-Seiten mit Captcha). Wofür: Technische Kenndaten des Thüringer Höhenmodells.
@@ -2061,6 +2125,12 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s11027-021-09942-9.
   Anmerkung: Jahr berichtigt: erschienen 2021 (Bd. 26, Artikel 4), nicht 2022.
   Suche: `"On the trade-offs and synergies between forest carbon sequestration and substitution" Soimakallio 2021` · Kennung: `soimakallio-2021-sequestration-substitution`
+- **Taylor, Jimmy D.; Singleton, Russell D. (2014):** The evolution of flow devices used to reduce flooding by beavers: A review. *Wildlife Society Bulletin* 38(1): 127–133.
+  DOI [10.1002/wsb.363](<https://doi.org/10.1002/wsb.363>) · ISSN 2328-5540 · freie Fassung <https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=2420&context=icwdm_usdanwrc>
+  Hindernis: frei, von Hand abrufbar (Freie Fassung im Repositorium der University of Nebraska (DigitalCommons) laut OpenAlex, aber hinter Cloudflare-Prüfung; im Browser von Hand abrufbar). Wofür: Wirksamkeit und Haltbarkeit von Durchlassrohren und Dammdrainagen gegen Biberstau; Parameter für Dammdrainage im Spiel (FC-W16).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/wsb.363; OpenAlex W2150075835.
+  Anmerkung: Crossref datiert online 2013, Heft 2014.
+  Suche: `"The evolution of flow devices used to reduce flooding by beavers" Taylor Singleton doi:10.1002/wsb.363` · Kennung: `taylor-2014-biber-durchlassrohre`
 - **Yang, Jing; Schulte, Maximilian; Hurmekoski, Elias (2026):** Substitution impacts of wood construction in the EU: connecting building level substitution to upstream wood flows. *Journal of Industrial Ecology* 30(2): 683–695.
   DOI [10.1007/s44498-026-00049-5](<https://doi.org/10.1007/s44498-026-00049-5>) · ISSN 1088-1980 · Fundort <https://doi.org/10.1007/s44498-026-00049-5> · freie Fassung <https://link.springer.com/content/pdf/10.1007/s44498-026-00049-5.pdf>
   Hindernis: frei, von Hand abrufbar (Open Access (CC BY 4.0) beim Verlag; automatischer Abruf lieferte HTML statt PDF). Wofür: Ursprung der Substitutionsspanne 70–84 % für Holzbau.
@@ -2632,6 +2702,12 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – DNB https://d-nb.info/1350610917.
   Anmerkung: Inhalt passt nicht zu „Wasser- und Moormaßnahmen“; der Punkt stammt laut Projektnotiz aus der Recherche „Betrieb und Menschen“. Das Werk ist frei (bisher „nicht frei zugänglich“).
   Suche: `"Testbetriebsnetz Forst des BMEL" Thünen Working Paper 254` · Kennung: `mueller-2024-testbetriebsnetz-forst`
+- **Statistisches Bundesamt (Destatis) (o. J.):** GENESIS-Online, Tabellen 61231: Erzeugerpreisindizes für Rohholz aus den Staatsforsten, lange Reihe (Jahreswerte seit Beginn der Erhebung).
+  freie Fassung <https://www-genesis.destatis.de/datenbank/online/statistic/61231/table/61231-0001>
+  Hindernis: frei, von Hand abrufbar (Abruf über die REST-Schnittstelle mit Gastzugang abgelehnt (keine Berechtigung); Tabelle von Hand über die Weboberfläche oder mit kostenloser Registrierung abrufen). Wofür: Deflationierte Holzpreisreihe seit den 1950er- bis 1970er-Jahren, um die Behauptung „Holzpreis real stark gefallen“ für Deutschland zu prüfen (FC-V23) und den Preistrend der Simulation zu eichen.
+  Nachweis: teilweise bestätigt – Statistiknummer 61231 aus dem Steckbrief destatis-2026-erzeugerpreise-holz der Wissensbasis; Beginn der Reihe nicht ermittelt.
+  Anmerkung: Kurze Reihe ab 2015 ist bereits ausgewertet; gebraucht wird die Langreihe samt älterer Basisjahre.
+  Suche: `GENESIS 61231-0001 Erzeugerpreisindex Rohholz Staatsforsten Jahre` · Kennung: `destatis-laufend-genesis-61231-holzpreise-lange-reihe`
 - **Thüringer Ministerium (oberste Forstbehörde) (2021):** Zweite Verwaltungsvorschrift zur Änderung der Verwaltungsvorschrift „Landeseinheitliche Kennzeichnung von Erholungswegen im Wald und in der freien Landschaft“.
   Fundort <https://www.dinmedia.de/en/administrative-provision/erholungswegkennzvvaendvv-th-2/350479286>
   Hindernis: frei, von Hand abrufbar (Thüringer Staatsanzeiger, Fundstelle nicht ermittelt). Wofür: Aktuelle Fassung der Kennzeichnungsregeln für Erholungswege.
