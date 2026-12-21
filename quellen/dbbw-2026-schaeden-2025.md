@@ -29,7 +29,7 @@ Amtliche Bundesstatistik zu Nutztierschäden, Präventions- und Ausgleichszahlun
 - S. 6: Anteil der Übergriffe auf Schafe und Ziegen ohne oder mit eingeschränktem Mindestschutz 2025 je nach Land 46–100 %.
 - S. 5: Viele Länder akzeptieren 90 cm hohe Elektrozäune als Mindestschutz; empfohlen sind 120 cm mit bodennahem Abschluss.
 - S. 10: Rinder 2025: 48 % Kälber bis 6 Monate; in Thüringen nahmen Übergriffe auf Rinder 2025 zu; sieben Übergriffe auf Pferde auf einer großen Weide in Thüringen.
-- Vorgängerbericht 2023, S. 8–9: zwei tote Jagdhunde nach Drückjagden, in beiden Fällen kein genetischer Wolfsnachweis; ein Hund wurde in Sachsen bei der Verfolgung eines Rehs nachweislich von Wölfen getötet.
+- Vorgängerbericht 2023, S. 8–9: zwei tote Jagdhunde nach Drückjagden, in beiden Fällen kein genetischer Wolfsnachweis; ein Hund wurde in Sachsen bei der Verfolgung eines Rehs nachweislich von Wölfen getötet. (Präzisierung 21.12.2026: laut Bericht 2023, PDF-S. 11, ein Collie, kein Jagdhund; siehe `dbbw-2016-2025-schadensberichte-hunde`.)
 - S. 11: 2025 vier verletzte Hunde, davon drei Herdenschutzhunde.
 - Tab. 4–9 (Thüringen): Fördergebiet ganzes Land außer beplanten Stadtgebieten Erfurt, Jena, Gera; Förderung 120-cm-Zaun und Herdenschutzhunde 100 %, 90-cm-Zaun 40 %; laufende Betriebsausgaben bis 2.386 € je Hund und 1.405 € je Zaunkilometer und Jahr; Ausgleich 100 % Marktwert bei Grundschutz, nach erstem Übergriff 28 Tage Frist für Optimalschutz.
 - Thüringen-Jahreswerte (Übergriffe/geschädigte Tiere): 2019 88/199; 2021 1/10; 2024 20/44; 2025 56/218.

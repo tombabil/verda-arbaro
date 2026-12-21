@@ -37,3 +37,10 @@ Ergänzung 20.12.2026 (Themenblock Jagdverfahren; Anlage DO Jagd, Stand 26.03.20
 - Abschnitt 4.2.2 (Anlage S. 5–6): Pirschbezirke in der Regel 50–100 ha, jährlich verlängerbar; je angefangene 50 ha ein unentgeltlicher Mitjäger.
 
 Prüfvermerk 20.12.2026 (Muffelwild): Anlage DO Jagd (Stand 26.03.2013) auf Muffelwild durchgesehen. Anlage 4 (Trophäenpreise): Muffelwidder ab Altersklasse II 40 € je Stück netto. Jagderlaubnis „Premiumjagd“ (sieben zusammenhängende Brunfttage, ein männliches Stück der mittleren oder oberen Altersklasse von Rot-, Dam- oder Muffelwild): Angeld 500 € netto, Erlegungsentgelt 1.500 € netto (Altersklasse IIb) oder 2.000 € netto (Altersklasse I), bei Fehlabschuss (Altersklasse IIa) zusätzlich 1.500 € netto Sanktionsentgelt. Bei der Einzeljagd mit Monatserlaubnis kann nach Erlegung von mindestens drei Stück wiederkäuendem Schalenwild ein männliches Stück der Jugendklasse, nach mindestens sechs Stück ein männliches Stück der mittleren oder oberen Altersklasse von Rot-, Dam- oder Muffelwild freigegeben werden.
+
+Ergänzung 21.12.2026 (Themenblock Jagdhunde; Anlage DO Jagd, Stand 26.03.2013):
+- Abschnitt 5.2.2 „Jagdhundehaltung“ (Anlage S. 8): In den Landesjagdbezirken sind brauchbare Jagdhunde nach § 39 ThJG einzusetzen, die Brauchbarkeit ist nachzuweisen; Junghunde in Ausbildung dürfen bis zum Alter von 36 Monaten eingesetzt werden. Der Jagdleiter kann den Jagdhundeaufwand von Dienstverpflichteten und weiteren Mitarbeitern der LFA auf Antrag pauschal abgelten; bei Tötung, Verlust oder Verletzung des Hundes im Einsatz gilt Anlage 8a.
+- Anlage 8a „Abgeltung des Jagdaufwandes und des Jagdhundeaufwandes“ und Anlage 8b (Anlage S. 31) sind in der Drucksache nur als „Interne Regelung der LFA“ ausgewiesen; Beträge stehen dort nicht.
+- Anlage S. 18: Der Jagdgast hat sich für Nachsuchen zur Verfügung zu stellen und die vom Hundeführer geltend gemachten Aufwendungen unabhängig vom Erfolg der Nachsuche zu tragen.
+- Anlage S. 25 (Entgeltübersicht): kein Schützengeld für externe Jagdhundeführer.
+- Abschnitt 5.2.4 (Anlage S. 8): Bei Bewegungsjagden und Nachsuchen ist mindestens am Oberkörper Signalkleidung zu tragen.

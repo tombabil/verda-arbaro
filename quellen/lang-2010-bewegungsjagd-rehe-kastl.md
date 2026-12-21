@@ -29,3 +29,5 @@ Standkarten-Auswertung von je zwei Bewegungsjagden mit Stöberhunden pro Jahr au
 ## Grenzen
 
 Ein Revier, vier Jahre, Selbstangaben der Schützen; Doppelzählungen bei Beobachtungen nicht ausschließbar.
+
+Ergänzung 21.12.2026 (Themenblock Jagdhunde, Tab. 1, S. 87): Bejagte Fläche 550–600 ha (Mittel 567,5 ha), 45–62 Schützen (Mittel 52,3), 22–30 Hunde (Mittel 24,8); im Mittel ein Hund je 23 ha. Eingesetzt wurden überwiegend Westfälische und Alpenländische Dachsbracken, Teckel und Wachtelhunde, ergänzt durch zwei bis vier ortskundige Durchgeher je Jahr.

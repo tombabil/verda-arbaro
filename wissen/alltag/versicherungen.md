@@ -4,7 +4,7 @@ thema: alltag
 status: belegt
 stand: 2026-12-21
 geltung: Deutschland (Produkte, Steuerrecht), Thüringen (Waldbrandbeihilfe, FBG-Gruppentarif), Bayern (Testbetriebsnetz)
-quellen: [fbg-vogtland-2024-beitraege-versicherung, vsdw-2026-sammelversicherung-fvn-2027, vsdw-2017-versicherungsinformationen, sachsenforst-2019-waldpost-versicherung, spellmann-2020-folien-risikovorsorge, wbw-2019-risikovorsorge, hastreiter-2024-tbn-kleinprivatwald-bayern, thuerwaldg-2026-amtlich, forstschausglg-2026, svlfg-2026-merkblatt-selbstwerber, wbw-2021-anpassung-klimawandel, wbv-thueringen-2023-beitragsordnung]
+quellen: [fbg-vogtland-2024-beitraege-versicherung, vsdw-2026-sammelversicherung-fvn-2027, vsdw-2017-versicherungsinformationen, sachsenforst-2019-waldpost-versicherung, spellmann-2020-folien-risikovorsorge, wbw-2019-risikovorsorge, hastreiter-2024-tbn-kleinprivatwald-bayern, thuerwaldg-2026-amtlich, forstschausglg-2026, svlfg-2026-merkblatt-selbstwerber, wbw-2021-anpassung-klimawandel, wbv-thueringen-2023-beitragsordnung, bjagdg-2026, bgb-2026, svlfg-2025-versichert-bei-der-jagd, bsg-2018-b-2-u-18-17-r-stoeberhundefuehrer]
 ---
 
 # Versicherungen für Waldbesitzer
@@ -38,6 +38,10 @@ Für Waldbesitzer gibt es vier Arten von Absicherung. Die **Waldbesitzer-Haftpfl
 ### Unfallversicherung (SVLFG)
 
 - Die Unfallversicherung ist Pflicht. Befreiung, Grundbeitrag und Beispielbeiträge stehen im Eintrag `wissen/alltag/unfallversicherung-svlfg.md`. Im bayerischen Testbetriebsnetz 2023 lag der Verwaltungsaufwand im Mittel bei 50 €/ha; angesetzt wurden dafür nur die Pflichtbeiträge zur landwirtschaftlichen Sozialversicherung und der Mitgliedsbeitrag zum forstlichen Zusammenschluss, bei Betrieben mit im Mittel 8,4 ha [hastreiter-2024-tbn-kleinprivatwald-bayern, S. 8–9].
+
+### Jagd und Jagdhunde (Ergänzung 21.12.2026)
+
+Wer einen Jagdschein löst, muss eine Jagdhaftpflicht über mindestens 500.000 € für Personen- und 50.000 € für Sachschäden nachweisen [bjagdg-2026, § 17 Abs. 1 Nr. 4]. Für Schäden durch einen Hund haftet der Halter auch ohne Verschulden [bgb-2026, § 833]. In der landwirtschaftlichen Unfallversicherung sind Jagdgäste nicht versichert; Schweißhundeführer bei der Nachsuche nach Auffassung der SVLFG im Allgemeinen ebenfalls nicht [svlfg-2025-versichert-bei-der-jagd]. Ein angeforderter, weisungsgebundener Stöberhundeführer war dagegen als Beschäftigter versichert [bsg-2018-b-2-u-18-17-r-stoeberhundefuehrer, Rn. 8]. Schäden am eigenen Hund deckt keine dieser Versicherungen; Einzelheiten in `../wild-jagd/jagdhunde.md`.
 
 ### Selbstversicherung über Rücklage
 

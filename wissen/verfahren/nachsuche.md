@@ -2,9 +2,9 @@
 titel: Nachsuche – Pflicht, Anteile, Erfolg
 thema: verfahren
 status: schaetzung
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Deutschland (Melde- und Feldstudien); Rechtsrahmen Bund und Thüringen
-quellen: [thjg-2025, bjagdg-2026, lra-sm-2021-thjgavo-lesefassung, martin-2017-bleifreie-munition-jagd, kelle-2013-6000-nachsuchen, baumann-2003-bewegungsjagd-solothurn, spichale-engel-2010-ansitzdrueckjagd, heute-2022-rehwildprojekt-nrw, svlfg-2024-vsg-4-4-jagd, walch-2023-pirsch-hundeentschaedigung, tier-lmhv-2026]
+quellen: [thjg-2025, bjagdg-2026, lra-sm-2021-thjgavo-lesefassung, martin-2017-bleifreie-munition-jagd, kelle-2013-6000-nachsuchen, baumann-2003-bewegungsjagd-solothurn, spichale-engel-2010-ansitzdrueckjagd, heute-2022-rehwildprojekt-nrw, svlfg-2024-vsg-4-4-jagd, walch-2023-pirsch-hundeentschaedigung, tier-lmhv-2026, ljv-th-2026-bestaetigte-schweisshundefuehrer, ljv-th-2026-jagdhundefoerderung, ljv-th-2023-thuerjhvo-thuerjhpr, gentsch-2018-cortisol-trauma-jagdart, kuhnhenn-2025-drueckjagd-wildbretqualitaet, tomljanovic-2022-todeszeit-fleischqualitaet, svlfg-2025-versichert-bei-der-jagd, shs-mitteldeutschland-2026-nachsuche, kjs-ploen-2026-schweisshundefuehrer, tlt-2017-drs-6-4860-jagd-suedthueringen]
 ---
 
 # Nachsuche
@@ -17,11 +17,11 @@ Eine **Nachsuche** ist die Suche nach einem beschossenen Stück Wild, meist mit 
 
 **Pflicht und Wildfolge.** Krankgeschossenes Wild ist unverzüglich zu erlegen, um vermeidbare Schmerzen zu verhindern [bjagdg-2026, § 22a Abs. 1]. In einen fremden Jagdbezirk darf es nach Bundesrecht nur verfolgt werden, wenn eine schriftliche Wildfolgevereinbarung besteht; die Länder können das ergänzen oder erweitern [bjagdg-2026, § 22a Abs. 2; Wortlaut am 20.12.2026 über nu:legal geprüft, zuletzt geändert durch Art. 1 G v. 29.3.2026, BGBl. I Nr. 87]. Wechselt es in ein Nachbarrevier, sind Anschuss und Grenzstelle zu kennzeichnen und der Nachbar unverzüglich zu benachrichtigen; liegt das Stück in Sichtweite, darf der Fangschuss über die Grenze ohne vorherige Nachricht abgegeben werden, Langwaffen beim Grenzübertritt ungeladen [thjg-2025, § 37 Abs. 1–3]. Bestätigte Schweißhundeführer dürfen im Auftrag reviergrenzenübergreifend mit geladener Waffe nachsuchen [ebenda, § 37 Abs. 7]. Spannungsfeld: Bundesrecht verlangt für das Verfolgen eine schriftliche Vereinbarung; Thüringen erweitert das um den Fangschuss in Sichtweite und um die bestätigten Schweißhundeführer, regelt aber das Verfolgen ohne Vereinbarung darüber hinaus nicht ausdrücklich (eigene Einordnung, keine Rechtsprechung gelesen).
 
-**Schweißhundeführer in Thüringen.** Bestätigung bei Lehrgang von mindestens 4 h, drei Jahren Jagdschein und zwei Jahren Führung eines zur Nachsuche brauchbaren Hundes (Stufe C); für reviergrenzenübergreifende Anerkennung braucht der Hund jährlich mindestens zehn erfolgreiche Nachsuchen in verschiedenen Revieren, ein Nachsuchenbuch und eine Haftpflichtversicherung [lra-sm-2021-thjgavo-lesefassung, §§ 24–25]. Brauchbare Hunde sind bei Nachsuchen vorgeschrieben [thjg-2025, § 39 Abs. 1].
+**Schweißhundeführer in Thüringen.** Bestätigung bei Lehrgang von mindestens 4 h, drei Jahren Jagdschein und zwei Jahren Führung eines zur Nachsuche brauchbaren Hundes (Stufe C); für reviergrenzenübergreifende Anerkennung braucht der Hund jährlich mindestens zehn erfolgreiche Nachsuchen in verschiedenen Revieren, ein Nachsuchenbuch und eine Haftpflichtversicherung [lra-sm-2021-thjgavo-lesefassung, §§ 24–25]. Brauchbare Hunde sind bei Nachsuchen vorgeschrieben [thjg-2025, § 39 Abs. 1]. Brauchbar zur Nachsuche ist ein Hund der Stufe C (Gehorsam und Schweißarbeit auf einer Übernachtfährte von 600–700 m) [ljv-th-2023-thuerjhvo-thuerjhpr, ThürJHVO § 1 Abs. 4, ThürJHPR §§ 9, 12]. Der Landesjagdverband führt 151 bestätigte Schweißhundeführer in 22 Kreisjägerschaften, davon rund 123 mit nicht abgelaufenem Datum (eigene Auszählung 21.12.2026) [ljv-th-2026-bestaetigte-schweisshundefuehrer]; er zahlt Führern mit mindestens zehn Einsätzen 300 € je Jagdjahr [ljv-th-2026-jagdhundefoerderung]. Im Landeswald trägt der Jagdgast die vom Hundeführer geltend gemachten Nachsuchenkosten unabhängig vom Erfolg [tlt-2017-drs-6-4860-jagd-suedthueringen, Anlage DO Jagd 2013, S. 18]. Schweißhundeführer sind bei der Nachsuche nach Auffassung der SVLFG im Allgemeinen nicht unfallversichert [svlfg-2025-versichert-bei-der-jagd]. Mehr in `../wild-jagd/jagdhunde.md`.
 
 **Sicherheit.** Nachsuchen nur mit geeigneter Ausrüstung und klarer Absprache, auch mit Begleitern [svlfg-2024-vsg-4-4-jagd, § 5].
 
-**Wildbret.** Lange Nachsuchen und Hetzen mindern die Wildbretqualität; die Hygieneregeln für das Aufbrechen gelten unverändert [tier-lmhv-2026].
+**Wildbret.** Die Hygieneregeln für das Aufbrechen gelten unverändert [tier-lmhv-2026]. Ob Hetze und lange Nachsuchen die Wildbretqualität messbar mindern, ist uneinheitlich belegt: Bei Bachen mit Todeskampf über einer Minute war der pH-Wert höher [tomljanovic-2022-todeszeit-fleischqualitaet, Tab. 3], Cortisol nach Jagd mit Hund bei Reh und Hirsch etwa dreifach erhöht [gentsch-2018-cortisol-trauma-jagdart, Tab. 7]; zwischen Drückjagd- und Ansitzrehen fand sich dagegen kein Unterschied in pH und Glucose [kuhnhenn-2025-drueckjagd-wildbretqualitaet, S. 6]. (Berichtigt 21.12.2026: vorher als gesicherte Aussage formuliert.)
 
 ## Zahlen
 
@@ -41,7 +41,9 @@ Eine **Nachsuche** ist die Suche nach einem beschossenen Stück Wild, meist mit 
 | Hetzanteil | 32 % / 15 % | ebenda | ebenda |
 | Fährtenalter | 6,0 h / 9,9 h | ebenda | ebenda |
 | Nachgesuchte Sauen nach Drückjagd / Ansitz | 29 % / 2 % | ein Nachsuchenführer (Sekundärzitat) | [kelle-2013-6000-nachsuchen, S. 35] |
-| Hundeentschädigung Nachsuche (Beispiele Landesforsten) | 25–35 € je Einsatz | Presseangabe 2023 | [walch-2023-pirsch-hundeentschaedigung] |
+| Hundeentschädigung Nachsuche (Beispiele Landesforsten) | 25–35 € je Einsatz | Presseangabe 2023; die ThüringenForst-Regelung ist intern (DO Jagd, Anlage 8a/8b) und nicht im Wortlaut geprüft | [walch-2023-pirsch-hundeentschaedigung; tlt-2017-drs-6-4860-jagd-suedthueringen, Anlage DO Jagd 2013, S. 8 und 31] |
+| Bestätigte Schweißhundeführer Thüringen | 151 (rund 123 gültig) | eigene Auszählung 2026 | [ljv-th-2026-bestaetigte-schweisshundefuehrer] |
+| Wartezeit vor der Nachsuche | 4–6 h | Praxisangabe ohne Messung | [shs-mitteldeutschland-2026-nachsuche] |
 
 ## Streitpunkte
 
@@ -61,5 +63,5 @@ Bei Bewegungsjagden müssen Schweißhundgespanne eingeplant werden (1–2 je Jag
 
 ## Offene Fragen
 
-- Nachsuchenzahlen der Thüringer Schweißhundestationen.
+- Nachsuchenzahlen der Thüringer Schweißhundeführer (die Zahl der bestätigten Führer ist jetzt belegt, ihre Einsätze nicht; eine Landtagsanfrage dazu wurde nicht gefunden).
 - Anteil der nicht gefundenen Stücke an allen beschossenen Stücken (Krankschussrate).
