@@ -4,7 +4,7 @@ thema: boden
 status: belegt
 stand: 2026-12-21
 geltung: Deutschland (BZE-II-Modellierung, Intensivmonitoring Nordwestdeutschland, Lysimeter Brandenburg); Thüringer Messnetz und Hainich im Detail
-quellen: [wellbrock-2016-bze2-thuenen-report-43, ffk-gotha-2026-bodenfeuchte-august, ahrends-2013-interzeption-bestandesstruktur, loesch-2024-kiefernumbau-sickerwasser, natkhin-2022-tiefenversickerung-britz, klinck-2012-stoffaustraege-sickerwasser, weis-2023-standortsfaktor-wasserhaushalt-ffb224, weis-2022-wasserversorgung-klimawandel, albert-schmidt-2010-standort-leistung, kraemer-2010-hainich-bodenwasser, kohlhepp-2017-hainich-grundwasser, herbst-2014-bewirtschaftung-buche-egu, pohl-2026-duerre-2018-2022-jahrringe, brandl-2014-standortsindex-fichte-bayern, schadauer-1999-oberhoehenbonitaet-fichte, meissner-2012-soil-water-partitioning, walthert-2021-buche-stressschwellen, ilek-2015-humusauflage-wasserspeicher, seynave-2005-fichte-standortsindex-frankreich, berges-2005-traubeneiche-standortsindex]
+quellen: [wellbrock-2016-bze2-thuenen-report-43, ffk-gotha-2026-bodenfeuchte-august, ahrends-2013-interzeption-bestandesstruktur, loesch-2024-kiefernumbau-sickerwasser, natkhin-2022-tiefenversickerung-britz, klinck-2012-stoffaustraege-sickerwasser, weis-2023-standortsfaktor-wasserhaushalt-ffb224, weis-2022-wasserversorgung-klimawandel, albert-schmidt-2010-standort-leistung, kraemer-2010-hainich-bodenwasser, kohlhepp-2017-hainich-grundwasser, herbst-2014-bewirtschaftung-buche-egu, pohl-2026-duerre-2018-2022-jahrringe, brandl-2014-standortsindex-fichte-bayern, schadauer-1999-oberhoehenbonitaet-fichte, meissner-2012-soil-water-partitioning, walthert-2021-buche-stressschwellen, ilek-2015-humusauflage-wasserspeicher, seynave-2005-fichte-standortsindex-frankreich, berges-2005-traubeneiche-standortsindex, minasny-2018-humus-wasserkapazitaet]
 ---
 
 # Wasserhaushalt von Waldstandorten
@@ -84,6 +84,7 @@ Der Relief-Eintrag konnte in der Thüringer Inventurauswertung Relief und Gründ
 | Hauptaufnahmetiefe Buche / Esche (Hainich, August 2009) | 0,3–0,5 / 0,5–0,7 m | [meissner-2012-soil-water-partitioning, Zusammenfassung] |
 | Bodenwasserpotenzial: Wachstumsstopp / Laubfall / Kronenabsterben, Altbuche | −0,2 / −0,8 / −1,4 MPa | [walthert-2021-buche-stressschwellen, Abschnitt 4.1] |
 | Kapillare Wasserspeicherung der Streu je cm: Buche / Tanne / Fichte | 1,6 / 2,8 / 4,4 mm | [ilek-2015-humusauflage-wasserspeicher, S. 194] |
+| Mehr nFK je 1 % mehr organischer Kohlenstoff im Mineralboden: Mittel / Sand / Lehm / Ton | 1,16 / 1,94 / 1,79 / 1,41 mm je 10 cm | [minasny-2018-humus-wasserkapazitaet, Tab. 2] |
 
 ## Streitpunkte
 
@@ -104,6 +105,7 @@ Der Relief-Eintrag konnte in der Thüringer Inventurauswertung Relief und Gründ
 - Zuwachsschwellen sind für Kiefer (60/40 % REW) und junge Eiche belegt. Für die Altbuche liegen Schwellen als Bodenwasserpotenzial vor (Wachstumsstopp ab −0,2 MPa, Laubfall ab −0,8, Kronenabsterben ab −1,4 MPa) [walthert-2021-buche-stressschwellen, Abschnitt 4.1]; die Umrechnung in REW braucht die Wasserspannungskurve des Bodens (Annahme je Bodenart). Für die Fichte fehlen gemessene Schwellen.
 - Mischbestände verteilen die Wasseraufnahme auf mehr Tiefen, sparen aber kein Wasser [meissner-2012-soil-water-partitioning, Zusammenfassung]; ein Mischungsbonus beim Wasserverbrauch ist nicht belegt.
 - Die Humusauflage speichert unter Fichte je cm fast dreimal so viel Wasser wie unter Buche [ilek-2015-humusauflage-wasserspeicher, S. 194]. Wie viel das je Fläche ausmacht, hängt von der Auflagendicke ab (eigene Rechnung: 3 cm Fichtenstreu ≈ 13 mm, 3 cm Buchenstreu ≈ 5 mm).
+- Humus im Mineralboden erhöht die nFK nur wenig: je Prozentpunkt organischer Kohlenstoff etwa 1,2–2 mm je 10 cm, über etwa 40 % Ton nicht mehr nachweisbar [minasny-2018-humus-wasserkapazitaet, Tab. 2, Abschnitt Diskussion]. Ein Humusaufbau durch Waldbau sollte die Wasserspeicherung im Modell daher nur langsam und schwach verändern; die Bodenart und die Gründigkeit bleiben die bestimmenden Größen.
 
 ## Offene Fragen
 

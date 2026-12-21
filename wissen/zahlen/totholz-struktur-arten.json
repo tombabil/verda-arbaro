@@ -1562,5 +1562,41 @@
     "fundstelle": "S. 937",
     "status": "belegt",
     "anmerkung": "101.416 Individuen, 68 Rote-Liste-Arten; sonnige Flächen arten- und individuenreicher"
+  },
+  {
+    "id": "totholz-verhaeltnis-bewirtschaftet-unbewirtschaftet",
+    "groesse": "Totholzmenge bewirtschafteter Bestände im Verhältnis zu unbewirtschafteten (Mittel)",
+    "wert": 0.2,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2017,
+    "geltung": "Gemäßigte Wälder West- und Mitteleuropas, Metaanalyse (49 Arbeiten)",
+    "quelle": "dieler-2017-bewirtschaftung-produktivitaet",
+    "fundstelle": "Tab. 5, Abb. 3",
+    "status": "belegt",
+    "anmerkung": "28 Vergleiche, 95-%-Bereich 0,14–0,29; im Text 0,19. Mikrohabitate 0,51, große Bäume 0,54, Durchmesservielfalt 0,77, mittlere Baumgröße 0,79; Grundfläche (0,92) und Stammzahl (1,16) nicht signifikant verschieden."
+  },
+  {
+    "id": "mikrohabitate-verhaeltnis-bewirtschaftet-unbewirtschaftet",
+    "groesse": "Zahl der Baummikrohabitate bewirtschafteter Bestände im Verhältnis zu unbewirtschafteten (Mittel)",
+    "wert": 0.51,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2017,
+    "geltung": "Gemäßigte Wälder West- und Mitteleuropas, Metaanalyse (49 Arbeiten)",
+    "quelle": "dieler-2017-bewirtschaftung-produktivitaet",
+    "fundstelle": "Tab. 5",
+    "status": "belegt",
+    "anmerkung": "7 Vergleiche, 95-%-Bereich 0,36–0,72."
+  },
+  {
+    "id": "artenzahl-verhaeltnis-bewirtschaftet-unbewirtschaftet",
+    "groesse": "Artenzahl bewirtschafteter Bestände im Verhältnis zu unbewirtschafteten (alle Artengruppen gemittelt)",
+    "wert": 0.96,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2017,
+    "geltung": "Gemäßigte Wälder West- und Mitteleuropas, Metaanalyse (49 Arbeiten)",
+    "quelle": "dieler-2017-bewirtschaftung-produktivitaet",
+    "fundstelle": "Abschnitt Ergebnisse, Abb. 2, Tab. 4",
+    "status": "umstritten",
+    "anmerkung": "Nicht signifikant von 1 verschieden (29 Vergleiche); Diversität 1,0. Zeit seit Nutzungsaufgabe ohne signifikanten Einfluss. Widerspricht in der Tendenz paillet-2010-metaanalyse-genutzt-ungenutzt (ungenutzt 6,8 % artenreicher, Vorteil wächst mit der Zeit); Artengruppen bei Dieler nicht getrennt."
   }
 ]

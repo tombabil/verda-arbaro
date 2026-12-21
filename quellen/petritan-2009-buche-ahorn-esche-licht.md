@@ -15,7 +15,7 @@ verlaesslichkeit: hoch
 
 ## Wofür die Quelle taugt
 
-Licht-Wachstums-Funktionen (Höhentrieb und Jahrring) für Buche, Bergahorn und Esche in einer gemischten Naturverjüngung (Dickung) unter einem Buchenschirm bei Göttingen, mit Kenngrößen der Kurven (Steigung bei 0 % und 60 %, Wendepunkt, Halbsättigung, Asymptote) und Kronen- und Blattmerkmalen. Begleitstudie zu Petriţan u. a. 2007 (Forestry 80), die die Sterblichkeit bei wenig Licht behandelt und hier nicht gelesen werden konnte. Lizenz laut Artikel: Creative Commons Attribution Noncommercial (S. 72); daher nur Beschreibung, keine Übernahme der Parameter.
+Licht-Wachstums-Funktionen (Höhentrieb und Jahrring) für Buche, Bergahorn und Esche in einer gemischten Naturverjüngung (Dickung) unter einem Buchenschirm bei Göttingen, mit Kenngrößen der Kurven (Steigung bei 0 % und 60 %, Wendepunkt, Halbsättigung, Asymptote) und Kronen- und Blattmerkmalen. Begleitstudie zu Petriţan u. a. 2007 (Forestry 80), die die Sterblichkeit bei wenig Licht behandelt [petritan-2007-schatten-ahorn-esche-buche-sterblichkeit]. Lizenz laut Artikel: Creative Commons Attribution Noncommercial (S. 72); daher nur Beschreibung, keine Übernahme der Parameter.
 
 ## Daten und Methode
 

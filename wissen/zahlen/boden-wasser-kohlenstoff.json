@@ -3015,5 +3015,32 @@
     "fundstelle": "S. 6",
     "status": "belegt",
     "anmerkung": "Tiefere Schichten 4–7 % (Ebermayer 1876, Ramann 1883)."
+  },
+  {
+    "id": "bo-nfk-zuwachs-je-prozent-oc",
+    "groesse": "Zunahme der nutzbaren Feldkapazität je 1 % Masse mehr organischer Kohlenstoff im Mineralboden (Mittel der Studien)",
+    "wert": 1.16,
+    "einheit": "mm je 100 mm Boden",
+    "bezugsjahr": 2018,
+    "geltung": "Mineralböden weltweit, überwiegend Acker; Metaanalyse von 60 Studien",
+    "quelle": "minasny-2018-humus-wasserkapazitaet",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Je Bodenart: grob 1,94, mittel 1,79, fein 1,41 mm je 100 mm (Tab. 2); der Gesamtmittelwert liegt wegen ungleicher Studienzahlen unter allen drei. Über etwa 40 % Ton nicht mehr nachweisbar. Feldkapazität +1,61, Welkepunkt +0,17, Sättigung +2,95 mm je 100 mm. Nicht für Humusauflagen und Moor."
+  },
+  {
+    "id": "bo-nfk-zuwachs-je-prozent-oc-spanne-studien",
+    "groesse": "Spanne, in der 75 % der Studien den nFK-Zuwachs je 1 % mehr organischem Kohlenstoff angeben",
+    "spanne": [
+      0.7,
+      2
+    ],
+    "einheit": "mm je 100 mm Boden",
+    "bezugsjahr": 2018,
+    "geltung": "wie bo-nfk-zuwachs-je-prozent-oc",
+    "quelle": "minasny-2018-humus-wasserkapazitaet",
+    "fundstelle": "Zusammenfassung",
+    "status": "belegt",
+    "anmerkung": "Fazit der Autoren: etwa 1,4–1,9 mm je 100 mm. Bei Kohlenstoffanreicherung von 0,1–1 t C/ha und Jahr nur 0,01–0,1 mm je 100 mm Zugewinn im Jahr (sandiger Oberboden)."
   }
 ]
