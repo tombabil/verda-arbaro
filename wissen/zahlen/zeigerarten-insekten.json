@@ -1,0 +1,807 @@
+[
+  {
+    "id": "zg-ins-neuweiher-libellenarten-5-jahre",
+    "groesse": "Neu angelegter, besonnter Kleinweiher (30 m²): beobachtete Libellenarten in den ersten fünf Jahren",
+    "wert": 16,
+    "einheit": "Arten",
+    "bezugsjahr": 2008,
+    "geltung": "Thüringen (Landkreis Saalfeld-Rudolstadt), ein neu angelegter Kleinweiher",
+    "quelle": "hoepstein-bellstedt-2009-kleingewaesser-besiedlung",
+    "fundstelle": "S. 36, Tab. 7",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-ins-neuweiher-libellen-bodenstaendig-5-jahre",
+    "groesse": "Neu angelegter Kleinweiher (30 m²): davon bodenständig nachgewiesene Libellenarten nach fünf Jahren",
+    "wert": 6,
+    "einheit": "Arten",
+    "bezugsjahr": 2008,
+    "geltung": "Thüringen (Landkreis Saalfeld-Rudolstadt), ein neu angelegter Kleinweiher",
+    "quelle": "hoepstein-bellstedt-2009-kleingewaesser-besiedlung",
+    "fundstelle": "S. 36, Tab. 7",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-ins-plattbauch-schlupf-ab-jahr",
+    "groesse": "Plattbauch an neu angelegtem Kleinweiher: erstes Jahr mit frisch geschlüpften Tieren (Jahr 1 = erste Saison nach Anlage)",
+    "wert": 3,
+    "einheit": "Jahr nach Anlage",
+    "bezugsjahr": 2006,
+    "geltung": "Thüringen (Landkreis Saalfeld-Rudolstadt), ein neu angelegter Kleinweiher",
+    "quelle": "hoepstein-bellstedt-2009-kleingewaesser-besiedlung",
+    "fundstelle": "S. 36, Tab. 7; S. 38, Tab. 9",
+    "status": "belegt",
+    "anmerkung": "Imagines bereits im ersten Jahr, Larve im zweiten."
+  },
+  {
+    "id": "zg-ins-grosse-heidelibelle-exuvie-ab-jahr",
+    "groesse": "Große Heidelibelle an neu angelegtem Kleinweiher: erstes Jahr mit Exuvien",
+    "wert": 2,
+    "einheit": "Jahr nach Anlage",
+    "bezugsjahr": 2005,
+    "geltung": "Thüringen (Landkreis Saalfeld-Rudolstadt), ein neu angelegter Kleinweiher",
+    "quelle": "hoepstein-bellstedt-2009-kleingewaesser-besiedlung",
+    "fundstelle": "S. 36, Tab. 7",
+    "status": "belegt",
+    "anmerkung": "Eiablage schon im ersten Jahr."
+  },
+  {
+    "id": "zg-ins-vierfleck-erstnachweis-jahr",
+    "groesse": "Vierfleck an neu angelegtem Kleinweiher: erstes Jahr mit Imagines (keine Fortpflanzung nachgewiesen)",
+    "wert": 3,
+    "einheit": "Jahr nach Anlage",
+    "bezugsjahr": 2006,
+    "geltung": "Thüringen (Landkreis Saalfeld-Rudolstadt), ein neu angelegter Kleinweiher",
+    "quelle": "hoepstein-bellstedt-2009-kleingewaesser-besiedlung",
+    "fundstelle": "S. 36–37, Tab. 7",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-ins-neuweiher-abstand-spendergewaesser",
+    "groesse": "Abstand des nächsten Gewässers mit denselben Libellenarten zum neuen Kleinweiher",
+    "wert": 4,
+    "einheit": "km",
+    "bezugsjahr": 2008,
+    "geltung": "Thüringen (Landkreis Saalfeld-Rudolstadt), ein neu angelegter Kleinweiher",
+    "quelle": "hoepstein-bellstedt-2009-kleingewaesser-besiedlung",
+    "fundstelle": "S. 37",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-ins-moorgewaesser-neuanlage-exuvien-moosjungfern-jahr",
+    "groesse": "Neu angelegtes saures Kleingewässer auf Windwurf: Exuvien von Kleiner und Nordischer Moosjungfer gefunden im Jahr nach Anlage",
+    "wert": 3,
+    "einheit": "Jahr nach Anlage",
+    "bezugsjahr": 2011,
+    "geltung": "Niedersachsen (Solling), ein Gewässer mit Zwiebelbinsen-Flachwasser",
+    "quelle": "fiebig-lohr-2013-libellen-solling",
+    "fundstelle": "S. 130",
+    "status": "belegt",
+    "anmerkung": "Eiablage nach Autoren spätestens im ersten Jahr; Gewässer ohne Flachwasser noch ohne Exuvien."
+  },
+  {
+    "id": "zg-ins-moorgewaesser-neuanlage-arten-jahr3",
+    "groesse": "Drei junge saure Kleingewässer (10–60 m²): bodenständige Libellenarten drei Jahre nach Anlage",
+    "wert": 16,
+    "einheit": "Arten",
+    "bezugsjahr": 2011,
+    "geltung": "Niedersachsen (Solling)",
+    "quelle": "fiebig-lohr-2013-libellen-solling",
+    "fundstelle": "S. 131",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-ins-grosse-moosjungfer-kleinstes-gewaesser",
+    "groesse": "Kleinstes Gewässer mit Fortpflanzungsnachweis der Großen Moosjungfer (mit Torfmoos, lockerer Vegetation)",
+    "wert": 8,
+    "einheit": "m²",
+    "bezugsjahr": 2011,
+    "geltung": "Niedersachsen (Solling), Einzelbeobachtung",
+    "quelle": "fiebig-lohr-2013-libellen-solling",
+    "fundstelle": "S. 131",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-ins-moorgewaesser-beweidung-rotation",
+    "groesse": "Empfohlener Abstand der Rotationsbeweidung an Moorlibellengewässern",
+    "spanne": [
+      3,
+      5
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2013,
+    "geltung": "Niedersachsen (Solling)",
+    "quelle": "fiebig-lohr-2013-libellen-solling",
+    "fundstelle": "S. 115–116",
+    "status": "schaetzung",
+    "anmerkung": "Empfehlung der Autoren, nicht gemessen."
+  },
+  {
+    "id": "zg-ins-wiesenweiher-arten-6-jahre",
+    "groesse": "Zwei neue Wiesenweiher (250 und 310 m²): Libellenarten in sechs Jahren",
+    "wert": 37,
+    "einheit": "Arten",
+    "bezugsjahr": 2017,
+    "geltung": "Schweiz (Kanton Zürich)",
+    "quelle": "wildermuth-2017-wiesenweiher-libellen",
+    "fundstelle": "S. 117",
+    "status": "belegt",
+    "anmerkung": "Davon 12 regelmäßig und 10 gelegentlich fortpflanzend."
+  },
+  {
+    "id": "zg-ins-wiesenweiher-erste-pflege",
+    "groesse": "Neu angelegter Wiesenweiher: Zeit bis zur ersten nötigen Pflege (Entfernen wuchernder Vegetation)",
+    "wert": 2,
+    "einheit": "Jahre nach Anlage",
+    "bezugsjahr": 2017,
+    "geltung": "Schweiz (Kanton Zürich)",
+    "quelle": "wildermuth-2017-wiesenweiher-libellen",
+    "fundstelle": "S. 117",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-ins-wiesenweiher-tiefe-empfohlen",
+    "groesse": "Empfohlene Tiefe eines Teilbereichs neuer Weiher gegen Austrocknung",
+    "spanne": [
+      0.8,
+      1.0
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2017,
+    "geltung": "Schweiz",
+    "quelle": "wildermuth-2017-wiesenweiher-libellen",
+    "fundstelle": "S. 132",
+    "status": "schaetzung",
+    "anmerkung": "Empfehlung aus Erfahrung."
+  },
+  {
+    "id": "zg-ins-kleine-moosjungfer-streuflug",
+    "groesse": "Kleine Moosjungfer: Entfernung einzelner Tiere vom nächsten bodenständigen Vorkommen",
+    "spanne": [
+      13,
+      20
+    ],
+    "einheit": "km",
+    "bezugsjahr": 2017,
+    "geltung": "Schweiz (Kanton Zürich)",
+    "quelle": "wildermuth-2017-wiesenweiher-libellen",
+    "fundstelle": "S. 128",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-ins-grosse-moosjungfer-ausbreitung-max",
+    "groesse": "Große Moosjungfer: belegte Ausbreitungsdistanz",
+    "wert": 100,
+    "einheit": "km",
+    "bezugsjahr": 2019,
+    "geltung": "Mitteleuropa",
+    "quelle": "hlnug-2019-artensteckbrief-grosse-moosjungfer",
+    "fundstelle": "PDF-S. 7",
+    "status": "belegt",
+    "anmerkung": "Nur sekundär belegt (nach Ott 1989)."
+  },
+  {
+    "id": "zg-ins-helm-azurjungfer-imagines-100m-b",
+    "groesse": "Helm-Azurjungfer, Erhaltungszustand B: Imagines je 100 m Fließstrecke",
+    "spanne": [
+      25,
+      50
+    ],
+    "einheit": "Imagines je 100 m",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 100",
+    "status": "belegt",
+    "anmerkung": "A ab 50, C unter 25."
+  },
+  {
+    "id": "zg-ins-helm-azurjungfer-nachbarvorkommen-radius",
+    "groesse": "Helm-Azurjungfer: Radius, in dem Nachbarvorkommen für den Verbund gezählt werden",
+    "wert": 2000,
+    "einheit": "m",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 100",
+    "status": "belegt",
+    "anmerkung": "A: mindestens 3 Vorkommen, B: 1–2, C: keines."
+  },
+  {
+    "id": "zg-ins-helm-azurjungfer-submerse-vegetation-b",
+    "groesse": "Helm-Azurjungfer, Zustand B: Anteil der Uferlänge mit submerser oder flutender Vegetation",
+    "spanne": [
+      10,
+      50
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 101",
+    "status": "belegt",
+    "anmerkung": "A ab 50 %, C unter 10 %."
+  },
+  {
+    "id": "zg-ins-helm-azurjungfer-besonnung-a",
+    "groesse": "Helm-Azurjungfer, Zustand A: Anteil voll besonnter Abschnitte",
+    "wert": 80,
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 101",
+    "status": "belegt",
+    "anmerkung": "Untergrenze; B 50–80 %, C unter 50 %."
+  },
+  {
+    "id": "zg-ins-helm-azurjungfer-sohlraeumung-abstand",
+    "groesse": "Helm-Azurjungfer: Mindestabstand einseitiger Sohlräumung auf Teilstrecken (ohne Beeinträchtigung)",
+    "wert": 4,
+    "einheit": "Jahre",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 101",
+    "status": "belegt",
+    "anmerkung": "Abstand mehr als 4 Jahre; Krautung mehr als 3 Jahre."
+  },
+  {
+    "id": "zg-ins-grosse-moosjungfer-vegetationsdeckung-a",
+    "groesse": "Große Moosjungfer, Zustand A: Deckung submerser und Schwimmblattvegetation",
+    "spanne": [
+      10,
+      80
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 110",
+    "status": "belegt",
+    "anmerkung": "C: ab 90 % oder fehlend."
+  },
+  {
+    "id": "zg-ins-grosse-moosjungfer-besonnung-a",
+    "groesse": "Große Moosjungfer, Zustand A: besonnter Anteil der Wasserfläche",
+    "wert": 80,
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 110",
+    "status": "belegt",
+    "anmerkung": "Untergrenze."
+  },
+  {
+    "id": "zg-ins-grosse-moosjungfer-umfeld-extensiv-a",
+    "groesse": "Große Moosjungfer, Zustand A: Anteil extensiv genutzter Flächen im 100-m-Umfeld",
+    "wert": 60,
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 110",
+    "status": "belegt",
+    "anmerkung": "Untergrenze; C unter 30 %."
+  },
+  {
+    "id": "zg-ins-gruene-flussjungfer-kies-sand-a",
+    "groesse": "Grüne Flussjungfer, Zustand A: Anteil sandig-kiesiger Sohle",
+    "spanne": [
+      30,
+      60
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 112",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-ins-gruene-flussjungfer-besonnung-a",
+    "groesse": "Grüne Flussjungfer, Zustand A: besonnter Anteil",
+    "wert": 70,
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 112",
+    "status": "belegt",
+    "anmerkung": "Untergrenze; C unter 20 %."
+  },
+  {
+    "id": "zg-ins-gruene-flussjungfer-offenland-100m-a",
+    "groesse": "Grüne Flussjungfer, Zustand A: Offenlandanteil im 100-m-Umfeld",
+    "wert": 50,
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 112",
+    "status": "belegt",
+    "anmerkung": "Untergrenze; C unter 10 %."
+  },
+  {
+    "id": "zg-ins-gruene-flussjungfer-larvenentwicklung",
+    "groesse": "Grüne Flussjungfer: Dauer der Larvenentwicklung",
+    "spanne": [
+      3,
+      4
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Hessen",
+    "quelle": "hlnug-2020-artensteckbrief-gruene-flussjungfer",
+    "fundstelle": "PDF-S. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-ins-quelljungfer-larvenentwicklung",
+    "groesse": "Zweigestreifte Quelljungfer: Dauer der Larvenentwicklung",
+    "spanne": [
+      3,
+      5
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2022,
+    "geltung": "Niedersachsen",
+    "quelle": "nlwkn-2022-steckbrief-zweigestreifte-quelljungfer",
+    "fundstelle": "S. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-ins-thymian-ameisenblaeuling-krautschicht-a",
+    "groesse": "Thymian-Ameisenbläuling, Zustand A: Höhe der Krautschicht im Larvalhabitat höchstens",
+    "wert": 10,
+    "einheit": "cm",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 169",
+    "status": "belegt",
+    "anmerkung": "B 10–15 cm, C über 15 cm."
+  },
+  {
+    "id": "zg-ins-thymian-ameisenblaeuling-offenboden-a",
+    "groesse": "Thymian-Ameisenbläuling, Zustand A: Anteil offenen Bodens",
+    "spanne": [
+      20,
+      50
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 169",
+    "status": "belegt",
+    "anmerkung": "C: unter 10 % oder ab 50 %."
+  },
+  {
+    "id": "zg-ins-thymian-ameisenblaeuling-wirtspflanze-a",
+    "groesse": "Thymian-Ameisenbläuling, Zustand A: Deckung der Wirtspflanzen mindestens",
+    "wert": 25,
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 169",
+    "status": "belegt",
+    "anmerkung": "C unter 5 %."
+  },
+  {
+    "id": "zg-ins-thymian-ameisenblaeuling-gehoelz-c",
+    "groesse": "Thymian-Ameisenbläuling: Gehölzdeckung, ab der der Zustand C gilt",
+    "wert": 30,
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 170",
+    "status": "belegt",
+    "anmerkung": "A bis 10 %."
+  },
+  {
+    "id": "zg-ins-dunkler-wab-mahd-sperrzeit-anteil-a",
+    "groesse": "Dunkler Wiesenknopf-Ameisenbläuling, Zustand A: höchster Flächenanteil mit Mahd zwischen 15. Juni und 1. September",
+    "wert": 20,
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 172",
+    "status": "belegt",
+    "anmerkung": "B 20–50 %, C über 50 %."
+  },
+  {
+    "id": "zg-ins-dunkler-wab-wiesenknopf-dichte",
+    "groesse": "Dunkler und Heller Wiesenknopf-Ameisenbläuling: Mindestdichte blühender Wiesenknöpfe, ab der eine Teilfläche als Habitat zählt",
+    "wert": 30,
+    "einheit": "Pflanzen je ha",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 171, 173",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-ins-dunkler-wab-verbund-a",
+    "groesse": "Dunkler Wiesenknopf-Ameisenbläuling, Zustand A: höchster Abstand zum nächsten Vorkommen",
+    "wert": 500,
+    "einheit": "m",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 172",
+    "status": "belegt",
+    "anmerkung": "B 500–1.000 m, C kein Vorkommen im Umkreis von 1.000 m."
+  },
+  {
+    "id": "zg-ins-dunkler-wab-ausbreitung-regelmaessig",
+    "groesse": "Dunkler Wiesenknopf-Ameisenbläuling: regelmäßige Ausbreitungsdistanz zwischen Kolonien",
+    "spanne": [
+      1,
+      3
+    ],
+    "einheit": "km",
+    "bezugsjahr": 2021,
+    "geltung": "Mitteleuropa",
+    "quelle": "hlnug-2021-artensteckbrief-dunkler-wiesenknopf-ameisenblaeuling",
+    "fundstelle": "PDF-S. 7",
+    "status": "belegt",
+    "anmerkung": "Größte Distanz zwischen Habitaten 5,1 km (nach Stettmer u. a. 2001)."
+  },
+  {
+    "id": "zg-ins-dunkler-wab-brache-erloeschen",
+    "groesse": "Dunkler Wiesenknopf-Ameisenbläuling: Brachedauer, nach der Vorkommen lokal erlöschen",
+    "wert": 5,
+    "einheit": "Jahre",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hlnug-2021-artensteckbrief-dunkler-wiesenknopf-ameisenblaeuling",
+    "fundstelle": "PDF-S. 10",
+    "status": "belegt",
+    "anmerkung": "Mehr als 5 Jahre; schleichender Rückgang."
+  },
+  {
+    "id": "zg-ins-wab-erste-mahd-beginn",
+    "groesse": "Wiesenknopf-Ameisenbläulinge: frühester empfohlener Termin der ersten Mahd (20. Mai)",
+    "wert": 140,
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hlnug-2021-artensteckbrief-dunkler-wiesenknopf-ameisenblaeuling",
+    "fundstelle": "PDF-S. 11",
+    "status": "schaetzung",
+    "anmerkung": "Empfehlung; Ende des Fensters 15. Juni (Tag 166), beim Hellen in Lagen unter 300 m besser 5. Juni (Tag 156)."
+  },
+  {
+    "id": "zg-ins-wab-erste-mahd-ende",
+    "groesse": "Wiesenknopf-Ameisenbläulinge: spätester empfohlener Termin der ersten Mahd (15. Juni)",
+    "wert": 166,
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hlnug-2021-artensteckbrief-dunkler-wiesenknopf-ameisenblaeuling",
+    "fundstelle": "PDF-S. 11",
+    "status": "schaetzung"
+  },
+  {
+    "id": "zg-ins-wab-zweite-mahd-ab",
+    "groesse": "Wiesenknopf-Ameisenbläulinge: frühester empfohlener Termin der zweiten Mahd (10. September)",
+    "wert": 253,
+    "einheit": "Tag im Jahr",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hlnug-2021-artensteckbrief-dunkler-wiesenknopf-ameisenblaeuling",
+    "fundstelle": "PDF-S. 11",
+    "status": "schaetzung"
+  },
+  {
+    "id": "zg-ins-dunkler-wab-saumbreite",
+    "groesse": "Dunkler Wiesenknopf-Ameisenbläuling: Breite von der ersten Mahd ausgesparter Säume",
+    "spanne": [
+      3,
+      10
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hlnug-2021-artensteckbrief-dunkler-wiesenknopf-ameisenblaeuling",
+    "fundstelle": "PDF-S. 11",
+    "status": "schaetzung"
+  },
+  {
+    "id": "zg-ins-heller-wab-mahd-sperrzeit-anteil-a",
+    "groesse": "Heller Wiesenknopf-Ameisenbläuling, Zustand A: höchster Flächenanteil mit Mahd zwischen 10. Juni und 1. September",
+    "wert": 10,
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 174",
+    "status": "belegt",
+    "anmerkung": "B 10–20 %, C über 20 %."
+  },
+  {
+    "id": "zg-ins-heller-wab-ausbreitung-max",
+    "groesse": "Heller Wiesenknopf-Ameisenbläuling: größte bekannte Distanz zwischen Habitaten",
+    "wert": 2.45,
+    "einheit": "km",
+    "bezugsjahr": 2021,
+    "geltung": "Mitteleuropa",
+    "quelle": "hlnug-2021-artensteckbrief-heller-wiesenknopf-ameisenblaeuling",
+    "fundstelle": "PDF-S. 7",
+    "status": "belegt",
+    "anmerkung": "Regelmäßig 1–2 km."
+  },
+  {
+    "id": "zg-ins-heller-wab-brache-rueckgang",
+    "groesse": "Heller Wiesenknopf-Ameisenbläuling: Brachedauer, ab der Rückgang einsetzt",
+    "wert": 2,
+    "einheit": "Jahre",
+    "bezugsjahr": 2021,
+    "geltung": "Hessen",
+    "quelle": "hlnug-2021-artensteckbrief-heller-wiesenknopf-ameisenblaeuling",
+    "fundstelle": "PDF-S. 10",
+    "status": "belegt",
+    "anmerkung": "Mehr als 2 Jahre."
+  },
+  {
+    "id": "zg-ins-scheckenfalter-teufelsabbiss-a",
+    "groesse": "Goldener Scheckenfalter (Feuchtstandorte), Zustand A: Dichte des Teufelsabbisses mindestens",
+    "wert": 100,
+    "einheit": "Pflanzen je ha",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 155",
+    "status": "belegt",
+    "anmerkung": "C unter 10."
+  },
+  {
+    "id": "zg-ins-scheckenfalter-offene-magerrasen-a",
+    "groesse": "Goldener Scheckenfalter, Zustand A: Anteil offener Magerrasen mindestens",
+    "wert": 70,
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 155",
+    "status": "belegt",
+    "anmerkung": "C unter 20 %."
+  },
+  {
+    "id": "zg-ins-scheckenfalter-verbuschte-brache-c",
+    "groesse": "Goldener Scheckenfalter: Anteil alter, verbuschter Brache, ab dem der Zustand C gilt",
+    "wert": 30,
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 155",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-ins-scheckenfalter-mahd-jungraupen-a",
+    "groesse": "Goldener Scheckenfalter, Zustand A: höchster Flächenanteil mit Mahd in der Jungraupenphase",
+    "wert": 25,
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 155",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-ins-scheckenfalter-wiederbesiedlung",
+    "groesse": "Goldener Scheckenfalter: Distanz belegter Neubesiedlungen",
+    "spanne": [
+      15,
+      20
+    ],
+    "einheit": "km",
+    "bezugsjahr": 2021,
+    "geltung": "Europa",
+    "quelle": "hlnug-2021-artensteckbrief-skabiosen-scheckenfalter",
+    "fundstelle": "PDF-S. 5",
+    "status": "belegt",
+    "anmerkung": "Nur sekundär belegt (nach Warren 1994); sonst sehr standorttreu."
+  },
+  {
+    "id": "zg-ins-scheckenfalter-brachanteil-max",
+    "groesse": "Goldener Scheckenfalter: jährlich wechselnder Brachanteil auf nährstoffarmen Streuwiesen bis",
+    "wert": 50,
+    "einheit": "%",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "lfu-2010-merkblatt-goldener-scheckenfalter",
+    "fundstelle": "S. 3",
+    "status": "schaetzung",
+    "anmerkung": "Bei mittlerer Wüchsigkeit 20 % der Wirtspflanzen aussparen, bei kleinen Vorkommen mindestens 30 %."
+  },
+  {
+    "id": "zg-ins-oedlandschrecke-vegetationsdeckung-mittel",
+    "groesse": "Rotflügelige Ödlandschrecke: mittlere Vegetationsdeckung der Thüringer Habitate",
+    "wert": 50,
+    "einheit": "%",
+    "bezugsjahr": 1999,
+    "geltung": "Thüringen",
+    "quelle": "koehler-wagner-2000-oedipoda-germanica-thueringen",
+    "fundstelle": "S. 389",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-ins-oedlandschrecke-vegetationsdeckung-bevorzugt",
+    "groesse": "Rotflügelige Ödlandschrecke: bevorzugte Vegetationsdeckung unter",
+    "wert": 20,
+    "einheit": "%",
+    "bezugsjahr": 1993,
+    "geltung": "Baden-Württemberg, ein Vorkommen",
+    "quelle": "zoeller-1995-oedipoda-germanica-mobilitaet",
+    "fundstelle": "S. 21–22, 28",
+    "status": "belegt",
+    "anmerkung": "Ab 40 % Deckung kaum besiedelt."
+  },
+  {
+    "id": "zg-ins-oedlandschrecke-habitatflaeche",
+    "groesse": "Rotflügelige Ödlandschrecke: genutzte Habitatfläche je Vorkommen",
+    "spanne": [
+      1450,
+      50000
+    ],
+    "einheit": "m²",
+    "bezugsjahr": 1999,
+    "geltung": "Thüringen",
+    "quelle": "koehler-wagner-2000-oedipoda-germanica-thueringen",
+    "fundstelle": "Tabellen S. 392–405",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-ins-oedlandschrecke-besiedlung-neuer-stellen",
+    "groesse": "Rotflügelige Ödlandschrecke: Zeit bis zur dauerhaften Besiedlung neu entstandener geeigneter Stellen innerhalb eines besiedelten Gebiets",
+    "spanne": [
+      1,
+      3
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 1999,
+    "geltung": "Thüringen",
+    "quelle": "koehler-wagner-2000-oedipoda-germanica-thueringen",
+    "fundstelle": "S. 397",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-ins-oedlandschrecke-gehoelzsukzession",
+    "groesse": "Rotflügelige Ödlandschrecke: Gehölzsukzession, unter der ein Vorkommen dennoch erlosch",
+    "wert": 0.1,
+    "einheit": "% je Jahr",
+    "bezugsjahr": 1999,
+    "geltung": "Thüringen, ein Vorkommen",
+    "quelle": "koehler-wagner-2000-oedipoda-germanica-thueringen",
+    "fundstelle": "S. 400",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-ins-oedlandschrecke-aktionsdistanz-weibchen",
+    "groesse": "Rotflügelige Ödlandschrecke: Median der Aktionsdistanz der Weibchen",
+    "wert": 17,
+    "einheit": "m",
+    "bezugsjahr": 1993,
+    "geltung": "Thüringen, ein Vorkommen",
+    "quelle": "wagner-1995-oedipoda-germanica-population",
+    "fundstelle": "S. 229",
+    "status": "belegt",
+    "anmerkung": "Größte Distanz 84 m (Weibchen), 182 m (Männchen); in Baden-Württemberg bis 316 bzw. 514 m."
+  },
+  {
+    "id": "zg-ins-oedlandschrecke-population-1993",
+    "groesse": "Rotflügelige Ödlandschrecke: markierte Imagines eines Thüringer Vorkommens in einer Saison",
+    "wert": 1061,
+    "einheit": "Tiere",
+    "bezugsjahr": 1993,
+    "geltung": "Thüringen, ein Vorkommen",
+    "quelle": "wagner-1995-oedipoda-germanica-population",
+    "fundstelle": "S. 227–229",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-ins-warzenbeisser-eientwicklung-max",
+    "groesse": "Warzenbeißer: höchste Dauer der Eientwicklung",
+    "wert": 7,
+    "einheit": "Jahre",
+    "bezugsjahr": 2022,
+    "geltung": "Mitteleuropa",
+    "quelle": "hlnug-2022-artensteckbrief-warzenbeisser",
+    "fundstelle": "PDF-S. 5",
+    "status": "belegt",
+    "anmerkung": "Im Mittelgebirge Schlupf frühestens im zweiten Frühjahr."
+  },
+  {
+    "id": "zg-ins-warzenbeisser-flaechenrichtwert",
+    "groesse": "Warzenbeißer: Richtwert für die Größe des Lebensraums",
+    "wert": 10,
+    "einheit": "ha",
+    "bezugsjahr": 2022,
+    "geltung": "Hessen",
+    "quelle": "hlnug-2022-artensteckbrief-warzenbeisser",
+    "fundstelle": "PDF-S. 9",
+    "status": "schaetzung",
+    "anmerkung": "Nur sekundär belegt."
+  },
+  {
+    "id": "zg-ins-warzenbeisser-ungemaeht-anteil",
+    "groesse": "Warzenbeißer: Anteil ungemähter Streifen oder Inseln bei Mahd",
+    "wert": 20,
+    "einheit": "%",
+    "bezugsjahr": 2022,
+    "geltung": "Hessen",
+    "quelle": "hlnug-2022-artensteckbrief-warzenbeisser",
+    "fundstelle": "PDF-S. 9",
+    "status": "schaetzung"
+  },
+  {
+    "id": "zg-ins-sumpfschrecke-grabenrand-ungemaeht",
+    "groesse": "Sumpfschrecke: Mindestbreite ungemähter Grabenränder",
+    "spanne": [
+      3,
+      5
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2020,
+    "geltung": "Hessen",
+    "quelle": "hlnug-2020-artensteckbrief-sumpfschrecke",
+    "fundstelle": "PDF-S. 7",
+    "status": "schaetzung"
+  },
+  {
+    "id": "zg-ins-sumpfschrecke-aktionsdistanz-max",
+    "groesse": "Sumpfschrecke: größte Aktionsdistanz in einer Saison (Männchen)",
+    "wert": 624,
+    "einheit": "m",
+    "bezugsjahr": 1994,
+    "geltung": "Hessen, ein Gebiet",
+    "quelle": "malkus-1997-sumpfschrecke-mahd",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "Weibchen 201 m."
+  },
+  {
+    "id": "zg-ins-heuschrecken-aushagerung-reaktion",
+    "groesse": "Heuschrecken auf ausgehagertem, extensiv gemähtem Feuchtgrünland: Jahre bis zur deutlichen Verbesserung",
+    "spanne": [
+      5,
+      6
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2007,
+    "geltung": "Bayerisches Alpenvorland",
+    "quelle": "sachteleben-2007-heuschrecken-aushagerung",
+    "fundstelle": "S. 148",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-ins-heidegrashuepfer-dichte-max",
+    "groesse": "Kleiner Heidegrashüpfer: höchste Dichte auf rinderbeweideter Fläche",
+    "wert": 81,
+    "einheit": "Imagines je 20 m²",
+    "bezugsjahr": 2004,
+    "geltung": "Südwestfalen/Nordhessen",
+    "quelle": "behrens-fartmann-2004-stenobothrus-habitat",
+    "fundstelle": "S. 141",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-ins-heidegrashuepfer-anteil-brache",
+    "groesse": "Kleiner Heidegrashüpfer: Anteil der Vorkommen auf Brachen",
+    "wert": 19,
+    "einheit": "%",
+    "bezugsjahr": 2004,
+    "geltung": "Südwestfalen/Nordhessen",
+    "quelle": "behrens-fartmann-2004-stenobothrus-habitat",
+    "fundstelle": "S. 141, Tab. 4",
+    "status": "schaetzung",
+    "anmerkung": "Tabelle im Scan schlecht lesbar; etwa die Hälfte der Vorkommen auf extensiven Weiden."
+  }
+]

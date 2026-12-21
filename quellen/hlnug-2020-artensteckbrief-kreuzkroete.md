@@ -29,3 +29,7 @@ Ruf, Lautstärke und Rufzeit der Kreuzkröte.
 ## Grenzen
 
 Hessen; kein Waldbezug außer Abbauflächen und Fahrspuren.
+
+## Ergänzung 21.12.2026
+
+Für den Eintrag zu Zeigerarten erneut gelesen: Laichschnüre 1–2 m lang am flachen Ufer; Larven schlüpfen nach 3–13 Tagen, erste Jungkröten verlassen das Wasser in der ersten Junihälfte; keine strenge Bindung an das Geburtsgewässer, frische Regenpfützen werden sofort von umherstreifenden Männchen genutzt; Tagesverstecke in selbst gegrabenen Gängen von 15–20 cm Tiefe, unter Steinen, Holz und Brettern; Steinbrüche als wichtigstes Sekundärhabitat, auch Kahlschläge (S. 2–3).

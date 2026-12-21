@@ -26,3 +26,5 @@ Kartierung 1993–1996 auf 435 km² des Thüringer Waldes (500–870 m, zu drei 
 ## Grenzen
 
 Schwerpunkt Offenlandarten; ältere Erhebung.
+
+Ergänzung 21.12.2026 (Zeigerarten Vögel): Weitere Artkapitel gelesen: Wachtelkönig 4 Paare 1996 (S. 106); Kiebitz und Bekassine an Feuchtwiesen mit Viehtritt, Bekassine 10 Paare 1996 (S. 107–108); Eisvogel etwa 1 Paar an rund 50 km Gebirgsfluss, Brut in nur etwa 20 cm hoher Erdauflage (S. 112–113); Feldlerche 485 Paare 1996, bis 34 Sänger auf etwa 15 ha (S. 113–116); Wiesenpieper 320 Paare 1996, ab etwa 600 m auf vernässten Bergwiesen, bis 15 Sänger auf 6,25 ha und 20 Paare auf einem 4,8-ha-Feuchtwiesenstreifen, auch Kahlschläge und junge Fichtenkulturen (S. 116–117); Braunkehlchen 87 Paare 1996 auf feuchten, staudenreichen, nicht als Dauerweide genutzten Bergwiesen (S. 117–118); Neuntöter mindestens 100 Paare 1996, auch auf Kahlschlägen und in Fichtenjungwuchs (S. 126); Raubwürger 1990–1996 kein Brutnachweis (S. 127).

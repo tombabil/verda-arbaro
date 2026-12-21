@@ -28,3 +28,7 @@ Ruf- und Fortpflanzungszeit der Gelbbauchunke, Auslöser der Rufaktivität.
 ## Grenzen
 
 Hessen.
+
+## Ergänzung 21.12.2026
+
+Für den Eintrag zu Zeigerarten erneut gelesen: Laichklumpen mit je etwa 10–20 Eiern; Entwicklung bis zur Metamorphose ein bis über drei Monate; geschlechtsreif meist nach zwei Überwinterungen (S. 2–3). Laichgewässer flach, besonnt, sehr vegetationsarm, zeitweise austrocknend; Aufenthaltsgewässer oft dauerhaft und teils beschattet; an Land bis einige hundert Meter vom Wasser, in Wäldern oder Offenland mit Gehölzinseln; Winterquartiere ab Mitte September; Wildsuhlen, Bachkolke und Baumsturztrichter zählen zu den natürlichen Laichplätzen; in Hessen zuletzt vor allem Abbaustellen, Truppenübungsplätze sowie Gräben und Fahrspuren an Forstwegen und Rückegassen (S. 3). Neubesiedlung in Hessen wegen fehlender Trittsteine kaum möglich (S. 7).

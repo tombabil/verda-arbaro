@@ -31,3 +31,7 @@ Die Zuordnung, welche Änderungsverordnung welche Art eingefügt hat, wurde nur 
 ## Ergänzung Gewässer (21.12.2026)
 
 Im Anhang der konsolidierten Fassung (Stand 07.08.2025, deutscher Text über das EUR-Lex-Werkzeug gelesen) stehen auch die an Bächen verbreiteten Pflanzen *Impatiens glandulifera* (Drüsiges Springkraut), *Heracleum mantegazzianum* (Riesen-Bärenklau, daneben *H. persicum* und *H. sosnowskyi*) sowie *Reynoutria japonica* (Japanischer Staudenknöterich), *R. sachalinensis* und *R. × bohemica*. Mit welcher Änderungsverordnung die Knöteriche aufgenommen wurden, wurde nicht geprüft.
+
+## Ergänzung 21.12.2026 (Flusskrebse)
+
+Im Anhang der konsolidierten Fassung (Stand 07.08.2025, deutscher Text über das EUR-Lex-Werkzeug gelesen) stehen unter den Krebsen *Pacifastacus leniusculus* (Signalkrebs), *Faxonius limosus* (früher *Orconectes limosus*, Kamberkrebs), *F. virilis*, *F. immunis*, *F. rusticus*, *Procambarus clarkii* und *P. virginalis* (Marmorkrebs). Die Namensänderung bei *Faxonius* geht auf die Änderungsverordnung 2019/1262 zurück.

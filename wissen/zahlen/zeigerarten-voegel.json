@@ -1,0 +1,1095 @@
+[
+ {
+  "id": "zg-vog-braunkehlchen-dichte-quellflur-max",
+  "groesse": "Braunkehlchen, Siedlungsdichte auf ungenutzten Quellfluren und Nassbrachen (Optimum)",
+  "wert": 9,
+  "spanne": [
+   8,
+   10
+  ],
+  "einheit": "Brutpaare/10 ha",
+  "bezugsjahr": 1994,
+  "geltung": "Thüringer Wald, 600–700 m",
+  "quelle": "rost-1996-braunkehlchen-thueringer-wald",
+  "fundstelle": "S. 106–107",
+  "status": "belegt",
+  "anmerkung": "Teilflächen 2–12,5 ha; Gesamtfläche 15 km² mit 37–45 Paaren"
+ },
+ {
+  "id": "zg-vog-braunkehlchen-dichte-landschaft",
+  "groesse": "Braunkehlchen, Dichte auf der gesamten Grünlandfläche (15 km²)",
+  "spanne": [
+   2.5,
+   3.0
+  ],
+  "einheit": "Brutpaare/km²",
+  "bezugsjahr": 1994,
+  "geltung": "Thüringer Wald, 600–700 m",
+  "quelle": "rost-1996-braunkehlchen-thueringer-wald",
+  "fundstelle": "S. 105–106",
+  "status": "belegt",
+  "anmerkung": "37–45 Paare auf 15 km², geklumpt"
+ },
+ {
+  "id": "zg-vog-braunkehlchen-revier",
+  "groesse": "Braunkehlchen, Reviergröße",
+  "spanne": [
+   0.5,
+   3
+  ],
+  "einheit": "ha",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Braunkehlchen, Kurzbeschreibung",
+  "status": "belegt",
+  "anmerkung": "bis 6 Paare/10 ha"
+ },
+ {
+  "id": "zg-vog-braunkehlchen-bestand-thueringer-wald-1996",
+  "groesse": "Braunkehlchen, Brutbestand im Untersuchungsgebiet Thüringer Wald (435 km²)",
+  "wert": 87,
+  "einheit": "Brutpaare",
+  "bezugsjahr": 1996,
+  "geltung": "Thüringer Wald (Westliches Schiefergebirge)",
+  "quelle": "mey-1997-thueringer-wald-offenlandvoegel",
+  "fundstelle": "S. 117",
+  "status": "belegt",
+  "anmerkung": "1993–96 etwa 100 Paare"
+ },
+ {
+  "id": "zg-vog-braunkehlchen-beweidung-brutzeit",
+  "groesse": "Braunkehlchen, verbliebene Reviere nach Rinderauftrieb in der Brutzeit",
+  "wert": 0.77,
+  "einheit": "Anteil",
+  "bezugsjahr": 1994,
+  "geltung": "Thüringer Wald, Quellflur 12,5 ha",
+  "quelle": "rost-1996-braunkehlchen-thueringer-wald",
+  "fundstelle": "S. 107–108",
+  "status": "belegt",
+  "anmerkung": "13 Reviere im Mai, 10 Paare Ende Juni; Junge führende Paare nur auf unbeweideten Teilen; Einzelbeobachtung"
+ },
+ {
+  "id": "zg-vog-braunkehlchen-brutplatzschutz-flaeche",
+  "groesse": "Braunkehlchen und Wiesenpieper, ausreichende ungemähte Fläche um ein bekanntes Nest",
+  "wert": 100,
+  "einheit": "m²",
+  "bezugsjahr": 2017,
+  "geltung": "Erzgebirge (Sachsen)",
+  "quelle": "scheinpflug-deumlich-2017-wiesenbrueterprojekt-sachsen",
+  "fundstelle": "S. 24",
+  "status": "belegt",
+  "anmerkung": "Praxiswert eines Artenhilfsprojekts"
+ },
+ {
+  "id": "zg-vog-wiesenbrueter-mahd-frueheste-foerderung",
+  "groesse": "Wiesenbrüter, frühester Mahdtermin in Fördermaßnahmen für Braunkehlchen-Flächen",
+  "wert": 196,
+  "einheit": "Tag im Jahr (15. Juli)",
+  "bezugsjahr": 2017,
+  "geltung": "Sachsen, Mittelgebirge",
+  "quelle": "scheinpflug-deumlich-2017-wiesenbrueterprojekt-sachsen",
+  "fundstelle": "S. 24, 26",
+  "status": "belegt",
+  "anmerkung": "Juni-Termine fallen in den Kammlagen in die Ankunftszeit"
+ },
+ {
+  "id": "zg-vog-wiesenpieper-dichte-quellflur",
+  "groesse": "Wiesenpieper, Dichte auf kurzrasiger Weide in Quellflur",
+  "wert": 24,
+  "einheit": "singende Männchen/10 ha",
+  "bezugsjahr": 1996,
+  "geltung": "Thüringer Wald",
+  "quelle": "mey-1997-thueringer-wald-offenlandvoegel",
+  "fundstelle": "S. 116",
+  "status": "belegt",
+  "anmerkung": "mindestens 15 Sänger auf 6,25 ha; Maximalwert"
+ },
+ {
+  "id": "zg-vog-wiesenpieper-revier",
+  "groesse": "Wiesenpieper, Reviergröße",
+  "spanne": [
+   0.2,
+   2
+  ],
+  "einheit": "ha",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Wiesenpieper, Kurzbeschreibung",
+  "status": "belegt",
+  "anmerkung": "max. 7 ha; bis 10 Paare/10 ha"
+ },
+ {
+  "id": "zg-vog-wiesenpieper-hoehe-min-thueringer-wald",
+  "groesse": "Wiesenpieper, Untergrenze der regelmäßigen Besiedlung von Bergwiesen",
+  "wert": 600,
+  "einheit": "m ü. NN",
+  "bezugsjahr": 1996,
+  "geltung": "Thüringer Wald",
+  "quelle": "mey-1997-thueringer-wald-offenlandvoegel",
+  "fundstelle": "S. 116",
+  "status": "belegt",
+  "anmerkung": "darüber Bergwiesen mit Vernässungsflächen bevorzugt; auch Kahlschläge"
+ },
+ {
+  "id": "zg-vog-wiesenpieper-bestand-thueringer-wald-1996",
+  "groesse": "Wiesenpieper, Brutbestand im Untersuchungsgebiet Thüringer Wald (435 km²)",
+  "wert": 320,
+  "einheit": "Brutpaare",
+  "bezugsjahr": 1996,
+  "geltung": "Thüringer Wald",
+  "quelle": "mey-1997-thueringer-wald-offenlandvoegel",
+  "fundstelle": "S. 116",
+  "status": "belegt",
+  "anmerkung": "Gesamt sicher über 400 Paare"
+ },
+ {
+  "id": "zg-vog-wiesenpieper-erste-mahd-ueber-600m",
+  "groesse": "Wiesenpieper, Richtwert erste Mahd über 600 m ü. NN (ab 2. Julidekade)",
+  "wert": 192,
+  "einheit": "Tag im Jahr (11. Juli)",
+  "bezugsjahr": 2025,
+  "geltung": "Hessen/NRW, Mittelgebirge",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Wiesenpieper, Maßnahmen",
+  "status": "belegt",
+  "anmerkung": "400–600 m ab 1. Julidekade, 200–400 m ab 3. Junidekade; nach Wichmann u. a. 2015 (sekundär)"
+ },
+ {
+  "id": "zg-vog-wiesenpieper-wirksamkeit-neuanlage",
+  "groesse": "Wiesenpieper, Zeit bis zur Wirksamkeit bei Neuanlage oder Wiedervernässung",
+  "spanne": [
+   2,
+   5
+  ],
+  "einheit": "Jahre",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Wiesenpieper, Maßnahmen",
+  "status": "schaetzung",
+  "anmerkung": "Optimierung bestehender Habitate bis 2 Jahre"
+ },
+ {
+  "id": "zg-vog-wiesenpieper-kahlschlag-fichtenhoehe-max",
+  "groesse": "Wiesenpieper, maximale Höhe junger Fichten auf noch besiedelten Kahlschlägen",
+  "wert": 3,
+  "einheit": "m",
+  "bezugsjahr": 2025,
+  "geltung": "Mittelgebirge",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Wiesenpieper, Maßnahmen",
+  "status": "belegt",
+  "anmerkung": "aus dort zitierter Literatur (sekundär); Mey 1997 bestätigt Brut in etwa 10-jährigen Fichtenkulturen"
+ },
+ {
+  "id": "zg-vog-wachtelkoenig-vegetationshoehe-ankunft",
+  "groesse": "Wachtelkönig, Mindesthöhe der Vegetation bei Ankunft",
+  "wert": 20,
+  "einheit": "cm",
+  "bezugsjahr": 2006,
+  "geltung": "Europa",
+  "quelle": "koffijberg-schaeffer-2006-aktionsplan-wachtelkoenig",
+  "fundstelle": "S. 11",
+  "status": "belegt",
+  "anmerkung": "dicht deckend, aber durchlaufbar"
+ },
+ {
+  "id": "zg-vog-wachtelkoenig-mahd-nach",
+  "groesse": "Wachtelkönig, Mahd von Rufer-Flächen erst nach",
+  "wert": 227,
+  "einheit": "Tag im Jahr (15./16. August)",
+  "bezugsjahr": 2017,
+  "geltung": "Sachsen, Nordrhein-Westfalen",
+  "quelle": "scheinpflug-deumlich-2017-wiesenbrueterprojekt-sachsen",
+  "fundstelle": "S. 25",
+  "status": "belegt",
+  "anmerkung": "NRW: ab 16. August [lanuk Maßnahmen]; zusätzlich 10-m-Schutzstreifen bis Anfang September"
+ },
+ {
+  "id": "zg-vog-wachtelkoenig-mahd-empfehlung-gebirge",
+  "groesse": "Wachtelkönig, empfohlener frühester Mahdtermin in Gebirgslagen (1. September)",
+  "wert": 244,
+  "einheit": "Tag im Jahr",
+  "bezugsjahr": 2006,
+  "geltung": "Europa, Gebirgslagen",
+  "quelle": "koffijberg-schaeffer-2006-aktionsplan-wachtelkoenig",
+  "fundstelle": "S. 32–33, Fußnote 2",
+  "status": "belegt",
+  "anmerkung": "allgemein 1. August, bei früher Brut 15. Juli"
+ },
+ {
+  "id": "zg-vog-wachtelkoenig-schutzstreifen-breite",
+  "groesse": "Wachtelkönig, Breite des ungemähten Schutzstreifens",
+  "wert": 10,
+  "einheit": "m",
+  "bezugsjahr": 2017,
+  "geltung": "Sachsen",
+  "quelle": "scheinpflug-deumlich-2017-wiesenbrueterprojekt-sachsen",
+  "fundstelle": "S. 25",
+  "status": "belegt",
+  "anmerkung": "bis Anfang September stehen lassen"
+ },
+ {
+  "id": "zg-vog-wachtelkoenig-kueken-flugunfaehig",
+  "groesse": "Wachtelkönig, Dauer der Flugunfähigkeit der Küken",
+  "wert": 35,
+  "einheit": "Tage",
+  "bezugsjahr": 2006,
+  "geltung": "Europa",
+  "quelle": "koffijberg-schaeffer-2006-aktionsplan-wachtelkoenig",
+  "fundstelle": "S. 10",
+  "status": "belegt",
+  "anmerkung": "Brutdauer 18 Tage, Gelege etwa 10 Eier"
+ },
+ {
+  "id": "zg-vog-wachtelkoenig-kuekenverlust-mahd",
+  "groesse": "Wachtelkönig, Verlust der bei der Mahd anwesenden Küken",
+  "spanne": [
+   55,
+   86
+  ],
+  "einheit": "%",
+  "bezugsjahr": 2006,
+  "geltung": "Schottland, Irland, Frankreich",
+  "quelle": "koffijberg-schaeffer-2006-aktionsplan-wachtelkoenig",
+  "fundstelle": "S. 20",
+  "status": "belegt",
+  "anmerkung": ""
+ },
+ {
+  "id": "zg-vog-wachtelkoenig-ueberleben-adult",
+  "groesse": "Wachtelkönig, jährliche Überlebensrate Altvögel",
+  "spanne": [
+   20,
+   30
+  ],
+  "einheit": "%",
+  "bezugsjahr": 2006,
+  "geltung": "Großbritannien",
+  "quelle": "koffijberg-schaeffer-2006-aktionsplan-wachtelkoenig",
+  "fundstelle": "S. 10",
+  "status": "belegt",
+  "anmerkung": "erstes Jahr etwa 24 %"
+ },
+ {
+  "id": "zg-vog-wachtelkoenig-raumbedarf-rufer",
+  "groesse": "Wachtelkönig, Raumbedarf je einzelnem Rufer zur Brutzeit",
+  "wert": 10,
+  "einheit": "ha",
+  "bezugsjahr": 2025,
+  "geltung": "Deutschland",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Wachtelkönig, Maßnahmen",
+  "status": "belegt",
+  "anmerkung": "über 10 ha; Rufergruppen über 200 ha; nach Flade 1994 (sekundär)"
+ },
+ {
+  "id": "zg-vog-wachtelkoenig-dichte-max",
+  "groesse": "Wachtelkönig, maximale Siedlungsdichte",
+  "wert": 1,
+  "einheit": "Brutpaare/10 ha",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Wachtelkönig, Kurzbeschreibung",
+  "status": "belegt",
+  "anmerkung": ""
+ },
+ {
+  "id": "zg-vog-wachtelkoenig-wirksamkeit",
+  "groesse": "Wachtelkönig, Zeit bis zur Wirksamkeit von Extensivierung",
+  "spanne": [
+   1,
+   2
+  ],
+  "einheit": "Jahre",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Wachtelkönig, Maßnahmen",
+  "status": "schaetzung",
+  "anmerkung": "rasche Besiedlung neuer Habitate"
+ },
+ {
+  "id": "zg-vog-wachtelkoenig-laerm-kritisch",
+  "groesse": "Wachtelkönig, kritischer Schallpegel nachts",
+  "wert": 47,
+  "einheit": "dB(A)",
+  "bezugsjahr": 2010,
+  "geltung": "Deutschland",
+  "quelle": "garniel-mierwald-2010-arbeitshilfe-voegel-strassenverkehr",
+  "fundstelle": "Tab. 3, S. 12",
+  "status": "belegt",
+  "anmerkung": "Straßenlärm"
+ },
+ {
+  "id": "zg-vog-neuntoeter-revier",
+  "groesse": "Neuntöter, Reviergröße",
+  "spanne": [
+   1,
+   6
+  ],
+  "einheit": "ha",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Neuntöter, Kurzbeschreibung",
+  "status": "belegt",
+  "anmerkung": "bis 2 Paare/10 ha"
+ },
+ {
+  "id": "zg-vog-neuntoeter-dornstraeucher-je-revier",
+  "groesse": "Neuntöter, Mindestzahl dichter Dornsträucher je Revier",
+  "wert": 10,
+  "einheit": "Sträucher",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Neuntöter, Maßnahmen",
+  "status": "schaetzung",
+  "anmerkung": "Mindesthöhe 1,5 m; Orientierungswert der Planungshilfe"
+ },
+ {
+  "id": "zg-vog-neuntoeter-gebueschanteil",
+  "groesse": "Neuntöter, günstiger Anteil Einzelgebüsche an der Fläche",
+  "spanne": [
+   10,
+   15
+  ],
+  "einheit": "%",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Neuntöter, Maßnahmen",
+  "status": "belegt",
+  "anmerkung": "aus dort zitierter Literatur (sekundär)"
+ },
+ {
+  "id": "zg-vog-neuntoeter-abstand-waldrand-min",
+  "groesse": "Neuntöter, Mindestabstand von Maßnahmen zum Waldrand",
+  "wert": 25,
+  "einheit": "m",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Neuntöter, Maßnahmen",
+  "status": "belegt",
+  "anmerkung": "nach Titeux u. a. 2007 (sekundär)"
+ },
+ {
+  "id": "zg-vog-neuntoeter-wirksamkeit-pflanzung-klein",
+  "groesse": "Neuntöter, Zeit bis zur Wirksamkeit von Pflanzungen mit kleinen Pflanzen",
+  "spanne": [
+   5,
+   10
+  ],
+  "einheit": "Jahre",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Neuntöter, Maßnahmen",
+  "status": "belegt",
+  "anmerkung": "große Pflanzen (ab 1,5 m) innerhalb von 2 Jahren"
+ },
+ {
+  "id": "zg-vog-neuntoeter-bestand-thueringer-wald-1996",
+  "groesse": "Neuntöter, Brutbestand im Untersuchungsgebiet Thüringer Wald (435 km²)",
+  "wert": 100,
+  "einheit": "Brutpaare",
+  "bezugsjahr": 1996,
+  "geltung": "Thüringer Wald",
+  "quelle": "mey-1997-thueringer-wald-offenlandvoegel",
+  "fundstelle": "S. 126",
+  "status": "belegt",
+  "anmerkung": "mindestens; auch Kahlschläge und Fichtenjungwuchs"
+ },
+ {
+  "id": "zg-vog-feldlerche-revier",
+  "groesse": "Feldlerche, Reviergröße",
+  "spanne": [
+   0.25,
+   5
+  ],
+  "einheit": "ha",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Feldlerche, Kurzbeschreibung",
+  "status": "belegt",
+  "anmerkung": "bis 5 Paare/10 ha"
+ },
+ {
+  "id": "zg-vog-feldlerche-dichte-max-thueringer-wald",
+  "groesse": "Feldlerche, höchste Dichte auf Plateauflur",
+  "wert": 23,
+  "einheit": "singende Männchen/10 ha",
+  "bezugsjahr": 1996,
+  "geltung": "Thüringer Wald",
+  "quelle": "mey-1997-thueringer-wald-offenlandvoegel",
+  "fundstelle": "S. 115–116",
+  "status": "belegt",
+  "anmerkung": "34 Sänger auf etwa 300 × 500 m"
+ },
+ {
+  "id": "zg-vog-feldlerche-kahlschlag-dauer",
+  "groesse": "Feldlerche, Dauer der Besiedlung großer Kahlschläge bis zur Aufgabe durch aufwachsende Fichtenkulturen",
+  "wert": 10,
+  "einheit": "Jahre",
+  "bezugsjahr": 1960,
+  "geltung": "Thüringer Wald, Hochlagen",
+  "quelle": "mey-1997-thueringer-wald-offenlandvoegel",
+  "fundstelle": "S. 115",
+  "status": "belegt",
+  "anmerkung": "1951–1960; nach Seibt 1969 (sekundär)"
+ },
+ {
+  "id": "zg-vog-feldlerche-abstand-kulisse",
+  "groesse": "Feldlerche, Abstand zu Vertikalstrukturen (Hecke bis 5 m bzw. Wald über 15 m)",
+  "spanne": [
+   25,
+   150
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Feldlerche, Maßnahmen",
+  "status": "belegt",
+  "anmerkung": "25 m Hecke, 100 m Waldrand bis 15 m, 150 m Waldrand über 15 m"
+ },
+ {
+  "id": "zg-vog-feldlerche-ausbreitung-max",
+  "groesse": "Feldlerche, maximale Entfernung einer Maßnahme zum nächsten Vorkommen",
+  "wert": 2,
+  "einheit": "km",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Feldlerche, Maßnahmen",
+  "status": "schaetzung",
+  "anmerkung": "Faustwert wegen Ortstreue"
+ },
+ {
+  "id": "zg-vog-feldlerche-flaeche-je-revier",
+  "groesse": "Feldlerche, Maßnahmenfläche je Revier (Brache oder Blühfläche)",
+  "wert": 0.5,
+  "einheit": "ha",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Feldlerche, Maßnahmen",
+  "status": "schaetzung",
+  "anmerkung": "Saatreihe 1 ha"
+ },
+ {
+  "id": "zg-vog-feldlerche-bestand-thueringer-wald-1996",
+  "groesse": "Feldlerche, Brutbestand im Untersuchungsgebiet Thüringer Wald (435 km²)",
+  "wert": 485,
+  "einheit": "Brutpaare",
+  "bezugsjahr": 1996,
+  "geltung": "Thüringer Wald",
+  "quelle": "mey-1997-thueringer-wald-offenlandvoegel",
+  "fundstelle": "S. 113",
+  "status": "belegt",
+  "anmerkung": "1993–96 etwa 550–650"
+ },
+ {
+  "id": "zg-vog-rebhuhn-dichte-thueringen-2019",
+  "groesse": "Rebhuhn, Brutpaardichte im Offenland",
+  "wert": 0.22,
+  "einheit": "Brutpaare/100 ha",
+  "bezugsjahr": 2019,
+  "geltung": "Thüringen",
+  "quelle": "tlt-2022-drs-7-6034-feldhase-waschbaer",
+  "fundstelle": "S. 2",
+  "status": "belegt",
+  "anmerkung": "WILD-Monitoring; 2017: 0,23; Bund 0,27"
+ },
+ {
+  "id": "zg-vog-rebhuhn-dichte-nrw",
+  "groesse": "Rebhuhn, Siedlungsdichte",
+  "spanne": [
+   0.5,
+   1.2
+  ],
+  "einheit": "Brutpaare/10 ha",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Rebhuhn, Kurzbeschreibung",
+  "status": "belegt",
+  "anmerkung": ""
+ },
+ {
+  "id": "zg-vog-rebhuhn-ausbreitung-max",
+  "groesse": "Rebhuhn, maximale Entfernung neuer Habitate zu besetzten Vorkommen",
+  "wert": 500,
+  "einheit": "m",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Rebhuhn, Maßnahmen",
+  "status": "belegt",
+  "anmerkung": "nach Wübbenhorst 2002 (sekundär)"
+ },
+ {
+  "id": "zg-vog-rebhuhn-abstand-waldrand",
+  "groesse": "Rebhuhn, Mindestabstand von Bruthabitaten zu Waldrändern",
+  "wert": 120,
+  "einheit": "m",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Rebhuhn, Maßnahmen",
+  "status": "schaetzung",
+  "anmerkung": "Expertenworkshop 2011"
+ },
+ {
+  "id": "zg-vog-rebhuhn-bluehstreifen-breite",
+  "groesse": "Rebhuhn, Mindestbreite von Blühstreifen",
+  "wert": 20,
+  "einheit": "m",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Rebhuhn, Maßnahmen",
+  "status": "belegt",
+  "anmerkung": "Schutz vor Prädation"
+ },
+ {
+  "id": "zg-vog-rebhuhn-flaeche-je-paar",
+  "groesse": "Rebhuhn, Maßnahmenfläche je Paar",
+  "wert": 1,
+  "einheit": "ha",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Rebhuhn, Maßnahmen",
+  "status": "schaetzung",
+  "anmerkung": "im 3–5-ha-Umfeld"
+ },
+ {
+  "id": "zg-vog-rebhuhn-wirksamkeit",
+  "groesse": "Rebhuhn, Zeit bis zur Wirksamkeit von Brachen",
+  "wert": 2,
+  "einheit": "Jahre",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Rebhuhn, Maßnahmen",
+  "status": "belegt",
+  "anmerkung": "sobald zweijährige Brache entstanden ist"
+ },
+ {
+  "id": "zg-vog-raubwuerger-revier",
+  "groesse": "Raubwürger, Reviergröße",
+  "spanne": [
+   20,
+   60
+  ],
+  "einheit": "ha",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Raubwürger, Kurzbeschreibung",
+  "status": "belegt",
+  "anmerkung": "max. 100 ha; bis 4 Paare/10 km²"
+ },
+ {
+  "id": "zg-vog-eisvogel-revier-bach",
+  "groesse": "Eisvogel, Reviergröße an kleinen Fließgewässern",
+  "spanne": [
+   1,
+   2.5
+  ],
+  "einheit": "km Gewässerlänge",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Eisvogel, Kurzbeschreibung",
+  "status": "belegt",
+  "anmerkung": "größere Flüsse 4–7 km"
+ },
+ {
+  "id": "zg-vog-eisvogel-brutwand-hoehe",
+  "groesse": "Eisvogel, Höhe einer Brutwand über Mittelhochwasser",
+  "spanne": [
+   1.5,
+   2
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Eisvogel, Maßnahmen",
+  "status": "belegt",
+  "anmerkung": "(1,5–)2 m; Breite 2–5 m, Tiefe über 2 m; nach Wechsler 2007 (sekundär); Ausnahme: Brut in 20 cm Erdauflage (Mey 1997, S. 113)"
+ },
+ {
+  "id": "zg-vog-eisvogel-brutwand-flaeche-min",
+  "groesse": "Eisvogel, Mindestgröße einer künstlichen Brutwand",
+  "wert": 1.4,
+  "einheit": "m × m",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Eisvogel, Maßnahmen",
+  "status": "belegt",
+  "anmerkung": "1,40 × 1,40 m; kahl, senkrecht"
+ },
+ {
+  "id": "zg-vog-eisvogel-gewaesser-je-revier",
+  "groesse": "Eisvogel, Gewässerlänge für eine Habitatverbesserung je Revier",
+  "wert": 500,
+  "einheit": "m",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Eisvogel, Maßnahmen",
+  "status": "schaetzung",
+  "anmerkung": "Faustwert nach Winter u. a. 2016"
+ },
+ {
+  "id": "zg-vog-eisvogel-bestand-schwarza",
+  "groesse": "Eisvogel, Brutpaare an einem rund 50 km langen Gebirgsfluss",
+  "wert": 1,
+  "einheit": "Brutpaare",
+  "bezugsjahr": 1996,
+  "geltung": "Thüringer Wald",
+  "quelle": "mey-1997-thueringer-wald-offenlandvoegel",
+  "fundstelle": "S. 112–113",
+  "status": "belegt",
+  "anmerkung": "insgesamt vielleicht 3–4 Paare"
+ },
+ {
+  "id": "zg-vog-wasseramsel-dichte-nistkasten",
+  "groesse": "Wasseramsel, Siedlungsdichte mit Nistkästen unter allen Brücken",
+  "wert": 0.55,
+  "einheit": "Brutpaare/km",
+  "bezugsjahr": 2000,
+  "geltung": "Hessen, Mittelgebirgsbäche 210–550 m",
+  "quelle": "schneider-2001-wasseramsel-edertal",
+  "fundstelle": "S. 31",
+  "status": "belegt",
+  "anmerkung": "48,2 Paare auf 87 km; Einzelbäche 0,39–0,91"
+ },
+ {
+  "id": "zg-vog-wasseramsel-dichte-hessen",
+  "groesse": "Wasseramsel, mittlere Siedlungsdichte hessischer Gewässersysteme",
+  "spanne": [
+   0.26,
+   0.34
+  ],
+  "einheit": "Brutpaare/km",
+  "bezugsjahr": 1993,
+  "geltung": "Hessen",
+  "quelle": "schneider-2001-wasseramsel-edertal",
+  "fundstelle": "S. 31",
+  "status": "belegt",
+  "anmerkung": "nach Jost in HGON 1993 (sekundär)"
+ },
+ {
+  "id": "zg-vog-wasseramsel-bruecke-mindestmasse",
+  "groesse": "Wasseramsel, Mindestmaße einer Brücke für Nistkästen (Gewässerbreite und Höhe über Normalwasser)",
+  "wert": 1,
+  "einheit": "m",
+  "bezugsjahr": 2001,
+  "geltung": "Hessen",
+  "quelle": "schneider-2001-wasseramsel-edertal",
+  "fundstelle": "S. 27",
+  "status": "belegt",
+  "anmerkung": "je mindestens 1 m"
+ },
+ {
+  "id": "zg-vog-wasseramsel-nische-hoehe",
+  "groesse": "Wasseramsel, Höhe eingebauter Nistnischen über Mittelwasser",
+  "wert": 1.5,
+  "einheit": "m",
+  "bezugsjahr": 2016,
+  "geltung": "Hessen",
+  "quelle": "hlnug-2016-massnahmenblatt-wasseramsel",
+  "fundstelle": "S. 3–4",
+  "status": "belegt",
+  "anmerkung": ""
+ },
+ {
+  "id": "zg-vog-wasseramsel-flachwasser-je-paar",
+  "groesse": "Wasseramsel, Flachwasserfläche je Paar",
+  "wert": 0.4,
+  "einheit": "ha",
+  "bezugsjahr": 2016,
+  "geltung": "Mitteleuropa",
+  "quelle": "hlnug-2016-massnahmenblatt-wasseramsel",
+  "fundstelle": "S. 2",
+  "status": "belegt",
+  "anmerkung": "nach Glutz von Blotzheim 1985 (sekundär)"
+ },
+ {
+  "id": "zg-vog-wasseramsel-bruterfolg",
+  "groesse": "Wasseramsel, Anteil erfolgreicher Erstbruten in Nistkästen",
+  "wert": 89.3,
+  "einheit": "%",
+  "bezugsjahr": 2000,
+  "geltung": "Hessen",
+  "quelle": "schneider-2001-wasseramsel-edertal",
+  "fundstelle": "S. 32",
+  "status": "belegt",
+  "anmerkung": "Spanne 77,5–94,9 %"
+ },
+ {
+  "id": "zg-vog-wasseramsel-nistkastenanteil",
+  "groesse": "Wasseramsel, Anteil der Population in Nistkästen",
+  "wert": 90,
+  "einheit": "%",
+  "bezugsjahr": 2016,
+  "geltung": "Hessen, Main-Kinzig-Kreis",
+  "quelle": "hlnug-2016-massnahmenblatt-wasseramsel",
+  "fundstelle": "S. 2",
+  "status": "belegt",
+  "anmerkung": "über 90 %"
+ },
+ {
+  "id": "zg-vog-gebirgsstelze-dichte-mittelgebirge",
+  "groesse": "Gebirgsstelze, Siedlungsdichte in deutschen Mittelgebirgen",
+  "spanne": [
+   7,
+   10
+  ],
+  "einheit": "Brutpaare/10 km",
+  "bezugsjahr": 1985,
+  "geltung": "Deutschland, Mittelgebirge",
+  "quelle": "sackl-dick-1988-gebirgsstelze-kamp",
+  "fundstelle": "S. 107",
+  "status": "belegt",
+  "anmerkung": "nach Glutz von Blotzheim & Bauer 1985 (sekundär); Kamp 1,37/km"
+ },
+ {
+  "id": "zg-vog-gebirgsstelze-dichte-kamp",
+  "groesse": "Gebirgsstelze, Siedlungsdichte an einem Mittelgebirgsfluss",
+  "wert": 1.37,
+  "einheit": "Brutpaare/km",
+  "bezugsjahr": 1984,
+  "geltung": "Niederösterreich, 202–585 m",
+  "quelle": "sackl-dick-1988-gebirgsstelze-kamp",
+  "fundstelle": "S. 107",
+  "status": "belegt",
+  "anmerkung": "Abschnitte 0,76–2,14"
+ },
+ {
+  "id": "zg-vog-zwergtaucher-dichte",
+  "groesse": "Zwergtaucher, Brutpaare auf kleiner Wasserfläche",
+  "wert": 4,
+  "einheit": "Brutpaare je 0,4 ha",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Zwergtaucher, Kurzbeschreibung",
+  "status": "belegt",
+  "anmerkung": "bis zu 4"
+ },
+ {
+  "id": "zg-vog-zwergtaucher-flachwasser",
+  "groesse": "Zwergtaucher, Tiefe der Flachwasserzone",
+  "spanne": [
+   0.3,
+   1
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Zwergtaucher, Maßnahmen",
+  "status": "belegt",
+  "anmerkung": "bis 2 m"
+ },
+ {
+  "id": "zg-vog-zwergtaucher-wirksamkeit",
+  "groesse": "Zwergtaucher, Zeit bis zur Besiedlung neuer Gewässer",
+  "spanne": [
+   1,
+   5
+  ],
+  "einheit": "Jahre",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Zwergtaucher, Maßnahmen",
+  "status": "belegt",
+  "anmerkung": "Ansiedlung ab 1 Jahr; dichte Ufervegetation nach etwa 5 Jahren"
+ },
+ {
+  "id": "zg-vog-uhu-bestand-thueringen-2005",
+  "groesse": "Uhu, Paare in Thüringen",
+  "wert": 80,
+  "einheit": "Paare",
+  "bezugsjahr": 2005,
+  "geltung": "Thüringen",
+  "quelle": "ege-2006-uhu-vogelschutzgebiete",
+  "fundstelle": "Tab. 1, S. 37",
+  "status": "belegt",
+  "anmerkung": "Verbandsangabe nach Lanz & Mammen 2005"
+ },
+ {
+  "id": "zg-vog-uhu-jagdgebiet",
+  "groesse": "Uhu, Größe des Jagdgebiets",
+  "wert": 40,
+  "einheit": "km²",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Uhu, Kurzbeschreibung",
+  "status": "belegt",
+  "anmerkung": "bis zu; bis 5 km vom Brutplatz"
+ },
+ {
+  "id": "zg-vog-uhu-effektdistanz",
+  "groesse": "Uhu, Effektdistanz zu Straßen",
+  "wert": 500,
+  "einheit": "m",
+  "bezugsjahr": 2010,
+  "geltung": "Deutschland",
+  "quelle": "garniel-mierwald-2010-arbeitshilfe-voegel-strassenverkehr",
+  "fundstelle": "Tab. 5, S. 15",
+  "status": "belegt",
+  "anmerkung": ""
+ },
+ {
+  "id": "zg-vog-uhu-tageseinstand-abstand",
+  "groesse": "Uhu, Entfernung der Tageseinstände zum Brutplatz",
+  "wert": 500,
+  "einheit": "m",
+  "bezugsjahr": 2025,
+  "geltung": "Nordrhein-Westfalen",
+  "quelle": "lanuk-2025-planungsrelevante-arten-voegel-nrw",
+  "fundstelle": "Uhu, Maßnahmen",
+  "status": "belegt",
+  "anmerkung": "bis zu; nach Bergerhausen u. a. 1989 (sekundär)"
+ },
+ {
+  "id": "zg-vog-wanderfalke-fluchtdistanz",
+  "groesse": "Wanderfalke, Fluchtdistanz",
+  "wert": 200,
+  "einheit": "m",
+  "bezugsjahr": 2010,
+  "geltung": "Deutschland",
+  "quelle": "garniel-mierwald-2010-arbeitshilfe-voegel-strassenverkehr",
+  "fundstelle": "Tab. 19, S. 30",
+  "status": "belegt",
+  "anmerkung": ""
+ },
+ {
+  "id": "zg-vog-wanderfalke-bestand-de",
+  "groesse": "Wanderfalke, Bestand Deutschland 2011–2016",
+  "wert": 1400,
+  "einheit": "Paare",
+  "bezugsjahr": 2016,
+  "geltung": "Deutschland",
+  "quelle": "bmu-2020-bestand-brutvoegel",
+  "fundstelle": "S. 33",
+  "status": "belegt",
+  "anmerkung": "Trend 36/24/12 Jahre: Zunahme"
+ },
+ {
+  "id": "zg-vog-uhu-bestand-de",
+  "groesse": "Uhu, Bestand Deutschland 2011–2016",
+  "spanne": [
+   2900,
+   3300
+  ],
+  "einheit": "Paare",
+  "bezugsjahr": 2016,
+  "geltung": "Deutschland",
+  "quelle": "bmu-2020-bestand-brutvoegel",
+  "fundstelle": "S. 32",
+  "status": "belegt",
+  "anmerkung": "Trend 36/24/12 Jahre: Zunahme"
+ },
+ {
+  "id": "zg-vog-effektdistanz-wiesenbrueter-200",
+  "groesse": "Effektdistanz zu Straßen: Braunkehlchen, Wiesenpieper, Neuntöter, Eisvogel, Gebirgsstelze",
+  "wert": 200,
+  "einheit": "m",
+  "bezugsjahr": 2010,
+  "geltung": "Deutschland",
+  "quelle": "garniel-mierwald-2010-arbeitshilfe-voegel-strassenverkehr",
+  "fundstelle": "Tab. 16, S. 25",
+  "status": "belegt",
+  "anmerkung": "Raubwürger, Grauammer, Heidelerche 300 m; Feldlerche 500 m; Rohrammer 100 m"
+ },
+ {
+  "id": "zg-vog-effektdistanz-gewaesser-100",
+  "groesse": "Effektdistanz zu Straßen: Wasseramsel, Zwergtaucher",
+  "wert": 100,
+  "einheit": "m",
+  "bezugsjahr": 2010,
+  "geltung": "Deutschland",
+  "quelle": "garniel-mierwald-2010-arbeitshilfe-voegel-strassenverkehr",
+  "fundstelle": "Tab. 19, S. 30",
+  "status": "belegt",
+  "anmerkung": ""
+ },
+ {
+  "id": "zg-vog-effektdistanz-rebhuhn",
+  "groesse": "Rebhuhn, Effektdistanz zu Straßen",
+  "wert": 300,
+  "einheit": "m",
+  "bezugsjahr": 2010,
+  "geltung": "Deutschland",
+  "quelle": "garniel-mierwald-2010-arbeitshilfe-voegel-strassenverkehr",
+  "fundstelle": "Tab. 9, S. 19",
+  "status": "belegt",
+  "anmerkung": "Bekassine 500 m, Kiebitz 200 m"
+ },
+ {
+  "id": "zg-vog-braunkehlchen-bestand-de",
+  "groesse": "Braunkehlchen, Bestand Deutschland 2011–2016",
+  "spanne": [
+   19500,
+   35000
+  ],
+  "einheit": "Reviere",
+  "bezugsjahr": 2016,
+  "geltung": "Deutschland",
+  "quelle": "bmu-2020-bestand-brutvoegel",
+  "fundstelle": "S. 35",
+  "status": "belegt",
+  "anmerkung": ""
+ },
+ {
+  "id": "zg-vog-wiesenpieper-bestand-de",
+  "groesse": "Wiesenpieper, Bestand Deutschland 2011–2016",
+  "spanne": [
+   36000,
+   57000
+  ],
+  "einheit": "Reviere",
+  "bezugsjahr": 2016,
+  "geltung": "Deutschland",
+  "quelle": "bmu-2020-bestand-brutvoegel",
+  "fundstelle": "S. 36",
+  "status": "belegt",
+  "anmerkung": ""
+ },
+ {
+  "id": "zg-vog-wachtelkoenig-bestand-de",
+  "groesse": "Wachtelkönig, Bestand Deutschland 2011–2016",
+  "spanne": [
+   1300,
+   2000
+  ],
+  "einheit": "Reviere",
+  "bezugsjahr": 2016,
+  "geltung": "Deutschland",
+  "quelle": "bmu-2020-bestand-brutvoegel",
+  "fundstelle": "S. 29",
+  "status": "belegt",
+  "anmerkung": ""
+ },
+ {
+  "id": "zg-vog-neuntoeter-bestand-de",
+  "groesse": "Neuntöter, Bestand Deutschland 2011–2016",
+  "spanne": [
+   84000,
+   150000
+  ],
+  "einheit": "Reviere",
+  "bezugsjahr": 2016,
+  "geltung": "Deutschland",
+  "quelle": "bmu-2020-bestand-brutvoegel",
+  "fundstelle": "S. 33",
+  "status": "belegt",
+  "anmerkung": ""
+ },
+ {
+  "id": "zg-vog-rebhuhn-bestand-de",
+  "groesse": "Rebhuhn, Bestand Deutschland 2011–2016",
+  "spanne": [
+   21000,
+   37000
+  ],
+  "einheit": "Reviere",
+  "bezugsjahr": 2016,
+  "geltung": "Deutschland",
+  "quelle": "bmu-2020-bestand-brutvoegel",
+  "fundstelle": "S. 28",
+  "status": "belegt",
+  "anmerkung": ""
+ },
+ {
+  "id": "zg-vog-eisvogel-bestand-de",
+  "groesse": "Eisvogel, Bestand Deutschland 2011–2016",
+  "spanne": [
+   9500,
+   15000
+  ],
+  "einheit": "Reviere",
+  "bezugsjahr": 2016,
+  "geltung": "Deutschland",
+  "quelle": "bmu-2020-bestand-brutvoegel",
+  "fundstelle": "S. 32",
+  "status": "belegt",
+  "anmerkung": ""
+ },
+ {
+  "id": "zg-vog-wasseramsel-bestand-de",
+  "groesse": "Wasseramsel, Bestand Deutschland 2011–2016",
+  "spanne": [
+   11000,
+   19500
+  ],
+  "einheit": "Reviere",
+  "bezugsjahr": 2016,
+  "geltung": "Deutschland",
+  "quelle": "bmu-2020-bestand-brutvoegel",
+  "fundstelle": "S. 35",
+  "status": "belegt",
+  "anmerkung": ""
+ },
+ {
+  "id": "zg-vog-gebirgsstelze-bestand-de",
+  "groesse": "Gebirgsstelze, Bestand Deutschland 2011–2016",
+  "spanne": [
+   33000,
+   59000
+  ],
+  "einheit": "Reviere",
+  "bezugsjahr": 2016,
+  "geltung": "Deutschland",
+  "quelle": "bmu-2020-bestand-brutvoegel",
+  "fundstelle": "S. 36",
+  "status": "belegt",
+  "anmerkung": ""
+ },
+ {
+  "id": "zg-vog-zwergtaucher-bestand-de",
+  "groesse": "Zwergtaucher, Bestand Deutschland 2011–2016",
+  "spanne": [
+   12000,
+   19000
+  ],
+  "einheit": "Reviere",
+  "bezugsjahr": 2016,
+  "geltung": "Deutschland",
+  "quelle": "bmu-2020-bestand-brutvoegel",
+  "fundstelle": "S. 29",
+  "status": "belegt",
+  "anmerkung": ""
+ },
+ {
+  "id": "zg-vog-raubwuerger-bestand-de",
+  "groesse": "Raubwürger, Bestand Deutschland 2011–2016",
+  "spanne": [
+   1500,
+   2300
+  ],
+  "einheit": "Paare",
+  "bezugsjahr": 2016,
+  "geltung": "Deutschland",
+  "quelle": "bmu-2020-bestand-brutvoegel",
+  "fundstelle": "S. 33",
+  "status": "belegt",
+  "anmerkung": ""
+ }
+]

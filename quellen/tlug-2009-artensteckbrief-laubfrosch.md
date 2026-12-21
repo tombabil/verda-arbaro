@@ -31,3 +31,7 @@ Ruf, Rufzeit und Thüringer Verbreitung des Laubfroschs.
 ## Grenzen
 
 Stand 2009; Rote-Liste-Angaben inzwischen überholt (siehe Rote Liste 2021).
+
+## Ergänzung 21.12.2026
+
+Für den Eintrag zu Zeigerarten erneut gelesen: Metamorphose nach 7–11 Wochen, Jungtiere verlassen das Gewässer Juli bis August; geschlechtsreif nach ein bis zwei Jahren, im Freiland 3–6 Jahre alt; Laichgewässer etwa 0,20–0,50 m tief; maximale Ausbreitungsdistanzen von Adulten bis 12 km; Winterquartiere an Land in Wäldern, Feldgehölzen und Säumen, Ende Oktober/Anfang November aufgesucht (S. 2–3). Schutzvorschläge: neue Gewässer mindestens 500 m², Uferstreifen mindestens 10 m, Flachzonen höchstens 1–1,2 m tief, keine Gehölze am Ufer; Entschlammung im Herbst; Grünland im Umfeld möglichst nur einmal mähen, Schnitthöhe 10 cm, kein Kreiselmäher (S. 4).
