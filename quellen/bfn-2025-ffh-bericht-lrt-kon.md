@@ -39,3 +39,17 @@ Originaltabelle zum Erhaltungszustand aller Lebensraumtypen der kontinentalen Re
 Vergleichswerte des Vorberichts mit Einzelparametern, Flächen und Beeinträchtigungen: `bfn-2019-ffh-bericht-berichtsdaten-wald-lrt` (Wald-LRT 2019).
 
 Nur Bewertungssymbole, keine Flächenwerte und keine Begründungen; Länderwerte (Thüringen) nicht enthalten. Der Code 91F1 für die Hartholzauen weicht vom Anhang-I-Code 91F0 ab; ob es sich um einen Schreibfehler handelt, ist aus der Tabelle nicht erkennbar.
+
+## Ergänzung Gewässer (21.12.2026)
+
+Offenland-LRT der Feucht- und Moorflächen aus derselben Tabelle, kontinentale Region, Reihenfolge Verbreitung / Fläche / Strukturen und Funktionen / Zukunft / gesamt, jeweils Trend „sich verschlechternd“:
+- 6410 Pfeifengraswiesen: U1 / U2 / U1 / U2 / U2 (S. 2).
+- 6430 Feuchte Hochstaudenfluren: FV / U1 / U1 / U1 / U1 (S. 3).
+- 6440 Brenndolden-Auenwiesen: U1 / U1 / U2 / U2 / U2 (S. 3).
+- 1340* Binnenland-Salzstellen: U1 / U1 / U2 / U2 / U2 (S. 3).
+- 7110* Lebende Hochmoore: U1 / U2 / U1 / U2 / U2 (S. 3).
+- 7120 Renaturierungsfähige degradierte Hochmoore: FV / U1 / U2 / U1 / U2 (S. 3).
+- 7140 Übergangs- und Schwingrasenmoore: U1 / U1 / U2 / U1 / U2 (S. 3).
+- 7150 Torfmoor-Schlenken: U1 in allen Parametern, gesamt U1 (S. 3).
+- 7210* Sümpfe und Röhrichte mit Schneide: U1 in allen Parametern, gesamt U1 (S. 3).
+- 7230 Kalkreiche Niedermoore: U1 / U2 / U1 / U2 / U2 (S. 3).

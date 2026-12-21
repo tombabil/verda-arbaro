@@ -1,0 +1,667 @@
+[
+  {
+    "id": "gw-fl-netz-laenge",
+    "groesse": "Länge des digitalisierten Fließgewässernetzes (Gewässer erster und zweiter Ordnung)",
+    "wert": 10000,
+    "einheit": "km",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2018-drs-6-5692-wasserrecht-gesetzentwurf",
+    "fundstelle": "S. 32",
+    "status": "belegt",
+    "anmerkung": "Schätzwert der Gesetzesbegründung („etwa“); kleine Gräben und Quellbäche nicht vollständig enthalten"
+  },
+  {
+    "id": "gw-fl-netz-landwirtschaft-beidseitig",
+    "groesse": "Fließgewässerlänge mit beidseitig angrenzender landwirtschaftlicher Nutzfläche",
+    "wert": 5000,
+    "einheit": "km",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2018-drs-6-5692-wasserrecht-gesetzentwurf",
+    "fundstelle": "S. 32",
+    "status": "belegt",
+    "anmerkung": "davon etwa 2.000 km Acker, 3.000 km Grünland; Rest (etwa 5.000 km) also Wald, Siedlung oder einseitig Landwirtschaft (eigene Differenz)"
+  },
+  {
+    "id": "gw-fl-owk-gesamt",
+    "groesse": "Oberflächenwasserkörper in Thüringer Zuständigkeit (einschließlich Talsperren)",
+    "wert": 138,
+    "einheit": "Wasserkörper",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 30",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-owk-fliess",
+    "groesse": "Fließgewässer-Wasserkörper in Thüringer Zuständigkeit",
+    "wert": 125,
+    "einheit": "Wasserkörper",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 17, 20, 22, 24",
+    "status": "belegt",
+    "anmerkung": "nur berichtspflichtige Gewässer mit Einzugsgebiet über 10 km² (Abgrenzung nach tmuen-2019-arbeitspapier-ffh-wrrl, S. 3)"
+  },
+  {
+    "id": "gw-fl-oek-gut",
+    "groesse": "Wasserkörper mit gutem ökologischem Zustand oder Potenzial (von 138)",
+    "wert": 17,
+    "einheit": "Wasserkörper",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 29–30, Abb. 13",
+    "status": "belegt",
+    "anmerkung": "45 mäßig, 44 unbefriedigend, 18 schlecht"
+  },
+  {
+    "id": "gw-fl-oek-maessig",
+    "groesse": "Wasserkörper mit mäßigem ökologischem Zustand oder Potenzial (von 138)",
+    "wert": 45,
+    "einheit": "Wasserkörper",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 30",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-oek-unbefriedigend",
+    "groesse": "Wasserkörper mit unbefriedigendem ökologischem Zustand oder Potenzial (von 138)",
+    "wert": 44,
+    "einheit": "Wasserkörper",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 30",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-oek-schlecht",
+    "groesse": "Wasserkörper mit schlechtem ökologischem Zustand oder Potenzial (von 138)",
+    "wert": 18,
+    "einheit": "Wasserkörper",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 30",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-oek-ziel-laengenanteil",
+    "groesse": "Anteil der Fließgewässerlänge, der die Bewirtschaftungsziele (ökologisch) erreicht",
+    "wert": 11.8,
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 29",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-oek-gut-anteil-2021",
+    "groesse": "Anteil der Fließgewässer mit mindestens gutem ökologischem Zustand oder Potenzial (Indikator LIKI B8.1)",
+    "wert": 10.4,
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2024-lage-der-natur-thueringen",
+    "fundstelle": "S. 77",
+    "status": "belegt",
+    "anmerkung": "bezogen auf die bewerteten Wasserkörper; 2009: 4 %; etwa 2 Prozentpunkte über Bundesmittel"
+  },
+  {
+    "id": "gw-fl-oek-gut-anteil-2009",
+    "groesse": "Anteil der Fließgewässer mit mindestens gutem ökologischem Zustand oder Potenzial, erste Bewertung",
+    "wert": 4,
+    "einheit": "%",
+    "bezugsjahr": 2009,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2024-lage-der-natur-thueringen",
+    "fundstelle": "S. 77",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-oek-schlecht-anteil-2009",
+    "groesse": "Anteil der Wasserkörper mit schlechtem ökologischem Zustand",
+    "wert": 40,
+    "einheit": "%",
+    "bezugsjahr": 2009,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 30",
+    "status": "belegt",
+    "anmerkung": "„knapp 40 %“; 2015 knapp 19 %, 2021 8 %"
+  },
+  {
+    "id": "gw-fl-oek-schlecht-anteil-2021",
+    "groesse": "Anteil der Wasserkörper mit schlechtem ökologischem Zustand",
+    "wert": 8,
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 30",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-oek-ziel-2027-anteil",
+    "groesse": "Erwarteter Anteil der Wasserkörper mit erreichtem Ziel Ende 2027",
+    "wert": 0.33,
+    "einheit": "Anteil",
+    "bezugsjahr": 2027,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 30",
+    "status": "schaetzung",
+    "anmerkung": "„etwa ein Drittel“, Prognose des Landes"
+  },
+  {
+    "id": "gw-fl-chem-gut",
+    "groesse": "Wasserkörper im guten chemischen Zustand (mit ubiquitären Stoffen)",
+    "wert": 0,
+    "einheit": "Wasserkörper",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 32, Abb. 14",
+    "status": "belegt",
+    "anmerkung": "alle Wasserkörper verfehlen den guten chemischen Zustand, wie schon 2015"
+  },
+  {
+    "id": "gw-fl-fische-gut",
+    "groesse": "Fließgewässer-Wasserkörper mit guter Fischfauna (von 125)",
+    "wert": 17,
+    "einheit": "Wasserkörper",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 17",
+    "status": "belegt",
+    "anmerkung": "46 mäßig, 38 unbefriedigend, 7 schlecht, 13 nicht bewertet"
+  },
+  {
+    "id": "gw-fl-fische-wassermangel",
+    "groesse": "Wasserkörper, die wegen Wassermangel nicht anhand der Fische bewertet werden konnten",
+    "wert": 9,
+    "einheit": "Wasserkörper",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 128",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-mzb-degradation-gut-anteil-2021",
+    "groesse": "Anteil der Wasserkörper mit gutem oder sehr gutem Makrozoobenthos (Allgemeine Degradation)",
+    "wert": 36.7,
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 22",
+    "status": "belegt",
+    "anmerkung": "2009: 18,4 %; 37 von 125 gut"
+  },
+  {
+    "id": "gw-fl-mzb-saprobie-maessig",
+    "groesse": "Fließgewässer-Wasserkörper mit nur mäßiger Saprobie (Abwasser)",
+    "wert": 14,
+    "einheit": "Wasserkörper",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 20",
+    "status": "belegt",
+    "anmerkung": "9,9 % der Fließlänge; 109 Wasserkörper (88,5 % der Länge) ohne prägenden Abwassereinfluss"
+  },
+  {
+    "id": "gw-fl-makrophyten-gut",
+    "groesse": "Fließgewässer-Wasserkörper mit guten Makrophyten und Phytobenthos (von 125)",
+    "wert": 30,
+    "einheit": "Wasserkörper",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 24",
+    "status": "belegt",
+    "anmerkung": "73 mäßig, 9 unbefriedigend"
+  },
+  {
+    "id": "gw-fl-heimische-fischarten",
+    "groesse": "Heimische Fisch- und Rundmaularten in Thüringer Gewässern",
+    "wert": 34,
+    "einheit": "Arten",
+    "bezugsjahr": 2019,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 16",
+    "status": "belegt",
+    "anmerkung": "nach Müller (2019), zitiert im Landesprogramm; die Rote Liste 2021 zählt 46 Arten einschließlich Neobiota und Verschollener"
+  },
+  {
+    "id": "gw-fl-hymo-massnahmen-bis-2020",
+    "groesse": "Umgesetzte hydromorphologische Maßnahmen seit 2009 (Stand Juni 2020)",
+    "wert": 1192,
+    "einheit": "Maßnahmen",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 55",
+    "status": "belegt",
+    "anmerkung": "872 Durchgängigkeit, 201 Struktur, 118 Konzepte"
+  },
+  {
+    "id": "gw-fl-durchgaengig-km-bis-2020",
+    "groesse": "Seit 2009 durchgängig gestaltete Flusslänge",
+    "wert": 300,
+    "einheit": "km",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 55",
+    "status": "belegt",
+    "anmerkung": "„über 300 km“; Strukturverbesserung auf über 200 km"
+  },
+  {
+    "id": "gw-fl-qbw-geplant-2027",
+    "groesse": "Querbauwerke, an denen im dritten Zyklus (bis 2027) die Durchgängigkeit hergestellt werden soll",
+    "wert": 1372,
+    "einheit": "Bauwerke",
+    "bezugsjahr": 2027,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 62, Tab. 6",
+    "status": "belegt",
+    "anmerkung": "270 an Gewässern erster, 1.102 an Gewässern zweiter Ordnung"
+  },
+  {
+    "id": "gw-fl-qbw-geplant-2027-zweite-ordnung",
+    "groesse": "Geplante Durchgängigkeitsmaßnahmen an Gewässern zweiter Ordnung, dritter Zyklus",
+    "wert": 1102,
+    "einheit": "Bauwerke",
+    "bezugsjahr": 2027,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 62, Tab. 6",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-struktur-massnahmen-2027",
+    "groesse": "Geplante Maßnahmen Gewässerstruktur und Durchgängigkeit, dritter Zyklus",
+    "wert": 1834,
+    "einheit": "Maßnahmen",
+    "bezugsjahr": 2027,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 62",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-durchgaengigkeit-ziel-laengenanteil-2027",
+    "groesse": "Anteil der Fließlänge mit Ziel „gute Durchgängigkeit“ bis 2027",
+    "wert": 31,
+    "einheit": "%",
+    "bezugsjahr": 2027,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 66, Abb. 38",
+    "status": "belegt",
+    "anmerkung": "2015: 11 Wasserkörper gut, bis 2027 sollen 30 hinzukommen"
+  },
+  {
+    "id": "gw-fl-lp-massnahmen-gesamt",
+    "groesse": "Maßnahmen des Landesprogramms Gewässerschutz 2022–2027 insgesamt",
+    "wert": 3100,
+    "einheit": "Maßnahmen",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2024-lage-der-natur-thueringen",
+    "fundstelle": "S. 75",
+    "status": "belegt",
+    "anmerkung": "davon 1.400 Durchgängigkeit, 460 naturnahe Entwicklung"
+  },
+  {
+    "id": "gw-fl-lp-naturnah-km",
+    "groesse": "Fließgewässerlänge, die bis 2027 naturnäher gestaltet werden soll",
+    "wert": 970,
+    "einheit": "km",
+    "bezugsjahr": 2027,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2024-lage-der-natur-thueringen",
+    "fundstelle": "S. 75",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-qbw-erste-ordnung",
+    "groesse": "Querbauwerke an Gewässern erster Ordnung",
+    "wert": 729,
+    "einheit": "Bauwerke",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2022-drs-7-5850-durchgaengigkeit",
+    "fundstelle": "S. 3 (Fragetext nach Drs. 7/5437)",
+    "status": "offen",
+    "anmerkung": "nur im Fragetext genannt; Primärantwort 7/5437 nicht gelesen"
+  },
+  {
+    "id": "gw-fl-wasserkraft-erste-ordnung",
+    "groesse": "Standorte mit Wasserkraftnutzung an Gewässern erster Ordnung",
+    "wert": 122,
+    "einheit": "Standorte",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2022-drs-7-5850-durchgaengigkeit",
+    "fundstelle": "S. 3",
+    "status": "belegt",
+    "anmerkung": "alle privat betrieben"
+  },
+  {
+    "id": "gw-fl-wasserkraft-nachruestbedarf",
+    "groesse": "Wasserkraftanlagen an Gewässern erster Ordnung mit Bedarf an Durchgängigkeitsmaßnahmen",
+    "wert": 93,
+    "einheit": "Anlagen",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2022-drs-7-5850-durchgaengigkeit",
+    "fundstelle": "S. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-durchgaengigkeit-standorte-erste-ordnung-2018",
+    "groesse": "Standorte an Gewässern erster Ordnung, an denen die Durchgängigkeit herzustellen ist",
+    "wert": 438,
+    "einheit": "Standorte",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2018-drs-6-5692-wasserrecht-gesetzentwurf",
+    "fundstelle": "S. 18",
+    "status": "belegt",
+    "anmerkung": "an etwa 150 Anordnung nach § 34 Abs. 2 WHG erwartet"
+  },
+  {
+    "id": "gw-fl-quellbereiche-flaeche",
+    "groesse": "Fläche kartierter Quellbereiche (gesetzlich geschützte Biotope)",
+    "wert": 7000,
+    "einheit": "ha",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2024-lage-der-natur-thueringen",
+    "fundstelle": "S. 13",
+    "status": "belegt",
+    "anmerkung": "„allein 7.000 Hektar“, gerundet; Stand der Biotopkartierung, Bezugsjahr 2015 wie Gesamtfläche geschützter Biotope (S. 13, 50)"
+  },
+  {
+    "id": "gw-fl-pegel-sommer-nq-abnahme",
+    "groesse": "Anteil der Pegel mit signifikanter Abnahme der niedrigsten Sommerabflüsse (April–September), 1925–2018",
+    "wert": 71,
+    "einheit": "%",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-niedrigwasserstrategie",
+    "fundstelle": "S. 30",
+    "status": "belegt",
+    "anmerkung": "etwa 120 Pegelreihen; mittlere Jahresabflüsse an 25 % der Pegel signifikant gesunken"
+  },
+  {
+    "id": "gw-fl-pegel-mq-abnahme",
+    "groesse": "Anteil der Pegel mit signifikanter Abnahme des mittleren Jahresabflusses, 1925–2018",
+    "wert": 25,
+    "einheit": "%",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-niedrigwasserstrategie",
+    "fundstelle": "S. 30",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-trockenfall-ezg-grenze",
+    "groesse": "Einzugsgebietsgröße, unter der Bäche generell als trockenfallend gelten",
+    "wert": 10,
+    "einheit": "km²",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-niedrigwasserstrategie",
+    "fundstelle": "S. 20, 30",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-abfluss-defizit-2018",
+    "groesse": "Mittlere Abweichung des Abflusses vom mittleren Abfluss, Wasserhaushaltsjahr 2018",
+    "wert": 36.5,
+    "einheit": "%",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-niedrigwasserstrategie",
+    "fundstelle": "S. 39",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-tage-unter-nm7q-2018",
+    "groesse": "Tage mit Unterschreitung des mittleren niedrigsten Sieben-Tage-Abflusses, Wasserhaushaltsjahr 2018",
+    "wert": 142,
+    "einheit": "Tage",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-niedrigwasserstrategie",
+    "fundstelle": "S. 39",
+    "status": "belegt",
+    "anmerkung": "niedrigstes 30-Tage-Mittel an 169 Tagen unterschritten"
+  },
+  {
+    "id": "gw-fl-grundwasser-niedrig-2021",
+    "groesse": "Anteil der Grundwassermessstellen mit niedrigem Stand im Juni 2021",
+    "wert": 48,
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-niedrigwasserstrategie",
+    "fundstelle": "S. 42",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-klimatische-wasserbilanz-2018",
+    "groesse": "Klimatische Wasserbilanz Thüringen, Wasserhaushaltsjahr 2018 (Rekord seit 1951)",
+    "wert": -161,
+    "einheit": "mm",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-niedrigwasserstrategie",
+    "fundstelle": "S. 19",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-niederschlagsdefizit-sommer-2019",
+    "groesse": "Niederschlagsdefizit Sommer 2019 gegenüber 1961–1990",
+    "wert": 35,
+    "einheit": "%",
+    "bezugsjahr": 2019,
+    "geltung": "Thüringen",
+    "quelle": "tmuen-2022-landesprogramm-gewaesserschutz",
+    "fundstelle": "S. 72",
+    "status": "belegt",
+    "anmerkung": "Sommermitteltemperatur 19,1 °C"
+  },
+  {
+    "id": "gw-fl-schatten-tmax-beschattet",
+    "groesse": "Mittlere sommerliche Tageshöchsttemperatur, beschattete Bachabschnitte (Mai–Juli, 2005–2007)",
+    "spanne": [
+      14.3,
+      19.2
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2007,
+    "geltung": "Südengland (Tieflandbäche); Übertragung als Größenordnung",
+    "quelle": "broadmeadow-2011-ufergehoelz-wassertemperatur",
+    "fundstelle": "PDF-S. 6",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-schatten-tmax-offen",
+    "groesse": "Mittlere sommerliche Tageshöchsttemperatur, unbeschattete Bachabschnitte (Mai–Juli, 2005–2007)",
+    "spanne": [
+      17.0,
+      23.1
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2007,
+    "geltung": "Südengland (Tieflandbäche); Übertragung als Größenordnung",
+    "quelle": "broadmeadow-2011-ufergehoelz-wassertemperatur",
+    "fundstelle": "PDF-S. 6",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-schatten-tagesdifferenz-max",
+    "groesse": "Höchster Unterschied der Tagestemperatur zwischen offenem und beschattetem Abschnitt (Juli 2006)",
+    "wert": 5.5,
+    "einheit": "°C",
+    "bezugsjahr": 2006,
+    "geltung": "Südengland (Tieflandbäche)",
+    "quelle": "broadmeadow-2011-ufergehoelz-wassertemperatur",
+    "fundstelle": "PDF-S. 6",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-schatten-grad-forelle-letal",
+    "groesse": "Beschattungsgrad, der die Sommertemperatur unter der beginnend tödlichen Grenze der Bachforelle hielt",
+    "spanne": [
+      20,
+      40
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Südengland (Tieflandbäche)",
+    "quelle": "broadmeadow-2011-ufergehoelz-wassertemperatur",
+    "fundstelle": "PDF-S. 1 (Zusammenfassung)",
+    "status": "belegt",
+    "anmerkung": "etwa 80 % Beschattung hielt die Temperatur meist im Wachstumsoptimum"
+  },
+  {
+    "id": "gw-fl-schatten-grad-forelle-optimum",
+    "groesse": "Beschattungsgrad, der die Temperatur meist im Wachstumsoptimum der Bachforelle hielt",
+    "wert": 80,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Südengland (Tieflandbäche)",
+    "quelle": "broadmeadow-2011-ufergehoelz-wassertemperatur",
+    "fundstelle": "PDF-S. 1 (Zusammenfassung)",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-ufergehoelz-kuehlung-modell",
+    "groesse": "Modellierte Senkung der Wassertemperatur durch Ufergehölz bei Hitzewellen",
+    "spanne": [
+      1,
+      2
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2018,
+    "geltung": "Österreich, voralpiner Fluss (Modell)",
+    "quelle": "trimmel-2018-ufergehoelz-hitzewelle",
+    "fundstelle": "S. 437",
+    "status": "belegt",
+    "anmerkung": "ohne Ufergehölz Höchsttemperaturen schon bei jährlichen Hitzeereignissen über 4 °C höher"
+  },
+  {
+    "id": "gw-fl-lawa-typ5-ezg",
+    "groesse": "Einzugsgebiet LAWA-Typ 5 (grobmaterialreicher silikatischer Mittelgebirgsbach)",
+    "spanne": [
+      10,
+      100
+    ],
+    "einheit": "km²",
+    "bezugsjahr": 2018,
+    "geltung": "Deutschland (Leitbild)",
+    "quelle": "pottgiesser-2018-steckbriefe-fliessgewaessertypen",
+    "fundstelle": "S. 57",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-lawa-typ5-gefaelle",
+    "groesse": "Talbodengefälle LAWA-Typ 5",
+    "spanne": [
+      10,
+      50
+    ],
+    "einheit": "‰",
+    "bezugsjahr": 2018,
+    "geltung": "Deutschland (Leitbild)",
+    "quelle": "pottgiesser-2018-steckbriefe-fliessgewaessertypen",
+    "fundstelle": "S. 57",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-lawa-typ5-leitfaehigkeit",
+    "groesse": "Elektrische Leitfähigkeit LAWA-Typ 5",
+    "spanne": [
+      50,
+      300
+    ],
+    "einheit": "µS/cm",
+    "bezugsjahr": 2018,
+    "geltung": "Deutschland (Leitbild)",
+    "quelle": "pottgiesser-2018-steckbriefe-fliessgewaessertypen",
+    "fundstelle": "S. 58",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-lawa-typ7-leitfaehigkeit",
+    "groesse": "Elektrische Leitfähigkeit LAWA-Typ 7 (grobmaterialreicher karbonatischer Mittelgebirgsbach)",
+    "spanne": [
+      350,
+      750
+    ],
+    "einheit": "µS/cm",
+    "bezugsjahr": 2018,
+    "geltung": "Deutschland (Leitbild)",
+    "quelle": "pottgiesser-2018-steckbriefe-fliessgewaessertypen",
+    "fundstelle": "S. 80",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-lawa-typ7-gefaelle",
+    "groesse": "Talbodengefälle LAWA-Typ 7",
+    "spanne": [
+      10,
+      50
+    ],
+    "einheit": "‰",
+    "bezugsjahr": 2018,
+    "geltung": "Deutschland (Leitbild)",
+    "quelle": "pottgiesser-2018-steckbriefe-fliessgewaessertypen",
+    "fundstelle": "S. 79",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-lawa-typ6-leitfaehigkeit",
+    "groesse": "Elektrische Leitfähigkeit LAWA-Typ 6 (feinmaterialreicher karbonatischer Mittelgebirgsbach)",
+    "spanne": [
+      500,
+      800
+    ],
+    "einheit": "µS/cm",
+    "bezugsjahr": 2018,
+    "geltung": "Deutschland (Leitbild)",
+    "quelle": "pottgiesser-2018-steckbriefe-fliessgewaessertypen",
+    "fundstelle": "S. 72",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-fl-lawa-typ9-ezg",
+    "groesse": "Einzugsgebiet LAWA-Typ 9 und 9.1 (Mittelgebirgsflüsse)",
+    "spanne": [
+      100,
+      1000
+    ],
+    "einheit": "km²",
+    "bezugsjahr": 2018,
+    "geltung": "Deutschland (Leitbild)",
+    "quelle": "pottgiesser-2018-steckbriefe-fliessgewaessertypen",
+    "fundstelle": "S. 85, 91",
+    "status": "belegt"
+  }
+]

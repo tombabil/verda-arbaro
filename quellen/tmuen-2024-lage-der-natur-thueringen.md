@@ -44,3 +44,22 @@ Amtlicher Gesamtbericht der Landesregierung zum Zustand von Natur und Artenvielf
 ## Grenzen
 
 Keine Flächen und keine Erhaltungszustände je FFH-Lebensraumtyp. Rote-Liste-Kategorien nur für einzelne, im Text hervorgehobene Arten; für eine vollständige Übersicht braucht es den Sammelband (Fritzlar et al. 2021, Naturschutzreport 30).
+
+## Ergänzung Gewässer (21.12.2026)
+
+Am Volltext gelesen (Druckseiten): Gesetzlich geschützte Biotope umfassen in Thüringen 64.175 ha, rund 4 % der Landesfläche, Stand 2015 (S. 13 und 50). Feuchtlebensräume darunter: 7.000 ha Quellbereiche, 4.000 ha binsen- und seggenreiche Nasswiesen, fast 5.000 ha Sümpfe und Röhrichte, fast 300 ha Moore sowie zahlreiche naturnahe Stand- und Fließgewässer ohne Flächenangabe (S. 13). Es gibt 2.660 Moorvorkommen; die Hochmoore der Kammlagen des Thüringer Waldes haben bundesweite Bedeutung (S. 14). Als Hotspots genannt: das Alperstedter Ried als größtes Kalkflachmoor Thüringens, das Dreba-Plothener Teichgebiet mit Himmelsteichen, Salzquellen und Solwiesen im Kyffhäuser (S. 12). Auch sehr kleinflächige Biotope wie Altarme und Binnenlandsalzstellen werden erfasst (S. 50).
+
+## Ergänzung Gewässer (21.12.2026)
+
+Für Feucht- und Moorflächen erneut am Volltext geprüft (Druckseiten):
+- Heide-, Sumpf- und Moorflächen nehmen zusammen 0,1 % der Landesfläche ein (S. 11). Das Alperstedter Ried (Landkreis Sömmerda) ist das größte Kalkflachmoor Thüringens; salzwasserbeeinflusste Solwiesen werden als Besonderheit genannt (S. 12).
+- Gesetzlich geschützte Biotope: rund 64.175 ha (etwa 4 % der Landesfläche), darunter 7.000 ha Quellbereiche, 4.000 ha binsen- und seggenreiche Nasswiesen, fast 5.000 ha Sümpfe und Röhrichte und fast 300 ha Moore (S. 13).
+- 2.660 Moorvorkommen; die Hochmoore der Kammlagen des Thüringer Waldes sind bundesweit bedeutsam; seit 2001 Moorschutzkonzept mit Sicherung und Revitalisierung von Hochmooren (S. 14).
+- Bundesweites Insektenmonitoring mit Laufkäfern und Spinnen auf Feuchtwiesen; die Offenlandbiotopkartierung (Basisdurchgang 1996–2013) wird seit 2017 als OBK 2 erneuert (S. 29).
+- NALAP-Projekt Kalkflachmoor Ziegenried: Hangflachmoor mit LRT 6410, 6510 und 7230 wuchs trotz Pflege vom Rand her zu; 2023 auf rund 650 m Moorrand Gehölze um 3–7 m zurückgedrängt, nachgemulcht und von Hand nachgepflegt; Projektsumme 27.608 € (S. 49).
+- Kaiserwiese im Bechstedter Holz: Knollendistel-Pfeifengraswiese auf einer alten Schlagfläche im Wald; Mahdtermine richten sich nach dem Dunklen Wiesenknopf-Ameisenbläuling (S. 85).
+- Naturschutzgroßprojekt Thüringer Wald: Alte Entwässerungen wirken teils noch; die Fichte an Moorstandorten beeinträchtigt Licht- und Nährstoffhaushalt; Entwässerungen sollen verschlossen werden. Bergwiesen verbuschen auf schlecht erschlossenen Flächen nach Nutzungsaufgabe (S. 100).
+
+## Ergänzung Gewässer – Fließgewässer (21.12.2026)
+
+Am Volltext gelesen (Druckseiten): Das Landesprogramm Gewässerschutz 2022–2027 umfasst 3.100 Maßnahmen, davon 1.400 zur Durchgängigkeit und 460 zur naturnahen Gewässerentwicklung; 970 km Fließgewässer sollen naturnäher werden (S. 75). Der Anteil der Fließgewässer mit mindestens gutem ökologischem Zustand oder Potenzial stieg von 4 % (2009) auf 10,4 % (2021), etwa 2 Prozentpunkte über dem Bundesmittel (S. 77, Indikator LIKI B8.1, bezogen auf die Zahl der bewerteten Wasserkörper). Der Steinkrebs ist in Thüringen und Deutschland vom Aussterben bedroht; die Thüringer Vorkommen liegen an der nördlichen Arealgrenze; Gefährdung durch Gewässerausbau, Erosion, Verschmutzung und die von Signal- und Kamberkrebs übertragene Krebspest (S. 94).

@@ -114,3 +114,14 @@ Seitenangaben beziehen sich auf die gedruckte Seitenzählung. Redaktionsschluss 
 - Gezielt gelesen: Oberflächenformen (Höhenangaben) und Böden (Ausgangsgestein und Bodentypen) aller Naturräume.
 - Nur überflogen: die Abschnitte Geologie und Gewässer, Literaturverzeichnis und Bildteil.
 - Alle Kennzahlen `geo-nr-*` (Fläche, Waldanteil, Höhe, Niederschlag, Jahres-, Januar- und Julitemperatur) wurden am 21.12.2026 am Original geprüft.
+
+## Ergänzung Gewässer (21.12.2026)
+
+Für offene Feucht- und Moorflächen gelesen (gedruckte Seiten):
+- Moore waren in Thüringen immer selten und kleinflächig; Entwässerung und örtlicher Torfabbau brachten weitere Verluste. Bedeutsam sind die Regenmoore der Kamm- und Hochlagen des Thüringer Gebirges, kleinere Übergangsmoore in Mittelgebirgen und Buntsandstein-Hügelländern sowie Kalkniedermoore in der Gera-Unstrut-Niederung und einigen Muschelkalk- und Zechsteingebieten (S. 22).
+- Brenndolden-Auenwiesen gibt es nur noch als kleine Splitterflächen. Thüringen besitzt zusammen mit Sachsen-Anhalt die bedeutendsten Binnensalzstellen Deutschlands (S. 23).
+- Mittlerer Thüringer Wald: Hochmoorbildung auf kleinen Flächen der kühlen, niederschlagsreichen Hochlagen (S. 47); dort liegen die bedeutendsten Regenmoore Thüringens mit Torfmoosrasen, Moorheiden und natürlichen Fichten-Moorwäldern am Rand, dazu viele Quellfluren und Übergangsmoore (S. 51).
+- Hochlagen des Schiefergebirges: Reste von Hoch- und Übergangsmooren; im Grünland Reste von Feuchtwiesen, Großseggenwiesen und feuchten Säumen (S. 61).
+- Thüringer Teil der Hohen Rhön: in den Bergwiesenkomplexen kleinere Übergangsmoore, Feuchtwiesen und Kleinseggenriede (S. 100).
+- Gera-Unstrut-Niederung: Alperstedter und Haßlebener Ried als bedeutendste Kalkniedermoore Thüringens mit Binsenschneide-Ried, Pfeifengras- und Feuchtwiesen (S. 293).
+- Werraaue: Rückgang der Bekassine vor allem durch intensivere Grünlandnutzung; artenreiche Feuchtwiesen fast nur noch in Schutzgebieten, wichtig für Wiesenbrüter (S. 318–319).
