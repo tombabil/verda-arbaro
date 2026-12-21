@@ -449,6 +449,42 @@
   "anmerkung": "14 von 55 Orten"
  },
  {
+  "id": "wta-bsal-wirtsarten-welt",
+  "groesse": "In der Literatur Bsal-positiv getestete Amphibienarten",
+  "wert": 67,
+  "einheit": "Arten",
+  "bezugsjahr": 2021,
+  "geltung": "weltweit, Freiland, Gefangenschaft und Versuch; Datenschluss März 2021",
+  "quelle": "castro-monzon-2022-bsal-wirte",
+  "fundstelle": "S. 477, Tab. 1",
+  "status": "belegt",
+  "anmerkung": "10 Familien, 64 Schwanzlurcharten; Todesfälle bei 29 Arten (nur Salamandridae und Plethodontidae); gefährdet nach IUCN: 20 (Zusammenfassung) bzw. 21 (Ergebnisteil)"
+ },
+ {
+  "id": "wta-bsal-wirtsarten-europa-freiland",
+  "groesse": "Europäische Amphibienarten mit Bsal-Nachweis im Freiland",
+  "wert": 8,
+  "einheit": "Arten",
+  "bezugsjahr": 2021,
+  "geltung": "Europa; Datenschluss März 2021",
+  "quelle": "castro-monzon-2022-bsal-wirte",
+  "fundstelle": "S. 477",
+  "status": "belegt",
+  "anmerkung": "26 europäische Arten sind bekannte Wirte; Todesfälle bei 14 europäischen Arten, im Freiland nur Feuersalamander und Bergmolch (S. 482)"
+ },
+ {
+  "id": "wta-bsal-wirtsarten-de",
+  "groesse": "Bekannte Bsal-Wirtsarten unter den Schwanzlurchen Deutschlands",
+  "wert": 8,
+  "einheit": "Arten",
+  "bezugsjahr": 2021,
+  "geltung": "Deutschland; Datenschluss März 2021",
+  "quelle": "castro-monzon-2022-bsal-wirte",
+  "fundstelle": "Tab. 2, S. 480",
+  "status": "belegt",
+  "anmerkung": "von 9 Schwanzlurcharten; 6 Arten im Freiland infiziert, 11 Arten im Freiland getestet, 13 Studien"
+ },
+ {
   "id": "wta-hainich-kaefer-arten",
   "groesse": "Käferarten im Nationalpark Hainich",
   "wert": 2029,

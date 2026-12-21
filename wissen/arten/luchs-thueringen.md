@@ -4,7 +4,7 @@ thema: arten
 status: umstritten
 stand: 2026-12-21
 geltung: Thüringen
-quellen: [andren-2006-luchs-ueberleben-skandinavien, tlt-2022-drs-7-6103-luchs, tlt-2024-drs-7-9668-luchs, tmuen-2024-lage-der-natur-thueringen, wwf-2026-luchse-thueringen, bund-th-2026-pm-luchsweibchen, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023]
+quellen: [andren-2006-luchs-ueberleben-skandinavien, tlt-2022-drs-7-6103-luchs, tlt-2024-drs-7-9668-luchs, tmuen-2024-lage-der-natur-thueringen, wwf-2026-luchse-thueringen, bund-th-2026-pm-luchsweibchen, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, bonnot-2020-fear-of-the-dark]
 ---
 
 # Luchs in Thüringen
@@ -48,7 +48,7 @@ Vor dem Projekt lebten in Thüringen nur wenige Luchse. Im Monitoringjahr 2020/2
 ## Streitpunkte
 
 - Die Zahl der derzeit selbstständig lebenden Luchse ist nicht amtlich veröffentlicht. Eine Meldung vom April 2026 („mindestens acht“) wurde nicht gelesen.
-- Wirkungen auf Reh- und Muffelwild und auf die Jagdstrecke sind nicht untersucht. Siehe den Eintrag zu Wolf und Luchs.
+- Wirkungen auf Reh- und Muffelwild und auf die Jagdstrecke sind in Thüringen nicht untersucht. Siehe den Eintrag zu Wolf und Luchs. Aus sechs europäischen Luchsgebieten (darunter Nationalpark Bayerischer Wald) ist nur eine Verhaltenswirkung belegt: Bei hoher Luchsdichte waren Rehe außerhalb der Jagdzeit etwas tagaktiver (Tagesindex 0,45 gegen 0,39 ohne Luchs); in der Jagdzeit überdeckte die Jagd diesen Effekt [bonnot-2020-fear-of-the-dark, AF S. 22, 29]. Siehe `../wild-jagd/wildverhalten-jagddruck.md`.
 - Die Herkunft der Tiere hat sich gegenüber dem Plan offenbar zu Zoo-Tieren verschoben. Belegt sind nur die Herkünfte der zuletzt freigelassenen Tiere.
 
 ## Bedeutung für Waldbesitzer

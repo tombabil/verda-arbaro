@@ -2748,6 +2748,66 @@
     "anmerkung": "rund 4.050 m Weg je Nacht"
   },
   {
+    "id": "wi-aktivitaet-reh-daemmerungsanteil",
+    "groesse": "Anteil der Tagesaktivität in den Dämmerungsfenstern (je 1 h vor und nach Sonnenauf- und -untergang), Reh",
+    "wert": 0.6,
+    "einheit": "Anteil",
+    "bezugsjahr": 2015,
+    "geltung": "12 Rehpopulationen in Europa (FR, SE, DE, PL, IT, CH), Daten 2003–2015",
+    "quelle": "bonnot-2020-fear-of-the-dark",
+    "fundstelle": "Autorenfassung S. 24, 30",
+    "status": "belegt",
+    "anmerkung": "Dämmerungsindex morgens 0,29 (0,16–0,61), abends 0,32 (0,18–0,47); kaum Unterschied nach Jagdzeit oder Luchsdichte"
+  },
+  {
+    "id": "wi-aktivitaet-reh-tagesindex-ruhig",
+    "groesse": "Tagesindex Reh (Tag- an Tag- plus Nachtaktivität, ohne Dämmerung), Schonzeit, geringe menschliche Störung",
+    "wert": 0.51,
+    "einheit": "Anteil",
+    "bezugsjahr": 2015,
+    "geltung": "12 Rehpopulationen in Europa (FR, SE, DE, PL, IT, CH), Daten 2003–2015",
+    "quelle": "bonnot-2020-fear-of-the-dark",
+    "fundstelle": "Autorenfassung S. 21",
+    "status": "belegt",
+    "anmerkung": "Modellschätzung ± 0,01; je Tier in der Schonzeit 0,28–0,75"
+  },
+  {
+    "id": "wi-aktivitaet-reh-tagesindex-gestoert",
+    "groesse": "Tagesindex Reh, Schonzeit, hohe menschliche Störung",
+    "wert": 0.33,
+    "einheit": "Anteil",
+    "bezugsjahr": 2015,
+    "geltung": "12 Rehpopulationen in Europa (FR, SE, DE, PL, IT, CH), Daten 2003–2015",
+    "quelle": "bonnot-2020-fear-of-the-dark",
+    "fundstelle": "Autorenfassung S. 21",
+    "status": "belegt",
+    "anmerkung": "Modellschätzung ± 0,02; Abnahme über den Störungsgradienten im Mittel Faktor 1,37 (Schonzeit bis 1,52)"
+  },
+  {
+    "id": "wi-aktivitaet-reh-jagdzeit-faktor",
+    "groesse": "Minderung des Tagesindex Reh in der Jagdzeit gegenüber der Schonzeit (Teiler)",
+    "wert": 1.2,
+    "einheit": "Faktor",
+    "bezugsjahr": 2015,
+    "geltung": "12 Rehpopulationen in Europa (FR, SE, DE, PL, IT, CH), Daten 2003–2015; Jagdzeit 1.10.–14.11., Schonzeit 15.3.–30.4.",
+    "quelle": "bonnot-2020-fear-of-the-dark",
+    "fundstelle": "Autorenfassung S. 26",
+    "status": "belegt",
+    "anmerkung": "in allen 12 Populationen weniger tagaktiv; ab Human Footprint Index ≈ 15 kein Unterschied mehr; Tagesindex je Tier in der Jagdzeit 0,15–0,59"
+  },
+  {
+    "id": "wi-aktivitaet-reh-luchs-faktor",
+    "groesse": "Erhöhung des Tagesindex Reh bei hoher Luchsdichte (≈ 2 je 100 km²) gegenüber Gebieten ohne Luchs",
+    "wert": 1.2,
+    "einheit": "Faktor",
+    "bezugsjahr": 2015,
+    "geltung": "12 Rehpopulationen in Europa (FR, SE, DE, PL, IT, CH), Daten 2003–2015",
+    "quelle": "bonnot-2020-fear-of-the-dark",
+    "fundstelle": "Autorenfassung S. 22",
+    "status": "belegt",
+    "anmerkung": "Tagesindex 0,45 gegen 0,39; Wirkung vor allem in der Schonzeit, in der Jagdzeit weitgehend aufgehoben"
+  },
+  {
     "id": "wi-streifgebiet-wildschwein-tag",
     "groesse": "Tagesstreifgebiet Wildschwein (MCP 100, Mittel)",
     "wert": 69.7,

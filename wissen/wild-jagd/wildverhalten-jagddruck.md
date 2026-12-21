@@ -3,8 +3,8 @@ titel: Wildverhalten unter Jagddruck – Aktivität, Raumnutzung, Flucht, Sichtb
 thema: wild-jagd
 status: schaetzung
 stand: 2026-12-21
-geltung: Mitteleuropa (Telemetrie aus Deutschland, Frankreich, Tschechien/Schweden); keine Thüringer Telemetriestudie gefunden
-quellen: [johann-2020-aktivitaet-wildschwein, johann-2020-tagesstreifgebiete-wildschwein, keuling-stier-2009-raumnutzung-schwarzwild-mv, olejarz-2024-fluchtverhalten-wildschwein-jagd, chassagneux-2020-rotwild-drueckjagd-flucht, coppes-2017-rotwild-wege-erholung, fiederer-heurich-2023-huftiermonitoring-nlp-bw, heute-2022-rehwildprojekt-nrw, hohmann-2018-jagdruhe-pfaelzerwald, franke-ebert-2020-befliegung-reinhardswald, troeger-hohmann-2021-drohne-waermebild, servanty-2011-schwarzwild-jagddruck-demografie, linderoth-2010-schwarzwildprojekt-boeblingen, lvwa-st-2024-pm-jagdstrecke-2023-24, nitze-2018-schwarzwildbejagung-sachsen, ml-ni-2024-landesjagdbericht-2023-24, jarnemo-2014-rotwild-drueckjagd]
+geltung: Mitteleuropa (Telemetrie aus Deutschland, Frankreich, Tschechien/Schweden; Rehwild aus zwölf europäischen Populationen); keine Thüringer Telemetriestudie gefunden
+quellen: [johann-2020-aktivitaet-wildschwein, johann-2020-tagesstreifgebiete-wildschwein, keuling-stier-2009-raumnutzung-schwarzwild-mv, olejarz-2024-fluchtverhalten-wildschwein-jagd, chassagneux-2020-rotwild-drueckjagd-flucht, coppes-2017-rotwild-wege-erholung, fiederer-heurich-2023-huftiermonitoring-nlp-bw, heute-2022-rehwildprojekt-nrw, hohmann-2018-jagdruhe-pfaelzerwald, franke-ebert-2020-befliegung-reinhardswald, troeger-hohmann-2021-drohne-waermebild, bonnot-2020-fear-of-the-dark, servanty-2011-schwarzwild-jagddruck-demografie, linderoth-2010-schwarzwildprojekt-boeblingen, lvwa-st-2024-pm-jagdstrecke-2023-24, nitze-2018-schwarzwildbejagung-sachsen, ml-ni-2024-landesjagdbericht-2023-24, jarnemo-2014-rotwild-drueckjagd]
 ---
 
 # Wildverhalten unter Jagddruck
@@ -20,6 +20,7 @@ Jagd verschiebt die Aktivität von Schalenwild in die Nacht, lässt es nach Bewe
 - Wildschwein, Mecklenburg: Tagaktivität 12,1 % im Jahresmittel; nach Jagdart 8,0 % (Drück- und Einzeljagd) bis 18,1 % (nur Einzeljagd im Wald); im Winter 9:45 h Aktivität und rund 4 km Wegstrecke je Nacht [keuling-stier-2009-raumnutzung-schwarzwild-mv, Kap. 3.4 und Zusammenfassung].
 - Nationalpark Bayerischer Wald: In Zonen mit Regulierung verschob sich die Aktivität in die Nacht [fiederer-heurich-2023-huftiermonitoring-nlp-bw].
 - Rotwild mied Wege am Tag und nutzte sie nachts; Besucheraufkommen mittags rund 6 Personen je Stunde [coppes-2017-rotwild-wege-erholung, Tab. 4–5].
+- Reh, zwölf Populationen in Europa (431 Tiere mit Aktivitätssensor, darunter Baden-Württemberg und Nationalpark Bayerischer Wald): zweigipflig dämmerungsaktiv, rund 60 % der Tagesaktivität fallen in je eine Stunde beiderseits von Sonnenauf- und -untergang. Anteil Tag an Tag plus Nacht (Tagesindex) je Tier im Frühjahr 0,28–0,75, in der Jagdzeit (Oktober bis Mitte November) 0,15–0,59; in der Jagdzeit waren Rehe in allen Populationen weniger tagaktiv (im Mittel Faktor 1,2) und überwiegend nachtaktiv. Starke menschliche Störung (Human Footprint Index) senkt den Tagesindex auch ohne Jagd (Frühjahr 0,51 bei geringer gegen 0,33 bei hoher Störung); ab einem Störungsindex von etwa 15 (nach den Autoren noch geringe Störung) unterscheiden sich Jagd- und Schonzeit nicht mehr. Bei hoher Luchsdichte (etwa 2 je 100 km²) waren Rehe im Frühjahr tagaktiver (0,45 gegen 0,39 ohne Luchs); in der Jagdzeit verschwand der Unterschied weitgehend. Der Dämmerungsanteil insgesamt änderte sich mit Jagd und Luchs kaum, in der Jagdzeit verlagerte er sich etwas vom Abend auf den Morgen [bonnot-2020-fear-of-the-dark, AF S. 20–24, 26–29].
 
 **Raumnutzung.** Wildschwein-Jahresstreifgebiet (MCP 100) 4.485 ± 4.062 ha, Monatsgebiet 1.289 ha [johann-2020-aktivitaet-wildschwein, Results]; Tagesraum 69,7 ha im Mittel, Median unter 48 ha [johann-2020-tagesstreifgebiete-wildschwein, Tab. 2]. Saisonale Streifgebiete in Mecklenburg 123–406 ha je nach Jagdart [keuling-stier-2009-raumnutzung-schwarzwild-mv, Kap. 3.5.5]. Die vorhandenen Werte `wi-streifgebiet-*` in `wildmodul.json` bleiben gültig; die neuen Zahlen zeigen, wie stark die Werte nach Methode (MCP gegen Kernel) und Zeitfenster schwanken.
 
@@ -48,7 +49,7 @@ Maschinenwerte: `wissen/zahlen/wild-jagd.json`, Kennungen `wi-aktivitaet-*`, `wi
 
 ## Streitpunkte
 
-- **Nachtaktivität durch welche Jagdart?** Baden-Württemberg (Jagdruhe macht tagaktiver) und Mecklenburg (reine Einzeljagd mit höchster Tagaktivität) messen Verschiedenes; der Widerspruch wird nicht aufgelöst.
+- **Nachtaktivität durch welche Jagdart?** Baden-Württemberg (Jagdruhe macht tagaktiver) und Mecklenburg (reine Einzeljagd mit höchster Tagaktivität) messen Verschiedenes; der Widerspruch wird nicht aufgelöst. Die europäische Rehstudie trennt nur Jagd- und Schonzeit, nicht Jagdarten; sie zeigt außerdem, dass allgemeine menschliche Störung einen ähnlich großen Effekt hat wie die Jagd [bonnot-2020-fear-of-the-dark, AF S. 26–28].
 - **Fluchtdistanzen.** Gezäuntes Gebiet (Chambord) gegen offene Landschaften (CZ/SE) – die Rückkehrzeiten sind ähnlich (23–34 h), die Anteile nicht zurückgekehrter Tiere nicht vergleichbar. Rotwild floh in Chambord zu 68 %, in Schweden zu 29 %, dort aber mit großem Unterschied zwischen zerschnittener Landschaft (76 %) und geschlossenem Wald (16 %) [chassagneux-2020-rotwild-drueckjagd-flucht, Results; jarnemo-2014-rotwild-drueckjagd, S. 80]. Die schwedische Studie gibt die Spanne der Hirschfluchten in Zusammenfassung und Ergebnisteil verschieden an (2,2–13,3 gegen 1,2–13,3 km).
 - **Jagddruck und Zuwachs.** Servanty vergleicht zwei Populationen mit verschiedener Nahrung und Klima; der Jagdeffekt ist nicht sauber getrennt.
 
@@ -58,7 +59,7 @@ Jagd verändert, wann und wo Wild frisst. Ruhe in Verjüngungsflächen bei gleic
 
 ## Bedeutung für die Simulation
 
-- Stündliche Aktivitätskurve: Schwarzwild nachtbetont (Tagaktivität 8–18 % je nach Jagd), Reh und Rot dämmerungsbetont (Form nicht belegt, Annahme).
+- Stündliche Aktivitätskurve: Schwarzwild nachtbetont (Tagaktivität 8–18 % je nach Jagd). Reh dämmerungsbetont mit rund 60 % der Aktivität in den Dämmerungsstunden; Tagesindex (Tag gegen Nacht) in ruhiger Lage und Schonzeit etwa 0,5, in stark gestörter Lage etwa 0,33 [bonnot-2020-fear-of-the-dark]; Jagdzeit als Teiler 1,2 (abgeleitet, gilt nur in ruhiger Lage); Luchs hebt ihn in der Schonzeit leicht (×1,2) [bonnot-2020-fear-of-the-dark]; Kennungen `wi-aktivitaet-reh-*`. Rotwild dämmerungsbetont (Form nicht belegt, Annahme).
 - Nach Bewegungsjagd: Wild der betroffenen Zellen für 1–2 Tage um 1,5–2 km verschieben; Sichtbarkeit in Folgetagen senken (Annahme).
 - Sichtbarkeit vom Stand: Faktor nach Bestandestyp 0,6–1,0 (übertragen aus Luftzählung, Spielannahme).
 - Schwarzwild-Fortpflanzung nach Mast (Böblingen) und Jagddruck (Servanty) als Spanne für gap 7.

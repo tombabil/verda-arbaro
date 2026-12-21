@@ -2,7 +2,7 @@
 titel: Feuersalamander und Salamanderpest (Bsal)
 thema: arten
 status: umstritten
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Deutschland (Rote Liste, Verbreitung); Thüringen (Rote Liste 2021); Lebensweise und Waldbau nach bayerischer Fachpresse; Bsal-Daten Niederlande, Belgien, Eifel
 quellen: [tlubn-2021-rote-listen-thueringen, rlz-2020-feuersalamander, franz-2023-feuersalamander-blw, spitzen-van-der-sluijs-2016-bsal, castro-monzon-2022-bsal-wirte, rlz-2026-artenlisten-saeugetiere-amphibien, tmuen-2024-lage-der-natur-thueringen, lfu-lwf-2022-handbuch-lrt-bayern, schmidt-2007-feuersalamander-abwanderung, burgstaller-2021-feuersalamander-wienerwald, dieterich-schrell-2022-gelbbauchunke-wirtschaftswald]
 ---
@@ -34,13 +34,15 @@ Der Feuersalamander ist unter den heimischen Lurchen am engsten an den Wald gebu
 | Rückgang einer Population nach Bsal | 99,9 % in 7 Jahren | Niederlande | [spitzen-van-der-sluijs-2016-bsal, S. 1286] |
 | Bsal-positive Orte | 14 von 55 | NL, BE, Eifel 2010–2016 | [spitzen-van-der-sluijs-2016-bsal, S. 1287] |
 | Bsal-Verbreitungsgebiet | bis etwa 10.000 km² | NL, BE, DE 2016 | [spitzen-van-der-sluijs-2016-bsal, S. 1287] |
-| In der Literatur Bsal-positive Amphibienarten | 67 (davon 20 gefährdet); ihre Verbreitungsgebiete umfassen zusammen 69 Länder (nicht: Bsal in 69 Ländern nachgewiesen) | weltweit, einschl. Gefangenschaft und Labor, Stand 2022 | [castro-monzon-2022-bsal-wirte, Zusammenfassung] |
+| In der Literatur Bsal-positive Amphibienarten | 67 (davon 20 bzw. 21 gefährdet, die Arbeit nennt beide Zahlen); Todesfälle bei 29 Arten, alle Schwanzlurche; ihre Verbreitungsgebiete umfassen zusammen 69 Länder (nicht: Bsal in 69 Ländern nachgewiesen) | weltweit, einschl. Gefangenschaft und Labor, Datenschluss März 2021 | [castro-monzon-2022-bsal-wirte, S. 475, 477] |
+| Bsal im Freiland positiv | 9 von 31 untersuchten Ländern; in Europa 4 von 15 (NL, BE, DE, ES) | Datenschluss März 2021 | [castro-monzon-2022-bsal-wirte, S. 477] |
+| Bekannte Wirtsarten Deutschland | 8 von 9 Schwanzlurcharten; 6 Arten im Freiland infiziert | Datenschluss März 2021 | [castro-monzon-2022-bsal-wirte, Tab. 2, S. 480] |
 
 ## Salamanderpest (Bsal)
 
-- **Was sie ist:** Ein Chytridpilz, der eine tödliche Hauterkrankung bei Schwanzlurchen auslöst; vermutlich über den Heimtierhandel aus Ostasien eingeschleppt [spitzen-van-der-sluijs-2016-bsal, S. 1286]. Infizierte Feuersalamander sterben oft innerhalb einer Woche; Frösche und Kröten erkranken nicht, können den Pilz aber übertragen [franz-2023-feuersalamander-blw, S. 57].
-- **Wirte im Freiland (Stand 2016):** Feuersalamander, Bergmolch (*Ichthyosaura alpestris*) und Teichmolch (*Lissotriton vulgaris*) [spitzen-van-der-sluijs-2016-bsal, S. 1287]. Die meisten bekannten Wirte gehören zu den Echten Salamandern und Molchen sowie den Lungenlosen Salamandern [castro-monzon-2022-bsal-wirte, Zusammenfassung].
-- **Ausbreitung in Deutschland:** in der Eifel seit mindestens 2004; Massensterben im Ruhrgebiet; 2018 erstmals in Rheinland-Pfalz; inzwischen auch in Bayern [rlz-2020-feuersalamander, S. 2]. In Bayern seit 2020, betroffen sind der Steigerwald und das Unterallgäu [franz-2023-feuersalamander-blw, S. 57]. Nach der Thüringer Roten Liste waren Schwanzlurch-Populationen in Thüringen bis zum Redaktionsschluss 2021 nicht mit Bsal befallen [tlubn-2021-rote-listen-thueringen, S. 80]. Dieselbe Stelle beziffert den Bsal-Verlust in den Niederlanden mit nahezu 95 % der Feuersalamander-Populationen (Martel et al. 2013; Spitzen-van der Sluijs et al. 2013) [tlubn-2021-rote-listen-thueringen, S. 80] – eine andere Bezugsgröße als die 99,9 % Rückgang einer einzelnen Population.
+- **Was sie ist:** Ein Chytridpilz, der eine tödliche Hauterkrankung bei Schwanzlurchen auslöst; vermutlich über den Heimtierhandel aus Ostasien eingeschleppt [spitzen-van-der-sluijs-2016-bsal, S. 1286]. Infizierte Feuersalamander sterben oft innerhalb einer Woche; Frösche und Kröten erkranken nicht, können den Pilz aber übertragen [franz-2023-feuersalamander-blw, S. 57]. Die Literaturübersicht von 2022 stützt das nur eingeschränkt: Todesfälle bei Froschlurchen fand sie in ihren Daten nicht, im Versuch waren aber erst 10 Froschlurcharten getestet, und eine nach ihrem Datenschluss erschienene Arbeit wies eine tödliche Erkrankung bei einem amerikanischen Laubfrosch nach [castro-monzon-2022-bsal-wirte, S. 480–482].
+- **Wirte im Freiland (Stand 2016):** Feuersalamander, Bergmolch (*Ichthyosaura alpestris*) und Teichmolch (*Lissotriton vulgaris*) [spitzen-van-der-sluijs-2016-bsal, S. 1287]. **Stand März 2021:** im Freiland positiv außerdem Kammmolch (*Triturus cristatus*), Fadenmolch (*Lissotriton helveticus*) und Grasfrosch (*Rana temporaria*); Todesfälle im Freiland nur bei Feuersalamander und Bergmolch, in Gefangenschaft oder im Versuch auch bei Kamm-, Faden- und Teichmolch [castro-monzon-2022-bsal-wirte, Tab. 1, S. 478, 482]. Fast alle bekannten Wirte (64 von 67) sind Schwanzlurche, Todesfälle gab es nur bei Echten Salamandern und Molchen (Salamandridae) sowie Lungenlosen Salamandern (Plethodontidae) [castro-monzon-2022-bsal-wirte, S. 477, 480].
+- **Ausbreitung in Deutschland:** in der Eifel seit mindestens 2004 (ein Museumsbeleg aus Deutschland von 2004 ist der früheste europäische Nachweis [castro-monzon-2022-bsal-wirte, S. 477]); Massensterben im Ruhrgebiet; 2018 erstmals in Rheinland-Pfalz; inzwischen auch in Bayern [rlz-2020-feuersalamander, S. 2]. In Bayern seit 2020, betroffen sind der Steigerwald und das Unterallgäu [franz-2023-feuersalamander-blw, S. 57]. Nach der Thüringer Roten Liste waren Schwanzlurch-Populationen in Thüringen bis zum Redaktionsschluss 2021 nicht mit Bsal befallen [tlubn-2021-rote-listen-thueringen, S. 80]. Dieselbe Stelle beziffert den Bsal-Verlust in den Niederlanden mit nahezu 95 % der Feuersalamander-Populationen (Martel et al. 2013; Spitzen-van der Sluijs et al. 2013) [tlubn-2021-rote-listen-thueringen, S. 80] – eine andere Bezugsgröße als die 99,9 % Rückgang einer einzelnen Population.
 - **Gegenmittel:** Wirksame Gegenmaßnahmen sind nicht bekannt; wichtigstes Ziel ist, die Ausbreitung zu bremsen: Amphibien nicht anfassen, auf befestigten Wegen bleiben, Hunde anleinen, Gewässer und Ufer nicht betreten [franz-2023-feuersalamander-blw, S. 57]. Hygienemaßnahmen sollen in allen Feuersalamander-Gebieten gelten [rlz-2020-feuersalamander, S. 3].
 
 ## Schutzstatus
@@ -74,7 +76,7 @@ Der Feuersalamander ist unter den heimischen Lurchen am engsten an den Wald gebu
 - Habitat: Laub- oder Laubmischwald mit Quellbach im Umkreis von etwa 500 m (Wanderdistanz als grober Richtwert).
 - Fortpflanzung: 10–70 Larven je Weibchen, drei Monate Larvenzeit; Larvenverluste bei Austrocknung der Quellbäche und bei Starkregen.
 - Störung: Holzernte im Sommerhalbjahr und Befahrung nachts als Mortalitätsfaktor.
-- Bsal als seltenes, aber katastrophales Ereignis: Populationseinbruch bis 99,9 % in wenigen Jahren.
+- Bsal als seltenes, aber katastrophales Ereignis: Populationseinbruch bis 99,9 % in wenigen Jahren. Betroffen sein können alle heimischen Molche (Berg-, Kamm-, Teich-, Fadenmolch); im Freiland tödlich belegt sind bisher nur Feuersalamander und Bergmolch [castro-monzon-2022-bsal-wirte, Tab. 1, S. 482].
 
 
 ## Ergänzung: Raumnutzung und Waldamphibien (Stand 2026-12-20)
