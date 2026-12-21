@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Vier Betriebsthemen: Rechtsschutz und Streitkosten, Feinerschließungsrichtlinien im Ländervergleich, Fallzahlen zu Walddelikten, Weihnachtsbäume und Schmuckreisig (190 Kennzahlen).
 - Wildkameras: Eintrag zu Leistung, Messfehler, Praxis und Kosten (42 Kennzahlen); Datenschutz-Eintrag um die Thüringer Aufsichtspraxis ergänzt.
 - Jagd und Wildschutz: Einträge zu Zählverfahren beim Schalenwild, Weisergattern, Ansitzeinrichtungen, Kirrung mit Fütterung und Luderplatz sowie Äsungsflächen; Eintrag zu Zaun und Einzelschutz vertieft (232 Kennzahlen).
 - Offenland: sieben Einträge zu allen trockenen und frischen Nichtwaldflächen mit Übergängen, Pflege, Förderung und Recht (266 Kennzahlen); Eintrag zu Jagdhunden (35 Kennzahlen).

@@ -19,45 +19,45 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 481**, davon 127 mit Vorrang; 150 mit DOI, 55 mit ISBN, 85 mit freier Fassung.
+**Werke gesamt: 490**, davon 130 mit Vorrang; 154 mit DOI, 55 mit ISBN, 85 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
 | Waldbau, Dauerwald und Plenterwald | 31 | 8 |
 | Wachstum, Ertrag, Standort und Relief | 23 | 1 |
-| Boden, Wasser und Kohlenstoff | 29 | 10 |
+| Boden, Wasser und Kohlenstoff | 30 | 10 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 33 | 10 |
 | Wild, Jagd, Verbiss und Schäle | 148 | 55 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 38 | 6 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 17 | 2 |
 | Arten, Totholz, Naturschutz und Rewilding | 54 | 14 |
-| Recht, Betrieb, Ökonomie und Holzernte | 60 | 4 |
-| Amtliche Dokumente, Daten und Landesrecht | 48 | 17 |
+| Recht, Betrieb, Ökonomie und Holzernte | 67 | 6 |
+| Amtliche Dokumente, Daten und Landesrecht | 49 | 18 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 222 |
-| teilweise bestätigt | 182 |
-| unbestätigt | 77 |
+| verifiziert | 226 |
+| teilweise bestätigt | 185 |
+| unbestätigt | 79 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 108 |
+| Bezahlschranke | 113 |
 | nur gedruckt | 95 |
-| frei, von Hand abrufbar | 150 |
-| nicht veröffentlicht | 36 |
-| Zugang ungeklärt | 92 |
+| frei, von Hand abrufbar | 151 |
+| nicht veröffentlicht | 38 |
+| Zugang ungeklärt | 93 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 86 |
+| amtlich | 89 |
 | bericht | 57 |
-| buch | 56 |
+| buch | 57 |
 | buchkapitel | 14 |
 | datensatz | 13 |
 | dissertation | 15 |
-| sonstiges | 36 |
-| zeitschriftenartikel | 204 |
+| sonstiges | 37 |
+| zeitschriftenartikel | 208 |
 
 ## Legende
 
@@ -666,6 +666,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ### Recht, Betrieb, Ökonomie und Holzernte
 
+- **Belau, Till; Fröba, Norbert; Klug, Uwe; Köhler, Kristof; Krön, Katharina; Lange, Kurt; Lüttmann, Ralf; Oelkers, Bernd; Sauer, Norbert; Schroers, Jan Ole; Seils, Nils; Strübbe, Holger; Uhte, Ralf (2019):** Weihnachtsbaumanbau: Betriebswirtschaftliche und produktionstechnische Kalkulationen. Kuratorium für Technik und Bauwesen in der Landwirtschaft e. V. (KTBL), Darmstadt. Darmstadt: KTBL. (KTBL-Datensammlung).
+  Fundort <https://www.ktbl.de/>
+  Hindernis: Bezahlschranke (Gedruckte Datensammlung (rund 280 Seiten, laut Fachpresse 2019 für 26 € beim KTBL); frei ist nur eine 15-seitige Leseprobe. Die begleitende Excel-Anwendung soll kostenlos auf ktbl.de liegen, wurde aber nicht gefunden.). Wofür: Leistungen, Direktkosten, Arbeitserledigungskosten, direktkostenfreie Leistung und Annuität je ha für Nordmanntanne und Blaufichte (konventionell, ökologisch, Hanglage) als Grundlage der Simulationsoption Weihnachtsbaumkultur und der Schnittgrünerlöse; laufende Pflegekosten der Kulturjahre 2–10.
+  Nachweis: teilweise bestätigt – Leseprobe des Verlags mit Titelei und Impressum (© KTBL 2019): https://www.ktbl.de/fileadmin/produkte/leseprobe/19525excerpt.pdf; Umfang und Preis laut TASPO 29.3.2019: https://www.ktbl.de/fileadmin/user_upload/Artikel/Datensammlung/TASPO_2019.pdf.
+  Anmerkung: Leseprobe ausgewertet (Steckbrief ktbl-2019-weihnachtsbaumanbau-leseprobe). ISBN nicht ermittelt, der Katalog der Nationalbibliothek war nicht erreichbar. Produktnummer beim KTBL vermutlich 19525 (Dateiname der Leseprobe).
+  Suche: `KTBL Datensammlung "Weihnachtsbaumanbau" Betriebswirtschaftliche und produktionstechnische Kalkulationen 2019` · Kennung: `belau-2019-ktbl-weihnachtsbaumanbau`
 - **Czychowski, M.; Reinhardt, M. (o. J.):** Wasserhaushaltsgesetz. Kommentar.
   Hindernis: Bezahlschranke. Wofür: Auslegung von Gewässerausbau (§ 67), Benutzung durch Grundwasserstau (§ 9 Abs. 2 Nr. 1), § 37 WHG und Ausnahmen kleiner Gräben (§ 2 Abs. 2) – die offenen Streitpunkte beim Grabenverschluss.
   Nachweis: unbestätigt.
@@ -686,6 +692,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Literaturverzeichnis Cremer 2008, INFOR-Projekt 107 https://www.papierindustrie.de/fileadmin/0002-PAPIERINDUSTRIE/07_Dateien/2_Extranet/06_INFOR/INFOR_107_Lang.pdf.
   Anmerkung: Dort zitiert als „LÜTHY, C. (1997b): Holzrücken mit Forwarder. Wald und Holz, Nr. 4, S. 33–35“. Begleitend genannt: Lüthy, Näf, Thees, Lemm (1997): Kalkulationsgrundlage für das Holzrücken mit Forwarder (WSL, interner Bericht).
   Suche: `"Holzrücken mit Forwarder" Lüthy "Wald und Holz" 1997` · Kennung: `luethy-1997-holzruecken-forwarder`
+- **Sauter, Philipp A.; Möllmann, Torsten B.; Anastassiadis, Friederike; Mußhoff, Oliver; Möhring, Bernhard (2016):** To insure or not to insure? Analysis of foresters' willingness-to-pay for fire and storm insurance. *Forest Policy and Economics* 73: 78–89.
+  DOI [10.1016/j.forpol.2016.08.005](<https://doi.org/10.1016/j.forpol.2016.08.005>) · ISSN 1389-9341 · Fundort <https://www.sciencedirect.com/science/article/pii/S1389934116302532>
+  Hindernis: Bezahlschranke (Elsevier-Abonnement; keine freie Fassung bei IDEAS/RePEc verzeichnet). Wofür: Einzige deutsche Studie zur Zahlungsbereitschaft von Forstbetrieben (137 Befragte) für Brand- und Sturmversicherung; Wirkung von Prämienzuschüssen und Katastrophenhilfen auf die Abschlussbereitschaft; möglicherweise Angaben zur Versicherungsdichte in Deutschland (alltag/versicherungen.md).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.forpol.2016.08.005; IDEAS https://ideas.repec.org/a/eee/forpol/v73y2016icp78-89.html.
+  Anmerkung: Zusammenfassung gelesen: geringe Zahlungsbereitschaft, Brand höher als Sturm, bedingungslose Hilfen senken, Prämienzuschüsse erhöhen die Bereitschaft.
+  Suche: `"To insure or not to insure" Sauter Möhring 2016 Forest Policy and Economics` · Kennung: `sauter-2016-insure-or-not`
 
 ### Amtliche Dokumente, Daten und Landesrecht
 
@@ -705,6 +717,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Open-Data-Standortskarte mit codierten Feldern ohne Legende: WMS „FORST“ https://www.geoproxy.geoportal-th.de/geoproxy/services/forst/FORST?REQUEST=GetCapabilities&service=WMS&version=1.3.0.
   Anmerkung: Genaue Bezeichnung und Fassung der Thüringer Anleitung nicht ermittelt; Titel ist Arbeitstitel. Thüringen kartiert nach dem ostdeutschen Verfahren für Mittelgebirge/Hügelland.
   Suche: `Anleitung forstliche Standortskartierung Thüringen Legende Standortskarte Nährkraftstufe ThüringenForst FFK Gotha` · Kennung: `thueringenforst-laufend-kartieranleitung-standort`
+- **ThüringenForst – Anstalt öffentlichen Rechts (o. J.):** Interne Vorgaben zu Holzernte, Befahrung und Bodenschutz im Staatswald (Dienstordnung, Merkblatt oder Qualitätsanforderungen an Unternehmer; Titel nicht ermittelt).
+  Hindernis: Zugang ungeklärt (Weder auf thueringenforst.de noch in Archivfassungen gefunden; Vergabeunterlagen nur über die Zentrale Vergabestelle). Wofür: Thüringer Vorgaben zu Gassenbreite, Spurtiefe, Abbruch, Bändern und Befahrbarkeit nach Standort; die DO Waldbau regelt nur das Arbeitsfeld von 20 m (Eintrag verfahren/feinerschliessung-richtlinien-laendervergleich).
+  Nachweis: unbestätigt.
+  Anmerkung: Existenz nicht belegt; Vergleichsstücke: Sachsenforst QA_HE&RUE 2.0 (2018), Wald und Holz NRW Bodenschutzrichtlinie (2013).
+  Suche: `ThüringenForst Bodenschutz Holzernte Rückegasse Spurtiefe Dienstordnung Qualitätsanforderungen Unternehmer` · Kennung: `thueringenforst-vorgaben-holzernte-bodenschutz`
 - **ThüringenForst – Anstalt öffentlichen Rechts (2013):** Dienstordnung Jagd (DO Jagd), Anlage 8a: Abgeltung des Jagdaufwandes und des Jagdhundeaufwandes (mit Anlage 8b: Antrag auf Abgeltung des jährlichen Jagdhundeaufwandes).
   Hindernis: nicht veröffentlicht (In der als Anlage zu Drs. 6/4860 veröffentlichten DO Jagd (Stand 26.03.2013) sind Anlage 7, 8a und 8b nur als „Interne Regelung der LFA“ ausgewiesen, ohne Text; eine aktuelle Fassung oder ein Merkblatt für externe Hundeführer wurde frei nicht gefunden.). Wofür: Originalbeleg der ThüringenForst-Hundeentschädigung (Tagessatz je Hund, Pauschalen bei Tod nach Alter, Tierarztkostenbeteiligung), die bisher nur aus der Presse (walch-2023-pirsch-hundeentschaedigung) bekannt ist; Kosten der Bewegungsjagd im Staatswald für die Simulation.
   Nachweis: teilweise bestätigt – Thüringer Landtag Drs. 6/4860, Anlage DO Jagd, Nr. 5.2.2 und S. 31 https://parldok.thueringer-landtag.de/ParlDok/dokument/65136/situation-der-jagd-und-waldbewirtschaftung-in-s.
@@ -991,11 +1008,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Titel ist Arbeitstitel.
   Suche: `Forstamt Hachenburg Wasserrückhalt Grabenstau Abflussmessung` · Kennung: `wald-allianz-laufend-abflussmessung-hachenburg`
-- **ForstBW / Landesforstverwaltung Baden-Württemberg (o. J.):** Richtlinie Feinerschließung (Baden-Württemberg).
-  Hindernis: Zugang ungeklärt (Bei Websuche am 21.12.2026 nicht als Dokument gefunden; nur Auszüge in Lehrmaterial und Hinweise auf waldwissen.net). Wofür: Prüfen, ob Baden-Württemberg die Rückung ab einer bestimmten Gleistiefe (genannt 40 cm) einstellt, und Gassenabstände sowie Kalamitätsregeln belegen (FC-Z15).
-  Nachweis: teilweise bestätigt – waldwissen.net, Befahrung von Sturmwurfflächen (Grundsätze Baden-Württemberg) https://www.waldwissen.net/de/technik-und-planung/forsttechnik-und-holzernte/bodenschutz/befahrung-von-sturmwurfflaechen.
-  Anmerkung: Jahr und genauer Titel unbestätigt; in der Praxisliteratur oft „Richtlinie Feinerschließung“ von 2003 genannt (nicht verifiziert).
-  Suche: `"Richtlinie Feinerschließung" ForstBW Rückegassen Gleistiefe` · Kennung: `forstbw-richtlinie-feinerschliessung`
 - **Gebhardt, Timo; Häberle, Karl-Heinz; Matyssek, Rainer; Schulz, Christoph; Ammer, Christian (2014):** The more, the better? Water relations of Norway spruce stands after progressive thinning. *Agricultural and Forest Meteorology* 197: 235–243.
   DOI [10.1016/j.agrformet.2014.05.013](<https://doi.org/10.1016/j.agrformet.2014.05.013>)
   Hindernis: Bezahlschranke. Wofür: Begutachtete Fassung des Durchforstungsversuchs Pfeffenhausen mit längerer Messreihe; Dauer der Durchforstungswirkung auf Wasserhaushalt.
@@ -1027,6 +1039,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (Wiley). Wofür: Modellierte Zunahme von Jahres- und 10-jährlichen Hochwassern durch Forstwege (bisher nur sekundär: +2,2–9,5 % bzw. +2,9–12,2 %).
   Nachweis: verifiziert – Crossref-Suche, DOI 10.1002/1096-9837(200102)26:2<115::aid-esp166>3.0.co;2-o.
   Suche: `La Marche Lettenmaier 2001 forest roads flood flows Deschutes` · Kennung: `lamarche-lettenmaier-2001-forstwege-hochwasser`
+- **Niedersächsische Landesforsten (NLF) (o. J.):** Bodenschutzmerkblatt der Niedersächsischen Landesforsten (Titel und Jahr nicht ermittelt).
+  Hindernis: nicht veröffentlicht (Betriebsinterne Vorgabe; im Netz nicht gefunden, nur in der LÖWE-Bilanz 2016 erwähnt). Wofür: Höchste tolerierbare Spurtiefe je der vier Befahrungsrisikostufen und Abbruchregeln im Landeswald Niedersachsen; Vorlage für Befahrbarkeitsklassen und Abbruchwahrscheinlichkeit in der Simulation (Eintrag verfahren/feinerschliessung-richtlinien-laendervergleich).
+  Nachweis: teilweise bestätigt – Erwähnt in: Niedersächsische Landesforsten (2016), 25 Jahre ökologische Waldentwicklung, Aus dem Walde Heft 60, S. 15 und S. 67, https://www.ml.niedersachsen.de/download/109760/.
+  Anmerkung: Ebenda genannt: Merkblatt zur Vermeidung von Wasserschäden im Bergland.
+  Suche: `Niedersächsische Landesforsten Bodenschutzmerkblatt Risikostufen Spurtiefe Befahrungsrisikokarte` · Kennung: `nlf-bodenschutzmerkblatt-befahrung`
 - **Reichardt, M. (2002):** Bodenschäden durch Forstmaschinen: Erfassung von natürlichen Regenerationsprozessen auf einer befahrenen Fläche.
   Hindernis: nicht veröffentlicht (Abschlussarbeit, nicht im Handel; ggf. über die Universität Trier). Wofür: Primärwerte zur Minderung der Versickerung nach einer und fünf Überfahrten (−26 % / −58 %, bisher nur sekundär).
   Nachweis: teilweise bestätigt – Literaturverzeichnis in Müller 2024, Mitteilungen FAWF Nr. 90/23 (https://repository.publisso.de/resource/frl:6483926/data); Vorname nicht ermittelt.
@@ -1040,6 +1057,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke. Wofür: Wie lange und wie stark Durchforstung Wasserversorgung und Trockenresistenz verbessert; Abklingzeit für die Simulation.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.foreco.2016.07.046.
   Suche: `Sohn Saha Bauhus 2016 thinning drought meta-analysis` · Kennung: `sohn-2016-durchforstung-trockenstress-metaanalyse`
+- **Sächsisches Staatsministerium für Energie, Klimaschutz, Umwelt und Landwirtschaft (SMEKUL) (2021):** Erlass zu Rückegassenabständen im Landeswald – Umstellung auf einen einheitlichen Gassenabstand von 40 Metern (m) vom 15. Januar 2021 (Az.: 36-8533/2/12).
+  Hindernis: nicht veröffentlicht (Nicht frei veröffentlicht gefunden; ein Folgeerlass von 2024 liegt in einem zugangsgeschützten Bereich von natur.sachsen.de). Wofür: Wortlaut, Begründung und Ausnahmen der 40-m-Regel im sächsischen Landeswald als Vergleich für Thüringen (Eintrag verfahren/feinerschliessung-richtlinien-laendervergleich).
+  Nachweis: teilweise bestätigt – Titel, Datum und Aktenzeichen aus dem Suchmaschinen-Auszug des Folgeerlasses „Rückegassenabstand bei Artenschutzmaßnahmen“ (2024), https://www.natur.sachsen.de/extranet/birkhuhnschutz/SMEKUL-Erlass_Rueckegassenabstand-bei-Artenschutzmassnahmen_240920.pdf (zugangsgeschützt, nicht gelesen).
+  Anmerkung: Dazu der Folgeerlass von 2024 zu Ausnahmen bei Artenschutzmaßnahmen (z. B. Birkhuhn), ebenfalls nicht gelesen.
+  Suche: `"Rückegassenabständen im Landeswald" Erlass 2021 SMEKUL 40 Meter 36-8533/2/12` · Kennung: `smekul-2021-erlass-rueckegassenabstand-40m`
 - **Wahren, A.; Schwärzel, K.; Feger, K.-H. (2012):** Potentials and limitations of natural flood retention by forested land in headwater catchments: evidence from experimental and model studies. *Journal of Flood Risk Management* 5(4): 321–335.
   DOI [10.1111/j.1753-318X.2012.01152.x](<https://doi.org/10.1111/j.1753-318X.2012.01152.x>)
   Hindernis: Zugang ungeklärt (Zugang beim Verlag nicht geprüft). Wofür: Zusammenfassung von Messung und Modell zur Grenze des Hochwasserrückhalts durch Wald im Erzgebirge nach 2002.
@@ -1779,6 +1801,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Existenz der Ausgaben nicht nachgewiesen; Reihe belegt bis Quartal II 2021 (Steckbrief stmelf-2021-holzmarktberichte-quartal).
   Suche: `StMELF Holzmarktbericht I. Quartal 2022 Bayern` · Kennung: `stmelf-2022-holzmarktbericht-q4-2021-q1-2022`
+- **Brunette, M.; Holecy, J.; Sedliak, M.; Tucek, J.; Hanewinkel, M. (2015):** An actuarial model of forest insurance against multiple natural hazards in fir (Abies Alba Mill.) stands in Slovakia. *Forest Policy and Economics* 55: 46–57.
+  DOI [10.1016/j.forpol.2015.03.001](<https://doi.org/10.1016/j.forpol.2015.03.001>) · ISSN 1389-9341
+  Hindernis: Bezahlschranke. Wofür: Primärbeleg für die Aussage, in Deutschland sei der versicherte Waldanteil ähnlich gering wie in Frankreich (< 4 %); versicherungsmathematisches Prämienmodell für mehrere Naturgefahren (alltag/versicherungen.md, Kennzahl vr-versicherte-privatwaldflaeche-de).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.forpol.2015.03.001.
+  Suche: `Brunette Holecy Hanewinkel 2015 actuarial model forest insurance Slovakia` · Kennung: `brunette-2015-actuarial-forest-insurance`
 - **Bundesministerium der Finanzen (BMF) (2000):** Richtlinien für die Ermittlung und Prüfung des Verkehrswertes von Waldflächen und für Nebenentschädigungen (Waldwertermittlungsrichtlinien 2000 – WaldR 2000).
   Hindernis: Bezahlschranke (Beilage zum Bundesanzeiger Nr. 168; nur Bundesanzeiger-Archiv bzw. Datenbanken). Wofür: Bundesfassung der Waldwertermittlung (Verkehrswert, Nebenentschädigungen).
   Nachweis: teilweise bestätigt – NWB-Datenbank https://datenbank.nwb.de/Dokument/1344/.
@@ -1854,6 +1881,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Literaturangaben [6] und [7] in Hein u. a. 2021, AFZ-DerWald 17/2021 https://theforestcleanup.de/wp-content/uploads/2021/09/AFZ_Graf_Wuchshuellen_05_2021.pdf; Band, Heft und Seiten nur aus Suchmaschinenauszug.
   Anmerkung: In Crossref nicht gefunden; Autorenliste von Teil II möglicherweise kürzer.
   Suche: `"Zur rechtlichen Situation von Wuchshüllen in der Waldbewirtschaftung" Allgemeine Forst- und Jagdzeitung 191` · Kennung: `hein-2020-rechtliche-situation-wuchshuellen`
+- **Holecy, Jan; Hanewinkel, Marc (2006):** A forest management risk insurance model and its application to coniferous stands in southwest Germany. *Forest Policy and Economics* 8(2): 161–174.
+  DOI [10.1016/j.forpol.2004.05.009](<https://doi.org/10.1016/j.forpol.2004.05.009>) · ISSN 1389-9341 · Fundort <https://ideas.repec.org/a/eee/forpol/v8y2006i2p161-174.html>
+  Hindernis: Bezahlschranke. Wofür: Risikogerechte Versicherungsprämien für Nadelholzbestände in Südwestdeutschland nach Alter und Baumart; Grundlage für eine Prämienkalkulation in der Simulation (alltag/versicherungen.md).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.forpol.2004.05.009.
+  Suche: `Holecy Hanewinkel 2006 forest management risk insurance model southwest Germany` · Kennung: `holecy-2006-forest-risk-insurance-model`
 - **Kaiser, B.; Sturm, K. (1999):** Betriebsvergleich Stadtwald Lübeck (Arbeitstitel).
   Hindernis: Zugang ungeklärt (Fundort und Veröffentlichungsform unbekannt). Wofür: Früher Wirtschaftlichkeitsvergleich des Lübecker Konzepts der naturnahen Waldnutzung.
   Nachweis: unbestätigt.
@@ -1899,6 +1931,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/1103695991.
   Anmerkung: Sonderheft der AFZ-DerWald vom 30.05.2016, 119 S.
   Suche: `17. KWF-Tagung Tagungsführer Roding 2016 AFZ-DerWald 10/11` · Kennung: `kwf-2016-tagungsfuehrer-17`
+- **Landtag Brandenburg; Ministerium für Landwirtschaft, Umwelt und Klimaschutz Brandenburg (Antwort) (2022):** Antwort der Landesregierung auf eine Kleine Anfrage zu Holzdiebstahl in Brandenburgs Wäldern (7. Wahlperiode).
+  Hindernis: Zugang ungeklärt (Drucksachennummer nicht ermittelt; in Suchmaschinen nicht auffindbar, nur aus Pressebericht bekannt). Wofür: Polizeiliche Fallzahl (laut Presse 74 Fälle 2021) und Schadenssumme (über 65.000 €) für Holzdiebstahl in einem ostdeutschen Flächenland; Vergleichswert für das Ereignis Holzdiebstahl in alltag/walddelikte-fallzahlen.md.
+  Nachweis: unbestätigt.
+  Anmerkung: Titel ist Arbeitstitel; Existenz nur aus einem Zeitungsbericht (taz, 2022) abgeleitet.
+  Suche: `Landtag Brandenburg Kleine Anfrage Holzdiebstahl 2022 Antwort Vogel Brennholz Polizei 74 Fälle` · Kennung: `lt-bb-2022-holzdiebstahl-brandenburg`
 - **Landwirtschaftskammer Österreich (2022):** Holzmarktbericht der LK Österreich, Oktober 2022 (mit Preistabelle nach Bundesländern).
   Hindernis: Zugang ungeklärt (Ältere Holzmarktberichte auf lko.at nicht mehr auffindbar (ooe.lko.at liefert HTTP 410); nur Nutzerabschrift gelesen). Wofür: Originalwerte für Kiefer 2a+ je Bundesland 2022 als Vergleichsbasis zu Dezember 2026 (FC-AA04, österreichische Lesart).
   Nachweis: teilweise bestätigt – Wiedergabe mit Quellenangabe LKO Forst in https://www.meinbezirk.at/gmuend/c-regionauten-community/holzpreise_a5666200.
@@ -1976,6 +2013,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/1065401965.
   Anmerkung: Kurzfassungen gelesen: vogl-2015-innovative-waldprojekte-lwf, vogl-2023-waldpaedagogik-25-jahre-lwf.
   Suche: `"Innovative Waldprojekte" Vogl Mandl Meixner Klatt oekom 2015` · Kennung: `vogl-2015-innovative-waldprojekte-buch`
+- **Weyhrauch, Willy (2026):** Holzdiebstahl im Wald in Sachsen-Anhalt (Bericht in der Ostdeutschen Allgemeinen, 27.10.2026).
+  Fundort <https://www.berliner-zeitung.de/article/sachsen-anhalt-holzdiebstahl-harz-wald-10534931>
+  Hindernis: Bezahlschranke. Wofür: Vollständige Angaben des Wirtschaftsministeriums und der Polizei Sachsen-Anhalt (Fallzahlen, Schaden 2022/2023, betroffene Region, Gegenmaßnahmen); bisher nur der frei lesbare Anfang ausgewertet.
+  Nachweis: teilweise bestätigt – Artikelseite selbst geöffnet (Vorspann frei): https://www.berliner-zeitung.de/article/sachsen-anhalt-holzdiebstahl-harz-wald-10534931.
+  Anmerkung: Titel sinngemäß; genaue Überschrift hinter der Bezahlschranke nicht geprüft.
+  Suche: `Ostdeutsche Allgemeine Holzdiebstahl Sachsen-Anhalt Harz Wirtschaftsministerium Festmeter Oktober 2026` · Kennung: `weyhrauch-2026-holzdiebstahl-sachsen-anhalt`
 - **Wippel, Bernd (2015):** Praxisnahe Anhaltswerte für die mechanisierte Holzernte.
   Hindernis: Zugang ungeklärt (Abschlussbericht, im Netz nicht gefunden). Wofür: Leistungs- und Kostenwerte aus 48 Holzerntemaßnahmen in Baden-Württemberg (vollmechanisiert, mit Zufällen, mit Vorrücken) mit KWF-Kostensätzen (Harvester 188,04, Forwarder 119,16 €/MAS); bisher nur über kwf-lwf-unique-2022-bestharvest (S. 9, 12) belegt.
   Nachweis: teilweise bestätigt – Literaturverzeichnis des BestHarvest-Schlussberichts (KWF 2022) https://kwf2020.kwf-online.de/wp-content/uploads/2022/04/Abschlussbericht-BestHarvest-2022-02-28.pdf.
@@ -2643,6 +2686,11 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Hindernis: frei, von Hand abrufbar (Downloadcenter skriptgesteuert; direkter PDF-Link liefert HTTP 404). Wofür: Waldpreise je m² in Hessen und im Odenwald, um die Angebotspreise 1–3 €/m² (FC-AA10) mit Kaufpreisen zu vergleichen.
   Nachweis: teilweise bestätigt – Downloadcenter https://gds.hessen.de (Eintrag sichtbar, Datei nicht abrufbar).
   Suche: `"Immobilienmarktbericht Hessen 2026" forstwirtschaftliche Flächen` · Kennung: `gutachterausschuss-he-2026-immobilienmarktbericht`
+- **Zhang, Daowei; Stenger, Anne (2014):** Timber insurance: perspectives from a legal case and a preliminary review of practices throughout the world. *New Zealand Journal of Forestry Science* 44(Suppl 1): S9.
+  DOI [10.1186/1179-5395-44-S1-S9](<https://doi.org/10.1186/1179-5395-44-S1-S9>) · ISSN 1179-5395
+  Hindernis: frei, von Hand abrufbar (Zeitschrift ist frei zugänglich, die Verlagsseite leitet automatische Abrufe aber auf eine Anmeldeseite um). Wofür: Länderübersicht zum versicherten Waldanteil und zu Versicherungsmodellen weltweit; prüfen, ob Deutschland mit einer Zahl vorkommt (alltag/versicherungen.md).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1186/1179-5395-44-S1-S9.
+  Suche: `Zhang Stenger 2014 Timber insurance preliminary review of practices throughout the world` · Kennung: `zhang-2014-timber-insurance-review`
 
 ### Amtliche Dokumente, Daten und Landesrecht
 

@@ -935,3 +935,13 @@ Neuer Eintrag `wild-jagd/wildkameras.md` (Leistung, Dichteschätzung, Praxis, Ko
 - **Rechtlich offen:** Rechte des Waldeigentümers gegenüber Kameras des Jagdpächters oder Dritter; Einordnung von Kameras des Landesforstbetriebs.
 - **Nicht gelesen (nicht frei zugänglich):** die Ursprungsarbeiten zu mehreren Dichteverfahren; sie stehen auf der Beschaffungsliste.
 
+## Nach der Recherche zu vier Betriebsthemen (21.12.2026)
+
+Vier Einträge (Rechtsschutz und Streitkosten; Feinerschließungsrichtlinien im Ländervergleich; Fallzahlen zu Walddelikten; Weihnachtsbäume und Schmuckreisig), 190 Kennzahlen, 41 Quellen.
+
+- **Berichtigt:** Seitenangabe zur Thüringer Dienstordnung Waldbau (S. 13 statt 12).
+- **Noch nachzutragen:** die Plantagenregel aus § 2 ThürWaldG in den Steckbriefen des Waldgesetzes und im Eintrag zum Bundeswaldgesetz; Herkunft der 40 cm Gleistiefe im Faktencheck (Leitfaden von 2022, nicht Landesrichtlinie).
+- **Nicht belegt:** Prämien für Einzelverträge der Waldversicherung und die Versicherungsdichte in Deutschland; Fallzahlen zum Holzdiebstahl (die Kriminalstatistik hat keinen Schlüssel dafür); eine vollständige Deckungsbeitragsrechnung für Weihnachtsbäume; Wirkung von Ortungsgeräten im Holzpolter.
+- **Eigene Rechnung (Schätzung):** Prozesskosten erster Instanz; Erlös je Hektar Weihnachtsbaumkultur vor Kosten.
+- **Für Thüringen ungeregelt:** Gassenbreite, Spurtiefe und Bodenschutz nach Substrat in der Feinerschließung.
+
