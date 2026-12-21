@@ -4,7 +4,7 @@ thema: medien
 status: offen
 stand: 2026-12-20
 geltung: Deutschland (Beispiele aus Bayern, Mecklenburg-Vorpommern, Niederrhein, Baden-Württemberg, Rheinland-Pfalz); Österreich (Steiermark) und Ungarn als Vergleich; Bezug Thüringen
-quellen: [dauerwald-kanal-2024-video-dauerwald-kleinwald, dauerwald-kanal-2025-video-hofmann-kleiner-wald, dauerwald-kanal-2022-video-echter-dauerwald, dauerwald-kanal-2025-video-erste-schritte, dauerwald-kanal-2026-video-waldfuehrung-weinauge, fva-bw-2026-video-podcast-waldbegang, forst-erklaert-2025-video-grundprinzip, dauerwald-kanal-2026-video-aufbauende-waldwirtschaft, dauerwald-bode-2026-youtube, fva-bw-2026-youtube, forst-erklaert-2026-youtube, wald-und-holz-nrw-2026-youtube, moeller-1922-dauerwaldgedanke, allgaier-2017-naturnaher-waldbau-klimawandel, pignatti-2012-baerenthoren, kehl-revermann-2024-tab-waldumbau, hessenmoeller-2018-buchenplenterwald-thueringen, zingg-2011-warum-plentern, zingg-2012-ueberall-plentern, lenk-kenk-2007-sorten-risiken-plenterwald, knoke-2010-dauerwald-oekonomie, hunziker-2015-dauerwald-ueben, fva-2023-ueberfuehrung-buche-bu241, lwf-2020-rechengrundlagen-baumarten, anw-2024-grundsaetze, hessenforst-2021-waldbaufibel, thueringenforst-2015-dienstordnung-waldbau, mueller-kroehling-2014-eichenwaelder-ffh, droessler-2015-buchen-edellaubholz-hainich, tmuenf-2025-frl-forst, thjg-2025, runkel-2022-pferderueckung, fsc-2024-umsetzungshilfe-standard-3-1, pefc-2020-d-1002-1-standards, hartmann-2017-aktive-regeneration-bodenschaeden, schack-kirchner-2015-dbu-regeneration-waldboeden, lwf-2017-merkblatt-38-feinerschliessung, brieger-2021-rueckepferd-vorrueckeraupe, robinson-2024-mother-trees, karst-2023-mykorrhiza-netzwerke, thuerwaldg-2026-amtlich, eva-2026-wald-klimastandard, oeko-institut-2025-faq-co2-zertifikate, bwaldg-2021, thuer-5-dvo-waldg-2014, lwf-2025-tbn-kleinprivatwald-2024, bauhus-2024-einordnung-bwi-2022, waldverband-steiermark-2024-video-dauerwald-altersklassenwald, erdei-utakon-2017-video-thueringenforst-pilis-dauerwald, br-unser-land-2023-video-plenterwald-allgaeu, waldverband-steiermark-2026-video-zukunftsbaum-tanne, br-2026-unser-land, schall-2018-bewirtschaftung-biodiversitaet-buche, ruppert-2014-zielgerichtet-naturverjuengen, lwf-2022-merkblatt-31-spaetfrost, lwf-2019-praxishilfe-baumartenwahl-1, thueringenforst-2026-herkunftsempfehlungen, arenhoevel-2017-fichte-thueringen, hanewinkel-2015-windwurfschaeden, vonwyl-2006-kahlschlag-schweiz, meiwes-2012-vollbaumnutzung-export, pefc-2020-d-1002-1-standards, reif-2014-waldkalkung-naturschutz, heitkamp-2024-bodenschutzkalkung-hessen, lwf-2025-merkblatt-14-borkenkaefer, pflschg-2012, engel-2026-dauerwald-mythos, allgaier-2017-naturnaher-waldbau-klimawandel, lenk-kenk-2007-wachstum-plenterwald]
+quellen: [dauerwald-kanal-2024-video-dauerwald-kleinwald, dauerwald-kanal-2025-video-hofmann-kleiner-wald, dauerwald-kanal-2022-video-echter-dauerwald, dauerwald-kanal-2025-video-erste-schritte, dauerwald-kanal-2026-video-waldfuehrung-weinauge, fva-bw-2026-video-podcast-waldbegang, forst-erklaert-2025-video-grundprinzip, dauerwald-kanal-2026-video-aufbauende-waldwirtschaft, dauerwald-bode-2026-youtube, fva-bw-2026-youtube, forst-erklaert-2026-youtube, wald-und-holz-nrw-2026-youtube, moeller-1922-dauerwaldgedanke, allgaier-2017-naturnaher-waldbau-klimawandel, pignatti-2012-baerenthoren, kehl-revermann-2024-tab-waldumbau, hessenmoeller-2018-buchenplenterwald-thueringen, zingg-2011-warum-plentern, zingg-2012-ueberall-plentern, lenk-kenk-2007-sorten-risiken-plenterwald, knoke-2010-dauerwald-oekonomie, hunziker-2015-dauerwald-ueben, fva-2023-ueberfuehrung-buche-bu241, lwf-2020-rechengrundlagen-baumarten, anw-2024-grundsaetze, hessenforst-2021-waldbaufibel, thueringenforst-2015-dienstordnung-waldbau, mueller-kroehling-2014-eichenwaelder-ffh, droessler-2015-buchen-edellaubholz-hainich, tmuenf-2025-frl-forst, thjg-2025, runkel-2022-pferderueckung, fsc-2024-umsetzungshilfe-standard-3-1, pefc-2020-d-1002-1-standards, hartmann-2017-aktive-regeneration-bodenschaeden, schack-kirchner-2015-dbu-regeneration-waldboeden, lwf-2017-merkblatt-38-feinerschliessung, brieger-2021-rueckepferd-vorrueckeraupe, robinson-2024-mother-trees, karst-2023-mykorrhiza-netzwerke, thuerwaldg-2026-amtlich, eva-2026-wald-klimastandard, oeko-institut-2025-faq-co2-zertifikate, bwaldg-2021, thuer-5-dvo-waldg-2014, lwf-2025-tbn-kleinprivatwald-2024, bauhus-2024-einordnung-bwi-2022, waldverband-steiermark-2024-video-dauerwald-altersklassenwald, erdei-utakon-2017-video-thueringenforst-pilis-dauerwald, br-unser-land-2023-video-plenterwald-allgaeu, waldverband-steiermark-2026-video-zukunftsbaum-tanne, br-2026-unser-land, schall-2018-bewirtschaftung-biodiversitaet-buche, ruppert-2014-zielgerichtet-naturverjuengen, lwf-2022-merkblatt-31-spaetfrost, lwf-2019-praxishilfe-baumartenwahl-1, thueringenforst-2026-herkunftsempfehlungen, arenhoevel-2017-fichte-thueringen, hanewinkel-2015-windwurfschaeden, vonwyl-2006-kahlschlag-schweiz, meiwes-2012-vollbaumnutzung-export, pefc-2020-d-1002-1-standards, reif-2014-waldkalkung-naturschutz, heitkamp-2024-bodenschutzkalkung-hessen, lwf-2025-merkblatt-14-borkenkaefer, pflschg-2012, engel-2026-dauerwald-mythos, allgaier-2017-naturnaher-waldbau-klimawandel, lenk-kenk-2007-wachstum-plenterwald, sauerland-und-leute-2026-dauerwald, wolf-sachsen-nahrungsanalyse, kupferschmid-2016-wolf-waldverjuengung, pefc-thueringen-2025-waldbericht, bverfg-2022-1-bvr-2661-21, rheinschmitt-2024-wind-im-wald]
 ---
 
 # Praxisstimmen: Dauerwald, Plenterwald und Überführung in der Praxis
@@ -26,6 +26,8 @@ Für einen Thüringer Kleinwaldbesitzer brauchbar sind vor allem die handwerklic
 
 **Ergänzung Runde 2 (20.12.2026):** Vier Videos kamen hinzu: zwei Online-Veranstaltungen des Waldverbands Steiermark (Dauerwald gegen Altersklassenwald; Tanne als Zukunftsbaumart), ein BR-Beitrag über bäuerliche Plenterwälder im Westallgäu und ein kurzer Film über die Dauerwald-Zusammenarbeit von ThüringenForst mit einem ungarischen Staatsforstbetrieb. Damit liegt erstmals eine ausführliche forstliche Gegenstimme vor. Ein Forstdirektor eines österreichischen Großprivatbetriebs verteidigt den Altersklassenwald, nennt Dauerwald zunächst nur eine „dauerhafte Bestockung“ und warnt davor, Waldbau zur „Religion“ zu machen [waldverband-steiermark-2024-video-dauerwald-altersklassenwald, 5:38, 7:53]. Seine Kernargumente decken sich weitgehend mit der Kritik in der Wissensbasis: Lichtbaumarten brauchen größere Öffnungen, Artenvielfalt ist eine Frage des Maßstabs, Totholz hängt vom Bewirtschafter ab. Die Tannen-Veranstaltung und der BR-Beitrag zeigen umgekehrt, dass die Schattbaumart Weißtanne gerade von Erziehung unter Schirm, Femel- und Plenterhieben profitiert [waldverband-steiermark-2026-video-zukunftsbaum-tanne, 16:34–17:09; br-unser-land-2023-video-plenterwald-allgaeu, 1:11]. Der Ausgleich bleibt begrenzt: Alle neuen Stimmen kommen aus Verband, Praxis, Sender oder Staatsbetrieb, Wissenschaft nur in einer Diskussionsantwort; zwei Videos beziehen sich auf Österreich; Stimmen aus Naturschutz und Prozessschutz fehlen weiterhin.
 
+**Ergänzung Runde 3 (21.12.2026):** Hinzu kam eine Podcastfolge: Der Bundesvorsitzende der ANW, ein früherer Forstamtsleiter aus dem Sauerland, spricht eine Stunde lang mit einem Regionalpodcast über Dauerwald [sauerland-und-leute-2026-dauerwald]. Er wiederholt die Kernpunkte der übrigen Dauerwald-Stimmen: kein Kahlschlag, Mischung, Alt- und Totholz, angepasste Wildbestände. Neu sind drei Punkte. Er lehnt Stilllegung über wissenschaftliche Zwecke hinaus ab, weil die Buche Mischbaumarten verdränge. Für Kleinbesitzer ohne Geld empfiehlt er, die Sukzession 15–30 Jahre wachsen zu lassen und dann die besten Bäume freizustellen. Windräder im Wald hält er waldbaulich wegen Wasserverlusts für schädlich. Die Folge ist werbend, der Moderator fragt kaum kritisch nach.
+
 ## Grundlagen: was ausgewertet wurde
 
 - **Umfang:** zwölf Videos, zusammen rund siebeneinhalb Stunden (Runde 1: acht Videos, rund fünfeinhalb Stunden; Runde 2: vier Videos, gut zwei Stunden).
@@ -40,6 +42,12 @@ Für einen Thüringer Kleinwaldbesitzer brauchbar sind vor allem die handwerklic
 - **Nicht ausgewertet:** Das ebenfalls ausgewählte Video „Im Wald (Folge 15): Im Dunkelwald“ von Wald und Holz NRW (https://www.youtube.com/watch?v=uIZ21Qp3250) hatte in Runde 1 keine Untertitelspur. Für Runde 2 lag eine maschinell verschriftete Tonspur vor (abgerufen am 20.12.2026). Danach ist es ein Erlebnisfilm für Kinder über eine Nacht im Wald (nachtaktive Tiere, Ansitz, Höhle); mit dunklen Wäldern im waldbaulichen Sinn oder mit Dauerwald hat es nichts zu tun. Es wird deshalb hier weiterhin nicht ausgewertet und hat in diesem Eintrag keinen Steckbrief; zum Kanal siehe [wald-und-holz-nrw-2026-youtube].
 - **Einseitige Auswahl:** Sechs von acht Videos stammen von einem werbenden Kanal. Das FVA-Video behandelt den Dialog zwischen Wald und Wild, nicht den Dauerwald im engeren Sinn. Eine ausführliche forstliche Gegenstimme zum Dauerwald im Kleinwald fehlt in dieser Gruppe; siehe den Verweis in der Kurzfassung.
 - **Ausgleich in Runde 2:** Von zwölf Videos stammen jetzt sechs, also die Hälfte statt drei Viertel, vom Kanal „Dauerwald“. Mit dem Waldverband Steiermark kommt eine abwägende, in Teilen gegenläufige forstliche Stimme hinzu [waldverband-steiermark-2024-video-dauerwald-altersklassenwald]. Neue Schieflagen: Beide Videos des Waldverbands haben österreichische Verhältnisse im Blick (Steillagen, Großprivatwald, steirische Tannenstandorte). Der Pilis-Film und der BR-Beitrag sind werbend bzw. wohlwollend porträtierend, ohne Gegenstimme. Naturschutz-, Prozessschutz- und unabhängige wissenschaftliche Stimmen fehlen in dieser Gruppe weiterhin.
+
+**Ergänzung Runde 3:**
+- **Umfang:** eine weitere Podcastfolge (Regionalpodcast „SauerLand und Leute“, veröffentlicht am 11.12.2026, Länge 1:07:48), davon die ersten 60 Minuten ausgewertet; zusammen jetzt zwölf Videos und eine Podcastfolge.
+- **Textgrundlage:** maschinell verschriftete Audiodatei aus dem Podcast-Feed, verarbeitet am 21.12.2026.
+- **Erkennungsfehler:** Die Namen von Moderator und Gast sind unsicher erkannt (der Gast heißt in der Verschriftung „von der Golds“); ebenso Fachwörter („Borgengäfer“). Zahlen sind als „in der Folge genannt“ zu lesen.
+- **Schieflage:** Die Folge verstärkt das Übergewicht werbender Dauerwald-Stimmen. Eine forstliche Gegenstimme aus Deutschland fehlt weiterhin; ebenso eine Stimme aus dem Prozessschutz, die auf die Kritik an Stilllegung antworten könnte.
 
 ## Übersicht der ausgewerteten Videos und Folgen
 
@@ -57,6 +65,9 @@ Für einen Thüringer Kleinwaldbesitzer brauchbar sind vor allem die handwerklic
 | Dauerwaldwirtschaft – die Zusammenarbeit von ThüringenForst und der Pilis Parkforst AG | Erdei utakon | https://www.youtube.com/watch?v=H-PCADpOe8E | 29.12.2017 | Vertreter des ungarischen Staatsforstbetriebs und von ThüringenForst | Öffentlichkeitsarbeit staatlicher Forstbetriebe; werbend | [erdei-utakon-2017-video-thueringenforst-pilis-dauerwald] |
 | Plenterwälder im Allgäu: Nachhaltige Waldbewirtschaftung aus Tradition | Unser Land (BR) | https://www.youtube.com/watch?v=KDBhPFUyVFw | 22.02.2023 | zwei bäuerliche Waldbesitzer (Bergwald im Westallgäu), Bergwaldberater am Forstamt Kempten | öffentlich-rechtlicher Sender; Porträt mit staatlicher Forstberatung | [br-unser-land-2023-video-plenterwald-allgaeu] |
 | 20260216 Zukunftsbaum Tanne | Waldverband Steiermark (Reihe „Waldmontag“) | https://www.youtube.com/watch?v=S7D7EBQjnZI | 18.02.2026 | Forstfachmann einer forstlichen Ausbildungsstätte, Holzvermarkter des Verbands | Waldbesitzerverband, Bildungseinrichtung; Seminarwerbung | [waldverband-steiermark-2026-video-zukunftsbaum-tanne] |
+| Dauerwald im Sauerland | SauerLand und Leute (Regionalpodcast) | https://letscast.fm/podcasts/sauerland-und-leute-b69980f8/feed | 11.12.2026 | Bundesvorsitzender der ANW, früher 35 Jahre Leiter eines staatlichen Forstamts im Sauerland; Moderator des Regionalpodcasts | werbend für Dauerwald (Verbandsvertreter) | [sauerland-und-leute-2026-dauerwald] |
+
+*Die letzte Zeile der Tabelle ist die Ergänzung Runde 3.*
 
 ## Positionen nach Lager
 
@@ -137,6 +148,17 @@ Für einen Thüringer Kleinwaldbesitzer brauchbar sind vor allem die handwerklic
 - Kern der Weiterbildung ist eine gemeinsame Auszeichnungsübung [erdei-utakon-2017-video-thueringenforst-pilis-dauerwald, 3:24–3:57]. Voraussetzung seien heimische Baumarten und Standorte, die Naturverjüngung zulassen [erdei-utakon-2017-video-thueringenforst-pilis-dauerwald, 5:03].
 - **Einordnung:** Der Film zeigt ThüringenForst als Vermittler des Dauerwalds; das passt zum Leitbild der Dienstordnung (`waldbau/dauerwald.md`). Verfahren, Zahlen oder Ergebnisse nennt er nicht.
 
+### Dauerwald-Verband: ANW-Bundesvorsitz im Regionalpodcast (Runde 3)
+
+Der Gast spricht als Vorsitzender der Arbeitsgemeinschaft Naturgemäße Waldwirtschaft und als langjähriger Leiter eines staatlichen Forstamts [sauerland-und-leute-2026-dauerwald, 0:30; 6:05–6:36]. Lager: forstlicher Fachverband für Dauerwald.
+
+- **Grundsätze statt Rezept:** Die ANW gebe Ziele vor, nicht den Weg; Irrtum gehöre dazu [sauerland-und-leute-2026-dauerwald, 8:15–9:20]. Kahlschlag sei für den Bodenwasserhaushalt ein Desaster [sauerland-und-leute-2026-dauerwald, 9:53–10:58].
+- **Wild als Hauptstörung:** Ohne angepasste Wildbestände verschwänden die Mischbaumarten. Er verlangt, Jagdpächter nach waldbaulicher Eignung statt nach Höchstgebot auszuwählen und Ruhezeiten im Sommer einzuhalten [sauerland-und-leute-2026-dauerwald, 14:37–19:17].
+- **Wolf:** Muffelwild verschwinde, Rotwild ändere sein Verhalten, das Reh bleibe das Verbissproblem [sauerland-und-leute-2026-dauerwald, 19:17–20:56].
+- **Gegen Stilllegung und Segregation:** Ungenutzte Buchenwälder würden artenarm. Alle Waldfunktionen gehörten auf dieselbe Fläche [sauerland-und-leute-2026-dauerwald, 31:36–33:47; 37:28–40:59].
+- **Kleinwald nach Kalamität:** Nach 2018/19 resignierten viele Kleinbesitzer oder verkauften. Wer kein Geld habe, solle die Sukzession wachsen lassen und später freistellen, auch Birke [sauerland-und-leute-2026-dauerwald, 41:34–49:27].
+- **Windräder im Wald:** Er versteht die Grundeigentümer, hält die Anlagen aber waldbaulich für schädlich, weil Schneisen und Wege Luftfeuchte und Wasser kosten [sauerland-und-leute-2026-dauerwald, 57:14–59:50].
+
 ## Faustregeln der Praktiker
 
 1. **„Das Gute ist des Besseren Feind“:** Von zwei guten Bäumen fällt der schlechtere [dauerwald-kanal-2022-video-echter-dauerwald, 5:27]. Hofmann sagt ähnlich: „Schönes Holz wächst an schönem Holz“ [dauerwald-kanal-2025-video-hofmann-kleiner-wald, 36:08]. Teilweise schriftlich belegt: Kalitsch arbeitete in Bärenthoren nach „das Schlechteste fällt zuerst“ (`waldbau/dauerwald.md`, [pignatti-2012-baerenthoren, Abschnitt Friedrich von Kalitsch]).
@@ -167,6 +189,15 @@ Für einen Thüringer Kleinwaldbesitzer brauchbar sind vor allem die handwerklic
 26. **Vor dem Plenterhieb den Unterwuchs ansehen, dann den Baum mit dem geringsten Fällschaden wählen** [br-unser-land-2023-video-plenterwald-allgaeu, 0:34]. Als Regel nicht belegt; passt zur Gleichgewichtslogik in `waldbau/plenterwald.md`.
 27. **Der Jäger braucht Ahnung vom Waldbau, der Waldbesitzer von der Wildbewirtschaftung** [br-unser-land-2023-video-plenterwald-allgaeu, 4:43]. Nicht belegt; vgl. Faustregel 14.
 28. **Mit dem nächsten Eingriff beginnen** [erdei-utakon-2017-video-thueringenforst-pilis-dauerwald, 2:16]. Teilweise belegt: Nach Möller ist die Umstellung sofort möglich (`waldbau/dauerwald.md`, [moeller-1922-dauerwaldgedanke, S. 52–53]).
+
+**Ergänzung Runde 3:**
+
+29. **Jagdpacht nach waldbaulicher Eignung vergeben, nicht nach dem Höchstgebot** [sauerland-und-leute-2026-dauerwald, 17:13–17:44]. Nicht schriftlich belegt; Verbiss und Entmischung behandelt `wild-jagd/wildeinfluss-verjuengung.md`.
+30. **Jagen, wenn das Wild unterwegs ist (etwa April), dafür Ruhe in der Setz- und Aufzuchtzeit** [sauerland-und-leute-2026-dauerwald, 18:15–19:17]. Nicht schriftlich belegt.
+31. **Rund 10 % des Vorrats als wechselndes Alt- und Totholzangebot stehen lassen** [sauerland-und-leute-2026-dauerwald, 34:47–35:51]. Schriftlich belegt als ANW-Zielwert: mindestens 10 % des Vorrats (`waldbau/dauerwald.md`, [anw-2024-grundsaetze, B.11 S. 2]).
+32. **Ohne Geld: Naturverjüngung 15–30 Jahre wachsen lassen, dann die besten Bäume jeder Art, auch Birke, freistellen** [sauerland-und-leute-2026-dauerwald, 47:51–49:27]. Nicht schriftlich belegt; Naturverjüngung als Weg behandelt `waldbau/verjuengung-naturverjuengung-saat-pflanzung-voranbau.md`.
+33. **Birken nach Kalamität als Schirm für die neue Generation stehen lassen** [sauerland-und-leute-2026-dauerwald, 46:15–47:18]. Nicht schriftlich belegt.
+34. **Dickborkige Quartierbäume für Fledermäuse nicht entnehmen** [sauerland-und-leute-2026-dauerwald, 52:04–52:35]. Nicht schriftlich belegt; die schädlingsregulierende Wirkung ist eine Einzelerzählung.
 
 ## Streitpunkte
 
@@ -221,6 +252,18 @@ Für einen Thüringer Kleinwaldbesitzer brauchbar sind vor allem die handwerklic
 14. **Insektizide gegen die Tannentrieblaus?**
    - *Mit Vorbehalt:* Der Referent der Ausbildungsstätte stellt zugelassene Mittel vor, warnt vor dem nötigen Vollschutz und sieht in einem Versuch kaum Wirkung; Öl und Seife schnitten besser ab [waldverband-steiermark-2026-video-zukunftsbaum-tanne, 45:38–53:28].
    - *Nein:* Der Vermarkter meint, Insektizide hätten im Wald nichts verloren [waldverband-steiermark-2026-video-zukunftsbaum-tanne, 1:00:19]. Die ANW-Grundsätze verzichten auf Pestizide (`waldbau/dauerwald.md`, [anw-2024-grundsaetze, B.7–B.10 S. 2]).
+
+**Ergänzung Runde 3:**
+
+15. **Stilllegung oder Nutzung für die Artenvielfalt?**
+   - *Gegen Stilllegung:* Der ANW-Vorsitzende hält ungenutzte Buchenwälder für artenarm und anfällig; Stilllegung nur für die Wissenschaft [sauerland-und-leute-2026-dauerwald, 31:36–33:47].
+   - *Für Stilllegung:* In dieser Gruppe kommt keine Gegenstimme vor; siehe `praxisstimmen-rewilding.md`. Die Wissensbasis stützt die Wertung nur teilweise (siehe Abgleich).
+16. **Fördert Dauerwald die Mischung, oder verliert er die Lichtbaumarten?**
+   - *Fördert:* Der ANW-Vorsitzende sieht Mischung als Kern und Schutz gegen Borkenkäfer-Massenvermehrung [sauerland-und-leute-2026-dauerwald, 49:59–51:02].
+   - *Verliert:* Die Fachkritik in `waldbau/vertiefung-kritik-dauerwald.md` hält Eiche und Bergahorn bei sehr kleinflächigen Eingriffen kaum für haltbar [mueller-kroehling-2014-eichenwaelder-ffh, S. 66]. In der Folge wird das nicht angesprochen.
+17. **Windräder im Wald?**
+   - *Waldbaulich dagegen:* Wasser- und Feuchteverluste durch Schneisen [sauerland-und-leute-2026-dauerwald, 57:14–59:50].
+   - *Dafür:* Grundeigentümer mit Pachteinnahmen; der Gast nennt diese Sicht selbst, vertritt sie aber nicht [sauerland-und-leute-2026-dauerwald, 57:44]. Zur Thüringer Rechtslage siehe `betrieb/umfeld-gesellschaft-akzeptanz.md`.
 
 ## Abgleich mit der Wissensbasis
 
@@ -277,6 +320,17 @@ Für einen Thüringer Kleinwaldbesitzer brauchbar sind vor allem die handwerklic
 | Nur etwa 2 % der Wälder Bayerns sind Plenterwälder | [br-unser-land-2023-video-plenterwald-allgaeu, 1:11] | `waldbau/plenterwald.md`: Anteile nur für Schwarzwald (etwa 8 %) und Schweiz (etwa 10 % stufig-ungleichaltrig) [lenk-kenk-2007-wachstum-plenterwald, Einleitung; zingg-2012-ueberall-plentern, Einleitung] | **unbelegt** |
 | ThüringenForst vermittelt den Dauerwald als Leitbild | [erdei-utakon-2017-video-thueringenforst-pilis-dauerwald, 0:36, 3:24–3:57] | `waldbau/dauerwald.md`: Leitbild „naturnaher Dauerwald“ für den Landeswald seit der Dienstordnung 2015 [thueringenforst-2015-dienstordnung-waldbau, S. 6, 9] | **bestätigt** |
 | Dauerwald setzt Standorte voraus, die Naturverjüngung zulassen | [erdei-utakon-2017-video-thueringenforst-pilis-dauerwald, 5:03] | `waldbau/dauerwald.md`: dauerhafte Fähigkeit zur Selbstverjüngung als gemeinsamer Nenner [engel-2026-dauerwald-mythos, Folie 27]; in Bärenthoren verjüngt sich die Kiefer ohne Störung kaum [pignatti-2012-baerenthoren, Abschnitt Friedrich von Kalitsch, Fig. 2] | **bestätigt** |
+| Wild dezimiert Mischbaumarten im Mittel um etwa zwei Drittel | [sauerland-und-leute-2026-dauerwald, 15:39–16:42] | `wild-jagd/wildeinfluss-verjuengung.md`: selektiver Verbiss führt zur Entmischung; `wild-jagd/verbiss-und-schaelgutachten-thueringen.md`: Verbiss an Mischbaumarten in Thüringen 2022 bei 29 % [pefc-thueringen-2025-waldbericht]; ein Anteil von zwei Dritteln ist nicht belegt | **teilweise** |
+| Der Wolf bringt Muffelwild rasch auf null | [sauerland-und-leute-2026-dauerwald, 19:17–19:48] | `wild-jagd/wolf-schalenwild-und-wald.md`: Mufflon in der flachen Lausitz weitgehend verschwunden [wolf-sachsen-nahrungsanalyse]; für Bergland keine Angabe | **teilweise** |
+| Rehwild ist vom Wolf nicht zu dezimieren | [sauerland-und-leute-2026-dauerwald, 20:19–20:56] | `wild-jagd/wolf-schalenwild-und-wald.md`: Reh 42–50 % der Wolfsnahrung [wolf-sachsen-nahrungsanalyse]; Wirkung auf Verbiss örtlich verschieden [kupferschmid-2016-wolf-waldverjuengung] | **unbelegt** |
+| Dauerwald heißt kein Kahlschlag | [sauerland-und-leute-2026-dauerwald, 9:53–10:58] | `waldbau/dauerwald.md`: keine Kahlflächen, stetige Pflege erhält das Waldinnenklima [anw-2024-grundsaetze, B.5, B.8] | **bestätigt** |
+| ANW lässt etwa 10 % des Vorrats als Alt- und Totholz stehen | [sauerland-und-leute-2026-dauerwald, 34:47–35:17] | `waldbau/dauerwald.md`: Zielwert mindestens 10 % des Vorrats [anw-2024-grundsaetze, B.11 S. 2] | **bestätigt** |
+| Stillgelegte Buchenwälder werden artenarm | [sauerland-und-leute-2026-dauerwald, 31:36–33:47] | `waldbau/vertiefung-biodiversitaet-plenterwald.md`: ungenutzte Flächen in einer Thüringer Studie nicht artenreicher, die Autoren führen das aber auf junges Alter und wenig Totholz zurück, nicht auf eine allgemeine Unterlegenheit [schall-2018-bewirtschaftung-biodiversitaet-buche, Discussion] | **teilweise** |
+| Dauerwald fördert die Mischung der Baumarten | [sauerland-und-leute-2026-dauerwald, 50:31] | `waldbau/vertiefung-kritik-dauerwald.md`: Lichtbaumarten wie Eiche brauchen größere Lücken (ab etwa 0,06–0,08 ha) und intensive Pflege [mueller-kroehling-2014-eichenwaelder-ffh, S. 66] | **teilweise** |
+| In Mischwäldern ist eine Borkenkäfer-Massenvermehrung nicht möglich | [sauerland-und-leute-2026-dauerwald, 50:31–51:02] | `klima-schaeden/buchdrucker-kupferstecher.md` enthält keinen Beleg zur Wirkung der Mischung | **unbelegt** |
+| Windräder im Wald kosten durch Schneisen Luftfeuchte und Wasser | [sauerland-und-leute-2026-dauerwald, 58:15–59:19] | `betrieb/umfeld-gesellschaft-akzeptanz.md` behandelt nur Recht und Akzeptanz [bverfg-2022-1-bvr-2661-21; rheinschmitt-2024-wind-im-wald]; zur Wasserwirkung nichts | **unbelegt** |
+
+*Die letzten 9 Zeilen der Tabelle sind die Ergänzung Runde 3.*
 
 ## Behauptungen, die eine schriftliche Quelle bräuchten
 
@@ -313,6 +367,16 @@ Für einen Thüringer Kleinwaldbesitzer brauchbar sind vor allem die handwerklic
 31. **Plenterwald-Potenzial in Österreich auf Grundlage der dynamischen Waldtypisierung** (im Video herausgeschnittener, unveröffentlichter Vortrag) [waldverband-steiermark-2024-video-dauerwald-altersklassenwald, 3:59, 17:53]. Spätere Veröffentlichung des Instituts für Waldbau der Universität für Bodenkultur Wien.
 32. **Dauerwaldwirtschaft bei der Pilis Parkforst AG seit 1999, betrieblich seit 2002; Kooperationsvertrag Thüringen–Ungarn** [erdei-utakon-2017-video-thueringenforst-pilis-dauerwald, 0:00–1:41]. Betriebsberichte des ungarischen Forstbetriebs, Veröffentlichungen von ThüringenForst und des zuständigen Thüringer Ministeriums.
 
+**Ergänzung Runde 3:**
+
+33. **ANW: 13 Landesgruppen, rund 3.500 Mitglieder, ein Drittel der Tagungsteilnehmer unter 35** [sauerland-und-leute-2026-dauerwald, 3:58–5:02]. Mitgliederangaben der ANW.
+34. **Nicht angepasste Wildbestände dezimieren die Mischbaumarten im Mittel um etwa zwei Drittel** [sauerland-und-leute-2026-dauerwald, 15:39–16:42]. Verbissgutachten oder Weiserflächen mit Angabe des Bezugs.
+35. **Nach den Stürmen 1990 und 2007 wollten die meisten Sauerländer Waldbesitzer weiter Fichte (in der Folge genannt: 90 % bzw. zwei Drittel)** [sauerland-und-leute-2026-dauerwald, 41:34–43:39]. Umfragen der Forstverwaltung Nordrhein-Westfalen.
+36. **Privatwald im Sauerland im Mittel knapp 12 ha je Besitz** [sauerland-und-leute-2026-dauerwald, 41:34]. Waldbesitzstatistik Nordrhein-Westfalen.
+37. **Ein Waldbesitzer in Mecklenburg-Vorpommern steigerte in 20 Jahren die Fledermausarten von 3 auf 11 und die Dichte auf das Dreifache; seitdem blieben Schädlinge unter der Schadschwelle** [sauerland-und-leute-2026-dauerwald, 52:35–53:08]. Fledermaus-Monitoring und Schadensdaten des Betriebs.
+38. **Mischwälder verhindern Borkenkäfer-Massenvermehrungen** [sauerland-und-leute-2026-dauerwald, 50:31–51:02]. Waldschutzstudien zum Befall in Abhängigkeit vom Fichtenanteil.
+39. **Windradstandorte und ihre bis 6 m breiten Wege mindern Luftfeuchte und Wasserhaushalt des umgebenden Waldes** [sauerland-und-leute-2026-dauerwald, 58:15–59:50]. Mikroklima-Messungen an Windenergiestandorten im Wald.
+
 ## Bedeutung für Waldbesitzer
 
 - **Handwerk:** Die Videos zeigen anschaulich, wie ein kleiner, vernachlässigter Laubwald überführt werden kann [dauerwald-kanal-2025-video-erste-schritte]:
@@ -327,6 +391,8 @@ Für einen Thüringer Kleinwaldbesitzer brauchbar sind vor allem die handwerklic
 - **Ergänzung Runde 2 – Verfahren wählen statt Glaubensfrage:** Die Fragenliste des Waldverbands Steiermark ist eine brauchbare Prüfliste vor dem Kauf: Ziel, Bonität, Erschließung, Hangneigung, Ausgangsbestand, eigene Zeit [waldverband-steiermark-2024-video-dauerwald-altersklassenwald, 31:19–33:00]. Seine Beispiele stammen aber aus einem großen österreichischen Gebirgsbetrieb. Für Lichtbaumarten wie Eiche stützt die Wissensbasis den Rat zu größeren Öffnungen (`waldbau/vertiefung-kritik-dauerwald.md`).
 - **Tanne:** Wo das Thüringer Tabellenwerk die Weißtanne als Baumart nennt (`waldbau/baumartenwahl-tabellenwerk-thueringen.md`), sind die Ratschläge der Tannen-Veranstaltung plausibel: unter Schirm erziehen, Samenbäume erhalten, Wild regeln, nicht in Frostmulden pflanzen [waldverband-steiermark-2026-video-zukunftsbaum-tanne, 12:35, 13:08, 26:27]. Die Trieblaus-Frage ist in der Wissensbasis offen; vor größeren Tannenpflanzungen sollte man beim Waldschutz von ThüringenForst nachfragen.
 - **Plenterwald ist Handwerk:** Der BR-Beitrag zeigt, dass Plentern Übung, Seilwinde und eine abgestimmte Jagd voraussetzt [br-unser-land-2023-video-plenterwald-allgaeu, 1:11–1:47, 4:43]. Wer einen plenterartigen Wald kauft, übernimmt eine Pflegeaufgabe; ohne Eingriffe verliert er seine Struktur (`waldbau/plenterwald.md`).
+
+**Ergänzung Runde 3:** Für einen Thüringer Kleinbesitzer nach dem Fichtensterben ist der Rat des ANW-Vorsitzenden am ehesten brauchbar: die Sukzession zulassen, Birken als Schirm stehen lassen und nach 15–30 Jahren die besten Bäume freistellen [sauerland-und-leute-2026-dauerwald, 46:15–49:27]. Das ist billig, aber schriftlich nicht abgesichert und hängt am Wildbestand. Seine Kritik an Windrädern im Wald betrifft Thüringen unmittelbar, weil das pauschale Verbot gefallen ist (`betrieb/umfeld-gesellschaft-akzeptanz.md`). Die Wasserwirkung ist eine Behauptung, keine Tatsache.
 
 ## Bedeutung für die Simulation
 
@@ -343,6 +409,8 @@ Aus diesem Eintrag werden keine Kennzahlen abgeleitet. Die Simulation muss aber 
 - Tanne: Wie wirken Licht in der Jugend, Freistellung und Wild auf Ausfall, Wertminderung (Nasskern) und Anteil der Tanne? Für Trieblaus und Mistel fehlen belegte Werte.
 - Lichtbaumarten im Dauerwald: Verschwinden sie bei Einzelstammnutzung, und welche Lückengröße hält sie?
 
+**Ergänzung Runde 3:** Für die Simulation passt der Rat „erst wachsen lassen, dann freistellen“ als eigener Spielweg mit geringen Kosten, langer Wartezeit und hohem Wildrisiko. Die Behauptung, Wölfe brächten Muffelwild „auf null“, darf das Modell nicht übernehmen; belegt ist nur der Rückgang im Flachland. Für Windräder im Wald fehlt eine belegte Wirkung auf den Wasserhaushalt; eine solche Spielfolge sollte als Annahme gekennzeichnet sein.
+
 ## Offene Fragen
 
 - Gibt es eine schriftliche, begutachtete Auswertung des Hofmann-Waldes (LIFE Future Forest, Hochschule Weihenstephan-Triesdorf), mit der sich Zuwachs, Dendrometer- und Regenwurmzahlen prüfen lassen?
@@ -354,3 +422,9 @@ Aus diesem Eintrag werden keine Kennzahlen abgeleitet. Die Simulation muss aber 
 - Welche Rolle spielt die Nordmannstannen-Trieblaus in Thüringen, und welche Mittel und Verfahren sind hier zugelassen bzw. empfohlen?
 - Gibt es schriftliche Unterlagen zur Dauerwald-Kooperation von ThüringenForst mit der Pilis Parkforst AG (Vertrag, Exkursionsberichte, Ergebnisse)?
 - Ist der herausgeschnittene Vortrag zum Plenterwald-Potenzial in Österreich inzwischen veröffentlicht?
+
+**Ergänzung Runde 3:**
+- Gibt es Messungen zu Luftfeuchte und Bodenwasser an Windenergiestandorten im Wald, besonders in Mittelgebirgen?
+- Wie entwickeln sich ungenutzte Buchenwälder in Thüringen langfristig in der Baumartenmischung (Naturwaldreservate, Nationalpark Hainich)?
+- Wie stark hängt das Ausmaß von Borkenkäferschäden am Fichtenanteil eines Bestands?
+- Eine deutsche forstliche Gegenstimme zum Dauerwald und eine Prozessschutz-Stimme zur Stilllegung fehlen weiterhin.

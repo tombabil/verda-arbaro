@@ -4,7 +4,7 @@ thema: medien
 status: offen
 stand: 2026-12-20
 geltung: Herkunft der Stimmen Bayern, Hessen (ein Beispiel), Rheinland-Pfalz, Thüringen, Sachsen-Anhalt, Schweiz, Ungarn; Bezug Deutschland und Thüringen
-quellen: [wald-allianz-2026-video-wasserrueckhalt-hachenburg, srf-dok-2024-video-biber-menschen, wildoekologie-2021-video-bibermanagement-bayern, wocomo-2019-video-bibersteuer, filmstudio-sirius-2026-video-biber-thueringen, erlebnis-erde-2025-video-rueckkehr-biber, lwf-2024-forstcast-02-wald-wasser, lwf-2025-forstcast-08-duerremonitor, lwf-2026-forstcast-21-moor-wald, zabel-2024-jagdcast-132-biber, bouwes-2016-bda-bridge-creek, lfu-2018-biber-wasserrueckhalt, zahner-1997-biber-bayern-lwf, bafu-2025-biber-synthese, tlt-2024-drs-7-9635-biber, stmuv-2020-richtlinien-bibermanagement, bylt-2024-drs-19-1453-biber, tmuen-2024-lage-der-natur-thueringen, tlt-2025-drs-8-2329-richtlinie-biber, tls-2026-schadholz-ursachen, bnatschg-2026, ffh-richtlinie-2025, ovg-bb-2017-11-b-17-12, hmlu-2026-biber-billigkeitsrichtlinie, thuerwg-2019, puttock-2017-biber-devon, teschemacher-2020-pronaho, fva-2025-steckbriefe-wasserrueckhalt, bussmann-charran-2025-wsl-entwaesserung, lwf-2004-wissen-44-hochwasserschutz, kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, ahrends-2013-interzeption-bestandesstruktur, kraemer-2010-hainich-bodenwasser, wellbrock-2016-bze2-thuenen-report-43, weis-2023-standortsfaktor-wasserhaushalt-ffb224, weis-2022-wasserversorgung-klimawandel, ffk-gotha-2026-bodenfeuchte-august, sikstroem-hoekkae-2016-drainage-mineral, mayer-2020-tamm-review-bodenkohlenstoff, dbu-2015-ab-27766-rueckegassen, dunger-2023-baumarteneignung-organische-boeden, hessenforst-2021-waldbaufibel, thueringenforst-2015-dienstordnung-waldbau, dierschke-2014-sukzession-kahlschlag, mueller-kroehling-2024-moorwaelder, bmukn-2026-frl-palu, tmuenf-2025-frl-forst, orh-bayern-2021-moorrenaturierung, tlubn-2021-rote-listen-thueringen, bushart-suck-2008-pnv-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, bundesregierung-2022-moorschutzstrategie]
+quellen: [wald-allianz-2026-video-wasserrueckhalt-hachenburg, srf-dok-2024-video-biber-menschen, wildoekologie-2021-video-bibermanagement-bayern, wocomo-2019-video-bibersteuer, filmstudio-sirius-2026-video-biber-thueringen, erlebnis-erde-2025-video-rueckkehr-biber, lwf-2024-forstcast-02-wald-wasser, lwf-2025-forstcast-08-duerremonitor, lwf-2026-forstcast-21-moor-wald, zabel-2024-jagdcast-132-biber, bouwes-2016-bda-bridge-creek, lfu-2018-biber-wasserrueckhalt, zahner-1997-biber-bayern-lwf, bafu-2025-biber-synthese, tlt-2024-drs-7-9635-biber, stmuv-2020-richtlinien-bibermanagement, bylt-2024-drs-19-1453-biber, tmuen-2024-lage-der-natur-thueringen, tlt-2025-drs-8-2329-richtlinie-biber, tls-2026-schadholz-ursachen, bnatschg-2026, ffh-richtlinie-2025, ovg-bb-2017-11-b-17-12, hmlu-2026-biber-billigkeitsrichtlinie, thuerwg-2019, puttock-2017-biber-devon, teschemacher-2020-pronaho, fva-2025-steckbriefe-wasserrueckhalt, bussmann-charran-2025-wsl-entwaesserung, lwf-2004-wissen-44-hochwasserschutz, kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, ahrends-2013-interzeption-bestandesstruktur, kraemer-2010-hainich-bodenwasser, wellbrock-2016-bze2-thuenen-report-43, weis-2023-standortsfaktor-wasserhaushalt-ffb224, weis-2022-wasserversorgung-klimawandel, ffk-gotha-2026-bodenfeuchte-august, sikstroem-hoekkae-2016-drainage-mineral, mayer-2020-tamm-review-bodenkohlenstoff, dbu-2015-ab-27766-rueckegassen, dunger-2023-baumarteneignung-organische-boeden, hessenforst-2021-waldbaufibel, thueringenforst-2015-dienstordnung-waldbau, dierschke-2014-sukzession-kahlschlag, mueller-kroehling-2024-moorwaelder, bmukn-2026-frl-palu, tmuenf-2025-frl-forst, orh-bayern-2021-moorrenaturierung, tlubn-2021-rote-listen-thueringen, bushart-suck-2008-pnv-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, bundesregierung-2022-moorschutzstrategie, gruene-rosenheim-2023-kreistalk-7-biber, wellbrock-2025-waldmoore-thuenen, tiemeyer-2020-organische-boeden-thg]
 ---
 
 # Praxisstimmen – Wasser im Wald, Moor und Biber
@@ -13,12 +13,19 @@ quellen: [wald-allianz-2026-video-wasserrueckhalt-hachenburg, srf-dok-2024-video
 
 Dieser Eintrag fasst Praxis- und Expertenmeinungen aus Videos und Podcasts zusammen. Sie sind kein Beleg; jede Aussage muss schriftlich bestätigt werden, bevor sie in einen Fachartikel der Wissensbasis eingeht. Zum Wasser im Wald sprechen vor allem staatliche Stimmen: drei Podcastfolgen der Bayerischen Landesanstalt für Wald und Forstwirtschaft (LWF) und der Vortrag einer Forstamtsleiterin aus Rheinland-Pfalz. Zum Biber kommen Fachstellen, ein Biberberater, Bibermanager, Landwirte und ein Fischzüchter zu Wort, überwiegend über Fernseh- und Naturfilme; ein kurzer Tierfilm stammt aus Thüringen. Eine Folge eines Jagd-Podcasts bringt ein ausführliches Gespräch mit einem bayerischen Bibermanager; der jagende Gastgeber ist dem Biber gegenüber wohlwollend. Einig sind sich die Stimmen darin, dass Wasser in der Fläche gehalten werden soll, dass Wege, Gassen und alte Gräben den Wald entwässern und dass Moore nur bei hohem Wasserstand ihre Leistungen erbringen. Strittig ist, wie viel ein „Schwammwald“ leisten kann, ob technische Maßnahmen an Wegen (Rigolen) taugen, und beim Biber, wie weit Prävention, Ausgleich, Umsiedlung und Entnahme gehen sollen und ob der strenge Schutz gelockert werden muss. Eine LWF-Stimme widerspricht der verbreiteten Annahme, Bäume saugten Moore leer; die Wissensbasis stützt die zugehörigen Wasserstandsgrenzen. Mehrere Zahlen der Biberfilme weichen deutlich von den in der Wissensbasis gelesenen Studien ab. Naturschutzverbände, Jagdverbände und Waldbesitzerverbände kommen in den ausgewerteten Medien nicht selbst zu Wort; die Jagd ist nur über ein Jagdmedium vertreten, nicht über eine kritische Jägerstimme.
 
+**Ergänzung Runde 3:** Neu ausgewertet ist eine Podcastfolge der Grünen im Landkreis Rosenheim, ein Spaziergang mit einem Biberberater des Landkreises an einem Biberrevier in einem entwässerten Moorgebiet. Damit kommt erstmals eine Partei zu Wort. Der Berater verteidigt den Biber gegen den Vorwurf der „Übervermehrung“, beschreibt Prävention durch eine Drainage im Damm und den bayerischen Ausgleich und verbindet den Biber mit Moorschutz: Höhere Grabenwasserstände würden CO2-Verluste und Moorsackung bremsen. Er fordert mehr Geld für Flächenankauf, breitere Gewässerrandstreifen und eine Agrarförderung für eingesparte Emissionen. Die Wissensbasis bestätigt Prävention als bayerischen Vorrang, den Uferbezug der Fraßschäden, die Artenvielfalt an Biberteichen und die höheren Emissionen entwässerter Moore. Die Moorsackung um 1 cm im Jahr ist nicht belegt. Die bayerischen Bestandszahlen weichen ab. Eine Gegenstimme fehlt: Landwirte, Jäger und Waldbesitzer sind auch in Runde 3 nicht vertreten.
+
 ## Grundlagen: was ausgewertet wurde
 
 - Sechs Videos und vier Podcastfolgen (Kennungen in der Übersicht).
 - Texte: Untertitelspur der Plattform, abgerufen am 20.12.2026 – beim Vortrag aus Hachenburg, beim Lehrvideo zum bayerischen Bibermanagement und bei der Reportage zur „Bibersteuer“ automatisch erzeugt, bei SRF, „Erlebnis Erde“ und dem Thüringer Tierfilm vom Kanal hochgeladen. Für die LWF-Folgen 2 und 8 wurde die vom Anbieter veröffentlichte Transkription ausgewertet; sie hat keine Zeitmarken, Seitenangaben sind aus den Seitenumbrüchen der Textfassung erschlossen und zusätzlich mit dem Gesprächsabschnitt bezeichnet. Folge 21 und die JAGDcast-Folge 132 wurden als maschinell verschriftete Audiodateien aus den Podcast-Feeds ausgewertet.
 - Automatische Untertitel und maschinelle Verschriftung enthalten Erkennungsfehler, vor allem bei Namen und Zahlen (Beispiele: der Ortsname Hachenburg erscheint als „Hakenburg“, der Name des Moorexperten als „Müller-Grölling“, der bayerische Staatsforstbetrieb als „BISF“; im Lehrvideo stehen „Libero“ für Biberrevier und „Drohnen“ für Dämme). Auch eine vom Kanal hochgeladene Spur enthält einen sachlichen Fehler („Salzsäure“ im Bibergeil). Solche Stellen sind in den Steckbriefen markiert. Zahlen aus den Medien sind nirgends als Kennzahl übernommen.
 - Schieflagen der Auswahl: Wasserhaushalt und Moor kommen nur aus Bayern und Rheinland-Pfalz und fast nur von staatlichen Stellen; Biberstimmen stammen überwiegend aus Bayern und der Schweiz, aus Thüringen nur ein Tierfilm ohne Fachaussagen. Der Thüringer Tierfilm hat sehr geringen Sachgehalt und wird nur am Rand herangezogen. Weitere Videos zu Wasserrückhalt und Moor waren für diese Auswertung nicht beschaffbar; das ist eine Lücke, besonders für Thüringen, Privatwald und Wasserwirtschaft. Die Jagd-Podcastfolge gibt eine Jägerperspektive nur bedingt wieder, weil Gastgeber und Gast den Biber übereinstimmend positiv sehen.
+
+**Ergänzung Runde 3:**
+- Eine weitere Podcastfolge [gruene-rosenheim-2023-kreistalk-7-biber]. Zusammen sind es damit sechs Videos und fünf Podcastfolgen.
+- Text: maschinell verschriftete Audiodatei aus dem Podcast-Feed, verarbeitet am 21.12.2026. Unsicher erkannt sind der Name des Biberberaters und einige Ortsnamen, Zahlen nennt der Gast aus dem Gedächtnis.
+- Schieflage: Parteipodcast mit erkennbar biberfreundlicher Haltung. Der Ort des Reviers wird hier nur auf Landkreisebene genannt.
 
 ## Übersicht der ausgewerteten Videos und Folgen
 
@@ -34,6 +41,9 @@ Dieser Eintrag fasst Praxis- und Expertenmeinungen aus Videos und Podcasts zusam
 | Rückkehr der Biber – Dammbauer in Deutschlands Flüssen | Erlebnis Erde | https://www.youtube.com/watch?v=H4haQf8kJjU | 16.02.2025 | Off-Sprecher | öffentlich-rechtlicher Naturfilm | [erlebnis-erde-2025-video-rueckkehr-biber] |
 | Der Biber zurück in Thüringen | Filmstudio SIRIUS | https://www.youtube.com/watch?v=eva-2ikkMSc | 15.10.2026 | Tierfilmer (Off-Kommentar) | Naturfilm, geringe Sachaussagen | [filmstudio-sirius-2026-video-biber-thueringen] |
 | JAGDcast #132 „Der Biber“ | JAGDcast | https://uhhvt0.podcaster.de/jagdcast.rss | 18.02.2024 | Jäger und Podcastbetreiber (Moderation), Bibermanager in Bayern (Gast) | Jagdmedium mit Sponsoren aus Jagdoptik und Schutzausrüstung; Gastgeber und Gast biberfreundlich | [zabel-2024-jagdcast-132-biber] |
+| Kreistalk VII: Streitfall Biber | Kreistalk (Grüne Rosenheim) | https://gruene-rosenheim.de/podlove/file/17/s/feed/c/mp3/202305Biber.mp3 | 12.05.2023 | Biberberater des Landkreises Rosenheim, Moderator der Kreisgrünen | Parteipodcast; Forderung nach mehr Geld für Flächen und Moorschutz; Lager Partei und Bibermanagement | [gruene-rosenheim-2023-kreistalk-7-biber] |
+
+*Die letzte Zeile der Tabelle ist die Ergänzung Runde 3.*
 
 ## Positionen nach Lager
 
@@ -81,6 +91,14 @@ Dieser Eintrag fasst Praxis- und Expertenmeinungen aus Videos und Podcasts zusam
 
 - Naturschutzverbände, Jagdverbände (die Jagd erscheint nur über ein wohlwollendes Jagdmedium), Waldbesitzerverbände, Wasserwirtschaft (Wasserbehörden, Unterhaltungsverbände) und Thüringer Fachstellen kommen in den ausgewerteten Medien nicht selbst zu Wort.
 
+### Partei und Bibermanagement: Kreistalk der Grünen Rosenheim (Runde 3)
+
+- **Bestand:** Der Biberberater hält Berichte über eine „Übervermehrung“ für Unsinn. Der Bestand in Bayern sei stabil, Revierkämpfe und Verluste der Jungtiere begrenzten ihn [gruene-rosenheim-2023-kreistalk-7-biber, 2:57–4:03]. Eine Familie zähle meist vier bis fünf Tiere auf 1,5–2 km Gewässer [gruene-rosenheim-2023-kreistalk-7-biber, 4:03–4:40].
+- **Prävention:** Rohre durch den Damm senkten den Stau ab, das Revier bleibe und die Wiesen blieben nutzbar. Wertvolle Eichen bekämen Drahthosen, Weiden schlügen wieder aus [gruene-rosenheim-2023-kreistalk-7-biber, 1:21–2:25; 6:12–6:44]. Er räumt ein, dass die Absenkung einen Teil des Biotops trockengelegt hat [gruene-rosenheim-2023-kreistalk-7-biber, 14:05–15:39].
+- **Ausgleich:** Bayern zahle aus einem Fonds, Waldschäden nach einem Leitfaden mit Baumart und Durchmesser. Der Fonds sei ein „Tropfen auf den heißen Stein“ [gruene-rosenheim-2023-kreistalk-7-biber, 12:00–13:03; 20:19].
+- **Moor und Klima:** Höhere Grabenwasserstände seien mit Grünlandnutzung vereinbar, entwässerte Moorböden setzten CO2 frei und sackten jedes Jahr ab [gruene-rosenheim-2023-kreistalk-7-biber, 16:09–18:48].
+- **Forderungen der Partei und des Beraters:** Uferflächen zu akzeptablen Preisen ankaufen, breitere Gewässerrandstreifen, Förderung nach eingesparten Emissionen statt nach Fläche [gruene-rosenheim-2023-kreistalk-7-biber, 19:18–20:49].
+
 ## Faustregeln der Praktiker
 
 - Wasser in der Fläche halten, nicht im Graben; am Oberhang ansetzen, weit weg vom sichtbaren Problem [wald-allianz-2026-video-wasserrueckhalt-hachenburg, 17:46–18:52]. Teilweise belegt: Die Bauregeln nach Gefälle und die kurze Reichweite eines Staus stehen in `verfahren/grabenverschluss-und-wasserrueckhalt.md`; das Oberhang-Prinzip selbst ist nicht belegt.
@@ -102,6 +120,11 @@ Dieser Eintrag fasst Praxis- und Expertenmeinungen aus Videos und Podcasts zusam
 - Biber: Damm nicht entfernen, sondern Wasserspiegel per Dammdrainage absenken; Ufer an Wegen, Bahnen und Deichen mit Grabschutzgitter sichern [zabel-2024-jagdcast-132-biber, 34:35–35:35]. Teilweise belegt: Vorrang der Prävention in Bayern [stmuv-2020-richtlinien-bibermanagement]; die Wirksamkeit der Einzelmaßnahmen ist nicht schriftlich belegt.
 - Biber: Statt Planung mit Dauerpflege Talflächen kaufen und dem Biber überlassen [zabel-2024-jagdcast-132-biber, 45:39–46:39]. Nicht schriftlich belegt; ein deutsches Waldbeispiel mit künstlichen oder natürlichen Biberdämmen fand sich bisher nicht (`verfahren/kuenstliche-biberdaemme.md`).
 
+**Ergänzung Runde 3:**
+- Statt den Damm zu entfernen, eine Drainage durch den Damm legen, die den Stau auf ein für die Nachbarn verträgliches Maß absenkt [gruene-rosenheim-2023-kreistalk-7-biber, 1:21–2:25]. Teilweise belegt: Eingriffe in Dämme nur mit Ausnahme der Naturschutzbehörde, `recht/bund/wasserrecht-wiedervernaessung-biber.md` [bnatschg-2026, § 45 Abs. 7]; Vorrang der Prävention in Bayern, `wasser-landschaft/biber-im-wald.md` [stmuv-2020-richtlinien-bibermanagement]. Die Technik selbst ist nicht beschrieben.
+- Wertvolle Einzelbäume (Eiche) am Ufer mit Drahthosen schützen, Weichhölzer dem Biber lassen [gruene-rosenheim-2023-kreistalk-7-biber, 6:12–6:44]. Teilweise belegt: Biber bevorzugen Weiden und Pappeln, `wasser-landschaft/biber-im-wald.md` [zahner-1997-biber-bayern-lwf, S. 24–25]; Drahtschutz selbst ist dort nicht beschrieben.
+- Grabenwasserstand in Moorgrünland nur so tief halten, wie die Nutzung es verlangt [gruene-rosenheim-2023-kreistalk-7-biber, 16:09–17:11]. Teilweise belegt: Kohlendioxid steigt mit tieferem Wasserstand, `wasser-landschaft/waldmoore-wiedervernaessung.md` [tiemeyer-2020-organische-boeden-thg, Abschn. 3.2.2] (für Wald und organische Böden, nicht für Grünland ausgewertet).
+
 ## Streitpunkte
 
 - **Wie viel leistet der „Schwammwald“?** Die Forstpraktikerin sieht in Rehydrierung eine Maßnahme, die „immer automatisch“ auch der Hochwasservorsorge dient [wald-allianz-2026-video-wasserrueckhalt-hachenburg, 4:28–5:04]; der LWF-Wissenschaftler warnt, der Waldschwamm könne nicht alle Wasserprobleme lösen [lwf-2024-forstcast-02-wald-wasser, Transkription S. 2]. Die Wissensbasis stützt eher die vorsichtige Sicht: Mulden halten ab etwa HQ5–10 nicht mehr vollständig zurück [fva-2025-steckbriefe-wasserrueckhalt], Biberdämme dämpfen nur in kleinen Einzugsgebieten messbar [puttock-2017-biber-devon; teschemacher-2020-pronaho, S. 43–44], und auf ständig nassen Böden kann Entwässerung Hochwasserspitzen sogar mindern [bussmann-charran-2025-wsl-entwaesserung; lwf-2004-wissen-44-hochwasserschutz, S. 17].
@@ -112,6 +135,11 @@ Dieser Eintrag fasst Praxis- und Expertenmeinungen aus Videos und Podcasts zusam
 - **Wer zahlt?** Fischzüchter: die Gesellschaft („Bibersteuer“) [wocomo-2019-video-bibersteuer, 2:23]; Schweizer Landwirte: Entschädigung muss einfacher werden [srf-dok-2024-video-biber-menschen, 24:50–25:35; 43:32]; im Schweizer Wald zahlte der Bund den Holzertrag eines Reservats [srf-dok-2024-video-biber-menschen, 28:48]. In Deutschland hat ein Gericht einem Waldbesitzer für Biber-Vernässung keine Entschädigung zugesprochen [ovg-bb-2017-11-b-17-12, Rn. 1–33]; Thüringen zahlt bisher nur Billigkeitsleistungen (`arten/biber-thueringen.md`).
 - **Ist der Biberschaden klein?** Der Thüringer Tierfilm nennt ihn „relativ gering“ gegenüber Käfer und Rotwild [filmstudio-sirius-2026-video-biber-thueringen, 29:56], der Lehrfilm nennt Feldschäden „meistens marginal“ [wildoekologie-2021-video-bibermanagement-bayern, 7:37]; für Fischzüchter und Landwirte in Drainagegebieten ist er existenziell bzw. dauerhaft [wocomo-2019-video-bibersteuer, 1:13–1:49; srf-dok-2024-video-biber-menschen, 19:31–20:08]. Die Wissensbasis zeigt kleine Ausgleichssummen in Thüringen [tlt-2025-drs-8-2329-richtlinie-biber], aber Ausgleich ist nicht gleich Schaden. Der bayerische Bibermanager im Jagd-Podcast hält viele Schadensmeldungen für übertrieben [zabel-2024-jagdcast-132-biber, 41:09–42:39], benennt aber Wertverluste an entrindeten Eichen [zabel-2024-jagdcast-132-biber, 32:32–33:03]; der Gastgeber räumt ein, dass man bei den Schäden anderer Meinung sein könne [zabel-2024-jagdcast-132-biber, 50:09].
 - **Biber statt Renaturierung?** Gastgeber und Gast im Jagd-Podcast meinen, Biber leisteten Renaturierung und Hochwasserrückhalt billiger und dauerhafter als Bauprojekte [zabel-2024-jagdcast-132-biber, 25:38–27:13]. Die Wissensbasis stützt Rückhalt nur in kleinen Einzugsgebieten [puttock-2017-biber-devon], nicht bei großen Hochwassern [teschemacher-2020-pronaho, S. 43–44] – was der Gast für große Hochwasser selbst einräumt [zabel-2024-jagdcast-132-biber, 24:03].
+
+**Ergänzung Runde 3:**
+- **Damm absenken: Kompromiss oder Verlust?** Der Biberberater stellt die Drainage als gelungenen Ausgleich zwischen Biber und Landwirtschaft dar und beklagt zugleich, dass dadurch ein Teil des Feuchtgebiets trockenfiel [gruene-rosenheim-2023-kreistalk-7-biber, 1:54–2:25; 14:05–15:39]. Der Streit über Prävention, Umsiedlung oder Entnahme verlagert sich so in die Frage, wie weit abgesenkt wird.
+- **Wer zahlt?** (Fortsetzung) Partei und Berater wollen Flächenankauf und eine Umstellung der Agrarförderung [gruene-rosenheim-2023-kreistalk-7-biber, 19:18–20:49]. Fischzüchter und Schweizer Landwirte setzen dagegen auf Entschädigung. Landwirte selbst kommen im Kreistalk nicht zu Wort.
+- **Gibt es zu viele Biber?** Der Berater verneint das ausdrücklich [gruene-rosenheim-2023-kreistalk-7-biber, 2:57–3:29]. Der bayerische Berater im Lehrfilm fordert dagegen, den strengen Schutz zu lockern (siehe Lager Bibermanagement). Eine Thüringer Einschätzung fehlt.
 
 ## Abgleich mit der Wissensbasis
 
@@ -164,6 +192,17 @@ Dieser Eintrag fasst Praxis- und Expertenmeinungen aus Videos und Podcasts zusam
 | Fraß an Gehölzen und Feldfrüchten meist nahe am Wasser | [zabel-2024-jagdcast-132-biber, 31:30–32:32] | `wasser-landschaft/biber-im-wald.md` [zahner-1997-biber-bayern-lwf, S. 26–27] | **bestätigt** (für Gehölze) |
 | Bayern: Prävention zuerst, im Extremfall Fang und Tötung | [zabel-2024-jagdcast-132-biber, 38:08–39:39] | `wasser-landschaft/biber-im-wald.md` [stmuv-2020-richtlinien-bibermanagement]; [bylt-2024-drs-19-1453-biber] (Steckbrief: Entnahmen); `recht/bund/wasserrecht-wiedervernaessung-biber.md` [bnatschg-2026, § 45 Abs. 7] | **bestätigt** |
 | Getötete Biber dürfen verwertet, aber nicht vermarktet werden | [zabel-2024-jagdcast-132-biber, 39:39–40:09] | nicht behandelt | **unbelegt** |
+| Bayern: konstanter Bestand in rund 6.000 Revieren (Zahlen im Podcast), keine Übervermehrung | [gruene-rosenheim-2023-kreistalk-7-biber, 2:57–4:03] | [bylt-2024-drs-19-1453-biber] (Steckbrief): rund 25.000 Tiere 2024 | **teilweise** (Podcast nennt niedrigere Zahl; ob der Bestand stagniert, ist nicht belegt) |
+| Familie mit etwa vier bis fünf Tieren, Revier über 1,5–2 km Gewässer | [gruene-rosenheim-2023-kreistalk-7-biber, 4:03–4:40] | `wasser-landschaft/biber-im-wald.md` [zahner-1997-biber-bayern-lwf, S. 28]: 2–3 ha bzw. 4,5–5,5 ha Weichlaubholz je Revier | **unbelegt** (Familiengröße und Revierlänge nicht behandelt) |
+| Ausgleichsfonds für Biberschäden in Bayern, Waldschäden nach Baumart und Durchmesser | [gruene-rosenheim-2023-kreistalk-7-biber, 12:00–13:03] | `wasser-landschaft/biber-im-wald.md` [stmuv-2020-richtlinien-bibermanagement; bylt-2024-drs-19-1453-biber]: Ausgleich bis 100 % nach Quote, Forstschäden 2021/22 je rund 380–400 Fälle | **teilweise** (Fonds belegt; genannte Summe und Bemessungsleitfaden nicht) |
+| Drainage im Damm senkt Wasserstand ohne Schaden für den Biber | [gruene-rosenheim-2023-kreistalk-7-biber, 1:54–2:25] | `recht/bund/wasserrecht-wiedervernaessung-biber.md` [bnatschg-2026, § 45 Abs. 7]: Eingriffe nur mit Ausnahme | **unbelegt** (Wirkung der Technik nicht behandelt) |
+| Biberflächen bieten Lebensraum für Amphibien und Insekten | [gruene-rosenheim-2023-kreistalk-7-biber, 9:26–11:30] | `wasser-landschaft/biber-im-wald.md` [bafu-2025-biber-synthese, S. 15–20]: 2,6-mal mehr Arten, Amphibien in 87,5 % der Reviere | **bestätigt** |
+| Biber verlangsamt das Wasser, hilft gegen Hochwasser aus begradigten Bächen | [gruene-rosenheim-2023-kreistalk-7-biber, 9:58–10:30] | `wasser-landschaft/biber-im-wald.md` [puttock-2017-biber-devon; teschemacher-2020-pronaho, S. 43–44]: Wirkung in kleinen Einzugsgebieten, kaum bei großen Ereignissen | **teilweise** |
+| Biber hebt den Grundwasserspiegel | [gruene-rosenheim-2023-kreistalk-7-biber, 21:20] | `wasser-landschaft/biber-im-wald.md` [zahner-1997-biber-bayern-lwf, S. 34–38]: Grundwasser 100 m vom Damm um über 50 cm gestiegen | **bestätigt** (Einzelfall) |
+| Entwässerte Moorböden setzen mehr CO2 frei, je tiefer der Wasserstand | [gruene-rosenheim-2023-kreistalk-7-biber, 16:40–17:11] | `wasser-landschaft/waldmoore-wiedervernaessung.md` [tiemeyer-2020-organische-boeden-thg, Abschn. 3.2.2; wellbrock-2025-waldmoore-thuenen, Ergebnisteil] | **bestätigt** (für Wald und organische Böden) |
+| Entwässerte Moorböden sacken um etwa 1 cm im Jahr | [gruene-rosenheim-2023-kreistalk-7-biber, 18:16] | nicht behandelt | **unbelegt** |
+
+*Die letzten neun Zeilen der Tabelle sind die Ergänzung Runde 3.*
 
 ## Behauptungen, die eine schriftliche Quelle bräuchten
 
@@ -194,6 +233,14 @@ Dieser Eintrag fasst Praxis- und Expertenmeinungen aus Videos und Podcasts zusam
 25. Verwertungs-, aber Vermarktungsverbot für getötete Biber [zabel-2024-jagdcast-132-biber, 39:39–40:09] – BNatSchG (Besitz- und Vermarktungsverbote, § 44 Abs. 2) und Ausnahmebescheide.
 26. Eine hessische Forstverwaltung habe ein Bachtal gekauft und dem Biber überlassen [zabel-2024-jagdcast-132-biber, 45:39–46:39] – Berichte von Hessen-Forst oder dem Land Hessen.
 
+**Ergänzung Runde 3:**
+
+27. Bayerischer Biberbestand stabil in rund 6.000 Revieren, Familie vier bis fünf Tiere, Revier 1,5–2 km Gewässer [gruene-rosenheim-2023-kreistalk-7-biber, 2:57–4:40]. Zu suchen: Biberberichte des Bayerischen Landesamts für Umwelt, Monitoringdaten nach FFH-Bericht.
+28. Höhe des bayerischen Ausgleichsfonds und Leitfaden zur Bemessung von Waldschäden nach Baumart und Durchmesser [gruene-rosenheim-2023-kreistalk-7-biber, 12:00–12:31]. Zu suchen: Leitfaden des bayerischen Umweltministeriums, Haushaltsansätze.
+29. Moorsackung um etwa 1 cm im Jahr bei Entwässerung [gruene-rosenheim-2023-kreistalk-7-biber, 18:16]. Zu suchen: Moorstrategie des Bundes, Thünen-Berichte zu Höhenverlusten organischer Böden.
+30. Grünland auf Moorboden bleibe bei etwa 30 statt 50 cm Grabenabstand nutzbar (Werte im Podcast) [gruene-rosenheim-2023-kreistalk-7-biber, 16:09–16:40]. Zu suchen: Untersuchungen zu Nassgrünland und angepassten Saatmischungen (Landesanstalten für Landwirtschaft).
+31. Ankaufpreise für Uferflächen im Vergleich zu Wiesenpreisen (Werte im Podcast) [gruene-rosenheim-2023-kreistalk-7-biber, 19:18–19:48]. Zu suchen: Bodenrichtwerte und Kaufpreissammlungen der Gutachterausschüsse.
+
 ## Bedeutung für Waldbesitzer
 
 - Wasser im Wald halten ist vor allem eine Frage der Bewirtschaftung: Laubholz, Voranbau, Totholz, schonende Erschließung. Kleine Maßnahmen an Wegen (Abschläge, Mulden) sind belegt billig; ihre Wirkung auf große Hochwasser ist begrenzt.
@@ -202,6 +249,9 @@ Dieser Eintrag fasst Praxis- und Expertenmeinungen aus Videos und Podcasts zusam
 - Beim Biber zeigen die Medien vor allem landwirtschaftliche und teichwirtschaftliche Konflikte; im Wald geht es um Überstau und Fällungen am Ufer. Eingriffe an Dämmen nur mit Ausnahme der Naturschutzbehörde; Biberberater vermitteln. Ein Anspruch auf Ausgleich besteht in Thüringen bisher nicht (`arten/biber-thueringen.md`).
 - Viele Zahlen aus Filmen weichen von gelesenen Studien ab; für Entscheidungen die Fachartikel der Wissensbasis heranziehen.
 
+**Ergänzung Runde 3:**
+- Ein abgesenkter Biberdamm (Drainage) ist eine mögliche Lösung, wenn Nachbarflächen leiden. Er braucht eine Genehmigung der Naturschutzbehörde und verringert die ökologische Wirkung des Staus. Im Wald kann ein Biberberater vermitteln.
+
 ## Bedeutung für die Simulation
 
 - Die Simulation muss unterscheiden können zwischen kurzfristiger Bodenfeuchte nach Holzernte und dauerhaften Wasserleistungen eines geschlossenen Waldes; beide Richtungen werden in den Medien vertreten.
@@ -209,6 +259,9 @@ Dieser Eintrag fasst Praxis- und Expertenmeinungen aus Videos und Podcasts zusam
 - Im Moor muss die Simulation die Entscheidung „volle Vernässung mit Nutzungsverzicht“ gegen „Teilvernässung mit Nassnutzung“ abbilden können, mit Fördermöglichkeit und eingeschränkter Befahrbarkeit; der Wasserstand soll die Vegetation steuern, nicht umgekehrt.
 - Trockenstress sollte sich auf die Anfälligkeit für Borkenkäfer auswirken; als Stressmaß ist ein Transpirationsdefizit besser begründet als der Bodenspeicher allein.
 - Beim Biber braucht die Simulation Ereignisse mit Handlungsoptionen (dulden, Prävention, Ausnahmeantrag, Ausgleich, Fläche dem Biber überlassen) und eine Wahrscheinlichkeit, dass der Biber Eingriffe rückgängig macht; die Wirkung auf Artenvielfalt ist in der Richtung belegt, in der Höhe zwischen Quellen widersprüchlich.
+
+**Ergänzung Runde 3:**
+- Handlungsoption „Damm mit Drainage absenken“ zwischen Dulden und Ausnahmeantrag ergänzen: weniger Überstau, aber auch weniger Wirkung auf Wasserrückhalt und Artenvielfalt. Wie viel weniger, ist nicht belegt.
 
 ## Offene Fragen
 
@@ -219,3 +272,7 @@ Dieser Eintrag fasst Praxis- und Expertenmeinungen aus Videos und Podcasts zusam
 - Wie wirken Grabenstaue mit Erlenpflanzung über Jahrzehnte, und gibt es Messungen dazu?
 - Wie hoch sind Torfverluste und Treibhausgasemissionen der Thüringer Waldmoore, und welche Baumarten sind dort moortypisch?
 - Gibt es Untersuchungen zu Biberwirkungen auf Thüringer Wald und zur Herkunft der Thüringer Biber?
+
+**Ergänzung Runde 3:**
+- Wie stehen Thüringer Landwirte, Jäger und Waldbesitzer zum Biber? Auch die Runde-3-Folge bringt nur eine biberfreundliche Stimme.
+- Gibt es Messungen dazu, wie Drainagen in Biberdämmen auf Wasserstand, Revier und Artenvielfalt wirken?

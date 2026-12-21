@@ -23,7 +23,7 @@ Wichtigste Befunde:
   - Öffentlich-rechtliche Wissenssendungen behandeln Waldumbau, Borkenkäfer und Rewilding regelmäßig, aber nur in Einzelfolgen. Dazu gehören Bayern 2 „Radiowissen“, SWR Kultur „Das Wissen“ und Deutschlandfunk Kultur „Zeitfragen“.
   - Eine eigene öffentlich-rechtliche Reihe zu Dauerwald oder Rewilding wurde nicht gefunden.
   - Jagd-Podcasts gibt es viele. Sie sind fast durchweg Meinungs- und Praxisangebote der Jägerschaft.
-- **Untertitel:** In sechs von sieben stichprobenhaft geprüften Videos lagen Untertitelspuren vor, meist automatisch erzeugt. Im Browser lassen sie sich ohne Zusatzsoftware über „Transkript anzeigen“ lesen. Ein direktes Herunterladen der Untertitel-Dateien gelang nicht. Ein automatisierter Massenabruf widerspräche den YouTube-Nutzungsbedingungen. Stand 20.12.2026: 127 Videos und Folgen sind inhaltlich ausgewertet, 61 in einer ersten und 66 in einer zweiten Runde (Abschnitt „Stand der Transkript-Auswertung“ und Einträge `medien/praxisstimmen-*.md`).
+- **Untertitel:** In sechs von sieben stichprobenhaft geprüften Videos lagen Untertitelspuren vor, meist automatisch erzeugt. Im Browser lassen sie sich ohne Zusatzsoftware über „Transkript anzeigen“ lesen. Ein direktes Herunterladen der Untertitel-Dateien gelang nicht. Ein automatisierter Massenabruf widerspräche den YouTube-Nutzungsbedingungen. Stand 21.12.2026: 205 Videos und Folgen sind inhaltlich ausgewertet, 61 in einer ersten, 66 in einer zweiten und 78 in einer dritten Runde; die dritte Runde kam ganz ohne YouTube aus und stützt sich auf Podcast-Feeds und veröffentlichte Transkriptionen (Abschnitt „Stand der Transkript-Auswertung“ und Einträge `medien/praxisstimmen-*.md`).
 
 ## Grundlagen: Vorgehen, Begriffe, Bewertungsmaßstab
 
@@ -504,6 +504,52 @@ Auf Wunsch des Projektverantwortlichen wurde die Auswertung um weitere Videos un
 - **Ergebnis:** Fünf neue Einträge – `medien/praxisstimmen-wasser-moor-biber.md`, `medien/praxisstimmen-wolf-luchs.md`, `medien/praxisstimmen-borkenkaefer-waldschutz.md`, `medien/praxisstimmen-naturschutz-im-wirtschaftswald.md`, `medien/praxisstimmen-forstunternehmer-holzernte.md` – und Erweiterungen von `medien/praxisstimmen-dauerwald.md`, `medien/praxisstimmen-wiederbewaldung.md` (Thüringen), `medien/praxisstimmen-rewilding.md` und `medien/praxisstimmen-jagd-und-waldumbau.md`. Status überall `offen`; Zahlen wurden nicht als Kennzahl übernommen.
 - **Verbleibende Schieflagen:** Dauerwald-Kritik kommt vor allem aus Österreich; landwirtschaftliche Rewilding-Kritik nur aus Großbritannien; zum Luchs nur Befürworter (auch die ausgewertete Jagd-Podcastfolge ist luchsfreundlich); Borkenkäfer und Naturschutz stützen sich stark auf die bayerische LWF; Holzernte und Holzvermarktung nur über einen Forstunternehmer-Podcast; Holzverkauf, Waldkauf und Waldbewertung fehlen noch ganz.
 
+### Ergänzung Runde 3 (21.12.2026)
+
+Auf Wunsch des Projektverantwortlichen wurde die Auswertung um 78 Podcastfolgen erweitert; damit sind 205 Beiträge ausgewertet (61 + 66 + 78) und das Ziel von mindestens 200 ist erreicht. In dieser Runde wurde nichts von YouTube abgerufen.
+
+- **Auswahl:** Folgen wurden über das öffentliche Podcast-Verzeichnis von Apple, die ARD Audiothek, die Feeds der Anbieter und die Transkriptseite des LWF-Forstcasts gefunden. Vorrang hatten die Lücken der Runde 2: Holzmarkt, Waldkauf und Waldbewertung, Forstbetriebsgemeinschaften, Förderung, Zertifizierung und CO2-Projekte, außerdem Holzernte und Forstarbeit, Muffel- und Damwild, Waschbär und Afrikanische Schweinepest, Verbiss und „Wald vor Wild“, Thüringen sowie kritische Stimmen zu Wolf, Luchs, Biber, Dauerwald und Rewilding.
+- **Grundlage:**
+  - 72 Folgen als maschinell verschriftete Audiodatei aus dem jeweiligen Podcast-Feed bzw. der ARD Audiothek, abgerufen am 20. und 21.12.2026. Bei Folgen über 60 Minuten wurden nur die ersten 60 Minuten verschriftet; das ist im jeweiligen Steckbrief vermerkt.
+  - 6 Folgen des LWF-Forstcasts mit vom Anbieter veröffentlichter Transkription.
+  - Die Verschriftungen enthalten Erkennungsfehler, vor allem bei Namen. Unsichere Namen und Zahlen sind in den Steckbriefen markiert.
+- **Nicht ausgewertet:** Sieben ausgewählte Folgen (fünf aus dem DWJ-Podcast „Überläufer“ mit traditionellen Jagdstimmen, zwei aus „The WoodCAST“ zur Holzwirtschaft). Ihr Hosting-Anbieter verweigerte den Abruf; ein späterer zweiter Versuch scheiterte ebenfalls. Vier weitere Folgen wurden vor dem Abruf verworfen, weil sie das Thema verfehlten.
+- **Verteilung nach Thema:**
+
+| Themenblock | Folgen | Eintrag |
+|---|---|---|
+| Holzmarkt, Waldkauf, Zusammenschlüsse, Förderung, Zertifizierung, CO2 | 24 | neu: `medien/praxisstimmen-holzmarkt-waldbesitz.md`; ergänzt: `medien/praxisstimmen-kleinprivatwald.md` |
+| Verbiss, „Wald vor Wild“, Zaun oder Jagd | 15 | ergänzt: `medien/praxisstimmen-jagd-und-waldumbau.md` |
+| Muffel- und Damwild, Waschbär, Afrikanische Schweinepest, Wolf in Thüringen | 13 | neu: `medien/praxisstimmen-muffel-dam-neozoen.md` |
+| Thüringen, Wiederbewaldung, Baumarten, Waldschutz | 12 | ergänzt: `medien/praxisstimmen-wiederbewaldung.md`, `medien/praxisstimmen-borkenkaefer-waldschutz.md` |
+| Wolf, Luchs, Biber, Dauerwald, Rewilding | 8 | ergänzt: `medien/praxisstimmen-wolf-luchs.md`, `medien/praxisstimmen-wasser-moor-biber.md`, `medien/praxisstimmen-dauerwald.md`, `medien/praxisstimmen-rewilding.md` |
+| Holzernte, Forstarbeit, Arbeitssicherheit, Rückepferd | 6 | ergänzt: `medien/praxisstimmen-forstunternehmer-holzernte.md` |
+
+- **Verteilung nach Lager (grobe Zuordnung nach Betreiber der Reihe):**
+
+| Lager | Folgen |
+|---|---|
+| Jagdmedien und Jägerschaft (Jagdzeit, Jagdtalk, JAGDcast, Jagdfunk, Kanzelklatsch, Pirschgeflüster) | 14 |
+| Staatliche Forschung und Verwaltung (LWF, FVA) sowie Thüringer Landesregierung | 13 |
+| Öffentlich-rechtlicher Rundfunk (BR, MDR, NDR, WDR, SWR, Deutschlandfunk, Deutschlandfunk Kultur) | 12 |
+| Private Medien, Regionales und Einzelpersonen (u. a. ZEIT, ntv, Funke, Meiningen, Sauerland, Wolfspodcast) | 11 |
+| Holz- und Forstwirtschaft, Geldanlage, CO2-Anbieter, Zertifizierer, forstliche Wissensvermittlung | 9 |
+| Landwirtschaft und Agrarmedien | 7 |
+| Tierschutz (Wildtierschutz Deutschland) | 5 |
+| Wohlleben-Umfeld (Peter und der Wald) | 3 |
+| Parteien (CDU-Landtagsfraktion NRW, Grüne Rosenheim) | 2 |
+| Gewerkschaft und Arbeitsmedizin | 2 |
+
+  In vielen Folgen sprechen Gäste anderer Lager; die genaue Zuordnung der Sprecher steht in den Einträgen.
+- **Ausgewertete Reihen (50; LWF-Forstcast, JAGDcast und Jagdzeit waren schon in den Runden 1 und 2 vertreten, einige öffentlich-rechtliche Reihen sind oben in Abschnitt E genannt):** LWF-Forstcast, astrein (FVA), JAGDcast, Jagdzeit, Jagd Podcast Jagdtalk, Jagdfunk, Kanzelklatsch (DJZ), Pirschgeflüster, Wildtierschutz Deutschland, Peter und der Wald (GEO), BR Radioreportage, BR IQ, BR Radiowissen, MDR AKTUELL Die Reportage, NDR 63 Hektar, WDR Quarks Daily, SWR Das Wissen, Deutschlandfunk Europa heute, Deutschlandfunk Kultur Zeitfragen, DIE ZEIT Hinter der Geschichte, ntv Wieder was gelernt, Thüringen was geht?!, Meininger Stadtgeflüster, Campfire Talk, Regierungsmedienkonferenz des Freistaats Thüringen, Der Wolfspodcast, Mensch Kassel, top agrar Weitergedacht, Stoppel & Halm, Agrarmarktpodcast, Hof & Heimat, Land.Schafft.Bayern, wirlandwirten, Jung & Landwirtin, Zukunft Holz, Timber Talk, Ohne Grund und Boden, CEO2-neutral, Technik aufs Ohr, Interviews 4 Future, WISTO vor(W)ort, Wie man aus dem Wald ruft, WaldQuest, SauerLand und Leute, Fellnah Dran, Werktags im Norden (IG BAU), Der Arbeitsmedizin-Podcast, NACHspielzeit (CDU NRW), Kreistalk (Grüne Rosenheim).
+- **Verbleibende Schieflagen:**
+  - Zu Versicherung sowie Erbe und Generationswechsel im Waldbesitz wurde keine eigene Folge gefunden; beides kommt nur am Rand vor.
+  - Muffelwild: keine staatliche Wildbiologie und keine Folge mit eigenem Thüringer Muffelbezug.
+  - Traditionelle Jagdstimmen zum Waldumbau sind durch den Ausfall des DWJ-Podcasts schwächer vertreten als geplant. ThüringenForst, Waldbesitzerverbände und der Ökologische Jagdverband treten nicht als eigene Sprecher auf.
+  - Afrikanische Schweinepest: Fachstimmen fast nur vom Friedrich-Loeffler-Institut.
+  - Waldbau und Waldschutz stützen sich weiter stark auf die bayerische LWF.
+  - Mehrere Folgen zu CO2 und Geldanlage sind Selbstdarstellungen von Anbietern.
+
 ## Streitpunkte
 
 **Peter Wohlleben und die Fachwissenschaft (umstritten).**
@@ -548,7 +594,7 @@ Aus dieser Übersicht werden keine Kennzahlen abgeleitet. Die Datei `wissen/zahl
 - Nicht geprüft: ob die ANW, der Thüringer Waldbesitzerverband oder das FFK Gotha Videos auf anderen Plattformen oder als Einbettungen auf ihren Websites anbieten.
 - Eine belegte fachliche Einordnung der Thesen von Pierre Ibisch und Lutz Fähser im Vergleich mit Positionen der forstlichen Ressortforschung fehlt noch.
 - Fachlicher Hintergrund und Finanzierung des Betreibers von Leave Curious sind ungeklärt.
-- Inhalte der genannten Videos wurden nicht angesehen oder transkribiert. Die Auswahl der „wertvollsten“ Videos stützt sich auf Titel, Länge, Vortragende und Betreiber, nicht auf eine inhaltliche Prüfung. (Nachtrag 20.12.2026: 127 Videos und Folgen sind inzwischen über ihre Untertitelspuren bzw. Transkriptionen ausgewertet, siehe Abschnitt „Stand der Transkript-Auswertung“. Die übrigen Videos dieser Übersicht sind weiterhin nicht inhaltlich geprüft.)
+- Inhalte der genannten Videos wurden nicht angesehen oder transkribiert. Die Auswahl der „wertvollsten“ Videos stützt sich auf Titel, Länge, Vortragende und Betreiber, nicht auf eine inhaltliche Prüfung. (Nachtrag 21.12.2026: 205 Videos und Folgen sind inzwischen über ihre Untertitelspuren bzw. Transkriptionen ausgewertet, siehe Abschnitt „Stand der Transkript-Auswertung“. Die übrigen Videos dieser Übersicht sind weiterhin nicht inhaltlich geprüft.)
 
 **Prüfvermerk (unabhängige Prüfung, 18.12.2026):** Die schriftlichen Belege (Lübeck-Konzept, B.A.U.M.-Porträt, Karst et al. 2023, Göttinger Pressemitteilungen, Simard et al. 2025, waldwissen.net-Rezension und „Wir über uns“, HNEE-Profil Ibisch, Perlentaucher-Autorenangabe, ÖJV-Website, Teamseite der Waldakademie, YouTube-Nutzungsbedingungen) wurden erneut geöffnet; die Angaben stimmen. Abonnenten- und Videozahlen wurden stichprobenhaft an sieben Kanälen erneut abgelesen (Mossy Earth, Bayerische Staatsforsten, Dauerwald, EinMannimWald, Waldakademie, Wald und Holz NRW, AGDW) und stimmten überein; die übrigen Kanalangaben und alle Videolängen wurden nicht erneut abgerufen. Zu diesem Block gibt es keine Kennzahlen-Datei, weil hier bewusst keine simulationstauglichen Zahlen abgeleitet werden. (Nachtrag 19.12.2026: Inzwischen gibt es `wissen/zahlen/literatur-medien.json`; sie enthält nur Zahlen aus Literaturquellen, keine Medienzahlen.)
 

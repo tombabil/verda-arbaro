@@ -4,7 +4,7 @@ thema: medien
 status: offen
 stand: 2026-12-20
 geltung: Herkunft der Stimmen Großbritannien, Niederlande, Belgien, Spanien, Polen, Schweiz, Baden-Württemberg, seit Runde 2 auch Thüringen (Hohe Schrecke) und Nordrhein-Westfalen (Rothaargebirge); Bezug Deutschland und Thüringen
-quellen: [kneppflix-2023-video-knepp-rewilded, leave-curious-2024-video-problem-rewilding, leave-curious-2026-video-rewilding-waldbraende, leave-curious-2026-video-wisent-kent, mossy-earth-2022-video-monokulturen, mossy-earth-2023-video-woodlands, rewilding-europe-2026-video-webinar-schutzgebiete, rewilding-oder-delta-2025-video-zwei-laender, fva-bw-2026-video-wisentweide-haertsfeld, einmannimwald-2026-video-schweizer-wolf, zabel-2025-jagdcast-176-oderdelta, knepp-2026-website, perino-2019-rewilding, rewilding-europe-2026-landschaften, mitchell-2005-urwald-offenheit, pearce-2023-light-woodland, begeleidingscommissie-2018-oostvaardersplassen, bgh-2019-v-zr-177-17, tierschg-2026, bnatschg-2026, tlt-2023-drs-7-8217-wiwaldi, vogt-2024-folien-maliwa-lichtwaldarten, nlp-hainich-2026-website, thueringenforst-2026-waldschutzinfo-waldbrand, sachsen-2023-expertenkommission-waldbraende, mik-bb-2023-waldbrandbericht-2022, mueller-2023-gutachten-waldbrand-totholz, kupferschmid-2016-wolf-waldverjuengung, bjagdg-2026, dbbw-2026-wolfsterritorien, bundesregierung-2024-nbs-2030, thueringenforst-2026-herkunftsempfehlungen, thueringenforst-2024-waldschutzinfo-eschentriebsterben, pefc-thueringen-2015-waldbericht, naturstiftung-david-2024-video-hohe-schrecke, staatsbosbeheer-2010-video-oostvaardersplassen-management, battle-of-ideas-2026-video-kosten-rewilding, goldsmith-2026-video-stewart-goldsmith-streit, kneppflix-2026-video-trollards, daub-2026-durchforstet-06-rothaarkamm, icmo2-2010-oostvaardersplassen, naturstiftung-david-2018-hohe-schrecke, naturstiftung-david-2026-pm-hohe-schrecke, tmuen-2024-lage-der-natur-thueringen, mueller-2005-urwaldreliktarten, bt-2026-drs-21-7344-flaechenerwerbe, kautz-2011-befallsausbreitung-npbw, lwf-2025-merkblatt-14-borkenkaefer, tmuen-2026-naturwaldwandel, thuerwaldg-2026-amtlich, thuernphg-1997-hainich, nlp-hainich-2023-nationalparkplan, bfn-2024-naturbewusstsein-2023, zahner-1997-biber-bayern-lwf, puttock-2017-biber-devon, teschemacher-2020-pronaho, bmel-2023-rl-kwm, thueringenforst-2020-geschaeftsbericht-2019]
+quellen: [kneppflix-2023-video-knepp-rewilded, leave-curious-2024-video-problem-rewilding, leave-curious-2026-video-rewilding-waldbraende, leave-curious-2026-video-wisent-kent, mossy-earth-2022-video-monokulturen, mossy-earth-2023-video-woodlands, rewilding-europe-2026-video-webinar-schutzgebiete, rewilding-oder-delta-2025-video-zwei-laender, fva-bw-2026-video-wisentweide-haertsfeld, einmannimwald-2026-video-schweizer-wolf, zabel-2025-jagdcast-176-oderdelta, knepp-2026-website, perino-2019-rewilding, rewilding-europe-2026-landschaften, mitchell-2005-urwald-offenheit, pearce-2023-light-woodland, begeleidingscommissie-2018-oostvaardersplassen, bgh-2019-v-zr-177-17, tierschg-2026, bnatschg-2026, tlt-2023-drs-7-8217-wiwaldi, vogt-2024-folien-maliwa-lichtwaldarten, nlp-hainich-2026-website, thueringenforst-2026-waldschutzinfo-waldbrand, sachsen-2023-expertenkommission-waldbraende, mik-bb-2023-waldbrandbericht-2022, mueller-2023-gutachten-waldbrand-totholz, kupferschmid-2016-wolf-waldverjuengung, bjagdg-2026, dbbw-2026-wolfsterritorien, bundesregierung-2024-nbs-2030, thueringenforst-2026-herkunftsempfehlungen, thueringenforst-2024-waldschutzinfo-eschentriebsterben, pefc-thueringen-2015-waldbericht, naturstiftung-david-2024-video-hohe-schrecke, staatsbosbeheer-2010-video-oostvaardersplassen-management, battle-of-ideas-2026-video-kosten-rewilding, goldsmith-2026-video-stewart-goldsmith-streit, kneppflix-2026-video-trollards, daub-2026-durchforstet-06-rothaarkamm, icmo2-2010-oostvaardersplassen, naturstiftung-david-2018-hohe-schrecke, naturstiftung-david-2026-pm-hohe-schrecke, tmuen-2024-lage-der-natur-thueringen, mueller-2005-urwaldreliktarten, bt-2026-drs-21-7344-flaechenerwerbe, kautz-2011-befallsausbreitung-npbw, lwf-2025-merkblatt-14-borkenkaefer, tmuen-2026-naturwaldwandel, thuerwaldg-2026-amtlich, thuernphg-1997-hainich, nlp-hainich-2023-nationalparkplan, bfn-2024-naturbewusstsein-2023, zahner-1997-biber-bayern-lwf, puttock-2017-biber-devon, teschemacher-2020-pronaho, bmel-2023-rl-kwm, thueringenforst-2020-geschaeftsbericht-2019, br-2024-radiowissen-rewilding, rewilding-europe-2026-prinzipien]
 ---
 
 # Praxisstimmen – Rewilding und Prozessschutz
@@ -15,6 +15,8 @@ Dieser Eintrag fasst Praxis- und Expertenmeinungen aus Videos und einem Podcast 
 
 **Ergänzung Runde 2 (20.12.2026).** Sechs weitere Videos und Folgen kamen hinzu. Neu sind ausgesprochen kritische Stimmen: ein Redner, der für die bäuerliche Gemeinschaft Südwestenglands spricht (Landkäufe durch Organisationen und Unternehmen, Zerfall der Dörfer, Verlagerung der Nahrungserzeugung ins Ausland), der frühere britische Umweltminister Rory Stewart im Streitgespräch mit dem Rewilding-Befürworter Ben Goldsmith (Kleinbetriebe, Förderlogik, nicht gerechnete Zusatznutzen, Biberschäden) und ein Siegerländer Forstunternehmen, das den geplanten Nationalpark Rothaarkamm ablehnt (Holzausfall, Borkenkäfer und Wild an den Rändern, Schäden durch die Wisente, Einschränkungen für Besucher). Die Lücke einer kritischen Stimme aus Landwirtschaft und Forst ist damit nur teilweise geschlossen: Die Landwirtschaft ist allein mit britischen Stimmen vertreten, der Forst allein mit einem Dienstleister, der selbst vom Holz lebt; Bauern- und Waldbesitzerverbände, kritische Jagdverbände und Thüringer Kritiker fehlen weiter. Dazu kommen der Imagefilm der Naturstiftung David zur Hohen Schrecke (erste Thüringer Stimme; Wildnis und Dauerwald als Kompromiss mit der Forstseite), ein Film der niederländischen Verwaltung Staatsbosbeheer von 2010, der die Selbstregulierung der Weidetiere in den Oostvaardersplassen beschreibt, die die Krise 2017/18 dann widerlegte, und ein Knepp-Clip, in dem sich Eichen auf einer eingezäunten, unbeweideten Koppel von selbst ansamen.
 
+**Ergänzung Runde 3 (21.12.2026).** Hinzu kam ein Radiofeature von Bayern 2 aus dem Jahr 2024 [br-2024-radiowissen-rewilding]. Es stellt Rewilding als Antwort auf Klima- und Artenkrise vor und lässt eine Forscherin zum Mensch-Wildtier-Konflikt, einen Biodiversitätsforscher, eine Koordinatorin von Rewilding Europe und das Team im Oderdelta zu Wort kommen. Kernbegriff ist der „anthropogene Widerstand“: Nicht Arten oder Landschaft hinderten die Rückkehr großer Tiere, sondern menschliche Einstellungen. Der Beitrag ist wohlwollend und ohne Gegenstimme. Die kritischen Stimmen aus Runde 2 bleiben damit die einzigen Gegenpositionen.
+
 ## Grundlagen: was ausgewertet wurde
 
 - Zehn Videos und eine Podcast-Folge (Kennungen in der Übersicht).
@@ -24,6 +26,9 @@ Dieser Eintrag fasst Praxis- und Expertenmeinungen aus Videos und einem Podcast 
 - Ein weiteres ausgewähltes Knepp-Video, „Trollards Natural Colonisation – Future Wood Pasture“ (https://www.youtube.com/watch?v=0CDZ4ryQ4Cc), hatte keine Untertitelspur und wurde deshalb in Runde 1 nicht ausgewertet. In Runde 2 wurde es über eine maschinell verschriftete Tonspur (abgerufen am 20.12.2026) ausgewertet [kneppflix-2026-video-trollards].
 - **Ergänzung Runde 2 (20.12.2026):** fünf weitere Videos und eine weitere Podcast-Folge, zusammen jetzt 15 Videos und zwei Podcast-Folgen. Texte: Untertitelspur der Plattform (automatisch erzeugt), abgerufen am 20.12.2026 – Deutsch bei der Naturstiftung David, Englisch bei Staatsbosbeheer, Battle of Ideas und dem Gespräch Goldsmith/Stewart; maschinell verschriftete Tonspur, abgerufen am 20.12.2026, beim Knepp-Clip; maschinell verschriftete Audiodatei aus dem Podcast-Feed bei der Durchforstet-Folge. Erkennungsfehler sind häufig: Der Gebietsname Oostvaardersplassen erscheint in der englischen Spur in vielen verstümmelten Formen, im Podcast schwanken Flächenangabe und Stiftungsname, im Knepp-Clip sind Pflanzennamen entstellt. Der Film der Naturstiftung David spricht von Investitionen „bis 2022“ in der Zukunftsform und ist daher offenbar älter als sein Veröffentlichungsdatum 2024; der Staatsbosbeheer-Film stammt von 2010, also aus der Zeit vor der Krise.
 - Schieflagen der Auswahl in Runde 2: Die kritischen Stimmen aus der Landwirtschaft sind britisch und betreffen britische Förder- und Eigentumsverhältnisse; die kritische Forststimme ist ein einzelnes Unternehmen mit eigenem Holzinteresse und bezieht sich auf ein Vorhaben in Nordrhein-Westfalen; die einzige Thüringer Stimme ist ein Imagefilm des Projektträgers. Das Gespräch Goldsmith/Stewart läuft auf dem Kanal des Rewilding-Befürworters.
+
+- **Ergänzung Runde 3 (21.12.2026):** eine weitere Podcast-Folge (Radiowissen, Bayern 2, 21:38 Minuten), zusammen jetzt 15 Videos und drei Podcast-Folgen. Textgrundlage: maschinell verschriftete Audiodatei aus dem Podcast-Feed, verarbeitet am 21.12.2026. Die Namen der Gesprächspartner sind unsicher erkannt (etwa „Trish Nadatta“, „Raquel Vilgeirasch“). Zahlen sind als „in der Folge genannt“ zu lesen; die Folge widerspricht sich selbst bei der Zahl der Rewilding-Gebiete (zehn bzw. acht).
+- Schieflage in Runde 3: Das Feature lässt nur Befürworter sprechen. Landwirte, Jäger und Eigentümer erscheinen allein als Träger von „Widerstand“, nicht als Sprecher.
 
 ## Übersicht der ausgewerteten Videos und Folgen
 
@@ -46,6 +51,9 @@ Dieser Eintrag fasst Praxis- und Expertenmeinungen aus Videos und einem Podcast 
 | Rory Stewart and Ben Goldsmith disagree agreeably on Rewilding | Rewilding the World with Ben Goldsmith | https://www.youtube.com/watch?v=TxVs1ZZQC70 | 28.10.2026 | Gastgeber (Rewilding-Befürworter), Gast (früherer Umweltminister und Abgeordneter) | Kanal des Befürworters; Gast vertritt Hochland-Familienbetriebe | [goldsmith-2026-video-stewart-goldsmith-streit] |
 | Trollards Natural Colonisation – Future Wood Pasture | Kneppflix | https://www.youtube.com/watch?v=0CDZ4ryQ4Cc | 19.07.2026 | Sprecher des Guts | Selbstdarstellung; Tourismus und Fleischvermarktung | [kneppflix-2026-video-trollards] |
 | Durchforstet #6 Nationalpark Rothaarkamm – mehr Contra als Pro | Durchforstet (Gebrüder Daub) | https://feed.podbean.com/durchforstet/feed.xml | 19.08.2026 | Forstunternehmer, Moderatorin aus dem Unternehmen | Forstunternehmen mit eigenem Holzinteresse; erklärte Gegenposition | [daub-2026-durchforstet-06-rothaarkamm] |
+| Rewilding – Das Ökokonzept mit der Wildnis | Radiowissen (Bayern 2) | https://feeds.br.de/radiowissen/feed.xml | 13.09.2024 | Autorin des Features; Forscherin zum Mensch-Wildtier-Konflikt, Biodiversitätsforscher (iDiv), Koordinatorin Rewilding Europe, Team Rewilding Oder Delta | öffentlich-rechtliches Wissensformat, wohlwollend, ohne Gegenstimme | [br-2024-radiowissen-rewilding] |
+
+*Die letzte Zeile der Tabelle ist die Ergänzung Runde 3.*
 
 ## Positionen nach Lager
 
@@ -105,6 +113,13 @@ Seit Runde 2 kommen Kritiker auch selbst zu Wort: siehe die Abschnitte „Landwi
 - In den übrigen Videos kommen Jäger nur am Rand vor (belgisches Symposium zu Aasfressern mit örtlichen Jägern [rewilding-europe-2026-video-webinar-schutzgebiete, 22:17–22:50]).
 - Runde 2: Der Forstunternehmer im Durchforstet-Podcast sieht eingeschränkte Jagd im Nationalpark als Ursache von Wildschäden an den Rändern; außerhalb könne man den Jagdpächter gezielt ansprechen [daub-2026-durchforstet-06-rothaarkamm, 10:52–11:56; 13:27–13:58]. Rory Stewart nennt Moorhuhn- und Hirschjagd als Erwerbszweige, die Rewilding beeinträchtige [goldsmith-2026-video-stewart-goldsmith-streit, 17:48–18:19]. Eine Stimme eines Jagdverbands fehlt weiter.
 
+### Wissenschaft und Rewilding-Organisation im Radiofeature (Runde 3)
+
+- **Forscherin zum Mensch-Wildtier-Konflikt:** Das größte Hindernis sei der „anthropogene Widerstand“; Westeuropa habe verlernt, mit großen Tieren zu leben [br-2024-radiowissen-rewilding, 2:48–4:03]. Gefahren würden überschätzt, Schäden an Nutztieren seien aber real [br-2024-radiowissen-rewilding, 5:40–6:17].
+- **Biodiversitätsforscher (iDiv):** Ablehnung sei teils kulturell und irrational, teils rational wegen Viehschäden; isolierte Schutzgebiete reichten nicht, es brauche Korridore [br-2024-radiowissen-rewilding, 6:54–8:38].
+- **Rewilding Europe:** Rewilding sei nicht Passivität; am Anfang stünden gezielte Eingriffe (Dammrückbau, Wisent), danach Rückzug. Ein festes Zielbild gebe es nicht, der Mensch gehöre zur Landschaft [br-2024-radiowissen-rewilding, 11:41–14:30].
+- **Rewilding Oder Delta:** Kein Schutzgebiet, sondern Verhandlungen mit Eigentümern und Ämtern; der englische Begriff werde vor Ort oft gemieden. Die Stimmung sei gemischt, ein 2017 zugewanderter Wisent wurde auf deutscher Seite erschossen [br-2024-radiowissen-rewilding, 15:02–16:33; 19:41–20:43].
+
 ## Faustregeln der Praktiker
 
 - Ohne große Beutegreifer müssen Weidetier- und Hirschbestände durch Entnahme oder kleine Herden begrenzt werden [kneppflix-2023-video-knepp-rewilded, 10:34–11:06; leave-curious-2026-video-wisent-kent, 22:29–23:36]. Schriftlich belegt: `rewilding/oostvaardersplassen.md` [begeleidingscommissie-2018-oostvaardersplassen, S. 2–3] und `rewilding/grossherbivoren-hypothese.md` [perino-2019-rewilding, S. 9–10].
@@ -128,6 +143,10 @@ Seit Runde 2 kommen Kritiker auch selbst zu Wort: siehe die Abschnitte „Landwi
 - Runde 2: An der Grenze zu Flächen ohne Eingriffe Käferbefall schnell aufarbeiten [daub-2026-durchforstet-06-rothaarkamm, 10:21]. Allgemein belegt (befallene Bäume vor dem Ausflug entfernen): `klima-schaeden/buchdrucker-kupferstecher.md` [lwf-2025-merkblatt-14-borkenkaefer, S. 4].
 - Runde 2: Gewinner, Verlierer und Kosten eines Vorhabens offen benennen, statt nur Vorteile zu versprechen [goldsmith-2026-video-stewart-goldsmith-streit, 16:11–16:44; daub-2026-durchforstet-06-rothaarkamm, 19:34–20:04]. Als Verfahrensregel nicht schriftlich belegt.
 
+- Runde 3: Den Begriff „Rewilding“ in ländlichen Regionen durch vertraute Wörter wie naturnahes Wirtschaften oder Reparieren ersetzen [br-2024-radiowissen-rewilding, 16:02–16:33]. Nicht schriftlich belegt.
+- Runde 3: Auf zuwandernde große Tiere mit Schildern, Gesprächen mit Anwohnern und ruhiger Begleitung durch die Polizei vorbereiten, statt kurzfristig zu schießen [br-2024-radiowissen-rewilding, 18:07–19:08; 20:12–20:43]. Nicht schriftlich belegt.
+- Runde 3: Erst gezielt eingreifen, dann zurückziehen; Flüsse reagieren am schnellsten auf Dammrückbau [br-2024-radiowissen-rewilding, 12:19–12:53; 13:25]. Teilweise belegt: Rewilding umfasst aktive und passive Formen (`rewilding/rewilding-begriffe.md`, [perino-2019-rewilding, S. 8]).
+
 ## Streitpunkte
 
 - **Was ist Rewilding?** Leave Curious zählt auch Pflanzung und Gartenpflege dazu [leave-curious-2024-video-problem-rewilding, 3:22–4:28]; Mossy Earth pflanzt Kräuter und Bäume unter diesem Etikett [mossy-earth-2022-video-monokulturen, 5:36–7:26]. Knepp versteht darunter, „die Hände vom Lenkrad zu nehmen“ [kneppflix-2023-video-knepp-rewilded, 0:03–0:37], das spanische Schutzgebiet fällt gezielt Kiefern [rewilding-europe-2026-video-webinar-schutzgebiete, 41:44–43:22]. Die Fachliteratur nennt gerade die uneinheitliche Definition als Kritikpunkt (`rewilding/rewilding-begriffe.md`).
@@ -143,6 +162,8 @@ Seit Runde 2 kommen Kritiker auch selbst zu Wort: siehe die Abschnitte „Landwi
 - **Nationalpark: Last oder Chance für die Region (Runde 2):** Der Siegerländer Forstunternehmer erwartet Holzausfall, Arbeitsplatzverluste, Randschäden durch Käfer und Wild und Überlastung durch Besucher [daub-2026-durchforstet-06-rothaarkamm, 9:49–11:56; 17:02–18:34; 24:05–27:35]; in der Hohen Schrecke beschreibt der Träger einen Kompromiss mit der Forstseite und Tourismus als Chance einer strukturschwachen Region [naturstiftung-david-2024-video-hohe-schrecke, 8:48–9:21; 11:36–12:44]. Beides sind Interessenstimmen.
 - **Förderlogik (Runde 2):** Stewart will flächenbezogene Zahlungen mit leichten Auflagen [goldsmith-2026-video-stewart-goldsmith-streit, 41:57–42:32; 54:10]; Goldsmith verweist darauf, dass die Natur unter solchen Zahlungen weiter zurückging, und will messbare Naturleistungen bezahlen [goldsmith-2026-video-stewart-goldsmith-streit, 44:43–45:15; 48:36–49:43].
 - **Beweidung oder Ruhe für Gehölzansamung (Runde 2):** Auf der Knepp-Versuchsfläche kamen die Eichen nach dem Auszäunen der Tiere [kneppflix-2026-video-trollards, 5:45–6:17]; Goldsmith hält Beweidung für ökologisch nötig [goldsmith-2026-video-stewart-goldsmith-streit, 55:13–55:46]. Beides schließt sich nicht aus (Ruhephasen im Wechsel); geprüft ist es nicht.
+
+- **Widerstand: irrational oder berechtigt? (Runde 3)** Das Radiofeature verortet den Konflikt vor allem „in den Köpfen“ und nennt Viehschäden als einzigen rationalen Grund [br-2024-radiowissen-rewilding, 5:40–7:27]. Die britischen Kritiker aus Runde 2 nennen dagegen Landkäufe, Betriebsaufgaben und Verlagerung der Erzeugung [battle-of-ideas-2026-video-kosten-rewilding, 1:07–2:15]. Beide Seiten sprechen nicht miteinander; das Feature geht auf diese Einwände nicht ein.
 
 ## Abgleich mit der Wissensbasis
 
@@ -211,6 +232,15 @@ Seit Runde 2 kommen Kritiker auch selbst zu Wort: siehe die Abschnitte „Landwi
 | Flächenzahlungen mit leichten Naturschutzauflagen | [goldsmith-2026-video-stewart-goldsmith-streit, 41:57–42:32; 54:10] | `oekonomie/vertragsnaturschutz-nutzungsverzicht.md` [bmel-2023-rl-kwm, Nr. 2.2, 5.4]: KWM zahlt je ha bei Einhaltung von Kriterien auf der ganzen Betriebsfläche | **teilweise** (deutsches Gegenstück im Wald; Wirkung auf kleine Betriebe nicht belegt) |
 | Organisationen kaufen Land für Rewilding | [battle-of-ideas-2026-video-kosten-rewilding, 6:12–7:17] | `rewilding/hohe-schrecke.md` [bt-2026-drs-21-7344-flaechenerwerbe, S. 12–13]: Stiftung kauft 766,7 ha mit voller Bundesförderung; Preis im Bundestag angefragt | **teilweise** (deutsche Parallele; britische Fälle nicht behandelt) |
 | Rewilding verlagert Erzeugung und Naturverbrauch ins Ausland | [battle-of-ideas-2026-video-kosten-rewilding, 1:07–2:15; goldsmith-2026-video-stewart-goldsmith-streit, 27:39–28:44] | nicht behandelt | **unbelegt** |
+| Die EU-Mitgliedstaaten müssen bis 2030 einen Teil ihrer Schutzgebiete zu „integren Ökosystemen“ machen (in der Folge: 10 % der Schutzgebiete) | [br-2024-radiowissen-rewilding, 1:08] | `rewilding/wildnisziele-nbs.md`: Prozessschutzflächen sollen den überwiegenden Teil der streng geschützten Gebiete im Sinne der EU-Biodiversitätsstrategie bilden [bundesregierung-2024-nbs-2030, S. 23]; ein EU-Prozentwert ist dort nicht belegt | **unbelegt** |
+| Rewilding Europe arbeitet in rund zehn Gebieten | [br-2024-radiowissen-rewilding, 9:25–10:32] | `rewilding/rewilding-europe-gebiete.md`: derzeit elf Landschaften [rewilding-europe-2026-landschaften, Übersicht] (Stand 2026, Folge von 2024) | **teilweise** |
+| Oderdelta rund 450.000 ha, davon 70.000 ha Wasser | [br-2024-radiowissen-rewilding, 10:32] | `rewilding/oder-delta.md`: über 470.000 ha einschließlich knapp 70.000 ha Haffwasser [rewilding-europe-2026-landschaften] | **teilweise** (Größenordnung bestätigt; beides Selbstangaben) |
+| Rewilding ist nicht passiv, am Anfang wird aktiv eingegriffen | [br-2024-radiowissen-rewilding, 11:41–12:19] | `rewilding/rewilding-begriffe.md`: Flächenstilllegung als eine Form passiven Rewildings, daneben aktive Formen [perino-2019-rewilding, S. 8] | **bestätigt** |
+| Elche im Oderdelta kommen aus Polen | [br-2024-radiowissen-rewilding, 18:37–19:08] | `rewilding/oder-delta.md`: Elchbestand in Westpolen gestiegen [rewilding-europe-2026-landschaften] | **bestätigt** (Selbstangaben des Netzwerks) |
+| Der Konflikt mit großen Beutegreifern findet vor allem „in den Köpfen“ statt; die Gefahr wird überschätzt | [br-2024-radiowissen-rewilding, 5:40–6:17] | `wild-jagd/wolf-europa.md`: in 40 Jahren kein tödlicher Wolfsangriff in der EU [blanco-sundseth-2023-wolf-eu, S. 9]; zur Wahrnehmung keine Studie | **teilweise** |
+| 2017 wurde ein aus Polen zugewanderter Wisent in Deutschland erschossen | [br-2024-radiowissen-rewilding, 20:12–20:43] | nicht behandelt | **unbelegt** |
+
+*Die letzten 7 Zeilen der Tabelle sind die Ergänzung Runde 3.*
 
 ## Behauptungen, die eine schriftliche Quelle bräuchten
 
@@ -254,6 +284,14 @@ Seit Runde 2 kommen Kritiker auch selbst zu Wort: siehe die Abschnitte „Landwi
 38. Borkenkäfer aus dem Nationalpark Harz befällt angrenzenden Wald [daub-2026-durchforstet-06-rothaarkamm, 6:42–7:12; 10:21–10:52] – Waldentwicklungsberichte des Nationalparks Harz, Untersuchungen der Nordwestdeutschen Forstlichen Versuchsanstalt.
 39. Eichen auf eingezäunter Koppel binnen sechs Jahren [kneppflix-2026-video-trollards, 3:37–4:40] – Monitoring des Guts, begutachtete Studien zur Gehölzsukzession auf Knepp.
 
+**Ergänzung Runde 3:**
+
+40. Die EU verpflichtet die Mitgliedstaaten, bis 2030 10 % ihrer Schutzgebiete zu integren Ökosystemen zu machen [br-2024-radiowissen-rewilding, 1:08] – Text der EU-Biodiversitätsstrategie 2030; die Angabe in der Folge weicht vermutlich vom Strategietext ab.
+41. Menschen überschätzen die Gefahr durch große Beutegreifer, das belegen Studien [br-2024-radiowissen-rewilding, 5:40–6:17] – Studien zur Risikowahrnehmung, etwa aus der Forschung zum anthropogenen Widerstand.
+42. Im Donaudelta wurden in zwei Jahren zehn Dämme abgebaut, mit rascher Wirkung auf Sedimente, Fische und Amphibien [br-2024-radiowissen-rewilding, 12:19–12:53] – Projektberichte von Rewilding Europe, Monitoring.
+43. Rewilding Europe finanziert sich unter anderem über einen Kredit einer europäischen Naturfinanzierung und über Naturtourismus [br-2024-radiowissen-rewilding, 11:06] – Jahresberichte der Organisation.
+44. Ein aus Polen über die Oder geschwommener Wisent wurde 2017 auf deutscher Seite nach kurzfristiger Entscheidung erschossen [br-2024-radiowissen-rewilding, 20:12–20:43] – Behördenunterlagen, Presseberichte von 2017.
+
 ## Bedeutung für Waldbesitzer
 
 - Die Projekte zeigen, dass Rewilding mit Weidetieren aufwendig ist: Zaun, Genehmigung, Tierhalterpflichten, Zufütterung, Bestandsregulierung. In Deutschland wird man damit Tierhalter (`rewilding/grossweidetiere-recht.md`).
@@ -263,6 +301,8 @@ Seit Runde 2 kommen Kritiker auch selbst zu Wort: siehe die Abschnitte „Landwi
 - Aussagen zur Wirtschaftlichkeit (Tourismus, Fleisch) sind Selbstangaben; Förderungen werden in den Filmen teils nicht erwähnt.
 - Runde 2: Die Hohe Schrecke zeigt freiwilligen Nutzungsverzicht im Privatwald gegen Entschädigung neben weiter bewirtschaftetem Dauerwald (`rewilding/hohe-schrecke.md`). Wer an ein Prozessschutzgebiet grenzt, sollte vor allem Randwirkungen im Blick behalten: Borkenkäfer aus Fichte (in Thüringen bleibt die Entnahmepflicht auch auf Kulissenflächen, `rewilding/nutzungsfreie-waelder-thueringen.md`), Wild und bei Weidetier-Projekten Schälschäden mit möglichem Ausgleichsanspruch (`rewilding/wisent-rothaargebirge.md`).
 - Runde 2: Die kritischen Stimmen betreffen zu großen Teilen Staatswald (Nationalpark) und britische Agrarförderung; für einen privaten Thüringer Waldbesitzer sind die Randfragen (Käfer, Wild, Besucherlenkung) und die Bedingungen freiwilliger Programme näherliegend (`oekonomie/vertragsnaturschutz-nutzungsverzicht.md`).
+
+- **Runde 3:** Das Radiofeature zeigt für den Thüringer Waldbesitzer vor allem eines: Große Tiere wie Elch und Wisent wandern selbst zu, und die Behörden sind darauf oft nicht vorbereitet [br-2024-radiowissen-rewilding, 18:37–20:43]. Für den Wisent gelten Jagdrecht und strenger Schutz (`rewilding/grossweidetiere-recht.md`). Konkrete Hinweise für den Kleinprivatwald enthält die Folge nicht.
 
 ## Bedeutung für die Simulation
 
@@ -275,6 +315,8 @@ Seit Runde 2 kommen Kritiker auch selbst zu Wort: siehe die Abschnitte „Landwi
 - Runde 2: Randwirkungen von Flächen ohne Eingriffe auf Nachbarn (Käfer, Wild) gehören zu den Fragen, die die Simulation belegt beantworten können muss; für Käfer gibt es Ausbreitungsdaten (`klima-schaeden/buchdrucker-kupferstecher.md`), für Wild nicht.
 - Runde 2: Natürliche Ansamung braucht eine Verzögerung über mehrere Jahre und große Streuung; ob Weidetiere sie fördern oder hemmen, ist nach dem Material von der Phase abhängig und nicht kalibrierbar.
 - Runde 2: Akzeptanz sollte zwischen Nachbarschaft vor Ort und allgemeiner Öffentlichkeit unterscheiden können; belegt ist nur die bundesweite Haltung (`betrieb/umfeld-gesellschaft-akzeptanz.md`). Folgen für die regionale Holzkette und Verlagerungseffekte kann die Simulation derzeit nicht belegt abbilden.
+
+- **Runde 3:** Das Ereignis „großes Wildtier taucht im Ort auf“ mit den Wegen ruhige Begleitung oder Abschuss eignet sich als Akzeptanzprobe. Wie die Spieler reagieren, könnte die Akzeptanz im Umfeld verändern; das wäre eine Annahme ohne Kennzahl.
 
 ## Offene Fragen
 
@@ -289,3 +331,8 @@ Seit Runde 2 kommen Kritiker auch selbst zu Wort: siehe die Abschnitte „Landwi
 - Runde 2: Stand des Nationalpark-Vorhabens Rothaarkamm (Entscheidung, Abgrenzung, Zonierung, Regeln für Käfer und Jagd an den Rändern).
 - Runde 2: Unabhängige Bewertung der Hohen Schrecke aus Sicht der beteiligten Waldbesitzer und Forstbetriebe.
 - Runde 2: Wie kamen die Eichen auf die Knepp-Versuchsfläche fern von Samenbäumen (Hähersaat?), und was geschieht, wenn die Tiere zurückkehren?
+
+**Ergänzung Runde 3:**
+- Was genau verlangt die EU-Biodiversitätsstrategie 2030 zu streng geschützten Gebieten, und wie setzt Deutschland das um?
+- Wie verlief der Fall des 2017 zugewanderten Wisents behördlich, und gibt es seitdem Regeln für zuwandernde Wisente und Elche?
+- Eine Gegenstimme aus Landwirtschaft oder Jagd in Deutschland zum Rewilding fehlt weiterhin.
