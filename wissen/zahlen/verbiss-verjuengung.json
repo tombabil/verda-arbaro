@@ -4716,5 +4716,821 @@
     "fundstelle": "S. 399, S. 401, S. 403",
     "status": "belegt",
     "anmerkung": "An den übrigen Orten stieg der Höhenzuwachs etwa linear mit dem Licht. Kronendachöffnung aus hemisphärischen Fotos, nicht ISF."
+  },
+  {
+    "id": "vb-sm-schwelle-zaun-lwf-2x2-flaeche",
+    "groesse": "Pflanzfläche, ab der ein Zaun billiger ist als Einzelschutz, Pflanzverband 2 × 2 m",
+    "wert": 384,
+    "einheit": "m²",
+    "bezugsjahr": 2022,
+    "geltung": "Bayern (Kalkulation)",
+    "quelle": "lwf-2022-merkblatt-40-wuchshilfen",
+    "fundstelle": "Abschnitt „Kosten von Wuchshüllen“, Tabelle, letzte Spalte",
+    "status": "belegt",
+    "anmerkung": "Entspricht 96 Pflanzen. Annahmen: Zaun 14,50 €/lfm, Wuchshilfe 12,50 €/Stück, quadratische Zaunform, Standdauer 5 Jahre, Stand 11/2022."
+  },
+  {
+    "id": "vb-sm-schwelle-zaun-lwf-3x3-flaeche",
+    "groesse": "Pflanzfläche, ab der ein Zaun billiger ist als Einzelschutz, Pflanzverband 3 × 3 m",
+    "wert": 1827,
+    "einheit": "m²",
+    "bezugsjahr": 2022,
+    "geltung": "Bayern (Kalkulation)",
+    "quelle": "lwf-2022-merkblatt-40-wuchshilfen",
+    "fundstelle": "Abschnitt „Kosten von Wuchshüllen“, Tabelle, letzte Spalte",
+    "status": "belegt",
+    "anmerkung": "Entspricht 203 Pflanzen. Annahmen: Zaun 14,50 €/lfm, Wuchshilfe 12,50 €/Stück, quadratische Zaunform, Standdauer 5 Jahre, Stand 11/2022."
+  },
+  {
+    "id": "vb-sm-schwelle-zaun-lwf-5x5-flaeche",
+    "groesse": "Pflanzfläche, ab der ein Zaun billiger ist als Einzelschutz, Pflanzverband 5 × 5 m",
+    "wert": 13700,
+    "einheit": "m²",
+    "bezugsjahr": 2022,
+    "geltung": "Bayern (Kalkulation)",
+    "quelle": "lwf-2022-merkblatt-40-wuchshilfen",
+    "fundstelle": "Abschnitt „Kosten von Wuchshüllen“, Tabelle, letzte Spalte",
+    "status": "belegt",
+    "anmerkung": "Entspricht 548 Pflanzen. Annahmen: Zaun 14,50 €/lfm, Wuchshilfe 12,50 €/Stück, quadratische Zaunform, Standdauer 5 Jahre, Stand 11/2022."
+  },
+  {
+    "id": "vb-sm-schwelle-zaun-lwf-10x10-flaeche",
+    "groesse": "Pflanzfläche, ab der ein Zaun billiger ist als Einzelschutz, Pflanzverband 10 × 10 m",
+    "wert": 217000,
+    "einheit": "m²",
+    "bezugsjahr": 2022,
+    "geltung": "Bayern (Kalkulation)",
+    "quelle": "lwf-2022-merkblatt-40-wuchshilfen",
+    "fundstelle": "Abschnitt „Kosten von Wuchshüllen“, Tabelle, letzte Spalte",
+    "status": "belegt",
+    "anmerkung": "Entspricht 2170 Pflanzen. Annahmen: Zaun 14,50 €/lfm, Wuchshilfe 12,50 €/Stück, quadratische Zaunform, Standdauer 5 Jahre, Stand 11/2022."
+  },
+  {
+    "id": "vb-sm-schwelle-zaun-lwf-1ha-pflanzen",
+    "groesse": "Pflanzenzahl je ha, ab der ein Zaun um 1 ha billiger ist als Einzelschutz (eigene Rechnung aus der LWF-Tabelle)",
+    "wert": 469,
+    "einheit": "Pflanzen/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Bayern (Kalkulation)",
+    "quelle": "lwf-2022-merkblatt-40-wuchshilfen",
+    "fundstelle": "Abschnitt „Kosten von Wuchshüllen“, Tabelle Zeile 10.000 m²",
+    "status": "schaetzung",
+    "anmerkung": "5.858 € Zaun je 1 ha geteilt durch 12,50 € je Wuchshilfe. Liegt unter den Schwellen nach Göckel 2012 (650/1.300, jagd-schutz-schwelle-*), weil die Hülle 2022 im Verhältnis teurer angesetzt ist als der Zaun."
+  },
+  {
+    "id": "vb-sm-zaun-kosten-unternehmer-sn",
+    "groesse": "Wildschutzzaun (Knotengeflecht) vom Unternehmer gebaut, je laufender Meter",
+    "spanne": [
+      6,
+      8
+    ],
+    "einheit": "EUR/lfm",
+    "bezugsjahr": 2016,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2016-walderneuerung-erstaufforstung",
+    "fundstelle": "S. 19",
+    "status": "belegt",
+    "anmerkung": "Preisstand etwa 2016; Eigenbau nur Material 2–3 €/lfm (vb-sm-zaun-material-eigenbau-sn)."
+  },
+  {
+    "id": "vb-sm-zaun-material-eigenbau-sn",
+    "groesse": "Materialkosten Wildschutzzaun bei Eigenbau je laufender Meter",
+    "spanne": [
+      2,
+      3
+    ],
+    "einheit": "EUR/lfm",
+    "bezugsjahr": 2016,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2016-walderneuerung-erstaufforstung",
+    "fundstelle": "S. 19",
+    "status": "belegt"
+  },
+  {
+    "id": "vb-sm-geflecht-wiederverwendung",
+    "groesse": "Wiederverwendbarkeit von Zaungeflecht",
+    "spanne": [
+      1,
+      2
+    ],
+    "einheit": "Einsätze",
+    "bezugsjahr": 2016,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2016-walderneuerung-erstaufforstung",
+    "fundstelle": "S. 19",
+    "status": "belegt",
+    "anmerkung": "zusätzliche Einsätze nach dem ersten"
+  },
+  {
+    "id": "vb-sm-holzzaun-haltbarkeit-fichte",
+    "groesse": "Haltbarkeit eines Holzzauns aus Fichte",
+    "wert": 10,
+    "einheit": "Jahre",
+    "bezugsjahr": 2016,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2016-walderneuerung-erstaufforstung",
+    "fundstelle": "S. 19",
+    "status": "belegt",
+    "anmerkung": "Lärche bis 20 Jahre (vb-sm-holzzaun-haltbarkeit-laerche); Holzzäune dürfen verrotten."
+  },
+  {
+    "id": "vb-sm-holzzaun-haltbarkeit-laerche",
+    "groesse": "Haltbarkeit eines Holzzauns aus Lärche",
+    "wert": 20,
+    "einheit": "Jahre",
+    "bezugsjahr": 2016,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2016-walderneuerung-erstaufforstung",
+    "fundstelle": "S. 19",
+    "status": "belegt",
+    "anmerkung": "„bis zu“"
+  },
+  {
+    "id": "vb-sm-zaun-scherenzaun-gesamt-by",
+    "groesse": "Rehwild-Scherenzaun 1 ha (400 lfm), Material 700, Aufbau 800, Unterhalt 60, Abbau 400 €",
+    "wert": 2000,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2016,
+    "geltung": "Bayern",
+    "quelle": "bylt-2016-drs-17-11011-zaeune-verbissschutz",
+    "fundstelle": "Antwort 4 b, S. 2–3",
+    "status": "belegt",
+    "anmerkung": "„ab etwa“; günstigster Fall mit Maschinenring-Sätzen, rund 5 €/lfm (eigene Rechnung)."
+  },
+  {
+    "id": "vb-sm-zaun-kosten-landesforst-bb",
+    "groesse": "Kalkulierte Kosten Forstkulturzaun Landesforstbetrieb je laufender Meter (eigene Umrechnung)",
+    "wert": 7.78,
+    "spanne": [
+      6.97,
+      8.71
+    ],
+    "einheit": "EUR/lfm",
+    "bezugsjahr": 2014,
+    "geltung": "Brandenburg, Landeswald 2012–2014",
+    "quelle": "lt-bb-2014-drs-6-136-forstkulturzaeune",
+    "fundstelle": "Antworten 4–6, S. 3–4",
+    "status": "belegt",
+    "anmerkung": "0,93/1,42/1,49 Mio. € für 107.336/172.445/214.340 m; 90–99,5 % wiederverwendetes Material."
+  },
+  {
+    "id": "vb-sm-zaun-foerderung-pw-bb",
+    "groesse": "Förderung Zaunbau im Privatwald je laufender Meter (eigene Umrechnung)",
+    "spanne": [
+      4.66,
+      4.79
+    ],
+    "einheit": "EUR/lfm",
+    "bezugsjahr": 2014,
+    "geltung": "Brandenburg 2012–2014",
+    "quelle": "lt-bb-2014-drs-6-136-forstkulturzaeune",
+    "fundstelle": "Antwort 1",
+    "status": "belegt"
+  },
+  {
+    "id": "vb-sm-zaun-bauzeit-reh-holzpfahl",
+    "groesse": "Arbeitszeit Bau je 100 lfm, Rehwildzaun mit Holzpfählen (Trassierung bis Montage, ohne Materialbeschaffung)",
+    "wert": 690,
+    "einheit": "min/100 lfm",
+    "bezugsjahr": 2010,
+    "geltung": "Österreich",
+    "quelle": "nemestothy-2010-wildzaunarten",
+    "fundstelle": "Abb. 1",
+    "status": "schaetzung",
+    "anmerkung": "Aus Diagramm abgelesen, etwa ±20 min."
+  },
+  {
+    "id": "vb-sm-zaun-bauzeit-reh-metallpfahl",
+    "groesse": "Arbeitszeit Bau je 100 lfm, Rehwildzaun mit Metallpfählen (Trassierung bis Montage, ohne Materialbeschaffung)",
+    "wert": 540,
+    "einheit": "min/100 lfm",
+    "bezugsjahr": 2010,
+    "geltung": "Österreich",
+    "quelle": "nemestothy-2010-wildzaunarten",
+    "fundstelle": "Abb. 1",
+    "status": "schaetzung",
+    "anmerkung": "Aus Diagramm abgelesen, etwa ±20 min."
+  },
+  {
+    "id": "vb-sm-zaun-bauzeit-reh-schere",
+    "groesse": "Arbeitszeit Bau je 100 lfm, Rehwildzaun mit Holzscheren (Trassierung bis Montage, ohne Materialbeschaffung)",
+    "wert": 455,
+    "einheit": "min/100 lfm",
+    "bezugsjahr": 2010,
+    "geltung": "Österreich",
+    "quelle": "nemestothy-2010-wildzaunarten",
+    "fundstelle": "Abb. 1",
+    "status": "schaetzung",
+    "anmerkung": "Aus Diagramm abgelesen, etwa ±20 min."
+  },
+  {
+    "id": "vb-sm-zaun-bauzeit-rot-pfahl",
+    "groesse": "Arbeitszeit Bau je 100 lfm, Rotwild-Pfahlzaun (Trassierung bis Montage, ohne Materialbeschaffung)",
+    "wert": 1360,
+    "einheit": "min/100 lfm",
+    "bezugsjahr": 2010,
+    "geltung": "Österreich",
+    "quelle": "nemestothy-2010-wildzaunarten",
+    "fundstelle": "Abb. 1",
+    "status": "schaetzung",
+    "anmerkung": "Aus Diagramm abgelesen, etwa ±20 min."
+  },
+  {
+    "id": "vb-sm-zaun-bauzeit-rot-haengezaun",
+    "groesse": "Arbeitszeit Bau je 100 lfm, Rotwild-Hängezaun (Trassierung bis Montage, ohne Materialbeschaffung)",
+    "wert": 1160,
+    "einheit": "min/100 lfm",
+    "bezugsjahr": 2010,
+    "geltung": "Österreich",
+    "quelle": "nemestothy-2010-wildzaunarten",
+    "fundstelle": "Abb. 1",
+    "status": "schaetzung",
+    "anmerkung": "Aus Diagramm abgelesen, etwa ±20 min."
+  },
+  {
+    "id": "vb-sm-zaun-bauzeit-rot-elektro",
+    "groesse": "Arbeitszeit Bau je 100 lfm, Rotwild-Elektrozaun (8+1 Drähte) (Trassierung bis Montage, ohne Materialbeschaffung)",
+    "wert": 940,
+    "einheit": "min/100 lfm",
+    "bezugsjahr": 2010,
+    "geltung": "Österreich",
+    "quelle": "nemestothy-2010-wildzaunarten",
+    "fundstelle": "Abb. 1",
+    "status": "schaetzung",
+    "anmerkung": "Aus Diagramm abgelesen, etwa ±20 min."
+  },
+  {
+    "id": "vb-sm-pfahl-haltbarkeit-eiche-bfw",
+    "groesse": "Haltbarkeit Eichenpfahl (10 cm, entrindet)",
+    "spanne": [
+      8,
+      12
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2010,
+    "geltung": "Österreich",
+    "quelle": "nemestothy-2010-wildzaunarten",
+    "fundstelle": "Abschnitt „Pfahlzaun“",
+    "status": "schaetzung",
+    "anmerkung": "Robinie über 20, Lärche 12, Kiefer 5–7, Fichte bis 5 Jahre. Vgl. vb-sm-eichenpfahl-haltbarkeit (10–15) und Eichenkernholz 15–25 Jahre nach trout-pepper-2006-forest-fencing, Tab. 1."
+  },
+  {
+    "id": "vb-sm-elektrozaun-preis-2ha",
+    "groesse": "Materialpreis Elektrozaun für 2 ha samt Solargerät, je laufender Meter",
+    "wert": 3.5,
+    "einheit": "EUR/lfm",
+    "bezugsjahr": 2010,
+    "geltung": "Österreich",
+    "quelle": "nemestothy-2010-bau-wildzaeune",
+    "fundstelle": "Text, Materialpreise je lfm",
+    "status": "schaetzung",
+    "anmerkung": "Praxisangabe, Preisstand etwa 2010."
+  },
+  {
+    "id": "vb-sm-temporaerzaun-lebensdauer",
+    "groesse": "Lebensdauer eines temporären (Elektro-)Zauns",
+    "spanne": [
+      2,
+      3
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2006,
+    "geltung": "Großbritannien",
+    "quelle": "trout-pepper-2006-forest-fencing",
+    "fundstelle": "Tab. 6, S. 32",
+    "status": "belegt"
+  },
+  {
+    "id": "vb-sm-zaun-kostenfaktor-quadrat-1ha",
+    "groesse": "Zaunkosten je ha, Quadrat 1 ha, relativ zu einem kreisrunden 2-ha-Zaun",
+    "wert": 1.6,
+    "einheit": "Faktor",
+    "bezugsjahr": 2010,
+    "geltung": "allgemein (Geometrie)",
+    "quelle": "nemestothy-2010-bau-wildzaeune",
+    "fundstelle": "Tabelle „Teuerungsfaktoren“",
+    "status": "belegt",
+    "anmerkung": "0,5 ha 2,26; 0,1 ha 5,05; 0,01 ha 15,97."
+  },
+  {
+    "id": "vb-sm-zaun-kostenfaktor-quadrat-0-1ha",
+    "groesse": "Zaunkosten je ha, Quadrat 0,1 ha, relativ zu einem kreisrunden 2-ha-Zaun",
+    "wert": 5.05,
+    "einheit": "Faktor",
+    "bezugsjahr": 2010,
+    "geltung": "allgemein (Geometrie)",
+    "quelle": "nemestothy-2010-bau-wildzaeune",
+    "fundstelle": "Tabelle „Teuerungsfaktoren“",
+    "status": "belegt"
+  },
+  {
+    "id": "vb-sm-zaunbestand-baysf",
+    "groesse": "Zaunbestand Bayerische Staatsforsten",
+    "wert": 2.28,
+    "einheit": "Mio. lfm",
+    "bezugsjahr": 2025,
+    "geltung": "Bayern, Staatswald",
+    "quelle": "baysf-2025-statistikband",
+    "fundstelle": "S. 21",
+    "status": "belegt",
+    "anmerkung": "2020: 1,79 Mio. lfm; Text der Quelle spricht widersprüchlich von Rückgang. 2013: 2,04, 2018: 1,76 Mio. lfm (baysf-2018-statistikband, S. 25)."
+  },
+  {
+    "id": "vb-sm-zaun-abbaurate-baysf",
+    "groesse": "Jährlicher Zaunabbau in Prozent des Zaunbestands (eigene Rechnung)",
+    "spanne": [
+      5.8,
+      7.4
+    ],
+    "einheit": "%/Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Bayern, Staatswald 2013–2025",
+    "quelle": "baysf-2025-statistikband",
+    "fundstelle": "S. 21; baysf-2018-statistikband, S. 25",
+    "status": "schaetzung",
+    "anmerkung": "Abbau 0,09–0,20 Mio. lfm je Jahr. Bei Gleichgewicht mittlere Standdauer rund 13–17 Jahre – deutlich länger als die Kalkulationsannahme 5 Jahre (wi-zaun-standdauer)."
+  },
+  {
+    "id": "vb-sm-zaunbau-th-staatswald",
+    "groesse": "Zaunneubau im Thüringer Staatswald",
+    "spanne": [
+      27580,
+      46734
+    ],
+    "einheit": "lfm/Jahr",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen, Landesforstanstalt 2012–2015",
+    "quelle": "thueringenforst-2016-geschaeftsbericht-2015",
+    "fundstelle": "PDF-S. 46",
+    "status": "belegt",
+    "anmerkung": "2012 27.580, 2013 31.262, 2014 46.734, 2015 36.484 lfm."
+  },
+  {
+    "id": "vb-sm-hordengatter-th-auerhuhn",
+    "groesse": "Hordengatter in Auerhuhn-Kerngebieten Thüringens 2013–2016 (Summe)",
+    "wert": 9539,
+    "einheit": "lfm",
+    "bezugsjahr": 2016,
+    "geltung": "Thüringen",
+    "quelle": "thueringenforst-2017-raufusshuehner-jahresbericht-2016",
+    "fundstelle": "PDF-S. 5",
+    "status": "belegt",
+    "anmerkung": "3.224 / 3.850 / 695 / 1.770 lfm je Jahr; ab 2015 überwiegend Wartung."
+  },
+  {
+    "id": "vb-sm-zaun-kontrollintervall-gb",
+    "groesse": "Empfohlene Kontrolle von Wildzäunen",
+    "wert": 1,
+    "einheit": "Begehungen/Monat",
+    "bezugsjahr": 2006,
+    "geltung": "Großbritannien",
+    "quelle": "trout-pepper-2006-forest-fencing",
+    "fundstelle": "Abschnitt Unterhalt",
+    "status": "belegt"
+  },
+  {
+    "id": "vb-sm-auerhuhn-zaunverluste-anteil-hessen",
+    "groesse": "Anteil Zaunopfer an der bekannten Sterblichkeit erwachsener Auerhühner",
+    "wert": 36,
+    "einheit": "%",
+    "bezugsjahr": 2002,
+    "geltung": "Hessen (Zeitraum unklar)",
+    "quelle": "mueller-2002-forstzaeune-auerhuhn",
+    "fundstelle": "S. 72",
+    "status": "schaetzung",
+    "anmerkung": "17 Tiere (13 Hähne, 4 Hennen), Erfahrungsbericht."
+  },
+  {
+    "id": "vb-sm-zaunmarkierung-wirkung-auerhuhn",
+    "groesse": "Rückgang von Zaunkollisionen durch Markierung, Auerhuhn",
+    "wert": 64,
+    "einheit": "%",
+    "bezugsjahr": 2003,
+    "geltung": "Schottland",
+    "quelle": "trout-kortland-2012-zaunmarkierung-raufusshuehner",
+    "fundstelle": "S. 2",
+    "status": "schaetzung",
+    "anmerkung": "nur sekundär nach Baines & Andrew 2003 (Wunschliste); Birkhuhn 91 %."
+  },
+  {
+    "id": "vb-sm-zaunmarkierung-wirkung-birkhuhn",
+    "groesse": "Rückgang von Zaunkollisionen durch Markierung, Birkhuhn",
+    "wert": 91,
+    "einheit": "%",
+    "bezugsjahr": 2003,
+    "geltung": "Schottland",
+    "quelle": "trout-kortland-2012-zaunmarkierung-raufusshuehner",
+    "fundstelle": "S. 2",
+    "status": "schaetzung",
+    "anmerkung": "nur sekundär nach Baines & Andrew 2003"
+  },
+  {
+    "id": "vb-sm-zaunmarkierung-leistung-netz",
+    "groesse": "Arbeitsleistung Zaunmarkierung mit UV-stabilem Netz",
+    "spanne": [
+      250,
+      500
+    ],
+    "einheit": "m je Mann und Tag",
+    "bezugsjahr": 2012,
+    "geltung": "Schottland",
+    "quelle": "trout-kortland-2012-zaunmarkierung-raufusshuehner",
+    "fundstelle": "Tab. 2.1",
+    "status": "belegt",
+    "anmerkung": "Holzleisten 100, Lattenrollen 150, Bambus 100 m je Mann und Tag (Tab. 2.2–2.4)."
+  },
+  {
+    "id": "vb-sm-zaunmarkierung-radius-auerhuhn",
+    "groesse": "Markierung von Zäunen im Umkreis um Auerhuhn-Balzplätze",
+    "wert": 1,
+    "einheit": "km",
+    "bezugsjahr": 2012,
+    "geltung": "Schottland",
+    "quelle": "trout-kortland-2012-zaunmarkierung-raufusshuehner",
+    "fundstelle": "S. 4",
+    "status": "belegt",
+    "anmerkung": "Birkhuhn 2 km."
+  },
+  {
+    "id": "vb-sm-schwelle-hammer-bah-ohne-entsorgung",
+    "groesse": "Kostengleichheit Zaun/Wuchshülle: Pflanzen je lfm Zaun, Bergahorn, Hülle ohne Entsorgung",
+    "wert": 8.125,
+    "einheit": "Pflanzen/lfm",
+    "bezugsjahr": 2012,
+    "geltung": "Süddeutschland",
+    "quelle": "hammer-2012-zaun-oder-einzelschutz",
+    "fundstelle": "S. 20–21, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Formel: Pflanzenzahl = Steigung × Zaunlänge; 1 ha quadratisch (400 lfm) → 3.250 Pflanzen. Lohn 35 €/h brutto; Hüllenkosten mit 0,9 gewichtet (vb-sm-mortalitaetsfaktor-huelle)."
+  },
+  {
+    "id": "vb-sm-schwelle-hammer-bah-mit-entsorgung",
+    "groesse": "Kostengleichheit Zaun/Wuchshülle: Pflanzen je lfm Zaun, Bergahorn, Hülle mit Entsorgung",
+    "wert": 4.915,
+    "einheit": "Pflanzen/lfm",
+    "bezugsjahr": 2012,
+    "geltung": "Süddeutschland",
+    "quelle": "hammer-2012-zaun-oder-einzelschutz",
+    "fundstelle": "S. 20–21, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "1 ha quadratisch → rund 1.966 Pflanzen (eigene Rechnung)."
+  },
+  {
+    "id": "vb-sm-schwelle-hammer-dgl-ohne-entsorgung",
+    "groesse": "Kostengleichheit Zaun/Wuchshülle: Pflanzen je lfm Zaun, Douglasie, ohne Entsorgung",
+    "wert": 7.383,
+    "einheit": "Pflanzen/lfm",
+    "bezugsjahr": 2012,
+    "geltung": "Süddeutschland",
+    "quelle": "hammer-2012-zaun-oder-einzelschutz",
+    "fundstelle": "S. 20–21, Tab. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "vb-sm-schwelle-hammer-dgl-mit-entsorgung",
+    "groesse": "Kostengleichheit Zaun/Wuchshülle: Pflanzen je lfm Zaun, Douglasie, mit Entsorgung",
+    "wert": 4.634,
+    "einheit": "Pflanzen/lfm",
+    "bezugsjahr": 2012,
+    "geltung": "Süddeutschland",
+    "quelle": "hammer-2012-zaun-oder-einzelschutz",
+    "fundstelle": "S. 20–21, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "1 ha quadratisch → 1.853 Pflanzen."
+  },
+  {
+    "id": "vb-sm-mortalitaetsfaktor-huelle",
+    "groesse": "Gewichtung der Hüllenkosten wegen geringeren Ausfalls in Hüllen",
+    "wert": 0.9,
+    "einheit": "Faktor",
+    "bezugsjahr": 2012,
+    "geltung": "Deutschland",
+    "quelle": "hammer-2012-zaun-oder-einzelschutz",
+    "fundstelle": "S. 20",
+    "status": "schaetzung",
+    "anmerkung": "Annahme rund 10 % weniger Ausfall, in der Quelle nicht belegt."
+  },
+  {
+    "id": "vb-sm-schwelle-helfenstein-bah",
+    "groesse": "Kostengleichheit Zaun/Wuchshülle, Bergahorn-Beispielkultur 1.800 m² (180 lfm)",
+    "wert": 2.561,
+    "einheit": "Pflanzen/lfm",
+    "bezugsjahr": 2016,
+    "geltung": "Baden-Württemberg, brutto",
+    "quelle": "helfenstein-2016-wuchshuellenrechner",
+    "fundstelle": "S. 50–51, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Gleichstand bei 461 Pflanzen; Zaun 11,94 €/lfm (nach KWF 2016), Hülle Tubex Ventex mit Stab 3,29 €, Aufbau 1,62 €, Abbau mit Entsorgung 1,78 €."
+  },
+  {
+    "id": "vb-sm-zaun-pfosten-brutto-kwf",
+    "groesse": "Pfostenzaun 1,60 m inkl. Bau, Unterhalt, Abbau, brutto",
+    "wert": 11.94,
+    "einheit": "EUR/lfm",
+    "bezugsjahr": 2016,
+    "geltung": "Deutschland",
+    "quelle": "helfenstein-2016-wuchshuellenrechner",
+    "fundstelle": "S. 50, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Kostenbeispiel KWF 2016, nur über Helfenstein gelesen (sekundär)."
+  },
+  {
+    "id": "vb-sm-huelle-ventex-mit-stab",
+    "groesse": "Wuchshülle Tubex Ventex 1,2 m mit Stab, Material brutto",
+    "wert": 3.29,
+    "einheit": "EUR/Stück",
+    "bezugsjahr": 2016,
+    "geltung": "Baden-Württemberg",
+    "quelle": "helfenstein-2016-wuchshuellenrechner",
+    "fundstelle": "S. 50, Tab. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "vb-sm-huelle-aufbau",
+    "groesse": "Aufbau einer Wuchshülle, brutto",
+    "wert": 1.62,
+    "einheit": "EUR/Stück",
+    "bezugsjahr": 2016,
+    "geltung": "Baden-Württemberg",
+    "quelle": "helfenstein-2016-wuchshuellenrechner",
+    "fundstelle": "S. 50, Tab. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "vb-sm-huelle-abbau-entsorgung",
+    "groesse": "Abbau einer Wuchshülle mit Transport und Entsorgung, brutto",
+    "wert": 1.78,
+    "einheit": "EUR/Stück",
+    "bezugsjahr": 2016,
+    "geltung": "Baden-Württemberg",
+    "quelle": "helfenstein-2016-wuchshuellenrechner",
+    "fundstelle": "S. 50, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "1,25 € Abbau + 0,53 € Transport/Entsorgung (nach Göckel et al. 2012)."
+  },
+  {
+    "id": "vb-sm-huelle-gesamt-graf",
+    "groesse": "Wuchshülle mit Stab, gesetzt, ohne MwSt.",
+    "wert": 3.2,
+    "einheit": "EUR/Stück",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland",
+    "quelle": "graf-2022-synopse-foerderung-wuchshuelle-zaun",
+    "fundstelle": "S. 122",
+    "status": "belegt",
+    "anmerkung": "Rückbau 0,80 € (vb-sm-huelle-rueckbau-graf, sekundär nach Hammer & Hein 2014); die Länder hielten 4,00 € mit Rückbau für überhöht (S. 128)."
+  },
+  {
+    "id": "vb-sm-huelle-rueckbau-graf",
+    "groesse": "Rückbau einer Wuchshülle, ohne MwSt.",
+    "wert": 0.8,
+    "einheit": "EUR/Stück",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland",
+    "quelle": "graf-2022-synopse-foerderung-wuchshuelle-zaun",
+    "fundstelle": "S. 122",
+    "status": "schaetzung",
+    "anmerkung": "nur sekundär nach Hammer & Hein 2014"
+  },
+  {
+    "id": "vb-sm-zaun-graf",
+    "groesse": "Pfostenzaun, ohne MwSt.",
+    "wert": 7,
+    "einheit": "EUR/lfm",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland",
+    "quelle": "graf-2022-synopse-foerderung-wuchshuelle-zaun",
+    "fundstelle": "S. 122",
+    "status": "belegt",
+    "anmerkung": "Rückbau zusätzlich 3 €/lfm (vb-sm-zaun-rueckbau-graf)."
+  },
+  {
+    "id": "vb-sm-zaun-rueckbau-graf",
+    "groesse": "Rückbau Pfostenzaun, ohne MwSt.",
+    "wert": 3,
+    "einheit": "EUR/lfm",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland",
+    "quelle": "graf-2022-synopse-foerderung-wuchshuelle-zaun",
+    "fundstelle": "S. 122",
+    "status": "belegt"
+  },
+  {
+    "id": "vb-sm-laender-foerdern-huelle-2020",
+    "groesse": "Zahl der Länder, die Ende 2020 Wuchshüllen förderten (von 16)",
+    "wert": 10,
+    "einheit": "Länder",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland",
+    "quelle": "graf-2022-synopse-foerderung-wuchshuelle-zaun",
+    "fundstelle": "S. 122 (Zahl der Länder), S. 126–127 (Fördersätze)",
+    "status": "belegt",
+    "anmerkung": "Zäune: 11 von 16. Förderung je Hülle 1,50 € (BW) bis 5,32 € (SL), je lfm Zaun 3,80 € (TH, Kalamität, Rehwild) bis 11,70 € (SL)."
+  },
+  {
+    "id": "vb-sm-huelle-entsorgung-container",
+    "groesse": "Entsorgung einer Wuchshülle über Container (270 €/t), ohne Lohn",
+    "wert": 0.054,
+    "einheit": "EUR/Stück",
+    "bezugsjahr": 2018,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "reetz-2018-wuchshuellen-technik",
+    "fundstelle": "Folie 21",
+    "status": "schaetzung",
+    "anmerkung": "Abbauzeit etwa gleich Aufbauzeit (ebd.)."
+  },
+  {
+    "id": "vb-sm-hordengatter-fva",
+    "groesse": "Hordengatter (muss nicht abgebaut werden)",
+    "wert": 15,
+    "einheit": "EUR/lfm",
+    "bezugsjahr": 2021,
+    "geltung": "Baden-Württemberg",
+    "quelle": "fva-2021-praxis-ratgeber-waldumbau-jagd",
+    "fundstelle": "S. 49–50",
+    "status": "schaetzung",
+    "anmerkung": "„etwa“; Drahtzaun etwa 10 €/lfm bzw. 4.000 €/ha."
+  },
+  {
+    "id": "vb-sm-einzelschutz-10j-fva",
+    "groesse": "Einzelschutz je Pflanze für 10 Jahre",
+    "spanne": [
+      4,
+      6
+    ],
+    "einheit": "EUR/Pflanze",
+    "bezugsjahr": 2021,
+    "geltung": "Baden-Württemberg",
+    "quelle": "fva-2021-praxis-ratgeber-waldumbau-jagd",
+    "fundstelle": "S. 49–50",
+    "status": "schaetzung",
+    "anmerkung": "nach Hammer (sekundär)"
+  },
+  {
+    "id": "vb-sm-knospenschutz-rlp",
+    "groesse": "Knospenschutz für 40 Klumpen à 30 Pflanzen über 5 Jahre",
+    "wert": 750,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2012,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "hettesheimer-2012-einzelbaumschutz-rlp",
+    "fundstelle": "S. 25–27",
+    "status": "schaetzung",
+    "anmerkung": "Ganzpflanzenschutz 95 € je Klumpen = 3.800 €/ha."
+  },
+  {
+    "id": "vb-sm-faustregel-pflanzen-je-lfm",
+    "groesse": "Faustregel: ab dieser Pflanzenzahl je lfm Zaun ist Flächenschutz meist billiger",
+    "wert": 2,
+    "einheit": "Pflanzen/lfm",
+    "bezugsjahr": 2014,
+    "geltung": "Kanton Zürich",
+    "quelle": "vzf-2014-zuercher-wald-wildschutz",
+    "fundstelle": "S. 4",
+    "status": "schaetzung"
+  },
+  {
+    "id": "vb-sm-lebensdauer-huelle",
+    "groesse": "Haltbarkeit Wuchshülle bzw. Drahthose",
+    "wert": 10,
+    "einheit": "Jahre",
+    "bezugsjahr": 2014,
+    "geltung": "Kanton Zürich",
+    "quelle": "vzf-2014-zuercher-wald-wildschutz",
+    "fundstelle": "S. 9–14",
+    "status": "schaetzung",
+    "anmerkung": "„bis“; Fegespirale bis 10, Schälschutznetz bis 20, Schafwolle und Malerkrepp 1 Jahr."
+  },
+  {
+    "id": "vb-sm-lebensdauer-schaelschutznetz",
+    "groesse": "Haltbarkeit Schälschutznetz",
+    "wert": 20,
+    "einheit": "Jahre",
+    "bezugsjahr": 2014,
+    "geltung": "Kanton Zürich",
+    "quelle": "vzf-2014-zuercher-wald-wildschutz",
+    "fundstelle": "S. 9–14",
+    "status": "schaetzung",
+    "anmerkung": "„bis“; Material 1,40 CHF je Stamm."
+  },
+  {
+    "id": "vb-sm-lebensdauer-wolle-krepp",
+    "groesse": "Wirkdauer Schafwolle oder Malerkrepp als Knospenschutz",
+    "wert": 1,
+    "einheit": "Jahre",
+    "bezugsjahr": 2014,
+    "geltung": "Kanton Zürich",
+    "quelle": "vzf-2014-zuercher-wald-wildschutz",
+    "fundstelle": "S. 9–14",
+    "status": "schaetzung"
+  },
+  {
+    "id": "vb-sm-trico-aufwand",
+    "groesse": "Zugelassene Aufwandmenge Trico (Schaffett) gegen Wildverbiss im Forst",
+    "wert": 20,
+    "einheit": "l/ha",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "bvl-2026-psm-datenbank-wildschadenverhuetung",
+    "fundstelle": "Zulassungsdaten Trico, Datenstand 01.12.2026",
+    "status": "belegt",
+    "anmerkung": "Zulassung bis 2027; nur berufliche Anwender."
+  },
+  {
+    "id": "vb-sm-quarzsand-aufwand",
+    "groesse": "Zugelassene Aufwandmenge Quarzsand-Verbissschutzmittel (Versus extra, Cervacol Extra)",
+    "spanne": [
+      3.5,
+      4
+    ],
+    "einheit": "kg je 1.000 Pflanzen",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "bvl-2026-psm-datenbank-wildschadenverhuetung",
+    "fundstelle": "Zulassungsdaten, Datenstand 01.12.2026",
+    "status": "belegt"
+  },
+  {
+    "id": "vb-sm-woebra-schaelschutz",
+    "groesse": "Zugelassene Aufwandmenge Wöbra als Schälschutz",
+    "wert": 400,
+    "einheit": "g/Stamm",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "bvl-2026-psm-datenbank-wildschadenverhuetung",
+    "fundstelle": "Zulassungsdaten Wöbra, Datenstand 01.12.2026",
+    "status": "belegt",
+    "anmerkung": "Fegeschutz 15 kg je 1.000 Pflanzen."
+  },
+  {
+    "id": "vb-sm-schaelschutz-zeit-kratzen",
+    "groesse": "Arbeitszeit Rindenkratzen Fichte ohne/mit Vorästung",
+    "spanne": [
+      2,
+      7
+    ],
+    "einheit": "min/Stamm",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland",
+    "quelle": "petrak-2019-verhuetung-wildschaeden",
+    "fundstelle": "S. 54",
+    "status": "belegt",
+    "anmerkung": "ohne Vorästung 2–4, mit 4–7 min; Grüneinband 8 min; Drahthose 6 min."
+  },
+  {
+    "id": "vb-sm-schaelschutz-zeit-hobeln",
+    "groesse": "Arbeitszeit Rindenhobeln Fichte ohne/mit Vorästung",
+    "spanne": [
+      3,
+      9
+    ],
+    "einheit": "min/Stamm",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland",
+    "quelle": "petrak-2019-verhuetung-wildschaeden",
+    "fundstelle": "S. 54",
+    "status": "belegt"
+  },
+  {
+    "id": "vb-sm-schaelschutz-zeit-chem-buche",
+    "groesse": "Arbeitszeit chemischer Schälschutz Buche",
+    "spanne": [
+      3,
+      8
+    ],
+    "einheit": "min/Stamm",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland",
+    "quelle": "petrak-2019-verhuetung-wildschaeden",
+    "fundstelle": "S. 54",
+    "status": "belegt",
+    "anmerkung": "Mittelverbrauch 0,15–0,55 kg je Stamm (S. 55); mechanisch 5 min."
+  },
+  {
+    "id": "vb-sm-schaelschutz-stammzahl-fichte",
+    "groesse": "Zu schützende Stammzahl Fichte (Schälschutz)",
+    "spanne": [
+      400,
+      1000
+    ],
+    "einheit": "Stämme/ha",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland",
+    "quelle": "petrak-2019-verhuetung-wildschaeden",
+    "fundstelle": "S. 55",
+    "status": "belegt",
+    "anmerkung": "Buche 500–1.200 Stämme/ha; Schutzhöhe 1,80 m gegen Rotwild (S. 54)."
+  },
+  {
+    "id": "vb-sm-rueckbauquote-huellen-bw",
+    "groesse": "Rückbauquote von Wuchshüllen (Umfrage)",
+    "wert": 50,
+    "einheit": "%",
+    "bezugsjahr": 2019,
+    "geltung": "Baden-Württemberg",
+    "quelle": "hein-2021-verbleib-wuchshuellen-recht",
+    "fundstelle": "S. 46–47",
+    "status": "schaetzung",
+    "anmerkung": "„unter 50 %“, also Obergrenze; mehr als die Hälfte verbleibt im Wald. Vgl. vb-sm-kunststoffhuellen-nicht-zurueckgebaut (bis 80 %, sekundär)."
   }
 ]

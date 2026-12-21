@@ -56,6 +56,13 @@ Geltende Thüringer Förderrichtlinie für den Wald (in Kraft am Tag nach der Un
 - Anlage 1 (PDF-S. 30 und 35): Pflanzgut bei Wiederaufforstung und Voranbau (A 2.2.1 a) bis 75 %, ausschließlich standortheimisch bis 85 %; dieselben Sätze in I 2.1 mit Obergrenzen 5.000 bzw. 8.000 €/ha Kulturbegründung bei mindestens 40 % Laubbaumanteil. 100 % gibt es nur für Erstaufforstung (D 2), Bodenschutzkalkung (H 2) und investive Waldumweltmaßnahmen (G).
 - Nr. IV.6 (PDF-S. 22): Zweckbindung zwölf Jahre für Wegebau (B) und E 2.3 d, fünf Jahre für weitere investive Vorhaben der Maßnahmen E bis I; Kulturen müssen bis zum Ende des Abnahmezeitraums (Pflanzung in der Regel fünf, Saat und Naturverjüngung bis zehn Jahre) gesichert sein (Nr. IV.7).
 
+**Ergänzung Themenblock „Wildschutz“ (PDF am 21.12.2026 selbst gelesen):**
+
+- A 2.2.1 e und A 2.2.3 a (PDF-S. 4): Schutz der Kultur bzw. „bei Bedarf“ der Naturverjüngung, z. B. durch Zaunbau, ist Teil der förderfähigen Ausgaben; Anlage 1 (PDF-S. 30–31) nennt dafür dieselben Sätze bei Pflanzung und Naturverjüngung (Zaun Rehwild 5,40 €/lfm, Rotwild 7,70 €/lfm, Hordengatter 10,30 €/lfm, Einzelschutz 3,50/4,50 € je Stück als „einmalige Investition“).
+- A 2.2.2 und A 3 c (PDF-S. 4–5): Nachbesserungen werden nur nach natürlichen Ausfällen über 30 % „außer Wildverbiss“ gefördert; Nachbesserungen wegen Wildverbiss oder mangelnder Pflege sind ausdrücklich ausgeschlossen. A 3 e: Maßnahmen zur Verbesserung der Bejagung (z. B. jagdliche Einrichtungen) sind von der Förderung ausgeschlossen.
+- Anlage 1 (PDF-S. 30): Stäbe ab 1,20 m Länge zur Markierung (z. B. Tonkinstäbe) 0,60 € je Stück, ausdrücklich „kein Einzelschutz“.
+- Nr. VII.5 (PDF-S. 26): Im Verwendungsnachweis ist u. a. die Zaunlänge in Laufmetern anzugeben. Eine Pflicht zum Abbau des Zauns oder zum Einsammeln von Einzelschutz nennt die Richtlinie nicht (Volltextsuche nach „Abbau“, „Rückbau“, „Entsorg“ ohne Treffer).
+
 ## Grenzen
 
 Förderrichtlinie, kein Gesetz; Bewilligung nach verfügbaren Haushaltsmitteln. Laut ThüringenForst-Webseite (Stand 2026) sind die Antragsstichtage für A, D und E aufgehoben; ein Hinweisschreiben des Ministeriums vom 05.02.2026 wurde nicht gelesen. Pauschalen sind Fördersätze, nicht gemessene Kosten. Keine Rechtsberatung.
