@@ -19,7 +19,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 533**, davon 147 mit Vorrang; 168 mit DOI, 66 mit ISBN, 90 mit freier Fassung.
+**Werke gesamt: 611**, davon 182 mit Vorrang; 222 mit DOI, 71 mit ISBN, 93 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
@@ -27,37 +27,37 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Wachstum, Ertrag, Standort und Relief | 23 | 1 |
 | Boden, Wasser und Kohlenstoff | 30 | 10 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 33 | 10 |
-| Wild, Jagd, Verbiss und Schäle | 151 | 55 |
-| Wolf, Luchs, Muffelwild und weitere Wildarten | 38 | 6 |
-| Vögel, Klanglandschaft und akustisches Monitoring | 20 | 2 |
-| Arten, Totholz, Naturschutz und Rewilding | 75 | 25 |
+| Wild, Jagd, Verbiss und Schäle | 155 | 57 |
+| Wolf, Luchs, Muffelwild und weitere Wildarten | 68 | 23 |
+| Vögel, Klanglandschaft und akustisches Monitoring | 21 | 3 |
+| Arten, Totholz, Naturschutz und Rewilding | 118 | 40 |
 | Recht, Betrieb, Ökonomie und Holzernte | 77 | 10 |
 | Amtliche Dokumente, Daten und Landesrecht | 54 | 20 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 250 |
-| teilweise bestätigt | 201 |
-| unbestätigt | 82 |
+| verifiziert | 311 |
+| teilweise bestätigt | 217 |
+| unbestätigt | 83 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 130 |
-| nur gedruckt | 101 |
-| frei, von Hand abrufbar | 159 |
+| Bezahlschranke | 170 |
+| nur gedruckt | 120 |
+| frei, von Hand abrufbar | 172 |
 | nicht veröffentlicht | 41 |
-| Zugang ungeklärt | 102 |
+| Zugang ungeklärt | 108 |
 
 | Typ | Werke |
 |---|---:|
 | amtlich | 96 |
 | bericht | 63 |
-| buch | 67 |
-| buchkapitel | 15 |
+| buch | 71 |
+| buchkapitel | 20 |
 | datensatz | 13 |
 | dissertation | 16 |
 | sonstiges | 40 |
-| zeitschriftenartikel | 223 |
+| zeitschriftenartikel | 292 |
 
 ## Legende
 
@@ -250,6 +250,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ### Wild, Jagd, Verbiss und Schäle
 
+- **Baker, Philip J.; Harris, Stephen (2006):** Does culling reduce fox (Vulpes vulpes) density in commercial forests in Wales, UK? *European Journal of Wildlife Research* 52(2): 99–108.
+  DOI [10.1007/s10344-005-0018-y](<https://doi.org/10.1007/s10344-005-0018-y>) · ISSN 1612-4642
+  Hindernis: Bezahlschranke. Wofür: Einzige gezielte Studie zur Wirkung von Fuchsbejagung auf die Dichte in Wirtschaftswäldern (Forstbetrieb mit Fuchsbekämpfung vs. ohne): Dichtevergleich und Strecke je Fläche, direkt übertragbar auf das Spielszenario Waldrevier.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10344-005-0018-y.
+  Anmerkung: Online erschienen Dezember 2005, Heft 2006.
+  Suche: `"Does culling reduce fox" Baker Harris 2006 European Journal of Wildlife Research commercial forests Wales` · Kennung: `baker-harris-2006-fuchsbejagung-wales`
 - **Bieber, Claudia; Ruf, Thomas (2005):** Population dynamics in wild boar Sus scrofa: ecology, elasticity of growth rate and implications for the management of pulsed resource consumers. *Journal of Applied Ecology* 42(6): 1203–1213.
   DOI [10.1111/j.1365-2664.2005.01094.x](<https://doi.org/10.1111/j.1365-2664.2005.01094.x>) · freie Fassung <https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1365-2664.2005.01094.x>
   Hindernis: frei, von Hand abrufbar (Verlagsfassung frei (bronze), automatischer Abruf lieferte Cloudflare-Prüfseite). Wofür: Lebenstafeln (Überleben, Reproduktion) für schlechte/mittlere/gute Bedingungen; Matrixmodell des Wildmoduls; Empfehlung gegen Zufütterung.
@@ -287,6 +293,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (Springer, keine freie Fassung gefunden). Wofür: Direkter Vergleich Hundedrückjagd gegen Einzelabschuss bei Damhirsch und Wildschwein: pH, Farbe, Kochverlust, Scherkraft; bisher nur sekundär über Fabijanić et al. 2023.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10344-014-0814-3.
   Suche: `"Effects of the hunting method on meat quality from fallow deer and wild boar" Cifuni 2014` · Kennung: `cifuni-2014-jagdmethode-fleischqualitaet`
+- **Comte, Sébastien; Umhang, Gérald; Raton, Vincent; Raoul, Francis; Giraudoux, Patrick; Combes, Benoît; Boué, Franck (2017):** Echinococcus multilocularis management by fox culling: An inappropriate paradigm. *Preventive Veterinary Medicine* 147: 178–185.
+  DOI [10.1016/j.prevetmed.2017.09.010](<https://doi.org/10.1016/j.prevetmed.2017.09.010>) · ISSN 0167-5877
+  Hindernis: Bezahlschranke (Verlagsfassung kostenpflichtig; Eintrag im Archiv HAL (hal-01676612) ohne Volltextdatei). Wofür: Experiment in Lothringen: intensive Fuchsbejagung (Strecke je km², Dichteverlauf, Befallsrate Fuchsbandwurm) – Primärbeleg für Kompensation und Wirkungslosigkeit der Bejagung gegen den Fuchsbandwurm; Gegenstück zu Lieury et al. 2015 und König et al. 2019 für die Bestandsgleichung Fuchs.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.prevetmed.2017.09.010; HAL https://hal.science/hal-01676612v1.
+  Suche: `"Echinococcus multilocularis management by fox culling" Comte 2017 Preventive Veterinary Medicine` · Kennung: `comte-2017-fuchsbejagung-fuchsbandwurm`
 - **Daniels, Mike J. (2006):** Estimating red deer Cervus elaphus populations: an analysis of variation and cost-effectiveness of counting methods. *Mammal Review* 36(3): 235–247.
   DOI [10.1111/j.1365-2907.2006.00091.x](<https://doi.org/10.1111/j.1365-2907.2006.00091.x>) · ISSN 0305-1838
   Hindernis: Bezahlschranke. Wofür: Variationskoeffizienten und Kosten verschiedener Rotwild-Zählmethoden (Zählungen vom Boden und aus der Luft) in Schottland; Vergleichswerte für Präzision und Kosten je Hektar.
@@ -539,18 +550,107 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ### Wolf, Luchs, Muffelwild und weitere Wildarten
 
+- **Baines, David (2025):** Ten years on from a predator removal experiment in the English uplands: Changes in numbers of ground-nesting birds and predators. *Journal for Nature Conservation* 84: 126788.
+  DOI [10.1016/j.jnc.2024.126788](<https://doi.org/10.1016/j.jnc.2024.126788>) · ISSN 1617-1381
+  Hindernis: Bezahlschranke. Wofür: Rückfall nach Ende der Prädatorenkontrolle (Otterburn, zehn Jahre danach): Bestandsabnahmen der Watvögel und Prädatorenzahlen; Grundlage für die Spielregel „Wirkung endet mit der Kontrolle“.
+  Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.1016/j.jnc.2024.126788.
+  Anmerkung: Sekundär genannte Rückgänge (GWCT): Goldregenpfeifer −81 %, Bekassine −76 %, Brachvogel −24 %, Kiebitz −58 % bzw. −49 %; Widerspruch in den Sekundärangaben.
+  Suche: `"Ten years on from a predator removal experiment in the English uplands: Changes in numbers of ground-nesting birds and predators" Baines 2025` · Kennung: `baines-2025-otterburn-zehn-jahre`
+- **Bolton, Mark; Tyler, Glen; Smith, Ken; Bamford, Roy (2007):** The impact of predator control on lapwing Vanellus vanellus breeding success on wet grassland nature reserves. *Journal of Applied Ecology* 44(3): 534–544.
+  DOI [10.1111/j.1365-2664.2007.01288.x](<https://doi.org/10.1111/j.1365-2664.2007.01288.x>) · ISSN 0021-8901 · freie Fassung <https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1365-2664.2007.01288.x>
+  Hindernis: frei, von Hand abrufbar (Beim Verlag frei lesbar (Bronze-OA laut Semantic Scholar), automatischer Abruf durch Bot-Schutz gesperrt; von Hand im Browser laden). Wofür: Achtjähriger Kreuzversuch auf 11 Feuchtgrünland-Reservaten: Fuchs −40 %, Krähe −56 %, Wirkung auf Nestverluste nur bei hoher Prädatorendichte; Bedingung „wirkt nur, wo viele Prädatoren sind“ für das Spielmodell.
+  Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.1111/j.1365-2664.2007.01288.x.
+  Suche: `"The impact of predator control on lapwing Vanellus vanellus breeding success on wet grassland nature reserves" Bolton 2007` · Kennung: `bolton-2007-kiebitz-praedatorenkontrolle`
+- **Bos, Daan; Ydenberg, Ron (2011):** Evaluation of alternative management strategies of muskrat Ondatra zibethicus population control using a population model. *Wildlife Biology* 17(2): 143–155.
+  DOI [10.2981/09-115](<https://doi.org/10.2981/09-115>) · ISSN 1903-220X · Fundort <https://doi.org/10.2981/09-115>
+  Hindernis: frei, von Hand abrufbar (Verlagsplattform BioOne hinter Bot-Schutz (Incapsula); automatischer Abruf nicht möglich). Wofür: Populationsmodell des Bisams mit Zuwachs-, Sterblichkeits- und Fangraten; Grundlage einer Bestandsgleichung Bisam mit Fangaufwand.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2981/09-115.
+  Suche: `"Evaluation of alternative management strategies of muskrat" Bos Ydenberg 2011 Wildlife Biology` · Kennung: `bos-2011-bisam-populationsmodell`
+- **Cunze, Sarah; Schneider, Gaby; Peter, Norbert; Klimpel, Sven (2025):** Linking patterns to processes: Using hunting bag data to classify raccoon (Procyon lotor) invasion stages. *Ecological Indicators* 175: 113568.
+  DOI [10.1016/j.ecolind.2025.113568](<https://doi.org/10.1016/j.ecolind.2025.113568>) · ISSN 1470-160X · Fundort <https://doi.org/10.1016/j.ecolind.2025.113568>
+  Hindernis: frei, von Hand abrufbar (Laut Crossref CC BY 4.0; Volltextschnittstelle verlangt Zugangsschlüssel, Verlagsseite nicht automatisch abrufbar). Wofür: Einordnung der Thüringer Landkreise in Invasionsstadien nach Jagdstrecken; Streckenverlauf als Bestandsanzeiger.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.ecolind.2025.113568.
+  Suche: `"Using hunting bag data to classify raccoon" Cunze 2025` · Kennung: `cunze-2025-waschbaer-strecken-invasionsstadien`
+- **Devenish-Nelson, Eleanor S.; Harris, Stephen; Soulsbury, Carl D.; Richards, Shane A.; Stephens, Philip A. (2013):** Demography of a carnivore, the red fox, Vulpes vulpes: what have we learnt from 70 years of published studies? *Oikos* 122(5): 705–716.
+  DOI [10.1111/j.1600-0706.2012.20706.x](<https://doi.org/10.1111/j.1600-0706.2012.20706.x>) · ISSN 0030-1299
+  Hindernis: Bezahlschranke. Wofür: Zusammenstellung von Wurfgrößen, Fortpflanzungsanteilen und altersabhängigem Überleben aus 70 Jahren Fuchsstudien – Standardwerte für Fortpflanzung und Sterblichkeit in der Bestandsgleichung Fuchs.
+  Nachweis: verifiziert – Crossref-Suche https://api.crossref.org/works?query.bibliographic=Devenish-Nelson+demography+red+fox.
+  Anmerkung: Online erschienen Oktober 2012, Heft Mai 2013.
+  Suche: `"Demography of a carnivore, the red fox" Devenish-Nelson Oikos 2013` · Kennung: `devenish-nelson-2013-fuchsdemografie-uebersicht`
+- **Fletcher, Kathy; Aebischer, Nicholas J.; Baines, David; Foster, Robin; Hoodless, Andrew N. (2010):** Changes in breeding success and abundance of ground-nesting moorland birds in relation to the experimental deployment of legal predator control. *Journal of Applied Ecology* 47(2): 263–272.
+  DOI [10.1111/j.1365-2664.2010.01793.x](<https://doi.org/10.1111/j.1365-2664.2010.01793.x>) · ISSN 0021-8901
+  Hindernis: Bezahlschranke. Wofür: Otterburn-Kreuzversuch (Fuchs und Krähe) mit Bruterfolg und Brutbestandsänderung von Kiebitz, Brachvogel, Goldregenpfeifer, Moorschneehuhn und Wiesenpieper; Effektgröße, Fangaufwand je Fläche und Verzögerung der Wirkung.
+  Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.1111/j.1365-2664.2010.01793.x.
+  Suche: `"Changes in breeding success and abundance of ground-nesting moorland birds in relation to the experimental deployment of legal predator control" Fletcher 2010` · Kennung: `fletcher-2010-otterburn-praedatorenkontrolle`
 - **Kersting, Anna-Lena; Schönfeld, Fiona; Neumann, Matthias (2022):** Zur Situation der Moderhinke in ausgewählten Thüringer Muffelwildbeständen. *Beiträge zur Jagd- und Wildforschung* 47: 305–314.
   ISSN 1436-3895 · Fundort <https://agris.fao.org/search/en/records/67a0c58520478411b0270fc0>
   Hindernis: frei, von Hand abrufbar (Bände der Reihe als Digitalisat bei ZOBODAT, automatischer Abruf durch Bot-Schutz verhindert; sonst nur gedruckt). Wofür: Einzige Thüringer Quelle zu Häufigkeit und Verlauf der Moderhinke beim Muffelwild.
   Nachweis: verifiziert – AGRIS (FAO) https://agris.fao.org/search/en/records/67a0c58520478411b0270fc0 (Titel, Autoren, Bd. 47, S. 305–314, ISSN).
   Anmerkung: Genauer Titel ermittelt (bisher Arbeitstitel „Moderhinke in Thüringer Muffelbeständen“). ZOBODAT-Digitalisat vermutlich unter dem Muster Beitr-Jagd-Wildforschung_47_0305-0314, nicht geprüft.
   Suche: `"Zur Situation der Moderhinke in ausgewählten Thüringer Muffelwildbeständen" Kersting 2022 "Beiträge zur Jagd- und Wildforschung" 47` · Kennung: `kersting-2022-moderhinke-muffelwild`
+- **Kämmerle, Jim-Lino; Coppes, Joy; Ciuti, Simone; Suchant, Rudi; Storch, Ilse (2017):** Range loss of a threatened grouse species is related to the relative abundance of a mesopredator. *Ecosphere* 8(9): e01934.
+  DOI [10.1002/ecs2.1934](<https://doi.org/10.1002/ecs2.1934>) · ISSN 2150-8925 · freie Fassung <https://doi.org/10.1002/ecs2.1934>
+  Hindernis: frei, von Hand abrufbar (Open Access (CC BY), Wiley-Seiten durch Bot-Schutz gesperrt; von Hand laden). Wofür: Zusammenhang von Fuchshäufigkeit und Arealverlust des Auerhuhns im Schwarzwald; Fuchsdichte als Faktor im Auerhuhnmodul.
+  Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.1002/ecs2.1934.
+  Suche: `"Range loss of a threatened grouse species is related to the relative abundance of a mesopredator" Kämmerle 2017` · Kennung: `kaemmerle-2017-fuchs-auerhuhn-arealverlust`
+- **Kämmerle, Jim-Lino; Storch, Ilse (2019):** Predation, predator control and grouse populations: a review. *Wildlife Biology* 2019(1).
+  DOI [10.2981/wlb.00464](<https://doi.org/10.2981/wlb.00464>) · ISSN 0909-6396 · freie Fassung <https://doi.org/10.2981/wlb.00464>
+  Hindernis: frei, von Hand abrufbar (Open Access (CC BY), Verlagsseiten (BioOne, Wiley) durch Bot-Schutz gesperrt; von Hand laden). Wofür: Übersicht und Metaanalyse zur Prädatorenkontrolle bei Raufußhühnern (Auerhuhn, Birkhuhn); mittlere Effektgröße (Suchergebnis: 1,43-fach, 95-%-KI 1,22–1,68) und Bedingungen; für Auerhuhnmodul Thüringen.
+  Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.2981/wlb.00464.
+  Suche: `"Predation, predator control and grouse populations: a review" Kämmerle 2019` · Kennung: `kaemmerle-storch-2019-praedatorenkontrolle-raufusshuehner`
+- **Langgemach, Torsten; Bellebaum, Jochen (2005):** Prädation und der Schutz bodenbrütender Vogelarten in Deutschland. *Vogelwelt* 126: 259–298.
+  Hindernis: nur gedruckt. Wofür: Deutsche Standardübersicht zu Prädation und Prädationsmanagement bei Bodenbrütern (Kleinsäugerdichte, Wasserstand, Jagd, Zäune); in fast allen gelesenen deutschen Quellen zitiert.
+  Nachweis: teilweise bestätigt – Zitiert in Geertz u. a. 2024 (Corax 25) und Wildtierschutz Deutschland 2025, Literaturlisten; https://www.wildtierschutz-deutschland.de/_files/ugd/173a38_f52d66fdf63b44158a5bdc29ff8f0e54.pdf.
+  Suche: `"Prädation und der Schutz bodenbrütender Vogelarten in Deutschland" Langgemach Bellebaum Vogelwelt 126` · Kennung: `langgemach-bellebaum-2005-praedation-bodenbrueter`
+- **Madden, Christine F.; Arroyo, Beatriz; Amar, Arjun (2015):** A review of the impacts of corvids on bird productivity and abundance. *Ibis* 157(1): 1–16.
+  DOI [10.1111/ibi.12223](<https://doi.org/10.1111/ibi.12223>) · ISSN 0019-1019 · freie Fassung <https://digital.csic.es/handle/10261/141755>
+  Hindernis: frei, von Hand abrufbar (Freie Fassung im Repositorium des CSIC (digital.csic.es, Handle 10261/141755); am 21.12.2026 Serverfehler 502). Wofür: Übersicht zur Wirkung von Krähe, Elster und anderen Rabenvögeln auf Bruterfolg und Bestand anderer Vögel, inklusive Entnahmeversuchen nur gegen Rabenvögel; Grundlage für das Ereignis Krähen-/Elsterbejagung.
+  Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.1111/ibi.12223.
+  Anmerkung: Online-Erstveröffentlichung Dezember 2014, Heft Januar 2015.
+  Suche: `"A review of the impacts of corvids on bird productivity and abundance" Madden 2015` · Kennung: `madden-2015-rabenvoegel-review`
+- **Panzacchi, Manuela; Cocchi, Roberto; Genovesi, Piero; Bertolino, Sandro (2007):** Population control of coypu Myocastor coypus in Italy compared to eradication in UK: a cost-benefit analysis. *Wildlife Biology* 13(2): 159–171.
+  DOI [10.2981/0909-6396(2007)13\[159:PCOCMC\]2.0.CO;2](<https://doi.org/10.2981/0909-6396(2007)13[159:PCOCMC]2.0.CO;2>) · ISSN 0909-6396 · Fundort <https://doi.org/10.2981/0909-6396(2007)13[159:PCOCMC]2.0.CO;2>
+  Hindernis: frei, von Hand abrufbar (Verlagsplattform BioOne hinter Bot-Schutz (Incapsula)). Wofür: Kosten je gefangener Nutria und Wirkung dauerhafter Bekämpfung im Vergleich zur Ausrottung in England; Kostenwerte für das Spiel.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2981/0909-6396(2007)13%5B159:pcocmc%5D2.0.co;2.
+  Suche: `"Population control of coypu Myocastor coypus in Italy compared to eradication in UK"` · Kennung: `panzacchi-2007-nutria-kosten-nutzen`
 - **Piegert, Holger; Uloth, Walter (2000):** Der Europäische Mufflon. 1. Auflage. Hamburg: DSV-Verlag. (Edition Natur life).
   ISBN 978-3-88412-347-8 · DNB <https://d-nb.info/962328464>
   Hindernis: nur gedruckt (Buchhandel vergriffen, antiquarisch oder Bibliothek). Wofür: Standardwerk zum Muffelwild: Bestände, Zuwachs, Lebensraum, Schäle.
   Nachweis: verifiziert – DNB https://d-nb.info/962328464.
   Anmerkung: Es gibt eine 2., überarbeitete und erweiterte Auflage (DSV-Verlag, Hamburg 2005, 277 S., DNB https://d-nb.info/976386216); die neuere Auflage ist für die Beschaffung vorzuziehen, wenn erhältlich.
   Suche: `"Der Europäische Mufflon" Piegert Uloth DSV-Verlag` · Kennung: `piegert-2000-europaeische-mufflon`
+- **Potts, G. R.; Aebischer, Nicholas J. (1995):** Population dynamics of the Grey Partridge Perdix perdix 1793–1993: monitoring, modelling and management. *Ibis* 137(s1).
+  DOI [10.1111/j.1474-919x.1995.tb08454.x](<https://doi.org/10.1111/j.1474-919x.1995.tb08454.x>)
+  Hindernis: Bezahlschranke. Wofür: Populationsmodell des Rebhuhns mit Kükenüberleben in Abhängigkeit von Insekten (Herbizide), Nestprädation und Herbstbesatz: Grundgleichung und Parameter für die Bestandsgleichung Rebhuhn.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1474-919x.1995.tb08454.x (Seitenzahlen dort nicht angegeben).
+  Suche: `Potts Aebischer 1995 "Population dynamics of the Grey Partridge" Ibis 137 Suppl` · Kennung: `potts-1995-rebhuhn-populationsdynamik`
+- **Roos, Staffan; Smart, Jennifer; Gibbons, David W.; Wilson, Jeremy D. (2018):** A review of predation as a limiting factor for bird populations in mesopredator-rich landscapes: a case study of the UK. *Biological Reviews* 93(4): 1915–1937.
+  DOI [10.1111/brv.12426](<https://doi.org/10.1111/brv.12426>) · ISSN 1464-7931
+  Hindernis: Bezahlschranke. Wofür: Umfassendste Übersicht zur Frage, wann Prädation Vogelbestände begrenzt (Arten, Prädatoren, Lebensraum); Streitstand mit Belegen.
+  Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.1111/brv.12426.
+  Anmerkung: Corrigendum: doi 10.1111/brv.12813 (Biological Reviews 97: 600–603).
+  Suche: `"A review of predation as a limiting factor for bird populations in mesopredator-rich landscapes: a case study of the UK" Roos 2018` · Kennung: `roos-2018-praedation-review-uk`
+- **Smith, Rebecca K.; Vaughan Jennings, Nancy; Harris, Stephen (2005):** A quantitative analysis of the abundance and demography of European hares Lepus europaeus in relation to habitat type, intensity of agriculture and climate. *Mammal Review* 35(1): 1-24.
+  DOI [10.1111/j.1365-2907.2005.00057.x](<https://doi.org/10.1111/j.1365-2907.2005.00057.x>)
+  Hindernis: Bezahlschranke. Wofür: Meta-Analyse der Feldhasendichte und -demografie nach Lebensraumtyp (Acker, Grünland, Wald), Intensität der Landwirtschaft und Klima: Dichte je 100 ha und Zuwachs je Lebensraum für die Bestandsgleichung Feldhase.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1365-2907.2005.00057.x.
+  Suche: `"A quantitative analysis of the abundance and demography of European hares" Smith Jennings Harris Mammal Review 2005` · Kennung: `smith-2005-feldhase-metaanalyse`
+- **Smith, Rebecca K.; Pullin, Andrew S.; Stewart, Gavin B.; Sutherland, William J. (2010):** Effectiveness of Predator Removal for Enhancing Bird Populations. *Conservation Biology* 24(3): 820–829.
+  DOI [10.1111/j.1523-1739.2009.01421.x](<https://doi.org/10.1111/j.1523-1739.2009.01421.x>) · ISSN 0888-8892
+  Hindernis: Bezahlschranke. Wofür: Metaanalyse zur Wirkung der Prädatorenentnahme auf Schlupferfolg, Bruterfolg und Brutbestand von Vögeln; Durchschnittseffekte und Moderatoren (Prädatorart, Habitat) für die Parametrierung.
+  Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.1111/j.1523-1739.2009.01421.x.
+  Suche: `"Effectiveness of Predator Removal for Enhancing Bird Populations" Smith 2010` · Kennung: `smith-2010-praedatorenentnahme-metaanalyse`
+- **Summers, R. W.; Green, R. E.; Proctor, R.; Dugan, D.; Lambie, D.; Moncrieff, R.; Moss, R.; Baines, D. (2004):** An experimental study of the effects of predation on the breeding productivity of capercaillie and black grouse. *Journal of Applied Ecology* 41(3): 513–525.
+  DOI [10.1111/j.0021-8901.2004.00891.x](<https://doi.org/10.1111/j.0021-8901.2004.00891.x>) · ISSN 0021-8901
+  Hindernis: Bezahlschranke. Wofür: Einziger Kreuzversuch zur Prädatorenkontrolle bei Auerhuhn und Birkhuhn (Schottland); Effektgröße für das Auerhuhnmodul.
+  Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.1111/j.0021-8901.2004.00891.x.
+  Suche: `"An experimental study of the effects of predation on the breeding productivity of capercaillie and black grouse" Summers 2004` · Kennung: `summers-2004-auerhuhn-praedationsversuch`
+- **Tapper, S. C.; Potts, G. R.; Brockless, M. H. (1996):** The Effect of an Experimental Reduction in Predation Pressure on the Breeding Success and Population Density of Grey Partridges Perdix perdix. *Journal of Applied Ecology* 33(5): 965 ff.
+  DOI [10.2307/2404678](<https://doi.org/10.2307/2404678>) · ISSN 0021-8901
+  Hindernis: Bezahlschranke (JSTOR, ohne freie Fassung). Wofür: Klassischer Kreuzversuch (Salisbury Plain) zur Wirkung von Fuchs-, Marder- und Krähenkontrolle auf Bruterfolg, Herbstbesatz und Brutpaardichte des Rebhuhns; Effektgrößen und Aufwand für das Niederwildmodell, bisher nur sekundär (2,6- bis 3,5-fach) belegt.
+  Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.2307/2404678.
+  Anmerkung: Endseite in Crossref nicht angegeben.
+  Suche: `"The Effect of an Experimental Reduction in Predation Pressure on the Breeding Success and Population Density of Grey Partridges Perdix perdix" Tapper 1996` · Kennung: `tapper-1996-rebhuhn-praedationsversuch`
 - **Thüringer Jagdbehörden (oberste Jagdbehörde im Thüringer Ministerium für Umwelt, Energie, Naturschutz und Forsten; untere Jagdbehörden der Landkreise) (o. J.):** Jagdstrecke Muffelwild je Landkreis (Thüringer Jagdstatistik).
   Hindernis: nicht veröffentlicht (kreisweise Strecken nur auf Anfrage; landesweite Summen veröffentlicht). Wofür: Muffelwildstrecke je Kreis in Thüringen als Maß für Verbreitung und Entwicklung.
   Nachweis: teilweise bestätigt – Kreisbezogene Streckenangaben in Kleiner Anfrage Drs. 8/2194 https://parldok.thueringer-landtag.de/ParlDok/dokument/104351/entwicklung_und_steuerung_der_muffelwildpopulation_im_saale_orla_kreis_nachgefragt.pdf.
@@ -581,6 +681,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/1323828761.
   Anmerkung: Titel berichtigt (bisher „Brutvogelatlas Thüringen“); Schreibweise des Autors laut DNB „Jaehne“. Bereits vorhanden ist nur eine Rezension (Pfeifer 2023).
   Suche: `"Atlas der Brutvögel Thüringens" Frick Grimm Jaehne Unger 2022` · Kennung: `frick-2022-atlas-brutvoegel-thueringen`
+- **Görner, Martin (2009):** Haben Waschbären (Procyon lotor) einen Einfluss auf den Reproduktionserfolg heimischer Vögel? *Acta ornithoecologica* 6(4): 197–209.
+  Hindernis: nur gedruckt. Wofür: Thüringer Daten zu Waschbären an Uhu- und Greifvogelhorsten (Zahl kontrollierter Horste, Brutausfall).
+  Nachweis: teilweise bestätigt – Literaturverzeichnis Görner 2011, Beitr. Jagd- u. Wildforsch. 36, S. 518, https://www.zobodat.at/pdf/Beitr-Jagd-Wildforschung_36_0515-0519.pdf.
+  Suche: `"Haben Waschbären (Procyon lotor) einen Einfluss auf den Reproduktionserfolg heimischer Vögel" Görner` · Kennung: `goerner-2009-waschbaer-reproduktionserfolg-voegel`
 - **Südbeck, Peter (Hrsg.) (2025):** Methodenstandards zur Erfassung der Brutvögel Deutschlands. 1. überarbeitete Auflage. Münster: Dachverband Deutscher Avifaunisten e. V.
   ISBN 978-3-9819703-3-3 · DNB <https://d-nb.info/1350741620>
   Hindernis: nur gedruckt (Bezug über den DDA-Schriftenversand). Wofür: Erfassungszeiten, Gesangsperioden und Tageszeiten je Brutvogelart.
@@ -601,6 +705,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: frei, von Hand abrufbar (Beim Verlag als frei lesbar geführt, Verlagsseite und Hochschulrepositorium mit Browserprüfung (HTTP 403); nicht umgangen). Wofür: Überleben und Wuchs von Stieleichen-Sämlingen in Weiderasen, am Rand und innerhalb von Schlehengebüschen und in Gattern unter Rinder- und Pferdeweide sowie Kaninchen (Niederlande); Schutzfaktor Dornstrauch für Eiche.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.0021-8901.2004.00908.x.
   Suche: `"Ecological anachronisms in the recruitment of temperate light-demanding tree species in wooded pastures" Bakker 2004` · Kennung: `bakker-2004-ecological-anachronisms`
+- **Britschgi, A.; Spaar, R.; Arlettaz, R. (2006):** Impact of grassland farming intensification on the breeding ecology of an indicator insectivorous passerine, the Whinchat Saxicola rubetra: Lessons for overall Alpine meadowland management. *Biological Conservation* 130(2): 193–205.
+  DOI [10.1016/j.biocon.2005.12.013](<https://doi.org/10.1016/j.biocon.2005.12.013>) · ISSN 0006-3207
+  Hindernis: Bezahlschranke. Wofür: Gemessener Bruterfolg des Braunkehlchens bei frühem und spätem Schnitt in Bergwiesen; fehlende Zahl für die Mahdregel.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works?query.bibliographic=Britschgi+Whinchat+grassland+farming+intensification.
+  Suche: `Britschgi Spaar Arlettaz 2006 Whinchat grassland intensification Biological Conservation` · Kennung: `britschgi-2006-braunkehlchen-intensivierung`
 - **Bundesamt für Naturschutz (2025):** Nationaler FFH-Bericht 2025, Bewertungsdaten der Offenland-Lebensraumtypen (u. a. 6510, 6520) mit Länderanteilen.
   Hindernis: Zugang ungeklärt (bfn.de antwortete automatisierten Abrufen nicht (Zeitüberschreitung); Bundeswerte wurden über eine hessische Vergleichstabelle gelesen, Thüringer Anteile fehlen.). Wofür: Fläche und Erhaltungszustand der Mähwiesen-LRT in Thüringen für die Startwerte der Wiesenzustände.
   Nachweis: teilweise bestätigt – Bundeswerte 2025 in der HLNUG-Vergleichstabelle (Steckbrief hlnug-2025-lrt-vergleich-he-de).
@@ -616,6 +725,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1093/forestry/67.2.105.
   Anmerkung: Inhalt nur sekundär bekannt (baines-1997-vogelkollision-wildzaeune, S. 941; nopp-mayr-2016-kollisionen-raufusshuehner, Literatur).
   Suche: `"Collisions against fences by woodland grouse in Scotland" Catt 1994 Forestry 67` · Kennung: `catt-1994-zaunkollisionen-raufusshuehner`
+- **Conrady, D.; Rees, U. (2007):** Entwicklung lichter Waldlebensräume am Beispiel der Leitart Kreuzotter (Vipera berus L.). In: Haupt, R.; Nöllert, A. (Hrsg.): *Kleine Schritte – große Wirkung: Artenschutz in der alltäglichen Waldbewirtschaftung*. Jena, S. 66–87.
+  DNB <https://d-nb.info/985954345>
+  Hindernis: Zugang ungeklärt (freie Fassung nicht geprüft). Wofür: Thüringer Vorschläge zur Pflege lichter Waldlebensräume für die Kreuzotter; direkt für Waldbesitzer und Spielregeln zu Lichtungen und Säumen.
+  Nachweis: verifiziert – Band: DNB-Katalog IDN 985954345; Beitrag laut Literaturverzeichnis in: Rote Listen Thüringen 2021 (Naturschutzreport 30), Kapitel Kriechtiere.
+  Suche: `Conrady Rees 2007 Kreuzotter lichte Waldlebensräume Naturschutzreport 24` · Kennung: `conrady-2007-kreuzotter-lichte-waldlebensraeume`
 - **Eckstein, Jan; Preußing, Markus (2025):** Ergebnisse des Torfmoosmonitorings in Thüringen. *Landschaftspflege und Naturschutz in Thüringen* 61(1): 3–10.
   ISSN 0323-8253 · DNB <https://d-nb.info/1367963435>
   Hindernis: frei, von Hand abrufbar (Die Heftseite des Thüringer Landesamts für Umwelt, Bergbau und Naturschutz zeigt automatisierten Abrufen eine Link11-Bot-Prüfung; nicht umgangen. Eine Kopie auf einer Drittseite wurde bewusst nicht ausgewertet.). Wofür: Zustand und Entwicklung der Torfmoos-Bestände Thüringer Moore, mögliche Folgen der Dürrejahre 2018–2020 und 2022, Wachstumsangaben für Kammlagen – Grundlage für die Moor-Zustände der Simulation (Eintrag offene-moore-und-suempfe).
@@ -639,6 +753,19 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/98770818X.
   Anmerkung: Herausgeber: Bundesamt für Naturschutz (Bonn-Bad Godesberg). Zitiert in Mölder u. a. 2021 und 2026 als Hauptquelle der Ergebnisse 2000–2005.
   Suche: `"Hutelandschaftspflege und Artenschutz mit großen Weidetieren im Naturpark Solling-Vogler" Naturschutz und Biologische Vielfalt 57` · Kennung: `gerken-2008-hutelandschaftspflege-solling`
+- **Görner, M. (2005):** Zur Lage und Situation des Uhus (Bubo bubo) in Thüringen. *Artenschutzreport* 17: 44–56.
+  Hindernis: nur gedruckt (Heft nicht online gefunden; Bibliothek oder Herausgeber (Arbeitsgruppe Artenschutz Thüringen)). Wofür: Thüringer Uhu-Bestand, Brutplatztypen (Fels, Steinbruch) und Verluste; ersetzt die Verbandszahl von 2005.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis in Lindner 2006, Eulen-Rundblick 55/56, S. 45 https://www.zobodat.at/pdf/Eulen-Rundblick_55-56_0040-0046.pdf.
+  Suche: `Görner 2005 "Uhus" Thüringen Artenschutzreport 17` · Kennung: `goerner-2005-uhu-thueringen-lage`
+- **Görner, M. (2016):** Zur Ökologie des Uhus (Bubo bubo) in Thüringen – Eine Langzeitstudie. *Acta ornithoecologica* 8(3–4).
+  Hindernis: nur gedruckt (Zeitschrift nicht online; Bibliothek). Wofür: Langzeitdaten zu Bestand, Bruterfolg, Brutplatzwahl und Störungen des Uhus in Thüringen; Grundlage der Felsbrüter-Regeln.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis der EGE-Stellungnahme Uhu und Windenergie https://egeeulen.de/ege-archiv/files/uhu_u_wea_ege_position.pdf.
+  Anmerkung: Dort als „Acta ornitholoecologica, Band 8, Heft 3-4, S. 165“ zitiert; Schreibweise und Seitenumfang ungeprüft.
+  Suche: `Görner 2016 Ökologie des Uhus Thüringen Langzeitstudie Acta ornithoecologica` · Kennung: `goerner-2016-oekologie-uhu-thueringen`
+- **Heinrich, Wolfgang (2007):** Zur Populationsentwicklung des Helm-Knabenkrautes (Orchis militaris) – 25-jährige Untersuchungen auf Dauerflächen im NSG „Leutratal“ bei Jena (Thüringen). *Journal Europäischer Orchideen* 39(2): 199–271.
+  Hindernis: nur gedruckt. Wofür: Einzige gefundene Thüringer Langzeitreihe einer Orchidee auf Dauerflächen; Schwankung, Ruhephasen und Pflegewirkung für die Orchideen der Kalkrasen.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis in Heinrich, Marstaller & Voigt 2016, Veröffentlichungen des Naturkundemuseums Erfurt 35.
+  Suche: `Heinrich 2007 Helm-Knabenkraut Leutratal Journal Europäischer Orchideen 39 (2)` · Kennung: `heinrich-2007-orchis-militaris-leutratal`
 - **Henning, Katrin; Lorenz, Antje; von Oheimb, Goddert; Härdtle, Werner; Tischew, Sabine (2017):** Year-round cattle and horse grazing supports the restoration of abandoned, dry sandy grassland and heathland communities by supressing Calamagrostis epigejos and enhancing species richness. *Journal for Nature Conservation* 40: 120–130.
   DOI [10.1016/j.jnc.2017.10.009](<https://doi.org/10.1016/j.jnc.2017.10.009>) · ISSN 1617-1381
   Hindernis: Bezahlschranke (Verlagsfassung kostenpflichtig; eine Fassung als Teil einer Dissertation liegt auf einem Hochschulserver, der automatische Abrufe mit einer Bot-Prüfung abweist.). Wofür: Messwerte zur Rückdrängung von Land-Reitgras durch Rinder- und Pferde-Ganzjahresweide auf Sandtrockenrasen und Heiden (Oranienbaumer Heide); Parameter für Problemgras-Dynamik je Tierart.
@@ -650,11 +777,21 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1080/10871209.2017.1402223; zitiert in der Biber-Praxisfibel Niederösterreich 2018.
   Anmerkung: Online erschienen Dezember 2017, Heft 2018.
   Suche: `"Mitigating infrastructure loss from beaver flooding" Hood` · Kennung: `hood-2018-beaver-flooding-cost-benefit`
+- **Kahmen, Stefanie; Poschlod, Peter (2000):** Population size, plant performance, and genetic variation in the rare plant Arnica montana L. in the Rhön, Germany. *Basic and Applied Ecology* 1(1): 43–51.
+  DOI [10.1078/1439-1791-00007](<https://doi.org/10.1078/1439-1791-00007>)
+  Hindernis: Bezahlschranke. Wofür: Arnika-Populationen der Rhön (Nachbarraum Thüringer Rhön): Populationsgröße, Fitness und Mindestgröße für Samenbildung; Schwelle, unterhalb der ein Vorkommen in der Simulation erlischt.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1078/1439-1791-00007.
+  Suche: `Kahmen Poschlod 2000 Arnica montana Rhön Basic and Applied Ecology` · Kennung: `kahmen-poschlod-2000-arnika-rhoen`
 - **Kahmen, Stefanie; Poschlod, Peter; Schreiber, Karl-Friedrich (2002):** Conservation management of calcareous grasslands. Changes in plant species composition and response of functional traits during 25 years. *Biological Conservation* 104: 319–328.
   DOI [10.1016/S0006-3207(01)00197-5](<https://doi.org/10.1016/S0006-3207(01)00197-5>)
   Hindernis: Bezahlschranke. Wofür: Wirkung von Brache, Mulchen, Brennen und Beweidung auf Kalkmagerrasen über 25 Jahre (Offenhaltungsversuche); Artenverlust je Pflegevariante für die Pflegeaktionen der Simulation.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/S0006-3207(01)00197-5.
   Suche: `Kahmen Poschlod Schreiber 2002 "Conservation management of calcareous grasslands" Biological Conservation 104` · Kennung: `kahmen-2002-kalkmagerrasen-25-jahre`
+- **Meyer, Stefan; Wesche, Karsten; Krause, Benjamin; Leuschner, Christoph (2013):** Dramatic losses of specialist arable plants in Central Germany since the 1950s/60s – a cross-regional analysis. *Diversity and Distributions* 19(9): 1175–1187.
+  DOI [10.1111/ddi.12102](<https://doi.org/10.1111/ddi.12102>)
+  Hindernis: Bezahlschranke. Wofür: Ausführliche Auswertung der Ackerwiederholungsaufnahmen einschließlich der Thüringer Kalkäcker; Verlust je Art (Adonisröschen, Frauenspiegel) und Rolle von Düngung und Herbizid.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/ddi.12102.
+  Suche: `Meyer Wesche Krause Leuschner 2013 specialist arable plants Diversity and Distributions 19` · Kennung: `meyer-2013-ackerarten-verluste`
 - **Müller, Roland (2019):** Die Fischfauna Thüringens. Jena: Thüringer Landesamt für Umwelt, Bergbau und Naturschutz. (Naturschutzreport, Heft 29).
   Hindernis: Zugang ungeklärt (TLUBN-Seiten hinter Bot-Prüfung (Link11); freie PDF-Fassung nicht gefunden). Wofür: Verbreitung der Bachfische (Bachforelle, Groppe, Bachneunauge, Elritze, Äsche) nach Naturräumen und Fischregionen in Thüringen; Grundlage für Besiedlungswahrscheinlichkeiten der Bachabschnitte in der Simulation.
   Nachweis: teilweise bestätigt – Literaturverzeichnis der Roten Liste Fische Thüringens 2021 (Naturschutzreport 30, S. 92) und Landesprogramm Gewässerschutz 2022–2027, S. 16 (https://aktion-fluss.de/wp-content/uploads/2023_Landesprogramm_Gewaesserschutz_barrierefrei.pdf).
@@ -665,6 +802,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (Wiley, laut OpenAlex keine freie Fassung; Verlagsseite mit Bot-Schutz). Wofür: Sukzession in 56 Basaltbrüchen eines warm-trockenen Gebiets (Wald oder verbuschtes Grasland als Endstadium): Gegenstück zu den Silikatbrüchen bei Trnková et al. 2010 für trockene Brüche, z. B. Basalt der Rhön.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1654-109x.2003.tb00570.x.
   Suche: `"Vegetation succession in basalt quarries" Novák Prach 2003 Applied Vegetation Science` · Kennung: `novak-prach-2003-basalt-quarries`
+- **Nöllert, A. (2004):** Verbreitung, Lebensraum und Bestandssituation der Kreuzotter Vipera berus berus (Linnaeus, 1758) im Freistaat Thüringen. In: Joger, U.; Wollesen, R. (Hrsg.): *Verbreitung, Ökologie und Schutz der Kreuzotter (Vipera berus)*. Rheinbach, S. 52–90.
+  ISBN 3-9806577-6-0 · DNB <https://d-nb.info/974319821>
+  Hindernis: nur gedruckt (Tagungsband der DGHT; Bibliothek oder Antiquariat). Wofür: Thüringer Lebensräume (Moore, Bergwiesen, Lichtungen, Kahlflächen) und Höhenverbreitung der Kreuzotter als Grundlage für Zeigerbedingungen.
+  Nachweis: verifiziert – Band: DNB-Katalog IDN 974319821; Beitrag laut Literaturverzeichnis in: Rote Listen Thüringen 2021 (Naturschutzreport 30), Kapitel Kriechtiere.
+  Suche: `Mertensiella 15 Kreuzotter Thüringen Nöllert 2004` · Kennung: `noellert-2004-kreuzotter-thueringen`
 - **Olff, H.; Vera, F. W. M.; Bokdam, J.; Bakker, E. S.; Gleichman, J. M.; de Maeyer, K.; Smit, R. (1999):** Shifting Mosaics in Grazed Woodlands Driven by the Alternation of Plant Facilitation and Competition. *Plant Biology* 1(2): 127–137.
   DOI [10.1111/j.1438-8677.1999.tb00236.x](<https://doi.org/10.1111/j.1438-8677.1999.tb00236.x>) · ISSN 1435-8603 · Fundort <https://doi.org/10.1111/j.1438-8677.1999.tb00236.x>
   Hindernis: Zugang ungeklärt (Verlags-PDF hinter Browserprüfung (Wartesseite), keine freie Fassung in Repositorien gefunden). Wofür: Grundmodell der zyklischen Abfolge Weiderasen – Dornstrauch – Baumgruppe – Lichtung unter Großherbivoren; Gerüst für die Mosaikdynamik in der Simulation.
@@ -696,11 +838,32 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Literaturverzeichnis von Müller u. a. 1992, Tuexenia 12 (Steckbrief mueller-1992-feuchtgruenlandbrachen); Personenname bei OpenAlex (Rosenthal, Gert) mit späteren Niedermoor-Arbeiten.
   Anmerkung: ISBN nicht ermittelt; Crossref und DNB lieferten keinen Treffer.
   Suche: `Rosenthal 1992 "Erhaltung und Regeneration von Feuchtwiesen" Dissertationes Botanicae 182` · Kennung: `rosenthal-1992-erhaltung-regeneration-feuchtwiesen`
+- **Schellenberg, M. (2017):** Die Gelbbauchunke Bombina v. variegata (Linnaeus, 1758) im Nationalpark „Hainich“ – Populationsökologie und Habitatnutzung. *Landschaftspflege und Naturschutz in Thüringen* 54(3): 114–121.
+  Hindernis: Zugang ungeklärt (freie Fassung nicht geprüft). Wofür: Thüringer Messwerte zu Wanderdistanzen, Gewässernutzung und Bestand der Gelbbauchunke in Offenland-Kleingewässern eines Waldnationalparks.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis in: Rote Listen Thüringen 2021 (Naturschutzreport 30), Kapitel Lurche.
+  Anmerkung: Vorname nicht ermittelt.
+  Suche: `Schellenberg 2017 Gelbbauchunke Nationalpark Hainich Populationsökologie Habitatnutzung` · Kennung: `schellenberg-2017-gelbbauchunke-hainich`
 - **Schreiber, Karl-Friedrich; Brauckmann, Hans-Jörg; Broll, Gabriele; Krebs, Stephan; Poschlod, Peter (2009):** Artenreiches Grünland in der Kulturlandschaft: 35 Jahre Offenhaltungsversuche Baden-Württemberg. verlag regionalkultur. (Naturschutz-Spectrum, Themen 97).
   ISBN 978-3-89735-583-5
   Hindernis: nur gedruckt (Nur Titelei als Verlagsleseprobe frei; Buch im Handel bzw. bei der LUBW). Wofür: Sukzessionszeiträume (Gehölzdeckung, Höhe je Jahr) und Wirkung von Mulchen, Brennen, Beweidung auf 14 Brachflächen über 35 Jahre; Kalibrierung der Übergänge Rasen → Gebüsch → Vorwald im Offenland-Modell.
   Nachweis: verifiziert – Titelei des Verlags mit ISBN und Reihenangabe: https://verlag-regionalkultur.de/presse/bib/bib_35-583-5.pdf.
   Suche: `"Artenreiches Grünland in der Kulturlandschaft" Schreiber 2009 Offenhaltungsversuche ISBN 978-3-89735-583-5` · Kennung: `schreiber-2009-offenhaltungsversuche-35-jahre`
+- **Serfling, C.; Serfling, C. (2017):** Untersuchungen zur Bestandssituation der Kreuzotter Vipera berus im Thüringer Wald und seinen Randbereichen im Jahr 2015. *Landschaftspflege und Naturschutz in Thüringen* 54(1): 3–9.
+  Hindernis: Zugang ungeklärt (freie Fassung nicht geprüft). Wofür: Aktuelle Thüringer Bestandsdaten der Kreuzotter und Lebensraumansprüche im Mittelgebirge.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis in: Rote Listen Thüringen 2021 (Naturschutzreport 30), Kapitel Kriechtiere.
+  Anmerkung: Vornamen der beiden Autorinnen bzw. Autoren nicht sicher ermittelt.
+  Suche: `Serfling Serfling 2017 Kreuzotter Thüringer Wald Bestandssituation 2015` · Kennung: `serfling-2017-kreuzotter-thueringer-wald`
+- **Serfling, Christianna; Nöllert, Andreas (Hrsg.) (2011):** Amphibien in Thüringen. Berichte über ausgewählte Arten und Themen. Thüringer Landesanstalt für Umwelt und Geologie (TLUG). *Landschaftspflege und Naturschutz in Thüringen* 48(4 (Sonderheft)): 166–221.
+  DNB <https://d-nb.info/102084700X>
+  Hindernis: Zugang ungeklärt (Ob das Heft frei als PDF vorliegt, wurde nicht geprüft; sonst Bibliothek oder Bestellung beim Landesamt). Wofür: Thüringer Daten zur Gelbbauchunke (Rückgang), zum Kammmolch in den FFH-Gebieten 2002–2007 und zu Amphibien an Straßen; Grundlage für Thüringer Schwellen im Spiel.
+  Nachweis: verifiziert – DNB-Katalog IDN 102084700X (Heft mit S. 166–221); Einzelbeiträge Mey & Serfling (S. 184–191), Serfling 2011a (S. 174–181) und Serfling 2011b (S. 210–217) laut Literaturverzeichnis in: Rote Listen Thüringen 2021 (Naturschutzreport 30), Kapitel Lurche.
+  Anmerkung: Enthält u. a. Mey, D. & Serfling, C.: Die Gelbbauchunke in Thüringen – eine Art auf dem Rückzug; Serfling, C.: Bestandssituation des Nördlichen Kammmolches in den thüringischen FFH-Gebieten; Serfling, C.: Dauerkonflikt Amphibien und Straßen.
+  Suche: `"Amphibien in Thüringen" Landschaftspflege und Naturschutz in Thüringen 48 Heft 4 2011 Sonderheft Serfling Nöllert` · Kennung: `serfling-2011-amphibien-in-thueringen-sonderheft`
+- **Sternberg, Klaus; Buchwald, Rainer (2000):** Die Libellen Baden-Württembergs, Bd. 2: Großlibellen (Anisoptera), Literatur. Stuttgart (Hohenheim): Ulmer.
+  ISBN 3-8001-3514-0 · DNB <https://d-nb.info/959638857>
+  Hindernis: nur gedruckt (Bibliothek oder antiquarisch). Wofür: Flugzeiten, Ausbreitung und Gewässeransprüche von Kleiner und Großer Moosjungfer, Quelljungfern und Grüner Flussjungfer; offene Fragen des Zeigerarten-Eintrags.
+  Nachweis: verifiziert – DNB https://d-nb.info/959638857.
+  Suche: `Sternberg Buchwald "Die Libellen Baden-Württembergs" Band 2 Großlibellen 2000` · Kennung: `sternberg-buchwald-2000-libellen-baden-wuerttembergs-2`
 - **Thüringer Landesanstalt für Umwelt und Geologie (o. J.):** Monitoring der Lebensraumtypen und Arten der FFH-Richtlinie in Thüringen 2016–2018.
   Hindernis: Zugang ungeklärt. Wofür: Fläche und Erhaltungszustand der Stillgewässer-LRT 3130, 3140, 3150, 3160 in Thüringen.
   Nachweis: unbestätigt.
@@ -711,6 +874,23 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Zugang ungeklärt (Möglicherweise als PDF auf tlubn.thueringen.de; dort greift eine Bot-Sperre, die nicht umgangen wurde. Sonst nur gedruckt.). Wofür: Landesweite Zahl und Typen der bekannten Fledermaus-Winterquartiere (Höhlen, Stollen, Keller), Winterbestände von Mausohr, Bechstein- und Mopsfledermaus, Schutzmaßnahmen an Winterquartieren in Thüringen.
   Nachweis: verifiziert – DNB SRU https://services.dnb.de/sru/dnb (IDN 1034365517); Reihenangabe nach Literaturverzeichnis in Sauerbier & Petrat 2019 und Biedermann et al. 2018.
   Suche: `"Fledermäuse in Thüringen" Naturschutzreport 27 Tress 2012` · Kennung: `tress-2012-fledermaeuse-thueringen`
+- **Tyler, G. A.; Green, R. E.; Casey, C. (1998):** Survival and behaviour of Corncrake Crex crex chicks during the mowing of agricultural grassland. *Bird Study* 45(1): 35–50.
+  DOI [10.1080/00063659809461076](<https://doi.org/10.1080/00063659809461076>) · ISSN 0006-3657
+  Hindernis: frei, von Hand abrufbar (Als frei zugänglich verzeichnet, Verlagsseite verweigert automatischen Abruf; im Browser von Hand laden). Wofür: Primärbeleg für Kükenverluste des Wachtelkönigs bei der Mahd und für wildtierfreundliche Mähweise (von innen nach außen); Grundlage der Mahdregel im Spiel.
+  Nachweis: verifiziert – Crossref-Eintrag https://api.crossref.org/works?query.bibliographic=Survival+and+behaviour+of+Corncrake+chicks+mowing.
+  Anmerkung: Im Aktionsplan Koffijberg & Schäffer 2006 als Quelle der Verlustraten zitiert.
+  Suche: `"Survival and behaviour of Corncrake Crex crex chicks during the mowing" Bird Study 1998` · Kennung: `tyler-1998-wachtelkoenig-kueken-mahd`
+- **Walker, Kevin J.; Pinches, Clare E. (2011):** Reduced grazing and the decline of Pulsatilla vulgaris Mill. (Ranunculaceae) in England, UK. *Biological Conservation* 144(12): 3098–3105.
+  DOI [10.1016/j.biocon.2011.10.006](<https://doi.org/10.1016/j.biocon.2011.10.006>)
+  Hindernis: Bezahlschranke. Wofür: Rückgang der Küchenschelle bei nachlassender Beweidung, mit Zeitreihe und Grasnarbenhöhe; quantitative Abgangsrate nach Weideende für die Simulation.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.biocon.2011.10.006.
+  Suche: `Walker Pinches 2011 Pulsatilla vulgaris reduced grazing Biological Conservation 144` · Kennung: `walker-pinches-2011-pulsatilla-beweidung`
+- **Zimmermann, Wolfgang; Petzold, Frank; Fritzlar, Frank (2005):** Verbreitungsatlas der Libellen (Odonata) im Freistaat Thüringen. Thüringer Landesanstalt für Umwelt und Geologie (TLUG). Jena: Thüringer Landesanstalt für Umwelt und Geologie. (Naturschutzreport H. 22).
+  DNB <https://d-nb.info/97859147X>
+  Hindernis: nur gedruckt (Schriftenreihe der Landesanstalt, Bibliothek oder antiquarisch). Wofür: Verbreitung, Häufigkeit und Lebensräume der Thüringer Libellen (Moosjungfern, Helm-Azurjungfer, Quell- und Flussjungfern) als Landesgrundlage für die Zeigerarten.
+  Nachweis: teilweise bestätigt – DNB https://d-nb.info/97859147X.
+  Anmerkung: DNB nennt Titel, Jahr und Redaktion (A. Nöllert); Autoren und Heftnummer 22 nur aus Zitaten in Fachartikeln.
+  Suche: `"Verbreitungsatlas der Libellen (Odonata) im Freistaat Thüringen" Naturschutzreport 22` · Kennung: `zimmermann-2005-verbreitungsatlas-libellen-thueringen`
 - **Zweckverband Naturpark Solling-Vogler (2021):** Weidetiere gestalten Landschaften: 20 Jahre Beweidungsprojekte im Naturpark Solling-Vogler – Impulse, Wirkung und Erfolge. Holzminden: Mitzkat. S. 252 S.
   Hindernis: nur gedruckt (nur einzelne Beiträge als Sonderdrucke frei (Mölder u. a.); Gesamtband nicht online). Wofür: Beiträge zu Beweidungsmanagement (Schwerdtfeger, S. 122–137: Rinderrassen und Exmoor-Ponys), forstlicher Bewirtschaftung des Hutewalds (Kiens), Neue Hute (Thiery) und Artenschutz (Conrad) – Praxiszahlen zu Tierbestand, Arbeit und Kosten.
   Nachweis: teilweise bestätigt – Zitiert in Mölder u. a. 2026, AFZ-DerWald 2/2026, Literaturliste https://www.nw-fva.de/fileadmin/nwfva/publikationen/pdf/moelder_2026_25_jahre_wissenschaftliche_begleitung_im_hutewald-SAWXV57R.pdf.
@@ -1382,6 +1562,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Literaturangabe [4] in Hein u. a. 2021, AFZ-DerWald 17/2021 https://theforestcleanup.de/wp-content/uploads/2021/09/AFZ_Graf_Wuchshuellen_05_2021.pdf.
   Anmerkung: Nicht in Crossref.
   Suche: `Hein Graf 2019 "Marktanalyse: Wuchshüllen in Deutschland" Holzzentralblatt` · Kennung: `hein-graf-2019-marktanalyse-wuchshuellen`
+- **Heydon, Matthew J.; Reynolds, Jonathan C. (2000):** Demography of rural foxes (Vulpes vulpes) in relation to cull intensity in three contrasting regions of Britain. *Journal of Zoology* 251(2): 265–276.
+  DOI [10.1111/j.1469-7998.2000.tb00609.x](<https://doi.org/10.1111/j.1469-7998.2000.tb00609.x>) · ISSN 0952-8369
+  Hindernis: Bezahlschranke. Wofür: Wurfgröße, Anteil fortpflanzender Fähen, Altersaufbau und Sterblichkeit von Landfüchsen bei unterschiedlicher Bejagungsintensität – Parameter für Fortpflanzung und Überleben in der Bestandsgleichung Fuchs.
+  Nachweis: verifiziert – Crossref-Suche https://api.crossref.org/works?query.bibliographic=Heydon+Reynolds+demography+rural+foxes.
+  Suche: `"Demography of rural foxes" Heydon Reynolds 2000 Journal of Zoology cull intensity` · Kennung: `heydon-reynolds-2000-fuchsdemografie-bejagung`
 - **Hofmann, Gerhard; Pommer, Ulf; Jenssen, Martin (2008):** Wildökologische Lebensraumbewertung für die Bewirtschaftung des wiederkäuenden Schalenwildes im nordostdeutschen Tiefland. Ministerium für Ländliche Entwicklung, Umwelt und Verbraucherschutz des Landes Brandenburg (MLUV); Landesforstanstalt Eberswalde; Waldkunde-Institut Eberswalde. 1. Auflage. Potsdam: MLUV Brandenburg. (Eberswalder Forstliche Schriftenreihe, Bd. 39).
   DNB <https://d-nb.info/993361048>
   Hindernis: nur gedruckt (Druckschrift des Landes; PDF im Netz nicht gefunden, Bestellung beim Landesbetrieb Forst Brandenburg). Wofür: Äsungsangebot je Waldzustand und Bedarf je Schalenwildeinheit.
@@ -1628,6 +1813,17 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Zugang ungeklärt. Wofür: Primärquelle der 100-km-Grenze für reproduzierende Weibchen und der Abwanderungsdistanzen (FC-X10); Entwicklung der Harzer Population.
   Nachweis: teilweise bestätigt – Literaturverzeichnis in Middelhoff & Anders (2023), Monitoringbericht Nationalpark Harz https://www.luchsprojekt-harz.de/luchsprojekt/de/veroeffentlichungen/downloads/Monitoringbericht_komplett.pdf.
   Suche: `"The development of the Harz lynx population" Anders Middelhoff CATnews Special Issue 14 2021` · Kennung: `anders-middelhoff-2021-harz-lynx-population`
+- **Baines, D.; Moss, R.; Dugan, D. (2004):** Capercaillie breeding success in relation to forest habitat and predator abundance. *Journal of Applied Ecology* 41(1): 59–71.
+  DOI [10.1111/j.1365-2664.2004.00875.x](<https://doi.org/10.1111/j.1365-2664.2004.00875.x>) · ISSN 0021-8901
+  Hindernis: Bezahlschranke. Wofür: Bruterfolg des Auerhuhns in Abhängigkeit von Waldstruktur und Fuchs- und Krähenhäufigkeit; Verknüpfung Habitat und Prädation im Auerhuhnmodul.
+  Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.1111/j.1365-2664.2004.00875.x.
+  Suche: `"Capercaillie breeding success in relation to forest habitat and predator abundance" Baines 2004` · Kennung: `baines-2004-auerhuhn-bruterfolg-praedatoren`
+- **Bellebaum, Jochen; Bock, Christoph (2009):** Influence of ground predators and water levels on Lapwing Vanellus vanellus breeding success in two continental wetlands. *Journal of Ornithology* 150(1): 221–230.
+  DOI [10.1007/s10336-008-0341-7](<https://doi.org/10.1007/s10336-008-0341-7>) · ISSN 2193-7192
+  Hindernis: Bezahlschranke. Wofür: Ostdeutsche Messung zu Bodenprädatoren und Wasserstand beim Kiebitz; Wasserstand als Stellgröße gegen Prädation im Feuchtwiesenmodul.
+  Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.1007/s10336-008-0341-7.
+  Anmerkung: Online 2008, Heft 2009.
+  Suche: `"Influence of ground predators and water levels on Lapwing Vanellus vanellus breeding success in two continental wetlands" Bellebaum 2009` · Kennung: `bellebaum-bock-2009-kiebitz-bodenpraedatoren`
 - **Briedermann, Lutz (1993):** Unser Muffelwild: aus meinen Erlebnissen bei Forschungen an europäischen Wildschafen. Morschen-Heina: Neumann-Neudamm. (JNN Wildbiologie).
   ISBN 978-3-7888-0653-8 · DNB <https://d-nb.info/930300769> · Fundort <https://d-nb.info/930300769>
   Hindernis: nur gedruckt (vergriffen, antiquarisch). Wofür: Muffelwild: Lebensweise und Nahrung (Forschungen in der DDR).
@@ -1639,6 +1835,16 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – BUNDmagazin Thüringen 3/2021 https://www.bund-thueringen.de/fileadmin/thueringen/BUND_Magazin/BUND_Thueringen_0321_final.pdf; Thüringer Landtag Drs. 7/6103 und 7/9668.
   Anmerkung: Titel erschlossen; der genaue Titel des Berichts ist unbekannt. Das Video nennt zusätzlich das IZW als Partner.
   Suche: `Luchs Thüringen Ausbreitungsmodell Simulation Universität Freiburg BUND 25 Jahre Wahrscheinlichkeit Besiedlung Thüringer Wald` · Kennung: `bund-th-uni-freiburg-2021-ausbreitungsmodell-luchs-thueringen`
+- **Champagnon, Jocelyn; Guillemain, Matthieu; Elmberg, Johan; Massez, Grégoire; Cavallo, Francois; Gauthier-Clerc, Michel (2011):** Low survival after release into the wild: assessing “the burden of captivity” on Mallard physiology and behaviour. *European Journal of Wildlife Research* 58: 255-267.
+  DOI [10.1007/s10344-011-0573-3](<https://doi.org/10.1007/s10344-011-0573-3>)
+  Hindernis: Bezahlschranke. Wofür: Überlebensrate ausgesetzter Zuchtstockenten gegenüber wilden Stockenten als Parameter für eine Spielregel „Aussetzen von Enten“.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10344-011-0573-3.
+  Suche: `Champagnon "Low survival after release into the wild" Mallard European Journal of Wildlife Research 2012 58 255` · Kennung: `champagnon-2011-stockente-aussetzen-ueberleben`
+- **Côté, Isabelle M.; Sutherland, William J. (1997):** The Effectiveness of Removing Predators to Protect Bird Populations. *Conservation Biology* 11(2): 395–405.
+  DOI [10.1046/j.1523-1739.1997.95410.x](<https://doi.org/10.1046/j.1523-1739.1997.95410.x>) · ISSN 0888-8892
+  Hindernis: Bezahlschranke. Wofür: Erste Metaanalyse: Entnahme erhöht Schlupferfolg und Herbstbestand, Brutbestand weniger; Unterscheidung Bruterfolg gegen Bestand für das Spielmodell.
+  Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.1046/j.1523-1739.1997.95410.x.
+  Suche: `"The Effectiveness of Removing Predators to Protect Bird Populations" Côté 1997` · Kennung: `cote-sutherland-1997-praedatorenentnahme`
 - **Dobiáš, Kornelia (1990):** Beitrag zur Kenntnis der Ursachen des Schalenauswachsens beim Muffelwild. Dissertation, Akademie der Landwirtschaftswissenschaften der DDR, Berlin.
   DNB <https://d-nb.info/910311722> · Fundort <https://d-nb.info/910311722>
   Hindernis: nur gedruckt (Dissertation A, Maschinenschrift, nicht für den Austausch; nur in wenigen Bibliotheken). Wofür: Ursachen auswachsender Schalen (Schalenerkrankungen) beim Muffelwild.
@@ -1650,6 +1856,15 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: nur zitiert in ljv-sh-2022-rotwildmanagementplan, S. 20; weitere Autoren und Zeitschrift ungeprüft.
   Suche: `Edelhoff Zachos 2020 red deer Schleswig-Holstein genetic` · Kennung: `edelhoff-2020-rotwild-genetik-sh`
+- **Gosling, L. M. (1981):** Climatic determinants of spring littering by feral coypus, Myocastor coypus. *Journal of Zoology* 195(3): 281–288.
+  DOI [10.1111/j.1469-7998.1981.tb03465.x](<https://doi.org/10.1111/j.1469-7998.1981.tb03465.x>) · ISSN 0952-8369 · Fundort <https://doi.org/10.1111/j.1469-7998.1981.tb03465.x>
+  Hindernis: Bezahlschranke (Wiley). Wofür: Einfluss kalter Winter auf Würfe und Überleben der Nutria; Kälteereignis in der Bestandsgleichung.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1469-7998.1981.tb03465.x.
+  Suche: `"Climatic determinants of spring littering by feral coypus"` · Kennung: `gosling-1981-nutria-klima-wurf`
+- **Gottschalk, Eckhard; Beeke, Werner (2014):** Wie ist der drastische Rückgang des Rebhuhns (Perdix perdix) aufzuhalten? Erfahrungen aus zehn Jahren mit dem Rebhuhnschutzprojekt im Landkreis Göttingen. *Berichte zum Vogelschutz* 51: 95-116.
+  Hindernis: nur gedruckt (Keine Verlags-Freifassung gefunden; Abschriften auf Drittseiten wurden nicht genutzt). Wofür: Ausführliche Auswertung des Göttinger Projekts: Nestüberleben je Struktur, Kükenüberleben, Wintersterblichkeit und Schwellenwert Blühstreifenanteil für die Bestandsgleichung Rebhuhn (Kurzfassung gottschalk-2013-rebhuhnschutzprojekt-goettingen gelesen).
+  Nachweis: unbestätigt.
+  Suche: `Gottschalk Beeke 2014 "Berichte zum Vogelschutz" 51 Rebhuhn Göttingen` · Kennung: `gottschalk-2014-rebhuhn-rueckgang-goettingen`
 - **Hohmann, Ulf; Bartussek, Ingo (2018):** Der Waschbär. 4., aktualisierte Auflage. Reutlingen: Oertel + Spörer.
   ISBN 978-3-88627-319-5 · DNB <https://d-nb.info/1160333394> · Fundort <https://d-nb.info/1160333394>
   Hindernis: nur gedruckt (Buchhandel bzw. antiquarisch). Wofür: Biologie und Management des Waschbären in Deutschland.
@@ -1672,17 +1887,35 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Arbeitstitel; weder in DNB, Crossref, der Publikationsliste der Wildökologie TU Dresden (dort Meißner, M. u. a. 2020 nur zu Rothirschen, BfN-Skripten 557) noch per Websuche gefunden. Der belegbare Thüringer Beitrag zur Moderhinke ist Kersting/Schönfeld/Neumann (2022), hier als eigenes Objekt geführt (kersting-2022-moderhinke-muffelwild-thueringen).
   Suche: `Meißner 2020 Muffelwild` · Kennung: `meissner-2020-muffelwild`
+- **Michler, F.-U.; Köhnemann, B. A. (2009):** Maskierte Langfinger auf dem Vormarsch – Waschbären in Mecklenburg-Vorpommern. Aktueller Wissensstand über potentielle Auswirkungen der Waschbärenbesiedlung und Hinweise zur Bejagung. In: Stubbe, M.; Böhning, V. (Hrsg.): *Neubürger und Heimkehrer in der Wildtierfauna*. Halle, S. 51–61.
+  Hindernis: nur gedruckt. Wofür: Quelle der oft zitierten Aussage, Einzelentnahmen könnten die Waschbärdichte kurzfristig erhöhen; Prüfung am Original für den Streitpunkt Bejagungswirkung.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis Görner 2011, Beitr. Jagd- u. Wildforsch. 36, S. 518, https://www.zobodat.at/pdf/Beitr-Jagd-Wildforschung_36_0515-0519.pdf.
+  Anmerkung: Vornamen nur als Initialen belegt; Verlag nicht ermittelt.
+  Suche: `"Maskierte Langfinger auf dem Vormarsch" Michler Köhnemann 2009` · Kennung: `michler-koehnemann-2009-waschbaer-mv`
 - **N. N. (2009):** Elch in Ostthüringen (Arbeitstitel). *Beiträge zur Jagd- und Wildforschung*.
   ISSN 1436-3895
   Hindernis: Zugang ungeklärt. Wofür: Zuwanderung von Elchen nach Thüringen.
   Nachweis: unbestätigt.
   Anmerkung: Arbeitstitel; im Artikelverzeichnis der Reihe (Zobodat, Suche „Elch“) kein Beitrag zu Ostthüringen. Belegt ist eine Kurzmeldung: Schulenburg, J. (2010): „Altenberger“ Elch (Alces alces) wandert nach Hessen. Mitteilungen für sächsische Säugetierfreunde 2010: 45–46 (Elch 2009 u. a. in Ostthüringen und bei Friedrichroda), frei unter https://www.zobodat.at/pdf/Mitt-Saechs-Sauegetierfreunde_2010_0045-0046.pdf.
   Suche: `Elch Ostthüringen 2009 "Beiträge zur Jagd- und Wildforschung"` · Kennung: `beitraege-2009-elch-ostthueringen`
+- **Nehring, Stefan (2018):** Warum der gebietsfremde Waschbär naturschutzfachlich eine invasive Art ist – trotz oder gerade wegen aktueller Forschungsergebnisse. *Natur und Landschaft* 93: 453–461.
+  Hindernis: Zugang ungeklärt (Ob das Heft frei online steht, nicht geprüft). Wofür: Gegenposition zu Michler 2016/2020 (Lager „erheblich invasiv“) mit Fallbelegen.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis von Peter u. a. 2024, PMC https://europepmc.org/article/PMC/PMC11024658.
+  Suche: `"Warum der gebietsfremde Waschbär naturschutzfachlich eine invasive Art ist" Nehring 2018` · Kennung: `nehring-2018-waschbaer-invasiv`
 - **Salgado, Iván (2018):** Is the raccoon (Procyon lotor) out of control in Europe? *Biodiversity and Conservation* 27(9): 2243–2256.
   DOI [10.1007/s10531-018-1535-9](<https://doi.org/10.1007/s10531-018-1535-9>) · Fundort <https://doi.org/10.1007/s10531-018-1535-9>
   Hindernis: Bezahlschranke (Springer, nur über Lizenz). Wofür: Waschbär als invasive Art in Europa.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10531-018-1535-9.
   Suche: `"Is the raccoon (Procyon lotor) out of control in Europe?" Salgado 2018` · Kennung: `salgado-2018-waschbaer-europa`
+- **Schwarz, S.; Sutor, A.; Litzbarski, H. (2005):** Bejagung des Rotfuchses Vulpes vulpes im NSG Havelländisches Luch zugunsten der Großtrappe Otis tarda. *Vogelwelt* 126: 341–345.
+  Hindernis: nur gedruckt. Wofür: Einzige gefundene deutsche Auswertung eines Fuchsprämienprogramms (1992–2002, rund 12.000 ha) mit Strecken und Wirkung auf den Großtrappen-Bruterfolg; Aufwandszahlen für das Spiel.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis in Litzbarski, Borchert & Watzke 2022, Otis 29, https://www.zobodat.at/pdf/Otis_29_0057-0075.pdf.
+  Suche: `"Bejagung des Rotfuchses" Havelländisches Luch Großtrappe Schwarz Sutor Litzbarski Vogelwelt 2005` · Kennung: `schwarz-2005-fuchsbejagung-havellaendisches-luch`
+- **Smith, Rebecca K.; Pullin, Andrew S.; Stewart, Gavin B.; Sutherland, William J. (2011):** Is nest predator exclusion an effective strategy for enhancing bird populations? *Biological Conservation* 144(1): 1–10.
+  DOI [10.1016/j.biocon.2010.05.008](<https://doi.org/10.1016/j.biocon.2010.05.008>) · ISSN 0006-3207
+  Hindernis: Bezahlschranke. Wofür: Metaanalyse zu Zäunen und Nestkörben als Gegenstück zur Bejagung; Effektgröße Zaun gegen Jagd im Spielmodell.
+  Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.1016/j.biocon.2010.05.008.
+  Suche: `"Is nest predator exclusion an effective strategy for enhancing bird populations?" Smith 2011` · Kennung: `smith-2011-nestschutz-praedatorenausschluss`
 - **Thiele (1985):** Muffelwild (Nahrung, Schalenerkrankungen) (Arbeitstitel).
   Hindernis: Zugang ungeklärt. Wofür: Muffelwild: Nahrung bzw. Schalenerkrankungen.
   Nachweis: unbestätigt.
@@ -1714,11 +1947,22 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Arbeitstitel; Titel und Datum der Anfrage nicht ermittelt (ParlDok-Suche für Automaten gesperrt, Websuche ohne Treffer). Nach projektinterner Notiz eine Anfrage der AfD-Fraktion zu Strecken im Landesforst.
   Suche: `Thüringer Landtag Kleine Anfrage 8/3415` · Kennung: `tlt-2026-drs-8-3415-antwort`
+- **van Loon, E. Emiel; Bos, Daan; van Hellenberg Hubar, Caspara J.; Ydenberg, Ron C. (2017):** A historical perspective on the effects of trapping and controlling the muskrat (Ondatra zibethicus) in the Netherlands. *Pest Management Science* 73(2): 305–312.
+  DOI [10.1002/ps.4270](<https://doi.org/10.1002/ps.4270>) · ISSN 1526-498X · Fundort <https://doi.org/10.1002/ps.4270>
+  Hindernis: Bezahlschranke (Wiley, Lizenz nur Nutzungsbedingungen). Wofür: Langjährige Fangzahlen und Fangaufwand beim Bisam als Grundlage für den Zusammenhang Aufwand–Bestand.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/ps.4270.
+  Anmerkung: Online 2016 erschienen, Heft 2017.
+  Suche: `"A historical perspective on the effects of trapping and controlling the muskrat"` · Kennung: `vanloon-2017-bisam-fang-historisch`
 - **Wotschikowsky, Ulrich (2013):** Rückkehr der Wölfe – werden die Jäger überflüssig?
   Hindernis: Zugang ungeklärt (Vortragsunterlage zum Wald-Wild-Kurs 2013 des Schweizerischen Forstvereins; frühere Webadresse beim Forstverein liefert 404). Wofür: Wolfszahlen und Wirkung auf Schalenwildstrecken in der Lausitz.
   Nachweis: teilweise bestätigt – Literaturverzeichnis von Kupferschmid & Bollmann 2016, https://www.dora.lib4ri.ch/wsl/dload/wsl:5484/PDF/view.
   Anmerkung: Nur sekundär belegt; Vortrag bzw. Tagungsunterlage, nicht als Publikation nachgewiesen. Verwandte Werke: Wotschikowsky, U. (2006): Wölfe, Jagd und Wald in der Oberlausitz (Gutachten im Auftrag des Staatlichen Museums für Naturkunde Görlitz, frei unter https://www.wolf.sachsen.de/download/WolfWaldJagd_Oberlausitz_2006.pdf); Wotschikowsky, U. ([2007]): Wölfe und Jäger in der Oberlausitz. Rietschen: Freundeskreis Wölfe in der Lausitz, 52 S. (DNB https://d-nb.info/1012941442).
   Suche: `"Rückkehr der Wölfe" "werden die Jäger überflüssig" Wotschikowsky 2013 Wald-Wild-Kurs Schweizerischer Forstverein` · Kennung: `wotschikowsky-2013-lausitz-wolfszahlen`
+- **Zalewski, Andrzej; Jędrzejewski, Włodzimierz (2006):** Spatial organisation and dynamics of the pine marten Martes martes population in Białowieża Forest (E Poland) compared with other European woodlands. *Ecography* 29(1): 31–43.
+  DOI [10.1111/j.2005.0906-7590.04313.x](<https://doi.org/10.1111/j.2005.0906-7590.04313.x>) · ISSN 0906-7590
+  Hindernis: Bezahlschranke. Wofür: Baummarderdichten (laut Katalogangabe 3,6–7,6 Tiere je 10 km² in Białowieża) und Vergleich europäischer Wälder, Abhängigkeit von Waldmäusen – Grundlage für eine Baummarder-Hintergrundpopulation im Waldspiel.
+  Nachweis: verifiziert – Crossref-Suche https://api.crossref.org/works?query.bibliographic=Zalewski+Jedrzejewski+pine+marten+Bialowieza.
+  Suche: `"Spatial organisation and dynamics of the pine marten" Zalewski Jedrzejewski Ecography 2006` · Kennung: `zalewski-jedrzejewski-2006-baummarder-bialowieza`
 
 ## 8. Vögel, Klanglandschaft und akustisches Monitoring
 
@@ -1775,6 +2019,30 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ## 9. Arten, Totholz, Naturschutz und Rewilding
 
+- **Anthes, Nils; Fartmann, Thomas; Hermann, Gabriel; Kaule, Giselher (2003):** Combining larval habitat quality and metapopulation structure – the key for successful management of pre-alpine Euphydryas aurinia colonies. *Journal of Insect Conservation* 7(3): 175–185.
+  DOI [10.1023/A:1027330422958](<https://doi.org/10.1023/A:1027330422958>)
+  Hindernis: Bezahlschranke (Verlagsseite kostenpflichtig). Wofür: Messbare Larvalhabitate, Mahdanteile und Metapopulationsabstände beim Goldenen Scheckenfalter.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1023/A:1027330422958.
+  Suche: `doi:10.1023/A:1027330422958` · Kennung: `anthes-2003-euphydryas-aurinia-larvalhabitat`
+- **Biedermann, E.; Rether, B. (2000):** Zur Entwicklung von Populationen des Dreizähnigen Knabenkrautes (Orchis tridentata) am Südwestrand des Thüringer Waldes. In: Arbeitskreis Heimische Orchideen Thüringen (Hrsg.): *Heimische Orchideen. Artenmonitoring und Langzeitbeobachtung, Populationsdynamik und Artenschutz – Grundlagen für gezielte Biotoppflege*. Uhlstädt, S. 49–54.
+  Hindernis: nur gedruckt. Wofür: Thüringer Bestandsentwicklung einer Orchidee der Kalkrasen; ergänzt Pflegewirkung und Zeitspannen.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis in Heinrich, Marstaller & Voigt 2016, Veröffentlichungen des Naturkundemuseums Erfurt 35.
+  Suche: `Biedermann Rether 2000 Orchis tridentata Heimische Orchideen Artenmonitoring Arbeitskreis Heimische Orchideen Thüringen Uhlstädt` · Kennung: `biedermann-rether-2000-orchis-tridentata`
+- **Bontadina, F.; Schofield, H.; Naef-Daenzer, B. (2002):** Radio-tracking reveals that lesser horseshoe bats (Rhinolophus hipposideros) forage in woodland. *Journal of Zoology* 258: 281–290.
+  DOI [10.1017/s0952836902001401](<https://doi.org/10.1017/s0952836902001401>)
+  Hindernis: Bezahlschranke (Verlagsseite Wiley / Cambridge). Wofür: Jagdentfernungen und Waldbindung der Kleinen Hufeisennase (Primärbeleg zum Laubwaldanteil um Wochenstuben).
+  Nachweis: verifiziert – https://api.crossref.org/works/10.1017/s0952836902001401.
+  Suche: `"Radio-tracking reveals that lesser horseshoe bats"` · Kennung: `bontadina-2002-hufeisennase-jagdhabitat`
+- **Bubb, D. H.; Thom, T. J.; Lucas, M. C. (2004):** Movement and dispersal of the invasive signal crayfish Pacifastacus leniusculus in upland rivers. *Freshwater Biology* 49(3): 357–368.
+  DOI [10.1111/j.1365-2426.2003.01178.x](<https://doi.org/10.1111/j.1365-2426.2003.01178.x>)
+  Hindernis: Bezahlschranke (Verlagsseite Wiley). Wofür: Ausbreitungsgeschwindigkeit des Signalkrebses in Mittelgebirgsbächen (km je Jahr) für die Krebspest-Ausbreitung im Spiel.
+  Nachweis: verifiziert – https://api.crossref.org/works/10.1111/j.1365-2426.2003.01178.x.
+  Suche: `"Movement and dispersal of the invasive signal crayfish" Bubb 2004` · Kennung: `bubb-2004-signalkrebs-ausbreitung`
+- **Bubb, D. H.; Thom, T. J.; Lucas, M. C. (2006):** Movement patterns of the invasive signal crayfish determined by PIT telemetry. *Canadian Journal of Zoology* 84(8): 1202–1209.
+  DOI [10.1139/z06-100](<https://doi.org/10.1139/z06-100>)
+  Hindernis: Bezahlschranke (Verlagsseite Canadian Science Publishing). Wofür: Bewegungsraten einzelner Signalkrebse (Ergänzung zu 2004).
+  Nachweis: verifiziert – https://api.crossref.org/works/10.1139/z06-100.
+  Suche: `"Movement patterns of the invasive signal crayfish determined by PIT telemetry"` · Kennung: `bubb-2006-signalkrebs-pit-telemetrie`
 - **Budde, S.; Schmidt, W. (2005):** Impact of introduced Pseudotsuga menziesii (Douglas fir) on understory vegetation: a comparison with native Fagus sylvatica (European Beech) and Pinus sylvestris (Scots Pine) forests. In: Nentwig, Wolfgang (Hrsg.): *Biological invasions: from ecology to control*. Berlin, NEOBIOTA (Neobiota Vol. 6), S. 79–88.
   Hindernis: nur gedruckt (Tagungsband; Bibliothek oder Fernleihe). Wofür: Beleg, dass Douglasienbestände keine geringere Pflanzenvielfalt aufweisen als Buchenwälder und Kiefernforsten.
   Nachweis: teilweise bestätigt – Literaturverzeichnis BfN-Skripten 352 https://epflicht.ulb.uni-bonn.de/download/pdf/134319; Band in der DNB https://d-nb.info/975298836.
@@ -1796,6 +2064,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (Wiley, laut Crossref keine offene Lizenz). Wofür: Bildungsraten der Mikrohabitate je Baumart und Durchmesser.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/1365-2664.14068.
   Suche: `"Factors influencing the rate of formation of tree-related microhabitats" Courbaud 2022` · Kennung: `courbaud-2022-mikrohabitat-bildungsraten`
+- **Detzel, Peter (1998):** Die Heuschrecken Baden-Württembergs. Stuttgart (Hohenheim): Ulmer.
+  ISBN 3-8001-3507-8 · DNB <https://d-nb.info/954974832>
+  Hindernis: nur gedruckt (Bibliothek oder antiquarisch). Wofür: Flächenbedarf, Ausbreitung und Pflegewirkungen bei Warzenbeißer, Sumpfgrashüpfer und Heidegrashüpfern; Quelle des 10-ha-Richtwerts beim Warzenbeißer.
+  Nachweis: verifiziert – DNB https://d-nb.info/954974832.
+  Suche: `Detzel "Die Heuschrecken Baden-Württembergs" 1998 Ulmer` · Kennung: `detzel-1998-heuschrecken-baden-wuerttembergs`
 - **Elias, Daniel; Tischew, Sabine (2016):** Goat pasturing—A biological solution to counteract shrub encroachment on abandoned dry grasslands in Central Europe? *Agriculture, Ecosystems & Environment* 234: 98–106.
   DOI [10.1016/j.agee.2016.02.023](<https://doi.org/10.1016/j.agee.2016.02.023>) · ISSN 0167-8809
   Hindernis: Bezahlschranke. Wofür: Gehölzartenspezifischer Verbiss und Absterberaten unter Ziegenweide; ergänzt die Deckungsreihen aus Tuexenia 2018 um Wirkung je Strauchart.
@@ -1806,6 +2079,16 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – DNB https://d-nb.info/941520161 (Ausgabe 1991) und https://d-nb.info/941552187 (2., verb. u. erw. Aufl. 1992).
   Anmerkung: Werk und Reihe in der DNB belegt (1991: 248 S.; 1992: „2., verb. und erw. Aufl.“, ISBN 978-3-88452-518-0). Eine Ausgabe 2001 (3., durchgesehene Auflage) ist in der DNB nicht nachgewiesen; Jahr und Auflage nach bisheriger Angabe, Mitautoren nach Inhaltsverzeichnis der Ausgabe 1991 laut Websuche. Jede Ausgabe ab 1991 ist inhaltlich brauchbar. Benötigt wird das Werk selbst, nicht eine Buchbesprechung. Die 3. Auflage erschien 1991 (Scripta Geobotanica 18, 248 S.); das Jahr 2001 ist vermutlich ein Nachdruck und noch zu prüfen.
   Suche: `"Zeigerwerte von Pflanzen in Mitteleuropa" Ellenberg Scripta Geobotanica 18` · Kennung: `ellenberg-2001-zeigerwerte`
+- **Elliott, J. M.; Elliott, J. A. (2010):** Temperature requirements of Atlantic salmon Salmo salar, brown trout Salmo trutta and Arctic charr Salvelinus alpinus: predicting the effects of climate change. *Journal of Fish Biology* 77(8): 1793–1817.
+  DOI [10.1111/j.1095-8649.2010.02762.x](<https://doi.org/10.1111/j.1095-8649.2010.02762.x>)
+  Hindernis: Bezahlschranke (Verlagsseite Wiley). Wofür: Primäre Temperaturgrenzen der Bachforelle (Wachstum, Laichen, Eientwicklung, tödliche Grenze) statt Sekundärzitat.
+  Nachweis: verifiziert – https://api.crossref.org/works/10.1111/j.1095-8649.2010.02762.x.
+  Suche: `"Temperature requirements of Atlantic salmon" Elliott 2010` · Kennung: `elliott-elliott-2010-temperatur-salmoniden`
+- **Fischer, Markus; Matthies, Diethart (1998):** Effects of population size on performance in the rare plant Gentianella germanica. *Journal of Ecology* 86(2): 195–204.
+  DOI [10.1046/j.1365-2745.1998.00246.x](<https://doi.org/10.1046/j.1365-2745.1998.00246.x>)
+  Hindernis: Bezahlschranke. Wofür: Mindestpopulationsgröße des Deutschen Kranzenzians für Samenbildung und Überleben; Erlöschensschwelle in der Simulation.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1046/j.1365-2745.1998.00246.x.
+  Suche: `Fischer Matthies 1998 Gentianella germanica population size Journal of Ecology 86` · Kennung: `fischer-matthies-1998-gentianella-populationsgroesse`
 - **Frischbier, Nico (2013):** Frischbier et al. (2013) – Arbeit zur Fläche des Lebensraumtyps 9410 in Thüringen (Arbeitstitel).
   Hindernis: Zugang ungeklärt. Wofür: Fläche des FFH-Lebensraumtyps 9410 (montane Fichtenwälder) in Thüringen (479 ha).
   Nachweis: unbestätigt.
@@ -1817,10 +2100,29 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/972826610.
   Anmerkung: Zahlen bisher nur sekundär über den DBU-Endbericht (wolbeck-2025-dbu-hutewaelder, PDF-S. 4–5, 17).
   Suche: `"Historisch alte Waldstandorte und Hudewälder in Deutschland" Glaser Hauke 2004 Angewandte Landschaftsökologie 61` · Kennung: `glaser-hauke-2004-hudewaelder`
+- **Grosse, W.-R.; Teufert, S.; Nöllert, A. (2014):** Zum Vorkommen der Schlingnatter (Coronella austriaca) in Sachsen-Anhalt, Sachsen und Thüringen. *ophidia (AG Schlangen der DGHT)* 8(2): 12–32.
+  Hindernis: nur gedruckt (Mitgliederzeitschrift der DGHT-AG Schlangen). Wofür: Verbreitung und Lebensräume der Glattnatter in Thüringen.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis in: Rote Listen Thüringen 2021 (Naturschutzreport 30), Kapitel Kriechtiere.
+  Suche: `Grosse Teufert Nöllert 2014 Schlingnatter Sachsen-Anhalt Sachsen Thüringen ophidia` · Kennung: `grosse-2014-schlingnatter-mitteldeutschland`
+- **Hensen, Isabell; Oberprieler, Christoph; Wesche, Karsten (2005):** Genetic structure, population size, and seed production of Pulsatilla vulgaris Mill. (Ranunculaceae) in Central Germany. *Flora* 200(1): 3–14.
+  DOI [10.1016/j.flora.2004.05.001](<https://doi.org/10.1016/j.flora.2004.05.001>)
+  Hindernis: Bezahlschranke. Wofür: Populationsgrößen und Samenproduktion der Küchenschelle in Mitteldeutschland (auch Thüringen); Mindestgröße reproduktiver Bestände.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.flora.2004.05.001.
+  Suche: `Hensen Oberprieler Wesche 2005 Pulsatilla vulgaris Central Germany Flora 200` · Kennung: `hensen-2005-pulsatilla-mitteldeutschland`
 - **Jandt, Ute (1999):** Kalkmagerrasen am Südharzrand und im Kyffhäuser: Gliederung im überregionalen Kontext, Verbreitung, Standortsverhältnisse und Flora. Dissertation. Stuttgart. (Dissertationes Botanicae 322).
   Hindernis: nur gedruckt. Wofür: Kennarten, Verbreitung und Standorte der Steppen- und Kalkmagerrasen am Kyffhäuser (FFH 6240/6210) für den Steckbrief Steppenrasen.
   Nachweis: teilweise bestätigt – Literaturverzeichnis von Roscher & Heinrich 2001, Tuexenia 21, https://www.tuexenia.de/publications/tuexenia/Tuexenia_2001_NS_021_0113-0131.pdf; zitiert auch in Hiekel et al. 2004, S. 341.
   Suche: `Jandt 1999 "Kalkmagerrasen am Südharzrand und im Kyffhäuser" Dissertationes Botanicae 322` · Kennung: `jandt-1999-kalkmagerrasen-suedharz-kyffhaeuser`
+- **Lemke, Tristan (2011):** The situation of Trollius europaeus L. (Ranunculaceae) in the north-east of Central Europe — history, current changes and conservation. *Plant Diversity and Evolution* 129(3-4): 219–228.
+  DOI [10.1127/1869-6155/2011/0129-0039](<https://doi.org/10.1127/1869-6155/2011/0129-0039>)
+  Hindernis: Bezahlschranke. Wofür: Rückgangsgeschichte der Trollblume mit Ursachen (Entwässerung, Brache, Düngung).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1127/1869-6155/2011/0129-0039.
+  Suche: `Lemke 2011 Trollius europaeus Plant Diversity and Evolution 129` · Kennung: `lemke-2011-trollius-mitteleuropa`
+- **Lemke, Tristan; Janßen, Anne; Porembski, Stefan (2014):** Multiple limitations to the persistence of Trollius europaeus in a fragmented agricultural landscape in the context of metapopulation theory. *Plant Ecology* 216(2): 319–330.
+  DOI [10.1007/s11258-014-0439-3](<https://doi.org/10.1007/s11258-014-0439-3>)
+  Hindernis: Bezahlschranke. Wofür: Aussterbe- und Besiedlungsraten der Trollblume in einer fragmentierten Landschaft; Zeitspanne bis zum Erlöschen nach Brache.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s11258-014-0439-3.
+  Suche: `Lemke Janßen Porembski 2014 Trollius europaeus metapopulation Plant Ecology 216` · Kennung: `lemke-2014-trollius-metapopulation`
 - **Lux, Andreas; Baierle, Heinz Ullrich; Boddenberg, Jürgen; Fritzlar, Frank; Rothgänger, Anke; Uthleb, Heiko; Westhus, Werner (2014):** Der Erhaltungszustand der Arten und Lebensraumtypen der Fauna-Flora-Habitat-Richtlinie in Thüringen 2007 bis 2012. *Landschaftspflege und Naturschutz in Thüringen* 51(2): 51–66.
   ISSN 0323-8253
   Hindernis: nur gedruckt (Heft des TLUBN; frei nur Leseprobe S. 51–54). Wofür: Erhaltungszustand und Flächen der Wald-Lebensraumtypen in Thüringen (Einzelergebnisse).
@@ -1864,6 +2166,27 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Hohe Schrecke Journal Nr. 10, PDF-S. 2 https://www.naturstiftung-david.de/fileadmin/Medien/Downloads/Hohe_Schrecke/HS_Journal/Schrecke-Journal_10.pdf.
   Anmerkung: Anfrage beim Projektbüro wäre der Weg; die Evaluation des Bundes ist ebenfalls nicht gelesen.
   Suche: `Pflege- und Entwicklungsplan Hohe Schrecke Naturschutzgroßprojekt PEPL Naturstiftung David` · Kennung: `naturstiftung-david-pepl-hohe-schrecke`
+- **Nöllert, A.; Naumann, E.; Scheidt, U. (2003):** Verbreitung, Lebensraum und Bestandssituation der Wechselkröte, Bufo v. viridis Laurenti, 1768, in Thüringen. In: Podloucky, R.; Manzke, U. (Hrsg.): *Verbreitung, Ökologie und Schutz der Wechselkröte (Bufo viridis)*. Rheinbach, S. 53–71.
+  ISBN 3-9806577-5-2 · DNB <https://d-nb.info/968543057>
+  Hindernis: nur gedruckt (Tagungsband der DGHT; Bibliothek oder Antiquariat). Wofür: Thüringer Lebensräume, Laichgewässertypen und Höhenverbreitung der Wechselkröte.
+  Nachweis: verifiziert – Band: DNB-Katalog IDN 968543057; Beitrag laut Literaturverzeichnis in: Rote Listen Thüringen 2021 (Naturschutzreport 30), Kapitel Lurche.
+  Suche: `Mertensiella 14 Wechselkröte Thüringen Nöllert Naumann Scheidt 2003` · Kennung: `noellert-2003-wechselkroete-thueringen`
+- **Oostermeijer, J. G. B.; Luijten, S. H.; Ellis-Adam, A. C.; den Nijs, J. C. M. (2002):** Future prospects for the rare, late-flowering Gentianella germanica and Gentianopsis ciliata in Dutch nutrient-poor calcareous grasslands. *Biological Conservation* 104(3): 339–350.
+  DOI [10.1016/S0006-3207(01)00199-9](<https://doi.org/10.1016/S0006-3207(01)00199-9>)
+  Hindernis: Bezahlschranke. Wofür: Populationsmodelle beider Herbstenziane mit Wirkung von Pflege und Witterung; Aussterbewahrscheinlichkeit je Jahr.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/S0006-3207(01)00199-9.
+  Suche: `Oostermeijer 2002 Gentianella germanica Gentianopsis ciliata Biological Conservation 104` · Kennung: `oostermeijer-2002-herbstenziane-niederlande`
+- **Rannap, R.; Lõhmus, A.; Briggs, L. (2009):** Restoring ponds for amphibians: a success story. *Hydrobiologia* 634: 87–95.
+  DOI [10.1007/s10750-009-9884-8](<https://doi.org/10.1007/s10750-009-9884-8>)
+  Hindernis: Bezahlschranke (Springer, laut OpenAlex nicht frei). Wofür: Erfolgskontrolle von Teichneuanlage und -wiederherstellung für Amphibien in Estland; erwartet werden Angaben, wie schnell neue Gewässer besiedelt werden (Grundlage für Besiedlungsraten im Spiel).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10750-009-9884-8.
+  Anmerkung: Inhalt nur nach Titel eingeschätzt; Zusammenfassung nicht gelesen.
+  Suche: `Rannap Lõhmus Briggs 2009 Restoring ponds for amphibians a success story Hydrobiologia` · Kennung: `rannap-2009-restoring-ponds-amphibians`
+- **Rivers, N. M.; Butlin, R. K.; Altringham, J. D. (2006):** Autumn swarming behaviour of Natterer's bats in the UK: Population size, catchment area and dispersal. *Biological Conservation* 127: 215–226.
+  DOI [10.1016/j.biocon.2005.08.010](<https://doi.org/10.1016/j.biocon.2005.08.010>)
+  Hindernis: Bezahlschranke (Verlagsseite Elsevier). Wofür: Einzugsgebiet und Größe von Schwärmquartieren der Fransenfledermaus.
+  Nachweis: verifiziert – https://api.crossref.org/works/10.1016/j.biocon.2005.08.010.
+  Suche: `"Autumn swarming behaviour of Natterer's bats"` · Kennung: `rivers-2006-schwaermen-fransenfledermaus`
 - **Rueegger, Niels (2016):** Bat Boxes — A Review of Their Use and Application, Past, Present and Future. *Acta Chiropterologica* 18(1): 279–299.
   DOI [10.3161/15081109ACC2016.18.1.017](<https://doi.org/10.3161/15081109ACC2016.18.1.017>) · ISSN 1508-1109 · Fundort <https://doi.org/10.3161/15081109ACC2016.18.1.017>
   Hindernis: Bezahlschranke. Wofür: Internationaler Überblick über Belegungsraten, Lebensdauer und Wartung von Fledermauskästen.
@@ -1873,12 +2196,25 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: nur gedruckt (Vereinsmitteilungen; keine Online-Fassung gefunden). Wofür: Übersicht zu Waldweideprojekten in Baden-Württemberg und Richtwerten der Besatzstärke für lichte Wälder (0,15–0,2 GVE/ha, sekundär zitiert).
   Nachweis: teilweise bestätigt – Zitiert in Mölder u. a. 2021, Fußnote 5 und 25, https://www.nw-fva.de/fileadmin/nwfva/publikationen/pdf/moelder_2021_forschung_und_monitoring_im_hutewald_reiherbachtal-4SHCECI2.pdf.
   Suche: `Rupp Michiels 2020 "Waldweide im Waldnaturschutz" standort.wald 51` · Kennung: `rupp-2020-waldweide-waldnaturschutz`
+- **Sacher, G. (1993):** Zu Vorkommen und Brutbiologie des Braunkehlchens, Saxicola rubetra, im Thüringer Schiefergebirge. *Anzeiger des Vereins Thüringer Ornithologen* 2: 29–45.
+  Hindernis: nur gedruckt (Nicht online gefunden; Bibliothek oder Verein Thüringer Ornithologen). Wofür: Thüringer Brutbiologie, Dichten und Bruterfolg des Braunkehlchens in Mittelgebirgslage.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis in Rost 1996, Mauritiana 16, S. 109 https://www.zobodat.at/pdf/Mauritiana_16_1996_0105-0109.pdf.
+  Suche: `Sacher 1993 Braunkehlchen Thüringer Schiefergebirge Anzeiger Verein Thüringer Ornithologen` · Kennung: `sacher-1993-braunkehlchen-schiefergebirge`
 - **Scherzinger, Wolfgang (1996):** Naturschutz im Wald: Qualitätsziele einer dynamischen Waldentwicklung. Stuttgart: Ulmer. (Praktischer Naturschutz).
   ISBN 978-3-8001-3356-7 · DNB <https://d-nb.info/946155127>
   Hindernis: nur gedruckt (nur gedruckt (447 S.); Bibliothek, Fernleihe oder Antiquariat). Wofür: Grundlagenwerk zu Prozessschutz und dynamischen Naturschutzzielen im Wald.
   Nachweis: verifiziert – DNB https://d-nb.info/946155127.
   Anmerkung: Benötigt wird das Buch (Ulmer, 447 S.), nicht eine Buchbesprechung.
   Suche: `"Naturschutz im Wald" Scherzinger 1996 Ulmer ISBN 9783800133567` · Kennung: `scherzinger-1996-naturschutz-im-wald`
+- **Schneeweiß, Norbert; Wolf, M. (2009):** Neozoen – eine neue Gefahr für die Reliktpopulationen der Europäischen Sumpfschildkröte in Nordostdeutschland. *Zeitschrift für Feldherpetologie* 16: 163–182.
+  Hindernis: nur gedruckt. Wofür: Belegte Verluste der Sumpfschildkröte durch Waschbär und Marderhund (Zahlen, Altersklassen).
+  Nachweis: teilweise bestätigt – Literaturverzeichnis des LANA-Managementblatts Waschbär 2018, S. 12, https://lfu.brandenburg.de/sixcms/media.php/9/Waschbaer_MMB.pdf.
+  Anmerkung: Vorname des Zweitautors nicht ermittelt.
+  Suche: `"Neozoen – eine neue Gefahr für die Reliktpopulationen der Europäischen Sumpfschildkröte"` · Kennung: `schneeweiss-2009-sumpfschildkroete-neozoen`
+- **Schneeweiß, Norbert (2016):** Waschbären (Procyon lotor) erbeuten Erdkröten (Bufo bufo) in großer Zahl am Laichgewässer. *Zeitschrift für Feldherpetologie* 23: 203–212.
+  Hindernis: nur gedruckt. Wofür: Zahl getöteter Erdkröten je Laichgewässer und Nacht; Prädationsereignis „Laichgewässer“.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis des LANA-Managementblatts Waschbär 2018, S. 12, https://lfu.brandenburg.de/sixcms/media.php/9/Waschbaer_MMB.pdf.
+  Suche: `"Waschbären (Procyon lotor) erbeuten Erdkröten (Bufo bufo) in großer Zahl"` · Kennung: `schneeweiss-2016-waschbaer-erdkroeten`
 - **Schreiber, Karl-Friedrich (1997):** Sukzessionen – Eine Bilanz der Grünland-Bracheversuche in Baden-Württemberg. Landesanstalt für Umweltschutz Baden-Württemberg. Karlsruhe. (Veröffentlichungen Projekt „Angewandte Ökologie“ 23).
   Hindernis: nur gedruckt (Kein freier Volltext gefunden.). Wofür: Gehölzhöhen und Deckungsgrade je Versuchsfläche über gut 20 Jahre für die Sukzessionszeiten Grünlandbrache → Vorwald.
   Nachweis: teilweise bestätigt – Zitiert in Schreiber 2009, ANLIEGEN NATUR 33, S. 32.
@@ -1892,6 +2228,16 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt – Bibliografische Angaben nicht am Original geprüft.
   Anmerkung: Seitenzahlen und Band vor Beschaffung prüfen.
   Suche: `Stampfli Zeiter 1999 abandonment of meadows mowing Journal of Vegetation Science` · Kennung: `stampfli-zeiter-1999-meadow-abandonment`
+- **Sternberg, Klaus; Buchwald, Rainer (1999):** Die Libellen Baden-Württembergs, Bd. 1: Allgemeiner Teil; Kleinlibellen (Zygoptera). Stuttgart (Hohenheim): Ulmer.
+  ISBN 3-8001-3508-6 · DNB <https://d-nb.info/956320171>
+  Hindernis: nur gedruckt (Bibliothek oder antiquarisch). Wofür: Messbare Habitatansprüche, Flugzeiten und Ausbreitung der Helm- und Speer-Azurjungfer sowie der Prachtlibellen.
+  Nachweis: verifiziert – DNB https://d-nb.info/956320171.
+  Suche: `Sternberg Buchwald "Die Libellen Baden-Württembergs" Band 1 1999 Ulmer` · Kennung: `sternberg-buchwald-1999-libellen-baden-wuerttembergs-1`
+- **Stone, E. L.; Jones, G.; Harris, S. (2009):** Street lighting disturbs commuting bats. *Current Biology* 19: 1123–1127.
+  DOI [10.1016/j.cub.2009.05.058](<https://doi.org/10.1016/j.cub.2009.05.058>)
+  Hindernis: Zugang ungeklärt (Zugang nicht geprüft). Wofür: Wirkung von Beleuchtung auf Flugwege lichtscheuer Fledermäuse (Lichtschwellen für Gewässer und Wege).
+  Nachweis: verifiziert – https://api.crossref.org/works/10.1016/j.cub.2009.05.058.
+  Suche: `"Street lighting disturbs commuting bats"` · Kennung: `stone-2009-strassenlicht-fledermaeuse`
 - **Sturm, Knut (1993):** Prozeßschutz – ein Konzept für naturschutzgerechte Waldwirtschaft. *Zeitschrift für Ökologie und Naturschutz* 2: 181–192.
   Hindernis: nur gedruckt (Jahrgang 1993 nicht online; Bibliothek oder Fernleihe). Wofür: Herkunft des Begriffs Prozessschutz (Grundlage für „integrativer Prozessschutz“).
   Nachweis: teilweise bestätigt – Literaturverzeichnis der Waldnaturschutzkonzeption Baden-Württemberg, Handlungsfeld 6 https://mlr.baden-wuerttemberg.de/fileadmin/redaktion/m-mlr/intern/dateien/PDFs/Wald/wnks-3-hf6.pdf.
@@ -1907,6 +2253,16 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: nur gedruckt (Buch, Laurenti-Verlag). Wofür: Larvenzahl, Larvenzeit und Höchstalter des Feuersalamanders.
   Nachweis: verifiziert – DNB https://d-nb.info/992699223.
   Suche: `"Der Feuersalamander" Thiesmeier 2004 Laurenti` · Kennung: `thiesmeier-2004-feuersalamander`
+- **Thomas, D. W. (1995):** Hibernating bats are sensitive to nontactile human disturbance. *Journal of Mammalogy* 76: 940.
+  DOI [10.2307/1382764](<https://doi.org/10.2307/1382764>)
+  Hindernis: Bezahlschranke (Verlagsseite Oxford University Press / JSTOR). Wofür: Messung, wie stark Besuche im Winterquartier Fledermäuse wecken (Zeiträume für die Störwirkung im Spiel).
+  Nachweis: verifiziert – https://api.crossref.org/works/10.2307/1382764.
+  Suche: `"Hibernating bats are sensitive to nontactile human disturbance"` · Kennung: `thomas-1995-stoerung-winterschlaf`
+- **Thomas, J. A.; Simcox, D. J.; Clarke, R. T. (2009):** Successful Conservation of a Threatened Maculinea Butterfly. *Science* 325(5936): 80–83.
+  DOI [10.1126/science.1175726](<https://doi.org/10.1126/science.1175726>)
+  Hindernis: Bezahlschranke (Verlagsseite kostenpflichtig). Wofür: Zeitraum der Erholung des Thymian-Ameisenbläulings nach Wiederaufnahme der Beweidung; Schwellen für Rasenhöhe und Wirtsameise.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1126/science.1175726.
+  Suche: `doi:10.1126/science.1175726` · Kennung: `thomas-2009-maculinea-arion-schutz`
 - **ThüringenForst AöR (o. J.):** Raufußhühner in Thüringen – Jahresberichte zu den Artenschutzprojekten (ab Berichtsjahr 2017).
   Hindernis: nicht veröffentlicht (Folgeberichte nach 2016 öffentlich nicht auffindbar; Anfrage bei ThüringenForst). Wofür: Auerhuhnbestand und Auswilderung in Thüringen (aktuelle Jahre).
   Nachweis: teilweise bestätigt – Jahresbericht 2016 (ThüringenForst, 2017) https://nhz24.de/wp-content/uploads/2017/10/Auerhuhnbericht-2016_web.pdf.
@@ -1927,6 +2283,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Zugang ungeklärt (graue Literatur, online nicht gefunden). Wofür: Primärangabe zur Wirkung von Holzlatten-Markierung (sekundär: über 24 Monate keine Kollisionen an markierten Abschnitten); Wirkungsgrad hölzerner Markierung.
   Nachweis: teilweise bestätigt – Literaturliste in Nopp-Mayr et al. 2016, BOKU-Berichte zur Wildtierforschung 21 https://boku.ac.at/fileadmin/data/H03000/H83000/H83200/Publikationen/BOKU_BerichteWildtierforschung21_2016.pdf; zitiert auch in Trout & Pepper 2006 (Forest Fencing, S. 17).
   Suche: `Trout Quine Dugan Summers 2001 "Alternative deer fences in core Capercaillie and Black Grouse habitats"` · Kennung: `trout-2001-alternative-wildzaeune-auerhuhn`
+- **Utzinger, J.; Roth, C.; Peter, A. (1998):** Effects of environmental parameters on the distribution of bullhead Cottus gobio with particular consideration of the effects of obstructions. *Journal of Applied Ecology* 35(6): 882–892.
+  DOI [10.1111/j.1365-2664.1998.tb00006.x](<https://doi.org/10.1111/j.1365-2664.1998.tb00006.x>)
+  Hindernis: Bezahlschranke (Verlagsseite Wiley, kein freier Volltext gefunden). Wofür: Passierbare Absturzhöhen und Ausbreitung der Groppe oberhalb von Hindernissen (Zeigerbedingung Groppe).
+  Nachweis: verifiziert – https://api.crossref.org/works/10.1111/j.1365-2664.1998.tb00006.x.
+  Suche: `"Effects of environmental parameters on the distribution of bullhead" Utzinger 1998` · Kennung: `utzinger-1998-groppe-wanderhindernisse`
 - **Vera, Frans W. M. (2000):** Grazing Ecology and Forest History. CABI Publishing.
   DOI [10.1079/9780851994420.0000](<https://doi.org/10.1079/9780851994420.0000>) · ISBN 978-0-85199-442-0 · Fundort <https://doi.org/10.1079/9780851994420.0000>
   Hindernis: nur gedruckt (Buch bzw. CABI-E-Book nur über Lizenz). Wofür: Primärquelle der Großherbivoren-Hypothese.
@@ -1939,6 +2300,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Crossref https://api.crossref.org/works/10.1017/cbo9780511617461.009.
   Anmerkung: Herausgeber des Sammelbands (Danell, Bergström, Duncan, Pastor) in Crossref nicht angegeben, nicht geprüft.
   Suche: `"Large herbivores: missing partners of western European light-demanding tree and shrub species" Vera Bakker Olff` · Kennung: `vera-2006-large-herbivores-missing-partners`
+- **Warren, R. D.; Waters, D. A.; Altringham, J. D.; Bullock, D. J. (2000):** The distribution of Daubenton's bats (Myotis daubentonii) and pipistrelle bats (Pipistrellus pipistrellus) (Vespertilionidae) in relation to small-scale variation in riverine habitat. *Biological Conservation* 92: 85–91.
+  DOI [10.1016/s0006-3207(99)00062-2](<https://doi.org/10.1016/s0006-3207(99)00062-2>)
+  Hindernis: Bezahlschranke (Verlagsseite Elsevier). Wofür: Primärbeleg für die Bindung der Wasserfledermaus an glatte, gehölzgesäumte Wasserflächen (bisher nur sekundär zitiert).
+  Nachweis: verifiziert – https://api.crossref.org/works/10.1016/s0006-3207(99)00062-2.
+  Suche: `"distribution of Daubenton's bats" Warren 2000 riverine habitat` · Kennung: `warren-2000-wasserfledermaus-ufergehoelz`
 - **Weigel, Andreas; Apfel, Wolfgang (2011):** Käfer im Nationalpark Hainich: eine Käferfauna unter besonderer Berücksichtigung der Holzkäfer (Insecta: Coleoptera); Thüringen (Unstrut-Hainich-Kreis, Wartburgkreis). Nationalpark-Verwaltung Hainich. Bad Langensalza: Nationalpark-Verwaltung Hainich. (Erforschen, Bd. 2).
   ISBN 978-3-9817221-1-6 · DNB <https://d-nb.info/1036608050>
   Hindernis: nur gedruckt (212 S., Bezug über die Nationalparkverwaltung). Wofür: vollständige Holzkäferliste des Nationalparks Hainich mit Rote-Liste-Status.
@@ -2480,6 +2846,12 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – https://api.openalex.org/works/W4405542976.
   Anmerkung: Inhalt nicht geprüft; Relevanz nach Titel.
   Suche: `Augustsson 2024 "Boar feeding grounds" SLU` · Kennung: `augustsson-2024-futterplaetze-wildschwein`
+- **Conraths, Franz J.; Deplazes, Peter (2015):** Echinococcus multilocularis: Epidemiology, surveillance and state-of-the-art diagnostics from a veterinary public health perspective. *Veterinary Parasitology* 213(3–4): 149–161.
+  DOI [10.1016/j.vetpar.2015.07.027](<https://doi.org/10.1016/j.vetpar.2015.07.027>) · ISSN 0304-4017
+  Hindernis: frei, von Hand abrufbar (Laut Crossref unter CC BY-NC-ND frei; die Verlagsseite verweigerte den automatischen Abruf (HTTP 403), in Europe PMC kein Volltext). Wofür: Übersicht über Befallsraten des Fuchsbandwurms in Deutschland und Mitteleuropa, Zusammenhang mit Fuchsdichte und Bekämpfung (Köder statt Jagd) – ergänzt die Thüringer Reihe von Staubach et al. 2011.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.vetpar.2015.07.027; Europe PMC Suche DOI.
+  Anmerkung: Lizenz CC BY-NC-ND: nur Einzelwerte mit Fundstelle übernehmen.
+  Suche: `"Echinococcus multilocularis: Epidemiology, surveillance and state-of-the-art diagnostics" Conraths Deplazes 2015` · Kennung: `conraths-deplazes-2015-fuchsbandwurm-uebersicht`
 - **Ellenberg, Hermann (1975):** Die Körpergrösse des Rehes als Bioindikator. In: *Verhandlungen der Gesellschaft für Ökologie Erlangen 1974*. Springer Netherlands, S. 141–154.
   DOI [10.1007/978-94-017-4521-5_12](<https://doi.org/10.1007/978-94-017-4521-5_12>) · freie Fassung <https://www.zobodat.at/pdf/Verh-Ges-Oekologie_4_1975_0141-0154.pdf>
   Hindernis: frei, von Hand abrufbar (zobodat.at mit Bot-Prüfung; Verlagsfassung kostenpflichtig). Wofür: Frühe deutsche Begründung des Körpergewichts als Dichteweiser beim Reh (Vorläufer der ICE).
@@ -2636,6 +3008,16 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: teilweise bestätigt – DataCite (Begleitdatensatz) https://doi.org/10.5061/dryad.3xsj3txrc; Seite der EU-Kommission https://environment.ec.europa.eu/topics/nature-and-biodiversity/habitats-directive/large-carnivores/large-carnivore-populations-across-europe_en.
   Anmerkung: Bericht an die EU-Kommission (Vertrag 09.0201/2023/907799/SER/ENV.D.3, Aufgabe B.4), Fassung Juni 2024, später Version 1.1. Autorenliste hier nur die ersten sechs nach dem Dryad-Datensatz; vollständige Liste im Bericht. Zuordnung zu „Kaczensky u. a. (2024)“ aus dem Zweck (Habitat/Verbreitung) erschlossen.
   Suche: `"Large carnivore distribution maps and population updates 2017 – 2022/23" Kaczensky 2024` · Kennung: `kaczensky-2024-grossraubtiere-europa`
+- **Karp, Denise; Gehr, Benedikt (2020):** Bad hare day: very low survival rate in brown hare leverets. *Wildlife Biology* 2020.
+  DOI [10.2981/wlb.00645](<https://doi.org/10.2981/wlb.00645>)
+  Hindernis: frei, von Hand abrufbar (Verlagsseite (Wildlife Biology) mit Bot-Schutz (Incapsula), automatisch nicht abrufbar; Zeitschrift ist Open Access). Wofür: Telemetrie-Überleben von Junghasen in der Schweiz (18 % nach einem Monat laut Sekundärzitat) als zweiter Wert neben Voigt & Siebert 2020 für die Junghasen-Sterblichkeit.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2981/wlb.00645.
+  Suche: `"Bad hare day" Karp Gehr Wildlife Biology 2020 wlb.00645` · Kennung: `karp-2020-junghasen-schweiz`
+- **Kauhala, Kaarina; Helle, Eero (1995):** Population ecology of the raccoon dog in Finland – a synthesis. *Wildlife Biology* 1(1): 3–9.
+  DOI [10.2981/wlb.1995.004](<https://doi.org/10.2981/wlb.1995.004>) · ISSN 1903-220X · Fundort <https://doi.org/10.2981/wlb.1995.004>
+  Hindernis: frei, von Hand abrufbar (Verlagsplattform BioOne hinter Bot-Schutz (Incapsula)). Wofür: Wurfgröße, Sterblichkeit und Dichte des Marderhunds als Kennzahlen für eine Bestandsgleichung.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2981/wlb.1995.004.
+  Suche: `"Population ecology of the raccoon dog in Finland" Kauhala Helle 1995` · Kennung: `kauhala-1995-marderhund-populationsoekologie`
 - **Kramer-Schadt, Stephanie; Wenzler, Moritz; Gras, Pierre; Knauer, Felix (2020):** Habitatmodellierung und Abschätzung der potenziellen Anzahl von Wolfsterritorien in Deutschland. Bundesamt für Naturschutz (BfN). Bonn: Bundesamt für Naturschutz. (BfN-Skripten 556).
   ISBN 978-3-89624-294-5 · URN urn:nbn:de:101:1-2020080512442018671803 · DNB <https://d-nb.info/1215226128> · Fundort <https://d-nb.info/1215226128> · freie Fassung <https://www.bfn.de/fileadmin/BfN/service/Dokumente/skripten/Skript556.pdf>
   Hindernis: frei, von Hand abrufbar (frei als PDF beim BfN und in der DNB). Wofür: Habitatmodell und mögliche Zahl der Wolfsterritorien in Deutschland (auch Thüringen).
@@ -2664,12 +3046,6 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.foreco.2022.120057.
   Anmerkung: Im Faktencheck als Lücke benannt („Wisent-Schäle in Polen, Bieszczady“), Werk erst bei der Nachprüfung gefunden.
   Suche: `"Debarking intensity of European bison in the Bieszczady Mountains in relation to forest habitat features" Nieszała 2022 doi:10.1016/j.foreco.2022.120057` · Kennung: `nieszala-2022-wisent-schaele-bieszczady`
-- **Peter, Norbert; Schantz, Anna V.; Dörge, Dorian D.; Steinhoff, Anne; Cunze, Sarah; Skaljic, Ajdin; Klimpel, Sven (2024):** Evidence of predation pressure on sensitive species by raccoons based on parasitological studies. *International Journal for Parasitology: Parasites and Wildlife* 24: 100935.
-  DOI [10.1016/j.ijppaw.2024.100935](<https://doi.org/10.1016/j.ijppaw.2024.100935>) · Fundort <https://doi.org/10.1016/j.ijppaw.2024.100935> · freie Fassung <https://europepmc.org/article/PMC/PMC11024658>
-  Hindernis: frei, von Hand abrufbar (Open Access (CC BY-NC-ND), automatischer Abruf scheiterte (Bot-Schutz/Serverfehler)). Wofür: Waschbär als Prädator von Amphibien und Reptilien.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.ijppaw.2024.100935.
-  Anmerkung: Steckbrief peter-2024-waschbaer-praedation-parasiten beruht nur auf der Zusammenfassung.
-  Suche: `"Evidence of predation pressure on sensitive species by raccoons based on parasitological studies" Peter 2024` · Kennung: `peter-2024-waschbaer-praedation-parasiten`
 - **Schantz, Anna V.; Dörge, Dorian D.; Peter, Norbert; Klimpel, Sven (2023):** The hidden threat: Exploring the parasite burden and feeding habits of invasive raccoon dogs (Nyctereutes procyonoides) in central Europe. *International Journal for Parasitology: Parasites and Wildlife* 22: 155–166.
   DOI [10.1016/j.ijppaw.2023.10.004](<https://doi.org/10.1016/j.ijppaw.2023.10.004>) · Fundort <https://doi.org/10.1016/j.ijppaw.2023.10.004> · freie Fassung <https://europepmc.org/article/PMC/PMC10585636>
   Hindernis: frei, von Hand abrufbar (Open Access (CC BY-NC-ND), automatischer Abruf scheiterte). Wofür: Nahrung und Parasiten des Marderhunds in Deutschland.
@@ -2765,6 +3141,11 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Hindernis: frei, von Hand abrufbar (Beim Verlag als frei lesbar geführt, Verlagsseite mit Browserprüfung (HTTP 403); nicht umgangen). Wofür: Zeitreihe der Gehölz- und Grasausbreitung unter Ganzjahresweide mit Rindern in einer Heidelandschaft (Besatz, Jahre, Flächenanteile).
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1046/j.1365-2664.2000.00507.x.
   Suche: `"Effects of grazing by free-ranging cattle on vegetation dynamics in a continental north-west European heathland" Bokdam Gleichman 2000` · Kennung: `bokdam-gleichman-2000-rinder-heide-vegetationsdynamik`
+- **Bubb, D. H.; Thom, T. J.; Lucas, M. C. (2005):** The within-catchment invasion of the non-indigenous signal crayfish Pacifastacus leniusculus (Dana), in upland rivers. *Bulletin Français de la Pêche et de la Pisciculture*, Heft 376-377: 665–673.
+  DOI [10.1051/kmae:2005023](<https://doi.org/10.1051/kmae:2005023>)
+  Hindernis: frei, von Hand abrufbar (Zeitschrift ist frei zugänglich (heute Knowledge and Management of Aquatic Ecosystems), automatischer PDF-Abruf abgewiesen). Wofür: Ausbreitungsfront des Signalkrebses im Einzugsgebiet über Jahre.
+  Nachweis: verifiziert – https://api.crossref.org/works/10.1051/kmae:2005023.
+  Suche: `"within-catchment invasion of the non-indigenous signal crayfish"` · Kennung: `bubb-2005-signalkrebs-einzugsgebiet`
 - **Bundesamt für Naturschutz (BfN) (2024):** FFH-Handbuch, Teilband 2: Wälder (Lebensraumtypen 9000).
   freie Fassung <https://www.bfn.de/sites/default/files/2024-05/FFH-Handbuch%20Teilband%202_9000_klein.pdf>
   Hindernis: frei, von Hand abrufbar (frei auf bfn.de). Wofür: Beschreibung und Bewertung der Wald-Lebensraumtypen in Deutschland.
@@ -2788,10 +3169,20 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: teilweise bestätigt – Inhaltsverzeichnis EFI Proceedings 51 https://efi.int/sites/default/files/files/publication-bank/2018/proc51_net.pdf.
   Anmerkung: Inhaltsverzeichnis nennt nur „Christensen et al.“, Beginn S. 229; Mitautoren (üblich zitiert: Heilmann-Clausen, J.; Walleyn, R.; Adamčík, S.) und Endseite nicht bestätigt.
   Suche: `"Wood-inhabiting Fungi as Indicators of Nature Value in European Beech Forests" Christensen EFI Proceedings 51` · Kennung: `christensen-2004-indikatorpilze-buche`
+- **Denisow, Bożena; Wrzesień, Małgorzata; Cwener, Anna (2008):** The estimation of Adonis vernalis populations in chosen patches of Lublin Upland. *Acta Agrobotanica* 61(1): 3–11.
+  DOI [10.5586/aa.2008.001](<https://doi.org/10.5586/aa.2008.001>)
+  Hindernis: frei, von Hand abrufbar. Wofür: Einzige gefundene Studie zu Bestandsentwicklung des Frühlings-Adonisröschens unter Brand, Brache und Verbuschung; Zeitspannen für den Steppenrasen der Simulation.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.5586/aa.2008.001.
+  Suche: `Denisow Wrzesień Cwener Adonis vernalis Lublin Upland Acta Agrobotanica 61 (1)` · Kennung: `denisow-2008-adonis-vernalis-lublin`
 - **Dierschke, Hartmut (2006):** Sekundär-progressive Sukzession eines aufgelassenen Kalkmagerrasens – Dauerflächenuntersuchungen 1987–2002. *Hercynia N. F.* 39: 223–245.
   Hindernis: frei, von Hand abrufbar (Laut Suchtreffer frei (CC BY-ND 4.0) auf opendata.uni-halle.de; der Server verlangt eine Bot-Prüfung, nicht umgangen.). Wofür: Verbuschungszeiten aufgelassener Kalkmagerrasen bei Göttingen als Beleg für die Sukzessionsgeschwindigkeit von Hutungen.
   Nachweis: teilweise bestätigt – Repository-Eintrag https://opendata.uni-halle.de/handle/1981185920/95300 (nicht geöffnet).
   Suche: `Dierschke 2006 Sekundär-progressive Sukzession aufgelassener Kalkmagerrasen Hercynia 39` · Kennung: `dierschke-2006-sukzession-kalkmagerrasen`
+- **Kowarsch, Norbert R.; Ziegenhagen, Birgit; Liepelt, Sascha; Mengel, Christina; Titze, Andreas; Wrede, Katharina; Fichna, Nicole; Schubert, Werner (2022):** Ex-situ-/In-situ-Erhaltungsmaßnahmen für gefährdete Bestände der Trollblume an ihrem nordwestlichen Verbreitungsrand. *Naturschutz und Landschaftsplanung* 54(5): 20–29.
+  DOI [10.1399/nul.2022.05.02](<https://doi.org/10.1399/nul.2022.05.02>)
+  Hindernis: frei, von Hand abrufbar. Wofür: Erfahrungen mit Wiederansiedlung und Pflege der Trollblume in Hessen; Zeit bis zur Etablierung neuer Bestände.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1399/nul.2022.05.02.
+  Suche: `Kowarsch 2022 Trollblume Naturschutz und Landschaftsplanung 54 (5)` · Kennung: `kowarsch-2022-trollblume-erhaltung`
 - **Lötters, S.; Wagner, N.; Albaladejo, G.; Böning, P.; Dalbeck, L.; Düssel, H.; Feldmeier, S.; Guschal, M.; Kirst, K.; Ohlhoff, D.; Preissler, K.; Reinhardt, T.; Schlüpmann, M.; Schulte, U.; Schulz, V.; Steinfartz, S.; Twietmeyer, S.; Veith, M.; Vences, M.; Wegge, J. (2020):** The amphibian pathogen Batrachochytrium salamandrivorans in the hotspot of its European invasive range: past – present – future. *Salamandra* 56(3): 173–188.
   freie Fassung <https://www.salamandra-journal.com/index.php/contents/2020-vol-56/1979-loetters-s-n-wagner-g-albaladejo-p-boening-l-dalbeck-h-duessel-s-feldmeier-m-guschal-k-kirst-d-ohl-hoff-k-preissler-t-reinhardt-m-schluepmann-u-schulte-v-schulz-s-steinfartz-s-twietmeyer-m-veith-m-vences-j-wegge>
   Hindernis: frei, von Hand abrufbar (Open-Access-Zeitschrift der DGHT; Artikelseite leitete beim Abruf auf die Startseite um). Wofür: Übersicht zu Bsal in Deutschland (Ausbreitung, Wirte, Folgen für den Feuersalamander).

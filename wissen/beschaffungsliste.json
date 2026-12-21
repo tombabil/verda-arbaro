@@ -12448,7 +12448,14 @@
     "jahr": 2003,
     "titel": "Verbreitung, Lebensraum und Bestandssituation der Wechselkröte, Bufo v. viridis Laurenti, 1768, in Thüringen",
     "typ": "buchkapitel",
-    "in": "Podloucky, R. & Manzke, U. (Hrsg.): Verbreitung, Ökologie und Schutz der Wechselkröte (Bufo viridis). Mertensiella 14. Rheinbach: DGHT",
+    "in": {
+      "herausgeber": [
+        "Podloucky, R.",
+        "Manzke, U."
+      ],
+      "titel": "Verbreitung, Ökologie und Schutz der Wechselkröte (Bufo viridis)",
+      "ort": "Rheinbach"
+    },
     "reihe": "Mertensiella 14",
     "seiten": "53–71",
     "isbn": "3-9806577-5-2",
@@ -12471,7 +12478,14 @@
     "jahr": 2004,
     "titel": "Verbreitung, Lebensraum und Bestandssituation der Kreuzotter Vipera berus berus (Linnaeus, 1758) im Freistaat Thüringen",
     "typ": "buchkapitel",
-    "in": "Joger, U. & Wollesen, R. (Hrsg.): Verbreitung, Ökologie und Schutz der Kreuzotter (Vipera berus). Mertensiella 15. Rheinbach: DGHT",
+    "in": {
+      "herausgeber": [
+        "Joger, U.",
+        "Wollesen, R."
+      ],
+      "titel": "Verbreitung, Ökologie und Schutz der Kreuzotter (Vipera berus)",
+      "ort": "Rheinbach"
+    },
     "reihe": "Mertensiella 15",
     "seiten": "52–90",
     "isbn": "3-9806577-6-0",
@@ -12519,7 +12533,14 @@
     "jahr": 2007,
     "titel": "Entwicklung lichter Waldlebensräume am Beispiel der Leitart Kreuzotter (Vipera berus L.)",
     "typ": "buchkapitel",
-    "in": "Haupt, R. & Nöllert, A. (Red.): Kleine Schritte – große Wirkung: Artenschutz in der alltäglichen Waldbewirtschaftung. Naturschutzreport 24. Jena: TLUG",
+    "in": {
+      "herausgeber": [
+        "Haupt, R.",
+        "Nöllert, A."
+      ],
+      "titel": "Kleine Schritte – große Wirkung: Artenschutz in der alltäglichen Waldbewirtschaftung",
+      "ort": "Jena"
+    },
     "reihe": "Naturschutzreport 24",
     "seiten": "66–87",
     "dnb_idn": "985954345",
@@ -13363,15 +13384,15 @@
         "Arbeitskreis Heimische Orchideen Thüringen"
       ],
       "titel": "Heimische Orchideen. Artenmonitoring und Langzeitbeobachtung, Populationsdynamik und Artenschutz – Grundlagen für gezielte Biotoppflege",
-      "ort": "Uhlstädt",
-      "seiten": "49–54"
+      "ort": "Uhlstädt"
     },
     "sprache": "de",
     "hindernis": "nur-gedruckt",
     "wofuer": "Thüringer Bestandsentwicklung einer Orchidee der Kalkrasen; ergänzt Pflegewirkung und Zeitspannen.",
     "suchhilfe": "Biedermann Rether 2000 Orchis tridentata Heimische Orchideen Artenmonitoring Arbeitskreis Heimische Orchideen Thüringen Uhlstädt",
     "nachweis": "teilweise",
-    "nachweis_quelle": "Literaturverzeichnis in Heinrich, Marstaller & Voigt 2016, Veröffentlichungen des Naturkundemuseums Erfurt 35"
+    "nachweis_quelle": "Literaturverzeichnis in Heinrich, Marstaller & Voigt 2016, Veröffentlichungen des Naturkundemuseums Erfurt 35",
+    "seiten": "49–54"
   },
   {
     "id": "tapper-1996-rebhuhn-praedationsversuch",
