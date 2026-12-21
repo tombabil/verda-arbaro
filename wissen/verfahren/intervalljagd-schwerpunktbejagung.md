@@ -51,6 +51,8 @@ Ausnahmen: Raubwild in Vogelschutzgebieten und die verstärkte Winterbejagung vo
 
 Intervalle konzentrieren Jägerstunden und erleichtern die Planung; Ruhezeiten im Juni/Juli und im Spätwinter schonen führende Muttertiere und sparen Energie des Wildes im Winter. Für die Verjüngung zählt vor allem die Höhe des Abschusses von weiblichem Wild und Jungwild.
 
+**Ruhezonen als Flächeneinrichtung (Ergänzung 21.12.2026).** Rechtsgrundlagen für Wildruhegebiete im Ländervergleich (Baden-Württemberg, Bayern, Brandenburg; Thüringen nur § 21 Abs. 4 ThJG): siehe `../wild-jagd/aesungsflaechen-salzlecken-suhlen.md`.
+
 ## Bedeutung für die Simulation
 
 - Kalender: Jagdfenster nach der Tabelle oben als Regelsatz „Landeswald 2013“.

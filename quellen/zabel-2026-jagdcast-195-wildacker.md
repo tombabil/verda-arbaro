@@ -40,3 +40,5 @@ Interessenlage: Jagdverbandsarbeit (Niederwild, eigene Saatmischung des Ausschus
 ## Grenzen
 
 Praxis- und Meinungsquelle, kein Beleg. Maschinelle Verschriftung enthält Erkennungsfehler, besonders bei Namen, Fachwörtern und Zahlen; Zahlen aus dieser Folge werden nicht als Kennzahl übernommen.
+
+Ergänzung 21.12.2026 (Themenblock Jagdeinrichtungen): Zum Abgleich mit Fachquellen. Die Empfehlung, Äsungsflächen wenig zu bejagen (32:27–32:58), deckt sich mit den Richtwerten der rheinland-pfälzischen Versuchsanstalt (`hettich-hohmann-2014-gruenaesungsflaechen-rotwild`, S. 6–7) und der nordrhein-westfälischen Forschungsstelle (`petrak-2019-verhuetung-wildschaeden`, S. 27); auch dort ohne gemessene Schadwirkung. Die genannte Idealgröße von 2.000–3.000 m² (6:21–8:37) liegt im Bereich der Fachempfehlungen für Grünäsungsflächen im Wald (0,1–0,5 ha). Wildäcker auf Waldboden sind dagegen nach `petrak-2019-verhuetung-wildschaeden` (S. 32) in mehreren Ländern unzulässig, und in Hessen schließt § 2 Abs. 3 HJagdG Mais, Kartoffeln, Rüben und Getreide in Reinsaat auf Äsungsflächen im Wald aus (`hjagdg-2026`); die Folge bezieht sich überwiegend auf Feldreviere in Norddeutschland.

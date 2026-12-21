@@ -29,3 +29,5 @@ Zahl der meldepflichtigen und tödlichen Unfälle in der Forstwirtschaft bundesw
 ## Grenzen
 
 Keine Aufschlüsselung nach Betriebsgröße, Bundesland oder danach, ob Waldbesitzer selbst oder Beschäftigte verunglückten. Unfälle nicht versicherter Selbstwerber fehlen.
+
+Ergänzung 21.12.2026 (Themenblock Jagdeinrichtungen): Die Kopie der Pressemitteilung nennt auf S. 2 für die Jagd 449 meldepflichtige Unfälle 2024 gegenüber 410 im Jahr 2023 und einen Anstieg der tödlichen Unfälle von 3 auf 4. Häufig seien Unfälle auf unbefestigten Wegen sowie bei Nutzung und Unterhaltung von Hochsitzen; gegenüber dem Vorjahr: unbefestigte Wege +24 %, Hochsitzunfälle +28 %, Unfälle mit Waffen −14 %. Absolute Zahlen für Hochsitzunfälle und die Ursachen der tödlichen Unfälle nennt die Mitteilung nicht. Die Vorjahreswerte stimmen mit den Grafiken der SVLFG überein [svlfg-2026-sichere-jagd].

@@ -56,6 +56,8 @@ Eigene Rechnung: 5–10 Baggerstunden zu 90–120 € ergeben 450–1.200 € f�
 - Kleine Tümpel sind billig, aber die Hälfte hält kein Wasser. Vorher mit einer Probegrube prüfen, ob der Boden staut.
 - Wasserbehörde fragen, wenn Grundwasser angeschnitten wird oder ein Zulauf besteht.
 
+**Suhlen (Ergänzung 21.12.2026).** Suhlen von Rot- und Schwarzwild und Malbäume als jagdliche Einrichtung: siehe `../wild-jagd/aesungsflaechen-salzlecken-suhlen.md`.
+
 ## Bedeutung für die Simulation
 
 - **Belegt:** Kosten 240 € (effektiv 480 €), Erfolgsquote etwa 50 %; Fahrspuren knapp 60 %; Erstbesiedlung im ersten Jahr; Pflege alle 3–5 Jahre.

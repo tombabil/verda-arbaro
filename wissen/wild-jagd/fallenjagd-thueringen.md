@@ -57,6 +57,8 @@ Keine belegten Thüringer Zahlen zu Fallenfängen. Die Strecken von Waschbär, M
 - Fallen spielen im Wald vor allem beim Raubwild eine Rolle: Waschbär, Fuchs und Marderhund, etwa zum Schutz von Bodenbrütern oder Höhlenbrütern. Im Jagdbezirk fängt nur, wer das Jagdausübungsrecht hat oder vom Jagdausübungsberechtigten dazu berechtigt ist [bjagdg-2026, § 19; thjg-2025, § 17]. Erlaubt sind nur Fallen, die nicht zum Totschlagen bestimmt sind [thjg-2025, § 29 Abs. 3 Nr. 6].
 - Für Wildschweine kommt nur der genehmigungspflichtige Saufang in Betracht (`../verfahren/saufang.md`).
 
+**Luderplatz (Ergänzung 21.12.2026).** Rechtslage und Praxis von Luderplätzen für Fuchs und Raubwild (Nebenprodukterecht, keine eigene Thüringer Regel gefunden): siehe `kirrung-fuetterung-luderplatz.md`.
+
 ## Bedeutung für die Simulation
 
 - **Raubwildfang** als Maßnahme mit Personalaufwand (tägliche Kontrolle als Spielannahme, da Landesrecht keine Frist setzt) und Fallenkosten; nur auf Haarraubwild und Kaninchen.

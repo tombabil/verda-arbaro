@@ -45,6 +45,8 @@ Ob Bewegungsjagden den Abschuss effizienter machen und weniger stören als häuf
 
 Bewegungsjagden brauchen Organisation, Hundeführer und Sicherheitsvorkehrungen, bringen aber an einem Tag viel Strecke. Ansitz erfordert viele Stunden über das Jahr. Welche Mischung für den eigenen Wald günstig ist, lässt sich mit den hier gelesenen Quellen nicht beziffern.
 
+**Reviereinrichtungen (Ergänzung 21.12.2026).** Ansitzeinrichtungen als Bauwerk: `reviereinrichtungen-ansitz.md`; Kirrung, Fütterung und Luderplatz: `kirrung-fuetterung-luderplatz.md`; Äsungsflächen, Salzlecken, Suhlen, Ruhezonen, Wildkammer: `aesungsflaechen-salzlecken-suhlen.md`.
+
 ## Bedeutung für die Simulation
 
 - Bewegungsjagd als Ereignis mit Strecke von etwa 15 Stück (Einzelbeispiel Staatswald, Schätzung) und Vorbereitungsaufwand.
