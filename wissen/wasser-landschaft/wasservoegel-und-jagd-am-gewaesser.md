@@ -4,7 +4,7 @@ thema: wasser-landschaft
 status: belegt
 stand: 2026-12-21
 geltung: Thüringen; Bundesrecht; EU-Recht (Blei in Feuchtgebieten)
-quellen: [bjagdg-2026, jagdzeitv-2018, thuerjzvo-2019, thjg-2025, eu-2021-57-reach-blei-feuchtgebiete, djv-2026-jahresstrecken-wasserwild, djv-2025-wild-bericht-2023, tlubn-2021-rote-listen-thueringen, bund-th-2026-stellungnahme-thuerjzvo, tlt-2025-drs-8-2183-kormoranbericht, gvbl-th-2026-nr3-thuerkormvo, ljv-th-2019-thjg-lesefassung, lfu-2007-lrt-stillgewaesser-bayern]
+quellen: [bjagdg-2026, jagdzeitv-2018, thuerjzvo-2019, thjg-2025, eu-2021-57-reach-blei-feuchtgebiete, djv-2026-jahresstrecken-wasserwild, djv-2025-wild-bericht-2023, tlubn-2021-rote-listen-thueringen, bund-th-2026-stellungnahme-thuerjzvo, tlt-2025-drs-8-2183-kormoranbericht, gvbl-th-2026-nr3-thuerkormvo, ljv-th-2019-thjg-lesefassung, lfu-2007-lrt-stillgewaesser-bayern, soederquist-2017-stockente-aussetzen-genetik]
 ---
 
 # Wasservögel und Jagd am Gewässer
@@ -69,7 +69,7 @@ Fundstelle: [djv-2026-jahresstrecken-wasserwild], Strecke einschließlich Fallwi
 
 ## Zustand
 
-Wasserwild-Hege (Bruthilfen, Fütterung, Aussetzen von Stockenten) in Thüringen wurde nicht belegt. Die sinkende Entenstrecke kann weniger Jagd oder weniger Enten bedeuten; die Stockente gilt als ungefährdet mit gleichbleibendem Bestand [tlubn-2021-rote-listen-thueringen, Gesamttabelle].
+Wasserwild-Hege (Bruthilfen, Fütterung, Aussetzen von Stockenten) in Thüringen wurde nicht belegt. In der EU werden jährlich über 3 Mio. gezüchtete Stockentenküken ausgesetzt; sie überleben schlechter als wilde, kreuzen sich aber in die Wildpopulation ein [soederquist-2017-stockente-aussetzen-genetik, Zusammenfassung, Einleitung]. Zum Aussetzen nach Jagd-, Tierschutz- und Naturschutzrecht siehe `../arten/rebhuhn-fasan-thueringen.md`. Die sinkende Entenstrecke kann weniger Jagd oder weniger Enten bedeuten; die Stockente gilt als ungefährdet mit gleichbleibendem Bestand [tlubn-2021-rote-listen-thueringen, Gesamttabelle].
 
 ## Wechselwirkung mit dem Wald
 

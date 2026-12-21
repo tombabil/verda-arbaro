@@ -2,9 +2,9 @@
 titel: Heimisches Raubwild in Thüringen – Fuchs, Dachs, Stein- und Baummarder, Iltis, Hermelin, Mauswiesel
 thema: arten
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringen (Recht, Strecken, Gefährdung); Deutschland (Bundesstrecken, Bundesrecht)
-quellen: [bjagdg-2026, jagdzeitv-2018, thuerjzvo-2019, djv-2026-jahresstrecken-raubwild-feldhase, ffh-richtlinie-2025, tlubn-2021-rote-listen-thueringen, lana-2018-mmb-waschbaer, fuerjes-miko-2025-waldameisen, bund-th-2026-stellungnahme-thuerjzvo]
+quellen: [bjagdg-2026, jagdzeitv-2018, thuerjzvo-2019, djv-2026-jahresstrecken-raubwild-feldhase, ffh-richtlinie-2025, tlubn-2021-rote-listen-thueringen, lana-2018-mmb-waschbaer, fuerjes-miko-2025-waldameisen, bund-th-2026-stellungnahme-thuerjzvo, tlt-2025-drs-8-550-feldhase-rebhuhn, djv-2017-wild-bericht-2015, djv-2018-wild-bericht-2016, djv-2021-wild-bericht-2019, djv-2025-wild-bericht-2023, lieury-2015-kompensation-fuchsbejagung, kaemmerle-2019-fuchsbejagung-kunstnester, pepin-2025-fuchsmanagement-jura, kowalczyk-2000-dachsdichte-bialowieza, byrne-2024-dachs-irland, rlz-2026-artensteckbriefe-kleine-marder, lehmann-2009-raubwildfang-roehrenfalle, fellwechsel-2021-annahmestopp, nordkurier-2019-fellwechsel-vorpommern, topagrar-2021-fellwechsel-saison, zvl-jena-2022-trichinenprobenahme]
 ---
 
 # Heimisches Raubwild in Thüringen
@@ -13,7 +13,7 @@ Waschbär siehe `waschbaer-thueringen.md`, Marderhund, Mink und weitere Neozoen 
 
 ## Kurzfassung
 
-Fuchs, Dachs, Stein- und Baummarder, Iltis, Hermelin und Mauswiesel sind Haarwild nach Bundesrecht [bjagdg-2026, § 2 Abs. 1 Nr. 1]. Thüringen weicht bei den Jagdzeiten deutlich vom Bund ab. Baummarder und Mauswiesel haben keine Jagdzeit, Iltis und Hermelin eine kürzere (1.9.–28.2.), der Dachs eine längere (1.8.–15.1.) [thuerjzvo-2019, § 2]. Den Fuchs darf man nach Bundesrecht ganzjährig jagen, unter Beachtung des Elterntierschutzes [jagdzeitv-2018, § 1 Abs. 2]. Die Thüringer Fuchsstrecke schwankt ohne Trend zwischen etwa 15.000 und 20.000 Tieren je Jahr, die Dachsstrecke zwischen 2.300 und 3.000 [djv-2026-jahresstrecken-raubwild-feldhase]. Für Marder, Iltis, Hermelin und Mauswiesel liegen keine frei lesbaren Thüringer Strecken vor; der Jagdbericht des Ministeriums ist durch Bot-Schutz gesperrt. Der Baummarder gilt in Thüringen als stark gefährdet; die kleinen Marder wurden 2021 schlechter eingestuft als zuvor [tlubn-2021-rote-listen-thueringen, S. 47]. Belastbare Dichte-, Streifgebiets- und Fortpflanzungszahlen für diese Arten wurden in diesem Durchgang nicht aus Primärquellen gelesen (offen).
+Fuchs, Dachs, Stein- und Baummarder, Iltis, Hermelin und Mauswiesel sind Haarwild nach Bundesrecht [bjagdg-2026, § 2 Abs. 1 Nr. 1]. Thüringen weicht bei den Jagdzeiten deutlich vom Bund ab. Baummarder und Mauswiesel haben keine Jagdzeit, Iltis und Hermelin eine kürzere (1.9.–28.2.), der Dachs eine längere (1.8.–15.1.) [thuerjzvo-2019, § 2]. Den Fuchs darf man nach Bundesrecht ganzjährig jagen, unter Beachtung des Elterntierschutzes [jagdzeitv-2018, § 1 Abs. 2]. Die Thüringer Fuchsstrecke schwankt ohne Trend zwischen etwa 15.000 und 20.000 Tieren je Jahr, die Dachsstrecke zwischen 2.300 und 3.000 [djv-2026-jahresstrecken-raubwild-feldhase]. Die Steinmarderstrecke lag 2019/20–2023/24 zwischen 901 und 1.878 Tieren [tlt-2025-drs-8-550-feldhase-rebhuhn, S. 3]; für Baummarder (ohne Jagdzeit), Iltis, Hermelin und Mauswiesel liegen keine frei lesbaren Thüringer Strecken vor. Der Baummarder gilt in Thüringen als stark gefährdet; die kleinen Marder wurden 2021 schlechter eingestuft als zuvor [tlubn-2021-rote-listen-thueringen, S. 47]. Nach der Geheckkartierung der Revierinhaber lebten 2019 in Thüringen im Mittel 0,71 Fuchs- und 0,42 Dachsgehecke je 100 ha Jagdbezirksfläche [djv-2021-wild-bericht-2019, S. 32, 35]. Ein französischer Großversuch zeigt, dass Fuchsbejagung durch Zuwanderung und Fortpflanzung weitgehend ausgeglichen wird: Um die Dichte zu halten, mussten rund 45 % des Frühjahrsbestands im Jahr entnommen werden [lieury-2015-kompensation-fuchsbejagung, S. 425, 430]. Bälge sind seit 2021 praktisch unverkäuflich [fellwechsel-2021-annahmestopp]. (Bis 21.12.2026 stand hier, Dichte- und Fortpflanzungszahlen seien offen.)
 
 ## Grundlagen
 
@@ -37,6 +37,32 @@ Fuchs, Dachs, Stein- und Baummarder, Iltis, Hermelin und Mauswiesel sind Haarwil
 
 - Baummarder: Kategorie 2 (stark gefährdet), selten, langfristig starker Rückgang, kurzfristig abnehmend. Dachs: ungefährdet, häufig, kurzfristig zunehmend. Beides nach der Gesamttabelle, wiedergegeben in `rote-liste-thueringen-waldarten.md`.
 - Die kleinen Marder (Iltis, Hermelin, Mauswiesel) wurden gegenüber der 3. Fassung schlechter eingestuft [tlubn-2021-rote-listen-thueringen, S. 47]. Ihre genauen Kategorien waren in den gelesenen Teilen nicht zu ermitteln, das Landesamt ist durch Bot-Schutz gesperrt (offen).
+
+### Biologie und Dichte
+
+**Fuchs.**
+- Geheckdichte (Revierangaben, WILD): Thüringen 0,77 (2013, 1.673 Reviere) und 0,71 Gehecke je 100 ha Jagdbezirksfläche (2019, 2.720 Reviere); Bund 0,89, Länder 0,47–1,42. Der Fuchs kam 2019 in 87 % der Thüringer Reviere vor, dem niedrigsten Länderwert [djv-2021-wild-bericht-2019, S. 30, 32].
+- Umrechnung nach dem WILD-Verfahren: etwa 2,5 Altfüchse je Geheck (1,5 Fähen je Rüde, nur sekundär), Welpen 4–5 je Geheck (nur sekundär), im Biologiekasten 3–7 [djv-2017-wild-bericht-2015, S. 22; djv-2021-wild-bericht-2019, S. 30]. Streifgebiet 100–500 ha [djv-2021-wild-bericht-2019, S. 30]; im Südschwarzwald rund 197 ha, Dichte dort unter 5 Füchse je km² [kaemmerle-2019-fuchsbejagung-kunstnester, S. 3, 5].
+- Eigene Rechnung (Schätzung): 0,71 × 2,5 ≈ 1,8 Altfüchse je 100 ha im Frühjahr (Mindestwert, da Gehecke übersehen werden) und 2,8–3,6 Welpen je 100 ha; im Spätsommer also rund 4,6–5,4 Füchse je 100 ha.
+- Nordfrankreich (Agrarland, 2002–2012): Februardichte 0,3–2,5 Füchse je km² (Mittel 1,02); Tragfähigkeit im Mittel 1,5 (je Gebiet 0,9–8,3) Füchse je km²; höchste jährliche Wachstumsrate einschließlich Zuwanderung 1,56 [lieury-2015-kompensation-fuchsbejagung, S. 428–429, Tab. 1].
+
+**Dachs.**
+- Geheckdichte Thüringen 0,42 je 100 ha Jagdbezirksfläche, 2013 und 2019 unverändert; Bund 0,46 → 0,54. Dachse kamen 2019 in 81 % der Thüringer Reviere vor (2013: 93 %); der Bericht verweist auf Staupemeldungen, ohne Beleg der Ursache [djv-2021-wild-bericht-2019, S. 33, 35].
+- Würfe 2–5 Junge von Februar bis April, Lebenserwartung bis 15 Jahre, Streifgebiet 20–100 ha; je Geheck mindestens 2 Altdachse [djv-2021-wild-bericht-2019, S. 33]. Eigene Rechnung: mindestens 0,84 Altdachse je 100 ha in Thüringen (Schätzung).
+- Dichte im kontinentalen Eurasien (35 Gebiete) im Mittel 6,3 Dachse je 10 km² (1,6–15,2), im unbejagten Białowieża-Urwald 1,57 je 10 km²; die Baudichte sinkt mit dem Waldanteil [kowalczyk-2000-dachsdichte-bialowieza, S. 395]. In Irland 1,1 bis über 5 Dachse je km² [byrne-2024-dachs-irland, Abschn. 2].
+
+**Marder und Wiesel.**
+- Würfe: Stein- und Baummarder 2–4 Junge (Tragzeit rund 9 Monate mit Keimruhe), Iltis 4–8 Junge (Tragzeit rund 42 Tage) [djv-2018-wild-bericht-2016, S. 28, 30, 32]. Steinmarderstrecke in Niederwildregionen 0,4–1,1 je 100 ha [ebd., S. 29]. Nach 1990 brach die ostdeutsche Marderstrecke durch den Wegfall der Raubwildprämie und das Tellereisenverbot ein [ebd., S. 28].
+- Rote Liste Deutschland 2020: Iltis gefährdet (3), Hermelin und Mauswiesel „Daten unzureichend“ [rlz-2026-artensteckbriefe-kleine-marder].
+- Dichten von Mardern, Iltis und Hermelin in mitteleuropäischen Wäldern wurden nicht aus einer gelesenen Primärquelle gefunden (offen).
+
+### Jagd, Verwertung, Kosten
+
+- Zusammensetzung der Strecke bundesweit 2018/19 (ohne Thüringen): Fuchs 80 % Abschuss, 10 % Fangjagd, 10 % Fall- und Unfallwild; Dachs 62 %, 10 %, 28 % [djv-2021-wild-bericht-2019, S. 31, 34–35]. Die Bundesstrecke des Fuchses sank in 20 Jahren um rund 30 %; der Verband führt das auf weniger Bau- und Fangjagd und fehlende Fellverwertung zurück, nicht auf den Bestand [ebd., S. 32].
+- Im Südschwarzwald wurden Füchse überwiegend im Winter am Luder bei Schnee erlegt [kaemmerle-2019-fuchsbejagung-kunstnester, S. 2–3]; im Jura meist nebenbei bei Rehjagden [pepin-2025-fuchsmanagement-jura, Discussion].
+- Fallenjagd siehe `../wild-jagd/fallenjagd-thueringen.md` (Fänge je Falle).
+- **Bälge:** Nur rund 5–10 % der Felle aus der Jagdstrecke wurden um 2016 verwertet [djv-2018-wild-bericht-2016, S. 26]. Die Sammelstelle des Verbands zahlte in Vorpommern 2019 rund 8 € je Fuchs [nordkurier-2019-fellwechsel-vorpommern] (Presse), stellte 2021 auf Verlosung statt Barzahlung um [topagrar-2021-fellwechsel-saison] (Presse) und setzte die Annahme in der Saison 2021/22 aus, weil der Absatz in Ostasien eingebrochen war [fellwechsel-2021-annahmestopp]. Gute Winterbälge gibt es nur von Mitte November bis Mitte Februar [ebd.].
+- **Dachs und Trichinen:** Dachsfleisch ist wie Schwarzwild trichinenuntersuchungspflichtig. Im Saale-Holzland-Kreis und in Jena kostete die Untersuchung 2022 11 € je Probe, die Erlaubnis zur eigenen Probenahme einmalig 20 € [zvl-jena-2022-trichinenprobenahme, Abschn. 2, 6].
 
 ### Rolle im Wald
 
@@ -64,32 +90,38 @@ Fuchs, Dachs, Stein- und Baummarder, Iltis, Hermelin und Mauswiesel sind Haarwil
 
 - Thüringen stellte 2024/25 etwa 4,2 % der Fuchs- und 3,1 % der Dachsstrecke des Bundes (eigene Rechnung).
 - Die Dachsstrecke stieg im Bund 2014/15 bis 2019/20 um rund 40 % und blieb dann bei etwa 85.000. In Thüringen gab es keinen vergleichbaren Anstieg (eigene Auswertung).
-- Je 100 ha Landesfläche (16.202 km²) wurden 2024/25 in Thüringen rund 1,2 Füchse und 0,16 Dachse gestreckt (eigene Rechnung).
-- Stein- und Baummarder, Iltis, Hermelin, Mauswiesel: keine frei lesbare Thüringer Strecke; der DJV bietet dafür keine Länder-Infografik an [djv-2026-jahresstrecken-raubwild-feldhase].
+- Je 100 ha Landesfläche (16.202 km²) wurden 2024/25 in Thüringen rund 1,2 Füchse und 0,16 Dachse gestreckt (eigene Rechnung); je 100 ha Jagdbezirksfläche (1.434.169 ha [djv-2025-wild-bericht-2023, S. 6]) sind es 1,36 Füchse und 0,18 Dachse (eigene Rechnung). Für Vergleiche mit WILD-Dichten gilt die Jagdbezirksfläche.
+- Verglichen mit dem geschätzten Frühjahrsbestand (rund 1,8 Altfüchse je 100 ha) entspricht die Fuchsstrecke rund drei Vierteln, verglichen mit dem Spätsommerbestand rund einem Viertel bis einem Drittel. Da Strecke und Gehecke ohne Trend sind, unterschätzt die Geheckkartierung den Bestand oder Zuwanderung gleicht aus (eigene Einordnung).
+
+**Steinmarder Thüringen** (Stück) [tlt-2025-drs-8-550-feldhase-rebhuhn, S. 3]: 1.190 (2019/20), 1.204 (2020/21), 901 (2021/22), 1.878 (2022/23), 953 (2023/24). Dieselbe Tabelle bestätigt die DJV-Werte für Fuchs, Waschbär und Marderhund; beim Dachs 2022/23 nennt sie 2.800 statt 2.810.
+
+- Baummarder, Iltis, Hermelin, Mauswiesel: keine frei lesbare Thüringer Strecke; der DJV bietet dafür keine Länder-Infografik an [djv-2026-jahresstrecken-raubwild-feldhase].
 
 Kennzahlen in `../zahlen/wildarten-thueringen.json`, Kennungen `wa-fuchs-…`, `wa-dachs-…`, `wa-baummarder-…`, `wa-iltis-…`, `wa-hermelin-…`, `wa-mauswiesel-…`, `wa-steinmarder-…`.
 
 ## Streitpunkte
 
-- **Fuchsbejagung zum Schutz von Bodenbrütern:** Die Fachgrundlage der Länder hält Prädatorenkontrolle nur unter besonderen Bedingungen für sinnvoll und als Daueraufgabe. Im Beispiel Fiener Bruch blieb ein durchgreifender Erfolg für die Großtrappe außerhalb von Zäunen aus [lana-2018-mmb-waschbaer, S. 7–8]. Wie flächige Fuchsjagd auf Thüringer Fuchsdichten wirkt, belegt keine gelesene Quelle.
+- **Fuchsbejagung zum Schutz von Bodenbrütern:** Die Fachgrundlage der Länder hält Prädatorenkontrolle nur unter besonderen Bedingungen für sinnvoll und als Daueraufgabe. Im Beispiel Fiener Bruch blieb ein durchgreifender Erfolg für die Großtrappe außerhalb von Zäunen aus [lana-2018-mmb-waschbaer, S. 7–8].
+- **Senkt Fuchsjagd die Dichte?** Bis 21.12.2026 stand hier, keine gelesene Quelle belege die Wirkung flächiger Fuchsjagd. Jetzt gelesen: In Nordfrankreich wurden Entnahmen von Februar bis Juni bis zum nächsten Februar vollständig ausgeglichen; bei Jagd nur von Juli bis Januar genügten rund 25 % Entnahme je Jahr, um die Dichte zu halten, unter 25–32 % der Tragfähigkeit ließ sie sich nicht drücken [lieury-2015-kompensation-fuchsbejagung, S. 425, 430, Tab. 2]. Im Südschwarzwald senkte freiwillige, revierweise Fuchsjagd mit bis zu 5 Füchsen je 100 ha das Nestraubrisiko nicht; entscheidend war die Fuchshäufigkeit im Umkreis von 1,6 km [kaemmerle-2019-fuchsbejagung-kunstnester, S. 5–6]. Im Jura senkten Entnahmen bis 16 % des Bestands die Dichte nicht [pepin-2025-fuchsmanagement-jura, Discussion, Tab. 5]. Der Jagdverband fordert dagegen intensive Fuchsjagd mit Fallen und Bauhunden [djv-2018-wild-bericht-2016, S. 15]. Für Thüringen selbst ist die Wirkung nicht gemessen. Ausführlich in `../wild-jagd/praedatorenbejagung-wirkung.md`.
 - **Baummarder ohne Jagdzeit:** Thüringen schont den Baummarder, der Bund erlaubt seine Jagd vom 16.10. bis 28.2. Die Thüringer Begründung (Rote-Liste-Status) liegt nahe, eine amtliche Begründung wurde aber nicht gelesen.
 
 ## Bedeutung für Waldbesitzer
 
 - Wer in seinem Eigenjagdbezirk selbst jagt, darf in Thüringen Fuchs (ganzjährig), Dachs, Steinmarder, Iltis und Hermelin in ihren Jagdzeiten erlegen. Baummarder und Mauswiesel sind tabu [thuerjzvo-2019, § 2].
 - Raubwild verursacht keinen ersatzpflichtigen Wildschaden im Wald. Ein Nutzen für den Waldbau liegt allenfalls in der Mäusejagd von Fuchs und Wiesel (offen, nicht belegt).
-- Erlöse aus Bälgen sind nicht belegt (offen).
+- Erlöse aus Bälgen sind praktisch null: Die Sammelstelle des Verbands nahm 2021/22 keine Bälge an, vorher allenfalls rund 8 € je Fuchs [fellwechsel-2021-annahmestopp; nordkurier-2019-fellwechsel-vorpommern]. Wer Dachse verwerten will, zahlt die Trichinenuntersuchung (2022 im Saale-Holzland-Kreis 11 € je Probe) [zvl-jena-2022-trichinenprobenahme, Abschn. 2].
 
 ## Bedeutung für die Simulation
 
-- **Fuchs:** Als Hintergrundpopulation mit Strecke als Spielgröße; Thüringer Mittel etwa 1,2 Stück je 100 ha und Jahr ohne Trend. Räudeausbrüche als Ereignis (Seuchenmodul).
-- **Dachs:** Kulisse (Baue, Spuren), Strecke etwa 0,16 je 100 ha und Jahr; Ereignis „aufgegrabene Ameisenhaufen“.
+- **Fuchs:** Eigene Population je 100 ha mit Startwert rund 1,8 Altfüchsen im Frühjahr (Schätzung aus WILD), Bestandsgleichung mit Kompensation nach Lieury (siehe `../wild-jagd/praedatorenbejagung-wirkung.md`). Thüringer Strecke rund 1,4 je 100 ha Jagdbezirksfläche und Jahr ohne Trend. Strecke im eigenen Revier senkt die Dichte nur, wenn die Nachbarn mitziehen und im Winter gejagt wird. Räude und Staupe als Ereignisse (Seuchenmodul). Bälge ohne Erlös.
+- **Dachs:** Population rund 0,8 Altdachse je 100 ha (Schätzung), Würfe 2–5; Strecke rund 0,18 je 100 ha und Jahr, ein gutes Viertel davon Fall- und Unfallwild (Bundeswert); Trichinenkosten rund 11 € je verwertetem Stück. Ereignis „aufgegrabene Ameisenhaufen“.
 - **Baummarder:** Kulisse und Indikator für Altholz; im Spiel nicht jagdbar (Regelverstoß bei Abschuss).
-- **Steinmarder, Iltis, Hermelin, Mauswiesel:** Nur Ereignisse und Kulisse; mangels Daten keine eigene Population.
+- **Steinmarder, Iltis, Hermelin, Mauswiesel:** Nur Ereignisse und Kulisse; mangels Dichtedaten keine eigene Population. Steinmarder-Strecke Thüringen rund 900–1.900 je Jahr (0,06–0,13 je 100 ha Jagdbezirksfläche, eigene Rechnung). Marder verursachen im Bergwald etwa so viele Nestverluste wie der Fuchs (Südschwarzwald: Fuchs 43 %, Marder rund 38 % der Kunstnestverluste [kaemmerle-2019-fuchsbejagung-kunstnester, S. 5]).
 
 ## Offene Fragen
 
-- Thüringer Strecken von Stein- und Baummarder, Iltis, Hermelin (Jagdbericht des Ministeriums, gesperrt).
+- Thüringer Strecken von Iltis und Hermelin (Jagdbericht des Ministeriums, gesperrt); Steinmarder ab 2019/20 jetzt belegt.
 - Rote-Liste-Kategorien von Iltis, Hermelin und Mauswiesel in Thüringen.
-- Primärquellen zu Dichte, Streifgebiet, Wurfgröße und Sterblichkeit von Fuchs, Dachs und Mardern in mitteleuropäischen Wäldern.
-- Balgpreise und Verwertungswege in Thüringen.
+- Überlebensraten von Fuchs und Dachs aus Primärquellen (Devenish-Nelson, Heydon & Reynolds auf der Wunschliste); Dichten von Mardern, Iltis und Hermelin in mitteleuropäischen Wäldern.
+- Aufwand je erlegtem Fuchs bei Ansitz, Luder-, Lock- und Baujagd (Stunden) und Anteile dieser Methoden an der Strecke: keine Quelle gefunden.
+- Ob die Balgsammlung des Verbands wieder angelaufen ist, und zu welchen Preisen.

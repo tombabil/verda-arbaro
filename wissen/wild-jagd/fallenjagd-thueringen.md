@@ -2,9 +2,9 @@
 titel: Fallenjagd (Fangjagd) in Thüringen – Rechtslage
 thema: wild-jagd
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringen
-quellen: [bjagdg-2026, thjg-2025, ljv-th-2019-thjg-lesefassung, lra-sm-2021-thjgavo-lesefassung, thjgavo-2026, djv-2024-fangjagd-laenderuebersicht, eu-1998-142-aihts, tlt-2024-drs-7-9757-asp-kadaversuchhunde]
+quellen: [bjagdg-2026, thjg-2025, ljv-th-2019-thjg-lesefassung, lra-sm-2021-thjgavo-lesefassung, thjgavo-2026, djv-2024-fangjagd-laenderuebersicht, eu-1998-142-aihts, tlt-2024-drs-7-9757-asp-kadaversuchhunde, lehmann-2009-raubwildfang-roehrenfalle, janko-2011-fuchsfang-besenderung, djv-2018-wild-bericht-2016, djv-2021-wild-bericht-2019, djv-2025-wild-bericht-2023, nlwkn-2024-baustein-v-praedationsmanagement, gethoeffer-2025-fallenverletzungen-nutria-waschbaer, thueringenforst-2016-geschaeftsbericht-2015, thueringenforst-2017-geschaeftsbericht-2016]
 ---
 
 # Fallenjagd in Thüringen
@@ -45,7 +45,13 @@ Alle Fundstellen: [thjg-2025, jeweilige Paragrafen]. Die Lesefassung des Landesj
 
 ## Zahlen
 
-Keine belegten Thüringer Zahlen zu Fallenfängen. Die Strecken von Waschbär, Marderhund und Fuchs (alle Jagdarten zusammen) stehen in `../arten/lebewelt-saeugetiere-ohne-schalenwild.md`. Kennzahl `wa-fallen-kontrolle-th` in `../zahlen/wildarten-thueringen.json` hält fest, dass die Kontrollhäufigkeit landesrechtlich nicht geregelt ist.
+Keine belegten landesweiten Thüringer Zahlen zu Fallenfängen. Ergänzung 21.12.2026:
+
+- **Thüringer Auerhuhngebiet:** Die Landesforstanstalt betrieb im Prädatorenmanagement 75 Fallensysteme auf rund 1.100 ha Staatswald und 900 ha Privatwald (2015) und 77 + 6 Fallensysteme auf rund 1.600 + 900 ha (2016), mit Berufsjäger seit 2013 [thueringenforst-2016-geschaeftsbericht-2015, PDF-S. 60; thueringenforst-2017-geschaeftsbericht-2016, PDF-S. 10, 34]. Das sind rund 3–4 Fallen je 100 ha (eigene Rechnung). Nach einem Gastbeitrag der Landesforstanstalt arbeiteten die Lebendfallen mit Kamera und Fangmelder; für jedes erlegte Stück Raubwild gab es 25 € Aufwandsentschädigung; 2015 wurden in den beiden Forstämtern 129 Füchse, 9 Steinmarder und 8 Waschbären erlegt (+140 %) [djv-2018-wild-bericht-2016, S. 10–11]. Eine Wirkungsmessung wurde nicht veröffentlicht.
+- **Fänge je Falle (Vergleich):** In einem 250-ha-Feld-Wald-Revier in Mecklenburg-Vorpommern fingen drei Wipp-Röhrenfallen in vier Jahren 113 Stück Raubwild, rund 9,4 je Falle und Jahr (Fuchs rund 3,6, Marderhund 3,3, Dachs 1,7) oder 11,3 je 100 ha und Jahr; vorher, nur mit der Waffe, waren es 4,2 je 100 ha. Die Fuchsfänge blieben vier Jahre gleich, gefangen wurden vor allem zuwandernde Jungfüchse und Rüden; die Fallen waren vom 15.3. bis 15.6. nicht fängisch [lehmann-2009-raubwildfang-roehrenfalle, S. 394–399, Tab. 1–4]. Bei Forschungsfängen mit Kastenfallen am Siedlungsrand brauchte es im Mittel 105 Fallennächte je Fuchs; der Aufbau einer Betonrohrfalle dauerte rund eine Stunde zu zweit [janko-2011-fuchsfang-besenderung, S. 267, 271].
+- **Anteil der Fangjagd an der Strecke** (bundesweit, ohne Thüringen): Fuchs 10 %, Dachs 10 % (2018/19) [djv-2021-wild-bericht-2019, S. 31, 34]; Waschbär 40 % [djv-2025-wild-bericht-2023, S. 44–45].
+- **Empfehlung Niedersachsen 2024:** 1–2 Betonrohrfallen je 100 ha als Grundgerüst des Prädationsmanagements, rund 1.000 € je Betonrohrfalle, 400–600 € je Kasten- oder Kunstbaufalle mit Fangmelder, Fläche über 500 ha, Berufsjäger [nlwkn-2024-baustein-v-praedationsmanagement, S. 1–2].
+- **Tierschutz:** In Lebendfallen (höchstens 6 Stunden) hatten rund 93 % der Waschbären und 55 % der Nutrias äußere Verletzungen [gethoeffer-2025-fallenverletzungen-nutria-waschbaer, Zusammenfassung]. Die Strecken von Waschbär, Marderhund und Fuchs (alle Jagdarten zusammen) stehen in `../arten/lebewelt-saeugetiere-ohne-schalenwild.md`. Kennzahl `wa-fallen-kontrolle-th` in `../zahlen/wildarten-thueringen.json` hält fest, dass die Kontrollhäufigkeit landesrechtlich nicht geregelt ist.
 
 ## Streitpunkte
 
@@ -61,7 +67,7 @@ Keine belegten Thüringer Zahlen zu Fallenfängen. Die Strecken von Waschbär, M
 
 ## Bedeutung für die Simulation
 
-- **Raubwildfang** als Maßnahme mit Personalaufwand (tägliche Kontrolle als Spielannahme, da Landesrecht keine Frist setzt) und Fallenkosten; nur auf Haarraubwild und Kaninchen.
+- **Raubwildfang** als Maßnahme mit Personalaufwand (tägliche Kontrolle als Spielannahme, da Landesrecht keine Frist setzt) und Fallenkosten (400–1.000 € je Falle, Niedersachsen 2024); nur auf Haarraubwild und Kaninchen. Ertrag als Spielannahme rund 9 Stück Raubwild je gut platzierter Röhrenfalle und Jahr im raubwildreichen Feld-Wald-Revier, im reinen Wald weniger; Fuchsfänge bleiben durch Zuwanderung konstant. Wirkung auf Bodenbrüter siehe `praedatorenbejagung-wirkung.md`.
 - **Keine Totschlagfallen** im Spiel (Thüringen verbietet sie).
 - **Saufang** als Sondergenehmigung, nur in Sonderlagen wie einem ASP-Ausbruch oder in Schutzgebieten.
 

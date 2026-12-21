@@ -4,7 +4,7 @@ thema: arten
 status: belegt
 stand: 2026-12-21
 geltung: Thüringen; Habitatschwellen Bayern
-quellen: [tlubn-2021-rote-listen-thueringen, baines-1997-vogelkollision-wildzaeune, lwf-2014-kartieranleitung-auerhuhn, tlt-2023-drs-7-7080-auerwild, thueringenforst-2017-raufusshuhnbericht-mi, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, tlt-2026-drs-8-3458-auerwild-antrag, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, bnatschg-2026]
+quellen: [tlubn-2021-rote-listen-thueringen, baines-1997-vogelkollision-wildzaeune, lwf-2014-kartieranleitung-auerhuhn, tlt-2023-drs-7-7080-auerwild, thueringenforst-2017-raufusshuhnbericht-mi, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, tlt-2026-drs-8-3458-auerwild-antrag, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, bnatschg-2026, thueringenforst-2016-geschaeftsbericht-2015, thueringenforst-2017-geschaeftsbericht-2016, thueringenforst-2018-geschaeftsbericht-2017, djv-2018-wild-bericht-2016, kaemmerle-2019-fuchsbejagung-kunstnester]
 ---
 
 # Auerhuhn (Thüringen)
@@ -38,6 +38,12 @@ Nach der bayerischen Kartieranleitung [lwf-2014-kartieranleitung-auerhuhn, S. 3�
 - Ergänzt 20.12.2026: Laut Geschäftsberichten der Landesforstanstalt wurden 2022 37 Tiere aus der Station Langenschade ausgewildert und 40 Hennen aus Schweden im Schiefergebirge freigelassen [thueringenforst-2023-geschaeftsbericht-2022, PDF-S. 11]; 2023 27 Volierenvögel und 50 schwedische Wildfang-Hennen [thueringenforst-2024-geschaeftsbericht-2023, PDF-S. 15]. Ein Fraktionsantrag von 2026 behauptet, der Bestand trage sich weiter nicht selbst (keine Regierungsangabe) [tlt-2026-drs-8-3458-auerwild-antrag, S. 1].
 - 2022 wurden Vögel aus Schweden und aus Langenschade ausgewildert; nach jüngstem Monitoring ist eine sich selbst tragende Population noch nicht erreicht; Maßnahmen der letzten zehn Jahre: Habitatkartierung und -verbesserung, Auswilderung, Umsiedlung schwedischer Wildvögel, Schalenwild- und Raubwildmanagement, Monitoring; die Maßnahmen konzentrieren sich auf EU-Vogelschutzgebiete [tlt-2023-drs-7-7080-auerwild, S. 1–2].
 
+### Prädatorenmanagement (Ergänzung 21.12.2026)
+
+- Seit 2013 setzt die Landesforstanstalt in den Auerhuhngebieten einen Berufsjäger ein; die Bejagung der Fressfeinde hat dort „oberste Priorität“. Begründet wurde das mit Fuchs, Habicht, Dachs und Schwarzwild als erheblichen Fressfeinden [thueringenforst-2017-geschaeftsbericht-2016, PDF-S. 10].
+- Fallensysteme: 75 auf rund 1.100 ha Staatswald und 900 ha Privatwald (2015), 77 + 6 auf rund 1.600 + 900 ha (2016), 68 + 8 (2017) [thueringenforst-2016-geschaeftsbericht-2015, PDF-S. 60; thueringenforst-2017-geschaeftsbericht-2016, PDF-S. 34; thueringenforst-2018-geschaeftsbericht-2017, PDF-S. 19]; das sind rund 3–4 Fallen je 100 ha (eigene Rechnung). In den beiden Forstämtern wurden 2015 129 Füchse, 9 Steinmarder und 8 Waschbären erlegt; Jäger erhielten 25 € je erlegtem Stück Raubwild [djv-2018-wild-bericht-2016, S. 10–11].
+- Eine Wirkungsmessung (Gelege- oder Kükenverluste mit und ohne Bejagung) wurde nicht veröffentlicht gefunden. Im Südschwarzwald senkte revierweise Fuchsjagd das Nestraubrisiko nicht [kaemmerle-2019-fuchsbejagung-kunstnester, S. 5–6]; siehe `../wild-jagd/praedatorenbejagung-wirkung.md`.
+
 ## Schutzstatus
 
 - Anhang I der Vogelschutzrichtlinie [lauterbach-2010-waldnaturschutz-vogelschutzgebiete, Tab. 1].
@@ -56,7 +62,7 @@ Die bayerische Anleitung beschreibt als natürliche Lebensräume Nadelmischwäld
 ## Bedeutung für die Simulation
 
 - Habitateignung aus Überschirmung (unter 70 %), Beerstrauchdeckung (über 20 %, gut über 50 %) und Anteil alter Nadelbestände (über 20 %, gut über 30 %).
-- Population im Spiel abhängig von Auswilderung (Thüringer Startwert 2014: 4–5 Tiere) und Fressfeinddruck; Überlebensdauer ausgewilderter Tiere im Mittel rund 22 Monate.
+- Population im Spiel abhängig von Auswilderung (Thüringer Startwert 2014: 4–5 Tiere) und Fressfeinddruck; Überlebensdauer ausgewilderter Tiere im Mittel rund 22 Monate. Fressfeinddruck als Nestraubrate im Bergwald rund 40 % in drei Wochen (Kunstnester Schwarzwald, davon Fuchs 43 %, Marder rund 38 %); intensives Prädatorenmanagement mit 3–4 Fallen je 100 ha kostet Personal und Fallen, seine Wirkung bleibt im Spiel unsicher (Spielannahme, siehe `../wild-jagd/praedatorenbejagung-wirkung.md`).
 
 ## Offene Fragen
 
