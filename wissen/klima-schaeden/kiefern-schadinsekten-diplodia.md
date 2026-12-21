@@ -87,4 +87,4 @@ Bei Kiefer zählt heute weniger der Kahlfraß als die schleichende Schwächung d
 - Thüringer Monitoringdaten für Forleule, Kiefernspinner und Kiefernspanner (Winterbodensuche) wurden nicht gefunden.
 - Thüringer Schadholzmengen durch Kiefernprachtkäfer und Diplodia fehlen.
 - Kosten von Monitoring, Sanierung oder Luftausbringung wurden in keiner gelesenen Quelle beziffert.
-- Ausmaß der Nonnen-Massenvermehrung 1994–1996 in Thüringen (Fläche, Gegenmaßnahmen) nicht gefunden.
+- ~~Ausmaß der Nonnen-Massenvermehrung 1994–1996 in Thüringen (Fläche, Gegenmaßnahmen) nicht gefunden.~~ Geklärt 2026-12-21: Fraß 1994 auf 345 ha (davon 34 ha Kahlfraß), Luftbehandlung 1995 auf 1.125 ha mit Dimilin; siehe `../ereignisse/ereignis-nonne-1994-1996.md`. Offen bleiben Schadholz nach 1995 und Kosten.

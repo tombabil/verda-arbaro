@@ -1661,14 +1661,15 @@
   },
   {
     "id": "schneebruch-1981-schadholz-th",
-    "groesse": "Schadholz Schneebruch Thüringer Wald Dezember 1981 (Tabelle „Fichten-Schadholzanfall“)",
+    "groesse": "Schadholz Schneebruch Thüringer Wald und Schiefergebirge, Anfang Dezember 1981 (Tabelle „Fichten-Schadholzanfall“, Spalte Gesamtschadholz)",
     "wert": 5,
     "einheit": "Mio. fm",
     "bezugsjahr": 1981,
     "geltung": "Thüringen",
     "quelle": "arenhoevel-2017-fichte-thueringen",
     "fundstelle": "S. 83, Tab. 2",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Status gilt für die Angabe der Quelle. Ergänzt 2026-12-21: andere Quellen nennen über 4 bis 5,4 Mio. (Streitstand in der Kennzahl schneebruch-1981-schadholz-th-spanne, Status umstritten); Literatur nennt über 4 bis 5,4 Mio. (fm bzw. Efm, mit oder ohne Rinde nirgends angegeben); siehe schneebruch-1981-schadholz-th-spanne und ereignisse/ereignis-schneebruch-1980-1981.md"
   },
   {
     "id": "schneebruch-1980-schadholz-th",
@@ -1680,7 +1681,7 @@
     "quelle": "arenhoevel-2017-fichte-thueringen",
     "fundstelle": "S. 83, Tab. 2",
     "status": "belegt",
-    "anmerkung": "teils Kiefer"
+    "anmerkung": "teils Kiefer; Gesamtschadholz (Spalte „Schadholzanfall in Thüringen“), Ostthüringen. Ergänzt 2026-12-21: Ereignis am 23./24. April 1980, Schwerpunkt Vogtland/Erzgebirge (siehe ereignisse/ereignis-schneebruch-1980-1981.md)"
   },
   {
     "id": "kalamitaet-1946-1949-schadholz-th",
@@ -2855,5 +2856,367 @@
     "fundstelle": "Zusammenfassung Nr. 4, S. 108",
     "status": "belegt",
     "anmerkung": "Vorkommen dort möglich. Untere Entwicklungsschwelle der Vorpuppe im Freiland 7,8 °C, konstant 14 °C (Nr. 7); einjährige Generation (Nr. 11)."
+  },
+  {
+    "id": "schneebruch-1981-schadholz-th-spanne",
+    "groesse": "Schadholz Schneebruch Dezember 1981, Thüringer Wald, Spanne der Literaturangaben",
+    "wert": 5,
+    "spanne": [
+      4,
+      5.4
+    ],
+    "einheit": "Mio. fm",
+    "bezugsjahr": 1981,
+    "geltung": "Thüringen (Thüringer Wald; DDR-Bezirke Suhl, Erfurt, Gera)",
+    "quelle": "arenhoevel-2017-fichte-thueringen",
+    "fundstelle": "S. 83, Tab. 2 (5 Mio.); Spanne aus profft-2020-waelder-noch-zu-retten PDF-S. 5 (>4,5 Mio. fm), freise-2005-relative-kronenlaenge-fichte S. 23–24 (5,4 Mio. Efm nach Gärtner 1987), nd-1984-schon-80-prozent-aufgearbeitet (>4 Mio. m³)",
+    "status": "umstritten",
+    "anmerkung": "angefallenes Schadholz; mit/ohne Rinde in keiner Quelle angegeben (nur Freise: Efm); Gebietsabgrenzung uneinheitlich, untere Grenze vermutlich nur Bezirk Suhl (Deutung)"
+  },
+  {
+    "id": "schneebruch-1981-schadholz-gaertner-efm",
+    "groesse": "Schadholz Schneebruch Dezember 1981 im Thüringer Wald nach Gärtner (1987)",
+    "wert": 5.4,
+    "einheit": "Mio. Efm",
+    "bezugsjahr": 1981,
+    "geltung": "Thüringer Wald",
+    "quelle": "freise-2005-relative-kronenlaenge-fichte",
+    "fundstelle": "S. 23–24 (zitiert Gärtner 1987, Diss. TU Dresden)",
+    "status": "umstritten",
+    "anmerkung": "sekundär; Gärtner nicht gelesen"
+  },
+  {
+    "id": "schneebruch-1981-schadholz-ffk-2020",
+    "groesse": "Schadholz Schneebruch Dezember 1981 im Thüringer Wald (Vortragsfolie FFK Gotha)",
+    "wert": 4.5,
+    "einheit": "Mio. fm",
+    "bezugsjahr": 1981,
+    "geltung": "Thüringer Wald",
+    "quelle": "profft-2020-waelder-noch-zu-retten",
+    "fundstelle": "PDF-S. 5, Folie „Jüngere Thüringer Wald-Geschichte“",
+    "status": "umstritten",
+    "anmerkung": "Folie: „> 4,5 Mio. Festmeter“, ohne Beleg"
+  },
+  {
+    "id": "schneebruch-1981-aufarbeitung-anteil-1984",
+    "groesse": "Anteil des Schneebruchholzes Dezember 1981 aufgearbeitet bis Mai 1984",
+    "wert": 80,
+    "einheit": "%",
+    "bezugsjahr": 1984,
+    "geltung": "Thüringer Wald (Bezirk Suhl)",
+    "quelle": "nd-1984-schon-80-prozent-aufgearbeitet",
+    "fundstelle": "Neues Deutschland 15.05.1984, S. 3, Anriss",
+    "status": "schaetzung",
+    "anmerkung": "DDR-Presse; Bezugsmenge „über 4 Millionen m³“; rund 2,5 Jahre nach dem Ereignis"
+  },
+  {
+    "id": "schneebruch-1981-aufarbeitung-suhl-1982-06",
+    "groesse": "Aufbereitetes Schneebruchholz Bezirk Suhl bis Ende Juni 1982",
+    "wert": 0.76,
+    "einheit": "Mio. fm",
+    "bezugsjahr": 1982,
+    "geltung": "DDR-Bezirk Suhl",
+    "quelle": "nd-1982-mach-mit-thueringer-forstreviere",
+    "fundstelle": "Neues Deutschland 22.07.1982, S. 8, Anriss",
+    "status": "schaetzung",
+    "anmerkung": "„nahezu 760 000 Festmeter“, mehr als die Hälfte der Jahreszielstellung 1982; DDR-Presse"
+  },
+  {
+    "id": "schneebruch-1981-helfer-1982",
+    "groesse": "Auswärtige Forstarbeiter und Hilfskräfte im Thüringer Wald zur Schneebruchaufarbeitung ab Mai 1982",
+    "wert": 2000,
+    "einheit": "Personen",
+    "bezugsjahr": 1982,
+    "geltung": "Thüringer Wald (Bezirk Suhl)",
+    "quelle": "nd-1982-forstleute-suhl",
+    "fundstelle": "Neues Deutschland 06.07.1982, S. 3, Anriss (ADN)",
+    "status": "schaetzung",
+    "anmerkung": "„mehr als 2000“ aus fast allen Bezirken; Ziel 1982: über 300.000 m³"
+  },
+  {
+    "id": "schneebruch-1981-schneehoehe-schmuecke-max",
+    "groesse": "Höchste Schneehöhe an der Station Schmücke (938 m) im Dezember 1981",
+    "wert": 153,
+    "einheit": "cm",
+    "bezugsjahr": 1981,
+    "geltung": "Thüringer Wald, Kammlage",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "Station 4501, SHK_TAG, 12.12.1981 (Ergänzung 2026-12-21)",
+    "status": "belegt",
+    "anmerkung": "3 cm am 25.11., 90 cm am 04.12., 125 cm am 08.12.1981"
+  },
+  {
+    "id": "schneebruch-1981-niederschlag-schmuecke-15-tage",
+    "groesse": "Niederschlagssumme 25.11.–09.12.1981 an der Station Schmücke (938 m)",
+    "wert": 218.5,
+    "spanne": [
+      200.6,
+      229.8
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 1981,
+    "geltung": "Thüringer Wald, 626–938 m",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "Stationen 4501, 1568, 2618, 4752, RSK (Ergänzung 2026-12-21)",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung; Spanne über Sonneberg-Neufang, Kleiner Inselsberg, Schmücke, Gehlberg; Tagesmittel −0,7 bis −5,5 °C (Schmücke)"
+  },
+  {
+    "id": "schneebruch-1981-boe-schmuecke",
+    "groesse": "Tageshöchstböe an der Station Schmücke am 09.12.1981",
+    "wert": 37,
+    "einheit": "m/s",
+    "bezugsjahr": 1981,
+    "geltung": "Thüringer Wald, Kammlage",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "Station 4501, FX, 09.12.1981 (Ergänzung 2026-12-21)",
+    "status": "belegt",
+    "anmerkung": "rund 133 km/h; Böenwerte erst ab 09.12. vorhanden; deckt sich mit „über 130 km/h“ bei Freise nach Gärtner"
+  },
+  {
+    "id": "schneebruch-1981-schneedecke-bergland-ddr",
+    "groesse": "Schneedecke im Bergland der DDR, Mitte der 1. Dezemberdekade 1981",
+    "spanne": [
+      70,
+      150
+    ],
+    "einheit": "cm",
+    "bezugsjahr": 1981,
+    "geltung": "Mittelgebirge der DDR (Thüringer Wald, Erzgebirge)",
+    "quelle": "mddr-1981-dekadenwitterungsbericht",
+    "fundstelle": "Nr. 34/81, PDF-S. 1",
+    "status": "belegt",
+    "anmerkung": "Zuwachs von 30–100 cm in der ersten Dekadenhälfte; Niederschlag oberhalb 400 m fast nur als Schnee"
+  },
+  {
+    "id": "schneebruch-1981-stirnberg-schadholz-je-ha",
+    "groesse": "Schadholz Schneebruch Dezember 1981 in rund hundertjährigen Fichtenbeständen am Stirnberg (Hessische Rhön)",
+    "wert": 180,
+    "einheit": "fm/ha",
+    "bezugsjahr": 1981,
+    "geltung": "Hessen, Rhön (Vergleich, Thüringer Grenze)",
+    "quelle": "nwfva-2016-naturwaldreservat-stirnberg",
+    "fundstelle": "S. 13",
+    "status": "belegt",
+    "anmerkung": "Schnee und Eisregen 3.–11.12.1981; 1984 Sturm weitere 80 fm/ha"
+  },
+  {
+    "id": "schneebruch-1981-bestockungsgrad-nach-bruch",
+    "groesse": "Bestockungsgrad eines 34-jährigen geschlossenen Fichtenbestandes unmittelbar nach dem Schneebruch 1981",
+    "wert": 0.412,
+    "einheit": "Bestockungsgrad",
+    "bezugsjahr": 1981,
+    "geltung": "Thüringer Schiefergebirge, Lauscha, 780 m (Einzelbestand)",
+    "quelle": "freise-2005-relative-kronenlaenge-fichte",
+    "fundstelle": "S. 24",
+    "status": "belegt",
+    "anmerkung": "Einzelfall; Rekonstruktion für 1982 ergibt 0,42 (S. 24, Fn. 12)"
+  },
+  {
+    "id": "schneebruch-1980-niederschlag-gera-2-tage",
+    "groesse": "Niederschlag 23./24.04.1980 an der Station Gera-Leumnitz (Spätschnee)",
+    "wert": 66.7,
+    "einheit": "mm",
+    "bezugsjahr": 1980,
+    "geltung": "Ostthüringen, 311 m",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "Station 1612, RSK 23.–24.04.1980 (Ergänzung 2026-12-21)",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung; Tagesmaxima 5,5–6,0 °C, Schneehöhe 20 cm am 25.04.; Bad Lobenstein 59,2 mm"
+  },
+  {
+    "id": "schneebruch-1980-stfb-schleiz-bruch",
+    "groesse": "Bruchholz Schneebruch April 1980 im StFB Schleiz",
+    "wert": 1,
+    "einheit": "Mio. fm",
+    "bezugsjahr": 1980,
+    "geltung": "DDR-Bezirk Gera, StFB Schleiz",
+    "quelle": "nd-1980-biegsame-birken-schleiz",
+    "fundstelle": "Neues Deutschland 30.06.1980, S. 3, Anriss",
+    "status": "schaetzung",
+    "anmerkung": "„eine Million Festmeter“, das Siebenfache des geplanten Jahreseinschlags; ebenso StFB Oelsnitz/Vogtland; DDR-Presse"
+  },
+  {
+    "id": "schneebruch-1980-bruchholz-fuenf-bezirke",
+    "groesse": "Bruch- und Windwurfholz April und Juni 1980 in fünf DDR-Bezirken",
+    "wert": 7,
+    "einheit": "Mio. fm",
+    "bezugsjahr": 1980,
+    "geltung": "DDR-Bezirke Karl-Marx-Stadt, Dresden, Gera, Erfurt, Magdeburg",
+    "quelle": "nd-1980-eine-million-festmeter",
+    "fundstelle": "Neues Deutschland 15.08.1980, S. 2, Anriss",
+    "status": "schaetzung",
+    "anmerkung": "Schnee- und Windwurf zusammen; DDR-Presse"
+  },
+  {
+    "id": "schneebruch-1980-schadholz-bez-karl-marx-stadt",
+    "groesse": "Schadholz Nassschnee 1980 im Bezirk Karl-Marx-Stadt",
+    "wert": 3.4,
+    "einheit": "Mio. fm",
+    "bezugsjahr": 1980,
+    "geltung": "DDR-Bezirk Karl-Marx-Stadt (Sachsen, Vergleich)",
+    "quelle": "nd-1981-schadholz-karl-marx-stadt",
+    "fundstelle": "Neues Deutschland 06.08.1981, S. 2, Anriss (ADN)",
+    "status": "schaetzung",
+    "anmerkung": "bis August 1981 1,9 Mio. fm aufbereitet; DDR-Presse"
+  },
+  {
+    "id": "schneebruch-1981-schadholz-je-ha-holzboden-th",
+    "groesse": "Schadholz Schneebruch Dezember 1981 je ha heutigen Thüringer Holzbodens",
+    "wert": 9.4,
+    "spanne": [
+      7.5,
+      10.1
+    ],
+    "einheit": "fm/ha",
+    "bezugsjahr": 1981,
+    "geltung": "Thüringen (Landesmittel, rechnerisch)",
+    "quelle": "arenhoevel-2017-fichte-thueringen",
+    "fundstelle": "S. 83, Tab. 2; Nenner 534.416 ha Holzboden aus ffk-gotha-2024-bwi4-thueringen, S. 2",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rechnung 5 Mio. fm ÷ 534.416 ha; Spanne 4–5,4 Mio.; tatsächlich auf Fichtenlagen des Gebirges konzentriert"
+  },
+  {
+    "id": "gx-ddr-schadflaeche-1989",
+    "groesse": "Geschädigte Waldfläche (Schadstufen 1–4) 1989",
+    "wert": 1441000,
+    "einheit": "ha",
+    "bezugsjahr": 1989,
+    "geltung": "DDR",
+    "quelle": "sjb-ddr-1990-geschaedigte-waldflaeche-1989",
+    "fundstelle": "S. 149",
+    "status": "belegt",
+    "anmerkung": "54,3 % der Holzbodenfläche; Stufen 2–4: 16,4 %; 1987: 842.000 ha (31,7 %), 1988: 1.178.000 ha (44,4 %)"
+  },
+  {
+    "id": "gx-ddr-schadflaeche-1987-jb88",
+    "groesse": "Geschädigte Waldfläche 1987 laut Jahrbuch 1988",
+    "wert": 980500,
+    "einheit": "ha",
+    "bezugsjahr": 1987,
+    "geltung": "DDR",
+    "quelle": "sjb-ddr-1988-waldschaeden-1987",
+    "fundstelle": "S. 209",
+    "status": "umstritten",
+    "anmerkung": "37 % der Waldfläche; Jahrbuch 1990 nennt für 1987 842.000 ha (31,7 % der Holzbodenfläche)"
+  },
+  {
+    "id": "gx-ddr-schadflaeche-bez-erfurt-1989",
+    "groesse": "Geschädigte Waldfläche (Schadstufen 1–4) 1989, Bezirk Erfurt",
+    "wert": 75600,
+    "einheit": "ha",
+    "bezugsjahr": 1989,
+    "geltung": "DDR-Bezirk Erfurt",
+    "quelle": "sjb-ddr-1990-geschaedigte-waldflaeche-1989",
+    "fundstelle": "S. 149",
+    "status": "belegt",
+    "anmerkung": "50.7 % der Holzbodenfläche; Stufen 2–4: 13.0 %; Fichte: 48.8 % der Fichtenfläche"
+  },
+  {
+    "id": "gx-ddr-schadflaeche-bez-gera-1989",
+    "groesse": "Geschädigte Waldfläche (Schadstufen 1–4) 1989, Bezirk Gera",
+    "wert": 74300,
+    "einheit": "ha",
+    "bezugsjahr": 1989,
+    "geltung": "DDR-Bezirk Gera",
+    "quelle": "sjb-ddr-1990-geschaedigte-waldflaeche-1989",
+    "fundstelle": "S. 149",
+    "status": "belegt",
+    "anmerkung": "53.4 % der Holzbodenfläche; Stufen 2–4: 18.9 %; Fichte: 34.4 % der Fichtenfläche"
+  },
+  {
+    "id": "gx-ddr-schadflaeche-bez-suhl-1989",
+    "groesse": "Geschädigte Waldfläche (Schadstufen 1–4) 1989, Bezirk Suhl",
+    "wert": 99700,
+    "einheit": "ha",
+    "bezugsjahr": 1989,
+    "geltung": "DDR-Bezirk Suhl",
+    "quelle": "sjb-ddr-1990-geschaedigte-waldflaeche-1989",
+    "fundstelle": "S. 149",
+    "status": "belegt",
+    "anmerkung": "55.3 % der Holzbodenfläche; Stufen 2–4: 13.4 %; Fichte: 57.8 % der Fichtenfläche"
+  },
+  {
+    "id": "gx-ddr-schadanteil-thueringer-bezirke-1989",
+    "groesse": "Anteil geschädigter Holzbodenfläche (Stufen 1–4) in den Bezirken Erfurt, Gera und Suhl zusammen",
+    "wert": 53,
+    "einheit": "%",
+    "bezugsjahr": 1989,
+    "geltung": "DDR-Bezirke Erfurt, Gera, Suhl",
+    "quelle": "sjb-ddr-1990-geschaedigte-waldflaeche-1989",
+    "fundstelle": "S. 149",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rechnung: 249.600 ha geschädigt; Holzboden aus Fläche/Anteil je Bezirk rund 469.000 ha; Bezirke ≠ heutiges Land"
+  },
+  {
+    "id": "gx-ddr-mg-kalkung-thueringer-bezirke-1987",
+    "groesse": "Magnesiumkalkung geschädigter Fichtenwälder 1987, Bezirke Erfurt, Gera, Suhl zusammen",
+    "wert": 15900,
+    "einheit": "ha",
+    "bezugsjahr": 1987,
+    "geltung": "DDR-Bezirke Erfurt, Gera, Suhl",
+    "quelle": "sjb-ddr-1988-waldschaeden-1987",
+    "fundstelle": "S. 209",
+    "status": "belegt",
+    "anmerkung": "Erfurt 10.000, Gera 1.000, Suhl 4.900 (Summe eigene Rechnung); DDR 19.500 ha"
+  },
+  {
+    "id": "gx-wse-deutlich-th-1990",
+    "groesse": "Anteil deutlich geschädigter Bäume (Schadstufen 2–4), Waldschadenserhebung 1990",
+    "wert": 34,
+    "einheit": "%",
+    "bezugsjahr": 1990,
+    "geltung": "Thüringen",
+    "quelle": "bt-1992-drs-12-3845-waldzustandsbericht",
+    "fundstelle": "Tab. 1c, PDF-S. 54",
+    "status": "belegt",
+    "anmerkung": "Erhebung im 16×16-km-Raster; laut Bericht für einzelne Länder nur eingeschränkt aussagekräftig"
+  },
+  {
+    "id": "gx-wse-deutlich-th-1991",
+    "groesse": "Anteil deutlich geschädigter Bäume (Schadstufen 2–4), Waldschadenserhebung 1991",
+    "wert": 50,
+    "einheit": "%",
+    "bezugsjahr": 1991,
+    "geltung": "Thüringen",
+    "quelle": "bt-1992-drs-12-3845-waldzustandsbericht",
+    "fundstelle": "Tab. 1c, PDF-S. 54",
+    "status": "belegt"
+  },
+  {
+    "id": "gx-wse-deutlich-th-1992",
+    "groesse": "Anteil deutlich geschädigter Bäume (Schadstufen 2–4), Waldschadenserhebung 1992",
+    "wert": 54,
+    "einheit": "%",
+    "bezugsjahr": 1992,
+    "geltung": "Thüringen",
+    "quelle": "bt-1992-drs-12-3845-waldzustandsbericht",
+    "fundstelle": "Tab. 1c, PDF-S. 54",
+    "status": "belegt",
+    "anmerkung": "höchster Wert aller Länder; Bund 27 %, ostdeutsche Länder 34 %"
+  },
+  {
+    "id": "gx-wse-deutlich-fichte-th-1992",
+    "groesse": "Anteil deutlich geschädigter Fichten (Stufen 2–4) 1992",
+    "wert": 50,
+    "einheit": "%",
+    "bezugsjahr": 1992,
+    "geltung": "Thüringen",
+    "quelle": "bt-1992-drs-12-3845-waldzustandsbericht",
+    "fundstelle": "Tab. 4a, PDF-S. 57",
+    "status": "belegt",
+    "anmerkung": "Kiefer 55 %, Buche 63 %, Eiche 57 % (Tab. 4a/4b)"
+  },
+  {
+    "id": "gx-sulfat-eintrag-thw-1990er",
+    "groesse": "Sulfatschwefel-Eintrag an Messstationen im Thüringer Wald Anfang der 1990er Jahre",
+    "wert": 30,
+    "einheit": "kg/(ha·a)",
+    "bezugsjahr": "1990-1994",
+    "geltung": "Thüringer Wald (Großer Eisenberg, Dillstädt, Vessertal)",
+    "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+    "fundstelle": "PDF-S. 38, Abb. 35",
+    "status": "belegt",
+    "anmerkung": "„über 30 kg“, also Untergrenze; heute selten über 5 kg/(ha·a)"
   }
 ]

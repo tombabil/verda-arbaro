@@ -115,3 +115,7 @@ Als geltende Vorgaben werden der Grundsatzerlass „GE 3/2004 Waldbaugrundsätze
 - S. 116: 2013 waren es 1.444 Aufnahmepunkte mit 71.947 Bäumen, 74 % Fichte; Lage zu 62 % in Rotwild-, 15 % in Muffelwild- und 23 % in Nichteinstands- bzw. Damwildgebieten. 2007 wurden auch nicht mehr schälfähige Fichtenbestände aufgenommen; ab 2010 wurde der Gefährdungszeitraum der Fichte um 20 Jahre verkürzt.
 - S. 116, Tab. 4.39: tolerierbares Schälprozent Lärche 4, Kiefer 4,0, Buche 1, Eiche 2,0, Edellaubholz 2,0, sonstiges Hartlaubholz 4,3; Ist-Werte 2007 / 2010 / 2013 u. a. Lärche 0,1 / 1,2 / 0,2, Kiefer 1,0 / 1,7 / 0,5, Eiche 0,2 / 0,2 / 0,5, sonstiges Hartlaubholz 1,4 / 4,3 / 4,7.
 - S. 116, Tab. 4.40: Fichte frisch / aufgelaufen nach Gebiet 2013: Rotwild 5,8 / 61,5 %, Muffelwild 2,1 / 21,6 %, Nichteinstands- und Damwildgebiete 3,7 / 30,3 %, alle 5,2 / 54,8 %.
+
+## Ergänzung Sturmjahre 2009–2014 (gelesen 2026-12-21)
+
+- 2010 fiel die größte Sturmholzmenge des Zeitraums durch Sturmtief Xynthia Ende Februar an: 130.000 fm Nadelholz (S. 41, Text zu Abb. 4.8). Im Winterhalbjahr 2010/11 wurden vor allem durch Nassschnee 523.681 fm Wurf- und Bruchholz im Nadelholz registriert (Vorwinter 271.587 fm); betroffen waren meist dichte, mittelalte Reinbestände aus Fichte und Kiefer. Die Winterstürme 2011 (u. a. Joachim, Andrea) blieben ohne große Schäden (S. 41).

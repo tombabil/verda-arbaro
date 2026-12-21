@@ -4,14 +4,14 @@ thema: klima-schaeden
 status: umstritten
 stand: 2026-12-19
 geltung: Deutschland, Thüringen, Brandenburg, Sachsen
-quellen: [ble-2026-waldbrandstatistik-2025, ble-2026-pm-waldbrandstatistik-2025, ble-2023-waldbrandstatistik-2022, ble-2019-waldbrandstatistik-2018, thueringenforst-2026-waldschutzinfo-waldbrand, mik-bb-2023-waldbrandbericht-2022, sachsen-2023-expertenkommission-waldbraende, mueller-2023-gutachten-waldbrand-totholz, thuerwaldg-2026-amtlich, ble-2011-2025-waldbrandstatistik-reihe]
+quellen: [ble-2026-waldbrandstatistik-2025, ble-2026-pm-waldbrandstatistik-2025, ble-2023-waldbrandstatistik-2022, ble-2019-waldbrandstatistik-2018, thueringenforst-2026-waldschutzinfo-waldbrand, mik-bb-2023-waldbrandbericht-2022, sachsen-2023-expertenkommission-waldbraende, mueller-2023-gutachten-waldbrand-totholz, thuerwaldg-2026-amtlich, ble-2011-2025-waldbrandstatistik-reihe, tmuenf-2025-waldzustandsbericht-thueringen]
 ---
 
 # Waldbrand
 
 ## Kurzfassung
 
-In Deutschland brennt es im Mittel gut 1.100-mal im Jahr auf zusammen knapp 900 ha Wald [ble-2026-waldbrandstatistik-2025, Übersicht 7]. In Jahren wie 2018, 2019, 2022 und 2025 sind es mehrere tausend Hektar, vor allem in Brandenburg und Sachsen. Thüringen hat bislang wenige und kleine Brände. 2025 brachte aber mit 82,5 ha bei Gösselsdorf auf der Saalfelder Höhe den bislang größten Einzelbrand in Thüringen [thueringenforst-2026-waldschutzinfo-waldbrand, Seite 2]. Trockenheit, Nadelholz, Kampfmittel im Boden und Schadholz nach Kalamitäten verschärfen die Lage. Wie stark Totholz Brände antreibt, ist fachlich umstritten.
+In Deutschland brennt es im Mittel gut 1.100-mal im Jahr auf zusammen knapp 900 ha Wald [ble-2026-waldbrandstatistik-2025, Übersicht 7]. In Jahren wie 2018, 2019, 2022 und 2025 sind es mehrere tausend Hektar, vor allem in Brandenburg und Sachsen. Thüringen hat bislang wenige und kleine Brände. 2025 brachte aber mit 82,5 ha bei Gösselsdorf auf der Saalfelder Höhe den bislang größten Einzelbrand in Thüringen [thueringenforst-2026-waldschutzinfo-waldbrand, Seite 2], nach dem Waldzustandsbericht die größte seit 1990 registrierte Schadfläche eines einzelnen Waldbrandes [tmuenf-2025-waldzustandsbericht-thueringen, PDF-S. 29]. Trockenheit, Nadelholz, Kampfmittel im Boden und Schadholz nach Kalamitäten verschärfen die Lage. Wie stark Totholz Brände antreibt, ist fachlich umstritten.
 
 ## Grundlagen
 

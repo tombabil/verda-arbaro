@@ -4,7 +4,7 @@ thema: klima-schaeden
 status: umstritten
 stand: 2026-12-20
 geltung: Deutschland und Thüringen
-quellen: [gardiner-2010-destructive-storms, arenhoevel-2017-fichte-thueringen, thueringenforst-2019-geschaeftsbericht-2018, thueringenforst-2022-waldschutzinfo-sturm, tls-2026-schadholz-ursachen, huth-2020-wiederbewaldung-kyrill, baumbach-2024-synopse-baumarteneignung, lwf-2025-merkblatt-14-borkenkaefer, tiebel-2017-strukturelemente-samenausbreitung, tls-2008-holzeinschlag-2007, albrecht-2009-sturmschaden-versuchsflaechen, kaulfuss-2012-sturmrisiko-senken, hanewinkel-2015-windwurfschaeden, kohnle-2023-ausfaelle-douglasie-fichte, destatis-2026-genesis-41261-holzeinschlag]
+quellen: [gardiner-2010-destructive-storms, arenhoevel-2017-fichte-thueringen, thueringenforst-2019-geschaeftsbericht-2018, thueringenforst-2022-waldschutzinfo-sturm, tls-2026-schadholz-ursachen, huth-2020-wiederbewaldung-kyrill, baumbach-2024-synopse-baumarteneignung, lwf-2025-merkblatt-14-borkenkaefer, tiebel-2017-strukturelemente-samenausbreitung, tls-2008-holzeinschlag-2007, albrecht-2009-sturmschaden-versuchsflaechen, kaulfuss-2012-sturmrisiko-senken, hanewinkel-2015-windwurfschaeden, kohnle-2023-ausfaelle-douglasie-fichte, destatis-2026-genesis-41261-holzeinschlag, schwerdtfeger-1950-borkenkaefer-eifel]
 ---
 
 # Sturmschäden und Schneebruch
@@ -26,16 +26,16 @@ Vor der Dürre seit 2018 waren Stürme und Schneebruch die großen Schadereignis
 
 | Ereignis | Schadholz Thüringen | Quelle |
 |---|---|---|
-| 1946–1949 Sturm und Borkenkäfer (Raum Schleusingen, Oberhof) | 5 Mio. fm | [arenhoevel-2017-fichte-thueringen, S. 83] |
+| 1946–1949 Sturm und Borkenkäfer (Raum Schleusingen, Oberhof) | 5 Mio. fm; darin Sturm Juni 1946 etwa 1,3 Mio. fm, Stand Mai 1948 2 Mio. fm (siehe `../ereignisse/ereignis-sturm-borkenkaefer-thueringer-wald-1946.md`) | [arenhoevel-2017-fichte-thueringen, S. 83; schwerdtfeger-1950-borkenkaefer-eifel, S. 63] |
 | April 1980 Schneebruch Ostthüringen | 1,5 Mio. fm (teils Kiefer) | [arenhoevel-2017-fichte-thueringen, S. 83] |
-| Dezember 1981 Schneebruch Thüringer Wald | 5 Mio. fm | [arenhoevel-2017-fichte-thueringen, S. 83] |
+| Dezember 1981 Schneebruch Thüringer Wald | 5 Mio. fm (Literatur über 4 bis 5,4 Mio.; siehe `../ereignisse/ereignis-schneebruch-1980-1981.md`) | [arenhoevel-2017-fichte-thueringen, S. 83] |
 | Februar 1990 Vivian/Wiebke | 1 Mio. fm (83 % Fichte) | [arenhoevel-2017-fichte-thueringen, S. 83] |
 | Dezember 1999 Lothar | 0,05 Mio. fm | [arenhoevel-2017-fichte-thueringen, S. 83] |
 | Januar 2007 Kyrill | 3 Mio. fm (88,5 % Fichte); abweichend 2,5 Mio. fm | [arenhoevel-2017-fichte-thueringen, S. 83; tiebel-2017-strukturelemente-samenausbreitung, S. 1; abweichend thueringenforst-2022-waldschutzinfo-sturm, S. 2] |
 | Januar 2018 Friederike | 925.000 fm | [thueringenforst-2022-waldschutzinfo-sturm, S. 2] |
+| Februar 2022 Ylenia/Zeynep/Antonia | etwa 450.000 fm (vorläufig); Einzelheiten `../ereignisse/ereignis-sturmserie-februar-2022.md` | [thueringenforst-2022-waldschutzinfo-sturm, S. 1] |
 
 Amtliche Einschlagsstatistik zum Vergleich (Ursache Wind/Sturm, alle Eigentumsarten, Kalenderjahr, 1.000 m³ ohne Rinde): 2007 3.524,1; 2008 476,7; 2018 955,7; 2019 216,8 [destatis-2026-genesis-41261-holzeinschlag, Tabelle 41261-0012]. Die Statistik zählt das im Kalenderjahr aufgearbeitete Holz aller Stürme, nicht die Schadmenge eines einzelnen Ereignisses (siehe Streitpunkte).
-| Februar 2022 Ylenia/Zeynep/Antonia | etwa 450.000 fm (vorläufig) | [thueringenforst-2022-waldschutzinfo-sturm, S. 1] |
 
 - Sturm- und Schneebruchholz 2018 insgesamt laut Meldewesen von ThüringenForst: 1.142.000 fm (2017: 166.000 fm), 94 % Nadelholz [thueringenforst-2019-geschaeftsbericht-2018, PDF-S. 24, gedruckt S. 44–45]. Die amtliche Statistik nennt für 2018 nur 955.700 m³ ohne Rinde (Wind/Sturm; Schnee/Duft 0) [destatis-2026-genesis-41261-holzeinschlag, Tabelle 41261-0012]; siehe Streitpunkte.
 - Schadholz durch Schnee und Duft laut Einschlagsstatistik 2025: 8.900 m³ [tls-2026-schadholz-ursachen, Tabelle NT000542].

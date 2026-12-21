@@ -45,3 +45,10 @@ Die lange Befallsreihe gibt es nur als Grafik; abgelesene Werte sind Schätzunge
 - Alle Baumarten: Der als gesund eingestufte Waldflächenanteil stieg von 19 % (2024) auf 22 % (2025), der Flächenanteil mit deutlichen Vitalitätsverlusten sank von 48 % auf 41 % (PDF-S. 5 und S. 8, Abb. 2). Der Rückgang beruht vor allem auf dem Ersatz ausgefallener Fichten durch vitalere junge Probebäume (PDF-S. 8).
 - Fichte: deutliche Vitalitätsverluste 41 % (2024) → 28 % (2025) (PDF-S. 12, Abb. 5).
 - Methodik (Abschnitt 5.2.3, PDF-S. 54): Alle WZE-Schätzungen beziehen sich auf die Fläche, nicht auf Stammzahlen; „nur jeder fünfte Baum gesund“ ist keine zulässige Lesart, richtig wäre „nur 20 % der Waldfläche gesund“.
+
+## Ergänzung Immissionen und frühe 1990er Jahre (gelesen 2026-12-21)
+
+- Schwefeleinträge waren nach dem Bericht die Hauptursache der hohen Schäden in den Mittelgebirgswäldern zu Beginn der 1990er Jahre; heute werden kritische Schwellenwerte beim Sulfatschwefel nicht mehr überschritten (PDF-S. 6).
+- Als die WZE Anfang der 1990er Jahre erstmals in Thüringen lief, zeigten viele Fichten- und Kiefernbestände der Mittelgebirgslagen deutliche Vergilbung, zurückgeführt vor allem auf Nährstoffmangel durch Säureeinträge (PDF-S. 10).
+- Bis Mitte der 1990er Jahre war SO2 hauptverantwortlich für die Vitalitätsverluste, besonders bei immergrünen Nadelbäumen der Hoch- und Kammlagen. Anfang der 1990er Jahre wurden an den Stationen im Thüringer Wald (Großer Eisenberg, Dillstädt, Vessertal) über 30 kg Sulfatschwefel je Hektar und Jahr gemessen, heute selten über 5 kg. Die höchsten SO2-Konzentrationen gab es am Großen Eisenberg in den 1990er Jahren; seither sind die Werte an allen Stationen um mehr als 60 % gesunken. Der Rückgang wird u. a. der Rauchgasentschwefelung bei Braunkohle zugeschrieben; die Bodenversauerung wirkt nach (PDF-S. 37–38, Abb. 35).
+- Der Brand vom Juli 2025 im Forstamt Saalfeld-Rudolstadt (rund 82,5 ha) war die größte seit 1990 registrierte Schadfläche eines einzelnen Waldbrandes in Thüringen (PDF-S. 29).
