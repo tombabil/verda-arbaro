@@ -2,9 +2,9 @@
 titel: Kombinierte Verfahren – Zufällen, Vorrücken, Königsbronner Harvester- und Starkholzverfahren
 thema: verfahren
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-21
 geltung: Deutschland, befahrbares Gelände mit Gassenabständen über 20 m (Schwerpunkt Baden-Württemberg, Rheinland-Pfalz)
-quellen: [kieser-teuffel-2002-koenigsbronner-harvesterverfahren, fbz-koenigsbronn-2022-starkholzverfahren, fva-2025-bewertungsmatrix-holzernte, brieger-2021-rueckepferd-vorrueckeraupe, runkel-2022-pferderueckung, lwf-2026-merkblatt-53-schadholzernte]
+quellen: [kieser-teuffel-2002-koenigsbronner-harvesterverfahren, fbz-koenigsbronn-2022-starkholzverfahren, fva-2025-bewertungsmatrix-holzernte, brieger-2021-rueckepferd-vorrueckeraupe, runkel-2022-pferderueckung, lwf-2026-merkblatt-53-schadholzernte, heindl-2007-nadelstarkholz]
 ---
 
 # Kombinierte Verfahren: Zufällen, Vorrücken, Königsbronner Verfahren
@@ -37,7 +37,8 @@ Wenn Rückegassen weiter als etwa 20 m auseinanderliegen, erreicht der Harvester
 |---|---|---|---|
 | Vollernter + motormanuelles Zufällen aus dem Mittelblock | 15 €/Fm | 2,7 Fm/MAS je Person; Investition 851 Tsd. €; Personalkosten 24 % (Harrer et al. 2016) | [fva-2025-bewertungsmatrix-holzernte, Zeile 10] |
 | Vollernter + Vorrücken aus dem Mittelblock | 20 €/Fm | – | [fva-2025-bewertungsmatrix-holzernte, Zeile 11] |
-| Königsbronner Harvesterverfahren | 14 €/Fm (Heindl & Pausch 2007) | – | [fva-2025-bewertungsmatrix-holzernte, Zeile 12] |
+| Königsbronner Harvesterverfahren | 14 €/Fm einschließlich Rücken (Heindl & Pausch 2007) | – | [fva-2025-bewertungsmatrix-holzernte, Zeile 12] |
+| KHV im Originalversuch, ohne Rücken (Fichten-Altholz über Verjüngung) | 9,70 €/Efm bei 1,5 Efm je Baum; 7,22 €/Efm bei 2,5 Efm (Standard-Zufällen 8,61 / 6,58; reiner Harvester 6,36 / 6,95) | Harvester im Kombiverfahren etwa 25 Efm/MAS bei 1,5 Efm, über 30 ab 2 Efm; reiner Harvester höchstens 25,4 | [heindl-2007-nadelstarkholz, S. 7, Tab. 1, Abb. 2] |
 | Königsbronner Starkholzverfahren | 14 €/Fm (FVA 2021); Betrieb Heidenheim 14–16 €/Fm | 5,1 Fm/MAS je Person; Investition 750 Tsd. € | [fva-2025-bewertungsmatrix-holzernte, Zeile 13; fbz-koenigsbronn-2022-starkholzverfahren, Folie 7] |
 | KSV Teilschritte | Fällen 4,5–6 Fm/Std.; Harvester 40–50 Fm/Std.; Bringung 35–40 Fm/Std. | Stückmasse 2,1–2,9 Fm | [fbz-koenigsbronn-2022-starkholzverfahren, Folien 7, 11] |
 | Pflegliche mechanisierte Nadellangholzernte (Harvester + Zufällen) | 17 €/Fm | 5,6 Fm/MAS je Person | [fva-2025-bewertungsmatrix-holzernte, Zeile 16] |
@@ -46,7 +47,7 @@ Wenn Rückegassen weiter als etwa 20 m auseinanderliegen, erreicht der Harvester
 
 ## Streitpunkte
 
-- Die FVA-Matrix weist für einige kombinierte Verfahren (14–15 €/Fm) gleiche oder niedrigere Kosten aus als für den Vollernter bei 20-m-Gassen (15 €/Fm); im Rheinland-Pfälzer Beispiel sind 40-m-Gassen mit Raupe dagegen 8 €/Efm teurer [fva-2025-bewertungsmatrix-holzernte, Zeilen 10–13, 21; runkel-2022-pferderueckung, Tab. 1 S. 14]. Die Werte stammen aus unterschiedlichen Beständen, Stückvolumina und Jahren und sind nicht direkt vergleichbar. Der Kostenunterschied hängt offenbar stark vom Stückvolumen ab: Im Starkholz (KSV, über 2 Fm je Baum) fällt die Zusatzarbeit weniger ins Gewicht als im Stangenholz.
+- Die FVA-Matrix weist für einige kombinierte Verfahren (14–15 €/Fm) gleiche oder niedrigere Kosten aus als für den Vollernter bei 20-m-Gassen (15 €/Fm); im Rheinland-Pfälzer Beispiel sind 40-m-Gassen mit Raupe dagegen 8 €/Efm teurer [fva-2025-bewertungsmatrix-holzernte, Zeilen 10–13, 21; runkel-2022-pferderueckung, Tab. 1 S. 14]. Die Werte stammen aus unterschiedlichen Beständen, Stückvolumina und Jahren und sind nicht direkt vergleichbar. Der Kostenunterschied hängt offenbar stark vom Stückvolumen ab: Im Starkholz (KSV, über 2 Fm je Baum) fällt die Zusatzarbeit weniger ins Gewicht als im Stangenholz. Der Originalversuch zum KHV bestätigt das: Bei 1,5 Efm je Baum war das KHV ohne Rücken rund 3,3 €/Efm teurer als der reine Harvester, ab 2,6 Efm je Baum günstiger, weil der reine Harvester bei 2 Efm je Baum an seine Leistungsgrenze kam [heindl-2007-nadelstarkholz, S. 7, Tab. 1, Abb. 2].
 
 ## Bedeutung für Waldbesitzer
 
@@ -60,5 +61,5 @@ Wer weite Gassen (zum Beispiel für FSC oder zum Bodenschutz) anlegen will, brau
 
 ## Offene Fragen
 
-- Die Originalstudien hinter den FVA-Werten (Harrer et al. 2016, Heindl & Pausch 2007) wurden nicht selbst gelesen.
+- Die Originalstudie Harrer et al. (2016) hinter dem FVA-Wert für Zufällen aus dem Mittelblock wurde nicht selbst gelesen; Heindl & Pausch (2007) ist eingearbeitet. Wie die FVA aus deren Werten ohne Rücken auf 14 €/Fm kommt (Rückekosten, Kostenstand), ist nicht dokumentiert.
 - Unklar bleibt, wie sich die Kosten zwischen schwachem und starkem Holz genau verlaufen.

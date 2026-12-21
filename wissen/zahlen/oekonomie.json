@@ -3282,7 +3282,7 @@
     "quelle": "fva-2025-bewertungsmatrix-holzernte",
     "fundstelle": "Bewertungsmatrix, Kostenspalte",
     "status": "belegt",
-    "anmerkung": "Referenzstudie 2007. geprüft am 20.12.2026: Kostenwert aus Heindl & Pausch 2007 (Kostenstand 2007), von der Matrix 2025 unverändert übernommen."
+    "anmerkung": "Referenzstudie 2007. geprüft am 20.12.2026: Kostenwert aus Heindl & Pausch 2007 (Kostenstand 2007), von der Matrix 2025 unverändert übernommen. Am Original geprüft am 21.12.2026: Die Studie nennt nur Kosten ohne Rücken (9,70 €/Efm bei 1,5 Efm je Baum, 7,22 €/Efm bei 2,5 Efm; heindl-2007-nadelstarkholz, S. 7, Tab. 1); der Wert 14 €/Fm steht so nicht im Original."
   },
   {
     "id": "erntekosten-fva-motormanuell-laubholz",

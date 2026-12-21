@@ -2,9 +2,9 @@
 titel: Herkunftswahl bei Saat und Pflanzung – Thüringer Herkunftsempfehlungen für forstliches Vermehrungsgut
 thema: waldbau
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringen (Herkunftsempfehlungen Stand 01.07.2026)
-quellen: [thueringenforst-2026-herkunftsempfehlungen, tmlnu-2009-positivliste-natura2000-wald, ffk-gotha-2024-bwi4-thueringen]
+quellen: [thueringenforst-2026-herkunftsempfehlungen, tmlnu-2009-positivliste-natura2000-wald, ffk-gotha-2024-bwi4-thueringen, bmvel-2002-fovzv]
 ---
 
 # Herkunftswahl bei Saat und Pflanzung
@@ -17,7 +17,8 @@ Ist die Baumart gewählt, bleibt die Frage, woher Saatgut oder Pflanzen stammen 
 
 - **Herkunftsgebiet:** Gebiet mit annähernd gleichen ökologischen Bedingungen, in dem Bestände einer Art ähnliche Merkmale haben; zusammengesetzt aus bundesweit 46 ökologischen Grundeinheiten. Thüringen ist in 14 Wuchsgebiete gegliedert [thueringenforst-2026-herkunftsempfehlungen, S. 10].
 - **Kategorien:** geprüft (in Feldversuchen überlegen) vor qualifiziert (Samenplantagen, Klonmischungen) vor ausgewählt (zugelassene Erntebestände); DKV-Sonderherkünfte sind zu bevorzugen [ebd., S. 9].
-- **Rechtlicher Rahmen nach Darstellung der Quelle:** § 19 Abs. 2 Nr. 4 ThürWaldG (herkunftsgerechtes Vermehrungsgut als Teil ordnungsgemäßer Forstwirtschaft), FoVG mit Herkunftsgebiets-, Zulassungs- und Durchführungsverordnung [ebd., S. 7]. Der Gesetzeswortlaut wurde hier nicht nachgelesen.
+- **Rechtlicher Rahmen nach Darstellung der Quelle:** § 19 Abs. 2 Nr. 4 ThürWaldG (herkunftsgerechtes Vermehrungsgut als Teil ordnungsgemäßer Forstwirtschaft), FoVG mit Herkunftsgebiets-, Zulassungs- und Durchführungsverordnung [ebd., S. 7]. Die Zulassungsverordnung ist am Wortlaut geprüft: Sie kennt die Kategorien „Ausgewählt“, „Qualifiziert“, „Geprüft“ und „Quellengesichert“; Letztere nur für Vermehrungsgut, das nicht forstlich verwendet wird [bmvel-2002-fovzv, § 1; Anlage 2].
+- **Wann ein Bestand Erntebestand werden kann:** Die Zulassung als „Ausgewählt“ verlangt u. a. ein einziges Herkunftsgebiet, gute Form und Gesundheit, überdurchschnittlichen Zuwachs sowie ein Mindestalter, eine Mindestfläche der Baumart und eine Mindestzahl fruchtender Bäume. Beispiele: Rotbuche 70 Jahre und 2,5 ha (in 500–800 m Höhe 1,0 ha), Fichte und Waldkiefer 60 Jahre und 2,5 ha, Traubeneiche 70 Jahre und 1,0 ha, Bergahorn 50 Jahre und 0,25 ha; jeweils 40 Bäume im Bestand und Ernte von mindestens 20 [bmvel-2002-fovzv, Anlage 1 Kap. I Nr. 1–11 und Tabelle].
 - **Vorgehen:** Baumart wählen, Fläche einem Herkunftsgebiet zuordnen (in Grenzlagen über die Grenzbeschreibung im Anhang), dann nach Rangfolge beschaffen [ebd., S. 9]. In Grenzlagen darf eine präzisierte Herkunft aus dem Nachbargebiet einer unpräzisierten aus dem eigenen vorgezogen werden [ebd., S. 9].
 - **Beschaffung:** Nicht nach Preis entscheiden; fehlt passendes Material, zuerst die Pflanzung verschieben, dann Ersatzherkunft; Lieferpapiere, Stammzertifikate oder DKV-Ursprungsscheine prüfen; Herkunft und Lieferant dokumentieren [ebd., S. 8].
 - **Ausnahmen** nur auf schriftlichen Antrag bei der ThüringenForst-Zentrale [ebd., S. 8].
@@ -55,9 +56,10 @@ Ist die Baumart gewählt, bleibt die Frage, woher Saatgut oder Pflanzen stammen 
 
 - Beim Pflanzen eine Herkunftswahl: „empfohlen“, „Ersatzherkunft“, „ungeeignet“. Nur „empfohlen“ oder „Ersatz“ ist förderfähig. Ein höheres Ausfallrisiko bei ungeeigneter Herkunft ist in der Quelle nur qualitativ begründet (hohe Ausfälle, geringe Stabilität, S. 8); eine Zahl dafür fehlt.
 - Zahl der Herkunftsgebiete je Baumart als Daten (`herkunft-th-*` in `wissen/zahlen/thueringenforst-downloads.json`).
+- Saatguterntebestand als mögliche Einnahme: zulassungsfähig erst ab Mindestalter und Mindestfläche der Baumart (Buche 70 Jahre, 2,5 ha; Fichte 60 Jahre, 2,5 ha) und bei guter Form [bmvel-2002-fovzv, Anlage 1, Tabelle]. Erlöse aus der Saatguternte sind in der Wissensbasis nicht belegt.
 
 ## Offene Fragen
 
 - Quantitative Unterschiede im Anwuchs- oder Wuchserfolg zwischen empfohlenen und ungeeigneten Herkünften in Thüringen sind nicht belegt.
-- Der Gesetzestext von § 19 ThürWaldG und des FoVG wurde hier nicht nachgelesen.
+- Der Gesetzestext von § 19 ThürWaldG und des FoVG wurde hier nicht nachgelesen; die Zulassungsverordnung (FoVZV) ist eingearbeitet.
 - Die vollständigen Ersatzherkunftslisten je Herkunftsgebiet sind nur in der Quelle selbst nachzuschlagen.

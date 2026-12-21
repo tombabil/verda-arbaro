@@ -1617,7 +1617,7 @@
     "quelle": "herbst-2014-bewirtschaftung-buche-egu",
     "fundstelle": "Abstract",
     "status": "belegt",
-    "anmerkung": "Ungenutzt (Hainich) 483 g C/m²/a; Unterschied nicht signifikant."
+    "anmerkung": "Ungenutzt (Hainich) 483 g C/m²/a; Unterschied nicht signifikant. Die begutachtete Fassung (herbst-2015-managed-unmanaged-beech, S. 4–5, Tab. 3) bestätigt für sieben gemeinsame Jahre keinen signifikanten Unterschied (p = 0,56), nennt die Mittelwerte aber nur in Abb. 2."
   },
   {
     "id": "bo-hai-gpp-2018",
@@ -1638,9 +1638,9 @@
     "einheit": "t C/ha/a",
     "geltung": "gemäßigte und boreale Zone",
     "quelle": "luyssaert-2008-old-growth-senken",
-    "fundstelle": "Abstract; Wert nach Gundersen et al. 2021",
+    "fundstelle": "S. 213, Abb. 1a",
     "status": "umstritten",
-    "anmerkung": "± 0,8; Gundersen et al. 2021 halten den Wert für mindestens ein Drittel zu hoch."
+    "anmerkung": "± 0,8; davon Stamm 0,4, grobes Totholz 0,7, Wurzeln und Boden rund 1,3 t C/ha/a. Am Original geprüft am 21.12.2026 (bisher nur Abstract und Sekundärangabe). Gegenwert derselben Datenbank: 1,6 ± 0,6 (12 Bestände über 200 Jahre), unbewirtschaftet 1,3 ± 0,6 t C/ha/a [gundersen-2021-old-growth-ueberschaetzt, S. E21]."
   },
   {
     "id": "bo-nir-raumdichte-fichte",
@@ -2690,5 +2690,288 @@
     "fundstelle": "S. 89, Tab. 19",
     "status": "belegt",
     "anmerkung": "Hainich 0,7, Hohe Schrecke 1,0, Vessertal 2,8 t C/(ha·a); bei Nutzung −0,9, −0,3 und 0,04."
+  },
+  {
+    "id": "bo-hainich-senke-2000-eddy",
+    "groesse": "Netto-Ökosystemaufnahme Hainich (Eddy-Kovarianz), Jahr 2000",
+    "wert": 494,
+    "spanne": [
+      480,
+      510
+    ],
+    "einheit": "g C/m²/a",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen, Hainich (DE-Hai, ungenutzter Buchenmischwald)",
+    "quelle": "knohl-2003-carbon-uptake-hainich",
+    "fundstelle": "S. 162–163, Abb. 8–9",
+    "status": "umstritten",
+    "anmerkung": "2001: 490 g C/m²/a. Spanne: Jahresbilanz 2000 bei realistischen Schwellen der Schubspannungsgeschwindigkeit; Nachtlückenfüllung < ± 50 g C/m²/a. Ökosystematmung 1086 (2001: 1050), Bruttoassimilation 1580 (1540) g C/m²/a. Advektion am Hang umstritten (mund-2006-hainich-bilanz-egu)."
+  },
+  {
+    "id": "bo-hainich-nettoaufnahmetage",
+    "groesse": "Tage mit Netto-CO2-Aufnahme (24 h) im Hainich",
+    "spanne": [
+      157,
+      177
+    ],
+    "einheit": "Tage/a",
+    "bezugsjahr": 2001,
+    "geltung": "Thüringen, Hainich (DE-Hai)",
+    "quelle": "knohl-2003-carbon-uptake-hainich",
+    "fundstelle": "S. 161",
+    "status": "belegt",
+    "anmerkung": "177 Tage (2000), 157 Tage (2001); Zeitraum mit Lufttemperatur über 5 °C 208 bzw. 196 Tage. Abb. 8 nennt für 2001 abweichend 152 Tage."
+  },
+  {
+    "id": "bo-hai-lnf-nep-streuung",
+    "groesse": "Standardabweichung der jährlichen Netto-Ökosystemproduktion, ungenutzt (Hainich) gegen bewirtschaftet (Leinefelde)",
+    "wert": 70,
+    "einheit": "g C/m²/a",
+    "geltung": "Thüringen, Hainich und Leinefelde, 7 gemeinsame Jahre 2003–2006, 2010–2012",
+    "quelle": "herbst-2015-managed-unmanaged-beech",
+    "fundstelle": "S. 3, Abb. 2",
+    "status": "belegt",
+    "anmerkung": "Hainich 70, Leinefelde 119 g C/m²/a; Mittelwerte nicht signifikant verschieden (p = 0,56). Tiefstwerte in Mastjahren mit kaltem Austrieb (2004, 2011)."
+  },
+  {
+    "id": "bo-hai-lnf-verdunstung",
+    "groesse": "Mittlere jährliche Evapotranspiration, ungenutzter (Hainich) gegen bewirtschafteten Buchenwald (Leinefelde)",
+    "wert": 549,
+    "spanne": [
+      476,
+      604
+    ],
+    "einheit": "mm/a",
+    "geltung": "Thüringen, Hainich (ungenutzt)",
+    "quelle": "herbst-2015-managed-unmanaged-beech",
+    "fundstelle": "S. 4, Abb. 5, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Leinefelde 503 mm/a (461–559); Unterschied signifikant, vermutlich höhere Interzeption im dichteren Kronendach (Blattflächenindex 5,1 gegen 4,2)."
+  },
+  {
+    "id": "bo-hai-boden-c-festlegung",
+    "groesse": "Kohlenstofffestlegung im Boden, Hainich 2004–2009",
+    "wert": 65,
+    "einheit": "g C/m²/a",
+    "bezugsjahr": 2009,
+    "geltung": "Thüringen, Hainich (DE-Hai)",
+    "quelle": "herbst-2015-managed-unmanaged-beech",
+    "fundstelle": "S. 3 (nach Schrumpf et al. 2014)",
+    "status": "belegt",
+    "anmerkung": "65 ± 29 g C/m²/a (Art des Streuungsmaßes im Text nicht benannt). Sekundär zitiert, Original (Schrumpf et al. 2014, PLoS ONE) nicht gelesen."
+  },
+  {
+    "id": "bo-old-growth-senke-gundersen",
+    "groesse": "Netto-Ökosystemproduktion von Wäldern über 200 Jahre, Neuauswertung der Luyssaert-Datenbank",
+    "wert": 1.6,
+    "spanne": [
+      1.0,
+      2.2
+    ],
+    "einheit": "t C/ha/a",
+    "geltung": "gemäßigte und boreale Zone (12 Bestände)",
+    "quelle": "gundersen-2021-old-growth-ueberschaetzt",
+    "fundstelle": "S. E21",
+    "status": "umstritten",
+    "anmerkung": "± 0,6; die 10 unbewirtschafteten Bestände darunter 1,3 ± 0,6 t C/ha/a. Gegenposition: luyssaert-2008-old-growth-senken (2,4 ± 0,8); Antwort der Originalautoren S. E24–E25."
+  },
+  {
+    "id": "bo-bze-auflage-c-2006",
+    "groesse": "Kohlenstoff in der Humusauflage, Mittel BZE II",
+    "wert": 18.8,
+    "einheit": "t C/ha",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, Waldböden ohne Moore",
+    "quelle": "grueneberg-2014-bodenkohlenstoff-deutschland",
+    "fundstelle": "Ergebnisse, Abschnitt Humusauflage",
+    "status": "belegt",
+    "anmerkung": "BZE I 19,0 t C/ha; Änderung −0,02 ± 0,02 t C/ha/a, nicht signifikant. Nach Baumart 6,2 (sonstiges Laubholz) bis 27,1 t C/ha (Fichte)."
+  },
+  {
+    "id": "bo-bze-mineralboden-c-0-30-mittel",
+    "groesse": "Kohlenstoff im Mineralboden 0–30 cm, Mittel BZE II",
+    "wert": 61.8,
+    "einheit": "t C/ha",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, Waldböden ohne Moore",
+    "quelle": "grueneberg-2014-bodenkohlenstoff-deutschland",
+    "fundstelle": "Abstract; Ergebnisse, Abschnitt Mineralboden",
+    "status": "belegt",
+    "anmerkung": "± 3,7; BZE I 55,6 ± 3,4 t C/ha."
+  },
+  {
+    "id": "bo-bze-mineralboden-c-zunahme",
+    "groesse": "Kohlenstoffzunahme im Mineralboden 0–30 cm, BZE I → BZE II",
+    "wert": 0.41,
+    "einheit": "t C/ha/a",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland, Waldböden ohne Moore",
+    "quelle": "grueneberg-2014-bodenkohlenstoff-deutschland",
+    "fundstelle": "Abstract; Ergebnisse, Abschnitt Mineralboden",
+    "status": "belegt",
+    "anmerkung": "± 0,03 (Gesamtunsicherheit 0,11) t C/ha/a; stark auf sandigen Tieflandböden, gering oder negativ auf tonigen und kalkhaltigen Böden. Bis 90 cm einschließlich Auflage nennt wellbrock-2016-bze2-thuenen-report-43 0,75 t C/ha/a."
+  },
+  {
+    "id": "bo-ernte-senkenverlust-je-t-c",
+    "groesse": "Minderung der Netto-Waldsenke je zusätzlich geernteter Tonne Kohlenstoff",
+    "wert": 2.2,
+    "spanne": [
+      1.7,
+      2.6
+    ],
+    "einheit": "t C/t C",
+    "geltung": "Finnland, Szenarien 2015–2044 (Modell MELA)",
+    "quelle": "soimakallio-2021-sequestration-substitution",
+    "fundstelle": "S. 6, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Mittelwerte der drei Szenarienvergleiche 1,7 / 2,6 / 2,2; 95-%-Spannen 0,8–3,1. Netto-Mehrbelastung der Atmosphäre 0,8–1,5 t C-Äq. je t C Mehrernte, Wahrscheinlichkeit 97–100 %. Boreal; Übertragung nach Mitteleuropa nur der Richtung nach."
+  },
+  {
+    "id": "bo-subst-marktebene-mittel",
+    "groesse": "Verdrängungsfaktor auf Marktebene (vermiedener fossiler C je t C im geernteten Holz), Basisszenarien",
+    "wert": 0.55,
+    "spanne": [
+      0.27,
+      1.16
+    ],
+    "einheit": "t C/t C",
+    "geltung": "international (44 Studien, überwiegend Europa)",
+    "quelle": "hurmekoski-2021-substitution-marktebene",
+    "fundstelle": "S. 8, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "13 Beobachtungen ohne überlappende Datenquellen; mit Überlappung 0,61. Produktmittel zum Vergleich 1,2 (Leskinen et al. 2018). Stark kontextabhängig, sinkt mit Dekarbonisierung."
+  },
+  {
+    "id": "bo-subst-holzbau-gebaeude-gegen-bauteil",
+    "groesse": "Minderung der Substitutionswirkung im EU-Wohnungsbau nach Gebäudeansatz gegenüber Bauteilansatz",
+    "spanne": [
+      70,
+      84
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2050,
+    "geltung": "EU-27, Wohnungsbau, Szenarien bis 2050, nur Bauphase",
+    "quelle": "yang-2026-substitution-holzbau-eu",
+    "fundstelle": "Abstract; S. 690, 693",
+    "status": "belegt",
+    "anmerkung": "Gilt für den Vergleich zweier Rechenwege, nicht für Substitution allgemein. Gebäudefaktoren: Mehrgeschosser Leichtbau −1,72, Massivholz −0,60; Einfamilienhaus Leichtbau −0,87, massiv −0,32 t C/t C."
+  },
+  {
+    "id": "bo-dicke-baeume-anteil-biomasse-global",
+    "groesse": "Anteil der oberirdischen lebenden Biomasse im dicksten 1 % der Bäume",
+    "wert": 50,
+    "einheit": "%",
+    "geltung": "48 Großflächen weltweit (ForestGEO); gemäßigte Zone 38 %, Buchen-Urwald Žofín 56 %",
+    "quelle": "lutz-2018-dicke-baeume-global",
+    "fundstelle": "Abstract; Tab. 1–2",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung auf Hektarebene 26 %. Bäume ab 60 cm BHD tragen 41 %; gemäßigte Zone 24 Bäume/ha ab 60 cm, Žofín 41/ha bei 248 t Biomasse/ha."
+  },
+  {
+    "id": "bo-gasse-erholung-kalk-braunerde",
+    "groesse": "Dauer bis zur Erholung der Bodenstruktur in der Fahrspur (Gasdiffusion, CO₂) auf Kalk-Braunerde",
+    "spanne": [
+      10,
+      20
+    ],
+    "einheit": "Jahre",
+    "geltung": "Göttinger Wald, Buchenbestände auf Kalkstein, tonreich, biologisch aktiv",
+    "quelle": "ebeling-2016-structural-recovery-skid-trails",
+    "fundstelle": "Zusammenfassung, S. 74; S. 78",
+    "status": "belegt",
+    "anmerkung": "Unechte Zeitreihe 10/20/30/40 Jahre; nach 10 Jahren Gasdiffusion in der Spur halb so hoch wie im Bestand, ab 20 Jahren kein gesicherter Unterschied. Ein Vortrag (gaertig-2023) nennt für denselben Raum Index 1,0 erst nach 30 Jahren."
+  },
+  {
+    "id": "bo-gasse-erholung-sand-podsol",
+    "groesse": "Erholung der Bodenstruktur in der Fahrspur auf lehmig-sandigem Podsol nach 40 Jahren",
+    "wert": 40,
+    "einheit": "Jahre (noch nicht erholt)",
+    "geltung": "Lüneburger Heide, Podsole aus Geschiebesand, Buche",
+    "quelle": "ebeling-2016-structural-recovery-skid-trails",
+    "fundstelle": "Zusammenfassung; S. 78",
+    "status": "belegt",
+    "anmerkung": "Untergrenze: nach 40 Jahren Gasdiffusion in der Spur weiterhin gesichert geringer als im Bestand."
+  },
+  {
+    "id": "bo-gasse-keine-erholung-schluff",
+    "groesse": "Zeitraum ohne Erholung von Gasdiffusion und Wurzeldichte unter der Fahrspur ab 4 cm Tiefe",
+    "wert": 14,
+    "einheit": "Jahre",
+    "geltung": "schluffige Lehme, Baden-Württemberg, Maschinen von 6–20 t",
+    "quelle": "vonwilpert-2006-soil-compaction-recovery",
+    "fundstelle": "Zusammenfassung, S. 129",
+    "status": "belegt",
+    "anmerkung": "Vorstudie mit wenigen Gassen. In Ettenheim nach 18 Jahren Oberboden wie im Bestand, nach 24 Jahren Wurzeldichte nur unter 54 cm noch verringert."
+  },
+  {
+    "id": "bo-reisig-spurtiefe-minderung-15kg",
+    "groesse": "Minderung der Spurtiefe durch 15 kg/m² frisches Reisig gegenüber ohne Reisig",
+    "wert": 70,
+    "einheit": "%",
+    "geltung": "Feldversuch New Brunswick (Kanada), schluffiger Boden, Forwarder 35,8 t, drei Fahrzyklen",
+    "quelle": "poltorak-2018-reisigmatten-bodenverlagerung",
+    "fundstelle": "Abschnitt 3.3",
+    "status": "belegt",
+    "anmerkung": "5 kg/m²: −4 %, 10 kg/m²: −31 %, 20 kg/m²: −82 % (mittlere Spurtiefe 6 cm). Verdrängte Bodenfläche −0/14/71/91 %. 20 kg/m² frisch entsprachen gut 10 kg/m² trocken."
+  },
+  {
+    "id": "bo-buche-bodenpsi-wachstumsstopp",
+    "groesse": "Bodenwasserpotenzial, ab dem die Altbuche dauerhaft schrumpft und nicht mehr wächst (Stressstufe II)",
+    "wert": -0.2,
+    "einheit": "MPa",
+    "geltung": "neun Buchenbestände Schweiz, Dürre 2018",
+    "quelle": "walthert-2021-buche-stressschwellen",
+    "fundstelle": "Abschnitte 3.3 und 4.1",
+    "status": "belegt",
+    "anmerkung": "Blattwasserpotenzial vor Sonnenaufgang −0,4 MPa. Zwischen −0,2 und −0,8 MPa sinkt die Wasseraufnahme aus allen Tiefen um 97 %."
+  },
+  {
+    "id": "bo-buche-bodenpsi-laubfall",
+    "groesse": "Bodenwasserpotenzial, ab dem bei Altbuchen Embolie und vorzeitiger Laubfall einsetzen (Stressstufe III)",
+    "wert": -0.8,
+    "einheit": "MPa",
+    "geltung": "neun Buchenbestände Schweiz, Dürre 2018",
+    "quelle": "walthert-2021-buche-stressschwellen",
+    "fundstelle": "Abschnitt 4.1; Abb. 1",
+    "status": "belegt",
+    "anmerkung": "Blattwasserpotenzial −1,3 bis −2,1 MPa. Vorzeitiger Laubfall nur auf flachgründigen Böden (0,8–1,8 m)."
+  },
+  {
+    "id": "bo-buche-bodenpsi-kronensterben",
+    "groesse": "Bodenwasserpotenzial, ab dem bei Altbuchen Kronenabsterben einsetzt (Stressstufe IV)",
+    "wert": -1.4,
+    "einheit": "MPa",
+    "geltung": "neun Buchenbestände Schweiz, Dürre 2018",
+    "quelle": "walthert-2021-buche-stressschwellen",
+    "fundstelle": "Abschnitt 4.1",
+    "status": "belegt",
+    "anmerkung": "Stufe IV bis −1,9 MPa Boden (Blatt −2,1 bis −2,8 MPa). Ein Monat in Stufe III–V genügte 2018 für deutliches Kronenabsterben im Folgejahr; Welkepunkt bei etwa −2,2 MPa."
+  },
+  {
+    "id": "bo-hainich-wasseraufnahme-tag",
+    "groesse": "Tägliche Wasseraufnahme aus 0–0,7 m in der Austrocknungsphase, Baumgruppen im Hainich",
+    "wert": 2.8,
+    "spanne": [
+      2.6,
+      3.0
+    ],
+    "einheit": "mm/Tag",
+    "bezugsjahr": 2009,
+    "geltung": "Nationalpark Hainich, Muschelkalk mit Löss, Buche, Linde, Esche",
+    "quelle": "meissner-2012-soil-water-partitioning",
+    "fundstelle": "S. 3469",
+    "status": "belegt",
+    "anmerkung": "Buche 2,6, Linde 2,9, Esche 3,0, Mischgruppen 2,8 mm/Tag; kein gesicherter Unterschied. Hauptaufnahmetiefe Buche 0,3–0,5 m, Esche 0,5–0,7 m."
+  },
+  {
+    "id": "bo-streu-wasserspeicher-je-cm",
+    "groesse": "Kapillare Wasserspeicherung der Streuschicht (L) je cm Dicke, Buche",
+    "wert": 1.6,
+    "einheit": "mm je cm",
+    "geltung": "Beskiden (Polen), saure Braunerden; Labormessung an Monolithen",
+    "quelle": "ilek-2015-humusauflage-wasserspeicher",
+    "fundstelle": "Zusammenfassung, S. 187; S. 194",
+    "status": "belegt",
+    "anmerkung": "Tanne 2,8, Fichte 4,4 mm je cm (Fichte aus älterer Arbeit derselben Gruppe). Of/Oh-Schicht unter Buche ebenfalls am geringsten."
   }
 ]

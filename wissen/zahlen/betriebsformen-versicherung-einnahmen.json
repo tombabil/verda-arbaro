@@ -943,5 +943,20 @@
   "fundstelle": "Abschnitt 3.1, S. 4",
   "status": "belegt",
   "anmerkung": "kein Marktpreis für Waldzertifikate"
+ },
+ {
+  "id": "bvei-stiftung-naturschutz-entgelt-je-ha",
+  "groesse": "Jährliches Stiftungsbudget für Waldnaturschutz je ha Maßnahmenfläche (Hochrechnung Deutschland)",
+  "spanne": [
+   200,
+   220
+  ],
+  "einheit": "€/ha·a",
+  "bezugsjahr": 2016,
+  "geltung": "Deutschland, Stiftungen mit Waldnaturschutz gegen Entgelt",
+  "quelle": "kownatzki-2018-naturschutz-gegen-entgelt",
+  "fundstelle": "S. 35",
+  "status": "schaetzung",
+  "anmerkung": "Hochrechnung aus 38 Befragten bei angenommenem Rücklauf von 10–20 %. Einzelne Stiftungen zahlen unter 50 bis über 1.000 €/ha·a (S. 24); im Mittel 1.100 € je Vertrag; Laufzeit meist bis 5 Jahre (S. 21)."
  }
 ]

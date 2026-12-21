@@ -2289,5 +2289,41 @@
   "quelle": "schmidt-2016-forstlicher-wegebau-sachsen",
   "fundstelle": "S. 2",
   "status": "schaetzung"
+ },
+ {
+  "id": "ve-komb-khv-kosten-heindl-1-5efm",
+  "groesse": "Kosten Zufällen und Aufarbeiten im Königsbronner Harvesterverfahren bei 1,5 Efm je Baum (ohne Rücken)",
+  "wert": 9.7,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2007,
+  "geltung": "Fichten-Altbestand über Naturverjüngung, Großhaager Forst (Bayern); Harvester Valmet 941",
+  "quelle": "heindl-2007-nadelstarkholz",
+  "fundstelle": "S. 7, Tab. 1",
+  "status": "belegt",
+  "anmerkung": "Zufällen 3,70 + Aufarbeiten 6,00 €/Efm. Zum Vergleich: Standard-Zufällen 8,61, reiner Harvester 6,36 €/Efm. Kostensätze 35 €/h Waldarbeiter, 160 €/MAS Harvester. Die 14 €/Fm der FVA-Matrix enthalten zusätzlich das Rücken."
+ },
+ {
+  "id": "ve-komb-khv-kosten-heindl-2-5efm",
+  "groesse": "Kosten Zufällen und Aufarbeiten im Königsbronner Harvesterverfahren bei 2,5 Efm je Baum (ohne Rücken)",
+  "wert": 7.22,
+  "einheit": "€/Efm",
+  "bezugsjahr": 2007,
+  "geltung": "Fichten-Altbestand über Naturverjüngung, Großhaager Forst (Bayern); Harvester Valmet 941",
+  "quelle": "heindl-2007-nadelstarkholz",
+  "fundstelle": "S. 7, Tab. 1",
+  "status": "belegt",
+  "anmerkung": "Zufällen 2,53 + Aufarbeiten 4,69 €/Efm. Standard-Zufällen 6,58, reiner Harvester 6,95 €/Efm; ab 2,6 Efm je Baum ist das KHV günstiger als der reine Harvester."
+ },
+ {
+  "id": "ve-komb-khv-harvester-leistung-heindl",
+  "groesse": "Harvesterleistung im Kombiverfahren bei 1,5 Efm je Baum",
+  "wert": 25,
+  "einheit": "Efm/MAS",
+  "bezugsjahr": 2007,
+  "geltung": "Fichten-Altbestand, Großhaager Forst (Bayern); Valmet 941",
+  "quelle": "heindl-2007-nadelstarkholz",
+  "fundstelle": "S. 7, Abb. 2",
+  "status": "belegt",
+  "anmerkung": "Reiner Harvester 22,5 Efm/MAS, Maximum 25,4 Efm/MAS bei 2 Efm je Baum; Kombiverfahren ab 2 Efm je Baum über 30 Efm/MAS. Leistungen um Faktor 1,5 nach unten korrigiert, 20 % allgemeine Zeiten."
  }
 ]

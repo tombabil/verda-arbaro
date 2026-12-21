@@ -2,9 +2,9 @@
 titel: Bodenleben, Verdichtung und Kahlschlag – Regenwürmer, Mykorrhiza, Erholung befahrener Böden, Boden nach Ernte und Bodenbearbeitung
 thema: boden
 status: umstritten
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Mitteleuropa und gemäßigte Zone; Messungen aus Dänemark, Bayern, Baden-Württemberg, Niedersachsen und dem Hainich
-quellen: [schelfhout-2017-baumart-regenwuermer, wellbrock-2016-bze2-thuenen-report-43, reif-2014-waldkalkung-naturschutz, danzberger-2023-mykorrhiza-trockenheit, jacob-2010-hainich-streu-naehrstoffe, schaeffer-2022-verdichtung-erholung, gaertig-2023-physikalischer-bodenschutz, hartmann-2017-aktive-regeneration-bodenschaeden, schack-kirchner-2015-dbu-regeneration-waldboeden, mayer-2020-tamm-review-bodenkohlenstoff, achat-2015-biomasseernte-bodenkohlenstoff, james-harrison-2016-ernte-bodenkohlenstoff, klinck-2013-fichten-kahlschlag-stoffaustrag]
+quellen: [schelfhout-2017-baumart-regenwuermer, wellbrock-2016-bze2-thuenen-report-43, reif-2014-waldkalkung-naturschutz, danzberger-2023-mykorrhiza-trockenheit, jacob-2010-hainich-streu-naehrstoffe, schaeffer-2022-verdichtung-erholung, gaertig-2023-physikalischer-bodenschutz, hartmann-2017-aktive-regeneration-bodenschaeden, schack-kirchner-2015-dbu-regeneration-waldboeden, mayer-2020-tamm-review-bodenkohlenstoff, achat-2015-biomasseernte-bodenkohlenstoff, james-harrison-2016-ernte-bodenkohlenstoff, klinck-2013-fichten-kahlschlag-stoffaustrag, ebeling-2016-structural-recovery-skid-trails, vonwilpert-2006-soil-compaction-recovery, dearmond-2019-verdichtung-30-jahre, cambi-2015-schwerverkehr-waldboden]
 ---
 
 # Bodenleben, Verdichtung und Kahlschlag
@@ -40,7 +40,10 @@ Dieser Eintrag ergänzt `../verfahren/feinerschliessung-rueckegassen-bodenschutz
 Der vorhandene Eintrag nennt für die Regeneration „Jahre bis Jahrzehnte“ (FVA 2017) und „Jahrzehnte bis Jahrhunderte“ (DBU 2015) [hartmann-2017-aktive-regeneration-bodenschaeden; schack-kirchner-2015-dbu-regeneration-waldboeden]. Neuere Messungen:
 - 11 Standorte in Baden-Württemberg (Schluff und Lehm), 6–37 Jahre nach Befahrung: Erholung nur in den obersten etwa 10 cm und erst ab etwa 10 Jahren; bis 35 cm Tiefe bleiben Makroporen und Gasdiffusion verringert, bis etwa 12 Jahre unter 50 % der Kontrolle; Feinwurzeln auch nach über 30 Jahren signifikant seltener [schaeffer-2022-verdichtung-erholung].
 - Göttinger Wald (Kalk, Mull, pH 6,5): Regenerationsindex der Fahrspur 0,4–0,6 nach 10 Jahren, etwa 1,0 nach 30 Jahren; saurer Heidestandort (rohhumusartiger Moder, pH 4,1): 0,5–0,6 nach 30–40 Jahren (nach Ebeling et al. 2017) [gaertig-2023-physikalischer-bodenschutz]. Regelmäßige Befahrung derselben Gasse alle 5–10 Jahre führt auf allen Standorten zu dauerhaftem Funktionsverlust [ebenda, Folie S. 22].
-- Zitiert in Schäffer (2022): auf Kalk-Braunerden Erholung nach 10–20 Jahren, auf einem lehmig-sandigen Podsol nach 40 Jahren noch nicht [schaeffer-2022-verdichtung-erholung, S. 2].
+- Zitiert in Schäffer (2022): auf Kalk-Braunerden Erholung nach 10–20 Jahren, auf einem lehmig-sandigen Podsol nach 40 Jahren noch nicht [schaeffer-2022-verdichtung-erholung, S. 2]. An der Originalarbeit bestätigt: Im Göttinger Wald war die Gasdiffusion in der Fahrspur nach 10 Jahren halb so hoch wie im Bestand, ab 20 Jahren gab es keine gesicherten Unterschiede mehr; in der Heide (Podsol) war sie nach 40 Jahren noch deutlich verringert; im Solling (Löss über Sandstein) waren die Befahrungsfolgen schon nach 10 Jahren gering [ebeling-2016-structural-recovery-skid-trails, Zusammenfassung, S. 74; S. 78]. Regenwurmlosung fand sich im Göttinger Wald an rund 30 %, im Solling an etwa 10 % der unbefahrenen Punkte; die Lagerungsdichte allein zeigt die Erholung nicht an [ebenda, Tab. 2, S. 77; S. 80].
+- Abgleich: Nach der Originalarbeit ist der Göttinger Wald nach 20 Jahren erholt (kein gesicherter Unterschied mehr). Der Vortrag von Gaertig nennt für denselben Raum einen Regenerationsindex von etwa 1,0 erst nach 30 Jahren (nach einer Arbeit von 2017). Das widerspricht sich nicht zwingend (Signifikanz gegenüber Index), die Spanne 10–30 Jahre für Kalkböden ist daher die ehrlichere Angabe.
+- Ältere Vorstudie auf schluffigen Lehmen (Baden-Württemberg): bis 14 Jahre nach Befahrung keine Erholung von Gasdiffusion und Wurzeln unter der Fahrspur ab 4 cm Tiefe; nach 18 Jahren Oberboden wie im Bestand, nach 24 Jahren Wurzeln nur noch unter 54 cm verringert [vonwilpert-2006-soil-compaction-recovery, Zusammenfassung, S. 129].
+- Auf schwerem tropischem Ton waren 30 Jahre nach der Befahrung nur die obersten 5 cm erholt [dearmond-2019-verdichtung-30-jahre, Zusammenfassung]. Verdichtete Böden geben nach einer Übersicht bis zu 40-mal mehr Lachgas ab und nehmen bis zu 90 % weniger Methan auf [cambi-2015-schwerverkehr-waldboden, S. 131].
 
 ### Kahlschlag, Ernte und Bodenbearbeitung
 
@@ -90,4 +93,4 @@ Nährstoffe nach Kahlschlag: Nach einem 1-ha-Kahlschlag im Fichtenbestand des So
 
 - Belegte Wirkung der Mykorrhiza auf Verjüngungserfolg und Dürreresistenz in Zahlen.
 - Wechsel der Pilzgemeinschaft beim Umbau Fichte → Douglasie oder Buche: nur Abstracts gelesen, keine verwertbaren Zahlen.
-- Erholungszeiten verdichteter Böden speziell auf Thüringer Muschelkalk.
+- Erholungszeiten verdichteter Böden speziell auf Thüringer Muschelkalk. Nächste Entsprechung sind die Kalk-Braunerden des Göttinger Waldes (10–20 Jahre) [ebeling-2016-structural-recovery-skid-trails, S. 78]; Thüringer Messungen fehlen.
