@@ -30,3 +30,5 @@ Langzeitdaten eines einzelnen Muffelvorkommens: Zuwachs, Geschlechterverhältnis
 ## Grenzen
 
 Ein einzelnes Vorkommen in Rheinland-Pfalz; Übertragbarkeit auf Thüringen offen. Lizenz nicht angegeben.
+
+Ergänzung 21.12.2026 (Faktencheck Runde 3, Block S; Seitenzahlen des Berichts): S. 6: Tiere einer zweiten Lieferung 1960 waren schwächer und heller, starben zum Teil rasch und schälten junge Buchen; ein Schaf und ein Lamm entkamen. S. 23: Schäl- und Schlagschäden nur bis in die 1980er Jahre bekannt, die waldbaulichen Gutachten seit 1989 weisen keine mehr nach. S. 25–26: Muffelwild gilt als störungsempfindlich (Tourismus, Hunde); bei Drückjagden entfernt es sich weiter als Rehwild, kehrt aber nach wenigen Tagen zurück. S. 28: Die Moderhinkeerreger würden über feuchten Boden übertragen und stürben ab, wenn sie über ein Jahr im Boden liegen oder länger Luftsauerstoff ausgesetzt sind (ohne Literaturbeleg).

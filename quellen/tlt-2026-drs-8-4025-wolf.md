@@ -26,7 +26,7 @@ Jüngste umfassende amtliche Auskunft des Landes zum Wolf (Stand 03.07.2026).
 - Fragen 3–4: Der Bund meldete 2025 für die kontinentale Region einen günstigen Erhaltungszustand auf Basis von 286 Territorien (2023/24); das Land sieht darin einen Richtwert und verweist auf die EuGH-Rechtsprechung zur lokalen Ebene.
 - Frage 5: Monitoring durch das Kompetenzzentrum Wolf, Biber, Luchs im Ministerium, unterstützt von ThüringenForst und Ehrenamtlichen aus Forst und Jagd.
 - Frage 7: Getötete Nutztiere 2017–2025 nach Art; 2025: 111 Schafe (alle ohne Optimalschutz), 7 Ziegen, 18 Rinder, 7 Pferde, 41 Gatterwild; Schadensfälle mit Antrag 2025: 54. Ein optimaler Schutz ist bisher nur für Schafe und Ziegen definiert.
-- Fragen 8–11: Geplant ist eine Jagdzeit 1. Juli bis 31. Oktober nach Maßgabe eines Managementplans; eine reguläre Bejagung oder Quotenjagd ist wegen des geringen Bestands derzeit nicht beabsichtigt; anlasslose Bejagung senke das Rissgeschehen nicht signifikant.
+- Fragen 8–11: Geplant ist eine Jagdzeit 1. Juli bis 31. Oktober nach Maßgabe eines Managementplans (Frage 8); sie soll „zu einem künftigen Zeitpunkt, wenn dies als notwendig angesehen wird“, die Regulierung des Wolfsbestands ermöglichen (Frage 9); Altersklassen Jungwolf, Jährling, Altwolf (Frage 10); Umsetzung über die Jagdzeitenverordnung und einen Managementplan nach Bundesrecht (Frage 11). Eine Aussage, reguläre Bejagung oder Quotenjagd sei nicht beabsichtigt oder senke Risse nicht, enthalten die Antworten nicht (am Original nachgelesen am 21.12.2026).
 
 ## Grenzen
 

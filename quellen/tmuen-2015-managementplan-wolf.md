@@ -28,4 +28,4 @@ Historische Grundlage des Thüringer Wolfsmanagements; Vorläufer des nach § 22
 
 ## Grenzen
 
-Veraltet (Rechtsstand vor 2026, Fördergebiet inzwischen landesweit). Ob es eine spätere Fassung gibt, ist ungeklärt; der Landtag bat 2025 um Evaluierung.
+Veraltet (Rechtsstand vor 2026, Fördergebiet inzwischen landesweit). Nachfolger ist die Fortschreibung vom August 2025 (`tmuenf-2025-managementplan-wolf`); der Landtag hatte 2025 um Evaluierung gebeten.

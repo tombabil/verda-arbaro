@@ -50,6 +50,12 @@ Geltende Thüringer Förderrichtlinie für den Wald (in Kraft am Tag nach der Un
 - B 2 b und d (PDF-S. 6): Zum geförderten Wegebau gehören notwendige Anlagen wie Durchlässe und Brücken sowie Maßnahmen der Landschaftspflege, des vorbeugenden Hochwasserschutzes und des Naturschutzes; Anlage 1: bis 70 % (PDF-S. 31).
 - G (PDF-S. 16–17): Investive Waldumweltmaßnahmen (GAP-Strategieplan EL-0408-01): Renaturierung und Revitalisierung von Waldlebensraumtypen, Biotopen und Habitaten; Neuanlage, Sicherung, Entwicklung und Pflege von Lebensraumtypen, Biotopen und Habitaten im Wald; spezielle Waldstrukturen aus Artenschutzgründen; Sicherung wertvoller Strukturelemente; begleitende Planung. Ausgeschlossen: gesetzlich verpflichtende Vorhaben, Ausgleichs- und Ersatzmaßnahmen nach § 14 BNatSchG, laufende Unterhaltung, Vorhaben mit signifikanter Steigerung des wirtschaftlichen Werts. Voraussetzung: Die Vorhaben entsprechen bestätigten Fachplanungen (z. B. Fachbeitrag Wald zum Natura-2000-Managementplan) oder werden von unterer Naturschutzbehörde und Forstministerium bestätigt; ab 50 ha Betriebsgröße Waldbewirtschaftungsplan nötig. Anlage 1: bis zu 100 % (PDF-S. 35).
 
+**Ergänzung Faktencheck Block Q (PDF am 21.12.2026 selbst gelesen):**
+
+- Volltextsuche nach „Zertifi“, „PEFC“ und „FSC“ ergab keinen Treffer: Die Richtlinie macht eine Waldzertifizierung nicht zur Fördervoraussetzung.
+- Anlage 1 (PDF-S. 30 und 35): Pflanzgut bei Wiederaufforstung und Voranbau (A 2.2.1 a) bis 75 %, ausschließlich standortheimisch bis 85 %; dieselben Sätze in I 2.1 mit Obergrenzen 5.000 bzw. 8.000 €/ha Kulturbegründung bei mindestens 40 % Laubbaumanteil. 100 % gibt es nur für Erstaufforstung (D 2), Bodenschutzkalkung (H 2) und investive Waldumweltmaßnahmen (G).
+- Nr. IV.6 (PDF-S. 22): Zweckbindung zwölf Jahre für Wegebau (B) und E 2.3 d, fünf Jahre für weitere investive Vorhaben der Maßnahmen E bis I; Kulturen müssen bis zum Ende des Abnahmezeitraums (Pflanzung in der Regel fünf, Saat und Naturverjüngung bis zehn Jahre) gesichert sein (Nr. IV.7).
+
 ## Grenzen
 
 Förderrichtlinie, kein Gesetz; Bewilligung nach verfügbaren Haushaltsmitteln. Laut ThüringenForst-Webseite (Stand 2026) sind die Antragsstichtage für A, D und E aufgehoben; ein Hinweisschreiben des Ministeriums vom 05.02.2026 wurde nicht gelesen. Pauschalen sind Fördersätze, nicht gemessene Kosten. Keine Rechtsberatung.

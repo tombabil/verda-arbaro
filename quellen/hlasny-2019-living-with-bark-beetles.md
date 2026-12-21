@@ -29,6 +29,7 @@ Politikberatender Übersichtsbericht des Europäischen Forstinstituts, von elf F
 - Schutzgebiete werden häufig in eine nutzungsfreie Kernzone und eine Managementzone ausreichender Breite gegliedert; neuere genetische Befunde (Montano et al. 2016) deuten darauf hin, dass große unbewirtschaftete Gebiete eher Käfer aus dem Umland anziehen, als sie zu exportieren (S. 32).
 - Totholz gehört zu den biologischen Hinterlassenschaften, die die Wiederbewaldung fördern (tote Bäume als Keimbett) (S. 28).
 - In der Westbeskiden-Region (Slowakei, Tschechien, Polen) hält der Ausbruch trotz Fallen und Sanitärhieben seit über 15 Jahren an; der Anteil der Zwangsnutzung stieg auf bis zu 95 % des Einschlags (S. 34–35).
+- Ergänzt 21.12.2026: Mischung senkt das Käferrisiko, weil weniger Wirtsbäume da sind, mehr Gegenspieler leben und Duftstoffe von Nichtwirten die Käfer stören können. Nach Griess u. a. (2012) steigt die Wahrscheinlichkeit, dass ein Fichtenbestand in Westdeutschland 100 Jahre erreicht, durch mehr Baumartenvielfalt von 80 auf 97 %; das Überleben 120-jähriger reiner Fichtenbestände sank unter ungünstigem Klima um 24 %, in Mischbeständen nur um 7 %. Nach Marini u. a. (2012) war die Störung in den Alpen dort siebenmal höher, wo Fichte wärmer als in ihrem natürlichen Klimabereich stand. Der Klimawandel schränkt diese Möglichkeiten zunehmend ein (S. 19–20).
 
 ## Grenzen
 

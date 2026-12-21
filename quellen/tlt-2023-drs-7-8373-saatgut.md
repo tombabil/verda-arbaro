@@ -27,3 +27,9 @@ Amtliche Antwort mit Thüringer Zahlen zu Forstbaumschule, Saatgutkosten und akt
 ## Grenzen
 
 Saatgutpreise eines einzelnen Jahres und kleiner Mengen (Douglasie, Lärche). Ob die Preise Umsatzsteuer enthalten, steht nicht dabei. Kosten je gepflanztem Baum oder je Hektar nennt die Antwort nicht.
+
+## Ergänzung (Faktencheck Block R, selbst gelesen 21.12.2026)
+
+- S. 4: Aktive Wiederbewaldung der Landesforstanstalt ohne Erstaufforstung und Nachbesserung: 2016 867 ha, 2017 713, 2018 419, 2019 517, 2020 955, 2021 1.841, 2022 1.853 ha.
+- S. 4: Dabei im Staatswald eingesetzte Pflanzen je Baumartengruppe (Stück) 2022: Buche 251.772, Eiche 622.848, Fichte 709.700, Kiefer 17.218, Lärche 118.947, sonstige Hartlaubbäume 151.960, sonstige Weichlaubbäume 47.677; 2021: 242.895 / 825.629 / 642.100 / 13.234 / 129.693 / 166.810 / 41.388.
+- Eigene Rechnung: zusammen rund 1,92 Mio. Pflanzen 2022 auf 1.853 ha (rund 1.040 je ha) und 2,06 Mio. 2021 auf 1.841 ha (rund 1.120 je ha); Anteil der Gruppe Fichte 2022 rund 37 %. Die Gruppe „Fichte“ dürfte nach BWI-Gliederung auch Tanne und Douglasie enthalten (in der Antwort nicht erläutert).

@@ -2,9 +2,9 @@
 titel: Nichtheimische Baumarten – Debatte um Douglasie, Roteiche und Co.
 thema: klima-schaeden
 status: umstritten
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Deutschland
-quellen: [vor-2015-eingefuehrte-baumarten, bundestag-wd-2018-fremdlaendische-baumarten, lwf-2019-praxishilfe-baumartenwahl-1, lwf-2020-praxishilfe-baumartenwahl-2, liesebach-2021-thuenen-wp172, arenhoevel-2017-fichte-thueringen, bnatschg-2026, wbw-2021-anpassung-klimawandel, ffk-gotha-2024-bwi4-thueringen, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, thueringenforst-2026-herkunftsempfehlungen]
+quellen: [vor-2015-eingefuehrte-baumarten, bundestag-wd-2018-fremdlaendische-baumarten, lwf-2019-praxishilfe-baumartenwahl-1, lwf-2020-praxishilfe-baumartenwahl-2, liesebach-2021-thuenen-wp172, arenhoevel-2017-fichte-thueringen, bnatschg-2026, wbw-2021-anpassung-klimawandel, ffk-gotha-2024-bwi4-thueringen, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, thueringenforst-2026-herkunftsempfehlungen, eu-2016-1141-unionsliste, gapdzv-2026]
 ---
 
 # Nichtheimische Baumarten
@@ -57,5 +57,5 @@ Der forstliche Anbau von Douglasie und Roteiche ist von der Genehmigungspflicht 
 ## Offene Fragen
 
 - Das BfN-Skript 352 und das BfN-Papier zur Douglasie waren nicht abrufbar.
-- Ob Douglasie oder Roteiche auf der Unionsliste nach VO (EU) 1143/2014 oder in einer Rechtsverordnung nach § 54 Abs. 4 BNatSchG stehen, wurde nicht in der Liste selbst geprüft. Nur dann wären sie invasive Arten im Rechtssinn.
+- Die Roteiche steht nicht auf der Unionsliste nach VO (EU) 1143/2014 (Anhang der Durchführungsverordnung in der konsolidierten Fassung geprüft) [eu-2016-1141-unionsliste]; in neu angelegten Agroforstsystemen ist sie nach der GAP-Direktzahlungen-Verordnung aber als Gehölz ausgeschlossen [gapdzv-2026, Anlage 1] (FC-R07 in `medien/praxisbehauptungen-im-faktencheck-wiederbewaldung-und-landesforst.md`). Für die Douglasie und für eine Rechtsverordnung nach § 54 Abs. 4 BNatSchG wurde das nicht in der Liste selbst geprüft; nur bei einem Listeneintrag wären sie invasive Arten im Rechtssinn.
 - Thüringer Förderregeln zu nichtheimischen Arten sind nicht recherchiert.

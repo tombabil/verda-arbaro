@@ -26,3 +26,5 @@ Frischlingsanteil an der Schwarzwildstrecke im Nachbarland Sachsen-Anhalt mit de
 ## Grenzen
 
 Pressemitteilung ohne Methodenangaben.
+
+Ergänzung 21.12.2026 (Faktencheck Runde 3, Block S): Abschnitt Muffelwild (S. 2–3) gelesen. Muffelwildstrecke 2023/24: 216 Stück, 51 weniger als im Vorjahr; die Behörde nennt Muffelwild in Sachsen-Anhalt die Schalenwildart mit den geringsten Beständen und „akut vom Aussterben bedroht“, Hauptursachen Wolf im Land und im Harz zusätzlich der Luchs. Kreistabelle: Muffelstrecke Landkreis Harz 91, Mansfeld-Südharz 84, Börde 37, Wittenberg 4 Stück.

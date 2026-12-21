@@ -31,3 +31,10 @@ Kennzahlen zum bayerischen Bergwald (Alpenraum) nach BWI 3 (2012): Fläche, Besi
 ## Grenzen
 
 Datenstand BWI 3 (2012); Schutzwaldfläche als Verwaltungsangabe ohne Stichtag. Die Prozentangabe 56 % ist gerundet (147/260 = 56,5 %).
+
+## Ergänzung (Faktencheck Block R, selbst gelesen 21.12.2026)
+
+- Die Schutzwaldsanierung ist seit 1986 Aufgabe der bayerischen Forstverwaltung (Fachstellen in Kempten, Weilheim, Rosenheim); bisher rund 13 Mio. Pflanzen ausgebracht und rund 30 Mio. € in temporäre Gleitschneeverbauungen investiert (S. 9).
+- Wegen des langsamen Wachstums kann es viele Jahrzehnte dauern, bis nachwachsende Wälder ihre Schutzfunktion wieder voll erfüllen; auf degradierten Standorten brauchen Jungpflanzen oft schon 20 Jahre bis Kniehöhe (S. 10).
+- In verlichteten Schutzwäldern geht häufig Bodenhumus verloren, was die Verjüngung auf ohnehin trockenen Standorten erschwert (S. 10).
+- Experten erwarten im Alpenraum weitaus spürbarere Folgen des Klimawandels als im übrigen Bayern, vor allem mehr Starkniederschläge und Trockenphasen (S. 10, Ausblick).

@@ -2,9 +2,9 @@
 titel: Wolf in Thüringen – Territorien, Schäden, Förderung und Folgen für Wald und Jagd
 thema: wild-jagd
 status: umstritten
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringen
-quellen: [dbbw-2026-monitoring-2025-26, dbbw-2026-wolfsterritorien, dbbw-2026-schaeden-2025, tlt-2026-drs-8-4025-wolf, tlt-2025-drs-8-1094-wolf, tlt-2026-drs-8-3567-wolf, tlt-2026-drs-8-4007-wolf, tlt-2021-drs-7-2748-wolf, tlt-2023-drs-7-7332-wolf, tmuen-2015-managementplan-wolf, tlt-2023-plpr-7-123-wildtierrisse, tlt-2025-drs-8-2194-muffelwild, bund-th-2026-stellungnahme-thuerjzvo, bjagdg-2026, bundestag-2026-drs-21-3546]
+quellen: [tmuenf-2025-managementplan-wolf, dbbw-2026-monitoring-2025-26, dbbw-2026-wolfsterritorien, dbbw-2026-schaeden-2025, tlt-2026-drs-8-4025-wolf, tlt-2025-drs-8-1094-wolf, tlt-2026-drs-8-3567-wolf, tlt-2026-drs-8-4007-wolf, tlt-2021-drs-7-2748-wolf, tlt-2023-drs-7-7332-wolf, tmuen-2015-managementplan-wolf, tlt-2023-plpr-7-123-wildtierrisse, tlt-2025-drs-8-2194-muffelwild, bund-th-2026-stellungnahme-thuerjzvo, bjagdg-2026, bundestag-2026-drs-21-3546]
 ---
 
 # Wolf in Thüringen
@@ -20,9 +20,9 @@ Nutztierschäden:
 
 Rechtsstand und Pläne:
 
+- Seit August 2025 gilt ein fortgeschriebener naturschutzfachlicher „Managementplan für den Wolf in Thüringen“ (Rechtsstand Mai 2025). Er hält bei festgestelltem günstigem Erhaltungszustand grundsätzlich ein Bestandsmanagement für möglich [tmuenf-2025-managementplan-wolf, S. 14].
 - Seit 2.4.2026 ist der Wolf jagdbar.
-- Thüringen hat Ende 2026 weder einen Managementplan nach § 22d BJagdG noch eine erlassene Jagdzeit.
-- Eine reguläre Bejagung ist derzeit nicht geplant [tlt-2026-drs-8-4025-wolf, Fragen 8–11].
+- Thüringen hat Ende 2026 weder einen Managementplan nach § 22d BJagdG noch eine erlassene Jagdzeit. Beides ist geplant; die Jagdzeit soll eine Regulierung „zu einem künftigen Zeitpunkt, wenn dies als notwendig angesehen wird“, ermöglichen [tlt-2026-drs-8-4025-wolf, Antworten 8, 9, 11].
 
 ## Grundlagen
 
@@ -44,6 +44,15 @@ Quelle: [dbbw-2026-monitoring-2025-26] und [dbbw-2026-wolfsterritorien]. Die DBB
 
 **Territorien.** Die Territorien liegen am Truppenübungsplatz Ohrdruf, im Südharz (Ilfeld, länderübergreifend), im Thüringer Schiefergebirge (Neustadt am Rennsteig, Kalmberg, Reichmannsdorf), im Hainich, bei Trusetal-Seligenthal und im Altenburger Land. Weitere frühere Territorien gab es bei Tiefenort (bis 2022, Verkehrstod der Fähe) und in Zella/Rhön (bis 2024) [tlt-2025-drs-8-1094-wolf, Frage 1; dbbw-2026-monitoring-2025-26]. Genaue Aufenthaltsorte werden hier bewusst nicht genannt.
 
+**Managementplan 2025.** Das TMUENF hat den Plan von 2015 [tmuen-2015-managementplan-wolf] mit der Arbeitsgruppe Wolf/Luchs fortgeschrieben; die Dateifassung trägt den Stand 15.08.2025, die Inhalte den Stand Mai 2025 (84 S.) [tmuenf-2025-managementplan-wolf, S. 7, 12, 14]. Der Plan liegt nach Fachpresse nur online vor; gelesen wurde die bei der DBBW abgelegte Fassung, weil die Ministeriumsseite für automatischen Abruf gesperrt ist. Er ist kein Managementplan nach § 22d BJagdG, denn der Wolf stand im Mai 2025 noch nicht im Jagdrecht [tmuenf-2025-managementplan-wolf, S. 14]. Kernaussagen:
+
+- Stand Mai 2025 fünf Territorien: Ohrdruf, Ilfeld, Neuhaus/Neustadt am Rennweg, Hainich und Trusetal-Seligenthal; Tiefenort, Zella/Rhön und Braunlage sind erloschen [tmuenf-2025-managementplan-wolf, S. 11–12].
+- Nach der Herabstufung in Anhang V der FFH-Richtlinie bestehe bei festgestelltem günstigem Erhaltungszustand „grundsätzlich“ die Möglichkeit eines Bestandsmanagements [tmuenf-2025-managementplan-wolf, S. 14]. Der NABU Thüringen kritisierte diesen Satz.
+- Ein alleiniger Zusammenhang zwischen Wolf und Schalenwildentwicklung sei nicht nachgewiesen; Thüringer Nahrungsdaten fehlen. Folgen für Muffelvorkommen seien abzuwarten, aber nicht auszuschließen [tmuenf-2025-managementplan-wolf, S. 35].
+- Bei dreistem Verhalten (mehrfache Annäherung unter 30 m) empfiehlt der Plan Besenderung und Vergrämung, bei Misserfolg Entnahme. Alle Maßnahmen brauchen eine Ausnahmegenehmigung der Naturschutzbehörde; die Entnahme ist eine naturschutzfachliche, keine jagdliche Maßnahme [tmuenf-2025-managementplan-wolf, S. 40].
+- Aktives Monitoring mit Fotofallen nur in festgelegten Kulissen und mit Zustimmung der Eigentümer: im Staatswald durch ThüringenForst, außerhalb durch die Hochschule für nachhaltige Entwicklung Eberswalde [tmuenf-2025-managementplan-wolf, S. 45–46].
+- Anhang 9.1 gibt den Wortlaut der Richtlinie Wolf/Luchs wieder (siehe „Förderung und Ausgleich“).
+
 **Hybriden.** Die Ohrdrufer Wölfin paarte sich 2017 mit einem Haushund und 2019 mit ihrem Hybridsohn. Von elf Hybriden wurden sieben nach § 45 Abs. 7 BNatSchG getötet, vier verschwanden [tlt-2021-drs-7-2748-wolf, Frage 10]. In der Rhön gab es 2022 einen weiteren Hybridwurf mit Entnahmen [tlt-2023-drs-7-7332-wolf, Fragen 2–5]. Seit 2023 sind keine freilebenden Hybriden mehr nachgewiesen.
 
 **Totfunde.** Bis 9.12.2026 wurden 19 tote Wölfe gefunden, 16 davon nach Verkehrsunfällen und drei nach illegaler Tötung [dbbw-2026-monitoring-2025-26, Datenbank]. Der Leitrüde des Rudels am Rennsteig wurde im August 2025 angeschossen gefunden und eingeschläfert. Im September 2025 bewertete das Land zwei Annäherungen von Wölfen an Menschen als auffällig [tlt-2026-drs-8-3567-wolf, Frage 4].
@@ -56,7 +65,13 @@ Quelle: [dbbw-2026-monitoring-2025-26] und [dbbw-2026-wolfsterritorien]. Die DBB
 - Laufende Kosten werden bis 2.386 € je Hund und bis 1.405 € je Zaunkilometer und Jahr erstattet.
 - Ausgleich gibt es zu 100 % des Marktwerts. Bei Schafen und Ziegen ist Grundschutz Voraussetzung. Nach dem ersten Übergriff bleiben 28 Tage, um optimalen Schutz herzustellen.
 
-Den Richtlinientext selbst konnte diese Recherche nicht lesen.
+Den Wortlaut gibt der Managementplan 2025 wieder [tmuenf-2025-managementplan-wolf, Anhang 9.1, S. 57–65]:
+
+- Die Richtlinie gilt vom 1.1.2025 bis 31.12.2027.
+- Begünstigt sind Unternehmen der landwirtschaftlichen Primärproduktion, andere nur als De-minimis-Beihilfe.
+- Bei Zäunen trägt der Antragsteller 20 % Eigenanteil für die allgemeine Sicherungspflicht; die Mindestzuwendung beträgt 300 € (Nr. 5.1.1).
+- Laufende Zuwendungen sind auf 450 € je ha und Jahr begrenzt (Nr. 5.2.2).
+- Ein Ausgleich für Jagdhunde ist im Text nicht vorgesehen.
 
 ## Zahlen
 
@@ -101,9 +116,9 @@ Das Land zählt nur getötete, amtlich bestätigte Tiere. 2025 waren das 111 Sch
 
 ## Bedeutung für Waldbesitzer
 
-- **Jagd und Abschussplanung.** Eine Bejagung des Wolfs ist bis auf Weiteres nicht vorgesehen. Bei einer Einzelfallentnahme richtet die untere Jagdbehörde die Anordnung an die Jagdausübungsberechtigten [tlt-2026-drs-8-3567-wolf, Frage 8]. Wie Rudel den Abschussplan für Schalenwild beeinflussen, ist für Thüringen nicht untersucht. Belegt ist nur, dass Wölfe vor allem Reh, Rotwild und Wildschwein fressen; siehe `wolf-schalenwild-und-wald.md`.
+- **Jagd und Abschussplanung.** Eine reguläre Bejagung des Wolfs ist ohne Managementplan nach § 22d BJagdG nicht möglich, und ein solcher Plan fehlt Ende 2026. Bei einer Einzelfallentnahme richtet die untere Jagdbehörde die Anordnung an die Jagdausübungsberechtigten [tlt-2026-drs-8-3567-wolf, Frage 8]. Wie Rudel den Abschussplan für Schalenwild beeinflussen, ist für Thüringen nicht untersucht. Belegt ist nur, dass Wölfe vor allem Reh, Rotwild und Wildschwein fressen; siehe `wolf-schalenwild-und-wald.md`.
 - **Jagdwert und Pacht.** Thüringer Daten fehlen. Die Gesetzesbegründung des Bundes hält Aussagen über Auswirkungen auf den Pachtwert für spekulativ [bundestag-2026-drs-21-3546, S. 17].
-- **Drückjagden mit Hunden.** Angriffe auf Jagdhunde sind bundesweit selten. Der Managementplan von 2015 sah Ausgleich für Jagdhunde im Einsatz vor [tmuen-2015-managementplan-wolf, S. 37]. Ob die Richtlinie von 2024 das weiter vorsieht, ist ungeprüft. Der Landtag nannte 2025 Wolfsangriffe auf Jagdhunde als Anlass für einen Notfall-Leitfaden (Beschluss Drs. 8/922, nicht eigens erfasst).
+- **Drückjagden mit Hunden.** Angriffe auf Jagdhunde sind bundesweit selten. Der Managementplan von 2015 sah Ausgleich für Jagdhunde im Einsatz vor [tmuen-2015-managementplan-wolf, S. 37]. Die geltende Richtlinie (2025–2027) nennt keinen Ausgleich für Jagdhunde mehr. Der Plan von 2025 empfiehlt, Hunde erst nach den Treibern zu schnallen und während der Ranz (Januar bis März) nicht frei laufen zu lassen [tmuenf-2025-managementplan-wolf, S. 36–37, Anhang 9.1]. Der Landtag nannte 2025 Wolfsangriffe auf Jagdhunde als Anlass für einen Notfall-Leitfaden (Beschluss Drs. 8/922, nicht eigens erfasst).
 - **Waldweide und Beweidung.** Schafe, Ziegen und Gehegewild brauchen Grundschutz, damit ein Ausgleich gezahlt wird. Zäune und Herdenschutzhunde werden zu 100 % gefördert [dbbw-2026-schaeden-2025, Tab. 5–7]. Bei Rindern und Pferden genügt die gute fachliche Praxis.
 - **Wildgehege.** 2025 wurden 41 Stück Gatterwild getötet [tlt-2026-drs-8-4025-wolf, Frage 7]. Gehege fallen unter die Förderung.
 
@@ -117,8 +132,8 @@ Das Land zählt nur getötete, amtlich bestätigte Tiere. 2025 waren das 111 Sch
 
 ## Offene Fragen
 
-- Text der Förderrichtlinie vom 20.12.2024: Die Landesamtsseite ist für automatischen Abruf gesperrt.
-- Gibt es eine neuere Fassung des Managementplans? Wann folgt der Plan nach § 22d BJagdG?
+- Die amtliche Webfassung des Managementplans 2025 ist für automatischen Abruf gesperrt; gelesen wurde die bei der DBBW abgelegte Fassung.
+- Wann folgt der Plan nach § 22d BJagdG, und übernimmt er die Klausel zum Bestandsmanagement aus dem Plan von 2025?
 - Strecken- und Muffelwilddaten für das Gebiet Ohrdruf liegen nicht vor.
 - Landtagsvorlage 8/2283 zur Jagdzeitenverordnung: nur mit Anmeldung zugänglich.
 - Aktenzeichen der Eilentscheidungen von VG Gera (Februar 2020) und OVG Weimar (Juli 2020) zur Ohrdrufer Wölfin sind unbekannt. Die Genehmigung wurde im Januar 2021 zurückgenommen.

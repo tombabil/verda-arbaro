@@ -2,16 +2,16 @@
 titel: Afrikanische Schweinepest – Lage, Restriktionszonen und Folgen für Jagd und Forstbetrieb in Thüringen
 thema: wild-jagd
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringen
-quellen: [fli-2026-asp-lage, tmsgaf-2026-asp-informationen, eu-2023-594-asp-durchfuehrungsverordnung, schwpestv-2026, tiergesg-2026, tlt-2024-drs-7-9757-asp-kadaversuchhunde, tlt-2025-drs-8-2210-schwarzwildpraemie, tlt-2025-drs-8-1425-asp-pauschale, thueringenforst-2026-formulare-jagd, fid-2025-jagdpraemie-asp, proplanta-2026-asp-aufwandspauschale, djv-2026-jahresstrecken-laender]
+quellen: [fli-2026-asp-lage, tmsgaf-2026-asp-informationen, eu-2023-594-asp-durchfuehrungsverordnung, schwpestv-2026, tiergesg-2026, tlt-2024-drs-7-9757-asp-kadaversuchhunde, tlt-2025-drs-8-2210-schwarzwildpraemie, tlt-2025-drs-8-1425-asp-pauschale, thueringenforst-2026-formulare-jagd, fid-2025-jagdpraemie-asp, proplanta-2026-asp-aufwandspauschale, djv-2026-jahresstrecken-laender, sms-sn-2026-pm-asp-getilgt, mleuv-bb-2026-asp-lage]
 ---
 
 # Afrikanische Schweinepest (ASP)
 
 ## Kurzfassung
 
-Die ASP ist eine fast immer tödliche Viruskrankheit von Haus- und Wildschweinen; für Menschen ist sie ungefährlich [fli-2026-asp-lage, Abschnitt Übertragung]. In Deutschland wurde sie erstmals am 10.09.2020 bei einem Wildschwein in Brandenburg nachgewiesen [fli-2026-asp-lage]. Thüringen ist nach Angabe des Landes frei von ASP; die Krankheit ist hier noch nie aufgetreten [tmsgaf-2026-asp-informationen, Seiten „Allgemein“ und „Schutzmaßnahmen“]. Sperrzonen bestehen nordöstlich und westlich des Landes [tmsgaf-2026-asp-informationen, Schutzmaßnahmen Abschnitt 4]. Thüringen setzt auf Vorbeugung: eine Abschusspauschale für Schwarzwild, Aufwandsentschädigung für Fallwild und Blutproben, Kadaversuchhunde und Material für den Ernstfall. Bricht die ASP aus, kann die Behörde Jagd, Forstarbeit und das Betreten des Waldes für Monate beschränken.
+Die ASP ist eine fast immer tödliche Viruskrankheit von Haus- und Wildschweinen; für Menschen ist sie ungefährlich [fli-2026-asp-lage, Abschnitt Übertragung]. In Deutschland wurde sie erstmals am 10.09.2020 bei einem Wildschwein in Brandenburg nachgewiesen [fli-2026-asp-lage]. Sachsen gilt seit dem 05.02.2026 als ASP-frei, nach 2.398 Fällen seit Oktober 2020 [sms-sn-2026-pm-asp-getilgt, S. 1]; Brandenburg zählte bis 10.12.2026 insgesamt 3.518 Fälle, davon 63 im Jahr 2026 in der Uckermark und im Barnim [mleuv-bb-2026-asp-lage, Fallzahltabelle]. Thüringen ist nach Angabe des Landes frei von ASP; die Krankheit ist hier noch nie aufgetreten [tmsgaf-2026-asp-informationen, Seiten „Allgemein“ und „Schutzmaßnahmen“]. Sperrzonen bestehen nordöstlich und westlich des Landes [tmsgaf-2026-asp-informationen, Schutzmaßnahmen Abschnitt 4]. Thüringen setzt auf Vorbeugung: eine Abschusspauschale für Schwarzwild, Aufwandsentschädigung für Fallwild und Blutproben, Kadaversuchhunde und Material für den Ernstfall. Bricht die ASP aus, kann die Behörde Jagd, Forstarbeit und das Betreten des Waldes für Monate beschränken.
 
 ## Grundlagen
 

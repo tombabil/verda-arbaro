@@ -27,3 +27,12 @@ Aktuelle Position des Bundesamts für Naturschutz zur Invasivität gebietsfremde
 ## Grenzen
 
 Naturschutzfachliche Bewertung mit Vorsorgeansatz; forstliche Bewertungen (vor-2015-eingefuehrte-baumarten) kommen für Douglasie und Roteiche zu „nicht invasiv“. Die Einstufung bedeutet nach BNatSchG kein Anbauverbot in der Forstwirtschaft.
+
+## Ergänzung Rot-Eiche (Faktencheck Block R, selbst gelesen 21.12.2026)
+
+- Steckbrief *Quercus rubra* (S. 509–511): Einstufung „Invasive Art (Managementliste)“, erstmals bearbeitet 2013 (in Nehring et al. 2013), neu bearbeitet 31.03.2024; Status etabliert, weit verbreitet.
+- Ersteinführung: nach Europa erstmals 1691 nach Frankreich und 1724 nach England; in Deutschland 1735 in Gärten, ab etwa 1750 im Forst (A.6, S. 509).
+- Bewirtschaftete Fläche in Europa über 350.000 ha, davon rund 45.000 ha in Deutschland (nach Nicolescu et al. 2020) (B.2, S. 509).
+- Reproduktionspotenzial gering (Fruchtreife frühestens nach 25 Jahren), Ausbreitungspotenzial hoch (Kleinsäuger, Wildschweine, Vögel); keine starke Zunahme in den Forstinventuren 2002–2012 (C.2–C.4, S. 510).
+- Ausschlaggebend: interspezifische Konkurrenz (dunkelt auf xerothermen Standorten die Traubeneiche aus, Laubstreu unterdrückt Bodenvegetation auf Felsstandorten) und negative ökosystemare Auswirkungen (weniger Insekten und Holzpilze als an heimischen Eichen); negative Wirkungen vor allem auf trockenen, nährstoffarmen, sandigen Böden (D.1, D.5, S. 510–511).
+- Empfohlen: kein Ausbringen nahe Felsbiotopen und lichten Eichenwäldern, Pufferzonen nahe Schutzgebieten, Monitoring (F.1, S. 511).

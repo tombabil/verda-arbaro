@@ -2,7 +2,7 @@
 titel: Wolf – Rechtslage in EU, Bund und Thüringen (Stand Ende 2026)
 thema: wild-jagd
 status: umstritten
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: EU, Deutschland, Thüringen
 quellen: [rl-eu-2025-1237-wolf, ffh-richtlinie-2013, ffh-richtlinie-2025, eugh-2007-c-342-05, eugh-2019-c-674-17, eugh-2024-c-601-22, eugh-2024-c-436-22, eugh-2025-c-629-23, bundestag-2026-drs-21-3546, bundestag-2026-kw10-bjagdg, bundesregierung-2026-wolf-bjagdg, bjagdg-2026, bnatschg-2026, bundestag-2025-drs-21-2315, bundestag-2026-drs-21-8879, ovg-lueneburg-2024-4-me-73-24, tlt-2026-drs-8-4025-wolf, tlt-2026-drs-8-4007-wolf, tlt-2026-drs-8-3567-wolf, bund-th-2026-stellungnahme-thuerjzvo, thuerjzvo-2019, naturvardsverket-2026-licensjakt-2027]
 ---
@@ -54,7 +54,7 @@ Ungeklärt bleibt, wie weit die Rechtsprechung des EuGH zum günstigen Erhaltung
 
 - Für das Jagdrecht ist das TMUENF zuständig, zugleich oberste Naturschutz- und Jagdbehörde. Monitoring und Rissbegutachtung liegen beim Kompetenzzentrum Wolf, Biber, Luchs im Ministerium [tlt-2026-drs-8-4025-wolf, Frage 5].
 - Der Entwurf der Vierten Änderungsverordnung zur ThürJZVO sieht eine Jagdzeit vom 1.7. bis 31.10. „nach Maßgabe eines Managementplans“ vor; die Anhörung lief im Juli 2026 [bund-th-2026-stellungnahme-thuerjzvo]. Eine Verkündung bis zum GVBl. Nr. 11/2026 (27.11.2026) wurde nicht gefunden. Die geltende ThürJZVO kennt den Wolf nicht [thuerjzvo-2019].
-- Die Landesregierung beabsichtigt derzeit keine reguläre Bejagung und keine Quotenjagd. Sie sieht keinen Beleg, dass anlasslose Bejagung Risse signifikant senkt. Weidegebiete sind in Prüfung [tlt-2026-drs-8-4025-wolf, Fragen 8–11; tlt-2026-drs-8-4007-wolf].
+- Die Landesregierung will den Wolf mit einer Jagdzeit vom 1. Juli bis 31. Oktober nach Maßgabe eines Managementplans in die Jagdzeitenverordnung aufnehmen; die Jagdzeit soll eine Regulierung des Bestands erst „zu einem künftigen Zeitpunkt, wenn dies als notwendig angesehen wird“, ermöglichen. Weidegebiete sind in Prüfung [tlt-2026-drs-8-4025-wolf, Fragen 8–11; tlt-2026-drs-8-4007-wolf].
 - Bis Ende Mai 2026 gab es keinen Anwendungsfall von § 22d Abs. 3 BJagdG. In den fünf Jahren davor wurden keine Wolfsentnahmen genehmigt [tlt-2026-drs-8-3567-wolf, Fragen 8, 10, 11].
 
 ## Zahlen

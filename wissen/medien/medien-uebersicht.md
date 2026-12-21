@@ -2,7 +2,7 @@
 titel: Medienübersicht – YouTube-Kanäle, Podcasts und Vortragsreihen zu Waldbau, Dauerwald, Rewilding, Jagd und Waldbesitz
 thema: medien
 status: offen
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Deutschland (deutschsprachige Angebote); ergänzend Großbritannien und Europa (englischsprachige Rewilding-Kanäle)
 quellen: [fva-bw-2026-youtube, forstzentrum-weihenstephan-2026-youtube, stmelf-2026-youtube, thuenen-2026-youtube, fnr-2026-youtube-tagungsbeitraege, wald-und-holz-nrw-2026-youtube, naturtalente-2026-youtube, baysf-2026-youtube, waldwissen-2026-youtube, waldwissen-2026-wir-ueber-uns, agdw-2026-youtube, oejv-bayern-2026-youtube, oejv-nrw-2026-youtube, forst-erklaert-2026-youtube, uni-goettingen-2024-pm-forst-erklaert, waldakademie-2026-youtube, peter-und-der-wald-2026-podcast, karst-2023-mykorrhiza-netzwerke, robinson-2024-mother-trees, uni-goettingen-2023-pm-pflanzen-vermenschlichen, simard-2025-antwort-mykorrhiza, waldwissen-2017-rezension-halbe, centre-for-econics-2026-youtube, hnee-2026-youtube, hnee-2026-profil-ibisch, luebeck-2026-youtube, luebeck-2009-naturnahe-waldnutzung, baum-2018-portrait-faehser-sturm, dauerwald-bode-2026-youtube, perlentaucher-2024-bode-waldendzeit, einmannimwald-2026-youtube, rewilding-europe-2026-youtube, rewilding-oder-delta-2026-youtube, rewilding-europe-2026-prinzipien, mossy-earth-2026-youtube, kneppflix-2026-youtube, knepp-2026-website, leave-curious-2026-youtube, youtube-2022-nutzungsbedingungen, ard-sounds-2026-wald-folgen, br-2026-unser-land, lwf-2026-forstcast, sachsenforst-2024-naturwald-podcast, nlp-bayerischer-wald-2026-wildnis-schafft-wissen, wald-und-holz-nrw-2026-klimaheld-wald, mlr-bw-2026-unser-holz-podcast, bfw-2023-treecast, vsf-2026-forstkanal-1, hnee-2024-ueberflieger-podcast, forst-erklaert-2026-podcast, daub-2026-durchforstet-podcast, zabel-2026-jagdcast, dwj-2026-ueberlaeufer-podcast, jagdzeit-2026-podcast, bundstiftung-2021-goitzsche-wildnis-podcast]
 ---
@@ -549,6 +549,23 @@ Auf Wunsch des Projektverantwortlichen wurde die Auswertung um 78 Podcastfolgen 
   - Afrikanische Schweinepest: Fachstimmen fast nur vom Friedrich-Loeffler-Institut.
   - Waldbau und Waldschutz stützen sich weiter stark auf die bayerische LWF.
   - Mehrere Folgen zu CO2 und Geldanlage sind Selbstdarstellungen von Anbietern.
+
+### Stand des Faktenchecks (21.12.2026, alle drei Runden)
+
+Die Behauptungen aus den Einträgen `praxisstimmen-*.md` sind in drei Runden gegen Fachliteratur, amtliche Statistik und Gesetzestexte geprüft worden (Haupteintrag `medien/praxisbehauptungen-im-faktencheck.md` mit Methode, Bilanz, ergiebigsten Fällen und Restliste; dazu 18 Teile).
+
+| Runde | Grundlage | geprüft | stimmt | unter Bedingungen | umstritten | falsch/überholt | nicht prüfbar |
+|---|---|---|---|---|---|---|---|
+| 1 (Blöcke A–H) | ausgewählte Behauptungen aus Runde 1 und 2 der Auswertung | 124 | 5 | 72 | 12 | 26 | 9 |
+| 2 (Blöcke I–P) | übrige Listenbehauptungen | 187 | 38 | 96 | 10 | 13 | 30 |
+| 3 (Blöcke Q–W) | Behauptungen aus den 78 Folgen der Runde 3 der Auswertung | 216 | 19 | 88 | 13 | 26 | 70 |
+| | **zusammen** | **527** | **62** | **256** | **35** | **65** | **109** |
+
+- In Runde 3 waren weitere 40 Behauptungen inhaltlich schon geprüft; sie verweisen auf die vorhandenen Einträge.
+- Jeder Listenpunkt „Behauptungen, die eine schriftliche Quelle bräuchten“ in den `praxisstimmen-*.md` trägt jetzt einen Vermerk „Faktencheck“ mit Urteil und Eintragsnummer; zugeordnete Abgleichzeilen ebenso. Veraltete Vermerke („unbelegt“, „nicht gefunden“) sind dort ersetzt, wo ein Urteil vorliegt.
+- Stand der Vermerke: 487 Listenpunkte in 13 Einträgen; 413 Abgleichzeilen mit Faktencheck-Vermerk, davon 128 mit ersetztem veraltetem Vermerk. Wo eine Praxisaussage das Gegenteil einer geprüften These behauptet, steht „Gegenthese zu FC-…“ statt des übernommenen Urteils.
+- Das Urteil gilt der Behauptung, nicht dem Sprecher. Fast jede falsche Aussage hat einen wahren Kern; der häufigste Fehler ist eine Verallgemeinerung über Standort, Region oder Zeitpunkt hinaus (etwa bayerische oder bundesweite Zahlen für Thüringen, Zahlen von 2021 nach der Bundeswaldinventur 2022).
+- Die Lager irren unterschiedlich: Jagd- und Holzmarkt-Podcasts liefern viele nicht prüfbare Revier- und Betriebsangaben; Landespolitik und Verbände eher veraltete Zahlen; Holznutzungs- und Jagdkritik eher Zuspitzungen mit wahrem Kern.
 
 ## Streitpunkte
 

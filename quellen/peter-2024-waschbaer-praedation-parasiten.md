@@ -27,3 +27,5 @@ Begutachteter Primärbeleg aus dem ZOWIAC-Projekt, dass Waschbären an Laichgew�
 ## Grenzen
 
 Stichprobe bewusst aus amphibienreichen Schutzgebieten; keine Bestandsmessung der Beutearten. Zahlen zu Anteilen nicht gelesen (Volltext gesperrt).
+
+Ergänzung 21.12.2026 (Faktencheck Runde 3, Block S): Tab. 3 des Volltexts über PubMed Central gelesen. Häufigkeit des Vorkommens (F %) im Mageninhalt, je 36 Tiere: Amphibien Hessen 74,29 %, Brandenburg 20,59 %, Sachsen-Anhalt nicht nachgewiesen; Reptilien 5,71 % / 2,94 % / nicht nachgewiesen; Vögel 22,86 % (Hessen), 11,43 % (Sachsen-Anhalt), 8,82 % (Brandenburg). Die hessischen und brandenburgischen Tiere stammten überwiegend aus Frühjahr und Sommer (Abschn. 4.1); eine Aufgliederung nach Jahreszeit fehlt.

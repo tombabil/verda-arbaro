@@ -4,7 +4,7 @@ titel: Gesetz über die Errichtung der Anstalt öffentlichen Rechts „Thüringe
 autoren: Freistaat Thüringen
 jahr: 2021
 art: gesetz
-herausgeber: GVBl. 2011 S. 273 (Erstfassung, in Kraft 1.1.2012); zuletzt geändert durch Art. 8 G v. 4.10.2021, GVBl. S. 508
+herausgeber: GVBl. 2011 Nr. 9 S. 273 (Artikel 1 des Thüringer Gesetzes über die Reform der Forstverwaltung vom 25.10.2011; Errichtungsgesetz ab S. 274; in Kraft 1.1.2012); zuletzt geändert durch Art. 8 G v. 4.10.2021, GVBl. S. 508
 url: https://landesrecht.thueringen.de/bsth/document/jlr-ForstAnstGTHrahmen
 abgerufen: 2026-12-20
 zugang: frei

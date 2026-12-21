@@ -2,9 +2,9 @@
 titel: Nutzungsfreie Wälder in Thüringen – 5-%-Kulisse, Naturwaldparzellen und § 9a ThürWaldG
 thema: rewilding
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringen
-quellen: [tlt-2025-drs-8-411-wildnisziele, tlt-2022-drs-7-6807-flaechennutzung, tmuen-2024-lage-der-natur-thueringen, tmuen-2026-naturwaldwandel, thueringenforst-2026-wilde-waelder, thuerwaldg-2026-amtlich, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, thueringenforst-2025-geschaeftsbericht-2024, thueringenforst-2020-geschaeftsbericht-2019, naturstiftung-david-2018-militaerwildnis, bundesregierung-2024-nbs-2030, ffk-gotha-2024-bwi4-thueringen, gvbl-th-2026-nr1, tlt-2025-drs-8-2232-landesforstanstalt]
+quellen: [tlt-2025-drs-8-411-wildnisziele, tlt-2022-drs-7-6807-flaechennutzung, tmuen-2024-lage-der-natur-thueringen, tmuen-2026-naturwaldwandel, thueringenforst-2026-wilde-waelder, thuerwaldg-2026-amtlich, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, thueringenforst-2025-geschaeftsbericht-2024, thueringenforst-2020-geschaeftsbericht-2019, naturstiftung-david-2018-militaerwildnis, bundesregierung-2024-nbs-2030, ffk-gotha-2024-bwi4-thueringen, gvbl-th-2026-nr1, tlt-2025-drs-8-2232-landesforstanstalt, gvbl-th-2011-nr9-forstreform]
 ---
 
 # Nutzungsfreie Wälder in Thüringen
@@ -18,6 +18,7 @@ Thüringen hat sich 2018 per Kabinettsbeschluss festgelegt, rund 5 % seines Wald
 **Entstehung.** Die Zielgröße wuchs schrittweise:
 - 1996: Totalreservatskonzept mit 19.000 ha
 - 2009: Koalitionsziel 25.000 ha
+- 2011: Die Präambel des Errichtungsgesetzes der Landesforstanstalt verlangt, bis Ende 2012 25.000 ha Wald zu identifizieren und so zu sichern, dass die Nutzung spätestens 2029 endet [gvbl-th-2011-nr9-forstreform, S. 274]; ein Prozentziel steht dort nicht
 - 2014: Koalitionsziel 5 % des Waldes, das sind 26.187 ha
 - Mitte 2019: 26.513 ha identifiziert, das sind 5,06 %
 

@@ -39,3 +39,8 @@ Das Mitgliedermagazin des Thüringer Privatwaldverbands enthielt bis Mitte 2022 
 - Sie gelten für das Hochpreisjahr 2022 und sind nicht auf andere Jahre übertragbar.
 - Die 10.000 €/ha sind eine Kalkulationsgröße des Verbands (Obergrenze bzw. Pauschalannahme), keine gemessene Ist-Kosten-Erhebung. Welche Posten (Pflanzen, Pflanzung, Zaun, Pflege) enthalten sind, steht nicht dabei.
 - Die übrigen gelesenen Hefte (2021–2024) enthalten Marktberichte nur in Worten.
+
+## Ergänzung (Faktencheck Block Q, 21.12.2026, selbst gelesen)
+
+- **Heft 1/2024 (Datei `waldbesitzer_2024_nr01_ansicht_final.pdf`), PDF-S. 4, Mitteilung des Ministeriums (TMIL):** Die GAK-Sondermittel für Extremwetterfolgen, die für Wiederbewaldung (Maßnahme A) und Extremwetter (Maßnahme K) genutzt werden konnten, liefen zum 31.12.2023 aus. Ab 2024 setze der Bund in der GAK den Schwerpunkt auf Wiederaufforstung und Waldumbau mit zweckgebundenen Mitteln aus dem Klima- und Transformationsfonds; Anträge auf Schadholzaufarbeitung (K 2.2) würden nicht mehr angenommen.
+- **Heft 4/2024 (Datei `waldbesitzer_2024_nr04_web.pdf`), PDF-S. 13–14, Rubrik „Wald & Wirtschaft“:** Das Ministerium stellte die Annahme von Anträgen nach der Thüringer Forstförderrichtlinie und der Richtlinie Waldumweltmaßnahmen für 2025 vorerst ein (Haushalt nur im Entwurf, Bundeshaushalt offen; die Richtlinie wird zu 60 % aus Bundesmitteln kofinanziert). Das „Thüringer Landesprogramm zur Bewältigung der Folgen von Extremwetterereignissen im Wald“ war 2024 geändert, inhaltlich bis 31.12.2027 beschlossen und wird zu 100 % aus Landesmitteln finanziert; Anträge dort weiter auf Papier.
