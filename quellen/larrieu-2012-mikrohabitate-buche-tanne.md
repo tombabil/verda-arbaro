@@ -30,4 +30,4 @@ Durchmesserschwellen, ab denen Buche und Tanne deutlich mehr Mikrohabitate trage
 
 ## Grenzen
 
-Montane Pyrenäen-Wälder mit langer Nutzungsruhe; Schwellen nicht ohne Weiteres auf Thüringer Tieflagen-Buchenwälder übertragbar. Eine Empfehlung zum Flächenanteil von Habitatbaumgruppen (10–20 %) enthält diese Arbeit nicht.
+Montane Pyrenäen-Wälder mit langer Nutzungsruhe; Schwellen nicht ohne Weiteres auf Thüringer Tieflagen-Buchenwälder übertragbar. Eine Empfehlung zum Flächenanteil von Habitatbaumgruppen (10–20 %) enthält diese Arbeit nicht; sie steht in der Schwesterarbeit Larrieu, Cabanettes & Delarue 2012 [larrieu-2012-totholz-mikrohabitate-bewirtschaftung, S. 773, 783].

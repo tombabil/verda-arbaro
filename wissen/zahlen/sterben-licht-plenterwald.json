@@ -1209,5 +1209,59 @@
     "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
     "fundstelle": "S. 536",
     "status": "belegt"
+  },
+  {
+    "id": "slp-meyer-buche-sterben-reservat-duerre",
+    "groesse": "Natürliche Sterberate der Buche (Stammzahl) in ungenutzten Naturwaldreservaten in den Dürrejahren 2018–2019",
+    "spanne": [
+      1.6,
+      2.1
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": 2019,
+    "geltung": "Hessen, 11 Naturwaldreservate, Buchenbestände ab 100 Jahren, Bäume ab 7 cm BHD",
+    "quelle": "meyer-2022-management-buchensterben-duerre",
+    "fundstelle": "S. 1162, Abb. 4b",
+    "status": "belegt",
+    "anmerkung": "1,6 % auf günstigen, 2,1 % auf trockeneren Standorten; signifikanter Anstieg gegenüber den Vorperioden; vor allem unterdrückte Bäume. Sehr trockene, flachgründige Standorte nicht in der Stichprobe."
+  },
+  {
+    "id": "slp-meyer-buche-sterben-wirtschaftswald",
+    "groesse": "Natürliche Sterberate der Buche (Stammzahl) im bewirtschafteten Vergleichswald, alle Perioden 1988–2020 einschließlich 2018–2019",
+    "spanne": [
+      0.5,
+      1.0
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": 2019,
+    "geltung": "Hessen, bewirtschaftete Nachbarflächen der 11 Reservate, Buche ab 100 Jahren",
+    "quelle": "meyer-2022-management-buchensterben-duerre",
+    "fundstelle": "S. 1162, Abb. 4b",
+    "status": "belegt",
+    "anmerkung": "Trockenere Standorte 0,5–0,7, günstige 0,7–1,0 %/a; kein signifikanter Anstieg 2018–2019, aber Verlagerung des Sterbens auf herrschende Bäume. Unterschied zum Reservat auch in den Dürrejahren nicht signifikant. Natürlich abgestorbene Bäume, ohne Entnahmen."
+  },
+  {
+    "id": "slp-meyer-buche-sterben-duerre-faktor",
+    "groesse": "Verhältnis der Sterbewahrscheinlichkeit von Buchen in Perioden stark negativer zu solchen hoher klimatischer Wasserbilanz der Vegetationszeit",
+    "wert": 2,
+    "einheit": "Faktor",
+    "bezugsjahr": 2020,
+    "geltung": "Hessen, Altbuchen in Reservaten und Wirtschaftswald",
+    "quelle": "meyer-2022-management-buchensterben-duerre",
+    "fundstelle": "S. 1165, Abb. 5",
+    "status": "belegt",
+    "anmerkung": "„etwa doppelt so hoch“ aus dem logistischen Einzelbaummodell (AUC 0,79); weitere Größen: Konkurrenz (Dominanzindex), schwach die entnommene Grundfläche. Koeffizienten in Tab. 6 (CC BY-NC-ND, nicht übernommen)."
+  },
+  {
+    "id": "slp-meyer-grundflaeche-2020-reservat-wirtschaftswald",
+    "groesse": "Mittlere Grundfläche 2020 im Wirtschaftswald (Reservat: 33,3 m²/ha) bei anfangs gleicher Grundfläche",
+    "wert": 17.5,
+    "einheit": "m²/ha",
+    "bezugsjahr": 2020,
+    "geltung": "Hessen, Altbuchenbestände der 11 Reservate und Vergleichsflächen",
+    "quelle": "meyer-2022-management-buchensterben-duerre",
+    "fundstelle": "S. 1159, Abb. 4a",
+    "status": "belegt",
+    "anmerkung": "Bewirtschaftung: Hochdurchforstung, später Zielstärkennutzung bei etwa 55–70 cm BHD; Unter- und Zwischenstand bleibt stehen."
   }
 ]

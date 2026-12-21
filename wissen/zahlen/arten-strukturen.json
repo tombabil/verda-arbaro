@@ -907,6 +907,58 @@
   "anmerkung": "24.550 Gruppen, 1.325 ha; Flächenziel um 42 % verfehlt"
  },
  {
+  "id": "as-forstbw-htg-flaeche-mittel",
+  "groesse": "Mittlere Fläche einer Habitatbaumgruppe (Alt- und Totholzkonzept BW, Stichprobe)",
+  "wert": 793,
+  "spanne": [
+   59,
+   4950
+  ],
+  "einheit": "m²",
+  "bezugsjahr": 2019,
+  "geltung": "Baden-Württemberg, Staatswald, Buchen- und Tannenwälder (326 Gruppen)",
+  "quelle": "grossmann-2023-retention-mikrohabitate",
+  "fundstelle": "S. 1130",
+  "status": "belegt",
+  "anmerkung": "Median 692 m²; im Mittel 15 Bäume je Gruppe (Median 12, 1–125). Fläche über Kronenprojektion mit Korrekturfaktor 1,277 geschätzt (Anhang A)."
+ },
+ {
+  "id": "as-forstbw-htg-mikrohabitate-je-ha",
+  "groesse": "Mikrohabitate je ha in Habitatbaumgruppen (Vergleichsflächen im umgebenden Wirtschaftswald: 313)",
+  "wert": 565,
+  "einheit": "Mikrohabitate/ha",
+  "bezugsjahr": 2019,
+  "geltung": "Baden-Württemberg, Staatswald, Buchen- und Tannenwälder",
+  "quelle": "grossmann-2023-retention-mikrohabitate",
+  "fundstelle": "Tab. 2, S. 1132",
+  "status": "belegt",
+  "anmerkung": "Katalog Larrieu et al. 2018; Aufnahme Winter 2018/19 und 2019/20, Gruppen im Mittel rund 5 Jahre alt. Mikrohabitat-Gruppen 4,5 gegen 2,4; Spechtbruthöhlen 9,0 gegen 0,8 je ha."
+ },
+ {
+  "id": "as-forstbw-htg-starkbaeume-je-ha",
+  "groesse": "Bäume über 80 cm BHD je ha in Habitatbaumgruppen (Vergleichsflächen: 0,4)",
+  "wert": 7.5,
+  "einheit": "Bäume/ha",
+  "bezugsjahr": 2019,
+  "geltung": "Baden-Württemberg, Staatswald, Buchen- und Tannenwälder",
+  "quelle": "grossmann-2023-retention-mikrohabitate",
+  "fundstelle": "Tab. 1, S. 1131",
+  "status": "belegt",
+  "anmerkung": "Stehendes Totholz 29,6 gegen 4,5 m³/ha; Gesamttotholz 48,8 gegen 38,7 m³/ha (nicht signifikant); Stammzahl 206 gegen 476 je ha."
+ },
+ {
+  "id": "as-forstbw-htg-flaechenanteil-wirkung-starkbaeume",
+  "groesse": "Flächenanteil Habitatbaumgruppen, ab dem Starkbäume, stehendes Totholz und seltene Mikrohabitate (Spechthöhlen) auf Bestandesebene signifikant zunehmen",
+  "wert": 5,
+  "einheit": "% der Bestandesfläche",
+  "bezugsjahr": 2019,
+  "geltung": "Baden-Württemberg, Staatswald, Buchen- und Tannenwälder (Hochrechnung aus 87 Paaren)",
+  "quelle": "grossmann-2023-retention-mikrohabitate",
+  "fundstelle": "S. 1132–1134, Abb. 4–5; Zusammenfassung",
+  "status": "belegt",
+  "anmerkung": "Für insgesamt mehr Mikrohabitate und Mikrohabitat-Vielfalt im Buchenwald 20–40 %, im Tannenwald 25 % (Menge) bzw. 70 % (Vielfalt); einzelne Typen 25–85 %. Wirkung vor allem durch Auswahl strukturreicher Stellen; Arten nicht untersucht."
+ },
+ {
   "id": "as-nlf-habitatbaeume-ziel",
   "groesse": "Mindestzahl Habitatbäume je ha in älteren Beständen (LÖWE)",
   "wert": 5,
