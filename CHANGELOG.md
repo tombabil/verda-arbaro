@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Faktencheck der Praxisbehauptungen, vierte Runde: 99 Behauptungen mit Urteil, vier neue Einträge, 53 Quellen, 54 Kennzahlen.
 - 17 teilweise gelesene Werke nachgelesen (11 jetzt vollständig, 36 Kennzahlen); Holzmarkt-Block der Praxisstimmen vollständig neu ausgewertet; rechtliche Hinweise in drei Einträgen neutral gefasst.
 - Praxisstimmen, vierte Runde: 45 weitere Videos ausgewertet (gesamt 250 Beiträge), 45 Quellensteckbriefe, vier Einträge ergänzt; 88 neue Behauptungen warten auf den Faktencheck.
 - Neun früher nur teilweise ausgewertete Werke nachgearbeitet: Steckbriefe aller 45 Thüringer Naturräume (neuer Eintrag, 90 Klimakennzahlen), Berichtsdaten des FFH-Berichts 2019 für die Wald-Lebensraumtypen, Landeswaldprogramm 2006, Merkblatt Naturverjüngung, Waldentwicklungstypen ForstBW, Waldumbaukonzepte der Länder, Rote Liste Fische; Beschaffungsliste 260 Werke.

@@ -864,3 +864,13 @@ Eine Bestandsprüfung hat neun Werke gefunden, die nicht oder nur in Teilen ausg
 - **Lücken:** freiwilliger Landtausch (§§ 103a ff. FlurbG); Deckung von Waldflächen durch eine Privathaftpflicht.
 - **Für die Module (Code unverändert):** Buchenprachtkäfer (Tagesgrade, Abwehr der Buche als Hauptsterblichkeit), Räumung und Brandgefahr, Hähersaat nur bei heimischen Eichen, Dauerwald (Fällschäden, Keimlingssterblichkeit, Erntekostenaufschlag), Mortalität je Art nur mit Modellform, Koeffizienten fehlen (Ausweg: eigene Schätzung aus frei lizenzierten Kalibrierdaten).
 
+## Nach der vierten Runde des Faktenchecks (21.12.2026)
+
+99 Behauptungen geprüft (10 stimmen, 57 unter Bedingungen, 5 umstritten, 7 falsch oder überholt, 20 nicht prüfbar), dazu 17 Dubletten; über alle Runden 626. 53 neue Quellensteckbriefe, 54 Kennzahlen.
+
+- **Waldpreise:** Die in Videos genannten 1–4 €/m² beschreiben süddeutsche Verhältnisse (Bayern 2015–2024 im Durchschnitt 2,50–3,44 €/m², eigene Rechnung aus Geld- und Flächenumsatz) und widersprechen dem Thüringer Median von 0,55 €/m² nicht. Offen: amtliche Auswertung der Preise nach Flächengröße.
+- **Buchdrucker:** „50–100 Käfer töten eine Fichte“ ist für vitale Fichten falsch; der Erstangriff braucht etwa 200 Käfer und mehr. Offen: bezifferte Schwelle unter Trockenstress; die Originalarbeit dazu steht auf der Beschaffungsliste.
+- **Noch nicht eingetragen:** die Urteile zum Holzmarkt-Block in den Praxisstimmen; zwölf dort neu erfasste und neun berichtigte Behauptungen sind noch ungeprüft.
+- **Gemeldet, nicht geprüft:** Seitenangabe zu −16 % Fichte im Eintrag zur Bundeswaldinventur (vermutlich S. 34 statt 42–43); Seitenangabe der Befallsmerkmale in einem Steckbrief (S. 10 statt 9).
+- **Nicht prüfbar:** 20 Fälle (unveröffentlichte Betriebsunterlagen, fehlende Statistik, nicht frei lesbare Studien); Liste im Haupteintrag des Faktenchecks.
+

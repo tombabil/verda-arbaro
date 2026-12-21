@@ -19,45 +19,45 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 263**, davon 35 mit Vorrang; 53 mit DOI, 45 mit ISBN, 49 mit freier Fassung.
+**Werke gesamt: 280**, davon 40 mit Vorrang; 57 mit DOI, 46 mit ISBN, 50 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
 | Waldbau, Dauerwald und Plenterwald | 31 | 8 |
 | Wachstum, Ertrag, Standort und Relief | 23 | 1 |
-| Boden, Wasser und Kohlenstoff | 7 | 2 |
-| Störungen: Käfer, Sturm, Dürre, Klima | 21 | 2 |
-| Wild, Jagd, Verbiss und Schäle | 45 | 8 |
-| Wolf, Luchs, Muffelwild und weitere Wildarten | 32 | 6 |
+| Boden, Wasser und Kohlenstoff | 8 | 2 |
+| Störungen: Käfer, Sturm, Dürre, Klima | 24 | 5 |
+| Wild, Jagd, Verbiss und Schäle | 46 | 8 |
+| Wolf, Luchs, Muffelwild und weitere Wildarten | 36 | 6 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 17 | 2 |
 | Arten, Totholz, Naturschutz und Rewilding | 26 | 0 |
-| Recht, Betrieb, Ökonomie und Holzernte | 40 | 1 |
+| Recht, Betrieb, Ökonomie und Holzernte | 48 | 3 |
 | Amtliche Dokumente, Daten und Landesrecht | 21 | 5 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 107 |
-| teilweise bestätigt | 98 |
-| unbestätigt | 58 |
+| verifiziert | 113 |
+| teilweise bestätigt | 105 |
+| unbestätigt | 62 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 38 |
+| Bezahlschranke | 42 |
 | nur gedruckt | 68 |
-| frei, von Hand abrufbar | 77 |
-| nicht veröffentlicht | 30 |
-| Zugang ungeklärt | 50 |
+| frei, von Hand abrufbar | 83 |
+| nicht veröffentlicht | 31 |
+| Zugang ungeklärt | 56 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 51 |
-| bericht | 32 |
-| buch | 43 |
+| amtlich | 57 |
+| bericht | 36 |
+| buch | 44 |
 | buchkapitel | 8 |
 | datensatz | 6 |
 | dissertation | 7 |
-| sonstiges | 32 |
-| zeitschriftenartikel | 84 |
+| sonstiges | 33 |
+| zeitschriftenartikel | 89 |
 
 ## Legende
 
@@ -162,6 +162,22 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/1236225856.
   Anmerkung: Autoren laut DNB: Baier, Hoch, Kirisits, Netherer, Schebeck, Schopf, Wegensteiner, Weizer. 2. Auflage 2020, ISBN 978-3-903258-28-0 (DNB https://d-nb.info/1215362560); die neuere Auflage ist vorzuziehen. Gemeint ist das Fachbuch über den Borkenkäfer; nicht zu verwechseln mit buchgeschichtlichen Titeln über das Druckerhandwerk und deren Rezensionen.
   Suche: `"Der Buchdrucker" "Biologie, Ökologie, Management" Hoch Schopf Weizer BFW` · Kennung: `hoch-2019-buchdrucker`
+- **Mulock, Peter; Christiansen, Erik (1986):** The threshold of successful attack by Ips typographus on Picea abies: A field experiment. *Forest Ecology and Management* 14(2): 125–132.
+  DOI [10.1016/0378-1127(86)90097-6](<https://doi.org/10.1016/0378-1127(86)90097-6>) · ISSN 0378-1127 · Fundort <https://doi.org/10.1016/0378-1127(86)90097-6>
+  Hindernis: Bezahlschranke (Elsevier, kein freier Volltext gefunden). Wofür: Originalbeleg für die Angriffsdichte (Einbohrungen je m²), ab der Buchdrucker vitale Fichten töten; Grundlage für die Umrechnung in Käfer je Baum (FC-Y02) und die Abwehrschwelle im Simulationsmodell.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/0378-1127(86)90097-6.
+  Anmerkung: Wird in den frei gelesenen Arbeiten (Lahr & Krokene 2013, Zhao et al. 2011) für Schwellenwerte zitiert.
+  Suche: `"threshold of successful attack" Ips typographus Mulock Christiansen 1986` · Kennung: `mulock-1986-angriffsschwelle-buchdrucker`
+- **Nationalparkverwaltung Harz (2021):** Nationalparkplan für den Nationalpark Harz 2021–2030.
+  Hindernis: Zugang ungeklärt (Frei abrufbare Fassung nicht gefunden; Titel und Laufzeit nur aus Videoaussagen und Verweisen erschlossen). Wofür: Zonierung, Borkenkäfermanagement im Sicherungsstreifen, Verlagerung des 500-m-Streifens (FC-Y09), Pflanzungen und Waldentwicklungsziele des Nationalparks Harz (FC-Y04, FC-Y10).
+  Nachweis: unbestätigt.
+  Anmerkung: Abschnitt passt nicht genau (kein Thüringer Dokument); näher an „amtlich“ als an den übrigen Abschnitten. Dazu gehört die Pressemitteilung des Landes Niedersachsen vom 12.06.2018 zum Sicherungsstreifen.
+  Suche: `"Nationalparkplan" Nationalpark Harz 2021 2030 Borkenkäfer Managementzone` · Kennung: `nlp-harz-2021-nationalparkplan`
+- **Wermelinger, Beat (2004):** Ecology and management of the spruce bark beetle Ips typographus—a review of recent research. *Forest Ecology and Management* 202(1–3): 67–82.
+  DOI [10.1016/j.foreco.2004.07.018](<https://doi.org/10.1016/j.foreco.2004.07.018>) · ISSN 0378-1127 · Fundort <https://doi.org/10.1016/j.foreco.2004.07.018>
+  Hindernis: Bezahlschranke (Elsevier; im Repositorium der WSL (DORA, wsl:2513) nur Metadaten gefunden; eine archivierte Kopie lieferte HTML statt PDF). Wofür: Standardübersicht zu Angriffsschwelle, Ausbreitung, Gegenspielern und Bekämpfung des Buchdruckers; Gegenprüfung von FC-Y01, FC-Y02 und FC-Y14.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.foreco.2004.07.018.
+  Suche: `Wermelinger 2004 "Ecology and management of the spruce bark beetle"` · Kennung: `wermelinger-2004-buchdrucker-review`
 
 ### Wild, Jagd, Verbiss und Schäle
 
@@ -261,6 +277,16 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ### Recht, Betrieb, Ökonomie und Holzernte
 
+- **Dunger, Karsten; u. a. (2025):** Waldentwicklung und Holzaufkommen – Modellierungen für die Jahre 2023 bis 2062 (WEHAM-Basisszenario auf Grundlage der BWI 2022).
+  Hindernis: frei, von Hand abrufbar (Thünen-Server leitet automatische Abrufe auf eine Zugangsprüfung (/challenge) um; im Browser vermutlich frei). Wofür: Fichtenvorrat je Jahrzehnt bis 2062 und nachhaltiges Rohholzpotenzial je ha, um die Videoangabe „500 Mio. m³ Fichte bis 2050“ (FC-AA05) und den Hiebsatz im Spiel zu prüfen.
+  Nachweis: teilweise bestätigt – Pressemitteilung https://www.thuenen.de/media/ti/Newsroom/Presse/Pressemitteilungen/2025/20250701_WEHAM/20250702_PM_WEHAM.pdf (nicht abrufbar); Fachpresse top agrar 03.07.2025.
+  Anmerkung: Autorenschaft und genauer Titel nicht am Original geprüft.
+  Suche: `Thünen WEHAM 2022 Basisszenario "2023 bis 2062" Waldentwicklung Holzaufkommen` · Kennung: `dunger-2025-weham-2023-2062`
+- **Gutachterausschuss im Landkreis Traunstein (2025):** Immobilienmarktbericht Wald 2025 (mit Auswertung Flächengröße und Kaufpreis 2019–2025).
+  Hindernis: Zugang ungeklärt (Bisherige Download-Adressen auf traunstein.com liefern HTTP 404 (Dokument entfernt oder verschoben)). Wofür: Einziger gefundener amtlicher Bericht mit Preis je m² nach Flächengröße; prüft, ob Kleinflächen teurer sind (FC-Q06, FC-AA10).
+  Nachweis: teilweise bestätigt – https://www.traunstein.com/sites/default/files/marktbericht_wald.pdf (HTTP 404 am 21.12.2026).
+  Anmerkung: Oberbayerische Verhältnisse; für Thüringen nur als Methodenvorbild.
+  Suche: `Traunstein Gutachterausschuss "Marktbericht Wald" 2025` · Kennung: `gutachterausschuss-traunstein-2025-marktbericht-wald`
 - **Lüthy, C. (1997):** Holzrücken mit Forwarder. *Wald und Holz*, Heft 4: 33–35.
   Hindernis: nur gedruckt (Schweizer Fachzeitschrift (Waldwirtschaft Schweiz), nicht online; Bibliothek). Wofür: Originalquelle der Korrekturfaktoren der Forwarderleistung nach mittlerer Rückeentfernung (100–1000 m), die über cremer-2008-infor-107-industrieholzbereitstellung (Tab. 39) nur aus zweiter Hand vorliegen; Grundlage des Zuschlags Rückeentfernung (sa-erntekosten-zuschlaege).
   Nachweis: teilweise bestätigt – Literaturverzeichnis Cremer 2008, INFOR-Projekt 107 https://www.papierindustrie.de/fileadmin/0002-PAPIERINDUSTRIE/07_Dateien/2_Extranet/06_INFOR/INFOR_107_Lang.pdf.
@@ -495,6 +521,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Titel ist Arbeitstitel.
   Suche: `Forstamt Hachenburg Wasserrückhalt Grabenstau Abflussmessung` · Kennung: `wald-allianz-laufend-abflussmessung-hachenburg`
+- **ForstBW / Landesforstverwaltung Baden-Württemberg (o. J.):** Richtlinie Feinerschließung (Baden-Württemberg).
+  Hindernis: Zugang ungeklärt (Bei Websuche am 21.12.2026 nicht als Dokument gefunden; nur Auszüge in Lehrmaterial und Hinweise auf waldwissen.net). Wofür: Prüfen, ob Baden-Württemberg die Rückung ab einer bestimmten Gleistiefe (genannt 40 cm) einstellt, und Gassenabstände sowie Kalamitätsregeln belegen (FC-Z15).
+  Nachweis: teilweise bestätigt – waldwissen.net, Befahrung von Sturmwurfflächen (Grundsätze Baden-Württemberg) https://www.waldwissen.net/de/technik-und-planung/forsttechnik-und-holzernte/bodenschutz/befahrung-von-sturmwurfflaechen.
+  Anmerkung: Jahr und genauer Titel unbestätigt; in der Praxisliteratur oft „Richtlinie Feinerschließung“ von 2003 genannt (nicht verifiziert).
+  Suche: `"Richtlinie Feinerschließung" ForstBW Rückegassen Gleistiefe` · Kennung: `forstbw-richtlinie-feinerschliessung`
 - **Hochschule Weihenstephan-Triesdorf (2024):** KliMoBay – Klimaschutz- und Anpassungspotenziale in Mooren Bayerns, Abschlussbericht.
   Hindernis: Zugang ungeklärt (Fundort und Zugang nicht geprüft). Wofür: Herleitung der 6,7 Mio. t CO2-Äquivalent aus bayerischen Mooren und Flächen entwässerter Moore.
   Nachweis: teilweise bestätigt – zitiert in Bayerischer Landtag Drs. 19/9645, S. 2.
@@ -646,6 +677,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/993361048.
   Anmerkung: 207 S.; unter Mitarbeit von Manfred Ahrens und Kornelia Dobiáš.
   Suche: `"Wildökologische Lebensraumbewertung für die Bewirtschaftung des wiederkäuenden Schalenwildes" Hofmann Pommer Jenssen 2008` · Kennung: `hofmann-2008-wildoekologische-lebensraumbewertung`
+- **Hofmann, R. R. (1989):** Evolutionary steps of ecophysiological adaptation and diversification of ruminants: a comparative view of their digestive system. *Oecologia* 78(4): 443–457.
+  DOI [10.1007/BF00378733](<https://doi.org/10.1007/BF00378733>) · ISSN 0029-8549 · Fundort <https://doi.org/10.1007/BF00378733>
+  Hindernis: Bezahlschranke (Springer, kein freier Volltext gefunden). Wofür: Primärquelle der Äsungstypen (Konzentratselektierer, Mischäser, Grasfresser) für Reh und Rothirsch; Prüfung der Behauptung, beide seien ursprünglich Offenlandtiere (FC-Y21).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/BF00378733.
+  Suche: `Hofmann 1989 Oecologia ruminants concentrate selectors intermediate feeders` · Kennung: `hofmann-1989-aesungstypen-wiederkaeuer`
 - **Julius Kühn-Institut (JKI) (o. J.):** Prüfberichte zur Wirksamkeit von Wildschadensverhütungsmitteln (Verbissschutzmittel).
   Hindernis: Zugang ungeklärt (kein bestimmter Bericht ermittelt; Zulassung über BVL, Pflanzenschutzmittelverzeichnis Teil 4 (Forst)). Wofür: Wirksamkeit zugelassener Verbissschutzmittel.
   Nachweis: unbestätigt.
@@ -755,12 +791,21 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ## 7. Wolf, Luchs, Muffelwild und weitere Wildarten
 
+- **Anders, Ole; Middelhoff, Tomma Lilli (2021):** The development of the Harz lynx population. *CATnews*, Heft Special Issue 14: 24–28.
+  Hindernis: Zugang ungeklärt. Wofür: Primärquelle der 100-km-Grenze für reproduzierende Weibchen und der Abwanderungsdistanzen (FC-X10); Entwicklung der Harzer Population.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis in Middelhoff & Anders (2023), Monitoringbericht Nationalpark Harz https://www.luchsprojekt-harz.de/luchsprojekt/de/veroeffentlichungen/downloads/Monitoringbericht_komplett.pdf.
+  Suche: `"The development of the Harz lynx population" Anders Middelhoff CATnews Special Issue 14 2021` · Kennung: `anders-middelhoff-2021-harz-lynx-population`
 - **Briedermann, Lutz (1993):** Unser Muffelwild: aus meinen Erlebnissen bei Forschungen an europäischen Wildschafen. Morschen-Heina: Neumann-Neudamm. (JNN Wildbiologie).
   ISBN 978-3-7888-0653-8 · DNB <https://d-nb.info/930300769> · Fundort <https://d-nb.info/930300769>
   Hindernis: nur gedruckt (vergriffen, antiquarisch). Wofür: Muffelwild: Lebensweise und Nahrung (Forschungen in der DDR).
   Nachweis: verifiziert – DNB https://d-nb.info/930300769.
   Anmerkung: 175 S.
   Suche: `"Unser Muffelwild" Briedermann 1993 Neumann-Neudamm` · Kennung: `briedermann-1993-unser-muffelwild`
+- **BUND Landesverband Thüringen mit Albert-Ludwigs-Universität Freiburg (Wildtierökologie) (2021):** Ausbreitungsmodell (individuenbasierte Simulation) zur Luchsbesiedlung des Thüringer Waldes mit und ohne Wiederansiedlung – Ergebnisbericht.
+  Hindernis: nicht veröffentlicht (nur Kurzdarstellungen in Verbandsmedien und Landtagsantworten gefunden; Modellbericht mit Wahrscheinlichkeiten nicht online). Wofür: Besiedlungswahrscheinlichkeit des Thüringer Waldes ohne Ansiedlung (im Video rund 11 %) und mit Ansiedlung; Annahmen zur Weibchenabwanderung (FC-X01).
+  Nachweis: teilweise bestätigt – BUNDmagazin Thüringen 3/2021 https://www.bund-thueringen.de/fileadmin/thueringen/BUND_Magazin/BUND_Thueringen_0321_final.pdf; Thüringer Landtag Drs. 7/6103 und 7/9668.
+  Anmerkung: Titel erschlossen; der genaue Titel des Berichts ist unbekannt. Das Video nennt zusätzlich das IZW als Partner.
+  Suche: `Luchs Thüringen Ausbreitungsmodell Simulation Universität Freiburg BUND 25 Jahre Wahrscheinlichkeit Besiedlung Thüringer Wald` · Kennung: `bund-th-uni-freiburg-2021-ausbreitungsmodell-luchs-thueringen`
 - **Dobiáš, Kornelia (1990):** Beitrag zur Kenntnis der Ursachen des Schalenauswachsens beim Muffelwild. Dissertation, Akademie der Landwirtschaftswissenschaften der DDR, Berlin.
   DNB <https://d-nb.info/910311722> · Fundort <https://d-nb.info/910311722>
   Hindernis: nur gedruckt (Dissertation A, Maschinenschrift, nicht für den Austausch; nur in wenigen Bibliotheken). Wofür: Ursachen auswachsender Schalen (Schalenerkrankungen) beim Muffelwild.
@@ -992,6 +1037,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/940512866.
   Anmerkung: Loseblattwerk seit 1991. Die bisherige Angabe „Zimmermann (Hrsg.)“ trifft nicht zu: Herausgeber sind laut DNB Clemm, Etzbach (DNB schreibt „Etzcach“), Faßbender, Messerschmidt und Schmidt-Räntsch; Zimmermann ist vermutlich Bearbeiter der Kommentierung zu § 9 GBBerG (nicht geprüft).
   Suche: `"Rechtshandbuch Vermögen und Investitionen in der ehemaligen DDR" § 9 GBBerG Beck Loseblatt` · Kennung: `clemm-laufend-rechtshandbuch-vermoegen-ddr`
+- **Deutscher Forstwirtschaftsrat (DFWR) (2024):** DFWR-Information Werksvermessung (Werksmaß ist nicht gleich Werksmaß).
+  Hindernis: Zugang ungeklärt (PDF-Link auf dstgb.de lieferte beim Abruf am 21.12.2026 eine HTML-Seite statt des Dokuments). Wofür: Welche Nachteile der Industriestandard Werksvermessung 1.0 gegenüber der RVWV für Waldbesitzer hat (FC-Z23).
+  Nachweis: verifiziert – Meldung des DStGB vom 27.06.2024 (Steckbrief dstgb-2024-werksmass), https://www.dstgb.de/themen/kommunalwald/aktuelles/werksmass-ist-nicht-gleich-werksmass/.
+  Anmerkung: Möglicherweise auch über dfwr.de abrufbar.
+  Suche: `DFWR Information Werksvermessung 2024 Industriestandard Werksvermessung 1.0` · Kennung: `dfwr-2024-information-werksvermessung`
 - **DIN; DKE Deutsche Kommission Elektrotechnik Elektronik Informationstechnik (2015):** DIN VDE 0105-100 (VDE 0105-100):2015-10 Betrieb von elektrischen Anlagen – Teil 100: Allgemeine Festlegungen.
   Fundort <https://www.dinmedia.de/de/norm/din-vde-0105-100/238330555>
   Hindernis: Bezahlschranke (kostenpflichtige Norm (DIN Media / VDE Verlag)). Wofür: Schutzabstände an Freileitungen bei Arbeiten im Wald.
@@ -1021,6 +1071,16 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/1232937134.
   Anmerkung: 623 Seiten; E-Book-Ausgabe DNB https://d-nb.info/1247408612 (Jahr 2021).
   Suche: `"Bundeswaldgesetz" Kommentar Endres 2. Auflage Erich Schmidt 978-3-503-19432-2` · Kennung: `endres-2022-bwaldg-kommentar`
+- **Fachverband der Holzindustrie Österreichs (2026):** Branchenbericht der österreichischen Holzindustrie 2025/2026 (Schnittholzproduktion, Export nach Zielregionen).
+  Hindernis: Zugang ungeklärt (bei Websuche am 21.12.2026 nicht als frei abrufbare Datei gefunden). Wofür: Schnittholzmenge, Exportanteil nach Übersee und Ertragslage der Sägeindustrie (FC-AA02, FC-AA03).
+  Nachweis: unbestätigt – Fachpresse Timber-Online, Januar 2026 (Steckbrief timber-online-2026-einschnitt-oesterreich).
+  Suche: `Fachverband Holzindustrie Branchenbericht Schnittholz Export 2025` · Kennung: `fvholz-at-2026-branchenbericht`
+- **Forschungsbeirat für Fragen der Wiedervereinigung Deutschlands beim Bundesminister für gesamtdeutsche Fragen (Hrsg.) (1969):** Die Forst- und Holzwirtschaft in Mitteldeutschland (Wirtschaft und Gesellschaft in Mitteldeutschland, Band 7). Berlin: Duncker & Humblot.
+  ISBN 978-3-428-41890-9
+  Hindernis: Bezahlschranke (Volltext nur kostenpflichtig (E-Book/Neudruck); frei nur die Leseprobe mit Inhaltsverzeichnis). Wofür: Jahre der Auflösung der Waldwirtschafts- und Bewirtschaftungsgemeinschaften im DDR-Bauernwald (S. 88–99), um FC-AA21 („um 1975“) abzuschließen; Hintergrund für Thüringer Kleinprivatwald.
+  Nachweis: verifiziert – Verlagsleseprobe https://duncker-humblot.de/_files_media/leseproben/9783428418909.pdf.
+  Anmerkung: Leseprobe hat Steckbrief forschungsbeirat-1969-forstwirtschaft-mitteldeutschland; westdeutsche Darstellung von 1968.
+  Suche: `"Die Forst- und Holzwirtschaft in Mitteldeutschland" 1969 Duncker Humblot` · Kennung: `forschungsbeirat-1969-forstwirtschaft-mitteldeutschland-volltext`
 - **Forstliche Versuchs- und Forschungsanstalt Baden-Württemberg (FVA), Abteilung Waldnutzung (o. J.):** Untersuchung zu Unfallgeschehen und Sicherheitskultur in der Waldarbeit (Rolle der Führungskräfte), Titel nicht ermittelt.
   Hindernis: Zugang ungeklärt (Im Podcast der FVA erwähnt, Veröffentlichung nicht gefunden). Wofür: Unfallreihe ab etwa 2000 und Wirkung von Führungsentscheidungen auf das Unfallrisiko prüfen (FC-V28); Grundlage für eine Spielentscheidung „Sicherheit zuerst“.
   Nachweis: unbestätigt.
@@ -1343,6 +1403,12 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.3390/life16020261.
   Anmerkung: Steckbrief bijl-2026-mesokarnivoren-goldschakal-ungarn beruht nur auf der Zusammenfassung.
   Suche: `"Spatiotemporal Population Growth Patterns and Interactions Among Sympatric Central European Mesocarnivores" Bijl 2026` · Kennung: `bijl-2026-mesokarnivoren-goldschakal`
+- **Bundesamt für Naturschutz (BfN) (2021):** Luchs – kommentierte Vorkommenskarte Deutschland, Monitoringjahr 2019/20.
+  freie Fassung <https://www.bfn.de/sites/default/files/2021-02/2021_02_25_BfN_Luchs_kommentierte_Vorkommenskarte_bf.pdf>
+  Hindernis: frei, von Hand abrufbar (Server antwortete beim Abruf nicht (Zeitüberschreitung bei zwei Versuchen)). Wofür: Bundesweite Bestandszahl und Trend der Luchsvorkommen 2019/20 als Vergleich zu 2022/23 (FC-X16); Bestandsangabe für den Harz, die die Genetikstudie zitiert.
+  Nachweis: unbestätigt – nur Suchtreffer und Dateiname; Inhalt nicht gesehen.
+  Anmerkung: Titel aus dem Dateinamen erschlossen.
+  Suche: `BfN Luchs kommentierte Vorkommenskarte 2019/20 2021_02_25` · Kennung: `bfn-2021-luchs-kommentierte-vorkommenskarte`
 - **Greinwald, Konrad; Treuter, Ludwig; Baumann, Yassine; Marinovic, Anna (2025):** European bison debarking is species-specific and influenced by bark chemistry. *Forest Ecology and Management* 597: 123116.
   DOI [10.1016/j.foreco.2025.123116](<https://doi.org/10.1016/j.foreco.2025.123116>) · ISSN 0378-1127 · Fundort <https://doi.org/10.1016/j.foreco.2025.123116> · freie Fassung <https://doi.org/10.1016/j.foreco.2025.123116>
   Hindernis: frei, von Hand abrufbar (Open Access beim Verlag (laut OpenAlex CC BY), automatischer Abruf verweigert (HTTP 403)). Wofür: Primärquelle zur baumartenspezifischen Wisent-Schäle.
@@ -1371,6 +1437,11 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – DNB https://d-nb.info/115468010X.
   Anmerkung: Online veröffentlicht 2018 (Qucosa); bisher als 2016 geführt (vermutlich Jahr der Promotion). Steckbrief michler-2016-waschbaer-populationsbiologie-mueritz beruht nur auf der Kurzfassung.
   Suche: `"Säugetierkundliche Freilandforschung zur Populationsbiologie des Waschbären" Michler` · Kennung: `michler-2018-waschbaer-populationsbiologie`
+- **Molinari-Jobin, Anja; Molinari, Paolo; Breitenmoser-Würsten, Christine; Breitenmoser, Urs (2002):** Significance of lynx Lynx lynx predation for roe deer Capreolus capreolus and chamois Rupicapra rupicapra mortality in the Swiss Jura Mountains. *Wildlife Biology* 8(2): 109–115.
+  DOI [10.2981/wlb.2002.015](<https://doi.org/10.2981/wlb.2002.015>) · ISSN 1903-220X
+  Hindernis: frei, von Hand abrufbar (Zeitschrift frei zugänglich; der Verlagsserver (BioOne) zeigte beim Abruf eine Bot-Prüfung (Incapsula), die nicht umgangen wurde). Wofür: Anteil der Luchsbeute an der Sterblichkeit von Reh und Gämse bei hoher Luchsdichte; Primärbeleg zur Bejagbarkeit von Gamswild unter Luchseinfluss (FC-X14).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2981/wlb.2002.015.
+  Suche: `"Significance of lynx Lynx lynx predation for roe deer" Molinari-Jobin 2002 Wildlife Biology` · Kennung: `molinari-jobin-2002-luchs-reh-gams-jura`
 - **Nieszała, Angelika; Klich, Daniel; Perzanowski, Kajetan; Januszczak, Maciej; Wołoszyn-Gałęza, Aleksandra; Olech, Wanda (2022):** Debarking intensity of European bison in the Bieszczady Mountains in relation to forest habitat features. *Forest Ecology and Management* 508: 120057.
   DOI [10.1016/j.foreco.2022.120057](<https://doi.org/10.1016/j.foreco.2022.120057>) · ISSN 0378-1127 · Fundort <https://doi.org/10.1016/j.foreco.2022.120057> · freie Fassung <https://doi.org/10.1016/j.foreco.2022.120057>
   Hindernis: frei, von Hand abrufbar (Open Access beim Verlag (laut OpenAlex CC BY), automatischer Abruf verweigert (HTTP 403)). Wofür: Wisent-Schäle in Karpaten-Buchenwäldern (Polen) als Vergleich zum Rothaargebirge.
@@ -1502,6 +1573,15 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
 
 ### Recht, Betrieb, Ökonomie und Holzernte
 
+- **Bayerisches Staatsministerium für Umwelt und Verbraucherschutz / StMELF (2022):** Vertragsnaturschutzprogramm Wald – Merkblatt mit Fördersätzen (Biotopbäume, Totholz, Nutzungsverzicht).
+  Hindernis: frei, von Hand abrufbar (Merkblatt-PDF liefert bei automatischem Abruf HTML; Förderdatenbank leitet auf eine Bot-Prüfung um). Wofür: Euro-Beträge je Biotopbaum nach Baumart und BHD prüfen (FC-AA22) und mit Thüringer Vertragsnaturschutz vergleichen.
+  Nachweis: teilweise bestätigt – Richtlinie VNPWaldR 2021 (Steckbrief stmuv-stmelf-2021-vnpwaldr) verweist auf die Beträge.
+  Suche: `"VNP Wald" Merkblatt Biotopbaum Fördersatz Euro BHD` · Kennung: `stmuv-vnp-wald-merkblatt-biotopbaeume`
+- **Colliers International Deutschland (2023):** Forst-Marktbericht 2023/2024.
+  Hindernis: frei, von Hand abrufbar (PDF-Link leitet auf eine neue Domain um und antwortet automatischen Abrufen mit HTTP 403). Wofür: Waldpreise je ha nach Bundesland und Flächengröße aus Maklersicht als Gegenprobe zu den amtlichen Werten (FC-AA10 bis FC-AA12, FC-AA16).
+  Nachweis: unbestätigt – Fachpresse top agrar 24.06.2021 (Vorgängerausgabe).
+  Anmerkung: Maklerauswertung, Methode offenlegen lassen.
+  Suche: `Colliers "Forst-Marktbericht" 2023 2024 PDF` · Kennung: `colliers-2023-forst-marktbericht`
 - **Europäische Kommission (2026):** Frequently Asked Questions: Implementation of the EU Deforestation Regulation: Version 5 – April 2026.
   freie Fassung <https://transition-pathways.europa.eu/system/files/media/document/2026-08/FAQ-UPDATE-5th-Iteration-EN.pdf>
   Hindernis: frei, von Hand abrufbar (frei auf einem Portal der Europäischen Kommission). Wofür: Antworten der Kommissionsdienststellen zu Pflichten von Waldbesitzern und Zusammenschlüssen nach EUDR.
@@ -1542,6 +1622,10 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: teilweise bestätigt – DIN Media (ErholungswegKennzVV TH:2012-04-17) https://dinmedia.de/en/administrative-provision/erholungswegkennzvv-th/154670786; Praxisleitfaden https://wirtschaft.thueringen.de/fileadmin/user_upload/Publikationen/Pub-Praxisleitfaden-Touristische-Wanderwegekonzeption-022018.pdf.
   Anmerkung: Datum 17.04.2012; Rechtsgrundlage 1. DVO ThürWaldG. Ministeriumsbezeichnung nach Ressortzuschnitt 2012. Änderung siehe tm-2021-zweite-aenderung-vwv-erholungswege. Benötigt wird der Wortlaut der Verwaltungsvorschrift (Staatsanzeiger oder Fassung des Ministeriums).
   Suche: `"Landeseinheitliche Kennzeichnung von Erholungswegen" Thüringer Staatsanzeiger 22/2012 S. 701` · Kennung: `tmlfun-2012-vwv-erholungswege`
+- **Zentrale Geschäftsstelle der Gutachterausschüsse für Immobilienwerte des Landes Hessen (2026):** Immobilienmarktbericht Hessen 2026 (Abschnitt forstwirtschaftliche Flächen).
+  Hindernis: frei, von Hand abrufbar (Downloadcenter skriptgesteuert; direkter PDF-Link liefert HTTP 404). Wofür: Waldpreise je m² in Hessen und im Odenwald, um die Angebotspreise 1–3 €/m² (FC-AA10) mit Kaufpreisen zu vergleichen.
+  Nachweis: teilweise bestätigt – Downloadcenter https://gds.hessen.de (Eintrag sichtbar, Datei nicht abrufbar).
+  Suche: `"Immobilienmarktbericht Hessen 2026" forstwirtschaftliche Flächen` · Kennung: `gutachterausschuss-he-2026-immobilienmarktbericht`
 
 ### Amtliche Dokumente, Daten und Landesrecht
 
