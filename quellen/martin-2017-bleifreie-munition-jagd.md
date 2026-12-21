@@ -29,3 +29,5 @@ Begutachtete Auswertung von 1.234 Rehen und 825 Wildschweinen aus Deutschland zu
 ## Grenzen
 
 Freiwillige Teilnahme der Jäger; Nachsuchenanteil bezogen auf erlegte, nicht auf beschossene Stücke.
+
+Ergänzung 21.12.2026 (Themenblock Jagdablauf): Schussentfernung Reh Mittel 63,4 m (Blei) / 71,5 m (bleifrei), Median 60 / 65,5 m, höchstens 190 / 240 m; Schwarzwild Mittel 51,5 / 57,3 m, Median 50 m (Results, Fig. 6). Anteil „liegt“ (unter 10 m Flucht): Reh 63–68 %, Sau 58–60 % (Fig. 2–3). Geflüchtete Rehe nach Brust- oder Kopftreffer Median 20 m, 90 % unter 60 m (Fig. 8); Sauen Median 30 m, 90 % unter rund 100 m (Fig. 11). Trefferlage Sauen: Brustraum 61,5 / 75,5 %, Magen-Darm 20,5 / 9,1 %.

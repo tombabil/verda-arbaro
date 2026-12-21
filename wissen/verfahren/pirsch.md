@@ -2,9 +2,9 @@
 titel: Pirsch – Einzeljagd in Bewegung
 thema: verfahren
 status: offen
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Deutschland; Rechtsrahmen Thüringen
-quellen: [sigmund-2018-schwarzwildbewirtschaftung-bw, martin-2017-bleifreie-munition-jagd, thjg-2025, svlfg-2024-vsg-4-4-jagd, tlt-2017-drs-6-4860-jagd-suedthueringen, heute-2022-rehwildprojekt-nrw]
+quellen: [sigmund-2018-schwarzwildbewirtschaftung-bw, martin-2017-bleifreie-munition-jagd, thjg-2025, svlfg-2024-vsg-4-4-jagd, tlt-2017-drs-6-4860-jagd-suedthueringen, heute-2022-rehwildprojekt-nrw, deutz-pless-2006-oebf-stoeberjagd-wildbret]
 ---
 
 # Pirsch
@@ -38,6 +38,8 @@ Ob Pirsch das Wild mehr stört als Ansitz, ist in der Praxis umstritten; Messung
 Pirsch braucht erfahrene Jäger und ruhige Reviere. Für die Verjüngungsbejagung wird meist der Ansitz an der Fläche empfohlen (Praxismeinung).
 
 **Pirschwege (Ergänzung 21.12.2026).** Anlage und Flächenbedarf von Pirschwegen und Schussschneisen: siehe `../wild-jagd/reviereinrichtungen-ansitz.md`.
+
+**Schussentfernung (Ergänzung 21.12.2026).** Ein Ansatz zum Messen bietet die Studie von Martin und anderen. Darin stammen 11 % der Rehe aus der Pirsch; im Mittel über alle Jagdarten wurden sie auf 63–72 m beschossen [martin-2017-bleifreie-munition-jagd, Results]. Gute Schüsse nach Jagdart: Pirsch 86 %, Ansitz 83 %. Das stammt aus einer älteren Studie und ist nur sekundär belegt [deutz-pless-2006-oebf-stoeberjagd-wildbret, S. 11, nach Brodowski und Beutling 1998]. Stunden je Stück bleiben offen. Ein Ansitzmodell, das sich für die Pirsch abwandeln lässt, steht in `../wild-jagd/jagdaufwand-und-erfolg.md`.
 
 ## Bedeutung für die Simulation
 

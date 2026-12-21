@@ -2,9 +2,9 @@
 titel: Jagdpacht, Eigenbewirtschaftung und Jagderlaubnis
 thema: wild-jagd
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Deutschland, Schwerpunkt Thüringen
-quellen: [bjagdg-2026, thjg-2025, hjagdg-2026, ljagdg-bln-2018, ljg-rp-2025, tlt-2017-drs-6-4860-jagd-suedthueringen, gera-2025-jagdverpachtung, hohmann-2013-sauenproblem, baysf-2025-statistikband, baysf-2023-jagdangebot, beimgraben-2025-eigenbewirtschaftete-jagden, pefc-2020-d-1002-1-standards, thueringenforst-2026-wildbret-erfurt-willrode, thueringenforst-2026-wildbret-finsterbergen, baysf-2023-wildbretpreise-ruhpolding, herbst-2018-runder-tisch-schwarzwild, slf-2017-trichinengebuehren, tlt-2022-drs-7-6121-trichinen, walch-2023-pirsch-hundeentschaedigung, goltz-2022-biowild-schlussbericht, kurzenhaeuser-2024-pefc-jagd-eigenbewirtschaftung, hfr-2026-handbuch-regiejagd, georgenthal-jagdsteuersatzung, roemhild-2015-jagdsteuersatzung, bdst-2026-jagdsteuer-auslaufmodell]
+quellen: [bjagdg-2026, thjg-2025, hjagdg-2026, ljagdg-bln-2018, ljg-rp-2025, tlt-2017-drs-6-4860-jagd-suedthueringen, gera-2025-jagdverpachtung, hohmann-2013-sauenproblem, baysf-2025-statistikband, baysf-2023-jagdangebot, beimgraben-2025-eigenbewirtschaftete-jagden, pefc-2020-d-1002-1-standards, thueringenforst-2026-wildbret-erfurt-willrode, thueringenforst-2026-wildbret-finsterbergen, baysf-2023-wildbretpreise-ruhpolding, herbst-2018-runder-tisch-schwarzwild, slf-2017-trichinengebuehren, tlt-2022-drs-7-6121-trichinen, walch-2023-pirsch-hundeentschaedigung, goltz-2022-biowild-schlussbericht, kurzenhaeuser-2024-pefc-jagd-eigenbewirtschaftung, hfr-2026-handbuch-regiejagd, georgenthal-jagdsteuersatzung, roemhild-2015-jagdsteuersatzung, bdst-2026-jagdsteuer-auslaufmodell, osterheld-2024-jagdkonzept-fsc-vortrag]
 ---
 
 # Jagdpacht, Eigenbewirtschaftung und Jagderlaubnis
@@ -94,6 +94,14 @@ Die Dam- und Muffelpreise aus Erfurt-Willrode schließen die Lücke „Wildbret 
 Das Handbuch der Hochschule Rottenburg hält eine pauschale Aussage zur Wirtschaftlichkeit für unmöglich: Genossenschaftsjagden mit Ehrenamt erzielen regelmäßig kleine Überschüsse, Betriebe mit bezahltem Personal sind teils defizitär; das Ehrenamt ist in diesen Rechnungen nicht bewertet [hfr-2026-handbuch-regiejagd, S. 21–23]. Für die Erlösseite eines großen Regiebetriebs: Die BaySF setzen mit der Jagd rund 10 € je ha Jagdfläche um (eigene Division 8,4 Mio. € / 821.934 ha) [baysf-2025-statistikband, S. 5 und 17]. Eine Wildkammer mit Kühlzellen kostet nach einer Interviewangabe rund 100.000 € [goltz-2022-biowild-schlussbericht, S. 87]. Prüfung im Faktencheck: FC-L01, FC-L02 (`../medien/praxisbehauptungen-im-faktencheck-jagdpraxis-und-verbiss.md`); Kennzahlen `fc-l-regiejagd-ergebnis-kommunal-bw`, `fc-l-regiejagd-ergebnis-jg-oberbayern`.
 
 **Jagdsteuer (Ergänzung 20.12.2026, nach Faktencheck FC-M09).** In Thüringen ist die Jagdsteuer eine örtliche Gemeindesteuer nach Kommunalabgabenrecht, keine Landes- oder Kreissteuer. Beispiele: Georgenthal erhebt 10 % des Jagdwerts; der Jagdwert umfasst die Pacht samt vertraglicher und freiwilliger Nebenleistungen, Staatsjagden in Eigenregie sind steuerfrei [georgenthal-jagdsteuersatzung, §§ 3, 4, 7]. Römhild erhebt seit 1. April 2013 ebenfalls 10 % des Jahreswerts der Jagd [roemhild-2015-jagdsteuersatzung]. Eine Übersicht, wie viele Thüringer Gemeinden die Steuer erheben, gibt es nicht; ob die Satzung von Georgenthal (zitierter Gesetzesstand 2005) noch angewandt wird, ist nicht geprüft. Bundesweit wird die Steuer nach dem Steuerzahlerbund nur noch in 69 Kreisen erhoben, in Rheinland-Pfalz mit 15–20 % der Jahrespacht; seine Länderliste nennt die Thüringer Gemeindesatzungen nicht [bdst-2026-jagdsteuer-auslaufmodell]. Für den Verpächter bedeutet die Steuer ein etwas niedrigeres erzielbares Pachtgebot, weil der Pächter sie trägt (Einordnung). Kennzahlen `fc-m-jagdsteuer-thueringen-gemeinde`, `fc-m-jagdsteuer-rlp`.
+
+**Ergänzung 21.12.2026.** Ein kontrollierter Vergleich von Regiejagd, Pacht und Begehungsschein im Aufwand je Stück wurde nicht gefunden.
+
+Belegt sind nur Strecken je Fläche:
+- Regiejagd Bickenbach (Praxisangabe): 34 Stück Schalenwild je 100 ha, 4,5 Ansitze je Stück [osterheld-2024-jagdkonzept-fsc-vortrag, Folie 23].
+- Thüringer Landeswald: 6,0 Rehe je 100 ha, im Landesmittel 3,0 (siehe `jagdaufwand-und-erfolg.md`).
+
+Heutige Entgelte, Abschussentgelte, Schützengelder und Berufsjägertarife stehen in `jaeger-zahl-kosten-zeitbudget.md`.
 
 ## Streitpunkte
 

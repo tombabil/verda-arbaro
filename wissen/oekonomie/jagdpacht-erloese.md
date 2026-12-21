@@ -2,9 +2,9 @@
 titel: Jagdpacht und Jagderlaubnis als Einnahme – belegte Ankerwerte
 thema: oekonomie
 status: offen
-stand: 2026-12-19
+stand: 2026-12-21
 geltung: Mecklenburg-Vorpommern (Landeswald, Pachtpreis); Thüringen (Mindestgebot Gera, Pirschbezirksentgelt Landeswald 2013) (Landeswald, Jagdumsatz; Rechtsrahmen); Deutschland (Testbetriebsnetz)
-quellen: [gera-2025-jagdverpachtung, tlt-2017-drs-6-4860-jagd-suedthueringen, landtag-mv-2023-drs-8-1977-jagd-landeswald, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-geschaeftsberichte-2015-2024, thjg-2025, bjagdg-2026, bmleh-2026-tbn-forst-2024]
+quellen: [gera-2025-jagdverpachtung, tlt-2017-drs-6-4860-jagd-suedthueringen, landtag-mv-2023-drs-8-1977-jagd-landeswald, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-geschaeftsberichte-2015-2024, thjg-2025, bjagdg-2026, bmleh-2026-tbn-forst-2024, thueringenforst-2026-jagdmoeglichkeiten, hlt-2023-drs-20-10944-jagderlaubnisse-hessenforst]
 ---
 
 # Jagdpacht und Jagderlaubnis als Einnahme
@@ -33,6 +33,12 @@ Einen **amtlich belegten typischen Jagdpachtpreis für Thüringen habe ich nicht
 | Anteil „Jagd und Fischerei“ am Umsatz | 1.772 TEUR = 1,8 % | ThüringenForst 2019 | [thueringenforst-2020-geschaeftsbericht-2019, PDF-S. 27] |
 | Mindestgebot Jagdpacht, drei städtische Niederwildjagden (92–168 ha) | 10 €/ha·a zzgl. MwSt. | Thüringen, Stadt Gera, Pacht 2026–2035 | [gera-2025-jagdverpachtung] |
 | Mindestentgelt Jagderlaubnis Pirschbezirk | 6 €/ha·a netto | Thüringen, Landeswald, DO Jagd Stand 2013 | [tlt-2017-drs-6-4860-jagd-suedthueringen, Anlage 5b, S. 20 der Anlage] |
+
+**Ergänzung 21.12.2026 zu Entgelten.**
+- **ThüringenForst** veröffentlicht 2026 keine Preise. Öffentlich angeboten werden ein „Jungjägerpaket“ und Einsätze als „Waldläufer:innen“; Pirschbezirke nennt die Seite nicht [thueringenforst-2026-jagdmoeglichkeiten]. Der Wert von 6 €/ha·a bleibt daher ein Stand von 2013.
+- **Schützengeld auf Bewegungsjagden** im Landeswald nach der Dienstordnung 2013: mindestens 20 € [tlt-2017-drs-6-4860-jagd-suedthueringen, Anlage 5d, S. 25].
+- **Hessen-Forst** verlangt seit 2023 pauschal 230 € je Teilnehmer an einer Hochwild-Bewegungsjagd [hlt-2023-drs-20-10944-jagderlaubnisse-hessenforst, S. 1].
+- **Abschussentgelte** für Trophäenträger und weitere Einzelheiten stehen in `../wild-jagd/jaeger-zahl-kosten-zeitbudget.md`.
 
 ## Streitpunkte
 

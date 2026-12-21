@@ -28,3 +28,5 @@ Abgrenzung, welche Nachtsicht- und Wärmebildgeräte waffenrechtlich als verbote
 ## Grenzen
 
 Nur die genannten Stellen gelesen; Ausnahmen des BKA (§ 40 Abs. 4) und Übergangsrecht nicht vertieft. Jagdrecht siehe `bjagdg-2026` und `thjgavo-2026`.
+
+Ergänzung 21.12.2026: § 13 Abs. 9 (Fassung seit 2020) – für Schalldämpfer gelten die Jägerregeln des § 13 entsprechend; Verwendung nur mit jagdlich zugelassenen Langwaffen für Zentralfeuermunition, nur bei der Jagd und beim jagdlichen Übungsschießen.

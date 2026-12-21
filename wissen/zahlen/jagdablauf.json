@@ -1,0 +1,1061 @@
+[
+  {
+    "id": "ja-technik-schalldaempfer-e100-min-th",
+    "groesse": "Mindestenergie E100 der Büchsenpatrone, ab der Schalldämpfer bei der Jagd erlaubt sind",
+    "wert": 1000,
+    "einheit": "J",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "thjg-2025",
+    "fundstelle": "§ 29 Abs. 3 Nr. 4",
+    "status": "belegt",
+    "anmerkung": "Verbot gilt nicht für Patronen mit mehr als 1.000 J auf 100 m"
+  },
+  {
+    "id": "ja-technik-nachtschuss-entfernung-bayern",
+    "groesse": "Mittlere Schussentfernung mit Nachtzielgerät auf Schwarzwild",
+    "wert": 60,
+    "einheit": "m",
+    "bezugsjahr": 2013,
+    "geltung": "Bayern",
+    "quelle": "storbeck-2014-praktikabilitaet-nachtzieltechnik",
+    "fundstelle": "Abschn. 2–4",
+    "status": "schaetzung",
+    "anmerkung": "179 Sauen, Praxistest 2011–2013, Selbstauskunft"
+  },
+  {
+    "id": "ja-technik-nur-mit-technik-anteil",
+    "groesse": "Anteil Erlegungen, die nach Angabe der Jäger nur mit Nachtzieltechnik möglich waren",
+    "wert": 0.85,
+    "einheit": "Anteil",
+    "bezugsjahr": 2013,
+    "geltung": "Bayern",
+    "quelle": "storbeck-2014-praktikabilitaet-nachtzieltechnik",
+    "fundstelle": "S. 2, eigene Division 153/179",
+    "status": "schaetzung",
+    "anmerkung": "Selbstauskunft"
+  },
+  {
+    "id": "ja-blei-schrotverbot-eu-ab",
+    "groesse": "Beginn des EU-Verbots für Bleischrot (≥ 1 % Blei) bei der Jagd",
+    "wert": 2033,
+    "einheit": "Jahr",
+    "bezugsjahr": 2026,
+    "geltung": "EU",
+    "quelle": "eu-2026-2530-reach-blei-schrot",
+    "fundstelle": "Anhang; ab 7.12.2033",
+    "status": "belegt",
+    "anmerkung": "Büchsengeschosse ausgenommen (Erwägungsgrund 31)"
+  },
+  {
+    "id": "ja-blei-mehrpreis-buechse",
+    "groesse": "Mehrpreis bleifreier Büchsenpatronen",
+    "wert": 0.3,
+    "einheit": "Anteil",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland",
+    "quelle": "bundestag-2021-drs-19-26024-bjagdg",
+    "fundstelle": "S. 17",
+    "status": "schaetzung",
+    "anmerkung": "rund 4 € je Patrone, rund 1 € Mehrkosten je Schuss (Schätzung der Gesetzesbegründung)"
+  },
+  {
+    "id": "ja-blei-mehrkosten-je-schuss",
+    "groesse": "Mehrkosten bleifreie Büchsenmunition je Schuss",
+    "wert": 1,
+    "einheit": "EUR",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland",
+    "quelle": "bundestag-2021-drs-19-26024-bjagdg",
+    "fundstelle": "S. 17",
+    "status": "schaetzung"
+  },
+  {
+    "id": "ja-kitz-drohnen-th-2021",
+    "groesse": "Geförderte Kitzrettungsdrohnen Thüringen 2021",
+    "wert": 11,
+    "einheit": "Stück",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "bundestag-2023-drs-20-5873-drohnen-kitzrettung",
+    "fundstelle": "Tab. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "ja-kitz-drohnen-th-2022",
+    "groesse": "Geförderte Kitzrettungsdrohnen Thüringen 2022",
+    "wert": 6,
+    "einheit": "Stück",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "bundestag-2023-drs-20-5873-drohnen-kitzrettung",
+    "fundstelle": "Tab. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "ja-kitz-drohnen-th-2025",
+    "groesse": "Geförderte Kitzrettungsdrohnen Thüringen 2025",
+    "wert": 9,
+    "einheit": "Stück",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "ble-2025-pm-rehkitzrettung-drohnen",
+    "fundstelle": "Ländertabelle",
+    "status": "belegt"
+  },
+  {
+    "id": "ja-kitz-foerderung-max-je-drohne",
+    "groesse": "Höchstförderung je Kitzrettungsdrohne (bis 60 %)",
+    "wert": 4000,
+    "einheit": "EUR",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland",
+    "quelle": "bmel-2024-richtlinie-drohnen-rehkitzrettung",
+    "fundstelle": "Nr. 5.2",
+    "status": "belegt"
+  },
+  {
+    "id": "ja-kitz-foerderung-festbetrag-2026",
+    "groesse": "Festbetrag je Kitzrettungsdrohne 2026",
+    "wert": 3000,
+    "einheit": "EUR",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "bmleh-2026-pm-18-drohnen-rehkitzrettung",
+    "fundstelle": "Pressemitteilung 18/2026",
+    "status": "belegt"
+  },
+  {
+    "id": "ja-kitz-fundrate-drohne-guenstig",
+    "groesse": "Anteil gefundener Tiere, günstige Wärmebilddrohne",
+    "wert": 0.57,
+    "einheit": "Anteil",
+    "bezugsjahr": 2019,
+    "geltung": "Bayern",
+    "quelle": "lfl-2020-wildtierrettung-maehtod",
+    "fundstelle": "S. 9–10",
+    "status": "schaetzung",
+    "anmerkung": "eine Saison mit Mahdkontrolle"
+  },
+  {
+    "id": "ja-kitz-fundrate-drohne-profi",
+    "groesse": "Anteil gefundener Tiere, Profidrohne",
+    "wert": 0.3,
+    "einheit": "Anteil",
+    "bezugsjahr": 2019,
+    "geltung": "Bayern",
+    "quelle": "lfl-2020-wildtierrettung-maehtod",
+    "fundstelle": "S. 9–10",
+    "status": "schaetzung"
+  },
+  {
+    "id": "ja-kitz-fundrate-zu-fuss",
+    "groesse": "Anteil gefundener Tiere, Absuchen zu Fuß",
+    "wert": 0.67,
+    "einheit": "Anteil",
+    "bezugsjahr": 2019,
+    "geltung": "Bayern",
+    "quelle": "lfl-2020-wildtierrettung-maehtod",
+    "fundstelle": "S. 9–10",
+    "status": "schaetzung"
+  },
+  {
+    "id": "ja-kitz-zeit-je-ha",
+    "groesse": "Zeitbedarf Drohnensuche",
+    "spanne": [
+      5,
+      40
+    ],
+    "einheit": "min/ha",
+    "bezugsjahr": 2019,
+    "geltung": "Bayern",
+    "quelle": "lfl-2020-wildtierrettung-maehtod",
+    "fundstelle": "S. 9–10",
+    "status": "belegt"
+  },
+  {
+    "id": "ja-kitz-kosten-je-ha-gross",
+    "groesse": "Kosten Drohnensuche auf Flächen über 10 ha",
+    "spanne": [
+      12,
+      26
+    ],
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2019,
+    "geltung": "Bayern",
+    "quelle": "lfl-2020-wildtierrettung-maehtod",
+    "fundstelle": "S. 9–10",
+    "status": "belegt",
+    "anmerkung": "unter 1 ha über 100 €/ha"
+  },
+  {
+    "id": "ja-kitz-preis-waermebilddrohne-2025",
+    "groesse": "Preis einer Wärmebilddrohne zur Kitzrettung",
+    "wert": 6750,
+    "spanne": [
+      3600,
+      11500
+    ],
+    "einheit": "EUR",
+    "bezugsjahr": 2025,
+    "geltung": "Sachsen/Deutschland",
+    "quelle": "lfulg-2025-vortrag-drohnen-wildtierrettung",
+    "fundstelle": "Folien 9, 14",
+    "status": "schaetzung",
+    "anmerkung": "Praxisangabe; üblich 6.000–7.500 €"
+  },
+  {
+    "id": "ja-jaeger-jagdscheininhaber-th-2025",
+    "groesse": "Jagdscheininhaber Thüringen",
+    "wert": 13400,
+    "einheit": "Personen",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "djv-2026-zahlen-jagd-jaeger",
+    "fundstelle": "Infografik Einwohner je Jäger",
+    "status": "schaetzung",
+    "anmerkung": "Verbandsangabe, gerundet"
+  },
+  {
+    "id": "ja-jaeger-jagdscheininhaber-th-2017",
+    "groesse": "Jagdscheininhaber Thüringen",
+    "wert": 11628,
+    "einheit": "Personen",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen",
+    "quelle": "djv-2018-jagdscheininhaber-ljv-mitglieder",
+    "fundstelle": "Tabelle Länder",
+    "status": "schaetzung",
+    "anmerkung": "Verbandsangabe; 2016: 11.148"
+  },
+  {
+    "id": "ja-jaeger-jagdscheininhaber-de-2024",
+    "groesse": "Jagdscheininhaber Deutschland, Jagdjahr 2024/25",
+    "wert": 467682,
+    "einheit": "Personen",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland",
+    "quelle": "djv-2026-zahlen-jagd-jaeger",
+    "fundstelle": "Infografik Jagdscheininhaber",
+    "status": "schaetzung",
+    "anmerkung": "Verbandsangabe"
+  },
+  {
+    "id": "ja-jaeger-einwohner-je-jaeger-th",
+    "groesse": "Einwohner je Jäger Thüringen",
+    "wert": 157,
+    "einheit": "Personen",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "djv-2026-zahlen-jagd-jaeger",
+    "fundstelle": "Infografik Einwohner je Jäger",
+    "status": "schaetzung",
+    "anmerkung": "Deutschland 179"
+  },
+  {
+    "id": "ja-jaeger-pruefung-teilnehmer-th-2025",
+    "groesse": "Teilnehmer Jägerprüfung Thüringen",
+    "wert": 927,
+    "einheit": "Personen",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "djv-2026-zahlen-jagd-jaeger",
+    "fundstelle": "Infografik Jägerprüfung 2024/2025",
+    "status": "schaetzung",
+    "anmerkung": "726 bestanden; 2024: 917/752"
+  },
+  {
+    "id": "ja-jaeger-pruefung-bestehensquote-th",
+    "groesse": "Bestehensquote Jägerprüfung Thüringen",
+    "spanne": [
+      0.78,
+      0.82
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "djv-2026-zahlen-jagd-jaeger",
+    "fundstelle": "Infografik Jägerprüfung 2024/2025, eigene Division",
+    "status": "schaetzung"
+  },
+  {
+    "id": "ja-jaeger-durchschnittsalter",
+    "groesse": "Durchschnittsalter der Jäger",
+    "wert": 56.3,
+    "einheit": "Jahre",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland",
+    "quelle": "djv-2022-mitgliederbefragung-grafiken",
+    "fundstelle": "Grafik Alter",
+    "status": "schaetzung",
+    "anmerkung": "Verbandsbefragung, Methode nicht veröffentlicht"
+  },
+  {
+    "id": "ja-jaeger-frauenanteil",
+    "groesse": "Frauenanteil unter Jägern",
+    "wert": 0.11,
+    "einheit": "Anteil",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland",
+    "quelle": "djv-2022-mitgliederbefragung-grafiken",
+    "fundstelle": "Grafik Geschlecht",
+    "status": "schaetzung"
+  },
+  {
+    "id": "ja-jaeger-frauenanteil-jungjaeger",
+    "groesse": "Frauenanteil unter Jungjägern",
+    "wert": 0.28,
+    "einheit": "Anteil",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland",
+    "quelle": "djv-2021-jungjaegerbefragung-grafiken",
+    "fundstelle": "Grafik Geschlecht",
+    "status": "schaetzung"
+  },
+  {
+    "id": "ja-jaeger-ausbildungskosten",
+    "groesse": "Gesamtkosten der Jagdausbildung",
+    "wert": 2160,
+    "einheit": "EUR",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland",
+    "quelle": "djv-2021-jungjaegerbefragung-grafiken",
+    "fundstelle": "Grafik Kosten",
+    "status": "schaetzung",
+    "anmerkung": "Mittelwert; 10 % unter 1.500 €, 13 % ab 3.000 €"
+  },
+  {
+    "id": "ja-jaeger-jagdschein-1j-th",
+    "groesse": "Jahresjagdschein Thüringen für 1 Jahr, einschließlich Jagdabgabe",
+    "wert": 70,
+    "einheit": "EUR",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "thueringen-2021-leistung-auslaenderjagdschein",
+    "fundstelle": "Leistungsbeschreibung, Gebühren",
+    "status": "belegt",
+    "anmerkung": "ermäßigt 35 €; nach § 9 ThJGAVO 35 € Gebühr + 35 € Abgabe (eigene Rechnung)"
+  },
+  {
+    "id": "ja-jaeger-jagdschein-3j-th",
+    "groesse": "Jahresjagdschein Thüringen für 3 Jahre, einschließlich Jagdabgabe",
+    "wert": 135,
+    "einheit": "EUR",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "thueringen-2021-leistung-auslaenderjagdschein",
+    "fundstelle": "Leistungsbeschreibung, Gebühren",
+    "status": "belegt",
+    "anmerkung": "ermäßigt 67,50 €"
+  },
+  {
+    "id": "ja-jaeger-haftpflicht-personen-min",
+    "groesse": "Mindestdeckung Jagdhaftpflicht Personenschäden",
+    "wert": 500000,
+    "einheit": "EUR",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "bjagdg-2026",
+    "fundstelle": "§ 17 Abs. 1 Nr. 4",
+    "status": "belegt",
+    "anmerkung": "Sachschäden 50.000 €"
+  },
+  {
+    "id": "ja-jaeger-jagdstunden-monat",
+    "groesse": "Jagdstunden je Jäger und Monat",
+    "wert": 25.4,
+    "einheit": "h",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland",
+    "quelle": "djv-2022-mitgliederbefragung-grafiken",
+    "fundstelle": "Grafik Zeitaufwand",
+    "status": "schaetzung",
+    "anmerkung": "dazu 15,9 h Revierarbeit; Verbandsbefragung"
+  },
+  {
+    "id": "ja-jaeger-ausgaben-jahr",
+    "groesse": "Ausgaben je Jäger und Jahr",
+    "wert": 6300,
+    "einheit": "EUR",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland",
+    "quelle": "djv-2022-mitgliederbefragung-grafiken",
+    "fundstelle": "Grafik Ausgaben, eigene Summe",
+    "status": "schaetzung",
+    "anmerkung": "davon Pacht/Jagdmöglichkeit 1.808 €"
+  },
+  {
+    "id": "ja-jaeger-tvl-eg5-min",
+    "groesse": "Monatsentgelt TV-L EG 5 Stufe 1 (Revierjäger ohne eigenen Jagdbereich, Bayern)",
+    "wert": 3073.97,
+    "einheit": "EUR/Monat",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland (Länder ohne Hessen)",
+    "quelle": "dbb-2026-entgelttabelle-tv-l",
+    "fundstelle": "Tabelle ab 4/2026",
+    "status": "belegt",
+    "anmerkung": "Stufe 6: 3.720,25 €; Eingruppierung nach baymbl-2024-607-eingruppierung-berufsjaeger"
+  },
+  {
+    "id": "ja-jaeger-tvl-eg8-max",
+    "groesse": "Monatsentgelt TV-L EG 8 Stufe 6 (Revierjagdmeister, Bayern)",
+    "wert": 4158.27,
+    "einheit": "EUR/Monat",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland (Länder ohne Hessen)",
+    "quelle": "dbb-2026-entgelttabelle-tv-l",
+    "fundstelle": "Tabelle ab 4/2026",
+    "status": "belegt",
+    "anmerkung": "Stufe 1: 3.419,52 €"
+  },
+  {
+    "id": "ja-jaeger-berufsjaeger-eg-bayern",
+    "groesse": "Entgeltgruppen Berufsjäger im bayerischen Landesdienst",
+    "spanne": [
+      5,
+      9
+    ],
+    "einheit": "EG",
+    "bezugsjahr": 2024,
+    "geltung": "Bayern",
+    "quelle": "baymbl-2024-607-eingruppierung-berufsjaeger",
+    "fundstelle": "§ 2",
+    "status": "belegt",
+    "anmerkung": "EG 5, 6, 8, 9a"
+  },
+  {
+    "id": "ja-jaeger-azubi-revierjaeger-de",
+    "groesse": "Auszubildende Revierjäger Deutschland",
+    "wert": 51,
+    "einheit": "Personen",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland",
+    "quelle": "bibb-2026-dazubi-revierjaeger",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "davon 3 in Thüringen"
+  },
+  {
+    "id": "ja-jaeger-abschuss-rehbock-baysf",
+    "groesse": "Abschussentgelt Rehbock BaySF (Richtsatz netto)",
+    "spanne": [
+      100,
+      250
+    ],
+    "einheit": "EUR",
+    "bezugsjahr": 2023,
+    "geltung": "Bayern",
+    "quelle": "baysf-2023-jagdangebot",
+    "fundstelle": "Anlage 3 Nr. 2",
+    "status": "belegt",
+    "anmerkung": "über 250 g Gehörn 250 €"
+  },
+  {
+    "id": "ja-jaeger-abschuss-rothirsch-faktor-baysf",
+    "groesse": "Abschussentgelt Rothirsch über 1 kg Geweih: Faktor auf (Geweihgewicht in kg)²",
+    "wert": 80,
+    "einheit": "EUR/kg²",
+    "bezugsjahr": 2023,
+    "geltung": "Bayern",
+    "quelle": "baysf-2023-jagdangebot",
+    "fundstelle": "Anlage 3 Nr. 2",
+    "status": "belegt",
+    "anmerkung": "über 3 kg 90; Beispiel 2,48 kg = 492 €"
+  },
+  {
+    "id": "ja-jaeger-fuehrungsentgelt-baysf",
+    "groesse": "Jagdführungsentgelt bis 6 h",
+    "wert": 175,
+    "einheit": "EUR",
+    "bezugsjahr": 2023,
+    "geltung": "Bayern",
+    "quelle": "baysf-2023-jagdangebot",
+    "fundstelle": "Anlage 3 Nr. 1",
+    "status": "belegt",
+    "anmerkung": "über 6 h 350 €"
+  },
+  {
+    "id": "ja-aufwand-sichtung-dichte-elastizitaet",
+    "groesse": "Änderung Rehsichtungen je Aufwand bei −30 % Dichte",
+    "wert": -0.31,
+    "einheit": "Anteil",
+    "bezugsjahr": 1999,
+    "geltung": "Baden-Württemberg (Borgerhau)",
+    "quelle": "pegel-2000-rehwildprojekt-borgerhau",
+    "fundstelle": "S. 86–87, Tab. 37",
+    "status": "belegt",
+    "anmerkung": "Sichtungen je Beobachtungsfahrt 11,6 → 8,0; lineare Beziehung"
+  },
+  {
+    "id": "ja-aufwand-strecke-elastizitaet-schweden",
+    "groesse": "Produktionselastizität der Rehstrecke bezüglich Jagdaufwand",
+    "spanne": [
+      0.7,
+      0.9
+    ],
+    "einheit": "dimensionslos",
+    "bezugsjahr": 2021,
+    "geltung": "Schweden",
+    "quelle": "elofsson-2021-luchs-wolf-rehwildstrecke-schweden",
+    "fundstelle": "Tab. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "ja-aufwand-sauen-je-treiben-polen",
+    "groesse": "Sauen je Treiben (75–100 ha, 15–20 Schützen)",
+    "spanne": [
+      0.55,
+      1.87
+    ],
+    "einheit": "Stück",
+    "bezugsjahr": 2021,
+    "geltung": "Polen",
+    "quelle": "bobek-2021-drueckjagd-dichte-wildschwein-polen",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "bei 6,5–12,2 Sauen/km² Wald"
+  },
+  {
+    "id": "ja-aufwand-ansitze-je-stueck-regie-rlp",
+    "groesse": "Ansitze je erlegtem Stück Schalenwild, Regiejagd Bickenbach",
+    "wert": 4.5,
+    "einheit": "Ansitze",
+    "bezugsjahr": 2024,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "osterheld-2024-jagdkonzept-fsc-vortrag",
+    "fundstelle": "Folie 23",
+    "status": "schaetzung",
+    "anmerkung": "Praxisangabe, 34 Stück/100 ha"
+  },
+  {
+    "id": "ja-aufwand-luchsfamilie-rehstrecke",
+    "groesse": "Minderung der Rehstrecke je zusätzlicher Luchsfamilie",
+    "spanne": [
+      44,
+      55
+    ],
+    "einheit": "Stück je Bezirk und Jahr",
+    "bezugsjahr": 2021,
+    "geltung": "Schweden",
+    "quelle": "elofsson-2021-luchs-wolf-rehwildstrecke-schweden",
+    "fundstelle": "S. 702",
+    "status": "belegt"
+  },
+  {
+    "id": "ja-sicht-reh-monatsfaktor-jan",
+    "groesse": "Sichtbarkeit Reh im Monat (jan) relativ zum Jahresmittel",
+    "wert": 0.8,
+    "einheit": "Faktor",
+    "bezugsjahr": 1999,
+    "geltung": "Baden-Württemberg (Borgerhau)",
+    "quelle": "pegel-2000-rehwildprojekt-borgerhau",
+    "fundstelle": "Abb. 63–64, abgelesen ±0,5 Rehe je Fahrt",
+    "status": "schaetzung"
+  },
+  {
+    "id": "ja-sicht-reh-monatsfaktor-feb",
+    "groesse": "Sichtbarkeit Reh im Monat (feb) relativ zum Jahresmittel",
+    "wert": 0.7,
+    "einheit": "Faktor",
+    "bezugsjahr": 1999,
+    "geltung": "Baden-Württemberg (Borgerhau)",
+    "quelle": "pegel-2000-rehwildprojekt-borgerhau",
+    "fundstelle": "Abb. 63–64, abgelesen ±0,5 Rehe je Fahrt",
+    "status": "schaetzung"
+  },
+  {
+    "id": "ja-sicht-reh-monatsfaktor-mar",
+    "groesse": "Sichtbarkeit Reh im Monat (mar) relativ zum Jahresmittel",
+    "wert": 1.3,
+    "einheit": "Faktor",
+    "bezugsjahr": 1999,
+    "geltung": "Baden-Württemberg (Borgerhau)",
+    "quelle": "pegel-2000-rehwildprojekt-borgerhau",
+    "fundstelle": "Abb. 63–64, abgelesen ±0,5 Rehe je Fahrt",
+    "status": "schaetzung"
+  },
+  {
+    "id": "ja-sicht-reh-monatsfaktor-apr",
+    "groesse": "Sichtbarkeit Reh im Monat (apr) relativ zum Jahresmittel",
+    "wert": 2.2,
+    "einheit": "Faktor",
+    "bezugsjahr": 1999,
+    "geltung": "Baden-Württemberg (Borgerhau)",
+    "quelle": "pegel-2000-rehwildprojekt-borgerhau",
+    "fundstelle": "Abb. 63–64, abgelesen ±0,5 Rehe je Fahrt",
+    "status": "schaetzung"
+  },
+  {
+    "id": "ja-sicht-reh-monatsfaktor-mai",
+    "groesse": "Sichtbarkeit Reh im Monat (mai) relativ zum Jahresmittel",
+    "wert": 1.0,
+    "einheit": "Faktor",
+    "bezugsjahr": 1999,
+    "geltung": "Baden-Württemberg (Borgerhau)",
+    "quelle": "pegel-2000-rehwildprojekt-borgerhau",
+    "fundstelle": "Abb. 63–64, abgelesen ±0,5 Rehe je Fahrt",
+    "status": "schaetzung"
+  },
+  {
+    "id": "ja-sicht-reh-monatsfaktor-jun",
+    "groesse": "Sichtbarkeit Reh im Monat (jun) relativ zum Jahresmittel",
+    "wert": 0.5,
+    "einheit": "Faktor",
+    "bezugsjahr": 1999,
+    "geltung": "Baden-Württemberg (Borgerhau)",
+    "quelle": "pegel-2000-rehwildprojekt-borgerhau",
+    "fundstelle": "Abb. 63–64, abgelesen ±0,5 Rehe je Fahrt",
+    "status": "schaetzung"
+  },
+  {
+    "id": "ja-sicht-reh-monatsfaktor-jul",
+    "groesse": "Sichtbarkeit Reh im Monat (jul) relativ zum Jahresmittel",
+    "wert": 0.8,
+    "einheit": "Faktor",
+    "bezugsjahr": 1999,
+    "geltung": "Baden-Württemberg (Borgerhau)",
+    "quelle": "pegel-2000-rehwildprojekt-borgerhau",
+    "fundstelle": "Abb. 63–64, abgelesen ±0,5 Rehe je Fahrt",
+    "status": "schaetzung"
+  },
+  {
+    "id": "ja-sicht-reh-monatsfaktor-aug",
+    "groesse": "Sichtbarkeit Reh im Monat (aug) relativ zum Jahresmittel",
+    "wert": 1.05,
+    "einheit": "Faktor",
+    "bezugsjahr": 1999,
+    "geltung": "Baden-Württemberg (Borgerhau)",
+    "quelle": "pegel-2000-rehwildprojekt-borgerhau",
+    "fundstelle": "Abb. 63–64, abgelesen ±0,5 Rehe je Fahrt",
+    "status": "schaetzung"
+  },
+  {
+    "id": "ja-sicht-reh-monatsfaktor-sep",
+    "groesse": "Sichtbarkeit Reh im Monat (sep) relativ zum Jahresmittel",
+    "wert": 1.1,
+    "einheit": "Faktor",
+    "bezugsjahr": 1999,
+    "geltung": "Baden-Württemberg (Borgerhau)",
+    "quelle": "pegel-2000-rehwildprojekt-borgerhau",
+    "fundstelle": "Abb. 63–64, abgelesen ±0,5 Rehe je Fahrt",
+    "status": "schaetzung"
+  },
+  {
+    "id": "ja-sicht-reh-monatsfaktor-okt",
+    "groesse": "Sichtbarkeit Reh im Monat (okt) relativ zum Jahresmittel",
+    "wert": 0.8,
+    "einheit": "Faktor",
+    "bezugsjahr": 1999,
+    "geltung": "Baden-Württemberg (Borgerhau)",
+    "quelle": "pegel-2000-rehwildprojekt-borgerhau",
+    "fundstelle": "Abb. 63–64, abgelesen ±0,5 Rehe je Fahrt",
+    "status": "schaetzung"
+  },
+  {
+    "id": "ja-sicht-reh-monatsfaktor-nov",
+    "groesse": "Sichtbarkeit Reh im Monat (nov) relativ zum Jahresmittel",
+    "wert": 0.9,
+    "einheit": "Faktor",
+    "bezugsjahr": 1999,
+    "geltung": "Baden-Württemberg (Borgerhau)",
+    "quelle": "pegel-2000-rehwildprojekt-borgerhau",
+    "fundstelle": "Abb. 63–64, abgelesen ±0,5 Rehe je Fahrt",
+    "status": "schaetzung"
+  },
+  {
+    "id": "ja-sicht-reh-monatsfaktor-dez",
+    "groesse": "Sichtbarkeit Reh im Monat (dez) relativ zum Jahresmittel",
+    "wert": 0.7,
+    "einheit": "Faktor",
+    "bezugsjahr": 1999,
+    "geltung": "Baden-Württemberg (Borgerhau)",
+    "quelle": "pegel-2000-rehwildprojekt-borgerhau",
+    "fundstelle": "Abb. 63–64, abgelesen ±0,5 Rehe je Fahrt",
+    "status": "schaetzung"
+  },
+  {
+    "id": "ja-sicht-kitze-nach-jagdbeginn-jan",
+    "groesse": "Kitzsichtungen im Januar gegenüber September",
+    "wert": 0.45,
+    "einheit": "Faktor",
+    "bezugsjahr": 1999,
+    "geltung": "Baden-Württemberg (Borgerhau)",
+    "quelle": "pegel-2000-rehwildprojekt-borgerhau",
+    "fundstelle": "S. 87",
+    "status": "belegt",
+    "anmerkung": "Oktober 0,7; nur rund 20 % erlegt: Scheu"
+  },
+  {
+    "id": "ja-schuss-entfernung-reh-mittel",
+    "groesse": "Mittlere Schussentfernung Reh, alle Jagdarten",
+    "spanne": [
+      63.4,
+      71.5
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "martin-2017-bleifreie-munition-jagd",
+    "fundstelle": "Results, Fig. 6",
+    "status": "belegt",
+    "anmerkung": "Blei/bleifrei; n = 1.234"
+  },
+  {
+    "id": "ja-schuss-entfernung-sau-mittel",
+    "groesse": "Mittlere Schussentfernung Schwarzwild, alle Jagdarten",
+    "spanne": [
+      51.5,
+      57.3
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "martin-2017-bleifreie-munition-jagd",
+    "fundstelle": "Results",
+    "status": "belegt",
+    "anmerkung": "n = 825"
+  },
+  {
+    "id": "ja-schuss-entfernung-regie-dk",
+    "groesse": "Mittlere Schussentfernung Regieabschuss Dam-, Rot-, Sikawild",
+    "wert": 78,
+    "einheit": "m",
+    "bezugsjahr": 2021,
+    "geltung": "Dänemark",
+    "quelle": "kanstrup-balsby-2021-blyfri-riffelammunition",
+    "fundstelle": "Abschn. 3.2, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 32 m"
+  },
+  {
+    "id": "ja-schuss-fehlschuss-erstschuss-uk",
+    "groesse": "Fehlschussanteil erster Schüsse, Einzeljagd",
+    "wert": 0.045,
+    "einheit": "Anteil",
+    "bezugsjahr": 2014,
+    "geltung": "Großbritannien",
+    "quelle": "aebischer-2014-schussgenauigkeit-hirsche-uk",
+    "fundstelle": "Results",
+    "status": "belegt"
+  },
+  {
+    "id": "ja-schuss-verwundet-erstschuss-uk",
+    "groesse": "Anteil verwundeter Tiere nach dem ersten Schuss",
+    "wert": 0.067,
+    "einheit": "Anteil",
+    "bezugsjahr": 2014,
+    "geltung": "Großbritannien",
+    "quelle": "aebischer-2014-schussgenauigkeit-hirsche-uk",
+    "fundstelle": "Results",
+    "status": "belegt",
+    "anmerkung": "1,2 Prozentpunkte verloren"
+  },
+  {
+    "id": "ja-schuss-trefferkurve-koeffizient",
+    "groesse": "Koeffizient der Trefferkurve P = 57/(57+e^(k·d))",
+    "wert": 0.01,
+    "einheit": "1/m",
+    "bezugsjahr": 2014,
+    "geltung": "Großbritannien",
+    "quelle": "aebischer-2014-schussgenauigkeit-hirsche-uk",
+    "fundstelle": "Results, Distance to target",
+    "status": "belegt"
+  },
+  {
+    "id": "ja-schuss-schuesse-je-stueck-regie",
+    "groesse": "Schüsse je erlegtem Stück, Regieabschuss",
+    "wert": 1.05,
+    "einheit": "Schüsse",
+    "bezugsjahr": 2021,
+    "geltung": "Dänemark",
+    "quelle": "kanstrup-balsby-2021-blyfri-riffelammunition",
+    "fundstelle": "Abschn. 3.7",
+    "status": "belegt"
+  },
+  {
+    "id": "ja-schuss-weichschuss-stoeberjagd",
+    "groesse": "Anteil Weichschüsse auf Stöberjagd (Rot, Reh)",
+    "wert": 0.3,
+    "einheit": "Anteil",
+    "bezugsjahr": 2006,
+    "geltung": "Österreich",
+    "quelle": "deutz-pless-2006-oebf-stoeberjagd-wildbret",
+    "fundstelle": "S. 6–7",
+    "status": "belegt",
+    "anmerkung": "Einzeljagd 9 %; n = 37"
+  },
+  {
+    "id": "ja-flucht-lungenschuss-koeffizient",
+    "groesse": "Koeffizient erwartete Fluchtstrecke nach Lungenschuss (a·M^0,73)",
+    "wert": 1.14,
+    "einheit": "m/kg^0,73",
+    "bezugsjahr": 2018,
+    "geltung": "Nordeuropa",
+    "quelle": "stokke-2018-fluchtstrecke-koerpermasse",
+    "fundstelle": "Gl. 19",
+    "status": "belegt",
+    "anmerkung": "Höchstwert 4,92·M^0,73 (Gl. 20)"
+  },
+  {
+    "id": "ja-flucht-liegt-anteil-reh",
+    "groesse": "Anteil Rehe, die nach dem Schuss unter 10 m flüchten",
+    "spanne": [
+      0.63,
+      0.68
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "martin-2017-bleifreie-munition-jagd",
+    "fundstelle": "Results, Fig. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "ja-flucht-liegt-anteil-sau",
+    "groesse": "Anteil Sauen, die nach dem Schuss unter 10 m flüchten",
+    "spanne": [
+      0.58,
+      0.6
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "martin-2017-bleifreie-munition-jagd",
+    "fundstelle": "Results, Fig. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "ja-flucht-regie-dk-mittel",
+    "groesse": "Mittlere Fluchtstrecke Regieabschuss",
+    "wert": 22,
+    "einheit": "m",
+    "bezugsjahr": 2021,
+    "geltung": "Dänemark",
+    "quelle": "kanstrup-balsby-2021-blyfri-riffelammunition",
+    "fundstelle": "Tab. 4–5",
+    "status": "belegt"
+  },
+  {
+    "id": "ja-bergung-kuehlgrenze-grosswild",
+    "groesse": "Höchste Kerntemperatur Großwild nach dem Abkühlen",
+    "wert": 7,
+    "einheit": "°C",
+    "bezugsjahr": 2026,
+    "geltung": "EU",
+    "quelle": "eu-2004-vo-853-hygiene-tierische-lebensmittel",
+    "fundstelle": "Anhang III Abschn. IV Kap. II Nr. 5",
+    "status": "belegt",
+    "anmerkung": "Kleinwild 4 °C (Kap. III Nr. 4)"
+  },
+  {
+    "id": "ja-bergung-aufbrechen-faustregel",
+    "groesse": "Faustregel spätestes Aufbrechen nach Erlegung",
+    "wert": 2,
+    "einheit": "h",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "hfr-2026-handbuch-regiejagd",
+    "fundstelle": "S. 130",
+    "status": "schaetzung",
+    "anmerkung": "nach Drees et al. 2011; bei Bauchtreffern früher; keine Rechtsfrist"
+  },
+  {
+    "id": "ja-bergung-trichinen-freigabe-gotha",
+    "groesse": "Zeit bis zur Trichinenfreigabe (Untersuchung Mo und Do)",
+    "spanne": [
+      1,
+      4
+    ],
+    "einheit": "Tage",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen (Landkreis Gotha)",
+    "quelle": "lra-gotha-2023-trichinenuntersuchung",
+    "fundstelle": "Merkblatt, eigene Ableitung",
+    "status": "schaetzung"
+  },
+  {
+    "id": "ja-wildkammer-versorgungskosten",
+    "groesse": "Kosten der Wildversorgung bei Händlerverkauf",
+    "spanne": [
+      0.45,
+      0.8
+    ],
+    "einheit": "EUR/kg",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland",
+    "quelle": "borchers-2008-wildbret-wertschoepfung",
+    "fundstelle": "S. 1160",
+    "status": "belegt",
+    "anmerkung": "davon Trichinen 0,16 €/kg"
+  },
+  {
+    "id": "ja-wildkammer-mobile-kuehlzelle",
+    "groesse": "Preis mobile Wildkühlzelle",
+    "wert": 20000,
+    "einheit": "EUR",
+    "bezugsjahr": 2026,
+    "geltung": "Mecklenburg-Vorpommern",
+    "quelle": "nordkurier-2026-mobile-wildkuehlzellen",
+    "fundstelle": "Pressebericht",
+    "status": "schaetzung",
+    "anmerkung": "100.000 € für 5 Zellen; 15 Sauen je Zelle"
+  },
+  {
+    "id": "ja-bj-vorbereitung-jagdleitung",
+    "groesse": "Zeitaufwand Jagdleitung je Bewegungsjagd (Planwerte)",
+    "wert": 35,
+    "einheit": "h",
+    "bezugsjahr": 2026,
+    "geltung": "Baden-Württemberg",
+    "quelle": "hfr-2026-handbuch-regiejagd",
+    "fundstelle": "Tab. 4, S. 46",
+    "status": "schaetzung",
+    "anmerkung": "Ständekarte 5, Stände 10 (30 × 20 min), Einladungen 4, Jagdtag 8, Nachbereitung 8"
+  },
+  {
+    "id": "ja-bj-standkontrolle-je-stand",
+    "groesse": "Zeitaufwand Kontrolle und Vorbereitung je Drückjagdstand",
+    "wert": 20,
+    "einheit": "min",
+    "bezugsjahr": 2026,
+    "geltung": "Baden-Württemberg",
+    "quelle": "hfr-2026-handbuch-regiejagd",
+    "fundstelle": "Tab. 4, S. 46",
+    "status": "schaetzung"
+  },
+  {
+    "id": "ja-bj-kosten-je-jagd-offenburg",
+    "groesse": "Organisationskosten je Bewegungsjagd (60 Schützen)",
+    "wert": 1700,
+    "einheit": "EUR",
+    "bezugsjahr": 2023,
+    "geltung": "Baden-Württemberg",
+    "quelle": "wiedemer-2023-regiejagd-offenburg",
+    "fundstelle": "S. 10, eigene Division",
+    "status": "schaetzung",
+    "anmerkung": "rund 28 € je Schütze; Praxisbericht"
+  },
+  {
+    "id": "ja-bj-standgeld-offenburg",
+    "groesse": "Standgeld je Schütze, kommunale Regiejagd",
+    "wert": 30,
+    "einheit": "EUR",
+    "bezugsjahr": 2023,
+    "geltung": "Baden-Württemberg",
+    "quelle": "wiedemer-2023-regiejagd-offenburg",
+    "fundstelle": "S. 10",
+    "status": "schaetzung"
+  },
+  {
+    "id": "ja-bj-schuetzengeld-thueringenforst-2013",
+    "groesse": "Schützengeld Bewegungsjagd ThüringenForst (Mindestwert)",
+    "wert": 20,
+    "einheit": "EUR",
+    "bezugsjahr": 2013,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2017-drs-6-4860-jagd-suedthueringen",
+    "fundstelle": "Anlage DO Jagd, Anlage 5d, S. 25",
+    "status": "belegt",
+    "anmerkung": "Zuschlag mind. 50 € bei Freigabe männlichen Rot-, Dam-, Muffelwilds; Geltung heute offen"
+  },
+  {
+    "id": "ja-bj-teilnahme-hessenforst-hochwild",
+    "groesse": "Teilnahmepauschale Bewegungsjagd Hessen-Forst, Hochwild",
+    "wert": 230,
+    "einheit": "EUR",
+    "bezugsjahr": 2023,
+    "geltung": "Hessen",
+    "quelle": "hlt-2023-drs-20-10944-jagderlaubnisse-hessenforst",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "Niederwild 180 €"
+  },
+  {
+    "id": "ja-bj-drueckjagdbock-preis",
+    "groesse": "Preis eines Drückjagdbocks",
+    "spanne": [
+      100,
+      120
+    ],
+    "einheit": "EUR",
+    "bezugsjahr": 2023,
+    "geltung": "Baden-Württemberg/Bayern",
+    "quelle": "wiedemer-2023-regiejagd-offenburg",
+    "fundstelle": "S. 10",
+    "status": "schaetzung",
+    "anmerkung": "ohne Aufstellen; Pottenstein ≈ 100 €"
+  },
+  {
+    "id": "ja-bj-streckenanteil-erste-haelfte",
+    "groesse": "Anteil der Strecke in der ersten Hälfte einer 3-h-Stöberjagd",
+    "wert": 0.74,
+    "einheit": "Anteil",
+    "bezugsjahr": 2006,
+    "geltung": "Österreich",
+    "quelle": "deutz-pless-2006-oebf-stoeberjagd-wildbret",
+    "fundstelle": "S. 6",
+    "status": "belegt"
+  },
+  {
+    "id": "ja-bj-strecke-je-schuetze",
+    "groesse": "Strecke je Schütze auf Bewegungsjagden",
+    "wert": 0.25,
+    "spanne": [
+      0.1,
+      0.5
+    ],
+    "einheit": "Stück",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland/Italien",
+    "quelle": "bwlt-2025-drs-17-8691-drueckjagden-boeblingen",
+    "fundstelle": "S. 2 (0,47), eigene Rechnung; dazu linderoth-2008 und varuzza-2023",
+    "status": "schaetzung"
+  },
+  {
+    "id": "ja-bj-behoerdenaufwand",
+    "groesse": "Arbeitsstunden Landratsamt je revierübergreifender Drückjagd",
+    "wert": 11,
+    "einheit": "h",
+    "bezugsjahr": 2025,
+    "geltung": "Baden-Württemberg",
+    "quelle": "bwlt-2025-drs-17-8691-drueckjagden-boeblingen",
+    "fundstelle": "S. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "ja-bj-ueberjagen-anzeigefrist",
+    "groesse": "Anzeigefrist an Nachbarn für überjagende Hunde",
+    "wert": 7,
+    "einheit": "Tage",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "thjg-2025",
+    "fundstelle": "§ 39 Abs. 3",
+    "status": "belegt",
+    "anmerkung": "Eingang beim Nachbarn maßgeblich; bis zweimal je Jagdjahr"
+  },
+  {
+    "id": "ja-unfall-jagd-de-2025",
+    "groesse": "Meldepflichtige Jagdunfälle Deutschland (SVLFG)",
+    "wert": 460,
+    "einheit": "Unfälle",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland",
+    "quelle": "svlfg-2026-pm-unfallzahlen-2025",
+    "fundstelle": "S. 2",
+    "status": "belegt",
+    "anmerkung": "0 tödlich; 2024: 449, 4 tödlich"
+  },
+  {
+    "id": "ja-unfall-grosswildanteil-frankreich",
+    "groesse": "Anteil der Jagdwaffenunfälle bei der Jagd auf Großwild",
+    "wert": 0.66,
+    "einheit": "Anteil",
+    "bezugsjahr": 2025,
+    "geltung": "Frankreich",
+    "quelle": "ofb-2026-bilan-accidents-chasse-2025-26",
+    "fundstelle": "Folie 8",
+    "status": "belegt",
+    "anmerkung": "20-Jahres-Mittel 56 %; 92 Unfälle 2025/26"
+  }
+]
