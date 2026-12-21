@@ -1905,6 +1905,18 @@
     "anmerkung": "inkl. 19 % Versicherungsteuer; nur mit Brand- oder Haftpflichtbaustein; Leistung 4.000 €/ha Schadfläche bei Bestockungsgrad < 0,4; Selbstbehalt 10 % (bis 50 ha min. 1.000, max. 7.500 €)."
   },
   {
+    "id": "rn-kosten-waldbrandversicherung-beihilfe-ni",
+    "groesse": "Landesbeihilfe zur Waldbrandversicherung im Privatwald (Anteil an einem angemessenen Versicherungsschutz)",
+    "wert": 50,
+    "einheit": "%",
+    "bezugsjahr": 2019,
+    "geltung": "Niedersachsen, Privatwald (§ 22 Satz 1 NWaldLG)",
+    "quelle": "wbw-2019-risikovorsorge",
+    "fundstelle": "Kap. 3, PDF-S. 5",
+    "status": "belegt",
+    "anmerkung": "vom Wissenschaftlichen Beirat als Beispiel genannt; Gesetzestext hier nicht nachgelesen. Thüringen kennt stattdessen die 75-%-Beihilfe zum Brandschaden (§ 29 ThürWaldG). Mögliches Politik-Ereignis im Spiel."
+  },
+  {
     "id": "rn-kosten-vsdw-sturm-entschaedigung-2027",
     "groesse": "Pauschale Versicherungssumme Sturm je ha Sturmschadenfläche (bei Vollbestockung)",
     "wert": 4000,

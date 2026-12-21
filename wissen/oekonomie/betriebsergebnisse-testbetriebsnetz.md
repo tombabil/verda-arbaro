@@ -2,9 +2,9 @@
 titel: Was ein Forstbetrieb verdient – Reinerträge im Testbetriebsnetz Forst
 thema: oekonomie
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Deutschland, Betriebe ab 200 ha Wald; Forstwirtschaftsjahre 2019–2024
-quellen: [bmleh-2026-tbn-forst-2024, bmleh-2026-holzmarktbericht-2025, bmleh-2026-tbn-forst-2024-tabellen, bmel-2023-tbn-ausfuehrungsanweisung]
+quellen: [bmleh-2026-tbn-forst-2024, bmleh-2026-holzmarktbericht-2025, bmleh-2026-tbn-forst-2024-tabellen, bmel-2023-tbn-ausfuehrungsanweisung, mueller-2024-testbetriebsnetz-forst]
 ---
 
 # Reinerträge im Testbetriebsnetz Forst
@@ -19,6 +19,7 @@ Das Testbetriebsnetz (TBN) Forst des Bundeslandwirtschaftsministeriums wertet je
 - **Holzbodenfläche:** mit Bäumen bestockte oder zur Bestockung bestimmte Waldfläche (ohne Wege, Wiesen usw.).
 - **Hiebsatz:** in der Forstplanung festgelegte jährliche Erntemenge.
 - Stichprobe 2024: 64 Körperschafts- und 82 Privatwaldbetriebe; das Soll wurde nur zu etwa 35 % erreicht [bmleh-2026-tbn-forst-2024, S. 4].
+- **Wie das Netz arbeitet (ergänzt 21.12.2026):** Die Teilnahme ist freiwillig; die Länder erheben und prüfen, der Bund wertet aus. Der Erhebungsbogen umfasst 608 Kennzahlen, 428 davon liefert der Betrieb selbst; gebucht wird nach dem Produktplan Forst mit fünf Produktbereichen, verglichen werden meist die Bereiche Holz, Schutz/Sanierung und Erholung/Umweltbildung [mueller-2024-testbetriebsnetz-forst, S. 3–4]. Die Ergebnisse werden frei auf die Zahl der Betriebe nach der Agrar- bzw. (ab 2022) Forststrukturerhebung hochgerechnet, geschichtet nach Eigentumsart, elf Ländern (Thüringen eingeschlossen; ohne Stadtstaaten und Saarland) und drei Größenklassen (200–500, 501–1.000, über 1.000 ha). Je weniger Betriebe in einer Schicht, desto unsicherer der hochgerechnete Mittelwert [ebd., S. 11–12].
 
 ## Zahlen
 
@@ -60,7 +61,7 @@ Holzpreisindex 115 (+9 %), Stammholz +10,5 %, davon Fichte +10,8 %, Buche +2,9 %
 ## Streitpunkte
 
 - **Fichtengewinne als Substanzverzehr:** Hohe Reinerträge der Fichtenbetriebe gehen mit einem Einschlag von 15,1 m³/ha einher, rund doppelt so viel wie der Durchschnitt [bmleh-2026-tbn-forst-2024, Übersicht 9]. Ein Teil davon ist Schadholz, also vorgezogene Ernte; ein Reinertrag ohne Vermögensänderung des Waldes überzeichnet dann die Rentabilität. Die Quelle beziffert die Vorratsänderung nicht.
-- **Repräsentativität:** Die Stichprobe ist klein und unvollständig; Betriebe unter 200 ha fehlen ganz [bmleh-2026-tbn-forst-2024, S. 4].
+- **Repräsentativität:** Die Stichprobe ist klein und unvollständig; Betriebe unter 200 ha fehlen ganz [bmleh-2026-tbn-forst-2024, S. 4]. Die Zahl der Teilnehmer hat sich von 353 (2012) auf 171 (2022) mehr als halbiert, vor allem im Körperschaftswald ab 2019. Als Gründe nennen die Autoren eines Thünen-Arbeitspapiers 20–40 Stunden Aufwand je Betrieb und Jahr (nicht repräsentativ erhoben) bei wenig eigenem Nutzen, späte Veröffentlichung, Misstrauen gegenüber Datenweitergabe an den Staat und fehlende Passung für Betriebe mit vorrangig ökologischen oder Erholungszielen. Befragte Nutzer kritisieren außerdem, dass nur Mittelwerte veröffentlicht werden, und wünschen Median oder Spannweiten [mueller-2024-testbetriebsnetz-forst, S. 1–2, 29–30]. Die hier genannten Mittelwerte können also von wenigen Betrieben je Schicht getragen sein.
 - **Rolle der Förderung:** Im Körperschaftswald war RE I 2019–2021 und 2024 negativ, RE II ab 2020 positiv; 2022 und 2023 waren beide positiv (RE I 108 und 17 €/ha) [bmleh-2026-tbn-forst-2024, Übersicht 1]. In den Jahren mit negativem RE I machten Zuschüsse (und die unterschiedliche Behandlung der Betreuung) den Unterschied zwischen Verlust und Gewinn aus.
 
 ## Bedeutung für Waldbesitzer
@@ -71,9 +72,10 @@ Ein Reinertrag von 100–200 € je Hektar und Jahr ist in normalen Jahren für 
 
 - Reinerträge nach Baumart und Jahr (ids `tbn-*` in `wissen/zahlen/oekonomie.json`) eignen sich zur Kalibrierung: Die Simulation sollte für einen gemischten Privatwald in normalen Jahren etwa 50–130 €/ha ohne Förderung ergeben.
 - Förderung als eigener Posten (Differenz RE II − RE I: Privatwald 2024 47 €/ha, Körperschaftswald 98 €/ha; eigene Rechnung; die Differenz enthält neben Zuschüssen auch die unterschiedliche Behandlung der Betreuung, überschätzt die Förderung also eher).
+- Die TBN-Mittelwerte sind Kalibrierziele mit Unschärfe: Teilnahme 2022 nur 171 Betriebe, nur Mittelwerte veröffentlicht (`tbn-teilnehmer-2012`, `tbn-teilnehmer-2022`) [mueller-2024-testbetriebsnetz-forst, S. 1, 30]. Spielidee: Teilnahme an einem Betriebsvergleich als freiwillige Handlung mit 20–40 Stunden Aufwand im Jahr (`tbn-aufwand-teilnahme-stunden`, Schätzung) und Vergleichszahlen als Gegenwert.
 
 ## Offene Fragen
 
 - Reinerträge im Kleinprivatwald (unter 200 ha) – in Thüringen der größte Teil des Privatwaldes – sind nicht belegt.
-- Eine Auswertung nur für Thüringer Betriebe gibt es im TBN nicht.
+- Eine Auswertung nur für Thüringer Betriebe gibt es im TBN nicht. Regionale forstliche Testbetriebsnetze bestehen in Baden-Württemberg, Bayern, Brandenburg, Hessen, Nordrhein-Westfalen und Schleswig-Holstein, nicht in Thüringen [mueller-2024-testbetriebsnetz-forst, S. 15, Fußnote 7].
 - Die Zuordnung einzelner Werte aus Schaubild 1 (2015–2018) wurde nicht übernommen, weil sie aus der Grafik nicht sicher abzulesen war.

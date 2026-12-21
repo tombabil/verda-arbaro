@@ -4,7 +4,7 @@ thema: waldbau
 status: belegt
 stand: 2026-12-21
 geltung: Deutschland (Flächen, Ökologie), Bayern/Österreich (Betriebsvergleich 2006), Niedersachsen (Liebenburg), Thüringen (Recht, Förderung, Projekte)
-quellen: [kamp-2022-niederwald-deutschland, moelder-schmidt-2023-nieder-mittelwaelder-hessen, moelder-2024-folien-liebenburg, lutze-2024-folien-mittelwald-betriebsvergleich, borchert-2009-organisation-mittelwaldbewirtschaftung, vogt-2024-folien-maliwa-lichtwaldarten, dbu-naturerbe-2024-pm-113-hainleite, thuerwaldg-2026-amtlich, bmel-2023-rl-kwm, bmuv-2024-rl-kwm-plus, foerderdatenbank-2026-waldumweltmassnahmen-thueringen]
+quellen: [kamp-2022-niederwald-deutschland, moelder-schmidt-2023-nieder-mittelwaelder-hessen, moelder-2024-folien-liebenburg, lutze-2024-folien-mittelwald-betriebsvergleich, borchert-2009-organisation-mittelwaldbewirtschaftung, vogt-2024-folien-maliwa-lichtwaldarten, dbu-naturerbe-2024-pm-113-hainleite, thuerwaldg-2026-amtlich, bmel-2023-rl-kwm, bmuv-2024-rl-kwm-plus, foerderdatenbank-2026-waldumweltmassnahmen-thueringen, tmil-2024-richtlinie-waldumweltmassnahmen]
 ---
 
 # Niederwald und Mittelwald
@@ -64,7 +64,7 @@ Kamp führt den Artenreichtum auf das Mosaik verschieden alter Schläge auf enge
 | Mittelwald Koller (147 ha, Österreich) | rund +156 €/ha·a; nach Förderung +172 | 2006 | ebd. |
 | Nutzung je ha Betriebsfläche | 2,5 / 4,6 / 6,1 fm/ha·a (Iphofen / Weigenheim / Koller) | 2006 | ebd., Folien 15–16 |
 | Stammholzanteil an Menge → Erlös | 43 % → 75 % / 10 % → 54 % / 43 % → 88 % | 2006 | ebd., Folie 17 |
-| Förderung Thüringen, Nieder-/Mittelwald | bis 130 €/ha·a, 5 Jahre Bindung, keine Natura-2000-Bindung | RL 24.01.2024 | [foerderdatenbank-2026-waldumweltmassnahmen-thueringen, Nr. 2.2, 6.3] |
+| Förderung Thüringen, Nieder-/Mittelwald | 130 €/ha·a (fester Jahresbetrag), 5 Jahre Bindung, keine Natura-2000-Bindung | RL 24.01.2024 | [tmil-2024-richtlinie-waldumweltmassnahmen, Nr. 2.2, 6.3, Anlage 3, S. 13] |
 | MaLiWa (Thüringen): Volumen | rund 2,44 Mio. €, Juli 2023 – Feb. 2029; Maßnahmen zu 100 % gefördert | 2024 | [vogt-2024-folien-maliwa-lichtwaldarten, Folie 7] |
 | MaLiWa: Mindestfläche Hirschkäfer / Frauenschuh | ab 20 ha / ab ¼ ha, Bestockungsgrad 0,5–0,6 | 2024 | ebd., Folie 23 |
 | Niederwald, heutiges Bundesgebiet | 678.500 ha (518.200–905.000 ha) | 1927, Hochrechnung aus Kreiskarte | [kamp-2022-niederwald-deutschland, S. 4] |
@@ -97,7 +97,7 @@ Kamp führt den Artenreichtum auf das Mosaik verschieden alter Schläge auf enge
 ## Bedeutung für Waldbesitzer
 
 - Nieder- und Mittelwald sind vor allem Naturschutz- und Kulturerbe-Optionen und kaum Ertragsoptionen. Wirtschaftlich hängt der Mittelwald vor allem am wertvollen Eichen-Oberholz; Brennholzabnehmer (in Iphofen und Weigenheim die Rechtler) und Förderung verbessern das Ergebnis [lutze-2024-folien-mittelwald-betriebsvergleich, Folien 4, 15–17, 27]. Ob die Mittelwaldstruktur erhalten bleibt, hängt nach dem Betriebsvergleich an den Verfügungsrechten: Nur wenn ein Beteiligter selbst das Unterholz braucht (in Weigenheim die Rechtler), bleibt es erhalten; Iphofen hat schon weitgehend Hochwaldstruktur [borchert-2009-organisation-mittelwaldbewirtschaftung, S. 304–306]. Die Betriebsgröße Iphofens steht dort mit 360 ha, in den Folien mit 300 ha; der Grund (Bezugsfläche) ist nicht angegeben.
-- Die Thüringer Waldumweltförderung (bis 130 €/ha·a) setzt ein von unterer Naturschutzbehörde und Forstministerium bestätigtes Fachkonzept voraus (Schlagfolge, Hiebsflächen, Umtrieb, Baumarten); eine Lage in der Natura-2000-Kulisse verlangt die Richtlinie für diese Maßnahme nicht [foerderdatenbank-2026-waldumweltmassnahmen-thueringen, Nr. 4.2.2]. Bund und Länder sowie Unternehmen mit mindestens 25 % staatlichem Kapital sind ausgeschlossen [ebd., Nr. 3]. Projekte wie MaLiWa übernehmen Maßnahmenkosten vollständig [vogt-2024-folien-maliwa-lichtwaldarten, Folie 7].
+- Die Thüringer Waldumweltförderung (130 €/ha·a) setzt ein von unterer Naturschutzbehörde und Forstministerium bestätigtes Fachkonzept voraus (Schlagfolge, Hiebsflächen, Umtrieb, Baumarten); eine Lage in der Natura-2000-Kulisse verlangt die Richtlinie für diese Maßnahme nicht [foerderdatenbank-2026-waldumweltmassnahmen-thueringen, Nr. 4.2.2]. Bund und Länder sowie Unternehmen mit mindestens 25 % staatlichem Kapital sind ausgeschlossen [ebd., Nr. 3]. Projekte wie MaLiWa übernehmen Maßnahmenkosten vollständig [vogt-2024-folien-maliwa-lichtwaldarten, Folie 7].
 - Vor dem ersten Hieb mit der unteren Forstbehörde klären, ob eine Kahlschlaggenehmigung nötig ist oder ein Betriebsplan reicht. Wer an KWM oder KWM PLUS teilnimmt, muss die 0,3-ha-Grenze beachten.
 - Durchgewachsene ehemalige Niederwälder (Stockausschlag-Eichen und -Hainbuchen) lassen sich wegen der Samenbank im Boden und der Stockausschlagfähigkeit oft reaktivieren. Im Mittelwald Liebenburg gelang die Reaktivierung nach 30 bis 40 Jahren Pause [moelder-schmidt-2023-nieder-mittelwaelder-hessen, S. 40]; für durchgewachsene Niederwälder liegt hier kein entsprechendes Beispiel vor. Wie lange die Stöcke ausschlagfähig bleiben, ist hier nicht belegt.
 

@@ -381,39 +381,39 @@
  },
  {
   "id": "bvei-wum-th-baumarten",
-  "groesse": "Thüringen Waldumweltmaßnahme 2.1 a (Ausschluss nicht lebensraumtypischer Baumarten), Höchstsatz",
+  "groesse": "Thüringen Waldumweltmaßnahme 2.1 a (Ausschluss nicht lebensraumtypischer Baumarten), fester Jahresbetrag",
   "wert": 50,
   "einheit": "€/ha·a",
   "bezugsjahr": 2024,
   "geltung": "Thüringen, FFH-Waldlebensraumtypen laut Fachbeitrag Wald (Nr. 2.1, 4.2.1)",
-  "quelle": "foerderdatenbank-2026-waldumweltmassnahmen-thueringen",
-  "fundstelle": "Förderdatenbank, Richtlinie vom 24.01.2024, Kurztext und Nr. 2.1, 4.2.1",
+  "quelle": "tmil-2024-richtlinie-waldumweltmassnahmen",
+  "fundstelle": "Anlage 3, S. 13; Nr. 2.1, 4.2.1, 5.2",
   "status": "belegt",
-  "anmerkung": "bis zu; 5 Jahre Bindung; gilt bis 31.12.2027"
+  "anmerkung": "fester Jahresbetrag (Festbetragsfinanzierung), nicht „bis zu“ wie in der Kurzfassung der Förderdatenbank; 5 Jahre Bindung; gilt bis 31.12.2027"
  },
  {
   "id": "bvei-wum-th-hiebsruhe",
-  "groesse": "Thüringen Waldumweltmaßnahme 2.1 b (Hiebsruhe/Nutzungsverzicht Altbestände), Höchstsatz",
+  "groesse": "Thüringen Waldumweltmaßnahme 2.1 b (Hiebsruhe/Nutzungsverzicht Altbestände), fester Jahresbetrag",
   "wert": 200,
   "einheit": "€/ha·a",
   "bezugsjahr": 2024,
   "geltung": "Thüringen, FFH-Waldlebensraumtypen laut Fachbeitrag Wald (Nr. 2.1, 4.2.1)",
-  "quelle": "foerderdatenbank-2026-waldumweltmassnahmen-thueringen",
-  "fundstelle": "Förderdatenbank, Richtlinie vom 24.01.2024, Kurztext und Nr. 2.1, 4.2.1",
+  "quelle": "tmil-2024-richtlinie-waldumweltmassnahmen",
+  "fundstelle": "Anlage 3, S. 13; Nr. 2.1, 4.2.1.2, 5.2",
   "status": "belegt",
-  "anmerkung": "bis zu; nur Flächen der Planungsliste Fachbeitrag Wald; 5 Jahre"
+  "anmerkung": "fester Jahresbetrag (Festbetragsfinanzierung), nicht „bis zu“; nur Flächen der Planungsliste Fachbeitrag Wald; 5 Jahre"
  },
  {
   "id": "bvei-wum-th-niedermittelwald",
-  "groesse": "Thüringen Waldumweltmaßnahme 2.2 (Nieder- und Mittelwald), Höchstsatz",
+  "groesse": "Thüringen Waldumweltmaßnahme 2.2 (Nieder- und Mittelwald), fester Jahresbetrag",
   "wert": 130,
   "einheit": "€/ha·a",
   "bezugsjahr": 2024,
   "geltung": "Thüringen (Nr. 2.2 der Richtlinie; anders als Nr. 2.1 nicht an die Natura-2000-Kulisse gebunden)",
-  "quelle": "foerderdatenbank-2026-waldumweltmassnahmen-thueringen",
-  "fundstelle": "Förderdatenbank, Richtlinie vom 24.01.2024, Kurztext und Nr. 2.2, 4.2.2, 6.3",
+  "quelle": "tmil-2024-richtlinie-waldumweltmassnahmen",
+  "fundstelle": "Anlage 3, S. 13; Nr. 2.2, 4.2.2, 5.2, 6.3",
   "status": "belegt",
-  "anmerkung": "bis zu; Fachkonzept, bestätigt von unterer Naturschutzbehörde und Forstministerium; 5 Jahre; Richtlinie bis 31.12.2027"
+  "anmerkung": "fester Jahresbetrag (Festbetragsfinanzierung), nicht „bis zu“; Fachkonzept, bestätigt von unterer Naturschutzbehörde und Forstministerium; 5 Jahre; Richtlinie bis 31.12.2027"
  },
  {
   "id": "bvei-wum-th-bindung",
@@ -422,8 +422,8 @@
   "einheit": "Jahre",
   "bezugsjahr": 2024,
   "geltung": "Thüringen",
-  "quelle": "foerderdatenbank-2026-waldumweltmassnahmen-thueringen",
-  "fundstelle": "Förderdatenbank, Richtlinie vom 24.01.2024, Nr. 6.3",
+  "quelle": "tmil-2024-richtlinie-waldumweltmassnahmen",
+  "fundstelle": "Nr. 6.3, S. 6",
   "status": "belegt",
   "anmerkung": ""
  },

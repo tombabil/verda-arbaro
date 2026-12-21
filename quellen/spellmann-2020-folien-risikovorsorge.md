@@ -17,7 +17,7 @@ Das Jahr ist aus den PDF-Metadaten erschlossen (erstellt im März 2020).
 
 ## Wofür die Quelle taugt
 
-Gibt die Empfehlungen des Wissenschaftlichen Beirats für Waldpolitik (WBW 2019) zur finanziellen Risikovorsorge wieder. Das WBW-Gutachten selbst war unter dem bekannten Link nicht abrufbar.
+Gibt die Empfehlungen des Wissenschaftlichen Beirats für Waldpolitik (WBW 2019) zur finanziellen Risikovorsorge wieder. Original: Steckbrief wbw-2019-risikovorsorge.
 
 ## Kernaussagen (eigene Worte)
 
@@ -26,4 +26,4 @@ Gibt die Empfehlungen des Wissenschaftlichen Beirats für Waldpolitik (WBW 2019)
 
 ## Grenzen
 
-Die Folien enthalten nur Stichworte und keine Zahlen zu Versicherungsprämien oder zur Versicherungsdichte. Die WBW-Empfehlung ist aus zweiter Hand.
+Die Folien enthalten nur Stichworte und keine Zahlen zu Versicherungsprämien oder zur Versicherungsdichte. Die WBW-Empfehlung ist hier aus zweiter Hand; die Stellungnahme selbst (eine Stellungnahme, kein Gutachten) ist inzwischen im Steckbrief wbw-2019-risikovorsorge ausgewertet. Die Folie gibt sie inhaltlich zutreffend, aber verkürzt wieder.

@@ -2,9 +2,9 @@
 titel: Pflanzung und Saat – Verfahren, Leistung, Kosten, Anwuchserfolg
 thema: verfahren
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Deutschland (Leistungswerte Bayern 2012–2015; Saatversuch Bayern 1997–2003; Fördersätze Thüringen 2025; Pflanzverbände Thüringen: Staatswald nach DO Waldbau, geförderte Vorhaben nach Förderrichtlinie 2021 bzw. 2025)
-quellen: [baysf-2012-pflanzwerkzeuge, feist-2015-zeitstudien-pflanzung-pflege, ammer-elkateb-2008-buchensaat, tmuenf-2025-frl-forst, lwf-2020-rechengrundlagen-baumarten, pefc-2020-d-1002-1-standards, thueringenforst-2026-herkunftsempfehlungen, thueringenforst-2015-dienstordnung-waldbau, tmil-2021-frl-forst, lwf-2020-merkblatt-18-starke-wurzeln, noerr-baumer-2002-pflanzung-bestandesstabilitaet]
+quellen: [baysf-2012-pflanzwerkzeuge, feist-2015-zeitstudien-pflanzung-pflege, ammer-elkateb-2008-buchensaat, tmuenf-2025-frl-forst, lwf-2020-rechengrundlagen-baumarten, pefc-2020-d-1002-1-standards, thueringenforst-2026-herkunftsempfehlungen, thueringenforst-2015-dienstordnung-waldbau, tmil-2021-frl-forst, lwf-2020-merkblatt-18-starke-wurzeln, noerr-baumer-2002-pflanzung-bestandesstabilitaet, tmil-2024-landesprogramm-extremwetter]
 ---
 
 # Pflanzung und Saat
@@ -66,7 +66,7 @@ Pflanzenzahl je ha (Verband in m, Reihenabstand × Abstand in der Reihe). DO-Anl
 | Umfütterung von Trupppflanzungen | 600–1.200 | wie DO | 700–1.700 |
 | Vorwald (Lärche, Erle, Birke, Eberesche, Aspe, Kirsche) | 400 (5,0 × 5,0) | wie DO | 400–1.100 (5,0 × 5,0 bis 3,0 × 3,0) |
 
-Abweichungen (eigene Auswertung): Die Förderrichtlinie 2021 übernimmt die DO-Werte fast vollständig. Abweichend sind nur der Douglasien-Voranbau (engster Verband 2,7 statt 2,0 m in der Reihe), die Eichen-Trupppflanzung (nur 2.100) sowie die zusätzlichen Zeilen für Hainbuche und Weymouths-/Schwarzkiefer. Die Richtlinie 2025 ersetzt Einzelwerte durch Spannen. Bei Linde (3.500–4.500 statt 6.700), im Eichen-Voranbau (4.000–6.000 statt 6.000) und bei Eichen-Trupps (1.260–2.100 statt 2.100–3.500) liegt sie unter der DO, bei Fichte, Roteiche, Erle und Vorwald reicht sie darüber hinaus. Pappel, Sorbus-Arten und Nussbäume sind neu.
+Abweichungen (eigene Auswertung): Die Förderrichtlinie 2021 übernimmt die DO-Werte fast vollständig. Abweichend sind nur der Douglasien-Voranbau (engster Verband 2,7 statt 2,0 m in der Reihe), die Eichen-Trupppflanzung (nur 2.100) sowie die zusätzlichen Zeilen für Hainbuche und Weymouths-/Schwarzkiefer. Die Richtlinie 2025 ersetzt Einzelwerte durch Spannen. Bei Linde (3.500–4.500 statt 6.700), im Eichen-Voranbau (4.000–6.000 statt 6.000) und bei Eichen-Trupps (1.260–2.100 statt 2.100–3.500) liegt sie unter der DO, bei Fichte, Roteiche, Erle und Vorwald reicht sie darüber hinaus. Pappel, Sorbus-Arten und Nussbäume sind neu. Das Thüringer Landesprogramm Extremwetter (Fassung 25.06.2024) verwendet in seiner Anlage 2 „Rahmenpflanzverbände“ für alle Zeilen dieselben Spannen und Verbände wie die Richtlinie 2025 (eigener Abgleich Zeile für Zeile); Abweichungen sind nach Bestätigung des Forstamts möglich [tmil-2024-landesprogramm-extremwetter, Anlage 2, PDF-S. 17–18; Nr. 4.3.1, S. 8].
 
 ## Zahlen
 

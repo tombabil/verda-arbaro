@@ -2,9 +2,9 @@
 titel: Kostensätze in Thüringen – Holzernte, Wegebau, Rückepferd
 thema: oekonomie
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-21
 geltung: Thüringen (laufende Nebenkosten Privatwald 2024–2026; Staatswald 2013–2024, Vergabepreise Staatswald 2023–2025, Wegedichte alle Besitzarten 2023); Vergleichswerte Sachsen 2016, Baden-Württemberg 2021, Rheinland-Pfalz 2022
-quellen: [thueringenforst-geschaeftsberichte-2015-2024, thueringenforst-2026-waldwegebau, pefc-thueringen-2025-waldbericht, schmidt-2016-forstlicher-wegebau-sachsen, helbig-2022-pflege-holzabfuhrwege, brieger-2021-rueckepferd-vorrueckeraupe, runkel-2022-pferderueckung, tmuenf-2025-frl-forst, ted-2023-2025-thueringenforst-vergaben, bewg-2026, tls-2026-realsteuervergleich-2025, umwelt-online-2026-5-dvo-thuerwaldg, fbg-vogtland-2024-beitraege-versicherung, pefc-2026-gebuehrenordnung, thuerwg-2026-gewaesserunterhaltung]
+quellen: [thueringenforst-geschaeftsberichte-2015-2024, thueringenforst-2026-waldwegebau, pefc-thueringen-2025-waldbericht, schmidt-2016-forstlicher-wegebau-sachsen, helbig-2022-pflege-holzabfuhrwege, brieger-2021-rueckepferd-vorrueckeraupe, runkel-2022-pferderueckung, tmuenf-2025-frl-forst, ted-2023-2025-thueringenforst-vergaben, bewg-2026, tls-2026-realsteuervergleich-2025, umwelt-online-2026-5-dvo-thuerwaldg, fbg-vogtland-2024-beitraege-versicherung, pefc-2026-gebuehrenordnung, thuerwg-2026-gewaesserunterhaltung, mueller-2024-testbetriebsnetz-forst]
 ---
 
 # Kostensätze in Thüringen – Holzernte, Wegebau, Rückepferd
@@ -28,7 +28,7 @@ Status „umstritten“, weil die Thüringer Ist-Werte für den Wegeneubau deutl
 **Was geprüft wurde.**
 - Geprüft wurden die Geschäftsberichte 2015–2024, die ThüringenForst-Webseiten zu Wegebau und Testbetriebsnetz, der PEFC-Waldbericht Thüringen und die Thüringer Förderrichtlinie.
 - Unternehmerpreise für Holzernte, Pflanzung oder Pferderückung in Thüringen fanden sich in keiner frei zugänglichen Quelle.
-- Ein Thüringer Testbetriebsnetz gibt es nicht. ThüringenForst verweist auf das Bundes-Testbetriebsnetz ab 200 ha.
+- Ein Thüringer Testbetriebsnetz gibt es nicht. ThüringenForst verweist auf das Bundes-Testbetriebsnetz ab 200 ha. Ein Thünen-Arbeitspapier von 2024 bestätigt das: Regionale Netze nennt es nur für Baden-Württemberg, Bayern, Brandenburg, Hessen, Nordrhein-Westfalen und Schleswig-Holstein [mueller-2024-testbetriebsnetz-forst, S. 15, Fußnote 7].
 - Die Förderpauschalen der Richtlinie stehen im Eintrag holzernte-und-kulturkosten [tmuenf-2025-frl-forst, Anlage 1]. Sie orientieren sich an Kosten, sind aber keine gemessenen Kosten.
 
 **Wegedichte als Kostentreiber.** Der PEFC-Waldbericht nennt für Thüringen (Stand 24.01.2023) 13,21 Mio. lfm ganzjährig befahrbare Wege der Kategorien A und B, das sind 23,8 lfm/ha. Nach Besitzart:

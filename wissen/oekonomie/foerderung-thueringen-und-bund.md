@@ -2,9 +2,9 @@
 titel: Förderung für Waldbesitzer in Thüringen und vom Bund (Stand Dezember 2026)
 thema: oekonomie
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringen (Landesrichtlinie 2025) und Deutschland (Bundesprogramm KWM)
-quellen: [tmuenf-2025-frl-forst, bmel-2023-rl-kwm, fnr-2026-kwm-meldung, pefc-2026-jahresbericht-2025, pefc-thueringen-2025-waldbericht, bmleh-2026-tbn-forst-2024, wbw-2021-anpassung-klimawandel, thueringenforst-2026-herkunftsempfehlungen, thueringenforst-geschaeftsberichte-2015-2024, lforstag-th-2021, tlt-2025-drs-8-2232-landesforstanstalt, abgeordnetenwatch-2025-gesetz-landesforstanstalt, gvbl-th-2026-nr1]
+quellen: [tmuenf-2025-frl-forst, tmil-2024-landesprogramm-extremwetter, tmil-2024-richtlinie-waldumweltmassnahmen, wbw-2019-risikovorsorge, bmel-2023-rl-kwm, fnr-2026-kwm-meldung, pefc-2026-jahresbericht-2025, pefc-thueringen-2025-waldbericht, bmleh-2026-tbn-forst-2024, wbw-2021-anpassung-klimawandel, thueringenforst-2026-herkunftsempfehlungen, thueringenforst-geschaeftsberichte-2015-2024, lforstag-th-2021, tlt-2025-drs-8-2232-landesforstanstalt, abgeordnetenwatch-2025-gesetz-landesforstanstalt, gvbl-th-2026-nr1]
 ---
 
 # Förderung in Thüringen und vom Bund
@@ -41,6 +41,27 @@ Thüringer Waldbesitzer können vor allem zwei Förderwege nutzen. Erstens die T
 
 Wichtige Bedingungen: Kulturen brauchen mindestens 40 % Laubholz; Kahlschläge ohne Schadereignis und Nachbesserungen nach Wildverbiss werden nicht gefördert; auf Flächen über 1 ha höchstens 75 % einer Baumart; Einzelschutz nur ohne Kunststoff [tmuenf-2025-frl-forst, A 3 und A 4, S. 5]. Geförderte Wege sind zwölf Jahre, andere Investitionen fünf Jahre zweckgebunden [tmuenf-2025-frl-forst, S. 22].
 
+### Thüringer Landesprogramm Extremwetter (2024–2027)
+
+Neben der GAK-Richtlinie gibt es ein rein landesfinanziertes Programm für die Folgen der Extremwetterjahre ab 2018, konsolidiert am 25.06.2024 und gültig bis 31.12.2027 [tmil-2024-landesprogramm-extremwetter, Nr. 11, PDF-S. 14]. Die Wiederbewaldung fördert es nur für Besitzer mit bis zu 20 ha Wald (bei Waldgenossenschaften die mittlere Anteilsfläche je Mitglied), dafür großzügiger als die Richtlinie 2025 [ebd., Nr. 3.3, S. 5; Anlage 1, S. 15–16]:
+
+| Maßnahme | Landesprogramm 2024 | zum Vergleich Richtlinie 2025 |
+|---|---|---|
+| Pflanzgut, forstfachliche Vorbereitung und Leitung | bis 100 % | Pflanzgut bis 75 %, standortheimisch 85 % |
+| Pflanzung | 0,60 €/Stück | 0,47 €/Stück |
+| Räumung oder Bodenverwundung / Mulchen | 700 / 1.750 €/ha | 530 €/ha / streifenweise 1.300 €/ha |
+| Zaun Rehwild / Rotwild | 7,00 / 10,00 €/lfm | 5,40 / 7,70 €/lfm |
+| Hordengatter | 13,50 €/lfm | 10,30 €/lfm |
+| Einzelschutz (ohne Kunststoff) | 4,60 €, ab 1,80 m 6,00 € je Stück | 3,50 bzw. 4,50 € je Stück |
+| Kultursicherung, erste fünf Jahre | 700 €/ha und Jahr | 550 €/ha und Jahr |
+| Mindestanteil Laubbäume | 30 %, Fichte höchstens 30 % | 40 % |
+
+Weitere Fördergegenstände: Personal forstwirtschaftlicher Zusammenschlüsse und Kommunen ab 1.000 ha für Planung, Koordinierung und Monitoring (forstfachlich bis 90 %, sonstiges bis 50 %), Fachsoftware (bis 70 %, höchstens 5.000 €), Projekte zur Gründung und Weiterentwicklung von Zusammenschlüssen (bis 90 %), Kleingeräte (bis 80 %), Instandsetzung kalamitätsbedingt überbeanspruchter Wege (bis 70 %, Betriebe über 1.000 ha bis 50 %) und das Fällen von Gefahrenbäumen bis 50 m Tiefe an öffentlichen Verkehrswegen und bebauten Grundstücken (Unternehmer bis 80 %, Vorbereitung und Leitung bis 90 %; Aufarbeitung und Abfuhr nicht förderfähig) [ebd., Nr. 2, 4.2, 4.5, Anlage 1]. Antragsfristen gibt es nicht; die Bagatellgrenze liegt bei 700 € je Antrag (Personal 5.000 €, Strukturprojekte 10.000 €, Kleingeräte 1.500 €) [ebd., Nr. 5.4, 7.2]. Versicherungsleistungen mindern die förderfähigen Ausgaben, Nachbesserungen nach Wildverbiss sind ausgeschlossen [ebd., Nr. 2.2.2, 6.4]. Kennzahlen `foerderung-th-lp-*` in `wissen/zahlen/oekonomie.json`.
+
+### Thüringer Waldumweltmaßnahmen (2024–2027)
+
+Die Förderrichtlinie „Waldumweltmaßnahmen“ vom 24.01.2024 zahlt für fünfjährige Verpflichtungen feste Jahresbeträge: 50 €/ha für den Verzicht auf nicht lebensraumtypische Baumarten in FFH-Waldlebensräumen, 200 €/ha für Hiebsruhe in Altbeständen der Planungsliste, 130 €/ha für Nieder- und Mittelwald [tmil-2024-richtlinie-waldumweltmassnahmen, Anlage 3, S. 13; Nr. 5.2]. Bei der Baumartenmaßnahme müssen lebensraumtypische Haupt- und Mischbaumarten mehr als 60 %, in prioritären Lebensraumtypen mehr als 70 % ausmachen [ebd., Anlage 1, S. 11]. Einzelheiten in `vertragsnaturschutz-nutzungsverzicht.md`.
+
 Herkunft (Nachtrag 19.12.2026): Nach den Herkunftsempfehlungen von ThüringenForst werden öffentlich geförderte Wiederaufforstungen und Erstaufforstungen nur bezuschusst, wenn das Vermehrungsgut diesen Empfehlungen entspricht [thueringenforst-2026-herkunftsempfehlungen, S. 8]; ob die Förderrichtlinie 2025 das selbst ausdrücklich verlangt, wurde nicht geprüft. Siehe `wissen/waldbau/herkunftswahl-vermehrungsgut-thueringen.md`.
 
 ### Förderreihe Thüringen 2015–2024 und Flächenprämie 2021
@@ -63,7 +84,7 @@ Die Landesforstanstalt soll ihre Kosten decken; für hoheitliche und übertragen
 - bis zu 2 Mio. € im Jahr für touristische Infrastruktur, ab 2026 um 2 % je Jahr steigend;
 - Ausgleichsleistungen des Landes nach Maßgabe des Haushalts, wenn Extremwetterschäden die wirtschaftliche Leistungsfähigkeit der Anstalt übersteigen; Rücklagen aus Betriebsüberschüssen mit Zinsausgleich ab 50 Mio. € Guthaben; Kredite für Investitionen einschließlich Waldkauf bis 30 Mio. € mit Genehmigung;
 - im Waldgesetz: Das Land kann die Kosten angeordneter Forstschutzmaßnahmen im Allgemeininteresse ganz oder teilweise tragen, vollständig aber nur bei einer vom Forstministerium bestätigten waldbedrohenden Forstschutzsituation größeren Umfangs [gvbl-th-2026-nr1, S. 52, Art. 3].
-Die hoheitliche Finanzzuführung und die Waldumbaumittel bleiben unverändert.
+Die hoheitliche Finanzzuführung und die Waldumbaumittel bleiben unverändert. Die Rücklagenregel entspricht einer Empfehlung des Wissenschaftlichen Beirats für Waldpolitik von 2019: Öffentliche Forstbetriebe und Anstalten sollten über ihre Errichtungsgesetze Rücklagen bilden dürfen, um in Kalamitätsjahren den Frischholzeinschlag zurückhalten zu können [wbw-2019-risikovorsorge, PDF-S. 5].
 
 ### Bundesprogramm KWM
 
@@ -93,10 +114,11 @@ Für einen 10-ha-Privatwald ergibt KWM bei 85 €/ha rund 850 € im Jahr, gebun
 - Fördersätze als Parameter (ids `foerderung-th-*`, `kwm-*` in `wissen/zahlen/oekonomie.json`).
 - Einmalige Flächenprämie als Ereignis „Prämienjahr“ (Vorbild 2021: 125 €/ha mit Abschlägen); das Fördervolumen schwankt stark mit Kalamitäten (2015–2024: 2,8–35,2 Mio. € im Jahr).
 - KWM als jährliche Flächenprämie mit Bedingungen (kein Kahlschlag, Totholz, Habitatbäume); bei Regelverstoß Rückforderung. Landesförderung als anteilige Erstattung von Kulturkosten, nur bei mindestens 40 % Laubholz.
+- Nach einem Kalamitätsereignis für Spielerbetriebe bis 20 ha zusätzlich das Landesprogramm Extremwetter (bis 31.12.2027): Pflanzgut bis 100 %, höhere Pauschalen, mindestens 30 % Laubbäume; nicht für dieselbe Maßnahme zusätzlich zur Richtlinie 2025 (Doppelförderung ausgeschlossen [tmil-2024-landesprogramm-extremwetter, Nr. 6.4]).
 
 ## Offene Fragen
 
-- Das Thüringer Landesprogramm Extremwetter (ThürStAnz Nr. 30/2024) und die Richtlinie Waldumweltmaßnahmen vom 24.01.2024 liegen hinter einer Bot-Sperre und wurden nicht gelesen; laut ThüringenForst sind bei Waldumweltmaßnahmen seit 2026 keine Erstanträge mehr möglich.
+- Ob das Landesprogramm Extremwetter 2025–2026 noch Mittel hatte, ist nicht belegt. Laut ThüringenForst sind bei Waldumweltmaßnahmen seit 2026 keine Erstanträge mehr möglich (Webseite, nicht als Steckbrief erfasst).
 - Das Hinweisschreiben des TMUENF vom 05.02.2026 zur Forstförderung 2026 wurde nicht gelesen.
 - Stand von „KWM Plus“ und ob sich Fördersätze für Anträge ab 1.10.2026 ändern, ist nicht belegt.
 - Wie viele Privatwaldbetriebe heute eine steuerfreie Rücklage nutzen, ist nicht aktuell belegt. Der Wissenschaftliche Beirat für Waldpolitik nennt nach einer Umfrage aus dem Winter 2019/20 (v. Arnim 2020): 14 % der befragten Privatforstbetriebe hatten eine, im Mittel rund 80 €/ha [wbw-2021-anpassung-klimawandel, S. 65].
