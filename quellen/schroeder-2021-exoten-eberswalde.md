@@ -26,4 +26,4 @@ Geschichte und Stand der Eberswalder Anbauversuche mit nichtheimischen Baumarten
 
 ## Grenzen
 
-Kein Zahlenvergleich, wie viele der rund 50 Arten als anbauwürdig galten; die Bilanzen Schwappachs (1891, 1901, 1911) selbst wurden nicht gelesen. Brandenburger Perspektive.
+Kein Zahlenvergleich, wie viele der rund 50 Arten als anbauwürdig galten; von Schwappachs Bilanzen (1891, 1901, 1911) ist inzwischen die von 1911 gelesen (schwappach-1911-versuche-fremdlaendische-holzarten): 1910 galten neun Arten als in größerem Maßstab anbauwürdig, zwölf als bedingt brauchbar; die Küstentanne zählte damals noch zu den Parkbäumen, während sie hier unter den Arten der engeren Auswahl für die späteren Behandlungsversuche steht. Das sind verschiedene Zeitpunkte, kein Widerspruch. Brandenburger Perspektive.

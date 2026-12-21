@@ -1265,5 +1265,141 @@
     "fundstelle": "Abb. 1",
     "status": "belegt",
     "anmerkung": "Vorrat 319 m³/ha, Grundfläche 26 m²/ha"
+  },
+  {
+    "id": "gleichgewichtsvorrat-buchenplenterwald-schuetz-2002",
+    "groesse": "Rechnerischer Gleichgewichtsvorrat reiner Buchenplenterwälder",
+    "wert": 250,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2002,
+    "geltung": "Thüringen (Buchenplenterwald), Vergleich Schweiz",
+    "quelle": "schuetz-2002-silvicultural-tools",
+    "fundstelle": "S. 334",
+    "status": "belegt",
+    "anmerkung": "Gegenüber Tannen-Fichten-Plenterwald 400 m³/ha (Jura) und 500 m³/ha (Emmental), nach Schütz 1997. Passt zu Schütz 2006 (253 m³/ha Schaftholz bei 22 m²/ha, schuetz-2006-buchenplenterwald-gleichgewicht, S. 98)."
+  },
+  {
+    "id": "gcum-zuwachsstopp-buchennachwuchs-th",
+    "groesse": "Überschirmende Grundfläche (Gcum), bei der der Durchmesserzuwachs junger Buchen im Stangenholz aufhört",
+    "wert": 27,
+    "einheit": "m²/ha",
+    "bezugsjahr": 2002,
+    "geltung": "Thüringen, Buchenplenterwald",
+    "quelle": "schuetz-2002-silvicultural-tools",
+    "fundstelle": "S. 334, Abb. 2",
+    "status": "belegt",
+    "anmerkung": "Über 15 m² wird der Zuwachs drastisch gebremst. Gcum ist die Grundfläche der überschirmenden Bäume, nicht die Bestandesgrundfläche."
+  },
+  {
+    "id": "gcum-zuwachseinbruch-tanne-fichte-plenter",
+    "groesse": "Überschirmende Grundfläche (Gcum), ab der der Durchmesserzuwachs im Tannen-Fichten-Plenterwald stark einbricht",
+    "spanne": [
+      27,
+      33
+    ],
+    "einheit": "m²/ha",
+    "bezugsjahr": 2002,
+    "geltung": "Schweiz, klassischer Tannen-Fichten-Plenterwald",
+    "quelle": "schuetz-2002-silvicultural-tools",
+    "fundstelle": "S. 333, Abb. 2",
+    "status": "belegt",
+    "anmerkung": "Gleichgewichtsvorrat dort 350–500 m³/ha je nach Standort (S. 333)."
+  },
+  {
+    "id": "gleichgewichtsvorrat-ahorn-esche-plenter-dk",
+    "groesse": "Gleichgewichtsvorrat von Ahorn-Eschen-Plenterwäldern",
+    "spanne": [
+      150,
+      170
+    ],
+    "einheit": "m³/ha",
+    "geltung": "Dänemark",
+    "quelle": "schuetz-2002-silvicultural-tools",
+    "fundstelle": "S. 335",
+    "status": "schaetzung",
+    "anmerkung": "Nur zitiert nach Sabroe 1959 (sekundär)."
+  },
+  {
+    "id": "vorrat-mittelwald-historisch-schuetz",
+    "groesse": "Typischer Vorrat historischer Mittelwälder (Obergrenze)",
+    "wert": 100,
+    "einheit": "m³/ha",
+    "geltung": "Mitteleuropa, historisch",
+    "quelle": "schuetz-2002-silvicultural-tools",
+    "fundstelle": "S. 330–331",
+    "status": "schaetzung",
+    "anmerkung": "„meist unter 100 m³/ha“; ohne Beleg im Text. Zingg 2012 nennt höchstens 130 m³/ha (vorrat-max-mittelwald-literatur-ch)."
+  },
+  {
+    "id": "betriebsergebnis-plenterwald-modell-sw-de",
+    "groesse": "Betriebsergebnis (Deckungsbeitrag III) Tannen-Fichten-Plenterwald, untere und obere Modellvariante",
+    "spanne": [
+      173.3,
+      424.4
+    ],
+    "einheit": "€/ha/Jahr",
+    "bezugsjahr": 2002,
+    "geltung": "Südwestdeutschland, Modellrechnung, Vorrat 340 bzw. 400 m³/ha",
+    "quelle": "hanewinkel-2002-comparative-economic",
+    "fundstelle": "Tab. 2, S. 477",
+    "status": "belegt",
+    "anmerkung": "Normalwald 408,5 €/ha, Normalwald mit Risiko 53,2 €/ha. Nach 2 % Zins (DB IV): 47,5 / −33,2 / 20,2 / −140 €/ha. Die beiden besten Varianten unterscheiden sich um weniger als 5 % (S. 478)."
+  },
+  {
+    "id": "betriebsergebnis-normalwald-modell-sw-de",
+    "groesse": "Betriebsergebnis (Deckungsbeitrag III) Fichten-Tannen-Normalwald ohne Risiko",
+    "wert": 408.5,
+    "einheit": "€/ha/Jahr",
+    "bezugsjahr": 2002,
+    "geltung": "Südwestdeutschland, Modellrechnung",
+    "quelle": "hanewinkel-2002-comparative-economic",
+    "fundstelle": "Tab. 2, S. 477",
+    "status": "belegt",
+    "anmerkung": "Mit Risikoannahmen 53,2 €/ha; Hiebsatz 9,3 bzw. 6,5 m³/ha·a."
+  },
+  {
+    "id": "vorrat-plenterwald-mitteleuropa-brang",
+    "groesse": "Üblicher Vorrat im mitteleuropäischen Plenterwald",
+    "wert": 400,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2014,
+    "geltung": "Mitteleuropa, Plenterwald",
+    "quelle": "brang-2014-close-to-nature-climate",
+    "fundstelle": "S. 498",
+    "status": "belegt",
+    "anmerkung": "Auch mit etwa 300 m³/ha möglich."
+  },
+  {
+    "id": "mai-vorteil-altersklassenwald-boreal",
+    "groesse": "Höherer mittlerer Zuwachs im Altersklassenwald gegenüber Plenterung (Modellvergleich)",
+    "wert": 15,
+    "einheit": "%",
+    "geltung": "Finnland, Fichte, Modellvergleich nach Hynynen u. a. 2019",
+    "quelle": "rautio-2025-continuous-cover-boreal",
+    "fundstelle": "Kap. 4, S. 81",
+    "status": "umstritten",
+    "anmerkung": "Sekundär (Übersichtskapitel). Vergleiche sind widersprüchlich; Trend zugunsten des Altersklassenwaldes (S. 73)."
+  },
+  {
+    "id": "vorrat-zuwachsoptimum-plenter-boreal",
+    "groesse": "Vorrat, bis zu dem der Zuwachs im Fichten-Plenterwald mit dem Vorrat steigt",
+    "wert": 300,
+    "einheit": "m³/ha",
+    "geltung": "Nordeuropa, Fichten-Plenterwald",
+    "quelle": "rautio-2025-continuous-cover-boreal",
+    "fundstelle": "Kap. 4, S. 79",
+    "status": "belegt",
+    "anmerkung": "Einwuchs über 8–10 cm etwa 10 Bäume je ha·a (nach Lundqvist 2017), unter 300 m³/ha ohne Dichteeffekt."
+  },
+  {
+    "id": "volumenproduktion-ueberfuehrung-schweden",
+    "groesse": "Minderung der Volumenproduktion bei Überführung in Dauerwald gegenüber Kahlschlagbetrieb",
+    "wert": 33,
+    "einheit": "%",
+    "geltung": "Schweden, Fichte, ein Überführungsversuch",
+    "quelle": "rautio-2025-continuous-cover-boreal",
+    "fundstelle": "Kap. 4, S. 86",
+    "status": "schaetzung",
+    "anmerkung": "„ein Drittel weniger“ nach Drössler u. a. 2014 (sekundär)."
   }
 ]

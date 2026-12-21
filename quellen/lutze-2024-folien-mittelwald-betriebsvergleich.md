@@ -30,4 +30,4 @@ Betriebswirtschaftlicher Vergleich von drei Mittelwaldbetrieben (Erhebungsjahr 2
 
 ## Grenzen
 
-Die Zahlen stammen aus dem Jahr 2006, sind also alt, und es sind nur drei Betriebe. Die Folien haben keinen Begleittext. Das Originalgutachten (Reitenspieß und Borchert 2007) habe ich nicht gelesen. Ob der Eigenlohn der Rechtler eingerechnet ist, bleibt offen.
+Die Zahlen stammen aus dem Jahr 2006, sind also alt, und es sind nur drei Betriebe. Die Folien haben keinen Begleittext. Das Originalgutachten (Reitenspieß und Borchert 2007) wurde nicht gefunden. Gelesen ist der Aufsatz derselben Autoren zur Organisation der Mittelwaldbetriebe (borchert-2009-organisation-mittelwaldbewirtschaftung); er enthält keine Kosten- oder Erlöszahlen. Ob der Eigenlohn der Rechtler eingerechnet ist, bleibt offen.
