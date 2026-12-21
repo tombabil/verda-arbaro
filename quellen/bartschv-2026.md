@@ -23,6 +23,10 @@ Nationaler Schutzstatus von Arten, die nicht schon über EU-Recht geschützt sin
 - Anlage 1 führt die Schröter (Lucanidae) mit allen heimischen Arten, soweit nicht einzeln aufgeführt, als besonders geschützt; eine strenge Schutzstufe ist für sie nicht vermerkt (Anlage 1, Insekten, Coleoptera).
 - Zusammen mit § 7 Abs. 2 Nr. 13 BNatSchG ergibt sich der Status „besonders geschützt“ für den Hirschkäfer.
 
+## Ergänzung Themenblock Besucher (21.12.2026)
+
+§ 2 über nu:legal gelesen (Text unverändert seit mindestens 10.06.2019, am 21.12.2026 mit der konsolidierten Fassung abgeglichen). Abs. 1: Die Zugriffs- und Besitzverbote für besonders geschützte Arten gelten nicht für Steinpilz, alle heimischen Pfifferlinge, Schweinsohr, Brätling, Birkenpilze und Rotkappen sowie Morcheln, soweit sie in geringen Mengen für den eigenen Bedarf gesammelt werden; die Landesbehörde kann im Einzelfall weitergehende Ausnahmen zulassen, solange die Arten nicht gefährdet sind.
+
 ## Grenzen
 
 Nur Anlage 1 für Käfer gelesen; Änderungsstand nicht im Einzelnen geprüft.
@@ -31,3 +35,5 @@ Prüfvermerk 21.12.2026 (Themenblock Niederwild und Raubwild): § 4 über nu:leg
 - Abs. 1: Verbot, besonders geschützten Arten und nicht besonders geschützten Wirbeltieren, die nicht dem Jagd- oder Fischereirecht unterliegen, u. a. mit Fallen, künstlichen Lichtquellen oder Nachtzielgeräten nachzustellen; bei Netzen und Fallen nur, wenn damit Tiere in größeren Mengen oder wahllos gefangen werden können (Satz 2).
 - Abs. 2: Bisams dürfen mit Fallen (ausgenommen Reusenfallen) bekämpft werden, soweit es zum Schutz gefährdeter Objekte, etwa für Hochwasserabfluss und Hochwasserschutz, oder zur Abwehr erheblicher land-, fischerei- oder gemeinwirtschaftlicher Schäden erforderlich ist; Beifang anderer Tiere ist weitgehend auszuschließen.
 - Abs. 3: Die nach Landesrecht zuständige Behörde kann im Einzelfall weitere Ausnahmen zulassen, u. a. zur Abwendung erheblicher wasserwirtschaftlicher Schäden oder zum Schutz der heimischen Tier- und Pflanzenwelt.
+
+Nur Anlage 1 für Käfer und § 2 gelesen; Änderungsstand nicht im Einzelnen geprüft.

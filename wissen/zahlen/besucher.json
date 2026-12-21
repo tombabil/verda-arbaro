@@ -1,0 +1,1185 @@
+[
+  {
+    "id": "bes-haeufigkeit-taeglich-sn-2024",
+    "groesse": "Anteil Bevölkerung, der täglich in den Wald geht",
+    "wert": 9,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2024-bevoelkerungsbefragung-wald",
+    "fundstelle": "Folie 14",
+    "status": "belegt",
+    "anmerkung": "Telefonbefragung n=1.009; 2019: 8 %"
+  },
+  {
+    "id": "bes-haeufigkeit-mind-woechentlich-sn-2024",
+    "groesse": "Anteil Bevölkerung mit mindestens einem Waldbesuch pro Woche",
+    "wert": 50,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2024-bevoelkerungsbefragung-wald",
+    "fundstelle": "Folie 14",
+    "status": "belegt",
+    "anmerkung": "täglich 9, mehrmals/Woche 25, etwa 1/Woche 16 %; nie 8 %"
+  },
+  {
+    "id": "bes-haeufigkeit-nie-sn-2024",
+    "groesse": "Anteil Bevölkerung, der nie in den Wald geht",
+    "wert": 8,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2024-bevoelkerungsbefragung-wald",
+    "fundstelle": "Folie 14",
+    "status": "belegt",
+    "anmerkung": "2019: 5 %"
+  },
+  {
+    "id": "bes-besuche-je-einwohner-jahr-sn",
+    "groesse": "Waldbesuche je Einwohner und Jahr (aus Häufigkeitsklassen)",
+    "wert": 73,
+    "spanne": [
+      55,
+      90
+    ],
+    "einheit": "Besuche/(Einw.·a)",
+    "bezugsjahr": 2024,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2024-bevoelkerungsbefragung-wald",
+    "fundstelle": "Folie 14; eigene Rechnung mit angenommenen Klassenmitten",
+    "status": "schaetzung",
+    "anmerkung": "Klassenmitten: täglich 300, mehrmals/Woche 130, 1/Woche 50, mehrmals/Monat 30, 1/Monat 12 usw."
+  },
+  {
+    "id": "bes-besuche-je-person-monat-de",
+    "groesse": "Mittlere Häufigkeit von Alltags-Waldbesuchen",
+    "wert": 1,
+    "einheit": "Besuche/Monat",
+    "bezugsjahr": 2011,
+    "geltung": "Deutschland",
+    "quelle": "elsasser-2020-thuenen-wp-152-honorierung",
+    "fundstelle": "S. 11",
+    "status": "schaetzung",
+    "anmerkung": "„knapp ein Besuch pro Monat“ nach Elsasser & Weller 2013, nur sekundär; widerspricht der Größenordnung der Länderbefragungen (Frageform/Bezug verschieden)"
+  },
+  {
+    "id": "bes-anteil-waldbesucher-de",
+    "groesse": "Anteil der Bevölkerung mit mindestens einem Alltags-Waldbesuch pro Jahr",
+    "wert": 75,
+    "einheit": "%",
+    "bezugsjahr": 2011,
+    "geltung": "Deutschland",
+    "quelle": "elsasser-2020-thuenen-wp-152-honorierung",
+    "fundstelle": "S. 11",
+    "status": "schaetzung",
+    "anmerkung": "„etwa drei Viertel“, sekundär nach Elsasser & Weller 2013"
+  },
+  {
+    "id": "bes-dauer-mittel-by-2020",
+    "groesse": "Mittlere Dauer eines Waldbesuchs",
+    "wert": 80,
+    "einheit": "min",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern",
+    "quelle": "gaggermeier-2022-erholungsort-wald-bayern",
+    "fundstelle": "Abschnitt Dauer (online ohne Seiten)",
+    "status": "belegt",
+    "anmerkung": "58 % bis 1 h, 90 % bis 2 h"
+  },
+  {
+    "id": "bes-dauer-mittel-ch-2020",
+    "groesse": "Mittlere Dauer eines Waldbesuchs",
+    "wert": 79,
+    "einheit": "min",
+    "bezugsjahr": 2020,
+    "geltung": "Schweiz",
+    "quelle": "bafu-2022-wamos3-wald-sicht-bevoelkerung",
+    "fundstelle": "S. 28",
+    "status": "belegt",
+    "anmerkung": "1997: 106 min; Stadtwald Genf 33 min, periurban Villmergen 138 min (S. 29)"
+  },
+  {
+    "id": "bes-dauer-einheimische-nlp-eifel",
+    "groesse": "Mittlere Aufenthaltsdauer Einheimische im Nationalpark",
+    "wert": 3.2,
+    "einheit": "h",
+    "bezugsjahr": 2023,
+    "geltung": "Nationalpark Eifel",
+    "quelle": "tuerk-2024-soem-nationalpark-eifel-2022-2023",
+    "fundstelle": "S. 74, Tab. 26",
+    "status": "belegt",
+    "anmerkung": "Tagestouristen 5,1 h"
+  },
+  {
+    "id": "bes-anreise-zu-fuss-ch-2020",
+    "groesse": "Anteil der Waldbesuche mit Anreise zu Fuß",
+    "wert": 66,
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Schweiz",
+    "quelle": "bafu-2022-wamos3-wald-sicht-bevoelkerung",
+    "fundstelle": "S. 27",
+    "status": "belegt",
+    "anmerkung": "Auto/Motorrad knapp 20 %, Velo fast 9 %"
+  },
+  {
+    "id": "bes-anreise-pkw-nlp-hainich-2007",
+    "groesse": "Anteil Nationalparkbesucher mit Pkw-Anreise",
+    "wert": 87.9,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Nationalpark Hainich",
+    "quelle": "job-2016-bfn-skripten-431-nationalparktourismus",
+    "fundstelle": "S. 13, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Bahn 0,9 %"
+  },
+  {
+    "id": "bes-aktivitaet-spazieren-sn-2024",
+    "groesse": "Anteil der Waldbesucher, die spazieren gehen",
+    "wert": 78,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2024-bevoelkerungsbefragung-wald",
+    "fundstelle": "Folie 15",
+    "status": "belegt",
+    "anmerkung": "Mehrfachnennung; Wandern 38, Sammeln 30, Rad/MTB 27, Hund 18, Joggen/Nordic 15, Wintersport 4, Reiten 3, Geocaching 3 %"
+  },
+  {
+    "id": "bes-aktivitaet-rad-sn-2024",
+    "groesse": "Anteil der Waldbesucher, die Rad fahren oder Mountainbike",
+    "wert": 27,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2024-bevoelkerungsbefragung-wald",
+    "fundstelle": "Folie 15",
+    "status": "belegt",
+    "anmerkung": "2019: 30 %"
+  },
+  {
+    "id": "bes-aktivitaet-hund-sn-2024",
+    "groesse": "Anteil der Waldbesucher, die den Hund ausführen",
+    "wert": 18,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2024-bevoelkerungsbefragung-wald",
+    "fundstelle": "Folie 15",
+    "status": "belegt",
+    "anmerkung": "Schweiz 16,3 % (bafu-2022, S. 31); vor Ort im NP Eifel nur 3,9 % mit Hund"
+  },
+  {
+    "id": "bes-aktivitaet-sammeln-sn-2024",
+    "groesse": "Anteil der Waldbesucher, die Pilze, Kräuter oder Leseholz sammeln",
+    "wert": 30,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2024-bevoelkerungsbefragung-wald",
+    "fundstelle": "Folie 15",
+    "status": "belegt",
+    "anmerkung": "Bayern 18 % Pilze/Früchte (gaggermeier-2022)"
+  },
+  {
+    "id": "bes-gruppengroesse-nlp-eifel",
+    "groesse": "Anteil der Besuchergruppen mit zwei Personen",
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Nationalpark Eifel",
+    "quelle": "tuerk-2024-soem-nationalpark-eifel-2022-2023",
+    "fundstelle": "S. 64",
+    "status": "belegt",
+    "anmerkung": "allein 14,8; zu zweit 51,7; 3–4: 21,7; 5–6: 5,6; 7–10: 2,7; >10: 2,2 %",
+    "wert": 51.7
+  },
+  {
+    "id": "bes-gruppengroesse-mittel-nlp-de",
+    "groesse": "Mittlere Gruppengröße von Nationalparkbesuchern",
+    "wert": 2.7,
+    "einheit": "Personen",
+    "bezugsjahr": 2014,
+    "geltung": "Deutsche Nationalparke 2007–2015",
+    "quelle": "job-2016-bfn-skripten-431-nationalparktourismus",
+    "fundstelle": "S. 12",
+    "status": "belegt",
+    "anmerkung": "Hainich 2,8 (Tab. 3)"
+  },
+  {
+    "id": "bes-zugang-besuche-tag-spanne-nlp-eifel",
+    "groesse": "Besuche je Tag an einem Nationalpark-Eingang (Jahresmittel)",
+    "wert": 46,
+    "spanne": [
+      17,
+      388
+    ],
+    "einheit": "Besuche/d",
+    "bezugsjahr": 2023,
+    "geltung": "Nationalpark Eifel, 19 Eingänge",
+    "quelle": "tuerk-2024-soem-nationalpark-eifel-2022-2023",
+    "fundstelle": "S. 9, Tab. 5",
+    "status": "belegt",
+    "anmerkung": "nur Hineingehende, kalibriert; wert = mittlerer Eingang (Rang 10 von 19)"
+  },
+  {
+    "id": "bes-nebeneingang-besuche-tag-nlp-eifel",
+    "groesse": "Besuche je Tag an wenig genutzten Eingängen",
+    "spanne": [
+      3,
+      14
+    ],
+    "einheit": "Besuche/d",
+    "bezugsjahr": 2023,
+    "geltung": "Nationalpark Eifel",
+    "quelle": "tuerk-2024-soem-nationalpark-eifel-2022-2023",
+    "fundstelle": "S. 36, Tab. 12",
+    "status": "schaetzung",
+    "anmerkung": "Einschätzung der Ranger von 2014"
+  },
+  {
+    "id": "bes-zugang-zaehlungen-jahr-nlp-bw-2023",
+    "groesse": "Zählungen je Zählstelle und Jahr (beide Richtungen)",
+    "spanne": [
+      8000,
+      136000
+    ],
+    "einheit": "Zählungen/a",
+    "bezugsjahr": 2023,
+    "geltung": "Nationalpark Bayerischer Wald",
+    "quelle": "zink-2024-besuchermonitoring-nlp-bayerischer-wald-2023",
+    "fundstelle": "S. 11, Abb. 6",
+    "status": "belegt",
+    "anmerkung": "typische Waldzugänge 13.000–33.000; Personen meist doppelt gezählt"
+  },
+  {
+    "id": "bes-stadtwald-zugang-besuche-tag-greifswald",
+    "groesse": "Besuche je Tag am Hauptzugang eines stadtnahen Waldes",
+    "wert": 60,
+    "spanne": [
+      38,
+      104
+    ],
+    "einheit": "Besuche/d",
+    "bezugsjahr": 2015,
+    "geltung": "NSG Eldena, Greifswald",
+    "quelle": "staab-2021-besucherzaehlung-kamera-eldena",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "wert = Jahressumme/365; Spanne = Tagestypen schlecht-Werktag bis gut-Wochenende"
+  },
+  {
+    "id": "bes-stadtwald-zaehlpunkt-tag-bonn",
+    "groesse": "Zählungen je Tag an einem zentralen Wegpunkt im stadtnahen Wald",
+    "wert": 290,
+    "spanne": [
+      290,
+      690
+    ],
+    "einheit": "Zählungen/d",
+    "bezugsjahr": 2019,
+    "geltung": "Kottenforst bei Bonn",
+    "quelle": "derks-2020-besucherboom-kottenforst",
+    "fundstelle": "Abschnitte 3.1, 3.2.1",
+    "status": "belegt",
+    "anmerkung": "290 vor Corona, 690 im Lockdown 2020; Rekordtage 554 bzw. 1.275"
+  },
+  {
+    "id": "bes-faktor-sonntag-werktag-nlp-bw",
+    "groesse": "Verhältnis Zählungen Sonntag zu mittlerem Werktag",
+    "wert": 1.9,
+    "einheit": "Faktor",
+    "bezugsjahr": 2022,
+    "geltung": "Nationalpark Bayerischer Wald",
+    "quelle": "porst-2023-besuchermonitoring-nlp-bayerischer-wald-2022",
+    "fundstelle": "S. 9, Abb. 5; eigene Rechnung",
+    "status": "belegt",
+    "anmerkung": "Mo 12, Di 12, Mi 13, Do 13, Fr 12, Sa 16, So 23 %"
+  },
+  {
+    "id": "bes-faktor-sonntag-werktag-nlp-eifel",
+    "groesse": "Verhältnis Besuche je Sonn-/Feiertag zu mittlerem Werktag",
+    "wert": 5,
+    "spanne": [
+      2.3,
+      8.5
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2023,
+    "geltung": "Nationalpark Eifel, 19 Eingänge",
+    "quelle": "tuerk-2024-soem-nationalpark-eifel-2022-2023",
+    "fundstelle": "S. 13, Tab. 10; eigene Rechnung",
+    "status": "belegt",
+    "anmerkung": "siedlungsnah 2–3, Ausflugsziele bis 8,5"
+  },
+  {
+    "id": "bes-faktor-wochenende-werktag-greifswald",
+    "groesse": "Verhältnis Besuche Wochenende/Feiertag zu Werktag",
+    "wert": 1.7,
+    "einheit": "Faktor",
+    "bezugsjahr": 2015,
+    "geltung": "NSG Eldena, Greifswald, Hauptzugang",
+    "quelle": "staab-2021-besucherzaehlung-kamera-eldena",
+    "fundstelle": "Tab. 3; eigene Rechnung",
+    "status": "belegt",
+    "anmerkung": "bei gutem und schlechtem Wetter gleich"
+  },
+  {
+    "id": "bes-faktor-gutes-wetter-greifswald",
+    "groesse": "Verhältnis Besuche bei gutem zu schlechtem Wetter",
+    "wert": 1.6,
+    "spanne": [
+      1.0,
+      1.6
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2015,
+    "geltung": "NSG Eldena, Greifswald",
+    "quelle": "staab-2021-besucherzaehlung-kamera-eldena",
+    "fundstelle": "Tab. 3, Abschnitt 4.1.1",
+    "status": "umstritten",
+    "anmerkung": "Hauptzugang 1,6; an anderen Zugängen kein oder umgekehrter Effekt; Zugang C +44 %"
+  },
+  {
+    "id": "bes-anteil-wochenende-nlp-bw",
+    "groesse": "Anteil der Zählungen am Wochenende",
+    "wert": 40,
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Nationalpark Bayerischer Wald",
+    "quelle": "zink-2024-besuchermonitoring-nlp-bayerischer-wald-2023",
+    "fundstelle": "S. 10",
+    "status": "belegt",
+    "anmerkung": "„knapp 40 %“"
+  },
+  {
+    "id": "bes-spitzentag-faktor-nlp-bw",
+    "groesse": "Verhältnis stärkster Tag zu Tagesmittel",
+    "wert": 4.3,
+    "einheit": "Faktor",
+    "bezugsjahr": 2023,
+    "geltung": "Nationalpark Bayerischer Wald",
+    "quelle": "zink-2024-besuchermonitoring-nlp-bayerischer-wald-2023",
+    "fundstelle": "S. 8 und Tab. 1 S. 10; eigene Rechnung",
+    "status": "belegt",
+    "anmerkung": "12.028 am 3.10. gegenüber 1.015.000/365"
+  },
+  {
+    "id": "bes-monat-juli-anteil-nlp-eifel",
+    "groesse": "Anteil des Juli an den Jahresbesuchen je Zählstelle",
+    "spanne": [
+      8.5,
+      17.9
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2022,
+    "geltung": "Nationalpark Eifel",
+    "quelle": "tuerk-2024-soem-nationalpark-eifel-2022-2023",
+    "fundstelle": "S. 11, Tab. 7",
+    "status": "belegt",
+    "anmerkung": "Ausreißer Wahlerscheid 3,1 %"
+  },
+  {
+    "id": "bes-monat-dezember-anteil-nlp-eifel",
+    "groesse": "Anteil des Dezember an den Jahresbesuchen je Zählstelle",
+    "spanne": [
+      0.5,
+      7.5
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2022,
+    "geltung": "Nationalpark Eifel",
+    "quelle": "tuerk-2024-soem-nationalpark-eifel-2022-2023",
+    "fundstelle": "S. 11, Tab. 7",
+    "status": "belegt",
+    "anmerkung": "meist 2–5 %"
+  },
+  {
+    "id": "bes-monatsgang-nlp-bw-2023",
+    "groesse": "Monatsanteile der Zählungen Mai bis September",
+    "spanne": [
+      11,
+      14
+    ],
+    "einheit": "%/Monat",
+    "bezugsjahr": 2023,
+    "geltung": "Nationalpark Bayerischer Wald",
+    "quelle": "zink-2024-besuchermonitoring-nlp-bayerischer-wald-2023",
+    "fundstelle": "S. 8, Abb. 2 (abgelesen)",
+    "status": "schaetzung",
+    "anmerkung": "März, November, Dezember je rund 3 %; aus Grafik abgelesen"
+  },
+  {
+    "id": "bes-tagesgang-mittag-anteil-nlp-eifel",
+    "groesse": "Anteil der Tageseintritte je Stunde zwischen 11 und 15 Uhr",
+    "spanne": [
+      13,
+      14
+    ],
+    "einheit": "%/h",
+    "bezugsjahr": 2023,
+    "geltung": "Nationalpark Eifel",
+    "quelle": "tuerk-2024-soem-nationalpark-eifel-2022-2023",
+    "fundstelle": "S. 14, Abb. 7 (abgelesen)",
+    "status": "schaetzung",
+    "anmerkung": "9 Uhr ~4, 10 Uhr ~9–10, 16 Uhr ~7, 18 Uhr ~3 %; nach 19 Uhr kaum"
+  },
+  {
+    "id": "bes-anteil-nacht-greifswald",
+    "groesse": "Anteil der Bewegungen außerhalb 9–19 Uhr",
+    "spanne": [
+      12.2,
+      15.4
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "NSG Eldena, Greifswald",
+    "quelle": "staab-2021-besucherzaehlung-kamera-eldena",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Druckmatte Hauptzugang, hinein/hinaus"
+  },
+  {
+    "id": "bes-lockdown-zuwachs-bonn-2020",
+    "groesse": "Zunahme der täglichen Zählungen im ersten Corona-Lockdown",
+    "wert": 140,
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Kottenforst bei Bonn",
+    "quelle": "derks-2020-besucherboom-kottenforst",
+    "fundstelle": "Abschnitt 3.2.1",
+    "status": "belegt",
+    "anmerkung": "„almost 140 %“"
+  },
+  {
+    "id": "bes-gesamtbesuche-nlp-eifel-2023",
+    "groesse": "Besuche im Nationalpark Eifel je Jahr",
+    "wert": 1381088,
+    "einheit": "Besuche/a",
+    "bezugsjahr": 2023,
+    "geltung": "Nationalpark Eifel",
+    "quelle": "tuerk-2024-soem-nationalpark-eifel-2022-2023",
+    "fundstelle": "S. 57, Tab. 17",
+    "status": "belegt",
+    "anmerkung": "01.05.2022–30.04.2023; 2014/15 rund 1,6-mal weniger"
+  },
+  {
+    "id": "bes-besuchstage-nlp-hainich-2007",
+    "groesse": "Besuchstage im Nationalpark Hainich",
+    "wert": 290000,
+    "einheit": "Besuchstage/a",
+    "bezugsjahr": 2007,
+    "geltung": "Nationalpark Hainich",
+    "quelle": "job-2016-bfn-skripten-431-nationalparktourismus",
+    "fundstelle": "S. 24, Tab. 7",
+    "status": "belegt",
+    "anmerkung": "davon 119.000 mit enger Nationalparkbindung (Tab. 8)"
+  },
+  {
+    "id": "bes-besucher-nlp-hainich-2008",
+    "groesse": "Gezählte Besucher im Nationalpark Hainich",
+    "wert": 305000,
+    "einheit": "Besucher/a",
+    "bezugsjahr": 2008,
+    "geltung": "Nationalpark Hainich",
+    "quelle": "nlp-hainich-2009-pm-besucher-2008",
+    "fundstelle": "Pressemitteilung, Abs. 1",
+    "status": "belegt",
+    "anmerkung": "58 % am Baumkronenpfad; Spitzenmonat Oktober; Methode nicht beschrieben"
+  },
+  {
+    "id": "bes-ankuenfte-reisegebiet-thueringer-wald-2023",
+    "groesse": "Gästeankünfte in Beherbergungsbetrieben, Reisegebiet Thüringer Wald",
+    "wert": 1216436,
+    "einheit": "Ankünfte/a",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen, Reisegebiet Thüringer Wald",
+    "quelle": "tls-2024-jahrbuch-tourismus-reisegebiete-2023",
+    "fundstelle": "S. 279, Tab. 16",
+    "status": "belegt",
+    "anmerkung": "3.833.807 Übernachtungen, 3,2 Tage; Betriebe ab 10 Betten"
+  },
+  {
+    "id": "bes-ankuenfte-reisegebiet-wartburg-hainich-2023",
+    "groesse": "Gästeankünfte in Beherbergungsbetrieben, Welterberegion Wartburg-Hainich",
+    "wert": 499195,
+    "einheit": "Ankünfte/a",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen, Reisegebiet Wartburg-Hainich",
+    "quelle": "tls-2024-jahrbuch-tourismus-reisegebiete-2023",
+    "fundstelle": "S. 279, Tab. 16",
+    "status": "belegt",
+    "anmerkung": "1.194.460 Übernachtungen, 2,4 Tage"
+  },
+  {
+    "id": "bes-langlauftage-thueringer-wald-2022",
+    "groesse": "Tage mit möglichem Langlauf im Mittel der Wintersportorte",
+    "wert": 40.3,
+    "einheit": "d/Saison",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringer Wald, 30 Orte",
+    "quelle": "rvtw-2023-wintersportbericht-2021-2022",
+    "fundstelle": "S. 8",
+    "status": "belegt",
+    "anmerkung": "10-jähriges Mittel 49,9; Oberhof 87"
+  },
+  {
+    "id": "bes-buendelung-hauptziel-nlp",
+    "groesse": "Anteil der Gesamtbesucher am meistbesuchten Standort eines Wald-Nationalparks",
+    "spanne": [
+      53.7,
+      75.8
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Deutsche Wald-Nationalparke",
+    "quelle": "job-2016-bfn-skripten-431-nationalparktourismus",
+    "fundstelle": "S. 11, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Bastei, Königssee, Königsstuhl; Hainich 2008: 58 % Baumkronenpfad (nlp-hainich-2009-pm-besucher-2008)"
+  },
+  {
+    "id": "bes-schwelle-saeuger-median",
+    "groesse": "Median der Abstandsschwelle, ab der Säugetiere auf Erholungsnutzung reagieren",
+    "wert": 77.5,
+    "einheit": "m",
+    "bezugsjahr": 2021,
+    "geltung": "Literaturübersicht, überwiegend Nordamerika",
+    "quelle": "dertien-2021-schwellen-erholung-wildtiere",
+    "fundstelle": "S. 58",
+    "status": "belegt",
+    "anmerkung": "Mittelwert 151,1 m; Spanne 50 m (kleine Nager) bis 1000 m (große Huftiere), S. 51"
+  },
+  {
+    "id": "bes-schwelle-voegel-median",
+    "groesse": "Median der Abstandsschwelle, ab der Vögel auf Erholungsnutzung reagieren",
+    "wert": 80.0,
+    "einheit": "m",
+    "bezugsjahr": 2021,
+    "geltung": "Literaturübersicht, überwiegend Nordamerika",
+    "quelle": "dertien-2021-schwellen-erholung-wildtiere",
+    "fundstelle": "S. 58",
+    "status": "belegt",
+    "anmerkung": "Mittelwert 112,1 m; Greifvögel um 400 m und mehr"
+  },
+  {
+    "id": "bes-schwelle-saeuger-wandern-median",
+    "groesse": "Median der Störschwelle für Säuger bei reinem Wandern",
+    "wert": 40,
+    "einheit": "m",
+    "bezugsjahr": 2021,
+    "geltung": "Literaturübersicht",
+    "quelle": "dertien-2021-schwellen-erholung-wildtiere",
+    "fundstelle": "S. 58",
+    "status": "belegt",
+    "anmerkung": "gemischte nicht motorisierte Nutzung 100 m; Unterschiede nicht signifikant"
+  },
+  {
+    "id": "bes-rotwild-abstand-weg-belebt",
+    "groesse": "Mittlerer Abstand von Rothirschen zu einem Wanderweg an belebten Tagen (rund 204 Wanderer)",
+    "wert": 371,
+    "einheit": "m",
+    "bezugsjahr": 2009,
+    "geltung": "Schottische Highlands, offene Heide, Mai–Juni",
+    "quelle": "sibbald-2011-rotwild-wanderer-schottland",
+    "fundstelle": "S. 817",
+    "status": "belegt",
+    "anmerkung": "ruhige Tage (49 Wanderer) 286 m"
+  },
+  {
+    "id": "bes-rotwild-nachweise-ruhig-belebt-faktor",
+    "groesse": "Faktor der Rotwildnachweise in ruhigen gegenüber belebten Stunden (>8 Wanderer/h) am Wanderweg",
+    "wert": 2.2,
+    "einheit": "Faktor",
+    "bezugsjahr": 2019,
+    "geltung": "Schottische Highlands, Kamerafallen 25–150 m vom Weg",
+    "quelle": "marion-2021-rotwild-wanderer-schottland",
+    "fundstelle": "Tab. 3 (Schätzer 0,793)",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rücktransformation exp(0,793); Abstand 150 m gegenüber 25 m: exp(0,704) ≈ 2,0"
+  },
+  {
+    "id": "bes-rotwild-meidung-weg-mindestabstand",
+    "groesse": "Abstand, über den die Meidung eines Wanderwegs durch Rotwild hinausreicht",
+    "wert": 75,
+    "einheit": "m",
+    "bezugsjahr": 2019,
+    "geltung": "Schottische Highlands",
+    "quelle": "marion-2021-rotwild-wanderer-schottland",
+    "fundstelle": "Diskussion",
+    "status": "belegt",
+    "anmerkung": "Untergrenze; andere schottische Studien 100–250 m (sekundär)"
+  },
+  {
+    "id": "bes-wildschwein-fluchtdistanz-stadt",
+    "groesse": "Mittlere Fluchtdistanz von Stadtwildschweinen gegenüber Menschen",
+    "wert": 31.0,
+    "spanne": [
+      16.4,
+      45.5
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2017,
+    "geltung": "Berlin, Stadt; n = 5",
+    "quelle": "stillfried-2017-stadtwildschwein-berlin",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Spanne = 95-%-Vertrauensbereich"
+  },
+  {
+    "id": "bes-wildschwein-fluchtdistanz-land",
+    "groesse": "Mittlere Fluchtdistanz von Wildschweinen im Umland gegenüber Menschen",
+    "wert": 92.5,
+    "einheit": "m",
+    "bezugsjahr": 2017,
+    "geltung": "Brandenburg/Berliner Umland; n = 6",
+    "quelle": "stillfried-2017-stadtwildschwein-berlin",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Vertrauensbereich wegen zensierter Daten nicht berechenbar"
+  },
+  {
+    "id": "bes-auerhuhn-meidung-mtb-sommer",
+    "groesse": "Mittlerer Meidungsabstand des Auerhuhns zu Mountainbike-Strecken im Sommer",
+    "wert": 144.7,
+    "spanne": [
+      60.0,
+      1091.5
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2018,
+    "geltung": "Schwarzwald",
+    "quelle": "coppes-2018-diss-freizeit-wildtiere",
+    "fundstelle": "PDF-S. 66",
+    "status": "belegt",
+    "anmerkung": "Spanne = 95-%-Vertrauensbereich"
+  },
+  {
+    "id": "bes-auerhuhn-meidung-winterinfrastruktur",
+    "groesse": "Mittlerer Meidungsabstand des Auerhuhns zu Wintersport-Infrastruktur",
+    "wert": 319.5,
+    "spanne": [
+      35.8,
+      327.1
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2018,
+    "geltung": "Schwarzwald",
+    "quelle": "coppes-2018-diss-freizeit-wildtiere",
+    "fundstelle": "PDF-S. 66",
+    "status": "belegt",
+    "anmerkung": "Spanne = 95-%-Vertrauensbereich wie in der Quelle angegeben"
+  },
+  {
+    "id": "bes-auerhuhn-stoerflaechenanteil-schwelle",
+    "groesse": "Anteil der Fläche innerhalb 145 m um Erholungsinfrastruktur, ab dem Auerhuhndichten deutlich sinken",
+    "wert": 50,
+    "einheit": "%",
+    "bezugsjahr": 2018,
+    "geltung": "Schwarzwald, 13 Gebiete, 13 Jahre",
+    "quelle": "coppes-2018-diss-freizeit-wildtiere",
+    "fundstelle": "PDF-S. 106–112",
+    "status": "belegt"
+  },
+  {
+    "id": "bes-hund-voegel-abundanzrueckgang",
+    "groesse": "Rückgang der Vogelindividuen nach einem Spaziergang mit angeleintem Hund",
+    "wert": 41,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Wälder bei Sydney, Kurzzeitwirkung",
+    "quelle": "banks-bryant-2007-hunde-voegel",
+    "fundstelle": "S. 611–612, Abb. 1",
+    "status": "belegt",
+    "anmerkung": "Artenzahl −35 %; ohne Hund weniger als die Hälfte der Wirkung"
+  },
+  {
+    "id": "bes-birkhuhn-stresshormon-anstieg-tag",
+    "groesse": "Anstieg der Stresshormon-Metaboliten je Tag bei täglichem Aufscheuchen",
+    "wert": 20,
+    "einheit": "%/Tag",
+    "bezugsjahr": 2004,
+    "geltung": "Schweizer Alpen, 3 Vögel",
+    "quelle": "arlettaz-2007-birkhuhn-freeride-stress",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "nach 3 Tagen +60 %"
+  },
+  {
+    "id": "bes-wegedichte-lebensraumblockade",
+    "groesse": "Wegedichte, ab der Wegenetze als Lebensraumblockade für Wild wirken",
+    "wert": 3,
+    "einheit": "km/km²",
+    "bezugsjahr": 2001,
+    "geltung": "Mitteleuropa, Übersichtsbeitrag",
+    "quelle": "georgii-2001-freizeit-jagd-wildtiere",
+    "fundstelle": "S. 42",
+    "status": "schaetzung",
+    "anmerkung": "als Beispielwert genannt (mehr als 3 km auf 100 ha), ohne Herleitung"
+  },
+  {
+    "id": "bes-gestoerte-flaeche-anteil-wintertal",
+    "groesse": "Anteil der durch Wintertourismus gestörten Fläche eines Alpentals bei 20 % direkt genutzter Fläche",
+    "wert": 75,
+    "einheit": "%",
+    "bezugsjahr": 1999,
+    "geltung": "Angertal bei Bad Gastein, >1000 ha",
+    "quelle": "reimoser-1999-schalenwild-wintersport",
+    "fundstelle": "S. 42",
+    "status": "belegt"
+  },
+  {
+    "id": "bes-trail-breite-nutzung",
+    "groesse": "Median der Wegbreite bei geringer, mittlerer und hoher Nutzung",
+    "spanne": [
+      63.5,
+      114.3
+    ],
+    "einheit": "cm",
+    "bezugsjahr": 2016,
+    "geltung": "Rocky Mountain National Park",
+    "quelle": "svajda-2016-trail-monitoring-rmnp",
+    "fundstelle": "S. 121, Tab. 4",
+    "status": "belegt",
+    "anmerkung": "mittel 96,5 cm; Erosionsquerschnitt 251,6/393,5/574,2 cm²"
+  },
+  {
+    "id": "bes-trail-informell-anteil-laenge",
+    "groesse": "Länge informeller gegenüber offizieller Mountainbike-Trails in einem stadtnahen Schutzgebiet",
+    "wert": 33.7,
+    "einheit": "km",
+    "bezugsjahr": 2024,
+    "geltung": "Nerang-Nationalpark, Australien, 1659 ha",
+    "quelle": "smith-pickering-2025-mtb-trails-nerang",
+    "fundstelle": "Zusammenfassung",
+    "status": "belegt",
+    "anmerkung": "offiziell 31,4 km; offizielle Trails sechsmal stärker genutzt"
+  },
+  {
+    "id": "bes-mtb-nutzung-illegale-trails-de-oft",
+    "groesse": "Anteil deutscher Mountainbiker, die oft nicht genehmigte Trails fahren",
+    "wert": 53.6,
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Online-Umfrage Europa, deutsche Teilstichprobe, nicht repräsentativ",
+    "quelle": "campbell-2021-mountainbiker-europa-umfrage",
+    "fundstelle": "Tab. 4",
+    "status": "belegt",
+    "anmerkung": "gelegentlich 34,1 %, nie 7,7 %"
+  },
+  {
+    "id": "bes-brand-allgemeinheit-anteil-de",
+    "groesse": "Anteil der Waldbrände durch die Allgemeinheit (Camper, Besucher, Kinder) an allen Waldbränden",
+    "wert": 13.8,
+    "spanne": [
+      12.0,
+      15.6
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, 2018–2025, alle Besitzarten",
+    "quelle": "ble-2011-2025-waldbrandstatistik-reihe",
+    "fundstelle": "Übersicht 2 B und 2 D der Jahre 2018–2025",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung 1430 von 10333; Spanne = Einzeljahre; 56,7 % der fahrlässigen Brände"
+  },
+  {
+    "id": "bes-brand-allgemeinheit-anteil-th",
+    "groesse": "Anteil der Waldbrände durch die Allgemeinheit an allen Waldbränden in Thüringen",
+    "wert": 9.5,
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, 2018–2025",
+    "quelle": "ble-2011-2025-waldbrandstatistik-reihe",
+    "fundstelle": "Übersicht 2 B und 2 D der Jahre 2018–2025",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung 32 von 336; 67,9 % Ursache unbekannt; Anteil an Bränden mit bekannter Ursache 29,6 %"
+  },
+  {
+    "id": "bes-brand-allgemeinheit-anzahl-th-jahr",
+    "groesse": "Waldbrände durch die Allgemeinheit je Jahr in Thüringen",
+    "spanne": [
+      0,
+      11
+    ],
+    "einheit": "Brände/Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, 2018–2025",
+    "quelle": "ble-2011-2025-waldbrandstatistik-reihe",
+    "fundstelle": "Übersicht 2 D",
+    "status": "belegt",
+    "anmerkung": "Mittel 4,0 (eigene Rechnung); Fläche je Jahr 0–7,10 ha"
+  },
+  {
+    "id": "bes-stoerung-andere-gruppe-heute",
+    "groesse": "Anteil der Waldbesucher, die sich am Befragungstag durch die jeweils andere Nutzergruppe (Rad bzw. Fuß) gestört fühlten",
+    "spanne": [
+      2.6,
+      2.7
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Baden-Württemberg, Schwarzwald und Schwäbische Alb, Wochenenden Sep–Okt",
+    "quelle": "koep-2019-begegnungen-im-wald",
+    "fundstelle": "Abschnitt Störungen, Abb. 5",
+    "status": "belegt",
+    "anmerkung": "Rückschau 10,9–11,2 %; Störung insgesamt am Tag 7 %"
+  },
+  {
+    "id": "bes-stoerung-wanderer-durch-mtb-schmale-wege",
+    "groesse": "Anteil der Wanderer, die sich am Befragungstag auf schmalen Wegen durch Mountainbiker zumindest etwas gestört fühlten",
+    "wert": 27,
+    "spanne": [
+      11,
+      45
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2011,
+    "geltung": "Schwarzwald, 10 bewusst konfliktträchtige Standorte, Sommerwochenenden",
+    "quelle": "schraml-2014-walderholung-bike-schwarzwald",
+    "fundstelle": "S. 16–17, Abb. 5; Spanne S. 20, Tab. 4",
+    "status": "belegt",
+    "anmerkung": "umgekehrt Biker durch Wanderer 21 %"
+  },
+  {
+    "id": "bes-crowding-grenze-begegnungen",
+    "groesse": "Zahl der Begegnungen je Waldbesuch, ab der die meisten Besucher es als zu viel empfinden",
+    "wert": 25,
+    "einheit": "Personen",
+    "bezugsjahr": 2017,
+    "geltung": "Baden-Württemberg",
+    "quelle": "koep-2019-begegnungen-im-wald",
+    "fundstelle": "Abschnitt Crowding",
+    "status": "belegt",
+    "anmerkung": "„mehr als 25 Personen“"
+  },
+  {
+    "id": "bes-wamos-gestoert-teilweise-oder-ja",
+    "groesse": "Anteil der Schweizer Waldbesucher, die sich durch andere Leute oder Aktivitäten teilweise oder ganz gestört fühlen",
+    "wert": 46.3,
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Schweiz, repräsentativ",
+    "quelle": "bafu-2022-wamos3-wald-sicht-bevoelkerung",
+    "fundstelle": "S. 35, Abb. 21",
+    "status": "belegt",
+    "anmerkung": "teilweise 41,8 % + ja 4,5 % (eigene Summe); 2010: 26,1 %"
+  },
+  {
+    "id": "bes-leinenverstoesse-jagdbehoerden-th",
+    "groesse": "Von unteren Jagdbehörden registrierte Verstöße gegen das Freilaufverbot für Hunde im Jagdbezirk",
+    "wert": 26,
+    "einheit": "Fälle in 5 Jahren",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, 2018–2022, nur behördlich bekannte Fälle",
+    "quelle": "tlt-2023-drs-7-7257-leinenpflicht-hunde",
+    "fundstelle": "S. 2 und Anlage",
+    "status": "belegt",
+    "anmerkung": "Forstbehördliche Fälle nach ThürWaldG nicht statistisch erfasst"
+  },
+  {
+    "id": "bes-mtb-entgelt-tirol",
+    "groesse": "Vertragsentgelt an Grundeigentümer für Mountainbike-Routen (Voraussetzung für Landesbeitrag)",
+    "spanne": [
+      0.2,
+      0.6
+    ],
+    "einheit": "€/lfm·a",
+    "bezugsjahr": 2026,
+    "geltung": "Tirol, Mountainbike-Modell",
+    "quelle": "land-tirol-2026-foerderung-mountainbike",
+    "fundstelle": "Förderseite, Abschnitt Förderhöhe",
+    "status": "belegt",
+    "anmerkung": "neue Singletrails bis 1,90 €/lfm·a nach Waldwertberechnung"
+  },
+  {
+    "id": "bes-mtb-landesbeitrag-tirol-route",
+    "groesse": "Landesbeitrag je Laufmeter Mountainbike-Route",
+    "wert": 0.2,
+    "einheit": "€/lfm·a",
+    "bezugsjahr": 2024,
+    "geltung": "Tirol",
+    "quelle": "land-tirol-2024-pm-mountainbike-abgeltung",
+    "fundstelle": "Pressemeldung 14.03.2024",
+    "status": "belegt",
+    "anmerkung": "vorher 0,12 € (seit 2017); Singletrails 0,30 €"
+  },
+  {
+    "id": "bes-mtb-richtsatz-kaernten",
+    "groesse": "Mindest-Richtsatz Nutzungsentgelt Mountainbike-Wege und Trails",
+    "wert": 0.37,
+    "einheit": "€/lfm·a",
+    "bezugsjahr": 2024,
+    "geltung": "Kärnten",
+    "quelle": "ktn-2024-mtb-mustervertrag",
+    "fundstelle": "Fußnote 1 zu Pkt. 3.1",
+    "status": "belegt",
+    "anmerkung": "VPI-2020-wertgesichert, Basis März 2024"
+  },
+  {
+    "id": "bes-mtb-sperrtage-ohne-kuerzung-tirol",
+    "groesse": "Eigentümer-Sperrtage je Jahr ohne Kürzung des Singletrail-Entgelts",
+    "wert": 30,
+    "einheit": "d/a",
+    "bezugsjahr": 2024,
+    "geltung": "Tirol, Musterübereinkommen Singletrail",
+    "quelle": "land-tirol-2023-musteruebereinkommen-singletrail",
+    "fundstelle": "Pkt. II Abs. 7",
+    "status": "belegt",
+    "anmerkung": "Einzelsperre höchstens 10 Tage; Kärnten: 6 Wochen"
+  },
+  {
+    "id": "bes-ranger-kosten-stelle-ni",
+    "groesse": "Veranschlagte Personalkosten je Rangerstelle (E 7)",
+    "wert": 46385,
+    "einheit": "€/a",
+    "bezugsjahr": 2015,
+    "geltung": "Niedersachsen, Nationalpark Wattenmeer",
+    "quelle": "ni-lt-2015-drs-17-3295-ranger-wattenmeer",
+    "fundstelle": "Antwort zu 4",
+    "status": "belegt",
+    "anmerkung": "Haushaltsansatz; 11 Stellen + Sach- und Fahrzeugkosten ≈ 628.000 €"
+  },
+  {
+    "id": "bes-ranger-foerderpauschale-by",
+    "groesse": "Förderpauschale Personalkosten je Vollzeit-Naturpark-Ranger",
+    "wert": 70000,
+    "einheit": "€/a",
+    "bezugsjahr": 2025,
+    "geltung": "Bayern, LNPR Nr. 5.1.2",
+    "quelle": "bylt-2025-drs-19-6556-ranger-frankenwald",
+    "fundstelle": "S. 2",
+    "status": "belegt",
+    "anmerkung": "Förderung, nicht Ist-Kosten"
+  },
+  {
+    "id": "bes-veranstaltung-entgelt-min-sachsen",
+    "groesse": "Mindestentgelt für entgeltpflichtige Sportveranstaltung im Staatswald",
+    "wert": 50,
+    "einheit": "€",
+    "bezugsjahr": 2020,
+    "geltung": "Sachsen, Staatswald",
+    "quelle": "sachsenforst-lsb-2020-krv-sportveranstaltungen",
+    "fundstelle": "Anlage 7 Nr. 1",
+    "status": "belegt",
+    "anmerkung": "zzgl. USt.; LSB-Vereine unter 200 Teilnehmenden frei"
+  },
+  {
+    "id": "bes-veranstaltung-entgelt-anteil-sachsen",
+    "groesse": "Entgelt bei Veranstaltungseinnahmen über 500 € (Richtwert)",
+    "wert": 10,
+    "einheit": "% der Einnahmen",
+    "bezugsjahr": 2020,
+    "geltung": "Sachsen, Staatswald",
+    "quelle": "sachsenforst-lsb-2020-krv-sportveranstaltungen",
+    "fundstelle": "Anlage 7 Nr. 2",
+    "status": "belegt",
+    "anmerkung": "anteilig bei nur teilweiser Staatswaldnutzung"
+  },
+  {
+    "id": "bes-veranstaltung-pauschale-hessen",
+    "groesse": "Kostenpauschale Veranstaltungen im Staatswald (mit Kfz / forstamtsübergreifend / groß)",
+    "spanne": [
+      60,
+      250
+    ],
+    "einheit": "€ brutto",
+    "bezugsjahr": 2016,
+    "geltung": "Hessen, Staatswald",
+    "quelle": "erdel-2023-rechtsgutachten-wanderveranstaltungen-hessen",
+    "fundstelle": "S. 2",
+    "status": "schaetzung",
+    "anmerkung": "sekundär: Gutachten zitiert HessenForst GA 04/2016; 60 / 100 / 250 €; Geltung heute offen"
+  },
+  {
+    "id": "bes-ol-grosslaeufe-je-gebiet",
+    "groesse": "Höchstzahl großer Orientierungsläufe (> 100 Teilnehmende) im selben Gebiet",
+    "wert": 1,
+    "einheit": "je Kalenderjahr",
+    "bezugsjahr": 2026,
+    "geltung": "Kanton Solothurn",
+    "quelle": "so-2026-vereinbarung-wald-wild-ol",
+    "fundstelle": "Abschn. C 3.8–3.9",
+    "status": "belegt",
+    "anmerkung": "höchstens 2 in 3 Jahren; Sperrzeit 16.4.–15.6."
+  },
+  {
+    "id": "bes-waldpaedagogik-honorar-termin",
+    "groesse": "Honorar je waldpädagogischem Termin (3 Zeitstunden)",
+    "wert": 300,
+    "einheit": "€ inkl. MwSt.",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland, SDW-Projekte",
+    "quelle": "sdw-2026-ausschreibung-honorarkraefte-waldpaedagogik",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "inkl. Vor- und Nachbereitung; Fahrtkosten 0,20 €/km bis 55 €"
+  },
+  {
+    "id": "bes-erholungswald-zuschlag-kw-by",
+    "groesse": "Mehrbelastungsausgleich-Zuschlag Erholungswald Stufe I (Körperschaftswald)",
+    "wert": 10,
+    "einheit": "€/ha·a",
+    "bezugsjahr": 2023,
+    "geltung": "Bayern, Körperschaftswald",
+    "quelle": "gvbl-by-2023-kwaldv-anlage-2-mehrbelastungsausgleich",
+    "fundstelle": "Anlage 2, Tabelle Zeile 3 mit Fußnote 2",
+    "status": "belegt",
+    "anmerkung": "zusätzlich zu 10 €/ha Grundbetrag"
+  },
+  {
+    "id": "bes-belastung-schutz-erholung-pw",
+    "groesse": "Belastung aus Schutz- und Erholungsfunktion, Privatwald ≥ 200 ha",
+    "wert": 45.03,
+    "einheit": "€/ha·a",
+    "bezugsjahr": 2011,
+    "geltung": "Deutschland",
+    "quelle": "doeg-2016-belastungen-schutz-erholung",
+    "fundstelle": "Abstract; S. 84",
+    "status": "belegt",
+    "anmerkung": "Körperschaftswald 52,03 €/ha·a; Erholungsanteil an Mindererträgen 30 % (PW) / 35 % (KW)"
+  },
+  {
+    "id": "bes-pb3-aufwand-kw",
+    "groesse": "Verbuchter Aufwand Produktbereich 3 (Erholung, Umweltbildung), Körperschaftswald",
+    "spanne": [
+      10.34,
+      13.82
+    ],
+    "einheit": "€/ha·a",
+    "bezugsjahr": 2011,
+    "geltung": "Deutschland, TBN-Betriebe ≥ 200 ha, 2003–2011",
+    "quelle": "doeg-2016-belastungen-schutz-erholung",
+    "fundstelle": "Anhang 1, S. 88",
+    "status": "belegt",
+    "anmerkung": "2011: 12,59 €/ha; Privatwald 2011: 4,64 €/ha, davor 0,62–1,35"
+  },
+  {
+    "id": "bes-zb-waldbesucher",
+    "groesse": "Mittlere Zahlungsbereitschaft für wohnortnahe Walderholung (Waldbesucher)",
+    "wert": 48.64,
+    "einheit": "€/Person·a",
+    "bezugsjahr": 2023,
+    "geltung": "Deutschland",
+    "quelle": "kempe-2026-thuenen-wp300-waldleistungen",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Nichtbesucher 25,61 €; 2011: 32,27 / 11,50 €"
+  },
+  {
+    "id": "bes-waldbesucheranteil",
+    "groesse": "Anteil der Bevölkerung mit mindestens einem Waldbesuch im Jahr",
+    "wert": 89.1,
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Deutschland",
+    "quelle": "kempe-2026-thuenen-wp300-waldleistungen",
+    "fundstelle": "Kap. 2.3.3",
+    "status": "belegt",
+    "anmerkung": "je Kreis 86,7–94,4 %"
+  },
+  {
+    "id": "bes-erholungswert-de",
+    "groesse": "Wert der Naherholung im Wald, Deutschland gesamt",
+    "wert": 3.9,
+    "einheit": "Mrd. €/a",
+    "bezugsjahr": 2023,
+    "geltung": "Deutschland",
+    "quelle": "kempe-2026-thuenen-wp300-waldleistungen",
+    "fundstelle": "Tab. 9",
+    "status": "belegt",
+    "anmerkung": "2011–13 inflationsbereinigt 2,8 (Tab. 9) bzw. 2,9 Mrd. (Text); Elsasser 2021: 2,4 Mrd. nominal"
+  },
+  {
+    "id": "bes-erholungswert-kreis-km2",
+    "groesse": "Erholungsnutzen je km², Spanne der Kreise",
+    "spanne": [
+      1,
+      68
+    ],
+    "einheit": "Tsd. €/km²·a",
+    "bezugsjahr": 2011,
+    "geltung": "Deutschland, Landkreise",
+    "quelle": "elsasser-2021-forest-ecosystem-services-germany",
+    "fundstelle": "Kap. 3.3, S. 19",
+    "status": "belegt",
+    "anmerkung": "Mittel 9,9; zwei Drittel der Kreise < 10; Bezugsfläche im Text nicht eindeutig"
+  },
+  {
+    "id": "bes-leine-missachtung-wildruhezone",
+    "groesse": "Anteil der Hundehalter, die die Leinenpflicht in einer Wildruhezone missachten",
+    "wert": 80,
+    "einheit": "%",
+    "bezugsjahr": 2019,
+    "geltung": "Appenzell Ausserrhoden, Wildruhezone (ein Gebiet)",
+    "quelle": "graf-2019-erfolgskontrolle-wildruhezone-appenzell",
+    "fundstelle": "S. 10",
+    "status": "belegt",
+    "anmerkung": "„rund 80 %“, Stichprobengröße nicht angegeben"
+  },
+  {
+    "id": "bes-leine-eifel",
+    "groesse": "Anteil angeleinter Hunde im Nationalpark",
+    "wert": 87.2,
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Nationalpark Eifel",
+    "quelle": "tuerk-2024-soem-nationalpark-eifel-2022-2023",
+    "fundstelle": "Kap. 4.7.4",
+    "status": "belegt",
+    "anmerkung": "ca. 5 Prozentpunkte mehr als 2014/15"
+  },
+  {
+    "id": "bes-wegeverlassen-eifel",
+    "groesse": "Anteil Besucher, die ab und zu die Wege verlassen",
+    "wert": 21.9,
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Nationalpark Eifel",
+    "quelle": "tuerk-2024-soem-nationalpark-eifel-2022-2023",
+    "fundstelle": "Tab. 37",
+    "status": "belegt",
+    "anmerkung": "Einheimische 31,3 %, Touristen 18,6 %; 2014/15 23,2 %; n = 544"
+  },
+  {
+    "id": "bes-birkhuhn-balzende-stoerung",
+    "groesse": "Verkürzung der Birkhuhnbalz an Tagen mit menschlicher Anwesenheit",
+    "wert": 20,
+    "einheit": "min",
+    "bezugsjahr": 2019,
+    "geltung": "Appenzell Ausserrhoden, ein Balzplatz",
+    "quelle": "graf-2019-erfolgskontrolle-wildruhezone-appenzell",
+    "fundstelle": "S. 7–8",
+    "status": "belegt",
+    "anmerkung": "Balzende im Mittel 06:59 statt 07:53 Uhr; keine Rückkehr nach Störung"
+  },
+  {
+    "id": "bes-wildschutzgebiet-mindestflaeche-mtb-projekt",
+    "groesse": "Geforderte Mindestgröße eines störungsarmen Wildschutzgebiets als Ausgleich für ein Mountainbike-Projekt (kleinste Teilfläche)",
+    "wert": 1000,
+    "spanne": [
+      100,
+      1000
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 2021,
+    "geltung": "Bayern, ein Mittelgebirgsprojekt (Auerhuhn, Luchs, Wildkatze, Schwarzstorch)",
+    "quelle": "vg-bayreuth-2023-b-4-k-21-888-radfahrverbot",
+    "fundstelle": "Tatbestand (Wiedergabe von UVP- und Artenschutzbericht)",
+    "status": "schaetzung",
+    "anmerkung": "Gutachterforderung im Einzelfall; kleinste Teilfläche 100 ha; Radfahrverbot 1.2.–15.7.; Allgemeinverfügung wegen Unbestimmtheit aufgehoben"
+  },
+  {
+    "id": "bes-mtb-kollision-geschwindigkeit-zu-hoch",
+    "groesse": "Geschwindigkeit eines Mountainbikers bei Annäherung von hinten an Fußgänger, die ein Gericht als zu hoch wertete",
+    "wert": 25,
+    "einheit": "km/h",
+    "bezugsjahr": 2026,
+    "geltung": "Sachsen-Anhalt, ausgewiesene MTB-Forststraße, Einzelfall",
+    "quelle": "olg-lsa-2026-2-u-39-25-mountainbike",
+    "fundstelle": "Leitsatz 2; Gründe B I.2 c",
+    "status": "belegt",
+    "anmerkung": "Gericht setzt Fußgänger mit 4–5 km/h an; Radfahrer trug den Schaden allein"
+  }
+]

@@ -150,6 +150,7 @@ Einzelheiten in [wegebau-und-wegeunterhaltung](../verfahren/wegebau-und-wegeunte
 - **Kosten je Fläche:** Der Aufwand für Erholung und Umweltbildung betrug 2024 je ha Holzboden 28 € im Staatswald, 32 € im Körperschaftswald und 3 € im Privatwald ab 200 ha [bmleh-2026-tbn-forst-2024-tabellen, Tab. 1].
 - **Wanderparkplatz:** Für den Parkplatz Hörschel gab es 1,61 Mio. € GRW-Zuschuss (2023); Gesamtkosten und Größe sind nicht genannt [tlt-2025-drs-8-1462-rennsteig, S. 2].
 - **Förderung in Bayern:** Naturparke erhalten für Erholungseinrichtungen bis 50 %, für Besucherlenkung 70–90 % [stmuv-2022-lnpr] (Sätze nur aus einem Auszug gelesen).
+- **Wirkung und Einnahmen:** Belegte Wirkung von Schildern, Ruhezonen, Rangern und legalen Trails sowie Entgelte für Mountainbike-Strecken und Veranstaltungen stehen im Eintrag [Besucherlenkung](../alltag/besucherlenkung.md).
 - **Offen:** Stückpreise für Bank, Schutzhütte, Infotafel, Wegweiser, Aussichtsturm und Poller sowie deren Lebensdauer fanden sich in keiner frei lesbaren Quelle.
 
 ### Naturschutz-Bauwerke

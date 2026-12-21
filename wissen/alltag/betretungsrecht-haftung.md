@@ -60,6 +60,6 @@ Keine in den gelesenen Quellen. Offen bleibt die Haftung für vom Waldbesitzer b
 ## Offene Fragen
 
 - Geklärt am 19.12.2026: Die 1. DVOThürWaldG vom 29.08.2024 wurde im amtlichen Portal gelesen (Steckbrief `thuer-1-dvo-waldg-2024`); die Einzelheiten stehen im Eintrag `recht/laender/thueringen-betretungsrecht.md`.
-- Rechtsprechung zu Mountainbike-Trails, Geocaching und Reitern in Thüringen nicht gelesen.
+- Rechtsprechung zu Mountainbike-Trails, Geocaching und Reitern in Thüringen nicht gelesen. Teilweise ergänzt am 21.12.2026 mit Entscheidungen aus Nachbarländern (Rücksichtspflicht von Mountainbikern auf ausgewiesenen Forststraßen; aufgehobenes Radfahrverbot wegen unbestimmter Karte), siehe [Besucher im Wald](besucher-zahlen-und-wirkung.md) und [Besucherlenkung](besucherlenkung.md).
 - Kosten einer privaten Haftpflichtversicherung für Waldbesitzer nicht anbieterunabhängig belegt.
 - Geklärt am 19.12.2026: Zitiert wird jetzt die amtliche Gesamtausgabe (letzte berücksichtigte Änderung 30.12.2025).

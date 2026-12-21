@@ -72,5 +72,5 @@ Jagd verändert, wann und wo Wild frisst. Ruhe in Verjüngungsflächen bei gleic
 ## Offene Fragen
 
 - Telemetrie oder Fotofallen-Aktivität aus Thüringen.
-- Fluchtdistanzen von Reh und Rotwild bei Begegnungen mit Erholungssuchenden (nur Abstracts gefunden, siehe Bericht).
+- Fluchtdistanzen von Reh und Rotwild bei Begegnungen mit Erholungssuchenden: für Rotwild teilweise geklärt am 21.12.2026 (Wegemeidung über 75 m, 286–371 m Abstand je nach Besucherzahl; Wildschwein 31–92,5 m), für das Reh weiter offen; siehe [Besucher im Wald](../alltag/besucher-zahlen-und-wirkung.md).
 - Aktivitätskurven für Dam- und Muffelwild.
