@@ -945,3 +945,12 @@ Vier Einträge (Rechtsschutz und Streitkosten; Feinerschließungsrichtlinien im 
 - **Eigene Rechnung (Schätzung):** Prozesskosten erster Instanz; Erlös je Hektar Weihnachtsbaumkultur vor Kosten.
 - **Für Thüringen ungeregelt:** Gassenbreite, Spurtiefe und Bodenschutz nach Substrat in der Feinerschließung.
 
+## Nach der Recherche zu Bauwerken und Anlagen im Revier (21.12.2026)
+
+Ein Katalog mit 36 Objekten (jagdliche Einrichtungen, Wege und Erschließung, Betriebsgebäude, Erholung, Naturschutz), 66 Kennzahlen, 66 Quellen.
+
+- **Berichtigt:** Hochsitze brauchen nach § 36 des Thüringer Jagdgesetzes die schriftliche Einwilligung des Grundeigentümers (bisher: keine Regel bekannt); der Wortlaut ist an einer Lesefassung geprüft, der Abgleich mit der amtlichen Fassung steht aus. Nutzungsdauer von Kanzeln jetzt belegt (steuerlich 5 bzw. 10 Jahre, in der Praxis 6–12). Bauordnung: „Grundfläche“ statt „Brutto-Grundfläche“.
+- **Widersprüche, nicht aufgelöst:** Länge des Wegenetzes von ThüringenForst (rund 5.000 km gegenüber 11.100 km) und jährlich gepflegte Strecke; Neubaupreis eines Forstwegs (30 €/m gegenüber 60–109 €/m); Lebensdauer einer Holzbrücke (10 Jahre steuerlich gegenüber 30–60 Jahren); Mindestmaße des Drahtschutzes gegen Biber; Annahme von Horstplattformen durch den Schwarzstorch.
+- **Nicht belegt:** Bauzeiten fast aller Objekte; Stückpreise und Lebensdauer der Erholungsausstattung (Bank, Schutzhütte, Infotafel, Wegweiser); Brücken und Durchlässe nach Größe; Biber-Dammdrainage; deutsche Werte für Schussschneisen und Pirschwege; Kühlzelle.
+- **Zu beachten:** Lebensdauern sind amtliche Rechenwerte, keine Messungen. Viele Preise sind Hersteller- oder Listenpreise mit altem Preisstand und so gekennzeichnet.
+

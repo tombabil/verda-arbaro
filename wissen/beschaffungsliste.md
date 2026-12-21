@@ -19,7 +19,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 490**, davon 130 mit Vorrang; 154 mit DOI, 55 mit ISBN, 85 mit freier Fassung.
+**Werke gesamt: 506**, davon 135 mit Vorrang; 157 mit DOI, 60 mit ISBN, 85 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
@@ -27,37 +27,37 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Wachstum, Ertrag, Standort und Relief | 23 | 1 |
 | Boden, Wasser und Kohlenstoff | 30 | 10 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 33 | 10 |
-| Wild, Jagd, Verbiss und Schäle | 148 | 55 |
+| Wild, Jagd, Verbiss und Schäle | 151 | 55 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 38 | 6 |
-| Vögel, Klanglandschaft und akustisches Monitoring | 17 | 2 |
-| Arten, Totholz, Naturschutz und Rewilding | 54 | 14 |
-| Recht, Betrieb, Ökonomie und Holzernte | 67 | 6 |
-| Amtliche Dokumente, Daten und Landesrecht | 49 | 18 |
+| Vögel, Klanglandschaft und akustisches Monitoring | 18 | 2 |
+| Arten, Totholz, Naturschutz und Rewilding | 59 | 17 |
+| Recht, Betrieb, Ökonomie und Holzernte | 73 | 7 |
+| Amtliche Dokumente, Daten und Landesrecht | 50 | 19 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 226 |
-| teilweise bestätigt | 185 |
-| unbestätigt | 79 |
+| verifiziert | 235 |
+| teilweise bestätigt | 191 |
+| unbestätigt | 80 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 113 |
+| Bezahlschranke | 123 |
 | nur gedruckt | 95 |
-| frei, von Hand abrufbar | 151 |
-| nicht veröffentlicht | 38 |
-| Zugang ungeklärt | 93 |
+| frei, von Hand abrufbar | 153 |
+| nicht veröffentlicht | 40 |
+| Zugang ungeklärt | 95 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 89 |
-| bericht | 57 |
-| buch | 57 |
+| amtlich | 92 |
+| bericht | 59 |
+| buch | 62 |
 | buchkapitel | 14 |
 | datensatz | 13 |
 | dissertation | 15 |
-| sonstiges | 37 |
-| zeitschriftenartikel | 208 |
+| sonstiges | 40 |
+| zeitschriftenartikel | 211 |
 
 ## Legende
 
@@ -612,6 +612,18 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – DNB-Titelsatz des Heftes Jg. 61.2025, H. 1 (IDN 1367963435, ISSN 0323-8253) über die SRU-Schnittstelle der DNB; Autoren, Titel und Seiten aus einem Literaturhinweis, nicht beim Herausgeber geprüft.
   Anmerkung: Vornamen aus dem Literaturhinweis; Seitenzahlen nicht am Original geprüft.
   Suche: `"Ergebnisse des Torfmoosmonitorings in Thüringen" Eckstein Preußing 2025 Landschaftspflege und Naturschutz in Thüringen 61` · Kennung: `eckstein-preussing-2025-torfmoosmonitoring-thueringen`
+- **Forschungsgesellschaft für Straßen- und Verkehrswesen (FGSV) (2022):** Merkblatt zur Anlage von Querungshilfen für Tiere und zur Vernetzung von Lebensräumen an Straßen (M AQ). Köln: FGSV Verlag. (FGSV 261).
+  ISBN 978-3-86446-334-1 · Fundort <https://www.fgsv-verlag.de/m-aq>
+  Hindernis: Bezahlschranke (89 € (Druckausgabe) laut Verlagsseite). Wofür: Technisches Regelwerk für Amphibienleiteinrichtungen und Kleintierdurchlässe (Maße, Abstände, Unterhaltung); ersetzt nach Sekundärangabe das Merkblatt zum Amphibienschutz an Straßen (MAmS 2000).
+  Nachweis: teilweise bestätigt – Verlagsseite https://www.fgsv-verlag.de/m-aq (Titel, Ausgabe, Nummer, ISBN, Preis).
+  Anmerkung: Herausgebendes Gremium nicht auf der Verlagsseite geprüft; Ablösung des MAmS nur aus einem Vortrag (herpetofauna-nrw.de) ersichtlich.
+  Suche: `"M AQ" FGSV 261 Querungshilfen für Tiere 2022` · Kennung: `fgsv-2022-m-aq-querungshilfen`
+- **Hood, Glynnis A.; Manaloor, Varghese; Dzioba, Brendan (2018):** Mitigating infrastructure loss from beaver flooding: A cost–benefit analysis. *Human Dimensions of Wildlife* 23(2): 146–159.
+  DOI [10.1080/10871209.2017.1402223](<https://doi.org/10.1080/10871209.2017.1402223>) · ISSN 1087-1209 · Fundort <https://doi.org/10.1080/10871209.2017.1402223>
+  Hindernis: Bezahlschranke. Wofür: Einzige gefundene Kosten-Nutzen-Rechnung zu Dammdrainagen (Pond Leveler) gegenüber Dammbeseitigung; Kosten je Anlage und Wartung.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1080/10871209.2017.1402223; zitiert in der Biber-Praxisfibel Niederösterreich 2018.
+  Anmerkung: Online erschienen Dezember 2017, Heft 2018.
+  Suche: `"Mitigating infrastructure loss from beaver flooding" Hood` · Kennung: `hood-2018-beaver-flooding-cost-benefit`
 - **Kahmen, Stefanie; Poschlod, Peter; Schreiber, Karl-Friedrich (2002):** Conservation management of calcareous grasslands. Changes in plant species composition and response of functional traits during 25 years. *Biological Conservation* 104: 319–328.
   DOI [10.1016/S0006-3207(01)00197-5](<https://doi.org/10.1016/S0006-3207(01)00197-5>)
   Hindernis: Bezahlschranke. Wofür: Wirkung von Brache, Mulchen, Brennen und Beweidung auf Kalkmagerrasen über 25 Jahre (Offenhaltungsversuche); Artenverlust je Pflegevariante für die Pflegeaktionen der Simulation.
@@ -638,6 +650,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (Springer, laut OpenAlex keine freie Fassung). Wofür: Vergleich von 19 Sukzessionsreihen auf Bergbauflächen (Halden, Steinbrüche, Sand-/Kiesgruben, Torf): Zeitpunkt der Gehölzdominanz (sekundär: Wald meist nach etwa 20 Jahren) am Original prüfen.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s11356-013-1563-7; OpenAlex (is_oa false).
   Suche: `"Spontaneous vegetation succession at different central European mining sites: a comparison across seres" Prach 2013` · Kennung: `prach-2013-mining-sites-seres`
+- **Pschonny, Sandra; Leidinger, Jan; Leitl, Rudolf; Weisser, Wolfgang W. (2022):** What makes a good bat box? How box occupancy depends on box characteristics and landscape-level variables. *Ecological Solutions and Evidence* 3(1): e12136.
+  DOI [10.1002/2688-8319.12136](<https://doi.org/10.1002/2688-8319.12136>) · ISSN 2688-8319 · Fundort <https://doi.org/10.1002/2688-8319.12136>
+  Hindernis: frei, von Hand abrufbar (Open Access (CC BY 4.0), aber Verlagsseite beim Prüfabruf hinter einer Browser-Prüfung; Universitätsrepositorium ebenfalls mit Zugangsprüfung). Wofür: Peer-reviewte Belegungsraten von Fledermauskästen in bayerischen Wäldern nach Kastentyp, Gruppengröße und Landschaft; ergänzt Zahn & Hammer 2017.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/2688-8319.12136.
+  Suche: `"What makes a good bat box" Pschonny 2022` · Kennung: `pschonny-2022-bat-box-occupancy`
 - **Rosenthal, Gert (1992):** Erhaltung und Regeneration von Feuchtwiesen: Vegetationsökologische Untersuchungen auf Dauerflächen. Berlin, Stuttgart: Borntraeger. (Dissertationes Botanicae 182). S. 283 S.
   Hindernis: nur gedruckt (Buchreihe, nicht online; Bibliothek oder Fernleihe.). Wofür: Dauerflächen-Zeitreihen zu Verbrachung, Gehölzansiedlung und Regeneration von Feuchtwiesen; die Wissensbasis kennt die Ergebnisse bisher nur aus zweiter Hand (Landschaftspflegekonzept Bayern) – Zeitskalen der Zustandsübergänge im Eintrag feuchtwiesen-und-hochstaudenfluren.
   Nachweis: teilweise bestätigt – Literaturverzeichnis von Müller u. a. 1992, Tuexenia 12 (Steckbrief mueller-1992-feuchtgruenlandbrachen); Personenname bei OpenAlex (Rosenthal, Gert) mit späteren Niedermoor-Arbeiten.
@@ -677,6 +694,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Auflage und Jahr nicht geprüft; Alternative: Landmann/Rohmer Umweltrecht oder Berendes/Frenz/Müggenborg WHG.
   Suche: `Czychowski Reinhardt Wasserhaushaltsgesetz Kommentar C.H.Beck neueste Auflage` · Kennung: `czychowski-reinhardt-whg-kommentar`
+- **Dietz, Peter; Knigge, Wolfgang; Löffler, Hans (2011):** Walderschließung: Ein Lehrbuch für Studium und Praxis unter besonderer Berücksichtigung des Waldwegebaus. Remagen: Kessel.
+  ISBN 978-3-941300-39-2 · DNB <https://d-nb.info/1009937146>
+  Hindernis: Bezahlschranke (Lehrbuch im Handel; Bibliothek oder Kauf). Wofür: Standardwerk zu Bauweisen, Leistungs- und Kostengrößen des Waldwegebaus (Erdbau, Oberbau, Durchlässe, Brücken, Unterhaltung) und zur optimalen Wegedichte; Grundlage für Bauzeit- und Aufwandsgrößen je Laufmeter.
+  Nachweis: verifiziert – DNB-Katalog, IDN 1009937146 (https://d-nb.info/1009937146).
+  Anmerkung: Erstausgabe Parey, Hamburg/Berlin 1984 (DNB 840758936).
+  Suche: `Dietz Knigge Löffler Walderschließung Kessel 2011 ISBN 978-3-941300-39-2` · Kennung: `dietz-2011-walderschliessung`
 - **Dunger, Karsten; u. a. (2025):** Waldentwicklung und Holzaufkommen – Modellierungen für die Jahre 2023 bis 2062 (WEHAM-Basisszenario auf Grundlage der BWI 2022).
   Hindernis: frei, von Hand abrufbar (Thünen-Server leitet automatische Abrufe auf eine Zugangsprüfung (/challenge) um; im Browser vermutlich frei). Wofür: Fichtenvorrat je Jahrzehnt bis 2062 und nachhaltiges Rohholzpotenzial je ha, um die Videoangabe „500 Mio. m³ Fichte bis 2050“ (FC-AA05) und den Hiebsatz im Spiel zu prüfen.
   Nachweis: teilweise bestätigt – Pressemitteilung https://www.thuenen.de/media/ti/Newsroom/Presse/Pressemitteilungen/2025/20250701_WEHAM/20250702_PM_WEHAM.pdf (nicht abrufbar); Fachpresse top agrar 03.07.2025.
@@ -712,6 +735,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB-Katalog (SRU-Abfrage, IDN 1100381147), https://d-nb.info/1100381147; Hinweis auf Heft 28 im TLUG-Faltblatt Offenland-Biotopkartierung (2017): https://umwelt.jena.de/system/files/2019-01/faltblatt_obk.pdf.
   Anmerkung: Der Vorname des Erstautors steht im DNB-Datensatz uneinheitlich (Titelangabe Peter, Personenfeld Rolf); hier nach der Titelangabe.
   Suche: `Lauser Howein Rothgänger van Hengel Westhus 2015 Gesetzlich geschützte Biotope in Thüringen Naturschutzreport 28` · Kennung: `lauser-2015-gesetzlich-geschuetzte-biotope-thueringen`
+- **ThüringenForst AöR (o. J.):** Grundsätze der Walderschließung (Merkblatt) mit Steckbrief LKW-Weg.
+  Hindernis: nicht veröffentlicht (Nicht frei auffindbar; bei ThüringenForst-Zentrale oder Forstlichem Forschungs- und Kompetenzzentrum Gotha anfragen). Wofür: Thüringer Ausbaustandards für LKW-Wege, Maschinenwege, Wendeanlagen und Holzlagerplätze; Maßstab für Förderfähigkeit und Spielwerte in Thüringen.
+  Nachweis: teilweise bestätigt – Landesforsten Rheinland-Pfalz, Handbuch Walderschließung 1.2 (2022), Tab. 1 „Quelle THÜRINGENFORST“ (https://lms.wald.rlp.de/pluginfile.php/9097/mod_resource/content/1/20220826_Handbuch_Walderschlie%C3%9Fung_1.2_freigegeben.pdf).
+  Anmerkung: Titel als Arbeitstitel aus der Wissensbasis (wegebau-und-wegeunterhaltung); Jahr und genaue Bezeichnung unbekannt.
+  Suche: `ThüringenForst "Grundsätze der Walderschließung" Steckbrief LKW-Weg` · Kennung: `thueringenforst-walderschliessung-grundsaetze`
 - **ThüringenForst AöR, Forstliches Forschungs- und Kompetenzzentrum Gotha (FFK) (o. J.):** Anleitung zur forstlichen Standortskartierung in Thüringen (Kartieranleitung mit Legendenheften zur Standortskarte).
   Hindernis: nicht veröffentlicht (interne Arbeitsunterlage; Legende fehlt dem Open-Data-Download). Wofür: Bedeutung der Kürzel der offenen Thüringer Standortskarte (STD_EINH, BOD_FORM, W_STUFE, MESOKLIMA), Nährkraft- und Feuchtestufen.
   Nachweis: teilweise bestätigt – Open-Data-Standortskarte mit codierten Feldern ohne Legende: WMS „FORST“ https://www.geoproxy.geoportal-th.de/geoproxy/services/forst/FORST?REQUEST=GetCapabilities&service=WMS&version=1.3.0.
@@ -1231,6 +1259,18 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Crossref https://api.crossref.org/works/10.1079/9780851998060.0223.
   Anmerkung: Bisher „den Ouden u. a. (2003/2005)“ – zusammengeführt; eine eigene Arbeit von 2003 wurde nicht gefunden (OpenAlex datiert das Kapitel auf 2004). Herausgeber des Sammelbands in Crossref nicht angegeben (nicht geprüft).
   Suche: `"Jays, mice and oaks: predation and dispersal of Quercus robur and Q. petraea" den Ouden Jansen Smit` · Kennung: `den-ouden-2005-jays-mice-oaks`
+- **DIN Deutsches Institut für Normung e. V. (2016):** DIN EN 350:2016-12 Dauerhaftigkeit von Holz und Holzprodukten – Prüfung und Klassifizierung der Dauerhaftigkeit von Holz und Holzprodukten gegen biologischen Angriff.
+  Fundort <https://www.dinmedia.de/de/norm/din-en-350/249162590>
+  Hindernis: Bezahlschranke (kostenpflichtige Norm (DIN Media)). Wofür: Dauerhaftigkeitsklassen von Douglasie, Lärche, Kiefer, Fichte, Eiche, Robinie (Anhang B) als Grundlage für die Haltbarkeit von Hochsitzen und anderen Holzbauten im Revier.
+  Nachweis: verifiziert – DIN Media https://www.dinmedia.de/de/norm/din-en-350/249162590.
+  Anmerkung: Ersetzt DIN EN 350-1 und -2:1994-10; Berichtigung 1:2017-05. Anhang B ist laut DIN informativ und keine Gewähr für die Gebrauchsdauer.
+  Suche: `"DIN EN 350" 2016-12 Dauerhaftigkeit von Holz und Holzprodukten Anhang B` · Kennung: `din-2016-en-350-dauerhaftigkeit-holz`
+- **DIN Deutsches Institut für Normung e. V. (2019):** DIN 68800-1:2019-06 Holzschutz – Teil 1: Allgemeines.
+  Fundort <https://www.dinmedia.de/de/norm/din-68800-1/302767659>
+  Hindernis: Bezahlschranke (kostenpflichtige Norm (DIN Media)). Wofür: Gebrauchsklassen (Erdkontakt, bewittert ohne Erdkontakt) und Zuordnung von Holzarten und Schutzmaßnahmen für Hochsitze, Leitern und Erdanker.
+  Nachweis: verifiziert – DIN Media https://www.dinmedia.de/de/norm/din-68800-1/302767659.
+  Anmerkung: 34 Seiten; ersetzt DIN 68800-1:2011-10.
+  Suche: `"DIN 68800-1" 2019-06 Holzschutz Allgemeines Gebrauchsklassen` · Kennung: `din-2019-68800-1-holzschutz-allgemeines`
 - **Eisfeld, D.; Hahn, N. (1998):** Raumnutzung und Ernährungsbasis von Schwarzwild. Arbeitsbereich Wildökologie und Jagdwirtschaft, Forstzoologisches Institut, Universität Freiburg.
   Hindernis: nicht veröffentlicht (Unveröffentlichter Abschlussbericht an das Ministerium Ländlicher Raum Baden-Württemberg). Wofür: Landesweite Mageninhalte Baden-Württemberg (Kirrmais 7–58 Vol.-% je Region; 31–59 % in Drückjagdmägen).
   Nachweis: unbestätigt – Literaturverzeichnis Linderoth et al. 2010 (Schwarzwildprojekt Böblingen), https://fortbildung-lazbw.lgl-bw.de/lazbw/webbasys/download/Shop/Schwarzwildprojekt_Boeblingen.pdf.
@@ -1392,6 +1432,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: nur aus Verbands- und Presseberichten bekannt.
   Suche: `Schalenwilderlass Schleswig-Holstein 2026 Rotwild Korridor` · Kennung: `sh-schalenwildrichtlinie-entwurf-2026`
+- **Ministerium für Umwelt, Landwirtschaft, Natur- und Verbraucherschutz des Landes Nordrhein-Westfalen (2021):** Richtlinien über die Gewährung von Zuwendungen zur Förderung von Maßnahmen zur Bewältigung der durch Extremwetterereignisse verursachten Folgen im Wald (FöRl Extremwetterfolgen), Fassung 2021, Nr. 2.4.8 Ansitzeinrichtungen.
+  Hindernis: Zugang ungeklärt (Fassung 2021 nicht gefunden; die gelesenen Fassungen vom 01.07.2023 und 18.02.2025 auf recht.nrw.de enthalten den Fördertatbestand nicht mehr). Wofür: Amtlicher Wortlaut des Fördersatzes 150 € je Ansitzeinrichtung an Wiederaufforstungen (bisher nur Pressebericht topagrar-2021-foerderung-ansitzeinrichtungen-nrw).
+  Nachweis: teilweise bestätigt – top agrar 09.06.2021 https://www.topagrar.com/jagd-und-wald/news/neue-foerderrichtlinien-150-euro-pro-hochsitz-privaten-waeldern-70808.html.
+  Anmerkung: Fundstelle im Ministerialblatt 2021 nicht ermittelt.
+  Suche: `FöRl Extremwetterfolgen 2021 "2.4.8" Ansitzeinrichtung Ministerialblatt NRW recht.nrw.de` · Kennung: `mulnv-nrw-2021-foerl-extremwetterfolgen`
 - **Mitchell, B.; Rowe, Judith J.; Ratcliffe, P.; Hinge, M. (1985):** Defecation frequency in Roe deer (Capreolus capreolus) in relation to the accumulation rates of faecal deposits. *Journal of Zoology* 207(1): 1–7.
   DOI [10.1111/j.1469-7998.1985.tb04910.x](<https://doi.org/10.1111/j.1469-7998.1985.tb04910.x>) · ISSN 0952-8369 · Fundort <https://doi.org/10.1111/j.1469-7998.1985.tb04910.x>
   Hindernis: Zugang ungeklärt. Wofür: Primärquelle der Reh-Defäkationsrate (17 bzw. 17–23 Haufen je Tag, bisher nur über Mayle 1999 und Buesching 2014 übernommen).
@@ -1732,6 +1777,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Hohe Schrecke Journal Nr. 10, PDF-S. 2 https://www.naturstiftung-david.de/fileadmin/Medien/Downloads/Hohe_Schrecke/HS_Journal/Schrecke-Journal_10.pdf.
   Anmerkung: Anfrage beim Projektbüro wäre der Weg; die Evaluation des Bundes ist ebenfalls nicht gelesen.
   Suche: `Pflege- und Entwicklungsplan Hohe Schrecke Naturschutzgroßprojekt PEPL Naturstiftung David` · Kennung: `naturstiftung-david-pepl-hohe-schrecke`
+- **Rueegger, Niels (2016):** Bat Boxes — A Review of Their Use and Application, Past, Present and Future. *Acta Chiropterologica* 18(1): 279–299.
+  DOI [10.3161/15081109ACC2016.18.1.017](<https://doi.org/10.3161/15081109ACC2016.18.1.017>) · ISSN 1508-1109 · Fundort <https://doi.org/10.3161/15081109ACC2016.18.1.017>
+  Hindernis: Bezahlschranke. Wofür: Internationaler Überblick über Belegungsraten, Lebensdauer und Wartung von Fledermauskästen.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.3161/15081109acc2016.18.1.017.
+  Suche: `"Bat Boxes" "A Review of Their Use and Application" Rueegger 2016` · Kennung: `rueegger-2016-bat-boxes-review`
 - **Scherzinger, Wolfgang (1996):** Naturschutz im Wald: Qualitätsziele einer dynamischen Waldentwicklung. Stuttgart: Ulmer. (Praktischer Naturschutz).
   ISBN 978-3-8001-3356-7 · DNB <https://d-nb.info/946155127>
   Hindernis: nur gedruckt (nur gedruckt (447 S.); Bibliothek, Fernleihe oder Antiquariat). Wofür: Grundlagenwerk zu Prozessschutz und dynamischen Naturschutzzielen im Wald.
@@ -1742,6 +1792,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: nur gedruckt (Kein freier Volltext gefunden.). Wofür: Gehölzhöhen und Deckungsgrade je Versuchsfläche über gut 20 Jahre für die Sukzessionszeiten Grünlandbrache → Vorwald.
   Nachweis: teilweise bestätigt – Zitiert in Schreiber 2009, ANLIEGEN NATUR 33, S. 32.
   Suche: `Schreiber 1997 Sukzessionen Bilanz Grünland-Bracheversuche Baden-Württemberg PAÖ 23` · Kennung: `schreiber-1997-sukzessionen-bracheversuche`
+- **Schwab, Gerhard (2014):** Handbuch für den Biberberater. Bund Naturschutz in Bayern e. V. (Auftraggeber).
+  Hindernis: Zugang ungeklärt (angeblich unter biberhandbuch.de; nicht geprüft). Wofür: Bayerische Bauanleitungen und Erfahrungswerte für Dammdrainagen und Baumschutz, möglicherweise mit Kosten.
+  Nachweis: unbestätigt – Literaturverzeichnis der Biber-Praxisfibel (Hölzler & Parz-Gollner 2018), Literaturverzeichnis.
+  Suche: `"Handbuch für den Biberberater" Schwab 2014` · Kennung: `schwab-2014-handbuch-biberberater`
 - **Stampfli, A.; Zeiter, M. (1999):** Plant species decline due to abandonment of meadows cannot easily be reversed by mowing. *Journal of Vegetation Science* 10: 151–164.
   Hindernis: Zugang ungeklärt (Zugang nicht geprüft.). Wofür: Wie dauerhaft der Artenverlust nach Wiesenbrache ist und wie langsam Mahd ihn rückgängig macht (Rückweg Brache → artenreiche Wiese).
   Nachweis: unbestätigt – Bibliografische Angaben nicht am Original geprüft.
@@ -1801,6 +1855,16 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Existenz der Ausgaben nicht nachgewiesen; Reihe belegt bis Quartal II 2021 (Steckbrief stmelf-2021-holzmarktberichte-quartal).
   Suche: `StMELF Holzmarktbericht I. Quartal 2022 Bayern` · Kennung: `stmelf-2022-holzmarktbericht-q4-2021-q1-2022`
+- **BKI Baukosteninformationszentrum Deutscher Architektenkammern (2025):** BKI Baukosten Gebäude Neubau 2025: Statistische Kostenkennwerte – Teil 1 Gebäude. Köln: Rudolf Müller.
+  ISBN 978-3-481-04924-9 · DNB <https://d-nb.info/1358867062>
+  Hindernis: Bezahlschranke (Kaufwerk (Listenpreis laut DNB 119 €)). Wofür: Deutsche Kostenkennwerte je m² BGF für einfache Lager-, Werkstatt- und Betriebsgebäude (Forstbetriebshof, Geräteschuppen) mit aktuellem Preisstand; Ersatz für die NHK-2010-Werte.
+  Nachweis: verifiziert – DNB https://d-nb.info/1358867062.
+  Suche: `"BKI Baukosten Gebäude Neubau 2025" Teil 1` · Kennung: `bki-2025-baukosten-gebaeude-neubau-teil1`
+- **BKI Baukosteninformationszentrum Deutscher Architektenkammern (2025):** BKI Objektdaten Freianlagen F10: Kosten abgerechneter Außenanlagen und Freiflächen und statistische Kostenkennwerte. Köln: Rudolf Müller.
+  ISBN 978-3-481-04752-8 · DNB <https://d-nb.info/1316944409>
+  Hindernis: Bezahlschranke (Kaufwerk (Listenpreis laut DNB 109 €)). Wofür: Abgerechnete Kosten für Bänke, Sitzgruppen, Schutzdächer, Beschilderung, Poller und Parkplatzflächen; bislang keine frei lesbaren deutschen Stückkosten für Erholungsausstattung gefunden.
+  Nachweis: verifiziert – DNB https://d-nb.info/1316944409.
+  Suche: `"BKI Objektdaten Freianlagen F10"` · Kennung: `bki-2025-objektdaten-freianlagen-f10`
 - **Brunette, M.; Holecy, J.; Sedliak, M.; Tucek, J.; Hanewinkel, M. (2015):** An actuarial model of forest insurance against multiple natural hazards in fir (Abies Alba Mill.) stands in Slovakia. *Forest Policy and Economics* 55: 46–57.
   DOI [10.1016/j.forpol.2015.03.001](<https://doi.org/10.1016/j.forpol.2015.03.001>) · ISSN 1389-9341
   Hindernis: Bezahlschranke. Wofür: Primärbeleg für die Aussage, in Deutschland sei der versicherte Waldanteil ähnlich gering wie in Frankreich (< 4 %); versicherungsmathematisches Prämienmodell für mehrere Naturgefahren (alltag/versicherungen.md, Kennzahl vr-versicherte-privatwaldflaeche-de).
@@ -1832,6 +1896,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Meldung des DStGB vom 27.06.2024 (Steckbrief dstgb-2024-werksmass), https://www.dstgb.de/themen/kommunalwald/aktuelles/werksmass-ist-nicht-gleich-werksmass/.
   Anmerkung: Möglicherweise auch über dfwr.de abrufbar.
   Suche: `DFWR Information Werksvermessung 2024 Industriestandard Werksvermessung 1.0` · Kennung: `dfwr-2024-information-werksvermessung`
+- **DIN Deutsches Institut für Normung e. V., NA 005-57-04 AA (2026):** DIN 1076:2026-01 Ingenieurbauwerke im Zuge von Straßen und Wegen – Prüfung und Überwachung. Berlin: DIN Media.
+  Hindernis: Bezahlschranke (Norm nur kostenpflichtig bei DIN Media; ersetzt DIN 1076:1999-11). Wofür: Prüfpflichten, Prüfintervalle und Prüfumfang für Brücken, große Durchlässe und Stützbauwerke an Wald- und Wirtschaftswegen; klärt, ab welcher Größe ein Bauwerk prüfpflichtig ist.
+  Nachweis: teilweise bestätigt – DIN-Normenausschuss Bauwesen, Veröffentlichungsliste (https://www.din.de/en/wdc-beuth:din21:394559449).
+  Anmerkung: Ausgabe 1999 laut Berliner Einführungserlass vom 03.02.2026 dort noch vertraglich zugrunde gelegt. Ob die Norm private Waldbesitzer bindet, ist offen.
+  Suche: `"DIN 1076" 2026-01 Ingenieurbauwerke Straßen Wege Prüfung Überwachung` · Kennung: `din-2026-1076-ingenieurbauwerke`
 - **DIN; DKE Deutsche Kommission Elektrotechnik Elektronik Informationstechnik (2015):** DIN VDE 0105-100 (VDE 0105-100):2015-10 Betrieb von elektrischen Anlagen – Teil 100: Allgemeine Festlegungen.
   Fundort <https://www.dinmedia.de/de/norm/din-vde-0105-100/238330555>
   Hindernis: Bezahlschranke (kostenpflichtige Norm (DIN Media / VDE Verlag)). Wofür: Schutzabstände an Freileitungen bei Arbeiten im Wald.
@@ -1908,6 +1977,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/550388222.
   Anmerkung: Loseblattsammlung seit 1977, laufend ergänzt (zuletzt 2026, Lfg. 1, DNB 1428161163). DNB nennt „Karl-Günther Kolodziejcok [und 5 weitere]“; laut bisheriger Angabe gehören Endres, Krohn und Bendomir-Kahlo zu den Bearbeitern (Vornamen nicht geprüft).
   Suche: `"Naturschutz, Landschaftspflege und einschlägige Regelungen des Jagd- und Forstrechts" Kolodziejcok Loseblatt Erich Schmidt` · Kennung: `kolodziejcok-laufend-naturschutz-jagd-forstrecht`
+- **Kuratorium für Technik und Bauwesen in der Landwirtschaft e. V. (KTBL) (2018):** Faustzahlen für die Landwirtschaft. Darmstadt: KTBL.
+  ISBN 978-3-945088-59-3 · DNB <https://d-nb.info/1168921643>
+  Hindernis: Bezahlschranke (Kaufwerk (Listenpreis laut DNB 30 €); XIV, 1385 Seiten). Wofür: Investitionsbedarf und Nutzungsdauer landwirtschaftlicher Betriebsgebäude (Maschinenhalle, Lagerhalle, Unterstand) als deutsche Vergleichswerte zu NHK 2010 und den österreichischen Pauschalkostensätzen.
+  Nachweis: verifiziert – DNB https://d-nb.info/1168921643.
+  Anmerkung: Ob das Werk einen Baukostenteil enthält, wurde nicht am Inhaltsverzeichnis geprüft.
+  Suche: `"Faustzahlen für die Landwirtschaft" KTBL 2018` · Kennung: `ktbl-2018-faustzahlen-landwirtschaft`
 - **Kuratorium für Technik und Bauwesen in der Landwirtschaft e. V. (KTBL), Darmstadt (o. J.):** KTBL-Daten zu Arbeitsverfahren und Maschinenkosten (Datensammlungen und Online-Anwendungen).
   Hindernis: Bezahlschranke (kostenpflichtige Datensammlungen bzw. Online-Anwendungen). Wofür: Kostensätze für Maschinen- und Erdarbeiten (u. a. Wasser- und Moormaßnahmen).
   Nachweis: unbestätigt.
@@ -1931,6 +2006,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/1103695991.
   Anmerkung: Sonderheft der AFZ-DerWald vom 30.05.2016, 119 S.
   Suche: `17. KWF-Tagung Tagungsführer Roding 2016 AFZ-DerWald 10/11` · Kennung: `kwf-2016-tagungsfuehrer-17`
+- **Landesforsten Rheinland-Pfalz (2022):** Standardkostensätze Wegeinstandsetzung je Schadstufe (Anlage 2 zum Handbuch Walderschließung 1.2).
+  Hindernis: nicht veröffentlicht (Im veröffentlichten Handbuch nicht abgedruckt; interne Anlage). Wofür: Kostensätze je Laufmeter für Instandsetzung nach Wegezustand; würde die Lücke zwischen Zustandsklassen (KWF-Merkblatt 26) und Kosten schließen.
+  Nachweis: teilweise bestätigt – Handbuch Walderschließung 1.2, S. 38–39 (https://lms.wald.rlp.de/pluginfile.php/9097/mod_resource/content/1/20220826_Handbuch_Walderschlie%C3%9Fung_1.2_freigegeben.pdf).
+  Suche: `Landesforsten Rheinland-Pfalz Handbuch Walderschließung Anlage 2 Standardkostensätze` · Kennung: `landesforsten-rlp-2022-standardkostensaetze-wege`
 - **Landtag Brandenburg; Ministerium für Landwirtschaft, Umwelt und Klimaschutz Brandenburg (Antwort) (2022):** Antwort der Landesregierung auf eine Kleine Anfrage zu Holzdiebstahl in Brandenburgs Wäldern (7. Wahlperiode).
   Hindernis: Zugang ungeklärt (Drucksachennummer nicht ermittelt; in Suchmaschinen nicht auffindbar, nur aus Pressebericht bekannt). Wofür: Polizeiliche Fallzahl (laut Presse 74 Fälle 2021) und Schadenssumme (über 65.000 €) für Holzdiebstahl in einem ostdeutschen Flächenland; Vergleichswert für das Ereignis Holzdiebstahl in alltag/walddelikte-fallzahlen.md.
   Nachweis: unbestätigt.
@@ -2484,6 +2563,11 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
 
 ### Vögel, Klanglandschaft und akustisches Monitoring
 
+- **Bayerische Landesanstalt für Wald und Forstwirtschaft (2007):** Vogelmonitoring im bayerischen Staatswald (LWF Wissen 56), Ergebniskapitel. Freising. (LWF Wissen 56).
+  Fundort <https://www.lwf.bayern.de/mam/cms04/service/dateien/w56-ergebnisse.pdf>
+  Hindernis: frei, von Hand abrufbar (Kapitel-PDF lieferte beim Abruf 404; Zusammenfassungskapitel abrufbar). Wofür: Belegungsprozente von Vogelnistkästen im Wald nach Höhenlage und Bestandstyp.
+  Nachweis: teilweise bestätigt – Zusammenfassungskapitel https://www.lwf.bayern.de/mam/cms04/service/dateien/w56-zusammenfassung.pdf.
+  Suche: `"LWF Wissen 56" Vogelmonitoring Staatswald Nistkästen` · Kennung: `lwf-2007-wissen-56-ergebnisse`
 - **Klaus, Siegfried; Hoffmann, Hartmuth; Reuß, Heinrich XII. Prinz (2009):** Haselhuhn Bonasa bonasia – Wiederansiedlung im Thüringer Frankenwald. *Ornithologischer Anzeiger* 48(1): 83–87.
   freie Fassung <https://www.zobodat.at/pdf/Anzeiger-Ornith-Ges-Bayerns_48_1_0083-0087.pdf>
   Hindernis: frei, von Hand abrufbar (frei bei Zobodat, automatischer Abruf mit 403 gesperrt). Wofür: Haselhuhn in Thüringen: Wiederansiedlung im Frankenwald, Lebensraum und Stimme.
