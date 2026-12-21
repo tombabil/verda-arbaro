@@ -64,23 +64,23 @@
    "guete": "B"
   },
   "buchdrucker-gradtage-befallsbeginn": {
-   "wert": 140,
+   "wert": 140.3,
    "spanne": null,
    "einheit": "Gradtage",
-   "quelle": "boku-phenips-modell",
+   "quelle": "baier-2007-phenips",
    "status": "belegt",
    "herkunft": "simulation/parameter/thueringen.json#buchdrucker_gradtage_befallsbeginn",
-   "fundstelle": "Projektseite",
+   "fundstelle": "Abschnitt 3.2.1, Tab. 3; Anhang Gl. A.8",
    "guete": "B"
   },
   "buchdrucker-gradtage-generation": {
    "wert": 557,
    "spanne": null,
    "einheit": "Gradtage",
-   "quelle": "boku-phenips-modell",
+   "quelle": "baier-2007-phenips",
    "status": "belegt",
    "herkunft": "simulation/parameter/thueringen.json#buchdrucker_gradtage_generation",
-   "fundstelle": "Projektseite PHENIPS; KFV Info 94/Jänner 2021, S. 19 (boku-2021-kfv-info-borkenkaefermonitoring)",
+   "fundstelle": "Abschnitt 2.3.2.1, S. 175; Tab. 4",
    "guete": "B"
   },
   "buchdrucker-vermehrung-3-generationen": {
@@ -348,18 +348,18 @@
    "spanne": null,
    "einheit": "% der Nester",
    "quelle": "potterf-2019-befallsausbreitung-tatra",
-   "status": "schaetzung",
+   "status": "belegt",
    "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-nester-unter-100m2-tatra",
-   "fundstelle": "Abstract"
+   "fundstelle": "Abstract; Abschnitt 3.1.1"
   },
   "em-buchdrucker-nester-unter-500m2-tatra": {
    "wert": 79,
    "spanne": null,
    "einheit": "% der Nester",
    "quelle": "potterf-2019-befallsausbreitung-tatra",
-   "status": "schaetzung",
+   "status": "belegt",
    "herkunft": "wissen/zahlen/ereignismodul.json#em-buchdrucker-nester-unter-500m2-tatra",
-   "fundstelle": "Abstract; Form bestätigt in Kautz et al. 2011, Abschnitt 3.2, S. 602 und Abb. 4 (erste Klasse bis 500 m² am häufigsten, über 99 % der Flächen unter 2 ha)"
+   "fundstelle": "Abstract; Abschnitt 3.1.1"
   },
   "em-buchdrucker-neubefall-anteil-100m-npbw": {
    "wert": 65.7,
