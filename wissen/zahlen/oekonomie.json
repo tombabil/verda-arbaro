@@ -4229,5 +4229,17 @@
     "quelle": "wbw-2021-anpassung-klimawandel",
     "fundstelle": "S. 146",
     "status": "belegt"
+  },
+  {
+    "id": "gx-2022-verkaufspreis-landeswald-th",
+    "groesse": "Durchschnittlicher Holzverkaufspreis ThüringenForst ohne Selbstwerbung und Waldrestholz",
+    "wert": 73.13,
+    "einheit": "EUR/Fm",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, Landeswald",
+    "quelle": "thueringenforst-2023-geschaeftsbericht-2022",
+    "fundstelle": "PDF-S. 10",
+    "status": "belegt",
+    "anmerkung": "2021: 46,71 EUR/Fm; Holzerntekosten 2022 28,93 EUR/Fm (2021: 25,53)"
   }
 ]

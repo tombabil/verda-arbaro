@@ -55,10 +55,10 @@ In Thüringer Mittelgebirgslagen über 350 m (Thüringer Wald, Schiefergebirge) 
 
 - Wahrscheinlichkeit nach Höhenlage (350–900 m +), Exposition (Nord, Ost +), Nebelfrostzonen (600–900 m +).
 - Schaden je Bestand abhängig von Baumhöhe (6–15 m +), H/D-Wert (+ bis Plateau), Nadelholzanteil (+), Kronenschluss des Schirms 0,4–0,6 (+).
-- Großereignisse in Thüringen: 1980/81; danach kleine Jahresmengen (2025: 8.900 m³). Häufigkeit großer Ereignisse: eines in rund 45 Jahren belegt (`schaetzung`).
+- Großereignisse in Thüringen: 1980/81; danach kleine Jahresmengen (2025: 8.900 m³). Häufigkeit großer Ereignisse (über 1 Mio. fm): 2 in 80 Jahren (1946–2025), also etwa 0,025 je Jahr (`em-grossschnee-haeufigkeit-1946-2025-th`, `schaetzung`); Ablauf beider Ereignisse in `../ereignisse/ereignis-schneebruch-1980-1981.md`.
 
 ## Offene Fragen
 
 - Thüringer Zeitreihe Schnee- und Duftbruch 1990–2019 weiterhin nicht gefunden (Landesstatistik ab 2020).
 - Konkrete H/D-Schwellenwerte je Baumart wurden nicht als Zahlen notiert.
-- Eisanhang-Ereignisse in Thüringen nicht gefunden.
+- Eisanhang-Ereignisse in Thüringen nicht ausdrücklich belegt; im Dezember 1981 fiel in der angrenzenden hessischen Rhön Schnee im Wechsel mit Eisregen (siehe `../ereignisse/ereignis-schneebruch-1980-1981.md`).

@@ -27,3 +27,11 @@ Thüringer Beobachtung zur Bodenvegetation auf geräumten Schneebruchflächen (S
 ## Grenzen
 
 Orientierende Aufnahmen ohne Statistik; Zeit der DDR-Forstwirtschaft (Rückeverfahren mit MTS und LKT).
+
+## Ergänzung 2026-12-21 (Schneebruch Dezember 1981)
+
+- Datierung und Art: Im Thüringer Gebirge entstanden durch den katastrophalen Nassschneebruch Anfang Dezember 1981 und durch Folgeschäden infolge von Stürmen und starken Schneefällen Kahlflächen, hauptsächlich in jüngeren und mittelalten Beständen (S. 278).
+- Betroffene Bestände: Auf den Quarzporphyr- und Quarzitstandorten der Hoch- und Kammlagen litten Fichtenbestände der Altersstufen II a, III j, III a und IV j besonders; sie waren bis zum Schaden noch relativ dicht geschlossen (S. 278). Die Altersspannen dieser DDR-Altersstufen nennt der Beitrag nicht.
+- Folgeschäden: Die plötzliche Auflichtung schwächte die Bestände; weitere Schäden durch die Große Fichtengespinstblattwespe (*Cephalcia abietis*) und den Buchdrucker (*Ips typographus*) wurden dadurch begünstigt (S. 278).
+- Aufarbeitung: Das Schadholz wurde auf der Fläche als Schichtholz aufgesetzt und mit Rücketraktoren (MTS, LKT) im „Huckepackverfahren“ an Abfuhrwege gerückt; die Binsen auf den Rückelinien zeigen die dadurch verursachte Bodenverdichtung an (S. 275).
+- Herkunft: Abteilung Forstwirtschaft beim Rat des Bezirkes Erfurt, in Kooperation mit der TU Dresden, Sektion Forstwirtschaft Tharandt; eingegangen am 23. März 1988 (S. 275).

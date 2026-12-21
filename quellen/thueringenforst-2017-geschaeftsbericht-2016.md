@@ -26,3 +26,7 @@ Jahresbericht der Landesforstanstalt für 2016. Für das Ereignismodul zählen d
 ## Grenzen
 
 Seitenangaben beziehen sich auf die PDF-Seiten. Rundungen und Stichtage wechseln von Bericht zu Bericht; Folgeberichte nennen für dasselbe Jahr teils andere Werte (spätere Nachmeldungen). Der Bericht trägt einen Urheberrechtsvermerk (Veröffentlichung urheberrechtlich geschützt); übernommen werden nur einzelne Jahreswerte mit Seitenangabe und eine Zusammenfassung in eigenen Worten.
+
+## Ergänzung Nachkriegsaufforstungen im Thüringer Wald (gelesen 2026-12-21)
+
+- PDF-S. 17 (Allgemeinwohlbilanz, Kasten „Waldumbau in den mittleren, Hoch- und Kammlagen des Thüringer Waldes“): Die Region wird von Fichtenreinbeständen beherrscht, großteils aus Tieflagenherkünften, die an die örtlichen Verhältnisse unzureichend angepasst sind. Sie sind das Ergebnis der Wiederbewaldung nach der Orkan- und Borkenkäferkatastrophe der 1940er und 1950er Jahre. Mangel an geeignetem Pflanz- und Saatgut, klimatische Extreme, Mäuse- und Wildschäden und fehlende Arbeitskräfte für die Pflege führten trotz schneller Etablierung zu Beständen, die wegen Schneebruch-, Sturm- und Wildschäden nicht den Ansprüchen genügen. Die inzwischen 60- bis 70-jährigen Bestände verjüngen sich natürlich; dadurch droht auch die nächste Generation aus ungeeigneten Tieflagenfichten zu bestehen. Das Modellprojekt des FFK Gotha (bis 2022) soll Waldumbauwege dafür erarbeiten.

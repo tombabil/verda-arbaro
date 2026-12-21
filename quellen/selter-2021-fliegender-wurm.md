@@ -24,3 +24,9 @@ Forstgeschichtlicher Überblick über historische Borkenkäferkalamitäten.
 ## Grenzen
 
 Sekundärdarstellung historischer Quellen; keine Flächenangabe.
+
+## Ergänzung Nachkriegskalamität (gelesen 2026-12-21)
+
+- Besonders schwere Schäden brachte die Borkenkäfermassenvermehrung im und nach dem Zweiten Weltkrieg. Als Ursachen nennt der Beitrag u. a. einen schweren Sturm 1940, Beschussschäden, große Mengen Restholz aus den Reparationshieben der Alliierten, das Dürrejahr 1947, den heißen Sommer 1949 und chronischen Waldarbeitermangel (Online-Fassung, Absatz zur Massenvermehrung im und nach dem Zweiten Weltkrieg).
+- In Nordrhein-Westfalen fielen rund 590.000 fm Fichtenstammholz als Käferholz an; in ganz Mitteleuropa sollen es 1947–1951 rund 30 Mio. fm gewesen sein (ebenda). Die Jahrestabelle und die Karte (Abb. 3) sind nur als Bild enthalten und wurden nicht ausgewertet.
+- Thüringen und die Sowjetische Besatzungszone kommen im Text nicht vor.

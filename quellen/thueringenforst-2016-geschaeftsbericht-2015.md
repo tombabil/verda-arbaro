@@ -35,3 +35,9 @@ Seitenangaben beziehen sich auf die PDF-Seiten. Rundungen und Stichtage wechseln
 - Grafik daneben: Unfälle je 1 Mio. produktiver Arbeitsstunden der Forstwirte 2006 125, 2007 114, 2008 93, 2009 70, 2010 80, 2011 103, 2012 85, 2013 77, 2014 75, 2015 60 (PDF-S. 43, Werte an den Säulen).
 - Personalbestand 31.12.2015 nach TV-Forst 574 aktiv, 627 einschließlich Altersteilzeit-Freistellung, 676 einschließlich Ausbildung (PDF-S. 57).
 - Aufwand für bezogene Leistungen 22.321 TEUR (2014: 20.172 TEUR), Anstieg vor allem wegen höherer Holzerntekosten (PDF-S. 65–66).
+
+## Ergänzung Sturm Niklas (gelesen 2026-12-21)
+
+- PDF-S. 71 (Abschnitt 5.5.1.9 Abiotische Schadereignisse): Niklas zog am 31.03.2015 mit Windspitzen bis 115 km/h über Thüringen. Von den bis Ende April gemeldeten 191.800 fm Wurf- und Bruchholz gehen etwa 90 % auf Niklas zurück (rund 173.000 fm, eigene Rechnung). Nach der ersten Schadensprognose wurde der reguläre Pflegeeinschlag gedrosselt und vorrangig Schadholz aufgearbeitet; geplante Unternehmerhiebe wurden ausgesetzt, um die Unternehmer in die Schadholzaufarbeitung umzulenken.
+- PDF-S. 71 (5.5.1.10): Die erwartete starke Buchdruckervermehrung blieb 2015 weitgehend aus; das im Sommer angefallene Wurf- und Bruchholz könnte die Käfer gebunden haben. Im Nadelholz fiel im Sommerhalbjahr 2015 mit knapp 109.000 fm die zweithöchste Sturmholzmenge der letzten 20 Jahre an.
+- PDF-S. 17 (Forstbetrieb ThüringenForst): 2015 über 1,2 Mio. Festmeter verkauft, Durchschnittspreis über alle Sortimente rund 59 Euro/Festmeter, etwas unter dem Vorjahr; Niklas und lokale Tornados prägten Betrieb und Holzmarkt, durch das zunehmende Rundholzangebot sanken die Preise.

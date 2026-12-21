@@ -2066,5 +2066,250 @@
   ],
   "reihe_einheit": "Jahr",
   "anmerkung": "eigene Rechnung aus den Vektorkoordinaten (Jan–Sep / Jahressumme; z. B. 2024: 3,036 / 3,410 Mio. Fm). Mittel 0,819. Bestätigt em-buchdrucker-befall-anteil-jan-sep-th (0,82; 0,68–0,89)."
+ },
+ {
+  "id": "gx-1946-sturmwurf-juni-thw",
+  "groesse": "Sturmwurf im Thüringer Wald, Juni 1946, vorwiegend Fichte",
+  "wert": 1.3,
+  "einheit": "Mio. Festmeter",
+  "bezugsjahr": "1946",
+  "geltung": "Thüringer Wald",
+  "quelle": "schwerdtfeger-1950-borkenkaefer-eifel",
+  "fundstelle": "S. 63",
+  "status": "belegt",
+  "anmerkung": "„etwa 1,3 Millionen Festmeter“; Rinde nicht angegeben; Vortrag vom 20.05.1948"
+ },
+ {
+  "id": "gx-1946-schadholz-1948-thw",
+  "groesse": "Schadholzanfall Sturm und Borkenkäfer im Thüringer Wald, Stand Mai 1948",
+  "wert": 2,
+  "einheit": "Mio. Festmeter",
+  "bezugsjahr": "1946-1948",
+  "geltung": "Thüringer Wald",
+  "quelle": "schwerdtfeger-1950-borkenkaefer-eifel",
+  "fundstelle": "S. 63",
+  "status": "belegt",
+  "anmerkung": "Zwischenstand vor Ende der Kalamität; vgl. kalamitaet-1946-1949-schadholz-th (5 Mio. fm, Arenhövel et al. 2017)"
+ },
+ {
+  "id": "gx-1946-schadflaeche-1954-th",
+  "groesse": "Bis 1954 wiederaufgeforstete Schadfläche der Orkan- und Borkenkäferkalamität der Nachkriegsjahre",
+  "wert": 26000,
+  "einheit": "ha",
+  "bezugsjahr": "1946-1954",
+  "geltung": "Thüringer Wald",
+  "quelle": "arenhoevel-2017-fichte-thueringen",
+  "fundstelle": "S. 86 (nach Schreiber et al. 1996)",
+  "status": "belegt",
+  "anmerkung": "„etwa 26.000 ha“; nur sekundär nach Schreiber et al. 1996 belegt; rund 4,9 % des heutigen Holzbodens (eigene Rechnung)"
+ },
+ {
+  "id": "gx-sbz-einschlag-1947",
+  "groesse": "Derbholzeinschlag im volkseigenen und privaten Wald 1947",
+  "wert": 21024.0,
+  "einheit": "1.000 Efm o. R.",
+  "bezugsjahr": 1947,
+  "geltung": "Gebiet der späteren DDR (SBZ)",
+  "quelle": "sjb-ddr-1956-holzeinschlag-1946-1955",
+  "fundstelle": "S. 220, Tab. 20",
+  "status": "belegt",
+  "anmerkung": "1946: 18.351,0; 1948: 17.115,0; 1955: 9.382,8 (Faktor 1947/1955 = 2,24, eigene Rechnung); Reparationshiebe und Schadholz nicht getrennt"
+ },
+ {
+  "id": "gx-ddr-aufforstung-1950",
+  "groesse": "Saat und Pflanzung (Neu- und Wiederaufforstung, Voranbau, Kippenaufforstung) 1950",
+  "wert": 83593,
+  "einheit": "ha",
+  "bezugsjahr": 1950,
+  "geltung": "DDR",
+  "quelle": "sjb-ddr-1988-waldschaeden-1987",
+  "fundstelle": "S. 209",
+  "status": "belegt",
+  "anmerkung": "1955: 64.656 ha; 1987: 22.812 ha"
+ },
+ {
+  "id": "gx-2022-februar-meldung-th",
+  "groesse": "Schadholz der Sturmserie Ylenia/Zeynep/Antonia, Meldestand",
+  "wert": 450000,
+  "spanne": [
+   400000,
+   540000
+  ],
+  "einheit": "fm",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2022-waldschutzinfo-sturm",
+  "fundstelle": "S. 1",
+  "status": "belegt",
+  "anmerkung": "Stand 01.03.2022, ca. 90 % Nadelholz; Spanne: >400.000 Fm (GB 2022, PDF-S. 3) bis rund 540.000 Fm (80 % von 675.000, eigene Rechnung); ergänzt sturm-2022-februar-schadholz-th"
+ },
+ {
+  "id": "gx-2022-februar-anteil-jahresmeldung-th",
+  "groesse": "Anteil der drei Februarstürme am gemeldeten Wurf- und Bruchholz 2022",
+  "wert": 80,
+  "einheit": "%",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, Gesamtwald",
+  "quelle": "thueringenforst-2023-geschaeftsbericht-2022",
+  "fundstelle": "PDF-S. 10",
+  "status": "belegt",
+  "anmerkung": "Wurf und Bruch 2022 insgesamt rund 675.000 Fm, davon Landeswald 290.000 Fm"
+ },
+ {
+  "id": "gx-2022-windsturm-statistik-th",
+  "groesse": "Schadholzeinschlag Ursache Wind/Sturm 2022",
+  "wert": 502.4,
+  "einheit": "1.000 m³ o. R.",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen, alle Eigentumsarten",
+  "quelle": "tls-2026-schadholz-ursachen",
+  "fundstelle": "Tabelle NT000542, Jahresansicht 2022",
+  "status": "belegt",
+  "anmerkung": "Nadelholz 471,4; Fichtengruppe 434,3; Landeswald 232,8; Privatwald 181,8; Körperschaftswald 70,6; Bundeswald 17,1"
+ },
+ {
+  "id": "gx-2022-zeitfenster-aufarbeitung-th",
+  "groesse": "Verbleibende Zeit bis Schwarmflug für vollständige Sturmholzaufarbeitung (Strategie „safety first“) bzw. Fangholzstrategie, Stand 08.03.2022",
+  "wert": 4,
+  "spanne": [
+   4,
+   10
+  ],
+  "einheit": "Wochen",
+  "bezugsjahr": 2022,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2022-waldschutzinfo-sturm",
+  "fundstelle": "S. 3",
+  "status": "belegt",
+  "anmerkung": "4 Wochen für vollständige Aufarbeitung, rund 10 Wochen für Fangholz; unter Annahme eines frühen Schwarmflugs wie 2018"
+ },
+ {
+  "id": "gx-sturmjahre-250tm3-2006-2025-th",
+  "groesse": "Häufigkeit von Jahren mit mindestens 250.000 m³ o. R. Sturmholz (amtliche Statistik)",
+  "wert": 0.3,
+  "einheit": "Jahre/a",
+  "bezugsjahr": "2006-2025",
+  "geltung": "Thüringen",
+  "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+  "fundstelle": "Tabelle 41261-0012",
+  "status": "schaetzung",
+  "anmerkung": "eigene Auszählung: 2007, 2008, 2010, 2015, 2018, 2022 = 6 von 20 Jahren; 2008 enthält Kyrill-Reste"
+ },
+ {
+  "id": "gx-2015-niklas-anteil-th",
+  "groesse": "Anteil von Sturm Niklas am bis Ende April 2015 gemeldeten Wurf- und Bruchholz (191.800 fm)",
+  "wert": 90,
+  "einheit": "%",
+  "bezugsjahr": 2015,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2016-geschaeftsbericht-2015",
+  "fundstelle": "PDF-S. 71",
+  "status": "belegt",
+  "anmerkung": "„ca. 90 %“, also rund 173.000 fm (eigene Rechnung); Windspitzen bis 115 km/h; ergänzt em-sturmholz-2015-niklas-th"
+ },
+ {
+  "id": "gx-2010-xynthia-nadelholz-th",
+  "groesse": "Sturmholz Nadelholz durch Xynthia (Ende Februar 2010)",
+  "wert": 130000,
+  "einheit": "fm",
+  "bezugsjahr": 2010,
+  "geltung": "Thüringen",
+  "quelle": "pefc-thueringen-2015-waldbericht",
+  "fundstelle": "S. 41",
+  "status": "belegt",
+  "anmerkung": "nur Nadelholz genannt"
+ },
+ {
+  "id": "gx-2017-herwart-sturmschnee-th",
+  "groesse": "Sturm- und Schneeschadholz 2017, Hauptursache Sturm Herwart",
+  "wert": 166000,
+  "einheit": "fm",
+  "bezugsjahr": 2017,
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2018-geschaeftsbericht-2017",
+  "fundstelle": "PDF-S. 18",
+  "status": "belegt",
+  "anmerkung": "92 % Nadelholz; Kalenderjahr, nicht nur Herwart"
+ },
+ {
+  "id": "gx-2020-sabine-wurfbruch-th",
+  "groesse": "Wurf- und Bruchholz 2020, Großteil durch Sturm Sabine (09.02.2020)",
+  "wert": 286000,
+  "einheit": "fm",
+  "bezugsjahr": 2020,
+  "geltung": "Thüringen, alle Eigentumsarten",
+  "quelle": "thueringenforst-2021-geschaeftsbericht-2020",
+  "fundstelle": "PDF-S. 11",
+  "status": "belegt",
+  "anmerkung": "90 % Nadelholz; Kalenderjahr"
+ },
+ {
+  "id": "gx-mittelsturm-spanne-2010-2020-th",
+  "groesse": "Schadholz je mittelstarkem Sturm (Xynthia, Niklas, Herwart, Sabine) laut Meldewesen",
+  "spanne": [
+   0.13,
+   0.29
+  ],
+  "einheit": "Mio. fm",
+  "bezugsjahr": "2010-2020",
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2016-geschaeftsbericht-2015",
+  "fundstelle": "PDF-S. 71; weitere: pefc-thueringen-2015-waldbericht S. 41, thueringenforst-2018-geschaeftsbericht-2017 PDF-S. 18, thueringenforst-2021-geschaeftsbericht-2020 PDF-S. 11",
+  "status": "schaetzung",
+  "anmerkung": "Untergrenze Xynthia (nur Nadelholz), Obergrenze Sabine-Jahr 2020; Herwart und Sabine als Jahreswerte"
+ },
+ {
+  "id": "gx-mittelsturm-haeufigkeit-2010-2020-th",
+  "groesse": "Häufigkeit mittelstarker Stürme (0,1–0,3 Mio. fm) in Thüringen",
+  "wert": 0.35,
+  "spanne": [
+   0.3,
+   0.4
+  ],
+  "einheit": "Ereignisse/a",
+  "bezugsjahr": "2010-2020",
+  "geltung": "Thüringen",
+  "quelle": "thueringenforst-2016-geschaeftsbericht-2015",
+  "fundstelle": "PDF-S. 71 und die weiteren Fundstellen wie gx-mittelsturm-spanne-2010-2020-th",
+  "status": "schaetzung",
+  "anmerkung": "eigene Zählung: 4 Ereignisse (2010, 2015, 2017, 2020) in 11 Jahren; Friederike 2018 und Februar 2022 gehören zur nächsthöheren Klasse"
+ },
+ {
+  "id": "nonne-gradationen-fichte-th-1750-1942",
+  "groesse": "Nonne: Zahl größerer Gradationen in Thüringer Fichtenrevieren 1750–1942",
+  "wert": 7,
+  "einheit": "Gradationen",
+  "bezugsjahr": "1750-1942",
+  "geltung": "Thüringen",
+  "quelle": "baier-1996-nonne-fichte-thueringen",
+  "fundstelle": "S. 145 (nach Wellenstein 1942)",
+  "status": "belegt"
+ },
+ {
+  "id": "nonne-wiederkehr-fichte-th",
+  "groesse": "Nonne: mittlerer Abstand größerer Fichten-Gradationen in Thüringen",
+  "wert": 27,
+  "einheit": "Jahre",
+  "bezugsjahr": "1750-1942",
+  "geltung": "Thüringen",
+  "quelle": "baier-1996-nonne-fichte-thueringen",
+  "fundstelle": "S. 145 (eigene Rechnung: 192 Jahre / 7)",
+  "status": "schaetzung",
+  "anmerkung": "Danach 52 Jahre Pause (1942–1994). Historische Fichtenfläche war anders; nur Größenordnung."
+ },
+ {
+  "id": "nonne-gradationsdauer-fichte",
+  "groesse": "Nonne: Dauer einer Gradation in Fichtenbeständen bei natürlichem Verlauf (Kiefer 3–4 Jahre)",
+  "spanne": [
+   7,
+   9
+  ],
+  "einheit": "Jahre",
+  "bezugsjahr": 2004,
+  "geltung": "Deutschland (Eberswalde)",
+  "quelle": "majunke-2004-waldschutz-merkblatt-52-nonne",
+  "fundstelle": "S. 12",
+  "status": "belegt",
+  "anmerkung": "Bundesregierung 1996 ebenso 7–9 Jahre ohne Baumartentrennung (bt-1996-drs-13-4576-pflanzenschutz-wald, PDF-S. 6)."
  }
 ]

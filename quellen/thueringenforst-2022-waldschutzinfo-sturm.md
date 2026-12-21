@@ -27,3 +27,10 @@ Schadensmeldung zur Sturmserie Ylenia, Zeynep und Antonia (17.–21.02.2022). Si
 ## Grenzen
 
 Vorläufige Zahlen, Stand 01.03.2022. Der Kyrill-Wert weicht von anderen Thüringer Angaben ab (3 Mio. fm bei Arenhövel et al. 2017).
+
+## Ergänzung (gelesen 2026-12-21)
+
+- Herausgegeben am 08.03.2022. Ylenia zog am 17. Februar, Zeynep am 18./19. Februar und Antonia am 21. Februar 2022 über Thüringen; örtlich bis 120 km/h (nach DWD). Der Februar war in Thüringen um 2,0 bis 3,4 K zu warm und mit 132 bis 206 % des Niederschlags sehr nass (nach DWD) (S. 1).
+- Abb. 2 zeigt die Schäden je Forstamt (Stand 25.02.2022) nur als Karte, ohne Zahlenwerte (S. 2).
+- Rangfolge laut Blatt: Kyrill 2007 vor Friederike 2018 (925.000 fm) vor der Februarserie 2022 (S. 2).
+- Zeitfenster 2022: Bei frühem Schwarmflug blieben für das vollständige Aufarbeiten noch genau vier Wochen, für die Fangholz-Strategie etwa zehn Wochen; wird besiedeltes Sturmholz nicht bis zum Ausflug der ersten Käfergeneration saniert, ist im zweiten Halbjahr ein exponentieller Anstieg des Buchdrucker-Schadholzes zu erwarten (S. 3–4). Vergleichstermine 2018: Schwarmflugbeginn erste Aprilwoche im Vorland, zweite im Gebirge; Ausflug der ersten Generation dritte Maiwoche im Vorland, erste Juniwoche im Gebirge (S. 3–4).

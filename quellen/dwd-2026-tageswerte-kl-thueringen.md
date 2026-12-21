@@ -26,3 +26,17 @@ Eigene Zählung der Tage mit Tageshöchsttemperatur ab 30 °C; ein Jahr zählt n
 ## Grenzen
 
 Stationsverlegungen nicht geprüft; Kammstationen mit lückenhafter Frühreihe. Lizenz CC BY 4.0.
+
+## Ergänzung 2026-12-21 (Schneebruch April 1980 und Dezember 1981)
+
+Abgerufen am 2026-12-21 aus demselben Verzeichnis (Dateien `tageswerte_KL_<Station>_..._hist.zip`, Spalten RSK Niederschlag mm, SHK_TAG Schneehöhe cm, TMK/TXK Tagesmittel/-maximum °C, FX Tageshöchstböe m/s). Zusätzliche Stationen: Kleiner Inselsberg (2618, 732 m), Gehlberg-Schmücker Graben (1568, 721 m, ohne Schneehöhe), Sonneberg-Neufang (4752, 626 m, ohne Schneehöhe), Bad Lobenstein (3034, 496 m), Gera-Leumnitz (1612, 311 m). Für Neuhaus am Rennweg (3513) und Schleiz (4464) enthalten die Dateien für 1980–1982 keine Tageswerte. Summen sind eigene Rechnung.
+
+- **Dezember 1981, Schmücke (4501, 938 m):** Schneehöhe 3 cm am 25.11., 47 cm am 30.11., 90 cm am 04.12., 125 cm am 08.12., 146 cm am 09.12., höchster Wert 153 cm am 12.12.1981. Niederschlag 25.11.–09.12.: 218,5 mm, davon 01.–08.12.: 118,1 mm (größter Tageswert 32,3 mm am 08.12.). Tagesmitteltemperatur im ganzen Zeitraum zwischen −0,7 und −5,5 °C. Tageshöchstböe 37 m/s am 09.12. (rund 133 km/h; Böenwerte erst ab diesem Tag vorhanden), 34–35 m/s am 14./15.12.
+- **Kleiner Inselsberg (732 m):** Schneehöhe 3 cm (25.11.) → 96 cm (08.12.) → 120–130 cm (12.–15.12.); Niederschlag 25.11.–09.12.: 205,0 mm; Tagesmaxima am 04.–09.12. zwischen −2,0 und 0,0 °C.
+- **Gehlberg-Schmücker Graben (721 m):** Niederschlag 25.11.–09.12.: 229,8 mm, davon 39,0 mm am 04.12.
+- **Sonneberg-Neufang (626 m):** Niederschlag 25.11.–09.12.: 200,6 mm; am 08./09.12. Tagesmaximum +1,2/+1,3 °C, also Schneefall um den Gefrierpunkt.
+- **Bad Lobenstein (496 m):** Schneehöhe 25–28 cm (01.–08.12.), Niederschlag 25.11.–09.12.: 106,1 mm, am 08.12. 21,0 mm bei 0,0 bis +2,6 °C.
+- **Gera-Leumnitz (311 m):** 95,9 mm (25.11.–09.12.), Schneehöhe höchstens 14–16 cm.
+- **April 1980:** Gera-Leumnitz 29,5 mm (23.04.) und 37,2 mm (24.04.) bei Tageshöchstwerten von 5,5–6,0 °C und Tiefstwerten um 0 °C; Schneehöhe 20 cm am 25.04., 0 cm ab 28.04. Bad Lobenstein 22,0 und 37,2 mm (23./24.04.), Schneehöhe 14 cm am 25.04. Schmücke 14,4 und 29,7 mm, Schneehöhe von 22 cm (23.04.) auf 71 cm (26.04.). Kleiner Inselsberg nur 2–6 cm Schnee.
+
+Hinweis: Welchem Messtermin die Tagessummen genau zugeordnet sind, wurde nicht geprüft; für die Datierung ist mit ±1 Tag zu rechnen.
