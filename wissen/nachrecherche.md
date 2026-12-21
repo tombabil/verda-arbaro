@@ -844,3 +844,12 @@ Eine Bestandsprüfung hat neun Werke gefunden, die nicht oder nur in Teilen ausg
 - **Neue Streitstände:** Trends einzelner Wald-Lebensraumtypen im FFH-Bericht 2019 gegen 2025 (9160, 9170, 91E0, 91F0, 9410); Klimareihe 1961–1990 bei Hiekel gegen 1991–2020; Waldanteil im Landeswaldprogramm (35 % gegen 33 %).
 - **Weiter zu beschaffen:** das FFH-Handbuch (Teilband Wälder) selbst; Aktionsplan Wald 2030ff (Thüringen).
 
+## Nach der vierten Runde der Praxisstimmen (21.12.2026)
+
+45 weitere Videos ausgewertet (gesamt 250 Beiträge), 45 Quellensteckbriefe; vier Einträge der Praxisstimmen ergänzt (Wolf und Luchs, Borkenkäfer und Waldschutz, Forstunternehmer und Holzernte, Holzmarkt und Waldbesitz). Zwei Steckbriefe betreffen Aufnahmen, die schon in anderer Fassung ausgewertet waren; sie sind als Dubletten vermerkt und werden nicht doppelt gezählt.
+
+- **Noch nicht geprüft:** 88 neue Behauptungen (77 ausdrücklich so gekennzeichnet); die Bilanz des Faktenchecks umfasst weiter nur die Runden 1–3. Darunter zwei Widersprüche zur Wissensbasis: Waldpreise von 1–4 €/m² (Thüringer Median 0,55 €/m²) und „50–100 Käfer töten eine Fichte“ (Wissensbasis: wenige hundert).
+- **Nicht ausgewertet:** zehn der 55 ausgewählten Videos, darunter der ganze Themenblock Wasserrückhalt (fünf Videos), dazu Beiträge zu Jagd, 3D-Forsteinrichtung und CO2.
+- **Lücken der Stimmen:** weiterhin keine luchskritische Stimme aus Thüringen; ThüringenForst spricht in keinem der neuen Videos selbst.
+- **Unsicher:** viele Sprechernamen sind aus automatischen Untertiteln erkannt und in den Steckbriefen als unsicher markiert; in einem Video fehlen etwa 30 Sekunden einer Stellungnahme.
+
