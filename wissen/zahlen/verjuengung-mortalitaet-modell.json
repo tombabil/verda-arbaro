@@ -1540,5 +1540,101 @@
     "fundstelle": "Ergebnisse",
     "status": "belegt",
     "anmerkung": "10 cm Höhe nach knapp 6 Jahren. Hochlage, daher langsamer als im Tiefland."
+  },
+  {
+    "id": "vm-fichte-keimung-suedhang-auflage",
+    "groesse": "Keimung (Auflaufen) gesäter Fichtensamen in kleinen Lücken, Südhang, auf ungestörtem Auflagehumus",
+    "spanne": [
+      12.8,
+      20.5
+    ],
+    "einheit": "% der gesäten Samen",
+    "bezugsjahr": 1992,
+    "geltung": "Schweizer Zentralalpen (Sedrun, Graubünden), subalpiner Fichtenwald, kleine Lücken auf 70–90 % steilen Hängen, 1570–1750 m",
+    "quelle": "brang-1998-seedling-establishment",
+    "fundstelle": "Tab. 1, S. 629",
+    "status": "belegt",
+    "anmerkung": "20,5 % (1991), 12,8 % (1992, trockener). Keimfähigkeit 93–94 %. Auf Mineralboden am Südhang 49,6–56,8 %."
+  },
+  {
+    "id": "vm-fichte-keimung-suedhang-mineralboden",
+    "groesse": "Keimung gesäter Fichtensamen in kleinen Lücken, Südhang, auf Mineralboden (Kleinterrassen)",
+    "spanne": [
+      49.6,
+      56.8
+    ],
+    "einheit": "% der gesäten Samen",
+    "bezugsjahr": 1992,
+    "geltung": "Schweizer Zentralalpen (Sedrun, Graubünden), subalpiner Fichtenwald, kleine Lücken auf 70–90 % steilen Hängen, 1570–1750 m",
+    "quelle": "brang-1998-seedling-establishment",
+    "fundstelle": "Tab. 1, S. 629",
+    "status": "belegt",
+    "anmerkung": "Keimbett erklärte am Südhang etwa zwei Drittel der Streuung (S. 629)."
+  },
+  {
+    "id": "vm-fichte-keimung-nordhang-auflage",
+    "groesse": "Keimung gesäter Fichtensamen in kleinen Lücken, Nordhang, auf Auflagehumus",
+    "spanne": [
+      40.3,
+      50.4
+    ],
+    "einheit": "% der gesäten Samen",
+    "bezugsjahr": 1992,
+    "geltung": "Schweizer Zentralalpen (Sedrun, Graubünden), subalpiner Fichtenwald, kleine Lücken auf 70–90 % steilen Hängen, 1570–1750 m",
+    "quelle": "brang-1998-seedling-establishment",
+    "fundstelle": "Tab. 1, S. 629",
+    "status": "belegt",
+    "anmerkung": "Mineralboden am Nordhang 45,2 % (1991) und 69,9 % (1992). Exposition nicht wiederholt (je ein Hang)."
+  },
+  {
+    "id": "vm-fichte-keimung-unter-schirm-auflage",
+    "groesse": "Keimung gesäter Fichtensamen auf Auflagehumus unter dem Kronenrand (Transekt Stammfuß bis Lücke), Südhang",
+    "wert": 3.4,
+    "einheit": "% der gesäten Samen",
+    "bezugsjahr": 1992,
+    "geltung": "Schweizer Zentralalpen (Sedrun, Graubünden), subalpiner Fichtenwald, kleine Lücken auf 70–90 % steilen Hängen, 1570–1750 m",
+    "quelle": "brang-1998-seedling-establishment",
+    "fundstelle": "S. 633",
+    "status": "belegt",
+    "anmerkung": "Nordhang 27,7 %; Mineralboden am Südhang 46,8 %. Unter Schirm misslang die Etablierung auf Auflagehumus am Südhang ganz."
+  },
+  {
+    "id": "vm-kronentraufe-niederschlag-stammfuss",
+    "groesse": "Bestandesniederschlag am Stammfuß von Randbäumen in Prozent des Freilandniederschlags (Median)",
+    "wert": 18,
+    "einheit": "%",
+    "bezugsjahr": 1992,
+    "geltung": "Schweizer Zentralalpen (Sedrun, Graubünden), subalpiner Fichtenwald, kleine Lücken auf 70–90 % steilen Hängen, 1570–1750 m",
+    "quelle": "brang-1998-seedling-establishment",
+    "fundstelle": "S. 633, Abb. 10",
+    "status": "belegt",
+    "anmerkung": "Fichte; am Kronenrand teils noch über 50 % Interzeption. In den Lücken 27–114 %, Median 88 % (S. 629)."
+  },
+  {
+    "id": "vm-fichte-strahlungsschwelle-keimung-auflage",
+    "groesse": "Direkte Mittagsstrahlung im Juli (11–14 Uhr), ab der die Fichtenkeimung auf Auflagehumus am Südhang gegen null fällt",
+    "wert": 4000,
+    "einheit": "kJ/m² je Tag",
+    "bezugsjahr": 1991,
+    "geltung": "Schweizer Zentralalpen (Sedrun, Graubünden), subalpiner Fichtenwald, kleine Lücken auf 70–90 % steilen Hängen, 1570–1750 m",
+    "quelle": "brang-1998-seedling-establishment",
+    "fundstelle": "S. 629–630, Abb. 3; S. 637",
+    "status": "belegt",
+    "anmerkung": "Entspricht etwa 1,5 h möglicher täglicher Sonnenscheindauer. Auf Mineralboden sinkt die Keimung erst über etwa 2500 kJ/m² merklich. Am Nordhang braucht die weitere Entwicklung dagegen mindestens 1,5–2 h Sonne (S. 637)."
+  },
+  {
+    "id": "vm-fichte-trockenheit-tage-bis-10proz-ausfall",
+    "groesse": "Dauer einer Trockenperiode bis 10 % Ausfall gekeimter Fichten auf Auflagehumus",
+    "spanne": [
+      19,
+      28
+    ],
+    "einheit": "Tage",
+    "bezugsjahr": 1991,
+    "geltung": "Schweizer Zentralalpen (Sedrun, Graubünden), subalpiner Fichtenwald, kleine Lücken auf 70–90 % steilen Hängen, 1570–1750 m",
+    "quelle": "brang-1998-seedling-establishment",
+    "fundstelle": "S. 637",
+    "status": "belegt",
+    "anmerkung": "19 Tage am Südhang, 28 am Nordhang (Trockenperiode ab Mitte August 1991, 30 Tage, längste seit 1960). Kritisches Fenster Mitte Juni bis Ende Juli. Nach einem Teilversuch der Dissertation des Autors, im Artikel nur berichtet."
   }
 ]

@@ -4,7 +4,7 @@ thema: boden
 status: belegt
 stand: 2026-12-21
 geltung: Deutschland (BZE-II-Modellierung, Intensivmonitoring Nordwestdeutschland, Lysimeter Brandenburg); Thüringer Messnetz und Hainich im Detail
-quellen: [wellbrock-2016-bze2-thuenen-report-43, ffk-gotha-2026-bodenfeuchte-august, ahrends-2013-interzeption-bestandesstruktur, loesch-2024-kiefernumbau-sickerwasser, natkhin-2022-tiefenversickerung-britz, klinck-2012-stoffaustraege-sickerwasser, weis-2023-standortsfaktor-wasserhaushalt-ffb224, weis-2022-wasserversorgung-klimawandel, albert-schmidt-2010-standort-leistung, kraemer-2010-hainich-bodenwasser, kohlhepp-2017-hainich-grundwasser, herbst-2014-bewirtschaftung-buche-egu, pohl-2026-duerre-2018-2022-jahrringe, brandl-2014-standortsindex-fichte-bayern, schadauer-1999-oberhoehenbonitaet-fichte, meissner-2012-soil-water-partitioning, walthert-2021-buche-stressschwellen, ilek-2015-humusauflage-wasserspeicher]
+quellen: [wellbrock-2016-bze2-thuenen-report-43, ffk-gotha-2026-bodenfeuchte-august, ahrends-2013-interzeption-bestandesstruktur, loesch-2024-kiefernumbau-sickerwasser, natkhin-2022-tiefenversickerung-britz, klinck-2012-stoffaustraege-sickerwasser, weis-2023-standortsfaktor-wasserhaushalt-ffb224, weis-2022-wasserversorgung-klimawandel, albert-schmidt-2010-standort-leistung, kraemer-2010-hainich-bodenwasser, kohlhepp-2017-hainich-grundwasser, herbst-2014-bewirtschaftung-buche-egu, pohl-2026-duerre-2018-2022-jahrringe, brandl-2014-standortsindex-fichte-bayern, schadauer-1999-oberhoehenbonitaet-fichte, meissner-2012-soil-water-partitioning, walthert-2021-buche-stressschwellen, ilek-2015-humusauflage-wasserspeicher, seynave-2005-fichte-standortsindex-frankreich, berges-2005-traubeneiche-standortsindex]
 ---
 
 # Wasserhaushalt von Waldstandorten
@@ -66,6 +66,7 @@ Der Relief-Eintrag konnte in der Thüringer Inventurauswertung Relief und Gründ
 - Im Hainich ist die Bodenmächtigkeit nicht mit der Hangneigung korreliert [kohlhepp-2017-hainich-grundwasser, Kap. 4.2.2]. Beide Größen tragen dort also getrennte Information.
 - Ein Modell, das beide Größen gleichzeitig mit Effektgrößen enthält, ist Schadauer (1999) für Fichte in Österreich; Brandl et al. (2014) fanden für Bayern, dass Reliefindizes modellierte Bodenwasserwerte übertreffen [schadauer-1999-oberhoehenbonitaet-fichte; brandl-2014-standortsindex-fichte-bayern]. Einzelheiten in `../waldbau/standort-aus-dem-relief.md`.
 - Das deutschlandweite Standort-Leistungs-Modell enthält die nFK, aber kein Relief [albert-schmidt-2010-standort-leistung].
+- Zwei französische Modelle führen Relief und Bodenwasser getrennt: bei der Fichte Wölbungsklasse und Gründigkeit nebeneinander [seynave-2005-fichte-standortsindex-frankreich, Tab. 2], bei der Traubeneiche Hanglage und nutzbare Feldkapazität (0–150 cm) nebeneinander; dort bleibt neben der Feldkapazität ein Hanglagen-Teileffekt von 3,9 m [berges-2005-traubeneiche-standortsindex, Tab. III].
 
 ## Zahlen
 
