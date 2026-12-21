@@ -2,9 +2,9 @@
 titel: Wolf in Deutschland – Monitoring, Schäden, Herdenschutz
 thema: wild-jagd
 status: umstritten
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Deutschland
-quellen: [dbbw-2026-monitoring-2025-26, dbbw-2026-statusbericht-2024-25, dbbw-2026-wolfsterritorien, dbbw-2026-schaeden-2025, blanco-sundseth-2023-wolf-eu, jarausch-2021-dispersal-de, bundestag-2026-drs-21-3546, bundestag-2025-drs-21-2315, bundestag-2026-drs-21-8879, djv-2025-wolf-im-jagdrecht, ovg-lueneburg-2024-4-me-73-24]
+quellen: [dbbw-2026-monitoring-2025-26, dbbw-2026-statusbericht-2024-25, dbbw-2026-wolfsterritorien, dbbw-2026-schaeden-2025, blanco-sundseth-2023-wolf-eu, jarausch-2021-dispersal-de, bundestag-2026-drs-21-3546, bundestag-2025-drs-21-2315, bundestag-2026-drs-21-8879, djv-2025-wolf-im-jagdrecht, ovg-lueneburg-2024-4-me-73-24, dbbw-2016-2025-schadensberichte-hunde]
 ---
 
 # Wolf in Deutschland
@@ -92,7 +92,7 @@ Quelle: [dbbw-2026-schaeden-2025] und Vorgängerberichte. „Geschädigt“ umfa
 ## Bedeutung für Waldbesitzer
 
 - Wo Rudel leben, ändern sich Verteilung und Verhalten des Schalenwilds; Details in `wolf-schalenwild-und-wald.md`.
-- Angriffe auf Jagdhunde sind selten, kommen aber vor. 2023 gab es zwei tote Hunde nach Drückjagden, beide ohne genetischen Wolfsnachweis [dbbw-2026-schaeden-2025, Vorgängerbericht 2023, S. 8–9].
+- Angriffe auf Jagdhunde sind selten, kommen aber vor. 2023 gab es zwei tote Jagdhunde nach Drückjagden, beide ohne genetischen Wolfsnachweis [dbbw-2026-schaeden-2025, Vorgängerbericht 2023, S. 8–9]. Genetisch bestätigt ist seit 2018 nur ein Fall: ein Schweißhund, 2021 in Brandenburg bei einer Saunachsuche verletzt; 2024 wurde ein Jagdterrier bei einer Nachsuche getötet, der Befund spricht für Wolf, ohne genetische Bestätigung [dbbw-2016-2025-schadensberichte-hunde, Berichte 2021 und 2024, Abschnitt Hunde]. Einzelheiten in `jagdhunde.md`.
 - Managementpläne der Länder werden 2026/27 erarbeitet [bundestag-2026-drs-21-8879]. Erst danach ist eine Jagdzeit möglich.
 
 ## Bedeutung für die Simulation

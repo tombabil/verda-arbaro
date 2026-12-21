@@ -3156,5 +3156,484 @@
     "fundstelle": "Tab. 1",
     "status": "belegt",
     "anmerkung": "In 4 von 16 signifikant mehr Schaden; Verbiss um Fütterungen in allen 4 einschlägigen Studien erhöht (Tab. 2); Herbstgewicht nach Winterfütterung in 0 von 7 Studien höher."
+  },
+  {
+    "id": "jv-hund-ueberjagen-anzeigefrist",
+    "groesse": "Anzeigefrist für das Überjagen von Hunden vor Jagd oder Brauchbarkeitsprüfung",
+    "wert": 7,
+    "einheit": "Tage",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjg-2025",
+    "fundstelle": "§ 39 Abs. 3 ThJG",
+    "status": "belegt",
+    "anmerkung": "ohne andere Vereinbarung höchstens zweimal je Jagdjahr; Wortlaut über amtliche Gesamtausgabe 20.12.2026 und LJV-Lesefassung"
+  },
+  {
+    "id": "jv-hund-ueberjagen-je-jagdjahr",
+    "groesse": "Höchstzahl angezeigter Jagden mit Überjagen je Jagdjahr ohne Vereinbarung",
+    "wert": 2,
+    "einheit": "Jagden/Jagdjahr",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thjg-2025",
+    "fundstelle": "§ 39 Abs. 3 ThJG",
+    "status": "belegt"
+  },
+  {
+    "id": "jv-hund-brauchbarkeit-stufen-th",
+    "groesse": "Stufen der Brauchbarkeit von Jagdhunden",
+    "wert": 5,
+    "einheit": "Stufen (A–E)",
+    "bezugsjahr": 2013,
+    "geltung": "Thüringen",
+    "quelle": "ljv-th-2023-thuerjhvo-thuerjhpr",
+    "fundstelle": "ThürJHVO § 1 Abs. 4",
+    "status": "belegt",
+    "anmerkung": "A Niederwild, B Wasser, C Nachsuche Schalenwild, D Stöbern, E Bau"
+  },
+  {
+    "id": "jv-hund-bp-mindestalter",
+    "groesse": "Mindestalter des Hundes für die Brauchbarkeitsprüfung",
+    "wert": 12,
+    "einheit": "Monate",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen",
+    "quelle": "ljv-th-2023-thuerjhvo-thuerjhpr",
+    "fundstelle": "ThürJHPR § 2 Abs. 3 Nr. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "jv-hund-bp-schweissfaehrte-laenge",
+    "groesse": "Länge der Prüfungsfährte Stufe C",
+    "wert": 650,
+    "spanne": [
+      600,
+      700
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen",
+    "quelle": "ljv-th-2023-thuerjhvo-thuerjhpr",
+    "fundstelle": "ThürJHPR § 9 Abs. 1",
+    "status": "belegt",
+    "anmerkung": "Stehzeit 12–20 h; Mittelwert der Spanne"
+  },
+  {
+    "id": "jv-hund-sh-anerkennung-nachsuchen",
+    "groesse": "Mindestzahl erfolgreicher Nachsuchen je Jahr für reviergrenzenübergreifend anerkannte Schweißhunde",
+    "wert": 10,
+    "einheit": "Nachsuchen/Jahr",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "lra-sm-2021-thjgavo-lesefassung",
+    "fundstelle": "§ 25 Nr. 3 ThJGAVO",
+    "status": "belegt",
+    "anmerkung": "Baden-Württemberg 30/Jahr, Hessen 15 in zwei Jahren"
+  },
+  {
+    "id": "jv-hund-sh-lehrgang-stunden",
+    "groesse": "Mindestdauer des Lehrgangs für bestätigte Schweißhundeführer",
+    "wert": 4,
+    "einheit": "h",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "lra-sm-2021-thjgavo-lesefassung",
+    "fundstelle": "§ 24 Abs. 2 Nr. 1 ThJGAVO",
+    "status": "belegt",
+    "anmerkung": "laut LJV gebührenfrei (ljv-th-2026-bestaetigte-schweisshundefuehrer)"
+  },
+  {
+    "id": "jv-hund-schweisshundefuehrer-th",
+    "groesse": "Bestätigte Schweißhundeführer in Thüringen (Liste LJV)",
+    "wert": 151,
+    "spanne": [
+      123,
+      151
+    ],
+    "einheit": "Anzahl",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "ljv-th-2026-bestaetigte-schweisshundefuehrer",
+    "fundstelle": "Liste nach Kreisjägerschaften",
+    "status": "schaetzung",
+    "anmerkung": "eigene Auszählung 21.12.2026; 123 Einträge mit nicht abgelaufenem Datum"
+  },
+  {
+    "id": "jv-hund-ljv-pauschale-schweisshundefuehrer",
+    "groesse": "LJV-Förderpauschale je bestätigtem Schweißhundeführer",
+    "wert": 300,
+    "einheit": "€/Jagdjahr",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "ljv-th-2026-jagdhundefoerderung",
+    "fundstelle": "Abschnitt Förderung",
+    "status": "belegt",
+    "anmerkung": "ab 10 Einsätzen; Verbandsmittel, kein Rechtsanspruch"
+  },
+  {
+    "id": "jv-hund-ljv-zuschuss-brauchbarkeit",
+    "groesse": "LJV-Zuschuss je festgestellter Brauchbarkeitsstufe",
+    "wert": 50,
+    "einheit": "€",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "ljv-th-2026-jagdhundefoerderung",
+    "fundstelle": "Abschnitt Förderung von jagdlich brauchbaren Hunden",
+    "status": "belegt"
+  },
+  {
+    "id": "jv-hund-bp-nenngeld-thueringenforst",
+    "groesse": "Nenngeld Brauchbarkeitsprüfung ThüringenForst je Fachgruppe",
+    "wert": 40,
+    "einheit": "€",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thueringenforst-2026-brauchbarkeitspruefung",
+    "fundstelle": "Abschnitt Anmeldung",
+    "status": "belegt"
+  },
+  {
+    "id": "jv-hund-bp-nenngeld-th",
+    "groesse": "Nenngeld Brauchbarkeitsprüfung bei Thüringer Jägerschaften",
+    "spanne": [
+      80,
+      180
+    ],
+    "einheit": "€",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "js-gera-2026-ausschreibung-bp",
+    "fundstelle": "Ausschreibung 2026",
+    "status": "schaetzung",
+    "anmerkung": "Spanne über mehrere Ausschreibungen 2026 (u. a. kjs-nordhausen-2026-ausschreibung-bp)"
+  },
+  {
+    "id": "jv-hund-welpenpreis-verein",
+    "groesse": "Welpenpreis Jagdhund aus Vereinszucht (Bracken, Schweißhunde)",
+    "wert": 1300,
+    "spanne": [
+      1200,
+      1400
+    ],
+    "einheit": "€",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "dbv-2026-welpenpreis-empfehlung",
+    "fundstelle": "Preisempfehlung",
+    "status": "schaetzung",
+    "anmerkung": "Verbandsempfehlungen, keine Marktstatistik; vgl. ardennenbracke-2024, sbv-2026, shvd-2026"
+  },
+  {
+    "id": "jv-hund-hzp-nenngeld",
+    "groesse": "Nenngeld Herbstzuchtprüfung (HZP)",
+    "spanne": [
+      80,
+      100
+    ],
+    "einheit": "€",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland",
+    "quelle": "jgv-kwh-2025-gebuehrenordnung",
+    "fundstelle": "Nr. 4",
+    "status": "schaetzung",
+    "anmerkung": "ein Verein, Mitglied/Nichtmitglied; Jagdspaniel-Klub 90 €"
+  },
+  {
+    "id": "jv-hund-got-allgemeinuntersuchung",
+    "groesse": "Tierärztliche Allgemeinuntersuchung Hund, einfacher Satz",
+    "wert": 23.62,
+    "spanne": [
+      23.62,
+      70.86
+    ],
+    "einheit": "€ netto",
+    "bezugsjahr": 2023,
+    "geltung": "Deutschland",
+    "quelle": "got-2022-tieraerztegebuehrenordnung",
+    "fundstelle": "Anlage, Nr. 16",
+    "status": "belegt",
+    "anmerkung": "Faktor 1–3"
+  },
+  {
+    "id": "jv-hund-tierarzt-je-jahr",
+    "groesse": "Tierarztkosten je Hund und Jahr",
+    "wert": 227,
+    "einheit": "€/Jahr",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland",
+    "quelle": "ohr-2019-heimtierstudie",
+    "fundstelle": "S. 21",
+    "status": "schaetzung",
+    "anmerkung": "Befragung, vor der GOT-Novelle 2022"
+  },
+  {
+    "id": "jv-hund-haftpflicht-je-jahr",
+    "groesse": "Hundehalter-Haftpflichtversicherung",
+    "spanne": [
+      36,
+      156
+    ],
+    "einheit": "€/Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland",
+    "quelle": "stiftung-warentest-2025-hundehaftpflicht-pm",
+    "fundstelle": "Pressemitteilung",
+    "status": "schaetzung",
+    "anmerkung": "Marktspanne laut Pressemitteilung; Test selbst nicht gelesen"
+  },
+  {
+    "id": "jv-hund-hundesteuer-ersthund-th",
+    "groesse": "Hundesteuer für den ersten Hund in Thüringer Städten",
+    "spanne": [
+      50,
+      108
+    ],
+    "einheit": "€/Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "weimar-2025-hundesteuersatzung",
+    "fundstelle": "§ 4 Abs. 2",
+    "status": "belegt",
+    "anmerkung": "Weimar 60, Suhl 84, Eisenach 84, Meiningen 90, Erfurt 108, Ilmenau 50, Marth 50 (jeweilige Satzung)"
+  },
+  {
+    "id": "jv-hund-hundesteuer-jagdhund-th",
+    "groesse": "Hundesteuer für brauchbare Jagdhunde in Thüringer Satzungen mit Ermäßigung",
+    "spanne": [
+      25,
+      45
+    ],
+    "einheit": "€/Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "weimar-2025-hundesteuersatzung",
+    "fundstelle": "§ 9 Nr. 3",
+    "status": "belegt",
+    "anmerkung": "halber Satz in Weimar, Suhl, Eisenach, Marth, Meiningen; Erfurt (Fassung 2010) und Ilmenau ohne Ermäßigung"
+  },
+  {
+    "id": "jv-hund-meute-tagessatz",
+    "groesse": "Entgelt für Stöberhunde/Meuten je Hund und Tag",
+    "spanne": [
+      25,
+      30
+    ],
+    "einheit": "€/Hund/Tag",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland",
+    "quelle": "wuh-2025-stoeberhundgruppen",
+    "fundstelle": "Verzeichnis, Einträge mit Preisangabe",
+    "status": "schaetzung",
+    "anmerkung": "Anbieterangaben; viele Gruppen kostenlos oder nach Absprache; Pauschalen 200–250 €/Tag"
+  },
+  {
+    "id": "jv-hund-hundegeld-baysf",
+    "groesse": "Hundegeld BaySF Forstbetrieb Schnaittenbach je Hundeführer und Jagd, erster Hund",
+    "wert": 35,
+    "einheit": "€",
+    "bezugsjahr": 2025,
+    "geltung": "Bayern (ein Forstbetrieb)",
+    "quelle": "baysf-2025-schnaittenbach-hundefuehrer",
+    "fundstelle": "Abschnitt Hundegeld",
+    "status": "belegt",
+    "anmerkung": "je weiterer Hund 20 €, höchstens 95 €; Hunde nicht versichert"
+  },
+  {
+    "id": "jv-hund-hunde-je-100ha-kastl",
+    "groesse": "Stöberhunde je 100 ha Treibfläche, Bewegungsjagd auf Rehe",
+    "wert": 4.4,
+    "spanne": [
+      4.0,
+      5.0
+    ],
+    "einheit": "Hunde/100 ha",
+    "bezugsjahr": 2009,
+    "geltung": "Bayern (Kastl)",
+    "quelle": "lang-2010-bewegungsjagd-rehe-kastl",
+    "fundstelle": "Tab. 1, S. 87",
+    "status": "schaetzung",
+    "anmerkung": "Tab. 1: im Mittel 24,8 Hunde auf 567,5 ha (Einzeljahre 22–30 Hunde auf 550–600 ha); der Autor nennt einen Hund je 23 ha; ein Revier, 2,5-stündige Jagden"
+  },
+  {
+    "id": "jv-hund-hunde-je-100ha-vogesen",
+    "groesse": "Hunde je 100 ha Treibfläche, Drückjagd",
+    "wert": 8.7,
+    "einheit": "Hunde/100 ha",
+    "bezugsjahr": 2018,
+    "geltung": "Frankreich (Vogesen)",
+    "quelle": "chassagneux-2019-rotwild-bewegung-nach-drueckjagd",
+    "fundstelle": "S. 3",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rechnung aus Median 6 Hunde je rund 69 ha"
+  },
+  {
+    "id": "jv-hund-strecke-je-hund-sw",
+    "groesse": "Zusätzliche Schwarzwildstrecke je zusätzlichem Hund und Jagd",
+    "wert": 0.063,
+    "spanne": [
+      0.054,
+      0.072
+    ],
+    "einheit": "Sauen/Hund/Jagd",
+    "bezugsjahr": 2018,
+    "geltung": "Italien (Kampanien)",
+    "quelle": "varuzza-2023-hunde-strecke-wildschwein",
+    "fundstelle": "Tab. 3",
+    "status": "schaetzung",
+    "anmerkung": "95 %-KI; Treibfläche unbekannt, nicht ursächlich"
+  },
+  {
+    "id": "jv-hund-laufstrecke-je-jagd",
+    "groesse": "Laufstrecke eines Stöberhundes je Jagd",
+    "wert": 16.5,
+    "spanne": [
+      14.3,
+      18.7
+    ],
+    "einheit": "km",
+    "bezugsjahr": 2013,
+    "geltung": "Deutschland",
+    "quelle": "lang-2014-gps-stoeberhunde",
+    "fundstelle": "Tab. 3",
+    "status": "schaetzung",
+    "anmerkung": "Hündinnen/Rüden; Frankreich im Mittel 27,9 km (rozier-delgado-2025)"
+  },
+  {
+    "id": "jv-hund-angriff-je-einsatz-sw",
+    "groesse": "Angriffe durch Schwarzwild je Hundeeinsatz auf Drückjagden",
+    "wert": 0.16,
+    "spanne": [
+      0.15,
+      0.16
+    ],
+    "einheit": "je Einsatz",
+    "bezugsjahr": 2016,
+    "geltung": "Tschechien (Mittelböhmen)",
+    "quelle": "adamkova-2025-wildschwein-angriffe-jagdhunde",
+    "fundstelle": "Abschn. 3",
+    "status": "schaetzung",
+    "anmerkung": "589/3.634; Quelle nennt 0,15"
+  },
+  {
+    "id": "jv-hund-verletzung-je-einsatz-sw",
+    "groesse": "Verletzungen durch Schwarzwild je Hundeeinsatz auf Drückjagden",
+    "wert": 0.041,
+    "spanne": [
+      0.039,
+      0.041
+    ],
+    "einheit": "je Einsatz",
+    "bezugsjahr": 2016,
+    "geltung": "Tschechien (Mittelböhmen)",
+    "quelle": "adamkova-2025-wildschwein-angriffe-jagdhunde",
+    "fundstelle": "Abschn. 3, Tab. 2",
+    "status": "schaetzung",
+    "anmerkung": "150/3.634; Quelle nennt 0,039; davon leicht 73 %, schwer 19 %, tödlich 7 %"
+  },
+  {
+    "id": "jv-hund-tod-je-einsatz-sw",
+    "groesse": "Tödliche Verletzungen durch Schwarzwild je Hundeeinsatz",
+    "wert": 0.003,
+    "einheit": "je Einsatz",
+    "bezugsjahr": 2016,
+    "geltung": "Tschechien (Mittelböhmen)",
+    "quelle": "adamkova-2025-wildschwein-angriffe-jagdhunde",
+    "fundstelle": "Tab. 2",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rechnung 11/3.634; rund 1,4 tote Hunde je 100 Drückjagden"
+  },
+  {
+    "id": "jv-hund-ueberleben-klinik-sw",
+    "groesse": "Überlebensrate tierärztlich behandelter, von Wildschweinen verletzter Hunde",
+    "wert": 0.905,
+    "spanne": [
+      0.905,
+      0.91
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2024,
+    "geltung": "Belgien (Lüttich); Korea",
+    "quelle": "surleraux-2025-wildschwein-trauma-hunde",
+    "fundstelle": "S. 163",
+    "status": "schaetzung",
+    "anmerkung": "Klinikfälle (n = 42); Korea 91 % (ko-2010)"
+  },
+  {
+    "id": "jv-hund-wolf-jagdhund-faelle-de",
+    "groesse": "Dokumentierte Wolfsübergriffe auf Jagdhunde in Deutschland",
+    "spanne": [
+      0,
+      2
+    ],
+    "einheit": "Fälle/Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland",
+    "quelle": "dbbw-2016-2025-schadensberichte-hunde",
+    "fundstelle": "Berichte 2019–2025, Abschnitt Hunde",
+    "status": "schaetzung",
+    "anmerkung": "genetisch bestätigt nur 2021 (1 Fall); Jagdhunde nicht gesondert erfasst"
+  },
+  {
+    "id": "jv-hund-wolf-ausgleich-obergrenze-rp",
+    "groesse": "Obergrenze des Wolfsausgleichs für Jagdhunde in Rheinland-Pfalz",
+    "wert": 4000,
+    "einheit": "€",
+    "bezugsjahr": 2025,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "dbbw-2016-2025-schadensberichte-hunde",
+    "fundstelle": "Bericht 2025, Tab. 9",
+    "status": "belegt",
+    "anmerkung": "Vergleichswert; Thüringen gleicht Jagdhunde seit 2020 nicht aus"
+  },
+  {
+    "id": "jv-hund-ortung-leistung",
+    "groesse": "Höchstleistung allgemein zugeteilter Hundeortung auf 155,45 MHz",
+    "wert": 1.5,
+    "einheit": "W ERP",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland",
+    "quelle": "bnetza-2021-vfg-96-hundeortung",
+    "fundstelle": "Nr. 1",
+    "status": "belegt",
+    "anmerkung": "befristet bis 31.12.2031"
+  },
+  {
+    "id": "jv-hund-kadaversuchhund-kosten-th",
+    "groesse": "Kauf- und Ausbildungskosten eines landeseigenen ASP-Kadaversuchhundes",
+    "spanne": [
+      5600,
+      8300
+    ],
+    "einheit": "€ brutto",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2024-drs-7-9757-asp-kadaversuchhunde",
+    "fundstelle": "Antwort 1–2",
+    "status": "belegt"
+  },
+  {
+    "id": "jv-hund-sn-basisentschaedigung",
+    "groesse": "Jagdhunde-Basisentschädigung für Bedienstete des Staatsbetriebs Sachsenforst",
+    "wert": 1100,
+    "einheit": "€/Jagdjahr",
+    "bezugsjahr": 2014,
+    "geltung": "Sachsen (Bedienstete)",
+    "quelle": "smul-2014-vwv-jagd",
+    "fundstelle": "Anlage Nr. 2",
+    "status": "belegt",
+    "anmerkung": "Erdhunde 600 €; Einsatzpauschale 40 € ab 10 Einsätzen"
+  },
+  {
+    "id": "jv-hund-jagdhaftpflicht-mindest-person",
+    "groesse": "Mindestdeckung der Jagdhaftpflicht für Personenschäden",
+    "wert": 500000,
+    "einheit": "€",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "bjagdg-2026",
+    "fundstelle": "§ 17 Abs. 1 Nr. 4 BJagdG",
+    "status": "belegt",
+    "anmerkung": "Sachschäden 50.000 €; Hunde nicht erwähnt"
   }
 ]

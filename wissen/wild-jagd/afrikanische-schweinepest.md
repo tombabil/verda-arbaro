@@ -4,7 +4,7 @@ thema: wild-jagd
 status: belegt
 stand: 2026-12-21
 geltung: Thüringen
-quellen: [fli-2026-asp-lage, tmsgaf-2026-asp-informationen, eu-2023-594-asp-durchfuehrungsverordnung, schwpestv-2026, tiergesg-2026, tlt-2024-drs-7-9757-asp-kadaversuchhunde, tlt-2025-drs-8-2210-schwarzwildpraemie, tlt-2025-drs-8-1425-asp-pauschale, thueringenforst-2026-formulare-jagd, fid-2025-jagdpraemie-asp, proplanta-2026-asp-aufwandspauschale, djv-2026-jahresstrecken-laender, sms-sn-2026-pm-asp-getilgt, mleuv-bb-2026-asp-lage]
+quellen: [fli-2026-asp-lage, tmsgaf-2026-asp-informationen, eu-2023-594-asp-durchfuehrungsverordnung, schwpestv-2026, tiergesg-2026, tlt-2024-drs-7-9757-asp-kadaversuchhunde, tlt-2025-drs-8-2210-schwarzwildpraemie, tlt-2025-drs-8-1425-asp-pauschale, thueringenforst-2026-formulare-jagd, fid-2025-jagdpraemie-asp, proplanta-2026-asp-aufwandspauschale, djv-2026-jahresstrecken-laender, sms-sn-2026-pm-asp-getilgt, mleuv-bb-2026-asp-lage, ljv-th-2026-asp-kadaversuchhunde]
 ---
 
 # Afrikanische Schweinepest (ASP)
@@ -68,7 +68,7 @@ Zum Vergleich mit der Gesamtstrecke: 2022 wurden 17.716 Wildschweine gefördert,
 
 **Verfahren.** Bewilligungsstelle ist ThüringenForst AöR. Es gibt zwei Förderzeiträume im Jahr; der Winterzeitraum läuft vom 1. Oktober bis 31. März, der Antrag ist bis 15. April zu stellen [tlt-2025-drs-8-1425-asp-pauschale, Antwort 1]. Die Auszahlung stockte 2025 zweimal: wegen der vorläufigen Haushaltsführung und wegen eines Stopps im Juli und August 2025 [tlt-2025-drs-8-1425-asp-pauschale, Antwort 2; tlt-2025-drs-8-2210-schwarzwildpraemie, Antwort 1].
 
-**Krisenvorbereitung.** Fünf Kadaversuchhunde haben in Thüringen die Prüfung bestanden. Das Land hält sie für eine monatelange Bekämpfung im ungünstigen Fall für nicht ausreichend und plant den Rückgriff auf Gespanne aus anderen Ländern [tlt-2024-drs-7-9757-asp-kadaversuchhunde, Antwort 6]. Beschafft wurden außerdem Elektro- und Festzäune, Fanganlagen, Kühlboxen für Kadaver, Ausstattung für Bergeteams und Wärmebildtechnik. Dazu kamen Übungen, die Förderung von Bejagungsschneisen (2020) und Schulungen zur Fangjagd (2021–2024) [tlt-2024-drs-7-9757-asp-kadaversuchhunde, Antwort 10].
+**Krisenvorbereitung.** Fünf Kadaversuchhunde haben in Thüringen die Prüfung bestanden. Das Land hält sie für eine monatelange Bekämpfung im ungünstigen Fall für nicht ausreichend und plant den Rückgriff auf Gespanne aus anderen Ländern [tlt-2024-drs-7-9757-asp-kadaversuchhunde, Antwort 6]. Nach den Mindestanforderungen des Landesjagdverbands muss ein Kadaversuchhund kein Jagdhund sein und sein Führer keinen Jagdschein haben; geprüft wird, ob der Hund je Fläche zwei von drei ausgelegten Suchgegenständen in 20 Minuten findet und anzeigt, ohne sie anzuschneiden oder zu apportieren [ljv-th-2026-asp-kadaversuchhunde]. Beschafft wurden außerdem Elektro- und Festzäune, Fanganlagen, Kühlboxen für Kadaver, Ausstattung für Bergeteams und Wärmebildtechnik. Dazu kamen Übungen, die Förderung von Bejagungsschneisen (2020) und Schulungen zur Fangjagd (2021–2024) [tlt-2024-drs-7-9757-asp-kadaversuchhunde, Antwort 10].
 
 Kennzahlen: `../zahlen/wildarten-thueringen.json`, Kennungen `wa-asp-*`.
 

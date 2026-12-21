@@ -2,9 +2,9 @@
 titel: Bewegungsjagd – Drückjagd, Stöberjagd, Ansitzdrückjagd, revierübergreifend
 thema: verfahren
 status: schaetzung
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Deutschland (Messwerte aus Baden-Württemberg, Rheinland-Pfalz, Brandenburg, Nordrhein-Westfalen, Berlin, Bayern; Vergleichswerte Schweiz, Österreich, Frankreich, Tschechien/Schweden); Rechtsrahmen Thüringen
-quellen: [thjg-2025, thuerjzvo-2019, linderoth-2008-aufwand-schwarzwildjagd, sigmund-2018-schwarzwildbewirtschaftung-bw, hohmann-2018-jagdruhe-pfaelzerwald, spichale-engel-2010-ansitzdrueckjagd, heute-2022-rehwildprojekt-nrw, hupe-2020-bejagungsstrategien-berlin, goltz-2022-biowild-schlussbericht, voelk-2010-bewegungsjagd-oebf, thueringenforst-2026-allgemeines-jagd, nlphh-2026-wildtierregulierung, bylt-2020-drs-18-9322-saufang-nachtziel, bylt-2023-drs-18-29990-strecken-baysf, baysf-2023-grundsaetze-jagd, simon-2022-alttierbejagung, baumann-2003-bewegungsjagd-solothurn, martin-2017-bleifreie-munition-jagd, kelle-2013-6000-nachsuchen, keuling-stier-2009-raumnutzung-schwarzwild-mv, olejarz-2024-fluchtverhalten-wildschwein-jagd, chassagneux-2020-rotwild-drueckjagd-flucht, svlfg-2024-vsg-4-4-jagd, walch-2023-pirsch-hundeentschaedigung, tlt-2017-drs-6-4860-jagd-suedthueringen]
+quellen: [thjg-2025, thuerjzvo-2019, linderoth-2008-aufwand-schwarzwildjagd, sigmund-2018-schwarzwildbewirtschaftung-bw, hohmann-2018-jagdruhe-pfaelzerwald, spichale-engel-2010-ansitzdrueckjagd, heute-2022-rehwildprojekt-nrw, hupe-2020-bejagungsstrategien-berlin, goltz-2022-biowild-schlussbericht, voelk-2010-bewegungsjagd-oebf, thueringenforst-2026-allgemeines-jagd, nlphh-2026-wildtierregulierung, bylt-2020-drs-18-9322-saufang-nachtziel, bylt-2023-drs-18-29990-strecken-baysf, baysf-2023-grundsaetze-jagd, simon-2022-alttierbejagung, baumann-2003-bewegungsjagd-solothurn, martin-2017-bleifreie-munition-jagd, kelle-2013-6000-nachsuchen, keuling-stier-2009-raumnutzung-schwarzwild-mv, olejarz-2024-fluchtverhalten-wildschwein-jagd, chassagneux-2020-rotwild-drueckjagd-flucht, svlfg-2024-vsg-4-4-jagd, walch-2023-pirsch-hundeentschaedigung, tlt-2017-drs-6-4860-jagd-suedthueringen, lang-2010-bewegungsjagd-rehe-kastl, baysf-2025-schnaittenbach-hundefuehrer, adamkova-2025-wildschwein-angriffe-jagdhunde, chassagneux-2019-rotwild-bewegung-nach-drueckjagd]
 ---
 
 # Bewegungsjagd (Drückjagd, Stöberjagd, Ansitzdrückjagd)
@@ -57,7 +57,8 @@ Bei einer **Bewegungsjagd** bringen wenige Durchgeher und Hunde das Wild in Bewe
 | Schüsse je Sau / Anteil erlegt / nachgesucht | 1,8 / 70 % / 39 % | Solothurn CH 2002 | [baumann-2003-bewegungsjagd-solothurn, Tab. 1–2] |
 | Schwarzwildstrecke BaySF nach Jagdart | Bewegungsjagd 5.906, Einzeljagd 8.150, Sammelansitz 1.007 | Bayern 2019/20 | [bylt-2020-drs-18-9322-saufang-nachtziel, S. 2] |
 | Teilnehmerbeitrag Bewegungsjagd | 20 € je Schütze | NRW-Revier | [heute-2022-rehwildprojekt-nrw, S. 12] |
-| Hundegeld ThüringenForst | 30 € je Tag und Hund; Tod 800/1.700 €; Tierarzt bis 1.500 € | Presseangabe 2023 | [walch-2023-pirsch-hundeentschaedigung] |
+| Hundegeld ThüringenForst | 30 € je Tag und Hund; Tod 800/1.700 €; Tierarzt bis 1.500 € | Presseangabe 2023; Regelung intern (DO Jagd Anlage 8a/8b), nicht im Wortlaut geprüft | [walch-2023-pirsch-hundeentschaedigung; tlt-2017-drs-6-4860-jagd-suedthueringen, Anlage DO Jagd 2013, S. 8 und 31] |
+| Hundegeld BaySF Forstbetrieb Schnaittenbach | 35 € erster Hund, je weiterer 20 €, höchstens 95 € je Führer und Jagd | Bayern 2025, Primärquelle | [baysf-2025-schnaittenbach-hundefuehrer] |
 
 **Streckenstruktur Bewegungsjagd gegen Gesamtstrecke (Bayerische Staatsforsten 2022/23)** [bylt-2023-drs-18-29990-strecken-baysf, Anlagen 1–2, eigene Summen]:
 
@@ -89,7 +90,8 @@ Eine Drückjagd auf 400–1.000 ha bindet 20–60 Schützen, Durchgeher und Hund
 
 ## Bedeutung für die Simulation
 
-- Jagdtag-Ereignis „Bewegungsjagd“: Fläche, Stände (10–20 je 100 ha), Hunde (4–15 je 100 ha), Dauer 3 h.
+- Jagdtag-Ereignis „Bewegungsjagd“: Fläche, Stände (10–20 je 100 ha), Hunde 4–15 je 100 ha als Spielannahme; gemessen sind sehr verschiedene Dichten: Böblingen unter 2 (7 Hunde auf 400–1.700 ha), Kastl 4,4 [lang-2010-bewegungsjagd-rehe-kastl, Tab. 1], Vogesen rund 9 [chassagneux-2019-rotwild-bewegung-nach-drueckjagd, S. 3, eigene Rechnung], NRW-Rehwildprojekt 12–16 (24–32 Hunde auf gut 200 ha, eigene Rechnung); eine amtliche Empfehlung gibt es nicht (Präzisierung 21.12.2026), Dauer 3 h.
+- Hunderisiko je Einsatz auf Schwarzwild: Verletzung rund 4 %, tödlich rund 0,3 % (Tschechien) [adamkova-2025-wildschwein-angriffe-jagdhunde, Abschn. 3, Tab. 2]; Einzelheiten in `../wild-jagd/jagdhunde.md`.
 - Erlegung: je 100 ha Treibfläche 0,5–1 Stück je Art bei Dichten wie im Pfälzerwald; skaliert mit der Dichte aus dem Jahresmodell (Annahme).
 - Klassenverteilung der Strecke nach der Tabelle oben (Kälber- und Kitzanteil höher, Böcke kaum).
 - Störung: Fluchtstrecke 1,5–1,8 km, Rückkehr nach 1–1,5 Tagen; 38 % des Rotwilds nach sechs Tagen nicht zurück (Rotwild, gezäuntes Gebiet).
