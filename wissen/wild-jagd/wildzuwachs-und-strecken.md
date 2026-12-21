@@ -2,9 +2,9 @@
 titel: Wildzuwachs, Abschussgliederung und Jagdstrecken in Thüringen
 thema: wild-jagd
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringen
-quellen: [thjgavo-2026, tlt-2023-drs-7-7755-rotwild, tlt-2023-drs-7-8489-rehwildstrecke, tlt-2017-drs-6-4860-jagd-suedthueringen, djv-2026-jahresstrecken-laender]
+quellen: [thjgavo-2026, tlt-2023-drs-7-7755-rotwild, tlt-2023-drs-7-8489-rehwildstrecke, tlt-2017-drs-6-4860-jagd-suedthueringen, djv-2026-jahresstrecken-laender, andersen-1953-reh-kaloe-totalabschuss, gaillard-2000-fitness-populationsdynamik-grossherbivoren]
 ---
 
 # Wildzuwachs, Abschussgliederung und Jagdstrecken in Thüringen
@@ -79,7 +79,7 @@ Widersprüche: Beim Rotwild stimmen DJV und Landtag 2015/16–2021/22 überein, 
 
 ## Streitpunkte
 
-- Die Zuwachsraten der Verordnung sind Konventionen. Tatsächliche Zuwachsraten hängen von Lebensraum, Witterung und Prädatoren ab; dafür wurden keine Thüringer Messungen gelesen.
+- Die Zuwachsraten der Verordnung sind Konventionen. Tatsächliche Zuwachsraten hängen von Lebensraum, Witterung und Prädatoren ab; dafür wurden keine Thüringer Messungen gelesen. Zum Vergleich: Beim dänischen Totalabschuss auf Kalø (1950) trugen Ricken über zwei Jahre im Mittel 1,8 Kitze, alle 46 untersuchten Ricken waren trächtig; der Autor errechnete einen theoretischen Zuwachs von 62 % des Gesamtbestands im Jahr und eine Abwanderung von 60–80 Rehen im Jahr, weil vorher nur rund 16 Rehe jährlich erlegt worden waren [andersen-1953-reh-kaloe-totalabschuss, S. 139–144, Zusammenfassung]. Bei 122 weiblichen unter 213 Rehen entspricht das grob 110 % des weiblichen Bestands (eigene Rechnung), also der Größenordnung der Thüringer Regel. Über viele Arten großer Pflanzenfresser überleben im Mittel nur rund 52 % der Jungtiere das erste Jahr, erwachsene Weibchen zu rund 87 %; die Schwankung des Zuwachses geht vor allem auf die Jungtiere zurück (beim Reh in Chizé 94 %) [gaillard-2000-fitness-populationsdynamik-grossherbivoren, S. 372–376, Tab. 2].
 - Der Rehwildabschuss je 100 ha ist in den Landesjagdbezirken etwa doppelt so hoch wie im übrigen Land (eigene Berechnung). Ob das an höheren Beständen, intensiverer Jagd oder anderen Waldanteilen liegt, lässt sich aus den Daten nicht ablesen.
 
 ## Bedeutung für Waldbesitzer
@@ -96,4 +96,4 @@ Die Abschusshöhe muss mindestens den Zuwachs abschöpfen, sonst wächst der Bes
 
 - Amtliche Thüringer Jagdstrecken 2023/24 bis 2025/26 aller Schalenwildarten, besonders Schwarzwild, Dam- und Muffelwild.
 - Gemessene Wilddichten (zum Beispiel Fotofallen- oder Losungszählungen) in Thüringen.
-- Messwerte zu Zuwachsraten aus Wildforschung statt Verordnungswerten.
+- Messwerte zu Zuwachsraten aus mitteleuropäischer Wildforschung statt Verordnungswerten; gelesen sind bisher nur der dänische Totalabschuss von 1950 und eine internationale Übersicht (siehe Streitpunkte).

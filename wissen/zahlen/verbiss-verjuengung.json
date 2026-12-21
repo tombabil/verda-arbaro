@@ -591,17 +591,14 @@
   {
     "id": "vb-dw-dichteschwelle-ramirez",
     "groesse": "Rehwilddichte, ab der Huftiere die Waldverjüngung beeinträchtigen (weltweite Übersicht)",
-    "spanne": [
-      10,
-      23
-    ],
+    "wert": 10.2,
     "einheit": "Stück/km²",
     "bezugsjahr": 2018,
     "geltung": "gemäßigte Wälder weltweit",
-    "quelle": "ramirez-2019-ungulaten-langzeit-veluwe",
-    "fundstelle": "Abschnitt 4 (Manuskriptzeilen 369–372) und Abschnitt 4.5 (Zeilen 436–442)",
-    "status": "umstritten",
-    "anmerkung": "Nur sekundär nach Ramirez et al. 2018 (nicht gelesen); im selben Text einmal „über 10–23“, einmal „10–13“; auf produktiven Standorten höher."
+    "quelle": "ramirez-2018-ungulaten-review",
+    "fundstelle": "S. 409, Abschnitt 4.2",
+    "status": "belegt",
+    "anmerkung": "korrigiert am 21.12.2026 nach dem Original: 115 kg metabolisches Körpergewicht je km² = 10,2 Rehe oder 2,3 Rothirsche je km² (Verjüngung); Waldstruktur 12,5 Rehe, Waldfunktionen 22,5 Rehe je km². Bisher Spanne 10–23 nur sekundär nach ramirez-2019-ungulaten-langzeit-veluwe; der dortige scheinbare Widerspruch „10–23“ gegen „10–13“ erklärt sich durch die drei Schwellen. Schwelle eines s-förmigen Abfalls über 435 Fälle, nicht Optimum; produktive Standorte vertragen mehr."
   },
   {
     "id": "vb-dw-veluwe-dichte",
@@ -2345,7 +2342,7 @@
     "quelle": "bonfils-2025-haehersaat",
     "fundstelle": "S. 172",
     "status": "schaetzung",
-    "anmerkung": "nur sekundär nach den Ouden et al. (2003); Versteck wenige cm tief (nach Bossema 1979)"
+    "anmerkung": "nur sekundär nach den Ouden et al. (2003); Versteck wenige cm tief, nach Bossema 1979 bis 4 cm (bossema-1979-jays-and-oaks, S. 91, am Original geprüft am 21.12.2026). Bossema nennt 4.600 Eicheln je Häher und Saison, übernommen aus Schuster 1950 (S. 99)."
   },
   {
     "id": "vb-fe-schwarzwild-wuehlflaeche",
@@ -4305,5 +4302,263 @@
     "fundstelle": "Tab. 4 (Text Ergebnisse nennt abweichend −0,588)",
     "status": "belegt",
     "anmerkung": "± 0,194, p = 0,004; Luchsgeruch −0,419 ± 0,194 (p = 0,031). Kurzer Gehegeversuch, nicht auf Reviere übertragbar. geprüft am 20.12.2026: Wert korrigiert von −0,588 (Fließtext) auf −0,558 (Tab. 4); nur dieser Wert passt zu z = −2,871 und Odds Ratio 1,75 (Tab. 5). Luchs −0,419 ± 0,194 bestätigt; Daten April–Juni 2019, drei Gehege am Nationalpark Bayerischer Wald."
+  },
+  {
+    "id": "vb-dw-ramirez-schwelle-struktur",
+    "groesse": "Rehwilddichte, ab der Huftiere die Waldstruktur beeinträchtigen (weltweite Übersicht)",
+    "wert": 12.5,
+    "einheit": "Stück/km²",
+    "bezugsjahr": 2018,
+    "geltung": "gemäßigte Wälder weltweit",
+    "quelle": "ramirez-2018-ungulaten-review",
+    "fundstelle": "S. 409, Abschnitt 4.2",
+    "status": "belegt",
+    "anmerkung": "141 kg metabolisches Körpergewicht je km²; entspricht 2,7 Rothirschen je km²."
+  },
+  {
+    "id": "vb-dw-ramirez-schwelle-funktion",
+    "groesse": "Rehwilddichte, ab der Huftiere Waldfunktionen (Stoff- und Nährstoffkreisläufe u. a.) beeinträchtigen",
+    "wert": 22.5,
+    "einheit": "Stück/km²",
+    "bezugsjahr": 2018,
+    "geltung": "gemäßigte Wälder weltweit",
+    "quelle": "ramirez-2018-ungulaten-review",
+    "fundstelle": "S. 409, Abschnitt 4.2",
+    "status": "belegt",
+    "anmerkung": "251 kg metabolisches Körpergewicht je km²; entspricht 4,9 Rothirschen je km². Mittel über alle Bereiche 169 kg ≈ 15 Rehe je km²."
+  },
+  {
+    "id": "vb-dw-ramirez-anteil-negativ",
+    "groesse": "Anteil der Fälle mit signifikant negativer Wirkung wilder Huftiere auf den Wald",
+    "wert": 70,
+    "einheit": "%",
+    "bezugsjahr": 2018,
+    "geltung": "gemäßigte Wälder weltweit, 435 Fälle",
+    "quelle": "ramirez-2018-ungulaten-review",
+    "fundstelle": "S. 408",
+    "status": "belegt",
+    "anmerkung": "positiv 11 %, ohne Unterschied 19 %; Verjüngungsabundanz in 79 % von 139 Fällen gesenkt."
+  },
+  {
+    "id": "vb-dw-gill-morgan-schwelle",
+    "groesse": "Wilddichte, oberhalb derer die Naturverjüngung (30–150 cm) im Tiefland voraussichtlich nicht mehr ausreicht",
+    "wert": 14,
+    "einheit": "Stück/km²",
+    "bezugsjahr": 2010,
+    "geltung": "England und Wales, Laubmischwälder im Tiefland (Reh, Muntjak, Damwild)",
+    "quelle": "gill-morgan-2010-wilddichte-naturverjuengung",
+    "fundstelle": "S. 60–61; Zusammenfassung",
+    "status": "belegt",
+    "anmerkung": "Bei dieser Dichte knapp 1.200 Sämlinge von 30–150 cm je ha, etwa die Hälfte üblicher Pflanzdichten; Abnahme am steilsten schon bei geringer Dichte."
+  },
+  {
+    "id": "vb-dw-putman-schwelle-reh-naturwald",
+    "groesse": "Rehdichte, unterhalb derer sich ungezäunte Naturwälder verjüngen",
+    "wert": 25,
+    "einheit": "Stück/km²",
+    "bezugsjahr": 2011,
+    "geltung": "Vereinigtes Königreich",
+    "quelle": "putman-2011-schwellendichten-hirsche",
+    "fundstelle": "Zusammenfassung; S. 181–182",
+    "status": "schaetzung",
+    "anmerkung": "Für große Hirscharten 4–5 je km²; Schwelle für Wirtschaftswald 4 je km² nach den Autoren weitgehend ungeprüft; Erholung braucht Dichten deutlich unter der Schadensschwelle."
+  },
+  {
+    "id": "vb-dw-clasen-ueberleben-20prozent-9jahre",
+    "groesse": "Überleben einer Mischbaumart bei 20 % jährlichem Leittriebverbiss und neun Jahren Durchwuchszeit (geklumpter Verbiss, Ausfall nach fünf Verbissen)",
+    "wert": 75,
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "Modellrechnung, Bayerischer Wald",
+    "quelle": "clasen-2015-ueberleben-verbiss-mischbaumarten",
+    "fundstelle": "Abschnitt 3.2",
+    "status": "schaetzung",
+    "anmerkung": "Bei Zufallsverteilung 98 %; bei 17 Jahren 37 % (76 %); bei 50 % Verbiss und neun Jahren 5 % (50 %). Modell mit angenommener Ausfallregel."
+  },
+  {
+    "id": "vb-dw-kupferschmid-zuwachsminderung-esche-2x",
+    "groesse": "Minderung des Höhenzuwachses junger Eschen in unverbissenen Jahren nach zweimaligem Winterverbiss",
+    "wert": 35,
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Schweiz, Albisriederberg (Zürich), beschattete Pflanzen",
+    "quelle": "kupferschmid-2008-esche-ahorn-winterverbiss",
+    "fundstelle": "Tab. 2; S. 127–128",
+    "status": "belegt",
+    "anmerkung": "Esche nach einem Verbiss −21 %; Bergahorn −9 % (einmal) bzw. −17 % (zweimal). Kein Ausgleich im Bestand."
+  },
+  {
+    "id": "vb-dw-kupferschmid-tanne-sterblichkeit-3-winter",
+    "groesse": "Durch Tiere verursachte Sterblichkeit gepflanzter Weißtannen nach drei offenen Wintern",
+    "wert": 52,
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Schweiz, Glarus, Buchenwald, Gamsverbiss",
+    "quelle": "kupferschmid-2014-abies-alba-mortalitaet",
+    "fundstelle": "Zusammenfassung; Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Nach einem offenen Winter 2,8–16,4 %; Leittriebverbiss im ersten offenen Winter 62 %."
+  },
+  {
+    "id": "vb-dw-kuijper-zaun-pflanzen-ueber-50cm",
+    "groesse": "Dichte der Verjüngung über 50 cm nach sieben Jahren im Zaun (gegen 0,21 außerhalb)",
+    "wert": 0.69,
+    "einheit": "Pflanzen/m²",
+    "bezugsjahr": 2007,
+    "geltung": "Polen, Białowieża, mit Wolf und Luchs",
+    "quelle": "kuijper-2010-bialowieza-verjuengung",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Außerhalb 0,21 je m²; Hainbuche außerhalb 68 % der Pflanzen über 50 cm, im Zaun 38 %. Pflanzen bis 50 cm ohne Zaunwirkung."
+  },
+  {
+    "id": "vb-dw-reimoser-fichte-verbissen-kahlschlag",
+    "groesse": "Anteil verbissener Fichten im Revier mit großflächigen Kahlschlägen (gegen 0,76 % im naturnahen Revier)",
+    "wert": 22.3,
+    "einheit": "%",
+    "bezugsjahr": 1996,
+    "geltung": "Österreich (Steiermark), Fichten-Tannen-Buchenwald, Reh",
+    "quelle": "reimoser-1996-huftiere-waldbausystem",
+    "fundstelle": "Tab. 1, S. 109",
+    "status": "belegt",
+    "anmerkung": "Kleine Kahlschläge 4,22 %; Rehdichte-Index 70 (Kahlschlag) gegen 102 und 128: höchster Schaden bei geringster Dichte."
+  },
+  {
+    "id": "vb-sc-ligot-schaelrate-jahr",
+    "groesse": "Mittlere jährliche Rate frischer Schäle an Fichte und Douglasie über Jagdzonen",
+    "spanne": [
+      2.1,
+      4.3
+    ],
+    "einheit": "% der Bäume je Jahr",
+    "bezugsjahr": 2007,
+    "geltung": "Belgien, Ardennen, Rotwild 0,2–8 je km²",
+    "quelle": "ligot-2013-schaele-modell-belgien",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Höchstwerte einzelner Zonen 8,7–12,8 %; rund 80 % der frischen Schäle im Winter."
+  },
+  {
+    "id": "vb-sc-ligot-anteil-dichte-erklaerung",
+    "groesse": "Anteil der Rotwilddichte an der erklärten Streuung der jährlichen Schälrate",
+    "wert": 39,
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "Belgien, Ardennen",
+    "quelle": "ligot-2013-schaele-modell-belgien",
+    "fundstelle": "Tab. 4",
+    "status": "belegt",
+    "anmerkung": "Modell erklärt 44 %; Nadelholzanteil 15 %, Feldanteil 15 %, Schneetage 12 %, Siedlungsentfernung 11 %, Bodenvegetationsvielfalt 9 %."
+  },
+  {
+    "id": "vb-sc-vacek-faeule-ausbreitung",
+    "groesse": "Ausbreitung der Stammfäule nach Schäle an Fichte",
+    "spanne": [
+      5.7,
+      9.6
+    ],
+    "einheit": "cm je Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Tschechien, 42–49-jährige Fichtenreinbestände (Sika bzw. Rotwild)",
+    "quelle": "vacek-2020-schaele-stammfaeule",
+    "fundstelle": "Abschnitt 3.2",
+    "status": "belegt",
+    "anmerkung": "Fäule bis 4,5 bzw. 6,0 m über der Wunde (Mittel 1,9 bzw. 3,1 m); 92 % Stereum sanguinolentum."
+  },
+  {
+    "id": "vb-sc-vacek-volumenverlust-stark",
+    "groesse": "Geringeres Stammvolumen stark geschälter Fichten gegenüber ungeschälten",
+    "spanne": [
+      50,
+      71
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Tschechien, Fichtenreinbestände",
+    "quelle": "vacek-2020-schaele-stammfaeule",
+    "fundstelle": "Zusammenfassung; Abschnitt 3.1",
+    "status": "schaetzung",
+    "anmerkung": "Leicht geschält 25–28 %. Querschnittsvergleich, Ursache und Wirkung nicht getrennt; faul im Mittel 30 bzw. 39 % des Derbholzvolumens."
+  },
+  {
+    "id": "vb-sc-verheyden-schaelrate-kumuliert",
+    "groesse": "Kumulierte Schälrate anfälliger Bäume über europäische Standorte",
+    "spanne": [
+      0,
+      84
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2006,
+    "geltung": "Europa, 36 Standorte",
+    "quelle": "verheyden-2006-schaele-europa",
+    "fundstelle": "Zusammenfassung; S. 221",
+    "status": "belegt",
+    "anmerkung": "Rinde über 10 % der Nahrung nur in schneereichen Gebieten (Polen bis 56 % der Bisse); Fütterung ohne nachweisbaren Einfluss."
+  },
+  {
+    "id": "vb-fe-bossema-saemlinge-haeherspuren",
+    "groesse": "Anteil der Eichensämlinge mit Schnabelspuren des Eichelhähers",
+    "wert": 59,
+    "einheit": "%",
+    "bezugsjahr": 1979,
+    "geltung": "Niederlande (Drente), 369 Sämlinge an 40 Orten",
+    "quelle": "bossema-1979-jays-and-oaks",
+    "fundstelle": "S. 69",
+    "status": "belegt",
+    "anmerkung": "An 87 % der Orte; Sämlinge vor allem im Offenen und an Rändern."
+  },
+  {
+    "id": "vb-fe-gomez-haeher-distanz-mittel",
+    "groesse": "Mittlere Flugstrecke des Eichelhähers beim Eicheltransport",
+    "wert": 263,
+    "einheit": "m",
+    "bezugsjahr": 2001,
+    "geltung": "Spanien, Sierra Nevada, Steineiche",
+    "quelle": "gomez-2003-eichelausbreitung-haeher",
+    "fundstelle": "S. 578",
+    "status": "belegt",
+    "anmerkung": "Median 200 m, Spanne 5–1.000 m; 80 % der Flüge in Kiefernaufforstungen; Versteck 1,5 cm tief (0,5–4)."
+  },
+  {
+    "id": "vb-fe-kurek-sterblichkeit-vierergruppe",
+    "groesse": "Sterblichkeit in Vierergruppen gesäter Eicheln nach drei Jahren (gegen höchstens 23 % bei Einzelsaat)",
+    "wert": 90,
+    "einheit": "%",
+    "bezugsjahr": 2016,
+    "geltung": "Polen, mäusesicher gezäunt",
+    "quelle": "kurek-2018-haeher-eicheln-larder",
+    "fundstelle": "Zusammenfassung; S. 687",
+    "status": "belegt",
+    "anmerkung": "„fast 90 %“; Einzeleicheln höchstens 23 %."
+  },
+  {
+    "id": "vb-fe-mosandl-haehereichen-je-ha",
+    "groesse": "Traubeneichen aus Hähersaat unter Kiefernaltbeständen",
+    "spanne": [
+      2000,
+      4255
+    ],
+    "einheit": "Pflanzen/ha",
+    "bezugsjahr": 1998,
+    "geltung": "Sachsen, Forstbezirk Weißwasser",
+    "quelle": "mosandl-1998-haehersaat-eiche-kiefer",
+    "fundstelle": "Zusammenfassung; Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Verbissprozent der Eichen unter 130 cm 9–31 %, der Kiefern 2–8 %."
+  },
+  {
+    "id": "vb-fe-kollmann-keimung-eiche-boden",
+    "groesse": "Keimrate geschützter Traubeneicheln im Boden (gegen 4–34 % an der Oberfläche)",
+    "spanne": [
+      79,
+      96
+    ],
+    "einheit": "%",
+    "bezugsjahr": 1996,
+    "geltung": "Kaiserstuhl, Brachen",
+    "quelle": "kollmann-1996-eiche-hasel-ausbreitung",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Hasel im Boden 42–57 %, an der Oberfläche 0–11 %."
   }
 ]

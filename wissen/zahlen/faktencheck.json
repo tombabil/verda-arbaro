@@ -463,9 +463,9 @@
     "bezugsjahr": 2002,
     "geltung": "Chizé (Westfrankreich), eingezäuntes Versuchsgebiet, Jahrgänge 1977–1996",
     "quelle": "pettorelli-2002-reh-koerpermasse-dichte",
-    "fundstelle": "Zusammenfassung",
+    "fundstelle": "S. 750",
     "status": "belegt",
-    "anmerkung": "nur Zusammenfassung gelesen; Niederschlag Mai/Juni ohne Wirkung"
+    "anmerkung": "geprüft am Volltext am 21.12.2026: bestätigt; Niederschlag Mai/Juni ohne Wirkung"
   },
   {
     "id": "fc-d-reh-adultmasse-jahrgangsunterschied-bock",
@@ -475,9 +475,9 @@
     "bezugsjahr": 2002,
     "geltung": "Chizé (Westfrankreich)",
     "quelle": "pettorelli-2002-reh-koerpermasse-dichte",
-    "fundstelle": "Zusammenfassung",
+    "fundstelle": "S. 750",
     "status": "belegt",
-    "anmerkung": "Jahrgang 1994 gegen 1986; Geißen 4,7 kg (1995 gegen 1982); Spanne für dichtebedingte Gewichtsänderung im Wildmodul"
+    "anmerkung": "Jahrgang 1994 (27,9 kg) gegen 1986 (22,7 kg); Geißen 4,7 kg (1995: 25,2 kg gegen 1982: 20,4 kg); Spanne für dichtebedingte Gewichtsänderung im Wildmodul. Am Volltext bestätigt am 21.12.2026."
   },
   {
     "id": "fc-d-reh-fruchtbarkeit-schmalreh",
@@ -560,14 +560,14 @@
   {
     "id": "fc-d-reh-unterschaetzung-faktor-kaloe",
     "groesse": "Verhältnis von Totalabschuss zu vorheriger Bestandsschätzung beim Reh (Beispiel Kalø, 1950er Jahre)",
-    "wert": 3.5,
+    "wert": 3,
     "einheit": "Faktor",
-    "bezugsjahr": 1955,
-    "geltung": "Halbinsel Kalø (Dänemark)",
-    "quelle": "graeber-strauss-2021-unterschaetztes-reh",
-    "fundstelle": "S. 13",
-    "status": "schaetzung",
-    "anmerkung": "eigene Division 213 erlegte / 60 geschätzte Rehe; nur Wiedergabe in einer Verbandszeitschrift, Originalstudie nicht gelesen; Bezugsjahr ungefähr"
+    "bezugsjahr": 1950,
+    "geltung": "Gut Kalø (Dänemark), rund 1.000 ha, davon 340 ha Wald",
+    "quelle": "andersen-1953-reh-kaloe-totalabschuss",
+    "fundstelle": "S. 133; Zusammenfassung S. 151",
+    "status": "belegt",
+    "anmerkung": "korrigiert am 21.12.2026 nach dem Original: vorher geschätzt etwa 70 Rehe, erlegt 213, dazu 4–5 entkommen; der Autor selbst nennt „etwa das Dreifache“. Bisher 3,5 aus einer Zweitwiedergabe (graeber-strauss-2021-unterschaetztes-reh, S. 13) mit 60 geschätzten Rehen. Ein Gut, ein Jahr, sehr deckungsreiche Jungwüchse."
   },
   {
     "id": "fc-e-wolf-wachstumsrate-de-2010er",

@@ -2,9 +2,9 @@
 titel: Wildverhalten unter Jagddruck – Aktivität, Raumnutzung, Flucht, Sichtbarkeit
 thema: wild-jagd
 status: schaetzung
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Mitteleuropa (Telemetrie aus Deutschland, Frankreich, Tschechien/Schweden); keine Thüringer Telemetriestudie gefunden
-quellen: [johann-2020-aktivitaet-wildschwein, johann-2020-tagesstreifgebiete-wildschwein, keuling-stier-2009-raumnutzung-schwarzwild-mv, olejarz-2024-fluchtverhalten-wildschwein-jagd, chassagneux-2020-rotwild-drueckjagd-flucht, coppes-2017-rotwild-wege-erholung, fiederer-heurich-2023-huftiermonitoring-nlp-bw, heute-2022-rehwildprojekt-nrw, hohmann-2018-jagdruhe-pfaelzerwald, franke-ebert-2020-befliegung-reinhardswald, troeger-hohmann-2021-drohne-waermebild, servanty-2011-schwarzwild-jagddruck-demografie, linderoth-2010-schwarzwildprojekt-boeblingen, lvwa-st-2024-pm-jagdstrecke-2023-24, nitze-2018-schwarzwildbejagung-sachsen, ml-ni-2024-landesjagdbericht-2023-24]
+quellen: [johann-2020-aktivitaet-wildschwein, johann-2020-tagesstreifgebiete-wildschwein, keuling-stier-2009-raumnutzung-schwarzwild-mv, olejarz-2024-fluchtverhalten-wildschwein-jagd, chassagneux-2020-rotwild-drueckjagd-flucht, coppes-2017-rotwild-wege-erholung, fiederer-heurich-2023-huftiermonitoring-nlp-bw, heute-2022-rehwildprojekt-nrw, hohmann-2018-jagdruhe-pfaelzerwald, franke-ebert-2020-befliegung-reinhardswald, troeger-hohmann-2021-drohne-waermebild, servanty-2011-schwarzwild-jagddruck-demografie, linderoth-2010-schwarzwildprojekt-boeblingen, lvwa-st-2024-pm-jagdstrecke-2023-24, nitze-2018-schwarzwildbejagung-sachsen, ml-ni-2024-landesjagdbericht-2023-24, jarnemo-2014-rotwild-drueckjagd]
 ---
 
 # Wildverhalten unter Jagddruck
@@ -30,6 +30,8 @@ Jagd verschiebt die Aktivität von Schalenwild in die Nacht, lässt es nach Bewe
 | Wildschwein (CZ/SE) | Flucht im Mittel 1,80 km, maximale Entfernung 2,2 km, Rückkehr nach 25,8 h; 60 % nur begrenzte Flucht; Tagesstrecke +0,59 km je erlebter Jagd | [olejarz-2024-fluchtverhalten-wildschwein-jagd, Fig. 2, Tab. 1–2] (nur Einzelwerte, Lizenz NC-ND) |
 | Wildschwein (MV) | Tageseinstand nach Erlegung 1.318 m statt 747 m vom Erlegungsort; kein messbarer Effekt von Drückjagden auf die Streifgebietsgröße; Kirrung nach 1–12 Tagen wieder besucht | [keuling-stier-2009-raumnutzung-schwarzwild-mv, Kap. 3.5.4–3.5.5] |
 | Rotwild-Alttiere (FR, gezäunt) | 68 % flohen; Median 1.452 m; Rückkehr Median 34 h (jagdfrei 17 h); 38 % nach 6 Tagen nicht zurück | [chassagneux-2020-rotwild-drueckjagd-flucht, Results] |
+| Rotwild-Alttiere (SE, frei jagende Hunde) | deutliche Flucht (über 300 m) in 29 % von 156 Ereignissen: zerschnittene Landschaft 76 %, geschlossener Wald 16 %; Median 2,5 km (0,4–15 km); 28 % verließen das Streifgebiet; Rückkehr im Mittel nach 23 h (2–88 h); Fluchtneigung stieg mit jeder Jagd der Saison (Chancenverhältnis 1,25) | [jarnemo-2014-rotwild-drueckjagd, S. 80, Tab. 2] |
+| Rothirsche (SE) | Flucht in 8 von 16 Ereignissen, Median 5,1 km; Jagdbeginn löste den Zug ins Wintergebiet aus | [jarnemo-2014-rotwild-drueckjagd, S. 80–81] |
 | Rotwild (RLP) | Ansitzaufwand außerhalb einer Jagdruhezone von 38 auf 22 Ansitze je Erlegung gesunken | [hohmann-2018-jagdruhe-pfaelzerwald, S. 84] |
 | Reh (NRW) | Fluchtdistanz zu Projektbeginn oft unter 50 m (Beobachtung) | [heute-2022-rehwildprojekt-nrw, S. 12] |
 
@@ -47,7 +49,7 @@ Maschinenwerte: `wissen/zahlen/wild-jagd.json`, Kennungen `wi-aktivitaet-*`, `wi
 ## Streitpunkte
 
 - **Nachtaktivität durch welche Jagdart?** Baden-Württemberg (Jagdruhe macht tagaktiver) und Mecklenburg (reine Einzeljagd mit höchster Tagaktivität) messen Verschiedenes; der Widerspruch wird nicht aufgelöst.
-- **Fluchtdistanzen.** Gezäuntes Gebiet (Chambord) gegen offene Landschaften (CZ/SE) – die Rückkehrzeiten sind ähnlich (26–34 h), die Anteile nicht zurückgekehrter Tiere nicht vergleichbar.
+- **Fluchtdistanzen.** Gezäuntes Gebiet (Chambord) gegen offene Landschaften (CZ/SE) – die Rückkehrzeiten sind ähnlich (23–34 h), die Anteile nicht zurückgekehrter Tiere nicht vergleichbar. Rotwild floh in Chambord zu 68 %, in Schweden zu 29 %, dort aber mit großem Unterschied zwischen zerschnittener Landschaft (76 %) und geschlossenem Wald (16 %) [chassagneux-2020-rotwild-drueckjagd-flucht, Results; jarnemo-2014-rotwild-drueckjagd, S. 80]. Die schwedische Studie gibt die Spanne der Hirschfluchten in Zusammenfassung und Ergebnisteil verschieden an (2,2–13,3 gegen 1,2–13,3 km).
 - **Jagddruck und Zuwachs.** Servanty vergleicht zwei Populationen mit verschiedener Nahrung und Klima; der Jagdeffekt ist nicht sauber getrennt.
 
 ## Bedeutung für Waldbesitzer

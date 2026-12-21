@@ -2,9 +2,9 @@
 titel: Wolf in Europa – Bestände, Ökologie, Konflikte und Management
 thema: wild-jagd
 status: umstritten
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Europa
-quellen: [blanco-sundseth-2023-wolf-eu, di-bernardi-2025-wolves-europe, jarausch-2021-dispersal-de, wabakken-2026-ulv-skandinavien, naturvardsverket-2026-licensjakt-2027, ofb-2026-loups-2025-26, bafu-2026-regulierung-wolf, kupferschmid-thormann-2026-wolf-verjuengung, rl-eu-2025-1237-wolf, wielgus-peebles-2014-wolf-abschuss-risse, poudyal-2016-wolf-abschuss-gegenanalyse, bradley-2015-wolf-entnahme-rissrueckfall, grente-2025-wolf-abschuss-frankreich]
+quellen: [blanco-sundseth-2023-wolf-eu, di-bernardi-2025-wolves-europe, jarausch-2021-dispersal-de, wabakken-2026-ulv-skandinavien, naturvardsverket-2026-licensjakt-2027, ofb-2026-loups-2025-26, bafu-2026-regulierung-wolf, kupferschmid-thormann-2026-wolf-verjuengung, rl-eu-2025-1237-wolf, wielgus-peebles-2014-wolf-abschuss-risse, poudyal-2016-wolf-abschuss-gegenanalyse, bradley-2015-wolf-entnahme-rissrueckfall, grente-2025-wolf-abschuss-frankreich, kupferschmid-2018-wolf-calanda-verjuengung]
 ---
 
 # Wolf in Europa
@@ -84,7 +84,7 @@ Die Zahlen sind nicht vergleichbar. Frankreich und Skandinavien schätzen den Be
 
 **Trophische Kaskade.** Der Kommissionsbericht sieht in Europa keine Kaskade wie im Yellowstone-Nationalpark. Wölfe könnten aber örtlich Zuwachs und Dichte von Huftieren begrenzen und damit Verbiss und Wildunfälle mindern [blanco-sundseth-2023-wolf-eu, S. 8, 41]. Auch die Kaskade im Yellowstone selbst ist wissenschaftlich umstritten. Ripple, Beschta und andere halten sie für belegt, Hobbs, Brice und andere bestreiten sie; diese Arbeiten wurden nur in der Zusammenfassung gelesen.
 
-**Verbiss im Alpenraum.** Am Calanda in der Schweiz ging der Verbiss nach der Rudelbildung an einem Standort deutlich zurück. An einem zweiten Standort nahm er zu, an einem dritten blieb er etwa gleich. Die Autoren schreiben die Wirkung Wolf und Jagd gemeinsam zu [kupferschmid-thormann-2026-wolf-verjuengung].
+**Verbiss im Alpenraum.** Am Calanda in der Schweiz ging der Verbiss nach der Rudelbildung an einem Standort deutlich zurück. An einem zweiten Standort nahm er zu, an einem dritten blieb er etwa gleich. Die Autoren schreiben die Wirkung Wolf und Jagd gemeinsam zu [kupferschmid-thormann-2026-wolf-verjuengung]. Die zugrunde liegende Pilotstudie nennt sich selbst ausdrücklich keinen Beweis; der Rückgang betraf die Sommerkernzone des Rudels, die Zunahme einen Rotwild-Wintereinstand [kupferschmid-2018-wolf-calanda-verjuengung, S. 40–42].
 
 **Andere Beutegreifer.** Wölfe können Goldschakale zurückdrängen [blanco-sundseth-2023-wolf-eu, S. 41]. Für Luchs und Fuchs wurden keine belastbaren Befunde gelesen.
 

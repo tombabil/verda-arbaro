@@ -2,9 +2,9 @@
 titel: Wildschutzzaun und Einzelschutz – Verfahren und Kosten
 thema: verfahren
 status: schaetzung
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Deutschland (Kostenvergleich Baden-Württemberg 2012; Kalkulation Bayern 2022; Fördersätze Thüringen 2025, Bayern 2025, Sachsen 2023/2026, Baden-Württemberg 2020; Versuche Bayern und Baden-Württemberg; Kontrollzäune Niederösterreich)
-quellen: [goeckel-2012-wuchshuellen-kostenvergleich, tmuenf-2025-frl-forst, pefc-2020-d-1002-1-standards, lwf-2020-rechengrundlagen-baumarten, lwf-2022-merkblatt-40-wuchshilfen, stmelf-2025-waldfoepr, smul-2023-frl-wuf, smul-2026-festbetraege-frl-wuf, mlr-bw-2020-foerderpauschalen-nww, petrak-2019-verhuetung-wildschaeden, aelf-coburg-2010-wegweiser-zaunbau, schuldt-2024-wuchshuellen-mikroklima, hein-2019-douglasie-wuchshuellen, reimoser-2007-kontrollzaeune-niederoesterreich, kudernatsch-2015-verbiss-ausschlussversuch, mueller-2020-abwehr-wildverbiss, lfp-sachsen-2004-bwi2-verbiss-schutz, sachsenforst-2014-bwi3-mehrfachverbiss-schutz]
+quellen: [goeckel-2012-wuchshuellen-kostenvergleich, tmuenf-2025-frl-forst, pefc-2020-d-1002-1-standards, lwf-2020-rechengrundlagen-baumarten, lwf-2022-merkblatt-40-wuchshilfen, stmelf-2025-waldfoepr, smul-2023-frl-wuf, smul-2026-festbetraege-frl-wuf, mlr-bw-2020-foerderpauschalen-nww, petrak-2019-verhuetung-wildschaeden, aelf-coburg-2010-wegweiser-zaunbau, schuldt-2024-wuchshuellen-mikroklima, hein-2019-douglasie-wuchshuellen, reimoser-2007-kontrollzaeune-niederoesterreich, kudernatsch-2015-verbiss-ausschlussversuch, mueller-2020-abwehr-wildverbiss, lfp-sachsen-2004-bwi2-verbiss-schutz, sachsenforst-2014-bwi3-mehrfachverbiss-schutz, pellerin-2010-verbiss-totholz-schutz, kupferschmid-2005-mikrostandorte-totholz-verbiss-fichte]
 ---
 
 # Wildschutzzaun und Einzelschutz
@@ -70,6 +70,7 @@ Weitere eigene Umrechnungen (keine Quellenaussagen): Mit 14,50 €/lfm kostet ei
 ## Streitpunkte
 
 - Ob Zaun oder Jagd der bessere Weg ist, die Verjüngung zu sichern, ist forst- und jagdpolitisch umstritten; siehe Themenordner Wild und Jagd.
+- **Liegendes Holz als Ersatz für Schutz?** Zwei Versuche sprechen dagegen. In den Vogesen schützte aufgeschichtetes Kronenreisig (etwa 1 m² und 1 m hoch) weder Tanne noch Eiche; es senkte die Zahl der Sämlinge sogar im Zaun, und herauswachsende Pflanzen wurden mit Wild eher stärker verbissen [pellerin-2010-verbiss-totholz-schutz, Abschnitt 4.2]. In abgestorbenen Fichtenbeständen im Kanton Glarus hielten liegende Stämme Gämsen nicht ab; in der Montanstufe wurden Fichten nahe Stämmen eher stärker verbissen, vermutlich weil dort weniger Schnee lag [kupferschmid-2005-mikrostandorte-totholz-verbiss-fichte, S. 260–262]. Totholz hilft der Fichte aber als Keimbett [ebd., Zusammenfassung]. Beides sind kleine, örtliche Versuche; großflächige Verhaue oder Sturmwurfflächen mit dichtem Kronenmaterial sind damit nicht geprüft.
 - Die Fördersätze (z. B. 5,40 €/lfm Rehwildzaun) sind Pauschalen, keine gemessenen Kosten. Der Abstand zwischen der Göckel-Kalkulation (rund 10 €/lfm für Bau, Wartung und Abbau, 2012) und der Förderpauschale lässt sich aus den gelesenen Quellen nicht erklären.
 - Wie wirksam ein Zaun ist, hängt stark von der Messebene ab: im Versuch fast vollständig (Leittriebverbiss 0,1–0,5 % statt 5–7,5 %), in der Inventur nur mäßig (6,5 gegen 8,3 % verbissen, 2002). Ob das an Undichtigkeit, an Verbiss vor dem Zaunbau oder an der Auswahl besonders gefährdeter Flächen zum Zäunen liegt, ist nicht geklärt (siehe Grundlagen).
 - Wuchshüllen: Befürworter verweisen auf Wuchs- und Überlebensvorteile (Hein et al. 2019, Schuldt et al. 2024), Kritiker auf Kunststoffreste, Kosten und instabilen Wuchs. Die Versuchsansteller selbst empfehlen Hüllen bei Douglasie nicht und raten von Polypropylen ab.
