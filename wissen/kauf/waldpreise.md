@@ -2,9 +2,9 @@
 titel: Waldpreise und Waldbodenmarkt in Deutschland und Thüringen
 thema: kauf
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-21
 geltung: Deutschland
-quellen: [gutachterausschuss-th-2026-umsatz-preisuebersichten, gutachterausschuss-th-2020-immobilienmarktbericht, ffk-gotha-2024-bwi4-thueringen, akoga-2025-immobilienmarktbericht-deutschland, gutachterausschuss-st-2025-wald, tlt-2026-drs-8-3108-bodenpreise, bvvg-2026-faktenbroschuere-2025, smul-2000-waldwertr-sachsen]
+quellen: [gutachterausschuss-th-2026-umsatz-preisuebersichten, gutachterausschuss-th-2020-immobilienmarktbericht, ffk-gotha-2024-bwi4-thueringen, akoga-2025-immobilienmarktbericht-deutschland, gutachterausschuss-st-2025-wald, tlt-2026-drs-8-3108-bodenpreise, bvvg-2026-faktenbroschuere-2025, smul-2000-waldwertr-sachsen, topagrar-2021-colliers-waldpreise]
 ---
 
 # Waldpreise und Waldbodenmarkt
@@ -172,6 +172,7 @@ Drei Kreise (Schmalkalden-Meiningen, Saale-Orla-Kreis, Saalfeld-Rudolstadt) steh
 - Bayern allein: 5.810 Verkäufe, 8.780 ha, 259 Mio. EUR (49 % des Geldes).
 - Thüringen 2022–2024: je etwa 1.050 Verkäufe; Fläche 2.880 / 4.260 / 3.180 ha; Geld 16 / 78 / 30 Mio. EUR.
 - Datenlücken: Laut Bericht nur in Baden-Württemberg, Sachsen und Schleswig-Holstein nennenswert; Thüringen gehört nicht dazu (S. 208).
+- Westdeutsche Vergleichsgrößen (Geld ÷ Fläche, eigene Rechnung aus den Länderreihen; kein Preis, Boden und Bestand gemischt) [akoga-2025-immobilienmarktbericht-deutschland, Abb. 4-276 und 4-278, S. 211–212]: Bayern 2015 3,44, 2021 2,83, 2024 2,95 EUR/m² (2015–2024 zwischen 2,50 und 3,44); Hessen 2015–2024 zwischen 0,78 und 1,60 EUR/m² (2024: 1,02); Deutschland 1,21 (2015) bis 1,69 EUR/m² (2023). Bayern liegt damit rund fünfmal über dem Thüringer Median, Hessen knapp doppelt so hoch. Für Bayern nannte ein Maklerbericht 2021 rund 29.000 EUR/ha bei Einzelfällen bis 60.000 EUR/ha [topagrar-2021-colliers-waldpreise]. Videoangaben von 1–4 EUR/m² beschreiben also bayerische und südwestdeutsche Verhältnisse, nicht den Thüringer Markt (Faktencheck FC-AA10 bis FC-AA12 und FC-AA16 in `medien/praxisbehauptungen-im-faktencheck-runde-4-holzmarkt-und-waldkauf.md`). Eine amtliche Auswertung des Preises nach Flächengröße wurde nicht gefunden; ein Kreisbericht aus Oberbayern mit diesem Abschnitt war beim Abruf nicht mehr erreichbar.
 
 **Landwirtschaftliche Bodenpreise als Hilfsgröße.** Nach den Waldwertermittlungsrichtlinien kann der Waldbodenwert hilfsweise aus landwirtschaftlichen Bodenpreisen hergeleitet werden, wenn Waldbodenpreise fehlen [smul-2000-waldwertr-sachsen, S. 8]. Thüringer Agrarland kostete 2025 im Durchschnitt je Zweigstelle des Landesamts zwischen 8.788 EUR/ha (Zweigstelle Hildburghausen: Sonneberg, Hildburghausen, Schmalkalden-Meiningen, Suhl) und 18.727 EUR/ha (Altenburger Land) [tlt-2026-drs-8-3108-bodenpreise, S. 2]. Die gefundenen Thüringer Werte für Waldboden liegen deutlich darunter, sind aber sechs bis sieben Jahre älter (2019: 0,27 EUR/m² = 2.700 EUR/ha für Wald ohne Bestand [gutachterausschuss-th-2020-immobilienmarktbericht, S. 4-30]; Bodenrichtwert forstwirtschaftliche Fläche zum 31.12.2018 landesweit im Median 0,25 EUR/m² = 2.500 EUR/ha [gutachterausschuss-th-2020-immobilienmarktbericht, S. 7-8]). Selbst Wald mit Bestand (Median 2025: 5.500 EUR/ha [gutachterausschuss-th-2026-umsatz-preisuebersichten, Blatt 4.3.5 T4-18]) kostet weniger als Agrarland in der günstigsten Zweigstelle.
 

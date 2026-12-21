@@ -26,3 +26,7 @@ Grundsteuer A für land- und forstwirtschaftliches Vermögen (Bundesmodell).
 ## Grenzen
 
 Ob Thüringen vom Bundesmodell abweicht und welche Hebesätze gelten, nicht geprüft. Bewertung nach §§ 232 ff. BewG nicht gelesen.
+
+## Ergänzung (Faktencheck Runde 4, 21.12.2026)
+
+- § 28 Abs. 2 (gelesen über nu:legal): Die Gemeinden können Kleinbeträge bis 15 € im Jahr in einer Summe zum 15. August und bis 30 € in zwei Hälften fällig stellen. Eine Freigrenze, unter der keine Grundsteuer anfällt, enthält die Vorschrift nicht.

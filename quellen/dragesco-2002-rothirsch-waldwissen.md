@@ -23,6 +23,7 @@ Allgemeine Angaben zu Brunftzeit, Röhren und Tagesaktivität des Rothirschs (Al
 
 - Brunft Mitte September bis Mitte Oktober, Hauptphase meist in der ersten Oktoberwoche; bei hoher Dichte etwas früher (Abschnitt Fortpflanzung).
 - Ein erregter Hirsch kann bis etwa 500-mal je Stunde röhren; Phasen hoher Aktivität wechseln mit Ruhe (Abschnitt Fortpflanzung).
+- Die Nahrung besteht zu etwa zwei Dritteln aus Gräsern und Kräutern, zu einem Drittel aus Rinde, Nadeln und Blättern. In Mitteleuropa lebt der Rothirsch meist versteckt im Wald; manche Populationen, etwa in Schottland, leben mangels zusammenhängender Wälder ständig im offenen Gelände (nachgelesen 21.12.2026).
 - Rotwild ist vor allem dämmerungs- und nachtaktiv; wo es wenig gestört wird, sind Brunft und Paarung auch am Tag zu beobachten; starke Störung macht es nachtaktiv (Abschnitte Einleitung, Fortpflanzung, Ernährung).
 
 ## Grenzen
