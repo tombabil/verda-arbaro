@@ -2,9 +2,9 @@
 titel: Verkehrssicherungspflicht im Wald – waldtypische Gefahren, Waldwege, öffentliche Straßen, Erholungseinrichtungen
 thema: recht-wald
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-21
 geltung: Deutschland; Landesrecht Thüringen ergänzend
-quellen: [bgh-2012-vi-zr-311-11, bwaldg-2021, bnatschg-2026, thuerwaldg-2026-amtlich]
+quellen: [bgh-2012-vi-zr-311-11, bwaldg-2021, bnatschg-2026, thuerwaldg-2026-amtlich, gebhard-2008-auf-eigene-gefahr]
 ---
 
 # Verkehrssicherungspflicht im Wald
@@ -38,7 +38,7 @@ Keine simulationsrelevanten Zahlen; die Rechtslage ist qualitativ.
 
 ## Streitpunkte
 
-- Vor dem Urteil nahmen Teile von Rechtsprechung und Literatur an stark frequentierten Wegen eine erweiterte Pflicht an. Der BGH hat das ausdrücklich abgelehnt [bgh-2012-vi-zr-311-11, Rn. 18]. Diese Gegenposition ist damit höchstrichterlich überholt. Ob spätere Instanzgerichte bei Erholungseinrichtungen oder ausgewiesenen Trails abweichen, ist nicht geprüft.
+- Vor dem Urteil nahmen Teile von Rechtsprechung und Literatur an stark frequentierten Wegen eine erweiterte Pflicht an. Der BGH hat das ausdrücklich abgelehnt [bgh-2012-vi-zr-311-11, Rn. 18]. Diese Gegenposition ist damit höchstrichterlich überholt. Die Linie des BGH hatte die Literatur vorbereitet: Ein Aufsatz von 2008 begründete aus der Dogmatik der Verkehrssicherungspflicht und aus „auf eigene Gefahr“ in § 14 BWaldG, dass für typische Waldgefahren auch an Wegen keine Pflicht besteht; er nennt als Stütze Urteile des OLG Hamm (2007), des OLG Celle und des LG Braunschweig (2002, abgestorbener Baum am Europawanderweg) [gebhard-2008-auf-eigene-gefahr, S. 754, 762–763]. Ob spätere Instanzgerichte bei Erholungseinrichtungen oder ausgewiesenen Trails abweichen, ist nicht geprüft.
 
 ## Bedeutung für Waldbesitzer
 

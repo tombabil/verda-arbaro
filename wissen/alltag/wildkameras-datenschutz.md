@@ -2,9 +2,9 @@
 titel: Wildkameras und Kameras gegen Diebstahl – Grenzen des Datenschutzes im Wald
 thema: alltag
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-21
 geltung: Deutschland (DS-GVO, BDSG); Behördenauffassung Niedersachsen; Rechtsprechung Saarland
-quellen: [ovg-saarland-2017-2-a-213-16, lfd-ni-2019-wildkameras, bdsg-2026, topagrar-2025-holzdieb-zierenberg]
+quellen: [ovg-saarland-2017-2-a-213-16, lfd-ni-2019-wildkameras, bdsg-2026, topagrar-2025-holzdieb-zierenberg, dienstbuehl-2012-wildkameras]
 ---
 
 # Wildkameras und Kameras gegen Diebstahl – Grenzen des Datenschutzes im Wald
@@ -36,6 +36,7 @@ Kameras mit Bewegungsmelder im Wald nehmen unvermeidlich auch Spaziergänger, Pi
 ## Streitpunkte
 
 - **Strenge Linie (LfD Niedersachsen 2019):** Überwachung öffentlich zugänglicher Waldbereiche grundsätzlich unzulässig; zulässig vor allem für Natur- und Artenschutzforschung [lfd-ni-2019-wildkameras, S. 1–2].
+- **Ältere Literaturmeinung (2012, vor der DS-GVO):** Wildkameras im frei betretbaren Wald seien unzulässig, an erkennbaren jagdlichen Einrichtungen, in Wildruhezonen und (nach damaligem hessischem Recht) nachts abseits der Wege aber zulässig, weil dort niemand betreten darf. Vorgeschlagen wurde eine Landesregel: eine Kamera je Jagdbezirk bis 300 ha, eine weitere je angefangene 250 ha, Anzeige bei der Jagdbehörde, höchstens 48 Stunden Daueraufnahme [dienstbuehl-2012-wildkameras, S. 397–400]. Das OVG Saarland stellt dagegen darauf ab, ob das Betretungsverbot für Besucher tatsächlich erkennbar ist [ovg-saarland-2017-2-a-213-16, Rd. 6–8]; beide Auffassungen treffen sich bei dieser Bedingung. Die zitierten BDSG-Normen gelten in dieser Form nicht mehr.
 - **Praxis:** Waldbesitzer und Polizei setzen Kameras zur Diebstahlsaufklärung ein [topagrar-2025-holzdieb-zierenberg]. Eine Gerichtsentscheidung, die einen solchen Einsatz ausdrücklich billigt oder verwirft, wurde nicht gelesen.
 - Die Position der Thüringer Datenschutzaufsicht ist nicht bekannt.
 

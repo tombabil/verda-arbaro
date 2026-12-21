@@ -2,9 +2,9 @@
 titel: Wasserhaushalt von Waldstandorten – Bodenwasserspeicher, Trockenstressmaße, Interzeption, Sickerung und Zuwachs
 thema: boden
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Deutschland (BZE-II-Modellierung, Intensivmonitoring Nordwestdeutschland, Lysimeter Brandenburg); Thüringer Messnetz und Hainich im Detail
-quellen: [wellbrock-2016-bze2-thuenen-report-43, ffk-gotha-2026-bodenfeuchte-august, ahrends-2013-interzeption-bestandesstruktur, loesch-2024-kiefernumbau-sickerwasser, natkhin-2022-tiefenversickerung-britz, klinck-2012-stoffaustraege-sickerwasser, weis-2023-standortsfaktor-wasserhaushalt-ffb224, weis-2022-wasserversorgung-klimawandel, albert-schmidt-2010-standort-leistung, kraemer-2010-hainich-bodenwasser, kohlhepp-2017-hainich-grundwasser, herbst-2014-bewirtschaftung-buche-egu, pohl-2026-duerre-2018-2022-jahrringe, brandl-2014-standortsindex-fichte-bayern, schadauer-1999-oberhoehenbonitaet-fichte]
+quellen: [wellbrock-2016-bze2-thuenen-report-43, ffk-gotha-2026-bodenfeuchte-august, ahrends-2013-interzeption-bestandesstruktur, loesch-2024-kiefernumbau-sickerwasser, natkhin-2022-tiefenversickerung-britz, klinck-2012-stoffaustraege-sickerwasser, weis-2023-standortsfaktor-wasserhaushalt-ffb224, weis-2022-wasserversorgung-klimawandel, albert-schmidt-2010-standort-leistung, kraemer-2010-hainich-bodenwasser, kohlhepp-2017-hainich-grundwasser, herbst-2014-bewirtschaftung-buche-egu, pohl-2026-duerre-2018-2022-jahrringe, brandl-2014-standortsindex-fichte-bayern, schadauer-1999-oberhoehenbonitaet-fichte, meissner-2012-soil-water-partitioning, walthert-2021-buche-stressschwellen, ilek-2015-humusauflage-wasserspeicher]
 ---
 
 # Wasserhaushalt von Waldstandorten
@@ -17,7 +17,8 @@ Wie viel Wasser ein Baum bekommt, hängt vom Niederschlag, von dem, was die Kron
 - **Was das Wachstum am besten erklärt:** Transpirationsbasierte Maße erklären 85–89 % der Varianz der maximalen Baumhöhe, die REW nur 59 % [weis-2023-standortsfaktor-wasserhaushalt-ffb224, Kap. 7, S. 85].
 - **Interzeption:** Fichte fängt im Mittel 304 mm/a ab, Buche 188, Kiefer 167, Eiche 149 (Nordwestdeutschland, 937 mm Niederschlag) [ahrends-2013-interzeption-bestandesstruktur, Tab. 2]. Bei sonst gleichen Bedingungen liegt die Fichte etwa 48 mm über der Buche [ebenda, Tab. 6].
 - **Sickerung:** Unter Buche versickert mehr als unter Nadelholz; gemessen 72 gegen 10 mm/a (Lysimeter Britz, Sand) [natkhin-2022-tiefenversickerung-britz, Tab. 1], modelliert 310 gegen 190 mm/a (Elze) [loesch-2024-kiefernumbau-sickerwasser, Tab. 1].
-- **Hainich:** Im Laubmischwald 20–41 % Interzeption; im Sommer 2006 entzogen die Bäume 85–179 mm aus dem ganzen Profil [kraemer-2010-hainich-bodenwasser, Tab. 2.3, PDF-S. 67].
+- **Hainich:** Im Laubmischwald 20–41 % Interzeption; im Sommer 2006 entzogen die Bäume 85–179 mm aus dem ganzen Profil [kraemer-2010-hainich-bodenwasser, Tab. 2.3, PDF-S. 67]. Im Austrocknungssommer 2009 nahm die Buche ihr Wasser vor allem aus 0,3–0,5 m, die Esche aus 0,5–0,7 m Tiefe; Rein- und Mischgruppen verbrauchten gleich viel (2,6–3,0 mm je Tag) [meissner-2012-soil-water-partitioning, Zusammenfassung, S. 3465; S. 3469].
+- **Stressschwellen der Buche:** Ab etwa −0,2 MPa Bodenwasserpotenzial schrumpft der Stamm und das Wachstum stoppt; zwischen −0,2 und −0,8 MPa sinkt die Wasseraufnahme um 97 %; ab −0,8 MPa beginnen Embolie und vorzeitiger Laubfall, ab etwa −1,4 MPa Kronenabsterben (neun Schweizer Bestände, Dürre 2018) [walthert-2021-buche-stressschwellen, Abschnitte 3.3 und 4.1].
 
 ## Grundlagen
 
@@ -79,6 +80,9 @@ Der Relief-Eintrag konnte in der Thüringer Inventurauswertung Relief und Gründ
 | Interzeption Hainich (Laubmischwald) | 20–41 % | [kraemer-2010-hainich-bodenwasser, Tab. 2.3] |
 | Erklärte Höhenvarianz: Transpirationsmaße / REW | 85–89 / 59 % | [weis-2023-standortsfaktor-wasserhaushalt-ffb224, S. 85] |
 | Bonitätseffekt nFK, Buche | ca. 0,5 m je 100 mm | [albert-schmidt-2010-standort-leistung, Tab. 3a] |
+| Hauptaufnahmetiefe Buche / Esche (Hainich, August 2009) | 0,3–0,5 / 0,5–0,7 m | [meissner-2012-soil-water-partitioning, Zusammenfassung] |
+| Bodenwasserpotenzial: Wachstumsstopp / Laubfall / Kronenabsterben, Altbuche | −0,2 / −0,8 / −1,4 MPa | [walthert-2021-buche-stressschwellen, Abschnitt 4.1] |
+| Kapillare Wasserspeicherung der Streu je cm: Buche / Tanne / Fichte | 1,6 / 2,8 / 4,4 mm | [ilek-2015-humusauflage-wasserspeicher, S. 194] |
 
 ## Streitpunkte
 
@@ -96,11 +100,12 @@ Der Relief-Eintrag konnte in der Thüringer Inventurauswertung Relief und Gründ
 
 - Eine einfache jährliche Wasserbilanz je Standort genügt (Annahme): Niederschlag minus baumartabhängige Interzeption, Speicher bis nWSK, Entzug bis zur REW-Schwelle. Die Interzeptionswerte je Baumart liegen belegt vor.
 - Als Trockenstressmaß eignet sich ein Transpirationsdefizit besser als die REW allein (belegt durch Weis et al. 2023); als einfache Ersatzgröße kann die Zahl der Tage unter 40 % REW dienen.
-- Zuwachsschwellen sind nur für Kiefer (60/40 % REW) und junge Eiche belegt; für Buche und Fichte fehlen gemessene Schwellen in freien Quellen.
+- Zuwachsschwellen sind für Kiefer (60/40 % REW) und junge Eiche belegt. Für die Altbuche liegen Schwellen als Bodenwasserpotenzial vor (Wachstumsstopp ab −0,2 MPa, Laubfall ab −0,8, Kronenabsterben ab −1,4 MPa) [walthert-2021-buche-stressschwellen, Abschnitt 4.1]; die Umrechnung in REW braucht die Wasserspannungskurve des Bodens (Annahme je Bodenart). Für die Fichte fehlen gemessene Schwellen.
+- Mischbestände verteilen die Wasseraufnahme auf mehr Tiefen, sparen aber kein Wasser [meissner-2012-soil-water-partitioning, Zusammenfassung]; ein Mischungsbonus beim Wasserverbrauch ist nicht belegt.
+- Die Humusauflage speichert unter Fichte je cm fast dreimal so viel Wasser wie unter Buche [ilek-2015-humusauflage-wasserspeicher, S. 194]. Wie viel das je Fläche ausmacht, hängt von der Auflagendicke ab (eigene Rechnung: 3 cm Fichtenstreu ≈ 13 mm, 3 cm Buchenstreu ≈ 5 mm).
 
 ## Offene Fragen
 
 - Messreihen der Thüringer Messstationen in Tabellenform (Bodenwasser, Sickerung) sind frei nicht gefunden; nur Grafiken in den Monatsberichten.
 - Interzeption der Douglasie in Deutschland: nur Modellparameter, kein freier Messwert.
-- Wasseraufnahmetiefe der Bäume im Hainich (Meißner et al. 2012, Biogeosciences, frei) wurde aus technischen Gründen nicht abgerufen.
-- Gemessene REW-Schwellen des Zuwachses für Buche und Fichte.
+- Gemessene REW-Schwellen des Zuwachses für Fichte; für Buche liegen Schwellen nur als Bodenwasserpotenzial vor.

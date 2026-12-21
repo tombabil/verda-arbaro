@@ -2,9 +2,9 @@
 titel: Feinerschließung, Rückegassen und Bodenschutz bei der Holzernte
 thema: verfahren
 status: umstritten
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Deutschland; Thüringer Recht und Förderung gesondert gekennzeichnet; Zertifizierung PEFC und FSC bundesweit
-quellen: [lwf-2017-merkblatt-38-feinerschliessung, lwf-2012-merkblatt-22-bodenschutz, pefc-2020-d-1002-1-standards, fsc-2024-umsetzungshilfe-standard-3-1, hartmann-2017-aktive-regeneration-bodenschaeden, schack-kirchner-2015-dbu-regeneration-waldboeden, runkel-2022-pferderueckung, thuerwaldg-2026-amtlich, tmuenf-2025-frl-forst, thueringenforst-2018-mi-ettersberg-rueckepferde, fva-2025-bewertungsmatrix-holzernte, lwf-2012-vollmechanisierte-nadelholzernte, lfog-nrw-2026-amtlich, thueringenforst-2015-dienstordnung-waldbau, statistikportal-2025-fsc-pefc-flaechen]
+quellen: [lwf-2017-merkblatt-38-feinerschliessung, lwf-2012-merkblatt-22-bodenschutz, pefc-2020-d-1002-1-standards, fsc-2024-umsetzungshilfe-standard-3-1, hartmann-2017-aktive-regeneration-bodenschaeden, schack-kirchner-2015-dbu-regeneration-waldboeden, runkel-2022-pferderueckung, thuerwaldg-2026-amtlich, tmuenf-2025-frl-forst, thueringenforst-2018-mi-ettersberg-rueckepferde, fva-2025-bewertungsmatrix-holzernte, lwf-2012-vollmechanisierte-nadelholzernte, lfog-nrw-2026-amtlich, thueringenforst-2015-dienstordnung-waldbau, statistikportal-2025-fsc-pefc-flaechen, ebeling-2016-structural-recovery-skid-trails, vonwilpert-2006-soil-compaction-recovery, cambi-2015-schwerverkehr-waldboden, dearmond-2019-verdichtung-30-jahre, poltorak-2018-reisigmatten-bodenverlagerung]
 ---
 
 # Feinerschließung, Rückegassen und Bodenschutz
@@ -64,13 +64,17 @@ Unter **Feinerschließung** versteht man das Netz der unbefestigten Fahrlinien i
 | Kritische Radlast auf empfindlichen Böden | 4–4,5 t | [lwf-2012-merkblatt-22-bodenschutz, S. 3] |
 | Waldböden ohne Verformungsschäden (Baden-Württemberg) | etwa ein Drittel | [hartmann-2017-aktive-regeneration-bodenschaeden, Einleitung] |
 | Höchstzulässige Fäll- und Rückeschäden (PEFC) | 10 % der Stammzahl | [pefc-2020-d-1002-1-standards, Ziff. 2.7 S. 9] |
+| Erholung der Bodenstruktur auf Gassen (Niedersachsen, Buche) | Kalk-Braunerde 10–20 Jahre; Sand-Podsol nach 40 Jahren nicht erholt; lössbedeckter Sandstein kaum geschädigt | [ebeling-2016-structural-recovery-skid-trails, Zusammenfassung, S. 74; S. 78] |
+| Erholung unter der Fahrspur (schluffige Lehme, Baden-Württemberg) | bis 14 Jahre keine Erholung ab 4 cm Tiefe; nach 18 Jahren Oberboden wie Bestand, nach 24 Jahren Wurzeldichte unter 54 cm noch verringert | [vonwilpert-2006-soil-compaction-recovery, Zusammenfassung, S. 129] |
+| Anteil der Verdichtung bei den ersten Überfahrten | im Mittel 62 % bei der ersten, 80–95 % bis zur dritten (zitierte Studien) | [cambi-2015-schwerverkehr-waldboden, S. 127] |
+| Wirksame Reisigmenge auf schluffigem Boden (Feldversuch Kanada) | 15–20 kg/m² frisch: Spurtiefe −70 bzw. −82 %, 5 kg/m² praktisch ohne Wirkung | [poltorak-2018-reisigmatten-bodenverlagerung, Abschnitt 3.3] |
 
 Eigene Überschlagsrechnung zur Einordnung: Befahrener Anteil ≈ Gassenbreite geteilt durch Gassenabstand (4 m / 20 m = 20 %; 4 m / 40 m = 10 %). Das deckt sich mit den Angaben von Runkel und FSC.
 
 ## Streitpunkte
 
 - **Gassenabstand 20 m oder 40 m.** PEFC lässt 20 m zu [pefc-2020-d-1002-1-standards, Ziff. 2.5 S. 8–9], FSC strebt etwa 40 m an [fsc-2024-umsetzungshilfe-standard-3-1, 10.10.6 S. 46], die LWF empfiehlt meist 30 m und nennt den Zielkonflikt zwischen Kosten und befahrener Fläche [lwf-2017-merkblatt-38-feinerschliessung, S. 3]. Engere Gassen sind billiger, weite Gassen schonen den Boden, brauchen aber Zusatzverfahren im Mittelblock (siehe Einträge „Kombinierte Verfahren“ und „Rückepferd“).
-- **Regenerationsdauer.** „Jahre bis Jahrzehnte, meist nicht vollständig“ [hartmann-2017-aktive-regeneration-bodenschaeden, Einleitung] gegenüber „Jahrzehnte bis Jahrhunderte“ [schack-kirchner-2015-dbu-regeneration-waldboeden, S. 1–3, nach älterer Literatur]. Beide Quellen stimmen überein, dass die Erholung langsam und unvollständig ist und sich Schäden aufsummieren.
+- **Regenerationsdauer.** „Jahre bis Jahrzehnte, meist nicht vollständig“ [hartmann-2017-aktive-regeneration-bodenschaeden, Einleitung] gegenüber „Jahrzehnte bis Jahrhunderte“ [schack-kirchner-2015-dbu-regeneration-waldboeden, S. 1–3, nach älterer Literatur]. Beide Quellen stimmen überein, dass die Erholung langsam und unvollständig ist und sich Schäden aufsummieren. Die Feldstudien zeigen, dass der Streit vor allem eine Frage des Standorts ist: Auf tonreichen, biologisch aktiven Kalkböden war die Struktur nach 10–20 Jahren erholt, auf lehmigen Sanden nach 40 Jahren noch nicht [ebeling-2016-structural-recovery-skid-trails, Zusammenfassung, S. 74]. Auf schluffigen Lehmen gab es bis 14 Jahre unter der Fahrspur keine Erholung, nach 18–24 Jahren eine Erholung von oben her [vonwilpert-2006-soil-compaction-recovery, Zusammenfassung, S. 129]. Auf tropischem Ton war die Erholung nach 30 Jahren nur teilweise erfolgt [dearmond-2019-verdichtung-30-jahre, Zusammenfassung]. Von Wilpert und Schäffer leiteten daraus ab, in jungen Beständen engere Gassen (etwa 20 m) zuzulassen und sie später aufzugeben [vonwilpert-2006-soil-compaction-recovery, Schlussfolgerungen]. Ebeling und Mitautoren halten das nur auf ton- und basenreichen Böden für vertretbar [ebeling-2016-structural-recovery-skid-trails, S. 81].
 
 ## Bedeutung für Waldbesitzer
 
@@ -81,10 +85,10 @@ Ein einmal angelegtes, gut markiertes Gassennetz ist eine langfristige Investiti
 - Gassenabstand (20, 30, 40 m) als Parameter; befahrener Flächenanteil ≈ 4 m / Abstand (Kennzahlen `ve-fe-*`).
 - Befahrung nur bei trockenem oder gefrorenem Boden ohne Bodenschaden; bei Nässe Risiko für Spurtyp 3 (dauerhafter Schaden auf der Gasse, Erholung über Jahrzehnte).
 - Zertifizierungsregeln als Nebenbedingungen (PEFC ≥ 20 m; FSC ≤ 13,5 %, Ziel 10 %).
-- Regenerationsdauer als unsicherer Parameter ohne belegte Zahl (Quellen: „Jahre bis Jahrzehnte“ bzw. „Jahrzehnte bis Jahrhunderte“).
+- Regenerationsdauer nach Standort: tonreiche Kalkböden mit vielen Regenwürmern 10–20 Jahre, schluffige Lehme 20–30 Jahre und mehr (Erholung von oben nach unten), lehmige Sande über 40 Jahre [ebeling-2016-structural-recovery-skid-trails, S. 78; vonwilpert-2006-soil-compaction-recovery, Zusammenfassung]. Werte gelten für die Fahrspur; außerhalb der festen Gassen jede Befahrung vermeiden.
+- Reisigmatte als Maßnahme: unter 10 kg/m² frisch praktisch wirkungslos, ab 15 kg/m² deutlich wirksam [poltorak-2018-reisigmatten-bodenverlagerung, Abschnitt 3.3].
 
 ## Offene Fragen
 
 - Für den Thüringer Staatswald ist das Grundmaß geklärt (Dienstordnung Waldbau: 20 m oder ein Vielfaches); offen bleibt, wie verbreitet 40 m inzwischen ist und welche Abstände im Privatwald tatsächlich bestehen.
-- Messdaten zur Regeneration auf Thüringer Standorten fehlen.
-- Ebeling et al. (2016) zur Bodenverdichtung auf Rückegassen konnte wegen Bezahlschranke nicht gelesen werden.
+- Messdaten zur Regeneration auf Thüringer Standorten fehlen. Für Muschelkalk (Hainich, Ettersberg) liegt die Übertragung vom Göttinger Wald nahe (Kalk-Braunerden, 10–20 Jahre), für Buntsandstein und Sand eher die längeren Werte; geprüft ist das nicht.

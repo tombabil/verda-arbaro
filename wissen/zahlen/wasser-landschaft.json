@@ -1082,5 +1082,32 @@
     "fundstelle": "Anlageband",
     "status": "belegt",
     "anmerkung": "Eigenangabe"
+  },
+  {
+    "id": "wl-biberteich-denitrifikation-einzugsgebiet",
+    "groesse": "Nitratentfernung durch Denitrifikation in Biberteichen je km² Einzugsgebiet (nitratreiche Gewässer)",
+    "spanne": [
+      49,
+      454
+    ],
+    "einheit": "kg N/km²·a",
+    "bezugsjahr": 2015,
+    "geltung": "Rhode Island (USA), ländliche Einzugsgebiete mit hoher Stickstofffracht; 0,7 Teiche je km²",
+    "quelle": "lazar-2015-biberteiche-stickstoff",
+    "fundstelle": "Zusammenfassung; Diskussion",
+    "status": "schaetzung",
+    "anmerkung": "Untere Werte für Teiche von 0,26 ha, obere für 1 ha. Bei 1.000 kg N/km² Fracht 5–45 %. Laborinkubation mit Nitratzugabe; Denitrifikation 97–236 mg N/m²·d. In nährstoffarmen Waldbächen deutlich weniger zu erwarten."
+  },
+  {
+    "id": "wl-biber-schutzzaun-durchlass-versagen",
+    "groesse": "Versagensrate zylindrischer Schutzzäune vor Durchlässen gegen Biberverstopfung (Praxisbericht)",
+    "wert": 30,
+    "einheit": "%",
+    "bezugsjahr": 2003,
+    "geltung": "Nordosten der USA, Kanadischer Biber",
+    "quelle": "taylor-2014-biber-durchlassrohre",
+    "fundstelle": "S. 128",
+    "status": "schaetzung",
+    "anmerkung": "Zitierter Praxisbericht ohne Kontrollgruppe; der Praktiker gab die Technik auf. Kombinierte Rohr-Zaun-Systeme (Flow Devices) gelten als brauchbarer; Fehlschläge meist durch neue Dämme unterhalb (S. 131)."
   }
 ]

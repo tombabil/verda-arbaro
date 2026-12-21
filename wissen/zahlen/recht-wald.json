@@ -512,5 +512,53 @@
     "fundstelle": "§ 26 Abs. 5 Satz 4 ThürWaldG",
     "status": "belegt",
     "anmerkung": "im Baugenehmigungsverfahren, ab Eingang des Ersuchens der Bauaufsichtsbehörde"
+  },
+  {
+    "id": "recht-wald-erntebestand-buche-mindestalter-flaeche",
+    "groesse": "Mindestalter und Mindestfläche für die Zulassung eines Rotbuchen-Erntebestands (Kategorie „Ausgewählt“)",
+    "wert": 70,
+    "einheit": "Jahre",
+    "bezugsjahr": 2002,
+    "geltung": "Deutschland (FoVZV)",
+    "quelle": "bmvel-2002-fovzv",
+    "fundstelle": "Anlage 1, Tabelle zu Nr. 4 und 5",
+    "status": "belegt",
+    "anmerkung": "Mindestfläche 2,5 ha (500–800 m Höhe 1,0 ha; über 800 m 0,25 ha); mindestens 40 fruchtende Bäume im Bestand, Ernte von mindestens 20 (in Höhenlagen 20/10)."
+  },
+  {
+    "id": "recht-wald-erntebestand-fichte-kiefer-mindestalter",
+    "groesse": "Mindestalter für die Zulassung eines Fichten- oder Waldkiefern-Erntebestands (Kategorie „Ausgewählt“)",
+    "wert": 60,
+    "einheit": "Jahre",
+    "bezugsjahr": 2002,
+    "geltung": "Deutschland (FoVZV)",
+    "quelle": "bmvel-2002-fovzv",
+    "fundstelle": "Anlage 1, Tabelle zu Nr. 4 und 5",
+    "status": "belegt",
+    "anmerkung": "Mindestfläche 2,5 ha; Fichte im Mittelgebirge über 800 m 0,5 ha, Waldkiefer im Mittelgebirge über 700 m 0,25 ha. Traubeneiche 70 Jahre/1,0 ha, Stieleiche 70/0,5, Weißtanne 70/1,0, Bergahorn und Esche 50/0,25, Douglasie 40/0,25."
+  },
+  {
+    "id": "recht-wald-wum-th-bewirtschaftungsplan-ab",
+    "groesse": "Betriebsgröße, ab der für Thüringer Waldumweltmaßnahmen ein Waldbewirtschaftungsplan nötig ist",
+    "wert": 50,
+    "einheit": "ha",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen",
+    "quelle": "tmil-2024-richtlinie-waldumweltmassnahmen",
+    "fundstelle": "Nr. 4.1",
+    "status": "belegt",
+    "anmerkung": "Fachbeitrag Wald zur Natura-2000-Planung oder bestätigtes Nieder-/Mittelwaldkonzept gilt als gleichwertig; bei Zusammenschlüssen zählt der Einzelbetrieb."
+  },
+  {
+    "id": "recht-wald-wum-th-anteil-fremde-baumarten",
+    "groesse": "Höchstanteil nicht lebensraumtypischer Baumarten bei der Thüringer Baumarten-Waldumweltmaßnahme",
+    "wert": 20,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen, FFH-Waldlebensräume",
+    "quelle": "tmil-2024-richtlinie-waldumweltmassnahmen",
+    "fundstelle": "Nr. 4.2.1.1",
+    "status": "belegt",
+    "anmerkung": "In prioritären Waldlebensraumtypen 10 %; auf nicht standortheimische Nadelbäume wie Douglasie und Lärche wird verzichtet."
   }
 ]
