@@ -2562,7 +2562,7 @@
     "quelle": "bolin-2006-vegetationsgeraeusch-wind",
     "fundstelle": "Aufsatz A, Messort Edge of spruces",
     "status": "belegt",
-    "anmerkung": ""
+    "anmerkung": "ebenso in der Zeitschriftenfassung bolin-2009-vegetationsgeraeusch-wind (Abschnitt 3.3, Abb. 7); die Messdaten dieses Fichtenrands stammen aus einer früheren Arbeit von Fégeant"
   },
   {
     "id": "kl-laut-wind-birke-kahl-spektrumgipfel",
@@ -2655,13 +2655,13 @@
     "id": "kl-laut-laerm-reaktionsschwelle-landtiere",
     "groesse": "Lärmpegel, ab dem Reaktionen von Landtieren dokumentiert sind",
     "wert": 40,
-    "einheit": "dB(A)",
+    "einheit": "dB (re 20 µPa; gemischte Messgrößen, meist A-bewertet)",
     "bezugsjahr": 2013,
     "geltung": "Literaturübersicht 1990–2013",
     "quelle": "shannon-2016-laerm-wildtiere",
-    "fundstelle": "Abstract",
+    "fundstelle": "Abschnitt IV, Abb. 3A",
     "status": "belegt",
-    "anmerkung": "20 % der Arbeiten fanden Wirkungen unter 50 dB(A)"
+    "anmerkung": "14 von 69 Landstudien mit Pegelangabe fanden Reaktionen unter 50 dB (rund 20 %); Messgrößen nicht vereinheitlicht (SPL, Leq, Lmax)"
   },
   {
     "id": "kl-mon-birdnet-30-klassen",
@@ -3181,5 +3181,359 @@
     "fundstelle": "Abdeckungstabelle, Sichtung 20.12.2026",
     "status": "schaetzung",
     "anmerkung": "33 davon mit freier Aufnahme aus Deutschland; Säugetiere über GBIF nicht prüfbar"
+  },
+  {
+    "id": "kl-vogel-morgengesang-regen-verspaetung-bayern",
+    "groesse": "Verspätung des Morgengesangs an Regenmorgen (sechs Waldsingvögel)",
+    "spanne": [
+      4.3,
+      8.6
+    ],
+    "einheit": "min",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, 12 kleine Waldflächen, 15. Februar bis 17. April",
+    "quelle": "da-silva-2014-nachtbeleuchtung-verkehrslaerm",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Kohlmeise 4,3, Singdrossel 5,7, Amsel 7,0, Blaumeise 8,0, Rotkehlchen 8,2, Buchfink 8,6 min"
+  },
+  {
+    "id": "kl-vogel-morgengesang-bewoelkung-verspaetung-bayern",
+    "groesse": "Verspätung des Morgengesangs bei bedecktem Himmel (sechs Waldsingvögel)",
+    "spanne": [
+      2.4,
+      4.4
+    ],
+    "einheit": "min",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, 12 kleine Waldflächen, 15. Februar bis 17. April",
+    "quelle": "da-silva-2014-nachtbeleuchtung-verkehrslaerm",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "kl-vogel-morgengesang-saisonvorlauf-bayern",
+    "groesse": "Vorverlegung des Morgengesangs je Kalendertag im Frühjahr (sechs Waldsingvögel)",
+    "spanne": [
+      0.3,
+      0.8
+    ],
+    "einheit": "min je Tag (früher)",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, 12 kleine Waldflächen, 15. Februar bis 17. April",
+    "quelle": "da-silva-2014-nachtbeleuchtung-verkehrslaerm",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "relativ zu Sonnenaufgang"
+  },
+  {
+    "id": "kl-vogel-morgengesang-kunstlicht-vorlauf-bayern",
+    "groesse": "Früherer Morgengesang an Waldflächen mit Straßenbeleuchtung",
+    "spanne": [
+      10,
+      21
+    ],
+    "einheit": "min",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, 12 kleine Waldflächen, 15. Februar bis 17. April",
+    "quelle": "da-silva-2014-nachtbeleuchtung-verkehrslaerm",
+    "fundstelle": "Ergebnisse, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "fünf von sechs Arten, Singdrossel etwa 10 bis Kohlmeise etwa 21 min; Buchfink ohne gesicherte Wirkung; eher unterschätzt"
+  },
+  {
+    "id": "kl-vogel-abendgesang-regen-vorlauf-bayern",
+    "groesse": "Früheres Ende des Abendgesangs an Regenabenden (sechs Waldsingvögel)",
+    "spanne": [
+      4.8,
+      10.2
+    ],
+    "einheit": "min",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, 12 kleine Waldflächen, 15. Februar bis 17. April",
+    "quelle": "da-silva-2014-nachtbeleuchtung-verkehrslaerm",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Blaumeise 4,8 bis Buchfink 10,2 min"
+  },
+  {
+    "id": "kl-vogel-abendgesang-waerme-verlaengerung-bayern",
+    "groesse": "Späteres Ende des Abendgesangs je °C über dem jahreszeitlichen Mittel",
+    "spanne": [
+      0.6,
+      1.3
+    ],
+    "einheit": "min je °C",
+    "bezugsjahr": 2012,
+    "geltung": "Südbayern, 12 kleine Waldflächen, 15. Februar bis 17. April",
+    "quelle": "da-silva-2014-nachtbeleuchtung-verkehrslaerm",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "kl-vogel-morgengesang-breitengrad-rotkehlchen",
+    "groesse": "Unterschied im Beginn des Morgengesangs relativ zu Sonnenaufgang, Rotkehlchen, Südbayern (48° N) gegenüber Nordfinnland (65° N)",
+    "wert": 69.4,
+    "einheit": "min (positiv = in Bayern später)",
+    "bezugsjahr": 2014,
+    "geltung": "Bayern und Finnland, Brutzeit",
+    "quelle": "da-silva-2017-breitengrad-morgengesang",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Amsel 60,4 min; Kohlmeise, Blaumeise und Buchfink ohne großen Breitengradunterschied"
+  },
+  {
+    "id": "kl-vogel-kunstlicht-reichweite-wald",
+    "groesse": "Entfernung vom beleuchteten Waldrand, ab der kein künstliches Licht mehr messbar ist",
+    "wert": 50,
+    "einheit": "m",
+    "bezugsjahr": 2009,
+    "geltung": "Wienerwald, Laubwald",
+    "quelle": "kempenaers-2010-nachtbeleuchtung-morgengesang",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Licht nimmt exponentiell ab"
+  },
+  {
+    "id": "kl-vogel-kunstlicht-legebeginn-vorlauf",
+    "groesse": "Früherer Legebeginn der Blaumeise in Revieren mit Straßenlaternen",
+    "wert": 1.5,
+    "einheit": "Tage",
+    "bezugsjahr": 2004,
+    "geltung": "Wienerwald, 1998–2004, 508 Bruten",
+    "quelle": "kempenaers-2010-nachtbeleuchtung-morgengesang",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Gelegegröße unverändert"
+  },
+  {
+    "id": "kl-vogel-morgenchor-spanne-arten",
+    "groesse": "Größter Abstand im Gesangsbeginn zwischen den Arten eines Morgenchors",
+    "wert": 100,
+    "einheit": "min",
+    "bezugsjahr": 2002,
+    "geltung": "Großbritannien, Portugal, Schweiz",
+    "quelle": "thomas-2002-augengroesse-gesangsbeginn",
+    "fundstelle": "S. 831",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "kl-vogel-gesangsbeginn-wiederholbarkeit-orte",
+    "groesse": "Wiederholbarkeit der Gesangsbeginn-Reihenfolge zwischen Orten",
+    "wert": 0.633,
+    "einheit": "Wiederholbarkeit (0–1)",
+    "bezugsjahr": 2002,
+    "geltung": "21 Arten an mehreren Orten",
+    "quelle": "thomas-2002-augengroesse-gesangsbeginn",
+    "fundstelle": "S. 832",
+    "status": "belegt",
+    "anmerkung": "innerhalb eines Ortes von Tag zu Tag höher; vgl. 0,51 in der weltweiten Auswertung bei Kingma 2026"
+  },
+  {
+    "id": "kl-laut-schnee-spitzendruck-minderung",
+    "groesse": "Minderung des Spitzenschalldrucks über Schnee gegenüber Gras im Sommer, 60 m Entfernung",
+    "spanne": [
+      3,
+      7
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 1991,
+    "geltung": "Neuengland (USA), Freifläche, tiefe Frequenzen bis etwa 500 Hz",
+    "quelle": "albert-2001-schneedecke-schall",
+    "fundstelle": "Abschnitt II, Tab. II",
+    "status": "belegt",
+    "anmerkung": "außer in der Schmelzphase; Impulsquelle"
+  },
+  {
+    "id": "kl-laut-schnee-abstandsexponent",
+    "groesse": "Exponent der Pegelabnahme mit der Entfernung über Schnee",
+    "wert": -1.8,
+    "einheit": "Exponent (Spitzendruck ∝ r^α)",
+    "bezugsjahr": 1991,
+    "geltung": "Neuengland (USA), Freifläche, tiefe Frequenzen",
+    "quelle": "albert-2001-schneedecke-schall",
+    "fundstelle": "Abschnitt II, Tab. II",
+    "status": "belegt",
+    "anmerkung": "Gras im Sommer −1,4; Schmelzphase −1,4 bis −1,6"
+  },
+  {
+    "id": "kl-laut-wind-laub-raschelgipfel",
+    "groesse": "Frequenzgipfel des Blattraschelns belaubter Laubbäume",
+    "wert": 4000,
+    "einheit": "Hz",
+    "bezugsjahr": 2009,
+    "geltung": "Laubbäume, belaubt",
+    "quelle": "bolin-2009-vegetationsgeraeusch-wind",
+    "fundstelle": "Abschnitt 3, Abb. 3",
+    "status": "belegt",
+    "anmerkung": "Bolin übernimmt den Wert von Fégeant; bei unbelaubten Bäumen fehlt dieser Anteil"
+  },
+  {
+    "id": "kl-laut-wind-laubbaum-kahl-steigung",
+    "groesse": "Pegelanstieg des Windrauschens unbelaubter Laubbäume mit der Windgeschwindigkeit",
+    "wert": 29,
+    "einheit": "dB je Zehnfachung der Windgeschwindigkeit",
+    "bezugsjahr": 2009,
+    "geltung": "Schweden, unbelaubte Aspen und Erlen, 2–9 m/s",
+    "quelle": "bolin-2009-vegetationsgeraeusch-wind",
+    "fundstelle": "Abschnitt 3.2.2, Abb. 4",
+    "status": "belegt",
+    "anmerkung": "Regressionsgerade auf 45 dB bei 5 m/s normiert"
+  },
+  {
+    "id": "kl-laut-wind-vegetation-pegel-spanne",
+    "groesse": "Mittlerer A-Pegel des Vegetationsrauschens an Waldrändern bei 2,6–8,3 m/s Wind",
+    "spanne": [
+      36.0,
+      59.5
+    ],
+    "einheit": "dB(A)",
+    "bezugsjahr": 2009,
+    "geltung": "Schweden, 7 Messorte (Nadel- und unbelaubte Laubbäume)",
+    "quelle": "bolin-2009-vegetationsgeraeusch-wind",
+    "fundstelle": "Tab. IV",
+    "status": "belegt",
+    "anmerkung": "niedrigster Wert unbelaubte Aspen bei 2,6 m/s, höchster Kiefern-Fichten-Rand bei 5,2 m/s"
+  },
+  {
+    "id": "kl-laut-wind-vegetation-pegel-streuung",
+    "groesse": "Standardabweichung des A-Pegels von Vegetationsrauschen durch Windböen",
+    "spanne": [
+      2.3,
+      5.2
+    ],
+    "einheit": "dB",
+    "bezugsjahr": 2009,
+    "geltung": "Schweden, 7 Messorte",
+    "quelle": "bolin-2009-vegetationsgeraeusch-wind",
+    "fundstelle": "Tab. IV",
+    "status": "belegt",
+    "anmerkung": "Pegel annähernd normalverteilt (Abb. 12)"
+  },
+  {
+    "id": "kl-laut-laerm-reaktionsschwelle-voegel",
+    "groesse": "Lärmpegel, ab dem Studien Reaktionen von Vögeln fanden (Gesang, Fortpflanzung, Häufigkeit, Stress)",
+    "wert": 45,
+    "einheit": "dB(A)",
+    "bezugsjahr": 2013,
+    "geltung": "Literaturübersicht 1990–2013",
+    "quelle": "shannon-2016-laerm-wildtiere",
+    "fundstelle": "Abschnitt IV, Tab. 5",
+    "status": "belegt",
+    "anmerkung": "Landsäuger 52–68 dB(A), Froschlurche ab 60 dB(A), Fledermäuse ab 80 dB(A)"
+  },
+  {
+    "id": "kl-laut-natuerlicher-hintergrundpegel",
+    "groesse": "Geschätzter natürlicher Hintergrundpegel (Median Sommertag) in den USA",
+    "spanne": [
+      24,
+      40
+    ],
+    "einheit": "dB LAeq",
+    "bezugsjahr": 2013,
+    "geltung": "USA, Modellschätzung",
+    "quelle": "shannon-2016-laerm-wildtiere",
+    "fundstelle": "Abschnitt IV (nach Mennitt et al. 2013)",
+    "status": "schaetzung",
+    "anmerkung": "Sekundärangabe aus Shannon et al."
+  },
+  {
+    "id": "kl-mon-birdnet-2021-arten",
+    "groesse": "Vogelarten im ersten veröffentlichten BirdNET-Modell",
+    "wert": 984,
+    "einheit": "Arten",
+    "bezugsjahr": 2021,
+    "geltung": "Nordamerika und Europa",
+    "quelle": "kahl-2021-birdnet",
+    "fundstelle": "Abschnitt 2.1",
+    "status": "belegt",
+    "anmerkung": "aus 1.049 ausgewählten Arten; dazu 3 Klassen ohne Vogel"
+  },
+  {
+    "id": "kl-mon-birdnet-2021-fokal-map",
+    "groesse": "Mittlere Präzision (mAP) des ersten BirdNET-Modells an Einzelaufnahmen",
+    "wert": 0.791,
+    "einheit": "mAP (0–1)",
+    "bezugsjahr": 2021,
+    "geltung": "Xeno-canto und Macaulay Library, Prüfdaten",
+    "quelle": "kahl-2021-birdnet",
+    "fundstelle": "Abschnitt 3.1",
+    "status": "belegt",
+    "anmerkung": "cmAP 0,694; Top-1 0,777"
+  },
+  {
+    "id": "kl-mon-birdnet-2021-daueraufnahme-f05",
+    "groesse": "F0,5 des ersten BirdNET-Modells an annotierten Daueraufnahmen",
+    "wert": 0.414,
+    "einheit": "F0,5 (0–1)",
+    "bezugsjahr": 2021,
+    "geltung": "Sapsucker Woods (USA), 286 h",
+    "quelle": "kahl-2021-birdnet",
+    "fundstelle": "Abschnitt 3.2",
+    "status": "belegt",
+    "anmerkung": "erste Stunde nach Sonnenaufgang 0,395"
+  },
+  {
+    "id": "kl-mon-birdnet-2021-ebird-korrelation",
+    "groesse": "Mittlere Korrelation der BirdNET-Nachweise mit eBird-Beobachtungen",
+    "wert": 0.251,
+    "einheit": "Pearson r",
+    "bezugsjahr": 2021,
+    "geltung": "Ithaca (USA), 121 Arten, 2016–2019",
+    "quelle": "kahl-2021-birdnet",
+    "fundstelle": "Abschnitt 3.3",
+    "status": "belegt",
+    "anmerkung": "für viele Zugvögel 0,5 und mehr, Standvögel am Futterplatz deutlich schwächer"
+  },
+  {
+    "id": "kl-mon-index-ohne-zusammenhang-anteil",
+    "groesse": "Anteil der Literaturprüfungen ohne gesicherten Zusammenhang zwischen Index und biologischer Größe",
+    "wert": 26,
+    "einheit": "%",
+    "bezugsjahr": 2018,
+    "geltung": "Literaturübersicht, 71 Arbeiten",
+    "quelle": "buxton-2018-akustische-indizes-monitoring",
+    "fundstelle": "Ergebnisse, Abb. 2A",
+    "status": "belegt",
+    "anmerkung": "n = 151 Prüfungen"
+  },
+  {
+    "id": "kl-mon-index-kombination-r2-land",
+    "groesse": "Bestimmtheitsmaß von Random-Forest-Modellen aus 8–19 Indizes für Artenzahl, Vielfalt und Lautzahl an Land",
+    "wert": 0.94,
+    "einheit": "R²",
+    "bezugsjahr": 2018,
+    "geltung": "USA, gemäßigte Landstandorte",
+    "quelle": "buxton-2018-akustische-indizes-monitoring",
+    "fundstelle": "Ergebnisse, Abb. 3",
+    "status": "belegt",
+    "anmerkung": "Meer ≤ 0,40; Einzelindizes schwach; Sättigung über etwa 15 Arten bzw. 300 Laute; Kreuzvalidierung im eigenen Datensatz"
+  },
+  {
+    "id": "kl-mon-index-bi-varianz-gemaessigt",
+    "groesse": "Von BI allein erklärte Varianz der Vogel-Artenzahl",
+    "wert": 34,
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "Südengland (Wald, Regeneration, Landwirtschaft)",
+    "quelle": "eldridge-2018-ecoacoustic-metrics",
+    "fundstelle": "Abschnitt 3.2, Abb. 8",
+    "status": "belegt",
+    "anmerkung": "Ecuador 13 %; Random Forest mit 26 Indizes: England 60 %, Ecuador 47 %"
+  },
+  {
+    "id": "kl-mon-stadt-verkehr-anteil",
+    "groesse": "Anteil des Straßenverkehrs an der gesamten Lautaktivität in städtischen Grünflächen",
+    "wert": 56.5,
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "London, 15 Kirchhöfe, Juni–Oktober",
+    "quelle": "fairbrass-2017-akustische-indizes-stadt",
+    "fundstelle": "Abschnitt 3.1, Abb. 4",
+    "status": "belegt",
+    "anmerkung": "Vögel 9,3 %, Fledermäuse 2,3 %, Stimmen 5,7 %"
   }
 ]
