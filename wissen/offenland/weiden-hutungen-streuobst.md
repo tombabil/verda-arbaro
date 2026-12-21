@@ -4,7 +4,7 @@ thema: offenland
 status: belegt
 stand: 2026-12-21
 geltung: Thüringen (Flächen, Schafbestand, Förderung KULAP 2014, Gefährdung); Kalkulationen aus KTBL-Planungsbeispielen (Deutschland), Streuobstpreise und -förderung aus Baden-Württemberg und Bayern
-quellen: [tlubn-2026-offenlandbiotopkartierung-datensatz, tlubn-2021-rote-listen-thueringen, anders-1994-viehbestaende-thueringen, tlt-2020-drs-7-811-schafhaltung, tlt-2023-drs-7-8933-schafhaltung, tlt-2023-drs-7-7443-weidewonne, tlt-2023-drs-7-7997-kulap-ganzjahresweide, tls-2026-schafbestand-2025, tlllr-2025-buchfuehrung-schafbetriebe, ktbl-2025-landschaftspflege-schafe, ktbl-2026-landschaftspflege-mutterkuehe, ltbw-2024-drs-17-7745-streuobst, ltbw-2025-drs-17-9280-baumschnitt, bylt-2026-drs-19-11955-streuobst, schreiber-2009-weinbergsbrachen-offenhaltung, schreiber-1995-renaturierung-gruenland-brache, schmidt-2007-extensivierung-wiesenfuchsschwanz, trostorff-2025-pepl-ngp-thueringer-wald, wolbeck-2025-hutewaelder-hessen, elkateb-2009-wild-weide-bergmischwald, dvs-2023-massnahmensteckbriefe-agrarumwelt, thuernatg-2019, bnatschg-2026]
+quellen: [tlubn-2026-offenlandbiotopkartierung-datensatz, tlubn-2021-rote-listen-thueringen, anders-1994-viehbestaende-thueringen, tlt-2020-drs-7-811-schafhaltung, tlt-2023-drs-7-8933-schafhaltung, tlt-2023-drs-7-7443-weidewonne, tlt-2023-drs-7-7997-kulap-ganzjahresweide, tls-2026-schafbestand-2025, tlllr-2025-buchfuehrung-schafbetriebe, ktbl-2025-landschaftspflege-schafe, ktbl-2026-landschaftspflege-mutterkuehe, ltbw-2024-drs-17-7745-streuobst, ltbw-2025-drs-17-9280-baumschnitt, bylt-2026-drs-19-11955-streuobst, schreiber-2009-weinbergsbrachen-offenhaltung, schreiber-1995-renaturierung-gruenland-brache, schmidt-2007-extensivierung-wiesenfuchsschwanz, trostorff-2025-pepl-ngp-thueringer-wald, wolbeck-2025-hutewaelder-hessen, elkateb-2009-wild-weide-bergmischwald, dvs-2023-massnahmensteckbriefe-agrarumwelt, thuernatg-2019, bnatschg-2026, elias-2018-ziegenbeweidung-saaletal, koehler-2020-ziegen-rotationsbeweidung-orchideen, koehler-2023-konik-ganzjahresweide-kalkrasen]
 ---
 
 # Weiden, Hutungen und Streuobstwiesen
@@ -68,6 +68,8 @@ KULAP-Weidemaßnahmen verlangen eine Mindestbeweidung und beschränken hohen Bes
 
 ### Hutewald und Waldweide (nur Verweis)
 
+Vertieft in `../rewilding/ganzjahresweide-und-waldweide.md`; Weidetierarten und Besatz in `weidetiere-arten-und-besatz.md`, Halterpflichten und Kosten in `weidehaltung-pflichten-kosten.md`, Wirtschaftlichkeit in `../oekonomie/weidetierhaltung-wirtschaftlichkeit.md`.
+
 Bundesweit gibt es etwa 10.000 ha historische Hutewälder, rund 0,1 % der Waldfläche; ohne Beweidung wachsen sie mit Buche und Hainbuche zu, lichtbedürftige Arten gehen verloren [wolbeck-2025-hutewaelder-hessen, S. 1]. Waldweide ist im Wald genehmigungsbedürftig bzw. eingeschränkt (Recht-Eintrag). In einem Bergmischwald-Versuch ging der schlechte Zustand der Tannenverjüngung allein auf das Wild zurück, nicht auf das Weidevieh [elkateb-2009-wild-weide-bergmischwald, S. 16–17].
 
 ### Streuobstwiesen (OBK 6510, 6530, 6540, 6550; § 30 BNatSchG und § 15 ThürNatG)
@@ -106,7 +108,7 @@ Maschinenlesbar in `wissen/zahlen/offenland-gruenland.json` (Präfix `olg-`). Au
 ## Streitpunkte
 
 - **Weide statt Mahd auf Bergwiesen:** Für viele Flächen ist Beweidung die einzige wirtschaftliche Nutzung; der Pflege- und Entwicklungsplan für den Thüringer Wald nennt Beweidung statt Mahd aber als eine Ursache für den Verlust von Bergwiesen-Qualität [trostorff-2025-pepl-ngp-thueringer-wald, S. 6–9].
-- **Halten Weidetiere Gehölze zurück?** Nach den Baden-Württemberger Offenhaltungsversuchen nicht allein; Nachpflege ist nötig [schreiber-1995-renaturierung-gruenland-brache, S. 129]. Ziegen und Ganzjahresweiden gelten als wirksamer; Zahlen dazu fehlen hier.
+- **Halten Weidetiere Gehölze zurück?** Nach den Baden-Württemberger Offenhaltungsversuchen nicht allein; Nachpflege ist nötig [schreiber-1995-renaturierung-gruenland-brache, S. 129]. Für Ziegen gibt es inzwischen Zahlen: Auf verbuschten Trockenrasen in Sachsen-Anhalt sank die Gehölzdeckung unter Ziegenweide um rund 1,5–4,3 Prozentpunkte im Jahr, auf unbeweideten Vergleichsflächen stieg sie [elias-2018-ziegenbeweidung-saaletal, Tab. 2–3, S. 220–221; koehler-2020-ziegen-rotationsbeweidung-orchideen, Tab. 4, S. 207]; eine Konik-Ganzjahresweide mit 0,3 GV/ha hielt die Gehölzdeckung bei rund 15 %, drängte sie aber nicht zurück [koehler-2023-konik-ganzjahresweide-kalkrasen, S. 4–6] (ergänzt 21.12.2026; vorher „Zahlen dazu fehlen hier“). Einzelheiten in `weidetiere-arten-und-besatz.md`.
 - **Streuobstfläche Thüringen:** In Sekundärquellen kursiert „rund 10.000 ha“; die eigene Auswertung der Biotopkartierung (10.624 ha, Stand der Kartierung 1996–2013) stützt die Größenordnung. Das Thüringer Handlungskonzept Streuobst war nicht abrufbar.
 
 ## Bedeutung für Waldbesitzer
@@ -120,7 +122,7 @@ Maschinenlesbar in `wissen/zahlen/offenland-gruenland.json` (Präfix `olg-`). Au
 
 ### Zustände und Übergänge
 
-Weiden: `weide-extensiv` ↔ `weide-intensiv`; bei Aufgabe → `brache-jung` → `gebuesch` → `vorwald` (Zeiten wie Wiesenbrache im Eintrag Mähwiesen, Schlehenfront 0,3–1 m/a nach Bodenklasse [schreiber-2009-weinbergsbrachen-offenhaltung, S. 22–24]). Unterbeweidung (Besatz unter 0,5 GVE/ha) lässt Weidereste und Gehölzkeimlinge stehen: Übergangszeit zur Brache halbiert (Schätzung). Überbeweidung (über 1,5 GVE/ha auf magerem Standort) senkt die Artenzahl und öffnet Trittstellen (Schätzung).
+Weiden: `weide-extensiv` ↔ `weide-intensiv`; bei Aufgabe → `brache-jung` → `gebuesch` → `vorwald` (Zeiten wie Wiesenbrache im Eintrag Mähwiesen, Schlehenfront 0,3–1 m/a nach Bodenklasse [schreiber-2009-weinbergsbrachen-offenhaltung, S. 22–24]). Unterbeweidung (Besatz unter etwa 0,3 GVE/ha auf Magerrasen, unter 0,5 GVE/ha auf wüchsigerem Grünland; Schwelle nach Flächenart gestaffelt, weil für Magerrasen 0,4–0,6 GVE/ha·a als Zielbesatz gelten, siehe `weidetiere-arten-und-besatz.md`; vorher pauschal 0,5) lässt Weidereste und Gehölzkeimlinge stehen: Übergangszeit zur Brache halbiert (Schätzung). Überbeweidung (über 1,5 GVE/ha auf magerem Standort) senkt die Artenzahl und öffnet Trittstellen (Schätzung).
 
 Streuobst: `streuobst-gepflegt` (Schnitt alle 2–5 Jahre, Unternutzung jährlich) → bei fehlendem Schnitt `streuobst-ungepflegt` (Baumabgang beschleunigt) → bei fehlender Unternutzung `streuobst-brache` → `streuobst-verbuscht` → `vorwald`. Altersstruktur je Fläche: Anteil abgängiger Bäume steigt ohne Nachpflanzung; Startwert in Thüringen etwa 20 % abgängig (OBK-Auswertung, Schätzung).
 

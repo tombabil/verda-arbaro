@@ -1,0 +1,507 @@
+[
+  {
+    "id": "wt-ww-bussgeld-waldweide-th",
+    "groesse": "Höchstbetrag Geldbuße Waldweide (Verweis auf Verbot in § 15 Abs. 5 Satz 1)",
+    "wert": 2500,
+    "einheit": "EUR",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen",
+    "quelle": "thuerwaldg-2023-lexaris",
+    "fundstelle": "§ 66 Abs. 1 Nr. 13, Abs. 2",
+    "status": "belegt",
+    "anmerkung": "Verbotssatz zur Waldweide 2013 aus § 15 Abs. 5 gestrichen; Verweis nicht angepasst"
+  },
+  {
+    "id": "wt-ww-gap-grasanteil-dauergruenland",
+    "groesse": "Mindestanteil Gras/Grünfutter, damit Fläche mit Bäumen/Sträuchern Dauergrünland ist",
+    "wert": 50,
+    "einheit": "%",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "gapdzv-2026",
+    "fundstelle": "§ 7 Abs. 3",
+    "status": "belegt",
+    "anmerkung": "mehr als 50 %; Ausnahme etablierte lokale Bewirtschaftungsverfahren nach § 7 Abs. 7"
+  },
+  {
+    "id": "wt-ww-gap-landschaftselement-max",
+    "groesse": "Größe sonstiger förderfähiger Landschaftselemente je Element",
+    "wert": 500,
+    "einheit": "m2",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "gapdzv-2026",
+    "fundstelle": "§ 11 Abs. 1 Nr. 2 Buchst. b",
+    "status": "belegt",
+    "anmerkung": "zusammen höchstens 25 % der Parzelle"
+  },
+  {
+    "id": "wt-ww-solling-flaeche",
+    "groesse": "Fläche Hutewald Solling (Reiherbachtal) ab 2014",
+    "wert": 222,
+    "einheit": "ha",
+    "bezugsjahr": 2014,
+    "geltung": "Niedersachsen, Solling",
+    "quelle": "moelder-2021-monitoring-hutewald-reiherbachtal",
+    "fundstelle": "S. 61–62",
+    "status": "belegt",
+    "anmerkung": "170 ha ab 2000"
+  },
+  {
+    "id": "wt-ww-solling-besatz-ziel",
+    "groesse": "Zielbesatz Hutewald, Mittel 2015–2019 (Heckrind 1 GVE, Exmoor-Pony 0,5 GVE)",
+    "wert": 0.25,
+    "einheit": "GVE/ha",
+    "bezugsjahr": 2019,
+    "geltung": "Niedersachsen, Solling",
+    "quelle": "moelder-2021-monitoring-hutewald-reiherbachtal",
+    "fundstelle": "S. 66, Fn. 23; Abb. 4",
+    "status": "belegt",
+    "anmerkung": "ganzjährig; Heckrinder brauchen Zufütterung"
+  },
+  {
+    "id": "wt-ww-richtwert-lichte-waelder",
+    "groesse": "Richtwert Besatz lichte Wälder",
+    "spanne": [
+      0.15,
+      0.2
+    ],
+    "einheit": "GVE/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Mitteleuropa",
+    "quelle": "moelder-2021-monitoring-hutewald-reiherbachtal",
+    "fundstelle": "S. 66, Fn. 25",
+    "status": "belegt",
+    "anmerkung": "nur sekundär (nach Oppermann & Luick 1999; Rupp & Michiels 2020)"
+  },
+  {
+    "id": "wt-ww-richtwert-offenlandweide-extensiv",
+    "groesse": "Richtwert Besatz extensive Offenlandweide",
+    "spanne": [
+      0.3,
+      0.5
+    ],
+    "einheit": "GVE/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Mitteleuropa",
+    "quelle": "moelder-2021-monitoring-hutewald-reiherbachtal",
+    "fundstelle": "S. 66, Fn. 25",
+    "status": "belegt",
+    "anmerkung": "nur sekundär"
+  },
+  {
+    "id": "wt-ww-huehnerfeld-besatz",
+    "groesse": "Mittlerer Besatz Hutelandschaft Hühnerfeld 1993–2024, Weidezeit Juni–September",
+    "wert": 0.27,
+    "einheit": "GVE/ha·a",
+    "bezugsjahr": 2024,
+    "geltung": "Niedersachsen, Kaufunger Wald",
+    "quelle": "schmidt-2026-huehnerfeld-30-jahre-beweidung",
+    "fundstelle": "S. 16",
+    "status": "belegt",
+    "anmerkung": "Pferde, ab 2010 Pferde und Rinder; Gehölzanflug zusätzlich von Hand entfernt"
+  },
+  {
+    "id": "wt-ww-huehnerfeld-besatz-historisch",
+    "groesse": "Historischer Besatz Hühnerfeld (18. Jahrhundert)",
+    "wert": 0.09,
+    "einheit": "GVE/ha·a",
+    "bezugsjahr": 1750,
+    "geltung": "Niedersachsen, Kaufunger Wald",
+    "quelle": "schmidt-2026-huehnerfeld-30-jahre-beweidung",
+    "fundstelle": "S. 16",
+    "status": "belegt",
+    "anmerkung": "Bezugsjahr als Jahrhundertmitte angesetzt"
+  },
+  {
+    "id": "wt-ww-phoenix-tragfaehigkeit",
+    "groesse": "Gemessene Tragfähigkeit ganzjährig ohne Zufütterung, Waldweide auf Bergbaufolgefläche (77 % Gehölz)",
+    "spanne": [
+      0.11,
+      0.12
+    ],
+    "einheit": "GVE/ha",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, Altenburger Land",
+    "quelle": "rockstroh-2025-ganzjahresbeweidung-phoenix-nord",
+    "fundstelle": "S. 207–208",
+    "status": "belegt",
+    "anmerkung": "Praxismessung über ca. 5 Jahre; geplant waren 0,2 GVE/ha; nährstoffarmer Standort"
+  },
+  {
+    "id": "wt-ww-phoenix-futter-gehoelz",
+    "groesse": "Futterleistung Gehölzfläche (korrigiert)",
+    "wert": 0.025,
+    "spanne": [
+      0,
+      0.05
+    ],
+    "einheit": "GVE/ha",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, Altenburger Land",
+    "quelle": "rockstroh-2025-ganzjahresbeweidung-phoenix-nord",
+    "fundstelle": "S. 208",
+    "status": "schaetzung",
+    "anmerkung": "Praxisschätzung des Trägers; Planung hatte 0,1 angesetzt"
+  },
+  {
+    "id": "wt-ww-phoenix-futter-trockengruenland",
+    "groesse": "Futterleistung nährstoffarmes Trockengrünland (korrigiert, Mittel)",
+    "spanne": [
+      0.2,
+      0.3
+    ],
+    "einheit": "GVE/ha",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, Altenburger Land",
+    "quelle": "rockstroh-2025-ganzjahresbeweidung-phoenix-nord",
+    "fundstelle": "S. 208",
+    "status": "schaetzung",
+    "anmerkung": "Gesamtspanne 0,05–0,5; Planung hatte 0,6 angesetzt"
+  },
+  {
+    "id": "wt-ww-phoenix-flaeche",
+    "groesse": "Weidegebiet Waldweide Phönix Nord seit 2024",
+    "wert": 164.7,
+    "einheit": "ha",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen, Altenburger Land",
+    "quelle": "rockstroh-2025-ganzjahresbeweidung-phoenix-nord",
+    "fundstelle": "S. 157",
+    "status": "belegt",
+    "anmerkung": "2020–2023: 153,8 ha"
+  },
+  {
+    "id": "wt-ww-fva-ueberschirmung-min",
+    "groesse": "Untergrenze Überschirmung Waldweide (darunter zu licht)",
+    "wert": 40,
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Baden-Württemberg",
+    "quelle": "fva-bw-2022-moderne-waldweide",
+    "fundstelle": "Beiheft Tab. 2, S. 8",
+    "status": "belegt"
+  },
+  {
+    "id": "wt-ww-fva-ueberschirmung-max",
+    "groesse": "Obergrenze Überschirmung Waldweide (darüber zu dicht)",
+    "wert": 70,
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Baden-Württemberg",
+    "quelle": "fva-bw-2022-moderne-waldweide",
+    "fundstelle": "Beiheft Tab. 2, S. 8",
+    "status": "belegt"
+  },
+  {
+    "id": "wt-ww-fva-mindestflaeche",
+    "groesse": "Mindestfläche moderne Waldweide",
+    "wert": 3,
+    "einheit": "ha",
+    "bezugsjahr": 2022,
+    "geltung": "Baden-Württemberg",
+    "quelle": "fva-bw-2022-moderne-waldweide",
+    "fundstelle": "Checkliste; Beiheft S. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "wt-ww-fva-besatz-orientierung",
+    "groesse": "Orientierungswert Besatz (extensive Weide)",
+    "wert": 0.3,
+    "einheit": "GVE/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Baden-Württemberg",
+    "quelle": "fva-bw-2022-moderne-waldweide",
+    "fundstelle": "Glossar S. 58",
+    "status": "belegt"
+  },
+  {
+    "id": "wt-ww-weidewald-krautschicht-artenfaktor",
+    "groesse": "Artenreichtum Krautschicht langjährig beweideter Wälder gegenüber angrenzendem Wirtschaftswald",
+    "wert": 2.3,
+    "einheit": "Faktor",
+    "bezugsjahr": 2013,
+    "geltung": "Baden-Württemberg",
+    "quelle": "rupp-2013-beweidete-lichte-waelder-bw",
+    "fundstelle": "S. 250",
+    "status": "belegt",
+    "anmerkung": "bis zu"
+  },
+  {
+    "id": "wt-ww-eiche-esche-mortalitaet-j1-ohne-weide",
+    "groesse": "Sterblichkeit gepflanzter Eichen/Eschen im 1. Jahr ohne Weide",
+    "wert": 17.5,
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Flandern (Belgien)",
+    "quelle": "van-uytvanck-2008-eiche-esche-weidelandschaft",
+    "fundstelle": "S. 82",
+    "status": "belegt"
+  },
+  {
+    "id": "wt-ww-eiche-esche-mortalitaet-j1-weide",
+    "groesse": "Sterblichkeit gepflanzter Eichen/Eschen im 1. Jahr unter Rinderweide (0,4–0,5 Tiere/ha·a)",
+    "wert": 35.8,
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Flandern (Belgien)",
+    "quelle": "van-uytvanck-2008-eiche-esche-weidelandschaft",
+    "fundstelle": "S. 82, 85",
+    "status": "belegt",
+    "anmerkung": "rund 90 % der Ausfälle im 1. Jahr"
+  },
+  {
+    "id": "wt-ww-durchgewachsene-baeume-weide",
+    "groesse": "Durchgewachsene Bäume nach 5–12 Weidejahren",
+    "spanne": [
+      0,
+      5
+    ],
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2008,
+    "geltung": "Flandern (Belgien)",
+    "quelle": "van-uytvanck-2008-eiche-esche-weidelandschaft",
+    "fundstelle": "S. 85",
+    "status": "belegt",
+    "anmerkung": "fast nur in Brombeere"
+  },
+  {
+    "id": "wt-ww-ueberleben-laub-weide-13m",
+    "groesse": "Überleben Laubbaum-Jungpflanzen (Buche, Bergahorn) nach 13 Monaten unter Rinderweide",
+    "wert": 66,
+    "einheit": "%",
+    "bezugsjahr": 2009,
+    "geltung": "Schweizer Jura",
+    "quelle": "vandenberghe-2009-ammenstrauch-verbissresistenz",
+    "fundstelle": "Abb. 3",
+    "status": "belegt",
+    "anmerkung": "ohne Weide 86–90 %; außerhalb von Ammensträuchern ca. 53 %"
+  },
+  {
+    "id": "wt-ww-ueberleben-nadel-weide-13m",
+    "groesse": "Überleben Nadelbaum-Jungpflanzen nach 13 Monaten unter Rinderweide",
+    "wert": 46,
+    "einheit": "%",
+    "bezugsjahr": 2009,
+    "geltung": "Schweizer Jura",
+    "quelle": "vandenberghe-2009-ammenstrauch-verbissresistenz",
+    "fundstelle": "Abb. 3",
+    "status": "belegt",
+    "anmerkung": "außerhalb von Ammensträuchern ca. 35 %"
+  },
+  {
+    "id": "wt-ww-zuwachsminderung-laub-verbissen",
+    "groesse": "Zuwachsminderung verbissener überlebender Laubbäume",
+    "wert": 27,
+    "einheit": "%",
+    "bezugsjahr": 2009,
+    "geltung": "Schweizer Jura",
+    "quelle": "vandenberghe-2009-ammenstrauch-verbissresistenz",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Nadelbäume 51 %"
+  },
+  {
+    "id": "wt-ww-verbissanteil-zwei-weidegaenge",
+    "groesse": "Anteil verbissener Jungbäume nach zwei Weidegängen (Rinder)",
+    "spanne": [
+      85,
+      89
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Schweizer Jura",
+    "quelle": "vandenberghe-2007-rinderverbiss-jungbaeume-jura",
+    "fundstelle": "S. 257–258",
+    "status": "belegt",
+    "anmerkung": "große Pflanzen 98–99 %, kleine 46–75 %; keine Artwahl bei kleinen Pflanzen"
+  },
+  {
+    "id": "wt-ww-biomasseverlust-buche",
+    "groesse": "Biomasseverlust Buchen-Jungpflanzen durch Rinderverbiss (geringster Wert)",
+    "wert": 6,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Schweizer Jura",
+    "quelle": "vandenberghe-2007-rinderverbiss-jungbaeume-jura",
+    "fundstelle": "S. 259",
+    "status": "belegt",
+    "anmerkung": "Laubbäume im Mittel 22 %"
+  },
+  {
+    "id": "wt-ww-ammenschutz-optimum-gvtage",
+    "groesse": "Weidedruck mit größter Schutzwirkung von Ammensträuchern",
+    "spanne": [
+      83.6,
+      106.1
+    ],
+    "einheit": "GV-Tage/ha·Saison",
+    "bezugsjahr": 2007,
+    "geltung": "Schweizer Jura",
+    "quelle": "smit-2007-ammenstraeucher-beweidungsdruck",
+    "fundstelle": "S. 267 Tab. 1",
+    "status": "belegt",
+    "anmerkung": "bei 181,7–204,1 GV-Tagen/ha kein Überlebensvorteil mehr"
+  },
+  {
+    "id": "wt-ww-ammenschutz-verlust-gvtage",
+    "groesse": "Weidedruck, bei dem der Überlebensvorteil durch Ammensträucher verschwindet",
+    "spanne": [
+      181.7,
+      204.1
+    ],
+    "einheit": "GV-Tage/ha·Saison",
+    "bezugsjahr": 2007,
+    "geltung": "Schweizer Jura",
+    "quelle": "smit-2007-ammenstraeucher-beweidungsdruck",
+    "fundstelle": "S. 267 Tab. 1, S. 268–271",
+    "status": "belegt",
+    "anmerkung": "Triebschäden an Rosen 37,1 % statt 8,3 %"
+  },
+  {
+    "id": "wt-ww-dornstrauch-ueberleben-ungeschuetzt",
+    "groesse": "Überleben Schlehe/Weißdorn 500 Tage ohne Schutz (0,4–0,8 GV/ha)",
+    "wert": 70,
+    "einheit": "%",
+    "bezugsjahr": 2011,
+    "geltung": "Niederlande (Junner Koeland)",
+    "quelle": "smit-ruifrok-2011-dornstraeucher-etablierung",
+    "fundstelle": "S. 379, 381",
+    "status": "belegt",
+    "anmerkung": "im Drahtkorb 98,5 %"
+  },
+  {
+    "id": "wt-ww-dornstrauch-verbiss-rasen",
+    "groesse": "Verbissanteil junger Dornsträucher im kurzen Weiderasen",
+    "wert": 46.5,
+    "einheit": "%",
+    "bezugsjahr": 2011,
+    "geltung": "Niederlande (Junner Koeland)",
+    "quelle": "smit-ruifrok-2011-dornstraeucher-etablierung",
+    "fundstelle": "S. 381",
+    "status": "belegt",
+    "anmerkung": "in Hochstauden 9,5 %"
+  },
+  {
+    "id": "wt-ww-brombeere-verjuengungsfaktor",
+    "groesse": "Verjüngungsdichte in Brombeere gegenüber offenem Gras nach 27 Jahren Pferdeweide",
+    "wert": 20,
+    "einheit": "Faktor",
+    "bezugsjahr": 1999,
+    "geltung": "Niederlande (Baronie Cranendonck)",
+    "quelle": "kuiters-slim-2003-brombeere-eiche-pferdeweide",
+    "fundstelle": "S. 248, Abb. 5–6",
+    "status": "belegt",
+    "anmerkung": "etwa; alle Eichen über 100 cm standen in Brombeere"
+  },
+  {
+    "id": "wt-ww-cranendonck-gehoelz-1970",
+    "groesse": "Gehölzanteil Weidelandschaft 1970 (ganzjährige Pferdeweide ca. 0,1/ha)",
+    "wert": 35,
+    "einheit": "%",
+    "bezugsjahr": 1970,
+    "geltung": "Niederlande (Baronie Cranendonck)",
+    "quelle": "kuiters-slim-2003-brombeere-eiche-pferdeweide",
+    "fundstelle": "S. 244 Abb. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "wt-ww-cranendonck-gehoelz-1999",
+    "groesse": "Gehölzanteil Weidelandschaft 1999",
+    "wert": 43,
+    "einheit": "%",
+    "bezugsjahr": 1999,
+    "geltung": "Niederlande (Baronie Cranendonck)",
+    "quelle": "kuiters-slim-2003-brombeere-eiche-pferdeweide",
+    "fundstelle": "S. 244 Abb. 3",
+    "status": "belegt",
+    "anmerkung": "frühere Äcker nach 27 Jahren > 98 % offen"
+  },
+  {
+    "id": "wt-ww-kaninchen-blockade",
+    "groesse": "Kaninchendichte, die auf früheren Äckern jede Gehölzverjüngung verhinderte",
+    "wert": 50,
+    "einheit": "Tiere/ha",
+    "bezugsjahr": 1999,
+    "geltung": "Niederlande (Baronie Cranendonck)",
+    "quelle": "kuiters-slim-2003-brombeere-eiche-pferdeweide",
+    "fundstelle": "S. 242, 249",
+    "status": "belegt",
+    "anmerkung": "etwa"
+  },
+  {
+    "id": "wt-ww-fichte-leittriebverbiss-2-8gv",
+    "groesse": "Leittriebverbiss kleiner Fichten nach 26 Tagen bei 2,8 GV/ha (Färsen)",
+    "wert": 89,
+    "einheit": "%",
+    "bezugsjahr": 2005,
+    "geltung": "Schweiz, Graubünden (subalpin)",
+    "quelle": "mayer-2005-besatzdichte-waldweide-verjuengung",
+    "fundstelle": "Tab. IV–V",
+    "status": "belegt",
+    "anmerkung": "16 % tödlich geschädigt"
+  },
+  {
+    "id": "wt-ww-tritt-laerche",
+    "groesse": "Anteil durch Tritt geschädigter junger Lärchen nach 26 Tagen Rinderweide",
+    "wert": 28,
+    "einheit": "%",
+    "bezugsjahr": 2005,
+    "geltung": "Schweiz, Graubünden (subalpin)",
+    "quelle": "mayer-2005-besatzdichte-waldweide-verjuengung",
+    "fundstelle": "Tab. IV–V",
+    "status": "belegt",
+    "anmerkung": "bis zu; Fichte 0–11 %"
+  },
+  {
+    "id": "wt-ww-konik-schaele-extrem",
+    "groesse": "Anteil geschälter Gehölze bei ca. 5 Koniks/ha im Pferch mit Zufütterung (Feb.–Mai)",
+    "wert": 25,
+    "einheit": "%",
+    "bezugsjahr": 2009,
+    "geltung": "Polen",
+    "quelle": "klich-2009-konik-rindenschaeden",
+    "fundstelle": "S. 308–313",
+    "status": "belegt",
+    "anmerkung": "2.592 Gehölze; nur unter 60 cm Stammumfang; ca. 90 % Weide; Buche gemieden; Extremfall"
+  },
+  {
+    "id": "wt-ww-heckrind-absetzer-erloes",
+    "groesse": "Erlös je Heckrind-Absetzer (Erfahrungswert Hutewaldprojekt)",
+    "wert": 550,
+    "einheit": "EUR/Tier",
+    "bezugsjahr": 2008,
+    "geltung": "Niedersachsen, Solling",
+    "quelle": "naturpark-solling-vogler-2008-vorstudie-weidelandschaft",
+    "fundstelle": "S. 35",
+    "status": "belegt"
+  },
+  {
+    "id": "wt-ww-verjuengung-ueberleben-faktor-eiche",
+    "groesse": "Spielparameter: Überlebensfaktor Eiche im 1. Jahr im offenen Weiderasen bei niedrigem Besatz (relativ zu ungeweidet)",
+    "spanne": [
+      0.7,
+      0.8
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2026,
+    "geltung": "Mitteleuropa (Modellannahme)",
+    "quelle": "van-uytvanck-2008-eiche-esche-weidelandschaft",
+    "fundstelle": "S. 82 (abgeleitet)",
+    "status": "schaetzung"
+  },
+  {
+    "id": "wt-ww-verjuengung-ueberleben-faktor-buche",
+    "groesse": "Spielparameter: Überlebensfaktor Buche (Hainbuche gleich angenommen) im offenen Weiderasen bei niedrigem Besatz",
+    "spanne": [
+      0.6,
+      0.75
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2026,
+    "geltung": "Mitteleuropa (Modellannahme)",
+    "quelle": "vandenberghe-2009-ammenstrauch-verbissresistenz",
+    "fundstelle": "Abb. 3 (abgeleitet)",
+    "status": "schaetzung"
+  }
+]

@@ -47,7 +47,7 @@ Keine Kennzahlen; rechtliche Schwellen: 100-Jahre-Regel in § 40 Abs. 1 BNatSchG
 
 ## Bedeutung für Waldbesitzer
 
-- Wer Weidetiere im eigenen Wald einsetzen will, wird damit Tierhalter mit allen Pflichten (Fütterung in Notzeiten, Tierarzt, Anzeige der Haltung). Das Waldrecht der Länder (Waldweide) wurde hier nicht geprüft.
+- Wer Weidetiere im eigenen Wald einsetzen will, wird damit Tierhalter mit allen Pflichten (Fütterung in Notzeiten, Tierarzt, Anzeige der Haltung). In Thüringen braucht Waldweide eine Genehmigung der unteren Forstbehörde zu naturschutzfachlichen Zielen (ThürWaldG § 15 Abs. 6, seit 2013); Einzelheiten und Ländervergleich in [ganzjahresweide-und-waldweide](ganzjahresweide-und-waldweide.md) (ergänzt 21.12.2026; vorher „Das Waldrecht der Länder (Waldweide) wurde hier nicht geprüft“).
 - Wer Nachbar eines Auswilderungsprojekts ist, kann zur Duldung verpflichtet sein, hat aber Anspruch auf Ausgleich (BGH-Fall); die Duldung endet, wenn das Projekt über Gebühr in der Schwebe bleibt (OLG Hamm 2021).
 
 ## Bedeutung für die Simulation
@@ -56,7 +56,7 @@ Zwei Regime modellieren: „gehaltene Weidetiere“ (Kosten für Haltung, Zaun, 
 
 ## Offene Fragen
 
-- Thüringer Waldgesetz und Jagdgesetz zu Waldweide und Gatterwild.
-- Gilt der Wasserbüffel als „Rind“ im Sinne der ViehVerkV und der Rinderkennzeichnung?
-- Tierseuchenrechtliche Pflichten (Blauzunge, Tuberkulose) bei Großweidetieren.
-- Nutztierhaltungsverordnung und Erlasse der Länder zur ganzjährigen Freilandhaltung.
+- Thüringer Jagdgesetz zu Gatterwild. (Waldweide nach Thüringer Waldgesetz beantwortet 21.12.2026, siehe [ganzjahresweide-und-waldweide](ganzjahresweide-und-waldweide.md).)
+- Gilt der Wasserbüffel als „Rind“ im Sinne der ViehVerkV und der Rinderkennzeichnung? – Teilweise beantwortet (21.12.2026): Die Thüringer Tierseuchenkasse führt Wasserbüffel, Wisente und Bisons beitragsrechtlich als Rinder; die ViehVerkV nennt nur Bisons ausdrücklich (Kennzeichnungsfrist neun Monate). Siehe `../offenland/weidehaltung-pflichten-kosten.md`.
+- Tierseuchenrechtliche Pflichten (Blauzunge, Tuberkulose) bei Großweidetieren. – Teilweise beantwortet (21.12.2026): Anzeige, Kennzeichnung, Tierseuchenkassenbeitrag und Entschädigungsvoraussetzungen siehe `../offenland/weidehaltung-pflichten-kosten.md`; Thüringer Impfbeihilfen und Tuberkulose-Untersuchungen weiter offen.
+- Nutztierhaltungsverordnung und Erlasse der Länder zur ganzjährigen Freilandhaltung. – Teilweise beantwortet (21.12.2026): §§ 3–5 TierSchNutztV sowie Empfehlungen aus Niedersachsen und Baden-Württemberg und die Leitlinien von TVT und Naturstiftung David siehe `../offenland/weidehaltung-pflichten-kosten.md`; ein Thüringer Erlass wurde nicht gefunden.

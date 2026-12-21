@@ -1,0 +1,972 @@
+[
+ {
+  "id": "wt-ab-rgv-rind-ueber-2j",
+  "groesse": "RGV-Schlüssel Rind über 2 Jahre (Förderung ÖR 4)",
+  "wert": 1.0,
+  "einheit": "RGV/Tier",
+  "bezugsjahr": 2026,
+  "geltung": "Deutschland",
+  "quelle": "gapdzv-2026",
+  "fundstelle": "Anlage 5 Nr. 4.2",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-rgv-rind-6m-2j",
+  "groesse": "RGV-Schlüssel Rind 6 Monate bis 2 Jahre",
+  "wert": 0.6,
+  "einheit": "RGV/Tier",
+  "bezugsjahr": 2026,
+  "geltung": "Deutschland",
+  "quelle": "gapdzv-2026",
+  "fundstelle": "Anlage 5 Nr. 4.2",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-rgv-equide",
+  "groesse": "RGV-Schlüssel Pferd/Esel über 6 Monate",
+  "wert": 1.0,
+  "einheit": "RGV/Tier",
+  "bezugsjahr": 2026,
+  "geltung": "Deutschland",
+  "quelle": "gapdzv-2026",
+  "fundstelle": "Anlage 5 Nr. 4.2",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-rgv-schaf-ziege",
+  "groesse": "RGV-Schlüssel Schaf oder Ziege (Lämmer eingeschlossen)",
+  "wert": 0.15,
+  "einheit": "RGV/Tier",
+  "bezugsjahr": 2026,
+  "geltung": "Deutschland",
+  "quelle": "gapdzv-2026",
+  "fundstelle": "Anlage 5 Nr. 4.2",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-oer4-spanne",
+  "groesse": "Zulässige Besatzspanne Öko-Regelung 4 (extensives Dauergrünland)",
+  "spanne": [
+   0.3,
+   1.4
+  ],
+  "einheit": "RGV/ha",
+  "bezugsjahr": 2026,
+  "geltung": "Deutschland",
+  "quelle": "gapdzv-2026",
+  "fundstelle": "Anlage 5 Nr. 4.2",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-gv-mutterkuh",
+  "groesse": "GV-Schlüssel nach Gewicht: Mutterkuh 600 kg",
+  "wert": 1.2,
+  "einheit": "GV/Tier",
+  "bezugsjahr": 2026,
+  "geltung": "Sachsen (fachlich bundesweit nutzbar)",
+  "quelle": "lfulg-2026-gv-schluessel-sachsen",
+  "fundstelle": "Teil Rinder, Fleischrinder",
+  "status": "belegt",
+  "anmerkung": "1 GV = 500 kg Lebendgewicht"
+ },
+ {
+  "id": "wt-ab-gv-pferd",
+  "groesse": "GV-Schlüssel nach Gewicht: Pferd über 3 Jahre, 550 kg",
+  "wert": 1.1,
+  "einheit": "GV/Tier",
+  "bezugsjahr": 2026,
+  "geltung": "Sachsen",
+  "quelle": "lfulg-2026-gv-schluessel-sachsen",
+  "fundstelle": "Teil Pferde",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-gv-pony",
+  "groesse": "GV-Schlüssel nach Gewicht: Pony/Kleinpferd über 3 Jahre, 350 kg",
+  "wert": 0.7,
+  "einheit": "GV/Tier",
+  "bezugsjahr": 2026,
+  "geltung": "Sachsen",
+  "quelle": "lfulg-2026-gv-schluessel-sachsen",
+  "fundstelle": "Teil Pferde",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-gv-mutterschaf",
+  "groesse": "GV-Schlüssel nach Gewicht: Mutterschaf 75 kg",
+  "wert": 0.15,
+  "einheit": "GV/Tier",
+  "bezugsjahr": 2026,
+  "geltung": "Sachsen",
+  "quelle": "lfulg-2026-gv-schluessel-sachsen",
+  "fundstelle": "Teil Schafe, Ziegen",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-gv-mutterziege",
+  "groesse": "GV-Schlüssel nach Gewicht: Mutterziege 55 kg",
+  "wert": 0.11,
+  "einheit": "GV/Tier",
+  "bezugsjahr": 2026,
+  "geltung": "Sachsen",
+  "quelle": "lfulg-2026-gv-schluessel-sachsen",
+  "fundstelle": "Teil Schafe, Ziegen",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-gv-bueffelkuh",
+  "groesse": "GV-Schlüssel nach Gewicht: Wasserbüffelkuh 600 kg",
+  "wert": 1.2,
+  "einheit": "GV/Tier",
+  "bezugsjahr": 2026,
+  "geltung": "Sachsen",
+  "quelle": "lfulg-2026-gv-schluessel-sachsen",
+  "fundstelle": "Teil Büffel, Bison, Wisent",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-besatz-magergruenland",
+  "groesse": "Richtwert Besatzstärke Magergrünland (Magerrasen, Wacholderheiden, Borstgrasrasen, Pfeifengraswiesen)",
+  "spanne": [
+   0.4,
+   0.6
+  ],
+  "einheit": "GVE/(ha·a)",
+  "bezugsjahr": 2024,
+  "geltung": "Bayern",
+  "quelle": "anl-2024-arbeitshilfe-beweidung-bayern",
+  "fundstelle": "Grafik 4.3, PDF-S. 168–169",
+  "status": "belegt",
+  "anmerkung": "Expertenbefragung, nach Angabe der Quelle nicht aus Literatur abgeleitet"
+ },
+ {
+  "id": "wt-ab-besatz-feuchtwiese",
+  "groesse": "Richtwert Besatzstärke seggen- und binsenreiche Feucht- und Nasswiesen",
+  "wert": 0.6,
+  "einheit": "GVE/(ha·a)",
+  "bezugsjahr": 2024,
+  "geltung": "Bayern",
+  "quelle": "anl-2024-arbeitshilfe-beweidung-bayern",
+  "fundstelle": "Grafik 4.3, PDF-S. 168–169",
+  "status": "belegt",
+  "anmerkung": "Expertenbefragung"
+ },
+ {
+  "id": "wt-ab-besatz-flutrasen",
+  "groesse": "Richtwert Besatzstärke Flutrasen (Obergrenze)",
+  "wert": 0.8,
+  "einheit": "GVE/(ha·a)",
+  "bezugsjahr": 2024,
+  "geltung": "Bayern",
+  "quelle": "anl-2024-arbeitshilfe-beweidung-bayern",
+  "fundstelle": "Grafik 4.3, PDF-S. 168–169",
+  "status": "belegt",
+  "anmerkung": "Expertenbefragung"
+ },
+ {
+  "id": "wt-ab-besatz-maessig-extensiv",
+  "groesse": "Richtwert Besatzstärke mäßig extensives frisches bis mäßig trockenes Grünland",
+  "wert": 1.0,
+  "einheit": "GVE/(ha·a)",
+  "bezugsjahr": 2024,
+  "geltung": "Bayern",
+  "quelle": "anl-2024-arbeitshilfe-beweidung-bayern",
+  "fundstelle": "Grafik 4.3, PDF-S. 168–169",
+  "status": "belegt",
+  "anmerkung": "Expertenbefragung"
+ },
+ {
+  "id": "wt-ab-weiderest-min",
+  "groesse": "Mindest-Weiderest am Ende der Weideperiode",
+  "wert": 20,
+  "einheit": "% der Fläche",
+  "bezugsjahr": 2024,
+  "geltung": "Bayern",
+  "quelle": "anl-2024-arbeitshilfe-beweidung-bayern",
+  "fundstelle": "PDF-S. 158–161",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-ueberbeweidung-offenboden",
+  "groesse": "Offenbodenanteil, ab dem Überbeweidung angezeigt ist",
+  "wert": 25,
+  "einheit": "% der Fläche",
+  "bezugsjahr": 2024,
+  "geltung": "Bayern",
+  "quelle": "anl-2024-arbeitshilfe-beweidung-bayern",
+  "fundstelle": "Tab. 4.9, PDF-S. 186–189",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-ganzjahr-trocken-max",
+  "groesse": "Obergrenze Ganzjahresweide auf trockenem, nährstoffarmem Offenland (Regel)",
+  "wert": 0.5,
+  "einheit": "GV/ha",
+  "bezugsjahr": 2014,
+  "geltung": "Bayern",
+  "quelle": "zahn-2014-anl-offenland-trocken",
+  "fundstelle": "Zusammenfassung",
+  "status": "belegt",
+  "anmerkung": "Literaturauswertung"
+ },
+ {
+  "id": "wt-ab-rind-sehr-mager",
+  "groesse": "Besatzstärke Rinder auf sehr mageren Kalkmagerrasen",
+  "spanne": [
+   0.3,
+   0.8
+  ],
+  "einheit": "GV/ha",
+  "geltung": "Mitteleuropa",
+  "quelle": "zahn-2014-anl-offenland-trocken",
+  "fundstelle": "Abschnitt Rinder",
+  "status": "belegt",
+  "anmerkung": "sekundär nach Oppermann & Luick 2002"
+ },
+ {
+  "id": "wt-ab-feucht-standweide",
+  "groesse": "Besatzdichte Standweide auf feuchtem Offenland je nach Aufwuchs",
+  "spanne": [
+   0.3,
+   1.2
+  ],
+  "einheit": "GV/ha",
+  "bezugsjahr": 2014,
+  "geltung": "Bayern",
+  "quelle": "zahn-2014-anl-offenland-feucht",
+  "fundstelle": "Abschnitt Standweide",
+  "status": "belegt",
+  "anmerkung": "Ganzjahresweide in der Regel unter 0,5 GV/ha"
+ },
+ {
+  "id": "wt-ab-rind-schwachwuechsig",
+  "groesse": "Richtwert Rinderbesatz schwachwüchsige Standorte",
+  "spanne": [
+   0.3,
+   0.5
+  ],
+  "einheit": "GV/ha",
+  "geltung": "Mitteleuropa",
+  "quelle": "zahn-2014-anl-beweidung-rinder",
+  "fundstelle": "Abschnitt Besatz",
+  "status": "belegt",
+  "anmerkung": "sekundär nach Luick 2002"
+ },
+ {
+  "id": "wt-ab-rind-montan",
+  "groesse": "Richtwert Rinderbesatz montane Lagen",
+  "spanne": [
+   0.5,
+   0.8
+  ],
+  "einheit": "GV/ha",
+  "geltung": "Mitteleuropa",
+  "quelle": "zahn-2014-anl-beweidung-rinder",
+  "fundstelle": "Abschnitt Besatz",
+  "status": "belegt",
+  "anmerkung": "sekundär nach Luick 2002"
+ },
+ {
+  "id": "wt-ab-rind-niederung",
+  "groesse": "Richtwert Rinderbesatz produktive Niederungen",
+  "spanne": [
+   0.8,
+   1.5
+  ],
+  "einheit": "GV/ha",
+  "geltung": "Mitteleuropa",
+  "quelle": "zahn-2014-anl-beweidung-rinder",
+  "fundstelle": "Abschnitt Besatz",
+  "status": "belegt",
+  "anmerkung": "sekundär nach Luick 2002"
+ },
+ {
+  "id": "wt-ab-rind-feucht-unterbeweidet",
+  "groesse": "Rinder-Standweide April–November auf nährstoffreichen Feuchtflächen, die unterbeweidet blieb (Gehölze nachpflegen)",
+  "spanne": [
+   0.7,
+   1.0
+  ],
+  "einheit": "GV/ha",
+  "geltung": "Bayern",
+  "quelle": "zahn-2014-anl-beweidung-rinder",
+  "fundstelle": "Abschnitt Besatz",
+  "status": "belegt",
+  "anmerkung": "sekundär nach Zahn et al. 2003"
+ },
+ {
+  "id": "wt-ab-mutterkuh-flaeche-pflege",
+  "groesse": "Flächenbedarf je Mutterkuh mit Kalb in der Landschaftspflege (Obergrenze)",
+  "spanne": [
+   0.75,
+   2.0
+  ],
+  "einheit": "ha/Tier",
+  "geltung": "Bayern",
+  "quelle": "zahn-2014-anl-beweidung-rinder",
+  "fundstelle": "Abschnitt Besatz",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-schaf-heide-moor",
+  "groesse": "Besatz Mutterschafe in nährstoffarmen Mooren und Heiden",
+  "spanne": [
+   1,
+   3
+  ],
+  "einheit": "Mutterschafe/ha",
+  "geltung": "Mitteleuropa",
+  "quelle": "zahn-tautenhahn-2016-anl-beweidung-schafe",
+  "fundstelle": "Abschnitt Besatz",
+  "status": "belegt",
+  "anmerkung": "0,1–0,3 GV/ha; sekundär nach Burandt & Feldmann 1991"
+ },
+ {
+  "id": "wt-ab-schaf-allg",
+  "groesse": "Besatz Mutterschafe je ha nach Wüchsigkeit, Winterfutterfläche eingerechnet",
+  "spanne": [
+   1,
+   12
+  ],
+  "einheit": "Mutterschafe/ha",
+  "geltung": "Mitteleuropa",
+  "quelle": "zahn-tautenhahn-2016-anl-beweidung-schafe",
+  "fundstelle": "Abschnitt Besatz",
+  "status": "belegt",
+  "anmerkung": "0,1–1,2 GV/ha; sekundär nach Rahmann 2010"
+ },
+ {
+  "id": "wt-ab-schaf-abweidegrad",
+  "groesse": "Mindestabweidegrad je Hütegang, bevor die Herde weiterzieht",
+  "wert": 70,
+  "einheit": "% der Vegetation",
+  "geltung": "Mitteleuropa",
+  "quelle": "zahn-tautenhahn-2016-anl-beweidung-schafe",
+  "fundstelle": "Abschnitt Besatz",
+  "status": "belegt",
+  "anmerkung": "sekundär nach Michels & Woike 1994"
+ },
+ {
+  "id": "wt-ab-schaf-n-ausscheidung",
+  "groesse": "Stickstoffausscheidung je Mutterschaf und Jahr",
+  "wert": 10,
+  "einheit": "kg N/(Tier·a)",
+  "geltung": "Mitteleuropa",
+  "quelle": "zahn-tautenhahn-2016-anl-beweidung-schafe",
+  "fundstelle": "Tabelle Nährstoffausscheidungen",
+  "status": "belegt",
+  "anmerkung": "sekundär nach Briemle et al. 1997; Pferch verlagert Nährstoffe"
+ },
+ {
+  "id": "wt-ab-pferch-n-100schafe",
+  "groesse": "Stickstoffeintrag je Pferchnacht von 100 Schafen",
+  "wert": 2.5,
+  "einheit": "kg N",
+  "geltung": "Mitteleuropa",
+  "quelle": "zahn-tautenhahn-2016-anl-beweidung-schafe",
+  "fundstelle": "Text unter Tabelle Nährstoffausscheidungen",
+  "status": "belegt",
+  "anmerkung": "sekundär"
+ },
+ {
+  "id": "wt-ab-ziege-koppel-mager",
+  "groesse": "Koppelbesatz Ziegen auf Magerstandorten (15 Tiere 20 Tage bis 30 Tiere 14 Tage)",
+  "spanne": [
+   2.2,
+   4.4
+  ],
+  "einheit": "GV/ha",
+  "geltung": "Mitteleuropa",
+  "quelle": "zahn-2014-anl-beweidung-ziegen",
+  "fundstelle": "Abschnitt Besatz",
+  "status": "belegt",
+  "anmerkung": "Kurzzeitbesatz; sekundär nach Rahmann 2010; wüchsige Standorte doppelt"
+ },
+ {
+  "id": "wt-ab-ziege-jahr",
+  "groesse": "Ziegen je ha über das Jahr in der Landschaftspflege",
+  "spanne": [
+   3,
+   6
+  ],
+  "einheit": "Mutterziegen mit Lämmern/ha",
+  "geltung": "Mitteleuropa",
+  "quelle": "zahn-2014-anl-beweidung-ziegen",
+  "fundstelle": "Abschnitt Besatz",
+  "status": "belegt",
+  "anmerkung": "sekundär nach Rahmann 2010; deckt sich mit olm-ziegen-besatz"
+ },
+ {
+  "id": "wt-ab-ziege-gehoelzanteil-futter",
+  "groesse": "Anteil Laub, Rinde und Triebe am Ziegenfutter (Mittel, im Winter höher)",
+  "wert": 60,
+  "einheit": "%",
+  "geltung": "Mitteleuropa",
+  "quelle": "zahn-2014-anl-beweidung-ziegen",
+  "fundstelle": "Abschnitt Fraßverhalten",
+  "status": "belegt",
+  "anmerkung": "bis etwa 60 %; sekundär nach Rahmann 2004"
+ },
+ {
+  "id": "wt-ab-ziege-verbuschung-grenze",
+  "groesse": "Verbuschungsgrad, oberhalb dessen Ziegen die Krautschicht vor den Gehölzen übernutzen",
+  "wert": 60,
+  "einheit": "% Gehölzdeckung",
+  "geltung": "Mitteleuropa",
+  "quelle": "zahn-2014-anl-beweidung-ziegen",
+  "fundstelle": "Abschnitt Empfohlenes Weidemanagement",
+  "status": "belegt",
+  "anmerkung": "unter 30 % werden Gehölze meist weitgehend vernichtet; sekundär nach Rahmann 2010"
+ },
+ {
+  "id": "wt-ab-ziege-reichhoehe",
+  "groesse": "Reichhöhe von Ziegen an Gehölzen (auf den Hinterbeinen)",
+  "wert": 1.8,
+  "einheit": "m",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "koehler-2020-ziegen-rotationsbeweidung-orchideen",
+  "fundstelle": "S. 214",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-pferd-gut",
+  "groesse": "Pferde je ha auf gutem Standort (Obergrenze)",
+  "wert": 2,
+  "einheit": "Pferde/ha",
+  "geltung": "Mitteleuropa",
+  "quelle": "zahn-zehm-2016-anl-beweidung-pferde",
+  "fundstelle": "Abschnitt Besatz",
+  "status": "belegt",
+  "anmerkung": "ertragsschwach 0,5 Pferde/ha"
+ },
+ {
+  "id": "wt-ab-pferd-halbtrocken-kurz",
+  "groesse": "Besatzdichte Pferde auf Halbtrockenrasen bei 1–2 Wochen Weidegang",
+  "spanne": [
+   3,
+   6
+  ],
+  "einheit": "GV/ha",
+  "geltung": "Mitteleuropa",
+  "quelle": "zahn-2014-anl-offenland-trocken",
+  "fundstelle": "Abschnitt Pferde",
+  "status": "belegt",
+  "anmerkung": "sekundär nach Seifert 2006"
+ },
+ {
+  "id": "wt-ab-esel-flaeche",
+  "groesse": "Grünlandbedarf je Esel zur Deckung des Jahresfutters",
+  "wert": 0.5,
+  "einheit": "ha/Tier",
+  "geltung": "Mitteleuropa",
+  "quelle": "zahn-zehm-2016-anl-beweidung-esel",
+  "fundstelle": "Abschnitt Besatz",
+  "status": "belegt",
+  "anmerkung": "sekundär nach Briese 2000; in der Landschaftspflege meist weniger Tiere"
+ },
+ {
+  "id": "wt-ab-bueffel-ganzjahr",
+  "groesse": "Besatzstärke Wasserbüffel bei Ganzjahresweide (arme bis nährstoffreiche Auenböden)",
+  "spanne": [
+   0.2,
+   0.6
+  ],
+  "einheit": "GV/ha",
+  "geltung": "Deutschland",
+  "quelle": "zahn-2014-anl-beweidung-wasserbueffel",
+  "fundstelle": "Abschnitt Besatz",
+  "status": "belegt",
+  "anmerkung": "sekundär nach Krawczynski et al. 2008; Winterzufütterung nötig"
+ },
+ {
+  "id": "wt-ab-bueffel-jettenbach",
+  "groesse": "Höchstbesatz Rinder und Wasserbüffel auf nasser Brache (rund 7 ha, ohne Zufütterung)",
+  "wert": 1.2,
+  "einheit": "GV/ha",
+  "bezugsjahr": 2012,
+  "geltung": "Südbayern",
+  "quelle": "zahn-herzog-2015-wasserbueffel-jettenbach",
+  "fundstelle": "S. 48",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-bueffel-suhlen-schwelle",
+  "groesse": "Lufttemperatur, ab der Wasserbüffel suhlen",
+  "wert": 20,
+  "einheit": "°C",
+  "bezugsjahr": 2012,
+  "geltung": "Südbayern",
+  "quelle": "zahn-herzog-2015-wasserbueffel-jettenbach",
+  "fundstelle": "S. 50",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-wilde-weide-besatz",
+  "groesse": "Besatz naturnaher Ganzjahresweiden nach dem Konzept „Wilde Weiden“",
+  "spanne": [
+   0.3,
+   0.6
+  ],
+  "einheit": "GVE/ha",
+  "bezugsjahr": 2023,
+  "geltung": "Deutschland",
+  "quelle": "nickel-2023-duh-auenweiden-greiz",
+  "fundstelle": "S. 10",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-wilde-weide-mindestflaeche",
+  "groesse": "Mindestfläche einer naturnahen Ganzjahresweide (besser ab 50 ha)",
+  "wert": 20,
+  "einheit": "ha",
+  "bezugsjahr": 2023,
+  "geltung": "Deutschland",
+  "quelle": "nickel-2023-duh-auenweiden-greiz",
+  "fundstelle": "S. 10",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-auenweiden-greiz-flaeche",
+  "groesse": "Fläche der drei Auenweiden im Landkreis Greiz (Rinder, Pferde, Wasserbüffel)",
+  "wert": 119,
+  "einheit": "ha",
+  "bezugsjahr": 2023,
+  "geltung": "Thüringen",
+  "quelle": "nickel-2023-duh-auenweiden-greiz",
+  "fundstelle": "S. 6",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-ziege-elias-besatz",
+  "groesse": "Besatzstärke Ziegen-Rotationsstandweide auf verbuschten Trockenrasen",
+  "spanne": [
+   0.6,
+   0.8
+  ],
+  "einheit": "GV/(ha·a)",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "elias-2018-ziegenbeweidung-saaletal",
+  "fundstelle": "S. 218",
+  "status": "belegt",
+  "anmerkung": "6–8 Ziegen/ha bei rund 8 Monaten Weide"
+ },
+ {
+  "id": "wt-ab-ziege-elias-stark-start",
+  "groesse": "Gehölzdeckung stark verbuschter Koppeln zu Beginn",
+  "wert": 39.7,
+  "einheit": "%",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "elias-2018-ziegenbeweidung-saaletal",
+  "fundstelle": "Tab. 2, S. 220",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-ziege-elias-stark-7j",
+  "groesse": "Gehölzdeckung stark verbuschter Koppeln nach 7 Jahren Ziegenweide",
+  "wert": 16.4,
+  "einheit": "%",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "elias-2018-ziegenbeweidung-saaletal",
+  "fundstelle": "Tab. 2, S. 220",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-ziege-elias-schwach-start",
+  "groesse": "Gehölzdeckung schwach verbuschter Koppeln zu Beginn",
+  "wert": 13.2,
+  "einheit": "%",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "elias-2018-ziegenbeweidung-saaletal",
+  "fundstelle": "Tab. 2, S. 220",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-ziege-elias-schwach-7j",
+  "groesse": "Gehölzdeckung schwach verbuschter Koppeln nach 7 Jahren Ziegenweide",
+  "wert": 2.8,
+  "einheit": "%",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "elias-2018-ziegenbeweidung-saaletal",
+  "fundstelle": "Tab. 2, S. 220",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-ziege-elias-kontrolle-stark",
+  "groesse": "Gehölzdeckung unbeweideter, stark verbuschter Kontrollen nach 7 Jahren (Beginn 42,6 %)",
+  "wert": 58.9,
+  "einheit": "%",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "elias-2018-ziegenbeweidung-saaletal",
+  "fundstelle": "Tab. 3, S. 221",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-ziege-elias-kontrolle-schwach",
+  "groesse": "Gehölzdeckung unbeweideter, schwach verbuschter Kontrollen nach 7 Jahren (Beginn 11,0 %)",
+  "wert": 28.2,
+  "einheit": "%",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "elias-2018-ziegenbeweidung-saaletal",
+  "fundstelle": "Tab. 3, S. 221",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-ziege-elias-rate-stark",
+  "groesse": "Abnahme der Gehölzdeckung unter Ziegenweide, stark verbuscht",
+  "wert": -3.3,
+  "einheit": "Prozentpunkte/a",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "elias-2018-ziegenbeweidung-saaletal",
+  "fundstelle": "Tab. 2, S. 220 (eigene Rechnung)",
+  "status": "belegt",
+  "anmerkung": "(16,4 − 39,7)/7"
+ },
+ {
+  "id": "wt-ab-ziege-elias-rate-schwach",
+  "groesse": "Abnahme der Gehölzdeckung unter Ziegenweide, schwach verbuscht",
+  "wert": -1.5,
+  "einheit": "Prozentpunkte/a",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "elias-2018-ziegenbeweidung-saaletal",
+  "fundstelle": "Tab. 2, S. 220 (eigene Rechnung)",
+  "status": "belegt",
+  "anmerkung": "(2,8 − 13,2)/7"
+ },
+ {
+  "id": "wt-ab-brache-gehoelz-rate",
+  "groesse": "Zunahme der Gehölzdeckung auf unbeweideten verbuschten Trockenrasen",
+  "spanne": [
+   2.3,
+   2.5
+  ],
+  "einheit": "Prozentpunkte/a",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "elias-2018-ziegenbeweidung-saaletal",
+  "fundstelle": "Tab. 3, S. 221 (eigene Rechnung)",
+  "status": "belegt",
+  "anmerkung": "(58,9 − 42,6)/7 und (28,2 − 11,0)/7"
+ },
+ {
+  "id": "wt-ab-ziege-elias-empfehlung",
+  "groesse": "Empfohlene Besatzstärke Ziegen in der Wiederherstellungsphase (erste 5–7 Jahre)",
+  "spanne": [
+   0.5,
+   1.0
+  ],
+  "einheit": "GV/(ha·a)",
+  "geltung": "Mitteleuropa",
+  "quelle": "elias-2018-ziegenbeweidung-saaletal",
+  "fundstelle": "S. 227",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-ziege-elias-hoehe-vorpflege",
+  "groesse": "Gehölzhöhe, ab der vor der Ziegenweide mechanisch entbuscht werden soll",
+  "wert": 2,
+  "einheit": "m",
+  "geltung": "Mitteleuropa",
+  "quelle": "elias-2018-ziegenbeweidung-saaletal",
+  "fundstelle": "S. 227",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-ziege-koehler-besatz",
+  "groesse": "Besatzstärke Burenziegen-Rotationskoppeln auf Kalk-Trockenrasen",
+  "wert": 0.25,
+  "einheit": "GV/ha",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "koehler-2020-ziegen-rotationsbeweidung-orchideen",
+  "fundstelle": "S. 204",
+  "status": "belegt",
+  "anmerkung": "1 Ziege = 0,15 GV; Winter im Stall"
+ },
+ {
+  "id": "wt-ab-ziege-koehler-fruehjahr",
+  "groesse": "Gehölzdeckung Frühjahrskoppel 2010 → 2019",
+  "wert": 16.8,
+  "einheit": "%",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "koehler-2020-ziegen-rotationsbeweidung-orchideen",
+  "fundstelle": "Tab. 4, S. 207",
+  "status": "belegt",
+  "anmerkung": "Beginn 51,1 %; Beweidung ab 2012"
+ },
+ {
+  "id": "wt-ab-ziege-koehler-sommer",
+  "groesse": "Gehölzdeckung Sommerkoppel 2010 → 2019",
+  "wert": 22.1,
+  "einheit": "%",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "koehler-2020-ziegen-rotationsbeweidung-orchideen",
+  "fundstelle": "Tab. 4, S. 207",
+  "status": "belegt",
+  "anmerkung": "Beginn 53,3 %"
+ },
+ {
+  "id": "wt-ab-ziege-koehler-herbst",
+  "groesse": "Gehölzdeckung Herbstkoppel 2010 → 2018",
+  "wert": 44.1,
+  "einheit": "%",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "koehler-2020-ziegen-rotationsbeweidung-orchideen",
+  "fundstelle": "Tab. 4, S. 207",
+  "status": "belegt",
+  "anmerkung": "Beginn 55,0 %"
+ },
+ {
+  "id": "wt-ab-ziege-koehler-unbeweidet",
+  "groesse": "Gehölzdeckung unbeweideter Hänge 2010 → 2019",
+  "wert": 52.9,
+  "einheit": "%",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "koehler-2020-ziegen-rotationsbeweidung-orchideen",
+  "fundstelle": "Tab. 4, S. 207",
+  "status": "belegt",
+  "anmerkung": "Beginn 38,6 %"
+ },
+ {
+  "id": "wt-ab-ziege-koehler-rate-fruehjahr",
+  "groesse": "Abnahme der Gehölzdeckung Frühjahrsbeweidung (8 Weidejahre)",
+  "wert": -4.3,
+  "einheit": "Prozentpunkte/a",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "koehler-2020-ziegen-rotationsbeweidung-orchideen",
+  "fundstelle": "Tab. 4, S. 207 (eigene Rechnung)",
+  "status": "belegt",
+  "anmerkung": "(16,8 − 51,1)/8"
+ },
+ {
+  "id": "wt-ab-ziege-koehler-rate-herbst",
+  "groesse": "Abnahme der Gehölzdeckung Herbstbeweidung (7 Weidejahre)",
+  "wert": -1.6,
+  "einheit": "Prozentpunkte/a",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "koehler-2020-ziegen-rotationsbeweidung-orchideen",
+  "fundstelle": "Tab. 4, S. 207 (eigene Rechnung)",
+  "status": "belegt",
+  "anmerkung": "(44,1 − 55,0)/7"
+ },
+ {
+  "id": "wt-ab-ziege-fresszeit-gehoelz",
+  "groesse": "Anteil der Fresszeit von Ziegen an Gehölzen",
+  "wert": 70,
+  "einheit": "%",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "koehler-2020-ziegen-rotationsbeweidung-orchideen",
+  "fundstelle": "S. 207",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-konik-besatz",
+  "groesse": "Besatzstärke Konik-Ganzjahresweide auf Kalk-Trockenrasen (rund 90 ha)",
+  "wert": 0.3,
+  "einheit": "GV/(ha·a)",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "koehler-2023-konik-ganzjahresweide-kalkrasen",
+  "fundstelle": "PDF-S. 3",
+  "status": "belegt",
+  "anmerkung": "anfangs bis 0,4"
+ },
+ {
+  "id": "wt-ab-konik-gehoelz",
+  "groesse": "Gehölzdeckung unter Konik-Ganzjahresweide (stabil, leicht steigend)",
+  "wert": 15,
+  "einheit": "%",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "koehler-2023-konik-ganzjahresweide-kalkrasen",
+  "fundstelle": "PDF-S. 6, 9",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-konik-artenzahl",
+  "groesse": "Mittlere Pflanzenartenzahl je 25 m² nach 12 Jahren Konik-Ganzjahresweide (Beginn 30,3)",
+  "wert": 38.5,
+  "einheit": "Arten/25 m²",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "koehler-2023-konik-ganzjahresweide-kalkrasen",
+  "fundstelle": "PDF-S. 4",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-konik-gras-deckung",
+  "groesse": "Veränderung der Deckung dominanter Gräser (Fieder-Zwenke, Aufrechte Trespe)",
+  "wert": -24.2,
+  "einheit": "Prozentpunkte",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "koehler-2023-konik-ganzjahresweide-kalkrasen",
+  "fundstelle": "PDF-S. 4",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-konik-kraut-deckung",
+  "groesse": "Veränderung der Deckung der Zielkräuter",
+  "wert": 18.1,
+  "einheit": "Prozentpunkte",
+  "geltung": "Sachsen-Anhalt",
+  "quelle": "koehler-2023-konik-ganzjahresweide-kalkrasen",
+  "fundstelle": "PDF-S. 4",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-wiesenbrueter-max-schafe",
+  "groesse": "Höchstzahl Schafe je ha zur Brutzeit, damit Gelegeverluste tolerabel bleiben",
+  "wert": 2.5,
+  "einheit": "Schafe/ha",
+  "geltung": "Mitteleuropa",
+  "quelle": "zahn-2014-anl-beweidung-fauna",
+  "fundstelle": "Abschnitt Vögel",
+  "status": "belegt",
+  "anmerkung": "sekundär nach Ringler 2009, Beintema & Müskens 1987"
+ },
+ {
+  "id": "wt-ab-wiesenbrueter-max-rinder",
+  "groesse": "Höchstzahl Rinder je ha zur Brutzeit, damit Gelegeverluste tolerabel bleiben",
+  "wert": 1,
+  "einheit": "Rinder/ha",
+  "geltung": "Mitteleuropa",
+  "quelle": "zahn-2014-anl-beweidung-fauna",
+  "fundstelle": "Abschnitt Vögel",
+  "status": "belegt",
+  "anmerkung": "sekundär"
+ },
+ {
+  "id": "wt-ab-wiesenbrueter-schlupf",
+  "groesse": "Schlupferfolg, der als tolerabel gilt",
+  "wert": 70,
+  "einheit": "%",
+  "geltung": "Mitteleuropa",
+  "quelle": "zahn-2014-anl-beweidung-fauna",
+  "fundstelle": "Abschnitt Vögel",
+  "status": "belegt",
+  "anmerkung": "sekundär nach Beintema & Müskens 1987"
+ },
+ {
+  "id": "wt-ab-wiesenbrueter-standweide",
+  "groesse": "Besatz großer Standweiden mit regelmäßig brütendem Kiebitz, Braunkehlchen, Bekassine u. a.",
+  "spanne": [
+   0.3,
+   0.6
+  ],
+  "einheit": "GV/ha",
+  "geltung": "Deutschland",
+  "quelle": "zahn-2014-anl-beweidung-fauna",
+  "fundstelle": "Abschnitt Vögel",
+  "status": "belegt",
+  "anmerkung": "rund 300 ha, Rinder oder Pferde; sekundär nach Lange 2009"
+ },
+ {
+  "id": "wt-ab-roehrichtbrueter-max",
+  "groesse": "Besatz unter Wasserbüffeln für Röhrichtbrüter (Obergrenze)",
+  "wert": 0.3,
+  "einheit": "GV/(ha·a)",
+  "geltung": "Mitteleuropa",
+  "quelle": "zahn-2014-anl-beweidung-wasserbueffel",
+  "fundstelle": "Abschnitt Fauna",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-zikaden-ganzjahr-faktor",
+  "groesse": "Artenzahl Zikaden im 5. Jahr Ganzjahresweide (rund 0,5 GVE/ha) gegenüber Mähwiese",
+  "spanne": [
+   2,
+   3
+  ],
+  "einheit": "Faktor",
+  "geltung": "Deutschland",
+  "quelle": "zahn-2014-anl-beweidung-fauna",
+  "fundstelle": "Abschnitt Insekten",
+  "status": "belegt",
+  "anmerkung": "sekundär nach Nickel 2015"
+ },
+ {
+  "id": "wt-ab-ml-ausscheidung-90",
+  "groesse": "Zeit, in der rund 90 % der Avermectine/Milbemycine ausgeschieden werden",
+  "spanne": [
+   4,
+   10
+  ],
+  "einheit": "d",
+  "bezugsjahr": 2018,
+  "geltung": "EU",
+  "quelle": "roembke-2018-parasitizide-umwelt",
+  "fundstelle": "PDF-S. 2, 14–15",
+  "status": "belegt"
+ },
+ {
+  "id": "wt-ab-ml-nachweis-kot",
+  "groesse": "Nachweisbarkeit makrozyklischer Laktone im Kot (teils)",
+  "wert": 100,
+  "einheit": "d",
+  "bezugsjahr": 2018,
+  "geltung": "EU",
+  "quelle": "roembke-2018-parasitizide-umwelt",
+  "fundstelle": "PDF-S. 2, 14–15",
+  "status": "belegt",
+  "anmerkung": "teils über 100 Tage"
+ },
+ {
+  "id": "wt-ab-ml-wirkdauer-dung",
+  "groesse": "Wirkdauer von Avermectinen auf Dungkäfer und -fliegen nach der Behandlung",
+  "spanne": [
+   3,
+   56
+  ],
+  "einheit": "d",
+  "bezugsjahr": 2018,
+  "geltung": "EU",
+  "quelle": "roembke-2018-parasitizide-umwelt",
+  "fundstelle": "PDF-S. 76",
+  "status": "belegt",
+  "anmerkung": "3–7 Tage bis 8 Wochen"
+ },
+ {
+  "id": "wt-ab-strukturen-anteil",
+  "groesse": "Anteil von Strukturen (Gehölze, Altgras, Brache) an einer Weide (Richtwert)",
+  "wert": 10,
+  "einheit": "% der Fläche",
+  "geltung": "Mitteleuropa",
+  "quelle": "zahn-2014-anl-beweidung-rinder",
+  "fundstelle": "Abschnitt Fauna",
+  "status": "belegt",
+  "anmerkung": "Untergrenze; sekundär nach Luick 2002"
+ },
+ {
+  "id": "wt-ab-geilstellen-unterbeweidung",
+  "groesse": "Anteil von Geilstellen auf Pferdeweiden bei Unterbeweidung (mehr als)",
+  "wert": 50,
+  "einheit": "% der Fläche",
+  "geltung": "Mitteleuropa",
+  "quelle": "zahn-zehm-2016-anl-beweidung-pferde",
+  "fundstelle": "Abschnitt Nährstoffe",
+  "status": "belegt",
+  "anmerkung": "sekundär nach Seifert 2006"
+ },
+ {
+  "id": "wt-ab-sim-ziege-gehoelz-rate",
+  "groesse": "Simulationsansatz: Gehölzdeckung unter Ziegenweide (0,5–1 GV/ha·a, Frühjahrsbeginn)",
+  "spanne": [
+   -4.5,
+   -1.5
+  ],
+  "einheit": "Prozentpunkte/a",
+  "geltung": "Mitteleuropa, Trockenrasen",
+  "quelle": "elias-2018-ziegenbeweidung-saaletal",
+  "fundstelle": "abgeleitet aus Tab. 2 S. 220 und koehler-2020 Tab. 4 S. 207",
+  "status": "schaetzung",
+  "anmerkung": "Herbstbeweidung rund −1,5; untere Grenze bei geringer Ausgangsdeckung"
+ },
+ {
+  "id": "wt-ab-sim-pferd-gehoelz-rate",
+  "groesse": "Simulationsansatz: Gehölzdeckung unter Pferde-/Rinder-Ganzjahresweide (0,3 GV/ha)",
+  "spanne": [
+   0,
+   0.5
+  ],
+  "einheit": "Prozentpunkte/a",
+  "geltung": "Mitteleuropa, Trockenrasen",
+  "quelle": "koehler-2023-konik-ganzjahresweide-kalkrasen",
+  "fundstelle": "abgeleitet aus PDF-S. 6, 9",
+  "status": "schaetzung",
+  "anmerkung": "Halten statt Zurückdrängen"
+ }
+]
