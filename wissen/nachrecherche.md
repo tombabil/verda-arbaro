@@ -536,20 +536,20 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
   - Arbeitskreis Standortskartierung, „Forstliche Standortsaufnahme“, 6. Aufl. 2003 und 7. Aufl. 2016 (Buch)
   - die Standortserkundungsanweisung (SEA 95) selbst
 - **Wuchsleistung nach Relief für Buche, Eiche, Tanne, Kiefer und Douglasie.** Gesucht sind große Stichproben mit Hangposition und Exposition. Frei lesbar war nur die Fichte (Österreich, Bayern), Edellaubholz (Wallonien, Klassenmittel) und ein Buchen-Einzelfall (Tuttlingen). Nur als Zusammenfassung gesehen, Volltext nicht frei:
-  - Seynave u. a. 2005 (Fichte Frankreich, Wölbung und Gründigkeit)
-  - Pinto u. a. 2008 (Tanne Vogesen, Ostexposition)
-  - Bergès u. a. 2005 (Traubeneiche, topographische Lage)
-  - Diaconu u. a. 2016 (Buche Tuttlingen)
-  - Brandl u. a. 2018
+  - ~~Seynave u. a. 2005 (Fichte Frankreich, Wölbung und Gründigkeit)~~ – am Original gelesen
+  - ~~Pinto u. a. 2008 (Tanne Vogesen, Ostexposition)~~ – am Original gelesen
+  - ~~Bergès u. a. 2005 (Traubeneiche, topographische Lage)~~ – am Original gelesen
+  - ~~Diaconu u. a. 2016 (Buche Tuttlingen)~~ – am Original gelesen
+  - ~~Brandl u. a. 2018~~ – am Original gelesen
 - **Effektgrößen der Wasserhaushaltsziffer in den NW-FVA-Standort-Leistungs-Modellen.** Sie stehen in einem nicht frei veröffentlichten Anhang zu Schmidt 2020.
 - **Thüringer Eichung.** Erledigt für Geländeform, Neigung und Exposition an den BWI-Traktecken (siehe `waldbau/standort-aus-dem-relief.md`). Offen bleibt die Trennung von Relief und Boden (Gründigkeit je Ecke fehlt) und der Abgleich der Geländeansprache mit einem Lageindex aus dem Höhenmodell (Koordinaten der Ecken nicht frei).
 - **Feuchteindex auf Kalk.** Ob TWI oder SAGA-Feuchteindex auf klüftigem Muschelkalk etwas über die Wasserversorgung aussagen, ist ungeprüft. Ein Test mit dem Thüringer DGM1 (auf 5, 10 und 25 m vergröbert) gegen die Feuchtestufe der Standortskarte wäre ein erster Schritt.
-- **Frostmulden aus dem Geländemodell.** Keine Primärquelle mit Schwellen (Senkentiefe, Hangposition, Fläche) gefunden. Nicht frei zugänglich:
-  - Lundquist u. a. 2008 (Kaltluftseen)
+- **Frostmulden aus dem Geländemodell.** Eine Regel für Kaltluftseen aus Neigung, Krümmung und Höhenperzentil liegt jetzt vor (Lundquist u. a. 2008); die Übertragung auf Mittelgebirge ist ungeprüft. Nicht frei zugänglich:
+  - ~~Lundquist u. a. 2008 (Kaltluftseen)~~ – am Original gelesen
   - Böhner & Antonić 2009 (Geländeklimatologie in SAGA)
-  - Brang 1998 (Frost und Verjüngung)
+  - ~~Brang 1998 (Frost und Verjüngung)~~ – am Original gelesen (enthält keine Frostdaten; Frost bleibt offen)
 - **Verjüngung nach Exposition unter Schirm.** Mitteleuropäische Messungen von Keimung und Überleben getrennt nach Nord- und Südhang fehlen. Nicht frei zugänglich: Diaci 2014; Tuttlinger Verjüngungsarbeiten (u. a. Dittmar 2006 und andere Arbeiten zum Versuch Tuttlingen).
-- **Laubverwehung.** Keine Messungen gefunden, wie Laub von Kuppen in Mulden verlagert wird und wie das die Buchenkeimung ändert. Nicht frei zugänglich: Sayer 2006 (Übersicht Streu und Verjüngung).
+- **Laubverwehung.** Keine Messungen gefunden, wie Laub von Kuppen in Mulden verlagert wird und wie das die Buchenkeimung ändert. Sayer 2006 ist gelesen, enthält dazu aber keine Messungen.
 - **Weitere Originalarbeiten, nicht frei zugänglich.** Nur indirekt über Rückblicke oder Quelltext erschlossen:
   - Beven & Kirkby 1979
   - Böhner u. a. 2002 und Böhner & Selige 2006 (SAGA-Feuchteindex)
@@ -811,9 +811,9 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 - 109 Behauptungen aus drei Runden bleiben nicht prüfbar (Listen im Haupteintrag zum Faktencheck).
 - Noch nachzuführen: Waschbär Thüringen (Peter 2024, Volmer und Müller 2020); Mischungsbelege beim Buchdrucker; Folgebefall nach Schneebruch; Privatwaldanteil 45 % nach Bundeswaldinventur 2022 im Betriebsgrößenvergleich; Wasserstandsanstieg nach Kahlschlag im Moorwald; Kleinprivatwaldanteil im Steckbrief zur Bundeswaldinventur; Nachtjagd nach der geänderten Ausführungsverordnung; Zahl der Thüringer Rudel; drei Faustregeln im Rewilding-Eintrag der Praxisstimmen; Änderung der Pflanzgutförderung zum 1.8.2023.
 
-## Nach der Auswertung von 180 Werken der Beschaffungsliste (21.12.2026)
+## Nach der Auswertung von 199 Werken der Beschaffungsliste (21.12.2026)
 
-180 Werke der Beschaffungsliste sind am Original gelesen und eingearbeitet (173 neue Quellensteckbriefe, 212 neue Kennzahlen; zahlreiche Kennzahlen von „Schätzung“ oder Sekundärbeleg auf „belegt“ gehoben oder berichtigt). Die Themengruppe Wachstum und Standort (18 Werke) und Weber 1924 folgen gesondert. Offen geblieben oder neu entstanden:
+180 Werke der Beschaffungsliste sind am Original gelesen und eingearbeitet (173 neue Quellensteckbriefe, 212 neue Kennzahlen; zahlreiche Kennzahlen von „Schätzung“ oder Sekundärbeleg auf „belegt“ gehoben oder berichtigt). Nachgetragen sind die Themengruppe Wachstum und Standort (18 Werke, 51 Kennzahlen: Standortindex nach Relief für Fichte, Tanne und Traubeneiche, Feuchte- und Lageindizes, Kaltluftseen, Waldrandklima, Keimung nach Exposition) und Weber 1924. Offen geblieben oder neu entstanden:
 
 - **Weiter zu beschaffen (Liste):** Hoch, Schopf und Weizer 2019 (Buchdrucker); Kautz u. a. 2013 („Sonneneffekt“); Ellenberg, Zeigerwerte; Scherzinger 1996; Glutz von Blotzheim, Bände 10–14; Schall u. a. 2018, Ergänzungsmaterial mit Tab. S1; Dieler 2017; Gasc 2017; Kupferschmid 2015 und 2019; Minasny 2018; Petriţan 2007; Vera 2000; Kramer-Schadt 2020; Rosenthal 2015; Verwaltungsvorschrift Erholungswege 2012 mit Änderung 2021; Anlagen 1–3 der Thüringer Richtlinie Waldumweltmaßnahmen 2024 (Fördersätze).
 - **Sanitärhieb-Schwelle:** Die verbreitete „80-%-Schwelle“ steht nicht in der Fachveröffentlichung Stadelmann u. a. 2013; die Modellarbeiten nennen Wirkungen erst ab 80–95 % Räumung. Als Streitstand geführt; für das Ereignismodul ist eine Wirkungskurve statt einer Schwelle zu prüfen.

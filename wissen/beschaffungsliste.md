@@ -19,12 +19,12 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 296**, davon 36 mit Vorrang; 82 mit DOI, 46 mit ISBN, 65 mit freier Fassung.
+**Werke gesamt: 278**, davon 36 mit Vorrang; 64 mit DOI, 46 mit ISBN, 63 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
 | Waldbau, Dauerwald und Plenterwald | 33 | 9 |
-| Wachstum, Ertrag, Standort und Relief | 40 | 0 |
+| Wachstum, Ertrag, Standort und Relief | 22 | 0 |
 | Boden, Wasser und Kohlenstoff | 9 | 2 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 23 | 3 |
 | Wild, Jagd, Verbiss und Schäle | 47 | 8 |
@@ -36,17 +36,17 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 133 |
-| teilweise bestätigt | 105 |
+| verifiziert | 119 |
+| teilweise bestätigt | 101 |
 | unbestätigt | 58 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 57 |
+| Bezahlschranke | 43 |
 | nur gedruckt | 68 |
-| frei, von Hand abrufbar | 92 |
+| frei, von Hand abrufbar | 90 |
 | nicht veröffentlicht | 30 |
-| Zugang ungeklärt | 49 |
+| Zugang ungeklärt | 47 |
 
 | Typ | Werke |
 |---|---:|
@@ -57,7 +57,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | datensatz | 6 |
 | dissertation | 8 |
 | sonstiges | 30 |
-| zeitschriftenartikel | 116 |
+| zeitschriftenartikel | 98 |
 
 ## Legende
 
@@ -397,23 +397,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1093/jof/64.10.691.
   Anmerkung: Crossref-Titel mit Rubrik „Notes and Observations:“.
   Suche: `"Aspect Transformation in Site Productivity Research" Beers 1966` · Kennung: `beers-1966-aspect-transformation`
-- **Bergès, Laurent; Chevalier, Richard; Dumas, Yann; Franc, Alain; Gilbert, Jean-Michel (2005):** Sessile oak (Quercus petraea Liebl.) site index variations in relation to climate, topography and soil in even-aged high-forest stands in northern France. *Annals of Forest Science* 62(5): 391–402.
-  DOI [10.1051/forest:2005035](<https://doi.org/10.1051/forest:2005035>) · ISSN 1286-4560 · Fundort <https://doi.org/10.1051/forest:2005035>
-  Hindernis: Zugang ungeklärt (ältere Jahrgänge der Annals of Forest Science sind teils frei; nicht geprüft). Wofür: Wuchsleistung der Traubeneiche nach topographischer Lage.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1051/forest:2005035.
-  Suche: `"Sessile oak (Quercus petraea Liebl.) site index variations in relation to climate, topography and soil in even-aged high-forest stands in northern France" Bergès 2005` · Kennung: `berges-2005-quercus-site-index`
-- **Beven, Keith J.; Kirkby, Michael J. (1979):** A physically based, variable contributing area model of basin hydrology. *Hydrological Sciences Bulletin* 24(1): 43–69.
-  DOI [10.1080/02626667909491834](<https://doi.org/10.1080/02626667909491834>) · Fundort <https://doi.org/10.1080/02626667909491834>
-  Hindernis: Bezahlschranke (nur über Bibliothekslizenz). Wofür: Originalarbeit zum topographischen Feuchteindex (TOPMODEL).
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1080/02626667909491834.
-  Anmerkung: Titel zweisprachig (frz. Paralleltitel „Un modèle à base physique de zone d'appel variable de l'hydrologie du bassin versant“). Rückblick Beven u. a. 2021 bereits als Steckbrief beven-2021-topmodel-geschichte.
-  Suche: `"A physically based, variable contributing area model of basin hydrology" Beven 1979` · Kennung: `beven-1979-variable-contributing-area`
-- **Brang, Peter (1998):** Early seedling establishment of Picea abies in small forest gaps in the Swiss Alps. *Canadian Journal of Forest Research* 28(4): 626–639.
-  DOI [10.1139/x98-035](<https://doi.org/10.1139/x98-035>) · ISSN 0045-5067 · Fundort <https://doi.org/10.1139/x98-035>
-  Hindernis: Bezahlschranke (nur über Bibliothekslizenz). Wofür: Frost und Verjüngung in Lücken.
-  Nachweis: teilweise bestätigt – Crossref https://api.crossref.org/works/10.1139/x98-035.
-  Anmerkung: Einzige passende Brang-Arbeit von 1998 (Keimlingsetablierung in Lücken, Mikroklima); ob sie die gesuchten Frostangaben enthält, ist ungeprüft.
-  Suche: `"Early seedling establishment of Picea abies in small forest gaps in the Swiss Alps" Brang 1998` · Kennung: `brang-1998-seedling-establishment`
 - **Burse, Karl; Geiling, Siegfried; Minhardt, H.; Schramm, J. (2006):** Die forstlich-standörtlichen Verhältnisse Thüringens. Thüringer Landesanstalt für Wald, Jagd und Fischerei (TLWJF), Gotha. Provisorische Forstamtsausgabe. Gotha: Thüringer Landesanstalt für Wald, Jagd und Fischerei.
   DNB <https://d-nb.info/1194248896>
   Hindernis: nur gedruckt (Forstamtsausgabe, nicht im Handel). Wofür: Thüringer Standortsverhältnisse und natürliche Waldgesellschaften.
@@ -437,28 +420,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/s0166-2481(08)00008-1.
   Anmerkung: Kapitel 8. Herausgeber des Bandes (Hengl, Reuter) nicht in Crossref, daher nicht eingetragen.
   Suche: `"Land-Surface Parameters Specific to Topo-Climatology" Böhner Antonić 2009` · Kennung: `boehner-2009-topo-climatology`
-- **Coomes, David A.; Grubb, Peter J. (2000):** Impacts of root competition in forests and woodlands: a theoretical framework and review of experiments. *Ecological Monographs* 70(2): 171–207.
-  DOI [10.1890/0012-9615(2000)070\[0171:IORCIF\]2.0.CO;2](<https://doi.org/10.1890/0012-9615(2000)070[0171:IORCIF]2.0.CO;2>) · ISSN 0012-9615
-  Hindernis: Bezahlschranke. Wofür: Übersicht der Wurzelkappungsversuche: unter welchen Licht- und Standortbedingungen die Wurzelkonkurrenz des Altbestands Überleben und Wachstum der Verjüngung begrenzt; Grundlage, um Wurzelkonkurrenz im Modell vom Licht zu trennen.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1890/0012-9615(2000)070%5B0171:IORCIF%5D2.0.CO;2.
-  Anmerkung: Nur sekundär zitiert in Petriţan et al. 2011 und Ammer et al. 2008.
-  Suche: `"Impacts of root competition in forests and woodlands" Coomes Grubb 2000` · Kennung: `coomes-grubb-2000-wurzelkonkurrenz`
-- **De Reu, Jeroen; Bourgeois, Jean; Bats, Machteld; Zwertvaegher, Ann; Gelorini, Vanessa; De Smedt, Philippe; Chu, Wei; Antrop, Marc; De Maeyer, Philippe; Finke, Peter; Van Meirvenne, Marc; Verniers, Jacques; Crombé, Philippe (2013):** Application of the topographic position index to heterogeneous landscapes. *Geomorphology* 186: 39–49.
-  DOI [10.1016/j.geomorph.2012.12.015](<https://doi.org/10.1016/j.geomorph.2012.12.015>) · Fundort <https://doi.org/10.1016/j.geomorph.2012.12.015>
-  Hindernis: Bezahlschranke (nur über Bibliothekslizenz). Wofür: topographischer Lageindex (TPI) aus dem Geländemodell.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.geomorph.2012.12.015.
-  Suche: `"Application of the topographic position index to heterogeneous landscapes" De Reu 2013` · Kennung: `dereu-2013-topographic-position-index`
 - **Diaci, Jurij (2014):** Verjüngung nach Exposition unter Schirm (Arbeitstitel).
   Hindernis: Zugang ungeklärt. Wofür: Keimung und Überleben der Verjüngung nach Nord- und Südhang unter Schirm.
   Nachweis: unbestätigt.
   Anmerkung: Crossref-Suche (Diaci 2014 regeneration gap north south / aspect shelterwood) ohne passenden Treffer 2014; nahe Kandidaten: Bílek, …, Diaci u. a. 2013, Dendrobiology 71: 59–71 (doi 10.12657/denbio.071.006); Diaci, Rozman, Rozman 2020, Forest Ecology and Management 455: 117688.
   Suche: `Diaci 2014 regeneration aspect north south slope shelterwood beech` · Kennung: `diaci-2014-verjuengung-exposition`
-- **Diaconu, Daniela; Stangler, Dominik Florian; Kahle, Hans-Peter; Spiecker, Heinrich (2016):** Vessel plasticity of European beech in response to thinning and aspect. *Tree Physiology* 36(10): 1260–1271.
-  DOI [10.1093/treephys/tpw053](<https://doi.org/10.1093/treephys/tpw053>) · ISSN 0829-318X · Fundort <https://doi.org/10.1093/treephys/tpw053>
-  Hindernis: Bezahlschranke (nur über Bibliothekslizenz). Wofür: Buche nach Exposition im Versuch Tuttlingen.
-  Nachweis: teilweise bestätigt – Crossref https://api.crossref.org/works/10.1093/treephys/tpw053.
-  Anmerkung: Einzige Diaconu-Arbeit von 2016 zu Exposition bei Buche (Tuttlingen-Versuch). Verwandt und ebenfalls passend: Diaconu, Kahle, Spiecker 2017, „Thinning increases drought tolerance of European beech: a case study on two forested slopes on opposite sides of a valley“, European Journal of Forest Research 136(2): 319–328, doi 10.1007/s10342-017-1033-8.
-  Suche: `"Vessel plasticity of European beech in response to thinning and aspect" Diaconu 2016` · Kennung: `diaconu-2016-vessel-plasticity-beech`
 - **Dieler, Jochen; Uhl, Enno; Biber, Peter; Müller, Jörg; Rötzer, Thomas; Pretzsch, Hans (2017):** Effect of forest stand management on species composition, structural diversity, and productivity in the temperate zone of Europe. *European Journal of Forest Research* 136(4): 739–766.
   DOI [10.1007/s10342-017-1056-1](<https://doi.org/10.1007/s10342-017-1056-1>) · ISSN 1612-4669 · Fundort <https://doi.org/10.1007/s10342-017-1056-1>
   Hindernis: Bezahlschranke (Springer, kostenpflichtig; freie Fassung bei mediaTUM vermutet, nicht bestätigt). Wofür: Produktivität und Struktur bewirtschafteter gegenüber unbewirtschafteten Beständen.
@@ -470,11 +436,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Crossref-Suche (Dittmar 2006 Fagus sylvatica; beech regeneration Tuttlingen) ohne passenden Treffer. Autor und Jahr unsicher.
   Suche: `Dittmar 2006 Buche Verjüngung Tuttlingen Exposition` · Kennung: `dittmar-2006-tuttlingen-verjuengung`
-- **Eiserhardt, Wolf L.; Borchsenius, Finn; Plum, Christoffer M.; Ordonez, Alejandro; Svenning, Jens-Christian (2015):** Climate-driven extinctions shape the phylogenetic structure of temperate tree floras. *Ecology Letters* 18(3): 263–272.
-  DOI [10.1111/ele.12409](<https://doi.org/10.1111/ele.12409>) · ISSN 1461-023X · Fundort <https://doi.org/10.1111/ele.12409>
-  Hindernis: Bezahlschranke (Wiley; Europe PMC ohne Volltext; nur Abstract über Crossref gelesen). Wofür: Regionale Baumgattungs- und Artenzahlen der gemäßigten Floren (Europa, Ost-Nordamerika, Ostasien) und Ausmaß des selektiven Aussterbens.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/ele.12409.
-  Suche: `"Climate-driven extinctions shape the phylogenetic structure of temperate tree floras"` · Kennung: `eiserhardt-2015-aussterben-phylogenie-baumfloren`
 - **Frischbier, Nico; Profft, Ingolf; Arenhövel, Wolfgang (2010):** Baumartenwahl in Thüringen im Klimawandel. *Forst und Holz* 65(2): 28–35.
   Hindernis: Bezahlschranke (Fachzeitschrift, nur Print bzw. Verlagsarchiv). Wofür: Methodik der Thüringer Baumartenempfehlungen.
   Nachweis: teilweise bestätigt – Literaturverzeichnis von Baumbach u. a. 2024, Waldökologie, Landschaftsforschung und Naturschutz 22: 5–24 (zitiert Frischbier et al. 2010, Forst und Holz 65(2)).
@@ -491,16 +452,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Leseprobe beim AFSV https://www.afsv.de/images/download/literatur/Leseprobe%20Mitteilungen%20VFS%20Heft%2043.pdf; Verweis in Landbauforschung Sonderheft 359 https://www.thuenen.de/media/publikationen/landbauforschung-sonderhefte/lbf_sh359.pdf.
   Anmerkung: Nicht im DNB-Katalog über Titelsuche gefunden; Umfang 324 S. nach Sekundärangabe. Digitale Neubearbeitung Stand 2011 (Gauer & Kroiher 2012, Landbauforschung Sonderheft 359) ist frei und bereits als Steckbrief gauer-kroiher-2012-wuchsgebiete vorhanden, ersetzt aber nicht den Textband 2005.
   Suche: `"Waldökologische Naturräume Deutschlands" Gauer Aldinger 2005 "Mitteilungen des Vereins für Forstliche Standortskunde" 43` · Kennung: `gauer-2005-waldoekologische-naturraeume`
-- **Guisan, Antoine; Weiss, Stuart B.; Weiss, Andrew D. (1999):** GLM versus CCA spatial modeling of plant species distribution. *Plant Ecology* 143(1): 107–122.
-  DOI [10.1023/a:1009841519580](<https://doi.org/10.1023/a:1009841519580>) · Fundort <https://doi.org/10.1023/a:1009841519580>
-  Hindernis: Bezahlschranke (nur über Bibliothekslizenz). Wofür: Expositions- und Lageindizes (u. a. Northness/Eastness) in Verbreitungsmodellen.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1023/a:1009841519580.
-  Suche: `"GLM versus CCA spatial modeling of plant species distribution" Guisan 1999` · Kennung: `guisan-1999-glm-cca`
-- **Kopecký, Martin; Čížková, Štěpánka (2010):** Using topographic wetness index in vegetation ecology: does the algorithm matter? *Applied Vegetation Science* 13(4): 450–459.
-  DOI [10.1111/j.1654-109x.2010.01083.x](<https://doi.org/10.1111/j.1654-109x.2010.01083.x>) · Fundort <https://doi.org/10.1111/j.1654-109x.2010.01083.x>
-  Hindernis: Bezahlschranke (nur über Bibliothekslizenz). Wofür: Wahl des TWI-Algorithmus für vegetationsökologische Anwendungen.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1654-109x.2010.01083.x.
-  Suche: `"Using topographic wetness index in vegetation ecology: does the algorithm matter?" Kopecký 2010` · Kennung: `kopecky-2010-twi-vegetation`
 - **Kopecký, Martin; Macek, Martin; Wild, Jan (2021):** Topographic Wetness Index calculation guidelines based on measured soil moisture and plant species composition. *Science of The Total Environment* 757: 143785.
   DOI [10.1016/j.scitotenv.2020.143785](<https://doi.org/10.1016/j.scitotenv.2020.143785>) · Fundort <https://doi.org/10.1016/j.scitotenv.2020.143785>
   Hindernis: Bezahlschranke (nur über Bibliothekslizenz). Wofür: TWI-Algorithmen in Wäldern, geprüft an gemessener Bodenfeuchte.
@@ -518,30 +469,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Zitat in LWF-Veröffentlichungen, z. B. https://lfl.bayern.de/mam/cms04/boden-klima/dateien/a69_klimah__llen.pdf (Fundstelle laut Websuche: AFZ/Der Wald 62, 23/2007, S. 1242–1245).
   Anmerkung: Nicht in Crossref. Die LfL-Datei a69_klimahüllen.pdf könnte ein LWF-aktuell-Beitrag oder Nachdruck sein; nicht geöffnet.
   Suche: `"Klimahüllen für 27 Waldbaumarten" Kölling AFZ-DerWald 2007` · Kennung: `koelling-2007-klimahuellen`
-- **Latham, Roger Earl; Ricklefs, Robert E. (1993):** Global Patterns of Tree Species Richness in Moist Forests: Energy-Diversity Theory Does Not Account for Variation in Species Richness. *Oikos* 67(2): 325–333.
-  DOI [10.2307/3545479](<https://doi.org/10.2307/3545479>) · ISSN 0030-1299 · Fundort <https://doi.org/10.2307/3545479>
-  Hindernis: Bezahlschranke (JSTOR). Wofür: Klassische Vergleichszahlen der Baumartenzahlen gemäßigter Feuchtwälder Europas, Nordamerikas und Ostasiens (Beleg Behauptung JB-8).
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2307/3545479.
-  Anmerkung: Crossref nennt nur die Anfangsseite 325; Endseite 333 nach üblicher Zitierweise, nicht geprüft.
-  Suche: `Latham Ricklefs 1993 Oikos 67 Global patterns of tree species richness in moist forests` · Kennung: `latham-ricklefs-1993-baumartenreichtum`
-- **Lundquist, Jessica D.; Pepin, Nicholas; Rochford, Caitlin (2008):** Automated algorithm for mapping regions of cold-air pooling in complex terrain. *Journal of Geophysical Research: Atmospheres* 113(D22).
-  DOI [10.1029/2008jd009879](<https://doi.org/10.1029/2008jd009879>) · Fundort <https://doi.org/10.1029/2008jd009879>
-  Hindernis: Zugang ungeklärt (AGU-Archiv; ältere Artikel teils frei, nicht geprüft). Wofür: Kaltluftseen und Frostmulden aus dem Geländemodell.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1029/2008jd009879.
-  Anmerkung: Crossref nennt als Artikelnummer 2008JD009879; Zählung D22107 nicht bestätigt.
-  Suche: `"Automated algorithm for mapping regions of cold-air pooling in complex terrain" Lundquist 2008` · Kennung: `lundquist-2008-cold-air-pooling`
-- **Pinto, Paulina E.; Gégout, Jean-Claude; Hervé, Jean-Christophe; Dhôte, Jean-François (2008):** Respective importance of ecological conditions and stand composition on Abies alba Mill. dominant height growth. *Forest Ecology and Management* 255(3-4): 619–629.
-  DOI [10.1016/j.foreco.2007.09.031](<https://doi.org/10.1016/j.foreco.2007.09.031>) · ISSN 0378-1127 · Fundort <https://doi.org/10.1016/j.foreco.2007.09.031>
-  Hindernis: Bezahlschranke (nur über Bibliothekslizenz). Wofür: Wuchsleistung der Tanne nach Exposition in den Vogesen.
-  Nachweis: teilweise bestätigt – Crossref https://api.crossref.org/works/10.1016/j.foreco.2007.09.031.
-  Anmerkung: Passendster Kandidat (Tanne, Vogesen, Standortsfaktoren, 2008). Verwandt: Pinto u. a. 2007, Global Ecology and Biogeography 16: 472–484, doi 10.1111/j.1466-8238.2007.00310.x.
-  Suche: `"Respective importance of ecological conditions and stand composition on Abies alba Mill. dominant height growth" Pinto 2008` · Kennung: `pinto-2008-abies-dominant-height`
-- **Sayer, Emma J. (2006):** Using experimental manipulation to assess the roles of leaf litter in the functioning of forest ecosystems. *Biological Reviews* 81(1).
-  DOI [10.1017/s1464793105006846](<https://doi.org/10.1017/s1464793105006846>) · ISSN 1464-7931 · Fundort <https://doi.org/10.1017/s1464793105006846>
-  Hindernis: Bezahlschranke (nur über Bibliothekslizenz). Wofür: Übersicht zu Streu und Verjüngung (Laubverwehung).
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1017/s1464793105006846.
-  Anmerkung: Crossref: online 2005, Heft 81(1) 2006, Startseite 1; Endseite nicht bestätigt.
-  Suche: `"Using experimental manipulation to assess the roles of leaf litter in the functioning of forest ecosystems" Sayer 2006` · Kennung: `sayer-2006-leaf-litter`
 - **Schmidt, Matthias (2020):** Anhang zu: Standortsensitive und kalibrierbare Bonitätsfächer: Wachstumspotenziale wichtiger Baumarten unter Klimawandel (Effektgrößen der Wasserhaushaltsziffer). Nordwestdeutsche Forstliche Versuchsanstalt (NW-FVA). Allgemeine Forst- und Jagdzeitung 190(5/6). S. 136–160.
   DOI [10.23765/afjz0002043](<https://doi.org/10.23765/afjz0002043>)
   Hindernis: nicht veröffentlicht (Anhang nicht im frei bereitgestellten PDF; ggf. beim Verlag oder Autor erfragen). Wofür: Wirkung der Wasserhaushaltsziffer in den Standort-Leistungs-Modellen der NW-FVA.
@@ -554,24 +481,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/942983769.
   Anmerkung: 4. Auflage 1995 gewählt (DNB: 166 S.); Erstausgabe 1975 (DNB https://d-nb.info/760045534), 3. Auflage 1987 (https://d-nb.info/880526238).
   Suche: `"Ertragstafeln wichtiger Baumarten bei verschiedener Durchforstung" Schober 1995` · Kennung: `schober-1995-ertragstafeln`
-- **Seynave, Ingrid; Gégout, Jean-Claude; Hervé, Jean-Christophe; Dhôte, Jean-François; Drapier, Jacques; Bruno, Éric; Dumé, Gérard (2005):** Picea abies site index prediction by environmental factors and understorey vegetation: a two-scale approach based on survey databases. *Canadian Journal of Forest Research* 35(7): 1669–1678.
-  DOI [10.1139/x05-088](<https://doi.org/10.1139/x05-088>) · ISSN 0045-5067 · Fundort <https://doi.org/10.1139/x05-088>
-  Hindernis: Bezahlschranke (nur über Bibliothekslizenz). Wofür: Wuchsleistung der Fichte nach Relief (Wölbung) und Gründigkeit in Frankreich.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1139/x05-088.
-  Anmerkung: Bisher nur Zusammenfassung gesehen; Zuordnung zum Inhalt (Wölbung, Gründigkeit) aus der bisherigen Notiz.
-  Suche: `"Picea abies site index prediction by environmental factors and understorey vegetation: a two-scale approach based on survey databases" Seynave 2005` · Kennung: `seynave-2005-picea-site-index`
-- **Svenning, Jens-Christian (2003):** Deterministic Plio-Pleistocene extinctions in the European cool-temperate tree flora. *Ecology Letters* 6(7): 646–653.
-  DOI [10.1046/j.1461-0248.2003.00477.x](<https://doi.org/10.1046/j.1461-0248.2003.00477.x>) · ISSN 1461-023X · Fundort <https://doi.org/10.1046/j.1461-0248.2003.00477.x>
-  Hindernis: Bezahlschranke (Wiley Online Library; keine freie Fassung gefunden (nur Abstract über Crossref gelesen)). Wofür: Gattungslisten und -zahlen der im Pliozän in Europa vorhandenen, heute ausgestorbenen, reliktischen und verbreiteten Baumgattungen; Beleg für die Aussage, Europa habe in vergleichbarem Klima nur einen Bruchteil der Baumarten Nordamerikas und Ostasiens.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1046/j.1461-0248.2003.00477.x.
-  Anmerkung: Abstract nennt die europäische gemäßigte Baumflora im Vergleich zu Ost-Nordamerika und Ostasien verarmt; Zahlen nur im Volltext.
-  Suche: `"Deterministic Plio-Pleistocene extinctions in the European cool-temperate tree flora" Svenning 2003` · Kennung: `svenning-2003-plio-pleistozaene-aussterben`
-- **Sørensen, Rasmus; Seibert, Jan (2007):** Effects of DEM resolution on the calculation of topographical indices: TWI and its components. *Journal of Hydrology* 347(1-2): 79–89.
-  DOI [10.1016/j.jhydrol.2007.09.001](<https://doi.org/10.1016/j.jhydrol.2007.09.001>) · ISSN 0022-1694 · Fundort <https://doi.org/10.1016/j.jhydrol.2007.09.001>
-  Hindernis: Bezahlschranke (nur über Bibliothekslizenz). Wofür: Einfluss der Rasterauflösung auf den topographischen Feuchteindex.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.jhydrol.2007.09.001.
-  Anmerkung: Nicht zu verwechseln mit Sørensen, Zinko, Seibert 2006 (HESS, frei; Steckbrief soerensen-2006-twi-berechnung).
-  Suche: `"Effects of DEM resolution on the calculation of topographical indices: TWI and its components" Sørensen 2007` · Kennung: `soerensen-2007-dem-resolution-twi`
 - **Thüringer Landesanstalt für Wald, Jagd und Fischerei (TLWJF), Gotha (o. J.):** Die Waldgesellschaften Thüringens.
   Hindernis: Zugang ungeklärt. Wofür: natürliche Waldgesellschaften Thüringens.
   Nachweis: unbestätigt.
@@ -1349,12 +1258,6 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
 
 ### Wachstum, Ertrag, Standort und Relief
 
-- **Brandl, Susanne; Mette, Tobias; Falk, Wolfgang; Vallet, Patrick; Rötzer, Thomas; Pretzsch, Hans (2018):** Static site indices from different national forest inventories: harmonization and prediction from site conditions. *Annals of Forest Science* 75(2): 56.
-  DOI [10.1007/s13595-018-0737-3](<https://doi.org/10.1007/s13595-018-0737-3>) · ISSN 1286-4560 · Fundort <https://doi.org/10.1007/s13595-018-0737-3> · freie Fassung <https://link.springer.com/article/10.1007/s13595-018-0737-3>
-  Hindernis: frei, von Hand abrufbar (laut Verlagsseite frei zugänglich). Wofür: Wuchsleistung und Standort aus Inventurdaten.
-  Nachweis: teilweise bestätigt – Crossref https://api.crossref.org/works/10.1007/s13595-018-0737-3.
-  Anmerkung: Seitenangabe ist Artikelnummer 56. Passendster Kandidat für „Brandl u. a. 2018“; verwandt: Brandl u. a. 2019, Forest Systems 28(2): e007, doi 10.5424/fs/2019282-14423.
-  Suche: `"Static site indices from different national forest inventories: harmonization and prediction from site conditions" Brandl 2018` · Kennung: `brandl-2018-static-site-indices`
 - **Etzold, Sophia; Sterck, Frank; Bose, Arun K.; Braun, Sabine; Buchmann, Nina; Eugster, Werner; Gessler, Arthur; Kahmen, Ansgar; Peters, Richard L.; Vitasse, Yann; Walthert, Lorenz; Ziemińska, Kasia; Zweifel, Roman (2022):** Number of growth days and not length of the growth period determines radial stem growth of temperate trees. *Ecology Letters* 25(2): 427-439.
   DOI [10.1111/ele.13933](<https://doi.org/10.1111/ele.13933>) · ISSN 1461-023X · Fundort <https://doi.org/10.1111/ele.13933>
   Hindernis: frei, von Hand abrufbar (Freie Fassung bei PMC hinter Zugangsprüfung (Captcha), nicht umgangen). Wofür: Wachstumstage je Baumart (Fichte gegen Ahorn, Buche) unter Trockenheit für das Zuwachsmodell (Faktencheck FC-I11).
@@ -1367,11 +1270,6 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – Thünen-Institut https://bwi.info/Download/de/.
   Anmerkung: Laufender Datenbestand (Lizenz CC BY 4.0). Steckbrief thuenen-2026-bwi-ergebnisdatenbank belegt nur die Downloadseite, nicht die gesuchten Tabellen. Die BWI-Broschüre 2024 ist bereits ausgewertet (siehe Bericht). Gemeint sind die Ergebnistabellen der Datenbank selbst, nicht die Kurzanleitung zum Ergebnisportal.
   Suche: `bwi.info Ergebnisdatenbank BWI 2022 Totholz Zersetzungsgrad Niederwald Mittelwald` · Kennung: `thuenen-laufend-bwi-ergebnisdatenbank`
-- **Schmidt, Martin; Lischeid, Gunnar; Nendel, Claas (2019):** Microclimate and matter dynamics in transition zones of forest to arable land. *Agricultural and Forest Meteorology* 268: 1–10.
-  DOI [10.1016/j.agrformet.2019.01.001](<https://doi.org/10.1016/j.agrformet.2019.01.001>) · ISSN 0168-1923 · freie Fassung <https://www.sciencedirect.com/science/article/pii/S0168192319300012>
-  Hindernis: frei, von Hand abrufbar (Laut OpenAlex frei (hybrid) bei ScienceDirect, der automatische Abruf wird aber vom Bot-Schutz des Verlags abgewiesen). Wofür: Gemessene Reichweite von Luftfeuchte- und Temperaturgradienten an Waldrändern in Brandenburg; Randeffekt um Windenergierodungen und Wege (FC-W07).
-  Nachweis: verifiziert – Crossref-Suche https://api.crossref.org/works/10.1016/j.agrformet.2019.01.001; OpenAlex W2910217579.
-  Suche: `"Microclimate and matter dynamics in transition zones of forest to arable land" Schmidt Lischeid Nendel 2019` · Kennung: `schmidt-2019-randklima-wald-acker`
 - **Thüringer Landesamt für Bodenmanagement und Geoinformation (TLBG) (o. J.):** Digitales Geländemodell 1 m (DGM1) – Produktbeschreibung im Geoportal Thüringen (Kachelgröße, Genauigkeit, Befliegungsjahre).
   freie Fassung <https://www.geoportal-th.de>
   Hindernis: frei, von Hand abrufbar (Geoportal und TLBG-Seiten mit Captcha). Wofür: Technische Kenndaten des Thüringer Höhenmodells.
