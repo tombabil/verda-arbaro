@@ -9,7 +9,7 @@ quellen: [cc-2013-by-4-0-legalcode, cc-2013-by-sa-4-0-legalcode, cc-2009-cc0-1-0
 
 # Tonquellen und Lizenzen
 
-Keine Rechtsberatung. Die rechtlichen Abschnitte sind eine Vorprüfung für eine spätere anwaltliche Prüfung.
+Keine Rechtsberatung. Die rechtlichen Abschnitte geben den selbst gelesenen Stand von Gesetz und Rechtsprechung wieder.
 
 ## Kurzfassung
 
@@ -170,7 +170,7 @@ Zusammenfassung der Stichproben:
 - **Spiel als „Synchronisierung mit Bewegtbild“:** Wenn Tonaufnahmen zu animierten Szenen abgespielt werden, könnte nach CC-Definition stets eine Bearbeitung vorliegen [cc-2013-by-sa-4-0-legalcode, Abschnitt 1]. Für BY-SA-Material folgt daraus allenfalls, dass die betreffende Tondatei oder Szene unter BY-SA steht; ob sich das auf das gesamte Spiel erstreckt, ist ungeklärt (anwaltlich zu prüfen).
 - **Schutzfähigkeit von Naturaufnahmen:** Dass das Tonträgerherstellerrecht unabhängig vom Inhalt jede erste Festlegung von Tönen erfasst, entspricht dem Wortlaut von § 85 Abs. 1 UrhG [urhg-2026, § 85]; einschlägige Rechtsprechung zu Tierstimmen wurde nicht gefunden (Suche in nu:legal am 20.12.2026 ohne Treffer). Die Sampling-Urteile betreffen Musik [bgh-2020-i-zr-115-16-metall-auf-metall-iv, Leitsatz 1; eugh-2019-c-476-17-pelham, Tenor Nr. 1].
 
-## Rechtliches am Rand (Hinweise für die anwaltliche Prüfung)
+## Rechtliches am Rand
 
 - Tierlaute sind keine persönlichen geistigen Schöpfungen und damit kein Werk [urhg-2026, § 2 Abs. 2]. Geschützt ist aber die Aufnahme als Tonträger (§ 85). Der Lichtbildschutz (§ 72 UrhG, hier nicht gelesen) betrifft Fotos und taugt nur als Vergleich.
 - Der Hersteller eines Tonträgers hat das ausschließliche Recht, ihn zu vervielfältigen, zu verbreiten und öffentlich zugänglich zu machen; das Recht ist übertragbar und lizenzierbar [urhg-2026, § 85 Abs. 1 und 2].

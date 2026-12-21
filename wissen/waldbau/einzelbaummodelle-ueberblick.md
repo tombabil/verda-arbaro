@@ -62,7 +62,7 @@ WEHAM (Thünen-Institut), BWINPro-S (Sachsen), das Modell „W+“ der FVA Baden
 
 ### Rechtslage (Hinweis, keine Rechtsberatung)
 
-Zusammenfassung von Gesetz und Rechtsprechung, soweit selbst gelesen; ersetzt keine anwaltliche Prüfung.
+Zusammenfassung von Gesetz und Rechtsprechung, soweit selbst gelesen; keine Rechtsberatung.
 
 - Geschützt sind persönliche geistige Schöpfungen, darunter Sprachwerke und Darstellungen wissenschaftlicher oder technischer Art wie Tabellen [urhg-2026, § 2 Abs. 1 Nr. 1 und 7, Abs. 2].
 - Wissenschaftliche Lehren und Ergebnisse sind nach ständiger BGH-Rechtsprechung frei; schutzfähig ist nur die konkrete Form der Darstellung, Sammlung und Anordnung [bgh-1990-i-zr-16-89, Abs. 24; bgh-1980-i-zr-106-78, Abs. 13–14]. Bei wissenschaftlichen Werken muss die Schöpfung in der Form liegen [bgh-1984-i-zr-32-82, Abs. 23]; eine Tabelle ist nur geschützt, wenn ihre Gestaltung sich vom Alltäglichen abhebt [bgh-2011-i-zr-140-09, Rn. 38–39].
@@ -72,7 +72,7 @@ Zusammenfassung von Gesetz und Rechtsprechung, soweit selbst gelesen; ersetzt ke
 - Datenbankherstellerrecht: Es schützt bei wesentlicher Investition in Beschaffung, Überprüfung oder Darstellung gegen die Übernahme wesentlicher Teile [urhg-2026, §§ 87a, 87b]; Investitionen in die Erzeugung der Daten zählen nicht [eugh-2004-c-203-02-british-horseracing, Tenor Nr. 1]. Ob geschätzte Koeffizienten „erzeugt“ oder „beschafft“ sind, ist nicht entschieden. Die Übernahme ganzer Koeffizientenanhänge ist deshalb das größere Risiko als einzelne Werte.
 - CC-Lizenzen gelten nur für tatsächlich bestehende Rechte einschließlich Datenbankrechten [cc-2013-by-nd-4-0-legalcode, Abschn. 1, 2(a)(2), 8(a); cc-2026-faq]. Unter CC BY-ND gilt eine eigene Datenbank, die solche Inhalte aufnimmt, als Bearbeitung [cc-2013-by-nd-4-0-legalcode, Abschn. 4].
 
-Einordnungsregel: **frei übernehmbar**, wenn Gleichungen und Koeffizienten in einer Quelle unter CC BY, CC BY-SA, CC0, dl-de oder einer freizügigen Programmlizenz (BSD, MIT) stehen; **nur Inhalt nachbaubar, anwaltlich zu prüfen** bei Verlagsrecht, ND, NC oder fehlender Lizenz und bei GPL-Code (Struktur, Variablen und Größenordnungen in eigenen Worten; ganze Koeffiziententabellen erst nach Prüfung; besser eigene Neuschätzung); **nicht verwendbar**, wenn der Inhalt nur über geschützten Code oder unter Bedingungen zugänglich ist, die Nachbau oder Weitergabe ausschließen.
+Einordnungsregel: **frei übernehmbar**, wenn Gleichungen und Koeffizienten in einer Quelle unter CC BY, CC BY-SA, CC0, dl-de oder einer freizügigen Programmlizenz (BSD, MIT) stehen; **nur Inhalt nachbaubar, rechtlich ungeklärt** bei Verlagsrecht, ND, NC oder fehlender Lizenz und bei GPL-Code (Struktur, Variablen und Größenordnungen in eigenen Worten; ganze Koeffiziententabellen erst nach Prüfung; besser eigene Neuschätzung); **nicht verwendbar**, wenn der Inhalt nur über geschützten Code oder unter Bedingungen zugänglich ist, die Nachbau oder Weitergabe ausschließen.
 
 ### Lizenztabelle
 
