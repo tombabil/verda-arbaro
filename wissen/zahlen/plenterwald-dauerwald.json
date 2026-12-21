@@ -1415,5 +1415,124 @@
     "fundstelle": "Kap. 4, S. 86",
     "status": "schaetzung",
     "anmerkung": "„ein Drittel weniger“ nach Drössler u. a. 2014 (sekundär)."
+  },
+  {
+    "id": "erntekosten-dauerwald-eingriff-boreal",
+    "groesse": "Mehrkosten der Holzernte je Eingriff im Dauerwald gegenüber Altersklassenwald",
+    "wert": 10,
+    "einheit": "%",
+    "geltung": "Nordeuropa, Fichte/Kiefer, vollmechanisierte Ernte",
+    "quelle": "rautio-2025-continuous-cover-boreal",
+    "fundstelle": "Kap. 6, S. 115",
+    "status": "schaetzung",
+    "anmerkung": "Übersichtswert des Kapitels (sekundär). Über einen ganzen Zyklus siehe erntekosten-dauerwald-zyklus-boreal."
+  },
+  {
+    "id": "erntekosten-dauerwald-zyklus-boreal",
+    "groesse": "Mehrkosten der Holzernte über einen Bewirtschaftungszyklus im Dauerwald gegenüber Altersklassenwald",
+    "wert": 28,
+    "einheit": "%",
+    "geltung": "Schweden, Simulationsstudie",
+    "quelle": "rautio-2025-continuous-cover-boreal",
+    "fundstelle": "Kap. 6, S. 115",
+    "status": "schaetzung",
+    "anmerkung": "Nach Jonsson 2015 (sekundär, Primärstudie nicht geprüft). Dazu 21 % mehr Treibstoff. Schonendes Arbeiten über Fichtenunterwuchs kostet 11–17 % Leistung (S. 118)."
+  },
+  {
+    "id": "faellschaeden-erster-plenterhieb-boreal",
+    "groesse": "Anteil beschädigter Bäume von 5–15 m Höhe beim ersten Plenterhieb",
+    "spanne": [
+      10,
+      20
+    ],
+    "einheit": "%",
+    "geltung": "Nordeuropa, Fichtenbestände",
+    "quelle": "rautio-2025-continuous-cover-boreal",
+    "fundstelle": "Kap. 6, S. 116",
+    "status": "belegt",
+    "anmerkung": "Bei Jungwuchs von 0,5–3 m schwanken die Schadanteile zwischen 2 und 61 %. Beim Räumen eines Schirms wurde etwa ein Fünftel der Verjüngung beschädigt, davon 60 % beim Rücken."
+  },
+  {
+    "id": "einwuchs-fichte-plenter-boreal",
+    "groesse": "Jährlicher Einwuchs von Fichten im Plenterbestand",
+    "spanne": [
+      10,
+      70
+    ],
+    "einheit": "Stämme/ha·a",
+    "geltung": "Nordeuropa, Fichten-Plenterwald",
+    "quelle": "rautio-2025-continuous-cover-boreal",
+    "fundstelle": "Kap. 3, S. 50–52",
+    "status": "belegt",
+    "anmerkung": "Vereinzelt bis 170; Birke etwa 3, Kiefer etwa 0,1. Kein klarer Dichteeffekt unter rund 300 m³/ha. Kap. 4 nennt mit anderer Kluppschwelle etwa 10 (vorrat-zuwachsoptimum-plenter-boreal). Kiefernplenterung bricht über 12–13 m²/ha Grundfläche ab (S. 52)."
+  },
+  {
+    "id": "hoehenzuwachs-fichtenverjuengung-schirm-boreal",
+    "groesse": "Höhenzuwachs etablierter Fichtenverjüngung unter Schirm",
+    "spanne": [
+      2,
+      4
+    ],
+    "einheit": "cm/a",
+    "geltung": "Nordeuropa, Plenter- und Schirmbestände",
+    "quelle": "rautio-2025-continuous-cover-boreal",
+    "fundstelle": "Kap. 3, S. 49",
+    "status": "belegt",
+    "anmerkung": "Bis 1,3 m Höhe vergehen 40–60 Jahre. Freistellung erst ab etwa 50 cm Pflanzenhöhe empfohlen, weil kleinere Pflanzen nach starker Auflichtung häufiger sterben: 24 % bei Schirm unter 7 m²/ha gegenüber 1 % bei mindestens 12 m²/ha (S. 61)."
+  },
+  {
+    "id": "keimlingsmortalitaet-erstes-jahr-boreal",
+    "groesse": "Sterblichkeit von Nadelbaumkeimlingen im ersten Jahr",
+    "spanne": [
+      80,
+      86
+    ],
+    "einheit": "%",
+    "geltung": "Nordeuropa, Fichte und Kiefer",
+    "quelle": "rautio-2025-continuous-cover-boreal",
+    "fundstelle": "Kap. 3, S. 49",
+    "status": "belegt",
+    "anmerkung": "Auf ungünstigen Flächen bis über 90 %. In den Folgejahren sterben noch 2–8 % jährlich."
+  },
+  {
+    "id": "co2-verlust-kahlschlag-mineralboden-boreal",
+    "groesse": "CO₂-Freisetzung einer Kahlschlagfläche auf Mineralboden im ersten Jahr",
+    "spanne": [
+      16,
+      20
+    ],
+    "einheit": "t CO₂/ha·a",
+    "geltung": "Nordeuropa, Nadelwald",
+    "quelle": "rautio-2025-continuous-cover-boreal",
+    "fundstelle": "Kap. 13, S. 248",
+    "status": "belegt",
+    "anmerkung": "Auf entwässertem Moor 48 t im ersten und 26 t im zweiten Jahr. Nach rund zehn Jahren wird die Fläche wieder zur Senke. Dauerwald auf Moor bleibt Senke, solange etwa 6 m²/ha Grundfläche stehen (S. 252–254)."
+  },
+  {
+    "id": "baerenthoren-bonitaetsgewinn-moeller",
+    "groesse": "Verbesserung der mittleren Ertragsklasse in Bärenthoren 1884–1913 (von 4,1 auf 2,77)",
+    "wert": 1.24,
+    "einheit": "Ertragsklassen",
+    "bezugsjahr": 1913,
+    "geltung": "Bärenthoren (Anhalt), Kiefer auf armem Sand, 666,9 ha",
+    "quelle": "moeller-1921-dauerwaldwirtschaft",
+    "fundstelle": "S. 15–17",
+    "status": "umstritten",
+    "anmerkung": "Möllers Vergleich zweier Aufnahmen; 1913 wurden nur 380 ha gekluppt. Kahlschlag senke den Standort dagegen um eine halbe Ertragsklasse (S. 19). Trebeljahr führte den Erfolg auf Streuverbot, Reisigdüngung und Buchenunterbau zurück (S. 40–42)."
+  },
+  {
+    "id": "baerenthoren-einheitswert-moeller",
+    "groesse": "Mittlerer Holzwert je Festmeter stehenden Vorrats, Bärenthoren gegenüber Nachbarrevier Zerbst",
+    "spanne": [
+      10,
+      15
+    ],
+    "einheit": "Mark/fm",
+    "bezugsjahr": 1913,
+    "geltung": "Anhalt, Kiefer; 15 Mark Bärenthoren, 10 Mark Zerbst",
+    "quelle": "moeller-1921-dauerwaldwirtschaft",
+    "fundstelle": "S. 31",
+    "status": "schaetzung",
+    "anmerkung": "Möllers eigener Ansatz: 3350 gegenüber 1765 Mark je ha. Preise 1912/13: Schleifholz 8,57, Grubenholz 6,90, Stammholz 13–22 Mark/fm."
   }
 ]

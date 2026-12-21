@@ -4364,6 +4364,18 @@
     "anmerkung": "Für große Hirscharten 4–5 je km²; Schwelle für Wirtschaftswald 4 je km² nach den Autoren weitgehend ungeprüft; Erholung braucht Dichten deutlich unter der Schadensschwelle."
   },
   {
+    "id": "vb-dw-gill-kraus-rotwild-artenverlust",
+    "groesse": "Rotwilddichte, bei der im Wald einzelne Baumarten verloren gingen",
+    "wert": 4.5,
+    "einheit": "Stück/km²",
+    "bezugsjahr": 1987,
+    "geltung": "Deutschland, Eifel (Kraus 1987, in Übersicht referiert)",
+    "quelle": "gill-1992-wildschaeden-review-baeume",
+    "fundstelle": "Tab. 1; S. 370–372",
+    "status": "schaetzung",
+    "anmerkung": "Stufen derselben Studie: 1,5 je km² Verschiebung der Deckungsgrade, 3 weniger Baum- und Strauchdeckung, 8,5 starker Rückgang von Bäumen, Sträuchern und Kräutern mit Vergrasung; Dichten womöglich unterschätzt. Gill folgert, dass sich keine allgemeine Dichteschwelle für das Gelingen der Verjüngung angeben lässt (S. 372)."
+  },
+  {
     "id": "vb-dw-clasen-ueberleben-20prozent-9jahre",
     "groesse": "Überleben einer Mischbaumart bei 20 % jährlichem Leittriebverbiss und neun Jahren Durchwuchszeit (geklumpter Verbiss, Ausfall nach fünf Verbissen)",
     "wert": 75,
@@ -4506,6 +4518,45 @@
     "fundstelle": "S. 69",
     "status": "belegt",
     "anmerkung": "An 87 % der Orte; Sämlinge vor allem im Offenen und an Rändern."
+  },
+  {
+    "id": "vb-fe-bossema-roteiche-gemieden",
+    "groesse": "Anteil getragener Roteicheneicheln im Wahlversuch Stieleiche gegen Roteiche (Eichelhäher)",
+    "wert": 0,
+    "einheit": "%",
+    "bezugsjahr": 1979,
+    "geltung": "Niederlande (Drente), Wahlversuch an einem Baum, 34 Eichelpaare",
+    "quelle": "bossema-1979-jays-and-oaks",
+    "fundstelle": "Tab. 9, S. 22–23",
+    "status": "belegt",
+    "anmerkung": "23 Stieleicheln, keine Roteichel getragen; Roteicheln waren breiter, Größe also nicht ganz getrennt. Stieleiche gegen Traubeneiche ohne Vorliebe, gegen Buchecker 16 : 0."
+  },
+  {
+    "id": "vb-fe-bossema-vergraben-verbleib-20-tage",
+    "groesse": "Anteil vergrabener Eicheln, der nach 20 Tagen noch vorhanden war (offen ausgelegte fast alle verschwunden)",
+    "wert": 22,
+    "einheit": "%",
+    "bezugsjahr": 1979,
+    "geltung": "Niederlande (Drente), ausgelegte Eichelreihen, Herbst",
+    "quelle": "bossema-1979-jays-and-oaks",
+    "fundstelle": "S. 80–81",
+    "status": "belegt",
+    "anmerkung": "Am ersten Tag verschwanden offene Eicheln 6,5-mal (Herbst) bzw. 8,5-mal (Frühjahr) schneller; Räuber Kleinnager, Kaninchen, Rehe (S. 82); Risiko zwischen Flächen stark verschieden (S. 89–90)."
+  },
+  {
+    "id": "vb-fe-pesendorfer-haehereichen-dichte",
+    "groesse": "Dichte der durch Eichelhäher begründeten Eichen (deutsche Literaturübersicht)",
+    "spanne": [
+      80,
+      6000
+    ],
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2004,
+    "geltung": "Deutschland, Brachen und Waldränder (Stimm & Knoke 2004, referiert)",
+    "quelle": "pesendorfer-2016-corviden-samenausbreitung",
+    "fundstelle": "Tab. 1 (S. 221); S. 229",
+    "status": "schaetzung",
+    "anmerkung": "60–90 % in guter Holzqualität; Mosandl & Kleinert fanden 2.000–4.000 Häher-Eichen je ha unter Kiefer (S. 229)."
   },
   {
     "id": "vb-fe-gomez-haeher-distanz-mittel",

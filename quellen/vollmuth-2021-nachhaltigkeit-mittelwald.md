@@ -23,7 +23,19 @@ Für dieses Projekt ist sie vor allem die Primärquelle für historische Fläche
 
 **Lizenz.** Laut Impressum (S. 4) steht das Werk unter CC BY-SA 4.0 International. Abbildungen mit fremder Bildrechtsangabe fallen vermutlich nicht darunter; übernommen werden hier nur Tatsachen und Zahlen in eigenen Worten.
 
-**Gelesen.** Vollständig gelesen sind Kap. 3 (Mittelwald: Begriff, Geschichte, Waldbau, S. 61–104), Kap. 4.1 (Ökonomie, Vorräte, Erträge, Weide und Mast, S. 105–120), Kap. 7 (Rückgang, S. 189–207), Abschnitt 8.4 (Bewirtschaftung im Leinetalgraben, S. 221–231, Anfang), Kap. 10.4 und 10.7 (Fazit Krautschicht, Folgerungen für den Naturschutz), Kap. 11 (Naturschutzkritik, S. 397–416) und Kap. 12 (Zusammenfassung). Tab. 5, 6 und 7 sowie Abb. 38 und 39 sind an der Seitenansicht geprüft. Nur überflogen sind Kap. 2 (Nachhaltigkeitsbegriff), Kap. 4.2–4.3, Kap. 5–6 (Macht, Rezeption), Abschnitt 8.5, Kap. 9 (Strukturrelikte) und der Methoden- und Ergebnisteil von Kap. 10.
+**Gelesen.** Vollständig gelesen sind Kap. 3 (Mittelwald: Begriff, Geschichte, Waldbau, S. 61–104), Kap. 4.1 (Ökonomie, Vorräte, Erträge, Weide und Mast, S. 105–120), Kap. 7 (Rückgang, S. 189–207), Abschnitt 8.4 (Bewirtschaftung im Leinetalgraben, S. 221–231, Anfang), Kap. 10.4 und 10.7 (Fazit Krautschicht, Folgerungen für den Naturschutz), Kap. 11 (Naturschutzkritik, S. 397–416) und Kap. 12 (Zusammenfassung). Tab. 5, 6 und 7 sowie Abb. 38 und 39 sind an der Seitenansicht geprüft.
+
+In einem zweiten Durchgang kamen vollständig hinzu:
+
+- Kap. 4.2–4.3 (Nachhaltigkeit der Subsistenzwirtschaft, S. 119–129)
+- Abschnitt 8.5 (Rückgang im Leinetalgraben, S. 232–254)
+- Kap. 9.4–9.7 (Kartierergebnisse, Diskussion, Fehlerprüfung, Naturschutzfolgen, S. 296–315)
+- Kap. 10.1 bis Tabellenmethodik (S. 317–325)
+- Kap. 10.3.1–10.3.2 mit Tab. 12 und 13 sowie Abb. 105 (S. 331–343)
+- Kap. 10.3.4.1 (S. 356–357)
+- Kap. 10.4 (S. 364–365)
+
+Bei Kap. 9.3.3 sind die Entstehungsbeispiele nur teilweise gelesen (S. 276–283). Von Kap. 5 und 6 sind nur die Zusammenfassungen gelesen (5.2, S. 139–140; 6.5, S. 184–188). Nur überflogen sind Kap. 2 (Nachhaltigkeitsbegriff), Kap. 9.1–9.3 (Methode der Reliktkartierung), Kap. 10.1.5–10.2, 10.3.3, 10.3.4.2–10.3.4.4, 10.5–10.6 (Vegetationskunde im Einzelnen) und der Anhang.
 
 ## Kernaussagen (eigene Worte)
 
@@ -52,6 +64,72 @@ Für dieses Projekt ist sie vor allem die Primärquelle für historische Fläche
 - Göttinger Stadtwald: 1741 Planung mit 30 Schlägen, 1817 Einteilung in 34 Schläge mit 33-jährigem Turnus; angestrebt waren 80 bis 120 Überhälter je Hektar (S. 226–227). Gemeinde- und Genossenschaftswälder hatten im 19. Jahrhundert meist 20 Jahre Umtrieb, der Staatsforst etwa 35 Jahre.
 - Von rund 48 km² kartierter Waldfläche sind nur 1,6 % noch fast mittelwaldartig. 22,9 % zeigen viele Relikte, 28,2 % keine Spur mehr (S. 419). Reliktreiche Bestände haben nach studentischen Abschlussarbeiten mehr Habitatbäume und Totholz als über 140-jährige Buchenhochwälder (S. 419).
 - Krautschicht von Kalkbuchenwäldern: Je länger die Mittelwaldwirtschaft zurückliegt, desto artenärmer ist sie (im Mittel 33 Arten bei Aufgabe um 1915, 24 Arten bei Aufgabe um 1851; S. 419). Erst 100 bis 130 Jahre nach der Aufgabe lässt der fördernde Einfluss langsam nach; nach rund 220 Jahren ist die Artenzahl etwa halbiert (S. 365–366). Der Autor folgert, dass der Artenreichtum südniedersächsischer Kalkbuchenwälder großenteils ein Erbe des Mittelwalds ist und bei unveränderter Bewirtschaftung schwinden wird (S. 365, 389). Geschützte und Rote-Liste-Arten fanden sich an 84 % der Aufnahmepunkte in Eichen-Hainbuchen- und carpinionreichen Buchenwäldern, aber nur an 38 % in typischen Buchenwäldern (S. 390).
+
+**Subsistenz und Nachhaltigkeit (Kap. 4.2–4.3, 5.2, 6.5)**
+- Der Autor hält die bäuerliche Mittelwaldwirtschaft für nachhaltig, solange Krieg oder herrschaftliche Ausbeutung sie nicht störten. Übernutzung führt er überwiegend auf äußere Ursachen zurück: Abgaben, Schulden, Wildschäden und den Entzug von Rechten (S. 119–129). Er argumentiert mit der Allmendeforschung nach Ostrom.
+- Eine Einzelangabe von Pfeil (1848): Bauern hielten Lassreiser, weil der Kubikfuß Nutzholz nach 20–30 Jahren 2 Silbergroschen brachte, Brennholz nur 1 (S. 126–127).
+- „Nachhaltigkeit“ war nach dem Autor im 18. und 19. Jahrhundert vor allem ein Begriff der Obrigkeit und je nach Ziel umdeutbar. Er sieht darin ein „Wort der Macht“ im Streit um den Wald (S. 139–140).
+- Ab etwa 1790 setzte sich als Ziel der höchste Holzmassenertrag durch, und mit ihm der Hochwald (S. 184–188). Dichtes Oberholz und 60–80-jähriger Unterholzumtrieb hätten Mittelwälder örtlich verschlechtert und so zu ihrem schlechten Ruf beigetragen (S. 185). Diese Bewertung ist Sicht des Autors.
+
+**Rückgang im Leinetalgraben (Abschnitt 8.5)**
+- Der Rückgang verlief in zwei Wellen:
+  - um 1855–1875 in Staats- und Stadtwald;
+  - in der Zwischenkriegszeit im Gemeindewald.
+- Gemeindemittelwald umfasste 1918 1741 ha, 1939 767 ha und nach dem Zweiten Weltkrieg nur noch rund 66 ha. Der letzte Unterholzhieb fiel in die 1950er Jahre (S. 232–234, 248).
+- Die hannoverschen Gemeindewälder bestanden 1864 zu 56 % aus Hochwald und zu 44 % aus Mittel- und Niederwald (S. 247).
+- Bei Dransfeld ersetzte Braunkohle ab 1843–1854 das Brennholz. In Gladebeck wurde die Waldweide 1861–1865 für 2397 Taler abgelöst (S. 245–247).
+- Nach 1945 war Buchenplenterwald das Überführungsziel. In den 1960er Jahren wurde es wieder aufgegeben: zu kompliziert, Schleimfluss an Buchen nach der Dürre 1959, fallende Buchenpreise (S. 248–250).
+- Umgebaut wurde auch mit Kulissenhieben: 30 m breite Kahlstreifen im Wechsel mit 15 m breiten Altholzstreifen (S. 253).
+
+**Mittelwaldrelikte (Kap. 9.4–9.7)**
+- Die Kartierung umfasst 47,9 km² und 1440 Geländeabteilungen.
+- Eigentumsanteile: Gemeindewald 45,3 %, Stadtwald 34,6 %, Staatswald 10,9 %, Privatwald 7,5 %, Bund 1,8 % (S. 296–305).
+- Sichtklassen nach Flächenanteil (S. 304–305):
+
+  | Sichtklasse | Anteil | Bemerkung |
+  |---|---|---|
+  | A (fast Mittelwald) | 1,6 % | nur Gemeindewald |
+  | B | 22,9 % | |
+  | C | 25,6 % | |
+  | D | 21,7 % | |
+  | E (keine Spur) | 28,2 % | |
+
+- Die mittleren Aufgabejahre steigen von E (1882) über D (1894), C (1916) und B (1925) bis A (1939) (S. 307–309).
+- Erst nach 130–150 Jahren, etwa einem Hochwaldumtrieb, sind keine direkten Spuren mehr zu sehen. Das flächige, „andersartige“ Bild verliert sich oft schon nach wenigen Jahrzehnten (S. 310–311).
+- Fehlerprüfung: Von 153 sicher belegten Aufforstungen wurden 19 fälschlich als Relikt-Untertyp kartiert. Nach Sichtklasse ähneln nur 3 einem ehemaligen Mittelwald (S. 312–313).
+- Habitatbäume je ha nach Abschlussarbeiten (S. 314–315):
+  - je nach Sichtklasse zwischen 3,6 (A) und 1,11 (E);
+  - Bestände mit Mittelwaldvergangenheit 1,93 gegenüber 1,65 ohne.
+- Der Autor erwartet, dass die meisten Relikte noch in diesem Jahrhundert verschwinden. Ersatz biete nur ein frühzeitiger Aufbau von Habitat- und Totholzstrukturen im Wirtschaftswald (S. 315).
+- Ossenberg (S. 276–278):
+  - Der Mittelwald wurde 1923 aufgegeben und 1989–2009 als Naturschutzprojekt wiederbelebt, in 0,5-ha-Hieben.
+  - Im ersten Hieb 1990 wurden 220 Efm entnommen.
+  - Für 1973–1983 waren 3445 Efm geplant; tatsächlich eingeschlagen wurden 907 Efm.
+- Bei Barterode lieferten 66 ha Mittelwald 1862–1872 rund 552 fm Bau- und Nutzholz und 302 fm Reisholz (S. 282).
+
+**Methode und Ergebnisse Kap. 10**
+- Grundlage sind 99 Vegetationsaufnahmen (meist 400 m²) aus dem Frühjahr 2018. Alle stammen aus Buchenhochwald auf Muschelkalk und alten Waldstandorten. Die Aufgabejahre reichen von „vor 1800 / nie Mittelwald“ bis 1956. Es handelt sich um eine Chronosequenz, keine echte Zeitreihe (S. 318–322).
+- Die Gesellschaften ordnen sich nach dem Aufgabejahr (Tab. 12, S. 333; Abb. 105, S. 336):
+
+  | Gesellschaft | Ø Aufgabejahr | Arten gesamt | Krautschicht ohne Gehölze |
+  |---|---|---|---|
+  | Carpineten | 1919 | 38,8 | 26,6 |
+  | Buchenwälder mit Carpinion-Arten | 1915 | 33,1 | 23,8 |
+  | typische Buchenwälder | 1851 | 24,2 | 16,1 |
+
+- Auch die Art der Überführung zählt: Langsames Durchwachsenlassen erhält mehr Arten als rascher Umbau zur Buche (S. 336–337).
+- Als Ursachen nennt der Autor Verdunkelung und Bodenversauerung durch die Buche (S. 340–343):
+
+  | Kennwert | Buche | Eiche | Hainbuche |
+  |---|---|---|---|
+  | Blattflächendichte | 12,2 | 3,0 | 2,7 |
+
+  - Unter Buchenwald kommen im Sommer 1–3 % der Strahlung am Boden an, unter Eichen-Hainbuchenwald 5–20 %.
+  - Eichenlaub zersetzt sich etwa 1,7-mal so schnell wie Buchenlaub.
+  - Die Werte stammen aus der zitierten Literatur.
+- Auf typischen Standorten liegen die Aufgabejahre im Mittel 51 Jahre auseinander (1917 gegenüber 1866). Der Unterschied entspricht mehr als 8 Arten der Krautschicht und mehr als 12 Arten insgesamt (S. 356).
+- Die Übergangsphase kann über 150 Jahre dauern (S. 364).
+- Laut einer Fußnote war auch der Hainich mindestens bis Mitte des 19. Jahrhunderts Mittelwald (Kap. 10.5, S. 366, nach Großmann 2008 und Biehl u. a. 2018).
 
 **Wiederaufnahme heute (Kap. 11)**
 - Reaktivierte Naturschutz-Mittelwälder haben typische Probleme (S. 400–404):

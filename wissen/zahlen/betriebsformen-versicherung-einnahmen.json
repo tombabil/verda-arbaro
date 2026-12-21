@@ -489,6 +489,46 @@
   "anmerkung": "Weichlaubholz 8–10, Ulme/Esche/Ahorn/Hainbuche 10–16, Eiche 12–16, Buche 15–20 Jahre; bis ins 18. Jh. meist nur 4 Jahre"
  },
  {
+  "id": "bvei-vollmuth-gemeindemittelwald-leinetal-1918",
+  "groesse": "Fläche des Gemeindemittelwalds im Leinetalgraben",
+  "wert": 1741,
+  "einheit": "ha",
+  "bezugsjahr": 1918,
+  "geltung": "Südniedersachsen, Leinetalgraben bei Göttingen, Gemeindewald",
+  "quelle": "vollmuth-2021-nachhaltigkeit-mittelwald",
+  "fundstelle": "S. 248",
+  "status": "belegt",
+  "anmerkung": "1939 noch 767 ha, nach dem Zweiten Weltkrieg rund 66 ha; der letzte Unterholzhieb fiel in die 1950er Jahre. Staats- und Stadtwald waren schon 1855–1875 überwiegend umgewandelt (S. 232–234)."
+ },
+ {
+  "id": "bvei-vollmuth-reliktspuren-dauer",
+  "groesse": "Zeit nach Aufgabe des Mittelwalds, bis keine direkten Strukturspuren mehr erkennbar sind",
+  "spanne": [
+   130,
+   150
+  ],
+  "einheit": "Jahre",
+  "geltung": "Südniedersachsen, Leinetalgraben, Kartierung 47,9 km²",
+  "quelle": "vollmuth-2021-nachhaltigkeit-mittelwald",
+  "fundstelle": "S. 310–311",
+  "status": "schaetzung",
+  "anmerkung": "Folgerung des Autors aus den Aufgabejahren je Sichtklasse: E 1882, D 1894, C 1916, B 1925, A 1939 (S. 307–309). Das flächige Mittelwaldbild verschwindet oft schon nach wenigen Jahrzehnten. Habitatbäume je ha nach Sichtklasse zwischen 3,6 (A) und 1,11 (E) (S. 315)."
+ },
+ {
+  "id": "bvei-vollmuth-artenzahl-kalkbuchenwald",
+  "groesse": "Mittlere Gesamtartenzahl je Aufnahme (400 m²) in Kalkbuchenwald, Mittelwald im Mittel um 1915 gegenüber um 1851 aufgegeben",
+  "spanne": [
+   24.2,
+   33.1
+  ],
+  "einheit": "Arten",
+  "geltung": "Südniedersachsen, Buchenhochwald auf Muschelkalk, 99 Aufnahmen 2018",
+  "quelle": "vollmuth-2021-nachhaltigkeit-mittelwald",
+  "fundstelle": "S. 333, Tab. 12; S. 336, Abb. 105",
+  "status": "belegt",
+  "anmerkung": "33,1 bei Aufgabe um 1915 (Buchenwälder mit Carpinion-Arten), 24,2 bei Aufgabe um 1851 (typische Buchenwälder); überführte Eichen-Hainbuchenwälder (um 1919) 38,8. Krautschicht ohne Gehölze 23,8 gegenüber 16,1. Chronosequenz, keine echte Zeitreihe."
+ },
+ {
   "id": "bvei-liebenburg-maschinenkosten",
   "groesse": "Maschinenkosten Ernte der Hauschicht im reaktivierten Mittelwald Liebenburg (Harvester mit Fäller-Bündler-Aggregat)",
   "wert": 150,
@@ -592,6 +632,18 @@
   "fundstelle": "Nr. 6.3, S. 6",
   "status": "belegt",
   "anmerkung": ""
+ },
+ {
+  "id": "bvei-wum-th-habitatbaum-bhd-min",
+  "groesse": "Thüringen Waldumweltmaßnahmen ab 2025: Mindest-BHD der Laubbäume für den Fördergegenstand Verzicht auf die Nutzung von Habitatbäumen und stehendem Totholz",
+  "wert": 35,
+  "einheit": "cm BHD",
+  "bezugsjahr": 2025,
+  "geltung": "Thüringen",
+  "quelle": "wbv-thueringen-2025-beantragung-forstfoerderung",
+  "fundstelle": "S. 2",
+  "status": "offen",
+  "anmerkung": "nur Verbandsangabe; die 2025 geänderte amtliche Fassung der Richtlinie (Fördersatz, Qualitätskriterien) wurde nicht gelesen; Budget laut Verband 1,8 Mio. €"
  },
  {
   "id": "bvei-kwmplus-modul-a-bis500",

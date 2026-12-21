@@ -4,7 +4,7 @@ thema: oekonomie
 status: belegt
 stand: 2026-12-21
 geltung: Deutschland (Bundesprogramme); Thüringen (Landesrichtlinie Waldumweltmaßnahmen, Staatswald)
-quellen: [bmel-2023-rl-kwm, bmuv-2024-rl-kwm-plus, foerderdatenbank-2026-waldumweltmassnahmen-thueringen, thueringenforst-2020-geschaeftsbericht-2019, hastreiter-2024-tbn-kleinprivatwald-bayern, pefc-thueringen-2025-waldbericht, thueringenforst-2024-geschaeftsbericht-2023, gvbl-th-2026-nr1, tmil-2024-richtlinie-waldumweltmassnahmen, kownatzki-2018-naturschutz-gegen-entgelt]
+quellen: [bmel-2023-rl-kwm, bmuv-2024-rl-kwm-plus, foerderdatenbank-2026-waldumweltmassnahmen-thueringen, thueringenforst-2020-geschaeftsbericht-2019, hastreiter-2024-tbn-kleinprivatwald-bayern, pefc-thueringen-2025-waldbericht, thueringenforst-2024-geschaeftsbericht-2023, gvbl-th-2026-nr1, tmil-2024-richtlinie-waldumweltmassnahmen, kownatzki-2018-naturschutz-gegen-entgelt, wbv-thueringen-2025-beantragung-forstfoerderung]
 ---
 
 # Vertragsnaturschutz und Nutzungsverzicht
@@ -77,5 +77,6 @@ Drei öffentliche Programme bezahlen Thüringer Waldbesitzer für Naturschutzlei
 ## Offene Fragen
 
 - Die Berechnungsanlage für KWM PLUS Modul B (€/ha nach Baumart und Vorrat).
-- Die exakten Thüringer WUM-Sätze aus Anlage 3 der Richtlinie (der Richtlinientext Nr. 1–11 ist ausgewertet, die Anlagen nicht) und ob derzeit Erstanträge angenommen werden.
+- ~~Die exakten Thüringer WUM-Sätze aus Anlage 3~~ – erledigt: Richtlinie 2024 samt Nr. 12 und Anlagen 1–3 gelesen (50/200/130 €/ha·a fest, siehe oben). Offen bleibt, ob derzeit Erstanträge angenommen werden.
+- Die 2025 geänderte Fassung der Thüringer Richtlinie mit dem neuen Fördergegenstand „Verzicht auf die Nutzung von Habitatbäumen und stehendem Totholz“ (Laubbäume ab 35 cm BHD, 1,8 Mio. € Budget laut Waldbesitzerverband) ist nicht gelesen; Satz je Baum oder je ha und Qualitätskriterien unbekannt [wbv-thueringen-2025-beantragung-forstfoerderung, S. 2].
 - Ob KWM PLUS über 2026 hinaus verlängert wird.

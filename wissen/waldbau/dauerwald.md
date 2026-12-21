@@ -34,6 +34,27 @@ Dauerwald ist ein bewirtschafteter Wald, der nie kahl geschlagen wird: Geerntet 
   - Der Derbholzvorrat stieg von 34.559 fm (1884) auf 92.371 fm (1913). Nach dem alten Kahlschlagplan hätten es 1913 nur 47.614 fm sein sollen.
   - Daraus und aus 64.172 fm genutztem Holz errechnet Möller eine Erzeugung von 6,31 fm Derbholz je ha und Jahr. Der alte Plan mit einem Abnutzungssatz von 1,55 fm/ha/a hätte nach seiner Rechnung etwa 2,2 fm/ha/a erzeugt [moeller-1922-dauerwaldgedanke, S. 43–44].
   - Dieselben Zahlen stehen schon 1921: 3,32 fm Nutzung und 2,99 fm Vorratszunahme je ha und Jahr ergeben 6,31 fm; Möller stellt das neben 6,5 fm der II. Ertragsklasse nach Schwappachs Kiefern-Ertragstafel und rechnet, dass bei Kahlschlag mit 80-jährigem Umtrieb dauernd etwa ein Viertel der Fläche ertragslos sei [moeller-1921-dauerwaldwirtschaft, S. 18]. Ein Vergleichsbestand hatte 583 statt 1232 Stämme je ha, 24,8 statt 18,4 cm Mitteldurchmesser und 28,2 statt 32,8 m²/ha Grundfläche [ebd., S. 34].
+  - **Ausgangslage vor Kalitsch** [moeller-1921-dauerwaldwirtschaft, S. 5–7]:
+    - 1884 Heide und Rentierflechte, Bestockung 0,7. Mit 30 Jahren noch kein Derbholz.
+    - Abtriebsertrag kaum über 200 fm/ha, geplant waren 116 fm/ha bei 80 Jahren Umtrieb.
+    - Reinertrag rund 7 Mark je ha und Jahr.
+  - **Wirtschaftsweise** [ebd., S. 9–14]:
+    - Jede Fläche wird jährlich leicht durchforstet; das Reisig bleibt liegen.
+    - Kronen werden erst ab 12–14 m astfreier Schaftlänge freigestellt.
+    - Rund 18 ha Buchenunterbau.
+    - Raff- und Leseholz ist ausgeschlossen.
+  - **Bonität 1884 → 1913** [ebd., S. 15–19]:
+    - Die mittlere Ertragsklasse stieg nach Möllers Aufnahme von 4,1 auf 2,77.
+    - Kahlschlag senke den Standort dagegen um eine halbe Klasse.
+    - Trebeljahr führte den Erfolg auf Streuverbot, Reisigdüngung und Buchenunterbau zurück. Möller zählt diese Maßnahmen zum Dauerwaldbetrieb [ebd., S. 40–42].
+  - **Geldrechnung für 7,2 ha** [ebd., S. 31–33]:
+    - Kahlschlag 1884 samt Zinseszins ergab bis 1913 rund 7000 Mark.
+    - Der Dauerwald brachte rund 26 000 Mark, nämlich Durchforstungserlöse und stehenden Bestand.
+    - Möller bewertet dabei das Bärenthorener Holz mit 15 Mark je fm, das der Nachbarreviere mit 10 Mark.
+  - **Ertragsregelung** [ebd., S. 47–50]:
+    - Zunächst gilt das Zehnjahresmittel der Nutzung.
+    - Nach etwa fünf Jahren folgen Vorratsaufnahme und Anpassung.
+    - Ideal ist ein jährlicher leichter Hieb auf ganzer Fläche, der Kompromiss eine Wiederkehr von 3–5 Jahren.
 - Ein ähnlicher Betrieb entstand ab 1902 in Hohenlübbichow (von Keudell); Keudell versuchte als Generalforstmeister ab 1934 das Dauerwaldprinzip durchzusetzen und trat 1937 zurück [engel-2026-dauerwald-mythos, Folie 8].
 - Heute stehen in Bärenthoren überwiegend reine Kiefernbestände mit 2–3 Generationen; die Kiefer verjüngt sich ohne Störung (Bodenverwundung, Sturm, Feuer) kaum, Laubholz-Einbringung blieb weitgehend erfolglos, und die nicht heimische Spätblühende Traubenkirsche breitet sich aus; die Wildbestände sind zu hoch [pignatti-2012-baerenthoren, Abschnitt Friedrich von Kalitsch, Fig. 2].
 
@@ -118,6 +139,6 @@ Dauerwald verlangt regelmäßige, eher kleine Eingriffe und gute Kenntnis des ei
   - Nicht prüfbar wegen Zugriffssperre oder Fehler: HathiTrust, DDB, digitale-sammlungen.de, SLUB, e-rara, zvdd, Google Books.
   - DNB: Das Digitalisat ist zugriffsbeschränkt.
   - Springer: hinter Bezahlschranke.
-  Möllers Aufsatz von 1920 ist inzwischen über den Sonderdruck „Dauerwaldwirtschaft“ (2. Auflage 1921) teilweise gelesen [moeller-1921-dauerwaldwirtschaft]; nur einzelne Seiten sind gründlich gelesen, der Rest überflogen. Die Erwiderung von Weber (1924) ist gelesen und unter „Streitpunkte“ eingearbeitet [weber-1924-dauerwaldgedanke-erwiderung]; nicht gelesen sind Webers erste Kritik und die Entgegnungen von Krug (Silva 1923) und Hausrath (1923), die Weber nur zitiert.
+  Möllers Aufsatz von 1920 ist über den Sonderdruck „Dauerwaldwirtschaft“ (2. Auflage 1921) vollständig gelesen, samt der Erwiderung auf Trebeljahr [moeller-1921-dauerwaldwirtschaft]. Trebeljahrs Kritik selbst ist nicht gelesen. Die Erwiderung von Weber (1924) ist gelesen und unter „Streitpunkte“ eingearbeitet [weber-1924-dauerwaldgedanke-erwiderung]; nicht gelesen sind Webers erste Kritik und die Entgegnungen von Krug (Silva 1923) und Hausrath (1923), die Weber nur zitiert.
 - Der Anteil dauerwaldartig bewirtschafteter Wälder in Deutschland und Thüringen ist nicht belegt. Für Deutschland gibt es nur eine Expertenschätzung (30 % Einzelstammplenterung) [mason-2022-ccf-europa, Tab. 4 S. 5].
 - ~~Die Dienstordnung Waldbau von ThüringenForst (2015) war nicht zugänglich; Aussagen stammen aus Arenhövel u. a.~~ Erledigt 19.12.2026: Die DO ist über das Internet Archive zugänglich und ausgewertet [thueringenforst-2015-dienstordnung-waldbau]; siehe `../oekonomie/waldbauvorgaben-thueringenforst.md`.

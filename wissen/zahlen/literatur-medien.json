@@ -9,7 +9,7 @@
     "quelle": "moeller-1922-dauerwaldgedanke",
     "fundstelle": "S. 43, Tabelle",
     "status": "belegt",
-    "anmerkung": "Je ha etwa 51,8 fm (eigene Umrechnung). Pignatti nennt etwa 60 m³/ha."
+    "anmerkung": "Je ha etwa 51,8 fm (eigene Umrechnung). Pignatti nennt etwa 60 m³/ha. Bestätigt durch moeller-1921-dauerwaldwirtschaft, S. 15–16. Dort auch die Ertragsklassen 1884: III 71,8 ha, IV 443,4 ha, V 151,7 ha."
   },
   {
     "id": "lit-baerenthoren-moeller-vorrat-1913",
@@ -21,7 +21,7 @@
     "quelle": "moeller-1922-dauerwaldgedanke",
     "fundstelle": "S. 43, Tabelle",
     "status": "belegt",
-    "anmerkung": "Je ha etwa 138,5 fm (eigene Umrechnung). Möllers Auswertung des Betriebswerks."
+    "anmerkung": "Je ha etwa 138,5 fm (eigene Umrechnung). Möllers Auswertung des Betriebswerks. Bestätigt durch moeller-1921-dauerwaldwirtschaft, S. 16–17. Dort auch die Ertragsklassen 1913: I 43,1 ha, II 120 ha, III 445 ha, IV 58,8 ha; mittlere Bonität 4,1 auf 2,77. 1913 wurden nur 380 ha gekluppt."
   },
   {
     "id": "lit-baerenthoren-moeller-vorrat-soll-1913",
@@ -33,7 +33,7 @@
     "quelle": "moeller-1922-dauerwaldgedanke",
     "fundstelle": "S. 43, Tabelle",
     "status": "schaetzung",
-    "anmerkung": "Planwert, kein Messwert"
+    "anmerkung": "Planwert, kein Messwert. Bestätigt durch moeller-1921-dauerwaldwirtschaft, S. 16–17. Dort als Zuwachs von etwa 2,2 fm/ha·a samt Nutzung von 1,55 fm hergeleitet."
   },
   {
     "id": "lit-baerenthoren-moeller-erzeugung",

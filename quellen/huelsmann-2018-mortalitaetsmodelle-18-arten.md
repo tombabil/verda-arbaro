@@ -15,7 +15,7 @@ verlaesslichkeit: hoch
 
 ## Wofür die Quelle taugt
 
-Artspezifische Einzelbaum-Mortalitätsmodelle (logistisch, aus BHD und relativem Grundflächenzuwachs) für 18 mitteleuropäische Baum- und Straucharten, kalibriert an Naturwaldreservaten der Schweiz und Niedersachsens. Wichtigste gelesene Grundlage für eine Mortalitätsfunktion im Einzelbaummodell. Verlagsfassung im WSL-Repositorium, Copyright der Ecological Society of America; daher nur Zusammenfassung, Modellform und Einzelwerte. Die artweisen Koeffizienten stehen nicht im Haupttext, sondern im Online-Anhang S1 (Tab. S4), der nicht gelesen wurde.
+Artspezifische Einzelbaum-Mortalitätsmodelle (logistisch, aus BHD und relativem Grundflächenzuwachs) für 18 mitteleuropäische Baum- und Straucharten, kalibriert an Naturwaldreservaten der Schweiz und Niedersachsens. Wichtigste gelesene Grundlage für eine Mortalitätsfunktion im Einzelbaummodell. Verlagsfassung im WSL-Repositorium, Copyright der Ecological Society of America; daher nur Zusammenfassung, Modellform und Einzelwerte. Die artweisen Koeffizienten stehen nicht im Haupttext, sondern im Online-Anhang S1 (Tab. S4) beim Verlag; dieser war am 21.12.2026 nicht lesbar (siehe „Stand der Lektüre“).
 
 ## Kernaussagen (eigene Worte)
 
@@ -30,7 +30,7 @@ Artspezifische Einzelbaum-Mortalitätsmodelle (logistisch, aus BHD und relativem
 
 ## Grenzen
 
-Naturwaldreservate ohne Nutzung, überwiegend Schweiz; Koeffizienten nur im nicht gelesenen Anhang. Ein Modell, das relBAI braucht, setzt ein Zuwachsmodell voraus, das auch für unterdrückte Bäume plausible Werte liefert. Die Kalibrierdaten liegen nach Suchergebnis auf EnviDat (nicht geprüft).
+Naturwaldreservate ohne Nutzung, überwiegend Schweiz; Koeffizienten nur im nicht gelesenen Anhang. Ein Modell, das relBAI braucht, setzt ein Zuwachsmodell voraus, das auch für unterdrückte Bäume plausible Werte liefert. Die Kalibrierdaten liegen auf EnviDat (DOI 10.16904/envidat.27, „Calibration data for empirical mortality models of 18 European tree species“, eine CSV-Datei, Lizenz ODbL mit Database Contents License, am 21.12.2026 geprüft); sie enthalten Einzelbaumdaten, keine Koeffizienten.
 
 ## Ergänzungen aus dem Artikel (zweite Lesung 2026-12-19, ohne Anhang S1)
 
@@ -55,3 +55,22 @@ Gelesen wurde der Artikel S. 522–540 einschließlich Tab. 1–4 und der Abbild
 - In 1500-jährigen Läufen erreichten Buchen über 280 cm BHD (Bern), Fichten wurden bei 115 cm gekappt; die Autoren empfehlen für Waldmodelle eine U-förmige Funktion mit theoretischer Ergänzung (zum Beispiel einem Höchst-BHD), damit sehr große Bäume nicht unbegrenzt überleben, und eine Verfeinerung für kleine Bäume aus Verjüngungsaufnahmen (S. 531, S. 536).
 
 **Bedeutung für den Kern (eigene Wertung):** Wer das Sterben über den Zuwachs steuert, muss zuerst den Zuwachs unterdrückter Bäume treffen; sonst sterben sie zu selten. Für alte Buchen fehlt in Reservatsdaten das Ansteigen der Sterblichkeit, das Holzwarth u. a. 2013 im Hainich fanden. Kennzahlen: `slp-huelsmann-*` in `wissen/zahlen/sterben-licht-plenterwald.json`.
+
+## Stand der Lektüre (21.12.2026)
+
+- **Artikel S. 522–540 vollständig gelesen** (einschließlich Tab. 1–4 und Abbildungsunterschriften).
+- **Anhänge S1–S3 nicht gelesen.** Die gelesene Fassung des Artikels enthält sie nicht; sie stehen nur als „Supporting Information“ auf der Verlagsseite (Hinweis S. 540). Die Verlagsseite verweigerte am 21.12.2026 den automatisierten Abruf (HTTP 403); die Repositorien (WSL-DORA, Universität Regensburg, HAL) führen nur den Artikel bzw. Metadaten. Damit fehlen weiter: die artweisen Koeffizienten (Anhang S1, Tab. S4), die Reservatsliste (Tab. S2), die Auswahl der Zusatzgrößen (Tab. S3), die Abbildungen S1–S6 sowie die Methodenergänzung S2 und die Diskussion zu U-förmigen Verläufen S3.
+- **Kalibrierdaten** frei auf EnviDat (siehe Grenzen); ein eigenes Nachschätzen der Modelle aus diesen Daten wäre möglich (Lizenz ODbL: Namensnennung, Datenbank-Weitergabe unter gleichen Bedingungen), ist aber nicht geschehen.
+- Eine spätere, offen lizenzierte Vergleichsarbeit derselben Arbeitsgruppe (Thrippleton u. a. 2021, Scientific Reports, CC BY) verweist für die Parameter ebenfalls nur auf die Originalarbeiten; ihr Zusatzmaterial enthält keine Koeffizienten (am 21.12.2026 geprüft).
+
+## Gewählte Modellform je Art (Tab. 2–3, S. 525, S. 529)
+
+Modellnummern nach Tab. 2: A = ohne Zusatzgröße, B = mit Zusatzgröße; 3 = nur log10(relBAI); 4 = log10(relBAI) mit quadratischem Term; 5 = ln(BHD) + log10(relBAI); 7 = ln(BHD) + log10(relBAI) + quadratischer Zuwachsterm; 9 und 11 = mit Wechselwirkung ln(BHD) × log10(relBAI) (11 zusätzlich quadratischer Zuwachsterm).
+
+- A7: Tanne, Feldahorn, Birke, Hainbuche, Buche, Mehlbeere; B7 mit Grundfläche: Grauerle, Trauben-/Stieleiche; B7 mit Niederschlag: Hasel; B7 mit Jahresmitteltemperatur: Flaumeiche.
+- A5: Bergahorn, Waldkiefer; B5 mit mittlerem BHD: Fichte.
+- A3 (nur Zuwachs, kein BHD): Bergulme; B3 mit Niederschlag: Bergkiefer; die Alternativmodelle ohne Zusatzgröße sind bei Fichte und Bergkiefer ebenfalls A3.
+- A4: Kornelkirsche (Cornus mas, beobachtete Rate 1,8 %/a); A9: Winterlinde; A11: Esche.
+- Brier-Score der Kreuzvalidierung weicht höchstens um 0,0015 vom Wert der Kalibrierung ab; die Überanpassung ist gering (Tab. 3).
+
+Für das Spiel heißt das: Bei Buche, Tanne, Hainbuche, Birke und Feldahorn genügt die Form mit ln(BHD), log10(relBAI) und quadratischem Zuwachsterm; die Zahlenwerte der Koeffizienten müssen aus dem Anhang oder durch eigenes Nachschätzen an den EnviDat-Daten kommen.
