@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- 14 weitere Werke der Beschaffungsliste am Original ausgewertet (13 neue Quellensteckbriefe, 66 Kennzahlen): unter anderem Thüringer Landesprogramm Extremwetter, Waldumweltmaßnahmen mit Anlagen, Mittelwald, Buchensterben nach Dürre, Habitatbaumgruppen, Tagesaktivität des Rehs; Faktencheck FC-Q01 berichtigt; Beschaffungsliste auf 259 Werke gekürzt.
 - 204 Werke der Beschaffungsliste am Original ausgewertet und eingearbeitet: 198 neue Quellensteckbriefe, 280 neue Kennzahlen, viele bisher nur sekundär belegte Kennzahlen bestätigt oder berichtigt (unter anderem Buchdrucker-Phänologie, Überlebensfunktionen, Wolf, Verbiss, Rückegassen, Biber); Beschaffungsliste auf 273 Werke gekürzt.
 - Faktencheck, dritte Runde: 216 weitere Praxisbehauptungen geprüft (acht neue Einträge, 122 Kennzahlen, 101 Quellensteckbriefe); in allen Einträgen der Praxisstimmen trägt jede Behauptung jetzt ihr Urteil; Thüringer Wolf-Managementplan 2025 eingearbeitet. Beschaffungsliste fortgeschrieben.
 - Praxisstimmen, dritte Runde: 78 weitere Podcast-Folgen ausgewertet (gesamt 205 Beiträge), zwei neue Einträge zu Holzmarkt und Waldbesitz sowie zu Muffel, Dam und Neozoen, 78 Quellensteckbriefe.

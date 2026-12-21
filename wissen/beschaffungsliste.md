@@ -19,45 +19,45 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 273**, davon 35 mit Vorrang; 59 mit DOI, 46 mit ISBN, 62 mit freier Fassung.
+**Werke gesamt: 259**, davon 34 mit Vorrang; 51 mit DOI, 45 mit ISBN, 49 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
-| Waldbau, Dauerwald und Plenterwald | 32 | 8 |
+| Waldbau, Dauerwald und Plenterwald | 31 | 8 |
 | Wachstum, Ertrag, Standort und Relief | 21 | 0 |
-| Boden, Wasser und Kohlenstoff | 8 | 2 |
-| Störungen: Käfer, Sturm, Dürre, Klima | 23 | 3 |
-| Wild, Jagd, Verbiss und Schäle | 46 | 8 |
-| Wolf, Luchs, Muffelwild und weitere Wildarten | 34 | 6 |
+| Boden, Wasser und Kohlenstoff | 7 | 2 |
+| Störungen: Käfer, Sturm, Dürre, Klima | 21 | 2 |
+| Wild, Jagd, Verbiss und Schäle | 45 | 8 |
+| Wolf, Luchs, Muffelwild und weitere Wildarten | 32 | 6 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 17 | 2 |
-| Arten, Totholz, Naturschutz und Rewilding | 30 | 0 |
-| Recht, Betrieb, Ökonomie und Holzernte | 43 | 1 |
+| Arten, Totholz, Naturschutz und Rewilding | 26 | 0 |
+| Recht, Betrieb, Ökonomie und Holzernte | 40 | 1 |
 | Amtliche Dokumente, Daten und Landesrecht | 19 | 5 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 115 |
-| teilweise bestätigt | 100 |
+| verifiziert | 105 |
+| teilweise bestätigt | 96 |
 | unbestätigt | 58 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 39 |
+| Bezahlschranke | 38 |
 | nur gedruckt | 68 |
-| frei, von Hand abrufbar | 89 |
+| frei, von Hand abrufbar | 76 |
 | nicht veröffentlicht | 30 |
 | Zugang ungeklärt | 47 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 51 |
-| bericht | 34 |
+| amtlich | 49 |
+| bericht | 32 |
 | buch | 43 |
 | buchkapitel | 8 |
 | datensatz | 6 |
-| dissertation | 8 |
+| dissertation | 7 |
 | sonstiges | 30 |
-| zeitschriftenartikel | 93 |
+| zeitschriftenartikel | 84 |
 
 ## Legende
 
@@ -154,12 +154,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/1236225856.
   Anmerkung: Autoren laut DNB: Baier, Hoch, Kirisits, Netherer, Schebeck, Schopf, Wegensteiner, Weizer. 2. Auflage 2020, ISBN 978-3-903258-28-0 (DNB https://d-nb.info/1215362560); die neuere Auflage ist vorzuziehen. Gemeint ist das Fachbuch über den Borkenkäfer; nicht zu verwechseln mit buchgeschichtlichen Titeln über das Druckerhandwerk und deren Rezensionen.
   Suche: `"Der Buchdrucker" "Biologie, Ökologie, Management" Hoch Schopf Weizer BFW` · Kennung: `hoch-2019-buchdrucker`
-- **Meyer, P.; Spînu, A. P.; Mölder, A.; Bauhus, J. (2022):** Management alters drought-induced mortality patterns in European beech (Fagus sylvatica L.) forests. *Plant Biology* 24(7): 1157–1170.
-  DOI [10.1111/plb.13396](<https://doi.org/10.1111/plb.13396>) · ISSN 1435-8603 · PMID 35137514 · Fundort <https://doi.org/10.1111/plb.13396> · freie Fassung <https://freidok.uni-freiburg.de/data/243608>
-  Hindernis: frei, von Hand abrufbar (Open Access (CC BY-NC-ND); Wiley sperrt automatische Abrufe, NW-FVA-Kopie lieferte 404, Zweitkopie bei FreiDok (Universität Freiburg)). Wofür: Zentrale Gegenstudie zur Frage, ob Bewirtschaftung das dürrebedingte Buchensterben verstärkt.
-  Nachweis: verifiziert – https://api.crossref.org/works/10.1111/plb.13396.
-  Anmerkung: Frei abrufbar (Open Access).
-  Suche: `"Management alters drought-induced mortality patterns in European beech" Meyer 2022 Plant Biology` · Kennung: `meyer-2022-management-buchensterben-duerre`
 
 ### Wild, Jagd, Verbiss und Schäle
 
@@ -239,7 +233,7 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   ISBN 978-3-440-09652-9 · DNB <https://d-nb.info/967624622>
   Hindernis: nur gedruckt (vergriffen, antiquarisch oder Bibliothek). Wofür: Standardwerk zum Muffelwild: Biologie, Hege, Krankheiten.
   Nachweis: verifiziert – DNB https://d-nb.info/967624622.
-  Anmerkung: Ältere Auflagen: 3. Aufl. Parey 1995 (DNB 944893902), 2. Aufl. Parey 1982 (DNB 820716618).
+  Anmerkung: Ältere Auflagen: 3. Aufl. Parey 1995 (DNB 944893902), 2. Aufl. Parey 1982 (DNB 820716618). Nicht zu verwechseln mit van Haaften 1974, „Das Muffelwild des Mittelmeergebietes“ (Z. Jagdwiss. 20: 181–184), der bereits ausgewertet ist; gesucht ist das Buch.
   Suche: `"Das Muffelwild" Tomiczek Türcke Kosmos 2003` · Kennung: `tomiczek-2003-muffelwild`
 
 ### Vögel, Klanglandschaft und akustisches Monitoring
@@ -900,12 +894,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/972826610.
   Anmerkung: Zahlen bisher nur sekundär über den DBU-Endbericht (wolbeck-2025-dbu-hutewaelder, PDF-S. 4–5, 17).
   Suche: `"Historisch alte Waldstandorte und Hudewälder in Deutschland" Glaser Hauke 2004 Angewandte Landschaftsökologie 61` · Kennung: `glaser-hauke-2004-hudewaelder`
-- **Larrieu, Laurent; Cabanettes, Alain; Delarue, Antoine (2012):** Impact of silviculture on dead wood and on the distribution and frequency of tree microhabitats in montane beech-fir forests of the Pyrenees. *European Journal of Forest Research* 131(3): 773–786.
-  DOI [10.1007/s10342-011-0551-z](<https://doi.org/10.1007/s10342-011-0551-z>)
-  Hindernis: Bezahlschranke (Springer; online 2011, Band 2012). Wofür: Klären, ob die im EFI-Buch (Kraus & Krumm 2013, S. 90) Larrieu et al. (2012) zugeschriebene Empfehlung, 10–20 % der Betriebsfläche als Habitatbaumflächen zu sichern, aus dieser Arbeit stammt; Mikrohabitate und Totholz in bewirtschafteten gegen ungenutzte Buchen-Tannenwälder (habitatbaeume-mikrohabitate.md).
-  Nachweis: teilweise bestätigt – Literaturverzeichnis von Larrieu & Cabanettes 2012, Can. J. For. Res. 42: 1433–1445 (dort als 2011 zitiert).
-  Anmerkung: Ob die 10–20-%-Empfehlung darin steht, ist offen; die gelesene Arbeit Larrieu & Cabanettes 2012 enthält sie nicht.
-  Suche: `"Impact of silviculture on dead wood and on the distribution and frequency of tree microhabitats" Larrieu 2012` · Kennung: `larrieu-2012-totholz-mikrohabitate-bewirtschaftung`
 - **Lux, Andreas; Baierle, Heinz Ullrich; Boddenberg, Jürgen; Fritzlar, Frank; Rothgänger, Anke; Uthleb, Heiko; Westhus, Werner (2014):** Der Erhaltungszustand der Arten und Lebensraumtypen der Fauna-Flora-Habitat-Richtlinie in Thüringen 2007 bis 2012. *Landschaftspflege und Naturschutz in Thüringen* 51(2): 51–66.
   ISSN 0323-8253
   Hindernis: nur gedruckt (Heft des TLUBN; frei nur Leseprobe S. 51–54). Wofür: Erhaltungszustand und Flächen der Wald-Lebensraumtypen in Thüringen (Einzelergebnisse).
@@ -1220,12 +1208,6 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.3188/szf.2009.0144.
   Anmerkung: Aus Bündel aufgelöst; bisher nur „Schmidt, U. E. (2009) im selben Jahrgang“. Gleiches Heft 160(6). Englischer Paralleltitel: Continuous cover forests – a success? A historical analysis.
   Suche: `"Wie erfolgreich war das Dauerwaldkonzept bislang" Schmidt 2009` · Kennung: `schmidt-2009-dauerwaldkonzept-historisch`
-- **Vollmuth, David (2021):** Die Nachhaltigkeit und der Mittelwald: Eine interdisziplinäre vegetationskundlich-forsthistorische Analyse – oder: Die pflanzensoziologisch-naturschutzfachlichen Folgen von Mythen, Macht und Diffamierungen. Dissertation, Georg-August-Universität Göttingen. Göttingen: Universitätsverlag Göttingen. (Göttinger Forstwissenschaften Band 10).
-  DOI [10.17875/gup2021-1602](<https://doi.org/10.17875/gup2021-1602>) · ISBN 978-3-86395-492-5 · URN urn:nbn:de:gbv:7-isbn-978-3-86395-492-5-4 · DNB <https://d-nb.info/123634913X> · Fundort <https://doi.org/10.17875/gup2021-1602> · freie Fassung <https://doi.org/10.17875/gup2021-1602>
-  Hindernis: frei, von Hand abrufbar (Open Access beim Universitätsverlag Göttingen). Wofür: Mittelwald-Waldbau und Ökonomie.
-  Nachweis: verifiziert – DNB https://d-nb.info/123634913X.
-  Anmerkung: Titel ermittelt (bisher nur „Dissertation zur Mittelwaldbewirtschaftung“). Schwerpunkt Vegetationskunde und Forstgeschichte, weniger Ökonomie.
-  Suche: `"Die Nachhaltigkeit und der Mittelwald" Vollmuth 2021 Göttinger Forstwissenschaften 10` · Kennung: `vollmuth-2021-nachhaltigkeit-mittelwald`
 - **Zingg, Andreas; Frutig, Fritz; Bürgi, Anton; Lemm, Renato; Erni, Vinzenz; Bachofen, Hansheinrich (2009):** Ertragskundliche Leistung in den Plenterwald-Versuchsflächen der Schweiz. *Schweizerische Zeitschrift für Forstwesen* 160(6): 162–174.
   DOI [10.3188/szf.2009.0162](<https://doi.org/10.3188/szf.2009.0162>) · ISSN 0036-7818 · Fundort <https://doi.org/10.3188/szf.2009.0162>
   Hindernis: frei, von Hand abrufbar (frei im Archiv der Zeitschrift bzw. e-periodica, Zugangsprüfung). Wofür: Ertragskunde der Plenterwald-Versuchsflächen.
@@ -1267,12 +1249,6 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: teilweise bestätigt – Autorenfassung auf der Website der FH Erfurt https://www.fh-erfurt.de/fileadmin/Dokumente/Personen/LGF/Landgraf/Morgner_et_al_2025_AFZ_Wasserrueckhalt.pdf (über Websuche gefunden).
   Anmerkung: Autoren und Heft nach Websuche; genauer Titel (evtl. mit Untertitel „Abflusswege verstehen und steuern“), Band und Seiten nicht bestätigt. Fallstudie Luthersgrund und Schlauchental bei Ruhla (Masterarbeit, GIS-Modelle).
   Suche: `Morgner Pape Landgraf 2025 AFZ-DerWald 15 Wasserrückhalt im Wald Ruhla` · Kennung: `morgner-2025-wasserrueckhalt-wald`
-- **Schulze, Ernst Detlef; Bouriaud, Olivier; Irslinger, Roland; Valentini, Riccardo (2022):** The role of wood harvest from sustainably managed forests in the carbon cycle. *Annals of Forest Science* 79(1): 17.
-  DOI [10.1186/s13595-022-01127-x](<https://doi.org/10.1186/s13595-022-01127-x>) · ISSN 1286-4560 · Fundort <https://doi.org/10.1186/s13595-022-01127-x> · freie Fassung <https://annforsci.biomedcentral.com/articles/10.1186/s13595-022-01127-x>
-  Hindernis: frei, von Hand abrufbar (Open Access (CC BY 4.0), Verlagsserver mit Bot-Sperre). Wofür: Kohlenstoffbilanz bewirtschafteter gegen geschützter Wälder.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1186/s13595-022-01127-x.
-  Anmerkung: Seitenangabe ist Artikelnummer 17.
-  Suche: `"The role of wood harvest from sustainably managed forests in the carbon cycle" Schulze 2022` · Kennung: `schulze-2022-wood-harvest-carbon`
 
 ### Störungen: Käfer, Sturm, Dürre, Klima
 
@@ -1316,20 +1292,9 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: teilweise bestätigt – Jährliche Veröffentlichung belegt durch Drs. 7/9597 https://parldok.thueringer-landtag.de/ParlDok/dokument/96125/fragen_zu_einer_mitteilung_des_thueringer_ministeriums_fuer_umwelt_energie_und_naturschutz_vom_8_dezember_2023.pdf.
   Anmerkung: URL nicht ermittelt; vermutlich nach dem Muster des Berichts 2025 (umwelt.thueringen.de/fileadmin/Forst_und_Jagd_Fischerei/Forstwirtschaft/…). Bericht 2025 liegt als Steckbrief tmuenf-2025-waldzustandsbericht-thueringen vor.
   Suche: `Waldzustandsbericht 2024 Thüringen PDF` · Kennung: `tmil-2024-waldzustandsbericht`
-- **Wissenschaftlicher Beirat für Waldpolitik beim Bundesministerium für Ernährung und Landwirtschaft (WBW) (2019):** Stellungnahme des WBW zum Thema "Risikovorsorge und der Umgang mit Extremereignissen in der Forstwirtschaft". Berlin/Bonn.
-  URN urn:nbn:de:bund-ibib-bmel-7338 · DNB <https://d-nb.info/1266449760> · freie Fassung <https://nbn-resolving.org/urn:nbn:de:bund-ibib-bmel-7338>
-  Hindernis: frei, von Hand abrufbar (frei über Publikationsserver ibib (BMEL) und DNB-Archivkopie). Wofür: Instrumente der Risikovorsorge (Rücklagen, Versicherung, Krisenmanagement) nach Extremereignissen.
-  Nachweis: verifiziert – DNB https://d-nb.info/1266449760.
-  Anmerkung: Stand: Februar 2019. Bisher als „Gutachten“ geführt; es ist eine Stellungnahme. Weitere freie Kopie bei der NW-FVA (bauhus_2019_risikovorsorge_und_der.pdf).
-  Suche: `"Risikovorsorge und der Umgang mit Extremereignissen in der Forstwirtschaft" Wissenschaftlicher Beirat für Waldpolitik 2019` · Kennung: `wbw-2019-risikovorsorge`
 
 ### Wild, Jagd, Verbiss und Schäle
 
-- **Bonnot, Nadège C.; Couriot, Ophélie; Berger, Anne; Cagnacci, Francesca; Ciuti, Simone; De Groeve, Johannes E.; Gehr, Benedikt; Heurich, Marco; Kjellander, Petter; Kröschel, Max; Morellet, Nicolas; Sönnichsen, Leif; Hewison, A. J. Mark (2020):** Fear of the dark? Contrasting impacts of humans versus lynx on diel activity of roe deer across Europe. *Journal of Animal Ecology* 89(1): 132–145.
-  DOI [10.1111/1365-2656.13161](<https://doi.org/10.1111/1365-2656.13161>) · PMID 31799691 · Fundort <https://doi.org/10.1111/1365-2656.13161> · freie Fassung <https://hal.inrae.fr/hal-02609832v1>
-  Hindernis: frei, von Hand abrufbar (Autorenfassung im Repositorium HAL INRAE). Wofür: Tagesaktivität von Rehwild unter menschlichem Druck (Jagd) und Luchspräsenz.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/1365-2656.13161 ; Autorenliste PubMed https://pubmed.ncbi.nlm.nih.gov/31799691/.
-  Suche: `"Fear of the dark? Contrasting impacts of humans versus lynx on diel activity of roe deer" Bonnot 2020` · Kennung: `bonnot-2020-fear-of-the-dark`
 - **Freistaat Thüringen (zuständiges Ministerium) (2021):** Förderrichtlinie zur Unterstützung von Jagdausübungsberechtigten und Jagdhundehaltenden bei vorbeugenden Jagdmaßnahmen gegen die Afrikanische Schweinepest (FR-ASP-Jagd).
   Hindernis: frei, von Hand abrufbar (Landesportal thueringen.de mit Captcha (Link11)). Wofür: Regeln und Höhe der ASP-Aufwandspauschale für Schwarzwild.
   Nachweis: teilweise bestätigt – Thüringer Landtag Drs. 8/2210 (Antwort 4) https://parldok.thueringer-landtag.de/ParlDok/dokument/104425.
@@ -1360,12 +1325,6 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.3390/life16020261.
   Anmerkung: Steckbrief bijl-2026-mesokarnivoren-goldschakal-ungarn beruht nur auf der Zusammenfassung.
   Suche: `"Spatiotemporal Population Growth Patterns and Interactions Among Sympatric Central European Mesocarnivores" Bijl 2026` · Kennung: `bijl-2026-mesokarnivoren-goldschakal`
-- **Gleich, Egbert (2008):** Methodische Grenzen einer GPS-Telemetriestudie am Damwild im Biosphärenreservat Schorfheide-Chorin. *Beiträge zur Jagd- und Wildforschung* 33: 143–151.
-  ISSN 1436-3895 · freie Fassung <https://www.zobodat.at/pdf/Beitr-Jagd-Wildforschung_33_0143-0151.pdf>
-  Hindernis: frei, von Hand abrufbar (frei auf Zobodat; Archiv zeitweise mit Bot-Schutz). Wofür: Raumnutzung des Damwilds (Telemetrie).
-  Nachweis: teilweise bestätigt – Zobodat-Artikelverzeichnis der Reihe https://www.zobodat.at/publikation_series.php?q=Jagd-+und+Wildforschung.
-  Anmerkung: Bisher nur „Damwild-Telemetrie“ ohne Jahr; einziger passender Telemetriebeitrag zum Damwild im Artikelverzeichnis der Reihe. Zuordnung unsicher.
-  Suche: `"Methodische Grenzen einer GPS-Telemetriestudie am Damwild" Gleich 2008` · Kennung: `gleich-2008-damwild-telemetrie`
 - **Greinwald, Konrad; Treuter, Ludwig; Baumann, Yassine; Marinovic, Anna (2025):** European bison debarking is species-specific and influenced by bark chemistry. *Forest Ecology and Management* 597: 123116.
   DOI [10.1016/j.foreco.2025.123116](<https://doi.org/10.1016/j.foreco.2025.123116>) · ISSN 0378-1127 · Fundort <https://doi.org/10.1016/j.foreco.2025.123116> · freie Fassung <https://doi.org/10.1016/j.foreco.2025.123116>
   Hindernis: frei, von Hand abrufbar (Open Access beim Verlag (laut OpenAlex CC BY), automatischer Abruf verweigert (HTTP 403)). Wofür: Primärquelle zur baumartenspezifischen Wisent-Schäle.
@@ -1394,12 +1353,6 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – DNB https://d-nb.info/115468010X.
   Anmerkung: Online veröffentlicht 2018 (Qucosa); bisher als 2016 geführt (vermutlich Jahr der Promotion). Steckbrief michler-2016-waschbaer-populationsbiologie-mueritz beruht nur auf der Kurzfassung.
   Suche: `"Säugetierkundliche Freilandforschung zur Populationsbiologie des Waschbären" Michler` · Kennung: `michler-2018-waschbaer-populationsbiologie`
-- **Müller, Karl-Heinz; Klein, Mario (2007):** Verkehrsinfrastrukturell bedingte Zerschneidungsbelastung der thüringischen Rotwildeinstandsgebiete. *Beiträge zur Jagd- und Wildforschung* 32: 111–126.
-  ISSN 1436-3895 · freie Fassung <https://www.zobodat.at/pdf/Beitr-Jagd-Wildforschung_32_0111-0126.pdf>
-  Hindernis: frei, von Hand abrufbar (frei auf Zobodat; Archiv zeitweise mit Bot-Schutz). Wofür: Rotwild-Hegegemeinschaften und Rotwildeinstandsgebiete in Thüringen (Karte Stand 2006) und ihre Zerschneidung.
-  Nachweis: teilweise bestätigt – Zobodat-Artikelverzeichnis der Reihe https://www.zobodat.at/publikation_series.php?q=Jagd-+und+Wildforschung.
-  Anmerkung: Bisher nur „Rotwild-Hegegemeinschaften in Thüringen (2007)“; als passendster Beitrag des Bandes 32 (2007) gewählt, weil er die Gebiete der Thüringer Rotwild-Hegegemeinschaften kartiert. Daneben im selben Band: Neumann u. a., Raumnutzung des Rotwildes im Thüringer Wald (GPS-Telemetrie), S. 143–156.
-  Suche: `"Verkehrsinfrastrukturell bedingte Zerschneidungsbelastung der thüringischen Rotwildeinstandsgebiete" Müller Klein 2007` · Kennung: `mueller-2007-zerschneidung-rotwild-thueringen`
 - **Nieszała, Angelika; Klich, Daniel; Perzanowski, Kajetan; Januszczak, Maciej; Wołoszyn-Gałęza, Aleksandra; Olech, Wanda (2022):** Debarking intensity of European bison in the Bieszczady Mountains in relation to forest habitat features. *Forest Ecology and Management* 508: 120057.
   DOI [10.1016/j.foreco.2022.120057](<https://doi.org/10.1016/j.foreco.2022.120057>) · ISSN 0378-1127 · Fundort <https://doi.org/10.1016/j.foreco.2022.120057> · freie Fassung <https://doi.org/10.1016/j.foreco.2022.120057>
   Hindernis: frei, von Hand abrufbar (Open Access beim Verlag (laut OpenAlex CC BY), automatischer Abruf verweigert (HTTP 403)). Wofür: Wisent-Schäle in Karpaten-Buchenwäldern (Polen) als Vergleich zum Rothaargebirge.
@@ -1499,30 +1452,12 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Hindernis: frei, von Hand abrufbar (Open Access (CC BY 4.0)). Wofür: weitere begutachtete Knepp-Studie (Gebüschbiomasse unter Beweidung).
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1088/1748-9326/ae83cc.
   Suche: `"Rewilded scrubland as a carbon sink" Burrell 2026` · Kennung: `burrell-2026-knepp-gebuesch-biomasse`
-- **Castro Monzon, Federico; Rödel, Mark-Oliver; Ruland, Florian; Parra-Olea, Gabriela; Jeschke, Jonathan M. (2022):** Batrachochytrium salamandrivorans' Amphibian Host Species and Invasion Range. *EcoHealth* 19(4): 475–486.
-  DOI [10.1007/s10393-022-01620-9](<https://doi.org/10.1007/s10393-022-01620-9>) · ISSN 1612-9202 · Fundort <https://doi.org/10.1007/s10393-022-01620-9> · freie Fassung <https://doi.org/10.1007/s10393-022-01620-9>
-  Hindernis: frei, von Hand abrufbar (CC BY; PubMed Central mit Captcha, Verlagsfassung frei). Wofür: Wirtsarten und Ausbreitungsgebiet von Bsal (Volltext).
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10393-022-01620-9.
-  Anmerkung: Steckbrief castro-monzon-2022-bsal-wirte beruht nur auf der Zusammenfassung.
-  Suche: `"Batrachochytrium salamandrivorans' Amphibian Host Species and Invasion Range" Castro Monzon 2022` · Kennung: `castro-monzon-2022-bsal-wirte`
 - **Christensen, Morten (2004):** Wood-inhabiting Fungi as Indicators of Nature Value in European Beech Forests. In: Marchetti, Marco (Hrsg.): *Monitoring and Indicators of Forest Biodiversity in Europe – From Ideas to Operationality*. European Forest Institute, S. 229.
   freie Fassung <https://efi.int/sites/default/files/files/publication-bank/2018/proc51_net.pdf>
   Hindernis: frei, von Hand abrufbar (Tagungsband als freies PDF beim European Forest Institute; bisher als nicht frei geführt). Wofür: Primärquelle der europäischen Indikatorliste holzbewohnender Pilze alter Buchenwälder.
   Nachweis: teilweise bestätigt – Inhaltsverzeichnis EFI Proceedings 51 https://efi.int/sites/default/files/files/publication-bank/2018/proc51_net.pdf.
   Anmerkung: Inhaltsverzeichnis nennt nur „Christensen et al.“, Beginn S. 229; Mitautoren (üblich zitiert: Heilmann-Clausen, J.; Walleyn, R.; Adamčík, S.) und Endseite nicht bestätigt.
   Suche: `"Wood-inhabiting Fungi as Indicators of Nature Value in European Beech Forests" Christensen EFI Proceedings 51` · Kennung: `christensen-2004-indikatorpilze-buche`
-- **Großmann, Josef; Carlson, Lena; Kändler, Gerald; Pyttel, Patrick; Kleinschmit, Jörg R. G.; Bauhus, Jürgen (2023):** Evaluating retention forestry 10 years after its introduction in temperate forests regarding the provision of tree-related microhabitats and dead wood. *European Journal of Forest Research* 142(5): 1125–1147.
-  DOI [10.1007/s10342-023-01581-w](<https://doi.org/10.1007/s10342-023-01581-w>) · ISSN 1612-4669 · Fundort <https://doi.org/10.1007/s10342-023-01581-w> · freie Fassung <https://doi.org/10.1007/s10342-023-01581-w>
-  Hindernis: frei, von Hand abrufbar (Open Access (CC BY 4.0) beim Verlag; bisher irrtümlich als nicht frei geführt). Wofür: Wirkung von Habitatbaumgruppen/Alt- und Totholzkonzept auf Mikrohabitate und Totholz.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10342-023-01581-w.
-  Anmerkung: „Großmann u. a. (2023)“ ohne Titel angegeben; zugeordnet als passendste Arbeit zu Mikrohabitaten und Totholz (Unsicherheit der Zuordnung gering).
-  Suche: `"Evaluating retention forestry 10 years after its introduction" Großmann 2023` · Kennung: `grossmann-2023-retention-mikrohabitate`
-- **Klausnitzer, Bernhard (2012):** Rezension: Weigel, A. & Apfel, W. (2011): Käfer im Nationalpark Hainich. *Entomologische Nachrichten und Berichte* 56(2): 173.
-  freie Fassung <https://www.zobodat.at/pdf/EntBer_56_0173.pdf>
-  Hindernis: frei, von Hand abrufbar (frei auf Zobodat). Wofür: Einordnung der Hainich-Käfermonografie (Holzkäfer).
-  Nachweis: teilweise bestätigt – Zobodat https://www.zobodat.at/pdf/EntBer_56_0173.pdf.
-  Anmerkung: Zeitschrift heißt „Entomologische Nachrichten und Berichte“ (bisher „Entomologische Berichte“). Rezensent und Heft nach Suchtreffer, Rezensionstitel als Arbeitstitel. Die rezensierte Monografie selbst (Weigel & Apfel 2011) ist nicht Gegenstand dieses Eintrags.
-  Suche: `Entomologische Nachrichten und Berichte 56 173 Klausnitzer Käfer im Nationalpark Hainich` · Kennung: `klausnitzer-2012-rezension-hainich-kaefer`
 - **Lötters, S.; Wagner, N.; Albaladejo, G.; Böning, P.; Dalbeck, L.; Düssel, H.; Feldmeier, S.; Guschal, M.; Kirst, K.; Ohlhoff, D.; Preissler, K.; Reinhardt, T.; Schlüpmann, M.; Schulte, U.; Schulz, V.; Steinfartz, S.; Twietmeyer, S.; Veith, M.; Vences, M.; Wegge, J. (2020):** The amphibian pathogen Batrachochytrium salamandrivorans in the hotspot of its European invasive range: past – present – future. *Salamandra* 56(3): 173–188.
   freie Fassung <https://www.salamandra-journal.com/index.php/contents/2020-vol-56/1979-loetters-s-n-wagner-g-albaladejo-p-boening-l-dalbeck-h-duessel-s-feldmeier-m-guschal-k-kirst-d-ohl-hoff-k-preissler-t-reinhardt-m-schluepmann-u-schulte-v-schulz-s-steinfartz-s-twietmeyer-m-veith-m-vences-j-wegge>
   Hindernis: frei, von Hand abrufbar (Open-Access-Zeitschrift der DGHT; Artikelseite leitete beim Abruf auf die Startseite um). Wofür: Übersicht zu Bsal in Deutschland (Ausbreitung, Wirte, Folgen für den Feuersalamander).
@@ -1566,12 +1501,6 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: unbestätigt.
   Anmerkung: Arbeitstitel. Die Bodenrichtwertdienste selbst sind belegt (Steckbrief gdi-th-2026-boris-th-bodenrichtwerte), die Erläuterungsseite konnte wegen Captcha nicht gelesen werden.
   Suche: `BORIS-TH Erläuterungen Bodenrichtwerte forstwirtschaftliche Flächen Thüringen Gutachterausschuss` · Kennung: `gutachterausschuesse-th-laufend-forstliche-bodenrichtwerte`
-- **Müller, Niclas; Franz, Kristin; Seintsch, Björn (2024):** Testbetriebsnetz Forst des BMEL: Grundlagen, Status Quo und zukünftiger Informationsbedarf. Thünen-Institut, Braunschweig. (Thünen Working Paper 254).
-  DOI [10.3220/WP1733128022000](<https://doi.org/10.3220/WP1733128022000>) · DNB <https://d-nb.info/1350610917> · freie Fassung <https://doi.org/10.3220/WP1733128022000>
-  Hindernis: frei, von Hand abrufbar (frei beim Thünen-Institut). Wofür: Grundlagen des Testbetriebsnetzes Forst für Betriebskennzahlen.
-  Nachweis: verifiziert – DNB https://d-nb.info/1350610917.
-  Anmerkung: Inhalt passt nicht zu „Wasser- und Moormaßnahmen“; der Punkt stammt laut Projektnotiz aus der Recherche „Betrieb und Menschen“. Das Werk ist frei (bisher „nicht frei zugänglich“).
-  Suche: `"Testbetriebsnetz Forst des BMEL" Thünen Working Paper 254` · Kennung: `mueller-2024-testbetriebsnetz-forst`
 - **Statistisches Bundesamt (Destatis) (o. J.):** GENESIS-Online, Tabellen 61231: Erzeugerpreisindizes für Rohholz aus den Staatsforsten, lange Reihe (Jahreswerte seit Beginn der Erhebung).
   freie Fassung <https://www-genesis.destatis.de/datenbank/online/statistic/61231/table/61231-0001>
   Hindernis: frei, von Hand abrufbar (Abruf über die REST-Schnittstelle mit Gastzugang abgelehnt (keine Berechtigung); Tabelle von Hand über die Weboberfläche oder mit kostenloser Registrierung abrufen). Wofür: Deflationierte Holzpreisreihe seit den 1950er- bis 1970er-Jahren, um die Behauptung „Holzpreis real stark gefallen“ für Deutschland zu prüfen (FC-V23) und den Preistrend der Simulation zu eichen.
@@ -1589,18 +1518,6 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: teilweise bestätigt – ThüringenForst, Forstförderung https://www.thueringenforst.de/angebote-produkte/forstamtsservice/forstfoerderung.
   Anmerkung: In Kraft 1.1.2021 bis 31.12.2023. Steckbrief tmil-2021-frl-forst beruht auf einer gelesenen PDF-Fassung des Richtlinientextes; benötigt wird nur die amtliche Staatsanzeiger-Fundstelle. Nachfolger: Fassung vom 1.4.2023 und vom 29.7.2025 (Steckbrief tmuenf-2025-frl-forst).
   Suche: `"Thüringer Richtlinie zur Förderung forstwirtschaftlicher Maßnahmen" Staatsanzeiger 1/2021 S. 27` · Kennung: `tmil-2021-frl-forst`
-- **Thüringer Ministerium für Infrastruktur und Landwirtschaft (TMIL) (2024):** Thüringer Landesprogramm zur Bewältigung der Folgen von Extremwetterereignissen im Wald: Konsolidierte Fassung.
-  freie Fassung <https://umwelt.thueringen.de/fileadmin/Forst_und_Jagd_Fischerei/Forstwirtschaft/Waldbesitzer/Thueringer_Landesprogramm_Wald_bf.pdf>
-  Hindernis: frei, von Hand abrufbar (Landesportal thueringen.de mit Captcha (Link11)). Wofür: Förderung der Schadensbewältigung nach Extremwetter im Thüringer Wald.
-  Nachweis: verifiziert – ThüringenForst, Forstförderung https://www.thueringenforst.de/angebote-produkte/forstamtsservice/forstfoerderung.
-  Anmerkung: Konsolidierte Fassung in Kraft seit 26.06.2024, veröffentlicht im Thüringer Staatsanzeiger Nr. 30/2024 (Seiten nicht ermittelt). Seit dem Hinweisschreiben des TMUENF vom 05.02.2026 keine Antragsstichtage mehr für Maßnahme E der FRL Forst 2025.
-  Suche: `"Thüringer Landesprogramm zur Bewältigung der Folgen von Extremwetterereignissen im Wald" ThürStAnz 30/2024` · Kennung: `tmil-2024-landesprogramm-extremwetter`
-- **Thüringer Ministerium für Infrastruktur und Landwirtschaft (TMIL) (2024):** Richtlinie zur Förderung von Waldumweltmaßnahmen (Erhaltung und Entwicklung von Waldflächen mit besonderem Naturschutzwert) vom 24. Januar 2024, mit Anlagen 1–3.
-  freie Fassung <https://umwelt.thueringen.de/fileadmin/Forst_und_Jagd_Fischerei/Forstwirtschaft/Waldbesitzer/Richtlinie_WUM_2024.pdf>
-  Hindernis: frei, von Hand abrufbar (Landesportal thueringen.de mit Captcha (Link11)). Wofür: Fördersätze der Thüringer Waldumweltmaßnahmen (Anlage 3).
-  Nachweis: verifiziert – ThüringenForst, Forstförderung https://www.thueringenforst.de/angebote-produkte/forstamtsservice/forstfoerderung; Förderdatenbank https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Thueringen/waldumweltmassnahmen.html.
-  Anmerkung: Genauer amtlicher Titel nicht bestätigt (Förderdatenbank: „Förderrichtlinie Waldumweltmaßnahmen“). Steckbrief foerderdatenbank-2026-waldumweltmassnahmen-thueringen enthält den Richtlinientext Nr. 1–12 ohne die Anlagen 1–3; benötigt werden vor allem die Anlagen. Der Richtlinientext (Nr. 1–11) ist ausgewertet. Es fehlen die Anlagen 1–3, vor allem Anlage 3 mit den Fördersätzen, und Nr. 12.
-  Suche: `Thüringen Richtlinie Waldumweltmaßnahmen 24.01.2024 Richtlinie_WUM_2024.pdf` · Kennung: `tmil-2024-richtlinie-waldumweltmassnahmen`
 - **Thüringer Ministerium für Landwirtschaft, Forsten, Umwelt und Naturschutz (oberste Forstbehörde) (2012):** Verwaltungsvorschrift „Landeseinheitliche Kennzeichnung von Erholungswegen im Wald und in der freien Landschaft“.
   Fundort <https://dinmedia.de/en/administrative-provision/erholungswegkennzvv-th/154670786>
   Hindernis: frei, von Hand abrufbar (Thüringer Staatsanzeiger Nr. 22/2012, S. 701 ff.; Auszug im Praxisleitfaden des Wirtschaftsministeriums). Wofür: Kennzeichnung von Erholungswegen im Wald.
