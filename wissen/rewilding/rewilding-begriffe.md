@@ -2,9 +2,9 @@
 titel: Rewilding, Prozessschutz, Wildnis – Begriffe und Abgrenzungen
 thema: rewilding
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-21
 geltung: Europa, Deutschland
-quellen: [perino-2019-rewilding, rewilding-europe-2026-prinzipien, bundesregierung-2007-nbs, bundesregierung-2024-nbs-2030, bmuv-2024-frl-klimawildnis, thuernphg-1997-hainich, smul-2023-koenigsbruecker-heide]
+quellen: [bmu-bfn-2018-qualitaetskriterien-wildnisgebiete, perino-2019-rewilding, rewilding-europe-2026-prinzipien, bundesregierung-2007-nbs, bundesregierung-2024-nbs-2030, bmuv-2024-frl-klimawildnis, thuernphg-1997-hainich, smul-2023-koenigsbruecker-heide]
 ---
 
 # Rewilding, Prozessschutz, Wildnis – Begriffe und Abgrenzungen
@@ -25,7 +25,7 @@ Zentral ist die Unterscheidung von *wildness* (Eigenständigkeit natürlicher Pr
 
 **Rewilding-Europe-Prinzipien.** Das Netzwerk Rewilding Europe (Verband, Selbstdarstellung) formuliert elf Grundsätze, unter anderem „die Natur führen lassen“ ohne festen Endzustand, Arbeiten im großen Maßstab, Berücksichtigung lokaler Kultur und Wirtschaft sowie den Aufbau naturbasierter Einkommensquellen [rewilding-europe-2026-prinzipien]. Der Akzent auf Wirtschaft und Hoffnung unterscheidet die Verbandssicht von der ökologischen Prozessdefinition der Fachliteratur.
 
-**Wildnis und Wildnisgebiet (amtlich).** Die NBS 2030 versteht unter Wildnisgebieten ausreichend große, weitgehend unzerschnittene, nutzungsfreie Gebiete, die einen vom Menschen unbeeinflussten Ablauf natürlicher Prozesse dauerhaft gewährleisten; großflächige Gebiete über 1.000 ha seien in Deutschland nur begrenzt möglich, kleinere Flächen zählen ergänzend [bundesregierung-2024-nbs-2030, S. 23]. Schon die NBS 2007 nannte als typische Kulissen Bergbaufolgelandschaften, ehemalige Truppenübungsplätze, Fließgewässer, Küsten, Moore und Hochgebirge und sprach von „neuer Wildnis“ auf aufgegebenen Nutzflächen [bundesregierung-2007-nbs, S. 22]. Die IUCN-Schutzgebietskategorie Ib („Wildnisgebiet“) verlangt laut sächsischem Umweltministerium Größe, ungestörte Prozesse und Freiheit von Siedlung und Infrastruktur [smul-2023-koenigsbruecker-heide, S. 2].
+**Wildnis und Wildnisgebiet (amtlich).** Die NBS 2030 versteht unter Wildnisgebieten ausreichend große, weitgehend unzerschnittene, nutzungsfreie Gebiete, die einen vom Menschen unbeeinflussten Ablauf natürlicher Prozesse dauerhaft gewährleisten; großflächige Gebiete über 1.000 ha seien in Deutschland nur begrenzt möglich, kleinere Flächen zählen ergänzend [bundesregierung-2024-nbs-2030, S. 23]. Schon die NBS 2007 nannte als typische Kulissen Bergbaufolgelandschaften, ehemalige Truppenübungsplätze, Fließgewässer, Küsten, Moore und Hochgebirge und sprach von „neuer Wildnis“ auf aufgegebenen Nutzflächen [bundesregierung-2007-nbs, S. 22]. Die Qualitätskriterien von BMU und BfN (2018) machen daraus ein Prädikat, keinen neuen Schutzgebietstyp: in der Regel mindestens 1.000 ha (Auen, Moore, Küsten 500 ha; ausnahmsweise 500–1.000 ha in Wäldern, ehemaligen Militärflächen und Bergbaufolgelandschaften), nach höchstens 10, ausnahmsweise 30 Jahren nur noch natürliche Prozesse, keine herkömmliche Jagd, keine Fischerei, keine dauerhaften Siedlungen [bmu-bfn-2018-qualitaetskriterien-wildnisgebiete, S. 2–6]. Die IUCN-Schutzgebietskategorie Ib („Wildnisgebiet“) verlangt laut sächsischem Umweltministerium Größe, ungestörte Prozesse und Freiheit von Siedlung und Infrastruktur [smul-2023-koenigsbruecker-heide, S. 2].
 
 **Prozessschutz.** Gemeint ist ein Schutzziel, bei dem nicht ein bestimmter Zustand (etwa eine Art oder ein Biotop), sondern der ungesteuerte Ablauf natürlicher Prozesse geschützt wird. Die NBS 2030 unterscheidet „Prozessschutzgebiete“ (Nationalparke, nutzungsfreie Waldschutzgebiete) von streng geschützten Gebieten mit nutzungsabhängigen Lebensräumen, die aktives Management brauchen (z. B. Kalk-Magerrasen) [bundesregierung-2024-nbs-2030, S. 22]. Die Förderrichtlinie KlimaWildnis spricht gleichbedeutend von „eigendynamischer Entwicklung“ und verlangt, die „Naturschutzziele im Sinne des Prozessschutzes“ im Grundbuch zu sichern [bmuv-2024-frl-klimawildnis, Nr. 1.2 und 4.7].
 
@@ -53,4 +53,3 @@ Ein Flächenstatus „Prozessschutz/NWE“ sollte als eigener Zustand mit Nutzun
 ## Offene Fragen
 
 - Amtliche Definitionen von „Naturwaldreservat“ und „Stilllegung“ (Bund, Thüringen) sind noch zu belegen.
-- Die BMU/BfN-Qualitätskriterien für Wildnisgebiete (2018) konnten nicht heruntergeladen werden.

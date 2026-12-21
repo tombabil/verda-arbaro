@@ -2,9 +2,9 @@
 titel: Mast und Jahreslauf im Wald – Buchen- und Eichenmast, Folgen für Tiere und Verjüngung, phänologische Daten für Thüringen
 thema: arten
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringen (Phänologie, eigene Auswertung DWD); Mast: Sachsen-Anhalt, Deutschland, Mittel- und Nordeuropa
-quellen: [dwd-2026-phaenologie-jahresmelder, nwfva-2024-waldzustandsbericht-st, nussbaumer-2016-mastjahre-europa, hacket-pain-2021-mast-klimawandel, szymkowiak-2026-buchenmast-duerre, foest-2024-mastzusammenbruch-buche, reil-2015-buchenmast-roetelmaus, lanz-godt-2018-klimwald-wildbiologie, bmleh-2026-wze-2025, gethoeffer-2023-gewicht-bachen]
+quellen: [nussbaumer-2020-hitze-buchenmast, dwd-2026-phaenologie-jahresmelder, nwfva-2024-waldzustandsbericht-st, nussbaumer-2016-mastjahre-europa, hacket-pain-2021-mast-klimawandel, szymkowiak-2026-buchenmast-duerre, foest-2024-mastzusammenbruch-buche, reil-2015-buchenmast-roetelmaus, lanz-godt-2018-klimwald-wildbiologie, bmleh-2026-wze-2025, gethoeffer-2023-gewicht-bachen]
 ---
 
 # Mast und Jahreslauf im Wald
@@ -98,7 +98,7 @@ Kennzahlen in `../zahlen/lebewelt.json`, Kennungen `lw-mast-*` und `lw-phaeno-*`
 
 ## Streitpunkte
 
-- **Hitze als „Veto“ oder nicht:** Eine Schweizer Studie (Nussbaumer et al. 2020, nicht gelesen) wird so zitiert, dass extreme Sommerhitze und Trockenheit zum frühen Abwurf der Früchte führen können; die europaweite Auswertung von 221 Reihen fand dagegen keine Minderung der Samenmenge durch Sommertrockenheit, auch nicht 2003, 2018 und 2022 [szymkowiak-2026-buchenmast-duerre, Results]. Für die Simulation gilt hier die größere Studie; der Widerspruch bleibt offen.
+- **Hitze als „Veto“ oder nicht:** Auf zwei von drei Schweizer Langzeitflächen brach die Buche in fünf Jahren (2002, 2003, 2006, 2018) die Fruchtbildung trotz starker Blüte ab; diese Sommer waren im Juni–Juli um 1,5 °C wärmer und um 45 % trockener als im Mittel. Die Autoren nennen drei Störfaktoren der Mast: Spätfrost zur Blüte, lange Frühjahrsregen und extreme Sommerhitze mit Trockenheit [nussbaumer-2020-hitze-buchenmast, S. 1–2, 4–5]. Die Stichprobe ist klein (5 gegen 5 Jahre). Die europaweite Auswertung von 221 Reihen fand dagegen keine Minderung der Samenmenge durch Sommertrockenheit, auch nicht 2003, 2018 und 2022 [szymkowiak-2026-buchenmast-duerre, Results]. Beides kann zugleich zutreffen, wenn der Abbruch örtlich auftritt, sich im großräumigen Mittel aber nicht zeigt (eigene Einordnung). Für die Simulation gilt als Grundregel die größere Studie; ein örtlicher Abbruch in extremen Hitze-Dürre-Sommern kann als seltenes Ereignis ergänzt werden. Der Widerspruch ist nicht aufgelöst.
 - **Mehr Mast = mehr Verjüngung?** Häufigere Mast erhöht die Samenmenge, doch eine geringere Schwankung zwischen den Jahren kann die Menge keimfähiger, nicht gefressener Samen senken [foest-2024-mastzusammenbruch-buche, Zusammenfassung].
 - **Langfristiger Trend:** Lange Rekonstruktionen zeigen auch frühere Jahrzehnte mit hoher Masthäufigkeit (z. B. 2,6 Jahre 1843–1862) [nussbaumer-2016-mastjahre-europa, S. 20–21; hacket-pain-2021-mast-klimawandel, Abschnitt Frequency].
 

@@ -390,10 +390,10 @@
     "einheit": "m³/ha",
     "bezugsjahr": 2010,
     "geltung": "Europa",
-    "quelle": "kraus-krumm-2013-integrative-ansaetze",
-    "fundstelle": "S. 94, Tab. 6 S. 95",
-    "status": "umstritten",
-    "anmerkung": "nach Müller & Bütler 2010; Menge vs. Vielfalt der Totholzformen umstritten"
+    "quelle": "mueller-2010-totholz-schwellen",
+    "fundstelle": "S. 981 (Abstract); S. 983, Abb. 2",
+    "status": "belegt",
+    "anmerkung": "Gipfel der Häufigkeitsverteilung von 36 europäischen Schwellenwerten (Gesamttotholz); Einzelwerte reichen 10–150 m³/ha. Menge und Vielfalt der Totholzformen sind in den Daten eng korreliert und beobachtend nicht trennbar (S. 983); früher über kraus-krumm-2013-integrative-ansaetze S. 94–95 geführt, am Original bestätigt"
   },
   {
     "id": "totholz-schwelle-bergmischwald",
@@ -405,10 +405,10 @@
     "einheit": "m³/ha",
     "bezugsjahr": 2010,
     "geltung": "Europa",
-    "quelle": "kraus-krumm-2013-integrative-ansaetze",
-    "fundstelle": "S. 94, Tab. 6 S. 95",
-    "status": "umstritten",
-    "anmerkung": "nach Müller & Bütler 2010"
+    "quelle": "mueller-2010-totholz-schwellen",
+    "fundstelle": "S. 981 (Abstract); S. 983, Abb. 2",
+    "status": "belegt",
+    "anmerkung": "Gipfel der Häufigkeitsverteilung von 36 europäischen Schwellenwerten (Gesamttotholz); Einzelwerte reichen 10–150 m³/ha. Menge und Vielfalt der Totholzformen sind in den Daten eng korreliert und beobachtend nicht trennbar (S. 983); früher über kraus-krumm-2013-integrative-ansaetze S. 94–95 geführt, am Original bestätigt"
   },
   {
     "id": "totholz-schwelle-boreal",
@@ -420,10 +420,10 @@
     "einheit": "m³/ha",
     "bezugsjahr": 2010,
     "geltung": "Europa",
-    "quelle": "kraus-krumm-2013-integrative-ansaetze",
-    "fundstelle": "S. 94, Tab. 6 S. 95",
-    "status": "umstritten",
-    "anmerkung": "nach Müller & Bütler 2010"
+    "quelle": "mueller-2010-totholz-schwellen",
+    "fundstelle": "S. 981 (Abstract); S. 983, Abb. 2",
+    "status": "belegt",
+    "anmerkung": "Gipfel der Häufigkeitsverteilung von 36 europäischen Schwellenwerten (Gesamttotholz); Einzelwerte reichen 10–150 m³/ha. Menge und Vielfalt der Totholzformen sind in den Daten eng korreliert und beobachtend nicht trennbar (S. 983); früher über kraus-krumm-2013-integrative-ansaetze S. 94–95 geführt, am Original bestätigt"
   },
   {
     "id": "totholz-voegel-tiefland",
@@ -488,11 +488,12 @@
     "groesse": "Totholz-Schwellenwert für Höhlenbrüter",
     "wert": 141,
     "einheit": "m³/ha",
-    "bezugsjahr": 2008,
-    "geltung": "Europa (Moning & Müller 2008)",
-    "quelle": "kraus-krumm-2013-integrative-ansaetze",
-    "fundstelle": "S. 95",
-    "status": "belegt"
+    "bezugsjahr": 2010,
+    "geltung": "Bayerischer Wald, montaner Bergmischwald (Flächen mit abgestorbenem Altbestand)",
+    "quelle": "mueller-2010-totholz-schwellen",
+    "fundstelle": "Tab. 1, S. 985",
+    "status": "umstritten",
+    "anmerkung": "Müller & Bütler (Tab. 1) und das EFI-Buch schreiben den Wert Moning & Müller 2008 zu; diese Arbeit enthält ihn nicht, dort zeigte keine Vogelart eine positive Totholzschwelle (moning-2008-schwellen-avifauna, S. 1206). Nachvollziehbar belegt ist er im Projektbericht moning-mueller-2010-schluesselwerte-bergmischwald, S. 26 (Totholz und Licht gekoppelt), siehe as-hoehlenbrueter-schwelle-totholz-licht; kein Zielwert für geschlossene Wälder"
   },
   {
     "id": "totholz-anspruchsvolle-arten",
@@ -508,18 +509,19 @@
   },
   {
     "id": "totholz-antrodiella-citrinella",
-    "groesse": "Totholzmenge, ab der Antrodiella citrinella nachgewiesen wurde",
+    "groesse": "Totholzschwelle für das Vorkommen von Antrodiella citrinella (0,1-ha-Flächen)",
+    "wert": 144,
     "spanne": [
-      100,
-      140
+      134,
+      224
     ],
     "einheit": "m³/ha",
     "bezugsjahr": 2010,
-    "geltung": "Mitteleuropa (Bässler & Müller 2010)",
-    "quelle": "kraus-krumm-2013-integrative-ansaetze",
-    "fundstelle": "S. 26, 95, 109",
-    "status": "umstritten",
-    "anmerkung": "im Buch uneinheitlich: ca. 140 (S. 26), über 120 (S. 95), über 100 (S. 109)"
+    "geltung": "Nationalpark Bayerischer Wald, montane Fichten-Tannen-Buchenwälder (290 Flächen)",
+    "quelle": "baessler-2010-antrodiella-citrinella",
+    "fundstelle": "S. 131–132, Abb. 2",
+    "status": "belegt",
+    "anmerkung": "Wert = Schwelle, Spanne = 95-%-Vertrauensbereich. Unterhalb der Schwelle kommt die Art seltener, aber nicht gar nicht vor (S. 132). Früher als 100–140 nach kraus-krumm-2013-integrative-ansaetze (dort uneinheitlich ca. 140 / über 120 / über 100); Müller & Bütler 2010 nennen 123 (Tab. 1, S. 985) bzw. über 120 (S. 989)"
   },
   {
     "id": "totholz-netz-bestaende",
@@ -711,17 +713,18 @@
   },
   {
     "id": "buche-kritisches-alter-submontan",
-    "groesse": "Kritisches Bestandesalter Buche für Flechten, Mollusken, Vögel (submontan)",
+    "groesse": "Kritisches Bestandesalter Buche für Mollusken und Vögel (submontan)",
     "spanne": [
       100,
       170
     ],
     "einheit": "Jahre",
     "bezugsjahr": 2009,
-    "geltung": "Buchenwälder (Moning & Müller 2009)",
-    "quelle": "kraus-krumm-2013-integrative-ansaetze",
-    "fundstelle": "S. 90",
-    "status": "belegt"
+    "geltung": "Steigerwald, submontane Buchen-Eichenwälder 420–520 m",
+    "quelle": "moning-2009-bestandesalter-buche",
+    "fundstelle": "S. 922 (Abstract); S. 925, Abb. 1",
+    "status": "belegt",
+    "anmerkung": "Vögel 99 Jahre, Mollusken 170 Jahre (Abb. 1); Flechten submontan nicht ausgewertet; früher über kraus-krumm-2013-integrative-ansaetze S. 90"
   },
   {
     "id": "buche-kritisches-alter-montan",
@@ -732,10 +735,11 @@
     ],
     "einheit": "Jahre",
     "bezugsjahr": 2009,
-    "geltung": "Buchenwälder (Moning & Müller 2009)",
-    "quelle": "kraus-krumm-2013-integrative-ansaetze",
-    "fundstelle": "S. 90",
-    "status": "belegt"
+    "geltung": "Nationalpark Bayerischer Wald, montane Bergmischwälder 650–1150 m",
+    "quelle": "moning-2009-bestandesalter-buche",
+    "fundstelle": "S. 922 (Abstract); S. 925–926, Abb. 1–2",
+    "status": "belegt",
+    "anmerkung": "Vögel 210, Mollusken 210, Flechten 220 Jahre (Abb. 1); Rote-Liste-Mollusken 160 (Abb. 2); früher über kraus-krumm-2013-integrative-ansaetze S. 90"
   },
   {
     "id": "gamma-vielfalt-vorteil-altersklassenwald",
@@ -1357,5 +1361,206 @@
     "fundstelle": "S. 1–2",
     "status": "belegt",
     "anmerkung": "1980: 0"
+  },
+  {
+    "id": "totholz-pilzgemeinschaft-wechsel",
+    "groesse": "Totholzmenge, bei der sich die Zusammensetzung der Holzpilzgemeinschaft sprunghaft ändert",
+    "wert": 81,
+    "spanne": [
+      43,
+      81
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2010,
+    "geltung": "Buchen-Eichenwälder, 69 Flächen à 0,1 ha (Beispielauswertung mit Daten von Müller et al. 2007)",
+    "quelle": "mueller-2010-totholz-schwellen",
+    "fundstelle": "S. 988, Abb. 4",
+    "status": "belegt",
+    "anmerkung": "Spanne = 95-%-Vertrauensbereich der Schwelle (bedingter Entscheidungsbaum mit Bootstrap)"
+  },
+  {
+    "id": "totholz-netz-spanne-mueller-buetler",
+    "groesse": "Empfohlene Totholzmenge in einem Netz von Beständen (Gipfel 20–50, Spanne 20–70)",
+    "spanne": [
+      20,
+      70
+    ],
+    "einheit": "m³/ha",
+    "bezugsjahr": 2010,
+    "geltung": "Europa",
+    "quelle": "mueller-2010-totholz-schwellen",
+    "fundstelle": "S. 989–990",
+    "status": "belegt",
+    "anmerkung": "Gegenstück zu totholz-netz-bestaende (EFI-Buch, 20–50); Netz von Beständen mit diesen Mengen statt gleichmäßig niedriger Mittelwert"
+  },
+  {
+    "id": "voegel-bergmischwald-altersschwelle-empfehlung",
+    "groesse": "Mindestalter eines Teils der Bestände für Höhlenbrüter und Altholzvögel im Bergmischwald",
+    "spanne": [
+      200,
+      220
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2008,
+    "geltung": "Nationalpark Bayerischer Wald, 655–1420 m",
+    "quelle": "moning-2008-schwellen-avifauna",
+    "fundstelle": "S. 1198 (Abstract); Tab. 2 S. 1203; S. 1206",
+    "status": "belegt",
+    "anmerkung": "Artschwellen: Hohltaube, Blaumeise 200; Waldbaumläufer 210; Kleiber, Waldkauz 220; Zwergschnäpper 300 Jahre"
+  },
+  {
+    "id": "voegel-bergmischwald-laubholz-mindestanteil",
+    "groesse": "Mindestdeckung Laubholz für Laubwaldvögel im Bergmischwald",
+    "wert": 60,
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Nationalpark Bayerischer Wald",
+    "quelle": "moning-2008-schwellen-avifauna",
+    "fundstelle": "S. 1198 (Abstract); Tab. 2 S. 1203",
+    "status": "belegt",
+    "anmerkung": "Artschwellen 54–64 % (Kernbeißer, Waldlaubsänger, Blaumeise, Kleiber); in Teilbeständen, die höchstens wenige Kilometer auseinanderliegen"
+  },
+  {
+    "id": "voegel-bergmischwald-kronenoeffnung",
+    "groesse": "Spannweite der Kronenöffnung, die im Landschaftsmosaik vorhanden sein sollte",
+    "spanne": [
+      5,
+      70
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Nationalpark Bayerischer Wald",
+    "quelle": "moning-2008-schwellen-avifauna",
+    "fundstelle": "S. 1206",
+    "status": "belegt"
+  },
+  {
+    "id": "antrodiella-besiedlung-verzoegerung",
+    "groesse": "Zeit nach dem Absterben der Bäume bis zur Besiedlung durch Antrodiella citrinella (Beginn)",
+    "wert": 6,
+    "einheit": "Jahre",
+    "bezugsjahr": 2010,
+    "geltung": "Nationalpark Bayerischer Wald",
+    "quelle": "baessler-2010-antrodiella-citrinella",
+    "fundstelle": "S. 131–132",
+    "status": "belegt",
+    "anmerkung": "Sättigung nach etwa 10 Jahren; stets zusammen mit Fomitopsis pinicola (Schwelle etwa 180 Fruchtkörper/ha)"
+  },
+  {
+    "id": "trem-buche-bhd-schwelle-gross",
+    "groesse": "Brusthöhendurchmesser, ab dem praktisch jede Buche Mikrohabitate trägt",
+    "wert": 89,
+    "einheit": "cm",
+    "bezugsjahr": 2012,
+    "geltung": "Pyrenäen, ungenutzte Buchen-Tannenwälder",
+    "quelle": "larrieu-2012-mikrohabitate-buche-tanne",
+    "fundstelle": "S. 1433; Tab. 5 S. 1442",
+    "status": "belegt",
+    "anmerkung": "weitere Schwellen 42, 60, 73 cm; Anteil Buchen mit Mikrohabitat ab 89 cm: 99 %"
+  },
+  {
+    "id": "trem-tanne-bhd-schwelle",
+    "groesse": "Brusthöhendurchmesser, ab dem Tannen deutlich mehr Mikrohabitate tragen",
+    "wert": 99,
+    "einheit": "cm",
+    "bezugsjahr": 2012,
+    "geltung": "Pyrenäen, ungenutzte Buchen-Tannenwälder",
+    "quelle": "larrieu-2012-mikrohabitate-buche-tanne",
+    "fundstelle": "S. 1433, 1439; Tab. 5 S. 1442",
+    "status": "belegt",
+    "anmerkung": "Anteil Tannen mit Mikrohabitat ab 99 cm: 70 %"
+  },
+  {
+    "id": "trem-nutzung-ab-50cm-verlust",
+    "groesse": "Rückgang der Mikrohabitate je ha bei Nutzung aller Bäume ab 50 cm",
+    "wert": 48,
+    "einheit": "%",
+    "bezugsjahr": 2012,
+    "geltung": "Pyrenäen, ungenutzte Buchen-Tannenwälder",
+    "quelle": "larrieu-2012-mikrohabitate-buche-tanne",
+    "fundstelle": "S. 1439, 1443",
+    "status": "belegt"
+  },
+  {
+    "id": "trem-dichte-referenz-tiefland-buche",
+    "groesse": "Mikrohabitate je ha in seit über 100 Jahren ungenutzten Tiefland-Buchenwäldern",
+    "wert": 250,
+    "einheit": "Mikrohabitate/ha",
+    "bezugsjahr": 2008,
+    "geltung": "Nordostdeutschland (Brandenburg, Mecklenburg-Vorpommern), 2 Referenzbestände",
+    "quelle": "winter-2008-mikrohabitate-buche",
+    "fundstelle": "S. 1251, 1257",
+    "status": "belegt",
+    "anmerkung": "etwa; bewirtschaftete Bestände weniger als die Hälfte; Referenz fast 7, bewirtschaftet etwa 2 von 20 Typen je 500-m²-Fläche"
+  },
+  {
+    "id": "trem-typologie-typen",
+    "groesse": "Zahl der Baummikrohabitat-Typen in der Standardtypologie (7 Formen, 15 Gruppen)",
+    "wert": 47,
+    "einheit": "Typen",
+    "bezugsjahr": 2018,
+    "geltung": "gemäßigte und mediterrane Wälder Europas",
+    "quelle": "larrieu-2018-mikrohabitat-typologie",
+    "fundstelle": "S. 194, 198",
+    "status": "belegt"
+  },
+  {
+    "id": "artenzahl-ungenutzt-gegen-genutzt-gesamt",
+    "groesse": "Mittlerer Mehrwert an Arten in ungenutzten gegenüber genutzten Wäldern (alle Gruppen)",
+    "wert": 6.8,
+    "einheit": "%",
+    "bezugsjahr": 2010,
+    "geltung": "Europa, Metaanalyse 49 Studien",
+    "quelle": "paillet-2010-metaanalyse-genutzt-ungenutzt",
+    "fundstelle": "S. 105; Tab. 2 S. 106",
+    "status": "belegt",
+    "anmerkung": "Moose +21,0, Flechten +8,6, Laufkäfer +29,8, Totholzkäfer +17,5, Pilze +17,5 % in ungenutzten Wäldern; Gefäßpflanzen +12,7 % in genutzten (knapp nicht signifikant)"
+  },
+  {
+    "id": "artenzahl-ungenutzt-zeit-bis-vorteil",
+    "groesse": "Zeit seit Nutzungsaufgabe, ab der ungenutzte Wälder im Mittel artenreicher sind",
+    "wert": 20,
+    "einheit": "Jahre",
+    "bezugsjahr": 2010,
+    "geltung": "Europa, Metaanalyse",
+    "quelle": "paillet-2010-metaanalyse-genutzt-ungenutzt",
+    "fundstelle": "S. 106–107, Abb. 2, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "etwa; aus der Regressionsgeraden über alle Gruppen; Totholzkäfer in ungenutzten Wäldern durchgehend artenreicher"
+  },
+  {
+    "id": "urwaldreliktkaefer-mitteleuropa",
+    "groesse": "Zahl der Urwaldreliktkäferarten Mitteleuropas (Kategorie 1: 60, Kategorie 2: 108)",
+    "wert": 168,
+    "einheit": "Arten",
+    "bezugsjahr": 2018,
+    "geltung": "Mitteleuropa",
+    "quelle": "eckelt-2018-urwaldreliktkaefer",
+    "fundstelle": "S. 15, 17",
+    "status": "belegt"
+  },
+  {
+    "id": "urwaldreliktkaefer-deutschland",
+    "groesse": "Urwaldreliktkäferarten mit Nachweis in Deutschland",
+    "wert": 136,
+    "einheit": "Arten",
+    "bezugsjahr": 2018,
+    "geltung": "Deutschland",
+    "quelle": "eckelt-2018-urwaldreliktkaefer",
+    "fundstelle": "S. 19",
+    "status": "belegt",
+    "anmerkung": "12,5 % davon nur mit Nachweisen vor 1965"
+  },
+  {
+    "id": "totholzkaefer-sonne-schatten-experiment-arten",
+    "groesse": "Totholzkäferarten im Besonnungs-Totholz-Experiment (3 Jahre, 190 Flächen)",
+    "wert": 477,
+    "einheit": "Arten",
+    "bezugsjahr": 2016,
+    "geltung": "Nationalpark Bayerischer Wald",
+    "quelle": "seibold-2016-mikroklima-totholzkaefer",
+    "fundstelle": "S. 937",
+    "status": "belegt",
+    "anmerkung": "101.416 Individuen, 68 Rote-Liste-Arten; sonnige Flächen arten- und individuenreicher"
   }
 ]

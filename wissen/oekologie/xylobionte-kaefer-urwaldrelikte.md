@@ -2,9 +2,9 @@
 titel: Xylobionte Käfer und Urwaldreliktarten
 thema: oekologie
 status: belegt
-stand: 2026-12-19
-geltung: Deutschland (Liste 2005), Mitteleuropa (Schwellenwerte); Rote-Liste-Status Thüringen 2021
-quellen: [tlubn-2021-rote-listen-thueringen, mueller-2005-urwaldreliktarten, kraus-krumm-2013-integrative-ansaetze, buetler-2020-taschenfuehrer-baummikrohabitate, schall-2018-bewirtschaftung-biodiversitaet-buche, hmluv-2025-naturschutzleitlinie-staatswald]
+stand: 2026-12-21
+geltung: Deutschland (Liste 2005), Mitteleuropa (Liste 2018, Schwellenwerte); Rote-Liste-Status Thüringen 2021
+quellen: [tlubn-2021-rote-listen-thueringen, mueller-2005-urwaldreliktarten, eckelt-2018-urwaldreliktkaefer, seibold-2016-mikroklima-totholzkaefer, kraus-krumm-2013-integrative-ansaetze, buetler-2020-taschenfuehrer-baummikrohabitate, schall-2018-bewirtschaftung-biodiversitaet-buche, hmluv-2025-naturschutzleitlinie-staatswald]
 ---
 
 # Xylobionte Käfer und Urwaldreliktarten
@@ -20,6 +20,7 @@ Xylobionte (holzbewohnende) Käfer leben in mindestens einem Lebensabschnitt in 
 - Unter den Reliktarten sind Mulmhöhlenbewohner überdurchschnittlich häufig (15 % gegenüber 3 % aller xylobionten Arten), Frischholzbesiedler seltener (17 % gegenüber 33 %) [mueller-2005-urwaldreliktarten, S. 109, Tab. 1].
 - Beispiele aus der Liste: Eremit *Osmoderma eremita* (Mulmhöhlenbesiedler, Kategorie 2), *Limoniscus violaceus* (Mulmhöhlenbesiedler, Kategorie 1), *Rhysodes sulcatus* (Altholzbesiedler, Kategorie 1) [mueller-2005-urwaldreliktarten, Anhang Tab. 2, S. 111 ff.].
 - In der Thüringer Roten Liste 2021 stehen Eremit, *Limoniscus violaceus*, *Rhysodes sulcatus*, *Cucujus cinnaberinus* und Hirschkäfer nicht; der Heldbock (*Cerambyx cerdo*) gilt dort als ausgestorben (Kategorie 0, letzter Nachweis 1993), der Weberbock (*Lamia textor*) als vom Aussterben bedroht (1) [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]. Status der Hainich-Reliktarten siehe `../arten/hainich-urwaldrelikt-kaefer-totholzpilze.md`.
+- **Mitteleuropäische Liste 2018:** 168 Urwaldreliktarten (60 in Kategorie 1, 108 in Kategorie 2), festgelegt von 21 Fachleuten aus mehreren Ländern; in Deutschland nachgewiesen 136, davon 12,5 % nur vor 1965; Österreich und Polen je 144, Schweiz 95 [eckelt-2018-urwaldreliktkaefer, S. 15, 17, 19]. Reliktarten nutzen häufiger dickes Holz und sind im Mittel größer als andere Totholzkäfer [eckelt-2018-urwaldreliktkaefer, S. 15, 19–21]. Einstufungen 2018: Eremit (*Osmoderma eremita* s. l.), Heldbock und Alpenbock Kategorie 2; *Limoniscus violaceus*, *Rhysodes sulcatus* und *Cucujus haematodes* Kategorie 1 [eckelt-2018-urwaldreliktkaefer, Anhang S. 22–27]. Die deutsche Liste von 2005 (115 Arten) bleibt für den Vergleich nützlich, ist aber durch die Liste 2018 überholt.
 - Ein Schwerpunkt: Naturwaldreservat Rohrberg im Spessart mit bis zu 600 Jahre alten Eichen und acht Reliktarten [mueller-2005-urwaldreliktarten, S. 107].
 
 ## Zahlen
@@ -31,7 +32,7 @@ Xylobionte (holzbewohnende) Käfer leben in mindestens einem Lebensabschnitt in 
 ## Streitpunkte
 
 - Im Hainich-Dün war die Artenzahl xylobionter Käfer auf Landschaftsebene im Altersklassenwald höher als im Plenterwald; seltene, gefährdete und große Käferarten zeigten aber keinen Unterschied [schall-2018-bewirtschaftung-biodiversitaet-buche, Results]. Als mögliche Erklärung nennen die Autoren besonntes Totholz in Verjüngungsphasen [schall-2018-bewirtschaftung-biodiversitaet-buche, Discussion]. Reliktarten wurden dort nicht gesondert ausgewertet.
-- Die Liste von 2005 ist ausdrücklich ein fortzuschreibender Arbeitsstand; eine erweiterte mitteleuropäische Liste (Eckelt et al., Journal of Insect Conservation, online 2017) konnte nicht gelesen werden.
+- Die Liste von 2005 ist ausdrücklich ein fortzuschreibender Arbeitsstand; die mitteleuropäische Liste 2018 (168 Arten, 136 in Deutschland) [eckelt-2018-urwaldreliktkaefer, S. 15, 19] beruht wie sie auf Expertenurteil, nicht auf statistischer Ableitung. Abweichungen zwischen den Listen (z. B. bei Hainich-Arten, siehe `../arten/hainich-urwaldrelikt-kaefer-totholzpilze.md`) sind deshalb Einstufungsfragen.
 
 ## Bedeutung für Waldbesitzer
 
@@ -41,7 +42,8 @@ Xylobionte (holzbewohnende) Käfer leben in mindestens einem Lebensabschnitt in 
 ## Bedeutung für die Simulation
 
 - Reliktarten als seltenes Ereignis, das nur bei langer Habitattradition (alte Bäume ohne Unterbrechung) und nahe bestehenden Vorkommen möglich ist; Ausbreitung beim Eremiten nur über rund 250 m.
-- Allgemeine xylobionte Käfervielfalt steigt mit Totholzmenge bis etwa 40–70 m³/ha im Laubwald und mit Besonnung.
+- Allgemeine xylobionte Käfervielfalt steigt mit Totholzmenge bis etwa 40–70 m³/ha im Laubwald und mit Besonnung; im Schatten zählt eher die Vielfalt der Totholzformen [seibold-2016-mikroklima-totholzkaefer, S. 934].
+- Artenpool für Reliktarten: 136 in Deutschland nachgewiesene Arten der Liste 2018 [eckelt-2018-urwaldreliktkaefer, S. 19].
 
 ## Offene Fragen
 

@@ -649,5 +649,44 @@
     "fundstelle": "S. 105",
     "status": "belegt",
     "anmerkung": "Ziel der NBS 2007: 5 % bis 2020"
+  },
+  {
+    "id": "rewilding-wildnisgebiet-mindestgroesse-nbs",
+    "groesse": "Mindestgröße großflächiger Wildnisgebiete nach den Qualitätskriterien (Regel)",
+    "wert": 1000,
+    "einheit": "ha",
+    "bezugsjahr": 2018,
+    "geltung": "Deutschland",
+    "quelle": "bmu-bfn-2018-qualitaetskriterien-wildnisgebiete",
+    "fundstelle": "S. 4, Kriterium 1.5",
+    "status": "belegt",
+    "anmerkung": "500 ha in Auwäldern, Mooren, an Küsten; ausnahmsweise 500–1.000 ha in Wäldern, ehemaligen Militärflächen, Bergbaufolgelandschaften"
+  },
+  {
+    "id": "rewilding-wilderness-area-mindestgroesse",
+    "groesse": "Mindestgröße besonders großflächiger Wildnisgebiete (wilderness areas, nach Wild Europe)",
+    "wert": 3000,
+    "einheit": "ha",
+    "bezugsjahr": 2018,
+    "geltung": "Deutschland",
+    "quelle": "bmu-bfn-2018-qualitaetskriterien-wildnisgebiete",
+    "fundstelle": "S. 4, Kriterium 1.5",
+    "status": "belegt"
+  },
+  {
+    "id": "rewilding-wildnisgebiet-uebergangsfrist",
+    "groesse": "Frist, nach der in einem Wildnisgebiet nur noch natürliche Prozesse wirken und Infrastruktur beseitigt ist",
+    "wert": 10,
+    "spanne": [
+      10,
+      30
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2018,
+    "geltung": "Deutschland",
+    "quelle": "bmu-bfn-2018-qualitaetskriterien-wildnisgebiete",
+    "fundstelle": "S. 4–6, Kriterien 2.1, 3.4, 4.2",
+    "status": "belegt",
+    "anmerkung": "in der Regel 10, ausnahmsweise bis 30 Jahre; Managementplan bis 5 Jahre nach Einrichtung, gültig 10 Jahre (Kriterium 3.2)"
   }
 ]

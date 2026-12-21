@@ -1082,5 +1082,41 @@
     "fundstelle": "Anlageband",
     "status": "belegt",
     "anmerkung": "Eigenangabe"
+  },
+  {
+    "id": "wl-biber-pflanzenarten-zuwachs-flaeche",
+    "groesse": "Zunahme der mittleren Pflanzenartenzahl je m² nach 10–12 Jahren Biberaktivität",
+    "wert": 46,
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Schottland, 13 ha entwässertes Talniedermoor (Bamff), 192 Dauerflächen",
+    "quelle": "law-2017-biber-feuchtgebiete-rewilding",
+    "fundstelle": "S. 1021, 1025",
+    "status": "belegt",
+    "anmerkung": "kumulierte Artenzahl +148 %, Unterschiedlichkeit der Flächen +71 %; Hauptursache Vernässung, Biberfraß zusätzlich"
+  },
+  {
+    "id": "wl-biber-damm-wasserflaeche-bamff",
+    "groesse": "Durch Biberdämme aufgestaute offene Wasserfläche (5 Dämme, 195 m Gesamtlänge, 500 m Kanäle)",
+    "wert": 0.4,
+    "einheit": "ha",
+    "bezugsjahr": 2014,
+    "geltung": "Schottland, 13 ha Gehege",
+    "quelle": "law-2017-biber-feuchtgebiete-rewilding",
+    "fundstelle": "S. 1024",
+    "status": "belegt",
+    "anmerkung": "Bodenfeuchte 34 % (2008) → 93 % (2012) bzw. 70 % (2014)"
+  },
+  {
+    "id": "wl-biber-metaanalyse-positiv-anteil",
+    "groesse": "Anteil positiver Befunde zur Wirkung des Bibers auf Artenvielfalt oder Häufigkeit anderer Arten",
+    "wert": 73,
+    "einheit": "%",
+    "bezugsjahr": 2016,
+    "geltung": "weltweit (Castor fiber und C. canadensis), 49 Studien, 63 Befunde",
+    "quelle": "stringer-2016-biber-biodiversitaet",
+    "fundstelle": "Tab. 1 (S. 3 der Online-Fassung)",
+    "status": "belegt",
+    "anmerkung": "neutral 17 %, negativ 10 %; nur Castor fiber: 14 von 16 positiv"
   }
 ]

@@ -2,9 +2,9 @@
 titel: Bergmischwald Fichte-Tanne-Buche und montane Fichtenwälder (LRT 9410) der Kammlagen
 thema: waldtypen
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringen, Hoch- und Kammlagen von Thüringer Wald und Schiefergebirge
-quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, arenhoevel-2017-fichte-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, bmu-2020-ffh-bericht-2019-lrt, dwd-2024-klimamittel-1991-2020, huth-2020-wiederbewaldung-kyrill, ffk-gotha-2024-bwi4-thueringen, lwf-2014-kartieranleitung-auerhuhn, thueringenforst-2017-raufusshuhnbericht-mi, pefc-thueringen-2025-waldbericht, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, sachsenforst-2016-naturverjuengung, hellmann-1998-brockenurwald-voegel, dwd-2026-phaenologie-jahresmelder, van-der-linde-2018-ektomykorrhiza]
+quellen: [bfn-2025-ffh-bericht-lrt-kon, tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, arenhoevel-2017-fichte-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, bmu-2020-ffh-bericht-2019-lrt, dwd-2024-klimamittel-1991-2020, huth-2020-wiederbewaldung-kyrill, ffk-gotha-2024-bwi4-thueringen, lwf-2014-kartieranleitung-auerhuhn, thueringenforst-2017-raufusshuhnbericht-mi, pefc-thueringen-2025-waldbericht, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, sachsenforst-2016-naturverjuengung, hellmann-1998-brockenurwald-voegel, dwd-2026-phaenologie-jahresmelder, van-der-linde-2018-ektomykorrhiza]
 ---
 
 # Bergmischwald und montane Fichtenwälder der Kammlagen
@@ -84,7 +84,7 @@ Pflanzensoziologische Einheiten: Bazzanio-Piceetum (Peitschenmoos-Fichtenwald, R
 
 Thüringer Bewertungsschema (Nachtrag 19.12.2026): Die Forstverwaltung bewertet einzelne Flächen nach einem eigenen Schema von 2004 [tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, S. 2]. Für 9410: Raumstruktur A mit mehr als drei Entwicklungsphasen einschließlich mittlerem oder starkem Baumholz, B zwei Phasen; Biotop- und Altbäume A > 6, B > 3, C < 1 je ha; starkes Totholz A > 3, B > 1, C < 1; Wege C über 25 lfm/ha [ebd., Matrix S. 5 von 5]. Übersicht: `ffh-wald-lrt-bewertung-thueringen.md`.
 
-9410 in der kontinentalen Region: unzureichend, stabil (Bericht 2019) [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder]. Bericht 2025: in der gelesenen Quelle nicht enthalten.
+9410 in der kontinentalen Region: unzureichend, stabil (Bericht 2019) [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder]. Bericht 2025: Verbreitung günstig, Fläche, Strukturen und Funktionen sowie Zukunftsaussichten unzureichend (U1), gesamt unzureichend, Trend sich verschlechternd [bfn-2025-ffh-bericht-lrt-kon, S. 4]. Ab dem Bericht 2031 sollen die Strukturen und Funktionen von 9410 anhand der Bundeswaldinventur bewertet werden [bfn-2025-ffh-bericht-lrt-kon, S. 4].
 
 ## Gefährdungen
 

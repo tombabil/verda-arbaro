@@ -2,16 +2,16 @@
 titel: Pilze an Totholz
 thema: oekologie
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-21
 geltung: Mitteleuropa; Hainich-Dün
-quellen: [kraus-krumm-2013-integrative-ansaetze, schall-2020-multidiversitaet-landschaft, buetler-2020-taschenfuehrer-baummikrohabitate, mueller-2005-urwaldreliktarten]
+quellen: [kraus-krumm-2013-integrative-ansaetze, baessler-2010-antrodiella-citrinella, mueller-2010-totholz-schwellen, schall-2020-multidiversitaet-landschaft, buetler-2020-taschenfuehrer-baummikrohabitate, mueller-2005-urwaldreliktarten]
 ---
 
 # Pilze an Totholz
 
 ## Kurzfassung
 
-Holzbewohnende Pilze zersetzen Totholz; in Eichen entstehen Nisthöhlen fast immer dort, wo Pilze das Holz abbauen. Sie sind in mittleren Zersetzungsstadien am artenreichsten und bevorzugen feuchtes, schattiges Totholz. Seltene Arten brauchen sehr viel Totholz: Der Porling *Antrodiella citrinella* wurde nur bei sehr hohen Totholzmengen gefunden (je nach Kapitel derselben Quelle über 100, über 120 oder etwa 140 m³/ha – die Angabe ist uneinheitlich). In den Hainich-Dün-Studien waren holzbewohnende Pilze im ungenutzten Wald am vielfältigsten. Die Belege in diesem Eintrag sind dünn; der Eintrag fasst nur zusammen, was in den gelesenen Quellen steht.
+Holzbewohnende Pilze zersetzen Totholz; in Eichen entstehen Nisthöhlen fast immer dort, wo Pilze das Holz abbauen. Sie sind in mittleren Zersetzungsstadien am artenreichsten und bevorzugen feuchtes, schattiges Totholz. Seltene Arten brauchen sehr viel Totholz: Der Porling *Antrodiella citrinella* tritt im Bayerischen Wald vor allem oberhalb von rund 144 m³/ha Totholz auf [baessler-2010-antrodiella-citrinella, S. 131–132]. In den Hainich-Dün-Studien waren holzbewohnende Pilze im ungenutzten Wald am vielfältigsten. Die Belege in diesem Eintrag sind dünn; der Eintrag fasst nur zusammen, was in den gelesenen Quellen steht.
 
 ## Grundlagen
 
@@ -22,7 +22,8 @@ Holzbewohnende Pilze zersetzen Totholz; in Eichen entstehen Nisthöhlen fast imm
 
 ## Zahlen
 
-- *Antrodiella citrinella* (ein Porling): nur in Beständen mit über 120 m³/ha Totholz nachgewiesen (Bässler und Müller 2010) [kraus-krumm-2013-integrative-ansaetze, S. 95]. Dieselbe Studie wird im selben Buch auch mit etwa 140 m³/ha [kraus-krumm-2013-integrative-ansaetze, S. 26] und mit über 100 m³/ha [kraus-krumm-2013-integrative-ansaetze, S. 109] wiedergegeben.
+- *Antrodiella citrinella* (ein Porling): Im Nationalpark Bayerischer Wald (290 Flächen à 0,1 ha) lag die Totholzschwelle für das Vorkommen bei 144 m³/ha (95-%-Bereich 134–224 m³/ha); unterhalb kommt die Art seltener, aber nicht gar nicht vor. Fundobjekte waren meist Fichte (70 von 90), daneben Tanne und Buche; die Art erscheint frühestens etwa sechs Jahre nach dem Absterben der Bäume und immer zusammen mit dem Rotrandigen Baumschwamm [baessler-2010-antrodiella-citrinella, S. 130–132, Abb. 2]. Die bisher genutzten Wiedergaben (über 100, über 120, etwa 140 m³/ha) [kraus-krumm-2013-integrative-ansaetze, S. 26, 95, 109] und 123 m³/ha [mueller-2010-totholz-schwellen, Tab. 1 S. 985] weichen davon ab; maßgeblich ist die Originalarbeit.
+- Holzpilzgemeinschaft insgesamt: In Buchen-Eichenwäldern ändert sich die Artenzusammensetzung sprunghaft bei etwa 81 m³/ha Totholz [mueller-2010-totholz-schwellen, S. 988, Abb. 4].
 - Hainich-Dün: Holzbewohnende Pilze hatten in Landschaften aus ungenutztem Wald die höchste Vielfalt; bestimmend war bei ihnen die Vielfalt je Fläche (Alpha-Diversität) [schall-2020-multidiversitaet-landschaft, Abstract, Results].
 
 ## Streitpunkte

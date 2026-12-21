@@ -2,9 +2,9 @@
 titel: Großherbivoren-Hypothese (Vera) und Gegenpositionen
 thema: rewilding
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-21
 geltung: Mitteleuropa
-quellen: [pearce-2023-light-woodland, zanon-2018-forest-cover, perino-2019-rewilding, knepp-2026-website, icmo2-2010-oostvaardersplassen, begeleidingscommissie-2018-oostvaardersplassen, mitchell-2005-urwald-offenheit]
+quellen: [svenning-2002-offenheit-vegetation, birks-2005-mind-the-gap, pearce-2023-light-woodland, zanon-2018-forest-cover, perino-2019-rewilding, knepp-2026-website, icmo2-2010-oostvaardersplassen, begeleidingscommissie-2018-oostvaardersplassen, mitchell-2005-urwald-offenheit]
 ---
 
 # Großherbivoren-Hypothese und Gegenpositionen
@@ -44,7 +44,9 @@ Die Großherbivoren-Hypothese (auch Megaherbivoren- oder Waldweide-Hypothese) be
 - **Methode:** Pollenmodelle (REVEALS, Modern-Analog-Technik) gewichten Baum- und Krautpollen unterschiedlich; Zanon et al. räumen ein, dass ihre Methode dichte Wälder unterschätzt und korrigiert werden musste [zanon-2018-forest-cover, S. 1].
 - **Ursache der Offenheit:** Herbivoren, Feuer, Hochwasser, Stürme – Pearce et al. lassen die Gewichtung offen [pearce-2023-light-woodland, Diskussion]. Mitchell gibt Bradshaw & Hannon (2004) wieder, wonach natürliche Brände und Windwurf Lücken schufen, die Pflanzenfresser offen halten, aber nicht selbst öffnen konnten [mitchell-2005-urwald-offenheit, S. 175].
 - **Grenzen der Gegenschrift:** Mitchell selbst nennt die Lichtökologie von Eiche und Hasel als ungeklärt (eingeschleppter Eichenmehltau könnte heutige Sämlinge lichtbedürftiger machen), heutige Vergleichsdaten für halboffene Landschaften als knapp und kleine Senken als selten und auf feuchte Standorte verzerrt; Käfer- und Schneckenreste sollen die Pollenbefunde ergänzen [mitchell-2005-urwald-offenheit, S. 174–175]. Irland liegt außerhalb von Veras Gebiet und hatte keine Buche und Linde, was die Eichenwerte etwas erhöhen könnte [mitchell-2005-urwald-offenheit, S. 170, 174].
-- Veras Buch selbst und die weiteren klassischen Gegenschriften (Birks 2005, Svenning 2002) wurden nicht selbst gelesen (siehe Literaturwunsch); Mitchell 2005 liegt als Primärquelle vor.
+- **Standortabhängigkeit (Svenning 2002):** Eine Auswertung früherer Warmzeiten und des Holozäns in Nordwesteuropa kommt zu einem abgestuften Bild: Auf normalen, nicht überfluteten Hochflächen überwog geschlossener Wald mit örtlichen Lichtungen (meist 10–45 % Nichtbaumpollen); offen waren vor allem Flussauen (oft über 40 % Nichtbaumpollen, viele Dungkäfer, Großherbivoren wahrscheinlich entscheidend), Kalk- und Kreideböden, arme Sande mit Feuer und kontinentale Randgebiete [svenning-2002-offenheit-vegetation, S. 135–138, Abb. 1]. Eiche, Hasel und Kiefer hielten sich auf Seeland auch ohne Auerochse und Elch; Feuer, Windwurf und Standort erklären sie dort besser als Beweidung [svenning-2002-offenheit-vegetation, S. 138–139]. Svenning empfiehlt dennoch, Großherbivoren und Feuer zuzulassen oder nachzuahmen und alte Bäume sowie Totholz überall zu fördern [svenning-2002-offenheit-vegetation, S. 140–141].
+- **Rezeption Mitchells (Birks 2005):** Ein Kommentar in Trends in Ecology and Evolution wertet Mitchells Pollenvergleich als starken Einwand gegen offene Urwälder im Holozän und Waldweide-Leitbilder als unsicher begründet, nennt aber dieselben offenen Punkte (Mehltau der Eiche, fehlende Linde in Irland, Pollenverzerrung, ergänzende Käfer- und Dungpilzbefunde) und hält Großherbivoren für die Baumartenzusammensetzung weiterhin für wichtig [birks-2005-mind-the-gap, S. 155–156]. Der Kommentar bringt keine eigenen Daten.
+- Veras Buch selbst wurde nicht gelesen; Mitchell (2005), Birks (2005) und Svenning (2002) sind im Original gelesen.
 
 ## Bedeutung für Waldbesitzer
 
@@ -53,6 +55,8 @@ Wer Großweidetiere im Wald einsetzen will, kann sich nicht auf einen gesicherte
 ## Bedeutung für die Simulation
 
 Herbivorendichte sollte als Parameter mit nichtlinearer Wirkung auf Verjüngung und Offenlandanteil modelliert werden; nach Mitchell wirkt sie im Holozän eher auf die Baumartenzusammensetzung als auf die Kronenschlussdichte [mitchell-2005-urwald-offenheit, S. 168, 175]. Die Baumpollenschwellen (über 60 % geschlossen, bis 50 % offen) taugen als Prüfgröße, falls die Simulation Pollenbilder nachbilden soll [mitchell-2005-urwald-offenheit, S. 172]; Referenzszenarien „geschlossener Wald“ und „halboffene Weidelandschaft“ sollten beide angeboten werden, da die Fachfrage offen ist.
+
+Standortabhängig differenzieren: In Auen und auf Kalk- oder armen Sandstandorten darf der Offenlandanteil bei hoher Herbivorendichte deutlich höher liegen als auf normalen Mittelgebirgsstandorten [svenning-2002-offenheit-vegetation, S. 136–138].
 
 ## Offene Fragen
 

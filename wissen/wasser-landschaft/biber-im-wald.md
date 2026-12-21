@@ -2,9 +2,9 @@
 titel: Biber im Wald – Bestand in Thüringen, Dämme, Wasserrückhalt, Schäden und Ausgleich
 thema: wasser-landschaft
 status: umstritten
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringen (Bestand, Schäden); Bayern, Schweiz, Großbritannien (Messwerte); Hessen, Bayern, Brandenburg (Ausgleich und Rechtsprechung)
-quellen: [tlt-2024-drs-7-9634-biber, tlt-2024-drs-7-9635-biber, tlt-2025-drs-8-2329-richtlinie-biber, dpa-2026-biber-thueringen, lfu-2018-biber-wasserrueckhalt, zahner-1997-biber-bayern-lwf, teschemacher-2020-pronaho, puttock-2017-biber-devon, puttock-2021-biber-multisite, bafu-2025-biber-synthese, orazi-2022-biber-bayerischer-wald, bylt-2024-drs-19-1453-biber, stmuv-2020-richtlinien-bibermanagement, hmlu-2026-biber-billigkeitsrichtlinie, ovg-bb-2017-11-b-17-12, nnz-2025-biber]
+quellen: [law-2017-biber-feuchtgebiete-rewilding, stringer-2016-biber-biodiversitaet, tlt-2024-drs-7-9634-biber, tlt-2024-drs-7-9635-biber, tlt-2025-drs-8-2329-richtlinie-biber, dpa-2026-biber-thueringen, lfu-2018-biber-wasserrueckhalt, zahner-1997-biber-bayern-lwf, teschemacher-2020-pronaho, puttock-2017-biber-devon, puttock-2021-biber-multisite, bafu-2025-biber-synthese, orazi-2022-biber-bayerischer-wald, bylt-2024-drs-19-1453-biber, stmuv-2020-richtlinien-bibermanagement, hmlu-2026-biber-billigkeitsrichtlinie, ovg-bb-2017-11-b-17-12, nnz-2025-biber]
 ---
 
 # Biber im Wald
@@ -21,7 +21,7 @@ Der Biber ist nach Thüringen zurückgekehrt und breitet sich schnell aus: Die H
 
 **Überstau.** Ein Bach stieg nach Dammbau in 21 Tagen um 71 cm; in 100 m Abstand vom Damm stieg das Grundwasser um über 50 cm [zahner-1997-biber-bayern-lwf, S. 34–38]. Dauerstau vertragen nur Silber- und Purpurweide bis 30–40 cm Wassertiefe; die Überflutungshöhe bestimmt, wie schnell Bäume absterben [ebenda, S. 38–39]. Eine Zahl in Tagen bis zum Absterben von Fichte oder Buche fand sich nicht.
 
-**Artenvielfalt.** 16 Schweizer Biberreviere hatten 2,6-mal mehr Arten und 5,9-mal mehr Individuen als Kontrollstrecken; Amphibien kamen in 87,5 % der Reviere vor, aber nur in 25 % der Kontrollen [bafu-2025-biber-synthese, S. 15–20]. Im Nationalpark Bayerischer Wald fanden sich an 10 Biberteichen 196 Arten, die an Fluss- und Waldflächen fehlten; Fledermäuse hatten dort 70 % mehr Arten als im Wald [orazi-2022-biber-bayerischer-wald].
+**Artenvielfalt.** 16 Schweizer Biberreviere hatten 2,6-mal mehr Arten und 5,9-mal mehr Individuen als Kontrollstrecken; Amphibien kamen in 87,5 % der Reviere vor, aber nur in 25 % der Kontrollen [bafu-2025-biber-synthese, S. 15–20]. Im Nationalpark Bayerischer Wald fanden sich an 10 Biberteichen 196 Arten, die an Fluss- und Waldflächen fehlten; Fledermäuse hatten dort 70 % mehr Arten als im Wald [orazi-2022-biber-bayerischer-wald]. In einem schottischen Gehege (13 ha entwässertes Niedermoor) stieg nach 10–12 Jahren Biberaktivität die Pflanzenartenzahl je Probefläche um 46 % und die Gesamtartenzahl um 148 %; Hauptursache war die Vernässung, der Fraß wirkte zusätzlich [law-2017-biber-feuchtgebiete-rewilding, S. 1021, 1025–1027]. Eine Auswertung von 49 Studien fand 73 % positive, 17 % neutrale und 10 % negative Befunde zur Wirkung auf andere Arten; beim Europäischen Biber waren 14 von 16 Befunden positiv [stringer-2016-biber-biodiversitaet, Tab. 1]. Verlierer können seltene Ufer-Altbestände wie Zitterpappel- oder atlantische Haselwälder sein, vor allem wenn viel Rotwild die Verjüngung zusätzlich verhindert [stringer-2016-biber-biodiversitaet, S. 1, 9].
 
 ## Zahlen
 
@@ -68,6 +68,7 @@ Eigene Umrechnung: In Bayern lag der anerkannte Forstschaden 2021 bei etwa 629 �
 
 - **Belegt:** Ausbreitung (Bestand 2020–2026 nach den genannten Zahlen mehr als verdreifacht); Fällradius unter 20 m; Dammhöhe 0,7 m; Teichvolumen etwa 5.500 m³; Grundwasser +50 cm in 100 m Abstand; Ausgleich in Bayern etwa 630–680 € je Forstfall.
 - **Spielannahme:** Ein Biberrevier entsteht mit Wahrscheinlichkeit je Jahr an Bächen unter 3 m Breite mit Weichlaubholz; Überstaufläche je Revier 0,8 ha; Fichte und Buche im Überstau sterben binnen 1–2 Jahren; Ausgleich 50–90 % je nach Bundesland.
+- Artenvielfalt: Biberflächen erhöhen die Artenzahl deutlich (Pflanzen +46 % je Fläche nach 10–12 Jahren); ein kleiner Malus für Weichholz-Altbestände bei hoher Wilddichte ist belegbar [law-2017-biber-feuchtgebiete-rewilding, S. 1021; stringer-2016-biber-biodiversitaet, S. 9].
 - Kennzahlen: `wl-biber-…` in `wasser-landschaft.json`.
 
 ## Offene Fragen
