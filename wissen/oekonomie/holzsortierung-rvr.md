@@ -2,7 +2,7 @@
 titel: Holzsortimente, Güte- und Stärkeklassen nach der Rahmenvereinbarung für den Rohholzhandel (RVR)
 thema: oekonomie
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Deutschland, RVR 5. Auflage (Stand 1.12.2023)
 quellen: [dfwr-dhwr-2023-rvr, tmuenf-2025-frl-forst, lzw-st-2025-holzpreisstatistik, thueringenforst-2016-avzb-holz, destatis-2022-fachserie-holzeinschlag-2021, destatis-2026-genesis-41261-holzeinschlag, thuenen-2026-bwi-rohdaten-api]
 ---
@@ -17,6 +17,7 @@ Holz wird in Deutschland nicht „pro Baum“, sondern nach Sortimenten verkauft
 
 - Die RVR (in Kraft seit 1.1.2015) ersetzt die 2008 aufgehobene gesetzliche Handelsklassensortierung von 1969 [dfwr-dhwr-2023-rvr, S. 6–7].
 - **Mittendurchmesser:** Durchmesser in der Mitte des Stammstücks, ohne Rinde; nach ihm richtet sich die Stärkeklasse [dfwr-dhwr-2023-rvr, S. 14].
+- **Rindenabzug Fichte:** Wird mit Rinde gemessen, empfiehlt die RVR nach Mittendurchmesser mit Rinde einen Abzug von 1 cm bis 26 cm, 2 cm bei 27–50 cm und 3 cm ab 51 cm [dfwr-dhwr-2023-rvr, Anlage VII, S. 58]. Die Thüringer Verkaufsbedingungen setzen eigene, zweistufige Werte (bis 3a 1 cm, ab 3b 2 cm) [thueringenforst-2016-avzb-holz, Anlage 1]. Für die Werksvermessung gilt seit 15.05.2026 eine neue Rahmenvereinbarung (RVWV) (`medien/praxisbehauptungen-im-faktencheck-runde-4-holzernte-und-sortierung.md`, FC-Z23, FC-Z25).
 - **Festmeter (Fm):** ein Kubikmeter fester Holzmasse. **Raummeter (Rm):** ein Kubikmeter geschichtetes Holz mit Luftzwischenräumen. **Schüttraummeter (SRm):** ein Kubikmeter lose geschüttete Hackschnitzel. **t atro:** Tonne absolut trockenes Holz [dfwr-dhwr-2023-rvr, S. 15].
 
 ## Zahlen

@@ -30,3 +30,12 @@ Bundesweite amtliche Umsatzstatistik der Gutachterausschüsse für Forstflächen
 ## Grenzen
 
 Kein Preis je Hektar; ein aus Geld und Fläche gerechneter Durchschnitt vermischt Boden und Bestand und kann durch Einzelverkäufe verzerrt sein. Länderzahlen sind gerundet. Abweichungen zu Landesberichten (z. B. Thüringen 2019: hier 890 Fälle, im Landesbericht 870) entstehen durch unterschiedliche Abgrenzungen.
+
+## Ergänzung (Faktencheck Runde 4, 21.12.2026)
+
+Am Original nachgelesen (Abb. 4-276, S. 211, und Abb. 4-278, S. 212): Flächenumsatz (ha) und Geldumsatz (Mio. EUR) für Forstflächen nach Ländern 2009–2024.
+
+- Bayern: 2015 5.170 ha / 178 Mio. EUR; 2021 6.330 ha / 179 Mio. EUR; 2024 8.780 ha / 259 Mio. EUR.
+- Hessen: 2015 710 ha / 9 Mio. EUR; 2021 1.000 ha / 9 Mio. EUR; 2024 980 ha / 10 Mio. EUR.
+- Deutschland: 2015 34.440 ha / 417 Mio. EUR; 2021 34.600 ha / 512 Mio. EUR.
+- Daraus gerechnet (Geld ÷ Fläche, kein Preis): Bayern 2015–2024 zwischen 2,50 und 3,44 EUR/m² (2015 3,44; 2021 2,83; 2024 2,95); Hessen 0,78–1,60 EUR/m²; Deutschland 1,21 (2015) bis 1,69 EUR/m² (2023).

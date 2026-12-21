@@ -5245,5 +5245,707 @@
     "fundstelle": "Tab. 4, S. 650",
     "status": "belegt",
     "anmerkung": "Von 73 Gattungen: 39 ausgestorben, 8 nur als Relikt in Südeuropa, 26 weit verbreitet. Überlebende ertragen außerhalb Europas Jahresmittel bis im Mittel −4,5 °C, ausgestorbene nur bis 6,3 °C."
+  },
+  {
+    "id": "fc-x-luchs-zustimmung-thueringen-2021",
+    "groesse": "Anteil der Erwachsenen in Thüringen, die eine Wiederansiedlung von Luchsen begrüßen würden",
+    "wert": 87,
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen, Bevölkerung ab 18 Jahren; Online-Panel, n = 1.019, ±3 Prozentpunkte",
+    "quelle": "forsa-2021-akzeptanz-luchs-thueringen",
+    "fundstelle": "S. 1, 6–7",
+    "status": "belegt",
+    "anmerkung": "48 % voll und ganz, 39 % eher. Teilgruppen 83–95 %, Nutztierhalter 85 %, Gebiet Thüringer Wald 88 %. Auftragsstudie des WWF."
+  },
+  {
+    "id": "fc-x-luchs-konflikterwartung-nutztierhalter-thueringen",
+    "groesse": "Anteil der Nutztierhalter in Thüringen, die durch eine Luchsansiedlung Konflikte erwarten",
+    "wert": 46,
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen, Teilgruppe Nutztierhalter der forsa-Umfrage",
+    "quelle": "forsa-2021-akzeptanz-luchs-thueringen",
+    "fundstelle": "S. 11",
+    "status": "belegt",
+    "anmerkung": "Alle Befragten: 36 %. Kleine Teilgruppe, Fehlertoleranz größer als ±3 Prozentpunkte."
+  },
+  {
+    "id": "fc-x-luchs-dichte-harz-selbststaendig",
+    "groesse": "Dichte selbstständiger Luchse im Harz (Fotofallen-Fang-Wiederfang)",
+    "spanne": [
+      2.1,
+      2.9
+    ],
+    "einheit": "Luchse je 100 km²",
+    "bezugsjahr": 2017,
+    "geltung": "Harz, vier Referenzgebiete von rund 740–780 km², Durchgänge 2014/15 bis 2017",
+    "quelle": "middelhoff-anders-2018-fotofallen-ostharz",
+    "fundstelle": "S. 4 (Tab. 1), S. 15 (Tab. 5)",
+    "status": "belegt",
+    "anmerkung": "Mit Jungtieren 3,8–4,6. Ohne Pufferzone gerechnet, eher etwas zu hoch. Mittel 2015/16–2017: 2,5 bzw. 4,1 mit Jungtieren."
+  },
+  {
+    "id": "fc-x-luchs-bestand-harz-hochrechnung",
+    "groesse": "Hochgerechneter Luchsbestand im Harz (selbstständige Tiere und Jungtiere)",
+    "wert": 90,
+    "einheit": "Luchse",
+    "bezugsjahr": 2017,
+    "geltung": "Harz, 2.200 km²",
+    "quelle": "middelhoff-anders-2018-fotofallen-ostharz",
+    "fundstelle": "S. 15–16",
+    "status": "schaetzung",
+    "anmerkung": "Rund 55 selbstständige Luchse und 35 Jungtiere; von den Autoren als Größenordnung bezeichnet. 2014–2017 47 individuell erkannte selbstständige Luchse."
+  },
+  {
+    "id": "fc-x-luchs-harz-genetische-gruender",
+    "groesse": "Freigelassene Harzer Luchse, die wahrscheinlich zum Genpool der ersten Generationen beitrugen",
+    "wert": 7,
+    "einheit": "Tiere (von 24 freigelassenen)",
+    "bezugsjahr": 2006,
+    "geltung": "Harz, Freilassungen 2000–2006 aus Gehegen",
+    "quelle": "mueller-2021-diss-genetik-luchs-wildkatze",
+    "fundstelle": "S. 27–28, 38",
+    "status": "schaetzung",
+    "anmerkung": "Aus Genetik und Stammbaum. Zusätzlich zehn illegal freigesetzte oder entkommene Tiere, vier davon wieder eingefangen (S. 121)."
+  },
+  {
+    "id": "fc-x-luchs-ausgleich-niedersachsen-2000-2012",
+    "groesse": "Summe der Ausgleichszahlungen für Luchsrisse an Haus- und Gehegetieren, Luchsprojekt Harz",
+    "wert": 13986,
+    "einheit": "€ (Summe 2000–2012)",
+    "bezugsjahr": 2012,
+    "geltung": "Niedersachsen (Harz und Umland), Erstattung des Marktwerts",
+    "quelle": "nlp-harz-2013-luchsprojekt-bericht-2011-13",
+    "fundstelle": "S. 12–13",
+    "status": "belegt",
+    "anmerkung": "Einzeljahre: 2010 398,52 € (nlp-harz-2011-luchsprojekt-bericht-2010-11, S. 10), 2011 1.015,76 €, 2012 937,77 €. Mittel rund 1.100 € im Jahr (eigene Rechnung). Zusätzlich 50 € Meldepauschale je Wildtierriss, 7.650 € bis 2012."
+  },
+  {
+    "id": "fc-x-luchs-weibchen-max-abstand-harz",
+    "groesse": "Größter Abstand reproduzierender Harzer Luchsweibchen zum zentralen Harz",
+    "wert": 100,
+    "einheit": "km",
+    "bezugsjahr": 2021,
+    "geltung": "Harzer Population und Umland",
+    "quelle": "middelhoff-anders-2023-fotofallen-umland-harz",
+    "fundstelle": "S. 34",
+    "status": "belegt",
+    "anmerkung": "Nach Anders & Middelhoff (2021), dort nicht selbst gelesen. Weitestes Männchen über 300 km."
+  },
+  {
+    "id": "fc-x-luchs-pfaelzerwald-todesfaelle",
+    "groesse": "Todesfälle unter den im Pfälzerwald freigelassenen Luchsen bis August 2023",
+    "wert": 4,
+    "einheit": "Tiere (von 20 freigelassenen)",
+    "bezugsjahr": 2023,
+    "geltung": "Pfälzerwald, Freilassungen 2016–2020",
+    "quelle": "lt-rp-2023-drs-18-7229-luchs",
+    "fundstelle": "Antwort zu Frage 6",
+    "status": "belegt",
+    "anmerkung": "1 Bahn, 1 Auto, 1 nach Pfotenverletzung eingeschläfert, 1 Totfund unbekannter Ursache. Bestand 2023 rechnerisch rund 33 (Antwort zu Frage 1)."
+  },
+  {
+    "id": "fc-x-luchs-deutschland-mindestbestand-2022-23",
+    "groesse": "Nachgewiesene Luchse aller Altersklassen in Deutschland",
+    "wert": 189,
+    "einheit": "Luchse (Mindestzahl)",
+    "bezugsjahr": 2023,
+    "geltung": "Deutschland, Monitoringjahr 2022/23",
+    "quelle": "bundestag-2024-drs-20-12224-luchs",
+    "fundstelle": "Antwort zu 1a",
+    "status": "belegt",
+    "anmerkung": "34 Reproduktionen, davon 3 in Thüringen; 17 tote Luchse im Monitoringjahr."
+  },
+  {
+    "id": "fc-x-luchs-dichte-bayerischer-wald",
+    "groesse": "Dichte selbstständiger Luchse im Kerngebiet der Nationalparke Bayerischer Wald und Šumava",
+    "spanne": [
+      1.08,
+      2.36
+    ],
+    "einheit": "Luchse je 100 km²",
+    "bezugsjahr": 2025,
+    "geltung": "Böhmerwald-Kerngebiet, Fotofallen-Monitoring 2009/10–2024/25",
+    "quelle": "npbw-2025-luchsmonitoring-2024-25",
+    "fundstelle": "S. 12, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "2024/25: 1,99; Höchstwert 2,36 (2020/21). Schwankend, langfristig leicht steigend."
+  },
+  {
+    "id": "fc-x-luchs-schweiz-regulierung-mindestdichte",
+    "groesse": "Mindestdichte für eine Regulierung von Luchsbeständen in der Schweiz",
+    "wert": 1.5,
+    "einheit": "selbstständige Luchse je 100 km²",
+    "bezugsjahr": 2016,
+    "geltung": "Schweiz, Teilkompartiment; zusätzlich mindestens drei Reproduktionen im Vorjahr",
+    "quelle": "bafu-2016-konzept-luchs",
+    "fundstelle": "S. 13–14 (Kap. 4.6)",
+    "status": "belegt",
+    "anmerkung": "Nur mit Zustimmung des BAFU; höchstens ein Luchs je Reproduktion; Umsiedlung hat Vorrang. Auslöser u. a. mehr als 35 Nutztierrisse in vier Monaten."
+  },
+  {
+    "id": "fc-x-reh-dichte-pfaelzerwald-luchs-anfangsphase",
+    "groesse": "Rehdichte im Frühjahr im Untersuchungsgebiet Pfälzerwald während der Luchs-Anfangsphase",
+    "spanne": [
+      6.5,
+      7.3
+    ],
+    "einheit": "Rehe je km²",
+    "bezugsjahr": 2018,
+    "geltung": "Pfälzerwald, 2015–2018, Wärmebild-Distance-Sampling",
+    "quelle": "troeger-hohmann-2018-luchs-reh-pfaelzerwald",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "Abschuss rund 3 Rehe je km² und Jahr; keine signifikante Änderung mit den ersten rund acht Luchsen."
+  },
+  {
+    "id": "fc-y-abwehrschwelle-kaefer-je-baum",
+    "groesse": "Zahl angreifender Buchdrucker, ab der die Harzabwehr einer Fichte versagt (Faustzahl der Verwaltung)",
+    "wert": 200,
+    "einheit": "Käfer je Baum",
+    "bezugsjahr": 2019,
+    "geltung": "Nordrhein-Westfalen, Fichte ohne Angabe von Größe und Vitalität",
+    "quelle": "niesar-2019-praxisleitfaden-fichten-borkenkaefer",
+    "fundstelle": "S. 14",
+    "status": "schaetzung",
+    "anmerkung": "„ab ca. 200 Käfer pro Baum“; Trockenheit senkt die Schwelle. LWF: wenige hundert bei gesunden Fichten (lwf-2025-merkblatt-14-borkenkaefer, S. 3); SAMBIA-Modell: Mittel 200 ± 50 (fahse-2011-simulation-borkenkaefer). Prüft FC-Y02 (50–100 Käfer)."
+  },
+  {
+    "id": "fc-y-einbohrdichte-stehende-fichte",
+    "groesse": "Einbohrdichte des Buchdruckers bei Besiedlung stehender Fichten (Literaturspanne)",
+    "wert": 250,
+    "spanne": [
+      100,
+      400
+    ],
+    "einheit": "Einbohrungen je m² Rinde",
+    "bezugsjahr": 2018,
+    "geltung": "Europa, stehende Fichten unter Massenangriff",
+    "quelle": "toffin-2018-besiedlung-geschwaechter-baeume",
+    "fundstelle": "Diskussion (1–4 Einbohrungen je dm²)",
+    "status": "belegt",
+    "anmerkung": "wert = Mitte der Spanne (eigene Rechnung). Liegende Stämme 25–350 je m². Etwa 400 je m² als typische Angriffsdichte bei lahr-2013-speicherstoffe-resistenz-fichte (Methoden). Besiedlungsdichte, nicht Tötungsschwelle."
+  },
+  {
+    "id": "fc-y-einbohrdichte-anfaellige-fichten-zhao",
+    "groesse": "Einbohrdichte an anfälligen, pheromonbeköderten Fichten (mittlerer BHD 207 mm)",
+    "wert": 114.4,
+    "spanne": [
+      23,
+      186
+    ],
+    "einheit": "Einbohrungen je m² Rinde",
+    "bezugsjahr": 2011,
+    "geltung": "Schweden, Freilandversuch, 5 anfällige von 20 Bäumen",
+    "quelle": "zhao-2011-terpene-buchdrucker",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Mittel 114,4 ± 70,3; widerstandsfähige Bäume 0–6 je m²; Bäume mit hohem induziertem Terpengehalt im Mittel 5,1 gegen 103,5 je m² (Zusammenfassung)."
+  },
+  {
+    "id": "fc-y-fruehester-ausflug-30-grad",
+    "groesse": "Kürzeste Zeit vom Ei bis zum ausflugsbereiten Jungkäfer (Entwicklung plus Reifungsfraß) bei konstant 30 °C",
+    "wert": 28,
+    "einheit": "Tage",
+    "bezugsjahr": 1998,
+    "geltung": "Labor, konstante Temperatur nahe dem Optimum (30,4 °C)",
+    "quelle": "wermelinger-1998-temperatur-buchdrucker",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "17 Tage Ei bis Jungkäfer plus rund 11 Tage Reifungsfraß (eigene Summe). Freiland 5–10 Wochen (LWF). Prüft FC-Y17 (drei Wochen)."
+  },
+  {
+    "id": "fc-y-nachkommen-hochrechnung-nrw-2018",
+    "groesse": "Hochgerechnete Nachkommen aus der Brut eines Weibchens in einer Vegetationsperiode mit bis zu vier Generationen",
+    "wert": 175000,
+    "spanne": [
+      100000,
+      250000
+    ],
+    "einheit": "Nachkommen",
+    "bezugsjahr": 2018,
+    "geltung": "Nordrhein-Westfalen, Extremjahr 2018, ohne Verluste gerechnet",
+    "quelle": "niesar-2019-praxisleitfaden-fichten-borkenkaefer",
+    "fundstelle": "S. 10",
+    "status": "schaetzung",
+    "anmerkung": "wert = Mitte der Spanne (eigene Rechnung). Theoretische Obergrenze; Nettovermehrung im Labor nur 7–12 Weibchen je Weibchen und Generation (wermelinger-1999-reproduktion-buchdrucker, Tab. 4). Prüft FC-Y15."
+  },
+  {
+    "id": "fc-y-salvage-artengruppen-verlust",
+    "groesse": "Artengruppen mit signifikant geringerer Artenzahl nach Räumung (von 24 untersuchten)",
+    "wert": 8,
+    "einheit": "Artengruppen",
+    "bezugsjahr": 2018,
+    "geltung": "weltweit, vor allem Sturm- und Brandflächen, meist unter fünf Jahre nach der Störung",
+    "quelle": "thorn-2018-salvage-logging-metaanalyse",
+    "fundstelle": "Ergebnisse, PDF-S. 13 (angenommene Manuskriptfassung)",
+    "status": "belegt",
+    "anmerkung": "Zunahme bei 3 Gruppen (Landschnecken, bodenlebende Spinnen, Laufkäfer), 13 Gruppen ohne signifikante Änderung."
+  },
+  {
+    "id": "fc-y-salvage-retention-90-prozent",
+    "groesse": "Ungeräumter Flächenanteil, um 90 % der störungsspezifischen Artenvielfalt zu erhalten",
+    "wert": 75,
+    "spanne": [
+      68,
+      82
+    ],
+    "einheit": "% der Störungsfläche",
+    "bezugsjahr": 2020,
+    "geltung": "weltweit, gestörte Wälder, mehrere Artengruppen",
+    "quelle": "thorn-2020-retention-salvage-logging",
+    "fundstelle": "Abstract",
+    "status": "belegt",
+    "anmerkung": "75 ± 7 %; bei 50 % ungeräumt bleiben 73 ± 12 % erhalten. Nur Zusammenfassung gelesen."
+  },
+  {
+    "id": "fc-y-nlf-pflanzen-harz-2021-22",
+    "groesse": "Von den Niedersächsischen Landesforsten im Harz gesetzte Pflanzen, Pflanzperiode 2021/22",
+    "wert": 2181519,
+    "einheit": "Pflanzen",
+    "bezugsjahr": 2022,
+    "geltung": "Landeswald Niedersachsen, Harz",
+    "quelle": "nds-lt-2022-drs-18-11328-waldumbau",
+    "fundstelle": "S. 6, Tabelle zu Frage 10",
+    "status": "belegt",
+    "anmerkung": "Davon Rotbuche 592.975; landesweit 6.345.954. Keine Flächenangabe."
+  },
+  {
+    "id": "fc-y-kwm-mittel-2023",
+    "groesse": "Bundesmittel für das Förderprogramm Klimaangepasstes Waldmanagement im Jahr 2023",
+    "wert": 200,
+    "einheit": "Mio. EUR",
+    "bezugsjahr": 2023,
+    "geltung": "Deutschland, Bundesprogramm KWM",
+    "quelle": "bundestag-2023-hib-164-kwm",
+    "fundstelle": "Meldung vom 03.03.2023",
+    "status": "belegt",
+    "anmerkung": "Bis 2026 insgesamt 900 Mio. EUR; ab 2027 wieder 200 Mio. EUR je Jahr (fnr-2026-kwm-meldung)."
+  },
+  {
+    "id": "fc-y-buche-natuerlich-hoehenstufe-harz",
+    "groesse": "Höhenbereich, in dem die Buche im Harz natürlicherweise vorherrscht",
+    "wert": 450,
+    "spanne": [
+      200,
+      700
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2014,
+    "geltung": "Harz",
+    "quelle": "karste-2014-vegetationskarte-nlp-harz",
+    "fundstelle": "Abschnitt 3.2, S. 75",
+    "status": "belegt",
+    "anmerkung": "wert = Mitte der Spanne (eigene Rechnung). Natürliche Fichtenwälder ab etwa 800 m, Fichten-Buchenwald 700–800 m (bergwaldprojekt-2015-dossier-nlp-harz, S. 1)."
+  },
+  {
+    "id": "fc-y-abflussbeiwert-lange-bramke",
+    "groesse": "Abflussbeiwert des Einzugsgebiets Lange Bramke (gleitendes Mittel) nach dem Absinken ab den 1960er-Jahren",
+    "wert": 45,
+    "einheit": "% des Niederschlags",
+    "bezugsjahr": 2020,
+    "geltung": "Harz, Einzugsgebiet Lange Bramke",
+    "quelle": "nwfva-2025-auwadi-schlussbericht",
+    "fundstelle": "S. 37, Abb. 28",
+    "status": "belegt",
+    "anmerkung": "Bis Anfang der 1960er etwa 60 %; seit der Kalamität wieder steigend, 2022 und 2023 äußerst hoch trotz geringer Niederschläge. Bezugsjahr nur ungefähr (Abbildung abgelesen). Prüft FC-Y19."
+  },
+  {
+    "id": "fc-z-rvr-rindenabzug-fichte-mittlere-stufe",
+    "groesse": "Rindenabzug (doppelte Rindenstärke) bei Fichte, mittlere Durchmesserstufe",
+    "wert": 2,
+    "einheit": "cm",
+    "bezugsjahr": 2023,
+    "geltung": "Deutschland, RVR-Empfehlung; Fichte mit Mittendurchmesser mit Rinde 27–50 cm",
+    "quelle": "dfwr-dhwr-2023-rvr",
+    "fundstelle": "Anlage VII, S. 58",
+    "status": "belegt",
+    "anmerkung": "Stufen: bis 26 cm 1 cm, 27–50 cm 2 cm, ab 51 cm 3 cm. Thüringer AVZB weichen ab (bis 3a 1 cm, ab 3b 2 cm)."
+  },
+  {
+    "id": "fc-z-rvr-rindenabzug-fichte-starkholz",
+    "groesse": "Rindenabzug (doppelte Rindenstärke) bei Fichte ab 51 cm Mittendurchmesser mit Rinde",
+    "wert": 3,
+    "einheit": "cm",
+    "bezugsjahr": 2023,
+    "geltung": "Deutschland, RVR-Empfehlung",
+    "quelle": "dfwr-dhwr-2023-rvr",
+    "fundstelle": "Anlage VII, S. 58",
+    "status": "belegt",
+    "anmerkung": "bis 26 cm 1 cm"
+  },
+  {
+    "id": "fc-z-pferd-zuglast-dauer-max",
+    "groesse": "Höchste Dauerzuglast eines Rückepferds im einspännigen Zug",
+    "wert": 20,
+    "einheit": "% des Körpergewichts",
+    "bezugsjahr": 2008,
+    "geltung": "Faustregel, Vorliefern von Vollbäumen, Baden-Württemberg",
+    "quelle": "wirth-wolff-2009-waldwissen-vorliefermethoden",
+    "fundstelle": "Online-Kurzfassung (waldwissen.net)",
+    "status": "belegt",
+    "anmerkung": "Bei 800 kg Pferdegewicht etwa 0,3 Fm Stammholz"
+  },
+  {
+    "id": "fc-z-vorliefern-schaeden-pferd",
+    "groesse": "Anteil beschädigter Bäume beim Vorliefern mit Rückepferd",
+    "wert": 5.6,
+    "einheit": "% der Bäume",
+    "bezugsjahr": 2007,
+    "geltung": "drei Fichtenbestände, Schwäbische Alb (Ingstetten)",
+    "quelle": "wirth-wolff-2009-waldwissen-vorliefermethoden",
+    "fundstelle": "Online-Kurzfassung (waldwissen.net)",
+    "status": "belegt",
+    "anmerkung": "Seilschlepper im selben Versuch 11,5 %"
+  },
+  {
+    "id": "fc-z-vorliefern-schaeden-seilschlepper",
+    "groesse": "Anteil beschädigter Bäume beim Vorliefern mit Seilschlepper",
+    "wert": 11.5,
+    "einheit": "% der Bäume",
+    "bezugsjahr": 2007,
+    "geltung": "drei Fichtenbestände, Schwäbische Alb (Ingstetten)",
+    "quelle": "wirth-wolff-2009-waldwissen-vorliefermethoden",
+    "fundstelle": "Online-Kurzfassung (waldwissen.net)",
+    "status": "belegt",
+    "anmerkung": "Pferd im selben Versuch 5,6 %"
+  },
+  {
+    "id": "fc-z-vorliefern-pferd-deckungsbeitrag-vorteil",
+    "groesse": "Höherer Deckungsbeitrag des Pferdes gegenüber dem Seilschlepper beim Vorliefern, Bestandesschäden eingerechnet",
+    "wert": 0.82,
+    "einheit": "€/Fm",
+    "bezugsjahr": 2007,
+    "geltung": "drei Fichtenbestände, Schwäbische Alb",
+    "quelle": "wirth-wolff-2009-waldwissen-vorliefermethoden",
+    "fundstelle": "Online-Kurzfassung (waldwissen.net)",
+    "status": "belegt",
+    "anmerkung": "Ohne Schäden und bei gleichen Kostensätzen ist der Schlepper etwas günstiger und etwas leistungsfähiger"
+  },
+  {
+    "id": "fc-z-rueckegasse-erholung-unterboden-18-jahre",
+    "groesse": "Regenerationsgrad der Bodenstruktur unterhalb 10 cm in 18 Jahre alten Rückegassen",
+    "wert": 50,
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "verdichtungsempfindliche Böden, Österreich (HoBo-Projekt)",
+    "quelle": "behringer-2025-bfw-praxisinfo-58-bodengesundheit",
+    "fundstelle": "S. 23",
+    "status": "belegt",
+    "anmerkung": "Die oberen 10 cm waren vollständig erholt; Angabe „ca. 50 %“"
+  },
+  {
+    "id": "fc-z-rueckegasse-oberflaechenabfluss-starkregen",
+    "groesse": "Oberflächenabfluss auf frisch befahrenen Rückegassen bei Starkregen (100 mm/h)",
+    "spanne": [
+      56,
+      66
+    ],
+    "einheit": "% des Niederschlags",
+    "bezugsjahr": 2025,
+    "geltung": "Flysch-Wienerwald, Harvester-Forwarder ohne bzw. mit Bändern",
+    "quelle": "behringer-2025-bfw-praxisinfo-58-bodengesundheit",
+    "fundstelle": "S. 23",
+    "status": "belegt",
+    "anmerkung": "Ungestörter Boden und Seiltrassen: kein Oberflächenabfluss"
+  },
+  {
+    "id": "fc-z-rueckegasse-oberflaechenabfluss-nach-20-jahren",
+    "groesse": "Oberflächenabfluss auf Rückegassen 20 Jahre nach der Befahrung bei Starkregen",
+    "wert": 23,
+    "einheit": "% des Niederschlags",
+    "bezugsjahr": 2025,
+    "geltung": "verdichtungsempfindliche Böden, Österreich",
+    "quelle": "behringer-2025-bfw-praxisinfo-58-bodengesundheit",
+    "fundstelle": "S. 23–24",
+    "status": "belegt"
+  },
+  {
+    "id": "fc-z-hobo-produktivitaet-motormanuell",
+    "groesse": "Produktivität der motormanuellen Fällung im HoBo-Versuch",
+    "wert": 9.7,
+    "einheit": "Efm/PSH15",
+    "bezugsjahr": 2025,
+    "geltung": "Flysch-Wienerwald, Versuchsfläche",
+    "quelle": "behringer-2025-bfw-praxisinfo-58-bodengesundheit",
+    "fundstelle": "S. 23",
+    "status": "belegt",
+    "anmerkung": "Seilgerät 16,1; Harvester 68,4; Forwarder 18,9 Efm/PSH15"
+  },
+  {
+    "id": "fc-z-mastseilgeraet-tragseillaenge",
+    "groesse": "Größte Tragseillänge von Mastseilgeräten (klein bis groß)",
+    "spanne": [
+      400,
+      800
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2002,
+    "geltung": "Bayern, Hochgebirge",
+    "quelle": "lwf-2002-wissen-36-holzernte-hang",
+    "fundstelle": "Tab. 15, S. 35",
+    "status": "belegt",
+    "anmerkung": "klein bis 400 m, mittel bis 600 m, groß bis 800 m"
+  },
+  {
+    "id": "fc-z-rvwv-massenzugabe-max",
+    "groesse": "Höchste vertragliche Maßzugabe über die Nennlänge bei Stammabschnitten (Werksvermessung)",
+    "wert": 10,
+    "einheit": "cm",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland, bei Vereinbarung der RVWV",
+    "quelle": "dfwr-desh-2026-rvwv-arbeitsversion",
+    "fundstelle": "Ziff. 3.4.1.3 Abs. 3, S. 10",
+    "status": "belegt",
+    "anmerkung": "Mindestens 1 % der Nennlänge; Volumen auf die Nennlänge; gleiche Regel in der Fassung 2005"
+  },
+  {
+    "id": "fc-z-forstzusr-foerdersatz-holzbuendelung-max",
+    "groesse": "Höchster durchschnittlicher Fördersatz für die Holzbündelung forstlicher Zusammenschlüsse",
+    "wert": 2,
+    "einheit": "€/Fm",
+    "bezugsjahr": 2026,
+    "geltung": "Bayern, FORSTZUSR 2026",
+    "quelle": "stmelf-2025-forstzusr-2026",
+    "fundstelle": "Nr. 5.4.2.2",
+    "status": "belegt",
+    "anmerkung": "Höchstens 120.000 € je FBG und Jahr, 40.000 € je Vollzeitkraft"
+  },
+  {
+    "id": "fc-z-forstzusr-umrechnung-raummeter",
+    "groesse": "Umrechnungszahl Raummeter in Festmeter für die Fördermenge",
+    "wert": 0.7,
+    "einheit": "Fm/Rm",
+    "bezugsjahr": 2026,
+    "geltung": "Bayern, Förderung forstlicher Zusammenschlüsse (kein Verkaufsmaß)",
+    "quelle": "stmelf-2025-forstzusr-2026",
+    "fundstelle": "Nr. 4.2.5.7",
+    "status": "belegt",
+    "anmerkung": "Hackgut 0,40 Fm/Srm, 1,5 Fm je t atro"
+  },
+  {
+    "id": "fc-z-mv-gassenabstand-regel",
+    "groesse": "Regelabstand der Rückegassen im Landeswald Mecklenburg-Vorpommern",
+    "wert": 20,
+    "einheit": "m",
+    "bezugsjahr": 2004,
+    "geltung": "Landeswald Mecklenburg-Vorpommern",
+    "quelle": "mv-2004-richtlinie-feinerschliessung",
+    "fundstelle": "Abschnitt Grundsätze",
+    "status": "belegt",
+    "anmerkung": "Mitte zu Mitte; Bayern meist 30 m"
+  },
+  {
+    "id": "fc-z-mv-verformungstiefe-erstbefahrung",
+    "groesse": "Tiefe der Bodenverformung schon bei der ersten Befahrung empfindlicher Böden",
+    "wert": 40,
+    "einheit": "cm (mindestens)",
+    "bezugsjahr": 2004,
+    "geltung": "empfindliche Böden, Mecklenburg-Vorpommern",
+    "quelle": "mv-2004-richtlinie-feinerschliessung",
+    "fundstelle": "Abschnitt Begründung",
+    "status": "belegt",
+    "anmerkung": "„mindestens etwa 40 cm“, keine Abbruchgrenze"
+  },
+  {
+    "id": "fc-aa-waldpreis-bayern-geld-flaeche-2024",
+    "groesse": "Geldumsatz je Flächenumsatz Forstflächen Bayern (rechnerischer Durchschnittspreis Boden und Bestand)",
+    "wert": 2.95,
+    "spanne": [
+      2.5,
+      3.44
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2024,
+    "geltung": "Bayern; spanne = Jahreswerte 2015-2024",
+    "quelle": "akoga-2025-immobilienmarktbericht-deutschland",
+    "fundstelle": "Abb. 4-276 (S. 211) und Abb. 4-278 (S. 212)",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung: 259 Mio. EUR / 8.780 ha; 2015 3,44, 2021 2,83; flächengewichtet, kein Median, Verträge mit ungewöhnlichen Verhältnissen nicht ausgeschlossen"
+  },
+  {
+    "id": "fc-aa-waldpreis-hessen-geld-flaeche-2024",
+    "groesse": "Geldumsatz je Flächenumsatz Forstflächen Hessen",
+    "wert": 1.02,
+    "spanne": [
+      0.78,
+      1.6
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2024,
+    "geltung": "Hessen; spanne = Jahreswerte 2015-2024",
+    "quelle": "akoga-2025-immobilienmarktbericht-deutschland",
+    "fundstelle": "Abb. 4-276 (S. 211) und Abb. 4-278 (S. 212)",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung: 10 Mio. EUR / 980 ha; Geldumsatz auf volle Mio. EUR gerundet, daher grob"
+  },
+  {
+    "id": "fc-aa-waldpreis-deutschland-geld-flaeche-2024",
+    "groesse": "Geldumsatz je Flächenumsatz Forstflächen Deutschland (ohne Stadtstaaten)",
+    "wert": 1.66,
+    "spanne": [
+      1.21,
+      1.69
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland; spanne = Jahreswerte 2015-2024",
+    "quelle": "akoga-2025-immobilienmarktbericht-deutschland",
+    "fundstelle": "Abb. 4-276 (S. 211) und Abb. 4-278 (S. 212)",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung: 528 Mio. EUR / 31.850 ha = rund 16.600 EUR/ha; Bayern stellt 49 % des Geldumsatzes"
+  },
+  {
+    "id": "fc-aa-at-blochholz-fichte-2b-feb-2026",
+    "groesse": "Erzeugerpreis Blochholz Fichte/Tanne Klasse ABC Media 2b, Österreich, Februar 2026",
+    "wert": 130.48,
+    "einheit": "EUR/fm o. R. netto",
+    "bezugsjahr": 2026,
+    "geltung": "Österreich, Bundesmittel, ab LKW-fahrbarer Waldstraße",
+    "quelle": "statistik-austria-2026-erzeugerpreise-holz",
+    "fundstelle": "Heft Februar 2026, Tabelle 3, S. 6",
+    "status": "belegt",
+    "anmerkung": "+19,3 % zum Februar 2025; gewichtet aus Groß- und Kleinmengen"
+  },
+  {
+    "id": "fc-aa-at-blochholz-fichte-2b-okt-2026",
+    "groesse": "Erzeugerpreis Blochholz Fichte/Tanne Klasse ABC Media 2b, Österreich, Oktober 2026",
+    "wert": 122.08,
+    "einheit": "EUR/fm o. R. netto",
+    "bezugsjahr": 2026,
+    "geltung": "Österreich, Bundesmittel, ab LKW-fahrbarer Waldstraße",
+    "quelle": "statistik-austria-2026-erzeugerpreise-holz",
+    "fundstelle": "Heft Oktober 2026, Tabelle 3, S. 6",
+    "status": "belegt",
+    "anmerkung": "-0,5 % zum Oktober 2025"
+  },
+  {
+    "id": "fc-aa-at-blochholz-fichte-2b-2025",
+    "groesse": "Erzeugerpreis Blochholz Fichte/Tanne Klasse ABC Media 2b, Österreich, Jahresdurchschnitt",
+    "wert": 114.9,
+    "einheit": "EUR/fm o. R. netto",
+    "bezugsjahr": 2025,
+    "geltung": "Österreich, Bundesmittel",
+    "quelle": "bmluk-2026-holzeinschlagsmeldung-2025",
+    "fundstelle": "S. 7",
+    "status": "belegt",
+    "anmerkung": "+12,8 % gegenüber 2024; gleicher Wert in Statistik Austria, Heft Jahresdurchschnitt 2025"
+  },
+  {
+    "id": "fc-aa-at-holzeinschlag-2025",
+    "groesse": "Holzeinschlag Österreich",
+    "wert": 19.56,
+    "einheit": "Mio. Efm o. R.",
+    "bezugsjahr": 2025,
+    "geltung": "Österreich",
+    "quelle": "bmluk-2026-holzeinschlagsmeldung-2025",
+    "fundstelle": "S. 3",
+    "status": "belegt",
+    "anmerkung": "56,3 % als Sägerundholz"
+  },
+  {
+    "id": "fc-aa-tbn-privatwald-reinertrag1-mittel-2013-2022",
+    "groesse": "Reinertrag I (ohne Förderung) Privatwaldbetriebe ab 200 ha, Mittel 2013-2022",
+    "wert": 131,
+    "spanne": [
+      16,
+      247
+    ],
+    "einheit": "EUR/ha Holzboden und Jahr",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland, Privatwaldbetriebe ab 200 ha (Testbetriebsnetz)",
+    "quelle": "bmel-2020-tbn-forst-2018",
+    "fundstelle": "Übersicht 6, S. 9 (2013-2018); 2019-2022 aus bmleh-2026-tbn-forst-2024, Übersicht 6",
+    "status": "belegt",
+    "anmerkung": "Jahreswerte 150, 162, 146, 122, 148, 184, 44, 16, 93, 247; einfaches Mittel (eigene Rechnung); Reinertrag II im selben Zeitraum im Mittel 157"
+  },
+  {
+    "id": "fc-aa-tbn-privatwald-reinertrag2-mittel-2013-2022",
+    "groesse": "Reinertrag II (mit Förderung) Privatwaldbetriebe ab 200 ha, Mittel 2013-2022",
+    "wert": 157,
+    "einheit": "EUR/ha Holzboden und Jahr",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland, Privatwaldbetriebe ab 200 ha (Testbetriebsnetz)",
+    "quelle": "bmel-2020-tbn-forst-2018",
+    "fundstelle": "Übersicht 6, S. 9 (2013-2018); 2019-2022 aus bmleh-2026-tbn-forst-2024, Übersicht 6",
+    "status": "belegt",
+    "anmerkung": "Jahreswerte 164, 173, 157, 134, 157, 195, 60, 55, 188, 284; einfaches Mittel (eigene Rechnung)"
+  },
+  {
+    "id": "fc-aa-rendite-privatwald-kaufpreis-de",
+    "groesse": "Verzinsung des Kaufpreises aus dem Reinertrag I (Privatwald ab 200 ha) bei bundesweitem Durchschnittspreis",
+    "wert": 0.8,
+    "einheit": "% je Jahr",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland; Bayern rund 0,4 %",
+    "quelle": "bmel-2020-tbn-forst-2018",
+    "fundstelle": "eigene Rechnung: 131 EUR/ha ÷ 16.600 EUR/ha (akoga-2025-immobilienmarktbericht-deutschland, Abb. 4-276/4-278)",
+    "status": "schaetzung",
+    "anmerkung": "Großbetriebe und Durchschnittspreise aller Flächengrößen kombiniert; ohne Bodenwertsteigerung"
+  },
+  {
+    "id": "fc-aa-bayern-privatwald-vorrat-efm",
+    "groesse": "Vorrat bayerischer Privatwald, umgerechnet in Erntefestmeter",
+    "wert": 355,
+    "einheit": "Efm o. R./ha",
+    "bezugsjahr": 2022,
+    "geltung": "Bayern, Privatwald",
+    "quelle": "lwf-2024-wald-im-wandel-bwi4-bayern",
+    "fundstelle": "PDF-S. 5 (444 Vfm/ha) und PDF-S. 6 (1 Efm ≈ 1,25 Vfm)",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rechnung 444 / 1,25; Kleinprivatwald bis 20 ha 472 Vfm/ha"
+  },
+  {
+    "id": "fc-aa-fichtenvorrat-de-2012",
+    "groesse": "Fichtenvorrat Deutschland 2012 (rückgerechnet)",
+    "wert": 1.19,
+    "einheit": "Mrd. m³ (Vfm m. R.)",
+    "bezugsjahr": 2012,
+    "geltung": "Deutschland",
+    "quelle": "bmel-2024-bwi4-broschuere",
+    "fundstelle": "S. 34",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rechnung: Abnahme 2012-2022 189,9 Mio. m³ = 16 %; 2022 rund 1,0 Mrd. m³"
+  },
+  {
+    "id": "fc-aa-douglasie-wertholz-submission-2026",
+    "groesse": "Durchschnittspreis Douglasien-Wertholz auf Submissionen",
+    "wert": 290,
+    "spanne": [
+      287,
+      300
+    ],
+    "einheit": "EUR/fm",
+    "bezugsjahr": 2026,
+    "geltung": "Norddeutschland (NLF-Submission 344 fm) und Schleswig-Holstein (157 fm)",
+    "quelle": "nlf-2026-nadelwertholzsubmission",
+    "fundstelle": "S. 1; zweiter Wert lksh-2026-wertholzauktion, S. 3",
+    "status": "belegt",
+    "anmerkung": "287 und 299,88 EUR/fm; teuerste Douglasie in Schleswig-Holstein 409 EUR/fm; wert gerundet"
+  },
+  {
+    "id": "fc-aa-bayern-pflanzung-foerdersatz-2020",
+    "groesse": "Bayerischer Fördersatz Wiederaufforstung je Pflanze (WALDFÖPR 2020)",
+    "wert": 2.5,
+    "einheit": "EUR/Pflanze",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, 2020 bis zur Neufassung 2025; Wildlinge 1,40 EUR",
+    "quelle": "stmelf-2020-aktuell-foerderprogramm",
+    "fundstelle": "Abschnitt Kulturbegründung durch Pflanzung",
+    "status": "belegt",
+    "anmerkung": "seit 2025 3,80 EUR (stmelf-2025-waldfoepr)"
+  },
+  {
+    "id": "fc-aa-bayern-einschlag-sortimente-2025",
+    "groesse": "Bayerischer Holzeinschlag 2025 nach Sortimenten (Gesamtwald): Anteil Energieholz",
+    "wert": 34,
+    "einheit": "% der verwerteten Menge",
+    "bezugsjahr": 2025,
+    "geltung": "Bayern, alle Besitzarten",
+    "quelle": "bossenmaier-2026-holzeinschlag-bayern-2025",
+    "fundstelle": "Abb. 4, S. 21",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung: 6.369 von 18.968 Tsd. Efm verwertetes Holz (Stammholz 10.748 = 57 %, Industrieholz 1.851 = 10 %); bezogen auf den Gesamteinschlag 19,8 Mio. Fm 32 %; rückgerechnet 2024 rund 37 % Energieholz, 51 % Stammholz, 7 % Industrieholz (Basis Gesamteinschlag)"
   }
 ]

@@ -4,7 +4,7 @@ thema: arten
 status: umstritten
 stand: 2026-12-21
 geltung: Thüringen
-quellen: [andren-2006-luchs-ueberleben-skandinavien, tlt-2022-drs-7-6103-luchs, tlt-2024-drs-7-9668-luchs, tmuen-2024-lage-der-natur-thueringen, wwf-2026-luchse-thueringen, bund-th-2026-pm-luchsweibchen, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, bonnot-2020-fear-of-the-dark]
+quellen: [andren-2006-luchs-ueberleben-skandinavien, forsa-2021-akzeptanz-luchs-thueringen, tlt-2022-drs-7-6103-luchs, tlt-2024-drs-7-9668-luchs, tmuen-2024-lage-der-natur-thueringen, wwf-2026-luchse-thueringen, bund-th-2026-pm-luchsweibchen, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, bonnot-2020-fear-of-the-dark]
 ---
 
 # Luchs in Thüringen
@@ -43,7 +43,7 @@ Vor dem Projekt lebten in Thüringen nur wenige Luchse. Im Monitoringjahr 2020/2
 | Fördersumme | 2,83 Mio. € | 2023–2027 | [tmuen-2024-lage-der-natur-thueringen, S. 61] | amtlich |
 | ausgewildert | 9 | 13.08.2026 | [wwf-2026-luchse-thueringen; bund-th-2026-pm-luchsweibchen] | Eigenangabe |
 | bekannte Verluste | 1 Projekttier (Bahn, 09/2025) | 2026 | [wwf-2026-luchse-thueringen] | Eigenangabe |
-| Zustimmung in Umfrage | 87 % | ohne Jahr | [wwf-2026-luchse-thueringen] | Eigenangabe, Methode unbekannt |
+| Zustimmung in Umfrage | 87 % | 2021 | [forsa-2021-akzeptanz-luchs-thueringen, S. 6–7] | Online-Umfrage von forsa im Auftrag des WWF, 1.019 Befragte ab 18 Jahren, ±3 Prozentpunkte; vom WWF ohne Jahr zitiert [wwf-2026-luchse-thueringen] |
 
 ## Streitpunkte
 
