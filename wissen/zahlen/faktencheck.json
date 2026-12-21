@@ -398,7 +398,10 @@
   {
     "id": "fc-c-buchdrucker-ei-bis-jungkaefer-20c",
     "groesse": "Entwicklungsdauer Buchdrucker vom Ei bis zum Ende der Puppenruhe / bis zum Ausflug nach Reifungsfraß bei konstant 20 °C (Labor)",
-    "spanne": [29, 46],
+    "spanne": [
+      29,
+      46
+    ],
     "einheit": "Tage",
     "bezugsjahr": 1998,
     "geltung": "Labor, konstante Temperatur, Population aus der Schweiz",
@@ -5058,7 +5061,10 @@
     "id": "fc-c-sanitation-anteil-lothar-schweiz",
     "groesse": "Mittlerer Anteil des Käferholzes, der als Sanitärhieb genutzt wurde (Forstreviere nach Lothar)",
     "wert": 80,
-    "spanne": [52, 100],
+    "spanne": [
+      52,
+      100
+    ],
     "einheit": "%",
     "bezugsjahr": "2000-2007",
     "geltung": "Schweiz, Forstreviere mit Lothar-Schäden",
@@ -5071,7 +5077,10 @@
     "id": "fc-c-sanitation-effekt-lothar-schweiz",
     "groesse": "Wirkung eines um eine Standardabweichung höheren Sanitärhiebanteils auf den Buchdrucker-Befall im Folgejahr (Regressionskoeffizient)",
     "wert": -0.057,
-    "spanne": [-0.066, -0.057],
+    "spanne": [
+      -0.066,
+      -0.057
+    ],
     "einheit": "je SD",
     "bezugsjahr": "2000-2007",
     "geltung": "Schweiz, Forstreviere nach Lothar",
@@ -5084,7 +5093,10 @@
     "id": "fc-c-raeumung-sturmholz-anteil-lothar",
     "groesse": "Anteil des Lothar-Sturmholzes, der bis September 2000 geräumt war",
     "wert": 84,
-    "spanne": [65, 100],
+    "spanne": [
+      65,
+      100
+    ],
     "einheit": "%",
     "bezugsjahr": 2000,
     "geltung": "Schweiz, Forstreviere mit Lothar-Schäden",
@@ -5097,7 +5109,10 @@
     "id": "fc-c-bekaempfung-schwelle-modell-sambia",
     "groesse": "Anteil der Käfer, der durch Gegenspieler und Bekämpfung zusammen getötet werden muss, damit Massenvermehrungen selten werden (Simulationsmodell)",
     "wert": 80,
-    "spanne": [70, 80],
+    "spanne": [
+      70,
+      80
+    ],
     "einheit": "%",
     "bezugsjahr": 2011,
     "geltung": "Modell SAMBIA, Bestand von 33 ha, an den NP Bayerischer Wald angelehnt",
@@ -5146,7 +5161,10 @@
     "id": "fc-j-klimageschwindigkeit-global",
     "groesse": "Geschwindigkeit der Verschiebung von Temperaturzonen, weltweites Mittel (Szenario A1B, 2050–2100)",
     "wert": 420,
-    "spanne": [110, 1460],
+    "spanne": [
+      110,
+      1460
+    ],
     "einheit": "m/Jahr",
     "bezugsjahr": 2009,
     "geltung": "global",
@@ -5947,5 +5965,65 @@
     "fundstelle": "Abb. 4, S. 21",
     "status": "belegt",
     "anmerkung": "eigene Rechnung: 6.369 von 18.968 Tsd. Efm verwertetes Holz (Stammholz 10.748 = 57 %, Industrieholz 1.851 = 10 %); bezogen auf den Gesamteinschlag 19,8 Mio. Fm 32 %; rückgerechnet 2024 rund 37 % Energieholz, 51 % Stammholz, 7 % Industrieholz (Basis Gesamteinschlag)"
+  },
+  {
+    "id": "fc-aa-th-zuschuss-aufarbeitung-schadholz-2021",
+    "groesse": "Thüringer Festbetrag für die Aufarbeitung von Schadholz (auch Käferholz), Maßnahme K 2.2 der Forstförderrichtlinie",
+    "wert": 7.5,
+    "einheit": "EUR/fm",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen, 2021–2023; Besitz bis 20 ha das 1,125-Fache (rund 8,44 EUR/fm)",
+    "quelle": "tmil-2021-frl-forst",
+    "fundstelle": "Anlage 1, K 2.2, PDF-S. 34",
+    "status": "belegt",
+    "anmerkung": "ab 2024 keine Anträge auf K 2.2 mehr angenommen (wbv-thueringen-2022-2024-der-waldbesitzer, Heft 1/2024); Entrindung 5,00, Insektizid 1,90, Hacken 8,30, Transport 4,30–5,80 EUR/fm"
+  },
+  {
+    "id": "fc-aa-eu-einfuhr-nadelschnittholz-ru-by-2021",
+    "groesse": "EU-Einfuhr Nadelschnittholz aus Russland und Belarus vor den Sanktionen",
+    "wert": 7.07,
+    "einheit": "Mio. m³",
+    "bezugsjahr": 2021,
+    "geltung": "EU-27; 2023 praktisch null",
+    "quelle": "eurostat-2026-comext-holzeinfuhren-russland-belarus",
+    "fundstelle": "DS-045409, KN 4407 1x, eigene Addition",
+    "status": "belegt",
+    "anmerkung": "Russland 4,46, Belarus 2,61 Mio. m³; dazu aus Russland 5,0 Mio. m³ Rohholz (KN 4403)"
+  },
+  {
+    "id": "fc-aa-fichte-stammholz-index-tief-2020",
+    "groesse": "Index Fichte Stammholz, Monatstief September 2020 (2015 = 100)",
+    "wert": 57.6,
+    "einheit": "Index",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland, Staatsforsten",
+    "quelle": "destatis-2021-fachserie17-r1-2020-12",
+    "fundstelle": "Tab. 6, S. 14",
+    "status": "belegt",
+    "anmerkung": "Jahresmittel 2014 105,0; Rückgang 45 % (eigene Rechnung)"
+  },
+  {
+    "id": "fc-aa-nadelschnittholz-index-2021",
+    "groesse": "Erzeugerpreisindex Nadelschnittholz, Jahresmittel 2021 (2015 = 100)",
+    "wert": 162.1,
+    "einheit": "Index",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland, Inlandsabsatz",
+    "quelle": "destatis-2023-fachserie17-r2-nadelschnittholz",
+    "fundstelle": "Tab. 1.1",
+    "status": "belegt",
+    "anmerkung": "2020 97,6; Gipfel Mai 2022 205,9; Stammholz 2021 nur 83,3"
+  },
+  {
+    "id": "fc-aa-privathaftpflicht-unbebaute-grundstuecke-premium",
+    "groesse": "Höchstfläche unbebauter Grundstücke in einzelnen Premiumtarifen der Privathaftpflicht",
+    "wert": 2,
+    "einheit": "ha",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland, zwei Bedingungswerke; GDV-Muster und Grundtarife ohne solche Grundstücke",
+    "quelle": "wuerttembergische-2026-avb-phv-premium",
+    "fundstelle": "Nr. 6.24, S. 11",
+    "status": "belegt",
+    "anmerkung": "ebenso gev-2025-avb-phv-premium, A1-6.3.2 (20.000 m²); Wald nicht ausdrücklich genannt"
   }
 ]

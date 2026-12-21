@@ -567,7 +567,7 @@ Auf Wunsch des Projektverantwortlichen wurden die 55 Videos nachgeholt, die in R
 | Holzernte-Technik (Harvester, Seilkran, Rückepferd, Fälltechnik), Holzverkauf, Sortierung und Planung einer Holzernte | 17 | ergänzt: `medien/praxisstimmen-forstunternehmer-holzernte.md` |
 | Holzmarkt, Waldkauf und Waldwert, laufende Kosten, Geldanlage, Forstbetriebsgemeinschaften | 15 (davon 1 Dublette) | ergänzt: `medien/praxisstimmen-holzmarkt-waldbesitz.md` |
 
-- **Faktencheck:** Die neuen Behauptungen sind in den Einträgen als „noch nicht geprüft“ vermerkt, soweit nicht dieselbe Behauptung schon in einem Teil `medien/praxisbehauptungen-im-faktencheck*.md` geprüft ist. Diese Vermerke sind inzwischen durch Urteile der vierten Faktencheck-Runde ersetzt (Blöcke X bis AA, siehe „Stand des Faktenchecks“); in `medien/praxisstimmen-holzmarkt-waldbesitz.md` stehen sie noch, weil dieser Teil neu ausgewertet wird.
+- **Faktencheck:** Die neuen Behauptungen sind in den Einträgen als „noch nicht geprüft“ vermerkt, soweit nicht dieselbe Behauptung schon in einem Teil `medien/praxisbehauptungen-im-faktencheck*.md` geprüft ist. Diese Vermerke sind inzwischen durch Urteile der vierten Faktencheck-Runde ersetzt (Blöcke X bis AA, siehe „Stand des Faktenchecks“), in `medien/praxisstimmen-holzmarkt-waldbesitz.md` nach der Neuauswertung am 21.12.2026.
 - **Verbleibende Schieflagen:**
   - Wasserrückhalt im Wald ist durch den Abbruch ganz ausgefallen.
   - Zum Luchs sprechen nur Projektträger und ein Landesjagdverband, der unter Bedingungen mitmacht; eine unabhängige luchskritische Stimme aus Thüringen fehlt weiter.
@@ -584,13 +584,13 @@ Die Behauptungen aus den Einträgen `praxisstimmen-*.md` sind in vier Runden geg
 | 1 (Blöcke A–H) | ausgewählte Behauptungen aus Runde 1 und 2 der Auswertung | 124 | 5 | 72 | 12 | 26 | 9 |
 | 2 (Blöcke I–P) | übrige Listenbehauptungen | 187 | 38 | 96 | 10 | 13 | 30 |
 | 3 (Blöcke Q–W) | Behauptungen aus den 78 Folgen der Runde 3 der Auswertung | 216 | 19 | 89 | 13 | 25 | 70 |
-| 4 (Blöcke X–AA) | Behauptungen aus den 43 inhaltlich neuen Videos der Runde 4 der Auswertung | 99 | 10 | 57 | 5 | 7 | 20 |
-| | **zusammen** | **626** | **72** | **314** | **40** | **71** | **129** |
+| 4 (Blöcke X–AA) | Behauptungen aus den 43 inhaltlich neuen Videos der Runde 4 der Auswertung | 111 | 13 | 63 | 6 | 7 | 22 |
+| | **zusammen** | **638** | **75** | **320** | **41** | **71** | **131** |
 
 - In Runde 3 waren weitere 40, in Runde 4 weitere 17 Behauptungen inhaltlich schon geprüft; sie verweisen auf die vorhandenen Einträge.
 - Berichtigt 21.12.2026: Die Zeile der Runde 3 nannte bisher 88 „unter Bedingungen“ und 26 „falsch/überholt“; nach Zählung der Urteile in den acht Teilen sind es 89 und 25 (wie im Haupteintrag), weil FC-Q01 am selben Tag auf „stimmt unter Bedingungen“ berichtigt wurde.
 - Jeder Listenpunkt „Behauptungen, die eine schriftliche Quelle bräuchten“ in den `praxisstimmen-*.md` trägt jetzt einen Vermerk „Faktencheck“ mit Urteil und Eintragsnummer; zugeordnete Abgleichzeilen ebenso. Veraltete Vermerke („unbelegt“, „nicht gefunden“) sind dort ersetzt, wo ein Urteil vorliegt.
-- Stand der Vermerke: 487 Listenpunkte in 13 Einträgen; 413 Abgleichzeilen mit Faktencheck-Vermerk, davon 128 mit ersetztem veraltetem Vermerk. Wo eine Praxisaussage das Gegenteil einer geprüften These behauptet, steht „Gegenthese zu FC-…“ statt des übernommenen Urteils. In Runde 4 wurden in `praxisstimmen-wolf-luchs.md`, `praxisstimmen-borkenkaefer-waldschutz.md` und `praxisstimmen-forstunternehmer-holzernte.md` 107 Vermerke „noch nicht geprüft“ durch Urteile ersetzt (60 Listenpunkte, 47 Abgleichzeilen); in `praxisstimmen-holzmarkt-waldbesitz.md` stehen die 34 Vermerke der Runde 4 noch aus.
+- Stand der Vermerke: 522 Listenpunkte in 13 Einträgen; 428 Abgleichzeilen mit Faktencheck-Vermerk, davon 128 mit ersetztem veraltetem Vermerk. Wo eine Praxisaussage das Gegenteil einer geprüften These behauptet, steht „Gegenthese zu FC-…“ statt des übernommenen Urteils. In Runde 4 wurden in `praxisstimmen-wolf-luchs.md`, `praxisstimmen-borkenkaefer-waldschutz.md` und `praxisstimmen-forstunternehmer-holzernte.md` 107 Vermerke „noch nicht geprüft“ durch Urteile ersetzt (60 Listenpunkte, 47 Abgleichzeilen); in `praxisstimmen-holzmarkt-waldbesitz.md` wurden am 21.12.2026 nach der Neuauswertung 50 Vermerke eingetragen (35 Listenpunkte, 15 Abgleichzeilen; davon 12 Listenpunkte und 5 Abgleichzeilen mit neu geprüften Behauptungen FC-AA28 bis FC-AA39). Nr. 30 wechselte dabei nach berichtigtem Wortlaut von „stimmt unter Bedingungen“ auf „nicht prüfbar“ (FC-AA04).
 - Das Urteil gilt der Behauptung, nicht dem Sprecher. Fast jede falsche Aussage hat einen wahren Kern; der häufigste Fehler ist eine Verallgemeinerung über Standort, Region oder Zeitpunkt hinaus (etwa bayerische oder bundesweite Zahlen für Thüringen, Zahlen von 2021 nach der Bundeswaldinventur 2022).
 - Die Lager irren unterschiedlich: Jagd- und Holzmarkt-Podcasts liefern viele nicht prüfbare Revier- und Betriebsangaben; Landespolitik und Verbände eher veraltete Zahlen; Holznutzungs- und Jagdkritik eher Zuspitzungen mit wahrem Kern.
 
