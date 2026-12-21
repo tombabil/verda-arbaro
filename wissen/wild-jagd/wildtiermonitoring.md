@@ -4,14 +4,14 @@ thema: wild-jagd
 status: belegt
 stand: 2026-12-21
 geltung: Thüringen
-quellen: [tottewitz-1999-losungszaehlung-thueringen-landesweit, ebert-klamm-2022-kotgenotypisierung-hainich, franke-2012-ir-vis-befliegung-huftiere, thjgavo-2026, djv-2025-wild-bericht-2023, uni-goettingen-2026-schalenwildmonitoring-thueringer-wald, tmsgaf-2026-asp-informationen, tlt-2023-drs-7-7567-fuchsbandwurm, djv-2026-wildunfallstatistik]
+quellen: [tottewitz-1999-losungszaehlung-thueringen-landesweit, ebert-klamm-2022-kotgenotypisierung-hainich, franke-2012-ir-vis-befliegung-huftiere, thjgavo-2026, djv-2025-wild-bericht-2023, uni-goettingen-2026-schalenwildmonitoring-thueringer-wald, tmsgaf-2026-asp-informationen, tlt-2023-drs-7-7567-fuchsbandwurm, djv-2026-wildunfallstatistik, wohlfahrt-2025-rem-kleine-reviere]
 ---
 
 # Wildtiermonitoring in Thüringen
 
 ## Kurzfassung
 
-In Thüringen gibt es kein landeseigenes, flächendeckendes Zählprogramm für Wildtiere. Bestandswissen entsteht aus vier Quellen. Erstens WILD, das bundesweite Monitoring der Jägerschaft: Revierinhaber schätzen alle zwei Jahre ein, welche Arten vorkommen; dazu kommen Zählungen des Feldhasen in Referenzgebieten. Thüringen war 2023 mit 1.251 Jagdbezirken und 44 % der Jagdfläche beteiligt [djv-2025-wild-bericht-2023, S. 6]. Zweitens Jagd- und Fallwildstrecken. Drittens das Seuchenmonitoring an Fallwild und erlegten Tieren am Landesamt für Verbraucherschutz [tmsgaf-2026-asp-informationen; tlt-2023-drs-7-7567-fuchsbandwurm]. Viertens Einzelprojekte, etwa die Kotgenetik-Schätzung im Nationalpark Hainich 2018 (rund 3,4 Rothirsche je 100 ha) [ebert-klamm-2022-kotgenotypisierung-hainich, S. 19–20] oder das Fotofallen-Monitoring von Reh- und Rotwild im Thüringer Wald, das die Luchsansiedlung begleitet [uni-goettingen-2026-schalenwildmonitoring-thueringer-wald].
+In Thüringen gibt es kein landeseigenes, flächendeckendes Zählprogramm für Wildtiere. Bestandswissen entsteht aus vier Quellen. Erstens WILD, das bundesweite Monitoring der Jägerschaft: Revierinhaber schätzen alle zwei Jahre ein, welche Arten vorkommen; dazu kommen Zählungen des Feldhasen in Referenzgebieten. Thüringen war 2023 mit 1.251 Jagdbezirken und 44 % der Jagdfläche beteiligt [djv-2025-wild-bericht-2023, S. 6]. Zweitens Jagd- und Fallwildstrecken. Drittens das Seuchenmonitoring an Fallwild und erlegten Tieren am Landesamt für Verbraucherschutz [tmsgaf-2026-asp-informationen; tlt-2023-drs-7-7567-fuchsbandwurm]. Viertens Einzelprojekte, etwa die Kotgenetik-Schätzung im Nationalpark Hainich 2018 (rund 3,4 Rothirsche je 100 ha) [ebert-klamm-2022-kotgenotypisierung-hainich, S. 19–20] oder das Fotofallen-Monitoring von Reh- und Rotwild im Thüringer Wald, das die Luchsansiedlung begleitet [uni-goettingen-2026-schalenwildmonitoring-thueringer-wald]. Was Wildkameras methodisch leisten, steht in `wildkameras.md`.
 
 ## Grundlagen
 
@@ -57,6 +57,7 @@ Kennzahlen: `../zahlen/wildarten-thueringen.json`, Kennungen `wa-monitoring-*`.
 
 - Bestände sollten im Spiel **nicht exakt bekannt** sein. Der Spieler erhält Schätzungen mit Unsicherheit: aus der Strecke, aus Fallwild und optional aus einem gekauften Monitoring wie Fotofallen.
 - Monitoring-Maßnahmen mit Kosten verringern die Unsicherheit. Belegte Kosten, Zeitbedarf und Fehlerspannen je Verfahren und ein Vorschlag für die Messinstrumente stehen in `bestandsschaetzung-verfahren.md` und `weisergatter-und-verbissaufnahme.md` (Kennzahlen `bs-*`).
+- Eine Monitoring-Maßnahme mit Kosten (Fotofallen, Scheinwerferzählung) könnte die Unsicherheit verringern. Für Fotofallen sind Kosten und Genauigkeit inzwischen teilweise belegt: Mit 20 Kameras je Revier liegt der Variationskoeffizient einer Dichteschätzung beim Reh um 0,42, beim Rothirsch um 0,51 [wohlfahrt-2025-rem-kleine-reviere, Tab. 2]. Methoden, Fehlerquellen, Kosten und ein Vorschlag für das Messmodell stehen in `wildkameras.md`.
 
 ## Offene Fragen
 

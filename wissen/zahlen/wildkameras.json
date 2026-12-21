@@ -1,0 +1,561 @@
+[
+  {
+    "id": "wk-rem-cv-reh-20kameras",
+    "groesse": "Variationskoeffizient der REM-Dichteschätzung Reh bei 20 Kameras je Revier",
+    "wert": 0.42,
+    "spanne": [
+      0.27,
+      0.92
+    ],
+    "einheit": "dimensionslos",
+    "bezugsjahr": 2022,
+    "geltung": "Österreich, 19 Reviere 115–1.046 ha",
+    "quelle": "wohlfahrt-2025-rem-kleine-reviere",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "21–32 Tage, 384–566 Kameratage je Revier"
+  },
+  {
+    "id": "wk-rem-cv-rothirsch-20kameras",
+    "groesse": "Variationskoeffizient der REM-Dichteschätzung Rothirsch bei 20 Kameras je Revier",
+    "wert": 0.51,
+    "spanne": [
+      0.35,
+      0.6
+    ],
+    "einheit": "dimensionslos",
+    "bezugsjahr": 2022,
+    "geltung": "Österreich, 6 Reviere",
+    "quelle": "wohlfahrt-2025-rem-kleine-reviere",
+    "fundstelle": "Tab. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "wk-rem-cv-mittel-20kameras",
+    "groesse": "Mittlerer Variationskoeffizient REM über alle Arten und Reviere (20 Kameras)",
+    "wert": 0.45,
+    "einheit": "dimensionslos",
+    "bezugsjahr": 2022,
+    "geltung": "Österreich, 28 Populationen",
+    "quelle": "wohlfahrt-2025-rem-kleine-reviere",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Median 0,41"
+  },
+  {
+    "id": "wk-rem-cv-reh-60kameras",
+    "groesse": "Variationskoeffizient REM Reh bei 60 Kamerastandorten (Simulation)",
+    "wert": 0.24,
+    "einheit": "dimensionslos",
+    "bezugsjahr": 2022,
+    "geltung": "Österreich",
+    "quelle": "wohlfahrt-2025-rem-kleine-reviere",
+    "fundstelle": "S. 10–11",
+    "status": "belegt"
+  },
+  {
+    "id": "wk-rem-cv-rothirsch-plateau",
+    "groesse": "Untergrenze des Variationskoeffizienten REM Rothirsch ab etwa 30 Standorten (Simulation)",
+    "wert": 0.39,
+    "einheit": "dimensionslos",
+    "bezugsjahr": 2022,
+    "geltung": "Österreich",
+    "quelle": "wohlfahrt-2025-rem-kleine-reviere",
+    "fundstelle": "S. 10–11",
+    "status": "belegt"
+  },
+  {
+    "id": "wk-rem-klumpung-k-reh",
+    "groesse": "Klumpungsparameter k der Begegnungsraten (negative Binomialverteilung) Reh",
+    "wert": 1.0,
+    "einheit": "dimensionslos",
+    "bezugsjahr": 2022,
+    "geltung": "Österreich",
+    "quelle": "wohlfahrt-2025-rem-kleine-reviere",
+    "fundstelle": "S. 8–11",
+    "status": "belegt",
+    "anmerkung": "± 0,11"
+  },
+  {
+    "id": "wk-rem-klumpung-k-rothirsch",
+    "groesse": "Klumpungsparameter k der Begegnungsraten Rothirsch",
+    "wert": 0.5,
+    "einheit": "dimensionslos",
+    "bezugsjahr": 2022,
+    "geltung": "Österreich",
+    "quelle": "wohlfahrt-2025-rem-kleine-reviere",
+    "fundstelle": "S. 8–11",
+    "status": "belegt",
+    "anmerkung": "± 0,12"
+  },
+  {
+    "id": "wk-rem-cv-spanien-mittel",
+    "groesse": "Mittlerer Variationskoeffizient REM in 13 Feldvergleichen",
+    "wert": 0.47,
+    "spanne": [
+      0.34,
+      0.75
+    ],
+    "einheit": "dimensionslos",
+    "bezugsjahr": 2022,
+    "geltung": "Spanien",
+    "quelle": "palencia-2022-rem-zuverlaessigkeit",
+    "fundstelle": "S. 676",
+    "status": "belegt",
+    "anmerkung": "Referenzmethoden 0,25 (0,13–0,47)"
+  },
+  {
+    "id": "wk-rem-standorte-cv020",
+    "groesse": "Kamerastandorte für Variationskoeffizient unter 0,20 (REM, Simulation)",
+    "wert": 60,
+    "einheit": "Standorte",
+    "bezugsjahr": 2022,
+    "geltung": "Spanien",
+    "quelle": "palencia-2022-rem-zuverlaessigkeit",
+    "fundstelle": "S. 670; Anhang S3",
+    "status": "belegt"
+  },
+  {
+    "id": "wk-radius-reh",
+    "groesse": "Wirksamer Erfassungsradius Reh",
+    "wert": 4.9,
+    "einheit": "m",
+    "bezugsjahr": 2022,
+    "geltung": "Spanien",
+    "quelle": "palencia-2022-rem-zuverlaessigkeit",
+    "fundstelle": "Tab. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "wk-radius-rothirsch",
+    "groesse": "Wirksamer Erfassungsradius Rothirsch",
+    "spanne": [
+      4.5,
+      4.6
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2022,
+    "geltung": "Spanien",
+    "quelle": "palencia-2022-rem-zuverlaessigkeit",
+    "fundstelle": "Tab. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "wk-radius-wildschwein",
+    "groesse": "Wirksamer Erfassungsradius Wildschwein",
+    "spanne": [
+      2.9,
+      8.0
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2022,
+    "geltung": "Spanien",
+    "quelle": "palencia-2022-rem-zuverlaessigkeit",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "2,9–3,4 m in vier Erhebungen, 8,0 m in Doñana"
+  },
+  {
+    "id": "wk-tageslaufstrecke",
+    "groesse": "Tageslaufstrecke von Huftieren (REM-Eingangsgröße)",
+    "spanne": [
+      1.8,
+      15.8
+    ],
+    "einheit": "km/Tag",
+    "bezugsjahr": 2022,
+    "geltung": "Spanien",
+    "quelle": "palencia-2022-rem-zuverlaessigkeit",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "je nach Art und Gebiet"
+  },
+  {
+    "id": "wk-ctds-cv-beispiel",
+    "groesse": "Variationskoeffizient CTDS im Feldbeispiel mit 23 Kameras",
+    "spanne": [
+      0.27,
+      0.4
+    ],
+    "einheit": "dimensionslos",
+    "bezugsjahr": 2014,
+    "geltung": "Taï-Nationalpark (Ducker)",
+    "quelle": "howe-2017-camera-trap-distance-sampling",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Simulation: 0,119; 99,8 % der Varianz aus Begegnungsrate zwischen Standorten"
+  },
+  {
+    "id": "wk-dichte-rothirsch-bayerwald-rem",
+    "groesse": "Rothirschdichte Bayerischer Wald/Šumava nach REM, Spanne der Jahreszeiten",
+    "spanne": [
+      1.2,
+      3.23
+    ],
+    "einheit": "Tiere/km²",
+    "bezugsjahr": 2018,
+    "geltung": "Bayerischer Wald und Šumava, 230 km²",
+    "quelle": "henrich-2022-rem-ctds-rotwild-reh-bayerwald",
+    "fundstelle": "Tab. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "wk-dichte-reh-bayerwald-rem",
+    "groesse": "Rehdichte Bayerischer Wald/Šumava nach REM, Spanne der Jahreszeiten",
+    "spanne": [
+      0.38,
+      1.21
+    ],
+    "einheit": "Tiere/km²",
+    "bezugsjahr": 2018,
+    "geltung": "Bayerischer Wald und Šumava",
+    "quelle": "henrich-2022-rem-ctds-rotwild-reh-bayerwald",
+    "fundstelle": "Tab. 2",
+    "status": "umstritten",
+    "anmerkung": "CTDS ergibt 0,20–0,47; Faktor 2–3 Unterschied ohne Referenz"
+  },
+  {
+    "id": "wk-dichte-reh-bayerwald-ctds",
+    "groesse": "Rehdichte Bayerischer Wald/Šumava nach CTDS, Spanne der Jahreszeiten",
+    "spanne": [
+      0.2,
+      0.47
+    ],
+    "einheit": "Tiere/km²",
+    "bezugsjahr": 2018,
+    "geltung": "Bayerischer Wald und Šumava",
+    "quelle": "henrich-2022-rem-ctds-rotwild-reh-bayerwald",
+    "fundstelle": "Tab. 2",
+    "status": "umstritten"
+  },
+  {
+    "id": "wk-dichte-reh-oesterreich",
+    "groesse": "Rehdichte in 19 österreichischen Revieren nach REM (Mittel)",
+    "wert": 17.6,
+    "spanne": [
+      2.5,
+      80.5
+    ],
+    "einheit": "Tiere/km²",
+    "bezugsjahr": 2022,
+    "geltung": "Österreich",
+    "quelle": "wohlfahrt-2025-rem-kleine-reviere",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "± 4,1"
+  },
+  {
+    "id": "wk-dichte-rothirsch-oesterreich",
+    "groesse": "Rothirschdichte in 6 österreichischen Revieren nach REM (Mittel)",
+    "wert": 4.5,
+    "spanne": [
+      0.4,
+      8.1
+    ],
+    "einheit": "Tiere/km²",
+    "bezugsjahr": 2022,
+    "geltung": "Österreich",
+    "quelle": "wohlfahrt-2025-rem-kleine-reviere",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "± 1,4"
+  },
+  {
+    "id": "wk-verhalten-fehler-max",
+    "groesse": "Größter verhaltensbedingter Fehler einer Kamera-Dichteschätzung (neugierige Tiere, CTDS)",
+    "wert": 19,
+    "einheit": "%",
+    "bezugsjahr": 2018,
+    "geltung": "Bayerischer Wald",
+    "quelle": "henrich-2022-rem-ctds-rotwild-reh-bayerwald",
+    "fundstelle": "S. 7, 10–11",
+    "status": "belegt",
+    "anmerkung": "jahreszeitliche Laufgeschwindigkeit 11–14 %, Geschlechterverhältnis Reh bis 15 %, Gruppengröße 5–6 %"
+  },
+  {
+    "id": "wk-wechsel-erfassung-hirsch",
+    "groesse": "Mehr Erfassung des Weißwedelhirsches am Wechsel gegenüber Zufallspunkt",
+    "wert": 24,
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Virginia (USA)",
+    "quelle": "kolowski-forrester-2017-kamerastandort-wechsel",
+    "fundstelle": "S. 13, Tab. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "wk-wechsel-aufnahmen-max",
+    "groesse": "Höchster Mehrfachwert an Aufnahmen an Wechseln gegenüber Zufallspunkten (einzelne Arten)",
+    "wert": 9.7,
+    "einheit": "Faktor",
+    "bezugsjahr": 2017,
+    "geltung": "Virginia (USA)",
+    "quelle": "kolowski-forrester-2017-kamerastandort-wechsel",
+    "fundstelle": "S. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "wk-kameratage-standort-min",
+    "groesse": "Richtwert Kameratage je Standort für Dichteschätzungen",
+    "wert": 30,
+    "einheit": "Kameratage",
+    "bezugsjahr": 2019,
+    "geltung": "Böhmerwald",
+    "quelle": "henrich-2021-rotwildmonitoring-boehmerwald",
+    "fundstelle": "Diskussion S. 183",
+    "status": "belegt"
+  },
+  {
+    "id": "wk-ausfall-kameras",
+    "groesse": "Anteil ausgefallener Kameras je Durchgang (ganz oder vorzeitig)",
+    "wert": 12,
+    "einheit": "%",
+    "bezugsjahr": 2022,
+    "geltung": "Österreich",
+    "quelle": "wohlfahrt-2025-rem-kleine-reviere",
+    "fundstelle": "S. 4",
+    "status": "belegt",
+    "anmerkung": "7 % ganz (Technik 6 %, Diebstahl 1 %), 5 % vorzeitig"
+  },
+  {
+    "id": "wk-diebstahl-kameras-anteil",
+    "groesse": "Anteil gestohlener Kameras je Durchgang",
+    "wert": 1,
+    "einheit": "%",
+    "bezugsjahr": 2022,
+    "geltung": "Österreich",
+    "quelle": "wohlfahrt-2025-rem-kleine-reviere",
+    "fundstelle": "S. 4",
+    "status": "belegt",
+    "anmerkung": "Ein Durchgang von 21–32 Tagen; nicht auf ein Jahr hochgerechnet"
+  },
+  {
+    "id": "wk-laufanteil-fallennaechte-kora",
+    "groesse": "Anteil tatsächlich laufender Fallennächte im Schweizer Luchsmonitoring",
+    "wert": 97.6,
+    "spanne": [
+      84.2,
+      99.9
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Schweiz",
+    "quelle": "zimmermann-2021-kora-luchs-surselva",
+    "fundstelle": "S. 3, 6",
+    "status": "belegt"
+  },
+  {
+    "id": "wk-diebstahl-erlebt-anteil",
+    "groesse": "Anteil befragter Kameranutzer mit erlebtem Kameradiebstahl",
+    "wert": 74,
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "international (398 Befragte)",
+    "quelle": "meek-2019-kamerafallen-diebstahl-vandalismus",
+    "fundstelle": "S. 163",
+    "status": "belegt",
+    "anmerkung": "Vandalismus 42 %"
+  },
+  {
+    "id": "wk-kamera-preis-forschung",
+    "groesse": "Preis einer Forschungs-Wildkamera mit Gehäuse",
+    "spanne": [
+      250,
+      300
+    ],
+    "einheit": "EUR",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland/Tschechien",
+    "quelle": "henrich-2021-rotwildmonitoring-boehmerwald",
+    "fundstelle": "Tab. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "wk-kamera-preis-funk-handel",
+    "groesse": "Listenpreis einer Funk-Wildkamera im Handel",
+    "spanne": [
+      124.99,
+      249.99
+    ],
+    "einheit": "EUR",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "zeiss-2026-secacam-preise",
+    "fundstelle": "Kameraübersicht",
+    "status": "belegt",
+    "anmerkung": "Herstellerangabe, ein Hersteller; Metallgehäuse und Kabelschloss je 49,99 €"
+  },
+  {
+    "id": "wk-funktarif-jahr",
+    "groesse": "Jahrespreis Bildübertragung Funkkamera",
+    "spanne": [
+      28.68,
+      143.88
+    ],
+    "einheit": "EUR/Jahr",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "zeiss-2026-secacam-preise",
+    "fundstelle": "Price List Service Plans",
+    "status": "belegt",
+    "anmerkung": "100 Bilder/Monat bis praktisch unbegrenzt; Herstellerangabe"
+  },
+  {
+    "id": "wk-batterie-kosten-jahr",
+    "groesse": "Batteriekosten je Kamera und Jahr im Forschungsnetz",
+    "wert": 10,
+    "einheit": "EUR/Jahr",
+    "bezugsjahr": 2019,
+    "geltung": "Böhmerwald",
+    "quelle": "henrich-2021-rotwildmonitoring-boehmerwald",
+    "fundstelle": "Tab. 4",
+    "status": "belegt",
+    "anmerkung": "2.480 € für 248 Kameras; Tabelle nennt zusätzlich „60–10 €“, unklar"
+  },
+  {
+    "id": "wk-kontrollen-jahr",
+    "groesse": "Kontrollbesuche je Kamera und Jahr",
+    "spanne": [
+      3,
+      4
+    ],
+    "einheit": "Besuche/Jahr",
+    "bezugsjahr": 2019,
+    "geltung": "Böhmerwald",
+    "quelle": "henrich-2021-rotwildmonitoring-boehmerwald",
+    "fundstelle": "Tab. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "wk-sichtung-min-je-foto",
+    "groesse": "Zeitaufwand der Bildsichtung von Hand",
+    "wert": 1,
+    "einheit": "min/Foto",
+    "bezugsjahr": 2019,
+    "geltung": "Böhmerwald",
+    "quelle": "henrich-2021-rotwildmonitoring-boehmerwald",
+    "fundstelle": "Tab. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "wk-leerbilder-anteil",
+    "groesse": "Anteil leerer Bilder an Kamerafallenbildern",
+    "wert": 70,
+    "spanne": [
+      70,
+      75
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2019,
+    "geltung": "verschiedene Projekte",
+    "quelle": "beery-2019-megadetector-pipeline",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "75 % im Serengeti-Datensatz (norouzzadeh-2018-deep-learning-kamerafallen)"
+  },
+  {
+    "id": "wk-ki-vorfilter-einsparung",
+    "groesse": "Anteil der Bilder, die nach KI-Vorfilter nicht mehr von Hand gesichtet werden mussten",
+    "wert": 80,
+    "einheit": "%",
+    "bezugsjahr": 2019,
+    "geltung": "Idaho (USA), ein Projekt",
+    "quelle": "beery-2019-megadetector-pipeline",
+    "fundstelle": "S. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "wk-tierbilder-je-kameratag-bergwald",
+    "groesse": "Tierbilder je Kameratag im bayerischen Bergwald",
+    "wert": 3.2,
+    "einheit": "Bilder/Kameratag",
+    "bezugsjahr": 2020,
+    "geltung": "Karwendel und Chiemgau",
+    "quelle": "edelhoff-2025-lwf-fotofallen-bergwald",
+    "fundstelle": "S. 9",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Rechnung: über 180.000 Bilder / 56.752 Kameratage; drei Bilder je Auslösung"
+  },
+  {
+    "id": "wk-deepfaune-genauigkeit-bild",
+    "groesse": "Anteil richtig bestimmter Bilder durch DeepFaune auf unabhängigen Testdaten",
+    "wert": 93.6,
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Frankreich",
+    "quelle": "rigoudy-2023-deepfaune",
+    "fundstelle": "S. 12, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "je Bildserie 96,7 %"
+  },
+  {
+    "id": "wk-luchs-dichte-harz",
+    "groesse": "Dichte selbständiger Luchse im Harzer Referenzgebiet (Fang-Wiederfang)",
+    "wert": 2.3,
+    "einheit": "Tiere/100 km²",
+    "bezugsjahr": 2015,
+    "geltung": "Harz, 741 km²",
+    "quelle": "anders-middelhoff-2016-luchs-fotofallen-harz",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "mit Jungtieren 3,8; Bestand 17 (16–31)"
+  },
+  {
+    "id": "wk-luchs-dichte-pfaelzerwald",
+    "groesse": "Dichte selbständiger Luchse Pfälzerwald (räumlich explizites Fang-Wiederfang)",
+    "wert": 0.52,
+    "spanne": [
+      0.27,
+      1.01
+    ],
+    "einheit": "Tiere/100 km²",
+    "bezugsjahr": 2020,
+    "geltung": "Pfälzerwald, 1.000 km²",
+    "quelle": "port-2024-luchs-scr-pfaelzerwald",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Variationskoeffizient 0,34"
+  },
+  {
+    "id": "wk-wildkatze-dichte-jura",
+    "groesse": "Wildkatzendichte im Schweizer Jura (räumlich explizites Fang-Wiederfang)",
+    "wert": 26,
+    "spanne": [
+      17,
+      36
+    ],
+    "einheit": "Tiere/100 km²",
+    "bezugsjahr": 2020,
+    "geltung": "Schweizer Jura",
+    "quelle": "maronde-2020-wildkatze-scr-jura",
+    "fundstelle": "Zusammenfassung; Abschn. 3.1",
+    "status": "belegt",
+    "anmerkung": "je 100 km² geeigneten Lebensraums; ohne Lebensraummaske 17 (11–25); bezugsjahr = Erscheinungsjahr, Erhebungsjahr nicht im Steckbrief"
+  },
+  {
+    "id": "wk-luchs-monitoring-standorte",
+    "groesse": "Kamerastandorte für systematisches Luchsmonitoring je Population",
+    "spanne": [
+      48,
+      80
+    ],
+    "einheit": "Standorte",
+    "bezugsjahr": 2015,
+    "geltung": "Deutschland (Empfehlung)",
+    "quelle": "reinhardt-2015-bfn-skript-413-monitoring-wolf-luchs-baer",
+    "fundstelle": "S. 53–54",
+    "status": "belegt",
+    "anmerkung": "je ein Kamerapaar; 600–1.000 km²; mindestens 2 Monate; 4–5 Personenmonate je Jahr"
+  },
+  {
+    "id": "wk-luchs-scr-mindestbestand",
+    "groesse": "Bestandsgröße, unter der Fang-Wiederfang beim Luchs nicht robust ist",
+    "wert": 10,
+    "einheit": "Tiere",
+    "bezugsjahr": 2015,
+    "geltung": "Deutschland (Empfehlung)",
+    "quelle": "reinhardt-2015-bfn-skript-413-monitoring-wolf-luchs-baer",
+    "fundstelle": "S. 52",
+    "status": "belegt"
+  }
+]
