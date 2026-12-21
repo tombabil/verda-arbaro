@@ -4,7 +4,7 @@ thema: wild-jagd
 status: umstritten
 stand: 2026-12-21
 geltung: Europa
-quellen: [blanco-sundseth-2023-wolf-eu, di-bernardi-2025-wolves-europe, jarausch-2021-dispersal-de, wabakken-2026-ulv-skandinavien, naturvardsverket-2026-licensjakt-2027, ofb-2026-loups-2025-26, bafu-2026-regulierung-wolf, kupferschmid-thormann-2026-wolf-verjuengung, rl-eu-2025-1237-wolf, wielgus-peebles-2014-wolf-abschuss-risse, poudyal-2016-wolf-abschuss-gegenanalyse, bradley-2015-wolf-entnahme-rissrueckfall, grente-2025-wolf-abschuss-frankreich, kupferschmid-2018-wolf-calanda-verjuengung]
+quellen: [blanco-sundseth-2023-wolf-eu, jedrzejewski-2002-rissraten-wolf, kompaniyets-2017-wolf-control-modell, di-bernardi-2025-wolves-europe, jarausch-2021-dispersal-de, wabakken-2026-ulv-skandinavien, naturvardsverket-2026-licensjakt-2027, ofb-2026-loups-2025-26, bafu-2026-regulierung-wolf, kupferschmid-thormann-2026-wolf-verjuengung, rl-eu-2025-1237-wolf, wielgus-peebles-2014-wolf-abschuss-risse, poudyal-2016-wolf-abschuss-gegenanalyse, bradley-2015-wolf-entnahme-rissrueckfall, grente-2025-wolf-abschuss-frankreich, kupferschmid-2018-wolf-calanda-verjuengung]
 ---
 
 # Wolf in Europa
@@ -73,7 +73,7 @@ Die Zahlen sind nicht vergleichbar. Frankreich und Skandinavien schätzen den Be
 
 ## Ökologie: Wolf, Schalenwild und Wald
 
-**Nahrungsbedarf und Rissrate.** Im Białowieża-Urwald (Polen) tötete ein Wolf im Mittel 0,116 Huftiere je Tag, also rund 42 im Jahr [blanco-sundseth-2023-wolf-eu, S. 43, nach Jędrzejewski et al.]. Dieselbe Arbeitsgruppe nennt eine Nahrungsaufnahme von etwa 5,6 kg je Wolf und Tag. Danach nahmen Wölfe im Frühjahr rund 12 % des Rotwildbestands, etwa 40 % des jährlichen Zuwachses. Diese Werte stammen aus der Zusammenfassung des Fachartikels; der Volltext wurde nicht gelesen.
+**Nahrungsbedarf und Rissrate.** Im Białowieża-Urwald (Polen) tötete ein Wolf im Mittel 0,116 Huftiere je Tag, also rund 42 im Jahr; ein Rudel (Jagdgruppe im Mittel 4,4 Wölfe) 0,513 je Tag; die Nahrungsaufnahme lag bei 5,6 kg je Wolf und Tag [jedrzejewski-2002-rissraten-wolf, Zusammenfassung, Tab. 1; ebenso blanco-sundseth-2023-wolf-eu, S. 43]. Schnee steigerte die Rissrate auf Rotwild auf mehr als das Doppelte. Je 100 km² rissen Wölfe im Jahr 72 Rothirsche, 16 Rehe und 31 Wildschweine; beim Rotwild waren das 12 % des Frühjahrsbestands, 40 % des Zuwachses und 40 % der Jahressterblichkeit, beim Reh nur 7 % des Zuwachses. Mit steigender Rotwilddichte sank der Anteil: Wölfe begrenzten den Bestand, regulierten ihn aber nicht; Wolf, Luchs und Jagd wirkten zusammen [jedrzejewski-2002-rissraten-wolf, Tab. 3–4, S. 1350–1354].
 
 **Beuteanteile.** Wölfe in Mitteleuropa fressen vor allem Reh, Rothirsch und Wildschwein. Die Anteile hängen davon ab, welche Arten vor Ort häufig sind:
 
@@ -94,7 +94,7 @@ Die Zahlen sind nicht vergleichbar. Frankreich und Skandinavien schätzen den Be
 - **Herdenschutz oder Abschuss?**
   - Nach dem Kommissionsbericht scheint Prävention in Deutschland die Schäden zu senken; in Frankreich ist kein klarer Effekt erkennbar [blanco-sundseth-2023-wolf-eu, S. 51].
   - Frankreich führt den jüngsten Rückgang der Schäden auf Zäune und Hunde zurück [ofb-2026-loups-2025-26]. Die Schweiz nennt Herdenschutz und Regulierung gemeinsam [bafu-2026-regulierung-wolf].
-  - Ob Abschüsse Rissschäden senken, war lange umstritten. Wielgus und Peebles fanden auf Ebene ganzer US-Bundesstaaten im Folgejahr mehr Risse je getötetem Wolf [wielgus-peebles-2014-wolf-abschuss-risse, Ergebnisse]; eine Nachrechnung derselben Daten mit Zeittrend kehrt das Vorzeichen um [poudyal-2016-wolf-abschuss-gegenanalyse, Ergebnisse] (die Kritik von Kompaniyets und Evans ist nur aus der Zusammenfassung bekannt).
+  - Ob Abschüsse Rissschäden senken, war lange umstritten. Wielgus und Peebles fanden auf Ebene ganzer US-Bundesstaaten im Folgejahr mehr Risse je getötetem Wolf [wielgus-peebles-2014-wolf-abschuss-risse, Ergebnisse]; eine Nachrechnung derselben Daten mit Zeittrend kehrt das Vorzeichen um [poudyal-2016-wolf-abschuss-gegenanalyse, Ergebnisse]. Eine dritte Auswertung derselben Daten findet den positiven Zusammenhang wieder, deutet ihn aber als Folge des Bestandswachstums: Mehr Wölfe verursachen mehr Risse und damit mehr Abschüsse; erst wenn der Bestand sich seinem Gleichgewicht nähert, senken Abschüsse die Risse [kompaniyets-2017-wolf-control-modell, Zusammenfassung, S. 8, 11].
   - Feinere Auswertungen auf Rudel- bzw. Ortsebene sprechen inzwischen für eine örtliche, mäßige und zeitnahe Wirkung: In Montana, Idaho und Wyoming (1989–2008, 156 Rudel) verlängerte sich die mittlere Zeit bis zum nächsten Riss von 19 Tagen ohne Entnahme auf 64 Tage nach Teilentnahme und 730 Tage nach Entnahme des ganzen Rudels; Teilentnahmen wirkten nur, wenn sie binnen etwa einer Woche erfolgten [bradley-2015-wolf-entnahme-rissrueckfall, S. 1337 (Abstract), S. 1340 f.]. In den französischen Alpen (2011–2020, Vorher-nachher-Kontroll-Vergleich) senkte die Entnahme eines Wolfs die Angriffsdichte meist nur mäßig (je nach Raumskala etwa 6–23 %), Mehrfachentnahmen stärker, vor allem im Umkreis weniger Kilometer und in den ersten Wochen; die Wirkung kommt dort zum flächig verbreiteten Herdenschutz hinzu [grente-2025-wolf-abschuss-frankreich, Ergebnisse, Diskussion].
   - Übertragbarkeit: Beide Studien stammen aus Weidesystemen mit anderer Herdenschutzlage; welche Entnahmen in Deutschland zulässig sind, steht in `wolf-recht.md`.
 - **Wirkung auf Wild und Wald:** Örtliche Rückgänge von Muffel und Rotwild und weniger Verbiss sind beschrieben. Kausal belegte Effekte auf großer Fläche fehlen; die Jagd überlagert die Wirkung des Wolfs.
@@ -118,5 +118,5 @@ Wie sich sein Einfluss auf ein einzelnes Revier auswirkt, lässt sich aus europ�
 ## Offene Fragen
 
 - LCIE-Bewertung 2024 (Kaczensky et al.) und Bericht für die Berner Konvention (Boitani et al. 2022): Sie waren hinter einem Captcha und wurden nicht gelesen.
-- Primärarbeiten zu Rissrate, Nahrung und Verbiss (Jędrzejewski 2002, Nowak 2011, Kuijper 2013, Wikenros 2015): nur in der Zusammenfassung gelesen oder hinter einer Bezahlschranke.
+- Primärarbeiten zu Nahrung und Verbiss (Nowak 2011, Wikenros 2015): nur in der Zusammenfassung gelesen oder hinter einer Bezahlschranke. Jędrzejewski 2002 und Kuijper 2013 sind inzwischen am Original gelesen.
 - Abschussquoten im Baltikum, in der Slowakei und in Norwegen: nicht recherchiert.

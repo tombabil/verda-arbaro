@@ -167,20 +167,20 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen. Für Werte, die nu
 - **Herkunft:** `praxisstimmen-wolf-luchs.md`, Behauptung Nr. 16; [zabel-2021-jagdcast-70-luchs, 21:16; Erkennung unsicher]
 - **Lager:** Jagdpodcast mit Wildtierforschung (Nationalpark)
 - **Urteil:** stimmt
-- **Begründung:** In drei Schweizer Populationen überlebten im ersten Jahr im Mittel weniger als 40 %, in den Nordwestalpen etwa 30 %, bei Männchen in der Zentralschweiz 20 %. Erwachsene überlebten zu 70–85 % [vogt-2025-luchs-ueberleben-schweiz, Zusammenfassung; Abschn. 3.1, Tab. 2]. Die Methode unterschätzt das Jungtierüberleben nach Angabe der Autoren eher leicht.
+- **Begründung:** In drei Schweizer Populationen überlebten im ersten Jahr im Mittel weniger als 40 %, in den Nordwestalpen etwa 30 %, bei Männchen in der Zentralschweiz 20 %. Erwachsene überlebten zu 70–85 % [vogt-2025-luchs-ueberleben-schweiz, Zusammenfassung; Abschn. 3.1, Tab. 2]. Die Methode unterschätzt das Jungtierüberleben nach Angabe der Autoren eher leicht. Skandinavische Telemetriedaten passen dazu: Dort überlebten Luchse das erste Jahr je nach Gebiet und Geschlecht zu etwa 20–50 % [andren-2006-luchs-ueberleben-skandinavien, Tab. 2].
 - **Warum plausibel:** Das ist ein Grundbefund der Luchsforschung.
 - **Spielfolge (Vorschlag):** Nachwuchs wächst im Luchsmodul nur langsam: Überleben im ersten Jahr etwa 0,3, danach 0,6–0,85.
-- **Prüftiefe:** selbst an der Primärquelle gelesen: [vogt-2025-luchs-ueberleben-schweiz]; nur über die Wissensbasis (sekundär): keine
+- **Prüftiefe:** selbst an der Primärquelle gelesen: [vogt-2025-luchs-ueberleben-schweiz], [andren-2006-luchs-ueberleben-skandinavien]; nur über die Wissensbasis (sekundär): keine
 
 ### FC-P15 Luchse kommen in der Kulturlandschaft zurecht
 - **Behauptung:** Luchse kämen in der vom Menschen geprägten Kulturlandschaft außerhalb von Schutzgebieten gut zurecht.
 - **Herkunft:** `praxisstimmen-wolf-luchs.md`, Behauptung Nr. 17; [zabel-2021-jagdcast-70-luchs, 25:53–26:29]
 - **Lager:** Jagdpodcast mit Wildtierforschung (Nationalpark)
 - **Urteil:** stimmt unter Bedingungen
-- **Begründung:** Luchse überleben und vermehren sich in genutzten Landschaften [vogt-2025-luchs-ueberleben-schweiz, Einleitung]. Thüringen hatte 2020/21 acht territoriale Luchse im Südharz und Eichsfeld, außerhalb großer Schutzgebiete [tlt-2022-drs-7-6103-luchs, S. 1]. Aber Verkehr und illegale Tötung sind wichtige Todesursachen [vogt-2025-luchs-ueberleben-schweiz, Einleitung]. Kleine Vorkommen brechen leicht zusammen: In Nordhessen schrumpften sechs Tiere binnen eines Jahres auf eines [port-2021-luchs-trittstein-hessen, Ergebnisse]. Ein Projekttier in Thüringen starb 2025 an der Bahn [wwf-2026-luchse-thueringen].
+- **Begründung:** Luchse überleben und vermehren sich in genutzten Landschaften [vogt-2025-luchs-ueberleben-schweiz, Einleitung]. Thüringen hatte 2020/21 acht territoriale Luchse im Südharz und Eichsfeld, außerhalb großer Schutzgebiete [tlt-2022-drs-7-6103-luchs, S. 1]. Aber Verkehr und illegale Tötung sind wichtige Todesursachen [vogt-2025-luchs-ueberleben-schweiz, Einleitung]. Kleine Vorkommen brechen leicht zusammen: In Nordhessen schrumpften sechs Tiere binnen eines Jahres auf eines [port-2021-luchs-trittstein-hessen, Ergebnisse]. Ein Projekttier in Thüringen starb 2025 an der Bahn [wwf-2026-luchse-thueringen]. In skandinavischen Nutzlandschaften starben Erwachsene fast nur durch Menschen; die Jahressterblichkeit stieg mit Jagd und Wilderei von etwa 2 % auf 17 %, Wilderei machte 46 % der Todesfälle aus [andren-2006-luchs-ueberleben-skandinavien, S. 26, Tab. 2].
 - **Warum plausibel:** Für Einzeltiere stimmt es; für Populationen zählen Verkehr und Isolation.
 - **Spielfolge (Vorschlag):** Der Luchs kann im Spiel jeden größeren Wald besiedeln; Verkehrsdichte und Abstand zu anderen Vorkommen bestimmen, ob er bleibt.
-- **Prüftiefe:** selbst an der Primärquelle gelesen: [vogt-2025-luchs-ueberleben-schweiz, port-2021-luchs-trittstein-hessen]; nur über die Wissensbasis (sekundär): [tlt-2022-drs-7-6103-luchs, wwf-2026-luchse-thueringen]
+- **Prüftiefe:** selbst an der Primärquelle gelesen: [vogt-2025-luchs-ueberleben-schweiz, port-2021-luchs-trittstein-hessen], [andren-2006-luchs-ueberleben-skandinavien]; nur über die Wissensbasis (sekundär): [tlt-2022-drs-7-6103-luchs, wwf-2026-luchse-thueringen]
 
 ### FC-P16 Abwanderung zwischen Vorkommen nachgewiesen, aber verlustreich
 - **Behauptung:** Abwanderung von Luchsen zwischen deutschen Vorkommen sei nachgewiesen, aber verlustreich.

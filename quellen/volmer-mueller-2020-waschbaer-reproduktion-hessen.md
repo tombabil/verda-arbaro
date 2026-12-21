@@ -30,4 +30,4 @@ Einzige gefundene deutsche Untersuchung, die die Fortpflanzung von Waschbärinne
 
 ## Grenzen
 
-Die Vergleichsgruppe ist nicht unbejagt, sondern ohne gezielte Waschbärjagd; Herkunft der Tiere nicht zufällig; Implantationsnarben messen Trächtigkeiten, nicht aufgezogene Junge. Robel (1990) selbst wurde nicht gelesen.
+Die Vergleichsgruppe ist nicht unbejagt, sondern ohne gezielte Waschbärjagd; Herkunft der Tiere nicht zufällig; Implantationsnarben messen Trächtigkeiten, nicht aufgezogene Junge. Robel (1990) ist gesondert erfasst [robel-1990-waschbaer-stoerung-sterblichkeit].

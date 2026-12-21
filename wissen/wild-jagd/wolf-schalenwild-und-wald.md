@@ -4,7 +4,7 @@ thema: wild-jagd
 status: umstritten
 stand: 2026-12-21
 geltung: Mitteleuropa, Bezug Thüringen
-quellen: [blanco-sundseth-2023-wolf-eu, wolf-sachsen-nahrungsanalyse, kupferschmid-2016-wolf-waldverjuengung, kupferschmid-bollmann-2016-szf-wolf, kupferschmid-thormann-2026-wolf-verjuengung, tlt-2023-plpr-7-123-wildtierrisse, tlt-2025-drs-8-2194-muffelwild, bundestag-2026-drs-21-3546, bundestag-2021-drs-19-27420-muffelwild, kupferschmid-2018-wolf-calanda-verjuengung, kuijper-2010-bialowieza-verjuengung]
+quellen: [blanco-sundseth-2023-wolf-eu, jedrzejewski-2002-rissraten-wolf, wagner-2012-wolf-nahrung, kuijper-2013-wolf-verbiss-landscape-of-fear, wolf-sachsen-nahrungsanalyse, kupferschmid-2016-wolf-waldverjuengung, kupferschmid-bollmann-2016-szf-wolf, kupferschmid-thormann-2026-wolf-verjuengung, tlt-2023-plpr-7-123-wildtierrisse, tlt-2025-drs-8-2194-muffelwild, bundestag-2026-drs-21-3546, bundestag-2021-drs-19-27420-muffelwild, kupferschmid-2018-wolf-calanda-verjuengung, kuijper-2010-bialowieza-verjuengung]
 ---
 
 # Wolf, Schalenwild und Wald
@@ -36,15 +36,15 @@ Was das für den Wald bedeutet, bleibt offen. Das Mufflon verschwindet im Flachl
 
 Für die Lausitz mit über 4.000 Proben nennen Kupferschmid und Bollmann 53 % Reh, 21 % Rothirsch und 18 % Wildschwein [kupferschmid-bollmann-2016-szf-wolf, S. 5]. Die Werte stammen aus einer Auswertung von Wotschikowsky (2013).
 
-Eine Studie über 20 Jahre (Lippitsch et al. 2024, Mammalian Biology) und die erste Auswertung (Wagner et al. 2012) waren nicht frei zugänglich. Für Westpolen nennt Nowak et al. (2024) in der Zusammenfassung 48 % Reh, 25 % Rothirsch und 18 % Wildschwein. In Białowieża überwiegt dagegen Rothirsch mit 63 % vor Wildschwein mit 28 % und Reh mit 4 % (Jędrzejewski et al. 2002, Zusammenfassung). Wölfe nutzen also, was häufig und leicht zu erbeuten ist.
+Die erste Auswertung für Deutschland (Lausitz, 1.890 Losungen 2001–2009) ergab 55 % Reh, 21 % Rothirsch und 18 % Wildschwein an der Biomasse, Nutztiere nur 0,6 %; etwa 70 % der gerissenen Rothirsche waren Kälber, beim Reh etwa jedes dritte ein Kitz. Nach drei Jahren blieb die Zusammensetzung stabil [wagner-2012-wolf-nahrung, Zusammenfassung, S. 199–201, Tab. 3–4]. Eine Studie über 20 Jahre (Lippitsch et al. 2024, Mammalian Biology) war nicht frei zugänglich. Für Westpolen nennt Nowak et al. (2024) in der Zusammenfassung 48 % Reh, 25 % Rothirsch und 18 % Wildschwein. In Białowieża überwiegt dagegen Rothirsch mit 63 % vor Wildschwein mit 28 % und Reh mit 4 % der gerissenen Tiere [jedrzejewski-2002-rissraten-wolf, Zusammenfassung]. Wölfe nutzen also, was häufig und leicht zu erbeuten ist.
 
-**Menge.** Die Rissrate von 0,116 Huftieren je Wolf und Tag stammt aus dem Białowieża-Urwald, einem Wald mit hoher Rotwilddichte [blanco-sundseth-2023-wolf-eu, S. 43]. Die tägliche Nahrungsaufnahme von 5,6 kg und der Anteil von rund 40 % am Zuwachs des Rotwilds stammen aus derselben Arbeitsgruppe. Gelesen wurde davon nur die Zusammenfassung.
+**Menge.** Die Rissrate von 0,116 Huftieren je Wolf und Tag stammt aus dem Białowieża-Urwald, einem Wald mit hoher Rotwilddichte; dort lag die Nahrungsaufnahme bei 5,6 kg je Wolf und Tag, und Wölfe nahmen 40 % des jährlichen Rotwildzuwachses, aber nur 7 % des Rehzuwachses [jedrzejewski-2002-rissraten-wolf, Zusammenfassung, Tab. 1, Tab. 4; blanco-sundseth-2023-wolf-eu, S. 43].
 
 **Wolf und Jagd.** Jäger erlegen in Europa ein Vielfaches dessen, was Wölfe töten. In Italien war es bei Reh und Wildschwein das 8- bis 9-Fache [blanco-sundseth-2023-wolf-eu, S. 43]. Die Gesetzesbegründung des Bundes hält Folgen für den Pachtwert für nicht abschätzbar [bundestag-2026-drs-21-3546, S. 17].
 
 **Mufflon.**
 
-- Laut Kontaktbüro Sachsen ist das Mufflon in der flachen Lausitz weitgehend verschwunden [wolf-sachsen-nahrungsanalyse].
+- Laut Kontaktbüro Sachsen ist das Mufflon in der flachen Lausitz weitgehend verschwunden [wolf-sachsen-nahrungsanalyse]. In den ersten Jahren der Wiederbesiedlung machte es dort 8,6 % der Wolfsnahrung aus, danach verschwand es aus großen Teilen des Gebiets [wagner-2012-wolf-nahrung, S. 201].
 - Die Bundesregierung erwartete 2021 nach einer Einschätzung des Thünen-Instituts, dass die Restvorkommen in Brandenburg und Sachsen-Anhalt binnen fünf Jahren erlöschen und einige in Niedersachsen, Nordhessen und im nördlichen Nordrhein-Westfalen folgen; in Ausbreitungsgebieten des Wolfs brächen Flachlandvorkommen regelmäßig zusammen [bundestag-2021-drs-19-27420-muffelwild, S. 4–5]. Bis dahin waren nach einer unveröffentlichten Erhebung 26 Vorkommen erloschen, 9 davon in Brandenburg [bundestag-2021-drs-19-27420-muffelwild, S. 4, Antwort 4]. Thüringer Zahlen stehen in `../arten/muffelwild-thueringen.md`.
 - In Thüringen wurde 2023 ein Mufflon als Wolfsriss bestätigt. Die Landesregierung sieht keine Schutzmaßnahmen vor [tlt-2023-plpr-7-123-wildtierrisse].
 - Im Saale-Orla-Kreis wird Muffelwild wegen hoher Dichte verstärkt bejagt, ohne Bezug zum Wolf [tlt-2025-drs-8-2194-muffelwild].
@@ -54,7 +54,7 @@ Eine Studie über 20 Jahre (Lippitsch et al. 2024, Mammalian Biology) und die er
 - Kupferschmid fasst die Literatur zusammen [kupferschmid-2016-wolf-waldverjuengung; kupferschmid-bollmann-2016-szf-wolf]:
   - In Italien entfielen 51 % der Rotwildverluste auf den Wolf, beim Reh 10 % (Gazzola et al. 2005).
   - In der Lausitz ging die Schäle in Wolfsterritorien zurück (Gärtner und Noack 2009).
-  - In Białowieża zeigte sich ein ortsabhängiger „Landschaft der Angst“-Effekt (Kuijper et al. 2013).
+  - In Białowieża zeigte sich ein ortsabhängiger „Landschaft der Angst“-Effekt: Im Kerngebiet eines Rudels waren 50,5 % der Bäumchen verbissen, im übrigen Territorium 58,3 %; wo viel liegendes Totholz lag, sank der Verbiss im Kerngebiet auf 27 %, und bis zu 75 % der jungen Bäume wuchsen über die Äserhöhe (außerhalb 16 %). Es war ein einziges Rudel im jagdfreien Nationalpark; das Kerngebiet ist auch der ruhigste Teil [kuijper-2013-wolf-verbiss-landscape-of-fear, S. 1269–1271].
 - Ein Zaunversuch derselben Arbeitsgruppe in Białowieża zeigt, dass Huftiere dort trotz Wolf und Luchs und mäßiger Dichten (Rothirsch 3,4–6,0, Reh 2,4 je km²) die Verjüngung über 50 cm auf rund ein Drittel senkten (0,21 gegen 0,69 Pflanzen je m² nach sieben Jahren) und die Zusammensetzung zur verbisstoleranten Hainbuche verschoben [kuijper-2010-bialowieza-verjuengung, S. 890, Tab. 2, S. 895]. Große Beutegreifer allein halten den Verbiss also nicht unter einer für die Verjüngung unschädlichen Schwelle.
 - Am Calanda in der Schweiz verlief der Verbiss nach der Rudelbildung an drei Standorten verschieden [kupferschmid-thormann-2026-wolf-verjuengung]. Die Originalarbeit, eine Pilotstudie auf sieben Verjüngungsflächen, zeigt: In der Sommerkernzone des Rudels sank das Verbissprozent aller häufigen Arten außer der Buche, und Weißtanne, Bergahorn und Vogelbeere wurden dichter; im Rotwild-Wintereinstand oberhalb Mastrils stieg der Verbiss dagegen (signifikant bei Buche und Fichte), im Prättigau stieg er am Bergahorn. Die Autoren nennen ihre Arbeit ausdrücklich keinen Beweis [kupferschmid-2018-wolf-calanda-verjuengung, S. 40–42].
 - Eine Bachelorarbeit aus dem Fläming meldet weniger Verbiss. Sie ist nicht begutachtet und wurde nicht gelesen.
@@ -120,4 +120,4 @@ Sie sind im Spiel als Annahme zu kennzeichnen.
 
 - Thüringer Nahrungs- und Rissdaten fehlen.
 - Strecken in Thüringer Wolfsgebieten vor und nach der Rudelbildung, zum Beispiel Ohrdruf und Thüringer Schiefergebirge, sind nicht ausgewertet.
-- Primärstudien (Lippitsch 2024, Wagner 2012, Gärtner und Noack 2009, Kuijper 2013) wurden nicht oder nur in der Zusammenfassung gelesen. Gelesen sind inzwischen der Zaunversuch Kuijper et al. 2010 und die Calanda-Pilotstudie 2018.
+- Primärstudien Lippitsch 2024 und Gärtner und Noack 2009 wurden nicht oder nur in der Zusammenfassung gelesen. Am Original gelesen sind inzwischen Wagner 2012, Kuijper 2013, Jędrzejewski 2002, der Zaunversuch Kuijper et al. 2010 und die Calanda-Pilotstudie 2018.

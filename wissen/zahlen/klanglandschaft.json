@@ -2142,15 +2142,15 @@
   },
   {
     "id": "kl-laut-damhirsch-rufrate-max",
-    "groesse": "Rufrate brunftiger Damhirsche auf dem Höhepunkt",
-    "wert": 3000,
+    "groesse": "Rufrate brunftiger Damhirsche auf dem Höhepunkt (Mitte der Brunft, während Rufsequenzen)",
+    "wert": 2682,
     "einheit": "Rufe/h",
     "bezugsjahr": 2004,
     "geltung": "Irland (Phoenix Park Dublin)",
-    "quelle": "sciencedaily-2009-damhirsch-rufe",
-    "fundstelle": "Pressebericht",
-    "status": "schaetzung",
-    "anmerkung": "'mehr als 3000'; Sekundärbericht zu Vannoni & McElligott 2009; Brunft im Oktober, Paarungsgipfel Ende Oktober"
+    "quelle": "vannoni-2009-damhirsch-heiserkeit",
+    "fundstelle": "S. 5, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "umgerechnet aus 44,7 ± 1,1 Rufen je Minute (21.–25. Oktober); vor den Paarungen 23,9, frühe Brunft 32,8, späte Brunft 32,5 je Minute; früher nach Pressebericht 'über 3000/h' (sciencedaily-2009-damhirsch-rufe), im Fachartikel so nicht belegt"
   },
   {
     "id": "kl-laut-reh-brunft-monate",
@@ -2208,6 +2208,88 @@
     "fundstelle": "Abstract, S. 243",
     "status": "belegt",
     "anmerkung": "Gipfel in Morgen- und Abenddämmerung; Monatsmittel am höchsten im August und Februar/März"
+  },
+  {
+    "id": "kl-laut-rothirsch-roehrrate-median-alpen",
+    "groesse": "Mittlere Röhrrate (Median) aller hörbaren Hirsche über die Brunft",
+    "spanne": [
+      72,
+      107
+    ],
+    "einheit": "Rufe/h",
+    "bezugsjahr": 2005,
+    "geltung": "Ostalpen (Italien), Fichten-Lärchen-Wald, etwa 7 Rotwild je 100 ha",
+    "quelle": "bocci-2013-rothirsch-roehren",
+    "fundstelle": "S. 59, Abb. 3",
+    "status": "belegt",
+    "anmerkung": "2004: 107 (Quartile 39–225), 2005: 72 (48–123); regenreiches Jahr 2005 niedriger"
+  },
+  {
+    "id": "kl-laut-rothirsch-roehrbeginn-alpen",
+    "groesse": "Erster Röhrtag im Ostalpental (2004 und 2005)",
+    "spanne": [
+      9,
+      11
+    ],
+    "einheit": "Tag im September",
+    "bezugsjahr": 2005,
+    "geltung": "Ostalpen (Italien), 1.450–2.500 m",
+    "quelle": "bocci-2013-rothirsch-roehren",
+    "fundstelle": "S. 55",
+    "status": "belegt",
+    "anmerkung": "Hauptphase 9–12 Tage; Tagesgipfel 5–7 Stunden nach Sonnenuntergang (S. 57)"
+  },
+  {
+    "id": "kl-laut-wolf-heulen-anteil-jul-okt",
+    "groesse": "Anteil des spontanen Wolfsheulens im Juli bis Oktober",
+    "wert": 58.4,
+    "einheit": "%",
+    "bezugsjahr": 1999,
+    "geltung": "Białowieża (Polen)",
+    "quelle": "nowak-2007-wolfsheulen",
+    "fundstelle": "S. 233, Abb. 1",
+    "status": "belegt",
+    "anmerkung": "Gipfel August 18,8 %; November bis Juni 3,4–6,8 % je Monat; Tagesgipfel 18–0 Uhr"
+  },
+  {
+    "id": "kl-laut-wolf-heulchor-dauer",
+    "groesse": "Dauer eines provozierten Heulchors",
+    "wert": 67,
+    "spanne": [
+      15,
+      210
+    ],
+    "einheit": "s",
+    "bezugsjahr": 2001,
+    "geltung": "Westbeskiden (Polen)",
+    "quelle": "nowak-2007-wolfsheulen",
+    "fundstelle": "S. 235, Abb. 5",
+    "status": "belegt",
+    "anmerkung": "Einzeltier oder Paar 34–40 s, Gruppe von 5–7 mit Welpen 67–95 s"
+  },
+  {
+    "id": "kl-laut-wolf-antwortrate-august",
+    "groesse": "Antwortrate von Wölfen auf nachgeahmtes Heulen im August",
+    "wert": 39.4,
+    "einheit": "%",
+    "bezugsjahr": 2001,
+    "geltung": "Westbeskiden (Polen)",
+    "quelle": "nowak-2007-wolfsheulen",
+    "fundstelle": "S. 233",
+    "status": "belegt",
+    "anmerkung": "Antworten nur Juni bis September; Białowieża im August 12 von 17 Sitzungen"
+  },
+  {
+    "id": "kl-laut-reh-gegenbellen-anteil",
+    "groesse": "Anteil der Bellereignisse mit Gegenbellen benachbarter Rehe",
+    "wert": 11.6,
+    "einheit": "%",
+    "bezugsjahr": 1997,
+    "geltung": "Südwestfrankreich (Wald von Fabas)",
+    "quelle": "reby-1999-reh-bellen",
+    "fundstelle": "S. 1124",
+    "status": "belegt",
+    "anmerkung": "bis zu fünf Rehe an verschiedenen Orten; Bellen in der Dämmerung am häufigsten, Gipfel in der Brunft"
   },
   {
     "id": "kl-laut-laubfrosch-rufhoehepunkt-monate",

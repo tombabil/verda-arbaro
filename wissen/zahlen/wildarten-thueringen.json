@@ -1433,6 +1433,54 @@
     "anmerkung": "aus Grafikbeschriftung abgelesen"
   },
   {
+    "id": "wa-waschbaer-areal-de-2011",
+    "groesse": "Von Waschbären besiedelte Fläche in Deutschland (Kreise mit Strecke ab 0,1 je 100 ha)",
+    "wert": 111630,
+    "einheit": "km²",
+    "bezugsjahr": 2011,
+    "geltung": "Deutschland",
+    "quelle": "fischer-2016-waschbaer-ausbreitung",
+    "fundstelle": "Zusammenfassung",
+    "status": "belegt",
+    "anmerkung": "2001: 26.515 km²; aus Jagdstrecken abgeleitet"
+  },
+  {
+    "id": "wa-waschbaer-areal-de-prognose-2061",
+    "groesse": "Vorhergesagte von Waschbären besiedelte Fläche in Deutschland 2061",
+    "wert": 252940,
+    "einheit": "km²",
+    "bezugsjahr": 2061,
+    "geltung": "Deutschland",
+    "quelle": "fischer-2016-waschbaer-ausbreitung",
+    "fundstelle": "Zusammenfassung; S. 63",
+    "status": "schaetzung",
+    "anmerkung": "71 % der Landesfläche; Modellprognose (deterministisch), stochastisch größer"
+  },
+  {
+    "id": "wa-waschbaer-ausbreitung-distanz-50prozent-5j",
+    "groesse": "Abstand zum nächsten besiedelten Kreis, bei dem ein Kreis binnen fünf Jahren mit 50 % Wahrscheinlichkeit besiedelt wird",
+    "wert": 22.6,
+    "einheit": "km",
+    "bezugsjahr": 2011,
+    "geltung": "Deutschland, Kreisebene, 2001–2011",
+    "quelle": "fischer-2016-waschbaer-ausbreitung",
+    "fundstelle": "S. 67",
+    "status": "belegt",
+    "anmerkung": "bei 75 km noch 10 %; Ausbreitungskern P = e^(−0,031·x)"
+  },
+  {
+    "id": "wa-waschbaer-strecke-de-2000-01",
+    "groesse": "Jagdstrecke Waschbär Bund Jagdjahr 2000/01",
+    "wert": 9000,
+    "einheit": "Stück",
+    "bezugsjahr": 2000,
+    "geltung": "Deutschland",
+    "quelle": "fischer-2016-waschbaer-ausbreitung",
+    "fundstelle": "Zusammenfassung",
+    "status": "belegt",
+    "anmerkung": "gerundet („about 9000“); 2011/12 etwa 71.000"
+  },
+  {
     "id": "wa-waschbaer-anteil-th-an-bund-2024-25",
     "groesse": "Anteil Thüringens an der Bundesstrecke Waschbär",
     "wert": 6.6,
@@ -5983,10 +6031,10 @@
     "einheit": "Prozent",
     "bezugsjahr": 1990,
     "geltung": "Thüringen",
-    "quelle": "schwarz-2012-fuchsbandwurm-marderhund",
-    "fundstelle": "S. 199 (Zitat Staubach et al. 2011)",
-    "status": "schaetzung",
-    "anmerkung": "nur sekundär; Primärarbeit nicht gelesen"
+    "quelle": "staubach-2011-fuchsbandwurm-thueringen",
+    "fundstelle": "Zusammenfassung; S. 80, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "am Original bestätigt (zuvor nur über schwarz-2012-fuchsbandwurm-marderhund, S. 199); Spanne = 95-%-Konfidenzintervall; Stichprobe aus erlegten und tot gefundenen Füchsen"
   },
   {
     "id": "wa-fuchsbandwurm-praevalenz-2005",
@@ -5999,10 +6047,34 @@
     "einheit": "Prozent",
     "bezugsjahr": 2005,
     "geltung": "Thüringen",
-    "quelle": "schwarz-2012-fuchsbandwurm-marderhund",
-    "fundstelle": "S. 199 (Zitat Staubach et al. 2011)",
-    "status": "schaetzung",
-    "anmerkung": "nur sekundär"
+    "quelle": "staubach-2011-fuchsbandwurm-thueringen",
+    "fundstelle": "Zusammenfassung; S. 80, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "am Original bestätigt; Höchstwert der Reihe 1990–2009, in den Jahren danach etwa 30–40 %"
+  },
+  {
+    "id": "wa-fuchsbandwurm-untersucht-1990-2009",
+    "groesse": "Auf Echinococcus multilocularis untersuchte Füchse in Thüringen 1990–2009",
+    "wert": 26220,
+    "einheit": "Füchse",
+    "bezugsjahr": 2009,
+    "geltung": "Thüringen",
+    "quelle": "staubach-2011-fuchsbandwurm-thueringen",
+    "fundstelle": "Zusammenfassung; Tab. 1",
+    "status": "belegt",
+    "anmerkung": "davon 6.853 befallen (26 % über den ganzen Zeitraum); Stichproben je Kreis und Jahr oft klein"
+  },
+  {
+    "id": "wa-fuchsbandwurm-flaechendeckend-ab",
+    "groesse": "Jahr, ab dem der Fuchsbandwurm bei Füchsen in ganz Thüringen nachgewiesen war",
+    "wert": 2004,
+    "einheit": "Jahr",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "staubach-2011-fuchsbandwurm-thueringen",
+    "fundstelle": "Zusammenfassung; S. 80, Abb. 2",
+    "status": "belegt",
+    "anmerkung": "1990 nur im Nordwesten; Ausbreitung von West nach Ost"
   },
   {
     "id": "wa-fuchsbandwurm-mensch-2015-2023",
@@ -8192,5 +8264,41 @@
     "fundstelle": "Antwort",
     "status": "belegt",
     "anmerkung": "2020: 1.469,65 €."
+  },
+  {
+    "id": "wa-muffel-felsrasen-artenzahl-ausserhalb-zaun",
+    "groesse": "Mittlere Artenzahl je Mikro-Transekt in offenem Dolomit-Felsrasen außerhalb eines Wildzauns (Mufflon anwesend); hinter dem Zaun etwa 14",
+    "wert": 7.5,
+    "einheit": "Arten je 2-m-Transekt",
+    "bezugsjahr": 2011,
+    "geltung": "Ungarn, Budaer Berge, steile Dolomit-Felsrasen (zwei Hänge)",
+    "quelle": "barath-2013-mufflon-dolomitrasen",
+    "fundstelle": "Ergebnisse, Abb. 6",
+    "status": "belegt",
+    "anmerkung": "Zaun seit 2005, innen auch übriges Schalenwild reduziert; Unterschied signifikant nur in offenen, steileren Rasen; nur zwei Hänge"
+  },
+  {
+    "id": "wa-muffel-hausschaf-marker-anteil-nrw",
+    "groesse": "Anteil erlegter Mufflons mit Marker moderner Hausschafrassen (enJSRV-18)",
+    "wert": 0.016,
+    "einheit": "Anteil",
+    "bezugsjahr": 2015,
+    "geltung": "Nordrhein-Westfalen (16 Bewirtschaftungsgebiete) und Rheinland-Pfalz",
+    "quelle": "schroeder-2016-mufflon-hausschaf",
+    "fundstelle": "S. 310, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "3 von 192 Tieren, alle mischerbig, zwei davon verwandt; Mikrosatelliten ohne Hinweis auf junge Einkreuzung"
+  },
+  {
+    "id": "wa-muffel-bestand-nrw-2014",
+    "groesse": "Mufflons in den Bewirtschaftungsgebieten Nordrhein-Westfalens",
+    "wert": 2500,
+    "einheit": "Tiere",
+    "bezugsjahr": 2014,
+    "geltung": "Nordrhein-Westfalen",
+    "quelle": "schroeder-2016-mufflon-hausschaf",
+    "fundstelle": "S. 312",
+    "status": "belegt",
+    "anmerkung": "ungefähre Angabe der Autoren; Deutschland gesamt etwa 8.000 (S. 307)"
   }
 ]

@@ -2,9 +2,9 @@
 titel: Große Weidetiere in Deutschland – Rechtsstatus und Halterpflichten (Wisent, Heckrind, Konik, Wasserbüffel, Rotwild)
 thema: rewilding
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-21
 geltung: Deutschland (Bundesrecht; Landesrecht nicht geprüft)
-quellen: [bjagdg-2026, bnatschg-2026, tierschg-2026, viehverkv-2026, bgh-2019-v-zr-177-17, vg-arnsberg-2025-wisent, dbu-naturerbe-2026-pm-jahresbericht-2025, nlp-hainich-2026-website]
+quellen: [olg-hamm-2021-5-u-153-15, vg-arnsberg-2025-8-k-4192-22, bjagdg-2026, bnatschg-2026, tierschg-2026, viehverkv-2026, bgh-2019-v-zr-177-17, vg-arnsberg-2025-wisent, dbu-naturerbe-2026-pm-jahresbericht-2025, nlp-hainich-2026-website]
 ---
 
 # Große Weidetiere – Rechtsstatus und Halterpflichten
@@ -42,12 +42,13 @@ Keine Kennzahlen; rechtliche Schwellen: 100-Jahre-Regel in § 40 Abs. 1 BNatSchG
 ## Streitpunkte
 
 - **Status „umstritten“**, weil die Einordnung von Rückzüchtungen und Wasserbüffeln im Tierseuchen- und Tierschutzrecht hier nicht abschließend belegt ist und weil die Grenze zwischen „gehalten“ und „herrenlos“ im Wisent-Fall Gerichte über Jahre beschäftigt hat [bgh-2019-v-zr-177-17, Rn. 15–30; vg-arnsberg-2025-wisent].
-- Ein Eigentumsverzicht beendet die tierschutzrechtliche Verantwortung nicht, wenn er dazu dient, sich der Halterpflicht zu entziehen (so das VG Arnsberg laut Pressemitteilung) [vg-arnsberg-2025-wisent].
+- Ein Eigentumsverzicht beendet die tierschutzrechtliche Verantwortung nicht, wenn er dazu dient, sich der Halterpflicht zu entziehen; auch eine Kündigung des Projektvertrags ändert daran nichts. Der Träger, der die Tiere freigesetzt hat, bleibt Adressat von Fütterungs-, Pflege- und Zuchtauflagen [vg-arnsberg-2025-8-k-4192-22, Rn. 287–292; vg-arnsberg-2025-wisent].
+- Die Duldungspflicht der Nachbarn nach § 65 BNatSchG ist zeitlich begrenzt: Wird eine Freisetzungsphase über ihren Zweck hinaus verlängert, entfällt sie, auch wenn die Schäden voll entschädigt werden [olg-hamm-2021-5-u-153-15, Rn. 76–112].
 
 ## Bedeutung für Waldbesitzer
 
 - Wer Weidetiere im eigenen Wald einsetzen will, wird damit Tierhalter mit allen Pflichten (Fütterung in Notzeiten, Tierarzt, Anzeige der Haltung). Das Waldrecht der Länder (Waldweide) wurde hier nicht geprüft.
-- Wer Nachbar eines Auswilderungsprojekts ist, kann zur Duldung verpflichtet sein, hat aber Anspruch auf Ausgleich (BGH-Fall).
+- Wer Nachbar eines Auswilderungsprojekts ist, kann zur Duldung verpflichtet sein, hat aber Anspruch auf Ausgleich (BGH-Fall); die Duldung endet, wenn das Projekt über Gebühr in der Schwebe bleibt (OLG Hamm 2021).
 
 ## Bedeutung für die Simulation
 

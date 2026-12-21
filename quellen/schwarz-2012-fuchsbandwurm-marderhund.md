@@ -21,7 +21,7 @@ Marderhund als zusätzlicher Endwirt; Sekundärangabe zur Thüringer Fuchsbandwu
 
 ## Kernaussagen (eigene Worte)
 
-- S. 199: Nach Staubach et al. (2011) stieg die Prävalenz bei Füchsen in Thüringen von 11,9 % (KI 9,9–14,0 %) 1990 auf 42,0 % (KI 39,1–44,1 %) 2005 (Sekundärzitat; Primärquelle nicht gelesen).
+- S. 199: Nach Staubach et al. (2011) stieg die Prävalenz bei Füchsen in Thüringen von 11,9 % (KI 9,9–14,0 %) 1990 auf 42,0 % (KI 39,1–44,1 %) 2005 (Sekundärzitat; am Original bestätigt, siehe [staubach-2011-fuchsbandwurm-thueringen]).
 - S. 200–201: In Brandenburg 2000–2008 60 von 1.252 Marderhunden (4,79 %) infiziert, modellierte Gemeindeprävalenzen 6,3–12,0 %.
 
 ## Grenzen
