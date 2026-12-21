@@ -2,9 +2,9 @@
 titel: Fegen und Schlagen, Samen- und Keimlingsfraß – Häufigkeit, betroffene Baumarten, Gegenspiel Eichelhäher
 thema: wild-jagd
 status: schaetzung
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Bayern, Mitteleuropa; Übertragung auf Thüringen als Annahme
-quellen: [stmelf-2024-forstliches-gutachten-bayern, wsl-2023-diagnose-reh-fegen, lwf-2022-merkblatt-40-wuchshilfen, dfwr-2024-wildschadenskonvention-verbiss-fegen, bogdziewicz-2022-asf-eichelpraedation, drimaj-2025-schwarzwild-wuehlen, ammer-elkateb-2008-buchensaat, pons-pausas-2007-haeher-eicheln, bonfils-2025-haehersaat, reil-2015-buchenmast-roetelmaus]
+quellen: [stmelf-2024-forstliches-gutachten-bayern, wsl-2023-diagnose-reh-fegen, lwf-2022-merkblatt-40-wuchshilfen, dfwr-2024-wildschadenskonvention-verbiss-fegen, bogdziewicz-2022-asf-eichelpraedation, drimaj-2025-schwarzwild-wuehlen, ammer-elkateb-2008-buchensaat, pons-pausas-2007-haeher-eicheln, bonfils-2025-haehersaat, reil-2015-buchenmast-roetelmaus, bossema-1979-jays-and-oaks, kollmann-1996-eiche-hasel-ausbreitung]
 ---
 
 # Fegen und Schlagen, Samen- und Keimlingsfraß
@@ -25,7 +25,7 @@ Samen- und Keimlingsfraß ist dagegen ein Massenvorgang: Im Urwald von Białowie
 
 **Saat als Prüfstein.** In einem bayerischen Saatversuch unter Fichtenschirm gingen aus rund 112.500 keimfähigen Bucheckern je ha 11.180–28.780 Buchen hervor [ammer-elkateb-2008-buchensaat, S. 39], also rund 10–26 % (eigene Rechnung). Der Versuch weist die Verlustursachen (Mäuse, Vögel, Austrocknung) nicht getrennt aus.
 
-**Gegenspiel Eichelhäher.** Mit Sendern in 239 Eicheln ergab sich in Ostspanien eine mittlere Versteckentfernung von 68,6 m (Median 49 m, Spanne 2,8 bis etwa 545 m); gefressene Eicheln lagen näher (im Mittel 37,6 m) [pons-pausas-2007-haeher-eicheln, Abstract; Ergebnisse]. Bevorzugt wurden offene, kürzlich aufgegebene Flächen und Wege [pons-pausas-2007-haeher-eicheln, Abstract]. Ein Häher soll im Herbst bis zu 5.000 Eicheln verstecken und sie wenige Zentimeter tief eingraben (nur sekundär nach den Ouden u. a. 2003 und Bossema 1979); in der Schweiz wird das als „unterstützte Hähersaat“ mit Häherkästen genutzt, die auch Mäuse und Eichhörnchen plündern [bonfils-2025-haehersaat, S. 172–173]. Wie viele versteckte Eicheln zu Sämlingen werden, wurde in keiner gelesenen Quelle gemessen.
+**Gegenspiel Eichelhäher.** Mit Sendern in 239 Eicheln ergab sich in Ostspanien eine mittlere Versteckentfernung von 68,6 m (Median 49 m, Spanne 2,8 bis etwa 545 m); gefressene Eicheln lagen näher (im Mittel 37,6 m) [pons-pausas-2007-haeher-eicheln, Abstract; Ergebnisse]. Bevorzugt wurden offene, kürzlich aufgegebene Flächen und Wege [pons-pausas-2007-haeher-eicheln, Abstract]. Ein Häher soll im Herbst bis zu 5.000 Eicheln verstecken (nur sekundär nach den Ouden u. a. 2003); Bossema nennt 4.600, übernommen aus älterer Literatur, und beschreibt Verstecke bis 4 cm tief, je Eichel ein Versteck [bossema-1979-jays-and-oaks, S. 32, S. 91, S. 99]; in der Schweiz wird das als „unterstützte Hähersaat“ mit Häherkästen genutzt, die auch Mäuse und Eichhörnchen plündern [bonfils-2025-haehersaat, S. 172–173]. Wie viele versteckte Eicheln zu Sämlingen werden, wurde in keiner gelesenen Quelle direkt gemessen. Am Kaiserstuhl fand man von 540 markierten Eicheln nur zwei Sämlinge wieder; ungeschützte Eicheln an der Oberfläche wurden fast vollständig gefressen, geschützte keimten im Boden zu 79–96 % [kollmann-1996-eiche-hasel-ausbreitung, Tab. 1–2, S. 197–198]. In den Niederlanden trugen 59 % der Eichensämlinge Schnabelspuren des Hähers [bossema-1979-jays-and-oaks, S. 69].
 
 ## Zahlen
 
@@ -81,5 +81,5 @@ Samen- und Keimlingsfraß ist dagegen ein Massenvorgang: Im Urwald von Białowie
 
 - Absterberate und Zuwachsverlust gefegter Pflanzen; Dauer, wie lange Fegeschäden sichtbar bleiben (für die Umrechnung in Jahresraten).
 - Fegeanteile in Thüringen (das Thüringer Gutachten erfasst laut gelesenen Quellen Verbiss und Schäle, Fegen ist nicht ausgewiesen).
-- Anwuchserfolg von Hähersaat (Anteil versteckter Eicheln, die keimen und überleben); Primärarbeiten von Bossema (1979) und Stimm und Böswald (1994) – nicht gelesen.
+- Anwuchserfolg von Hähersaat (Anteil versteckter Eicheln, die keimen und überleben). Bossema (1979) ist gelesen, misst aber Sämlingsanteile, nicht den Anwuchs je Versteck; Stimm und Böswald (1994) weiter nicht gelesen.
 - Getrennte Verluste durch Mäuse bei Buchen- und Eichensaat in Mitteleuropa.

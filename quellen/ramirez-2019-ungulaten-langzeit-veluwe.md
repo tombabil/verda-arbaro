@@ -23,7 +23,7 @@ Zaun-Kontrollflächen-Paare (27 Paare, 1–33 Jahre alt) auf armen Sandböden de
 - Gezäunt gegen ungezäunt: Baumartenzahl 4,5 gegen 2,7, Shannon-Diversität 1,1 gegen 0,7, Kronenschluss 47 gegen 29 %, Krautschichtdeckung 64 gegen 80 % (Zusammenfassung). Die Dichte der Bäumchen unterschied sich nicht signifikant (Diskussion).
 - In den Zäunen wuchsen schmackhafte Laubbäume wie Birken, Spätblühende Traubenkirsche und Stieleiche auf; ungezäunt war keine Art kennzeichnend (Zusammenfassung). Artenzahl und Diversität nahmen ungezäunt mit dem Alter der Fläche ab, gezäunt kaum (Ergebnisse).
 - Anteil verbissener Pflanzen ungezäunt: Vogelbeere 88 %, Faulbaum 86 %, Felsenbirne 85 %, Stieleiche 77 %, Hängebirke 48 %, Japanlärche 21 %, Waldkiefer 20 %, Traubeneiche 8 %, Douglasie 0 % (Ergebnisse, Abb. 2).
-- Die Autoren zitieren aus ihrer früheren weltweiten Übersicht (Ramirez et al. 2018) eine Schwelle, ab der Huftiere die Verjüngung beeinträchtigen, einmal als „über 10–23 Rehe je km²“ (Diskussion) und einmal als „10–13 Rehe je km²“ (Empfehlungen); die Schwelle sei auf produktiven Standorten höher.
+- Die Autoren zitieren aus ihrer früheren weltweiten Übersicht (Ramirez et al. 2018) eine Schwelle, ab der Huftiere die Verjüngung beeinträchtigen, einmal als „über 10–23 Rehe je km²“ (Diskussion) und einmal als „10–13 Rehe je km²“ (Empfehlungen); die Schwelle sei auf produktiven Standorten höher. Nach dem inzwischen gelesenen Original (ramirez-2018-ungulaten-review, S. 409) sind das drei Schwellen: 10,2 Rehe je km² für die Verjüngung, 12,5 für die Struktur, 22,5 für Waldfunktionen; „10–23“ fasst sie zusammen, „10–13“ die ersten beiden.
 
 ## Grenzen
 

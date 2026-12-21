@@ -2,9 +2,9 @@
 titel: Wolf, Schalenwild und Wald – Nahrung, Prädation, Verbiss
 thema: wild-jagd
 status: umstritten
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Mitteleuropa, Bezug Thüringen
-quellen: [blanco-sundseth-2023-wolf-eu, wolf-sachsen-nahrungsanalyse, kupferschmid-2016-wolf-waldverjuengung, kupferschmid-bollmann-2016-szf-wolf, kupferschmid-thormann-2026-wolf-verjuengung, tlt-2023-plpr-7-123-wildtierrisse, tlt-2025-drs-8-2194-muffelwild, bundestag-2026-drs-21-3546, bundestag-2021-drs-19-27420-muffelwild]
+quellen: [blanco-sundseth-2023-wolf-eu, wolf-sachsen-nahrungsanalyse, kupferschmid-2016-wolf-waldverjuengung, kupferschmid-bollmann-2016-szf-wolf, kupferschmid-thormann-2026-wolf-verjuengung, tlt-2023-plpr-7-123-wildtierrisse, tlt-2025-drs-8-2194-muffelwild, bundestag-2026-drs-21-3546, bundestag-2021-drs-19-27420-muffelwild, kupferschmid-2018-wolf-calanda-verjuengung, kuijper-2010-bialowieza-verjuengung]
 ---
 
 # Wolf, Schalenwild und Wald
@@ -55,7 +55,8 @@ Eine Studie über 20 Jahre (Lippitsch et al. 2024, Mammalian Biology) und die er
   - In Italien entfielen 51 % der Rotwildverluste auf den Wolf, beim Reh 10 % (Gazzola et al. 2005).
   - In der Lausitz ging die Schäle in Wolfsterritorien zurück (Gärtner und Noack 2009).
   - In Białowieża zeigte sich ein ortsabhängiger „Landschaft der Angst“-Effekt (Kuijper et al. 2013).
-- Am Calanda in der Schweiz verlief der Verbiss nach der Rudelbildung an drei Standorten verschieden [kupferschmid-thormann-2026-wolf-verjuengung].
+- Ein Zaunversuch derselben Arbeitsgruppe in Białowieża zeigt, dass Huftiere dort trotz Wolf und Luchs und mäßiger Dichten (Rothirsch 3,4–6,0, Reh 2,4 je km²) die Verjüngung über 50 cm auf rund ein Drittel senkten (0,21 gegen 0,69 Pflanzen je m² nach sieben Jahren) und die Zusammensetzung zur verbisstoleranten Hainbuche verschoben [kuijper-2010-bialowieza-verjuengung, S. 890, Tab. 2, S. 895]. Große Beutegreifer allein halten den Verbiss also nicht unter einer für die Verjüngung unschädlichen Schwelle.
+- Am Calanda in der Schweiz verlief der Verbiss nach der Rudelbildung an drei Standorten verschieden [kupferschmid-thormann-2026-wolf-verjuengung]. Die Originalarbeit, eine Pilotstudie auf sieben Verjüngungsflächen, zeigt: In der Sommerkernzone des Rudels sank das Verbissprozent aller häufigen Arten außer der Buche, und Weißtanne, Bergahorn und Vogelbeere wurden dichter; im Rotwild-Wintereinstand oberhalb Mastrils stieg der Verbiss dagegen (signifikant bei Buche und Fichte), im Prättigau stieg er am Bergahorn. Die Autoren nennen ihre Arbeit ausdrücklich keinen Beweis [kupferschmid-2018-wolf-calanda-verjuengung, S. 40–42].
 - Eine Bachelorarbeit aus dem Fläming meldet weniger Verbiss. Sie ist nicht begutachtet und wurde nicht gelesen.
 - Neuere Befunde aus Polen, dem Nationalpark Bayerischer Wald und der Luchsansiedlung St. Gallen sowie die Folgerungen für Thüringen stehen im Abschnitt „Wolf und Luchs: neuere Befunde zum Verbiss“ in `verbiss-und-schaelgutachten-thueringen.md`.
 
@@ -119,4 +120,4 @@ Sie sind im Spiel als Annahme zu kennzeichnen.
 
 - Thüringer Nahrungs- und Rissdaten fehlen.
 - Strecken in Thüringer Wolfsgebieten vor und nach der Rudelbildung, zum Beispiel Ohrdruf und Thüringer Schiefergebirge, sind nicht ausgewertet.
-- Primärstudien (Lippitsch 2024, Wagner 2012, Gärtner und Noack 2009, Kuijper 2013) wurden nicht oder nur in der Zusammenfassung gelesen.
+- Primärstudien (Lippitsch 2024, Wagner 2012, Gärtner und Noack 2009, Kuijper 2013) wurden nicht oder nur in der Zusammenfassung gelesen. Gelesen sind inzwischen der Zaunversuch Kuijper et al. 2010 und die Calanda-Pilotstudie 2018.

@@ -2,9 +2,9 @@
 titel: Rabenvögel in Thüringen (Kolkrabe, Rabenkrähe, Elster, Eichelhäher) und Hähersaat
 thema: arten
 status: belegt
-stand: 2026-12-20
-geltung: Thüringen (Recht, Rote Liste); Deutschland (Bestand); Ostspanien und England (Hähersaat-Studien); Nordrhein-Westfalen (Praxis Hähersaat)
-quellen: [thjg-2025, tlubn-2021-rote-listen-thueringen, bmu-2020-bestand-brutvoegel, bjagdg-2026, jagdzeitv-2018, thuerjzvo-2019, ljv-th-2019-thjg-lesefassung, vogelschutzrichtlinie-2019, bnatschg-2026, djv-2026-jahresstrecken-niederwild-federwild, pons-pausas-2007-eicheln-radiotelemetrie, pons-2009-dissertation-eichelhaeher, broughton-2021-passive-wiederbewaldung, preller-2010-haehersaat, dda-2025-erfassungstermine-brutvoegel]
+stand: 2026-12-21
+geltung: Thüringen (Recht, Rote Liste); Deutschland (Bestand); Ostspanien, Südspanien, Niederlande, Polen, Baden-Württemberg, Sachsen und England (Hähersaat-Studien); Nordrhein-Westfalen (Praxis Hähersaat)
+quellen: [thjg-2025, tlubn-2021-rote-listen-thueringen, bmu-2020-bestand-brutvoegel, bjagdg-2026, jagdzeitv-2018, thuerjzvo-2019, ljv-th-2019-thjg-lesefassung, vogelschutzrichtlinie-2019, bnatschg-2026, djv-2026-jahresstrecken-niederwild-federwild, pons-pausas-2007-eicheln-radiotelemetrie, pons-2009-dissertation-eichelhaeher, broughton-2021-passive-wiederbewaldung, preller-2010-haehersaat, dda-2025-erfassungstermine-brutvoegel, bossema-1979-jays-and-oaks, kollmann-1996-eiche-hasel-ausbreitung, gomez-2003-eichelausbreitung-haeher, mosandl-1998-haehersaat-eiche-kiefer, kurek-2018-haeher-eicheln-larder, pesendorfer-2016-corviden-samenausbreitung]
 ---
 
 # Rabenvögel und Hähersaat
@@ -69,10 +69,22 @@ Für Rabenkrähe und Elster in Thüringen wurde keine veröffentlichte Streckenr
 | Eichen nach Auflassung eines Ackers neben Altwald | 147 Sämlinge/ha nach 2 Jahren; 132 Bäume/ha (57 % Eiche) nach 24 Jahren; 390 Bäume/ha (52 % Eiche) nach 59 Jahren | [broughton-2021-passive-wiederbewaldung, Abstract, Discussion] |
 | Praxis-Hähersaat (NRW) | 20 Hähertische, rund 600 kg Eicheln und Bucheckern je Herbst; etwa 3.000 Sämlinge/ha | [preller-2010-haehersaat] (Praxisangabe, niedrige Verlässlichkeit) |
 | Versteckte Eicheln je Häher und Herbst | „bis zu 5.000“ | [preller-2010-haehersaat] (ohne Beleg, nur sekundär) |
+| dasselbe, klassische Angabe | 4.600 je Häher und Saison, von Bossema aus Schuster (1950) übernommen | [bossema-1979-jays-and-oaks, S. 99] (nur sekundär) |
+| Eicheln je Transportflug (165 Flüge, Niederlande) | 1: 44 %, 2: 28 %, 3: 16 %, 4: 10 %, 5: 2 % | [bossema-1979-jays-and-oaks, S. 31] |
+| Abstand der Verstecke einer Ladung | 0,2–15 m, meist 0,5–1 m; Versteck bis 4 cm tief | [ebd., S. 32, S. 91] |
+| Eichensämlinge mit Häherspuren (369 Sämlinge, 40 Orte) | 59 % | [ebd., S. 69] |
+| Flugstrecke Steineiche, Südspanien (412 Flüge) | Mittel 263 m, Median 200 m, 5–1.000 m; 80 % in Kiefernaufforstungen; Versteck 1,5 cm tief | [gomez-2003-eichelausbreitung-haeher, S. 577–579] |
+| Flugstrecke Traubeneiche, Kaiserstuhl | meist bis 200–300 m (Beobachtung unterschätzt Fernflüge); Mäuse höchstens 10–20 m | [kollmann-1996-eiche-hasel-ausbreitung, S. 196] |
+| Keimung geschützter Eicheln im Boden / an der Oberfläche | 79–96 % / 4–34 % | [ebd., Tab. 2] |
+| Hähereichen unter Kiefernaltholz (Sachsen) | 2.000–4.255 je ha, fast zufällig verteilt; Eichen unter 130 cm zu 9–31 % verbissen | [mosandl-1998-haehersaat-eiche-kiefer, Tab. 3–5] |
+| Sterblichkeit nach drei Jahren, Saat einzeln / zu viert (mäusesicher gezäunt) | höchstens 23 % / fast 90 % | [kurek-2018-haeher-eicheln-larder, S. 687] |
+| Häherstrecken in der Literatur (Übersicht) | Mittel um 200–260 m, Höchstwerte meist einige hundert Meter, einzeln bis etwa 1 km | [pesendorfer-2016-corviden-samenausbreitung, Tab. 1] |
 
 Bevorzugte Versteckorte waren frisch aufgelassene Felder und Waldwege mit wenig Bodenbewuchs; dichtes Gebüsch und Äcker wurden gemieden, mit zunehmender Entfernung wurde Kiefernwald bevorzugt [pons-pausas-2007-eicheln-radiotelemetrie, S. 903, 909]. Eichen keimen deshalb geklumpt; Eschen dagegen wachsen nahe den Samenbäumen auf [broughton-2021-passive-wiederbewaldung, Discussion].
 
-**Nicht selbst gelesen (offen):** Keimerfolg aus Häherverstecken, Verstecke je Vogel und Saison sowie mitteleuropäische Entfernungen aus Bossema (1979), Kollmann & Schill (1996), Gómez (2003) und Mosandl & Kleinert (1998). Diese Primärarbeiten liegen hinter Bezahlschranken.
+Die Primärarbeiten aus den Niederlanden, Baden-Württemberg und Sachsen bestätigen das Muster: Häher verstecken jede Eichel einzeln, bevorzugt in offenen, gemähten oder gestörten Flächen, an Rändern und unter Kiefern, kaum unter Eichen [bossema-1979-jays-and-oaks, S. 32, S. 69; kollmann-1996-eiche-hasel-ausbreitung, S. 196; gomez-2003-eichelausbreitung-haeher, S. 578; pesendorfer-2016-corviden-samenausbreitung, S. 226]. Die Einzelablage ist ein Überlebensvorteil: Einzeln gesäte Eicheln starben nach drei Jahren zu höchstens 23 %, Vierergruppen zu fast 90 % [kurek-2018-haeher-eicheln-larder, S. 687]. Eicheln an der Bodenoberfläche werden fast vollständig gefressen oder keimen schlecht; im Boden keimen sie zu 79–96 % [kollmann-1996-eiche-hasel-ausbreitung, Tab. 1–2]. Unter Kiefernaltholz in der Lausitz standen 2.000–4.255 Hähereichen je ha mit einer Stammqualität kaum schlechter als gesäte Eichen [mosandl-1998-haehersaat-eiche-kiefer, Tab. 3, Tab. 7].
+
+**Widerspruch zu den Entfernungen:** Die Mittelwerte der Spanienstudien unterscheiden sich stark (68,6 m an Futterstellen [pons-pausas-2007-eicheln-radiotelemetrie, S. 905] gegen 263 m bei frei sammelnden Hähern [gomez-2003-eichelausbreitung-haeher, S. 578]). Die Übersicht nennt Mittel um 200–260 m [pesendorfer-2016-corviden-samenausbreitung, Tab. 1]. Die Ausbreitungskurve hat nach Gómez zwei Gipfel, einen lokalen und einen fernen; eine einzige log-normale Verteilung bildet das nur grob ab.
 
 Kennzahlen in `../zahlen/wildarten-thueringen.json` (Kennungen `wa-kolkrabe-…`, `wa-rabenkraehe-…`, `wa-elster-…`, `wa-eichelhaeher-…`).
 
@@ -91,13 +103,13 @@ Kennzahlen in `../zahlen/wildarten-thueringen.json` (Kennungen `wa-kolkrabe-…`
 ## Bedeutung für die Simulation
 
 - **Belegt:** Jagdkalender Thüringen Rabenkrähe und Elster 1.8.–15.2.; Kolkrabe und Eichelhäher nicht bejagbar.
-- **Eichelhäher als Prozess, nicht als gezählte Population:** Eichen-Naturverjüngung jenseits der Kronentraufe über eine log-normale Entfernungsverteilung (Median etwa 50 m, Mittel etwa 70 m, Ausläufer über 500 m), geklumpt, mit Vorliebe für offene, wenig bewachsene Flächen. Die Parameter stammen aus Ostspanien und sind für Thüringen eine **Schätzung**.
+- **Eichelhäher als Prozess, nicht als gezählte Population:** Eichen-Naturverjüngung jenseits der Kronentraufe über eine log-normale Entfernungsverteilung (Median etwa 50 m, Mittel etwa 70 m, Ausläufer über 500 m), geklumpt, mit Vorliebe für offene, wenig bewachsene Flächen. Die Parameter stammen aus Ostspanien und sind für Thüringen eine **Schätzung**. Frei sammelnde Häher tragen weiter (Mittel 200–260 m, `vb-fe-gomez-haeher-distanz-mittel`); eine Mischung aus einem nahen und einem fernen Anteil wäre näher an den Daten. Zielflächen unter Kiefer sollten bevorzugt werden (Gómez, Mosandl & Kleinert).
 - **Spielaktion Hähersaat:** Hähertische anlegen (Kosten für Saatgut), Wirkung als zusätzliche Eichensämlinge auf Freiflächen in Reichweite; Größenordnung nur als Praxisangabe (etwa 3.000/ha), Status `schaetzung`.
 - Rabenkrähe, Elster, Kolkrabe als Kulisse; allenfalls Ereignis „Krähenbejagung“ ohne forstliche Wirkung.
 
 ## Offene Fragen
 
-- Keimrate und Überleben von Häher-Eicheln in Mitteleuropa (Bossema 1979; Mosandl & Kleinert 1998).
+- Überleben von Häher-Eicheln bis zum gesicherten Bäumchen unter mitteleuropäischem Wildverbiss; die gelesenen Arbeiten messen Keimung (Kollmann & Schill), Sämlingsdichten (Bossema; Mosandl & Kleinert) oder Überleben ohne Mäuse und Wild (Kurek u. a.), aber keine durchgehende Kette.
 - Thüringer Strecken von Rabenkrähe und Elster seit 2019.
 - Thüringer Brutbestände (Brutvogelatlas 2022).
 - Rechtslage für Rabenkrähe und Elster in Thüringen vor 2019.

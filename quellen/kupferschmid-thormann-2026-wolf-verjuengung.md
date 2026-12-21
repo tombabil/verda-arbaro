@@ -27,4 +27,4 @@ Einzige gelesene Vorher-nachher-Untersuchung zu Wolf und Verbiss im Alpenraum (C
 
 ## Grenzen
 
-Pilotstudie mit wenigen Gebieten; die Originalpublikation (Kupferschmid, Beeli, Thormann 2018, Bündnerwald) wurde nicht gelesen. Prozentwerte nennt der Artikel nicht.
+Pilotstudie mit wenigen Gebieten. Prozentwerte nennt der Artikel nicht. Die Originalpublikation ist inzwischen gelesen und als eigener Steckbrief erfasst (kupferschmid-2018-wolf-calanda-verjuengung); sie bestätigt die Zusammenfassung hier.
