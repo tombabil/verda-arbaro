@@ -798,3 +798,9 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 
 - Wirtschaft: Der Reinertrag des Prüfbetriebs liegt mit 15,3 €/ha nur noch knapp im Soll gegen das Testbetriebsnetz und weit unter der Spanne 50–130 €/ha der Wissensbasis; Ursache klären (Erlösseite, Sortierung, Fixkosten mit uneinheitlichem Kostenstand). Fehlende Kennzahlen: Index der vollmechanisierten Ernte 2011–2023, Rückepferd 2023 mit Herleitung, Mehrkosten je 100 m am Hang mit Neigungsklassen, Index 2023–2025 für den Gebirgsharvester.
 - Kern: Die Lichtfunktion ohne Untergrenze trifft die Verjüngungsziele nur mit einem Kronendach, das heller ist als gemessen, und verfehlt dann zwei bisher bestandene Prüfungen; verworfen. Nächste Kandidaten: Lichtverteilung im Bestand statt Mittelwert; andere Antwort der Verjüngung unter 5 % Licht; ein an Messungen mit Grundfläche angepasster Koeffizient.
+
+## Nach der dritten Runde der Praxisstimmen (21.12.2026)
+
+- Schieflagen: keine eigene Folge zu Versicherung, Erbe und Generationswechsel; zum Muffelwild keine staatliche Wildbiologie und keine Stimme mit Thüringer Bezug; zum Luchs keine selbst sprechende kritische Jäger- oder Schafhalterstimme; zum Dauerwald weiter keine deutsche forstliche Gegenstimme; ThüringenForst, Waldbesitzerverbände und der Ökologische Jagdverband ohne eigene Sprecher; traditionelle Jagdstimmen schwächer als geplant, weil ein Anbieter den Abruf sperrte (sieben Folgen ausgefallen).
+- Die in Runde 3 gesammelten Behauptungen und Widersprüche zur Wissensbasis sind noch nicht geprüft; die Abgleichzeilen der Einträge sind noch nicht auf den Stand des Faktenchecks gebracht.
+- Der Thüringer Wolf-Managementplan 2025 fehlt in der Wissensbasis.
