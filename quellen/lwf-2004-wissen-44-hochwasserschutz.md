@@ -20,7 +20,10 @@ Wirkung von Wegen und Gräben auf den Abfluss.
 
 ## Kernaussagen (eigene Worte)
 
-- Waldwege schneiden Zwischenabfluss an und leiten ihn schneller ab; Entwässerung kann auf vernässten Böden auch Speicher schaffen (S. 17).
+- Forstwege tragen zum Abfluss weniger über die versiegelte Fläche bei als dadurch, dass der hangseitige Einschnitt flächigen Zwischenabfluss zu linienhaftem Gerinneabfluss sammelt (S. 18, Abschnitt „Forstwege“).
+- Entwässerung kann zwar luftgefüllten Porenraum für die Niederschlagsaufnahme schaffen; in der Mehrzahl der Fälle verschärfen Dränungen aber den Direktabfluss, weil sie direkt an den Vorfluter anbinden (S. 18, Abschnitt „Entwässerung“, nach Mendel 2000 für landwirtschaftliche Flächen).
+- Im langjährigen Moorversuch der südlichen Chiemseemoore (1968–1999) hatte die entwässerte Moorwiese bei allen Ereignisgrößen deutlich höhere Abflussspitzen als das ungestörte Hochmoor; die entwässerte und aufgeforstete Fläche lag bei kleinen und mittleren Ereignissen ähnlich niedrig wie das ungestörte Moor, bei großen deutlich darüber (S. 32–33, Abb. 17–18, nach LBP 1999 und Zollner & Cronauer 2003).
+- Prüfvermerk 2026-12-21: Frühere Fassung dieses Steckbriefs nannte S. 17 und las die Quelle so, dass Entwässerung Speicher schaffe; die Quelle stellt dies nur als Einschränkung dar und kommt überwiegend zum Gegenteil.
 
 ## Grenzen
 

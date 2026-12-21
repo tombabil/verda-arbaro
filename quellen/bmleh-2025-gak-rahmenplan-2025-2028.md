@@ -26,3 +26,5 @@ Bundesrahmen für die forstliche Wegebauförderung, an den die Länderrichtlinie
 ## Grenzen
 
 Bundesrahmen; die Länder setzen eigene Sätze.
+
+**Prüfvermerk 21.12.2026 (Themenblock „wasserrueckhalt-recht“):** Im Förderbereich 5 B Wegebau des Rahmenplans 2025–2028 und des Nachfolgers 2026–2029 [bmleh-2026-gak-rahmenplan-2026-2029, S. 138] steht wörtlich „vorbeugender Hochwasserschutz“ (neben Landschaftspflege und Naturschutz); das Wort „Wasserrückhaltung“ kommt dort nicht vor. Die erste Kernaussage oben ist insoweit eine Deutung, kein Wortlaut. Wasserrückhalt in der Landschaft steht im Förderbereich 7 B (nur für Land, Körperschaften und Unterhaltungspflichtige).
