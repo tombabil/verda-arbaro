@@ -885,7 +885,8 @@
     "geltung": "allgemein (Mitteleuropa)",
     "quelle": "lwf-2025-merkblatt-14-borkenkaefer",
     "fundstelle": "S. 2",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Originalwert: lineare Entwicklungsschwelle Ei bis Puppe 8,3 °C (Wärmesumme 334,2 Gradtage) [wermelinger-1998-temperatur-buchdrucker, Tab. 3]; das nichtlineare Modell derselben Arbeit hat eine untere Schwelle von 5,8 °C (Tab. 4). PHENIPS rechnet mit 8,3 °C [baier-2007-phenips, Abschnitt 2.3.2.1]."
   },
   {
     "id": "buchdrucker-entwicklung-optimum",
@@ -894,10 +895,10 @@
     "einheit": "°C",
     "bezugsjahr": null,
     "geltung": "allgemein",
-    "quelle": "lwg-temperaturabhaengigkeit-buchdrucker",
-    "fundstelle": "S. 1",
+    "quelle": "wermelinger-1998-temperatur-buchdrucker",
+    "fundstelle": "Tab. 4 (nichtlineares Modell Ei bis Puppe)",
     "status": "belegt",
-    "anmerkung": "nach Wermelinger & Seifert 1998"
+    "anmerkung": "Im Original geprüft. Gilt für die Entwicklung Ei bis Puppe; Merkblatt der LWG gibt denselben Wert (lwg-temperaturabhaengigkeit-buchdrucker, S. 1)."
   },
   {
     "id": "buchdrucker-entwicklung-obergrenze",
@@ -906,9 +907,10 @@
     "einheit": "°C",
     "bezugsjahr": null,
     "geltung": "allgemein",
-    "quelle": "lwg-temperaturabhaengigkeit-buchdrucker",
-    "fundstelle": "S. 1",
-    "status": "belegt"
+    "quelle": "wermelinger-1998-temperatur-buchdrucker",
+    "fundstelle": "Tab. 4 (nichtlineares Modell Ei bis Puppe)",
+    "status": "belegt",
+    "anmerkung": "Im Original geprüft; aus der Modellanpassung abgeleitet (bei 35 °C entwickelte sich keine Brut bis zum Käfer). Zweitbeleg lwg-temperaturabhaengigkeit-buchdrucker, S. 1."
   },
   {
     "id": "buchdrucker-flugschwelle",
@@ -917,10 +919,10 @@
     "einheit": "°C",
     "bezugsjahr": null,
     "geltung": "allgemein",
-    "quelle": "lwf-2025-merkblatt-14-borkenkaefer",
-    "fundstelle": "S. 2",
+    "quelle": "baier-2007-phenips",
+    "fundstelle": "Abschnitt 3.2.1, S. 176",
     "status": "belegt",
-    "anmerkung": "dazu trockenes Wetter. Die Merkblattangabe „Tageslänge über 14 h“ ist für den Frühjahrsflug nicht belegt: PHENIPS und RITY-2 steuern den Schwärmbeginn nur über Temperatur (boku-phenips-modell; ogris-2020-rity-phenologiemodell, Gl. 10–11); die Tageslängenschwelle gilt für die Diapause im Spätsommer (buchdrucker-diapause-tageslaenge)."
+    "anmerkung": "Tageshöchsttemperatur der Luft; Hauptflug über 19,4 °C, erster Befall von Fangbäumen bei im Mittel 21,5 °C (niedrigster Wert 16,8 °C). Zweitbeleg lwf-2025-merkblatt-14-borkenkaefer, S. 2 (mit trockenem Wetter). Die Merkblattangabe „Tageslänge über 14 h“ ist für den Frühjahrsflug nicht belegt: PHENIPS enthält keine Tageslängenbedingung für den Frühjahrsflug (baier-2007-phenips, Diskussion S. 181); die Tageslängenschwelle gilt für neue Bruten im Spätsommer (buchdrucker-diapause-tageslaenge). Slowenien: Fallenfang ab 16,4 °C (ogris-2019-rity-phenologiemodell, Abschnitt 3.3)."
   },
   {
     "id": "buchdrucker-flugschwelle-rity2-slowenien",
@@ -937,13 +939,14 @@
   {
     "id": "buchdrucker-gradtage-befallsbeginn",
     "groesse": "Wärmesumme ab 1. April bis zum Befallsbeginn (PHENIPS)",
-    "wert": 140,
+    "wert": 140.3,
     "einheit": "Gradtage",
     "bezugsjahr": null,
     "geltung": "Österreich (Modell)",
-    "quelle": "boku-phenips-modell",
-    "fundstelle": "Projektseite",
-    "status": "belegt"
+    "quelle": "baier-2007-phenips",
+    "fundstelle": "Abschnitt 3.2.1, Tab. 3; Anhang Gl. A.8",
+    "status": "belegt",
+    "anmerkung": "Tageshöchsttemperatur der Luft über 8,3 °C ab 1. April; 140,3 ± 23,7 Gradtage beim ersten Befall von Fangbäumen. Schwärmbeginn schon bei 60,5 Gradtagen (buchdrucker-gradtage-schwaermbeginn). Auf der Projektseite (boku-phenips-modell) gerundet 140. RITY-2 (Slowenien): 155,6 Gradtage ab 7. März."
   },
   {
     "id": "buchdrucker-gradtage-generation",
@@ -952,10 +955,10 @@
     "einheit": "Gradtage",
     "bezugsjahr": null,
     "geltung": "Österreich (Modell)",
-    "quelle": "boku-phenips-modell",
-    "fundstelle": "Projektseite PHENIPS; KFV Info 94/Jänner 2021, S. 19 (boku-2021-kfv-info-borkenkaefermonitoring)",
+    "quelle": "baier-2007-phenips",
+    "fundstelle": "Abschnitt 2.3.2.1, S. 175; Tab. 4",
     "status": "belegt",
-    "anmerkung": "Früher hier 1.114 Gradtage (falsch verdoppelt). 557 Gradtage sind die Summe für die ganze Entwicklung; Geschwisterbruten werden ab etwa 50 % davon angelegt (Projektseite: „50% of the thermal sum for total development (557 dd)“). Zweitbeleg: boku-2021-kfv-info-borkenkaefermonitoring."
+    "anmerkung": "Ei bis Puppe 334,2 Gradtage nach Wermelinger und Seifert 1998 (Tab. 3) plus Reifungsfraß 222,8 Gradtage. Geschwisterbruten ab 50 % davon (buchdrucker-geschwisterbrut-waermesumme). Früher hier 1.114 Gradtage (falsch verdoppelt). Zweitbelege: boku-phenips-modell, boku-2021-kfv-info-borkenkaefermonitoring, S. 19; in Slowenien bestätigt (ogris-2019-rity-phenologiemodell, Tab. 7)."
   },
   {
     "id": "buchdrucker-diapause-tageslaenge",
@@ -964,9 +967,10 @@
     "einheit": "h",
     "bezugsjahr": null,
     "geltung": "Österreich (Modell)",
-    "quelle": "boku-phenips-modell",
-    "fundstelle": "Projektseite",
-    "status": "belegt"
+    "quelle": "baier-2007-phenips",
+    "fundstelle": "Abschnitt 3.2.5, Abb. 3; Anhang Gl. A.10–A.12",
+    "status": "belegt",
+    "anmerkung": "Modellschwelle für das Anlegen neuer Bruten (Jungkäfer flogen nur aus, wenn ihre Entwicklung vor Mitte August fertig war). Laborwert für die Hälfte der Käfer in Diapause bei 20 °C: 14,7 h (buchdrucker-diapause-di50-sumava); über 23 °C keine Diapause (dolezal-2007-photoperiode-diapause-buchdrucker, Abschnitt 3.5)."
   },
   {
     "id": "buchdrucker-generationen-pro-jahr",
@@ -2679,5 +2683,177 @@
     "fundstelle": "Tab. 2, S. 53",
     "status": "schaetzung",
     "anmerkung": "3.481 Mio. €"
+  },
+  {
+    "id": "buchdrucker-gradtage-schwaermbeginn",
+    "groesse": "Wärmesumme ab 1. April bis zum Schwärmbeginn (PHENIPS)",
+    "wert": 60.5,
+    "spanne": [41.3, 79.7],
+    "einheit": "Gradtage",
+    "bezugsjahr": "2001-2003",
+    "geltung": "Österreich, Nationalpark Kalkalpen (Fallenfang an 4 bzw. 3 Standorten); Tageshöchsttemperatur der Luft über 8,3 °C",
+    "quelle": "baier-2007-phenips",
+    "fundstelle": "Abschnitt 3.2.1, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "60,5 ± 19,2 Gradtage; spanne = Mittel ± SD. Dazu Tageshöchsttemperatur über 16,5 °C. RITY-2 (Slowenien) 53,0 Gradtage ab 7. März."
+  },
+  {
+    "id": "buchdrucker-hauptflug-temperatur",
+    "groesse": "Tageshöchsttemperatur der Luft an Tagen mit Hauptflug",
+    "wert": 19.4,
+    "einheit": "°C",
+    "bezugsjahr": "2001-2003",
+    "geltung": "Österreich, Kalkalpen (Fallenfang)",
+    "quelle": "baier-2007-phenips",
+    "fundstelle": "Abschnitt 3.2.1, S. 176",
+    "status": "belegt",
+    "anmerkung": "Hauptflug: über 10 % des Fangs bis Ende Mai. Slowenien: über 19,9 °C (ogris-2019-rity-phenologiemodell, Abschnitt 3.3)."
+  },
+  {
+    "id": "buchdrucker-geschwisterbrut-waermesumme",
+    "groesse": "Anteil der Generationswärmesumme, ab dem Elternkäfer zur Geschwisterbrut ausfliegen",
+    "wert": 50,
+    "spanne": [38.1, 60.5],
+    "einheit": "%",
+    "bezugsjahr": "2001-2003",
+    "geltung": "Österreich, Kalkalpen (Fangbäume)",
+    "quelle": "baier-2007-phenips",
+    "fundstelle": "Abschnitt 3.2.4",
+    "status": "belegt",
+    "anmerkung": "Gemessen 49,3 ± 11,2 % (spanne = Mittel ± SD), frühestens 29 Tage nach Befall; Modellwert 50 % = 278,5 Gradtage."
+  },
+  {
+    "id": "buchdrucker-ueberwinterung-mindestentwicklung",
+    "groesse": "Mindestanteil der Generationswärmesumme, den eine Brut bis zum Winter erreichen muss, um zu überwintern",
+    "wert": 60,
+    "einheit": "%",
+    "bezugsjahr": null,
+    "geltung": "Modell PHENIPS",
+    "quelle": "baier-2007-phenips",
+    "fundstelle": "Abschnitt 3.2.3, Tab. 5; Anhang A.2",
+    "status": "belegt",
+    "anmerkung": "Entspricht dem abgeschlossenen Puppenstadium; jüngere Stadien gelten als nicht überwinterungsfähig."
+  },
+  {
+    "id": "buchdrucker-waermesumme-ei-bis-puppe",
+    "groesse": "Wärmesumme der Entwicklung vom Ei bis zum Schlupf des Jungkäfers (lineares Modell, Schwelle 8,3 °C)",
+    "wert": 334.2,
+    "einheit": "Gradtage",
+    "bezugsjahr": null,
+    "geltung": "Labor, Population aus der Schweiz",
+    "quelle": "wermelinger-1998-temperatur-buchdrucker",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Der Reifungsfraß kommt hinzu; PHENIPS setzt dafür 222,8 Gradtage an (zusammen 557). Die lineare Schätzung für den Reifungsfraß im Original (238,5 Gradtage) ist unsicher."
+  },
+  {
+    "id": "buchdrucker-entwicklung-20c-ei-bis-schlupf",
+    "groesse": "Entwicklungsdauer vom Ei bis zum Schlupf des Jungkäfers bei 20 °C",
+    "wert": 29.1,
+    "einheit": "Tage",
+    "bezugsjahr": null,
+    "geltung": "Labor, konstante Temperatur",
+    "quelle": "wermelinger-1998-temperatur-buchdrucker",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Bei 25 °C 20,1 und bei 30 °C 17,3 Tage. Der Reifungsfraß dauerte bei 20/25/30 °C weitere 16,9/12,8/11,2 Tage."
+  },
+  {
+    "id": "buchdrucker-eiablage-schwellen",
+    "groesse": "Temperaturschwellen der Eiablage (nichtlineares Modell): untere Schwelle, Optimum, obere Schwelle",
+    "wert": 28.9,
+    "spanne": [7.9, 33.7],
+    "einheit": "°C",
+    "bezugsjahr": null,
+    "geltung": "Labor, Population aus der Schweiz",
+    "quelle": "wermelinger-1999-reproduktion-buchdrucker",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "wert = Optimum; spanne = untere und obere Schwelle. Die lineare Schwelle der Eiablage liegt bei 11,4 °C."
+  },
+  {
+    "id": "buchdrucker-netto-reproduktion-25c",
+    "groesse": "Nettoreproduktionsrate je Weibchen und Generation bei 25 °C (Labor, eine Brut)",
+    "wert": 12.0,
+    "spanne": [7.1, 12.0],
+    "einheit": "Faktor",
+    "bezugsjahr": null,
+    "geltung": "Labor; spanne = Werte bei 20 und 25 °C (30 °C: 9,1)",
+    "quelle": "wermelinger-1999-reproduktion-buchdrucker",
+    "fundstelle": "Tab. 4",
+    "status": "belegt",
+    "anmerkung": "Generationsdauer 32,1 Tage, Verdopplungszeit 8,9 Tage bei 25 °C. Laborwerte ohne Gegenspieler und Abwehr des Baums; im Feld deutlich weniger. Zwei Geschwisterbruten erhöhen die Nettoreproduktion um mehr als 60 % (Diskussion)."
+  },
+  {
+    "id": "buchdrucker-diapause-di50-sumava",
+    "groesse": "Tageslänge, bei der die Hälfte der Jungkäfer in Diapause geht (20 °C)",
+    "wert": 14.7,
+    "einheit": "h",
+    "bezugsjahr": null,
+    "geltung": "Labor, Hochlagenpopulation Šumava",
+    "quelle": "dolezal-2007-photoperiode-diapause-buchdrucker",
+    "fundstelle": "Abschnitt 3.1, Abb. 1",
+    "status": "belegt",
+    "anmerkung": "14,7 ± 0,1 h. Ab 23 °C keine Diapause, selbst bei 12 h Tageslänge (Abschnitt 3.5). Nach Kälte endet die Diapause; danach spielt die Tageslänge keine Rolle mehr (Abschnitt 3.6)."
+  },
+  {
+    "id": "buchdrucker-blaeuepilz-saftfluss-stillstand",
+    "groesse": "Zeit bis zum Erliegen des Saftflusses gesunder Altfichten nach Massenbeimpfung mit dem Bläuepilz Ceratocystis polonica",
+    "spanne": [4, 6],
+    "einheit": "Wochen",
+    "bezugsjahr": 2002,
+    "geltung": "Österreich (Feldversuch, 4 beimpfte Bäume)",
+    "quelle": "kirisits-offenthaler-2002-saftfluss-blaeuepilz",
+    "fundstelle": "Abstract; Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Bei 3 von 4 Bäumen halbiert nach 15–25 Tagen, nach 4–6 Wochen kein Saftfluss mehr; ein Baum überlebte. Künstliche Impfung ohne Käfer."
+  },
+  {
+    "id": "buchdrucker-schadholz-waermesumme-schweiz-mittel",
+    "groesse": "Mittlere jährliche Wärmesumme in Schweizer Forstrevieren (Prädiktor des Käferholzes)",
+    "wert": 925,
+    "einheit": "Gradtage",
+    "bezugsjahr": null,
+    "geltung": "Schweiz, 469 Forstreviere 1991–2007",
+    "quelle": "stadelmann-2013-buchdrucker-vorhersage",
+    "fundstelle": "Methoden; Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Hitzejahr 2003 etwa 1.248 Gradtage. Wärmesumme ist der stärkste Prädiktor, dazu Fichtenvorrat und Vorjahresbefall."
+  },
+  {
+    "id": "fichte-duerre-resistenz-schwarzwald",
+    "groesse": "Resistenz des Radialzuwachses (Dürrejahr zu Vorperiode), Mittel der Dürren 1976 und 2003, Fichte",
+    "wert": 0.79,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2017,
+    "geltung": "Südwestdeutschland, 18 Mischbestände 400–1.200 m",
+    "quelle": "vitali-2017-tanne-douglasie-duerre",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Resilienz Fichte 0,94; Douglasie 0,84/1,01; Weißtanne 0,88/1,04. Nur überlebende Bäume."
+  },
+  {
+    "id": "fichte-mortalitaet-2018-beprobte-baeume-nordbayern",
+    "groesse": "Anteil 2018 abgestorbener Fichten unter den beprobten Bäumen (Dürre und Buchdrucker)",
+    "spanne": [45.3, 55.1],
+    "einheit": "%",
+    "bezugsjahr": 2018,
+    "geltung": "Nordbayern, Spessart und Haßberge",
+    "quelle": "obladen-2021-mortalitaet-duerre",
+    "fundstelle": "Abstract; Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Spessart 45,3 %, Haßberge 55,1 %; Buche Haßberge (tonreichster Standort) 7,3 %. Stichprobenanteil, keine Bestandesmortalität."
+  },
+  {
+    "id": "buchenprachtkaefer-hoehengrenze-massenvermehrung",
+    "groesse": "Höhenlage, oberhalb der der Buchenprachtkäfer in Bayern keine Massenvermehrung mehr erreicht",
+    "spanne": [800, 900],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 1956,
+    "geltung": "Bayern (Lagen mit meist über 900 mm Jahresniederschlag)",
+    "quelle": "heering-1956-buchenprachtkaefer-2",
+    "fundstelle": "Zusammenfassung Nr. 4, S. 108",
+    "status": "belegt",
+    "anmerkung": "Vorkommen dort möglich. Untere Entwicklungsschwelle der Vorpuppe im Freiland 7,8 °C, konstant 14 °C (Nr. 7); einjährige Generation (Nr. 11)."
   }
 ]

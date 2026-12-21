@@ -1044,10 +1044,10 @@
     "einheit": "dimensionslos",
     "bezugsjahr": 2011,
     "geltung": "Rheinland-Pfalz (Waldzustandserhebung)",
-    "quelle": "biber-2024-care4cmodel",
-    "fundstelle": "Dokumentation survival_weibull, Abschnitt Examples",
-    "status": "schaetzung",
-    "anmerkung": "nach Staupendahl und Zucchini (AFJZ 2011); Original nicht gelesen, Zweitquelle"
+    "quelle": "staupendahl-2011-ueberlebensfunktionen",
+    "fundstelle": "Tab. 5, S. 139",
+    "status": "belegt",
+    "anmerkung": "Im Original geprüft (Waldzustandserhebung Rheinland-Pfalz 1994–2008, Ausfall durch Kalamitäten). Die Werte gelten als eher optimistisch (S. 139–140). Das R-Paket care4cmodel übernimmt sie unverändert (biber-2024-care4cmodel, Dokumentation survival_weibull)."
   },
   {
     "id": "rn-weibull-eiche-s100",
@@ -1056,10 +1056,10 @@
     "einheit": "Anteil",
     "bezugsjahr": 2011,
     "geltung": "Rheinland-Pfalz (Waldzustandserhebung)",
-    "quelle": "biber-2024-care4cmodel",
-    "fundstelle": "Dokumentation survival_weibull, Abschnitt Examples",
-    "status": "schaetzung",
-    "anmerkung": "nach Staupendahl und Zucchini (AFJZ 2011); Original nicht gelesen, Zweitquelle"
+    "quelle": "staupendahl-2011-ueberlebensfunktionen",
+    "fundstelle": "Tab. 5, S. 139",
+    "status": "belegt",
+    "anmerkung": "Im Original geprüft (Waldzustandserhebung Rheinland-Pfalz 1994–2008, Ausfall durch Kalamitäten). Die Werte gelten als eher optimistisch (S. 139–140). Das R-Paket care4cmodel übernimmt sie unverändert (biber-2024-care4cmodel, Dokumentation survival_weibull)."
   },
   {
     "id": "rn-weibull-buche-alpha",
@@ -1068,10 +1068,10 @@
     "einheit": "dimensionslos",
     "bezugsjahr": 2011,
     "geltung": "Rheinland-Pfalz (Waldzustandserhebung)",
-    "quelle": "biber-2024-care4cmodel",
-    "fundstelle": "Dokumentation survival_weibull, Abschnitt Examples",
-    "status": "schaetzung",
-    "anmerkung": "nach Staupendahl und Zucchini (AFJZ 2011); Original nicht gelesen, Zweitquelle"
+    "quelle": "staupendahl-2011-ueberlebensfunktionen",
+    "fundstelle": "Tab. 5, S. 139",
+    "status": "belegt",
+    "anmerkung": "Im Original geprüft (Waldzustandserhebung Rheinland-Pfalz 1994–2008, Ausfall durch Kalamitäten). Die Werte gelten als eher optimistisch (S. 139–140). Das R-Paket care4cmodel übernimmt sie unverändert (biber-2024-care4cmodel, Dokumentation survival_weibull)."
   },
   {
     "id": "rn-weibull-buche-s100",
@@ -1080,10 +1080,10 @@
     "einheit": "Anteil",
     "bezugsjahr": 2011,
     "geltung": "Rheinland-Pfalz (Waldzustandserhebung)",
-    "quelle": "biber-2024-care4cmodel",
-    "fundstelle": "Dokumentation survival_weibull, Abschnitt Examples",
-    "status": "schaetzung",
-    "anmerkung": "nach Staupendahl und Zucchini (AFJZ 2011); Original nicht gelesen, Zweitquelle"
+    "quelle": "staupendahl-2011-ueberlebensfunktionen",
+    "fundstelle": "Tab. 5, S. 139",
+    "status": "belegt",
+    "anmerkung": "Im Original geprüft (Waldzustandserhebung Rheinland-Pfalz 1994–2008, Ausfall durch Kalamitäten). Die Werte gelten als eher optimistisch (S. 139–140). Das R-Paket care4cmodel übernimmt sie unverändert (biber-2024-care4cmodel, Dokumentation survival_weibull)."
   },
   {
     "id": "rn-weibull-fichte-alpha",
@@ -1092,10 +1092,10 @@
     "einheit": "dimensionslos",
     "bezugsjahr": 2011,
     "geltung": "Rheinland-Pfalz (Waldzustandserhebung)",
-    "quelle": "biber-2024-care4cmodel",
-    "fundstelle": "Dokumentation survival_weibull, Abschnitt Examples",
-    "status": "schaetzung",
-    "anmerkung": "nach Staupendahl und Zucchini (AFJZ 2011); Original nicht gelesen, Zweitquelle"
+    "quelle": "staupendahl-2011-ueberlebensfunktionen",
+    "fundstelle": "Tab. 5, S. 139",
+    "status": "belegt",
+    "anmerkung": "Im Original geprüft (Waldzustandserhebung Rheinland-Pfalz 1994–2008, Ausfall durch Kalamitäten). Die Werte gelten als eher optimistisch (S. 139–140). Das R-Paket care4cmodel übernimmt sie unverändert (biber-2024-care4cmodel, Dokumentation survival_weibull)."
   },
   {
     "id": "rn-weibull-fichte-s100",
@@ -1104,10 +1104,10 @@
     "einheit": "Anteil",
     "bezugsjahr": 2011,
     "geltung": "Rheinland-Pfalz (Waldzustandserhebung)",
-    "quelle": "biber-2024-care4cmodel",
-    "fundstelle": "Dokumentation survival_weibull, Abschnitt Examples",
-    "status": "schaetzung",
-    "anmerkung": "nach Staupendahl und Zucchini (AFJZ 2011); Original nicht gelesen, Zweitquelle"
+    "quelle": "staupendahl-2011-ueberlebensfunktionen",
+    "fundstelle": "Tab. 5, S. 139",
+    "status": "belegt",
+    "anmerkung": "Im Original geprüft (Waldzustandserhebung Rheinland-Pfalz 1994–2008, Ausfall durch Kalamitäten). Die Werte gelten als eher optimistisch (S. 139–140). Das R-Paket care4cmodel übernimmt sie unverändert (biber-2024-care4cmodel, Dokumentation survival_weibull)."
   },
   {
     "id": "rn-weibull-douglasie-alpha",
@@ -1116,10 +1116,10 @@
     "einheit": "dimensionslos",
     "bezugsjahr": 2011,
     "geltung": "Rheinland-Pfalz (Waldzustandserhebung)",
-    "quelle": "biber-2024-care4cmodel",
-    "fundstelle": "Dokumentation survival_weibull, Abschnitt Examples",
-    "status": "schaetzung",
-    "anmerkung": "nach Staupendahl und Zucchini (AFJZ 2011); Original nicht gelesen, Zweitquelle"
+    "quelle": "staupendahl-2011-ueberlebensfunktionen",
+    "fundstelle": "Tab. 5, S. 139",
+    "status": "belegt",
+    "anmerkung": "Im Original geprüft (Waldzustandserhebung Rheinland-Pfalz 1994–2008, Ausfall durch Kalamitäten). Die Werte gelten als eher optimistisch (S. 139–140). Das R-Paket care4cmodel übernimmt sie unverändert (biber-2024-care4cmodel, Dokumentation survival_weibull). Stichprobe für ein abschließendes Urteil zu klein (Abschnitt 4)."
   },
   {
     "id": "rn-weibull-douglasie-s100",
@@ -1128,10 +1128,10 @@
     "einheit": "Anteil",
     "bezugsjahr": 2011,
     "geltung": "Rheinland-Pfalz (Waldzustandserhebung)",
-    "quelle": "biber-2024-care4cmodel",
-    "fundstelle": "Dokumentation survival_weibull, Abschnitt Examples",
-    "status": "schaetzung",
-    "anmerkung": "nach Staupendahl und Zucchini (AFJZ 2011); Original nicht gelesen, Zweitquelle"
+    "quelle": "staupendahl-2011-ueberlebensfunktionen",
+    "fundstelle": "Tab. 5, S. 139",
+    "status": "belegt",
+    "anmerkung": "Im Original geprüft (Waldzustandserhebung Rheinland-Pfalz 1994–2008, Ausfall durch Kalamitäten). Die Werte gelten als eher optimistisch (S. 139–140). Das R-Paket care4cmodel übernimmt sie unverändert (biber-2024-care4cmodel, Dokumentation survival_weibull). Stichprobe für ein abschließendes Urteil zu klein (Abschnitt 4)."
   },
   {
     "id": "rn-weibull-kiefer-alpha",
@@ -1140,10 +1140,10 @@
     "einheit": "dimensionslos",
     "bezugsjahr": 2011,
     "geltung": "Rheinland-Pfalz (Waldzustandserhebung)",
-    "quelle": "biber-2024-care4cmodel",
-    "fundstelle": "Dokumentation survival_weibull, Abschnitt Examples",
-    "status": "schaetzung",
-    "anmerkung": "nach Staupendahl und Zucchini (AFJZ 2011); Original nicht gelesen, Zweitquelle"
+    "quelle": "staupendahl-2011-ueberlebensfunktionen",
+    "fundstelle": "Tab. 5, S. 139",
+    "status": "belegt",
+    "anmerkung": "Im Original geprüft (Waldzustandserhebung Rheinland-Pfalz 1994–2008, Ausfall durch Kalamitäten). Die Werte gelten als eher optimistisch (S. 139–140). Das R-Paket care4cmodel übernimmt sie unverändert (biber-2024-care4cmodel, Dokumentation survival_weibull)."
   },
   {
     "id": "rn-weibull-kiefer-s100",
@@ -1152,10 +1152,10 @@
     "einheit": "Anteil",
     "bezugsjahr": 2011,
     "geltung": "Rheinland-Pfalz (Waldzustandserhebung)",
-    "quelle": "biber-2024-care4cmodel",
-    "fundstelle": "Dokumentation survival_weibull, Abschnitt Examples",
-    "status": "schaetzung",
-    "anmerkung": "nach Staupendahl und Zucchini (AFJZ 2011); Original nicht gelesen, Zweitquelle"
+    "quelle": "staupendahl-2011-ueberlebensfunktionen",
+    "fundstelle": "Tab. 5, S. 139",
+    "status": "belegt",
+    "anmerkung": "Im Original geprüft (Waldzustandserhebung Rheinland-Pfalz 1994–2008, Ausfall durch Kalamitäten). Die Werte gelten als eher optimistisch (S. 139–140). Das R-Paket care4cmodel übernimmt sie unverändert (biber-2024-care4cmodel, Dokumentation survival_weibull)."
   },
   {
     "id": "rn-weibull-fichte-jahresrisiko-alter-60",
@@ -1164,8 +1164,8 @@
     "einheit": "%/a",
     "bezugsjahr": 2011,
     "geltung": "Rheinland-Pfalz (Waldzustandserhebung)",
-    "quelle": "biber-2024-care4cmodel",
-    "fundstelle": "Parameter Fichte α 2,78, S100 0,726",
+    "quelle": "staupendahl-2011-ueberlebensfunktionen",
+    "fundstelle": "Parameter Fichte α 2,78, S100 0,726 (Tab. 5, S. 139)",
     "status": "schaetzung",
     "anmerkung": "eigene Rechnung; h(t) = 1 − S(t+1)/S(t). Zum Vergleich Buche im Alter 100: 0,06 %/a; Eiche 0,08 %/a; Kiefer 0,20 %/a; Douglasie 0,28 %/a."
   },
@@ -1176,8 +1176,8 @@
     "einheit": "%/a",
     "bezugsjahr": 2011,
     "geltung": "Rheinland-Pfalz (Waldzustandserhebung)",
-    "quelle": "biber-2024-care4cmodel",
-    "fundstelle": "Parameter Fichte α 2,78, S100 0,726",
+    "quelle": "staupendahl-2011-ueberlebensfunktionen",
+    "fundstelle": "Parameter Fichte α 2,78, S100 0,726 (Tab. 5, S. 139)",
     "status": "schaetzung",
     "anmerkung": "eigene Rechnung; h(t) = 1 − S(t+1)/S(t). Zum Vergleich Buche im Alter 100: 0,06 %/a; Eiche 0,08 %/a; Kiefer 0,20 %/a; Douglasie 0,28 %/a."
   },
@@ -1188,8 +1188,8 @@
     "einheit": "%/a",
     "bezugsjahr": 2011,
     "geltung": "Rheinland-Pfalz (Waldzustandserhebung)",
-    "quelle": "biber-2024-care4cmodel",
-    "fundstelle": "Parameter Fichte α 2,78, S100 0,726",
+    "quelle": "staupendahl-2011-ueberlebensfunktionen",
+    "fundstelle": "Parameter Fichte α 2,78, S100 0,726 (Tab. 5, S. 139)",
     "status": "schaetzung",
     "anmerkung": "eigene Rechnung; h(t) = 1 − S(t+1)/S(t). Zum Vergleich Buche im Alter 100: 0,06 %/a; Eiche 0,08 %/a; Kiefer 0,20 %/a; Douglasie 0,28 %/a."
   },
@@ -1200,8 +1200,8 @@
     "einheit": "%/a",
     "bezugsjahr": 2011,
     "geltung": "Rheinland-Pfalz (Waldzustandserhebung)",
-    "quelle": "biber-2024-care4cmodel",
-    "fundstelle": "Parameter Fichte α 2,78, S100 0,726",
+    "quelle": "staupendahl-2011-ueberlebensfunktionen",
+    "fundstelle": "Parameter Fichte α 2,78, S100 0,726 (Tab. 5, S. 139)",
     "status": "schaetzung",
     "anmerkung": "eigene Rechnung; h(t) = 1 − S(t+1)/S(t). Zum Vergleich Buche im Alter 100: 0,06 %/a; Eiche 0,08 %/a; Kiefer 0,20 %/a; Douglasie 0,28 %/a."
   },
@@ -2035,5 +2035,89 @@
     "fundstelle": "Meldung vom 11.12.2025",
     "status": "belegt",
     "anmerkung": "zzgl. MwSt.; Mindestgebot, nicht erzielter Preis; Pacht 01.04.2026–31.03.2035. Thüringer Ersatz für jagdpacht_preis nur als Untergrenze stadtnaher Niederwildjagden."
+  },
+  {
+    "id": "rn-brandl-s100-fichte",
+    "groesse": "Überlebenswahrscheinlichkeit eines Einzelbaums bis Alter 100 (klimaabhängiges Überlebensmodell), Fichte",
+    "wert": 0.57,
+    "einheit": "Anteil",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland, Waldzustandserhebung mit europäischen Level-I/II-Daten (Einzelbaum, mittlere Bedingungen)",
+    "quelle": "brandl-2020-ueberleben-baumarten",
+    "fundstelle": "Abschnitt 3 (Ergebnisse je Baumart)",
+    "status": "belegt",
+    "anmerkung": "Ausfall ohne reguläre Nutzung, definiert wie bei Staupendahl und Zucchini 2011. Einzelbaumwert, mit den Bestandeswerten rn-weibull-*-s100 nicht direkt vergleichbar; Wärme senkt bei allen Arten das Überleben."
+  },
+  {
+    "id": "rn-brandl-s100-kiefer",
+    "groesse": "Überlebenswahrscheinlichkeit eines Einzelbaums bis Alter 100 (klimaabhängiges Überlebensmodell), Kiefer",
+    "wert": 0.73,
+    "einheit": "Anteil",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland, Waldzustandserhebung mit europäischen Level-I/II-Daten (Einzelbaum, mittlere Bedingungen)",
+    "quelle": "brandl-2020-ueberleben-baumarten",
+    "fundstelle": "Abschnitt 3 (Ergebnisse je Baumart)",
+    "status": "belegt",
+    "anmerkung": "Ausfall ohne reguläre Nutzung, definiert wie bei Staupendahl und Zucchini 2011. Einzelbaumwert, mit den Bestandeswerten rn-weibull-*-s100 nicht direkt vergleichbar; Wärme senkt bei allen Arten das Überleben."
+  },
+  {
+    "id": "rn-brandl-s100-tanne",
+    "groesse": "Überlebenswahrscheinlichkeit eines Einzelbaums bis Alter 100 (klimaabhängiges Überlebensmodell), Weißtanne",
+    "wert": 0.82,
+    "einheit": "Anteil",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland, Waldzustandserhebung mit europäischen Level-I/II-Daten (Einzelbaum, mittlere Bedingungen)",
+    "quelle": "brandl-2020-ueberleben-baumarten",
+    "fundstelle": "Abschnitt 3 (Ergebnisse je Baumart)",
+    "status": "belegt",
+    "anmerkung": "Ausfall ohne reguläre Nutzung, definiert wie bei Staupendahl und Zucchini 2011. Einzelbaumwert, mit den Bestandeswerten rn-weibull-*-s100 nicht direkt vergleichbar; Wärme senkt bei allen Arten das Überleben."
+  },
+  {
+    "id": "rn-brandl-s100-douglasie",
+    "groesse": "Überlebenswahrscheinlichkeit eines Einzelbaums bis Alter 100 (klimaabhängiges Überlebensmodell), Douglasie",
+    "wert": 0.71,
+    "einheit": "Anteil",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland, Waldzustandserhebung mit europäischen Level-I/II-Daten (Einzelbaum, mittlere Bedingungen)",
+    "quelle": "brandl-2020-ueberleben-baumarten",
+    "fundstelle": "Abschnitt 3 (Ergebnisse je Baumart)",
+    "status": "belegt",
+    "anmerkung": "Ausfall ohne reguläre Nutzung, definiert wie bei Staupendahl und Zucchini 2011. Einzelbaumwert, mit den Bestandeswerten rn-weibull-*-s100 nicht direkt vergleichbar; Wärme senkt bei allen Arten das Überleben."
+  },
+  {
+    "id": "rn-brandl-s100-buche",
+    "groesse": "Überlebenswahrscheinlichkeit eines Einzelbaums bis Alter 100 (klimaabhängiges Überlebensmodell), Buche",
+    "wert": 0.79,
+    "einheit": "Anteil",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland, Waldzustandserhebung mit europäischen Level-I/II-Daten (Einzelbaum, mittlere Bedingungen)",
+    "quelle": "brandl-2020-ueberleben-baumarten",
+    "fundstelle": "Abschnitt 3 (Ergebnisse je Baumart)",
+    "status": "belegt",
+    "anmerkung": "Ausfall ohne reguläre Nutzung, definiert wie bei Staupendahl und Zucchini 2011. Einzelbaumwert, mit den Bestandeswerten rn-weibull-*-s100 nicht direkt vergleichbar; Wärme senkt bei allen Arten das Überleben."
+  },
+  {
+    "id": "rn-brandl-s100-eiche",
+    "groesse": "Überlebenswahrscheinlichkeit eines Einzelbaums bis Alter 100 (klimaabhängiges Überlebensmodell), Eiche",
+    "wert": 0.77,
+    "einheit": "Anteil",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland, Waldzustandserhebung mit europäischen Level-I/II-Daten (Einzelbaum, mittlere Bedingungen)",
+    "quelle": "brandl-2020-ueberleben-baumarten",
+    "fundstelle": "Abschnitt 3 (Ergebnisse je Baumart)",
+    "status": "belegt",
+    "anmerkung": "Ausfall ohne reguläre Nutzung, definiert wie bei Staupendahl und Zucchini 2011. Einzelbaumwert, mit den Bestandeswerten rn-weibull-*-s100 nicht direkt vergleichbar; Wärme senkt bei allen Arten das Überleben."
+  },
+  {
+    "id": "rn-brandl-ausfallrate-fichte",
+    "groesse": "Ausfallereignisse je 1.000 Baumjahre im Kalibrierdatensatz, Fichte",
+    "wert": 8.4,
+    "einheit": "Ereignisse je 1.000 Baumjahre",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland, Waldzustandserhebung mit europäischen Level-I/II-Daten (Einzelbaum, mittlere Bedingungen)",
+    "quelle": "brandl-2020-ueberleben-baumarten",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Kiefer 3,8; Tanne 3,2; Douglasie 4,6; Buche 3,1; Eiche 3,4 (Tab. 1). Rohe Inzidenz, nicht nach Alter bereinigt."
   }
 ]

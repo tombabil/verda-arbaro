@@ -45,7 +45,7 @@
   "quelle": "schmidt-2009-sturmrisiko-lothar-inventur",
   "fundstelle": "S. 79, Tab. 2",
   "status": "belegt",
-  "anmerkung": "Volltext gelesen. Angegeben ist −0,00622 je Einheit Grad × 10; hier auf 1 Grad umgerechnet (eigene Umrechnung). Negativ: freie Sicht (kleiner Horizontwinkel) in Luv erhöht das Risiko. Gilt nur zusammen mit der räumlichen Glättung des Windfelds und den übrigen drei Topex-Größen; Lizenz der Quelle unbekannt, der übrige Koeffizientensatz wird nicht übernommen."
+  "anmerkung": "Volltext gelesen. Angegeben ist −0,00622 je Einheit Grad × 10; hier auf 1 Grad umgerechnet (eigene Umrechnung). Negativ: freie Sicht (kleiner Horizontwinkel) in Luv erhöht das Risiko. Gilt nur zusammen mit der räumlichen Glättung des Windfelds und den übrigen drei Topex-Größen; Lizenz der Quelle unbekannt, der übrige Koeffizientensatz wird nicht übernommen. Derselbe Wert steht in der begutachteten englischen Fassung (schmidt-2010-sturmschaden-lothar, Tab. 2)."
  },
  {
   "id": "rs-sturm-topex-chancenverhaeltnis-10grad",
@@ -57,7 +57,7 @@
   "quelle": "schmidt-2009-sturmrisiko-lothar-inventur",
   "fundstelle": "S. 79, Tab. 2",
   "status": "belegt",
-  "anmerkung": "Eigene Umrechnung exp(−0,622) aus rs-sturm-topex-koeffizient-luv. Umgekehrt: 10 Grad weniger Horizontschutz in Luv etwa ×1,86 auf die Chance. Nur innerhalb der Wertespanne der Daten gültig, die im Text nicht als Zahl angegeben ist."
+  "anmerkung": "Eigene Umrechnung exp(−0,622) aus rs-sturm-topex-koeffizient-luv. Umgekehrt: 10 Grad weniger Horizontschutz in Luv etwa ×1,86 auf die Chance. Nur innerhalb der Wertespanne der Daten gültig, die im Text nicht als Zahl angegeben ist. Auch die englische Fassung (schmidt-2010-sturmschaden-lothar) nennt keine Wertespanne der Topex-Größen (Tab. 1 enthält nur BHD, Höhe und h/d-Wert)."
  },
  {
   "id": "rs-sturm-exponiertheit-west-ost",
@@ -366,5 +366,66 @@
   "fundstelle": "Abschnitt 3",
   "status": "belegt",
   "anmerkung": "Eigene Rechnung; zeigt die Größenordnung nach einem Großsturm ohne flächige Aufarbeitung."
+ },
+ {
+  "id": "rs-sturm-fichte-vernaessung-chancenverhaeltnis",
+  "groesse": "Chancenverhältnis für Sturmschaden an Fichte auf vernässten gegenüber nicht vernässten Böden (Lothar-Teilmodell)",
+  "wert": 2.16,
+  "einheit": "Faktor",
+  "bezugsjahr": 1999,
+  "geltung": "Baden-Württemberg, Fichten mit Standortskarte (n = 18.042)",
+  "quelle": "schmidt-2010-sturmschaden-lothar",
+  "fundstelle": "Tab. 3",
+  "status": "belegt",
+  "anmerkung": "Eigene Umrechnung exp(0,600 − (−0,172)) aus den Koeffizienten für „vernässt“ und „nicht vernässt“; schwach vernässt etwa ×1,73. Gilt zusammen mit den übrigen Modellgliedern."
+ },
+ {
+  "id": "rs-kaefer-befallsanteil-harz-alter-30-60",
+  "groesse": "Anteil der Fichtenbestände mit Buchdruckerbefall in 10 Jahren, Alter 30–60 Jahre",
+  "wert": 12.2,
+  "einheit": "%",
+  "bezugsjahr": "1999-2010",
+  "geltung": "Niedersächsischer Harz, 4.352 Bestände; befallen = über 1 % der Nutzung als Insektenholz",
+  "quelle": "overbeck-2012-befallsrisiko-harz",
+  "fundstelle": "Tab. 2",
+  "status": "belegt",
+  "anmerkung": "Rohwerte ohne Modell: 61–90 Jahre 22,7 %, 91–120 Jahre 42,1 %, 121–150 Jahre 42,6 %, 151–180 Jahre 36,6 % (rs-kaefer-befallsanteil-harz-alter-91-120)."
+ },
+ {
+  "id": "rs-kaefer-befallsanteil-harz-alter-91-120",
+  "groesse": "Anteil der Fichtenbestände mit Buchdruckerbefall in 10 Jahren, Alter 91–120 Jahre",
+  "wert": 42.1,
+  "einheit": "%",
+  "bezugsjahr": "1999-2010",
+  "geltung": "Niedersächsischer Harz; befallen = über 1 % der Nutzung als Insektenholz",
+  "quelle": "overbeck-2012-befallsrisiko-harz",
+  "fundstelle": "Tab. 2",
+  "status": "belegt",
+  "anmerkung": "Im Modell steigt das Risiko linear bis Alter 120 und bleibt dann gleich (Abschnitt 3.1)."
+ },
+ {
+  "id": "rs-kaefer-befallsanteil-harz-fichtenanteil",
+  "groesse": "Anteil befallener Bestände bei 1–20 % gegenüber 81–100 % Fichtenanteil",
+  "wert": 12.9,
+  "spanne": [12.9, 28.8],
+  "einheit": "%",
+  "bezugsjahr": "1999-2010",
+  "geltung": "Niedersächsischer Harz",
+  "quelle": "overbeck-2012-befallsrisiko-harz",
+  "fundstelle": "Tab. 2",
+  "status": "belegt",
+  "anmerkung": "wert = 1–20 % Fichte; spanne bis 28,8 % bei 81–100 % Fichte. Im Modell senkt eine Beimischung von 10 % Laubholz das Risiko etwa so stark wie ein Wechsel auf sehr hohe Wasserspeicherfähigkeit oder auf einen gut beschatteten Hang, um etwa 5 Prozentpunkte (Abschnitt 3.3, Abb. 4)."
+ },
+ {
+  "id": "rs-kaefer-harz-waermesumme-plus20-risiko",
+  "groesse": "Zunahme des 10-jährigen Befallsrisikos einer 100-jährigen Fichte bei 20 % höherer Wärmesumme der Vegetationszeit",
+  "wert": 10,
+  "einheit": "Prozentpunkte",
+  "bezugsjahr": "1999-2010",
+  "geltung": "Niedersächsischer Harz, Modell (Wasserspeicher 140 mm, reine Fichte)",
+  "quelle": "overbeck-2012-befallsrisiko-harz",
+  "fundstelle": "Abschnitt 3.3, Abb. 4",
+  "status": "belegt",
+  "anmerkung": "„etwa 10 %“ im Text, aus der Abbildung nicht genauer. Modellgüte AUC 0,832; das Revier (Zufallseffekt) beeinflusst das Risiko stark (Abb. 5)."
  }
 ]

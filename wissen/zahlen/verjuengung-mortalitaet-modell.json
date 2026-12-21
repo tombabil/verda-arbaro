@@ -1503,5 +1503,42 @@
     "fundstelle": "Anhang 1, Tab. 29–37, 40–43, 47",
     "status": "belegt",
     "anmerkung": "Nadelholz (Fichte, Douglasie, Kiefer, Europäische Lärche) Divisor 50, vollständig nach 55 Jahren; Buche nach Meyer et al. 2009: Restanteil 1 − (1 − e^(−0,0658·t))^2,2529, eigene Rechnung Hälfte nach 20 Jahren, 95 % nach 58 Jahren (Bezug von t im gelesenen Text nicht erläutert)"
+  },
+  {
+    "id": "vm-fichte-saemling-mortalitaet-5cm",
+    "groesse": "Jährliche Sterblichkeit 5 cm hoher Fichtensämlinge nach bestandesersetzendem Käferbefall, je nach Keimbett",
+    "spanne": [20, 50],
+    "einheit": "%/Jahr",
+    "bezugsjahr": 2010,
+    "geltung": "Nationalpark Bayerischer Wald, Hochlagen-Fichtenwald nach Buchdruckerbefall",
+    "quelle": "macek-2017-fichte-saemlinge-nach-borkenkaefer",
+    "fundstelle": "Abstract; Ergebnisse, Abb. 5",
+    "status": "belegt",
+    "anmerkung": "Über 50 cm Höhe überall unter 5 %/Jahr. Totholz als Keimbett am günstigsten, zwischen Gräsern starben fast alle."
+  },
+  {
+    "id": "vm-fichte-verjuengung-median-nach-kaefer",
+    "groesse": "Median der Fichtenverjüngungsdichte 12 Jahre nach bestandesersetzendem Käferbefall",
+    "wert": 1601,
+    "spanne": [39, 17275],
+    "einheit": "Pflanzen/ha",
+    "bezugsjahr": 2010,
+    "geltung": "Nationalpark Bayerischer Wald, Hochlagen-Fichtenwald nach Buchdruckerbefall",
+    "quelle": "macek-2017-fichte-saemlinge-nach-borkenkaefer",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "3,9-Fache der Stammzahl vor dem Befall (Median); Dichte nimmt je 122 m Höhe um eine Zehnerpotenz ab. Von 2.552 Pflanzen 1998 überlebten 316 (12,4 %) bis 2010."
+  },
+  {
+    "id": "vm-fichte-alter-bis-brusthoehe-nach-kaefer",
+    "groesse": "Medianes Alter junger Fichten beim Erreichen der Brusthöhe (1,3 m) auf Käferflächen",
+    "wert": 16,
+    "einheit": "Jahre",
+    "bezugsjahr": 2010,
+    "geltung": "Nationalpark Bayerischer Wald, Hochlagen-Fichtenwald nach Buchdruckerbefall",
+    "quelle": "macek-2017-fichte-saemlinge-nach-borkenkaefer",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "10 cm Höhe nach knapp 6 Jahren. Hochlage, daher langsamer als im Tiefland."
   }
 ]

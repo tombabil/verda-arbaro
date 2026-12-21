@@ -1590,7 +1590,7 @@
   "quelle": "kautz-2011-befallsausbreitung-npbw",
   "fundstelle": "Abschnitt 3.3, S. 602 (Abstract S. 598: rund 65 %)",
   "status": "belegt",
-  "anmerkung": "Mittel ± Standardabweichung über 20 Jahresschritte: 65,7 ± 13,3 %; spanne = Mittel ± SD. Im Volltext gelesen (Abdruck im Anhang der Dissertation Kautz 2013). Tatra (Potterf et al. 2019, nur Abstract): 71 %. Bewirtschaftet (Napfgebiet, Schweiz, stadelmann-2014-epidemien-schweiz): rund zwei Drittel innerhalb 300 m – flacher. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
+  "anmerkung": "Mittel ± Standardabweichung über 20 Jahresschritte: 65,7 ± 13,3 %; spanne = Mittel ± SD. Im Volltext gelesen (Abdruck im Anhang der Dissertation Kautz 2013). Tatra (potterf-2019-befallsausbreitung-tatra, Abschnitt 3.1.1): 71 %. Bewirtschaftet (Napfgebiet, Schweiz, stadelmann-2014-epidemien-schweiz): rund zwei Drittel innerhalb 300 m – flacher. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
  },
  {
   "id": "em-buchdrucker-neubefall-anteil-500m-npbw",
@@ -1606,7 +1606,7 @@
   "quelle": "kautz-2011-befallsausbreitung-npbw",
   "fundstelle": "Abschnitt 3.3, S. 602 (Abstract S. 598: rund 95 %)",
   "status": "belegt",
-  "anmerkung": "96,4 ± 5,9 %. Widerspruch: Seidl et al. 2016 zitieren Kautz et al. 2011 mit „95 % neuer Herde innerhalb 253 m“ (rs-kaefer-neubefall-distanz-95); diese Zahl steht in Kautz et al. 2011 nicht, die 100-m-Ringe lassen sie auch nicht zu. Tatra 97 % (Abstract Potterf et al. 2019); Napfgebiet rund 80 % (stadelmann-2014-epidemien-schweiz). Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
+  "anmerkung": "96,4 ± 5,9 %. Widerspruch: Seidl et al. 2016 zitieren Kautz et al. 2011 mit „95 % neuer Herde innerhalb 253 m“ (rs-kaefer-neubefall-distanz-95); diese Zahl steht in Kautz et al. 2011 nicht, die 100-m-Ringe lassen sie auch nicht zu. Tatra 97 % (potterf-2019-befallsausbreitung-tatra, Abschnitt 3.1.1); Napfgebiet rund 80 % (stadelmann-2014-epidemien-schweiz). Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
  },
  {
   "id": "em-buchdrucker-nest-weiterwachsen-anteil-npbw",
@@ -1690,9 +1690,9 @@
   "bezugsjahr": "2005-2015",
   "geltung": "Tatra-Nationalpark (Slowakei), ohne Bekämpfung, Luftbildauswertung",
   "quelle": "potterf-2019-befallsausbreitung-tatra",
-  "fundstelle": "Abstract",
-  "status": "schaetzung",
-  "anmerkung": "Nur das Abstract von Potterf et al. 2019 gelesen; die Arbeit ist nicht frei zugänglich und hat keinen eigenen Steckbrief. Als Quelle steht Kautz et al. 2011, weil dort dieselbe Form („viele kleine, wenige große Nester, erste Klasse bis 500 m² am häufigsten“) beschrieben ist."
+  "fundstelle": "Abstract; Abschnitt 3.1.1",
+  "status": "belegt",
+  "anmerkung": "Im Volltext gelesen. Je Phase und Quelle verschieden: am Windwurf 65/29/100 %, am Vorjahresbefall 88/39/43 % (Beginn/Gipfel/Abklingen). Form wie bei Kautz et al. 2011 (viele kleine, wenige große Nester)."
  },
  {
   "id": "em-buchdrucker-nester-unter-500m2-tatra",
@@ -1702,9 +1702,9 @@
   "bezugsjahr": "2005-2015",
   "geltung": "Tatra-Nationalpark (Slowakei), ohne Bekämpfung",
   "quelle": "potterf-2019-befallsausbreitung-tatra",
-  "fundstelle": "Abstract; Form bestätigt in Kautz et al. 2011, Abschnitt 3.2, S. 602 und Abb. 4 (erste Klasse bis 500 m² am häufigsten, über 99 % der Flächen unter 2 ha)",
-  "status": "schaetzung",
-  "anmerkung": "Wie em-buchdrucker-nester-unter-100m2-tatra."
+  "fundstelle": "Abstract; Abschnitt 3.1.1",
+  "status": "belegt",
+  "anmerkung": "Im Volltext gelesen. Größtes Nest 4,6 ha (Gipfelphase). Form bestätigt in Kautz et al. 2011, Abschnitt 3.2, S. 602 und Abb. 4."
  },
  {
   "id": "em-buchdrucker-nester-bis-10-baeume-schweden",
@@ -1816,7 +1816,7 @@
   "quelle": "wermelinger-2002-gegenspieler",
   "fundstelle": "Abstract, Abschnitt 3.4, Abb. 3",
   "status": "belegt",
-  "anmerkung": "Einzelbestand; auf Regionsebene fand Marini et al. 2013 keine Regulierung durch Gegenspieler (zweite Hand). Das Modul hat keinen Gegenspielerterm (Versuch in Stand 4 ohne Gewinn, Prüfbericht 8.2)."
+  "anmerkung": "Einzelbestand; auf Regionsebene fand Marini et al. 2013 keine Regulierung durch Gegenspieler (zweite Hand). Marini et al. 2017 (marini-2017-klima-borkenkaefer, Ergebnisse) finden in 17 europäischen Zeitreihen starke negative Dichteabhängigkeit, lassen aber offen, ob Gegenspieler sie verursachen. Das Modul hat keinen Gegenspielerterm (Versuch in Stand 4 ohne Gewinn, Prüfbericht 8.2)."
  },
  {
   "id": "bk-kupferstecher-befall-2018-th",

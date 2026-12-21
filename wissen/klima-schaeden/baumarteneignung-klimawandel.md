@@ -2,9 +2,9 @@
 titel: Baumarteneignung im Klimawandel – Verfahren, Thüringer Empfehlungen, Arten
 thema: klima-schaeden
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-21
 geltung: Thüringen (Verfahren, Empfehlungen); Bayern und Europa (Klimahüllen, Artbewertungen)
-quellen: [baumbach-2024-synopse-baumarteneignung, thueringenforst-2015-baumartenempfehlung-tabellenwerk, thueringenforst-2015-baumartenempfehlung-erlaeuterung, arenhoevel-2017-fichte-thueringen, lwf-2019-praxishilfe-baumartenwahl-1, lwf-2020-praxishilfe-baumartenwahl-2, liesebach-2021-thuenen-wp172, huth-2020-wiederbewaldung-kyrill, lwf-2022-merkblatt-52-russrinde, thueringenforst-2024-waldschutzinfo-eschentriebsterben, vor-2015-eingefuehrte-baumarten, wbw-2021-anpassung-klimawandel, bushart-suck-2008-pnv-thueringen]
+quellen: [baumbach-2024-synopse-baumarteneignung, thueringenforst-2015-baumartenempfehlung-tabellenwerk, thueringenforst-2015-baumartenempfehlung-erlaeuterung, arenhoevel-2017-fichte-thueringen, lwf-2019-praxishilfe-baumartenwahl-1, lwf-2020-praxishilfe-baumartenwahl-2, liesebach-2021-thuenen-wp172, huth-2020-wiederbewaldung-kyrill, lwf-2022-merkblatt-52-russrinde, thueringenforst-2024-waldschutzinfo-eschentriebsterben, vor-2015-eingefuehrte-baumarten, wbw-2021-anpassung-klimawandel, bushart-suck-2008-pnv-thueringen, vitali-2017-tanne-douglasie-duerre]
 ---
 
 # Baumarteneignung im Klimawandel
@@ -51,6 +51,8 @@ Die Artbewertungen stammen aus Bayern [lwf-2019-praxishilfe-baumartenwahl-1; lwf
 | Elsbeere | – | sehr positiv; nur durch Basenbedarf begrenzt [lwf-2020-praxishilfe-baumartenwahl-2, S. 81] |
 
 Bundesweite Einordnung durch den Wissenschaftlichen Beirat für Waldpolitik: Bei den Nadelbäumen ist die Douglasie am trockenheitsresistentesten, gefolgt von Kiefer, Lärche und Tanne; die Fichte ist am wenigsten resistent. Bei den Laubbäumen sind Eichen und Ahorne am resistentesten. Bei der Buche ist die Lage umstritten und herkunftsabhängig [wbw-2021-anpassung-klimawandel, S. 22]. Speierling, Elsbeere, Spitz- und Feldahorn vertragen Trockenheit besser als Buche. Trockenheitstoleranz allein sei aber kein geeignetes Kriterium für die Baumartenwahl, nötig sei eine Bewertung nach mehreren Kriterien [wbw-2021-anpassung-klimawandel, S. 23]. Der Beirat empfiehlt, Verjüngungen wo möglich mit mindestens drei standortgerechten Baumarten verschiedener funktionaler Typen zu begründen, also z. B. nicht mit drei Nadelbaumarten, die alle durch Trockenheit, Hitze und Borkenkäfer gefährdet sind. Die Mischung solle Förderbedingung sein [wbw-2021-anpassung-klimawandel, S. 129]. Die Waldentwicklungstypen der Länder sollen auf Grundlage von Baumarteneignungsmodellen dynamisiert und bundesweit vergleichbar gemacht werden [wbw-2021-anpassung-klimawandel, S. 129].
+
+Jahrringmessungen in 18 Mischbeständen Südwestdeutschlands (400–1.200 m) stützen die Reihung der drei Nadelbaumarten Fichte, Douglasie und Tanne: Über die Dürren 1976 und 2003 gemittelt hatte die Fichte die geringste Widerstandskraft und Erholung (Resistenz 0,79, Resilienz 0,94), Douglasie (0,84 / 1,01) und Tanne (0,88 / 1,04) schnitten besser ab. Die Tanne war in hohen Lagen am günstigsten, Fichte und Douglasie erholten sich dort schlechter; 1976 reagierten alle drei noch ähnlich [vitali-2017-tanne-douglasie-duerre, Ergebnisse]. Die Messungen betreffen das Wachstum überlebender Bäume, nicht die Mortalität.
 
 Ergänzend empfiehlt die Bund-Länder-Arbeitsgruppe Forstgenressourcen neun Arten mit Vorrang für Vergleichsanbauten. Darunter sind die heimischen Hainbuche, Elsbeere, Winterlinde, Spitzahorn und Flaumeiche sowie die nichtheimischen Nordmannstanne, Orientbuche, Baumhasel und Atlaszeder [liesebach-2021-thuenen-wp172, Tab. 2, S. 10].
 

@@ -2,9 +2,9 @@
 titel: Prachtkäfer an Buche und Eiche, Buchenkomplexkrankheit – Ergänzung mit Vergleichszahlen
 thema: klima-schaeden
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-21
 geltung: Thüringen (wenige Zahlen); Vergleich Brandenburg und Bayern
-quellen: [goesswein-2017-prachtkaefer, lfe-2024-waldschutzbericht-brandenburg-2023, thueringenforst-2024-waldschutzinfo-eichenprachtkaefer, nwfva-2019-waldschutzinfo-buche, thueringenforst-2026-waldschutzinfo-eichenfrassgesellschaft, thueringenforst-2025-waldschutzinfo-eichenfrassgesellschaft]
+quellen: [goesswein-2017-prachtkaefer, lfe-2024-waldschutzbericht-brandenburg-2023, thueringenforst-2024-waldschutzinfo-eichenprachtkaefer, nwfva-2019-waldschutzinfo-buche, thueringenforst-2026-waldschutzinfo-eichenfrassgesellschaft, thueringenforst-2025-waldschutzinfo-eichenfrassgesellschaft, heering-1956-buchenprachtkaefer-1, heering-1956-buchenprachtkaefer-2]
 ---
 
 # Prachtkäfer an Buche und Eiche, Buchenkomplexkrankheit
@@ -15,7 +15,7 @@ Dieser Eintrag ergänzt `laubbaum-krankheiten.md` (Buchenvitalitätsschwäche, E
 
 ## Grundlagen
 
-- **Buchenprachtkäfer (Agrilus viridis):** 5–11 mm, Flug Mitte Mai bis Oktober. Massenvermehrung ab 1947 bis in die 1950er Jahre nach Trockensommern in Süddeutschland; auffällige Schäden auch nach 1976, 2003 und 2005. Befall an exponierten Rändern und nesterweise; zuerst stirbt die Lichtkrone, dann folgen Schleimfluss und schwarze Rindennekrosen; befallene Bäume werden wiederholt besiedelt [goesswein-2017-prachtkaefer, PDF-S. 1–2].
+- **Buchenprachtkäfer (Agrilus viridis):** 5–11 mm, Flug Mitte Mai bis Oktober. Massenvermehrung ab 1947 bis in die 1950er Jahre nach Trockensommern in Süddeutschland; auffällige Schäden auch nach 1976, 2003 und 2005. Befall an exponierten Rändern und nesterweise; zuerst stirbt die Lichtkrone, dann folgen Schleimfluss und schwarze Rindennekrosen; befallene Bäume werden wiederholt besiedelt [goesswein-2017-prachtkaefer, PDF-S. 1–2]. Die grundlegende Untersuchung der Nachkriegs-Massenvermehrung in Bayern (ab 1951) beschreibt als Auslöser die Trockenjahre 1945–1949 und in Fürstenfeldbruck einen Sturm 1946, der Buchen plötzlich freistellte; befallen wurden dort rund 35.000 Buchenheister, in Franken vor allem Altbuchen [heering-1956-buchenprachtkaefer-1, Einleitung]. Der Käfer legt nur an gestörtem Rindengewebe ab; gesunde Altbuchen töten unter normaler Witterung bis zu 100 % der einbohrenden Larven, außer in sonnenbrandigen Partien. Die Generation dauert mindestens ein Jahr, eine Gradation baut sich daher über mehrere Jahre auf. Über 800–900 m (in Bayern meist über 900 mm Niederschlag) kam es zu keiner Massenvermehrung. Mit überdurchschnittlichem Regen ab Herbst 1952 brach die Population ein [heering-1956-buchenprachtkaefer-2, Zusammenfassung Nr. 4, 10–12, 17]. Nachgewiesene Flugweiten lagen bei bis zu 150 m [heering-1956-buchenprachtkaefer-1, Abschnitt Flugleistung].
 - **Buchenkomplex:** Trockenheit und Hitze lösen das Absterben aus; Rindenpilze, Holzfäulepilze, Hallimasch und Käfer folgen [nwfva-2019-waldschutzinfo-buche, S. 2]. Die Pfennig-Kohlenkruste (Biscogniauxia nummularia) verursacht intensive Holzfäule und Grünastbrüche; bei Fällarbeiten erhöhte Gefahr [lfe-2024-waldschutzbericht-brandenburg-2023, S. 10].
 - **Eichenprachtkäfer:** befällt nur vorgeschwächte Eichen, Larven ringeln den Stamm [thueringenforst-2024-waldschutzinfo-eichenprachtkaefer, S. 2–3]. Wiederholter Blattfraß durch die Eichenfraßgesellschaft erhöht die Anfälligkeit [thueringenforst-2026-waldschutzinfo-eichenfrassgesellschaft, S. 1; thueringenforst-2025-waldschutzinfo-eichenfrassgesellschaft, PDF-S. 2].
 - **Monitoring:** keine eigenen Fallenverfahren gefunden; Erfassung über Schadholzmeldungen der Forstämter (Waldschutzmeldedienst).
@@ -50,6 +50,7 @@ Nach Dürrejahren Buchenränder und stark aufgelichtete Altbuchen beobachten (Kr
 
 - Prachtkäfer als Folgeschaden nach Dürre, Hitze und Blattfraß modellieren: Wahrscheinlichkeit + mit Trockenstress und Freistellung, + bei Fraß in Vorjahren (Eiche).
 - Buche: langsames Absterben über mehrere Jahre, Entwertung durch Fäule; Eiche: schnelleres Absterben durch Ringelung.
+- Buchenprachtkäfer: einjährige Generation, Aufbau über mehrere Trockenjahre, Zusammenbruch nach feuchten Jahren; oberhalb etwa 800–900 m keine Massenvermehrung; Ausbreitung kleinräumig (bis etwa 150 m je Generation) [heering-1956-buchenprachtkaefer-2, Zusammenfassung; heering-1956-buchenprachtkaefer-1, Abschnitt Flugleistung].
 - Sanitärhieb senkt Brutmaterial (−), erhöht aber Besonnung der Nachbarn (+); beides abbilden.
 
 ## Offene Fragen

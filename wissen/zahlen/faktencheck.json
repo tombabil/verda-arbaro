@@ -282,7 +282,7 @@
   },
   {
     "id": "fc-b-esche-mortalitaet-bestaende-alt-jung",
-    "groesse": "Mittlere Mortalität der Esche in Beständen durch das Triebsterben, Altbäume (junge Bäume 82 %)",
+    "groesse": "Höchste erfasste Mortalität der Esche durch das Triebsterben: Waldbestände (Naturverjüngung 82 %, Versuchspflanzungen 85 %)",
     "wert": 70,
     "spanne": [
       70,
@@ -290,11 +290,11 @@
     ],
     "einheit": "%",
     "bezugsjahr": 2019,
-    "geltung": "Europa",
-    "quelle": "budde-2025-hoffnung-esche",
-    "fundstelle": "S. 43",
-    "status": "schaetzung",
-    "anmerkung": "Sekundär nach Coker et al. 2019 (nicht selbst gelesen); Zeitraum der Mortalität nicht angegeben"
+    "geltung": "Europa, Erhebungen nach 4–20 Jahren Krankheitsdauer",
+    "quelle": "coker-2019-eschen-mortalitaet",
+    "fundstelle": "Summary; Abschnitt Results",
+    "status": "belegt",
+    "anmerkung": "Im Original geprüft. Die Werte sind Höchstwerte einzelner Erhebungen, keine Mittelwerte: 69,4 % in Lettland nach 15 Jahren (Wald), 82,0 % bei Naturverjüngung (Norwegen), 85,3 % in einem Versuch in Tschechien nach 13 Jahren. Noch kein Bestand mit 100 %. Das logistische Modell für Waldbestände hält 50–75 % nach 30 Jahren für am wahrscheinlichsten, schließt 100 % aber nicht aus. Budde (budde-2025-hoffnung-esche, S. 43) gibt die Werte als mittlere Mortalität wieder."
   },
   {
     "id": "fc-c-harvester-wirkungsgrad-weisse-stadien-einfach",
@@ -398,17 +398,14 @@
   {
     "id": "fc-c-buchdrucker-ei-bis-jungkaefer-20c",
     "groesse": "Entwicklungsdauer Buchdrucker vom Ei bis zum Ende der Puppenruhe / bis zum Ausflug nach Reifungsfraß bei konstant 20 °C (Labor)",
-    "spanne": [
-      30,
-      46
-    ],
+    "spanne": [29, 46],
     "einheit": "Tage",
     "bezugsjahr": 1998,
-    "geltung": "Labor (Wermelinger & Seifert 1998, Darstellung der LWF)",
-    "quelle": "lwg-temperaturabhaengigkeit-buchdrucker",
-    "fundstelle": "S. 1, linke Grafik (aus der Grafik abgelesen, ± 2 Tage)",
-    "status": "schaetzung",
-    "anmerkung": "Rund 30 Tage ohne, rund 46 Tage mit Reifungsfraß. Bei 25 °C etwa 20 bzw. 32, bei 30 °C etwa 16 bzw. 28 Tage."
+    "geltung": "Labor, konstante Temperatur, Population aus der Schweiz",
+    "quelle": "wermelinger-1998-temperatur-buchdrucker",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Im Original geprüft: 29,1 Tage vom Ei bis zum Schlupf des Jungkäfers, dazu 16,9 Tage Reifungsfraß (zusammen rund 46 Tage). Bei 25 °C 20,1 + 12,8, bei 30 °C 17,3 + 11,2 Tage. Früher aus der Grafik der LWG abgelesen (30 bzw. 46 Tage, lwg-temperaturabhaengigkeit-buchdrucker, S. 1); die untere Grenze war um einen Tag zu hoch."
   },
   {
     "id": "fc-c-buchdrucker-diapause-krit-tageslaenge-tiefland",
@@ -420,7 +417,7 @@
     "quelle": "schebeck-2017-diapause-fichtenborkenkaefer",
     "fundstelle": "Abschnitt zur Diapause von I. typographus",
     "status": "belegt",
-    "anmerkung": "Obergrenze: Diapause bei kürzerer Tageslänge und konstant unter 23 °C (nach Schopf 1989; Doležal & Sehnal 2007). PHENIPS nutzt 14,5 h (buchdrucker-diapause-tageslaenge). Gilt für den Spätsommer, nicht für den Schwärmbeginn im Frühjahr."
+    "anmerkung": "Obergrenze: Diapause bei kürzerer Tageslänge und konstant unter 23 °C (nach Schopf 1989). Im Original geprüft: Bei einer Hochlagenpopulation aus dem Šumava gingen bei 20 °C die Hälfte der Käfer bei 14,7 h in Diapause; ab 23 °C trat keine Diapause ein (dolezal-2007-photoperiode-diapause-buchdrucker, Abschnitte 3.1 und 3.5). PHENIPS nutzt 14,5 h (buchdrucker-diapause-tageslaenge). Gilt für den Spätsommer, nicht für den Schwärmbeginn im Frühjahr."
   },
   {
     "id": "fc-c-waldbrand-ursache-allgemeinheit-2025-de",
@@ -4631,23 +4628,23 @@
     "wert": 80,
     "einheit": "%",
     "bezugsjahr": 2012,
-    "geltung": "Westdeutschland, Modell",
-    "quelle": "hlasny-2019-living-with-bark-beetles",
-    "fundstelle": "S. 20 (nach Griess u. a. 2012)",
+    "geltung": "Rheinland-Pfalz, Waldzustandserhebung 1994–2008, mittlerer Standort (Inventurauswertung, kein Simulationsmodell)",
+    "quelle": "griess-2012-mischung-resistenz",
+    "fundstelle": "Abstract; Tab. 8 (Shannon-Index 0)",
     "status": "belegt",
-    "anmerkung": "nur sekundär über die EFI-Übersicht; mit mehr Baumartenvielfalt 97 %; FC-W06"
+    "anmerkung": "Im Original geprüft. Weibull-Überlebensmodell für 2.866 Fichten; Ausfall durch Kalamitäten insgesamt. Gute Standorte 17 %, arme 90 % (Tab. 9 und 10). Weniger als drei Jahre nach einem Eingriff 45 % (Tab. 15). Zweitzitat: hlasny-2019-living-with-bark-beetles, S. 20. FC-W06."
   },
   {
     "id": "fc-w-fichte-ueberleben-100j-gemischt",
-    "groesse": "Wahrscheinlichkeit, dass ein Fichtenbestand mit mehr Baumartenvielfalt 100 Jahre erreicht",
+    "groesse": "Wahrscheinlichkeit, dass eine Fichte in starker Mischung (Shannon-Index 1,2, etwa 50 % Fichte und drei weitere Arten) 100 Jahre erreicht",
     "wert": 97,
     "einheit": "%",
     "bezugsjahr": 2012,
-    "geltung": "Westdeutschland, Modell",
-    "quelle": "hlasny-2019-living-with-bark-beetles",
-    "fundstelle": "S. 20 (nach Griess u. a. 2012)",
+    "geltung": "Rheinland-Pfalz, Waldzustandserhebung 1994–2008, mittlerer Standort (Inventurauswertung, kein Simulationsmodell)",
+    "quelle": "griess-2012-mischung-resistenz",
+    "fundstelle": "Abstract; Tab. 8 (Shannon-Index 1,2)",
     "status": "belegt",
-    "anmerkung": "nur sekundär über die EFI-Übersicht; FC-W06"
+    "anmerkung": "Im Original geprüft. Mäßige Mischung (Shannon 0,4): 83 %. Gute Standorte 80 %, arme 99 % (Tab. 9 und 10). Zweitzitat: hlasny-2019-living-with-bark-beetles, S. 20. FC-W06."
   },
   {
     "id": "fc-w-blattfrass-eiche-ohne-voegel-fledermaeuse-hainich",
@@ -4822,5 +4819,142 @@
     "fundstelle": "S. 18",
     "status": "belegt",
     "anmerkung": "FC-W18"
+  },
+  {
+    "id": "fc-c-sanitation-anteil-lothar-schweiz",
+    "groesse": "Mittlerer Anteil des Käferholzes, der als Sanitärhieb genutzt wurde (Forstreviere nach Lothar)",
+    "wert": 80,
+    "spanne": [52, 100],
+    "einheit": "%",
+    "bezugsjahr": "2000-2007",
+    "geltung": "Schweiz, Forstreviere mit Lothar-Schäden",
+    "quelle": "stadelmann-2013-salvage-sanitation-buchdrucker",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "0,80 ± 0,28 (spanne = Mittel ± SD, oben begrenzt). Ein Mittelwert der Praxis, keine Wirkungsschwelle; eine Schwelle von 80 % nennt der Artikel nicht. Ob rechtzeitig vor dem Ausflug genutzt wurde, ist nicht erfasst (Abschnitt 4.2)."
+  },
+  {
+    "id": "fc-c-sanitation-effekt-lothar-schweiz",
+    "groesse": "Wirkung eines um eine Standardabweichung höheren Sanitärhiebanteils auf den Buchdrucker-Befall im Folgejahr (Regressionskoeffizient)",
+    "wert": -0.057,
+    "spanne": [-0.066, -0.057],
+    "einheit": "je SD",
+    "bezugsjahr": "2000-2007",
+    "geltung": "Schweiz, Forstreviere nach Lothar",
+    "quelle": "stadelmann-2013-salvage-sanitation-buchdrucker",
+    "fundstelle": "Tab. 3 und 4",
+    "status": "belegt",
+    "anmerkung": "Kleinster Effekt im Modell; zum Vergleich Wärmesumme +0,979 und Vorjahresbefall +0,836 je SD. Der Sanitärhieb senkte den Befall nur wenig; Epidemien traten trotz Räumung auf."
+  },
+  {
+    "id": "fc-c-raeumung-sturmholz-anteil-lothar",
+    "groesse": "Anteil des Lothar-Sturmholzes, der bis September 2000 geräumt war",
+    "wert": 84,
+    "spanne": [65, 100],
+    "einheit": "%",
+    "bezugsjahr": 2000,
+    "geltung": "Schweiz, Forstreviere mit Lothar-Schäden",
+    "quelle": "stadelmann-2013-salvage-sanitation-buchdrucker",
+    "fundstelle": "Abschnitt 3.1, Abb. 3b",
+    "status": "belegt",
+    "anmerkung": "84 ± 19 % (spanne = Mittel ± SD, oben begrenzt); auch in Revieren mit über 30 m³/ha Sturmholz über 60 %. Käferholz 2000–2002 grob ein Viertel des Sturmholzes an Fichte (Abschnitt 3.1, Abb. 3a)."
+  },
+  {
+    "id": "fc-c-bekaempfung-schwelle-modell-sambia",
+    "groesse": "Anteil der Käfer, der durch Gegenspieler und Bekämpfung zusammen getötet werden muss, damit Massenvermehrungen selten werden (Simulationsmodell)",
+    "wert": 80,
+    "spanne": [70, 80],
+    "einheit": "%",
+    "bezugsjahr": 2011,
+    "geltung": "Modell SAMBIA, Bestand von 33 ha, an den NP Bayerischer Wald angelehnt",
+    "quelle": "fahse-2011-simulation-borkenkaefer",
+    "fundstelle": "Abstract; Abschnitt 4.2",
+    "status": "belegt",
+    "anmerkung": "Faustregel aus Simulationen; kritische Wirksamkeit je nach Szenario 70–80 %. Überleben die Käfer zu mehr als 20–30 %, bleibt Bekämpfung nach dem Modell wirkungslos. Modellergebnis, keine Feldmessung."
+  },
+  {
+    "id": "fc-c-thorn-ausflug-entrindet",
+    "groesse": "Buchdrucker-Ausflug aus entrindeten Sturmholzstämmen im Verhältnis zu unbehandelten",
+    "wert": 4,
+    "einheit": "%",
+    "bezugsjahr": 2016,
+    "geltung": "Nationalpark Bayerischer Wald (12 künstliche Windwürfe)",
+    "quelle": "thorn-2016-rindenschlitzen-entrinden",
+    "fundstelle": "Abstract; Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Entspricht einem Wirkungsgrad von rund 96 %. Entrinden senkte die Artendichte anderer Totholzkäfer."
+  },
+  {
+    "id": "fc-c-thorn-ausflug-rindengeschlitzt",
+    "groesse": "Buchdrucker-Ausflug aus rindengeschlitzten Sturmholzstämmen im Verhältnis zu unbehandelten",
+    "wert": 11,
+    "einheit": "%",
+    "bezugsjahr": 2016,
+    "geltung": "Nationalpark Bayerischer Wald (12 künstliche Windwürfe)",
+    "quelle": "thorn-2016-rindenschlitzen-entrinden",
+    "fundstelle": "Abstract; Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Entspricht einem Wirkungsgrad von rund 89 %; maschinelles Schlitzen etwa 20 % weniger Zeitaufwand als Entrinden; Artendichte anderer Totholzkäfer blieb erhalten."
+  },
+  {
+    "id": "fc-c-salvage-wirksamkeitsschwelle-iland",
+    "groesse": "Anteil entnommener gestörter Bäume (Wind und Käfer), ab dem Räumung Käferausbrüche im Modell wirksam dämpft",
+    "wert": 95,
+    "einheit": "%",
+    "bezugsjahr": 2020,
+    "geltung": "Slowakei, Fichtenwirtschaftswald 16.050 ha (Simulation iLand)",
+    "quelle": "dobor-2020-salvage-logging",
+    "fundstelle": "Abstract; Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Unter 95 % kein signifikanter Effekt auf Käferdynamik und lebenden Kohlenstoff; Klimawandel verdoppelt bis verdreifacht die Käferschäden. Spannung zur Schwesterarbeit dobor-2020-sanitation-windwurf-anordnung (nur Sturmholz geräumt: 80 % → 17–34 % Minderung)."
+  },
+  {
+    "id": "fc-j-klimageschwindigkeit-global",
+    "groesse": "Geschwindigkeit der Verschiebung von Temperaturzonen, weltweites Mittel (Szenario A1B, 2050–2100)",
+    "wert": 420,
+    "spanne": [110, 1460],
+    "einheit": "m/Jahr",
+    "bezugsjahr": 2009,
+    "geltung": "global",
+    "quelle": "loarie-2009-velocity-climate-change",
+    "fundstelle": "Abstract; Methoden",
+    "status": "belegt",
+    "anmerkung": "Spanne ±1 Standardabweichung 110–1.460 m/Jahr; B1 280, A2 570 m/Jahr. Gemäßigte Laub- und Mischwälder 350 m/Jahr, gemäßigte Nadelwälder 110 m/Jahr (Abb. 3). Rechengröße für Temperatur, keine Wanderungsrate von Arten."
+  },
+  {
+    "id": "fc-c-mpb-brandflaeche-unterschied",
+    "groesse": "Unterschied zwischen beobachteter und erwarteter Brandfläche in Befallsflächen des Bergkiefernkäfers (Rot- und Graphase), Betrag höchstens",
+    "wert": 1,
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "Westen der USA, Brandjahre 2006, 2007, 2012",
+    "quelle": "hart-2015-bergkiefernkaefer-brandflaeche",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Nur 5 % der Brandfläche der drei Jahre lag in Flächen mit Befall seit 2000. Misst Brandfläche, nicht Intensität oder Löschbedingungen."
+  },
+  {
+    "id": "fc-i-invasive-insekten-usa-rate",
+    "groesse": "Neu etablierte nichtheimische Forstinsekten je Jahr (Mittel 1860–2006)",
+    "wert": 2.5,
+    "einheit": "Arten/Jahr",
+    "bezugsjahr": 2010,
+    "geltung": "USA (kontinental)",
+    "quelle": "aukema-2010-forstschaedlinge-usa",
+    "fundstelle": "Abstract",
+    "status": "belegt",
+    "anmerkung": "14 % der 455 Insektenarten gelten als schwer schädlich; eine schädliche Art (Insekt oder Pathogen) etwa alle 2,1–2,4 Jahre."
+  },
+  {
+    "id": "fc-a-kronenasymmetrie-sued-kiefer",
+    "groesse": "Anteil frei stehender Kiefern mit längeren Ästen auf der Süd- als auf der Nordseite",
+    "wert": 76.7,
+    "einheit": "%",
+    "bezugsjahr": 1998,
+    "geltung": "Norwegen (253 Kiefern)",
+    "quelle": "skatter-1998-spiral-grain-conifers",
+    "fundstelle": "Abstract",
+    "status": "belegt",
+    "anmerkung": "Mittlerer Längenunterschied 40,8 cm. Stützt nur die Kronenasymmetrie, nicht den Zusammenhang mit dem Drehwuchs."
   }
 ]

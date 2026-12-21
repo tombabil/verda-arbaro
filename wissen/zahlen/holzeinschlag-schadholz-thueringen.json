@@ -3475,7 +3475,7 @@
     "quelle": "uba-2025-forstwirtschaft",
     "fundstelle": "Abschnitt „Holzeinschlag“ (Seite „Forstwirtschaft“, zuletzt aktualisiert 08.07.2025)",
     "status": "belegt",
-    "anmerkung": "Amtliche Statistik erfasst nach der Rückrechnung nur rund 81 % des tatsächlichen Einschlags; Lücke im Mittel 1995–2022 rund 13,0 Mio. m³/a, 2023 rund 14,2 Mio. m³. Bundeswert, für Thüringen nicht beziffert; Primärquelle (Thünen) nicht selbst gelesen. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
+    "anmerkung": "Amtliche Statistik erfasst nach der Rückrechnung nur rund 81 % des tatsächlichen Einschlags; Lücke im Mittel 1995–2022 rund 13,0 Mio. m³/a, 2023 rund 14,2 Mio. m³. Bundeswert, für Thüringen nicht beziffert. Die fortgeschriebene Thünen-Reihe selbst nicht gelesen; die Methode stammt aus jochem-2015-einschlagsschaetzung, das für 2003–2012 einen Erfassungsgrad von etwa 77 % und eine Differenz von 7–20 Mio. m³/a (1995–2013) nennt (hs-amtliche-statistik-erfassungsgrad-de-2003-2012). Größenordnung damit bestätigt; der Unterschied 81 zu 77 % dürfte am anderen Mittelungszeitraum und an fortgeschriebenen Sektormodellen liegen (nicht geprüft)."
   },
   {
     "id": "hs-fachserie-schadholz-2021-th",
@@ -3488,5 +3488,17 @@
     "fundstelle": "Fachserie 3 R. 3.3.1, Berichtsjahr 2021, Tab. 2.1 (Gesamteinschlag nach Einschlagursachen, Waldeigentumsarten und Ländern), Zeile Thüringen",
     "status": "belegt",
     "anmerkung": "Davon Wind/Sturm 78,6, Insekten 3.268,4, Trockenheit 392,3, Sonstige 0,1; Gesamteinschlag 4.857,6. Identisch mit GENESIS 41261-0012/-0010."
+  },
+  {
+    "id": "hs-amtliche-statistik-erfassungsgrad-de-2003-2012",
+    "groesse": "Erfassungsgrad der amtlichen Holzeinschlagsstatistik gegenüber der verwendungsseitigen Einschlagsberechnung (Deutschland, Mittel 2003–2012)",
+    "wert": 77,
+    "einheit": "%",
+    "bezugsjahr": "2003-2012",
+    "geltung": "Deutschland",
+    "quelle": "jochem-2015-einschlagsschaetzung",
+    "fundstelle": "Abschnitt Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Berechnet 75,7 Mio. m³/a gegenüber amtlich 56,8 Mio. m³/a; Differenz im Mittel 17,2 Mio. m³/a. Brennholz nur zu etwa 48 % erfasst (rund 9,3 Mio. m³/a fehlend). Methodische Grundlage der späteren Thünen-Rückrechnung (hs-amtliche-statistik-erfassungsgrad-de)."
   }
 ]

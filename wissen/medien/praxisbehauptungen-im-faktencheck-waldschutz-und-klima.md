@@ -39,10 +39,11 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen.
   - Verkürzt ist die Behauptung in zwei Punkten. Erstens zerstören nicht nur Larven das Phloem, sondern auch Muttergänge und der Reifungsfraß [kautz-2024-fernerkundung-buchdrucker, Abschnitt 4]. Zweitens tragen die Käfer Bläuepilze ein, die das Absterben beschleunigen [lwf-2025-merkblatt-14-borkenkaefer, Abschnitt Vermehrungs- und Schadpotenzial].
   - Wie stark die Pilze beitragen, ist umstritten. Eine Übersicht hält sie für zu langsam, um die Ursache zu sein, und nennt Massenvermehrungen auch ohne den Hauptpilz [six-wingfield-2011-blaeuepilze-paradigma, Abschnitte zu Ips typographus].
   - An frisch befallenen Fichten sank der Saftfluss schon in der ersten Woche, allerdings bei nur 5 Bäumen [stribrska-2023-saftfluss-befallene-fichten, Abschnitt 3.2].
-  - Eine Aufteilung des Absterbens auf Larve und Pilz gibt keine gelesene Quelle an.
+  - Ein Feldversuch zeigt, dass der Pilz allein ausreichen kann: Nach dichter Beimpfung mit Ceratocystis polonica halbierte sich der Saftfluss bei drei von vier gesunden Altfichten nach 15–25 Tagen und kam nach 4–6 Wochen zum Erliegen; die vierte Fichte überlebte [kirisits-offenthaler-2002-saftfluss-blaeuepilz, Abstract; Ergebnisse]. Das war eine künstliche Massenimpfung ohne Käfer und mit nur vier Bäumen.
+  - Eine Aufteilung des Absterbens bei natürlichem Befall auf Larve und Pilz gibt keine gelesene Quelle an.
 - **Warum plausibel:** Die Ringelung durch den Fraß ist sichtbar und anschaulich. Die Merkblätter erklären das Absterben genauso.
 - **Spielfolge (Vorschlag):** Befallene Fichten sind im Spiel nach 6–10 Wochen verloren, egal welcher Mechanismus wirkt. Der Berater liegt mit der Botschaft „frühzeitig handeln“ richtig.
-- **Prüftiefe:** selbst an der Primärquelle gelesen: [lwf-2020-faltblatt-borkenkaefer-erkennen, kautz-2022-fnr-borkenkaefer-nadelbaeume, kautz-2024-fernerkundung-buchdrucker, six-wingfield-2011-blaeuepilze-paradigma, stribrska-2023-saftfluss-befallene-fichten, lwf-2025-merkblatt-14-borkenkaefer]; nur über die Wissensbasis (sekundär): keine. Inokulationsversuche (Kirisits & Offenthaler 2002, Horntvedt 1983) nur als Zusammenfassung.
+- **Prüftiefe:** selbst an der Primärquelle gelesen: [lwf-2020-faltblatt-borkenkaefer-erkennen, kautz-2022-fnr-borkenkaefer-nadelbaeume, kautz-2024-fernerkundung-buchdrucker, six-wingfield-2011-blaeuepilze-paradigma, stribrska-2023-saftfluss-befallene-fichten, lwf-2025-merkblatt-14-borkenkaefer, kirisits-offenthaler-2002-saftfluss-blaeuepilz]; nur über die Wissensbasis (sekundär): keine. Der Inokulationsversuch von Horntvedt (1983) nur als Zusammenfassung.
 
 ### FC-I02 Frühbefall unterhalb der Krone, nur mit Fernglas erkennbar
 - **Behauptung:** Der Befall sitze anfangs oben unterhalb des Kronenansatzes und sei vom Boden nur mit dem Fernglas zu erkennen.
@@ -133,10 +134,10 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen.
   - In Europa sind mindestens 47 exotische Phytophthora-Arten in Baumschulen und Pflanzungen etabliert [wbw-2026-unterstuetzte-migration, S. 13].
   - Dagegen spricht: Auch Insekten erreichen solche Wirkungen. Der Asiatische Eschenprachtkäfer tötet die meisten Eschen, die Hemlock-Wollaus über 90 % der Hemlocktannen [lovett-2016-invasive-schaedlinge-usa, Tab. 1].
   - Der Kiefernholznematode wird nur durch Bockkäfer übertragen.
-  - Eine allgemeine Rangfolge belegt keine gelesene Quelle. Nach US-Daten richten Pathogene im Verhältnis häufiger schwere Schäden an, Insekten sind aber zahlreicher (Aukema et al. 2010, nur Zusammenfassung gelesen; Wunschliste).
+  - Eine allgemeine Rangfolge belegt keine gelesene Quelle. In den USA haben sich über 450 nichtheimische Forstinsekten etabliert, von denen 14 % (62 Arten) als schwer schädlich gelten; dazu kommen 16 Pathogene [aukema-2010-forstschaedlinge-usa, Abstract]. Die Pathogene wurden dort aber nur aufgenommen, weil sie als schädlich bekannt sind; dass alle 16 schädlich sind, ist eine Folge der Auswahl und kein Beleg, dass Pilze gefährlicher wären [aukema-2010-forstschaedlinge-usa, Abschnitt High-impact insects and pathogens]. Schädliche Insekten oder Pathogene kamen dort im Mittel alle 2,1–2,4 Jahre hinzu, zuletzt vor allem Rinden- und Holzbrüter.
 - **Warum plausibel:** Ulmensterben und Eschentriebsterben sind in Mitteleuropa die einprägsamsten Verluste, und beide sind Pilzkrankheiten.
 - **Spielfolge (Vorschlag):** Seltene Seuchenereignisse betreffen jeweils eine Baumart. Pilzseuchen treffen die ganze Art, Käfer meist Teilflächen. Mischung senkt den Schaden in beiden Fällen.
-- **Prüftiefe:** selbst an der Primärquelle gelesen: [wbw-2026-unterstuetzte-migration]; über Abrufwerkzeug teilweise gelesen: [lovett-2016-invasive-schaedlinge-usa]; nur über die Wissensbasis (sekundär): keine
+- **Prüftiefe:** selbst an der Primärquelle gelesen: [wbw-2026-unterstuetzte-migration, aukema-2010-forstschaedlinge-usa]; über Abrufwerkzeug teilweise gelesen: [lovett-2016-invasive-schaedlinge-usa]; nur über die Wissensbasis (sekundär): keine
 
 ### FC-I08 Hallimasch als Ursache für das plötzliche Umfallen alter Eschen
 - **Behauptung:** Geschwächte Eschen würden vom Hallimasch an den Wurzeln befallen. Dadurch fielen auch gesund wirkende Altbäume plötzlich um.
@@ -310,11 +311,11 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen.
 - **Begründung:**
   - Der Einzelfall ist nur über Unterlagen der Genossenschaft prüfbar.
   - Einordnung der Biologie: Zwischen dem Einbohren und dem Ausflug der Brut liegen 6–10 Wochen [kautz-2024-fernerkundung-buchdrucker, Abschnitt 4]. Die Kronenverfärbung kommt spät [lwf-2025-praxishilfe-borkenkaefer-erkennen].
-  - „Binnen zwei Wochen“ kann daher nur heißen, dass ein ganzer Bestand in einer Schwärmwelle befallen wurde und die Symptome rasch sichtbar wurden. Physiologisch tot ist ein Baum so schnell nicht.
+  - „Binnen zwei Wochen“ kann daher nur heißen, dass ein ganzer Bestand in einer Schwärmwelle befallen wurde und die Symptome rasch sichtbar wurden. Physiologisch tot ist ein Baum so schnell nicht: Selbst nach künstlicher Massenimpfung mit dem Bläuepilz kam der Saftfluss erst nach 4–6 Wochen zum Erliegen [kirisits-offenthaler-2002-saftfluss-blaeuepilz, Abstract].
   - 2021 war in Nordrhein-Westfalen ein Kalamitätsjahr; die Fläche wuchs bis 2025 auf 139.696 ha [mlv-nrw-2026-waldzustandsbericht-2025, PDF-S. 46].
 - **Warum plausibel:** Im Massenbefall verfärben sich ganze Bestände innerhalb weniger Wochen.
 - **Spielfolge (Vorschlag):** In Kalamitätsjahren kann ein Fichtenbestand innerhalb einer Spielsaison komplett befallen sein. Wer Kontrollen auslässt, verliert ihn.
-- **Prüftiefe:** selbst an der Primärquelle gelesen: [mlv-nrw-2026-waldzustandsbericht-2025, kautz-2024-fernerkundung-buchdrucker (Unteragent), lwf-2025-praxishilfe-borkenkaefer-erkennen (Unteragent)]; nur über die Wissensbasis (sekundär): keine
+- **Prüftiefe:** selbst an der Primärquelle gelesen: [mlv-nrw-2026-waldzustandsbericht-2025, kautz-2024-fernerkundung-buchdrucker (Unteragent), lwf-2025-praxishilfe-borkenkaefer-erkennen (Unteragent), kirisits-offenthaler-2002-saftfluss-blaeuepilz]; nur über die Wissensbasis (sekundär): keine
 
 ### FC-I20 Eichensterben auf mehreren hundert Hektar im Forstamt Heldburg
 - **Behauptung:** Im Forstamt Heldburg (Südthüringen) stürben Fichte, Buche und Eiche, darunter mehrere hundert Hektar Eiche.
@@ -446,6 +447,6 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen.
 - Thüringer Waldzustandsberichte 2022 und 2023 im Original: Das Landesportal liefert beim automatischen Abruf eine Zugangsprüfung. Die Zahl von 2023 ist nur über PEFC und den Bundesbericht gesichert.
 - Fläche absterbender Eichen im Forstamt Heldburg: nicht veröffentlicht; eine Kleine Anfrage oder eine Waldschutzinformation wäre nötig.
 - Waldbodenwasser Thüringen nach Dürrejahren: Bisher liegt nur die DWD-Grasmodellierung (0–60 cm) vor. Ein Waldwasserhaushaltsmodell, etwa der Thüringer Level-II-Flächen, fehlt.
-- Anteil von Larvenfraß und Bläuepilz am Absterben der Fichte: Inokulationsstudien sind nur als Zusammenfassung gelesen (Wunschliste).
+- Anteil von Larvenfraß und Bläuepilz am Absterben der Fichte bei natürlichem Befall: Der Impfversuch von Kirisits und Offenthaler (2002) ist gelesen und zeigt nur, dass der Pilz allein töten kann; eine Aufteilung fehlt weiter.
 - Nasskern der Tanne nach Betriebsart: keine Untersuchung gefunden.
 - Mögliche Quarantänefunde in Thüringen: Der Japankäfer hat Bayern 2026 erreicht; einen Eintrag zu Pflichten bei Quarantänefunden gibt es noch nicht.
