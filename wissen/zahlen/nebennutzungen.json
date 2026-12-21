@@ -1,0 +1,664 @@
+[
+  {
+    "id": "nn-wb-erstanlage-nordmann-0",
+    "groesse": "Erstanlagekosten Weihnachtsbaumkultur Nordmanntanne ohne bewertete Arbeit",
+    "wert": 3150,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland (KTBL-Richtwerte, Beispiel Schleswig-Holstein)",
+    "quelle": "lksh-2021-bauernblatt-weihnachtsbaum-steuer",
+    "fundstelle": "S. 43, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "7.000 Pflanzen/ha, Sämlinge 0,34 €, ohne Zaun und Pflege"
+  },
+  {
+    "id": "nn-wb-erstanlage-nordmann-100",
+    "groesse": "Erstanlagekosten Weihnachtsbaumkultur Nordmanntanne mit voll bewerteter Arbeit",
+    "wert": 3935,
+    "spanne": [
+      3150,
+      3935
+    ],
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland (KTBL-Richtwerte, Beispiel Schleswig-Holstein)",
+    "quelle": "lksh-2021-bauernblatt-weihnachtsbaum-steuer",
+    "fundstelle": "S. 43, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Lohnansatz 17 €/h, 45 AKh/ha Pflanzen; ohne Zaun"
+  },
+  {
+    "id": "nn-wb-pflanzgut-nordmann-ha",
+    "groesse": "Pflanzgutkosten Nordmanntanne je ha (7.000 dreijährige Sämlinge)",
+    "wert": 2380,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland",
+    "quelle": "lksh-2021-bauernblatt-weihnachtsbaum-steuer",
+    "fundstelle": "S. 43, Tab. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "nn-wb-saemling-nordmann",
+    "groesse": "Preis dreijähriger Sämling Nordmanntanne",
+    "wert": 0.34,
+    "einheit": "EUR/Stück",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland",
+    "quelle": "lksh-2021-bauernblatt-weihnachtsbaum-steuer",
+    "fundstelle": "S. 43",
+    "status": "belegt"
+  },
+  {
+    "id": "nn-wb-erstanlage-blaufichte",
+    "groesse": "Erstanlagekosten Weihnachtsbaumkultur Blaufichte",
+    "spanne": [
+      2310,
+      3095
+    ],
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland (KTBL-Wertansätze)",
+    "quelle": "topagrar-2020-weihnachtsbaeume-bewerten",
+    "fundstelle": "S. 44, Übersicht 1",
+    "status": "belegt",
+    "anmerkung": "0 bis 100 % bewertete Arbeit; Sämlinge 0,22 €"
+  },
+  {
+    "id": "nn-wb-zaun-variabel",
+    "groesse": "Wildschutzzaun 2 m für Weihnachtsbaumkultur, längenabhängige Kosten",
+    "wert": 4.52,
+    "einheit": "EUR/m",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland (KTBL-Wertansätze)",
+    "quelle": "topagrar-2020-weihnachtsbaeume-bewerten",
+    "fundstelle": "S. 46, Übersicht 2",
+    "status": "belegt",
+    "anmerkung": "dazu 172,30 € fixe Kosten je Zaun"
+  },
+  {
+    "id": "nn-wb-zaun-1ha",
+    "groesse": "Wildschutzzaun 400 m (rund 1 ha quadratisch)",
+    "wert": 1980,
+    "einheit": "EUR",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland",
+    "quelle": "topagrar-2020-weihnachtsbaeume-bewerten",
+    "fundstelle": "S. 46, Übersicht 3",
+    "status": "belegt"
+  },
+  {
+    "id": "nn-wb-pflanzdichte",
+    "groesse": "Pflanzenzahl Nordmanntanne je ha",
+    "wert": 6000,
+    "spanne": [
+      6000,
+      7000
+    ],
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland (Planungsbeispiele)",
+    "quelle": "ktbl-2019-weihnachtsbaumanbau-leseprobe",
+    "fundstelle": "S. 140 (6.000); ergänzend lksh-2021 Tab. 1 (7.000)",
+    "status": "belegt"
+  },
+  {
+    "id": "nn-wb-planungsdauer",
+    "groesse": "Planungsdauer Weihnachtsbaumkultur einschließlich Vor- und Nachbereitung",
+    "wert": 10,
+    "einheit": "Jahre",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland",
+    "quelle": "ktbl-2019-weihnachtsbaumanbau-leseprobe",
+    "fundstelle": "S. 140; Inhaltsübersicht",
+    "status": "belegt",
+    "anmerkung": "Verkauf in den Kulturjahren 6–10"
+  },
+  {
+    "id": "nn-wb-standzeit-topagrar",
+    "groesse": "Standzeit nach Pflanzung dreijähriger Sämlinge (4 Jahre bis verkaufsfähig + 4 Verkaufsjahre)",
+    "wert": 8,
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland",
+    "quelle": "topagrar-2020-weihnachtsbaeume-bewerten",
+    "fundstelle": "S. 45–46",
+    "status": "belegt"
+  },
+  {
+    "id": "nn-wb-ausfall-anwuchs",
+    "groesse": "Ausfall nach der Pflanzung (nachgepflanzt), Anteil",
+    "wert": 6.7,
+    "einheit": "Prozent",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland (Planungsbeispiel)",
+    "quelle": "ktbl-2019-weihnachtsbaumanbau-leseprobe",
+    "fundstelle": "S. 140",
+    "status": "schaetzung",
+    "anmerkung": "400 von 6.000 im 2. Kulturjahr; eigene Rechnung"
+  },
+  {
+    "id": "nn-wb-verkaufsquote",
+    "groesse": "Anteil verkaufter Bäume an allen gepflanzten (inkl. Nachpflanzung)",
+    "wert": 66,
+    "einheit": "Prozent",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland (Planungsbeispiel)",
+    "quelle": "ktbl-2019-weihnachtsbaumanbau-leseprobe",
+    "fundstelle": "S. 140",
+    "status": "schaetzung",
+    "anmerkung": "4.200 von 6.400; 600 Verluste Jahre 6–9, 1.200 unverkauft; eigene Rechnung"
+  },
+  {
+    "id": "nn-wb-preis-nordmann-175-200-a",
+    "groesse": "Erzeugerpreis geschlagene Nordmanntanne 175–200 cm, Qualität A",
+    "wert": 18.5,
+    "spanne": [
+      7.4,
+      18.5
+    ],
+    "einheit": "EUR/Stück",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland (Planungsbeispiel)",
+    "quelle": "ktbl-2019-weihnachtsbaumanbau-leseprobe",
+    "fundstelle": "S. 140",
+    "status": "belegt",
+    "anmerkung": "B 14,00, C 7,40; USt-Behandlung und Handelsstufe nicht angegeben"
+  },
+  {
+    "id": "nn-wb-preis-nordmann-spanne",
+    "groesse": "Erzeugerpreise geschlagene Nordmanntanne über alle Größen und Qualitäten",
+    "spanne": [
+      0.8,
+      27.0
+    ],
+    "einheit": "EUR/Stück",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland (Planungsbeispiel)",
+    "quelle": "ktbl-2019-weihnachtsbaumanbau-leseprobe",
+    "fundstelle": "S. 140",
+    "status": "belegt",
+    "anmerkung": "100–125 cm Qualität D bis 225–250 cm Qualität A"
+  },
+  {
+    "id": "nn-wb-erloes-je-baum",
+    "groesse": "Mittlerer Erlös je verkauftem Baum (Größen- und Qualitätsmix des Beispiels)",
+    "wert": 12.0,
+    "einheit": "EUR/Stück",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland (Planungsbeispiel)",
+    "quelle": "ktbl-2019-weihnachtsbaumanbau-leseprobe",
+    "fundstelle": "S. 140",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rechnung: 50.581 € / 4.200 Bäume"
+  },
+  {
+    "id": "nn-wb-erloes-kultur-ha",
+    "groesse": "Verkaufserlös je ha über die gesamte Kultur (Bäume und Schnittgrün), vor Kosten",
+    "wert": 53200,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland (Planungsbeispiel)",
+    "quelle": "ktbl-2019-weihnachtsbaumanbau-leseprobe",
+    "fundstelle": "S. 140",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rechnung: Bäume ≈ 50.600 €, Schnittgrün 700 Bund ≈ 2.600 €; nicht abgezinst, ohne Kosten"
+  },
+  {
+    "id": "nn-wb-erloes-ha-jahr",
+    "groesse": "Mittlerer Verkaufserlös je ha und Jahr über 10 Kulturjahre, vor Kosten",
+    "wert": 5320,
+    "einheit": "EUR/ha/a",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland (Planungsbeispiel)",
+    "quelle": "ktbl-2019-weihnachtsbaumanbau-leseprobe",
+    "fundstelle": "S. 140",
+    "status": "schaetzung",
+    "anmerkung": "eigene Rechnung aus nn-wb-erloes-kultur-ha / 10"
+  },
+  {
+    "id": "nn-wb-maschinenkosten-jahr1",
+    "groesse": "Maschinenkosten Kulturjahr 1 (fix + variabel)",
+    "wert": 802.51,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland (Planungsbeispiel)",
+    "quelle": "ktbl-2019-weihnachtsbaumanbau-leseprobe",
+    "fundstelle": "S. 141",
+    "status": "belegt",
+    "anmerkung": "fix 421,26, variabel 381,25; ohne Pflanzgut, Material, Lohn"
+  },
+  {
+    "id": "nn-wb-arbeitszeit-jahr1",
+    "groesse": "Arbeitszeit Kulturjahr 1 einschließlich Zaunbau und Pflanzung",
+    "wert": 65.4,
+    "einheit": "h/ha",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland (Planungsbeispiel)",
+    "quelle": "ktbl-2019-weihnachtsbaumanbau-leseprobe",
+    "fundstelle": "S. 141",
+    "status": "belegt"
+  },
+  {
+    "id": "nn-wb-herbizid-jahr1",
+    "groesse": "Herbizidkosten Kulturjahr 1 (zwei Behandlungen)",
+    "wert": 225,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland (Planungsbeispiel)",
+    "quelle": "ktbl-2019-weihnachtsbaumanbau-leseprobe",
+    "fundstelle": "S. 141",
+    "status": "belegt",
+    "anmerkung": "175 + 50 €/ha"
+  },
+  {
+    "id": "nn-wb-schnittgruen-bund",
+    "groesse": "Erlös Schnittgrün Nordmanntanne je Bund zu 5 kg",
+    "wert": 3.75,
+    "einheit": "EUR/Bund",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland (Planungsbeispiel)",
+    "quelle": "ktbl-2019-weihnachtsbaumanbau-leseprobe",
+    "fundstelle": "S. 140",
+    "status": "belegt",
+    "anmerkung": "≈ 0,75 €/kg"
+  },
+  {
+    "id": "nn-wb-schnittgruen-menge",
+    "groesse": "Schnittgrünmenge in den Verkaufsjahren",
+    "spanne": [
+      100,
+      240
+    ],
+    "einheit": "Bund/ha/a",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland (Planungsbeispiel)",
+    "quelle": "ktbl-2019-weihnachtsbaumanbau-leseprobe",
+    "fundstelle": "S. 140",
+    "status": "belegt"
+  },
+  {
+    "id": "nn-wb-akh-pflanzen-2reihig",
+    "groesse": "Arbeitszeit Pflanzen maschinell zweireihig",
+    "spanne": [
+      21.3,
+      28.0
+    ],
+    "einheit": "AKh/ha",
+    "bezugsjahr": 2024,
+    "geltung": "Schleswig-Holstein",
+    "quelle": "lksh-2024-arbeitswirtschaft-weihnachtsbaum",
+    "fundstelle": "Folie 3",
+    "status": "belegt"
+  },
+  {
+    "id": "nn-wb-akh-pflanzen-hand",
+    "groesse": "Arbeitszeit Pflanzen von Hand",
+    "spanne": [
+      33.3,
+      40.75
+    ],
+    "einheit": "AKh/ha",
+    "bezugsjahr": 2024,
+    "geltung": "Schleswig-Holstein",
+    "quelle": "lksh-2024-arbeitswirtschaft-weihnachtsbaum",
+    "fundstelle": "Folie 3",
+    "status": "belegt"
+  },
+  {
+    "id": "nn-wb-akh-formschnitt",
+    "groesse": "Arbeitszeit Formschnitt mit Heckenschere",
+    "spanne": [
+      31.5,
+      50.0
+    ],
+    "einheit": "AKh/ha",
+    "bezugsjahr": 2024,
+    "geltung": "Schleswig-Holstein",
+    "quelle": "lksh-2024-arbeitswirtschaft-weihnachtsbaum",
+    "fundstelle": "Folie 3",
+    "status": "belegt"
+  },
+  {
+    "id": "nn-wb-akh-snipping",
+    "groesse": "Arbeitszeit Snipping",
+    "spanne": [
+      10.0,
+      24.0
+    ],
+    "einheit": "AKh/ha",
+    "bezugsjahr": 2024,
+    "geltung": "Schleswig-Holstein",
+    "quelle": "lksh-2024-arbeitswirtschaft-weihnachtsbaum",
+    "fundstelle": "Folie 3",
+    "status": "belegt"
+  },
+  {
+    "id": "nn-wb-akh-ausmaehen",
+    "groesse": "Arbeitszeit Ausmähen mit Freischneider",
+    "spanne": [
+      4.5,
+      14.0
+    ],
+    "einheit": "AKh/ha",
+    "bezugsjahr": 2024,
+    "geltung": "Schleswig-Holstein",
+    "quelle": "lksh-2024-arbeitswirtschaft-weihnachtsbaum",
+    "fundstelle": "Folie 3",
+    "status": "belegt"
+  },
+  {
+    "id": "nn-wb-akh-terminaltrieb",
+    "groesse": "Arbeitszeit Terminaltriebregulierung",
+    "spanne": [
+      4.0,
+      16.0
+    ],
+    "einheit": "AKh/ha",
+    "bezugsjahr": 2024,
+    "geltung": "Schleswig-Holstein",
+    "quelle": "lksh-2024-arbeitswirtschaft-weihnachtsbaum",
+    "fundstelle": "Folie 3",
+    "status": "belegt"
+  },
+  {
+    "id": "nn-wb-ernte-saegen",
+    "groesse": "Ernteleistung Sägen mit Motorsäge",
+    "spanne": [
+      50,
+      125
+    ],
+    "einheit": "Bäume/AKh",
+    "bezugsjahr": 2024,
+    "geltung": "Schleswig-Holstein",
+    "quelle": "lksh-2024-arbeitswirtschaft-weihnachtsbaum",
+    "fundstelle": "Folie 3",
+    "status": "belegt"
+  },
+  {
+    "id": "nn-wb-ernte-cutter",
+    "groesse": "Ernteleistung Team mit Cutter (4 AK, 8 h)",
+    "wert": 1000,
+    "spanne": [
+      800,
+      1000
+    ],
+    "einheit": "Bäume/Tag",
+    "bezugsjahr": 2024,
+    "geltung": "Schleswig-Holstein",
+    "quelle": "lksh-2024-arbeitswirtschaft-weihnachtsbaum",
+    "fundstelle": "Folien 4–5",
+    "status": "belegt"
+  },
+  {
+    "id": "nn-wb-grundsteuer-faktor",
+    "groesse": "Bewertungsfaktor Grundsteuer Weihnachtsbaumkulturen",
+    "wert": 19.4,
+    "einheit": "EUR/Ar",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland (Bundesmodell)",
+    "quelle": "bewg-2026",
+    "fundstelle": "Anlage 31",
+    "status": "belegt"
+  },
+  {
+    "id": "nn-wb-grundsteuerwert-ha",
+    "groesse": "Grundsteuerwert Weihnachtsbaumkultur je ha (Faktor × 18,6)",
+    "wert": 36084,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland (Bundesmodell)",
+    "quelle": "bewg-2026",
+    "fundstelle": "Anlage 31, § 239; eigene Rechnung",
+    "status": "belegt",
+    "anmerkung": "gleicher Wert in lksh-2021 Tab. 2"
+  },
+  {
+    "id": "nn-wb-grundsteuer-beispiel-kiel",
+    "groesse": "Grundsteuer Weihnachtsbaumkultur je ha, Beispiel Hebesatz 400 %",
+    "wert": 79.38,
+    "einheit": "EUR/ha/a",
+    "bezugsjahr": 2021,
+    "geltung": "Kiel (Beispielrechnung)",
+    "quelle": "lksh-2021-bauernblatt-weihnachtsbaum-steuer",
+    "fundstelle": "S. 44, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Ackerland 19,36 €/ha; Messzahl 0,55 ‰"
+  },
+  {
+    "id": "nn-wb-preis-verbraucher-nordmann-2026",
+    "groesse": "Verbraucherpreis Nordmanntanne je laufenden Meter (Verbandserwartung)",
+    "spanne": [
+      25,
+      33
+    ],
+    "einheit": "EUR/m",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "lebensmittelpraxis-2026-weihnachtsbaumpreise",
+    "fundstelle": "Abs. 1–2",
+    "status": "schaetzung",
+    "anmerkung": "nur sekundär: Verband natürlicher Weihnachtsbaum über dpa; +3–5 €/m gegenüber Vorjahr"
+  },
+  {
+    "id": "nn-wb-flaeche-de-2024",
+    "groesse": "Fläche Weihnachtsbaumkulturen außerhalb des Waldes",
+    "wert": 19100,
+    "einheit": "ha",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland",
+    "quelle": "destatis-2025-weihnachtsbaeume-advent",
+    "fundstelle": "Abschnitt Weihnachtsbäume",
+    "status": "belegt"
+  },
+  {
+    "id": "nn-wb-betriebe-de-2024",
+    "groesse": "Landwirtschaftliche Betriebe mit Weihnachtsbaumkulturen",
+    "wert": 3310,
+    "einheit": "Betriebe",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland",
+    "quelle": "destatis-2025-weihnachtsbaeume-advent",
+    "fundstelle": "Abschnitt Weihnachtsbäume",
+    "status": "belegt"
+  },
+  {
+    "id": "nn-wb-flaeche-de-2019",
+    "groesse": "Fläche Weihnachtsbaumkulturen außerhalb des Waldes",
+    "wert": 15900,
+    "einheit": "ha",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland",
+    "quelle": "destatis-2020-pm-n084-weihnachten",
+    "fundstelle": "Pressemitteilung",
+    "status": "belegt",
+    "anmerkung": "3.390 Betriebe"
+  },
+  {
+    "id": "nn-wb-import-de-2024",
+    "groesse": "Einfuhr Weihnachtsbäume",
+    "wert": 1.8,
+    "einheit": "Mio. Stück",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland",
+    "quelle": "destatis-2025-weihnachtsbaeume-advent",
+    "fundstelle": "Abschnitt Weihnachtsbäume",
+    "status": "belegt",
+    "anmerkung": "83 % aus Dänemark, je 7 % Polen und Niederlande"
+  },
+  {
+    "id": "nn-wb-import-de-2019",
+    "groesse": "Einfuhr frischer Weihnachtsbäume",
+    "wert": 2.3,
+    "einheit": "Mio. Stück",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland",
+    "quelle": "destatis-2020-pm-n084-weihnachten",
+    "fundstelle": "Pressemitteilung",
+    "status": "belegt",
+    "anmerkung": "knapp 88 % aus Dänemark"
+  },
+  {
+    "id": "nn-wb-absatz-de",
+    "groesse": "Weihnachtsbäume in deutschen Haushalten je Jahr",
+    "wert": 25,
+    "einheit": "Mio. Stück",
+    "bezugsjahr": 2019,
+    "geltung": "Deutschland",
+    "quelle": "ktbl-2019-weihnachtsbaumanbau-leseprobe",
+    "fundstelle": "Vorwort",
+    "status": "schaetzung",
+    "anmerkung": "90 % geschlagen, 10 % im Topf; 2.000–4.000 Erzeuger; keine amtliche Erfassung"
+  },
+  {
+    "id": "nn-wb-flaeche-th-2020",
+    "groesse": "Fläche Weihnachtsbaumkulturen zum Hieb außerhalb des Waldes",
+    "wert": 109,
+    "einheit": "ha",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen",
+    "quelle": "tls-2021-pm-368-weihnachtsbaeume",
+    "fundstelle": "Absatz 3, Fußnote 2",
+    "status": "belegt",
+    "anmerkung": "23 Betriebe, davon 2 öko"
+  },
+  {
+    "id": "nn-wb-betriebe-th-2025",
+    "groesse": "Betriebe mit Weihnachtsbaumkulturen außerhalb des Waldes",
+    "wert": 20,
+    "einheit": "Betriebe",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "tls-2025-bodennutzung-2025",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "gerundet; Fläche mit „/“ (nicht sicher genug); kein Ökobetrieb (Tab. 2)"
+  },
+  {
+    "id": "nn-wb-import-th-2020",
+    "groesse": "Direktimport Weihnachtsbäume aus Dänemark nach Thüringen",
+    "wert": 7234,
+    "einheit": "Stück",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen",
+    "quelle": "tls-2021-pm-368-weihnachtsbaeume",
+    "fundstelle": "Absatz 1",
+    "status": "belegt",
+    "anmerkung": "Importe über andere Länder nicht erfasst; Ausfuhr 350 Bäume in die Schweiz"
+  },
+  {
+    "id": "nn-wb-baumschule-th-2021",
+    "groesse": "Baumschulfläche für Anzucht von Weihnachtsbaumpflanzen",
+    "wert": 1.8,
+    "einheit": "ha",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tls-2021-pm-368-weihnachtsbaeume",
+    "fundstelle": "Absatz 4",
+    "status": "belegt",
+    "anmerkung": "4 Baumschulen"
+  },
+  {
+    "id": "nn-saat-pacht-zapfen-fi-ki",
+    "groesse": "Entgelt bei Verpachtung der Zapfenernte Fichte und Kiefer",
+    "spanne": [
+      0.4,
+      0.7
+    ],
+    "einheit": "EUR/kg",
+    "bezugsjahr": 2016,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2016-saatgutbestaende",
+    "fundstelle": "S. 3",
+    "status": "schaetzung",
+    "anmerkung": "Markteinschätzung Sachsenforst"
+  },
+  {
+    "id": "nn-saat-pacht-eicheln",
+    "groesse": "Entgelt bei Verpachtung der Eichelernte",
+    "spanne": [
+      1.0,
+      2.5
+    ],
+    "einheit": "EUR/kg",
+    "bezugsjahr": 2016,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2016-saatgutbestaende",
+    "fundstelle": "S. 3",
+    "status": "schaetzung",
+    "anmerkung": "Markteinschätzung Sachsenforst"
+  },
+  {
+    "id": "nn-saat-anteil-marktwert",
+    "groesse": "Anteil des Waldbesitzers am Marktwert des gereinigten Saatguts",
+    "spanne": [
+      10,
+      15
+    ],
+    "einheit": "Prozent",
+    "bezugsjahr": 2016,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2016-saatgutbestaende",
+    "fundstelle": "S. 3",
+    "status": "schaetzung"
+  },
+  {
+    "id": "nn-saat-ernteanzeige-frist",
+    "groesse": "Anzeige der Saatguternte vor Beginn",
+    "wert": 3,
+    "einheit": "Werktage",
+    "bezugsjahr": 2016,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2016-saatgutbestaende",
+    "fundstelle": "S. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "nn-saat-sammelbuch-aufbewahrung",
+    "groesse": "Aufbewahrungsfrist Sammelbuch Saatguternte",
+    "wert": 10,
+    "einheit": "Jahre",
+    "bezugsjahr": 2016,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2016-saatgutbestaende",
+    "fundstelle": "S. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "nn-saat-ueberpruefung-turnus",
+    "groesse": "Turnus der Überprüfung zugelassener Erntebestände",
+    "spanne": [
+      5,
+      7
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2016,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2016-saatgutbestaende",
+    "fundstelle": "S. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "nn-saat-isolation-abstand",
+    "groesse": "Angestrebter Abstand eines Erntebestands zu ungeeigneten Beständen gleicher Art",
+    "wert": 400,
+    "einheit": "m",
+    "bezugsjahr": 2026,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2026-waldpost-vermehrungsgut",
+    "fundstelle": "S. 3, Kasten",
+    "status": "belegt"
+  },
+  {
+    "id": "nn-saat-bestaende-th-2022",
+    "groesse": "Zugelassene Saatgutbestände in Thüringen",
+    "wert": 768,
+    "einheit": "Bestände",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2022-drs-7-6204-forstbaumschule",
+    "fundstelle": "S. 2, Antwort 3",
+    "status": "belegt",
+    "anmerkung": "3.399 ha; seit 2015 187 Bestände mit 785 ha aberkannt; Stand 31.7.2022"
+  }
+]

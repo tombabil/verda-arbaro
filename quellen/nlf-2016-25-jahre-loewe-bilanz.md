@@ -22,6 +22,11 @@ Bilanz des LÖWE-Programms mit Habitatbaum- und Totholzzahlen für den Landeswal
 - Ziel: mindestens 5 Habitatbäume je ha in älteren Beständen, möglichst gruppiert; rund 14.000 ha Habitatbaumflächen ausgewiesen (S. 40).
 - Totholz ab 20 cm im Landeswald von 12 m³/ha (2002) auf 20 m³/ha (2012) gestiegen (S. 40 f.).
 
+Ergänzung 21.12.2026 (Themenblock Feinerschließung, Volltext gelesen; Seitenzahlen nach Druckbild):
+- S. 15 (Grundsatz Bodenschutz): Befahrung außerhalb markierter, dauerhafter Rückegassen und -wege grundsätzlich untersagt, damit auf über 80 % der Holzbodenfläche keine Befahrung; Vorgaben: Einstufung der Waldböden in vier Risikostufen mit jeweils definierter höchster tolerierbarer Spurtiefe, Abbruch bei ungünstiger Witterung oder Überschreiten der Spurtiefe, Gassenabstand mindestens 20 m, Optimierung des Netzes zur Senkung der Überfahrten, strenge technische Anforderungen an die Maschinen.
+- S. 67–68 (Forsttechnik): Holzerntemaschinen fahren seit Einführung von LÖWE nur auf Gassen mit mindestens 20 m Abstand, Befahrung damit auf weniger als 20 % der Fläche; in sensiblen Bereichen größere Abstände; GPS-Aufzeichnung der Fahrwege eigener Maschinen; gegen eine generelle Verbreiterung der Abstände sprechen nach NLF höhere Fäll- und Rückeschäden, besonders in strukturreichen Beständen. Regeln stehen im Bodenschutzmerkblatt und im Merkblatt zur Vermeidung von Wasserschäden im Bergland; Befahrungsrisikokarten auf Grundlage der Standortskartierung klassifizieren alle Bestände (Abb. 45, S. 68). Tragbänder bei ungünstiger Witterung sind Standard und in Unternehmerverträgen vorgeschrieben (S. 68).
+- Die Zahl der Risikostufen ist genannt, die Spurtiefen je Stufe nicht; das Bodenschutzmerkblatt selbst wurde nicht gefunden.
+
 ## Grenzen
 
 Keine Artwirkung belegt.

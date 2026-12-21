@@ -56,7 +56,7 @@ Ist die Baumart gewählt, bleibt die Frage, woher Saatgut oder Pflanzen stammen 
 
 - Beim Pflanzen eine Herkunftswahl: „empfohlen“, „Ersatzherkunft“, „ungeeignet“. Nur „empfohlen“ oder „Ersatz“ ist förderfähig. Ein höheres Ausfallrisiko bei ungeeigneter Herkunft ist in der Quelle nur qualitativ begründet (hohe Ausfälle, geringe Stabilität, S. 8); eine Zahl dafür fehlt.
 - Zahl der Herkunftsgebiete je Baumart als Daten (`herkunft-th-*` in `wissen/zahlen/thueringenforst-downloads.json`).
-- Saatguterntebestand als mögliche Einnahme: zulassungsfähig erst ab Mindestalter und Mindestfläche der Baumart (Buche 70 Jahre, 2,5 ha; Fichte 60 Jahre, 2,5 ha) und bei guter Form [bmvel-2002-fovzv, Anlage 1, Tabelle]. Erlöse aus der Saatguternte sind in der Wissensbasis nicht belegt.
+- Saatguterntebestand als mögliche Einnahme: zulassungsfähig erst ab Mindestalter und Mindestfläche der Baumart (Buche 70 Jahre, 2,5 ha; Fichte 60 Jahre, 2,5 ha) und bei guter Form [bmvel-2002-fovzv, Anlage 1, Tabelle]. Erlöse aus der Saatguternte: nur eine sächsische Markteinschätzung (Pachtentgelte je kg Zapfen bzw. Eicheln, 10–15 % des Saatgutwerts), siehe `oekonomie/weihnachtsbaeume-schmuckreisig.md`, Abschnitt „Saatguternte“.
 
 ## Offene Fragen
 

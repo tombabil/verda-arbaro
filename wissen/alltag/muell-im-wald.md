@@ -2,9 +2,9 @@
 titel: Müll im Wald – wer muss ihn beseitigen?
 thema: alltag
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-21
 geltung: Deutschland (KrWG, BVerwG); Thüringen (ThürWaldG)
-quellen: [bverwg-2026-10-c-7-24, krwg-2026, thuerwaldg-2026-amtlich]
+quellen: [bverwg-2026-10-c-7-24, krwg-2026, thuerwaldg-2026-amtlich, tlt-2024-drs-7-10173-muellablagerungen, bka-2026-pks-falltabellen]
 ---
 
 # Müll im Wald – wer muss ihn beseitigen?
@@ -25,6 +25,7 @@ Das Bundesverwaltungsgericht hat im April 2026 entschieden: Wer Wald besitzt, de
 
 - Bußgeld für Waldverunreinigung in Thüringen: bis 12.500 € [thuerwaldg-2026-amtlich, § 66 Abs. 1 Nr. 10, Abs. 2].
 - Erstattungsbetrag im BVerwG-Fall: 99,59 € (Einzelfall, nicht verallgemeinerbar) [bverwg-2026-10-c-7-24, Rn. 1, 2; Tenor].
+- Ergänzung 21.12.2026: Strafverfahren wegen unerlaubten Umgangs mit Abfällen (§ 326 StGB) in Thüringen 2025: 82 Fälle, Aufklärungsquote 48,8 % [bka-2026-pks-falltabellen, LA-F-01-T01 2025, Schlüssel 676400]. Die Landkreise meldeten für 2023 weit mehr Ablagerungen, meist ohne Verursacher, z. B. Gotha 116 t und 108.881 € Kosten bei 123 Fällen ohne Verursacher [tlt-2024-drs-7-10173-muellablagerungen, Anlage Tab. 1]. Für Flächen der Landesforstanstalt liegen keine Angaben vor [ebd., Antwort 7]. Einordnung im Eintrag [Delikte im Wald – Fallzahlen](walddelikte-fallzahlen.md).
 
 ## Streitpunkte
 
@@ -46,5 +47,5 @@ Das Bundesverwaltungsgericht hat im April 2026 entschieden: Wer Wald besitzt, de
 ## Offene Fragen
 
 - Wortlaut und Zuständigkeitsregeln des Thüringer Ausführungsgesetzes zum KrWG (ThürAGKrWG) nicht gelesen.
-- Häufigkeit und Mengen illegaler Ablagerungen im Thüringer Wald: keine Statistik gefunden.
+- Häufigkeit und Mengen illegaler Ablagerungen im Thüringer Wald: nur Kreiswerte ohne Trennung nach Wald und Offenland (Drucksache 7/10173); Vorjahresantworten Drucksachen 7/5180 und 7/7382 nicht gelesen.
 - Ob Thüringer Behörden ihre Praxis nach dem Urteil vom 28.04.2026 angepasst haben, ist offen.
