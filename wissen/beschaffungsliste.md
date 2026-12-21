@@ -19,45 +19,45 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 280**, davon 40 mit Vorrang; 57 mit DOI, 46 mit ISBN, 50 mit freier Fassung.
+**Werke gesamt: 307**, davon 51 mit Vorrang; 72 mit DOI, 47 mit ISBN, 52 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
 | Waldbau, Dauerwald und Plenterwald | 31 | 8 |
 | Wachstum, Ertrag, Standort und Relief | 23 | 1 |
-| Boden, Wasser und Kohlenstoff | 8 | 2 |
+| Boden, Wasser und Kohlenstoff | 28 | 10 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 24 | 5 |
 | Wild, Jagd, Verbiss und Schäle | 46 | 8 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 36 | 6 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 17 | 2 |
 | Arten, Totholz, Naturschutz und Rewilding | 26 | 0 |
-| Recht, Betrieb, Ökonomie und Holzernte | 48 | 3 |
-| Amtliche Dokumente, Daten und Landesrecht | 21 | 5 |
+| Recht, Betrieb, Ökonomie und Holzernte | 50 | 4 |
+| Amtliche Dokumente, Daten und Landesrecht | 26 | 7 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 113 |
-| teilweise bestätigt | 105 |
-| unbestätigt | 62 |
+| verifiziert | 129 |
+| teilweise bestätigt | 113 |
+| unbestätigt | 65 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 42 |
+| Bezahlschranke | 56 |
 | nur gedruckt | 68 |
-| frei, von Hand abrufbar | 83 |
-| nicht veröffentlicht | 31 |
-| Zugang ungeklärt | 56 |
+| frei, von Hand abrufbar | 87 |
+| nicht veröffentlicht | 32 |
+| Zugang ungeklärt | 64 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 57 |
-| bericht | 36 |
-| buch | 44 |
+| amtlich | 61 |
+| bericht | 37 |
+| buch | 46 |
 | buchkapitel | 8 |
-| datensatz | 6 |
-| dissertation | 7 |
-| sonstiges | 33 |
-| zeitschriftenartikel | 89 |
+| datensatz | 7 |
+| dissertation | 8 |
+| sonstiges | 35 |
+| zeitschriftenartikel | 105 |
 
 ## Legende
 
@@ -137,17 +137,57 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ### Boden, Wasser und Kohlenstoff
 
+- **Badoux, Alexandre; Jeisy, Michel; Kienholz, Hans; Lüscher, Peter; Weingartner, Rolf; Witzig, Jonas; Hegg, Christoph (2006):** Influence of storm damage on the runoff generation in two sub-catchments of the Sperbelgraben, Swiss Emmental. *European Journal of Forest Research* 125(1): 27–41.
+  DOI [10.1007/s10342-005-0102-6](<https://doi.org/10.1007/s10342-005-0102-6>)
+  Hindernis: frei, von Hand abrufbar (Freie Fassung im Repositorium der Universität Bern hinter einer Bot-Prüfung; nicht automatisch abrufbar). Wofür: Gemessene Abflussbildung nach Sturmschaden (Lothar) im klassischen Emmentaler Waldvergleichsgebiet; Wirkung von Windwurf und Räumung auf Hochwasser.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10342-005-0102-6.
+  Suche: `"Influence of storm damage on the runoff generation" Sperbelgraben Badoux` · Kennung: `badoux-2006-sturmschaden-sperbelgraben`
+- **Deutsche Vereinigung für Wasserwirtschaft, Abwasser und Abfall (DWA), Arbeitsgruppe HW-4.3 „Dezentraler Hochwasserschutz“ (2015):** Merkblatt DWA-M 550: Dezentrale Maßnahmen zur Hochwasserminderung. Hennef: DWA.
+  ISBN 978-3-88721-262-9 · DNB <https://d-nb.info/1078444129>
+  Hindernis: Bezahlschranke (Kostenpflichtiges Regelwerk (Ladenpreis laut DNB 97 €); laut DNB auch eine Ausgabe 2022 (IDN 1270400584)). Wofür: Deutsches Regelwerk mit Wirksamkeitseinschätzung dezentraler Maßnahmen einschließlich Wald und Wegen; Abgleich der Schwellenwerte (2–3 mm).
+  Nachweis: verifiziert – DNB SRU-Abfrage, IDN 1078444129 und 1270400584.
+  Suche: `DWA-M 550 Dezentrale Maßnahmen zur Hochwasserminderung` · Kennung: `dwa-2015-m550-dezentrale-hochwasserminderung`
 - **Forstliche Versuchs- und Forschungsanstalt Baden-Württemberg (FVA) (o. J.):** Auswertung der Bodenzustandserhebung BZE II Baden-Württemberg zu Verformungs- und Befahrungsschäden der Waldböden (Bericht oder Fachartikel, Titel nicht ermittelt).
   Hindernis: Zugang ungeklärt (Originalveröffentlichung der Zahl „nur etwa ein Drittel frei von Verformungsschäden“ nicht gefunden). Wofür: Anteil verformter Waldböden im Original mit Methode und Definition prüfen (FC-V17, Behauptung „70 % kaputt gefahren“); Startwert für Altschäden im Bodenmodell.
   Nachweis: unbestätigt.
   Anmerkung: Zitiert in hartmann-2017-aktive-regeneration-bodenschaeden (Einleitung). Verwandt, aber nicht gleich: vonwilpert-2006-soil-compaction-recovery steht bereits auf der Liste.
   Suche: `BZE II Baden-Württemberg Verformung Befahrung Anteil Waldboden FVA Schäffer von Wilpert` · Kennung: `fva-bw-bze2-verformungsschaeden-waldboeden`
+- **Nordwestdeutsche Forstliche Versuchsanstalt (2025):** Auswirkungen einer klimaangepassten Baumartenwahl auf die Grundwasserneubildungsmenge (KliBW-GW), Abschlussbericht.
+  Hindernis: Zugang ungeklärt (Unter der bekannten Adresse der NW-FVA nicht abrufbar (Seite nicht gefunden); Projekt 01.12.2021–30.11.2024). Wofür: Gemessene Transpiration und Tiefensickerung von Douglasie, Kiefer, Buche, Fichte, Stiel- und Roteiche; Grundwasserneubildung nach Baumart.
+  Nachweis: teilweise bestätigt – Projektname und Laufzeit in den Vortragsfolien https://www.nw-fva.de/fileadmin/nwfva/news/aktuelles/pdf/2024_Vortrag_WuWTagung_Fleck.pdf.
+  Anmerkung: Titel aus den Vortragsfolien; Erscheinen des Berichts nicht bestätigt.
+  Suche: `KliBW-GW Abschlussbericht NW-FVA Grundwasserneubildung Baumartenwahl` · Kennung: `nwfva-2025-klibw-gw-abschlussbericht`
 - **Schulze, G. (1997):** Anweisung für die forstliche Standortserkundung in den Wäldern des Landes Mecklenburg-Vorpommern: SEA 95, Teil A – Standortsformen, Teil B – Praktisches Arbeitsverfahren, Teil C – Forstliche Auswertung und Teil D – Bodenformenkatalog. Landesamt für Forstplanung Mecklenburg-Vorpommern. Malchin: Landesamt für Forstplanung Mecklenburg-Vorpommern.
   DNB <https://d-nb.info/1075469783>
   Hindernis: nur gedruckt (Dienstanweisung, nur in Bibliotheken). Wofür: Definitionen der Nährkraft- und Feuchtestufen des ostdeutschen Standortserkundungsverfahrens.
   Nachweis: verifiziert – DNB https://d-nb.info/1075469783.
   Anmerkung: Die SEA 95 gilt für das nordostdeutsche Tiefland (Mecklenburg-Vorpommern), nicht für Thüringen; brauchbar nur für die gemeinsamen Grundbegriffe des ostdeutschen Verfahrens. Für Thüringen ist die Mittelgebirgsanleitung maßgeblich (siehe Kartieranleitung).
   Suche: `"SEA 95" Standortserkundung Anweisung Schulze Malchin` · Kennung: `schulze-1997-sea-95`
+- **Schwärzel, Kai; Menzer, Alexander; Clausnitzer, Falko; Spank, Uwe; Häntzschel, Janet; Grünwald, Thomas; Köstner, Barbara; Bernhofer, Christian; Feger, Karl-Heinz (2009):** Soil water content measurements deliver reliable estimates of water fluxes: A comparative study in a beech and a spruce stand in the Tharandt forest (Saxony, Germany). *Agricultural and Forest Meteorology* 149(11): 1994–2006.
+  DOI [10.1016/j.agrformet.2009.07.006](<https://doi.org/10.1016/j.agrformet.2009.07.006>)
+  Hindernis: Bezahlschranke (Verlagsfassung kostenpflichtig; eine Repositoriumskopie lag hinter einem Cloudflare-Schutz). Wofür: Gemessener Wasserhaushalt Buche gegen Fichte im sächsischen Mittelgebirge (Tharandter Wald), Thüringen nah; Interzeption, Sickerung.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.agrformet.2009.07.006.
+  Suche: `Schwärzel 2009 Tharandt beech spruce water fluxes` · Kennung: `schwaerzel-2009-buche-fichte-tharandt`
+- **Schüler, Gebhard; Müller, Eva Verena (2023):** Bedeutung des Wasserrückhaltes im Wald für die Risikovorsorge gegen die Entstehung von Sturzfluten und für eine nachhaltigere Grundwasserneubildung. *Der Dauerwald*, Heft 67: 22–32.
+  Hindernis: Zugang ungeklärt (Mitgliederzeitschrift der ANW; kein freies PDF gefunden. Seitenangabe uneinheitlich (S. 22–32 bzw. 22–31).). Wofür: Primärquelle für die viel zitierten Pfälzerwald-Werte (Gassen bis +126 %, Wege +36 % Oberflächenabfluss) und Empfehlungen zur wasserfreundlichen Erschließung.
+  Nachweis: teilweise bestätigt – Zitiert in Runkel 2025, Der Dauerwald 71, Literatur S. 19, und in Puhlmann 2023, Wasserwirtschaft 11/2023 (Literatur); kein Katalognachweis gefunden.
+  Suche: `"Der Dauerwald" 67 Schüler Müller 2023 Wasserrückhalt Sturzfluten` · Kennung: `schueler-mueller-2023-dauerwald-67-wasserrueckhalt`
+- **Tempel, Michael (2006):** Abflussverhalten kleiner, forstlich genutzter Bacheinzugsgebiete am Beispiel des Einzugsgebietes des Oberen Gräfenbaches im Soonwald/Hunsrück. Dissertation, Johannes Gutenberg-Universität Mainz.
+  freie Fassung <https://openscience.ub.uni-mainz.de/bitstream/20.500.12030/2392/1/402.pdf>
+  Hindernis: frei, von Hand abrufbar (Repositorium liefert bei automatischem Abruf nur eine Skriptseite statt der PDF-Datei; im Browser vermutlich frei). Wofür: Belegt laut Seibert und Auerswald 2020, dass Wege und Wegseitengräben im Wald den Abfluss stärker prägen als die Bestandeszusammensetzung; Messungen vor und nach Grabenrückbau.
+  Nachweis: teilweise bestätigt – Literaturliste Seibert und Auerswald 2020, Kap. 6, Nr. 67 (doi:10.1007/978-3-662-61033-6); Repositoriumseintrag Universität Mainz (Titelblatt über Suchmaschine gesichtet).
+  Suche: `Tempel 2006 Abflussverhalten Gräfenbach Soonwald Dissertation Mainz` · Kennung: `tempel-2006-diss-graefenbach-soonwald`
+- **Wenzel, Robert; Reinhardt-Imjela, Christian; Schulte, Achim; Bölscher, Jens (2014):** The potential of in-channel large woody debris in transforming discharge hydrographs in headwater areas (Ore Mountains, Southeastern Germany). *Ecological Engineering* 71: 1–9.
+  DOI [10.1016/j.ecoleng.2014.07.004](<https://doi.org/10.1016/j.ecoleng.2014.07.004>)
+  Hindernis: Bezahlschranke (Elsevier; laut OpenAlex keine freie Fassung). Wofür: Einzige Feldmessung mit künstlicher Hochwasserwelle zu Totholz im Bach in einem Mittelgebirge nahe Thüringen (Spitzenminderung etwa 2 %, sekundär).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.ecoleng.2014.07.004; OpenAlex W2164947162 (closed).
+  Suche: `Wenzel 2014 large woody debris Ore Mountains hydrograph` · Kennung: `wenzel-2014-grossholz-erzgebirge-ganglinien`
+- **Winter, Carolin; Müller, Sarina; Kattenborn, Teja; Stahl, Kerstin; Szillat, Kathrin; Weiler, Markus; Schnabel, Florian (2025):** Forest Dieback in Drinking Water Protection Areas—A Hidden Threat to Water Quality. *Earth's Future*, Heft 13, e2025EF006078.
+  DOI [10.1029/2025EF006078](<https://doi.org/10.1029/2025EF006078>) · freie Fassung <https://doi.org/10.1029/2025EF006078>
+  Hindernis: frei, von Hand abrufbar (Open Access (CC BY 4.0), die Verlagsseite blockiert aber automatisierte Abrufe (HTTP 403); von Hand im Browser laden). Wofür: Bundesweite Belege, ab welchem Waldverlust das Nitrat im Grundwasser von Trinkwasserschutzgebieten steigt (Schwelle etwa 25 %, Anstieg etwa 5 → 11 mg/l); Auswertung nach Ländern, ggf. Thüringer Schutzgebiete; Regel für die Simulation.
+  Nachweis: verifiziert – Crossref-Metadaten zu DOI 10.1029/2025EF006078; Kurzfassung im Abstractband (Steckbrief fva-2026-abstractband-wald-und-wasser, S. 43–44).
+  Anmerkung: CC BY 4.0 – nach dem Laden voll verwendbar.
+  Suche: `Winter Kattenborn Stahl 2025 Earth's Future forest dieback drinking water protection areas nitrate` · Kennung: `winter-2025-waldsterben-trinkwasserschutzgebiete`
 
 ### Störungen: Käfer, Sturm, Dürre, Klima
 
@@ -277,6 +317,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ### Recht, Betrieb, Ökonomie und Holzernte
 
+- **Czychowski, M.; Reinhardt, M. (o. J.):** Wasserhaushaltsgesetz. Kommentar.
+  Hindernis: Bezahlschranke. Wofür: Auslegung von Gewässerausbau (§ 67), Benutzung durch Grundwasserstau (§ 9 Abs. 2 Nr. 1), § 37 WHG und Ausnahmen kleiner Gräben (§ 2 Abs. 2) – die offenen Streitpunkte beim Grabenverschluss.
+  Nachweis: unbestätigt.
+  Anmerkung: Auflage und Jahr nicht geprüft; Alternative: Landmann/Rohmer Umweltrecht oder Berendes/Frenz/Müggenborg WHG.
+  Suche: `Czychowski Reinhardt Wasserhaushaltsgesetz Kommentar C.H.Beck neueste Auflage` · Kennung: `czychowski-reinhardt-whg-kommentar`
 - **Dunger, Karsten; u. a. (2025):** Waldentwicklung und Holzaufkommen – Modellierungen für die Jahre 2023 bis 2062 (WEHAM-Basisszenario auf Grundlage der BWI 2022).
   Hindernis: frei, von Hand abrufbar (Thünen-Server leitet automatische Abrufe auf eine Zugangsprüfung (/challenge) um; im Browser vermutlich frei). Wofür: Fichtenvorrat je Jahrzehnt bis 2062 und nachhaltiges Rohholzpotenzial je ha, um die Videoangabe „500 Mio. m³ Fichte bis 2050“ (FC-AA05) und den Hiebsatz im Spiel zu prüfen.
   Nachweis: teilweise bestätigt – Pressemitteilung https://www.thuenen.de/media/ti/Newsroom/Presse/Pressemitteilungen/2025/20250701_WEHAM/20250702_PM_WEHAM.pdf (nicht abrufbar); Fachpresse top agrar 03.07.2025.
@@ -295,11 +340,21 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ### Amtliche Dokumente, Daten und Landesrecht
 
+- **Freistaat Thüringen (o. J.):** Thüringer Wassergesetz (ThürWG) – amtliche Gesamtausgabe, aktuelle Fassung 2026. Landesrechtsportal Thüringen (landesrecht.thueringen.de).
+  Hindernis: frei, von Hand abrufbar. Wofür: Bestätigung der aus Gesamtausgabe 2021 und Änderungsgesetzen 2024/2026 rekonstruierten Fassung, insbesondere §§ 1, 28, 61, 67.
+  Nachweis: teilweise bestätigt – Portal im Bestand für das ThürWaldG genutzt (Steckbrief thuerwaldg-2026-amtlich); für diese Recherche gesperrt.
+  Anmerkung: Zugangssperre, nicht umgangen; von Hand abrufbar.
+  Suche: `landesrecht.thueringen.de Thüringer Wassergesetz Gesamtausgabe` · Kennung: `thueringen-landesrecht-thuerwg-gesamtausgabe-2026`
 - **ThüringenForst AöR, Forstliches Forschungs- und Kompetenzzentrum Gotha (FFK) (o. J.):** Anleitung zur forstlichen Standortskartierung in Thüringen (Kartieranleitung mit Legendenheften zur Standortskarte).
   Hindernis: nicht veröffentlicht (interne Arbeitsunterlage; Legende fehlt dem Open-Data-Download). Wofür: Bedeutung der Kürzel der offenen Thüringer Standortskarte (STD_EINH, BOD_FORM, W_STUFE, MESOKLIMA), Nährkraft- und Feuchtestufen.
   Nachweis: teilweise bestätigt – Open-Data-Standortskarte mit codierten Feldern ohne Legende: WMS „FORST“ https://www.geoproxy.geoportal-th.de/geoproxy/services/forst/FORST?REQUEST=GetCapabilities&service=WMS&version=1.3.0.
   Anmerkung: Genaue Bezeichnung und Fassung der Thüringer Anleitung nicht ermittelt; Titel ist Arbeitstitel. Thüringen kartiert nach dem ostdeutschen Verfahren für Mittelgebirge/Hügelland.
   Suche: `Anleitung forstliche Standortskartierung Thüringen Legende Standortskarte Nährkraftstufe ThüringenForst FFK Gotha` · Kennung: `thueringenforst-laufend-kartieranleitung-standort`
+- **Thüringer Landesamt für Umwelt, Bergbau und Naturschutz (TLUBN) (2022):** Grundwasserneubildung in Thüringen nach Landnutzung und hydrogeologischem Teilraum (RUBINFLUX / J2000g / ArcEGMO), Karten und Tabellen.
+  Hindernis: Zugang ungeklärt (Kein veröffentlichter Bericht mit Werten unter Wald je Teilraum gefunden; die Landesseiten des TLUBN waren in früheren Runden gesperrt). Wofür: Regionale Grundwasserneubildung unter Wald je Substrat (Buntsandstein, Muschelkalk, Grundgebirge) als Steuergröße der Simulation; derzeit nur Landesmittel 134 mm/a belegt.
+  Nachweis: teilweise bestätigt – Folien Peters 2022 (Steckbrief peters-2022-tlubn-grundwasser-niedrigwasser): Modell mit 391 Teileinzugsgebieten, jährlich fortgeschrieben.
+  Anmerkung: Ggf. über den Kartendienst des Landes (Geoportal) als Rasterdaten erhältlich; Lizenz prüfen.
+  Suche: `TLUBN Grundwasserneubildung RUBINFLUX Thüringen Karte Landnutzung Wald 1991-2020` · Kennung: `tlubn-grundwasserneubildung-landnutzung-thueringen`
 - **Thüringer Ministerium für Infrastruktur und Landwirtschaft (TMIL) (2023):** Thüringer Richtlinie zur Förderung forstwirtschaftlicher Maßnahmen vom 1. April 2023, geändert am 1. August 2023 (mit Anlage 1 Fördersätze).
   Hindernis: Zugang ungeklärt (Richtlinientext in der Förderdatenbank des Bundes ohne Anlage 1; amtliche Fassung im Thüringer Staatsanzeiger 2023 nicht online gefunden). Wofür: Prüfen, ob 2024 Pflanzgut für die Wiederbewaldung in Thüringen zu 100 % gefördert wurde (Aussage der Landesregierung 2024, FC-Q01); Vergleich der Fördersätze 2023 und 2025.
   Nachweis: teilweise bestätigt – Förderdatenbank des Bundes, https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Thueringen/forstwirtschaftliche-massnahmen.html.
@@ -510,6 +565,21 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ## 4. Boden, Wasser und Kohlenstoff
 
+- **Brown, Alice E.; Zhang, Lu; McMahon, Thomas A.; Western, Andrew W.; Vertessy, Robert A. (2005):** A review of paired catchment studies for determining changes in water yield resulting from alterations in vegetation. *Journal of Hydrology* 310(1-4): 28–61.
+  DOI [10.1016/j.jhydrol.2004.12.010](<https://doi.org/10.1016/j.jhydrol.2004.12.010>)
+  Hindernis: Bezahlschranke. Wofür: Weltweite Übersicht zu Abflussänderung und Erholungszeit nach Kahlschlag und Aufforstung; Zeitverlauf für die Simulation.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.jhydrol.2004.12.010.
+  Suche: `Brown Zhang 2005 review paired catchment water yield` · Kennung: `brown-2005-paired-catchments-review`
+- **Butzen, V.; Seeger, M.; Wirtz, S.; Huemann, M.; Mueller, C.; Casper, M.; Ries, J. B. (2014):** Quantification of Hortonian overland flow generation and soil erosion in a Central European low mountain range using rainfall experiments. *CATENA* 113: 202–212.
+  DOI [10.1016/j.catena.2013.07.008](<https://doi.org/10.1016/j.catena.2013.07.008>)
+  Hindernis: Bezahlschranke (Elsevier; laut OpenAlex keine freie Fassung). Wofür: Beregnungsversuche zu Oberflächenabfluss auf Wald, Wegen und Gassen im deutschen Mittelgebirge als Vergleich zu Zemke 2015.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.catena.2013.07.008; OpenAlex W2087032881 (closed).
+  Suche: `Butzen 2014 Hortonian overland flow rainfall experiments low mountain range` · Kennung: `butzen-2014-hortonscher-abfluss-beregnung`
+- **Croke, Jacky; Mockler, Simon; Fogarty, Peter; Takken, Ingrid (2005):** Sediment concentration changes in runoff pathways from a forest road network and the resultant spatial pattern of catchment connectivity. *Geomorphology* 68(3–4): 257–268.
+  DOI [10.1016/j.geomorph.2004.11.020](<https://doi.org/10.1016/j.geomorph.2004.11.020>)
+  Hindernis: Bezahlschranke (Elsevier; laut OpenAlex keine freie Fassung). Wofür: Wie weit Wegewasser unterhalb von Ausläufen fließt, bevor es versickert; Grundlage für Ausleitungsabstände.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.geomorph.2004.11.020.
+  Suche: `Croke 2005 forest road network connectivity runoff pathways` · Kennung: `croke-2005-forstwege-sediment-konnektivitaet`
 - **Fairfax, Emily; Whittle, Andrew (2020):** Smokey the Beaver: beaver-dammed riparian corridors stay green during wildfire throughout the western United States. *Ecological Applications* 30(8): e02225.
   DOI [10.1002/eap.2225](<https://doi.org/10.1002/eap.2225>)
   Hindernis: Bezahlschranke (Verlagsfassung nicht frei lizenziert). Wofür: Methode und Spannweite der Feuerresistenz von Biberkorridoren für ein mögliches Waldbrandmodul.
@@ -526,17 +596,61 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – waldwissen.net, Befahrung von Sturmwurfflächen (Grundsätze Baden-Württemberg) https://www.waldwissen.net/de/technik-und-planung/forsttechnik-und-holzernte/bodenschutz/befahrung-von-sturmwurfflaechen.
   Anmerkung: Jahr und genauer Titel unbestätigt; in der Praxisliteratur oft „Richtlinie Feinerschließung“ von 2003 genannt (nicht verifiziert).
   Suche: `"Richtlinie Feinerschließung" ForstBW Rückegassen Gleistiefe` · Kennung: `forstbw-richtlinie-feinerschliessung`
+- **Gebhardt, Timo; Häberle, Karl-Heinz; Matyssek, Rainer; Schulz, Christoph; Ammer, Christian (2014):** The more, the better? Water relations of Norway spruce stands after progressive thinning. *Agricultural and Forest Meteorology* 197: 235–243.
+  DOI [10.1016/j.agrformet.2014.05.013](<https://doi.org/10.1016/j.agrformet.2014.05.013>)
+  Hindernis: Bezahlschranke. Wofür: Begutachtete Fassung des Durchforstungsversuchs Pfeffenhausen mit längerer Messreihe; Dauer der Durchforstungswirkung auf Wasserhaushalt.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.agrformet.2014.05.013.
+  Suche: `"The more, the better?" Norway spruce thinning Gebhardt` · Kennung: `gebhardt-2014-durchforstung-fichte-wasser`
 - **Hochschule Weihenstephan-Triesdorf (2024):** KliMoBay – Klimaschutz- und Anpassungspotenziale in Mooren Bayerns, Abschlussbericht.
   Hindernis: Zugang ungeklärt (Fundort und Zugang nicht geprüft). Wofür: Herleitung der 6,7 Mio. t CO2-Äquivalent aus bayerischen Mooren und Flächen entwässerter Moore.
   Nachweis: teilweise bestätigt – zitiert in Bayerischer Landtag Drs. 19/9645, S. 2.
   Anmerkung: Genauer Titel und Jahr nicht geprüft; Titel ist Arbeitstitel.
   Suche: `KliMoBay Abschlussbericht Hochschule Weihenstephan-Triesdorf Moore Bayern` · Kennung: `hswt-2024-klimobay-abschlussbericht`
+- **Hümann, Marco; Schüler, Gebhard; Müller, Christoph; Schneider, Raimund; Johst, Margret; Caspari, Thomas (2011):** Identification of runoff processes – The impact of different forest types and soil properties on runoff formation and floods. *Journal of Hydrology* 409(3-4): 637–649.
+  DOI [10.1016/j.jhydrol.2011.08.067](<https://doi.org/10.1016/j.jhydrol.2011.08.067>)
+  Hindernis: Bezahlschranke. Wofür: Beregnungen in Wäldern Rheinland-Pfalz (Mittelgebirge): Abflussbildung nach Waldtyp und Boden; nächstliegende Mittelgebirgsmessung zu Thüringen.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.jhydrol.2011.08.067.
+  Suche: `Hümann Schüler 2011 runoff processes forest types` · Kennung: `huemann-2011-abflussprozesse-waldtypen`
+- **Kong, Xiangzhen; Ghaffar, Salman; Determann, Maria; Friese, Kurt; Jomaa, Seifeddine; Mi, Chenxi; Shatwell, Tom; Rinke, Karsten; Rode, Michael (2022):** Reservoir water quality deterioration due to deforestation emphasizes the indirect effects of global change. *Water Research*, Heft 221, 118721.
+  DOI [10.1016/j.watres.2022.118721](<https://doi.org/10.1016/j.watres.2022.118721>)
+  Hindernis: Bezahlschranke (Verlagsseite verweigert den Abruf (HTTP 403); keine freie Fassung gefunden). Wofür: Modellkette Waldverlust → Nährstoffexport → Trophie einer Trinkwasser-Vorsperre im Harz; Übertragbarkeit auf Thüringer Talsperren (Ohra, Schmalwasser, Leibis/Lichte) und Kennzahlen für die Simulation (Wasserleistung Talsperren-Einzugsgebiet).
+  Nachweis: verifiziert – Crossref-Metadaten zu DOI 10.1016/j.watres.2022.118721; Kurzfassung EGU23-5239 (Steckbrief rode-2023-egu-talsperre-entwaldung).
+  Anmerkung: Kurzfassung ist frei und ausgewertet; der Artikel liefert Zahlen zu Nährstoffflüssen je Waldverlustszenario.
+  Suche: `Kong Rode 2022 Water Research 221 118721 deforestation reservoir water quality` · Kennung: `kong-2022-talsperre-entwaldung-wasserqualitaet`
+- **La Marche, Jonathan L.; Lettenmaier, Dennis P. (2001):** Effects of forest roads on flood flows in the Deschutes River, Washington. *Earth Surface Processes and Landforms* 26: 115–134.
+  DOI [10.1002/1096-9837(200102)26:2<115::AID-ESP166>3.0.CO;2-O](<https://doi.org/10.1002/1096-9837(200102)26:2<115::AID-ESP166>3.0.CO;2-O>)
+  Hindernis: Bezahlschranke (Wiley). Wofür: Modellierte Zunahme von Jahres- und 10-jährlichen Hochwassern durch Forstwege (bisher nur sekundär: +2,2–9,5 % bzw. +2,9–12,2 %).
+  Nachweis: verifiziert – Crossref-Suche, DOI 10.1002/1096-9837(200102)26:2<115::aid-esp166>3.0.co;2-o.
+  Suche: `La Marche Lettenmaier 2001 forest roads flood flows Deschutes` · Kennung: `lamarche-lettenmaier-2001-forstwege-hochwasser`
+- **Reichardt, M. (2002):** Bodenschäden durch Forstmaschinen: Erfassung von natürlichen Regenerationsprozessen auf einer befahrenen Fläche.
+  Hindernis: nicht veröffentlicht (Abschlussarbeit, nicht im Handel; ggf. über die Universität Trier). Wofür: Primärwerte zur Minderung der Versickerung nach einer und fünf Überfahrten (−26 % / −58 %, bisher nur sekundär).
+  Nachweis: teilweise bestätigt – Literaturverzeichnis in Müller 2024, Mitteilungen FAWF Nr. 90/23 (https://repository.publisso.de/resource/frl:6483926/data); Vorname nicht ermittelt.
+  Suche: `Reichardt 2002 Bodenschäden Forstmaschinen Regenerationsprozesse befahrene Fläche Trier` · Kennung: `reichardt-2002-bodenschaeden-forstmaschinen-trier`
+- **Schüler, Gebhard (2006):** Identification of flood-generating forest areas and forestry measures for water retention. *Forest Snow and Landscape Research* 80(1): 99–114.
+  Hindernis: Zugang ungeklärt (Zeitschrift der WSL; freie Fassung nicht geprüft). Wofür: Methode, abflussbildende Waldflächen zu erkennen und Maßnahmen zu verorten (Pfälzerwald); Hintergrund der rheinland-pfälzischen Praxis.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis in Müller 2024, Mitteilungen FAWF Nr. 90/23 (https://repository.publisso.de/resource/frl:6483926/data).
+  Suche: `Schüler 2006 flood-generating forest areas Forest Snow Landscape Research 80` · Kennung: `schueler-2006-hochwasserentstehung-waldflaechen-fslr`
+- **Sohn, Julia A.; Saha, Somidh; Bauhus, Jürgen (2016):** Potential of forest thinning to mitigate drought stress: A meta-analysis. *Forest Ecology and Management* 380: 261–273.
+  DOI [10.1016/j.foreco.2016.07.046](<https://doi.org/10.1016/j.foreco.2016.07.046>)
+  Hindernis: Bezahlschranke. Wofür: Wie lange und wie stark Durchforstung Wasserversorgung und Trockenresistenz verbessert; Abklingzeit für die Simulation.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.foreco.2016.07.046.
+  Suche: `Sohn Saha Bauhus 2016 thinning drought meta-analysis` · Kennung: `sohn-2016-durchforstung-trockenstress-metaanalyse`
+- **Wahren, A.; Schwärzel, K.; Feger, K.-H. (2012):** Potentials and limitations of natural flood retention by forested land in headwater catchments: evidence from experimental and model studies. *Journal of Flood Risk Management* 5(4): 321–335.
+  DOI [10.1111/j.1753-318X.2012.01152.x](<https://doi.org/10.1111/j.1753-318X.2012.01152.x>)
+  Hindernis: Zugang ungeklärt (Zugang beim Verlag nicht geprüft). Wofür: Zusammenfassung von Messung und Modell zur Grenze des Hochwasserrückhalts durch Wald im Erzgebirge nach 2002.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1753-318x.2012.01152.x.
+  Suche: `Wahren Schwärzel Feger 2012 natural flood retention forested headwater` · Kennung: `wahren-2012-hochwasserrueckhalt-wald`
 - **Westbrook, Cherie J.; Ronnquist, Amanda; Bedard-Haughn, Angela (2020):** Hydrological functioning of a beaver dam sequence and regional dam persistence during an extreme rainstorm. *Hydrological Processes* 34(18): 3726–3737.
   DOI [10.1002/hyp.13828](<https://doi.org/10.1002/hyp.13828>) · ISSN 0885-6087 · Fundort <https://doi.org/10.1002/hyp.13828>
   Hindernis: Bezahlschranke (Wiley, nur über Lizenz). Wofür: Verhalten von Biberdämmen bei Extremniederschlag (Gegenposition zum Hochwasserrückhalt).
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/hyp.13828.
   Anmerkung: Im Faktencheck nur die Zusammenfassung gelesen.
   Suche: `"Hydrological functioning of a beaver dam sequence and regional dam persistence during an extreme rainstorm" Westbrook 2020 doi:10.1002/hyp.13828` · Kennung: `westbrook-2020-biberdaemme-starkregen`
+- **Ziegler, A. D.; Negishi, J. N.; Sidle, R. C.; Gomi, T.; Noguchi, S.; Nik, A. R. (2007):** Persistence of road runoff generation in a logged catchment in Peninsular Malaysia. *Earth Surface Processes and Landforms* 32: 1947–1970.
+  DOI [10.1002/esp.1508](<https://doi.org/10.1002/esp.1508>)
+  Hindernis: Bezahlschranke (Wiley; laut OpenAlex keine freie Fassung). Wofür: Messungen zur Erholung der Wasserleitfähigkeit aufgelassener Wege und Gassen über Jahrzehnte (bisher nur sekundär).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/esp.1508; OpenAlex W2093352980 (closed).
+  Suche: `Ziegler 2007 persistence road runoff logged catchment Malaysia` · Kennung: `ziegler-2007-wegeabfluss-malaysia`
 
 ## 5. Störungen: Käfer, Sturm, Dürre, Klima
 
@@ -1037,6 +1151,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/940512866.
   Anmerkung: Loseblattwerk seit 1991. Die bisherige Angabe „Zimmermann (Hrsg.)“ trifft nicht zu: Herausgeber sind laut DNB Clemm, Etzbach (DNB schreibt „Etzcach“), Faßbender, Messerschmidt und Schmidt-Räntsch; Zimmermann ist vermutlich Bearbeiter der Kommentierung zu § 9 GBBerG (nicht geprüft).
   Suche: `"Rechtshandbuch Vermögen und Investitionen in der ehemaligen DDR" § 9 GBBerG Beck Loseblatt` · Kennung: `clemm-laufend-rechtshandbuch-vermoegen-ddr`
+- **Deutsche Vereinigung für Wasserwirtschaft, Abwasser und Abfall (DWA) (o. J.):** Arbeitsblatt DWA-A 904-1: Richtlinien für den Ländlichen Wegebau (RLW), Teil 1. DWA, Hennef.
+  Hindernis: Bezahlschranke. Wofür: Technische Regeln für Wegeentwässerung, Durchlässe, Mulden und Querabschläge, auf die GAK-Rahmenplan und Förderrichtlinien verweisen.
+  Nachweis: teilweise bestätigt – GAK-Rahmenplan 2026–2029, FB 5 B 1.4.2 (S. 138) verweist auf „DWA-A 904“.
+  Anmerkung: Ausgabejahr und Teilung in Teile nicht am Verlagsnachweis geprüft.
+  Suche: `"DWA-A 904" Richtlinien ländlicher Wegebau DWA-Shop` · Kennung: `dwa-2016-a-904-1-laendlicher-wegebau`
 - **Deutscher Forstwirtschaftsrat (DFWR) (2024):** DFWR-Information Werksvermessung (Werksmaß ist nicht gleich Werksmaß).
   Hindernis: Zugang ungeklärt (PDF-Link auf dstgb.de lieferte beim Abruf am 21.12.2026 eine HTML-Seite statt des Dokuments). Wofür: Welche Nachteile der Industriestandard Werksvermessung 1.0 gegenüber der RVWV für Waldbesitzer hat (FC-Z23).
   Nachweis: verifiziert – Meldung des DStGB vom 27.06.2024 (Steckbrief dstgb-2024-werksmass), https://www.dstgb.de/themen/kommunalwald/aktuelles/werksmass-ist-nicht-gleich-werksmass/.
@@ -1212,6 +1331,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ## 11. Amtliche Dokumente, Daten und Landesrecht
 
+- **Freistaat Thüringen, Umweltministerium (o. J.):** Thüringer Verwaltungskostenordnung für den Geschäftsbereich Umwelt (Gebühren für wasserrechtliche Erlaubnisse, Genehmigungen nach § 28 ThürWG und Plangenehmigungen).
+  Hindernis: Zugang ungeklärt. Wofür: Verfahrenskosten je Maßnahmentyp für die Simulation.
+  Nachweis: unbestätigt.
+  Anmerkung: Genaue Bezeichnung der Verordnung nicht ermittelt.
+  Suche: `Thüringer Verwaltungskostenordnung Umwelt Wasserrecht Gebührenverzeichnis` · Kennung: `thueringen-verwaltungskosten-umwelt`
 - **ThüringenForst AöR, Forstliches Forschungs- und Kompetenzzentrum Gotha (FFK) (o. J.):** Herkunftsversuch Bergahorn bei Gotha (Versuchsanlage ab 2021/22) – Versuchsbeschreibung und erste Ergebnisse (Arbeitstitel).
   Hindernis: nicht veröffentlicht (keine Veröffentlichung und kein Versuchsflächenverzeichnis frei auffindbar). Wofür: Herkünfte, Anlage und Anwuchs- bzw. Jugendwachstum europäischer Bergahorn-Herkünfte auf einer Thüringer Kalamitätsfläche (Faktencheck FC-J17); Herkunft als verdeckte Eigenschaft im Spiel.
   Nachweis: unbestätigt.
@@ -1222,6 +1346,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Existenz der Feldversuche nur durch ein Interview der FFK-Leitung (Januar 2026) belegt; Titel ist Arbeitstitel.
   Suche: `Hochlagenfichte Schlossbergfichte Thüringer Wald Versuch ThüringenForst Herkunft Fichte Kammlagen` · Kennung: `thueringenforst-laufend-hoehenfichten-versuche`
+- **ThüringenForst AöR, Forstliches Forschungs- und Kompetenzzentrum Gotha, mit DWD Agrarmeteorologie Leipzig (2018):** Bodenfeuchte im Wald – Monats-Informationen 2018 bis 2020 (bes. August bis Oktober 2018, 2019, 2020).
+  Hindernis: Zugang ungeklärt (Unter dem Adressmuster der späteren Hefte (…/PDF/Bodenfeuchte/Bodenfeuchte-<Monat>-<Jahr>.pdf) liefert der Server für 2018–2020 HTTP 404; Hefte ab 2022 sind abrufbar). Wofür: Direkter Stationsvergleich der Bodenfeuchte im Dürrejahr 2018 mit 2022; Kalibrierung des Dürrejahr-Verlaufs in der Simulation.
+  Nachweis: teilweise bestätigt – Die Hefte von 2022 verweisen auf Vergleichswerte 2018/19 (Steckbrief ffk-gotha-2022-bodenfeuchte-september).
+  Anmerkung: Eventuell bei ThüringenForst auf Anfrage erhältlich.
+  Suche: `ThüringenForst Bodenfeuchte Monats-Information September 2018 FFK Gotha Chmara Böttcher` · Kennung: `ffk-gotha-bodenfeuchte-2018-2020`
 - **Thüringer Landesamt für Umwelt, Bergbau und Naturschutz (TLUBN) (2025):** Thüringer Landesbeitrag zum nationalen FFH-Bericht 2025 (Berichtszeitraum 2019–2024).
   Hindernis: Zugang ungeklärt. Wofür: Thüringer Fläche und Erhaltungszustand der Wald-LRT (z. B. 9180).
   Nachweis: unbestätigt.
@@ -1237,6 +1366,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Regierungsmedienkonferenz vom 16.08.2024 (Steckbrief tsk-2024-regierungsmedienkonferenz-aktionsplan-wald, https://regierungsmedienkonferenz-des-freistaats-thueringen.podigee.io/feed/mp3); Erwähnung im Plenarprotokoll-Auszug https://forum.thueringer-landtag.de/fileadmin/odf/downloads/Auszug%20Plenarprotokoll_9.pdf.
   Anmerkung: Kein Landeswaldprogramm im Sinne von § 7 ThürWaldG belegt; eventuell identisch mit oder Nachfolger des „10-Punkte-Aktionsplans für einen gesunden und resilienten Wald“ vom August 2019.
   Suche: `"Aktionsplan Wald 2030ff" Thüringen` · Kennung: `tmil-2019-aktionsplan-wald-2030ff`
+- **Thüringer Umweltministerium bzw. TLUBN (o. J.):** Verwaltungsvorschrift, Erlass oder Leitfaden zur Abgrenzung von Gräben „von wasserwirtschaftlich untergeordneter Bedeutung“ (§ 1 Abs. 2 ThürWG).
+  Hindernis: Zugang ungeklärt. Wofür: Entscheidet, ob ein Grabenverschluss im Wald ohne wasserrechtliches Verfahren möglich ist.
+  Nachweis: unbestätigt.
+  Anmerkung: Existenz nicht belegt; ggf. Anfrage bei einer unteren Wasserbehörde.
+  Suche: `Thüringen "untergeordneter Bedeutung" Gräben Wassergesetz Erlass Leitfaden` · Kennung: `thueringen-vv-gewaesser-untergeordneter-bedeutung`
 
 ## 12. Frei, aber nicht automatisch abrufbar
 
@@ -1321,12 +1455,12 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
 
 ### Boden, Wasser und Kohlenstoff
 
-- **Morgner, Nils; Pape, Ansgar; Landgraf, Dirk (2025):** Wasserrückhalt im Wald. *AFZ-DerWald*, Heft 15/2025.
-  freie Fassung <https://www.fh-erfurt.de/fileadmin/Dokumente/Personen/LGF/Landgraf/Morgner_et_al_2025_AFZ_Wasserrueckhalt.pdf>
-  Hindernis: frei, von Hand abrufbar (Autorenfassung auf der Seite der FH Erfurt). Wofür: Thüringer Praxisfall Wasserrückhalt (Ruhla, Thüringer Wald, etwa 2.000 ha).
-  Nachweis: teilweise bestätigt – Autorenfassung auf der Website der FH Erfurt https://www.fh-erfurt.de/fileadmin/Dokumente/Personen/LGF/Landgraf/Morgner_et_al_2025_AFZ_Wasserrueckhalt.pdf (über Websuche gefunden).
-  Anmerkung: Autoren und Heft nach Websuche; genauer Titel (evtl. mit Untertitel „Abflusswege verstehen und steuern“), Band und Seiten nicht bestätigt. Fallstudie Luthersgrund und Schlauchental bei Ruhla (Masterarbeit, GIS-Modelle).
-  Suche: `Morgner Pape Landgraf 2025 AFZ-DerWald 15 Wasserrückhalt im Wald Ruhla` · Kennung: `morgner-2025-wasserrueckhalt-wald`
+- **Chen, Mufeng; Jomaa, Seifeddine; Lausch, Angela; Beudert, Burkhard; Ghaffar, Salman; Jia, Wenhao; Rode, Michael (2024):** Impact of Forest Dieback on Hydrology and Nitrogen Export Using a New Dynamic Water Quality Model. *Water Resources Research*, Heft 60, e2024WR037341.
+  DOI [10.1029/2024WR037341](<https://doi.org/10.1029/2024WR037341>) · freie Fassung <https://doi.org/10.1029/2024WR037341>
+  Hindernis: frei, von Hand abrufbar (Open Access (CC BY 4.0) laut Crossref; nicht abgerufen, da Verlagsseiten (Wiley) automatisierte Abrufe sperren). Wofür: Gemessene und modellierte Wirkung großflächigen Waldsterbens (Bayerischer Wald, Große Ohe, fast 60 % Waldverlust) auf Abfluss und Stickstoffaustrag; Vergleichsfall für Thüringer Kalamitätsgebiete in Talsperren-Einzugsgebieten.
+  Nachweis: verifiziert – Crossref-Metadaten zu DOI 10.1029/2024WR037341.
+  Anmerkung: Angabe „fast 60 % Waldverlust“ aus einem UFZ-Vortrag 2024, nicht aus dem Artikel geprüft.
+  Suche: `Chen Jomaa Rode 2024 Water Resources Research forest dieback nitrogen export Große Ohe` · Kennung: `chen-2024-waldsterben-stickstoffexport-modell`
 
 ### Störungen: Käfer, Sturm, Dürre, Klima
 

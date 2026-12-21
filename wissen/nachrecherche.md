@@ -656,7 +656,7 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 
 ## Aus der Recherche Wasser und Landschaft (20.12.2026)
 
-- Gemessene Grundwasseranhebung nach Grabenverschluss auf Mineralboden (bisher nur modelliert); Studie zum Wasserrückhalt bei Ruhla (AFZ 15/2025) nicht frei zugänglich.
+- Gemessene Grundwasseranhebung nach Grabenverschluss auf Mineralboden (bisher nur modelliert). (Die Studie zum Wasserrückhalt bei Ruhla ist inzwischen als frei zugängliche Masterarbeit ausgewertet, siehe Abschnitt vom 21.12.2026.)
 - Kosten je Stau bzw. Plombe und für den Totalrückbau von Schotterwegen.
 - Wie viele Tage Überstau Fichte und Buche aushalten; Torfmoos-Zeitreihen nach Vernässung im Mittelgebirge.
 - Emissionsfaktoren entwässerter Waldmoore widersprechen sich (2,6 bis 26,6 t je Hektar und Jahr je nach Quelle und Einheit).
@@ -873,4 +873,14 @@ Eine Bestandsprüfung hat neun Werke gefunden, die nicht oder nur in Teilen ausg
 - **Noch nicht eingetragen:** die Urteile zum Holzmarkt-Block in den Praxisstimmen; zwölf dort neu erfasste und neun berichtigte Behauptungen sind noch ungeprüft.
 - **Gemeldet, nicht geprüft:** Seitenangabe zu −16 % Fichte im Eintrag zur Bundeswaldinventur (vermutlich S. 34 statt 42–43); Seitenangabe der Befallsmerkmale in einem Steckbrief (S. 10 statt 9).
 - **Nicht prüfbar:** 20 Fälle (unveröffentlichte Betriebsunterlagen, fehlende Statistik, nicht frei lesbare Studien); Liste im Haupteintrag des Faktenchecks.
+
+## Nach der Recherche zum Wasserrückhalt im Wald (21.12.2026)
+
+Sechs neue Einträge unter `wasser-landschaft/`, 57 Quellensteckbriefe, 162 Kennzahlen (33 davon Schätzungen; viele belegte Werte sind Modellwerte).
+
+- **Berichtigt:** Die bayerische Auswertung zum Hochwasserschutz stützt nicht, dass Entwässerung Hochwasserspitzen mindert; sie räumt es nur ein (Fundstelle S. 18 statt 17). Zuständigkeit für Gewässer zweiter Ordnung im Überblickseintrag (Landkreis, nicht Landesamt).
+- **Nicht belegt:** Wasserhaushalt von Dauer- und Plenterwald gegenüber Altersklassenwald; gemessene Wirkung von Mulden, Querabschlägen und Grabenverschluss auf Mineralboden; Lebensdauer von Holzbarrieren; Bremswirkung liegenden Totholzes am Hang; Wirkung von Keylines; für Thüringen Grundwasserneubildung unter Wald nach Region, Länge der Waldgräben, Verfahrensdauern und Gebühren.
+- **Streitstände:** Erholung des Wasserhaushalts nach Kahlfläche (4 Jahre gegen 15–25 Jahre); Abflussspitzen nach Kalamität; Wirkung der Rückegassen auf Parzelle und im Gebiet; Rigolen; Kombination der Förderprogramme für dieselbe Maßnahme.
+- **Rechtlich offen:** Begriff der „untergeordneten Bedeutung“ eines Grabens; Einordnung eines Grundwasserstaus in einem ausgenommenen Graben; Nachfolge der Bundesprogramme nach 2026.
+- **Für die Module (Code unverändert):** Interzeption und Sickerung nach Baumart, Abflussbeiwerte, Versickerung auf Wegen und Fahrspuren, Mindestvolumen für wirksamen Rückhalt, Stückkosten der Maßnahmen, Genehmigungswege.
 
