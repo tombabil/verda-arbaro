@@ -4,7 +4,7 @@ thema: medien
 status: offen
 stand: 2026-12-21
 geltung: Deutschland (Beispiele überwiegend Rheinland-Pfalz, Bayern, Siegerland); Bezug Thüringen über die Wissensbasis
-quellen: [waldakademie-2022-video-wald-gekauft, fnr-2026-video-kleinprivatwald-mobilisierung, agdw-2024-video-benchmarking-zusammenschluesse, agdw-2026-video-masterclass-wbw, forst-erklaert-2026-video-rueckepferde, forst-erklaert-2022-video-forstwirtschaft-1x1, forst-erklaert-2026-video-verkehrssicherung, daub-2026-durchforstet-09-brennholz, dauerwald-kanal-2024-video-dauerwald-kleinwald, waldakademie-2026-youtube, agdw-2026-youtube, forst-erklaert-2026-youtube, fnr-2026-youtube-tagungsbeitraege, daub-2026-durchforstet-podcast, bgh-2012-vi-zr-311-11, bwaldg-2021, thuerwaldg-2026-amtlich, thuer-5-dvo-waldg-2014, thuer-7-dvo-waldg-1999, runkel-2022-pferderueckung, brieger-2021-rueckepferd-vorrueckeraupe, lwf-2017-merkblatt-38-feinerschliessung, pefc-2020-d-1002-1-standards, thueringenforst-2018-mi-ettersberg-rueckepferde, tmuenf-2025-frl-forst, sgb-vii-2026, svlfg-2025-satzung-57-nachtrag, svlfg-2026-beitrag-lbg-2025, svlfg-2026-merkblatt-selbstwerber, svlfg-2017-vsg-4-3, bjagdg-2026, grstg-2026, bewg-2026, tls-2026-realsteuervergleich-2025, thuerwg-2026-gewaesserunterhaltung, thueringenforst-geschaeftsberichte-2015-2024, pefc-thueringen-2025-waldbericht, ffk-gotha-2024-bwi4-thueringen, tfz-2026-scheitholzpreise, dpa-2026-brennholz-thueringen, thueringenforst-2026-brennholz, hastreiter-2024-tbn-kleinprivatwald-bayern, lwf-2025-merkblatt-10-hackschnitzel, lwf-2025-tbn-kleinprivatwald-2024, wbw-2021-anpassung-klimawandel, vor-2015-eingefuehrte-baumarten, thueringenforst-2026-herkunftsempfehlungen, ndr-2026-63-hektar-79-wald, zeit-2021-hinter-der-geschichte-waldbesitzer, peter-und-der-wald-2025-privatwald, peter-und-der-wald-2024-wir-kaufen-einen-wald, bmel-2024-bwi4-broschuere, feil-2019-privatwaldeigentuemer, lwf-2024-merkblatt-12-energieinhalt-holz]
+quellen: [waldakademie-2022-video-wald-gekauft, fnr-2026-video-kleinprivatwald-mobilisierung, agdw-2024-video-benchmarking-zusammenschluesse, agdw-2026-video-masterclass-wbw, forst-erklaert-2026-video-rueckepferde, forst-erklaert-2022-video-forstwirtschaft-1x1, forst-erklaert-2026-video-verkehrssicherung, daub-2026-durchforstet-09-brennholz, dauerwald-kanal-2024-video-dauerwald-kleinwald, waldakademie-2026-youtube, agdw-2026-youtube, forst-erklaert-2026-youtube, fnr-2026-youtube-tagungsbeitraege, daub-2026-durchforstet-podcast, bgh-2012-vi-zr-311-11, bwaldg-2021, thuerwaldg-2026-amtlich, thuer-5-dvo-waldg-2014, thuer-7-dvo-waldg-1999, runkel-2022-pferderueckung, brieger-2021-rueckepferd-vorrueckeraupe, lwf-2017-merkblatt-38-feinerschliessung, pefc-2020-d-1002-1-standards, thueringenforst-2018-mi-ettersberg-rueckepferde, tmuenf-2025-frl-forst, sgb-vii-2026, svlfg-2025-satzung-57-nachtrag, svlfg-2026-beitrag-lbg-2025, svlfg-2026-merkblatt-selbstwerber, svlfg-2017-vsg-4-3, bjagdg-2026, grstg-2026, bewg-2026, tls-2026-realsteuervergleich-2025, thuerwg-2026-gewaesserunterhaltung, thueringenforst-geschaeftsberichte-2015-2024, pefc-thueringen-2025-waldbericht, ffk-gotha-2024-bwi4-thueringen, tfz-2026-scheitholzpreise, dpa-2026-brennholz-thueringen, thueringenforst-2026-brennholz, hastreiter-2024-tbn-kleinprivatwald-bayern, lwf-2025-merkblatt-10-hackschnitzel, lwf-2025-tbn-kleinprivatwald-2024, wbw-2021-anpassung-klimawandel, vor-2015-eingefuehrte-baumarten, thueringenforst-2026-herkunftsempfehlungen, ndr-2026-63-hektar-79-wald, zeit-2021-hinter-der-geschichte-waldbesitzer, peter-und-der-wald-2025-privatwald, peter-und-der-wald-2024-wir-kaufen-einen-wald, bmel-2024-bwi4-broschuere, feil-2019-privatwaldeigentuemer, lwf-2024-merkblatt-12-energieinhalt-holz, fnr-2025-video-3d-forsteinrichtung, stmelf-2012-fer-koew, klemmt-2004-silva, biber-2026-feneu, gdi-th-2026-metadaten-geobasisdaten]
 ---
 
 # Praxisstimmen – Kleinprivatwald-Alltag
@@ -12,6 +12,8 @@ quellen: [waldakademie-2022-video-wald-gekauft, fnr-2026-video-kleinprivatwald-m
 ## Kurzfassung
 
 Dieser Eintrag gibt Praxis- und Verbandsmeinungen aus Videos und einem Podcast wieder. Er ist kein Beleg; wo die Wissensbasis schriftliche Quellen hat, steht der Abgleich unten. Die acht ausgewerteten Beiträge behandeln den Alltag kleiner Waldbesitzer: Pflichten nach dem Kauf, Verkehrssicherung, Holzernte mit Pferd und Maschine, Brennholz, forstwirtschaftliche Zusammenschlüsse und die Verbandssicht auf ein Gutachten des Wissenschaftlichen Beirats für Waldpolitik. Die Rechtsaussagen zur Verkehrssicherung stimmen im Kern mit der Wissensbasis überein. Zwei Vereinfachungen sind aber für Thüringen irreführend: dass es keine Bewirtschaftungspflicht gebe und dass man aus der Jagdgenossenschaft einfach austreten könne. Beim Rückepferd bestätigen die Praktiker die schriftlichen Quellen zu Einsatzgrenzen und Bestandesschonung. Ihre Aussage, das Pferd sei in passenden Fällen nicht teurer als die Maschine, deckt sich nicht mit den gelesenen Studien. Verband und Zusammenschlüsse (FNR-Vortrag, AGDW) betonen Beratung und Zusammenschlüsse als Schlüssel zur Mobilisierung des Kleinprivatwalds. In Thüringen nimmt die Zahl der Forstbetriebsgemeinschaften seit Jahren ab. Die Brennholzfolge eines Forstunternehmens ist überwiegend Werbung; ihre Maßangaben sind nicht belegt.
+
+**Ergänzung Runde 4:** Ein Auftragsvideo der Fachagentur Nachwachsende Rohstoffe (FNR), moderiert vom Kanal „Forst erklärt“, stellt die **Forsteinrichtung** und ein gefördertes Forschungsprojekt zur 3D-Inventur mit Drohne und Laserscanner vor. Auch das ist Praxis- und Projektmeinung, kein Beleg. Gezeigt werden die klassische Stichprobeninventur (Winkelzählprobe, Höhenmesser, Kluppe) und ihre Grenzen in strukturreichen Mischwäldern; der Projektleiter begründet die Digitalisierung mit Fehlern der Ertragstafelschätzung, veralteten Stichtagsdaten und Fachkräftemangel. Die Grundzüge der Forsteinrichtung und die Kritik an Ertragstafeln für strukturreiche Wälder stimmen mit der Wissensbasis überein; die genannten Flächenleistungen und Genauigkeiten sind nicht belegt. Für Kleinprivatwald ist das Thema nur mittelbar wichtig: In Thüringen braucht erst Privatwald über 50 ha einen vereinfachten Betriebsplan, und Laserscan-Höhenmodelle gibt es dort bereits kostenlos als offene Daten.
 
 ## Grundlagen: was ausgewertet wurde
 
@@ -21,6 +23,11 @@ Dieser Eintrag gibt Praxis- und Verbandsmeinungen aus Videos und einem Podcast w
 - Der Kanal-Hintergrund steht in der Medienübersicht (`medien/medien-uebersicht.md`) und in den Kanal-Steckbriefen [waldakademie-2026-youtube], [fnr-2026-youtube-tagungsbeitraege], [agdw-2026-youtube], [forst-erklaert-2026-youtube], [daub-2026-durchforstet-podcast].
 - Das Video „Lohnt sich der Dauerwald für Kleinwaldbesitzer?“ gehört thematisch hierher, ist aber im Eintrag `medien/praxisstimmen-dauerwald.md` ausgewertet [dauerwald-kanal-2024-video-dauerwald-kleinwald].
 - Die AGDW-Masterclass handelt von unterstützter Migration von Baumarten, nicht vom Alltag im Kleinprivatwald. Sie ist hier als Beispiel für die Verbandssicht auf Beiratsgutachten aufgenommen; die Untertitelspur endet mit der ersten Diskussionsfrage.
+
+**Ergänzung Runde 4:**
+- Ein weiteres Video [fnr-2025-video-3d-forsteinrichtung] (veröffentlicht 08.01.2025, rund 12 Minuten), Kanal der FNR [fnr-2026-youtube-tagungsbeitraege], moderiert vom Kanal „Forst erklärt“ [forst-erklaert-2026-youtube]. Text: Untertitelspur der Plattform (automatisch erzeugt), abgerufen am 21.12.2026. Das Video war in Runde 2 ausgewählt, aber damals nicht beschaffbar.
+- Erkennungsfehler: Fachwörter sind teils verstümmelt („leider Scanner“ für Laserscanner, „bitterlichichtstab“ für Bitterlich-Stab); der Name des Projektprofessors und die Institution der gezeigten Inventurplattform sind unsicher erkannt.
+- Schieflage: Projektträger stellt ein eigenes gefördertes Projekt vor; Kosten, Datenschutz und Grenzen der Methode für kleine Flächen kommen nicht vor. Das Video zielt auf Forstbetriebe, nicht auf Kleinwaldbesitzer.
 
 ## Übersicht der ausgewerteten Videos und Folgen
 
@@ -34,6 +41,9 @@ Dieser Eintrag gibt Praxis- und Verbandsmeinungen aus Videos und einem Podcast w
 | Fällen Förster nur Bäume? Das 1x1 der Forstwirtschaft | Forest explained (Forst erklärt) | https://www.youtube.com/watch?v=1Xv-2JtBRCY | 10.02.2022 | Moderator, Förster (Landesforsten RLP) | Kooperation mit Landesforstbetrieb | [forst-erklaert-2022-video-forstwirtschaft-1x1] |
 | Wer ist Schuld, wenn Dich im Wald ein Baum erschlägt? | Forest explained (Forst erklärt) | https://www.youtube.com/watch?v=Uj1yI4UyLCk | 09.05.2026 | Moderator, Förster (Landesforsten RLP, Nationalpark Hunsrück-Hochwald) | Kooperation mit Landesforstbetrieb | [forst-erklaert-2026-video-verkehrssicherung] |
 | Durchforstet #9 Brennholz: Was wirklich wichtig ist | Durchforstet (Gebrüder Daub) | https://feed.podbean.com/durchforstet/feed.xml | 29.10.2026 | Forstunternehmer, Moderatorin aus dem Unternehmen | Forstunternehmen verkauft Brennholz; Folge mit Eigenwerbung | [daub-2026-durchforstet-09-brennholz] |
+| 3D-Forsteinrichtung mit Drohne und Scanner – SmartForestInventory (Runde 4) | Fachagentur Nachwachsende Rohstoffe (FNR), Moderation Forst erklärt | https://www.youtube.com/watch?v=srGUVi4A1jQ | 08.01.2025 | Moderator (Forst erklärt), FNR-Mitarbeiterin, Forsteinrichterin, Drohnen-Auswerter, Projektprofessor (Name unsicher) | Projektträger des Bundes wirbt für gefördertes Forschungsprojekt; Lager: staatliche Forschung | [fnr-2025-video-3d-forsteinrichtung] |
+
+*Die letzte Zeile der Tabelle ist die Ergänzung Runde 4.*
 
 ## Positionen nach Lager
 
@@ -76,6 +86,14 @@ Ergänzung Runde 3; ausführlich im Eintrag `medien/praxisstimmen-holzmarkt-wald
 - Ein Journalist mit geerbtem Kleinwald in Brandenburg beschreibt Kleinwald für die meisten Besitzer als „Minusgeschäft“ (Versicherung, Berufsgenossenschaft, Fahrten); Holz verkauft er über seine Forstbetriebsgemeinschaft [zeit-2021-hinter-der-geschichte-waldbesitzer, 0:05; 14:33–16:10].
 - Peter Wohlleben beschreibt Erbengemeinschaften und schmale Realteilungsstreifen als typische Hemmnisse und wirft staatlichen Forstverwaltungen Übergriffe im Kleinprivatwald vor; die genannten Fälle sind anonymisiert und nicht überprüfbar [peter-und-der-wald-2025-privatwald, 17:55–20:06; 22:41–33:28]. Seine Kaufempfehlungen (Lage abseits von Straßen und Bebauung, keine Pflegeeingriffe) folgen dem Leitbild der Waldakademie oben [peter-und-der-wald-2024-wir-kaufen-einen-wald, 7:56–8:29; 13:38–14:39].
 
+### Staatliche Forschungsförderung: digitale Forsteinrichtung (Runde 4)
+
+- Forsteinrichtung soll sichern, dass nicht mehr genutzt wird als nachwächst; dazu werden auf repräsentativen Probepunkten Höhe, Durchmesser und Grundfläche gemessen und hochgerechnet [fnr-2025-video-3d-forsteinrichtung, 2:15–4:29].
+- In einschichtigen Reinbeständen sei das einfach, in den heute angestrebten strukturreichen Mischwäldern stoße das klassische Verfahren an Grenzen [fnr-2025-video-3d-forsteinrichtung, 4:29–5:37; 8:55].
+- Drohnen mit Kamera und Laserscanner lieferten Geländemodell, Kronenhöhenmodell und Einzelbaumhöhen; den Brusthöhendurchmesser liefere nur der Scanner am Boden [fnr-2025-video-3d-forsteinrichtung, 7:47–8:55]. Die Flächenleistung der Drohne sei ein Vielfaches der eines Forsteinrichters (Werte im Video genannt) [fnr-2025-video-3d-forsteinrichtung, 5:37].
+- Der Projektprofessor (Name unsicher) hält die klassische Inventur wegen Schätzfehlern der Ertragstafeln, veralteter Stichtagsdaten und Fachkräftemangels für überholt und will einen „digitalen Zwilling“ für Holz, Wasser, Naturschutz und Risiko [fnr-2025-video-3d-forsteinrichtung, 9:28–10:36].
+- Interessenlage: Projektträger und geförderte Forschung stellen ihr eigenes Projekt vor; Kosten und Nutzen für kleine Betriebe werden nicht angesprochen.
+
 ## Faustregeln der Praktiker
 
 - Vor dem Kauf prüfen, ob Bäume an öffentliche Straßen oder Bebauung grenzen; dort entstehen Kontrollpflichten und Kosten [waldakademie-2022-video-wald-gekauft, 3:19]. Schriftlich belegt: Der BGH verlangt an öffentlichen Straßen und gegenüber Nachbarn Sicherung im Rahmen des forstlich Möglichen [bgh-2012-vi-zr-311-11, Rn. 16]; siehe `recht/bund/verkehrssicherungspflicht-wald.md`.
@@ -90,6 +108,10 @@ Ergänzung Runde 3; ausführlich im Eintrag `medien/praxisstimmen-holzmarkt-wald
 - Bei Pflanzgut immer die Herkunft dokumentieren, nicht nur den Lieferanten [agdw-2026-video-masterclass-wbw, 18:08]. Belegt als Empfehlung von ThüringenForst [thueringenforst-2026-herkunftsempfehlungen, S. 8]; siehe `waldbau/herkunftswahl-vermehrungsgut-thueringen.md`.
 - Unbekannte Baumarten nur in kleinen Praxisanbauten mit heimischer Vergleichsart und Dokumentation versuchen [agdw-2026-video-masterclass-wbw, 24:44–25:16]. Belegt: Der Beirat warnte schon 2021 vor ungeprüften Praxisanbauten und will nur Versuche mit Mindestdesign fördern [wbw-2021-anpassung-klimawandel, S. 82, S. 130]; siehe `klima-schaeden/nichtheimische-baumarten.md`.
 
+**Ergänzung Runde 4:**
+- Für eine Bestandsinventur genügen repräsentative Probepunkte, je nach Fläche etwa zehn, die auf den Bestand hochgerechnet werden [fnr-2025-video-3d-forsteinrichtung, 4:29]. Teilweise belegt: Stichprobenverfahren und Mindestdichten (bayerische Richtlinie, ab 500 ha) in `betrieb/forstliche-planung-forsteinrichtung.md` [stmelf-2012-fer-koew, Nr. 2.1.2.9.2]; eine Regel „zehn Punkte“ für kleine Bestände ist nicht belegt.
+- Gräben und Wege unter dem Kronendach im Geländemodell aus Laserscanning suchen [fnr-2025-video-3d-forsteinrichtung, 7:47]. Belegt als verfügbare Datengrundlage: Thüringer DGM aus Laserscanning als offene Daten, `geodaten/hoehenmodelle-dgm-dom-thueringen.md` [gdi-th-2026-metadaten-geobasisdaten, Abstracts DGM und DOM].
+
 ## Streitpunkte
 
 - **Kosten des Rückepferds.** Der Förster im Video hält das Pferd in passenden Beständen für gleich teuer oder günstiger [forst-erklaert-2026-video-rueckepferde, 7:30]. Die gelesenen Studien finden das Pferdeverfahren teurer, je nach Systemgrenze deutlich [brieger-2021-rueckepferd-vorrueckeraupe, Tab. 1 S. 61; runkel-2022-pferderueckung, Tab. 1 S. 14]. Derselbe Förster sagt am Ende, meist sei man auf Maschinen angewiesen [forst-erklaert-2026-video-rueckepferde, 10:21]. Der Zuschauerkommentar zu Beginn, Maschinen zerstörten den Boden und das Pferd solle viel häufiger eingesetzt werden, steht als Gegenposition im Raum [forst-erklaert-2026-video-rueckepferde, 0:00].
@@ -98,6 +120,9 @@ Ergänzung Runde 3; ausführlich im Eintrag `medien/praxisstimmen-holzmarkt-wald
 - **Brennholz und Klima.** Forst erklärt nennt Brennholz aus heimischen Wäldern nachhaltiger als Braunkohle [forst-erklaert-2022-video-forstwirtschaft-1x1, 10:30]. Der Forstunternehmer betont, beim Verbrennen werde das gespeicherte CO2 sofort frei, darum gehöre nur Restholz in den Ofen [daub-2026-durchforstet-09-brennholz, 9:57]. Beide wollen keine Konkurrenz zum Bauholz; der Unterschied liegt in der Betonung.
 - **Unterstützte Migration.** Innerhalb des Beirats stehen Vorsicht aus Naturschutzsicht [agdw-2026-video-masterclass-wbw, 36:31–41:33] und der Wunsch nach rechtssicheren Positivlisten [agdw-2026-video-masterclass-wbw, 54:31] nebeneinander. Die AGDW betont am Ende vor allem die Absage an pauschale Verbote [agdw-2026-video-masterclass-wbw, 1:03:18]. Die Wissensbasis führt die Frage als umstritten (`klima-schaeden/nichtheimische-baumarten.md`).
 - **Leitbild des Kleinwaldbesitzers (Runde 3).** Der Nebenerwerbslandwirt und der Journalist sehen den Kleinwald als bewirtschaftete Fläche im Zusammenschluss [ndr-2026-63-hektar-79-wald, 7:47–8:20; zeit-2021-hinter-der-geschichte-waldbesitzer, 14:33–16:10]; Wohlleben rät Käufern weiterhin, möglichst wenig einzugreifen [peter-und-der-wald-2024-wir-kaufen-einen-wald, 13:38–14:39].
+
+**Ergänzung Runde 4:**
+- **Messen oder schätzen?** Das FNR-Projekt hält die klassische Inventur mit Ertragstafelschätzung für fehlerbehaftet und will flächig scannen [fnr-2025-video-3d-forsteinrichtung, 9:28–10:02]. Im Runde-1-Video derselben Moderation gilt das Forsteinrichtungswerk noch selbstverständlich als Planungsgrundlage [forst-erklaert-2022-video-forstwirtschaft-1x1, 1:41]. Beides schließt sich nicht aus; offen ist, ob sich die neue Technik für kleine Flächen lohnt.
 
 ## Abgleich mit der Wissensbasis
 
@@ -137,6 +162,12 @@ Ergänzung Runde 3; ausführlich im Eintrag `medien/praxisstimmen-holzmarkt-wald
 | Ein Schüttraummeter Brennholz sind 0,7 Raummeter | [daub-2026-durchforstet-09-brennholz, 16:59] | `verfahren/energieholz-hackschnitzel.md` [lwf-2025-merkblatt-10-hackschnitzel, S. 2] (Srm nur für Hackschnitzel) | **teilweise** (1 Srm ≈ 0,7 Rm Meterscheite, aber ≈ 0,6 Rm geschichtete 33-cm-Scheite [lwf-2024-merkblatt-12-energieinhalt-holz, S. 2]); **Faktencheck:** stimmt unter Bedingungen (FC-K16) |
 | Herkunft von Pflanzgut oft nicht dokumentiert, muss dokumentiert werden | [agdw-2026-video-masterclass-wbw, 18:08] | `waldbau/herkunftswahl-vermehrungsgut-thueringen.md` [thueringenforst-2026-herkunftsempfehlungen, S. 8] | **bestätigt** (als Empfehlung) |
 | Douglasie in Buchenwäldern kaum Ausbreitungsrisiko, über Mischung steuerbar | [agdw-2026-video-masterclass-wbw, 45:31] | `klima-schaeden/nichtheimische-baumarten.md` [wbw-2021-anpassung-klimawandel, S. 82, S. 110]; [vor-2015-eingefuehrte-baumarten, S. 21–23] | **teilweise** (Beirat 2021: geringes, steuerbares Risiko; BfN-Liste abweichend, Status umstritten); **Faktencheck:** umstritten (FC-B01) |
+| Ergänzung Runde 4: Forsteinrichtung misst regelmäßig auf Stichprobenpunkten und rechnet hoch | [fnr-2025-video-3d-forsteinrichtung, 2:48–4:29] | `betrieb/forstliche-planung-forsteinrichtung.md` [stmelf-2012-fer-koew, Nr. 2.1.2.9; thuerwaldg-2026-amtlich, § 20 Abs. 1–2] | **bestätigt** (Thüringen: zehnjährige Betriebspläne, Privatwald erst über 50 ha mit vereinfachtem Plan); **Faktencheck:** noch nicht geprüft |
+| Ergänzung Runde 4: Nicht mehr Bäume fällen als nachwachsen | [fnr-2025-video-3d-forsteinrichtung, 2:15] | `oekonomie/zuwachs-und-nutzung-bwi4.md` [ffk-gotha-2024-bwi4-thueringen, S. 10] | **teilweise** (Grundsatz anerkannt; in Thüringen 2012–2022 wegen Schadholz übernutzt); **Faktencheck:** stimmt unter Bedingungen (FC-A14), gleiche Behauptung aus Runde 1 |
+| Ergänzung Runde 4: Ertragstafelschätzungen sind für strukturreiche Wälder fehleranfällig | [fnr-2025-video-3d-forsteinrichtung, 9:28] | `waldbau/wachstumsmodelle-ertragstafeln.md` [klemmt-2004-silva, S. 38; biber-2026-feneu, S. 26] | **bestätigt** (Entwickler von Waldwachstumsmodellen halten Ertragstafeln für statisch und für strukturreiche Wälder immer weniger geeignet); **Faktencheck:** noch nicht geprüft |
+| Ergänzung Runde 4: Aus Laserscanning lässt sich ein Geländemodell mit Gräben und Wegen unter den Kronen ableiten | [fnr-2025-video-3d-forsteinrichtung, 7:47] | `geodaten/hoehenmodelle-dgm-dom-thueringen.md` [gdi-th-2026-metadaten-geobasisdaten, Abstracts DGM und DOM] | **bestätigt** (für Thüringen landesweit als offene Daten aus Flugzeug-Laserscanning); **Faktencheck:** noch nicht geprüft |
+| Ergänzung Runde 4: Drohne digitalisiert etwa 100 ha je Stunde, ein Forsteinrichter 30–40 ha am Tag | [fnr-2025-video-3d-forsteinrichtung, 5:37] | nicht behandelt | **unbelegt**; **Faktencheck:** noch nicht geprüft |
+| Ergänzung Runde 4: Handgeführter Laserscanner liefert zentimetergenaue Daten einschließlich Brusthöhendurchmesser und Baumart | [fnr-2025-video-3d-forsteinrichtung, 8:55–11:08] | nicht behandelt | **unbelegt**; **Faktencheck:** noch nicht geprüft |
 
 *Faktencheck-Vermerke: Einträge FC-A bis FC-P in den Teilen der Runden 1–2, FC-Q bis FC-W in den Teilen der Runde 3; Übersicht in `praxisbehauptungen-im-faktencheck.md`.*
 
@@ -155,6 +186,12 @@ Ergänzung Runde 3; ausführlich im Eintrag `medien/praxisstimmen-holzmarkt-wald
 11. Schädlinge und Pilze in eingeführten Saatgutpartien [agdw-2026-video-masterclass-wbw, 33:07]. Zu suchen: die zitierte Untersuchung über die Beiratsstellungnahme. → **Faktencheck:** stimmt (FC-I25, `praxisbehauptungen-im-faktencheck-waldschutz-und-klima.md`).
 12. Erfolg der Pflicht zur Borkenkäferbekämpfung in den Dürrejahren [waldakademie-2022-video-wald-gekauft, 6:05]. Zu suchen: Waldschutzberichte der Versuchsanstalten, für Thüringen das Forstliche Forschungs- und Kompetenzzentrum Gotha. → **Faktencheck:** stimmt unter Bedingungen (FC-C02, `praxisbehauptungen-im-faktencheck-schutz-und-recht.md`).
 
+**Ergänzung Runde 4:**
+
+13. Eine Drohne mit Laserscanner schaffe etwa 100 ha je Stunde, ein Forsteinrichter 30–40 ha am Tag [fnr-2025-video-3d-forsteinrichtung, 5:37]. Zu suchen: Projektberichte von SmartForestInventory (FNR-Projektdatenbank), Leistungswerte der Forsteinrichtung (Thüringer Ausschreibungen in `betrieb/forstliche-planung-forsteinrichtung.md`). → **noch nicht geprüft**.
+14. Handgeführte Laserscanner erfassten eine Million Punkte je Sekunde und lieferten zentimetergenaue Bestandsdaten; die Baumart sei künftig aus der Rindenstruktur bestimmbar [fnr-2025-video-3d-forsteinrichtung, 8:55–11:08]. Zu suchen: Validierungsstudien zu terrestrischem und mobilem Laserscanning im Wald. → **noch nicht geprüft**.
+15. Die klassische Forsteinrichtung leide unter gerichteten und ungerichteten Fehlern der Ertragstafelschätzung und unter Fachkräftemangel [fnr-2025-video-3d-forsteinrichtung, 9:28–10:02]. Zu suchen: Methodenvergleiche Ertragstafel gegen Stichprobeninventur; Personalstatistik der Landesforstverwaltungen. → **noch nicht geprüft**.
+
 ## Bedeutung für Waldbesitzer
 
 - Für den Kauf: Lage an Straßen, Häusern und Erholungseinrichtungen prüfen; dort entstehen Pflichten, im Bestandesinneren und an Waldwegen grundsätzlich nicht. Das bestätigen Praktiker und Rechtsprechung.
@@ -162,6 +199,9 @@ Ergänzung Runde 3; ausführlich im Eintrag `medien/praxisstimmen-holzmarkt-wald
 - Für Fragen zur Baumkontrolle und zur Holzernte ist die kostenlose Beratung durch ThüringenForst die erste Adresse; eine Forstbetriebsgemeinschaft kann Holzverkauf und Unternehmereinsatz bündeln und senkt den Beförsterungsbeitrag.
 - Rückepferde sind eine Option für schwaches Holz und bodenschonende Arbeit, aber kein Kostenvorteil nach den schriftlichen Quellen; die Thüringer Förderung dafür ist bis Ende 2026 befristet [tmuenf-2025-frl-forst, Anlage 1 S. 31].
 - Brennholz-Angaben von Anbietern (Raummaß, Heizwert) sind Verkaufsargumente; beim Kauf nach Rm oder Srm die Messweise vorher klären.
+
+**Ergänzung Runde 4:**
+- Für Kleinwaldbesitzer in Thüringen ist eine Forsteinrichtung keine Pflicht (erst Privatwald über 50 ha braucht einen vereinfachten Betriebsplan). Einen ersten Überblick über Bestandeshöhen, Gräben und Wege liefern die kostenlosen Thüringer Höhenmodelle (`geodaten/hoehenmodelle-dgm-dom-thueringen.md`); Drohnen- und Scannerinventuren sind Forschungs- und Großbetriebsthema.
 
 ## Bedeutung für die Simulation
 
@@ -171,6 +211,9 @@ Ergänzung Runde 3; ausführlich im Eintrag `medien/praxisstimmen-holzmarkt-wald
 - Die Mobilisierungsfrage (Zeitmangel, Information, Vertrauen) könnte als Spielmechanik dienen; dafür fehlen belegte Verhaltensdaten zu Waldeigentümern.
 - Brennholz-Umrechnungen (Rm, Srm, Fm) dürfen erst verwendet werden, wenn sie schriftlich belegt sind.
 
+**Ergänzung Runde 4:**
+- Die Inventur könnte als Spieleraktion mit Genauigkeit und Kosten abgebildet werden: Schätzung nach Ertragstafel (billig, ungenau in Mischbeständen), Stichprobe (mittel) oder Fernerkundung (teuer, flächig). Kosten je Stichprobenpunkt liegen für Thüringen vor (`betrieb/forstliche-planung-forsteinrichtung.md`); Genauigkeiten der neuen Verfahren sind nicht belegt.
+
 ## Offene Fragen
 
 - Wie beurteilen Gerichte nach 2012 Bänke, Hütten und Spielplätze im Wald, und welche Kontrollintervalle verlangen sie an Straßen?
@@ -179,3 +222,8 @@ Ergänzung Runde 3; ausführlich im Eintrag `medien/praxisstimmen-holzmarkt-wald
 - Welche Ergebnisse hat das AGDW-Benchmarking der Zusammenschlüsse, und gibt es Thüringer Teilnehmer?
 - Warum sinkt die Zahl der Forstbetriebsgemeinschaften in Thüringen (Zusammenschlüsse, Auflösungen)?
 - Wie lautet die Stellungnahme des Beirats für Waldpolitik zur unterstützten Migration im Wortlaut? Sie wurde hier nur aus dem Seminar bekannt und nicht gelesen.
+
+**Ergänzung Runde 4:**
+- Welche Ergebnisse und Kosten hat das Projekt SmartForestInventory veröffentlicht, und wer ist der im Video gezeigte Projektleiter?
+- Bieten Thüringer Forstbetriebsgemeinschaften oder ThüringenForst Inventuren mit Drohne oder Scanner für Kleinprivatwald an?
+
