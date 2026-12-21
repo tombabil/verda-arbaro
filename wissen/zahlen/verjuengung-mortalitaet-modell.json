@@ -956,6 +956,61 @@
     "status": "belegt"
   },
   {
+    "id": "vm-mortalitaet-nwr-grauerle",
+    "anmerkung": "am 21.12.2026 an Tab. 3 abgelesen; Pionierart, hohe Rate auch dicker Bäume, bestes Modell mit Bestandesgrundfläche (S. 532–533); die Datensätze beginnen in der Schweiz bei 4 cm BHD, in Niedersachsen bei 7 cm.",
+    "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, Grauerle",
+    "wert": 9.1,
+    "einheit": "%/a",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "Tab. 3, S. 529",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-mortalitaet-nwr-hasel",
+    "anmerkung": "am 21.12.2026 an Tab. 3 abgelesen; Pionier-/Strauchart, hohe Rate auch dicker Stämme, bestes Modell mit Niederschlag (S. 532–533); die Datensätze beginnen in der Schweiz bei 4 cm BHD, in Niedersachsen bei 7 cm.",
+    "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, Hasel",
+    "wert": 6.7,
+    "einheit": "%/a",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "Tab. 3, S. 529",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-mortalitaet-nwr-bergkiefer",
+    "anmerkung": "am 21.12.2026 an Tab. 3 abgelesen; bestes Modell nur Zuwachs plus Niederschlag; die Datensätze beginnen in der Schweiz bei 4 cm BHD, in Niedersachsen bei 7 cm.",
+    "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, Bergkiefer",
+    "wert": 1.2,
+    "einheit": "%/a",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "Tab. 3, S. 529",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-mortalitaet-nwr-flaumeiche",
+    "anmerkung": "am 21.12.2026 an Tab. 3 abgelesen; bestes Modell mit Jahresmitteltemperatur; starker Einfluss von Größe und Zuwachs (S. 532–533); die Datensätze beginnen in der Schweiz bei 4 cm BHD, in Niedersachsen bei 7 cm.",
+    "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, Flaumeiche",
+    "wert": 1.6,
+    "einheit": "%/a",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "Tab. 3, S. 529",
+    "status": "belegt"
+  },
+  {
+    "id": "vm-mortalitaet-nwr-kornelkirsche",
+    "anmerkung": "am 21.12.2026 an Tab. 3 abgelesen; Strauchart; Modell nur Zuwachs mit quadratischem Term; die Datensätze beginnen in der Schweiz bei 4 cm BHD, in Niedersachsen bei 7 cm.",
+    "groesse": "Beobachtete jährliche Mortalität in Naturwaldreservaten, Kornelkirsche",
+    "wert": 1.8,
+    "einheit": "%/a",
+    "geltung": "Schweiz und Niedersachsen (Naturwaldreservate)",
+    "quelle": "huelsmann-2018-mortalitaetsmodelle-18-arten",
+    "fundstelle": "Tab. 3, S. 529",
+    "status": "belegt"
+  },
+  {
     "id": "vm-mortalitaet-nwr-alle",
     "groesse": "Mittlere jährliche Mortalität aller Arten ab 7 cm BHD in Naturwaldreservaten",
     "wert": 1.5,

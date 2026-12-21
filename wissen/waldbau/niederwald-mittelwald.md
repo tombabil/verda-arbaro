@@ -45,6 +45,24 @@ Vollmuth versteht den Mittelwald nicht als Zwischending zwischen Nieder- und Hoc
 - **Thüringen:** Um 1861 waren in den Thüringischen Staaten im Mittel 18,1 % des Waldes Mittelwald, ganz überwiegend reiner Buchen-Mittelwald [ebd., S. 194, Tab. 6]. In der DDR nahmen 1949 Mittel-, Nieder- und Plenterwald zusammen 2,9 % (82.795 ha) der Waldfläche ein [ebd., S. 198]. Nach BWI 3 (2012) hat Thüringen 4.194 ha Mittelwald und 602 ha Niederwald bei 516.193 ha Wald. Das ist nach Bayern (24.184 ha) und Rheinland-Pfalz (4.579 ha) die drittgrößte Mittelwaldfläche der Länder [ebd., S. 200, Tab. 7]. Es handelt sich um Strukturansprache der Inventur, nicht um aktive Bewirtschaftung.
 - **Fortbestand und Wiederaufnahme:** Wo Nutzungsrechte spät abgelöst wurden, hielt sich der Mittelwald länger, in Franken teils bis Mitte der 1980er Jahre [ebd., S. 198, 201]. Reaktivierte Naturschutz-Mittelwälder haben nach Vollmuth vier typische Probleme. Lange ungenutzte Stöcke treiben nur schwach aus; in Barterode schlugen rund 65-jährige Stöcke zwar aus, wurden aber stark verbissen [ebd., S. 401]. Zäune sind teuer. Das Oberholz ist oft ungeeignet. Für das dünne Unterholz gibt es kaum Abnehmer [ebd., S. 400–404]. Sein Fazit: Dem Mittelwald fehlt vor allem die Nachfrage nach seinen Produkten, als großflächiges Naturschutzinstrument taugt er nicht [ebd., S. 404–405].
 - **Nachwirkung in der Krautschicht:** In südniedersächsischen Kalkbuchenwäldern ist die Krautschicht umso artenärmer, je länger die Mittelwaldwirtschaft zurückliegt. Der fördernde Einfluss lässt erst nach 100 bis 130 Jahren nach; nach rund 220 Jahren ist die Artenzahl etwa halbiert [ebd., S. 365–366, 419]. Siehe `../waldtypen/waldmeister-und-kalkbuchenwald-hainich.md`.
+  - Die 99 Aufnahmen auf Muschelkalk ergeben im Mittel folgende Artenzahlen [ebd., S. 333, 336]:
+
+    | Bestand | Mittelwald aufgegeben um | Arten je Aufnahme |
+    |---|---|---|
+    | Buchenwälder mit Eichen-Hainbuchen-Arten | 1915 | 33,1 |
+    | typische Buchenwälder | 1851 | 24,2 |
+    | überführte Eichen-Hainbuchenwälder | 1919 | 38,8 |
+
+  - Als Ursachen nennt der Autor nach Literatur, dass die Buche dunkler macht und den Oberboden versauert. Am Boden kommen 1–3 % des Lichts an statt 5–20 % unter Eichen-Hainbuchenwald, und das Buchenlaub zersetzt sich langsamer [ebd., S. 340–343].
+  - Langsames Durchwachsenlassen erhält mehr Arten als rascher Umbau zur Buche [ebd., S. 336–337]. Die Daten sind eine Chronosequenz, keine echte Zeitreihe.
+- **Rückgang im Leinetalgraben (Fallstudie)** [ebd., S. 232–254]:
+  - Staats- und Stadtwald wurden überwiegend 1855–1875 umgewandelt, der Gemeindewald erst zwischen den Weltkriegen.
+  - Gemeindemittelwald: 1741 ha (1918), 767 ha (1939), nach 1945 rund 66 ha [ebd., S. 248].
+  - Nach 1945 war Buchenplenterwald das Überführungsziel. In den 1960er Jahren wurde es wieder aufgegeben: zu kompliziert, Schleimfluss nach der Dürre 1959, fallende Buchenpreise [ebd., S. 248–250].
+- **Strukturrelikte** [ebd., S. 304–315]:
+  - Kartiert wurden 47,9 km². Davon sind 1,6 % noch fast Mittelwald, 22,9 % reliktreich und 28,2 % ohne Spur.
+  - Direkte Spuren verschwinden erst nach 130–150 Jahren, das typische Bild schon nach wenigen Jahrzehnten.
+  - Reliktreiche Bestände haben mehr Habitatbäume: bis 3,6 je ha gegenüber 1,1 in spurlosen Beständen.
 
 ### Ökologie (Lichtwaldarten)
 

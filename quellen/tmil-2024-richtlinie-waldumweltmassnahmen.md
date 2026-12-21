@@ -36,4 +36,6 @@ Wortlaut der Thüringer Förderrichtlinie für Waldumweltmaßnahmen (GAP-Strateg
 
 ## Grenzen
 
-Ob 2026 noch Erstanträge angenommen werden, geht aus der Richtlinie nicht hervor. Die Fundstelle im Thüringer Staatsanzeiger ist im Dokument nicht angegeben.
+Ob 2026 noch Erstanträge angenommen werden, geht aus der Richtlinie nicht hervor. Die Fundstelle im Thüringer Staatsanzeiger ist im Dokument nicht angegeben und wurde auch bei einer Websuche nicht gefunden. Die Landesseiten (umwelt.thueringen.de, infrastruktur-landwirtschaft.thueringen.de) stellen automatischen Abrufen eine Bot-Prüfung vor; die angegebene Adresse ließ sich am 21.12.2026 deshalb maschinell nicht bestätigen, für Menschen ist der Abruf frei. Die Förderdatenbank des Bundes gibt nur Nr. 1–12 ohne die Anlagen wieder und nennt die Sätze dort fälschlich als Obergrenzen (`foerderdatenbank-2026-waldumweltmassnahmen-thueringen`).
+
+**Fassung 2025 nicht gelesen:** Nach einer Information des Waldbesitzerverbands wurde 2025 ein weiterer Fördergegenstand aufgenommen, der Verzicht auf die Nutzung von Habitatbäumen und stehendem Totholz (Laubbäume ab 35 cm BHD), mit 1,8 Mio. € Budget (`wbv-thueringen-2025-beantragung-forstfoerderung`, S. 2). Diese geänderte Fassung mit ihren Fördersätzen lag nicht vor; die Angaben hier gelten für die Fassung vom 24.01.2024.

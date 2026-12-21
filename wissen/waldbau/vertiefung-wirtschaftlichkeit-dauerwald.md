@@ -4,7 +4,7 @@ thema: waldbau
 status: umstritten
 stand: 2026-12-21
 geltung: Mitteleuropa (Deutschland, Schweiz)
-quellen: [hessenmoeller-2018-buchenplenterwald-thueringen, knoke-2010-dauerwald-oekonomie, lenk-kenk-2007-sorten-risiken-plenterwald, lenk-kenk-2007-wachstum-plenterwald, zingg-2011-warum-plentern, hanewinkel-2002-comparative-economic, rautio-2025-continuous-cover-boreal, brang-2014-close-to-nature-climate]
+quellen: [hessenmoeller-2018-buchenplenterwald-thueringen, knoke-2010-dauerwald-oekonomie, lenk-kenk-2007-sorten-risiken-plenterwald, lenk-kenk-2007-wachstum-plenterwald, zingg-2011-warum-plentern, hanewinkel-2002-comparative-economic, rautio-2025-continuous-cover-boreal, brang-2014-close-to-nature-climate, moeller-1921-dauerwaldwirtschaft]
 ---
 
 # Wirtschaftlichkeit von Dauerwald und Plenterwald im Vergleich zum Altersklassenwald
@@ -56,6 +56,12 @@ Dauerwald (Wald ohne Kahlschlag, mit stets geschlossener Bestockung und Einzelba
 ### Nordeuropa: Zins als Schlüsselgröße
 
 - Bei Fichte auf Mineralboden ist Dauerwald ab etwa 3 % Zins lohnender, wenn der Standort nicht zu wüchsig ist; unter 3 % eher Altersklassenwald. Schwedische Studien finden Dauerwald meist weniger rentabel, in Norwegen liegt sein Kapitalwert bei 2,5 % Zins bei 90–120 % des Altersklassenwaldes. Entscheidend ist der Ausgangszustand, vor allem die Durchmesserverteilung [rautio-2025-continuous-cover-boreal, Kap. 8, S. 135, 143].
+- Erntekosten [rautio-2025-continuous-cover-boreal, Kap. 6, S. 115–118]:
+  - Im Dauerwald ist jeder Eingriff etwa 10 % teurer.
+  - Über einen ganzen Zyklus fand eine schwedische Simulation rund 28 % höhere Kosten und 21 % mehr Treibstoff.
+  - Schonendes Arbeiten über Fichtenunterwuchs kostet 11–17 % Leistung.
+- Holzpreise: Einen Preisaufschlag für Dauerwaldholz gibt es nicht. Die Brettqualität ist im Mittel ähnlich, streut aber stärker [ebd., Kap. 9, S. 157–166].
+- Historisch rechnete Möller für Bärenthoren umgekehrt mit einem höheren Holzwert: 15 statt 10 Mark je fm wegen stärkerer Stämme. Das ist sein eigener Ansatz, keine Marktbeobachtung [moeller-1921-dauerwaldwirtschaft, S. 31].
 
 ### Literaturübersicht
 

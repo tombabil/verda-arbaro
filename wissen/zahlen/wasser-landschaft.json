@@ -1120,6 +1120,18 @@
     "anmerkung": "neutral 17 %, negativ 10 %; nur Castor fiber: 14 von 16 positiv"
   },
   {
+    "id": "wl-biber-stockausschlag-wildverbiss",
+    "groesse": "Anteil der Stockausschläge bevorzugter Baumarten nach Biberfraß, die von Hirschen verbissen wurden",
+    "wert": 68,
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Schottland, Biberversuch Knapdale, vier bevorzugte Arten, nach fünf Jahren (Iason et al. 2014, referiert)",
+    "quelle": "stringer-2016-biber-biodiversitaet",
+    "fundstelle": "S. 4",
+    "status": "schaetzung",
+    "anmerkung": "Untergrenze („über 68 %“). Nur 26 % der benagten Stöcke trieben überhaupt wieder aus; Erle schlecht, Esche und Weide kräftig. Hohe Schalenwilddichte kann die Erholung biberbefressener Ufergehölze verhindern."
+  },
+  {
     "id": "wl-biberteich-denitrifikation-einzugsgebiet",
     "groesse": "Nitratentfernung durch Denitrifikation in Biberteichen je km² Einzugsgebiet (nitratreiche Gewässer)",
     "spanne": [

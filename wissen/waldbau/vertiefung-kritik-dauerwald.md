@@ -74,6 +74,12 @@ Die Zahlen stehen in den Einträgen `vertiefung-gleichgewicht-plenterwald`, `ver
 
 ## Offene Fragen
 
-- Die historische Analyse von U. E. Schmidt (2009, "Wie erfolgreich war das Dauerwaldkonzept bislang", Schweiz. Z. Forstwes. 160, Heft 6) wurde nicht gelesen. Die Originalschriften zum Dauerwaldbegriff sind inzwischen teilweise gelesen (moeller-1921-dauerwaldwirtschaft, moeller-1922-dauerwaldgedanke, dazu die Gegenschrift weber-1924-dauerwaldgedanke-erwiderung); Webers erste Kritik und die Entgegnungen von Krug und Hausrath (1923) fehlen.
+- Die historische Analyse von U. E. Schmidt (2009, "Wie erfolgreich war das Dauerwaldkonzept bislang", Schweiz. Z. Forstwes. 160, Heft 6) wurde nicht gelesen. Gelesen sind inzwischen folgende Originalschriften zum Dauerwaldbegriff:
+
+- moeller-1921-dauerwaldwirtschaft, vollständig, samt Möllers Erwiderung auf Trebeljahr;
+- moeller-1922-dauerwaldgedanke;
+- die Gegenschrift weber-1924-dauerwaldgedanke-erwiderung.
+
+Trebeljahrs Kritik selbst, Webers erste Kritik und die Entgegnungen von Krug und Hausrath (1923) fehlen.
 - ~~Brang et al. (2014, Forestry 87: 492–503) zur Eignung naturnahen Waldbaus im Klimawandel konnte nicht geöffnet werden.~~ Erledigt 21.12.2026: frei zugänglich (CC BY 4.0), gelesen, Steckbrief brang-2014-close-to-nature-climate, oben eingearbeitet.
 - Petritan et al. (2009) zum Lichtbedarf von Buche, Bergahorn und Esche: inzwischen als Steckbrief petritan-2009-buche-ahorn-esche-licht vorhanden und in `licht-und-verjuengung-unter-buchenschirm.md` ausgewertet (Ahorn und Esche erst über etwa 20 % Licht im Vorteil); hier noch nicht eingearbeitet.
