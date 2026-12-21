@@ -2,9 +2,9 @@
 titel: Waldlaute außer Vögeln – Säugetiere, Lurche, Insekten, Wind und Wetter, Forstarbeit und Jagd, Schallausbreitung
 thema: arten
 status: schaetzung
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringen (Häufigkeit, Laubfrosch, Heuschrecken, Bergsingzikaden); Mitteldeutschland (Schallausbreitung Tharandter Wald, Fuchs); Mitteleuropa und übertragene Befunde aus Polen, Russland, Hessen, der Schweiz, Schweden und Slowenien
-quellen: [rusin-2021-roehrdynamik-rothirsch, dragesco-2002-rothirsch-waldwissen, dws-2026-pm-hirschbrunft, sciencedaily-2009-damhirsch-rufe, sdw-2020-tierfaltblatt-reh, reby-1999-reh-bellen, hdw-lsa-2026-rotfuchs, wwf-2021-luchs-im-revier, schmidt-2008-wolf-fortpflanzung-bialowieza, theuerkauf-2003-wolf-tagesaktivitaet, garcia-2016-wildschwein-lautrepertoire, nabu-2026-siebenschlaefer-portraet, wenger-2005-abendsegler-balzquartiere, tlug-2009-artensteckbrief-laubfrosch, hlnug-2019-artensteckbrief-grasfrosch, hlnug-2020-artensteckbrief-kreuzkroete, hlnug-2020-artensteckbrief-gelbbauchunke, franz-2021-gelbbauchunke-lwf, bobbe-2003-artensteckbrief-springfrosch, karch-2003-wasserfroesche, karch-2003-erdkroete, koehler-2009-checkliste-heuschrecken-thueringen, koehler-samietz-2006-waldgrille, koehler-harzdorf-2011-waldgrille-winter, nabu-2026-heuschrecken-beobachten, meineke-2012-bergsingzikaden, bolin-2006-vegetationsgeraeusch-wind, ziemann-2016-schallausbreitung-tharandter-wald, albert-2001-schneedecke-schall, topagrar-2022-motorsaege-laerm, poje-2019-harvester-laerm, shannon-2016-laerm-wildtiere]
+quellen: [rusin-2021-roehrdynamik-rothirsch, dragesco-2002-rothirsch-waldwissen, dws-2026-pm-hirschbrunft, sciencedaily-2009-damhirsch-rufe, sdw-2020-tierfaltblatt-reh, reby-1999-reh-bellen, hdw-lsa-2026-rotfuchs, wwf-2021-luchs-im-revier, schmidt-2008-wolf-fortpflanzung-bialowieza, theuerkauf-2003-wolf-tagesaktivitaet, garcia-2016-wildschwein-lautrepertoire, nabu-2026-siebenschlaefer-portraet, wenger-2005-abendsegler-balzquartiere, tlug-2009-artensteckbrief-laubfrosch, hlnug-2019-artensteckbrief-grasfrosch, hlnug-2020-artensteckbrief-kreuzkroete, hlnug-2020-artensteckbrief-gelbbauchunke, franz-2021-gelbbauchunke-lwf, bobbe-2003-artensteckbrief-springfrosch, karch-2003-wasserfroesche, karch-2003-erdkroete, koehler-2009-checkliste-heuschrecken-thueringen, koehler-samietz-2006-waldgrille, koehler-harzdorf-2011-waldgrille-winter, nabu-2026-heuschrecken-beobachten, meineke-2012-bergsingzikaden, bolin-2006-vegetationsgeraeusch-wind, bolin-2009-vegetationsgeraeusch-wind, ziemann-2016-schallausbreitung-tharandter-wald, albert-2001-schneedecke-schall, topagrar-2022-motorsaege-laerm, poje-2019-harvester-laerm, shannon-2016-laerm-wildtiere]
 ---
 
 # Waldlaute außer Vögeln
@@ -56,9 +56,9 @@ Spaltenschema wie in `klanglandschaft-wald.md`. Spalte Waldtyp: BU Buchen-Hallen
 | Summen von Hummeln und Bienen, Mückenschwärme | Blüten an WR, SF; AU | Apr–Sep* | Tag; Mücken Dämmerung* | – | gering | kein Beleg gelesen (offen) |
 | **Unbelebte Umwelt** | | | | | | |
 | Windrauschen Nadelbaum (Gipfel um 400 Hz) | FI, HF, KI | ganzjährig | windabhängig | – | – | [bolin-2006-vegetationsgeraeusch-wind, Aufsatz A] |
-| Windrauschen Laubbaum belaubt; kahl dünner (Gipfel um 300 und 600 Hz) | BU, EH, AU | belaubt Mai–Okt*, kahl Nov–Apr* | windabhängig | – | – | [bolin-2006-vegetationsgeraeusch-wind, Aufsatz A] |
+| Windrauschen Laubbaum belaubt (Blattrascheln um 4 kHz); kahl ohne Rascheln, dünner (Gipfel um 300 und 600 Hz) | BU, EH, AU | belaubt Mai–Okt*, kahl Nov–Apr* | windabhängig | – | – | [bolin-2006-vegetationsgeraeusch-wind, Aufsatz A]; [bolin-2009-vegetationsgeraeusch-wind, Abschnitt 3.2.2, Abb. 3] |
 | Bach (Mittelgebirgsbach), Regen auf Laub und Nadeln, Gewitter | Bachtäler (BU, FI, AU) | – | – | – | – | kein Beleg gelesen (offen) |
-| Schneeruhe (Schnee dämpft bodennahen Schall) | ALLE | Schneelage | – | – | kürzer | [albert-2001-schneedecke-schall] |
+| Schneeruhe (Schnee dämpft bodennahen Schall) | ALLE | Schneelage | – | – | kürzer | [albert-2001-schneedecke-schall, Tab. II] |
 | Frostknacken der Bäume | ALLE | strenger Frost* | Nacht* | – | – | kein Beleg gelesen (offen) |
 | **Mensch** | | | | | | |
 | Motorsäge (am Bediener 106–112 dB(A)) | ALLE | Schwerpunkt Herbst und Winter* (in Vogelschutzgebieten des Staatswaldes örtlich Auflagen ab 1. März) | Tag | – | – | [topagrar-2022-motorsaege-laerm]; Holzerntezeiten siehe `lebewelt-brutvoegel.md` |
@@ -98,7 +98,8 @@ Spaltenschema wie in `klanglandschaft-wald.md`. Spalte Waldtyp: BU Buchen-Hallen
 ### Wind, Wetter, Schnee
 
 - Nadelbäume: Strömung um Nadeln, dazu tiefe Anteile aus Ästen; Spektrumgipfel an einem Fichtenrand um 400 Hz. Belaubte Laubbäume: vor allem aneinanderschlagende Blätter; trockenes Herbstlaub vermutlich höher. Kahle Birken: Gipfel um 300 und 600 Hz [bolin-2006-vegetationsgeraeusch-wind, Aufsatz A]. Bei 5–6 m/s Wind wurden an Waldorten 47–60 dB(A) gemessen [ebd., Aufsatz B, Tab. 1].
-- Schnee dämpft bodennahen Schall stärker als andere Böden [albert-2001-schneedecke-schall].
+- Zeitschriftenfassung des Modells: Das Blattrascheln belaubter Laubbäume liegt um 4 kHz (Wert nach Fégeant übernommen) und fehlt bei unbelaubten Bäumen; deren Pegel steigt um rund 29 dB je Zehnfachung der Windgeschwindigkeit. In unbelaubten Kronen weht der Wind etwa doppelt so schnell. An sieben schwedischen Waldrändern lagen die mittleren Pegel bei 2,6–8,3 m/s zwischen 36 und 59,5 dB(A); Böen ließen sie mit 2,3–5,2 dB Standardabweichung annähernd normalverteilt schwanken [bolin-2009-vegetationsgeraeusch-wind, Abschnitt 3.2.2, Abb. 3 und 4, Tab. IV, Abb. 12]. Gemessen wurde nur an Waldrändern und auf kleinen Inseln, nicht im Bestandesinneren.
+- Schnee dämpft bodennahen Schall stärker als andere Böden: In 60 m Entfernung war der Spitzendruck eines Knalls über Schnee 3- bis 7-mal kleiner als im Sommer über Gras, der Pegel fiel mit der Entfernung steiler ab (Exponent etwa −1,8 gegenüber −1,4); in der Schmelzphase war der Unterschied gering [albert-2001-schneedecke-schall, Abschnitt II, Tab. II]. Gemessen auf einer Freifläche in Neuengland und nur für tiefe Frequenzen bis etwa 500 Hz; für den Frequenzbereich des Vogelgesangs ist die Dämpfung nicht belegt.
 - Regen, Bach, Gewitter, Frostknacken: keine gelesene Quelle (offen).
 
 ### Forstarbeit, Jagd, Verkehr
@@ -108,7 +109,7 @@ Spaltenschema wie in `klanglandschaft-wald.md`. Spalte Waldtyp: BU Buchen-Hallen
 - Eine allgemeine Brutzeitsperre für die Holzernte gibt es nicht, im Staatswald in Vogelschutzgebieten aber örtliche Auflagen ab 1. März (siehe `lebewelt-brutvoegel.md`, Abschnitt Brutzeit und Holzernte). Dass der Einschlag seinen Schwerpunkt im Winterhalbjahr hat, ist verbreitete Praxis, wurde hier aber nicht mit Zahlen belegt (offen).
 - Gesellschaftsjagden: Die Jagdzeit fast allen Schalenwilds endet in Thüringen am 15. Januar; Rehböcke dürfen auf Gesellschaftsjagden vom 16. Oktober bis 15. Januar erlegt werden (siehe `../wild-jagd/jagd-und-schonzeiten-thueringen.md`). Schüsse gehören daher von Mitte Oktober bis Mitte Januar in die Tageskulisse; Schwarzwild wird ganzjährig bejagt.
 - Rückepferd, Straße, Flugzeug: keine gelesene Quelle (offen).
-- **Lärmwirkung auf Tiere:** Landtiere reagieren nach einer Literaturübersicht ab etwa 40 dB(A); 20 % der Arbeiten fanden Wirkungen unter 50 dB(A) (Wachsamkeit, weniger Nahrungssuche, geringere Dichte, veränderte Lautgebung) [shannon-2016-laerm-wildtiere].
+- **Lärmwirkung auf Tiere:** Nach einer Übersicht über 242 Studien fanden 88 % eine Reaktion auf menschengemachten Lärm (veränderte Lautgebung, Ausweichen, Stress, Wachsamkeit, weniger Nahrungssuche, geringerer Bruterfolg). An Land wurden Reaktionen ab 40 dB (re 20 µPa) gefunden, 14 von 69 Landstudien mit Pegelangabe fanden sie unter 50 dB. Vögel reagierten ab etwa 45 dB(A), Landsäuger mit Stress und geringerer Fortpflanzung bei 52–68 dB(A) [shannon-2016-laerm-wildtiere, Abschnitte III.4 und IV, Abb. 3A, Tab. 5]. Die Messgrößen der Einzelstudien sind gemischt; die Zahlen sind eine Untergrenze dokumentierter Wirkungen, keine Dosis-Wirkungs-Kurve. Zum Vergleich werden natürliche Hintergrundpegel in den USA auf 24–40 dB geschätzt [ebd., Abschnitt IV, nach Mennitt et al. 2013].
 
 ### Schallausbreitung im Wald
 
@@ -133,10 +134,15 @@ Kennzahlen in `../zahlen/klanglandschaft.json` (Präfix `kl-laut-`), zum Beispie
 | Hörweite Heupferd | etwa 50 m | Deutschland | [nabu-2026-heuschrecken-beobachten] |
 | Aktivitätsschwelle Waldgrille im Winter | 3 °C | Thüringen, Sachsen | [koehler-harzdorf-2011-waldgrille-winter, S. 79] |
 | Gesangsfrequenz Bergsingzikaden | 12–18 kHz | Mitteldeutschland | [meineke-2012-bergsingzikaden, S. 133] |
-| Spektrumgipfel Windrauschen Fichte | etwa 400 Hz | Schweden | [bolin-2006-vegetationsgeraeusch-wind, Aufsatz A] |
+| Spektrumgipfel Windrauschen Fichte | etwa 400 Hz | Schweden | [bolin-2006-vegetationsgeraeusch-wind, Aufsatz A]; [bolin-2009-vegetationsgeraeusch-wind, Abb. 7] |
+| Blattrascheln belaubter Laubbäume | um 4 kHz | nach Fégeant | [bolin-2009-vegetationsgeraeusch-wind, Abschnitt 3] |
+| Pegelanstieg Windrauschen unbelaubter Laubbäume | etwa 29 dB je Zehnfachung der Windgeschwindigkeit | Schweden | [bolin-2009-vegetationsgeraeusch-wind, Abb. 4] |
+| Schwankung des Vegetationsrauschens (Standardabweichung) | 2,3–5,2 dB | Schweden | [bolin-2009-vegetationsgeraeusch-wind, Tab. IV] |
+| Minderung des Spitzendrucks über Schnee (60 m, tiefe Frequenzen) | Faktor 3–7 | Neuengland | [albert-2001-schneedecke-schall, Tab. II] |
 | Schallpegel Motorsäge am Bediener | 106–112,3 dB(A) | Deutschland | [topagrar-2022-motorsaege-laerm] |
 | Zusätzliche Dämpfung durch Fichtenbestand, tiefe Frequenzen | etwa 4 dB/100 m | Sachsen | [ziemann-2016-schallausbreitung-tharandter-wald, S. 327] |
-| Reaktionsschwelle Landtiere auf Lärm | etwa 40 dB(A) | Literaturübersicht | [shannon-2016-laerm-wildtiere] |
+| Niedrigster Pegel mit dokumentierter Reaktion von Landtieren | 40 dB (gemischte Messgrößen) | Literaturübersicht | [shannon-2016-laerm-wildtiere, Abb. 3A] |
+| Reaktionen von Vögeln auf Lärm | ab etwa 45 dB(A) | Literaturübersicht | [shannon-2016-laerm-wildtiere, Tab. 5] |
 
 ## Streitpunkte
 
@@ -149,15 +155,15 @@ Kennzahlen in `../zahlen/klanglandschaft.json` (Präfix `kl-laut-`), zum Beispie
 
 - Tümpel und Fahrspuren am Waldrand bringen Laubfrosch-, Unken- und Kreuzkrötenrufe; wer Fahrspuren im Sommer einebnet, kann Laich zerstören (siehe `lebewelt-amphibien-reptilien-wirbellose.md`).
 - Sonnige, buchtige Waldränder und lichte Kiefernbestände tragen Heuschrecken und Waldgrille; zugewachsene Ränder werden leiser (Folgerung).
-- Motorsägenarbeit in Brunft, Setzzeit und Brutzeit stört; nach der Literaturübersicht reagieren Tiere schon bei Pegeln, die weit unter denen der Säge liegen [shannon-2016-laerm-wildtiere]. Wie weit Waldtiere Motorsägen meiden, ist nicht belegt.
+- Motorsägenarbeit in Brunft, Setzzeit und Brutzeit stört; nach der Literaturübersicht reagieren Tiere schon bei Pegeln, die weit unter denen der Säge liegen (Vögel ab etwa 45 dB(A)) [shannon-2016-laerm-wildtiere, Tab. 5]. Wie weit Waldtiere Motorsägen meiden, ist nicht belegt.
 
 ## Bedeutung für die Simulation
 
 - **Belegt (übertragen):** Röhren nur in Rotwild-Einstandsgebieten, von Ende August bis Ende Oktober, Hauptphase Mitte September bis Anfang Oktober; Tagesgang mit Maximum nach Mitternacht bis Morgengrauen, Abendgipfel nach Sonnenuntergang, 10–18 Uhr fast still.
 - **Belegt:** Lurchrufe je Gewässertyp und Monat nach der Tabelle; Laubfrosch nur unter etwa 800 m und bevorzugt in Ostthüringen, nicht im geschlossenen Wald; Rufaktivität nach warmem Regen hochsetzen (Kreuzkröte, Gelbbauchunke).
 - **Belegt:** Heuschrecken nur auf Lichtungen, Schlagfluren und am Waldrand; Gipfel im August; tagsüber bei Sonne, Heupferd und Feldgrille auch nachts; Waldgrille in lichten Kiefernwäldern.
-- **Belegt:** Windrauschen je Kronenart verschieden: Nadelholz dunkler (um 400 Hz), Laubholz belaubt anders als kahl; im Winter kein Blattrauschen in Laubwäldern.
-- **Belegt:** Nachts trägt der Schall weiter als mittags (Pegel etwa ±2 dB um das Mittel); Schneedecke dämpft.
+- **Belegt:** Windrauschen je Kronenart verschieden: Nadelholz dunkler (um 400 Hz), Laubholz belaubt mit Blattrascheln um 4 kHz, kahl ohne; Pegel steigt mit dem Wind (unbelaubt etwa 29 dB je Zehnfachung) und schwankt mit Böen um 2–5 dB [bolin-2009-vegetationsgeraeusch-wind].
+- **Belegt:** Nachts trägt der Schall weiter als mittags (Pegel etwa ±2 dB um das Mittel); Schneedecke dämpft tiefe Laute (Spitzendruck in 60 m Faktor 3–7 kleiner als im Sommer); für hohe Frequenzen ist der Schneeeffekt eine Spielannahme.
 - **Spielannahme:** Motorsäge und Maschinen mit Schwerpunkt Oktober bis Februar; Schüsse bei Gesellschaftsjagden Mitte Oktober bis Mitte Januar an einzelnen Tagen; Wildtierlaute im Umkreis von Arbeiten werden für einige Stunden seltener (Richtung belegt, Größe nicht).
 - **Spielannahme ohne Beleg:** Bach, Regen auf Laub (lauter, höher) und auf Nadeln (leiser), Gewitter, Frostknacken, Eichhörnchenwarnruf, Hummelsummen, Mückenschwarm – nur als Stimmung, nicht als fachliche Aussage.
 - Vögel: siehe `klanglandschaft-wald.md`.
