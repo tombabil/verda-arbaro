@@ -33,3 +33,5 @@ Allgemeines Vorkaufsrecht der Gemeinde und Verfahren; Rechtsgrundlage der Bodenr
 ## Grenzen
 
 Ob ein Waldgrundstück in einem der Gebiete des § 24 liegt, ist Einzelfallfrage; üblicher Wald im Außenbereich fällt meist nicht darunter (eigene Einordnung aus dem Wortlaut, nicht durch Rechtsprechung geprüft).
+
+Ergänzung 21.12.2026 (Themenblock Bauwerke; § 35 und § 201 bei nu:legal gelesen, Stand zuletzt geändert durch Art. 5 G v. 22.12.2025): § 35 Abs. 1 Nr. 1 privilegiert im Außenbereich Vorhaben, die einem land- oder forstwirtschaftlichen Betrieb dienen und nur einen untergeordneten Teil der Betriebsfläche einnehmen, wenn öffentliche Belange nicht entgegenstehen und die Erschließung gesichert ist; sonstige Vorhaben (Abs. 2) sind nur im Einzelfall zulässig, wenn sie öffentliche Belange nicht beeinträchtigen (Abs. 3 Nr. 1, 5, 7: Flächennutzungsplan, Naturschutz und Erholungswert der Landschaft, Splittersiedlung); Abs. 5 verlangt flächensparende, außenbereichsschonende Ausführung. § 201 bestimmt nur den Begriff Landwirtschaft; Forstwirtschaft steht dort nicht, sie ist in § 35 Abs. 1 Nr. 1 selbst genannt.

@@ -29,3 +29,11 @@ Baurechtliche Einordnung von Hochsitzen und anderen Jagdeinrichtungen in Thürin
 ## Grenzen
 
 Keine Begriffsbestimmung von „Jägerstand“; ob eine geschlossene Kanzel mit Dach darunter fällt oder als Gebäude gilt, sagt das Gesetz nicht. Die Entwurfsbegründung äußert sich dazu nicht [thuerbo-2024-entwurf-drs-7-9641, S. 162].
+
+## Ergänzung 21.12.2026 (Themenblock Bauwerke, am Verkündungstext S. 320–321 gelesen)
+
+- Berichtigung zu Kernaussage § 63 Abs. 1 Nr. 1 Buchst. a: Das Gesetz spricht von „Grundfläche bis zu 10 m²“, nicht von Brutto-Grundfläche; ausgenommen bleibt der Außenbereich.
+- Nr. 1 c: verfahrensfrei sind Gebäude ohne Feuerungsanlagen mit traufseitiger Wandhöhe bis 5 m, die einem land- oder forstwirtschaftlichen Betrieb im Sinne des § 35 Abs. 1 Nr. 1 und 2 i. V. m. § 201 BauGB dienen, höchstens 100 m² Grundfläche haben und nur zur Unterbringung von Sachen oder zum vorübergehenden Schutz von Tieren bestimmt sind.
+- Nr. 1 f: Schutzhütten für wandernde Personen, die jedermann zugänglich sind und keine Aufenthaltsräume haben.
+- Nr. 7 b: offene, sockellose Einfriedungen von Grundstücken land- oder forstwirtschaftlicher Betriebe; Nr. 9: Aufschüttungen und Abgrabungen bis 2 m, im Außenbereich bis 300 m²; Nr. 10 c: Anlagen zur zweckentsprechenden Einrichtung u. a. von Reit- und Wanderwegen, Trimm- und Lehrpfaden, ausgenommen Gebäude und Tribünen; Nr. 12 d: Hinweisschilder; Nr. 14 a: unbefestigte Lager- und Abstellplätze land- oder forstwirtschaftlicher Betriebe; Nr. 14 c: nicht überdachte Stellplätze bis 100 m² je Grundstück, außer im Außenbereich.
+- Aussichtstürme, Schranken und Hütten mit Aufenthaltsraum nennt § 63 nicht.
