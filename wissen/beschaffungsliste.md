@@ -19,32 +19,32 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 278**, davon 36 mit Vorrang; 64 mit DOI, 46 mit ISBN, 63 mit freier Fassung.
+**Werke gesamt: 273**, davon 35 mit Vorrang; 59 mit DOI, 46 mit ISBN, 62 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
-| Waldbau, Dauerwald und Plenterwald | 33 | 9 |
-| Wachstum, Ertrag, Standort und Relief | 22 | 0 |
-| Boden, Wasser und Kohlenstoff | 9 | 2 |
+| Waldbau, Dauerwald und Plenterwald | 32 | 8 |
+| Wachstum, Ertrag, Standort und Relief | 21 | 0 |
+| Boden, Wasser und Kohlenstoff | 8 | 2 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 23 | 3 |
-| Wild, Jagd, Verbiss und Schäle | 47 | 8 |
+| Wild, Jagd, Verbiss und Schäle | 46 | 8 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 34 | 6 |
-| Vögel, Klanglandschaft und akustisches Monitoring | 18 | 2 |
+| Vögel, Klanglandschaft und akustisches Monitoring | 17 | 2 |
 | Arten, Totholz, Naturschutz und Rewilding | 30 | 0 |
 | Recht, Betrieb, Ökonomie und Holzernte | 43 | 1 |
 | Amtliche Dokumente, Daten und Landesrecht | 19 | 5 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 119 |
-| teilweise bestätigt | 101 |
+| verifiziert | 115 |
+| teilweise bestätigt | 100 |
 | unbestätigt | 58 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 43 |
+| Bezahlschranke | 39 |
 | nur gedruckt | 68 |
-| frei, von Hand abrufbar | 90 |
+| frei, von Hand abrufbar | 89 |
 | nicht veröffentlicht | 30 |
 | Zugang ungeklärt | 47 |
 
@@ -57,7 +57,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | datensatz | 6 |
 | dissertation | 8 |
 | sonstiges | 30 |
-| zeitschriftenartikel | 98 |
+| zeitschriftenartikel | 93 |
 
 ## Legende
 
@@ -116,12 +116,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB-Katalog (SRU-Abfrage) https://d-nb.info/1392223156; OpenAlex https://api.openalex.org/works/doi:10.34657/25425.
   Anmerkung: Frei abrufbar (Open Access). Förderkennzeichen laut Faktencheck 2218WK14A4 (im Katalog nicht geprüft); Verbund u. a. mit ThüringenForst. Reihenfolge der Mitautoren nach DNB-Datensatz.
   Suche: `"sensFORclim" Schlussbericht Klimasensitivität von Forstgenressourcen 2024 TIB` · Kennung: `janssen-2024-sensforclim-schlussbericht`
-- **Petriţan, Any Mary; von Lüpke, Burghard; Petriţan, Ion Catalin (2007):** Effects of shade on growth and mortality of maple (Acer pseudoplatanus), ash (Fraxinus excelsior) and beech (Fagus sylvatica) saplings. *Forestry* 80(4): 397–412.
-  DOI [10.1093/forestry/cpm030](<https://doi.org/10.1093/forestry/cpm030>) · ISSN 0015-752X
-  Hindernis: Bezahlschranke (Oxford Academic, kein freier Volltext gefunden; das Göttinger Repositorium blockt automatische Abrufe). Wofür: Sterberaten von Buche, Bergahorn und Esche bei wenig Licht (bis 33 % ISF) unter Buchenschirm bei Göttingen; einzige gefundene Quelle mit einer Sterbe-Licht-Beziehung für diese drei Arten in Mitteleuropa. Für die lichtabhängige Sterblichkeit der Verjüngung unter dichtem Schirm.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1093/forestry/cpm030.
-  Anmerkung: Begleitstudie zu Petriţan u. a. 2009 (EJFR, Steckbrief petritan-2009-buche-ahorn-esche-licht).
-  Suche: `"Effects of shade on growth and mortality of maple" Petritan 2007 Forestry` · Kennung: `petritan-2007-schatten-ahorn-esche-buche-sterblichkeit`
 - **Rozenbergar, Dušan; Mikac, Stjepan; Anić, Igor; Diaci, Jurij (2007):** Gap regeneration patterns in relationship to light heterogeneity in two old-growth beech–fir forest reserves in South East Europe. *Forestry* 80(4): 431–443.
   DOI [10.1093/forestry/cpm037](<https://doi.org/10.1093/forestry/cpm037>) · ISSN 0015-752X · Fundort <https://doi.org/10.1093/forestry/cpm037>
   Hindernis: Bezahlschranke (Oxford Academic; Kopie im Repositorium der Universität Zagreb hinter Bot-Prüfung). Wofür: Gemessene Lichtverteilung (Hemisphärenfotos) in Lücken und unter geschlossenem Dach der Buchen-Tannen-Urwälder Rajhenavski Rog und Čorkova Uvala; Lichtwerte unter Tannen-Buchen-Schirm für den Tannenkoeffizienten.
@@ -425,12 +419,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Crossref-Suche (Diaci 2014 regeneration gap north south / aspect shelterwood) ohne passenden Treffer 2014; nahe Kandidaten: Bílek, …, Diaci u. a. 2013, Dendrobiology 71: 59–71 (doi 10.12657/denbio.071.006); Diaci, Rozman, Rozman 2020, Forest Ecology and Management 455: 117688.
   Suche: `Diaci 2014 regeneration aspect north south slope shelterwood beech` · Kennung: `diaci-2014-verjuengung-exposition`
-- **Dieler, Jochen; Uhl, Enno; Biber, Peter; Müller, Jörg; Rötzer, Thomas; Pretzsch, Hans (2017):** Effect of forest stand management on species composition, structural diversity, and productivity in the temperate zone of Europe. *European Journal of Forest Research* 136(4): 739–766.
-  DOI [10.1007/s10342-017-1056-1](<https://doi.org/10.1007/s10342-017-1056-1>) · ISSN 1612-4669 · Fundort <https://doi.org/10.1007/s10342-017-1056-1>
-  Hindernis: Bezahlschranke (Springer, kostenpflichtig; freie Fassung bei mediaTUM vermutet, nicht bestätigt). Wofür: Produktivität und Struktur bewirtschafteter gegenüber unbewirtschafteten Beständen.
-  Nachweis: verifiziert – https://api.crossref.org/works/10.1007/s10342-017-1056-1.
-  Anmerkung: OpenAlex führt keine freie Fassung.
-  Suche: `"Effect of forest stand management on species composition, structural diversity, and productivity" Dieler 2017` · Kennung: `dieler-2017-bewirtschaftung-produktivitaet`
 - **Dittmar (2006):** Verjüngung im Versuch Tuttlingen (Arbeitstitel).
   Hindernis: Zugang ungeklärt. Wofür: Verjüngung der Buche nach Exposition im Versuch Tuttlingen.
   Nachweis: unbestätigt.
@@ -505,12 +493,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – zitiert in Bayerischer Landtag Drs. 19/9645, S. 2.
   Anmerkung: Genauer Titel und Jahr nicht geprüft; Titel ist Arbeitstitel.
   Suche: `KliMoBay Abschlussbericht Hochschule Weihenstephan-Triesdorf Moore Bayern` · Kennung: `hswt-2024-klimobay-abschlussbericht`
-- **Minasny, B.; McBratney, A. B. (2018):** Limited effect of organic matter on soil available water capacity. *European Journal of Soil Science* 69(1): 39–47.
-  DOI [10.1111/ejss.12475](<https://doi.org/10.1111/ejss.12475>) · ISSN 1351-0754 · Fundort <https://doi.org/10.1111/ejss.12475>
-  Hindernis: Bezahlschranke (Wiley, nur über Lizenz). Wofür: Wasserwirkung von Humus je Fläche (nutzbare Feldkapazität).
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/ejss.12475.
-  Anmerkung: Online 2017, Heft 2018. Im Faktencheck nur die Zusammenfassung gelesen. Vornamen in Crossref nur abgekürzt.
-  Suche: `"Limited effect of organic matter on soil available water capacity" Minasny 2018 doi:10.1111/ejss.12475` · Kennung: `minasny-2018-humus-wasserkapazitaet`
 - **Westbrook, Cherie J.; Ronnquist, Amanda; Bedard-Haughn, Angela (2020):** Hydrological functioning of a beaver dam sequence and regional dam persistence during an extreme rainstorm. *Hydrological Processes* 34(18): 3726–3737.
   DOI [10.1002/hyp.13828](<https://doi.org/10.1002/hyp.13828>) · ISSN 0885-6087 · Fundort <https://doi.org/10.1002/hyp.13828>
   Hindernis: Bezahlschranke (Wiley, nur über Lizenz). Wofür: Verhalten von Biberdämmen bei Extremniederschlag (Gegenposition zum Hochwasserrückhalt).
@@ -682,11 +664,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (nur über Verlagslizenz; eine freie Fassung (z. B. RERO DOC) ist möglich, wurde aber nicht festgestellt). Wofür: Reaktion junger Tannen auf Leittriebverbiss je Zeitpunkt, Licht und Vitalität.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10342-012-0653-2.
   Suche: `"Timing, light availability and vigour determine the response of Abies alba saplings to leader shoot browsing" Kupferschmid Bugmann 2013` · Kennung: `kupferschmid-2013-tanne-leittriebverbiss`
-- **Kupferschmid, Andrea D.; Bütikofer, Lukas; Hothorn, Torsten; Schwyzer, Andreas; Brang, Peter (2019):** Quantifying the relative influence of terminal shoot browsing by ungulates on tree regeneration. *Forest Ecology and Management* 446: 331–344.
-  DOI [10.1016/j.foreco.2019.05.009](<https://doi.org/10.1016/j.foreco.2019.05.009>) · ISSN 0378-1127 · Fundort <https://doi.org/10.1016/j.foreco.2019.05.009>
-  Hindernis: Bezahlschranke (nur über Verlagslizenz). Wofür: relativer Einfluss des Gipfeltriebverbisses auf die Verjüngung neben anderen Faktoren.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.foreco.2019.05.009.
-  Suche: `"Quantifying the relative influence of terminal shoot browsing by ungulates on tree regeneration" Kupferschmid 2019` · Kennung: `kupferschmid-2019-gipfeltriebverbiss-einfluss`
 - **Kupferschmid, Andrea Doris (2017):** The Compensation Capacity of Central European Tree Species in Response to Leader Shoot Browsing. In: Menendez, Abbey; Sands, Nieves (Hrsg.): *Ungulates: Evolution, Diversity and Ecology*. New York, Nova Science Publishers.
   ISBN 978-1-5361-2607-5
   Hindernis: Bezahlschranke (Sammelband im Buchhandel, kein freier Volltext bekannt). Wofür: Kompensationsvermögen je Baumart nach Leittriebverbiss.
@@ -1454,12 +1431,6 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
 
 ### Vögel, Klanglandschaft und akustisches Monitoring
 
-- **Gasc, Amandine; Francomano, Dante; Dunning, John B.; Pijanowski, Bryan C. (2017):** Future directions for soundscape ecology: The importance of ornithological contributions. *The Auk* 134(1): 215-228.
-  DOI [10.1642/auk-16-124.1](<https://doi.org/10.1642/auk-16-124.1>) · ISSN 0004-8038 · Fundort <https://doi.org/10.1642/auk-16-124.1> · freie Fassung <https://academic.oup.com/auk/article-pdf/134/1/215/28214896/auk0215.pdf>
-  Hindernis: frei, von Hand abrufbar (Verlagsfassung frei lesbar (The Auk, bronze)). Wofür: Akustische Indizes und passives akustisches Monitoring: Aussagekraft.
-  Nachweis: teilweise bestätigt – Crossref https://api.crossref.org/works/10.1642/auk-16-124.1; OpenAlex https://openalex.org/W2563550206.
-  Anmerkung: Zuordnung unsicher: Die bisherige Angabe nennt nur „Gasc u. a. (2017)“. Gewählt wurde der Übersichtsartikel in The Auk; ein weiterer Kandidat ist Gasc, A. u. a. (2017/2018) zu Soundscapes nach Waldbrand (Landscape Ecology).
-  Suche: `"Future directions for soundscape ecology: The importance of ornithological contributions" Gasc 2017` · Kennung: `gasc-2017-soundscape-ornithologie`
 - **Klaus, Siegfried; Hoffmann, Hartmuth; Reuß, Heinrich XII. Prinz (2009):** Haselhuhn Bonasa bonasia – Wiederansiedlung im Thüringer Frankenwald. *Ornithologischer Anzeiger* 48(1): 83–87.
   freie Fassung <https://www.zobodat.at/pdf/Anzeiger-Ornith-Ges-Bayerns_48_1_0083-0087.pdf>
   Hindernis: frei, von Hand abrufbar (frei bei Zobodat, automatischer Abruf mit 403 gesperrt). Wofür: Haselhuhn in Thüringen: Wiederansiedlung im Frankenwald, Lebensraum und Stimme.
