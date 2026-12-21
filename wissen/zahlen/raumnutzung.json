@@ -1,0 +1,843 @@
+[
+  {
+    "id": "rn-reh-streifgebiet-kde95",
+    "groesse": "Streifgebiet Reh, KDE 95 %, Jahresmittel",
+    "wert": 69.0,
+    "einheit": "ha",
+    "bezugsjahr": 2026,
+    "geltung": "Ostmittelpolen, Agrarlandschaft mit Waldinseln, 10 Tiere, GPS stündlich",
+    "quelle": "klich-2026-reh-streifgebiet-agrarlandschaft-polen",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Sommer (Apr–Sep) 52,6 ha, Winter (Okt–Mär) 81,3 ha; Geißen 66,3, Böcke 74,5 ha"
+  },
+  {
+    "id": "rn-reh-streifgebiet-mcp95",
+    "groesse": "Streifgebiet Reh, MCP 95 %, Jahresmittel",
+    "wert": 136.1,
+    "einheit": "ha",
+    "bezugsjahr": 2026,
+    "geltung": "wie rn-reh-streifgebiet-kde95",
+    "quelle": "klich-2026-reh-streifgebiet-agrarlandschaft-polen",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Sommer 77,0 ha, Winter 180,5 ha"
+  },
+  {
+    "id": "rn-reh-kerngebiet-kde50",
+    "groesse": "Kerngebiet Reh, KDE 50 %",
+    "wert": 10.9,
+    "einheit": "ha",
+    "bezugsjahr": 2026,
+    "geltung": "wie rn-reh-streifgebiet-kde95",
+    "quelle": "klich-2026-reh-streifgebiet-agrarlandschaft-polen",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "rund 16 % der KDE-95-Fläche (eigene Rechnung)"
+  },
+  {
+    "id": "rn-reh-tagesstrecke",
+    "groesse": "Tagesstrecke Reh, Summe der Stundenschritte (Mindestwert)",
+    "wert": 3.14,
+    "einheit": "km/Tag",
+    "bezugsjahr": 2026,
+    "geltung": "Ostmittelpolen, Agrarlandschaft",
+    "quelle": "klich-2026-reh-streifgebiet-agrarlandschaft-polen",
+    "fundstelle": "Results, Tab. 4",
+    "status": "belegt",
+    "anmerkung": "Sommer 2,69, Winter 3,44 km/Tag; Geißen 2,96, Böcke 3,47; sinkt mit Waldanteil"
+  },
+  {
+    "id": "rn-reh-schritt-stunde-winter",
+    "groesse": "mittlere Schrittlänge Reh je Stunde im Winter (an Fütterungen)",
+    "wert": 60,
+    "einheit": "m/h",
+    "bezugsjahr": 2020,
+    "geltung": "Trentino 500–1.000 m, 25 Tier-Winter",
+    "quelle": "ranc-2020-reh-fuetterung-experiment",
+    "fundstelle": "Results",
+    "status": "belegt",
+    "anmerkung": "SD 86 m; bei geschlossener Fütterung 74 m"
+  },
+  {
+    "id": "rn-reh-kerngebiet-waldabstand",
+    "groesse": "Abstand der Kerngebiete zum Wald (Median), Agrarlandschaft",
+    "wert": 49.8,
+    "einheit": "m",
+    "bezugsjahr": 2026,
+    "geltung": "Ostmittelpolen",
+    "quelle": "klich-2026-reh-streifgebiet-agrarlandschaft-polen",
+    "fundstelle": "Results, Abb. 4",
+    "status": "belegt",
+    "anmerkung": "Straße 154 m, Siedlung 680 m"
+  },
+  {
+    "id": "rn-reh-abwanderung-anteil",
+    "groesse": "Anteil abwandernder Jungrehe",
+    "wert": 0.34,
+    "spanne": [
+      0.12,
+      0.42
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2013,
+    "geltung": "Südwestfrankreich (Agrar/Wald), 56 Jungtiere",
+    "quelle": "debeffe-2013-reh-abwanderung-dissertation",
+    "fundstelle": "Kap. III S. 82",
+    "status": "belegt",
+    "anmerkung": "Wald 0,12, offenes Gebiet 0,42; zweite Auswertung 0,36; erwachsene Rehe wandern nicht ab"
+  },
+  {
+    "id": "rn-reh-abwanderung-distanz",
+    "groesse": "Abwanderungsdistanz Reh (nur Abwanderer, Mittelpunkte der Streifgebiete)",
+    "wert": 12.85,
+    "einheit": "km",
+    "bezugsjahr": 2013,
+    "geltung": "Südwestfrankreich",
+    "quelle": "debeffe-2013-reh-abwanderung-dissertation",
+    "fundstelle": "Kap. III S. 83–84",
+    "status": "belegt",
+    "anmerkung": "SD 10,5 km, rechtsschief; Weg im Median 16,1 km (0,6–56,7)"
+  },
+  {
+    "id": "rn-reh-abwanderung-zeitpunkt",
+    "groesse": "Abwanderungszeitpunkt Jungrehe (Gipfel)",
+    "einheit": "Tag.Monat",
+    "bezugsjahr": 2013,
+    "geltung": "Südwestfrankreich",
+    "quelle": "debeffe-2013-reh-abwanderung-dissertation",
+    "fundstelle": "Kap. III S. 82",
+    "status": "belegt",
+    "anmerkung": "Gipfel Ende April; Alter rund 10–12 Monate",
+    "wert": "30.03.–27.05."
+  },
+  {
+    "id": "rn-reh-erkundung-weite",
+    "groesse": "Weite von Erkundungsausflügen vor der Abwanderung (Median)",
+    "wert": 3.7,
+    "einheit": "km",
+    "bezugsjahr": 2013,
+    "geltung": "Südwestfrankreich",
+    "quelle": "debeffe-2013-reh-abwanderung-dissertation",
+    "fundstelle": "Kap. IV S. 143",
+    "status": "belegt",
+    "anmerkung": "Mittel 4,8 km (0,5–25); Dauer Median 24 h; 52 % der Jungtiere"
+  },
+  {
+    "id": "rn-reh-schnee-deckungsschwelle",
+    "groesse": "Schneehöhe, ab der Rehe dicht überschirmte Bestände aufsuchen",
+    "wert": 60,
+    "einheit": "cm",
+    "bezugsjahr": 2014,
+    "geltung": "Nationalpark Bayerischer Wald, Winter 2007–2010",
+    "quelle": "ewald-2014-reh-winterhabitat-lidar",
+    "fundstelle": "Abstract, Abschnitt 3",
+    "status": "belegt"
+  },
+  {
+    "id": "rn-reh-gruppe-winter-wald",
+    "groesse": "Sprunggröße Reh im Winter im Wald",
+    "spanne": [
+      1.6,
+      1.9
+    ],
+    "einheit": "Tiere",
+    "bezugsjahr": 1995,
+    "geltung": "Frankreich, Gebiete mit 0–19 % Offenland",
+    "quelle": "gerard-1995-reh-gruppengroesse-offenland",
+    "fundstelle": "Abb. 1",
+    "status": "belegt",
+    "anmerkung": "Offenland 95 %: 8,1 (gelegentlich über 40); aus Abbildung"
+  },
+  {
+    "id": "rn-reh-gruppe-winter-feld",
+    "groesse": "mittlere Sprunggröße Feldrehe im Winter",
+    "wert": 6.57,
+    "einheit": "Tiere",
+    "bezugsjahr": 1998,
+    "geltung": "Frankreich, Feldrehpopulation",
+    "quelle": "marchal-1998-reh-wintersprung-instabilitaet",
+    "fundstelle": "Results",
+    "status": "belegt",
+    "anmerkung": "1–32 Tiere; die Hälfte der Sprünge nach 2 h 38 min geteilt oder vereinigt"
+  },
+  {
+    "id": "rn-reh-brunftausflug-anteil",
+    "groesse": "Anteil junger Geißen mit Brunftausflug",
+    "wert": 0.39,
+    "einheit": "Anteil",
+    "bezugsjahr": 2026,
+    "geltung": "Südwestfrankreich 2004–2022",
+    "quelle": "culioli-2026-reh-brunftexkursionen-geissen",
+    "fundstelle": "Results",
+    "status": "belegt",
+    "anmerkung": "Weite über den Streifgebietsrand rund 0,85–1,3 km"
+  },
+  {
+    "id": "rn-reh-geiss-kitz-abstand",
+    "groesse": "Abstand Geiß–Kitz in den ersten 50 Lebenstagen (Median)",
+    "wert": 53.3,
+    "einheit": "m",
+    "bezugsjahr": 2024,
+    "geltung": "Bayern, Agrarlandschaft, 21 Paare",
+    "quelle": "baur-2024-reh-mutter-kitz-kontakte",
+    "fundstelle": "Results",
+    "status": "belegt"
+  },
+  {
+    "id": "rn-reh-fuetterung-besuche",
+    "groesse": "Besuche je Reh und Tag an Winterfütterungen",
+    "spanne": [
+      1.3,
+      5
+    ],
+    "einheit": "Besuche/Tag",
+    "bezugsjahr": 2020,
+    "geltung": "Alpenrand, Januar–Mai, Kamerafallen",
+    "quelle": "ossi-2020-reh-fuetterungsstellen-kamera",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "eigene Division aus Tab. 1; Dauer im Mittel 171 s"
+  },
+  {
+    "id": "rn-reh-strassenquerung-woche",
+    "groesse": "Straßenquerungen je Reh und Woche (Tiere mit Straße im Streifgebiet)",
+    "wert": 6.1,
+    "einheit": "Querungen/Woche",
+    "bezugsjahr": 2017,
+    "geltung": "Oberrhein und Hegau, Baden-Württemberg",
+    "quelle": "kaemmerle-2017-rehe-strassenquerung",
+    "fundstelle": "Results",
+    "status": "belegt",
+    "anmerkung": "SD 5,5"
+  },
+  {
+    "id": "rn-reh-fluchtstrecke-mtb",
+    "groesse": "Fluchtstrecke Reh bei Mountainbike auf dem Weg (Anteil über 50 m)",
+    "wert": 0.5,
+    "einheit": "Anteil",
+    "bezugsjahr": 2016,
+    "geltung": "Wildnispark Zürich, 15 Rehe, 51 Versuche",
+    "quelle": "wyttenbach-2016-reh-mountainbike-stoerung",
+    "fundstelle": "S. 445–446",
+    "status": "belegt",
+    "anmerkung": "mehr als die Hälfte über 50 m; bei Störung abseits der Wege die Hälfte über 250 m, höchstens über 1 km"
+  },
+  {
+    "id": "rn-reh-fruehjahrswanderung-beginn",
+    "groesse": "Beginn der Frühjahrswanderung wandernder Rehe (Median)",
+    "einheit": "Tag.Monat",
+    "bezugsjahr": 2021,
+    "geltung": "sechs Bergpopulationen (u. a. Bayerischer Wald)",
+    "quelle": "passoni-2021-reh-strassen-wanderung",
+    "fundstelle": "Results",
+    "status": "belegt",
+    "anmerkung": "Spanne = Median Beginn bis Median Ende",
+    "wert": "06.04.–23.05."
+  },
+  {
+    "id": "rn-rot-streifgebiet-hirsch-th",
+    "groesse": "Streifgebiet Rothirsch, MCP gesamte Laufzeit",
+    "wert": 3198,
+    "spanne": [
+      770,
+      11732
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 2010,
+    "geltung": "Thüringer Wald, 2003–2010, 21 Hirsche",
+    "quelle": "tottewitz-2010-rotwild-telemetrie-darss",
+    "fundstelle": "S. 20, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Pendel-Hirsche mit zwei Teilgebieten blähen das MCP auf"
+  },
+  {
+    "id": "rn-rot-streifgebiet-alttier-th",
+    "groesse": "Streifgebiet Rotwild-Alttier, MCP gesamte Laufzeit",
+    "wert": 720,
+    "spanne": [
+      502,
+      992
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 2010,
+    "geltung": "Thüringer Wald, 7 Alttiere",
+    "quelle": "tottewitz-2010-rotwild-telemetrie-darss",
+    "fundstelle": "S. 20, Tab. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "rn-rot-streifgebiet-alttier-ruhezone-setzzeit",
+    "groesse": "Streifgebiet Alttier in der Setzzeit (Juni/Juli) innerhalb einer Wildruhezone",
+    "spanne": [
+      28,
+      158
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringer Wald, Ruhezone rund 230 ha, 3 Alttiere",
+    "quelle": "tottewitz-2014-rotwildmanagement-ruhezonen",
+    "fundstelle": "S. 19–20, Abb. 9",
+    "status": "belegt",
+    "anmerkung": "außerhalb 257 ha; aus Abbildung"
+  },
+  {
+    "id": "rn-rot-wanderanteil",
+    "groesse": "Anteil saisonal wandernder Rotwild-Weibchen",
+    "spanne": [
+      0,
+      0.76
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2018,
+    "geltung": "5 Populationen Belgien, Frankreich, Schweiz",
+    "quelle": "martin-2018-rotwild-saisonwanderung",
+    "fundstelle": "Results",
+    "status": "belegt"
+  },
+  {
+    "id": "rn-rot-wanderdistanz",
+    "groesse": "Distanz saisonaler Wanderungen Rotwild (Populationsmittel)",
+    "spanne": [
+      4.08,
+      15.74
+    ],
+    "einheit": "km",
+    "bezugsjahr": 2018,
+    "geltung": "wie rn-rot-wanderanteil",
+    "quelle": "martin-2018-rotwild-saisonwanderung",
+    "fundstelle": "Results",
+    "status": "belegt"
+  },
+  {
+    "id": "rn-rot-brunftwanderung-hirsch",
+    "groesse": "Brunftwanderung der Hirsche",
+    "spanne": [
+      5,
+      20
+    ],
+    "einheit": "km",
+    "bezugsjahr": 2010,
+    "geltung": "Thüringer Wald, Darß, Schorfheide",
+    "quelle": "tottewitz-2010-rotwild-telemetrie-darss",
+    "fundstelle": "S. 21–22",
+    "status": "belegt"
+  },
+  {
+    "id": "rn-rot-tagesstrecke-hirsch-brunft",
+    "groesse": "Tagesstrecke Rothirsch in der zweiten Brunfthälfte (GPS stündlich)",
+    "wert": 6638,
+    "einheit": "m/Tag",
+    "bezugsjahr": 2022,
+    "geltung": "Ungarn (Boronka), 4 Hirsche",
+    "quelle": "csanyi-2022-rothirsch-brunft-aktivitaet",
+    "fundstelle": "Table 1",
+    "status": "belegt",
+    "anmerkung": "vor der Brunft 2.403 m, erste Brunfthälfte 4.870 m, danach 3.972 m"
+  },
+  {
+    "id": "rn-rot-konzeption",
+    "groesse": "Konzeptionszeitraum Rotwild-Alttiere",
+    "einheit": "Tag.Monat",
+    "bezugsjahr": 2022,
+    "geltung": "Ungarn, 89 Embryonen",
+    "quelle": "csanyi-2022-rothirsch-brunft-aktivitaet",
+    "fundstelle": "Table 2",
+    "status": "belegt",
+    "anmerkung": "80 % bis 19.9.",
+    "wert": "16.08.–25.12."
+  },
+  {
+    "id": "rn-rot-fid-fussgaenger",
+    "groesse": "Fluchtdistanz Rotwild gegenüber einzelnem Fußgänger (Mittel)",
+    "wert": 57,
+    "spanne": [
+      4,
+      365
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2022,
+    "geltung": "Norwegen, 28 Tiere, 179 Annäherungen",
+    "quelle": "meisingset-2022-rotwild-fluchtdistanz",
+    "fundstelle": "Results",
+    "status": "belegt",
+    "anmerkung": "Flucht in 89 % der Annäherungen; +15 % nach Jagdbeginn"
+  },
+  {
+    "id": "rn-rot-fluchtstrecke-fussgaenger",
+    "groesse": "Fluchtstrecke Rotwild nach Annäherung eines Fußgängers (Mittel)",
+    "wert": 2036,
+    "einheit": "m",
+    "bezugsjahr": 2022,
+    "geltung": "wie rn-rot-fid-fussgaenger",
+    "quelle": "meisingset-2022-rotwild-fluchtdistanz",
+    "fundstelle": "Results",
+    "status": "belegt",
+    "anmerkung": "SD 1.877 m; Fluchtdauer Median 35 min"
+  },
+  {
+    "id": "rn-rot-wochengebiet-verlassen",
+    "groesse": "Anteil Annäherungen, nach denen Rotwild das Wochenstreifgebiet verlässt",
+    "wert": 0.52,
+    "einheit": "Anteil",
+    "bezugsjahr": 2022,
+    "geltung": "wie rn-rot-fid-fussgaenger",
+    "quelle": "meisingset-2022-rotwild-fluchtdistanz",
+    "fundstelle": "Results",
+    "status": "belegt",
+    "anmerkung": "Abwesenheit 34,6 h im Mittel; nach Jagdbeginn 45,5 statt 24,8 h"
+  },
+  {
+    "id": "rn-rot-wegabstand-viel-betrieb",
+    "groesse": "Abstand Rotwild zu einem Wanderweg an Tagen mit viel Betrieb",
+    "wert": 371,
+    "einheit": "m",
+    "bezugsjahr": 2011,
+    "geltung": "Schottland, 8 Hirsche",
+    "quelle": "sibbald-2011-rotwild-wanderweg-stoerung",
+    "fundstelle": "Results",
+    "status": "belegt",
+    "anmerkung": "an ruhigen Tagen 286 m"
+  },
+  {
+    "id": "rn-rot-stoerung-rueckkehr-pilzsammler",
+    "groesse": "Rückkehr eines Hirsches in die Dickung nach halbtägiger Störung",
+    "wert": 4,
+    "einheit": "Tage",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringer Wald, Ende August, 1 Hirsch",
+    "quelle": "tottewitz-2014-rotwildmanagement-ruhezonen",
+    "fundstelle": "S. 16–17, Abb. 2",
+    "status": "schaetzung",
+    "anmerkung": "Einzelfall"
+  },
+  {
+    "id": "rn-dam-streifgebiet-alttier",
+    "groesse": "Streifgebiet Damwild-Alttier, MCP 100 % (Spätsommer)",
+    "wert": 501,
+    "spanne": [
+      233,
+      908
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 2014,
+    "geltung": "Schorfheide-Chorin, 3 Alttiere, 10-min-Ortung",
+    "quelle": "gleich-2014-damwild-wald-feld-schorfheide",
+    "fundstelle": "S. 146, Tab. 9",
+    "status": "belegt"
+  },
+  {
+    "id": "rn-dam-streifgebiet-hirsch",
+    "groesse": "Streifgebiet Damhirsch, MCP 100 % (Spätsommer)",
+    "wert": 1581,
+    "spanne": [
+      964,
+      2739
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 2014,
+    "geltung": "Schorfheide-Chorin, 4 Hirsche",
+    "quelle": "gleich-2014-damwild-wald-feld-schorfheide",
+    "fundstelle": "S. 146, Tab. 9",
+    "status": "belegt",
+    "anmerkung": "Baruth: Alttiere 550–700, Hirsche 2.850–4.400 ha (fimpel-2005, Tab. 3)"
+  },
+  {
+    "id": "rn-dam-tagesstrecke",
+    "groesse": "Tagesstrecke Damwild (10-min-Ortung)",
+    "wert": 2.2,
+    "spanne": [
+      1.58,
+      3.35
+    ],
+    "einheit": "km/Tag",
+    "bezugsjahr": 2014,
+    "geltung": "Schorfheide-Chorin",
+    "quelle": "gleich-2014-damwild-wald-feld-schorfheide",
+    "fundstelle": "S. 146, Tab. 9",
+    "status": "belegt"
+  },
+  {
+    "id": "rn-dam-feld-waldabstand-500",
+    "groesse": "Anteil der Feldortungen von Damwild bis 500 m vom Waldrand",
+    "wert": 0.87,
+    "einheit": "Anteil",
+    "bezugsjahr": 2014,
+    "geltung": "Schorfheide-Chorin 2005–2011, 17 Tiere",
+    "quelle": "gleich-2014-damwild-wald-feld-schorfheide",
+    "fundstelle": "S. 145, Tab. 8",
+    "status": "belegt",
+    "anmerkung": "bis 100 m rund 37 %, bis 200 m rund 55 %"
+  },
+  {
+    "id": "rn-dam-tag-wald",
+    "groesse": "Anteil Waldortungen Damwild am Tag",
+    "spanne": [
+      0.9,
+      0.95
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2005,
+    "geltung": "Baruther Urstromtal, Brandenburg",
+    "quelle": "fimpel-2005-damwild-baruther-urstromtal",
+    "fundstelle": "S. 367–368",
+    "status": "belegt",
+    "anmerkung": "nachts 53–59 %"
+  },
+  {
+    "id": "rn-dam-brunftplatz-besuch",
+    "groesse": "Anteil Damtiere, die einen Brunftplatz besuchen",
+    "wert": 0.89,
+    "einheit": "Anteil",
+    "bezugsjahr": 2014,
+    "geltung": "Toskana (San Rossore), 91 Weibchen",
+    "quelle": "apollonio-2014-damwild-brunftplatz",
+    "fundstelle": "Results",
+    "status": "belegt",
+    "anmerkung": "1,1 Besuche je Weibchen; Paarungen 5.–20. Oktober; Plätze 1,8–2,4 km von der Streifgebietsmitte"
+  },
+  {
+    "id": "rn-dam-gruenbruecke-querungen",
+    "groesse": "Querungen der Grünbrücke A 11 durch besendertes Damwild",
+    "wert": 42,
+    "einheit": "Querungen",
+    "bezugsjahr": 2010,
+    "geltung": "Schorfheide, 7 Sendertiere",
+    "quelle": "gleich-2010-damwild-gruenbruecke-unterfuehrungen",
+    "fundstelle": "S. 98–100, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "keine Nutzung von 2 Unterführungen und 2 kleineren Brücken"
+  },
+  {
+    "id": "rn-sw-streifgebiet-kde95-mv",
+    "groesse": "Streifgebiet Wildschwein, Kernel 95 %",
+    "wert": 459.6,
+    "einheit": "ha",
+    "bezugsjahr": 2009,
+    "geltung": "Südwest-Mecklenburg 2002–2006, 30 Tiere",
+    "quelle": "keuling-stier-2009-raumnutzung-schwarzwild-mv",
+    "fundstelle": "Kap. 3.3",
+    "status": "belegt",
+    "anmerkung": "MCP 944 ha; Kerngebiet 208 ha"
+  },
+  {
+    "id": "rn-sw-abwanderung-keiler",
+    "groesse": "Entfernung Fang- zu Erlegungsort, Keiler",
+    "wert": 3.8,
+    "einheit": "km",
+    "bezugsjahr": 2009,
+    "geltung": "Mecklenburg, 54 Keiler",
+    "quelle": "keuling-stier-2009-raumnutzung-schwarzwild-mv",
+    "fundstelle": "Kap. 3.1.2",
+    "status": "belegt",
+    "anmerkung": "Bachen 1,4 km; 88 % unter 4 km; Keiler wandern ab etwa 14 Monaten (April–Juni)"
+  },
+  {
+    "id": "rn-sw-wochenstrecke-herbst",
+    "groesse": "Wochenstrecke Wildschwein im Herbst (GPS 30 min)",
+    "wert": 34.17,
+    "einheit": "km/Woche",
+    "bezugsjahr": 2023,
+    "geltung": "Kostelec (Tschechien), 63 Tiere",
+    "quelle": "olejarz-2023-schlaf-wildschwein-besucher",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Winter 25,40 km/Woche"
+  },
+  {
+    "id": "rn-sw-tagesstrecke-modell",
+    "groesse": "Tagesstrecke Keiler aus zeitkontinuierlichem Bewegungsmodell",
+    "wert": 5.86,
+    "einheit": "km/Tag",
+    "bezugsjahr": 2024,
+    "geltung": "Toskana, 28 Tiere",
+    "quelle": "cavazza-2024-wildschwein-tagesstrecke-geschlecht",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Bachen 5,13 km; Luftlinie aus 2-h-Punkten nur 2,16 km/Tag; Lizenz NC, Einzelwert"
+  },
+  {
+    "id": "rn-sw-aktivitaetsdauer",
+    "groesse": "Aktivitätsdauer Wildschwein je Tag",
+    "spanne": [
+      7.5,
+      11.0
+    ],
+    "einheit": "h/Tag",
+    "bezugsjahr": 2021,
+    "geltung": "Schaalsee, 53 Kameras",
+    "quelle": "reinke-2021-wildschwein-aktivitaet-schaalsee",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "an die Nachtlänge gekoppelt"
+  },
+  {
+    "id": "rn-sw-schlafdauer",
+    "groesse": "Schlafdauer Wildschwein je Tag",
+    "wert": 10.43,
+    "einheit": "h/Tag",
+    "bezugsjahr": 2024,
+    "geltung": "Tschechien, 28 Tiere, Beschleunigungssensor",
+    "quelle": "mortlock-2024-wildschwein-schlaf-umwelt",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Sommer 10,14 h, Winter 12,22 h"
+  },
+  {
+    "id": "rn-sw-stoerung-rennradius",
+    "groesse": "Entfernung zur Störquelle, bis zu der Wildschweine fast nur flüchten",
+    "wert": 250,
+    "einheit": "m",
+    "bezugsjahr": 2024,
+    "geltung": "Kostelec, 15 Tiere, 72 Geräuschstörungen",
+    "quelle": "faltusova-2024-wildschwein-stoerung-biologging",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "jenseits von rund 700 m ruhen sie weiter; nach Störung 83 % weiter ruhend, 0,9 % rennend"
+  },
+  {
+    "id": "rn-sw-energie-besucher",
+    "groesse": "Mehrverbrauch an Energie bei hohem Besucherdruck",
+    "wert": 41,
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Kostelec, über 2.000 gegen unter 300 Besucher je Woche",
+    "quelle": "olejarz-2023-schlaf-wildschwein-besucher",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Wochenstrecke unverändert, Schlaf zerstückelt"
+  },
+  {
+    "id": "rn-sw-sommer-feld",
+    "groesse": "Anteil Rotten mit Sommerschwerpunkt im Feld",
+    "wert": 0.71,
+    "einheit": "Anteil",
+    "bezugsjahr": 2009,
+    "geltung": "Mecklenburg, 24 Rotten",
+    "quelle": "keuling-stier-2009-raumnutzung-schwarzwild-mv",
+    "fundstelle": "Kap. 3.3.5",
+    "status": "belegt",
+    "anmerkung": "Herbst 21 %, Winter und Frühjahr 0 %"
+  },
+  {
+    "id": "rn-sw-kirrung-aufenthalt",
+    "groesse": "Aufenthalt einer Bache an der Kirrung",
+    "spanne": [
+      6,
+      15
+    ],
+    "einheit": "min",
+    "bezugsjahr": 2009,
+    "geltung": "Mecklenburg, Video 2005",
+    "quelle": "keuling-stier-2009-raumnutzung-schwarzwild-mv",
+    "fundstelle": "Kap. 3.2.3",
+    "status": "belegt",
+    "anmerkung": "6 min an bejagter, 15 min an unbejagter Kirrung; Besuche vor allem 18–21 Uhr"
+  },
+  {
+    "id": "rn-sw-linienquerung",
+    "groesse": "Querungen einer Straßen- oder Versuchslinie je Wildschwein",
+    "wert": 20.5,
+    "einheit": "Querungen in 22 Tagen",
+    "bezugsjahr": 2024,
+    "geltung": "Tschechien, 18 Tiere",
+    "quelle": "faltusova-2024-duftzaun-wildschwein",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Duftzaun ohne Wirkung (19,9)"
+  },
+  {
+    "id": "rn-muffel-fid",
+    "groesse": "Fluchtdistanz Mufflon ohne Hund (Median)",
+    "wert": 70,
+    "einheit": "m",
+    "bezugsjahr": 2001,
+    "geltung": "Caroux-Plateau (Frankreich), offenes Gelände, 95 Annäherungen",
+    "quelle": "martinetto-2001-mufflon-fluchtdistanz-hund",
+    "fundstelle": "S. 231–232",
+    "status": "belegt",
+    "anmerkung": "mit Leinenhund 100 m, mit freiem Hund 98,5 m"
+  },
+  {
+    "id": "rn-muffel-streifgebiet-widder-kde95",
+    "groesse": "Jahresstreifgebiet Muffelwidder, Kernel 95 %",
+    "wert": 317.5,
+    "spanne": [
+      171.7,
+      537.2
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 2013,
+    "geltung": "Caroux-Espinouse (Frankreich), 13 Widder",
+    "quelle": "marchand-2013-mufflon-habitatwahl-diss",
+    "fundstelle": "Tab. 6, S. 95",
+    "status": "belegt"
+  },
+  {
+    "id": "rn-muffel-aktiv-anteil",
+    "groesse": "aktiver Anteil des Tages, Mufflonschafe",
+    "spanne": [
+      0.357,
+      0.479
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2008,
+    "geltung": "Caroux-Espinouse, 14 Schafe",
+    "quelle": "bourgoin-2008-mufflon-aktivitaet-diss",
+    "fundstelle": "S. 50, Abb. 15",
+    "status": "belegt",
+    "anmerkung": "Sommer 35,7 %, Mai 47,9 %; Gipfel in den Dämmerungen"
+  },
+  {
+    "id": "rn-muffel-tagesstrecke",
+    "groesse": "Tagesstrecke Mufflon (2-h-Ortung, unterschätzt)",
+    "spanne": [
+      0.59,
+      1.69
+    ],
+    "einheit": "km/Tag",
+    "bezugsjahr": 2022,
+    "geltung": "Caroux-Espinouse",
+    "quelle": "malagnino-2022-mufflon-tagesstrecke-diss",
+    "fundstelle": "S. 68–71",
+    "status": "belegt"
+  },
+  {
+    "id": "rn-muffel-drueckjagd-flucht",
+    "groesse": "Fluchtstrecke Muffelwild bei Drückjagd (Luftlinie)",
+    "wert": 1,
+    "einheit": "km",
+    "bezugsjahr": 2004,
+    "geltung": "Hinterlandswald (Hessen), 3 Tiere, ein Jagdtag",
+    "quelle": "stier-2004-muffelwild-hinterlandswald",
+    "fundstelle": "Kap. 5.1.7, Abb. 22",
+    "status": "schaetzung",
+    "anmerkung": "Einzelereignis; Flucht in bekanntes Ausweichgebiet"
+  },
+  {
+    "id": "rn-wolf-territorium-lausitz",
+    "groesse": "Territoriumsgröße Wolf, MCP 100 %",
+    "wert": 139,
+    "einheit": "km²",
+    "bezugsjahr": 2021,
+    "geltung": "Lausitz 2019–2021, 4 Territorien",
+    "quelle": "reinhardt-kluth-2021-wolf-besenderung-sachsen",
+    "fundstelle": "S. 18–19, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "MCP 95: 94 km²; 2009–2014: 350 bzw. 224 km²"
+  },
+  {
+    "id": "rn-wolf-tagesstrecke-winter",
+    "groesse": "Tagesstrecke Wolf im Winter",
+    "wert": 20.1,
+    "einheit": "km/Tag",
+    "bezugsjahr": 2020,
+    "geltung": "Westpolen, 3 Wölfe",
+    "quelle": "bojarska-2020-wolf-forstwege-polen",
+    "fundstelle": "S. 207",
+    "status": "belegt"
+  },
+  {
+    "id": "rn-wolf-wurfzeit",
+    "groesse": "Wurfzeit Wolf",
+    "einheit": "Tag.Monat",
+    "bezugsjahr": 2008,
+    "geltung": "Białowieża, 11 Würfe",
+    "quelle": "schmidt-2008-wolf-fortpflanzung-bialowieza",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "erfolgreiche Paarungen 30.1.–1.3.",
+    "wert": "19.04.–12.05."
+  },
+  {
+    "id": "rn-luchs-streifgebiet-kuder",
+    "groesse": "Streifgebiet Luchskuder, MCP 95 %",
+    "wert": 432,
+    "spanne": [
+      225,
+      532
+    ],
+    "einheit": "km²",
+    "bezugsjahr": 2015,
+    "geltung": "Böhmerwald",
+    "quelle": "belotti-2015-luchs-praedation-boehmerwald",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Luchsinnen 122 km² (77–166)"
+  },
+  {
+    "id": "rn-luchs-aktiv-daemmerung",
+    "groesse": "Aktivitätswahrscheinlichkeit Luchs in der Abenddämmerung (Modellwert erwachsene Luchsin, Herbst)",
+    "wert": 0.476,
+    "einheit": "Anteil",
+    "bezugsjahr": 2014,
+    "geltung": "Böhmerwald",
+    "quelle": "heurich-2014-luchs-aktivitaet",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Tag 0,335, Nacht 0,356, Morgendämmerung 0,451"
+  },
+  {
+    "id": "rn-luchs-rissintervall-reh",
+    "groesse": "Zeit von Riss zu Riss beim Reh",
+    "spanne": [
+      4.73,
+      6.71
+    ],
+    "einheit": "Tage",
+    "bezugsjahr": 2015,
+    "geltung": "Böhmerwald, 10 Luchse, 359 Risse",
+    "quelle": "belotti-2015-luchs-praedation-boehmerwald",
+    "fundstelle": "Tab. 4",
+    "status": "belegt",
+    "anmerkung": "davon am Riss 2,8–3,9 Tage"
+  },
+  {
+    "id": "rn-fuchs-streifgebiet-dorf",
+    "groesse": "Streifgebiet Fuchs in Dörfern, MCP 95 %",
+    "wert": 74.6,
+    "einheit": "ha",
+    "bezugsjahr": 2012,
+    "geltung": "Oberbayern, Dörfer und Kleinstädte",
+    "quelle": "janko-2012-dorffuchs-bayern",
+    "fundstelle": "S. 189",
+    "status": "belegt",
+    "anmerkung": "Altfüchse 96 ha, Jungfüchse 35 ha"
+  },
+  {
+    "id": "rn-fuchs-aktiv-mittag",
+    "groesse": "Aktivitätsanteil Fuchs um die Mittagszeit",
+    "wert": 0.2,
+    "einheit": "Anteil",
+    "bezugsjahr": 2021,
+    "geltung": "Wattenmeerküste, 5 Füchse",
+    "quelle": "schwemmer-2021-fuchs-marderhund-wattenmeer",
+    "fundstelle": "S. 9, Abb. 7",
+    "status": "belegt",
+    "anmerkung": "nachts und in der Dämmerung 45–85 %"
+  },
+  {
+    "id": "rn-wildkatze-nachtstrecke-kuder",
+    "groesse": "nächtliche Strecke Wildkatzenkuder im Winter/Frühjahr",
+    "wert": 5.5,
+    "einheit": "km/Nacht",
+    "bezugsjahr": 2001,
+    "geltung": "Saarland/Rheinland-Pfalz, 3 Kuder",
+    "quelle": "wittmer-2001-wildkatze-saarland",
+    "fundstelle": "S. 365–366, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Sommer/Herbst 3,0 km; Maximum 13,3 km"
+  },
+  {
+    "id": "rn-wildkatze-nachtanteil",
+    "groesse": "Anteil nächtlicher Nachweise Wildkatze (Fotofallen)",
+    "wert": 0.702,
+    "einheit": "Anteil",
+    "bezugsjahr": 2022,
+    "geltung": "Italien",
+    "quelle": "lazzeri-2022-wildkatze-aktivitaet-italien",
+    "fundstelle": "Abstract, S. 1776",
+    "status": "belegt",
+    "anmerkung": "Tag 20 %, Dämmerung 9,8 %; Übertragung auf Thüringen ist Annahme"
+  }
+]

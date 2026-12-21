@@ -2,7 +2,7 @@
 titel: Wildverhalten unter Jagddruck – Aktivität, Raumnutzung, Flucht, Sichtbarkeit
 thema: wild-jagd
 status: schaetzung
-stand: 2026-12-21
+stand: 2026-12-22
 geltung: Mitteleuropa (Telemetrie aus Deutschland, Frankreich, Tschechien/Schweden; Rehwild aus zwölf europäischen Populationen); keine Thüringer Telemetriestudie gefunden
 quellen: [johann-2020-aktivitaet-wildschwein, johann-2020-tagesstreifgebiete-wildschwein, keuling-stier-2009-raumnutzung-schwarzwild-mv, olejarz-2024-fluchtverhalten-wildschwein-jagd, chassagneux-2020-rotwild-drueckjagd-flucht, coppes-2017-rotwild-wege-erholung, fiederer-heurich-2023-huftiermonitoring-nlp-bw, heute-2022-rehwildprojekt-nrw, hohmann-2018-jagdruhe-pfaelzerwald, franke-ebert-2020-befliegung-reinhardswald, troeger-hohmann-2021-drohne-waermebild, bonnot-2020-fear-of-the-dark, servanty-2011-schwarzwild-jagddruck-demografie, linderoth-2010-schwarzwildprojekt-boeblingen, lvwa-st-2024-pm-jagdstrecke-2023-24, nitze-2018-schwarzwildbejagung-sachsen, ml-ni-2024-landesjagdbericht-2023-24, jarnemo-2014-rotwild-drueckjagd, pegel-2000-rehwildprojekt-borgerhau]
 ---
@@ -64,7 +64,7 @@ Jagd verändert, wann und wo Wild frisst. Ruhe in Verjüngungsflächen bei gleic
 
 ## Bedeutung für die Simulation
 
-- Stündliche Aktivitätskurve: Schwarzwild nachtbetont (Tagaktivität 8–18 % je nach Jagd). Reh dämmerungsbetont mit rund 60 % der Aktivität in den Dämmerungsstunden; Tagesindex (Tag gegen Nacht) in ruhiger Lage und Schonzeit etwa 0,5, in stark gestörter Lage etwa 0,33 [bonnot-2020-fear-of-the-dark]; Jagdzeit als Teiler 1,2 (abgeleitet, gilt nur in ruhiger Lage); Luchs hebt ihn in der Schonzeit leicht (×1,2) [bonnot-2020-fear-of-the-dark]; Kennungen `wi-aktivitaet-reh-*`. Rotwild dämmerungsbetont (Form nicht belegt, Annahme).
+- Stündliche Aktivitätskurve: Schwarzwild nachtbetont (Tagaktivität 8–18 % je nach Jagd). Reh dämmerungsbetont mit rund 60 % der Aktivität in den Dämmerungsstunden; Tagesindex (Tag gegen Nacht) in ruhiger Lage und Schonzeit etwa 0,5, in stark gestörter Lage etwa 0,33 [bonnot-2020-fear-of-the-dark]; Jagdzeit als Teiler 1,2 (abgeleitet, gilt nur in ruhiger Lage); Luchs hebt ihn in der Schonzeit leicht (×1,2) [bonnot-2020-fear-of-the-dark]; Kennungen `wi-aktivitaet-reh-*`. Rotwild dämmerungsbetont, bei Tageslicht unter Störung fast inaktiv (Telemetrie Darß und Thüringer Wald, Einzelheiten und weitere Tagesgänge in `raumnutzung-und-bewegung.md`).
 - Nach Bewegungsjagd: Wild der betroffenen Zellen für 1–2 Tage um 1,5–2 km verschieben; Sichtbarkeit in Folgetagen senken (Annahme).
 - Sichtbarkeit vom Stand: Faktor nach Bestandestyp 0,6–1,0 (übertragen aus Luftzählung, Spielannahme).
 - Schwarzwild-Fortpflanzung nach Mast (Böblingen) und Jagddruck (Servanty) als Spanne für gap 7.
@@ -73,4 +73,6 @@ Jagd verändert, wann und wo Wild frisst. Ruhe in Verjüngungsflächen bei gleic
 
 - Telemetrie oder Fotofallen-Aktivität aus Thüringen.
 - Fluchtdistanzen von Reh und Rotwild bei Begegnungen mit Erholungssuchenden: für Rotwild teilweise geklärt am 21.12.2026 (Wegemeidung über 75 m, 286–371 m Abstand je nach Besucherzahl; Wildschwein 31–92,5 m), für das Reh weiter offen; siehe [Besucher im Wald](../alltag/besucher-zahlen-und-wirkung.md).
+
+- Fluchtdistanzen bei Begegnungen mit Erholungssuchenden: für Rotwild (Norwegen, Schottland) und Muffel inzwischen am Volltext gelesen, für Reh nur Fluchtstrecken; siehe `raumnutzung-und-bewegung.md`.
 - Aktivitätskurven für Dam- und Muffelwild.

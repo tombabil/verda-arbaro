@@ -2,7 +2,7 @@
 titel: Damwild in Thüringen
 thema: arten
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-22
 geltung: Thüringen; Vergleichswerte Niedersachsen und Deutschland
 quellen: [thueregvo-2014, thjgavo-2026, lra-sm-2021-thjgavo-lesefassung, gvbl-th-2026-nr6-entlastungsgesetz, tlt-2018-drs-6-5775-wildtiere-bejagung, thuerjzvo-2019, djv-2026-jahresstrecken-laender, pefc-thueringen-2015-waldbericht, tlt-2023-drs-7-7753-rotwild-verinselung, bfn-2015-skripten-409-invasivitaet-wirbeltiere, ffh-richtlinie-2025, nlt-2017-drs-17-8065-mufflon-wolf, ml-ni-2024-landesjagdbericht-2023-24, tll-2012-richtwerte-gehegewild, anke-2007-winteraesung-schalenwild, thueringenforst-2026-wildbret-erfurt-willrode, gleich-2008-damwild-telemetrie]
 ---
@@ -105,6 +105,6 @@ Damwild verbeißt und schält; als Rudeltier kann es örtlich starke Schäden ve
 - Gilt 2026 noch die ThürEGVO von 2014, oder gibt es eine Neufassung? (amtliches Portal prüfen)
 - Flächen der Damwild-Einstandsgebiete und Bestand bzw. Strecke je Hegegemeinschaft.
 - Amtliche Thüringer Damwildstrecke mit Aufteilung nach Geschlecht, Alter und Fallwild.
-- Streifgebiete und Dichten von freilebendem Damwild in Mitteldeutschland. Die Brandenburger GPS-Studie an der Grünbrücke über die A 11 (Schorfheide-Chorin, 10 Sendertiere) liefert im veröffentlichten Zwischenbericht keine Streifgebiete, sondern nur methodische Befunde: Die Grünbrücke wird nach Videoaufzeichnung stark von Damwild genutzt; 2007 querten besenderte Tiere sie 24-mal, die 4-Stunden-Ortungen zeigten aber nur eine Querung; für Querungen wäre mindestens ein 10-Minuten-Takt nötig, der eine tragbare Batterie in 150–220 Tagen leert [gleich-2008-damwild-telemetrie, S. 143–149, Tab. 1]. Ob die Endauswertung erschienen ist, ist offen.
+- Streifgebiete und Dichten von freilebendem Damwild in Mitteldeutschland. Die Brandenburger GPS-Studie an der Grünbrücke über die A 11 (Schorfheide-Chorin, 10 Sendertiere) liefert im veröffentlichten Zwischenbericht keine Streifgebiete, sondern nur methodische Befunde: Die Grünbrücke wird nach Videoaufzeichnung stark von Damwild genutzt; 2007 querten besenderte Tiere sie 24-mal, die 4-Stunden-Ortungen zeigten aber nur eine Querung; für Querungen wäre mindestens ein 10-Minuten-Takt nötig, der eine tragbare Batterie in 150–220 Tagen leert [gleich-2008-damwild-telemetrie, S. 143–149, Tab. 1]. Die Auswertungen sind inzwischen gelesen (Streifgebiete, Tagesstrecke, Feldnutzung, Grünbrücke); sie stehen in `../wild-jagd/raumnutzung-und-bewegung.md`. Thüringer Streifgebiete fehlen weiter.
 - Herkunft der Thüringer Vorkommen (Aussetzungen, Gatterausbrüche).
 - Erfahrungen mit Damwild in Wolfsterritorien (Ohrdruf).

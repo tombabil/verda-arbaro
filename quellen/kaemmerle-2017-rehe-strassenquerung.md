@@ -29,3 +29,13 @@ GPS-Telemetrie von Rehen in der Oberrheinebene und im Hegau (FVA-Projekt, 2010�
 ## Grenzen
 
 Kleine Stichprobe getöteter Sendertiere; keine Altersklassen; keine Aussage, wie oft Rehe den Wald verlassen.
+
+## Ergänzung 21.12.2026
+
+Erneut gelesen (Methoden, Results, Abb. 3–5, Discussion):
+
+- Data processing: GPS-Ortung etwa alle 15 min; nur standorttreue Tiere ausgewertet (keine Abwanderer). 27 von 32 Tieren hatten die Straße im Streifgebiet, die übrigen nutzten sie als Grenze und querten seltener.
+- Results: An 99,8 % aller Versuchstage wurde mindestens eine Querung erfasst; im Mittel 6,1 Querungen je Tier und Woche (Standardabweichung 5,5), je Tier insgesamt im Mittel 409 (SD 508).
+- Results, Abb. 3: Wöchentliche Querungen steigen mit der Wegstrecke; Böcke bewegten sich mehr als Geißen, am meisten in der Brunft; Geißen bewegten sich um die Setzzeit deutlich weniger.
+- Results, Abb. 5: Stündliche Bewegungsstrecke der Tiere im Mittel zwischen 3 und 550 m je Stunde je nach Tageszeit und Jahreszeit; Verkehr 1–355 Fahrzeuge je Stunde. Querungswahrscheinlichkeit am höchsten in der Dämmerung.
+- Discussion: Bei langen Tagen verlagern sich Querungen in die Dunkelheit, an kurzen Wintertagen in den frühen Morgen und späten Nachmittag; dort überlagern sie sich mit dem Berufsverkehr (besonders Oktober–März), im Juli/August auch tagsüber.
