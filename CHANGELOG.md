@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Sechs Ereigniseinträge zu Thüringer Großereignissen (Schneebruch 1980 und 1981, Nonne 1994–1996, Nachkriegskalamität, Immissionsschäden, Winterstürme) und zwei Einträge zu Klimaprojektionen je Naturraum und Kreis.
 - Wasserrückhalt im Wald: sechs Einträge (Wasserhaushalt nach Baumart, Hochwasser, Wege als Abflusswege, Maßnahmen, Recht und Förderung, Thüringer Projekte), 57 Quellen, 162 Kennzahlen.
 - Faktencheck der Praxisbehauptungen, vierte Runde: 99 Behauptungen mit Urteil, vier neue Einträge, 53 Quellen, 54 Kennzahlen.
 - 17 teilweise gelesene Werke nachgelesen (11 jetzt vollständig, 36 Kennzahlen); Holzmarkt-Block der Praxisstimmen vollständig neu ausgewertet; rechtliche Hinweise in drei Einträgen neutral gefasst.

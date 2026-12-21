@@ -19,45 +19,45 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 307**, davon 51 mit Vorrang; 72 mit DOI, 47 mit ISBN, 52 mit freier Fassung.
+**Werke gesamt: 319**, davon 57 mit Vorrang; 74 mit DOI, 49 mit ISBN, 53 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
 | Waldbau, Dauerwald und Plenterwald | 31 | 8 |
 | Wachstum, Ertrag, Standort und Relief | 23 | 1 |
 | Boden, Wasser und Kohlenstoff | 28 | 10 |
-| Störungen: Käfer, Sturm, Dürre, Klima | 24 | 5 |
+| Störungen: Käfer, Sturm, Dürre, Klima | 33 | 10 |
 | Wild, Jagd, Verbiss und Schäle | 46 | 8 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 36 | 6 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 17 | 2 |
 | Arten, Totholz, Naturschutz und Rewilding | 26 | 0 |
 | Recht, Betrieb, Ökonomie und Holzernte | 50 | 4 |
-| Amtliche Dokumente, Daten und Landesrecht | 26 | 7 |
+| Amtliche Dokumente, Daten und Landesrecht | 29 | 8 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 129 |
-| teilweise bestätigt | 113 |
-| unbestätigt | 65 |
+| verifiziert | 135 |
+| teilweise bestätigt | 120 |
+| unbestätigt | 64 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 56 |
-| nur gedruckt | 68 |
-| frei, von Hand abrufbar | 87 |
+| Bezahlschranke | 58 |
+| nur gedruckt | 76 |
+| frei, von Hand abrufbar | 89 |
 | nicht veröffentlicht | 32 |
 | Zugang ungeklärt | 64 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 61 |
-| bericht | 37 |
-| buch | 46 |
+| amtlich | 64 |
+| bericht | 39 |
+| buch | 49 |
 | buchkapitel | 8 |
 | datensatz | 7 |
-| dissertation | 8 |
-| sonstiges | 35 |
-| zeitschriftenartikel | 105 |
+| dissertation | 9 |
+| sonstiges | 34 |
+| zeitschriftenartikel | 109 |
 
 ## Legende
 
@@ -191,11 +191,34 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ### Störungen: Käfer, Sturm, Dürre, Klima
 
+- **Baier, Ulf (1995):** Massenvermehrung von Lymantria monacha L. in den Fichtenwäldern Thüringens. Landesanstalt für Wald und Forstwirtschaft Gotha. *Mitteilungen der Landesanstalt für Wald und Forstwirtschaft*, Heft 9: 7–16.
+  ISSN 0942-475X
+  Hindernis: nur gedruckt (Schriftenreihe der Landesanstalt Gotha (Verlag Kirchner), nicht online gefunden; Bibliothek oder Fernleihe). Wofür: Thüringer Primärbericht zur Nonnen-Massenvermehrung 1994/95 (Fraßflächen, Zwangsnutzung, Überwachung); Gegenprüfung der Zahlen im Ereigniseintrag ereignis-nonne-1994-1996.
+  Nachweis: teilweise bestätigt – Zitiert in Uhlíková u. a. 2011, Šumarski list 135, S. 482, https://hrcak.srce.hr/file/111440; Reihe in der DNB (ISSN 0942-475X, Gotha: Kirchner, 1993–2001) https://d-nb.info/017033926.
+  Anmerkung: Ob Heft 9 im Jahr 1995 erschien, nur sekundär belegt. Inhaltlich wohl ähnlich dem gelesenen Symposiumsbeitrag Baier 1996 (Mitt. BBA 322, S. 145–152); Vorrang deshalb mäßig.
+  Suche: `Baier "Massenvermehrung von Lymantria monacha" Fichtenwäldern Thüringens Mitteilungen Landesanstalt Wald Forstwirtschaft Gotha 9 1995` · Kennung: `baier-1995-lymantria-fichtenwaelder-thueringen`
+- **Baier, Ulf (1997):** Waldschutzsituation 1996/97 in Thüringen. *AFZ/Der Wald* 52(7): 365–369.
+  Hindernis: nur gedruckt (Jahrgang 1997 der AFZ/Der Wald nicht frei online; Bibliothek oder Fernleihe). Wofür: Originalbeleg für die 1996 behandelte Fichtenfläche in Thüringen (171 ha, bisher nur sekundär) und für das Absterben von Fichten-Althölzern in unbehandelten Trinkwasserschutzgebieten; Ende der Gradation.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis in Majunke, Möller & Funke 2004, Waldschutz-Merkblatt 52, S. 23, https://forst.brandenburg.de/sixcms/media.php/9/nonne.pdf.
+  Anmerkung: Bandzählung 52 für 1997 nicht am Original geprüft; die Sekundärquelle nennt nur Heft 7 (1997).
+  Suche: `Baier "Waldschutzsituation 1996/97 in Thüringen" AFZ Der Wald 1997 Heft 7 365` · Kennung: `baier-1997-waldschutzsituation-thueringen`
 - **Clasen, C.; Frischbier, N.; Zehner, T. (2008):** Ursachenanalyse zum Schadausmaß des Sturmes „Kyrill“ in Thüringen. *AFZ-DerWald* 63(14): 746–748.
   Hindernis: Bezahlschranke (Fachzeitschrift, Archiv nur für Abonnenten). Wofür: Thüringer Sturmschäden durch Kyrill nach Bestand und Gelände.
   Nachweis: teilweise bestätigt – Als „Clasen et al. 2008“ zitiert bei Arenhövel 2017 (LWF Wissen 80) https://lwg.bayern.de/mam/cms04/waldbau-bergwald/dateien/w80_arenh%C3%B6vel__fichte_in_th%C3%BCringen.pdf.
   Anmerkung: Existenz durch Zitate belegt; Titel, Band, Heft und Seiten aus der bisherigen Liste, nicht an einer Primärstelle bestätigt.
   Suche: `Clasen Frischbier Zehner 2008 AFZ-DerWald Kyrill Thüringen Ursachenanalyse` · Kennung: `clasen-2008-kyrill-thueringen`
+- **Demme, [Vorname nicht ermittelt] (1948):** Beitrag zum Forstschutz 1948 in der Sowjetischen Besatzungszone (Originaltitel nicht ermittelt). *Nachrichtenblatt für den Deutschen Pflanzenschutzdienst*, Heft 10/11.
+  freie Fassung <https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00009607/1948_Heft_10-11.pdf>
+  Hindernis: frei, von Hand abrufbar (Frei auf OpenAgrar, der Server antwortete am 21.12.2026 aber nicht (Zeitüberschreitung); von Hand herunterladen). Wofür: Jahresmengen der Borkenkäfer- und Sturmholzaufarbeitung im Thüringer Wald 1945–1948, Fläche, Einsatz eines Sonderbeauftragten für forstliche Großschäden; Zeitquelle für ereignis-sturm-borkenkaefer-thueringer-wald-1946.
+  Nachweis: teilweise bestätigt – Suchmaschinen-Treffer auf https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00009607/1948_Heft_10-11.pdf (Text selbst nicht geöffnet).
+  Anmerkung: Verfasser laut Suchtreffer „Landforstmeister Demme, Berlin“; Vorname, Titel, Band und Seiten nicht geprüft. Nach dem Suchtreffer: Thüringer Wald 1945 100.000 fm, 1946 145.000 fm aufgearbeitet; bis Ende 1948 rund 2,5 Mio. fm auf etwa 9.500 ha – unbestätigt, nicht verwendet.
+  Suche: `Nachrichtenblatt für den Deutschen Pflanzenschutzdienst 1948 Heft 10-11 Demme Forstschutz Thüringer Wald` · Kennung: `demme-1948-forstschutz-sbz-nachrichtenblatt`
+- **Gärtner, Sigmund (1987):** Untersuchungen zur Schneebruchgefährdung der Fichtenbestände des Thüringer Waldes in Abhängigkeit vom Standort. Dissertation, Technische Universität Dresden. S. 144, [35] Bl.
+  DNB <https://d-nb.info/881330329> · Fundort <https://d-nb.info/881330329>
+  Hindernis: nur gedruckt (Dissertation A, TU Dresden 1987, „nicht für den Austausch“; keine Online-Fassung gefunden). Wofür: Primärquelle zum Schneebruch Dezember 1981 im Thüringer Wald: Ablauf (4.–10.12.1981), Schadmenge (5,4 Mio. Efm laut Freise 2005), Gefährdung nach Standort, Höhenlage, Bestand; klärt die Spanne 4–5,4 Mio. im Eintrag ereignis-schneebruch-1980-1981.
+  Nachweis: verifiziert – DNB SRU-Katalog, IDN 881330329 (https://d-nb.info/881330329); zitiert bei Freise 2005, S. 23 und Literaturverzeichnis.
+  Anmerkung: Ein Exemplar vermutlich in der SLUB Dresden / Bibliothek Tharandt; nicht geprüft.
+  Suche: `"Untersuchungen zur Schneebruchgefährdung der Fichtenbestände des Thüringer Waldes" Gärtner 1987 Dresden` · Kennung: `gaertner-1987-schneebruchgefaehrdung-thueringer-wald`
 - **Hoch, Gernot; Schopf, Axel; Weizer, Gerlinde (Hrsg.) (2019):** Der Buchdrucker: Biologie, Ökologie, Management. Wien: Bundesforschungszentrum für Wald (BFW).
   ISBN 978-3-903258-21-1 · DNB <https://d-nb.info/1236225856>
   Hindernis: nur gedruckt (Buch, Bezug über den BFW-Shop). Wofür: Temperaturschwellen, Generationen und Bekämpfung des Buchdruckers.
@@ -213,6 +236,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Abschnitt passt nicht genau (kein Thüringer Dokument); näher an „amtlich“ als an den übrigen Abschnitten. Dazu gehört die Pressemitteilung des Landes Niedersachsen vom 12.06.2018 zum Sicherungsstreifen.
   Suche: `"Nationalparkplan" Nationalpark Harz 2021 2030 Borkenkäfer Managementzone` · Kennung: `nlp-harz-2021-nationalparkplan`
+- **Schreiber, A.; Elmer, W.; Erlbeck, G. (1996):** Die Orkankatastrophe und Borkenkäferkalamität im Thüringer Wald: 1946 - 1956 ; Entstehung, Schadensbewältigung und Wiederbewaldung der Kahlflächenlandschaft im mittleren Thüringer Wald. Landesanstalt für Wald und Forstwirtschaft Gotha. Gotha: Landesanstalt für Wald und Forstwirtschaft. (Mitteilungen der Landesanstalt für Wald und Forstwirtschaft (Sonderdruck)). S. 98 S.
+  DNB <https://d-nb.info/953229467>
+  Hindernis: nur gedruckt (Kein Digitalisat gefunden; Bibliothek oder Fernleihe). Wofür: Hauptquelle zur Nachkriegskalamität im Thüringer Wald: Datum und Wetterlage des Sturms 1946, Schadholz je Jahr (Abgleich 2 gegen 5 Mio. fm), Schadfläche (26.000 ha), Aufarbeitung, Herkünfte der Wiederaufforstung; für den Eintrag ereignis-sturm-borkenkaefer-thueringer-wald-1946.
+  Nachweis: teilweise bestätigt – DNB-Katalog IDN 953229467 (https://d-nb.info/953229467); Autoren, Erscheinungsort Erfurt und 99 S. nach der Literaturliste bei Arenhövel et al. 2017 (LWF Wissen 80, S. 86).
+  Anmerkung: DNB nennt Gotha, 98 S., Zeitraum 1946–1956 und keine Verfasser; Arenhövel et al. zitieren Schreiber, Elmer, Erlbeck, Erfurt, 99 S., Zeitraum 1946–1954. Gewidmet dem Andenken des thüringischen Oberlandforstmeisters Dr. Ernst Brückner (laut DNB-Titelaufnahme).
+  Suche: `"Orkankatastrophe und Borkenkäferkalamität im Thüringer Wald" 1996 Gotha` · Kennung: `schreiber-1996-orkankatastrophe-thueringer-wald`
 - **Wermelinger, Beat (2004):** Ecology and management of the spruce bark beetle Ips typographus—a review of recent research. *Forest Ecology and Management* 202(1–3): 67–82.
   DOI [10.1016/j.foreco.2004.07.018](<https://doi.org/10.1016/j.foreco.2004.07.018>) · ISSN 0378-1127 · Fundort <https://doi.org/10.1016/j.foreco.2004.07.018>
   Hindernis: Bezahlschranke (Elsevier; im Repositorium der WSL (DORA, wsl:2513) nur Metadaten gefunden; eine archivierte Kopie lieferte HTML statt PDF). Wofür: Standardübersicht zu Angriffsschwelle, Ausbreitung, Gegenspielern und Bekämpfung des Buchdruckers; Gegenprüfung von FC-Y01, FC-Y02 und FC-Y14.
@@ -369,6 +398,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Zugang ungeklärt (Ministeriums-PDF lieferte HTML statt Dokument; Thüringer Staatsanzeiger nicht frei durchsuchbar). Wofür: Förderbedingungen für Herdenschutzhunde (Mindestherdengröße, Hundezahl) und Zäune in Thüringen.
   Nachweis: teilweise bestätigt – Thüringer Landtag Drs. 7/6942 (Datum 23. Mai 2022) und 7/8205 (vormalige Fassungen).
   Suche: `"Richtlinie Wolf/Luchs" Thüringer Staatsanzeiger 2018 2019 2022` · Kennung: `tmuen-richtlinie-wolf-luchs-fruehere-fassungen`
+- **Thüringer Ministerium für Umwelt, Energie und Naturschutz (TMUEN) mit Thüringer Landesamt für Umwelt, Bergbau und Naturschutz (TLUBN) (2023):** Zweiter Monitoringbericht zu den Folgen des Klimawandels in Thüringen (Monitoringbericht 2023 Klimawandelfolgen).
+  ISSN 2941-4024 · freie Fassung <https://umwelt.thueringen.de/fileadmin/001_TMUEN/Unsere_Themen/Klima/Klimaanpassung/Monitoringbericht_2023_Klimawandelfolgen.pdf>
+  Hindernis: frei, von Hand abrufbar (Landesportal umwelt.thueringen.de mit Captcha (Link11); nicht umgangen; im DNB-Katalog die Reihe (ISSN 2941-4024, ab 2022) nachgewiesen). Wofür: Thüringer Indikatoren für Wald und Klima: beobachtete Tage hoher Waldbrandgefahr (I-FW-6), Bodenwasservorrat unter Wald (I-BO-1+2), Waldklima/Wasserbilanz, Buchdruckerentwicklung – bisher nur über sächsische Nachbarindikatoren abgedeckt.
+  Nachweis: teilweise bestätigt – Verweis und Link im sächsischen Indikator I-Bo-2 Bodenwasser (LfULG 2025) https://klima.sachsen.de/download/I-Bo-2_Bodenwasser_2025.pdf.
+  Anmerkung: Titelangabe im sächsischen Dokument: „Zweiter Monitoringbericht Thüringen LUBN“; genaue Herausgeberschaft und Erscheinungsjahr am Original prüfen.
+  Suche: `"Monitoringbericht 2023 Klimawandelfolgen" Thüringen TMUEN` · Kennung: `tmuen-2023-monitoringbericht-klimawandelfolgen`
 - **Thüringer Ministerium für Umwelt, Energie, Naturschutz und Forsten (TMUENF), Kompetenzzentrum Wolf, Biber, Luchs (o. J.):** Monitoringbericht Wolf und Luchs in Thüringen (halbjährlich).
   Hindernis: frei, von Hand abrufbar (Veröffentlichung auf umwelt.thueringen.de; die Seite ist für automatischen Abruf durch eine Zugangsprüfung (Captcha) gesperrt). Wofür: Territorien, Individuen, Totfunde mit Ursache, Nutztier- und Wildtierrisse in Thüringen je Halbjahr; Abgleich mit DBBW-Zahlen; amtliche Webfassung des Managementplans 2025 bei derselben Stelle prüfen (FC-T01 bis FC-T07).
   Nachweis: teilweise bestätigt – Managementplan für den Wolf in Thüringen 2025, S. 13 und 45 (halbjährlicher Bericht auf der KWBL-Seite angekündigt): https://www.dbb-wolf.de/files/media/Management/Managementplaene/TH_Wolfsmanagementplan_2025.pdf.
@@ -671,6 +706,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/920324193.
   Anmerkung: Bisher als Eberswalder Dissertation geführt; laut DNB Diss. A der Akademie der Landwirtschaftswissenschaften der DDR, Berlin 1986.
   Suche: `"Zur Biologie, Ökologie und zum Massenwechsel von Phaenops cyanea" Apel 1986 Dissertation` · Kennung: `apel-1986-phaenops-dissertation`
+- **Beier, Christian; Ziegler, Katrin; Paeth, Heiko; Pinto, Joaquim G.; Sieck, Kevin; Buntemeyer, Lars; Geyer, Beate; Xoplaki, Elena; Espitia, Edgar; Braun, Christoph; Ehmele, Florian; Feldmann, Hendrik; Kadow, Christopher; Trachte, Katja (2026):** NUKLEUS—A First Convection-Permitting Multimodel Ensemble for Germany: Assessment of Future Changes in Temperature and Precipitation Extremes. *Journal of Climate* 39(21): 6145–6168.
+  DOI [10.1175/JCLI-D-25-0613.1](<https://doi.org/10.1175/JCLI-D-25-0613.1>) · ISSN 0894-8755 · Fundort <https://journals.ametsoc.org/view/journals/clim/39/21/JCLI-D-25-0613.1.xml>
+  Hindernis: Bezahlschranke (OpenAlex: oa_status closed, keine freie Fassung; Verlagsseite lieferte beim Prüfabruf HTTP 403). Wofür: Zukunftssignale (+2 K und +3 K, SSP3-7.0) der 3-km-Simulationen NUKLEUS für Temperatur- und Niederschlagsextreme, u. a. in der Pilotregion Thüringen/Sachsen/Sachsen-Anhalt; einzige konvektionserlaubende CMIP6-Projektion mit Thüringen-Bezug.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1175/JCLI-D-25-0613.1; OpenAlex https://api.openalex.org/works/doi:10.1175/JCLI-D-25-0613.1.
+  Anmerkung: Im Preprint Braun u. a. 2026 (egusphere-2026-2517) noch als „under review“ zitiert.
+  Suche: `"NUKLEUS" "Convection-Permitting Multimodel Ensemble for Germany" Beier 2026 Journal of Climate` · Kennung: `beier-2026-nukleus-zukunft-extreme`
 - **Dobbertin, Matthias (2002):** Influence of stand structure and site factors on wind damage comparing the storms Vivian and Lothar. *Forest Snow and Landscape Research* 77(1/2): 187-205.
   Hindernis: Zugang ungeklärt (Zeitschrift der WSL; ob eine freie Fassung im WSL-Archiv liegt, nicht geprüft). Wofür: Einfluss von Exposition und Standort auf Sturm- und Schneebruchschäden.
   Nachweis: teilweise bestätigt – Literaturzitat in Hanewinkel u. a. 2013 https://www.nw-fva.de/fileadmin/nwfva/publikationen/pdf/hanewinkel_2013_influence_of_stand.pdf (Websuche); nicht in Crossref.
@@ -681,6 +722,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (Verlagsfassung nur mit Lizenz; Repositoriumsfassung (BORIS Bern) beim Abruf nicht erreichbar (HTTP 503)). Wofür: Tabellen zu Insekten- und Pilzbefall je Saatgutpartie und Baumart prüfen (Faktencheck FC-I25; Risiko eingeschleppter Schaderreger bei Saatgutimport im Ereignismodul).
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/eap.1971.
   Suche: `"Are traded forest tree seeds a potential source of nonnative pests?" Franić 2019` · Kennung: `franic-2019-saatgut-schaderreger`
+- **Huff, Tobias (2015):** Natur und Industrie im Sozialismus: Eine Umweltgeschichte der DDR. Göttingen: Vandenhoeck & Ruprecht.
+  ISBN 978-3-525-31717-4 · DNB <https://d-nb.info/106337457X>
+  Hindernis: Bezahlschranke (Verlagsbuch, E-Book über den Verlag kostenpflichtig). Wofür: Waldschäden durch Immissionen und die verdeckte Waldsterbens-Debatte in der DDR (Bezirke Erfurt, Gera, Suhl): Erhebungen vor 1987, Geheimhaltung, Rauchschadzonen; für den Eintrag ereignis-immissionsschaeden-waldsterben-1989.
+  Nachweis: verifiziert – DNB-Katalog IDN 106337457X (https://d-nb.info/106337457X).
+  Anmerkung: Zugleich Dissertation Freiburg 2012 unter dem Titel „Hinter vorgehaltener Hand – Debatten über Wald und Umwelt in der DDR“ (laut DNB).
+  Suche: `Huff "Natur und Industrie im Sozialismus" 2015 Vandenhoeck` · Kennung: `huff-2015-natur-industrie-sozialismus`
 - **Indermühle, Martin; Raetz, P.; Volz, R. (2005):** LOTHAR – Ursächliche Zusammenhänge und Risikoentwicklung: Synthese des Teilprogramms 6. Bundesamt für Umwelt, Wald und Landschaft (BUWAL). Bern: BUWAL. (Umwelt-Materialien Nr. 184: Wald).
   DNB <https://d-nb.info/975335227> · Fundort <https://d-nb.info/975335227>
   Hindernis: Zugang ungeklärt (Vollbericht (145 S.) online nicht gefunden; Bibliothek oder Fernleihe, ggf. Publikationsarchiv des BAFU). Wofür: Zahlen zum Sturmschadenvergleich Plenterwald gegen gleichförmige Bestände nach Lothar (bisher nur die Kurzfassung gelesen).
@@ -704,6 +751,17 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Nur als Zitat „nach Lobinger 1998“ in lemme-2026-eichenkronen-2027 belegt; Vorname nicht ermittelt.
   Suche: `Lobinger 1998 Schwammspinner Eichenwickler Absterben Eiche Franken LWF` · Kennung: `lobinger-1998-schwammspinner-eichenausfall`
+- **Pfauch, Wolfgang (Hrsg.) (1999):** Die Orkankatastrophe und Borkenkäferkalamität im Thüringer Wald 1946 bis 1945 - 50 Jahre danach. Thüringer Forstverein e. V. Erfurt: Thüringer Forstverein. S. 168 S.
+  DNB <https://d-nb.info/957124988>
+  Hindernis: nur gedruckt (Vereinsschrift, kein Digitalisat gefunden). Wofür: Rückblick 50 Jahre nach der Nachkriegskalamität: Entwicklung der Wiederaufforstungen, Zeitzeugenberichte, Lehren; Ergänzung zu Schreiber et al. 1996.
+  Nachweis: verifiziert – DNB-Katalog IDN 957124988 (https://d-nb.info/957124988).
+  Anmerkung: Titel wörtlich nach DNB, dort „1946 bis 1945“ (offensichtlicher Katalogfehler, gemeint wohl 1946 bis 1949 oder 1956). Redaktion laut DNB W. Pfauch und Michael Kolbe.
+  Suche: `"Orkankatastrophe und Borkenkäferkalamität im Thüringer Wald" "50 Jahre danach" Thüringer Forstverein 1999` · Kennung: `pfauch-1999-orkankatastrophe-50-jahre-danach`
+- **Rottmann, Michael (1985):** Schneebruchschäden in Nadelholzbeständen: Beiträge zur Beurteilung der Schneebruchgefährdung, zur Schadensvorbeugung und zur Behandlung schneegeschädigter Nadelholzbestände. Frankfurt am Main: Sauerländer. V, 159 S.
+  ISBN 3-7939-0680-9 · DNB <https://d-nb.info/860022951> · Fundort <https://d-nb.info/860022951>
+  Hindernis: nur gedruckt (Buch 1985, keine freie Online-Fassung gefunden). Wofür: Standardwerk zur Schneebruchgefährdung (Höhenlage, Exposition, Bestandesmerkmale) und zur Behandlung geschädigter Bestände; Grundlage für Gefährdungsfunktion und Folgeschäden im Ereignismodul Schneebruch; vielfach zitiert (u. a. Nykänen 1997, Müller 2002).
+  Nachweis: verifiziert – DNB SRU-Katalog, IDN 860022951 (https://d-nb.info/860022951).
+  Suche: `Rottmann 1985 "Schneebruchschäden in Nadelholzbeständen" Sauerländer` · Kennung: `rottmann-1985-schneebruchschaeden-nadelholz`
 - **Sjöström, Johan; Plathner, Frida Vermina; Granström, Anders (2019):** Wildfire ignition from forestry machines in boreal Sweden. *International Journal of Wildland Fire* 28(9): 666–677.
   DOI [10.1071/WF18229](<https://doi.org/10.1071/WF18229>) · ISSN 1049-8001 · Fundort <https://connectsci.au/wf/article/28/9/666/21476/Wildfire-ignition-from-forestry-machines-in-boreal>
   Hindernis: Bezahlschranke (Volltext beim Verlag nur gegen Gebühr; Zusammenfassung frei). Wofür: Häufigkeit und Ursachen von Bränden, die Forstmaschinen auslösen, als Ersatzgröße für das Brandrisiko von Holzernte bei Trockenheit (Faktencheck FC-K07); prüfen, ob auch Brände der Maschinen selbst behandelt werden.
@@ -1366,6 +1424,16 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Regierungsmedienkonferenz vom 16.08.2024 (Steckbrief tsk-2024-regierungsmedienkonferenz-aktionsplan-wald, https://regierungsmedienkonferenz-des-freistaats-thueringen.podigee.io/feed/mp3); Erwähnung im Plenarprotokoll-Auszug https://forum.thueringer-landtag.de/fileadmin/odf/downloads/Auszug%20Plenarprotokoll_9.pdf.
   Anmerkung: Kein Landeswaldprogramm im Sinne von § 7 ThürWaldG belegt; eventuell identisch mit oder Nachfolger des „10-Punkte-Aktionsplans für einen gesunden und resilienten Wald“ vom August 2019.
   Suche: `"Aktionsplan Wald 2030ff" Thüringen` · Kennung: `tmil-2019-aktionsplan-wald-2030ff`
+- **Thüringer Ministerium für Landwirtschaft, Naturschutz und Umwelt (1995):** Waldzustandsbericht 1995 des Freistaates Thüringen. Erfurt: Thüringer Ministerium für Landwirtschaft, Naturschutz und Umwelt, Ref. Öffentlichkeitsarbeit.
+  Hindernis: nur gedruckt (Broschüre, nicht online gefunden (auch nicht in der Parlamentsdokumentation des Landtags)). Wofür: Amtliche Thüringer Angaben zu Nonne, Fichtengespinstblattwespe und Luftbehandlungen 1995 (Flächen, Forstämter, Ausgang).
+  Nachweis: teilweise bestätigt – Reihe in der DNB (Waldzustandsbericht ... des Freistaates Thüringen, Erfurt: TMLNU, 1994–2000, ZDB 1235269-X) https://d-nb.info/017610109; Ausgabe 1995 zitiert in Landtagsdrucksache 2/687, S. 3, https://parldok.thueringer-landtag.de/ParlDok/dokument/12822/2_0687_einsatz_des_pflanzenschutzmittels_dimilin_kleine_anfrage_176.pdf.
+  Anmerkung: Genauer Titel der Einzelausgabe nicht geprüft.
+  Suche: `"Waldzustandsbericht" 1995 "Freistaat Thüringen" Ministerium für Landwirtschaft Naturschutz und Umwelt Erfurt` · Kennung: `tmlnu-1995-waldzustandsbericht-thueringen`
+- **Thüringer Ministerium für Landwirtschaft, Naturschutz und Umwelt (1996):** Waldzustandsbericht 1996 des Freistaates Thüringen. Erfurt: Thüringer Ministerium für Landwirtschaft, Naturschutz und Umwelt, Ref. Öffentlichkeitsarbeit.
+  Hindernis: nur gedruckt (Broschüre, nicht online gefunden; im Landtag nur als Ausschussvorlage 2/804 ohne Volltext verzeichnet). Wofür: Amtliche Thüringer Behandlungsfläche Nonne 1996 und Ausgang der Gradation (bisher nur sekundär 171 ha).
+  Nachweis: teilweise bestätigt – Reihe in der DNB https://d-nb.info/017610109; Ausgabe als Broschüre „Waldzustandsbericht 1996 des Freistaates Thüringen“ in der Parlamentsdokumentation des Thüringer Landtags (Ausschussvorlage 2/804 vom 08.10.1996) verzeichnet, https://parldok.thueringer-landtag.de/ParlDok/.
+  Anmerkung: Titel nach dem Vorlagentitel der Parlamentsdokumentation.
+  Suche: `"Waldzustandsbericht 1996 des Freistaates Thüringen" Erfurt TMLNU` · Kennung: `tmlnu-1996-waldzustandsbericht-thueringen`
 - **Thüringer Umweltministerium bzw. TLUBN (o. J.):** Verwaltungsvorschrift, Erlass oder Leitfaden zur Abgrenzung von Gräben „von wasserwirtschaftlich untergeordneter Bedeutung“ (§ 1 Abs. 2 ThürWG).
   Hindernis: Zugang ungeklärt. Wofür: Entscheidet, ob ein Grabenverschluss im Wald ohne wasserrechtliches Verfahren möglich ist.
   Nachweis: unbestätigt.
@@ -1470,12 +1538,12 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – https://api.crossref.org/works/10.1002/2688-8319.12087.
   Anmerkung: Frei abrufbar (Open Access, CC BY).
   Suche: `"Forestry contributed to warming of forest ecosystems in northern Germany" Blumröder 2021` · Kennung: `blumroeder-2021-forstwirtschaft-erwaermung`
-- **Deutscher Wetterdienst (DWD) (o. J.):** Nutzungsbedingungen und Lizenzhinweise zum Deutschen Klimaatlas und zu den Projektionsdaten (Referenz-Ensemble).
-  freie Fassung <https://www.dwd.de/copyright>
-  Hindernis: frei, von Hand abrufbar (Lizenz für Klimaatlas/Projektionen nicht eindeutig auffindbar). Wofür: Lizenz der Klimaatlas- und Projektionswerte für die Wiedergabe.
-  Nachweis: unbestätigt.
-  Anmerkung: Arbeitstitel. Bekannt ist nur die CDC-Open-Data-Lizenz CC BY 4.0 (Steckbrief dwd-2026-cdc-opendata); ob sie für Klimaatlas und Referenz-Ensemble gilt, ist offen (Steckbriefe dwd-2026-klimaatlas, dwd-2026-referenzensemble-v2026: lizenz unbekannt).
-  Suche: `DWD Klimaatlas Nutzungsbedingungen Lizenz Referenz-Ensemble Projektionsdaten` · Kennung: `dwd-laufend-klimaatlas-nutzungsbedingungen`
+- **Münder, Kristian; Seltmann, Christian Torsten; Wernicke, Jakob (2022):** Schlussbericht zum Verbundvorhaben: Bewirtschaftung der Fichte im Mittelgebirge unter Berücksichtigung des aktuellen Wachstumsgangs und Risikoabschätzung (FIRIS).
+  DOI [10.13140/RG.2.2.19056.12804](<https://doi.org/10.13140/RG.2.2.19056.12804>)
+  Hindernis: frei, von Hand abrufbar (Nur über ResearchGate (DOI), dort Anmeldung/Bot-Schutz; nicht umgangen. Kein Exemplar bei TIB/FNR gefunden.). Wofür: Einzige thüringisch-sächsische Auswertung zu Buchdrucker-Prädisposition (PAS, rasterbasiert), Fichtenwachstum nach Höhe (Feuchte- vs. Temperaturlimitierung um etwa 600 m) – Grundlage für eine Thüringer Höhenschwelle des Buchdruckerrisikos.
+  Nachweis: verifiziert – DataCite-Eintrag https://api.datacite.org/dois/10.13140/RG.2.2.19056.12804 ; verlinkt im waldwissen-Beitrag https://www.waldwissen.net/de/waldwirtschaft/waldbau/bestandespflege/risiken-und-chancen-der-fichte-in-den-mittelgebirgen-thueringens-und-sachsens.
+  Anmerkung: Projektlaufzeit 2016–2021, Partner Sachsenforst und ThüringenForst (FFK Gotha).
+  Suche: `FIRIS Schlussbericht Fichte Mittelgebirge Münder Seltmann Wernicke; FNR-Förderkennzeichen 22030613, 22030614` · Kennung: `muender-2022-firis-schlussbericht-fichte`
 - **Netherer, Sigrid; Lehmanski, Linda; Bachlehner, Albert; Rosner, Sabine; Savi, Tadeja; Schmidt, Axel; Huang, Jianbei; Paiva, Maria Rosa; Mateus, Eduardo; Hartmann, Henrik; Gershenzon, Jonathan (2024):** Drought increases Norway spruce susceptibility to the Eurasian spruce bark beetle and its associated fungi. *New Phytologist* 242(3): 1000–1017.
   DOI [10.1111/nph.19635](<https://doi.org/10.1111/nph.19635>) · ISSN 0028-646X · Fundort <https://doi.org/10.1111/nph.19635> · freie Fassung <https://doi.org/10.1111/nph.19635>
   Hindernis: frei, von Hand abrufbar (Open Access beim Verlag (CC BY), automatischer Abruf mit HTTP 403 verweigert; Fassungen auch bei OpenAgrar und Göttingen). Wofür: Neuester Feldversuch zu Dürre und Abwehrkraft der Fichte gegen Buchdrucker.

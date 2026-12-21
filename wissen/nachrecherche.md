@@ -884,3 +884,13 @@ Sechs neue Einträge unter `wasser-landschaft/`, 57 Quellensteckbriefe, 162 Kenn
 - **Rechtlich offen:** Begriff der „untergeordneten Bedeutung“ eines Grabens; Einordnung eines Grundwasserstaus in einem ausgenommenen Graben; Nachfolge der Bundesprogramme nach 2026.
 - **Für die Module (Code unverändert):** Interzeption und Sickerung nach Baumart, Abflussbeiwerte, Versickerung auf Wegen und Fahrspuren, Mindestvolumen für wirksamen Rückhalt, Stückkosten der Maßnahmen, Genehmigungswege.
 
+## Nach den Recherchen zu Großereignissen und Klimaprojektionen (21.12.2026)
+
+Sechs Ereigniseinträge (Schneebruch 1980 und 1981, Nonne 1994–1996, Sturm und Borkenkäfer ab 1946, Immissionsschäden um 1989, Sturmserie Februar 2022, Niklas 2015 mit weiteren Winterstürmen), 42 Quellen, 72 Kennzahlen. Zwei Einträge zu Klimaprojektionen (Naturräume und Kreise; Datenquellen und Lizenzen), 28 Quellen, 719 Kennzahlen.
+
+- **Berichtigt:** „Schneebruch 1980/81“ sind zwei getrennte Ereignisse (April 1980 Ostthüringen, Dezember 1981 Thüringer Wald und Schiefergebirge); Wiederkehr schwerer Nassschnee-Ereignisse 2 in 80 Jahren.
+- **Streitstände:** Schadholz 1981 (4 bis 5,4 Mio. fm, Maßeinheit ungeklärt); Nachkriegskalamität (2 oder 5 Mio. fm); Schadholz Februar 2022 (675.000 fm nach Betriebsmeldung, 502.400 m³ amtlich); Sommerniederschlag und heiße Tage in den Projektionen (die Kreissteckbriefe des Landes liegen weit über den EURO-CORDEX- und CMIP6-Auswertungen).
+- **Offen:** Schadflächen 1980 und 1981 nach Bezirken; Käferfolgeschäden 1982–1985; Kosten der Nonnenbekämpfung; Thüringer Zahlen zu Emma 2008, zum Orkan 1972 und zur Dürre 1976. Regionalisierte CMIP6-Werte gibt es bisher nur für SSP3-7.0 und nur je Naturraum; Wasserbilanz nach CMIP6 und Thüringer Projektionen für Buchdrucker-Generationen, Waldbrandtage, Schneedecke und Sturm fehlen.
+- **Noch zu tun:** Die sechs Kreiskennzahlen `geo-proj-*` zu Sommerniederschlag und heißen Tagen 2071–2100 auf „umstritten“ setzen; das berührt einen Parameter und geschieht mit der Anpassung der Module. Kreiswerte der Landessteckbriefe sind wegen der Nutzungsbedingungen der Quelle nur als Spannen wiedergegeben.
+- **Für die Module (Code unverändert):** drei Klimapfade je Naturraum-Gruppe und Jahrzehnt; Ereignistypen Nassschnee-Großbruch, Nonne an Fichte, mittelstarker Wintersturm.
+
