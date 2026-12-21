@@ -925,3 +925,13 @@ Bestandsschätzung: zwei Einträge (Zählverfahren; Weisergatter und Verbissaufn
 - **Rechtlich offen für Thüringen:** Zustimmung des Grundeigentümers und Grenzabstand für Ansitzeinrichtungen; Regel für Luderplätze; Zulässigkeit von Wildäckern im Wald; ob das Anfüttern am Saufang als Kirrung gilt.
 - **Streitstände:** Kraftfutter und Schäle; Flächenanteil von Äsungsflächen (0,25 bis 5 %); Pflege im Weisergatter (Bayern verbietet, Baden-Württemberg verlangt sie); Genauigkeit des Zähltreibens.
 
+## Nach der Recherche zu Wildkameras (21.12.2026)
+
+Neuer Eintrag `wild-jagd/wildkameras.md` (Leistung, Dichteschätzung, Praxis, Kosten, Auswertung), 42 Kennzahlen; Eintrag `alltag/wildkameras-datenschutz.md` überarbeitet.
+
+- **Berichtigt:** Die Position der Thüringer Datenschutzaufsicht ist jetzt belegt (keine Meldepflicht mehr; Auflagen zu Höhe, Ausrichtung, Einzelbild, Beschilderung, Löschfrist in der Regel 72 Stunden); die Speicherfristen der Länder stehen nebeneinander (48 und 72 Stunden).
+- **Eigene Annahme:** Die Formel, nach der die Streuung einer Dichteschätzung mit der Kamerazahl sinkt, ist nur an zwei Eichpunkten belegt.
+- **Nicht belegt:** um welchen Faktor eine Kirrung die Ereignisrate erhöht; Diebstahlquote je Kamera und Jahr; Wirkung der Höhenauflage auf den Erfassungsbereich; veröffentlichte Kameradichten für den Thüringer Wald; Thüringer Vergleich Kamera gegen Lockstock bei der Wildkatze.
+- **Rechtlich offen:** Rechte des Waldeigentümers gegenüber Kameras des Jagdpächters oder Dritter; Einordnung von Kameras des Landesforstbetriebs.
+- **Nicht gelesen (nicht frei zugänglich):** die Ursprungsarbeiten zu mehreren Dichteverfahren; sie stehen auf der Beschaffungsliste.
+
