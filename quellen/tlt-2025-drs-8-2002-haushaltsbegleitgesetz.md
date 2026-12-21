@@ -27,3 +27,5 @@ Begründung für die Abschaffung des dreijährlichen forstlichen Gutachtens (Ver
 ## Grenzen
 
 Entwurfsfassung; die verkündete Fassung steht in `gvbl-th-2026-nr1`. Die Kostenangabe ist nicht aufgeschlüsselt.
+
+Ergänzung 21.12.2026 (Bestandsschätzung): Begründung zu Art. 4 (S. 22): Die Feststellungen und Beurteilungen der Forstbehörde sollen nicht mehr an die Form eines Gutachtens gebunden sein, sondern können als einfache forstfachliche Stellungnahmen ergehen. Ein Verfahren, eine Mindeststichprobe oder ein Weiser für Revierinhaber wird in der Drucksache nicht genannt.

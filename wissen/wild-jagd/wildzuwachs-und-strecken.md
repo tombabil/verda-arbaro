@@ -11,7 +11,7 @@ quellen: [thjgavo-2026, tlt-2023-drs-7-7755-rotwild, tlt-2023-drs-7-8489-rehwild
 
 ## Kurzfassung
 
-Für die Abschussplanung rechnet Thüringen mit festen Zuwachsraten: Rot-, Dam- und Muffelwild 75 %, Rehwild 120 % des weiblichen Frühjahrsbestands pro Jahr. Das sind Planungsgrößen der Verordnung, keine gemessenen Werte. Die Rotwildstrecke lag 2014/15 bis 2021/22 zwischen rund 5.500 und 6.300 Stück im Jahr, davon drei Viertel bis mehr als vier Fünftel aus den Einstandsgebieten. Beim Rehwild ergibt eine eigene Summierung der Landtagsdaten rund 52.000 bis 55.000 Stück im Jahr (2020/21 bis 2022/23). Verlässliche Wilddichten (Tiere je 100 ha) wurden für Thüringen nicht gefunden.
+Für die Abschussplanung rechnet Thüringen mit festen Zuwachsraten: Rot-, Dam- und Muffelwild 75 %, Rehwild 120 % des weiblichen Frühjahrsbestands pro Jahr. Das sind Planungsgrößen der Verordnung, keine gemessenen Werte. Die Rotwildstrecke lag 2014/15 bis 2021/22 zwischen rund 5.500 und 6.300 Stück im Jahr, davon drei Viertel bis mehr als vier Fünftel aus den Einstandsgebieten. Beim Rehwild ergibt eine eigene Summierung der Landtagsdaten rund 52.000 bis 55.000 Stück im Jahr (2020/21 bis 2022/23). Verlässliche aktuelle Wilddichten (Tiere je 100 ha) wurden für Thüringen nicht gefunden; Einzelwerte aus der Losungszählung 1997/98 (Rotwild 3,7 je 100 ha in den Rotwildgebieten) und der Kotgenetik im Nationalpark Hainich 2018 (rund 3,4 Rothirsche je 100 ha) stehen in `bestandsschaetzung-verfahren.md` (Ergänzung 21.12.2026).
 
 ## Grundlagen
 
