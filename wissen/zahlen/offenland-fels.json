@@ -1,0 +1,667 @@
+[
+  {
+    "id": "olf-obk-felsbildungen-flaeche",
+    "groesse": "Kartierte Felsbildungen (Codes 5810 Bewuchs <10 %, 5820 <30 %), Flächen-, Linien- und Punktobjekte zusammen",
+    "wert": 64.4,
+    "einheit": "ha",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen, Offenland ohne Wald",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Codes 5810 (38,8 ha) und 5820 (25,6 ha)",
+    "status": "belegt",
+    "anmerkung": "Stand der Erfassung 1996–2013, Schwerpunkt um 2000; Felsen im Wald fehlen (Waldbiotopkartierung), daher Untergrenze. 396 Flächen-, 311 Linien-, 410 Punktobjekte"
+  },
+  {
+    "id": "olf-obk-schutthalden-flaeche",
+    "groesse": "Kartierte natürliche Block- und Felsschutthalden, Schuttfluren (Codes 5710 Bewuchs <10 %, 5720 <30 %)",
+    "wert": 55.9,
+    "einheit": "ha",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen, Offenland ohne Wald",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Codes 5710 (29,7 ha) und 5720 (26,2 ha)",
+    "status": "belegt",
+    "anmerkung": "Untergrenze; Halden im Wald und bewaldete Blockhalden (9180) nicht enthalten"
+  },
+  {
+    "id": "olf-obk-steinbrueche-gruben-flaeche",
+    "groesse": "Kartierte geschützte Lockergesteinsgruben und Steinbrüche mit Bewuchs < 30 % (Code 8101)",
+    "wert": 212.0,
+    "einheit": "ha",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Code 8101",
+    "status": "belegt",
+    "anmerkung": "anteilig nach Komplexprozenten; 1.134 Flächenobjekte (Objekte mit Anteil 8101 zusammen 639 ha), 147 Linien, 116 Punkte; in 580 Flächenobjekten nennt die Beschreibung einen Steinbruch"
+  },
+  {
+    "id": "olf-obk-aufschuettungen-gruben-flaeche",
+    "groesse": "Kartierte Aufschüttungsflächen (Halden) geschützter Gruben und Steinbrüche mit Bewuchs < 30 % (Code 8201)",
+    "wert": 115.2,
+    "einheit": "ha",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Code 8201",
+    "status": "belegt",
+    "anmerkung": "300 Flächenobjekte; in 141 nennt die Beschreibung Schiefer (Schieferhalden)"
+  },
+  {
+    "id": "olf-obk-steinriegel-flaeche",
+    "groesse": "Kartierte Steinriegel (Code 5520)",
+    "wert": 12.8,
+    "einheit": "ha",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Code 5520",
+    "status": "belegt",
+    "anmerkung": "überwiegend als Linien (632) und Punkte (469) erfasst, nur 41 Flächen; Medianfläche der Linienobjekte 220 m²"
+  },
+  {
+    "id": "olf-obk-lesesteinhaufen-anzahl",
+    "groesse": "Kartierte Lesesteinhaufen (Code 5530), Anzahl Objekte",
+    "wert": 2659,
+    "einheit": "Objekte",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Code 5530 (132 Flächen, 205 Linien, 2.322 Punkte; 13,6 ha)",
+    "status": "belegt"
+  },
+  {
+    "id": "olf-obk-8101-wertstufe-hoch",
+    "groesse": "Anteil der Flächenobjekte mit Steinbruch/Grube (8101) in Wertstufe ‚überdurchschnittlich bis hervorragend‘",
+    "wert": 74,
+    "einheit": "%",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Feld WERTSTUFE, 835 von 1.134 Objekten",
+    "status": "belegt"
+  },
+  {
+    "id": "olf-obk-8101-komplex-trockenrasen",
+    "groesse": "Anteil der Steinbruch-/Grubenobjekte (8101), die zugleich basiphilen Trocken-/Halbtrockenrasen (4211) enthalten",
+    "wert": 40,
+    "einheit": "%",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Komplexcodes: 449 von 1.134 Flächenobjekten",
+    "status": "belegt",
+    "anmerkung": "Feldgehölz naturnah (6214) in 342 Objekten (30 %), Ruderal-/Staudenflur 4710 in 352 (31 %), Trockengebüsch 6223 in 98 (9 %) – Hinweis auf fortgeschrittene Sukzession in einem Teil der Gruben"
+  },
+  {
+    "id": "olf-obk-schutthalde-verbuschung-nennung",
+    "groesse": "Anteil der Schutthaldenobjekte (5710/5720), deren Beschreibung Verbuschung nennt",
+    "wert": 21,
+    "spanne": [
+      18,
+      24
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Wortsuche ‚verbusch‘ in CHARAKTERI/WERTBESTIM: 5710 27 von 152, 5720 43 von 176",
+    "status": "schaetzung",
+    "anmerkung": "Textsuche, keine Messung; bei Felsen (5810) 24 von 214 (11 %), bei Steinbrüchen (8101) 60 von 1.134 (5 %)"
+  },
+  {
+    "id": "olf-obk-hohlweg-nennungen",
+    "groesse": "Objekte der Offenlandbiotopkartierung, deren Beschreibung einen Hohlweg nennt",
+    "wert": 3276,
+    "einheit": "Objekte",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Wortsuche ‚hohlweg‘: 1.159 Flächen, 2.027 Linien, 90 Punkte",
+    "status": "schaetzung",
+    "anmerkung": "Hohlwege haben keinen eigenen Code; Zahl ist nur ein Häufigkeitsanzeiger (Mehrfachnennung je Hohlweg möglich, Hohlwege im Wald fehlen)"
+  },
+  {
+    "id": "olf-obk-erdfall-nennungen",
+    "groesse": "Objekte der Offenlandbiotopkartierung, deren Beschreibung einen Erdfall nennt",
+    "wert": 786,
+    "einheit": "Objekte",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Wortsuche ‚erdfall‘: 552 Flächen, 14 Linien, 220 Punkte",
+    "status": "schaetzung",
+    "anmerkung": "Erdfälle haben keinen eigenen Code; zusätzlich 147 Nennungen ‚Erdfälle‘ (Plural), Überschneidung möglich; ‚Doline‘ nur 26-mal"
+  },
+  {
+    "id": "olf-obk-fels-mediangroesse",
+    "groesse": "Medianfläche eines Flächenobjekts mit Felsbildung (5810)",
+    "wert": 2430,
+    "einheit": "m²",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, 214 Flächenobjekte (Objektfläche einschließlich Komplexanteilen)",
+    "status": "belegt",
+    "anmerkung": "Steinbruch/Grube (8101): Median 2.601 m²; Schutthalde 5720: 4.631 m²"
+  },
+  {
+    "id": "olf-kosten-entbuschen-freischneider",
+    "groesse": "Entbuschen mit Kreissägeblatt am Freischneider (Aufwuchs 0,8–2,5 m, Stamm 2–7 cm, Deckung 40 %), günstige Bedingungen",
+    "wert": 594.9,
+    "spanne": [
+      594.9,
+      800.6
+    ],
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern (Kalkulationsgrundlage)",
+    "quelle": "beiersdorf-ullmann-2011-kostendatei-landschaftspflege",
+    "fundstelle": "Verfahren 6.1.2, S. 168–169",
+    "status": "belegt",
+    "anmerkung": "594,90 Maschinenring/Landwirte, 734,00 gewerbliche Unternehmen, 800,60 Umwelttechnikunternehmen; Teilkosten ohne Gemeinkosten und MwSt.; Deckung 60 %: Faktor 1,45, 80 %: 1,85"
+  },
+  {
+    "id": "olf-kosten-roden-gebueschflaeche",
+    "groesse": "Roden geschlossener Gebüschflächen (Deckung 100 %, 2–4 m) mit Überhältern per Motorsäge, Seilwinde",
+    "wert": 25239.5,
+    "spanne": [
+      20000.34,
+      31260.25
+    ],
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern (Kalkulationsgrundlage)",
+    "quelle": "beiersdorf-ullmann-2011-kostendatei-landschaftspflege",
+    "fundstelle": "Verfahren 6.1.4, S. 183–184",
+    "status": "belegt",
+    "anmerkung": "Maschinenring 25.239,50; gewerblich 31.260,25; Umwelttechnik 20.000,34; Hangneigung 25–40 % Faktor 1,05, 41–55 % 1,10. Maßstab für das Freistellen lange verbuschter Steinbrüche (eigene Übertragung)"
+  },
+  {
+    "id": "olf-kosten-roden-astschere-bagger",
+    "groesse": "Roden geschlossener Gebüschflächen mit Astschere am Bagger",
+    "wert": 2232.5,
+    "spanne": [
+      2232.5,
+      2476.18
+    ],
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "beiersdorf-ullmann-2011-kostendatei-landschaftspflege",
+    "fundstelle": "Verfahren 6.1.5, S. 186–187",
+    "status": "belegt",
+    "anmerkung": "nur befahrbare Flächen; an Felsen und Steilwänden nicht einsetzbar (eigene Einschätzung)"
+  },
+  {
+    "id": "olf-kosten-steinhaufen-anlegen",
+    "groesse": "Anlage hohlraumreicher Steinhaufen aus Findlingen und Wasserbausteinen (ohne Material)",
+    "wert": 23.98,
+    "spanne": [
+      23.98,
+      30.9
+    ],
+    "einheit": "EUR/t",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "beiersdorf-ullmann-2011-kostendatei-landschaftspflege",
+    "fundstelle": "Verfahren 13.2.3, S. 439–440",
+    "status": "belegt",
+    "anmerkung": "Maschinenring 23,98, gewerblich 30,90, Umwelttechnik 26,67 €/t"
+  },
+  {
+    "id": "olf-kletterfelsen-thueringen",
+    "groesse": "Kletterfelsen in Thüringen",
+    "wert": 120,
+    "einheit": "Felsen",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "dav-2023-klettern-thueringer-wald",
+    "fundstelle": "Abschnitt Thüringen (Seite Stand 07.12.2026)",
+    "status": "schaetzung",
+    "anmerkung": "‚knapp 120‘, davon über 100 frei zugänglich; Verbandsangabe"
+  },
+  {
+    "id": "olf-zechsteinguertel-kyffhaeuser-flaeche",
+    "groesse": "Fläche des Naturraums Zechsteingürtel am Kyffhäuser (Gipskarst)",
+    "wert": 50,
+    "einheit": "km²",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 335",
+    "status": "belegt",
+    "anmerkung": "1–4 km breit, rund 20 km lang"
+  },
+  {
+    "id": "olf-barbarossahoehle-laenge",
+    "groesse": "Länge der Barbarossahöhle (Schauhöhle, Gips/Anhydrit, ohne natürlichen Eingang)",
+    "wert": 800,
+    "einheit": "m",
+    "bezugsjahr": 2004,
+    "geltung": "Kyffhäuser",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 337",
+    "status": "umstritten",
+    "anmerkung": "‚etwa 800 m‘; touristisch erschlossen, daher kein LRT 8310; Höhlenkataster-Längenliste (Stand 2016) nennt für die Schauhöhle am Kyffhäuser rund 0,67 km (thv-2023-hoehlenkataster-thueringen)"
+  },
+  {
+    "id": "olf-hoehlen-kataster-anzahl",
+    "groesse": "Natürliche Höhlen im Höhlenkataster",
+    "wert": 593,
+    "einheit": "Höhlen",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen",
+    "quelle": "thv-2023-hoehlenkataster-thueringen",
+    "fundstelle": "Abschnitt Stand September 2023",
+    "status": "belegt",
+    "anmerkung": "Vereinskataster; dazu 78 Erdfälle/Dolinen, 25 Ponore, 40 Quellen (nur höhlenbezogen); 38 Höhlen verschwunden; Kreissummen ergeben 594"
+  },
+  {
+    "id": "olf-hoehlen-dichte",
+    "groesse": "Mittlere Höhlendichte",
+    "wert": 3.7,
+    "einheit": "Höhlen je 100 km²",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen",
+    "quelle": "thv-2023-hoehlenkataster-thueringen",
+    "fundstelle": "eigene Rechnung aus 593 Höhlen und rund 16.200 km² Landesfläche",
+    "status": "schaetzung"
+  },
+  {
+    "id": "olf-hoehlen-wartburgkreis",
+    "groesse": "Natürliche Höhlen im Wartburgkreis (Kreis mit den meisten Höhlen)",
+    "wert": 107,
+    "einheit": "Höhlen",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen, Wartburgkreis",
+    "quelle": "thv-2023-hoehlenkataster-thueringen",
+    "fundstelle": "Verteilung nach Kreisen",
+    "status": "belegt",
+    "anmerkung": "Kyffhäuserkreis und Nordhausen je 69, Eichsfeld 48, Saale-Orla und Saalfeld-Rudolstadt je 44"
+  },
+  {
+    "id": "olf-gipskarst-suedharz-flaeche",
+    "groesse": "Fläche des Zechstein-Gipskarstgürtels am Südharz",
+    "wert": 338,
+    "einheit": "km²",
+    "bezugsjahr": 2020,
+    "geltung": "Südharz (Niedersachsen, Thüringen, Sachsen-Anhalt)",
+    "quelle": "hubrich-kempe-2020-gipskarst-suedharz",
+    "fundstelle": "S. 39, 41",
+    "status": "belegt",
+    "anmerkung": "rund 90 km lang, über 180 registrierte Höhlen, Tausende Erdfälle"
+  },
+  {
+    "id": "olf-hoehlen-sulfatkarst-kyffhaeuser",
+    "groesse": "Höhlen im Sulfatkarst des Kyffhäusers",
+    "wert": 61,
+    "einheit": "Höhlen",
+    "bezugsjahr": 2024,
+    "geltung": "Kyffhäuser",
+    "quelle": "kempe-2024-gipskarst-deutschland",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "Südharz etwa 180, Ostharz 17, übrige Gebiete etwa 30 (länderübergreifend)"
+  },
+  {
+    "id": "olf-subrosion-flaechenanteil",
+    "groesse": "Anteil der Landesfläche mit auslaugungsfähigem Gestein im Untergrund",
+    "wert": 60,
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen",
+    "quelle": "katzschmann-2015-erdfaelle-thueringen",
+    "fundstelle": "S. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "olf-subrosionskataster-objekte",
+    "groesse": "Objekte im Thüringer Subrosionskataster (Erdfälle, Senken, alt und aktuell)",
+    "wert": 10000,
+    "einheit": "Objekte",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen",
+    "quelle": "katzschmann-2015-erdfaelle-thueringen",
+    "fundstelle": "S. 3",
+    "status": "belegt",
+    "anmerkung": "‚rund 10.000‘"
+  },
+  {
+    "id": "olf-erdfall-durchmesser-typisch",
+    "groesse": "Typischer Durchmesser eines Erdfalls",
+    "wert": 10,
+    "spanne": [
+      1,
+      150
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen",
+    "quelle": "katzschmann-2015-erdfaelle-thueringen",
+    "fundstelle": "S. 3",
+    "status": "belegt",
+    "anmerkung": "in der Regel bis 10 m, in Ausnahmen über 150 m; Beispiel Schmalkalden 1.11.2010: 25 m Durchmesser, 17 m tief"
+  },
+  {
+    "id": "olf-erdfall-verlandung",
+    "groesse": "Zeit bis ein frischer Erdfall zu einem flachen Trichter verlandet (Einzelfall)",
+    "wert": 5,
+    "einheit": "Jahre",
+    "bezugsjahr": 1999,
+    "geltung": "Südharz, Niedersachsen",
+    "quelle": "katzschmann-2015-erdfaelle-thueringen",
+    "fundstelle": "S. 8–9 (Nachbarbeitrag im selben Tagungsband)",
+    "status": "schaetzung",
+    "anmerkung": "Einzelfall: anfangs 2 m breit, 8–9 m tief"
+  },
+  {
+    "id": "olf-fledermaus-winterquartiere-monitoring",
+    "groesse": "Fledermaus-Winterquartiere im Landesmonitoring",
+    "wert": 180,
+    "einheit": "Quartiere",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen",
+    "quelle": "biedermann-2018-fledermausmonitoring-thueringen",
+    "fundstelle": "S. 45",
+    "status": "belegt",
+    "anmerkung": "‚etwa 180‘; dazu etwa 100 Wochenstuben von Mausohr und Kleiner Hufeisennase"
+  },
+  {
+    "id": "olf-winterquartier-mtbq",
+    "groesse": "Messtischblatt-Quadranten mit Winterquartier-Nachweisen",
+    "wert": 179,
+    "einheit": "MTB-Quadranten",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, 2011–2020",
+    "quelle": "ift-2021-bericht-rote-liste-fledermaeuse",
+    "fundstelle": "Tab. 1, S. 7",
+    "status": "belegt"
+  },
+  {
+    "id": "olf-trend-wq-kl-hufeisennase",
+    "groesse": "Jährliche Bestandsänderung Kleine Hufeisennase in Winterquartieren (Vertrauensbereich)",
+    "spanne": [
+      12.9,
+      16.5
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": 2019,
+    "geltung": "Thüringen, 2010–2019",
+    "quelle": "ift-2021-bericht-rote-liste-fledermaeuse",
+    "fundstelle": "Tab. 5, S. 14",
+    "status": "belegt"
+  },
+  {
+    "id": "olf-trend-wq-mausohr",
+    "groesse": "Jährliche Bestandsänderung Großes Mausohr in Winterquartieren (Vertrauensbereich)",
+    "spanne": [
+      3.0,
+      5.6
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": 2019,
+    "geltung": "Thüringen, 2010–2019",
+    "quelle": "ift-2021-bericht-rote-liste-fledermaeuse",
+    "fundstelle": "Tab. 5, S. 14",
+    "status": "belegt"
+  },
+  {
+    "id": "olf-trend-wq-mopsfledermaus",
+    "groesse": "Jährliche Bestandsänderung Mopsfledermaus in Winterquartieren (Vertrauensbereich)",
+    "spanne": [
+      -5.7,
+      -1.4
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": 2019,
+    "geltung": "Thüringen, 2010–2019",
+    "quelle": "ift-2021-bericht-rote-liste-fledermaeuse",
+    "fundstelle": "Tab. 5, S. 14",
+    "status": "belegt",
+    "anmerkung": "signifikante Abnahme"
+  },
+  {
+    "id": "olf-kl-hufeisennase-wq-summe",
+    "groesse": "Höchstsumme Kleine Hufeisennase in Winterquartieren",
+    "wert": 3179,
+    "einheit": "Tiere",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, 63 Winterquartiere, Winter 2016/17",
+    "quelle": "ift-2021-bericht-rote-liste-fledermaeuse",
+    "fundstelle": "S. 27–28",
+    "status": "belegt",
+    "anmerkung": "mittlere Individuenzahl je Quartier 3,5 (2001–10) → 6 (2011–20)"
+  },
+  {
+    "id": "olf-kyffhaeuser-winterquartiere-dichte",
+    "groesse": "Kontrollierte unterirdische Fledermaus-Winterquartiere je km² im Gipskarst des Kyffhäusers",
+    "wert": 0.5,
+    "einheit": "Quartiere/km²",
+    "bezugsjahr": 2019,
+    "geltung": "Kyffhäuser (100 km²)",
+    "quelle": "sauerbier-petrat-2019-fledermaeuse-kyffhaeuser",
+    "fundstelle": "S. 98",
+    "status": "schaetzung",
+    "anmerkung": "über 51 Quartiere auf 100 km² (eigene Division); mindestens 18 Gipshöhlen, 17 Keller, 7 Stollen"
+  },
+  {
+    "id": "olf-kosten-stollenverschluss",
+    "groesse": "Kosten eines fledermausgerechten Stollenverschlusses durch Unternehmer",
+    "spanne": [
+      600,
+      6700
+    ],
+    "einheit": "DM je Verschluss",
+    "bezugsjahr": 1997,
+    "geltung": "Hessen (Lahn-Dill, Limburg-Weilburg)",
+    "quelle": "koettnitz-heuser-1999-stollenabsicherung",
+    "fundstelle": "Einzelbeschreibungen S. 46–51",
+    "status": "belegt",
+    "anmerkung": "nominal etwa 307–3.426 EUR; mit Eigenleistung 950–1.950 DM"
+  },
+  {
+    "id": "olf-sukzession-silikatbruch-erste-baeume",
+    "groesse": "Zeit bis zu den ersten Bäumen in aufgelassenen Silikatsteinbrüchen",
+    "spanne": [
+      4,
+      10
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2007,
+    "geltung": "Tschechien, Silikat, ca. 500 m ü. NN",
+    "quelle": "trnkova-2010-sukzession-steinbrueche-silikat",
+    "fundstelle": "S. 336",
+    "status": "belegt",
+    "anmerkung": "Birke, Aspe; nass Erle, Grauweide"
+  },
+  {
+    "id": "olf-sukzession-silikatbruch-geschlossen",
+    "groesse": "Zeit bis zur geschlossenen Vegetationsdecke in Silikatsteinbrüchen",
+    "spanne": [
+      10,
+      15
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2007,
+    "geltung": "Tschechien",
+    "quelle": "trnkova-2010-sukzession-steinbrueche-silikat",
+    "fundstelle": "S. 341",
+    "status": "belegt"
+  },
+  {
+    "id": "olf-sukzession-silikatbruch-gehoelzdominanz",
+    "groesse": "Zeit bis zur Dominanz von Bäumen und Sträuchern in Silikatsteinbrüchen (frische/nasse Standorte)",
+    "wert": 25,
+    "einheit": "Jahre",
+    "bezugsjahr": 2007,
+    "geltung": "Tschechien",
+    "quelle": "trnkova-2010-sukzession-steinbrueche-silikat",
+    "fundstelle": "S. 336, Tab. 2 S. 338, S. 341",
+    "status": "belegt"
+  },
+  {
+    "id": "olf-sukzession-waldarten-einwanderung",
+    "groesse": "Anteil der Waldarten der Umgebung (100 m), die den Steinbruch besiedeln",
+    "wert": 75,
+    "einheit": "%",
+    "bezugsjahr": 2007,
+    "geltung": "Tschechien, Silikatsteinbrüche",
+    "quelle": "trnkova-2010-sukzession-steinbrueche-silikat",
+    "fundstelle": "S. 340, Abb. 3",
+    "status": "belegt",
+    "anmerkung": "‚knapp 75 %‘; Grünlandarten fast 90 %"
+  },
+  {
+    "id": "olf-sukzession-optimum-gebuesch-wald",
+    "groesse": "Mittleres Sukzessionsalter mit optimaler Ausprägung von Gebüsch- und Waldvegetation",
+    "wert": 38.3,
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Mitteleuropa, alle Störungstypen",
+    "quelle": "tichy-2020-sukzessionsoptima-vegetationstypen",
+    "fundstelle": "S. 345",
+    "status": "belegt",
+    "anmerkung": "Grasland 24,3; Ruderal 12,2; feuchte Vegetation 23,3 Jahre"
+  },
+  {
+    "id": "olf-sukzession-ruderalstadium-dauer",
+    "groesse": "Maximale Dauer des Ruderalstadiums",
+    "wert": 30,
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Mitteleuropa",
+    "quelle": "tichy-2020-sukzessionsoptima-vegetationstypen",
+    "fundstelle": "S. 348",
+    "status": "belegt",
+    "anmerkung": "‚bis etwa 30 Jahre, meist kürzer‘"
+  },
+  {
+    "id": "olf-sukzession-sandkiesgrube-ziel",
+    "groesse": "Zeit bis zur Zielvegetation in Sand- und Kiesgruben",
+    "wert": 25,
+    "einheit": "Jahre",
+    "bezugsjahr": 2011,
+    "geltung": "Tschechien",
+    "quelle": "rehounkova-2011-bergbaufolgeflaechen-tschechien",
+    "fundstelle": "PDF-S. 28–29",
+    "status": "belegt",
+    "anmerkung": "kühl-feucht: trockene Stellen binnen weniger Jahre Wald; warm-trocken: jahrzehntelang Waldsteppe"
+  },
+  {
+    "id": "olf-sukzession-halde-gehoelzdeckung-trocken",
+    "groesse": "Gehölzdeckung später Stadien auf trockenen Kohlehalden",
+    "wert": 30,
+    "einheit": "%",
+    "bezugsjahr": 2011,
+    "geltung": "Tschechien, Region Most (warm-trocken)",
+    "quelle": "rehounkova-2011-bergbaufolgeflaechen-tschechien",
+    "fundstelle": "PDF-S. 13",
+    "status": "belegt",
+    "anmerkung": "‚bis ca. 30 %‘, auch nach über 50 Jahren; Waldsteppe ab ca. 20 Jahren"
+  },
+  {
+    "id": "olf-sukzession-kalkbruch-trockenrasen",
+    "groesse": "Zeit bis zum typischen Trockenrasen im Kalksteinbruch bei angrenzendem Spenderbestand",
+    "spanne": [
+      25,
+      30
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 1995,
+    "geltung": "Deutschland",
+    "quelle": "gilcher-1995-lpk-steinbrueche",
+    "fundstelle": "S. 26",
+    "status": "schaetzung",
+    "anmerkung": "nur sekundär (die Quelle zitiert eine ältere Primärstudie)"
+  },
+  {
+    "id": "olf-sukzession-schwermetall-birkenwald",
+    "groesse": "Zeit bis zum Birken-Pionierwald auf schwächer schwermetallbelasteten Flächen nach Emissionsende",
+    "wert": 16,
+    "einheit": "Jahre",
+    "bezugsjahr": 2006,
+    "geltung": "Mansfelder Land (Sachsen-Anhalt)",
+    "quelle": "baumbach-2007-schwermetallrasen-weinberg-hettstedt",
+    "fundstelle": "S. 93, 100",
+    "status": "schaetzung",
+    "anmerkung": "Baumalter geschätzt; stark belastete Teile stagnieren im Pionierstadium"
+  },
+  {
+    "id": "olf-flaeche-tagebau-grube-steinbruch-th",
+    "groesse": "Fläche ‚Tagebau, Grube, Steinbruch‘ (ALKIS-Nutzungsart 15000)",
+    "wert": 3843,
+    "einheit": "ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, 31.12.2022",
+    "quelle": "tls-2023-flaechenerhebung-2022",
+    "fundstelle": "Tab. 1, S. 7",
+    "status": "belegt",
+    "anmerkung": "Altenburger Land 403, Nordhausen 299, Saale-Orla 287 ha; Halde 669 ha, Bergbaubetrieb 207 ha (S. 6)"
+  },
+  {
+    "id": "olf-kiesunternehmen-th",
+    "groesse": "Kies abbauende Unternehmen",
+    "wert": 43,
+    "einheit": "Unternehmen",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2023-drs-7-7659-kiesabbau",
+    "fundstelle": "Antwort 1, S. 1",
+    "status": "belegt",
+    "anmerkung": "davon 5 nur außerhalb des Bergrechts; keine Übersicht ehemaliger Kiesgruben (Antwort 4)"
+  },
+  {
+    "id": "olf-abbaustaetten-de",
+    "groesse": "Steinbrüche, Ton-, Kies- und Sandgruben",
+    "wert": 3900,
+    "einheit": "Abbaustätten",
+    "bezugsjahr": 2016,
+    "geltung": "Deutschland",
+    "quelle": "bt-2018-drs-19-2678-sand-kies",
+    "fundstelle": "Antwort 9, S. 7",
+    "status": "belegt",
+    "anmerkung": "‚rund‘; neuer Flächenbedarf je Jahr Kies/Sand 9,15 km², Steinbrüche 3,55 km²"
+  },
+  {
+    "id": "olf-wismut-ronneburg-saniert",
+    "groesse": "Sanierte Fläche am Wismut-Standort Ronneburg",
+    "wert": 1100,
+    "einheit": "ha",
+    "bezugsjahr": 2023,
+    "geltung": "Ostthüringen",
+    "quelle": "bmwk-2023-wismut-bergbausanierung",
+    "fundstelle": "PDF-S. 36",
+    "status": "belegt",
+    "anmerkung": "von 1.520 ha Eigentum; 1990 geschädigte Fläche Sachsen und Thüringen rund 3.700 ha (PDF-S. 6)"
+  },
+  {
+    "id": "olf-kosten-entbuschung-sachsen",
+    "groesse": "Standardkosten Erstentbuschung (Festbetrag), Spanne über Gehölzdeckung und Erschwernis",
+    "spanne": [
+      0.36,
+      4.35
+    ],
+    "einheit": "EUR/m²",
+    "bezugsjahr": 2017,
+    "geltung": "Sachsen, Biotopflächen",
+    "quelle": "haefner-2017-standardkosten-entbuschung-sachsen",
+    "fundstelle": "Tab. 1, S. 4",
+    "status": "belegt",
+    "anmerkung": "≈ 3.600–43.500 EUR/ha; sehr hohe Erschwernis 0,65 / 2,49 / 4,35 EUR/m² bei < 25 / 25–75 / > 75 % Gehölzdeckung"
+  },
+  {
+    "id": "olf-kosten-rekultivierung-halde-cz",
+    "groesse": "Kosten technischer Rekultivierung von Bergbauhalden",
+    "spanne": [
+      20000,
+      80000
+    ],
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2011,
+    "geltung": "Tschechien (Sokolov, Most)",
+    "quelle": "rehounkova-2011-bergbaufolgeflaechen-tschechien",
+    "fundstelle": "PDF-S. 12",
+    "status": "schaetzung"
+  }
+]

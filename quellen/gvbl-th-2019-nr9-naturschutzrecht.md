@@ -29,3 +29,11 @@ Amtlicher Beleg dafür, dass die Flächenangabe in § 2 Satz 1 ThürNPHG 2019 ge
 ## Grenzen
 
 Gelesen wurde nur der Artikel zum ThürNPHG; die übrigen Artikel (Neufassung des Thüringer Naturschutzgesetzes u. a.) sind hier nicht ausgewertet (Ausnahme seit 19.12.2026: § 6 ThürNatG aus Artikel 1). Ob die Verordnungen nach § 6 Abs. 8 und 9 inzwischen erlassen sind, habe ich nicht geprüft. Spätere Änderungen des ThürNPHG nach 2019 wurden nicht im Gesetzblatt geprüft; die nicht amtliche Konsolidierung bei lexaris (abgerufen 19.12.2026) führt Artikel 3 dieses Gesetzes als letzte berücksichtigte Änderung.
+
+## Ergänzt 21.12.2026 (Offenland)
+
+Artikel 1, §§ 14 und 15 ThürNatG (S. 331) gelesen:
+
+- § 14 Abs. 2: Linienhafte Anpflanzungen wie durchgehende Hecken und einseitige Baumreihen, die als Ausgleichs- oder Ersatzmaßnahme festgesetzt wurden, mindestens 50 m lang sind und ins Kompensationsverzeichnis gehören, sind ohne Ausweisung geschützte Landschaftsbestandteile; schonende Form- und Pflegeschnitte und die bestimmungsgemäße Nutzung bleiben zulässig; nicht für Begleitgrün von Verkehrsanlagen.
+- § 14 Abs. 3: Alleen außerhalb des Waldes an Verkehrsflächen und Feldwegen sind gesetzlich geschützt (beidseitige Baumreihen meist gleicher Art mit regelmäßigem Abstand); Beseitigung verboten, Ausnahmen aus Verkehrssicherheit im Benehmen mit der unteren Naturschutzbehörde, Ersatzpflanzung oder Zahlung in einen Alleenfonds.
+- § 15 Abs. 1: Die Thüringer Liste zusätzlicher geschützter Biotope (Bergwiesen, Moorwälder, uferferne Landröhrichte, Staudenfluren trockenwarmer Standorte, Streuobstwiesen, offene Felsbildungen, aufgelassene Gruben und Steinbrüche, alte Lesesteinwälle, Hohlwege, Erdfälle und Dolinen) nennt Hecken und Feldgehölze nicht.
