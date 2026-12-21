@@ -378,10 +378,10 @@
     "einheit": "Huftiere/Wolf/Tag",
     "bezugsjahr": 2002,
     "geltung": "Białowieża (Polen)",
-    "quelle": "blanco-sundseth-2023-wolf-eu",
-    "fundstelle": "S. 43",
+    "quelle": "jedrzejewski-2002-rissraten-wolf",
+    "fundstelle": "Zusammenfassung; Tab. 1",
     "status": "belegt",
-    "anmerkung": "Sekundärangabe nach Jędrzejewski et al.; rotwildreiches Waldgebiet, Übertragbarkeit offen"
+    "anmerkung": "am Original bestätigt (auch bei blanco-sundseth-2023-wolf-eu, S. 43); je Rudel (Jagdgruppe im Mittel 4,4 Wölfe) 0,513 je Tag; rotwildreiches Waldgebiet, Übertragbarkeit offen"
   },
   {
     "id": "wo-oeko-rissrate-jahr",
@@ -390,10 +390,94 @@
     "einheit": "Huftiere/Wolf/Jahr",
     "bezugsjahr": 2002,
     "geltung": "Białowieża (Polen)",
-    "quelle": "blanco-sundseth-2023-wolf-eu",
-    "fundstelle": "S. 43",
+    "quelle": "jedrzejewski-2002-rissraten-wolf",
+    "fundstelle": "Zusammenfassung; Tab. 1",
     "status": "belegt",
-    "anmerkung": "aus 0,116 je Tag"
+    "anmerkung": "umgerechnet aus 0,116 je Tag (× 365); so auch blanco-sundseth-2023-wolf-eu, S. 43"
+  },
+  {
+    "id": "wo-oeko-nahrung-kg-tag-bialowieza",
+    "groesse": "Nahrungsaufnahme je Wolf und Tag",
+    "wert": 5.58,
+    "einheit": "kg/Wolf/Tag",
+    "bezugsjahr": 1999,
+    "geltung": "Białowieża (Polen)",
+    "quelle": "jedrzejewski-2002-rissraten-wolf",
+    "fundstelle": "Zusammenfassung; Tab. 1",
+    "status": "belegt",
+    "anmerkung": "± 0,32 SE; mit Schnee höher"
+  },
+  {
+    "id": "wo-oeko-rotwild-anteil-zuwachs-bialowieza",
+    "groesse": "Anteil des jährlichen Rotwildzuwachses, den Wölfe rissen",
+    "wert": 40,
+    "einheit": "%",
+    "bezugsjahr": 1999,
+    "geltung": "Białowieża (Polen), 1991–1999",
+    "quelle": "jedrzejewski-2002-rissraten-wolf",
+    "fundstelle": "Tab. 4",
+    "status": "belegt",
+    "anmerkung": "± 6; 12 % des Frühjahrsbestands, 40 % der Jahressterblichkeit; Reh 7 % des Zuwachses, Wildschwein 13 %"
+  },
+  {
+    "id": "wo-oeko-risse-je-100km2-bialowieza",
+    "groesse": "Von Wölfen gerissene Rothirsche je 100 km² und Jahr",
+    "wert": 72,
+    "einheit": "Stück/100 km²/Jahr",
+    "bezugsjahr": 1999,
+    "geltung": "Białowieża (Polen), 1991–1999",
+    "quelle": "jedrzejewski-2002-rissraten-wolf",
+    "fundstelle": "Tab. 4",
+    "status": "belegt",
+    "anmerkung": "± 18; dazu 16 Rehe und 31 Wildschweine je 100 km² und Jahr"
+  },
+  {
+    "id": "wo-oeko-reh-lausitz-2001-2009",
+    "groesse": "Anteil Reh an der Biomasse der Wolfsnahrung, erste acht Jahre",
+    "wert": 55.3,
+    "einheit": "%",
+    "bezugsjahr": 2009,
+    "geltung": "Lausitz (Sachsen), 2001–2009",
+    "quelle": "wagner-2012-wolf-nahrung",
+    "fundstelle": "Zusammenfassung; S. 199, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "1.890 Losungen; Rothirsch 20,8 %, Wildschwein 17,7 %, Hasenartige 2,9 %, Nutztiere 0,6 %"
+  },
+  {
+    "id": "wo-oeko-rotwild-kaelberanteil-lausitz",
+    "groesse": "Anteil Kälber unter einem Jahr an den vom Wolf gerissenen Rothirschen",
+    "wert": 70,
+    "einheit": "%",
+    "bezugsjahr": 2009,
+    "geltung": "Lausitz (Sachsen), 2001–2009",
+    "quelle": "wagner-2012-wolf-nahrung",
+    "fundstelle": "S. 199, Tab. 4, Abb. 2",
+    "status": "belegt",
+    "anmerkung": "etwa; beim Reh etwa jedes dritte Stück ein Kitz"
+  },
+  {
+    "id": "wo-oeko-muffel-anteil-lausitz-anfang",
+    "groesse": "Anteil Mufflon an der Wolfsnahrung in den ersten Jahren der Wiederbesiedlung",
+    "wert": 8.6,
+    "einheit": "%",
+    "bezugsjahr": 2003,
+    "geltung": "Lausitz (Sachsen)",
+    "quelle": "wagner-2012-wolf-nahrung",
+    "fundstelle": "S. 201",
+    "status": "belegt",
+    "anmerkung": "danach aus großen Teilen des Gebiets verschwunden (Krankheit und Wolf nach Angabe der Autoren)"
+  },
+  {
+    "id": "wo-oeko-verbiss-kerngebiet-bialowieza",
+    "groesse": "Leittriebverbiss an Bäumchen im Kerngebiet eines Wolfsrudels (übriges Territorium 58,3 %)",
+    "wert": 50.5,
+    "einheit": "%",
+    "bezugsjahr": 2012,
+    "geltung": "Nationalpark Białowieża (Polen), ein Rudel",
+    "quelle": "kuijper-2013-wolf-verbiss-landscape-of-fear",
+    "fundstelle": "Zusammenfassung; S. 1269–1270",
+    "status": "belegt",
+    "anmerkung": "bei viel liegendem Totholz im Kerngebiet nur 27 % (außerhalb 52 %); dort bis 75 % der Bäume über Äserhöhe gegen 16 % außerhalb"
   },
   {
     "id": "wo-oeko-jagd-zu-wolf-italien",

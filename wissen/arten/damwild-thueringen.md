@@ -2,7 +2,7 @@
 titel: Damwild in Thüringen
 thema: arten
 status: umstritten
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringen; Vergleichswerte Niedersachsen und Deutschland
 quellen: [thueregvo-2014, thjgavo-2026, lra-sm-2021-thjgavo-lesefassung, gvbl-th-2026-nr6-entlastungsgesetz, tlt-2018-drs-6-5775-wildtiere-bejagung, thuerjzvo-2019, djv-2026-jahresstrecken-laender, pefc-thueringen-2015-waldbericht, tlt-2023-drs-7-7753-rotwild-verinselung, bfn-2015-skripten-409-invasivitaet-wirbeltiere, ffh-richtlinie-2025, nlt-2017-drs-17-8065-mufflon-wolf, ml-ni-2024-landesjagdbericht-2023-24, tll-2012-richtwerte-gehegewild, anke-2007-winteraesung-schalenwild, thueringenforst-2026-wildbret-erfurt-willrode]
 ---
@@ -44,7 +44,7 @@ Die Gebiete sind über Listen von Jagdbezirken abgegrenzt (Stand 30. Juni 2014);
 
 **Geschichte und Status.** Wann Damwild nach Deutschland kam, ist unsicher: Genannt werden die Römerzeit, das 3.–4., das 8. oder das 11. Jahrhundert. Verwilderte Tiere sind seit dem 17. Jahrhundert belegt, wahrscheinlich gab es sie schon früher. Freie und Gattervorkommen sind oft schwer zu trennen. Das BfN führt die Art deshalb als Archäozoon, also als vor 1492 eingebürgerte gebietsfremde Art; die Rote Liste der Säugetiere von 2009 stuft sie als etablierte „heimische“ Art ein [bfn-2015-skripten-409-invasivitaet-wirbeltiere, Anhang 1, S. 148 f.]. Eine Invasivitätsbewertung gibt es nicht. Die niedersächsische Landesregierung bezeichnet Damwild als „zu jagdlichen Zwecken künstlich bei uns angesiedelte Tierart“ [nlt-2017-drs-17-8065-mufflon-wolf, S. 3–4, Antwort 9]. Im Anhang der FFH-Richtlinie steht Damwild nicht [ffh-richtlinie-2025, Prüfvermerk 20.12.2026]. Wie das Damwild in die einzelnen Thüringer Gebiete kam, wurde nicht recherchiert.
 
-**Biologie.** Niedersachsen beschreibt Damwild so: 50–125 kg je nach Standort, Geschlecht und Alter; 85–110 cm Schulterhöhe; Brunft Oktober bis November; Tragzeit etwa 230 Tage; meist ein Kalb, selten zwei, im Juni; tag- und nachtaktiv; lebt in Rudeln; bevorzugt lichte Wälder mit viel Wiese, Feld und üppiger Bodenvegetation; „intermediärer Äsungstyp“, frisst also Gräser und Kräuter ebenso wie Knospen, Triebe und Blätter [ml-ni-2024-landesjagdbericht-2023-24, S. 31]. In Gehegen werden Weibchen mit 16 Monaten zuchtreif und bringen 0,85 Kälber je Alttier im Jahr [tll-2012-richtwerte-gehegewild, S. 14, Tab. 2.5–2.6]. Ältere weibliche Stücke wogen aufgebrochen im Mittel 32,8 kg [anke-2007-winteraesung-schalenwild, S. 382, Tab. 3].
+**Biologie.** Niedersachsen beschreibt Damwild so: 50–125 kg je nach Standort, Geschlecht und Alter; 85–110 cm Schulterhöhe; Brunft Oktober bis November; Tragzeit etwa 230 Tage; meist ein Kalb, selten zwei, im Juni; tag- und nachtaktiv; lebt in Rudeln; bevorzugt lichte Wälder mit viel Wiese, Feld und üppiger Bodenvegetation; „intermediärer Äsungstyp“, frisst also Gräser und Kräuter ebenso wie Knospen, Triebe und Blätter [ml-ni-2024-landesjagdbericht-2023-24, S. 31]. In Gehegen werden Weibchen mit 16 Monaten zuchtreif und bringen 0,85 Kälber je Alttier im Jahr [tll-2012-richtwerte-gehegewild, S. 14, Tab. 2.5–2.6]. Ältere weibliche Stücke wogen aufgebrochen im Mittel 32,8 kg [anke-2007-winteraesung-schalenwild, S. 382, Tab. 3]. In einem irischen Parkbestand lag die Brunft mit den Paarungen in der zweiten Oktoberhälfte (Höhepunkt 21.–25. Oktober); reife Hirsche verlieren während der Brunft im Mittel rund ein Viertel ihres Körpergewichts und rufen außerhalb der Brunft kaum [vannoni-2009-damhirsch-heiserkeit, S. 4–5, 7].
 
 ## Zahlen
 

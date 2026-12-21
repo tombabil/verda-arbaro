@@ -13,7 +13,7 @@ uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
 
-Gerichtspressemitteilung; das Urteil selbst wurde nicht gelesen.
+Gerichtspressemitteilung; das Urteil selbst ist gesondert erfasst [vg-arnsberg-2025-8-k-4192-22].
 
 **Kernaussagen (eigene Worte):**
 
@@ -23,4 +23,4 @@ Gerichtspressemitteilung; das Urteil selbst wurde nicht gelesen.
 - Die freigesetzten Tiere befinden sich nach zahlreichen Zivilklagen von Waldbesitzern wegen Schälschäden wieder in einem Gehege.
 - Gegen das Urteil ist der Antrag auf Zulassung der Berufung beim OVG NRW möglich.
 
-**Grenzen:** Pressemitteilung, keine Tierzahl; Rechtskraft nicht geprüft.
+**Grenzen:** Pressemitteilung, keine Tierzahl; Rechtskraft nicht geprüft. Das Urteil selbst (verkündet am 31.03.2025) ist gesondert erfasst [vg-arnsberg-2025-8-k-4192-22].

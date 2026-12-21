@@ -2,9 +2,9 @@
 titel: Wildkrankheiten und Seuchen mit Betriebsfolgen (ohne ASP)
 thema: wild-jagd
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringen
-quellen: [tlt-2022-drs-7-6121-trichinen, tlt-2024-drs-7-9757-asp-kadaversuchhunde, tlt-2025-drs-8-2210-schwarzwildpraemie, eu-2015-1375-trichinen, tlt-2023-drs-7-7567-fuchsbandwurm, schwarz-2012-fuchsbandwurm-marderhund, nds-lt-2016-drs-17-6513-fuchspopulation, fli-2021-faq-aujeszky, rki-2026-ratgeber-tularaemie, vetinst-2026-cwd-norwegen-2025, eu-2017-1972-cwd-ueberwachung, fli-2026-blauzunge, tmsgaf-2026-asp-informationen]
+quellen: [staubach-2011-fuchsbandwurm-thueringen, tlt-2022-drs-7-6121-trichinen, tlt-2024-drs-7-9757-asp-kadaversuchhunde, tlt-2025-drs-8-2210-schwarzwildpraemie, eu-2015-1375-trichinen, tlt-2023-drs-7-7567-fuchsbandwurm, schwarz-2012-fuchsbandwurm-marderhund, nds-lt-2016-drs-17-6513-fuchspopulation, fli-2021-faq-aujeszky, rki-2026-ratgeber-tularaemie, vetinst-2026-cwd-norwegen-2025, eu-2017-1972-cwd-ueberwachung, fli-2026-blauzunge, tmsgaf-2026-asp-informationen]
 ---
 
 # Wildkrankheiten und Seuchen mit Betriebsfolgen
@@ -43,7 +43,7 @@ Für einen Thüringer Waldbetrieb mit Jagd zählen vor allem vier Punkte. Ersten
 
 Gebühr für die Probenahme 2025 je Kreis: 0 € (Probenahme durch beauftragte Jäger oder Befreiung, z. B. Gotha, Schmalkalden-Meiningen, Eichsfeld, Greiz) bis 22,40 € (Wartburgkreis, nur bei amtlicher Probenahme); Saale-Orla-Kreis 15 €, Unstrut-Hainich-Kreis 19 €, Sonneberg 10 € [tlt-2025-drs-8-2210-schwarzwildpraemie, Anlage 3]. Die Kosten der Untersuchung selbst können hinzukommen; sie sind in Anlage 3 nicht getrennt ausgewiesen.
 
-**Fuchsbandwurm, positive Füchse in Thüringen** [tlt-2023-drs-7-7567-fuchsbandwurm, Antwort 2]: 2015: 197, 2016: 144, 2017: 99, 2018: 53, 2019: 59, 2020: 67, 2021: 70, 2022: 70. Ohne die Zahl der untersuchten Tiere lässt sich keine Prävalenz angeben. Sekundär: 11,9 % (1990) und 42,0 % (2005) befallene Füchse in Thüringen nach Staubach et al. 2011 [schwarz-2012-fuchsbandwurm-marderhund, S. 199]. Diese Primärarbeit wurde nicht gelesen. Beim Menschen wurden 2015–2023 fünf alveoläre Echinokokkosen gemeldet [tlt-2023-drs-7-7567-fuchsbandwurm, Antwort 3].
+**Fuchsbandwurm, positive Füchse in Thüringen** [tlt-2023-drs-7-7567-fuchsbandwurm, Antwort 2]: 2015: 197, 2016: 144, 2017: 99, 2018: 53, 2019: 59, 2020: 67, 2021: 70, 2022: 70. Ohne die Zahl der untersuchten Tiere lässt sich keine Prävalenz angeben. Die Langzeitreihe davor: Von 26.220 untersuchten Füchsen (1990–2009) waren 6.853 befallen; der Anteil stieg von 11,9 % (1990) auf 42,0 % (2005) und lag danach bei 30–40 %. 1990 kam der Parasit nur im Nordwesten vor, bis 2004 im ganzen Land, mit dem höchsten Risiko im Westen [staubach-2011-fuchsbandwurm-thueringen, Zusammenfassung, S. 80–81, Tab. 1]. Beim Menschen wurden 2015–2023 fünf alveoläre Echinokokkosen gemeldet [tlt-2023-drs-7-7567-fuchsbandwurm, Antwort 3].
 
 **Tularämie Deutschland:** seit 2020 jährlich 65–214 gemeldete Fälle, meist von Juni bis Oktober [rki-2026-ratgeber-tularaemie].
 
@@ -73,6 +73,5 @@ Kennzahlen: `../zahlen/wildarten-thueringen.json`, Kennungen `wa-trichinen-*`, `
 
 - Thüringer Untersuchungszahlen und Befunde zu Staupe, Räude, Tularämie und Aujeszky (TLV-Jahresberichte nicht gefunden).
 - Zahl der auf Fuchsbandwurm untersuchten Füchse je Jahr (für eine Prävalenz).
-- Primärarbeit Staubach et al. 2011 (Prävalenz Thüringen 1990–2009).
 - BTV-3 bei Rot-, Dam-, Reh- und Muffelwild: Fälle und Folgen in Deutschland.
 - Gesamtkosten der Trichinenuntersuchung (Probenahme plus Untersuchung) je Kreis.

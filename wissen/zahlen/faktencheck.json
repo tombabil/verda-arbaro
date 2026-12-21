@@ -642,6 +642,66 @@
     "anmerkung": "Sesshafte Einzeltiere rund 33 %, Paare und Rudel rund 11 %. Rudelstatus und Herdenschutz gekoppelt."
   },
   {
+    "id": "fc-e-wolf-toetung-rueckfallrisiko-hof-mi",
+    "groesse": "Rückfallrisiko eines Wolfsübergriffs am selben Ort nach tödlichem statt nicht tödlichem Eingriff (Hazard-Ratio, Sektion 2,6 km²)",
+    "wert": 0.73,
+    "einheit": "Verhältnis",
+    "bezugsjahr": 2014,
+    "geltung": "Obere Halbinsel Michigan (USA), 1998–2014, 199 Übergriffe",
+    "quelle": "santiago-avila-2018-wolf-abschuss-nachbarn",
+    "fundstelle": "Tab. 3; Korrektur e0209716",
+    "status": "belegt",
+    "anmerkung": "nicht signifikant (p = 0,33); im umgebenden Township nach der Korrektur 1,78 (+78 %), ebenfalls nicht signifikant; keine Zufallszuteilung"
+  },
+  {
+    "id": "fc-e-wolf-nutztieranteil-nahrung-ligurien",
+    "groesse": "Anteil Nutztiere an der Wolfsnahrung (mittlerer Volumenanteil)",
+    "wert": 26.3,
+    "einheit": "%",
+    "bezugsjahr": 2013,
+    "geltung": "Ligurien (Italien), 2008–2013, wenig Herdenschutz",
+    "quelle": "imbert-2016-wolf-livestock-diet",
+    "fundstelle": "Zusammenfassung",
+    "status": "belegt",
+    "anmerkung": "Wildhuftiere 64,4 %; umherziehende Einzelwölfe fraßen signifikant mehr Nutztiere als Rudelwölfe"
+  },
+  {
+    "id": "fc-e-wolf-rudel-effekt-nutztieranteil-ligurien",
+    "groesse": "Senkung des Nutztieranteils in der Wolfsnahrung, wenn statt Einzelwölfen ein Rudel anwesend ist (Regressionskoeffizient)",
+    "wert": -31.4,
+    "einheit": "Prozentpunkte",
+    "bezugsjahr": 2013,
+    "geltung": "Ligurien (Italien), 34 Transekte",
+    "quelle": "imbert-2016-wolf-livestock-diet",
+    "fundstelle": "S. 163, Tab. 7",
+    "status": "belegt",
+    "anmerkung": "± 3,3; Herdenschutz auf allen Weiden −37,5 Prozentpunkte je 100 % Anteil; Modell erklärt 81 % der Varianz"
+  },
+  {
+    "id": "fc-e-schutzmassnahmen-strenge-tests-anzahl",
+    "groesse": "Zahl methodisch strenger Tests zur Wirkung von Maßnahmen gegen Nutztierrisse durch große Beutegreifer (Nordamerika, Europa)",
+    "wert": 12,
+    "einheit": "Tests",
+    "bezugsjahr": 2016,
+    "geltung": "Nordamerika und Europa, Wolf, Luchs, Bär, Puma, Kojote",
+    "quelle": "treves-2016-predator-control",
+    "fundstelle": "Zusammenfassung; Tab. 1",
+    "status": "belegt",
+    "anmerkung": "7 tödliche Maßnahmen: 2 wirksam, 3 ohne Wirkung, 2 mit mehr Rissen; 5 nicht tödliche: 4 wirksam, 1 ohne Wirkung"
+  },
+  {
+    "id": "fc-m-rissgenetik-fehlgenotyp-48h",
+    "groesse": "Anteil falscher Einzeltier-Genotypen aus Speichelproben 48 Stunden nach Fraß (Konsens aus 9 PCR)",
+    "wert": 7,
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "Gehegeversuch Wolf und Luchs, November, 6–14 °C",
+    "quelle": "harms-2015-praedatorgenetik-speichel",
+    "fundstelle": "Zusammenfassung; S. 141, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "nach 48 h nur unter 50 % vollständige Genotypen; nach 1 und 24 h 83–100 % vollständig, mit 9 PCR keine bzw. kaum falschen"
+  },
+  {
     "id": "fc-e-schafalp-abgangsrate",
     "groesse": "Anteil der Schafe, die während der Alpsömmerung abgehen (alle Ursachen)",
     "wert": 2.02,
@@ -2684,6 +2744,48 @@
     "anmerkung": "Strom senkt die Querung deutlich (Gämse: etwa jede zweite Annäherung ohne Querung); ohne Strom und Weidetiere rund 3,5-fache Wildnutzung der Fläche"
   },
   {
+    "id": "fc-n-auerhuhn-kollisionsrate-wildzaun",
+    "groesse": "Kollisionen von Auerhühnern an Rotwildzäunen in Kiefernwäldern (Mittel der Orte mit Kollisionen)",
+    "wert": 1.8,
+    "einheit": "Kollisionen je km Zaun und Jahr",
+    "bezugsjahr": 1993,
+    "geltung": "Schottisches Hochland, Kiefern-Naturwälder und ältere Kiefernbestände",
+    "quelle": "baines-1997-vogelkollision-wildzaeune",
+    "fundstelle": "S. 944, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "In jungen Aufforstungen keine Auerhuhnkollisionen; Kollisionen sind nicht alle tödlich, Kadaver nur bei 16–18 % gefunden (Mindestwert)"
+  },
+  {
+    "id": "fc-n-birkhuhn-kollisionsrate-wildzaun",
+    "groesse": "Kollisionen von Birkhühnern an Rotwildzäunen (Mittel der Orte mit Kollisionen)",
+    "spanne": [
+      0.4,
+      0.7
+    ],
+    "einheit": "Kollisionen je km Zaun und Jahr",
+    "bezugsjahr": 1993,
+    "geltung": "Schottisches Hochland",
+    "quelle": "baines-1997-vogelkollision-wildzaeune",
+    "fundstelle": "S. 944, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "0,7 an Jungwuchszäunen, 0,4 in Kiefernwäldern; Gipfel März bis Juli"
+  },
+  {
+    "id": "fc-n-zaunkollision-anteil-kadaver",
+    "groesse": "Anteil der Zaunkollisionen von Raufußhühnern mit gefundenem Kadaver",
+    "spanne": [
+      0.16,
+      0.18
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 1993,
+    "geltung": "Schottisches Hochland",
+    "quelle": "baines-1997-vogelkollision-wildzaeune",
+    "fundstelle": "S. 944",
+    "status": "belegt",
+    "anmerkung": "Mindestwert für tödliche Anflüge: 18 von 20 ausgelegten Kadavern nach einem Monat verschwunden"
+  },
+  {
     "id": "fc-n-birkhuhn-gruenerle-hoechstdeckung",
     "groesse": "Empfohlene Höchstdeckung der Grünerle im Bruthabitat des Birkhuhns",
     "spanne": [
@@ -3252,6 +3354,45 @@
     "fundstelle": "Zusammenfassung; Abschn. 3.1, Tab. 2",
     "status": "belegt",
     "anmerkung": "im Mittel unter 0,4, Zentralschweiz Männchen 0,20; Adulte 0,70–0,85"
+  },
+  {
+    "id": "fc-p-luchs-sterblichkeit-adult-skandinavien",
+    "groesse": "Jährliche Sterblichkeit erwachsener Luchse mit Jagd und Wilderei (ohne beides etwa 0,02)",
+    "wert": 0.17,
+    "einheit": "Anteil",
+    "bezugsjahr": 2003,
+    "geltung": "Skandinavien, drei Untersuchungsgebiete, 1994–2003",
+    "quelle": "andren-2006-luchs-ueberleben-skandinavien",
+    "fundstelle": "S. 26, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Mittel über Männchen und Weibchen der Gebiete Sarek, Hedmark, Bergslagen; Gegenprobe zu fc-p-luchs-ueberleben-erstes-jahr"
+  },
+  {
+    "id": "fc-p-luchs-wilderei-anteil-todesfaelle-adult",
+    "groesse": "Anteil der Wilderei (einschließlich wahrscheinlicher) an den Todesfällen erwachsener Luchse",
+    "wert": 0.46,
+    "einheit": "Anteil",
+    "bezugsjahr": 2003,
+    "geltung": "Skandinavien, fünf Untersuchungsgebiete",
+    "quelle": "andren-2006-luchs-ueberleben-skandinavien",
+    "fundstelle": "Zusammenfassung; S. 28",
+    "status": "belegt",
+    "anmerkung": "Jährliche Wildereirate besenderter Luchse 5,8–14,0 % je Gebiet (Tab. 3), unabhängig von der Abschussquote"
+  },
+  {
+    "id": "fc-p-luchs-wachstumsrate-mit-ohne-mensch",
+    "groesse": "Jährliche Wachstumsrate λ von Luchspopulationen mit allen Todesursachen (ohne menschliche Ursachen 1,19–1,33)",
+    "spanne": [
+      1.01,
+      1.19
+    ],
+    "einheit": "Faktor je Jahr",
+    "bezugsjahr": 2003,
+    "geltung": "Skandinavien, drei Untersuchungsgebiete",
+    "quelle": "andren-2006-luchs-ueberleben-skandinavien",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Hedmark-Wert 1,01 nach Autoren eher überschätzt"
   },
   {
     "id": "fc-p-luchs-fernabwanderungen-harz-hessen",
@@ -3906,6 +4047,30 @@
     "fundstelle": "S. 218, Tab. 3",
     "status": "belegt",
     "anmerkung": "n = 156; Fallenjagdreviere 2,86, ohne gezielte Jagd 3,06, kein gesicherter Unterschied (p = 0,22)"
+  },
+  {
+    "id": "fc-s-waschbaer-sterblichkeit-gestoert-kansas",
+    "groesse": "Geschätzte Jahressterblichkeit von Waschbären in einem Gebiet mit Fallenjagd und Verkehr (ungestörtes Vergleichsgebiet 26,5 %)",
+    "wert": 52.5,
+    "einheit": "%",
+    "bezugsjahr": 1986,
+    "geltung": "Nordost-Kansas (USA), Herbst 1986",
+    "quelle": "robel-1990-waschbaer-stoerung-sterblichkeit",
+    "fundstelle": "Zusammenfassung",
+    "status": "schaetzung",
+    "anmerkung": "aus der Altersverteilung unter Annahme stabiler Bestände; n = 92 gegen 36"
+  },
+  {
+    "id": "fc-s-waschbaer-anteil-weibchen-narben-kansas",
+    "groesse": "Anteil älterer Waschbärweibchen mit Plazentanarben im gestörten Gebiet (ungestört 44 %)",
+    "wert": 82,
+    "einheit": "%",
+    "bezugsjahr": 1986,
+    "geltung": "Nordost-Kansas (USA), Herbst 1986",
+    "quelle": "robel-1990-waschbaer-stoerung-sterblichkeit",
+    "fundstelle": "S. 25–26, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "18 von 22 gegen 8 von 18; diesjährige Weibchen in beiden Gebieten ohne Narben; Wurfgröße je Weibchen nicht signifikant verschieden"
   },
   {
     "id": "fc-t-th-wolfsterritorien-mai-2025-land",

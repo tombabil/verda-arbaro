@@ -2,9 +2,9 @@
 titel: Luchs in Thüringen – Bestand und Wiederansiedlungsprojekt „Luchs Thüringen“
 thema: arten
 status: umstritten
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringen
-quellen: [tlt-2022-drs-7-6103-luchs, tlt-2024-drs-7-9668-luchs, tmuen-2024-lage-der-natur-thueringen, wwf-2026-luchse-thueringen, bund-th-2026-pm-luchsweibchen, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023]
+quellen: [andren-2006-luchs-ueberleben-skandinavien, tlt-2022-drs-7-6103-luchs, tlt-2024-drs-7-9668-luchs, tmuen-2024-lage-der-natur-thueringen, wwf-2026-luchse-thueringen, bund-th-2026-pm-luchsweibchen, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023]
 ---
 
 # Luchs in Thüringen
@@ -61,6 +61,7 @@ Vor dem Projekt lebten in Thüringen nur wenige Luchse. Im Monitoringjahr 2020/2
 
 - Möglich ist ein Ereignis „Luchs im Revier“ mit niedriger Eintrittswahrscheinlichkeit im Thüringer Wald.
 - Die Wirkung auf den Rehwildbestand bleibt eine Annahme und ist als solche zu kennzeichnen.
+- Für die Bestandsentwicklung freier Luchse gibt es Vergleichswerte aus Skandinavien: Erwachsene überleben ohne menschliche Verluste fast sicher (etwa 98 % je Jahr), mit Jagd, Wilderei und Verkehr etwa 83 %; die Wachstumsrate sinkt dadurch von über 1,2 auf 1,0–1,2 je Jahr. Wilderei war dort die häufigste Todesursache Erwachsener und hing nicht mit der Abschussquote zusammen [andren-2006-luchs-ueberleben-skandinavien, S. 26–27, Tab. 2–3]. Die Übertragung auf Thüringen ist eine Annahme.
 
 ## Offene Fragen
 

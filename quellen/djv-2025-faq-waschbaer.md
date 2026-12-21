@@ -27,4 +27,4 @@ Position des Jagdverbands zu Kompensation, Kastration und Sozialstruktur des Was
 
 ## Grenzen
 
-Interessenverband; die zitierten Studien (Robel et al. 1990, Volmer & Müller 2020) wurden nicht selbst gelesen.
+Interessenverband; die zitierten Studien sind inzwischen gesondert erfasst [robel-1990-waschbaer-stoerung-sterblichkeit, volmer-mueller-2020-waschbaer-reproduktion-hessen].
