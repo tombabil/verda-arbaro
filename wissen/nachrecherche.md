@@ -963,3 +963,12 @@ Ein Eintrag zu Arbeiten und Fristen im Jahreslauf, eine Kalendertabelle mit 112 
 - **Nicht belegt:** Mahdtermine im KULAP; Folgen der einzelnen Waldbrandstufen; befahrbare Tage und Tauwettersperren; Zeitbedarf für Kulturpflege, Zaunkontrolle und Inventur; Wartezeit auf Unternehmer nach Kalamität; Auszahlungsdauer der Förderung; Setz- und Brunftzeiten in Thüringen nach Höhenlage.
 - **Zu beachten:** Der Schwärmbeginn ist mit vereinfachten Schwellen gerechnet; die Verschiebung des letzten Frosts ist nicht auf Signifikanz geprüft.
 
+## Nach der Recherche zu Weidetieren (21.12.2026)
+
+Vier Einträge (Arten und Besatz; Ganzjahresweide und Waldweide; Pflichten und Kosten der Weidehaltung; Wirtschaftlichkeit), 282 Kennzahlen, 80 Quellen.
+
+- **Berichtigt:** Förderquoten und Ausgleichsregeln beim Herdenschutz im Eintrag zum Wolf in Thüringen; die Schwelle für Unterbeweidung ist jetzt nach Flächenart gestaffelt; Waldweide in Thüringen ist seit 2013 mit Genehmigung der unteren Forstbehörde möglich (§ 15 Abs. 6 ThürWaldG), die Bußgeldvorschrift verweist noch auf das alte Verbot.
+- **Noch nachzutragen:** Tierprämien und der Wegfall einer Vorschrift im Steckbrief zur Direktzahlungen-Verordnung; die Laufzeit des KULAP 2022 steht in zwei Steckbriefen verschieden.
+- **Streitig:** ob Robustrassen einen Unterstand brauchen; Kontrolle täglich (Tierschutzrecht) gegenüber alle zwei Tage (Haftungsmaßstab eines Oberlandesgerichts); ob die Entlastung des Nutztierhalters nach § 833 BGB ohne Erwerbszweck greift (eigene Lesart).
+- **Nicht belegt:** Staffelung der Thüringer Ausgleichszulage; heutige Kosten von Hüteschaf-, Ziegen- und Robustpferdehaltung sowie der Waldweide; Pflegeentgelte und Musterverträge; Lebensdauer von Weidezäunen; Kosten des Weideschusses; Häufigkeit von Ausbrüchen; Vollzugspraxis der Waldweide-Genehmigung.
+

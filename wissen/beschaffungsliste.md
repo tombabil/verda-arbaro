@@ -19,45 +19,45 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 510**, davon 135 mit Vorrang; 157 mit DOI, 60 mit ISBN, 85 mit freier Fassung.
+**Werke gesamt: 533**, davon 147 mit Vorrang; 168 mit DOI, 66 mit ISBN, 90 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
-| Waldbau, Dauerwald und Plenterwald | 31 | 8 |
+| Waldbau, Dauerwald und Plenterwald | 32 | 8 |
 | Wachstum, Ertrag, Standort und Relief | 23 | 1 |
 | Boden, Wasser und Kohlenstoff | 30 | 10 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 33 | 10 |
 | Wild, Jagd, Verbiss und Schäle | 151 | 55 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 38 | 6 |
-| Vögel, Klanglandschaft und akustisches Monitoring | 19 | 2 |
-| Arten, Totholz, Naturschutz und Rewilding | 59 | 17 |
-| Recht, Betrieb, Ökonomie und Holzernte | 74 | 7 |
-| Amtliche Dokumente, Daten und Landesrecht | 52 | 19 |
+| Vögel, Klanglandschaft und akustisches Monitoring | 20 | 2 |
+| Arten, Totholz, Naturschutz und Rewilding | 75 | 25 |
+| Recht, Betrieb, Ökonomie und Holzernte | 77 | 10 |
+| Amtliche Dokumente, Daten und Landesrecht | 54 | 20 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 235 |
-| teilweise bestätigt | 194 |
-| unbestätigt | 81 |
+| verifiziert | 250 |
+| teilweise bestätigt | 201 |
+| unbestätigt | 82 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 123 |
-| nur gedruckt | 96 |
-| frei, von Hand abrufbar | 152 |
+| Bezahlschranke | 130 |
+| nur gedruckt | 101 |
+| frei, von Hand abrufbar | 159 |
 | nicht veröffentlicht | 41 |
-| Zugang ungeklärt | 98 |
+| Zugang ungeklärt | 102 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 94 |
-| bericht | 60 |
-| buch | 62 |
-| buchkapitel | 14 |
+| amtlich | 96 |
+| bericht | 63 |
+| buch | 67 |
+| buchkapitel | 15 |
 | datensatz | 13 |
-| dissertation | 15 |
+| dissertation | 16 |
 | sonstiges | 40 |
-| zeitschriftenartikel | 212 |
+| zeitschriftenartikel | 223 |
 
 ## Legende
 
@@ -596,10 +596,20 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/s0006-3207(02)00185-4; OpenAlex https://api.openalex.org/works/doi:10.1016/s0006-3207(02)00185-4.
   Anmerkung: Wirkungszahlen derzeit nur aus trout-kortland-2012-zaunmarkierung-raufusshuehner (S. 2) und nopp-mayr-2016-kollisionen-raufusshuehner (S. 62).
   Suche: `"Marking of deer fences to reduce frequency of collisions by woodland grouse" Baines Andrew 2003` · Kennung: `baines-2003-zaunmarkierung-raufusshuehner`
+- **Bakker, E. S.; Olff, H.; Vandenberghe, C.; De Maeyer, K.; Smit, R.; Gleichman, J. M.; Vera, F. W. M. (2004):** Ecological anachronisms in the recruitment of temperate light-demanding tree species in wooded pastures. *Journal of Applied Ecology* 41(3): 571–582.
+  DOI [10.1111/j.0021-8901.2004.00908.x](<https://doi.org/10.1111/j.0021-8901.2004.00908.x>) · ISSN 0021-8901 · Fundort <https://doi.org/10.1111/j.0021-8901.2004.00908.x>
+  Hindernis: frei, von Hand abrufbar (Beim Verlag als frei lesbar geführt, Verlagsseite und Hochschulrepositorium mit Browserprüfung (HTTP 403); nicht umgangen). Wofür: Überleben und Wuchs von Stieleichen-Sämlingen in Weiderasen, am Rand und innerhalb von Schlehengebüschen und in Gattern unter Rinder- und Pferdeweide sowie Kaninchen (Niederlande); Schutzfaktor Dornstrauch für Eiche.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.0021-8901.2004.00908.x.
+  Suche: `"Ecological anachronisms in the recruitment of temperate light-demanding tree species in wooded pastures" Bakker 2004` · Kennung: `bakker-2004-ecological-anachronisms`
 - **Bundesamt für Naturschutz (2025):** Nationaler FFH-Bericht 2025, Bewertungsdaten der Offenland-Lebensraumtypen (u. a. 6510, 6520) mit Länderanteilen.
   Hindernis: Zugang ungeklärt (bfn.de antwortete automatisierten Abrufen nicht (Zeitüberschreitung); Bundeswerte wurden über eine hessische Vergleichstabelle gelesen, Thüringer Anteile fehlen.). Wofür: Fläche und Erhaltungszustand der Mähwiesen-LRT in Thüringen für die Startwerte der Wiesenzustände.
   Nachweis: teilweise bestätigt – Bundeswerte 2025 in der HLNUG-Vergleichstabelle (Steckbrief hlnug-2025-lrt-vergleich-he-de).
   Suche: `FFH-Bericht 2025 Lebensraumtypen Bewertung kontinentale Region Länderanteile 6510 6520 BfN` · Kennung: `bfn-2025-ffh-bericht-laenderdaten-offenland-lrt`
+- **Bunzel-Drüke, Margret (2019):** Naturnahe Beweidung und NATURA 2000: Ganzjahresbeweidung im Management von Lebensraumtypen und Arten im europäischen Schutzgebietssystem NATURA 2000. Arbeitsgemeinschaft Biologischer Umweltschutz im Kreis Soest e.V. (ABU Biologische Station). 2. Auflage. Bad Sassendorf-Lohne: Arbeitsgemeinschaft Biologischer Umweltschutz im Kreis Soest e.V. S. 411.
+  ISBN 978-3-00-063945-6 · DNB <https://d-nb.info/1227339100>
+  Hindernis: nur gedruckt (Kein freier Volltext gefunden; nur Inhaltsverzeichnis online. Bezug über den Herausgeber oder Bibliothek.). Wofür: Besatzstärken (Kap. 3.4), Wirkung von Ganzjahresweiden auf Lebensraumtypen, Tagfalter, Vögel und Dungfauna; Hauptquelle für Wirkungsparameter der Ganzjahresweide in der Simulation. Die 1. Auflage 2015 erschien mit Förderung des Thüringer Umweltministeriums.
+  Nachweis: verifiziert – DNB https://d-nb.info/1227339100.
+  Suche: `"Naturnahe Beweidung und NATURA 2000" Bunzel-Drüke 2019 ABU ISBN 978-3-00-063945-6` · Kennung: `bunzel-druke-2019-naturnahe-beweidung-natura2000`
 - **Catt, D. C.; Dugan, D.; Green, R. E.; Moncrieff, R.; Moss, R.; Picozzi, N.; Summers, R. W.; Tyler, G. A. (1994):** Collisions against Fences by Woodland Grouse in Scotland. *Forestry* 67(2): 105–118.
   DOI [10.1093/forestry/67.2.105](<https://doi.org/10.1093/forestry/67.2.105>) · ISSN 0015-752X
   Hindernis: Bezahlschranke (Oxford University Press, Abonnement). Wofür: Erste Erhebung von Zaunkollisionen bei Auer- und Birkhuhn in Schottland mit Schätzung des Anteils der Zaunverluste an der Sterblichkeit besenderter Auerhühner (laut Baines & Summers 1997 rund 32 % je Jahr); Grundlage für eine Spielregel ‚Zaun tötet Auerhühner‘.
@@ -612,12 +622,28 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – DNB-Titelsatz des Heftes Jg. 61.2025, H. 1 (IDN 1367963435, ISSN 0323-8253) über die SRU-Schnittstelle der DNB; Autoren, Titel und Seiten aus einem Literaturhinweis, nicht beim Herausgeber geprüft.
   Anmerkung: Vornamen aus dem Literaturhinweis; Seitenzahlen nicht am Original geprüft.
   Suche: `"Ergebnisse des Torfmoosmonitorings in Thüringen" Eckstein Preußing 2025 Landschaftspflege und Naturschutz in Thüringen 61` · Kennung: `eckstein-preussing-2025-torfmoosmonitoring-thueringen`
+- **Elias, Daniel; Mann, Sandra; Necker, Matthias; Tischew, Sabine (Hrsg.) (2019):** Praxisleitfaden Ziegenbeweidung: Einsatz von Ziegen zur Beweidung verbuschter Trockenstandorte im Unteren Saaletal. Bernburg: Hochschule Anhalt. S. 64 S.
+  ISBN 978-3-96057-091-2 · DNB <https://d-nb.info/1198717327> · freie Fassung <https://www.opendata.uni-halle.de/bitstream/1981185920/14276/1/Praxisleitfaden_Ziegenbeweidung.pdf>
+  Hindernis: frei, von Hand abrufbar (Freie PDF auf dem Hochschul-Repositorium, beim automatischen Abruf hinter einer Bot-Prüfung; von Hand herunterladen). Wofür: Kosten, Arbeitsaufwand, Zaunbau und Besatz der Ziegenbeweidung auf Trockenrasen (Aufschlüsselung der 1.800–2.500 €/ha·a aus Elias u. a. 2020).
+  Nachweis: verifiziert – DNB-Katalog (SRU-Abfrage), IDN 1198717327, https://d-nb.info/1198717327.
+  Suche: `"Praxisleitfaden Ziegenbeweidung" Elias Mann Necker Tischew 2019 Hochschule Anhalt` · Kennung: `elias-2019-praxisleitfaden-ziegenbeweidung`
 - **Forschungsgesellschaft für Straßen- und Verkehrswesen (FGSV) (2022):** Merkblatt zur Anlage von Querungshilfen für Tiere und zur Vernetzung von Lebensräumen an Straßen (M AQ). Köln: FGSV Verlag. (FGSV 261).
   ISBN 978-3-86446-334-1 · Fundort <https://www.fgsv-verlag.de/m-aq>
   Hindernis: Bezahlschranke (89 € (Druckausgabe) laut Verlagsseite). Wofür: Technisches Regelwerk für Amphibienleiteinrichtungen und Kleintierdurchlässe (Maße, Abstände, Unterhaltung); ersetzt nach Sekundärangabe das Merkblatt zum Amphibienschutz an Straßen (MAmS 2000).
   Nachweis: teilweise bestätigt – Verlagsseite https://www.fgsv-verlag.de/m-aq (Titel, Ausgabe, Nummer, ISBN, Preis).
   Anmerkung: Herausgebendes Gremium nicht auf der Verlagsseite geprüft; Ablösung des MAmS nur aus einem Vortrag (herpetofauna-nrw.de) ersichtlich.
   Suche: `"M AQ" FGSV 261 Querungshilfen für Tiere 2022` · Kennung: `fgsv-2022-m-aq-querungshilfen`
+- **Gerken, Bernd; Krannich, Ralf; Sonnenburg, Holger; Krawczynski, René; Wagner, Hans-Georg (2008):** Hutelandschaftspflege und Artenschutz mit großen Weidetieren im Naturpark Solling-Vogler. Münster: BfN-Schriftenvertrieb im Landwirtschaftsverlag. (Naturschutz und Biologische Vielfalt 57). S. 1–267.
+  ISBN 978-3-7843-3957-3 · DNB <https://d-nb.info/98770818X>
+  Hindernis: nur gedruckt (Kaufband der BfN-Schriftenreihe; keine freie Online-Fassung gefunden). Wofür: Hauptbericht und wissenschaftliche Begleitung des E+E-Vorhabens Hutewald Solling (2000–2006): Besatz, Verjüngungsinventuren 1999–2005, Artengruppen, Betriebswirtschaft – Kennzahlen für Waldweide mit Heckrind und Exmoor-Pony.
+  Nachweis: verifiziert – DNB https://d-nb.info/98770818X.
+  Anmerkung: Herausgeber: Bundesamt für Naturschutz (Bonn-Bad Godesberg). Zitiert in Mölder u. a. 2021 und 2026 als Hauptquelle der Ergebnisse 2000–2005.
+  Suche: `"Hutelandschaftspflege und Artenschutz mit großen Weidetieren im Naturpark Solling-Vogler" Naturschutz und Biologische Vielfalt 57` · Kennung: `gerken-2008-hutelandschaftspflege-solling`
+- **Henning, Katrin; Lorenz, Antje; von Oheimb, Goddert; Härdtle, Werner; Tischew, Sabine (2017):** Year-round cattle and horse grazing supports the restoration of abandoned, dry sandy grassland and heathland communities by supressing Calamagrostis epigejos and enhancing species richness. *Journal for Nature Conservation* 40: 120–130.
+  DOI [10.1016/j.jnc.2017.10.009](<https://doi.org/10.1016/j.jnc.2017.10.009>) · ISSN 1617-1381
+  Hindernis: Bezahlschranke (Verlagsfassung kostenpflichtig; eine Fassung als Teil einer Dissertation liegt auf einem Hochschulserver, der automatische Abrufe mit einer Bot-Prüfung abweist.). Wofür: Messwerte zur Rückdrängung von Land-Reitgras durch Rinder- und Pferde-Ganzjahresweide auf Sandtrockenrasen und Heiden (Oranienbaumer Heide); Parameter für Problemgras-Dynamik je Tierart.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.jnc.2017.10.009.
+  Suche: `Henning 2017 "Year-round cattle and horse grazing" Calamagrostis epigejos Journal for Nature Conservation 40` · Kennung: `henning-2017-calamagrostis-ganzjahresweide`
 - **Hood, Glynnis A.; Manaloor, Varghese; Dzioba, Brendan (2018):** Mitigating infrastructure loss from beaver flooding: A cost–benefit analysis. *Human Dimensions of Wildlife* 23(2): 146–159.
   DOI [10.1080/10871209.2017.1402223](<https://doi.org/10.1080/10871209.2017.1402223>) · ISSN 1087-1209 · Fundort <https://doi.org/10.1080/10871209.2017.1402223>
   Hindernis: Bezahlschranke. Wofür: Einzige gefundene Kosten-Nutzen-Rechnung zu Dammdrainagen (Pond Leveler) gegenüber Dammbeseitigung; Kosten je Anlage und Wartung.
@@ -639,6 +665,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (Wiley, laut OpenAlex keine freie Fassung; Verlagsseite mit Bot-Schutz). Wofür: Sukzession in 56 Basaltbrüchen eines warm-trockenen Gebiets (Wald oder verbuschtes Grasland als Endstadium): Gegenstück zu den Silikatbrüchen bei Trnková et al. 2010 für trockene Brüche, z. B. Basalt der Rhön.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1654-109x.2003.tb00570.x.
   Suche: `"Vegetation succession in basalt quarries" Novák Prach 2003 Applied Vegetation Science` · Kennung: `novak-prach-2003-basalt-quarries`
+- **Olff, H.; Vera, F. W. M.; Bokdam, J.; Bakker, E. S.; Gleichman, J. M.; de Maeyer, K.; Smit, R. (1999):** Shifting Mosaics in Grazed Woodlands Driven by the Alternation of Plant Facilitation and Competition. *Plant Biology* 1(2): 127–137.
+  DOI [10.1111/j.1438-8677.1999.tb00236.x](<https://doi.org/10.1111/j.1438-8677.1999.tb00236.x>) · ISSN 1435-8603 · Fundort <https://doi.org/10.1111/j.1438-8677.1999.tb00236.x>
+  Hindernis: Zugang ungeklärt (Verlags-PDF hinter Browserprüfung (Wartesseite), keine freie Fassung in Repositorien gefunden). Wofür: Grundmodell der zyklischen Abfolge Weiderasen – Dornstrauch – Baumgruppe – Lichtung unter Großherbivoren; Gerüst für die Mosaikdynamik in der Simulation.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1438-8677.1999.tb00236.x.
+  Suche: `"Shifting mosaics in grazed woodlands driven by the alternation of plant facilitation and competition" Olff 1999 Plant Biology` · Kennung: `olff-1999-shifting-mosaics-grazed-woodlands`
 - **Poschlod, Peter (Hrsg.) (2025):** 50 Jahre Offenhaltungsversuche in Baden-Württemberg: Landnutzungsgeschichte, Landschaftspflege und Renaturierung von artenreichem Grünland.
   DOI [10.3813/9783777635927](<https://doi.org/10.3813/9783777635927>) · ISBN 9783777635927
   Hindernis: Bezahlschranke (Frei ist nur das Inhaltsverzeichnis bei der DNB (d-nb.info/1363205684/04).). Wofür: Aktuelle 50-Jahres-Bilanz der Brache- und Pflegeversuche (Kapitel Vegetationsentwicklung S. 40 ff., Renaturierung nach Verbuschung S. 113 ff.): Gehölzdeckung und Höhen je Parzelle nach 50 Jahren für die Simulationsübergänge Grünlandbrache → Gebüsch → Vorwald und Kosten/Wirkung von Mulchen, Beweidung, Brennen.
@@ -655,6 +686,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: frei, von Hand abrufbar (Open Access (CC BY 4.0), aber Verlagsseite beim Prüfabruf hinter einer Browser-Prüfung; Universitätsrepositorium ebenfalls mit Zugangsprüfung). Wofür: Peer-reviewte Belegungsraten von Fledermauskästen in bayerischen Wäldern nach Kastentyp, Gruppengröße und Landschaft; ergänzt Zahn & Hammer 2017.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/2688-8319.12136.
   Suche: `"What makes a good bat box" Pschonny 2022` · Kennung: `pschonny-2022-bat-box-occupancy`
+- **Rahmann, Gerold (2000):** Biotoppflege als neue Funktion und Leistung der Tierhaltung: dargestellt am Beispiel der Entbuschung von Kalkmagerrasen durch Ziegenbeweidung. Hamburg: Kovač. (Agraria 28).
+  ISBN 978-3-8300-0109-6 · DNB <https://d-nb.info/959213708>
+  Hindernis: Bezahlschranke (Habilitationsschrift im Buchhandel; keine freie Fassung gefunden). Wofür: Ausführliche Kalkulationsdaten (Kosten, Arbeitszeit, Erlöse je Mutterziege und je ha) der Entbuschung von Kalkmagerrasen mit Ziegen; Grundlage der Kurzfassung Rahmann 2003.
+  Nachweis: verifiziert – DNB-Katalog (SRU-Abfrage), IDN 959213708, https://d-nb.info/959213708.
+  Suche: `"Biotoppflege als neue Funktion und Leistung der Tierhaltung" Rahmann 2000` · Kennung: `rahmann-2000-biotoppflege-ziegen`
 - **Rosenthal, Gert (1992):** Erhaltung und Regeneration von Feuchtwiesen: Vegetationsökologische Untersuchungen auf Dauerflächen. Berlin, Stuttgart: Borntraeger. (Dissertationes Botanicae 182). S. 283 S.
   Hindernis: nur gedruckt (Buchreihe, nicht online; Bibliothek oder Fernleihe.). Wofür: Dauerflächen-Zeitreihen zu Verbrachung, Gehölzansiedlung und Regeneration von Feuchtwiesen; die Wissensbasis kennt die Ergebnisse bisher nur aus zweiter Hand (Landschaftspflegekonzept Bayern) – Zeitskalen der Zustandsübergänge im Eintrag feuchtwiesen-und-hochstaudenfluren.
   Nachweis: teilweise bestätigt – Literaturverzeichnis von Müller u. a. 1992, Tuexenia 12 (Steckbrief mueller-1992-feuchtgruenlandbrachen); Personenname bei OpenAlex (Rosenthal, Gert) mit späteren Niedermoor-Arbeiten.
@@ -675,6 +711,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Zugang ungeklärt (Möglicherweise als PDF auf tlubn.thueringen.de; dort greift eine Bot-Sperre, die nicht umgangen wurde. Sonst nur gedruckt.). Wofür: Landesweite Zahl und Typen der bekannten Fledermaus-Winterquartiere (Höhlen, Stollen, Keller), Winterbestände von Mausohr, Bechstein- und Mopsfledermaus, Schutzmaßnahmen an Winterquartieren in Thüringen.
   Nachweis: verifiziert – DNB SRU https://services.dnb.de/sru/dnb (IDN 1034365517); Reihenangabe nach Literaturverzeichnis in Sauerbier & Petrat 2019 und Biedermann et al. 2018.
   Suche: `"Fledermäuse in Thüringen" Naturschutzreport 27 Tress 2012` · Kennung: `tress-2012-fledermaeuse-thueringen`
+- **Zweckverband Naturpark Solling-Vogler (2021):** Weidetiere gestalten Landschaften: 20 Jahre Beweidungsprojekte im Naturpark Solling-Vogler – Impulse, Wirkung und Erfolge. Holzminden: Mitzkat. S. 252 S.
+  Hindernis: nur gedruckt (nur einzelne Beiträge als Sonderdrucke frei (Mölder u. a.); Gesamtband nicht online). Wofür: Beiträge zu Beweidungsmanagement (Schwerdtfeger, S. 122–137: Rinderrassen und Exmoor-Ponys), forstlicher Bewirtschaftung des Hutewalds (Kiens), Neue Hute (Thiery) und Artenschutz (Conrad) – Praxiszahlen zu Tierbestand, Arbeit und Kosten.
+  Nachweis: teilweise bestätigt – Zitiert in Mölder u. a. 2026, AFZ-DerWald 2/2026, Literaturliste https://www.nw-fva.de/fileadmin/nwfva/publikationen/pdf/moelder_2026_25_jahre_wissenschaftliche_begleitung_im_hutewald-SAWXV57R.pdf.
+  Anmerkung: In der DNB unter dem Titel nicht gefunden; ISBN nicht ermittelt.
+  Suche: `"Weidetiere gestalten Landschaften" "20 Jahre Beweidungsprojekte im Naturpark Solling-Vogler" 2021` · Kennung: `naturpark-solling-vogler-2021-weidetiere-gestalten-landschaften`
 - **Řehounková, Klára; Lencová, Kamila; Prach, Karel (2018):** Spontaneous establishment of woodland during succession in a variety of central European disturbed sites. *Ecological Engineering* 111: 94–99.
   DOI [10.1016/j.ecoleng.2017.11.016](<https://doi.org/10.1016/j.ecoleng.2017.11.016>) · ISSN 0925-8574 · Fundort <https://doi.org/10.1016/j.ecoleng.2017.11.016>
   Hindernis: Bezahlschranke (Elsevier, laut OpenAlex keine freie Fassung). Wofür: Gehölzdeckung und Waldbildung über mindestens 80 Jahre in zehn Sukzessionsreihen (Halden, Brüche, Gruben): Kernzahlen für Jahre bis Gehölzdeckung X % in der Sukzessionsfunktion von Abbauflächen.
@@ -689,6 +730,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Leseprobe des Verlags mit Titelei und Impressum (© KTBL 2019): https://www.ktbl.de/fileadmin/produkte/leseprobe/19525excerpt.pdf; Umfang und Preis laut TASPO 29.3.2019: https://www.ktbl.de/fileadmin/user_upload/Artikel/Datensammlung/TASPO_2019.pdf.
   Anmerkung: Leseprobe ausgewertet (Steckbrief ktbl-2019-weihnachtsbaumanbau-leseprobe). ISBN nicht ermittelt, der Katalog der Nationalbibliothek war nicht erreichbar. Produktnummer beim KTBL vermutlich 19525 (Dateiname der Leseprobe).
   Suche: `KTBL Datensammlung "Weihnachtsbaumanbau" Betriebswirtschaftliche und produktionstechnische Kalkulationen 2019` · Kennung: `belau-2019-ktbl-weihnachtsbaumanbau`
+- **Bundesinformationszentrum Landwirtschaft (BZL) in der Bundesanstalt für Landwirtschaft und Ernährung (2024):** Sichere Weidezäune.
+  Hindernis: Zugang ungeklärt (Broschüre des BZL-Medienshops; ob kostenlos als PDF erhältlich, nicht geprüft). Wofür: Zaunbauarten je Tierart, Höhen, Pfahlabstände, Warnschilder, Kontrollpflichten und Haftung; Grundlage für Zauntypen und Ausbruchsrisiko in der Simulation.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis und Kap. 5.2 in tvt-naturstiftung-david-2025-leitlinien-ganzjahresweide.
+  Suche: `BZL "Sichere Weidezäune" 2024 103 Seiten ble-medienservice` · Kennung: `bzl-2024-sichere-weidezaeune`
 - **Czychowski, M.; Reinhardt, M. (o. J.):** Wasserhaushaltsgesetz. Kommentar.
   Hindernis: Bezahlschranke. Wofür: Auslegung von Gewässerausbau (§ 67), Benutzung durch Grundwasserstau (§ 9 Abs. 2 Nr. 1), § 37 WHG und Ausnahmen kleiner Gräben (§ 2 Abs. 2) – die offenen Streitpunkte beim Grabenverschluss.
   Nachweis: unbestätigt.
@@ -721,6 +766,16 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.forpol.2016.08.005; IDEAS https://ideas.repec.org/a/eee/forpol/v73y2016icp78-89.html.
   Anmerkung: Zusammenfassung gelesen: geringe Zahlungsbereitschaft, Brand höher als Sturm, bedingungslose Hilfen senken, Prämienzuschüsse erhöhen die Bereitschaft.
   Suche: `"To insure or not to insure" Sauter Möhring 2016 Forest Policy and Economics` · Kennung: `sauter-2016-insure-or-not`
+- **Schütte, Johan (2023):** Typology of German sheep farms – Differences in structure, characteristics, challenges and the provision of goods and services. *Small Ruminant Research* 226: 107022.
+  DOI [10.1016/j.smallrumres.2023.107022](<https://doi.org/10.1016/j.smallrumres.2023.107022>) · ISSN 0921-4488 · freie Fassung <https://www.sciencedirect.com/science/article/pii/S0921448823001189/pdf>
+  Hindernis: frei, von Hand abrufbar (Offen zugänglich (CC BY-NC-ND), Verlagsseite weist automatischen Abruf mit HTTP 403 ab; Repositorium OpenAgrar beim Abruf nicht erreichbar). Wofür: Bundesweite Typologie der Schafbetriebe (359 Betriebe, Clusteranalyse): Anteile Hüte-/Koppelhaltung, Landschaftspflege als Leistung, wirtschaftliche Lage – Grundlage für die Weideverfahren Hüteschaf und Koppelschaf.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.smallrumres.2023.107022.
+  Anmerkung: Wegen ND-Lizenz nur zusammenfassen, keine Tabellen übernehmen.
+  Suche: `"Typology of German sheep farms" Schütte Small Ruminant Research 2023` · Kennung: `schuette-2023-typologie-schafbetriebe`
+- **Tierärztliche Vereinigung für Tierschutz e. V. (TVT), Arbeitskreis Nutztiere (2006):** Merkblatt Nr. 85 – Ganzjährige Freilandhaltung von Rindern.
+  Hindernis: Zugang ungeklärt (Frei lesbare Fassung nicht gefunden; TVT-Merkblätter werden teils nur gegen Entgelt abgegeben). Wofür: Von Veterinärbehörden zitierter Maßstab für Witterungsschutz, Liegeflächen, Kontrolle und Winterfütterung bei Ganzjahresweide (Spielregeln Halterpflichten).
+  Nachweis: teilweise bestätigt – Literaturverzeichnis in tvt-naturstiftung-david-2025-leitlinien-ganzjahresweide (Kap. 7) und lbt-bw-2025-witterungsschutz-weidetiere (S. 3).
+  Suche: `TVT Merkblatt Nr. 85 "Ganzjährige Freilandhaltung von Rindern" Belm 2006, 21 S.` · Kennung: `tvt-2006-merkblatt-85-freilandhaltung-rinder`
 
 ### Amtliche Dokumente, Daten und Landesrecht
 
@@ -785,6 +840,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Landtagsdrucksachen 7/7997 (https://parldok.thueringer-landtag.de/ParlDok/dokument/92723) und 7/10508 (https://parldok.thueringer-landtag.de/ParlDok/dokument/99248) nennen die Richtlinie KULAP 2022 und ihre Anlage 4; DVS-Maßnahmensteckbriefe 2023, S. 28 (https://www.dvs-gap-netzwerk.de/fileadmin/Redaktion/Seiten/Foerderung/Agrar_Umwelt/Agrarumweltmassnahmen_GAP_2023_DVS.pdf).
   Anmerkung: Fundstelle im Thüringer Staatsanzeiger nicht ermittelt.
   Suche: `Förderrichtlinie KULAP 2022 Thüringen Anlage Maßnahmen Prämien Biotopgrünland Hüteschafhaltung` · Kennung: `tmil-2022-richtlinie-kulap-2022`
+- **Thüringer Ministerium für Infrastruktur und Landwirtschaft (heute zuständiges Landwirtschaftsministerium) (o. J.):** Thüringer Verwaltungsvorschrift zur Gewährung der Ausgleichszulage in benachteiligten Gebieten (ThürVVAGZ).
+  freie Fassung <https://wirtschaft.thueringen.de/fileadmin/Landwirtschaft/Agrarfoerderung/ThuerVVAGZ.pdf>
+  Hindernis: frei, von Hand abrufbar (PDF auf wirtschaft.thueringen.de zeigt automatischen Abrufen eine Captcha-Prüfung). Wofür: Staffelung der Thüringer Ausgleichszulage je ha (nach Ertragsmesszahl, Futterflächenanteil, Degression) – bisher nur Durchschnitt 75,61 €/ha (2023) aus der GAK-Berichterstattung.
+  Nachweis: teilweise bestätigt – Fundstelle und Titel aus Suchmaschinentreffer der Landesseite https://wirtschaft.thueringen.de/fileadmin/Landwirtschaft/Agrarfoerderung/ThuerVVAGZ.pdf (Inhalt wegen Captcha nicht geprüft).
+  Anmerkung: Stand und Fassung unbekannt.
+  Suche: `ThürVVAGZ Ausgleichszulage benachteiligte Gebiete Thüringen Verwaltungsvorschrift` · Kennung: `tmil-laufend-thuervvagz-ausgleichszulage`
 - **Thüringer Ministerium für Infrastruktur und Landwirtschaft (TMIL) (2023):** Thüringer Richtlinie zur Förderung forstwirtschaftlicher Maßnahmen vom 1. April 2023, geändert am 1. August 2023 (mit Anlage 1 Fördersätze).
   Hindernis: Zugang ungeklärt (Richtlinientext in der Förderdatenbank des Bundes ohne Anlage 1; amtliche Fassung im Thüringer Staatsanzeiger 2023 nicht online gefunden). Wofür: Prüfen, ob 2024 Pflanzgut für die Wiederbewaldung in Thüringen zu 100 % gefördert wurde (Aussage der Landesregierung 2024, FC-Q01); Vergleich der Fördersätze 2023 und 2025.
   Nachweis: teilweise bestätigt – Förderdatenbank des Bundes, https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Thueringen/forstwirtschaftliche-massnahmen.html.
@@ -1690,6 +1751,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – DNB https://d-nb.info/964389959.
   Anmerkung: Bisheriger Kurztitel „Die Heuschrecken Thüringens“. Titel, Jahr, Reihe und Umfang (378 S.) laut DNB; der DNB-Datensatz nennt nur die Redaktion (A. Nöllert u. a.), die Verfasserschaft von G. Köhler ist nicht am Datensatz bestätigt.
   Suche: `"Fauna der Heuschrecken (Ensifera et Caelifera) des Freistaates Thüringen" Naturschutzreport 17` · Kennung: `koehler-2001-heuschrecken-thueringen`
+- **Köhler, Martina; Hiller, Georg; Tischew, Sabine (2016):** Year-round horse grazing supports typical vascular plant species, orchids and rare bird communities in a dry calcareous grassland. *Agriculture, Ecosystems & Environment* 234: 48–57.
+  DOI [10.1016/j.agee.2016.03.020](<https://doi.org/10.1016/j.agee.2016.03.020>) · ISSN 0167-8809
+  Hindernis: Bezahlschranke. Wofür: Brutvogelgemeinschaften unter Konik-Ganzjahresweide; Belege für Vogelwirkungen der Pferdeweide, die im Eintrag noch nur sekundär belegt sind.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.agee.2016.03.020.
+  Suche: `Köhler Hiller Tischew 2016 "Year-round horse grazing" rare bird communities Agriculture Ecosystems Environment` · Kennung: `koehler-2016-horse-grazing-orchids-birds`
 - **Prange, H. (1984):** Der Kranichzug in Thüringen und seine Einordnung in die mitteleuropäische Flugroute. *Thüringer Ornithologische Mitteilungen* 32: 1–16.
   Hindernis: nur gedruckt (Kein freier Volltext gefunden; Bibliothek oder Fernleihe (Verein Thüringer Ornithologen).). Wofür: Zeiten (Monate, Gipfel) und Mengen des Kranich-Herbst- und Frühjahrszugs über Thüringen, Nord-Süd-Gefälle im Land; für den Jahreskalender Vogelzug.
   Nachweis: teilweise bestätigt – Zitiert in Grimm 1994, Thüringer Faunistische Abhandlungen 1, S. 24 (Literatur), https://www.zobodat.at/pdf/Thueringer-faun-Abh_1_0023-0024.pdf.
@@ -1719,11 +1785,22 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Zugang ungeklärt (bfn.de antwortete am 21.12.2026 nicht (Zeitüberschreitung), keine Sperre erkennbar). Wofür: Bundesbewertung der Stillgewässer-LRT 3130–3160 (Erhaltungszustand und Trend) als Vergleich für Thüringen.
   Nachweis: teilweise bestätigt – Suchergebnis mit Adresse der Datei.
   Suche: `Binnengewaesser KON FFH Bericht 2025 BfN` · Kennung: `bfn-2025-ffh-bericht-binnengewaesser-kon`
+- **Bunzel-Drüke, Margret; Böhm, C.; Finck, P.; Kämmer, G.; Luick, R.; Reisinger, E.; Riecken, U.; Riedl, J.; Scharf, M.; Zimball, O. (2009):** Wilde Weiden: Praxisleitfaden für Ganzjahresbeweidung in Naturschutz und Landschaftsentwicklung. Arbeitsgemeinschaft Biologischer Umweltschutz im Kreis Soest e.V. (ABU). Bad Sassendorf-Lohne; Schleswig: ABU; Bunde Wischen. S. 203.
+  ISBN 978-3-00-024385-1 · DNB <https://d-nb.info/998635960>
+  Hindernis: nur gedruckt (Kein freier Volltext gefunden; Bibliothek oder antiquarisch.). Wofür: Praxiswerte zu Besatz, Tierarten und Rassen, Winterfütterung und Flächengröße naturnaher Ganzjahresweiden; wird in den bayerischen Handbuchkapiteln vielfach zitiert (Fraß von Land-Reitgras und Pfeifengras durch Pferde).
+  Nachweis: verifiziert – DNB https://d-nb.info/998635960.
+  Anmerkung: Autorenliste nach einer Buchbesprechung (DNB-IDN 1080370358); Vornamen der Mitautoren nicht ermittelt; die Besprechung schreibt „P. Fink“. Erstausgabe 2008 laut Zitaten, DNB weist 2009 aus.
+  Suche: `"Wilde Weiden" Praxisleitfaden Ganzjahresbeweidung Bunzel-Drüke ISBN 978-3-00-024385-1` · Kennung: `bunzel-druke-2009-wilde-weiden`
 - **Courbaud, Benoit; Larrieu, Laurent; Kozak, Daniel; Kraus, Daniel; Lachat, Thibault; Ladet, Sylvie; Müller, Jörg; Paillet, Yoan; Sagheb-Talebi, Khosro; Schuck, Andreas; Stillhard, Jonas; Svoboda, Miroslav; Zudin, Sergey (2022):** Factors influencing the rate of formation of tree-related microhabitats and implications for biodiversity conservation and forest management. *Journal of Applied Ecology* 59(2): 492–503.
   DOI [10.1111/1365-2664.14068](<https://doi.org/10.1111/1365-2664.14068>) · ISSN 0021-8901 · Fundort <https://doi.org/10.1111/1365-2664.14068>
   Hindernis: Bezahlschranke (Wiley, laut Crossref keine offene Lizenz). Wofür: Bildungsraten der Mikrohabitate je Baumart und Durchmesser.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/1365-2664.14068.
   Suche: `"Factors influencing the rate of formation of tree-related microhabitats" Courbaud 2022` · Kennung: `courbaud-2022-mikrohabitat-bildungsraten`
+- **Elias, Daniel; Tischew, Sabine (2016):** Goat pasturing—A biological solution to counteract shrub encroachment on abandoned dry grasslands in Central Europe? *Agriculture, Ecosystems & Environment* 234: 98–106.
+  DOI [10.1016/j.agee.2016.02.023](<https://doi.org/10.1016/j.agee.2016.02.023>) · ISSN 0167-8809
+  Hindernis: Bezahlschranke. Wofür: Gehölzartenspezifischer Verbiss und Absterberaten unter Ziegenweide; ergänzt die Deckungsreihen aus Tuexenia 2018 um Wirkung je Strauchart.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.agee.2016.02.023.
+  Suche: `Elias Tischew 2016 "Goat pasturing" shrub encroachment Agriculture Ecosystems Environment 234` · Kennung: `elias-tischew-2016-goat-pasturing-shrub-encroachment`
 - **Ellenberg, Heinz; Weber, Heinrich E.; Düll, Ruprecht; Wirth, Volkmar; Werner, Willy (2001):** Zeigerwerte von Pflanzen in Mitteleuropa. 3. Auflage. Göttingen: Goltze. (Scripta Geobotanica 18).
   Hindernis: nur gedruckt (Buch, antiquarisch oder Bibliothek). Wofür: Zeigerwerte (Licht, Feuchte, Reaktion, Stickstoff) der Waldpflanzen.
   Nachweis: teilweise bestätigt – DNB https://d-nb.info/941520161 (Ausgabe 1991) und https://d-nb.info/941552187 (2., verb. u. erw. Aufl. 1992).
@@ -1750,6 +1827,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Leseprobe (NABU Gera-Greiz) https://nabu-gera-greiz.de/media/pages/aktuelles/landschaftspflege-und-naturschutz-in-thuringen-2-2014-erschienen/43c0b6fdf6-1606125332/140812-leseprobe.pdf; ISSN der Zeitschrift laut DNB.
   Anmerkung: Steckbrief lux-2014-ehz-ffh-thueringen beruht nur auf der Leseprobe (S. 51–54). Endseite 66 nach Steckbrief, nicht am Heft bestätigt.
   Suche: `"Der Erhaltungszustand der Arten und Lebensraumtypen der Fauna-Flora-Habitat-Richtlinie in Thüringen 2007 bis 2012" Lux 2014` · Kennung: `lux-2014-ehz-ffh-thueringen`
+- **Menard, Catherine; Duncan, Patrick; Fleurance, Geraldine; Georges, Jean-Yves; Lila, Marc (2002):** Comparative foraging and nutrition of horses and cattle in European wetlands. *Journal of Applied Ecology* 39(1): 120–133.
+  DOI [10.1046/j.1365-2664.2002.00693.x](<https://doi.org/10.1046/j.1365-2664.2002.00693.x>) · ISSN 0021-8901
+  Hindernis: Bezahlschranke. Wofür: Vergleich der Nahrungswahl von Pferden und Rindern in Feuchtgebieten (Gräser, Seggen, Röhricht); Grundlage für unterschiedliche Fraßparameter der beiden Arten auf Nassflächen.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1046/j.1365-2664.2002.00693.x.
+  Suche: `Menard 2002 "Comparative foraging and nutrition of horses and cattle in European wetlands"` · Kennung: `menard-2002-horses-cattle-wetlands`
 - **Meschede, Angelika; Heller, Klaus-Gerhard (2000):** Ökologie und Schutz von Fledermäusen in Wäldern unter besonderer Berücksichtigung wandernder Arten: Teil 1. Deutscher Verband für Landschaftspflege e. V. im Auftrag des Bundesamtes für Naturschutz. Münster: BfN-Schriftenvertrieb im Landwirtschaftsverlag. (Schriftenreihe für Landschaftspflege und Naturschutz, H. 66).
   ISBN 978-3-7843-3605-3 · DNB <https://d-nb.info/960481710>
   Hindernis: nur gedruckt (BfN-Schriftenreihe, 374 S.). Wofür: Herleitung des Zielwerts Baumhöhlen/Höhlenbäume je ha für Waldfledermäuse.
@@ -1787,6 +1869,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke. Wofür: Internationaler Überblick über Belegungsraten, Lebensdauer und Wartung von Fledermauskästen.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.3161/15081109acc2016.18.1.017.
   Suche: `"Bat Boxes" "A Review of Their Use and Application" Rueegger 2016` · Kennung: `rueegger-2016-bat-boxes-review`
+- **Rupp, Mattias; Michiels, Hans-Gerhard (2020):** Waldweide im Waldnaturschutz. *standort.wald (Mitteilungen des Vereins für Forstliche Standortskunde und Forstpflanzenzüchtung)* 51: 153–172.
+  Hindernis: nur gedruckt (Vereinsmitteilungen; keine Online-Fassung gefunden). Wofür: Übersicht zu Waldweideprojekten in Baden-Württemberg und Richtwerten der Besatzstärke für lichte Wälder (0,15–0,2 GVE/ha, sekundär zitiert).
+  Nachweis: teilweise bestätigt – Zitiert in Mölder u. a. 2021, Fußnote 5 und 25, https://www.nw-fva.de/fileadmin/nwfva/publikationen/pdf/moelder_2021_forschung_und_monitoring_im_hutewald_reiherbachtal-4SHCECI2.pdf.
+  Suche: `Rupp Michiels 2020 "Waldweide im Waldnaturschutz" standort.wald 51` · Kennung: `rupp-2020-waldweide-waldnaturschutz`
 - **Scherzinger, Wolfgang (1996):** Naturschutz im Wald: Qualitätsziele einer dynamischen Waldentwicklung. Stuttgart: Ulmer. (Praktischer Naturschutz).
   ISBN 978-3-8001-3356-7 · DNB <https://d-nb.info/946155127>
   Hindernis: nur gedruckt (nur gedruckt (447 S.); Bibliothek, Fernleihe oder Antiquariat). Wofür: Grundlagenwerk zu Prozessschutz und dynamischen Naturschutzzielen im Wald.
@@ -1826,6 +1912,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Jahresbericht 2016 (ThüringenForst, 2017) https://nhz24.de/wp-content/uploads/2017/10/Auerhuhnbericht-2016_web.pdf.
   Anmerkung: Laufende Reihe, daher ohne Jahr. Der Jahresbericht 2016 ist bereits vollständig ausgewertet (thueringenforst-2017-raufusshuehner-jahresbericht-2016) und hier nicht mehr gesucht.
   Suche: `"Raufußhühner in Thüringen" Jahresbericht ThüringenForst Auerhuhn` · Kennung: `thueringenforst-laufend-raufusshuhnberichte`
+- **Tielkes, Louise; Mölder, Andreas; Wolbeck, Dario; Schmidt, Marcus; Plieninger, Tobias (2025):** Ziele, Herausforderungen und Zukunftsperspektiven von Beweidungsprojekten im Wald: Eine Interviewstudie mit Tierhaltern aus Niedersachsen und Hessen. *Naturschutz und Landschaftsplanung* 57(8): 20–29.
+  DOI [10.1399/NuL.150551](<https://doi.org/10.1399/NuL.150551>) · ISSN 0940-6808
+  Hindernis: Bezahlschranke. Wofür: Praxisangaben von Tierhaltern zu Waldweide: Besatz, Weidezeiten, Zufütterung, Aufwand, Hindernisse – für Arbeitszeit- und Risikoannahmen.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1399/NuL.150551.
+  Suche: `Tielkes 2025 "Beweidungsprojekten im Wald" Naturschutz und Landschaftsplanung` · Kennung: `tielkes-2025-beweidungsprojekte-wald-interviews`
 - **Tree, Isabella (2018):** Wilding: The Return of Nature to a British Farm. London: Picador.
   ISBN 978-1-5098-0509-9
   Hindernis: nur gedruckt (Buch im Handel). Wofür: Erfahrungsbericht des Knepp-Rewilding-Projekts.
@@ -1842,6 +1933,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1079/9780851994420.0000.
   Anmerkung: Crossref führt Vera als Herausgeber; tatsächlich Verfasser (Monografie).
   Suche: `"Grazing Ecology and Forest History" Vera 2000 CABI` · Kennung: `vera-2000-grazing-ecology`
+- **Vera, Frans W. M.; Bakker, Elisabeth S.; Olff, Han (2006):** Large herbivores: missing partners of western European light-demanding tree and shrub species? In: *Large Herbivore Ecology, Ecosystem Dynamics and Conservation*. Cambridge University Press, S. 203–231.
+  DOI [10.1017/CBO9780511617461.009](<https://doi.org/10.1017/CBO9780511617461.009>) · ISBN 978-0-521-83005-8 · Fundort <https://doi.org/10.1017/CBO9780511617461.009>
+  Hindernis: Bezahlschranke (Cambridge-Buchkapitel). Wofür: Zusammenfassung der Belege zur Etablierung von Eiche und Hasel unter Dornsträuchern bei Großherbivoren; Gegenposition zu waldbaulichen Verbisstoleranzangaben.
+  Nachweis: teilweise bestätigt – Crossref https://api.crossref.org/works/10.1017/cbo9780511617461.009.
+  Anmerkung: Herausgeber des Sammelbands (Danell, Bergström, Duncan, Pastor) in Crossref nicht angegeben, nicht geprüft.
+  Suche: `"Large herbivores: missing partners of western European light-demanding tree and shrub species" Vera Bakker Olff` · Kennung: `vera-2006-large-herbivores-missing-partners`
 - **Weigel, Andreas; Apfel, Wolfgang (2011):** Käfer im Nationalpark Hainich: eine Käferfauna unter besonderer Berücksichtigung der Holzkäfer (Insecta: Coleoptera); Thüringen (Unstrut-Hainich-Kreis, Wartburgkreis). Nationalpark-Verwaltung Hainich. Bad Langensalza: Nationalpark-Verwaltung Hainich. (Erforschen, Bd. 2).
   ISBN 978-3-9817221-1-6 · DNB <https://d-nb.info/1036608050>
   Hindernis: nur gedruckt (212 S., Bezug über die Nationalparkverwaltung). Wofür: vollständige Holzkäferliste des Nationalparks Hainich mit Rote-Liste-Status.
@@ -2227,6 +2324,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Literaturverzeichnis von Roscher & Heinrich 2001, Tuexenia 21, https://www.tuexenia.de/publications/tuexenia/Tuexenia_2001_NS_021_0113-0131.pdf.
   Anmerkung: Vorname der Zweitautorin nicht geprüft.
   Suche: `Westhus van Hengel 1995 "Biotope in Thüringen" Naturschutzreport 9` · Kennung: `westhus-1995-biotope-thueringen`
+- **Zweckverband Tierkörperbeseitigung Thüringen (2026):** Gebühren- bzw. Entgeltregelung für die Beseitigung von Tierkörpern in Thüringen, Bemessungszeitraum ab 2026.
+  Hindernis: Zugang ungeklärt (Aktuelle Thüringer Gebühren je Tier online nicht gefunden; Landesrecht-Portal gesperrt). Wofür: Kosten je totem Weidetier für Halter ab 2026 und Fortgeltung des Landesdrittels nach 31.12.2026.
+  Nachweis: unbestätigt – Erwähnung dreijähriger Kalkulationszeiträume in tlt-2024-drs-7-9421-tierkoerperbeseitigung (Begründung).
+  Suche: `Zweckverband Tierkörperbeseitigung Thüringen Gebührensatzung 2026 Rind Schaf Pferd; ThürTierNebAG § 4 Abs. 2` · Kennung: `zvtkb-th-2026-entgelte-tierkoerperbeseitigung`
 
 ## 12. Frei, aber nicht automatisch abrufbar
 
@@ -2258,6 +2359,11 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.fecs.2024.100267 und OpenAlex https://api.openalex.org/works/doi:10.1016/j.fecs.2024.100267 (Abstract, Lizenz cc-by-nc-nd, oa_status gold).
   Anmerkung: Abstract und zwei Verbandsartikel der Autoren gelesen (Steckbrief leiter-2025-waldverband-plenterwald-steiermark); Volltext nicht.
   Suche: `"Identifying suitable areas for plenter forest management" Leiter 2025 Forest Ecosystems` · Kennung: `leiter-2025-plenter-forest-suitable-areas`
+- **Mayer, A. C.; Stöckli, V.; Konold, W.; Kreuzer, M. (2006):** Influence of Cattle Stocking Rate on Browsing of Norway Spruce in Subalpine Wood Pastures. *Agroforestry Systems* 66(2): 143–149.
+  DOI [10.1007/s10457-005-5460-z](<https://doi.org/10.1007/s10457-005-5460-z>) · ISSN 0167-4366 · Fundort <https://doi.org/10.1007/s10457-005-5460-z> · freie Fassung <https://doc.rero.ch/record/322091>
+  Hindernis: frei, von Hand abrufbar (Freie Fassung im Repositorium RERO DOC verzeichnet, Server am Abruftag wiederholt nicht erreichbar (HTTP 503)). Wofür: Besatzstärke (GV/ha) und Verbissanteil an Fichte auf mehreren bestehenden Weidewäldern; Ergänzung zum Besatzversuch von Mayer et al. 2005.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10457-005-5460-z.
+  Suche: `"Influence of cattle stocking rate on browsing of Norway spruce in subalpine wood pastures" Mayer 2006` · Kennung: `mayer-2006-besatz-fichtenverbiss-weidewald`
 - **Pommerening, Arne; Widman, Ulrika; Szmyt, Janusz (2025):** The origin and beginnings of modern Continuous Cover Forestry in Europe. *Forest Ecosystems* 14: 100348.
   DOI [10.1016/j.fecs.2025.100348](<https://doi.org/10.1016/j.fecs.2025.100348>) · ISSN 2197-5620 · Fundort <https://doi.org/10.1016/j.fecs.2025.100348> · freie Fassung <https://doi.org/10.1016/j.fecs.2025.100348>
   Hindernis: frei, von Hand abrufbar (Open-Access-Zeitschrift, automatischer Abruf bisher abgewiesen). Wofür: Aktuelle Forschung zu Dauerwaldstrukturen und Herkunft des Dauerwaldgedankens.
@@ -2654,6 +2760,11 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Hindernis: frei, von Hand abrufbar (frei lesbar (OpenAlex: bronze), aber BioOne und Wiley liefern automatisierten Abrufen nur eine Cloudflare-Prüfseite; im Browser von Hand laden). Wofür: Kollisionsrate an Zäunen mit Fundwahrscheinlichkeitskorrektur (sekundär: 1,4 ± 0,5 Schneehühner je km und Jahr; rund 64 % der Winteropfer bei Frühjahrsbegängen gefunden) und Befund, dass Zauntyp und -höhe keinen Einfluss hatten; Korrekturfaktor für unentdeckte Zaunopfer.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2981/wlb.2000.001; OpenAlex https://api.openalex.org/works/doi:10.2981/wlb.2000.001.
   Suche: `Bevanger Brøseth 2000 "Reindeer fences as a mortality factor for ptarmigan" Wildlife Biology 6` · Kennung: `bevanger-2000-rentierzaeune-schneehuehner`
+- **Bokdam, Jan; Gleichman, J. Maurits (2000):** Effects of grazing by free-ranging cattle on vegetation dynamics in a continental north-west European heathland. *Journal of Applied Ecology* 37(3): 415–431.
+  DOI [10.1046/j.1365-2664.2000.00507.x](<https://doi.org/10.1046/j.1365-2664.2000.00507.x>) · ISSN 0021-8901 · Fundort <https://doi.org/10.1046/j.1365-2664.2000.00507.x>
+  Hindernis: frei, von Hand abrufbar (Beim Verlag als frei lesbar geführt, Verlagsseite mit Browserprüfung (HTTP 403); nicht umgangen). Wofür: Zeitreihe der Gehölz- und Grasausbreitung unter Ganzjahresweide mit Rindern in einer Heidelandschaft (Besatz, Jahre, Flächenanteile).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1046/j.1365-2664.2000.00507.x.
+  Suche: `"Effects of grazing by free-ranging cattle on vegetation dynamics in a continental north-west European heathland" Bokdam Gleichman 2000` · Kennung: `bokdam-gleichman-2000-rinder-heide-vegetationsdynamik`
 - **Bundesamt für Naturschutz (BfN) (2024):** FFH-Handbuch, Teilband 2: Wälder (Lebensraumtypen 9000).
   freie Fassung <https://www.bfn.de/sites/default/files/2024-05/FFH-Handbuch%20Teilband%202_9000_klein.pdf>
   Hindernis: frei, von Hand abrufbar (frei auf bfn.de). Wofür: Beschreibung und Bewertung der Wald-Lebensraumtypen in Deutschland.
@@ -2687,6 +2798,12 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: teilweise bestätigt – Salamandra, Inhaltsverzeichnis Bd. 56 (2020) https://www.salamandra-journal.com/index.php/contents/2020-vol-56 (über Websuche bestätigt).
   Anmerkung: Bisheriger Titel war eine Umschreibung. Titel, Heft 3 und S. 173–188 über die Zeitschriftenseite (Suchmaschinenauszug) bestätigt; Autoren nur mit Initialen aus der Artikeladresse.
   Suche: `"The amphibian pathogen Batrachochytrium salamandrivorans in the hotspot of its European invasive range" Lötters 2020 Salamandra` · Kennung: `loetters-2020-bsal-hotspot`
+- **Mannstedt (2015):** Biotoppflege mit Pferden: Ganzjährige Beweidung mit Exmoor-Ponys auf halboffenen Weidelandschaften am Beispiel Süd-Langeland. Dissertation, Georg-August-Universität Göttingen.
+  freie Fassung <https://ediss.uni-goettingen.de/handle/11858/00-1735-0000-0022-5FAD-3>
+  Hindernis: frei, von Hand abrufbar (Frei im Dokumentenserver eDiss, automatischer Abruf mit HTTP 403 abgewiesen). Wofür: Besatz, Kosten und Pflegewirkung von Robustpferden (u. a. Exmoor-Ponys in Ganzjahresweide) – für Pferde fehlt bisher jede Wirtschaftlichkeitszahl.
+  Nachweis: teilweise bestätigt – Eintrag im Dokumentenserver eDiss https://ediss.uni-goettingen.de/handle/11858/00-1735-0000-0022-5FAD-3 (Titel, Untertitel; Verfassername und Jahr aus dem Dateinamen der Volltextdatei).
+  Anmerkung: Vorname der Verfasserin und Seitenzahl nicht ermittelt; Gutachter laut eDiss R. Willmann und E. Bergmeier.
+  Suche: `"Biotoppflege mit Pferden" Dissertation Göttingen ediss` · Kennung: `mannstedt-2015-biotoppflege-pferde`
 - **Nehring, Stefan; Kowarik, Ingo; Rabitsch, Wolfgang; Essl, Franz (Hrsg.) (2013):** Naturschutzfachliche Invasivitätsbewertungen für in Deutschland wild lebende gebietsfremde Gefäßpflanzen. Bundesamt für Naturschutz (BfN). Bonn: Bundesamt für Naturschutz. (BfN-Skripten 352).
   ISBN 978-3-89624-087-3 · URN urn:nbn:de:hbz:b219-4487 · DNB <https://d-nb.info/1046821172> · freie Fassung <https://bfn.bsz-bw.de/frontdoor/index/index/docId/448>
   Hindernis: frei, von Hand abrufbar (frei im BfN-Repositorium). Wofür: Invasivitätseinstufung gebietsfremder Gehölze und Pflanzen im Wald.

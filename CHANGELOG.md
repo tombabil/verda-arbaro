@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Weidetiere in der Landschaftspflege: Arten und Besatz, Ganzjahresweide und Waldweide, Halterpflichten und Kosten, Wirtschaftlichkeit (282 Kennzahlen).
 - Jahreslauf: Arbeiten, Verbote und Fristen im Jahr mit Kalendertabelle nach Höhenstufe (112 Zeilen) und eigener Auswertung von elf Thüringer Wetterstationen.
 - Bauwerke und Anlagen im Revier: Katalog mit 36 Objekten zu Kosten, Lebensdauer, Unterhalt, Genehmigung und Förderung (66 Kennzahlen).
 - Vier Betriebsthemen: Rechtsschutz und Streitkosten, Feinerschließungsrichtlinien im Ländervergleich, Fallzahlen zu Walddelikten, Weihnachtsbäume und Schmuckreisig (190 Kennzahlen).
