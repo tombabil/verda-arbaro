@@ -954,3 +954,12 @@ Ein Katalog mit 36 Objekten (jagdliche Einrichtungen, Wege und Erschließung, Be
 - **Nicht belegt:** Bauzeiten fast aller Objekte; Stückpreise und Lebensdauer der Erholungsausstattung (Bank, Schutzhütte, Infotafel, Wegweiser); Brücken und Durchlässe nach Größe; Biber-Dammdrainage; deutsche Werte für Schussschneisen und Pirschwege; Kühlzelle.
 - **Zu beachten:** Lebensdauern sind amtliche Rechenwerte, keine Messungen. Viele Preise sind Hersteller- oder Listenpreise mit altem Preisstand und so gekennzeichnet.
 
+## Nach der Recherche zum Jahreslauf (21.12.2026)
+
+Ein Eintrag zu Arbeiten und Fristen im Jahreslauf, eine Kalendertabelle mit 112 Zeilen nach Höhenstufe und 52 weitere Kennzahlen. Die Angaben zu Vegetationsperiode, Frost, Schnee und Schwärmbeginn sind eine eigene Auswertung der Tageswerte von elf Thüringer Wetterstationen.
+
+- **Berichtigt (18 Stellen):** unter anderem die Horstschutzregel für den Schwarzstorch (§ 20 ThürNatG, 300 m vom 15.2. bis 31.8.), die genaue Reichweite des Schnittverbots nach § 39 Abs. 5 BNatSchG, die Thüringer Abweichungen bei den Jagdzeiten, Förderstichtage, Ästungszeiten und Pflanzzeiten.
+- **Widersprüche, nicht aufgelöst:** Beanstandung des Betriebsplans („kann“ oder „muss“, § 20 Abs. 4 ThürWaldG); Laufzeit des Waldbrandgefahrenindex; Leistungswerte je Person und je Maschine unter derselben Einheit; Startwert des Dauerwald-Turnus; Spanne beim Hecken-Stockhieb.
+- **Nicht belegt:** Mahdtermine im KULAP; Folgen der einzelnen Waldbrandstufen; befahrbare Tage und Tauwettersperren; Zeitbedarf für Kulturpflege, Zaunkontrolle und Inventur; Wartezeit auf Unternehmer nach Kalamität; Auszahlungsdauer der Förderung; Setz- und Brunftzeiten in Thüringen nach Höhenlage.
+- **Zu beachten:** Der Schwärmbeginn ist mit vereinfachten Schwellen gerechnet; die Verschiebung des letzten Frosts ist nicht auf Signifikanz geprüft.
+

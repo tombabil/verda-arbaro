@@ -19,7 +19,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 506**, davon 135 mit Vorrang; 157 mit DOI, 60 mit ISBN, 85 mit freier Fassung.
+**Werke gesamt: 510**, davon 135 mit Vorrang; 157 mit DOI, 60 mit ISBN, 85 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
@@ -29,35 +29,35 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Störungen: Käfer, Sturm, Dürre, Klima | 33 | 10 |
 | Wild, Jagd, Verbiss und Schäle | 151 | 55 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 38 | 6 |
-| Vögel, Klanglandschaft und akustisches Monitoring | 18 | 2 |
+| Vögel, Klanglandschaft und akustisches Monitoring | 19 | 2 |
 | Arten, Totholz, Naturschutz und Rewilding | 59 | 17 |
-| Recht, Betrieb, Ökonomie und Holzernte | 73 | 7 |
-| Amtliche Dokumente, Daten und Landesrecht | 50 | 19 |
+| Recht, Betrieb, Ökonomie und Holzernte | 74 | 7 |
+| Amtliche Dokumente, Daten und Landesrecht | 52 | 19 |
 
 | Nachweis | Werke |
 |---|---:|
 | verifiziert | 235 |
-| teilweise bestätigt | 191 |
-| unbestätigt | 80 |
+| teilweise bestätigt | 194 |
+| unbestätigt | 81 |
 
 | Hindernis | Werke |
 |---|---:|
 | Bezahlschranke | 123 |
-| nur gedruckt | 95 |
-| frei, von Hand abrufbar | 153 |
-| nicht veröffentlicht | 40 |
-| Zugang ungeklärt | 95 |
+| nur gedruckt | 96 |
+| frei, von Hand abrufbar | 152 |
+| nicht veröffentlicht | 41 |
+| Zugang ungeklärt | 98 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 92 |
-| bericht | 59 |
+| amtlich | 94 |
+| bericht | 60 |
 | buch | 62 |
 | buchkapitel | 14 |
 | datensatz | 13 |
 | dissertation | 15 |
 | sonstiges | 40 |
-| zeitschriftenartikel | 211 |
+| zeitschriftenartikel | 212 |
 
 ## Legende
 
@@ -1690,6 +1690,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – DNB https://d-nb.info/964389959.
   Anmerkung: Bisheriger Kurztitel „Die Heuschrecken Thüringens“. Titel, Jahr, Reihe und Umfang (378 S.) laut DNB; der DNB-Datensatz nennt nur die Redaktion (A. Nöllert u. a.), die Verfasserschaft von G. Köhler ist nicht am Datensatz bestätigt.
   Suche: `"Fauna der Heuschrecken (Ensifera et Caelifera) des Freistaates Thüringen" Naturschutzreport 17` · Kennung: `koehler-2001-heuschrecken-thueringen`
+- **Prange, H. (1984):** Der Kranichzug in Thüringen und seine Einordnung in die mitteleuropäische Flugroute. *Thüringer Ornithologische Mitteilungen* 32: 1–16.
+  Hindernis: nur gedruckt (Kein freier Volltext gefunden; Bibliothek oder Fernleihe (Verein Thüringer Ornithologen).). Wofür: Zeiten (Monate, Gipfel) und Mengen des Kranich-Herbst- und Frühjahrszugs über Thüringen, Nord-Süd-Gefälle im Land; für den Jahreskalender Vogelzug.
+  Nachweis: teilweise bestätigt – Zitiert in Grimm 1994, Thüringer Faunistische Abhandlungen 1, S. 24 (Literatur), https://www.zobodat.at/pdf/Thueringer-faun-Abh_1_0023-0024.pdf.
+  Anmerkung: Nur aus Literaturliste belegt; Vorname nicht ermittelt.
+  Suche: `"Der Kranichzug in Thüringen" Prange 1984 "Thüringer Ornithologische Mitteilungen" 32` · Kennung: `prange-1984-kranichzug-thueringen`
 - **Scheer, Georg (1952):** Beobachtungen und Untersuchungen über die Abhängigkeit des Frühgesanges der Vögel von inneren und äusseren Faktoren. Würzburg-Versbach: Bruns. (Biologische Abhandlungen H. 3/4).
   DNB <https://d-nb.info/454318510>
   Hindernis: nur gedruckt (Schriftenreihe von 1952, nur in Bibliotheken). Wofür: Morgenchor: Licht und Gesangsbeginn der Waldvögel (Helligkeitsschwellen je Art).
@@ -2066,6 +2071,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Literaturverzeichnis der Stellungnahme Öko-Institut/Naturwald Akademie vom 25.6.2018 https://www.oeko.de/fileadmin/oekodoc/Waldvision-Reaktion-Stellungnahme-WBW.pdf.
   Anmerkung: Im Text der Stellungnahme als „Schmidt (2015)“ und „Schmid 2015“ zitiert, im Literaturverzeichnis „Schmid M (2015)“; Vorname nicht ermittelt. Ursprüngliche Webadresse: greenpeace.de/sites/www.greenpeace.de/files/publications/greenpeace_gutachten_pruefbericht_stadtwald_luebeck.pdf (nicht mehr erreichbar).
   Suche: `"Wirtschaftlichkeit des Stadtwald Lübeck" Schmid 2015 Gutachten Greenpeace` · Kennung: `schmid-2015-wirtschaftlichkeit-stadtwald-luebeck`
+- **Schmitt, Julia; Hartebrodt, Christoph (2019):** Visualisierung von Walddienstleistungen (ViWalDi). Forstliche Versuchs- und Forschungsanstalt Baden-Württemberg (FVA). (Berichte Freiburger Forstliche Forschung). S. 53 S.
+  Hindernis: Zugang ungeklärt (Keine frei erreichbare PDF-Fassung gefunden; nur die Kurzfassung auf waldwissen.net (Steckbrief schmitt-hartebrodt-2020-waldwissen-mehraufwand) gelesen. Möglicherweise über die FVA-Publikationsseite erhältlich.). Wofür: Zeitaufwand der Revierleitung je Hektar für Hiebsplanung, Auszeichnen und Holzaufnahme sowie Mehrkosten durch Verkehrssicherung, Erholung und Naturschutz; die Kurzfassung nennt Euro-Werte nur in nicht lesbaren Abbildungen. Gebraucht für den Arbeitszeitbedarf im Jahreskalender.
+  Nachweis: teilweise bestätigt – Quellenangabe der Kurzfassung auf waldwissen.net (Heft 103, 53 S., 2019) https://www.waldwissen.net/de/waldwirtschaft/holz-und-markt/mehrkosten-bei-der-holzernte; Eintrag in DNB/OpenAlex nicht gefunden.
+  Anmerkung: Titelfassung aus der Quellenangabe der Kurzfassung; genaue Schreibweise des Reihentitels nicht an einem Katalog geprüft.
+  Suche: `"Visualisierung von Walddienstleistungen" Schmitt Hartebrodt 2019 "Berichte Freiburger Forstliche Forschung" 103` · Kennung: `schmitt-2019-viwaldi-walddienstleistungen`
 - **Schnabl, Anton Sebastian; Hein, Sebastian (2022):** Rechtliche Bewertung von Kunststoffen als Betriebsmittel in der Waldwirtschaft – Vorschläge für die Praxis. *Naturschutz und Landschaftsplanung* 54(11): 32–37.
   DOI [10.1399/nul.2022.11.03](<https://doi.org/10.1399/nul.2022.11.03>)
   Hindernis: Bezahlschranke. Wofür: Rechtslage für Kunststoff im Wald (Hüllen, Netze, Spiralen, Bindedraht) und Praxisvorschläge.
@@ -2131,6 +2141,16 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Genaue Bezeichnung der Verordnung nicht ermittelt.
   Suche: `Thüringer Verwaltungskostenordnung Umwelt Wasserrecht Gebührenverzeichnis` · Kennung: `thueringen-verwaltungskosten-umwelt`
+- **Freistaat Thüringen; Deutscher Wetterdienst (o. J.):** Verwaltungsvereinbarung über die Waldbrandgefahrenstufe (Waldbrandgefahrenindex des DWD als amtliche Stufe in Thüringen).
+  Hindernis: Zugang ungeklärt (Nur aus Landtagsdrucksache 7/6142 (Antwort 11) bekannt; Titel, Datum und Fundstelle nicht ermittelt.). Wofür: Rechtsgrundlage und Geltungszeitraum (1. März bis 31. Oktober) der amtlichen Waldbrandgefahrenstufen in Thüringen; Folgen der Stufen.
+  Nachweis: unbestätigt.
+  Anmerkung: Arbeitstitel; der genaue Titel ist nicht bekannt.
+  Suche: `Verwaltungsvereinbarung Waldbrandgefahrenindex Deutscher Wetterdienst Thüringen amtliche Waldbrandgefahrenstufe` · Kennung: `dwd-th-verwaltungsvereinbarung-waldbrandgefahrenstufe`
+- **ThüringenForst AöR (o. J.):** FA_016 – Fachanweisung Waldbrandschutz.
+  Hindernis: nicht veröffentlicht (Interne Fachanweisung der Landesforstanstalt; nur über ihre Nennung in der Förderrichtlinie Forst 2025 (E 4.4) bekannt.). Wofür: Waldbrandüberwachung, Maßnahmen je Waldbrandgefahrenstufe, Sperrungen und Waldschutzplanung in Thüringen.
+  Nachweis: teilweise bestätigt – Genannt in der Richtlinie zur Förderung forstwirtschaftlicher Maßnahmen vom 29.07.2025, E 4.4, https://www.thueringenforst.de/fileadmin/user_upload/PDF/Forstfoerderung__Thueringer_Richtlinie/Richtlinie_Forstwirtschaftliche_Massnahmen.pdf.
+  Anmerkung: Stand und Jahr unbekannt.
+  Suche: `"Fachanweisung Waldbrandschutz" ThüringenForst FA_016` · Kennung: `thueringenforst-fa016-waldbrandschutz`
 - **ThüringenForst AöR, Forstliches Forschungs- und Kompetenzzentrum Gotha (FFK) (o. J.):** Herkunftsversuch Bergahorn bei Gotha (Versuchsanlage ab 2021/22) – Versuchsbeschreibung und erste Ergebnisse (Arbeitstitel).
   Hindernis: nicht veröffentlicht (keine Veröffentlichung und kein Versuchsflächenverzeichnis frei auffindbar). Wofür: Herkünfte, Anlage und Anwuchs- bzw. Jugendwachstum europäischer Bergahorn-Herkünfte auf einer Thüringer Kalamitätsfläche (Faktencheck FC-J17); Herkunft als verdeckte Eigenschaft im Spiel.
   Nachweis: unbestätigt.
@@ -2192,6 +2212,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB-Titelsatz IDN 951463497 über die SRU-Schnittstelle der DNB (abgerufen 21.12.2026).
   Anmerkung: Bearbeiter laut Katalog nicht genannt; Stand 1997, daher nur als Ausgangslage.
   Suche: `"Binnensalzstellen in Thüringen" Naturschutzreport 12 1997 Jena` · Kennung: `tlu-1997-binnensalzstellen-thueringen`
+- **Thüringer Ministerium für Umwelt, Energie, Naturschutz und Forsten (TMUENF) (2026):** Hinweise zur Umsetzung der Forstförderung im Jahr 2026.
+  Hindernis: Zugang ungeklärt (Schreiben vom 05.02.2026, auf der Förderseite von ThüringenForst erwähnt; ein frei lesbarer Volltext wurde nicht gefunden.). Wofür: Wortlaut der Aufhebung der Antragsstichtage für die Maßnahmen A, D und E der Förderrichtlinie Forst 2025 und etwaige weitere Fristen 2026 (Jahreskalender Förderung).
+  Nachweis: teilweise bestätigt – Erwähnt auf https://www.thueringenforst.de/angebote-produkte/forstamtsservice/forstfoerderung (gelesen 21.12.2026).
+  Anmerkung: Titel und Datum nur aus der Erwähnung auf der Behördenseite.
+  Suche: `"Hinweise zur Umsetzung der Forstförderung im Jahr 2026" TMUENF` · Kennung: `tmuenf-2026-hinweise-forstfoerderung-2026`
 - **Thüringer Umweltministerium bzw. TLUBN (o. J.):** Verwaltungsvorschrift, Erlass oder Leitfaden zur Abgrenzung von Gräben „von wasserwirtschaftlich untergeordneter Bedeutung“ (§ 1 Abs. 2 ThürWG).
   Hindernis: Zugang ungeklärt. Wofür: Entscheidet, ob ein Grabenverschluss im Wald ohne wasserrechtliches Verfahren möglich ist.
   Nachweis: unbestätigt.
@@ -2817,11 +2842,6 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: teilweise bestätigt – Nummernfolge belegt durch Nr. 6 (ausgegeben 23.07.2026) https://parldok.thueringer-landtag.de/ParlDok/dokument/108471 und Nr. 11 (ausgegeben 27.11.2026).
   Anmerkung: Ausgabedatum und Inhalt nicht ermittelt; liegt zwischen Nr. 6 (23.07.2026) und Nr. 11 (27.11.2026). Für das Projekt wichtige Änderungen dort suchen (z. B. Vierte Änderung ThürJZVO).
   Suche: `"Gesetz- und Verordnungsblatt" Thüringen 2026 "Nr. 10" parldok` · Kennung: `gvbl-th-2026-nr10`
-- **Thüringer Landtag (Herausgeber); Freistaat Thüringen (2026):** Gesetz- und Verordnungsblatt für den Freistaat Thüringen 2026 Nr. 11.
-  Hindernis: frei, von Hand abrufbar (frei über ParlDok des Thüringer Landtags; Suchseite für Automaten gesperrt (403)). Wofür: Neue Landesvorschriften August bis Dezember 2026 (Jagd, Wald, Naturschutz) prüfen.
-  Nachweis: teilweise bestätigt – Websuche ParlDok-Treffer (ausgegeben 27.11.2026, enthält Thüringer Besoldungs- und Versorgungsanpassungsgesetz 2026–2028 vom 19.11.2026).
-  Anmerkung: ParlDok-Dokumentnummer nicht ermittelt. Ob im Dezember 2026 weitere Ausgaben (Nr. 12 ff.) erschienen sind, ist offen.
-  Suche: `"Gesetz- und Verordnungsblatt" Thüringen 2026 Nr. 11 27.11.2026` · Kennung: `gvbl-th-2026-nr11`
 - **Thüringer Landtag (Herausgeber); Freistaat Thüringen (2026):** Gesetz- und Verordnungsblatt für den Freistaat Thüringen 2026 Nr. 7.
   Hindernis: frei, von Hand abrufbar (frei über ParlDok des Thüringer Landtags; Suchseite für Automaten gesperrt (403)). Wofür: Neue Landesvorschriften August bis Dezember 2026 (Jagd, Wald, Naturschutz) prüfen.
   Nachweis: teilweise bestätigt – Nummernfolge belegt durch Nr. 6 (ausgegeben 23.07.2026) https://parldok.thueringer-landtag.de/ParlDok/dokument/108471 und Nr. 11 (ausgegeben 27.11.2026).
