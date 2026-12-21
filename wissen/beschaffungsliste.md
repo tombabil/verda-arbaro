@@ -19,7 +19,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 475**, davon 127 mit Vorrang; 150 mit DOI, 55 mit ISBN, 83 mit freier Fassung.
+**Werke gesamt: 481**, davon 127 mit Vorrang; 150 mit DOI, 55 mit ISBN, 85 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
@@ -31,30 +31,30 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 38 | 6 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 17 | 2 |
 | Arten, Totholz, Naturschutz und Rewilding | 54 | 14 |
-| Recht, Betrieb, Ökonomie und Holzernte | 55 | 4 |
-| Amtliche Dokumente, Daten und Landesrecht | 47 | 17 |
+| Recht, Betrieb, Ökonomie und Holzernte | 60 | 4 |
+| Amtliche Dokumente, Daten und Landesrecht | 48 | 17 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 221 |
-| teilweise bestätigt | 178 |
-| unbestätigt | 76 |
+| verifiziert | 222 |
+| teilweise bestätigt | 182 |
+| unbestätigt | 77 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 107 |
-| nur gedruckt | 94 |
-| frei, von Hand abrufbar | 148 |
+| Bezahlschranke | 108 |
+| nur gedruckt | 95 |
+| frei, von Hand abrufbar | 150 |
 | nicht veröffentlicht | 36 |
-| Zugang ungeklärt | 90 |
+| Zugang ungeklärt | 92 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 84 |
-| bericht | 55 |
+| amtlich | 86 |
+| bericht | 57 |
 | buch | 56 |
 | buchkapitel | 14 |
-| datensatz | 11 |
+| datensatz | 13 |
 | dissertation | 15 |
 | sonstiges | 36 |
 | zeitschriftenartikel | 204 |
@@ -1774,6 +1774,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ## 10. Recht, Betrieb, Ökonomie und Holzernte
 
+- **Bayerisches Staatsministerium für Ernährung, Landwirtschaft und Forsten (2022):** Holzmarktbericht zum IV. Quartal 2021 und zum I. Quartal 2022 in Bayern.
+  Hindernis: Zugang ungeklärt (Unter https://www.stmelf.bayern.de/mam/cms01/wald/holz/dateien/quartal4_2021.pdf bzw. quartal1_2022.pdf am 21.12.2026 nicht vorhanden (404); ob die Reihe nach Quartal II 2021 fortgeführt wurde, ist offen). Wofür: Amtliche bayerische Preisspannen Fichte/Kiefer/Papierholz für Januar 2022 (Faktencheck FC-AA32).
+  Nachweis: unbestätigt.
+  Anmerkung: Existenz der Ausgaben nicht nachgewiesen; Reihe belegt bis Quartal II 2021 (Steckbrief stmelf-2021-holzmarktberichte-quartal).
+  Suche: `StMELF Holzmarktbericht I. Quartal 2022 Bayern` · Kennung: `stmelf-2022-holzmarktbericht-q4-2021-q1-2022`
 - **Bundesministerium der Finanzen (BMF) (2000):** Richtlinien für die Ermittlung und Prüfung des Verkehrswertes von Waldflächen und für Nebenentschädigungen (Waldwertermittlungsrichtlinien 2000 – WaldR 2000).
   Hindernis: Bezahlschranke (Beilage zum Bundesanzeiger Nr. 168; nur Bundesanzeiger-Archiv bzw. Datenbanken). Wofür: Bundesfassung der Waldwertermittlung (Verkehrswert, Nebenentschädigungen).
   Nachweis: teilweise bestätigt – NWB-Datenbank https://datenbank.nwb.de/Dokument/1344/.
@@ -1894,6 +1899,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/1103695991.
   Anmerkung: Sonderheft der AFZ-DerWald vom 30.05.2016, 119 S.
   Suche: `17. KWF-Tagung Tagungsführer Roding 2016 AFZ-DerWald 10/11` · Kennung: `kwf-2016-tagungsfuehrer-17`
+- **Landwirtschaftskammer Österreich (2022):** Holzmarktbericht der LK Österreich, Oktober 2022 (mit Preistabelle nach Bundesländern).
+  Hindernis: Zugang ungeklärt (Ältere Holzmarktberichte auf lko.at nicht mehr auffindbar (ooe.lko.at liefert HTTP 410); nur Nutzerabschrift gelesen). Wofür: Originalwerte für Kiefer 2a+ je Bundesland 2022 als Vergleichsbasis zu Dezember 2026 (FC-AA04, österreichische Lesart).
+  Nachweis: teilweise bestätigt – Wiedergabe mit Quellenangabe LKO Forst in https://www.meinbezirk.at/gmuend/c-regionauten-community/holzpreise_a5666200.
+  Suche: `"Holzmarktbericht der LK Österreich" Oktober 2022 Preistabelle Kiefer 2a+` · Kennung: `lk-oesterreich-2022-holzmarktbericht-oktober`
 - **Loewenheim, Ulrich; Leistner, Matthias; Ohly, Ansgar (Hrsg.) (2026):** Urheberrecht: Kommentar. Band 1: UrhG. 7., neu bearbeitete Auflage. München: C.H. Beck.
   ISBN 978-3-406-81251-4 · DNB <https://d-nb.info/1371734593>
   Hindernis: Bezahlschranke (gedruckt oder über beck-online (Lizenz)). Wofür: Tonträgerherstellerrecht (§ 85 UrhG) an Tier- und Naturaufnahmen.
@@ -1982,6 +1991,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – waldwissen.net (Originalartikel-Angabe) https://www.waldwissen.net/de/technik-und-planung/forsttechnik-und-holzernte/waldarbeit/vergleich-von-vorliefermethoden.
   Anmerkung: Veröffentlichte Fassung der Diplomarbeit; neu ergänzt, weil die Diplomarbeit selbst nicht veröffentlicht ist.
   Suche: `"Vergleich von Pferde- und Seilschleppereinsatz beim Vorliefern von Vollbäumen" Wirth Wolff AFZ 2008` · Kennung: `wirth-2008-vorliefern-pferd-seilschlepper`
+- **Wood Resources International LLC (2022):** Ukrainian war fallout – disruptions in global trade of forest products.
+  Hindernis: Bezahlschranke (Kostenpflichtiger Branchenbericht; frei nur als Pressekurzfassung (woodbusiness.ca, 6.9.2022)). Wofür: Aufschlüsselung der 8,5 Mio. m³ Nadelschnittholz aus Belarus, Russland und der Ukraine nach Zielländern 2021 (Faktencheck FC-AA29).
+  Nachweis: teilweise bestätigt – Titel genannt in der Pressekurzfassung, Steckbrief woodbusiness-2022-ukrainekrieg-schnittholzhandel.
+  Anmerkung: Autoren und Umfang nicht ermittelt.
+  Suche: `"Ukrainian war fallout" Wood Resources International 2022` · Kennung: `wri-2022-ukrainian-war-fallout`
 
 ## 11. Amtliche Dokumente, Daten und Landesrecht
 
@@ -2035,6 +2049,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Regierungsmedienkonferenz vom 16.08.2024 (Steckbrief tsk-2024-regierungsmedienkonferenz-aktionsplan-wald, https://regierungsmedienkonferenz-des-freistaats-thueringen.podigee.io/feed/mp3); Erwähnung im Plenarprotokoll-Auszug https://forum.thueringer-landtag.de/fileadmin/odf/downloads/Auszug%20Plenarprotokoll_9.pdf.
   Anmerkung: Kein Landeswaldprogramm im Sinne von § 7 ThürWaldG belegt; eventuell identisch mit oder Nachfolger des „10-Punkte-Aktionsplans für einen gesunden und resilienten Wald“ vom August 2019.
   Suche: `"Aktionsplan Wald 2030ff" Thüringen` · Kennung: `tmil-2019-aktionsplan-wald-2030ff`
+- **Thüringer Ministerium für Infrastruktur und Landwirtschaft (2020):** Thüringer Landesprogramm zur Bewältigung der Folgen von Extremwetterereignissen im Wald (Fassung vom 28.10.2020). Thüringer Staatsanzeiger(47/2020). S. 1468.
+  Hindernis: nur gedruckt (Online nicht gefunden; Internet Archive am 21.12.2026 offline; Staatsanzeiger 2020 nicht frei). Wofür: Prüfen, ob das Landesprogramm 2020–2024 neben der Forstförderrichtlinie eigene Festbeträge je Festmeter für Schadholz vorsah (Faktencheck FC-AA39).
+  Nachweis: teilweise bestätigt – Ersetzungsvermerk im Landesprogramm 2024, Nr. 11 (https://umwelt.thueringen.de/fileadmin/Forst_und_Jagd_Fischerei/Forstwirtschaft/Waldbesitzer/Thueringer_Landesprogramm_Wald_bf.pdf).
+  Anmerkung: Geändert 23.11.2022. Die Seite 1468 ist nur über den Ersetzungsvermerk belegt.
+  Suche: `"Landesprogramm" Extremwetterereignisse Wald Thüringer Staatsanzeiger 47/2020 1468` · Kennung: `tmil-2020-landesprogramm-extremwetter`
 - **Thüringer Ministerium für Landwirtschaft, Naturschutz und Umwelt (1995):** Waldzustandsbericht 1995 des Freistaates Thüringen. Erfurt: Thüringer Ministerium für Landwirtschaft, Naturschutz und Umwelt, Ref. Öffentlichkeitsarbeit.
   Hindernis: nur gedruckt (Broschüre, nicht online gefunden (auch nicht in der Parlamentsdokumentation des Landtags)). Wofür: Amtliche Thüringer Angaben zu Nonne, Fichtengespinstblattwespe und Luftbehandlungen 1995 (Flächen, Forstämter, Ausgang).
   Nachweis: teilweise bestätigt – Reihe in der DNB (Waldzustandsbericht ... des Freistaates Thüringen, Erfurt: TMLNU, 1994–2000, ZDB 1235269-X) https://d-nb.info/017610109; Ausgabe 1995 zitiert in Landtagsdrucksache 2/687, S. 3, https://parldok.thueringer-landtag.de/ParlDok/dokument/12822/2_0687_einsatz_des_pflanzenschutzmittels_dimilin_kleine_anfrage_176.pdf.
@@ -2573,12 +2592,24 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: unbestätigt.
   Anmerkung: Arbeitstitel. Die Bodenrichtwertdienste selbst sind belegt (Steckbrief gdi-th-2026-boris-th-bodenrichtwerte), die Erläuterungsseite konnte wegen Captcha nicht gelesen werden.
   Suche: `BORIS-TH Erläuterungen Bodenrichtwerte forstwirtschaftliche Flächen Thüringen Gutachterausschuss` · Kennung: `gutachterausschuesse-th-laufend-forstliche-bodenrichtwerte`
+- **Statistisches Bundesamt (Destatis) (o. J.):** GENESIS-Online, Tabelle 61231-0002: Erzeugerpreisindizes der Produkte des Holzeinschlags aus den Staatsforsten, Monate, nach Holzart und Sorte (2021–2026).
+  freie Fassung <https://genesis.destatis.de/datenbank/online?sequenz=tabelleErgebnis&selectionname=61231-0002>
+  Hindernis: frei, von Hand abrufbar (REST-Abruf mit Gastzugang abgelehnt (Code 15); Weboberfläche nur per JavaScript; von Hand oder mit kostenloser Registrierung abrufen). Wofür: Monatswerte Kiefer (Stammholz, B, C) 2022–2026, um „Kiefernrundholz heute rund 30 % teurer als 2022“ direkt zu prüfen (FC-AA04); Fichte-Monatswerte ab 2021 für die Simulation.
+  Nachweis: verifiziert – Tabellennummer und Link auf der Destatis-Themenseite https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Landwirtschaftspreisindex-Forstwirtschaftspreisindex/_inhalt.html.
+  Anmerkung: Ergänzt den bestehenden Eintrag destatis-laufend-genesis-61231-holzpreise-lange-reihe (Jahreswerte).
+  Suche: `GENESIS 61231-0002 Erzeugerpreisindex Holzeinschlag Monate Kiefer` · Kennung: `destatis-laufend-genesis-61231-0002-monate-sorten`
 - **Statistisches Bundesamt (Destatis) (o. J.):** GENESIS-Online, Tabellen 61231: Erzeugerpreisindizes für Rohholz aus den Staatsforsten, lange Reihe (Jahreswerte seit Beginn der Erhebung).
   freie Fassung <https://www-genesis.destatis.de/datenbank/online/statistic/61231/table/61231-0001>
   Hindernis: frei, von Hand abrufbar (Abruf über die REST-Schnittstelle mit Gastzugang abgelehnt (keine Berechtigung); Tabelle von Hand über die Weboberfläche oder mit kostenloser Registrierung abrufen). Wofür: Deflationierte Holzpreisreihe seit den 1950er- bis 1970er-Jahren, um die Behauptung „Holzpreis real stark gefallen“ für Deutschland zu prüfen (FC-V23) und den Preistrend der Simulation zu eichen.
   Nachweis: teilweise bestätigt – Statistiknummer 61231 aus dem Steckbrief destatis-2026-erzeugerpreise-holz der Wissensbasis; Beginn der Reihe nicht ermittelt.
   Anmerkung: Kurze Reihe ab 2015 ist bereits ausgewertet; gebraucht wird die Langreihe samt älterer Basisjahre.
   Suche: `GENESIS 61231-0001 Erzeugerpreisindex Rohholz Staatsforsten Jahre` · Kennung: `destatis-laufend-genesis-61231-holzpreise-lange-reihe`
+- **Statistisches Bundesamt (Destatis) (o. J.):** GENESIS-Online, Tabellen 61241: Erzeugerpreisindex gewerblicher Produkte, Monatswerte für Nadelschnittholz (GP 16 10 10 350), 2015–2026.
+  freie Fassung <https://genesis.destatis.de/datenbank/online?sequenz=statistikTabellen&selectionname=61241>
+  Hindernis: frei, von Hand abrufbar (REST-Schnittstelle nur mit Anmeldung (Gastzugang abgelehnt); Fachserie 17 Reihe 2 nur bis Dezember 2022). Wofür: Lückenlose Monatsreihe Nadelschnittholz gegen Rohholzindex 2017–2026 (FC-AA30).
+  Nachweis: teilweise bestätigt – Güternummer aus Fachserie 17 Reihe 2, Heft 12/2022, Tabelle 1.1 (Steckbrief destatis-2023-fachserie17-r2-nadelschnittholz).
+  Anmerkung: Welche Tabellennummer die Monatswerte je Güterposition enthält, ist nicht geprüft.
+  Suche: `GENESIS 61241 Nadelschnittholz 16 10 10 350 Monate` · Kennung: `destatis-laufend-genesis-61241-nadelschnittholz-monate`
 - **Thünen-Institut (2025):** Thünen Project Brief 2025/23 (Wirtschaftlichkeit von Karpfenteichbetrieben).
   freie Fassung <https://www.thuenen.de/media/publikationen/project_brief/Project_brief_2025_23.pdf>
   Hindernis: frei, von Hand abrufbar (Abruf lieferte HTTP 429 (Ratenbegrenzung), nicht wiederholt). Wofür: Aktuelle Kosten und Erlöse typischer Karpfenteichbetriebe in Ostdeutschland für das Teichmodul.

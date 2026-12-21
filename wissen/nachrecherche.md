@@ -870,7 +870,7 @@ Eine Bestandsprüfung hat neun Werke gefunden, die nicht oder nur in Teilen ausg
 
 - **Waldpreise:** Die in Videos genannten 1–4 €/m² beschreiben süddeutsche Verhältnisse (Bayern 2015–2024 im Durchschnitt 2,50–3,44 €/m², eigene Rechnung aus Geld- und Flächenumsatz) und widersprechen dem Thüringer Median von 0,55 €/m² nicht. Offen: amtliche Auswertung der Preise nach Flächengröße.
 - **Buchdrucker:** „50–100 Käfer töten eine Fichte“ ist für vitale Fichten falsch; der Erstangriff braucht etwa 200 Käfer und mehr. Offen: bezifferte Schwelle unter Trockenstress; die Originalarbeit dazu steht auf der Beschaffungsliste.
-- **Noch nicht eingetragen:** die Urteile zum Holzmarkt-Block in den Praxisstimmen; zwölf dort neu erfasste und neun berichtigte Behauptungen sind noch ungeprüft.
+- **Nachgetragen (21.12.2026):** Die Urteile zum Holzmarkt-Block sind eingetragen, zwölf weitere Behauptungen geprüft (Runde 4 damit 111, alle Runden 638). Ein Urteil geändert: Kiefernrundholz „rund 30 % teurer als 2022“ ist nicht prüfbar (vorher: stimmt unter Bedingungen). Offen: Monatswerte des Kiefernindex, Thüringer Förderung des freiwilligen Landtauschs, Holzverkauf als privates Risiko in der Haftpflicht. Zwei Steckbriefe zur selben Ausgabe des bayerischen Holzmarktberichts sind zusammenzuführen.
 - **Gemeldet, nicht geprüft:** Seitenangabe zu −16 % Fichte im Eintrag zur Bundeswaldinventur (vermutlich S. 34 statt 42–43); Seitenangabe der Befallsmerkmale in einem Steckbrief (S. 10 statt 9).
 - **Nicht prüfbar:** 20 Fälle (unveröffentlichte Betriebsunterlagen, fehlende Statistik, nicht frei lesbare Studien); Liste im Haupteintrag des Faktenchecks.
 
