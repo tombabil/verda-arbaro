@@ -8,7 +8,7 @@ herausgeber: Deutscher Wetterdienst, Offenbach (1.1. Auflage 11.25)
 url: https://www.dwd.de/DE/leistungen/klimaausblick/download/broschuere_klimaausblick.pdf?__blob=publicationFile&v=5
 abgerufen: 2026-12-19
 zugang: frei
-lizenz: unbekannt
+lizenz: cc-by
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
@@ -29,4 +29,4 @@ Erste DWD-Broschüre mit CMIP6-Änderungssignalen (Referenz-Ensemble v2026, SSP3
 
 ## Grenzen
 
-Nur Deutschlandmittel in den Tabellen; Karten nach Naturräumen ohne Zahlentabellen für Thüringen. Keine klimatische Wasserbilanz. Lizenz der Broschüre nicht angegeben.
+Nur Deutschlandmittel in den Tabellen; Karten nach Naturräumen ohne Zahlentabellen für Thüringen. Keine klimatische Wasserbilanz. Lizenz in der Broschüre nicht angegeben; nach den Rechtlichen Hinweisen des DWD gilt für alle Inhalte von dwd.de CC BY 4.0 mit Quellenangabe [dwd-2026-rechtliche-hinweise, Absatz 1].

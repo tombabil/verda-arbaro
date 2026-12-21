@@ -4,7 +4,7 @@ thema: klima-schaeden
 status: belegt
 stand: 2026-12-19
 geltung: Mitteldeutschland (Sachsen, Brandenburg als Vergleich); Empfindlichkeitsklassen aus Bayern
-quellen: [lwf-2022-merkblatt-31-spaetfrost, sachsenforst-2020-pm-spaetfrost, lfe-2024-waldschutzbericht-brandenburg-2023, thueringenforst-2026-waldschutzinfo-eichenfrassgesellschaft]
+quellen: [lwf-2022-merkblatt-31-spaetfrost, sachsenforst-2020-pm-spaetfrost, lfe-2024-waldschutzbericht-brandenburg-2023, thueringenforst-2026-waldschutzinfo-eichenfrassgesellschaft, traiser-2026-klimawandel-bwi-standorte, zohner-2020-spaetfrostrisiko-europa, bigler-2018-blattaustrieb-frostrisiko]
 ---
 
 # Spätfrost
@@ -61,4 +61,4 @@ Buche, Tanne, Esche und Edelkastanie nicht auf Freiflächen und in Mulden pflanz
 
 - Thüringer Spätfrost-Schadflächen (Zeitreihe) wurden nicht gefunden.
 - Temperaturschwellen (°C) für Triebschäden je Baumart nicht in den gelesenen Quellen.
-- Ob die Häufigkeit von Spätfrostnächten nach dem Austrieb künftig zu- oder abnimmt, beziffern die gelesenen Quellen nicht.
+- Ob die Häufigkeit von Spätfrostnächten nach dem Austrieb künftig zu- oder abnimmt, ist umstritten (Nachtrag 21.12.2026). Die klimatologischen Spätfrosttage (≤ 0 °C vom 21.3. bis 31.7.) sinken an Waldorten der Bundeswaldinventur von etwa 12 (1961–1990) auf 0,8–5,0 unter RCP8.5 bis 2071–2100 [traiser-2026-klimawandel-bwi-standorte, PDF-S. 7–12; Vorabdruck]. Andere Studien finden ein steigendes Risiko von Frost nach dem Austrieb, weil der Austrieb schneller vorrückt als der letzte Frost [zohner-2020-spaetfrostrisiko-europa; bigler-2018-blattaustrieb-frostrisiko]. Thüringer Werte fehlen; Gegenüberstellung in `geodaten/klimaprojektionen-naturraeume-thueringen.md`.

@@ -2,16 +2,16 @@
 titel: Klimaprojektionen nach CMIP6/SSP für Thüringen – verfügbare freie Daten und Änderungssignale
 thema: geodaten-standort
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-21
 geltung: Thüringen (Landesmittel) und Deutschland; Szenario SSP3-7.0; Bezugszeitraum 1961–1990
-quellen: [dwd-2026-referenzensemble-v2026, dwd-2026-klimaatlas, dwd-2026-klimaausblick-de2026, dwd-2024-klimareport-mitteldeutschland, tlubn-2025-rekis-klimasteckbriefe, dwd-2026-cdc-opendata]
+quellen: [dwd-2026-referenzensemble-v2026, dwd-2026-klimaatlas, dwd-2026-klimaausblick-de2026, dwd-2024-klimareport-mitteldeutschland, tlubn-2025-rekis-klimasteckbriefe, dwd-2026-cdc-opendata, dwd-2026-basisinformationen-klimaprojektionen, dwd-2026-csys-esgf-klimaprojektionen, dwd-2026-rechtliche-hinweise]
 ---
 
 # Klimaprojektionen nach CMIP6/SSP für Thüringen
 
 ## Kurzfassung
 
-Seit 2026 gibt es vom Deutschen Wetterdienst erstmals freie, bias-adjustierte CMIP6-Projektionen für Deutschland (Referenz-Ensemble v2026, 5-km-Raster). Vollständig ist bisher nur das Szenario SSP3-7.0 („konfliktreicher Weg“, kein wirksamer Klimaschutz); SSP1-2.6 ist angekündigt [dwd-2026-referenzensemble-v2026, Seite Referenz-Ensembles]. Für Thüringen als Ganzes zeigt der Deutsche Klimaatlas bis 2071–2100 eine Erwärmung von +2,4 bis +5,0 °C gegenüber 1961–1990; die mittleren 70 % der Modelle liegen bei +2,8 bis +4,7 °C [dwd-2026-klimaatlas, Thüringen]. Der Jahresniederschlag nimmt eher zu (Ensemble −3 bis +25 %), im Sommer reicht die Spanne von −20 bis +27 % (ebd.). Kreiswerte, Trockentage und die klimatische Wasserbilanz nach CMIP6 wurden für Thüringen nicht gefunden.
+Seit 2026 gibt es vom Deutschen Wetterdienst erstmals freie, bias-adjustierte CMIP6-Projektionen für Deutschland (Referenz-Ensemble v2026, 5-km-Raster). Vollständig ist bisher nur das Szenario SSP3-7.0 („konfliktreicher Weg“, kein wirksamer Klimaschutz); SSP1-2.6 ist angekündigt [dwd-2026-referenzensemble-v2026, Seite Referenz-Ensembles]. Für Thüringen als Ganzes zeigt der Deutsche Klimaatlas bis 2071–2100 eine Erwärmung von +2,4 bis +5,0 °C gegenüber 1961–1990; die mittleren 70 % der Modelle liegen bei +2,8 bis +4,7 °C [dwd-2026-klimaatlas, Thüringen]. Der Jahresniederschlag nimmt eher zu (Ensemble −3 bis +25 %), im Sommer reicht die Spanne von −20 bis +27 % (ebd.). Nachtrag 21.12.2026: Werte für die 15 klimatischen Naturräume mit Thüringer Anteil und Trockentage für Thüringen liefern der Datendienst und die Basisinformationen des DWD [dwd-2026-basisinformationen-klimaprojektionen]; Zahlen in `klimaprojektionen-naturraeume-thueringen.md`. Kreiswerte und die klimatische Wasserbilanz nach CMIP6 wurden weiterhin nicht gefunden.
 
 ## Grundlagen
 
@@ -19,10 +19,10 @@ Seit 2026 gibt es vom Deutschen Wetterdienst erstmals freie, bias-adjustierte CM
 
 | Datensatz | Szenarien | Auflösung / Raum | Zugang | Lizenz laut Quelle |
 |---|---|---|---|---|
-| DWD Referenz-Ensemble v2026 (CMIP6, aus EURO-CORDEX EUR-12 regionalisiert) | SSP3-7.0; SSP1-2.6 angekündigt | 5 km, Tageswerte, Deutschland und Einzugsgebiete | ESGF-Knoten des DWD, Projekt „ClimateProjectionsDE“ | nicht gefunden |
-| DWD Kern-Ensembles v2026 (Teilmengen des Referenz-Ensembles) | SSP3-7.0 | wie oben; 13 / 10 / 7 Läufe | wie oben | nicht gefunden |
-| Deutscher Klimaatlas (Anzeige und Datendienst HYRAS-DE) | SSP3-7.0 | Deutschland, Bundesländer, Naturräume | frei im Netz | nicht angegeben |
-| Klimaausblick DE2026 (Broschüre) | SSP3-7.0 | nur Deutschlandmittel in Tabellen | PDF | nicht angegeben |
+| DWD Referenz-Ensemble v2026 (CMIP6, aus EURO-CORDEX EUR-12 regionalisiert) | SSP3-7.0; SSP1-2.6 angekündigt | 5 km, Tageswerte, Deutschland und Einzugsgebiete | ESGF-Knoten des DWD, Projekt „ClimateProjectionsDE“ | CC BY 4.0 (DOI-Seite, Nachtrag 21.12.2026) |
+| DWD Kern-Ensembles v2026 (Teilmengen des Referenz-Ensembles) | SSP3-7.0 | wie oben; 13 / 10 / 7 Läufe | wie oben | CC BY 4.0 (DOI-Seite, Nachtrag 21.12.2026) |
+| Deutscher Klimaatlas (Anzeige und Datendienst HYRAS-DE) | SSP3-7.0 | Deutschland, Bundesländer, Naturräume | frei im Netz | CC BY 4.0 nach den Rechtlichen Hinweisen des DWD (Nachtrag 21.12.2026) |
+| Klimaausblick DE2026 (Broschüre) | SSP3-7.0 | nur Deutschlandmittel in Tabellen | PDF | CC BY 4.0 nach den Rechtlichen Hinweisen des DWD (Nachtrag 21.12.2026) |
 | Mitteldeutsches Kernensemble (MDK, CMIP5) über ReKIS/Klimareport | RCP2.6, 4.5, 8.5 | Mitteldeutschland; Kreise nur RCP8.5 | PDF/Viewer | nicht angegeben |
 | DWD CDC Open Data (Beobachtung) | – | Stationen und 1-km-Raster | opendata.dwd.de | CC BY 4.0 |
 
@@ -69,12 +69,13 @@ Die neuen Daten bestätigen: Bis zur Jahrhundertmitte kommen in Thüringen rund 
 
 - Klimapfad „SSP3-7.0 (CMIP6)“ zusätzlich zu den RCP-Pfaden anbieten, mit Thüringen-Deltas aus der Tabelle; als zentralen Wert den Bereich P40–P60, als Unsicherheit P15–P85.
 - Sommerniederschlag als Szenario-Parameter mit Vorzeichen-Unsicherheit führen (−15 bis +14 % P15–P85), nicht als feste Abnahme.
-- Trockentage: Nur Deutschlandwerte vorhanden; für Thüringen vorläufig die Deutschlandspanne verwenden und als `schaetzung` kennzeichnen.
+- Trockentage: Seit 21.12.2026 liegen Thüringen-Werte vor (2071–2100 gegenüber 1961–1990: Jahr P15 −10,1 / P85 +5,5; Sommer −1,5 / +4,6) [dwd-2026-basisinformationen-klimaprojektionen]; diese statt der Deutschlandspanne verwenden.
+- Ausgearbeitete Klimapfade je Jahrzehnt gegenüber 1991–2020: `klimaprojektionen-naturraeume-thueringen.md`.
 
 ## Offene Fragen
 
 - SSP1-2.6 für Thüringen (vom DWD angekündigt, noch nicht verfügbar).
-- Kreis- oder Naturraumwerte: Der Datendienst kennt klimatische Naturräume (u. a. „Thüringer Wald“, „Thüringer Becken“); sie wurden nicht abgefragt.
+- Kreis- oder Naturraumwerte: Die klimatischen Naturräume wurden am 21.12.2026 abgefragt (siehe `klimaprojektionen-naturraeume-thueringen.md`); Kreiswerte nach CMIP6 gibt es weiterhin nicht.
 - Klimatische Wasserbilanz und Trockentage nach CMIP6 für Thüringen nicht gefunden; für Bundesländer bietet der Dienst nur Temperatur und Niederschlag.
-- Lizenz der Projektionsdaten (ESGF, Klimaatlas) nicht festgestellt.
-- EURO-CORDEX-Rohdaten und andere CMIP6-Downscalings (z. B. von Forschungseinrichtungen) wurden nicht gesichtet.
+- Lizenz der Projektionsdaten: am 21.12.2026 geklärt, CC BY 4.0 [dwd-2026-csys-esgf-klimaprojektionen; dwd-2026-rechtliche-hinweise].
+- EURO-CORDEX-Rohdaten und andere CMIP6-Downscalings: am 21.12.2026 gesichtet, siehe `klimaprojektionen-datenquellen-lizenzen.md`; ausgewertete Thüringen-Werte gibt es dort nicht.
