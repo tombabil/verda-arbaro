@@ -2,9 +2,9 @@
 titel: Schwarzspecht und die Nachnutzer seiner Höhlen
 thema: arten
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Mitteleuropa; Bewertungsschwellen Bayern und Hessen; Rote-Liste-Status Thüringen 2021
-quellen: [tlubn-2021-rote-listen-thueringen, lwf-2009-kartieranleitung-schwarzspecht, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, hmluv-2025-naturschutzleitlinie-staatswald, buetler-2020-taschenfuehrer-baummikrohabitate, kraus-krumm-2013-integrative-ansaetze, hoffmann-2005-schwarzspecht-burgwald, sikora-2016-schwarzspechthoehlen-folgeuntersuchung, juskaitis-1997-haselmaus-aktionsraum]
+quellen: [tlubn-2021-rote-listen-thueringen, lwf-2009-kartieranleitung-schwarzspecht, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, hmluv-2025-naturschutzleitlinie-staatswald, buetler-2020-taschenfuehrer-baummikrohabitate, kraus-krumm-2013-integrative-ansaetze, moning-2008-schwellen-avifauna, moning-mueller-2010-schluesselwerte-bergmischwald, hoffmann-2005-schwarzspecht-burgwald, sikora-2016-schwarzspechthoehlen-folgeuntersuchung, juskaitis-1997-haselmaus-aktionsraum]
 ---
 
 # Schwarzspecht und die Nachnutzer seiner Höhlen
@@ -34,7 +34,7 @@ Der Schwarzspecht (*Dryocopus martius*) ist der größte heimische Specht. Er zi
 - In Hessen werden als Nachnutzer von Schwarzspechthöhlen Dohle, Hohltaube, Raufußkauz und Fledermäuse genannt [hmluv-2025-naturschutzleitlinie-staatswald, S. 51].
 - Die Hohltaube hängt in Bayern an der Dichte der Schwarzspechthöhlen (gleiche Bewertungsschwellen); ihr Aktionsraum um den Brutbaum beträgt 1–3 km [lauterbach-2010-waldnaturschutz-vogelschutzgebiete, Tab. 4].
 - Wirbeltiere, die Höhlen nachnutzen, tragen oft Nistmaterial ein [buetler-2020-taschenfuehrer-baummikrohabitate, S. 14].
-- Für Höhlenbrüter insgesamt wurde ein Totholz-Schwellenwert von 141 m³/ha ermittelt (Moning und Müller 2008) [kraus-krumm-2013-integrative-ansaetze, S. 95].
+- Ein Totholz-Schwellenwert von 141 m³/ha für Höhlenbrüter wird in der Literatur Moning und Müller (2008) zugeschrieben [kraus-krumm-2013-integrative-ansaetze, S. 95]. In jener Arbeit steht er nicht; dort zeigte keine Vogelart einen positiven Totholzzusammenhang [moning-2008-schwellen-avifauna, S. 1206]. Belegt ist er nur für Flächen mit abgestorbenem Altbestand im Bayerischen Wald [moning-mueller-2010-schluesselwerte-bergmischwald, S. 26]. Für Höhlennutzer wie Hohltaube, Kleiber und Waldkauz waren dort eher Bestandesalter (200–220 Jahre) und Höhlenbäume maßgeblich [moning-2008-schwellen-avifauna, Tab. 2 S. 1203].
 
 ## Schutzstatus
 

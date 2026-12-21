@@ -2,7 +2,7 @@
 titel: Amphibien, Reptilien, Insekten und Weichtiere im Wald – Lebensräume, Rückgangsbefunde, Waldameisen, Falter
 thema: arten
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Deutschland, Exploratorien (darunter Hainich-Dün in Thüringen); einzelne Befunde aus Bayern, Mitteleuropa und Rumänien
 quellen: [seibold-2019-arthropodenrueckgang, staab-2023-insektenrueckgang-wald, pollierer-2025-bodenfauna-exploratorien, mueller-kroehling-2005-reptilien-wald, hartel-2025-gelbbauchunke-fahrspuren, fuerjes-miko-2025-waldameisen, tlt-2024-drs-7-10467-waschbaer, tlubn-2021-rote-listen-thueringen, rlz-2026-artenlisten-saeugetiere-amphibien, bobbe-2003-artensteckbrief-springfrosch, hlnug-2019-artensteckbrief-grasfrosch, karch-2003-erdkroete, tlug-2009-artensteckbrief-laubfrosch]
 ---
@@ -11,7 +11,7 @@ quellen: [seibold-2019-arthropodenrueckgang, staab-2023-insektenrueckgang-wald, 
 
 ## Kurzfassung
 
-Für die Wirbellosen des Waldes gibt es aus Thüringen vor allem die Messreihen der Biodiversitäts-Exploratorien (Hainich-Dün). Danach nahmen Biomasse und Artenzahl der Fluginsekten (Käfer, Wanzen, Spinnen u. a.) im Wald von 2008 bis 2017 deutlich ab: Biomasse um 41 %, Artenzahl um 36 % [seibold-2019-arthropodenrueckgang]. Am stärksten verloren große und räuberische Arten; der Rückgang war stärker bei vielen gebietsfremden Bäumen und hoher früherer Holzentnahme [staab-2023-insektenrueckgang-wald]. Die Bodenfauna ging dagegen nicht zurück [pollierer-2025-bodenfauna-exploratorien]. Reptilien und viele Amphibien des Waldes sind auf Lichtungen, Säume und kleine, besonnte Gewässer angewiesen, auch auf Fahrspuren. Eichenprozessionsspinner siehe `../klima-schaeden/eichenprozessionsspinner.md`; Zecken werden hier nicht behandelt.
+Für die Wirbellosen des Waldes gibt es aus Thüringen vor allem die Messreihen der Biodiversitäts-Exploratorien (Hainich-Dün). Danach nahmen Biomasse und Artenzahl der Fluginsekten (Käfer, Wanzen, Spinnen u. a.) im Wald von 2008 bis 2016 deutlich ab: Biomasse um 41 %, Artenzahl um 36 % [seibold-2019-arthropodenrueckgang, S. 671–672, Abb. 1]. Am stärksten verloren große und räuberische Arten; der Rückgang war stärker bei vielen gebietsfremden Bäumen und hoher früherer Holzentnahme [staab-2023-insektenrueckgang-wald]. Die Bodenfauna ging dagegen nicht zurück [pollierer-2025-bodenfauna-exploratorien]. Reptilien und viele Amphibien des Waldes sind auf Lichtungen, Säume und kleine, besonnte Gewässer angewiesen, auch auf Fahrspuren. Eichenprozessionsspinner siehe `../klima-schaeden/eichenprozessionsspinner.md`; Zecken werden hier nicht behandelt.
 
 ## Grundlagen
 
@@ -31,10 +31,10 @@ Für die Wirbellosen des Waldes gibt es aus Thüringen vor allem die Messreihen 
 
 | Befund | Zeitraum | Zahl | Beleg |
 |---|---|---|---|
-| Arthropoden-Biomasse Wald (30 Flächen) | 2008–2017 | −41 % | [seibold-2019-arthropodenrueckgang, Abstract] |
-| Arthropoden-Artenzahl Wald | 2008–2017 | −36 % | [seibold-2019-arthropodenrueckgang, Abstract] |
-| Abundanz Wald | 2008–2017 | nicht signifikant | [seibold-2019-arthropodenrueckgang, Abstract] |
-| Grünland zum Vergleich: Biomasse / Arten / Abundanz | 2008–2017 | −67 % / −34 % / −78 % | [seibold-2019-arthropodenrueckgang, Abstract] |
+| Arthropoden-Biomasse Wald (30 Flächen) | 2008–2016 | −41 % | [seibold-2019-arthropodenrueckgang, S. 671–672, Abb. 1] |
+| Arthropoden-Artenzahl Wald | 2008–2016 | −36 % | [seibold-2019-arthropodenrueckgang, S. 671–672, Abb. 1] |
+| Abundanz Wald | 2008–2016 | −17 % (nicht signifikant) | [seibold-2019-arthropodenrueckgang, S. 672] |
+| Grünland zum Vergleich (150 Flächen): Biomasse / Arten / Abundanz | 2008–2017 | −67 % / −34 % / −78 % | [seibold-2019-arthropodenrueckgang, S. 671–672] |
 | Käfer und Wanzen, 140 Waldflächen: Korrelation Artenzahl bzw. Biomasse mit der Zeit | 2008–2017 | r = −0,18 bzw. −0,15 | [staab-2023-insektenrueckgang-wald, Fig. 1] |
 | Räuber (Abundanz) / Pflanzenfresser (Abundanz) | 2008–2017 | r = −0,30 / +0,39 | [staab-2023-insektenrueckgang-wald, Results] |
 | Bodenfauna, 48 Wälder | 2008–2020 | kein Rückgang | [pollierer-2025-bodenfauna-exploratorien, Abstract] |

@@ -2,9 +2,9 @@
 titel: Auenwälder – Erlen-Eschen- und Weichholzauen (91E0*) sowie Hartholzauen (91F0)
 thema: waldtypen
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringen (Ansprache, Arten, Hainich-Fläche); Erfassung und Wasserhaushalt Sachsen; Tierarten Bayern; Erhaltungszustand kontinentale Region Deutschlands
-quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thueringenforst-2024-waldschutzinfo-eschentriebsterben, bushart-suck-2008-pnv-thueringen, pefc-thueringen-2015-waldbericht, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, wartena-ewald-2020-sonderstandorte-hainich, utschick-2004-leitarten-waldvoegel, djv-2026-jahresstrecken-raubwild-feldhase, tlt-2024-drs-7-10467-waschbaer, kutscheidt-martens-2023-pilzwurzeln]
+quellen: [bfn-2025-ffh-bericht-lrt-kon, tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thueringenforst-2024-waldschutzinfo-eschentriebsterben, bushart-suck-2008-pnv-thueringen, pefc-thueringen-2015-waldbericht, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, wartena-ewald-2020-sonderstandorte-hainich, utschick-2004-leitarten-waldvoegel, djv-2026-jahresstrecken-raubwild-feldhase, tlt-2024-drs-7-10467-waschbaer, kutscheidt-martens-2023-pilzwurzeln]
 ---
 
 # Auenwälder (LRT 91E0* und 91F0)
@@ -74,8 +74,10 @@ Der Fischotter gilt in Thüringen als gefährdet; er galt von 1974 bis zum Wiede
 Thüringer Bewertungsschema (Nachtrag 19.12.2026): Die Forstverwaltung bewertet einzelne Flächen nach einem eigenen Schema von 2004 [tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, S. 2]. 91E0 (prioritär) wird mit 9180/91D0 bewertet, zusätzlich mit naturnahen Uferstrukturen und Gewässerdynamik als Bedingung für A und B; 91F0 mit 9160/9170 [ebd., Matrix S. 2 und 4 von 5]. Deiche und Uferverbau mit funktionalem Bezug zum Gewässer zählen als Beeinträchtigung, auf über 1/3 der Fläche führt das zu C [ebd., S. 8]. Übersicht: `ffh-wald-lrt-bewertung-thueringen.md`.
 
 Kontinentale Region Deutschlands 2025 (Verbreitung / Fläche / Strukturen und Funktionen / Zukunftsaussichten / gesamt) [hlnug-2025-lrt-vergleich-he-de, Tabelle]:
-- 91E0: FV / U1 / U2 / U2 / U2; 2019 ebenfalls U2. Trend 2025 nach unserer Lesart der zerstückelten Tabelle „sich verschlechternd“, 2019 „sich verbessernd“.
-- 91F0: U1 / U2 / U2 / U2 / U2; 2019 U2. Trend nach unserer Lesart „sich verschlechternd“.
+- 91E0: FV / U1 / U2 / U2 / U2; 2019 ebenfalls U2. Trend 2025 „sich verschlechternd“, 2019 „sich verbessernd“.
+- 91F0: U1 / U2 / U2 / U2 / U2; 2019 U2. Trend 2025 „sich verschlechternd“.
+
+Die amtliche Übersicht des BfN bestätigt Bewertungen und Trends; sie führt die Hartholzauen unter dem Code „91F1“, was vom Anhang-I-Code 91F0 abweicht [bfn-2025-ffh-bericht-lrt-kon, S. 4].
 
 Thüringer Landeswerte wurden nicht gefunden.
 

@@ -2,9 +2,9 @@
 titel: Moorwälder (FFH-Lebensraumtyp 91D0*)
 thema: waldtypen
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringen (Ansprache, Arten); Erfassung, Untertypen und Beeinträchtigungen Sachsen; Tierarten Bayern; Erhaltungszustand kontinentale Region Deutschlands
-quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, rlz-2026-artenlisten-saeugetiere-amphibien, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, utschick-2004-leitarten-waldvoegel, mueller-kroehling-2005-reptilien-wald, weckesser-schmidt-2004-luzulo-fagetum]
+quellen: [bfn-2025-ffh-bericht-lrt-kon, tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, rlz-2026-artenlisten-saeugetiere-amphibien, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, utschick-2004-leitarten-waldvoegel, mueller-kroehling-2005-reptilien-wald, weckesser-schmidt-2004-luzulo-fagetum]
 ---
 
 # Moorwälder (LRT 91D0*)
@@ -58,7 +58,7 @@ Das Kleine Zweiblatt (*Listera cordata*), eine Orchidee der Thüringer Moorwald-
 
 Thüringer Bewertungsschema (Nachtrag 19.12.2026): Die Forstverwaltung bewertet einzelne Flächen nach einem eigenen Schema von 2004 [tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, S. 2]. Für 91D0 (prioritär, Matrix mit 9180 und 91E0): Baumartenanteile A 100 % lebensraumtypische Gehölze, B über 90 %; für A mindestens drei Entwicklungsphasen mit einer Baumholzphase; wirksame Entwässerung auf über 1/3 der Fläche führt zu C; A bei den Beeinträchtigungen nur ohne forstliche Nutzung und ohne Weg [ebd., S. 8; Matrix S. 4 von 5]. Übersicht: `ffh-wald-lrt-bewertung-thueringen.md`.
 
-Kontinentale Region Deutschlands 2025 (Verbreitung / Fläche / Strukturen und Funktionen / Zukunftsaussichten / gesamt): U1 / U1 / U2 / U2 / U2; 2019 gesamt ebenfalls U2. Der Trend 2025 ist nach unserer Lesart der schwer lesbaren Tabelle „sich verschlechternd“ [hlnug-2025-lrt-vergleich-he-de, Tabelle]. Thüringer Landeswerte wurden nicht gefunden.
+Kontinentale Region Deutschlands 2025 (Verbreitung / Fläche / Strukturen und Funktionen / Zukunftsaussichten / gesamt): U1 / U1 / U2 / U2 / U2; 2019 gesamt ebenfalls U2. Der Trend 2025 ist „sich verschlechternd“ [hlnug-2025-lrt-vergleich-he-de, Tabelle; bestätigt durch bfn-2025-ffh-bericht-lrt-kon, S. 4]. Thüringer Landeswerte wurden nicht gefunden.
 
 ## Gefährdungen
 

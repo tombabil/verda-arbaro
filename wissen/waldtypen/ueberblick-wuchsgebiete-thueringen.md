@@ -2,9 +2,9 @@
 titel: Überblick Waldtypen Thüringens – Wuchsgebiete, Baumarten, Eigentum, Höhenstufen
 thema: waldtypen
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-21
 geltung: Thüringen
-quellen: [ffk-gotha-2024-bwi4-thueringen, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, gauer-kroiher-2012-wuchsgebiete, thueringenforst-2015-baumartenempfehlung-tabellenwerk, thueringenforst-2015-baumartenempfehlung-erlaeuterung, tlwjf-2003-steckbriefe-wald-lrt-thueringen, dwd-2024-klimamittel-1991-2020, arenhoevel-2017-fichte-thueringen, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, lux-2014-ehz-ffh-thueringen, bushart-suck-2008-pnv-thueringen, hiekel-2004-naturraeume-thueringens, thueringenforst-2026-herkunftsempfehlungen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen]
+quellen: [bfn-2025-ffh-bericht-lrt-kon, ffk-gotha-2024-bwi4-thueringen, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, gauer-kroiher-2012-wuchsgebiete, thueringenforst-2015-baumartenempfehlung-tabellenwerk, thueringenforst-2015-baumartenempfehlung-erlaeuterung, tlwjf-2003-steckbriefe-wald-lrt-thueringen, dwd-2024-klimamittel-1991-2020, arenhoevel-2017-fichte-thueringen, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, lux-2014-ehz-ffh-thueringen, bushart-suck-2008-pnv-thueringen, hiekel-2004-naturraeume-thueringens, thueringenforst-2026-herkunftsempfehlungen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen]
 ---
 
 # Überblick: Waldtypen Thüringens
@@ -88,14 +88,14 @@ Die FFH-Richtlinie (Fauna-Flora-Habitat-Richtlinie der EU) listet in Anhang I sc
 
 Erhaltungszustand in der kontinentalen Region Deutschlands (zu der Thüringen gehört):
 
-| LRT | Bericht 2019 [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder] | Bericht 2025 [hlnug-2025-lrt-vergleich-he-de, Tabelle] |
+| LRT | Bericht 2019 [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder] | Bericht 2025 [bfn-2025-ffh-bericht-lrt-kon, S. 4; hlnug-2025-lrt-vergleich-he-de, Tabelle] |
 |---|---|---|
 | 9110 Hainsimsen-Buchenwald | günstig, sich verbessernd | günstig, sich verbessernd |
 | 9130 Waldmeister-Buchenwald | günstig, sich verbessernd | günstig, sich verbessernd |
 | 9150 Orchideen-Kalk-Buchenwald | günstig, stabil | günstig, sich verbessernd |
 | 9160 Sternmieren-Eichen-Hainbuchenwald | unzureichend, sich verschlechternd | unzureichend, sich verschlechternd |
 | 9170 Labkraut-Eichen-Hainbuchenwald | unzureichend, sich verschlechternd | unzureichend, sich verschlechternd |
-| 9410 Montane Fichtenwälder | unzureichend, stabil | nicht in der Quelle |
+| 9410 Montane Fichtenwälder | unzureichend, stabil | unzureichend, sich verschlechternd (nur BfN-Tabelle) |
 
 Für Thüringen selbst stehen die Wald-LRT deutlich besser da als die Offenland-LRT [lux-2014-ehz-ffh-thueringen, S. 51]. Wie einzelne Flächen in Thüringen mit A, B oder C bewertet werden (Schwellen für Biotopbäume, Totholz, Baumartenanteile, Wegedichte), steht im Schema der TLWJF von 2004 [tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, S. 2–9]; Übersicht in `ffh-wald-lrt-bewertung-thueringen.md`. Zwischen den Berichtsperioden 2006–2012 und 2013–2018 haben sich in Thüringen drei Wald-LRT verschlechtert, zwei verbessert und vier blieben gleich [pefc-thueringen-2025-waldbericht, S. 70]; welche, war nicht lesbar. Der Bericht 2015 nennt für die vorige Periode zehn gemeldete Wald-LRT, davon vier günstig (FV) und vier ungünstig-unzureichend (U1); unter den U1-LRT sind beide Eichen-Hainbuchenwälder (9160, 9170), vor allem wegen schlechter Zukunftsaussichten, weil sich die Eiche auf diesen meist anthropogenen Ersatzstandorten von Buchenwald ohne Eingriffe kaum verjüngt. Der LRT 91F0 (Hartholz-Auenwald) wird in Thüringen nicht mehr ausgewiesen, weil die Altkartierung bei der Überprüfung nicht bestätigt wurde – ein Kartier-, kein realer Flächenverlust [pefc-thueringen-2015-waldbericht, S. 98–99]. Die Natura-2000-Zahlen (212 FFH-, 44 Vogelschutzgebiete, 272.268 ha) sind in beiden Berichten gleich [pefc-thueringen-2015-waldbericht, S. 98].
 

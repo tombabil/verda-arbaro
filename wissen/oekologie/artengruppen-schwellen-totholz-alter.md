@@ -2,9 +2,9 @@
 titel: Schwellen für Totholz, Bestandesalter und Ausbreitung nach Artengruppen
 thema: oekologie
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Mitteleuropäische Buchen- und Bergmischwälder; einzelne Werte aus den Biodiversitäts-Exploratorien einschließlich Hainich-Dün
-quellen: [moning-mueller-2010-schluesselwerte-bergmischwald, gossner-2013-buchenwald-xylobionte-kaefer-merkmale, doerfler-2020-totholzanreicherung-ebrach, doerfler-weisser-2019-mehr-totholz-artenvielfalt, haeler-2021-totholz-menge-isolation-sihlwald, komonen-mueller-2018-ausbreitung-totholzorganismen, gossner-2016-totholzanreicherung-baumarten-kaefer, friess-2019-zunderschwamm-arthropoden, ainsworth-2004-indikatorpilze-buchenwald, schmidt-meyer-langer-2012-holzpilze-naturnaehezeiger, boch-2013-flechten-bewirtschaftung-exploratorien, mueller-boch-2019-moose-bewirtschaftung, kraus-krumm-2013-integrative-ansaetze]
+quellen: [moning-mueller-2010-schluesselwerte-bergmischwald, moning-2009-bestandesalter-buche, gossner-2013-buchenwald-xylobionte-kaefer-merkmale, doerfler-2020-totholzanreicherung-ebrach, doerfler-weisser-2019-mehr-totholz-artenvielfalt, haeler-2021-totholz-menge-isolation-sihlwald, komonen-mueller-2018-ausbreitung-totholzorganismen, gossner-2016-totholzanreicherung-baumarten-kaefer, friess-2019-zunderschwamm-arthropoden, ainsworth-2004-indikatorpilze-buchenwald, schmidt-meyer-langer-2012-holzpilze-naturnaehezeiger, boch-2013-flechten-bewirtschaftung-exploratorien, mueller-boch-2019-moose-bewirtschaftung, kraus-krumm-2013-integrative-ansaetze]
 ---
 
 # Schwellen für Totholz, Bestandesalter und Ausbreitung nach Artengruppen
@@ -21,7 +21,7 @@ Gemessene Totholzschwellen für anspruchsvolle Totholzkäfer liegen meist zwisch
 
 **Licht und Höhlenbrüter.** Höhlenbrüter (141 m³/ha) und Flechten (127 m³/ha) zeigten Schwellen nur in Flächen mit abgestorbenem Altbestand, wo Totholz und Licht zusammenwirken [moning-mueller-2010-schluesselwerte-bergmischwald, S. 26]. Diese Werte sind keine Ziele für geschlossene Wälder.
 
-**Alter.** Für Vögel, Mollusken und Flechten liegt die Altersschwelle bei 160–220 Jahren, für Holzpilze bei 235 Jahren; Buchen- und Tannentotholz entsteht auch ungenutzt erst in über 200 Jahre alten Beständen in nennenswertem Umfang [moning-mueller-2010-schluesselwerte-bergmischwald, S. 22; S. 26]. Totholz ab 50 cm ist bei Buche artenreicher [moning-mueller-2010-schluesselwerte-bergmischwald, S. 29].
+**Alter.** Für Vögel, Mollusken und Flechten liegt die Altersschwelle im montanen Bergmischwald bei 160–220 Jahren, im submontanen Buchen-Eichenwald des Steigerwalds bei 100–170 Jahren (Vögel 99, Mollusken 170 Jahre) [moning-2009-bestandesalter-buche, S. 922, Abb. 1 S. 925]; für Holzpilze bei 235 Jahren; Buchen- und Tannentotholz entsteht auch ungenutzt erst in über 200 Jahre alten Beständen in nennenswertem Umfang [moning-mueller-2010-schluesselwerte-bergmischwald, S. 22; S. 26]. Totholz ab 50 cm ist bei Buche artenreicher [moning-mueller-2010-schluesselwerte-bergmischwald, S. 29].
 
 **Pilze.** Die europäische Indikatorliste alter Buchenwälder umfasst 21 holzbewohnende Pilzarten, darunter den Ästigen Stachelbart; Spitzenwerte 16 von 21 in slowakischen Urwäldern, bestes deutsches Gebiet der Tabelle 7 [ainsworth-2004-indikatorpilze-buchenwald, Tab. 6; Tab. 9]. Für belastbare Werte braucht es mehrere Begehungen je Jahr über mindestens zwei Jahre [ainsworth-2004-indikatorpilze-buchenwald, Abschn. zur Methode]. Bundesweit gelten 68 Holzpilze als Naturnähezeiger [schmidt-meyer-langer-2012-holzpilze-naturnaehezeiger, S. 19–20]. Der Zunderschwamm beherbergt mindestens 216 Arthropodenarten (geschätzt 587), darunter vier Urwaldreliktkäfer [friess-2019-zunderschwamm-arthropoden, Abschn. 3].
 

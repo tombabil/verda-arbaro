@@ -2,9 +2,9 @@
 titel: Wildnisziel (2 %) und Waldziel (5 % natürliche Waldentwicklung) der Nationalen Biodiversitätsstrategie
 thema: rewilding
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Deutschland
-quellen: [bundesregierung-2007-nbs, bundesregierung-2024-nbs-2030, naturstiftung-david-2026-jahresbericht-2025, wbw-2021-anpassung-klimawandel, tlt-2025-drs-8-411-wildnisziele]
+quellen: [bmu-bfn-2018-qualitaetskriterien-wildnisgebiete, bundesregierung-2007-nbs, bundesregierung-2024-nbs-2030, naturstiftung-david-2026-jahresbericht-2025, wbw-2021-anpassung-klimawandel, tlt-2025-drs-8-411-wildnisziele]
 ---
 
 # Wildnisziel (2 %) und Waldziel (5 % NWE)
@@ -26,6 +26,13 @@ Die Bundesregierung hat 2007 beschlossen, dass sich bis 2020 auf 2 % der Landesf
 - Ziel 2.4: bis 2030 mindestens 2 % der Fläche Deutschlands als großflächige Wildnisgebiete; zusammen mit kleineren Flächen sollen Prozessschutzflächen den überwiegenden Teil der streng geschützten Gebiete im Sinne der EU-Biodiversitätsstrategie bilden (S. 23).
 - Ziel 7.4 „NWE 5“: bis 2030 mindestens 5 % der Waldfläche Deutschlands bzw. 10 % der Waldfläche in öffentlichem Eigentum mit natürlicher Waldentwicklung, dauerhaft rechtlich gesichert (S. 30).
 
+**Was als Wildnisgebiet zählt** (Qualitätskriterien von BMU und BfN, Stand 03.05.2018) [bmu-bfn-2018-qualitaetskriterien-wildnisgebiete]:
+
+- Größe in der Regel mindestens 1.000 ha; in flussbegleitenden Auwäldern, Mooren und an Küsten mindestens 500 ha; aus naturräumlichen, eigentumsrechtlichen oder schutzgebietsbezogenen Gründen auch 500–1.000 ha in Wäldern, ehemaligen Militärflächen und Bergbaufolgelandschaften; besonders große Gebiete („wilderness areas“) mindestens 3.000 ha (S. 4).
+- Nach in der Regel 10, ausnahmsweise bis 30 Jahren wirken auf der ganzen Fläche nur noch natürliche Prozesse; ein Managementplan ist binnen 5 Jahren aufzustellen und gilt 10 Jahre (S. 4–5).
+- Keine herkömmliche Jagd, aber Wildtiermanagement bei Huftieren möglich; keine Fischerei, keine dauerhaften Siedlungen; Verkehrs- und Leitungsinfrastruktur nach 10 (bis 30) Jahren beseitigt (S. 5–6).
+- Kernzonen von Nationalparken und große Kernzonen von Biosphärenreservaten können angerechnet werden; kleinere Flächen zählen zum 5-%-Waldziel und zum Biotopverbund (S. 2–4).
+
 ## Zahlen
 
 | Größe | Wert | Bezug | Fundstelle |
@@ -38,6 +45,8 @@ Die Bundesregierung hat 2007 beschlossen, dass sich bis 2020 auf 2 % der Landesf
 | Stand NWE (dauerhaft gesichert) | rund 3,1 % der Waldfläche | ohne Bezugsjahr, Dokument 2024 | [bundesregierung-2024-nbs-2030, S. 23] |
 | Stand streng geschützter Waldschutzgebiete (nach Engel 2019) | rund 3 % der Waldfläche | 2019 | [wbw-2021-anpassung-klimawandel, S. 105] |
 | Ziel Biotopverbund | 15 % der Landesfläche | bis 2030 | [bundesregierung-2024-nbs-2030, S. 22] |
+| Mindestgröße Wildnisgebiet | 1.000 ha (Auen, Moore, Küsten 500 ha) | Kriterien 2018 | [bmu-bfn-2018-qualitaetskriterien-wildnisgebiete, S. 4] |
+| Übergangsfrist bis reiner Prozessschutz | 10 Jahre, ausnahmsweise 30 | Kriterien 2018 | [bmu-bfn-2018-qualitaetskriterien-wildnisgebiete, S. 4] |
 
 **Thüringen (ergänzt 20.12.2026):** Nach dem 2-%-Ziel sind in Thüringen keine Wildnisgebiete benannt; über künftige Gebiete hat die Landesregierung nicht entschieden. Für das 5-%-Ziel hat das Land 26.513 ha nutzungsfreien Wald festgelegt; weitere Stilllegungen sind nicht geplant [tlt-2025-drs-8-411-wildnisziele, S. 1–3]. Einzelheiten in [nutzungsfreie-waelder-thueringen](nutzungsfreie-waelder-thueringen.md) und [rewilding-in-thueringen](rewilding-in-thueringen.md).
 
@@ -55,7 +64,7 @@ Das Ziel erzeugt Nachfrage nach geeigneten Flächen: Der Bund fördert Ankauf un
 
 ## Bedeutung für die Simulation
 
-Zielwerte 2 % (Land) und 5 %/10 % (Wald) und Ausgangswerte 0,6 % bzw. 3,1 % können als exogene Politikgrößen dienen, die die Nachfrage nach Wildnisflächen und Förderbudgets steuern.
+Zielwerte 2 % (Land) und 5 %/10 % (Wald) und Ausgangswerte 0,6 % bzw. 3,1 % können als exogene Politikgrößen dienen, die die Nachfrage nach Wildnisflächen und Förderbudgets steuern. Eine Fläche zählt erst ab 1.000 ha (Moor, Aue 500 ha) als Wildnisgebiet und muss nach 10 (höchstens 30) Jahren ganz ohne Eingriffe sein; Jagd entfällt bis auf Wildtiermanagement [bmu-bfn-2018-qualitaetskriterien-wildnisgebiete, S. 4–5].
 
 ## Offene Fragen
 

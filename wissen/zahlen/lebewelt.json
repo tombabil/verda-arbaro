@@ -2033,10 +2033,10 @@
     "groesse": "Änderung der Arthropoden-Biomasse auf 30 Waldflächen der Exploratorien",
     "wert": -41,
     "einheit": "%",
-    "bezugsjahr": 2017,
-    "geltung": "Deutschland (Schwäbische Alb, Hainich-Dün, Schorfheide), 2008–2017",
+    "bezugsjahr": 2016,
+    "geltung": "Deutschland (Schwäbische Alb, Hainich-Dün, Schorfheide), Wald jährlich 2008–2016",
     "quelle": "seibold-2019-arthropodenrueckgang",
-    "fundstelle": "Zusammenfassung",
+    "fundstelle": "S. 671 (Abstract); S. 672, Abb. 1",
     "status": "belegt"
   },
   {
@@ -2044,10 +2044,10 @@
     "groesse": "Änderung der Arthropoden-Artenzahl auf 30 Waldflächen",
     "wert": -36,
     "einheit": "%",
-    "bezugsjahr": 2017,
-    "geltung": "Deutschland (Exploratorien), 2008–2017",
+    "bezugsjahr": 2016,
+    "geltung": "Deutschland (Exploratorien), Wald jährlich 2008–2016",
     "quelle": "seibold-2019-arthropodenrueckgang",
-    "fundstelle": "Zusammenfassung",
+    "fundstelle": "S. 671 (Abstract); S. 672, Abb. 1",
     "status": "belegt"
   },
   {
@@ -2058,7 +2058,7 @@
     "bezugsjahr": 2017,
     "geltung": "Deutschland (Exploratorien), 2008–2017",
     "quelle": "seibold-2019-arthropodenrueckgang",
-    "fundstelle": "Zusammenfassung",
+    "fundstelle": "S. 671 (Abstract); S. 672",
     "status": "belegt"
   },
   {
@@ -2585,5 +2585,63 @@
     "quelle": "blaschke-helfer-2007-pilze-kiefer",
     "fundstelle": "S. 62",
     "status": "belegt"
+  },
+  {
+    "id": "lw-insekten-wald-abundanz",
+    "groesse": "Änderung der Arthropoden-Individuenzahl auf 30 Waldflächen (nicht signifikant)",
+    "wert": -17,
+    "einheit": "%",
+    "bezugsjahr": 2016,
+    "geltung": "Deutschland (Exploratorien), Wald jährlich 2008–2016",
+    "quelle": "seibold-2019-arthropodenrueckgang",
+    "fundstelle": "S. 672",
+    "status": "belegt",
+    "anmerkung": "Trend aus Modell mit Wetter als Kovariate; Pflanzenfresser nahmen im Wald zu, übrige Ernährungsgruppen ab"
+  },
+  {
+    "id": "lw-insekten-gruenland-arten",
+    "groesse": "Änderung der Arthropoden-Artenzahl im Grünland",
+    "wert": -34,
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland (Exploratorien), 150 Grünlandflächen, 2008–2017",
+    "quelle": "seibold-2019-arthropodenrueckgang",
+    "fundstelle": "S. 671 (Abstract); S. 672",
+    "status": "belegt"
+  },
+  {
+    "id": "lw-insekten-gruenland-abundanz",
+    "groesse": "Änderung der Arthropoden-Individuenzahl im Grünland",
+    "wert": -78,
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland (Exploratorien), 150 Grünlandflächen, 2008–2017",
+    "quelle": "seibold-2019-arthropodenrueckgang",
+    "fundstelle": "S. 671 (Abstract); S. 672",
+    "status": "belegt"
+  },
+  {
+    "id": "lw-mast-fruchtabbruch-sommer-temperatur",
+    "groesse": "Abweichung der Sommer-Mitteltemperatur (Juni–Juli) in Jahren mit Fruchtabbruch der Buche vom langjährigen Mittel",
+    "wert": 1.5,
+    "einheit": "°C",
+    "bezugsjahr": 2018,
+    "geltung": "Schweiz, 2 LWF-Flächen mit Abbruchjahren (Bettlachstock, Schänis), 5 Abbruchjahre",
+    "quelle": "nussbaumer-2020-hitze-buchenmast",
+    "fundstelle": "S. 1–2, 4",
+    "status": "belegt",
+    "anmerkung": "p = 0,001; Fruchtabbruch = Pollenindex über 1000 bei unter 600 kg/ha Früchten; europaweit fand szymkowiak-2026-buchenmast-duerre keinen Dürre-Effekt auf die Samenmenge"
+  },
+  {
+    "id": "lw-mast-fruchtabbruch-sommer-niederschlag",
+    "groesse": "Abweichung der Sommer-Niederschlagssumme (Juni–Juli) in Jahren mit Fruchtabbruch der Buche vom langjährigen Mittel",
+    "wert": -45,
+    "einheit": "%",
+    "bezugsjahr": 2018,
+    "geltung": "Schweiz, 2 LWF-Flächen mit Abbruchjahren, 5 Abbruchjahre",
+    "quelle": "nussbaumer-2020-hitze-buchenmast",
+    "fundstelle": "S. 1–2, 4",
+    "status": "belegt",
+    "anmerkung": "p = 0,024; kleine Stichprobe (5 gegen 5 Jahre)"
   }
 ]
