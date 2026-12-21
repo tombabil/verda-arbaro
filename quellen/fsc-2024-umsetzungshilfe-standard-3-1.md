@@ -34,6 +34,10 @@ Leitfaden von FSC Deutschland, der die Indikatoren des Deutschen FSC-Standards 3
 - 6.5.5 (S. 24–25): Einzelflächen möglichst über 25 ha, mindestens 0,3 ha; Übernahme in die Planung, im öffentlichen Wald öffentliche Karten.
 - 6.6.5 (S. 26–27): betriebliche Biotop- und Totholzstrategie mit Orientierungswert von durchschnittlich zehn Biotopbäumen je ha.
 
+Ergänzung 21.12.2026 (Themenblock Wildschutz, PDF selbst gelesen):
+- 10.7.1 (PDF-S. 44): Biozide, Pflanzenschutzmittel und biologische Bekämpfungsmittel werden nicht eingesetzt; Ausnahme nach 10.7.2 nur bei behördlich angeordneten Einsätzen mit Dokumentation.
+- 10.12.1 (PDF-S. 49): Abfall ist nach den örtlichen Bestimmungen zu entsorgen; ausdrücklich gelten auch nicht mehr gebrauchte Wuchshüllen, Wuchshilfen und Drahtgeflechte als Abfall.
+
 ## Grenzen
 
 Umsetzungshilfe, nicht der Standardtext selbst; der vollständige Standard 3-1 wurde nicht gelesen. Seitenangaben 46/47 aus der PDF-Seitenzählung erschlossen.

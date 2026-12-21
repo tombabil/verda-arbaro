@@ -27,6 +27,9 @@ Verbindlicher Zertifizierungsstandard von PEFC Deutschland (privatrechtlich, kei
 - Leitfaden 3 (S. 20): Gassen geradlinig, parallel, markiert; im Hang in Falllinie, Querneigung höchstens 5 %; Abstand gemessen von Gassenmitte zu Gassenmitte, nur tatsächlich genutzte Gassen zählen; Mittel gegen Gleisbildung: niedriger Kontaktflächendruck (Reifen, Bänder, Raupe, Reisigauflage), Ausweichbestände, Traktionshilfswinden oder Seilkran am Hang.
 - Leitfaden 8 (S. 26): Unternehmerverträge sollen u. a. keine Alleinarbeit mit Motorsäge oder Seilwinde, persönliche Schutzausrüstung und Maschinen nur auf markierten Rückegassen festlegen.
 
+Ergänzung 21.12.2026 (Themenblock Wildschutz, PDF selbst gelesen):
+- Ziff. 2.2 (S. 8): Pflanzenschutzmittel nur als letztes Mittel; für das Ausbringen von Wildschadensverhütungsmitteln (wie für Polterbehandlung und Wundverschlussmittel) ist kein schriftliches Gutachten nötig, die Anwendung aber nur durch eine Person mit Sachkundenachweis nach Pflanzenschutzgesetz.
+
 ## Grenzen
 
 Freiwilliger Standard; Einhaltung wird stichprobenartig auditiert. Wortlaut maßgeblich ist das normative Dokument, nicht die Praxishilfen.
