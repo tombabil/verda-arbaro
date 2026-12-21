@@ -26,7 +26,7 @@ Der Betreiber des Kanals („Basti“) zählt die laufenden Kosten seines eigene
 ## Kernaussagen (eigene Worte, Zeitmarken nach Untertitelspur)
 
 - Es gebe vier laufende Kostenpunkte, die allein durch den Besitz entstehen: Grundsteuer, Berufsgenossenschaft, Beitrag zur Forstbetriebsgemeinschaft und Haftpflichtversicherung (0:32).
-- Grundsteuer: Der Hebesatz liege bei 350 %, sein Grundsteuermessbetrag aber bei null Euro; in Bayern zahle man unter 2 ha keine Grundsteuer (so seine Auskunft, im Video genannt, Stand Anfang 2023). Andere Waldbesitzer zahlten wenige Euro je Hektar (1:05–2:12).
+- Grundsteuer: Der Hebesatz liege bei 350 %, sein Grundsteuermessbetrag aber bei null Euro; in Bayern zahle man unter 2 ha keine Grundsteuer (so seine Auskunft, im Video genannt, Stand Anfang 2023). Die Grundsteuerreform könne das ändern, wie er selbst anmerkt. Andere Waldbesitzer zahlten wenige Euro je Hektar (1:05–2:12).
 - Wald solle möglichst gering besteuert werden, weil hohe Lasten zu mehr Nutzung drängten und der natürlichen Entwicklung entgegenstünden (2:12–2:45).
 - Pflichtbeitrag zur landwirtschaftlichen Berufsgenossenschaft (SVLFG): 123 € im Jahr, davon 87 € Grundbeitrag (im Video genannt); dafür sei man bei Unfällen versichert. Um den Beitrag zu decken, müsse er ein bis zwei Festmeter Holz verkaufen (2:45–4:27).
 - Die Forstbetriebsgemeinschaft vermarkte das Holz (abzüglich Unternehmerkosten), helfe bei Förderanträgen und biete Kurse; Beitrag 36 € plus 8 € für die Mitgliederzeitschrift im Jahr (im Video genannt) (4:27–5:34).
