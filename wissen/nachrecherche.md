@@ -972,3 +972,21 @@ Vier Einträge (Arten und Besatz; Ganzjahresweide und Waldweide; Pflichten und K
 - **Streitig:** ob Robustrassen einen Unterstand brauchen; Kontrolle täglich (Tierschutzrecht) gegenüber alle zwei Tage (Haftungsmaßstab eines Oberlandesgerichts); ob die Entlastung des Nutztierhalters nach § 833 BGB ohne Erwerbszweck greift (eigene Lesart).
 - **Nicht belegt:** Staffelung der Thüringer Ausgleichszulage; heutige Kosten von Hüteschaf-, Ziegen- und Robustpferdehaltung sowie der Waldweide; Pflegeentgelte und Musterverträge; Lebensdauer von Weidezäunen; Kosten des Weideschusses; Häufigkeit von Ausbrüchen; Vollzugspraxis der Waldweide-Genehmigung.
 
+## Nach der Recherche zu Zeigerarten der Nichtwald-Flächen (21.12.2026)
+
+Sieben Einträge (Gesamtübersicht je Flächenart; Amphibien und Reptilien; Libellen, Tagfalter, Heuschrecken; Vögel; Fledermäuse; Fische und Krebse; Pflanzen), 365 Kennzahlen, 62 Quellen.
+
+- **Zu beachten:** Die Schwellen für das Vorkommen sind überwiegend belegt; die Zeiträume bis zum Verschwinden und die Besiedlungswahrscheinlichkeiten sind fast überall Annahmen für die Simulation und so gekennzeichnet.
+- **Widersprüche, noch zu bereinigen:** „Späte Mahd ab Mitte Juli“ im Eintrag zu Mähwiesen ist für den Wachtelkönig zu früh (nicht vor dem 1. bzw. 15. August); der „einzige Fortpflanzungsnachweis“ der Großen Moosjungfer in den Naturraum-Steckbriefen ist vermutlich veraltet; Wasserführung für die Gelbbauchunke (4–6 gegenüber mindestens 8 Wochen); Schutzstatus des Goldenen Scheckenfalters; Ziegen fressen die Küchenschelle bevorzugt, wo sie zum Entbuschen empfohlen werden.
+- **Nicht belegt:** Thüringer Amphibienmonitoring 2016–2018; Erhaltungszustände in Thüringen; Uhu-Bestand nach 2005; Paarzahlen der Wiesenbrüter; Verbreitung von Signal- und Edelkrebs; Brachetoleranz der Arten; Erstbesiedlung neuer Tümpel in Jahren.
+
+## Nach der Lückenprüfung zu Niederwild und Raubwild (21.12.2026)
+
+Zwei neue Einträge (Wirkung der Prädatorenbejagung; Rebhuhn und Fasan), 13 ergänzte Einträge, 74 Kennzahlen, 64 Quellen.
+
+- **Berichtigt:** Geheckdichten von Fuchs und Dachs und die Kompensation von Entnahmen sind jetzt belegt; Balgerlöse praktisch null; Feldhasenzuwachs 2023 in den Thüringer Referenzgebieten; Thüringer Studie zum Waschbären an Uhuhorsten; Rechtslage und Strecken der Rabenvögel; Tollwut im Eintrag zu Wildkrankheiten ergänzt.
+- **Streitig:** die Wirkung der Fuchsbejagung auf Bodenbrüter; die britischen Kontrollversuche sind nur aus zweiter Hand belegt und so gekennzeichnet.
+- **Widersprüche:** Dachsstrecke 2022/23 (2.810 gegenüber 2.800); Rebhuhndichte (0,22 gegenüber rund 0,39 Paare je 100 ha, verschiedene Jahre).
+- **Nicht belegt:** Wirkung des Thüringer Prädatorenmanagements im Auerhuhngebiet; Überlebensraten von Fuchs und Dachs; Dichten der kleinen Marder; Myxomatose, Räude und Staupe in Thüringen; Zuständigkeit für die Bisambekämpfung. Waldschnepfe und Ringeltaube sind nicht vertieft.
+- **Zu beachten:** Drei Steckbriefe beruhen auf einer Zusammenfassung statt auf dem Rohtext und sind so vermerkt.
+
