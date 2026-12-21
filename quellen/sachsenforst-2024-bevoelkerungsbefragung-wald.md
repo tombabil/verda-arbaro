@@ -26,6 +26,11 @@ Akzeptanz von Waldumbau, Holzernte und Waldarbeiten in einem ostdeutschen Nachba
 - Zwei Drittel sehen die Holzernte als notwendig (2019: 61 %).
 - Einschränkungen durch Waldarbeiten: 53 % nicht störend, 21 % teilweise, 17 % (sehr) störend.
 
+## Ergänzung Besuchshäufigkeit und Aktivitäten (21.12.2026)
+
+- Telefonbefragung 13.03.–10.05.2024, n = 1.009 ab 16 Jahren. Häufigkeit 2024 (2019): täglich 9 % (8), mehrmals pro Woche 25 (17), etwa einmal pro Woche 16 (15), mehrmals pro Monat 11 (16), etwa einmal pro Monat 9 (11), seltener insgesamt rund 21, nie 8 % (5); ländlich häufiger als städtisch (Folie 14).
+- Aktivitäten der Waldbesucher 2024 (2019), Mehrfachnennung: Spazieren 78 % (79), Wandern 38 (50), Zeit mit Familie und Freunden 34, Sammeln von Pilzen, Kräutern oder Leseholz 30, Rad und Mountainbike 27 (30), Hund ausführen 18 (17), Tiere beobachten 17, Joggen und Nordic Walking 15 (17), Picknick 13, Wintersport 4 (9), Reiten 3, Geocaching 3, Jagen 2 (Folie 15).
+
 ## Grenzen
 
 Foliensatz; Fragewortlaut nur teilweise.

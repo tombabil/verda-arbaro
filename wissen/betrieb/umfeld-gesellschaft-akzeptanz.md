@@ -22,7 +22,7 @@ Die Bevölkerung schätzt Förster, wünscht sich aber zunehmend mehr Wildnis: 6
 - *Junge Erwachsene (Verbandsstudie):* „Wald wild wachsen lassen“ 32 % Zustimmung, 42 % Ablehnung; Fällen in Ordnung, wenn nachhaltig, 40 % zu 37 % [sdw-2024-jugend-wald-studie].
 - *Jagd:* Jagd ist wichtig – 27 % Zustimmung, 41 % Ablehnung bei 18- bis 27-Jährigen [sdw-2024-jugend-wald-studie]; eine Umfrage im Auftrag des Jagdverbands meldet 60 % Befürwortung (Verbandsposition) [topagrar-2024-jagdakzeptanz-yougov].
 - *Wolf und Luchs:* Rückkehr des Wolfs 44 % gut, 40 % nicht gut; Luchs 75 % gut [bfn-2024-naturbewusstsein-2023].
-- *Begegnungen im Wald:* Rund 7 % fühlten sich durch andere Waldbesucher gestört (Baden-Württemberg) [koep-2019-begegnungen-im-wald].
+- *Begegnungen im Wald:* Rund 7 % fühlten sich am Befragungstag durch irgendetwas gestört, durch die jeweils andere Nutzergruppe (Rad bzw. Fuß) nur 2,6–2,7 % (Baden-Württemberg 2017) [koep-2019-begegnungen-im-wald, Abb. 5]. Einzelheiten im Eintrag [Besucher im Wald](../alltag/besucher-zahlen-und-wirkung.md).
 
 **Windenergie im Wald.** 70 % halten den Ausbau der Windenergie an Land für wichtig, in Ostdeutschland 54 %; eine Frage zum Wald fehlt [fa-wind-solar-2025-akzeptanzumfrage]. Das pauschale Thüringer Verbot von Windenergie im Wald hat das Bundesverfassungsgericht 2022 für nichtig erklärt [bverfg-2022-1-bvr-2661-21]; der Landtag änderte § 10 ThürWaldG am 08.12.2023 [rheinschmitt-2024-wind-im-wald]. Bei Klagen gegen Windenergieanlagen (Branchenumfrage 2019: 325 beklagte Anlagen) kamen 61 % von Naturschutzverbänden; aus Thüringen wurden damals keine gemeldet [fa-wind-2019-hemmnisse-klagen]. Details zur Windenergie im Wald stehen im Eintrag `wissen/oekonomie/holzvermarktung-zertifizierung-windenergie.md`.
 
