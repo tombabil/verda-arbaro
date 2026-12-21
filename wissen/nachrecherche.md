@@ -904,3 +904,13 @@ Elf Einträge unter `wasser-landschaft/` (Überblick mit Liste aller Flächenart
 - **Streitpunkt:** Eigentum am Bachbett bei natürlichen Gewässern zweiter Ordnung (Gemeinde nach § 4 ThürWG, nicht ohne Weiteres der Waldbesitzer).
 - **Nur sekundär belegt:** Zahl der Erdfälle, Querbauwerke erster Ordnung, Zahl heimischer Fischarten, Torfmooswachstum.
 
+## Nach den Recherchen zu Offenland und Jagdhunden (21.12.2026)
+
+Offenland: sieben Einträge unter `offenland/` (Überblick mit 37 Flächenarten und Übergangstabelle; Pflege, Förderung und Recht; Grünland; Weiden und Streuobst; Trockenrasen und Heiden; Fels und Abbau; Hecken, Säume, Brachen; Äcker, Wege, Trassen), 266 Kennzahlen. Jagdhunde: ein Eintrag, 35 Kennzahlen, Ergänzungen in sieben vorhandenen Einträgen.
+
+- **Berichtigt:** Jagdhunde werden in Thüringen bei Wolfsübergriffen seit 2020 nicht mehr ausgeglichen; genetisch bestätigt ist bundesweit nur ein Übergriff auf einen Jagdhund (2021); „4–15 Hunde je 100 ha“ bei Bewegungsjagden ist eine Spielannahme, gemessen sind unter 2 bis 16.
+- **Noch zu berichtigen:** Im Verfahrenseintrag zu Waldrand und Waldwiese gilt der Entbuschungswert von rund 595 €/ha nur für lockeren Jungwuchs (geschlossenes Gebüsch 20.000–31.000 €/ha); Bergwiesenfläche des Naturschutzgroßprojekts (952 ha Bergwiesen, rund 1.445 ha Berggrünland statt 1.500 ha); Daten 2025 für die Fels-Lebensraumtypen nachtragen; zwei Steckbriefe zu demselben Aufsatz über Weinbergsbrachen zusammenführen.
+- **Nur sekundär belegt:** KULAP-Sätze 2022 (Richtlinie im Original nicht abrufbar); Hundegeld im Landeswald; Trefferlage bei Bewegungsjagden.
+- **Streitpunkte:** gesetzlicher Schutz von Hecken in Thüringen (Kartierdaten gegen Gesetzeswortlaut); Unfallversicherungsschutz von Hundeführern.
+- **Offen:** Thüringer Flächen und Erhaltungszustände je Offenland-Lebensraumtyp; Flächenverluste seit 2000; Thüringer Sukzessionsmessungen außer einem Gebiet; Kosten für Plaggen, Brennen und Trassenpflege; Wildschäden auf Wiesen und Äckern am Waldrand; Thüringer Nachsuchenzahlen und Erfolgsquoten; deutsche Verletzungsraten von Jagdhunden; Wirkung von Schutzwesten.
+
