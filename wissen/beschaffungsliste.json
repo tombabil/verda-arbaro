@@ -963,33 +963,6 @@
     "anmerkung": "Titel bisher unsicher. Zuordnung: Hessenmöller u. a. 2018 nennen für 5000 ha Plenterwald Hainich/Dün „Wäldchen et al. 2013“; einziger passender Artikel dieser Gruppe in Forest Ecology and Management 2013. Kein Artikel speziell zur Plenterwirtschaft."
   },
   {
-    "id": "weber-1924-dauerwaldgedanke-erwiderung",
-    "abschnitt": "waldbau",
-    "vorrang": false,
-    "autoren": [
-      "Weber, Heinrich Wilhelm"
-    ],
-    "jahr": 1924,
-    "titel": "Der Dauerwaldgedanke Möllers",
-    "untertitel": "Eine Erwiderung",
-    "typ": "zeitschriftenartikel",
-    "zeitschrift": "Forstwissenschaftliches Centralblatt",
-    "band": "46",
-    "heft": "1",
-    "seiten": "13–25",
-    "doi": "10.1007/BF02391471",
-    "issn": "0015-8003",
-    "url_verlag": "https://doi.org/10.1007/BF02391471",
-    "sprache": "de",
-    "hindernis": "bezahlschranke",
-    "hindernis_detail": "Springer, Lizenz",
-    "wofuer": "Zeitgenössische Gegenposition zum Dauerwaldgedanken",
-    "suchhilfe": "\"Der Dauerwaldgedanke Möllers\" \"Eine Erwiderung\" Weber 1924 Forstwissenschaftliches Centralblatt",
-    "nachweis": "verifiziert",
-    "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1007/BF02391471",
-    "anmerkung": "Zeitschrift, Band, Seiten und Vorname ergänzt."
-  },
-  {
     "id": "welle-2022-oekonomische-aspekte-waldumbau",
     "abschnitt": "waldbau",
     "vorrang": false,

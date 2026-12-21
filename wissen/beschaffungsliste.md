@@ -19,11 +19,11 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 297**, davon 36 mit Vorrang; 83 mit DOI, 46 mit ISBN, 65 mit freier Fassung.
+**Werke gesamt: 296**, davon 36 mit Vorrang; 82 mit DOI, 46 mit ISBN, 65 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
-| Waldbau, Dauerwald und Plenterwald | 34 | 9 |
+| Waldbau, Dauerwald und Plenterwald | 33 | 9 |
 | Wachstum, Ertrag, Standort und Relief | 40 | 0 |
 | Boden, Wasser und Kohlenstoff | 9 | 2 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 23 | 3 |
@@ -36,13 +36,13 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 134 |
+| verifiziert | 133 |
 | teilweise bestätigt | 105 |
 | unbestätigt | 58 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 58 |
+| Bezahlschranke | 57 |
 | nur gedruckt | 68 |
 | frei, von Hand abrufbar | 92 |
 | nicht veröffentlicht | 30 |
@@ -57,7 +57,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | datensatz | 6 |
 | dissertation | 8 |
 | sonstiges | 30 |
-| zeitschriftenartikel | 117 |
+| zeitschriftenartikel | 116 |
 
 ## Legende
 
@@ -365,12 +365,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Arbeitstitel aus der bisherigen Liste. Gesucht: Crossref (Suchomel 2013 coppice biodiversity), Websuche. „Suchomel et al. 2013“ wird bei Mölder & Schmidt 2023 (NW-FVA, Nieder- und Mittelwälder) zitiert; dort Vollzitat nachschlagen. Kandidaten ohne Biodiversitätsbezug: Pyttel, Fischer, Suchomel u. a. 2013, Forest Ecology and Management 289: 18–27 (DOI 10.1016/j.foreco.2012.09.046, Stockausschlag). Steckbrief moelder-schmidt-2023-nieder-mittelwaelder-hessen vorhanden.
   Suche: `Suchomel 2013 Niederwald coppice biodiversity` · Kennung: `suchomel-2013-niederwald-artenvielfalt`
-- **Weber, Heinrich Wilhelm (1924):** Der Dauerwaldgedanke Möllers: Eine Erwiderung. *Forstwissenschaftliches Centralblatt* 46(1): 13–25.
-  DOI [10.1007/BF02391471](<https://doi.org/10.1007/BF02391471>) · ISSN 0015-8003 · Fundort <https://doi.org/10.1007/BF02391471>
-  Hindernis: Bezahlschranke (Springer, Lizenz). Wofür: Zeitgenössische Gegenposition zum Dauerwaldgedanken.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/BF02391471.
-  Anmerkung: Zeitschrift, Band, Seiten und Vorname ergänzt.
-  Suche: `"Der Dauerwaldgedanke Möllers" "Eine Erwiderung" Weber 1924 Forstwissenschaftliches Centralblatt` · Kennung: `weber-1924-dauerwaldgedanke-erwiderung`
 - **Welle, Torsten; Kreft, Stefan; Sturm, Knut; Katz, C. (2022):** Ökonomische Aspekte des naturnahen Waldumbaus. Naturwald Akademie; Stadtwald Lübeck; diversu e. V. (Gutachten im Auftrag des Büros für Technikfolgen-Abschätzung beim Deutschen Bundestag, TAB). Lübeck/Lüneburg.
   Hindernis: nicht veröffentlicht (Gutachten für das TAB, nicht veröffentlicht; ggf. Anfrage beim TAB). Wofür: Kennzahlen der Betriebssimulation Dauerwald gegen Altersklassenwald.
   Nachweis: teilweise bestätigt – TAB-Arbeitsbericht Nr. 212 (Kehl, Revermann 2024), Kap. 7.1 „In Auftrag gegebene Gutachten“, https://publikationen.bibliothek.kit.edu/1000176608.
