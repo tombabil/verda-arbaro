@@ -1482,6 +1482,61 @@
     "status": "belegt"
   },
   {
+    "id": "trem-flaechenanteil-mikrohabitatbaeume-empfehlung",
+    "groesse": "Empfohlener Mindestanteil der Betriebsfläche für Erhalt oder Nachziehen von Mikrohabitatbäumen (natürlicher Zyklus)",
+    "spanne": [
+      10,
+      20
+    ],
+    "einheit": "% der Fläche",
+    "bezugsjahr": 2012,
+    "geltung": "Zentrale Pyrenäen, montane Buchen-Tannenwälder (950–1.100 m)",
+    "quelle": "larrieu-2012-totholz-mikrohabitate-bewirtschaftung",
+    "fundstelle": "S. 773 (Zusammenfassung), S. 783",
+    "status": "belegt",
+    "anmerkung": "Expertenempfehlung der Autoren, nicht aus den Daten hergeleitet; ohne die Fläche des liegenden Totholzes; gruppiert oder verteilt, ergänzt um wertvolle Einzelbäume. Herkunft der bei Kraus & Krumm 2013, S. 90 zitierten 10–20 %."
+  },
+  {
+    "id": "trem-buche-umfang-schwelle-pyrenaeen",
+    "groesse": "Brusthöhenumfang, ab dem Buchen deutlich häufiger Mikrohabitate tragen (lebende Bäume, ungenutzte Referenz)",
+    "wert": 225,
+    "spanne": [
+      205,
+      239
+    ],
+    "einheit": "cm Umfang",
+    "bezugsjahr": 2012,
+    "geltung": "Zentrale Pyrenäen, montane Buchen-Tannenwälder (950–1.100 m)",
+    "quelle": "larrieu-2012-totholz-mikrohabitate-bewirtschaftung",
+    "fundstelle": "S. 778, Abb. 4",
+    "status": "belegt",
+    "anmerkung": "Spanne = 80-%-Bootstrap-Bereich; entspricht etwa 72 cm BHD (65–76 cm; eigene Umrechnung Umfang/π). Darüber im Mittel doppelt so viele Mikrohabitate, knapp eines je Buche."
+  },
+  {
+    "id": "trem-tanne-umfang-untergrenze-pyrenaeen",
+    "groesse": "Brusthöhenumfang, unter dem Tannen keine Mikrohabitate trugen (zweite Schwelle 215 cm)",
+    "wert": 135,
+    "einheit": "cm Umfang",
+    "bezugsjahr": 2012,
+    "geltung": "Zentrale Pyrenäen, montane Buchen-Tannenwälder (950–1.100 m)",
+    "quelle": "larrieu-2012-totholz-mikrohabitate-bewirtschaftung",
+    "fundstelle": "S. 778, Abb. 4",
+    "status": "belegt",
+    "anmerkung": "Etwa 43 cm BHD; zweite Schwelle 215 cm Umfang (etwa 68 cm BHD), 80-%-Bereich 135–230 cm (eigene Umrechnung Umfang/π)."
+  },
+  {
+    "id": "totholz-buche-wirtschaftswald-pyrenaeen",
+    "groesse": "Totholzvorrat buchendominierter Wirtschaftsbestände (in 20 Jahren zwei- bis dreimal genutzt)",
+    "wert": 8.7,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2005,
+    "geltung": "Zentrale Pyrenäen, montane Buchen-Tannenwälder (950–1.100 m)",
+    "quelle": "larrieu-2012-totholz-mikrohabitate-bewirtschaftung",
+    "fundstelle": "Tab. 2, S. 779",
+    "status": "belegt",
+    "anmerkung": "Vergleich: seit 1900 ungenutzte Referenz 40,2 m³/ha, 1960 zuletzt genutzt 57,6 m³/ha, tannendominierter Wirtschaftswald 25,0 m³/ha. Anteil stehenden Totholzes: Wirtschaftswald 2,4 % (Buche) bzw. 8,5 % (Tanne), Referenz 41 % (S. 781). Aufnahme 2003–2005."
+  },
+  {
     "id": "trem-dichte-referenz-tiefland-buche",
     "groesse": "Mikrohabitate je ha in seit über 100 Jahren ungenutzten Tiefland-Buchenwäldern",
     "wert": 250,

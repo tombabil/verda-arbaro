@@ -4,7 +4,7 @@ thema: arten
 status: belegt
 stand: 2026-12-21
 geltung: Nationalpark Hainich (Käfer Stand 2008, Pilze Stand 31.12.2014); Vergleichszahlen Thüringen und Deutschland; Rote Liste Thüringen 2021
-quellen: [tlubn-2021-rote-listen-thueringen, nlp-hainich-2008-faltblatt-holzkaefer, gminder-2021-pilze-nationalpark-hainich, nlp-hainich-2023-nationalparkplan, mueller-2005-urwaldreliktarten, eckelt-2018-urwaldreliktkaefer, tmuen-2024-lage-der-natur-thueringen]
+quellen: [tlubn-2021-rote-listen-thueringen, nlp-hainich-2008-faltblatt-holzkaefer, gminder-2021-pilze-nationalpark-hainich, nlp-hainich-2023-nationalparkplan, mueller-2005-urwaldreliktarten, eckelt-2018-urwaldreliktkaefer, tmuen-2024-lage-der-natur-thueringen, klausnitzer-2012-rezension-hainich-kaefer]
 ---
 
 # Urwaldrelikt-Käfer und Totholzpilze im Nationalpark Hainich
@@ -63,6 +63,9 @@ In der mitteleuropäischen Liste von 2018 stehen *Anitys rubens*, *Synchita sepa
 |---|---|---|---|
 | Käferarten im Nationalpark | 2.029 aus 98 Familien | Stand 2008 | [nlp-hainich-2008-faltblatt-holzkaefer, Abschnitt „Die Holzkäfer“] |
 | Käferarten im Nationalpark | über 2.000 | Plan 2023, nach Nationalparkverwaltung 2011 | [nlp-hainich-2023-nationalparkplan, S. 25] |
+| Käferarten im Untersuchungsgebiet (Monografie 2011) | 2.080 aus 99 Familien (22.322 Datensätze), Plateau seit 2002 | nach Rezension, sekundär | [klausnitzer-2012-rezension-hainich-kaefer, S. 173] |
+| Holzkäfer (Monografie 2011) | 522 Arten aus 59 Familien | nach Rezension, sekundär | [klausnitzer-2012-rezension-hainich-kaefer, S. 173] |
+| Laufkäfer / Wasserkäfer / Blattkäfer / Rüsselkäfer i. w. S. (Monografie 2011) | 188 / 114 / 128 / 202 Arten | nach Rezension, sekundär | [klausnitzer-2012-rezension-hainich-kaefer, S. 173] |
 | Käferarten im Nationalpark | 2.168 | Kenntnisstand 12/2022 | [nlp-hainich-2023-nationalparkplan, S. 18, Tab. 6] |
 | Pilzarten im Nationalpark (Plan 2023) | 1.646 | Kenntnisstand 12/2022 | [nlp-hainich-2023-nationalparkplan, S. 18, Tab. 6] |
 | Käferarten Deutschland / Thüringen | etwa 6.490 / 4.970 | Stand 2008 | [nlp-hainich-2008-faltblatt-holzkaefer, Abschnitt „Die Holzkäfer“] |
@@ -84,7 +87,7 @@ In der mitteleuropäischen Liste von 2018 stehen *Anitys rubens*, *Synchita sepa
 ## Streitpunkte
 
 - **Zahl der Thüringer Rote-Liste-Pilze:** Der Text nennt 224 Arten, Tabelle 6 im selben Band 227 [gminder-2021-pilze-nationalpark-hainich, S. 35–36]. Der Unterschied wird nicht erklärt; beide Werte stehen hier nebeneinander.
-- **Käferzahlen:** Das Faltblatt (2008) nennt 2.029 Käferarten, davon 488 Holzkäfer. Die Käfermonografie der Nationalparkverwaltung von 2011 dürfte neuere Zahlen enthalten; sie ist nicht frei zugänglich, und eine Rezension konnte beim Abruf nicht geöffnet werden. Der Nationalparkplan 2023 nennt mit Kenntnisstand 12/2022 insgesamt 2.168 Käferarten [nlp-hainich-2023-nationalparkplan, S. 18, Tab. 6]; die Gesamtzahl von 2008 ist damit überholt, eine neuere Zahl der Holzkäfer und Urwaldrelikte liegt in den gelesenen Quellen nicht vor.
+- **Käferzahlen:** Das Faltblatt (2008) nennt 2.029 Käferarten, davon 488 Holzkäfer. Nach der Besprechung der Käfermonografie (Weigel & Apfel 2011) nähert sich die Artensumme seit 2002 einem Plateau bei 2.080 Arten aus 99 Familien; Holzkäfer werden dort mit 522 Arten aus 59 Familien angegeben [klausnitzer-2012-rezension-hainich-kaefer, S. 173]. Die Monografie selbst wurde nicht gelesen; die Holzkäferzahl 522 ist nur über die Besprechung belegt, und ob beide Zählungen dieselbe Abgrenzung von „Holzkäfer“ verwenden, ist offen. Der Nationalparkplan 2023 nennt mit Kenntnisstand 12/2022 insgesamt 2.168 Käferarten [nlp-hainich-2023-nationalparkplan, S. 18, Tab. 6]. Eine neuere Zahl der Urwaldrelikte als 2008 liegt in den gelesenen Quellen nicht vor; die Besprechung erwähnt die Reliktarten ohne Zahl.
 - **Relikte bei Käfern, nicht bei Pilzen:** Dass der Hainich vier Urwaldrelikt-Käfer, aber keinen Urwaldrelikt-Pilz hat, erklären die Quellen nicht gemeinsam; der Pilzband nennt die frühere Nutzung und die niedrige Höhenlage als mögliche Gründe [gminder-2021-pilze-nationalpark-hainich, S. 46].
 
 ## Bedeutung für Waldbesitzer
@@ -97,12 +100,12 @@ In der mitteleuropäischen Liste von 2018 stehen *Anitys rubens*, *Synchita sepa
 
 - Zwei Zeitskalen: Totholzmenge wirkt auf Naturnähezeiger in Jahrzehnten; Dauerwaldzeiger und Urwaldrelikte brauchen ununterbrochene Kontinuität über Jahrhunderte und Spenderflächen in Reichweite.
 - Startwert Hainich: Totholz 16,4 m³/ha, vier Relikt-Käferarten, null Relikt-Pilze.
-- Indikatorzahlen: 1.632 Pilzarten, davon 663 Holzzersetzer; 488 Holzkäferarten (Stand 2008).
+- Indikatorzahlen: 1.632 Pilzarten, davon 663 Holzzersetzer; 488 Holzkäferarten (Stand 2008) bzw. 522 (Monografie 2011, nach Besprechung).
 - Stehendes starkes Buchentotholz als eigene Strukturklasse (Buchen-Stachelbart).
 
 ## Offene Fragen
 
-- Vollständige Holzkäferliste der Hainich-Käfer (Weigel & Apfel 2011, Erforschen Band 2; nicht frei zugänglich).
+- Vollständige Holzkäferliste und Rote-Liste-Auswertung der Hainich-Käfer (Weigel & Apfel 2011, Erforschen Band 2; nicht frei zugänglich; Eckzahlen nur über die Besprechung bekannt).
 - Thüringer Status von Kurzhornschröter und Kopfhornschröter: Die Familie der Schröter fehlt in der Gesamttabelle 2021; ob es dafür eine eigene Thüringer Liste gibt, ist offen.
 - Einstufung von *Mycetochara flavipes* in der deutschen Liste von 2005 (in der Liste 2018 nicht enthalten).
 - Ergebnisse des laufenden Thüringer Holzkäfer-Monitorings und der Untersuchungen in der Hohen Schrecke.

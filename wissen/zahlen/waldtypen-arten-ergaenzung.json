@@ -496,6 +496,30 @@
   "status": "belegt"
  },
  {
+  "id": "wta-hainich-holzkaefer-arten-2011",
+  "groesse": "Holzkäferarten im Nationalpark Hainich nach der Käfermonografie 2011",
+  "wert": 522,
+  "einheit": "Arten",
+  "bezugsjahr": 2011,
+  "geltung": "Nationalpark Hainich",
+  "quelle": "klausnitzer-2012-rezension-hainich-kaefer",
+  "fundstelle": "S. 173",
+  "status": "belegt",
+  "anmerkung": "Sekundär: Zahl aus Weigel & Apfel 2011, wiedergegeben in der Buchbesprechung; 59 Familien. Faltblatt 2008: 488."
+ },
+ {
+  "id": "wta-hainich-kaeferarten-2011",
+  "groesse": "Käferarten im Untersuchungsgebiet Hainich nach der Käfermonografie 2011",
+  "wert": 2080,
+  "einheit": "Arten",
+  "bezugsjahr": 2011,
+  "geltung": "Nationalpark Hainich",
+  "quelle": "klausnitzer-2012-rezension-hainich-kaefer",
+  "fundstelle": "S. 173",
+  "status": "belegt",
+  "anmerkung": "Sekundär nach Buchbesprechung; 99 Familien, 22.322 Datensätze, Artensumme seit 2002 nahe einem Plateau. Nationalparkplan 2023: 2.168 (Stand 12/2022)."
+ },
+ {
   "id": "wta-hainich-pilzarten",
   "groesse": "Pilzarten im Nationalpark Hainich (ohne Schleimpilze)",
   "wert": 1632,

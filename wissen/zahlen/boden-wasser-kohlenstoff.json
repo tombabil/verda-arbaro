@@ -3042,5 +3042,31 @@
     "fundstelle": "Zusammenfassung",
     "status": "belegt",
     "anmerkung": "Fazit der Autoren: etwa 1,4–1,9 mm je 100 mm. Bei Kohlenstoffanreicherung von 0,1–1 t C/ha und Jahr nur 0,01–0,1 mm je 100 mm Zugewinn im Jahr (sandiger Oberboden)."
+  },
+  {
+    "id": "bo-subst-energie-je-ha-de",
+    "groesse": "Energetische Substitution durch Holz aus nachhaltig bewirtschaftetem Wald je ha Waldfläche",
+    "spanne": [
+      2.9,
+      3.2
+    ],
+    "einheit": "t CO2-Äq./ha·a",
+    "bezugsjahr": 2020,
+    "geltung": "Deutschland",
+    "quelle": "schulze-2022-wood-harvest-carbon",
+    "fundstelle": "S. 8",
+    "status": "umstritten",
+    "anmerkung": "Meinungsbeitrag; Zahl sekundär nach Knauf et al. 2016 und Schulze et al. 2020, ohne Unsicherheit. Stoffliche Substitution dort 2,8–4,9 t CO2-Äq./ha·a; zusammen etwa 10–14 % der deutschen Emissionen. Gegenpositionen in kohlenstoff-wald.md (Harmon 2019, Soimakallio et al. 2021, Fehrenbach et al. 2022)."
+  },
+  {
+    "id": "bo-zuwachs-buche-bewirtschaftet-ungenutzt",
+    "groesse": "Laufender Zuwachs bewirtschafteter Buchenwälder (ungenutzt: 8,99 m³/ha·a)",
+    "wert": 10.28,
+    "einheit": "m³/ha·a",
+    "geltung": "Deutschland, Inventurdaten",
+    "quelle": "schulze-2022-wood-harvest-carbon",
+    "fundstelle": "Tab. 2, S. 7",
+    "status": "belegt",
+    "anmerkung": "Sekundär nach Schulze et al. 2020; Unterschied signifikant. Mittelvorrat (lebend und tot) bewirtschaftet 366, ungenutzt 435 m³/ha; flächengewichtetes Alter 101 gegen 115 Jahre. Fichte: Zuwachs 13,95 gegen 9,01 m³/ha·a, Vorrat 425 gegen 421 m³/ha."
   }
 ]

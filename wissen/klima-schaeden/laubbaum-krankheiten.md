@@ -2,9 +2,9 @@
 titel: Schäden an Laubbäumen – Buchenvitalitätsschwäche, Eschentriebsterben, Eichenschäden, Rußrindenkrankheit
 thema: klima-schaeden
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-21
 geltung: Thüringen; ergänzend Nordwestdeutschland und Bayern
-quellen: [nwfva-2019-waldschutzinfo-buche, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-2024-waldschutzinfo-eschentriebsterben, thueringenforst-2024-waldschutzinfo-eichenprachtkaefer, thueringenforst-2024-waldschutzinfo-pheromonfallen, lwf-2022-merkblatt-52-russrinde, bmleh-2026-wze-2025, bmel-2025-wze-2024, fuchs-2024-eschentriebsterben-intensivflaechen, nwfva-2024-waldzustandsbericht-st, tls-2026-schadholz-ursachen]
+quellen: [nwfva-2019-waldschutzinfo-buche, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-2024-waldschutzinfo-eschentriebsterben, thueringenforst-2024-waldschutzinfo-eichenprachtkaefer, thueringenforst-2024-waldschutzinfo-pheromonfallen, lwf-2022-merkblatt-52-russrinde, bmleh-2026-wze-2025, bmel-2025-wze-2024, fuchs-2024-eschentriebsterben-intensivflaechen, nwfva-2024-waldzustandsbericht-st, tls-2026-schadholz-ursachen, meyer-2022-management-buchensterben-duerre]
 ---
 
 # Schäden an Laubbäumen
@@ -21,6 +21,7 @@ Nicht nur die Fichte litt unter den Dürrejahren. 2019 starben in Thüringen run
 - Typisch nach 2018: vertrocknete Blätter blieben über Winter in der Krone, viele Altbuchen (meist über 100 Jahre) trieben 2019 nicht mehr aus [nwfva-2019-waldschutzinfo-buche, S. 1].
 - Besonders gefährdet: Südhänge, Kuppen, Bestandesränder und durch Windwurf oder starke Eingriffe aufgelichtete Bestände [nwfva-2019-waldschutzinfo-buche, S. 1, 5].
 - Thüringen: Das Altbuchensterben trat in bewirtschafteten und unbewirtschafteten Wäldern auf, vor allem in den Buchengebieten Nordthüringens. Vermutet wird abgestorbenes Feinwurzelwerk [thueringenforst-2020-geschaeftsbericht-2019, Vorwort und Schlaglichter].
+- Hessen, elf Naturwaldreservate mit bewirtschafteten Nachbarflächen: Die jährliche Sterberate der Altbuchen stieg 2018–2019 nur in den ungenutzten Reservaten signifikant (auf 1,6–2,1 %), im Wirtschaftswald nicht (0,5–1,0 %); dort starben aber anteilig mehr herrschende Bäume, im Reservat vor allem unterdrückte. Eine Auflösung des Kronendachs zeigte sich nirgends [meyer-2022-management-buchensterben-duerre, S. 1157, 1162, Abb. 4]. Starke Eingriffe verschieben also eher, welche Buchen sterben, als wie viele.
 
 ### Eschentriebsterben
 
