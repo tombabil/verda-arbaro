@@ -56,7 +56,7 @@ Mitteleuropäische Wirtschaftswälder tragen etwa 20–45 Brutpaare je 10 ha; Bu
 
 ### Brutzeit und Holzernte (Recht und Zertifizierung)
 
-- Das Schnittverbot für Gehölze vom 1. März bis 30. September gilt nur außerhalb des Waldes [bnatschg-2026, § 39 Abs. 5].
+- Das Schnittverbot vom 1. März bis 30. September gilt für Bäume außerhalb des Waldes, von Kurzumtriebsplantagen und gärtnerisch genutzten Flächen sowie für Hecken, lebende Zäune, Gebüsche und andere Gehölze; Bäume im Wald sind ausgenommen, schonende Form- und Pflegeschnitte bleiben zulässig [bnatschg-2026, § 39 Abs. 5 Satz 1 Nr. 2]. Ob Gebüsche am Waldrand darunterfallen, ist eine offene Auslegungsfrage.
 - Im Wald gelten die Zugriffsverbote des Artenschutzes (keine Tötung, keine erhebliche Störung zur Brutzeit, keine Zerstörung von Fortpflanzungsstätten); Forstwirtschaft nach guter fachlicher Praxis ist privilegiert, solange sich der Erhaltungszustand der lokalen Population europäischer Vogelarten nicht verschlechtert [bnatschg-2026, § 44 Abs. 1 und 4]. Siehe `../recht/bund/naturschutzrecht-wald.md`.
 - Das Thüringer Waldgesetz enthält keine Brutzeitregel, aber Kahlschlagsgrenzen [thuerwaldg-2026, § 19, § 24].
 - Im Staatswald sind in Vogelschutzgebieten Holzerntemaßnahmen ab 1. März örtlich untersagt oder anzeigepflichtig; in einigen Gebieten muss die Ernte bis Ende Februar abgeschlossen sein [thueringenforst-2016-mi-holzernte-naturschutz].

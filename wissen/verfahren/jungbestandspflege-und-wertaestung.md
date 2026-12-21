@@ -49,7 +49,7 @@ quellen: [feist-2015-zeitstudien-pflanzung-pflege, tmuenf-2025-frl-forst, fva-20
 
 ## Bedeutung für Waldbesitzer
 
-Jungbestandspflege ist eine Investition ohne sofortigen Ertrag, entscheidet aber über Mischung und Stabilität; Förderung mindert die Kosten. Wertästung lohnt sich nur an wenigen, wirklich guten Bäumen und nur, wenn sie dokumentiert wird. Mit 100 Bäumen je ha und 10–15 Minuten je Baum sind 17–25 Stunden je ha einzuplanen (eigene Rechnung).
+Jungbestandspflege ist eine Investition ohne sofortigen Ertrag, entscheidet aber über Mischung und Stabilität; Förderung mindert die Kosten. Wertästung lohnt sich nur an wenigen, wirklich guten Bäumen und nur, wenn sie dokumentiert wird. Bei Ästung auf 5 m (8–15 Minuten je Baum) sind bei 100 Bäumen je ha rund 13–25 Stunden, bei 250 Bäumen (Fichte) rund 33–63 Stunden je ha einzuplanen (eigene Rechnung aus den Zeitwerten oben).
 
 ## Bedeutung für die Simulation
 

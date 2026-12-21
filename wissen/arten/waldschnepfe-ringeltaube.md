@@ -26,7 +26,7 @@ Beide Arten sind Federwild nach Bundesrecht [bjagdg-2026, § 2 Abs. 1 Nr. 2] und
 | Rote Liste Thüringen 2021 | * (ungefährdet), mäßig häufig, Trends lang und kurz gleichbleibend | * , häufig, lang gleichbleibend, kurz deutliche Zunahme |
 | Fundstelle Rote Liste | [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse] | ebd. |
 
-Die Thüringer Jagdzeitenverordnung weicht nach den gelesenen Fassungen nur für Schalenwild, Feldhase, Dachs, Luchs, Wildkatze sowie Elster und Rabenkrähe vom Bund ab [thuerjzvo-2019, Kernaussagen und Prüfvermerk 19.12.2026]; ein eigener Thüringer Termin für Schnepfe oder Taube wurde nicht gefunden.
+Die Thüringer Jagdzeitenverordnung weicht nach den gelesenen Fassungen für Schalenwild, Feldhase, Dachs, Iltis, Hermelin, Baummarder, Mauswiesel, Luchs, Wildkatze, Elster und Rabenkrähe sowie (in der Fassung 2008–2013) für mehrere Arten des Wasserfederwilds vom Bund ab (siehe `raubwild-fuchs-dachs-marder.md` und `../wasser-landschaft/wasservoegel-und-jagd-am-gewaesser.md`) [thuerjzvo-2019, Kernaussagen und Prüfvermerk 19.12.2026]; ein eigener Thüringer Termin für Schnepfe oder Taube wurde nicht gefunden.
 
 ### Waldschnepfe: Lebensraum und Biologie
 

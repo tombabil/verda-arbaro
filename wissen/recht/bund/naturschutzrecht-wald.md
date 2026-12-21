@@ -96,5 +96,5 @@ Zuständig für Artenschutz sind die unteren Naturschutzbehörden der Landkreise
 
 ## Offene Fragen
 
-- Wortlaut des Thüringer Naturschutzgesetzes (§§ 15, 31 und weitere) in geltender Fassung nicht gelesen. Das amtliche Landesrechtsportal war nicht abrufbar.
+- Erledigt: Der Wortlaut des Thüringer Naturschutzgesetzes (§§ 15, 18, 20, 21, 22, 31, 36) wurde am 19.12.2026 in der amtlichen Gesamtausgabe gelesen [thuernatg-2019]. Offen bleibt, ob die oberste Naturschutzbehörde die Verbotszeit des § 39 Abs. 5 BNatSchG per Verordnung verlängert oder verschoben hat; die Ermächtigung ist ihr übertragen (§ 37 ThürNatG, Fassung 2019).
 - Thüringer Natura-2000-Erhaltungszielverordnungen und Managementpläne für Wald nicht ausgewertet. Ob die Positivliste von 2009 durch sie ersetzt ist, bleibt offen.

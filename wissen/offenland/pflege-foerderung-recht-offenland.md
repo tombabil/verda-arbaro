@@ -110,7 +110,7 @@ Kennzahlen: `olr-…` in `../zahlen/offenland.json`.
 - **Rechtsstatus je Zelle**: `wald` | `offenland` | `offenland-geschuetzt` | `offenland-ffh`; dazu Flag `gap-flaeche` (verpachtet/landwirtschaftlich beantragt). Aktionen prüfen den Status: Umbruch von `offenland-ffh` oder umweltsensiblem Grünland verboten; Aufforstung von geschütztem Biotop verboten; Aufforstung sonst mit Genehmigung (Wartezeit).
 - **Zeitregel**: Gehölzdeckung über einer Schwelle (Vorschlag 30 %, Spielannahme) für 5 Jahre → Rechtsstatus `wald`; Rücknahme dann nur mit Umwandlungsgenehmigung, außer bei abgestimmter Biotoppflege.
 - **Einnahmen**: KULAP-Satz je ha und Jahr nach Maßnahme und Hangklasse (Tabelle oben), nur auf Flächen mit `gap-flaeche`; Bindung 5 Jahre, Abbruch kostet Rückforderung (Spielannahme). Öko-Regelungen jährlich.
-- **Saisonfenster**: Gehölzarbeiten außerhalb des Waldes nur Oktober bis Februar.
+- **Saisonfenster**: Auf-den-Stock-Setzen, Abschneiden und Beseitigen von Gehölzen außerhalb des Waldes sowie Röhrichtschnitt nur Oktober bis Februar; schonende Form- und Pflegeschnitte ganzjährig; Ausnahmen für behördlich angeordnete Maßnahmen und Verkehrssicherung im öffentlichen Interesse [bnatschg-2026, § 39 Abs. 5 Satz 1 Nr. 2–3, Satz 2].
 
 ## Offene Fragen
 

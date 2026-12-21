@@ -4,7 +4,7 @@ thema: wild-jagd
 status: belegt
 stand: 2026-12-19
 geltung: Thüringen
-quellen: [jagdzeitv-2018, thuerjzvo-2019, thuervsrvo-2022, bjagdg-2026, tlt-2023-drs-7-7668-rehwild, thjgavo-2026, tlt-2025-drs-8-2194-muffelwild, bund-th-2026-stellungnahme-thuerjzvo]
+quellen: [jagdzeitv-2018, thuerjzvo-2019, thuervsrvo-2022, bjagdg-2026, tlt-2023-drs-7-7668-rehwild, thjgavo-2026, tlt-2025-drs-8-2194-muffelwild, bund-th-2026-stellungnahme-thuerjzvo, gvbl-th-2026-nr5, gvbl-th-2026-nr11]
 ---
 
 # Jagd- und Schonzeiten für Schalenwild in Thüringen
@@ -64,6 +64,6 @@ Die Rehwildjagd im Frühjahr (ab 1. April) trifft Böcke und Schmalrehe zu der Z
 
 ## Offene Fragen
 
-- Wird die ThürVSRVO über den 31.03.2027 hinaus verlängert?
+- Wird die ThürVSRVO über den 31.03.2027 hinaus verlängert? Stand 21.12.2026: In den frei lesbaren Gesetzblättern 2026 Nr. 5, 6 und 11 steht weder eine Verlängerung noch die Vierte Änderungsverordnung zur ThürJZVO [gvbl-th-2026-nr5; gvbl-th-2026-nr11]; Nr. 7–10 waren nicht frei lesbar.
 - Geklärt am 19.12.2026: Das amtliche Portal zeigt keine Änderung der ThürJZVO nach dem 16.10.2019.
 - Wurde die 2026 angehörte Vierte Änderungsverordnung zur ThürJZVO erlassen, und mit welchem Inhalt? Im amtlichen Portal war sie am 19.12.2026 nicht eingearbeitet; ob sie im Gesetzblatt der letzten Wochen verkündet wurde, ist nicht geprüft.

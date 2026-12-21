@@ -4,7 +4,7 @@ thema: wild-jagd
 status: belegt
 stand: 2026-12-20
 geltung: Thüringen (Bundesrahmen Deutschland)
-quellen: [bjagdg-2026, thjg-2025, thjgavo-2026, tlt-2023-drs-7-7668-rehwild, tlt-2023-drs-7-7755-rotwild, gvbl-th-2026-nr1, gvbl-th-2026-nr6-entlastungsgesetz, tlt-2025-drs-8-2002-haushaltsbegleitgesetz]
+quellen: [bjagdg-2026, thjg-2025, thjgavo-2026, tlt-2023-drs-7-7668-rehwild, tlt-2023-drs-7-7755-rotwild, gvbl-th-2026-nr1, gvbl-th-2026-nr6-entlastungsgesetz, tlt-2025-drs-8-2002-haushaltsbegleitgesetz, lra-sm-2021-thjgavo-lesefassung]
 ---
 
 # Abschussplanung für Schalenwild in Thüringen
@@ -32,7 +32,9 @@ Schalenwild heißt das Wild mit Hufen (Paarhufer): Rot-, Dam-, Muffel-, Reh- und
 | Plan bei der unteren Jagdbehörde (Landkreis, kreisfreie Stadt) anzeigen; Landesforst, Bundesflächen, Nationalpark Hainich bei der obersten Jagdbehörde | bis 1. März des ersten Planjahres | [thjgavo-2026, § 11 Abs. 2]; [thjg-2025, § 50] |
 | Plan gilt als bestätigt, wenn nicht festgesetzt | bis 1. Mai | [thjg-2025, § 32 Abs. 1 Satz 6] |
 | Ausfertigung an Beteiligte | bis 30. April | [thjgavo-2026, § 11 Abs. 5] |
-| Streckenliste (Eintrag Schalenwild binnen 2 Tagen) | quartalsweise, eine Woche nach Quartalsende | [thjgavo-2026, § 12 Abs. 2]; [thjg-2025, § 32 Abs. 4] |
+| Streckenliste (Eintrag Schalenwild binnen 2 Tagen) | quartalsweise, eine Woche nach Quartalsende | [thjgavo-2026, § 12 Abs. 2]; [lra-sm-2021-thjgavo-lesefassung, § 12 Abs. 2, S. 14]; [thjg-2025, § 32 Abs. 4] |
+| Jahresstreckenliste, zum 31. März abgeschlossen und unterschrieben | bis 7. April | [lra-sm-2021-thjgavo-lesefassung, § 12 Abs. 2, S. 14] |
+| Angaben für die Abschussempfehlung an den Vorsitzenden der Hegegemeinschaft | bis 31. Januar | [lra-sm-2021-thjgavo-lesefassung, § 12 Abs. 4, S. 15] |
 
 **Erfüllung.** Pro Jahr ist ein Drittel des Dreijahresabschusses zu erfüllen; im einzelnen Jahr sind 30 % Abweichung zulässig, die im Gesamtzeitraum auszugleichen sind. Am Ende darf bei weiblichem Wild und dessen Zuwachs um bis zu 10 % übererfüllt werden, bei Mindestplänen ohne Grenze [thjgavo-2026, § 12 Abs. 1]. Der Plan bindet auch einen neuen Jagdbezirksinhaber [thjgavo-2026, § 11 Abs. 3].
 
