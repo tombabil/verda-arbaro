@@ -4,7 +4,7 @@ thema: waldbau
 status: belegt
 stand: 2026-12-19
 geltung: Thüringen; Staatswald verbindlich, übriger Wald Empfehlung; Bezugsperiode des Klimas 2041–2070
-quellen: [thueringenforst-2015-baumartenempfehlung-tabellenwerk, thueringenforst-2015-baumartenempfehlung-erlaeuterung, thueringenforst-2026-forstliche-geodaten, baumbach-2024-synopse-baumarteneignung, arenhoevel-2017-fichte-thueringen, tmuenf-2025-frl-forst, thueringenforst-2015-dienstordnung-waldbau]
+quellen: [thueringenforst-2015-baumartenempfehlung-tabellenwerk, thueringenforst-2015-baumartenempfehlung-erlaeuterung, thueringenforst-2026-forstliche-geodaten, baumbach-2024-synopse-baumarteneignung, arenhoevel-2017-fichte-thueringen, tmuenf-2025-frl-forst, thueringenforst-2015-dienstordnung-waldbau, dwd-cdc-2026-vieljaehrige-raster-kenntage, lfulg-2025-indikator-waldklima-sachsen]
 ---
 
 # Baumarten- und Bestandeszieltypenwahl nach dem Thüringer Tabellenwerk
@@ -62,7 +62,7 @@ In Thüringen kommen 1971–2000 acht Bereiche vor (24, 25, 26, 33, 34, 35, 42, 
 | 42 | sommerwarm – stark sommertrocken | 8,0–10,7 | 13,5–16,3 | 425–875 | 250–400 |
 | 43 | sommerwarm – sommertrocken | 7,9–10,4 | 13,1–15,8 | 575–1.000 | 275–450 |
 
-Gegenüber 1971–2000 erwartet das Heft in allen Bereichen 9 bis 17 Tage mehr Vegetationszeit und 10 bis 20 mm weniger Wasserbilanz je Vegetationszeitmonat. Die Jahresmitteltemperatur steigt um 1,4–1,5 K, der Sommerniederschlag (April–September) sinkt um 35–65 mm, der Winterniederschlag steigt um 10–45 mm. In den Bereichen 32 und 42 ändert sich der Winterniederschlag kaum [ebd., S. 11–12; S. 14, Tab. III]. Alle Werte je Bereich stehen in `zahlen/baumartenwahl-thueringen.json`.
+Gegenüber 1971–2000 erwartet das Heft in allen Bereichen 9 bis 17 Tage mehr Vegetationszeit und 10 bis 20 mm weniger Wasserbilanz je Vegetationszeitmonat. Die Jahresmitteltemperatur steigt um 1,4–1,5 K, der Sommerniederschlag (April–September) sinkt um 35–65 mm, der Winterniederschlag steigt um 10–45 mm. In den Bereichen 32 und 42 ändert sich der Winterniederschlag kaum [ebd., S. 11–12; S. 14, Tab. III]. Alle Werte je Bereich stehen in `zahlen/baumartenwahl-thueringen.json`. Einordnung (Nachtrag 21.12.2026, eigene Rechnung aus DWD-Rastern): Beobachtet sank die klimatische Wasserbilanz April–September in Thüringen von 1971–2000 bis 1991–2020 um weniger als 1 mm je Monat [dwd-cdc-2026-vieljaehrige-raster-kenntage]. Die sächsische RCP8.5-Projektion für 2041–2070 geht mit −31 mm je Vegetationsmonat über die Thüringer Annahme hinaus [lfulg-2025-indikator-waldklima-sachsen, Tab. 3]. Die Thüringer Klimabereiche sind damit kein ungünstigster Fall; siehe `geodaten/klimaprojektionen-naturraeume-thueringen.md`.
 
 ### Karten im Anhang
 

@@ -8,7 +8,7 @@ herausgeber: Deutscher Wetterdienst, Offenbach
 url: https://kunden.dwd.de/klimaatlas/
 abgerufen: 2026-12-19
 zugang: frei
-lizenz: unbekannt
+lizenz: cc-by
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
@@ -28,4 +28,4 @@ Einzige gefundene Quelle mit CMIP6/SSP-Werten speziell für Thüringen. Der Klim
 
 ## Grenzen
 
-Werte maschinell aus dem Datendienst gelesen und auf zwei Nachkommastellen bzw. eine gerundet; ein Median (50. Perzentil) wird nicht geliefert. Die Zuordnung des Zeitstempels (z. B. 2071-01-01) zum 30-Jahres-Zeitraum 2071–2100 wurde aus der Übereinstimmung mit den veröffentlichten Deutschlandwerten erschlossen. Lizenz der Anwendung und des Dienstes nicht angegeben.
+Werte maschinell aus dem Datendienst gelesen und auf zwei Nachkommastellen bzw. eine gerundet; ein Median (50. Perzentil) wird nicht geliefert. Die Zuordnung des Zeitstempels (z. B. 2071-01-01) zum 30-Jahres-Zeitraum 2071–2100 wurde aus der Übereinstimmung mit den veröffentlichten Deutschlandwerten erschlossen. Lizenz in Anwendung und Dienst selbst nicht angegeben; nach den Rechtlichen Hinweisen des DWD dürfen alle frei zugänglichen Geodaten und Geodatendienste des DWD unter CC BY 4.0 mit Quellenvermerk weiterverwendet werden [dwd-2026-rechtliche-hinweise, Absätze 1 und 3, am 21.12.2026 erneut gelesen]. Der Datendienst HYRAS-DE (cdc.dwd.de) fällt darunter; die Anzeige unter kunden.dwd.de ist dort nicht ausdrücklich genannt. Nachtrag 21.12.2026: Am Datendienst sind auch die 15 klimatischen Naturräume mit Thüringer Anteil abrufbar (Layer OBSERVING_FACILITIES, Gliederung DE.DWD.KLINAT); Szenario weiterhin nur ssp370, im Dienst nur Temperatur und Niederschlag; Bezug 1991–2020 nicht angeboten.

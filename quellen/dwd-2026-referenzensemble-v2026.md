@@ -8,7 +8,7 @@ herausgeber: Deutscher Wetterdienst, Offenbach
 url: https://www.dwd.de/DE/klimaumwelt/klimawandel/gestern_heute_morgen/klimaprojektionen/_node_referenzensemble2026.html
 abgerufen: 2026-12-19
 zugang: frei
-lizenz: unbekannt
+lizenz: cc-by
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
@@ -28,4 +28,4 @@ Beschreibt den ersten frei verfügbaren, bias-adjustierten CMIP6/SSP-Datensatz d
 
 ## Grenzen
 
-Die Lizenz der Projektionsdaten wurde auf diesen Seiten nicht gefunden; die CDC-Open-Data-Bedingungen (CC BY 4.0) gelten für das CDC-Angebot, ob auch für den ESGF-Datensatz, ist nicht geprüft. Keine Länderwerte auf diesen Seiten.
+Die Lizenz der Projektionsdaten steht nicht auf diesen Seiten, aber auf der DOI-Seite des Datensatzes (10.5676/DWD/DWD-REF-ENS_V2026.01): CC BY 4.0, ohne Zugriffsbeschränkung [dwd-2026-csys-esgf-klimaprojektionen, Feld Licence]. Ob die v2026-Tageswerte über den ESGF-Suchindex schon auffindbar sind, ist offen (ebd.). Aufnahmebedingung waren die Variablen tas, tasmin, tasmax, pr, sfcWind, hurs oder huss, rsds, ps oder psl; Verdunstung und klimatische Wasserbilanz gehören nicht dazu. Stand 21.12.2026: SSP1-2.6 weiterhin nur angekündigt. Keine Länderwerte auf diesen Seiten.

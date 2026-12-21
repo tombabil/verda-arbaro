@@ -32,3 +32,5 @@ PDF (64 S., Stand März 2020) erneut gelesen. Bestätigt: 7 Läufe je Szenario a
 ## Grenzen
 
 Methodendokument, keine Thüringen-Ergebnistabellen. Beruht auf CMIP5/RCP; neuere CMIP6-Ergebnisse nicht enthalten.
+
+Nachtrag 21.12.2026: Das Impressum von rekis.de bezeichnet die Inhalte als urheberrechtlich geschützt; Downloads und Kopien seien nur für den privaten, nicht kommerziellen Gebrauch zulässig [rekis-2026-modellgrundlagen, Impressum]. Hier werden deshalb nur einzelne Zahlen mit Fundstelle übernommen, keine Abbildungen oder Textpassagen.
