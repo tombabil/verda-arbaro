@@ -837,7 +837,7 @@ Gelesen und eingearbeitet: Bonnot u. a. 2020, Gleich 2008, Müller und Klein 200
 
 ## Nach der Nacharbeit früher ausgewerteter Werke (21.12.2026)
 
-Eine Bestandsprüfung hat neun Werke gefunden, die nicht oder nur in Teilen ausgewertet waren; sie sind nachgearbeitet (6 neue Quellensteckbriefe, ein neuer Eintrag `geodaten/naturraum-steckbriefe-thueringen.md`, 150 neue Kennzahlen).
+Eine Bestandsprüfung hat neun Werke gefunden, die nicht oder nur in Teilen ausgewertet waren; sie sind nachgearbeitet (4 neue Quellensteckbriefe, ein neuer Eintrag `geodaten/naturraum-steckbriefe-thueringen.md`, 150 neue Kennzahlen).
 
 - **Neu ausgewertet:** Hiekel u. a. 2004 (alle 45 Naturräume; Geologie und Gewässer kursorisch), Berichtsdaten des Nationalen FFH-Berichts 2019 für die Wald-Lebensraumtypen (Thüringer Typen vollständig, übrige kursorisch, Bildseiten nicht), Landeswaldprogramm Thüringen 2006, Merkblatt Naturverjüngung (Fassungen 2021 und 2025), DQS-Kontrollstichprobe 2004, Waldentwicklungstypen ForstBW 2014 (als Vergleichsvorgabe aus Baden-Württemberg), Waldumbaukonzepte der Länder (Wissenschaftliche Dienste 2019), Rote Liste Fische und Rundmäuler 2021.
 - **Berichtigt:** Laubholz-Mindestanteil bei geförderter Naturverjüngung 30 % → 40 % (Fassung 2025); Naturraum 7.4 nicht „überwiegend Landwirtschaft“; eine Fundstelle der Naturraum-Kennzahlen; Fachanweisung Waldbau benannt.
