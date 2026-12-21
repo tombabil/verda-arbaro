@@ -725,7 +725,148 @@
   "quelle": "weiss-2001-tpi",
   "fundstelle": "Poster, Tabelle der Hangpositionen",
   "status": "belegt",
-  "anmerkung": "Rücken > +1 SD, Oberhang +0,5 bis +1 SD, Mittel/Ebene ±0,5 SD, Unterhang −1 bis −0,5 SD, Tal < −1 SD."
+  "anmerkung": "Rücken > +1 SD, Oberhang +0,5 bis +1 SD, Mittel/Ebene ±0,5 SD, Unterhang −1 bis −0,5 SD, Tal < −1 SD. Dieselben Klassengrenzen wiedergegeben in dereu-2013-topographic-position-index, S. 41, Tab. 1."
+ },
+ {
+  "id": "sr-tpi-anteil-mittelhang-heterogen",
+  "groesse": "Flächenanteil der TPI-Klasse Mittelhang/Ebene in einer Landschaft mit flachen und hügeligen Teilen (Radien 100–2.000 m)",
+  "spanne": [
+   63.28,
+   69.97
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2013,
+  "geltung": "Nordwestbelgien, 5-m-Laserscanning-Modell",
+  "quelle": "dereu-2013-topographic-position-index",
+  "fundstelle": "S. 45, Abb. 5",
+  "status": "belegt",
+  "anmerkung": "Übrige Klassen je 5–10 %; flache Sandrücken nicht erkannt. Mit der normierten Abweichung DEV (TPI geteilt durch Standardabweichung der Höhen im Umkreis) je Klasse 12–23 %, Rücken und Täler je etwa 13–15 % (S. 45, Abb. 8)."
+ },
+ {
+  "id": "sr-tpi-radien-guisan",
+  "groesse": "Radien des topographischen Lageindex in einem Verbreitungsmodell aus Geländegrößen",
+  "spanne": [
+   150,
+   2000
+  ],
+  "einheit": "m",
+  "bezugsjahr": 1999,
+  "geltung": "Spring Mountains (Nevada), 30-m-Höhenmodell, 10 Baum- und 13 Straucharten",
+  "quelle": "guisan-1999-glm-cca",
+  "fundstelle": "S. 108–110; S. 114; S. 117, Tab. 2",
+  "status": "belegt",
+  "anmerkung": "Radien 150, 300, 1.000 und 2.000 m. Ein Lageindex steckt in 17 von 22 Artmodellen; der 300-m-Index bildet die zweite CCA-Achse (Rücken–Talboden)."
+ },
+ {
+  "id": "sr-twi-lambda-crimple-beck",
+  "groesse": "Gebietsmittel des Feuchteindex ln(a/tan β) (λ) in Teileinzugsgebieten, Fließlinien von Hand abgeleitet",
+  "spanne": [
+   7.06,
+   8.55
+  ],
+  "einheit": "dimensionslos (a in m)",
+  "bezugsjahr": 1979,
+  "geltung": "Nordengland, Crimple Beck, fünf Teilgebiete, überwiegend Grünland auf Geschiebelehm",
+  "quelle": "beven-1979-variable-contributing-area",
+  "fundstelle": "S. 66, Tab. 1",
+  "status": "belegt",
+  "anmerkung": "Nicht mit TWI-Werten aus Rastermodellen vergleichbar (hängen von Algorithmus und Rasterweite ab). Parameter m im selben Gebiet 1,26–3,0 mm."
+ },
+ {
+  "id": "sr-twi-fd8-ellenberg-spearman",
+  "groesse": "Rangkorrelation des TWI (Mehrfachrichtung FD8 nach Quinn) mit der mittleren Ellenberg-Feuchtezahl der Krautschicht",
+  "spanne": [
+   0.309,
+   0.613
+  ],
+  "einheit": "Spearman-Korrelation",
+  "bezugsjahr": 2010,
+  "geltung": "Tschechien, drei Waldgebiete, 521 Vegetationsaufnahmen, 10-m-Höhenmodell aus Höhenlinien",
+  "quelle": "kopecky-2010-twi-vegetation",
+  "fundstelle": "S. 454, Tab. 1",
+  "status": "belegt",
+  "anmerkung": "Doupovské hory (Basalt) 0,613, Dobříšsko (Schiefer) 0,383, Böhmischer Karst (Kalk) 0,309. Im Kalkgebiet war keine Mantel-Korrelation mit der Artenzusammensetzung signifikant (Tab. 2)."
+ },
+ {
+  "id": "sr-twi-d8-ellenberg-spearman",
+  "groesse": "Rangkorrelation des TWI (Einzelrichtung D8) mit der mittleren Ellenberg-Feuchtezahl der Krautschicht",
+  "spanne": [
+   0.21,
+   0.517
+  ],
+  "einheit": "Spearman-Korrelation",
+  "bezugsjahr": 2010,
+  "geltung": "Tschechien, drei Waldgebiete, 521 Vegetationsaufnahmen, 10-m-Höhenmodell aus Höhenlinien",
+  "quelle": "kopecky-2010-twi-vegetation",
+  "fundstelle": "S. 454, Tab. 1",
+  "status": "belegt",
+  "anmerkung": "Doupov 0,517, Karst 0,210, Dobříšsko 0,245; zufällige Einzelrichtung Rho8 im Dobříšsko nicht signifikant."
+ },
+ {
+  "id": "sr-twi-einzugsflaeche-korrelation-10m",
+  "groesse": "Zellweise Korrelation der spezifischen Einzugsfläche (ln a) aus einem auf 10 m ausgedünnten und auf 5 m zurückinterpolierten Höhenmodell mit dem 5-m-Original",
+  "wert": 0.7,
+  "einheit": "Korrelationskoeffizient r",
+  "bezugsjahr": 2007,
+  "geltung": "Mittelschweden, borealer Nadelwald auf Moräne, 5-m-Laserscanning-Modell",
+  "quelle": "soerensen-2007-dem-resolution-twi",
+  "fundstelle": "S. 83, Abb. 9",
+  "status": "belegt",
+  "anmerkung": "RMSD 1,57; aus 25 m: r = 0,41, RMSD 2,16. Die Einzugsfläche reagiert stärker auf die Rasterweite als die Neigung."
+ },
+ {
+  "id": "sr-kaltluft-max-neigung",
+  "groesse": "Neigung, oberhalb der eine Rasterzelle nicht als Kaltluftsee gilt",
+  "wert": 30,
+  "einheit": "Grad",
+  "bezugsjahr": 2008,
+  "geltung": "Hochgebirge (Rocky Mountains, Ostpyrenäen, Sierra Nevada), Höhenmodelle 10–100 m",
+  "quelle": "lundquist-2008-cold-air-pooling",
+  "fundstelle": "S. 9, Abschnitt 4.1",
+  "status": "belegt",
+  "anmerkung": "Ebenfalls kein Kaltluftsee bei Krümmung über 0 (konvex). Darunter Kaltluftsee, wenn das Höhenperzentil unter −Neigung/60 + 0,5 liegt."
+ },
+ {
+  "id": "sr-kaltluft-perzentil-eben",
+  "groesse": "Höchstes Höhenperzentil (Anteil tieferer Zellen im Umkreis) einer ebenen Zelle, die noch als Kaltluftsee gilt",
+  "wert": 0.5,
+  "einheit": "Anteil",
+  "bezugsjahr": 2008,
+  "geltung": "Hochgebirge (Rocky Mountains, Ostpyrenäen, Sierra Nevada)",
+  "quelle": "lundquist-2008-cold-air-pooling",
+  "fundstelle": "S. 9, Abschnitt 4.1",
+  "status": "belegt",
+  "anmerkung": "Grenze sinkt linear um 1/60 je Grad Neigung (bei 15° Perzentil 0,25, bei 30° 0). Umkreis: Quadrat mit Radius = halber mittlerer Gipfelabstand über ein Tal (im Beispiel 375–3.500 m); Halbieren oder Verdoppeln des Radius kostete 2–3 Fehlzuordnungen je Gebiet (S. 11)."
+ },
+ {
+  "id": "sr-kaltluft-trefferquote-gelaenderegel",
+  "groesse": "Anteil der Messstationen, deren Kaltluftklasse die Geländeregel mit Talachsen-Korrektur (TAF) richtig trifft",
+  "spanne": [
+   76,
+   94
+  ],
+  "einheit": "Prozent",
+  "bezugsjahr": 2008,
+  "geltung": "Rocky Mountains (17 Fühler), Ostpyrenäen (26), Yosemite (51)",
+  "quelle": "lundquist-2008-cold-air-pooling",
+  "fundstelle": "S. 9–10",
+  "status": "belegt",
+  "anmerkung": "Ohne Korrektur 59–82 %. Korrektur: Talböden, deren topographischer Verstärkungsfaktor talabwärts abnimmt, gelten als abfließend."
+ },
+ {
+  "id": "sr-kaltluft-minimum-unter-gebietsmittel",
+  "groesse": "Tagesminimum an Kaltluftstellen unter dem Gebietsmittel bei windschwachem Strahlungswetter (2 m Höhe)",
+  "spanne": [
+   2,
+   6
+  ],
+  "einheit": "K",
+  "bezugsjahr": 2005,
+  "geltung": "Ostpyrenäen, breite Täler 1.400–2.200 m, Messungen 2002–2005",
+  "quelle": "lundquist-2008-cold-air-pooling",
+  "fundstelle": "S. 5, Abb. 2",
+  "status": "belegt",
+  "anmerkung": "Temperatur in 2 m, nicht in Pflanzenhöhe; Spätfrost-Unterschied Mulde gegen Hang in 30 cm siehe sr-spaetfrost-mulde-gegen-hang-30cm."
  },
  {
   "id": "sr-bwi-th-fichte-tal",
@@ -1206,5 +1347,245 @@
   "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Regression der logarithmierten Baumhöhe auf Alter, Höhenstufe, Geländeform, Expositionsklasse und Neigung; Standardfehler nach Trakt gebündelt)",
   "status": "schaetzung",
   "anmerkung": "Spanne = 95-%-Vertrauensbereich. Dieselben Ecken in der BWI 2012: −4,8 % (−8,3 bis −1,2). Mit festen Effekten je Wuchsbezirk (2022): −5,4 % (−8,8 bis −2,0). Ohne Kontrolle für Boden und Gründigkeit."
+ },
+ {
+  "id": "sr-traubeneiche-defizitlage-effekt",
+  "groesse": "Unterschied der Oberhöhenbonität (SI100) der Traubeneiche in Defizitlage (seitlicher Wasserabfluss > Zufluss) gegenüber ausgeglichener Hanglage",
+  "wert": -3.8,
+  "einheit": "m",
+  "bezugsjahr": 2005,
+  "geltung": "Nordfrankreich (Lothringen, Centre, Pays-de-Loire), 85–476 m, 99 gleichaltrige Traubeneichen-Hochwälder",
+  "quelle": "berges-2005-traubeneiche-standortsindex",
+  "fundstelle": "S. 396, Abschnitt 3.2.1; Tab. II (Topo)",
+  "status": "belegt",
+  "anmerkung": "Einfache Regression (R² 0,13), Klassenmittel; enthält Gründigkeit und Feldkapazität mit. 13 Flächen in Defizitlage."
+ },
+ {
+  "id": "sr-traubeneiche-gunstlage-effekt",
+  "groesse": "Unterschied der Oberhöhenbonität (SI100) der Traubeneiche in Gunstlage (seitlicher Wasserzufluss > Abfluss) gegenüber ausgeglichener Hanglage",
+  "wert": 2.7,
+  "einheit": "m",
+  "bezugsjahr": 2005,
+  "geltung": "Nordfrankreich (Lothringen, Centre, Pays-de-Loire), 85–476 m, 99 gleichaltrige Traubeneichen-Hochwälder",
+  "quelle": "berges-2005-traubeneiche-standortsindex",
+  "fundstelle": "S. 396, Abschnitt 3.2.1; Tab. II (Topo)",
+  "status": "belegt",
+  "anmerkung": "Einfache Regression, Klassenmittel. 11 Flächen in Gunstlage."
+ },
+ {
+  "id": "sr-traubeneiche-hanglage-teileffekt",
+  "groesse": "Teileffekt der Hanglage auf die Oberhöhenbonität (SI100) der Traubeneiche zwischen Gunst- und Defizitlage im Mehrfachmodell (mit nutzbarer Feldkapazität und Nährstoffen)",
+  "wert": 3.9,
+  "einheit": "m",
+  "bezugsjahr": 2005,
+  "geltung": "Nordfrankreich (Lothringen, Centre, Pays-de-Loire), 85–476 m, 99 gleichaltrige Traubeneichen-Hochwälder",
+  "quelle": "berges-2005-traubeneiche-standortsindex",
+  "fundstelle": "Tab. III, Modell T1; S. 399, Abschnitt 4.2.1",
+  "status": "belegt",
+  "anmerkung": "Nach den Autoren gleichwertig mit rund 175 mm nutzbarer Feldkapazität (0–150 cm). Einzige Reliefgröße, die neben der Feldkapazität im Gesamtmodell blieb (S. 398)."
+ },
+ {
+  "id": "sr-traubeneiche-nfk-effekt",
+  "groesse": "Zunahme der Oberhöhenbonität (SI100) der Traubeneiche je 100 mm nutzbarer Feldkapazität (0–150 cm)",
+  "wert": 3.2,
+  "einheit": "m je 100 mm",
+  "bezugsjahr": 2005,
+  "geltung": "Nordfrankreich (Lothringen, Centre, Pays-de-Loire), 85–476 m, 99 gleichaltrige Traubeneichen-Hochwälder",
+  "quelle": "berges-2005-traubeneiche-standortsindex",
+  "fundstelle": "S. 396, Abschnitt 3.2.1; Tab. II (SWC 0-150)",
+  "status": "belegt",
+  "anmerkung": "Einfache lineare Regression (R² 0,25). In den Mehrfachmodellen 1,9–3,7 m je 100 mm (Tab. III). Die Autoren zitieren für Tronçais 2 m je 100 mm (S. 399)."
+ },
+ {
+  "id": "sr-traubeneiche-exposition-effekt",
+  "groesse": "Unterschied der Oberhöhenbonität (SI100) der Traubeneiche an Nordost- bis Ostnordosthängen (75 gon) bzw. Westsüdwesthängen (275 gon) gegenüber Südost- und Nordwesthängen, Flächen ab 4 % Neigung",
+  "wert": 2.9,
+  "spanne": [
+   -2.9,
+   2.9
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2005,
+  "geltung": "Nordfrankreich (Lothringen, Centre, Pays-de-Loire), 85–476 m, 99 gleichaltrige Traubeneichen-Hochwälder; nur 47 Flächen ab 4 % Neigung",
+  "quelle": "berges-2005-traubeneiche-standortsindex",
+  "fundstelle": "S. 396, Abschnitt 3.2.2; Tab. II (Aspect)",
+  "status": "belegt",
+  "anmerkung": "+2,9 m bei 75 gon, −2,9 m bei 275 gon, also rund 5,8 m zwischen den Gegenlagen; nur einfache Regression (R² 0,16), in keinem Mehrfachmodell signifikant (S. 399–400). Bezugsrichtung an den Daten optimiert."
+ },
+ {
+  "id": "sr-tanne-exposition-ost-west",
+  "groesse": "Unterschied der Oberhöhenbonität (SI100) der Weißtanne zwischen reinem Ost- und Westhang im Mehrfachmodell",
+  "wert": 4.1,
+  "spanne": [
+   3.7,
+   4.3
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2008,
+  "geltung": "Kristalline Vogesen (Frankreich), 330–1.100 m, 143 reine und gemischte Tannenbestände",
+  "quelle": "pinto-2008-tanne-oberhoehe-vogesen",
+  "fundstelle": "Tab. 6 (Koeffizient WE, Modelle 3–6); S. 624, Abschnitt 3.1",
+  "status": "belegt",
+  "anmerkung": "Eigene Rechnung: Koeffizient 2,03 m je Einheit des West–Ost-Sinus (Spanne 1,84–2,15 über Modelle 3–6) × 2. Einzeln r = 0,39. An Westhängen kommen ungünstige Böden (weites C/N) hinzu (S. 627)."
+ },
+ {
+  "id": "sr-tanne-woelbung-kollin",
+  "groesse": "Effekt der Geländewölbung (curvature rank, −1 konkav bis +1 konvex, 50-m-Höhenmodell) auf die Oberhöhenbonität (SI100) der Weißtanne unter 600 m Höhe, je Einheit",
+  "wert": -2.68,
+  "spanne": [
+   -2.87,
+   -2.37
+  ],
+  "einheit": "m je Einheit",
+  "bezugsjahr": 2008,
+  "geltung": "Kristalline Vogesen (Frankreich), 330–1.100 m, 143 reine und gemischte Tannenbestände; nur Flächen unter 600 m",
+  "quelle": "pinto-2008-tanne-oberhoehe-vogesen",
+  "fundstelle": "Tab. 6 (ELEV1 × CU, Modelle 3–5); S. 624–625",
+  "status": "belegt",
+  "anmerkung": "Negativ = konkave Lagen (Unterhang, Mulde) besser. Über 600 m kein Effekt; im orthogonalen Teilmodell (114 Flächen) nicht signifikant (−0,72). Wölbungswerte der Flächen −1,09 bis 0,88 (Tab. 2)."
+ },
+ {
+  "id": "sr-tanne-hoehenstufe-ueber-900m",
+  "groesse": "Unterschied der Oberhöhenbonität (SI100) der Weißtanne über 900 m gegenüber unter 600 m",
+  "wert": -4.9,
+  "spanne": [
+   -4.91,
+   -4.8
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2008,
+  "geltung": "Kristalline Vogesen (Frankreich), 330–1.100 m, 143 reine und gemischte Tannenbestände",
+  "quelle": "pinto-2008-tanne-oberhoehe-vogesen",
+  "fundstelle": "Tab. 5 (Modelle 1 und 2); S. 623",
+  "status": "belegt",
+  "anmerkung": "Dreifache Varianzanalyse mit Nährstoffstufe und Bestandestyp. 600–900 m: −2,2 m. Optimum im Gesamtmodell bei 550–600 m (S. 624, Abb. 1)."
+ },
+ {
+  "id": "sr-fichte-konkavitaet-je-klasse",
+  "groesse": "Zunahme der Oberhöhenbonität (SI70) der Fichte je Klasse topographischer Konkavität (5 Klassen von Abfluss ≫ Zufluss bis Abfluss ≪ Zufluss)",
+  "wert": 0.49,
+  "spanne": [
+   0.33,
+   0.74
+  ],
+  "einheit": "m je Klasse",
+  "bezugsjahr": 2005,
+  "geltung": "Ostfrankreich (Ardennen, Lothringen, Vogesen, Jura, Alpen), 2.087 Inventurplots mit Fichte",
+  "quelle": "seynave-2005-fichte-standortsindex-frankreich",
+  "fundstelle": "Tab. 2 (Topographic concavity, erweiterter Datensatz, Modell ohne Wechselwirkungen); S. 1671, 1674",
+  "status": "belegt",
+  "anmerkung": "Spanne über alle sechs Modelle der Tab. 2. Von Klasse 1 (Oberhang) bis 5 (Tal) rund 2 m (eigene Rechnung). Bezugsalter 70 Jahre."
+ },
+ {
+  "id": "sr-fichte-gruendigkeit-je-dm",
+  "groesse": "Zunahme der Oberhöhenbonität (SI70) der Fichte je dm Gründigkeit (Bodengrube bis 1 m)",
+  "wert": 0.26,
+  "spanne": [
+   0.19,
+   0.27
+  ],
+  "einheit": "m je dm",
+  "bezugsjahr": 2005,
+  "geltung": "Ostfrankreich (Ardennen, Lothringen, Vogesen, Jura, Alpen), 2.087 Inventurplots mit Fichte",
+  "quelle": "seynave-2005-fichte-standortsindex-frankreich",
+  "fundstelle": "Tab. 2 (Soil depth); S. 1675 (Messung in dm)",
+  "status": "belegt",
+  "anmerkung": "Einheit dm aus dem Text erschlossen (Tabelle nennt keine Einheit). Bis 1 m Tiefe also höchstens rund 2,6 m (eigene Rechnung). In den Zonenmodellen Alpen/Jura 0,40–0,41, Vogesen 0,21 (Tab. 3)."
+ },
+ {
+  "id": "sr-fichte-felsanteil-kalk",
+  "groesse": "Minderung der Oberhöhenbonität (SI70) der Fichte je 10 % Flächenanteil Felsausbiss auf Kalkgestein",
+  "wert": -0.9,
+  "spanne": [
+   -0.92,
+   -0.89
+  ],
+  "einheit": "m je 10 % Fläche",
+  "bezugsjahr": 2005,
+  "geltung": "Ostfrankreich (Ardennen, Lothringen, Vogesen, Jura, Alpen), 2.087 Inventurplots mit Fichte",
+  "quelle": "seynave-2005-fichte-standortsindex-frankreich",
+  "fundstelle": "Tab. 2 (Calcareous rock outcrop); S. 1674, Abb. 5",
+  "status": "belegt",
+  "anmerkung": "Felsanteil allein erklärt 24 % der Varianz. Auf Kalk- und Silikat-Sedimentgestein wirksam, auf Ton, Kristallin und Metamorphit nicht (S. 1674). Einheit nach Abb. 5 (Zehntel der Fläche)."
+ },
+ {
+  "id": "sr-fichte-bonitaet-niederschlagsschwelle",
+  "groesse": "Jahresniederschlag, unterhalb dessen die statische Oberhöhenbonität der Fichte steil abfällt",
+  "wert": 750,
+  "einheit": "mm/Jahr",
+  "bezugsjahr": 2018,
+  "geltung": "Deutschland und Frankreich, Inventurplots (BWI 2012, IFN 2006–2013), 11.466 Fichtenplots",
+  "quelle": "brandl-2018-statischer-standortsindex",
+  "fundstelle": "S. 6, Abschnitt 3.3.1, Abb. 5c; S. 11",
+  "status": "belegt",
+  "anmerkung": "Zwischen 750 und etwa 1.100 mm flach. Klima 1 km (WorldClim); ohne Boden und Relief."
+ },
+ {
+  "id": "sr-fichte-bonitaet-sommertemperatur-saettigung",
+  "groesse": "Mitteltemperatur Mai–September, bis zu der die statische Oberhöhenbonität der Fichte stark ansteigt",
+  "wert": 15,
+  "einheit": "°C",
+  "bezugsjahr": 2018,
+  "geltung": "Deutschland und Frankreich, Inventurplots (BWI 2012, IFN 2006–2013), 11.466 Fichtenplots",
+  "quelle": "brandl-2018-statischer-standortsindex",
+  "fundstelle": "S. 6, Abschnitt 3.3.1, Abb. 5a",
+  "status": "belegt",
+  "anmerkung": "Darüber nur noch leichter Anstieg; über 16 °C breite Vertrauensbereiche. Milderer Januar senkt die Bonität (Abb. 5b)."
+ },
+ {
+  "id": "sr-buche-bonitaet-niederschlag-vegetationszeit",
+  "groesse": "Niederschlag Mai–September, unterhalb dessen die statische Oberhöhenbonität der Buche stark abnimmt",
+  "wert": 500,
+  "spanne": [
+   380,
+   570
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2018,
+  "geltung": "Deutschland und Frankreich, Inventurplots (BWI 2012, IFN 2006–2013), 6.842 Buchenplots",
+  "quelle": "brandl-2018-statischer-standortsindex",
+  "fundstelle": "S. 11, Abschnitt 4.2; S. 6–7, Abb. 6b",
+  "status": "belegt",
+  "anmerkung": "Steiler Anstieg zwischen 380 und 520 mm, Sättigung bei etwa 570 mm (Spanne). Monoton beschränkte Kurve; Ränder schwach belegt."
+ },
+ {
+  "id": "sr-buche-bonitaet-temperatur-optimum",
+  "groesse": "Mitteltemperatur des wärmsten Quartals mit der höchsten statischen Oberhöhenbonität der Buche",
+  "wert": 17.2,
+  "spanne": [
+   14,
+   18
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2018,
+  "geltung": "Deutschland und Frankreich, Inventurplots (BWI 2012, IFN 2006–2013), 6.842 Buchenplots",
+  "quelle": "brandl-2018-statischer-standortsindex",
+  "fundstelle": "S. 6, Abschnitt 3.3.2, Abb. 6a",
+  "status": "belegt",
+  "anmerkung": "Breites Optimum etwa 14–18 °C (Spanne), Abfall über 17,5 °C."
+ },
+ {
+  "id": "sr-buche-bonitaet-hoehenoptimum",
+  "groesse": "Meereshöhe mit der höchsten statischen Oberhöhenbonität der Buche (bei gegebenem Klima)",
+  "wert": 200,
+  "einheit": "m ü. NN",
+  "bezugsjahr": 2018,
+  "geltung": "Deutschland und Frankreich, Inventurplots (BWI 2012, IFN 2006–2013), 6.842 Buchenplots",
+  "quelle": "brandl-2018-statischer-standortsindex",
+  "fundstelle": "S. 7, Abb. 6c",
+  "status": "belegt",
+  "anmerkung": "Bei 400 m wieder auf dem Niveau der Küste, darüber stetiger Rückgang, zwischen 450 und 600 m abgeschwächt. Teils verkappter Klimaeffekt (S. 11)."
+ },
+ {
+  "id": "sr-buche-bonitaet-laenderfaktor-de",
+  "groesse": "Mehrbonität der Buche in Deutschland gegenüber Frankreich bei gleichem Klima und gleicher Höhe",
+  "wert": 14,
+  "einheit": "Prozent",
+  "bezugsjahr": 2018,
+  "geltung": "Deutschland und Frankreich, Inventurplots (BWI 2012, IFN 2006–2013)",
+  "quelle": "brandl-2018-statischer-standortsindex",
+  "fundstelle": "S. 8–9, Tab. 4 (Länderfaktor 0,131 auf der Log-Skala)",
+  "status": "belegt",
+  "anmerkung": "Ursache ungeklärt (Herkunft, Bewirtschaftung, Boden, Stickstoffdeposition genannt, S. 11). Bei Fichte vernachlässigbar (Tab. 3)."
  }
 ]

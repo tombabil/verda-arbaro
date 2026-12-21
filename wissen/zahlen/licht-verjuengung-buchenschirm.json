@@ -1033,5 +1033,38 @@
     "fundstelle": "Abb. 2",
     "status": "belegt",
     "anmerkung": "Verjüngung verschwand bis 1994 nur auf drei Flächen unter geschlossenem Dach (LAI über 3,5; im Text „relatives Licht unter 10 %“, S. 99–102). Nach der Gleichung in Abb. 2 entspricht LAI 3,5 etwa 4 % Licht (eigene Rechnung). Keine Grundfläche angegeben."
+  },
+  {
+    "id": "lvb-trenching-anteil-positiv-weltweit",
+    "groesse": "Anteil der Wurzelkappungsversuche (Trenching) in Wäldern und Gehölzen mit positiver Reaktion der Zielpflanzen",
+    "wert": 85,
+    "einheit": "%",
+    "geltung": "weltweit, 47 Versuche seit 1904",
+    "quelle": "coomes-grubb-2000-wurzelkonkurrenz",
+    "fundstelle": "S. 197; Tab. 10",
+    "status": "belegt",
+    "anmerkung": "40 von 47. Positive Ergebnisse vor allem auf nährstoffarmen oder trockenen Böden; auf feuchten, nährstoffreichen Böden (u. a. Buche in Mitteldeutschland) kein Wachstumseffekt im Unterstand (S. 187)."
+  },
+  {
+    "id": "lvb-naehrstoffantwort-lichtschwelle",
+    "groesse": "Tageslicht, ab dem Jungpflanzen in Schattenhausversuchen meist deutlich auf Nährstoffzugabe reagieren",
+    "wert": 5,
+    "einheit": "% Tageslicht",
+    "geltung": "Übersicht, gemäßigte und tropische Gehölze",
+    "quelle": "coomes-grubb-2000-wurzelkonkurrenz",
+    "fundstelle": "Zusammenfassung S. 171; S. 181–184, Tab. 8",
+    "status": "belegt",
+    "anmerkung": "Unter 2 % kaum Reaktion; artabhängige Schwelle 2–3 % bis über 45 %. Begründet, warum Wurzelkonkurrenz im tiefen Schatten wenig zählt."
+  },
+  {
+    "id": "lvb-trenching-bodenwasser-faktor",
+    "groesse": "Zunahme des Bodenwassergehalts nach Wurzelkappung",
+    "wert": 2,
+    "einheit": "Faktor (mindestens)",
+    "geltung": "Übersicht mehrerer Versuche (gemäßigt)",
+    "quelle": "coomes-grubb-2000-wurzelkonkurrenz",
+    "fundstelle": "S. 186",
+    "status": "belegt",
+    "anmerkung": "„mindestens zweifach“ nach Fricke 1904, Craib 1929, Ellison & Houston 1958, Dillenberg u. a. 1993; in anderen Versuchen keine Änderung (Christy 1986, Simard u. a. 1997)."
   }
 ]

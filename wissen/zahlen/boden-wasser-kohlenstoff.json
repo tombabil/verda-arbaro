@@ -2973,5 +2973,47 @@
     "fundstelle": "Zusammenfassung, S. 187; S. 194",
     "status": "belegt",
     "anmerkung": "Tanne 2,8, Fichte 4,4 mm je cm (Fichte aus älterer Arbeit derselben Gruppe). Of/Oh-Schicht unter Buche ebenfalls am geringsten."
+  },
+  {
+    "id": "bo-streunutzung-zuwachsverlust-langzeit",
+    "groesse": "Minderung des Holzzuwachses nach langjähriger Streunutzung (Streurechen)",
+    "spanne": [
+      30,
+      60
+    ],
+    "einheit": "%",
+    "geltung": "Mitteleuropa, vor allem Kiefer, Buche, Hainbuche; Streunutzung über 15 bis über 50 Jahre",
+    "quelle": "sayer-2006-leaf-litter",
+    "fundstelle": "S. 11, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Meist erst nach etwa 15 Jahren sichtbar. Buche nach 15 Jahren (Ganter 1927): Masse −63 %, Grundfläche −51 %. Auf früher berechten Böden gepflanzte Bestände wuchsen halb so schnell (S. 11)."
+  },
+  {
+    "id": "bo-streunutzung-stickstoffentzug",
+    "groesse": "Stickstoffentzug durch Streunutzung",
+    "spanne": [
+      8.5,
+      71
+    ],
+    "einheit": "kg N je ha und Jahr",
+    "geltung": "Mitteleuropa, historische Schätzungen 1876–1998",
+    "quelle": "sayer-2006-leaf-litter",
+    "fundstelle": "S. 8, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Phosphor 0,5–15 kg je ha und Jahr. Höher bei Laubholz auf reichen Böden, niedriger bei Nadelholz auf armen. Wenige Jahrzehnte Streunutzung entsprechen etwa dem Entzug einer Vollbaumernte (S. 4)."
+  },
+  {
+    "id": "bo-streunutzung-wasserhaltekapazitaet",
+    "groesse": "Verringerung der Wasserhaltekapazität des Oberbodens nach langjähriger Streunutzung",
+    "spanne": [
+      13,
+      14
+    ],
+    "einheit": "%",
+    "geltung": "Mitteleuropa, Messungen des 19. Jahrhunderts",
+    "quelle": "sayer-2006-leaf-litter",
+    "fundstelle": "S. 6",
+    "status": "belegt",
+    "anmerkung": "Tiefere Schichten 4–7 % (Ebermayer 1876, Ramann 1883)."
   }
 ]

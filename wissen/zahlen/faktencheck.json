@@ -4788,6 +4788,48 @@
     "anmerkung": "ohne Zuwegung; je km Weg zusätzlich bis etwa 5 ha bei 25 m je Seite; FC-W07"
   },
   {
+    "id": "fc-w-randklima-uebergang-breite-wald-acker",
+    "groesse": "Gemessene Gesamtbreite des mikroklimatischen Übergangs zwischen Wald und Acker (Acker- plus Waldseite)",
+    "spanne": [
+      50,
+      85
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2017,
+    "geltung": "Brandenburg (Müncheberg), Sandboden, Kiefern- und Lärchenbestand an Ost- und Westrand zu Acker, Messjahr 2016–2017",
+    "quelle": "schmidt-2019-randklima-wald-acker",
+    "fundstelle": "S. 3, Abb. 2; S. 6",
+    "status": "belegt",
+    "anmerkung": "Westrand etwa 50 m (15 m Acker, 35 m Wald), Ostrand etwa 65 m (30 m Acker, 35 m Wald), mittlere Windgeschwindigkeit 85 m; Lufttemperatur und Luftfeuchte nur am Ostrand mit klarem Randmuster; FC-W07"
+  },
+  {
+    "id": "fc-w-randklima-reichweite-waldseite",
+    "groesse": "Reichweite des gemessenen Randklimas in den Wald hinein (Waldrand zu Acker)",
+    "wert": 35,
+    "einheit": "m",
+    "bezugsjahr": 2017,
+    "geltung": "Brandenburg (Müncheberg), Kiefer und Lärche auf Sand, zwei Ränder",
+    "quelle": "schmidt-2019-randklima-wald-acker",
+    "fundstelle": "S. 6, Abschnitt 4.1",
+    "status": "belegt",
+    "anmerkung": "Messpunkte im Wald nur bei 35 und 70 m: bei 70 m kein Randeffekt mehr erkennbar; Wind bei 70 m im Wald etwa halb so stark wie bei 30 m im Acker; FC-W07"
+  },
+  {
+    "id": "fc-w-randbaeume-hoehe-abschlag",
+    "groesse": "Mittlere Baumhöhe in 0–20 m Abstand vom Waldrand gegenüber dem Bestandesinneren",
+    "spanne": [
+      -24,
+      -8
+    ],
+    "einheit": "Prozent",
+    "bezugsjahr": 2017,
+    "geltung": "Brandenburg (Müncheberg), Kiefer (Ostrand) und Lärche (Westrand), je 30 Bäume je Fläche",
+    "quelle": "schmidt-2019-randklima-wald-acker",
+    "fundstelle": "S. 3–4, Abb. 4",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus den Mittelwerten: Ostrand 18,98 m gegen 25,4/24,73 m, Westrand 20,52 m gegen 21,95/22,82 m (Flächen 50–70 und 130–150 m); Durchmesser meist nicht verschieden; Ursache (Randklima, Wind, Bestandesgeschichte) nicht getrennt; FC-W07"
+  },
+  {
     "id": "fc-w-fichte-ueberleben-100j-rein",
     "groesse": "Wahrscheinlichkeit, dass ein reiner Fichtenbestand 100 Jahre erreicht",
     "wert": 80,
@@ -5121,5 +5163,60 @@
     "fundstelle": "Abstract",
     "status": "belegt",
     "anmerkung": "Mittlerer Längenunterschied 40,8 cm. Stützt nur die Kronenasymmetrie, nicht den Zusammenhang mit dem Drehwuchs."
+  },
+  {
+    "id": "fc-j-baumarten-gebietsmittel-europa",
+    "groesse": "Baumartenzahl großer feuchter gemäßigter Waldgebiete, um Fläche und Verdunstung bereinigtes geometrisches Mittel, Europa",
+    "wert": 29,
+    "einheit": "Baumarten",
+    "geltung": "Europa (im Datensatz nur Białowieża, 1000 km²)",
+    "quelle": "latham-ricklefs-1993-baumartenreichtum",
+    "fundstelle": "S. 327; Tab. 1, S. 328",
+    "status": "belegt",
+    "anmerkung": "Vergleich: Ostasien 120, östliches Nordamerika 63, westliches Nordamerika 36. Białowieża beobachtet 25 heimische Baumarten gegen 59 nach dem Verdunstungsmodell (FC-J24)."
+  },
+  {
+    "id": "fc-j-baumarten-gebietsmittel-ostasien",
+    "groesse": "Baumartenzahl großer feuchter gemäßigter Waldgebiete, bereinigtes geometrisches Mittel, Ostasien",
+    "wert": 120,
+    "einheit": "Baumarten",
+    "geltung": "China, Korea, Japan; 14 Gebiete von 17 bis 7401 km²",
+    "quelle": "latham-ricklefs-1993-baumartenreichtum",
+    "fundstelle": "S. 327; Tab. 1, S. 328",
+    "status": "belegt",
+    "anmerkung": "Faktor 1,9 gegenüber dem östlichen Nordamerika unabhängig von der Verdunstung (S. 326). Kontinentweit etwa dreimal so viele Arten wie Nordamerika (nur zitiert aus dem Buchkapitel derselben Autoren)."
+  },
+  {
+    "id": "fc-j-baumarten-gebietsmittel-ost-nordamerika",
+    "groesse": "Baumartenzahl großer feuchter gemäßigter Waldgebiete, bereinigtes geometrisches Mittel, östliches Nordamerika",
+    "wert": 63,
+    "einheit": "Baumarten",
+    "geltung": "östliches Nordamerika, 7 Gebiete von 17 bis 2000 km²",
+    "quelle": "latham-ricklefs-1993-baumartenreichtum",
+    "fundstelle": "S. 327; Tab. 1, S. 328",
+    "status": "belegt",
+    "anmerkung": "Westliches Nordamerika 36."
+  },
+  {
+    "id": "fc-j-baumgattungen-europa-tertiaer-heute",
+    "groesse": "Heute in Europa vorkommende Baumgattungen mit tertiärem Fossilnachweis in Europa (Laub- und Nadelbäume)",
+    "wert": 40,
+    "einheit": "Gattungen",
+    "geltung": "Europa, feuchte gemäßigte Waldregion; Tertiär (66–2,6 Mio. Jahre) bis heute; nur global noch lebende Gattungen",
+    "quelle": "eiserhardt-2015-aussterben-phylogenie-baumfloren",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Tertiär 145 (121 Laub-, 24 Nadelbaumgattungen), heute 35 + 5; Verlust etwa 72 % (eigene Rechnung). Ostasien 186 → 177 (etwa 5 %), östliches Nordamerika 110 → 88, westliches Nordamerika 85 → 36. Heutige Zahl ohne Gattungen ohne tertiären Fossilnachweis in der Region."
+  },
+  {
+    "id": "fc-j-pliozaen-gattungen-europa-ausgestorben",
+    "groesse": "Kühl-gemäßigte Baumgattungen des europäischen Pliozäns, die heute in Europa ausgestorben sind",
+    "wert": 39,
+    "einheit": "Gattungen",
+    "geltung": "Europa ohne Kaukasus, Kleinasien und Mittelmeerinseln; Pliozän bis heute",
+    "quelle": "svenning-2003-plio-pleistozaene-aussterben",
+    "fundstelle": "Tab. 4, S. 650",
+    "status": "belegt",
+    "anmerkung": "Von 73 Gattungen: 39 ausgestorben, 8 nur als Relikt in Südeuropa, 26 weit verbreitet. Überlebende ertragen außerhalb Europas Jahresmittel bis im Mittel −4,5 °C, ausgestorbene nur bis 6,3 °C."
   }
 ]
