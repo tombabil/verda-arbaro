@@ -920,5 +920,41 @@
     "fundstelle": "Rn. 1, 2; Tenor",
     "status": "belegt",
     "anmerkung": "Einzelfall Dachpappe, nicht verallgemeinerbar"
+  },
+  {
+    "id": "alltag-wildkamera-speicherdauer-max-th",
+    "groesse": "Regelmäßige Höchstspeicherdauer von Wildkamera-Aufnahmen",
+    "wert": 72,
+    "einheit": "Stunden",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen (Behördenauffassung TLfDI)",
+    "quelle": "tlfdi-2025-7-tb-wildkameras",
+    "fundstelle": "S. 97",
+    "status": "belegt",
+    "anmerkung": "„In der Regel“; unverzüglich löschen, sobald nicht mehr erforderlich. Niedersachsen nennt 48 Stunden (alltag-wildkamera-speicherdauer-max)."
+  },
+  {
+    "id": "alltag-wildkamera-montagehoehe-max-th",
+    "groesse": "Höchste Montagehöhe einer Wildkamera nach Auflage der Datenschutzaufsicht",
+    "wert": 1,
+    "einheit": "m",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen (Behördenauffassung TLfDI)",
+    "quelle": "tlfdi-2025-7-tb-wildkameras",
+    "fundstelle": "S. 96",
+    "status": "belegt",
+    "anmerkung": "Kamera direkt auf Waldboden oder Futterstelle ausgerichtet; DSK 2020 Nr. 5.8 nennt „ungefähr einen Meter“."
+  },
+  {
+    "id": "alltag-wildkamera-beschwerden-he-2022",
+    "groesse": "Beschwerden zu Tierbeobachtungs- und Wildkameras bei der hessischen Datenschutzaufsicht",
+    "wert": 8,
+    "einheit": "Beschwerden/Jahr",
+    "bezugsjahr": 2022,
+    "geltung": "Hessen",
+    "quelle": "hbdi-2023-51-tb-tierbeobachtungskameras",
+    "fundstelle": "Nr. 13.1 (Druckseiten 187–194)",
+    "status": "belegt",
+    "anmerkung": "2 % der Beschwerden zur Videoüberwachung im Berichtsjahr."
   }
 ]
