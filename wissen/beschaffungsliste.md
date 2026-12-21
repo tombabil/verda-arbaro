@@ -19,7 +19,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 319**, davon 57 mit Vorrang; 74 mit DOI, 49 mit ISBN, 53 mit freier Fassung.
+**Werke gesamt: 334**, davon 65 mit Vorrang; 74 mit DOI, 49 mit ISBN, 56 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
@@ -30,34 +30,34 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Wild, Jagd, Verbiss und Schäle | 46 | 8 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 36 | 6 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 17 | 2 |
-| Arten, Totholz, Naturschutz und Rewilding | 26 | 0 |
-| Recht, Betrieb, Ökonomie und Holzernte | 50 | 4 |
-| Amtliche Dokumente, Daten und Landesrecht | 29 | 8 |
+| Arten, Totholz, Naturschutz und Rewilding | 32 | 4 |
+| Recht, Betrieb, Ökonomie und Holzernte | 51 | 4 |
+| Amtliche Dokumente, Daten und Landesrecht | 37 | 12 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 135 |
-| teilweise bestätigt | 120 |
-| unbestätigt | 64 |
+| verifiziert | 138 |
+| teilweise bestätigt | 130 |
+| unbestätigt | 66 |
 
 | Hindernis | Werke |
 |---|---:|
 | Bezahlschranke | 58 |
-| nur gedruckt | 76 |
-| frei, von Hand abrufbar | 89 |
+| nur gedruckt | 80 |
+| frei, von Hand abrufbar | 95 |
 | nicht veröffentlicht | 32 |
-| Zugang ungeklärt | 64 |
+| Zugang ungeklärt | 69 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 64 |
-| bericht | 39 |
-| buch | 49 |
+| amtlich | 67 |
+| bericht | 44 |
+| buch | 51 |
 | buchkapitel | 8 |
-| datensatz | 7 |
+| datensatz | 10 |
 | dissertation | 9 |
 | sonstiges | 34 |
-| zeitschriftenartikel | 109 |
+| zeitschriftenartikel | 111 |
 
 ## Legende
 
@@ -344,6 +344,30 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Anmerkung: Neuauflage gewählt. DNB nennt nur „P. Südbeck [und weitere]“; vollständige Herausgeberliste der Neuauflage nicht ermittelt. Erstausgabe: Südbeck, P.; Andretzke, H.; Fischer, S.; Gedeon, K.; Schikore, T.; Schröder, K.; Sudfeldt, C. (Hrsg.) 2005, Radolfzell, 792 S., ISBN 3-00-015261-X (DNB https://d-nb.info/975187376).
   Suche: `"Methodenstandards zur Erfassung der Brutvögel Deutschlands" Südbeck 2025 DDA` · Kennung: `suedbeck-2025-methodenstandards-brutvoegel`
 
+### Arten, Totholz, Naturschutz und Rewilding
+
+- **Eckstein, Jan; Preußing, Markus (2025):** Ergebnisse des Torfmoosmonitorings in Thüringen. *Landschaftspflege und Naturschutz in Thüringen* 61(1): 3–10.
+  ISSN 0323-8253 · DNB <https://d-nb.info/1367963435>
+  Hindernis: frei, von Hand abrufbar (Die Heftseite des Thüringer Landesamts für Umwelt, Bergbau und Naturschutz zeigt automatisierten Abrufen eine Link11-Bot-Prüfung; nicht umgangen. Eine Kopie auf einer Drittseite wurde bewusst nicht ausgewertet.). Wofür: Zustand und Entwicklung der Torfmoos-Bestände Thüringer Moore, mögliche Folgen der Dürrejahre 2018–2020 und 2022, Wachstumsangaben für Kammlagen – Grundlage für die Moor-Zustände der Simulation (Eintrag offene-moore-und-suempfe).
+  Nachweis: teilweise bestätigt – DNB-Titelsatz des Heftes Jg. 61.2025, H. 1 (IDN 1367963435, ISSN 0323-8253) über die SRU-Schnittstelle der DNB; Autoren, Titel und Seiten aus einem Literaturhinweis, nicht beim Herausgeber geprüft.
+  Anmerkung: Vornamen aus dem Literaturhinweis; Seitenzahlen nicht am Original geprüft.
+  Suche: `"Ergebnisse des Torfmoosmonitorings in Thüringen" Eckstein Preußing 2025 Landschaftspflege und Naturschutz in Thüringen 61` · Kennung: `eckstein-preussing-2025-torfmoosmonitoring-thueringen`
+- **Müller, Roland (2019):** Die Fischfauna Thüringens. Jena: Thüringer Landesamt für Umwelt, Bergbau und Naturschutz. (Naturschutzreport, Heft 29).
+  Hindernis: Zugang ungeklärt (TLUBN-Seiten hinter Bot-Prüfung (Link11); freie PDF-Fassung nicht gefunden). Wofür: Verbreitung der Bachfische (Bachforelle, Groppe, Bachneunauge, Elritze, Äsche) nach Naturräumen und Fischregionen in Thüringen; Grundlage für Besiedlungswahrscheinlichkeiten der Bachabschnitte in der Simulation.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis der Roten Liste Fische Thüringens 2021 (Naturschutzreport 30, S. 92) und Landesprogramm Gewässerschutz 2022–2027, S. 16 (https://aktion-fluss.de/wp-content/uploads/2023_Landesprogramm_Gewaesserschutz_barrierefrei.pdf).
+  Anmerkung: 220 S. laut Literaturangabe der Roten Liste.
+  Suche: `Müller 2019 "Die Fischfauna Thüringens" Naturschutzreport 29` · Kennung: `mueller-2019-fischfauna-thueringens`
+- **Rosenthal, Gert (1992):** Erhaltung und Regeneration von Feuchtwiesen: Vegetationsökologische Untersuchungen auf Dauerflächen. Berlin, Stuttgart: Borntraeger. (Dissertationes Botanicae 182). S. 283 S.
+  Hindernis: nur gedruckt (Buchreihe, nicht online; Bibliothek oder Fernleihe.). Wofür: Dauerflächen-Zeitreihen zu Verbrachung, Gehölzansiedlung und Regeneration von Feuchtwiesen; die Wissensbasis kennt die Ergebnisse bisher nur aus zweiter Hand (Landschaftspflegekonzept Bayern) – Zeitskalen der Zustandsübergänge im Eintrag feuchtwiesen-und-hochstaudenfluren.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis von Müller u. a. 1992, Tuexenia 12 (Steckbrief mueller-1992-feuchtgruenlandbrachen); Personenname bei OpenAlex (Rosenthal, Gert) mit späteren Niedermoor-Arbeiten.
+  Anmerkung: ISBN nicht ermittelt; Crossref und DNB lieferten keinen Treffer.
+  Suche: `Rosenthal 1992 "Erhaltung und Regeneration von Feuchtwiesen" Dissertationes Botanicae 182` · Kennung: `rosenthal-1992-erhaltung-regeneration-feuchtwiesen`
+- **Thüringer Landesanstalt für Umwelt und Geologie (o. J.):** Monitoring der Lebensraumtypen und Arten der FFH-Richtlinie in Thüringen 2016–2018.
+  Hindernis: Zugang ungeklärt. Wofür: Fläche und Erhaltungszustand der Stillgewässer-LRT 3130, 3140, 3150, 3160 in Thüringen.
+  Nachweis: unbestätigt.
+  Anmerkung: Nur als Zitat in einem Suchergebnis gesehen; Bearbeiter, Jahr und Titel ungeprüft.
+  Suche: `Monitoring Lebensraumtypen Arten FFH-Richtlinie Thüringen 2016-2018 TLUG` · Kennung: `tlug-2019-ffh-monitoring-lrt`
+
 ### Recht, Betrieb, Ökonomie und Holzernte
 
 - **Czychowski, M.; Reinhardt, M. (o. J.):** Wasserhaushaltsgesetz. Kommentar.
@@ -374,6 +398,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Portal im Bestand für das ThürWaldG genutzt (Steckbrief thuerwaldg-2026-amtlich); für diese Recherche gesperrt.
   Anmerkung: Zugangssperre, nicht umgangen; von Hand abrufbar.
   Suche: `landesrecht.thueringen.de Thüringer Wassergesetz Gesamtausgabe` · Kennung: `thueringen-landesrecht-thuerwg-gesamtausgabe-2026`
+- **Lauser, Peter; Howein, Heike; Rothgänger, Anke; Hengel, Ulrich van; Westhus, Werner (2015):** Gesetzlich geschützte Biotope in Thüringen. Thüringer Landesanstalt für Umwelt und Geologie (TLUG). Jena: Thüringer Landesanstalt für Umwelt und Geologie. (Naturschutzreport, Heft 28).
+  DNB <https://d-nb.info/1100381147>
+  Hindernis: nur gedruckt (Keine freie elektronische Fassung gefunden (Websuche 21.12.2026); die TLUG/TLUBN-Publikationsseiten zeigen automatisierten Abrufen eine Bot-Prüfung (nicht umgangen). Ob das Heft je als PDF erschien, ist unklar.). Wofür: Flächen und Zahl der geschützten Biotope Thüringens je Biotoptyp (Quellbereiche, naturnahe Fließ- und Stillgewässer, Altwasser, Röhrichte, Großseggenriede, Nasswiesen, Moore, Sümpfe) aus der Offenland-Biotopkartierung 1996–2013, als Startwerte für die Flächenanteile der Gewässer- und Feuchtflächenarten im Spiel; Beschreibung und Erfassungsschwellen der Thüringer Biotoptypen.
+  Nachweis: verifiziert – DNB-Katalog (SRU-Abfrage, IDN 1100381147), https://d-nb.info/1100381147; Hinweis auf Heft 28 im TLUG-Faltblatt Offenland-Biotopkartierung (2017): https://umwelt.jena.de/system/files/2019-01/faltblatt_obk.pdf.
+  Anmerkung: Der Vorname des Erstautors steht im DNB-Datensatz uneinheitlich (Titelangabe Peter, Personenfeld Rolf); hier nach der Titelangabe.
+  Suche: `Lauser Howein Rothgänger van Hengel Westhus 2015 Gesetzlich geschützte Biotope in Thüringen Naturschutzreport 28` · Kennung: `lauser-2015-gesetzlich-geschuetzte-biotope-thueringen`
 - **ThüringenForst AöR, Forstliches Forschungs- und Kompetenzzentrum Gotha (FFK) (o. J.):** Anleitung zur forstlichen Standortskartierung in Thüringen (Kartieranleitung mit Legendenheften zur Standortskarte).
   Hindernis: nicht veröffentlicht (interne Arbeitsunterlage; Legende fehlt dem Open-Data-Download). Wofür: Bedeutung der Kürzel der offenen Thüringer Standortskarte (STD_EINH, BOD_FORM, W_STUFE, MESOKLIMA), Nährkraft- und Feuchtestufen.
   Nachweis: teilweise bestätigt – Open-Data-Standortskarte mit codierten Feldern ohne Legende: WMS „FORST“ https://www.geoproxy.geoportal-th.de/geoproxy/services/forst/FORST?REQUEST=GetCapabilities&service=WMS&version=1.3.0.
@@ -384,6 +414,15 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Folien Peters 2022 (Steckbrief peters-2022-tlubn-grundwasser-niedrigwasser): Modell mit 391 Teileinzugsgebieten, jährlich fortgeschrieben.
   Anmerkung: Ggf. über den Kartendienst des Landes (Geoportal) als Rasterdaten erhältlich; Lizenz prüfen.
   Suche: `TLUBN Grundwasserneubildung RUBINFLUX Thüringen Karte Landnutzung Wald 1991-2020` · Kennung: `tlubn-grundwasserneubildung-landnutzung-thueringen`
+- **Thüringer Landesanstalt für Umwelt und Geologie (TLUG) (2007):** Fließgewässertypen (Typenkarte der Thüringer Fließgewässer). Jena.
+  Hindernis: Zugang ungeklärt (früher auf den TLUG-Internetseiten; Nachfolger TLUBN hinter Bot-Prüfung; Kartendienst nicht geprüft). Wofür: Zuordnung der Thüringer Bäche zu LAWA-Typen (5, 5.1, 6, 7, 9, 9.1) und Längenanteile je Typ; ersetzt die eigene Ableitung aus der Geologie im Eintrag „Waldbäche und kleine Flüsse“.
+  Nachweis: teilweise bestätigt – Zitiert als [10] im Arbeitspapier Hydromorphologie an Schwerpunktgewässern in Thüringen (https://aktion-fluss.de/wp-content/uploads/20201217_Arbeitspapier_Hydromorphologie_final_klein.pdf).
+  Suche: `TLUG 2007 Fließgewässertypen Thüringen Typenkarte LAWA` · Kennung: `tlug-2007-fliessgewaessertypen-thueringen`
+- **Thüringer Ministerium für Infrastruktur und Landwirtschaft (o. J.):** Richtlinie zur Förderung von Agrarumwelt- und Klimamaßnahmen, Maßnahmen des ökologischen Landbaus sowie Tierschutzmaßnahmen (KULAP 2022) samt Maßnahmenübersicht und Fördersätzen.
+  Hindernis: frei, von Hand abrufbar (Landesseiten (wirtschaft.thueringen.de, infrastruktur-landwirtschaft.thueringen.de) zeigen automatisierten Abrufen eine Link11-Bot-Prüfung; die Förderdatenbank des Bundes einen Bot-Manager; beides nicht umgangen. Genauer amtlicher Titel und Datum nicht ermittelt.). Wofür: Fördersätze je ha und Jahr für Feuchtwiesenmahd, Biotopgrünland, Hutung und Ganzjahresweide in Thüringen – Einnahmeseite der Grünlandpflege im Spiel (Eintrag feuchtwiesen-und-hochstaudenfluren).
+  Nachweis: teilweise bestätigt – Thüringer Landtag, Drucksache 7/7997 (2023), S. 2 nennt KULAP 2022 und die Maßnahme Ganzjahresweide (Steckbrief tlt-2023-drs-7-7997-kulap-ganzjahresweide).
+  Anmerkung: Titel sinngemäß; vor Beschaffung den amtlichen Titel prüfen.
+  Suche: `KULAP 2022 Thüringen Richtlinie Anlage Fördersätze Biotopgrünland Ganzjahresweide` · Kennung: `th-kulap-2022-richtlinie-anlagen`
 - **Thüringer Ministerium für Infrastruktur und Landwirtschaft (TMIL) (2023):** Thüringer Richtlinie zur Förderung forstwirtschaftlicher Maßnahmen vom 1. April 2023, geändert am 1. August 2023 (mit Anlage 1 Fördersätze).
   Hindernis: Zugang ungeklärt (Richtlinientext in der Förderdatenbank des Bundes ohne Anlage 1; amtliche Fassung im Thüringer Staatsanzeiger 2023 nicht online gefunden). Wofür: Prüfen, ob 2024 Pflanzgut für die Wiederbewaldung in Thüringen zu 100 % gefördert wurde (Aussage der Landesregierung 2024, FC-Q01); Vergleich der Fördersätze 2023 und 2025.
   Nachweis: teilweise bestätigt – Förderdatenbank des Bundes, https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Thueringen/forstwirtschaftliche-massnahmen.html.
@@ -404,6 +443,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Verweis und Link im sächsischen Indikator I-Bo-2 Bodenwasser (LfULG 2025) https://klima.sachsen.de/download/I-Bo-2_Bodenwasser_2025.pdf.
   Anmerkung: Titelangabe im sächsischen Dokument: „Zweiter Monitoringbericht Thüringen LUBN“; genaue Herausgeberschaft und Erscheinungsjahr am Original prüfen.
   Suche: `"Monitoringbericht 2023 Klimawandelfolgen" Thüringen TMUEN` · Kennung: `tmuen-2023-monitoringbericht-klimawandelfolgen`
+- **Thüringer Ministerium für Umwelt, Energie, Naturschutz und Forsten (2024):** Richtlinie über die Gewährung von Zuwendungen zur Förderung der Aquakultur und Fischwirtschaft in Thüringen (ThürFRL-EMFAF) vom 11. September 2024. Thüringer Staatsanzeiger(42/2024). S. 1499.
+  Hindernis: nur gedruckt (Staatsanzeiger nicht frei online gefunden; Förderdatenbank des Bundes mit Bot-Prüfung (nicht umgangen)). Wofür: Fördersätze je ha für Teichpflege und extensive Karpfenteichwirtschaft (Nr. 4.2) für das Teichmodul der Simulation.
+  Nachweis: verifiziert – Thüringer Landtag Drs. 8/2388, S. 1 (https://parldok.thueringer-landtag.de/ParlDok/dokument/104742) und Drs. 8/1334, S. 1.
+  Suche: `"ThürFRL-EMFAF" Staatsanzeiger 42/2024 Aquakultur Fischwirtschaft Thüringen` · Kennung: `tmuenf-2024-thuerfrl-emfaf`
 - **Thüringer Ministerium für Umwelt, Energie, Naturschutz und Forsten (TMUENF), Kompetenzzentrum Wolf, Biber, Luchs (o. J.):** Monitoringbericht Wolf und Luchs in Thüringen (halbjährlich).
   Hindernis: frei, von Hand abrufbar (Veröffentlichung auf umwelt.thueringen.de; die Seite ist für automatischen Abruf durch eine Zugangsprüfung (Captcha) gesperrt). Wofür: Territorien, Individuen, Totfunde mit Ursache, Nutztier- und Wildtierrisse in Thüringen je Halbjahr; Abgleich mit DBBW-Zahlen; amtliche Webfassung des Managementplans 2025 bei derselben Stelle prüfen (FC-T01 bis FC-T07).
   Nachweis: teilweise bestätigt – Managementplan für den Wolf in Thüringen 2025, S. 13 und 45 (halbjährlicher Bericht auf der KWBL-Seite angekündigt): https://www.dbb-wolf.de/files/media/Management/Managementplaene/TH_Wolfsmanagementplan_2025.pdf.
@@ -1103,6 +1146,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Literaturverzeichnis BfN-Skripten 352 https://epflicht.ulb.uni-bonn.de/download/pdf/134319; Band in der DNB https://d-nb.info/975298836.
   Anmerkung: Aufsatztitel und Seiten nur sekundär belegt; Band (Nentwig u. a. Hrsg., 195 S.) in der DNB bestätigt. Vornamen nicht ermittelt.
   Suche: `"Impact of introduced Pseudotsuga menziesii" "understory vegetation" Budde Schmidt 2005 Neobiota 6` · Kennung: `budde-2005-douglasie-bodenvegetation`
+- **Bundesamt für Naturschutz (2026):** FFH-Bericht 2025, Lebensraumtypen der Binnengewässer, kontinentale Region.
+  freie Fassung <https://www.bfn.de/sites/default/files/2026-01/Binnengewaesser_KON_FFH%20Bericht%202025_1.pdf>
+  Hindernis: Zugang ungeklärt (bfn.de antwortete am 21.12.2026 nicht (Zeitüberschreitung), keine Sperre erkennbar). Wofür: Bundesbewertung der Stillgewässer-LRT 3130–3160 (Erhaltungszustand und Trend) als Vergleich für Thüringen.
+  Nachweis: teilweise bestätigt – Suchergebnis mit Adresse der Datei.
+  Suche: `Binnengewaesser KON FFH Bericht 2025 BfN` · Kennung: `bfn-2025-ffh-bericht-binnengewaesser-kon`
 - **Courbaud, Benoit; Larrieu, Laurent; Kozak, Daniel; Kraus, Daniel; Lachat, Thibault; Ladet, Sylvie; Müller, Jörg; Paillet, Yoan; Sagheb-Talebi, Khosro; Schuck, Andreas; Stillhard, Jonas; Svoboda, Miroslav; Zudin, Sergey (2022):** Factors influencing the rate of formation of tree-related microhabitats and implications for biodiversity conservation and forest management. *Journal of Applied Ecology* 59(2): 492–503.
   DOI [10.1111/1365-2664.14068](<https://doi.org/10.1111/1365-2664.14068>) · ISSN 0021-8901 · Fundort <https://doi.org/10.1111/1365-2664.14068>
   Hindernis: Bezahlschranke (Wiley, laut Crossref keine offene Lizenz). Wofür: Bildungsraten der Mikrohabitate je Baumart und Durchmesser.
@@ -1409,6 +1457,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Die Hefte von 2022 verweisen auf Vergleichswerte 2018/19 (Steckbrief ffk-gotha-2022-bodenfeuchte-september).
   Anmerkung: Eventuell bei ThüringenForst auf Anfrage erhältlich.
   Suche: `ThüringenForst Bodenfeuchte Monats-Information September 2018 FFK Gotha Chmara Böttcher` · Kennung: `ffk-gotha-bodenfeuchte-2018-2020`
+- **Thüringer Landesamt für Umwelt, Bergbau und Naturschutz (o. J.):** Subrosionskataster Thüringen (Erdfälle).
+  Hindernis: Zugang ungeklärt. Wofür: Zahl, Fläche und Wasserführung der Erdfälle bzw. Erdfallseen in Thüringen.
+  Nachweis: unbestätigt.
+  Anmerkung: Existenz nur aus einer Sekundärquelle erschlossen.
+  Suche: `Subrosionskataster Thüringen Erdfälle TLUBN` · Kennung: `tlubn-laufend-subrosionskataster`
 - **Thüringer Landesamt für Umwelt, Bergbau und Naturschutz (TLUBN) (2025):** Thüringer Landesbeitrag zum nationalen FFH-Bericht 2025 (Berichtszeitraum 2019–2024).
   Hindernis: Zugang ungeklärt. Wofür: Thüringer Fläche und Erhaltungszustand der Wald-LRT (z. B. 9180).
   Nachweis: unbestätigt.
@@ -1434,6 +1487,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Reihe in der DNB https://d-nb.info/017610109; Ausgabe als Broschüre „Waldzustandsbericht 1996 des Freistaates Thüringen“ in der Parlamentsdokumentation des Thüringer Landtags (Ausschussvorlage 2/804 vom 08.10.1996) verzeichnet, https://parldok.thueringer-landtag.de/ParlDok/.
   Anmerkung: Titel nach dem Vorlagentitel der Parlamentsdokumentation.
   Suche: `"Waldzustandsbericht 1996 des Freistaates Thüringen" Erfurt TMLNU` · Kennung: `tmlnu-1996-waldzustandsbericht-thueringen`
+- **Thüringer Ministerium für Landwirtschaft, Naturschutz und Umwelt; Thüringer Landesanstalt für Umwelt (1997):** Binnensalzstellen in Thüringen: Situation, Gefährdung und Schutz. Jena: Thüringer Landesanstalt für Umwelt, Abt. Naturschutz und Landschaftspflege. (Naturschutzreport, H. 12). S. 193 S.
+  DNB <https://d-nb.info/951463497>
+  Hindernis: nur gedruckt (Keine Online-Fassung gefunden; Bibliothek oder Fernleihe.). Wofür: Zahl, Fläche und Zustand der Thüringer Binnensalzstellen (LRT 1340*), für die Thüringen bundesweit besondere Verantwortung trägt (Eintrag offene-moore-und-suempfe, Abschnitt Binnensalzstellen).
+  Nachweis: verifiziert – DNB-Titelsatz IDN 951463497 über die SRU-Schnittstelle der DNB (abgerufen 21.12.2026).
+  Anmerkung: Bearbeiter laut Katalog nicht genannt; Stand 1997, daher nur als Ausgangslage.
+  Suche: `"Binnensalzstellen in Thüringen" Naturschutzreport 12 1997 Jena` · Kennung: `tlu-1997-binnensalzstellen-thueringen`
 - **Thüringer Umweltministerium bzw. TLUBN (o. J.):** Verwaltungsvorschrift, Erlass oder Leitfaden zur Abgrenzung von Gräben „von wasserwirtschaftlich untergeordneter Bedeutung“ (§ 1 Abs. 2 ThürWG).
   Hindernis: Zugang ungeklärt. Wofür: Entscheidet, ob ein Grabenverschluss im Wald ohne wasserrechtliches Verfahren möglich ist.
   Nachweis: unbestätigt.
@@ -1726,6 +1785,11 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Hindernis: frei, von Hand abrufbar (laut Europe PMC CC BY, aber kein PMC-Volltext; Verlagsseite und Repositorium der Universität Évora lieferten Abrufwerkzeugen keine PDF (HTTP 403 bzw. HTML)). Wofür: Anteil europäischer Schutzgebiete und Flächen, die sich für passives Rewilding eignen; Prüfung der Webinar-Angabe „rund 20 % der Schutzgebietsfläche“ (Faktencheck FC-N02).
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.cub.2024.07.045.
   Suche: `"Expanding European protected areas through rewilding" Araújo Alagador 2024 Current Biology` · Kennung: `araujo-2024-rewilding-schutzgebiete-europa`
+- **Arndt, Erik; Müller, Sarah; Ehrle, Antje; Gröger-Arndt, Helke; Willenberg, Arne; Döll, Franziska (2020):** Ersterfassung der makrozoobenthischen Fauna von Kalktuffquellen im Eichsfeld (Thüringen). *Veröffentlichungen des Naturkundemuseums Erfurt (VERNATE)* 39: 133–152.
+  freie Fassung <https://www.zobodat.at/pdf/Veroeff-Natmus-Erfurt_39_0133-0152.pdf>
+  Hindernis: frei, von Hand abrufbar (PDF bei zobodat.at hinter automatischer Bot-Prüfung (Anubis); von Hand im Browser frei abrufbar). Wofür: Einzige gefundene Thüringer Erhebung zu Kalktuffquellen (LRT 7220*): Zahl der untersuchten Quellen, Quellfauna, Gefährdung; für den Eintrag „Quellen und Quellfluren“ und den Quelltyp Kalktuffquelle in der Simulation.
+  Nachweis: teilweise bestätigt – Titel, Autoren, Band und Seiten nach Suchergebnis und Dateiname bei zobodat (https://www.zobodat.at/pdf/Veroeff-Natmus-Erfurt_39_0133-0152.pdf); Volltext nicht geöffnet.
+  Suche: `"Kalktuffquellen im Eichsfeld" Arndt 2020 Naturkundemuseum Erfurt 39` · Kennung: `arndt-2020-kalktuffquellen-eichsfeld`
 - **Bundesamt für Naturschutz (BfN) (2024):** FFH-Handbuch, Teilband 2: Wälder (Lebensraumtypen 9000).
   freie Fassung <https://www.bfn.de/sites/default/files/2024-05/FFH-Handbuch%20Teilband%202_9000_klein.pdf>
   Hindernis: frei, von Hand abrufbar (frei auf bfn.de). Wofür: Beschreibung und Bewertung der Wald-Lebensraumtypen in Deutschland.
@@ -1807,6 +1871,12 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: teilweise bestätigt – Statistiknummer 61231 aus dem Steckbrief destatis-2026-erzeugerpreise-holz der Wissensbasis; Beginn der Reihe nicht ermittelt.
   Anmerkung: Kurze Reihe ab 2015 ist bereits ausgewertet; gebraucht wird die Langreihe samt älterer Basisjahre.
   Suche: `GENESIS 61231-0001 Erzeugerpreisindex Rohholz Staatsforsten Jahre` · Kennung: `destatis-laufend-genesis-61231-holzpreise-lange-reihe`
+- **Thünen-Institut (2025):** Thünen Project Brief 2025/23 (Wirtschaftlichkeit von Karpfenteichbetrieben).
+  freie Fassung <https://www.thuenen.de/media/publikationen/project_brief/Project_brief_2025_23.pdf>
+  Hindernis: frei, von Hand abrufbar (Abruf lieferte HTTP 429 (Ratenbegrenzung), nicht wiederholt). Wofür: Aktuelle Kosten und Erlöse typischer Karpfenteichbetriebe in Ostdeutschland für das Teichmodul.
+  Nachweis: teilweise bestätigt – Dateiadresse auf thuenen.de.
+  Anmerkung: Genauer Titel und Autoren nicht ermittelt.
+  Suche: `Thünen Project brief 2025/23 Karpfen` · Kennung: `thuenen-2025-project-brief-karpfen`
 - **Thüringer Ministerium (oberste Forstbehörde) (2021):** Zweite Verwaltungsvorschrift zur Änderung der Verwaltungsvorschrift „Landeseinheitliche Kennzeichnung von Erholungswegen im Wald und in der freien Landschaft“.
   Fundort <https://www.dinmedia.de/en/administrative-provision/erholungswegkennzvvaendvv-th-2/350479286>
   Hindernis: frei, von Hand abrufbar (Thüringer Staatsanzeiger, Fundstelle nicht ermittelt). Wofür: Aktuelle Fassung der Kennzeichnungsregeln für Erholungswege.
@@ -1836,6 +1906,15 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: teilweise bestätigt – Lacerta-Bibliografie https://www.lacerta.de/AF/Bibliografie/BIB_17584.pdf.
   Anmerkung: Titel ist Arbeitstitel (Haupttitel nicht bestätigt). Enthält u. a. Beiträge zum Fadenmolch, zu Feuersalamander-Gewässern und zur Gefährdung durch den Klimawandel. Ob eine freie PDF-Fassung besteht, ist offen.
   Suche: `Naturschutzreport Heft 31 2025 Jena Amphibien Reptilien Thüringen` · Kennung: `ars-2025-naturschutzreport-31`
+- **Thüringer Landesamt für Umwelt, Bergbau und Naturschutz (o. J.):** Kartieranleitung der Offenland-Biotopkartierung Thüringen (OBK 2) mit Biotoptypenschlüssel und Kartierergebnissen nach Biotoptyp.
+  Hindernis: frei, von Hand abrufbar (Landesamtsseite mit Link11-Bot-Prüfung; nicht umgangen. Ob Kartieranleitung und Flächenstatistik je Biotoptyp öffentlich sind, ist ungeklärt.). Wofür: Getrennte Thüringer Flächen für Röhrichte, Großseggenriede, Nasswiesen, Kleinseggenriede und Moortypen sowie die amtlichen Erfassungsschwellen – ersetzt die zusammengefassten Werte im Lagebericht.
+  Nachweis: teilweise bestätigt – Lage der Natur in Thüringen 2024, S. 29 (Basisdurchgang 1996–2013, OBK 2 seit 2017; Steckbrief tmuen-2024-lage-der-natur-thueringen).
+  Anmerkung: Jahr und genauer Titel der aktuellen Kartieranleitung nicht ermittelt.
+  Suche: `Offenland-Biotopkartierung Thüringen OBK Kartieranleitung Biotoptypen TLUBN` · Kennung: `tlubn-offenland-biotopkartierung-kartieranleitung`
+- **Thüringer Landesamt für Umwelt, Bergbau und Naturschutz (2022):** Register der Thüringer Talsperren, Hochwasserrückhaltebecken und Stauteiche.
+  Hindernis: frei, von Hand abrufbar (tlubn.thueringen.de zeigt Link11-Bot-Prüfung; Pfad aus einer gekürzten Endnote erschlossen). Wofür: Stauraum, Fläche und Zweck aller Thüringer Talsperren und Stauteiche für die Objektart See/Talsperre.
+  Nachweis: teilweise bestätigt – Thüringer Landtag Drs. 7/6725, Antwort 10 (https://parldok.thueringer-landtag.de/ParlDok/dokument/89579/klassifizierung_von_stauanlagen_respektive_wasserwirtschaftlichen_anlagen_in_thueringen.pdf).
+  Suche: `Talsperrenregister ThuerWG 2022 TLUBN` · Kennung: `tlubn-2022-talsperrenregister`
 - **Thüringer Landesamt für Umwelt, Bergbau und Naturschutz (TLUBN) (o. J.):** Liste der FFH-Lebensraumtypen in Thüringen mit Flächenangaben (Wald-Lebensraumtypen).
   Hindernis: frei, von Hand abrufbar (TLUBN-PDF lieferte beim automatischen Abruf HTML statt PDF). Wofür: Flächen der Wald-Lebensraumtypen in Thüringen.
   Nachweis: unbestätigt.

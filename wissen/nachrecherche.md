@@ -894,3 +894,13 @@ Sechs Ereigniseinträge (Schneebruch 1980 und 1981, Nonne 1994–1996, Sturm und
 - **Noch zu tun:** Die sechs Kreiskennzahlen `geo-proj-*` zu Sommerniederschlag und heißen Tagen 2071–2100 auf „umstritten“ setzen; das berührt einen Parameter und geschieht mit der Anpassung der Module. Kreiswerte der Landessteckbriefe sind wegen der Nutzungsbedingungen der Quelle nur als Spannen wiedergegeben.
 - **Für die Module (Code unverändert):** drei Klimapfade je Naturraum-Gruppe und Jahrzehnt; Ereignistypen Nassschnee-Großbruch, Nonne an Fichte, mittelstarker Wintersturm.
 
+## Nach der Recherche zu Gewässern und Feuchtgebieten (21.12.2026)
+
+Elf Einträge unter `wasser-landschaft/` (Überblick mit Liste aller Flächenarten, Recht, Quellen, Bäche und kleine Flüsse, Tümpel und Altwasser, Teiche, Seen und Talsperren, Wasservögel und Jagd, Röhrichte, Feuchtwiesen, offene Moore), 50 Quellen, 162 Kennzahlen.
+
+- **Offen:** Fläche je Biotoptyp in Thüringen; Thüringer Erhaltungszustände der Gewässer-, Moor- und Feuchtwiesen-Lebensraumtypen; Vorkommen des Lebensraumtyps 3270; Fließgewässer-Typenkarte; Zahl der Quellen, Erdfall- und Abbaugewässer; Thüringer Beobachtungen zum Austrocknen von Tümpeln, Quellen und Mooren 2018–2022; Fördersätze je Hektar und Teichbaukosten; aktueller Wortlaut der Jagdzeitenverordnung und Änderungen des Fischereigesetzes nach 2014.
+- **Spielannahmen ohne Beleg:** Verlandungsraten (Tümpel im Verfahrenseintrag etwa 10 Jahre, im neuen Eintrag 10–20 Jahre; zu vereinheitlichen).
+- **Widersprüche in den Quellen:** Kormoranabschüsse (Drucksache 8/1334: 1.172 für 2023, 1.079 für 2024, gegen die Werte des Kormoranberichts); Zahl der Trinkwassertalsperren (6, 7 oder 8); Stauraum der Bleilochtalsperre (213 oder 215 Mio. m³).
+- **Streitpunkt:** Eigentum am Bachbett bei natürlichen Gewässern zweiter Ordnung (Gemeinde nach § 4 ThürWG, nicht ohne Weiteres der Waldbesitzer).
+- **Nur sekundär belegt:** Zahl der Erdfälle, Querbauwerke erster Ordnung, Zahl heimischer Fischarten, Torfmooswachstum.
+
