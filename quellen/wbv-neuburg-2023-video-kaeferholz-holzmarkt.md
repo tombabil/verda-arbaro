@@ -25,15 +25,15 @@ Ein Sprecher der Waldbesitzervereinigung Neuburg-Schrobenhausen (Oberbayern) wen
 
 ## Kernaussagen (eigene Worte, Zeitmarken nach Untertitelspur)
 
-- Im Spätsommer 2023 sei die Waldschutzlage im Landkreis, vor allem südlich der Donau, von akutem, massivem Borkenkäferbefall bestimmt; Fichtenbestände sollten mehrmals wöchentlich kontrolliert und befallene Bäume sofort geerntet werden (0:35–1:09).
+- Im Spätsommer 2023 sei die Waldschutzlage im Landkreis, vor allem südlich der Donau, von akutem, massivem Borkenkäferbefall bestimmt; Fichtenbestände sollten mehrmals wöchentlich kontrolliert und befallene Bäume sofort geerntet werden; auf der Fläche hinter dem Sprecher seien wenige Tage zuvor über 200 Fm Käferholz angefallen (im Video genannt) (0:00–1:09).
 - Alle regionalen Forstunternehmer seien im Einsatz; Urlaub, Krankheit und Maschinenausfälle verzögerten trotzdem die Aufarbeitung (1:09–1:43).
 - Befallenes Holz müsse aus dem Wald und mindestens 500 m vom nächsten Fichtenbestand entfernt gelagert werden (im Video genannt) (1:43).
 - Der Holzmarkt sei bayernweit vom Schadholz bestimmt; im August hätten Sägewerke wegen Betriebsurlaub und schwachem Absatz den Einschnitt gedrosselt, im September fließe das Holz wieder besser ab (2:48–3:21).
 - Für Käferholz der Güte 2+ gebe es „bis zu 60 €“ (im Video genannt, Stand September 2023, Bezugsgröße nicht genannt); mit der Lagerdauer sinke die Qualität und die Großsägewerke sortierten ab (3:21).
-- Frischholz solle derzeit nicht geschlagen werden, weil nur ein Teil der Abnehmer es kaufe und bezahle; die Abfuhr laufe kontingentiert und werde vom Sägewerk gesteuert (3:55–4:29).
-- Gesund schneiden, faules oder grobastiges Holz ins Brennholz, sonst werde die ganze Partie schlechter sortiert (4:29–5:03).
+- Frischholz solle derzeit nicht geschlagen werden, weil nur ein Teil der Abnehmer es kaufe und bezahle; die Abfuhr laufe kontingentiert und werde vom Sägewerk gesteuert. Wer nicht betroffen ist, könne mit der Vereinigung schon den Wintereinschlag planen und auszeichnen lassen (3:55–4:29; 5:38).
+- Aufgenommen würden Fichten-Fixlängen von 5,10 m, als Verschnittlänge 4,10 m; gesund schneiden, faules oder grobastiges Holz ins Brennholz, sonst werde die ganze Partie schlechter sortiert (4:29–5:03).
 - Nach dem Käfereinschlag bestehe eine Pflicht zur Wiederaufforstung; Laubholz und Lärche eigneten sich für die Herbstpflanzung. Wer Förderung will, müsse vorher den zuständigen staatlichen Förster einschalten, der kostenlos berate (6:44–7:51).
-- Nicht mehr benötigte Zäune abzubauen sei Pflicht des Waldbesitzers (11:10).
+- Nicht mehr benötigte Zäune abzubauen sei Pflicht des Waldbesitzers. Absterbende Eschen solle man jetzt bei trockenem Wetter markieren und im Winter entnehmen; der Brennholzpreis werde steigen (11:10; 11:45–12:55).
 - Abrechnungen verzögerten sich wegen verspäteter Werksmaße, einer Softwareumstellung und vieler Reklamationen bei Schadholz-Gutschriften (13:30–14:37).
 
 ## Grenzen
