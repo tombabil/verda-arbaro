@@ -4,7 +4,7 @@ thema: waldbau
 status: umstritten
 stand: 2026-12-21
 geltung: Mitteleuropa, Schwerpunkt Deutschland
-quellen: [mueller-kroehling-2014-eichenwaelder-ffh, droessler-2015-buchen-edellaubholz-hainich, droessler-2025-bergahorn-thueringen, hessenmoeller-2018-buchenplenterwald-thueringen, schall-2018-bewirtschaftung-biodiversitaet-buche, schall-2020-multidiversitaet-landschaft, lenk-kenk-2007-wachstum-plenterwald, lenk-kenk-2007-sorten-risiken-plenterwald, zingg-2011-warum-plentern, zingg-2012-ueberall-plentern, knoke-2010-dauerwald-oekonomie, brang-2014-close-to-nature-climate, schuetz-2002-silvicultural-tools, hanewinkel-2002-comparative-economic, heiri-2009-buchenreservate-dynamik, moeller-1921-dauerwaldwirtschaft]
+quellen: [mueller-kroehling-2014-eichenwaelder-ffh, droessler-2015-buchen-edellaubholz-hainich, droessler-2025-bergahorn-thueringen, hessenmoeller-2018-buchenplenterwald-thueringen, schall-2018-bewirtschaftung-biodiversitaet-buche, schall-2020-multidiversitaet-landschaft, lenk-kenk-2007-wachstum-plenterwald, lenk-kenk-2007-sorten-risiken-plenterwald, zingg-2011-warum-plentern, zingg-2012-ueberall-plentern, knoke-2010-dauerwald-oekonomie, brang-2014-close-to-nature-climate, schuetz-2002-silvicultural-tools, hanewinkel-2002-comparative-economic, heiri-2009-buchenreservate-dynamik, moeller-1921-dauerwaldwirtschaft, weber-1924-dauerwaldgedanke-erwiderung]
 ---
 
 # Kritik am Dauerwald- und Plenterkonzept
@@ -48,7 +48,7 @@ Die Zahlen stehen in den Einträgen `vertiefung-gleichgewicht-plenterwald`, `ver
 ### 4. Ist Plenterung "natürlich"?
 
 - **Kritik:** Plenterwälder sind von Menschen geschaffen und erhalten [zingg-2011-warum-plentern, Abschnitt "Naturnah heisst nicht natürlich"]. Plenterung ahmt kein natürliches Störungsregime nach, sondern regelt die Durchmesserverteilung der ganzen Baumpopulation und ist intensiv gesteuert [hessenmoeller-2018-buchenplenterwald-thueringen, S. 669, 678]. Müller-Kroehling fragt mit Vera (2000), warum intensive Kleinflächenpflege für Eichen "naturnah" heißen soll [mueller-kroehling-2014-eichenwaelder-ffh, S. 66].
-- **Historisch:** Möller selbst lehnte es ab, Dauerwald mit Plenterwald gleichzusetzen; sein Kern war die Stetigkeit des Waldes auf der ganzen Fläche ohne Kahlschlag [moeller-1921-dauerwaldwirtschaft, S. 8, 39].
+- **Historisch:** Möller selbst lehnte es ab, Dauerwald mit Plenterwald gleichzusetzen; sein Kern war die Stetigkeit des Waldes auf der ganzen Fläche ohne Kahlschlag [moeller-1921-dauerwaldwirtschaft, S. 8, 39]. Die Frage, ob sich die Forstwirtschaft nach der Natur oder nach dem menschlichen Ziel richten soll, war schon 1923/24 strittig: Weber warf der Dauerwaldbewegung vor, die Anpassung an die Natur vom Mittel zum Selbstzweck zu machen und Begriffe wie „Bedürfnis des Waldes“ einzuführen, über die man nichts wissen könne; ein Wald mit nachhaltig größtmöglicher Holzerzeugung sei keine Rückkehr zu einem natürlichen Zustand, sondern eine bewusst angestrebte Verbindung von Natur- und Kulturwald [weber-1924-dauerwaldgedanke-erwiderung, S. 17, 19, 23].
 - **Gegenposition:** Zingg nennt die "biologische Automation" typisch für die Plenterung; sie funktioniere nur nahe am Gleichgewicht [zingg-2011-warum-plentern, Einleitung]. Knoke verweist auf Selbsterneuerung und Selbstregulierung sowie Stabilität als ökonomischen Vorteil [knoke-2010-dauerwald-oekonomie, S. 31–32].
 
 ### 5. Gleichgewicht schwer zu halten
@@ -74,6 +74,6 @@ Die Zahlen stehen in den Einträgen `vertiefung-gleichgewicht-plenterwald`, `ver
 
 ## Offene Fragen
 
-- Die historische Analyse von U. E. Schmidt (2009, "Wie erfolgreich war das Dauerwaldkonzept bislang", Schweiz. Z. Forstwes. 160, Heft 6) und die Originalschriften zum Dauerwaldbegriff wurden nicht gelesen.
+- Die historische Analyse von U. E. Schmidt (2009, "Wie erfolgreich war das Dauerwaldkonzept bislang", Schweiz. Z. Forstwes. 160, Heft 6) wurde nicht gelesen. Die Originalschriften zum Dauerwaldbegriff sind inzwischen teilweise gelesen (moeller-1921-dauerwaldwirtschaft, moeller-1922-dauerwaldgedanke, dazu die Gegenschrift weber-1924-dauerwaldgedanke-erwiderung); Webers erste Kritik und die Entgegnungen von Krug und Hausrath (1923) fehlen.
 - ~~Brang et al. (2014, Forestry 87: 492–503) zur Eignung naturnahen Waldbaus im Klimawandel konnte nicht geöffnet werden.~~ Erledigt 21.12.2026: frei zugänglich (CC BY 4.0), gelesen, Steckbrief brang-2014-close-to-nature-climate, oben eingearbeitet.
 - Petritan et al. (2009) zum Lichtbedarf von Buche, Bergahorn und Esche: inzwischen als Steckbrief petritan-2009-buche-ahorn-esche-licht vorhanden und in `licht-und-verjuengung-unter-buchenschirm.md` ausgewertet (Ahorn und Esche erst über etwa 20 % Licht im Vorteil); hier noch nicht eingearbeitet.

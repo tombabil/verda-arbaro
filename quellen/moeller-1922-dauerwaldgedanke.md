@@ -74,6 +74,6 @@ Das ist Möllers eigene Begründung des Dauerwalds und damit die Primärquelle f
 ## Grenzen
 
 - Die Ertragszahlen für Bärenthoren sind Möllers eigene Auswertung eines Betriebswerks. Die Bonitierung von 1913 nach anderen Maßstäben als 1884 und der Vergleich mit Ertragstafeln waren schon damals strittig (S. 44–47).
-- Das Buch ist eine Streitschrift. Die Gegenseite wird referiert, aber nicht ausgewogen dargestellt. Weber 1924 („Der Dauerwaldgedanke Möllers: Eine Erwiderung“, DOI 10.1007/BF02391471) wurde nicht gelesen.
+- Das Buch ist eine Streitschrift. Die Gegenseite wird referiert, aber nicht ausgewogen dargestellt. Eine zeitgenössische Gegenposition aus forstökonomischer Sicht steht in weber-1924-dauerwaldgedanke-erwiderung; sie ist reine Begriffs- und Grundsatzkritik und äußert sich nicht zu Bärenthoren und den Ertragszahlen. Weber gibt Möllers Ziel als „größtmögliche Holzerzeugung“ wieder (dort S. 17, 23), Möller schreibt hier S. 25 „nachhaltig größtmögliche Holzwerterzeugung“.
 - Die Texterkennung der Frakturschrift kann einzelne Ziffern verfälschen. Die Zahlen der Tabelle auf S. 43 wurden deshalb am Seitenbild abgelesen.
 - Der Text ist von 1922. Klimawandel, heutige Wilddichten und heutige Holzmärkte kommen darin nicht vor.
