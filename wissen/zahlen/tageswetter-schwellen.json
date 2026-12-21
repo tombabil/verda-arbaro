@@ -1,0 +1,2071 @@
+[
+  {
+    "id": "tw-wbi-streufeuchte-zuendung-unwahrscheinlich",
+    "groesse": "WBI: Streufeuchte, oberhalb der ein Zünderfolg sehr unwahrscheinlich ist",
+    "wert": 35,
+    "einheit": "% des Trockengewichts",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland (Modell DWD)",
+    "quelle": "dwd-2026-wbi-dokumentation",
+    "fundstelle": "Erläuterungen, Abschnitt Bodenauflage",
+    "status": "belegt",
+    "anmerkung": "Faustregel des DWD; gleichlautend in der Fassung 2014 [dwd-2014-kurzbeschreibung-wbi, S. 1]"
+  },
+  {
+    "id": "tw-wbi-streufeuchte-extrem-zuendfaehig",
+    "groesse": "WBI: Streufeuchte, unterhalb der die Streu als extrem zündfähig gilt",
+    "wert": 9,
+    "einheit": "% des Trockengewichts",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland (Modell DWD)",
+    "quelle": "dwd-2026-wbi-dokumentation",
+    "fundstelle": "Erläuterungen, Abschnitt Bodenauflage",
+    "status": "belegt"
+  },
+  {
+    "id": "tw-wbi-streu-maxfeuchte-kiefer",
+    "groesse": "WBI: maximale Streufeuchte, Gefährdungsregion Kiefernwald (Streuschicht 1,2 cm)",
+    "wert": 250,
+    "einheit": "% des Trockengewichts",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland (Modell DWD)",
+    "quelle": "dwd-2026-wbi-dokumentation",
+    "fundstelle": "Erläuterungen, Abschnitt Bodenauflage",
+    "status": "belegt"
+  },
+  {
+    "id": "tw-wbi-streu-maxfeuchte-mischwald",
+    "groesse": "WBI: maximale Streufeuchte, Gefährdungsregion Mischwald (Streuschicht 3,5 cm)",
+    "wert": 350,
+    "einheit": "% des Trockengewichts",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland (Modell DWD)",
+    "quelle": "dwd-2026-wbi-dokumentation",
+    "fundstelle": "Erläuterungen, Abschnitt Bodenauflage",
+    "status": "belegt"
+  },
+  {
+    "id": "tw-wbi-streu-maxfeuchte-laubwald",
+    "groesse": "WBI: maximale Streufeuchte, Gefährdungsregion Laubwald (Streuschicht 4,5 cm)",
+    "wert": 450,
+    "einheit": "% des Trockengewichts",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland (Modell DWD)",
+    "quelle": "dwd-2026-wbi-dokumentation",
+    "fundstelle": "Erläuterungen, Abschnitt Bodenauflage",
+    "status": "belegt"
+  },
+  {
+    "id": "tw-wbi-wurzelraum-modell",
+    "groesse": "WBI: durchwurzelter Bodenraum im Modell ab 2026 (vorher 60 cm)",
+    "wert": 140,
+    "einheit": "cm",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland (Modell DWD)",
+    "quelle": "dwd-2026-wbi-dokumentation",
+    "fundstelle": "Erläuterungen, Abschnitt Bodenfeuchte",
+    "status": "belegt"
+  },
+  {
+    "id": "tw-wbi-relfeuchte-orientierung-2026",
+    "groesse": "WBI: relative Luftfeuchte, deren Unterschreiten auf hohe Waldbrandgefahr hindeutet (Orientierungslinie)",
+    "wert": 30,
+    "einheit": "%",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland (Beispiel Lindenberg)",
+    "quelle": "dwd-2026-wbi-dokumentation",
+    "fundstelle": "Erläuterungen, Abschnitt Modellverhalten, Abb. 1",
+    "status": "belegt",
+    "anmerkung": "Fassung 2014 nannte 40 % als Daumenwert [dwd-2014-kurzbeschreibung-wbi, S. 3, Abb. 1]"
+  },
+  {
+    "id": "tw-wbi-relfeuchte-daumenwert-2014",
+    "groesse": "WBI-Fassung 2014: relative Luftfeuchte als Daumenwert für hohe Waldbrandgefahr",
+    "wert": 40,
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Deutschland (Beispiel Braunschweig)",
+    "quelle": "dwd-2014-kurzbeschreibung-wbi",
+    "fundstelle": "S. 3, Abb. 1",
+    "status": "belegt",
+    "anmerkung": "überholt durch 30 % in der Fassung 2026"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-jena-1961-1990",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 1961–1990",
+    "wert": 29.6,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 1990,
+    "geltung": "Thüringen, Station Jena Sternwarte (155 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-jena-1991-2020",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 1991–2020",
+    "wert": 37.9,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, Station Jena Sternwarte (155 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-jena-2011-2025",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 2011–2025",
+    "wert": 49.4,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, Station Jena Sternwarte (155 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-gera-1961-1990",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 1961–1990",
+    "wert": 19.5,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 1990,
+    "geltung": "Thüringen, Station Gera-Leumnitz (311 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-gera-1991-2020",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 1991–2020",
+    "wert": 31.4,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, Station Gera-Leumnitz (311 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-gera-2011-2025",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 2011–2025",
+    "wert": 37.5,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, Station Gera-Leumnitz (311 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-artern-1961-1990",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 1961–1990",
+    "wert": 15.3,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 1990,
+    "geltung": "Thüringen, Station Artern (164 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-artern-1991-2020",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 1991–2020",
+    "wert": 18.6,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, Station Artern (164 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-artern-2011-2025",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 2011–2025",
+    "wert": 21.3,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, Station Artern (164 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-erfurt-1961-1990",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 1961–1990",
+    "wert": 6.7,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 1990,
+    "geltung": "Thüringen, Station Erfurt-Weimar (317 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-erfurt-1991-2020",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 1991–2020",
+    "wert": 10.6,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, Station Erfurt-Weimar (317 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-erfurt-2011-2025",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 2011–2025",
+    "wert": 15.3,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, Station Erfurt-Weimar (317 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-leinefelde-1961-1990",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 1961–1990",
+    "wert": 4.4,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 1990,
+    "geltung": "Thüringen, Station Leinefelde (356 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-leinefelde-1991-2020",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 1991–2020",
+    "wert": 4.7,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, Station Leinefelde (356 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-leinefelde-2011-2025",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 2011–2025",
+    "wert": 6.5,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, Station Leinefelde (356 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-schwarzburg-1991-2020",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 1991–2020",
+    "wert": 26.3,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, Station Schwarzburg (277 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-schwarzburg-2011-2025",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 2011–2025",
+    "wert": 39.2,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, Station Schwarzburg (277 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-schleiz-1991-2020",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 1991–2020",
+    "wert": 25.7,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, Station Schleiz (501 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-schleiz-2011-2025",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 2011–2025",
+    "wert": 33.5,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, Station Schleiz (501 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-lobenstein-1991-2020",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 1991–2020",
+    "wert": 17.6,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, Station Bad Lobenstein (496 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-lobenstein-2011-2025",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 2011–2025",
+    "wert": 27.2,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, Station Bad Lobenstein (496 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-dachwig-1991-2020",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 1991–2020",
+    "wert": 14.0,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, Station Dachwig (170 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-dachwig-2011-2025",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 2011–2025",
+    "wert": 18.7,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, Station Dachwig (170 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-meiningen-1991-2020",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 1991–2020",
+    "wert": 6.5,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, Station Meiningen (450 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-meiningen-2011-2025",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 2011–2025",
+    "wert": 7.1,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, Station Meiningen (450 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-martinroda-1991-2020",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 1991–2020",
+    "wert": 5.4,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, Station Martinroda (429 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-martinroda-2011-2025",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 2011–2025",
+    "wert": 10.7,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, Station Martinroda (429 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-schmuecke-1991-2020",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 1991–2020",
+    "wert": 0.9,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, Station Schmücke (938 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-schmuecke-2011-2025",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 2011–2025",
+    "wert": 1.6,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, Station Schmücke (938 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-inselsberg-1991-2020",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 1991–2020",
+    "wert": 0.7,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, Station Kleiner Inselsberg (732 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-inselsberg-2011-2025",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 2011–2025",
+    "wert": 1.1,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, Station Kleiner Inselsberg (732 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-neuhaus-1991-2020",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 1991–2020",
+    "wert": 0.6,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, Station Neuhaus am Rennweg (845 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge4-tage-neuhaus-2011-2025",
+    "groesse": "Tage je Jahr mit WBI-Stufe 4 oder 5, Mittel 2011–2025",
+    "wert": 1.3,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, Station Neuhaus am Rennweg (845 m)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus der Nachberechnung mit dem Modell 2026 (keine damals ausgegebenen Stufen); Jahre mit mindestens 360 gültigen Tagen"
+  },
+  {
+    "id": "tw-wbi-ge5-tage-gera-1991-2020",
+    "groesse": "Tage je Jahr mit WBI-Stufe 5, Mittel 1991–2020",
+    "wert": 4.5,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, Station Gera-Leumnitz",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung; Kammlagen (Schmücke, Neuhaus, Inselsberg) 0"
+  },
+  {
+    "id": "tw-wbi-ge5-tage-jena-1991-2020",
+    "groesse": "Tage je Jahr mit WBI-Stufe 5, Mittel 1991–2020",
+    "wert": 3.9,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, Station Jena Sternwarte",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung; Kammlagen (Schmücke, Neuhaus, Inselsberg) 0"
+  },
+  {
+    "id": "tw-wbi-ge5-tage-schleiz-1991-2020",
+    "groesse": "Tage je Jahr mit WBI-Stufe 5, Mittel 1991–2020",
+    "wert": 2.6,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, Station Schleiz",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung; Kammlagen (Schmücke, Neuhaus, Inselsberg) 0"
+  },
+  {
+    "id": "tw-wbi-ge5-tage-schwarzburg-1991-2020",
+    "groesse": "Tage je Jahr mit WBI-Stufe 5, Mittel 1991–2020",
+    "wert": 2.1,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, Station Schwarzburg",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung; Kammlagen (Schmücke, Neuhaus, Inselsberg) 0"
+  },
+  {
+    "id": "tw-wbi-ge5-tage-erfurt-1991-2020",
+    "groesse": "Tage je Jahr mit WBI-Stufe 5, Mittel 1991–2020",
+    "wert": 0.6,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, Station Erfurt-Weimar",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung; Kammlagen (Schmücke, Neuhaus, Inselsberg) 0"
+  },
+  {
+    "id": "tw-wbi-ge4-max-jahr-th",
+    "groesse": "Höchste Zahl Tage mit WBI ≥ 4 in einem Jahr an Thüringer Stationen",
+    "wert": 86,
+    "einheit": "Tage",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen (Starkenberg-Tegkwitz 86, Jena 85, beide 2018)",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdateien, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung; Reihen ab 1961 bzw. kürzer"
+  },
+  {
+    "id": "tw-wbi-ge4-monate-gera-maerz-oktober",
+    "groesse": "Tage mit WBI ≥ 4 je Monat, Gera-Leumnitz, Mittel 1991–2020 (März bis Oktober)",
+    "spanne": [
+      1.1,
+      6.0
+    ],
+    "einheit": "Tage/Monat",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, Station Gera-Leumnitz",
+    "quelle": "dwd-2026-wbi-nachberechnung",
+    "fundstelle": "Stationsdatei historical v2-3--0, eigene Zählung",
+    "status": "belegt",
+    "anmerkung": "März 1,5; April 3,8; Mai 5,1; Juni 4,3; Juli 5,7; August 6,0; September 2,8; Oktober 1,1; November bis Februar zusammen 1,2"
+  },
+  {
+    "id": "tw-fwi-hoch-tage-artern-1961-1990",
+    "groesse": "Tage mit hoher Waldbrandgefahr (FWI-Stufen 4+5, März–Oktober), Mittel 1961–1990",
+    "wert": 35,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 1990,
+    "geltung": "Artern (Kyffhäuser, Thüringen), Ersatzstation für Südharz/südliches Sachsen-Anhalt",
+    "quelle": "lau-2026-indikator-e3-waldbrandgefaehrdung",
+    "fundstelle": "S. 4, Tabelle",
+    "status": "belegt",
+    "anmerkung": "kanadischer FWI mit Landeszonierung Sachsen-Anhalt, nicht WBI"
+  },
+  {
+    "id": "tw-fwi-hoch-tage-artern-2001-2025",
+    "groesse": "Tage mit hoher Waldbrandgefahr (FWI-Stufen 4+5, März–Oktober), Mittel 2001–2025",
+    "wert": 50,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Artern (Kyffhäuser, Thüringen)",
+    "quelle": "lau-2026-indikator-e3-waldbrandgefaehrdung",
+    "fundstelle": "S. 4, Tabelle",
+    "status": "belegt",
+    "anmerkung": "kanadischer FWI; WBI-Nachberechnung derselben Station 2011–2025: 21,3"
+  },
+  {
+    "id": "tw-fwi-hoch-tage-brocken-2001-2025",
+    "groesse": "Tage mit hoher Waldbrandgefahr (FWI-Stufen 4+5), Mittel 2001–2025 (1961–1990: 5)",
+    "wert": 8,
+    "einheit": "Tage/Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Brocken (Harz, obere Lagen)",
+    "quelle": "lau-2026-indikator-e3-waldbrandgefaehrdung",
+    "fundstelle": "S. 4, Tabelle",
+    "status": "belegt"
+  },
+  {
+    "id": "tw-feuerverbot-ab-wbi-stufe-th",
+    "groesse": "Waldbrandgefahrenstufe, ab der Feuer im Wald generell verboten ist (auch genehmigte Ausnahmen) und Grillplätze gesperrt werden können",
+    "wert": 4,
+    "einheit": "Stufe",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thueringenforst-2026-waldbrandgefahrenstufenkarte",
+    "fundstelle": "Abschnitte Stufenerläuterung und Wichtiger Hinweis zur Genehmigung",
+    "status": "belegt",
+    "anmerkung": "Information der Landesforstanstalt, keine Rechtsberatung"
+  },
+  {
+    "id": "tw-waldsperrung-ab-wbi-stufe-th",
+    "groesse": "Waldbrandgefahrenstufe, ab der extrem gefährdete Waldgebiete flächig gesperrt werden können",
+    "wert": 5,
+    "einheit": "Stufe",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thueringenforst-2026-waldbrandgefahrenstufenkarte",
+    "fundstelle": "Abschnitt Maßnahmen der Forstämter bei Waldbrandgefahr",
+    "status": "belegt",
+    "anmerkung": "Grundlage nach Seite § 12 Abs. 6 i. V. m. § 6 Abs. 8 ThürWaldG"
+  },
+  {
+    "id": "tw-wbi-karte-saison-th",
+    "groesse": "Ausgabezeitraum der Thüringer Waldbrandgefahrenstufenkarte (Monate März bis Oktober)",
+    "spanne": [
+      3,
+      10
+    ],
+    "einheit": "Monate",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "thueringenforst-2026-waldbrandgefahrenstufenkarte",
+    "fundstelle": "Einleitung",
+    "status": "belegt",
+    "anmerkung": "DWD gibt den WBI seit 2026 in der Regel ganzjährig aus [dwd-2026-wbi-dokumentation, Produktdokumentation, Verfügbarkeit]"
+  },
+  {
+    "id": "tw-spaetfrost-lt50-blattaustritt-laubbaum",
+    "groesse": "LT50 junger Blätter beim Blattaustritt, Spanne über acht Laubbaumarten (Vogelkirsche −8,5 bis Esche −3,2)",
+    "spanne": [
+      -8.5,
+      -3.2
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2012,
+    "geltung": "Schweizer Alpen, Höhengrenze der Arten",
+    "quelle": "lenz-2015-dissertation-frostresistenz",
+    "fundstelle": "PDF-S. 32",
+    "status": "belegt",
+    "anmerkung": "Zweigproben, Frostkammer; CC BY-NC-ND, Einzelwerte"
+  },
+  {
+    "id": "tw-spaetfrost-lt50-buche-austrieb",
+    "groesse": "LT50 austreibender Blätter der Rotbuche",
+    "wert": -4.8,
+    "einheit": "°C",
+    "bezugsjahr": 2012,
+    "geltung": "Schweizer Alpen",
+    "quelle": "lenz-2015-dissertation-frostresistenz",
+    "fundstelle": "PDF-S. 65",
+    "status": "belegt",
+    "anmerkung": "Tiefstwerte von −5,1/−5,3 °C im Austrieb 2012 verursachten wohl keinen Schaden"
+  },
+  {
+    "id": "tw-spaetfrost-lt50-esche-blattaustritt",
+    "groesse": "LT50 junger Blätter der Esche beim Blattaustritt",
+    "wert": -3.2,
+    "einheit": "°C",
+    "bezugsjahr": 2012,
+    "geltung": "Schweizer Alpen",
+    "quelle": "lenz-2015-dissertation-frostresistenz",
+    "fundstelle": "PDF-S. 32",
+    "status": "belegt"
+  },
+  {
+    "id": "tw-spaetfrost-lt50-knospenaufbruch-spaetaustreiber",
+    "groesse": "LT50 beim Knospenaufbruch, spät austreibende Laubbaumarten (u. a. Buche, Traubeneiche, Esche, Bergahorn): höher als",
+    "wert": -6,
+    "einheit": "°C",
+    "bezugsjahr": 2012,
+    "geltung": "Schweizer Alpen",
+    "quelle": "lenz-2015-dissertation-frostresistenz",
+    "fundstelle": "PDF-S. 32",
+    "status": "belegt",
+    "anmerkung": "früh austreibende Arten (Vogelkirsche, Eberesche, Mehlbeere) unter −9,6 °C"
+  },
+  {
+    "id": "tw-frost-lt50-sommerblatt-laubbaum",
+    "groesse": "LT50 ausgereifter Blätter im Sommer, acht Laubbaumarten",
+    "spanne": [
+      -7,
+      -4
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2012,
+    "geltung": "Schweizer Alpen",
+    "quelle": "lenz-2015-dissertation-frostresistenz",
+    "fundstelle": "PDF-S. 40",
+    "status": "belegt"
+  },
+  {
+    "id": "tw-frost-lt50-winter-buche",
+    "groesse": "LT50 der Knospen im Winter, Rotbuche",
+    "wert": -21,
+    "einheit": "°C",
+    "bezugsjahr": 2012,
+    "geltung": "Schweizer Alpen",
+    "quelle": "lenz-2015-dissertation-frostresistenz",
+    "fundstelle": "PDF-S. 31",
+    "status": "belegt",
+    "anmerkung": "Eberesche −42 °C"
+  },
+  {
+    "id": "tw-spaetfrost-sicherheitsmarge-laubbaum",
+    "groesse": "Mittlere Sicherheitsmarge (Tagesminimum minus LT50) im Austrieb an der Höhengrenze, 1931–2011",
+    "spanne": [
+      6.7,
+      8.2
+    ],
+    "einheit": "K",
+    "bezugsjahr": 2011,
+    "geltung": "Schweizer Alpen",
+    "quelle": "lenz-2015-dissertation-frostresistenz",
+    "fundstelle": "PDF-S. 32",
+    "status": "belegt",
+    "anmerkung": "Esche 5,6 K; schädigende Fröste in unter 5 % der Jahre, Vogelkirsche/Esche 10–12 %"
+  },
+  {
+    "id": "tw-wiederbelaubung-nach-spaetfrost",
+    "groesse": "Dauer der Wiederbelaubung nach großflächigem Spätfrost (Nordamerika 2007)",
+    "spanne": [
+      16,
+      34
+    ],
+    "einheit": "Tage",
+    "bezugsjahr": 2007,
+    "geltung": "Nordamerika",
+    "quelle": "vitasse-2014-frostresistenz-phaenologie",
+    "fundstelle": "S. 7",
+    "status": "belegt",
+    "anmerkung": "meist unvollständige Wiederbelaubung"
+  },
+  {
+    "id": "tw-schnee-akkumulation-temperatur",
+    "groesse": "Lufttemperatur, bei der sich Schnee rasch und gleichmäßig auf Kronen ansammelt",
+    "spanne": [
+      -3,
+      0.6
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 1997,
+    "geltung": "Nordeuropa (Übersicht)",
+    "quelle": "nykaenen-1997-schneeschaeden",
+    "fundstelle": "S. 197 Abb. 1; S. 198",
+    "status": "belegt",
+    "anmerkung": "zusätzlich Wind unter 9 m/s; weiter gefasst +3 bis −5 °C nach anderen Autoren"
+  },
+  {
+    "id": "tw-schnee-wind-abwurf",
+    "groesse": "Windgeschwindigkeit, ab der lose aufliegender Schnee von den Kronen geweht wird",
+    "wert": 9,
+    "einheit": "m/s",
+    "bezugsjahr": 1997,
+    "geltung": "Nordeuropa (Übersicht)",
+    "quelle": "nykaenen-1997-schneeschaeden",
+    "fundstelle": "S. 198",
+    "status": "belegt"
+  },
+  {
+    "id": "tw-schnee-schneefall-risiko-5-tage",
+    "groesse": "Schneefallmenge in 5 Tagen, ab der bei passender Temperatur mäßiger bis schwerer Schneeschaden droht",
+    "spanne": [
+      20,
+      60
+    ],
+    "einheit": "cm in 5 Tagen",
+    "bezugsjahr": 1997,
+    "geltung": "Nordeuropa (Übersicht, nach Solantie 1994)",
+    "quelle": "nykaenen-1997-schneeschaeden",
+    "fundstelle": "S. 197, Abb. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "tw-schnee-niederschlag-maessig",
+    "groesse": "Niederschlag (Schneeereignis) als Grenze für geringe bis mäßige Schneeschäden",
+    "wert": 40,
+    "einheit": "mm",
+    "bezugsjahr": 1997,
+    "geltung": "Nordeuropa",
+    "quelle": "nykaenen-1997-schneeschaeden",
+    "fundstelle": "S. 197, Abb. 1",
+    "status": "belegt",
+    "anmerkung": "schwere Schäden ab über 60 mm"
+  },
+  {
+    "id": "tw-schnee-niederschlag-schwer",
+    "groesse": "Niederschlag (Schneeereignis), ab dem schwere Schneeschäden drohen",
+    "wert": 60,
+    "einheit": "mm",
+    "bezugsjahr": 1997,
+    "geltung": "Nordeuropa",
+    "quelle": "nykaenen-1997-schneeschaeden",
+    "fundstelle": "S. 197, Abb. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "tw-schneelast-schaden-nadelholz",
+    "groesse": "Schneelast, ab der Nadelbäume geschädigt werden (entspricht etwa 50 cm Schneefall)",
+    "wert": 50,
+    "einheit": "kg/m²",
+    "bezugsjahr": 1997,
+    "geltung": "Europa (Übersicht, grobe Schätzung)",
+    "quelle": "nykaenen-1997-schneeschaeden",
+    "fundstelle": "S. 198",
+    "status": "schaetzung",
+    "anmerkung": "nach Rottmann 1985 u. a.; stark abhängig von Art, Alter, Größe"
+  },
+  {
+    "id": "tw-schneelast-schaden-laubholz",
+    "groesse": "Schneelast, unter der Laubbäume bereits geschädigt werden können",
+    "wert": 25,
+    "einheit": "kg/m²",
+    "bezugsjahr": 1997,
+    "geltung": "Europa (Übersicht, grobe Schätzung)",
+    "quelle": "nykaenen-1997-schneeschaeden",
+    "fundstelle": "S. 198",
+    "status": "schaetzung"
+  },
+  {
+    "id": "tw-schneelast-bruch-rand-kiefer-fichte",
+    "groesse": "Modellierte Schneelast für Stammbruch am Bestandesrand, Kiefer und Fichte 12 m hoch, Schlankheit 1:120 (Birke nicht)",
+    "wert": 60,
+    "einheit": "kg/m²",
+    "bezugsjahr": 1997,
+    "geltung": "Finnland (Modell Peltola et al. 1997)",
+    "quelle": "nykaenen-1997-schneeschaeden",
+    "fundstelle": "S. 198, Abb. 2",
+    "status": "belegt",
+    "anmerkung": "mit 8 m/s Wind über dem Kronendach"
+  },
+  {
+    "id": "tw-schnee-abgleiten-temperatur",
+    "groesse": "Temperatur, die drei Stunden überschritten Schnee von den Kronen abgleiten lässt und Schaden mindert",
+    "wert": 0.6,
+    "einheit": "°C",
+    "bezugsjahr": 1997,
+    "geltung": "Nordeuropa",
+    "quelle": "nykaenen-1997-schneeschaeden",
+    "fundstelle": "S. 198",
+    "status": "belegt"
+  },
+  {
+    "id": "tw-raureif-eis-lastzuschlag",
+    "groesse": "Zusätzliche Kronenlast durch Raureif bzw. Eis aus Regen- und Nebeltropfen bei Frost",
+    "spanne": [
+      50,
+      60
+    ],
+    "einheit": "%",
+    "bezugsjahr": 1997,
+    "geltung": "Europa (Übersicht)",
+    "quelle": "nykaenen-1997-schneeschaeden",
+    "fundstelle": "S. 198",
+    "status": "belegt",
+    "anmerkung": "Eisregen: bis 10 cm Eis bei 18–26 m/s berichtet"
+  },
+  {
+    "id": "tw-nassschnee-last-sturm-pyry",
+    "groesse": "Nassschneelast auf den Kronen im Schadsturm Pyry 2001 (30 cm Nassschnee an einem Tag, Tagesmittel um 0 °C)",
+    "wert": 30,
+    "einheit": "kg/m² Kronenfläche",
+    "bezugsjahr": 2001,
+    "geltung": "Westfinnland",
+    "quelle": "zubizarreta-2012-wind-schnee-hwind",
+    "fundstelle": "S. 183–184",
+    "status": "belegt",
+    "anmerkung": "Mittelwind nur 8–13 m/s, dennoch 70 % des Schadens dreier Stürme"
+  },
+  {
+    "id": "tw-schneelast-plus-wind-bruch",
+    "groesse": "Schneelast, die zusammen mit relativ geringem Wind das Bruchrisiko erhöht (frühere Studien)",
+    "spanne": [
+      20,
+      40
+    ],
+    "einheit": "kg/m²",
+    "bezugsjahr": 2012,
+    "geltung": "boreal (Finnland)",
+    "quelle": "zubizarreta-2012-wind-schnee-hwind",
+    "fundstelle": "S. 191–192",
+    "status": "belegt"
+  },
+  {
+    "id": "tw-cws-hwind-fichte-rand",
+    "groesse": "Modellierte kritische Windgeschwindigkeit (10-min-Mittel, 10 m) für entwurzelte Fichten am offenen Bestandesrand (HWIND)",
+    "spanne": [
+      9,
+      21
+    ],
+    "einheit": "m/s",
+    "bezugsjahr": 2012,
+    "geltung": "Westfinnland, 3 Stürme",
+    "quelle": "zubizarreta-2012-wind-schnee-hwind",
+    "fundstelle": "S. 188, Tab. 4",
+    "status": "belegt",
+    "anmerkung": "wenige Bäume; Kiefer 6–33 m/s; schlanke Bäume niedriger"
+  },
+  {
+    "id": "tw-dwd-warn-starker-schneefall-24h-tiefland",
+    "groesse": "DWD-Warnschwelle „starker Schneefall“ in Lagen bis 800 m, 24 Stunden",
+    "spanne": [
+      30,
+      40
+    ],
+    "einheit": "cm",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "dwd-2026-warnkriterien",
+    "fundstelle": "Abschnitt Schneefall",
+    "status": "belegt",
+    "anmerkung": "über 800 m: 40–60 cm; extrem über 40 cm (bis 800 m)"
+  },
+  {
+    "id": "tw-bft10-schwerer-sturm",
+    "groesse": "Beaufort 10 (schwerer Sturm), mittlere Windgeschwindigkeit in 10 m; „Wind bricht Bäume“",
+    "spanne": [
+      24.5,
+      28.4
+    ],
+    "einheit": "m/s",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland (Binnenland)",
+    "quelle": "dwd-2026-lexikon-beaufort",
+    "fundstelle": "Tabelle Beaufort-Skala",
+    "status": "belegt",
+    "anmerkung": "89–102 km/h"
+  },
+  {
+    "id": "tw-bft11-orkanartiger-sturm",
+    "groesse": "Beaufort 11 (orkanartiger Sturm), mittlere Windgeschwindigkeit in 10 m; „Wind entwurzelt Bäume“",
+    "spanne": [
+      28.5,
+      32.6
+    ],
+    "einheit": "m/s",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland (Binnenland)",
+    "quelle": "dwd-2026-lexikon-beaufort",
+    "fundstelle": "Tabelle Beaufort-Skala",
+    "status": "belegt",
+    "anmerkung": "103–117 km/h"
+  },
+  {
+    "id": "tw-bft12-orkan",
+    "groesse": "Beaufort 12 (Orkan), mittlere Windgeschwindigkeit in 10 m, ab",
+    "wert": 32.7,
+    "einheit": "m/s",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "dwd-2026-lexikon-beaufort",
+    "fundstelle": "Tabelle Beaufort-Skala",
+    "status": "belegt",
+    "anmerkung": "ab 118 km/h; schwere Verwüstungen"
+  },
+  {
+    "id": "tw-dwd-warn-sturmboeen",
+    "groesse": "DWD-Warnschwelle Sturmböen (8–9 Bft)",
+    "spanne": [
+      18,
+      24
+    ],
+    "einheit": "m/s",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland, 10 m über freiem Gelände",
+    "quelle": "dwd-2026-warnkriterien",
+    "fundstelle": "Abschnitt Windböen",
+    "status": "belegt",
+    "anmerkung": "65–89 km/h"
+  },
+  {
+    "id": "tw-dwd-warn-schwere-sturmboeen",
+    "groesse": "DWD-Warnschwelle schwere Sturmböen (10 Bft)",
+    "spanne": [
+      25,
+      28
+    ],
+    "einheit": "m/s",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "dwd-2026-warnkriterien",
+    "fundstelle": "Abschnitt Windböen",
+    "status": "belegt",
+    "anmerkung": "90–104 km/h"
+  },
+  {
+    "id": "tw-dwd-warn-orkanartige-boeen",
+    "groesse": "DWD-Warnschwelle orkanartige Böen (11 Bft)",
+    "spanne": [
+      29,
+      32
+    ],
+    "einheit": "m/s",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "dwd-2026-warnkriterien",
+    "fundstelle": "Abschnitt Windböen",
+    "status": "belegt",
+    "anmerkung": "105–119 km/h"
+  },
+  {
+    "id": "tw-dwd-warn-orkanboeen",
+    "groesse": "DWD-Warnschwelle Orkanböen (12 Bft), ab",
+    "wert": 33,
+    "einheit": "m/s",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "dwd-2026-warnkriterien",
+    "fundstelle": "Abschnitt Windböen",
+    "status": "belegt",
+    "anmerkung": "ab 120 km/h; extreme Orkanböen über 140 km/h"
+  },
+  {
+    "id": "tw-boee-steiler-schadanstieg-lothar",
+    "groesse": "Böenbereich, in dem die Sturmschadwahrscheinlichkeit von Einzelbäumen am stärksten ansteigt (Lothar 1999, Spline-Modell)",
+    "spanne": [
+      31,
+      46
+    ],
+    "einheit": "m/s",
+    "bezugsjahr": 1999,
+    "geltung": "Südwestdeutschland (BWI-Trakte)",
+    "quelle": "zeppenfeld-2023-wintersturm-boeen",
+    "fundstelle": "S. 1050, Abb. 2",
+    "status": "belegt",
+    "anmerkung": "Anstieg um etwa 5 Logit-Einheiten"
+  },
+  {
+    "id": "tw-schadwkt-fichte-boee-50-60",
+    "groesse": "Modellierte Schadwahrscheinlichkeit Fichte bei Spitzenböen von 50 bis 60 m/s (quadratisches Modell, übrige Größen im Mittel)",
+    "spanne": [
+      0.2,
+      0.85
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 1999,
+    "geltung": "Südwestdeutschland (Lothar)",
+    "quelle": "zeppenfeld-2023-wintersturm-boeen",
+    "fundstelle": "S. 1050, Abb. 2B",
+    "status": "belegt",
+    "anmerkung": "Spline-Modell deutlich niedriger (unter 0,15); modellabhängig"
+  },
+  {
+    "id": "tw-sturm-relativrisiko-fichte-buche-30ms",
+    "groesse": "Relative Schadwahrscheinlichkeit Fichte gegenüber Eiche/Buche bei 30 m/s Böe und 30 m Baumhöhe",
+    "wert": 3,
+    "einheit": "Faktor",
+    "bezugsjahr": 1999,
+    "geltung": "Südwestdeutschland (Lothar)",
+    "quelle": "zeppenfeld-2023-wintersturm-boeen",
+    "fundstelle": "S. 1051–1052",
+    "status": "belegt",
+    "anmerkung": "gegenüber Tanne/Douglasie 1,5, Kiefer/Lärche 2; bei 50 m/s Fichte/Buche nur 2; bei 15 m Höhe alle ähnlich"
+  },
+  {
+    "id": "tw-smi-ungewoehnlich-trocken",
+    "groesse": "UFZ-Dürremonitor: Bodenfeuchteindex (SMI) der Klasse ungewöhnliche Trockenheit (Vorwarnstufe)",
+    "spanne": [
+      0.2,
+      0.3
+    ],
+    "einheit": "SMI (Perzentil 0–1)",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland (mHM, 1 km; Oberboden 25 cm und Gesamtboden bis 2 m)",
+    "quelle": "ufz-2026-duerremonitor",
+    "fundstelle": "Abschnitt Was bedeutet Dürre?",
+    "status": "belegt",
+    "anmerkung": "Wiederkehr etwa 3-jährlich; Vergleichszeitraum seit Juni 2025 1974–2023"
+  },
+  {
+    "id": "tw-smi-moderate-duerre",
+    "groesse": "UFZ-Dürremonitor: Bodenfeuchteindex (SMI) der Klasse moderate Dürre",
+    "spanne": [
+      0.1,
+      0.2
+    ],
+    "einheit": "SMI (Perzentil 0–1)",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland (mHM, 1 km; Oberboden 25 cm und Gesamtboden bis 2 m)",
+    "quelle": "ufz-2026-duerremonitor",
+    "fundstelle": "Abschnitt Was bedeutet Dürre?",
+    "status": "belegt",
+    "anmerkung": "Wiederkehr 5-jährlich; Vergleichszeitraum seit Juni 2025 1974–2023"
+  },
+  {
+    "id": "tw-smi-schwere-duerre",
+    "groesse": "UFZ-Dürremonitor: Bodenfeuchteindex (SMI) der Klasse schwere Dürre",
+    "spanne": [
+      0.05,
+      0.1
+    ],
+    "einheit": "SMI (Perzentil 0–1)",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland (mHM, 1 km; Oberboden 25 cm und Gesamtboden bis 2 m)",
+    "quelle": "ufz-2026-duerremonitor",
+    "fundstelle": "Abschnitt Was bedeutet Dürre?",
+    "status": "belegt",
+    "anmerkung": "Wiederkehr 10-jährlich; Vergleichszeitraum seit Juni 2025 1974–2023"
+  },
+  {
+    "id": "tw-smi-extreme-duerre",
+    "groesse": "UFZ-Dürremonitor: Bodenfeuchteindex (SMI) der Klasse extreme Dürre",
+    "spanne": [
+      0.02,
+      0.05
+    ],
+    "einheit": "SMI (Perzentil 0–1)",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland (mHM, 1 km; Oberboden 25 cm und Gesamtboden bis 2 m)",
+    "quelle": "ufz-2026-duerremonitor",
+    "fundstelle": "Abschnitt Was bedeutet Dürre?",
+    "status": "belegt",
+    "anmerkung": "Wiederkehr 20-jährlich; Vergleichszeitraum seit Juni 2025 1974–2023"
+  },
+  {
+    "id": "tw-smi-aussergewoehnliche-duerre",
+    "groesse": "UFZ-Dürremonitor: Bodenfeuchteindex (SMI) der Klasse außergewöhnliche Dürre",
+    "spanne": [
+      0.0,
+      0.02
+    ],
+    "einheit": "SMI (Perzentil 0–1)",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland (mHM, 1 km; Oberboden 25 cm und Gesamtboden bis 2 m)",
+    "quelle": "ufz-2026-duerremonitor",
+    "fundstelle": "Abschnitt Was bedeutet Dürre?",
+    "status": "belegt",
+    "anmerkung": "Wiederkehr 50-jährlich; Vergleichszeitraum seit Juni 2025 1974–2023"
+  },
+  {
+    "id": "tw-ufz-nfk-beginnender-trockenstress",
+    "groesse": "UFZ-Dürremonitor: pflanzenverfügbares Wasser 0–25 cm, unter dem beginnender Trockenstress gilt",
+    "wert": 50,
+    "einheit": "% nFK",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland (landwirtschaftlich geprägt)",
+    "quelle": "ufz-2026-duerremonitor",
+    "fundstelle": "Abschnitt Was ist das pflanzenverfügbare Bodenwasser?",
+    "status": "belegt",
+    "anmerkung": "Thüringer Messnetz Wald: trocken unter 40 %, sehr trocken unter 20 % [ffk-gotha-2026-bodenfeuchte-august, S. 4]"
+  },
+  {
+    "id": "tw-ufz-nfk-trockenstress",
+    "groesse": "UFZ-Dürremonitor: pflanzenverfügbares Wasser 0–25 cm, unter dem Trockenstress gilt",
+    "wert": 30,
+    "einheit": "% nFK",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland (landwirtschaftlich geprägt)",
+    "quelle": "ufz-2026-duerremonitor",
+    "fundstelle": "Abschnitt Was ist das pflanzenverfügbare Bodenwasser?",
+    "status": "belegt",
+    "anmerkung": "0 % nFK = Welkepunkt"
+  },
+  {
+    "id": "tw-as-wind-asr-stufe-1-bft",
+    "groesse": "Wind-Intensitätsstufe I („Tätigkeiten sind behindert“, Bäume bewegen sich sichtbar) nach ASR A5.1",
+    "spanne": [
+      6,
+      7
+    ],
+    "einheit": "Bft (11–17 m/s in 10 m Höhe)",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, Arbeitsplätze im Freien; ausdrücklich nicht für Wälder forstwirtschaftlicher Betriebe außerhalb der bebauten Fläche",
+    "quelle": "asr-a5-1-2025-arbeitsplaetze-im-freien",
+    "fundstelle": "Tab. 3, S. 14",
+    "status": "belegt",
+    "anmerkung": "Nur Vergleichsmaßstab für die Simulation; bei vorhandenem Totholz gilt bereits Stufe II. VSG 4.3 und DGUV 114-018 nennen für „starken Wind“ keine Zahl."
+  },
+  {
+    "id": "tw-as-wind-asr-stufe-2-bft",
+    "groesse": "Wind-Intensitätsstufe II (herabfallende Baumteile, Äste brechen) nach ASR A5.1",
+    "spanne": [
+      8,
+      10
+    ],
+    "einheit": "Bft (17–28 m/s in 10 m Höhe)",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, Arbeitsplätze im Freien; nicht im Wald forstwirtschaftlicher Betriebe",
+    "quelle": "asr-a5-1-2025-arbeitsplaetze-im-freien",
+    "fundstelle": "Tab. 3, S. 14; Abschn. 7.3 S. 15",
+    "status": "belegt",
+    "anmerkung": "Technische und organisatorische Schutzmaßnahmen erforderlich; Vergleichsmaßstab."
+  },
+  {
+    "id": "tw-as-wind-faellstopp-bft",
+    "groesse": "Simulationsschwelle: Fällarbeit ruht ab Böen dieser Stärke",
+    "wert": 6,
+    "einheit": "Bft",
+    "bezugsjahr": 2026,
+    "geltung": "Simulation, motormanuelle Fällung",
+    "quelle": "asr-a5-1-2025-arbeitsplaetze-im-freien",
+    "fundstelle": "Tab. 3, S. 14 (abgeleitet)",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Ableitung: Vorschriften (VSG 4.3 § 5 Abs. 1; DGUV 114-018 S. 21) verlangen Einstellung bei „starkem Wind“ ohne Zahl; 6 Bft = Beginn der ASR-Stufe I („Bäume bewegen sich sichtbar“). Bei Schad-/Totholz früher."
+  },
+  {
+    "id": "tw-as-gewitter-wartezeit-min",
+    "groesse": "Wartezeit nach dem letzten Donner, bis Blitzschlaggefahr als gering gilt",
+    "wert": 30,
+    "einheit": "min",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, Arbeitsplätze im Freien; im Wald nur Vergleichsmaßstab",
+    "quelle": "asr-a5-1-2025-arbeitsplaetze-im-freien",
+    "fundstelle": "Tab. 4, S. 17; Abschn. 8.3.2 S. 18",
+    "status": "belegt",
+    "anmerkung": "Zusätzlich: Donner nicht mehr hörbar (> 10 km). Wiederaufnahme nicht schon nach Ende des Niederschlags."
+  },
+  {
+    "id": "tw-as-gewitter-sehr-hoch-km",
+    "groesse": "Abstand zum Gewitter, unterhalb dessen Blitzschlaggefahr „sehr hoch“ ist (Blitz–Donner < 10 s)",
+    "wert": 3.4,
+    "einheit": "km",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, Arbeitsplätze im Freien; im Wald nur Vergleichsmaßstab",
+    "quelle": "asr-a5-1-2025-arbeitsplaetze-im-freien",
+    "fundstelle": "Tab. 4, S. 17",
+    "status": "belegt",
+    "anmerkung": "Donner ist unter etwa 20 km hörbar (Abschn. 8.2.1). Gewitter vorwiegend Mai–August."
+  },
+  {
+    "id": "tw-as-uv-massnahmen-ab-uvi",
+    "groesse": "UV-Index, ab dem Schutzmaßnahmen nach TOP-Prinzip zu ergreifen sind",
+    "wert": 3,
+    "einheit": "UV-Index",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, Arbeitsplätze im Freien; im Wald nur Vergleichsmaßstab",
+    "quelle": "asr-a5-1-2025-arbeitsplaetze-im-freien",
+    "fundstelle": "Abschn. 5.3 Abs. 1, S. 6",
+    "status": "belegt",
+    "anmerkung": "Ab UV-Index 8 personenbezogene Maßnahmen zwingend."
+  },
+  {
+    "id": "tw-as-uv-meiden-ab-uvi",
+    "groesse": "UV-Index, ab dem die SVLFG empfiehlt, den Aufenthalt im Freien zu vermeiden",
+    "wert": 8,
+    "einheit": "UV-Index",
+    "bezugsjahr": 2026,
+    "geltung": "Land- und Forstwirtschaft, Deutschland",
+    "quelle": "svlfg-2026-plakat-uv-index",
+    "fundstelle": "Plakat (eine Seite)",
+    "status": "belegt",
+    "anmerkung": "Empfehlung, keine Vorschrift; bei UVI 6–7 Arbeit in den Schatten verlegen. Im geschlossenen Bestand geringe Bedeutung, auf Kahl- und Pflanzflächen hoch."
+  },
+  {
+    "id": "tw-as-uv-angebotsvorsorge-h",
+    "groesse": "Tägliche Dauer intensiver natürlicher UV-Belastung, ab der arbeitsmedizinische Angebotsvorsorge anzubieten ist",
+    "wert": 1,
+    "einheit": "h/Tag (regelmäßig)",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "arbmedvv-2026",
+    "fundstelle": "Anhang Teil 3 Abs. 2 Nr. 5",
+    "status": "belegt",
+    "anmerkung": "Pflichtvorsorge bei Kälte ab −25 °C (Teil 3 Abs. 1 Nr. 2); für Hitze keine Zahl („extreme Hitzebelastung“)."
+  },
+  {
+    "id": "tw-bef-saugspannung-trocken",
+    "groesse": "Saugspannung, ab der der Boden als trocken (befahrbar) gilt",
+    "wert": 25,
+    "einheit": "cbar",
+    "bezugsjahr": 2016,
+    "geltung": "Schweiz, Wald- und Landwirtschaftsböden; Übertragung auf Thüringen Annahme",
+    "quelle": "luescher-2016-bafu-bodenschutz-wald",
+    "fundstelle": "S. 123 (Abschn. 6.4.2)",
+    "status": "schaetzung",
+    "anmerkung": "Richtwert „> 25 cbar trocken“, Messtiefe in der Regel 35 cm; aus dem landwirtschaftlichen Bodenschutz, für Wald nur bedingt übertragbar"
+  },
+  {
+    "id": "tw-bef-saugspannung-feucht",
+    "groesse": "Saugspannungsbereich „feucht“ (Befahrung mit Vorsicht)",
+    "spanne": [
+      10,
+      25
+    ],
+    "einheit": "cbar",
+    "bezugsjahr": 2016,
+    "geltung": "Schweiz, Wald- und Landwirtschaftsböden; Übertragung auf Thüringen Annahme",
+    "quelle": "luescher-2016-bafu-bodenschutz-wald",
+    "fundstelle": "S. 123",
+    "status": "schaetzung",
+    "anmerkung": "10–25 cbar; Messtiefe 35 cm"
+  },
+  {
+    "id": "tw-bef-saugspannung-nicht-befahren",
+    "groesse": "Saugspannung, unter der nicht befahren werden soll (sehr feucht)",
+    "wert": 10,
+    "einheit": "cbar",
+    "bezugsjahr": 2016,
+    "geltung": "Schweiz, Wald- und Landwirtschaftsböden; Übertragung auf Thüringen Annahme",
+    "quelle": "luescher-2016-bafu-bodenschutz-wald",
+    "fundstelle": "S. 123",
+    "status": "schaetzung",
+    "anmerkung": "6–10 cbar „sehr feucht, nicht befahren“; 0–6 cbar „gesättigt, weder befahren noch bearbeiten“"
+  },
+  {
+    "id": "tw-bef-saugspannung-gesaettigt",
+    "groesse": "Saugspannung, unter der der Boden als wassergesättigt gilt",
+    "wert": 6,
+    "einheit": "cbar",
+    "bezugsjahr": 2016,
+    "geltung": "Schweiz, Wald- und Landwirtschaftsböden; Übertragung auf Thüringen Annahme",
+    "quelle": "luescher-2016-bafu-bodenschutz-wald",
+    "fundstelle": "S. 123",
+    "status": "schaetzung",
+    "anmerkung": "0–6 cbar"
+  },
+  {
+    "id": "tw-bef-wartezeit-sand",
+    "groesse": "Wartezeit nach mittelstarkem Niederschlag bis zur bodenschonenden Befahrbarkeit, Sandboden",
+    "wert": 3,
+    "einheit": "d",
+    "bezugsjahr": 2016,
+    "geltung": "Schweiz, Wald- und Landwirtschaftsböden; Übertragung auf Thüringen Annahme; durchlässige, ungestörte Böden",
+    "quelle": "luescher-2016-bafu-bodenschutz-wald",
+    "fundstelle": "S. 124 (Faustregel Abtrocknung)",
+    "status": "schaetzung",
+    "anmerkung": "Faustregel ohne Messreihe; danach Grobporen etwa auf Feldkapazität entwässert"
+  },
+  {
+    "id": "tw-bef-wartezeit-lehm-schluff",
+    "groesse": "Wartezeit nach mittelstarkem Niederschlag bis zur bodenschonenden Befahrbarkeit, Lehm-/Schluffboden („limoneux“)",
+    "spanne": [
+      5,
+      7
+    ],
+    "einheit": "d",
+    "bezugsjahr": 2016,
+    "geltung": "Schweiz, Wald- und Landwirtschaftsböden; Übertragung auf Thüringen Annahme; durchlässige, ungestörte Böden",
+    "quelle": "luescher-2016-bafu-bodenschutz-wald",
+    "fundstelle": "S. 124",
+    "status": "schaetzung",
+    "anmerkung": "Faustregel; an anderer Stelle (S. 40–41) für Schluff nach starkem Regen „mindestens 3 Tage“"
+  },
+  {
+    "id": "tw-bef-wartezeit-ton",
+    "groesse": "Wartezeit nach mittelstarkem Niederschlag bis zur bodenschonenden Befahrbarkeit, Tonboden",
+    "spanne": [
+      7,
+      10
+    ],
+    "einheit": "d",
+    "bezugsjahr": 2016,
+    "geltung": "Schweiz, Wald- und Landwirtschaftsböden; Übertragung auf Thüringen Annahme; durchlässige, ungestörte Böden",
+    "quelle": "luescher-2016-bafu-bodenschutz-wald",
+    "fundstelle": "S. 124",
+    "status": "schaetzung",
+    "anmerkung": "Faustregel ohne Messreihe"
+  },
+  {
+    "id": "tw-bef-wartezeit-braunerde",
+    "groesse": "Wiederbefahrbarkeit normal durchlässiger Böden ohne Vernässungsmerkmale (z. B. Braunerden) nach Regen",
+    "spanne": [
+      3,
+      5
+    ],
+    "einheit": "d",
+    "bezugsjahr": 2016,
+    "geltung": "Schweiz, Wald- und Landwirtschaftsböden; Übertragung auf Thüringen Annahme",
+    "quelle": "luescher-2016-bafu-bodenschutz-wald",
+    "fundstelle": "S. 48 (Abschn. 3.4.1)",
+    "status": "schaetzung",
+    "anmerkung": "Erfahrungsangabe"
+  },
+  {
+    "id": "tw-bef-spurtyp3-mindesttiefe",
+    "groesse": "Spurtiefe, ab der eine Spur bei Bodenfließen (Wassergehalt ab Fließgrenze) als Spurtyp 3 gilt",
+    "wert": 10,
+    "einheit": "cm",
+    "bezugsjahr": 2016,
+    "geltung": "Schweiz, Wald- und Landwirtschaftsböden; Übertragung auf Thüringen Annahme",
+    "quelle": "luescher-2016-bafu-bodenschutz-wald",
+    "fundstelle": "S. 54, Abb. 34; S. 56, Tab. 6",
+    "status": "belegt",
+    "anmerkung": "Typ 1: bis 5–10 cm, Wassergehalt bis Ausrollgrenze; Typ 2: meist unter 10 cm, zwischen Ausroll- und Fließgrenze; Typ 3: über 10 cm, ab Fließgrenze"
+  },
+  {
+    "id": "tw-bef-fahrtest-abbruch-laenge",
+    "groesse": "Länge von Typ-3-Spuren beim Fahrversuch, ab der die Arbeit zu unterbrechen ist",
+    "wert": 2,
+    "einheit": "Fahrzeuglängen",
+    "bezugsjahr": 2016,
+    "geltung": "Schweiz, Wald- und Landwirtschaftsböden; Übertragung auf Thüringen Annahme",
+    "quelle": "luescher-2016-bafu-bodenschutz-wald",
+    "fundstelle": "S. 124–125",
+    "status": "schaetzung",
+    "anmerkung": "Praxisregel: Typ-3-Spuren über die doppelte Fahrzeuglänge zeigen Wassergehalt nahe Fließgrenze"
+  },
+  {
+    "id": "tw-bef-reisigmatte-dicke",
+    "groesse": "Wirksame Dicke einer Reisigmatte vor dem Befahren",
+    "wert": 25,
+    "einheit": "cm",
+    "bezugsjahr": 2016,
+    "geltung": "Schweiz, Wald- und Landwirtschaftsböden; Übertragung auf Thüringen Annahme",
+    "quelle": "luescher-2016-bafu-bodenschutz-wald",
+    "fundstelle": "S. 125, Abb. 71",
+    "status": "schaetzung",
+    "anmerkung": "etwa 25 cm, entspricht etwa 15 kg/m²; gleiche Dicke bei aargau-2011-empfehlungen-bodenschutz-wald, S. 7"
+  },
+  {
+    "id": "tw-bef-frost-tiefe-tragfaehig",
+    "groesse": "Bodenfrosttiefe, ab der Erntemaschinen von 15–30 t auch auf wenig tragfähigen Böden fahren können",
+    "wert": 20,
+    "einheit": "cm",
+    "bezugsjahr": 2019,
+    "geltung": "Finnland (Fachregel); Übertragung auf Thüringen Annahme",
+    "quelle": "lehtonen-2019-winterliche-tragfaehigkeit",
+    "fundstelle": "S. 1611–1613",
+    "status": "schaetzung",
+    "anmerkung": "Fachregel nach Eeronheimo 1991 und Kokkila 2013, in der Arbeit als Modellkriterium verwendet; mindestens 20 cm"
+  },
+  {
+    "id": "tw-bef-schnee-tragfaehig",
+    "groesse": "Schneehöhe, ab der Erntemaschinen auch auf ungefrorenem Boden fahren können",
+    "wert": 40,
+    "einheit": "cm",
+    "bezugsjahr": 2019,
+    "geltung": "Finnland (Fachregel); Übertragung auf Thüringen Annahme",
+    "quelle": "lehtonen-2019-winterliche-tragfaehigkeit",
+    "fundstelle": "S. 1611–1613",
+    "status": "schaetzung",
+    "anmerkung": "mindestens 40 cm; alternativ zur Frosttiefe"
+  },
+  {
+    "id": "tw-bef-frostsaison-fi-sued",
+    "groesse": "Dauer der winterlichen Tragfähigkeit (Modell 1981–2010) an der Süd- und Südwestküste Finnlands",
+    "spanne": [
+      2,
+      4
+    ],
+    "einheit": "Monate/Winter",
+    "bezugsjahr": 2010,
+    "geltung": "Finnland, Süd- und Südwestküste",
+    "quelle": "lehtonen-2019-winterliche-tragfaehigkeit",
+    "fundstelle": "S. 1619, Abb. 2",
+    "status": "belegt",
+    "anmerkung": "je nach Bodenart; Forststraßen in Südfinnland 3–4 Monate"
+  },
+  {
+    "id": "tw-bef-frostsaison-verkuerzung-2050",
+    "groesse": "Verkürzung der winterlichen Tragfähigkeitssaison bis 2021–2050",
+    "wert": 1,
+    "einheit": "Monate",
+    "bezugsjahr": 2050,
+    "geltung": "Finnland",
+    "quelle": "lehtonen-2019-winterliche-tragfaehigkeit",
+    "fundstelle": "S. 1619",
+    "status": "belegt",
+    "anmerkung": "etwa 1 Monat, kaum Unterschied RCP4.5/RCP8.5; bis 2070–2099 unter RCP8.5 vielerorts über 3 Monate"
+  },
+  {
+    "id": "tw-bef-schnee-isoliert-th",
+    "groesse": "Schneehöhe auf aufgeweichtem Boden, die das Eindringen des Frosts verhindert (Praxisangabe)",
+    "wert": 30,
+    "einheit": "cm",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Landeswald",
+    "quelle": "thueringenforst-2017-mi-01-wintereinschlag",
+    "fundstelle": "S. 1",
+    "status": "schaetzung",
+    "anmerkung": "Praxisaussage: erst Frost, dann Schnee"
+  },
+  {
+    "id": "tw-bef-abbruch-einsinktiefe-th",
+    "groesse": "Einsinktiefe einer bebänderten Forstmaschine, ab der ThüringenForst die Holzernte abbricht",
+    "wert": 60,
+    "einheit": "cm",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Landeswald",
+    "quelle": "thueringenforst-2017-mi-01-wintereinschlag",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "Pressemitteilung; „tiefer als 60 cm“; danach Warten auf Frost oder Verfahrenswechsel (Seilkran, Erntekosten bis +100 %)"
+  },
+  {
+    "id": "tw-bef-seilkran-mehrkosten-th",
+    "groesse": "Mehrkosten der Holzernte bei Wechsel auf Seilkran in der Ebene (Praxisangabe)",
+    "spanne": [
+      0,
+      100
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Thüringen, Landeswald",
+    "quelle": "thueringenforst-2017-mi-01-wintereinschlag",
+    "fundstelle": "S. 1",
+    "status": "schaetzung",
+    "anmerkung": "„bis zu 100 %“"
+  },
+  {
+    "id": "tw-bef-spurtiefe-nass-era5-39",
+    "groesse": "Mittlere Spurtiefe nach 4 Überfahrten eines beladenen 28-t-Forwarders bei nassem Boden (ERA5-Land 39 Vol.-%)",
+    "spanne": [
+      10.3,
+      12.7
+    ],
+    "einheit": "cm",
+    "bezugsjahr": 2021,
+    "geltung": "Südwestfalen, Pseudogley und Braunerde-Pseudogley unter Laubwald",
+    "quelle": "schoenauer-2024-bodenfeuchte-spurtiefe",
+    "fundstelle": "S. 2622",
+    "status": "belegt",
+    "anmerkung": "10,3 ± 1,9 und 12,7 ± 5,5 cm an zwei Standorten; Maximum 21,5 cm; 11.03.2021"
+  },
+  {
+    "id": "tw-bef-spurtiefe-trocken-era5-32",
+    "groesse": "Mittlere Spurtiefe nach 4 Überfahrten eines beladenen 28-t-Forwarders bei trockenerem Boden (ERA5-Land 32 Vol.-%)",
+    "spanne": [
+      3.5,
+      4.3
+    ],
+    "einheit": "cm",
+    "bezugsjahr": 2022,
+    "geltung": "Südwestfalen, Pseudogley und Braunerde-Pseudogley unter Laubwald",
+    "quelle": "schoenauer-2024-bodenfeuchte-spurtiefe",
+    "fundstelle": "S. 2622",
+    "status": "belegt",
+    "anmerkung": "3,5 ± 1,7 und 4,3 ± 1,2 cm; 11.10.2022"
+  },
+  {
+    "id": "tw-bef-bodenfeuchte-jahresspanne-sw",
+    "groesse": "Spanne der gemessenen Bodenfeuchte (Handmessgerät) zwischen Spätsommer und Winter",
+    "spanne": [
+      13.0,
+      43.2
+    ],
+    "einheit": "Vol.-%",
+    "bezugsjahr": 2020,
+    "geltung": "Südwestfalen, Laubwald",
+    "quelle": "schoenauer-2024-bodenfeuchte-spurtiefe",
+    "fundstelle": "S. 2623",
+    "status": "belegt",
+    "anmerkung": "13,0 % (August 2020) bis 43,2 % (Februar 2020), Monatsmittel"
+  },
+  {
+    "id": "tw-bef-risikoklasse-besonders-sensibel",
+    "groesse": "Scherfestigkeit / Bodenfeuchte der Risikoklasse „besonders befahrungssensibel“ auf Pseudogley",
+    "wert": 6.7,
+    "einheit": "t/m²",
+    "bezugsjahr": 2013,
+    "geltung": "Sachsen, Wermsdorfer Wald (wechselfeuchte Pseudogleye)",
+    "quelle": "padberg-heubaum-2015-bodenschonende-holzernte",
+    "fundstelle": "Folie 31",
+    "status": "belegt",
+    "anmerkung": "6,7 t/m² bei 48 Vol.-% Bodenfeuchte; befahrungssensibel 9,1 t/m² bei 46 Vol.-%; weniger sensibel 12,4 t/m² bei 39 Vol.-%"
+  },
+  {
+    "id": "tw-bef-risikoklasse-weniger-sensibel",
+    "groesse": "Scherfestigkeit der Risikoklasse „weniger befahrungssensibel“ auf Pseudogley",
+    "wert": 12.4,
+    "einheit": "t/m²",
+    "bezugsjahr": 2013,
+    "geltung": "Sachsen, Wermsdorfer Wald",
+    "quelle": "padberg-heubaum-2015-bodenschonende-holzernte",
+    "fundstelle": "Folie 31",
+    "status": "belegt",
+    "anmerkung": "bei 39 Vol.-% Bodenfeuchte"
+  },
+  {
+    "id": "tw-bef-baender-gesamtkosten",
+    "groesse": "Gesamtkosten des Bändereinsatzes bei der Holzernte auf befahrungssensiblen Böden",
+    "wert": 4,
+    "einheit": "EUR/Efm",
+    "bezugsjahr": 2015,
+    "geltung": "Sachsen, Landeswald",
+    "quelle": "padberg-heubaum-2015-bodenschonende-holzernte",
+    "fundstelle": "Folie 40",
+    "status": "belegt",
+    "anmerkung": "Mehrkosten Holzernte 1,5–2,0 €/Efm, gesamt einschließlich Folgekosten etwa 4 €/Efm; Preisstand 2015"
+  },
+  {
+    "id": "tw-bef-gasse-wiederherstellung-50cm",
+    "groesse": "Kosten der Wiederherstellung der Befahrbarkeit einer Rückegasse nach 50 cm Spurtiefe (Einbau groben Materials)",
+    "spanne": [
+      35,
+      50
+    ],
+    "einheit": "EUR/lfm",
+    "bezugsjahr": 2015,
+    "geltung": "Sachsen",
+    "quelle": "padberg-heubaum-2015-bodenschonende-holzernte",
+    "fundstelle": "Folie 40",
+    "status": "belegt",
+    "anmerkung": "Einebnen nur 0,3–0,5 €/lfm (oberflächlich); Preisstand 2015"
+  },
+  {
+    "id": "tw-bef-abfuhrweg-verschleiss",
+    "groesse": "Kosten Wiederherstellung der Verschleißschicht des Abfuhrwegs nach Ernte mit Bändern",
+    "wert": 5,
+    "einheit": "EUR/lfm",
+    "bezugsjahr": 2015,
+    "geltung": "Sachsen",
+    "quelle": "padberg-heubaum-2015-bodenschonende-holzernte",
+    "fundstelle": "Folie 40",
+    "status": "belegt",
+    "anmerkung": "etwa alle 2 Holzerntemaßnahmen mit Bändern nötig"
+  },
+  {
+    "id": "tw-bef-eistage-referenz-sachsen",
+    "groesse": "Eistage im Winter (Dez.–Feb.), Referenz 1981–2010: Leipzig / Chemnitz / Zinnwald",
+    "spanne": [
+      19,
+      54
+    ],
+    "einheit": "d",
+    "bezugsjahr": 2010,
+    "geltung": "Sachsen",
+    "quelle": "padberg-heubaum-2015-bodenschonende-holzernte",
+    "fundstelle": "Folie 4",
+    "status": "offen",
+    "anmerkung": "nur sekundär (Angabe DWD auf Folie); 19 / 25 / 54 Tage"
+  },
+  {
+    "id": "tw-bef-reifendruck-kontaktdruck",
+    "groesse": "Senkung des Kontaktflächendrucks bei Reifendruck 4,0 → 2,0 bar",
+    "spanne": [
+      50,
+      60
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2011,
+    "geltung": "Schweiz, Kanton Aargau (Empfehlung)",
+    "quelle": "aargau-2011-empfehlungen-bodenschutz-wald",
+    "fundstelle": "S. 7",
+    "status": "schaetzung",
+    "anmerkung": "50–60 %; Zugkraft +15–20 %; ohne Messbeleg im Dokument"
+  },
+  {
+    "id": "tw-bef-vwv-frostsperre-vorlauf",
+    "groesse": "Vorlauf, mit dem die Straßenbaubehörde bei Frostgefahr Beginn und Ende von Verkehrsbeschränkungen festlegt",
+    "wert": 3,
+    "einheit": "d",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland, öffentliche Straßen",
+    "quelle": "vwv-stvo-2026",
+    "fundstelle": "zu § 45 Abs. 2, Nr. II.4 (Rn. 50)",
+    "status": "belegt",
+    "anmerkung": "„möglichst drei Tage zuvor“; Verkehrszeichenplan jährlich frühzeitig"
+  },
+  {
+    "id": "tw-pfl-wurzelhaare-absterben-sonne-wind",
+    "groesse": "Zeit bis zum Absterben von Wurzelhaaren freiliegender Wurzeln bei Sonne und Wind",
+    "wert": 2,
+    "einheit": "min",
+    "bezugsjahr": 2016,
+    "geltung": "Sachsen, Praxisangabe",
+    "quelle": "sachsenforst-2016-perfekte-forstpflanze",
+    "fundstelle": "S. 1",
+    "status": "schaetzung",
+    "anmerkung": "Praxisregel ohne genannte Messung; Feinwurzeln siehe tw-pfl-feinwurzeln-absterben-sonne-wind"
+  },
+  {
+    "id": "tw-pfl-feinwurzeln-absterben-sonne-wind",
+    "groesse": "Zeit bis zum Absterben von Feinwurzeln freiliegender Wurzeln bei Sonne und Wind",
+    "wert": 5,
+    "einheit": "min",
+    "bezugsjahr": 2016,
+    "geltung": "Sachsen, Praxisangabe",
+    "quelle": "sachsenforst-2016-perfekte-forstpflanze",
+    "fundstelle": "S. 1",
+    "status": "schaetzung",
+    "anmerkung": "Praxisregel ohne genannte Messung; LWF nennt erste Absterbeerscheinungen schon nach weniger als 1 min (tw-pfl-feinwurzeln-erste-schaeden)"
+  },
+  {
+    "id": "tw-pfl-feinwurzeln-erste-schaeden",
+    "groesse": "Zeit bis zu ersten Absterbeerscheinungen ungeschützter Feinwurzeln in Sonne und Wind",
+    "spanne": [
+      0,
+      1
+    ],
+    "einheit": "min",
+    "bezugsjahr": 2020,
+    "geltung": "Bayern, Merkblatt",
+    "quelle": "lwf-2020-merkblatt-47-wurzelschutz",
+    "fundstelle": "S. 1",
+    "status": "schaetzung",
+    "anmerkung": "Angabe 'weniger als eine Minute', ohne Messung; als Obergrenze eingetragen"
+  },
+  {
+    "id": "tw-pfl-einschlag-entnahme-max",
+    "groesse": "Höchstens so viele Pflanzen aus dem Einschlag nehmen, wie in dieser Zeit gepflanzt werden",
+    "wert": 30,
+    "einheit": "min",
+    "bezugsjahr": 2026,
+    "geltung": "Bayern, Handlungsempfehlung Voranbau",
+    "quelle": "lwf-2026-merkblatt-26-voranbau",
+    "fundstelle": "S. 3, Checkliste Nr. 12",
+    "status": "belegt",
+    "anmerkung": "Handlungsregel, keine Messung; dazu: nicht bei voller Sonne arbeiten, Pflanzen abdecken"
+  },
+  {
+    "id": "tw-pfl-buche-luft-2h-feinwurzel-wassergehalt",
+    "groesse": "Wassergehalt der Feinwurzeln einjähriger wurzelnackter Buchen nach 0 / 2 / 6 h an der Luft (20 °C, 50 % rF, Licht, ohne Wind)",
+    "wert": 35,
+    "spanne": [
+      20,
+      51
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2011,
+    "geltung": "Gartenversuch Göttingen, Buche 1-jährig",
+    "quelle": "beniwal-2011-pflanzstress-buche",
+    "fundstelle": "Tab. 1, S. 806",
+    "status": "belegt",
+    "anmerkung": "Werte 51 (0 h), 35 (2 h), 20 (6 h); wert = 2 h; Spanne 6 h bis 0 h"
+  },
+  {
+    "id": "tw-pfl-buche-luft-gewichtsverlust-2h",
+    "groesse": "Frischgewichtsverlust der ganzen Pflanze nach 2 h an der Luft (Buche, 20 °C, 50 % rF)",
+    "wert": 14.8,
+    "einheit": "%",
+    "bezugsjahr": 2011,
+    "geltung": "Gartenversuch Göttingen, Buche 1-jährig",
+    "quelle": "beniwal-2011-pflanzstress-buche",
+    "fundstelle": "Tab. 1, S. 806",
+    "status": "belegt",
+    "anmerkung": "nach 6 h 19,5 %"
+  },
+  {
+    "id": "tw-pfl-buche-luft-gewichtsverlust-6h",
+    "groesse": "Frischgewichtsverlust der ganzen Pflanze nach 6 h an der Luft (Buche, 20 °C, 50 % rF)",
+    "wert": 19.5,
+    "einheit": "%",
+    "bezugsjahr": 2011,
+    "geltung": "Gartenversuch Göttingen, Buche 1-jährig",
+    "quelle": "beniwal-2011-pflanzstress-buche",
+    "fundstelle": "Tab. 1, S. 806",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "tw-pfl-buche-luft-verlustrate-anfang",
+    "groesse": "Wasserverlust der ganzen Pflanze je Stunde in den ersten 2 h an der Luft (Buche)",
+    "wert": 7.4,
+    "einheit": "%/h",
+    "bezugsjahr": 2011,
+    "geltung": "Gartenversuch Göttingen, Buche 1-jährig",
+    "quelle": "beniwal-2011-pflanzstress-buche",
+    "fundstelle": "S. 809, Diskussion",
+    "status": "belegt",
+    "anmerkung": "zwischen 2. und 6. Stunde nur noch etwa 1,2 %/h; Bedingungen 20 °C, 50 % rF, ohne Wind"
+  },
+  {
+    "id": "tw-pfl-buche-luft-6h-mortalitaet",
+    "groesse": "Ausfall einjähriger Buchen nach 6 h Wurzeln an der Luft vor der Pflanzung (erste Vegetationszeit)",
+    "wert": 10,
+    "einheit": "%",
+    "bezugsjahr": 2011,
+    "geltung": "Gartenversuch Göttingen, Buche 1-jährig",
+    "quelle": "beniwal-2011-pflanzstress-buche",
+    "fundstelle": "S. 809, Diskussion",
+    "status": "belegt",
+    "anmerkung": "'etwa 10 %'; Zuwachs der Überlebenden zwei- bis dreifach geringer; Austrieb fast 1 Monat verspätet"
+  },
+  {
+    "id": "tw-pfl-buche-luft-6h-austriebsverzug",
+    "groesse": "Verspätung des Austriebs nach 6 h Wurzeln an der Luft (Buche)",
+    "wert": 30,
+    "spanne": [
+      25,
+      30
+    ],
+    "einheit": "Tage",
+    "bezugsjahr": 2011,
+    "geltung": "Gartenversuch Göttingen, Buche 1-jährig",
+    "quelle": "beniwal-2011-pflanzstress-buche",
+    "fundstelle": "Abb. 1, S. 806",
+    "status": "belegt",
+    "anmerkung": "'fast ein Monat'; nach 2 h Verzögerung, alle binnen eines Monats ausgetrieben"
+  },
+  {
+    "id": "tw-pfl-kuehlhaus-kennzeichnung-ab",
+    "groesse": "Kühlhauslagerdauer, ab der Pflanzen mit dem Einlagerungszeitraum zu kennzeichnen sind",
+    "wert": 3,
+    "einheit": "Wochen",
+    "bezugsjahr": 2017,
+    "geltung": "Sachsen-Anhalt, Merkblatt",
+    "quelle": "mule-st-2017-merkblatt-verjuengung",
+    "fundstelle": "S. 8",
+    "status": "belegt",
+    "anmerkung": "Vorgabe; Wasserverlust durch 6 (max. 12) h Tauchen weitgehend ausgleichbar"
+  },
+  {
+    "id": "tw-pfl-kuehlhaus-tauchen-dauer",
+    "groesse": "Tauchdauer von Kühlhauspflanzen in Wasser vor Einschlag oder Pflanzung",
+    "wert": 6,
+    "spanne": [
+      6,
+      12
+    ],
+    "einheit": "h",
+    "bezugsjahr": 2017,
+    "geltung": "Sachsen-Anhalt, Merkblatt",
+    "quelle": "mule-st-2017-merkblatt-verjuengung",
+    "fundstelle": "S. 8",
+    "status": "belegt",
+    "anmerkung": "ganze Pflanze eintauchen"
+  },
+  {
+    "id": "tw-pfl-einschlag-tiefe-ab-2-wochen",
+    "groesse": "Mindesttiefe des Einschlags, wenn Pflanzen länger als zwei Wochen darin bleiben",
+    "wert": 80,
+    "einheit": "cm",
+    "bezugsjahr": 2017,
+    "geltung": "Sachsen-Anhalt, Mindestanforderungen Pflanzung",
+    "quelle": "mule-st-2017-merkblatt-verjuengung",
+    "fundstelle": "S. 27, Anhang VI",
+    "status": "belegt",
+    "anmerkung": "bei extrem trockener Witterung im Einschlag wässern"
+  },
+  {
+    "id": "tw-pfl-lagertemperatur-optimal",
+    "groesse": "Geeignete Lufttemperatur für Überwinterungslagerung von Buche und Fichte (wurzelnackt und Container)",
+    "spanne": [
+      -3.4,
+      -1.7
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2021,
+    "geltung": "Tschechien, Baumschulversuch 3 Winter, 61–135 Tage",
+    "quelle": "pantova-2021-ueberwinterung-pflanzgut",
+    "fundstelle": "Abstract; Abschnitt 5",
+    "status": "belegt",
+    "anmerkung": "−5,6 bis −5,9 °C nur bis etwa 1 Monat; −6,6 bis −8,4 °C unannehmbar hohe Mortalität"
+  },
+  {
+    "id": "tw-pfl-lagertemperatur-klimalager-buche",
+    "groesse": "Empfohlene Klimalager-Bedingung für Buche (Temperatur; Luftfeuchte 100 %)",
+    "wert": 2,
+    "einheit": "°C",
+    "bezugsjahr": 2021,
+    "geltung": "Tschechien, Baumschulversuch",
+    "quelle": "pantova-2021-ueberwinterung-pflanzgut",
+    "fundstelle": "Abschnitt 5",
+    "status": "belegt",
+    "anmerkung": "für Fichte wegen Pilzbefall nicht empfohlen; schwankende +2 bis +6 °C und 58–75 % rF ungeeignet"
+  },
+  {
+    "id": "tw-pfl-lagerung-tieffrost-mortalitaet",
+    "groesse": "Mortalität nach Lagerung bei −8 °C (Fichte) bzw. −7/−8 °C (Buche) oder in der Höhle",
+    "spanne": [
+      50,
+      100
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Tschechien, Baumschulversuch",
+    "quelle": "pantova-2021-ueberwinterung-pflanzgut",
+    "fundstelle": "Abschnitt 3 (Ergebnisse)",
+    "status": "belegt",
+    "anmerkung": "'über 50 %' als Untergrenze eingetragen"
+  },
+  {
+    "id": "tw-pfl-offene-lagerung-mortalitaet-buche",
+    "groesse": "Mortalität von Buchen nach offener Überwinterung (Einschlag/Stellfläche)",
+    "spanne": [
+      0,
+      20
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Tschechien, Baumschulversuch",
+    "quelle": "pantova-2021-ueberwinterung-pflanzgut",
+    "fundstelle": "Abschnitt 3 (Ergebnisse)",
+    "status": "belegt",
+    "anmerkung": "'bis 20 %'; Fichte meist bis 10 %"
+  },
+  {
+    "id": "tw-pfl-uebernahme-annahme-schwelle",
+    "groesse": "Anteil einwandfreier Pflanzen, ab dem eine Lieferung angenommen wird",
+    "wert": 95,
+    "spanne": [
+      80,
+      95
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Bayerische Staatsforsten",
+    "quelle": "baysf-2023-richtlinie-pflanzung",
+    "fundstelle": "S. 26, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "80–95 %: Annahme unter Vorbehalt; unter etwa 80 %: Zurückweisung. Sachsen-Anhalt weist ab mehr als 10 % Mängeln zurück (mule-st-2017-merkblatt-verjuengung, S. 6–7)"
+  },
+  {
+    "id": "tw-pfl-wildlinge-zeitfenster",
+    "groesse": "Dauer des besonders günstigen Zeitfensters für Wildlingsgewinnung und -pflanzung (frostfreie Perioden November bis Ende März)",
+    "wert": 5,
+    "einheit": "Monate",
+    "bezugsjahr": 2023,
+    "geltung": "Bayerische Staatsforsten",
+    "quelle": "baysf-2023-richtlinie-pflanzung",
+    "fundstelle": "S. 23",
+    "status": "belegt",
+    "anmerkung": "November bis Ende März, nur an frostfreien Tagen; nicht mehr bei schwellenden Knospen; weicher Boden bei/nach Regen oder nach dem Auftauen"
+  },
+  {
+    "id": "tw-pfl-wurzelnackt-laubholz-beginn",
+    "groesse": "Bewährter Beginn der Pflanzung wurzelnackter Sortimente (v. a. Laubbäume) wegen höherer Bodenfeuchte",
+    "wert": 319,
+    "einheit": "Datum",
+    "bezugsjahr": 2023,
+    "geltung": "Nordwestdeutschland, Empfehlung NW-FVA",
+    "quelle": "luepke-schoene-2023-pflanzung",
+    "fundstelle": "Heft-S. 50, Abschnitt 7",
+    "status": "belegt",
+    "anmerkung": "'ab Mitte November'; als Tag des Jahres ca. 319 kodiert; immergrüne Nadelbäume (Douglasie, Kiefer) wegen Frosttrocknis im Frühjahr"
+  },
+  {
+    "id": "tw-pfl-container-spaetsommer-ende",
+    "groesse": "Späteste Spätsommerpflanzung von Containerpflanzen (je nach Containervariante)",
+    "wert": 288,
+    "einheit": "Datum",
+    "bezugsjahr": 2023,
+    "geltung": "Nordwestdeutschland, Empfehlung NW-FVA",
+    "quelle": "luepke-schoene-2023-pflanzung",
+    "fundstelle": "Heft-S. 50, Abschnitt 7",
+    "status": "belegt",
+    "anmerkung": "'bis Mitte Oktober'; als Tag des Jahres ca. 288 kodiert"
+  },
+  {
+    "id": "tw-pfl-douglasie-fruehjahr-spaetestens",
+    "groesse": "Spätester Monat der Frühjahrspflanzung der Douglasie",
+    "wert": 4,
+    "einheit": "Monat",
+    "bezugsjahr": 2013,
+    "geltung": "Bayern, Sorgfaltskriterien",
+    "quelle": "rothkegel-2013-sorgfaltskriterien-buche-douglasie",
+    "fundstelle": "S. 7",
+    "status": "belegt",
+    "anmerkung": "'spätestens April' (Monat 4); Wurzelwachstum läuft bis Oktober (November), daher Herbstpflanzung erwägen"
+  },
+  {
+    "id": "tw-pfl-mortalitaet-fruehjahr",
+    "groesse": "Gesamtmortalität der Frühjahrspflanzungen in den ersten 2–4 Jahren (Mittel aller Arten)",
+    "wert": 19,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Schweiz, 56 Testflächen, 18 Arten",
+    "quelle": "schwarz-streit-2026-testpflanzungen-anwuchs",
+    "fundstelle": "S. 105",
+    "status": "belegt",
+    "anmerkung": "Herbst 20 %; Unterschied nicht signifikant (p = 0,056); Pflanzzeit von Betrieben gewählt"
+  },
+  {
+    "id": "tw-pfl-mortalitaet-herbst",
+    "groesse": "Gesamtmortalität der Herbstpflanzungen in den ersten 2–4 Jahren (Mittel aller Arten)",
+    "wert": 20,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Schweiz, 56 Testflächen, 18 Arten",
+    "quelle": "schwarz-streit-2026-testpflanzungen-anwuchs",
+    "fundstelle": "S. 105",
+    "status": "belegt",
+    "anmerkung": "Douglasie und Nussbäume nur im Frühjahr gepflanzt"
+  },
+  {
+    "id": "tw-pfl-mortalitaet-laerche-herbst",
+    "groesse": "Gesamtmortalität der Lärche bei Herbstpflanzung (Frühjahr: 19 %)",
+    "wert": 39,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Schweiz, Testpflanzungen",
+    "quelle": "schwarz-streit-2026-testpflanzungen-anwuchs",
+    "fundstelle": "S. 105",
+    "status": "belegt",
+    "anmerkung": "einziger deutlicher Unterschied zwischen den Pflanzzeiten"
+  },
+  {
+    "id": "tw-pfl-ueberleben-je-art",
+    "groesse": "Mittleres Überleben je Art in der Anwuchsphase (2–4 Jahre)",
+    "spanne": [
+      58,
+      90
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Schweiz, Testpflanzungen, 18 Arten",
+    "quelle": "schwarz-streit-2026-testpflanzungen-anwuchs",
+    "fundstelle": "S. 102, Abstract",
+    "status": "belegt",
+    "anmerkung": "Ausfälle über 30 % in kollinen und subalpinen Lagen"
+  },
+  {
+    "id": "tw-pfl-saugspannung-schwelle-trockentag",
+    "groesse": "Schwelle der Saugspannung in 15 cm Tiefe, deren Unterschreitungstage mit höherer Mortalität frischer Pflanzungen einhergehen",
+    "wert": -200,
+    "einheit": "hPa",
+    "bezugsjahr": 2024,
+    "geltung": "Schweiz, Testpflanzungen 2023–2024",
+    "quelle": "schwarz-streit-2026-testpflanzungen-anwuchs",
+    "fundstelle": "S. 104–105 (Methode); S. 107, Abb. 5",
+    "status": "belegt",
+    "anmerkung": "signifikant positive lineare Beziehung Trockentage–Mortalität bei Laub- und Nadelbäumen; Steigung nur grafisch"
+  },
+  {
+    "id": "tw-pfl-ausfall-buche-baumschule-nach-2003",
+    "groesse": "Ausfall gepflanzter Baumschul-Buchen (2+0) im Voranbau bis Herbst 2003 (Pflanzung März 2002, Trockensommer 2003)",
+    "wert": 17.9,
+    "einheit": "%",
+    "bezugsjahr": 2003,
+    "geltung": "Bayern, Kranzberger Forst, Fichtenschirm, gezäunt",
+    "quelle": "stiegler-2014-wildlinge-buche",
+    "fundstelle": "S. 61, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Wildlinge 4,8 %; bis 2012 23,1 % bzw. 12,3 %; Wirkung des Trockenjahrs nicht gegen Kontrolle getestet"
+  },
+  {
+    "id": "tw-pfl-ausfall-buche-wildlinge-nach-2003",
+    "groesse": "Ausfall gepflanzter Buchenwildlinge im Voranbau bis Herbst 2003 (Pflanzung März 2002)",
+    "wert": 4.8,
+    "einheit": "%",
+    "bezugsjahr": 2003,
+    "geltung": "Bayern, Kranzberger Forst, Fichtenschirm, gezäunt",
+    "quelle": "stiegler-2014-wildlinge-buche",
+    "fundstelle": "S. 61, Tab. 1",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "tw-pfl-erwartung-ausfall-th-2018",
+    "groesse": "Von ThüringenForst im August 2018 erwartete Kulturausfälle der Frühjahrspflanzung 2018 (Dürre, Hitze)",
+    "spanne": [
+      0,
+      50
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen, Staatswald, rund 150.000 Pflanzen April/Mai 2018",
+    "quelle": "thueringenforst-2018-mi-63-aufforstung-hitze",
+    "fundstelle": "S. 1",
+    "status": "schaetzung",
+    "anmerkung": "'bis zu 50 %'; Erwartung, keine Erhebung; als Obergrenze"
+  },
+  {
+    "id": "tw-pfl-tagesleistung-pflanzung",
+    "groesse": "Durchschnittliche Zahl gesetzter Pflanzen je Tag",
+    "spanne": [
+      300,
+      600
+    ],
+    "einheit": "Pflanzen/Tag",
+    "bezugsjahr": 2020,
+    "geltung": "Sachsen, Ratgeber",
+    "quelle": "sachsenforst-2020-waldpost-erfolgreich-pflanzen",
+    "fundstelle": "S. 1",
+    "status": "schaetzung",
+    "anmerkung": "je nach Gelände und Verfahren; nicht nach Arbeitskräften aufgeschlüsselt (vermutlich je Person); vgl. ve-pfl-* (Pflanzen je Stunde)"
+  }
+]

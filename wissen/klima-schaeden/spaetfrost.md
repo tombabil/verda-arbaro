@@ -2,9 +2,9 @@
 titel: Spätfrost – Empfindlichkeit der Baumarten, Ereignisse in Mitteldeutschland, Vorbeugung
 thema: klima-schaeden
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-21
 geltung: Mitteldeutschland (Sachsen, Brandenburg als Vergleich); Empfindlichkeitsklassen aus Bayern
-quellen: [lwf-2022-merkblatt-31-spaetfrost, sachsenforst-2020-pm-spaetfrost, lfe-2024-waldschutzbericht-brandenburg-2023, thueringenforst-2026-waldschutzinfo-eichenfrassgesellschaft, traiser-2026-klimawandel-bwi-standorte, zohner-2020-spaetfrostrisiko-europa, bigler-2018-blattaustrieb-frostrisiko]
+quellen: [lwf-2022-merkblatt-31-spaetfrost, sachsenforst-2020-pm-spaetfrost, lfe-2024-waldschutzbericht-brandenburg-2023, thueringenforst-2026-waldschutzinfo-eichenfrassgesellschaft, traiser-2026-klimawandel-bwi-standorte, zohner-2020-spaetfrostrisiko-europa, bigler-2018-blattaustrieb-frostrisiko, lenz-2015-dissertation-frostresistenz, dwd-2026-tageswerte-kl-thueringen]
 ---
 
 # Spätfrost
@@ -60,5 +60,5 @@ Buche, Tanne, Esche und Edelkastanie nicht auf Freiflächen und in Mulden pflanz
 ## Offene Fragen
 
 - Thüringer Spätfrost-Schadflächen (Zeitreihe) wurden nicht gefunden.
-- Temperaturschwellen (°C) für Triebschäden je Baumart nicht in den gelesenen Quellen.
-- Ob die Häufigkeit von Spätfrostnächten nach dem Austrieb künftig zu- oder abnimmt, ist umstritten (Nachtrag 21.12.2026). Die klimatologischen Spätfrosttage (≤ 0 °C vom 21.3. bis 31.7.) sinken an Waldorten der Bundeswaldinventur von etwa 12 (1961–1990) auf 0,8–5,0 unter RCP8.5 bis 2071–2100 [traiser-2026-klimawandel-bwi-standorte, PDF-S. 7–12; Vorabdruck]. Andere Studien finden ein steigendes Risiko von Frost nach dem Austrieb, weil der Austrieb schneller vorrückt als der letzte Frost [zohner-2020-spaetfrostrisiko-europa; bigler-2018-blattaustrieb-frostrisiko]. Thüringer Werte fehlen; Gegenüberstellung in `geodaten/klimaprojektionen-naturraeume-thueringen.md`.
+- Temperaturschwellen (°C) für Triebschäden je Baumart: für Laubbäume seit 21.12.2026 teilweise belegt (junge Blätter beim Austritt −8,5 °C Vogelkirsche bis −3,2 °C Esche, Rotbuche −4,8 °C) [lenz-2015-dissertation-frostresistenz, PDF-S. 32, 65]; Nadelbäume und Stieleiche weiter offen. Siehe `tageswetter-thueringen.md`.
+- Ob die Häufigkeit von Spätfrostnächten nach dem Austrieb künftig zu- oder abnimmt, ist umstritten (Nachtrag 21.12.2026). Die klimatologischen Spätfrosttage (≤ 0 °C vom 21.3. bis 31.7.) sinken an Waldorten der Bundeswaldinventur von etwa 12 (1961–1990) auf 0,8–5,0 unter RCP8.5 bis 2071–2100 [traiser-2026-klimawandel-bwi-standorte, PDF-S. 7–12; Vorabdruck]. Andere Studien finden ein steigendes Risiko von Frost nach dem Austrieb, weil der Austrieb schneller vorrückt als der letzte Frost [zohner-2020-spaetfrostrisiko-europa; bigler-2018-blattaustrieb-frostrisiko]. Thüringer Stationswerte seit 21.12.2026 in `tageswetter-thueringen.md` (eigene Auswertung DWD): Spätfrosttage gleicher Abgrenzung 1961–1990 → 1991–2020 Artern 8,1 → 7,9, Erfurt-Weimar 11,7 → 11,1, Bad Lobenstein 20,6 → 17,4, Kleiner Inselsberg 21,5 → 15,6 [dwd-2026-tageswerte-kl-thueringen]. Projektionen für Thüringen fehlen; Gegenüberstellung in `geodaten/klimaprojektionen-naturraeume-thueringen.md`.
