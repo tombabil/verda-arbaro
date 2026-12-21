@@ -27,3 +27,11 @@ Jahreslauf von Paarung, Welpenaufzucht und Heulaktivität frei lebender Wölfe i
 ## Grenzen
 
 Polen; Heulangaben nur als Zusammenfassung einer anderen Arbeit.
+
+## Ergänzung 21.12.2026
+Autorenfassung erneut gelesen (Zusammenfassung, Ergebnisse, Diskussion), Zeitpunkte und Bewegung der Fähen ergänzt. Allgemeine Lage der Baue hier nicht wiedergegeben.
+- Zusammenfassung, Ergebnisse: Anzeichen der Paarung vom 12. Januar bis 22. März, Blutspuren im Urin am häufigsten im Februar; erfolgreiche Paarungen zwischen 30. Januar und 1. März. Geburten (n = 11) zwischen 19. April und 12. Mai. Die Bauzeit dauerte 49–64 Tage; die Wölfe nutzten 1–3 Baue, im Mittel 27 Tage je Bau.
+- Tagesstrecke der trächtigen und säugenden Fähen (5 Fähen, 105 Sitzungen mit 24-h-Dauerpeilung): 50–30 Tage vor der Geburt im Mittel 23 km je Tag; in den 10 Tagen vor der Geburt etwa halbiert (13,5 km); in den ersten 10 Tagen danach 3,9 km und 85 % der Zeit bei den Welpen; Tag 11–30 im Mittel 13,3 km bei 74 % Zeit am Bau; zwei Monate nach der Geburt (Tag 51–70) 19,4 km. Volle Beweglichkeit 50–70 Tage nach der Geburt.
+- Größte Entfernung der Fähe vom Bau: in den 10 Tagen nach der Geburt im Mittel 0,9 km, Tag 11–30 etwa 1,2 km; erst im zweiten Lebensmonat der Welpen weiter.
+- Methoden: Territorien der untersuchten Rudel 170–300 km², Rudel mit 2–8 Tieren.
+- Diskussion (nach Jędrzejewski et al. 2001 zitiert, nicht eingesehen): In der Paarungszeit liefen erwachsene Wölfe im Mittel 26,6 km am Tag gegenüber 22,8 km im Jahresmittel.

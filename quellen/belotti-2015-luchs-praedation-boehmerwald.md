@@ -30,3 +30,10 @@ Gemessene Rissraten des Luchses an Reh und Rothirsch im Mittelgebirge (Bayerisch
 ## Grenzen
 
 Ein Gebiet mit Nationalpark-Kern und geringer Rehdichte im Inneren; kein Anteil am Gesamtbestand berechenbar, weil Bestandsdaten für das ganze Gebiet fehlen. Zehn Tiere.
+
+## Ergänzung 21.12.2026
+Quelle erneut gelesen (Tab. 1, Tab. 4, Tab. 5), Zeitbudget am Riss und Streifgebiete ergänzt.
+- Tab. 4: Zeit von Riss zu Riss (prey time) beim Reh im Mittel 5,95 Tage (Kuder), 6,71 (Luchsin), 6,40 (subadulte Luchsin) und 4,73 Tage (Luchsin mit Jungen); davon Verweilzeit am Riss (handling time) 3,34 / 3,90 / 3,61 / 2,76 Tage und Suchzeit bis zum nächsten Riss 2,49 / 2,66 / 3,01 / 1,26 Tage. Beim Rothirsch Zeit von Riss zu Riss 7,5–10,6 Tage, Verweilzeit 4,3–6,1 Tage. Die Werte gelten unter der Annahme, der Luchs jage nur diese eine Art.
+- Methoden: Zeiten von mehr als 9 Tagen (Reh) bzw. 12 Tagen (Rothirsch) wurden nicht als ein Rissereignis gewertet. Ergebnisse: Verweilzeiten im Winter kürzer als im Sommer; Familien kürzer als einzelne Luchsinnen.
+- Tab. 1: Streifgebiete (95 %-MCP) der 10 Luchse: Kuder im Mittel 432 km² (225–532), Luchsinnen 122 km² (77–166).
+- Tab. 5 (Vergleich, dort aus anderen Arbeiten zitiert): Schweizer Jura mittleres Intervall zwischen Huftierrissen 5,9 Tage (Luchsinnen) und 5,2 Tage (Kuder); Schweizer Alpen 5,0–5,1 Tage.

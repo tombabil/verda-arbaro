@@ -2,9 +2,9 @@
 titel: Wolf in Europa – Bestände, Ökologie, Konflikte und Management
 thema: wild-jagd
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-22
 geltung: Europa
-quellen: [blanco-sundseth-2023-wolf-eu, jedrzejewski-2002-rissraten-wolf, kompaniyets-2017-wolf-control-modell, di-bernardi-2025-wolves-europe, jarausch-2021-dispersal-de, wabakken-2026-ulv-skandinavien, naturvardsverket-2026-licensjakt-2027, ofb-2026-loups-2025-26, bafu-2026-regulierung-wolf, kupferschmid-thormann-2026-wolf-verjuengung, rl-eu-2025-1237-wolf, wielgus-peebles-2014-wolf-abschuss-risse, poudyal-2016-wolf-abschuss-gegenanalyse, bradley-2015-wolf-entnahme-rissrueckfall, grente-2025-wolf-abschuss-frankreich, kupferschmid-2018-wolf-calanda-verjuengung]
+quellen: [blanco-sundseth-2023-wolf-eu, reinhardt-kluth-2021-wolf-besenderung-sachsen, jedrzejewski-2002-rissraten-wolf, kompaniyets-2017-wolf-control-modell, di-bernardi-2025-wolves-europe, jarausch-2021-dispersal-de, wabakken-2026-ulv-skandinavien, naturvardsverket-2026-licensjakt-2027, ofb-2026-loups-2025-26, bafu-2026-regulierung-wolf, kupferschmid-thormann-2026-wolf-verjuengung, rl-eu-2025-1237-wolf, wielgus-peebles-2014-wolf-abschuss-risse, poudyal-2016-wolf-abschuss-gegenanalyse, bradley-2015-wolf-entnahme-rissrueckfall, grente-2025-wolf-abschuss-frankreich, kupferschmid-2018-wolf-calanda-verjuengung]
 ---
 
 # Wolf in Europa
@@ -35,7 +35,7 @@ Die Large Carnivore Initiative for Europe hat 2024 eine neuere Bewertung vorgele
 
 [jarausch-2021-dispersal-de, Abb. 5].
 
-**Sozialstruktur und Fortpflanzung.** Ein Rudel ist eine Familie aus Elternpaar und Nachwuchs, meist 5 bis 10 Tiere. Es gibt einen Wurf je Jahr mit 5 bis 6 Welpen. Territorien umfassen mehrere hundert km². Die Dichte liegt bei etwa 1 bis 3 Wölfen je 100 km² [blanco-sundseth-2023-wolf-eu, S. 12].
+**Sozialstruktur und Fortpflanzung.** Ein Rudel ist eine Familie aus Elternpaar und Nachwuchs, meist 5 bis 10 Tiere. Es gibt einen Wurf je Jahr mit 5 bis 6 Welpen. Territorien umfassen mehrere hundert km². In der Lausitz sind sie mit dichterer Besiedlung kleiner geworden: 2019–2021 im Mittel 139 km² (MCP 100), 2009–2014 noch 350 km² [reinhardt-kluth-2021-wolf-besenderung-sachsen, S. 18–19, 28]; Einzelheiten in `raumnutzung-und-bewegung.md`. Die Dichte liegt bei etwa 1 bis 3 Wölfen je 100 km² [blanco-sundseth-2023-wolf-eu, S. 12].
 
 **Hybridisierung.** Paarungen mit Haushunden kommen vor allem in Italien vor. Dort zeigten 2020/21 27 % der untersuchten Tiere Hinweise auf Hybridisierung. Aus Deutschland, Polen und Bulgarien werden nur Einzelfälle gemeldet [blanco-sundseth-2023-wolf-eu, S. 38]. In Thüringen gab es solche Fälle 2017, 2019 und 2022 (siehe `wolf-thueringen.md`).
 
