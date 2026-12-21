@@ -990,3 +990,11 @@ Zwei neue Einträge (Wirkung der Prädatorenbejagung; Rebhuhn und Fasan), 13 erg
 - **Nicht belegt:** Wirkung des Thüringer Prädatorenmanagements im Auerhuhngebiet; Überlebensraten von Fuchs und Dachs; Dichten der kleinen Marder; Myxomatose, Räude und Staupe in Thüringen; Zuständigkeit für die Bisambekämpfung. Waldschnepfe und Ringeltaube sind nicht vertieft.
 - **Zu beachten:** Drei Steckbriefe beruhen auf einer Zusammenfassung statt auf dem Rohtext und sind so vermerkt.
 
+## Nach dem Nachtrag zu den Praxisstimmen (21.12.2026, abends)
+
+Zehn weitere Videos ausgewertet (260 insgesamt): fünf zum Wasserrückhalt, je eines zu Jagdschein für Waldbesitzer, Forsteinrichtung mit Drohne, Borkenkäfer und Nationalpark, CO2-Honorierung und Großprivatwald.
+
+- **Noch zu prüfen:** Alle neuen Behauptungen sind als „noch nicht geprüft“ vermerkt (Wasser 32–39, Borkenkäfer 53–55, Jagd 103–106, Kleinprivatwald 13–15, Holzmarkt 63–69).
+- **Zu beachten:** Bei mehreren Sprechern ist der Name unsicher erkannt; Sender und Erstausstrahlung einer Reportage sind unbekannt. Die Stimmen zum Wasserrückhalt kommen fast nur von staatlichen Stellen aus Baden-Württemberg und Rheinland-Pfalz; Thüringer Stimmen fehlen.
+- **Widerspruch:** Die Aussage eines Beitrags, der Lübecker Stadtwald arbeite mit Gewinn, widerspricht dem Landesrechnungshof.
+

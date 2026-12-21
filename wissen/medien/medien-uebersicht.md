@@ -23,7 +23,7 @@ Wichtigste Befunde:
   - Öffentlich-rechtliche Wissenssendungen behandeln Waldumbau, Borkenkäfer und Rewilding regelmäßig, aber nur in Einzelfolgen. Dazu gehören Bayern 2 „Radiowissen“, SWR Kultur „Das Wissen“ und Deutschlandfunk Kultur „Zeitfragen“.
   - Eine eigene öffentlich-rechtliche Reihe zu Dauerwald oder Rewilding wurde nicht gefunden.
   - Jagd-Podcasts gibt es viele. Sie sind fast durchweg Meinungs- und Praxisangebote der Jägerschaft.
-- **Untertitel:** In sechs von sieben stichprobenhaft geprüften Videos lagen Untertitelspuren vor, meist automatisch erzeugt. Im Browser lassen sie sich ohne Zusatzsoftware über „Transkript anzeigen“ lesen. Ein direktes Herunterladen der Untertitel-Dateien gelang nicht. Ein automatisierter Massenabruf widerspräche den YouTube-Nutzungsbedingungen. Stand 21.12.2026: 250 Videos und Folgen sind inhaltlich ausgewertet, 61 in einer ersten, 66 in einer zweiten, 78 in einer dritten und 45 in einer vierten Runde; die dritte Runde kam ganz ohne YouTube aus und stützt sich auf Podcast-Feeds und veröffentlichte Transkriptionen, die vierte holte in Runde 2 ausgewählte YouTube-Videos nach (Abschnitt „Stand der Transkript-Auswertung“ und Einträge `medien/praxisstimmen-*.md`).
+- **Untertitel:** In sechs von sieben stichprobenhaft geprüften Videos lagen Untertitelspuren vor, meist automatisch erzeugt. Im Browser lassen sie sich ohne Zusatzsoftware über „Transkript anzeigen“ lesen. Ein direktes Herunterladen der Untertitel-Dateien gelang nicht. Ein automatisierter Massenabruf widerspräche den YouTube-Nutzungsbedingungen. Stand 21.12.2026: 260 Videos und Folgen sind inhaltlich ausgewertet, 61 in einer ersten, 66 in einer zweiten, 78 in einer dritten und 55 in einer vierten Runde (davon 10 in einem Nachtrag am Abend); die dritte Runde kam ganz ohne YouTube aus und stützt sich auf Podcast-Feeds und veröffentlichte Transkriptionen, die vierte holte in Runde 2 ausgewählte YouTube-Videos nach (Abschnitt „Stand der Transkript-Auswertung“ und Einträge `medien/praxisstimmen-*.md`).
 
 ## Grundlagen: Vorgehen, Begriffe, Bewertungsmaßstab
 
@@ -575,6 +575,27 @@ Auf Wunsch des Projektverantwortlichen wurden die 55 Videos nachgeholt, die in R
   - Holzverkauf und Sortierung stützen sich auf eine bayerische Waldbesitzervereinigung; Sägewerke und Holzkäufer sprechen nur am Rand.
   - Zwei Videos stammen aus dem Umfeld eines Netzwerks für Wald- und Grundstücksinvestoren (Waldbund); ihre Interessenlage ist in den Steckbriefen und im Eintrag benannt.
 
+### Ergänzung Runde 4, Nachtrag (21.12.2026, abends)
+
+Auf Wunsch des Projektverantwortlichen wurden die zehn in Runde 4 ausgewählten, aber nicht beschafften Videos am Abend nachgeholt, wieder einzeln und mit mehreren Minuten Abstand. Damit sind alle 55 Videos der Runde 4 beschafft.
+
+- **Beschaffung:** Für acht Videos wurde die Untertitelspur der Plattform abgerufen (eine vom Kanal hochgeladen, sieben automatisch erzeugt), abgerufen am 21.12.2026. Für die beiden Videos ohne Untertitelspur („Dramatische Schäden: Ist der Wald noch zu retten?“, Panorama 3, und „Der Wald-Manager des Fürsten“) wurde diesmal die Tonspur geliefert und maschinell verschriftet. Einmal verlangte die Plattform eine Bestätigung, dass kein automatisierter Zugriff vorliege; die Beschaffung ruhte daraufhin 30 Minuten und lief dann mit längeren Pausen ohne weitere Sperre durch.
+- **Dubletten:** keine.
+- **Verteilung nach Thema:**
+
+| Themenblock | Videos | Eintrag |
+|---|---|---|
+| Wasserrückhalt im Wald (zwei FVA-Vorträge, Forst erklärt, Deutscher Verband für Landschaftspflege, MEIN WALD) | 5 | ergänzt: `medien/praxisstimmen-wasser-moor-biber.md` |
+| Waldbesitzer machen den Jagdschein (BR „Unser Land“) | 1 | ergänzt: `medien/praxisstimmen-jagd-und-waldumbau.md` |
+| 3D-Forsteinrichtung mit Drohne und Scanner (FNR) | 1 | ergänzt: `medien/praxisstimmen-kleinprivatwald.md` |
+| Borkenkäfer, Insektizide und Nationalpark Harz 2019 (Panorama 3) | 1 | ergänzt: `medien/praxisstimmen-borkenkaefer-waldschutz.md` |
+| CO2-Honorierung (Familienbetriebe Land und Forst); Großprivatwald eines Adelshauses (Fernsehreportage, Upload durch Dritte) | 2 | ergänzt: `medien/praxisstimmen-holzmarkt-waldbesitz.md` |
+
+- **Faktencheck:** Die neuen Behauptungen sind als „noch nicht geprüft“ vermerkt, soweit nicht dieselbe Behauptung schon geprüft ist (verwiesen wird unter anderem auf FC-A04, FC-C09, FC-L07, FC-V09 und FC-A14).
+- **Verbleibende Schieflagen:**
+  - Wasserrückhalt ist jetzt vertreten, aber fast nur durch staatliche Stellen aus Baden-Württemberg und Rheinland-Pfalz; Wasserbehörden und Thüringer Stimmen fehlen.
+  - Die Fernsehreportage über den Großprivatwald liegt nur als Upload eines privaten Kanals vor; Sender und Erstausstrahlung sind unbekannt.
+
 ### Stand des Faktenchecks (21.12.2026, alle vier Runden)
 
 Die Behauptungen aus den Einträgen `praxisstimmen-*.md` sind in vier Runden gegen Fachliteratur, amtliche Statistik und Gesetzestexte geprüft worden (Haupteintrag `medien/praxisbehauptungen-im-faktencheck.md` mit Methode, Bilanz, ergiebigsten Fällen und Restliste; dazu 22 Teile).
@@ -639,7 +660,7 @@ Aus dieser Übersicht werden keine Kennzahlen abgeleitet. Die Datei `wissen/zahl
 - Nicht geprüft: ob die ANW, der Thüringer Waldbesitzerverband oder das FFK Gotha Videos auf anderen Plattformen oder als Einbettungen auf ihren Websites anbieten.
 - Eine belegte fachliche Einordnung der Thesen von Pierre Ibisch und Lutz Fähser im Vergleich mit Positionen der forstlichen Ressortforschung fehlt noch.
 - Fachlicher Hintergrund und Finanzierung des Betreibers von Leave Curious sind ungeklärt.
-- Inhalte der genannten Videos wurden nicht angesehen oder transkribiert. Die Auswahl der „wertvollsten“ Videos stützt sich auf Titel, Länge, Vortragende und Betreiber, nicht auf eine inhaltliche Prüfung. (Nachtrag 21.12.2026: 250 Videos und Folgen sind inzwischen über ihre Untertitelspuren bzw. Transkriptionen ausgewertet, siehe Abschnitt „Stand der Transkript-Auswertung“. Die übrigen Videos dieser Übersicht sind weiterhin nicht inhaltlich geprüft.)
+- Inhalte der genannten Videos wurden nicht angesehen oder transkribiert. Die Auswahl der „wertvollsten“ Videos stützt sich auf Titel, Länge, Vortragende und Betreiber, nicht auf eine inhaltliche Prüfung. (Nachtrag 21.12.2026: 260 Videos und Folgen sind inzwischen über ihre Untertitelspuren bzw. Transkriptionen ausgewertet, siehe Abschnitt „Stand der Transkript-Auswertung“. Die übrigen Videos dieser Übersicht sind weiterhin nicht inhaltlich geprüft.)
 
 **Prüfvermerk (unabhängige Prüfung, 18.12.2026):** Die schriftlichen Belege (Lübeck-Konzept, B.A.U.M.-Porträt, Karst et al. 2023, Göttinger Pressemitteilungen, Simard et al. 2025, waldwissen.net-Rezension und „Wir über uns“, HNEE-Profil Ibisch, Perlentaucher-Autorenangabe, ÖJV-Website, Teamseite der Waldakademie, YouTube-Nutzungsbedingungen) wurden erneut geöffnet; die Angaben stimmen. Abonnenten- und Videozahlen wurden stichprobenhaft an sieben Kanälen erneut abgelesen (Mossy Earth, Bayerische Staatsforsten, Dauerwald, EinMannimWald, Waldakademie, Wald und Holz NRW, AGDW) und stimmten überein; die übrigen Kanalangaben und alle Videolängen wurden nicht erneut abgerufen. Zu diesem Block gibt es keine Kennzahlen-Datei, weil hier bewusst keine simulationstauglichen Zahlen abgeleitet werden. (Nachtrag 19.12.2026: Inzwischen gibt es `wissen/zahlen/literatur-medien.json`; sie enthält nur Zahlen aus Literaturquellen, keine Medienzahlen.)
 
