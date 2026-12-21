@@ -4,7 +4,7 @@ thema: waldtypen
 status: belegt
 stand: 2026-12-21
 geltung: Thüringen, Hoch- und Kammlagen von Thüringer Wald und Schiefergebirge
-quellen: [bfn-2025-ffh-bericht-lrt-kon, tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, arenhoevel-2017-fichte-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, bmu-2020-ffh-bericht-2019-lrt, dwd-2024-klimamittel-1991-2020, huth-2020-wiederbewaldung-kyrill, ffk-gotha-2024-bwi4-thueringen, lwf-2014-kartieranleitung-auerhuhn, thueringenforst-2017-raufusshuhnbericht-mi, pefc-thueringen-2025-waldbericht, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, sachsenforst-2016-naturverjuengung, hellmann-1998-brockenurwald-voegel, dwd-2026-phaenologie-jahresmelder, van-der-linde-2018-ektomykorrhiza]
+quellen: [bfn-2025-ffh-bericht-lrt-kon, bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, arenhoevel-2017-fichte-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, bmu-2020-ffh-bericht-2019-lrt, dwd-2024-klimamittel-1991-2020, huth-2020-wiederbewaldung-kyrill, ffk-gotha-2024-bwi4-thueringen, lwf-2014-kartieranleitung-auerhuhn, thueringenforst-2017-raufusshuhnbericht-mi, pefc-thueringen-2025-waldbericht, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, sachsenforst-2016-naturverjuengung, hellmann-1998-brockenurwald-voegel, dwd-2026-phaenologie-jahresmelder, van-der-linde-2018-ektomykorrhiza]
 ---
 
 # Bergmischwald und montane Fichtenwälder der Kammlagen
@@ -79,18 +79,22 @@ Pflanzensoziologische Einheiten: Bazzanio-Piceetum (Peitschenmoos-Fichtenwald, R
 | Bergahorn in den Wuchsgebieten der mittleren, Hoch- und Kammlagen | 0,9–1,7 % | Thüringer Wald | [huth-2020-wiederbewaldung-kyrill, S. 15] |
 | Bewertung 9410: Fichtenanteil A/B/C | ≥ 90 / ≥ 70 / ≥ 50 % | Sachsen | [lfulg-2009-kbs-wald-lrt-sachsen, S. 76] |
 | Block-Fichtenwald: Eberesche/Birke | über 10 % der Kronenschirmfläche | Thüringen | [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 9410, S. 1] |
+| Fläche LRT 9410, Bericht 2019 | 35.051 ha (30.294–39.809), stabil | Deutschland kontinental, Daten bis 2018 | [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 311–312] |
+| davon in nicht gutem Zustand 2019 | 4.907–9.113 ha | Deutschland kontinental | [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 312] |
+| davon in FFH-Gebieten 2019 | rund 18.141 ha | Deutschland kontinental | [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 316] |
 
 ## Erhaltungszustand
 
 Thüringer Bewertungsschema (Nachtrag 19.12.2026): Die Forstverwaltung bewertet einzelne Flächen nach einem eigenen Schema von 2004 [tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, S. 2]. Für 9410: Raumstruktur A mit mehr als drei Entwicklungsphasen einschließlich mittlerem oder starkem Baumholz, B zwei Phasen; Biotop- und Altbäume A > 6, B > 3, C < 1 je ha; starkes Totholz A > 3, B > 1, C < 1; Wege C über 25 lfm/ha [ebd., Matrix S. 5 von 5]. Übersicht: `ffh-wald-lrt-bewertung-thueringen.md`.
 
-9410 in der kontinentalen Region: unzureichend, stabil (Bericht 2019) [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder]. Bericht 2025: Verbreitung günstig, Fläche, Strukturen und Funktionen sowie Zukunftsaussichten unzureichend (U1), gesamt unzureichend, Trend sich verschlechternd [bfn-2025-ffh-bericht-lrt-kon, S. 4]. Ab dem Bericht 2031 sollen die Strukturen und Funktionen von 9410 anhand der Bundeswaldinventur bewertet werden [bfn-2025-ffh-bericht-lrt-kon, S. 4].
+9410 in der kontinentalen Region: unzureichend, stabil (Bericht 2019) [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder]. Nach den Berichtsdaten 2019 waren Verbreitung und Fläche günstig, Strukturen und Funktionen sowie Zukunftsaussichten unzureichend (FV / FV / U1 / U1); die Zukunftsaussichten für Fläche und Strukturen sind „schlecht“ (poor) [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 309, 315]. Von 2019 auf 2025 ist damit auch die Fläche von FV auf U1 gefallen und der Trend von stabil auf sich verschlechternd umgeschlagen [ebd.; bfn-2025-ffh-bericht-lrt-kon, S. 4]. Bericht 2025: Verbreitung günstig, Fläche, Strukturen und Funktionen sowie Zukunftsaussichten unzureichend (U1), gesamt unzureichend, Trend sich verschlechternd [bfn-2025-ffh-bericht-lrt-kon, S. 4]. Ab dem Bericht 2031 sollen die Strukturen und Funktionen von 9410 anhand der Bundeswaldinventur bewertet werden [bfn-2025-ffh-bericht-lrt-kon, S. 4].
 
 ## Gefährdungen
 
 - Borkenkäfer, Sturm und Schneebruch treffen auch die Hochlagen (siehe `fichtenforst-mittelgebirge.md`).
 - Die Weißtanne ist fast verschwunden (0,3 %) [ffk-gotha-2024-bwi4-thueringen, S. 4]; damit fehlt eine Hauptbaumart des natürlichen Bergmischwaldes.
 - Erwärmung: Die kühlen Klimabereiche nehmen bis 2041–2070 ab [pefc-thueringen-2025-waldbericht, S. 77].
+- **Bundesbericht 2019:** Als einzige Faktoren mit hoher Bedeutung stuft der Bericht für die kontinentale Region künftige Temperaturveränderungen (N01) und Trockenheit (N02) durch den Klimawandel ein; heute wirken mit mittlerer Bedeutung u. a. Entnahme von Totholz und Altbäumen, Altholz verringernde Bewirtschaftung, Hege von Wildbeständen, Entwässerung, Sukzession sowie Konkurrenz und Pathogene [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 313–314]. Genannte Maßnahmen reichen von angepasster Verjüngung und Bewirtschaftung über Nutzungsaufgabe bis zu Klimaschutzmaßnahmen (CN01) [ebd., S. 314–315].
 
 ## Bewirtschaftung
 

@@ -2,9 +2,9 @@
 titel: Szenario-Gegend Mittleres Saaletal (Saalfeld bis Jena)
 thema: geodaten-standort
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-21
 geltung: Saaletal und Talhänge zwischen Hohenwarte/Saalfeld, Rudolstadt, Kahla und Jena/Dornburg (etwa 150–240 m Stationshöhe)
-quellen: [tlubn-2022-naturraeume-datensatz, tlubn-2019-guek200-datensatz, dwd-2024-klimamittel-1991-2020, thueringenforst-2026-forstliche-geodaten, tlubn-2026-schutzgebiete-datensatz, tlwjf-2003-steckbriefe-wald-lrt-thueringen, tlubn-2025-rekis-klimasteckbriefe, thueringenforst-2015-baumartenempfehlung-tabellenwerk]
+quellen: [tlubn-2022-naturraeume-datensatz, tlubn-2019-guek200-datensatz, dwd-2024-klimamittel-1991-2020, thueringenforst-2026-forstliche-geodaten, tlubn-2026-schutzgebiete-datensatz, tlwjf-2003-steckbriefe-wald-lrt-thueringen, tlubn-2025-rekis-klimasteckbriefe, thueringenforst-2015-baumartenempfehlung-tabellenwerk, hiekel-2004-naturraeume-thueringens]
 ---
 
 # Szenario: Mittleres Saaletal
@@ -47,4 +47,4 @@ Viele Wälder stehen an steilen, trockenen Südhängen; Holzertrag ist gering, N
 
 ## Offene Fragen
 
-- Waldanteil und Baumarten der Talhänge (keine Baumartenkarte verfügbar).
+- Waldanteil und Baumarten der Talhänge (keine Baumartenkarte verfügbar). Teilweise beantwortet nach der Naturraumbeschreibung (Stand 2004): Die Ilm-Saale-Ohrdrufer Platte hat 30–40 % Wald, überwiegend Kiefer, oft lichte Kiefernforsten auf trocken-warmen Kalkhängen [hiekel-2004-naturraeume-thueringens, S. 192, 204]; die angrenzende Saale-Sandsteinplatte hat 70 % Wald, davon 70 % Kiefer [ebd., S. 133]; in der Saaleaue gibt es nur Fragmente des Weichholz-Auenwalds mit vermutlich einheimischen Schwarz-Pappeln [ebd., S. 305]. Werte für die einzelnen Talhänge fehlen weiterhin.

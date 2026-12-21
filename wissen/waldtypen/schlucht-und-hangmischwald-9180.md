@@ -4,7 +4,7 @@ thema: waldtypen
 status: belegt
 stand: 2026-12-21
 geltung: Thüringen (Ansprache, Arten, Hainich-Fläche); Bewertungsschwellen Sachsen; Tierarten Bayern; Erhaltungszustand kontinentale Region Deutschlands
-quellen: [bfn-2025-ffh-bericht-lrt-kon, tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, bmu-2020-ffh-bericht-2019-lrt, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thueringenforst-2024-waldschutzinfo-eschentriebsterben, franz-2023-feuersalamander-blw, droessler-2025-bergahorn-thueringen, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, kutscheidt-martens-2023-pilzwurzeln]
+quellen: [bfn-2025-ffh-bericht-lrt-kon, bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, bmu-2020-ffh-bericht-2019-lrt, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thueringenforst-2024-waldschutzinfo-eschentriebsterben, franz-2023-feuersalamander-blw, droessler-2025-bergahorn-thueringen, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, kutscheidt-martens-2023-pilzwurzeln]
 ---
 
 # Schlucht- und Hangmischwälder (LRT 9180*)
@@ -48,6 +48,9 @@ Die Thüringer Liste trennt Strauch- und Krautarten nicht nach Ausbildungen; die
 | Größe | Wert | Bezug | Quelle |
 |---|---|---|---|
 | Fläche 9180 | 22.412 ha (2019: 22.352 ha) | Deutschland kontinental 2025 | [hlnug-2025-lrt-vergleich-he-de, Tabelle] |
+| Fläche 9180, Bericht 2019 | 22.352 ha (22.215–22.489), stabil | Deutschland kontinental, Daten 2005–2018 | [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 166] |
+| davon in nicht gutem Zustand 2019 | 2.566–4.765 ha | Deutschland kontinental | [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 167] |
+| davon in FFH-Gebieten 2019 | rund 12.298 ha | Deutschland kontinental | [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 172] |
 | Fläche 9180 im Nationalpark Hainich | 2,2 ha | Standarddatenbogen, Plan 2023 | [nlp-hainich-2023-nationalparkplan, S. 16, Tab. 4] |
 | Geschützte Waldbiotope Thüringen zusammen (Auen-, Bruch-, Sumpf-, Moor-, Schlucht-, Blockhalden-, Hangschuttwälder, Wälder trockenwarmer Standorte) | rund 2.600 ha | Thüringen, Bericht 2024 | [tmuen-2024-lage-der-natur-thueringen, S. 13] |
 | Mindestgröße Wald-LRT | 0,3 ha | Thüringen | [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Einleitung, S. 3] |
@@ -59,12 +62,13 @@ Die Thüringer Liste trennt Strauch- und Krautarten nicht nach Ausbildungen; die
 
 Thüringer Bewertungsschema (Nachtrag 19.12.2026): Die Forstverwaltung bewertet einzelne Flächen nach einem eigenen Schema von 2004 [tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, S. 2]. Für 9180 (prioritär, Matrix mit 91D0 und 91E0): Baumartenanteile A 100 % lebensraumtypische Gehölze und über 80 % Haupt- und Mischbaumarten, B über 90/70 %; Biotop- und Altbäume A > 6, B > 3, C < 1 je ha; starkes Totholz A > 3, B > 1, C < 1; Raumstruktur A bei zwei- oder mehrschichtigem Baumholz auf ganzer Fläche (ab 10 ha zusätzlich mindestens drei Phasen); Wege C über 25 lfm/ha [ebd., Matrix S. 4 von 5]. Die sächsischen Schwellen oben sind damit für Thüringen durch Landeswerte ergänzt. Übersicht: `ffh-wald-lrt-bewertung-thueringen.md`.
 
-Kontinentale Region Deutschlands: 2019 günstig mit sich verbesserndem Trend [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder]; 2025 in allen vier Parametern günstig (FV), Gesamttrend nach der amtlichen Übersicht „unbekannt“ [bfn-2025-ffh-bericht-lrt-kon, S. 4]. (Berichtigt am 2026-12-21: Hier stand nach der hessischen Vergleichstabelle „stabil“ [hlnug-2025-lrt-vergleich-he-de, Tabelle]; maßgeblich ist die BfN-Tabelle.) Thüringer Landeswerte wurden nicht gefunden; der Thüringer Bericht zur Lage der Natur nennt keine Werte je Lebensraumtyp und verweist auf das noch laufende Monitoring für den Bericht 2025 [tmuen-2024-lage-der-natur-thueringen, S. 52].
+Kontinentale Region Deutschlands: 2019 günstig mit sich verbesserndem Trend [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder]; 2025 in allen vier Parametern günstig (FV), Gesamttrend nach der amtlichen Übersicht „unbekannt“ [bfn-2025-ffh-bericht-lrt-kon, S. 4]. Nach den Berichtsdaten 2019 waren alle vier Parameter günstig; der verbessernde Trend beruht auf zunehmender Strukturqualität und ist als tatsächliche Veränderung gekennzeichnet [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 156, 168, 171]. (Berichtigt am 2026-12-21: Hier stand nach der hessischen Vergleichstabelle „stabil“ [hlnug-2025-lrt-vergleich-he-de, Tabelle]; maßgeblich ist die BfN-Tabelle.) Thüringer Landeswerte wurden nicht gefunden; der Thüringer Bericht zur Lage der Natur nennt keine Werte je Lebensraumtyp und verweist auf das noch laufende Monitoring für den Bericht 2025 [tmuen-2024-lage-der-natur-thueringen, S. 52].
 
 ## Gefährdungen
 
 - **Eschentriebsterben:** Die Esche ist eine der Hauptbaumarten. Der eingeschleppte Pilz *Hymenoscyphus fraxineus* wurde in Thüringen 2009 erstmals nachgewiesen; Stammfußnekrosen mindern die Standsicherheit drastisch [thueringenforst-2024-waldschutzinfo-eschentriebsterben, S. 2, 4]. Auf steilen Hängen über Wegen ist das eine Verkehrssicherungsfrage (eigene Schlussfolgerung, nicht in der Quelle).
 - **Störungszeiger:** Brennnessel und Kletten-Labkraut zeigen Nährstoffeintrag oder Störung an [lfulg-2009-kbs-wald-lrt-sachsen, S. 21].
+- **Bundesbericht 2019:** Für die kontinentale Region sind alle Beeinträchtigungen und Gefährdungen mittel bewertet: Luftschadstoffe, nicht heimische Baumarten, Entnahme von Totholz und Altbäumen, Altholz verringernde Bewirtschaftung, Sport und Freizeit, Hege von Wildbeständen sowie Konkurrenz und Pathogene (Code L06) [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 168–169]. Das Eschentriebsterben ist nicht namentlich genannt.
 - Weitere Gefährdungen (z. B. Wegebau, Steinbrüche, Ulmensterben) nennen die gelesenen Quellen für 9180 nicht ausdrücklich.
 
 ## Bewirtschaftung

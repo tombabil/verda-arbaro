@@ -4,7 +4,7 @@ thema: waldtypen
 status: belegt
 stand: 2026-12-21
 geltung: Thüringen (Ansprache, Arten); Erfassung, Untertypen und Beeinträchtigungen Sachsen; Tierarten Bayern; Erhaltungszustand kontinentale Region Deutschlands
-quellen: [bfn-2025-ffh-bericht-lrt-kon, tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, rlz-2026-artenlisten-saeugetiere-amphibien, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, utschick-2004-leitarten-waldvoegel, mueller-kroehling-2005-reptilien-wald, weckesser-schmidt-2004-luzulo-fagetum]
+quellen: [bfn-2025-ffh-bericht-lrt-kon, bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, rlz-2026-artenlisten-saeugetiere-amphibien, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, utschick-2004-leitarten-waldvoegel, mueller-kroehling-2005-reptilien-wald, weckesser-schmidt-2004-luzulo-fagetum]
 ---
 
 # Moorwälder (LRT 91D0*)
@@ -48,6 +48,9 @@ Das Kleine Zweiblatt (*Listera cordata*), eine Orchidee der Thüringer Moorwald-
 |---|---|---|---|
 | Torf- oder Nasshumusauflage | über 30 cm | Thüringen, Ansprache | [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 91D0, S. 1] |
 | Fläche 91D0 | 19.762 ha (2019: 21.152 ha) | Deutschland kontinental 2025 | [hlnug-2025-lrt-vergleich-he-de, Tabelle] |
+| Fläche 91D0, Bericht 2019 | 21.152 ha (20.982–21.323), abnehmend | Deutschland kontinental, Daten 2005–2018 | [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 213] |
+| davon in nicht gutem Zustand 2019 | 6.767–12.567 ha | Deutschland kontinental | [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 214] |
+| davon in FFH-Gebieten 2019 | rund 13.869 ha | Deutschland kontinental | [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 219] |
 | Geschützte Waldbiotope Thüringen zusammen (u. a. Moor-, Bruch-, Sumpfwälder) | rund 2.600 ha | Thüringen, Bericht 2024 | [tmuen-2024-lage-der-natur-thueringen, S. 13] |
 | Moore (Offenland-Biotope) in Thüringen | fast 300 ha | Thüringen, Bericht 2024 | [tmuen-2024-lage-der-natur-thueringen, S. 13] |
 | Mindestüberschirmung für Waldcharakter | etwa 0,3 | Sachsen | [lfulg-2009-kbs-wald-lrt-sachsen, S. 32] |
@@ -58,12 +61,13 @@ Das Kleine Zweiblatt (*Listera cordata*), eine Orchidee der Thüringer Moorwald-
 
 Thüringer Bewertungsschema (Nachtrag 19.12.2026): Die Forstverwaltung bewertet einzelne Flächen nach einem eigenen Schema von 2004 [tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, S. 2]. Für 91D0 (prioritär, Matrix mit 9180 und 91E0): Baumartenanteile A 100 % lebensraumtypische Gehölze, B über 90 %; für A mindestens drei Entwicklungsphasen mit einer Baumholzphase; wirksame Entwässerung auf über 1/3 der Fläche führt zu C; A bei den Beeinträchtigungen nur ohne forstliche Nutzung und ohne Weg [ebd., S. 8; Matrix S. 4 von 5]. Übersicht: `ffh-wald-lrt-bewertung-thueringen.md`.
 
-Kontinentale Region Deutschlands 2025 (Verbreitung / Fläche / Strukturen und Funktionen / Zukunftsaussichten / gesamt): U1 / U1 / U2 / U2 / U2; 2019 gesamt ebenfalls U2. Der Trend 2025 ist „sich verschlechternd“ [hlnug-2025-lrt-vergleich-he-de, Tabelle; bestätigt durch bfn-2025-ffh-bericht-lrt-kon, S. 4]. Thüringer Landeswerte wurden nicht gefunden.
+Kontinentale Region Deutschlands 2025 (Verbreitung / Fläche / Strukturen und Funktionen / Zukunftsaussichten / gesamt): U1 / U1 / U2 / U2 / U2; 2019 waren die Parameter genauso bewertet (U1 / U1 / U2 / U2 → U2, sich verschlechternd); Verbreitungsgebiet und Fläche sollten nach dem Bericht größer sein als heute, die Zukunftsaussichten aller drei Parameter sind „schlecht“ (poor) [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 202, 213–214, 217–218]. Der Trend 2025 ist „sich verschlechternd“ [hlnug-2025-lrt-vergleich-he-de, Tabelle; bestätigt durch bfn-2025-ffh-bericht-lrt-kon, S. 4]. Thüringer Landeswerte wurden nicht gefunden.
 
 ## Gefährdungen
 
 - **Entwässerung und Grundwasserabsenkung:** Der sächsische Schlüssel bewertet Gräben, Grundwasserabsenkung im Umfeld, menschlich verursachte Wasserstandsschwankungen, Sackung und Zersetzung des Torfkörpers sowie Entwässerungszeiger in der Vegetation als Beeinträchtigungen; auch ein künstlicher Anstau kann schaden [lfulg-2009-kbs-wald-lrt-sachsen, S. 33–34].
 - **Nährstoffeintrag** (auch durch Kirrungen), Befahrung und Torfabbau [lfulg-2009-kbs-wald-lrt-sachsen, S. 33–34].
+- **Bundesbericht 2019:** Hohe Bedeutung haben für die kontinentale Region nur Wasserfaktoren: Entwässerung für die Landwirtschaft (A31), Entwässerung allgemein (K02) und veränderte Hydrologie (K04); mittel bewertet sind u. a. Torfabbau, Wasserentnahmen, Luftschadstoffe und Trockenheit durch Klimawandel [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 216]. Maßnahmen: u. a. Wiederherstellung hydrologisch beeinträchtigter Lebensräume (CJ03), Nutzungsaufgabe (CB06), Regulierung der Wasserentnahme [ebd., S. 217].
 - **Austrocknung im Klimawandel:** Das Kleine Zweiblatt gilt als Verliererin des Klimawandels; im Siegelbach wird es nach Auflichtung künstlich beschattet [tmuen-2024-lage-der-natur-thueringen, S. 82].
 
 ## Bewirtschaftung

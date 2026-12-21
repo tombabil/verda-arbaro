@@ -36,4 +36,6 @@ Originaltabelle zum Erhaltungszustand aller Lebensraumtypen der kontinentalen Re
 
 ## Grenzen
 
+Vergleichswerte des Vorberichts mit Einzelparametern, Flächen und Beeinträchtigungen: `bfn-2019-ffh-bericht-berichtsdaten-wald-lrt` (Wald-LRT 2019).
+
 Nur Bewertungssymbole, keine Flächenwerte und keine Begründungen; Länderwerte (Thüringen) nicht enthalten. Der Code 91F1 für die Hartholzauen weicht vom Anhang-I-Code 91F0 ab; ob es sich um einen Schreibfehler handelt, ist aus der Tabelle nicht erkennbar.

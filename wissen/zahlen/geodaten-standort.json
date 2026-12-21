@@ -2157,7 +2157,7 @@
     "quelle": "hiekel-2004-naturraeume-thueringens",
     "fundstelle": "S. 41",
     "status": "belegt",
-    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe) geprüft am 20.12.2026: Buchseite nicht zugänglich; der Naturraum-Datensatz des TLUBN nennt 851,6 km² und bestätigt den Wert."
+    "anmerkung": "gerundete Angabe im Text; Summe aller 45 Naturräume rund 16.219 km² (eigene Summe). Am Original geprüft (21.12.2026): bestätigt; der Naturraum-Datensatz des TLUBN nennt 851,6 km²."
   },
   {
     "id": "geo-nr-1-3-2-waldanteil",
@@ -2169,7 +2169,7 @@
     "quelle": "hiekel-2004-naturraeume-thueringens",
     "fundstelle": "S. 41",
     "status": "belegt",
-    "anmerkung": "Angabe im Text: ca. 80 %. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
+    "anmerkung": "Angabe im Text: ca. 80 %. Am Original geprüft (21.12.2026): bestätigt."
   },
   {
     "id": "geo-nr-1-3-2-hoehe",
@@ -2184,7 +2184,7 @@
     "quelle": "hiekel-2004-naturraeume-thueringens",
     "fundstelle": "S. 43",
     "status": "belegt",
-    "anmerkung": "Ränder um 400 m, Großer Beerberg 982 m. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
+    "anmerkung": "Ränder um 400 m, Großer Beerberg 982 m. Am Original geprüft (21.12.2026): bestätigt."
   },
   {
     "id": "geo-nr-1-3-2-niederschlag",
@@ -2199,7 +2199,7 @@
     "quelle": "hiekel-2004-naturraeume-thueringens",
     "fundstelle": "S. 50",
     "status": "belegt",
-    "anmerkung": "Ränder um 800, Kamm über 1.200 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
+    "anmerkung": "Ränder um 800, Kamm über 1.200 mm; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text. Am Original geprüft (21.12.2026): bestätigt."
   },
   {
     "id": "geo-nr-1-3-2-temperatur",
@@ -2214,7 +2214,7 @@
     "quelle": "hiekel-2004-naturraeume-thueringens",
     "fundstelle": "S. 50",
     "status": "belegt",
-    "anmerkung": "5–6 °C (Gipfel unter 5); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text. Gegenprüfung am 20.12.2026: Das Original war für die Prüfung nicht zugänglich; Wert nicht als falsch erkannt, erneute Prüfung am Original steht aus."
+    "anmerkung": "5–6 °C (Gipfel unter 5); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text. Am Original geprüft (21.12.2026): bestätigt."
   },
   {
     "id": "geo-nr-1-3-3-flaeche",
@@ -3556,9 +3556,9 @@
     "bezugsjahr": 2004,
     "geltung": "Naturraum 3.6 Ilm-Saale-Ohrdrufer Platte",
     "quelle": "hiekel-2004-naturraeume-thueringens",
-    "fundstelle": "S. 192",
+    "fundstelle": "S. 195–197",
     "status": "belegt",
-    "anmerkung": "Hochfläche 450–500 m, bis 604 m, Täler bis ca. 300 m"
+    "anmerkung": "Hochflächen meist 450–500 m, höchster Punkt 603,9 m (Reinsburg, S. 195); die Platte dacht sich zum Thüringer Becken auf etwa 300 m ab (S. 197), die Geraaue im Plaueschen Grund liegt bei etwa 325 m (S. 195); Seitenangaben der Einzelwerte S. 195–197"
   },
   {
     "id": "geo-nr-3-6-niederschlag",
@@ -4792,6 +4792,1242 @@
     "fundstelle": "S. 359",
     "status": "belegt",
     "anmerkung": "7–7,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); Spanne innerhalb des Naturraums laut Text"
+  },
+  {
+    "id": "geo-nr-1-1-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "wert": -1.5,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.1 Südharz",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 28",
+    "status": "belegt",
+    "anmerkung": "−1,5 °C; am Südrand etwas wärmer; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-1-1-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "wert": 16,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.1 Südharz",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 28",
+    "status": "belegt",
+    "anmerkung": "16 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-1-2-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "wert": -1,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.2 Kyffhäuser",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 34",
+    "status": "belegt",
+    "anmerkung": "ca. −1 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-1-2-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      16,
+      17
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.2 Kyffhäuser",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 34",
+    "status": "belegt",
+    "anmerkung": "16–17 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-1-3-1-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "spanne": [
+      -2,
+      -1
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.1 Nordwestlicher Thüringer Wald",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 40",
+    "status": "belegt",
+    "anmerkung": "−1 bis −2 °C, wärmer zu den Tälern von Hörsel, Werra und Suhl; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-1-3-1-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "wert": 16,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.1 Nordwestlicher Thüringer Wald",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 40",
+    "status": "belegt",
+    "anmerkung": "16 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-1-3-2-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "spanne": [
+      -4,
+      -3
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.2 Mittlerer Thüringer Wald",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 50",
+    "status": "belegt",
+    "anmerkung": "−3 bis −4 °C, am Großen Beerberg −5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-1-3-2-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      13,
+      15
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.2 Mittlerer Thüringer Wald",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 50",
+    "status": "belegt",
+    "anmerkung": "13–15 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-1-3-3-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "wert": -3,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.3 Hohes Thüringer Schiefergebirge-Frankenwald",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 60",
+    "status": "belegt",
+    "anmerkung": "−3 °C, Kammlagen −4 °C, Schwarzatal −1 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-1-3-3-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      14,
+      15
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.3 Hohes Thüringer Schiefergebirge-Frankenwald",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 60",
+    "status": "belegt",
+    "anmerkung": "14–15 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-1-3-4-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "spanne": [
+      -3,
+      -2
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.4 Schwarza-Sormitz-Gebiet",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 68",
+    "status": "belegt",
+    "anmerkung": "−2 bis −3 °C, im Norden ca. −1 °C, im Saaletal um 0 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-1-3-4-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      14,
+      15
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.4 Schwarza-Sormitz-Gebiet",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 68",
+    "status": "belegt",
+    "anmerkung": "14–15 °C, nach Norden 16 °C, Saaletal ca. 17 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-1-3-5-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "spanne": [
+      -2,
+      0
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.5 Oberes Saaletal",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 76",
+    "status": "belegt",
+    "anmerkung": "0 bis −1 °C im Norden, −1 bis −2 °C im Süden; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-1-3-5-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      15,
+      17
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.5 Oberes Saaletal",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 76",
+    "status": "belegt",
+    "anmerkung": "16–17 °C im Norden, 15–16 °C im Süden; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-1-3-6-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "spanne": [
+      -3,
+      -1
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.6 Ostthüringer Schiefergebirge-Vogtland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 83",
+    "status": "belegt",
+    "anmerkung": "−2 bis −3 °C im Südwesten, −1 bis −2 °C im Nordosten, Elstertal 0 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-1-3-6-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      14.5,
+      17
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.6 Ostthüringer Schiefergebirge-Vogtland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 83",
+    "status": "belegt",
+    "anmerkung": "14,5–16 °C im Südwesten, 16–17 °C im Nordosten, Elstertal 18 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-1-3-7-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "wert": -1.9,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.7 Plothener Teichplatte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 88",
+    "status": "belegt",
+    "anmerkung": "−1,9 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-1-3-7-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      15,
+      16
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.7 Plothener Teichplatte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 88",
+    "status": "belegt",
+    "anmerkung": "15–16 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-1-3-8-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "wert": -1,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.8 Ronneburger Acker- und Bergbaugebiet",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 94",
+    "status": "belegt",
+    "anmerkung": "−1 °C, Elstertal und Sprottetal 0 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-1-3-8-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      17,
+      17.5
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.3.8 Ronneburger Acker- und Bergbaugebiet",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 94",
+    "status": "belegt",
+    "anmerkung": "17 °C im Südosten bis 17,5 °C im Nordwesten; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-1-4-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "wert": -3.5,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.4 Hohe Rhön",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 100",
+    "status": "belegt",
+    "anmerkung": "−3,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-1-4-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "wert": 13.5,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 1.4 Hohe Rhön",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 100",
+    "status": "belegt",
+    "anmerkung": "ca. 13,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-2-1-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "spanne": [
+      -2,
+      0
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.1 Nordthüringer Buntsandsteinland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 106",
+    "status": "belegt",
+    "anmerkung": "im Westen −1 bis −2 °C, im äußersten Westen und Osten nahe 0 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-2-1-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      16,
+      17
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.1 Nordthüringer Buntsandsteinland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 106",
+    "status": "belegt",
+    "anmerkung": "16–17 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-2-2-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "spanne": [
+      -1,
+      0
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.2 Hohe Schrecke-Schmücke-Finne",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 111",
+    "status": "belegt",
+    "anmerkung": "Höhenrücken ca. −1 °C, sonst um 0 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-2-2-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      17,
+      18
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.2 Hohe Schrecke-Schmücke-Finne",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 111",
+    "status": "belegt",
+    "anmerkung": "Höhenrücken um 17 °C, sonst bis 18 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-2-3-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "spanne": [
+      -2,
+      0
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.3 Waltershäuser Vorberge",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 118",
+    "status": "belegt",
+    "anmerkung": "Hörselaue um 0 °C, nach Südosten −2 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-2-3-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      16,
+      16.5
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.3 Waltershäuser Vorberge",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 118",
+    "status": "belegt",
+    "anmerkung": "ca. 16,5 °C, im Südosten ca. 16 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-2-4-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "wert": -1,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.4 Tannrodaer Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 124",
+    "status": "belegt",
+    "anmerkung": "−1 °C, Ilmtal ab Bad Berka um 0 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-2-4-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "wert": 16.5,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.4 Tannrodaer Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 124",
+    "status": "belegt",
+    "anmerkung": "ca. 16,5 °C, bei Bad Berka ca. 17 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-2-5-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "spanne": [
+      -2,
+      0
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.5 Paulinzellaer Buntsandstein-Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 130",
+    "status": "belegt",
+    "anmerkung": "Schwarzatal 0 °C, äußerster Westen −2 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-2-5-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      15,
+      17
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.5 Paulinzellaer Buntsandstein-Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 130",
+    "status": "belegt",
+    "anmerkung": "15–16 °C, im Osten über 17 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-2-6-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "spanne": [
+      -1.5,
+      -1
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.6 Saale-Sandsteinplatte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 138–139",
+    "status": "belegt",
+    "anmerkung": "−1 bis −1,5 °C, Täler von Saale, Weißer Elster und Orla ca. 0 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-2-6-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      16.5,
+      17.5
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.6 Saale-Sandsteinplatte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 138–139",
+    "status": "belegt",
+    "anmerkung": "16,5 bis ca. 17,5 °C im Nordwesten; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-2-7-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "spanne": [
+      -2,
+      -1
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.7 Bad Salzunger Buntsandsteinland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 145",
+    "status": "belegt",
+    "anmerkung": "−1 bis −2 °C, Täler von Werra und Suhl ca. 0 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-2-7-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      16,
+      17
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.7 Bad Salzunger Buntsandsteinland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 145",
+    "status": "belegt",
+    "anmerkung": "16–17 °C, im äußersten Südosten ca. 15 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-2-8-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "wert": -1.5,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.8 Südthüringer Buntsandstein-Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 151",
+    "status": "belegt",
+    "anmerkung": "−1,5 °C, bei Suhl, Schleusingen und im Nordwesten unter −2 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-2-8-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      15,
+      16
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.8 Südthüringer Buntsandstein-Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 151",
+    "status": "belegt",
+    "anmerkung": "15–16 °C, westliche Täler über 17 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-2-9-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "wert": -1.5,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.9 Lengsfeld-Zillbach-Bauerbacher Buntsandstein-Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 158",
+    "status": "belegt",
+    "anmerkung": "−1,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-2-9-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "wert": 16,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 2.9 Lengsfeld-Zillbach-Bauerbacher Buntsandstein-Waldland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 158",
+    "status": "belegt",
+    "anmerkung": "ca. 16 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-3-1-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "spanne": [
+      -2,
+      -1.5
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.1 Ohmgebirge-Bleicheröder Berge",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 163",
+    "status": "belegt",
+    "anmerkung": "−1,5 bis −2 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-3-1-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      16,
+      16.5
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.1 Ohmgebirge-Bleicheröder Berge",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 163",
+    "status": "belegt",
+    "anmerkung": "16–16,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-3-2-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "spanne": [
+      -2,
+      -1.5
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.2 Hainich-Dün-Hainleite",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 172",
+    "status": "belegt",
+    "anmerkung": "−1,5 bis −2 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-3-2-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      16,
+      17
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.2 Hainich-Dün-Hainleite",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 172",
+    "status": "belegt",
+    "anmerkung": "16–17 °C, wärmer am Rand zum Thüringer Becken; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-3-3-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "spanne": [
+      -2,
+      0
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.3 Werrabergland-Hörselberge",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 183",
+    "status": "belegt",
+    "anmerkung": "0 bis −2 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-3-3-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      16,
+      17
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.3 Werrabergland-Hörselberge",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 183",
+    "status": "belegt",
+    "anmerkung": "16–17 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-3-4-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "wert": -1,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.4 Fahnersche Höhe",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 187",
+    "status": "belegt",
+    "anmerkung": "−1 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-3-4-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "wert": 17,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.4 Fahnersche Höhe",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 187",
+    "status": "belegt",
+    "anmerkung": "17 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-3-5-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "wert": -1,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.5 Ettersberg",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 191",
+    "status": "belegt",
+    "anmerkung": "−1 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-3-5-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "wert": 17,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.5 Ettersberg",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 191",
+    "status": "belegt",
+    "anmerkung": "17 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-3-6-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "wert": -1.5,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.6 Ilm-Saale-Ohrdrufer Platte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 203",
+    "status": "belegt",
+    "anmerkung": "−1,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-3-6-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      16,
+      17
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.6 Ilm-Saale-Ohrdrufer Platte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 203",
+    "status": "belegt",
+    "anmerkung": "16–17 °C, maximal 18 °C, im Südwesten örtlich nur ca. 15 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-3-7-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "spanne": [
+      -2,
+      -1.5
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.7 Meininger Kalkplatten",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 213–214",
+    "status": "belegt",
+    "anmerkung": "−1,5 bis unter −2 °C (Norden und Südwesten); historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-3-7-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      15,
+      16
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.7 Meininger Kalkplatten",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 213–214",
+    "status": "belegt",
+    "anmerkung": "15–16 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-3-8-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "wert": -1.5,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.8 Schalkauer Thüringer Wald-Vorland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 221",
+    "status": "belegt",
+    "anmerkung": "−1,5 °C, örtlich unter −2 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-3-8-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      15,
+      16
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 3.8 Schalkauer Thüringer Wald-Vorland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 221",
+    "status": "belegt",
+    "anmerkung": "15–16 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-4-1-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "spanne": [
+      -2,
+      -1
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 4.1 Vorderrhön",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 231",
+    "status": "belegt",
+    "anmerkung": "−2 °C in der Südosthälfte, −1 °C im Nordwesten, Ulstertal nahe 0 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-4-1-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      15,
+      16
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 4.1 Vorderrhön",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 231",
+    "status": "belegt",
+    "anmerkung": "15–16 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-5-1-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "spanne": [
+      -1,
+      0
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 5.1 Innerthüringer Ackerhügelland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 244",
+    "status": "belegt",
+    "anmerkung": "0 bis −1 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-5-1-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      16,
+      17.5
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 5.1 Innerthüringer Ackerhügelland",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 244",
+    "status": "belegt",
+    "anmerkung": "16–17,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-5-2-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "spanne": [
+      -1,
+      0
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 5.2 Weißenfelser Lössplatte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 251",
+    "status": "belegt",
+    "anmerkung": "0 bis −1 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-5-2-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "wert": 17.5,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 5.2 Weißenfelser Lössplatte",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 251",
+    "status": "belegt",
+    "anmerkung": "etwa 17,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-5-3-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "spanne": [
+      -1,
+      0
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 5.3 Altenburger Lössgebiet",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 259",
+    "status": "belegt",
+    "anmerkung": "0 bis −1 °C, im Südwesten örtlich unter −1 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-5-3-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "wert": 17.5,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 5.3 Altenburger Lössgebiet",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 259",
+    "status": "belegt",
+    "anmerkung": "etwa 17,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-5-4-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "spanne": [
+      -2,
+      -1
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 5.4 Grabfeld",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 269",
+    "status": "belegt",
+    "anmerkung": "−1 bis −2 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-5-4-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "wert": 16,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 5.4 Grabfeld",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 269",
+    "status": "belegt",
+    "anmerkung": "16 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-6-1-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "wert": -0.5,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.1 Goldene Aue",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 276",
+    "status": "belegt",
+    "anmerkung": "−0,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-6-1-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "wert": 17.5,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.1 Goldene Aue",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 276",
+    "status": "belegt",
+    "anmerkung": "17,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-6-2-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "wert": -0.5,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.2 Helme-Unstrut-Niederung",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 283",
+    "status": "belegt",
+    "anmerkung": "−0,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-6-2-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "wert": 17.5,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.2 Helme-Unstrut-Niederung",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 283",
+    "status": "belegt",
+    "anmerkung": "17,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-6-3-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "wert": -0.5,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.3 Gera-Unstrut-Niederung",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 291",
+    "status": "belegt",
+    "anmerkung": "−0,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-6-3-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "wert": 17.5,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.3 Gera-Unstrut-Niederung",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 291",
+    "status": "belegt",
+    "anmerkung": "17,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-6-4-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "wert": -0.5,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.4 Unstrutaue Mühlhausen-Bad Langensalza",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 297",
+    "status": "belegt",
+    "anmerkung": "−0,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-6-4-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      17,
+      17.5
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.4 Unstrutaue Mühlhausen-Bad Langensalza",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 297",
+    "status": "belegt",
+    "anmerkung": "17–17,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-6-5-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "wert": -0.5,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.5 Saaleaue",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 304",
+    "status": "belegt",
+    "anmerkung": "−0,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-6-5-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      17,
+      17.5
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.5 Saaleaue",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 304",
+    "status": "belegt",
+    "anmerkung": "17–17,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-6-6-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "wert": -0.5,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.6 Werraaue Gerstungen-Creuzburg",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 310",
+    "status": "belegt",
+    "anmerkung": "−0,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-6-6-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      16.5,
+      17
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.6 Werraaue Gerstungen-Creuzburg",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 310",
+    "status": "belegt",
+    "anmerkung": "16,5–17 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-6-7-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "spanne": [
+      -1.5,
+      -1
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.7 Werraaue Meiningen-Vacha",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 318",
+    "status": "belegt",
+    "anmerkung": "−1 bis −1,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-6-7-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "wert": 16.5,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.7 Werraaue Meiningen-Vacha",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 318",
+    "status": "belegt",
+    "anmerkung": "16,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-6-8-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "wert": -1.5,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.8 Steinachaue",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 325",
+    "status": "belegt",
+    "anmerkung": "−1,5 °C, am Übergang zum Schiefergebirge örtlich −2 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-6-8-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      15,
+      16
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 6.8 Steinachaue",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 325",
+    "status": "belegt",
+    "anmerkung": "von über 16 °C im Süden bis ca. 15 °C im Norden; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-7-1-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "wert": -1,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 7.1 Zechsteingürtel am Südharz",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 333",
+    "status": "belegt",
+    "anmerkung": "−1 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-7-1-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      16,
+      17
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 7.1 Zechsteingürtel am Südharz",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 333",
+    "status": "belegt",
+    "anmerkung": "16–17 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-7-2-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "spanne": [
+      -1,
+      0
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 7.2 Zechsteingürtel am Kyffhäuser",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 341",
+    "status": "belegt",
+    "anmerkung": "−1 bis 0 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-7-2-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "spanne": [
+      17,
+      18
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 7.2 Zechsteingürtel am Kyffhäuser",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 341",
+    "status": "belegt",
+    "anmerkung": "17–18 °C, höhere Werte an südexponierten Lagen; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-7-3-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "spanne": [
+      -1,
+      0
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 7.3 Orlasenke",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 349",
+    "status": "belegt",
+    "anmerkung": "−1 bis 0 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-7-3-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "wert": 17,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 7.3 Orlasenke",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 349",
+    "status": "belegt",
+    "anmerkung": "17 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-7-4-januar",
+    "groesse": "Mittlere Lufttemperatur im Januar",
+    "wert": -1.5,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 7.4 Zechsteingürtel bei Bad Liebenstein",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 359",
+    "status": "belegt",
+    "anmerkung": "−1,5 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
+  },
+  {
+    "id": "geo-nr-7-4-juli",
+    "groesse": "Mittlere Lufttemperatur im Juli",
+    "wert": 16.5,
+    "einheit": "°C",
+    "bezugsjahr": 2004,
+    "geltung": "Naturraum 7.4 Zechsteingürtel bei Bad Liebenstein",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 359",
+    "status": "belegt",
+    "anmerkung": "16,5 °C, im Südosten knapp unter 16 °C; historischer Normalwert; Klimakarten des Werks nach der Reihe 1961–1990 (S. 13); am Original gelesen 21.12.2026"
   },
   {
     "id": "geo-flaeche-wald-forsteinrichtung",

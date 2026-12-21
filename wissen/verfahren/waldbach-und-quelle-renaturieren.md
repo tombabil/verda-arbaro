@@ -2,9 +2,9 @@
 titel: Waldbach und Quelle renaturieren – Totholz, Fichten am Bach, Durchlässe, Quellfassungen
 thema: verfahren
 status: schaetzung
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringer Wald (Projektkosten Naturstiftung David); Deutschland (Durchlässe, Totholz); Bayern (Quellen)
-quellen: [naturstiftung-david-2020-steckbriefe-waldbach, johst-2020-feuersalamander-thueringer-wald, johst-2020-werra-waldbaeche-enl, wellhaeuser-schmidt-2026-nwfva-pi-3-durchgaengigkeit, seidel-mutz-2012-holzeinbau-tieflandbach, dahm-2014-uba-texte-43-renaturierung, lfu-lbv-2023-quellbroschuere, lbv-2011-quellschutz-staatsforst, lfu-bayern-2025-hygieneprotokoll, whg-2026, bnatschg-2026, tmuenf-2026-frl-aktion-fluss, tmuenf-frl-fliessgewaesserdurchgaengigkeit-dritte, tmuen-2023-frl-enl, bmukn-2026-frl-ank-auen, tmuenf-2025-frl-forst]
+quellen: [naturstiftung-david-2020-steckbriefe-waldbach, johst-2020-feuersalamander-thueringer-wald, johst-2020-werra-waldbaeche-enl, wellhaeuser-schmidt-2026-nwfva-pi-3-durchgaengigkeit, seidel-mutz-2012-holzeinbau-tieflandbach, dahm-2014-uba-texte-43-renaturierung, lfu-lbv-2023-quellbroschuere, lbv-2011-quellschutz-staatsforst, lfu-bayern-2025-hygieneprotokoll, whg-2026, bnatschg-2026, tmuenf-2026-frl-aktion-fluss, tmuenf-frl-fliessgewaesserdurchgaengigkeit-dritte, tmuen-2023-frl-enl, bmukn-2026-frl-ank-auen, tmuenf-2025-frl-forst, tlubn-2021-rote-listen-thueringen]
 ---
 
 # Waldbach und Quelle renaturieren
@@ -24,6 +24,8 @@ Waldbäche im Thüringer Wald sind oft durch Fichten bis ans Ufer, fehlendes Tot
 **Quellen.** Quellwasser hat meist ganzjährig 7–11 °C; in mitteleuropäischen Quellen leben etwa 500 spezialisierte oder typische Arten [lfu-lbv-2023-quellbroschuere]. Im bayerischen Staatswald waren von 1.838 kartierten Quellen etwa 75 % unverändert und etwa 200 verbaut; Wildfütterungen sollen mindestens 10 m Abstand halten [lbv-2011-quellschutz-staatsforst]. Quellbereiche und naturnahe Bachabschnitte sind gesetzlich geschützte Biotope [bnatschg-2026, § 30 Abs. 2 Nr. 1 und 2].
 
 **Feuersalamander.** Im Gera-Gebiet stieg die Summe der gezählten Larven von 320–400 (bis 2013) auf 808 (2019), im Großen Übeltal von 22 auf 117; ein Kontrollgebiet gab es nicht [johst-2020-feuersalamander-thueringer-wald; Eigenangabe]. Bei allen Arbeiten am Bach Hygiene gegen den Salamanderfresserpilz einhalten [lfu-bayern-2025-hygieneprotokoll]. Mehr im Eintrag „Feuersalamander und Salamanderpest (Bsal)“ (Ordner arten).
+
+**Fische der Waldbäche.** Nach der Roten Liste Thüringen 2021 sind Bachforelle und Westgroppe ungefährdet, das Bachneunauge steht nur noch auf der Vorwarnliste; Groppe und Neunauge, die Charakterarten der Bachoberläufe, haben sich durch bessere Wasserqualität und Renaturierungen erholt. Als wichtigste verbleibende Ursachen nennen die Listenautoren Strukturdefizite, die Verdichtung der Gewässersohle (Kolmation), fehlende Durchgängigkeit, Prädation und Stoffeinträge [tlubn-2021-rote-listen-thueringen, S. 89–90]. Einzelheiten in `../arten/rote-liste-thueringen-waldarten.md`.
 
 **Förderung.** Aktion Fluss Thüringen fördert zu 100 % nur Gewässerunterhaltungsverbände [tmuenf-2026-frl-aktion-fluss]; Durchgängigkeit an Anlagen Dritter bis 90 % ab 50.000 € [tmuenf-frl-fliessgewaesserdurchgaengigkeit-dritte]; ENL ab 25.000 € [tmuen-2023-frl-enl]; ANK-Auenrenaturierung bis 90 % auch für Private [bmukn-2026-frl-ank-auen]; Wegebau mit Durchlässen nach FRL Forst bis 70 % [tmuenf-2025-frl-forst, S. 6].
 

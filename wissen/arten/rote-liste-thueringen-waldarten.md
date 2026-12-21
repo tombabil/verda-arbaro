@@ -2,7 +2,7 @@
 titel: Rote-Liste-Status der in der Wissensbasis genannten Waldarten (Thüringen und Deutschland)
 thema: arten
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringen (Rote Listen 2021, Gesamttabelle der Gefährdungsanalyse); Deutschland (Rote Listen 2020, nur Säugetiere und Lurche); Waldgesellschaften Thüringen 2021 mit Vergleich zum Stand der TLWJF-Steckbriefe 2003
 quellen: [tlubn-2021-rote-listen-thueringen, ift-2021-bericht-rote-liste-fledermaeuse, tmuen-2024-lage-der-natur-thueringen, rlz-2026-artenlisten-saeugetiere-amphibien, rlz-2020-feuersalamander, franz-2023-feuersalamander-blw, gminder-2021-pilze-nationalpark-hainich, tlwjf-2003-steckbriefe-wald-lrt-thueringen, tlug-2010-artensteckbrief-hirschkaefer]
 ---
@@ -105,6 +105,24 @@ Alle Werte ohne eigenen Beleg: [tlubn-2021-rote-listen-thueringen, Gesamttabelle
 | *Rana temporaria* | Grasfrosch | * | = | h | < | v | = | V |  |
 | *Salamandra salamandra* | Feuersalamander | 3 | – | mh | << | v | = | V | 2011 Vorwarnliste (S. 81) |
 | *Triturus cristatus* | Nördlicher Kammmolch | 3 | = | mh | << | v | = | 3 |  |
+
+### Fische und Rundmäuler (Arten der Wald- und Quellbäche)
+
+Ausgewählt sind nur Arten kleiner, kühler Fließgewässer, wie sie im Wald vorkommen; Flussarten nur zum Vergleich. Fundortangaben werden bewusst nicht wiedergegeben. Kapitel Müller, Schmalz, Schmalz & Wagner, 5. Fassung, Stand 11/2020 [tlubn-2021-rote-listen-thueringen, S. 88–92]; Werte der Zeile aus der Gesamttabelle.
+
+| Art (Name in der Liste) | Deutscher Name laut Liste | Kat. Th 2021 | Veränd. | Bestand | Trend lang | Trend kurz | Risiko | RL D 2020 | Anmerkung |
+|---|---|---|---|---|---|---|---|---|---|
+| *Salmo trutta* (stationäre Binnenform) | Atlantische Forelle (Bachforelle) | * | = | sh | << | ^ | = | – |  |
+| *Cottus gobio* | Westgroppe | * | + | sh | <<< | ^ | – (D, I) | – | Charakterart der Bachoberläufe; 2011 in der Roten Liste (S. 89) |
+| *Lampetra planeri* | Bachneunauge | V | + | h | <<< | ^ | – (D, I) | – | von 2 auf die Vorwarnliste (S. 89) |
+| *Phoxinus phoxinus* | Elritze | * | = | h | << | ^ | = | – |  |
+| *Barbatula barbatula* | Schmerle | * | = | sh | > | = | = | – |  |
+| *Gobio gobio* | Gründling | V | – | h | << | (v) | = | – | neu auf der Vorwarnliste (S. 89) |
+| *Squalius cephalus* | Döbel | V | – | h | (<) | (v) | = | – | neu auf der Vorwarnliste (S. 89) |
+| *Thymallus thymallus* | Äsche | 2 | = | mh | (<) | vv | – (D, R) | – | Leitart des Gebirgsvorlands, Kormoran (S. 90) |
+| *Anguilla anguilla* | Europäischer Aal | 1 | – | ss | (<) | vvv | = | – | Ursache europaweit (S. 90) |
+
+Die Listenautoren führen die Erholung von Westgroppe und Bachneunauge auf bessere Wasserqualität in den Oberläufen und auf Renaturierungen zurück (S. 89). Als Hauptursachen der verbleibenden Gefährdung nennen sie Strukturdefizite, die Verdichtung der Gewässersohle (Kolmation: das Kieslückensystem geht verloren, alle Kieslaicher pflanzen sich schlechter fort), fehlende Durchgängigkeit, Prädation und Stoffeinträge (S. 90). Gesamtzahlen: 46 Arten, 20 von 41 bewerteten in der Roten Liste (48,8 %), 8 ausgestorben oder verschollen (S. 88–89); Kennzahlen `wta-rlth21-fische-*`.
 
 ### Laufkäfer
 
@@ -568,12 +586,14 @@ Anzahl bewerteter und gefährdeter Taxa je waldrelevanter Gruppe, Kategorien der
 - **Gefährdungsanteil:** Der Landesbericht nennt für 2021 „40 %“ gefährdete Arten, wertet das gegenüber 41,4 % (2011) als leichte Verbesserung und schreibt zugleich, der Zustand der Tierarten habe sich leicht verschlechtert [tmuen-2024-lage-der-natur-thueringen, S. 30, 56]. Kein Widerspruch, aber die Gesamtzahl fasst gegenläufige Gruppen zusammen.
 - **Hartholzaue ausgestorben?** Die Rote Liste stuft den Biotoptyp „Hartholzauenwälder“ und die Gesellschaft Querco-Ulmetum als ausgestorben ein (letzter Nachweis jeweils vor 1900) [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]. Die Thüringer LRT-Steckbriefe beschreiben dagegen einen LRT 91F0 mit Querco-Ulmetum (2003: Kategorie 1) [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 91F0]. Ob die Liste strengere Maßstäbe an eine intakte Hartholzaue (Überflutung) anlegt oder ob es 91F0-Flächen nur noch als verarmte Bestände gibt, sagen die gelesenen Teile nicht.
 - **Wasserfledermaus:** ungefährdet, obwohl nur noch „selten“ und kurzfristig abnehmend, weil der langfristige Trend positiv ist; die Listenautoren halten eine Schwäche des bundesweiten Einstufungsschemas für möglich [ift-2021-bericht-rote-liste-fledermaeuse, S. 29, 50].
+- **Moderlieschen:** im Fischkapitel Kategorie G (Text S. 89, Liste S. 91), in der Gesamttabelle ungefährdet mit Veränderung „+“ [tlubn-2021-rote-listen-thueringen]. Maßgeblich ist das Kapitel; die Gesamttabelle ergibt deshalb nur 19 statt 20 Fischarten in der Roten Liste. Für Waldbäche ohne Bedeutung (Stillgewässerart).
 - **Spechte und Schwarzstorch ungefährdet:** Die bisher in der Wissensbasis als Leitarten behandelten Spechte (Mittel-, Schwarz-, Grauspecht) und der Schwarzstorch sind in Thüringen nicht gefährdet; ihr rechtlicher Schutz (Anhang I Vogelschutzrichtlinie, streng geschützt) bleibt davon unberührt [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse].
 
 ## Bedeutung für Waldbesitzer
 
 Eine hohe Rote-Liste-Kategorie allein schränkt die Bewirtschaftung nicht ein; rechtlich maßgeblich sind der Schutz nach Bundesnaturschutzgesetz und die FFH- und Vogelschutz-Anhänge. Die Liste zeigt aber, wo Rücksicht am meisten bewirkt:
 - Waldfledermäuse: Mops-, Bechstein-, Nymphenfledermaus und beide Abendsegler verlieren Quartiere vor allem durch die Fällung von Höhlenbäumen und durch Sommereinschläge, bei der Mopsfledermaus ausdrücklich auch von Kalamitätsholz und stehendem Totholz [ift-2021-bericht-rote-liste-fledermaeuse, S. 33, 35–36, 38–39, 49]; siehe `../arten/waldfledermaeuse.md`.
+- Waldbäche: Westgroppe und Bachneunauge haben sich durch sauberere Oberläufe erholt; ihr größtes Risiko ist jetzt Feinsediment, das das Kieslückensystem verstopft (Kolmation) [tlubn-2021-rote-listen-thueringen, S. 90]. Eigene Folgerung, in der Liste nicht ausgeführt: Bodenschonende Holzernte in Bachnähe, keine Rückegassen durch Bäche und durchgängige Durchlässe dürften ihnen unmittelbar nützen (siehe `../verfahren/waldbach-und-quelle-renaturieren.md`).
 - Lichte, alte Eichenwälder und Eichen-Trockenwälder sind als Biotoptyp stark gefährdet und Lebensraum mehrerer stark gefährdeter oder vom Aussterben bedrohter Arten (Nymphenfledermaus, Weißfingerkraut-Traubeneichen-Wald) [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse; S. 55].
 - Moor- und Bruchwälder sowie Nieder- und Mittelwälder stehen als Biotoptypen in den Kategorien 1 und 2 [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse].
 

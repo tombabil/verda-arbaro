@@ -4,7 +4,7 @@ thema: waldtypen
 status: belegt
 stand: 2026-12-21
 geltung: Thüringen (Ansprache, Arten, Hainich-Fläche); Erfassung und Wasserhaushalt Sachsen; Tierarten Bayern; Erhaltungszustand kontinentale Region Deutschlands
-quellen: [bfn-2025-ffh-bericht-lrt-kon, tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thueringenforst-2024-waldschutzinfo-eschentriebsterben, bushart-suck-2008-pnv-thueringen, pefc-thueringen-2015-waldbericht, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, wartena-ewald-2020-sonderstandorte-hainich, utschick-2004-leitarten-waldvoegel, djv-2026-jahresstrecken-raubwild-feldhase, tlt-2024-drs-7-10467-waschbaer, kutscheidt-martens-2023-pilzwurzeln]
+quellen: [bfn-2025-ffh-bericht-lrt-kon, bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, lfu-lwf-2022-handbuch-lrt-bayern, hlnug-2025-lrt-vergleich-he-de, nlp-hainich-2023-nationalparkplan, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thueringenforst-2024-waldschutzinfo-eschentriebsterben, bushart-suck-2008-pnv-thueringen, pefc-thueringen-2015-waldbericht, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, wartena-ewald-2020-sonderstandorte-hainich, utschick-2004-leitarten-waldvoegel, djv-2026-jahresstrecken-raubwild-feldhase, tlt-2024-drs-7-10467-waschbaer, kutscheidt-martens-2023-pilzwurzeln]
 ---
 
 # Auenwälder (LRT 91E0* und 91F0)
@@ -63,6 +63,9 @@ Der Fischotter gilt in Thüringen als gefährdet; er galt von 1974 bis zum Wiede
 |---|---|---|---|
 | Fläche 91E0 | 69.381 ha (2019: 76.611 ha) | Deutschland kontinental 2025 | [hlnug-2025-lrt-vergleich-he-de, Tabelle] |
 | Fläche 91F0 | 18.399 ha (2019: 16.385 ha) | Deutschland kontinental 2025 | [hlnug-2025-lrt-vergleich-he-de, Tabelle] |
+| Fläche 91E0 / 91F0, Bericht 2019 | 76.611 ha (76.228–76.994) / 16.385 ha (14.798–17.972), beide stabil | Deutschland kontinental, Daten 2005–2018 | [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 240, 266] |
+| davon in nicht gutem Zustand 2019 | 91E0: 13.579–25.217 ha; 91F0: 4.582–6.730 ha | Deutschland kontinental | [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 241, 267] |
+| davon in FFH-Gebieten 2019 | 91E0: rund 39.259 ha; 91F0: rund 16.050 ha (fast die ganze Fläche) | Deutschland kontinental | [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 246, 272] |
 | Fläche 91E0 im Nationalpark Hainich | 16,3 ha | Standarddatenbogen, Plan 2023 | [nlp-hainich-2023-nationalparkplan, S. 16, Tab. 4] |
 | Geschützte Waldbiotope Thüringen zusammen (u. a. Auen-, Bruch-, Sumpfwälder) | rund 2.600 ha | Thüringen, Bericht 2024 | [tmuen-2024-lage-der-natur-thueringen, S. 13] |
 | Mindestfläche Erfassung 91E0 | 1.000 m² bzw. 100 m Länge bei galerieartigen Beständen | Sachsen | [lfulg-2009-kbs-wald-lrt-sachsen, S. 47–56] |
@@ -77,6 +80,8 @@ Kontinentale Region Deutschlands 2025 (Verbreitung / Fläche / Strukturen und Fu
 - 91E0: FV / U1 / U2 / U2 / U2; 2019 ebenfalls U2. Trend 2025 „sich verschlechternd“, 2019 „sich verbessernd“.
 - 91F0: U1 / U2 / U2 / U2 / U2; 2019 U2. Trend 2025 „sich verschlechternd“.
 
+Berichtsdaten 2019 im Einzelnen: 91E0 FV / U1 / U2 / U2 → U2; der verbessernde Trend beruht auf zunehmender Strukturqualität und ist als tatsächliche Veränderung gekennzeichnet; die Zukunftsaussichten sind für die Fläche „schlecht“, für die Strukturen „sehr schlecht“ (bad) [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 229, 241–245]. 91F0 U1 / U1 / U2 / U2 → U2, sich verschlechternd, ebenfalls als tatsächliche Veränderung gekennzeichnet; die Strukturqualität nimmt ab [ebd., S. 255, 267–268, 271]. Bei beiden LRT liegt die günstige Referenzfläche über der aktuellen, bei 91F0 auch das günstige Verbreitungsgebiet [ebd., S. 241, 265–267]. Gegenüber 2019 hat sich damit bei 91E0 der Trend umgekehrt und bei 91F0 die Fläche von U1 auf U2 verschlechtert, obwohl die berichtete Fläche zunahm [ebd.; hlnug-2025-lrt-vergleich-he-de, Tabelle].
+
 Die amtliche Übersicht des BfN bestätigt Bewertungen und Trends; sie führt die Hartholzauen unter dem Code „91F1“, was vom Anhang-I-Code 91F0 abweicht [bfn-2025-ffh-bericht-lrt-kon, S. 4].
 
 Thüringer Landeswerte wurden nicht gefunden.
@@ -85,6 +90,7 @@ Thüringer Landeswerte wurden nicht gefunden.
 
 - **Eschentriebsterben:** In Thüringen seit 2009; auf staunassen oder grundwassernahen Standorten sind die Schäden schwerer; Stammfußnekrosen mit Wurzelfäule mindern die Standsicherheit rasch [thueringenforst-2024-waldschutzinfo-eschentriebsterben, S. 2, 4, 7]. Damit trifft die Krankheit gerade die Auenwälder.
 - **Verlust der Überflutung und Grundwasserabsenkung:** Ohne Überflutungsregime verlieren Weichholzauen ihre Grundlage, Hartholzauen entwickeln sich langfristig zum Eichen-Hainbuchenwald [lfulg-2009-kbs-wald-lrt-sachsen, S. 47–58]. In Thüringen gilt 91E0 nur, wo die Bindung an das Fließgewässer funktioniert [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 91E0, S. 1].
+- **Bundesbericht 2019:** Hohe Bedeutung haben bei 91E0 Veränderungen der Fließgewässer für die Landwirtschaft (A33), Dämme (K03), veränderte Hydrologie (K04) und Konkurrenz/Pathogene (L06, worunter das Eschentriebsterben fallen dürfte; der Bericht nennt es nicht), künftig auch invasive Arten (I02) [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 242–243]. Bei 91F0 sind Hege von Wildbeständen (G08), veränderte Hydrologie (K04) und Konkurrenz/Pathogene (L06) hoch bewertet; mittel u. a. geänderte Überflutung durch Hochwasserschutz (F28), Dämme und invasive Arten [ebd., S. 268–269]. Maßnahmen beider LRT zielen u. a. auf die Minderung und Wiederherstellung hydrologischer Veränderungen (CJ02, CJ03) [ebd., S. 244, 270].
 - **Neophyten:** Drüsiges Springkraut und Gauklerblume kommen in den Thüringer Auenwäldern vor [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbriefe 91E0 und 91F0, S. 2]; wie stark sie den LRT beeinträchtigen, sagen die gelesenen Quellen nicht.
 
 ## Bewirtschaftung

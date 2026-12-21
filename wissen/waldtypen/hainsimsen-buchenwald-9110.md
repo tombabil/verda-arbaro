@@ -2,9 +2,9 @@
 titel: Hainsimsen-Buchenwald (FFH-Lebensraumtyp 9110)
 thema: waldtypen
 status: umstritten
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringen (Arten und Regeln); Bewertungsschwellen Sachsen; Erhaltungszustand kontinentale Region Deutschlands
-quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, arenhoevel-2017-fichte-thueringen, dwd-2024-klimamittel-1991-2020, ffk-gotha-2024-bwi4-thueringen, lwf-2009-kartieranleitung-schwarzspecht, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, weckesser-schmidt-2004-luzulo-fagetum, utschick-2004-leitarten-waldvoegel, corsmann-1989-buchenwald-brutvoegel, reil-2017-roetelmaus-dichte, hochleitner-2026-siebenschlaefer-mast, blaschke-2022-pilze-buche, dwd-2026-phaenologie-jahresmelder]
+quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, bmu-2020-ffh-bericht-2019-lrt, bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, hlnug-2025-lrt-vergleich-he-de, arenhoevel-2017-fichte-thueringen, dwd-2024-klimamittel-1991-2020, ffk-gotha-2024-bwi4-thueringen, lwf-2009-kartieranleitung-schwarzspecht, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, weckesser-schmidt-2004-luzulo-fagetum, utschick-2004-leitarten-waldvoegel, corsmann-1989-buchenwald-brutvoegel, reil-2017-roetelmaus-dichte, hochleitner-2026-siebenschlaefer-mast, blaschke-2022-pilze-buche, dwd-2026-phaenologie-jahresmelder]
 ---
 
 # Hainsimsen-Buchenwald (LRT 9110)
@@ -62,6 +62,9 @@ Als Grundeinheiten (Standortpotenzial) nennt das Werk: Typischer Hainsimsen-Buch
 | Mindestgröße LRT | 0,3 ha | Thüringen | [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Einleitung S. 3 (PDF-S. 4), Abschnitt 3.1/3.2] |
 | Buchenanteil in Fichten-Buchen-Mischwäldern der Klimabereiche K und H | mehr als 30 % im Oberstand oder auf mehr als 30 % der Fläche im Zwischen-/Unterstand | Thüringen | [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Steckbrief 9110, S. 1] |
 | Fläche LRT 9110 | 645.783 ha (2019: 685.139 ha) | Deutschland kontinental, Bericht 2025 | [hlnug-2025-lrt-vergleich-he-de, Tabelle] |
+| Fläche LRT 9110, Bericht 2019 | 685.139 ha (674.435–695.844), zunehmend | Deutschland kontinental, Daten 2005–2018 | [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 12] |
+| davon in nicht gutem Zustand 2019 | 23.980–44.534 ha | Deutschland kontinental | [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 13] |
+| davon in FFH-Gebieten 2019 | rund 183.040 ha, zunehmend | Deutschland kontinental | [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 18] |
 | Buchenanteil Holzboden | 21,0 % | Thüringen 2022, alle Buchenwaldtypen | [ffk-gotha-2024-bwi4-thueringen, S. 4] |
 | Buchen-Zuwachs | 10,2 → 6,7 m³/ha/Jahr | Thüringen, 2002–12 → 2012–22 | [ffk-gotha-2024-bwi4-thueringen, S. 9] |
 | Bewertung A: starkes Totholz | ≥ 3 Stück/ha (≥ 1 stehend) | Sachsen | [lfulg-2009-kbs-wald-lrt-sachsen, S. 6] |
@@ -74,12 +77,15 @@ Die Thüringer Fläche des LRT 9110 wurde in keiner frei zugänglichen Quelle ge
 
 Thüringer Bewertungsschema (Nachtrag 19.12.2026): Die Forstverwaltung bewertet einzelne Flächen nach einem eigenen Schema von 2004 [tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, S. 2]. Für 9110 (gemeinsame Matrix mit 9130) gilt: Biotop- und Altbäume A > 6, B > 3, C < 3 je ha; starkes Totholz A > 3, B > 1, C < 1 Stück je ha; Raumstruktur A mit mehr als drei Entwicklungsphasen und über 50 % mittlerem oder starkem Baumholz, B zwei Phasen und über 20 %; Zerschneidung C ab über 35 lfm befestigter Wege je ha [ebd., Matrix S. 1 von 5]. Die oben genannten sächsischen Schwellen sind damit für Thüringen durch Landeswerte ersetzt; sie liegen fast gleich. Übersicht: `ffh-wald-lrt-bewertung-thueringen.md`.
 
-Kontinentale Region Deutschlands: günstig, Trend sich verbessernd (Berichte 2019 und 2025) [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder; hlnug-2025-lrt-vergleich-he-de, Tabelle]. In der atlantischen Region war er 2019 unzureichend [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder]. Landeswerte Thüringen: nicht gefunden.
+Kontinentale Region Deutschlands: günstig, Trend sich verbessernd (Berichte 2019 und 2025) [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder; hlnug-2025-lrt-vergleich-he-de, Tabelle]. In der atlantischen Region war er 2019 unzureichend [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder].
+
+Einzelheiten des Berichts 2019 (kontinental): Alle vier Parameter günstig; Fläche zunehmend, Strukturen und Verbreitung stabil; die günstige Referenzfläche entspricht etwa der aktuellen [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 1, 11–14, 17]. Nur etwa 3–7 % der Fläche waren in nicht gutem Zustand (eigene Rechnung aus den Spannen) [ebd., S. 12–13]. Der verbessernde Gesamttrend beruht nach dem Bericht auf besseren Daten und anderer Methode, nicht auf einer tatsächlichen Veränderung [ebd., S. 17–18]. In der atlantischen Region waren die Strukturen und Funktionen unzureichend [ebd., S. 1]. Landeswerte Thüringen: nicht gefunden.
 
 ## Gefährdungen
 
 - Ersatz durch Nadelholz: Thüringen ist nach der PNV-Karte überwiegend ein Buchenwaldland, natürliche Fichtenwälder gäbe es nur in Hoch- und Kammlagen [arenhoevel-2017-fichte-thueringen, S. 81–82]; viele Fichtenforsten stocken daher auf potenziellen Buchenwaldstandorten (siehe `fichtenforst-mittelgebirge.md`).
 - Rückgang des Buchenzuwachses um rund ein Drittel zwischen den beiden letzten Inventurperioden [ffk-gotha-2024-bwi4-thueringen, S. 9]; die Quelle nennt als Grund allgemein den Klimawandel.
+- Der Bundesbericht 2019 bewertet für die kontinentale Region alle genannten Faktoren mit mittlerer Bedeutung: Einbringen nicht heimischer Baumarten, Entnahme von Totholz und Altbäumen, Altholz verringernde Bewirtschaftung, Bodenbearbeitung, Hege von Wildbeständen und Luftschadstoffe; nur die landwirtschaftlich verursachte Luftverschmutzung (Stickstoff) ist als künftige Gefährdung hoch eingestuft [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 14–15]. Genannte Maßnahmen sind u. a. angepasste Verjüngung und Bewirtschaftung, Nutzungsaufgabe, Regulierung der Jagd und des Einflusses der Wildhege [ebd., S. 16].
 - Gesellschaftsfremde Baumarten (z. B. Douglasie, Lärche) ab 30 % lassen den LRT-Status entfallen [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Einleitung S. 3 (PDF-S. 4), Abschnitt 3.1/3.2].
 
 ## Bewirtschaftung

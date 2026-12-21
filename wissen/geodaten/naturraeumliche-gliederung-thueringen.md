@@ -2,7 +2,7 @@
 titel: Naturräumliche Gliederung Thüringens als Geodatensatz
 thema: geodaten-standort
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-21
 geltung: Freistaat Thüringen
 quellen: [tlubn-2022-naturraeume-datensatz, bushart-suck-2008-pnv-thueringen, hiekel-2004-naturraeume-thueringens, dwd-2024-klimamittel-1991-2020, ffk-gotha-2024-bwi4-thueringen]
 ---
@@ -13,7 +13,7 @@ quellen: [tlubn-2022-naturraeume-datensatz, bushart-suck-2008-pnv-thueringen, hi
 
 Thüringen ist in 45 Naturräume gegliedert, vom Mittleren Thüringer Wald bis zur Saaleaue. Das TLUBN stellt die Grenzen als Shapefile mit Name, Nummer und Fläche bereit; Grundlage ist das Buch „Die Naturräume Thüringens“ (2004). Die Lizenzlage ist widersprüchlich: Der Datensatz liegt im Open-Data-Bereich, das Metadatum nennt aber nur „Urheberrecht“ [tlubn-2022-naturraeume-datensatz, Metadatum fceb1d9e…].
 
-Das Buch selbst ist inzwischen ausgewertet [hiekel-2004-naturraeume-thueringens]. Es teilt das Land in sieben Naturraumtypen mit 38 Naturräumen. Der größte, 1.3 Thüringer Gebirge, zerfällt in acht Untereinheiten; zählt man diese einzeln, kommt man auf die 45 Einheiten des Datensatzes [ebd., S. 4, 24]. Die Waldanteile reichen von null in den Flussauen und Niederungen bis über 95 % im Kyffhäuser. Fast ganz bewaldet sind auch Südharz, Nordwestlicher Thüringer Wald, Südthüringer Buntsandstein-Waldland und Fahnersche Höhe (85–95 %). Das Innerthüringer Ackerhügelland, mit 2.958 km² der größte Naturraum, hat nur kleine Waldreste [ebd., S. 25, 30, 35, 146, 188, 234]. Die Klimaspannen reichen von 5 °C und 960 mm in der Hohen Rhön bis 8,5 °C und 450–500 mm in der Helme-Unstrut-Niederung (historische Mittel 1961–1990) [ebd., S. 13, 100, 283]. Zu den forstlichen Wuchsgebieten sagt das Buch nichts.
+Das Buch selbst ist inzwischen ausgewertet [hiekel-2004-naturraeume-thueringens]. Es teilt das Land in sieben Naturraumtypen mit 38 Naturräumen. Der größte, 1.3 Thüringer Gebirge, zerfällt in acht Untereinheiten; zählt man diese einzeln, kommt man auf die 45 Einheiten des Datensatzes [ebd., S. 4, 24]. Die Waldanteile reichen von null in den Flussauen und Niederungen bis über 95 % im Kyffhäuser. Fast ganz bewaldet sind auch Südharz, Nordwestlicher Thüringer Wald, Südthüringer Buntsandstein-Waldland und Fahnersche Höhe (85–95 %). Das Innerthüringer Ackerhügelland, mit 2.958 km² der größte Naturraum, hat nur kleine Waldreste [ebd., S. 25, 30, 35, 146, 188, 234]. Die Klimaspannen reichen von 5 °C und 960 mm in der Hohen Rhön bis 8,5 °C und 450–500 mm in der Helme-Unstrut-Niederung (historische Mittel 1961–1990) [ebd., S. 13, 100, 283]. Zu den forstlichen Wuchsgebieten sagt das Buch nichts. Die Naturraumbeschreibungen (S. 24–360) sind vollständig ausgewertet: Kennwerte und Klima im Jahresgang stehen unten, Gestein, Böden, naturnahe Waldtypen und Arten je Naturraum in `naturraum-steckbriefe-thueringen.md`.
 
 ## Grundlagen
 
@@ -143,9 +143,63 @@ Die 45 Buchflächen ergeben zusammen etwa 16.219 km², der Datensatz rund 16.199
 | Nr. | Naturraum | Fläche | Höhenlage | Niederschlag | Jahresmittel | Wald | Baumarten | Besonderheiten | Seiten |
 |---|---|---|---|---|---|---|---|---|---|
 | 7.1 | Zechsteingürtel am Südharz | 117 km² | 200–358 m | 550–900 mm | ca. 8 °C | keine Angabe (Landwirtschaft 65 %) | Wälder: Buche 60 %, Eiche 25 % | Arten- und Biotoppotenzial von europäischer Bedeutung | S. 328, 333 |
-| 7.2 | Zechsteingürtel am Kyffhäuser | 50 km² | Kuppen ca. 222–331 m | um 500 mm (490–550) | 8–8,5 °C | über 70 % | Buche über 1/2, Eiche 3/10, Kiefer ca. 1/10 | die meisten Verantwortungsarten aller Naturräume | S. 335, 336, 340, 341 |
+| 7.2 | Zechsteingürtel am Kyffhäuser | 50 km² | Kuppen ca. 222–331 m | um 500 mm (490–550) | 8–8,5 °C | über 70 % | Buche über 1/2, Eiche 3/10, Kiefer ca. 1/10 | die meisten Verantwortungsarten aller Naturräume | S. 52, 335, 336, 340, 341 |
 | 7.3 | Orlasenke | 137 km² | Senke 220–300 m, Ränder 400–500 m | 550–630 mm | 8 °C | nahezu waldfrei | – | Gipsabbau, Zechsteinhänge | S. 345, 349 |
-| 7.4 | Zechsteingürtel bei Bad Liebenstein | 53 km² | Vorland ca. 300 m, Rüsselskopf 444 m | 600–700 mm | 7–7,5 °C | Nordwestteil 85 %, Südostteil 40–50 % | überwiegend Landwirtschaft | Riffstöcke mit Karstformen und Höhlen | S. 354, 359 |
+| 7.4 | Zechsteingürtel bei Bad Liebenstein | 53 km² | Vorland ca. 300 m, Rüsselskopf 444 m | 600–700 mm | 7–7,5 °C | Nordwestteil 85 %, Südostteil 40–50 % (sonst überwiegend Landwirtschaft) | Buchenmischwälder, dazu Kiefern- und Fichtenforsten | Riffstöcke mit Karstformen und Höhlen, Kleine Hufeisennase | S. 354, 359, 360 |
+
+**Klima im Jahresgang je Naturraum** (historische Mittel; Klimakarten nach der Reihe 1961–1990 [hiekel-2004-naturraeume-thueringens, S. 13]). Klimabezirke nach der Einteilung, die das Werk verwendet; bei mehreren Bezirken der vorherrschende zuerst. Januar- und Julimittel stehen auch als Kennzahlen `geo-nr-<Nummer>-januar` und `-juli` in `../zahlen/geodaten-standort.json`.
+
+| Nr. | Klimabezirk | Januar | Juli | Nebeltage/Jahr | Seite |
+|---|---|---|---|---|---|
+| 1.1 | Unterharz | −1,5 °C | 16 °C | ca. 50 | S. 28 |
+| 1.2 | Thüringer Becken (kühlere Insel) | ca. −1 °C | 16–17 °C | 30 | S. 34 |
+| 1.3.1 | Nordwestthüringer Höhen | −1 bis −2 °C | 16 °C | 35–50 | S. 40 |
+| 1.3.2 | Thüringer Wald | −3 bis −4 °C (Beerberg −5) | 13–15 °C | 80–100 | S. 50 |
+| 1.3.3 | Frankenwald | −3 °C (Kamm −4) | 14–15 °C | 70–100 | S. 60 |
+| 1.3.4 | Frankenwald, im Nordwesten Mittelgebirgsvorland | −2 bis −3 °C | 14–15 °C | 60–80 | S. 68 |
+| 1.3.5 | Thüringisch-Sächsisches Mittelgebirgsvorland, im Süden Frankenwald | 0 bis −2 °C | 15–17 °C | 65 | S. 75–76 |
+| 1.3.6 | Frankenwald (Süden), Mittelgebirgsvorland (Norden) | −1 bis −3 °C, Elstertal 0 °C | 14,5–17 °C, Elstertal 18 °C | 40–80 | S. 83 |
+| 1.3.7 | Mittelgebirgsvorland | −1,9 °C | 15–16 °C | 60 | S. 88–89 |
+| 1.3.8 | Mittelgebirgsvorland | −1 °C | 17–17,5 °C | 40 | S. 94 |
+| 1.4 | Rhön | −3,5 °C | 13,5 °C | 80 | S. 100 |
+| 2.1 | Nordwestthüringer Höhen, Thüringer Becken, Südliches Harzvorland | 0 bis −2 °C | 16–17 °C | 30 | S. 105–106 |
+| 2.2 | Thüringer Becken | 0 bis −1 °C | 17–18 °C | unter 30 | S. 111 |
+| 2.3 | Mittelgebirgsvorland | 0 bis −2 °C | 16–16,5 °C | 40–50 | S. 118 |
+| 2.4 | Mittelgebirgsvorland | −1 °C | 16,5 °C | 30 | S. 124 |
+| 2.5 | Mittelgebirgsvorland (Lee des Thüringer Waldes) | 0 bis −2 °C | 15–17 °C | 50–60 | S. 129–130 |
+| 2.6 | Mittelgebirgsvorland | −1 bis −1,5 °C, Täler 0 °C | 16,5–17,5 °C | 30–60 | S. 138–139 |
+| 2.7 | Oberes Werratal | −1 bis −2 °C, Täler 0 °C | 16–17 °C | 40–60 | S. 145 |
+| 2.8 | Oberes Werratal, höhere Teile Thüringer Wald | −1,5 °C | 15–16 °C | 40–90 | S. 151 |
+| 2.9 | Oberes Werratal | −1,5 °C | 16 °C | 40–45 | S. 158 |
+| 3.1 | Nordwestthüringer Höhen | −1,5 bis −2 °C | 16–16,5 °C | 30 | S. 163 |
+| 3.2 | Nordwestthüringer Höhen (Hainich), Thüringer Becken (Dün, Hainleite) | −1,5 bis −2 °C | 16–17 °C | 30–40 | S. 172 |
+| 3.3 | Nordwestthüringer Höhen | 0 bis −2 °C | 16–17 °C | 40–45 | S. 182–183 |
+| 3.4 | Mittelgebirgsvorland | −1 °C | 17 °C | 30 | S. 187 |
+| 3.5 | Mittelgebirgsvorland / Thüringer Becken | −1 °C | 17 °C | 30 | S. 191 |
+| 3.6 | Mittelgebirgsvorland, im Westen Thüringer Becken | −1,5 °C | 16–17 °C | 40–60 | S. 203 |
+| 3.7 | Oberes Werratal | −1,5 bis −2 °C | 15–16 °C | 40–45 | S. 213–214 |
+| 3.8 | Süddeutsches Berg- und Hügelland | −1,5 °C | 15–16 °C | 60 | S. 221 |
+| 4.1 | Rhön (Höhen), Oberes Werratal | −1 bis −2 °C | 15–16 °C | 40–70 | S. 231 |
+| 5.1 | Thüringer Becken, Ränder Mittelgebirgsvorland | 0 bis −1 °C | 16–17,5 °C | 30–40 | S. 243–244 |
+| 5.2 | Mittelgebirgsvorland | 0 bis −1 °C | 17,5 °C | 30 | S. 251 |
+| 5.3 | Mittelgebirgsvorland, im Norden Leipziger Bucht | 0 bis −1 °C | 17,5 °C | 30 | S. 258–259 |
+| 5.4 | Süddeutsches Berg- und Hügelland | −1 bis −2 °C | 16 °C | 30 | S. 269 |
+| 6.1 | Thüringer Becken / Südliches Harzvorland | −0,5 °C | 17,5 °C | 30 | S. 276 |
+| 6.2 | Thüringer Becken | −0,5 °C | 17,5 °C | 30 | S. 283 |
+| 6.3 | Thüringer Becken | −0,5 °C | 17,5 °C | 30 | S. 291 |
+| 6.4 | Thüringer Becken | −0,5 °C | 17–17,5 °C | 30 | S. 297 |
+| 6.5 | Saaletal | −0,5 °C | 17–17,5 °C | 30–60 | S. 304 |
+| 6.6 | Oberes Werratal / Mittelgebirgsvorland | −0,5 °C | 16,5–17 °C | 40 | S. 310 |
+| 6.7 | Oberes Werratal | −1 bis −1,5 °C | 16,5 °C | 40 | S. 318 |
+| 6.8 | Süddeutsches Berg- und Hügelland | −1,5 °C | 15–16 °C | 70 | S. 325 |
+| 7.1 | Südliches Harzvorland | −1 °C | 16–17 °C | 40–50 | S. 333 |
+| 7.2 | Thüringer Becken | −1 bis 0 °C | 17–18 °C | 30 | S. 340–341 |
+| 7.3 | Mittelgebirgsvorland (Lee des Schiefergebirges) | −1 bis 0 °C | 17 °C | 40–50 | S. 349 |
+| 7.4 | Oberes Werratal | −1,5 °C | 16,5 °C | 40–50 | S. 359 |
+
+Das Werk nennt als Klimagebiete das Deutsche Mittelgebirgs-Klima (Thüringer Wald, Frankenwald, Rhön), das Mitteldeutsche Berg- und Hügelland-Klima, das Börde- und Mitteldeutsche Binnenland-Klima (Thüringer Becken, Südliches Harzvorland) und im Süden das Süddeutsche Berg- und Hügelland-Klima. Als trockenste Räume gelten der Raum Gebesee–Bad Tennstedt–Weißensee (nach dem Werk unter den trockensten Deutschlands) und die Umgebung von Artern [hiekel-2004-naturraeume-thueringens, S. 283, 291].
+
+Beschreibungen je Naturraum (Gestein, Böden, naturnahe Waldtypen, Arten, Schutzgebiete): `naturraum-steckbriefe-thueringen.md`.
 
 **Waldreiche Naturräume im Einzelnen** (Waldanteil ab etwa 70 % oder großflächige Buchenwälder):
 - **1.1 Südharz** (119 km²):
@@ -194,6 +248,8 @@ Die 45 Buchflächen ergeben zusammen etwa 16.219 km², der Datensatz rund 16.199
 
 **45 oder 38 Naturräume (geklärt 19.12.2026):** Beide Zahlen stimmen. Das Buch zählt 38 Naturräume in sieben Typen und teilt 1.3 Thüringer Gebirge in acht Untereinheiten; der Datensatz führt diese Untereinheiten statt 1.3 und kommt so auf 45 [hiekel-2004-naturraeume-thueringens, S. 4, 24].
 
+**Höhe 1.3.1:** Das Buch nennt für den Nordwestlichen Thüringer Wald im Überblick nur etwa 400 m, bei den Oberflächenformen aber bis etwa 560 m am Rennsteig [hiekel-2004-naturraeume-thueringens, S. 35]. Die Tabelle folgt der ausführlicheren Angabe; die 400 m sind wohl das mittlere Niveau (eigene Deutung).
+
 **Flächen:** Buch und Datensatz weichen bei 1.3.6 um etwa 1 % und bei 1.3.3 um etwa 0,5 % voneinander ab (siehe Zahlen). Für Flächenrechnungen gilt der Datensatz.
 
 **Klima von 2004 und heute:** Das Buch nennt historische Mittel, die Klimakarten beruhen auf der Reihe 1961–1990 [hiekel-2004-naturraeume-thueringens, S. 13]. Die DWD-Werte 1991–2020 der Stationen in `../waldtypen/ueberblick-wuchsgebiete-thueringen.md` liegen meist höher. Ein Beispiel ist Erfurt-Weimar mit 9,0 °C gegenüber etwa 8,5 °C im Beckenzentrum laut Buch [dwd-2024-klimamittel-1991-2020, Temperatur_1991-2020.txt; hiekel-2004-naturraeume-thueringens, S. 14]. Die Buchwerte beschreiben also den Zustand vor der jüngsten Erwärmung und sind nicht das heutige Klima.
@@ -208,7 +264,7 @@ Aus den Beschreibungen des Buchs lässt sich ablesen, wie weit der heutige Wald 
 
 Gut geeignet, um Szenario-Gegenden abzugrenzen und Klimastationen zuzuordnen. Die Thüringer PNV-Karte verwendet dieselbe Gliederung (Hiekel et al., 7 Naturraumtypen, 38 Naturräume) und ordnet ihr die Vegetationsgebiete zu, etwa das Eschen-Hainbuchenwald-Gebiet der Goldenen Aue und Unstrut-Aue, das Wollreitgras-Tannen-Buchenwald-Gebiet den Naturräumen Mittlerer Thüringer Wald sowie Hohes Thüringer Schiefergebirge und Frankenwald [bushart-suck-2008-pnv-thueringen, S. 14, 62–67]; Übersicht in `../waldtypen/pnv-thueringen.md`. Ein Naturraum kann so als grobe Vorbelegung der natürlichen Waldgesellschaft dienen. Wegen der unklaren Lizenz sollten die Polygone nicht mit der Simulation ausgeliefert werden; die Szenarien können stattdessen über FFH-Gebiete oder eigene Rechtecke abgegrenzt werden.
 
-Startwerte je Naturraum stehen als Kennzahlen `geo-nr-<Nummer>-flaeche`, `-waldanteil`, `-hoehe`, `-niederschlag` und `-temperatur` in `../zahlen/geodaten-standort.json`, zum Beispiel `geo-nr-1-3-2-waldanteil` [hiekel-2004-naturraeume-thueringens]. Hinweise zur Nutzung:
+Startwerte je Naturraum stehen als Kennzahlen `geo-nr-<Nummer>-flaeche`, `-waldanteil`, `-hoehe`, `-niederschlag`, `-temperatur` sowie (seit 21.12.2026) `-januar` und `-juli` in `../zahlen/geodaten-standort.json`, zum Beispiel `geo-nr-1-3-2-waldanteil` [hiekel-2004-naturraeume-thueringens]. Hinweise zur Nutzung:
 - Die Klimawerte sind historische Mittel (Reihe 1961–1990). Für das heutige Klima die DWD-Werte 1991–2020 nehmen, für die Zukunft die Projektionen in `klimaprojektionen-cmip6-ssp.md`.
 - Waldanteile von etwa 2002–2004 eignen sich als grobe Vorbelegung der Bewaldung einer Szenario-Gegend. Die Baumartenmischung aus der Tabelle beschreibt den damaligen Bestand, nicht die natürliche Vegetation.
 

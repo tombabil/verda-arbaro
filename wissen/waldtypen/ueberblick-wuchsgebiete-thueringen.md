@@ -4,7 +4,7 @@ thema: waldtypen
 status: belegt
 stand: 2026-12-21
 geltung: Thüringen
-quellen: [bfn-2025-ffh-bericht-lrt-kon, ffk-gotha-2024-bwi4-thueringen, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, gauer-kroiher-2012-wuchsgebiete, thueringenforst-2015-baumartenempfehlung-tabellenwerk, thueringenforst-2015-baumartenempfehlung-erlaeuterung, tlwjf-2003-steckbriefe-wald-lrt-thueringen, dwd-2024-klimamittel-1991-2020, arenhoevel-2017-fichte-thueringen, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, lux-2014-ehz-ffh-thueringen, bushart-suck-2008-pnv-thueringen, hiekel-2004-naturraeume-thueringens, thueringenforst-2026-herkunftsempfehlungen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen]
+quellen: [bfn-2025-ffh-bericht-lrt-kon, ffk-gotha-2024-bwi4-thueringen, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, gauer-kroiher-2012-wuchsgebiete, thueringenforst-2015-baumartenempfehlung-tabellenwerk, thueringenforst-2015-baumartenempfehlung-erlaeuterung, tlwjf-2003-steckbriefe-wald-lrt-thueringen, dwd-2024-klimamittel-1991-2020, arenhoevel-2017-fichte-thueringen, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, lux-2014-ehz-ffh-thueringen, bushart-suck-2008-pnv-thueringen, hiekel-2004-naturraeume-thueringens, thueringenforst-2026-herkunftsempfehlungen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, bfn-2019-ffh-bericht-berichtsdaten-wald-lrt]
 ---
 
 # Überblick: Waldtypen Thüringens
@@ -49,7 +49,7 @@ Ergänzung 19.12.2026: Nach den Herkunftsempfehlungen ist Thüringen in 14 Wuchs
 
 Ausführliche Beschreibungen der einzelnen Wuchsgebiete (Gauer & Aldinger 2005) waren nicht frei zugänglich (siehe offene Fragen). Für das Vogtland liegt eine Beschreibung vor: Hochfläche von etwa 650 m im Süden bis 400 m im Norden, paläozoische Schiefer, auf etwa 35 % der Thüringer Waldstandorte staunasse Böden (Pseudo- und Stagnogleye), heute fast nur Fichten- und Kiefernforsten, Waldanteil etwa 30 % [gauer-kroiher-2012-wuchsgebiete, S. 18–19].
 
-**Naturräume statt Wuchsgebiete.** Neben der forstlichen Gliederung gibt es die naturschutzfachliche Gliederung in 38 Naturräume, mit Untereinheiten 45 [hiekel-2004-naturraeume-thueringens, S. 4, 24]. Das Buch beschreibt jeden Naturraum mit Waldanteil, Baumarten und Klima. Wuchsgebiete erwähnt es nicht. Beide Gliederungen dürfen daher nicht gleichgesetzt werden, auch wenn Namen wie Hainich-Dün oder Vorderrhön in beiden vorkommen. Zum vogtländischen Waldanteil passt das Buch nur grob: Für den Naturraum 1.3.6 Ostthüringer Schiefergebirge-Vogtland nennt es keinen Prozentwert, sondern 60 % Landwirtschaft und kleine, fichtenreiche Wälder [ebd., S. 78]. Kennwerte aller Naturräume: `../geodaten/naturraeumliche-gliederung-thueringen.md`.
+**Naturräume statt Wuchsgebiete.** Neben der forstlichen Gliederung gibt es die naturschutzfachliche Gliederung in 38 Naturräume, mit Untereinheiten 45 [hiekel-2004-naturraeume-thueringens, S. 4, 24]. Das Buch beschreibt jeden Naturraum mit Waldanteil, Baumarten und Klima. Wuchsgebiete erwähnt es nicht. Beide Gliederungen dürfen daher nicht gleichgesetzt werden, auch wenn Namen wie Hainich-Dün oder Vorderrhön in beiden vorkommen. Zum vogtländischen Waldanteil passt das Buch nur grob: Für den Naturraum 1.3.6 Ostthüringer Schiefergebirge-Vogtland nennt es keinen Prozentwert, sondern 60 % Landwirtschaft und kleine, fichtenreiche Wälder [ebd., S. 78–79]. Auch die Klimagliederung des Buchs ist eine eigene: Es ordnet jeden Naturraum Klimabezirken wie „Thüringer Wald“, „Frankenwald“, „Thüringer Becken“ oder „Oberes Werratal“ zu und nennt historische Mittel der Reihe 1961–1990 [ebd., S. 13, 28–359]; ob diese Klimabezirke den Wuchsbezirken entsprechen, wurde nicht geprüft. Kennwerte aller Naturräume: `../geodaten/naturraeumliche-gliederung-thueringen.md`; Gestein, Böden und naturnahe Waldtypen je Naturraum: `../geodaten/naturraum-steckbriefe-thueringen.md`.
 
 ### Höhenstufen und Klima
 
@@ -88,7 +88,7 @@ Die FFH-Richtlinie (Fauna-Flora-Habitat-Richtlinie der EU) listet in Anhang I sc
 
 Erhaltungszustand in der kontinentalen Region Deutschlands (zu der Thüringen gehört):
 
-| LRT | Bericht 2019 [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder] | Bericht 2025 [bfn-2025-ffh-bericht-lrt-kon, S. 4; hlnug-2025-lrt-vergleich-he-de, Tabelle] |
+| LRT | Bericht 2019 [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder; Einzelparameter: bfn-2019-ffh-bericht-berichtsdaten-wald-lrt] | Bericht 2025 [bfn-2025-ffh-bericht-lrt-kon, S. 4; hlnug-2025-lrt-vergleich-he-de, Tabelle] |
 |---|---|---|
 | 9110 Hainsimsen-Buchenwald | günstig, sich verbessernd | günstig, sich verbessernd |
 | 9130 Waldmeister-Buchenwald | günstig, sich verbessernd | günstig, sich verbessernd |

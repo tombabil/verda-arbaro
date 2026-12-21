@@ -2,7 +2,7 @@
 titel: Plenterwald (Definition, Gleichgewicht, Baumarten, Voraussetzungen)
 thema: waldbau
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-21
 geltung: Mitteleuropa (Schweiz, Schwarzwald, Schwäbisch-Fränkischer Wald, Thüringen)
 quellen: [schall-2018-bewirtschaftung-biodiversitaet-buche, zingg-2011-warum-plentern, zingg-2012-ueberall-plentern, lenk-kenk-2007-wachstum-plenterwald, lenk-kenk-2007-sorten-risiken-plenterwald, sommerfeld-hein-2017-dannecker-plenterbetrieb, hessenmoeller-2018-buchenplenterwald-thueringen, hessenforst-2021-waldbaufibel, allgaier-2017-naturnaher-waldbau-klimawandel, fritzlar-biehl-2006-buchenplenterwald-hainich, forstbw-2014-richtlinie-waldentwicklungstypen, thueringenforst-2015-dienstordnung-waldbau]
 ---
@@ -50,6 +50,7 @@ Der Plenterwald ist die feinste Form des Dauerwalds: Auf kleinster Fläche stehe
 | Zielvorrat Buchenplenterwald | 296–352 m³/ha (Zieldurchmesser 65 cm), 320–377 m³/ha (70 cm) | Hainich-Dün, Thüringen | [hessenmoeller-2018-buchenplenterwald-thueringen, S. 673, Tab. 1] |
 | Zielvorrat Buchenplenterbestände nach Thüringer Behandlungsrichtlinie 2000 (Wiedergabe, Richtlinie nicht gelesen) | Oberhöhe bis 26 m: 180–240; 26–32 m: 240–300; 32–38 m: 300–360 Vfm/ha | Thüringen | [fritzlar-biehl-2006-buchenplenterwald-hainich, S. 24, Tab. 2] |
 | Gleichgewichtsvorrat Buchen-Laubbaum-Dauerwald / Buchen-Nadelbaum-Dauerwald | 250–400 / 300–450 Vfm/ha | Baden-Württemberg (im Anhalt an Thüringen 2004) | [forstbw-2014-richtlinie-waldentwicklungstypen, S. 21, 28] |
+| Gleichgewichtsvorrat Tannen-Plenterwald; höchste Eingriffsstärke; Turnus | 300–450 Vfm/ha; 80 Efm/ha; 3–10 Jahre | Baden-Württemberg (Stärkeklassen im Anhalt an die Stuttgarter Hilfstabellen 1993) | [forstbw-2014-richtlinie-waldentwicklungstypen, S. 87] |
 | Volumenzuwachs | etwa 11 Vfm/ha/Jahr (1950–2001) | Schwarzwald, Tanne-Fichte | [lenk-kenk-2007-wachstum-plenterwald, Abschnitt Vorrat und Volumenzuwachs] |
 | Volumenzuwachs Buchenplenterwald | 7,2 ± 0,4 m³/ha/Jahr; Tabelle 6,7–7,7 | Hainich-Dün | [hessenmoeller-2018-buchenplenterwald-thueringen, S. 673, 675] |
 | Eingriffsintervall | etwa 5 Jahre | Schwarzwald | [lenk-kenk-2007-wachstum-plenterwald, Abschnitt Die Versuche] |

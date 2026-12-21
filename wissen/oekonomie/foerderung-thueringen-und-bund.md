@@ -4,7 +4,7 @@ thema: oekonomie
 status: belegt
 stand: 2026-12-21
 geltung: Thüringen (Landesrichtlinie 2025) und Deutschland (Bundesprogramm KWM)
-quellen: [tmuenf-2025-frl-forst, tmil-2024-landesprogramm-extremwetter, tmil-2024-richtlinie-waldumweltmassnahmen, wbw-2019-risikovorsorge, bmel-2023-rl-kwm, fnr-2026-kwm-meldung, pefc-2026-jahresbericht-2025, pefc-thueringen-2025-waldbericht, bmleh-2026-tbn-forst-2024, wbw-2021-anpassung-klimawandel, thueringenforst-2026-herkunftsempfehlungen, thueringenforst-geschaeftsberichte-2015-2024, lforstag-th-2021, tlt-2025-drs-8-2232-landesforstanstalt, abgeordnetenwatch-2025-gesetz-landesforstanstalt, gvbl-th-2026-nr1]
+quellen: [tmuenf-2025-frl-forst, tmil-2024-landesprogramm-extremwetter, tmil-2024-richtlinie-waldumweltmassnahmen, wbw-2019-risikovorsorge, bmel-2023-rl-kwm, fnr-2026-kwm-meldung, pefc-2026-jahresbericht-2025, pefc-thueringen-2025-waldbericht, bmleh-2026-tbn-forst-2024, wbw-2021-anpassung-klimawandel, thueringenforst-2026-herkunftsempfehlungen, thueringenforst-geschaeftsberichte-2015-2024, lforstag-th-2021, tlt-2025-drs-8-2232-landesforstanstalt, abgeordnetenwatch-2025-gesetz-landesforstanstalt, gvbl-th-2026-nr1, thueringenforst-2025-merkblatt-naturverjuengung]
 ---
 
 # Förderung in Thüringen und vom Bund
@@ -40,6 +40,8 @@ Thüringer Waldbesitzer können vor allem zwei Förderwege nutzen. Erstens die T
 | Bekämpfung von Schadorganismen | bis 80 %, Besitz bis 20 ha 90 % (bis 31.12.2028) | ebd. |
 
 Wichtige Bedingungen: Kulturen brauchen mindestens 40 % Laubholz; Kahlschläge ohne Schadereignis und Nachbesserungen nach Wildverbiss werden nicht gefördert; auf Flächen über 1 ha höchstens 75 % einer Baumart; Einzelschutz nur ohne Kunststoff [tmuenf-2025-frl-forst, A 3 und A 4, S. 5]. Geförderte Wege sind zwölf Jahre, andere Investitionen fünf Jahre zweckgebunden [tmuenf-2025-frl-forst, S. 22].
+
+**Naturverjüngung (A 2.2.3) nach dem Merkblatt der Landesforstanstalt (Stand 03.09.2025).** Zwei Fördertatbestände, nicht auf derselben Fläche im selben Jahr: (1) *Ankommen* in Beständen ohne entwicklungsfähige Verjüngung – Bodenverwundung und, falls nötig, Zaun (mindestens 1,60 m gegen Rehwild, 2,00 m gegen Rotwild) oder Einzelschutz (1,20 bzw. 1,80 m), bezahlt nach bearbeiteter Fläche oder Zaunlänge ohne Rechnungen; (2) *Entwicklung und Sicherung* aufgelaufener Verjüngung, solange sie im Mittel höchstens 50 cm hoch ist; der Zuschuss deckt alle Aufwendungen bis zur Sicherung. Bei der Abnahme müssen mindestens 40 % Laubholz (Merkblatt 2021: 30 %) und 70 % standortgerechte Bestandeszieltypen erreicht sein, gemessen an der überschirmten Fläche, bei einer mittleren Höhe von 1,5 m. Vorwälder und Sukzessionsstadien sind nicht förderfähig. Zweckbindung 5 Jahre, auf Antrag bis 10 Jahre; Kontrolle durch Stichproben, bei Verfehlen droht Rückforderung [thueringenforst-2025-merkblatt-naturverjuengung, Nr. 2–6]. Kennzahlen `wbvth-nv-merkblatt-*`.
 
 ### Thüringer Landesprogramm Extremwetter (2024–2027)
 

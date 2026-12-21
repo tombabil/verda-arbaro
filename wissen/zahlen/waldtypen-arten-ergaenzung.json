@@ -1422,5 +1422,41 @@
   "fundstelle": "S. 22",
   "status": "belegt",
   "anmerkung": "Einschätzung der Listenautoren („ab etwa 2030“)"
+ },
+ {
+  "id": "wta-rlth21-fische-arten",
+  "groesse": "In Thüringen lebende oder früher lebende Fischarten (einschließlich Rundmäuler und Neobiota)",
+  "wert": 46,
+  "einheit": "Arten",
+  "bezugsjahr": 2020,
+  "geltung": "Thüringen",
+  "quelle": "tlubn-2021-rote-listen-thueringen",
+  "fundstelle": "Kapitel Fische und Rundmäuler, S. 88",
+  "status": "belegt",
+  "anmerkung": "darunter 5 Neobiota; bewertet 41 heimische und alteingebürgerte Arten bzw. Formen; Stand 11/2020"
+ },
+ {
+  "id": "wta-rlth21-fische-rote-liste",
+  "groesse": "Fischarten in den Kategorien 0 bis G der Roten Liste Thüringen",
+  "wert": 20,
+  "einheit": "Arten",
+  "bezugsjahr": 2020,
+  "geltung": "Thüringen",
+  "quelle": "tlubn-2021-rote-listen-thueringen",
+  "fundstelle": "Kapitel Fische und Rundmäuler, S. 88, Liste S. 91",
+  "status": "belegt",
+  "anmerkung": "48,8 % der 41 bewerteten (2011: 23 Arten, 56,1 %); die Gesamttabelle ergibt 19, weil sie das Moderlieschen als ungefährdet statt G führt"
+ },
+ {
+  "id": "wta-rlth21-fische-verschollen",
+  "groesse": "Ausgestorbene oder verschollene Fischarten in Thüringen (Kategorie 0)",
+  "wert": 8,
+  "einheit": "Arten",
+  "bezugsjahr": 2020,
+  "geltung": "Thüringen",
+  "quelle": "tlubn-2021-rote-listen-thueringen",
+  "fundstelle": "Kapitel Fische und Rundmäuler, S. 88–89, Liste S. 91",
+  "status": "belegt",
+  "anmerkung": "zwei mehr als 2011 (Aland, Rapfen); darunter Lachs, Stör, Flussneunauge"
  }
 ]

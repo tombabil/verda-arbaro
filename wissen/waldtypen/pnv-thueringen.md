@@ -2,7 +2,7 @@
 titel: Potenzielle natürliche Vegetation Thüringens
 thema: waldtypen
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-21
 geltung: Thüringen, heutiges Klima und heutige Böden (Kartierstand bis 2008)
 quellen: [bushart-suck-2008-pnv-thueringen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, arenhoevel-2017-fichte-thueringen, hiekel-2004-naturraeume-thueringens]
 ---
@@ -81,6 +81,16 @@ Die Berglagen über 500 m im Südharz und im nördlichen Thüringer Wald (1,9 %)
 
 Die Naturräume, auf die sich die Tabelle bezieht, beschreibt das Buch von Hiekel et al. (2004). Es kennt sieben Naturraumtypen mit 38 Naturräumen; das Thüringer Gebirge (1.3) ist in acht Untereinheiten geteilt, sodass der Geodatensatz 45 Einheiten führt [hiekel-2004-naturraeume-thueringens, S. 4, 24]. Das Buch bestätigt das PNV-Bild aus der Sicht der heutigen Landschaft: Von Natur aus herrschten fast überall Buchenwälder [ebd., S. 17]. Heute stocken in den Gebirgen und auf dem Buntsandstein aber überwiegend Fichten- und Kiefernforsten. Im Mittleren Thüringer Wald nimmt Buche nur 10 % ein [ebd., S. 41], auf der Saale-Sandsteinplatte steht zu 70 % Kiefer [ebd., S. 133]. Kennwerte je Naturraum: `../geodaten/naturraeumliche-gliederung-thueringen.md`.
 
+Das Buch behandelt die natürliche Vegetation nur auf einer Seite allgemein, ohne Karte und ohne Zuordnung zu den Naturräumen. Danach herrscht fast überall die Buche; im trocken-warmen zentralen Becken mischen sich Trauben-Eiche, Hainbuche und Winter-Linde bei und können auf tonreichen, wechseltrockenen Böden, vor allem im Grabfeld, auch vorherrschen; in den Mittelgebirgen kommen Berg-Ahorn, Fichte und Tanne hinzu; Fichte wächst sonst an Hoch- und Zwischenmooren [hiekel-2004-naturraeume-thueringens, S. 17]. Die Naturraumbeschreibungen nennen die naturnahen Waldreste und an einigen Stellen den natürlichen Zustand:
+- Mittlerer Thüringer Wald: Fichte hätte von Natur aus nur in den höchsten Kammlagen als Teil von Bergmischwäldern einen größeren Anteil; die Weißtanne erreicht hier ihre nördliche Arealgrenze; natürliche Fichten-Moorwälder säumen die Hochmoore [ebd., S. 50–51].
+- Hohes Thüringer Schiefergebirge-Frankenwald: Die reinen Fichtenbestände der Hochlagen stehen großenteils auf Standorten von Fichten-Buchen-Bergmischwäldern; Reste montaner Buchenwälder enthalten vereinzelt Tanne [ebd., S. 60].
+- Tanne in naturnahen Buchenwäldern nennt das Buch außerdem im Schalkauer Thüringer Wald-Vorland [ebd., S. 222].
+- Hohe Rhön: reiche montane Buchenwälder, auf Blockschutt Schlucht- und Hangmischwälder [ebd., S. 101].
+- Eichen-Hainbuchenwälder am Rand des Thüringer Beckens, in der östlichen Hainleite und im Grabfeld deutet das Buch als Prägung durch frühere Waldnutzung [ebd., S. 173, 270].
+- In Auen und Niederungen fehlt Wald heute fast ganz; an der Saale gibt es noch Fragmente des Weichholz-Auenwalds mit vermutlich einheimischen Schwarz-Pappeln [ebd., S. 305].
+
+Diese Aussagen passen zu den Vegetationsgebieten der Tabelle oben (Tannen-Buchenwald-Gebiete in den Kammlagen, Fichte nur als Begleiter der Hochlagen). Steckbriefe aller 45 Naturräume mit naturnahen Waldtypen: `../geodaten/naturraum-steckbriefe-thueringen.md`.
+
 Weitere simulationsfähige Kennzahlen stehen in `../zahlen/waldtypen-thueringen.json` (Präfix `pnv-`). Dort finden sich:
 - die Anteile der Obergruppen;
 - die Anteile der Vegetationsgebiete;
@@ -91,7 +101,7 @@ Weitere simulationsfähige Kennzahlen stehen in `../zahlen/waldtypen-thueringen.
 ## Streitpunkte
 
 - **Natürliche Fichtenstufe.** Das Werk nennt die Frage einer natürlichen hochmontanen Fichtenstufe selbst umstritten. Die Karte zeigt einen Kompromiss: Wollreitgras-Fichtenwald nur kleinflächig um die Fichten-Moorwälder, sonst buchendominierter Wollreitgras-Fichten-Tannen-Buchenwald [bushart-suck-2008-pnv-thueringen, S. 9, 47–48, 128]. Ältere Zweitdarstellungen nennen etwa 5 % natürlichen Fichtenanteil (nach Hofmann 1990) [arenhoevel-2017-fichte-thueringen, S. 81–82]. Diese Zahl stammt nicht aus der PNV-Karte. Siehe `bergmischwald-und-fichtenwald-9410.md`.
-- **Linden-Buchen-Mischwald im Becken (N 7).** Hofmann deutet die Einheit als eigenständige Mischwälder, in denen die Buche klimabedingt nicht allein herrscht. Türk kartiert dagegen einen Buchenwaldkomplex mit eingestreuten Hainbuchenwäldern [bushart-suck-2008-pnv-thueringen, S. 57–58]. Auch die Ausweisung klimatisch bedingter Eichen-Hainbuchenwälder ist ein Kompromiss [ebd., S. 9].
+- **Linden-Buchen-Mischwald im Becken (N 7).** Hofmann deutet die Einheit als eigenständige Mischwälder, in denen die Buche klimabedingt nicht allein herrscht. Türk kartiert dagegen einen Buchenwaldkomplex mit eingestreuten Hainbuchenwäldern [bushart-suck-2008-pnv-thueringen, S. 57–58]. Auch die Ausweisung klimatisch bedingter Eichen-Hainbuchenwälder ist ein Kompromiss [ebd., S. 9]. Die amtliche Naturraumbeschreibung schwankt selbst: Im allgemeinen Teil lässt sie Trauben-Eiche, Hainbuche und Winter-Linde im zentralen Becken natürlich beigemischt und auf wechseltrockenen Tonen, vor allem im Grabfeld, vorherrschen [hiekel-2004-naturraeume-thueringens, S. 17]. In den Naturraumbeschreibungen deutet sie die heutigen Eichen-Hainbuchenwälder am Beckenrand und im Grabfeld aber als Relikte bzw. Prägung historischer Waldnutzung [ebd., S. 173, 270]. Beides sind knappe Bemerkungen ohne eigene Untersuchung; sie lassen sich vereinbaren, wenn die natürlichen Mischwälder nur auf Sonderstandorten liegen und die übrigen Bestände nutzungsbedingt sind (eigene Deutung).
 - **PNV heute gegen Waldgesellschaft 2041–2070.** Das Tabellenwerk von ThüringenForst nennt natürliche Waldgesellschaften für das erwartete Klima 2041–2070 [thueringenforst-2015-baumartenempfehlung-tabellenwerk, S. 6]. Es weist dabei auf Silikatstandorten des Thüringer Waldes vielfach Fichten-Tannen-Wälder aus [ebd., S. 104], auf ärmeren Buntsandsteinstandorten Kiefernwälder [ebd., S. 70–71]. Die PNV-Karte zeigt dort für heute Hainsimsen-(Tannen-)Buchenwälder. Beide Angaben gelten für verschiedene Zeitschnitte und dürfen nicht gegeneinander aufgerechnet werden.
 
 ## Bedeutung für Waldbesitzer

@@ -85,6 +85,15 @@ Seitenangaben beziehen sich auf die gedruckte Seitenzählung. Redaktionsschluss 
 
 **Kennwerte je Naturraum**: siehe `wissen/geodaten/naturraeumliche-gliederung-thueringen.md` (Tabelle mit Seitenangaben) und die Kennzahlen `geo-nr-*` in `wissen/zahlen/geodaten-standort.json`.
 
+**Naturraumbeschreibungen** (S. 25–360; Auswahl, Einzelheiten je Naturraum in `wissen/geodaten/naturraum-steckbriefe-thueringen.md`)
+- Klima je Naturraum: Das Werk ordnet jeden Naturraum einem oder mehreren Klimabezirken zu und nennt Jahresmittel, Januar- und Julimittel, Jahresniederschlag und Nebeltage. Am kältesten ist die Hohe Rhön (Januar etwa −3,5 °C, Juli 13,5 °C, S. 100) und der Mittlere Thüringer Wald (Januar −3 bis −4 °C, am Großen Beerberg −5 °C, S. 50), am mildesten die Auen des Beckens (Januar −0,5 °C, Juli 17,5 °C, S. 276–297). Die meisten Nebeltage haben die Kammlagen (80–100 je Jahr, S. 50, 60).
+- Gebirge (Typ 1): Die heutigen Wälder sind überwiegend Fichtenforsten; im Mittleren Thüringer Wald hat die Buche nur 10 % (S. 41). Fichte wäre dort von Natur aus nur in den höchsten Kammlagen im Bergmischwald stärker vertreten; die Weißtanne erreicht ihre nördliche Arealgrenze (S. 50). Im Hohen Schiefergebirge stehen die Fichtenforsten großenteils auf Standorten von Fichten-Buchen-Bergmischwäldern (S. 60). Südharz und Nordwestlicher Thüringer Wald tragen dagegen großflächige, naturnahe Buchenwälder von bundesweiter Bedeutung (S. 29, 40).
+- Buntsandstein (Typ 2): saure, nährstoffarme Böden; vielfach Kiefern- und Fichtenforsten (z. B. 70 % Kiefer auf der Saale-Sandsteinplatte, S. 133); naturnahe Buchenwälder vor allem in der Hohen Schrecke, auf früheren Übungsplätzen mit viel Totholz (S. 111–114).
+- Muschelkalk und Zechstein (Typ 3 und 7): flachgründige Rendzinen; viel Buchenwald, auf Trockenhängen Orchideen-Buchenwald und Eichen-Trockenwald; die artenreichsten Landschaften des Landes. Der Zechsteingürtel am Kyffhäuser hat die meisten Arten, für die Thüringen weltweit besondere Verantwortung trägt, gefolgt vom Mittleren Thüringer Wald (S. 52). Die Waldmeister-Buchenwälder des Hainich gelten als von europäischer Bedeutung (S. 172).
+- Ackerhügelländer und Auen (Typ 5 und 6): fruchtbare Schwarzerden, Löss und Auelehm, fast waldfrei; Wald nur als Eichen-Hainbuchen-Rest. Das Werk deutet die Eichen-Hainbuchenwälder am Beckenrand und im Grabfeld als Ergebnis früherer Waldnutzung (S. 173, 270).
+- Arten mit Bezug zu Wald, Jagd und Rewilding (Stand 2004): Wildkatze in hoher Dichte in Südharz, Ohmgebirge und Hainich (S. 29, 164, 172); Reste der einheimischen Auerhuhn-Population im Schwarza-Sormitz-Gebiet, gestützt durch Aussetzungen (S. 69); letzte einheimische Mittelgebirgs-Population des Birkhuhns in Deutschland in der Rhön (S. 100); Schwarzstorch im Schiefergebirge (S. 60); Feldhamster und Rotmilan im Innerthüringer Ackerhügelland (S. 244, 248). Schalenwild, Luchs, Wolf und Biber behandelt das Werk nicht (eigene Volltextsuche).
+- Truppenübungsplätze erscheinen mehrfach als wertvolle Lebensräume mit Totholz, Heiden und Kleingewässern (z. B. S. 114, 160, 176, 208).
+
 ## Grenzen
 
 - Stand der Landnutzung ist etwa 2002–2004. Die Waldanteile sind gerundete Angaben im Text, keine Flächenstatistik.
@@ -95,3 +104,13 @@ Seitenangaben beziehen sich auf die gedruckte Seitenzählung. Redaktionsschluss 
 - Die Summe der 45 im Text genannten Flächen ergibt etwa 16.219 km² (eigene Summe), etwas mehr als die Landesfläche. Die Flächen sind gerundet und wohl nicht ganz einheitlich ermittelt.
 - Das Werk sagt nichts zu den forstlichen Wuchsgebieten und Wuchsbezirken (eigene Volltextsuche). Eine Zuordnung zur forstlichen Gliederung muss aus anderen Quellen kommen.
 - Naturschutzziele je Naturraum und die Schutzgebietslisten fehlen im Buch (angekündigte CD-ROM, nicht gesehen).
+- Das Werk nennt keine potenzielle natürliche Vegetation je Naturraum. Es beschreibt die natürliche Vegetation nur allgemein (S. 17) und je Naturraum die heute vorhandenen naturnahen Wälder.
+- Kleine Unstimmigkeiten im Werk: Für den Nordwestlichen Thüringer Wald werden auf derselben Seite etwa 400 m und etwa 560 m als erreichte Höhe genannt (S. 35). Den Hainich beschreibt es mit wechselnden Superlativen und einmal mit etwa 22.000 ha (S. 21, 164, 172, 175).
+- Die Artangaben sind Hervorhebungen des Werks und kein aktueller Nachweis; viele Vorkommen (Auerhuhn, Birkhuhn, Springfrosch) dürften sich seit 2004 verändert haben.
+
+## Umfang der Auswertung
+
+- Vollständig gelesen: allgemeiner Teil (S. 4–25), für alle 45 Naturräume die Abschnitte Lage und Flächennutzung, Klima sowie Biotope und Arten (S. 25–360), Teil III (S. 360–364).
+- Gezielt gelesen: Oberflächenformen (Höhenangaben) und Böden (Ausgangsgestein und Bodentypen) aller Naturräume.
+- Nur überflogen: die Abschnitte Geologie und Gewässer, Literaturverzeichnis und Bildteil.
+- Alle Kennzahlen `geo-nr-*` (Fläche, Waldanteil, Höhe, Niederschlag, Jahres-, Januar- und Julitemperatur) wurden am 21.12.2026 am Original geprüft.

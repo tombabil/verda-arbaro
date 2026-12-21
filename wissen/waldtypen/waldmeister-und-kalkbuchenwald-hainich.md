@@ -4,7 +4,7 @@ thema: waldtypen
 status: umstritten
 stand: 2026-12-21
 geltung: Thüringen, Beispielraum Hainich-Dün
-quellen: [fischer-2010-biodiversitaets-exploratorien, tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, nlp-hainich-2026-website, uni-goettingen-2026-hainich-untersuchungsgebiet, thuernphg-1997-hainich, thueringenforst-2015-baumartenempfehlung-tabellenwerk, dwd-2024-klimamittel-1991-2020, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, schall-2018-bewirtschaftung-biodiversitaet-buche, hessenmoeller-2018-buchenplenterwald-thueringen, nlp-hainich-2026-wildkatze, thueringenforst-2024-waldschutzinfo-eschentriebsterben, dierschke-2014-sukzession-kahlschlag, ffk-gotha-2024-bwi4-thueringen, gvbl-th-2019-nr9-naturschutzrecht, tlubn-2026-schutzgebiete-datensatz, thueringenforst-2026-forstliche-geodaten, bushart-suck-2008-pnv-thueringen, hiekel-2004-naturraeume-thueringens, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, dwd-2026-phaenologie-jahresmelder, heinrichs-2023-kalkbuchenwald-zeitreihe, dierschke-becker-2020-kalkbuchenwald-dauerflaechen, wartena-ewald-2020-sonderstandorte-hainich, dormann-2020-licht-artenvielfalt, corsmann-1989-buchenwald-brutvoegel, jung-2024-vogeldiversitaet-exploratorien, seibold-2019-arthropodenrueckgang, pollierer-2025-bodenfauna-exploratorien, reil-2017-roetelmaus-dichte, gminder-2021-pilze-nationalpark-hainich, blaschke-2022-pilze-buche, vollmuth-2021-nachhaltigkeit-mittelwald]
+quellen: [fischer-2010-biodiversitaets-exploratorien, tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, nlp-hainich-2026-website, uni-goettingen-2026-hainich-untersuchungsgebiet, thuernphg-1997-hainich, thueringenforst-2015-baumartenempfehlung-tabellenwerk, dwd-2024-klimamittel-1991-2020, bmu-2020-ffh-bericht-2019-lrt, hlnug-2025-lrt-vergleich-he-de, schall-2018-bewirtschaftung-biodiversitaet-buche, hessenmoeller-2018-buchenplenterwald-thueringen, nlp-hainich-2026-wildkatze, thueringenforst-2024-waldschutzinfo-eschentriebsterben, dierschke-2014-sukzession-kahlschlag, ffk-gotha-2024-bwi4-thueringen, gvbl-th-2019-nr9-naturschutzrecht, tlubn-2026-schutzgebiete-datensatz, thueringenforst-2026-forstliche-geodaten, bushart-suck-2008-pnv-thueringen, hiekel-2004-naturraeume-thueringens, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, dwd-2026-phaenologie-jahresmelder, heinrichs-2023-kalkbuchenwald-zeitreihe, dierschke-becker-2020-kalkbuchenwald-dauerflaechen, wartena-ewald-2020-sonderstandorte-hainich, dormann-2020-licht-artenvielfalt, corsmann-1989-buchenwald-brutvoegel, jung-2024-vogeldiversitaet-exploratorien, seibold-2019-arthropodenrueckgang, pollierer-2025-bodenfauna-exploratorien, reil-2017-roetelmaus-dichte, gminder-2021-pilze-nationalpark-hainich, blaschke-2022-pilze-buche, vollmuth-2021-nachhaltigkeit-mittelwald, bfn-2019-ffh-bericht-berichtsdaten-wald-lrt]
 ---
 
 # Waldmeister-Buchenwald und Orchideen-Kalkbuchenwald (Hainich)
@@ -74,14 +74,15 @@ Wissenschaftliche Namen der übrigen Tiere stehen nicht in diesen Quellen; siehe
 | Niederschlag | 590–800 mm | Hainich | siehe Streitpunkte |
 | Plenterwald Hainich-Dün | rund 10.000 ha, Zuwachs 7,2 m³/ha/Jahr, Zielvorrat 296–377 m³/ha (Tab. 1; die Zusammenfassung nennt 296–388) | Genossenschaftswälder | [hessenmoeller-2018-buchenplenterwald-thueringen, S. 668, 673, 675] |
 | Fläche LRT 9130 | 646.099 ha | Deutschland kontinental, 2025 | [hlnug-2025-lrt-vergleich-he-de, Tabelle] |
-| Fläche LRT 9150 | 12.317 ha (2007: 32.329 ha) | Deutschland kontinental | [hlnug-2025-lrt-vergleich-he-de, Tabelle] |
+| Fläche LRT 9150 | 12.317 ha (2019: 13.595 ha; 2007: 32.329 ha) | Deutschland kontinental | [hlnug-2025-lrt-vergleich-he-de, Tabelle; bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 103] |
+| Fläche LRT 9130, Bericht 2019 | 623.211 ha (615.208–631.215 ha), davon rund 279.720 ha in FFH-Gebieten | Deutschland kontinental, 2019 | [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 58, 64] |
 | Mindest-Buchenanteil Thüringer Buchen-LRT bei Eichen-Beteiligung | 30 % (≥ 30 % im Oberstand oder > 30 % der Fläche im Zwischen-/Unterstand) | Thüringen | [tlwjf-2003-steckbriefe-wald-lrt-thueringen, Einleitung S. 4 (PDF-S. 5), Abschnitt 3.3.1] |
 
 ## Erhaltungszustand
 
 Thüringer Bewertungsschema (Nachtrag 19.12.2026): Die Forstverwaltung bewertet einzelne Flächen nach einem eigenen Schema von 2004 [tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, S. 2]. 9130 teilt die Matrix mit 9110 (Biotop- und Altbäume A > 6, B > 3, C < 3 je ha; starkes Totholz A > 3, B > 1, C < 1; Wege C über 35 lfm/ha) [ebd., Matrix S. 1 von 5]. 9150 hat eine eigene Matrix: Raumstruktur A nur bei zwei- oder mehrschichtigem Baumholz auf ganzer Fläche, Biotopbäume C < 1 je ha, Wege C über 25 lfm/ha, A bei den Beeinträchtigungen nur ohne Bewirtschaftung und ohne Weg [ebd., Matrix S. 3 von 5]. Übersicht: `ffh-wald-lrt-bewertung-thueringen.md`.
 
-Kontinentale Region: 9130 günstig, sich verbessernd; 9150 günstig, 2019 stabil, 2025 sich verbessernd [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder; hlnug-2025-lrt-vergleich-he-de, Tabelle]. Thüringer Landeswerte nicht gefunden.
+Kontinentale Region: 9130 günstig, sich verbessernd; 9150 günstig, 2019 stabil, 2025 sich verbessernd [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Wälder; hlnug-2025-lrt-vergleich-he-de, Tabelle]. Die vollständigen Berichtsdaten 2019 bewerten 9130 in allen vier Parametern (Verbreitungsgebiet, Fläche, Strukturen und Funktionen, Zukunftsaussichten) als günstig; 19.631–36.458 ha der Fläche sind nicht in gutem Zustand [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 58–64]. Für 9150 werden 2019 eine stabile Fläche von 13.594,5 ha, davon 1.252–1.572 ha nicht in gutem Zustand und rund 9.251 ha in FFH-Gebieten, sowie Trockenheit (Code N02) als Beeinträchtigung berichtet [ebd., S. 103–108]. Thüringer Landeswerte nicht gefunden.
 
 ## Gefährdungen
 
@@ -121,6 +122,13 @@ In Lücken kommen im Hainich zuerst Pionierbäume auf, später setzt sich die Bu
 - **Säuger:** Für die Thüringer Fangflächen bei Gotha (Buchen- und Laubmischwald) folgte auf die Buchenmasten 2009 und 2011 jeweils eine Massenvermehrung der Rötelmaus [reil-2017-roetelmaus-dichte, Results].
 - **Pilze:** Im Nationalpark Hainich wurden 1.632 Pilzarten nachgewiesen, davon 445 Mykorrhizapilze [gminder-2021-pilze-nationalpark-hainich, S. 32–33]. In der Rhön hat der Waldgersten-Buchenwald 921 Arten [blaschke-2022-pilze-buche, S. 70].
 - **Wild:** Verbiss im Welterbegebiet 2010 zwischen 5 % (Buche) und 46 % (Esche), Schwarzwild 2018 etwa 12 Tiere je 100 ha (Angaben nach Nationalparkverwaltung) [wartena-ewald-2020-sonderstandorte-hainich, S. 54, 67].
+- **Naturraum 3.2 Hainich-Dün-Hainleite nach der amtlichen Beschreibung (Stand 2004)** [hiekel-2004-naturraeume-thueringens, S. 164–176]:
+  - Der Waldstreifen auf den Randplatten und Steilstufen besteht zu 80 % aus Buche; Kiefer, Fichte und Eiche treten zurück. Eichen-Mischbestände liegen vor allem in der östlichen Hainleite [ebd., S. 164].
+  - Die Waldmeister-Buchenwälder gelten als sehr repräsentativ und von europäischer Bedeutung [ebd., S. 172].
+  - Eichen-Hainbuchenwälder am Rand zum Becken und in der östlichen Hainleite deutet das Werk als Relikte früherer Waldnutzung, nicht als natürliche Einheiten [ebd., S. 173]. Das betrifft den Streit um klimabedingte Eichen-Hainbuchenwälder in `pnv-thueringen.md`.
+  - Hervorgehoben werden holzbewohnende Käfer wie Grüner Edelscharrkäfer (*Gnorimus nobilis*) und Graubindiger Augenfleckenbock (*Mesosa nebulosa*), der Bergwald-Laufkäfer (*Carabus irregularis*), die Wildkatze (*Felis silvestris*) und die Fledermausfauna des Nationalparks. Der Mittelspecht (*Dendrocopos medius*) hat im Nationalpark sein individuenreichstes Vorkommen in Thüringen [ebd., S. 172, 174]. Am Südrand des Hainich lebt die Gelbbauchunke (*Bombina variegata*) in individuenreichen Beständen [ebd., S. 173].
+  - Die Waldbrücke zum Werra-Weser-Bergland verbindet die Wildkatzen des Hainich mit denen weiter westlich (Bildunterschrift) [ebd., S. 175].
+  - Klima (historische Mittel nach der Reihe 1961–1990): Januar −1,5 bis −2 °C, Juli 16–17 °C, 30–40 Nebeltage [ebd., S. 13, 172].
 
 ## Bedeutung für Waldbesitzer
 
@@ -135,6 +143,6 @@ Waldgenossenschaften und Privatwald im Hainich-Dün bewirtschaften Buche seit Ge
 ## Offene Fragen
 
 - Thüringer Flächen von 9130 und 9150.
-- Wissenschaftliche Namen der Pilz- und meisten Tierarten des Hainich (Nationalparkseiten nennen nur deutsche Namen).
+- Wissenschaftliche Namen der Pilz- und meisten Tierarten des Hainich (Nationalparkseiten nennen nur deutsche Namen). Teilweise geschlossen: Die Naturraumbeschreibung von 2004 nennt für Wildkatze, Mittelspecht, Gelbbauchunke und einige Holzkäfer die wissenschaftlichen Namen [hiekel-2004-naturraeume-thueringens, S. 172–174].
 - Fischer et al. 2010 (Biodiversitäts-Exploratorien) nicht gelesen.
 - Wie lange die Mittelwaldwirtschaft im Hainich andauerte und ob die Krautschicht dort dem südniedersächsischen Muster folgt [vollmuth-2021-nachhaltigkeit-mittelwald, S. 365].

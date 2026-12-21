@@ -2,9 +2,9 @@
 titel: Thüringer Waldgesetz – Fassung, Behörden, Forstaufsicht, Betreuung, Zusammenschlüsse, Bußgelder
 thema: recht-wald
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-21
 geltung: Thüringen
-quellen: [thuerwaldg-2026-amtlich, thuerwaldg-2020, thuerwaldg-2026, gvbl-th-2024-nr2-thuerwaldg, gvbl-th-2026-nr1, gvbl-th-2026-nr6-entlastungsgesetz, tlt-2025-drs-8-2487-entlastungsgesetz, thuer-5-dvo-waldg-2014, bwaldg-2021, bverfg-2022-1-bvr-2661-21]
+quellen: [thuerwaldg-2026-amtlich, thuerwaldg-2020, thuerwaldg-2026, gvbl-th-2024-nr2-thuerwaldg, gvbl-th-2026-nr1, gvbl-th-2026-nr6-entlastungsgesetz, tlt-2025-drs-8-2487-entlastungsgesetz, thuer-5-dvo-waldg-2014, bwaldg-2021, bverfg-2022-1-bvr-2661-21, tmlnu-2006-landeswaldprogramm-thueringen]
 ---
 
 # Thüringer Waldgesetz – Überblick
@@ -35,6 +35,8 @@ Das Erste Thüringer Entlastungsgesetz vom 6.7.2026 hat das Waldgesetz entgegen 
 **Betreuung durch ThüringenForst.** Privat- und Körperschaftswaldbesitzer erhalten kostenfreie Beratung, Betreuung und Anleitung. Auf Antrag übernimmt die Landesforstanstalt den „forsttechnischen Betrieb“, also die laufende fachliche Bewirtschaftung, gegen einen Kostenbeitrag. Dieser ist für Privatwald bis 1.000 ha und Körperschaftswald bis 100 ha nach Fläche gestaffelt. Darüber gilt ein einheitlicher Betrag [thuerwaldg-2026-amtlich, § 28 Abs. 4]. Für Erst- und Ausgleichsaufforstungen bis 20 Jahre, Naturwaldparzellen, Totalreservate und Nichtholzboden gilt ein ermäßigter Satz [thuerwaldg-2026-amtlich, § 28 Abs. 6]. Die Gebührensätze regelt die 5. Durchführungsverordnung [thuer-5-dvo-waldg-2014]. Waldbrandgeschädigte im Privat- und Körperschaftswald erhalten 75 % des Schadens als Landesbeihilfe, soweit vom Schädiger kein Ersatz zu erlangen ist [thuerwaldg-2026-amtlich, § 29 Abs. 1].
 
 **Forstbetriebsgemeinschaften.** Das Bundesrecht definiert Forstbetriebsgemeinschaften als privatrechtliche Zusammenschlüsse von Grundbesitzern, die die Bewirtschaftung ihrer Flächen verbessern und Nachteile wie geringe Flächengröße, Besitzzersplitterung, Gemengelage oder schlechte Erschließung überwinden sollen [bwaldg-2021, § 16]. Das Thüringer Waldgesetz nennt dasselbe Ziel für alle forstwirtschaftlichen Zusammenschlüsse und verweist im Übrigen auf das Bundeswaldgesetz [thuerwaldg-2026-amtlich, § 37 Abs. 1 und 7]. Ihre möglichen Aufgaben zählt § 17 BWaldG auf [bwaldg-2021, § 17]. In Thüringen ist die oberste Forstbehörde für Bildung und Anerkennung forstwirtschaftlicher Zusammenschlüsse zuständig [thuerwaldg-2026-amtlich, § 37 Abs. 4]. Bei Förder- und Planungsaufgaben sollen Zusammenschlüsse vorrangig berücksichtigt werden; bei zersplittertem Besitz kann die Förderung bestimmter Maßnahmen davon abhängig gemacht werden, dass die Waldbesitzer einen Zusammenschluss bilden [thuerwaldg-2026-amtlich, § 37 Abs. 6].
+
+**Forstliche Rahmenplanung.** Das Gesetz sieht eine zweistufige forstliche Rahmenplanung vor: ein Landeswaldprogramm für das ganze Land und forstliche Rahmenpläne für die Planungsregionen; Planungsträger müssen die Waldfunktionen berücksichtigen (§§ 7 und 8). So beschreibt es das bisher einzige gefundene Landeswaldprogramm vom September 2006, das für die staatliche Forstverwaltung verbindlich und für andere Waldbesitzer eine Empfehlung ist [tmlnu-2006-landeswaldprogramm-thueringen, S. 7–8]. Der heutige Wortlaut der §§ 7 und 8 wurde für diesen Absatz nicht eigens geprüft; eine neuere Fassung des Programms wurde nicht gefunden (Suche 21.12.2026). Inhalt in `../../oekonomie/waldbauvorgaben-thueringenforst.md`.
 
 **Betriebspläne.** Seit 13.1.2026 müssen Staatswald und Körperschaftswald über 50 ha nach zehnjährigen Betriebsplänen bewirtschaftet werden [gvbl-th-2026-nr1, Art. 5]. Privatwald über 50 ha braucht einen vereinfachten Betriebsplan für zehn Jahre. Einzelheiten stehen im Eintrag `thueringen-bewirtschaftung-kahlschlag`.
 
@@ -70,6 +72,8 @@ Erster Ansprechpartner für Genehmigungen, Meldungen und Beratung ist das örtli
 - Behördenkontakt mit ThüringenForst als zentraler Akteur (Genehmigung, Aufsicht, Beratung).
 
 ## Offene Fragen
+
+- Gilt das Landeswaldprogramm von 2006 noch, wurde es fortgeschrieben, oder hat der „Aktionsplan Wald 2030ff“ (2019) seine Rolle übernommen?
 
 - Die amtliche Gesamtausgabe auf landesrecht.thueringen.de wurde am 19.12.2026 gelesen (letzte berücksichtigte Änderung 30.12.2025). Ob Gesetzblätter der letzten Wochen noch nicht eingearbeitet sind, lässt sich dort nicht erkennen.
 - Liegt der Evaluierungsbericht nach § 67 vor (Frist 31.12.2026), und folgt eine weitere Novelle?

@@ -30,4 +30,4 @@ Amtliche Übersicht des Gesamt-Erhaltungszustands und Trends aller FFH-Lebensrau
 
 ## Grenzen
 
-Nur Gesamtbewertung, keine Einzelparameter und keine Flächen; keine Länderwerte. Inzwischen liegt der Bericht 2025 vor (siehe hlnug-2025-lrt-vergleich-he-de).
+Nur Gesamtbewertung, keine Einzelparameter und keine Flächen; keine Länderwerte. Einzelparameter, Flächen, Beeinträchtigungen und Maßnahmen desselben Berichts für die Wald-LRT stehen in `bfn-2019-ffh-bericht-berichtsdaten-wald-lrt`; die hier notierten Gesamturteile der kontinentalen Region stimmen damit überein. Inzwischen liegt der Bericht 2025 vor (siehe hlnug-2025-lrt-vergleich-he-de).

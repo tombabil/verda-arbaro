@@ -3668,7 +3668,34 @@
     "quelle": "dqs-2005-pefc-thueringen-wiederholungspruefung",
     "fundstelle": "S. 2, Stichprobenbasis",
     "status": "belegt",
-    "anmerkung": "183 Betriebe; Januar 2003: 46.109 ha, 148 Betriebe (dqs-2003-pefc-thueringen-kontrollstichprobe, S. 2); PEFC gesamt Dez. 2004 348.012 ha"
+    "anmerkung": "183 Betriebe; Januar 2003: 46.109 ha, 148 Betriebe (dqs-2003-pefc-thueringen-kontrollstichprobe, S. 2); Zwischenstand 2004: 47.796 ha, 174 Betriebe (dqs-2004-pefc-thueringen-kontrollstichprobe, S. 4); PEFC gesamt Dez. 2004 348.012 ha"
+  },
+  {
+    "id": "fc-r-pefc-kommunalwald-th-2004-zwischenstand",
+    "groesse": "PEFC-zertifizierter Kommunalwald in Thüringen, Stichprobenbasis der Kontrollstichprobe 2004",
+    "wert": 47796,
+    "einheit": "ha",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen, Stichprobenbasis 2004 (im Text „Stand 2003“)",
+    "quelle": "dqs-2004-pefc-thueringen-kontrollstichprobe",
+    "fundstelle": "S. 4, Stichprobenbasis",
+    "status": "belegt",
+    "anmerkung": "174 Betriebe; PEFC gesamt 343.012 ha und 672 Betriebe (Bericht 2005 für Dez. 2004: 661 Betriebe)"
+  },
+  {
+    "id": "fc-r-muffelwild-bestand-betriebsuebergreifend-2004",
+    "groesse": "Mehrfach genannte betriebsübergreifende Muffelwildbestände in Stichprobenbetrieben (PEFC-Kontrollstichprobe Thüringen)",
+    "spanne": [
+      60,
+      100
+    ],
+    "einheit": "Tiere",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen, einzelne Stichprobenbetriebe (ohne Ortsangabe)",
+    "quelle": "dqs-2004-pefc-thueringen-kontrollstichprobe",
+    "fundstelle": "S. 11",
+    "status": "belegt",
+    "anmerkung": "Angaben der Betriebe gegenüber den Gutachtern; überregionale Lösung gefordert"
   },
   {
     "id": "fc-r-agroforst-gehoelzanteil-streifen",

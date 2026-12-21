@@ -1089,5 +1089,319 @@
     "quelle": "forstbw-2014-richtlinie-waldentwicklungstypen",
     "fundstelle": "S. 28",
     "status": "belegt"
+  },
+  {
+    "id": "wbvth-forstbw-bu-lb-zielstaerke-b",
+    "groesse": "Mindest-Zielstärke Buche B-Qualität, WET Buchen-Laubbaum-Mischwald",
+    "wert": 60,
+    "einheit": "cm BHD",
+    "bezugsjahr": 2014,
+    "geltung": "Baden-Württemberg, Staatswald (WET-Richtlinie 2014); in Thüringen nur Vergleichs- bzw. Ersatzwert",
+    "quelle": "forstbw-2014-richtlinie-waldentwicklungstypen",
+    "fundstelle": "S. 19",
+    "status": "belegt",
+    "anmerkung": "C-Qualität 50 cm; gleiche Werte für Buche im Buchen-Nadelbaum-Mischwald (S. 26)"
+  },
+  {
+    "id": "wbvth-forstbw-bu-lb-zbaum-jungdurchforstung",
+    "groesse": "Z-Bäume je ha in der Jungdurchforstung, Buchen-Laubbaum-Altersklassenwald",
+    "spanne": [
+      60,
+      80
+    ],
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2014,
+    "geltung": "Baden-Württemberg, Staatswald (WET-Richtlinie 2014); in Thüringen nur Vergleichs- bzw. Ersatzwert",
+    "quelle": "forstbw-2014-richtlinie-waldentwicklungstypen",
+    "fundstelle": "S. 22",
+    "status": "belegt",
+    "anmerkung": "ab Oberhöhe 17 m bei 8–10 m astfreier Schaftlänge; bei Überführung in Dauerwald bis 40 Z-Bäume/ha"
+  },
+  {
+    "id": "wbvth-forstbw-bu-lb-eingriff-max",
+    "groesse": "Höchste Eingriffsstärke je Eingriff, Buchen-Laubbaum-Mischwald (Jungdurchforstung und Überführung)",
+    "wert": 60,
+    "einheit": "Efm/ha",
+    "bezugsjahr": 2014,
+    "geltung": "Baden-Württemberg, Staatswald (WET-Richtlinie 2014); in Thüringen nur Vergleichs- bzw. Ersatzwert",
+    "quelle": "forstbw-2014-richtlinie-waldentwicklungstypen",
+    "fundstelle": "S. 19–20, 22",
+    "status": "belegt",
+    "anmerkung": "Überführung: 2–3 Eingriffe je Jahrzehnt; ab Oberhöhe 30 m Zielstärkennutzung höchstens 30 % des Vorrats je Jahrzehnt"
+  },
+  {
+    "id": "wbvth-forstbw-ei-hiebsreife",
+    "groesse": "Hiebsreife Eichen-Mischwald: Durchmesser, den die Hälfte des Eichenvorrats erreicht haben muss",
+    "wert": 70,
+    "einheit": "cm BHD",
+    "bezugsjahr": 2014,
+    "geltung": "Baden-Württemberg, Staatswald (WET-Richtlinie 2014); in Thüringen nur Vergleichs- bzw. Ersatzwert",
+    "quelle": "forstbw-2014-richtlinie-waldentwicklungstypen",
+    "fundstelle": "S. 33, 39",
+    "status": "belegt",
+    "anmerkung": "Stiel- und Traubeneichen-Mischwald"
+  },
+  {
+    "id": "wbvth-forstbw-ei-zbaum",
+    "groesse": "Z-Bäume je ha in der Jungdurchforstung, Eichen-Mischwald",
+    "spanne": [
+      60,
+      70
+    ],
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2014,
+    "geltung": "Baden-Württemberg, Staatswald (WET-Richtlinie 2014); in Thüringen nur Vergleichs- bzw. Ersatzwert",
+    "quelle": "forstbw-2014-richtlinie-waldentwicklungstypen",
+    "fundstelle": "S. 34, 40",
+    "status": "belegt",
+    "anmerkung": "ab Oberhöhe 17 m; höchstens 50 Efm/ha Eichenfläche je Eingriff"
+  },
+  {
+    "id": "wbvth-forstbw-ei-pflanzenzahl",
+    "groesse": "Pflanzenzahl Eichen-Kultur (2–3 × 1 m)",
+    "spanne": [
+      3000,
+      5000
+    ],
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2014,
+    "geltung": "Baden-Württemberg, Staatswald (WET-Richtlinie 2014); in Thüringen nur Vergleichs- bzw. Ersatzwert",
+    "quelle": "forstbw-2014-richtlinie-waldentwicklungstypen",
+    "fundstelle": "S. 36, 42",
+    "status": "belegt",
+    "anmerkung": "Heister 2.000/ha; Saat 300–500 kg Eicheln/ha"
+  },
+  {
+    "id": "wbvth-forstbw-fi-zbaum",
+    "groesse": "Z-Bäume je ha in der Jungdurchforstung, Fichten-Mischwald",
+    "wert": 200,
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2014,
+    "geltung": "Baden-Württemberg, Staatswald (WET-Richtlinie 2014); in Thüringen nur Vergleichs- bzw. Ersatzwert",
+    "quelle": "forstbw-2014-richtlinie-waldentwicklungstypen",
+    "fundstelle": "S. 56",
+    "status": "belegt",
+    "anmerkung": "ab Oberhöhe 12–15 m, Z-Baum-Abstand 7 m, höchstens 80 Efm je Eingriff, Turnus 3–5 Jahre; Zielstärke B ≥ 50 cm"
+  },
+  {
+    "id": "wbvth-forstbw-fi-ernte-oberhoehe",
+    "groesse": "Oberhöhe, bei der Fichten-Mischwald spätestens geerntet wird (Sturmrisiko)",
+    "wert": 35,
+    "einheit": "m",
+    "bezugsjahr": 2014,
+    "geltung": "Baden-Württemberg, Staatswald (WET-Richtlinie 2014); in Thüringen nur Vergleichs- bzw. Ersatzwert",
+    "quelle": "forstbw-2014-richtlinie-waldentwicklungstypen",
+    "fundstelle": "S. 57",
+    "status": "belegt",
+    "anmerkung": "WET Fichte risikogemindert: Ernte ab Oberhöhe 28 m (S. 61)"
+  },
+  {
+    "id": "wbvth-forstbw-fi-risiko-zbaum",
+    "groesse": "Z-Bäume je ha, WET Fichte risikogemindert",
+    "spanne": [
+      300,
+      350
+    ],
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2014,
+    "geltung": "Baden-Württemberg, Staatswald (WET-Richtlinie 2014); in Thüringen nur Vergleichs- bzw. Ersatzwert",
+    "quelle": "forstbw-2014-richtlinie-waldentwicklungstypen",
+    "fundstelle": "S. 60",
+    "status": "belegt",
+    "anmerkung": "bei Oberhöhe 12 m, Abstand 5–6 m, Ziel-h/d-Wert 65; Zielstärke 45 cm"
+  },
+  {
+    "id": "wbvth-forstbw-ta-gleichgewichtsvorrat",
+    "groesse": "Gleichgewichtsvorrat Tannen-Plenterwald",
+    "spanne": [
+      300,
+      450
+    ],
+    "einheit": "Vfm/ha",
+    "bezugsjahr": 2014,
+    "geltung": "Baden-Württemberg, Staatswald (WET-Richtlinie 2014)",
+    "quelle": "forstbw-2014-richtlinie-waldentwicklungstypen",
+    "fundstelle": "S. 87",
+    "status": "belegt",
+    "anmerkung": "höchstens 80 Efm je Eingriff, Turnus 3–10 Jahre; gleicher Wert im Dauerwald Fichte Ziel Tanne (S. 66)"
+  },
+  {
+    "id": "wbvth-forstbw-ta-zbaum",
+    "groesse": "Tannen-Z-Bäume je ha, Tannen-Mischwald",
+    "spanne": [
+      50,
+      100
+    ],
+    "einheit": "Stück/ha",
+    "bezugsjahr": 2014,
+    "geltung": "Baden-Württemberg, Staatswald (WET-Richtlinie 2014); in Thüringen nur Vergleichs- bzw. Ersatzwert",
+    "quelle": "forstbw-2014-richtlinie-waldentwicklungstypen",
+    "fundstelle": "S. 86",
+    "status": "belegt",
+    "anmerkung": "ab Oberhöhe 12–15 m; Zielstärke 50 cm, geästet 80 cm"
+  },
+  {
+    "id": "wbvth-forstbw-kie-zielstaerke",
+    "groesse": "Zielstärke Kiefer, Kiefern-Mischwald (C- bis A/B-Qualität)",
+    "spanne": [
+      45,
+      60
+    ],
+    "einheit": "cm BHD",
+    "bezugsjahr": 2014,
+    "geltung": "Baden-Württemberg, Staatswald (WET-Richtlinie 2014); in Thüringen nur Vergleichs- bzw. Ersatzwert",
+    "quelle": "forstbw-2014-richtlinie-waldentwicklungstypen",
+    "fundstelle": "S. 96",
+    "status": "belegt",
+    "anmerkung": "200 Z-Bäume (Ziel 45 cm) oder 120 auf 6 m geästete (Ziel 60 cm), höchstens 60 Efm je Eingriff"
+  },
+  {
+    "id": "wbvth-forstbw-dauerwald-turnus",
+    "groesse": "Regel-Eingriffsturnus im Dauerwald des Staatswalds Baden-Württemberg",
+    "wert": 5,
+    "einheit": "Jahre",
+    "bezugsjahr": 2014,
+    "geltung": "Baden-Württemberg, Staatswald (WET-Richtlinie 2014); in Thüringen nur Vergleichs- bzw. Ersatzwert",
+    "quelle": "forstbw-2014-richtlinie-waldentwicklungstypen",
+    "fundstelle": "S. 4",
+    "status": "belegt",
+    "anmerkung": "keine festen Produktionszeiträume; Hiebsreife über Zielstärke oder Oberhöhe"
+  },
+  {
+    "id": "wbvth-lwp2006-zuwachs",
+    "groesse": "Mittlerer Holzzuwachs im Thüringer Wald (Mitte 2000er-Jahre)",
+    "wert": 9,
+    "einheit": "m³/(ha·a)",
+    "bezugsjahr": 2006,
+    "geltung": "Thüringen, alle Eigentumsarten",
+    "quelle": "tmlnu-2006-landeswaldprogramm-thueringen",
+    "fundstelle": "S. 9",
+    "status": "belegt",
+    "anmerkung": "landesweit knapp 5 Mio. m³/a; Stand Bundeswaldinventur 2002"
+  },
+  {
+    "id": "wbvth-lwp2006-einschlag",
+    "groesse": "Jährlicher Holzeinschlag je ha im Thüringer Wald (Mitte 2000er-Jahre)",
+    "spanne": [
+      3,
+      4
+    ],
+    "einheit": "m³/(ha·a)",
+    "bezugsjahr": 2006,
+    "geltung": "Thüringen, alle Eigentumsarten",
+    "quelle": "tmlnu-2006-landeswaldprogramm-thueringen",
+    "fundstelle": "S. 9",
+    "status": "belegt",
+    "anmerkung": "rund 2 Mio. m³/a; Vorrat über 300 m³/ha laut Bundeswaldinventur"
+  },
+  {
+    "id": "wbvth-lwp2006-waldanteil",
+    "groesse": "Waldanteil an der Landesfläche Thüringens laut Landeswaldprogramm",
+    "wert": 33,
+    "einheit": "%",
+    "bezugsjahr": 2006,
+    "geltung": "Thüringen",
+    "quelle": "tmlnu-2006-landeswaldprogramm-thueringen",
+    "fundstelle": "S. 9",
+    "status": "belegt",
+    "anmerkung": "„rund 33 %“; das Vorwort desselben Programms nennt 35 % und rund 550.000 ha"
+  },
+  {
+    "id": "wbvth-lwp2006-erholung-besucher",
+    "groesse": "Schwelle für herausragende Erholungsfunktion: Waldbesucher je ha und Tag",
+    "wert": 10,
+    "einheit": "Besucher/(ha·d)",
+    "bezugsjahr": 2006,
+    "geltung": "Thüringen, forstliche Rahmenplanung",
+    "quelle": "tmlnu-2006-landeswaldprogramm-thueringen",
+    "fundstelle": "S. 15",
+    "status": "belegt",
+    "anmerkung": "„mehr als 10“ täglich"
+  },
+  {
+    "id": "wbvth-lwp2006-waldmehrung-gemarkung",
+    "groesse": "Waldanteil von Gemarkungen, unter dem Aufforstungen vorrangig sein sollen",
+    "wert": 15,
+    "einheit": "%",
+    "bezugsjahr": 2006,
+    "geltung": "Thüringen, forstliche Rahmenplanung",
+    "quelle": "tmlnu-2006-landeswaldprogramm-thueringen",
+    "fundstelle": "S. 16",
+    "status": "belegt"
+  },
+  {
+    "id": "wbvth-nv-merkblatt-laubholz-min",
+    "groesse": "Mindest-Laubholzanteil geförderter Naturverjüngung bei der Abnahme",
+    "wert": 40,
+    "einheit": "% der überschirmten Fläche",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, Förderung nach Nr. A 2.2.3 der Richtlinie 2025",
+    "quelle": "thueringenforst-2025-merkblatt-naturverjuengung",
+    "fundstelle": "Nr. 2 und 6",
+    "status": "belegt",
+    "anmerkung": "Vorfassung zur Richtlinie 2021 (Stand 20.09.2021): 30 %"
+  },
+  {
+    "id": "wbvth-nv-merkblatt-bzt-anteil-min",
+    "groesse": "Mindestanteil standortgerechter Bestandeszieltypen in geförderter Naturverjüngung",
+    "wert": 70,
+    "einheit": "% der überschirmten Fläche",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, Förderung nach Nr. A 2.2.3 der Richtlinie 2025",
+    "quelle": "thueringenforst-2025-merkblatt-naturverjuengung",
+    "fundstelle": "Nr. 2",
+    "status": "belegt",
+    "anmerkung": "bestätigt wbvth-frl2021-nv-bzt-anteil-min; unverändert seit der Fassung 2021"
+  },
+  {
+    "id": "wbvth-nv-merkblatt-hoehe-max",
+    "groesse": "Höchste mittlere Pflanzenhöhe für die Förderung „Entwicklung und Sicherung“ von Naturverjüngung",
+    "wert": 50,
+    "einheit": "cm",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, Förderung nach Nr. A 2.2.3 der Richtlinie 2025",
+    "quelle": "thueringenforst-2025-merkblatt-naturverjuengung",
+    "fundstelle": "Nr. 3.2",
+    "status": "belegt",
+    "anmerkung": "flächige Verjüngung ab 1,50 m Mittelhöhe und über 2 Ar ist nicht förderfähig"
+  },
+  {
+    "id": "wbvth-nv-merkblatt-hoehe-abnahme",
+    "groesse": "Mittlere Höhe geförderter Naturverjüngung bei der Abnahme",
+    "wert": 1.5,
+    "einheit": "m",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, Förderung nach Nr. A 2.2.3 der Richtlinie 2025",
+    "quelle": "thueringenforst-2025-merkblatt-naturverjuengung",
+    "fundstelle": "Nr. 6",
+    "status": "belegt",
+    "anmerkung": "dazu eine aus den Rahmenpflanzverbänden abgeleitete Pflanzenzahl je ha"
+  },
+  {
+    "id": "wbvth-nv-merkblatt-zaun-rehwild",
+    "groesse": "Mindesthöhe Zaun gegen Rehwild bei geförderter Naturverjüngung",
+    "wert": 1.6,
+    "einheit": "m",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, Förderung nach Nr. A 2.2.3 der Richtlinie 2025",
+    "quelle": "thueringenforst-2025-merkblatt-naturverjuengung",
+    "fundstelle": "Nr. 3.1",
+    "status": "belegt",
+    "anmerkung": "Rotwild 2,00 m; Einzelschutz Rehwild 1,20 m, Rotwild 1,80 m"
+  },
+  {
+    "id": "wbvth-nv-merkblatt-zweckbindung",
+    "groesse": "Zweckbindungsfrist geförderter Naturverjüngung",
+    "spanne": [
+      5,
+      10
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen, Förderung nach Nr. A 2.2.3 der Richtlinie 2025",
+    "quelle": "thueringenforst-2025-merkblatt-naturverjuengung",
+    "fundstelle": "Nr. 6",
+    "status": "belegt",
+    "anmerkung": "mindestens 5, auf Antrag bis 10 Jahre"
   }
 ]

@@ -2,9 +2,9 @@
 titel: Bewertung des Erhaltungszustands der FFH-Wald-Lebensraumtypen in Thüringen (Schema A/B/C) und Bewirtschaftungsauflagen der Positivliste
 thema: waldtypen
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-21
 geltung: Thüringen (Bewertungsschema Stand 2004; Positivliste Erlass 2009)
-quellen: [tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, tmlnu-2009-positivliste-natura2000-wald, lux-2014-ehz-ffh-thueringen]
+quellen: [tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, tmlnu-2009-positivliste-natura2000-wald, lux-2014-ehz-ffh-thueringen, bfn-2019-ffh-bericht-berichtsdaten-wald-lrt]
 ---
 
 # Bewertung des Erhaltungszustands der Thüringer Wald-LRT
@@ -19,6 +19,7 @@ Ob ein Waldstück in einem FFH-Gebiet „hervorragend“ (A), „gut“ (B) oder
 - Biotopbäume: Höhlen- und Horstbäume und Bäume über 35 cm BHD mit Faulstellen, Pilzkonsolen, Kronenbruch o. Ä. Altbäume: meist über 150 Jahre, Mindest-BHD Buche/Eiche/Pappel 80 cm (auf schwachen Standorten 50 cm), Nadelholz und Edellaubholz 60 (40), sonstige 50 (30) [ebd., S. 4].
 - Starkes Totholz: mindestens 3 m lang, Mindestdurchmesser Buche/Eiche/Pappel 50 cm (30), Nadelholz und Edellaubholz 40 (25), sonstige 30 (20); frisch vom Borkenkäfer befallene Bäume zählen nicht [ebd., S. 5].
 - Lebensraumtypische Baum- und Bodenpflanzenarten kommen aus den Thüringer LRT-Steckbriefen [ebd., S. 6; tlwjf-2003-steckbriefe-wald-lrt-thueringen].
+- **Vom Einzelbestand zum Bundesbericht:** Im nationalen FFH-Bericht wird je LRT und biogeografischer Region die Fläche „in gutem“ und „in nicht gutem Zustand“ angegeben; der Parameter Strukturen und Funktionen gilt als günstig (FV), wenn im Regelfall mindestens 80 % der Fläche in gutem Zustand sind (die EU-Leitlinien empfehlen 90 %) [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 108, 172]. Die lebensraumtypischen Arten gehen dort über die Vollständigkeit länderweise angepasster Pflanzenartenlisten ein; Tiergruppen werden bisher nicht berücksichtigt [ebd., S. 14]. Wie die Thüringer Stufen A/B/C in „gut“ und „nicht gut“ übersetzt werden, sagt der Bericht nicht.
 - Teilmerkmale werden gleich gewichtet: 3×A oder 2×A+1×B ergibt A, 1×B+2×C oder 3×C ergibt C, alles andere B; bei Beeinträchtigungen zählt das schlechteste Merkmal; Gesamtwert aus den drei Kriterien nach Doppelnennung, A+B+C und 2×A+C ergeben B [tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, S. 5, 7, 9].
 
 ## Zahlen
@@ -69,6 +70,7 @@ Die Positivliste nennt außerdem Horstschutzzonen für Großvögel (z. B. Schwar
 
 ## Bedeutung für die Simulation
 
+- Aggregation auf Landschaftsebene: Anteil der LRT-Fläche in gutem Zustand; ab 80 % gilt der Parameter Strukturen und Funktionen als günstig (Kennzahl `wt-lrt-ehz-schwelle-gut-anteil-de`) [bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, S. 108].
 - Bewertungsfunktion je LRT-Fläche: aus Biotopbaumzahl, Totholzstückzahl, Phasenvielfalt, Baumartenanteil und Wegedichte A/B/C berechnen (Kennzahlen `ffh-bew-th-*` in `wissen/zahlen/thueringenforst-downloads.json`).
 - Auflagen der Positivliste als Regeln in Natura-2000-Gebieten (`positivliste-th-*`).
 
