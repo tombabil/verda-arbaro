@@ -1,0 +1,424 @@
+[
+ {
+  "id": "gw-fe-nasswiesen-geschuetzt-th",
+  "groesse": "Fläche gesetzlich geschützter binsen- und seggenreicher Nasswiesen",
+  "wert": 4000,
+  "einheit": "ha",
+  "bezugsjahr": 2024,
+  "geltung": "Thüringen",
+  "quelle": "tmuen-2024-lage-der-natur-thueringen",
+  "fundstelle": "S. 13",
+  "status": "belegt",
+  "anmerkung": "gerundete Angabe; Stichtag der Kartierung im Bericht nicht genannt"
+ },
+ {
+  "id": "gw-fe-suempfe-roehrichte-geschuetzt-th",
+  "groesse": "Fläche gesetzlich geschützter Sümpfe und Röhrichte",
+  "wert": 5000,
+  "einheit": "ha",
+  "bezugsjahr": 2024,
+  "geltung": "Thüringen",
+  "quelle": "tmuen-2024-lage-der-natur-thueringen",
+  "fundstelle": "S. 13",
+  "status": "belegt",
+  "anmerkung": "im Bericht „fast 5.000 Hektar“; Sümpfe und Röhrichte nicht getrennt"
+ },
+ {
+  "id": "gw-fe-moore-offen-geschuetzt-th",
+  "groesse": "Fläche gesetzlich geschützter Moore (Offenland, ohne Moorwälder)",
+  "wert": 300,
+  "einheit": "ha",
+  "bezugsjahr": 2024,
+  "geltung": "Thüringen",
+  "quelle": "tmuen-2024-lage-der-natur-thueringen",
+  "fundstelle": "S. 13",
+  "status": "belegt",
+  "anmerkung": "im Bericht „fast 300 Hektar“"
+ },
+ {
+  "id": "gw-fe-moorvorkommen-th",
+  "groesse": "Zahl der Moorvorkommen",
+  "wert": 2660,
+  "einheit": "Anzahl",
+  "bezugsjahr": 2024,
+  "geltung": "Thüringen",
+  "quelle": "tmuen-2024-lage-der-natur-thueringen",
+  "fundstelle": "S. 14",
+  "status": "belegt",
+  "anmerkung": "Definition eines Vorkommens nicht angegeben; schließt vermutlich Waldmoore ein"
+ },
+ {
+  "id": "gw-fe-heide-sumpf-moor-anteil-th",
+  "groesse": "Anteil von Heide-, Sumpf- und Moorflächen an der Landesfläche",
+  "wert": 0.1,
+  "einheit": "%",
+  "bezugsjahr": 2024,
+  "geltung": "Thüringen",
+  "quelle": "tmuen-2024-lage-der-natur-thueringen",
+  "fundstelle": "S. 11",
+  "status": "belegt"
+ },
+ {
+  "id": "gw-fe-moore-waldfrei-pnv-th",
+  "groesse": "Fläche natürlich waldfreier Moore in der PNV-Karte (Einheit C 1)",
+  "wert": 30,
+  "einheit": "ha",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen, Kamm- und Hochlagen von Thüringer Wald und Schiefergebirge",
+  "quelle": "bushart-suck-2008-pnv-thueringen",
+  "fundstelle": "S. 28",
+  "status": "belegt",
+  "anmerkung": "nur Punktsignatur; Schätzwert des Werks („etwa 30 ha“)"
+ },
+ {
+  "id": "gw-fe-ziegenried-randlaenge",
+  "groesse": "Länge des 2023 entbuschten Moorrands im Kalkflachmoor Ziegenried",
+  "wert": 650,
+  "einheit": "m",
+  "bezugsjahr": 2023,
+  "geltung": "Thüringen, ein Projekt (NALAP)",
+  "quelle": "tmuen-2024-lage-der-natur-thueringen",
+  "fundstelle": "S. 49",
+  "status": "belegt"
+ },
+ {
+  "id": "gw-fe-ziegenried-rueckschnitt",
+  "groesse": "Tiefe, um die Gehölze am Moorrand zurückgedrängt wurden",
+  "spanne": [
+   3,
+   7
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2023,
+  "geltung": "Thüringen, ein Projekt (NALAP)",
+  "quelle": "tmuen-2024-lage-der-natur-thueringen",
+  "fundstelle": "S. 49",
+  "status": "belegt"
+ },
+ {
+  "id": "gw-fe-ziegenried-kosten",
+  "groesse": "Projektsumme Entbuschung und Nachpflege Kalkflachmoor Ziegenried",
+  "wert": 27608,
+  "einheit": "EUR",
+  "bezugsjahr": 2023,
+  "geltung": "Thüringen, ein Projekt (NALAP)",
+  "quelle": "tmuen-2024-lage-der-natur-thueringen",
+  "fundstelle": "S. 49",
+  "status": "belegt",
+  "anmerkung": "Fläche nicht angegeben; Kosten je ha nicht ableitbar"
+ },
+ {
+  "id": "gw-fe-torfmoos-akkumulation",
+  "groesse": "Höhenzuwachs (Akkumulation) von Torfmoosrasen je Art",
+  "spanne": [
+   1,
+   8.8
+  ],
+  "einheit": "mm/a",
+  "bezugsjahr": 2001,
+  "geltung": "Mittel- und Nordeuropa, Einzelmessungen",
+  "quelle": "gaudig-2001-sphagnum-literaturstudie",
+  "fundstelle": "Tab. 5, 7, 13, 27 (S. 35–50)",
+  "status": "belegt",
+  "anmerkung": "nur sekundär (nach Gaudig 2000); S. cuspidatum 1, S. fuscum 2,5, S. magellanicum 3 und 8,8, S. rubellum 3,6 mm/a"
+ },
+ {
+  "id": "gw-fe-hochmoor-hoehenwachstum",
+  "groesse": "mittleres Höhenwachstum eines Hochmoors",
+  "wert": 1,
+  "einheit": "mm/a",
+  "bezugsjahr": 2026,
+  "geltung": "Deutschland, langfristiges Mittel",
+  "quelle": "thuenen-2026-flyer-hochmoor-boden-des-jahres",
+  "fundstelle": "S. 2",
+  "status": "belegt"
+ },
+ {
+  "id": "gw-fe-hochmoor-hoehenverlust-entwaessert",
+  "groesse": "Höhenverlust entwässerter, als Grünland genutzter Hochmoorböden",
+  "wert": 10,
+  "einheit": "mm/a",
+  "bezugsjahr": 2026,
+  "geltung": "Deutschland",
+  "quelle": "thuenen-2026-flyer-hochmoor-boden-des-jahres",
+  "fundstelle": "S. 1",
+  "status": "belegt",
+  "anmerkung": "Quelle: „mehr als ein Zentimeter“ je Jahr; Untergrenze"
+ },
+ {
+  "id": "gw-fe-hochmoor-c-verlust-gruenland",
+  "groesse": "Kohlenstoffverlust entwässerter Hochmoorböden unter Grünland",
+  "wert": 7.3,
+  "einheit": "t C/(ha·a)",
+  "bezugsjahr": 2026,
+  "geltung": "Deutschland",
+  "quelle": "thuenen-2026-flyer-hochmoor-boden-des-jahres",
+  "fundstelle": "S. 1 (Grafik)",
+  "status": "belegt"
+ },
+ {
+  "id": "gw-fe-hochmoor-c-bilanz-naturnah",
+  "groesse": "Kohlenstoffbilanz naturnaher oder vernässter Hochmoore (negativ = Senke)",
+  "wert": -0.4,
+  "einheit": "t C/(ha·a)",
+  "bezugsjahr": 2026,
+  "geltung": "Deutschland",
+  "quelle": "thuenen-2026-flyer-hochmoor-boden-des-jahres",
+  "fundstelle": "S. 1 (Grafik)",
+  "status": "belegt"
+ },
+ {
+  "id": "gw-fe-hochmoorboeden-de",
+  "groesse": "Fläche der Hochmoorböden",
+  "wert": 269000,
+  "einheit": "ha",
+  "bezugsjahr": 2026,
+  "geltung": "Deutschland",
+  "quelle": "thuenen-2026-flyer-hochmoor-boden-des-jahres",
+  "fundstelle": "S. 1",
+  "status": "belegt",
+  "anmerkung": "„ca.“"
+ },
+ {
+  "id": "gw-fe-wiederbesiedlung-torfmoosdecke",
+  "groesse": "Zeit von der Vernässung entwässerter Torfe bis zur geschlossenen Torfmoosdecke (Vier-Phasen-Modell)",
+  "spanne": [
+   5,
+   8
+  ],
+  "einheit": "Jahre",
+  "bezugsjahr": 2001,
+  "geltung": "Mitteleuropa, Abtorfungsflächen",
+  "quelle": "gaudig-2001-sphagnum-literaturstudie",
+  "fundstelle": "Abschn. 5.8, S. 30",
+  "status": "schaetzung",
+  "anmerkung": "eigene Summe: 2–3 Jahre bis Pflanzendecke plus weitere 3–5 Jahre; Modell nach Sliva 1998, nur sekundär"
+ },
+ {
+  "id": "gw-fe-brache-feuchtwiese-hochstauden",
+  "groesse": "Dauer von der Nutzungsaufgabe einer Feuchtwiese bis zur Hochstauden- oder Röhrichtbrache",
+  "spanne": [
+   4,
+   7
+  ],
+  "einheit": "Jahre",
+  "bezugsjahr": 1992,
+  "geltung": "Norddeutschland, Talaue (Ostetal)",
+  "quelle": "mueller-1992-feuchtgruenlandbrachen",
+  "fundstelle": "Abb. S. 239",
+  "status": "belegt",
+  "anmerkung": "Schema der Autoren"
+ },
+ {
+  "id": "gw-fe-brache-dauerstadium",
+  "groesse": "Dauer, über die Hochstaudenbrachen ohne Gehölze bestehen bleiben (beobachtet)",
+  "wert": 30,
+  "einheit": "Jahre",
+  "bezugsjahr": 1992,
+  "geltung": "Norddeutschland, Talaue (Ostetal)",
+  "quelle": "mueller-1992-feuchtgruenlandbrachen",
+  "fundstelle": "S. 223, Abb. S. 239",
+  "status": "belegt",
+  "anmerkung": "mindestens; nach 30 Jahren noch keine Gehölze"
+ },
+ {
+  "id": "gw-fe-regeneration-mahd",
+  "groesse": "Dauer der Regeneration einer Feuchtwiese aus der Brache bei zweimaliger Mahd ohne Düngung",
+  "spanne": [
+   4,
+   8
+  ],
+  "einheit": "Jahre",
+  "bezugsjahr": 1992,
+  "geltung": "Norddeutschland, Talaue (Ostetal)",
+  "quelle": "mueller-1992-feuchtgruenlandbrachen",
+  "fundstelle": "Abb. S. 239",
+  "status": "belegt"
+ },
+ {
+  "id": "gw-fe-regeneration-artenzahl",
+  "groesse": "Artenzahl einer Mädesüßbrache nach drei Jahren zweimaliger Mahd (Ausgangswert 13)",
+  "wert": 31,
+  "einheit": "Arten je Aufnahme",
+  "bezugsjahr": 1992,
+  "geltung": "Norddeutschland, Talaue (Ostetal)",
+  "quelle": "mueller-1992-feuchtgruenlandbrachen",
+  "fundstelle": "S. 237",
+  "status": "belegt",
+  "anmerkung": "Rohrglanzgrasbrache 14 → 21"
+ },
+ {
+  "id": "gw-fe-maedesuess-stadium",
+  "groesse": "Zeit nach Nutzungsaufgabe einer Kohldistelwiese bis zum Mädesüß-Stadium",
+  "wert": 3,
+  "einheit": "Jahre",
+  "bezugsjahr": 1994,
+  "geltung": "Bayern (Literaturauswertung)",
+  "quelle": "anl-1994-lpk-feuchtwiesen-pflege",
+  "fundstelle": "S. 125",
+  "status": "belegt",
+  "anmerkung": "„etwa drei Jahre“"
+ },
+ {
+  "id": "gw-fe-regeneration-nach-brache-moeglich",
+  "groesse": "Brachedauer, nach der Sumpfdotterblumenwiesen noch regenerierbar sind",
+  "wert": 10,
+  "einheit": "Jahre",
+  "bezugsjahr": 1994,
+  "geltung": "Bayern (Literaturauswertung)",
+  "quelle": "anl-1994-lpk-feuchtwiesen-pflege",
+  "fundstelle": "S. 139",
+  "status": "belegt"
+ },
+ {
+  "id": "gw-fe-streuwiese-birkenbewaldung",
+  "groesse": "Zeit bis zur fast geschlossenen Moorbirken-Bewaldung saurer Pfeifengraswiesen-Brachen",
+  "spanne": [
+   10,
+   20
+  ],
+  "einheit": "Jahre",
+  "bezugsjahr": 1995,
+  "geltung": "Bayern",
+  "quelle": "anl-1995-lpk-streuwiesen-pflege",
+  "fundstelle": "S. 217",
+  "status": "belegt",
+  "anmerkung": "nur wenn Samenbäume nahe"
+ },
+ {
+  "id": "gw-fe-streuwiese-verschilfung",
+  "groesse": "Zeit bis zur dichten Verschilfung überfluteter Steifseggen-Streuwiesen nach Brache",
+  "wert": 5,
+  "einheit": "Jahre",
+  "bezugsjahr": 1995,
+  "geltung": "Bayern",
+  "quelle": "anl-1995-lpk-streuwiesen-pflege",
+  "fundstelle": "S. 220",
+  "status": "belegt"
+ },
+ {
+  "id": "gw-fe-streuwiese-kleinarten-verlust",
+  "groesse": "Zeit, in der niedrigwüchsige Streuwiesenarten in Brachen verschwinden können",
+  "spanne": [
+   10,
+   20
+  ],
+  "einheit": "Jahre",
+  "bezugsjahr": 1995,
+  "geltung": "Bayern",
+  "quelle": "anl-1995-lpk-streuwiesen-pflege",
+  "fundstelle": "S. 219",
+  "status": "belegt"
+ },
+ {
+  "id": "gw-fe-streuwiese-gebuesch",
+  "groesse": "Zeit bis zu artenarmen Birkenvorwäldern, Gebüschen oder Hochstaudenfluren auf Streuwiesenbrachen",
+  "spanne": [
+   5,
+   20
+  ],
+  "einheit": "Jahre",
+  "bezugsjahr": 1995,
+  "geltung": "Bayern",
+  "quelle": "anl-1995-lpk-streuwiesen-pflege",
+  "fundstelle": "S. 224",
+  "status": "belegt"
+ },
+ {
+  "id": "gw-fe-streuwiese-konvergenz",
+  "groesse": "Beginn der Vereinheitlichung (Konvergenzphase) auf Streuwiesenbrachen",
+  "spanne": [
+   15,
+   30
+  ],
+  "einheit": "Jahre",
+  "bezugsjahr": 1995,
+  "geltung": "Bayern",
+  "quelle": "anl-1995-lpk-streuwiesen-pflege",
+  "fundstelle": "S. 225",
+  "status": "belegt"
+ },
+ {
+  "id": "gw-fe-kulap-ganzjahresweide-flaeche",
+  "groesse": "bewilligte Fläche KULAP-Maßnahme G (Ganzjahresweide)",
+  "wert": 927,
+  "einheit": "ha",
+  "bezugsjahr": 2023,
+  "geltung": "Thüringen",
+  "quelle": "tlt-2023-drs-7-7997-kulap-ganzjahresweide",
+  "fundstelle": "S. 2",
+  "status": "belegt",
+  "anmerkung": "Stand 12.04.2023"
+ },
+ {
+  "id": "gw-fe-kulap-ganzjahresweide-mittel",
+  "groesse": "mittlere Zuwendung KULAP-Maßnahme G (Ganzjahresweide)",
+  "wert": 386,
+  "einheit": "EUR/(ha·a)",
+  "bezugsjahr": 2023,
+  "geltung": "Thüringen",
+  "quelle": "tlt-2023-drs-7-7997-kulap-ganzjahresweide",
+  "fundstelle": "S. 2",
+  "status": "schaetzung",
+  "anmerkung": "eigene Rechnung 357.997 € / 927 ha; kein Fördersatz aus der Richtlinie"
+ },
+ {
+  "id": "gw-fe-kulap-ganzjahresweide-mindestflaeche",
+  "groesse": "Mindestfläche KULAP-Maßnahme G (Ganzjahresweide)",
+  "wert": 5,
+  "einheit": "ha",
+  "bezugsjahr": 2023,
+  "geltung": "Thüringen",
+  "quelle": "tlt-2023-drs-7-7997-kulap-ganzjahresweide",
+  "fundstelle": "S. 2",
+  "status": "belegt"
+ },
+ {
+  "id": "gw-fe-6440-ueberflutung",
+  "groesse": "Überflutungsdauer von Brenndolden-Auenwiesen (LRT 6440) im Frühjahr bis Frühsommer",
+  "spanne": [
+   1,
+   4
+  ],
+  "einheit": "Monate",
+  "bezugsjahr": 2022,
+  "geltung": "Deutschland (Bayern)",
+  "quelle": "lfu-lwf-2022-handbuch-lrt-bayern",
+  "fundstelle": "S. 87",
+  "status": "belegt"
+ },
+ {
+  "id": "gw-fe-7120-regenerationsfrist",
+  "groesse": "Frist, in der bei LRT 7120 die Torfbildung wiederherstellbar sein muss",
+  "wert": 30,
+  "einheit": "Jahre",
+  "bezugsjahr": 2022,
+  "geltung": "EU-Definition, Bayern",
+  "quelle": "lfu-lwf-2022-handbuch-lrt-bayern",
+  "fundstelle": "S. 96",
+  "status": "belegt"
+ },
+ {
+  "id": "gw-fe-roehrichtschnitt-sperrzeit",
+  "groesse": "Dauer des Verbots, Röhricht zurückzuschneiden (1. März–30. September)",
+  "wert": 7,
+  "einheit": "Monate",
+  "bezugsjahr": 2026,
+  "geltung": "Deutschland",
+  "quelle": "bnatschg-2026",
+  "fundstelle": "§ 39 Abs. 5 Satz 1 Nr. 3",
+  "status": "belegt"
+ },
+ {
+  "id": "gw-fe-vertragsbiotop-rueckkehrfrist",
+  "groesse": "Frist für die Wiederaufnahme der früheren Nutzung auf Biotopen, die während Vertragsnaturschutz entstanden",
+  "wert": 10,
+  "einheit": "Jahre",
+  "bezugsjahr": 2026,
+  "geltung": "Deutschland",
+  "quelle": "bnatschg-2026",
+  "fundstelle": "§ 30 Abs. 5",
+  "status": "belegt",
+  "anmerkung": "ab Ende des Vertrags oder Programms"
+ }
+]

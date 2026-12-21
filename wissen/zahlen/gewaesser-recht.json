@@ -1,0 +1,178 @@
+[
+  {
+    "id": "gw-re-randstreifen-aussen-th",
+    "groesse": "Gewässerrandstreifen im Außenbereich, Thüringen",
+    "wert": 10,
+    "einheit": "m",
+    "bezugsjahr": 2019,
+    "geltung": "Thüringen",
+    "quelle": "thuerwg-2019",
+    "fundstelle": "§ 29 Abs. 1",
+    "status": "belegt",
+    "anmerkung": "abweichend vom Bund (5 m, § 38 Abs. 3 WHG); gelesen am Gesetzblatt, § 29 Abs. 1 laut Prüfvermerk in der Gesamtausgabe 2026 unverändert"
+  },
+  {
+    "id": "gw-re-randstreifen-innerorts-th",
+    "groesse": "Gewässerrandstreifen innerhalb bebauter Ortsteile, Thüringen",
+    "wert": 5,
+    "einheit": "m",
+    "bezugsjahr": 2019,
+    "geltung": "Thüringen",
+    "quelle": "thuerwg-2019",
+    "fundstelle": "§ 29 Abs. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-re-randstreifen-bund",
+    "groesse": "Gewässerrandstreifen im Außenbereich, Bundesregel",
+    "wert": 5,
+    "einheit": "m",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland",
+    "quelle": "whg-2026",
+    "fundstelle": "§ 38 Abs. 3",
+    "status": "belegt",
+    "anmerkung": "Länder können abweichen"
+  },
+  {
+    "id": "gw-re-psm-verbot-gehoelzsaum",
+    "groesse": "Breite des Pflanzenschutz- und Düngeverbots, wenn die ersten 5 m vollständig mit Gehölzen bewachsen sind",
+    "wert": 5,
+    "einheit": "m",
+    "bezugsjahr": 2019,
+    "geltung": "Thüringen",
+    "quelle": "thuerwg-2019",
+    "fundstelle": "§ 29 Abs. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-re-verlandung-frist",
+    "groesse": "Frist, nach der bewachsene Anlandung an Fließgewässern dem Ufereigentümer zuwächst",
+    "wert": 3,
+    "einheit": "Jahre",
+    "bezugsjahr": 2019,
+    "geltung": "Thüringen",
+    "quelle": "thuerwg-2019",
+    "fundstelle": "§ 8 Abs. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-re-mittelwasser-zeitraum",
+    "groesse": "Zeitraum für den Mittelwasserstand, der die Uferlinie bestimmt",
+    "wert": 20,
+    "einheit": "Jahre",
+    "bezugsjahr": 2019,
+    "geltung": "Thüringen",
+    "quelle": "thuerwg-2019",
+    "fundstelle": "§ 6 Abs. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-re-eigenfischbezirk-breite",
+    "groesse": "Mindestbreite eines Fließgewässers für den Eigenfischereibezirk nach Nr. 1",
+    "wert": 7,
+    "einheit": "m",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringen",
+    "quelle": "thuerfischg-2014",
+    "fundstelle": "§ 18 Abs. 1 Nr. 1",
+    "status": "belegt",
+    "anmerkung": "zusätzlich ununterbrochen mindestens 2 km"
+  },
+  {
+    "id": "gw-re-eigenfischbezirk-laenge",
+    "groesse": "Mindestlänge des Fischereirechts an einem Fließgewässer für einen Eigenfischereibezirk",
+    "wert": 2,
+    "einheit": "km",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringen",
+    "quelle": "thuerfischg-2014",
+    "fundstelle": "§ 18 Abs. 1 Nr. 1 und 2",
+    "status": "belegt",
+    "anmerkung": "schmalere Fließgewässer: 2 km in ganzer Breite oder 0,5 ha"
+  },
+  {
+    "id": "gw-re-eigenfischbezirk-flaeche",
+    "groesse": "Alternative Mindestgröße eines Eigenfischereibezirks an schmaleren Fließgewässern",
+    "wert": 0.5,
+    "einheit": "ha",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringen",
+    "quelle": "thuerfischg-2014",
+    "fundstelle": "§ 18 Abs. 1 Nr. 2",
+    "status": "belegt",
+    "anmerkung": "stehende Gewässer: Eigenfischereibezirk in ganzer Ausdehnung (Fassung 2014)"
+  },
+  {
+    "id": "gw-re-fischereipacht-mindestlaufzeit",
+    "groesse": "Mindestlaufzeit eines Fischereipachtvertrags",
+    "wert": 12,
+    "einheit": "Jahre",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringen",
+    "quelle": "thuerfischg-2014",
+    "fundstelle": "§ 13 Abs. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-re-fischereipacht-anzeige",
+    "groesse": "Frist für die Anzeige eines Fischereipachtvertrags bei der unteren Fischereibehörde",
+    "wert": 14,
+    "einheit": "Tage",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringen",
+    "quelle": "thuerfischg-2014",
+    "fundstelle": "§ 13 Abs. 4",
+    "status": "belegt",
+    "anmerkung": "Genehmigung gilt als erteilt ohne Beanstandung binnen 2 Monaten"
+  },
+  {
+    "id": "gw-re-hegeplan-laufzeit",
+    "groesse": "Laufzeit eines Hegeplans",
+    "spanne": [
+      3,
+      12
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringen",
+    "quelle": "thuerfischg-2014",
+    "fundstelle": "§ 25 (Fassung 2014)",
+    "status": "belegt",
+    "anmerkung": "Pflicht nicht für fischereiwirtschaftlich genutzte Teiche und Teiche unter 12 Jahren Bespannung"
+  },
+  {
+    "id": "gw-re-hegeplan-teich-schwelle",
+    "groesse": "Bespannungsdauer, ab der nicht gewerbliche Teiche einen Hegeplan brauchen",
+    "wert": 12,
+    "einheit": "Jahre",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringen",
+    "quelle": "thuerfischg-2014",
+    "fundstelle": "§ 25 Abs. 1 (Fassung 2014)",
+    "status": "belegt"
+  },
+  {
+    "id": "gw-re-ablassen-anzeige",
+    "groesse": "Vorlauf der schriftlichen Anzeige an den Fischereiberechtigten vor dem Ablassen eines Gewässers",
+    "wert": 10,
+    "einheit": "Tage",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringen",
+    "quelle": "thuerfischg-2014",
+    "fundstelle": "§ 37 Abs. 1",
+    "status": "belegt",
+    "anmerkung": "nicht bei Notfall oder regelmäßig wiederkehrender Ableitung"
+  },
+  {
+    "id": "gw-re-unterhaltung-absenkung-abstand",
+    "groesse": "Sollabstand zwischen Unterhaltungsmaßnahmen mit erheblicher Wasserstandsabsenkung",
+    "wert": 3,
+    "einheit": "Jahre",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringen",
+    "quelle": "thuerfischg-2014",
+    "fundstelle": "§ 37 Abs. 2",
+    "status": "belegt"
+  }
+]

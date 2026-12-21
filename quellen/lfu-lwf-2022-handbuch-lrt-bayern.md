@@ -28,3 +28,16 @@ Amtliches bayerisches Handbuch zur Ansprache aller FFH-Lebensraumtypen. Für die
 ## Grenzen
 
 Gilt für Bayern. Wirbeltiere werden in der Anlage nur mit deutschem Namen genannt; die wissenschaftlichen Namen in den Einträgen stammen dann aus anderen Quellen oder fehlen. Die Listen nennen charakteristische, nicht zwingend vorkommende Arten; Häufigkeiten und Thüringer Vorkommen sind nicht angegeben.
+
+## Ergänzung Gewässer (21.12.2026)
+
+Für die Offenland-Feuchtflächen gelesen (Seiten nach der gedruckten Zählung des Handbuchs):
+- 1340* Salzwiesen im Binnenland: natürliche Salzstellen mit Quellen, Bächen, Stillgewässern und Salzvegetation; sekundäre Salzstellen (Bergbau, Salzfracht, Streusalz) nur, wenn primäre im Naturraum völlig zerstört sind (S. 27).
+- 6410 Pfeifengraswiesen: wechselfeuchte, basenreiche bis saure Standorte, meist durch späte Streumahd entstanden; artenarme Degenerationsstadien entwässerter Moore ausgeschlossen; sehr empfindlich gegen Düngung und geänderte Mahd (S. 82).
+- 6430 Feuchte Hochstaudenfluren: Säume an Fließgewässern und Waldrändern; ausgeschlossen sind Säume reiner Entwässerungsgräben, flächige Grünlandbrachen, nitrophile Dominanzbestände und neophytendominierte Bestände, ausdrücklich mit Japan-Knöterich und Riesen-Bärenklau (S. 84–85).
+- 6440 Brenndolden-Auenwiesen: große Stromtalauen mit Überflutung 1–4 Monate im Frühjahr bis Frühsommer und starker Austrocknung im Sommer (S. 87).
+- 7110* Lebende Hochmoore: weitgehend regenwassergespeiste Hochmoorkomplexe mit eigenem Wasserspiegel über dem Grundwasser; Bulte, Schlenken, Randlagg und Kolke gehören dazu (S. 94).
+- 7120 Degradierte, renaturierungsfähige Hochmoore: Wiederherstellbarkeit der Torfbildung innerhalb von 30 Jahren muss gegeben sein; meliorierte Grünland- und Ackerflächen und stark eutrophierte Torfe sind ausgeschlossen (S. 96).
+- 7140 Übergangs- und Schwingrasenmoore: nicht mehr rein regenwassergespeist, oligo- bis mesotrophes Wasser; Verlandungsgürtel mit Schnabel-Segge eingeschlossen; maschinell abgetorfte Flächen ausgeschlossen (S. 99).
+- 7210* Schneidried-Sümpfe: von der Binsen-Schneide beherrschte Röhrichte, Mindestdeckung 3a (S. 103).
+- 7230 Kalkreiche Niedermoore: niedrigwüchsige Seggen- und Binsenvegetation mit Braunmoosen (Davallseggen-, Kopfbinsenrieder), auch kalkreiche Sicker- und Sumpfquellen (S. 107).
