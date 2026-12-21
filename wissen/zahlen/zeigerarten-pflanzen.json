@@ -1,0 +1,1139 @@
+[
+ {
+  "id": "zg-pfl-obk-orchideen-flaeche",
+  "groesse": "Fläche der Offenland-Biotope, deren Kurzbeschreibung Orchideen (allgemein) nennt",
+  "wert": 295,
+  "einheit": "ha",
+  "bezugsjahr": 2002,
+  "geltung": "Thüringen",
+  "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+  "fundstelle": "eigene Auswertung der Felder CHARAKTERI und WERTBESTIM (Stichwortsuche)",
+  "status": "belegt",
+  "anmerkung": "443 Flächenobjekte; Erfassung 1996–2014, Stand um 2000; Nennung ist Untergrenze, keine Bestandszahl"
+ },
+ {
+  "id": "zg-pfl-obk-enziane-flaeche",
+  "groesse": "Fläche der Offenland-Biotope, deren Kurzbeschreibung Herbstenziane (Gentianella, Fransenenzian) nennt",
+  "wert": 49,
+  "einheit": "ha",
+  "bezugsjahr": 2002,
+  "geltung": "Thüringen",
+  "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+  "fundstelle": "eigene Auswertung der Felder CHARAKTERI und WERTBESTIM (Stichwortsuche)",
+  "status": "belegt",
+  "anmerkung": "84 Flächenobjekte; Erfassung 1996–2014, Stand um 2000; Nennung ist Untergrenze, keine Bestandszahl"
+ },
+ {
+  "id": "zg-pfl-obk-kuechenschelle-flaeche",
+  "groesse": "Fläche der Offenland-Biotope, deren Kurzbeschreibung Küchenschelle nennt",
+  "wert": 58,
+  "einheit": "ha",
+  "bezugsjahr": 2002,
+  "geltung": "Thüringen",
+  "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+  "fundstelle": "eigene Auswertung der Felder CHARAKTERI und WERTBESTIM (Stichwortsuche)",
+  "status": "belegt",
+  "anmerkung": "79 Flächenobjekte; Erfassung 1996–2014, Stand um 2000; Nennung ist Untergrenze, keine Bestandszahl"
+ },
+ {
+  "id": "zg-pfl-obk-adonis-vernalis-flaeche",
+  "groesse": "Fläche der Offenland-Biotope, deren Kurzbeschreibung Frühlings-Adonisröschen nennt",
+  "wert": 39,
+  "einheit": "ha",
+  "bezugsjahr": 2002,
+  "geltung": "Thüringen",
+  "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+  "fundstelle": "eigene Auswertung der Felder CHARAKTERI und WERTBESTIM (Stichwortsuche)",
+  "status": "belegt",
+  "anmerkung": "39 Flächenobjekte; Erfassung 1996–2014, Stand um 2000; Nennung ist Untergrenze, keine Bestandszahl"
+ },
+ {
+  "id": "zg-pfl-obk-arnika-flaeche",
+  "groesse": "Fläche der Offenland-Biotope, deren Kurzbeschreibung Arnika nennt",
+  "wert": 121,
+  "einheit": "ha",
+  "bezugsjahr": 2002,
+  "geltung": "Thüringen",
+  "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+  "fundstelle": "eigene Auswertung der Felder CHARAKTERI und WERTBESTIM (Stichwortsuche)",
+  "status": "belegt",
+  "anmerkung": "169 Flächenobjekte; Erfassung 1996–2014, Stand um 2000; Nennung ist Untergrenze, keine Bestandszahl"
+ },
+ {
+  "id": "zg-pfl-obk-trollblume-flaeche",
+  "groesse": "Fläche der Offenland-Biotope, deren Kurzbeschreibung Trollblume nennt",
+  "wert": 87,
+  "einheit": "ha",
+  "bezugsjahr": 2002,
+  "geltung": "Thüringen",
+  "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+  "fundstelle": "eigene Auswertung der Felder CHARAKTERI und WERTBESTIM (Stichwortsuche)",
+  "status": "belegt",
+  "anmerkung": "170 Flächenobjekte; Erfassung 1996–2014, Stand um 2000; Nennung ist Untergrenze, keine Bestandszahl"
+ },
+ {
+  "id": "zg-pfl-obk-wiesenknopf-flaeche",
+  "groesse": "Fläche der Offenland-Biotope, deren Kurzbeschreibung Großer Wiesenknopf nennt",
+  "wert": 284,
+  "einheit": "ha",
+  "bezugsjahr": 2002,
+  "geltung": "Thüringen",
+  "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+  "fundstelle": "eigene Auswertung der Felder CHARAKTERI und WERTBESTIM (Stichwortsuche)",
+  "status": "belegt",
+  "anmerkung": "387 Flächenobjekte; Erfassung 1996–2014, Stand um 2000; Nennung ist Untergrenze, keine Bestandszahl"
+ },
+ {
+  "id": "zg-pfl-obk-dactylorhiza-flaeche",
+  "groesse": "Fläche der Offenland-Biotope, deren Kurzbeschreibung Breitblättriges Knabenkraut nennt",
+  "wert": 33,
+  "einheit": "ha",
+  "bezugsjahr": 2002,
+  "geltung": "Thüringen",
+  "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+  "fundstelle": "eigene Auswertung der Felder CHARAKTERI und WERTBESTIM (Stichwortsuche)",
+  "status": "belegt",
+  "anmerkung": "73 Flächenobjekte; Erfassung 1996–2014, Stand um 2000; Nennung ist Untergrenze, keine Bestandszahl"
+ },
+ {
+  "id": "zg-pfl-obk-wollgras-flaeche",
+  "groesse": "Fläche der Offenland-Biotope, deren Kurzbeschreibung Wollgras nennt",
+  "wert": 95,
+  "einheit": "ha",
+  "bezugsjahr": 2002,
+  "geltung": "Thüringen",
+  "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+  "fundstelle": "eigene Auswertung der Felder CHARAKTERI und WERTBESTIM (Stichwortsuche)",
+  "status": "belegt",
+  "anmerkung": "221 Flächenobjekte; Erfassung 1996–2014, Stand um 2000; Nennung ist Untergrenze, keine Bestandszahl"
+ },
+ {
+  "id": "zg-pfl-obk-sonnentau-flaeche",
+  "groesse": "Fläche der Offenland-Biotope, deren Kurzbeschreibung Sonnentau nennt",
+  "wert": 2,
+  "einheit": "ha",
+  "bezugsjahr": 2002,
+  "geltung": "Thüringen",
+  "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+  "fundstelle": "eigene Auswertung der Felder CHARAKTERI und WERTBESTIM (Stichwortsuche)",
+  "status": "belegt",
+  "anmerkung": "7 Flächenobjekte; Erfassung 1996–2014, Stand um 2000; Nennung ist Untergrenze, keine Bestandszahl"
+ },
+ {
+  "id": "zg-pfl-obk-fiederzwenke-flaeche",
+  "groesse": "Fläche der Offenland-Biotope, deren Kurzbeschreibung Fiederzwenke nennt",
+  "wert": 4279,
+  "einheit": "ha",
+  "bezugsjahr": 2002,
+  "geltung": "Thüringen",
+  "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+  "fundstelle": "eigene Auswertung der Felder CHARAKTERI und WERTBESTIM (Stichwortsuche)",
+  "status": "belegt",
+  "anmerkung": "7620 Flächenobjekte; Erfassung 1996–2014, Stand um 2000; Nennung ist Untergrenze, keine Bestandszahl"
+ },
+ {
+  "id": "zg-pfl-obk-landreitgras-flaeche",
+  "groesse": "Fläche der Offenland-Biotope, deren Kurzbeschreibung Land-Reitgras nennt",
+  "wert": 430,
+  "einheit": "ha",
+  "bezugsjahr": 2002,
+  "geltung": "Thüringen",
+  "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+  "fundstelle": "eigene Auswertung der Felder CHARAKTERI und WERTBESTIM (Stichwortsuche)",
+  "status": "belegt",
+  "anmerkung": "518 Flächenobjekte; Erfassung 1996–2014, Stand um 2000; Nennung ist Untergrenze, keine Bestandszahl"
+ },
+ {
+  "id": "zg-pfl-obk-schlehe-flaeche",
+  "groesse": "Fläche der Offenland-Biotope, deren Kurzbeschreibung Schlehe nennt",
+  "wert": 1147,
+  "einheit": "ha",
+  "bezugsjahr": 2002,
+  "geltung": "Thüringen",
+  "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+  "fundstelle": "eigene Auswertung der Felder CHARAKTERI und WERTBESTIM (Stichwortsuche)",
+  "status": "belegt",
+  "anmerkung": "3886 Flächenobjekte; Erfassung 1996–2014, Stand um 2000; Nennung ist Untergrenze, keine Bestandszahl"
+ },
+ {
+  "id": "zg-pfl-obk-brennnessel-flaeche",
+  "groesse": "Fläche der Offenland-Biotope, deren Kurzbeschreibung Brennnessel nennt",
+  "wert": 1375,
+  "einheit": "ha",
+  "bezugsjahr": 2002,
+  "geltung": "Thüringen",
+  "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+  "fundstelle": "eigene Auswertung der Felder CHARAKTERI und WERTBESTIM (Stichwortsuche)",
+  "status": "belegt",
+  "anmerkung": "3302 Flächenobjekte; Erfassung 1996–2014, Stand um 2000; Nennung ist Untergrenze, keine Bestandszahl"
+ },
+ {
+  "id": "zg-pfl-obk-orchideen-anteil-verbuscht",
+  "groesse": "Anteil der Fläche mit Nennung Orchideen, auf der zugleich Verbuschung oder Gehölzaufwuchs vermerkt ist",
+  "wert": 28,
+  "einheit": "%",
+  "bezugsjahr": 2002,
+  "geltung": "Thüringen",
+  "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+  "fundstelle": "eigene Auswertung, Stichwortsuche",
+  "status": "schaetzung",
+  "anmerkung": "Stichwortauswertung freier Texte; grober Anhalt"
+ },
+ {
+  "id": "zg-pfl-obk-enziane-anteil-verbuscht",
+  "groesse": "Anteil der Fläche mit Nennung Herbstenziane, auf der zugleich Verbuschung oder Gehölzaufwuchs vermerkt ist",
+  "wert": 41,
+  "einheit": "%",
+  "bezugsjahr": 2002,
+  "geltung": "Thüringen",
+  "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+  "fundstelle": "eigene Auswertung, Stichwortsuche",
+  "status": "schaetzung",
+  "anmerkung": "Stichwortauswertung freier Texte; grober Anhalt"
+ },
+ {
+  "id": "zg-pfl-obk-kuechenschelle-anteil-verbuscht",
+  "groesse": "Anteil der Fläche mit Nennung Küchenschelle, auf der zugleich Verbuschung oder Gehölzaufwuchs vermerkt ist",
+  "wert": 35,
+  "einheit": "%",
+  "bezugsjahr": 2002,
+  "geltung": "Thüringen",
+  "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+  "fundstelle": "eigene Auswertung, Stichwortsuche",
+  "status": "schaetzung",
+  "anmerkung": "Stichwortauswertung freier Texte; grober Anhalt"
+ },
+ {
+  "id": "zg-pfl-obk-ophrys-anteil-verbuscht",
+  "groesse": "Anteil der Fläche mit Nennung Ragwurz-Arten, auf der zugleich Verbuschung oder Gehölzaufwuchs vermerkt ist",
+  "wert": 47,
+  "einheit": "%",
+  "bezugsjahr": 2002,
+  "geltung": "Thüringen",
+  "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+  "fundstelle": "eigene Auswertung, Stichwortsuche",
+  "status": "schaetzung",
+  "anmerkung": "Stichwortauswertung freier Texte; grober Anhalt"
+ },
+ {
+  "id": "zg-pfl-obk-kuechenschelle-anteil-beweidet",
+  "groesse": "Anteil der Fläche mit Nennung Küchenschelle, auf der Beweidung vermerkt ist",
+  "wert": 50,
+  "einheit": "%",
+  "bezugsjahr": 2002,
+  "geltung": "Thüringen",
+  "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+  "fundstelle": "eigene Auswertung, Stichwortsuche",
+  "status": "schaetzung"
+ },
+ {
+  "id": "zg-pfl-obk-fiederzwenke-anteil-brache",
+  "groesse": "Anteil der Fläche mit Nennung Fiederzwenke, auf der Brache oder Versaumung vermerkt ist",
+  "wert": 29,
+  "einheit": "%",
+  "bezugsjahr": 2002,
+  "geltung": "Thüringen",
+  "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+  "fundstelle": "eigene Auswertung, Stichwortsuche",
+  "status": "schaetzung"
+ },
+ {
+  "id": "zg-pfl-gentianella-dichte-max",
+  "groesse": "Höchstdichte Deutscher Kranzenzian auf Dauerquadrat",
+  "wert": 115.6,
+  "einheit": "Pflanzen/m²",
+  "bezugsjahr": 1978,
+  "geltung": "Kalkmagerrasen auf Muschelkalk bei Göttingen (übertragbar auf Thüringer Muschelkalk)",
+  "quelle": "dierschke-1986-gentianella-populationsdynamik",
+  "fundstelle": "S. 79",
+  "status": "belegt",
+  "anmerkung": "zweites Quadrat 46,2/m²"
+ },
+ {
+  "id": "zg-pfl-gentianella-samen-je-pflanze",
+  "groesse": "Samen je Pflanze Deutscher Kranzenzian",
+  "wert": 570,
+  "einheit": "Samen",
+  "geltung": "Kalkmagerrasen auf Muschelkalk bei Göttingen (übertragbar auf Thüringer Muschelkalk)",
+  "quelle": "dierschke-1986-gentianella-populationsdynamik",
+  "fundstelle": "S. 77",
+  "status": "belegt",
+  "anmerkung": "nach During et al. 1985, nur sekundär; andere Angabe 294 ± 43"
+ },
+ {
+  "id": "zg-pfl-gentianella-samenbank-dichte",
+  "groesse": "Samendichte Herbstenzian im Boden",
+  "wert": 300,
+  "einheit": "Samen/m²",
+  "geltung": "Kalkmagerrasen auf Muschelkalk bei Göttingen (übertragbar auf Thüringer Muschelkalk)",
+  "quelle": "dierschke-1986-gentianella-populationsdynamik",
+  "fundstelle": "S. 77",
+  "status": "belegt",
+  "anmerkung": "nur sekundär (During et al. 1985)"
+ },
+ {
+  "id": "zg-pfl-gentianella-keimung-monate",
+  "groesse": "Keimzeit Herbstenziane",
+  "spanne": [
+   3,
+   4
+  ],
+  "einheit": "Monat",
+  "geltung": "Kalkmagerrasen auf Muschelkalk bei Göttingen (übertragbar auf Thüringer Muschelkalk)",
+  "quelle": "dierschke-1986-gentianella-populationsdynamik",
+  "fundstelle": "S. 77",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-gentianella-bluete-monate",
+  "groesse": "Blütezeit Herbstenziane (zweites Jahr)",
+  "spanne": [
+   8,
+   9
+  ],
+  "einheit": "Monat",
+  "geltung": "Kalkmagerrasen auf Muschelkalk bei Göttingen (übertragbar auf Thüringer Muschelkalk)",
+  "quelle": "dierschke-1986-gentianella-populationsdynamik",
+  "fundstelle": "S. 78",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-gentianella-feuchtjahre-fuer-maximum",
+  "groesse": "Aufeinanderfolgende feuchte Jahre bis zum Bestandsmaximum",
+  "wert": 2,
+  "einheit": "Jahre",
+  "geltung": "Kalkmagerrasen auf Muschelkalk bei Göttingen (übertragbar auf Thüringer Muschelkalk)",
+  "quelle": "dierschke-1986-gentianella-populationsdynamik",
+  "fundstelle": "S. 79",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-gentianella-samen-keimfaehig-min",
+  "groesse": "Mindestdauer der Keimfähigkeit der Samen",
+  "wert": 1,
+  "einheit": "Jahre",
+  "geltung": "Kalkmagerrasen auf Muschelkalk bei Göttingen (übertragbar auf Thüringer Muschelkalk)",
+  "quelle": "dierschke-1986-gentianella-populationsdynamik",
+  "fundstelle": "S. 79",
+  "status": "belegt",
+  "anmerkung": "vermutlich mehrere Jahre"
+ },
+ {
+  "id": "zg-pfl-ziegen-besatz",
+  "groesse": "Besatz der Ziegen-Rotationsweide auf orchideenreichen Kalkrasen",
+  "wert": 0.25,
+  "einheit": "GV/(ha·a)",
+  "bezugsjahr": 2010,
+  "geltung": "Kalk-Trockenrasen an der unteren Unstrut (Sachsen-Anhalt, Ilm-Saale-Muschelkalkplatten)",
+  "quelle": "koehler-2020-ziegenbeweidung-orchideen",
+  "fundstelle": "S. 204",
+  "status": "belegt",
+  "anmerkung": "eine Ziege 0,15 GV"
+ },
+ {
+  "id": "zg-pfl-ziegen-gehoelz-start",
+  "groesse": "Gehölzdeckung zu Beginn der Ziegenweide",
+  "wert": 53.2,
+  "einheit": "%",
+  "bezugsjahr": 2010,
+  "geltung": "Kalk-Trockenrasen an der unteren Unstrut (Sachsen-Anhalt, Ilm-Saale-Muschelkalkplatten)",
+  "quelle": "koehler-2020-ziegenbeweidung-orchideen",
+  "fundstelle": "S. 207",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-ziegen-gehoelz-8a-fruehjahr",
+  "groesse": "Gehölzdeckung nach 8 Jahren Frühjahrsweide",
+  "wert": 16.8,
+  "einheit": "%",
+  "bezugsjahr": 2018,
+  "geltung": "Kalk-Trockenrasen an der unteren Unstrut (Sachsen-Anhalt, Ilm-Saale-Muschelkalkplatten)",
+  "quelle": "koehler-2020-ziegenbeweidung-orchideen",
+  "fundstelle": "S. 207",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-ziegen-gehoelz-8a-sommer",
+  "groesse": "Gehölzdeckung nach 8 Jahren Sommerweide",
+  "wert": 22.1,
+  "einheit": "%",
+  "bezugsjahr": 2018,
+  "geltung": "Kalk-Trockenrasen an der unteren Unstrut (Sachsen-Anhalt, Ilm-Saale-Muschelkalkplatten)",
+  "quelle": "koehler-2020-ziegenbeweidung-orchideen",
+  "fundstelle": "S. 207",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-ziegen-gehoelz-7a-herbst",
+  "groesse": "Gehölzdeckung nach 7 Jahren Herbstweide",
+  "wert": 44.1,
+  "einheit": "%",
+  "bezugsjahr": 2017,
+  "geltung": "Kalk-Trockenrasen an der unteren Unstrut (Sachsen-Anhalt, Ilm-Saale-Muschelkalkplatten)",
+  "quelle": "koehler-2020-ziegenbeweidung-orchideen",
+  "fundstelle": "S. 207",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-ohne-pflege-gehoelz-start",
+  "groesse": "Gehölzdeckung unbeweideter Vergleichshänge (start)",
+  "wert": 38.6,
+  "einheit": "%",
+  "bezugsjahr": 2010,
+  "geltung": "Kalk-Trockenrasen an der unteren Unstrut (Sachsen-Anhalt, Ilm-Saale-Muschelkalkplatten)",
+  "quelle": "koehler-2020-ziegenbeweidung-orchideen",
+  "fundstelle": "S. 207–208",
+  "status": "belegt",
+  "anmerkung": "2010 bzw. 2018"
+ },
+ {
+  "id": "zg-pfl-ohne-pflege-gehoelz-ende",
+  "groesse": "Gehölzdeckung unbeweideter Vergleichshänge (ende)",
+  "wert": 52.9,
+  "einheit": "%",
+  "bezugsjahr": 2018,
+  "geltung": "Kalk-Trockenrasen an der unteren Unstrut (Sachsen-Anhalt, Ilm-Saale-Muschelkalkplatten)",
+  "quelle": "koehler-2020-ziegenbeweidung-orchideen",
+  "fundstelle": "S. 207–208",
+  "status": "belegt",
+  "anmerkung": "2010 bzw. 2018"
+ },
+ {
+  "id": "zg-pfl-ziegen-anteil-gehoelzfrass",
+  "groesse": "Anteil der Fresszeit an Gehölzen",
+  "wert": 70,
+  "einheit": "%",
+  "geltung": "Kalk-Trockenrasen an der unteren Unstrut (Sachsen-Anhalt, Ilm-Saale-Muschelkalkplatten)",
+  "quelle": "koehler-2020-ziegenbeweidung-orchideen",
+  "fundstelle": "S. 207",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-orchideen-dormanz",
+  "groesse": "Anteil Spinnen-Ragwurz in vegetativer Ruhe je Jahr",
+  "spanne": [
+   8,
+   11
+  ],
+  "einheit": "%",
+  "geltung": "Kalk-Trockenrasen an der unteren Unstrut (Sachsen-Anhalt, Ilm-Saale-Muschelkalkplatten)",
+  "quelle": "koehler-2020-ziegenbeweidung-orchideen",
+  "fundstelle": "S. 216",
+  "status": "belegt",
+  "anmerkung": "8 % unbeweidet, 11 % beweidet"
+ },
+ {
+  "id": "zg-pfl-orchideen-monitoring-dauer",
+  "groesse": "Mindestdauer einer Orchideen-Erfolgskontrolle",
+  "spanne": [
+   5,
+   10
+  ],
+  "einheit": "Jahre",
+  "geltung": "Kalk-Trockenrasen an der unteren Unstrut (Sachsen-Anhalt, Ilm-Saale-Muschelkalkplatten)",
+  "quelle": "koehler-2020-ziegenbeweidung-orchideen",
+  "fundstelle": "S. 217",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-wiederbewaldung-nach-weideende",
+  "groesse": "Zeit bis zur Wiederbewaldung nach Ende der Schafweide",
+  "wert": 10,
+  "einheit": "Jahre",
+  "geltung": "Kalk-Halbtrockenrasen und Waldränder im nördlichen Harzvorland (Sachsen-Anhalt)",
+  "quelle": "wegener-eberspach-2000-orchideen-huy",
+  "fundstelle": "S. 199",
+  "status": "belegt",
+  "anmerkung": "„etwa zehn Jahre“"
+ },
+ {
+  "id": "zg-pfl-wiederaufwuchs-nach-entbuschung",
+  "groesse": "Zeit bis entbuschte Flächen wieder mit Gehölzen durchsetzt sind",
+  "wert": 10,
+  "einheit": "Jahre",
+  "geltung": "Kalk-Halbtrockenrasen und Waldränder im nördlichen Harzvorland (Sachsen-Anhalt)",
+  "quelle": "wegener-eberspach-2000-orchideen-huy",
+  "fundstelle": "S. 200",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-orchideen-bluete-nach-auflichtung",
+  "groesse": "Zeit bis steril stehende Orchideen nach Auflichtung blühen",
+  "spanne": [
+   1,
+   3
+  ],
+  "einheit": "Jahre",
+  "geltung": "Kalk-Halbtrockenrasen und Waldränder im nördlichen Harzvorland (Sachsen-Anhalt)",
+  "quelle": "wegener-eberspach-2000-orchideen-huy",
+  "fundstelle": "S. 201",
+  "status": "belegt",
+  "anmerkung": "in der Regel 1–2, im Gebiet 3 Jahre"
+ },
+ {
+  "id": "zg-pfl-orchideen-anlaufphase",
+  "groesse": "Anlaufphase der Orchideenentwicklung nach grundlegender Pflege",
+  "spanne": [
+   5,
+   10
+  ],
+  "einheit": "Jahre",
+  "geltung": "Kalk-Halbtrockenrasen und Waldränder im nördlichen Harzvorland (Sachsen-Anhalt)",
+  "quelle": "wegener-eberspach-2000-orchideen-huy",
+  "fundstelle": "S. 202",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-waldrand-rueckschnitt-intervall",
+  "groesse": "Intervall zum Zurückdrängen der Waldränder",
+  "spanne": [
+   5,
+   6
+  ],
+  "einheit": "Jahre",
+  "geltung": "Kalk-Halbtrockenrasen und Waldränder im nördlichen Harzvorland (Sachsen-Anhalt)",
+  "quelle": "wegener-eberspach-2000-orchideen-huy",
+  "fundstelle": "S. 201",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-mahd-intervall-orchideen",
+  "groesse": "Mindesthäufigkeit der Mahd zur Orchideenentwicklung",
+  "wert": 2,
+  "einheit": "Jahre",
+  "geltung": "Kalk-Halbtrockenrasen und Waldränder im nördlichen Harzvorland (Sachsen-Anhalt)",
+  "quelle": "wegener-eberspach-2000-orchideen-huy",
+  "fundstelle": "S. 202",
+  "status": "belegt",
+  "anmerkung": "mindestens jedes zweite Jahr; Rotation alle 4–5 Jahre hält nur den Bestand"
+ },
+ {
+  "id": "zg-pfl-orchis-mascula-zunahme-1983",
+  "groesse": "Stattliches Knabenkraut unter absterbenden Alteichen (1983)",
+  "wert": 350,
+  "einheit": "Exemplare",
+  "bezugsjahr": 1983,
+  "geltung": "Kalk-Halbtrockenrasen und Waldränder im nördlichen Harzvorland (Sachsen-Anhalt)",
+  "quelle": "wegener-eberspach-2000-orchideen-huy",
+  "fundstelle": "S. 204",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-orchis-mascula-zunahme-1995",
+  "groesse": "Stattliches Knabenkraut unter absterbenden Alteichen (1995)",
+  "wert": 1000,
+  "einheit": "Exemplare",
+  "bezugsjahr": 1995,
+  "geltung": "Kalk-Halbtrockenrasen und Waldränder im nördlichen Harzvorland (Sachsen-Anhalt)",
+  "quelle": "wegener-eberspach-2000-orchideen-huy",
+  "fundstelle": "S. 204",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-kuechenschelle-vorkommen-he",
+  "groesse": "Aktuelle Vorkommen Küchenschelle in Hessen",
+  "wert": 64,
+  "einheit": "Vorkommen",
+  "bezugsjahr": 2012,
+  "geltung": "Hessen, Schwerpunkt Vorder- und Kuppenrhön",
+  "quelle": "teuber-2013-kuechenschelle-hessen",
+  "fundstelle": "S. 137",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-kuechenschelle-groesstes-vorkommen",
+  "groesse": "Größtes Vorkommen der Küchenschelle in Hessen (Rhön)",
+  "wert": 50000,
+  "einheit": "Pflanzen",
+  "bezugsjahr": 2012,
+  "geltung": "Hessen, Schwerpunkt Vorder- und Kuppenrhön",
+  "quelle": "teuber-2013-kuechenschelle-hessen",
+  "fundstelle": "S. 137",
+  "status": "schaetzung"
+ },
+ {
+  "id": "zg-pfl-kuechenschelle-hoehe",
+  "groesse": "Höhenlage der Wuchsorte",
+  "spanne": [
+   120,
+   930
+  ],
+  "einheit": "m ü. NN",
+  "geltung": "Hessen, Schwerpunkt Vorder- und Kuppenrhön",
+  "quelle": "teuber-2013-kuechenschelle-hessen",
+  "fundstelle": "S. 159",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-kuechenschelle-sachsen-pflege-1965",
+  "groesse": "Population Küchenschelle Sachsen unter Pflege und Erhaltungskultur (1965)",
+  "wert": 38,
+  "einheit": "Pflanzen",
+  "bezugsjahr": 1965,
+  "geltung": "Sachsen",
+  "quelle": "teuber-2013-kuechenschelle-hessen",
+  "fundstelle": "S. 162",
+  "status": "belegt",
+  "anmerkung": "dort nur sekundär berichtet"
+ },
+ {
+  "id": "zg-pfl-kuechenschelle-sachsen-pflege-1985",
+  "groesse": "Population Küchenschelle Sachsen unter Pflege und Erhaltungskultur (1985)",
+  "wert": 2928,
+  "einheit": "Pflanzen",
+  "bezugsjahr": 1985,
+  "geltung": "Sachsen",
+  "quelle": "teuber-2013-kuechenschelle-hessen",
+  "fundstelle": "S. 162",
+  "status": "belegt",
+  "anmerkung": "dort nur sekundär berichtet"
+ },
+ {
+  "id": "zg-pfl-arnika-mahd-ab",
+  "groesse": "Frühester Heuschnitt zur Samenreife der Arnika",
+  "spanne": [
+   213,
+   227
+  ],
+  "einheit": "Tag im Jahr",
+  "geltung": "Bayern, Mittelgebirge",
+  "quelle": "lfu-2017-merkblatt-arnika",
+  "fundstelle": "S. 3",
+  "status": "belegt",
+  "anmerkung": "1. bis 15. August, je nach Region (Tag 213–227 im Nicht-Schaltjahr)"
+ },
+ {
+  "id": "zg-pfl-arnika-rinder-besatz",
+  "groesse": "Besatz extensiver Rinderweide auf Arnikaflächen",
+  "wert": 0.7,
+  "einheit": "GV/ha",
+  "geltung": "Bayern, Mittelgebirge",
+  "quelle": "lfu-2017-merkblatt-arnika",
+  "fundstelle": "S. 3",
+  "status": "belegt",
+  "anmerkung": "„rund 0,7 Großvieheinheiten/ha“"
+ },
+ {
+  "id": "zg-pfl-arnika-samen-keimfaehig",
+  "groesse": "Keimfähigkeit der Arnikasamen",
+  "wert": 1,
+  "einheit": "Jahre",
+  "geltung": "Bayern, Mittelgebirge",
+  "quelle": "lfu-2017-merkblatt-arnika",
+  "fundstelle": "S. 1",
+  "status": "belegt",
+  "anmerkung": "nur bis ins Folgejahr"
+ },
+ {
+  "id": "zg-pfl-arnika-bluete-monate",
+  "groesse": "Blütezeit Arnika",
+  "spanne": [
+   6,
+   7
+  ],
+  "einheit": "Monat",
+  "geltung": "Bayern, Mittelgebirge",
+  "quelle": "lfu-2017-merkblatt-arnika",
+  "fundstelle": "S. 1",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-arnika-brache-stabil",
+  "groesse": "Dauer, über die Arnikabestände in Brachen stabil bleiben können",
+  "wert": 10,
+  "einheit": "Jahre",
+  "geltung": "Hessen",
+  "quelle": "hlnug-2008-artensteckbrief-arnika",
+  "fundstelle": "S. 2",
+  "status": "belegt",
+  "anmerkung": "„über 10 Jahre“; dort nach Schwabe 1990, nur sekundär"
+ },
+ {
+  "id": "zg-pfl-arnika-bestand-he",
+  "groesse": "Arnikabestand Hessen",
+  "spanne": [
+   500000,
+   750000
+  ],
+  "einheit": "Rosetten",
+  "bezugsjahr": 2007,
+  "geltung": "Hessen",
+  "quelle": "hlnug-2008-artensteckbrief-arnika",
+  "fundstelle": "S. 4",
+  "status": "schaetzung"
+ },
+ {
+  "id": "zg-pfl-trollblume-verlust-no-tiefland",
+  "groesse": "Verlust potenzieller Trollblumen-Standorte im nordostdeutschen Tiefland",
+  "wert": 90,
+  "einheit": "%",
+  "geltung": "Nordostdeutsches Tiefland",
+  "quelle": "lemke-2007-trollblume",
+  "fundstelle": "S. 16",
+  "status": "schaetzung",
+  "anmerkung": "„bis zu 90 %“, Schätzung"
+ },
+ {
+  "id": "zg-pfl-trollblume-populationsgroesse",
+  "groesse": "Größe der meisten Restpopulationen der Trollblume",
+  "wert": 50,
+  "einheit": "Pflanzen (Obergrenze)",
+  "geltung": "Mecklenburg-Vorpommern",
+  "quelle": "lemke-2007-trollblume",
+  "fundstelle": "S. 16",
+  "status": "belegt",
+  "anmerkung": "die meisten unter 50"
+ },
+ {
+  "id": "zg-pfl-dactylorhiza-verlust-10a",
+  "groesse": "Verschwundene Vorkommen Breitblättriges Knabenkraut in höchstens 10 Jahren",
+  "wert": 19.85,
+  "einheit": "%",
+  "bezugsjahr": 2015,
+  "geltung": "Stadt und Landkreis Ansbach (Mittelfranken)",
+  "quelle": "messlinger-2018-dactylorhiza-ansbach",
+  "fundstelle": "S. 82",
+  "status": "belegt",
+  "anmerkung": "105 von 131 Vorkommen bestätigt"
+ },
+ {
+  "id": "zg-pfl-dactylorhiza-verlust-fruehmahd",
+  "groesse": "Flächen mit Erstmahd vor dem 15. Juni, auf denen die Art verschwunden war",
+  "wert": 58.3,
+  "einheit": "%",
+  "bezugsjahr": 2015,
+  "geltung": "Stadt und Landkreis Ansbach (Mittelfranken)",
+  "quelle": "messlinger-2018-dactylorhiza-ansbach",
+  "fundstelle": "S. 87",
+  "status": "belegt",
+  "anmerkung": "n = 11"
+ },
+ {
+  "id": "zg-pfl-dactylorhiza-gross-mahd-ab-15-6",
+  "groesse": "Flächen mit Mahd ab 15. Juni in den beiden oberen Größenklassen",
+  "wert": 68.8,
+  "einheit": "%",
+  "bezugsjahr": 2015,
+  "geltung": "Stadt und Landkreis Ansbach (Mittelfranken)",
+  "quelle": "messlinger-2018-dactylorhiza-ansbach",
+  "fundstelle": "S. 87",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-dactylorhiza-gross-mahd-ab-1-8",
+  "groesse": "Flächen mit Mahd ab 1. August in den beiden oberen Größenklassen",
+  "wert": 83.4,
+  "einheit": "%",
+  "bezugsjahr": 2015,
+  "geltung": "Stadt und Landkreis Ansbach (Mittelfranken)",
+  "quelle": "messlinger-2018-dactylorhiza-ansbach",
+  "fundstelle": "S. 87",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-dactylorhiza-verlust-brache",
+  "groesse": "Brachflächen, auf denen die Art verschwunden war",
+  "wert": 70,
+  "einheit": "%",
+  "bezugsjahr": 2015,
+  "geltung": "Stadt und Landkreis Ansbach (Mittelfranken)",
+  "quelle": "messlinger-2018-dactylorhiza-ansbach",
+  "fundstelle": "S. 87",
+  "status": "belegt",
+  "anmerkung": "7 von 10"
+ },
+ {
+  "id": "zg-pfl-dactylorhiza-oberbodenabtrag",
+  "groesse": "Tiefe des Oberbodenabtrags mit anschließender Einwanderung",
+  "spanne": [
+   10,
+   50
+  ],
+  "einheit": "cm",
+  "geltung": "Stadt und Landkreis Ansbach (Mittelfranken)",
+  "quelle": "messlinger-2018-dactylorhiza-ansbach",
+  "fundstelle": "S. 90",
+  "status": "belegt",
+  "anmerkung": "alle vier Flächen besiedelt"
+ },
+ {
+  "id": "zg-pfl-dactylorhiza-erstmahd-empfohlen",
+  "groesse": "Empfohlener frühester Erstmahdtermin",
+  "spanne": [
+   182,
+   213
+  ],
+  "einheit": "Tag im Jahr",
+  "geltung": "Stadt und Landkreis Ansbach (Mittelfranken)",
+  "quelle": "messlinger-2018-dactylorhiza-ansbach",
+  "fundstelle": "S. 82, 99",
+  "status": "belegt",
+  "anmerkung": "ab 1. Juli, besser ab 1. August (Tag 182 bzw. 213 im Nicht-Schaltjahr)"
+ },
+ {
+  "id": "zg-pfl-sonnentau-ueberleben",
+  "groesse": "Überleben gepflanzter Sonnentau-Pflanzen im Freiland",
+  "wert": 56,
+  "einheit": "%",
+  "geltung": "Wiedervernässte Übergangs- und Hangmoore, Fichtelgebirge und Steinwald, 660–1.000 m",
+  "quelle": "strobl-2018-phytometer-moor",
+  "fundstelle": "S. 268",
+  "status": "belegt",
+  "anmerkung": "33 % blühten"
+ },
+ {
+  "id": "zg-pfl-wollgras-ueberleben",
+  "groesse": "Überleben gepflanzten Scheidigen Wollgrases im Freiland",
+  "wert": 92,
+  "einheit": "%",
+  "geltung": "Wiedervernässte Übergangs- und Hangmoore, Fichtelgebirge und Steinwald, 660–1.000 m",
+  "quelle": "strobl-2018-phytometer-moor",
+  "fundstelle": "S. 268",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-moor-torfmaechtigkeit",
+  "groesse": "Torfmächtigkeit der Versuchsmoore",
+  "spanne": [
+   0.2,
+   2.0
+  ],
+  "einheit": "m",
+  "geltung": "Wiedervernässte Übergangs- und Hangmoore, Fichtelgebirge und Steinwald, 660–1.000 m",
+  "quelle": "strobl-2018-phytometer-moor",
+  "fundstelle": "S. 264",
+  "status": "belegt",
+  "anmerkung": "Mittel 0,6 m"
+ },
+ {
+  "id": "zg-pfl-acker-artenzahl-median-frueher",
+  "groesse": "Median der Artenzahl je Ackeraufnahme (Feldinneres) (frueher)",
+  "wert": 24,
+  "einheit": "Arten",
+  "bezugsjahr": 1960,
+  "geltung": "Zehn Ackerregionen Nord- und Mitteldeutschlands, darunter drei Thüringer Kalkackergebiete",
+  "quelle": "leuschner-2013-offenlandvegetation-wiederholung",
+  "fundstelle": "S. 171, Tab. 2",
+  "status": "belegt",
+  "anmerkung": "früher = Aufnahmen 1950er/60er, heute = 2008–2011"
+ },
+ {
+  "id": "zg-pfl-acker-artenzahl-median-heute",
+  "groesse": "Median der Artenzahl je Ackeraufnahme (Feldinneres) (heute)",
+  "wert": 7,
+  "einheit": "Arten",
+  "bezugsjahr": 2009,
+  "geltung": "Zehn Ackerregionen Nord- und Mitteldeutschlands, darunter drei Thüringer Kalkackergebiete",
+  "quelle": "leuschner-2013-offenlandvegetation-wiederholung",
+  "fundstelle": "S. 171, Tab. 2",
+  "status": "belegt",
+  "anmerkung": "früher = Aufnahmen 1950er/60er, heute = 2008–2011"
+ },
+ {
+  "id": "zg-pfl-acker-artenpool-frueher",
+  "groesse": "Regionaler Artenpool der Äcker (frueher)",
+  "wert": 301,
+  "einheit": "Taxa",
+  "bezugsjahr": 1960,
+  "geltung": "Zehn Ackerregionen Nord- und Mitteldeutschlands, darunter drei Thüringer Kalkackergebiete",
+  "quelle": "leuschner-2013-offenlandvegetation-wiederholung",
+  "fundstelle": "S. 171, Tab. 2",
+  "status": "belegt",
+  "anmerkung": "früher = 1950er/60er, heute = 2008–2011; −23 %"
+ },
+ {
+  "id": "zg-pfl-acker-artenpool-heute",
+  "groesse": "Regionaler Artenpool der Äcker (heute)",
+  "wert": 233,
+  "einheit": "Taxa",
+  "bezugsjahr": 2009,
+  "geltung": "Zehn Ackerregionen Nord- und Mitteldeutschlands, darunter drei Thüringer Kalkackergebiete",
+  "quelle": "leuschner-2013-offenlandvegetation-wiederholung",
+  "fundstelle": "S. 171, Tab. 2",
+  "status": "belegt",
+  "anmerkung": "früher = 1950er/60er, heute = 2008–2011; −23 %"
+ },
+ {
+  "id": "zg-pfl-adonis-aestivalis-stetigkeit-frueher",
+  "groesse": "Stetigkeit Sommer-Adonisröschen im Feldinneren (frueher)",
+  "wert": 16,
+  "einheit": "%",
+  "bezugsjahr": 1960,
+  "geltung": "Zehn Ackerregionen Nord- und Mitteldeutschlands, darunter drei Thüringer Kalkackergebiete",
+  "quelle": "leuschner-2013-offenlandvegetation-wiederholung",
+  "fundstelle": "S. 173, Tab. 3",
+  "status": "belegt",
+  "anmerkung": "früher = 1950er/60er, heute = 2008–2011; Feldrand heute 5 %"
+ },
+ {
+  "id": "zg-pfl-adonis-aestivalis-stetigkeit-heute",
+  "groesse": "Stetigkeit Sommer-Adonisröschen im Feldinneren (heute)",
+  "wert": 1,
+  "einheit": "%",
+  "bezugsjahr": 2009,
+  "geltung": "Zehn Ackerregionen Nord- und Mitteldeutschlands, darunter drei Thüringer Kalkackergebiete",
+  "quelle": "leuschner-2013-offenlandvegetation-wiederholung",
+  "fundstelle": "S. 173, Tab. 3",
+  "status": "belegt",
+  "anmerkung": "früher = 1950er/60er, heute = 2008–2011; Feldrand heute 5 %"
+ },
+ {
+  "id": "zg-pfl-ackerrand-praemie-th",
+  "groesse": "Beihilfe Thüringer Ackerrandstreifen-Programm",
+  "wert": 452,
+  "einheit": "€/ha",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "vanelsen-2008-100-aecker-vorprojekt",
+  "fundstelle": "S. 27",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-ackerrand-flaeche-th",
+  "groesse": "Vertragsfläche Ackerrandstreifen in Thüringen",
+  "wert": 290,
+  "einheit": "ha",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "vanelsen-2008-100-aecker-vorprojekt",
+  "fundstelle": "S. 27, 52",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-ackerrand-breite-th",
+  "groesse": "Breite der geförderten Ackerrandstreifen",
+  "spanne": [
+   3,
+   24
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2008,
+  "geltung": "Thüringen",
+  "quelle": "vanelsen-2008-100-aecker-vorprojekt",
+  "fundstelle": "S. 27",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-ackerschutz-vertragslaufzeit",
+  "groesse": "Empfohlene Vertragslaufzeit für vorrangige Schutzäcker",
+  "wert": 20,
+  "einheit": "Jahre",
+  "geltung": "Deutschland",
+  "quelle": "vanelsen-2008-100-aecker-vorprojekt",
+  "fundstelle": "S. 32",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-frauenschuh-kronenschluss-a",
+  "groesse": "Kronenschluss für hervorragenden Erhaltungszustand Frauenschuh",
+  "spanne": [
+   30,
+   70
+  ],
+  "einheit": "%",
+  "bezugsjahr": 2017,
+  "geltung": "Deutschland",
+  "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+  "fundstelle": "S. 45–46",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-frauenschuh-population-a",
+  "groesse": "Mindestzahl Sprosse für hervorragenden Erhaltungszustand Frauenschuh",
+  "wert": 200,
+  "einheit": "Sprosse",
+  "bezugsjahr": 2017,
+  "geltung": "Deutschland",
+  "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+  "fundstelle": "S. 45–46",
+  "status": "belegt",
+  "anmerkung": "gut 25–200, schlecht unter 25"
+ },
+ {
+  "id": "zg-pfl-frauenschuh-streu-a",
+  "groesse": "Höchste Streuauflage für hervorragenden Erhaltungszustand Frauenschuh",
+  "wert": 5,
+  "einheit": "cm",
+  "bezugsjahr": 2017,
+  "geltung": "Deutschland",
+  "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+  "fundstelle": "S. 45–46",
+  "status": "belegt",
+  "anmerkung": "gut bis 15 cm"
+ },
+ {
+  "id": "zg-pfl-frauenschuh-verbiss-a",
+  "groesse": "Höchster Anteil verbissener Sprosse für hervorragenden Erhaltungszustand",
+  "wert": 5,
+  "einheit": "%",
+  "bezugsjahr": 2017,
+  "geltung": "Deutschland",
+  "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+  "fundstelle": "S. 45–46",
+  "status": "belegt",
+  "anmerkung": "gut bis 15 %"
+ },
+ {
+  "id": "zg-pfl-wiesenknopf-mahd-sommer-a",
+  "groesse": "Höchster Flächenanteil mit Mahd 15.6.–1.9. für hervorragenden Zustand Dunkler Wiesenknopf-Ameisenbläuling",
+  "wert": 20,
+  "einheit": "%",
+  "bezugsjahr": 2017,
+  "geltung": "Deutschland",
+  "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+  "fundstelle": "S. 171–172",
+  "status": "belegt"
+ },
+ {
+  "id": "zg-pfl-wiesenknopf-bluehend-a",
+  "groesse": "Mindestzahl blühender Großer Wiesenknopf für hervorragenden Zustand Dunkler Wiesenknopf-Ameisenbläuling",
+  "wert": 1000,
+  "einheit": "blühende Pflanzen",
+  "bezugsjahr": 2017,
+  "geltung": "Deutschland",
+  "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+  "fundstelle": "S. 171–172",
+  "status": "belegt",
+  "anmerkung": "gut 150–1.000, schlecht unter 150"
+ },
+ {
+  "id": "zg-pfl-bluete-orchis-militaris",
+  "groesse": "Blühmonate Helm-Knabenkraut",
+  "spanne": [
+   5,
+   6
+  ],
+  "einheit": "Monat",
+  "geltung": "Deutschland",
+  "quelle": "bfn-2026-floraweb-pflanzensteckbriefe",
+  "fundstelle": "Seite Morphologie & Entwicklung, Blühmonate (BiolFlor)",
+  "status": "belegt",
+  "anmerkung": "Mittelwerte; Höhenlage und Witterung verschieben"
+ },
+ {
+  "id": "zg-pfl-bluete-pulsatilla",
+  "groesse": "Blühmonate Gewöhnliche Küchenschelle",
+  "spanne": [
+   4,
+   5
+  ],
+  "einheit": "Monat",
+  "geltung": "Deutschland",
+  "quelle": "bfn-2026-floraweb-pflanzensteckbriefe",
+  "fundstelle": "Seite Morphologie & Entwicklung, Blühmonate (BiolFlor)",
+  "status": "belegt",
+  "anmerkung": "Mittelwerte; Höhenlage und Witterung verschieben"
+ },
+ {
+  "id": "zg-pfl-bluete-adonis-vernalis",
+  "groesse": "Blühmonate Frühlings-Adonisröschen",
+  "spanne": [
+   4,
+   5
+  ],
+  "einheit": "Monat",
+  "geltung": "Deutschland",
+  "quelle": "bfn-2026-floraweb-pflanzensteckbriefe",
+  "fundstelle": "Seite Morphologie & Entwicklung, Blühmonate (BiolFlor)",
+  "status": "belegt",
+  "anmerkung": "Mittelwerte; Höhenlage und Witterung verschieben"
+ },
+ {
+  "id": "zg-pfl-bluete-trollius",
+  "groesse": "Blühmonate Trollblume",
+  "spanne": [
+   5,
+   6
+  ],
+  "einheit": "Monat",
+  "geltung": "Deutschland",
+  "quelle": "bfn-2026-floraweb-pflanzensteckbriefe",
+  "fundstelle": "Seite Morphologie & Entwicklung, Blühmonate (BiolFlor)",
+  "status": "belegt",
+  "anmerkung": "Mittelwerte; Höhenlage und Witterung verschieben"
+ },
+ {
+  "id": "zg-pfl-bluete-sanguisorba",
+  "groesse": "Blühmonate Großer Wiesenknopf",
+  "spanne": [
+   6,
+   9
+  ],
+  "einheit": "Monat",
+  "geltung": "Deutschland",
+  "quelle": "bfn-2026-floraweb-pflanzensteckbriefe",
+  "fundstelle": "Seite Morphologie & Entwicklung, Blühmonate (BiolFlor)",
+  "status": "belegt",
+  "anmerkung": "Mittelwerte; Höhenlage und Witterung verschieben"
+ },
+ {
+  "id": "zg-pfl-bluete-dactylorhiza",
+  "groesse": "Blühmonate Breitblättriges Knabenkraut",
+  "spanne": [
+   5,
+   6
+  ],
+  "einheit": "Monat",
+  "geltung": "Deutschland",
+  "quelle": "bfn-2026-floraweb-pflanzensteckbriefe",
+  "fundstelle": "Seite Morphologie & Entwicklung, Blühmonate (BiolFlor)",
+  "status": "belegt",
+  "anmerkung": "Mittelwerte; Höhenlage und Witterung verschieben"
+ },
+ {
+  "id": "zg-pfl-bluete-drosera",
+  "groesse": "Blühmonate Rundblättriger Sonnentau",
+  "spanne": [
+   7,
+   8
+  ],
+  "einheit": "Monat",
+  "geltung": "Deutschland",
+  "quelle": "bfn-2026-floraweb-pflanzensteckbriefe",
+  "fundstelle": "Seite Morphologie & Entwicklung, Blühmonate (BiolFlor)",
+  "status": "belegt",
+  "anmerkung": "Mittelwerte; Höhenlage und Witterung verschieben"
+ },
+ {
+  "id": "zg-pfl-bluete-eriophorum-vaginatum",
+  "groesse": "Blühmonate Scheidiges Wollgras",
+  "spanne": [
+   3,
+   4
+  ],
+  "einheit": "Monat",
+  "geltung": "Deutschland",
+  "quelle": "bfn-2026-floraweb-pflanzensteckbriefe",
+  "fundstelle": "Seite Morphologie & Entwicklung, Blühmonate (BiolFlor)",
+  "status": "belegt",
+  "anmerkung": "Mittelwerte; Höhenlage und Witterung verschieben"
+ },
+ {
+  "id": "zg-pfl-bluete-adonis-aestivalis",
+  "groesse": "Blühmonate Sommer-Adonisröschen",
+  "spanne": [
+   5,
+   7
+  ],
+  "einheit": "Monat",
+  "geltung": "Deutschland",
+  "quelle": "bfn-2026-floraweb-pflanzensteckbriefe",
+  "fundstelle": "Seite Morphologie & Entwicklung, Blühmonate (BiolFlor)",
+  "status": "belegt",
+  "anmerkung": "Mittelwerte; Höhenlage und Witterung verschieben"
+ },
+ {
+  "id": "zg-pfl-bluete-gentianopsis",
+  "groesse": "Blühmonate Fransenenzian",
+  "spanne": [
+   8,
+   10
+  ],
+  "einheit": "Monat",
+  "geltung": "Deutschland",
+  "quelle": "bfn-2026-floraweb-pflanzensteckbriefe",
+  "fundstelle": "Seite Morphologie & Entwicklung, Blühmonate (BiolFlor)",
+  "status": "belegt",
+  "anmerkung": "Mittelwerte; Höhenlage und Witterung verschieben"
+ }
+]

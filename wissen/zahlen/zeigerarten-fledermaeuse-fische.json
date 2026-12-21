@@ -1,0 +1,539 @@
+[
+ {
+  "id": "zg-fle-wasserfl-jagdhoehe",
+  "groesse": "Jagdflughöhe der Wasserfledermaus über der Wasseroberfläche",
+  "spanne": [
+   5,
+   20
+  ],
+  "einheit": "cm",
+  "bezugsjahr": 2010,
+  "geltung": "Mitteleuropa",
+  "quelle": "lung-mv-2010-artensteckbrief-wasserfledermaus",
+  "fundstelle": "S. 1",
+  "status": "belegt",
+  "anmerkung": "Zusammenstellung aus Literatur (sekundär)"
+ },
+ {
+  "id": "zg-fle-wasserfl-jagddistanz-mittel",
+  "groesse": "Mittlere Entfernung Quartier–Jagdgebiet, Weibchen der Wasserfledermaus",
+  "wert": 2.3,
+  "einheit": "km",
+  "bezugsjahr": 2010,
+  "geltung": "Mitteleuropa",
+  "quelle": "lung-mv-2010-artensteckbrief-wasserfledermaus",
+  "fundstelle": "S. 2",
+  "status": "belegt",
+  "anmerkung": "Männchen im Mittel 3,7 km; sekundär"
+ },
+ {
+  "id": "zg-fle-wasserfl-jagddistanz-max",
+  "groesse": "Größte übliche Entfernung Quartier–Jagdgebiet, Weibchen der Wasserfledermaus",
+  "spanne": [
+   6,
+   10
+  ],
+  "einheit": "km",
+  "bezugsjahr": 2010,
+  "geltung": "Mitteleuropa",
+  "quelle": "lung-mv-2010-artensteckbrief-wasserfledermaus",
+  "fundstelle": "S. 2",
+  "status": "belegt",
+  "anmerkung": "einzelne Tiere über 15 km; sekundär"
+ },
+ {
+  "id": "zg-fle-wasserfl-hoehlenbaeume",
+  "groesse": "Empfohlene Mindestzahl Höhlenbäume im Quartiergebiet der Wasserfledermaus",
+  "wert": 10,
+  "einheit": "Bäume/ha",
+  "bezugsjahr": 2010,
+  "geltung": "Mitteleuropa",
+  "quelle": "lung-mv-2010-artensteckbrief-wasserfledermaus",
+  "fundstelle": "S. 2",
+  "status": "belegt",
+  "anmerkung": "Maßnahmenempfehlung"
+ },
+ {
+  "id": "zg-fle-wasserfl-wq-temperatur",
+  "groesse": "Günstige Temperatur im Winterquartier der Wasserfledermaus",
+  "spanne": [
+   4,
+   8
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2010,
+  "geltung": "Mitteleuropa",
+  "quelle": "lung-mv-2010-artensteckbrief-wasserfledermaus",
+  "fundstelle": "S. 2",
+  "status": "belegt",
+  "anmerkung": "nach Urbanczyk 1991 (sekundär)"
+ },
+ {
+  "id": "zg-fle-wasserfl-wq-entfernung",
+  "groesse": "Größte Entfernung Sommer- zu Winterquartier der Wasserfledermaus",
+  "wert": 150,
+  "einheit": "km",
+  "bezugsjahr": 2010,
+  "geltung": "Mitteleuropa",
+  "quelle": "lung-mv-2010-artensteckbrief-wasserfledermaus",
+  "fundstelle": "S. 2",
+  "status": "belegt",
+  "anmerkung": "Schwärmquartiere aus knapp 30 km angeflogen; sekundär"
+ },
+ {
+  "id": "zg-fle-wasserfl-trend-wq",
+  "groesse": "Jährliche Bestandsänderung der Wasserfledermaus in Winterquartieren 2010–2019",
+  "spanne": [
+   1.8,
+   8.5
+  ],
+  "einheit": "%/Jahr",
+  "bezugsjahr": 2019,
+  "geltung": "Thüringen",
+  "quelle": "ift-2021-bericht-rote-liste-fledermaeuse",
+  "fundstelle": "Tab. 5, S. 14",
+  "status": "belegt",
+  "anmerkung": "TRIM; Winterzählung bildet den Bestand nur eingeschränkt ab"
+ },
+ {
+  "id": "zg-fle-hufeisennase-trend-wq",
+  "groesse": "Jährliche Bestandsänderung der Kleinen Hufeisennase in Winterquartieren 2010–2019",
+  "spanne": [
+   12.9,
+   16.5
+  ],
+  "einheit": "%/Jahr",
+  "bezugsjahr": 2019,
+  "geltung": "Thüringen",
+  "quelle": "ift-2021-bericht-rote-liste-fledermaeuse",
+  "fundstelle": "Tab. 5, S. 14",
+  "status": "belegt",
+  "anmerkung": "Wochenstuben +6,8 bis +11,0 %"
+ },
+ {
+  "id": "zg-fle-hufeisennase-wq-tiere",
+  "groesse": "Gezählte Kleine Hufeisennasen in Winterquartieren 2016/17",
+  "wert": 3179,
+  "einheit": "Tiere",
+  "bezugsjahr": 2017,
+  "geltung": "Thüringen",
+  "quelle": "ift-2021-bericht-rote-liste-fledermaeuse",
+  "fundstelle": "S. 27–28",
+  "status": "belegt",
+  "anmerkung": "in 63 Winterquartieren"
+ },
+ {
+  "id": "zg-fle-hufeisennase-wochenstuben",
+  "groesse": "Zahl der Wochenstuben der Kleinen Hufeisennase",
+  "wert": 56,
+  "einheit": "Wochenstuben",
+  "bezugsjahr": 2019,
+  "geltung": "Thüringen",
+  "quelle": "ift-2021-bericht-rote-liste-fledermaeuse",
+  "fundstelle": "S. 27",
+  "status": "belegt",
+  "anmerkung": "2019 bis zu 5.019 Tiere gezählt"
+ },
+ {
+  "id": "zg-fle-hufeisennase-laubwald-a",
+  "groesse": "Anteil Laub-/Mischwald im Umfeld (2 km) der Wochenstube für Bewertungsstufe A",
+  "wert": 50,
+  "einheit": "%",
+  "bezugsjahr": 2017,
+  "geltung": "Deutschland",
+  "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+  "fundstelle": "S. 364–365",
+  "status": "belegt",
+  "anmerkung": "B 30–50 %, C unter 30 %"
+ },
+ {
+  "id": "zg-fle-mausohr-trend-wq",
+  "groesse": "Jährliche Bestandsänderung des Großen Mausohrs in Winterquartieren 2010–2019",
+  "spanne": [
+   3.0,
+   5.6
+  ],
+  "einheit": "%/Jahr",
+  "bezugsjahr": 2019,
+  "geltung": "Thüringen",
+  "quelle": "ift-2021-bericht-rote-liste-fledermaeuse",
+  "fundstelle": "Tab. 5, S. 14",
+  "status": "belegt",
+  "anmerkung": "Wochenstuben −0,5 bis +2,9 %"
+ },
+ {
+  "id": "zg-fle-mops-trend-wq",
+  "groesse": "Jährliche Bestandsänderung der Mopsfledermaus in Winterquartieren 2010–2019",
+  "spanne": [
+   -5.7,
+   -1.4
+  ],
+  "einheit": "%/Jahr",
+  "bezugsjahr": 2019,
+  "geltung": "Thüringen",
+  "quelle": "ift-2021-bericht-rote-liste-fledermaeuse",
+  "fundstelle": "Tab. 5, S. 14",
+  "status": "belegt",
+  "anmerkung": "einzige Art mit Abnahme"
+ },
+ {
+  "id": "zg-fle-fransen-trend-wq",
+  "groesse": "Jährliche Bestandsänderung der Fransenfledermaus in Winterquartieren 2010–2019",
+  "spanne": [
+   0.4,
+   6.1
+  ],
+  "einheit": "%/Jahr",
+  "bezugsjahr": 2019,
+  "geltung": "Thüringen",
+  "quelle": "ift-2021-bericht-rote-liste-fledermaeuse",
+  "fundstelle": "Tab. 5, S. 14",
+  "status": "belegt",
+  "anmerkung": "trotzdem RL-Kategorie 2"
+ },
+ {
+  "id": "zg-fle-wq-mtbq",
+  "groesse": "Messtischblatt-Quadranten mit Winterquartiernachweisen 2011–2020",
+  "wert": 179,
+  "einheit": "Quadranten",
+  "bezugsjahr": 2020,
+  "geltung": "Thüringen",
+  "quelle": "ift-2021-bericht-rote-liste-fledermaeuse",
+  "fundstelle": "Tab. 1, S. 7",
+  "status": "belegt",
+  "anmerkung": "alle Arten"
+ },
+ {
+  "id": "zg-fle-gitter-abstand",
+  "groesse": "Empfohlener lichter Abstand waagrechter Gitterstäbe vor Fledermausquartieren",
+  "wert": 150,
+  "einheit": "mm",
+  "bezugsjahr": 2017,
+  "geltung": "Europa",
+  "quelle": "eurobats-2017-unterirdische-quartiere",
+  "fundstelle": "S. 13–15",
+  "status": "belegt",
+  "anmerkung": "130 mm als Kompromiss, an einem Schwärmquartier mit Verhaltensänderung"
+ },
+ {
+  "id": "zg-fle-gitter-stuetzen",
+  "groesse": "Abstand senkrechter Stützen bei Fledermausgittern",
+  "spanne": [
+   450,
+   750
+  ],
+  "einheit": "mm",
+  "bezugsjahr": 2017,
+  "geltung": "Europa",
+  "quelle": "eurobats-2017-unterirdische-quartiere",
+  "fundstelle": "S. 13–15",
+  "status": "belegt",
+  "anmerkung": ""
+ },
+ {
+  "id": "zg-fle-wq-zieltemperatur",
+  "groesse": "Zieltemperatur im Inneren eines Winterquartiers im Januar bei Frost, Nord- und Mitteleuropa",
+  "spanne": [
+   0,
+   9
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2017,
+  "geltung": "Nord- und Mitteleuropa",
+  "quelle": "eurobats-2017-unterirdische-quartiere",
+  "fundstelle": "S. 29",
+  "status": "schaetzung",
+  "anmerkung": "Verbindungszeichen in der Textschicht nicht sicher lesbar; Südeuropa bis 12 °C"
+ },
+ {
+  "id": "zg-fle-licht-lux",
+  "groesse": "Beleuchtungsstärke am Boden im Lichtversuch, bei der Myotis unter weißem und grünem Licht seltener flog",
+  "wert": 7.6,
+  "einheit": "lx",
+  "bezugsjahr": 2016,
+  "geltung": "Niederlande, Waldränder",
+  "quelle": "spoelstra-2017-fledermaeuse-lichtspektren",
+  "fundstelle": "Methoden",
+  "status": "belegt",
+  "anmerkung": "± 1,2 lx; rotes Licht ohne Wirkung auf Myotis"
+ },
+ {
+  "id": "zg-fis-temp-forellenregion-sommer",
+  "groesse": "Höchsttemperatur Sommer (April–November), Forellenregion, guter Zustand",
+  "wert": 20,
+  "einheit": "°C",
+  "bezugsjahr": 2016,
+  "geltung": "Deutschland",
+  "quelle": "ogewv-2026",
+  "fundstelle": "Anlage 7 Nr. 2.1.1",
+  "status": "belegt",
+  "anmerkung": "Sa-ER und Sa-MR; Äschenregion 21,5 °C; sehr guter Zustand unter 18 °C"
+ },
+ {
+  "id": "zg-fis-temp-forellenregion-winter",
+  "groesse": "Höchsttemperatur Winter (Dezember–März), obere Forellenregion, guter Zustand",
+  "wert": 8,
+  "einheit": "°C",
+  "bezugsjahr": 2016,
+  "geltung": "Deutschland",
+  "quelle": "ogewv-2026",
+  "fundstelle": "Anlage 7 Nr. 2.1.1",
+  "status": "belegt",
+  "anmerkung": "übrige Regionen 10 °C"
+ },
+ {
+  "id": "zg-fis-o2-typ5",
+  "groesse": "Sauerstoff-Jahresminimum für guten Zustand, Gewässertyp 5 und 5.1",
+  "wert": 8,
+  "einheit": "mg/l",
+  "bezugsjahr": 2016,
+  "geltung": "Deutschland",
+  "quelle": "ogewv-2026",
+  "fundstelle": "Anlage 7 Nr. 2.1.1",
+  "status": "belegt",
+  "anmerkung": "Typ 6, 7, 9 über 7 mg/l; sehr guter Zustand über 9 mg/l; Wert ist Untergrenze (größer als)"
+ },
+ {
+  "id": "zg-fis-bachforelle-letal",
+  "groesse": "Obere tödliche Temperatur (7 Tage) erwachsener Bachforellen",
+  "spanne": [
+   19,
+   24
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2011,
+  "geltung": "Literaturzusammenstellung",
+  "quelle": "broadmeadow-2011-ufergehoelz-wassertemperatur",
+  "fundstelle": "PDF-S. 10, Tab. III",
+  "status": "belegt",
+  "anmerkung": "nach Elliott 1981 (sekundär); Wohlfühlbereich 4–19 °C"
+ },
+ {
+  "id": "zg-fis-groppe-letal",
+  "groesse": "Obere tödliche Temperatur erwachsener Groppen",
+  "spanne": [
+   24,
+   28
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2011,
+  "geltung": "Literaturzusammenstellung",
+  "quelle": "broadmeadow-2011-ufergehoelz-wassertemperatur",
+  "fundstelle": "PDF-S. 10, Tab. III",
+  "status": "belegt",
+  "anmerkung": "nach Elliott & Elliott 1995 (sekundär); hessisches Gutachten nennt 27,5 °C"
+ },
+ {
+  "id": "zg-fis-elritze-letal",
+  "groesse": "Obere tödliche Temperatur erwachsener Elritzen",
+  "spanne": [
+   23,
+   31
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2011,
+  "geltung": "Literaturzusammenstellung",
+  "quelle": "broadmeadow-2011-ufergehoelz-wassertemperatur",
+  "fundstelle": "PDF-S. 10, Tab. III",
+  "status": "belegt",
+  "anmerkung": "sekundär; Wohlfühlbereich 13–25 °C"
+ },
+ {
+  "id": "zg-fis-groppe-absturz",
+  "groesse": "Absturzhöhe, ab der Querbauwerke für die Groppe in der Regel unpassierbar sind",
+  "wert": 20,
+  "einheit": "cm",
+  "bezugsjahr": 2005,
+  "geltung": "Hessen",
+  "quelle": "hlnug-2005-artgutachten-groppe",
+  "fundstelle": "S. 76–77",
+  "status": "belegt",
+  "anmerkung": "mit abgelöstem Strahl auch darunter"
+ },
+ {
+  "id": "zg-fis-groppe-dichte-a",
+  "groesse": "Groppendichte (älter als 0+) für Bewertungsstufe A",
+  "wert": 0.3,
+  "einheit": "Tiere/m²",
+  "bezugsjahr": 2017,
+  "geltung": "Deutschland",
+  "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+  "fundstelle": "S. 202–203",
+  "status": "belegt",
+  "anmerkung": "B 0,1–0,3; C unter 0,1"
+ },
+ {
+  "id": "zg-fis-groppe-sohle-a",
+  "groesse": "Anteil naturnaher Sohlstrukturen für Bewertungsstufe A (Groppe)",
+  "wert": 90,
+  "einheit": "%",
+  "bezugsjahr": 2017,
+  "geltung": "Deutschland",
+  "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+  "fundstelle": "S. 202–203",
+  "status": "belegt",
+  "anmerkung": "B 50–90 %, C unter 50 %"
+ },
+ {
+  "id": "zg-fis-groppe-laichtemperatur",
+  "groesse": "Wassertemperatur, ab der Groppen laichen (März–April)",
+  "wert": 12,
+  "einheit": "°C",
+  "bezugsjahr": 2020,
+  "geltung": "Mitteleuropa",
+  "quelle": "hlnug-2020-artensteckbrief-groppe",
+  "fundstelle": "Abschn. 2",
+  "status": "belegt",
+  "anmerkung": "nach Kottelat & Freyhof (sekundär)"
+ },
+ {
+  "id": "zg-fis-groppe-renaturierung-laenge",
+  "groesse": "Mindestlänge durchgängiger Renaturierungsstrecken für die Groppe",
+  "wert": 1,
+  "einheit": "km",
+  "bezugsjahr": 2005,
+  "geltung": "Hessen",
+  "quelle": "hlnug-2005-artgutachten-groppe",
+  "fundstelle": "S. 86",
+  "status": "belegt",
+  "anmerkung": "Empfehlung"
+ },
+ {
+  "id": "zg-fis-neunauge-querder-a",
+  "groesse": "Dichte Bachneunaugen-Querder (älter als 0+) in Feinsedimentflächen für Stufe A",
+  "wert": 5,
+  "einheit": "Tiere/m²",
+  "bezugsjahr": 2017,
+  "geltung": "Deutschland",
+  "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+  "fundstelle": "S. 219–221",
+  "status": "belegt",
+  "anmerkung": "B 0,5–5; C unter 0,5; Streckenbefischung A ≥ 0,2/m² oder ≥ 20 je 100 m"
+ },
+ {
+  "id": "zg-fis-steinkrebs-dichte-a",
+  "groesse": "Steinkrebse je 100 m Uferlänge für Bewertungsstufe A",
+  "wert": 100,
+  "einheit": "Tiere/100 m",
+  "bezugsjahr": 2017,
+  "geltung": "Deutschland",
+  "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+  "fundstelle": "S. 373–374",
+  "status": "belegt",
+  "anmerkung": "B 20–100, C unter 20"
+ },
+ {
+  "id": "zg-fis-steinkrebs-ufer-a",
+  "groesse": "Anteil submerser Uferstrukturen für Bewertungsstufe A (Steinkrebs)",
+  "wert": 50,
+  "einheit": "% der Uferlänge",
+  "bezugsjahr": 2017,
+  "geltung": "Deutschland",
+  "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+  "fundstelle": "S. 373–374",
+  "status": "belegt",
+  "anmerkung": "B 10–50 %, C unter 10 %"
+ },
+ {
+  "id": "zg-fis-steinkrebs-sommertemp",
+  "groesse": "Sommerhöchsttemperatur in Steinkrebsbächen",
+  "spanne": [
+   14,
+   18
+  ],
+  "einheit": "°C",
+  "bezugsjahr": 2006,
+  "geltung": "Mitteleuropa",
+  "quelle": "hlnug-2006-artgutachten-steinkrebs",
+  "fundstelle": "S. 18–19",
+  "status": "belegt",
+  "anmerkung": "über 23 °C auf Dauer nicht ertragen (sekundär)"
+ },
+ {
+  "id": "zg-fis-steinkrebs-o2-grenze",
+  "groesse": "Sauerstoff-Grenzwert für den Steinkrebs",
+  "wert": 4.1,
+  "einheit": "mg/l",
+  "bezugsjahr": 2006,
+  "geltung": "Mitteleuropa",
+  "quelle": "hlnug-2006-artgutachten-steinkrebs",
+  "fundstelle": "S. 19",
+  "status": "belegt",
+  "anmerkung": "günstig nicht unter 9–12 mg/l (sekundär)"
+ },
+ {
+  "id": "zg-fis-edelkrebs-jahresmittel",
+  "groesse": "Jahresmittel der Wassertemperatur, ab dem der Edelkrebs den Steinkrebs ablöst",
+  "wert": 10,
+  "einheit": "°C",
+  "bezugsjahr": 2006,
+  "geltung": "Mitteleuropa",
+  "quelle": "hlnug-2006-artgutachten-steinkrebs",
+  "fundstelle": "S. 18–19",
+  "status": "belegt",
+  "anmerkung": "Wert ist Untergrenze (über 10 °C); sekundär"
+ },
+ {
+  "id": "zg-fis-steinkrebs-habitatanteil",
+  "groesse": "Anteil geeigneter an hydrologisch besiedelbaren Bachstrecken (Habitatmodell)",
+  "wert": 22,
+  "einheit": "%",
+  "bezugsjahr": 2006,
+  "geltung": "Südhessen",
+  "quelle": "hlnug-2006-artgutachten-steinkrebs",
+  "fundstelle": "S. 23",
+  "status": "belegt",
+  "anmerkung": "1.505,9 von 4.624,3 km"
+ },
+ {
+  "id": "zg-fis-steinkrebs-oberlauf",
+  "groesse": "Bachabschnitt mit Schwerpunkt der Steinkrebsvorkommen (ab Quelle)",
+  "wert": 5,
+  "einheit": "km",
+  "bezugsjahr": 2006,
+  "geltung": "Hessen",
+  "quelle": "hlnug-2006-artgutachten-steinkrebs",
+  "fundstelle": "S. 12",
+  "status": "belegt",
+  "anmerkung": "oberste etwa 500 m im Sommer oft zu wenig Wasser"
+ },
+ {
+  "id": "zg-fis-kormoran-abschuss",
+  "groesse": "Kormoranabschüsse",
+  "wert": 1079,
+  "einheit": "Tiere",
+  "bezugsjahr": 2024,
+  "geltung": "Thüringen",
+  "quelle": "tlt-2025-drs-8-1334-fischfauna",
+  "fundstelle": "S. 3",
+  "status": "belegt",
+  "anmerkung": "2023: 1.172"
+ },
+ {
+  "id": "zg-fis-besatz-fischereiabgabe",
+  "groesse": "Mittel aus der Fischereiabgabe für Besatz",
+  "wert": 132991,
+  "einheit": "EUR",
+  "bezugsjahr": 2024,
+  "geltung": "Thüringen",
+  "quelle": "tlt-2025-drs-8-1334-fischfauna",
+  "fundstelle": "S. 2",
+  "status": "belegt",
+  "anmerkung": "2023: 146.182 €; alle Arten"
+ },
+ {
+  "id": "zg-fis-wiederbesiedlung-groppe",
+  "groesse": "Wiederbesiedlungsgeschwindigkeit der Groppe flussaufwärts",
+  "spanne": [
+   0.1,
+   0.5
+  ],
+  "einheit": "km/Jahr",
+  "bezugsjahr": 2026,
+  "geltung": "Spiel",
+  "quelle": "hlnug-2020-artensteckbrief-groppe",
+  "fundstelle": "Abschn. 6 (nur qualitativ)",
+  "status": "schaetzung",
+  "anmerkung": "Spielannahme; Quelle belegt nur, dass Wiederbesiedlung über Hindernisse ausbleibt"
+ }
+]

@@ -171,6 +171,8 @@ Wasserstand relativ zur Geländeoberfläche oder Wasserführung; Trophie (oligo-
 - **Verlandungszeit von Tümpeln:** Das Verfahren „Tümpel und Kleingewässer im Wald anlegen und pflegen“ nimmt an, dass ein Tümpel ohne Pflege in etwa 10 Jahren verlandet (Pflege alle 3–5 Jahre); der Eintrag „Tümpel, Kleingewässer und Altwasser“ setzt 10–20 Jahre bis zur Verlandung an. Beides sind Spielannahmen; sie sollten vereinheitlicht werden.
 - **Wem das Bachbett gehört:** siehe Rechtseintrag; für das Spiel offen, wie oft ein Waldbesitzer das Bett eines Baches selbst besitzt.
 
+**Zeigerarten.** Welche Tiere und Pflanzen den Zustand jeder Flächenart anzeigen, mit Bedingungen für Vorkommen und Verschwinden, steht in `../arten/zeigerarten-flaechenarten-simulation.md` und den dort genannten Gruppeneinträgen (Stand 21.12.2026).
+
 ## Offene Fragen
 
 - Flächen und Anzahl je Biotoptyp in Thüringen (Tümpel, Altwasser, Röhricht, Großseggenried, Moortypen getrennt).

@@ -1,0 +1,187 @@
+---
+titel: Zeigerarten Fische und Krebse kleiner Bäche
+thema: arten
+status: belegt
+stand: 2026-12-21
+geltung: Thüringen (Rote Liste 2021); Bewertungsschemata Deutschland; Orientierungswerte Bundesrecht; Lebensweise Mitteleuropa (vor allem hessische Gutachten)
+quellen: [tlubn-2021-rote-listen-thueringen, bfn-blak-2017-bewertungsschemata-ffh-arten, ogewv-2026, broadmeadow-2011-ufergehoelz-wassertemperatur, hlnug-2005-artgutachten-groppe, hlnug-2020-artensteckbrief-groppe, hlnug-2006-artgutachten-steinkrebs, hlnug-2020-artensteckbrief-steinkrebs, tmuen-2024-lage-der-natur-thueringen, tlt-2022-drs-7-5850-durchgaengigkeit, tlt-2025-drs-8-1334-fischfauna, thuerfischg-2014, eu-2016-1141-unionsliste, ffh-richtlinie-2013, bartschv-2026]
+---
+
+# Zeigerarten Fische und Krebse kleiner Bäche
+
+## Kurzfassung
+
+In kleinen Mittelgebirgsbächen zeigen wenige Arten, ob ein Bach kühl, sauerstoffreich, durchgängig und am Grund locker-kiesig ist. **Westgroppe** und **Bachneunauge** sind die empfindlichsten Fischzeiger: Die Groppe kann schon 20 cm hohe Abstürze nicht überwinden und verschwindet oberhalb davon allmählich [hlnug-2005-artgutachten-groppe, S. 76–77, 82]; das Bachneunauge braucht als Larve feinen, sauberen Sand und als Laichtier lockeren Kies. Die **Bachforelle** ist die Leitart der Forellenregion und zeigt Wassertemperatur an: Ab etwa 19–24 °C wird es für sie tödlich [broadmeadow-2011-ufergehoelz-wassertemperatur, PDF-S. 10]. Bei den Krebsen ist der heimische **Steinkrebs** in Thüringen vom Aussterben bedroht und lebt hier an seiner nördlichen Arealgrenze [tmuen-2024-lage-der-natur-thueringen, S. 94]. Sein Gegenspieler ist der eingeschleppte **Signalkrebs**, der die Krebspest überträgt und auf der EU-Liste invasiver Arten steht [eu-2016-1141-unionsliste, Ergänzung 21.12.2026]. Groppe und Bachneunauge haben sich in Thüringen erholt (Groppe aus der Roten Liste entlassen, Bachneunauge von 2 auf V); Hauptprobleme bleiben verschlammter Kies, Wehre und Stoffeinträge [tlubn-2021-rote-listen-thueringen, Kapitel Fische S. 89–90].
+
+Gewässertypen, Ufergehölz-Wirkung, Fischregionen und Renaturierung stehen in „Waldbäche und kleine Flüsse“ (wissen/wasser-landschaft/waldbaeche-und-kleine-fluesse.md) und werden hier nicht wiederholt.
+
+## Grundlagen
+
+### Gemeinsame Grenzwerte für Forellenbäche
+
+- **Temperatur (Bundesrecht, Orientierung für guten Zustand):** Forellenregion im Sommer (April–November) höchstens 20 °C, Äschenregion 21,5 °C; obere Forellenregion im Winter (Dezember–März) höchstens 8 °C; für sehr guten Zustand unter 18 °C [ogewv-2026, Anlage 7 Nr. 1.1.1, 2.1.1].
+- **Sauerstoff (Jahresminimum, guter Zustand):** Mittelgebirgsbäche Typ 5 und 5.1 über 8 mg/l, Typ 6, 7 und 9 über 7 mg/l; sehr guter Zustand über 9 mg/l [ogewv-2026, Anlage 7 Nr. 1.1.1, 2.1.1].
+- **Temperaturbereiche erwachsener Fische** nach Literaturzusammenstellung (Wohlfühlbereich / Grenze, bei der binnen 7 Tagen Tiere sterben) [broadmeadow-2011-ufergehoelz-wassertemperatur, PDF-S. 10, Tab. III, sekundär]:
+
+| Art | Wohlfühlbereich | tödlich ab |
+|---|---|---|
+| Bachforelle | 4–19 °C | 19–24 °C |
+| Groppe | 4–27 °C | 24–28 °C |
+| Elritze | 13–25 °C | 23–31 °C |
+| Schmerle | 5–28 °C | 24–29 °C |
+| Bachneunauge | etwa 12 °C | keine Angabe |
+
+- **Beschattung:** 20–40 % Beschattung hielten im Versuch die Sommertemperatur unter der tödlichen Grenze der Bachforelle [broadmeadow-2011-ufergehoelz-wassertemperatur, S. 1].
+- **Kieslückensystem:** Kolmation (Verstopfung des Kieslückensystems mit Feinmaterial) ist für alle Kieslaicher extrem nachteilig [tlubn-2021-rote-listen-thueringen, Kapitel Fische S. 90; tlt-2022-drs-7-5850-durchgaengigkeit, S. 1].
+
+### Bachforelle (*Salmo trutta*, Bachform)
+
+**Messbare Ansprüche.** Kühles Wasser (siehe Tabelle: Wohlfühlbereich bis etwa 19 °C, tödlich ab 19–24 °C); Sauerstoff wie oben; lockerer, nicht verschlammter Kies zum Laichen (gemeinsamer Befund für Kieslaicher, siehe oben). Mindestens 20–40 % Beschattung halten kleine Bäche im Sommer unter der tödlichen Grenze, etwa 80 % meist im Bereich für gutes Wachstum [broadmeadow-2011-ufergehoelz-wassertemperatur, S. 1].
+
+**Bestand und Trend Thüringen.** Ungefährdet, sehr häufig; langfristig starker Rückgang, kurzfristig deutliche Zunahme [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]. Daneben wird stark besetzt: 2023 flossen 146.182 € und 2024 132.991 € aus der Fischereiabgabe in Besatz (alle Arten) [tlt-2025-drs-8-1334-fischfauna, S. 2]; der Bestand zeigt also nicht allein den Lebensraum an.
+
+**Reaktion auf Nutzung.** Kahlschlag am Ufer macht den Bach im Sommer bis zu 5,5 °C wärmer und lässt die Tagesschwankung stark steigen [broadmeadow-2011-ufergehoelz-wassertemperatur, PDF-S. 6]; die Wirkung tritt im ersten Sommer ein. Wie schnell Forellen nach Wiederbeschattung zurückkehren, ist nicht gemessen (Spielannahme: mit dem Kronenschluss, also 5–15 Jahre).
+
+**Jahreslauf.** Laichzeit und Schonzeit in Thüringen wurden nicht an einer frei lesbaren Quelle geprüft; das Fischereigesetz überlässt Schonzeiten einer Verordnung [thuerfischg-2014, § 38 Abs. 2]. Spielannahme: Laichen im Spätherbst und Frühwinter, Brut im Frühjahr. Sichtbar ganzjährig.
+
+**Schutzstatus.** Weder FFH- noch BArtSchV-Art; es gilt Fischereirecht [thuerfischg-2014].
+
+### Westgroppe (*Cottus gobio*)
+
+**Messbare Ansprüche.**
+- Bodenfisch ohne Schwimmblase, höchstens etwa 15 cm; laicht im März und April bei Wasser über 12 °C; Larven nach etwa vier Wochen; geschlechtsreif im zweiten Jahr bei 6–9 cm [hlnug-2020-artensteckbrief-groppe, Abschn. 2].
+- Querbauwerke ab 20 cm Absturzhöhe sind in der Regel unpassierbar, mit abgelöstem Strahl auch niedrigere [hlnug-2005-artgutachten-groppe, S. 76–77].
+- Bundesschema (Tiere älter als ein Jahr): A mindestens 0,3 je m², B 0,1–0,3, C unter 0,1; naturnahe Sohle A auf mindestens 90 %, B 50–90 %, C unter 50 % der Strecke; Befischung Mai bis Mitte Oktober [bfn-blak-2017-bewertungsschemata-ffh-arten, S. 202–203]. Für das Tiefland verlangt das Schema durchgängige Strecken von mindestens 10 km für A, 5–10 km für B [ebd., S. 203]; für das Bergland gilt ein Expertenurteil.
+- Ein sehr dichter Bestand erreichte 1,275 Tiere je m² [hlnug-2005-artgutachten-groppe, S. 77].
+- Temperatur: tödlich ab 27,5 °C (nach Elliott & Elliott 1995), braucht aber dauerhaft kühles, sauerstoffreiches Wasser [hlnug-2005-artgutachten-groppe, S. 78].
+
+**Bestand und Trend Thüringen.** Ungefährdet (aus der Roten Liste entlassen), sehr häufig; langfristig sehr starker Rückgang, kurzfristig deutliche Zunahme; FFH-Art [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse; Kapitel Fische S. 89].
+
+**Reaktion auf Nutzung.** Oberhalb eines unpassierbaren Absturzes gleicht nichts die Abdrift bei Hochwasser aus; der Bestand dünnt dort bis zum Erlöschen aus [hlnug-2005-artgutachten-groppe, S. 82; hlnug-2020-artensteckbrief-groppe, Abschn. 6]. Zeitraum nicht gemessen (Spielannahme: 5–15 Jahre je nach Länge der Reststrecke). Kolmation und dadurch Sauerstoffmangel im Lückensystem, Signalkrebse als Fressfeinde und Überbesatz mit Bachforellen schaden zusätzlich [hlnug-2020-artensteckbrief-groppe, Abschn. 6]. Wiederbesiedlungsgeschwindigkeit in km je Jahr: aus gelesenen Quellen nicht belegt (offen; Spielannahme: wenige hundert Meter je Jahr flussaufwärts, nur ohne Absturz).
+
+**Maßnahmen-Richtwerte.** Renaturierungsstrecken mindestens 1 km lang und ganz durchgängig, mit Kolken als Winterlager; Gewässergüte II oder besser; kein Besatz mit Händlerware wegen genetischer Eigenständigkeit [hlnug-2005-artgutachten-groppe, S. 86].
+
+**Jahreslauf.** Laichen März–April; nachtaktiv, tagsüber unter Steinen; für Spieler nur bei Elektrobefischung (Mai bis Mitte Oktober) oder beim Steinewenden sichtbar.
+
+**Schutzstatus.** Anhang II der FFH-Richtlinie [ffh-richtlinie-2013, Anhang II].
+
+### Bachneunauge (*Lampetra planeri*)
+
+**Messbare Ansprüche.**
+- Larven (Querder) leben eingegraben in Feinsediment, erwachsene Tiere laichen in Kies; das Bundesschema bewertet deshalb die Querder in Feinsedimentflächen [bfn-blak-2017-bewertungsschemata-ffh-arten, S. 219–221]. Dauer der Larvenzeit: in gelesenen Quellen nicht belegt (offen).
+- Bundesschema: Querder älter als ein Jahr A mindestens 5 je m² in geeigneten Feinsedimentflächen, B 0,5–5, C unter 0,5; bei Streckenbefischung A mindestens 0,2 je m² oder 20 je 100 m, B 0,05–0,2 oder 5–20 je 100 m; mindestens drei Längenklassen für A; Befischung August bis Mitte Oktober auf mindestens 40 m und 100 m² [bfn-blak-2017-bewertungsschemata-ffh-arten, S. 219–221]. Durchgängigkeit im Tiefland: A über 20 km, B 5–20 km [ebd., S. 221].
+- Wohlfühltemperatur etwa 12 °C (nach Maitland 2003) [broadmeadow-2011-ufergehoelz-wassertemperatur, PDF-S. 10, sekundär].
+
+**Bestand und Trend Thüringen.** Vorwarnliste (verbessert von 2), häufig; langfristig sehr starker Rückgang, kurzfristig deutliche Zunahme; Ursache der Erholung: bessere Wasserqualität und Renaturierungen [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse; Kapitel Fische S. 89].
+
+**Reaktion auf Nutzung.** Grabenräumung und Entschlammung entfernen die Larven mit dem Sediment (Spielannahme: sofortige Wirkung, Erholung über mehrere Jahre). Feinsedimenteintrag aus Wegen und Rückegassen verstopft den Laichkies (Kolmation, siehe oben).
+
+**Jahreslauf.** Laichzeit nicht an einer gelesenen Quelle geprüft (offen; Spielannahme April–Mai). Sichtbar fast nur zur Laichzeit.
+
+**Schutzstatus.** Anhang II der FFH-Richtlinie [ffh-richtlinie-2013, Anhang II]; als heimisches Rundmaul besonders geschützt [bartschv-2026, Anlage 1].
+
+### Elritze und Schmerle (kurz)
+
+- **Elritze** (*Phoxinus phoxinus*): ungefährdet, häufig; langfristig starker Rückgang, kurzfristig Zunahme [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]. Wohlfühlbereich 13–25 °C, tödlich ab 23–31 °C [broadmeadow-2011-ufergehoelz-wassertemperatur, PDF-S. 10, sekundär]. Schwarmfisch der unteren Forellenregion.
+- **Schmerle** (*Barbatula barbatula*): ungefährdet, sehr häufig, langfristig zunehmend [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]; verträgt Wärme bis 24–29 °C [broadmeadow-2011-ufergehoelz-wassertemperatur, PDF-S. 10]. Als Zeiger schwach, weil robust; ihr Fehlen bei Anwesenheit von Groppe ist nicht aussagekräftig.
+- Schutzstatus: keine Schutzliste; Fischereirecht.
+
+### Äsche (*Thymallus thymallus*, nur kurz)
+
+Stark gefährdet (2), mäßig häufig, kurzfristig starke Abnahme [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]; Ursachen laut Kapitel vor allem Fraß durch Kormorane, dazu Kolmation [ebd., Kapitel Fische S. 90]. 2023 wurden 1.172, 2024 1.079 Kormorane geschossen [tlt-2025-drs-8-1334-fischfauna, S. 3]. Für kleine Waldbäche kaum relevant; Leitart der Äschenregion (Sommer höchstens 21,5 °C [ogewv-2026, Anlage 7 Nr. 2.1.1]). Schutzstatus: Anhang V der FFH-Richtlinie [ffh-richtlinie-2013, Anhang V].
+
+### Steinkrebs (*Austropotamobius torrentium*)
+
+**Messbare Ansprüche.**
+- Lebt vor allem in den oberen 5 km kleiner Bäche; die obersten etwa 500 m führen im Sommer oft zu wenig Wasser [hlnug-2006-artgutachten-steinkrebs, S. 12].
+- Sommerhöchsttemperatur 14–18 °C; über 23 °C auf Dauer nicht ertragen; Sauerstoff günstig nicht unter 9–12 mg/l, Grenze 4,1 mg/l; Gewässergüte I bis I–II; pH um 7,5; sehr empfindlich gegen Insektizide [hlnug-2006-artgutachten-steinkrebs, S. 18–19, sekundär].
+- Dichten in der Literatur etwa 6–8 Tiere je m², höchstens etwa 30 [ebd., S. 18]. Bundesschema je 100 m Uferlänge: A mindestens 100 Tiere, B 20–100, C unter 20; submerse Uferstrukturen (Wurzeln, unterspülte Ufer, Steine) A auf mindestens 50 %, B 10–50 %, C unter 10 % der Uferlänge; Wasserführung dauerhaft; Gefahr der Krebspest-Einschleppung A keine, B gering, C hoch; Handfang Juli bis Ende Oktober bei über 10 °C Wassertemperatur; Bezugsraum: Gewässer bis 100 m auseinander [bfn-blak-2017-bewertungsschemata-ffh-arten, S. 373–374].
+- Nach einem hessischen Habitatmodell eignen sich nur 22 % der hydrologisch besiedelbaren Bachstrecken (1.505,9 von 4.624,3 km) [hlnug-2006-artgutachten-steinkrebs, S. 23].
+
+**Bestand und Trend Thüringen.** In Thüringen und Deutschland vom Aussterben bedroht, Thüringer Vorkommen an der nördlichen Arealgrenze; Gefährdung durch Gewässerausbau, Erosion, Verschmutzung und Krebspest [tmuen-2024-lage-der-natur-thueringen, S. 94]. Krebse stehen nicht in der Gesamttabelle der Roten Listen 2021 [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]. Genaue Bäche werden hier nicht genannt.
+
+**Reaktion auf Nutzung.** Gräbt sich bei Niedrigwasser ein, aber die Trockensommer 2018–2020, Wasserentnahme, Viehtritt und Feinsediment haben Bestände ausgelöscht [hlnug-2020-artensteckbrief-steinkrebs, Abschn. 2, 6]. Sehr ortstreu; natürliche Wiederbesiedlung abgetrennter Bäche ist praktisch ausgeschlossen [ebd., Abschn. 2]. Wie schnell ein Bestand nach Eintreffen der Krebspest erlischt, belegt keine gelesene Quelle (offen).
+
+**Jahreslauf.** Paarung Oktober/November, Weibchen tragen die Eier bis in den Frühsommer [hlnug-2020-artensteckbrief-steinkrebs, Abschn. 2]; nachtaktiv; Erfassung Juli–Oktober [bfn-blak-2017-bewertungsschemata-ffh-arten, S. 370, 373].
+
+**Schutzstatus.** Prioritäre Art in Anhang II und in Anhang V der FFH-Richtlinie [ffh-richtlinie-2013, Anhang II, V]; besonders geschützt [bartschv-2026, Anlage 1].
+
+### Edelkrebs (*Astacus astacus*)
+
+Wärmeliebender als der Steinkrebs: Bei Jahresmitteltemperaturen über 10 °C löst er den Steinkrebs ab [hlnug-2006-artgutachten-steinkrebs, S. 18–19]. Wie der Steinkrebs durch die Krebspest bedroht. Verbreitung und Gefährdung in Thüringen: keine gelesene Quelle (offen). Schutzstatus: Anhang V der FFH-Richtlinie; besonders und streng geschützt [ffh-richtlinie-2013, Anhang V; bartschv-2026, Anlage 1].
+
+### Signalkrebs (*Pacifastacus leniusculus*) als Gegenspieler
+
+- Nordamerikanischer Krebs und Überträger der Krebspest; seit dem späten 19. Jahrhundert hat die Krebspest die heimischen Bestände dezimiert, heute verbreitet über nordamerikanische Arten wie Signal- und Kamberkrebs [hlnug-2006-artgutachten-steinkrebs, S. 19–20; tmuen-2024-lage-der-natur-thueringen, S. 94].
+- Meidet warmes Wasser und dringt in heißen Sommern in kühlere Oberläufe vor [hlnug-2020-artensteckbrief-steinkrebs, Abschn. 6]. Frisst auch Groppen [hlnug-2020-artensteckbrief-groppe, Abschn. 6].
+- Steht wie der Kamberkrebs auf der Unionsliste invasiver Arten [eu-2016-1141-unionsliste, Ergänzung 21.12.2026].
+- Ausbreitungsgeschwindigkeit in km je Jahr: aus gelesenen Quellen nicht belegt (offen; Literatur auf der Wunschliste).
+
+### Durchgängigkeit und Laichzeiten im Überblick
+
+| Art | Laichzeit | Beleg | Kritische Absturzhöhe |
+|---|---|---|---|
+| Westgroppe | März–April, über 12 °C | [hlnug-2020-artensteckbrief-groppe, Abschn. 2] | ab 20 cm meist unpassierbar [hlnug-2005-artgutachten-groppe, S. 76–77] |
+| Bachforelle | offen (Spielannahme Spätherbst–Frühwinter) | – | offen |
+| Bachneunauge | offen (Spielannahme April–Mai) | – | offen |
+| Steinkrebs | Paarung Oktober/November, Eier bis Frühsommer | [hlnug-2020-artensteckbrief-steinkrebs, Abschn. 2] | Wanderhindernisse erwünscht gegen Signalkrebs (siehe Streitpunkte) |
+
+## Zahlen
+
+Kennzahlen mit Fundstellen in wissen/zahlen/zeigerarten-fledermaeuse-fische.json (Kennungen „zg-fis-…“).
+
+| Größe | Wert | Quelle |
+|---|---|---|
+| Höchsttemperatur Sommer Forellenregion, guter Zustand | 20 °C | [ogewv-2026, Anlage 7 Nr. 2.1.1] |
+| Sauerstoff Jahresminimum Typ 5/5.1, guter Zustand | über 8 mg/l | [ebd.] |
+| Bachforelle tödlich ab | 19–24 °C | [broadmeadow-2011-ufergehoelz-wassertemperatur, PDF-S. 10] (sekundär) |
+| Groppe: Absturz unpassierbar ab | 20 cm | [hlnug-2005-artgutachten-groppe, S. 76–77] |
+| Groppe Dichte Stufe A | mindestens 0,3 je m² | [bfn-blak-2017-bewertungsschemata-ffh-arten, S. 202–203] |
+| Bachneunauge Querder Stufe A | mindestens 5 je m² | [ebd., S. 219–221] |
+| Steinkrebs Stufe A | mindestens 100 je 100 m Ufer | [ebd., S. 373–374] |
+| Steinkrebs Sommerhöchsttemperatur | 14–18 °C, über 23 °C nicht dauerhaft | [hlnug-2006-artgutachten-steinkrebs, S. 18–19] (sekundär) |
+| Ablösung Steinkrebs durch Edelkrebs | Jahresmittel über 10 °C | [ebd.] (sekundär) |
+
+## Streitpunkte
+
+- **Durchgängigkeit gegen Krebssperre:** Die Wasserrahmenrichtlinie und das Landesprogramm wollen Querbauwerke durchgängig machen; für Groppe und Bachneunauge ist das nötig. Für Steinkrebsbäche empfiehlt das hessische Landesamt dagegen, Wanderhindernisse unterhalb der Vorkommen zu erhalten oder Krebssperren zu bauen, auch entgegen der WRRL, wenn Signalkrebse im Gewässersystem sind [hlnug-2020-artensteckbrief-steinkrebs, Abschn. 7]. Im Spiel ist das eine echte Abwägung.
+- **Besatz:** Fischbestände werden mit Mitteln der Fischereiabgabe besetzt [tlt-2025-drs-8-1334-fischfauna, S. 2]; Überbesatz schadet der Groppe [hlnug-2020-artensteckbrief-groppe, Abschn. 6]. Fischer und Naturschutz bewerten das unterschiedlich.
+- **Klima:** Die Rote Liste hält einen Klimaeinfluss auf die Fische noch nicht für sicher ableitbar [tlubn-2021-rote-listen-thueringen, Kapitel Fische S. 90]; die Temperaturgrenzen machen Hitzesommer für Forelle und Steinkrebs aber zum Risiko.
+- **Temperaturgrenzen:** Für die Groppe nennt eine Zusammenstellung 24–28 °C [broadmeadow-2011-ufergehoelz-wassertemperatur, PDF-S. 10], das hessische Gutachten 27,5 °C [hlnug-2005-artgutachten-groppe, S. 78]; beide sekundär nach Elliott-Arbeiten.
+
+## Bedeutung für Waldbesitzer
+
+- Ufergehölz erhalten oder pflanzen: Schon 20–40 % Schatten senken das Risiko für Forellen deutlich.
+- Feinsediment vermeiden: Rückegassen und Wege nicht in Bachnähe entwässern, Furten meiden; verschlammter Kies schadet allen Kieslaichern.
+- Durchlässe und Verrohrungen im Wald ohne Absturz bauen (unter 20 cm, besser sohlgleich) – außer an Steinkrebsbächen mit Signalkrebsen unterhalb, wo die Naturschutzbehörde gefragt werden muss.
+- Keine Krebse, Fische oder Wasser zwischen Bächen umsetzen; nasse Stiefel und Geräte trocknen lassen (Krebspest). Dies ist keine Rechtsberatung; Fischereirechte liegen oft nicht beim Waldbesitzer.
+
+## Bedeutung für die Simulation
+
+Flächenart für alle: „Quellbach, Waldbach, kleiner Fluss (naturnah)“ und „Bach, mäßig oder stark verbaut“; nicht in „Zeitweilig wasserführender Bach“ (außer Steinkrebs im Ausnahmefall eingegraben).
+
+- **Bachforelle:**
+  - Vorkommen: Sommerhöchsttemperatur ≤ 20 °C, Sauerstoff > 7–8 mg/l, Kies nicht kolmatiert – belegt (Grenzwerte OGewV).
+  - Verschwinden: Wassertemperatur über 22 °C an mehreren Tagen (Mitte der Spanne 19–24 °C; Spielannahme) oder Austrocknung; wirkt im selben Sommer.
+  - Besatz durch Fischereiberechtigte kann Bestand künstlich halten (belegt ist nur, dass besetzt wird).
+- **Westgroppe:**
+  - Vorkommen: Sommer ≤ 20 °C, naturnahe Sohle auf ≥ 50 % der Strecke (B), keine Abstürze ≥ 20 cm unterhalb bis zum nächsten Bestand – belegt.
+  - Verschwinden oberhalb eines neuen Absturzes ≥ 20 cm: Spielannahme 5–15 Jahre; bei Kolmation oder Hitze schneller.
+  - Rückkehr nach Rückbau: nur von unten, Spielannahme einige hundert Meter je Jahr (offen).
+- **Bachneunauge:**
+  - Vorkommen: Feinsedimentbänke mit Sauerstoff plus Kiesstellen, Durchgängigkeit – belegt (Bewertungsschema).
+  - Verschwinden: Sedimenträumung oder starke Verschlammung; Spielannahme Wirkung sofort, Erholung 3–5 Jahre.
+- **Steinkrebs:**
+  - Vorkommen: oberer Bachabschnitt mit dauerhaftem Wasser, Sommer ≤ 18 °C, Ufer mit ≥ 10 % unterspülten Strukturen, kein Signalkrebs im selben Gewässersystem oberhalb eines Hindernisses – belegt (Schwellen), Gesamtbedingung Spielannahme.
+  - Verschwinden: Krebspest (Signalkrebs erreicht den Abschnitt) – sofort bis eine Saison (Spielannahme); Austrocknung in Trockenjahren (belegt 2018–2020); Feinsediment und Viehtritt.
+  - Rückkehr: natürlich praktisch nicht (belegt); nur durch Wiederansiedlung.
+- **Signalkrebs:** in größeren, wärmeren Bächen und Teichen; wandert flussauf, solange kein Hindernis; in Hitzesommern weiter in Oberläufe (belegt qualitativ). Ausbreitungsgeschwindigkeit: Spielannahme bis etwa 1 km je Jahr (offen).
+- **Edelkrebs:** nur in Bächen und Teichen mit Jahresmittel über 10 °C und ohne Signalkrebs (belegt sekundär); in Thüringen Spielannahme „selten“.
+
+## Offene Fragen
+
+- Thüringer Fischereiverordnung: Schonzeiten und Mindestmaße von Bachforelle, Äsche und Groppe (frei lesbarer Wortlaut nicht gefunden).
+- Laichzeiten von Bachforelle und Bachneunauge aus einer Primärquelle.
+- Wiederbesiedlungsgeschwindigkeit der Groppe und Ausbreitungsgeschwindigkeit des Signalkrebses in km je Jahr (Literatur auf der Wunschliste).
+- Verbreitung und Gefährdung von Edelkrebs und Signalkrebs in Thüringen; Krebskataster.
+- WRRL-Fischmonitoring Thüringen: Zahl der Probestellen und Bewertung der Waldbäche (Werk „Die Fischfauna Thüringens“ steht bereits auf der Beschaffungsliste).

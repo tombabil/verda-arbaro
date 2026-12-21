@@ -1,0 +1,1075 @@
+[
+  {
+    "id": "zg-amph-rl-lurche-anteil",
+    "groesse": "Thüringer Lurcharten in der Roten Liste",
+    "wert": 68.4,
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2021-rote-listen-thueringen",
+    "fundstelle": "Kapitel Lurche S. 81",
+    "status": "belegt",
+    "anmerkung": "13 von 19 Arten"
+  },
+  {
+    "id": "zg-amph-rl-kriechtiere-anteil",
+    "groesse": "Thüringer Kriechtierarten in der Roten Liste",
+    "wert": 83.3,
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2021-rote-listen-thueringen",
+    "fundstelle": "Kapitel Kriechtiere S. 74",
+    "status": "belegt",
+    "anmerkung": "5 von 6 Arten"
+  },
+  {
+    "id": "zg-amph-rl-kammmolch",
+    "groesse": "Rote-Liste-Kategorie Thüringen, Kammmolch",
+    "wert": 3,
+    "einheit": "Kategorie der Roten Liste",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2021-rote-listen-thueringen",
+    "fundstelle": "Gesamttabelle der Gefährdungsanalyse",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-rl-gelbbauchunke",
+    "groesse": "Rote-Liste-Kategorie Thüringen, Gelbbauchunke",
+    "wert": 1,
+    "einheit": "Kategorie der Roten Liste",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2021-rote-listen-thueringen",
+    "fundstelle": "Gesamttabelle der Gefährdungsanalyse",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-rl-laubfrosch",
+    "groesse": "Rote-Liste-Kategorie Thüringen, Laubfrosch",
+    "wert": 2,
+    "einheit": "Kategorie der Roten Liste",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2021-rote-listen-thueringen",
+    "fundstelle": "Gesamttabelle der Gefährdungsanalyse",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-rl-kreuzkroete",
+    "groesse": "Rote-Liste-Kategorie Thüringen, Kreuzkröte",
+    "wert": 1,
+    "einheit": "Kategorie der Roten Liste",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2021-rote-listen-thueringen",
+    "fundstelle": "Gesamttabelle der Gefährdungsanalyse",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-rl-wechselkroete",
+    "groesse": "Rote-Liste-Kategorie Thüringen, Wechselkröte",
+    "wert": 2,
+    "einheit": "Kategorie der Roten Liste",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2021-rote-listen-thueringen",
+    "fundstelle": "Gesamttabelle der Gefährdungsanalyse",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-rl-knoblauchkroete",
+    "groesse": "Rote-Liste-Kategorie Thüringen, Knoblauchkröte",
+    "wert": 2,
+    "einheit": "Kategorie der Roten Liste",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2021-rote-listen-thueringen",
+    "fundstelle": "Gesamttabelle der Gefährdungsanalyse",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-rl-zauneidechse",
+    "groesse": "Rote-Liste-Kategorie Thüringen, Zauneidechse",
+    "wert": 3,
+    "einheit": "Kategorie der Roten Liste",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2021-rote-listen-thueringen",
+    "fundstelle": "Gesamttabelle der Gefährdungsanalyse",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-rl-glattnatter",
+    "groesse": "Rote-Liste-Kategorie Thüringen, Glattnatter",
+    "wert": 2,
+    "einheit": "Kategorie der Roten Liste",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2021-rote-listen-thueringen",
+    "fundstelle": "Gesamttabelle der Gefährdungsanalyse",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-rl-ringelnatter",
+    "groesse": "Rote-Liste-Kategorie Thüringen, Ringelnatter",
+    "wert": 3,
+    "einheit": "Kategorie der Roten Liste",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2021-rote-listen-thueringen",
+    "fundstelle": "Gesamttabelle der Gefährdungsanalyse",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-rl-kreuzotter",
+    "groesse": "Rote-Liste-Kategorie Thüringen, Kreuzotter",
+    "wert": 1,
+    "einheit": "Kategorie der Roten Liste",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2021-rote-listen-thueringen",
+    "fundstelle": "Gesamttabelle der Gefährdungsanalyse",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-kammmolch-gewaesser-b",
+    "groesse": "Kammmolch, Erhaltungsgrad B: Größe eines Einzelgewässers",
+    "spanne": [
+      100,
+      10000
+    ],
+    "einheit": "m²",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 297",
+    "status": "belegt",
+    "anmerkung": "alternativ Komplex aus 3–4 Kleingewässern; A: ≥ 5 Kleingewässer oder ≥ 1 ha; C: < 100 m²"
+  },
+  {
+    "id": "zg-amph-kammmolch-flachwasser-b",
+    "groesse": "Kammmolch, Erhaltungsgrad B: Anteil Flachwasser unter 0,5 m",
+    "spanne": [
+      20,
+      50
+    ],
+    "einheit": "%",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 297",
+    "status": "belegt",
+    "anmerkung": "A ≥ 50 %"
+  },
+  {
+    "id": "zg-amph-kammmolch-beschattung-b-max",
+    "groesse": "Kammmolch, Erhaltungsgrad B: höchste Beschattung der Wasserfläche",
+    "wert": 50,
+    "einheit": "%",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 297",
+    "status": "belegt",
+    "anmerkung": "A ≤ 10 %, C > 50 %"
+  },
+  {
+    "id": "zg-amph-kammmolch-winterlebensraum-b",
+    "groesse": "Kammmolch, Erhaltungsgrad B: Entfernung Winterlebensraum",
+    "wert": 500,
+    "einheit": "m",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 298",
+    "status": "belegt",
+    "anmerkung": "A ≤ 300 m"
+  },
+  {
+    "id": "zg-amph-kammmolch-vorkommen-b",
+    "groesse": "Kammmolch, Erhaltungsgrad B: Entfernung zum nächsten Vorkommen",
+    "wert": 1000,
+    "einheit": "m",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 298",
+    "status": "belegt",
+    "anmerkung": "A ≤ 500 m, C > 1.000 m"
+  },
+  {
+    "id": "zg-amph-kammmolch-larvenzeit",
+    "groesse": "Kammmolch, Larvenentwicklung",
+    "spanne": [
+      2,
+      4
+    ],
+    "einheit": "Monate",
+    "bezugsjahr": null,
+    "geltung": "Hessen",
+    "quelle": "hessen-forst-2006-artensteckbrief-kammmolch",
+    "fundstelle": "S. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-kammmolch-geschlechtsreife",
+    "groesse": "Kammmolch, Alter bei Geschlechtsreife",
+    "spanne": [
+      3,
+      4
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": null,
+    "geltung": "Hessen",
+    "quelle": "hessen-forst-2006-artensteckbrief-kammmolch",
+    "fundstelle": "S. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-kammmolch-erstbesiedlung-spiel",
+    "groesse": "Kammmolch, Wahrscheinlichkeit der Besiedlung eines geeigneten neuen Gewässers je Jahr ab dem 2. Jahr (Vorkommen ≤ 500 m)",
+    "wert": 0.2,
+    "einheit": "je Jahr",
+    "bezugsjahr": null,
+    "geltung": "Spiel",
+    "quelle": "moor-2022-teichbau-amphibien-aargau",
+    "fundstelle": "Abschnitt Effects of Local and Landscape Variables (qualitativ)",
+    "status": "schaetzung",
+    "anmerkung": "Spielannahme; 0,05 bei 500–1.000 m"
+  },
+  {
+    "id": "zg-amph-gelbbauchunke-gewaesserzahl-b",
+    "groesse": "Gelbbauchunke, Erhaltungsgrad B: Zahl der Kleingewässer im Komplex",
+    "spanne": [
+      5,
+      19
+    ],
+    "einheit": "Gewässer",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 258",
+    "status": "belegt",
+    "anmerkung": "A ≥ 20, C < 5"
+  },
+  {
+    "id": "zg-amph-gelbbauchunke-flachwasser-b",
+    "groesse": "Gelbbauchunke, Erhaltungsgrad B: Anteil Flachwasser unter 0,4 m",
+    "spanne": [
+      30,
+      70
+    ],
+    "einheit": "%",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 258",
+    "status": "belegt",
+    "anmerkung": "A ≥ 70 %"
+  },
+  {
+    "id": "zg-amph-gelbbauchunke-rohboden-b",
+    "groesse": "Gelbbauchunke, Erhaltungsgrad B: Rohbodenanteil im Radius 250 m",
+    "spanne": [
+      10,
+      60
+    ],
+    "einheit": "%",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 259",
+    "status": "belegt",
+    "anmerkung": "A ≥ 60 %, C < 10 %"
+  },
+  {
+    "id": "zg-amph-gelbbauchunke-landhabitat-a",
+    "groesse": "Gelbbauchunke, Erhaltungsgrad A: Landlebensraum mit Verstecken höchstens",
+    "wert": 100,
+    "einheit": "m",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 259",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-gelbbauchunke-vorkommen-b",
+    "groesse": "Gelbbauchunke, Erhaltungsgrad B: Entfernung zum nächsten Vorkommen höchstens",
+    "wert": 2000,
+    "einheit": "m",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 259",
+    "status": "belegt",
+    "anmerkung": "A ≤ 1.000 m"
+  },
+  {
+    "id": "zg-amph-gelbbauchunke-population-b",
+    "groesse": "Gelbbauchunke, Erhaltungsgrad B: Rufer oder sichtbare Tiere",
+    "spanne": [
+      50,
+      99
+    ],
+    "einheit": "Tiere",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 258",
+    "status": "belegt",
+    "anmerkung": "A ≥ 100"
+  },
+  {
+    "id": "zg-amph-gelbbauchunke-tuempelflaeche",
+    "groesse": "Gelbbauchunke, Fläche neuer Tümpel",
+    "spanne": [
+      0.5,
+      20
+    ],
+    "einheit": "m²",
+    "bezugsjahr": null,
+    "geltung": "Schweiz",
+    "quelle": "karch-2011-praxismerkblatt-gelbbauchunke",
+    "fundstelle": "S. 9",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-gelbbauchunke-tuempeltiefe",
+    "groesse": "Gelbbauchunke, Tiefe neuer Tümpel",
+    "spanne": [
+      10,
+      60
+    ],
+    "einheit": "cm",
+    "bezugsjahr": null,
+    "geltung": "Schweiz",
+    "quelle": "karch-2011-praxismerkblatt-gelbbauchunke",
+    "fundstelle": "S. 9",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-gelbbauchunke-wasserdauer",
+    "groesse": "Gelbbauchunke, Mindestdauer der Wasserführung April–August",
+    "wert": 8,
+    "einheit": "Wochen",
+    "bezugsjahr": null,
+    "geltung": "Schweiz",
+    "quelle": "karch-2011-praxismerkblatt-gelbbauchunke",
+    "fundstelle": "S. 9",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-gelbbauchunke-besiedlung-distanz",
+    "groesse": "Gelbbauchunke, rasche Besiedlung neuer Tümpel bis",
+    "spanne": [
+      500,
+      2000
+    ],
+    "einheit": "m",
+    "bezugsjahr": null,
+    "geltung": "Schweiz",
+    "quelle": "karch-2011-praxismerkblatt-gelbbauchunke",
+    "fundstelle": "S. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-gelbbauchunke-pflegeintervall",
+    "groesse": "Gelbbauchunke, Pflegeintervall der Laichgewässer",
+    "spanne": [
+      1,
+      5
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": null,
+    "geltung": "Schweiz",
+    "quelle": "karch-2011-praxismerkblatt-gelbbauchunke",
+    "fundstelle": "S. 11",
+    "status": "belegt",
+    "anmerkung": "15. Oktober bis 1. Februar"
+  },
+  {
+    "id": "zg-amph-gelbbauchunke-hoechstalter",
+    "groesse": "Gelbbauchunke, Höchstalter",
+    "wert": 15,
+    "einheit": "Jahre",
+    "bezugsjahr": null,
+    "geltung": "Schweiz",
+    "quelle": "karch-2011-praxismerkblatt-gelbbauchunke",
+    "fundstelle": "S. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-gelbbauchunke-besiedlung-spiel",
+    "groesse": "Gelbbauchunke, Besiedlungswahrscheinlichkeit eines neuen Tümpels im ersten Jahr (Vorkommen ≤ 1 km)",
+    "wert": 0.5,
+    "einheit": "je Jahr",
+    "bezugsjahr": null,
+    "geltung": "Spiel",
+    "quelle": "karch-2011-praxismerkblatt-gelbbauchunke",
+    "fundstelle": "S. 4 (qualitativ „rasch“)",
+    "status": "schaetzung",
+    "anmerkung": "Spielannahme; 0,2 bei 1–2 km"
+  },
+  {
+    "id": "zg-amph-laubfrosch-gewaessergroesse-th",
+    "groesse": "Laubfrosch, typische Laichgewässergröße",
+    "spanne": [
+      250,
+      500
+    ],
+    "einheit": "m²",
+    "bezugsjahr": null,
+    "geltung": "Thüringen",
+    "quelle": "tlug-2009-artensteckbrief-laubfrosch",
+    "fundstelle": "S. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-laubfrosch-gewaessertiefe-th",
+    "groesse": "Laubfrosch, typische Laichgewässertiefe",
+    "spanne": [
+      0.2,
+      0.5
+    ],
+    "einheit": "m",
+    "bezugsjahr": null,
+    "geltung": "Thüringen",
+    "quelle": "tlug-2009-artensteckbrief-laubfrosch",
+    "fundstelle": "S. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-laubfrosch-ausbreitung-max",
+    "groesse": "Laubfrosch, maximale Ausbreitungsdistanz Adulter",
+    "wert": 12,
+    "einheit": "km",
+    "bezugsjahr": null,
+    "geltung": "Thüringen",
+    "quelle": "tlug-2009-artensteckbrief-laubfrosch",
+    "fundstelle": "S. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-laubfrosch-grossvorkommen",
+    "groesse": "Laubfrosch, Größe eines Großvorkommens in Thüringen",
+    "spanne": [
+      20,
+      200
+    ],
+    "einheit": "Rufer",
+    "bezugsjahr": null,
+    "geltung": "Thüringen",
+    "quelle": "tlug-2009-artensteckbrief-laubfrosch",
+    "fundstelle": "S. 3",
+    "status": "belegt",
+    "anmerkung": "die meisten Vorkommen bis 20 Rufer"
+  },
+  {
+    "id": "zg-amph-laubfrosch-besiedlung-distanz",
+    "groesse": "Laubfrosch, rasche Besiedlung neuer Gewässer bis",
+    "spanne": [
+      2,
+      3
+    ],
+    "einheit": "km",
+    "bezugsjahr": null,
+    "geltung": "Schweiz",
+    "quelle": "karch-2010-praxismerkblatt-laubfrosch",
+    "fundstelle": "S. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-laubfrosch-gewaesserabstand",
+    "groesse": "Laubfrosch, Abstand der Gewässer innerhalb einer Gruppe",
+    "spanne": [
+      300,
+      500
+    ],
+    "einheit": "m",
+    "bezugsjahr": null,
+    "geltung": "Schweiz",
+    "quelle": "karch-2010-praxismerkblatt-laubfrosch",
+    "fundstelle": "S. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-laubfrosch-landlebensraum",
+    "groesse": "Laubfrosch, Landlebensraum höchstens",
+    "wert": 300,
+    "einheit": "m",
+    "bezugsjahr": null,
+    "geltung": "Schweiz",
+    "quelle": "karch-2010-praxismerkblatt-laubfrosch",
+    "fundstelle": "S. 9",
+    "status": "belegt",
+    "anmerkung": "Winterlebensraum < 1 km"
+  },
+  {
+    "id": "zg-amph-laubfrosch-gewaesserzahl-b",
+    "groesse": "Laubfrosch, Erhaltungsgrad B: Zahl der Kleingewässer",
+    "spanne": [
+      4,
+      9
+    ],
+    "einheit": "Gewässer",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 272",
+    "status": "belegt",
+    "anmerkung": "oder Gewässer 0,5 bis < 2 ha; A ≥ 10 oder ≥ 2 ha"
+  },
+  {
+    "id": "zg-amph-laubfrosch-population-b",
+    "groesse": "Laubfrosch, Erhaltungsgrad B: Rufer",
+    "spanne": [
+      20,
+      99
+    ],
+    "einheit": "Rufer",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 272",
+    "status": "belegt",
+    "anmerkung": "A ≥ 100"
+  },
+  {
+    "id": "zg-amph-laubfrosch-vorkommen-b",
+    "groesse": "Laubfrosch, Erhaltungsgrad B: Entfernung zum nächsten Vorkommen höchstens",
+    "wert": 2000,
+    "einheit": "m",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 273",
+    "status": "belegt",
+    "anmerkung": "A ≤ 1.000 m"
+  },
+  {
+    "id": "zg-amph-laubfrosch-metamorphose",
+    "groesse": "Laubfrosch, Dauer bis zur Metamorphose",
+    "spanne": [
+      7,
+      11
+    ],
+    "einheit": "Wochen",
+    "bezugsjahr": null,
+    "geltung": "Thüringen",
+    "quelle": "tlug-2009-artensteckbrief-laubfrosch",
+    "fundstelle": "S. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-laubfrosch-zunahme-aargau",
+    "groesse": "Laubfrosch, besetzte Gewässer einer Region nach Teichbau 1999 → 2019",
+    "spanne": [
+      16,
+      77
+    ],
+    "einheit": "Gewässer",
+    "bezugsjahr": 2019,
+    "geltung": "Schweiz (Kanton Aargau)",
+    "quelle": "moor-2022-teichbau-amphibien-aargau",
+    "fundstelle": "Abschnitt Regional Changes in Metapopulation Size",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-kreuzkroete-gewaesserflaeche-min",
+    "groesse": "Kreuzkröte, Mindestfläche neuer Gewässer (wenn weitere vorhanden)",
+    "wert": 10,
+    "einheit": "m²",
+    "bezugsjahr": null,
+    "geltung": "Schweiz",
+    "quelle": "karch-2010-praxismerkblatt-kreuzkroete",
+    "fundstelle": "S. 9",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-kreuzkroete-gewaessertiefe",
+    "groesse": "Kreuzkröte, Tiefe neuer Gewässer",
+    "spanne": [
+      10,
+      40
+    ],
+    "einheit": "cm",
+    "bezugsjahr": null,
+    "geltung": "Schweiz",
+    "quelle": "karch-2010-praxismerkblatt-kreuzkroete",
+    "fundstelle": "S. 9",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-kreuzkroete-wasserdauer",
+    "groesse": "Kreuzkröte, Wasserführung April–August mindestens",
+    "spanne": [
+      6,
+      8
+    ],
+    "einheit": "Wochen",
+    "bezugsjahr": null,
+    "geltung": "Schweiz",
+    "quelle": "karch-2010-praxismerkblatt-kreuzkroete",
+    "fundstelle": "S. 9",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-kreuzkroete-abstand-vorkommen",
+    "groesse": "Kreuzkröte, Abstand neuer Gewässer zu einem Vorkommen",
+    "spanne": [
+      0.5,
+      4
+    ],
+    "einheit": "km",
+    "bezugsjahr": null,
+    "geltung": "Schweiz",
+    "quelle": "karch-2010-praxismerkblatt-kreuzkroete",
+    "fundstelle": "S. 9",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-kreuzkroete-pflegeintervall",
+    "groesse": "Kreuzkröte, Pflegeintervall",
+    "spanne": [
+      2,
+      6
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": null,
+    "geltung": "Schweiz",
+    "quelle": "karch-2010-praxismerkblatt-kreuzkroete",
+    "fundstelle": "S. 11",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-kreuzkroete-larvenzeit",
+    "groesse": "Kreuzkröte, Larvenentwicklung",
+    "spanne": [
+      4,
+      6
+    ],
+    "einheit": "Wochen",
+    "bezugsjahr": null,
+    "geltung": "Schweiz",
+    "quelle": "karch-2010-praxismerkblatt-kreuzkroete",
+    "fundstelle": "S. 4",
+    "status": "belegt",
+    "anmerkung": "ausnahmsweise bis 12 Wochen"
+  },
+  {
+    "id": "zg-amph-kreuzkroete-offenland-b",
+    "groesse": "Kreuzkröte, Erhaltungsgrad B: Offenlandanteil im Radius 100 m",
+    "spanne": [
+      40,
+      80
+    ],
+    "einheit": "%",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 261",
+    "status": "belegt",
+    "anmerkung": "A ≥ 80 %"
+  },
+  {
+    "id": "zg-amph-kreuzkroete-beschattung-b-max",
+    "groesse": "Kreuzkröte, Erhaltungsgrad B: höchste Beschattung",
+    "wert": 40,
+    "einheit": "%",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 260",
+    "status": "belegt",
+    "anmerkung": "A ≤ 10 %"
+  },
+  {
+    "id": "zg-amph-kreuzkroete-flachwasser-b",
+    "groesse": "Kreuzkröte, Erhaltungsgrad B: Anteil Flachwasser unter 0,3 m",
+    "spanne": [
+      40,
+      80
+    ],
+    "einheit": "%",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 260",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-wechselkroete-gewaesser-min",
+    "groesse": "Wechselkröte, Mindestgröße neuer Laichgewässer",
+    "wert": 100,
+    "einheit": "m²",
+    "bezugsjahr": null,
+    "geltung": "Hessen",
+    "quelle": "bobbe-2020-artensteckbrief-wechselkroete",
+    "fundstelle": "S. 7",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-wechselkroete-hoehe",
+    "groesse": "Wechselkröte, Höhenlage der meisten Vorkommen",
+    "spanne": [
+      100,
+      200
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": null,
+    "geltung": "Hessen",
+    "quelle": "bobbe-2020-artensteckbrief-wechselkroete",
+    "fundstelle": "S. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-wechselkroete-brache-b",
+    "groesse": "Wechselkröte, Erhaltungsgrad B: Brachen und Ruderalflächen im Radius 100 m",
+    "spanne": [
+      5,
+      50
+    ],
+    "einheit": "%",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 264",
+    "status": "belegt",
+    "anmerkung": "A ≥ 50 %, C < 5 %"
+  },
+  {
+    "id": "zg-amph-wechselkroete-beschattung-b-max",
+    "groesse": "Wechselkröte, Erhaltungsgrad B: höchste Beschattung",
+    "wert": 40,
+    "einheit": "%",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 263",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-knoblauchkroete-vorkommen-b",
+    "groesse": "Knoblauchkröte, Erhaltungsgrad B: Entfernung zum nächsten Vorkommen höchstens",
+    "wert": 3000,
+    "einheit": "m",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 285",
+    "status": "belegt",
+    "anmerkung": "A ≤ 1.000 m"
+  },
+  {
+    "id": "zg-amph-zauneidechse-besonnt-b",
+    "groesse": "Zauneidechse, Erhaltungsgrad B: Anteil wärmebegünstigter unbeschatteter Fläche",
+    "spanne": [
+      30,
+      60
+    ],
+    "einheit": "%",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 275",
+    "status": "belegt",
+    "anmerkung": "A 60 bis < 90 %; C < 30 % oder ≥ 90 %"
+  },
+  {
+    "id": "zg-amph-zauneidechse-vorkommen-b",
+    "groesse": "Zauneidechse, Erhaltungsgrad B: Entfernung zum nächsten Vorkommen höchstens",
+    "wert": 200,
+    "einheit": "m",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 276",
+    "status": "belegt",
+    "anmerkung": "A ≤ 100 m"
+  },
+  {
+    "id": "zg-amph-zauneidechse-dichte-b",
+    "groesse": "Zauneidechse, Erhaltungsgrad B: Aktivitätsdichte",
+    "spanne": [
+      10,
+      19
+    ],
+    "einheit": "Tiere je Stunde",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 275",
+    "status": "belegt",
+    "anmerkung": "A ≥ 20"
+  },
+  {
+    "id": "zg-amph-zauneidechse-ortstreue",
+    "groesse": "Zauneidechse, lebenslange Entfernung vom Schlupfort (Mehrzahl der Tiere) höchstens",
+    "wert": 30,
+    "einheit": "m",
+    "bezugsjahr": null,
+    "geltung": "Deutschland",
+    "quelle": "blanke-2020-zauneidechse-reptil-des-jahres",
+    "fundstelle": "S. 17",
+    "status": "belegt",
+    "anmerkung": "Verlagerungen über 100 m sehr selten"
+  },
+  {
+    "id": "zg-amph-zauneidechse-ausbreitung-linear",
+    "groesse": "Zauneidechse, Neugründung von Kleinpopulationen entlang eines neuen Ufers innerhalb von vier Jahren bis",
+    "wert": 1900,
+    "einheit": "m",
+    "bezugsjahr": 2001,
+    "geltung": "Österreich (Wien)",
+    "quelle": "cabela-teufl-2003-reptilien-donauinsel",
+    "fundstelle": "S. 143",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-zauneidechse-schnitthoehe-mahd",
+    "groesse": "Zauneidechse, Mindestschnitthöhe beim Mähen",
+    "spanne": [
+      10,
+      15
+    ],
+    "einheit": "cm",
+    "bezugsjahr": null,
+    "geltung": "Deutschland",
+    "quelle": "blanke-2020-zauneidechse-reptil-des-jahres",
+    "fundstelle": "S. 33",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-zauneidechse-schnitthoehe-mulchen",
+    "groesse": "Zauneidechse, Mindestschnitthöhe beim Mulchen",
+    "spanne": [
+      20,
+      30
+    ],
+    "einheit": "cm",
+    "bezugsjahr": null,
+    "geltung": "Deutschland",
+    "quelle": "blanke-2020-zauneidechse-reptil-des-jahres",
+    "fundstelle": "S. 33",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-zauneidechse-inkubation",
+    "groesse": "Zauneidechse, Inkubationszeit im Freiland",
+    "spanne": [
+      1.5,
+      2.5
+    ],
+    "einheit": "Monate",
+    "bezugsjahr": null,
+    "geltung": "Deutschland",
+    "quelle": "blanke-2020-zauneidechse-reptil-des-jahres",
+    "fundstelle": "S. 22",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-zauneidechse-mulchverlust-spiel",
+    "groesse": "Zauneidechse, Verlust je Mulchdurchgang unter 20 cm Schnitthöhe in der Aktivitätszeit",
+    "wert": 30,
+    "einheit": "% des Bestands",
+    "bezugsjahr": null,
+    "geltung": "Spiel",
+    "quelle": "blanke-2020-zauneidechse-reptil-des-jahres",
+    "fundstelle": "S. 32–33 (nur qualitativ)",
+    "status": "schaetzung",
+    "anmerkung": "Spielannahme, keine Messung gelesen"
+  },
+  {
+    "id": "zg-amph-glattnatter-sonnenplaetze-b",
+    "groesse": "Glattnatter, Erhaltungsgrad B: Sonnenplätze",
+    "spanne": [
+      5,
+      9
+    ],
+    "einheit": "je ha",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 267",
+    "status": "belegt",
+    "anmerkung": "A ≥ 10 je ha"
+  },
+  {
+    "id": "zg-amph-glattnatter-besonnt-a",
+    "groesse": "Glattnatter, Erhaltungsgrad A: Anteil SE–SW-exponierter unbeschatteter Fläche",
+    "spanne": [
+      40,
+      70
+    ],
+    "einheit": "%",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 267",
+    "status": "belegt",
+    "anmerkung": "C < 20 % oder ≥ 90 %"
+  },
+  {
+    "id": "zg-amph-glattnatter-vorkommen-b",
+    "groesse": "Glattnatter, Erhaltungsgrad B: Entfernung zum nächsten Vorkommen höchstens",
+    "wert": 1000,
+    "einheit": "m",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 267",
+    "status": "belegt",
+    "anmerkung": "A ≤ 500 m"
+  },
+  {
+    "id": "zg-amph-glattnatter-erloschen",
+    "groesse": "Glattnatter, Vorkommen gilt als erloschen nach Jahren ohne Nachweis",
+    "wert": 7,
+    "einheit": "Jahre",
+    "bezugsjahr": null,
+    "geltung": "Deutschland (bundesweites FFH-Monitoring)",
+    "quelle": "bfn-blak-2017-bewertungsschemata-ffh-arten",
+    "fundstelle": "S. 266",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-glattnatter-aktionsraum",
+    "groesse": "Glattnatter, Jahresaktionsraum in weitläufigen Lebensräumen",
+    "spanne": [
+      2,
+      3
+    ],
+    "einheit": "ha",
+    "bezugsjahr": null,
+    "geltung": "Mitteleuropa",
+    "quelle": "alfermann-podloucky-2013-schlingnatter-reptil-des-jahres",
+    "fundstelle": "S. 16",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-glattnatter-jungtier-wanderung",
+    "groesse": "Glattnatter, Wanderstrecke von Jungtieren in wenigen Monaten mindestens",
+    "spanne": [
+      600,
+      700
+    ],
+    "einheit": "m",
+    "bezugsjahr": null,
+    "geltung": "Mitteleuropa",
+    "quelle": "alfermann-podloucky-2013-schlingnatter-reptil-des-jahres",
+    "fundstelle": "S. 16",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-glattnatter-saumbreite",
+    "groesse": "Glattnatter, empfohlene Breite halboffener Waldränder",
+    "spanne": [
+      10,
+      20
+    ],
+    "einheit": "m",
+    "bezugsjahr": null,
+    "geltung": "Mitteleuropa",
+    "quelle": "alfermann-podloucky-2013-schlingnatter-reptil-des-jahres",
+    "fundstelle": "S. 24",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-kreuzotter-freiflaeche",
+    "groesse": "Kreuzotter, Freiflächen nicht wieder aufforsten ab",
+    "wert": 400,
+    "einheit": "m²",
+    "bezugsjahr": null,
+    "geltung": "Deutschland",
+    "quelle": "podloucky-joger-2024-kreuzotter-reptil-des-jahres",
+    "fundstelle": "S. 28",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-kreuzotter-sommerrevier",
+    "groesse": "Kreuzotter, Entfernung Sommerreviere vom Winterquartier bis",
+    "wert": 1,
+    "einheit": "km",
+    "bezugsjahr": null,
+    "geltung": "Deutschland",
+    "quelle": "podloucky-joger-2024-kreuzotter-reptil-des-jahres",
+    "fundstelle": "S. 14",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-kreuzotter-kernraum",
+    "groesse": "Kreuzotter, telemetrisch ermittelter Kernraum",
+    "spanne": [
+      0.07,
+      0.17
+    ],
+    "einheit": "ha",
+    "bezugsjahr": null,
+    "geltung": "Hessen (Spessart)",
+    "quelle": "podloucky-joger-2024-kreuzotter-reptil-des-jahres",
+    "fundstelle": "S. 16",
+    "status": "belegt",
+    "anmerkung": "einschließlich durchquerter Flächen bis 23,4 ha"
+  },
+  {
+    "id": "zg-amph-kreuzotter-schnitthoehe",
+    "groesse": "Kreuzotter, Schnitthöhe bei Mahd März bis Oktober",
+    "spanne": [
+      10,
+      15
+    ],
+    "einheit": "cm",
+    "bezugsjahr": null,
+    "geltung": "Deutschland",
+    "quelle": "podloucky-joger-2024-kreuzotter-reptil-des-jahres",
+    "fundstelle": "S. 29",
+    "status": "belegt",
+    "anmerkung": "nur Balkenmäher oder Freischneider"
+  },
+  {
+    "id": "zg-amph-kreuzotter-wurfgroesse",
+    "groesse": "Kreuzotter, Zahl der Jungtiere je Wurf",
+    "spanne": [
+      4,
+      18
+    ],
+    "einheit": "Jungtiere",
+    "bezugsjahr": null,
+    "geltung": "Deutschland",
+    "quelle": "podloucky-joger-2024-kreuzotter-reptil-des-jahres",
+    "fundstelle": "S. 18",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-kreuzotter-geschlechtsreife",
+    "groesse": "Kreuzotter, Alter bei Geschlechtsreife",
+    "spanne": [
+      3,
+      5
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": null,
+    "geltung": "Deutschland",
+    "quelle": "podloucky-joger-2024-kreuzotter-reptil-des-jahres",
+    "fundstelle": "S. 17",
+    "status": "belegt"
+  },
+  {
+    "id": "zg-amph-kreuzotter-kronenschluss-spiel",
+    "groesse": "Kreuzotter, Zeit nach Pflanzung bis zum Verlust einer Kahlfläche als Lebensraum",
+    "spanne": [
+      10,
+      15
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": null,
+    "geltung": "Spiel",
+    "quelle": "podloucky-joger-2024-kreuzotter-reptil-des-jahres",
+    "fundstelle": "S. 14 (nur qualitativ „einige Jahre“)",
+    "status": "schaetzung",
+    "anmerkung": "Spielannahme"
+  }
+]

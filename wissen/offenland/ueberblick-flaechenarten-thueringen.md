@@ -191,6 +191,8 @@ Fast jeder Thüringer Waldbesitz grenzt an Offenland oder schließt es ein: Wald
 - **Kern-Automat:** Die Gehölzdeckung wächst ohne Nutzung jedes Jahr um einen Betrag, der vom Standort abhängt; abgeleitet wird er aus den Zeiträumen der Übergangstabelle (Schlehe rückt am Rand 0,3–1 m je Jahr vor). Nutzung setzt die Deckung zurück. Der Artenwert fällt mit den Brachejahren und der Gehölzdeckung.
 - **Startwerte für Szenarien:** Anteile je Naturraum aus der OBK; die Geometrien sind unter CC BY 4.0 nutzbar.
 
+**Zeigerarten.** Welche Tiere und Pflanzen den Zustand jeder Flächenart anzeigen, mit Bedingungen für Vorkommen und Verschwinden, steht in `../arten/zeigerarten-flaechenarten-simulation.md` und den dort genannten Gruppeneinträgen (Stand 21.12.2026).
+
 ## Offene Fragen
 
 - Thüringer Flächen und Erhaltungszustände je Offenland-Lebensraumtyp (Landesbeitrag zum FFH-Bericht).
