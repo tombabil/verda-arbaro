@@ -23,7 +23,7 @@ Wichtigste Befunde:
   - Öffentlich-rechtliche Wissenssendungen behandeln Waldumbau, Borkenkäfer und Rewilding regelmäßig, aber nur in Einzelfolgen. Dazu gehören Bayern 2 „Radiowissen“, SWR Kultur „Das Wissen“ und Deutschlandfunk Kultur „Zeitfragen“.
   - Eine eigene öffentlich-rechtliche Reihe zu Dauerwald oder Rewilding wurde nicht gefunden.
   - Jagd-Podcasts gibt es viele. Sie sind fast durchweg Meinungs- und Praxisangebote der Jägerschaft.
-- **Untertitel:** In sechs von sieben stichprobenhaft geprüften Videos lagen Untertitelspuren vor, meist automatisch erzeugt. Im Browser lassen sie sich ohne Zusatzsoftware über „Transkript anzeigen“ lesen. Ein direktes Herunterladen der Untertitel-Dateien gelang nicht. Ein automatisierter Massenabruf widerspräche den YouTube-Nutzungsbedingungen. Stand 21.12.2026: 205 Videos und Folgen sind inhaltlich ausgewertet, 61 in einer ersten, 66 in einer zweiten und 78 in einer dritten Runde; die dritte Runde kam ganz ohne YouTube aus und stützt sich auf Podcast-Feeds und veröffentlichte Transkriptionen (Abschnitt „Stand der Transkript-Auswertung“ und Einträge `medien/praxisstimmen-*.md`).
+- **Untertitel:** In sechs von sieben stichprobenhaft geprüften Videos lagen Untertitelspuren vor, meist automatisch erzeugt. Im Browser lassen sie sich ohne Zusatzsoftware über „Transkript anzeigen“ lesen. Ein direktes Herunterladen der Untertitel-Dateien gelang nicht. Ein automatisierter Massenabruf widerspräche den YouTube-Nutzungsbedingungen. Stand 21.12.2026: 250 Videos und Folgen sind inhaltlich ausgewertet, 61 in einer ersten, 66 in einer zweiten, 78 in einer dritten und 45 in einer vierten Runde; die dritte Runde kam ganz ohne YouTube aus und stützt sich auf Podcast-Feeds und veröffentlichte Transkriptionen, die vierte holte in Runde 2 ausgewählte YouTube-Videos nach (Abschnitt „Stand der Transkript-Auswertung“ und Einträge `medien/praxisstimmen-*.md`).
 
 ## Grundlagen: Vorgehen, Begriffe, Bewertungsmaßstab
 
@@ -550,6 +550,31 @@ Auf Wunsch des Projektverantwortlichen wurde die Auswertung um 78 Podcastfolgen 
   - Waldbau und Waldschutz stützen sich weiter stark auf die bayerische LWF.
   - Mehrere Folgen zu CO2 und Geldanlage sind Selbstdarstellungen von Anbietern.
 
+### Ergänzung Runde 4 (21.12.2026)
+
+Auf Wunsch des Projektverantwortlichen wurden die 55 Videos nachgeholt, die in Runde 2 ausgewählt, wegen der damaligen Abrufsperre der Plattform aber nicht beschafft worden waren. Keines davon war schon ausgewertet. Die Abrufe liefen einzeln und mit mehreren Minuten Abstand.
+
+- **Beschaffung:** Für 45 Videos wurde die Untertitelspur der Plattform abgerufen (10 vom Kanal hochgeladen, 35 automatisch erzeugt), abgerufen am 21.12.2026. Zweimal hatte ein Video keine Untertitelspur, und die Plattform verweigerte das Laden der Tonspur (HTTP-Fehler 403): „Dramatische Schäden: Ist der Wald noch zu retten?“ (NDR, Panorama 3) und „Der Wald-Manager des Fürsten“. Nach dem ersten Mal ruhte die Beschaffung 30 Minuten und lief dann mit längeren Pausen weiter; nach dem zweiten Mal wurde sie beendet. Deshalb fehlen außer diesen beiden acht weitere ausgewählte Videos: alle fünf zum Wasserrückhalt im Wald (zwei Vorträge der FVA, Forst erklärt, Deutscher Verband für Landschaftspflege, MEIN WALD), dazu BR „Unser Land“ zur Jagd durch Waldbesitzer, ein FNR-Film zur 3D-Forsteinrichtung und ein Video der Familienbetriebe Land und Forst zur CO2-Honorierung.
+- **Dubletten:** Zwei der 45 Videos decken sich mit schon ausgewerteten Beiträgen. Der Luchsfilm der Universität Göttingen ist derselbe Film wie der des BUND Thüringen aus Runde 2. Das Waldbund-Video mit Kai Fischer ist dieselbe Aufnahme wie eine Podcastfolge aus Runde 3. Beide haben einen Steckbrief mit Hinweis auf die Doppelung, werden in den Einträgen aber nicht doppelt gezählt. Inhaltlich neu sind damit 43 Beiträge.
+- **Kanäle:** 26 Kanäle, neu unter anderem Nationalpark Harz, Universität Göttingen, MLR Baden-Württemberg, NDR („Die Nordreportage“, „Panorama 3“ nur ausgewählt), BR24, SWR Landesschau Baden-Württemberg, MEIN WALD (Zweitkanal der Waldbesitzervereinigung Neuburg-Schrobenhausen, so im Video der Vereinigung genannt), Waldbesitzervereinigung Neuburg-Schrobenhausen, Waldtrainer_BB (Brandenburg), Stiftung Baukultur Thüringen, geoventures, Waldbund, Jedes Level, DanielEbertTV, Gemeinde Niedernberg, agropictures, MrBaumfäller, Peter Maier, Wild auf Wald und Franz Josef.
+- **Berichtigung der Untertitel-Angaben oben:** Das Video „Fällung eines Baumes mit der Sicherheitsfälltechnik“ (Bayerische Staatsforsten) hat eine vom Kanal hochgeladene deutsche Spur.
+- **Verteilung nach Thema:**
+
+| Themenblock | Videos | Eintrag |
+|---|---|---|
+| Luchs (Thüringen, Harz, Baden-Württemberg) | 4 (davon 1 Dublette) | ergänzt: `medien/praxisstimmen-wolf-luchs.md` |
+| Borkenkäfer, Nationalpark Harz, Käfersuche, Thüringer Wald | 9 | ergänzt: `medien/praxisstimmen-borkenkaefer-waldschutz.md` |
+| Holzernte-Technik (Harvester, Seilkran, Rückepferd, Fälltechnik), Holzverkauf, Sortierung und Planung einer Holzernte | 17 | ergänzt: `medien/praxisstimmen-forstunternehmer-holzernte.md` |
+| Holzmarkt, Waldkauf und Waldwert, laufende Kosten, Geldanlage, Forstbetriebsgemeinschaften | 15 (davon 1 Dublette) | ergänzt: `medien/praxisstimmen-holzmarkt-waldbesitz.md` |
+
+- **Faktencheck:** Die neuen Behauptungen sind in den Einträgen als „noch nicht geprüft“ vermerkt, soweit nicht dieselbe Behauptung schon in einem Teil `medien/praxisbehauptungen-im-faktencheck*.md` geprüft ist. Die Bilanz unten umfasst nur die Runden 1–3.
+- **Verbleibende Schieflagen:**
+  - Wasserrückhalt im Wald ist durch den Abbruch ganz ausgefallen.
+  - Zum Luchs sprechen nur Projektträger und ein Landesjagdverband, der unter Bedingungen mitmacht; eine unabhängige luchskritische Stimme aus Thüringen fehlt weiter.
+  - ThüringenForst spricht in keinem der neuen Videos selbst; Thüringer Stimmen kommen nur von einem Waldbesitzerverband in einer Gesprächsrunde und von einer kleinen Forstbetriebsgemeinschaft.
+  - Holzverkauf und Sortierung stützen sich auf eine bayerische Waldbesitzervereinigung; Sägewerke und Holzkäufer sprechen nur am Rand.
+  - Zwei Videos stammen aus dem Umfeld eines Netzwerks für Wald- und Grundstücksinvestoren (Waldbund); ihre Interessenlage ist in den Steckbriefen und im Eintrag benannt.
+
 ### Stand des Faktenchecks (21.12.2026, alle drei Runden)
 
 Die Behauptungen aus den Einträgen `praxisstimmen-*.md` sind in drei Runden gegen Fachliteratur, amtliche Statistik und Gesetzestexte geprüft worden (Haupteintrag `medien/praxisbehauptungen-im-faktencheck.md` mit Methode, Bilanz, ergiebigsten Fällen und Restliste; dazu 18 Teile).
@@ -612,7 +637,7 @@ Aus dieser Übersicht werden keine Kennzahlen abgeleitet. Die Datei `wissen/zahl
 - Nicht geprüft: ob die ANW, der Thüringer Waldbesitzerverband oder das FFK Gotha Videos auf anderen Plattformen oder als Einbettungen auf ihren Websites anbieten.
 - Eine belegte fachliche Einordnung der Thesen von Pierre Ibisch und Lutz Fähser im Vergleich mit Positionen der forstlichen Ressortforschung fehlt noch.
 - Fachlicher Hintergrund und Finanzierung des Betreibers von Leave Curious sind ungeklärt.
-- Inhalte der genannten Videos wurden nicht angesehen oder transkribiert. Die Auswahl der „wertvollsten“ Videos stützt sich auf Titel, Länge, Vortragende und Betreiber, nicht auf eine inhaltliche Prüfung. (Nachtrag 21.12.2026: 205 Videos und Folgen sind inzwischen über ihre Untertitelspuren bzw. Transkriptionen ausgewertet, siehe Abschnitt „Stand der Transkript-Auswertung“. Die übrigen Videos dieser Übersicht sind weiterhin nicht inhaltlich geprüft.)
+- Inhalte der genannten Videos wurden nicht angesehen oder transkribiert. Die Auswahl der „wertvollsten“ Videos stützt sich auf Titel, Länge, Vortragende und Betreiber, nicht auf eine inhaltliche Prüfung. (Nachtrag 21.12.2026: 250 Videos und Folgen sind inzwischen über ihre Untertitelspuren bzw. Transkriptionen ausgewertet, siehe Abschnitt „Stand der Transkript-Auswertung“. Die übrigen Videos dieser Übersicht sind weiterhin nicht inhaltlich geprüft.)
 
 **Prüfvermerk (unabhängige Prüfung, 18.12.2026):** Die schriftlichen Belege (Lübeck-Konzept, B.A.U.M.-Porträt, Karst et al. 2023, Göttinger Pressemitteilungen, Simard et al. 2025, waldwissen.net-Rezension und „Wir über uns“, HNEE-Profil Ibisch, Perlentaucher-Autorenangabe, ÖJV-Website, Teamseite der Waldakademie, YouTube-Nutzungsbedingungen) wurden erneut geöffnet; die Angaben stimmen. Abonnenten- und Videozahlen wurden stichprobenhaft an sieben Kanälen erneut abgelesen (Mossy Earth, Bayerische Staatsforsten, Dauerwald, EinMannimWald, Waldakademie, Wald und Holz NRW, AGDW) und stimmten überein; die übrigen Kanalangaben und alle Videolängen wurden nicht erneut abgerufen. Zu diesem Block gibt es keine Kennzahlen-Datei, weil hier bewusst keine simulationstauglichen Zahlen abgeleitet werden. (Nachtrag 19.12.2026: Inzwischen gibt es `wissen/zahlen/literatur-medien.json`; sie enthält nur Zahlen aus Literaturquellen, keine Medienzahlen.)
 

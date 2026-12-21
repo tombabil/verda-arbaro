@@ -1,0 +1,43 @@
+---
+id: waldverband-steiermark-2026-video-waldmontag-holzmarkt
+titel: „20261109 Waldmontag Holzmarkt“ (Video, Kanal „Waldverband Steiermark“)
+autoren: Kanal „Waldverband Steiermark“ (Sprecher siehe unten)
+jahr: 2026
+art: video
+herausgeber: YouTube
+url: https://www.youtube.com/watch?v=ZIjA0Rlx3EY
+abgerufen: 2026-12-21
+zugang: frei
+lizenz: urheberrechtlich-geschuetzt
+uebernahme: nur-zusammenfassung
+verlaesslichkeit: niedrig
+---
+
+## Angaben
+
+- Kanal: „Waldverband Steiermark“ (https://www.youtube.com/channel/UClMuJSXzfSB1fMu41tKQDUQ).
+- Veröffentlicht: 12.11.2026; Länge: 1:11:20.
+- Ausgewertet: Untertitelspur der Plattform (automatisch erzeugt, Sprache de-orig), abgerufen am 21.12.2026.
+
+## Sprecher und Interessenlage
+
+Aufzeichnung des Online-Formats „Waldmontag“ vom 09.11.2026 (erste Folge der Saison 2026/27), gemeinsam vom Waldverband Steiermark und vom Waldverband Österreich veranstaltet, technisch betreut von der Forstlichen Ausbildungsstätte Pichl. Moderation: Lisa Ertl (Waldverband). Begrüßung durch den Bundesobmann des Waldverbands Österreich, Matthias Kranitzer (Erkennung unsicher). Hauptvortrag: Gert Ebner, Chefredakteur des Holz-Kuriers (Fachzeitung der Holz- und Sägeindustrie, auch Österreichische Forstzeitung), Forstwirt. Fragerunde zusätzlich mit dem Geschäftsführer der Waldverband Steiermark GmbH, Bernd Bönsit bzw. Pointner (Erkennung unsicher; der Name wird im Video unterschiedlich erkannt).
+
+Interessenlage: Der Waldverband ist der Zusammenschluss bäuerlicher Waldbesitzer in Österreich und vermarktet über seine GmbH selbst Rundholz; er will Mitglieder halten und gewinnen (Aufruf, den Waldmontag weiterzuempfehlen, Newsletter, Verbandszeitung). Der Fachjournalist schreibt für ein Blatt, das vor allem von Sägeindustrie, Holzbau und großen Waldbesitzern gelesen wird, und wirbt ausdrücklich um „Verständnis“ der Waldbesitzer für die Lage der Sägewerke. Bezug ist der österreichische, teils der deutsche Markt; Preise sind österreichische Preise vom Herbst 2026. Lager: Waldbesitzerverband/Zusammenschluss (Veranstalter, Fragerunde) und Forst- und Holzwirtschaft (Fachpresse der Holzindustrie, Hauptvortrag).
+
+## Kernaussagen (eigene Worte, Zeitmarken nach Untertitelspur)
+
+- Etwa jeder dritte in Österreich geerntete Kubikmeter lande auf Überseemärkten (im Video genannt). USA, Japan, China, Golfregion und Nordafrika seien Ende 2026 schwer zu beliefern (Zölle, schwacher Yen, Immobilienkrise, gesperrte Seewege); nur Mitteleuropa laufe vergleichsweise gut (7:48–11:48).
+- Die weltweite Nachfrage nach Nadelschnittholz sinke 2026 um 3,5 %, in Nordamerika um 5,5 %; die österreichischen Sägewerke schnitten 2026 etwa 9,1–9,3 statt im Zehnjahresmittel rund 10 Mio. m³ ein, auch weil weniger Rundholz aus Tschechien und Deutschland komme (alle Zahlen im Video genannt) (12:53–15:03).
+- Schadholz und Rundholzpreis liefen gegenläufig: Im Spitzenjahr mit über 100 Mio. m³ Schadholz in Deutschland, Österreich und Tschechien sei der Preis am tiefsten gewesen; mit sinkendem Schadholz stiegen die Preise wieder (im Video genannt) (19:59–20:33).
+- Die Sägewerke hätten 2021/22 außergewöhnlich gut verdient und investiert (Brettsperrholz, Pelletswerke, serielle Holzbaufabriken), seien aber zuletzt bei rund 1 % Ergebnis bzw. in den roten Zahlen; Verkäufe und Insolvenzen veränderten die Branche (im Video genannt) (27:13–31:03; 15:38–16:45).
+- Fichte/Tanne-Blochholz B 2b habe Anfang 2026 in Österreich im Mittel um 135 €/Fm gelegen, so hoch wie nie seit Beginn der Erhebung, im Oktober 2026 noch bei etwa 120–125 €/Fm; die Käufer wollten eher weiter senken. Kiefer liege bei etwa 80 bis knapp 100 €/Fm, seit 2022 rund 30 % höher (alle Preise im Video genannt, österreichische bzw. deutsche Preise, Herbst 2026) (31:03–31:35; 34:20–34:55).
+- Industrieholz werde zunehmend thermisch (Hackgut, Pellets) verwertet, das habe die Preise getrieben; beim Buchenholz in Deutschland gebe es Preisrücknahmen (31:35–33:44).
+- Ausblick: wenig Schnittholznachfrage, keine große Erholung, eher sinkende Schnittholz- und damit Rundholzpreise; die Preise machten aber die Waldbesitzer, die über ihren Einschlag entschieden. Auf zehn Jahre erwartet der Journalist eher steigende Preise, weil Holz in den mehrgeschossigen Bau und in einen möglichen Wiederaufbau der Ukraine gehe (38:14–39:54; 52:25–54:39).
+- Umtriebszeiten der Fichte sänken (früher 120, heute 80–100 Jahre, künftig womöglich Richtung 50, im Video genannt); es werde zugleich mehr Starkholz und mehr schwaches Holz geben (37:07–37:41; 54:39–55:44).
+- Der Verbandsgeschäftsführer rät zu weniger Stammzahl und Vorrat je Hektar, zweischichtigen Beständen und Mischbaumarten zur Risikostreuung; Birke als kostenlose Pionierbaumart stehen lassen. Wer nur selbst einschneidet und online verkaufen will, unterschätze den Aufwand; vor Sonderverkäufen mit dem Marktpartner (Waldverband) sprechen (49:06–50:43; 51:51–52:25; 56:50; 59:35–1:01:17).
+- Verband und Journalist appellieren, nach dem trockenen Sommer die eigenen und benachbarten Wälder zu kontrollieren, Käferbäume schnell aufzuarbeiten und neue Schädlinge zu melden; Schwerpunktbejagung auf Kalamitätsflächen sei sinnvoll (40:25–40:57; 47:29–48:01; 1:07:58–1:09:38).
+
+## Grenzen
+
+Praxis- und Meinungsquelle, kein Beleg. Automatisch erzeugte Untertitel enthalten Erkennungsfehler, besonders bei Fachwörtern, Namen und Zahlen; Zahlen aus diesem Video werden nicht als Kennzahl übernommen.
