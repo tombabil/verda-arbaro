@@ -395,17 +395,17 @@
   },
   {
     "id": "vm-freistellung-buche-urwald",
-    "anmerkung": "Am Original geprüft am 20.12.2026: Wert, Spanne und Fundstelle bestätigt (S. 53, Diskussion; Petrovska u. a. geben den Wert nach Trotsiuk u. a. 2012 wieder, also sekundär für die Freistellungsdauer). Höchstes beobachtetes Alter der untersuchten Verjüngung 46 Jahre.",
-    "groesse": "Mittlere Dauer bis zur ersten Freistellung von Buchen im Urwald (zitiert nach Trotsiuk et al. 2012)",
+    "anmerkung": "Am 21.12.2026 an der Originalquelle Trotsiuk u. a. 2012 bestätigt (S. 185, Kap. 3.3): erste Freistellung im Mittel mit 65 Jahren (21–177) bei 4,4 cm BHD, Radialzuwachs davor 0,35 ± 0,26 mm/a. Vorher nur sekundär über petrovska-2022-ueberleben-schatten-buche, S. 53. Gilt nur für überlebende Bäume.",
+    "groesse": "Mittlere Dauer bis zur ersten Freistellung von Buchen im Urwald",
     "wert": 65,
     "spanne": [
       21,
       177
     ],
     "einheit": "Jahre",
-    "geltung": "Karpaten (Buchenurwald)",
-    "quelle": "petrovska-2022-ueberleben-schatten-buche",
-    "fundstelle": "S. 53",
+    "geltung": "Karpaten (Buchenurwald Uholka, vier Flächen zu 0,1 ha; Freistellung in 84 von 116 Jahrringreihen)",
+    "quelle": "trotsiuk-2012-uholka-altersstruktur-stoerung",
+    "fundstelle": "S. 185, Kap. 3.3",
     "status": "belegt"
   },
   {

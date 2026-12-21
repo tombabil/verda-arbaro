@@ -25,7 +25,7 @@ Methodenvergleich in denselben buchenreichen Mischwäldern des Őrség: LAI-2000
 
 - Auf 30 × 30 m: DIFN im Mittel 2,75 %, Densiometer-Kronenöffnung 10,91 %, modelliertes PACL 14,2 % (in 1,3 m und 0,5 m Höhe praktisch gleich) – für dieselben Flächen (S. 84, Tab. 1).
 - Die Autoren halten DIFN für den absoluten Lichtwert für geeignet (nahe an direkten Messungen); Modell und Densiometer überschätzen und taugen eher für Vergleiche; tRAYci hängt stark von der angenommenen Blattflächendichte ab (S. 86–87).
-- Zitierte Werte: unter geschlossenem Laub- und Nadelwald meist unter 6 % relatives Licht (Constabel und Lieffers 1996, Emborg 1998, Messier u. a. 1998); in ungarischen Buchenwäldern aus Hemisphärenfotos unter geschlossenem Dach unter 10 %, in Lücken 10–36 % (S. 86).
+- Zitierte Werte: unter geschlossenem Laub- und Nadelwald meist unter 6 % relatives Licht (Constabel und Lieffers 1996, Emborg 1998, Messier u. a. 1998; Emborg hat mit Sensoren in geschlossenen Buchenphasen tatsächlich 1,5–1,7 % gemessen, siehe emborg-1998-licht-verjuengung-naturwald); in ungarischen Buchenwäldern aus Hemisphärenfotos unter geschlossenem Dach unter 10 %, in Lücken 10–36 % (S. 86).
 - Die Variationskoeffizienten (Heterogenität) korrelieren zwischen den Methoden besser als die Mittelwerte (S. 84–85).
 
 ## Geltungsbereich

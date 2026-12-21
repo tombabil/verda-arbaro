@@ -2,9 +2,9 @@
 titel: Gleichgewichtskurve und Gleichgewichtsvorrat im Plenterwald
 thema: waldbau
 status: umstritten
-stand: 2026-12-18
+stand: 2026-12-21
 geltung: Mitteleuropa (Schweiz, Schwarzwald, Thüringen)
-quellen: [hessenmoeller-2018-buchenplenterwald-thueringen, zingg-2011-warum-plentern, lenk-kenk-2007-wachstum-plenterwald, lenk-kenk-2007-sorten-risiken-plenterwald, droessler-2025-bergahorn-thueringen, schall-2018-bewirtschaftung-biodiversitaet-buche, fritzlar-biehl-2006-buchenplenterwald-hainich, forstbw-2014-richtlinie-waldentwicklungstypen]
+quellen: [hessenmoeller-2018-buchenplenterwald-thueringen, zingg-2011-warum-plentern, lenk-kenk-2007-wachstum-plenterwald, lenk-kenk-2007-sorten-risiken-plenterwald, droessler-2025-bergahorn-thueringen, schall-2018-bewirtschaftung-biodiversitaet-buche, fritzlar-biehl-2006-buchenplenterwald-hainich, forstbw-2014-richtlinie-waldentwicklungstypen, schuetz-2002-silvicultural-tools, schuetz-2006-buchenplenterwald-gleichgewicht, brang-2014-close-to-nature-climate, rautio-2025-continuous-cover-boreal]
 ---
 
 # Gleichgewichtskurve und Gleichgewichtsvorrat im Plenterwald
@@ -30,6 +30,8 @@ Ein Plenterwald ist ein Wald, in dem Bäume aller Größen auf kleiner Fläche n
 - Nach 40–90 Jahren war auf den Flächen so viel Holz geerntet worden, wie im Mittel als Vorrat stand; auf guten Standorten mehr als das Doppelte [ebd.].
 - Dürsrüti als Warnbeispiel für Überbevorratung: Das Reservat hatte 1914 rund 900 m³/ha, die Versuchsfläche erreichte diesen Wert bis in die 1970er-Jahre; danach brach der Vorrat ein (2004: 240 bzw. 380 m³/ha), Struktur und Verjüngung gingen verloren [zingg-2011-warum-plentern, Abschnitt "Plentern heisst Holz nutzen"].
 - Ohne Nutzung wächst ein Plenterwald auf gutem Standort in 20–50 Jahren aus seiner Struktur heraus [ebd.].
+- Schütz: Im klassischen Tannen-Fichten-Plenterwald bricht der Durchmesserzuwachs ein, wenn über einem Baum mehr als 27–33 m² Grundfläche stehen; das Gleichgewicht liegt je nach Standort bei 350–500 m³/ha, im Jura bei 400 und im Emmental bei 500 m³/ha [schuetz-2002-silvicultural-tools, S. 333–334]. Brang und Mitautoren nennen für mitteleuropäische Plenterwälder oft 400 m³/ha, möglich seien auch 300 m³/ha [brang-2014-close-to-nature-climate, S. 498].
+- Nordeuropa (Fichte): Der Zuwachs steigt mit dem Vorrat bis etwa 300 m³/ha; der Einwuchs über 8–10 cm liegt bei etwa 10 Bäumen je ha und Jahr und zeigt unter 300 m³/ha keinen Dichteeffekt [rautio-2025-continuous-cover-boreal, Kap. 4, S. 79].
 
 ### Schwarzwald (FVA-Versuchsflächen, Tanne/Fichte)
 
@@ -56,6 +58,7 @@ Zieltabelle nach Hessenmöller und Mitautoren [hessenmoeller-2018-buchenplenterw
 
 - Die Autoren nennen damit Zielvorräte zwischen 296 und 388 m³/ha (Abstract) bzw. 296–377 m³/ha (Tab. 1); die Zahl 388 im Abstract findet sich in der Tabelle nicht [hessenmoeller-2018-buchenplenterwald-thueringen, S. 668 und S. 673].
 - Zum Vergleich in derselben Quelle: Gerold und Biehl (1992) empfahlen 180–360 m³/ha bei Zieldurchmessern über 80 cm; Schütz (2006) 306 m³/ha bei 22 m²/ha Grundfläche und 7,4 m³/ha/Jahr Zuwachs [hessenmoeller-2018-buchenplenterwald-thueringen, S. 673, 676].
+- Schütz (2002) nennt für reine Buchenplenterwälder ein rechnerisches Gleichgewicht von 250 m³/ha; über 15 m² überschirmender Grundfläche wird der Zuwachs junger Buchen drastisch gebremst, bei 27 m² hört er auf (Thüringer Buchenplenterwald) [schuetz-2002-silvicultural-tools, S. 334, Abb. 2]. Das passt zu den 253 m³/ha Schaftholz bei 22 m²/ha in Schütz (2006) [schuetz-2006-buchenplenterwald-gleichgewicht, S. 98]; die bei Hessenmöller zitierten 306 m³/ha schließen die Äste ein.
 - Praxisangabe für den Hainich (nach Fritzlar und Biehl 2006): Zielvorrat etwa 300–350 m³/ha, Eingriff alle 5 Jahre mit etwa 50 m³/ha (10–15 % des Vorrats) [schall-2018-bewirtschaftung-biodiversitaet-buche, Materials and Methods].
 - Drößler (FFK Gotha) hält 250–350 Vfm/ha für eher optimal [droessler-2025-bergahorn-thueringen, Abschnitt "Bestandesgeschichte"].
 - **Thüringer Behandlungsrichtlinie für Buchen- und Buchenmischbestände (30.05.2000), wiedergegeben bei Fritzlar und Biehl (Richtlinie selbst nicht gelesen):** Zielvorrat nach Oberhöhe bis 26 m 180–240, 26–32 m 240–300, 32–38 m 300–360 Vfm/ha; mit steigendem Edellaubholzanteil niedriger. Zielverteilung Schwachholz (7–24,9 cm) 60–70 % der Stämme und 10–15 % des Vorrats, Mittelholz (25–49,9 cm) 20–30 % und 40–45 %, Starkholz (ab 50 cm) 5–10 % und 45–50 %. Nutzungsanteile im Optimalgefüge bei Oberhöhenbonität 36: 5 / 20 / 75 %. Vergleichswerte in derselben Broschüre: TU Dresden für Langula 300–360 Vfm/ha nach dem Hieb, Schütz 305 Vfm/ha, ältere Autoren 200–250 Vfm/ha. In den meisten Plenterwäldern seien die Zielvorräte überschritten [fritzlar-biehl-2006-buchenplenterwald-hainich, S. 24–25].
@@ -64,8 +67,8 @@ Zieltabelle nach Hessenmöller und Mitautoren [hessenmoeller-2018-buchenplenterw
 
 ## Streitpunkte
 
-- **Höhe des Gleichgewichtsvorrats im Buchenplenterwald:** Die Empfehlungen reichen von 180–360 m³/ha (Gerold und Biehl 1992, zitiert) über 250–350 Vfm/ha [droessler-2025-bergahorn-thueringen, Abschnitt "Bestandesgeschichte"], 180–360 Vfm/ha nach Oberhöhe (Thüringer Richtlinie 2000) [fritzlar-biehl-2006-buchenplenterwald-hainich, S. 24], 250–400 Vfm/ha (ForstBW 2014) [forstbw-2014-richtlinie-waldentwicklungstypen, S. 21] und 300–350 m³/ha [schall-2018-bewirtschaftung-biodiversitaet-buche, Materials and Methods] bis 296–377 m³/ha [hessenmoeller-2018-buchenplenterwald-thueringen, Tab. 1]. Hessenmöller und Mitautoren kritisieren, dass ältere Werte auf nur drei 1-ha-Flächen und Expertenschätzung beruhen [hessenmoeller-2018-buchenplenterwald-thueringen, S. 669].
-- **Ist der Zuwachs vorratsunabhängig?** Zingg berichtet, der Zuwachs sei über eine weite Spanne weitgehend unabhängig vom Vorrat [zingg-2011-warum-plentern, Abschnitt "Plentern heisst Holz nutzen"]. Lenk und Kenk schränken ein: das gelte nur für Bestände im Gleichgewicht; starke Eingriffe senken den Zuwachs [lenk-kenk-2007-wachstum-plenterwald, Online-Fassung, Beispiel Plw 15/2].
+- **Höhe des Gleichgewichtsvorrats im Buchenplenterwald:** Die Empfehlungen reichen von 180–360 m³/ha (Gerold und Biehl 1992, zitiert) über 250–350 Vfm/ha [droessler-2025-bergahorn-thueringen, Abschnitt "Bestandesgeschichte"], 180–360 Vfm/ha nach Oberhöhe (Thüringer Richtlinie 2000) [fritzlar-biehl-2006-buchenplenterwald-hainich, S. 24], 250–400 Vfm/ha (ForstBW 2014) [forstbw-2014-richtlinie-waldentwicklungstypen, S. 21] und 300–350 m³/ha [schall-2018-bewirtschaftung-biodiversitaet-buche, Materials and Methods] bis 296–377 m³/ha [hessenmoeller-2018-buchenplenterwald-thueringen, Tab. 1]. Am unteren Ende steht Schütz mit 250 m³/ha [schuetz-2002-silvicultural-tools, S. 334]. Hessenmöller und Mitautoren kritisieren, dass ältere Werte auf nur drei 1-ha-Flächen und Expertenschätzung beruhen [hessenmoeller-2018-buchenplenterwald-thueringen, S. 669].
+- **Ist der Zuwachs vorratsunabhängig?** Zingg berichtet, der Zuwachs sei über eine weite Spanne weitgehend unabhängig vom Vorrat [zingg-2011-warum-plentern, Abschnitt "Plentern heisst Holz nutzen"]. Lenk und Kenk schränken ein: das gelte nur für Bestände im Gleichgewicht; starke Eingriffe senken den Zuwachs [lenk-kenk-2007-wachstum-plenterwald, Online-Fassung, Beispiel Plw 15/2]. In Nordeuropa wuchsen Plenterbestände nach Eingriffen, die unter 50 m³/ha übrig ließen, mit weniger als der Hälfte der Standortleistung [rautio-2025-continuous-cover-boreal, Kap. 4, S. 82].
 - **Ist die Exponentialkurve überhaupt die richtige Form?** Hessenmöller und Mitautoren halten die Annahme eines in allen Durchmesserklassen gleichen Zuwachses für falsch; der Zuwachs hat ein Maximum bei 50–60 cm BHD [hessenmoeller-2018-buchenplenterwald-thueringen, S. 674, 677]. An der fallenden Grundform der Stammzahl-Durchmesser-Verteilung halten sie trotz aller Abweichungen fest [ebd., S. 676].
 - **Gleichgewicht ist ein Steuerungsziel, kein Naturzustand.** Zingg betont "naturnah heißt nicht natürlich" [zingg-2011-warum-plentern, Abschnittsüberschrift]; Hessenmöller und Mitautoren nennen Plenterung ein "un-natürliches", intensiv gesteuertes System [hessenmoeller-2018-buchenplenterwald-thueringen, S. 670, 678].
 
@@ -83,6 +86,6 @@ Zieltabelle nach Hessenmöller und Mitautoren [hessenmoeller-2018-buchenplenterw
 
 ## Offene Fragen
 
-- Originaldaten der WSL (Zingg, Frutig, Bürgi, Lemm, Erni und Bachofen 2009, Schweiz. Z. Forstwes. 160(6): 162–174, zitiert in zingg-2011-warum-plentern) und Schütz (2006, Ann. For. Sci. 63) konnten nicht selbst gelesen werden (Bot-Sperren der Server); Zahlen aus Schütz 2006 stammen hier nur aus Zitaten bei Hessenmöller und Mitautoren.
+- Originaldaten der WSL (Zingg, Frutig, Bürgi, Lemm, Erni und Bachofen 2009, Schweiz. Z. Forstwes. 160(6): 162–174, zitiert in zingg-2011-warum-plentern) konnten nicht selbst gelesen werden (Bot-Sperren der Server). Schütz (2006) liegt inzwischen als Steckbrief schuetz-2006-buchenplenterwald-gleichgewicht vor; dazu ist Schütz (2002) gelesen (oben eingearbeitet).
 - Exponentialparameter (q-Wert) für Schweizer und Schwarzwälder Flächen liegen in den gelesenen Quellen nicht als Zahl vor.
 - Bayerischer Wald: Eine Abbildungsunterschrift in LWF Wissen 76 nennt eine Fichten-Tannen-Buchen-Plenterwald-Versuchsfläche Bodenmais 130 mit Zuwachseinbruch der Fichte seit den 1980er-Jahren; Vorrats- und Zuwachszahlen wurden nicht gefunden und nicht ausgewertet.

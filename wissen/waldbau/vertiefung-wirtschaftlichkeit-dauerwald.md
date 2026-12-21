@@ -2,9 +2,9 @@
 titel: Wirtschaftlichkeit von Dauerwald und Plenterwald im Vergleich zum Altersklassenwald
 thema: waldbau
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-21
 geltung: Mitteleuropa (Deutschland, Schweiz)
-quellen: [hessenmoeller-2018-buchenplenterwald-thueringen, knoke-2010-dauerwald-oekonomie, lenk-kenk-2007-sorten-risiken-plenterwald, lenk-kenk-2007-wachstum-plenterwald, zingg-2011-warum-plentern]
+quellen: [hessenmoeller-2018-buchenplenterwald-thueringen, knoke-2010-dauerwald-oekonomie, lenk-kenk-2007-sorten-risiken-plenterwald, lenk-kenk-2007-wachstum-plenterwald, zingg-2011-warum-plentern, hanewinkel-2002-comparative-economic, rautio-2025-continuous-cover-boreal, brang-2014-close-to-nature-climate]
 ---
 
 # Wirtschaftlichkeit von Dauerwald und Plenterwald im Vergleich zum Altersklassenwald
@@ -27,6 +27,7 @@ Dauerwald (Wald ohne Kahlschlag, mit stets geschlossener Bestockung und Einzelba
 - Begründung der Autoren: längere Verjüngungs- und Jugendphase und viele schwache, langsam wachsende Bäume [hessenmoeller-2018-buchenplenterwald-thueringen, S. 677–678].
 - Schwarzwälder Tannen-Fichten-Plenterwälder: etwa 11 Vfm/ha/Jahr (1950–2001) [lenk-kenk-2007-wachstum-plenterwald, Online-Fassung, Teil Vorrat und Zuwachs]. Ein Vergleichswert für benachbarten Altersklassenwald wird dort nicht genannt.
 - Schweiz: Plenterung liefert nach Zingg langfristig etwa gleich viel Holz wie andere Verfahren [zingg-2011-warum-plentern, Vorspann]; eine Zahl für den Vergleich nennt die Online-Fassung nicht.
+- Nordeuropa (Fichte): Veröffentlichte Vergleiche widersprechen sich, der Trend geht zu schnellerem Wachstum im Altersklassenwald; ein finnischer Modellvergleich ergab etwa 15 % höheren mittleren Zuwachs bei Kahlschlagwirtschaft. Der Zuwachs im Plenterwald steigt mit dem Vorrat bis etwa 300 m³/ha. Ein schwedischer Überführungsversuch produzierte etwa ein Drittel weniger Holz als der Kahlschlagbetrieb [rautio-2025-continuous-cover-boreal, Kap. 4, S. 73, 79, 81, 86].
 
 ### Kosten und Erlöse
 
@@ -47,10 +48,20 @@ Dauerwald (Wald ohne Kahlschlag, mit stets geschlossener Bestockung und Einzelba
 - Knoke: Viele Eingriffe verteilen den Holzanfall über die Zeit und federn Holzpreisschwankungen ab; Stabilität erlaube marktangepassten Verkauf und steigere Ertragswerte bei Fichte um etwa 25 %, bei Buche um etwa 35 % (Modellergebnis nach Knoke und Wurm 2006) [knoke-2010-dauerwald-oekonomie, S. 31–32].
 - Thüringen: Im Hainich-Dün gab es nach Hessenmöller und Mitautoren seit etwa 1950 keine großen Störungen in den Plenterwäldern; Sturmschäden 2000 trafen benachbarte Wälder stärker [hessenmoeller-2018-buchenplenterwald-thueringen, S. 670]. Das ist eine Beobachtung ohne statistischen Vergleich.
 
+### Modellvergleich Tanne-Fichte (Hanewinkel 2002)
+
+- Betriebsergebnis (Deckungsbeitrag III) je ha und Jahr: Plenterwald 424,4 € (obere Variante, 400 m³/ha) bzw. 173,3 € (untere Variante, 340 m³/ha); Normalwald 408,5 €, Normalwald mit Risikoannahmen 53,2 €. Nach 2 % Zinsansatz: 47,5 / −33,2 / 20,2 / −140 €/ha [hanewinkel-2002-comparative-economic, Tab. 2, S. 477].
+- Die beiden günstigsten Varianten unterscheiden sich um weniger als 5 %; die Ausgangshypothese höherer Reinerträge im Plenterwald lässt sich nicht halten. Holzqualität und Risiko wiegen schwerer als das Betriebssystem [ebd., S. 478].
+
+### Nordeuropa: Zins als Schlüsselgröße
+
+- Bei Fichte auf Mineralboden ist Dauerwald ab etwa 3 % Zins lohnender, wenn der Standort nicht zu wüchsig ist; unter 3 % eher Altersklassenwald. Schwedische Studien finden Dauerwald meist weniger rentabel, in Norwegen liegt sein Kapitalwert bei 2,5 % Zins bei 90–120 % des Altersklassenwaldes. Entscheidend ist der Ausgangszustand, vor allem die Durchmesserverteilung [rautio-2025-continuous-cover-boreal, Kap. 8, S. 135, 143].
+
 ### Literaturübersicht
 
 - Knoke (2009, zusammengefasst 2010): Keiner von zwölf deutschsprachigen mitteleuropäischen Betriebsvergleichen fand einen finanziellen Nachteil des Dauerwaldes; drei von zwölf englischsprachigen internationalen Studien fanden Nachteile der Überführung [knoke-2010-dauerwald-oekonomie, S. 31].
 - Für den Erfolg einer Überführung sei ein früher Beginn in jungen Beständen entscheidend [knoke-2010-dauerwald-oekonomie, S. 31].
+- Hanewinkel (2002) fasst ältere Vergleiche zusammen: gegenüber Femelwald kleine Unterschiede, gegenüber kurzumtriebigem Altersklassenwald +200 % Betriebsergebnis (Mayer 1968), in einem Vergleich zweier wertholzreicher Plenterbetriebe mit Nachbarbetrieben +500 % (Hanewinkel 2001). Solche Betriebsvergleiche hält er nicht für belastbar, weil kaum zwei Betriebe gleiche Ausgangsbedingungen haben; er schlägt Vergleiche gegen Bestwerte (Benchmarking) vor [hanewinkel-2002-comparative-economic, S. 474–475, 480].
 
 ## Streitpunkte
 
@@ -58,6 +69,7 @@ Dauerwald (Wald ohne Kahlschlag, mit stets geschlossener Bestockung und Einzelba
 - **Erntekosten:** niedriger im Plenterwald [hessenmoeller-2018-buchenplenterwald-thueringen, S. 678, nach Testbetriebsnetz-Zahlen] gegenüber etwas höher im Dauerwald [knoke-2010-dauerwald-oekonomie, S. 32, nach Pausch 2005] und höherer Ernteaufwand im Schweizer Plenterwald [zingg-2011-warum-plentern, Abschnitt "Die Plenterung rechnet sich ökonomisch"]. Bei der Prüfung am 19.12.2026 an allen drei Quellen nachgelesen: Nur Hessenmöller et al. nennen Zahlen, und zwar durchschnittliche Erntekosten je m³ über alle Nutzungen eines Betriebs (2014: 17 gegenüber 21 €/m³, übernommen aus dem BMEL-Testbetriebsnetz). Knoke und Zingg sprechen ohne Zahl vom höheren Aufwand der einzelstammweisen, über die Fläche verteilten Ernte und betonen, dass er durch bessere Sortenstruktur, Wegfall der Pflege und Ernte zur Hiebsreife ausgeglichen werde. Die Aussagen messen also Verschiedenes: Der Durchschnitt je m³ sinkt im Plenterwald, weil dort überwiegend starke Bäume geerntet werden und teure schwache Durchforstungen wegfallen; der Aufwand je Eingriff und bei gleicher Baumdimension kann trotzdem höher sein (eigene Einordnung, in keiner Quelle durchgerechnet). Ein echter Widerspruch in Zahlen besteht nicht, eine Vergleichsrechnung bei gleicher Dimension fehlt aber. Status umstritten; Rechenhinweis in `../widersprueche-aufgeloest.md`.
 - **Wertholz:** Lenk und Kenk finden deutlich mehr Starkholz im Plenterwald, halten aber für möglich, dass ein optimal behandelter Altersklassenwald einen ähnlichen Sortenaufbau erreicht [lenk-kenk-2007-sorten-risiken-plenterwald, Online-Fassung].
 - **Übertragbarkeit:** Hessenmöller und Mitautoren warnen, dass der Markt für starke Buchen klein ist und die Plenterung nicht funktionieren würde, wenn alle Buchenwälder umgestellt würden [hessenmoeller-2018-buchenplenterwald-thueringen, S. 678]. Knoke hält einen deutlich größeren Flächenanteil von Dauerwald für wünschenswert [knoke-2010-dauerwald-oekonomie, S. 32].
+- **Gesamturteil:** Knoke findet in deutschsprachigen Betriebsvergleichen keinen finanziellen Nachteil des Dauerwaldes [knoke-2010-dauerwald-oekonomie, S. 31]. Hanewinkel findet im Modell keinen systematischen Vorteil, nur kleine Unterschiede zwischen den besten Varianten [hanewinkel-2002-comparative-economic, S. 478]. Die nordeuropäische Übersicht macht das Ergebnis vom Zinssatz und vom Ausgangsbestand abhängig [rautio-2025-continuous-cover-boreal, Kap. 8]. Hanewinkel und Lenk und Kenk weisen darauf hin, dass Betriebsvergleiche kaum gleiche Ausgangsbedingungen haben. Offen bleibt, ob Dauerwald gleichwertig oder besser abschneidet.
 - **Quellenlage:** Die positive Gesamtbewertung bei Knoke ist ein kurzer, wertender Übersichtsbeitrag; die zugrunde liegende Literaturanalyse (Knoke 2009) wurde nicht selbst gelesen.
 
 ## Bedeutung für Waldbesitzer
@@ -70,9 +82,10 @@ Dauerwald (Wald ohne Kahlschlag, mit stets geschlossener Bestockung und Einzelba
 
 - Kennzahlen (siehe JSON): Zuwachsabschlag Buchenplenterwald gegenüber Altersklassenwald etwa 30 %; Erntekosten 17 gegenüber 21 €/m³ (Thüringen 2014); Schadholz 1,5–2,0 gegenüber 2,5–3,0 Efm/ha/Jahr (Schwarzwald); Starkholzanteil am Stammholz rund 60 gegenüber rund 20 % (Schwarzwald, Nadelholz).
 - Diese Werte stammen aus unterschiedlichen Regionen und Baumarten; die Simulation sollte sie nicht ungeprüft kombinieren und Unsicherheit als Spanne abbilden.
+- Kein pauschaler Ertragsvorteil des Plenterwaldes: Nach Hanewinkel unterscheiden sich die besten Varianten um weniger als 5 % des Betriebsergebnisses, und das Risiko (Sturm, Käfer) entscheidet mehr als das System (Kennzahlen `betriebsergebnis-plenterwald-modell-sw-de`, `betriebsergebnis-normalwald-modell-sw-de`). Der Kalkulationszins des Spielers sollte den Vergleich sichtbar verschieben.
 
 ## Offene Fragen
 
-- Knoke (2009) "Zur finanziellen Attraktivität von Dauerwaldwirtschaft und Überführung" und Hanewinkel (2002, Forestry) als zentrale Übersichten nicht selbst gelesen.
+- Knoke (2009) "Zur finanziellen Attraktivität von Dauerwaldwirtschaft und Überführung" als zentrale Übersicht nicht selbst gelesen. Hanewinkel (2002) ist gelesen und oben eingearbeitet.
 - Keine frei zugängliche Betriebsrechnung (Deckungsbeitrag je ha und Jahr) für Thüringer Buchenplenterwälder gefunden.
 - Verwaltungs- und Planungskosten im Dauerwald sind laut Knoke kaum untersucht [knoke-2010-dauerwald-oekonomie, S. 32].

@@ -15,7 +15,7 @@ verlaesslichkeit: mittel
 
 ## Wofür die Quelle taugt
 
-Kurze Zusammenschau mehrerer Versuche in lothringischen Buchen-Naturverjüngungen (Haye, Saint-Amond, Graoully): Zuwachs unter Schirm und nach Öffnung, Wirkung der Dichte der Verjüngung, und eine logistische Funktion der jährlichen Sterbewahrscheinlichkeit in Abhängigkeit vom Durchmesserzuwachs. Der Beitrag ist nicht begutachtet; die Sterbefunktion ist ausführlich bei Collet und Le Moguedec 2007 (Forestry 80) veröffentlicht, die hier nicht gelesen werden konnte.
+Kurze Zusammenschau mehrerer Versuche in lothringischen Buchen-Naturverjüngungen (Haye, Saint-Amond, Graoully): Zuwachs unter Schirm und nach Öffnung, Wirkung der Dichte der Verjüngung, und eine logistische Funktion der jährlichen Sterbewahrscheinlichkeit in Abhängigkeit vom Durchmesserzuwachs. Der Beitrag ist nicht begutachtet; die Sterbefunktion ist ausführlich bei Collet und Le Moguedec 2007 (Forestry 80) veröffentlicht; dieser Aufsatz ist inzwischen gelesen (collet-2007-buche-saemlingssterblichkeit-groesse) und bestätigt die Gleichung (logit p = 0,346 − 3,86 · √Zuwachs, dort Abb. 4a, S. 367).
 
 ## Daten und Methode
 
@@ -38,7 +38,7 @@ Buchen-Naturverjüngung (bis 2,4 m) in Nordostfrankreich, Licht 5–100 % PACL.
 ## Grenzen
 
 - Tagungsbeitrag von drei Seiten ohne Begutachtung; Stichprobengrößen der Sterbeanalyse nicht genannt.
-- Die Sterbefunktion beruht auf Pflanzen bei 5–45 % und dann 100 % Licht, nicht auf tiefem Schatten unter 5 %. Collet und Le Moguedec (2007) schreiben laut Zusammenfassung selbst, die Beziehung zwischen Zuwachs und Sterblichkeit sei zwischen Jahren und Konkurrenzstufen instabil.
+- Die Sterbefunktion beruht auf Pflanzen bei 5–45 % und dann 100 % Licht, nicht auf tiefem Schatten unter 5 %. Collet und Le Moguedec (2007) zeigen selbst, dass die Beziehung zwischen Zuwachs und Sterblichkeit zwischen Jahren und Konkurrenzstufen schwankt, und raten von direkter Übernahme in Verjüngungsmodelle ab (collet-2007-buche-saemlingssterblichkeit-groesse). Die Versuchsflächen dort lagen 1997 bei 6–40 % Licht.
 - Die abgeleiteten Sterbewerte sind aus der Gleichung in Abb. 2 gerechnet (Schätzung).
 
 ## Bedeutung für das Spiel

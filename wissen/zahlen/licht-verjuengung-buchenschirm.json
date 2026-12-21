@@ -362,11 +362,11 @@
     "groesse": "Jährliche Sterbewahrscheinlichkeit von Buchen-Naturverjüngung bei 0,18 mm/a Durchmesserzuwachs (Zweijahresmittel)",
     "wert": 0.22,
     "einheit": "1/a",
-    "geltung": "Buchen-Naturverjüngung, Haye (Lothringen), Licht 5–100 %",
-    "quelle": "collet-2006-buche-sterblichkeit-schirm",
-    "fundstelle": "S. 2, Abb. 2a",
-    "status": "schaetzung",
-    "anmerkung": "Aus der in Abb. 2a angegebenen logistischen Gleichung gerechnet. Weitere Stützwerte: 0,05 mm → 0,37; 0,5 mm → 0,08; 1 mm → 0,03; 2 mm → unter 0,01. Beziehung laut Collet und Le Moguedec 2007 zwischen Jahren instabil."
+    "geltung": "Buchen-Naturverjüngung, Haye (Lothringen), gezäunt und gejätet, Licht 1997 6–40 %, ab 2000 Freistand",
+    "quelle": "collet-2007-buche-saemlingssterblichkeit-groesse",
+    "fundstelle": "Abb. 4a, S. 367",
+    "status": "belegt",
+    "anmerkung": "Aus der logistischen Gleichung logit p = 0,346 − 3,86·√ADI2 gerechnet (ADI2 = Durchmesserzuwachs der letzten zwei Jahre, mm/a). Weitere Stützwerte: 0,05 mm → 0,37; 0,5 mm → 0,085; 1 mm → 0,03; 2 mm → 0,006. Am 21.12.2026 an Collet und Le Moguedec 2007 bestätigt; vorher nur aus der Kurzfassung collet-2006-buche-sterblichkeit-schirm (S. 2, Abb. 2a) mit Lichtangabe 5–100 %. Die Autoren zeigen starke Jahresschwankungen und raten von direkter Übernahme in Verjüngungsmodelle ab."
   },
   {
     "id": "lvb-sterbew-buche-durchmesserzuwachs-1mm",
@@ -374,10 +374,10 @@
     "wert": 0.03,
     "einheit": "1/a",
     "geltung": "wie lvb-sterbew-buche-durchmesserzuwachs-018",
-    "quelle": "collet-2006-buche-sterblichkeit-schirm",
-    "fundstelle": "S. 2, Abb. 2a",
-    "status": "schaetzung",
-    "anmerkung": "Aus Gleichung in Abb. 2a gerechnet."
+    "quelle": "collet-2007-buche-saemlingssterblichkeit-groesse",
+    "fundstelle": "Abb. 4a, S. 367",
+    "status": "belegt",
+    "anmerkung": "Aus der Gleichung in Abb. 4a gerechnet (0,0300); gleichlautend in der Kurzfassung collet-2006-buche-sterblichkeit-schirm, Abb. 2a."
   },
   {
     "id": "lvb-hoehentrieb-buche-5isf-wibbecke",
@@ -931,5 +931,107 @@
     "fundstelle": "flächenweise Einwuchswerte 2008–2018 nach G-Klasse (Werte aus dem Auftrag: 3,7 / 10,5)",
     "status": "schaetzung",
     "anmerkung": "Langula-Ableitung G 25 zu G 20: 0,2"
+  },
+  {
+    "id": "lvb-licht-suserup-par-geschlossen",
+    "groesse": "Relatives Licht (PAR, Quantensensoren) in 80 cm Höhe unter geschlossenem Buchen-Naturwald, Mittel der Aufwuchs- und Optimalphasen",
+    "wert": 1.6,
+    "spanne": [
+      1.15,
+      2.53
+    ],
+    "einheit": "%",
+    "bezugsjahr": 1993,
+    "geltung": "Dänemark (Suserup Skov), naturnaher Buchen-Eschen-Wald, belaubt, Juli",
+    "quelle": "emborg-1998-licht-verjuengung-naturwald",
+    "fundstelle": "Tab. 2, S. 86",
+    "status": "belegt",
+    "anmerkung": "Phasenmittel 1,61 / 1,66 / 1,47 %; Spanne = Flächenmittel; kein Einzelsensor über 3 % (Abb. 3). Innovationsphase 8,97 %, Zerfallsphase 7,59 %. Grundfläche je Fläche nicht angegeben."
+  },
+  {
+    "id": "lvb-licht-schwelle-ueberleben-buche-suserup",
+    "groesse": "Lichtschwelle für das Überleben der Buchenverjüngung (darunter keine überlebenden Pflanzen; über 3 % erfolgreiche Verjüngung)",
+    "wert": 2,
+    "einheit": "% (PAR)",
+    "bezugsjahr": 1993,
+    "geltung": "Dänemark (Suserup Skov), naturnaher Buchenwald",
+    "quelle": "emborg-1998-licht-verjuengung-naturwald",
+    "fundstelle": "Abb. 5, S. 90",
+    "status": "belegt",
+    "anmerkung": "2–3 % nur wenige schwache Pflanzen. Aus dem Vergleich von Pflanzendichte und Licht, nicht aus verfolgten Einzelpflanzen. Wagner u. a. 2010 geben Emborg als Überleben bei RLI 1 % wieder (wagner-2010-buchenverjuengung-uebersicht, S. 2175)."
+  },
+  {
+    "id": "lvb-sterberate-buche-jungwuchs-larzac",
+    "groesse": "Jährliche Sterberate junger Buchen (40–600 cm) unter Schwarzkiefernschirm, über den Lichtgradienten",
+    "wert": 0.017,
+    "spanne": [
+      0.011,
+      0.025
+    ],
+    "einheit": "1/a",
+    "geltung": "Südfrankreich (Causse du Larzac), submediterran, Licht aus Hemisphärenfotos",
+    "quelle": "kunstler-2005-buche-flaumeiche-licht-sterblichkeit",
+    "fundstelle": "Tab. 4",
+    "status": "belegt",
+    "anmerkung": "Flaumeiche 0,080. Zehnjähriges Überleben steigt steil zwischen 0 und 5 % Licht und ist darüber fast konstant (Abb. 3d)."
+  },
+  {
+    "id": "lvb-ueberleben-erstes-jahr-buche-krynica",
+    "groesse": "Überleben von Buchenkeimlingen im ersten Jahr, Mittel über vier Flächen und zehn Jahre",
+    "wert": 51,
+    "einheit": "%",
+    "bezugsjahr": 1996,
+    "geltung": "Polnische Karpaten (Krynica), Buchen-Tannenwald, 16–39 m²/ha, etwa 3–15 % Licht (Lux)",
+    "quelle": "szwagrzyk-2001-buche-saemlingsbank-10-jahre",
+    "fundstelle": "Zusammenfassung; Ergebnisse (Überleben)",
+    "status": "belegt",
+    "anmerkung": "Unabhängig vom Licht (r = 0,38); vierjähriges Überleben dagegen lichtabhängig (r = 0,72). Dauerhafte Sämlingsbank nur bei 9 und 15 % Licht, keine bei etwa 3 %."
+  },
+  {
+    "id": "lvb-licht-grundflaeche-koeff-karpaten-mischwald",
+    "groesse": "Koeffizient b in PACL = 97,67·exp(−b·G), Buchen-Tannen-Fichten-Bergmischwald",
+    "wert": 0.0331,
+    "einheit": "je m²/ha",
+    "geltung": "Rumänische Karpaten, ungleichaltrige Mischbestände, Licht an der Triebspitze der höchsten Pflanze je Trupp",
+    "quelle": "stancioiu-2006-verjuengung-licht-karpaten",
+    "fundstelle": "Tab. 5",
+    "status": "umstritten",
+    "anmerkung": "Weit unter den Buchenwerten 0,09–0,146; Lichtwerte durch gezielte Wahl heller Kleinstandorte und Nadelholzanteil angehoben (eigene Deutung). Nicht für reine Buche verwenden."
+  },
+  {
+    "id": "lvb-radialzuwachs-vor-freistellung-uholka",
+    "groesse": "Radialzuwachs junger Buchen vor der ersten Freistellung im Urwald",
+    "wert": 0.35,
+    "einheit": "mm/a",
+    "geltung": "Ukraine (Uholka), Buchenurwald, 49,5 m²/ha",
+    "quelle": "trotsiuk-2012-uholka-altersstruktur-stoerung",
+    "fundstelle": "S. 185, Kap. 3.3",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 0,26 mm/a; erste Freistellung im Mittel mit 65 Jahren (21–177) bei 4,4 cm BHD. Nur überlebende Bäume."
+  },
+  {
+    "id": "lvb-stammzahl-rueckgang-reservate-ch",
+    "groesse": "Rückgang der Stammzahl (ab 4 cm BHD) in Schweizer Buchenreservaten zwischen erster und letzter Inventur",
+    "spanne": [
+      23,
+      53
+    ],
+    "einheit": "%",
+    "geltung": "Schweiz, sechs Buchen-Naturwaldreservate, 23–38 Jahre ohne Nutzung, Grundfläche zugleich +3,5 bis +10,1 m²/ha",
+    "quelle": "heiri-2009-buchenreservate-dynamik",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Eigene Rechnung aus Tab. 2, z. B. Adenberg 853 → 400 je ha (−53 %), Tariche HC 1439 → 1114 (−23 %). Klasse 4–8 cm brach außer im Tannenreservat stark ein (Abb. 3)."
+  },
+  {
+    "id": "lvb-lai-licht-daenemark",
+    "groesse": "Kronen-LAI, bei dem die Buchen-Naturverjüngung in Schirmschlägen ausfiel (entspricht etwa 4 % Licht nach LAI = −0,8914·ln(RLI) + 4,772)",
+    "wert": 3.5,
+    "einheit": "m²/m²",
+    "geltung": "Dänemark, 22 Buchen-Schirmschläge, Verjüngung nach Mast 1989",
+    "quelle": "madsen-larsen-1997-buchenverjuengung-kronendichte",
+    "fundstelle": "Abb. 2",
+    "status": "belegt",
+    "anmerkung": "Verjüngung verschwand bis 1994 nur auf drei Flächen unter geschlossenem Dach (LAI über 3,5; im Text „relatives Licht unter 10 %“, S. 99–102). Nach der Gleichung in Abb. 2 entspricht LAI 3,5 etwa 4 % Licht (eigene Rechnung). Keine Grundfläche angegeben."
   }
 ]

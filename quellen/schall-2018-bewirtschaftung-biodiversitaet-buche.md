@@ -30,3 +30,5 @@ Begutachtete Studie der Biodiversitäts-Exploratorien im Hainich-Dün (Thüringe
 ## Grenzen
 
 Nur ein Landschaftsraum (kalkreiche Buchenwälder). Ungenutzte Flächen liegen enger beieinander und tiefer; Ergebnisse dazu laut Autoren mit Vorsicht zu lesen. Übertragbarkeit auf Lichtbaumarten, Nadelwald und größere Bestände offen (Discussion).
+
+Das Ergänzungsmaterial (Supporting Information, u. a. Tab. S1 mit den Strukturdaten und ihrem Aufnahmejahr) ist weiterhin nicht gelesen; der Haupttext nennt nur die Erhebungsjahre der Artengruppen (2008–2011, Materials and Methods).
