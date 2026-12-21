@@ -30,3 +30,11 @@ Pflichten bei eigener Waldarbeit im versicherten Forstbetrieb: Alleinarbeit, Min
 ## Grenzen
 
 Kopie eines Dritten; spätere Änderungen nach 2017 nicht geprüft.
+
+## Ergänzung 2026-12-21 (Witterung)
+
+- § 5 Abs. 1: Fällarbeiten nur bei Tageslicht und nicht bei Sichtbehinderung oder starkem Wind; bei Glatteis, gefrorenem oder bereiftem Boden nur mit sicherem Stand. Die Erläuterung nennt als Sichtbehinderung Nebel, Regen, Schneetreiben, Rauch und Dämmerungslicht.
+- § 6: Windwurf und Bruchholz – Arbeitsablauf vorher festlegen, Spannungen (u. a. durch Schnee-, Eisdruck, Raureif) zuerst beseitigen; keine Wetterschwelle.
+- § 7 Abs. 1: Bäume besteigen unzulässig bei Sichtbehinderung oder gefahrbringender Witterung (laut Erläuterung u. a. starker Wind, Raureif, Schneebelag, Eisanhang, starker Regen oder Schneefall).
+- Eine Zahl für „starken Wind“ nennt die Vorschrift nicht.
+- Fassung: Die bei der SVLFG selbst abrufbare Ausgabe trägt „vom 1. Januar 2000, Ausgabe 1. Januar 2017“ (Wortlaut der §§ 5–7 gleich, dort S. 7, 10, 11; Erläuterungen heißen „Hinweis“); die hier gelesene Kopie nennt „Stand 1. Januar 1997“. Welche Angabe zum Inkrafttreten zutrifft, ist nicht geklärt.

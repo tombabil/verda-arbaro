@@ -2,7 +2,7 @@
 titel: Beschaffungsliste – Literatur, die dem Projekt noch fehlt
 thema: beschaffungsliste
 status: offen
-stand: 2026-12-21
+stand: 2026-12-22
 geltung: Deutschland, Schwerpunkt Thüringen
 quellen: []
 ---
@@ -15,20 +15,20 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 **Regel.** Die Liste wird nach jeder Recherche fortgeschrieben. Neue Lücken kommen hinzu; beschaffte und ausgewertete Werke werden gestrichen und erhalten einen Quellensteckbrief unter `quellen/`. Inhaltliche offene Fragen stehen weiter in `nachrecherche.md`; hier steht nur, was zu beschaffen ist.
 
-**Stand:** 21.12.2026.
+**Stand:** 22.12.2026.
 
 ## Zählung
 
-**Werke gesamt: 611**, davon 182 mit Vorrang; 222 mit DOI, 71 mit ISBN, 93 mit freier Fassung.
+**Werke gesamt: 631**, davon 190 mit Vorrang; 238 mit DOI, 72 mit ISBN, 96 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
-| Waldbau, Dauerwald und Plenterwald | 32 | 8 |
+| Waldbau, Dauerwald und Plenterwald | 35 | 8 |
 | Wachstum, Ertrag, Standort und Relief | 23 | 1 |
-| Boden, Wasser und Kohlenstoff | 30 | 10 |
-| Störungen: Käfer, Sturm, Dürre, Klima | 33 | 10 |
-| Wild, Jagd, Verbiss und Schäle | 155 | 57 |
-| Wolf, Luchs, Muffelwild und weitere Wildarten | 68 | 23 |
+| Boden, Wasser und Kohlenstoff | 33 | 11 |
+| Störungen: Käfer, Sturm, Dürre, Klima | 37 | 12 |
+| Wild, Jagd, Verbiss und Schäle | 161 | 60 |
+| Wolf, Luchs, Muffelwild und weitere Wildarten | 72 | 25 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 21 | 3 |
 | Arten, Totholz, Naturschutz und Rewilding | 118 | 40 |
 | Recht, Betrieb, Ökonomie und Holzernte | 77 | 10 |
@@ -36,28 +36,28 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 311 |
-| teilweise bestätigt | 217 |
-| unbestätigt | 83 |
+| verifiziert | 326 |
+| teilweise bestätigt | 221 |
+| unbestätigt | 84 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 170 |
-| nur gedruckt | 120 |
-| frei, von Hand abrufbar | 172 |
+| Bezahlschranke | 179 |
+| nur gedruckt | 121 |
+| frei, von Hand abrufbar | 180 |
 | nicht veröffentlicht | 41 |
-| Zugang ungeklärt | 108 |
+| Zugang ungeklärt | 110 |
 
 | Typ | Werke |
 |---|---:|
 | amtlich | 96 |
-| bericht | 63 |
-| buch | 71 |
+| bericht | 66 |
+| buch | 72 |
 | buchkapitel | 20 |
 | datensatz | 13 |
-| dissertation | 16 |
-| sonstiges | 40 |
-| zeitschriftenartikel | 292 |
+| dissertation | 17 |
+| sonstiges | 41 |
+| zeitschriftenartikel | 306 |
 
 ## Legende
 
@@ -157,6 +157,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Projektname und Laufzeit in den Vortragsfolien https://www.nw-fva.de/fileadmin/nwfva/news/aktuelles/pdf/2024_Vortrag_WuWTagung_Fleck.pdf.
   Anmerkung: Titel aus den Vortragsfolien; Erscheinen des Berichts nicht bestätigt.
   Suche: `KliBW-GW Abschlussbericht NW-FVA Grundwasserneubildung Baumartenwahl` · Kennung: `nwfva-2025-klibw-gw-abschlussbericht`
+- **Salmivaara, Aura; Launiainen, Samuli; Perttunen, Jari; Nevalainen, Paavo; Pohjankukka, Jonne; Ala-Ilomäki, Jari; Sirén, Matti; Laurén, Ari; Tuominen, Sakari; Uusitalo, Jori; Pahikkala, Tapio; Heikkonen, Jukka; Finér, Leena (2020):** Towards dynamic forest trafficability prediction using open spatial data, hydrological modelling and sensor technology. *Forestry: An International Journal of Forest Research* 93(5): 662–674.
+  DOI [10.1093/forestry/cpaa010](<https://doi.org/10.1093/forestry/cpaa010>)
+  Hindernis: frei, von Hand abrufbar (Verlagsseite und Universitätsrepositorium (Turku, Luke) hinter Bot-Prüfung; nicht automatisch abrufbar). Wofür: Tagesgenaue Spurtiefenkarte (16-m-Raster) aus hydrologischem Bodenfeuchtemodell, Bestandes- und Geländedaten; Vorlage für die Kopplung Tageswetter → Bodenfeuchte → Befahrbarkeit in der Simulation.
+  Nachweis: verifiziert – Crossref, https://api.crossref.org/works/10.1093/forestry/cpaa010.
+  Suche: `"Towards dynamic forest trafficability prediction" Salmivaara 2020 Forestry` · Kennung: `salmivaara-2020-dynamic-trafficability`
 - **Schulze, G. (1997):** Anweisung für die forstliche Standortserkundung in den Wäldern des Landes Mecklenburg-Vorpommern: SEA 95, Teil A – Standortsformen, Teil B – Praktisches Arbeitsverfahren, Teil C – Forstliche Auswertung und Teil D – Bodenformenkatalog. Landesamt für Forstplanung Mecklenburg-Vorpommern. Malchin: Landesamt für Forstplanung Mecklenburg-Vorpommern.
   DNB <https://d-nb.info/1075469783>
   Hindernis: nur gedruckt (Dienstanweisung, nur in Bibliotheken). Wofür: Definitionen der Nährkraft- und Feuchtestufen des ostdeutschen Standortserkundungsverfahrens.
@@ -213,6 +218,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Suchmaschinen-Treffer auf https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00009607/1948_Heft_10-11.pdf (Text selbst nicht geöffnet).
   Anmerkung: Verfasser laut Suchtreffer „Landforstmeister Demme, Berlin“; Vorname, Titel, Band und Seiten nicht geprüft. Nach dem Suchtreffer: Thüringer Wald 1945 100.000 fm, 1946 145.000 fm aufgearbeitet; bis Ende 1948 rund 2,5 Mio. fm auf etwa 9.500 ha – unbestätigt, nicht verwendet.
   Suche: `Nachrichtenblatt für den Deutschen Pflanzenschutzdienst 1948 Heft 10-11 Demme Forstschutz Thüringer Wald` · Kennung: `demme-1948-forstschutz-sbz-nachrichtenblatt`
+- **Gardiner, Barry (2021):** Wind damage to forests and trees: a review with an emphasis on planted and managed forests. *Journal of Forest Research* 26(4): 248–266.
+  DOI [10.1080/13416979.2021.1940665](<https://doi.org/10.1080/13416979.2021.1940665>) · ISSN 1341-6979 · Fundort <https://doi.org/10.1080/13416979.2021.1940665>
+  Hindernis: frei, von Hand abrufbar (laut OpenAlex frei zugänglich (hybrid, Lizenz CC BY-NC-ND); die Verlagsseite lehnte den automatisierten Abruf ab (HTTP 403), nicht umgangen). Wofür: Übersicht kritischer Windgeschwindigkeiten für Wurf und Bruch und Böen-Schadschwellen (ForestGALES, HWIND) als Tagesschwelle für Sturmschäden je Baumart und Höhe.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1080/13416979.2021.1940665; OpenAlex https://api.openalex.org/works/doi:10.1080/13416979.2021.1940665.
+  Suche: `Gardiner 2021 "Wind damage to forests and trees" Journal of Forest Research 26(4) 248` · Kennung: `gardiner-2021-wind-damage-review`
 - **Gärtner, Sigmund (1987):** Untersuchungen zur Schneebruchgefährdung der Fichtenbestände des Thüringer Waldes in Abhängigkeit vom Standort. Dissertation, Technische Universität Dresden. S. 144, [35] Bl.
   DNB <https://d-nb.info/881330329> · Fundort <https://d-nb.info/881330329>
   Hindernis: nur gedruckt (Dissertation A, TU Dresden 1987, „nicht für den Austausch“; keine Online-Fassung gefunden). Wofür: Primärquelle zum Schneebruch Dezember 1981 im Thüringer Wald: Ablauf (4.–10.12.1981), Schadmenge (5,4 Mio. Efm laut Freise 2005), Gefährdung nach Standort, Höhenlage, Bestand; klärt die Spanne 4–5,4 Mio. im Eintrag ereignis-schneebruch-1980-1981.
@@ -242,6 +252,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – DNB-Katalog IDN 953229467 (https://d-nb.info/953229467); Autoren, Erscheinungsort Erfurt und 99 S. nach der Literaturliste bei Arenhövel et al. 2017 (LWF Wissen 80, S. 86).
   Anmerkung: DNB nennt Gotha, 98 S., Zeitraum 1946–1956 und keine Verfasser; Arenhövel et al. zitieren Schreiber, Elmer, Erlbeck, Erfurt, 99 S., Zeitraum 1946–1954. Gewidmet dem Andenken des thüringischen Oberlandforstmeisters Dr. Ernst Brückner (laut DNB-Titelaufnahme).
   Suche: `"Orkankatastrophe und Borkenkäferkalamität im Thüringer Wald" 1996 Gotha` · Kennung: `schreiber-1996-orkankatastrophe-thueringer-wald`
+- **Stadelmann, Catrin; Grottian, Line; Natkhin, Marco; Sanders, Tanja G. M. (2025):** Improving the predictive capacity of the windthrow risk model ForestGALES with long-term monitoring data – A statistical calibration approach. *Forest Ecology and Management* 576: 122389.
+  DOI [10.1016/j.foreco.2024.122389](<https://doi.org/10.1016/j.foreco.2024.122389>) · ISSN 0378-1127 · Fundort <https://doi.org/10.1016/j.foreco.2024.122389>
+  Hindernis: frei, von Hand abrufbar (laut OpenAlex Open Access unter CC BY (Verlag und OpenAgrar); Verlagsseite lehnte den automatisierten Abruf ab (HTTP 403), das Repositorium OpenAgrar antwortete nicht; nicht umgangen). Wofür: Für Deutschland kalibrierte ForestGALES-Parameter und kritische Windgeschwindigkeiten für Fichte, Buche und Douglasie (Level-II-Daten) als Sturmschwellen im Tagesschritt.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.foreco.2024.122389; OpenAlex https://api.openalex.org/works/doi:10.1016/j.foreco.2024.122389.
+  Suche: `Stadelmann Grottian Natkhin Sanders ForestGALES calibration Forest Ecology and Management 576 122389` · Kennung: `stadelmann-2025-forestgales-kalibrierung`
 - **Wermelinger, Beat (2004):** Ecology and management of the spruce bark beetle Ips typographus—a review of recent research. *Forest Ecology and Management* 202(1–3): 67–82.
   DOI [10.1016/j.foreco.2004.07.018](<https://doi.org/10.1016/j.foreco.2004.07.018>) · ISSN 0378-1127 · Fundort <https://doi.org/10.1016/j.foreco.2004.07.018>
   Hindernis: Bezahlschranke (Elsevier; im Repositorium der WSL (DORA, wsl:2513) nur Metadaten gefunden; eine archivierte Kopie lieferte HTML statt PDF). Wofür: Standardübersicht zu Angriffsschwelle, Ausbreitung, Gegenspielern und Bekämpfung des Buchdruckers; Gegenprüfung von FC-Y01, FC-Y02 und FC-Y14.
@@ -261,6 +276,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: frei, von Hand abrufbar (Verlagsfassung frei (bronze), automatischer Abruf lieferte Cloudflare-Prüfseite). Wofür: Lebenstafeln (Überleben, Reproduktion) für schlechte/mittlere/gute Bedingungen; Matrixmodell des Wildmoduls; Empfehlung gegen Zufütterung.
   Nachweis: verifiziert – https://api.openalex.org/works/W2122002252.
   Suche: `"Population dynamics in wild boar Sus scrofa: ecology, elasticity of growth rate" Bieber Ruf 2005` · Kennung: `bieber-ruf-2005-populationsdynamik-wildschwein`
+- **Brivio, Francesca; Grignolio, Stefano; Brogi, R.; Benazzi, M.; Bertolucci, Cristiano; Apollonio, Marco (2017):** An analysis of intrinsic and extrinsic factors affecting the activity of a nocturnal species: The wild boar. *Mammalian Biology* 84: 73–81.
+  DOI [10.1016/j.mambio.2017.01.007](<https://doi.org/10.1016/j.mambio.2017.01.007>) · ISSN 1616-5047 · Fundort <https://doi.org/10.1016/j.mambio.2017.01.007>
+  Hindernis: Bezahlschranke. Wofür: Telemetrie-Aktivität von Wildschweinen (Italien) gegen Temperatur, Niederschlag, Luftfeuchte, Tageslänge und Mondphase; laut Sekundärzitat mehr Aktivität in hellen Nächten – Gegenposition zu gordigiani-2021-mondlicht-wildschwein; Effektgrößen für den Tageswetter- und Mondfaktor Schwarzwild.
+  Nachweis: verifiziert – Crossref-Metadaten https://api.crossref.org/works/10.1016/j.mambio.2017.01.007.
+  Anmerkung: Vornamen nach Crossref nur als Initialen angegeben; ausgeschrieben nach Mitautorenschaften in anderen gelesenen Arbeiten (Brivio Francesca, Grignolio Stefano, Bertolucci Cristiano, Apollonio Marco); Brogi und Benazzi nur mit Initialen.
+  Suche: `"An analysis of intrinsic and extrinsic factors affecting the activity of a nocturnal species" Brivio 2017` · Kennung: `brivio-2017-aktivitaet-wildschwein-faktoren`
 - **Bödeker, Kai (2025):** Zur Analyse von Waldverjüngungsinventuren und Interpretation ihrer Ergebnisse. Dissertation, Technische Universität München. München.
   URN urn:nbn:de:bvb:91-diss-20250407-1760123-0-4 · DNB <https://d-nb.info/1364238292> · freie Fassung <https://mediatum.ub.tum.de/doc/1760123/1760123.pdf>
   Hindernis: frei, von Hand abrufbar (frei bei mediaTUM; automatischer Abruf durch Bot-Prüfung gesperrt, DNB-Kopie antwortete mit HTTP 429; im Browser von Hand abrufbar). Wofür: Stichprobenumfang, Vertrauensbereiche und Interpretation bayerischer Verjüngungsinventuren sowie Weisergatterauswertung (BioWild) – Fehlerspanne einer eigenen Verbissaufnahme und Mindestzahl von Weisergattern im Spiel.
@@ -293,6 +314,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (Springer, keine freie Fassung gefunden). Wofür: Direkter Vergleich Hundedrückjagd gegen Einzelabschuss bei Damhirsch und Wildschwein: pH, Farbe, Kochverlust, Scherkraft; bisher nur sekundär über Fabijanić et al. 2023.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10344-014-0814-3.
   Suche: `"Effects of the hunting method on meat quality from fallow deer and wild boar" Cifuni 2014` · Kennung: `cifuni-2014-jagdmethode-fleischqualitaet`
+- **Colino-Rabanal, Victor J.; Langen, Tom A.; Peris, Salvador J.; Lizana, Miguel (2018):** Ungulate: vehicle collision rates are associated with the phase of the moon. *Biodiversity and Conservation* 27(3): 681–694.
+  DOI [10.1007/s10531-017-1458-x](<https://doi.org/10.1007/s10531-017-1458-x>) · ISSN 0960-3115 · Fundort <https://doi.org/10.1007/s10531-017-1458-x>
+  Hindernis: Bezahlschranke. Wofür: Mondphase und Wildunfälle mit Reh und Wildschwein (Spanien); Effektgröße Vollmond gegen Neumond für den Wildunfall-Faktor; bisher nur Richtung aus Österreich und Slowenien.
+  Nachweis: verifiziert – Crossref-Metadaten https://api.crossref.org/works/10.1007/s10531-017-1458-x.
+  Suche: `"Ungulate: vehicle collision rates are associated with the phase of the moon" Colino-Rabanal` · Kennung: `colino-rabanal-2018-mond-huftier-verkehrsunfaelle`
 - **Comte, Sébastien; Umhang, Gérald; Raton, Vincent; Raoul, Francis; Giraudoux, Patrick; Combes, Benoît; Boué, Franck (2017):** Echinococcus multilocularis management by fox culling: An inappropriate paradigm. *Preventive Veterinary Medicine* 147: 178–185.
   DOI [10.1016/j.prevetmed.2017.09.010](<https://doi.org/10.1016/j.prevetmed.2017.09.010>) · ISSN 0167-5877
   Hindernis: Bezahlschranke (Verlagsfassung kostenpflichtig; Eintrag im Archiv HAL (hal-01676612) ohne Volltextdatei). Wofür: Experiment in Lothringen: intensive Fuchsbejagung (Strecke je km², Dichteverlauf, Befallsrate Fuchsbandwurm) – Primärbeleg für Kompensation und Wirkungslosigkeit der Bejagung gegen den Fuchsbandwurm; Gegenstück zu Lieury et al. 2015 und König et al. 2019 für die Bestandsgleichung Fuchs.
@@ -533,6 +559,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (Elsevier; HAL-Eintrag hal-03485475 ohne Datei). Wofür: Strecke je Drückjagd in Abhängigkeit von Schützenzahl, Fläche, Datum und Hunden (Frankreich); Gegenbeleg zur Hundewirkung bei Varuzza et al. 2023.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.scitotenv.2019.134251.
   Suche: `"Many, large and early" Vajas 2020 wild boar` · Kennung: `vajas-2020-jagdaufwand-wildschwein`
+- **Vajas, Pablo; Fattebert, Julien; Gamelon, Marlène (2024):** Weather and hunting efficiency: Unraveling the factors impacting wild boar drive hunting. *European Journal of Wildlife Research* 70(6): 104.
+  DOI [10.1007/s10344-024-01858-4](<https://doi.org/10.1007/s10344-024-01858-4>) · ISSN 1612-4642 · Fundort <https://doi.org/10.1007/s10344-024-01858-4>
+  Hindernis: Bezahlschranke. Wofür: Effektgrößen von Regen, Kälte, Frost und Schneefall auf Erfolg und Aufwand von Bewegungsjagden auf Schwarzwild (rund 330.000 Jagdtage, Südfrankreich); laut Zusammenfassung mehr Erfolg bei Frost und Schneefall – Widerspruch zur Dissertation desselben Autors (vajas-2020-diss-jagderfolg-wildschwein) klären.
+  Nachweis: verifiziert – Verlagsseite (Metadaten citation_*) https://link.springer.com/article/10.1007/s10344-024-01858-4; Crossref-Metadaten https://api.crossref.org/works/10.1007/s10344-024-01858-4.
+  Anmerkung: Zusammenfassung auf der Verlagsseite gelesen; Artikelnummer 104.
+  Suche: `"Weather and hunting efficiency: Unraveling the factors impacting wild boar drive hunting"` · Kennung: `vajas-2024-wetter-drueckjagd-wildschwein`
 - **van Beest, Floris M.; Gundersen, Hege; Mathisen, Karen Marie; Milner, Jos M.; Skarpe, Christina (2010):** Long-term browsing impact around diversionary feeding stations for moose in Southern Norway. *Forest Ecology and Management* 259(10): 1900–1911.
   DOI [10.1016/j.foreco.2010.02.002](<https://doi.org/10.1016/j.foreco.2010.02.002>) · ISSN 0378-1127 · Fundort <https://doi.org/10.1016/j.foreco.2010.02.002>
   Hindernis: Bezahlschranke (OpenAlex weist keinen freien Ort aus). Wofür: Primärmessung des Verbissgradienten um Elchfütterungen (Entfernungsklassen, Ausdehnung von 0,2 auf 1 km in 10 Jahren); bisher nur sekundär über Mathisen et al. 2014 und Milner et al. 2014 belegt.
@@ -608,6 +640,16 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.1111/ibi.12223.
   Anmerkung: Online-Erstveröffentlichung Dezember 2014, Heft Januar 2015.
   Suche: `"A review of the impacts of corvids on bird productivity and abundance" Madden 2015` · Kennung: `madden-2015-rabenvoegel-review`
+- **Mysterud, Atle; Bjørnsen, Bjørn Helge; Østbye, Eivind (1997):** Effects of snow depth on food and habitat selection by roe deer Capreolus capreolus along an altitudinal gradient in south-central Norway. *Wildlife Biology* 3(1): 27–33.
+  DOI [10.2981/wlb.1997.004](<https://doi.org/10.2981/wlb.1997.004>) · ISSN 1903-220X · Fundort <https://doi.org/10.2981/wlb.1997.004>
+  Hindernis: frei, von Hand abrufbar (Zeitschrift ist Open Access; die Verlagsplattform (Wiley) verweigerte den automatischen Abruf (HTTP 403).). Wofür: Schneehöhen, ab denen Rehe Nahrung und Einstand wechseln; Grundlage für Schwellen im Tageswetterfaktor Schnee (bisher offen).
+  Nachweis: verifiziert – Crossref-Metadaten https://api.crossref.org/works/10.2981/wlb.1997.004.
+  Suche: `"Effects of snow depth on food and habitat selection by roe deer" Mysterud 1997` · Kennung: `mysterud-1997-reh-schneehoehe`
+- **Pagon, Nives; Grignolio, Stefano; Pipia, Anna; Bongi, Paolo; Bertolucci, Cristiano; Apollonio, Marco (2013):** Seasonal variation of activity patterns in roe deer in a temperate forested area. *Chronobiology International* 30(6): 772–785.
+  DOI [10.3109/07420528.2013.765887](<https://doi.org/10.3109/07420528.2013.765887>) · ISSN 0742-0528 · Fundort <https://doi.org/10.3109/07420528.2013.765887>
+  Hindernis: Bezahlschranke. Wofür: Rehwild-Aktivität (Halsband-Sensoren, Apennin) gegen Temperatur, Niederschlag und Mondphase; Effektgrößen für den Tageswetterfaktor Reh, der bisher nur über Streckendaten (Bayern) belegt ist.
+  Nachweis: verifiziert – Crossref-Metadaten https://api.crossref.org/works/10.3109/07420528.2013.765887.
+  Suche: `"Seasonal variation of activity patterns in roe deer in a temperate forested area" Pagon` · Kennung: `pagon-2013-reh-aktivitaet-jahreszeit`
 - **Panzacchi, Manuela; Cocchi, Roberto; Genovesi, Piero; Bertolino, Sandro (2007):** Population control of coypu Myocastor coypus in Italy compared to eradication in UK: a cost-benefit analysis. *Wildlife Biology* 13(2): 159–171.
   DOI [10.2981/0909-6396(2007)13\[159:PCOCMC\]2.0.CO;2](<https://doi.org/10.2981/0909-6396(2007)13[159:PCOCMC]2.0.CO;2>) · ISSN 0909-6396 · Fundort <https://doi.org/10.2981/0909-6396(2007)13[159:PCOCMC]2.0.CO;2>
   Hindernis: frei, von Hand abrufbar (Verlagsplattform BioOne hinter Bot-Schutz (Incapsula)). Wofür: Kosten je gefangener Nutria und Wirkung dauerhafter Bekämpfung im Vergleich zur Ausrottung in England; Kostenwerte für das Spiel.
@@ -1085,6 +1127,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Literaturverzeichnis Hessenmöller u. a. 2018 (Crossref https://api.crossref.org/works/10.1080/02827581.2018.1453081, CIT0011).
   Anmerkung: Nur als Zitat bei Hessenmöller u. a. 2018 belegt; Jahrgang (vermutlich 45) und Heft nicht bestätigt; nicht in Crossref/DNB.
   Suche: `"Buchen-Plenterwald Keula" Dittmar 1990 "Forst und Holz"` · Kennung: `dittmar-1990-buchen-plenterwald-keula`
+- **Erzeugergemeinschaft für Qualitätsforstpflanzen Süddeutschland e.V. (EZG) (2025):** Tipps zur Pflanzung. (EZG InfoBrief aktuell 2/2025).
+  Hindernis: Zugang ungeklärt (Über die Suche nicht gefunden; Website des Verbands nicht in den Treffern.). Wofür: Praxisregeln der Baumschulseite zu Lagerung, Kühlhaus, Transport und Pflanzwetter; Abgleich mit LWF- und Landesbetriebsangaben.
+  Nachweis: teilweise bestätigt – Literaturhinweis im LWF-Merkblatt 26 (Mai 2026), https://www.lwf.bayern.de/mam/cms04/service/dateien/mb26_voranbau-2026_rz_web_bf.pdf, S. 4.
+  Suche: `EZG InfoBrief aktuell 2/2025 "Tipps zur Pflanzung" ezg-forstpflanzen.de` · Kennung: `ezg-2025-infobrief-tipps-pflanzung`
 - **Halbe, Torben (2017):** Das wahre Leben der Bäume: Ein Buch gegen eingebildeten Umweltschutz. 1. Auflage. Schmallenberg: WOLL Verlag.
   ISBN 978-3-943681-75-8 · DNB <https://d-nb.info/1131580877> · Fundort <https://d-nb.info/1131580877>
   Hindernis: nur gedruckt (Buchhandel; E-Book (ISBN 978-3-943681-79-6) kostenpflichtig). Wofür: Gegenschrift zu populären Waldbüchern.
@@ -1113,6 +1159,16 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/958709769.
   Anmerkung: Vollständiger Titel ergänzt (bisher nur „Das Plenterprinzip“).
   Suche: `"Das Plenterprinzip oder die Überführung des Altersklassenwaldes" Reininger 2000` · Kennung: `reininger-2000-plenterprinzip`
+- **Rohmeder, Ernst (1961):** Zur Frage der Kühlhauslagerung forstlicher Jungpflanzen. *Allgemeine Forstzeitschrift* 16: 463.
+  Hindernis: nur gedruckt (Jahrgang 1961 nicht online gefunden; Bibliothek oder Fernleihe). Wofür: Deutsche Grundlagen zu Temperatur und Dauer der Kühlhauslagerung von Forstpflanzen (Frühjahrsauslieferung); bisher nur tschechische Versuchswerte (pantova-2021-ueberwinterung-pflanzgut) und die Sachsen-Anhalter Kennzeichnungsregel ab drei Wochen.
+  Nachweis: unbestätigt.
+  Anmerkung: Nur als Literaturangabe in einem Suchmaschinenauszug gesehen; Vorname, Heft und Seiten nicht geprüft.
+  Suche: `"Kühlhauslagerung forstlicher Jungpflanzen" Rohmeder 1961 Allgemeine Forstzeitschrift` · Kennung: `rohmeder-1961-kuehlhauslagerung-jungpflanzen`
+- **Ruppert, Ottmar; Rothkegel, Wolfram; Stimm, Bernd (2020):** Qualitätssicherung bei der Kulturbegründung. Bayerische Landesanstalt für Wald und Forstwirtschaft (LWF). Freising. (LWF-Merkblatt Nr. 30).
+  Hindernis: Zugang ungeklärt (Die bekannte Adresse der Fassung 2020 (lwf.bayern.de/mam/cms04/waldschutz/bilder/mb30_kulturbegruendung_2020_bf.pdf) liefert am 21.12.2026 den Fehler 404; die Web-Fassung der Ausgabe 2013 auf waldwissen.net enthält keine Angaben zu Pflanzzeit oder Lagerung.). Wofür: Übernahmeprotokoll, Frische- und Lagerregeln der LWF für Forstpflanzen; Abgleich mit BaySF-Richtlinie und Sachsen-Anhalter Merkblatt.
+  Nachweis: teilweise bestätigt – Literaturhinweis im LWF-Merkblatt 26 (Mai 2026), https://www.lwf.bayern.de/mam/cms04/service/dateien/mb26_voranbau-2026_rz_web_bf.pdf, S. 4; Ausgabe 2013 auf https://www.waldwissen.net/de/waldwirtschaft/waldbau/waldverjuengung/kulturbegruendung-mit-qualitaet.
+  Anmerkung: Autorenschaft nach der waldwissen-Fassung 2013; ob die Fassung 2020 dieselben Autoren hat, ist nicht geprüft.
+  Suche: `LWF Merkblatt 30 "Qualitätssicherung bei der Kulturbegründung" 2020` · Kennung: `lwf-2020-merkblatt-30-kulturbegruendung`
 - **Schwappach, A. (1891):** Denkschrift betreffend die Ergebnisse der in den Jahren 1881–1890 in den Preußischen Staatsforsten ausgeführten Anbauversuche mit fremdländischen Holzarten. *Zeitschrift für Forst- und Jagdwesen* 23: 18–34, 81–102, 148–164.
   Hindernis: nur gedruckt (Jahrgang 1891 in Online-Archiven (Internet Archive) nicht gefunden; Bibliothek oder Fernleihe). Wofür: Erste Bilanz der preußischen Anbauversuche mit fremdländischen Baumarten (Zahl der bewährten Arten).
   Nachweis: teilweise bestätigt – Literaturverzeichnis in Eberswalder Forstliche Schriftenreihe 70 https://forst.brandenburg.de/sixcms/media.php/9/efs_70.pdf.
@@ -1423,6 +1479,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: nur gedruckt (Buch 1985, keine freie Online-Fassung gefunden). Wofür: Standardwerk zur Schneebruchgefährdung (Höhenlage, Exposition, Bestandesmerkmale) und zur Behandlung geschädigter Bestände; Grundlage für Gefährdungsfunktion und Folgeschäden im Ereignismodul Schneebruch; vielfach zitiert (u. a. Nykänen 1997, Müller 2002).
   Nachweis: verifiziert – DNB SRU-Katalog, IDN 860022951 (https://d-nb.info/860022951).
   Suche: `Rottmann 1985 "Schneebruchschäden in Nadelholzbeständen" Sauerländer` · Kennung: `rottmann-1985-schneebruchschaeden-nadelholz`
+- **Sakai, Akira; Larcher, Walter (1987):** Frost Survival of Plants. Berlin, Heidelberg: Springer. (Ecological Studies).
+  DOI [10.1007/978-3-642-71745-1](<https://doi.org/10.1007/978-3-642-71745-1>) · ISBN 978-3-642-71747-5 · ISSN 0070-8356 · Fundort <https://doi.org/10.1007/978-3-642-71745-1>
+  Hindernis: Bezahlschranke (Springer-Buch, Kapitel kostenpflichtig; keine freie Fassung gefunden). Wofür: Kritische Temperaturen (LT50) frisch ausgetriebener Triebe und Nadeln von Fichte, Weißtanne und Douglasie nach dem Austrieb; in den frei gelesenen Quellen nur für Laubbäume belegt (Spätfrostschwelle je Baumart für den Tagesschritt).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/978-3-642-71745-1 (Titel, Autoren, Verlag, Jahr, ISBN, ISSN der Reihe).
+  Suche: `Sakai Larcher 1987 "Frost Survival of Plants" Ecological Studies Springer` · Kennung: `sakai-1987-frost-survival`
 - **Sjöström, Johan; Plathner, Frida Vermina; Granström, Anders (2019):** Wildfire ignition from forestry machines in boreal Sweden. *International Journal of Wildland Fire* 28(9): 666–677.
   DOI [10.1071/WF18229](<https://doi.org/10.1071/WF18229>) · ISSN 1049-8001 · Fundort <https://connectsci.au/wf/article/28/9/666/21476/Wildfire-ignition-from-forestry-machines-in-boreal>
   Hindernis: Bezahlschranke (Volltext beim Verlag nur gegen Gebühr; Zusammenfassung frei). Wofür: Häufigkeit und Ursachen von Bränden, die Forstmaschinen auslösen, als Ersatzgröße für das Brandrisiko von Holzernte bei Trockenheit (Faktencheck FC-K07); prüfen, ob auch Brände der Maschinen selbst behandelt werden.
@@ -1699,6 +1760,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – DNB https://d-nb.info/1000063909.
   Anmerkung: Bisher „Prien, S. (2004): Thüringer Toleranzgrenzen der Schäle“; eine Prien-Veröffentlichung von 2004 war in DNB und Websuche nicht nachweisbar. Ersatzweise das Standardwerk von Prien gewählt (1. Auflage: Prien 1997, Parey, ISBN 978-3-8263-8486-8, DNB 950691011). Ob es Thüringer Toleranzgrenzen enthält, ist nicht geprüft.
   Suche: `"Wildschäden im Wald" Prien Müller 2010 Neumann-Neudamm` · Kennung: `prien-2010-wildschaeden-im-wald`
+- **Reisinger, Felix; Klug, Hermann (2025):** Spatial-temporal analysis of roe deer vehicle collisions in Bavaria. *Journal of Environmental Management* 394: 127507.
+  DOI [10.1016/j.jenvman.2025.127507](<https://doi.org/10.1016/j.jenvman.2025.127507>) · ISSN 0301-4797 · Fundort <https://doi.org/10.1016/j.jenvman.2025.127507>
+  Hindernis: Bezahlschranke. Wofür: Zeit- und Raummuster von Rehwildunfällen in Bayern als nächstgelegene deutsche Vergleichsgröße zu Thüringen (Tageszeit, Jahreszeit, ggf. Wetter).
+  Nachweis: verifiziert – Crossref-Metadaten https://api.crossref.org/works/10.1016/j.jenvman.2025.127507.
+  Anmerkung: Ob Wetter- oder Mondgrößen ausgewertet sind, nicht geprüft.
+  Suche: `"Spatial-temporal analysis of roe deer vehicle collisions in Bavaria"` · Kennung: `reisinger-2025-rehwildunfaelle-bayern`
 - **Roeder, Axel (1970):** Schälschäden des Rotwildes (Cervus elaphus L.) an der Fichte (Picea abies (L.) Karst.): Eine holzbiologische Untersuchung. Dissertation. Göttingen.
   DNB <https://d-nb.info/482071273>
   Hindernis: nur gedruckt (Hochschulschrift 1970, nur in Bibliotheken). Wofür: Fäule nach Schäle an Fichte und daraus folgender Wertverlust.
@@ -1738,6 +1805,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2981/wlb.2003.063.
   Anmerkung: Wildlife Biology ist heute Open Access; ob der Jahrgang 2003 frei zugänglich ist, nicht geprüft.
   Suche: `"Escape movements of family groups of wild boar" Sodeikat Pohlmeyer 2003` · Kennung: `sodeikat-2003-fluchtbewegungen-wildschwein`
+- **Steiner, Wolfgang; Leisch, Friedrich; Hackländer, Klaus (2014):** A review on the temporal pattern of deer–vehicle accidents: Impact of seasonal, diurnal and lunar effects in cervids. *Accident Analysis & Prevention* 66: 168–181.
+  DOI [10.1016/j.aap.2014.01.020](<https://doi.org/10.1016/j.aap.2014.01.020>) · ISSN 0001-4575 · Fundort <https://doi.org/10.1016/j.aap.2014.01.020>
+  Hindernis: Bezahlschranke. Wofür: Übersicht über Jahres-, Tages- und Mondmuster von Wildunfällen mit Hirschartigen; Spannweite der Mondeffekte für den Wildunfall-Faktor.
+  Nachweis: verifiziert – Crossref-Metadaten https://api.crossref.org/works/10.1016/j.aap.2014.01.020.
+  Suche: `"A review on the temporal pattern of deer-vehicle accidents" Steiner 2014` · Kennung: `steiner-2014-wildunfaelle-zeitmuster-review`
 - **Stiftung Warentest (2025):** Hundehalterhaftpflicht (Tarifvergleich, 157 Tarife von 73 Anbietern). *Stiftung Warentest Finanzen*, Heft 10/2025.
   Fundort <https://www.test.de/hundehaftpflicht>
   Hindernis: Bezahlschranke (Testergebnisse auf test.de nur gegen Bezahlung; frei nur die Pressemitteilung vom 17.09.2025 (als Steckbrief stiftung-warentest-2025-hundehaftpflicht-pm ausgewertet)). Wofür: Beitragsspannen der Hundehalter-Haftpflicht nach Hundegröße und Leistungsumfang als Kostenparameter für den Spielerhund; prüfen, ob Jagdeinsatz ausgeschlossen oder über die Jagdhaftpflicht gedeckt ist.
@@ -1892,6 +1964,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Literaturverzeichnis Görner 2011, Beitr. Jagd- u. Wildforsch. 36, S. 518, https://www.zobodat.at/pdf/Beitr-Jagd-Wildforschung_36_0515-0519.pdf.
   Anmerkung: Vornamen nur als Initialen belegt; Verlag nicht ermittelt.
   Suche: `"Maskierte Langfinger auf dem Vormarsch" Michler Köhnemann 2009` · Kennung: `michler-koehnemann-2009-waschbaer-mv`
+- **Morellet, Nicolas; Bonenfant, Christophe; Börger, Luca; Ossi, Federico; Cagnacci, Francesca; Heurich, Marco; Kjellander, Petter; Linnell, John D. C.; Nicoloso, Sandro; Sustr, Pavel; Urbano, Ferdinando; Mysterud, Atle (2013):** Seasonality, weather and climate affect home range size in roe deer across a wide latitudinal gradient within Europe. *Journal of Animal Ecology* 82(6): 1326–1339.
+  DOI [10.1111/1365-2656.12105](<https://doi.org/10.1111/1365-2656.12105>) · ISSN 0021-8790 · Fundort <https://doi.org/10.1111/1365-2656.12105>
+  Hindernis: Bezahlschranke. Wofür: Wirkung von Temperatur, Schnee und Niederschlag auf Streifgebietsgröße des Rehs in europäischen Populationen (u. a. Nationalpark Bayerischer Wald); Schneehöhen-Schwelle für reduzierte Bewegung.
+  Nachweis: verifiziert – Crossref-Metadaten https://api.crossref.org/works/10.1111/1365-2656.12105.
+  Anmerkung: Verlagsseite (Wiley) verweigerte den automatischen Abruf; ob eine freie Fassung existiert, nicht geprüft.
+  Suche: `"Seasonality, weather and climate affect home range size in roe deer" Morellet 2013` · Kennung: `morellet-2013-reh-streifgebiet-wetter-europa`
 - **N. N. (2009):** Elch in Ostthüringen (Arbeitstitel). *Beiträge zur Jagd- und Wildforschung*.
   ISSN 1436-3895
   Hindernis: Zugang ungeklärt. Wofür: Zuwanderung von Elchen nach Thüringen.
@@ -1902,6 +1980,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Zugang ungeklärt (Ob das Heft frei online steht, nicht geprüft). Wofür: Gegenposition zu Michler 2016/2020 (Lager „erheblich invasiv“) mit Fallbelegen.
   Nachweis: teilweise bestätigt – Literaturverzeichnis von Peter u. a. 2024, PMC https://europepmc.org/article/PMC/PMC11024658.
   Suche: `"Warum der gebietsfremde Waschbär naturschutzfachlich eine invasive Art ist" Nehring 2018` · Kennung: `nehring-2018-waschbaer-invasiv`
+- **Pipia, Anna; Ciuti, Simone; Grignolio, Stefano; Luchetti, Sara; Madau, Rossana; Apollonio, Marco (2008):** Influence of sex, season, temperature and reproductive status on daily activity patterns in Sardinian mouflon (Ovis orientalis musimon). *Behaviour* 145(12): 1723–1745.
+  DOI [10.1163/156853908786279628](<https://doi.org/10.1163/156853908786279628>) · ISSN 0005-7959 · Fundort <https://doi.org/10.1163/156853908786279628>
+  Hindernis: Bezahlschranke. Wofür: Temperaturwirkung auf die Tagesaktivität von Muffelwild; bisher keine Wetter- oder Aktivitätskurve für Muffel in der Wissensbasis.
+  Nachweis: verifiziert – Crossref-Metadaten https://api.crossref.org/works/10.1163/156853908786279628.
+  Anmerkung: Autorenreihenfolge nach Literaturangabe in Ensing et al. 2014 (PLoS ONE); Crossref führt die Namen in anderer Reihenfolge.
+  Suche: `"daily activity patterns in Sardinian mouflon" Pipia 2008 Behaviour` · Kennung: `pipia-2008-mufflon-aktivitaet-temperatur`
 - **Salgado, Iván (2018):** Is the raccoon (Procyon lotor) out of control in Europe? *Biodiversity and Conservation* 27(9): 2243–2256.
   DOI [10.1007/s10531-018-1535-9](<https://doi.org/10.1007/s10531-018-1535-9>) · Fundort <https://doi.org/10.1007/s10531-018-1535-9>
   Hindernis: Bezahlschranke (Springer, nur über Lizenz). Wofür: Waschbär als invasive Art in Europa.
@@ -2789,6 +2873,17 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – Crossref-Metadaten zu DOI 10.1029/2024WR037341.
   Anmerkung: Angabe „fast 60 % Waldverlust“ aus einem UFZ-Vortrag 2024, nicht aus dem Artikel geprüft.
   Suche: `Chen Jomaa Rode 2024 Water Resources Research forest dieback nitrogen export Große Ohe` · Kennung: `chen-2024-waldsterben-stickstoffexport-modell`
+- **Eeronheimo, Olli (1991):** Suometsien puunkorjuu – Forest harvesting on peatlands. The Finnish Forest Research Institute. (Folia Forestalia 779). S. 29 S.
+  freie Fassung <https://core.ac.uk/download/pdf/52273561.pdf>
+  Hindernis: frei, von Hand abrufbar (freie Fassung bei CORE hinter Cloudflare-Prüfung). Wofür: Herkunft der Regel „20 cm Bodenfrost oder 40 cm Schnee“ für die Befahrbarkeit; Grundlage und Geltungsbereich der Schwelle prüfen.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis von Lehtonen et al. 2019, HESS 23: 1611–1631, https://doi.org/10.5194/hess-23-1611-2019.
+  Anmerkung: Nur aus dem Literaturverzeichnis belegt; Sprache vermutlich überwiegend Finnisch mit englischer Zusammenfassung.
+  Suche: `Eeronheimo 1991 Suometsien puunkorjuu Folia Forestalia 779` · Kennung: `eeronheimo-1991-forest-harvesting-peatlands`
+- **Schönauer, Marian (2022):** Prediction of forest soil trafficability by topography-based algorithms and in-situ test procedures. Dissertation, Georg-August-Universität Göttingen.
+  DOI [10.53846/goediss-9099](<https://doi.org/10.53846/goediss-9099>) · freie Fassung <https://ediss.uni-goettingen.de/handle/11858/13918>
+  Hindernis: frei, von Hand abrufbar (Repositorium eDiss hinter einer Bot-Prüfung (HTTP 403); im Browser frei). Wofür: Deutsche Feldversuche zu Spurtiefe, Eindringtiefe und Geländeindizes (DTW, TWI) in Laubbeständen; Schwellen für Befahrbarkeit nach Bodenfeuchte und Prüfverfahren vor Ort.
+  Nachweis: verifiziert – Crossref, https://api.crossref.org/works/10.53846/goediss-9099.
+  Suche: `"Prediction of forest soil trafficability by topography-based algorithms" Schönauer Göttingen` · Kennung: `schoenauer-2022-diss-befahrbarkeit`
 
 ### Störungen: Käfer, Sturm, Dürre, Klima
 
@@ -2816,6 +2911,11 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/1365-2664.13972; OpenAlex https://api.openalex.org/works/doi:10.1111/1365-2664.13972.
   Anmerkung: Frei lizenziert (CC BY-NC-ND); Inhalte nur in eigenen Worten übernehmen.
   Suche: `"Effects of large herbivores on fire regimes and wildfire mitigation" Rouet-Leduc 2021` · Kennung: `rouet-leduc-2021-grossherbivoren-feuer`
+- **Stadelmann, Catrin; Grottian, Line; Natkhin, Marco (2025):** Storm damage in forests: modeling the windthrow risk for Germany with ForestGALES. Johann Heinrich von Thünen-Institut, Braunschweig. (Project brief 2025/19a).
+  DOI [10.3220/253-2025-129](<https://doi.org/10.3220/253-2025-129>) · freie Fassung <https://www.thuenen.de/media/publikationen/project_brief/Project_brief_2025_19a.pdf>
+  Hindernis: frei, von Hand abrufbar (frei als PDF; der Server antwortete beim Abruf mit HTTP 429 bzw. Weiterleitungsschleife (Zugangsschutz), nicht umgangen. Deutsche Fassung Project brief 2025/19 vermutlich gleich betroffen.). Wofür: Kurzfassung der ForestGALES-Kalibrierung für Deutschland (Fichte, Buche, Douglasie; 1.259 Probeflächen) mit Gütemaßen; Einstieg für Sturmschwellen der Simulation.
+  Nachweis: teilweise bestätigt – OpenAlex https://api.openalex.org/works/doi:10.3220/253-2025-129 (Titel, Autoren, Jahr, DOI); Reihenbezeichnung aus dem Dateinamen erschlossen.
+  Suche: `Thünen Project brief 2025/19a ForestGALES Stadelmann Grottian Natkhin` · Kennung: `stadelmann-2025-project-brief-forestgales`
 - **Thüringer Landesamt für Umwelt, Bergbau und Naturschutz (TLUBN), Kompetenzzentrum Klima (o. J.):** KlimaZukunft Thüringen – Modul Temperatur und Modul Niederschlag.
   Hindernis: frei, von Hand abrufbar (Landesportal thueringen.de mit Captcha (Link11)). Wofür: Beobachtete und projizierte Klimaänderung in Thüringen.
   Nachweis: teilweise bestätigt – Umweltbundesamt https://www.umweltbundesamt.de/themen/klima-energie/klimafolgen-anpassung/folgen-des-klimawandels/klimafolgen-deutschland/regionale-klimafolgen-in-thueringen.
@@ -2846,6 +2946,11 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – https://api.openalex.org/works/W4405542976.
   Anmerkung: Inhalt nicht geprüft; Relevanz nach Titel.
   Suche: `Augustsson 2024 "Boar feeding grounds" SLU` · Kennung: `augustsson-2024-futterplaetze-wildschwein`
+- **Cerri, Jacopo; Stendardi, Laura; Bužan, Elena; Pokorny, Boštjan (2023):** Accounting for cloud cover and circannual variation puts the effect of lunar phase on deer–vehicle collisions into perspective. *Journal of Applied Ecology* 60(8): 1698–1707.
+  DOI [10.1111/1365-2664.14432](<https://doi.org/10.1111/1365-2664.14432>) · ISSN 0021-8901 · Fundort <https://doi.org/10.1111/1365-2664.14432>
+  Hindernis: frei, von Hand abrufbar (Laut Crossref unter CC BY-NC-ND 4.0 frei; die Verlagsplattform (Wiley) verweigerte den automatischen Abruf (HTTP 403).). Wofür: Begutachtete Endfassung prüfen; gelesen ist bisher nur die Vorabfassung (cerri-2022-mond-bewoelkung-rehwildunfaelle). Ziel: Zahlen zur Stärke des Mond-Bewölkungs-Effekts.
+  Nachweis: verifiziert – Crossref-Metadaten https://api.crossref.org/works/10.1111/1365-2664.14432.
+  Suche: `"Accounting for cloud cover and circannual variation puts the effect of lunar phase" Journal of Applied Ecology 2023` · Kennung: `cerri-2023-mond-bewoelkung-rehwildunfaelle`
 - **Conraths, Franz J.; Deplazes, Peter (2015):** Echinococcus multilocularis: Epidemiology, surveillance and state-of-the-art diagnostics from a veterinary public health perspective. *Veterinary Parasitology* 213(3–4): 149–161.
   DOI [10.1016/j.vetpar.2015.07.027](<https://doi.org/10.1016/j.vetpar.2015.07.027>) · ISSN 0304-4017
   Hindernis: frei, von Hand abrufbar (Laut Crossref unter CC BY-NC-ND frei; die Verlagsseite verweigerte den automatischen Abruf (HTTP 403), in Europe PMC kein Volltext). Wofür: Übersicht über Befallsraten des Fuchsbandwurms in Deutschland und Mitteleuropa, Zusammenhang mit Fuchsdichte und Bekämpfung (Köder statt Jagd) – ergänzt die Thüringer Reihe von Staubach et al. 2011.

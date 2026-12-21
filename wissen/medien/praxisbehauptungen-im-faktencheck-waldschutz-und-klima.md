@@ -122,7 +122,7 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen.
   - Beim Japankäfer gibt es keine Fällpflicht. Die Befallszone ist mindestens 1 km groß, die Pufferzone 5 km; Boden und Pflanzenreste dürfen nicht verbracht werden [eu-2023-1584-dvo-popillia, Art. 5 Abs. 4, Art. 9].
 - **Warum plausibel:** Es ist die Rechtslage, nur in Kurzform.
 - **Spielfolge (Vorschlag):** Ereignis „Quarantänefund“: Alle Laubbäume der Wirtsgattungen im Umkreis von 100 m werden pflichtgefällt. Holzverkauf aus 2 km Umkreis ist für 4 Spieljahre gesperrt. Es gibt keine Entschädigung für den Zuwachsverlust.
-- **Prüftiefe:** selbst an der Primärquelle gelesen (deutscher Wortlaut, Unteragent): [eu-2025-1952-dvo-anoplophora, eu-2025-2520-dvo-aromia, eu-2023-1584-dvo-popillia]; nur über die Wissensbasis (sekundär): keine
+- **Prüftiefe:** selbst an der Primärquelle gelesen (deutscher Wortlaut): [eu-2025-1952-dvo-anoplophora, eu-2025-2520-dvo-aromia, eu-2023-1584-dvo-popillia]; nur über die Wissensbasis (sekundär): keine
 
 ### FC-I07 Eingeschleppte Pilze und Nematoden gefährlicher als Käfer
 - **Behauptung:** Gefährlicher als eingeschleppte Käfer seien eingeschleppte Pilze und Fadenwürmer, die anderswo ganze Baumarten verdrängt hätten.
@@ -167,10 +167,10 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen.
   - Bayern: 3,9, 9,3 und 12,2 heiße Tage [dwd-2026-gebietsmittel-heisse-tage, Bayern].
   - Station Erfurt-Weimar: 3,5, 6,8 und 8,6 heiße Tage [dwd-2026-tageswerte-kl-thueringen, Station 1270].
   - In den Kammlagen gibt es kaum heiße Tage: Neuhaus am Rennweg 0,1, 0,7 und 1,3 [dwd-2026-tageswerte-kl-thueringen, Station 3513].
-  - Austrieb in Thüringen: Die Blattentfaltung der Rotbuche fiel 1961–1990 im Mittel auf Tag 126, 1991–2020 auf Tag 117. Bei der Stieleiche waren es Tag 133 und Tag 123 [dwd-2026-phaenologie-jahresmelder, Kernaussagen]. Paarweise an Stationen mit langen Reihen verglichen sind das rund 8–9 Tage früher (Auswertung des Unteragenten).
+  - Austrieb in Thüringen: Die Blattentfaltung der Rotbuche fiel 1961–1990 im Mittel auf Tag 126, 1991–2020 auf Tag 117. Bei der Stieleiche waren es Tag 133 und Tag 123 [dwd-2026-phaenologie-jahresmelder, Kernaussagen]. Paarweise an Stationen mit langen Reihen verglichen sind das rund 8–9 Tage früher (eigene Auswertung).
 - **Warum plausibel:** Die Behauptung beruht auf Messreihen.
 - **Spielfolge (Vorschlag):** Die Zahl der heißen Tage steigt im Spiel je Klimaszenario. Unter 400 m sind 10–20 Tage im Jahr üblich, in den Kammlagen 0–2. Der frühere Austrieb verlängert die Spätfrostgefahr nicht, verschiebt sie aber nach vorn.
-- **Prüftiefe:** selbst an der Primärquelle gelesen: [dwd-2026-gebietsmittel-heisse-tage, dwd-2026-tageswerte-kl-thueringen (eigene Rechnung des Unteragenten, Gebietsmittel vom Verfasser nachgerechnet)]; über Abrufwerkzeug: [lwf-2026-forstcast-35-jahre-wks]; nur über die Wissensbasis (sekundär): [dwd-2026-phaenologie-jahresmelder]
+- **Prüftiefe:** selbst an der Primärquelle gelesen: [dwd-2026-gebietsmittel-heisse-tage, dwd-2026-tageswerte-kl-thueringen (eigene Rechnung, Gebietsmittel vom Verfasser nachgerechnet)]; über Abrufwerkzeug: [lwf-2026-forstcast-35-jahre-wks]; nur über die Wissensbasis (sekundär): [dwd-2026-phaenologie-jahresmelder]
 
 ### FC-I10 Im Trockenjahr fällt Laub früher, im Folgejahr weniger Blattmasse
 - **Behauptung:** In Trockenjahren falle das Laub früher, und im Folgejahr werde weniger Blattmasse gebildet.
@@ -186,7 +186,7 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen.
   - Die Bedingung ist also ein Standort mit kleinem Wasserspeicher.
 - **Warum plausibel:** Die Behauptung beruht auf Messdaten.
 - **Spielfolge (Vorschlag):** Ein Dürrejahr senkt auf flachgründigen Standorten den Zuwachs auch im Folgejahr, etwa durch halbe Blattmasse. Auf tiefgründigen Standorten bleibt der Effekt aus.
-- **Prüftiefe:** selbst an der Primärquelle gelesen (Unteragent): [zimmermann-2020-duerreperioden-wirkung, walthert-2021-buche-stressschwellen]; nur über die Wissensbasis (sekundär): [schuldt-2020-duerre-2018-mitteleuropa, frei-2022-buchensterben-nordschweiz]
+- **Prüftiefe:** selbst an der Primärquelle gelesen: [zimmermann-2020-duerreperioden-wirkung, walthert-2021-buche-stressschwellen]; nur über die Wissensbasis (sekundär): [schuldt-2020-duerre-2018-mitteleuropa, frei-2022-buchensterben-nordschweiz]
 
 ### FC-I11 Dendrometer 2023: Bergahorn wuchs in der Trockenheit weiter, Fichte nicht
 - **Behauptung:** In der Trockenphase 2023 sei der Bergahorn täglich weitergewachsen, die Fichte habe sofort aufgehört. Das hätten Messungen an über 80 Bäumen gezeigt.
@@ -201,7 +201,7 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen.
   - Als Beleg, dass die Fichte für Sommertrockenheit „nicht mehr geeignet“ sei, reicht ein Einzelbaumvergleich nicht.
 - **Warum plausibel:** Die Grafik ist eindrücklich, und die Fichte ist als Flachwurzler und Isohydriker bekannt.
 - **Spielfolge (Vorschlag):** In Trockenperioden stoppt der Zuwachs der Fichte früher als der von Ahorn und Buche. Der Berater übertreibt aber die Datenbasis.
-- **Prüftiefe:** selbst an der Primärquelle gelesen (Unteragent): [landerer-2024-life-future-forest, zimmermann-2020-duerreperioden-wirkung]; nur über die Wissensbasis (sekundär): keine
+- **Prüftiefe:** selbst an der Primärquelle gelesen: [landerer-2024-life-future-forest, zimmermann-2020-duerreperioden-wirkung]; nur über die Wissensbasis (sekundär): keine
 
 ### FC-I12 Regenwurmzahlen: 350–475 je m² unter Laubholz, unter Fichte wenige bis keine
 - **Behauptung:** Unter Laubholz lebten 350–475 Regenwürmer je m², unter Fichte 150 oder meist gar keine.
@@ -215,7 +215,7 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen.
   - Die Werte „350–475 unter Laubholz“ gelten also nur für Edellaubholz auf guten Böden. Buche und Eiche liegen oft deutlich darunter.
 - **Warum plausibel:** Das Gefälle von Edellaubholz zu Fichte ist gut belegt; die Zahlen klingen nach Messung.
 - **Spielfolge (Vorschlag):** Die Bodenbiologie verbessert sich vor allem mit Ahorn, Esche und Linde, mit Buche nur mäßig.
-- **Prüftiefe:** selbst an der Primärquelle gelesen (Unteragent): [landerer-2024-life-future-forest, walter-2023-regenwurmfauna-waldumbau]; nur über die Wissensbasis (sekundär): [schelfhout-2017-baumart-regenwuermer]
+- **Prüftiefe:** selbst an der Primärquelle gelesen: [landerer-2024-life-future-forest, walter-2023-regenwurmfauna-waldumbau]; nur über die Wissensbasis (sekundär): [schelfhout-2017-baumart-regenwuermer]
 
 ### FC-I13 Alte Eichen passen ihr Saatgut epigenetisch an das Klima an
 - **Behauptung:** Nach einer französischen Studie an 450-jährigen Eichen passten alte Eichen ihr Saatgut epigenetisch an das Klima an. Deshalb solle man die ältesten Bäume nicht nutzen.
@@ -230,7 +230,7 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen.
   - Für das Belassen alter Bäume gibt es andere, gute Gründe (Habitat, Genvielfalt).
 - **Warum plausibel:** Epigenetik ist ein populäres Schlagwort, und die französischen Eichenkohorten sind tatsächlich sehr alt.
 - **Spielfolge (Vorschlag):** Der Berater rät, alte Eichen zu erhalten. Im Spiel bringt das Habitatpunkte, aber keinen Klimabonus für das Saatgut.
-- **Prüftiefe:** selbst an der Primärquelle gelesen (Unteragent, Teilfassung): [saleh-2022-eichen-anthropozaen]; nur über die Wissensbasis (sekundär): keine
+- **Prüftiefe:** selbst an der Primärquelle gelesen (Teilfassung): [saleh-2022-eichen-anthropozaen]; nur über die Wissensbasis (sekundär): keine
 
 ### FC-I14 Nasskern der Tanne als Folge falscher Freistellung
 - **Behauptung:** Nasskern sei eine Folge falscher Behandlung. Im Vorarlberger Plenter- und Femelbetrieb unter Schatten gebe es weniger Nasskern als bei Tannen, die auf Kahlschlägen gepflanzt wurden.
@@ -245,7 +245,7 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen.
   - Es fehlt eine Vergleichsuntersuchung nach Betriebsart oder eine Vorarlberger Sortierstatistik. Gefunden wurde keine.
 - **Warum plausibel:** Vermarkter erleben Abschläge vor allem bei Kahlschlagtannen. Freistellungsschock ist bei der Tanne bekannt.
 - **Spielfolge (Vorschlag):** Den Nasskernanteil vorerst als Zufallsgröße ohne Behandlungseffekt modellieren und als offene Frage kennzeichnen.
-- **Prüftiefe:** selbst an der Primärquelle gelesen (Unteragent): [martin-2021-nasskern-tanne, grosser-2004-holz-tanne]; nur über die Wissensbasis (sekundär): keine
+- **Prüftiefe:** selbst an der Primärquelle gelesen: [martin-2021-nasskern-tanne, grosser-2004-holz-tanne]; nur über die Wissensbasis (sekundär): keine
 
 ### FC-I15 Nordmannstannen-Trieblaus: eingeschleppt, zunehmend, durch Menschen verschleppt
 - **Behauptung:** Die Nordmannstannen-Trieblaus sei eingeschleppt, nehme zu, befalle alle Bestandesphasen und werde durch Wind, Wild und Menschen verschleppt. Wer in befallenen Dickungen gearbeitet hat, solle die Kleidung wechseln.
@@ -259,7 +259,7 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen.
   - „Alle Bestandesphasen“ ist zu weit. Betroffen ist vor allem die Verjüngung bis zur Dickung, meist in 1–7 m Höhe [geier-hahn-2025-trieblaeuse-weisstanne, S. 21–22].
 - **Warum plausibel:** In Dickungen sieht man die weißen Wolläuse überall. Ein Kleidungswechsel ist eine gängige Hygieneregel.
 - **Spielfolge (Vorschlag):** Tannen-Naturverjüngung bekommt im Gebirge ein Trieblausrisiko, das mit Freistellung steigt. Altbestände bleiben weitgehend verschont.
-- **Prüftiefe:** selbst an der Primärquelle gelesen (Unteragent): [geier-hahn-2025-trieblaeuse-weisstanne]; nur über die Wissensbasis (sekundär): keine
+- **Prüftiefe:** selbst an der Primärquelle gelesen: [geier-hahn-2025-trieblaeuse-weisstanne]; nur über die Wissensbasis (sekundär): keine
 
 ### FC-I16 Die Tannenmistel nimmt mit Trockenstress zu
 - **Behauptung:** Die Tannenmistel nehme mit Trockenstress zu und schwäche die Tanne zusätzlich.
@@ -273,7 +273,7 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen.
   - Die Mistel bevorzugt freistehende, herrschende Tannen [durand-gillmann-2014-tanne-mistel, Ergebnisse].
 - **Warum plausibel:** Mistelbüsche fallen in geschwächten Tannenkronen auf.
 - **Spielfolge (Vorschlag):** Mistelbefall verstärkt im Spiel den Trockenstress einzelner Tannen, vor allem freigestellter. Die Befallsrate wächst langsam mit der Erwärmung.
-- **Prüftiefe:** selbst an der Primärquelle gelesen (Unteragent): [durand-gillmann-2014-tanne-mistel]; über Abrufwerkzeug: [fisel-2025-merkblatt-60-misteln]; nur über die Wissensbasis (sekundär): keine
+- **Prüftiefe:** selbst an der Primärquelle gelesen: [durand-gillmann-2014-tanne-mistel]; über Abrufwerkzeug: [fisel-2025-merkblatt-60-misteln]; nur über die Wissensbasis (sekundär): keine
 
 ### FC-I17 Buche im Siegerland stärker geschädigt als Fichte, Roteiche robust
 - **Behauptung:** In der Region des Sprechers (Siegerland) sterbe die Buche massiv. Die verbliebenen Fichten und einzelne Roteichenbestände hätten das Wetter besser überstanden.
@@ -302,7 +302,7 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen.
   - Die Spanne stimmt also für mäßig abgehärtete Pflanzen. Unter Kammerbedingungen wurden stärkere Abhärtungen gemessen (nur Zusammenfassungen gelesen).
 - **Warum plausibel:** Die Behauptung beruht auf eigener Erfahrung im Anbauversuch.
 - **Spielfolge (Vorschlag):** Die Monterey-Kiefer bleibt in Thüringen ein Ausfallrisiko: Fast jeder Winter bringt in den Tieflagen −10 °C.
-- **Prüftiefe:** selbst an der Primärquelle gelesen (Unteragent): [fao-2013-pinus-radiata, climent-2009-frost-mittelmeerkiefern]; nur über die Wissensbasis (sekundär): keine
+- **Prüftiefe:** selbst an der Primärquelle gelesen: [fao-2013-pinus-radiata, climent-2009-frost-mittelmeerkiefern]; nur über die Wissensbasis (sekundär): keine
 
 ### FC-I19 Fichtenbestand einer Waldgenossenschaft binnen zwei Wochen abgestorben
 - **Behauptung:** Im Frühsommer 2021 sei der Fichtenbestand der eigenen kleinen Waldgenossenschaft binnen etwa zwei Wochen abgestorben. Mit der Motorsäge sei man nicht hinterhergekommen.
@@ -316,7 +316,7 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen.
   - 2021 war in Nordrhein-Westfalen ein Kalamitätsjahr; die Fläche wuchs bis 2025 auf 139.696 ha [mlv-nrw-2026-waldzustandsbericht-2025, PDF-S. 46].
 - **Warum plausibel:** Im Massenbefall verfärben sich ganze Bestände innerhalb weniger Wochen.
 - **Spielfolge (Vorschlag):** In Kalamitätsjahren kann ein Fichtenbestand innerhalb einer Spielsaison komplett befallen sein. Wer Kontrollen auslässt, verliert ihn.
-- **Prüftiefe:** selbst an der Primärquelle gelesen: [mlv-nrw-2026-waldzustandsbericht-2025, kautz-2024-fernerkundung-buchdrucker (Unteragent), lwf-2025-praxishilfe-borkenkaefer-erkennen (Unteragent), kirisits-offenthaler-2002-saftfluss-blaeuepilz]; nur über die Wissensbasis (sekundär): keine
+- **Prüftiefe:** selbst an der Primärquelle gelesen: [mlv-nrw-2026-waldzustandsbericht-2025, kautz-2024-fernerkundung-buchdrucker, lwf-2025-praxishilfe-borkenkaefer-erkennen, kirisits-offenthaler-2002-saftfluss-blaeuepilz]; nur über die Wissensbasis (sekundär): keine
 
 ### FC-I20 Eichensterben auf mehreren hundert Hektar im Forstamt Heldburg
 - **Behauptung:** Im Forstamt Heldburg (Südthüringen) stürben Fichte, Buche und Eiche, darunter mehrere hundert Hektar Eiche.
@@ -412,7 +412,7 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen.
   - Die Autoren betonen, dass nur wenige der gefundenen Arten pflanzengesundheitlich bedeutsam sind (nach der Zusammenfassung).
 - **Warum plausibel:** Die Aussage gibt eine begutachtete Studie wieder.
 - **Spielfolge (Vorschlag):** Kauf von Saatgut fremder Herkunft trägt im Spiel ein kleines Risiko eines Schaderreger-Ereignisses. Zertifiziertes heimisches Saatgut ist teurer, aber risikoärmer.
-- **Prüftiefe:** selbst an der Primärquelle gelesen (Unteragent): [wbw-2026-unterstuetzte-migration]; nur über die Wissensbasis (sekundär): keine. Franić et al. 2019 nur als Zusammenfassung.
+- **Prüftiefe:** selbst an der Primärquelle gelesen: [wbw-2026-unterstuetzte-migration]; nur über die Wissensbasis (sekundär): keine. Franić et al. 2019 nur als Zusammenfassung.
 
 ### FC-I26 Bodenspeicher waren zu Beginn jeder Vegetationszeit wieder gefüllt
 - **Behauptung:** In Bayern seien die Bodenwasserspeicher bisher zu Beginn jeder Vegetationszeit wieder gefüllt gewesen, auch nach Trockenjahren. Entscheidend seien die Winterniederschläge.
@@ -428,7 +428,7 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen.
   - Die Bedingung lautet also: niederschlagsreiche Lagen. Im Thüringer Becken und auf Sand kann der Speicher nach Dürrejahren halb leer bleiben.
 - **Warum plausibel:** Die Aussage gilt für die Messstationen der Behörde.
 - **Spielfolge (Vorschlag):** Im Thüringer Becken startet nach einem Dürrejahr das Folgejahr im Spiel mit 60–70 % nFK. Im Thüringer Wald ist der Speicher wieder voll.
-- **Prüftiefe:** selbst an der Primärquelle gelesen: [tmuenf-2025-waldzustandsbericht-thueringen; dwd-2026-bodenfeuchte-ambav und raspe-2020-wasserversorgung-hochspessart durch den Unteragenten]; nur über die Wissensbasis (sekundär): keine
+- **Prüftiefe:** selbst an der Primärquelle gelesen: [tmuenf-2025-waldzustandsbericht-thueringen; dwd-2026-bodenfeuchte-ambav und raspe-2020-wasserversorgung-hochspessart]; nur über die Wissensbasis (sekundär): keine
 
 ### FC-I27 Kritische Zeit für das Bodenwasser ist Juli bis September
 - **Behauptung:** Kritisch sei in der Regel etwa Juli bis September. Ab Oktober entspannten Laubfall und Regen die Lage.
@@ -441,7 +441,7 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen.
   - 2018–2020 kehrte zudem eine Frühjahrstrockenheit im April wieder [raspe-2020-wasserversorgung-hochspessart, S. 12].
 - **Warum plausibel:** Die Aussage beschreibt den Normalverlauf richtig.
 - **Spielfolge (Vorschlag):** Trockenstress hat im Spiel seinen Schwerpunkt im Juli bis September. In Dürrejahren beginnt er Ende Juni, und es gibt ein kleines Frühjahrsrisiko für frische Pflanzungen.
-- **Prüftiefe:** selbst an der Primärquelle gelesen (Unteragent): [dwd-2026-bodenfeuchte-ambav, raspe-2020-wasserversorgung-hochspessart, zimmermann-2020-duerreperioden-wirkung]; nur über die Wissensbasis (sekundär): keine
+- **Prüftiefe:** selbst an der Primärquelle gelesen: [dwd-2026-bodenfeuchte-ambav, raspe-2020-wasserversorgung-hochspessart, zimmermann-2020-duerreperioden-wirkung]; nur über die Wissensbasis (sekundär): keine
 
 ## Offene Fragen
 

@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Tageswetter in Thüringen: Auswertung von sieben Wetterstationen, Auslöseschwellen, Arbeitswetter, Wetter und Wild; Werkzeuge für Auswertung und Wettergenerator (642 Kennzahlen).
 - Praxisstimmen: zehn weitere Videos ausgewertet (260 insgesamt), vor allem zum Wasserrückhalt.
 - Zeigerarten der Offenland-, Gewässer- und Felsflächen: sieben Einträge mit Bedingungen für Vorkommen und Verschwinden (365 Kennzahlen).
 - Niederwild und Raubwild: Wirkung der Prädatorenbejagung, Rebhuhn und Fasan, 13 ergänzte Einträge.

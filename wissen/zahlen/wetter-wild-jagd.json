@@ -1,0 +1,461 @@
+[
+  {
+    "id": "tw-reh-ansitz-rr-temperatur-sommer",
+    "groesse": "Relatives Erlegungsrisiko Rehwild am Ansitz je +1 °C Tagesmitteltemperatur, Sommer (Mai–August)",
+    "wert": 0.94,
+    "spanne": [
+      0.91,
+      0.98
+    ],
+    "einheit": "Faktor je °C",
+    "bezugsjahr": 2017,
+    "geltung": "Bayern (7 Betriebe der Bayerischen Staatsforsten, 2008–2017)",
+    "quelle": "baur-2021-wetter-rehwildstrecke-bayern",
+    "fundstelle": "Abschn. 3.1, Tab. 2 (Gesamtmodell; Spanne = 7 Betriebe)",
+    "status": "belegt",
+    "anmerkung": "Strecke = Reh- und Jägerverhalten zusammen"
+  },
+  {
+    "id": "tw-reh-ansitz-rr-temperatur-herbst",
+    "groesse": "Relatives Erlegungsrisiko Rehwild am Ansitz je +1 °C, Herbst (1.9.–15.10.)",
+    "wert": 0.96,
+    "spanne": [
+      0.95,
+      0.98
+    ],
+    "einheit": "Faktor je °C",
+    "bezugsjahr": 2017,
+    "geltung": "Bayern (7 Betriebe der Bayerischen Staatsforsten, 2008–2017)",
+    "quelle": "baur-2021-wetter-rehwildstrecke-bayern",
+    "fundstelle": "Abschn. 3.1, Tab. 2",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "tw-reh-ansitz-rr-temperatur-winter",
+    "groesse": "Relatives Erlegungsrisiko Rehwild am Ansitz je +1 °C, Winter (16.10.–15.1.)",
+    "wert": 0.93,
+    "spanne": [
+      0.9,
+      0.95
+    ],
+    "einheit": "Faktor je °C",
+    "bezugsjahr": 2017,
+    "geltung": "Bayern (7 Betriebe der Bayerischen Staatsforsten, 2008–2017)",
+    "quelle": "baur-2021-wetter-rehwildstrecke-bayern",
+    "fundstelle": "Abschn. 3.1, Tab. 2",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "tw-reh-ansitz-rr-regenstunde-sommer",
+    "groesse": "Relatives Erlegungsrisiko Rehwild am Ansitz je Regenstunde (≥ 1 mm), Sommer",
+    "wert": 0.98,
+    "spanne": [
+      0.97,
+      0.99
+    ],
+    "einheit": "Faktor je h",
+    "bezugsjahr": 2017,
+    "geltung": "Bayern (7 Betriebe der Bayerischen Staatsforsten, 2008–2017)",
+    "quelle": "baur-2021-wetter-rehwildstrecke-bayern",
+    "fundstelle": "Abschn. 3.1, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Herbst Gesamtmodell ebenfalls 0,98, Winter 0,99"
+  },
+  {
+    "id": "tw-reh-ansitz-rr-wind-sommer",
+    "groesse": "Relatives Erlegungsrisiko Rehwild am Ansitz je +1 m/s Tagesmittelwind, Sommer",
+    "wert": 0.9,
+    "spanne": [
+      0.77,
+      0.96
+    ],
+    "einheit": "Faktor je m/s",
+    "bezugsjahr": 2017,
+    "geltung": "Bayern (7 Betriebe der Bayerischen Staatsforsten, 2008–2017)",
+    "quelle": "baur-2021-wetter-rehwildstrecke-bayern",
+    "fundstelle": "Abschn. 3.1, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "im Herbst gemischt (Gesamtmodell 0,98)"
+  },
+  {
+    "id": "tw-reh-ansitz-rr-wind-winter",
+    "groesse": "Relatives Erlegungsrisiko Rehwild am Ansitz je +1 m/s, Winter",
+    "wert": 1.01,
+    "spanne": [
+      0.95,
+      1.18
+    ],
+    "einheit": "Faktor je m/s",
+    "bezugsjahr": 2017,
+    "geltung": "Bayern (7 Betriebe der Bayerischen Staatsforsten, 2008–2017)",
+    "quelle": "baur-2021-wetter-rehwildstrecke-bayern",
+    "fundstelle": "Abschn. 3.1, Tab. 2",
+    "status": "umstritten",
+    "anmerkung": "Gesamtmodell 1,01 nicht signifikant; Betriebe 0,95 (München) bis 1,18 (Sonthofen)"
+  },
+  {
+    "id": "tw-reh-ansitz-rr-sonne-sommer",
+    "groesse": "Relatives Erlegungsrisiko Rehwild am Ansitz je Sonnenscheinstunde, Sommer",
+    "wert": 1.01,
+    "spanne": [
+      0.99,
+      1.03
+    ],
+    "einheit": "Faktor je h",
+    "bezugsjahr": 2017,
+    "geltung": "Bayern (7 Betriebe der Bayerischen Staatsforsten, 2008–2017)",
+    "quelle": "baur-2021-wetter-rehwildstrecke-bayern",
+    "fundstelle": "Abschn. 3.1, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "nur in Sommermodellen gewählt; Burglengenfeld 0,99"
+  },
+  {
+    "id": "tw-reh-ansitz-rr-schneehoehe-winter",
+    "groesse": "Relatives Erlegungsrisiko Rehwild am Ansitz je cm Schneehöhe, Winter",
+    "wert": 1.0,
+    "spanne": [
+      0.98,
+      1.04
+    ],
+    "einheit": "Faktor je cm",
+    "bezugsjahr": 2017,
+    "geltung": "Bayern (7 Betriebe der Bayerischen Staatsforsten, 2008–2017)",
+    "quelle": "baur-2021-wetter-rehwildstrecke-bayern",
+    "fundstelle": "Abschn. 3.1, 3.4, Tab. 2",
+    "status": "umstritten",
+    "anmerkung": "Gesamtmodell ohne Wirkung; vier Betriebe schwach negativ, Ruhpolding 1,04 (Tage mit Schneedecke 1,41-fach)"
+  },
+  {
+    "id": "tw-reh-ansitz-rr-werktag",
+    "groesse": "Relatives Erlegungsrisiko Rehwild am Ansitz an Werktagen gegenüber Wochenende",
+    "wert": 0.89,
+    "spanne": [
+      0.75,
+      0.92
+    ],
+    "einheit": "Faktor",
+    "bezugsjahr": 2017,
+    "geltung": "Bayern (7 Betriebe der Bayerischen Staatsforsten, 2008–2017)",
+    "quelle": "baur-2021-wetter-rehwildstrecke-bayern",
+    "fundstelle": "Abschn. 3.2, Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Gesamtmodelle 0,89–0,92, Median aller Fälle 0,87; Jägerverfügbarkeit, nicht Wetter; in Alpenbetrieben kein Effekt"
+  },
+  {
+    "id": "tw-reh-bewegungsjagd-rr-temperatur",
+    "groesse": "Relatives Erlegungsrisiko Rehwild auf Bewegungsjagden im Winter je Einheit temperatur",
+    "wert": 0.92,
+    "einheit": "Faktor je °C",
+    "bezugsjahr": 2017,
+    "geltung": "Bayern (7 Betriebe der Bayerischen Staatsforsten, 2008–2017)",
+    "quelle": "baur-2021-wetter-rehwildstrecke-bayern",
+    "fundstelle": "Abschn. 3.3, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Gesamtmodell Bewegungsjagd"
+  },
+  {
+    "id": "tw-reh-bewegungsjagd-rr-regenstunde",
+    "groesse": "Relatives Erlegungsrisiko Rehwild auf Bewegungsjagden im Winter je Einheit regenstunde",
+    "wert": 0.97,
+    "einheit": "Faktor je h",
+    "bezugsjahr": 2017,
+    "geltung": "Bayern (7 Betriebe der Bayerischen Staatsforsten, 2008–2017)",
+    "quelle": "baur-2021-wetter-rehwildstrecke-bayern",
+    "fundstelle": "Abschn. 3.3, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Gesamtmodell Bewegungsjagd"
+  },
+  {
+    "id": "tw-reh-bewegungsjagd-rr-wind",
+    "groesse": "Relatives Erlegungsrisiko Rehwild auf Bewegungsjagden im Winter je Einheit wind",
+    "wert": 1.12,
+    "einheit": "Faktor je m/s",
+    "bezugsjahr": 2017,
+    "geltung": "Bayern (7 Betriebe der Bayerischen Staatsforsten, 2008–2017)",
+    "quelle": "baur-2021-wetter-rehwildstrecke-bayern",
+    "fundstelle": "Abschn. 3.3, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Ansitz Winter nur 1,01"
+  },
+  {
+    "id": "tw-reh-bewegungsjagd-rr-schneehoehe",
+    "groesse": "Relatives Erlegungsrisiko Rehwild auf Bewegungsjagden im Winter je Einheit schneehöhe",
+    "wert": 0.92,
+    "einheit": "Faktor je cm",
+    "bezugsjahr": 2017,
+    "geltung": "Bayern (7 Betriebe der Bayerischen Staatsforsten, 2008–2017)",
+    "quelle": "baur-2021-wetter-rehwildstrecke-bayern",
+    "fundstelle": "Abschn. 3.3, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Ansitz Winter 1,00"
+  },
+  {
+    "id": "tw-reh-bewegungsjagd-rr-werktag",
+    "groesse": "Relatives Erlegungsrisiko Rehwild auf Bewegungsjagden im Winter je Einheit werktag",
+    "wert": 0.44,
+    "einheit": "Faktor",
+    "bezugsjahr": 2017,
+    "geltung": "Bayern (7 Betriebe der Bayerischen Staatsforsten, 2008–2017)",
+    "quelle": "baur-2021-wetter-rehwildstrecke-bayern",
+    "fundstelle": "Abschn. 3.3, Tab. 3",
+    "status": "belegt",
+    "anmerkung": "Ansitz Winter 0,89"
+  },
+  {
+    "id": "tw-wildunfall-reh-anteil-nacht",
+    "groesse": "Anteil der Rehwildunfälle in der Nacht",
+    "wert": 52.4,
+    "einheit": "%",
+    "bezugsjahr": 2006,
+    "geltung": "Burgenland (Österreich), 2002–2006",
+    "quelle": "steiner-2021-rehwildunfaelle-mondphase",
+    "fundstelle": "Ergebnisse, Tab. 2 (Modell 4)",
+    "status": "belegt",
+    "anmerkung": "Tag 25,4 %, Dämmerung 22,3 %; Nacht nach Abenddämmerung allein 36,9 %, Morgendämmerung 9,2 %"
+  },
+  {
+    "id": "tw-wildunfall-reh-monatsanteil-november",
+    "groesse": "Anteil der Rehwildunfälle im November (Monatsgipfel)",
+    "wert": 11.0,
+    "spanne": [
+      5.9,
+      11.0
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2006,
+    "geltung": "Burgenland (Österreich), 2002–2006",
+    "quelle": "steiner-2021-rehwildunfaelle-mondphase",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "Mai 10,7 %, Oktober 10,6 %; Februar 5,9 %, Januar 6,5 %"
+  },
+  {
+    "id": "tw-wildunfall-reh-anteil-freitag",
+    "groesse": "Anteil der Rehwildunfälle am Freitag",
+    "wert": 16.2,
+    "einheit": "%",
+    "bezugsjahr": 2006,
+    "geltung": "Burgenland (Österreich), 2002–2006",
+    "quelle": "steiner-2021-rehwildunfaelle-mondphase",
+    "fundstelle": "Ergebnisse, Abb. 2",
+    "status": "belegt",
+    "anmerkung": "Mo–Do 13,5–14,4 %, Sa 14,8 %, So 13,2 %"
+  },
+  {
+    "id": "tw-wildunfall-reh-meldequote-polizei",
+    "groesse": "Anteil polizeilich gemeldeter an jagdlich erfassten Rehwildunfällen",
+    "wert": 74.5,
+    "spanne": [
+      67.4,
+      81.3
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2006,
+    "geltung": "Burgenland (Österreich), 2002–2006",
+    "quelle": "steiner-2021-rehwildunfaelle-mondphase",
+    "fundstelle": "Ergebnisse, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "2002 81,3 %, 2006 69,7 %"
+  },
+  {
+    "id": "tw-wildunfall-irr-niederschlag-maessig",
+    "groesse": "Inzidenzratenverhältnis gemeldeter Wildunfälle an Tagen mit mäßigem Niederschlag",
+    "wert": 0.82,
+    "einheit": "Faktor",
+    "bezugsjahr": 2025,
+    "geltung": "Serbien, 2016–2025, alle Wildarten",
+    "quelle": "jevremovic-2026-wildunfaelle-wetterextreme",
+    "fundstelle": "Abschn. 3.4",
+    "status": "belegt",
+    "anmerkung": "95 %-KI 0,74–0,91"
+  },
+  {
+    "id": "tw-wildunfall-irr-niederschlag-stark",
+    "groesse": "Inzidenzratenverhältnis gemeldeter Wildunfälle an Tagen mit starkem Niederschlag",
+    "wert": 0.76,
+    "einheit": "Faktor",
+    "bezugsjahr": 2025,
+    "geltung": "Serbien, 2016–2025, alle Wildarten",
+    "quelle": "jevremovic-2026-wildunfaelle-wetterextreme",
+    "fundstelle": "Abschn. 3.4",
+    "status": "belegt",
+    "anmerkung": "95 %-KI 0,59–0,98"
+  },
+  {
+    "id": "tw-wildunfall-irr-schneetag",
+    "groesse": "Inzidenzratenverhältnis gemeldeter Wildunfälle an Schneetagen",
+    "wert": 0.78,
+    "einheit": "Faktor",
+    "bezugsjahr": 2025,
+    "geltung": "Serbien, 2016–2025, alle Wildarten",
+    "quelle": "jevremovic-2026-wildunfaelle-wetterextreme",
+    "fundstelle": "Abschn. 3.4",
+    "status": "belegt",
+    "anmerkung": "95 %-KI 0,69–0,90"
+  },
+  {
+    "id": "tw-wildunfall-irr-trockenperiode-7d",
+    "groesse": "Inzidenzratenverhältnis gemeldeter Wildunfälle in Trockenperioden ab 7 Tagen",
+    "wert": 0.9,
+    "einheit": "Faktor",
+    "bezugsjahr": 2025,
+    "geltung": "Serbien, 2016–2025, alle Wildarten",
+    "quelle": "jevremovic-2026-wildunfaelle-wetterextreme",
+    "fundstelle": "Abschn. 3.4",
+    "status": "belegt",
+    "anmerkung": "3–6 Tage ohne Wirkung"
+  },
+  {
+    "id": "tw-wildunfall-irr-temperatursturz",
+    "groesse": "Inzidenzratenverhältnis gemeldeter Wildunfälle am Tag eines Temperatursturzes",
+    "wert": 1.15,
+    "einheit": "Faktor",
+    "bezugsjahr": 2025,
+    "geltung": "Serbien, 2016–2025, alle Wildarten",
+    "quelle": "jevremovic-2026-wildunfaelle-wetterextreme",
+    "fundstelle": "Abschn. 3.3",
+    "status": "belegt",
+    "anmerkung": "95 %-KI 1,01–1,32; Folgetage und Erwärmungssprünge ohne Wirkung"
+  },
+  {
+    "id": "tw-rot-strecke-vollmond-spaet",
+    "groesse": "Mehr Rotwildstrecke bei Vollmond gegenüber Neumond, spät in der Jagdzeit (Mitte November)",
+    "wert": 44.1,
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Westnorwegen, Rotwild-Kernverbreitung",
+    "quelle": "rivrud-2014-wetter-mond-rotwildstrecke",
+    "fundstelle": "Ergebnisse, Tab. 4, Abb. 4B",
+    "status": "belegt",
+    "anmerkung": "früh in der Saison keine Mondwirkung; Bezugsjahr = Erscheinungsjahr"
+  },
+  {
+    "id": "tw-rot-jagdaufwand-vollmond-spaet",
+    "groesse": "Mehr Jagdaufwand (Jägerstunden) bei Vollmond gegenüber Neumond, spät in der Jagdzeit",
+    "wert": 79.7,
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Westnorwegen, Rotwild-Kernverbreitung",
+    "quelle": "rivrud-2014-wetter-mond-rotwildstrecke",
+    "fundstelle": "Ergebnisse, Tab. 3, Abb. 3B",
+    "status": "belegt",
+    "anmerkung": "früh keine Wirkung"
+  },
+  {
+    "id": "tw-rot-strecke-niederschlag-10mm",
+    "groesse": "Änderung der Rotwildstrecke je +10 mm Tagesniederschlag",
+    "wert": 7.6,
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Westnorwegen, Rotwild-Kernverbreitung",
+    "quelle": "rivrud-2014-wetter-mond-rotwildstrecke",
+    "fundstelle": "Ergebnisse, Tab. 4",
+    "status": "belegt",
+    "anmerkung": "positiv trotz weniger Aufwand"
+  },
+  {
+    "id": "tw-rot-jagdaufwand-niederschlag-10mm",
+    "groesse": "Änderung des Jagdaufwands je +10 mm Tagesniederschlag",
+    "wert": -11.6,
+    "einheit": "%",
+    "bezugsjahr": 2014,
+    "geltung": "Westnorwegen, Rotwild-Kernverbreitung",
+    "quelle": "rivrud-2014-wetter-mond-rotwildstrecke",
+    "fundstelle": "Ergebnisse, Tab. 3",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "tw-sw-aktivitaet-temperatur-obergrenze",
+    "groesse": "Obere Lufttemperatur, bis zu der die Aktivitätswahrscheinlichkeit von Wildschweinen hoch bleibt",
+    "wert": 17,
+    "spanne": [
+      15,
+      17
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2015,
+    "geltung": "Baden-Württemberg (3 Gebiete, 2012–2015)",
+    "quelle": "johann-2020-aktivitaet-wildschwein",
+    "fundstelle": "Results, Abb. 5; Discussion (Abnahme ab etwa 15 °C)",
+    "status": "belegt",
+    "anmerkung": "Spanne hoher Aktivität 0–17 °C; unter 5 °C nur leichte Abnahme, auf der Schwäbischen Alb stark"
+  },
+  {
+    "id": "tw-sw-hitze-schwelle-tagesmittel",
+    "groesse": "Tagesmitteltemperatur, ab der ein Tag als Hitzetag für Wildschweine gilt (Obergrenze Thermoneutralzone)",
+    "wert": 24,
+    "einheit": "°C",
+    "bezugsjahr": 2021,
+    "geltung": "Mittelböhmen (Tschechien), Sommer 2019–2021",
+    "quelle": "gueldenpfennig-2025-hitze-wildschwein-aktivitaet",
+    "fundstelle": "Abschn. 2 (Definition nach Ruf)",
+    "status": "belegt",
+    "anmerkung": "Hitzewellen selbst ohne zusätzliche messbare Wirkung (Abschn. 3.4)"
+  },
+  {
+    "id": "tw-sw-abendanstieg-aktivitaet-30grad-trocken",
+    "groesse": "Anstieg der Bewegungsintensität vom späten Nachmittag zum Sonnenuntergang bei 30 °C ohne Regen",
+    "wert": 70,
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Mittelböhmen (Tschechien), Sommer 2019–2021",
+    "quelle": "gueldenpfennig-2025-hitze-wildschwein-aktivitaet",
+    "fundstelle": "Abschn. 3.2, Abb. 1c",
+    "status": "belegt",
+    "anmerkung": "bei 15 °C 37 %; mit Regen 44 % (15 °C) bzw. 41 % (30 °C)"
+  },
+  {
+    "id": "tw-sw-schlaf-verkuerzung-sommer",
+    "groesse": "Verkürzung der täglichen Schlafzeit von Wildschweinen an heißen Sommertagen",
+    "wert": -17,
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Tschechien (2 Gebiete)",
+    "quelle": "mortlock-2024-schlaf-wildschwein-wetter",
+    "fundstelle": "Diskussion; Ergebnisse 3a",
+    "status": "belegt",
+    "anmerkung": "Schlaf im Mittel 10,4 h/Tag, Sommer 10,1 h, Winter 12,2 h; Mondlicht ohne Wirkung"
+  },
+  {
+    "id": "tw-sw-nachtaktivitaet-himmelshelligkeit-schwelle",
+    "groesse": "Himmelshelligkeitsindex (Mondphase 0–4 × Sichtbarkeit 0,1–1), über dem die Nachtaktivität von Wildschweinen stark sinkt",
+    "wert": 2.5,
+    "einheit": "Indexwert",
+    "bezugsjahr": 2020,
+    "geltung": "Toskana (Italien), Fotofallen 2019–2020",
+    "quelle": "gordigiani-2021-mondlicht-wildschwein",
+    "fundstelle": "Ergebnisse, Abb. 3C",
+    "status": "belegt",
+    "anmerkung": "bei etwa 4 (heller Vollmond, klarer Himmel) Aktivität nahe null; Gegenbefunde siehe teil-wild"
+  },
+  {
+    "id": "tw-sw-drueckjagd-starkregen-schuetzenaequivalent",
+    "groesse": "Wirkung des stärksten beobachteten Regens auf den Erfolg einer Drückjagd, ausgedrückt als Schützen weniger",
+    "wert": 4,
+    "einheit": "Schützen",
+    "bezugsjahr": 2020,
+    "geltung": "Südfrankreich (Ardèche, Oktober)",
+    "quelle": "vajas-2020-diss-jagderfolg-wildschwein",
+    "fundstelle": "Kap. 5.3, Abb. 5.3",
+    "status": "belegt",
+    "anmerkung": "nur zwei von sechs Einheiten signifikant; Schnee und Frost ohne Wirkung"
+  },
+  {
+    "id": "tw-sw-drueckjagd-starkregen-teilnahme",
+    "groesse": "Rückgang der Schützenzahl bei starkem Regen (über 32 mm) gegenüber trockenem Wetter",
+    "spanne": [
+      1,
+      3
+    ],
+    "einheit": "Schützen",
+    "bezugsjahr": 2020,
+    "geltung": "Südfrankreich (Ardèche, Hérault)",
+    "quelle": "vajas-2020-diss-jagderfolg-wildschwein",
+    "fundstelle": "Kap. 5.3, Abb. 5.4–5.5",
+    "status": "belegt",
+    "anmerkung": ""
+  }
+]

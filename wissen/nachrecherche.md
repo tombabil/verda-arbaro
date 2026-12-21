@@ -998,3 +998,13 @@ Zehn weitere Videos ausgewertet (260 insgesamt): fünf zum Wasserrückhalt, je e
 - **Zu beachten:** Bei mehreren Sprechern ist der Name unsicher erkannt; Sender und Erstausstrahlung einer Reportage sind unbekannt. Die Stimmen zum Wasserrückhalt kommen fast nur von staatlichen Stellen aus Baden-Württemberg und Rheinland-Pfalz; Thüringer Stimmen fehlen.
 - **Widerspruch:** Die Aussage eines Beitrags, der Lübecker Stadtwald arbeite mit Gewinn, widerspricht dem Landesrechnungshof.
 
+## Nach der Recherche zum Tageswetter (21.12.2026)
+
+Drei Einträge (Tageswetter in Thüringen; Arbeitswetter, Befahrbarkeit und Pflanzwetter; Wetter, Mond, Wild und Jagd), 642 Kennzahlen, zwei Werkzeuge (Auswertung der Tageswerte von sieben Thüringer Wetterstationen; Probelauf eines einfachen Wettergenerators).
+
+- **Berichtigt:** Temperaturschwellen für Spätfrostschäden an Laubbäumen sind jetzt belegt; Pflanzfenster belegt; der Waldbrandgefahrenindex wird ganzjährig gerechnet, die Thüringer Karte erscheint März bis Oktober; Bodenfeuchte unter 50 % bedeutet beginnenden, unter 30 % Trockenstress.
+- **Grenzen des Generators:** Frosttage im Becken um etwa 5 zu hoch, Schneedeckentage um 10–40 %; die Schwankung der Monatssummen erreicht nur 72–81 %, Trockenperioden sind 1–2 Tage zu kurz. Die Kopplung an die Klimapfade (Minimum im Winterhalbjahr nur um 60–75 % der Änderung verschieben) ist eine Annahme.
+- **Noch nachzutragen:** die 60-cm-Abbruchgrenze im Ländervergleich zur Feinerschließung; die Thüringer Bodenfeuchteschwellen neben denen des Dürremonitors im Eintrag zum Wasserrückhalt; Ergänzungen in den Einträgen zu Arbeitssicherheit, Pirsch und Wildunfällen.
+- **Widerspruch:** die maßgebliche Fassung der Unfallverhütungsvorschrift Forsten (Stand 1997 gegenüber 2000).
+- **Nicht belegt:** eine forstliche Windschwelle für die Arbeitsruhe (die Vorschriften nennen keine Zahl); Frosthärte der Nadelbäume nach Austrieb; Rehaktivität gegen Wetter; Wirkung des Mondes beim Schwarzwild (umstritten).
+

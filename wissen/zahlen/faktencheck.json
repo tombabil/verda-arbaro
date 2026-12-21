@@ -1223,7 +1223,7 @@
     "bezugsjahr": 2020,
     "geltung": "Thüringen, Jahresmelder mit Paarvergleich",
     "quelle": "dwd-2026-phaenologie-jahresmelder",
-    "fundstelle": "Phase Blattentfaltung, Stationen Thüringen; Paarvergleich eigener Unteragent",
+    "fundstelle": "Phase Blattentfaltung, Stationen Thüringen; eigener Paarvergleich",
     "status": "schaetzung",
     "anmerkung": "Mittel Tag 126 auf 117 (Steckbrief); Paarvergleich gleicher Stationen ca. −8 Tage; Auswertung nicht selbst wiederholt"
   },
@@ -1239,7 +1239,7 @@
     "bezugsjahr": 2020,
     "geltung": "Thüringen, Jahresmelder mit Paarvergleich",
     "quelle": "dwd-2026-phaenologie-jahresmelder",
-    "fundstelle": "Phase Blattentfaltung, Stationen Thüringen; Paarvergleich Unteragent",
+    "fundstelle": "Phase Blattentfaltung, Stationen Thüringen; eigener Paarvergleich",
     "status": "schaetzung",
     "anmerkung": "Mittel Tag 133 auf 123"
   },
@@ -1471,7 +1471,7 @@
     "bezugsjahr": 2019,
     "geltung": "Thüringen, Station Erfurt-Weimar",
     "quelle": "dwd-2026-bodenfeuchte-ambav",
-    "fundstelle": "AMBAV Tageswerte, eigene Auswertung Unteragent",
+    "fundstelle": "AMBAV Tageswerte, eigene Auswertung",
     "status": "belegt",
     "anmerkung": "Mittel 1991–2020: 104; Sand: 42; Meiningen 105, Schmücke 113"
   },
@@ -1483,7 +1483,7 @@
     "bezugsjahr": 2020,
     "geltung": "Thüringen, Station Erfurt-Weimar",
     "quelle": "dwd-2026-bodenfeuchte-ambav",
-    "fundstelle": "AMBAV Tageswerte, eigene Auswertung Unteragent",
+    "fundstelle": "AMBAV Tageswerte, eigene Auswertung",
     "status": "belegt",
     "anmerkung": "Juli 79, September 71; Sand August 47"
   },

@@ -1,6 +1,6 @@
 ---
 id: johann-2020-aktivitaet-wildschwein
-titel: Wild boar activity patterns and hunting in southwestern Germany (Titel sinngemäß; BMC Ecology 20:4)
+titel: "Adaptation of wild boar (Sus scrofa) activity in a human-dominated landscape" (BMC Ecology 20:4)
 autoren: Franz Johann, Markus Handschuh, Peter Linderoth, Carsten F. Dormann, Janosch Arnold
 jahr: 2020
 art: fachartikel
@@ -28,3 +28,7 @@ GPS-Telemetrie an 34 Wildschweinen in drei Gebieten Baden-Württembergs (2012–
 ## Grenzen
 
 Drei Gebiete in Südwestdeutschland; MCP 100 überschätzt Flächen bei Ausflügen.
+
+## Ergänzung 2026-12-21
+
+Titel berichtigt (alt: sinngemäßer Ersatztitel „Wild boar activity patterns and hunting in southwestern Germany“; neu: Originaltitel wie im Kopf). Zusätzlich gelesen: Die Aktivitätswahrscheinlichkeit ist zwischen 0 und 17 °C hoch und nimmt darüber stark ab; unter 5 °C nur leicht, auf der Schwäbischen Alb deutlicher (Abb. 5, Diskussion). Die Lufttemperatur steht in den drei Gebieten auf Rang 1, 2 und 6 der Einflüsse. Die Mondsichtbarkeit wurde als Einflussgröße geprüft, gehörte aber in keinem Gebiet zu den acht stärksten (Tab. 1–2).
