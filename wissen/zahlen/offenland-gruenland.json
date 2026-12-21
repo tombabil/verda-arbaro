@@ -1,0 +1,973 @@
+[
+  {
+    "id": "olg-obk-bergwiese-flaeche",
+    "groesse": "Fläche Bergwiesen (OBK-Code 4221) in der Offenlandbiotopkartierung",
+    "wert": 4645,
+    "einheit": "ha",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen, kartierte wertvolle Ausprägungen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Code 4221",
+    "status": "belegt",
+    "anmerkung": "Untergrenze; Erfassung 1996–2013, Bezugsjahr gemittelt"
+  },
+  {
+    "id": "olg-obk-mesophil-trocken-flaeche",
+    "groesse": "Fläche mesophiles Grünland frisch bis mäßig trocken (OBK 4222)",
+    "wert": 12939,
+    "einheit": "ha",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Code 4222",
+    "status": "belegt",
+    "anmerkung": "Mähwiesen und Weiden; Glatthaferwiesen (FFH 6510) darin enthalten"
+  },
+  {
+    "id": "olg-obk-mesophil-feucht-flaeche",
+    "groesse": "Fläche mesophiles Grünland frisch bis mäßig feucht (OBK 4223)",
+    "wert": 4760,
+    "einheit": "ha",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Code 4223",
+    "status": "belegt"
+  },
+  {
+    "id": "olg-obk-streuobst-gruenland-flaeche",
+    "groesse": "Fläche Streuobstbestand auf Grünland (OBK 6510)",
+    "wert": 8435,
+    "einheit": "ha",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Code 6510",
+    "status": "belegt",
+    "anmerkung": "OBK-Code 6510 ist nicht der FFH-LRT 6510; alle Streuobstcodes zusammen 10.624 ha"
+  },
+  {
+    "id": "olg-obk-streuobst-brache-flaeche",
+    "groesse": "Fläche Streuobstbestand auf Kraut-/Staudenflur bzw. Brache (OBK 6540)",
+    "wert": 1648,
+    "einheit": "ha",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Code 6540",
+    "status": "belegt"
+  },
+  {
+    "id": "olg-obk-streuobst-verbuscht-flaeche",
+    "groesse": "Fläche Streuobstbestand mit stark verbuschtem Unterwuchs (OBK 6550)",
+    "wert": 478,
+    "einheit": "ha",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Code 6550",
+    "status": "belegt"
+  },
+  {
+    "id": "olg-obk-streuobst-acker-flaeche",
+    "groesse": "Fläche Streuobstbestand auf Acker oder Garten (OBK 6530)",
+    "wert": 63,
+    "einheit": "ha",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Code 6530",
+    "status": "belegt"
+  },
+  {
+    "id": "olg-obk-bergwiese-brache-anteil",
+    "groesse": "Anteil der Bergwiesenfläche (OBK 4221) mit Brache-Nennung in der Kurzbeschreibung",
+    "wert": 13.6,
+    "einheit": "% der Fläche",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Freitextfelder, Stichwortsuche, 5.920 Objekte",
+    "status": "schaetzung",
+    "anmerkung": "Freitextsuche, Untergrenze; Weide genannt bei 25 %"
+  },
+  {
+    "id": "olg-obk-mesophil-brache-anteil",
+    "groesse": "Anteil mesophiles Grünland (OBK 4222) mit Brache-Nennung",
+    "wert": 13.6,
+    "einheit": "% der Fläche",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Freitextfelder, Stichwortsuche",
+    "status": "schaetzung",
+    "anmerkung": "4223: 12,9 %; Verbuschung genannt 7,5 % (4222) bzw. 6,1 % (4223); Weide genannt 31,9 % bzw. 31,2 %"
+  },
+  {
+    "id": "olg-obk-streuobst-ueberaltert-anteil",
+    "groesse": "Anteil Streuobst auf Grünland (OBK 6510) mit Nennung überalterter oder abgängiger Bäume",
+    "wert": 21.6,
+    "einheit": "% der Fläche",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Freitextfelder, Stichwortsuche",
+    "status": "schaetzung",
+    "anmerkung": "Nachpflanzung genannt 8,6 %; verbuscht 11,9 %; beweidet 19,8 %; bei OBK 6540: überaltert 24,4 %, verbuscht 36,1 %"
+  },
+  {
+    "id": "olg-obk-streuobst-baumdichte",
+    "groesse": "Baumdichte Streuobst auf Grünland, Median der Objekte mit Baumzahl im Freitext",
+    "wert": 53,
+    "spanne": [
+      29,
+      91
+    ],
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2000,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, 206 Objekte mit Angabe der Baumzahl",
+    "status": "schaetzung",
+    "anmerkung": "Quartile 29–91 Bäume/ha; kleine Stichprobe"
+  },
+  {
+    "id": "olg-rl-maehwiese-hoch",
+    "groesse": "Rote-Liste-Kategorie artenreiche frische Mähwiesen höherer Lagen (Bergwiesen)",
+    "wert": 3,
+    "einheit": "RL-Kategorie Thüringen",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2021-rote-listen-thueringen",
+    "fundstelle": "Gesamttabelle der Gefährdungsanalyse, Biotoptypen",
+    "status": "belegt",
+    "anmerkung": "Trend lang starker Rückgang, kurz starke Abnahme"
+  },
+  {
+    "id": "olg-rl-maehwiese-tief",
+    "groesse": "Rote-Liste-Kategorie artenreiche frische Mähwiesen tieferer Lagen",
+    "wert": 3,
+    "einheit": "RL-Kategorie Thüringen",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2021-rote-listen-thueringen",
+    "fundstelle": "Gesamttabelle der Gefährdungsanalyse, Biotoptypen",
+    "status": "belegt",
+    "anmerkung": "Trend lang sehr starker Rückgang, kurz starke Abnahme; artenreiche frische Weiden ungefährdet"
+  },
+  {
+    "id": "olg-rl-streuobst",
+    "groesse": "Rote-Liste-Kategorie Streuobstbestände (Komplex)",
+    "wert": "V",
+    "einheit": "RL-Kategorie Thüringen",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2021-rote-listen-thueringen",
+    "fundstelle": "Gesamttabelle der Gefährdungsanalyse, Biotoptypen",
+    "status": "belegt",
+    "anmerkung": "Vorwarnliste; Trend lang starker Rückgang, kurz sehr starke Abnahme"
+  },
+  {
+    "id": "olg-rl-braunkehlchen",
+    "groesse": "Rote-Liste-Kategorie Braunkehlchen",
+    "wert": 1,
+    "einheit": "RL-Kategorie Thüringen",
+    "bezugsjahr": 2021,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2021-rote-listen-thueringen",
+    "fundstelle": "Gesamttabelle der Gefährdungsanalyse, Brutvögel",
+    "status": "belegt",
+    "anmerkung": "kurzfristig sehr starke Abnahme; Wiesenpieper Kategorie 2"
+  },
+  {
+    "id": "olg-rl-wiesenpieper-verlust",
+    "groesse": "Kurzfristiger Bestandsverlust Wiesenpieper",
+    "wert": 50,
+    "einheit": "% (mehr als)",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2021-rote-listen-thueringen",
+    "fundstelle": "Kapitel Brutvögel, S. 65–66",
+    "status": "belegt"
+  },
+  {
+    "id": "olg-ffh-6510-flaeche-de-kon",
+    "groesse": "Fläche LRT 6510 Magere Flachland-Mähwiesen, Deutschland kontinental, FFH-Bericht 2025",
+    "wert": 195165,
+    "einheit": "ha",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, kontinentale Region",
+    "quelle": "hlnug-2025-lrt-vergleich-he-de",
+    "fundstelle": "Tabelle, Zeile 6510, Spalten Deutschland",
+    "status": "belegt",
+    "anmerkung": "2019: 141.818 ha; Gesamtbewertung 2019 und 2025 ungünstig-schlecht (U2)"
+  },
+  {
+    "id": "olg-ffh-6520-flaeche-de-kon",
+    "groesse": "Fläche LRT 6520 Berg-Mähwiesen, Deutschland kontinental, FFH-Bericht 2025",
+    "wert": 21119,
+    "einheit": "ha",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, kontinentale Region",
+    "quelle": "hlnug-2025-lrt-vergleich-he-de",
+    "fundstelle": "Tabelle, Zeile 6520, Spalten Deutschland",
+    "status": "belegt",
+    "anmerkung": "2019: 17.301 ha; Gesamtbewertung U2, Trend sich verschlechternd"
+  },
+  {
+    "id": "olg-ngp-bergwiese-flaeche",
+    "groesse": "Bergwiesen im Fördergebiet des Naturschutzgroßprojekts Thüringer Wald",
+    "wert": 952,
+    "einheit": "ha",
+    "bezugsjahr": 2025,
+    "geltung": "Mittlerer Thüringer Wald, Fördergebiet",
+    "quelle": "trostorff-2025-pepl-ngp-thueringer-wald",
+    "fundstelle": "S. 7",
+    "status": "belegt",
+    "anmerkung": "dazu 79 ha Borstgrasrasen, 177 ha Feucht-/Nasswiesen, 237 ha mesophiles Grünland; zusammen etwa 1.445 ha"
+  },
+  {
+    "id": "olg-ngp-instandsetzungsmahd",
+    "groesse": "Geplante Instandsetzungsmahd Berggrünland, Naturschutzgroßprojekt Thüringer Wald",
+    "wert": 180,
+    "einheit": "ha",
+    "bezugsjahr": 2025,
+    "geltung": "Mittlerer Thüringer Wald",
+    "quelle": "trostorff-2025-pepl-ngp-thueringer-wald",
+    "fundstelle": "S. 10",
+    "status": "belegt",
+    "anmerkung": "Planwert; Aushagerungsmahd 52 ha, Nutzungsintensivierung 247 ha, Waldrand zurücknehmen 43 km"
+  },
+  {
+    "id": "olg-ertrag-bergmaehwiese-0n-2s",
+    "groesse": "Heuertrag Berg-Mähwiese (LRT 6520) ohne N-Düngung, 2 Schnitte, 1. Schnitt 15. Juni",
+    "wert": 51.6,
+    "einheit": "dt TM/(ha·a)",
+    "bezugsjahr": 2014,
+    "geltung": "Erzgebirge, Mittel 2008–2014",
+    "quelle": "lfulg-2017-versuch-037-bergmaehwiese",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "1. Schnitt 15. Juli: 55,9; Vergleich 100 kg N und 3 Schnitte: 65,3"
+  },
+  {
+    "id": "olg-ertrag-bergmaehwiese-energie",
+    "groesse": "Energieertrag Berg-Mähwiese ohne N-Düngung, 2 Schnitte",
+    "wert": 27.5,
+    "einheit": "GJ NEL/(ha·a)",
+    "bezugsjahr": 2014,
+    "geltung": "Erzgebirge, Mittel 2008–2014",
+    "quelle": "lfulg-2017-versuch-037-bergmaehwiese",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "gedüngter Vergleich 34,9 GJ"
+  },
+  {
+    "id": "olg-nel-spaetschnitt",
+    "groesse": "Energiedichte 1. Aufwuchs Berg-Mähwiese bei 1. Schnitt am 15. Juli",
+    "wert": 4.63,
+    "einheit": "MJ NEL/kg TS",
+    "bezugsjahr": 2014,
+    "geltung": "Erzgebirge",
+    "quelle": "lfulg-2017-versuch-037-bergmaehwiese",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "15. Juni: 5,21; gedüngter Vergleich 5,13"
+  },
+  {
+    "id": "olg-ertrag-bergwiese-2x-maehen",
+    "groesse": "Aufwuchs Bergwiese, 2× jährlich mähen ohne Düngung",
+    "wert": 55.7,
+    "spanne": [
+      35.5,
+      66.8
+    ],
+    "einheit": "dt TM/(ha·a)",
+    "bezugsjahr": 2009,
+    "geltung": "Erzgebirge, Mittel 1999–2009",
+    "quelle": "lfulg-2016-versuch-018-mindestpflege-bergwiesen",
+    "fundstelle": "Jahrestabelle; eigene Mittelung",
+    "status": "belegt",
+    "anmerkung": "Einzeljahre 35,5–66,8"
+  },
+  {
+    "id": "olg-ertrag-bergwiese-1x-maehen",
+    "groesse": "Aufwuchs Bergwiese, 1× jährlich mähen ohne Düngung",
+    "wert": 47.8,
+    "spanne": [
+      32.4,
+      61.7
+    ],
+    "einheit": "dt TM/(ha·a)",
+    "bezugsjahr": 2009,
+    "geltung": "Erzgebirge, Mittel 1999–2009",
+    "quelle": "lfulg-2016-versuch-018-mindestpflege-bergwiesen",
+    "fundstelle": "Jahrestabelle; eigene Mittelung",
+    "status": "belegt",
+    "anmerkung": "Einzeljahre 32,4–61,7; 1× mulchen 49,8; 2× mulchen 68,5"
+  },
+  {
+    "id": "olg-nel-1x-mulchen",
+    "groesse": "Energiedichte Aufwuchs bei 1× jährlichem Mulchen (Bergwiese)",
+    "wert": 3.9,
+    "einheit": "MJ NEL/kg TS",
+    "bezugsjahr": 2014,
+    "geltung": "Erzgebirge, Mittel 1999–2014",
+    "quelle": "lfulg-2016-versuch-018-mindestpflege-bergwiesen",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "2× mähen 5,4; 1× mähen 4,4"
+  },
+  {
+    "id": "olg-artenzahl-2x-maehen",
+    "groesse": "Artenzahl Bergwiese nach 11 Jahren 2× Mahd ohne Düngung",
+    "wert": 40,
+    "einheit": "Arten je Parzelle",
+    "bezugsjahr": 2009,
+    "geltung": "Erzgebirge",
+    "quelle": "lfulg-2016-versuch-018-mindestpflege-bergwiesen",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "Start 1999: 29; mit Düngung 28 → 35; 1× mähen 25 → 36; 2× mulchen langfristig sinkend"
+  },
+  {
+    "id": "olg-ertrag-ffh-maehwiese-extensiv",
+    "groesse": "Ertragsniveau extensiv genutzter zweischüriger FFH-Mähwiesen",
+    "spanne": [
+      30,
+      40
+    ],
+    "einheit": "dt TM/(ha·a)",
+    "bezugsjahr": 2025,
+    "geltung": "Bayern",
+    "quelle": "anl-2025-leitfaden-ffh-maehwiesen",
+    "fundstelle": "S. 27",
+    "status": "belegt",
+    "anmerkung": "unter etwa 20 dt deckt die N-Nachlieferung den Entzug"
+  },
+  {
+    "id": "olg-festmist-max",
+    "groesse": "Empfohlene Festmistgabe auf FFH-Mähwiesen (höchstens je Gabe)",
+    "wert": 100,
+    "einheit": "dt/ha",
+    "bezugsjahr": 2025,
+    "geltung": "Bayern",
+    "quelle": "anl-2025-leitfaden-ffh-maehwiesen",
+    "fundstelle": "S. 29",
+    "status": "belegt",
+    "anmerkung": "alle 2 Jahre (mittlere Flachland-Mähwiesen), alle 3 Jahre (magere und Berg-Mähwiesen), alle 4–6 Jahre (sehr magere)"
+  },
+  {
+    "id": "olg-ndep-bayern",
+    "groesse": "Mittlere Stickstoffdeposition aus der Luft",
+    "spanne": [
+      10,
+      15
+    ],
+    "einheit": "kg N/(ha·a)",
+    "bezugsjahr": 2025,
+    "geltung": "Bayern",
+    "quelle": "anl-2025-leitfaden-ffh-maehwiesen",
+    "fundstelle": "S. 26",
+    "status": "belegt"
+  },
+  {
+    "id": "olg-wiederherstellung-brache-jahre",
+    "groesse": "Zeit bis zu lückigeren Beständen nach Wiederaufnahme der Mahd auf Mähwiesenbrachen",
+    "spanne": [
+      5,
+      8
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2025,
+    "geltung": "Bayern, mittlere Standorte",
+    "quelle": "anl-2025-leitfaden-ffh-maehwiesen",
+    "fundstelle": "S. 48",
+    "status": "belegt",
+    "anmerkung": "auf nährstoff- und basenreichen Böden nach 15 Jahren zweimaliger Mahd noch keine Aushagerung"
+  },
+  {
+    "id": "olg-aushagerung-intensiv-jahre",
+    "groesse": "Mindestdauer Entzugsnutzung ohne Düngung zur Rückführung von Intensivgrünland",
+    "spanne": [
+      4,
+      5
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2025,
+    "geltung": "Bayern",
+    "quelle": "anl-2025-leitfaden-ffh-maehwiesen",
+    "fundstelle": "S. 48",
+    "status": "belegt",
+    "anmerkung": "Schnitt alle 4–6 Wochen ab Anfang Mai"
+  },
+  {
+    "id": "olg-altgrasstreifen-anteil",
+    "groesse": "Empfohlener Anteil Altgras- bzw. Brachestreifen bei der Mahd",
+    "spanne": [
+      5,
+      10
+    ],
+    "einheit": "% der Fläche",
+    "bezugsjahr": 2025,
+    "geltung": "Bayern",
+    "quelle": "anl-2025-leitfaden-ffh-maehwiesen",
+    "fundstelle": "S. 55",
+    "status": "belegt"
+  },
+  {
+    "id": "olg-vnp-bayern-maehwiese",
+    "groesse": "Vertragsnaturschutzprämie FFH-Mähwiesen in Bayern",
+    "spanne": [
+      380,
+      800
+    ],
+    "einheit": "EUR/(ha·a)",
+    "bezugsjahr": 2025,
+    "geltung": "Bayern",
+    "quelle": "anl-2025-infoblatt-ffh-maehwiesen",
+    "fundstelle": "S. 5",
+    "status": "belegt",
+    "anmerkung": "Vergleichswert für Thüringen"
+  },
+  {
+    "id": "olg-mahd-kosten-balken-eben",
+    "groesse": "Kosten Balkenmäher 1,6 m je Arbeitsgang, Flächen 0,5 ha, Hang 0–20 %",
+    "wert": 133,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2014,
+    "geltung": "Niedersachsen",
+    "quelle": "ml-nds-2014-kalkulation-biotoppflege-mahd",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "20–40 %: 182; über 40 %: 242; Lohn 18 €/AKh"
+  },
+  {
+    "id": "olg-mahd-kosten-kreisel-eben",
+    "groesse": "Kosten Frontkreiselmäher 3,45 m je Arbeitsgang, Hang 0–20 %",
+    "wert": 55,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2014,
+    "geltung": "Niedersachsen",
+    "quelle": "ml-nds-2014-kalkulation-biotoppflege-mahd",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "20–40 %: 83; über 40 %: 101"
+  },
+  {
+    "id": "olg-mahd-kosten-hand",
+    "groesse": "Kosten Handmahd mit Motorsense, einjähriger Aufwuchs, Hang 0–20 %",
+    "wert": 820,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2014,
+    "geltung": "Niedersachsen",
+    "quelle": "ml-nds-2014-kalkulation-biotoppflege-mahd",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "20–40 %: 928; über 40 %: 1.165; zweijähriger Aufwuchs 1.295–1.942"
+  },
+  {
+    "id": "olg-mulchen-kosten",
+    "groesse": "Kosten Schlegelmulcher 3 m je Arbeitsgang, Hang 0–20 %",
+    "wert": 43,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2014,
+    "geltung": "Niedersachsen",
+    "quelle": "ml-nds-2014-kalkulation-biotoppflege-mahd",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "20–40 %: 64; über 40 %: 86; Maschinenringsatz 2026 laut Praxisquelle 80–100 €/ha"
+  },
+  {
+    "id": "olg-pflegemahd-netto-eben",
+    "groesse": "Pflegemahd mit Abfuhr, netto nach Heuverkauf (Beispiel ebene Fläche)",
+    "wert": 196,
+    "einheit": "EUR/(ha·a)",
+    "bezugsjahr": 2014,
+    "geltung": "Niedersachsen",
+    "quelle": "ml-nds-2014-kalkulation-biotoppflege-mahd",
+    "fundstelle": "S. 4",
+    "status": "belegt",
+    "anmerkung": "Hang 379; ohne verwertbaren Aufwuchs 614 (eben) bzw. 797 (Hang); Handmahd 1.002–1.318"
+  },
+  {
+    "id": "olg-heupreis-landschaftspflege",
+    "groesse": "Kalkulierter Heuerlös aus Landschaftspflegemahd",
+    "wert": 13.5,
+    "einheit": "EUR/dt",
+    "bezugsjahr": 2014,
+    "geltung": "Niedersachsen",
+    "quelle": "ml-nds-2014-kalkulation-biotoppflege-mahd",
+    "fundstelle": "S. 3",
+    "status": "belegt",
+    "anmerkung": "verkaufbar 13–30 dt/ha"
+  },
+  {
+    "id": "olg-akh-maehen-gross",
+    "groesse": "Arbeitszeit Mähen Glatthaferwiese mit Großtechnik (Median)",
+    "wert": 1.67,
+    "einheit": "AKh/ha je Arbeitsgang",
+    "bezugsjahr": 2008,
+    "geltung": "Sachsen",
+    "quelle": "bartsch-2008-landschaftspflegedaten-sachsen",
+    "fundstelle": "Tab. 4, S. 87",
+    "status": "belegt",
+    "anmerkung": "Schwaden 2,5; Beräumen 1,21; Abtransport 4,05 AKh/ha"
+  },
+  {
+    "id": "olg-akh-maehen-bergwiese-hand",
+    "groesse": "Arbeitszeit Mähen Goldhaferwiese (Bergwiese) mit Hand- und Kleintechnik (Median)",
+    "wert": 53.72,
+    "einheit": "AKh/ha je Arbeitsgang",
+    "bezugsjahr": 2008,
+    "geltung": "Sachsen",
+    "quelle": "bartsch-2008-landschaftspflegedaten-sachsen",
+    "fundstelle": "Tab. 4, S. 87",
+    "status": "belegt"
+  },
+  {
+    "id": "olg-mutterkuh-besatz",
+    "groesse": "Besatzstärke Landschaftspflege mit Mutterkühen, 200 Weidetage",
+    "wert": 0.98,
+    "einheit": "Mutterkuheinheiten/ha",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland (KTBL-Planungsbeispiel Auengrünland)",
+    "quelle": "ktbl-2026-landschaftspflege-mutterkuehe",
+    "fundstelle": "Tab. 2, S. 9",
+    "status": "belegt",
+    "anmerkung": "Ertrag 3.400 kg TM/ha; 17 kg TM je Tier und Tag"
+  },
+  {
+    "id": "olg-mutterkuh-unterdeckung-ha",
+    "groesse": "Unterdeckung Landschaftspflege mit Mutterkühen je ha und Jahr (ohne Prämien und Pacht)",
+    "spanne": [
+      -1138,
+      -992
+    ],
+    "einheit": "EUR/(ha·a)",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland (KTBL-Planungsbeispiel)",
+    "quelle": "ktbl-2026-landschaftspflege-mutterkuehe",
+    "fundstelle": "Tab. 8, S. 14–15",
+    "status": "belegt",
+    "anmerkung": "Schläge 20 ha bis 2 ha; Arbeitszeit 15,8–22,1 AKh/ha"
+  },
+  {
+    "id": "olg-schafe-streuobst-unterdeckung-ha",
+    "groesse": "Unterdeckung Landschaftspflege mit Schafen auf Streuobstwiese je ha und Jahr (ohne Prämien und Pacht)",
+    "spanne": [
+      -950,
+      -850
+    ],
+    "einheit": "EUR/(ha·a)",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland (KTBL-Planungsbeispiel)",
+    "quelle": "ktbl-2025-landschaftspflege-schafe",
+    "fundstelle": "S. 11–12",
+    "status": "belegt",
+    "anmerkung": "je Mutterschaf −113 bis −126 €; 38–43 AKh/ha"
+  },
+  {
+    "id": "olg-schafe-streuobst-besatzdichte",
+    "groesse": "Besatzdichte Koppelschafe auf Streuobstwiese je Weidegang",
+    "wert": 100,
+    "einheit": "Mutterschafe/ha",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland (KTBL-Planungsbeispiel)",
+    "quelle": "ktbl-2025-landschaftspflege-schafe",
+    "fundstelle": "S. 8",
+    "status": "belegt",
+    "anmerkung": "rund eine Woche je Weidegang, 2 Nutzungen, Aufwuchs 3.000 kg TM/ha"
+  },
+  {
+    "id": "olg-lohnansatz-ktbl",
+    "groesse": "KTBL-Lohnansatz ständig Beschäftigte",
+    "wert": 21.5,
+    "einheit": "EUR/AKh",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland",
+    "quelle": "ktbl-2026-landschaftspflege-mutterkuehe",
+    "fundstelle": "S. 5",
+    "status": "belegt"
+  },
+  {
+    "id": "olg-hueteschaf-mindestbesatz",
+    "groesse": "Mindestbesatz Hüteschafhaltung im KULAP 2014",
+    "wert": 0.5,
+    "einheit": "GVE/ha",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2020-drs-7-811-schafhaltung",
+    "fundstelle": "S. 7",
+    "status": "belegt",
+    "anmerkung": "Satz 400 €/ha außerhalb, 420 €/ha innerhalb von Schutzgebieten; Sätze ab 2022 im Eintrag zu Pflege, Förderung und Recht"
+  },
+  {
+    "id": "olg-schafe-1989",
+    "groesse": "Schafbestand Thüringen 1989",
+    "wert": 542253,
+    "einheit": "Tiere",
+    "bezugsjahr": 1989,
+    "geltung": "Thüringen",
+    "quelle": "anders-1994-viehbestaende-thueringen",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": "1993: 232.245 (−57 %)"
+  },
+  {
+    "id": "olg-schafe-2011",
+    "groesse": "Schafbestand Thüringen 2011 (Betriebe ab 20 Schafen)",
+    "wert": 146600,
+    "einheit": "Tiere",
+    "bezugsjahr": 2011,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2020-drs-7-811-schafhaltung",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "2019: 121.500"
+  },
+  {
+    "id": "olg-schafe-2025",
+    "groesse": "Schafbestand Thüringen November 2025 (Betriebe ab 20 Schafen)",
+    "wert": 100200,
+    "einheit": "Tiere",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "tls-2026-schafbestand-2025",
+    "fundstelle": "Tab. 1, S. 3",
+    "status": "belegt",
+    "anmerkung": "360 Betriebe; 78.600 weibliche Zuchtschafe; 67 % in Herden ab 500 Tieren"
+  },
+  {
+    "id": "olg-schafbetriebe-mutterschafe",
+    "groesse": "Betriebe mit Mutterschafen in Thüringen",
+    "wert": 637,
+    "einheit": "Betriebe",
+    "bezugsjahr": 2016,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2020-drs-7-811-schafhaltung",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "2010: 780"
+  },
+  {
+    "id": "olg-schaefereien-oeffentliche-zahlungen-anteil",
+    "groesse": "Anteil öffentlicher Zahlungen an den Erträgen spezialisierter Schafbetriebe",
+    "wert": 61,
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "mehrere Länder, Thüringen stark vertreten",
+    "quelle": "tlllr-2025-buchfuehrung-schafbetriebe",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Umsatz Schafhaltung 427 €/ha, öffentliche Zahlungen 1.071 €/ha, Aufwendungen 1.076 €/ha LF"
+  },
+  {
+    "id": "olg-lammerloes",
+    "groesse": "Erlös je verkauftem Lamm, spezialisierte Schafbetriebe",
+    "wert": 127,
+    "einheit": "EUR/Lamm",
+    "bezugsjahr": 2024,
+    "geltung": "mehrere Länder",
+    "quelle": "tlllr-2025-buchfuehrung-schafbetriebe",
+    "fundstelle": "Abb. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "olg-weidewonne-mutterschafe",
+    "groesse": "Mutterschafe der Thüringer Regionalmarke Weidewonne",
+    "wert": 11500,
+    "einheit": "Tiere",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2023-drs-7-7443-weidewonne",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "17 Schäfereien"
+  },
+  {
+    "id": "olg-mostapfelpreis",
+    "groesse": "Mostapfelpreis konventionell",
+    "wert": 20.99,
+    "spanne": [
+      8.77,
+      27.18
+    ],
+    "einheit": "EUR/dt",
+    "bezugsjahr": 2023,
+    "geltung": "Deutschland (Fruchtsaftindustrie)",
+    "quelle": "ltbw-2024-drs-17-7745-streuobst",
+    "fundstelle": "Tabelle S. 4",
+    "status": "belegt",
+    "anmerkung": "2014–2023 zwischen 8,77 und 27,18; Bio 2023 28,67; Menge und Preis gegenläufig"
+  },
+  {
+    "id": "olg-streuobsternte-de",
+    "groesse": "Geschätzte Streuobsternte Deutschland, Spanne der Jahre bis 2024",
+    "spanne": [
+      250000,
+      1150000
+    ],
+    "einheit": "t/a",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland",
+    "quelle": "ltbw-2024-drs-17-7745-streuobst",
+    "fundstelle": "S. 3",
+    "status": "belegt",
+    "anmerkung": "starke Alternanz zwischen Jahren"
+  },
+  {
+    "id": "olg-streuobst-bw-rueckgang",
+    "groesse": "Rückgang der Streuobstbäume in Baden-Württemberg in zehn Jahren",
+    "wert": 17,
+    "einheit": "%",
+    "bezugsjahr": 2015,
+    "geltung": "Baden-Württemberg (etwa 7,1 Mio. Bäume)",
+    "quelle": "ltbw-2024-drs-17-7745-streuobst",
+    "fundstelle": "S. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "olg-schnittpraemie-bw",
+    "groesse": "Förderung Pflegeschnitt Streuobst je Baum und Schnitt",
+    "wert": 15,
+    "einheit": "EUR",
+    "bezugsjahr": 2025,
+    "geltung": "Baden-Württemberg",
+    "quelle": "ltbw-2025-drs-17-9280-baumschnitt",
+    "fundstelle": "S. 6–7",
+    "status": "belegt",
+    "anmerkung": "künftig 18 €"
+  },
+  {
+    "id": "olg-pflegeschnitt-by",
+    "groesse": "Geförderter Pflegeschnitt je Baum (rechnerisch aus Fördersumme)",
+    "wert": 85,
+    "einheit": "EUR/Baum",
+    "bezugsjahr": 2025,
+    "geltung": "Bayern",
+    "quelle": "bylt-2026-drs-19-11955-streuobst",
+    "fundstelle": "Antworten 3a–3c; eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "Zuschuss, nicht Vollkosten"
+  },
+  {
+    "id": "olg-pflanzung-by",
+    "groesse": "Pflanzförderung je Streuobstbaum (rechnerisch)",
+    "wert": 42,
+    "einheit": "EUR/Baum",
+    "bezugsjahr": 2025,
+    "geltung": "Bayern",
+    "quelle": "bylt-2026-drs-19-11955-streuobst",
+    "fundstelle": "Pflanzprogramm; eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "Zuschuss, nicht Vollkosten"
+  },
+  {
+    "id": "olg-erhalt-by",
+    "groesse": "Prämie Erhalt Streuobstbäume je Baum und Jahr (rechnerisch)",
+    "wert": 12,
+    "einheit": "EUR/(Baum·a)",
+    "bezugsjahr": 2025,
+    "geltung": "Bayern",
+    "quelle": "bylt-2026-drs-19-11955-streuobst",
+    "fundstelle": "Antworten 1a–1c; eigene Rechnung",
+    "status": "schaetzung"
+  },
+  {
+    "id": "olg-wildschaden-reparatur-flach",
+    "groesse": "Reparatur flacher Schwarzwild-Wühlschäden mit Wiesenschleppe (Maschinenring)",
+    "wert": 50,
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2026,
+    "geltung": "Baden-Württemberg",
+    "quelle": "metz-2026-gruenlandschaeden-schwarzwild",
+    "fundstelle": "S. 28",
+    "status": "schaetzung",
+    "anmerkung": "Praxiswert; mit Striegel 55, mit Nachsaat 60; ohne Saatgut"
+  },
+  {
+    "id": "olg-wildschaden-reparatur-tief",
+    "groesse": "Reparatur tiefer Schwarzwild-Schäden (zwei Arbeitsgänge)",
+    "spanne": [
+      270,
+      350
+    ],
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2026,
+    "geltung": "Baden-Württemberg",
+    "quelle": "metz-2026-gruenlandschaeden-schwarzwild",
+    "fundstelle": "S. 28–29",
+    "status": "schaetzung",
+    "anmerkung": "ohne Saatgut; zertifiziertes Regio-Saatgut für FFH-Wiesen bis etwa 100 €/kg"
+  },
+  {
+    "id": "olg-sukz-schlehe-rate",
+    "groesse": "Vorrücken der Schlehen-Gebüschfront in Grünlandbrachen",
+    "wert": 0.5,
+    "spanne": [
+      0.3,
+      1.0
+    ],
+    "einheit": "m/a",
+    "bezugsjahr": 2007,
+    "geltung": "Baden-Württemberg, Offenhaltungsversuche",
+    "quelle": "schreiber-2009-weinbergsbrachen-offenhaltung",
+    "fundstelle": "S. 22–24",
+    "status": "belegt",
+    "anmerkung": "flachgründig-trocken unter 0,3; tiefgründig-frisch 1 m und mehr; toniger Gipskeuper nur cm/a (schreiber-1980-brachflaechen-landschaftspflege, S. 189)"
+  },
+  {
+    "id": "olg-sukz-vorwald-jahre",
+    "groesse": "Zeit bis zu (Vor-)Wald auf ungestörter Grünlandbrache, schnellste Parzellen",
+    "wert": 25,
+    "spanne": [
+      20,
+      31
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2006,
+    "geltung": "Baden-Württemberg, wüchsige Standorte",
+    "quelle": "schreiber-2009-weinbergsbrachen-offenhaltung",
+    "fundstelle": "S. 23–24, Abb. 3",
+    "status": "belegt",
+    "anmerkung": "2000 einige Parzellen bis 16 m, 2006 über 18 m mit Kronenschluss; andere Parzellen nach 31 Jahren noch fast gehölzfrei; nicht vorhersagbar"
+  },
+  {
+    "id": "olg-sukz-gehoelzfrei-montan",
+    "groesse": "Gehölzfreie Dauer montaner Bergwiesenbrachen (Silikat, 700 m)",
+    "wert": 25,
+    "einheit": "Jahre (mindestens)",
+    "bezugsjahr": 2003,
+    "geltung": "Oberharz",
+    "quelle": "dierschke-peppler-lisbach-2009-bergwiesen-harz",
+    "fundstelle": "S. 149",
+    "status": "belegt",
+    "anmerkung": "keine neue Gehölzansiedlung; stattdessen Hochstauden-/Dominanzbestände"
+  },
+  {
+    "id": "olg-sukz-brache-biomasse",
+    "groesse": "Stehende Biomasse Bergwiesenbrache gegenüber jährlicher Mahd",
+    "spanne": [
+      60,
+      84
+    ],
+    "einheit": "dt/ha",
+    "bezugsjahr": 2003,
+    "geltung": "Oberharz",
+    "quelle": "dierschke-peppler-lisbach-2009-bergwiesen-harz",
+    "fundstelle": "Tab. 7, S. 173",
+    "status": "belegt",
+    "anmerkung": "jährlich gemäht 29–37 dt/ha"
+  },
+  {
+    "id": "olg-sukz-ackerbrache-pionierwald",
+    "groesse": "Zeit bis Pionierwald (Baumschicht ≈ 70 %) auf nährstoffreicher Brache",
+    "wert": 20,
+    "einheit": "Jahre",
+    "bezugsjahr": 2006,
+    "geltung": "Göttingen, 180 m, Ackerbrache (Analogie)",
+    "quelle": "schmidt-2009-ackerbrache-neophyten-goettingen",
+    "fundstelle": "Tab. 2, S. 246",
+    "status": "belegt",
+    "anmerkung": "Grasland 3–8, Gebüsch 10–14 Jahre; nach Pflugvorlauf 14–17 Jahre"
+  },
+  {
+    "id": "olg-pflege-mulchen-3j",
+    "groesse": "Wirkung Mulchen nur jedes 3. Jahr auf Schlehenstandorten",
+    "wert": 2,
+    "einheit": "Vegetationsperioden bis fast flächendeckende Schlehe",
+    "bezugsjahr": 2007,
+    "geltung": "Baden-Württemberg, Muschelkalkhang",
+    "quelle": "schreiber-2009-weinbergsbrachen-offenhaltung",
+    "fundstelle": "S. 26–27, Abb. 7",
+    "status": "belegt",
+    "anmerkung": "nur jährliches Mulchen hält gehölzwüchsige Flächen offen"
+  },
+  {
+    "id": "olg-pflege-rueckfuehrung-gebuesch",
+    "groesse": "Dauer Rückschnitt plus Mulchen 2× jährlich bis geschlossene Grasnarbe",
+    "spanne": [
+      4,
+      5
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2007,
+    "geltung": "Baden-Württemberg",
+    "quelle": "schreiber-2009-weinbergsbrachen-offenhaltung",
+    "fundstelle": "S. 26, Abb. 6",
+    "status": "belegt"
+  },
+  {
+    "id": "olg-pflege-stockhieb-akh",
+    "groesse": "Arbeitsaufwand gelenkte Sukzession (Gehölze auf den Stock setzen) nach rund 20 Jahren",
+    "wert": 268,
+    "einheit": "AKh/ha",
+    "bezugsjahr": 1999,
+    "geltung": "Baden-Württemberg (Oberstetten)",
+    "quelle": "schreiber-2009-weinbergsbrachen-offenhaltung",
+    "fundstelle": "Tab. 1, S. 25",
+    "status": "belegt",
+    "anmerkung": "1977: 9 h/ha; Hepsisau bis 664 h/ha (1999/2000)"
+  },
+  {
+    "id": "olg-artenzahl-brache-montan",
+    "groesse": "Artenzahl je 4 m² Bergwiesenbrache, 1988 → 2002",
+    "wert": 18.4,
+    "einheit": "Arten/4 m²",
+    "bezugsjahr": 2002,
+    "geltung": "Oberharz",
+    "quelle": "dierschke-peppler-lisbach-2009-bergwiesen-harz",
+    "fundstelle": "Tab. 6, S. 173",
+    "status": "belegt",
+    "anmerkung": "1988: 19,6; jährliche Mahd 17,5 → 20,1"
+  },
+  {
+    "id": "olg-duengung-artenzahl-n200",
+    "groesse": "Artenzahl je m² nach 40 Jahren Düngung mit 200 kg N/ha (mit PK)",
+    "wert": 10,
+    "einheit": "Arten/m²",
+    "bezugsjahr": 2005,
+    "geltung": "Tschechien, Auenwiese 363 m",
+    "quelle": "honsova-2007-auenwiese-npk",
+    "fundstelle": "Anhang 1, S. 258",
+    "status": "belegt",
+    "anmerkung": "ungedüngt 18; 50–150 kg N 14–15"
+  },
+  {
+    "id": "olg-duengestopp-erholung-jahre",
+    "groesse": "Zeit bis zur Artenzahl ungedüngter Kontrollen nach Ende starker N-Düngung",
+    "wert": 5,
+    "einheit": "Jahre",
+    "bezugsjahr": 2018,
+    "geltung": "Westböhmen, 750 m",
+    "quelle": "prach-2021-duengungsende-bergwiese",
+    "fundstelle": "S. 173",
+    "status": "belegt",
+    "anmerkung": "Artenzusammensetzung erst nach etwa 20 Jahren angeglichen; Samenquellen nötig"
+  },
+  {
+    "id": "olg-extensivierung-artenzahl",
+    "groesse": "Artenzahl je 400 m² nach 5 Jahren ohne Düngung, 2 Schnitte (zuvor Intensivgrünland)",
+    "wert": 53,
+    "einheit": "Arten/400 m²",
+    "bezugsjahr": 2006,
+    "geltung": "Südniedersachsen, 285 m",
+    "quelle": "schmidt-2007-extensivierung-wiesenfuchsschwanz",
+    "fundstelle": "S. 119",
+    "status": "belegt",
+    "anmerkung": "2001: 21; nur bei artenreicher Umgebung"
+  },
+  {
+    "id": "olg-intensivierung-artenverlust",
+    "groesse": "Mittlere Artenzahl je 25 m² intensivierten Grünlands 1963 → 2006",
+    "wert": 10.5,
+    "einheit": "Arten/25 m²",
+    "bezugsjahr": 2006,
+    "geltung": "Niedersachsen, Feuchtgrünland Tiefland (Analogie)",
+    "quelle": "wittig-2007-gruenland-holtumer-moor",
+    "fundstelle": "S. 291, Abb. 4",
+    "status": "belegt",
+    "anmerkung": "1963: 27,0; 1988: 13,3; extensiviert ohne Samenquelle: 14,2 unverändert"
+  }
+]

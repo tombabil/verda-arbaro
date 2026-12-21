@@ -1,0 +1,578 @@
+[
+  {
+    "id": "olm-obk-flaeche-4211",
+    "groesse": "Kartierte Fläche basiphile Trocken- und Halbtrockenrasen (Biotopcode 4211), Flächen+Linien+Punkte",
+    "wert": 11863.4,
+    "einheit": "ha",
+    "bezugsjahr": 2002,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Code 4211",
+    "status": "belegt",
+    "anmerkung": "Erfassung 1996–2014, Stand um 2000; Untergrenze der wertvollen Ausprägungen, kein FFH-LRT"
+  },
+  {
+    "id": "olm-obk-flaeche-4212",
+    "groesse": "Kartierte Fläche bodensaure Trocken- und Halbtrockenrasen (Biotopcode 4212), Flächen+Linien+Punkte",
+    "wert": 226.2,
+    "einheit": "ha",
+    "bezugsjahr": 2002,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Code 4212",
+    "status": "belegt",
+    "anmerkung": "Erfassung 1996–2014, Stand um 2000; Untergrenze der wertvollen Ausprägungen, kein FFH-LRT"
+  },
+  {
+    "id": "olm-obk-flaeche-4213",
+    "groesse": "Kartierte Fläche Borstgrasrasen (Biotopcode 4213), Flächen+Linien+Punkte",
+    "wert": 436.2,
+    "einheit": "ha",
+    "bezugsjahr": 2002,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Code 4213",
+    "status": "belegt",
+    "anmerkung": "Erfassung 1996–2014, Stand um 2000; Untergrenze der wertvollen Ausprägungen, kein FFH-LRT"
+  },
+  {
+    "id": "olm-obk-flaeche-5610",
+    "groesse": "Kartierte Fläche Zwergstrauch- und Ginsterheiden (Biotopcode 5610), Flächen+Linien+Punkte",
+    "wert": 550.5,
+    "einheit": "ha",
+    "bezugsjahr": 2002,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Code 5610",
+    "status": "belegt",
+    "anmerkung": "Erfassung 1996–2014, Stand um 2000; Untergrenze der wertvollen Ausprägungen, kein FFH-LRT"
+  },
+  {
+    "id": "olm-obk-flaeche-4731",
+    "groesse": "Kartierte Fläche geschützte trockenwarme Staudenfluren (Biotopcode 4731), Flächen+Linien+Punkte",
+    "wert": 1356.7,
+    "einheit": "ha",
+    "bezugsjahr": 2002,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Code 4731",
+    "status": "belegt",
+    "anmerkung": "Erfassung 1996–2014, Stand um 2000; Untergrenze der wertvollen Ausprägungen, kein FFH-LRT"
+  },
+  {
+    "id": "olm-obk-flaeche-6223",
+    "groesse": "Kartierte Fläche Trocken- und Felsgebüsche (Biotopcode 6223), Flächen+Linien+Punkte",
+    "wert": 1962.9,
+    "einheit": "ha",
+    "bezugsjahr": 2002,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Code 6223",
+    "status": "belegt",
+    "anmerkung": "Erfassung 1996–2014, Stand um 2000; Untergrenze der wertvollen Ausprägungen, kein FFH-LRT"
+  },
+  {
+    "id": "olm-obk-4211-objektgroesse-median",
+    "groesse": "Median der Objektgröße basiphiler Trocken-/Halbtrockenrasen (Flächenobjekte)",
+    "wert": 0.27,
+    "einheit": "ha",
+    "bezugsjahr": 2002,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Code 4211, 19.452 Flächenobjekte",
+    "status": "belegt",
+    "anmerkung": "Mittel 0,71 ha"
+  },
+  {
+    "id": "olm-obk-4211-anteil-verbuscht",
+    "groesse": "Anteil der Fläche basiphiler Trocken-/Halbtrockenrasen, deren Kurzbeschreibung Verbuschung oder Gehölzaufwuchs nennt",
+    "wert": 20,
+    "einheit": "%",
+    "bezugsjahr": 2002,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Code 4211, Textsuche CHARAKTERI/WERTBESTIM",
+    "status": "schaetzung",
+    "anmerkung": "Stichwortsuche (verbusch, Gehölzaufwuchs/-anflug); Kiefer erwähnt 12 %, Fiederzwenke 22 %, Brache/Versaumung 18 %, Beweidung 17 % der Fläche; Erwähnung heißt nicht Dominanz"
+  },
+  {
+    "id": "olm-obk-4211-anteil-wacholder",
+    "groesse": "Anteil der Fläche basiphiler Trocken-/Halbtrockenrasen mit Wacholder in der Kurzbeschreibung",
+    "wert": 6,
+    "einheit": "%",
+    "bezugsjahr": 2002,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Code 4211",
+    "status": "schaetzung",
+    "anmerkung": "1.022 Objekte, 644 ha; Näherung für Wacholderheiden (FFH 5130)"
+  },
+  {
+    "id": "olm-obk-4211-wertstufe-hoch",
+    "groesse": "Anteil überdurchschnittlich bis hervorragend bewerteter Fläche, basiphile Trocken-/Halbtrockenrasen",
+    "wert": 73,
+    "einheit": "%",
+    "bezugsjahr": 2002,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Code 4211, Feld WERTSTUFE",
+    "status": "belegt"
+  },
+  {
+    "id": "olm-obk-5610-anteil-kiefer",
+    "groesse": "Anteil der Fläche von Zwergstrauch-/Ginsterheiden mit Kiefer in der Kurzbeschreibung",
+    "wert": 28,
+    "einheit": "%",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "tlubn-2026-offenlandbiotopkartierung-datensatz",
+    "fundstelle": "eigene Auswertung, Code 5610",
+    "status": "schaetzung"
+  },
+  {
+    "id": "olm-hiekel-kalkrasen-th",
+    "groesse": "Fläche Kalk-Trocken- und Halbtrockenrasen in Thüringen (Übersichtswert)",
+    "wert": 9000,
+    "einheit": "ha",
+    "bezugsjahr": 2004,
+    "geltung": "Thüringen",
+    "quelle": "hiekel-2004-naturraeume-thueringens",
+    "fundstelle": "S. 22–23",
+    "status": "belegt",
+    "anmerkung": "„ca.“; Grundlage im Werk nicht genannt"
+  },
+  {
+    "id": "olm-anteil-th-an-de-6210",
+    "groesse": "Thüringer Kalkrasenfläche im Verhältnis zur LRT-6210-Fläche der kontinentalen Region Deutschlands",
+    "spanne": [
+      31,
+      41
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, kontinentale Region",
+    "quelle": "hlnug-2025-lrt-vergleich-he-de",
+    "fundstelle": "eigene Rechnung: 9.000 ha (Hiekel 2004) bzw. 11.863 ha (OBK) / 29.163 ha (6210 DE kon. 2025)",
+    "status": "schaetzung",
+    "anmerkung": "Biotoptyp und LRT nicht deckungsgleich, Bezugsjahre verschieden; nur Größenordnung"
+  },
+  {
+    "id": "olm-de-flaeche-6210-2025",
+    "groesse": "Fläche LRT 6210, Deutschland kontinentale Region, FFH-Bericht 2025",
+    "wert": 29163,
+    "einheit": "ha",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, kontinentale Region",
+    "quelle": "hlnug-2025-lrt-vergleich-he-de",
+    "fundstelle": "Zeile 6210, Spalte DE kontinental 2025 (Ergänzung Offenland)",
+    "status": "belegt",
+    "anmerkung": "2019: 29302 ha; 2025 gesamt U2, sich verschlechternd; Lesart aus PDF-Wortlage"
+  },
+  {
+    "id": "olm-de-flaeche-6240-2025",
+    "groesse": "Fläche LRT 6240, Deutschland kontinentale Region, FFH-Bericht 2025",
+    "wert": 1343,
+    "einheit": "ha",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, kontinentale Region",
+    "quelle": "hlnug-2025-lrt-vergleich-he-de",
+    "fundstelle": "Zeile 6240, Spalte DE kontinental 2025 (Ergänzung Offenland)",
+    "status": "belegt",
+    "anmerkung": "2019: 1306 ha; 2025 durchweg U2; Lesart aus PDF-Wortlage"
+  },
+  {
+    "id": "olm-de-flaeche-6110-2025",
+    "groesse": "Fläche LRT 6110, Deutschland kontinentale Region, FFH-Bericht 2025",
+    "wert": 324,
+    "einheit": "ha",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, kontinentale Region",
+    "quelle": "hlnug-2025-lrt-vergleich-he-de",
+    "fundstelle": "Zeile 6110, Spalte DE kontinental 2025 (Ergänzung Offenland)",
+    "status": "belegt",
+    "anmerkung": "2019: 354 ha; 2025 U1; Lesart aus PDF-Wortlage"
+  },
+  {
+    "id": "olm-de-flaeche-5130-2025",
+    "groesse": "Fläche LRT 5130, Deutschland kontinentale Region, FFH-Bericht 2025",
+    "wert": 4773,
+    "einheit": "ha",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, kontinentale Region",
+    "quelle": "hlnug-2025-lrt-vergleich-he-de",
+    "fundstelle": "Zeile 5130, Spalte DE kontinental 2025 (Ergänzung Offenland)",
+    "status": "belegt",
+    "anmerkung": "2019: 4703 ha; 2025 U1, sich verbessernd; Lesart aus PDF-Wortlage"
+  },
+  {
+    "id": "olm-de-flaeche-6230-2025",
+    "groesse": "Fläche LRT 6230, Deutschland kontinentale Region, FFH-Bericht 2025",
+    "wert": 6933,
+    "einheit": "ha",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, kontinentale Region",
+    "quelle": "hlnug-2025-lrt-vergleich-he-de",
+    "fundstelle": "Zeile 6230, Spalte DE kontinental 2025 (Ergänzung Offenland)",
+    "status": "belegt",
+    "anmerkung": "2019: 5806 ha; 2025 U1; Lesart aus PDF-Wortlage"
+  },
+  {
+    "id": "olm-de-flaeche-4030-2025",
+    "groesse": "Fläche LRT 4030, Deutschland kontinentale Region, FFH-Bericht 2025",
+    "wert": 27961,
+    "einheit": "ha",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, kontinentale Region",
+    "quelle": "hlnug-2025-lrt-vergleich-he-de",
+    "fundstelle": "Zeile 4030, Spalte DE kontinental 2025 (Ergänzung Offenland)",
+    "status": "belegt",
+    "anmerkung": "2019: 32519 ha; 2025 durchweg U2; Lesart aus PDF-Wortlage"
+  },
+  {
+    "id": "olm-de-flaeche-8230-2025",
+    "groesse": "Fläche LRT 8230, Deutschland kontinentale Region, FFH-Bericht 2025",
+    "wert": 492,
+    "einheit": "ha",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, kontinentale Region",
+    "quelle": "hlnug-2025-lrt-vergleich-he-de",
+    "fundstelle": "Zeile 8230, Spalte DE kontinental 2025 (Ergänzung Offenland)",
+    "status": "belegt",
+    "anmerkung": "2019: 559 ha; 2025 U1 (2019 FV); Lesart aus PDF-Wortlage"
+  },
+  {
+    "id": "olm-de-flaeche-6120-2025",
+    "groesse": "Fläche LRT 6120, Deutschland kontinentale Region, FFH-Bericht 2025",
+    "wert": 917,
+    "einheit": "ha",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, kontinentale Region",
+    "quelle": "hlnug-2025-lrt-vergleich-he-de",
+    "fundstelle": "Zeile 6120, Spalte DE kontinental 2025 (Ergänzung Offenland)",
+    "status": "belegt",
+    "anmerkung": "2019: 837 ha; 2025 U2; Lesart aus PDF-Wortlage"
+  },
+  {
+    "id": "olm-de-flaeche-2330-2025",
+    "groesse": "Fläche LRT 2330, Deutschland kontinentale Region, FFH-Bericht 2025",
+    "wert": 4218,
+    "einheit": "ha",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland, kontinentale Region",
+    "quelle": "hlnug-2025-lrt-vergleich-he-de",
+    "fundstelle": "Zeile 2330, Spalte DE kontinental 2025 (Ergänzung Offenland)",
+    "status": "belegt",
+    "anmerkung": "2019: 3973 ha; 2025 U2; Lesart aus PDF-Wortlage"
+  },
+  {
+    "id": "olm-schlehe-ausbreitung",
+    "groesse": "Ausbreitungsgeschwindigkeit der Schlehe in Grünlandbrachen (Weinbergsbrachen)",
+    "wert": 0.5,
+    "spanne": [
+      0.3,
+      1.0
+    ],
+    "einheit": "m/a",
+    "bezugsjahr": 2006,
+    "geltung": "Baden-Württemberg",
+    "quelle": "schreiber-2009-weinbergsbrachen-offenhaltung",
+    "fundstelle": "S. 22, 24",
+    "status": "belegt",
+    "anmerkung": "unter 0,3 auf flachgründig-trockenen, über 1 auf tiefgründig-frischen Böden"
+  },
+  {
+    "id": "olm-brache-30j-wald",
+    "groesse": "Höhe der höchsten (Vor-)Wälder auf ungestörten Sukzessionsparzellen nach gut 30 Jahren Brache",
+    "wert": 18,
+    "einheit": "m",
+    "bezugsjahr": 2006,
+    "geltung": "Baden-Württemberg",
+    "quelle": "schreiber-2009-weinbergsbrachen-offenhaltung",
+    "fundstelle": "S. 23–24, Abb. 3",
+    "status": "belegt",
+    "anmerkung": "Spannweite aller Parzellen: fast gehölzfrei bis >18 m mit Kronenschluss; 2000 schon bis 16 m"
+  },
+  {
+    "id": "olm-teck-gebuesch-alter",
+    "groesse": "Alter eines geschlossenen Gebüschs (70–90 % Strauchdeckung) auf ehemaliger Schafweide (Kalkmagerrasen)",
+    "spanne": [
+      30,
+      40
+    ],
+    "einheit": "a",
+    "bezugsjahr": 1990,
+    "geltung": "Schwäbische Alb",
+    "quelle": "poschlod-1991-diasporenbank-kalkmagerrasen",
+    "fundstelle": "S. 894",
+    "status": "belegt",
+    "anmerkung": "junge Schlehenbrache daneben 9–13 Jahre alt"
+  },
+  {
+    "id": "olm-teck-brache-schlehe-alter",
+    "groesse": "Alter des Schlehengebüschs in einer jungen Kalkmagerrasen-Brache",
+    "spanne": [
+      9,
+      13
+    ],
+    "einheit": "a",
+    "bezugsjahr": 1990,
+    "geltung": "Schwäbische Alb",
+    "quelle": "poschlod-1991-diasporenbank-kalkmagerrasen",
+    "fundstelle": "S. 894",
+    "status": "belegt"
+  },
+  {
+    "id": "olm-alb-verlust-1960-1980",
+    "groesse": "Rückgang der Kalkmagerrasenfläche in fünf Landkreisen der Schwäbischen Alb 1960–1980",
+    "wert": 1800,
+    "einheit": "ha",
+    "bezugsjahr": 1980,
+    "geltung": "Schwäbische Alb",
+    "quelle": "poschlod-1991-diasporenbank-kalkmagerrasen",
+    "fundstelle": "S. 893 (sekundär nach Mattern et al. 1980)",
+    "status": "schaetzung",
+    "anmerkung": "5.600 → ca. 3.800 ha (−32 %); die Hälfte durch natürliche Sukzession"
+  },
+  {
+    "id": "olm-leutra-gehoelz-1972",
+    "groesse": "Gehölzdeckung ungestörter Blaugras-Trockenrasen am Wellenkalk-Steilhang 1972",
+    "wert": 3,
+    "einheit": "%",
+    "bezugsjahr": 1972,
+    "geltung": "Thüringen",
+    "quelle": "heinrich-2016-leutratal-dauerflaeche",
+    "fundstelle": "S. 137, Tab. 5",
+    "status": "belegt",
+    "anmerkung": "18 m² von 600 m²"
+  },
+  {
+    "id": "olm-leutra-gehoelz-2008",
+    "groesse": "Gehölzdeckung derselben Fläche nach 36 Jahren ohne Nutzung",
+    "spanne": [
+      10,
+      16
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2008,
+    "geltung": "Thüringen",
+    "quelle": "heinrich-2016-leutratal-dauerflaeche",
+    "fundstelle": "S. 137, Tab. 5",
+    "status": "belegt",
+    "anmerkung": "berechnet 59 m², im Gelände geschätzt 96 m²; Zuwachs v. a. durch Kiefern"
+  },
+  {
+    "id": "olm-leutra-kiefernwald-prognose",
+    "groesse": "Erwartete Zeit bis zu lichtem Schwarzkiefernwald auf der Leutratal-Dauerfläche (ab 2008)",
+    "wert": 20,
+    "einheit": "a",
+    "bezugsjahr": 2008,
+    "geltung": "Thüringen",
+    "quelle": "heinrich-2016-leutratal-dauerflaeche",
+    "fundstelle": "S. 138",
+    "status": "schaetzung",
+    "anmerkung": "Einschätzung der Autoren"
+  },
+  {
+    "id": "olm-proesa-vorwald-alter",
+    "groesse": "Mittleres Alter spontaner Vorwälder (Kiefer, Birke, Aspe, Traubeneiche) auf Calluna-Heide eines ehemaligen Truppenübungsplatzes",
+    "wert": 25,
+    "einheit": "a",
+    "bezugsjahr": 2010,
+    "geltung": "Brandenburg",
+    "quelle": "appelfelder-2012-heidenutzung-proesa",
+    "fundstelle": "S. 47",
+    "status": "belegt",
+    "anmerkung": "Bestockungsgrad 0,5–1,1; Ernte 24 Fm/ha bzw. 60 Srm/ha"
+  },
+  {
+    "id": "olm-proesa-calluna-gruen",
+    "groesse": "Anteil grüner Calluna-Triebe nach 4 Jahren Heidschnuckenbeweidung (beweidet / unbeweidet)",
+    "wert": 54.2,
+    "einheit": "%",
+    "bezugsjahr": 2011,
+    "geltung": "Brandenburg",
+    "quelle": "appelfelder-2012-heidenutzung-proesa",
+    "fundstelle": "S. 12",
+    "status": "belegt",
+    "anmerkung": "unbeweidet 42,2 %"
+  },
+  {
+    "id": "olm-brennen-gehoelzfrei",
+    "groesse": "Dauer, über die jährliches kontrolliertes Winterbrennen Brachen gehölzfrei hielt",
+    "wert": 30,
+    "einheit": "a",
+    "bezugsjahr": 2006,
+    "geltung": "Baden-Württemberg",
+    "quelle": "schreiber-2009-weinbergsbrachen-offenhaltung",
+    "fundstelle": "S. 27",
+    "status": "belegt",
+    "anmerkung": "Ausnahme Schlehenstandort: Eindringen nach etwa 20 Jahren, aber geschwächt"
+  },
+  {
+    "id": "olm-streuabbau-brache",
+    "groesse": "Streuabbau auf gut durchlüfteten Brachböden in einem Jahr",
+    "wert": 10000,
+    "einheit": "kg TS/(ha·a)",
+    "bezugsjahr": 1979,
+    "geltung": "Baden-Württemberg",
+    "quelle": "schreiber-1980-brachflaechen-landschaftspflege",
+    "fundstelle": "S. 185",
+    "status": "belegt",
+    "anmerkung": "„mehr als“; Fiederzwenkenstreu auf Halbtrockenrasen wird dagegen nicht vollständig abgebaut (S. 191)"
+  },
+  {
+    "id": "olm-gelenkte-sukzession-aufwand",
+    "groesse": "Arbeitsaufwand für wiederholtes Auf-den-Stock-Setzen von Gehölzen auf Brachen (Anstieg über 22 Jahre)",
+    "spanne": [
+      9,
+      664
+    ],
+    "einheit": "AKh/ha",
+    "bezugsjahr": 2000,
+    "geltung": "Baden-Württemberg",
+    "quelle": "schreiber-2009-weinbergsbrachen-offenhaltung",
+    "fundstelle": "S. 25, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Oberstetten 9 (1977) → 268 (1998/99); Hepsisau 13 (1977) → 664 (1999/2000)"
+  },
+  {
+    "id": "olm-entbuschen-jung-40",
+    "groesse": "Entbuschen junger Gehölze (0,8–2,5 m, 40 % Deckung) mit Freischneider",
+    "wert": 594.9,
+    "spanne": [
+      594.9,
+      800.6
+    ],
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "beiersdorf-ullmann-2011-kostendatei-landschaftspflege",
+    "fundstelle": "Kap. 6.1.2",
+    "status": "belegt",
+    "anmerkung": "23,3 AKh/ha; 734 gewerblich, 800,60 Umwelttechnik; ohne MwSt."
+  },
+  {
+    "id": "olm-roden-gebuesch-geschlossen",
+    "groesse": "Roden geschlossener Gebüschfläche (100 % Deckung, 2–4 m) mit Motorsäge und Seilwinde bzw. Bagger",
+    "wert": 25239.5,
+    "spanne": [
+      20000,
+      31260
+    ],
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "beiersdorf-ullmann-2011-kostendatei-landschaftspflege",
+    "fundstelle": "Kap. 6.1.4, S. 183–184",
+    "status": "belegt",
+    "anmerkung": "590 AKh/ha (Motorsäge); Preisstand 2010"
+  },
+  {
+    "id": "olm-entbuschen-sachsen-spanne",
+    "groesse": "Standardkosten Erstentbuschung nach Gehölzdeckung und Erschwernis (Festbetrag Sachsen)",
+    "spanne": [
+      3600,
+      43500
+    ],
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2017,
+    "geltung": "Sachsen",
+    "quelle": "haefner-2017-standardkosten-entbuschung-sachsen",
+    "fundstelle": "Tab. 1, S. 4 (umgerechnet von EUR/m²)",
+    "status": "belegt",
+    "anmerkung": "Kalkulationswerte 0,398–4,836 €/m²"
+  },
+  {
+    "id": "olm-schafhutung-zuschuss",
+    "groesse": "Zuschussbedarf einer Schafhutung auf Kalkmagerrasen (Vollkosten minus Markterlös)",
+    "spanne": [
+      400,
+      500
+    ],
+    "einheit": "EUR/(ha·a)",
+    "bezugsjahr": 2007,
+    "geltung": "Fränkische Alb",
+    "quelle": "hampicke-2007-kulturlandschaft-knappe-kassen",
+    "fundstelle": "S. 4 (Tab. 1), S. 7",
+    "status": "schaetzung",
+    "anmerkung": "Modellrechnung; Arbeitsbedarf etwa 25 AKh/(ha·a)"
+  },
+  {
+    "id": "olm-schafhutung-arbeit",
+    "groesse": "Arbeitsbedarf Schafhutung je ha Kalkmagerrasen",
+    "wert": 25,
+    "einheit": "AKh/(ha·a)",
+    "bezugsjahr": 2007,
+    "geltung": "Deutschland",
+    "quelle": "hampicke-2007-kulturlandschaft-knappe-kassen",
+    "fundstelle": "S. 4",
+    "status": "schaetzung",
+    "anmerkung": "8 AKh je Mutterschaf × etwa 3 Mutterschafe/ha"
+  },
+  {
+    "id": "olm-ktbl-koppelschafe-defizit",
+    "groesse": "Fehlbetrag Landschaftspflege mit Schafen (Koppelhaltung, Beispiel Streuobstwiese) je ha Sommerweide",
+    "spanne": [
+      850,
+      950
+    ],
+    "einheit": "EUR/ha",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland (Biotopdaten Thüringen)",
+    "quelle": "ktbl-2025-landschaftspflege-schafe",
+    "fundstelle": "S. 12",
+    "status": "belegt",
+    "anmerkung": "Einzelkostenfreie Leistung −850 bis −950 €/ha je nach Schlaggröße 5/1 ha; 38–43 AKh/ha; ohne Fördergeld"
+  },
+  {
+    "id": "olm-heide-kulap-bb",
+    "groesse": "Pflegesatz Heidebeweidung mit Schafen (KULAP Brandenburg) ab 2009",
+    "wert": 280,
+    "einheit": "EUR/(ha·a)",
+    "bezugsjahr": 2009,
+    "geltung": "Brandenburg",
+    "quelle": "appelfelder-2012-heidenutzung-proesa",
+    "fundstelle": "S. 16, 79",
+    "status": "belegt",
+    "anmerkung": "vorher 220 €/ha"
+  },
+  {
+    "id": "olm-heide-besatz-proesa",
+    "groesse": "Besatzstärke Heidschnucken auf Calluna-Heide (Prösa)",
+    "wert": 1.36,
+    "einheit": "Mutterschafe/ha",
+    "bezugsjahr": 2010,
+    "geltung": "Brandenburg",
+    "quelle": "appelfelder-2012-heidenutzung-proesa",
+    "fundstelle": "S. 79",
+    "status": "belegt",
+    "anmerkung": "Vergleichsbetriebe 2,21–4,39"
+  },
+  {
+    "id": "olm-ziegen-besatz",
+    "groesse": "Besatzstärke Ziegen in der Landschaftspflege verbuschter Magerrasen",
+    "spanne": [
+      3,
+      6
+    ],
+    "einheit": "Mutterziegen/(ha·a)",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "beiersdorf-ullmann-2011-kostendatei-landschaftspflege",
+    "fundstelle": "Anhang 4, S. 503",
+    "status": "belegt",
+    "anmerkung": "Gehölzanteil im Futter 40–60 %; unter 20 % Verbuschung keine Ziegen mehr nötig"
+  },
+  {
+    "id": "olm-life-steppenrasen-budget",
+    "groesse": "Förderfähiges Budget LIFE-Projekt Steppenrasen Thüringens 2009–2015",
+    "wert": 4999444,
+    "einheit": "EUR",
+    "bezugsjahr": 2015,
+    "geltung": "Thüringen",
+    "quelle": "ec-life-2015-steppenrasen-thueringen",
+    "fundstelle": "Administrative Data",
+    "status": "belegt",
+    "anmerkung": "EU-Anteil 3.749.583 €; 13 Teilgebiete; Ankauf von 220 ha vorgesehen"
+  }
+]

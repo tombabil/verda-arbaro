@@ -29,3 +29,22 @@ Stand der Thüringer Agrarumweltförderung KULAP 2022 und einzige frei lesbare Z
 ## Grenzen
 
 Keine Fördersätze je ha im Text; der Satz je ha ergibt sich nur rechnerisch. Die Richtlinie selbst (Anlagen mit Sätzen) liegt auf Landesseiten mit Bot-Prüfung.
+
+**Ergänzung aus zweiter Auswertung (21.12.2026):**
+
+Parlamentsdrucksache (3 S.), am 21.12.2026 vollständig gelesen.
+
+## Wofür die Quelle taugt
+
+Amtliche Angaben zum KULAP 2022 (Förderperiode 2022/23–2027) und zur neuen Maßnahme G „Ganzjahresbeweidung“.
+
+## Kernaussagen (eigene Worte)
+
+- KULAP 2022 löste KULAP 2014 ab; erste Anträge Sommer 2022, Bewilligung Dezember 2022 (S. 1).
+- Maßnahme G fördert die ganzjährige, an Schutzziele angepasste Beweidung mit Rindern oder Pferden; Mindestgröße 5 ha. Stand 12.04.2023 bewilligt: 927 ha mit 357.997 € je Jahr; abgelehnt 59,5 ha mit 22.009 € (S. 2). Eigene Rechnung: rund 386 € je ha und Jahr.
+- Weide mit Rindern/Pferden und/oder Schafen/Ziegen auf Biotopgrünland bleibt als eigene Maßnahme; Wahl in Abstimmung mit der unteren Naturschutzbehörde (S. 3).
+- KULAP-Weidemaßnahmen verlangen eine Mindestbeweidungsintensität und schränken hohen Viehbesatz, Zufütterung, Düngung, Pflanzenschutzmittel und vorbeugende Parasitenmittel ein; teils Schonflächen oder Auszäunung (S. 3).
+
+## Grenzen
+
+Keine Prämiensätze je Maßnahmenstufe genannt.
