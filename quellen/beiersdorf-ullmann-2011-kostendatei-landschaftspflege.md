@@ -37,3 +37,12 @@ Zusätzlich gelesen: Maßnahmentyp 4 „Pflege von Hecken und Feldgehölzen“ (
 
 Ergänzt 21.12.2026 (Offenland): Der oft zitierte Wert 594,90 €/ha gilt für das Verfahren 6.1.2 „Entbuschen mit Kreissägeblatt am Freischneider“ bei Gehölzaufwuchs von 0,8–2,5 m Höhe, 2–7 cm Stammdurchmesser und 40 % Deckung (Maschinenring/Landwirt, 23,3 AKh/ha; gewerblich 734,00 €, Umwelttechnikunternehmen 800,60 €) (Kap. 6.1.2, S. 168 ff.). Nachentbuschen von Stockausschlag mit Dickichtmesser auf 30 % der Fläche kostet 353,70–480,43 €/ha bei 13,4 AKh/ha (Kap. 6.1.1, S. 165 ff.). Roden geschlossener Gebüschflächen (100 % Strauchdeckung, 2–4 m hoch, mit einzelnen Überhältern) mit Motorsäge und Seilwinde kostet dagegen 25.239,50 €/ha (Maschinenring, 590 AKh/ha) bzw. 31.260,25 €/ha (gewerblich), mit Bagger und Astschere 20.000,34 €/ha (Kap. 6.1.4, S. 183–184). Anhang 4 (S. 503–504): Ziegen fressen in der Landschaftspflege 40–60 % Gehölze; unter 20 % Verbuschung sind zur Erhaltungspflege keine Ziegen mehr nötig; Besatzstärke 3–6 Mutterziegen plus Lämmer je ha und Jahr, Beweidung höchstens 1–2× im Jahr, 10–20 Tage je Koppel. Anhang 2 (S. 500–501): Bei Erstbeweidung von Magerrasen vorher entbuschen, bei Folgebeweidung nachentbuschen, weil Schafe selektiv fressen.
 - Bäume schneiden mit Motorsäge und Hubsteiger 107,00–206,60 € je Baum, Kopfweiden schneiden 207,60–266,43 € je Baum, je nach Anbieter (Teilkosten, Maßnahmen 5.1.2 und 5.1.3, S. 147–152).
+
+## Ergänzt 21.12.2026 (Themenblock Bauwerke)
+
+Zusätzlich gelesen (Preisstand 2010, netto, je Anbietergruppe Maschinenring/Landwirt – gewerblich – Umwelttechnikunternehmen):
+- Benjeshecke, Graben mit Minibagger (Verfahren 9.3.12.1, S. 267–269): 10,26 / 12,45 / 13,78 €/m, 24,7 min/m; von Hand mit Spaten (9.3.12.2, S. 270–272): 10,04 / 12,37 / 13,90 €/m, 28,8 min/m; Material etwa 2–3 m³ je m aus der Umgebung; Bau Oktober–Dezember oder März–Mai; kürzere Hecken teurer je m (Faktor bis 1,45 bei 10 m).
+- Entfernen einer Grabenverrohrung (12.2.2, S. 421): 3,99–7,19 €/m.
+- Einbringen von Totholz oder Wurzelstöcken (13.2.2, S. 436–438): 18,50–28,54 € je Stück (Los 10 Stück, 5 km Transport).
+- Steinhaufen anlegen (13.2.3, S. 439–441): Lohn und Maschine 23,98 / 30,90 / 26,67 €/t; Material Schotter rund 16 €/t, Bruchsteine rund 35 €/t, Findlinge bis 500 €/t.
+- Trockenmauern, Nistkästen und Amphibienzäune enthält die Kostendatei nicht.

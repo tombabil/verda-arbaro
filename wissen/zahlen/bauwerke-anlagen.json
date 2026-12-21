@@ -1,0 +1,854 @@
+[
+  {
+    "id": "bw-kanzel-holz-afa",
+    "groesse": "Steuerliche Nutzungsdauer einer Kanzel aus Holz",
+    "wert": 5,
+    "einheit": "Jahre",
+    "bezugsjahr": 1996,
+    "geltung": "Deutschland",
+    "quelle": "bmf-1996-afa-tabelle-forstwirtschaft",
+    "fundstelle": "Nr. 4.5.5.1",
+    "status": "belegt",
+    "anmerkung": "AfA-Dauer, keine gemessene Haltbarkeit"
+  },
+  {
+    "id": "bw-kanzel-stahl-afa",
+    "groesse": "Steuerliche Nutzungsdauer einer Kanzel aus Stahl",
+    "wert": 10,
+    "einheit": "Jahre",
+    "bezugsjahr": 1996,
+    "geltung": "Deutschland",
+    "quelle": "bmf-1996-afa-tabelle-forstwirtschaft",
+    "fundstelle": "Nr. 4.5.5.2",
+    "status": "belegt"
+  },
+  {
+    "id": "bw-kanzel-holz-herstellerpreis",
+    "groesse": "Kaufpreis geschlossene Holzkanzel (2,5–5,5 m), Herstellerangaben aus Testberichten",
+    "spanne": [
+      637.5,
+      1599
+    ],
+    "einheit": "€/Stück",
+    "bezugsjahr": 2011,
+    "geltung": "Deutschland",
+    "quelle": "wuh-2004-2011-testrevier-kanzeln",
+    "fundstelle": "Hefte 6/2004 S. 104, 13/2007 S. 109, 3/2009 S. 111, 22/2010 S. 116–117, 14/2011 S. 101",
+    "status": "schaetzung",
+    "anmerkung": "Herstellerangaben, Preisstände 2004–2011, teils mit, teils ohne Lieferung und Aufbau"
+  },
+  {
+    "id": "bw-kanzel-stahl-herstellerpreis",
+    "groesse": "Kaufpreis Kanzel mit Stahlblech-Unterbau 4,5 m",
+    "wert": 1402,
+    "einheit": "€/Stück",
+    "bezugsjahr": 2004,
+    "geltung": "Deutschland",
+    "quelle": "wuh-2004-2011-testrevier-kanzeln",
+    "fundstelle": "Heft 6/2004, S. 105",
+    "status": "schaetzung",
+    "anmerkung": "Herstellerangabe"
+  },
+  {
+    "id": "bw-kanzel-montage",
+    "groesse": "Aufbauzeit Fertigkanzel oder Bausatz",
+    "spanne": [
+      2,
+      3
+    ],
+    "einheit": "h",
+    "bezugsjahr": 2011,
+    "geltung": "Deutschland",
+    "quelle": "wuh-2004-2011-testrevier-kanzeln",
+    "fundstelle": "13/2007 S. 108–109; 3/2009 S. 110; 22/2010 S. 116; 14/2011 S. 100",
+    "status": "schaetzung",
+    "anmerkung": "mit 2–3 Personen; Praxisbericht"
+  },
+  {
+    "id": "bw-kanzel-faustpreis",
+    "groesse": "Kaufpreis Kanzel, Faustzahl",
+    "wert": 1000,
+    "einheit": "€/Stück",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland",
+    "quelle": "pueckler-2021-uebernahme-reviereinrichtungen",
+    "fundstelle": "Abschnitt Faustzahlen",
+    "status": "schaetzung",
+    "anmerkung": "Preisstand höchstens 2021, brutto/netto nicht angegeben"
+  },
+  {
+    "id": "bw-offener-sitz-faustpreis",
+    "groesse": "Kaufpreis offener überdachter Hochsitz etwa 2 m, Faustzahl",
+    "wert": 400,
+    "einheit": "€/Stück",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland",
+    "quelle": "pueckler-2021-uebernahme-reviereinrichtungen",
+    "fundstelle": "Abschnitt Faustzahlen",
+    "status": "schaetzung"
+  },
+  {
+    "id": "bw-leiter-faustpreis",
+    "groesse": "Kaufpreis Ansitzleiter (freistehend bis Baumleiter 3,6 m), Faustzahl",
+    "spanne": [
+      140,
+      180
+    ],
+    "einheit": "€/Stück",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland",
+    "quelle": "pueckler-2021-uebernahme-reviereinrichtungen",
+    "fundstelle": "Abschnitt Faustzahlen",
+    "status": "schaetzung"
+  },
+  {
+    "id": "bw-schirm-eigenbau",
+    "groesse": "Kosten eines selbst gebauten Schirms",
+    "spanne": [
+      50,
+      100
+    ],
+    "einheit": "€/Stück",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland",
+    "quelle": "pueckler-2021-uebernahme-reviereinrichtungen",
+    "fundstelle": "Abschnitt Eigenbau",
+    "status": "schaetzung",
+    "anmerkung": "Praxisangabe"
+  },
+  {
+    "id": "bw-sitz-haltbarkeit-dach",
+    "groesse": "Haltbarkeit eines überdachten Sitzes aus unbehandeltem Holz",
+    "wert": 12,
+    "einheit": "Jahre",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland",
+    "quelle": "pueckler-2021-uebernahme-reviereinrichtungen",
+    "fundstelle": "Abschnitt Prüfung",
+    "status": "schaetzung",
+    "anmerkung": "Praxiserfahrung ohne Messung; ohne Dach etwa die Hälfte"
+  },
+  {
+    "id": "bw-drueckjagdbock-eigenbau-material",
+    "groesse": "Materialkosten Drückjagdbock im Eigenbau (1,80 m Standhöhe)",
+    "wert": 50,
+    "einheit": "€/Stück",
+    "bezugsjahr": 2018,
+    "geltung": "Deutschland",
+    "quelle": "hoeltmann-2018-drueckjagdbock-bauanleitung",
+    "fundstelle": "Artikel",
+    "status": "schaetzung",
+    "anmerkung": "Praxisangabe; etwa 2 h für eine Person mit Frontlader"
+  },
+  {
+    "id": "bw-kanzel-fahrbar-preis",
+    "groesse": "Händlerpreis fahrbare Kanzel auf 750-kg-Anhänger",
+    "spanne": [
+      5210,
+      5336
+    ],
+    "einheit": "€/Stück",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "truckscout24-2026-mobile-jagdkanzel",
+    "fundstelle": "zwei Inserate",
+    "status": "schaetzung",
+    "anmerkung": "netto; ein Fabrikat; Händlerangabe"
+  },
+  {
+    "id": "bw-ansitz-erstausstattung-lampertheim",
+    "groesse": "Planwert Ansitzeinrichtungen für Umstellung auf Regiejagd, 842 ha",
+    "wert": 42000,
+    "einheit": "€",
+    "bezugsjahr": 2023,
+    "geltung": "Lampertheim (Hessen)",
+    "quelle": "lampertheim-2023-umea-regiejagd",
+    "fundstelle": "Abschnitt Kosten",
+    "status": "schaetzung",
+    "anmerkung": "Planwert, Stückzahl nicht genannt; rechnerisch rund 50 €/ha"
+  },
+  {
+    "id": "bw-ansitz-kontrolle-lampertheim",
+    "groesse": "Planwert UVV-Kontrolle aller Ansitzeinrichtungen, 842 ha",
+    "wert": 15,
+    "einheit": "h/Jahr",
+    "bezugsjahr": 2023,
+    "geltung": "Lampertheim (Hessen)",
+    "quelle": "lampertheim-2023-umea-regiejagd",
+    "fundstelle": "Abschnitt Kosten",
+    "status": "schaetzung"
+  },
+  {
+    "id": "bw-schneise-breite-zh",
+    "groesse": "Mindestbreite von Schussschneisen und Krähenfüßen im Wald",
+    "wert": 5,
+    "einheit": "m",
+    "bezugsjahr": 2026,
+    "geltung": "Kanton Zürich",
+    "quelle": "zh-2026-faktenblatt-freihalteflaechen",
+    "fundstelle": "S. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "bw-freihalteflaeche-groesse-zh",
+    "groesse": "Empfohlene Größe einer Freihaltefläche für die Bejagung",
+    "spanne": [
+      20,
+      30
+    ],
+    "einheit": "a",
+    "bezugsjahr": 2026,
+    "geltung": "Kanton Zürich",
+    "quelle": "zh-2026-faktenblatt-freihalteflaechen",
+    "fundstelle": "S. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "bw-freihalteflaeche-betriebsdauer-zh",
+    "groesse": "Betriebsdauer einer Freihaltefläche",
+    "spanne": [
+      15,
+      20
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2009,
+    "geltung": "Kanton Zürich",
+    "quelle": "zh-2009-merkblatt-freihalteflaechen",
+    "fundstelle": "S. 4",
+    "status": "belegt",
+    "anmerkung": "mindestens 10 Jahre"
+  },
+  {
+    "id": "bw-freihalteflaeche-unterhalt-ag",
+    "groesse": "Unterhaltsbeitrag für Freihalteflächen",
+    "wert": 1500,
+    "einheit": "CHF/ha und Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Kanton Aargau, öffentlicher Wald",
+    "quelle": "ag-2025-erlaeuterungen-beitraege-waldbewirtschaftung",
+    "fundstelle": "Kap. 6, S. 14",
+    "status": "belegt",
+    "anmerkung": "Förderansatz, keine Ist-Kosten"
+  },
+  {
+    "id": "bw-wildkammer-miete",
+    "groesse": "Planwert Miete einer Wildkammer",
+    "wert": 2400,
+    "einheit": "€/Jahr",
+    "bezugsjahr": 2023,
+    "geltung": "Lampertheim (Hessen)",
+    "quelle": "lampertheim-2023-umea-regiejagd",
+    "fundstelle": "Abschnitt Kosten",
+    "status": "schaetzung",
+    "anmerkung": "dazu rund 1.000 €/Jahr Strom und Wasser"
+  },
+  {
+    "id": "bw-kuehlhalle-afa",
+    "groesse": "Steuerliche Nutzungsdauer Kühlhallen / Kühleinrichtungen",
+    "spanne": [
+      8,
+      20
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2000,
+    "geltung": "Deutschland",
+    "quelle": "bmf-2000-afa-tabelle-av",
+    "fundstelle": "Pos. 1.4, 6.4",
+    "status": "belegt"
+  },
+  {
+    "id": "bw-weg-neubau-alpen",
+    "groesse": "Neubaukosten Forstwege Bayerische Staatsforsten in den Alpenlandkreisen (150 km, 12,9 Mio. €)",
+    "wert": 86,
+    "einheit": "€/lfm",
+    "bezugsjahr": 2018,
+    "geltung": "Bayern, Hochgebirge",
+    "quelle": "bylt-2019-drs-18-2981-forstwegebau-alpen",
+    "fundstelle": "Antwort 1.1–1.2",
+    "status": "belegt",
+    "anmerkung": "eigene Umrechnung; Preisstände 2005–2018 gemischt"
+  },
+  {
+    "id": "bw-weg-neubau-hang-at",
+    "groesse": "Neubaukosten Forstweg am Hang (drei Projekte, netto)",
+    "spanne": [
+      21,
+      109
+    ],
+    "einheit": "€/lfm",
+    "bezugsjahr": 2013,
+    "geltung": "Österreich",
+    "quelle": "berchtold-2015-kostenanalyse-m321a",
+    "fundstelle": "S. 30–31",
+    "status": "belegt",
+    "anmerkung": "21 €/lfm Erdweg ohne Oberbau; 109 €/lfm mit Fels und Grabenquerungen; eigene Umrechnung"
+  },
+  {
+    "id": "bw-weg-neubau-thueringenforst-2013",
+    "groesse": "Mittlere Neubaukosten je Meter Wald- oder Forstweg, ThüringenForst",
+    "wert": 30,
+    "einheit": "€/m",
+    "bezugsjahr": 2013,
+    "geltung": "Thüringen, Landeswald",
+    "quelle": "thueringenforst-2026-waldwegebau",
+    "fundstelle": "Webseite Waldwegebau",
+    "status": "belegt",
+    "anmerkung": "ohne Angaben zu Wegeklasse und Gelände; deutlich unter anderen Werten"
+  },
+  {
+    "id": "bw-deckschicht-nutzungsdauer",
+    "groesse": "Nutzungsdauer ungebundene Deckschicht ländlicher Wege",
+    "wert": 25,
+    "einheit": "Jahre",
+    "bezugsjahr": 2010,
+    "geltung": "Deutschland",
+    "quelle": "abbv-2010-nutzungsdauern",
+    "fundstelle": "Tab. 8 Nr. 8.8",
+    "status": "belegt",
+    "anmerkung": "Rechenkonvention der Ablösungsverordnung; Unterhalt 5 % der Baukosten je Jahr"
+  },
+  {
+    "id": "bw-deckschicht-unterhalt",
+    "groesse": "Jährlicher Unterhalt ungebundene Deckschicht in % der Baukosten",
+    "wert": 5,
+    "einheit": "%/Jahr",
+    "bezugsjahr": 2010,
+    "geltung": "Deutschland",
+    "quelle": "abbv-2010-nutzungsdauern",
+    "fundstelle": "Tab. 8 Nr. 8.8",
+    "status": "belegt"
+  },
+  {
+    "id": "bw-rohrdurchlass-nutzungsdauer",
+    "groesse": "Nutzungsdauer Rohrdurchlass",
+    "wert": 80,
+    "einheit": "Jahre",
+    "bezugsjahr": 2010,
+    "geltung": "Deutschland",
+    "quelle": "abbv-2010-nutzungsdauern",
+    "fundstelle": "Tab. 9",
+    "status": "belegt",
+    "anmerkung": "Unterhalt 2 % je Jahr"
+  },
+  {
+    "id": "bw-bruecke-stahlbeton-nutzungsdauer",
+    "groesse": "Nutzungsdauer Brücke Stahlbeton (Überbau / Unterbau)",
+    "spanne": [
+      70,
+      110
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2010,
+    "geltung": "Deutschland",
+    "quelle": "abbv-2010-nutzungsdauern",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Unterhalt 0,8 bzw. 0,5 % je Jahr"
+  },
+  {
+    "id": "bw-bruecke-holz-nutzungsdauer",
+    "groesse": "Nutzungsdauer Holzbrücke (ungeschützt / geschütztes Tragwerk)",
+    "spanne": [
+      30,
+      60
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2010,
+    "geltung": "Deutschland",
+    "quelle": "abbv-2010-nutzungsdauern",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Unterhalt 2,5 bzw. 2 % je Jahr"
+  },
+  {
+    "id": "bw-bruecke-moor-kosten",
+    "groesse": "Ersatzneubau Stahlbetonbrücke 41,6 m² auf Spundwänden im Moor, netto je m²",
+    "wert": 5860,
+    "einheit": "€/m²",
+    "bezugsjahr": 2021,
+    "geltung": "Niedersachsen, Wirtschaftsweg",
+    "quelle": "arl-bs-2021-brueckenplanung-bw-104",
+    "fundstelle": "S. 6–7",
+    "status": "belegt",
+    "anmerkung": "Entwurfsschätzung 243.697 € netto; wegen Gründung Obergrenze"
+  },
+  {
+    "id": "bw-bruecke-hauptpruefung",
+    "groesse": "Intervall Hauptprüfung von Brücken ab 2 m lichter Weite (DIN 1076)",
+    "wert": 6,
+    "einheit": "Jahre",
+    "bezugsjahr": 2022,
+    "geltung": "Rheinland-Pfalz, Staatswald",
+    "quelle": "landesforsten-rlp-2022-handbuch-walderschliessung",
+    "fundstelle": "S. 32–33",
+    "status": "belegt",
+    "anmerkung": "einfache Prüfung alle 3 Jahre"
+  },
+  {
+    "id": "bw-wendeplatte-durchmesser",
+    "groesse": "Durchmesser einer Wendeplatte am LKW-Weg",
+    "wert": 24,
+    "einheit": "m",
+    "bezugsjahr": 2022,
+    "geltung": "Rheinland-Pfalz",
+    "quelle": "landesforsten-rlp-2022-handbuch-walderschliessung",
+    "fundstelle": "S. 21",
+    "status": "belegt",
+    "anmerkung": "Bayern mindestens 20 m (lwf-2019-merkblatt-41-forstwege)"
+  },
+  {
+    "id": "bw-nasslager-investition",
+    "groesse": "Investitionskosten Nasslager je Festmeter",
+    "wert": 4.7,
+    "einheit": "€/fm",
+    "bezugsjahr": 2019,
+    "geltung": "Bayerische Staatsforsten",
+    "quelle": "lutze-2023-lwf-leitfaden-nasslager",
+    "fundstelle": "Tab. 2, S. 28",
+    "status": "belegt",
+    "anmerkung": "netto; Betrieb 3,10 €/fm, Fracht 14,00 €/fm"
+  },
+  {
+    "id": "bw-nasslager-kapazitaet",
+    "groesse": "Kapazität Nasslager je ha",
+    "spanne": [
+      15000,
+      19000
+    ],
+    "einheit": "fm/ha",
+    "bezugsjahr": 2023,
+    "geltung": "Bayern",
+    "quelle": "lutze-2023-lwf-leitfaden-nasslager",
+    "fundstelle": "Tab. 1, S. 14",
+    "status": "belegt",
+    "anmerkung": "2 bis 4 Polterbahnen"
+  },
+  {
+    "id": "bw-nasslager-erlaubnis",
+    "groesse": "Laufzeit der wasserrechtlichen Erlaubnis eines Nasslagers",
+    "wert": 10,
+    "einheit": "Jahre",
+    "bezugsjahr": 2023,
+    "geltung": "Bayern",
+    "quelle": "lutze-2023-lwf-leitfaden-nasslager",
+    "fundstelle": "S. 8–9",
+    "status": "belegt",
+    "anmerkung": "in der Regel; Vorlauf 1–2 Jahre"
+  },
+  {
+    "id": "bw-schranke-listenpreis",
+    "groesse": "Listenpreis Waldwegschranke 3–5 m ohne Montage",
+    "spanne": [
+      660.9,
+      743.6
+    ],
+    "einheit": "€/Stück",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland",
+    "quelle": "dambach-2021-katalog-wegschranken",
+    "fundstelle": "S. 177–178",
+    "status": "schaetzung",
+    "anmerkung": "Herstellerangabe"
+  },
+  {
+    "id": "bw-durchlass-rohr-kosten",
+    "groesse": "Kalkulationsrichtwert Durchlassrohr",
+    "wert": 27,
+    "einheit": "€/lfm",
+    "bezugsjahr": 2014,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2014-waldpost-baerenfels-erschliessung",
+    "fundstelle": "Tabelle",
+    "status": "belegt",
+    "anmerkung": "Durchmesser nicht genannt"
+  },
+  {
+    "id": "bw-rueckeweg-neubau",
+    "groesse": "Neubau Rückeweg (Raupe / Bagger)",
+    "spanne": [
+      3.0,
+      4.5
+    ],
+    "einheit": "€/lfm",
+    "bezugsjahr": 2014,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2014-waldpost-baerenfels-erschliessung",
+    "fundstelle": "Tabelle",
+    "status": "belegt",
+    "anmerkung": "Instandsetzung 1,50–2,50 €/lfm"
+  },
+  {
+    "id": "bw-wanderweg-pflege-th",
+    "groesse": "Landeszuweisung für Pflege des touristischen Wanderwegenetzes je km",
+    "wert": 455,
+    "einheit": "€/km und Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2025-drs-8-1462-rennsteig",
+    "fundstelle": "S. 2",
+    "status": "belegt",
+    "anmerkung": "Obergrenze; eigene Rechnung aus bis 2 Mio. € für rund 4.400 km"
+  },
+  {
+    "id": "bw-wanderweg-foerderung-by",
+    "groesse": "Festbetrag Wegepflege für Wandervereine außerhalb der Alpen",
+    "wert": 10,
+    "einheit": "€/km und Jahr",
+    "bezugsjahr": 2025,
+    "geltung": "Bayern",
+    "quelle": "stmuv-2025-foer-gawau-wanderwege",
+    "fundstelle": "Nr. 37.4.2",
+    "status": "belegt",
+    "anmerkung": "40 €/km in den Alpen; Zuschuss, keine Vollkosten"
+  },
+  {
+    "id": "bw-halle-nhk2010",
+    "groesse": "Normalherstellungskosten landwirtschaftliche Mehrzweckhalle, Standardstufe 3–5",
+    "spanne": [
+      245,
+      350
+    ],
+    "einheit": "€/m² BGF",
+    "bezugsjahr": 2010,
+    "geltung": "Deutschland",
+    "quelle": "immowertv-2021",
+    "fundstelle": "Anlage 4, Gebäudeart 18.5",
+    "status": "belegt",
+    "anmerkung": "brutto einschließlich Baunebenkosten"
+  },
+  {
+    "id": "bw-kaltlager-nhk2010",
+    "groesse": "Normalherstellungskosten Kaltlager, Standardstufe 3–5",
+    "spanne": [
+      350,
+      640
+    ],
+    "einheit": "€/m² BGF",
+    "bezugsjahr": 2010,
+    "geltung": "Deutschland",
+    "quelle": "immowertv-2021",
+    "fundstelle": "Anlage 4, Gebäudeart 16.1",
+    "status": "belegt",
+    "anmerkung": "brutto"
+  },
+  {
+    "id": "bw-betriebsgebaeude-gnd",
+    "groesse": "Gesamtnutzungsdauer landwirtschaftliche Betriebsgebäude",
+    "wert": 30,
+    "einheit": "Jahre",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland",
+    "quelle": "immowertv-2021",
+    "fundstelle": "Anlage 1",
+    "status": "belegt",
+    "anmerkung": "Lager- und Werkstattgebäude 40 Jahre"
+  },
+  {
+    "id": "bw-betriebsgebaeude-th-2024",
+    "groesse": "Veranschlagte Baukosten neuer landwirtschaftlicher Betriebsgebäude je m² Nutzfläche (Genehmigungen)",
+    "wert": 460,
+    "einheit": "€/m²",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen",
+    "quelle": "tls-2025-statistischer-bericht-baugenehmigungen-2024",
+    "fundstelle": "Tab. 2, S. 11, Nr. 18",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung: 14,104 Mio. € für 30.500 m²; mit Umsatzsteuer"
+  },
+  {
+    "id": "bw-einstellraum-at",
+    "groesse": "Pauschalsatz Maschinen- und Geräteeinstellraum in Leichtbau",
+    "wert": 362,
+    "einheit": "€/m²",
+    "bezugsjahr": 2021,
+    "geltung": "Österreich",
+    "quelle": "bmlrt-2021-pauschalkostensaetze-baukosten",
+    "fundstelle": "S. 10",
+    "status": "belegt",
+    "anmerkung": "netto; massiv 473 €/m²"
+  },
+  {
+    "id": "bw-forstbetrieb-nicht-anerkannt",
+    "groesse": "Waldfläche, die in Entscheidungen nicht als Forstbetrieb im Sinne des § 35 Abs. 1 Nr. 1 BauGB anerkannt wurde",
+    "wert": 6.34,
+    "einheit": "ha",
+    "bezugsjahr": 2014,
+    "geltung": "Deutschland (Einzelfälle)",
+    "quelle": "vg-gelsenkirchen-2014-9-k-4057-12-forstbetrieb",
+    "fundstelle": "Rn. 25–31",
+    "status": "belegt",
+    "anmerkung": "ebenso 5,5 ha (VG München 2023) und 6,9 + 3,5 ha (VG Saarland 2009)"
+  },
+  {
+    "id": "bw-erholung-aufwand-staatswald",
+    "groesse": "Aufwand Produktbereich Erholung und Umweltbildung im Staatswald",
+    "wert": 28,
+    "einheit": "€/ha Holzboden",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland",
+    "quelle": "bmleh-2026-tbn-forst-2024-tabellen",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Körperschaftswald 32, Privatwald ab 200 ha 3 €/ha"
+  },
+  {
+    "id": "bw-nistkasten-listenpreis",
+    "groesse": "Listenpreis Nistkasten für Höhlen- und Nischenbrüter",
+    "spanne": [
+      32.95,
+      47.62
+    ],
+    "einheit": "€/Stück",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland",
+    "quelle": "wetzlar-2024-foerdergegenstaende-biodiversitaet",
+    "fundstelle": "S. 1–3",
+    "status": "schaetzung",
+    "anmerkung": "Listenpreise"
+  },
+  {
+    "id": "bw-fledermauskasten-listenpreis",
+    "groesse": "Listenpreis Fledermauskasten (Rundkasten bis Winterkasten)",
+    "spanne": [
+      32,
+      199
+    ],
+    "einheit": "€/Stück",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland",
+    "quelle": "hendel-2021-fledermauskaesten-wald",
+    "fundstelle": "S. 2, Tab. 1",
+    "status": "schaetzung",
+    "anmerkung": "Listenpreise"
+  },
+  {
+    "id": "bw-fledermauskasten-lebensdauer-holzbeton",
+    "groesse": "Lebensdauer Fledermauskasten aus Holzbeton",
+    "spanne": [
+      25,
+      30
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2002,
+    "geltung": "Deutschland",
+    "quelle": "huebner-2002-fledermauskaesten",
+    "fundstelle": "S. 155",
+    "status": "schaetzung",
+    "anmerkung": "Herstellergarantie; Holzkästen bei Wartung mindestens 20 Jahre (Praxis)"
+  },
+  {
+    "id": "bw-fledermauskasten-erstnachweis",
+    "groesse": "Zeit bis zum ersten Fledermausnachweis in neuen Kastengruppen (Mittel)",
+    "wert": 2,
+    "einheit": "Jahre",
+    "bezugsjahr": 2016,
+    "geltung": "Bayern, 146 Kastengruppen",
+    "quelle": "zahn-hammer-2017-fledermauskaesten",
+    "fundstelle": "S. 30",
+    "status": "belegt"
+  },
+  {
+    "id": "bw-fledermauskasten-wochenstube",
+    "groesse": "Anteil der Kastengruppen mit Wochenstuben",
+    "wert": 17,
+    "einheit": "%",
+    "bezugsjahr": 2016,
+    "geltung": "Bayern, 146 Kastengruppen",
+    "quelle": "zahn-hammer-2017-fledermauskaesten",
+    "fundstelle": "S. 27, 29",
+    "status": "belegt",
+    "anmerkung": "alte Gruppen mit über 30 Kästen 50 %"
+  },
+  {
+    "id": "bw-fledermauskasten-besetzt-13j",
+    "groesse": "Anteil der Kästen, die nach 13 Jahren mindestens einmal besetzt waren",
+    "wert": 96,
+    "einheit": "%",
+    "bezugsjahr": 2017,
+    "geltung": "Hienheimer Forst (Bayern)",
+    "quelle": "hirschfelder-2019-fledermausmonitoring-hienheim",
+    "fundstelle": "S. 27",
+    "status": "belegt"
+  },
+  {
+    "id": "bw-fledermauskasten-kontrolle",
+    "groesse": "Arbeitsaufwand eines Kontrolldurchgangs für rund 666 Kästen",
+    "wert": 5,
+    "einheit": "Manntage",
+    "bezugsjahr": 2017,
+    "geltung": "Hienheimer Forst (Bayern)",
+    "quelle": "hirschfelder-2019-fledermausmonitoring-hienheim",
+    "fundstelle": "S. 25–26",
+    "status": "belegt"
+  },
+  {
+    "id": "bw-benjeshecke-kosten",
+    "groesse": "Anlage Benjeshecke je laufendem Meter (drei Anbietergruppen, Bagger oder Spaten)",
+    "spanne": [
+      10.04,
+      13.9
+    ],
+    "einheit": "€/m",
+    "bezugsjahr": 2010,
+    "geltung": "Deutschland",
+    "quelle": "beiersdorf-ullmann-2011-kostendatei-landschaftspflege",
+    "fundstelle": "Verfahren 9.3.12.1–9.3.12.2, S. 267–272",
+    "status": "belegt",
+    "anmerkung": "netto; 24,7–28,8 min/m"
+  },
+  {
+    "id": "bw-totholz-einbringen",
+    "groesse": "Einbringen von Totholz oder Wurzelstock je Stück",
+    "spanne": [
+      18.5,
+      28.54
+    ],
+    "einheit": "€/Stück",
+    "bezugsjahr": 2010,
+    "geltung": "Deutschland",
+    "quelle": "beiersdorf-ullmann-2011-kostendatei-landschaftspflege",
+    "fundstelle": "Verfahren 13.2.2, S. 436–438",
+    "status": "belegt",
+    "anmerkung": "netto"
+  },
+  {
+    "id": "bw-steinhaufen-lohn",
+    "groesse": "Lohn und Maschine für Anlage von Steinhaufen je Tonne",
+    "spanne": [
+      23.98,
+      30.9
+    ],
+    "einheit": "€/t",
+    "bezugsjahr": 2010,
+    "geltung": "Deutschland",
+    "quelle": "beiersdorf-ullmann-2011-kostendatei-landschaftspflege",
+    "fundstelle": "Verfahren 13.2.3, S. 439–441",
+    "status": "belegt",
+    "anmerkung": "netto, ohne Material"
+  },
+  {
+    "id": "bw-trockenmauer-sanierung-sn",
+    "groesse": "Einheitskosten Sanierung Trockenmauer je m² sichtbarer Mauerfläche",
+    "wert": 733,
+    "einheit": "€/m²",
+    "bezugsjahr": 2026,
+    "geltung": "Sachsen",
+    "quelle": "smekul-2026-einheitskosten-frl-ne",
+    "fundstelle": "S. 3",
+    "status": "belegt",
+    "anmerkung": "netto, 872 € brutto; Förder-Einheitskosten"
+  },
+  {
+    "id": "bw-amphibien-durchlass-bw",
+    "groesse": "Durchschnittskosten Amphibiendurchlass an Straßen",
+    "wert": 840,
+    "einheit": "€/m",
+    "bezugsjahr": 2005,
+    "geltung": "Baden-Württemberg",
+    "quelle": "rh-bw-2006-amphibienschutz-strassen",
+    "fundstelle": "S. 2",
+    "status": "belegt",
+    "anmerkung": "um 2003–2005; stationäre Leitwand 110 €/m, mobiler Zaun 40 €/m"
+  },
+  {
+    "id": "bw-amphibienzaun-betreuung-sn",
+    "groesse": "Förderfestbetrag Betreuung mobiler Amphibienzaun mit Auf- und Abbau",
+    "wert": 13.5,
+    "einheit": "€/lfm und Saison",
+    "bezugsjahr": 2024,
+    "geltung": "Sachsen",
+    "quelle": "smekul-2024-merkblatt-amphibienleiteinrichtungen",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "ohne Auf- und Abbau 12,00 €; 2021 noch 7,28 €"
+  },
+  {
+    "id": "bw-rueckbau-querbauwerk-at",
+    "groesse": "Baukosten Entfernen eines Querbauwerks je m Absturzhöhe (Median)",
+    "wert": 16000,
+    "einheit": "€/m",
+    "bezugsjahr": 2020,
+    "geltung": "Österreich",
+    "quelle": "bichler-2021-kostenschaetzung-kontinuum",
+    "fundstelle": "S. 10, Tab. 4",
+    "status": "belegt",
+    "anmerkung": "ohne Planung und Grunderwerb"
+  },
+  {
+    "id": "bw-rampe-at",
+    "groesse": "Baukosten aufgelöste Rampe (Sohlgleite) je m Absturzhöhe (Median)",
+    "spanne": [
+      45000,
+      55000
+    ],
+    "einheit": "€/m",
+    "bezugsjahr": 2020,
+    "geltung": "Österreich",
+    "quelle": "bichler-2021-kostenschaetzung-kontinuum",
+    "fundstelle": "S. 10, Tab. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "bw-biber-durchlasssicherung",
+    "groesse": "Sicherung eines Durchlasses gegen Biber, Material",
+    "spanne": [
+      600,
+      900
+    ],
+    "einheit": "€/Anlage",
+    "bezugsjahr": 2018,
+    "geltung": "Niederösterreich",
+    "quelle": "hoelzler-parzgollner-2018-biber-praxisfibel",
+    "fundstelle": "S. 56",
+    "status": "belegt",
+    "anmerkung": "ohne Arbeitszeit; 2–5 h"
+  },
+  {
+    "id": "bw-biber-drainage-rohr",
+    "groesse": "Mindestlänge des Rohrs einer Biber-Dammdrainage",
+    "wert": 5,
+    "einheit": "m",
+    "bezugsjahr": 2018,
+    "geltung": "Niederösterreich",
+    "quelle": "hoelzler-parzgollner-2018-biber-praxisfibel",
+    "fundstelle": "S. 40",
+    "status": "belegt",
+    "anmerkung": "mindestens 25 cm Durchmesser; Reststau mindestens 80 cm"
+  },
+  {
+    "id": "bw-biber-anstrich-wirkdauer",
+    "groesse": "Wirkdauer eines Schutzanstrichs gegen Biber in der Praxis",
+    "wert": 6,
+    "einheit": "Jahre",
+    "bezugsjahr": 2019,
+    "geltung": "Niederösterreich",
+    "quelle": "noe-2019-praxisblatt-schutzanstriche-biber",
+    "fundstelle": "Praxisblatt",
+    "status": "belegt",
+    "anmerkung": "Hersteller 10–15 Jahre"
+  },
+  {
+    "id": "bw-horst-fischadler-kosten",
+    "groesse": "Herstellung und Montage einer Fischadler-Nisthilfe",
+    "wert": 1500,
+    "einheit": "€/Stück",
+    "bezugsjahr": 2016,
+    "geltung": "Hessen",
+    "quelle": "hlnug-2016-massnahmenblatt-fischadler",
+    "fundstelle": "S. 2–3",
+    "status": "belegt",
+    "anmerkung": "bis zu"
+  },
+  {
+    "id": "bw-horst-schwarzstorch-annahme",
+    "groesse": "Schwarzstorchpaare auf Kunsthorsten (2008–2010)",
+    "wert": 11,
+    "einheit": "Paare",
+    "bezugsjahr": 2010,
+    "geltung": "Hessen",
+    "quelle": "planwerk-2012-ahk-schwarzstorch-hessen",
+    "fundstelle": "S. 38, Tab. 7",
+    "status": "belegt",
+    "anmerkung": "von 57 Paaren"
+  }
+]

@@ -31,3 +31,5 @@ Kleine Stichprobe (Gruppe gemischt 15 Betriebe), nur Betriebe ab 200 ha. Der Tab
 ## Ergänzung Thema holzerntekosten (gelesen 2026-12-20)
 
 - Tabelle 1 (Forstbetriebe nach Besitzarten, PDF-S. 3), Spalten Staatswald / Körperschaftswald / Privatwald: Aufwand Holzernte 240 / 184 / 119 €/ha Holzboden; Aufwand Holzernte ohne Selbstwerbung, nur verwertbares Holz 39,7 / 37,1 / 22,4 €/m³ Einschlag. Zusammen mit den Tabellenbänden 2009–2023 (Steckbriefe bmel-20xx-tbn-forst-20yy-tabellen) ergibt das eine bundesweite Ist-Kostenreihe je m³ seit 2009.
+
+Ergänzung 21.12.2026 (Themenblock Bauwerke): Aufwand im Produktbereich „Erholung und Umweltbildung“ im Forstwirtschaftsjahr 2024 je ha Holzboden: Staatswald 28 €, Körperschaftswald 32 €, Privatwald (ab 200 ha) 3 € (Tab. 1); Ertrag 22 / 5 / 1 €/ha. Körperschaftswald nach Größe 25 / 68 / 17 € (unter 500, 500–1.000, ab 1.000 ha; Tab. 3), Privatwald 1 / 3 / 3 € (Tab. 2).

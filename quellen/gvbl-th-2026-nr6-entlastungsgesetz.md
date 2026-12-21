@@ -28,3 +28,5 @@ Negativbeleg: Der Gesetzentwurf (`tlt-2025-drs-8-2487-entlastungsgesetz`) sah ei
 ## Grenzen
 
 Nur auf Wald- und Wasserrecht durchgesehen. Spätere Gesetzblätter nach dem 23.07.2026 wurden nicht geprüft.
+
+Ergänzung 21.12.2026 (Themenblock Bauwerke): Art. 7 Nr. 11 (GVBl. 2026 S. 152–153) hebt in § 63 Abs. 1 Nr. 1 ThürBO die Grenze in Buchst. a von 10 auf 30 m² (weiterhin außer im Außenbereich) und in Buchst. b von 50 auf 60 m²; Buchst. c (Betriebsgebäude bis 100 m²) wird nur um ortsveränderlich genutzte, fahrbereit aufgestellte Anlagen zum Tierschutz erweitert; Buchst. f (Schutzhütten) bleibt unverändert; Abs. 4 erfasst künftig Instandhaltungs- und Instandsetzungsarbeiten.
