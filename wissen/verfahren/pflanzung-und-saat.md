@@ -4,7 +4,7 @@ thema: verfahren
 status: belegt
 stand: 2026-12-21
 geltung: Deutschland (Leistungswerte Bayern 2012–2015; Saatversuch Bayern 1997–2003; Fördersätze Thüringen 2025; Pflanzverbände Thüringen: Staatswald nach DO Waldbau, geförderte Vorhaben nach Förderrichtlinie 2021 bzw. 2025)
-quellen: [baysf-2012-pflanzwerkzeuge, feist-2015-zeitstudien-pflanzung-pflege, ammer-elkateb-2008-buchensaat, tmuenf-2025-frl-forst, lwf-2020-rechengrundlagen-baumarten, pefc-2020-d-1002-1-standards, thueringenforst-2026-herkunftsempfehlungen, thueringenforst-2015-dienstordnung-waldbau, tmil-2021-frl-forst, lwf-2020-merkblatt-18-starke-wurzeln, noerr-baumer-2002-pflanzung-bestandesstabilitaet, tmil-2024-landesprogramm-extremwetter]
+quellen: [baysf-2012-pflanzwerkzeuge, feist-2015-zeitstudien-pflanzung-pflege, ammer-elkateb-2008-buchensaat, tmuenf-2025-frl-forst, lwf-2020-rechengrundlagen-baumarten, pefc-2020-d-1002-1-standards, thueringenforst-2026-herkunftsempfehlungen, thueringenforst-2015-dienstordnung-waldbau, tmil-2021-frl-forst, lwf-2020-merkblatt-18-starke-wurzeln, noerr-baumer-2002-pflanzung-bestandesstabilitaet, tmil-2024-landesprogramm-extremwetter, boettger-2020-waldpost-erfolgreich-pflanzen, tirol-2026-erfolgreich-aufforsten, wezel-2022-pflanzgutversorgung]
 ---
 
 # Pflanzung und Saat
@@ -27,7 +27,7 @@ Wo keine Naturverjüngung kommt oder andere Baumarten eingebracht werden sollen,
 
 **Befahrung und Bodenvorbereitung.** PEFC erlaubt flächiges Befahren ausnahmsweise für Bodenbearbeitung, Mulchen, Pflanzung und Saat [pefc-2020-d-1002-1-standards, Ziff. 2.5 S. 8–9]. Thüringen fördert Kulturvorbereitung (Handräumung, maschinell, Bodenverwundung) mit 530 €/ha, streifenweises Mulchen mit 1.300 €/ha [tmuenf-2025-frl-forst, Anlage 1 S. 30].
 
-**Jahreszeit.** Die gelesenen Quellen nennen keine Pflanzzeiten; das bleibt offen.
+**Jahreszeit (Nachtrag 21.12.2026).** Wurzelnackte Pflanzen werden nur im Frühjahr oder im Herbst/Winter gepflanzt, weil sie nur im Winterzustand ausgehoben werden können; Ballenpflanzen vorrangig im Spätsommer und Herbst; eine Pflanzkraft schafft 300–600 Pflanzen je Tag; der Zaun soll vor der Pflanzung stehen [boettger-2020-waldpost-erfolgreich-pflanzen, S. 1–2]. Für Gebirgslagen staffelt eine Tiroler Anleitung: im Frühjahr möglichst früh nach der Schneeschmelze und vor dem Austrieb; im Herbst wurzelnacktes Laubholz, Lärche und Douglasie ab Mitte Oktober, wintergrüne Nadelbäume von Ende August (Hochlage) bis Mitte Oktober (Tieflage), Topfpflanzen nur bis August bzw. Mitte September; im Frischhaltesack halten Pflanzen ohne Kühlung etwa eine Woche [tirol-2026-erfolgreich-aufforsten, S. 8, 13] (für Thüringer Kammlagen nur als Analogie). Pflanzgut für den Herbst wird im September/Anfang Oktober, für das Frühjahr im Dezember/Januar angefragt; die Anzucht dauert oft 2–4 Jahre [wezel-2022-pflanzgutversorgung, S. 8, 15]. Kalender in `../betrieb/jahreslauf-arbeiten-und-fristen.md`.
 
 **Herkunft (Nachtrag 19.12.2026).** In Thüringen werden Pflanzungen und Saaten nur gefördert, wenn das Vermehrungsgut den Herkunftsempfehlungen von ThüringenForst entspricht; im PEFC-zertifizierten Wald sind sie ebenfalls einzuhalten. Der Preis allein soll nicht über den Lieferanten entscheiden; fehlt passendes Material, ist zuerst die Pflanzung zu verschieben [thueringenforst-2026-herkunftsempfehlungen, S. 7–8]. Einzelheiten in `wissen/waldbau/herkunftswahl-vermehrungsgut-thueringen.md`.
 
@@ -93,7 +93,7 @@ Abweichungen (eigene Auswertung): Die Förderrichtlinie 2021 übernimmt die DO-W
 
 ## Bedeutung für Waldbesitzer
 
-Bei 2.000–6.500 Pflanzen je ha (Modellannahmen der LWF) bedeutet Handpflanzung 40–160 Arbeitsstunden je ha. Wer in Thüringen gefördert pflanzt, muss die Rahmenpflanzverbände der Förderrichtlinie einhalten (siehe Tabelle oben). Pflanzung ist teuer; Naturverjüngung und, wo geeignet, Saat sind günstigere Alternativen. Förderung in Thüringen deckt Teile der Kosten; Anträge vor Beginn stellen.
+Bei 2.000–6.500 Pflanzen je ha (Modellannahmen der LWF) bedeutet Handpflanzung bei 40–60 Pflanzen je Stunde rund 35–165 Arbeitsstunden je ha (eigene Rechnung). Wer in Thüringen gefördert pflanzt, muss die Rahmenpflanzverbände der Förderrichtlinie einhalten (siehe Tabelle oben). Pflanzung ist teuer; Naturverjüngung und, wo geeignet, Saat sind günstigere Alternativen. Förderung in Thüringen deckt Teile der Kosten; Anträge vor Beginn stellen.
 
 ## Bedeutung für die Simulation
 

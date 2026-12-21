@@ -4,7 +4,7 @@ thema: oekonomie
 status: belegt
 stand: 2026-12-21
 geltung: Thüringen (Landesrichtlinie 2025) und Deutschland (Bundesprogramm KWM)
-quellen: [tmuenf-2025-frl-forst, tmil-2024-landesprogramm-extremwetter, tmil-2024-richtlinie-waldumweltmassnahmen, wbw-2019-risikovorsorge, bmel-2023-rl-kwm, fnr-2026-kwm-meldung, pefc-2026-jahresbericht-2025, pefc-thueringen-2025-waldbericht, bmleh-2026-tbn-forst-2024, wbw-2021-anpassung-klimawandel, thueringenforst-2026-herkunftsempfehlungen, thueringenforst-geschaeftsberichte-2015-2024, lforstag-th-2021, tlt-2025-drs-8-2232-landesforstanstalt, abgeordnetenwatch-2025-gesetz-landesforstanstalt, gvbl-th-2026-nr1, thueringenforst-2025-merkblatt-naturverjuengung, wbv-thueringen-2025-beantragung-forstfoerderung]
+quellen: [tmuenf-2025-frl-forst, tmil-2024-landesprogramm-extremwetter, tmil-2024-richtlinie-waldumweltmassnahmen, wbw-2019-risikovorsorge, bmel-2023-rl-kwm, fnr-2026-kwm-meldung, pefc-2026-jahresbericht-2025, pefc-thueringen-2025-waldbericht, bmleh-2026-tbn-forst-2024, wbw-2021-anpassung-klimawandel, thueringenforst-2026-herkunftsempfehlungen, thueringenforst-geschaeftsberichte-2015-2024, lforstag-th-2021, tlt-2025-drs-8-2232-landesforstanstalt, abgeordnetenwatch-2025-gesetz-landesforstanstalt, gvbl-th-2026-nr1, thueringenforst-2025-merkblatt-naturverjuengung, wbv-thueringen-2025-beantragung-forstfoerderung, thueringenforst-2026-forstfoerderung]
 ---
 
 # Förderung in Thüringen und vom Bund
@@ -109,7 +109,7 @@ Mittel und Reichweite: ab 2027 200 Mio. € pro Jahr; die förderfähige Waldfl�
 
 ## Bedeutung für Waldbesitzer
 
-Für einen 10-ha-Privatwald ergibt KWM bei 85 €/ha rund 850 € im Jahr, gebunden an zehn Jahre Auflagen (eigene Rechnung). Die Landesförderung deckt vor allem einmalige Investitionen wie Wiederbewaldung und Zaun. Anträge laufen in Thüringen über ThüringenForst; die bisherigen Stichtage für A, D und E sind laut ThüringenForst aufgehoben (Stand 2026, Webseite, nicht als Steckbrief erfasst).
+Für einen 10-ha-Privatwald ergibt KWM bei 85 €/ha rund 850 € im Jahr, gebunden an zehn Jahre Auflagen (eigene Rechnung). Die Landesförderung deckt vor allem einmalige Investitionen wie Wiederbewaldung und Zaun. Anträge laufen in Thüringen über ThüringenForst; die Richtlinie nennt für die Maßnahmen A, D und E Antragsstichtage am 15. Mai, 30. Juni und 30. September und für die Online-Maßnahmen Einreichungsfristen zu denselben Terminen [tmuenf-2025-frl-forst, Anlage 2]; für 2026 sind die Stichtage für A, D und E nach einem Hinweisschreiben des Ministeriums vom 05.02.2026 aufgehoben [thueringenforst-2026-forstfoerderung].
 
 ## Bedeutung für die Simulation
 
@@ -120,7 +120,7 @@ Für einen 10-ha-Privatwald ergibt KWM bei 85 €/ha rund 850 € im Jahr, gebun
 
 ## Offene Fragen
 
-- Ob das Landesprogramm Extremwetter 2025–2026 noch Mittel hatte, ist nicht belegt. Laut ThüringenForst sind bei Waldumweltmaßnahmen seit 2026 keine Erstanträge mehr möglich (Webseite, nicht als Steckbrief erfasst).
+- Ob das Landesprogramm Extremwetter 2025–2026 noch Mittel hatte, ist nicht belegt. Bei Waldumweltmaßnahmen sind seit 2026 keine Erstanträge mehr möglich, nur noch Auszahlungsanträge bis 15. Mai [thueringenforst-2026-forstfoerderung].
 - Das Hinweisschreiben des TMUENF vom 05.02.2026 zur Forstförderung 2026 wurde nicht gelesen.
 - Stand von „KWM Plus“ und ob sich Fördersätze für Anträge ab 1.10.2026 ändern, ist nicht belegt.
 - Wie viele Privatwaldbetriebe heute eine steuerfreie Rücklage nutzen, ist nicht aktuell belegt. Der Wissenschaftliche Beirat für Waldpolitik nennt nach einer Umfrage aus dem Winter 2019/20 (v. Arnim 2020): 14 % der befragten Privatforstbetriebe hatten eine, im Mittel rund 80 €/ha [wbw-2021-anpassung-klimawandel, S. 65].

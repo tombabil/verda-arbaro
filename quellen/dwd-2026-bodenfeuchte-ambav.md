@@ -26,3 +26,5 @@ Modellierte Bodenfeuchte in Prozent der nutzbaren Feldkapazität (nFK) für lehm
 ## Grenzen
 
 Grasmodell mit 60 cm Wurzelraum, kein Waldmodell; Werte über 100 % bedeuten Überschuss. Lizenz CC BY 4.0.
+
+Ergänzung 21.12.2026: Zusätzlich ausgewertet Artern, Gera, Bad Lobenstein, Schleiz und Neuhaus am Rennweg (lehmiger Schluff und Sand, Monatsmittel 1991–2020). Jahresminimum im Mittel Ende Juli bis Mitte August (Becken bis September); Neuhaus und Schmücke sinken im Mittel kaum unter 80 % nFK.

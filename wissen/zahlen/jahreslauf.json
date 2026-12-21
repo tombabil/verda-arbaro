@@ -1,0 +1,683 @@
+[
+  {
+    "id": "jl-vegetationsperiode-dauer-becken",
+    "groesse": "Dauer der thermischen Vegetationsperiode (ETCCDI GSL, 5 °C), becken",
+    "spanne": [
+      270,
+      274
+    ],
+    "einheit": "Tage",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, becken",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "eigene Auswertung der Tageswerte, Mittel 1991–2020",
+    "status": "belegt",
+    "anmerkung": "Spanne über die Stationen der Höhenstufe; gegenüber 1961–1990 +7 bis +27 Tage"
+  },
+  {
+    "id": "jl-tage-tagesmittel-10grad-becken",
+    "groesse": "Tage mit Tagesmittel ≥ 10 °C, becken",
+    "wert": 183,
+    "einheit": "Tage je Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, becken",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "eigene Auswertung der Tageswerte, Mittel 1991–2020",
+    "status": "belegt",
+    "anmerkung": "gegenüber 1961–1990 +13 bis +20 Tage"
+  },
+  {
+    "id": "jl-frosttage-becken",
+    "groesse": "Frosttage (Tmin < 0 °C), becken",
+    "spanne": [
+      75,
+      84
+    ],
+    "einheit": "Tage je Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, becken",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "eigene Auswertung der Tageswerte, Mittel 1991–2020",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-schneedeckentage-becken",
+    "groesse": "Schneedeckentage (≥ 1 cm), becken, 1991–2020",
+    "spanne": [
+      23,
+      25
+    ],
+    "einheit": "Tage je Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, becken",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "eigene Auswertung der Tageswerte, Mittel 1991–2020",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-schneedeckentage-becken-2011-2024",
+    "groesse": "Schneedeckentage (≥ 1 cm), becken, 2011–2024",
+    "wert": 15,
+    "einheit": "Tage je Jahr",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen, becken",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "eigene Auswertung der Tageswerte, Mittel 2011–2024",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-vegetationsperiode-dauer-huegelland",
+    "groesse": "Dauer der thermischen Vegetationsperiode (ETCCDI GSL, 5 °C), huegelland",
+    "spanne": [
+      221,
+      247
+    ],
+    "einheit": "Tage",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, huegelland",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "eigene Auswertung der Tageswerte, Mittel 1991–2020",
+    "status": "belegt",
+    "anmerkung": "Spanne über die Stationen der Höhenstufe; gegenüber 1961–1990 +7 bis +27 Tage"
+  },
+  {
+    "id": "jl-tage-tagesmittel-10grad-huegelland",
+    "groesse": "Tage mit Tagesmittel ≥ 10 °C, huegelland",
+    "spanne": [
+      152,
+      174
+    ],
+    "einheit": "Tage je Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, huegelland",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "eigene Auswertung der Tageswerte, Mittel 1991–2020",
+    "status": "belegt",
+    "anmerkung": "gegenüber 1961–1990 +13 bis +20 Tage"
+  },
+  {
+    "id": "jl-frosttage-huegelland",
+    "groesse": "Frosttage (Tmin < 0 °C), huegelland",
+    "spanne": [
+      83,
+      110
+    ],
+    "einheit": "Tage je Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, huegelland",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "eigene Auswertung der Tageswerte, Mittel 1991–2020",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-schneedeckentage-huegelland",
+    "groesse": "Schneedeckentage (≥ 1 cm), huegelland, 1991–2020",
+    "spanne": [
+      36,
+      58
+    ],
+    "einheit": "Tage je Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, huegelland",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "eigene Auswertung der Tageswerte, Mittel 1991–2020",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-schneedeckentage-huegelland-2011-2024",
+    "groesse": "Schneedeckentage (≥ 1 cm), huegelland, 2011–2024",
+    "spanne": [
+      24,
+      43
+    ],
+    "einheit": "Tage je Jahr",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen, huegelland",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "eigene Auswertung der Tageswerte, Mittel 2011–2024",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-vegetationsperiode-dauer-kammlage",
+    "groesse": "Dauer der thermischen Vegetationsperiode (ETCCDI GSL, 5 °C), kammlage",
+    "spanne": [
+      192,
+      207
+    ],
+    "einheit": "Tage",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, kammlage",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "eigene Auswertung der Tageswerte, Mittel 1991–2020",
+    "status": "belegt",
+    "anmerkung": "Spanne über die Stationen der Höhenstufe; gegenüber 1961–1990 +7 bis +27 Tage"
+  },
+  {
+    "id": "jl-tage-tagesmittel-10grad-kammlage",
+    "groesse": "Tage mit Tagesmittel ≥ 10 °C, kammlage",
+    "spanne": [
+      112,
+      134
+    ],
+    "einheit": "Tage je Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, kammlage",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "eigene Auswertung der Tageswerte, Mittel 1991–2020",
+    "status": "belegt",
+    "anmerkung": "gegenüber 1961–1990 +13 bis +20 Tage"
+  },
+  {
+    "id": "jl-frosttage-kammlage",
+    "groesse": "Frosttage (Tmin < 0 °C), kammlage",
+    "spanne": [
+      114,
+      132
+    ],
+    "einheit": "Tage je Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, kammlage",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "eigene Auswertung der Tageswerte, Mittel 1991–2020",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-schneedeckentage-kammlage",
+    "groesse": "Schneedeckentage (≥ 1 cm), kammlage, 1991–2020",
+    "spanne": [
+      105,
+      121
+    ],
+    "einheit": "Tage je Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, kammlage",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "eigene Auswertung der Tageswerte, Mittel 1991–2020",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-schneedeckentage-kammlage-2011-2024",
+    "groesse": "Schneedeckentage (≥ 1 cm), kammlage, 2011–2024",
+    "wert": 108,
+    "einheit": "Tage je Jahr",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen, kammlage",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "eigene Auswertung der Tageswerte, Mittel 2011–2024",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-buchdrucker-schwaermbeginn-verfruehung",
+    "groesse": "Verfrühung des rechnerischen Buchdrucker-Schwärmbeginns 2011–2024 gegenüber 1961–1990",
+    "spanne": [
+      8,
+      14
+    ],
+    "einheit": "Tage",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "eigene Auswertung, vereinfachtes PHENIPS-Kriterium",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-gradtage-apr-sep-becken",
+    "groesse": "Wärmesumme über 8,3 °C, 1.4.–30.9., Becken",
+    "spanne": [
+      1413,
+      1451
+    ],
+    "einheit": "Gradtage",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen, Becken (Artern, Dachwig)",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "eigene Auswertung der Tageswerte, Mittel 2011–2024",
+    "status": "belegt",
+    "anmerkung": "eine Buchdrucker-Generation braucht 557 Gradtage (baier-2007-phenips); rechnerisch etwa 2,5 Generationen als Obergrenze"
+  },
+  {
+    "id": "jl-gradtage-apr-sep-huegelland",
+    "groesse": "Wärmesumme über 8,3 °C, 1.4.–30.9., Hügelland",
+    "spanne": [
+      1074,
+      1351
+    ],
+    "einheit": "Gradtage",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen, Hügelland",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "eigene Auswertung der Tageswerte, Mittel 2011–2024",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-gradtage-apr-sep-kammlage",
+    "groesse": "Wärmesumme über 8,3 °C, 1.4.–30.9., Kammlage",
+    "spanne": [
+      780,
+      976
+    ],
+    "einheit": "Gradtage",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen, Kammlage",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "eigene Auswertung der Tageswerte, Mittel 2011–2024",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-sturmboentage-schmuecke",
+    "groesse": "Tage mit Böen ≥ 25 m/s, Schmücke 938 m",
+    "wert": 7.2,
+    "einheit": "Tage je Jahr",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen, Kammlage",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "eigene Auswertung Tageshöchstböe 1991–2024",
+    "status": "belegt",
+    "anmerkung": "84 % Oktober–März; Orkanböen (≥ 32,7 m/s) 0,18 Tage je Jahr"
+  },
+  {
+    "id": "jl-sturmboentage-huegelland",
+    "groesse": "Tage mit Böen ≥ 25 m/s, Hügelland (Erfurt-Weimar, Gera, Meiningen)",
+    "spanne": [
+      1.2,
+      2.6
+    ],
+    "einheit": "Tage je Jahr",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen, Hügelland",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "eigene Auswertung Tageshöchstböe 1991–2024",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-sturmboentage-anteil-winterhalbjahr",
+    "groesse": "Anteil der Sturmböentage (≥ 25 m/s) von Oktober bis März",
+    "spanne": [
+      80,
+      92
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen",
+    "quelle": "dwd-2026-tageswerte-kl-thueringen",
+    "fundstelle": "eigene Auswertung 1991–2024, 5 Stationen",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-waldbrand-anteil-maerz",
+    "groesse": "Anteil der Waldbrände im März an allen Bränden 2010–2025",
+    "wert": 4.6,
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "ble-2011-2025-waldbrandstatistik-reihe",
+    "fundstelle": "Übersicht 5B, Jahrgänge 2010–2024, und ble-2026-waldbrandstatistik-2025; eigene Summen (499 Brände)",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-waldbrand-anteil-april",
+    "groesse": "Anteil der Waldbrände im April an allen Bränden 2010–2025",
+    "wert": 15.4,
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "ble-2011-2025-waldbrandstatistik-reihe",
+    "fundstelle": "Übersicht 5B, Jahrgänge 2010–2024, und ble-2026-waldbrandstatistik-2025; eigene Summen (499 Brände)",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-waldbrand-anteil-mai",
+    "groesse": "Anteil der Waldbrände im Mai an allen Bränden 2010–2025",
+    "wert": 12.6,
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "ble-2011-2025-waldbrandstatistik-reihe",
+    "fundstelle": "Übersicht 5B, Jahrgänge 2010–2024, und ble-2026-waldbrandstatistik-2025; eigene Summen (499 Brände)",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-waldbrand-anteil-juni",
+    "groesse": "Anteil der Waldbrände im Juni an allen Bränden 2010–2025",
+    "wert": 14.6,
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "ble-2011-2025-waldbrandstatistik-reihe",
+    "fundstelle": "Übersicht 5B, Jahrgänge 2010–2024, und ble-2026-waldbrandstatistik-2025; eigene Summen (499 Brände)",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-waldbrand-anteil-juli",
+    "groesse": "Anteil der Waldbrände im Juli an allen Bränden 2010–2025",
+    "wert": 22.6,
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "ble-2011-2025-waldbrandstatistik-reihe",
+    "fundstelle": "Übersicht 5B, Jahrgänge 2010–2024, und ble-2026-waldbrandstatistik-2025; eigene Summen (499 Brände)",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-waldbrand-anteil-august",
+    "groesse": "Anteil der Waldbrände im August an allen Bränden 2010–2025",
+    "wert": 22.0,
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "ble-2011-2025-waldbrandstatistik-reihe",
+    "fundstelle": "Übersicht 5B, Jahrgänge 2010–2024, und ble-2026-waldbrandstatistik-2025; eigene Summen (499 Brände)",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-waldbrand-anteil-september",
+    "groesse": "Anteil der Waldbrände im September an allen Bränden 2010–2025",
+    "wert": 5.2,
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "ble-2011-2025-waldbrandstatistik-reihe",
+    "fundstelle": "Übersicht 5B, Jahrgänge 2010–2024, und ble-2026-waldbrandstatistik-2025; eigene Summen (499 Brände)",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-waldbrand-anteil-oktober",
+    "groesse": "Anteil der Waldbrände im Oktober an allen Bränden 2010–2025",
+    "wert": 1.2,
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "ble-2011-2025-waldbrandstatistik-reihe",
+    "fundstelle": "Übersicht 5B, Jahrgänge 2010–2024, und ble-2026-waldbrandstatistik-2025; eigene Summen (499 Brände)",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-kaeferkontrolle-zeit-je-stelle",
+    "groesse": "Zeitaufwand Käferkontrolle je kritischer Stelle (ohne Anfahrt)",
+    "wert": 15,
+    "einheit": "min",
+    "bezugsjahr": 2023,
+    "geltung": "Bayern",
+    "quelle": "triebenbacher-2023-befallssuche-borkenkaefer",
+    "fundstelle": "Abschnitt Aufwand",
+    "status": "belegt",
+    "anmerkung": "Richtwert, keine Zeitstudie; Suche in den ersten zwei Baumreihen"
+  },
+  {
+    "id": "jl-kaeferkontrolle-intervall",
+    "groesse": "Kontrollintervall Borkenkäfer in der Hauptaktivitätsphase",
+    "wert": 7,
+    "einheit": "Tage",
+    "bezugsjahr": 2025,
+    "geltung": "Mitteleuropa",
+    "quelle": "lwf-2025-merkblatt-14-borkenkaefer",
+    "fundstelle": "PDF-S. 5",
+    "status": "belegt",
+    "anmerkung": "„möglichst wöchentlich“"
+  },
+  {
+    "id": "jl-bohrmehl-nachweisfenster",
+    "groesse": "Zeitfenster, in dem Bohrmehl nach dem Einbohren auffindbar ist",
+    "wert": 2,
+    "einheit": "Wochen",
+    "bezugsjahr": 2023,
+    "geltung": "Bayern",
+    "quelle": "triebenbacher-2023-befallssuche-borkenkaefer",
+    "fundstelle": "Abschnitt Bohrmehl",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-kaeferholz-abfuhrfrist",
+    "groesse": "Frist zur Abfuhr von Käferholz, sonst Lagerung ≥ 500 m oder Behandlung",
+    "spanne": [
+      1,
+      2
+    ],
+    "einheit": "Wochen",
+    "bezugsjahr": 2023,
+    "geltung": "Bayern",
+    "quelle": "triebenbacher-2023-befallssuche-borkenkaefer",
+    "fundstelle": "Abschnitt Was tun bei Befall",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-kaeferholz-bekaempfungsfrist-hitze",
+    "groesse": "Bei Hitze knappe Frist für wirksame Bekämpfung ab Befall",
+    "wert": 3,
+    "einheit": "Wochen",
+    "bezugsjahr": 2025,
+    "geltung": "Bayern",
+    "quelle": "lwf-2025-praxishilfe-borkenkaefer-erkennen",
+    "fundstelle": "Bildtafel 2, PDF-S. 22",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-lebendlagerung-fichte-buche",
+    "groesse": "Lebendlagerung von Sturmholz Fichte und Buche höchstens",
+    "wert": 1,
+    "einheit": "Vegetationsperioden",
+    "bezugsjahr": 2025,
+    "geltung": "Bayern",
+    "quelle": "lwf-2025-merkblatt-07-rundholzlagerung",
+    "fundstelle": "PDF-S. 3, 5",
+    "status": "belegt",
+    "anmerkung": "Eiche und Douglasie bis 2 Jahre; mindestens 20–30 % der Wurzeln mit Bodenkontakt"
+  },
+  {
+    "id": "jl-folienlager-kontrollintervall",
+    "groesse": "Kontrollintervall Folienlager",
+    "spanne": [
+      2,
+      4
+    ],
+    "einheit": "Wochen",
+    "bezugsjahr": 2025,
+    "geltung": "Bayern",
+    "quelle": "lwf-2025-merkblatt-07-rundholzlagerung",
+    "fundstelle": "PDF-S. 5",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-auszeichnen-zeit",
+    "groesse": "Auszeichnen durch die Revierleitung",
+    "wert": 2.1,
+    "einheit": "h/ha",
+    "bezugsjahr": 2020,
+    "geltung": "Baden-Württemberg, Staatswald",
+    "quelle": "schmitt-hartebrodt-2020-waldwissen-mehraufwand",
+    "fundstelle": "Abschnitt Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "mit Ausweisung von Habitatbaumgruppen 2,6 h/ha; Stundenaufschriebe, keine Zeitstudie"
+  },
+  {
+    "id": "jl-hiebsvorbereitung-zeit",
+    "groesse": "Hiebsvorbereitung gesamt (Planung bis Holzaufnahme)",
+    "wert": 4.6,
+    "einheit": "h/ha",
+    "bezugsjahr": 2020,
+    "geltung": "Baden-Württemberg, Staatswald",
+    "quelle": "schmitt-hartebrodt-2020-waldwissen-mehraufwand",
+    "fundstelle": "Abschnitt Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "mit Verkehrssicherung und Restriktionen mehr als doppelt"
+  },
+  {
+    "id": "jl-pflanzleistung-tag",
+    "groesse": "Pflanzleistung je Pflanzkraft und Tag",
+    "spanne": [
+      300,
+      600
+    ],
+    "einheit": "Pflanzen/Tag",
+    "bezugsjahr": 2020,
+    "geltung": "Sachsen",
+    "quelle": "boettger-2020-waldpost-erfolgreich-pflanzen",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "Faustzahl; passt zu 40–60 Pflanzen je Stunde (feist-2015)"
+  },
+  {
+    "id": "jl-wuchshuelle-aufbau-leistung",
+    "groesse": "Aufbau von Wuchshüllen",
+    "wert": 30,
+    "einheit": "Stück/h",
+    "bezugsjahr": 2012,
+    "geltung": "Baden-Württemberg",
+    "quelle": "goeckel-2012-wuchshuellen-kostenvergleich",
+    "fundstelle": "Abschnitt Grundlagen des Kostenvergleichs",
+    "status": "belegt",
+    "anmerkung": "Kalkulationsannahme ohne Transport vom Fahrweg; rund 2 min je Stück (eigene Rechnung)"
+  },
+  {
+    "id": "jl-topfpflanze-wurzelwachstum-vor-winter",
+    "groesse": "Benötigtes Wurzelwachstum von Topfpflanzen nach Herbstpflanzung",
+    "spanne": [
+      3,
+      5
+    ],
+    "einheit": "Wochen",
+    "bezugsjahr": 2026,
+    "geltung": "Tirol",
+    "quelle": "tirol-2026-erfolgreich-aufforsten",
+    "fundstelle": "S. 8",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-pflanzen-frischhaltesack",
+    "groesse": "Haltbarkeit von Pflanzen im Frischhaltesack ohne Kühlung",
+    "wert": 1,
+    "einheit": "Wochen",
+    "bezugsjahr": 2026,
+    "geltung": "Tirol",
+    "quelle": "tirol-2026-erfolgreich-aufforsten",
+    "fundstelle": "S. 13",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-pflanzgut-anzuchtdauer",
+    "groesse": "Produktionsdauer von Forstpflanzen",
+    "spanne": [
+      2,
+      4
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2022,
+    "geltung": "Süddeutschland",
+    "quelle": "wezel-2022-pflanzgutversorgung",
+    "fundstelle": "PDF-S. 8",
+    "status": "belegt",
+    "anmerkung": "Verbandsangabe; Vorlauf für Pflanzungen nach Kalamität"
+  },
+  {
+    "id": "jl-kirsche-aestung-intervall",
+    "groesse": "Ästungsintervall Kirsche",
+    "spanne": [
+      3,
+      5
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2017,
+    "geltung": "Sachsen-Anhalt",
+    "quelle": "mule-st-2017-merkblatt-edellaubholz",
+    "fundstelle": "PDF-S. 12",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-edellaubholz-durchforstung-turnus-jung",
+    "groesse": "Durchforstungsturnus Edellaubholz, anfangs",
+    "spanne": [
+      4,
+      5
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2017,
+    "geltung": "Sachsen-Anhalt",
+    "quelle": "mule-st-2017-merkblatt-edellaubholz",
+    "fundstelle": "PDF-S. 9",
+    "status": "belegt",
+    "anmerkung": "später 7–8 Jahre; Esche alle 2–3 Jahre durchmustern"
+  },
+  {
+    "id": "jl-feinerschliessung-vorlauf",
+    "groesse": "Vorlauf der Gassenanlage vor der Erstdurchforstung",
+    "spanne": [
+      2,
+      3
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2017,
+    "geltung": "Sachsen-Anhalt",
+    "quelle": "mule-st-2017-merkblatt-edellaubholz",
+    "fundstelle": "PDF-S. 8",
+    "status": "belegt"
+  },
+  {
+    "id": "jl-wegepflege-r2-leistung",
+    "groesse": "Wegepflege mit R2-Gerät",
+    "wert": 2,
+    "einheit": "km/h",
+    "bezugsjahr": 2007,
+    "geltung": "Bayern, Staatswald",
+    "quelle": "hoelldorfer-2007-r2005-geraet",
+    "fundstelle": "Webseite",
+    "status": "belegt",
+    "anmerkung": "etwa 25 €/km; um die Hälfte bis zwei Drittel billiger als Graderpflege"
+  },
+  {
+    "id": "jl-wegepflege-r2-durchgaenge",
+    "groesse": "Durchgänge der R2-Wegepflege je Jahr",
+    "spanne": [
+      3,
+      6
+    ],
+    "einheit": "Durchgänge/Jahr",
+    "bezugsjahr": 2005,
+    "geltung": "Bayern",
+    "quelle": "poehler-2005-wegepflege-r2",
+    "fundstelle": "Webseite",
+    "status": "belegt",
+    "anmerkung": "3–4 meist ausreichend (ritzinger-2021-wegepflege-spart-kosten, S. 39); 5–6 bei Pöhler"
+  },
+  {
+    "id": "jl-wege-lichtraum-intervall",
+    "groesse": "Lichtraum der Wege freischneiden",
+    "spanne": [
+      3,
+      5
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2021,
+    "geltung": "Bayern",
+    "quelle": "ritzinger-2021-wegepflege-spart-kosten",
+    "fundstelle": "S. 39",
+    "status": "belegt",
+    "anmerkung": "Praxisbeitrag"
+  },
+  {
+    "id": "jl-grabenpflege-intervall",
+    "groesse": "Grabenpflege mit Bagger",
+    "spanne": [
+      3,
+      10
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2021,
+    "geltung": "Bayern",
+    "quelle": "ritzinger-2021-wegepflege-spart-kosten",
+    "fundstelle": "S. 39",
+    "status": "belegt",
+    "anmerkung": "untere Grenze 3–5 Jahre aus helbig-2022-pflege-holzabfuhrwege (Sachsen), obere „meist einmal im Jahrzehnt“"
+  },
+  {
+    "id": "jl-svlfg-meldefrist-aenderung",
+    "groesse": "Meldefrist an die Unfallversicherung bei Flächenänderung oder Unternehmerwechsel",
+    "wert": 4,
+    "einheit": "Wochen",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "sgb-vii-2026",
+    "fundstelle": "§ 192 Abs. 2, 4",
+    "status": "belegt",
+    "anmerkung": "Beginn des Unternehmens binnen 1 Woche (§ 192 Abs. 1)"
+  }
+]

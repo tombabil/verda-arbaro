@@ -37,3 +37,5 @@ Gelesen und ausgewertet wurden die Dateien „…_2024_hist.txt“ für Rotbuche
 ## Grenzen
 
 Beobachtungen ehrenamtlicher Melder an Einzelpflanzen, meist in Siedlungsnähe und nicht im geschlossenen Wald; Waldbestände können später austreiben. Keine Homogenisierung; das Netz ist seit den 1990er-Jahren deutlich ausgedünnt (z. B. Rotbuche Blattentfaltung 3.403 Thüringer Meldungen 1961–1990 gegenüber 710 in 2011–2024).
+
+Ergänzung 21.12.2026: Zusätzlich ausgewertet nach derselben Methode: Esche (Blattentfaltung, Blüte), Schwarz-Erle (Blattentfaltung, Blüte), Kiefer (Blüte), Lärche (herbstliche Nadelverfärbung). Esche treibt 1991–2020 im Mittel am 7. Mai aus (Höhe +2,3 Tage je 100 m), Schwarz-Erle am 20. April. Bergahorn und Traubeneiche sind im Programm nicht enthalten; reife Bucheckern (Mittel 29.09.), Buchen- und Fichtenblüte nur bis 1981.

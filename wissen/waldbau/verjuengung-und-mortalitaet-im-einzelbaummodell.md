@@ -265,7 +265,7 @@ Jeder Fall folgt dem Schema Eingangszustand → erwartetes Verhalten → Quelle.
 
 - Unter dichtem Buchenschirm kommt kaum Licht an; Eiche braucht deutlich mehr Licht als Buche, schon für das Überleben und erst recht für gutes Wachstum.
 - Buchenverjüngung kann unter Schirm Jahrzehnte warten, Ahorn deutlich kürzer.
-- Mastjahre bei Buche kommen heute etwa alle drei bis fünf Jahre; wer naturverjüngen will, bereitet den Boden vor einem erwarteten Mastjahr vor.
+- Mastjahre bei Buche kommen heute je nach Raum und Mastschwelle etwa alle zwei (Sachsen-Anhalt 1991–2024, Spielgrundwert in `../arten/lebewelt-mast-und-jahreslauf.md`) bis fünf Jahre (Europa-Mittel); wer naturverjüngen will, bereitet den Boden vor einem erwarteten Mastjahr vor.
 - Verbiss kostet die betroffenen Baumarten jedes Jahr Höhenzuwachs. Ohne Schutz oder Jagd wachsen Eiche, Tanne und Edellaubholz aus der Mischung heraus.
 - Liegendes Buchentotholz ist nach rund 13 Jahren zur Hälfte abgebaut, Nadelholz nach gut 20 Jahren. Wer Totholzziele erfüllen will, muss regelmäßig nachliefern.
 

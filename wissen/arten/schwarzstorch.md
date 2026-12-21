@@ -4,14 +4,14 @@ thema: arten
 status: belegt
 stand: 2026-12-19
 geltung: Mittelgebirge Westdeutschlands (Hessen, Rheinland-Pfalz); Rote-Liste-Status Thüringen 2021
-quellen: [tlubn-2021-rote-listen-thueringen, sgd-nord-2018-horstschutz-schwarzstorch, hlnug-2013-massnahmenblatt-schwarzstorch, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, thueringenforst-2017-raufusshuhnbericht-mi]
+quellen: [tlubn-2021-rote-listen-thueringen, sgd-nord-2018-horstschutz-schwarzstorch, hlnug-2013-massnahmenblatt-schwarzstorch, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, thueringenforst-2017-raufusshuhnbericht-mi, thuernatg-2019]
 ---
 
 # Schwarzstorch
 
 ## Kurzfassung
 
-Der Schwarzstorch (*Ciconia nigra*) brütet in ruhigen, alten Laub- und Mischwäldern der Mittelgebirge und sucht seine Nahrung an naturnahen Bächen, in Feuchtwiesen und an Kleingewässern, oft mehrere Kilometer vom Nest entfernt. Er baut sehr große Nester in starkkronigen Altbäumen (über 130 Jahre) und nutzt sie viele Jahre. Er ist sehr störungsempfindlich; Behörden empfehlen um bekannte Horste eine ganzjährige Ruhezone von 50 m und eine Brutzeit-Ruhezone von 300 m (1. März bis Mitte September). Er steht in Anhang I der Vogelschutzrichtlinie.
+Der Schwarzstorch (*Ciconia nigra*) brütet in ruhigen, alten Laub- und Mischwäldern der Mittelgebirge und sucht seine Nahrung an naturnahen Bächen, in Feuchtwiesen und an Kleingewässern, oft mehrere Kilometer vom Nest entfernt. Er baut sehr große Nester in starkkronigen Altbäumen (über 130 Jahre) und nutzt sie viele Jahre. Er ist sehr störungsempfindlich; Rheinland-pfälzische Behörden empfehlen um bekannte Horste eine ganzjährige Ruhezone von 50 m und eine Brutzeit-Ruhezone von 300 m (1. März bis Mitte September); in Thüringen gilt gesetzlich ein Störungsverbot im Umkreis von 300 m vom 15. Februar bis 31. August [thuernatg-2019, § 20 Nr. 2]. Er steht in Anhang I der Vogelschutzrichtlinie.
 
 ## Ansprüche (messbar)
 
@@ -50,10 +50,10 @@ Bestand Rheinland-Pfalz: von null (1980) auf 50–65 Paare [sgd-nord-2018-horsts
 ## Bedeutung für die Simulation
 
 - Brutplatz nur in Altbeständen über etwa 130 Jahre mit starkkronigen Bäumen, in Reichweite (einige km, bis 10 km) von Bächen und Feuchtgebieten.
-- Horst als Sperrzone: 50 m ganzjährig, 300 m vom 1.3. bis 15.9.; Großschirmschlag im Horstumfeld führt zur Aufgabe.
+- Horst als Sperrzone (Thüringen): 300 m Störungsverbot vom 15.2. bis 31.8., 100 m ganzjährig keine Freistellung, Horstbaum 1.12.–30.9. nicht besteigen [thuernatg-2019, § 20]; die rheinland-pfälzische Empfehlung (50 m ganzjährig, 300 m vom 1.3. bis 15.9.) nur als Variante für andere Länder. Großschirmschlag im Horstumfeld führt zur Aufgabe.
 - Nest bleibt 6–10 Jahre in Nutzung; Wechselhorste im Radius bis 3 km.
 
 ## Offene Fragen
 
 - Bestand (Paarzahl) und Verbreitung in Thüringen; die Rote Liste nennt nur die Bestandsklasse „selten“.
-- Thüringer Horstschutzregeln (falls vorhanden) wurden nicht gefunden.
+- Geklärt am 21.12.2026: Thüringer Horstschutzregeln stehen in § 20 ThürNatG (Störungsverbot 300 m vom 15.2. bis 31.8., Freistellungsverbot 100 m, Besteigeverbot 1.12.–30.9.) [thuernatg-2019, § 20]; Kalender in `../betrieb/jahreslauf-arbeiten-und-fristen.md`.
