@@ -853,3 +853,14 @@ Eine Bestandsprüfung hat neun Werke gefunden, die nicht oder nur in Teilen ausg
 - **Lücken der Stimmen:** weiterhin keine luchskritische Stimme aus Thüringen; ThüringenForst spricht in keinem der neuen Videos selbst.
 - **Unsicher:** viele Sprechernamen sind aus automatischen Untertiteln erkannt und in den Steckbriefen als unsicher markiert; in einem Video fehlen etwa 30 Sekunden einer Stellungnahme.
 
+## Nach dem Zu-Ende-Lesen teilweise ausgewerteter Werke (21.12.2026)
+
+17 Werke nachgelesen, davon 11 jetzt vollständig; 36 neue Kennzahlen. Der Holzmarkt-Block der Praxisstimmen ist vollständig neu ausgewertet (36 statt 24 Behauptungen, mehrere Zuordnungen berichtigt).
+
+- **Berichtigt:** Flugstrecken des Eichelhähers (Mittel 263 m, Median 200 m; der frühere Wert galt für eine andere Häherart); Einordnung der Dichte von 200 Weibchen/m² beim Buchdrucker (Grenze zwischen Begrenzung durch Käferzahl und durch Brutraum, keine Schwelle der Massenvermehrung); Lebensraumtyp 91G0 in Thüringen amtlich nicht geführt.
+- **Weiter teilweise gelesen:** Goßner 2004, Rautio u. a. 2025, Vollmuth 2021 (jeweils die nicht einschlägigen Kapitel).
+- **Weiter zu beschaffen:** die Anhänge mit den Koeffizienten zu Hülsmann u. a. 2018 und Holzwarth u. a. 2013 (auf den Verlagsseiten nicht automatisch abrufbar); Thüringer Richtlinie Waldumweltmaßnahmen in der Fassung 2025.
+- **Nicht geprüft:** Aussage „seit 2026 keine Erstanträge für Waldumweltmaßnahmen“ im Fördereintrag; Thrippleton u. a. 2021 (frei zugänglicher Vergleich von Mortalitätsalgorithmen) ist noch nicht ausgewertet.
+- **Lücken:** freiwilliger Landtausch (§§ 103a ff. FlurbG); Deckung von Waldflächen durch eine Privathaftpflicht.
+- **Für die Module (Code unverändert):** Buchenprachtkäfer (Tagesgrade, Abwehr der Buche als Hauptsterblichkeit), Räumung und Brandgefahr, Hähersaat nur bei heimischen Eichen, Dauerwald (Fällschäden, Keimlingssterblichkeit, Erntekostenaufschlag), Mortalität je Art nur mit Modellform, Koeffizienten fehlen (Ausweg: eigene Schätzung aus frei lizenzierten Kalibrierdaten).
+

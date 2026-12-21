@@ -19,12 +19,12 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 260**, davon 34 mit Vorrang; 51 mit DOI, 45 mit ISBN, 49 mit freier Fassung.
+**Werke gesamt: 263**, davon 35 mit Vorrang; 53 mit DOI, 45 mit ISBN, 49 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
 | Waldbau, Dauerwald und Plenterwald | 31 | 8 |
-| Wachstum, Ertrag, Standort und Relief | 21 | 0 |
+| Wachstum, Ertrag, Standort und Relief | 23 | 1 |
 | Boden, Wasser und Kohlenstoff | 7 | 2 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 21 | 2 |
 | Wild, Jagd, Verbiss und Schäle | 45 | 8 |
@@ -32,31 +32,31 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Vögel, Klanglandschaft und akustisches Monitoring | 17 | 2 |
 | Arten, Totholz, Naturschutz und Rewilding | 26 | 0 |
 | Recht, Betrieb, Ökonomie und Holzernte | 40 | 1 |
-| Amtliche Dokumente, Daten und Landesrecht | 20 | 5 |
+| Amtliche Dokumente, Daten und Landesrecht | 21 | 5 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 105 |
-| teilweise bestätigt | 97 |
+| verifiziert | 107 |
+| teilweise bestätigt | 98 |
 | unbestätigt | 58 |
 
 | Hindernis | Werke |
 |---|---:|
 | Bezahlschranke | 38 |
 | nur gedruckt | 68 |
-| frei, von Hand abrufbar | 76 |
+| frei, von Hand abrufbar | 77 |
 | nicht veröffentlicht | 30 |
-| Zugang ungeklärt | 48 |
+| Zugang ungeklärt | 50 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 50 |
+| amtlich | 51 |
 | bericht | 32 |
 | buch | 43 |
 | buchkapitel | 8 |
 | datensatz | 6 |
 | dissertation | 7 |
-| sonstiges | 30 |
+| sonstiges | 32 |
 | zeitschriftenartikel | 84 |
 
 ## Legende
@@ -126,6 +126,14 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: nur gedruckt (vergriffen, antiquarisch oder Bibliothek). Wofür: Gleichgewichtstheorie, Plentermodelle und Überführung.
   Nachweis: verifiziert – DNB https://d-nb.info/961384719.
   Suche: `"Der Plenterwald und weitere Formen strukturierter und gemischter Wälder" Schütz 2001 Parey` · Kennung: `schuetz-2001-plenterwald`
+
+### Wachstum, Ertrag, Standort und Relief
+
+- **Hülsmann, Lisa; Bugmann, Harald; Cailleret, Maxime; Brang, Peter (2018):** How to kill a tree: empirical mortality models for 18 species and their performance in a dynamic forest model: Supporting Information, Appendix S1 (Tab. S2–S6, Abb. S1–S6) sowie Appendix S2 und S3. Ecological Applications 28(2). S. 522–540.
+  DOI [10.1002/eap.1668](<https://doi.org/10.1002/eap.1668>) · Fundort <https://esajournals.onlinelibrary.wiley.com/doi/full/10.1002/eap.1668>
+  Hindernis: Zugang ungeklärt (Zusatzmaterial nur auf der Verlagsseite; diese verweigerte am 21.12.2026 den automatisierten Abruf (HTTP 403). Wiley-Zusatzmaterial ist üblicherweise ohne Abonnement herunterladbar; von Hand prüfen. Artikel selbst ist ausgewertet.). Wofür: Artweise Koeffizienten (Tab. S4) der logistischen Einzelbaum-Mortalitätsmodelle aus ln(BHD) und relativem Grundflächenzuwachs für 18 Arten, darunter Buche, Fichte, Tanne, Eiche, Esche, Hainbuche – Kern der Sterbefunktion im Einzelbaummodell. Lizenz des Zusatzmaterials prüfen; bei Verlags-Copyright nur Form und Einzelwerte übernehmbar.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/eap.1668; Hinweis auf Supporting Information im Artikel S. 540.
+  Suche: `"How to kill a tree" Hülsmann 2018 eap1668 Appendix S1 Supporting Information` · Kennung: `huelsmann-2018-mortalitaetsmodelle-anhang-s1`
 
 ### Boden, Wasser und Kohlenstoff
 
@@ -434,6 +442,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Leseprobe beim AFSV https://www.afsv.de/images/download/literatur/Leseprobe%20Mitteilungen%20VFS%20Heft%2043.pdf; Verweis in Landbauforschung Sonderheft 359 https://www.thuenen.de/media/publikationen/landbauforschung-sonderhefte/lbf_sh359.pdf.
   Anmerkung: Nicht im DNB-Katalog über Titelsuche gefunden; Umfang 324 S. nach Sekundärangabe. Digitale Neubearbeitung Stand 2011 (Gauer & Kroiher 2012, Landbauforschung Sonderheft 359) ist frei und bereits als Steckbrief gauer-kroiher-2012-wuchsgebiete vorhanden, ersetzt aber nicht den Textband 2005.
   Suche: `"Waldökologische Naturräume Deutschlands" Gauer Aldinger 2005 "Mitteilungen des Vereins für Forstliche Standortskunde" 43` · Kennung: `gauer-2005-waldoekologische-naturraeume`
+- **Holzwarth, Frederic; Kahl, Anja; Bauhus, Jürgen; Wirth, Christian (2013):** Many ways to die – partitioning tree mortality dynamics in a near-natural mixed deciduous forest: Supporting Information, Appendix S1 (Gl. S12), Abb. S1–S3, Tab. S1–S4. Journal of Ecology 101(1). S. 220–230.
+  DOI [10.1111/1365-2745.12015](<https://doi.org/10.1111/1365-2745.12015>) · Fundort <https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/1365-2745.12015>
+  Hindernis: Zugang ungeklärt (Zusatzmaterial nur auf der Verlagsseite; diese verweigerte am 21.12.2026 den automatisierten Abruf (HTTP 403). Artikel selbst ist ausgewertet.). Wofür: Zuwachs-Hilfsgleichung S12 (Durchmesserzuwachs der Buche aus dem BHD), mit der die größenabhängigen Sterbekurven gezeichnet sind; ersetzt die eigenen Zuwachsannahmen in den Stützpunkten slp-holzwarth-buche-sterben-bhd*. Dazu Tab. S4 (Parameter aller Kandidatenmodelle) und Tab. S1 (Kriterien der Todesarten).
+  Nachweis: verifiziert – OpenAlex https://api.openalex.org/works/doi:10.1111/1365-2745.12015; Verzeichnis der Supporting Information im Artikel S. 230 (Seite 11 der Fassung).
+  Suche: `"Many ways to die" Holzwarth 2013 Journal of Ecology Supporting Information Appendix S1` · Kennung: `holzwarth-2013-many-ways-to-die-anhang-s1`
 - **Kopecký, Martin; Macek, Martin; Wild, Jan (2021):** Topographic Wetness Index calculation guidelines based on measured soil moisture and plant species composition. *Science of The Total Environment* 757: 143785.
   DOI [10.1016/j.scitotenv.2020.143785](<https://doi.org/10.1016/j.scitotenv.2020.143785>) · Fundort <https://doi.org/10.1016/j.scitotenv.2020.143785>
   Hindernis: Bezahlschranke (nur über Bibliothekslizenz). Wofür: TWI-Algorithmen in Wäldern, geprüft an gemessener Bodenfeuchte.
@@ -1576,6 +1589,11 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Hindernis: frei, von Hand abrufbar (Landesportal umwelt.thueringen.de liefert beim automatischen Abruf eine Captcha-Seite; nicht umgangen). Wofür: Vitalitätsstufen Thüringen 2022 und 2023 (gesund, leicht, deutlich) nach Baumarten aus der Originalquelle statt aus Zweitzitaten (Faktencheck FC-I21; Zeitreihe Waldzustand).
   Nachweis: teilweise bestätigt – Zitiert in ThüringenForst, Waldschutzinformation 2/2024 https://www.thueringenforst.de/fileadmin/user_upload/PDF/Waldschutzinformation/2024/Waldschutzinformation-2-2024-Eichenschaeden.pdf.
   Suche: `Waldzustandsbericht 2023 Thüringen pdf` · Kennung: `tmil-2023-waldzustandsbericht-thueringen`
+- **Thüringer Ministerium für Infrastruktur und Landwirtschaft bzw. Nachfolgeressort (Forsten) (2025):** Förderrichtlinie „Waldumweltmaßnahmen“ in der 2025 geänderten Fassung (mit Fördergegenstand „Verzicht auf die Nutzung von Habitatbäumen und stehendem Totholz“) samt Anlagen.
+  Hindernis: frei, von Hand abrufbar (Die Landesseiten (umwelt.thueringen.de, infrastruktur-landwirtschaft.thueringen.de) zeigen automatisierten Abrufen eine Link11-Bot-Prüfung; nicht umgangen. Förderdatenbank des Bundes führt nur die Fassung vom 24.01.2024 ohne Anlagen. Datum und Fundstelle der Änderung nicht ermittelt; möglicherweise nur im Portal PORTIA oder bei ThüringenForst als Dokument.). Wofür: Fördersatz (je Baum oder je ha und Jahr), Qualitätskriterien und Bindungsdauer des neuen Fördergegenstands Habitatbäume/stehendes Totholz (Laubbäume ab 35 cm BHD) für die Einnahmeseite eines Thüringer Waldbetriebs im Spiel; prüfen, ob die Sätze 50/200/130 €/ha·a der Fassung 2024 unverändert gelten.
+  Nachweis: teilweise bestätigt – Mitgliederinformation des Waldbesitzerverbands Thüringen 2025, S. 2: https://wbv-thueringen.de/wp-content/uploads/2025/06/Beantragung-der-Forstlichen-Foerderung.pdf; Fassung 2024: https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Thueringen/waldumweltmassnahmen.html.
+  Anmerkung: Fassung vom 24.01.2024 ist vollständig ausgewertet (Steckbrief tmil-2024-richtlinie-waldumweltmassnahmen). Laut einem Hinweis in der Wissensbasis (foerderung-thueringen-und-bund.md, offene Fragen) sind seit 2026 keine Erstanträge mehr möglich; dann wäre das Werk für das Spiel nur noch für bestehende Verpflichtungen bis 2027 relevant.
+  Suche: `Förderrichtlinie Waldumweltmaßnahmen Thüringen 2025 Habitatbäume stehendes Totholz Anlage Zuwendung` · Kennung: `tmil-2025-richtlinie-waldumweltmassnahmen-aenderung`
 - **Thüringer Ministerium für Umwelt, Energie, Naturschutz und Forsten (TMUENF) (2026):** Vierte Verordnung zur Änderung der Thüringer Jagdzeitenverordnung.
   Hindernis: frei, von Hand abrufbar (GVBl. über ParlDok bzw. Landesrechtsportal; Erlass nicht bestätigt). Wofür: Geänderte Jagdzeiten (Rehwild ab 1. April, Bachen, Goldschakal, Wolf).
   Nachweis: teilweise bestätigt – BUND Thüringen, Stellungnahme zum Entwurf vom 17.07.2026 https://www.bund-thueringen.de/fileadmin/thueringen/Verfahrensbeteiligung/2026-07-17-Stellungnahme-Jagdzeitenverordnung-BUND-Thueringen.pdf.
