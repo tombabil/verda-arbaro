@@ -4,7 +4,7 @@ thema: verfahren
 status: schaetzung
 stand: 2026-12-21
 geltung: Deutschland (Melde- und Feldstudien); Rechtsrahmen Bund und Thüringen
-quellen: [thjg-2025, bjagdg-2026, lra-sm-2021-thjgavo-lesefassung, martin-2017-bleifreie-munition-jagd, kelle-2013-6000-nachsuchen, baumann-2003-bewegungsjagd-solothurn, spichale-engel-2010-ansitzdrueckjagd, heute-2022-rehwildprojekt-nrw, svlfg-2024-vsg-4-4-jagd, walch-2023-pirsch-hundeentschaedigung, tier-lmhv-2026, ljv-th-2026-bestaetigte-schweisshundefuehrer, ljv-th-2026-jagdhundefoerderung, ljv-th-2023-thuerjhvo-thuerjhpr, gentsch-2018-cortisol-trauma-jagdart, kuhnhenn-2025-drueckjagd-wildbretqualitaet, tomljanovic-2022-todeszeit-fleischqualitaet, svlfg-2025-versichert-bei-der-jagd, shs-mitteldeutschland-2026-nachsuche, kjs-ploen-2026-schweisshundefuehrer, tlt-2017-drs-6-4860-jagd-suedthueringen]
+quellen: [thjg-2025, bjagdg-2026, lra-sm-2021-thjgavo-lesefassung, martin-2017-bleifreie-munition-jagd, kelle-2013-6000-nachsuchen, baumann-2003-bewegungsjagd-solothurn, spichale-engel-2010-ansitzdrueckjagd, heute-2022-rehwildprojekt-nrw, svlfg-2024-vsg-4-4-jagd, walch-2023-pirsch-hundeentschaedigung, tier-lmhv-2026, ljv-th-2026-bestaetigte-schweisshundefuehrer, ljv-th-2026-jagdhundefoerderung, ljv-th-2023-thuerjhvo-thuerjhpr, gentsch-2018-cortisol-trauma-jagdart, kuhnhenn-2025-drueckjagd-wildbretqualitaet, tomljanovic-2022-todeszeit-fleischqualitaet, svlfg-2025-versichert-bei-der-jagd, shs-mitteldeutschland-2026-nachsuche, kjs-ploen-2026-schweisshundefuehrer, tlt-2017-drs-6-4860-jagd-suedthueringen, deutz-pless-2006-oebf-stoeberjagd-wildbret]
 ---
 
 # Nachsuche
@@ -22,6 +22,8 @@ Eine **Nachsuche** ist die Suche nach einem beschossenen Stück Wild, meist mit 
 **Sicherheit.** Nachsuchen nur mit geeigneter Ausrüstung und klarer Absprache, auch mit Begleitern [svlfg-2024-vsg-4-4-jagd, § 5].
 
 **Wildbret.** Die Hygieneregeln für das Aufbrechen gelten unverändert [tier-lmhv-2026]. Ob Hetze und lange Nachsuchen die Wildbretqualität messbar mindern, ist uneinheitlich belegt: Bei Bachen mit Todeskampf über einer Minute war der pH-Wert höher [tomljanovic-2022-todeszeit-fleischqualitaet, Tab. 3], Cortisol nach Jagd mit Hund bei Reh und Hirsch etwa dreifach erhöht [gentsch-2018-cortisol-trauma-jagdart, Tab. 7]; zwischen Drückjagd- und Ansitzrehen fand sich dagegen kein Unterschied in pH und Glucose [kuhnhenn-2025-drueckjagd-wildbretqualitaet, S. 6]. (Berichtigt 21.12.2026: vorher als gesicherte Aussage formuliert.)
+
+Auf Stöberjagden lag die Gesamtkeimzahl nach Weichschüssen im Median etwa doppelt so hoch wie nach Kammerschüssen. Der Unterschied war nicht signifikant [deutz-pless-2006-oebf-stoeberjagd-wildbret, Tab. 2]. Dieser Befund passt zur Einstufung „uneinheitlich“ (Ergänzung 21.12.2026).
 
 ## Zahlen
 

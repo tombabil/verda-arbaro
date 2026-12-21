@@ -28,3 +28,5 @@ Entgelte für Jagderlaubnisse in einer staatlichen Regiejagd; Muster für Einnah
 ## Grenzen
 
 Bayern; die Ermäßigungspraxis macht die tatsächlichen Einnahmen je Jäger unbestimmt.
+
+Ergänzung 21.12.2026: Die Abschussentgelte für Trophäenträger stehen in Anlage 3 Nr. 2 (Rothirsch über 1 kg Geweih: kg² × 80 €, über 3 kg × 90 €; Damhirsch kg² × 175 €; Muffelwidder 100–1.200 € zuzüglich 50 € je Punkt; Keiler 400/800 € zuzüglich 200 € je cm; Rehbock 100/250 €), das Führungsentgelt in Anlage 3 Nr. 1 (175 € bis 6 h, 350 € darüber). Die bisherigen Abschnittsangaben 2.1–2.3 beziehen sich auf Anlage 2. Jagdgäste erlegen rund drei Viertel der Schalenwildstrecke in der Regiejagd (S. 2).

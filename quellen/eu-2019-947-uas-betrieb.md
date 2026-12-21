@@ -28,3 +28,5 @@ Rahmen für Drohnenflüge zur Wildzählung: wann ein Flug ohne Genehmigung in de
 ## Grenzen
 
 Nachtflugregeln, Unterkategorien und Kenntnisnachweise stehen im Anhang und in der Delegierten Verordnung (EU) 2019/945 und wurden nicht gelesen. Eine Flächenzählung außerhalb der Sichtweite (BVLOS) fällt nach Art. 4 Abs. 1 Buchst. d nicht in die offene Kategorie.
+
+Ergänzung 21.12.2026: Anhang gelesen (konsolidiert 01.05.2025) – UAS.OPEN.020 Nr. 4 Buchst. b (Online-Kompetenznachweis), UAS.OPEN.040 Nr. 2 (A3: 150 m Abstand zu Wohn-, Gewerbe-, Industrie- und Erholungsgebieten), UAS.OPEN.060 Nr. 2 Buchst. b (Sichtkontakt) und g (nachts grünes Blinklicht). Nachtflüge sind in der Kategorie „offen“ damit nicht verboten.

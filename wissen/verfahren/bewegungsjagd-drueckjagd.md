@@ -4,7 +4,7 @@ thema: verfahren
 status: schaetzung
 stand: 2026-12-21
 geltung: Deutschland (Messwerte aus Baden-Württemberg, Rheinland-Pfalz, Brandenburg, Nordrhein-Westfalen, Berlin, Bayern; Vergleichswerte Schweiz, Österreich, Frankreich, Tschechien/Schweden); Rechtsrahmen Thüringen
-quellen: [thjg-2025, thuerjzvo-2019, linderoth-2008-aufwand-schwarzwildjagd, sigmund-2018-schwarzwildbewirtschaftung-bw, hohmann-2018-jagdruhe-pfaelzerwald, spichale-engel-2010-ansitzdrueckjagd, heute-2022-rehwildprojekt-nrw, hupe-2020-bejagungsstrategien-berlin, goltz-2022-biowild-schlussbericht, voelk-2010-bewegungsjagd-oebf, thueringenforst-2026-allgemeines-jagd, nlphh-2026-wildtierregulierung, bylt-2020-drs-18-9322-saufang-nachtziel, bylt-2023-drs-18-29990-strecken-baysf, baysf-2023-grundsaetze-jagd, simon-2022-alttierbejagung, baumann-2003-bewegungsjagd-solothurn, martin-2017-bleifreie-munition-jagd, kelle-2013-6000-nachsuchen, keuling-stier-2009-raumnutzung-schwarzwild-mv, olejarz-2024-fluchtverhalten-wildschwein-jagd, chassagneux-2020-rotwild-drueckjagd-flucht, svlfg-2024-vsg-4-4-jagd, walch-2023-pirsch-hundeentschaedigung, tlt-2017-drs-6-4860-jagd-suedthueringen, lang-2010-bewegungsjagd-rehe-kastl, baysf-2025-schnaittenbach-hundefuehrer, adamkova-2025-wildschwein-angriffe-jagdhunde, chassagneux-2019-rotwild-bewegung-nach-drueckjagd]
+quellen: [thjg-2025, thuerjzvo-2019, linderoth-2008-aufwand-schwarzwildjagd, sigmund-2018-schwarzwildbewirtschaftung-bw, hohmann-2018-jagdruhe-pfaelzerwald, spichale-engel-2010-ansitzdrueckjagd, heute-2022-rehwildprojekt-nrw, hupe-2020-bejagungsstrategien-berlin, goltz-2022-biowild-schlussbericht, voelk-2010-bewegungsjagd-oebf, thueringenforst-2026-allgemeines-jagd, nlphh-2026-wildtierregulierung, bylt-2020-drs-18-9322-saufang-nachtziel, bylt-2023-drs-18-29990-strecken-baysf, baysf-2023-grundsaetze-jagd, simon-2022-alttierbejagung, baumann-2003-bewegungsjagd-solothurn, martin-2017-bleifreie-munition-jagd, kelle-2013-6000-nachsuchen, keuling-stier-2009-raumnutzung-schwarzwild-mv, olejarz-2024-fluchtverhalten-wildschwein-jagd, chassagneux-2020-rotwild-drueckjagd-flucht, svlfg-2024-vsg-4-4-jagd, walch-2023-pirsch-hundeentschaedigung, tlt-2017-drs-6-4860-jagd-suedthueringen, lang-2010-bewegungsjagd-rehe-kastl, baysf-2025-schnaittenbach-hundefuehrer, adamkova-2025-wildschwein-angriffe-jagdhunde, chassagneux-2019-rotwild-bewegung-nach-drueckjagd, ljv-th-2019-thjg-lesefassung]
 ---
 
 # Bewegungsjagd (Drückjagd, Stöberjagd, Ansitzdrückjagd)
@@ -19,7 +19,12 @@ Bei einer **Bewegungsjagd** bringen wenige Durchgeher und Hunde das Wild in Bewe
 - *Drückjagd:* wenige Personen und kurzjagende Hunde beunruhigen das Wild, das den Schützen meist ruhig zuwechselt [thjg-2025, § 30].
 - *Stöberjagd:* Hunde suchen selbständig in den Einständen; in Thüringen rechtlich eine Drückjagd.
 - *Ansitzdrückjagd:* viele Schützen auf Drückjagdständen, wenig oder keine Beunruhigung; Brandenburger Staatsforsten mit im Mittel 18 Stück je Jagd [spichale-engel-2010-ansitzdrueckjagd].
-- *Revierübergreifend:* mehrere Reviere jagen am selben Tag; Hunde dürfen überjagen, wenn die Jagd mindestens sieben Tage vorher den Nachbarn angezeigt wurde, ohne Vereinbarung bis zu zweimal je Jagdjahr [thjg-2025, § 39 Abs. 3].
+- *Revierübergreifend:* Mehrere Reviere jagen am selben Tag. Hunde dürfen überjagen, wenn die Jagd mindestens sieben Tage vorher den Nachbarn angezeigt wurde, ohne Vereinbarung bis zu zweimal je Jagdjahr [thjg-2025, § 39 Abs. 3].
+
+  Ergänzung 21.12.2026 nach dem Wortlaut [ljv-th-2019-thjg-lesefassung]:
+  - Die Anzeige erfolgt schriftlich oder elektronisch; maßgeblich ist der Eingang beim Nachbarn.
+  - Die Regel gilt auch für Brauchbarkeitsprüfungen.
+  - Fällt eine angezeigte Jagd aus, darf eine zusätzliche angezeigt werden.
 
 **Ablauf (typisch).** Jagdruhe vorher, Ansprache mit Sicherheitsbelehrung, Abstellen, zwei bis drei Stunden Jagd, Hahn in Ruh, Bergung, Strecke, Nachsuchen. In Rheinland-Pfalz und im NRW-Rehwildprojekt wurden die Ansitze rund zwei Wochen vor Drückjagden eingestellt [nlphh-2026-wildtierregulierung, Abschnitt 3d; heute-2022-rehwildprojekt-nrw, S. 12].
 
@@ -33,7 +38,9 @@ Bei einer **Bewegungsjagd** bringen wenige Durchgeher und Hunde das Wild in Bewe
 
 **Rechtsrahmen Thüringen.** Gesellschaftsjagd ab mehr als vier Jägern; Schießnachweis höchstens ein Jahr alt für alle Teilnehmer mit Langwaffe [thjg-2025, §§ 29 Abs. 2 und 30]. Brauchbare Hunde in genügender Zahl sind Pflicht [thjg-2025, § 39 Abs. 1]. Rehböcke nur auf Gesellschaftsjagden auch vom 16.10. bis 15.1. [thuerjzvo-2019, § 2]. Bleihaltiger Schrot ist verboten [thjg-2025, § 29 Abs. 3 Nr. 5]; für Schalenwild ist ohnehin nur die Kugel zulässig.
 
-**Sicherheit (UVV Jagd).** Jagdleiter bestimmt Ablauf und Regeln; Laden erst am Stand; Schussbereich festgelegt, nicht in das Treiben schießen; Treiber, Hundeführer und Schützen tragen Signalfarbe; bei schlechter Sicht einstellen [svlfg-2024-vsg-4-4-jagd, § 4]. Feste Mindestabstände zwischen Ständen nennt die Vorschrift nicht.
+**Sicherheit (UVV Jagd).** Ein Jagdleiter bestimmt Ablauf und Regeln. Geladen wird erst am Stand. Der Schussbereich wird festgelegt, und mit Büchsen- oder Flintenlaufgeschossen wird nicht ins Treiben geschossen. Bei jeder Gesellschaftsjagd müssen sich alle unmittelbar Beteiligten deutlich farblich von der Umgebung abheben. Bei schlechter Sicht wird die Jagd eingestellt [svlfg-2024-vsg-4-4-jagd, § 4 Abs. 1–3, 6, 8, 12, 13]. Feste Mindestabstände zwischen den Ständen nennt die Vorschrift nicht.
+
+Berichtigt am 21.12.2026 nach Lesung des Wortlauts. Vorher hieß es: „Treiber, Hundeführer und Schützen tragen Signalfarbe“. Abs. 12 verlangt aber nur, sich farblich abzuheben, und zwar von allen Beteiligten jeder Gesellschaftsjagd. Signalfarbe oder Warnweste nennt nur der unverbindliche Hinweis, und ein Verstoß ist nicht bußgeldbewehrt. Ablauf in Schritten mit Dauer und Kosten, Entgelte, Trefferlage und Unfälle: `../wild-jagd/bewegungsjagd-organisation-und-zahlen.md`.
 
 **Tierschutz.** Rehe mit Kammer- oder Kopftreffer flüchteten auf Bewegungsjagden häufiger 10 m oder weiter (47 %) als beim Ansitz (31 %) [martin-2017-bleifreie-munition-jagd, Results]. 76 % der auf Drückjagden erlegten Alttiere waren laktierend; 28 % der Alttiererlegungen erzeugten Kälberwaisen [simon-2022-alttierbejagung, Folien nach Simon & Lang 2019 und Simon & Ebert 2022]. Deshalb wird empfohlen, Alttiere nur nach dem Kalb freizugeben (Praxisregel).
 
@@ -103,4 +110,4 @@ Eine Drückjagd auf 400–1.000 ha bindet 20–60 Schützen, Durchgeher und Hund
 
 - Strecken je Drückjagd im Thüringer Landeswald nach Jahr und Forstamt (nur Oberhof 2016–2017 belegt).
 - Wirkung revierübergreifender Jagden auf die Strecke der Folgejahre.
-- Unfallzahlen nach Jagdart (SVLFG-Originalbericht nicht gelesen).
+- Unfallzahlen nach Jagdart. Die SVLFG veröffentlicht nur Gesamtzahlen: 2025 gab es 460 Jagdunfälle, keiner tödlich. Eine Aufschlüsselung nach Jagdart gibt es nur für Frankreich (Stand 21.12.2026, siehe `../wild-jagd/bewegungsjagd-organisation-und-zahlen.md`).

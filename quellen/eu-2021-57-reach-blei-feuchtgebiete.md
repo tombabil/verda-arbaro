@@ -25,3 +25,5 @@ Wortlaut (Art. 1, 2 und Anhang, deutsche Fassung) über den EUR-Lex-Dienst am 21
 ## Grenzen
 
 Gilt nur für Schrot. In Thüringen ist bleihaltiger Schrot seit 1.1.2022 ohnehin auf aller Jagd verboten (`thjg-2025`, § 29 Abs. 3 Nr. 5).
+
+Ergänzung 21.12.2026: Nach der Verordnung (EU) 2026/2530 gilt die Feuchtgebietsregel nur bis zum 7.12.2033; danach greift das allgemeine Verbot von Bleischrot bei der Jagd (siehe eu-2026-2530-reach-blei-schrot).

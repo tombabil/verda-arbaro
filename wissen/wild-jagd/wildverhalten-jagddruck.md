@@ -4,7 +4,7 @@ thema: wild-jagd
 status: schaetzung
 stand: 2026-12-21
 geltung: Mitteleuropa (Telemetrie aus Deutschland, Frankreich, Tschechien/Schweden; Rehwild aus zwölf europäischen Populationen); keine Thüringer Telemetriestudie gefunden
-quellen: [johann-2020-aktivitaet-wildschwein, johann-2020-tagesstreifgebiete-wildschwein, keuling-stier-2009-raumnutzung-schwarzwild-mv, olejarz-2024-fluchtverhalten-wildschwein-jagd, chassagneux-2020-rotwild-drueckjagd-flucht, coppes-2017-rotwild-wege-erholung, fiederer-heurich-2023-huftiermonitoring-nlp-bw, heute-2022-rehwildprojekt-nrw, hohmann-2018-jagdruhe-pfaelzerwald, franke-ebert-2020-befliegung-reinhardswald, troeger-hohmann-2021-drohne-waermebild, bonnot-2020-fear-of-the-dark, servanty-2011-schwarzwild-jagddruck-demografie, linderoth-2010-schwarzwildprojekt-boeblingen, lvwa-st-2024-pm-jagdstrecke-2023-24, nitze-2018-schwarzwildbejagung-sachsen, ml-ni-2024-landesjagdbericht-2023-24, jarnemo-2014-rotwild-drueckjagd]
+quellen: [johann-2020-aktivitaet-wildschwein, johann-2020-tagesstreifgebiete-wildschwein, keuling-stier-2009-raumnutzung-schwarzwild-mv, olejarz-2024-fluchtverhalten-wildschwein-jagd, chassagneux-2020-rotwild-drueckjagd-flucht, coppes-2017-rotwild-wege-erholung, fiederer-heurich-2023-huftiermonitoring-nlp-bw, heute-2022-rehwildprojekt-nrw, hohmann-2018-jagdruhe-pfaelzerwald, franke-ebert-2020-befliegung-reinhardswald, troeger-hohmann-2021-drohne-waermebild, bonnot-2020-fear-of-the-dark, servanty-2011-schwarzwild-jagddruck-demografie, linderoth-2010-schwarzwildprojekt-boeblingen, lvwa-st-2024-pm-jagdstrecke-2023-24, nitze-2018-schwarzwildbejagung-sachsen, ml-ni-2024-landesjagdbericht-2023-24, jarnemo-2014-rotwild-drueckjagd, pegel-2000-rehwildprojekt-borgerhau]
 ---
 
 # Wildverhalten unter Jagddruck
@@ -37,6 +37,11 @@ Jagd verschiebt die Aktivität von Schalenwild in die Nacht, lässt es nach Bewe
 | Reh (NRW) | Fluchtdistanz zu Projektbeginn oft unter 50 m (Beobachtung) | [heute-2022-rehwildprojekt-nrw, S. 12] |
 
 **Sichtbarkeit.** Für Wärmebildzählungen aus der Luft nahmen Gutachter für Rotwild Entdeckungswahrscheinlichkeiten von 1,0 (Offenland) bis 0,6 (Nadelwald) an, im Mittel 0,82 [franke-ebert-2020-befliegung-reinhardswald, Tab. 6]. In Versuchen mit versteckten Personen und Hunden sank die Entdeckungsrate von über 90 % (bis 50 % Überschirmung) auf 74 % (76–100 %) [troeger-hohmann-2021-drohne-waermebild, Tab. 2]. Vom Ansitz sah man im NRW-Revier bei 38–47 % der Ansitze mindestens ein Reh [heute-2022-rehwildprojekt-nrw, Abb. 3].
+
+**Sichtbarkeit im Jahreslauf (Ergänzung 21.12.2026).**
+- **Jahreskurve:** Rehe wurden in Borgerhau im April am häufigsten gesehen, mit einem zweiten Gipfel im August und September, am seltensten im Juni und von Oktober bis Februar (Faktor rund 4).
+- **Kitze nach Jagdbeginn:** Nach Beginn der Jagdzeit sanken die Kitzsichtungen bis Januar um 55 %, obwohl nur rund 20 % erlegt wurden [pegel-2000-rehwildprojekt-borgerhau, S. 86–87, Abb. 63–64].
+- **Monatsfaktoren:** Sie stehen in `jagdaufwand-und-erfolg.md`.
 
 **Jagddruck und Fortpflanzung (Schwarzwild).**
 - Stark gegen schwach bejagt: Anteil fortpflanzender Frischlings-/Jährlingsbachen 0,51 gegen 0,14, Wurfgröße 3,88 gegen 1,17; Überlebensrate 0,484 gegen 0,745 [servanty-2011-schwarzwild-jagddruck-demografie, Tab. 1].

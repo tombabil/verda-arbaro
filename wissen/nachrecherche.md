@@ -1008,3 +1008,11 @@ Drei Einträge (Tageswetter in Thüringen; Arbeitswetter, Befahrbarkeit und Pfla
 - **Widerspruch:** die maßgebliche Fassung der Unfallverhütungsvorschrift Forsten (Stand 1997 gegenüber 2000).
 - **Nicht belegt:** eine forstliche Windschwelle für die Arbeitsruhe (die Vorschriften nennen keine Zahl); Frosthärte der Nadelbäume nach Austrieb; Rehaktivität gegen Wetter; Wirkung des Mondes beim Schwarzwild (umstritten).
 
+## Nach der Lückenprüfung zum Jagdablauf (21.12.2026)
+
+Vier Einträge (Jagdaufwand und Erfolg; Organisation und Zahlen der Bewegungsjagd; Jäger: Zahl, Kosten, Zeitbudget; Jagdtechnik), 87 Kennzahlen, 47 Quellen; elf Einträge ergänzt oder berichtigt.
+
+- **Berichtigt:** Signalkleidung und Kugelfang stehen in der Unfallverhütungsvorschrift Jagd nur im Hinweis, verbindlich sind das farbliche Abheben aller Beteiligten und das Schießen erst, wenn niemand gefährdet wird; die 27 % guter Schüsse stammen aus einer zweiten Studie; Nachtflug von Drohnen ist mit grünem Blinklicht erlaubt.
+- **Zu beachten:** Der Vorschlag für die Erfolgswahrscheinlichkeit je Ansitz kombiniert belegte Faktoren (Dichte, Monat, Entfernung, Flucht) mit gekennzeichneten Annahmen (Ort, Bestand, Wetter, Jagddruck). Jägerzahl, Altersdurchschnitt und Ausbildungskosten sind Verbandsangaben.
+- **Nicht belegt:** Stunden je Stück bei der Pirsch und nach Tageszeit, Wetter und Mond; ein kontrollierter Vergleich von Regiejagd, Pacht und Begehungsschein; Zeitstudien zu Aufbrechen und Bergen; Jagdunfälle nach Jagdart in Deutschland; Verkehrssicherung bei Bewegungsjagden in Thüringen; heutige Entgelte von ThüringenForst; Wirkung von Nachtsichttechnik und Schalldämpfern auf Strecke und Störung.
+

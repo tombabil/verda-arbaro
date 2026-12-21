@@ -44,3 +44,5 @@ Ergänzung 21.12.2026 (Themenblock Jagdhunde; Anlage DO Jagd, Stand 26.03.2013):
 - Anlage S. 18: Der Jagdgast hat sich für Nachsuchen zur Verfügung zu stellen und die vom Hundeführer geltend gemachten Aufwendungen unabhängig vom Erfolg der Nachsuche zu tragen.
 - Anlage S. 25 (Entgeltübersicht): kein Schützengeld für externe Jagdhundeführer.
 - Abschnitt 5.2.4 (Anlage S. 8): Bei Bewegungsjagden und Nachsuchen ist mindestens am Oberkörper Signalkleidung zu tragen.
+
+Ergänzung 21.12.2026 (Themenblock Jagdablauf): Anlage 5d „Jagderlaubnis Bewegungsjagd“ (S. 25 der Anlage): Schützengeld mindestens 20 €, Zuschlag mindestens 50 € bei Freigabe männlichen Rot-, Dam- oder Muffelwilds der mittleren und oberen Altersklasse; alternativ Leistungsmethode oder Losverfahren für 20 % der Teilnehmer. Nr. 5.2.3 (S. 8): bei Wärme Strecke sofort in die Kühlung, Hygiene vor dem Streckelegen; Nr. 5.2.6 (S. 9): Sanktionsentgelt bei Fehlabschuss 200 € (erwachsenes Hochwild) bzw. 50 €.

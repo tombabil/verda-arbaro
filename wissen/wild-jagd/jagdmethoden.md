@@ -2,7 +2,7 @@
 titel: Jagdmethoden auf Schalenwild – Ansitz, Pirsch, Bewegungsjagd
 thema: wild-jagd
 status: offen
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringen
 quellen: [thjg-2025, tlt-2017-drs-6-4860-jagd-suedthueringen, thuerjzvo-2019, svlfg-2024-vsg-4-4-jagd, svlfg-2025-pm-unfallzahlen-2024, bjagdg-2026]
 ---
@@ -54,6 +54,7 @@ Bewegungsjagden brauchen Organisation, Hundeführer und Sicherheitsvorkehrungen,
 
 ## Offene Fragen
 
-- Studien zu Stunden je erlegtem Stück bei Ansitz, Pirsch und Drückjagd.
-- Studien zu Störungswirkung und Verbiss nach Bewegungsjagden.
-- Unfallstatistik und Sicherheitsregeln (Unfallverhütungsvorschrift Jagd) – nicht gelesen.
+- Studien zu Stunden je erlegtem Stück bei Ansitz und Drückjagd: weitgehend erledigt (Stand 21.12.2026). Belege stehen in den Verfahrenseinträgen und in `jagdaufwand-und-erfolg.md`, dort auch der Zusammenhang zwischen Dichte und Aufwand und ein Ansitzmodell. Für die Pirsch fehlen sie weiter.
+- Studien zu Störungswirkung und Verbiss nach Bewegungsjagden: Die Störungswirkung ist in `wildverhalten-jagddruck.md` belegt, die Wirkung auf den Verbiss nicht.
+- Unfallstatistik und Unfallverhütungsvorschrift Jagd: Die Vorschrift ist am Wortlaut gelesen. Unfallzahlen 2023–2025: 410, 449, 460 (siehe `bewegungsjagd-organisation-und-zahlen.md`). Eine Aufschlüsselung nach Jagdart fehlt.
+- Ergänzung 21.12.2026: Jägerzahl, Ausbildung und Entgelte stehen in `jaeger-zahl-kosten-zeitbudget.md`. Nachtsicht, Schalldämpfer, Blei und Drohnen stehen in `jagdtechnik-nachtsicht-schalldaempfer-blei-drohnen.md`.

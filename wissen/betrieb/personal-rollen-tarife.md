@@ -2,9 +2,9 @@
 titel: Personal im Forstbetrieb – Rollen, Reviergrößen, Tarife, Ausbildung und Fachkräftelage
 thema: betrieb
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-21
 geltung: Thüringen (Landesforstanstalt, Ausbildung, Besoldung); Bayern und Baden-Württemberg als Vergleich; Tarifwerte Länderdienst
-quellen: [thueringenforst-2025-geschaeftsbericht-2024, tlt-2022-drs-7-5133-personal-thueringenforst, tlt-2023-drs-7-7376-personal-thueringenforst, tlt-2024-drs-8-234-forstliche-ausbildung, baysf-2024-statistikband, bylt-2025-drs-19-8757-forstreviere, forstbw-2025-geschaeftsbericht-2024, baykwaldv-2026, tdl-2026-tv-forst-anlage-a, igbau-2026-tarifergebnis-tv-forst, dbb-2026-entgelttabelle-tv-l, dbb-2026-besoldung-thueringen, nrw-2022-entgelte-einzelleistungen-forst, lwf-2025-tbn-mittelwerte-2024, bmleh-2026-tbn-forst-2024, bmel-2013-tbn-forst-2012, thuerwaldg-2026-amtlich, thueringenforst-2015-mi-waldbesitz, thueringenforst-2026-kurse-bildung]
+quellen: [thueringenforst-2025-geschaeftsbericht-2024, tlt-2022-drs-7-5133-personal-thueringenforst, tlt-2023-drs-7-7376-personal-thueringenforst, tlt-2024-drs-8-234-forstliche-ausbildung, baysf-2024-statistikband, bylt-2025-drs-19-8757-forstreviere, forstbw-2025-geschaeftsbericht-2024, baykwaldv-2026, tdl-2026-tv-forst-anlage-a, igbau-2026-tarifergebnis-tv-forst, dbb-2026-entgelttabelle-tv-l, dbb-2026-besoldung-thueringen, nrw-2022-entgelte-einzelleistungen-forst, lwf-2025-tbn-mittelwerte-2024, bmleh-2026-tbn-forst-2024, bmel-2013-tbn-forst-2012, thuerwaldg-2026-amtlich, thueringenforst-2015-mi-waldbesitz, thueringenforst-2026-kurse-bildung, bibb-2026-dazubi-revierjaeger, baymbl-2024-607-eingruppierung-berufsjaeger]
 ---
 
 # Personal im Forstbetrieb – Rollen, Reviergrößen, Tarife, Ausbildung und Fachkräftelage
@@ -32,6 +32,10 @@ Ein Forstbetrieb hat drei Ebenen: **Betriebsleitung** (Planung, Holzverkauf, Fin
 - Forstwirt (duale Ausbildung): 24 Plätze bei 130 (2023) und 139 (2024) Interessenten; 61 Auszubildende in Ausbildung [tlt-2024-drs-8-234-forstliche-ausbildung]. Das Forstliche Bildungszentrum der Landesforstanstalt liegt in Gehren [thueringenforst-2026-kurse-bildung].
 - Gehobener Dienst: Studium (u. a. FH Erfurt, 359 Studierende im WS 2023/24, 98 Absolventen 2023) und einjähriger Anwärterdienst mit 20 Stellen bei 78–90 Interessenten [tlt-2024-drs-8-234-forstliche-ausbildung; tlt-2023-drs-7-7376-personal-thueringenforst, S. 3].
 - Höherer Dienst: 5 Referendarstellen; Revierjäger: 2 Plätze; Forstwirtschaftsmeister: seit 2023 Kapazität 12 [tlt-2023-drs-7-7376-personal-thueringenforst, Tab. 7].
+- Ergänzung 21.12.2026 zu den Revierjägern:
+  - Auszubildende: 2025 waren es bundesweit 51, davon 3 in Thüringen [bibb-2026-dazubi-revierjaeger, S. 1].
+  - Eingruppierung im bayerischen Landesdienst nach TV-L: EG 5 bis EG 9a [baymbl-2024-607-eingruppierung-berufsjaeger, § 2].
+  - Einzelheiten zu Berufsjägern stehen in `../wild-jagd/jaeger-zahl-kosten-zeitbudget.md`.
 
 **Fachkräftelage.** ThüringenForst sieht Schwierigkeiten bei der Nachwuchsgewinnung nur in Süd- und Westthüringen, aber einen bevorstehenden Generationswechsel [thueringenforst-2025-geschaeftsbericht-2024, PDF-S. 17–18]. Für 2022–2025 waren 79 Ruhestände von Forstwirten und 28 von Revierförstern geplant [tlt-2022-drs-7-5133-personal-thueringenforst, Tab. 3]. Die Landesregierung hält den Bedarf für gedeckt [tlt-2024-drs-8-234-forstliche-ausbildung]. In Baden-Württemberg waren 2024 rund 115 von 867 Forstwirtstellen unbesetzt; bis 2035 gehen rund 42 % des Personals in Ruhestand [forstbw-2025-geschaeftsbericht-2024].
 

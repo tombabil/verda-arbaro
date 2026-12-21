@@ -31,3 +31,5 @@ Regelt, unter welchen Hygienebedingungen Jäger kleine Mengen erlegten Wildes di
 ## Grenzen
 
 Gelesen habe ich nur die §§ 2 bis 4, nicht die Anlagen und nicht das EU-Hygienerecht (VO (EG) Nr. 853/2004), auf das die Verordnung aufbaut. Die Darstellung beschreibt den Regelungsinhalt und ist keine Rechtsberatung.
+
+Ergänzung 21.12.2026: Anlage 4 gelesen – Nr. 1.1 Großwild so schnell wie möglich aufbrechen; Nr. 1.2 alsbald auf höchstens +7 °C (Kleinwild +4 °C) kühlen; Nr. 2 diese Temperaturen beim Zerlegen halten; Nr. 3.1 Kühleinrichtung in der Wildkammer, wenn anders keine Auskühlung erreichbar; Nr. 4.2 Großwild in der Decke nicht einfrieren. Eine feste Stundenfrist nennt die Verordnung nicht.

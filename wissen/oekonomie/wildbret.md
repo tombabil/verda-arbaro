@@ -2,9 +2,9 @@
 titel: Wildbret – Direktvermarktung durch Waldbesitzer und Jäger
 thema: oekonomie
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-21
 geltung: Deutschland (Hygienerecht, Aneignungsrecht); Sachsen/Erzgebirge (Preisliste 2026); Thüringen (Staatswald)
-quellen: [tier-lmhv-2026, bjagdg-2026, sachsenforst-2026-wildpreise-eibenstock, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-geschaeftsberichte-2015-2024]
+quellen: [tier-lmhv-2026, bjagdg-2026, sachsenforst-2026-wildpreise-eibenstock, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-geschaeftsberichte-2015-2024, borchers-2008-wildbret-wertschoepfung]
 ---
 
 # Wildbret
@@ -51,4 +51,8 @@ Das Recht, sich erlegtes Wild anzueignen, gehört zum Jagdrecht [bjagdg-2026, §
 
 - Händler-Ankaufspreise (Wildhandel) und Thüringer Preislisten von ThüringenForst.
 - Durchschnittliche aufgebrochene Wildkörpergewichte für Reh, Rot- und Schwarzwild aus amtlicher Quelle.
-- Kosten der Trichinenuntersuchung und der Kühlung.
+- Kosten der Trichinenuntersuchung und der Kühlung. Teilweise beantwortet am 21.12.2026:
+  - Die Versorgung bei Verkauf an den Handel kostet 0,45–0,80 €/kg, davon Trichinen 0,16 €/kg (Preisstand 2007) [borchers-2008-wildbret-wertschoepfung, S. 1160].
+  - Eine mobile Kühlzelle kostet rund 20.000 €.
+  - Die Trichinengebühren je Kreis stehen in `../wild-jagd/wildkrankheiten-seuchen.md`.
+  - Wildkammer und Kühlregeln stehen in `../wild-jagd/jagdaufwand-und-erfolg.md`.
