@@ -1331,6 +1331,20 @@
     "anmerkung": "„meist unter 100 m³/ha“; ohne Beleg im Text. Zingg 2012 nennt höchstens 130 m³/ha (vorrat-max-mittelwald-literatur-ch)."
   },
   {
+    "id": "vorrat-mittelwald-historisch-vollmuth",
+    "groesse": "Gesamtvorrat historischer Mittelwälder (belegte Einzelwerte)",
+    "spanne": [
+      46,
+      150
+    ],
+    "einheit": "fm/ha",
+    "geltung": "Deutschland, 1860–1950",
+    "quelle": "vollmuth-2021-nachhaltigkeit-mittelwald",
+    "fundstelle": "S. 110–111",
+    "status": "belegt",
+    "anmerkung": "Göttinger Stadtwald 1860 46,3 fm/ha (vor der Überführung, Oberholz womöglich schon entnommen); badischer Kleinprivatwald um 1950 120; Freiburger Stadtwald 1874 139 (46 % im über 101-jährigen Oberholz); nach Früchtenicht 1926 selten über 150 fm/ha. Oberholzreiche Ausnahmen höher: Hamm 1896 nennt 150 fm/ha Oberholz als normal, über 300 als hochwaldartig; Schweiz um 1930 Oberholz 100–200 fm/ha. Stützt die Größenordnung von vorrat-max-mittelwald-literatur-ch und vorrat-mittelwald-historisch-schuetz."
+  },
+  {
     "id": "betriebsergebnis-plenterwald-modell-sw-de",
     "groesse": "Betriebsergebnis (Deckungsbeitrag III) Tannen-Fichten-Plenterwald, untere und obere Modellvariante",
     "spanne": [

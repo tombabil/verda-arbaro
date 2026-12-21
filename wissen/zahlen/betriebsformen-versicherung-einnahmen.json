@@ -132,7 +132,7 @@
   "quelle": "kamp-2022-niederwald-deutschland",
   "fundstelle": "S. 4, Abschnitt 3.1",
   "status": "belegt",
-  "anmerkung": "rund; vom Artikel übernommen nach Albrecht und Müller 2008, nach Vollmuth 2021 seit 2008 etwa gleichbleibend; Rückgang seit 1927 laut S. 1 um 98,7 %"
+  "anmerkung": "rund; vom Artikel übernommen nach Albrecht und Müller 2008; seit 2008 etwa gleichbleibend (Angabe des Artikels; in Vollmuth 2021 nicht auffindbar, geprüft 21.12.2026); Rückgang seit 1927 laut S. 1 um 98,7 %"
  },
  {
   "id": "bvei-kamp-mittelwald-de-1883",
@@ -143,8 +143,8 @@
   "geltung": "Deutsches Reich",
   "quelle": "kamp-2022-niederwald-deutschland",
   "fundstelle": "S. 4, Abschnitt 3.1",
-  "status": "belegt",
-  "anmerkung": "rund; vom Artikel übernommen nach Vollmuth 2021"
+  "status": "umstritten",
+  "anmerkung": "rund; vom Artikel übernommen nach Vollmuth 2021. Geprüft 21.12.2026: Vollmuth nennt für 1883 895.003 ha Mittelwald (S. 199, Abb. 39), die Zahl 790.000 ha steht dort nicht; siehe bvei-vollmuth-mittelwald-de-1883"
  },
  {
   "id": "bvei-kamp-mittelwald-de-1927",
@@ -156,7 +156,7 @@
   "quelle": "kamp-2022-niederwald-deutschland",
   "fundstelle": "S. 4, Abschnitt 3.1",
   "status": "belegt",
-  "anmerkung": "nach Hesmer 1937; die Zusammenfassung (S. 1) rundet auf rund 400.000 ha"
+  "anmerkung": "nach Hesmer 1937; die Zusammenfassung (S. 1) rundet auf rund 400.000 ha. Zum Vergleich nach Reichsstatistik 1937: Mittelwald 136.199 ha, Mittel- und Niederwald zusammen 429.982 ha (vollmuth-2021-nachhaltigkeit-mittelwald, S. 199, Abb. 39); Hesmer selbst nicht geprüft"
  },
  {
   "id": "bvei-kamp-niederwald-by-1900",
@@ -320,7 +320,173 @@
   "quelle": "moelder-schmidt-2023-nieder-mittelwaelder-hessen",
   "fundstelle": "S. 37 (BWI 3)",
   "status": "belegt",
-  "anmerkung": "rund; Schwerpunkt Franken"
+  "anmerkung": "rund; Schwerpunkt Franken. Bestätigt durch vollmuth-2021-nachhaltigkeit-mittelwald, S. 200, Tab. 7: 45.766 ha Mittelwald nach BWI 3"
+ },
+ {
+  "id": "bvei-vollmuth-mittelwald-de-1883",
+  "groesse": "Mittelwaldfläche nach Forststatistik",
+  "wert": 895003,
+  "einheit": "ha",
+  "bezugsjahr": 1883,
+  "geltung": "Deutsches Reich",
+  "quelle": "vollmuth-2021-nachhaltigkeit-mittelwald",
+  "fundstelle": "S. 199, Abb. 39; S. 198",
+  "status": "belegt",
+  "anmerkung": "nach Kaiserliches Statistisches Amt 1884; nur Bestände mit vielen Oberbäumen als Mittelwald, oberholzarme zum Niederwald gezählt. Niederwald 434.654 ha, Gesamtwald 13.900.611 ha; Mittelwald = 18,6 % des Laubwalds, 6,5 % des Gesamtwalds. Kamp 2022 nennt nach Vollmuth rund 790.000 ha (bvei-kamp-mittelwald-de-1883)"
+ },
+ {
+  "id": "bvei-vollmuth-mittelwald-de-1900",
+  "groesse": "Mittelwaldfläche nach Forststatistik",
+  "wert": 699676,
+  "einheit": "ha",
+  "bezugsjahr": 1900,
+  "geltung": "Deutsches Reich",
+  "quelle": "vollmuth-2021-nachhaltigkeit-mittelwald",
+  "fundstelle": "S. 199, Abb. 39",
+  "status": "belegt",
+  "anmerkung": "nach Kaiserliches Statistisches Amt 1903; Abgrenzung wie 1883. Niederwald 465.434 ha, Gesamtwald 13.995.868 ha"
+ },
+ {
+  "id": "bvei-vollmuth-mittelwald-de-1937",
+  "groesse": "Mittelwaldfläche nach Forststatistik",
+  "wert": 136199,
+  "einheit": "ha",
+  "bezugsjahr": 1937,
+  "geltung": "Deutsches Reich (Gebietsstand 1937)",
+  "quelle": "vollmuth-2021-nachhaltigkeit-mittelwald",
+  "fundstelle": "S. 199, Abb. 39",
+  "status": "belegt",
+  "anmerkung": "nach Statistisches Reichsamt 1943; Niederwald 293.783 ha, Gesamtwald 12.675.427 ha; wegen Gebietsänderungen und wechselnder Definition nur grob mit 1883/1900 vergleichbar"
+ },
+ {
+  "id": "bvei-vollmuth-mittelwald-anteil-thueringen-1861",
+  "groesse": "Mittelwaldanteil am Gesamtwald",
+  "wert": 18.1,
+  "einheit": "%",
+  "bezugsjahr": 1861,
+  "geltung": "Thüringische Bundesstaaten (Mittel)",
+  "quelle": "vollmuth-2021-nachhaltigkeit-mittelwald",
+  "fundstelle": "S. 194, Tab. 6",
+  "status": "belegt",
+  "anmerkung": "ca. 1861, nach Leo 1874; überwiegend reiner Buchen-Mittelwald. Deutscher Zollverein um 1860 zum Vergleich 17,5 %"
+ },
+ {
+  "id": "bvei-vollmuth-mittelwald-bwi3-th",
+  "groesse": "Mittelwaldfläche nach BWI 3",
+  "wert": 4193.6,
+  "einheit": "ha",
+  "bezugsjahr": 2012,
+  "geltung": "Thüringen",
+  "quelle": "vollmuth-2021-nachhaltigkeit-mittelwald",
+  "fundstelle": "S. 200, Tab. 7",
+  "status": "belegt",
+  "anmerkung": "Waldfläche alle Betriebsarten 516.192,5 ha, Mittelwald also rund 0,8 % (eigene Rechnung); BWI-Hochrechnung, Strukturansprache, nicht aktive Bewirtschaftung"
+ },
+ {
+  "id": "bvei-vollmuth-niederwald-bwi3-th",
+  "groesse": "Niederwaldfläche nach BWI 3",
+  "wert": 601.6,
+  "einheit": "ha",
+  "bezugsjahr": 2012,
+  "geltung": "Thüringen",
+  "quelle": "vollmuth-2021-nachhaltigkeit-mittelwald",
+  "fundstelle": "S. 200, Tab. 7",
+  "status": "belegt",
+  "anmerkung": "Deutschland 32.353,8 ha (bestätigt bvei-niederwald-strukturen-bwi3); Strukturansprache, nicht aktive Bewirtschaftung"
+ },
+ {
+  "id": "bvei-vollmuth-ausschlagwald-ddr-1949",
+  "groesse": "Mittel-, Nieder- und Plenterwald zusammen",
+  "wert": 82795,
+  "einheit": "ha",
+  "bezugsjahr": 1949,
+  "geltung": "DDR",
+  "quelle": "vollmuth-2021-nachhaltigkeit-mittelwald",
+  "fundstelle": "S. 198",
+  "status": "belegt",
+  "anmerkung": "2,9 % der Waldfläche; nach Milnik 2013"
+ },
+ {
+  "id": "bvei-vollmuth-unterholz-umtrieb-historisch",
+  "groesse": "Umtrieb des Unterholzes im Mittelwald, üblich",
+  "spanne": [
+   10,
+   40
+  ],
+  "einheit": "Jahre",
+  "geltung": "Deutschland, historisch",
+  "quelle": "vollmuth-2021-nachhaltigkeit-mittelwald",
+  "fundstelle": "S. 62; S. 89–97, Tab. 2",
+  "status": "belegt",
+  "anmerkung": "Mittelalter oft einstellig, 16. Jh. etwa 16–25, 18. Jh. Weichholz 10–20 und Hartholz 25–40 Jahre; ab 2. Hälfte 19. Jh. meist um 20 Jahre; bayerischer Staatswald 1850er zu 67 % 30–36 Jahre (S. 93)"
+ },
+ {
+  "id": "bvei-vollmuth-stockausschlag-grenzalter",
+  "groesse": "Stockalter, ab dem die Ausschlagkraft stark nachlässt",
+  "wert": 40,
+  "einheit": "Jahre",
+  "geltung": "Mittel- und Niederwald, allgemein",
+  "quelle": "vollmuth-2021-nachhaltigkeit-mittelwald",
+  "fundstelle": "S. 93",
+  "status": "schaetzung",
+  "anmerkung": "Richtwert des Autors ohne eigene Messung; in Barterode schlugen rund 65-jährige Stöcke zwar aus, aber schwach (S. 401). Kamp 2022 setzt die Grenze für aktiven Niederwald bei 35 Jahren"
+ },
+ {
+  "id": "bvei-vollmuth-oberholz-stammzahl-16jh",
+  "groesse": "Vorgeschriebene Oberholzstämme je Hektar nach Forstordnungen",
+  "spanne": [
+   30,
+   60
+  ],
+  "einheit": "Stämme/ha",
+  "geltung": "Deutschland, 16. Jahrhundert",
+  "quelle": "vollmuth-2021-nachhaltigkeit-mittelwald",
+  "fundstelle": "S. 98, Tab. 3",
+  "status": "belegt",
+  "anmerkung": "umgerechnet aus alten Flächeneinheiten (meist 16 Stämme je Einheit); Göttinger Stadtwald 1817 Ziel 80–120 Überhälter/ha (S. 226)."
+ },
+ {
+  "id": "bvei-vollmuth-mittelwald-ertrag-historisch",
+  "groesse": "Jährlicher Holzertrag historischer Mittelwälder",
+  "spanne": [
+   2,
+   5
+  ],
+  "einheit": "fm/ha·a",
+  "geltung": "Deutschland, 18.–20. Jahrhundert",
+  "quelle": "vollmuth-2021-nachhaltigkeit-mittelwald",
+  "fundstelle": "S. 114–115, Tab. 5",
+  "status": "schaetzung",
+  "anmerkung": "typische Spanne der zusammengestellten Werte (eigene Ablesung); dünne Sortimente oft nicht erfasst. Bayern 1860er 4,14 gegenüber Hochwald 5,51 fm/ha·a; Unterfranken 1950er 3–4 (wenig Oberholz) bzw. 5,8–7,5 (30–36 J. Umtrieb)"
+ },
+ {
+  "id": "bvei-vollmuth-eichelmast",
+  "groesse": "Eichelmenge im Eichenmittelwald je nach Mastjahr",
+  "spanne": [
+   26,
+   1154
+  ],
+  "einheit": "kg/ha·a",
+  "geltung": "ein Eichenmittelwald, Messjahre 2006–2009",
+  "quelle": "vollmuth-2021-nachhaltigkeit-mittelwald",
+  "fundstelle": "S. 116",
+  "status": "belegt",
+  "anmerkung": "Messjahre 2006–2009, nach Huss et al. 2010 (Primärstudie nicht geprüft). Ein Schwein frisst etwa 1,5 kg Eicheln am Tag"
+ },
+ {
+  "id": "bvei-vollmuth-weide-schonzeit",
+  "groesse": "Schonzeit eines Mittelwaldschlags vor Beweidung",
+  "spanne": [
+   8,
+   20
+  ],
+  "einheit": "Jahre",
+  "bezugsjahr": 1832,
+  "geltung": "Deutschland, historisch (Empfehlung Cotta)",
+  "quelle": "vollmuth-2021-nachhaltigkeit-mittelwald",
+  "fundstelle": "S. 103–104",
+  "status": "belegt",
+  "anmerkung": "Weichlaubholz 8–10, Ulme/Esche/Ahorn/Hainbuche 10–16, Eiche 12–16, Buche 15–20 Jahre; bis ins 18. Jh. meist nur 4 Jahre"
  },
  {
   "id": "bvei-liebenburg-maschinenkosten",
