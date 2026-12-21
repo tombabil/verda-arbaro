@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Neun früher nur teilweise ausgewertete Werke nachgearbeitet: Steckbriefe aller 45 Thüringer Naturräume (neuer Eintrag, 90 Klimakennzahlen), Berichtsdaten des FFH-Berichts 2019 für die Wald-Lebensraumtypen, Landeswaldprogramm 2006, Merkblatt Naturverjüngung, Waldentwicklungstypen ForstBW, Waldumbaukonzepte der Länder, Rote Liste Fische; Beschaffungsliste 260 Werke.
 - 14 weitere Werke der Beschaffungsliste am Original ausgewertet (13 neue Quellensteckbriefe, 66 Kennzahlen): unter anderem Thüringer Landesprogramm Extremwetter, Waldumweltmaßnahmen mit Anlagen, Mittelwald, Buchensterben nach Dürre, Habitatbaumgruppen, Tagesaktivität des Rehs; Faktencheck FC-Q01 berichtigt; Beschaffungsliste auf 259 Werke gekürzt.
 - 204 Werke der Beschaffungsliste am Original ausgewertet und eingearbeitet: 198 neue Quellensteckbriefe, 280 neue Kennzahlen, viele bisher nur sekundär belegte Kennzahlen bestätigt oder berichtigt (unter anderem Buchdrucker-Phänologie, Überlebensfunktionen, Wolf, Verbiss, Rückegassen, Biber); Beschaffungsliste auf 273 Werke gekürzt.
 - Faktencheck, dritte Runde: 216 weitere Praxisbehauptungen geprüft (acht neue Einträge, 122 Kennzahlen, 101 Quellensteckbriefe); in allen Einträgen der Praxisstimmen trägt jede Behauptung jetzt ihr Urteil; Thüringer Wolf-Managementplan 2025 eingearbeitet. Beschaffungsliste fortgeschrieben.

@@ -834,3 +834,13 @@ Gelesen und eingearbeitet: Bonnot u. a. 2020, Gleich 2008, Müller und Klein 200
 - **Nicht geprüft:** Zusatzmaterial zu Bonnot u. a. 2020; Bildtabellen 2–27 bei Müller u. a. 2024 nicht zellenweise; drei Zahlen der WBW-Stellungnahme sind dort selbst sekundär; Fehler in Text und Tabellenbeschriftung bei Müller und Klein 2007 (Tabellenwerte verwendet).
 - **Für die Module (Code unverändert):** Tageskurve des Rehs mit Dämmerungsanteil und Wirkung von Störung, Jagdzeit und Luchs; Dürrezuschlag der Buche je nach Bestandesschicht statt pauschal; Flächenanteil der Habitatbaumgruppen als Stellgröße; Landesprogramm Extremwetter als eigenes Förderregime (Kennzahlen `foerderung-th-lp-*` getrennt von der übrigen Thüringer Förderung behandeln); Waldumweltmaßnahmen als Festbeträge; Ausschlagfähigkeit und Kenngrößen des Mittelwalds; weite Toleranzen bei Werten aus dem Testbetriebsnetz.
 - **Weiter zu beschaffen:** Tomiczek und Türcke 2003 (Buch „Das Muffelwild“); zur Klärung der Mittelwaldfläche 1927 wäre Hesmer 1937 nötig (für das Spiel nicht zwingend).
+
+## Nach der Nacharbeit früher ausgewerteter Werke (21.12.2026)
+
+Eine Bestandsprüfung hat neun Werke gefunden, die nicht oder nur in Teilen ausgewertet waren; sie sind nachgearbeitet (6 neue Quellensteckbriefe, ein neuer Eintrag `geodaten/naturraum-steckbriefe-thueringen.md`, 150 neue Kennzahlen).
+
+- **Neu ausgewertet:** Hiekel u. a. 2004 (alle 45 Naturräume; Geologie und Gewässer kursorisch), Berichtsdaten des Nationalen FFH-Berichts 2019 für die Wald-Lebensraumtypen (Thüringer Typen vollständig, übrige kursorisch, Bildseiten nicht), Landeswaldprogramm Thüringen 2006, Merkblatt Naturverjüngung (Fassungen 2021 und 2025), DQS-Kontrollstichprobe 2004, Waldentwicklungstypen ForstBW 2014 (als Vergleichsvorgabe aus Baden-Württemberg), Waldumbaukonzepte der Länder (Wissenschaftliche Dienste 2019), Rote Liste Fische und Rundmäuler 2021.
+- **Berichtigt:** Laubholz-Mindestanteil bei geförderter Naturverjüngung 30 % → 40 % (Fassung 2025); Naturraum 7.4 nicht „überwiegend Landwirtschaft“; eine Fundstelle der Naturraum-Kennzahlen; Fachanweisung Waldbau benannt.
+- **Neue Streitstände:** Trends einzelner Wald-Lebensraumtypen im FFH-Bericht 2019 gegen 2025 (9160, 9170, 91E0, 91F0, 9410); Klimareihe 1961–1990 bei Hiekel gegen 1991–2020; Waldanteil im Landeswaldprogramm (35 % gegen 33 %).
+- **Weiter zu beschaffen:** das FFH-Handbuch (Teilband Wälder) selbst; Aktionsplan Wald 2030ff (Thüringen).
+

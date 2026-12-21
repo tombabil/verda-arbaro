@@ -19,7 +19,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 259**, davon 34 mit Vorrang; 51 mit DOI, 45 mit ISBN, 49 mit freier Fassung.
+**Werke gesamt: 260**, davon 34 mit Vorrang; 51 mit DOI, 45 mit ISBN, 49 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
@@ -32,12 +32,12 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Vögel, Klanglandschaft und akustisches Monitoring | 17 | 2 |
 | Arten, Totholz, Naturschutz und Rewilding | 26 | 0 |
 | Recht, Betrieb, Ökonomie und Holzernte | 40 | 1 |
-| Amtliche Dokumente, Daten und Landesrecht | 19 | 5 |
+| Amtliche Dokumente, Daten und Landesrecht | 20 | 5 |
 
 | Nachweis | Werke |
 |---|---:|
 | verifiziert | 105 |
-| teilweise bestätigt | 96 |
+| teilweise bestätigt | 97 |
 | unbestätigt | 58 |
 
 | Hindernis | Werke |
@@ -46,11 +46,11 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | nur gedruckt | 68 |
 | frei, von Hand abrufbar | 76 |
 | nicht veröffentlicht | 30 |
-| Zugang ungeklärt | 47 |
+| Zugang ungeklärt | 48 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 49 |
+| amtlich | 50 |
 | bericht | 32 |
 | buch | 43 |
 | buchkapitel | 8 |
@@ -1159,6 +1159,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Existenz nur durch eine mündliche Angabe belegt; möglicherweise identisch mit WETTREG-Auswertungen für Thüringen aus 2006/2007 oder Grundlagen des Thüringer Klima- und Anpassungsprogramms 2009. Titel ist Arbeitstitel.
   Suche: `TLUG 2006 Klima Thüringen Szenarien 2050 Winterniederschlag Thüringer Wald` · Kennung: `tlug-2006-klimaszenarien-thueringen`
+- **Thüringer Landesregierung (Forstministerium) (2019):** Aktionsplan Wald 2030ff.
+  Hindernis: Zugang ungeklärt (Dokument bei Websuche am 21.12.2026 nicht gefunden; nur aus einer Regierungspressekonferenz 2024 und einem Landtagsprotokoll bekannt). Wofür: Klären, ob der Aktionsplan das Landeswaldprogramm von 2006 als landesweite forstpolitische Grundsatzschrift abgelöst hat, und welche waldbaulichen Ziele und Fördermittel (rund 500 Mio. € über zehn Jahre laut Ministerin) er festlegt.
+  Nachweis: teilweise bestätigt – Regierungsmedienkonferenz vom 16.08.2024 (Steckbrief tsk-2024-regierungsmedienkonferenz-aktionsplan-wald, https://regierungsmedienkonferenz-des-freistaats-thueringen.podigee.io/feed/mp3); Erwähnung im Plenarprotokoll-Auszug https://forum.thueringer-landtag.de/fileadmin/odf/downloads/Auszug%20Plenarprotokoll_9.pdf.
+  Anmerkung: Kein Landeswaldprogramm im Sinne von § 7 ThürWaldG belegt; eventuell identisch mit oder Nachfolger des „10-Punkte-Aktionsplans für einen gesunden und resilienten Wald“ vom August 2019.
+  Suche: `"Aktionsplan Wald 2030ff" Thüringen` · Kennung: `tmil-2019-aktionsplan-wald-2030ff`
 
 ## 12. Frei, aber nicht automatisch abrufbar
 
