@@ -6327,9 +6327,11 @@
     {
      "schluessel": "szenario_rcp85_sommerniederschlag_2071_2100",
      "kennzahl": "geo-proj-mdl-rcp85-nieder-sommer-2071-2100",
-     "guete": "B",
-     "alternativen": [],
-     "hinweis": ""
+     "guete": "C",
+     "alternativen": [
+      "klp-pfad-ssp370-th-niederschlag-sommer-2080er"
+     ],
+     "hinweis": "Mitteldeutschland, RCP8.5. Streitstand: liegt wie die ReKIS-Kreiswerte (geo-proj-<kreis>-nieder-sommer-2071-2100, umstritten) weit unter den EURO-CORDEX- und CMIP6-Auswertungen; nur oberer Prüfwert für Sommertrockenheit, kein Klimapfad. Die Klimapfade stehen unter klp-pfad-ssp370-th-* und klp-gerics-*."
     }
    ]
   }
