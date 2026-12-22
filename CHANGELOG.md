@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Wissensbasis: Faktencheck der fünften Video-Runde (38 Behauptungen), Einträge zu Selbstwerbung und Stockverkauf sowie zu Wuchsdaten von Bergahorn und Weißtanne, Einzelkorrekturen an Seitenangaben, Artangaben und Kostenwerten.
 - Ereignismodul: Buchdrucker-Phänologie aus Tageswerten, drei wählbare Klimapfade, Nassschnee als zwei Ereignistypen, mittelstarker Sturm, Nonne, Spätfrost-Extremjahr, Auslöseschwellen für Ereignisse aus Tageswerten; Dürrezuschlag der Buche nach Hangposition und Einstrahlung.
 - Kern: Mastjahre, Anwuchsausfall gepflanzter Kulturen, Buchensaat, Rückegassen als Eigenschaft des Bestands, Nieder- und Mittelwaldhieb mit Stockausschlag, Teilflächenhiebe.
 - Betrieb: Arbeitskalender mit 36 Arbeiten, Sperrzeiten, Fristen und Arbeitswetter, abfragbar je Tag und Höhenstufe.

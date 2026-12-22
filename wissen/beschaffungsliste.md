@@ -19,32 +19,32 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 690**, davon 220 mit Vorrang; 280 mit DOI, 76 mit ISBN, 98 mit freier Fassung.
+**Werke gesamt: 698**, davon 221 mit Vorrang; 287 mit DOI, 76 mit ISBN, 100 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
 | Waldbau, Dauerwald und Plenterwald | 35 | 8 |
-| Wachstum, Ertrag, Standort und Relief | 23 | 1 |
-| Boden, Wasser und Kohlenstoff | 34 | 11 |
+| Wachstum, Ertrag, Standort und Relief | 29 | 2 |
+| Boden, Wasser und Kohlenstoff | 35 | 11 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 37 | 12 |
 | Wild, Jagd, Verbiss und Schäle | 195 | 77 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 85 | 34 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 22 | 3 |
 | Arten, Totholz, Naturschutz und Rewilding | 118 | 40 |
-| Recht, Betrieb, Ökonomie und Holzernte | 85 | 12 |
+| Recht, Betrieb, Ökonomie und Holzernte | 86 | 12 |
 | Amtliche Dokumente, Daten und Landesrecht | 56 | 22 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 373 |
+| verifiziert | 381 |
 | teilweise bestätigt | 232 |
 | unbestätigt | 85 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 202 |
-| nur gedruckt | 127 |
-| frei, von Hand abrufbar | 204 |
+| Bezahlschranke | 207 |
+| nur gedruckt | 128 |
+| frei, von Hand abrufbar | 206 |
 | nicht veröffentlicht | 43 |
 | Zugang ungeklärt | 114 |
 
@@ -54,10 +54,10 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | bericht | 70 |
 | buch | 76 |
 | buchkapitel | 20 |
-| datensatz | 13 |
-| dissertation | 17 |
+| datensatz | 14 |
+| dissertation | 18 |
 | sonstiges | 42 |
-| zeitschriftenartikel | 352 |
+| zeitschriftenartikel | 358 |
 
 ## Legende
 
@@ -129,6 +129,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ### Wachstum, Ertrag, Standort und Relief
 
+- **Hein, Sebastian; Spiecker, Heinrich (2008):** Crown and tree allometry of open-grown ash (Fraxinus excelsior L.) and sycamore (Acer pseudoplatanus L.). *Agroforestry Systems* 73(3): 205–218.
+  DOI [10.1007/s10457-008-9145-2](<https://doi.org/10.1007/s10457-008-9145-2>)
+  Hindernis: Bezahlschranke (Springer, laut OpenAlex nicht frei (closed)). Wofür: Kronenansatzhöhe, Kronenanteil und Kronenbreite des Bergahorns aus BHD und Höhe (freistehende Bäume); einzige gefundene artspezifische Kronenansatzfunktion für Bergahorn außerhalb von TreeGrOSS, für die Artvorlage Bergahorn.
+  Nachweis: verifiziert – OpenAlex https://api.openalex.org/works/doi:10.1007/s10457-008-9145-2.
+  Anmerkung: Freistehende Bäume; Übertragung auf Bestandesbäume prüfen.
+  Suche: `"Crown and tree allometry of open-grown ash" Hein Spiecker Agroforestry Systems 2008` · Kennung: `hein-spiecker-2008-kronen-esche-bergahorn`
 - **Hülsmann, Lisa; Bugmann, Harald; Cailleret, Maxime; Brang, Peter (2018):** How to kill a tree: empirical mortality models for 18 species and their performance in a dynamic forest model: Supporting Information, Appendix S1 (Tab. S2–S6, Abb. S1–S6) sowie Appendix S2 und S3. Ecological Applications 28(2). S. 522–540.
   DOI [10.1002/eap.1668](<https://doi.org/10.1002/eap.1668>) · Fundort <https://esajournals.onlinelibrary.wiley.com/doi/full/10.1002/eap.1668>
   Hindernis: Zugang ungeklärt (Zusatzmaterial nur auf der Verlagsseite; diese verweigerte am 21.12.2026 den automatisierten Abruf (HTTP 403). Wiley-Zusatzmaterial ist üblicherweise ohne Abonnement herunterladbar; von Hand prüfen. Artikel selbst ist ausgewertet.). Wofür: Artweise Koeffizienten (Tab. S4) der logistischen Einzelbaum-Mortalitätsmodelle aus ln(BHD) und relativem Grundflächenzuwachs für 18 Arten, darunter Buche, Fichte, Tanne, Eiche, Esche, Hainbuche – Kern der Sterbefunktion im Einzelbaummodell. Lizenz des Zusatzmaterials prüfen; bei Verlags-Copyright nur Form und Einzelwerte übernehmbar.
@@ -1423,6 +1429,18 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Leseprobe beim AFSV https://www.afsv.de/images/download/literatur/Leseprobe%20Mitteilungen%20VFS%20Heft%2043.pdf; Verweis in Landbauforschung Sonderheft 359 https://www.thuenen.de/media/publikationen/landbauforschung-sonderhefte/lbf_sh359.pdf.
   Anmerkung: Nicht im DNB-Katalog über Titelsuche gefunden; Umfang 324 S. nach Sekundärangabe. Digitale Neubearbeitung Stand 2011 (Gauer & Kroiher 2012, Landbauforschung Sonderheft 359) ist frei und bereits als Steckbrief gauer-kroiher-2012-wuchsgebiete vorhanden, ersetzt aber nicht den Textband 2005.
   Suche: `"Waldökologische Naturräume Deutschlands" Gauer Aldinger 2005 "Mitteilungen des Vereins für Forstliche Standortskunde" 43` · Kennung: `gauer-2005-waldoekologische-naturraeume`
+- **Hasenauer, Hubert; Monserud, Robert A. (1996):** A crown ratio model for Austrian forests. *Forest Ecology and Management* 84(1-3): 49–60.
+  DOI [10.1016/0378-1127(96)03768-1](<https://doi.org/10.1016/0378-1127(96)03768-1>)
+  Hindernis: Bezahlschranke (Elsevier, laut OpenAlex nicht frei (closed)). Wofür: Kronenverhältnismodell aus der Österreichischen Waldinventur, mutmaßlich mit Tanne und Laubbaumgruppen; Ersatz für die fehlende freie Kronenansatzfunktion für Weißtanne und Bergahorn.
+  Nachweis: verifiziert – OpenAlex https://openalex.org/W2042814090.
+  Anmerkung: Enthaltene Baumarten nicht geprüft.
+  Suche: `"A crown ratio model for Austrian forests" Hasenauer Monserud 1996` · Kennung: `hasenauer-monserud-1996-kronenverhaeltnis-oesterreich`
+- **Hemery, Gabriel E.; Savill, P.; Pryor, S. N. (2005):** Applications of the crown diameter–stem diameter relationship for different species of broadleaved trees. *Forest Ecology and Management* 215(1-3): 285–294.
+  DOI [10.1016/j.foreco.2005.05.016](<https://doi.org/10.1016/j.foreco.2005.05.016>)
+  Hindernis: Bezahlschranke (Elsevier, laut OpenAlex nicht frei (closed)). Wofür: Kronendurchmesser-BHD-Beziehung u. a. für Bergahorn als Vergleich zur eigenen Anpassung aus der Tallo-Datenbank.
+  Nachweis: verifiziert – OpenAlex https://openalex.org/W1971492281.
+  Anmerkung: Artenliste aus dem Titel nicht ersichtlich; Bergahorn als enthalten nicht geprüft.
+  Suche: `"Applications of the crown diameter-stem diameter relationship" Hemery Savill Pryor 2005` · Kennung: `hemery-2005-kronendurchmesser-laubbaeume`
 - **Holzwarth, Frederic; Kahl, Anja; Bauhus, Jürgen; Wirth, Christian (2013):** Many ways to die – partitioning tree mortality dynamics in a near-natural mixed deciduous forest: Supporting Information, Appendix S1 (Gl. S12), Abb. S1–S3, Tab. S1–S4. Journal of Ecology 101(1). S. 220–230.
   DOI [10.1111/1365-2745.12015](<https://doi.org/10.1111/1365-2745.12015>) · Fundort <https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/1365-2745.12015>
   Hindernis: Zugang ungeklärt (Zusatzmaterial nur auf der Verlagsseite; diese verweigerte am 21.12.2026 den automatisierten Abruf (HTTP 403). Artikel selbst ist ausgewertet.). Wofür: Zuwachs-Hilfsgleichung S12 (Durchmesserzuwachs der Buche aus dem BHD), mit der die größenabhängigen Sterbekurven gezeichnet sind; ersetzt die eigenen Zuwachsannahmen in den Stützpunkten slp-holzwarth-buche-sterben-bhd*. Dazu Tab. S4 (Parameter aller Kandidatenmodelle) und Tab. S1 (Kriterien der Todesarten).
@@ -1445,6 +1463,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Zitat in LWF-Veröffentlichungen, z. B. https://lfl.bayern.de/mam/cms04/boden-klima/dateien/a69_klimah__llen.pdf (Fundstelle laut Websuche: AFZ/Der Wald 62, 23/2007, S. 1242–1245).
   Anmerkung: Nicht in Crossref. Die LfL-Datei a69_klimahüllen.pdf könnte ein LWF-aktuell-Beitrag oder Nachdruck sein; nicht geöffnet.
   Suche: `"Klimahüllen für 27 Waldbaumarten" Kölling AFZ-DerWald 2007` · Kennung: `koelling-2007-klimahuellen`
+- **Nagel, Jürgen (1985):** Wachstumsmodell für Bergahorn in Schleswig-Holstein. Dissertation, Universität Göttingen. S. 124 S.
+  DNB <https://d-nb.info/860021343>
+  Hindernis: nur gedruckt (Dissertation 1985, keine freie digitale Fassung gefunden). Wofür: Bonitätsfächer und Ertragstafel des Bergahorns (Höhe, BHD nach Alter und Bonität); die Bonitätsfunktion ist in TreeGrOSS nur unter CC BY-ND dokumentiert.
+  Nachweis: verifiziert – DNB https://d-nb.info/860021343.
+  Suche: `Nagel 1985 "Wachstumsmodell für Bergahorn in Schleswig-Holstein" Dissertation Göttingen` · Kennung: `nagel-1985-wachstumsmodell-bergahorn`
 - **Schmidt, Matthias (2020):** Anhang zu: Standortsensitive und kalibrierbare Bonitätsfächer: Wachstumspotenziale wichtiger Baumarten unter Klimawandel (Effektgrößen der Wasserhaushaltsziffer). Nordwestdeutsche Forstliche Versuchsanstalt (NW-FVA). Allgemeine Forst- und Jagdzeitung 190(5/6). S. 136–160.
   DOI [10.23765/afjz0002043](<https://doi.org/10.23765/afjz0002043>)
   Hindernis: nicht veröffentlicht (Anhang nicht im frei bereitgestellten PDF; ggf. beim Verlag oder Autor erfragen). Wofür: Wirkung der Wasserhaushaltsziffer in den Standort-Leistungs-Modellen der NW-FVA.
@@ -1561,6 +1584,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/hyp.13828.
   Anmerkung: Im Faktencheck nur die Zusammenfassung gelesen.
   Suche: `"Hydrological functioning of a beaver dam sequence and regional dam persistence during an extreme rainstorm" Westbrook 2020 doi:10.1002/hyp.13828` · Kennung: `westbrook-2020-biberdaemme-starkregen`
+- **Wullschleger, Stan D.; Meinzer, Frederick C.; Vertessy, Robert A. (1998):** A review of whole-plant water use studies in trees. *Tree Physiology* 18(8-9): 499–512.
+  DOI [10.1093/treephys/18.8-9.499](<https://doi.org/10.1093/treephys/18.8-9.499>) · ISSN 0829-318X · Fundort <https://doi.org/10.1093/treephys/18.8-9.499>
+  Hindernis: Bezahlschranke (Verlagsartikel ohne freie Fassung gefunden). Wofür: Übersicht gemessener Tageswasserverbräuche einzelner Bäume (Liter je Baum und Tag) nach Art und Größe; Maßstab für Praxisangaben wie „Birke über 100 l, Buche 30–40 l am Tag“ (Faktencheck FC-AB06).
+  Nachweis: verifiziert – Crossref DOI 10.1093/treephys/18.8-9.499 (Autoren, Band, Heft, Seiten, ISSN).
+  Suche: `"A review of whole-plant water use studies in trees" Tree Physiology 18 1998 499` · Kennung: `wullschleger-1998-baumwasserverbrauch-review`
 - **Ziegler, A. D.; Negishi, J. N.; Sidle, R. C.; Gomi, T.; Noguchi, S.; Nik, A. R. (2007):** Persistence of road runoff generation in a logged catchment in Peninsular Malaysia. *Earth Surface Processes and Landforms* 32: 1947–1970.
   DOI [10.1002/esp.1508](<https://doi.org/10.1002/esp.1508>)
   Hindernis: Bezahlschranke (Wiley; laut OpenAlex keine freie Fassung). Wofür: Messungen zur Erholung der Wasserleitfähigkeit aufgelassener Wege und Gassen über Jahrzehnte (bisher nur sekundär).
@@ -2756,6 +2784,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke. Wofür: Risikogerechte Versicherungsprämien für Nadelholzbestände in Südwestdeutschland nach Alter und Baumart; Grundlage für eine Prämienkalkulation in der Simulation (alltag/versicherungen.md).
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.forpol.2004.05.009.
   Suche: `Holecy Hanewinkel 2006 forest management risk insurance model southwest Germany` · Kennung: `holecy-2006-forest-risk-insurance-model`
+- **Holzfeind, Thomas; Stampfer, Karl; Holzleitner, Franz (2018):** Productivity, setup time and costs of a winch-assisted forwarder. *Journal of Forest Research* 23(4): 196–203.
+  DOI [10.1080/13416979.2018.1483131](<https://doi.org/10.1080/13416979.2018.1483131>) · ISSN 1341-6979 · Fundort <https://doi.org/10.1080/13416979.2018.1483131>
+  Hindernis: Bezahlschranke (Taylor & Francis, Lizenz). Wofür: Kosten je Fm und Rüstzeit eines Forwarders mit Traktionshilfswinde im Steilhang; Grundlage für einen belegten Windenzuschlag gegenüber dem Verfahren in der Ebene (verfahren/traktionshilfswinde.md).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1080/13416979.2018.1483131.
+  Anmerkung: Österreichische Zeitstudie; eine deutsche Kostenstudie zur Windenunterstützung wurde frei nicht gefunden.
+  Suche: `"Productivity, setup time and costs of a winch-assisted forwarder" Holzfeind Stampfer Holzleitner 2018` · Kennung: `holzfeind-2018-winch-assisted-forwarder`
 - **Job, Hubert; Woltering, Manuel; Harrer, Bernhard (2009):** Regionalökonomische Effekte des Tourismus in deutschen Nationalparken. Münster: BfN-Schriftenvertrieb im Landwirtschaftsverlag. (Naturschutz und Biologische Vielfalt 76).
   ISBN 978-3-7843-3976-4 · DNB <https://d-nb.info/999172530>
   Hindernis: nur gedruckt (Verkaufsband (DNB: kart., 18 EUR); kein freier Volltext gefunden). Wofür: Ausführliche Ergebnisse der Zählung und Befragung 2007 im Nationalpark Hainich (Standorte, Tagesgang, Wochenende, Hochrechnung auf 290.000 Besuchstage), die BfN-Skripten 431 nur zusammengefasst wiedergibt.
@@ -3112,12 +3146,23 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/ele.13933.
   Anmerkung: Crossref nennt als Ausgabejahr 2021 (online), Heft 2/2022.
   Suche: `"Number of growth days and not length of the growth period" Etzold` · Kennung: `etzold-2022-wachstumstage-baeume`
+- **Evans, Matthew R. (2015):** Data from: Allometry and growth of eight tree taxa in United Kingdom woodlands.
+  DOI [10.5061/dryad.2c1s7](<https://doi.org/10.5061/dryad.2c1s7>) · freie Fassung <https://doi.org/10.5061/dryad.2c1s7>
+  Hindernis: frei, von Hand abrufbar (Dryad, Lizenz CC0 1.0 (API-Metadaten); Dateidownload über die API verlangt eine Anmeldung, der Weblink lieferte HTTP 403; von Hand im Browser laden.). Wofür: Datensatz 2 (BHD, Höhe, Kronenlänge, Kronenradius erwachsener Bäume, darunter Bergahorn) für eine eigene Kronenansatz- bzw. Kronenanteilsfunktion des Bergahorns unter CC0.
+  Nachweis: verifiziert – Dryad-API https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.2c1s7; Datenbeschreibung Evans u. a. 2015, Scientific Data 2, 150006 (Europe PMC PMC4413227, CC BY 4.0).
+  Anmerkung: Weitere Autoren des Datensatzes in den Dryad-Metadaten; hier nur der Erstautor geprüft. Stichprobe Bergahorn je Datensatz nicht ermittelt (insgesamt 297 erwachsene Bäume aus acht Taxa).
+  Suche: `Evans 2015 Dryad "Allometry and growth of eight tree taxa in United Kingdom woodlands" doi:10.5061/dryad.2c1s7` · Kennung: `evans-2015-daten-baumallometrie-uk`
 - **Johann Heinrich von Thünen-Institut (o. J.):** Bundeswaldinventur – Ergebnisdatenbank (BWI 2022): Tabellen Totholz nach Zersetzungsgrad sowie Flächen von Nieder- und Mittelwald.
   freie Fassung <https://bwi.info>
   Hindernis: frei, von Hand abrufbar (interaktive Datenbank, Tabellen von Hand abfragen). Wofür: Totholz nach Zersetzungsgrad und Flächen von Nieder- und Mittelwald (Bund, Thüringen).
   Nachweis: verifiziert – Thünen-Institut https://bwi.info/Download/de/.
   Anmerkung: Laufender Datenbestand (Lizenz CC BY 4.0). Steckbrief thuenen-2026-bwi-ergebnisdatenbank belegt nur die Downloadseite, nicht die gesuchten Tabellen. Die BWI-Broschüre 2024 ist bereits ausgewertet (siehe Bericht). Gemeint sind die Ergebnistabellen der Datenbank selbst, nicht die Kurzanleitung zum Ergebnisportal.
   Suche: `bwi.info Ergebnisdatenbank BWI 2022 Totholz Zersetzungsgrad Niederwald Mittelwald` · Kennung: `thuenen-laufend-bwi-ergebnisdatenbank`
+- **Pretzsch, Hans; Biber, Peter; Uhl, Enno; Dahlhausen, Jens; Rötzer, Thomas (2015):** Crown size and growing space requirement of common tree species in urban centres, parks, and forests. *Urban Forestry & Urban Greening* 14(3): 466–479.
+  DOI [10.1016/j.ufug.2015.04.006](<https://doi.org/10.1016/j.ufug.2015.04.006>) · freie Fassung <https://www.sciencedirect.com/science/article/pii/S1618866715000473>
+  Hindernis: frei, von Hand abrufbar (Open Access unter CC BY-NC-ND 4.0 (Crossref), ScienceDirect liefert automatisierten Abrufen HTTP 403, Repositoriumskopie hinter Zugangsprüfung; von Hand im Browser laden. Wegen NC/ND nur beschreibend nutzbar.). Wofür: Kronenradius und Standraum nach BHD für Wald- und Stadtbäume; Vergleich der Waldfunktionen mit den eigenen Tallo-Anpassungen; prüfen, ob Bergahorn enthalten ist.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.ufug.2015.04.006; OpenAlex https://openalex.org/W2044904134.
+  Suche: `"Crown size and growing space requirement of common tree species" Pretzsch 2015` · Kennung: `pretzsch-2015-kronengroesse-stadt-wald`
 - **Thüringer Landesamt für Bodenmanagement und Geoinformation (TLBG) (o. J.):** Digitales Geländemodell 1 m (DGM1) – Produktbeschreibung im Geoportal Thüringen (Kachelgröße, Genauigkeit, Befliegungsjahre).
   freie Fassung <https://www.geoportal-th.de>
   Hindernis: frei, von Hand abrufbar (Geoportal und TLBG-Seiten mit Captcha). Wofür: Technische Kenndaten des Thüringer Höhenmodells.

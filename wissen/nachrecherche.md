@@ -1050,3 +1050,12 @@ Ein Eintrag mit Kennwerten je Art und einem Vorschlag für ein Bewegungsmodell, 
 - **Lichtmodell:** geprüft und nicht umgebaut; für das frei nutzbare Verfahren fehlt die Blattflächen-Umrechnung je Art.
 - **Wissensbasis:** Der Offenland-Überblick nennt 37 Flächenarten, seine Tabellen führen 38.
 
+## Nach dem Nachtrag zu offenen Lücken (22.12.2026)
+
+- **Erledigt:** Faktencheck der fünften Video-Runde (38 Behauptungen: 9 stimmen, 15 unter Bedingungen, 1 umstritten, 13 nicht prüfbar, dazu 3 Dubletten); Bilanz über alle Runden 676 Behauptungen. Plantagenregel § 2 ThürWaldG, 60-cm-Abbruchgrenze, Mahdtermine zum Wachtelkönig, Larvenzeit der Gelbbauchunke, Seitenangaben, Herkunft der 40 cm Gleistiefe, Werte Elsasser/Dög (13 €/ha ist der Körperschaftswald-Wert; Privatwald 4,64 €/ha), Entbuschungskosten nach Dichte.
+- **Offen:** Große Moosjungfer (Landesseite nicht abrufbar); Richtlinie zur Pflanzgutförderung zum 1.8.2023; Privatwaldanteil Thüringen 43 % (Mitteilung 2015) gegen 45 % (BWI 2022); Urteil zu FC-Z15 (Anhebung auf „stimmt unter Bedingungen“ wäre vertretbar).
+- **Stockverkauf:** Im Privatwald ab 200 ha 2020–2024 26–45 % des Einschlags auf dem Stock; Erlös 2024 40,7 €/m³ gegen 68,3 €/m³ für selbst aufgearbeitetes Holz. Aufteilung nach Hiebsart und Sortiment sowie Thüringer Stockpreise sind nicht veröffentlicht. Die Modulannahme von 47,9 €/m³ liegt über dem Privatwaldmittel und ist anzupassen.
+- **Kosten:** Thüringer Zaunpauschalen gelten ausdrücklich auch für Rotwild; Vorschlag rund 19 €/lfm (Spanne 14–25) als Schätzung. Seilkran 32–33 €/Fm, Kleinseilbahn 33,60–52,40 €/Fm, Pferd 39,5 €/Efm (nicht repräsentativ); für Harvester mit Traktionswinde keine Kostenstudie; Thüringer Vergabe 2025 liegt unter dem Wert aus Baden-Württemberg.
+- **Wuchsdaten Bergahorn und Weißtanne:** Höhe und BHD nach Alter und Kronenradius belegt; frei lizenzierte Kronenansatzfunktion fehlt, Kronenanteil bleibt Spielannahme. Die Annahme „Laubbäume wie Buche“ beim Kronenansatz passt für den Bergahorn vermutlich nicht.
+- **Sonstige Erträge im Kleinprivatwald:** nur bayerischer Ersatzwert (ohne Förderung etwa 5 €/ha); Thüringer Wert fehlt.
+
