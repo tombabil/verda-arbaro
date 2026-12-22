@@ -13,6 +13,11 @@ import verfahrenErnte from '../../wissen/zahlen/verfahren-ernte.json' with { typ
 import verbissVerjuengung from '../../wissen/zahlen/verbiss-verjuengung.json' with { type: 'json' };
 import offenland from '../../wissen/zahlen/offenland-gruenland.json' with { type: 'json' };
 import rechtThueringen from '../../wissen/zahlen/recht-thueringen-amtlich.json' with { type: 'json' };
+// 22.12.2026 Jagdarbeiten: Bau-, Kontroll- und Vorbereitungszeiten (re-ansitz-*, bw-kanzel-montage, ja-bj-*, go-anstellen-dauer)
+import reviereinrichtungen from '../../wissen/zahlen/reviereinrichtungen.json' with { type: 'json' };
+import bauwerkeAnlagen from '../../wissen/zahlen/bauwerke-anlagen.json' with { type: 'json' };
+import jagdablauf from '../../wissen/zahlen/jagdablauf.json' with { type: 'json' };
+import gesellschaftsjagd from '../../wissen/zahlen/gesellschaftsjagd-organisation.json' with { type: 'json' };
 import annahmen from './annahmen.json' with { type: 'json' };
 
 const liste = (d) => (Array.isArray(d) ? d : d.kennzahlen || []);
@@ -25,11 +30,19 @@ const DATEIEN = {
   'verbiss-verjuengung.json': verbissVerjuengung,
   'offenland-gruenland.json': offenland,
   'recht-thueringen-amtlich.json': rechtThueringen,
+  'reviereinrichtungen.json': reviereinrichtungen,
+  'bauwerke-anlagen.json': bauwerkeAnlagen,
+  'jagdablauf.json': jagdablauf,
+  'gesellschaftsjagd-organisation.json': gesellschaftsjagd,
 };
 
 const INDEX = new Map();
 for (const [datei, inhalt] of Object.entries(DATEIEN)) {
-  for (const e of liste(inhalt)) if (e && e.id) INDEX.set(e.id, { ...e, datei });
+  for (const e of liste(inhalt)) {
+    if (!e || !e.id) continue;
+    if (INDEX.has(e.id)) throw new Error(`Kalender: Kennung ${e.id} doppelt (${INDEX.get(e.id).datei}, ${datei})`);
+    INDEX.set(e.id, { ...e, datei });
+  }
 }
 const ANNAHMEN = new Map(annahmen.map((a) => [a.id, a]));
 

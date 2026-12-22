@@ -1,582 +1,614 @@
 [
-  {
-    "id": "sa-spanne-mitte",
-    "regel": "Steht für eine Größe nur eine Spanne zur Verfügung, rechnet das Modul mit ihrer Mitte.",
-    "begruendung": "Einfachste neutrale Wahl; die Spanne selbst bleibt abrufbar und kann als Szenario genutzt werden.",
-    "status": "spielannahme"
+ {
+  "id": "sa-spanne-mitte",
+  "regel": "Steht für eine Größe nur eine Spanne zur Verfügung, rechnet das Modul mit ihrer Mitte.",
+  "begruendung": "Einfachste neutrale Wahl; die Spanne selbst bleibt abrufbar und kann als Szenario genutzt werden.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-stockhoehe",
+  "wert": 0.3,
+  "einheit": "m",
+  "begruendung": "Höhe des Stocks, der beim Fällen stehen bleibt und als Ernteverlust zählt. Die Wissensbasis enthält keine Stockhöhe; 0,3 m ist eine runde Größenordnung. Wirkung: bei einem 30-m-Baum rund 2 % des Derbholzes.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-abschnittslaenge",
+  "wert": 5,
+  "einheit": "m",
+  "begruendung": "Stammholz wird in gleich lange Abschnitte zerlegt, um je Abschnitt Mittendurchmesser und Stärkeklasse zu bestimmen. Die RVR kennt Lang- und Abschnittsholz; eine verbindliche Länge gibt es nicht. 5 m ist eine runde Wahl.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-mindestlaenge-stammholz",
+  "wert": 3,
+  "einheit": "m",
+  "begruendung": "Kürzeste Stammholzlänge. Laut Eintrag holzsortierung-rvr müssen Abschnitte der Güten A und B mindestens 3 m lang sein; das Modul wendet die Grenze vereinfachend auf alle Güten an.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-stammholz-mindestklasse",
+  "wert": {
+   "fichte": "1b",
+   "kiefer": "1b",
+   "douglasie": "1b",
+   "laerche": "1b",
+   "buche": "3a",
+   "eiche": "3a",
+   "esche": "3a",
+   "ahorn": "2b",
+   "birke": "1a",
+   "hainbuche": "1a",
+   "roterle": "1a",
+   "pappel": "2b"
   },
-  {
-    "id": "sa-stockhoehe",
-    "wert": 0.3,
-    "einheit": "m",
-    "begruendung": "Höhe des Stocks, der beim Fällen stehen bleibt und als Ernteverlust zählt. Die Wissensbasis enthält keine Stockhöhe; 0,3 m ist eine runde Größenordnung. Wirkung: bei einem 30-m-Baum rund 2 % des Derbholzes.",
-    "status": "spielannahme"
+  "einheit": "Stärkeklasse (RVR) je Preistabelle",
+  "begruendung": "Schwächste Stärkeklasse, die als Stammholz ausgehalten wird. Abgelesen aus den Verkaufsmengen des Landesforstbetriebs Sachsen-Anhalt 2022–2024 je Stärkeklasse (Quelle der Kennzahlen wm-holzverkauf-st-*): erste Klasse mit mindestens 5 % der Stammholzmenge der Baumart. Die Mengen je Klasse stehen nicht in der Wissensbasis, nur das Ergebnis hier. Die Schwelle 5 % ist gewählt; zuerst war 1 % angesetzt, dann wurde Eichenholz ab 1a zu Stammholz (rund 70 % Stammholz bei 16 cm mittlerem BHD gegenüber 5 % in der Sortentafel). Der Sortentafelvergleich ist für diese Zahl daher nicht unabhängig (siehe PRUEFBERICHT.md).",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-laub-stammholz-bis-kronenansatz",
+  "regel": "Bei Laubbaumarten (buche, eiche, alh, aln) zählt nur der Schaft unterhalb des Kronenansatzes als stammholztauglich; der Kronenansatz kommt aus dem Modell von Sharma u. a. (2017, Koeffizienten Buche). Nadelbäume: Stammholz bis zur Derbholzgrenze, soweit die Stärkeklasse reicht.",
+  "begruendung": "Laubholz-Stammholz endet in der Praxis meist am Kronenansatz (Zwiesel, Starkäste). Ohne diese Regel läge der Stammholzanteil der Buche weit über den Sortentafeln. Für Eiche, ALH und ALN gibt es kein eigenes Kronenansatzmodell; sie nutzen die Buchenkoeffizienten.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-kronenansatz-standardkontext",
+  "regel": "Fehlt der Bestandeskontext, setzt das Kronenansatzmodell BAL = 0 m²/ha, Oberhöhe = Baumhöhe und Grundflächenanteil der Art = 1.",
+  "begruendung": "Entnommene Bäume kommen ohne Konkurrenzwerte aus dem Kern. Der Einfluss von BAL ist im Modell klein (Koeffizient −0,0019 je m²/ha bei Buche).",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-gueteanteile-verkaufsmengen",
+  "regel": "Die Güteklassen A–D eines Stammholzabschnitts werden nach den Mengenanteilen der Güten am Stammholz der Baumart aufgeteilt (Landesforstbetrieb Sachsen-Anhalt 2022–2024, wm-holzverkauf-st-*), gleich für alle Stärkeklassen.",
+  "begruendung": "Einzige frei verfügbare Mengenstatistik nach Güte im Umfeld Thüringens. Verkaufsanteile eines Landesbetriebs sind keine Gütemessung am Einzelbaum; das Modul kennt keine Baumqualität. Da nur der Anteil über alle Stärkeklassen vorliegt, bekommen schwache und starke Abschnitte dieselbe Gütemischung; der Preisunterschied zwischen Stärkegruppen bleibt über die Preise erhalten.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-energieholzanteil-verkaufsmengen",
+  "regel": "Das Derbholz oberhalb des Stammholzes wird in Industrie- und Energieholz im Verhältnis der Mengenanteile Sachsen-Anhalt 2022–2024 aufgeteilt: Energieholz = Anteil Energieholz ÷ (Anteil Industrieholz + Anteil Energieholz), Anteile in ganzen Prozent (wm-holzverkauf-st-*).",
+  "begruendung": "Die Grenze zwischen Industrie- und Energieholz ist eine Marktentscheidung ohne feste Durchmesserregel.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-artzuordnung",
+  "wert": {
+   "fichte": {
+    "gruppe": "nadel",
+    "preistabelle": "fichte",
+    "rinde": "fichte_tanne",
+    "sortentafel": "fichte"
+   },
+   "tanne": {
+    "gruppe": "nadel",
+    "preistabelle": "fichte",
+    "rinde": "fichte_tanne",
+    "sortentafel": "fichte"
+   },
+   "douglasie": {
+    "gruppe": "nadel",
+    "preistabelle": "douglasie",
+    "rinde": "kiefer_douglasie",
+    "sortentafel": "fichte"
+   },
+   "kiefer": {
+    "gruppe": "nadel",
+    "preistabelle": "kiefer",
+    "rinde": "kiefer_douglasie",
+    "sortentafel": "kiefer"
+   },
+   "laerche": {
+    "gruppe": "nadel",
+    "preistabelle": "laerche",
+    "rinde": "kiefer_douglasie",
+    "sortentafel": "laerche"
+   },
+   "buche": {
+    "gruppe": "laub",
+    "preistabelle": "buche",
+    "rinde": "buche",
+    "sortentafel": "buche"
+   },
+   "eiche": {
+    "gruppe": "laub",
+    "preistabelle": "eiche",
+    "rinde": "eiche_ulme_robinie_pappel",
+    "sortentafel": "eiche"
+   },
+   "alh": {
+    "gruppe": "laub",
+    "preistabelle": "esche",
+    "rinde": "esche_ahorn_linde_hainbuche_erle_birke_aspe_roteiche_wildobst",
+    "sortentafel": null
+   },
+   "aln": {
+    "gruppe": "laub",
+    "preistabelle": "birke",
+    "rinde": "esche_ahorn_linde_hainbuche_erle_birke_aspe_roteiche_wildobst",
+    "sortentafel": null
+   }
   },
-  {
-    "id": "sa-abschnittslaenge",
-    "wert": 5,
-    "einheit": "m",
-    "begruendung": "Stammholz wird in gleich lange Abschnitte zerlegt, um je Abschnitt Mittendurchmesser und Stärkeklasse zu bestimmen. Die RVR kennt Lang- und Abschnittsholz; eine verbindliche Länge gibt es nicht. 5 m ist eine runde Wahl.",
-    "status": "spielannahme"
+  "begruendung": "Zuordnung der Artengruppen des Kerns zu Preistabelle, Rindengruppe und Sortentafel. Belegt sind: Tanne in der Rindengruppe Fichte/Tanne, Douglasie in der Sortentafel Fichte, Erle und Birke in der Rindengruppe Esche/Ahorn. Spielannahmen sind: Tanne mit Fichtenpreisen (keine Tannenstatistik), Lärche in der Rindengruppe Kiefer/Douglasie (Lärche fehlt in der Tabelle), ALH mit Eschenpreisen (größte Edellaubholzmenge der Statistik), ALN mit Birkenpreisen.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-verfahrenswahl",
+  "regel": "Ist kein Ernteverfahren vorgegeben: Hangneigung über ve-seil-einsatz-hangneigung → Seilkran; über der oberen Grenze ve-hang-grenze-radmaschinen → Gebirgsharvester; sonst Nadelholz Harvester/Forwarder und Laubholz motormanuell mit Rücken.",
+  "begruendung": "Grobe Faustregel nach den Einsatzgrenzen der Wissensbasis; die Verfahrenswahl ist eigentlich eine Spielerentscheidung.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-motormanuell-schwachholz-bhd",
+  "wert": 20,
+  "einheit": "cm BHD",
+  "begruendung": "Unter diesem BHD gilt beim motormanuellen Verfahren der Kostensatz Schwachholz der FVA-Bewertungsmatrix, darüber der Satz des Standardverfahrens. Die Matrix nennt keine Durchmessergrenze.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-stueckmasse-vfm",
+  "regel": "Stückmasse = Derbholzvolumen mit Rinde je Baum (Vfm). Die Leistungstafel Harvester/Forwarder nennt das Stückvolumen ohne Angabe, ob mit oder ohne Rinde.",
+  "begruendung": "Der Kern liefert Vfm m. R.; der Unterschied zu Efm o. R. liegt bei 10–20 %.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-harvester-preisstand-2011",
+  "regel": "Die Harvesterkosten nach Stückmasse kommen aus der Kostentabelle der bayerischen Untersuchung (Lohn- und Preisstand 2011) zuzüglich des dort genannten Unternehmergewinns von 20 %, ohne Anpassung an heutige Preise.",
+  "begruendung": "Für die Abhängigkeit von der Stückmasse gibt es keine neueren frei zugänglichen Zahlen. Bei 0,47 Fm Stückmasse ergibt die Rechnung 21,80 €/Fm; die FVA-Matrix (2025) nennt 15 €/Fm für Harvester im Mittelblock und 20 €/Fm mit Vorrücken. Die Größenordnung passt, eine Preisanpassung bleibt offen. Ein Kostenfaktor von außen ist vorgesehen. Stand 2: nicht mehr verwendet, ersetzt durch sa-harvester-preisanpassung (Eintrag bleibt zur Nachvollziehbarkeit).",
+  "status": "spielannahme",
+  "ersetzt_durch": "sa-harvester-preisanpassung"
+ },
+ {
+  "id": "sa-pflanzkosten-ersatz-sachsen",
+  "regel": "Kosten je Pflanze (Lieferung und Pflanzung) = sächsischer Förder-Festbetrag 2026 der passenden Baumartengruppe (pk-foerderung-sn-pflanze-*).",
+  "begruendung": "Thüringer Ist-Kosten fehlen (Lücke 27 im Parametersatz). Die sächsischen Festbeträge sind ausdrücklich für Lieferung und Pflanzung festgesetzt und damit die beste Näherung; sie sind aber Förderbeträge, keine gemessenen Kosten.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-pauschale-als-kosten",
+  "regel": "Wo für eine Kulturmaßnahme keine Kostenzahl vorliegt (Bodenvorbereitung, Ausbringen von Saatgut), wird die Thüringer Förderpauschale als Kostenansatz verwendet.",
+  "begruendung": "Die Pauschalen orientieren sich laut Parametersatz an Kosten, sind aber keine gemessenen Kosten. Folge: Förderung deckt diese Posten im Modell voll.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-zaun-quadratische-flaeche",
+  "regel": "Ist die Zaunlänge nicht angegeben, wird eine quadratische Fläche angenommen: Länge = 4·√(Fläche in m²). Seit Stand 7 gilt die Länge für Kosten und Förderung.",
+  "begruendung": "Die Form der Fläche ist im Spiel noch nicht bekannt. Bis Stand 6 lagen die Kosten nur je ha vor (4.080 €/ha, Preisstand 2012) und die Länge diente nur der Förderung; seit Stand 7 rechnet das Modul die Kosten je lfm (sa-zaun-kosten). Das Quadrat ist die günstigste Rechteckform; kleinere oder unregelmäßige Flächen brauchen je ha mehr Zaun (Kostenfaktoren vb-sm-zaun-kostenfaktor-quadrat-1ha, -0-1ha, Eintrag verfahren/zaun-und-einzelschutz.md).",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-lohnsatz-eigenlohn",
+  "regel": "Arbeitszeitbedarf (z. B. Jungbestandspflege) wird mit dem kalkulierten Eigenlohn des bayerischen Testbetriebsnetzes Kleinprivatwald bewertet (kpw-by-eigenlohn-satz).",
+  "begruendung": "Thüringer Unternehmerstundensätze fehlen in der Wissensbasis.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-wegedichte-ersatz",
+  "regel": "Ist die Weglänge eines Betriebs nicht angegeben, gilt die Wegedichte im sächsischen Privatwald (ve-weg-dichte-privatwald-sachsen).",
+  "begruendung": "Thüringer Wegedichte im Kleinprivatwald fehlt.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-svlfg-ber-ueber-5ha",
+  "regel": "Für Betriebe über 5 ha werden dieselben Berechnungseinheiten je ha wie bis 5 ha angesetzt (alltag-svlfg-ber-je-ha-bis-5).",
+  "begruendung": "Die degressive Staffel liegt nur als Spanne vor; die Wahl überschätzt den Beitrag größerer Betriebe leicht. Für 10 ha trifft das Ergebnis das SVLFG-Rechenbeispiel (330 €).",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-fbg-beitrag-ersatz",
+  "regel": "Der Mitgliedsbeitrag einer Forstbetriebsgemeinschaft wird mit der Beitragsordnung der FBG Vogtland angesetzt (rn-kosten-fbg-beitrag-vogtland, Mindestbeitrag rn-kosten-fbg-beitrag-vogtland-minimum).",
+  "begruendung": "Für Thüringer FBG liegt keine Beitragsordnung in der Wissensbasis vor; die Beiträge sind je FBG verschieden. Das Vogtland grenzt an Ostthüringen.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-abtriebswert-vereinfacht",
+  "regel": "Der Holzvorrat wird zum Abtriebswert bewertet: Erlös minus Erntekosten, wenn alle lebenden Bäume heute mit dem Standardverfahren geerntet würden; ohne Alterswertfaktor, ohne Kulturkosten, ohne Abzinsung.",
+  "begruendung": "Einfache, nachvollziehbare Näherung für eine Vermögensübersicht; für junge Bestände unterschätzt sie den Wert deutlich (Waldbewertung nach Blume'scher Formel wäre der nächste Schritt).",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-mindestzopf-stammholz",
+  "wert": {
+   "fichte": 16,
+   "douglasie": 16,
+   "kiefer": 15,
+   "laerche": 16,
+   "buche": null,
+   "eiche": null,
+   "esche": null,
+   "ahorn": null,
+   "birke": null,
+   "hainbuche": null,
+   "roterle": null,
+   "pappel": null
   },
-  {
-    "id": "sa-mindestlaenge-stammholz",
-    "wert": 3,
-    "einheit": "m",
-    "begruendung": "Kürzeste Stammholzlänge. Laut Eintrag holzsortierung-rvr müssen Abschnitte der Güten A und B mindestens 3 m lang sein; das Modul wendet die Grenze vereinfachend auf alle Güten an.",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-stammholz-mindestklasse",
-    "wert": {
-      "fichte": "1b",
-      "kiefer": "1b",
-      "douglasie": "1b",
-      "laerche": "1b",
-      "buche": "3a",
-      "eiche": "3a",
-      "esche": "3a",
-      "ahorn": "2b",
-      "birke": "1a",
-      "hainbuche": "1a",
-      "roterle": "1a",
-      "pappel": "2b"
-    },
-    "einheit": "Stärkeklasse (RVR) je Preistabelle",
-    "begruendung": "Schwächste Stärkeklasse, die als Stammholz ausgehalten wird. Abgelesen aus den Verkaufsmengen des Landesforstbetriebs Sachsen-Anhalt 2022–2024 je Stärkeklasse (Quelle der Kennzahlen wm-holzverkauf-st-*): erste Klasse mit mindestens 5 % der Stammholzmenge der Baumart. Die Mengen je Klasse stehen nicht in der Wissensbasis, nur das Ergebnis hier. Die Schwelle 5 % ist gewählt; zuerst war 1 % angesetzt, dann wurde Eichenholz ab 1a zu Stammholz (rund 70 % Stammholz bei 16 cm mittlerem BHD gegenüber 5 % in der Sortentafel). Der Sortentafelvergleich ist für diese Zahl daher nicht unabhängig (siehe PRUEFBERICHT.md).",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-laub-stammholz-bis-kronenansatz",
-    "regel": "Bei Laubbaumarten (buche, eiche, alh, aln) zählt nur der Schaft unterhalb des Kronenansatzes als stammholztauglich; der Kronenansatz kommt aus dem Modell von Sharma u. a. (2017, Koeffizienten Buche). Nadelbäume: Stammholz bis zur Derbholzgrenze, soweit die Stärkeklasse reicht.",
-    "begruendung": "Laubholz-Stammholz endet in der Praxis meist am Kronenansatz (Zwiesel, Starkäste). Ohne diese Regel läge der Stammholzanteil der Buche weit über den Sortentafeln. Für Eiche, ALH und ALN gibt es kein eigenes Kronenansatzmodell; sie nutzen die Buchenkoeffizienten.",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-kronenansatz-standardkontext",
-    "regel": "Fehlt der Bestandeskontext, setzt das Kronenansatzmodell BAL = 0 m²/ha, Oberhöhe = Baumhöhe und Grundflächenanteil der Art = 1.",
-    "begruendung": "Entnommene Bäume kommen ohne Konkurrenzwerte aus dem Kern. Der Einfluss von BAL ist im Modell klein (Koeffizient −0,0019 je m²/ha bei Buche).",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-gueteanteile-verkaufsmengen",
-    "regel": "Die Güteklassen A–D eines Stammholzabschnitts werden nach den Mengenanteilen der Güten am Stammholz der Baumart aufgeteilt (Landesforstbetrieb Sachsen-Anhalt 2022–2024, wm-holzverkauf-st-*), gleich für alle Stärkeklassen.",
-    "begruendung": "Einzige frei verfügbare Mengenstatistik nach Güte im Umfeld Thüringens. Verkaufsanteile eines Landesbetriebs sind keine Gütemessung am Einzelbaum; das Modul kennt keine Baumqualität. Da nur der Anteil über alle Stärkeklassen vorliegt, bekommen schwache und starke Abschnitte dieselbe Gütemischung; der Preisunterschied zwischen Stärkegruppen bleibt über die Preise erhalten.",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-energieholzanteil-verkaufsmengen",
-    "regel": "Das Derbholz oberhalb des Stammholzes wird in Industrie- und Energieholz im Verhältnis der Mengenanteile Sachsen-Anhalt 2022–2024 aufgeteilt: Energieholz = Anteil Energieholz ÷ (Anteil Industrieholz + Anteil Energieholz), Anteile in ganzen Prozent (wm-holzverkauf-st-*).",
-    "begruendung": "Die Grenze zwischen Industrie- und Energieholz ist eine Marktentscheidung ohne feste Durchmesserregel.",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-artzuordnung",
-    "wert": {
-      "fichte": {
-        "gruppe": "nadel",
-        "preistabelle": "fichte",
-        "rinde": "fichte_tanne",
-        "sortentafel": "fichte"
-      },
-      "tanne": {
-        "gruppe": "nadel",
-        "preistabelle": "fichte",
-        "rinde": "fichte_tanne",
-        "sortentafel": "fichte"
-      },
-      "douglasie": {
-        "gruppe": "nadel",
-        "preistabelle": "douglasie",
-        "rinde": "kiefer_douglasie",
-        "sortentafel": "fichte"
-      },
-      "kiefer": {
-        "gruppe": "nadel",
-        "preistabelle": "kiefer",
-        "rinde": "kiefer_douglasie",
-        "sortentafel": "kiefer"
-      },
-      "laerche": {
-        "gruppe": "nadel",
-        "preistabelle": "laerche",
-        "rinde": "kiefer_douglasie",
-        "sortentafel": "laerche"
-      },
-      "buche": {
-        "gruppe": "laub",
-        "preistabelle": "buche",
-        "rinde": "buche",
-        "sortentafel": "buche"
-      },
-      "eiche": {
-        "gruppe": "laub",
-        "preistabelle": "eiche",
-        "rinde": "eiche_ulme_robinie_pappel",
-        "sortentafel": "eiche"
-      },
-      "alh": {
-        "gruppe": "laub",
-        "preistabelle": "esche",
-        "rinde": "esche_ahorn_linde_hainbuche_erle_birke_aspe_roteiche_wildobst",
-        "sortentafel": null
-      },
-      "aln": {
-        "gruppe": "laub",
-        "preistabelle": "birke",
-        "rinde": "esche_ahorn_linde_hainbuche_erle_birke_aspe_roteiche_wildobst",
-        "sortentafel": null
-      }
-    },
-    "begruendung": "Zuordnung der Artengruppen des Kerns zu Preistabelle, Rindengruppe und Sortentafel. Belegt sind: Tanne in der Rindengruppe Fichte/Tanne, Douglasie in der Sortentafel Fichte, Erle und Birke in der Rindengruppe Esche/Ahorn. Spielannahmen sind: Tanne mit Fichtenpreisen (keine Tannenstatistik), Lärche in der Rindengruppe Kiefer/Douglasie (Lärche fehlt in der Tabelle), ALH mit Eschenpreisen (größte Edellaubholzmenge der Statistik), ALN mit Birkenpreisen.",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-verfahrenswahl",
-    "regel": "Ist kein Ernteverfahren vorgegeben: Hangneigung über ve-seil-einsatz-hangneigung → Seilkran; über der oberen Grenze ve-hang-grenze-radmaschinen → Gebirgsharvester; sonst Nadelholz Harvester/Forwarder und Laubholz motormanuell mit Rücken.",
-    "begruendung": "Grobe Faustregel nach den Einsatzgrenzen der Wissensbasis; die Verfahrenswahl ist eigentlich eine Spielerentscheidung.",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-motormanuell-schwachholz-bhd",
-    "wert": 20,
-    "einheit": "cm BHD",
-    "begruendung": "Unter diesem BHD gilt beim motormanuellen Verfahren der Kostensatz Schwachholz der FVA-Bewertungsmatrix, darüber der Satz des Standardverfahrens. Die Matrix nennt keine Durchmessergrenze.",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-stueckmasse-vfm",
-    "regel": "Stückmasse = Derbholzvolumen mit Rinde je Baum (Vfm). Die Leistungstafel Harvester/Forwarder nennt das Stückvolumen ohne Angabe, ob mit oder ohne Rinde.",
-    "begruendung": "Der Kern liefert Vfm m. R.; der Unterschied zu Efm o. R. liegt bei 10–20 %.",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-harvester-preisstand-2011",
-    "regel": "Die Harvesterkosten nach Stückmasse kommen aus der Kostentabelle der bayerischen Untersuchung (Lohn- und Preisstand 2011) zuzüglich des dort genannten Unternehmergewinns von 20 %, ohne Anpassung an heutige Preise.",
-    "begruendung": "Für die Abhängigkeit von der Stückmasse gibt es keine neueren frei zugänglichen Zahlen. Bei 0,47 Fm Stückmasse ergibt die Rechnung 21,80 €/Fm; die FVA-Matrix (2025) nennt 15 €/Fm für Harvester im Mittelblock und 20 €/Fm mit Vorrücken. Die Größenordnung passt, eine Preisanpassung bleibt offen. Ein Kostenfaktor von außen ist vorgesehen. Stand 2: nicht mehr verwendet, ersetzt durch sa-harvester-preisanpassung (Eintrag bleibt zur Nachvollziehbarkeit).",
-    "status": "spielannahme",
-    "ersetzt_durch": "sa-harvester-preisanpassung"
-  },
-  {
-    "id": "sa-pflanzkosten-ersatz-sachsen",
-    "regel": "Kosten je Pflanze (Lieferung und Pflanzung) = sächsischer Förder-Festbetrag 2026 der passenden Baumartengruppe (pk-foerderung-sn-pflanze-*).",
-    "begruendung": "Thüringer Ist-Kosten fehlen (Lücke 27 im Parametersatz). Die sächsischen Festbeträge sind ausdrücklich für Lieferung und Pflanzung festgesetzt und damit die beste Näherung; sie sind aber Förderbeträge, keine gemessenen Kosten.",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-pauschale-als-kosten",
-    "regel": "Wo für eine Kulturmaßnahme keine Kostenzahl vorliegt (Bodenvorbereitung, Ausbringen von Saatgut), wird die Thüringer Förderpauschale als Kostenansatz verwendet.",
-    "begruendung": "Die Pauschalen orientieren sich laut Parametersatz an Kosten, sind aber keine gemessenen Kosten. Folge: Förderung deckt diese Posten im Modell voll.",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-zaun-quadratische-flaeche",
-    "regel": "Ist die Zaunlänge nicht angegeben, wird eine quadratische Fläche angenommen: Länge = 4·√(Fläche in m²). Seit Stand 7 gilt die Länge für Kosten und Förderung.",
-    "begruendung": "Die Form der Fläche ist im Spiel noch nicht bekannt. Bis Stand 6 lagen die Kosten nur je ha vor (4.080 €/ha, Preisstand 2012) und die Länge diente nur der Förderung; seit Stand 7 rechnet das Modul die Kosten je lfm (sa-zaun-kosten). Das Quadrat ist die günstigste Rechteckform; kleinere oder unregelmäßige Flächen brauchen je ha mehr Zaun (Kostenfaktoren vb-sm-zaun-kostenfaktor-quadrat-1ha, -0-1ha, Eintrag verfahren/zaun-und-einzelschutz.md).",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-lohnsatz-eigenlohn",
-    "regel": "Arbeitszeitbedarf (z. B. Jungbestandspflege) wird mit dem kalkulierten Eigenlohn des bayerischen Testbetriebsnetzes Kleinprivatwald bewertet (kpw-by-eigenlohn-satz).",
-    "begruendung": "Thüringer Unternehmerstundensätze fehlen in der Wissensbasis.",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-wegedichte-ersatz",
-    "regel": "Ist die Weglänge eines Betriebs nicht angegeben, gilt die Wegedichte im sächsischen Privatwald (ve-weg-dichte-privatwald-sachsen).",
-    "begruendung": "Thüringer Wegedichte im Kleinprivatwald fehlt.",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-svlfg-ber-ueber-5ha",
-    "regel": "Für Betriebe über 5 ha werden dieselben Berechnungseinheiten je ha wie bis 5 ha angesetzt (alltag-svlfg-ber-je-ha-bis-5).",
-    "begruendung": "Die degressive Staffel liegt nur als Spanne vor; die Wahl überschätzt den Beitrag größerer Betriebe leicht. Für 10 ha trifft das Ergebnis das SVLFG-Rechenbeispiel (330 €).",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-fbg-beitrag-ersatz",
-    "regel": "Der Mitgliedsbeitrag einer Forstbetriebsgemeinschaft wird mit der Beitragsordnung der FBG Vogtland angesetzt (rn-kosten-fbg-beitrag-vogtland, Mindestbeitrag rn-kosten-fbg-beitrag-vogtland-minimum).",
-    "begruendung": "Für Thüringer FBG liegt keine Beitragsordnung in der Wissensbasis vor; die Beiträge sind je FBG verschieden. Das Vogtland grenzt an Ostthüringen.",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-abtriebswert-vereinfacht",
-    "regel": "Der Holzvorrat wird zum Abtriebswert bewertet: Erlös minus Erntekosten, wenn alle lebenden Bäume heute mit dem Standardverfahren geerntet würden; ohne Alterswertfaktor, ohne Kulturkosten, ohne Abzinsung.",
-    "begruendung": "Einfache, nachvollziehbare Näherung für eine Vermögensübersicht; für junge Bestände unterschätzt sie den Wert deutlich (Waldbewertung nach Blume'scher Formel wäre der nächste Schritt).",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-mindestzopf-stammholz",
-    "wert": {
-      "fichte": 16,
-      "douglasie": 16,
-      "kiefer": 15,
-      "laerche": 16,
-      "buche": null,
-      "eiche": null,
-      "esche": null,
-      "ahorn": null,
-      "birke": null,
-      "hainbuche": null,
-      "roterle": null,
-      "pappel": null
-    },
-    "einheit": "cm ohne Rinde am schwächeren Ende (Zopfdurchmesser) je Preistabelle; null: kein Zopf, Laubholz endet am Kronenansatz",
-    "begruendung": "Die RVR legt keinen Mindestzopf fest; sie definiert nur den Zopfdurchmesser (Anlage I) und überlässt Längen und Zopf dem Kaufvertrag. Belegte Praxis der Abnehmer: Fixlängen Fichte 5,10/4,10 m mit Mindestzopf 14 cm mit Rinde (Merkblatt einer bayerischen FBG 2020, rund 13 cm ohne Rinde nach AVZB-Rindenabzug); Aushaltungskriterien eines Nadelholz-Sägewerks 2020: Fichte 5 m ab 18 cm, Kiefer 4–5 m ab 15 cm, Lärche/Douglasie ab 18 cm Zopf ohne Rinde. Gewählt: Nadelholz 16 cm (Mitte der Fichtenspanne 13–18 cm, Mitteldeutschland mit Großsägewerken), Kiefer 15 cm (Wert des Werks für 4–5 m). Wirkung und Empfindlichkeit (13 bzw. 18 cm) stehen im Prüfbericht. Ersetzen durch Thüringer Aushaltungsvorgaben, sobald frei zugänglich.",
-    "status": "spielannahme",
-    "belege": [
-      "wm-mindestzopf-fixlaenge-fichte-fbg",
-      "wm-mindestzopf-abschnitt-fichte-5m-saegewerk",
-      "wm-mindestzopf-abschnitt-kiefer-4-5m-saegewerk"
-    ]
-  },
-  {
-    "id": "sa-gueteanteile-staerkegruppe",
-    "regel": "Die Güteklassen A–D eines Stammholzabschnitts werden nach den Mengenanteilen der Güten in der Stärkegruppe (1a–2a, 2b–3b, 4–6; Klasse 7 und stärker wie 4–6) aufgeteilt (wm-gueteanteile-st-*). Ist eine Gruppe nicht belegt (unter 200 Fm Verkaufsmenge), gelten die Anteile über alle Stärken.",
-    "begruendung": "Verkaufsanteile des Landesforstbetriebs Sachsen-Anhalt 2022–2024 je Stärkegruppe (eigene Auswertung). Sie zeigen die belegten Unterschiede: Kiefer hat in 1a–2a 25 % C, in 4–6 nur 5 %; Buche wird mit der Stärke schlechter (B 38 % → 26 %, Rotkern), Eiche besser (B 9 % → 20 %). Es bleiben Marktanteile, keine Gütemessung am Baum; Astigkeit oder Wuchsform des einzelnen Baums kennt das Modul nicht.",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-schadholz-guete",
-    "wert": {
-      "borkenkaefer": {
-        "standard": "fortgeschritten",
-        "stadien": {
-          "frisch": {
-            "hoechstens": "B"
-          },
-          "fortgeschritten": {
-            "hoechstens": "C"
-          },
-          "trocken": {
-            "hoechstens": "D"
-          }
-        }
-      },
-      "duerre": {
-        "nadel": {
-          "hoechstens": "D"
-        },
-        "laub": {
-          "hoechstens": "D"
-        }
-      },
-      "sturm": {
-        "alle": {
-          "schadform": {
-            "bruch": {
-              "stufen": 1
-            },
-            "sonst": {}
-          }
-        }
-      },
-      "schneebruch": {
-        "alle": {
-          "stufen": 1
-        }
-      },
-      "waldbrand": {
-        "alle": {
-          "hoechstens": "D"
-        }
-      },
-      "eschentriebsterben": {
-        "alle": {
-          "hoechstens": "D"
-        }
-      }
-    },
-    "regel": "Schadholz (Baummerkmal ursache aus dem Kern bzw. Feld schadursache des Hiebs) bekommt beim Stammholz höchstens die genannte Güte (hoechstens) bzw. wird um die genannte Zahl Güteklassen abgestuft (stufen). Käferholz nach Stadium: frisch eingebohrt höchstens B, Fraßgänge sichtbar/beginnende Bläue höchstens C, verblaut/stammtrocken D; ohne Angabe des Stadiums gilt fortgeschritten. Dürreholz D, Sturmwurf ohne Abschlag, Sturm- und Schneebruch eine Klasse tiefer, Brand und Eschentriebsterben D.",
-    "begruendung": "Die Zuordnung der Käferstadien folgt den Gütemerkmalen der RVR für Fichte/Tanne (Anlage III-a, S. 30–31: Befall mit rindenbrütenden Borkenkäfern in B nur frisch eingebohrt ohne Fraßgänge, in C mit Fraßgängen und beginnender Bläue, in D verblaut, stammtrocken, aber beil- und nagelfest). Wie lange Käferholz bis zur Aufarbeitung steht, ist im Modell nicht bekannt; das mittlere Stadium ist gewählt. Dürre-Buchen werden laut NW-FVA rasch von Holzfäulepilzen besiedelt; die RVR lässt Weißfäule bei Buche erst in C (zentrisch, begrenzt) und D zu (Anlage III-f) – gewählt D. Bruch: Risse und Splitterung (RVR: Risse sortierrelevant, Anlage III) – eine Klasse tiefer ist eine eigene Vereinfachung. Brand, Eschentriebsterben: eigene Vereinfachung. Der Marktdruck in Kalamitätsjahren ist davon getrennt (Marktzustand bzw. Preisfaktor von außen).",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-rotfaeule-erdstueck",
-    "wert": 3,
-    "einheit": "m über der Stockhöhe",
-    "begruendung": "Bei einem rotfaulen Baum (Baummerkmal rotfaul) wird das Erdstück über diese Länge als Industrieholz (Qualität K, RVR Anlage IV) ausgehalten; darüber wird normal sortiert. Die RVR lässt Weichfäule bei Fichten-Stammholz in A–C nicht zu, in D nur im äußeren Holzmantel des Wurzelanlaufs (Anlage III-a). Eine belegte Fäulehöhe fehlt; 3 m entspricht einem kurzen Abschnitt (Mindestlänge). Wie viele Fichten rotfaul sind, ist in der Wissensbasis nicht belegt; das Merkmal muss von außen kommen (steuerlich gilt ein Anteil rotfauler Stämme bis 50 % je Hiebsort als regelmäßig, ein Stamm als rotfaul ab 15 % des Durchmessers am Stammfuß).",
-    "status": "spielannahme",
-    "belege": [
-      "wm-rotfaeule-schwelle-stammfuss",
-      "wm-rotfaeule-regelanteil-hiebsort"
-    ]
-  },
-  {
-    "id": "sa-buche-rotkern-starkholz",
-    "wert": 0.3,
-    "einheit": "Anteil des Güte-B-Volumens, der bei Buchenabschnitten ab Stärkeklasse 7 in B bleibt (Rest wird C)",
-    "begruendung": "Die Güteanteile der Stärkegruppe 4–6 (40–69 cm) enthalten den Rotkern dieser Stärken bereits. Für Abschnitte ab 70 cm Mittendurchmesser fehlt eine Verkaufsstatistik. Bei großkronigen Buchen mit im Mittel 75 cm BHD und 155 Jahren hatten knapp 30 % der Stämme weder am Fuß noch am Zopf Rotkern (FVA 2002); nach baden-württembergischer Sortierung führt Rotkern über 30 % des Durchmessers nach C. Thüringer Plenterwaldforschung nennt Wertverlust über 70 cm durch Rotkern und Fäule. Angesetzt: nur die rotkernfreien 30 % bleiben B – eher streng, weil Rotkern bis 33 % des Durchmessers nach RVR noch B zulässt.",
-    "status": "spielannahme",
-    "belege": [
-      "wm-buche-rotkernfrei-grosskronig",
-      "waldbau-rotkern-alter-buche"
-    ]
-  },
-  {
-    "id": "sa-marktindex-sorten",
-    "wert": {
-      "stammholz": {
-        "fichte": "fichte-b",
-        "douglasie": "fichte-b",
-        "kiefer": "kiefer-b",
-        "laerche": "kiefer-b",
-        "buche": "buche-b",
-        "eiche": "eiche-b",
-        "laub": "buche-b",
-        "nadel": "fichte-b"
-      },
-      "industrieholz": {
-        "fichte": "industrieholz-fichte",
-        "douglasie": "industrieholz-fichte",
-        "kiefer": "industrieholz-kiefer",
-        "laerche": "industrieholz-kiefer",
-        "nadel": "industrieholz-fichte",
-        "laub": "industrieholz-buche"
-      },
-      "energieholz": {
-        "nadel": "industrieholz-fichte",
-        "laub": "brennholz-buche"
-      }
-    },
-    "regel": "Für den Marktzustand wird jedem Posten eine Sorte des Erzeugerpreisindex Staatsforsten zugeordnet (Stammholz B der Art bzw. der Artengruppe, Industrieholz Fichte/Kiefer/Buche, Brennholz Buche). Nadel-Energieholz folgt dem Index Industrieholz Fichte.",
-    "begruendung": "Der Index liegt je Sorte für 2015–2025 vor (holzpreisindex-*, pk-holzpreisindex-*). Douglasie, Lärche, Edel- und Weichlaubholz haben keine eigene Reihe; sie folgen der nächstverwandten Sorte. Für Nadel-Energieholz gibt es keine Reihe; Industrieholz Fichte ist das nächste Massensortiment.",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-marktzustand-kalamitaetsjahr",
-    "wert": 2020,
-    "einheit": "Jahr des Erzeugerpreisindex",
-    "begruendung": "Marktstufe „kalamitaet“ = Preisniveau des Jahres 2020, des Tiefpunkts nach Sturm, Dürre und Käfer 2018–2020 (Fichte B 70,9, Industrieholz Fichte 49,9, Buche B 102,9; 2015 = 100). Im Verhältnis zum Preiszeitraum der Grundpreise (Mittel 2022–2024) ergibt das Fichten-Stammholz rund 0,68, Fichten-Industrieholz rund 0,48, Buchen-Stammholz rund 0,84. Ein Jahr mit anderem Marktdruck wird über marktzustand.jahr gewählt.",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-harvester-preisanpassung",
-    "regel": "Die Harvester-/Forwarderkosten der Leistungstafel (Preisstand 2011, mit 20 % Unternehmergewinn) werden mit einem Faktor auf den Kostenstand 2023 gebracht. Untergrenze (Marktbeleg): Mitte der Verhältnisse des heutigen Dienstleistungssatzes eines Harvesters (wm-hf-dienstleistungssatz-harvester-2023) zum Satz 2011 (Maschinenkosten ve-hf-maschinenkosten-harvester + Lohnkosten des Harvesters wm-hf-lohnkosten-je-mas-2011), einmal mit, einmal ohne Unternehmergewinn (rund 1,00 und 1,20, Mitte 1,10; bis Stand 5 war das der Faktor selbst). Obergrenze: Kostenindex 2011 → 2023 bei gleicher Maschinenleistung, 1,32 (Feld wert.obergrenze_index_2011_2023). Gerechnet wird mit der Mitte beider Grenzen (rund 1,21). Derselbe Faktor gilt für den Forwarder.",
-    "begruendung": "Stand 6 (20.12.2026), nach dem Eintrag wissen/oekonomie/holzerntekosten-heute.md (Abschnitte Kurzfassung, Streitpunkte, Bedeutung für die Simulation): Für Harvester und Forwarder widersprechen sich die Belege. Ein Kostenindex mit konstanter Leistung (Lohn TV-Forst, Erzeugerpreise Maschinenbau, Kraftstoff) ergibt 2011 → 2023 rund 1,32; beobachtete Preise stiegen weniger: Der österreichische Verbandssatz 2023 (244 €/h) entspricht fast genau dem bayerischen Satz 2011 mit Gewinn, die Erntekosten des Thüringer Staatswalds 2014–2024 stiegen nur um 2 %, die österreichischer Großbetriebe um 19 %. Der Eintrag erklärt das mit gestiegener Maschinenleistung (nicht belegt) und empfiehlt den Faktor 1,10–1,32, Mitte 1,20 (Index als Obergrenze, Marktbelege als Untergrenze). Das Modul übernimmt diese Herleitung: Die Untergrenze rechnet es wie bisher aus den Kennzahlen (1,102), die Obergrenze 1,32 steht nur im Eintragstext (keine Kennzahl in wissen/zahlen/; der Index für die übrigen Verfahren liegt als hk-kostenindex-holzernte-* vor, für Harvester und Forwarder 2011 → 2023 nicht). Die Mitte (1,211) weicht von der gerundeten Angabe des Eintrags (1,20) um 0,9 % ab. Bis Stand 5 rechnete das Modul nur mit dem Marktbeleg (1,102); österreichischer Satz für Thüringen bleibt eine Übertragung. Ersetzen durch eine Kennzahl für den Index 2011 → 2023 der vollmechanisierten Ernte oder durch heutige deutsche Unternehmerpreise nach Stückmasse.",
-    "status": "spielannahme",
-    "belege": [
-      "wm-hf-dienstleistungssatz-harvester-2023",
-      "wm-hf-lohnkosten-je-mas-2011",
-      "ve-hf-maschinenkosten-harvester",
-      "ve-hf-unternehmerzuschlag",
-      "hk-hf-systemkosten-harvester-2011"
-    ],
-    "wert": {
-      "obergrenze_index_2011_2023": 1.32
+  "einheit": "cm ohne Rinde am schwächeren Ende (Zopfdurchmesser) je Preistabelle; null: kein Zopf, Laubholz endet am Kronenansatz",
+  "begruendung": "Die RVR legt keinen Mindestzopf fest; sie definiert nur den Zopfdurchmesser (Anlage I) und überlässt Längen und Zopf dem Kaufvertrag. Belegte Praxis der Abnehmer: Fixlängen Fichte 5,10/4,10 m mit Mindestzopf 14 cm mit Rinde (Merkblatt einer bayerischen FBG 2020, rund 13 cm ohne Rinde nach AVZB-Rindenabzug); Aushaltungskriterien eines Nadelholz-Sägewerks 2020: Fichte 5 m ab 18 cm, Kiefer 4–5 m ab 15 cm, Lärche/Douglasie ab 18 cm Zopf ohne Rinde. Gewählt: Nadelholz 16 cm (Mitte der Fichtenspanne 13–18 cm, Mitteldeutschland mit Großsägewerken), Kiefer 15 cm (Wert des Werks für 4–5 m). Wirkung und Empfindlichkeit (13 bzw. 18 cm) stehen im Prüfbericht. Ersetzen durch Thüringer Aushaltungsvorgaben, sobald frei zugänglich.",
+  "status": "spielannahme",
+  "belege": [
+   "wm-mindestzopf-fixlaenge-fichte-fbg",
+   "wm-mindestzopf-abschnitt-fichte-5m-saegewerk",
+   "wm-mindestzopf-abschnitt-kiefer-4-5m-saegewerk"
+  ]
+ },
+ {
+  "id": "sa-gueteanteile-staerkegruppe",
+  "regel": "Die Güteklassen A–D eines Stammholzabschnitts werden nach den Mengenanteilen der Güten in der Stärkegruppe (1a–2a, 2b–3b, 4–6; Klasse 7 und stärker wie 4–6) aufgeteilt (wm-gueteanteile-st-*). Ist eine Gruppe nicht belegt (unter 200 Fm Verkaufsmenge), gelten die Anteile über alle Stärken.",
+  "begruendung": "Verkaufsanteile des Landesforstbetriebs Sachsen-Anhalt 2022–2024 je Stärkegruppe (eigene Auswertung). Sie zeigen die belegten Unterschiede: Kiefer hat in 1a–2a 25 % C, in 4–6 nur 5 %; Buche wird mit der Stärke schlechter (B 38 % → 26 %, Rotkern), Eiche besser (B 9 % → 20 %). Es bleiben Marktanteile, keine Gütemessung am Baum; Astigkeit oder Wuchsform des einzelnen Baums kennt das Modul nicht.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-schadholz-guete",
+  "wert": {
+   "borkenkaefer": {
+    "standard": "fortgeschritten",
+    "stadien": {
+     "frisch": {
+      "hoechstens": "B"
+     },
+     "fortgeschritten": {
+      "hoechstens": "C"
+     },
+     "trocken": {
+      "hoechstens": "D"
+     }
     }
-  },
-  {
-    "id": "sa-harvester-geltungsbereich",
-    "regel": "Die Leistungstafel wird unter 0,13 Fm Stückvolumen log-log fortgesetzt. Wo die so gerechneten Harvesterkosten (mit Gewinn und Preisanpassung) über dem Satz für motormanuelles Schwachholz liegen (erntekosten-fva-motormanuell-schwachholz, mit dem Kostenindex hk-kostenindex-holzernte-motormanuell-2004-2023 auf 2023 gebracht), gilt dieser – auch innerhalb der Tafel: Verfahrenswahl nach Kosten. Über 1,2 Fm gilt das kombinierte Starkholzverfahren (motormanuelle Fällung, Aufarbeitung mit Harvester; erntekosten-fva-koenigsbronner-harvester, mit hk-kostenindex-holzernte-koenigsbronner-2007-2023 auf 2023 gebracht) statt des Randwerts.",
-    "begruendung": "Bisher galt außerhalb der Tafel der Randwert. Schwachholz: Die Tafelkosten steigen zur kleinsten Stückmasse steil (46,60 €/Fm bei 0,13 Fm, Preisstand 2011 ohne Gewinn; heute rund 63 €/Fm); die motormanuelle Ernte ist mit 55 €/Fm (FVA-Matrix) dort billiger und damit die belegte Obergrenze. Ein mit sinkender Stückmasse weiter steigender Satz für motormanuelles Schwachholz ist nicht belegt; deshalb bleibt der Satz unterhalb der Grenze konstant (fehlender Parameter). Sehr starkes Holz überschreitet die Aggregatgröße üblicher Harvester (Werke begrenzen den Stockdurchmesser oft auf 60 cm); dafür nennt die FVA-Matrix das Königsbronner Verfahren mit 14 €/Fm. An der Grenze 1,2 Fm springt der Satz von rund 12 auf 14 €/Fm; das ist hingenommen. Stand 5: Der FVA-Satz für motormanuelles Schwachholz hat den Kostenstand 2004 (Referenzstudie Forbrig 2004), der Satz des Königsbronner Verfahrens den Kostenstand 2007 (Heindl & Pausch 2007); beide werden mit sa-fva-kostenstand auf den Kostenstand 2023 der Harvesterkosten gebracht (rund 64 bzw. 16 €/Fm statt 55 bzw. 14 €/Fm). Die Grenze, unter der motormanuell billiger ist, rückt damit zu kleineren Stückmassen (rund 0,12 statt 0,15 Fm); der Sprung an der Grenze 1,2 Fm wird größer (rund 11,8 auf 15,9 €/Fm). Stand 6: Kostenstand jetzt über die belegten Kostenindizes (motormanuell 2004 → 2023 ×1,52, Königsbronner 2007 → 2023 ×1,46) statt sa-fva-kostenstand: Schwachholz 55 → 83,6 €/Fm, Königsbronner 14 → 20,4 €/Fm; Harvester mit Preisanpassung 1,21 statt 1,10. Der Sprung an der Grenze 1,2 Fm wächst auf rund 13,0 → 20,4 €/Fm.",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-erntekosten-zuschlaege",
-    "wert": {
-      "bezugsentfernung_m": 150,
-      "klassen_hangneigung_prozent": {
-        "eben_bis": 10,
-        "hang_bis": 20
+   },
+   "duerre": {
+    "nadel": {
+     "hoechstens": "D"
+    },
+    "laub": {
+     "hoechstens": "D"
+    }
+   },
+   "sturm": {
+    "alle": {
+     "schadform": {
+      "bruch": {
+       "stufen": 1
       },
-      "hang_mehr_je_100m_prozent": 10,
-      "steil_mehr_je_100m_prozent": 20
-    },
-    "regel": "Hang: Liegt die Hangneigung über der oberen Grenze für Rückegassen (ve-fe-gassen-hangneigung-max), kommen beim Harvester die Mehrkosten des Hangvollernters gegenüber dem Harvester im Mittelblock (FVA: 21 €/Fm, Kostenstand 2008, − 15 €/Fm, Kostenstand 2016), beim motormanuellen Verfahren die Mehrkosten der Starkholzernte am Hang gegenüber dem Standardverfahren (FVA: 26 €/Fm, Kostenstand 2012, − 21 bzw. 20 €/Fm, Kostenstand 2004) hinzu; beide Werte jeder Differenz zuerst mit ihrem Kostenindex (hk-kostenindex-holzernte-*) auf 2023 gebracht. Rückeentfernung (Stand 6): Über der Bezugsentfernung der Leistungstafel (150 m) steigen die Rückekosten je 100 m um einen Anteil nach Geländeklasse: Hangneigung bis 10 % (eben) 4 % (Kennzahl hk-rueck-forwarder-mehrkosten-je-100m-ebene, Spanne 3,5–5 %), über 10 bis 20 % (befahrbarer Hang) 10 %, über 20 % (steil) 20 %. Der Rückeanteil an den Gesamtkosten kommt aus Maschinen- und Lohnkosten (Harvester 46,35, Tragschlepper 39,22 €/MAS) und Leistung der Tafel (rund 26–31 %).",
-    "begruendung": "Hangzuschlag: Differenzen der FVA-Bewertungsmatrix (Studien verschiedener Jahre), auf andere Stückmassen übertragen – eigene Vereinfachung. Rückeentfernung: Stand 6 nach dem Eintrag wissen/oekonomie/holzerntekosten-heute.md (Abschnitt Rückeentfernung, Vorschlag in „Bedeutung für die Simulation“): eben +4 % je 100 m aus den Leistungsfaktoren nach Lüthy 1997 (wiedergegeben bei Cremer 2008; Kennzahl hk-rueck-forwarder-mehrkosten-je-100m-ebene, Geltung befahrbares Gelände); steile Rückegassen (Österreich, im Mittel 22 % geneigt) +22 % Spielzeit je 100 m (hk-rueck-forwarder-mehrzeit-je-100m-steil-2007, laut Kennzahl Obergrenze für Hanglagen; Kosten steigen höchstens so stark wie die Zeit), der Eintrag schlägt „steil bis 20 %“ vor; „befahrbarer Hang 10 %“ steht nur im Eintragstext. Die Klassengrenzen 10 und 20 % Hangneigung sind eigene Wahl: Die Wissensbasis nennt keine Hangneigungsklassen für die Rückeleistung; 20 % ist so gewählt, dass die steilen Gassen der österreichischen Studie (Mittel 22 %) in die Klasse „steil“ fallen. Bis Stand 5 galten pauschal 10 % je 100 m (eigene Abschätzung ohne Beleg). Ohne Angabe der Entfernung kein Zuschlag.",
-    "status": "spielannahme",
-    "belege": [
-      "hk-rueck-forwarder-mehrkosten-je-100m-ebene",
-      "hk-rueck-forwarder-mehrzeit-je-100m-steil-2007",
-      "ve-fe-gassen-hangneigung-max",
-      "ve-fva-kosten-hangvollernter",
-      "erntekosten-fva-harvester-mittelblock",
-      "erntekosten-fva-starkholz-hang-motormanuell"
-    ]
+      "sonst": {}
+     }
+    }
+   },
+   "schneebruch": {
+    "alle": {
+     "stufen": 1
+    }
+   },
+   "waldbrand": {
+    "alle": {
+     "hoechstens": "D"
+    }
+   },
+   "eschentriebsterben": {
+    "alle": {
+     "hoechstens": "D"
+    }
+   }
   },
-  {
-    "id": "sa-stellvertreter-hieb",
-    "wert": {
-      "bhdKlasse": 1,
-      "hoehenKlasse": 1
-    },
-    "regel": "Vor der Sortierung werden die entnommenen Bäume eines Hiebs zu Stellvertretern gebündelt: gleiche Art und Schadmerkmale, BHD-Klassen von 1 cm, Höhenklassen von 1 m; Stellvertreter mit stammzahlgewichtetem Mittel von BHD und Höhe und mittlerem Volumen (Derbholz bleibt exakt erhalten). Mit einzelbaum: true wird jeder Baum einzeln sortiert.",
-    "begruendung": "Laufzeit: Die Einzelbaumsortierung war der größte Einzelposten der Wirtschaft im Betriebsjahr. Gemessene Abweichung gegenüber der Einzelbaumrechnung: siehe Prüfbericht (Stand 2), Ziel unter 0,5 % bei Erlös, Erntekosten und Stammholzmenge. Klassenbreiten sind gewählt, nicht belegt; die Abweichung wird in den Prüfungen gemessen.",
-    "status": "spielannahme"
+  "regel": "Schadholz (Baummerkmal ursache aus dem Kern bzw. Feld schadursache des Hiebs) bekommt beim Stammholz höchstens die genannte Güte (hoechstens) bzw. wird um die genannte Zahl Güteklassen abgestuft (stufen). Käferholz nach Stadium: frisch eingebohrt höchstens B, Fraßgänge sichtbar/beginnende Bläue höchstens C, verblaut/stammtrocken D; ohne Angabe des Stadiums gilt fortgeschritten. Dürreholz D, Sturmwurf ohne Abschlag, Sturm- und Schneebruch eine Klasse tiefer, Brand und Eschentriebsterben D.",
+  "begruendung": "Die Zuordnung der Käferstadien folgt den Gütemerkmalen der RVR für Fichte/Tanne (Anlage III-a, S. 30–31: Befall mit rindenbrütenden Borkenkäfern in B nur frisch eingebohrt ohne Fraßgänge, in C mit Fraßgängen und beginnender Bläue, in D verblaut, stammtrocken, aber beil- und nagelfest). Wie lange Käferholz bis zur Aufarbeitung steht, ist im Modell nicht bekannt; das mittlere Stadium ist gewählt. Dürre-Buchen werden laut NW-FVA rasch von Holzfäulepilzen besiedelt; die RVR lässt Weißfäule bei Buche erst in C (zentrisch, begrenzt) und D zu (Anlage III-f) – gewählt D. Bruch: Risse und Splitterung (RVR: Risse sortierrelevant, Anlage III) – eine Klasse tiefer ist eine eigene Vereinfachung. Brand, Eschentriebsterben: eigene Vereinfachung. Der Marktdruck in Kalamitätsjahren ist davon getrennt (Marktzustand bzw. Preisfaktor von außen).",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-rotfaeule-erdstueck",
+  "wert": 3,
+  "einheit": "m über der Stockhöhe",
+  "begruendung": "Bei einem rotfaulen Baum (Baummerkmal rotfaul) wird das Erdstück über diese Länge als Industrieholz (Qualität K, RVR Anlage IV) ausgehalten; darüber wird normal sortiert. Die RVR lässt Weichfäule bei Fichten-Stammholz in A–C nicht zu, in D nur im äußeren Holzmantel des Wurzelanlaufs (Anlage III-a). Eine belegte Fäulehöhe fehlt; 3 m entspricht einem kurzen Abschnitt (Mindestlänge). Wie viele Fichten rotfaul sind, ist in der Wissensbasis nicht belegt; das Merkmal muss von außen kommen (steuerlich gilt ein Anteil rotfauler Stämme bis 50 % je Hiebsort als regelmäßig, ein Stamm als rotfaul ab 15 % des Durchmessers am Stammfuß).",
+  "status": "spielannahme",
+  "belege": [
+   "wm-rotfaeule-schwelle-stammfuss",
+   "wm-rotfaeule-regelanteil-hiebsort"
+  ]
+ },
+ {
+  "id": "sa-buche-rotkern-starkholz",
+  "wert": 0.3,
+  "einheit": "Anteil des Güte-B-Volumens, der bei Buchenabschnitten ab Stärkeklasse 7 in B bleibt (Rest wird C)",
+  "begruendung": "Die Güteanteile der Stärkegruppe 4–6 (40–69 cm) enthalten den Rotkern dieser Stärken bereits. Für Abschnitte ab 70 cm Mittendurchmesser fehlt eine Verkaufsstatistik. Bei großkronigen Buchen mit im Mittel 75 cm BHD und 155 Jahren hatten knapp 30 % der Stämme weder am Fuß noch am Zopf Rotkern (FVA 2002); nach baden-württembergischer Sortierung führt Rotkern über 30 % des Durchmessers nach C. Thüringer Plenterwaldforschung nennt Wertverlust über 70 cm durch Rotkern und Fäule. Angesetzt: nur die rotkernfreien 30 % bleiben B – eher streng, weil Rotkern bis 33 % des Durchmessers nach RVR noch B zulässt.",
+  "status": "spielannahme",
+  "belege": [
+   "wm-buche-rotkernfrei-grosskronig",
+   "waldbau-rotkern-alter-buche"
+  ]
+ },
+ {
+  "id": "sa-marktindex-sorten",
+  "wert": {
+   "stammholz": {
+    "fichte": "fichte-b",
+    "douglasie": "fichte-b",
+    "kiefer": "kiefer-b",
+    "laerche": "kiefer-b",
+    "buche": "buche-b",
+    "eiche": "eiche-b",
+    "laub": "buche-b",
+    "nadel": "fichte-b"
+   },
+   "industrieholz": {
+    "fichte": "industrieholz-fichte",
+    "douglasie": "industrieholz-fichte",
+    "kiefer": "industrieholz-kiefer",
+    "laerche": "industrieholz-kiefer",
+    "nadel": "industrieholz-fichte",
+    "laub": "industrieholz-buche"
+   },
+   "energieholz": {
+    "nadel": "industrieholz-fichte",
+    "laub": "brennholz-buche"
+   }
   },
-  {
-    "id": "sa-nicht-verwertetes-derbholz",
-    "regel": "Von jedem gefällten Baum bleibt ein Teil des Derbholzes unverwertet im Bestand (nicht verwertetes Holz, NVD): ein fester Anteil des Holzes o. R. oberhalb des Stammholzes (Industrie- und Energieholz vor Raumübermaß), je Holzartengruppe nach wm-destatis-nvd-anteil-raumholz-*. Es zählt zum Ernteverlust (verlust.nvd); Stammholz bleibt unberührt. Zuordnung der Baumarten des Kerns zu den Gruppen in `wert`.",
-    "wert": {
-      "fichte": "fichte",
-      "tanne": "fichte",
-      "douglasie": "fichte",
-      "kiefer": "kiefer",
-      "laerche": "kiefer",
-      "buche": "buche",
-      "alh": "buche",
-      "aln": "buche",
-      "eiche": "eiche"
-    },
-    "begruendung": "Stand 2 verkaufte das gesamte Derbholz bis 7 cm. Die amtliche Einschlagsstatistik weist 2024/2025 nicht verwertetes Holz von rund 3 % (Kiefer/Lärche) bis knapp 10 % (Laubholz) des gesamten Einschlags aus, das sind 6 % (Kiefer/Lärche), 12 % (Fichte-Gruppe, Buche-Gruppe) und 14 % (Eiche) des Einschlags ohne Stammholz. Annahme: NVD stammt aus dem Industrie-/Energieholzteil (Zopfstücke, Kronenderbholz, Bruchstücke), nicht aus dem Stammholz; die Quelle sagt nicht, welcher Teil des Baums liegen bleibt. Ein fester Anteil am Raumholz statt am ganzen Baum verhindert, dass bei starken Bäumen mit wenig Kronenholz das ganze Raumholz verschwindet. Die Anteile enthalten Schadholzjahre und gelten bundesweit für alle Besitzarten.",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-stammholzausbeute",
-    "regel": "Von jedem nach Maß stammholztauglichen Abschnitt (Mindestzopf, Mindestklasse, Laubholz bis Kronenansatz) wird nur der Anteil ausbeute_prozent[<gruppe>] als Stammholz verkauft; der Rest wird Raumholz und durchläuft wie das übrige Raumholz nicht verwertetes Derbholz, Raumübermaß und die Aufteilung in Industrie- und Energieholz. Der Anteil gilt gleich für alle Abschnitte eines Baums, alle Durchmesser und alle Schadursachen. Zuordnung der Baumarten des Kerns zu den Holzartengruppen der Einschlagsstatistik in `wert`. Ausbeute je Holzartengruppe in `ausbeute_prozent`.",
-    "wert": {
-      "fichte": "fichte",
-      "tanne": "fichte",
-      "douglasie": "fichte",
-      "kiefer": "kiefer",
-      "laerche": "kiefer",
-      "buche": "buche",
-      "alh": "buche",
-      "aln": "buche",
-      "eiche": "eiche"
-    },
-    "ausbeute_prozent": {
-      "fichte": 85.1,
-      "kiefer": 91.1,
-      "buche": 62.6,
-      "eiche": 100.0
-    },
-    "begruendung": "Stand 4. Mit der belegten Durchmesserverteilung der Thüringer Nutzung 2012–2022 (BWI-Probebäume) sortierte das Modul nach Maß 88 % (Fichte-Gruppe), 78 % (Kiefer/Lärche), 54 % (Buche-Gruppe) und 35 % (Eiche) Stammholz, die Thüringer Einschlagsstatistik derselben Jahre weist 75 / 69 / 35 / 34 % aus. Der Abstand liegt also nicht an zu starken Hiebsdurchmessern, sondern daran, dass nicht jeder maßgerechte Abschnitt als Stammholz verkauft wird (Güte, Fäule, Krümmung, Schadholz, Marktlage). Welche Abschnitte das sind, sagt keine frei zugängliche Quelle; belegt ist nur die Summe je Holzartengruppe. Daher: ein Anteil je Gruppe, gleich verteilt über die Abschnitte (Spielannahme), Höhe eingestellt an der Statistik (Kennzahlen wm-th-stammholzausbeute-*, eigene Rechnung). Die Güteanteile des verbleibenden Stammholzes bleiben die der Verkaufsmengen (sie beschreiben verkauftes Stammholz). Nicht belegt: Abhängigkeit vom Durchmesser, vom Schadholzanteil und von der Besitzart. Stand 5 (20.12.2026): Neu eingestellt, weil die Gegenprüfung die Einstellwerte der Kennzahlen wm-th-stammholzausbeute-* (84,2 / 87,4 / 61,3 / 96,6 %) gegenüber dem Modulstand als veraltet gekennzeichnet hat (das Modul traf damit an der verdichteten Verteilung nur 74,6 / 66,4 / 33,8 / 32,7 %). Die Kennzahlen werden nicht mehr gelesen; die Werte stehen hier. Einstellung jetzt an der verdichteten, im Repository vorliegenden Verteilung wm-bwi-th-nutzung-bhd-verteilung (Klassenmitten, ein Stellvertreterbaum je Klasse und Art, Bonität 28 m) statt an den 3.852 Einzelbäumen (nicht im Repository): Bisektion, auf eine Nachkommastelle gerundet. Ergebnis 85,1 / 91,1 / 62,6 / 100 % (Modell 75,3 / 69,0 / 34,5 / 33,75 % gegen Ziel 75,3 / 69,0 / 34,5 / 34,1 %). Eiche: Ziel nicht erreichbar; selbst wenn jeder maßgerechte Abschnitt Stammholz wird, liefert die Eichen-Aushaltung (Mindestklasse 3a, Kronenansatz mit Buchenkoeffizienten) nur 33,75 %; eine Ausbeute von 100 % ist kein Befund über die Eiche, sondern zeigt die Schwäche der Aushaltung (Toleranz der Prüfung ±5 Punkte eingehalten).",
-    "status": "spielannahme",
-    "quelle_einstellung": [
-      "wm-th-stammholzanteil-fichte-2013-2022",
-      "wm-th-stammholzanteil-kiefer-2013-2022",
-      "wm-th-stammholzanteil-buche-2013-2022",
-      "wm-th-stammholzanteil-eiche-2013-2022",
-      "wm-bwi-th-nutzung-bhd-verteilung"
-    ]
-  },
-  {
-    "id": "sa-pferd-kostenstand",
-    "wert": 39,
-    "einheit": "€/Efm (Pferd + motormanuelle Fällung + Forwarder, gesamt)",
-    "kostenstand": 2023,
-    "regel": "Das Gesamtverfahren mit Rückepferd kostet auf dem Kostenstand 2023 39 €/Efm (Spanne für Berichte: th-pferd-gesamtverfahren-runkel 36 €/Efm, Kostenstand 2022, bis th-pferd-mittelblock-brieger 62,21 €/Fm, Schwachholz im Mittelblock 2021).",
-    "begruendung": "Stand 6 (20.12.2026): Wert nur im Eintragstext wissen/oekonomie/holzerntekosten-heute.md („Rückepferd, Gesamtverfahren: 39 €/Efm (36 € von 2022, fortgeschrieben)“); wie fortgeschrieben wurde, nennt der Eintrag nicht, eine Kennzahl dafür gibt es nicht. Übernommen, damit alle Erntesätze des Moduls denselben Kostenstand 2023 haben; bis Stand 5 rechnete das Modul mit der Kennzahl th-pferd-gesamtverfahren-runkel (36 €/Efm, 2022). Ersetzen durch eine Kennzahl mit Herleitung.",
-    "status": "spielannahme",
-    "belege": [
-      "th-pferd-gesamtverfahren-runkel",
-      "th-pferd-mittelblock-brieger"
-    ]
-  },
-  {
-    "id": "sa-zaun-kosten",
-    "regel": "Wildschutzzaun (Rehwild, 1,60 m): Vollkosten je lfm = Bau (vb-sm-zaun-graf, 7 €/lfm) + Rückbau (vb-sm-zaun-rueckbau-graf, 3 €/lfm) = 10 €/lfm, netto, Stand 2020. Spanne für Empfindlichkeit: Untergrenze einfacher Scherenzaun mit Bau, Unterhalt und Abbau (vb-sm-zaun-scherenzaun-gesamt-by, 2.000 € für 1 ha = 400 lfm, also 5 €/lfm, Stand 2016), Obergrenze Gesamtkosten über fünf Jahre mit Unterhalt und Entsorgung (vb-sm-zaun-kosten-gesamt-lwf, 14,50 €/lfm brutto, Stand 11/2022). Standardmäßig werden Bau und Rückbau zusammen bei der Errichtung gebucht; mit abbauSpaeter: true nur der Bau, der Rückbau als eigene Maßnahme „zaunabbau“ (vb-sm-zaun-rueckbau-graf).",
-    "begruendung": "Stand 7 (22.12.2026). Der bisherige Satz (jagd-schutz-stuetzenzaun-je-ha, 4.080 €/ha, Preisstand 2012) liegt laut Eintrag verfahren/zaun-und-einzelschutz.md am unteren Rand der belegten Kosten; der Eintrag schlägt 10 €/lfm Vollkosten mit Spanne 5–14,50 €/lfm vor. 10 €/lfm sind die Summe der beiden Graf-Kennzahlen (Synopse der Länderförderung, netto 2020; die FVA nennt ebenfalls etwa 10 €/lfm). Rotwildsicherer Zaun (Verzahnung 22.12.2026) als eigene Stufe: Rehwildsatz × Kostenverhältnis Rot- zu Rehwildzaun (nl-zaun-rot-zu-reh-faktor 1,9, Spanne 1,4–2,5, Schätzung), also rund 19 €/lfm (14–25 €/lfm). Grundlagen des Verhältnisses sind auch deutsche Werte: Die Thüringer Förderpauschalen gelten ausdrücklich für Rotwild (7,70 gegen 5,40 €/lfm) und ForstBW nennt rund 15.000 €/ha gegen 6.000–10.000 €/ha (Status Schätzung). Thüringen verlangt, funktionslose Zäune zu beseitigen (§ 11 Abs. 4 ThürWaldG), daher ist der Rückbau Teil der Vollkosten. Netto (Graf) und brutto (LWF) sind gemischt; die Spanne dient nur der Empfindlichkeit.",
-    "status": "spielannahme",
-    "belege": [
-      "vb-sm-zaun-graf",
-      "vb-sm-zaun-rueckbau-graf",
-      "vb-sm-zaun-scherenzaun-gesamt-by",
-      "vb-sm-zaun-kosten-gesamt-lwf"
-    ]
-  },
-  {
-    "id": "sa-einzelschutz-kosten",
-    "regel": "Einzelschutz je Pflanze = Material + Aufbau (vb-sm-huelle-aufbau, 1,62 €) + Abbau mit Transport und Entsorgung (vb-sm-huelle-abbau-entsorgung, 1,78 €). Material: Kunststoffhülle mit Stab (vb-sm-huelle-ventex-mit-stab, 3,29 €; zusammen 6,69 €, brutto 2016) oder Holzhülle (vb-sm-wuchshuelle-preis-holz-2021, 3,50 € netto 2021; zusammen 6,90 €). Spanne: Hülle gesetzt + Rückbau nach Graf (vb-sm-huelle-gesamt-graf + vb-sm-huelle-rueckbau-graf, 4,00 € netto 2020) bis Gesamtkosten mit fünf Jahren Unterhalt (vb-sm-wuchshilfe-kosten-gesamt-lwf, 12,50 € brutto 2022). Mit abbau: false ohne Abbau.",
-    "begruendung": "Stand 7 (22.12.2026). Der bisherige Satz (jagd-schutz-wuchshuelle-ohne-abbau, 2,77 €, Preisstand 2012, ohne Abbau) liegt laut Eintrag verfahren/zaun-und-einzelschutz.md am unteren Rand; der Eintrag schlägt 6–7 € mit Auf- und Abbau vor. Die drei Helfenstein-Kennzahlen ergeben 6,69 € und haben alle denselben Stand. Für die Holzhülle ist nur der Anschaffungspreis belegt; ob ein Stab enthalten ist, nennt die Kennzahl nicht (Annahme: ja). Abbau ist Standard, weil ausgediente Hüllen Abfall sind und PEFC das Entfernen verlangt; die Rückbauquote liegt in der Praxis unter 50 % (vb-sm-rueckbauquote-huellen-bw).",
-    "status": "spielannahme",
-    "belege": [
-      "vb-sm-huelle-ventex-mit-stab",
-      "vb-sm-huelle-aufbau",
-      "vb-sm-huelle-abbau-entsorgung",
-      "vb-sm-wuchshuelle-preis-holz-2021",
-      "vb-sm-huelle-gesamt-graf",
-      "vb-sm-huelle-rueckbau-graf",
-      "vb-sm-wuchshilfe-kosten-gesamt-lwf"
-    ]
-  },
-  {
-    "id": "sa-hordengatter-kosten",
-    "regel": "Hordengatter je lfm = vb-sm-hordengatter-fva (15 €/lfm, Stand 2021, Status Schätzung); Spanne vb-sm-hordengatter-kosten (5,35 €/lfm, Kalkulation 1998) bis 15 €/lfm. Kein Rückbau (Hordengatter aus Holz verrotten).",
-    "begruendung": "Stand 7 (22.12.2026): neue Maßnahme, damit die vorhandene Förderregel „hordengatter“ eine Kostenbuchung hat. Beide Werte sind laut Wissensbasis Schätzungen; der neuere wird genutzt, der ältere nur als Untergrenze.",
-    "status": "spielannahme",
-    "belege": [
-      "vb-sm-hordengatter-fva",
-      "vb-sm-hordengatter-kosten"
-    ]
-  },
-  {
-    "id": "sa-stockverkauf",
-    "regel": "Stockverkauf (Holz auf dem Stock, Selbstwerbung durch den Käufer): Der Käufer fällt, arbeitet auf und rückt; der Waldbesitzer hat keine Erntekosten. Erlös: mit Stockpreis von außen (stockpreis, €/Fm) verkaufte Menge × Stockpreis × Preisfaktor; sonst (seit der Verzahnung 22.12.2026) Erlös desselben Postens bei eigener Aufarbeitung × Verhältnis Selbstwerberholz zu selbst aufgearbeitetem Holz im Privatwald (nl-tbn-pw-stockpreis-verhaeltnis-2024 = 0,6; Prüfstein nl-tbn-pw-erloes-selbstwerber-2024 = 40,7 €/m³). Bis dahin einheitlich 47,9 €/m³ (wm-tbn-pw-gemischt-erloes-selbstwerber-2024). Der Marktzustand wird nicht angewandt; der Kostenbeitrag für den Holzverkauf nur, wenn provisionProzent angegeben ist.",
-    "begruendung": "Verzahnung 22.12.2026 nach dem Eintrag oekonomie/selbstwerbung-stockverkauf.md: Der Privatwald (Testbetriebsnetz, Betriebe ab 200 ha) erlöste 2024 für Selbstwerberholz 40,7 €/m³ gegenüber 68,3 €/m³ für selbst aufgearbeitetes Holz, also rund 60 %; über die Jahre 0,47–0,68, über die Baumartengruppen 0,49–0,68. Das Verhältnis überträgt Unterschiede nach Baumart und Sortiment aus der Sortierung, die der frühere Einheitswert der Gruppe „gemischt“ nicht kannte. Das Verhältnis ist eine eigene Rechnung aus belegten Werten (Status Schätzung); die Sortimente bei Selbstwerbung sind nicht ausgewiesen. Thüringer Stockpreise werden nicht veröffentlicht (Faktencheck FC-K06).",
-    "status": "spielannahme",
-    "belege": [
-      "wm-tbn-pw-gemischt-erloes-selbstwerber-2024",
-      "wm-tbn-pw-gemischt-stockverkauf-2024",
-      "pk-brennholz-th-buche-rm-2026",
-      "pk-brennholz-th-fichte-rm-2026",
-      "pk-brennholz-th-selbstwerbung-ersparnis"
-    ]
-  },
-  {
-    "id": "sa-foerderung-programmstand-2026",
-    "regel": "Programmstand der Förderung, soweit die Wissensbasis ihn nur im Text belegt: Waldumweltmaßnahmen nehmen ab wum_keine_erstantraege_ab keine Erstanträge an (laufende Verpflichtungen werden weiter ausgezahlt; Auszahlungsantrag mit dem Sammelantrag, Auszahlung im Dezember). Landesprogramm Extremwetter: nur Wiederbewaldung nach Kalamität, Waldbesitz bis lp_besitz_max_ha, gültig bis Ende lp_gueltig_bis, Fichte höchstens lp_fichte_max_prozent, Einzelschutz ab 1,80 m lp_einzelschutz_ab_180_eur je Stück, keine Antragsfristen, keine Doppelförderung mit der Richtlinie 2025. Richtlinie 2025: Antragsstichtage für A, D und E in den Jahren frl_stichtage_aufgehoben_jahre aufgehoben.",
-    "wert": {
-      "wum_keine_erstantraege_ab": 2026,
-      "lp_besitz_max_ha": 20,
-      "lp_gueltig_bis": 2027,
-      "lp_fichte_max_prozent": 30,
-      "lp_einzelschutz_ab_180_eur": 6.0,
-      "frl_stichtage_aufgehoben_jahre": [
-        2026
-      ],
-      "frl_stichtage_aufgehoben_gruppen": [
-        "A",
-        "D",
-        "E"
-      ]
-    },
-    "begruendung": "Stand 7 (22.12.2026). Werte aus den Einträgen oekonomie/foerderung-thueringen-und-bund.md (Landesprogramm Nr. 3.3, Nr. 11, Anlage 1; Offene Fragen: keine WUM-Erstanträge seit 2026) und betrieb/jahreslauf-arbeiten-und-fristen.md (Fristen der Verwaltung), Quellen tmil-2024-landesprogramm-extremwetter, thueringenforst-2026-forstfoerderung, tmil-2024-richtlinie-waldumweltmassnahmen. Für diese Größen gibt es keine Kennzahl; die Fördersätze des Landesprogramms stehen als Kennzahlen foerderung-th-lp-* bereit, nur der Satz für Einzelschutz ab 1,80 m fehlt dort. Ob das Landesprogramm 2025–2026 noch Mittel hatte, ist nicht belegt; das Spiel entscheidet über die Bewilligung. Die Aussage „seit 2026 keine Erstanträge für Waldumweltmaßnahmen“ stützt sich auf eine Quelle (Förderseite der Landesforstanstalt, Stand 2026) und ist in der Wissensbasis noch nicht gegengeprüft; mit wum_keine_erstantraege_ab = null gilt wieder die Richtlinie ohne diese Sperre.",
-    "status": "spielannahme",
-    "belege": [
-      "foerderung-th-lp-pflanzung",
-      "foerderung-th-lp-einzelschutz",
-      "foerderung-th-lp-bagatellgrenze",
-      "bvei-wum-th-bindung",
-      "kal-frist-foerderung-frl-forst-1",
-      "kal-frist-foerderung-wum-auszahlungsantrag"
-    ]
-  },
-  {
-    "id": "sa-kostenbloecke-auswahl",
-    "regel": "Die Kostenblöcke (kostenbloecke.js) sind eine Auswahl von Kennungen der Wissensbasis je Thema; geliefert werden nur Kennzahlen mit Status belegt oder schaetzung (Schätzungen gekennzeichnet), jeweils mit Preisstand (Bezugsjahr). Das Modul rechnet mit ihnen noch nicht.",
-    "begruendung": "Stand 7 (22.12.2026): Daten für spätere Spielmechaniken (Bauwerke, Versicherungen, Rechtsstreit, Jagd, Weidehaltung, Nebennutzungen) ohne Spieloberfläche. Die Auswahl folgt den Abschnitten „Bedeutung für die Simulation“ der Einträge; Werte mit Status offen oder umstritten bleiben draußen.",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-saatgut-ohne-preis",
-    "regel": "Saat einer Art ohne belegten Saatgutpreis (heute die Buche, die einzige Art mit belegtem Saaterfolg im Kern): Gebucht wird nur das Ausbringen über die Thüringer Förderpauschale je ha (sa-pauschale-als-kosten); das Saatgut fehlt in der Buchung, und der Jahresabschluss gibt einen Hinweis aus.",
-    "begruendung": "Verzahnung 22.12.2026. Saatgutpreise liegen nur für Traubeneiche, Bergahorn, Douglasie und Lärche vor (pk-saatgut-th-*); der Kern lässt Saat aber nur für Buche zu (sa-saat-arten, einziger Saatversuch der Wissensbasis). Eine erfundene Zahl für Bucheckern wäre schlechter als eine ausgewiesene Lücke; die Kosten der Buchensaat sind deshalb unterschätzt.",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-offenlandpflege-kosten",
-    "regel": "Pflege einer Offenfläche kostet Fläche × Kostensatz der Kennung, die das Geländemodul beim Pflegeverfahren führt (PFLEGEVERFAHREN[verfahren].kosten). EUR/ha gilt je Arbeitsgang (× Zahl der Arbeitsgänge, etwa Schnitte), EUR/(ha·a) je Jahr, EUR/m² × 10 000. Ohne Wahl nimmt das Betriebsmodul die erste flächenbezogene Kennung des Verfahrens. Andere Einheiten und negative Werte (Unterdeckung eines Tierhalters) werden abgewiesen. Erträge (Heu) und Agrarförderung werden nicht gebucht.",
-    "begruendung": "Verzahnung 22.12.2026. Das Geländemodul hat die Kostenkennungen je Verfahren gesammelt, rechnet sie aber bewusst nicht (Bericht Gelände, Kopplungen). Die Kennzahlen stammen aus Kalkulationen anderer Länder mit altem Preisstand (Niedersachsen 2014, Bayern 2010) und ebener Lage; der Preisstand wird mitgegeben, eine Indexierung fehlt. Heuerlös und KULAP-Förderung sind Agrarthemen ohne Buchungsweg im Forstbetrieb.",
-    "status": "spielannahme"
-  },
-  {
-    "id": "sa-guete-ohne-stammholzabsatz",
-    "wert": [
-      "C",
-      "D"
-    ],
-    "regel": "Stand 8. Ein nach Maß stammholztauglicher Abschnitt wird in der Güte, die ihm Güteanteile und Mängel zuweisen, nur dann als Stammholz verkauft, wenn es für diese Güte einen Preis gibt: einen Einzelpreis holzpreis-st-… im Parametersatz oder einen Verkauf der Güte in irgendeiner Stärkegruppe der Preistabelle der Artengruppe (wm-holzverkauf-st-<tabelle>). Gibt es für eine der Güten in `wert` (C, D) keinen, wird dieser Teil des Abschnitts Raumholz und durchläuft wie der nicht ausgebeutete Teil (sa-stammholzausbeute) nicht verwertetes Derbholz, Raumübermaß und die Aufteilung in Industrie- und Energieholz nach den Verkaufsmengen der Artengruppe. Nach dem Stand der Tabellen betrifft das nur die Artengruppe ALN (Preistabelle Birke) in den Güten C und D, also abgestuftes Schadholz (sa-schadholz-guete). Güte A ohne Preis (Fichte/Tanne, Buche, Birke) fällt nicht unter die Regel: Sie entsteht nicht, weil ihr Güteanteil dort 0 ist und Mängel nur abstufen; ein Aufruf von preis() mit ihr bleibt ein Fehler.",
-    "begruendung": "Lücke gefunden beim Verbinden der Module (22.12.2026): Schadholz der Kernart aln wird nach sa-schadholz-guete auf C oder D abgestuft (Käfer fortgeschritten C, Bruch eine Klasse tiefer, Dürre, Brand und Eschentriebsterben D). Die Birkentabelle kennt nur B; preis() brach ab und mit ihm der Jahresabschluss. Belegt ist: Der Landesforstbetrieb Sachsen-Anhalt hat 2022–2024 Birken-Stammholz nur in Güte B verkauft, C und D gar nicht, und Birke fast nur als Industrieholz (80 % der Menge) und Energieholz (20 %) abgesetzt; Stammholz liegt gerundet bei 0 % (wm-holzverkauf-st-birke, Tabelle S. 5). Nach RVR ist Güte D Holz, das gerade noch als Stammholz verwendbar ist; für Industrieholz kennt die RVR eigene Qualitäten (normal, fehlerhaft, krank) (Eintrag oekonomie/holzsortierung-rvr.md). Ein Preis für Birken-Stammholz der Güten C und D ist in der Wissensbasis nicht belegt; ihn zu schätzen (etwa aus Roterle C oder aus dem Abstand B zu C anderer Arten) hieße eine Zahl erfinden. Darum kein Stammholzpreis, sondern Absatz als Raumholz zu belegten Preisen derselben Tabelle (Industrieholz 46, Energieholz 55 €/Fm). Nicht belegt: dass Käufer in Thüringen Birken- oder Erlenstammholz der Güten C und D tatsächlich nicht abnehmen. Die Roterlentabelle derselben Quelle weist C-Verkäufe aus (58–69 €/Fm), D nicht; die Zuordnung ALN zur Birkentabelle ist selbst Spielannahme (sa-artzuordnung). Die Einstellung von sa-stammholzausbeute bleibt unberührt: Ungeschädigtes ALN-Holz hat 100 % Güte B und ist nicht betroffen.",
-    "status": "spielannahme",
-    "kennungen": [
-      "wm-holzverkauf-st-birke",
-      "wm-holzverkauf-st-roterle",
-      "sa-schadholz-guete",
-      "sa-artzuordnung",
-      "sa-stammholzausbeute"
-    ]
+  "regel": "Für den Marktzustand wird jedem Posten eine Sorte des Erzeugerpreisindex Staatsforsten zugeordnet (Stammholz B der Art bzw. der Artengruppe, Industrieholz Fichte/Kiefer/Buche, Brennholz Buche). Nadel-Energieholz folgt dem Index Industrieholz Fichte.",
+  "begruendung": "Der Index liegt je Sorte für 2015–2025 vor (holzpreisindex-*, pk-holzpreisindex-*). Douglasie, Lärche, Edel- und Weichlaubholz haben keine eigene Reihe; sie folgen der nächstverwandten Sorte. Für Nadel-Energieholz gibt es keine Reihe; Industrieholz Fichte ist das nächste Massensortiment.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-marktzustand-kalamitaetsjahr",
+  "wert": 2020,
+  "einheit": "Jahr des Erzeugerpreisindex",
+  "begruendung": "Marktstufe „kalamitaet“ = Preisniveau des Jahres 2020, des Tiefpunkts nach Sturm, Dürre und Käfer 2018–2020 (Fichte B 70,9, Industrieholz Fichte 49,9, Buche B 102,9; 2015 = 100). Im Verhältnis zum Preiszeitraum der Grundpreise (Mittel 2022–2024) ergibt das Fichten-Stammholz rund 0,68, Fichten-Industrieholz rund 0,48, Buchen-Stammholz rund 0,84. Ein Jahr mit anderem Marktdruck wird über marktzustand.jahr gewählt.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-harvester-preisanpassung",
+  "regel": "Die Harvester-/Forwarderkosten der Leistungstafel (Preisstand 2011, mit 20 % Unternehmergewinn) werden mit einem Faktor auf den Kostenstand 2023 gebracht. Untergrenze (Marktbeleg): Mitte der Verhältnisse des heutigen Dienstleistungssatzes eines Harvesters (wm-hf-dienstleistungssatz-harvester-2023) zum Satz 2011 (Maschinenkosten ve-hf-maschinenkosten-harvester + Lohnkosten des Harvesters wm-hf-lohnkosten-je-mas-2011), einmal mit, einmal ohne Unternehmergewinn (rund 1,00 und 1,20, Mitte 1,10; bis Stand 5 war das der Faktor selbst). Obergrenze: Kostenindex 2011 → 2023 bei gleicher Maschinenleistung, 1,32 (Feld wert.obergrenze_index_2011_2023). Gerechnet wird mit der Mitte beider Grenzen (rund 1,21). Derselbe Faktor gilt für den Forwarder.",
+  "begruendung": "Stand 6 (20.12.2026), nach dem Eintrag wissen/oekonomie/holzerntekosten-heute.md (Abschnitte Kurzfassung, Streitpunkte, Bedeutung für die Simulation): Für Harvester und Forwarder widersprechen sich die Belege. Ein Kostenindex mit konstanter Leistung (Lohn TV-Forst, Erzeugerpreise Maschinenbau, Kraftstoff) ergibt 2011 → 2023 rund 1,32; beobachtete Preise stiegen weniger: Der österreichische Verbandssatz 2023 (244 €/h) entspricht fast genau dem bayerischen Satz 2011 mit Gewinn, die Erntekosten des Thüringer Staatswalds 2014–2024 stiegen nur um 2 %, die österreichischer Großbetriebe um 19 %. Der Eintrag erklärt das mit gestiegener Maschinenleistung (nicht belegt) und empfiehlt den Faktor 1,10–1,32, Mitte 1,20 (Index als Obergrenze, Marktbelege als Untergrenze). Das Modul übernimmt diese Herleitung: Die Untergrenze rechnet es wie bisher aus den Kennzahlen (1,102), die Obergrenze 1,32 steht nur im Eintragstext (keine Kennzahl in wissen/zahlen/; der Index für die übrigen Verfahren liegt als hk-kostenindex-holzernte-* vor, für Harvester und Forwarder 2011 → 2023 nicht). Die Mitte (1,211) weicht von der gerundeten Angabe des Eintrags (1,20) um 0,9 % ab. Bis Stand 5 rechnete das Modul nur mit dem Marktbeleg (1,102); österreichischer Satz für Thüringen bleibt eine Übertragung. Ersetzen durch eine Kennzahl für den Index 2011 → 2023 der vollmechanisierten Ernte oder durch heutige deutsche Unternehmerpreise nach Stückmasse.",
+  "status": "spielannahme",
+  "belege": [
+   "wm-hf-dienstleistungssatz-harvester-2023",
+   "wm-hf-lohnkosten-je-mas-2011",
+   "ve-hf-maschinenkosten-harvester",
+   "ve-hf-unternehmerzuschlag",
+   "hk-hf-systemkosten-harvester-2011"
+  ],
+  "wert": {
+   "obergrenze_index_2011_2023": 1.32
   }
+ },
+ {
+  "id": "sa-harvester-geltungsbereich",
+  "regel": "Die Leistungstafel wird unter 0,13 Fm Stückvolumen log-log fortgesetzt. Wo die so gerechneten Harvesterkosten (mit Gewinn und Preisanpassung) über dem Satz für motormanuelles Schwachholz liegen (erntekosten-fva-motormanuell-schwachholz, mit dem Kostenindex hk-kostenindex-holzernte-motormanuell-2004-2023 auf 2023 gebracht), gilt dieser – auch innerhalb der Tafel: Verfahrenswahl nach Kosten. Über 1,2 Fm gilt das kombinierte Starkholzverfahren (motormanuelle Fällung, Aufarbeitung mit Harvester; erntekosten-fva-koenigsbronner-harvester, mit hk-kostenindex-holzernte-koenigsbronner-2007-2023 auf 2023 gebracht) statt des Randwerts.",
+  "begruendung": "Bisher galt außerhalb der Tafel der Randwert. Schwachholz: Die Tafelkosten steigen zur kleinsten Stückmasse steil (46,60 €/Fm bei 0,13 Fm, Preisstand 2011 ohne Gewinn; heute rund 63 €/Fm); die motormanuelle Ernte ist mit 55 €/Fm (FVA-Matrix) dort billiger und damit die belegte Obergrenze. Ein mit sinkender Stückmasse weiter steigender Satz für motormanuelles Schwachholz ist nicht belegt; deshalb bleibt der Satz unterhalb der Grenze konstant (fehlender Parameter). Sehr starkes Holz überschreitet die Aggregatgröße üblicher Harvester (Werke begrenzen den Stockdurchmesser oft auf 60 cm); dafür nennt die FVA-Matrix das Königsbronner Verfahren mit 14 €/Fm. An der Grenze 1,2 Fm springt der Satz von rund 12 auf 14 €/Fm; das ist hingenommen. Stand 5: Der FVA-Satz für motormanuelles Schwachholz hat den Kostenstand 2004 (Referenzstudie Forbrig 2004), der Satz des Königsbronner Verfahrens den Kostenstand 2007 (Heindl & Pausch 2007); beide werden mit sa-fva-kostenstand auf den Kostenstand 2023 der Harvesterkosten gebracht (rund 64 bzw. 16 €/Fm statt 55 bzw. 14 €/Fm). Die Grenze, unter der motormanuell billiger ist, rückt damit zu kleineren Stückmassen (rund 0,12 statt 0,15 Fm); der Sprung an der Grenze 1,2 Fm wird größer (rund 11,8 auf 15,9 €/Fm). Stand 6: Kostenstand jetzt über die belegten Kostenindizes (motormanuell 2004 → 2023 ×1,52, Königsbronner 2007 → 2023 ×1,46) statt sa-fva-kostenstand: Schwachholz 55 → 83,6 €/Fm, Königsbronner 14 → 20,4 €/Fm; Harvester mit Preisanpassung 1,21 statt 1,10. Der Sprung an der Grenze 1,2 Fm wächst auf rund 13,0 → 20,4 €/Fm.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-erntekosten-zuschlaege",
+  "wert": {
+   "bezugsentfernung_m": 150,
+   "klassen_hangneigung_prozent": {
+    "eben_bis": 10,
+    "hang_bis": 20
+   },
+   "hang_mehr_je_100m_prozent": 10,
+   "steil_mehr_je_100m_prozent": 20
+  },
+  "regel": "Hang: Liegt die Hangneigung über der oberen Grenze für Rückegassen (ve-fe-gassen-hangneigung-max), kommen beim Harvester die Mehrkosten des Hangvollernters gegenüber dem Harvester im Mittelblock (FVA: 21 €/Fm, Kostenstand 2008, − 15 €/Fm, Kostenstand 2016), beim motormanuellen Verfahren die Mehrkosten der Starkholzernte am Hang gegenüber dem Standardverfahren (FVA: 26 €/Fm, Kostenstand 2012, − 21 bzw. 20 €/Fm, Kostenstand 2004) hinzu; beide Werte jeder Differenz zuerst mit ihrem Kostenindex (hk-kostenindex-holzernte-*) auf 2023 gebracht. Rückeentfernung (Stand 6): Über der Bezugsentfernung der Leistungstafel (150 m) steigen die Rückekosten je 100 m um einen Anteil nach Geländeklasse: Hangneigung bis 10 % (eben) 4 % (Kennzahl hk-rueck-forwarder-mehrkosten-je-100m-ebene, Spanne 3,5–5 %), über 10 bis 20 % (befahrbarer Hang) 10 %, über 20 % (steil) 20 %. Der Rückeanteil an den Gesamtkosten kommt aus Maschinen- und Lohnkosten (Harvester 46,35, Tragschlepper 39,22 €/MAS) und Leistung der Tafel (rund 26–31 %).",
+  "begruendung": "Hangzuschlag: Differenzen der FVA-Bewertungsmatrix (Studien verschiedener Jahre), auf andere Stückmassen übertragen – eigene Vereinfachung. Rückeentfernung: Stand 6 nach dem Eintrag wissen/oekonomie/holzerntekosten-heute.md (Abschnitt Rückeentfernung, Vorschlag in „Bedeutung für die Simulation“): eben +4 % je 100 m aus den Leistungsfaktoren nach Lüthy 1997 (wiedergegeben bei Cremer 2008; Kennzahl hk-rueck-forwarder-mehrkosten-je-100m-ebene, Geltung befahrbares Gelände); steile Rückegassen (Österreich, im Mittel 22 % geneigt) +22 % Spielzeit je 100 m (hk-rueck-forwarder-mehrzeit-je-100m-steil-2007, laut Kennzahl Obergrenze für Hanglagen; Kosten steigen höchstens so stark wie die Zeit), der Eintrag schlägt „steil bis 20 %“ vor; „befahrbarer Hang 10 %“ steht nur im Eintragstext. Die Klassengrenzen 10 und 20 % Hangneigung sind eigene Wahl: Die Wissensbasis nennt keine Hangneigungsklassen für die Rückeleistung; 20 % ist so gewählt, dass die steilen Gassen der österreichischen Studie (Mittel 22 %) in die Klasse „steil“ fallen. Bis Stand 5 galten pauschal 10 % je 100 m (eigene Abschätzung ohne Beleg). Ohne Angabe der Entfernung kein Zuschlag.",
+  "status": "spielannahme",
+  "belege": [
+   "hk-rueck-forwarder-mehrkosten-je-100m-ebene",
+   "hk-rueck-forwarder-mehrzeit-je-100m-steil-2007",
+   "ve-fe-gassen-hangneigung-max",
+   "ve-fva-kosten-hangvollernter",
+   "erntekosten-fva-harvester-mittelblock",
+   "erntekosten-fva-starkholz-hang-motormanuell"
+  ]
+ },
+ {
+  "id": "sa-stellvertreter-hieb",
+  "wert": {
+   "bhdKlasse": 1,
+   "hoehenKlasse": 1
+  },
+  "regel": "Vor der Sortierung werden die entnommenen Bäume eines Hiebs zu Stellvertretern gebündelt: gleiche Art und Schadmerkmale, BHD-Klassen von 1 cm, Höhenklassen von 1 m; Stellvertreter mit stammzahlgewichtetem Mittel von BHD und Höhe und mittlerem Volumen (Derbholz bleibt exakt erhalten). Mit einzelbaum: true wird jeder Baum einzeln sortiert.",
+  "begruendung": "Laufzeit: Die Einzelbaumsortierung war der größte Einzelposten der Wirtschaft im Betriebsjahr. Gemessene Abweichung gegenüber der Einzelbaumrechnung: siehe Prüfbericht (Stand 2), Ziel unter 0,5 % bei Erlös, Erntekosten und Stammholzmenge. Klassenbreiten sind gewählt, nicht belegt; die Abweichung wird in den Prüfungen gemessen.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-nicht-verwertetes-derbholz",
+  "regel": "Von jedem gefällten Baum bleibt ein Teil des Derbholzes unverwertet im Bestand (nicht verwertetes Holz, NVD): ein fester Anteil des Holzes o. R. oberhalb des Stammholzes (Industrie- und Energieholz vor Raumübermaß), je Holzartengruppe nach wm-destatis-nvd-anteil-raumholz-*. Es zählt zum Ernteverlust (verlust.nvd); Stammholz bleibt unberührt. Zuordnung der Baumarten des Kerns zu den Gruppen in `wert`.",
+  "wert": {
+   "fichte": "fichte",
+   "tanne": "fichte",
+   "douglasie": "fichte",
+   "kiefer": "kiefer",
+   "laerche": "kiefer",
+   "buche": "buche",
+   "alh": "buche",
+   "aln": "buche",
+   "eiche": "eiche"
+  },
+  "begruendung": "Stand 2 verkaufte das gesamte Derbholz bis 7 cm. Die amtliche Einschlagsstatistik weist 2024/2025 nicht verwertetes Holz von rund 3 % (Kiefer/Lärche) bis knapp 10 % (Laubholz) des gesamten Einschlags aus, das sind 6 % (Kiefer/Lärche), 12 % (Fichte-Gruppe, Buche-Gruppe) und 14 % (Eiche) des Einschlags ohne Stammholz. Annahme: NVD stammt aus dem Industrie-/Energieholzteil (Zopfstücke, Kronenderbholz, Bruchstücke), nicht aus dem Stammholz; die Quelle sagt nicht, welcher Teil des Baums liegen bleibt. Ein fester Anteil am Raumholz statt am ganzen Baum verhindert, dass bei starken Bäumen mit wenig Kronenholz das ganze Raumholz verschwindet. Die Anteile enthalten Schadholzjahre und gelten bundesweit für alle Besitzarten.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-stammholzausbeute",
+  "regel": "Von jedem nach Maß stammholztauglichen Abschnitt (Mindestzopf, Mindestklasse, Laubholz bis Kronenansatz) wird nur der Anteil ausbeute_prozent[<gruppe>] als Stammholz verkauft; der Rest wird Raumholz und durchläuft wie das übrige Raumholz nicht verwertetes Derbholz, Raumübermaß und die Aufteilung in Industrie- und Energieholz. Der Anteil gilt gleich für alle Abschnitte eines Baums, alle Durchmesser und alle Schadursachen. Zuordnung der Baumarten des Kerns zu den Holzartengruppen der Einschlagsstatistik in `wert`. Ausbeute je Holzartengruppe in `ausbeute_prozent`.",
+  "wert": {
+   "fichte": "fichte",
+   "tanne": "fichte",
+   "douglasie": "fichte",
+   "kiefer": "kiefer",
+   "laerche": "kiefer",
+   "buche": "buche",
+   "alh": "buche",
+   "aln": "buche",
+   "eiche": "eiche"
+  },
+  "ausbeute_prozent": {
+   "fichte": 85.1,
+   "kiefer": 91.1,
+   "buche": 62.6,
+   "eiche": 100.0
+  },
+  "begruendung": "Stand 4. Mit der belegten Durchmesserverteilung der Thüringer Nutzung 2012–2022 (BWI-Probebäume) sortierte das Modul nach Maß 88 % (Fichte-Gruppe), 78 % (Kiefer/Lärche), 54 % (Buche-Gruppe) und 35 % (Eiche) Stammholz, die Thüringer Einschlagsstatistik derselben Jahre weist 75 / 69 / 35 / 34 % aus. Der Abstand liegt also nicht an zu starken Hiebsdurchmessern, sondern daran, dass nicht jeder maßgerechte Abschnitt als Stammholz verkauft wird (Güte, Fäule, Krümmung, Schadholz, Marktlage). Welche Abschnitte das sind, sagt keine frei zugängliche Quelle; belegt ist nur die Summe je Holzartengruppe. Daher: ein Anteil je Gruppe, gleich verteilt über die Abschnitte (Spielannahme), Höhe eingestellt an der Statistik (Kennzahlen wm-th-stammholzausbeute-*, eigene Rechnung). Die Güteanteile des verbleibenden Stammholzes bleiben die der Verkaufsmengen (sie beschreiben verkauftes Stammholz). Nicht belegt: Abhängigkeit vom Durchmesser, vom Schadholzanteil und von der Besitzart. Stand 5 (20.12.2026): Neu eingestellt, weil die Gegenprüfung die Einstellwerte der Kennzahlen wm-th-stammholzausbeute-* (84,2 / 87,4 / 61,3 / 96,6 %) gegenüber dem Modulstand als veraltet gekennzeichnet hat (das Modul traf damit an der verdichteten Verteilung nur 74,6 / 66,4 / 33,8 / 32,7 %). Die Kennzahlen werden nicht mehr gelesen; die Werte stehen hier. Einstellung jetzt an der verdichteten, im Repository vorliegenden Verteilung wm-bwi-th-nutzung-bhd-verteilung (Klassenmitten, ein Stellvertreterbaum je Klasse und Art, Bonität 28 m) statt an den 3.852 Einzelbäumen (nicht im Repository): Bisektion, auf eine Nachkommastelle gerundet. Ergebnis 85,1 / 91,1 / 62,6 / 100 % (Modell 75,3 / 69,0 / 34,5 / 33,75 % gegen Ziel 75,3 / 69,0 / 34,5 / 34,1 %). Eiche: Ziel nicht erreichbar; selbst wenn jeder maßgerechte Abschnitt Stammholz wird, liefert die Eichen-Aushaltung (Mindestklasse 3a, Kronenansatz mit Buchenkoeffizienten) nur 33,75 %; eine Ausbeute von 100 % ist kein Befund über die Eiche, sondern zeigt die Schwäche der Aushaltung (Toleranz der Prüfung ±5 Punkte eingehalten).",
+  "status": "spielannahme",
+  "quelle_einstellung": [
+   "wm-th-stammholzanteil-fichte-2013-2022",
+   "wm-th-stammholzanteil-kiefer-2013-2022",
+   "wm-th-stammholzanteil-buche-2013-2022",
+   "wm-th-stammholzanteil-eiche-2013-2022",
+   "wm-bwi-th-nutzung-bhd-verteilung"
+  ]
+ },
+ {
+  "id": "sa-pferd-kostenstand",
+  "wert": 39,
+  "einheit": "€/Efm (Pferd + motormanuelle Fällung + Forwarder, gesamt)",
+  "kostenstand": 2023,
+  "regel": "Das Gesamtverfahren mit Rückepferd kostet auf dem Kostenstand 2023 39 €/Efm (Spanne für Berichte: th-pferd-gesamtverfahren-runkel 36 €/Efm, Kostenstand 2022, bis th-pferd-mittelblock-brieger 62,21 €/Fm, Schwachholz im Mittelblock 2021).",
+  "begruendung": "Stand 6 (20.12.2026): Wert nur im Eintragstext wissen/oekonomie/holzerntekosten-heute.md („Rückepferd, Gesamtverfahren: 39 €/Efm (36 € von 2022, fortgeschrieben)“); wie fortgeschrieben wurde, nennt der Eintrag nicht, eine Kennzahl dafür gibt es nicht. Übernommen, damit alle Erntesätze des Moduls denselben Kostenstand 2023 haben; bis Stand 5 rechnete das Modul mit der Kennzahl th-pferd-gesamtverfahren-runkel (36 €/Efm, 2022). Ersetzen durch eine Kennzahl mit Herleitung.",
+  "status": "spielannahme",
+  "belege": [
+   "th-pferd-gesamtverfahren-runkel",
+   "th-pferd-mittelblock-brieger"
+  ]
+ },
+ {
+  "id": "sa-zaun-kosten",
+  "regel": "Wildschutzzaun (Rehwild, 1,60 m): Vollkosten je lfm = Bau (vb-sm-zaun-graf, 7 €/lfm) + Rückbau (vb-sm-zaun-rueckbau-graf, 3 €/lfm) = 10 €/lfm, netto, Stand 2020. Spanne für Empfindlichkeit: Untergrenze einfacher Scherenzaun mit Bau, Unterhalt und Abbau (vb-sm-zaun-scherenzaun-gesamt-by, 2.000 € für 1 ha = 400 lfm, also 5 €/lfm, Stand 2016), Obergrenze Gesamtkosten über fünf Jahre mit Unterhalt und Entsorgung (vb-sm-zaun-kosten-gesamt-lwf, 14,50 €/lfm brutto, Stand 11/2022). Standardmäßig werden Bau und Rückbau zusammen bei der Errichtung gebucht; mit abbauSpaeter: true nur der Bau, der Rückbau als eigene Maßnahme „zaunabbau“ (vb-sm-zaun-rueckbau-graf).",
+  "begruendung": "Stand 7 (22.12.2026). Der bisherige Satz (jagd-schutz-stuetzenzaun-je-ha, 4.080 €/ha, Preisstand 2012) liegt laut Eintrag verfahren/zaun-und-einzelschutz.md am unteren Rand der belegten Kosten; der Eintrag schlägt 10 €/lfm Vollkosten mit Spanne 5–14,50 €/lfm vor. 10 €/lfm sind die Summe der beiden Graf-Kennzahlen (Synopse der Länderförderung, netto 2020; die FVA nennt ebenfalls etwa 10 €/lfm). Rotwildsicherer Zaun (Verzahnung 22.12.2026) als eigene Stufe: Rehwildsatz × Kostenverhältnis Rot- zu Rehwildzaun (nl-zaun-rot-zu-reh-faktor 1,9, Spanne 1,4–2,5, Schätzung), also rund 19 €/lfm (14–25 €/lfm). Grundlagen des Verhältnisses sind auch deutsche Werte: Die Thüringer Förderpauschalen gelten ausdrücklich für Rotwild (7,70 gegen 5,40 €/lfm) und ForstBW nennt rund 15.000 €/ha gegen 6.000–10.000 €/ha (Status Schätzung). Thüringen verlangt, funktionslose Zäune zu beseitigen (§ 11 Abs. 4 ThürWaldG), daher ist der Rückbau Teil der Vollkosten. Netto (Graf) und brutto (LWF) sind gemischt; die Spanne dient nur der Empfindlichkeit.",
+  "status": "spielannahme",
+  "belege": [
+   "vb-sm-zaun-graf",
+   "vb-sm-zaun-rueckbau-graf",
+   "vb-sm-zaun-scherenzaun-gesamt-by",
+   "vb-sm-zaun-kosten-gesamt-lwf"
+  ]
+ },
+ {
+  "id": "sa-einzelschutz-kosten",
+  "regel": "Einzelschutz je Pflanze = Material + Aufbau (vb-sm-huelle-aufbau, 1,62 €) + Abbau mit Transport und Entsorgung (vb-sm-huelle-abbau-entsorgung, 1,78 €). Material: Kunststoffhülle mit Stab (vb-sm-huelle-ventex-mit-stab, 3,29 €; zusammen 6,69 €, brutto 2016) oder Holzhülle (vb-sm-wuchshuelle-preis-holz-2021, 3,50 € netto 2021; zusammen 6,90 €). Spanne: Hülle gesetzt + Rückbau nach Graf (vb-sm-huelle-gesamt-graf + vb-sm-huelle-rueckbau-graf, 4,00 € netto 2020) bis Gesamtkosten mit fünf Jahren Unterhalt (vb-sm-wuchshilfe-kosten-gesamt-lwf, 12,50 € brutto 2022). Mit abbau: false ohne Abbau.",
+  "begruendung": "Stand 7 (22.12.2026). Der bisherige Satz (jagd-schutz-wuchshuelle-ohne-abbau, 2,77 €, Preisstand 2012, ohne Abbau) liegt laut Eintrag verfahren/zaun-und-einzelschutz.md am unteren Rand; der Eintrag schlägt 6–7 € mit Auf- und Abbau vor. Die drei Helfenstein-Kennzahlen ergeben 6,69 € und haben alle denselben Stand. Für die Holzhülle ist nur der Anschaffungspreis belegt; ob ein Stab enthalten ist, nennt die Kennzahl nicht (Annahme: ja). Abbau ist Standard, weil ausgediente Hüllen Abfall sind und PEFC das Entfernen verlangt; die Rückbauquote liegt in der Praxis unter 50 % (vb-sm-rueckbauquote-huellen-bw).",
+  "status": "spielannahme",
+  "belege": [
+   "vb-sm-huelle-ventex-mit-stab",
+   "vb-sm-huelle-aufbau",
+   "vb-sm-huelle-abbau-entsorgung",
+   "vb-sm-wuchshuelle-preis-holz-2021",
+   "vb-sm-huelle-gesamt-graf",
+   "vb-sm-huelle-rueckbau-graf",
+   "vb-sm-wuchshilfe-kosten-gesamt-lwf"
+  ]
+ },
+ {
+  "id": "sa-hordengatter-kosten",
+  "regel": "Hordengatter je lfm = vb-sm-hordengatter-fva (15 €/lfm, Stand 2021, Status Schätzung); Spanne vb-sm-hordengatter-kosten (5,35 €/lfm, Kalkulation 1998) bis 15 €/lfm. Kein Rückbau (Hordengatter aus Holz verrotten).",
+  "begruendung": "Stand 7 (22.12.2026): neue Maßnahme, damit die vorhandene Förderregel „hordengatter“ eine Kostenbuchung hat. Beide Werte sind laut Wissensbasis Schätzungen; der neuere wird genutzt, der ältere nur als Untergrenze.",
+  "status": "spielannahme",
+  "belege": [
+   "vb-sm-hordengatter-fva",
+   "vb-sm-hordengatter-kosten"
+  ]
+ },
+ {
+  "id": "sa-stockverkauf",
+  "regel": "Stockverkauf (Holz auf dem Stock, Selbstwerbung durch den Käufer): Der Käufer fällt, arbeitet auf und rückt; der Waldbesitzer hat keine Erntekosten. Erlös: mit Stockpreis von außen (stockpreis, €/Fm) verkaufte Menge × Stockpreis × Preisfaktor; sonst (seit der Verzahnung 22.12.2026) Erlös desselben Postens bei eigener Aufarbeitung × Verhältnis Selbstwerberholz zu selbst aufgearbeitetem Holz im Privatwald (nl-tbn-pw-stockpreis-verhaeltnis-2024 = 0,6; Prüfstein nl-tbn-pw-erloes-selbstwerber-2024 = 40,7 €/m³). Bis dahin einheitlich 47,9 €/m³ (wm-tbn-pw-gemischt-erloes-selbstwerber-2024). Der Marktzustand wird nicht angewandt; der Kostenbeitrag für den Holzverkauf nur, wenn provisionProzent angegeben ist.",
+  "begruendung": "Verzahnung 22.12.2026 nach dem Eintrag oekonomie/selbstwerbung-stockverkauf.md: Der Privatwald (Testbetriebsnetz, Betriebe ab 200 ha) erlöste 2024 für Selbstwerberholz 40,7 €/m³ gegenüber 68,3 €/m³ für selbst aufgearbeitetes Holz, also rund 60 %; über die Jahre 0,47–0,68, über die Baumartengruppen 0,49–0,68. Das Verhältnis überträgt Unterschiede nach Baumart und Sortiment aus der Sortierung, die der frühere Einheitswert der Gruppe „gemischt“ nicht kannte. Das Verhältnis ist eine eigene Rechnung aus belegten Werten (Status Schätzung); die Sortimente bei Selbstwerbung sind nicht ausgewiesen. Thüringer Stockpreise werden nicht veröffentlicht (Faktencheck FC-K06).",
+  "status": "spielannahme",
+  "belege": [
+   "wm-tbn-pw-gemischt-erloes-selbstwerber-2024",
+   "wm-tbn-pw-gemischt-stockverkauf-2024",
+   "pk-brennholz-th-buche-rm-2026",
+   "pk-brennholz-th-fichte-rm-2026",
+   "pk-brennholz-th-selbstwerbung-ersparnis"
+  ]
+ },
+ {
+  "id": "sa-foerderung-programmstand-2026",
+  "regel": "Programmstand der Förderung, soweit die Wissensbasis ihn nur im Text belegt: Waldumweltmaßnahmen nehmen ab wum_keine_erstantraege_ab keine Erstanträge an (laufende Verpflichtungen werden weiter ausgezahlt; Auszahlungsantrag mit dem Sammelantrag, Auszahlung im Dezember). Landesprogramm Extremwetter: nur Wiederbewaldung nach Kalamität, Waldbesitz bis lp_besitz_max_ha, gültig bis Ende lp_gueltig_bis, Fichte höchstens lp_fichte_max_prozent, Einzelschutz ab 1,80 m lp_einzelschutz_ab_180_eur je Stück, keine Antragsfristen, keine Doppelförderung mit der Richtlinie 2025. Richtlinie 2025: Antragsstichtage für A, D und E in den Jahren frl_stichtage_aufgehoben_jahre aufgehoben.",
+  "wert": {
+   "wum_keine_erstantraege_ab": 2026,
+   "lp_besitz_max_ha": 20,
+   "lp_gueltig_bis": 2027,
+   "lp_fichte_max_prozent": 30,
+   "lp_einzelschutz_ab_180_eur": 6.0,
+   "frl_stichtage_aufgehoben_jahre": [
+    2026
+   ],
+   "frl_stichtage_aufgehoben_gruppen": [
+    "A",
+    "D",
+    "E"
+   ]
+  },
+  "begruendung": "Stand 7 (22.12.2026). Werte aus den Einträgen oekonomie/foerderung-thueringen-und-bund.md (Landesprogramm Nr. 3.3, Nr. 11, Anlage 1; Offene Fragen: keine WUM-Erstanträge seit 2026) und betrieb/jahreslauf-arbeiten-und-fristen.md (Fristen der Verwaltung), Quellen tmil-2024-landesprogramm-extremwetter, thueringenforst-2026-forstfoerderung, tmil-2024-richtlinie-waldumweltmassnahmen. Für diese Größen gibt es keine Kennzahl; die Fördersätze des Landesprogramms stehen als Kennzahlen foerderung-th-lp-* bereit, nur der Satz für Einzelschutz ab 1,80 m fehlt dort. Ob das Landesprogramm 2025–2026 noch Mittel hatte, ist nicht belegt; das Spiel entscheidet über die Bewilligung. Die Aussage „seit 2026 keine Erstanträge für Waldumweltmaßnahmen“ stützt sich auf eine Quelle (Förderseite der Landesforstanstalt, Stand 2026) und ist in der Wissensbasis noch nicht gegengeprüft; mit wum_keine_erstantraege_ab = null gilt wieder die Richtlinie ohne diese Sperre.",
+  "status": "spielannahme",
+  "belege": [
+   "foerderung-th-lp-pflanzung",
+   "foerderung-th-lp-einzelschutz",
+   "foerderung-th-lp-bagatellgrenze",
+   "bvei-wum-th-bindung",
+   "kal-frist-foerderung-frl-forst-1",
+   "kal-frist-foerderung-wum-auszahlungsantrag"
+  ]
+ },
+ {
+  "id": "sa-kostenbloecke-auswahl",
+  "regel": "Die Kostenblöcke (kostenbloecke.js) sind eine Auswahl von Kennungen der Wissensbasis je Thema; geliefert werden nur Kennzahlen mit Status belegt oder schaetzung (Schätzungen gekennzeichnet), jeweils mit Preisstand (Bezugsjahr). Das Modul rechnet mit ihnen noch nicht.",
+  "begruendung": "Stand 7 (22.12.2026): Daten für spätere Spielmechaniken (Bauwerke, Versicherungen, Rechtsstreit, Jagd, Weidehaltung, Nebennutzungen) ohne Spieloberfläche. Die Auswahl folgt den Abschnitten „Bedeutung für die Simulation“ der Einträge; Werte mit Status offen oder umstritten bleiben draußen.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-saatgut-ohne-preis",
+  "regel": "Saat einer Art ohne belegten Saatgutpreis (heute die Buche, die einzige Art mit belegtem Saaterfolg im Kern): Gebucht wird nur das Ausbringen über die Thüringer Förderpauschale je ha (sa-pauschale-als-kosten); das Saatgut fehlt in der Buchung, und der Jahresabschluss gibt einen Hinweis aus.",
+  "begruendung": "Verzahnung 22.12.2026. Saatgutpreise liegen nur für Traubeneiche, Bergahorn, Douglasie und Lärche vor (pk-saatgut-th-*); der Kern lässt Saat aber nur für Buche zu (sa-saat-arten, einziger Saatversuch der Wissensbasis). Eine erfundene Zahl für Bucheckern wäre schlechter als eine ausgewiesene Lücke; die Kosten der Buchensaat sind deshalb unterschätzt.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-offenlandpflege-kosten",
+  "regel": "Pflege einer Offenfläche kostet Fläche × Kostensatz der Kennung, die das Geländemodul beim Pflegeverfahren führt (PFLEGEVERFAHREN[verfahren].kosten). EUR/ha gilt je Arbeitsgang (× Zahl der Arbeitsgänge, etwa Schnitte), EUR/(ha·a) je Jahr, EUR/m² × 10 000. Ohne Wahl nimmt das Betriebsmodul die erste flächenbezogene Kennung des Verfahrens. Andere Einheiten und negative Werte (Unterdeckung eines Tierhalters) werden abgewiesen. Erträge (Heu) und Agrarförderung werden nicht gebucht.",
+  "begruendung": "Verzahnung 22.12.2026. Das Geländemodul hat die Kostenkennungen je Verfahren gesammelt, rechnet sie aber bewusst nicht (Bericht Gelände, Kopplungen). Die Kennzahlen stammen aus Kalkulationen anderer Länder mit altem Preisstand (Niedersachsen 2014, Bayern 2010) und ebener Lage; der Preisstand wird mitgegeben, eine Indexierung fehlt. Heuerlös und KULAP-Förderung sind Agrarthemen ohne Buchungsweg im Forstbetrieb.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-guete-ohne-stammholzabsatz",
+  "wert": [
+   "C",
+   "D"
+  ],
+  "regel": "Stand 8. Ein nach Maß stammholztauglicher Abschnitt wird in der Güte, die ihm Güteanteile und Mängel zuweisen, nur dann als Stammholz verkauft, wenn es für diese Güte einen Preis gibt: einen Einzelpreis holzpreis-st-… im Parametersatz oder einen Verkauf der Güte in irgendeiner Stärkegruppe der Preistabelle der Artengruppe (wm-holzverkauf-st-<tabelle>). Gibt es für eine der Güten in `wert` (C, D) keinen, wird dieser Teil des Abschnitts Raumholz und durchläuft wie der nicht ausgebeutete Teil (sa-stammholzausbeute) nicht verwertetes Derbholz, Raumübermaß und die Aufteilung in Industrie- und Energieholz nach den Verkaufsmengen der Artengruppe. Nach dem Stand der Tabellen betrifft das nur die Artengruppe ALN (Preistabelle Birke) in den Güten C und D, also abgestuftes Schadholz (sa-schadholz-guete). Güte A ohne Preis (Fichte/Tanne, Buche, Birke) fällt nicht unter die Regel: Sie entsteht nicht, weil ihr Güteanteil dort 0 ist und Mängel nur abstufen; ein Aufruf von preis() mit ihr bleibt ein Fehler.",
+  "begruendung": "Lücke gefunden beim Verbinden der Module (22.12.2026): Schadholz der Kernart aln wird nach sa-schadholz-guete auf C oder D abgestuft (Käfer fortgeschritten C, Bruch eine Klasse tiefer, Dürre, Brand und Eschentriebsterben D). Die Birkentabelle kennt nur B; preis() brach ab und mit ihm der Jahresabschluss. Belegt ist: Der Landesforstbetrieb Sachsen-Anhalt hat 2022–2024 Birken-Stammholz nur in Güte B verkauft, C und D gar nicht, und Birke fast nur als Industrieholz (80 % der Menge) und Energieholz (20 %) abgesetzt; Stammholz liegt gerundet bei 0 % (wm-holzverkauf-st-birke, Tabelle S. 5). Nach RVR ist Güte D Holz, das gerade noch als Stammholz verwendbar ist; für Industrieholz kennt die RVR eigene Qualitäten (normal, fehlerhaft, krank) (Eintrag oekonomie/holzsortierung-rvr.md). Ein Preis für Birken-Stammholz der Güten C und D ist in der Wissensbasis nicht belegt; ihn zu schätzen (etwa aus Roterle C oder aus dem Abstand B zu C anderer Arten) hieße eine Zahl erfinden. Darum kein Stammholzpreis, sondern Absatz als Raumholz zu belegten Preisen derselben Tabelle (Industrieholz 46, Energieholz 55 €/Fm). Nicht belegt: dass Käufer in Thüringen Birken- oder Erlenstammholz der Güten C und D tatsächlich nicht abnehmen. Die Roterlentabelle derselben Quelle weist C-Verkäufe aus (58–69 €/Fm), D nicht; die Zuordnung ALN zur Birkentabelle ist selbst Spielannahme (sa-artzuordnung). Die Einstellung von sa-stammholzausbeute bleibt unberührt: Ungeschädigtes ALN-Holz hat 100 % Güte B und ist nicht betroffen.",
+  "status": "spielannahme",
+  "kennungen": [
+   "wm-holzverkauf-st-birke",
+   "wm-holzverkauf-st-roterle",
+   "sa-schadholz-guete",
+   "sa-artzuordnung",
+   "sa-stammholzausbeute"
+  ]
+ },
+ {
+  "id": "sa-jagdkosten-bock-spanne",
+  "regel": "Stand 9. Kaufpreis eines Drückjagdbocks: Satz ist die Mitte der jüngeren Kennzahl ja-bj-drueckjagdbock-preis (100–120 €, Preisstand 2023, ohne Aufstellen), die Spanne reicht über beide Kennzahlen, also bis zur Obergrenze von go-bock-kaufpreis (100–150 €, Preisstand 2017).",
+  "begruendung": "Zwei Praxisangaben für dieselbe Größe mit überlappenden Spannen und verschiedenem Preisstand. Die jüngere (Praxisbericht einer kommunalen Regiejagd und Pottensteiner Modell, Eintrag bewegungsjagd-organisation-und-zahlen.md) liegt näher am heutigen Preis; die ältere (Eintrag gesellschaftsjagd-ablauf-und-organisation.md) zeigt, dass auch 150 € vorkommen. Die Wahl der Mitte und die Vereinigung der Spannen sind Rechenregeln, keine Messung; beide Kennzahlen sind Schätzungen.",
+  "status": "spielannahme",
+  "kennungen": [
+   "ja-bj-drueckjagdbock-preis",
+   "go-bock-kaufpreis"
+  ]
+ },
+ {
+  "id": "sa-jagdkosten-beitraege-durchlaufend",
+  "regel": "Stand 9. Teilnehmerbeiträge der Schützen (Bewegungsjagd jv-drueckjagd-teilnehmerbeitrag-nrw 20 € für Verpflegung und Hundegeld; Niederwild-Treibjagd tn-teilnehmerbeitrag 10 € für Mittag- und Treiberessen) werden als durchlaufende Posten ausgewiesen, nicht als Einnahme gebucht. Schützengeld oder Standgeld als echte Einnahme gibt es nur, wenn der Spieler einen Betrag je Schütze festsetzt; geprüft wird er gegen die belegte Spanne 20 € (ja-bj-schuetzengeld-thueringenforst-2013) bis 230 € (ja-bj-teilnahme-hessenforst-hochwild).",
+  "begruendung": "Die Beiträge decken laut Anmerkung der Kennzahlen Verpflegung (und Hundegeld), deren Kosten selbst nicht belegt sind. Bucht man nur den Beitrag als Einnahme, entsteht ein Gewinn, den es nicht gibt; bucht man beides, braucht man eine erfundene Verpflegungsrechnung. Ein Schützengeld ist eine Preisentscheidung des Ausrichters (belegt sind Beispiele von 20 bis 230 €), kein Naturwert; deshalb setzt es der Spieler.",
+  "status": "spielannahme",
+  "kennungen": [
+   "jv-drueckjagd-teilnehmerbeitrag-nrw",
+   "tn-teilnehmerbeitrag",
+   "ja-bj-schuetzengeld-thueringenforst-2013",
+   "ja-bj-teilnahme-hessenforst-hochwild"
+  ]
+ },
+ {
+  "id": "sa-jagdkosten-kirrung-tage",
+  "wert": 365,
+  "regel": "Stand 9. Futterkosten einer Kirrung für einen Teil des Jahres = Jahreswert re-kirr-futterkosten-jahr-th-max × Tage / 365.",
+  "begruendung": "Die Kennzahl ist aus 365 kg je Jahr gerechnet, also aus der Tageshöchstmenge von 1 kg Getreide (§ 15 ThJGAVO) an jedem Tag; der Anteil der Tage gibt deshalb denselben Rechenweg für kürzere Zeiträume. Die Kennzahl ist eine Obergrenze (volle Tageshöchstmenge, Erzeugerpreis ohne Handelsspanne).",
+  "status": "spielannahme",
+  "kennungen": [
+   "re-kirr-futterkosten-jahr-th-max"
+  ]
+ }
 ]

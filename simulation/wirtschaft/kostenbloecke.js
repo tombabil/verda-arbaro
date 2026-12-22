@@ -32,7 +32,7 @@ export const KOSTENBLOECKE = {
   },
   jagd: {
     titel: 'Jagdkosten und -erlöse (Bewegungsjagd, Jagdschein, Entgelte, Wildkammer, Aufwand je Stück)',
-    eintrag: 'wissen/wild-jagd/jagdaufwand-und-erfolg.md, bewegungsjagd-organisation-und-zahlen.md, jaeger-zahl-kosten-zeitbudget.md',
+    eintrag: 'wissen/wild-jagd/jagdaufwand-und-erfolg.md, bewegungsjagd-organisation-und-zahlen.md, jaeger-zahl-kosten-zeitbudget.md, jagdhunde.md, kirrung-fuetterung-luderplatz.md; wissen/verfahren/gesellschaftsjagd-ablauf-und-organisation.md, treibjagd-niederwild.md',
     praefixe: ['ja-bj-', 'jv-ansitz-'],
     kennungen: [
       'ja-aufwand-ansitze-je-stueck-regie-rlp',
@@ -44,6 +44,8 @@ export const KOSTENBLOECKE = {
       'bvei-jagderlaubnis-mv-landeswald', 'bvei-jagdpacht-mv-landeswald',
       'ja-wildkammer-versorgungskosten', 'ja-wildkammer-mobile-kuehlzelle',
       'wa-muffel-trophaeenpreis-landesforst-2013', 'wa-muffel-premiumjagd-erlegung-iib-2013', 'wa-muffel-premiumjagd-erlegung-i-2013',
+      // Stand 9: Kirrfutter, Stöberhunde, Drückjagdbock (Zweitwert), Teilnehmerbeitrag Niederwild-Treibjagd
+      're-kirr-futterkosten-jahr-th-max', 'jv-hund-meute-tagessatz', 'go-bock-kaufpreis', 'tn-teilnehmerbeitrag',
     ],
   },
   weidepflege: {

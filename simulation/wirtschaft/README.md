@@ -26,6 +26,7 @@ Prüfungen: `node --test simulation/wirtschaft/test/` (Ergebnisse und Bewertung 
 | `foerderung.js` | Förderregeln Thüringen (Richtlinie 2025, Landesprogramm Extremwetter), KWM, Waldumwelt; Antragspflicht, Bedingungen, Fristen, Bagatellgrenze; Fristenauskunft |
 | `betrieb.js` | Hiebsauswertung (Absatzweg aufgearbeitet oder Stockverkauf), Jahresabschluss, Deckungsbeitrag je Bestand, Kasse, Vermögensübersicht |
 | `kostenbloecke.js` | belegte Kosten und Erlöse für spätere Mechaniken (Bauwerke, Versicherungen, Rechtsstreit, Jagd, Weidehaltung, Nebennutzungen), nur Daten |
+| `jagdkosten.js` | Kosten jagdlicher Vorgänge (Stand 9): Ansitzeinrichtungen je Bauart, Kirrfutter, Gesellschaftsjagd (Hundegeld, Drückjagdböcke, Schützengeld), Niederwild-Treibjagd; keine Buchung im Jahresabschluss |
 | `FEHLENDE-PARAMETER.md` | genutzte Kennzahlen außerhalb des Parametersatzes und unbelegte Größen |
 | `LIZENZEN-DRITTER.md` | Fremdcode (keiner) und Lizenzlage der übernommenen Tabellen |
 
@@ -258,8 +259,25 @@ Jahresabschluss: je Block die Kennzahlen mit Status belegt oder Schätzung (Feld
 Einheit, Preisstand (Bezugsjahr), Geltung und Quelle; Kennzahlen mit anderem Status stehen unter `ausgelassen`.
 Blöcke: `bauwerke` (`bw-*`, Ansitz, Wildkammer), `versicherungen` (`rn-kosten-vsdw-*`, FBG-Gruppentarife, `vr-waldbrand-*`),
 `rechtsstreit` (`vr-gkg-*`, `vr-rvg-*`, `vr-prozesskosten-*`, `vr-jagd-rechtsschutz-*`), `jagd` (`ja-bj-*`, `jv-ansitz-*`,
-Jagdschein, Entgelte, Hundegeld, Wildkammer, Muffelwild-Trophäen), `weidepflege` (`wt-pk-*`), `nebennutzungen`
-(`nn-wb-*`, `nn-saat-*`). Auswahl: `sa-kostenbloecke-auswahl`.
+Jagdschein, Entgelte, Hundegeld, Wildkammer, Muffelwild-Trophäen; Stand 9 dazu Kirrfutter `re-kirr-futterkosten-jahr-th-max`,
+Meutetagessatz `jv-hund-meute-tagessatz`, Drückjagdbock `go-bock-kaufpreis`, Teilnehmerbeitrag Niederwild `tn-teilnehmerbeitrag`),
+`weidepflege` (`wt-pk-*`), `nebennutzungen` (`nn-wb-*`, `nn-saat-*`). Auswahl: `sa-kostenbloecke-auswahl`.
+
+**Jagdkosten** (Stand 9, `jagdkosten(zahlen, vorgang)`). Rechnet einen jagdlichen Vorgang aus den Kennzahlen, gibt
+`{ art, betrag, spanne, posten, einnahmen, durchlaufend, vergleich, nutzungsdauer?, kennungen, schaetzung, hinweise }`
+zurück und bucht nichts (der Jahresabschluss kennt die Vorgänge nicht; das Spiel bucht sie selbst). Jeder Posten nennt
+Kennung, Status, Preisstand und Spanne.
+
+| Vorgang | Eingaben | Posten (Kennungen) |
+|---|---|---|
+| `einrichtung` | `typ`, `stueck` (1) | `kombisitz` Material Eigenbau (`re-ansitz-kombisitz-material`); `kanzel` Kauf (`bw-kanzel-faustpreis`); `kanzel_holz`, `kanzel_stahl` Herstellerpreis mit Nutzungsdauer (`bw-kanzel-holz-*`, `bw-kanzel-stahl-*`); `kanzel_fahrbar` (`bw-kanzel-fahrbar-preis`); `offener_sitz`, `leiter` (`bw-offener-sitz-faustpreis`, `bw-leiter-faustpreis`); `drueckjagdbock` Kauf (`ja-bj-drueckjagdbock-preis`, Spanne über `go-bock-kaufpreis`, `sa-jagdkosten-bock-spanne`); `drueckjagdbock_eigenbau` (`bw-drueckjagdbock-eigenbau-material`) |
+| `kirrung` | `anzahl`, `tage` (365) | Futter höchstens 1 kg/Tag (`re-kirr-futterkosten-jahr-th-max`, Obergrenze), anteilig nach Tagen (`sa-jagdkosten-kirrung-tage`) |
+| `gesellschaftsjagd` | `hunde`, `boeckeKauf`, `boeckeEigenbau`, `schuetzen`, `schuetzengeld?` | Hundegeld je Hund (`jv-hund-meute-tagessatz`), Böcke wie oben; Einnahme Schützengeld nur bei Eingabe (Hinweis außerhalb der belegten Spanne `ja-bj-schuetzengeld-thueringenforst-2013`, `ja-bj-teilnahme-hessenforst-hochwild`); durchlaufend Teilnehmerbeitrag (`jv-drueckjagd-teilnehmerbeitrag-nrw`); Vergleich Kosten je Jagd (`ja-bj-kosten-je-jagd-offenburg`) |
+| `treibjagd_niederwild` | `schuetzen` | durchlaufend Teilnehmerbeitrag (`tn-teilnehmerbeitrag`); eigene Kosten nicht belegt |
+
+Beiträge der Gäste sind durchlaufend (`sa-jagdkosten-beitraege-durchlaufend`): Sie decken Verpflegung und Ähnliches, die
+nicht beziffert sind, und erscheinen weder als Kosten noch als Einnahme. Unbekannter Typ, negative Mengen oder
+eine Kennzahl ohne Status belegt/Schätzung werfen einen Fehler.
 
 **Jahresabschluss** (`jahresabschluss`). Alle Vorgänge werden Buchungen (Einnahme/Ausgabe, Gruppe, Bestand,
 Kennungen). Einnahmen: Holz, Förderung, sonstige. Ausgaben: Holzernte, Vermarktung, Kultur, Schutz, Pflege,
@@ -313,7 +331,8 @@ Rückeentfernung (Stand 6: Geländeklassen), Stellvertreter-Bündelung, Laub-Sta
 Energieholzanteil aus Verkaufsmengen, Artenzuordnung, Verfahrenswahl, Schwachholzgrenze motormanuell, Stückmasse
 in Vfm, Harvester-Preisstand 2011, Pflanzkosten aus sächsischen Festbeträgen, Förderpauschale als Kosten, Zaun auf
 quadratischer Fläche, Zaun-, Einzelschutz- und Hordengatterkosten (Stand 7), Stockverkauf (Stand 7), Programmstand der
-Förderung 2026 (Stand 7), Auswahl der Kostenblöcke (Stand 7), Eigenlohn als Lohnsatz, Ersatz-Wegedichte, SVLFG über 5 ha, FBG-Beitrag Vogtland,
+Förderung 2026 (Stand 7), Auswahl der Kostenblöcke (Stand 7), Spanne des Drückjagdbocks, durchlaufende Beiträge und
+Kirrfutter nach Tagen (Stand 9), Eigenlohn als Lohnsatz, Ersatz-Wegedichte, SVLFG über 5 ha, FBG-Beitrag Vogtland,
 vereinfachter Abtriebswert.
 
 ## Grenzen

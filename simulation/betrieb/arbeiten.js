@@ -7,6 +7,7 @@
 // und die dort genannten Verfahrenseinträge. Was die Wissensbasis nicht belegt, steht als `fehlt` mit Begründung.
 
 import { wertVon, spanneVon, herkunft, kennzahl, spielannahme } from './kalenderdaten.js';
+import { gesellschaftsjagdStrecke } from '../wild/index.js';
 
 /**
  * Fenster: { zeile, bindung, beginnAbStufe?, wenn? }
@@ -18,7 +19,8 @@ import { wertVon, spanneVon, herkunft, kennzahl, spielannahme } from './kalender
  * natur: Basiskennungen von Naturzeilen; liegt der Tag in deren Spanne (Extremjahre), gibt es einen Hinweis.
  * sperren: Schlüssel der Sperrregeln in kalender.js.
  * wetter: Wettergruppen aus arbeitswetter.js.
- * leistung: { typ, einheit, varianten: { name: kennung }, standard?, bezug? } oder { fehlt: Text }.
+ * leistung: { typ, einheit, varianten: { name: kennung }, standard?, bezug?, hinweise?: { variante: Text } } oder { fehlt: Text }.
+ *   typ 'aufwand_wildmodul' (Bewegungsjagd): Stunden aus gesellschaftsjagdStrecke(...).aufwand des Wildmoduls.
  */
 export const ARBEITEN = {
   holzernte_motormanuell: {
@@ -246,7 +248,7 @@ export const ARBEITEN = {
     fenster: [],
     sperren: ['notzeit', 'setzzeit'],
     wetter: ['alle', 'jagd'],
-    leistung: { fehlt: 'Stunden je erlegtem Stück siehe Wildmodul; nach Tageszeit und Wetter nicht belegt.' },
+    leistung: { fehlt: 'Die Dauer eines Ansitzes oder Pirschgangs legt der Jäger fest (Bezugsdauer im Wildmodul); Stunden je erlegtem Stück nach Tageszeit und Wetter sind nicht belegt. Kontrolle der Sitze: ansitzeinrichtung_kontrolle; Bau: ansitzeinrichtung_bau.' },
   },
   bewegungsjagd: {
     name: 'Bewegungsjagd',
@@ -255,7 +257,50 @@ export const ARBEITEN = {
     fenster: [{ zeile: 'kal-arbeit-drueckjagdsaison', bindung: 'empfehlung' }],
     sperren: ['notzeit', 'setzzeit', 'horst'],
     wetter: ['alle', 'gesellschaftsjagd'],
-    leistung: { fehlt: 'Zeitbedarf siehe Wildmodul.' },
+    // 22.12.2026: Zeitbedarf aus dem Wildmodul (sa-gj-aufwand dort): Vorbereitung der Jagdleitung, Standkontrolle je Stand,
+    // Anstellen und Jagdzeit aller Teilnehmer; ohne Anfahrt, Bergen, Aufbrechen und Nachsuche
+    leistung: {
+      typ: 'aufwand_wildmodul', einheit: 'Stände',
+      kennungen: ['ja-bj-vorbereitung-jagdleitung', 'ja-bj-standkontrolle-je-stand', 'go-anstellen-dauer'],
+      zusatz: 'in Personenstunden aller Teilnehmer, mit Vorbereitung der Jagdleitung; ohne Anfahrt, Bergen, Aufbrechen und Nachsuche',
+    },
+  },
+  // 22.12.2026: Ansitz- und Drückjagdeinrichtungen (Eintrag wild-jagd/reviereinrichtungen-ansitz.md)
+  ansitzeinrichtung_bau: {
+    name: 'Ansitzeinrichtung bauen oder aufstellen',
+    fenster: [],
+    sperren: ['horst', 'brutzeit'],
+    wetter: ['alle'],
+    leistung: {
+      typ: 'stunden_je_menge', einheit: 'Stück', standard: 'kanzel',
+      varianten: {
+        kanzel: 're-ansitz-kanzel-bauzeit',
+        kombisitz: 're-ansitz-kombisitz-arbeitszeit',
+        kanzel_montage: 'bw-kanzel-montage',
+      },
+      hinweise: {
+        kanzel: 'Neue Kanzel mit drei Helfern (Planungsbeispiel); ob die Stunden je Person oder für die Gruppe gelten, sagt die Quelle nicht.',
+        kombisitz: 'Eigenbau eines 4-m-Kombisitzes (Praxiserfahrung eines Reviers).',
+        kanzel_montage: 'Aufbau einer gekauften Fertigkanzel oder eines Bausatzes mit zwei bis drei Personen (Praxisbericht).',
+      },
+    },
+  },
+  ansitzeinrichtung_kontrolle: {
+    name: 'Ansitzeinrichtungen auf Verkehrssicherheit prüfen (jährlich)',
+    fenster: [],
+    sperren: [],
+    wetter: ['alle'],
+    leistung: { typ: 'minuten_je_menge', einheit: 'Sitze', varianten: { standard: 're-ansitz-kontrolle-zeit' }, standard: 'standard', zusatz: 'ohne Anfahrt' },
+  },
+  drueckjagdstand_vorbereitung: {
+    name: 'Drückjagdstände kontrollieren und vorbereiten',
+    fenster: [{ zeile: 'kal-arbeit-drueckjagdsaison', bindung: 'empfehlung' }],
+    sperren: ['horst'],
+    wetter: ['alle'],
+    leistung: {
+      typ: 'minuten_je_menge', einheit: 'Stände', standard: 'standard',
+      varianten: { standard: 're-ansitz-drueckjagdstand-vorbereitung', jagdablauf: 'ja-bj-standkontrolle-je-stand' },
+    },
   },
   fuetterung_rotwild: {
     name: 'Rotwild füttern (Einstandsgebiet, mit Zustimmung)',
@@ -361,7 +406,20 @@ export function dauerArbeit(arbeit, menge, hoehenstufe, o = {}) {
 
   let stunden;
   let spanne;
-  if (L.typ === 'stueckvolumen') {
+  if (L.typ === 'aufwand_wildmodul') {
+    // Bewegungsjagd: menge = besetzte Stände (Schützen); Aufwand aus dem Wildmodul oder fertig übergeben (o.aufwand)
+    let au = o.aufwand;
+    if (!au) {
+      if (!(o.flaeche_ha > 0)) throw new Error(`Kalender: ${arbeit} braucht die Treibfläche (flaeche_ha) oder den Aufwand aus dem Wildmodul (aufwand)`);
+      au = gesellschaftsjagdStrecke({ flaeche_ha: o.flaeche_ha, dichte: {}, schuetzen: menge, treiber: o.treiber, hundefuehrer: o.hundefuehrer, dauer: o.dauer }).aufwand;
+    }
+    if (!(au.stunden >= 0)) throw new Error(`Kalender: Aufwand der ${arbeit} ohne Stunden`);
+    stunden = au.stunden;
+    spanne = [stunden, stunden];
+    r.aufwand = au;
+    r.kennungen.push(...(au.kennungen ?? L.kennungen));
+    r.hinweise.push(`Zeitbedarf ${L.zusatz}.`, 'Spanne nicht belegt (Planwerte, Schätzung).');
+  } else if (L.typ === 'stueckvolumen') {
     if (!(o.stueckvolumen > 0)) throw new Error(`Kalender: ${arbeit} braucht das Stückvolumen (Fm)`);
     const l = leistungNachStueckvolumen(L.reihe, o.stueckvolumen);
     stunden = menge / l.leistung;
@@ -375,6 +433,7 @@ export function dauerArbeit(arbeit, menge, hoehenstufe, o = {}) {
     if (!id) throw new Error(`Kalender: unbekannte Variante ${variante} für ${arbeit} (${Object.keys(L.varianten).join(', ')})`);
     r.variante = variante;
     if (o.variante === undefined) r.hinweise.push(`Standardvariante ${variante}.`);
+    if (L.hinweise?.[variante]) r.hinweise.push(L.hinweise[variante]);
     r.kennungen.push(id);
     const w = wertVon(id);
     const [lo, hi] = spanneVon(id);
@@ -415,6 +474,7 @@ export function dauerArbeit(arbeit, menge, hoehenstufe, o = {}) {
   } else {
     r.hinweise.push('Tage nur mit stundenJeTag (Arbeitsstunden je Tag sind nicht belegt).');
   }
-  r.herkunft = r.kennungen.map(herkunft);
+  // Spielannahmen des Wildmoduls (sa-gj-…) stehen nicht in annahmen.json dieses Moduls
+  r.herkunft = r.kennungen.map((k) => (L.typ === 'aufwand_wildmodul' && k.startsWith('sa-') ? { kennung: k, status: 'spielannahme', quelle: 'annahmen.json (Wildmodul)' } : herkunft(k)));
   return r;
 }

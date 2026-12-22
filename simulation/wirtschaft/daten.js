@@ -41,6 +41,9 @@ import wasserLandschaft from '../../wissen/zahlen/wasser-landschaft.json' with {
 import gewaesserStill from '../../wissen/zahlen/gewaesser-still.json' with { type: 'json' };
 // Verzahnung 22.12.2026: Nachtrag Ökonomie (Stockpreis Privatwald, Rotwildzaun, Seilkran, Pferd; Präfix nl-)
 import nachtragOekonomie from '../../wissen/zahlen/nachtrag-oekonomie-luecken.json' with { type: 'json' };
+// Stand 9: Jagdkosten (Drückjagdbock go-bock-kaufpreis, Teilnehmerbeitrag Niederwildjagd tn-teilnehmerbeitrag; jagdkosten.js)
+import gesellschaftsjagdOrganisation from '../../wissen/zahlen/gesellschaftsjagd-organisation.json' with { type: 'json' };
+import treibjagdNiederwild from '../../wissen/zahlen/treibjagd-niederwild.json' with { type: 'json' };
 import { erzeugeZahlen } from './zahlen.js';
 
 export const KENNZAHLENDATEIEN = {
@@ -75,6 +78,8 @@ export const KENNZAHLENDATEIEN = {
   'wasser-landschaft.json': wasserLandschaft,
   'gewaesser-still.json': gewaesserStill,
   'nachtrag-oekonomie-luecken.json': nachtragOekonomie,
+  'gesellschaftsjagd-organisation.json': gesellschaftsjagdOrganisation,
+  'treibjagd-niederwild.json': treibjagdNiederwild,
 };
 
 /** Zahlenzugriff mit Parametersatz Thüringen, Kennzahlen und Spielannahmen. */

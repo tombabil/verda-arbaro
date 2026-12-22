@@ -1,5 +1,46 @@
 # Prüfbericht Wirtschaftsmodul
 
+## Stand 9 (22.12.2026): Jagdkosten
+
+Neu `jagdkosten.js` (README, Abschnitt Jagdkosten). Geladen werden zusätzlich die Kennzahldateien
+`gesellschaftsjagd-organisation.json` und `treibjagd-niederwild.json`; keine Kennung kommt doppelt vor (geprüft in
+`test/stand9.test.js`). Der Kostenblock `jagd` nennt zusätzlich `re-kirr-futterkosten-jahr-th-max`,
+`jv-hund-meute-tagessatz`, `go-bock-kaufpreis`, `tn-teilnehmerbeitrag`; alle `bw-kanzel-*` sind über den Block
+`bauwerke` abrufbar (geprüft).
+
+**Werte (Spannenmitte, Spanne, Preisstand).** Alle Posten sind Schätzungen; keine Zahl ist neu eingeführt.
+
+| Vorgang | Betrag | Spanne | Preisstand | Kennung |
+|---|---|---|---|---|
+| Kombisitz (Material Eigenbau) | 50 € | – | 2022 | `re-ansitz-kombisitz-material` |
+| Kanzel (Kauf, Faustzahl) | 1.000 € | – | 2021 | `bw-kanzel-faustpreis` |
+| Holzkanzel (Herstellerpreis) | 1.118,25 € | 637,50–1.599 € | 2011 | `bw-kanzel-holz-herstellerpreis`, Nutzungsdauer 5 Jahre (AfA) |
+| Kanzel mit Stahlunterbau | 1.402 € | – | 2004 | `bw-kanzel-stahl-herstellerpreis`, Nutzungsdauer 10 Jahre (AfA) |
+| Fahrbare Kanzel | 5.273 € | 5.210–5.336 € | 2026 | `bw-kanzel-fahrbar-preis` |
+| Offener Sitz / Leiter | 400 € / 160 € | – / 140–180 € | 2021 | `bw-offener-sitz-faustpreis`, `bw-leiter-faustpreis` |
+| Drückjagdbock (Kauf) | 110 € | 100–150 € | 2023 | `ja-bj-drueckjagdbock-preis`, `go-bock-kaufpreis` (`sa-jagdkosten-bock-spanne`) |
+| Drückjagdbock (Eigenbau, Material) | 50 € | – | 2018 | `bw-drueckjagdbock-eigenbau-material` |
+| Kirrung, ein Jahr | 86,50 € | 60–113 € | 2024 | `re-kirr-futterkosten-jahr-th-max` (Obergrenze bei voller Tageshöchstmenge) |
+| Gesellschaftsjagd mit 4 Hunden | 110 € | 100–120 € | – | `jv-hund-meute-tagessatz` (27,50 € je Hund) |
+| dazu durchlaufend bei 14 Gästen | 280 € | – | 2021 | `jv-drueckjagd-teilnehmerbeitrag-nrw` |
+| Niederwild-Treibjagd, 10 Gäste | 0 € (durchlaufend 100 €) | – | 2024 | `tn-teilnehmerbeitrag` |
+
+Vergleich: Eine Bewegungsjagd kostet laut `ja-bj-kosten-je-jagd-offenburg` rund 1.700 € (ein Forstamt, mit
+Verpflegung, Organisation und Personal). Die Rechnung oben enthält nur die bezifferten Posten; der Abstand zeigt, was
+nicht belegt ist (FEHLENDE-PARAMETER.md, Abschnitt A am Ende).
+
+**Verhaltensänderungen alt → neu.** Keine: `jagdkosten()` ist neu und bucht nichts; Jahresabschluss, Hiebsauswertung
+und Kostenblöcke außer der Kennungsliste des Blocks `jagd` sind unverändert. Der Betriebslauf (Szenarien
+`wenige-hektar` und `kleine-eigenjagd`, 5 Jahre, Startwert 3, Protokoll und Betrieb als Text) ist vor und nach der
+Änderung gleich (Prüfsumme über alle Jahre identisch).
+
+Neue Prüfungen (`test/stand9.test.js`, 7): neue Kennungen im Block `jagd`, `bw-kanzel-*` abrufbar, keine Kollision der
+Kennungen, jede Bauart mit Betrag, Spanne, Preisstand und Nutzungsdauer, Kirrung nach Tagen, Gesellschaftsjagd
+(Hundegeld, Böcke, Schützengeld innerhalb und außerhalb der belegten Spanne, Fehler bei negativen Mengen),
+Niederwild-Treibjagd.
+
+`node --test simulation/wirtschaft/test/`: 78 Prüfungen, 78 bestanden (vorher 71).
+
 ## Stand 8 (22.12.2026): Preislücke bei Stammholz ohne Absatz
 
 Befund beim Verbinden der Module: `preis()` warf für Stammholz der Kernart `aln` (Preistabelle Birke) in den Güten C und

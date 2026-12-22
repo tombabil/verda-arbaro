@@ -20,3 +20,4 @@ export {
 export { REGELN, PROGRAMME, regel, pruefeBedingungen, foerderbetrag, bagatellgrenze, antrag, foerderfristen } from './foerderung.js';
 export { sortiereBaeume, buendle, hiebAuswerten, jahresabschluss, vermoegen, AUSGABEGRUPPEN, EINNAHMEGRUPPEN, ABSATZWEGE, STOCKVERKAUF_HINWEISE } from './betrieb.js';
 export { KOSTENBLOECKE, kostenblock, kostenbloecke } from './kostenbloecke.js';
+export { jagdkosten, JAGDEINRICHTUNGEN } from './jagdkosten.js';

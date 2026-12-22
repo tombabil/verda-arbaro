@@ -50,6 +50,18 @@ Nur in den Prüfungen genutzt (Vergleichswerte, keine Rechengrößen): `wm-sorte
 `pk-brennholz-th-*`, `pk-brennholz-th-selbstwerbung-ersparnis` (Stockpreisauskunft, Stand 7). Die Kennzahlen der Kostenblöcke
 (`kostenbloecke.js`) werden nur ausgegeben, nicht gerechnet; eine Übernahme in den Parametersatz lohnt erst mit einer Spielmechanik.
 
+Seit Stand 9 rechnet `jagdkosten()` mit einem Teil davon, gelesen aus den Kennzahldateien (nicht im Parametersatz):
+`re-ansitz-kombisitz-material`, `bw-kanzel-faustpreis`, `bw-kanzel-{holz, stahl}-{herstellerpreis, afa}`,
+`bw-kanzel-fahrbar-preis`, `bw-offener-sitz-faustpreis`, `bw-leiter-faustpreis`, `bw-drueckjagdbock-eigenbau-material`,
+`ja-bj-drueckjagdbock-preis`, `go-bock-kaufpreis`, `re-kirr-futterkosten-jahr-th-max`, `jv-hund-meute-tagessatz`,
+`jv-drueckjagd-teilnehmerbeitrag-nrw`, `tn-teilnehmerbeitrag`; nur Hinweis oder Vergleich: `ja-bj-schuetzengeld-thueringenforst-2013`,
+`ja-bj-teilnahme-hessenforst-hochwild`, `ja-bj-kosten-je-jagd-offenburg`. Alle sind Schätzungen oder regional; eine
+Übernahme in den Parametersatz (Thüringen) setzt Thüringer Werte voraus.
+
+Nicht belegt (Stand 9, `jagdkosten()` rechnet sie nicht): Aufstellen eines gekauften Drückjagdbocks, Verpflegung und
+Organisation einer Gesellschaftsjagd jenseits des Hundegelds, Wildbretverwertung der Strecke, Kosten einer
+Niederwild-Treibjagd für den Veranstalter, tatsächliche Kirrfuttermenge unterhalb der erlaubten Höchstmenge.
+
 ## B. Zahlen, für die es keinen Beleg gibt (heute Spielannahme)
 
 | Lücke | heute | Spielannahme |

@@ -846,3 +846,41 @@ $ python3 werkzeuge/pruefe_parameter.py
 $ python3 werkzeuge/baue_parameter.py --pruefen
 simulation/parameter/thueringen.json ist aktuell (853 Parameter)
 ```
+
+## 21. Jagdarbeiten (22.12.2026)
+
+`arbeiten.js`: Leistung der Bewegungsjagd aus dem Wildmodul, neue Arbeiten `ansitzeinrichtung_bau`,
+`ansitzeinrichtung_kontrolle`, `drueckjagdstand_vorbereitung` (README, Abschnitt Leistung). `kalenderdaten.js` lädt
+dafür `reviereinrichtungen.json`, `bauwerke-anlagen.json`, `jagdablauf.json` und `gesellschaftsjagd-organisation.json`
+und bricht jetzt bei einer doppelten Kennung ab (es gibt keine).
+
+| Größe | alt | neu | Beleg |
+|---|---|---|---|
+| `dauerArbeit('bewegungsjagd', …)` | `fehlt` (keine Leistung) | Stunden = `gesellschaftsjagdStrecke(...).aufwand.stunden` des Wildmoduls | `ja-bj-vorbereitung-jagdleitung`, `ja-bj-standkontrolle-je-stand`, `go-anstellen-dauer`, `sa-gj-*` des Wildmoduls |
+| Kanzel bauen | – | 8 h je Stück | `re-ansitz-kanzel-bauzeit` |
+| Kombisitz bauen | – | 13,5 h (12–15) je Stück | `re-ansitz-kombisitz-arbeitszeit` |
+| Fertigkanzel montieren | – | 2,5 h (2–3) je Stück | `bw-kanzel-montage` |
+| Sitze kontrollieren | – | 20 min je Sitz (ohne Anfahrt) | `re-ansitz-kontrolle-zeit` |
+| Drückjagdstände vorbereiten | – | 20 min je Stand | `re-ansitz-drueckjagdstand-vorbereitung` (Variante `jagdablauf`: `ja-bj-standkontrolle-je-stand`) |
+| Einzeljagd | `fehlt` | `fehlt` (Text: Dauer legt der Jäger fest) | – |
+
+**Befund für das Wildmodul (nur beschrieben, nicht geändert).** Laut Anmerkung zu `ja-bj-vorbereitung-jagdleitung`
+(35 h) enthält dieser Wert schon die Kontrolle der Stände (30 × 20 min = 10 h) und den Jagdtag (8 h). Das Wildmodul
+addiert Standkontrolle je Stand und die Jagdzeit aller Teilnehmer noch einmal. Die Stunden einer Bewegungsjagd sind
+damit wahrscheinlich zu hoch; das Betriebsmodul übernimmt den Wert unverändert, damit beide Module dieselbe Zahl nennen.
+
+**Gleichheit von `jahr()`.** Szenarien `wenige-hektar` und `kleine-eigenjagd`, 5 Jahre, Startwert 3: Protokoll und
+Betrieb nach jedem Jahr als Text vor und nach der Änderung gleich (Prüfsumme identisch). Zusätzlich prüft
+`test/jagdarbeiten.test.js`, dass Abfragen der neuen Arbeiten den Lauf nicht verändern.
+
+### 21.1 Prüfläufe
+
+```
+$ node --test simulation/betrieb/test/
+ℹ tests 57
+ℹ pass 57
+ℹ fail 0
+```
+
+Neu `test/jagdarbeiten.test.js` (4 Prüfungen): Bewegungsjagd gleich dem Aufwand des Wildmoduls (nachgerechnet),
+Bauzeiten je Variante, Kontrolle und Vorbereitung, `jahr()` bitgleich mit und ohne Abfragen.
