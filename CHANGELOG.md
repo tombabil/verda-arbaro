@@ -6,6 +6,10 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Ereignismodul: Buchdrucker-Phänologie aus Tageswerten, drei wählbare Klimapfade, Nassschnee als zwei Ereignistypen, mittelstarker Sturm, Nonne, Spätfrost-Extremjahr, Auslöseschwellen für Ereignisse aus Tageswerten; Dürrezuschlag der Buche nach Hangposition und Einstrahlung.
+- Kern: Mastjahre, Anwuchsausfall gepflanzter Kulturen, Buchensaat, Rückegassen als Eigenschaft des Bestands, Nieder- und Mittelwaldhieb mit Stockausschlag, Teilflächenhiebe.
+- Betrieb: Arbeitskalender mit 36 Arbeiten, Sperrzeiten, Fristen und Arbeitswetter, abfragbar je Tag und Höhenstufe.
+- Gelände: 94 Flächenarten neben Wald mit Sukzessionspfaden, Pflegeverfahren und Zeigerarten.
 - Wildmodul: Streifgebiete je Geschlecht nach einheitlicher Methode (Reh in der Mischlandschaft 69 statt 351 ha), Wolf und Luchs als wählbare Annahme mit Spanne, flache Verbisskurve, Schäle an Eiche, Kiefer und Lärche; neue Teilmodule für Aktivität und Ansitzerfolg, Zählverfahren mit Unsicherheit und Niederwild.
 - Wirtschaftsmodul: Stockverkauf als Absatzweg, Landesprogramm Extremwetter, Förderfristen, sechs Kostenblöcke als Daten.
 - Wirtschaftsmodul: Zaun und Einzelschutz werden je Laufmeter bzw. Stück mit Auf- und Abbau gerechnet (vorher Flächensatz von 2012).

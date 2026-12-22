@@ -1042,3 +1042,11 @@ Ein Eintrag mit Kennwerten je Art und einem Vorschlag für ein Bewegungsmodell, 
 - **Offen im Wildmodul:** Verbisschancen nach Höhenklassen, Steilanstieg über 20 Rehen/km², Schnee und Äserhöhe, Referenzdichten für Dam- und Muffelwild; Ansitzerfolg nur gegen eigene Eichwerte geprüft; Weisergatter (sonstiges Laub) und Tanne ohne Zaun als bekannte Abweichungen.
 - **Fehlende Kostenwerte:** rotwildsicherer Zaun, Index je Erntefestmeter für Gebirgsharvester und Pferd.
 
+## Nach dem Umbau der Module Kern, Betrieb, Gelände und Ereignisse (22.12.2026)
+
+- **Erledigt:** Kreiskennzahlen `geo-proj-*` zu Sommerniederschlag und heißen Tagen 2071–2100 der sechs Kreise auf „umstritten“ gesetzt (12 Werte); der Parameter zum Sommerniederschlag 2071–2100 ist nur noch oberer Prüfwert. Mastregel, Anwuchsausfall, Rückegassen, Nieder- und Mittelwald, Arbeitskalender, Flächenarten neben Wald, Klimapfade.
+- **Noch zu verzahnen:** Klimapfad, Mast, Spätfrost- und Mäuseausfall der Verjüngung, neue Schadursache Nonne, Saat, Rückegassen und Ausschlagwald als Planaktionen im Betriebsmodul; Äsungsindex aus dem Offenlandanteil; Kosten der Offenlandpflege; Eingang für Wiederbewaldung aus dem Geländemodul.
+- **Offen, weil nicht beziffert:** Zuwachsausgleich der Randbäume an Rückegassen und Erholungszeiten; Anwuchsquoten für Saat anderer Arten als Buche; Hähersaat; Mast beim Nadelholz; Ausschlagstärke alter Stöcke (gesetzt, nicht belegt); wie oft eine Tageswetterlage zu einem Landesereignis führt; Spätfrost-Schadanteile je Bestand; Umrechnung von Brandtagen in Brände; Eisanhang getrennt vom Schnee; Wirkungskurve der Sanierung.
+- **Lichtmodell:** geprüft und nicht umgebaut; für das frei nutzbare Verfahren fehlt die Blattflächen-Umrechnung je Art.
+- **Wissensbasis:** Der Offenland-Überblick nennt 37 Flächenarten, seine Tabellen führen 38.
+
