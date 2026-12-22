@@ -236,7 +236,10 @@
       "id": "sa-verbiss-dichte-exponent",
       "groesse": "Exponent ε der Dichte im Verbiss (λ = λ_ref · B^ε)",
       "wert": 0.15,
-      "spanne": [0.04, 0.25],
+      "spanne": [
+        0.04,
+        0.25
+      ],
       "einheit": "–",
       "status": "spielannahme",
       "begruendung": "Mitte der Spanne der Kennzahl vb-dw-tanne-elastizitaet-rehindex (0,04–0,25; der Wert 0,06 ist eine Schätzung aus abgelesenen Werten und laut Gegenprüfung nicht als Punktwert belegt). Als Regler im Bereich der Spanne gedacht. Prüfstein: Bei Anwesenheit von Rotwild steigt die Verbisswahrscheinlichkeit in der Schweiz um mindestens 10 % (vb-dw-zuschlag-rot-gams); mit ε = 0,15 ergibt Rotwild bei Referenzdichte zusätzlich zum Reh (Druck 0,69 → 2,15) etwa +16 %. Gilt nur im häufigen Dichtebereich, darunter sa-verbiss-dichte-untergrenze. Mit ε = 1 rechnet das Modul wie bis 22.12.2026.",
@@ -389,7 +392,10 @@
       "status": "spielannahme",
       "begruendung": "Die Grenzen verhindern, dass ein extremes Angebot den Verbiss auf null drückt oder vervielfacht. Mit dem gemessenen δ (rund 0,1) werden sie erst bei mehr als dem 10⁶-Fachen bzw. einem Millionstel des Bezugsangebots erreicht, wirken also praktisch nicht. Früher (δ = 0,5, Spielannahme) erreichte eine Pflanzung von 2 750/ha die Untergrenze; die BWI-Verjüngungsaufnahme zeigt keinen so starken Verdünnungseffekt.",
       "ersetzen_durch": "Messungen des Verbissprozents bei sehr hohen und sehr niedrigen Pflanzenzahlen (über 100 000 bzw. unter 500 je ha)",
-      "grenzen": [0.25, 4]
+      "grenzen": [
+        0.25,
+        4
+      ]
     },
     {
       "id": "sa-winterfaktor-mild",
@@ -519,7 +525,10 @@
       "id": "sa-nw-fuchs-kapazitaet",
       "groesse": "Tragfähigkeit K des Fuchses im Spielrevier (Frühjahrsbestand Altfüchse)",
       "wert": 2.5,
-      "spanne": [2, 3],
+      "spanne": [
+        2,
+        3
+      ],
       "einheit": "Füchse je 100 ha",
       "status": "spielannahme",
       "begruendung": "Vorschlag im Eintrag praedatorenbejagung-wirkung (Bedeutung für die Simulation, Gleichung 1, dort als A gekennzeichnet). Untergrenze aus der Thüringer Schätzung von rund 1,8 Altfüchsen je 100 ha (wa-fuchs-altfuechse-je-100ha-th-schaetzung, Status Schätzung, Mindestwert). Die französische Tragfähigkeit liegt im Mittel bei 1,5 je km² mit 0,9–8,3 je Gebiet (wa-fuchs-tragfaehigkeit-frankreich); sie ist nicht auf Thüringen übertragen.",
@@ -529,7 +538,10 @@
       "id": "sa-nw-fuchs-untergrenze",
       "groesse": "Untergrenze der Fuchsdichte unter Bejagung, Anteil der Tragfähigkeit",
       "wert": 0.28,
-      "spanne": [0.25, 0.32],
+      "spanne": [
+        0.25,
+        0.32
+      ],
       "einheit": "Anteil von K",
       "status": "spielannahme",
       "begruendung": "In Nordfrankreich drückte selbst eine Entnahme von 30–176 % des Bestands die Spätwinterdichte nie unter 25–32 % der Tragfähigkeit (lieury-2015-kompensation-fuchsbejagung, S. 429–430, im Eintrag praedatorenbejagung-wirkung als B). Messwert ohne eigene Kennzahl; die Übertragung auf die Spieltragfähigkeit ist Annahme.",
@@ -548,7 +560,10 @@
       "id": "sa-nw-fuchswirkung-bodenbrueter",
       "groesse": "Wählbare Annahme: Anteil der rechnerischen Fuchswirkung, der bei Bodenbrütern ankommt",
       "wert": 0.25,
-      "spanne": [0, 1],
+      "spanne": [
+        0,
+        1
+      ],
       "einheit": "Anteil",
       "status": "spielannahme",
       "begruendung": "Streitig (Eintrag praedatorenbejagung-wirkung, Status umstritten; nachrecherche 21.12.2026). 0 = Lager ‚Revier- und Prämienjagd bringt nichts‘ (kaemmerle-2019, lieury-2015, pepin-2025: kein messbarer Effekt; Prädatorenwechsel nur sekundär); 1 = volle Wirkung nach den britischen Kontrollversuchen, die nur aus zweiter Hand belegt sind (gottschalk-beeke-2013, S. 110; hopgood-dimbleby-2023). Standard vorsichtig 0,25: eine Spielsetzung, kein Messwert. Skaliert den Rebhuhnzuschlag und den Fuchsanteil am Nestverlust.",
@@ -689,7 +704,10 @@
       "id": "sa-nw-rebhuhn-praedatorenzuschlag",
       "groesse": "Zuschlag auf λ des Rebhuhns bei wirksamer koordinierter Prädatorenkontrolle (volle Fuchswirkung)",
       "wert": 1.4,
-      "spanne": [1.375, 1.518],
+      "spanne": [
+        1.375,
+        1.518
+      ],
       "einheit": "Faktor je Jahr",
       "status": "spielannahme",
       "begruendung": "Aus 2,6- bis 3,5-facher Dichte nach drei Jahren in britischen Kontrollversuchen (nur sekundär: gottschalk-beeke-2013, S. 110; hopgood-dimbleby-2023, S. 6; Angaben nicht deckungsgleich): 2,6^(1/3) ≈ 1,375, 3,5^(1/3) ≈ 1,518; der Eintrag praedatorenbejagung-wirkung nennt 1,4 (A). Wirkt im Modul nur mit dem Anteil sa-nw-fuchswirkung-bodenbrueter.",
@@ -762,7 +780,10 @@
       "id": "sa-zaehl-kamera-besuch-stunden",
       "groesse": "Arbeitszeit je Kamera und Besuch (Aufstellen, Kontrolle oder Abbau, einschließlich Weg)",
       "wert": 0.5,
-      "spanne": [0.25, 1],
+      "spanne": [
+        0.25,
+        1
+      ],
       "einheit": "Stunden",
       "status": "spielannahme",
       "begruendung": "Die Quellen nennen Kontrollen je Jahr (wk-kontrollen-jahr), aber keine Zeit je Besuch; die Personalkosten sind in henrich-2021 (Tab. 4) ausdrücklich nicht enthalten. Eine halbe Stunde mit Fußweg im Revier ist eine Spielschätzung.",
@@ -844,7 +865,10 @@
       "id": "sa-zaehl-scheinwerfer-stunden-team-nacht",
       "groesse": "Personenstunden je Zählteam und Zählnacht",
       "wert": 16,
-      "spanne": [12, 24],
+      "spanne": [
+        12,
+        24
+      ],
       "einheit": "Personenstunden",
       "status": "spielannahme",
       "begruendung": "Ein Team hat vier Personen (bs-scheinwerfer-team-flaeche); die Dauer einer Zählnacht ist nicht belegt, angenommen 3–6 Stunden. Die Eurokosten (bs-scheinwerfer-kosten-ha) gelten mit freiwilligen Helfern, die Stunden sind deshalb getrennt ausgewiesen.",
@@ -854,7 +878,10 @@
       "id": "sa-zaehl-scheinwerfer-naechte",
       "groesse": "Zahl der Zählnächte, wenn keine gewählt ist",
       "wert": 3,
-      "spanne": [2, 3],
+      "spanne": [
+        2,
+        3
+      ],
       "einheit": "Nächte",
       "status": "spielannahme",
       "begruendung": "Empfohlen sind zwei bis drei Zählnächte im Frühjahr (graeber-2016, S. 11–13; Eintrag bestandsschaetzung-verfahren, Abschnitt 3), ohne Kennzahl; der Hunsrück zählte drei.",
@@ -899,7 +926,10 @@
     {
       "id": "sa-zaehl-genetik-wartezeit",
       "groesse": "Wartezeit Kotgenetik bis zum Ergebnis",
-      "spanne": [120, 180],
+      "spanne": [
+        120,
+        180
+      ],
       "einheit": "Tage",
       "status": "spielannahme",
       "begruendung": "Belegt ist nur „Monate Laborzeit“ (ebert-2021, S. 11); der Eintrag nennt 4–6 Monate ausdrücklich als Schätzung.",
@@ -917,7 +947,10 @@
     {
       "id": "sa-zaehl-waermebild-wartezeit",
       "groesse": "Wartezeit Wärmebildzählung vom Fahrzeug bis zum Ergebnis",
-      "spanne": [7, 14],
+      "spanne": [
+        7,
+        14
+      ],
       "einheit": "Tage",
       "status": "spielannahme",
       "begruendung": "Der Eintrag bestandsschaetzung-verfahren nennt in „Bedeutung für die Simulation“ 1–2 Wochen als Schätzung (Auswertung nach Distance Sampling).",
@@ -1066,9 +1099,24 @@
       "id": "sa-akt-wetter-jahreszeiten",
       "groesse": "Abgrenzung der Jahreszeiten der bayerischen Streckenmodelle (Monat, Tag von – Monat, Tag bis)",
       "wert": {
-        "sommer": [5, 1, 8, 31],
-        "herbst": [9, 1, 10, 15],
-        "winter": [10, 16, 1, 15]
+        "sommer": [
+          5,
+          1,
+          8,
+          31
+        ],
+        "herbst": [
+          9,
+          1,
+          10,
+          15
+        ],
+        "winter": [
+          10,
+          16,
+          1,
+          15
+        ]
       },
       "einheit": "Datum",
       "status": "spielannahme",
@@ -1108,7 +1156,10 @@
     {
       "id": "sa-akt-wetter-grenzen",
       "groesse": "Begrenzung des kombinierten Wetterfaktors Reh",
-      "spanne": [0.3, 2],
+      "spanne": [
+        0.3,
+        2
+      ],
       "einheit": "Faktor",
       "status": "spielannahme",
       "begruendung": "Die Faktoren sind je Einheit multiplikativ; bei extremen Abweichungen würden sie außerhalb des beobachteten Bereichs extrapolieren. Grenzen wie im Vorschlag in wetter-mond-wild-und-jagd (dort als Annahme).",
@@ -1139,7 +1190,10 @@
       "id": "sa-akt-sw-mond-minderung",
       "groesse": "Minderung der nächtlichen Schwarzwildaktivität bei hellster, klarer Nacht (Regler)",
       "wert": 0,
-      "spanne": [0, 0.95],
+      "spanne": [
+        0,
+        0.95
+      ],
       "indexMax": 4,
       "einheit": "Anteil",
       "status": "spielannahme",
@@ -1149,7 +1203,11 @@
     {
       "id": "sa-akt-rot-spaete-jagdzeit",
       "groesse": "Monate, die als späte Jagdzeit für den Mondfaktor Rotwild gelten",
-      "wert": [11, 12, 1],
+      "wert": [
+        11,
+        12,
+        1
+      ],
       "einheit": "Monat",
       "status": "spielannahme",
       "begruendung": "Die Mondwirkung auf die Rotwildstrecke trat in Westnorwegen nur spät in der Saison auf (tw-rot-strecke-vollmond-spaet, Mitte November). Übertragen auf die Thüringer Jagdzeit bis 15.1.",
@@ -1203,7 +1261,10 @@
     {
       "id": "sa-akt-ort-aesungsflaeche",
       "groesse": "Anblickfaktor an Verjüngungs- oder Äsungsflächen",
-      "spanne": [1.2, 1.5],
+      "spanne": [
+        1.2,
+        1.5
+      ],
       "einheit": "Faktor",
       "status": "spielannahme",
       "begruendung": "Nicht gemessen; Spanne aus dem Vorschlag in jagdaufwand-und-erfolg (dort als Annahme). Standard: Mitte der Spanne.",
@@ -1285,7 +1346,10 @@
     {
       "id": "sa-pirsch-anblickfaktor",
       "groesse": "Anblickrate der Pirsch relativ zum Bezugsort des Ansitzes",
-      "spanne": [1.0, 2.0],
+      "spanne": [
+        1.0,
+        2.0
+      ],
       "einheit": "Faktor",
       "status": "spielannahme",
       "begruendung": "Wer pirscht, durchstreift mehr Fläche als ein Ansitzender und trifft je Stunde eher auf Wild; das Wild bemerkt ihn aber auch früher. Nicht gemessen (pirsch: keine belastbaren Zahlen). Standard: Mitte der Spanne.",
@@ -1294,7 +1358,10 @@
     {
       "id": "sa-pirsch-erlegung-nach-anblick",
       "groesse": "Anteil der Erlegungsgelegenheiten nach Anblick auf der Pirsch relativ zum Ansitz",
-      "spanne": [0.3, 0.7],
+      "spanne": [
+        0.3,
+        0.7
+      ],
       "einheit": "Faktor",
       "status": "spielannahme",
       "begruendung": "Auf der Pirsch ist das Wild oft schon flüchtig oder steht ohne sicheren Kugelfang (VSG 4.4 § 3); der Eintrag pirsch verlangt geringere Strecke je Stunde als am Kirrungsansitz. Mit den Mitten beider Pirschannahmen ergibt sich 0,75 der Ansitzleistung je Stunde. Standard: Mitte der Spanne.",
@@ -1303,7 +1370,10 @@
     {
       "id": "sa-pirsch-stoerung",
       "groesse": "Störwirkung eines Pirschgangs, gemessen in Ansitzen für den Jagddruck",
-      "spanne": [1, 3],
+      "spanne": [
+        1,
+        3
+      ],
       "einheit": "Ansitze je Pirschgang",
       "status": "spielannahme",
       "begruendung": "Pirsch bringt Menschen in die Einstände und kann Wild häufiger beunruhigen als Ansitz (pirsch, Störwirkung; Messungen fehlen, Streitpunkt). Der Eintrag schlägt höhere Störung je Stunde als beim Ansitz vor. Standard: Mitte der Spanne.",
@@ -1311,39 +1381,30 @@
     },
     {
       "id": "sa-gj-bezug-bobek",
-      "groesse": "Rahmen der polnischen Treiben (Fläche, Schützen, Dichte) für die Schwarzwildeichung",
+      "groesse": "Rahmen der polnischen Treiben (Fläche, Schützen, Dichte) als Prüfpunkt für ein einzelnes Treiben",
       "wert": {
-        "flaeche_ha": [75, 100],
-        "schuetzen": [15, 20],
-        "dichte_je_km2": [6.5, 12.2]
+        "flaeche_ha": [
+          75,
+          100
+        ],
+        "schuetzen": [
+          15,
+          20
+        ],
+        "dichte_je_km2": [
+          6.5,
+          12.2
+        ]
       },
       "einheit": "ha; Personen; Sauen/km² Wald",
       "status": "spielannahme",
-      "begruendung": "Die Kennzahl ja-aufwand-sauen-je-treiben-polen nennt Fläche und Schützen nur in der Größenbezeichnung und die Dichte nur in der Anmerkung. Für die Eichung werden die Spannen paarweise zugeordnet (niedrige Strecke zu niedriger Dichte) und je die Mitte genommen: Entnahmeanteil je Treiben rund 0,15 bei 20 Schützen je 100 ha.",
-      "ersetzen_durch": "Strecke, Dichte, Fläche und Schützen je Treiben als getrennte Kennzahlen"
-    },
-    {
-      "id": "sa-gj-bezugsdichte",
-      "groesse": "Bezugsdichte der Drückjagdstrecke je 100 ha (Reh, Rotwild)",
-      "wert": "Referenzdichte des Wildmoduls (Frühjahr, Stück/100 ha)",
-      "einheit": "–",
-      "status": "spielannahme",
-      "begruendung": "Die Strecke je 100 ha Treibfläche aus dem Pfälzerwald (jv-drueckjagd-strecke-100ha-reh-rlp, -rot-rlp) ist ohne Dichte angegeben. Wie beim Ansitz (sa-akt-bezugsdichte) gilt die Referenzdichte des Moduls als Bezug. Für Schwarzwild ginge das nicht (Referenzdichte unter der Strecke je 100 ha), dort gilt sa-gj-bezug-bobek.",
-      "ersetzen_durch": "Drückjagdstrecke mit gleichzeitig gemessener Dichte"
-    },
-    {
-      "id": "sa-gj-staende-bezug",
-      "groesse": "Standdichte der Bezugsjagden für Reh und Rotwild",
-      "wert": "Mitte von jv-drueckjagd-staende-je-100ha-richtwert",
-      "einheit": "Stände/100 ha",
-      "status": "spielannahme",
-      "begruendung": "Die Pfälzer Strecken je 100 ha nennen keine Standdichte; der Praxisrichtwert 10–20 Stände je 100 ha wird als Bezug genommen. Er widerspricht der Faustzahl 2–10 Stände je 100 ha (go-flaeche-je-stand), siehe Nachrecherche.",
-      "ersetzen_durch": "Standdichte der Jagden, aus denen die Streckenwerte stammen"
+      "begruendung": "Bis 22.12.2026 Eichpunkt der Schwarzwildstrecke. Seit der Nachrecherche vom 23.12.2026 nur noch Prüfpunkt: Bobeks Treiben ist ein einzelnes Treiben von 75–100 ha, kein Jagdtag (über alle Gesellschaftsjagden rund 18–21 Sauen je Jagdtag, bjs-polen-sauen-je-jagdtag). Die Kennzahl ja-aufwand-sauen-je-treiben-polen nennt Fläche und Schützen nur in der Größenbezeichnung und die Dichte nur in der Anmerkung; für die Prüfung werden die Spannen paarweise zugeordnet (niedrige Strecke zu niedriger Dichte) und je die Mitte genommen. Die Dauer eines Treibens ist nicht bekannt.",
+      "ersetzen_durch": "Strecke, Dichte, Fläche, Schützen und Dauer je Treiben als getrennte Kennzahlen"
     },
     {
       "id": "sa-gj-elastizitaet",
       "groesse": "Wirkung der Standdichte auf den Entnahmedruck",
-      "wert": "Entnahmedruck ∝ (Stände/100 ha)^ε, ε = Mitte von ja-aufwand-strecke-elastizitaet-schweden",
+      "wert": "Entnahmedruck ∝ (Stände/100 ha)^ε, ε = Mitte von ja-aufwand-strecke-elastizitaet-schweden; Hunde zählen bei Schwarzwild (sa-gj-hunde) und bei der Stöberjagd auf Rehwild (sa-gj-reh-stoeberjagd) als Standäquivalente",
       "einheit": "–",
       "status": "spielannahme",
       "begruendung": "Die Elastizität der Strecke bezüglich des Jagdaufwands ist für Rehe in Schweden über ganze Jagdjahre gemessen. Ihre Übertragung auf die Schützenzahl einer einzelnen Drückjagd und auf alle Arten ist nicht belegt; sie liefert aber die belegte Form (mehr Aufwand, weniger als verhältnisgleich mehr Strecke).",
@@ -1355,7 +1416,7 @@
       "wert": "go-jagdzeit-max",
       "einheit": "h",
       "status": "spielannahme",
-      "begruendung": "Weder die Pfälzer noch die polnischen Streckenwerte nennen die Jagddauer; angenommen wird die empfohlene Höchstdauer, die zugleich die Dauer der österreichischen Stöberjagden mit belegtem Streckenverlauf ist.",
+      "begruendung": "Die Pfälzer Streckenwerte (bjs-pfalz-entnahme-je-jagd-*) nennen die Jagddauer nicht; angenommen wird die empfohlene Höchstdauer, die zugleich die Dauer der österreichischen Stöberjagden mit belegtem Streckenverlauf ist. Die Kastler Jagden (2,5 h) gehen mit ihrer eigenen Dauer in sa-gj-reh-stoeberjagd ein.",
       "ersetzen_durch": "Jagddauer der Bezugsjagden"
     },
     {
@@ -1369,12 +1430,43 @@
     },
     {
       "id": "sa-gj-hunde",
-      "groesse": "Hundewirkung auf die Schwarzwildstrecke: Bezug und Grenze",
-      "wert": "Bezug Mitte von jv-drueckjagd-hunde-je-100ha-oesterreich; zusätzliche Hunde wirken bis jv-hund-hunde-je-100ha-vogesen",
-      "einheit": "Hunde/100 ha",
+      "groesse": "Hundewirkung auf die Schwarzwildstrecke: ein Stöberhund zählt wie ein zusätzlicher Stand",
+      "wert": 1,
+      "spanne": [
+        0,
+        5
+      ],
+      "einheit": "Stände je Hund",
       "status": "spielannahme",
-      "begruendung": "Die zusätzliche Strecke je Hund (jv-hund-strecke-je-hund-sw) ist ohne Treibfläche und nicht ursächlich bestimmt. Als Nullpunkt dient der Praxisrichtwert, als Grenze die höchste belegte Hundedichte; darüber wird keine weitere Wirkung angenommen. Für Reh und Rotwild ist keine Hundewirkung belegt (Faktor 1).",
-      "ersetzen_durch": "Strecke je Drückjagd nach Hundezahl je 100 ha"
+      "begruendung": "Gemessen ist nur, dass in Kampanien je zusätzlichem Hund 0,063 Sauen je Jagd mehr fielen (jv-hund-strecke-je-hund-sw), bei im Mittel 1,81 Sauen, 8,2 Hunden und 15,2 Schützen je Jagd (varuzza-2023-hunde-strecke-wildschwein, Abschn. 3.1), ohne Flächenbezug und nicht ursächlich; im Apennin war keine Hundewirkung messbar (bjs-scillitani-r2-dichtefaktoren). Die Hunde gehen deshalb wie Stände in die Standdichte ein: Entnahmedruck ∝ ((Stände + w · wirksame Hunde) / Fläche)^ε. Mit der Elastizität des Moduls (ε = 0,8) gibt die Kampanische Hundeelastizität am Mittel (0,063 · 8,2 / 1,81 ≈ 0,29) w ≈ 1,0; das Verhältnis der Kampanischen Koeffizienten (0,063 zu 0,012 je Schütze, Schützen nicht signifikant) gäbe rund 5, der Apennin 0. Die Spanne nennt diese Grenzen. Wirksam sind höchstens jv-hund-hunde-je-100ha-vogesen Hunde je 100 ha (mehr bringen nichts). Die Pfälzer Bezugsjagden (bjs-pfalz-*) haben nach Annahme den Praxisrichtwert jv-drueckjagd-hunde-je-100ha-oesterreich geführt; ihre Hunde zählen deshalb zur Bezugsstanddichte. Hunde mindern die Strecke so nie, und die Strecke wächst bei gleicher Hunde- und Schützenzahl mit der Fläche. Bis 22.12.2026 stand hier ein Summand je 100 ha, der unter 4,5 Hunden je 100 ha negativ wurde und große Jagden auf null drückte. Für Rotwild ist keine Hundewirkung belegt (Faktor 1), für Rehwild nur bei der Jagdform Stöberjagd (sa-gj-reh-stoeberjagd).",
+      "ersetzen_durch": "Strecke je Drückjagd nach Hundezahl je 100 ha bei bekannter Fläche und Dichte"
+    },
+    {
+      "id": "sa-gj-reh-stoeberjagd",
+      "groesse": "Jagdform Stöberjagd auf Rehwild: Wirkung kurzjagender Stöberhunde, geeicht an Kastl",
+      "wert": {
+        "flaeche_ha": [
+          550,
+          600
+        ],
+        "schuetzen": [
+          45,
+          62
+        ],
+        "hunde": [
+          22,
+          30
+        ],
+        "dauer_h": 2.5,
+        "dichte_je_100ha": [
+          13,
+          20
+        ]
+      },
+      "einheit": "ha; Schützen; Hunde; h; Rehe/100 ha",
+      "status": "spielannahme",
+      "begruendung": "In Kastl fielen bei Stöberjagden mit 22–30 kurzjagenden Hunden und 2–4 Durchgehern auf 550–600 ha mit 45–62 Schützen in 2,5 h rund 5,6 Rehe je 100 ha (bjs-kastl-rehe-je-jagd, bjs-kastl-rehe-je-100ha). Das ist ein Vielfaches der Pfälzer Strecke; die Schützendichte allein erklärt es nicht (Kastl 9,3 Stände je 100 ha, Pfalz rund 16). Die Autoren halten die Hunde für den Hauptgrund (Deutung, keine Messung); Freigabe, eingespielte Stände und Schussdisziplin können mitwirken. Die Rehdichte in Kastl ist nicht gemessen: 13–20 Rehe je 100 ha ist eine Schätzung aus der Jahresstrecke 7,0 je 100 ha (bjs-kastl-streckendichte-jahr) über das Gleichgewicht des Moduls (Eintrag bewegungsjagd-strecke-messreihen, Tabelle Entnahmeanteil). Bei der Jagdform Stöberjagd gehen die Hunde deshalb für Rehwild wie Stände in die Standdichte ein, mit einem Standäquivalent je Hund, das die Kastler Strecke bei der Mitte der geschätzten Dichte trifft (rund 27 Stände je Hund); die Enden der Dichtespanne geben die Spanne der Rehstrecke (erwartetSpanne). Wirksam sind höchstens so viele Hunde je 100 ha wie in Kastl. Für Standschnaller-Jagden mit wenigen Hunden (bjs-goll-*) gilt die Jagdform Drückjagd ohne diesen Faktor. Alle Werte stehen in der Kennzahl bjs-kastl-rehe-je-jagd (Anmerkung) bzw. im Eintrag; die Annahme ist eine Schätzung an einem einzigen Revier.",
+      "ersetzen_durch": "Strecke von Stöberjagden auf Rehwild mit gemessener Dichte, Hundezahl und Fläche, auch aus Thüringen"
     },
     {
       "id": "sa-gj-erholung",
@@ -1416,7 +1508,10 @@
       "id": "sa-tn-sb-stufen",
       "groesse": "Entnahmestufen der wissenschaftlichen Regel",
       "wert": {
-        "stufen": [0.1, 0.15]
+        "stufen": [
+          0.1,
+          0.15
+        ]
       },
       "einheit": "Anteil des Herbstbesatzes",
       "status": "spielannahme",

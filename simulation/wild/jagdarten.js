@@ -6,12 +6,13 @@
 //      μ = λ₀ · Π f · a_P · t,  P(Erlegung) = (1 − e^(−μ·s)) · min(1, q · R_T · e_P)
 //      a_P Anblickfaktor, e_P Erlegung nach Anblick (sa-pirsch-*); Störung zählt als s_P Ansitze.
 //   2. Gesellschaftsjagd auf Schalenwild: Prüfung nach Thüringer Recht (Gründe in der Du-Form) und
-//      Strecke je Art  E = N · (1 − e^(−k)) + h_S,  N = D · A / 100,
-//      k = k_Bezug · (s / s_Bezug)^ε · F(t) · R(Tage) · W,   k_Bezug = −ln(1 − p_Bezug)
-//      p_Bezug: Schwarzwild aus den polnischen Treiben (Strecke / Bestand im Treiben), Reh und Rotwild
-//      aus der Pfälzer Strecke je 100 ha bei Referenzdichte; s Stände je 100 ha; F Streckenverlauf über
-//      die Jagdzeit; R Erholung seit der letzten Jagd; W Wetter (Reh im Winter); h_S Hundewirkung (Sauen).
-//      Dazu Aufwand, Störung und Risiken.
+//      Strecke je Art  E = N · (1 − e^(−k)),  N = D · A / 100  (D je 100 ha Treibfläche),
+//      k = k_Bezug · (s_w / s_Bezug)^ε · F(t) · R(Tage) · W,   k_Bezug = −ln(1 − p_Bezug)
+//      p_Bezug: Entnahmeanteil je Jagd aus den Pfälzer Drückjagden mit gemessener Dichte (Stand 23.12.2026);
+//      s_w wirksame Stände je 100 ha = (Schützen + w · wirksame Hunde) / (A / 100); w > 0 nur bei Schwarzwild
+//      (sa-gj-hunde) und bei der Stöberjagd auf Rehwild (sa-gj-reh-stoeberjagd), sonst 0. Hunde mindern die
+//      Strecke damit nie. F Streckenverlauf über die Jagdzeit; R Erholung seit der letzten Jagd; W Wetter
+//      (Reh im Winter). Dazu Aufwand, Störung und Risiken.
 //   3. Niederwild-Treibjagd: erlaubte Höchststrecke nach drei wählbaren Regeln (Besatzschwellen);
 //      die Jagd wird nicht verboten, sondern als nicht nachhaltig gekennzeichnet.
 // Keine Euro-Beträge: Kosten (Standgeld, Hundegeld, Böcke, Kirrfutter) rechnet das Wirtschaftsmodul.
@@ -24,11 +25,32 @@ const mitte = (s) => (s[0] + s[1]) / 2;
 // --- Parameter (beim Laden gelesen, damit BENUTZT vollständig ist) ----------------------------------
 
 const bobek = kenneintrag('sa-gj-bezug-bobek').wert;
-vermerke('sa-pirsch-uebertragung', 'sa-gj-staende-bezug', 'sa-gj-elastizitaet', 'sa-gj-bezugsdauer', 'sa-gj-dauerkurve',
-  'sa-gj-hunde', 'sa-gj-erholung', 'sa-gj-nachsuche', 'sa-gj-aufwand', 'sa-gj-bezugsdichte', 'sa-tn-strecke-dichte');
+const kastl = kenneintrag('sa-gj-reh-stoeberjagd').wert;
+vermerke('sa-pirsch-uebertragung', 'sa-gj-elastizitaet', 'sa-gj-bezugsdauer', 'sa-gj-dauerkurve',
+  'sa-gj-erholung', 'sa-gj-nachsuche', 'sa-gj-aufwand', 'sa-tn-strecke-dichte');
 
 const dauerBezug = kennwert('go-jagdzeit-max');
 const ersteHaelfte = kennwert('ja-bj-streckenanteil-erste-haelfte');
+const dauerRate = -2 * Math.log(1 / ersteHaelfte - 1) / dauerBezug; // F(t_Bezug / 2) = h
+const daueranteil = (t) => (t > 0 ? (1 - Math.exp(-dauerRate * t)) / (1 - Math.exp(-dauerRate * dauerBezug)) : 0);
+const elastizitaet = kennwert('ja-aufwand-strecke-elastizitaet-schweden');
+const staendeBezug = kennwert('bjs-pfalz-schuetzendichte');
+const pReh = kennwert('bjs-pfalz-entnahme-je-jagd-reh');
+
+/**
+ * Standäquivalent eines Stöberhunds für Rehwild (sa-gj-reh-stoeberjagd): so gewählt, dass die Kastler Jagd
+ * (Fläche, Schützen, Hunde, Dauer der Annahme; ohne Wetter und Erholung) bei der Rehdichte d die Kastler
+ * Strecke je 100 ha (bjs-kastl-rehe-je-100ha) liefert.
+ */
+function stoeberAequivalent(d) {
+  const a100 = mitte(kastl.flaeche_ha) / 100;
+  const sK = mitte(kastl.schuetzen) / a100;
+  const hK = mitte(kastl.hunde) / a100;
+  const pK = kennwert('bjs-kastl-rehe-je-100ha') / d;
+  const kK = -Math.log(1 - pK);
+  const kOhne = -Math.log(1 - pReh) * daueranteil(kastl.dauer_h);
+  return Math.max(0, (staendeBezug * (kK / kOhne) ** (1 / elastizitaet) - sK) / hK);
+}
 
 export const JAGDARTEN_PARAMETER = Object.freeze({
   pirsch: {
@@ -37,27 +59,41 @@ export const JAGDARTEN_PARAMETER = Object.freeze({
     stoerung: kennwert('sa-pirsch-stoerung'),
   },
   gesellschaftsjagd: {
-    // Bezug Schwarzwild: Strecke je Treiben bei mittlerer Dichte, Fläche und Schützenzahl (sa-gj-bezug-bobek)
-    schwarz: {
+    // Bezug: Entnahmeanteil je Drückjagd im Pfälzerwald (Strecke je 100 ha / gemessene Dichte, Stand 23.12.2026)
+    entnahmeBezug: {
+      reh: pReh,
+      rot: kennwert('bjs-pfalz-entnahme-je-jagd-rot'),
+      schwarz: kennwert('bjs-pfalz-entnahme-je-jagd-schwarz'),
+    },
+    staendeBezug,
+    elastizitaet,
+    dauerBezug,
+    // F(t_Bezug / 2) = h  →  e^(−a·t_Bezug/2) = 1/h − 1
+    dauerRate,
+    schussanteilErste2h: kennwert('jv-drueckjagd-schussanteil-erste-2h'),
+    // Schwarzwild: Hunde als Standäquivalente (sa-gj-hunde); Bezugsjagden mit Richtwert-Hundedichte
+    hunde: {
+      jeStand: kennwert('sa-gj-hunde'),
+      spanne: kenneintrag('sa-gj-hunde').spanne,
+      bezugJe100ha: kennwert('jv-drueckjagd-hunde-je-100ha-oesterreich'),
+      hoechstJe100ha: kennwert('jv-hund-hunde-je-100ha-vogesen'),
+      beleg: kennwert('jv-hund-strecke-je-hund-sw'),
+    },
+    // Rehwild, Jagdform Stöberjagd: Hunde als Standäquivalente, geeicht an Kastl (sa-gj-reh-stoeberjagd)
+    stoeberReh: {
+      jeStand: stoeberAequivalent(mitte(kastl.dichte_je_100ha)),
+      // höhere angenommene Dichte → kleinere Wirkung je Hund
+      spanne: [stoeberAequivalent(kastl.dichte_je_100ha[1]), stoeberAequivalent(kastl.dichte_je_100ha[0])],
+      hoechstJe100ha: mitte(kastl.hunde) / (mitte(kastl.flaeche_ha) / 100),
+      mindestJe100ha: kastl.hunde[0] / (kastl.flaeche_ha[1] / 100),
+      flaecheBezug: kastl.flaeche_ha,
+    },
+    // Prüfpunkt einzelnes Treiben (Polen), kein Eichpunkt mehr (sa-gj-bezug-bobek)
+    pruefTreibenPolen: {
       streckeJeTreiben: kennwert('ja-aufwand-sauen-je-treiben-polen'),
       flaeche: mitte(bobek.flaeche_ha),
       schuetzen: mitte(bobek.schuetzen),
       dichte: mitte(bobek.dichte_je_km2),
-    },
-    streckeJe100ha: {
-      reh: kennwert('jv-drueckjagd-strecke-100ha-reh-rlp'),
-      rot: kennwert('jv-drueckjagd-strecke-100ha-rot-rlp'),
-    },
-    staendeBezug: kennwert('jv-drueckjagd-staende-je-100ha-richtwert'),
-    elastizitaet: kennwert('ja-aufwand-strecke-elastizitaet-schweden'),
-    dauerBezug,
-    // F(t_Bezug / 2) = h  →  e^(−a·t_Bezug/2) = 1/h − 1
-    dauerRate: -2 * Math.log(1 / ersteHaelfte - 1) / dauerBezug,
-    schussanteilErste2h: kennwert('jv-drueckjagd-schussanteil-erste-2h'),
-    hunde: {
-      jeHund: kennwert('jv-hund-strecke-je-hund-sw'),
-      bezugJe100ha: kennwert('jv-drueckjagd-hunde-je-100ha-oesterreich'),
-      hoechstJe100ha: kennwert('jv-hund-hunde-je-100ha-vogesen'),
     },
     erholung: {
       start: AKTIVITAET_PARAMETER.ansitz.jagddruck.nachBewegungsjagd,
@@ -260,9 +296,7 @@ export function gesellschaftsjagdPruefen(e) {
 
 /** Anteil der Strecke einer Bezugsjagd, der nach t Stunden gefallen ist (sa-gj-dauerkurve). */
 export function gesellschaftsjagdDaueranteil(t) {
-  if (!(t > 0)) return 0;
-  const a = G.dauerRate;
-  return (1 - Math.exp(-a * t)) / (1 - Math.exp(-a * G.dauerBezug));
+  return daueranteil(t);
 }
 
 /** Erholungsfaktor seit der letzten Bewegungsjagd auf derselben Fläche (sa-gj-erholung); null = keine. */
@@ -273,36 +307,39 @@ export function gesellschaftsjagdErholung(tage) {
   return E.start + (1 - E.start) * Math.min(1, tage / E.tage);
 }
 
-/** Bezugswerte (Entnahmeanteil je Jagd, Standdichte) je Art; null, wenn für die Art nichts belegt ist. */
-export function gesellschaftsjagdBezug(art, P = PARAMETER) {
-  if (art === 'schwarz') {
-    const s = G.schwarz;
-    return {
-      p: s.streckeJeTreiben / (s.dichte * s.flaeche / 100),
-      staende: s.schuetzen / (s.flaeche / 100),
-      kennungen: ['ja-aufwand-sauen-je-treiben-polen', 'sa-gj-bezug-bobek'],
-    };
-  }
-  if (art === 'reh' || art === 'rot') {
-    const d0 = P.arten[art].referenzdichte;
-    return {
-      p: G.streckeJe100ha[art] / d0,
-      staende: G.staendeBezug,
-      kennungen: [`jv-drueckjagd-strecke-100ha-${art}-rlp`, 'sa-gj-bezugsdichte', 'jv-drueckjagd-staende-je-100ha-richtwert', 'sa-gj-staende-bezug'],
-    };
-  }
-  return null;
+/**
+ * Bezugswerte je Art: Entnahmeanteil je Jagd `p`, Standdichte der Bezugsjagden `staende` und wirksame
+ * Bezugsstanddichte `staendeWirksam` (bei Schwarzwild mit den Hunden der Bezugsjagden); null, wenn für die
+ * Art nichts belegt ist. Seit 23.12.2026 alle drei Arten aus den Pfälzer Drückjagden mit gemessener Dichte.
+ */
+export function gesellschaftsjagdBezug(art) {
+  if (!(art in G.entnahmeBezug)) return null;
+  const H = G.hunde;
+  const hundeBezug = art === 'schwarz' ? H.bezugJe100ha : 0;
+  return {
+    p: G.entnahmeBezug[art],
+    staende: G.staendeBezug,
+    hundeJe100ha: hundeBezug,
+    staendeWirksam: G.staendeBezug + (art === 'schwarz' ? H.jeStand * hundeBezug : 0),
+    kennungen: [`bjs-pfalz-entnahme-je-jagd-${art}`, 'sa-gj-bezugsdauer'],
+    kennungenStaende: ['bjs-pfalz-schuetzendichte', ...(art === 'schwarz' ? ['jv-drueckjagd-hunde-je-100ha-oesterreich', 'sa-gj-hunde'] : [])],
+  };
 }
+
+export const JAGDFORMEN = ['drueckjagd', 'stoeberjagd'];
 
 /**
  * Erwartete (und mit `zufall` gezogene) Strecke einer Drückjagd auf Schalenwild samt Aufwand,
  * Störung und Risiken. Prüft das Recht nicht (dafür gesellschaftsjagdPruefen).
  * @param {object} e
  * @param {number} e.flaeche_ha Treibfläche
- * @param {object} e.dichte Stück je 100 ha je Art (z. B. dichten(revier))
+ * @param {object} e.dichte Frühjahrsdichte je Art in Stück je 100 ha Treibfläche (Wald). Die Bezüge gelten je
+ *   100 ha Wald (Pfälzerwald); eine Dichte je 100 ha Jagdfläche mit Feld unterschätzt die Strecke (KOPPLUNG.md).
  * @param {number} e.schuetzen Zahl der besetzten Stände
  * @param {number} [e.treiber] Treiber (nur Aufwand; Wirkung auf die Strecke nicht belegt)
- * @param {number} [e.hunde] Stöberhunde
+ * @param {number} [e.hunde] Stöberhunde (wirken bei Schwarzwild immer, bei Rehwild nur in der Stöberjagd)
+ * @param {'drueckjagd'|'stoeberjagd'} [e.jagdform] Standard Drückjagd (Pfälzer Bezug, auch Standschnaller-Jagden);
+ *   Stöberjagd: viele kurzjagende Hunde mit Durchgehern, für Rehwild an Kastl geeicht (Schätzung, mit Spanne)
  * @param {number} [e.hundefuehrer] Hundeführer ohne eigenen Stand (nur Aufwand)
  * @param {number} [e.dauer] Jagdzeit in Stunden (Standard go-jagdzeit-max)
  * @param {number|null} [e.tageSeitLetzterJagd] auf derselben Fläche; null = keine im Jahr
@@ -320,7 +357,11 @@ export function gesellschaftsjagdStrecke(e, zufall = null, P = PARAMETER) {
   const dauer = e.dauer ?? G.dauerBezug;
   if (!(dauer >= 0)) throw new Error('Gesellschaftsjagd: Dauer ≥ 0 h');
   const hunde = e.hunde ?? 0;
+  if (!(hunde >= 0)) throw new Error('Gesellschaftsjagd: Hunde ≥ 0');
   const treiber = e.treiber ?? 0;
+  const jagdform = e.jagdform ?? 'drueckjagd';
+  if (!JAGDFORMEN.includes(jagdform)) throw new Error(`Gesellschaftsjagd: unbekannte Jagdform ${jagdform}`);
+  const stoebern = jagdform === 'stoeberjagd';
   const w = e.wetter || {};
   const hinweise = [];
   const gruende = [];
@@ -334,6 +375,13 @@ export function gesellschaftsjagdStrecke(e, zufall = null, P = PARAMETER) {
   if ((e.jagdenImJahr ?? 0) >= G.erholung.jagdenJeJahr) hinweise.push(`Empfohlen ist ${G.erholung.jagdenJeJahr} Drückjagd je Revierteil und Jahr; jede weitere bringt weniger und beunruhigt das Wild.`);
   if (e.tageSeitLetzterJagd != null && e.tageSeitLetzterJagd < G.erholung.tage) hinweise.push(`Zwischen zwei Bewegungsjagden auf derselben Fläche sollen mindestens ${G.erholung.tage / 7} Wochen liegen.`);
   if (hunde === 0 && treiber === 0) hinweise.push('Ohne Hunde und Treiber ist das eine Ansitzdrückjagd; die Strecke ist dafür nicht getrennt belegt.');
+  if (stoebern) {
+    const S = G.stoeberReh;
+    hinweise.push('Die Rehstrecke einer Stöberjagd ist an einem einzigen Revier (Kastl) geschätzt, dessen Rehdichte nicht gemessen ist; sieh dir die Spanne an.');
+    if (hunde / flaeche100 < S.mindestJe100ha) hinweise.push(`In Kastl jagten mindestens ${S.mindestJe100ha.toFixed(1).replace('.', ',')} Stöberhunde je 100 ha; mit weniger Hunden rechnet das Modell die Stöberwirkung nur anteilig.`);
+    if (A < S.flaecheBezug[0]) hinweise.push(`Die Kastler Jagden umfassten ${S.flaecheBezug[0]}–${S.flaecheBezug[1]} ha; auf kleineren Flächen verlässt vermutlich mehr Wild das Treiben, das rechnet das Modell nicht.`);
+    if ((e.dichte?.rot ?? 0) > 0) hinweise.push('Für Rotwild ist keine Wirkung der Stöberjagd belegt; es wird wie bei einer Drückjagd gerechnet.');
+  }
 
   const fT = faktor('dauer', gesellschaftsjagdDaueranteil(dauer), ['ja-bj-streckenanteil-erste-haelfte', 'go-jagdzeit-max', 'sa-gj-dauerkurve', 'sa-gj-bezugsdauer']);
   const fR = faktor('erholung', gesellschaftsjagdErholung(e.tageSeitLetzterJagd), ['sa-gj-erholung', 'sa-akt-jagddruck', 'go-abstand-jagden-min']);
@@ -352,11 +400,27 @@ export function gesellschaftsjagdStrecke(e, zufall = null, P = PARAMETER) {
     const N = D * flaeche100;
     const f = [];
     const s = e.schuetzen;
-    f.push(faktor('staende', ((s / flaeche100) / bezug.staende) ** G.elastizitaet,
-      [...bezug.kennungen.filter((k) => k.includes('staende')), 'ja-aufwand-strecke-elastizitaet-schweden', 'sa-gj-elastizitaet']));
+    const eps = G.elastizitaet;
+    // Hunde als Standäquivalente: Schwarzwild immer, Rehwild nur bei der Stöberjagd; nie weniger Strecke
+    let hundRegel = null;
+    if (art === 'schwarz') hundRegel = { jeStand: G.hunde.jeStand, spanne: null, hoechst: G.hunde.hoechstJe100ha,
+      kennungen: ['sa-gj-hunde', 'jv-hund-strecke-je-hund-sw', 'jv-hund-hunde-je-100ha-vogesen', 'sa-gj-elastizitaet'],
+      hinweis: `Ein Stöberhund zählt wie ${G.hunde.jeStand === 1 ? 'ein zusätzlicher Stand' : `${G.hunde.jeStand} zusätzliche Stände`} (Spielannahme); höchstens ${String(G.hunde.hoechstJe100ha).replace('.', ',')} Hunde je 100 ha wirken.` };
+    if (art === 'reh' && stoebern) hundRegel = { jeStand: G.stoeberReh.jeStand, spanne: G.stoeberReh.spanne, hoechst: G.stoeberReh.hoechstJe100ha,
+      kennungen: ['sa-gj-reh-stoeberjagd', 'bjs-kastl-rehe-je-100ha', 'bjs-kastl-rehe-je-jagd', 'bjs-kastl-streckendichte-jahr', 'sa-gj-elastizitaet'],
+      hinweis: 'Stöberjagd: an Kastl geschätzt, die Kastler Rehdichte ist nicht gemessen (Spanne in erwartetSpanne).' };
+    const hundeWirksam = hundRegel ? Math.min(hunde, hundRegel.hoechst * flaeche100) : 0;
+    const hundAequ = (w0) => w0 * hundeWirksam;
+    f.push(faktor('staende', ((s / flaeche100) / bezug.staendeWirksam) ** eps,
+      [...bezug.kennungenStaende, 'ja-aufwand-strecke-elastizitaet-schweden', 'sa-gj-elastizitaet']));
+    if (hundRegel) {
+      const hf = (w0) => (s > 0 ? ((s + hundAequ(w0)) / s) ** eps : 1);
+      f.push(faktor('hunde', hf(hundRegel.jeStand), hundRegel.kennungen, hundRegel.hinweis));
+    }
     if (art === 'schwarz' && w.starkregen && s > 0) {
+      const a0 = hundAequ(hundRegel.jeStand);
       const sRegen = Math.max(0, s - G.starkregenSchuetzen);
-      f.push(faktor('starkregen', (sRegen / s) ** G.elastizitaet, ['tw-sw-drueckjagd-starkregen-schuetzenaequivalent', 'sa-gj-elastizitaet'],
+      f.push(faktor('starkregen', ((sRegen + a0) / (s + a0)) ** eps, ['tw-sw-drueckjagd-starkregen-schuetzenaequivalent', 'sa-gj-elastizitaet'],
         'Starker Regen wirkt wie weniger Schützen.'));
     }
     f.push(fT, fR);
@@ -369,15 +433,12 @@ export function gesellschaftsjagdStrecke(e, zufall = null, P = PARAMETER) {
     const k = kBezug * f.reduce((p, x) => p * x.wert, 1);
     const ohneSchuss = abgebrochen || s === 0 || dauer === 0;
     const pEntnahme = ohneSchuss ? 0 : 1 - Math.exp(-k);
-    let E = N * pEntnahme;
-    let hundeStueck = 0;
-    if (art === 'schwarz' && !ohneSchuss) {
-      const H = G.hunde;
-      const wirksam = Math.min(hunde / flaeche100, H.hoechstJe100ha);
-      hundeStueck = H.jeHund * (wirksam - H.bezugJe100ha) * flaeche100;
-      f.push(faktor('hunde', hundeStueck, ['jv-hund-strecke-je-hund-sw', 'jv-drueckjagd-hunde-je-100ha-oesterreich', 'jv-hund-hunde-je-100ha-vogesen', 'sa-gj-hunde'],
-        'Zusätzliche Sauen je Jagd (Summand, kein Faktor).'));
-      E = Math.min(N, Math.max(0, E + hundeStueck));
+    const E = N * pEntnahme;
+    // Spanne aus der Spanne des Standäquivalents (nur Stöberjagd auf Rehwild; Schätzung)
+    let erwartetSpanne = null;
+    if (hundRegel?.spanne && s > 0) {
+      const ohneHund = k / ((s + hundAequ(hundRegel.jeStand)) / s) ** eps;
+      erwartetSpanne = hundRegel.spanne.map((w0) => (ohneSchuss ? 0 : N * (1 - Math.exp(-ohneHund * ((s + hundAequ(w0)) / s) ** eps))));
     }
     const r = {
       dichte: D,
@@ -389,6 +450,7 @@ export function gesellschaftsjagdStrecke(e, zufall = null, P = PARAMETER) {
       alt: E * (1 - G.jungAnteil[art]),
       faktoren: [faktor('bezug', bezug.p, bezug.kennungen), ...f],
     };
+    if (erwartetSpanne) r.erwartetSpanne = erwartetSpanne;
     if (zufall) {
       const n = Math.round(N);
       const pz = N > 0 ? Math.min(1, E / N) : 0;
@@ -445,7 +507,7 @@ export function gesellschaftsjagdStrecke(e, zufall = null, P = PARAMETER) {
   if (!mitSauen && hunde > 0) hinweise.push('Verletzungsraten der Hunde sind nur für Jagden mit Schwarzwild belegt.');
   if (treiber > 0) hinweise.push('Die Wirkung der Treiber auf die Strecke ist nicht belegt; sie zählen nur beim Aufwand.');
 
-  const r = { abgebrochen, gruende, arten: ergebnisArten, summe: { erwartet: summeE }, stundenJeStueck, aufwand, stoerung, risiken, hinweise };
+  const r = { abgebrochen, gruende, jagdform, arten: ergebnisArten, summe: { erwartet: summeE }, stundenJeStueck, aufwand, stoerung, risiken, hinweise };
   if (zufall) r.summe.gezogen = summeZ;
   return r;
 }

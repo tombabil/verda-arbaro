@@ -239,7 +239,7 @@ Gleichungen:
 
 ## Pirsch, Gesellschaftsjagd und Niederwild-Treibjagd (jagdarten.js)
 
-Stand 22.12.2026. Alle Zahlen über Kennungen; Texte für Spielende in der Du-Form. Keine Euro-Beträge: Standgeld, Hundegeld, Drückjagdböcke und Kirrfutter rechnet das Wirtschaftsmodul (KOPPLUNG.md).
+Stand 22.12.2026, Strecke der Gesellschaftsjagd nachgeführt am 23.12.2026. Alle Zahlen über Kennungen; Texte für Spielende in der Du-Form. Keine Euro-Beträge: Standgeld, Hundegeld, Drückjagdböcke und Kirrfutter rechnet das Wirtschaftsmodul (KOPPLUNG.md).
 
 **Pirsch** (`pirschErfolg(e, o)`). Gleiche Kette wie der Ansitz (`aktEinzeljagdErfolg`, gemeinsamer Rechenkern; `aktAnsitzErfolg` rechnet unverändert). Statt des Ortsfaktors wirkt der Anblickfaktor a_P, nach dem Anblick der Erlegungsfaktor e_P:
 
@@ -259,28 +259,38 @@ Die Stunden je Stück auf der Pirsch sind nicht belegt; das Ergebnis ist deshalb
 
 **Gesellschaftsjagd: Recht** (`gesellschaftsjagdPruefen(e)`). Prüft, ob mehr als vier Jagdausübende teilnehmen (`go-gesellschaftsjagd-min-teilnehmer`), und dann je Teilnehmer den höchstens ein Jahr alten Schießnachweis bei Jagden mit bewegtem Wild (`go-schiessnachweis-max-alter`, ThJG § 29 Abs. 2), den Ausschluss von Jugendjagdscheininhabern (`go-jugendjagdschein-alter`), die Mindestdeckung der Jagdhaftpflicht (`go-haftpflicht-*`), brauchbare Hunde (ThJG § 39 Abs. 1), Anzeige und Zahl beim Überjagen (`go-ueberjagen-anzeige-vorlauf`, `go-ueberjagen-max-jagden-jahr`), den Jagdleiter (VSG 4.4) und das Verbot der Treibjagd auf Schalenwild außer Schwarzwild (ThJG § 29 Abs. 3 Nr. 2; gilt auch unter fünf Jägern). Jeder Grund hat `regel`, `text` (Du-Form), `beleg`, `ordnungswidrigkeit` und bei Ordnungswidrigkeit `bussgeldMax` (`go-bussgeld-max-thjg`).
 
-**Gesellschaftsjagd: Strecke** (`gesellschaftsjagdStrecke(e, zufall)`), je Art:
+**Gesellschaftsjagd: Strecke** (`gesellschaftsjagdStrecke(e, zufall)`), je Art (Stand 23.12.2026, Nachrecherche „Strecke von Bewegungsjagden“):
 
 ```
-N = D · A / 100
-k = k_Bezug · (s / s_Bezug)^ε · F(t) · R(Tage) · W          k_Bezug = −ln(1 − p_Bezug)
-E = min(N, max(0, N · (1 − e^(−k)) + h_S))
+N = D · A / 100                                   D Frühjahrsdichte je 100 ha Treibfläche (Wald)
+k = k_Bezug · (s / A·100 / s_Bezug)^ε · ((s + w · H_w) / s)^ε · F(t) · R(Tage) · W     k_Bezug = −ln(1 − p_Bezug)
+E = N · (1 − e^(−k))
+H_w = min(Hunde, h_max · A / 100)                 wirksame Hunde
 F(t) = (1 − e^(−a·t)) / (1 − e^(−a·t_Bezug)),  F(t_Bezug/2) = 0,74
 R = R₀ + (1 − R₀) · min(1, Tage / 28)
-h_S = 0,063 · (min(Hunde/100 ha, 8,7) − 4,5) · A / 100        (nur Schwarzwild)
 ```
+
+Die beiden Standfaktoren zusammen sind ((Stände + w · wirksame Hunde) / 100 ha / s_Bezug)^ε: Hunde zählen als Standäquivalente. Weil w ≥ 0 ist, mindern Hunde die Strecke nie, und bei gleicher Schützen- und Hundezahl wächst die Strecke mit der Fläche.
 
 | Größe | Kennung | Herkunft |
 |---|---|---|
-| p_Bezug Schwarzwild 0,148 bei 20 Ständen/100 ha | `ja-aufwand-sauen-je-treiben-polen`, `sa-gj-bezug-bobek` | Polen, 0,55–1,87 Sauen je Treiben bei 6,5–12,2 Sauen/km²; Mitten paarweise (Annahme) |
-| p_Bezug Reh 0,056, Rotwild 0,19 bei 15 Ständen/100 ha | `jv-drueckjagd-strecke-100ha-{reh,rot}-rlp`, `sa-gj-bezugsdichte`, `jv-drueckjagd-staende-je-100ha-richtwert`, `sa-gj-staende-bezug` | Pfälzerwald je 100 ha Treibfläche, bezogen auf die Referenzdichte des Moduls (Annahme) |
+| p_Bezug Reh 0,078, Rotwild 0,23, Schwarzwild 0,20 je Jagd | `bjs-pfalz-entnahme-je-jagd-{reh,rot,schwarz}` | Pfälzerwald: Strecke je 100 ha Treibfläche / gemessene Dichte je 100 ha Wald (Schätzung, Dichte und Strecke aus verschiedenen Jahren) |
+| s_Bezug 16 Stände/100 ha | `bjs-pfalz-schuetzendichte` | Pfälzerwald, aus der Grafik abgelesen (13–20) |
+| Schwarzwild: w = 1 (0–5), h_max 8,7/100 ha; Bezugsjagden mit 4,5 Hunden/100 ha, also s_Bezug = 16 + 4,5 | `sa-gj-hunde`, `jv-hund-strecke-je-hund-sw`, `jv-hund-hunde-je-100ha-vogesen`, `jv-drueckjagd-hunde-je-100ha-oesterreich` | Spielannahme: ein Stöberhund wie ein Stand; aus der Hundeelastizität in Kampanien (0,063 Sauen je Hund bei 1,81 Sauen und 8,2 Hunden je Jagd) mit ε; nicht ursächlich, im Apennin ohne Wirkung |
+| Rehwild, Jagdform `stoeberjagd`: w ≈ 27 (20–41), h_max = Kastler Hundedichte 4,5/100 ha | `sa-gj-reh-stoeberjagd`, `bjs-kastl-rehe-je-100ha`, `bjs-kastl-rehe-je-jagd`, `bjs-kastl-streckendichte-jahr` | Spielannahme (Schätzung): w so, dass die Kastler Jagd (575 ha, 53,5 Schützen, 26 Hunde, 2,5 h) bei der geschätzten Dichte 16,5 (13–20) Rehe je 100 ha 5,6 Rehe je 100 ha liefert; die Enden der Dichte geben `erwartetSpanne` |
+| Rehwild in der Drückjagd, Rotwild immer: w = 0 | – | Hundewirkung nicht belegt |
 | ε = 0,8 | `ja-aufwand-strecke-elastizitaet-schweden`, `sa-gj-elastizitaet` | Rehe Schweden, auf Standdichte und alle Arten übertragen |
 | Streckenverlauf, t_Bezug = 3 h | `ja-bj-streckenanteil-erste-haelfte`, `go-jagdzeit-max`, `sa-gj-dauerkurve`, `sa-gj-bezugsdauer` | Form Annahme; trifft „90 % der Schüsse in 2 h“ auf 86 % |
 | Erholung R₀ = 0,3, 4 Wochen | `sa-akt-jagddruck`, `go-abstand-jagden-min`, `sa-gj-erholung` | Annahme |
-| Hunde | `jv-hund-strecke-je-hund-sw`, `jv-drueckjagd-hunde-je-100ha-oesterreich`, `jv-hund-hunde-je-100ha-vogesen`, `sa-gj-hunde` | Schätzung, nicht ursächlich; nur Sauen |
 | Starker Regen: 4 Schützen weniger (Sauen) | `tw-sw-drueckjagd-starkregen-schuetzenaequivalent` | belegt; ob es regnet, gibt der Aufrufer an (`wetter.starkregen`) |
 | Wetter Reh im Winter | `tw-reh-bewegungsjagd-rr-*` über `aktWetterfaktor(…, jagdart: 'bewegungsjagd')` | belegt (Bayern) |
 | Jungtieranteil | `jv-drueckjagd-{reh-kitz,rot-kaelber,schwarz-frischlings}anteil-baysf` | belegt |
+
+Jagdform (`e.jagdform`): `drueckjagd` (Standard; Pfälzer Bezug, gilt auch für Standschnaller-Jagden mit wenigen Hunden wie in Niederösterreich) oder `stoeberjagd` (viele kurzjagende Hunde mit Durchgehern). Die Stöberjagd wirkt nur auf Rehwild; ihre Rehstrecke ist eine Schätzung an einem einzigen Revier, deshalb steht bei Rehwild zusätzlich `erwartetSpanne` und ein Hinweis in der Du-Form. Auf Flächen unter 550 ha und unter 3,7 Hunden je 100 ha gibt es je einen Hinweis; einen Abschlag für kleine Flächen rechnet das Modell nicht (nicht belegt).
+
+Dichte: Die Bezüge gelten je 100 ha Wald (Pfälzerwald, Polen). `dichte` soll deshalb die Dichte in der Treibfläche sein, nicht die Dichte je 100 ha Jagdfläche mit Feld; die Referenzdichten des Moduls (Reh 6,28, Sau 0,84) sind Werte je 100 ha Jagdfläche (KOPPLUNG.md).
+
+Bis 22.12.2026 stand für Sauen ein Summand h_S = 0,063 · (min(Hunde/100 ha; 8,7) − 4,5) · A/100 in der Rechnung. Er wurde unter 4,5 Hunden je 100 ha negativ und wuchs mit der Fläche; große Jagden mit wenigen Hunden ergaben null Sauen (PRUEFBERICHT 16).
 
 Mit `zufall` zieht die Funktion je Art binomial aus dem gerundeten Bestand (`gezogen`, `gezogenJung`). Damwild und Muffelwild haben keine Drückjagdstrecke in der Wissensbasis und werden nicht gerechnet (Hinweis). Treiber wirken nur auf den Aufwand. Schlechte Sicht (`wetter.sichtSchlecht`) bricht die Jagd ab (VSG 4.4 § 4 Abs. 13); Tiefschnee, zu lange Jagdzeit und zu kurze Abstände ergeben Hinweise, kein Verbot.
 
@@ -314,7 +324,7 @@ Alle in `annahmen.json` mit Begründung und dem, was sie ersetzen würde. Die wi
 10. Schälprozente 2013 als Jahresrate bei Rotwild-Referenzdichte; Schälbereich und Fäule der Fichte für alle Arten.
 11. Gutachten: Höhenbereich ab 0,2 m, Gruppenbildung, Definition der Mischbaumarten.
 12. Frischlingsanteil 60 % am Schwarzwildabschuss.
-13. Pirsch und Gesellschaftsjagd: Übertragungen vom Ansitz und von Bezugsjagden ohne Dichteangabe (`sa-pirsch-*`, `sa-gj-*`); Niederwild: Dichtebezug der Strecke je Schütze und Stufen der Regeln aus Größenbezeichnungen (`sa-tn-*`).
+13. Pirsch und Gesellschaftsjagd: Übertragungen vom Ansitz und Rahmen der Bezugsjagden (`sa-pirsch-*`, `sa-gj-*`; Hundewirkung und Stöberjagd auf Rehwild als Schätzung); Niederwild: Dichtebezug der Strecke je Schütze und Stufen der Regeln aus Größenbezeichnungen (`sa-tn-*`).
 
 ## Grenzen
 
@@ -327,7 +337,7 @@ Alle in `annahmen.json` mit Begründung und dem, was sie ersetzen würde. Die wi
 - Die Dichte-Verbiss-Beziehung ist im belegten Bereich flach (ε = 0,15), darunter linear (nicht belegt). Mehr Wild als im Landesmittel erhöht den Verbiss wenig; eine Absenkung unter rund 60 % der Thüringer Rehdichte senkt ihn stark. Die Studie fand die Stufe nur unter einem Jagdregime mit Ziel Verbissminderung; das Modell bildet das Regime nur über die Schwerpunktbejagung ab.
 - Die Richtwert-Gliederung für Rotwild entnimmt mehr weibliches Wild; ohne höhere natürliche Sterblichkeit der Hirsche (nicht belegt) verschiebt sich im Modell das Geschlechterverhältnis.
 - Dam- und Muffelwild ohne Referenzdichte.
-- Pirsch ohne eigene Messung; Gesellschaftsjagd geeicht an polnischen Treiben (Sauen) und Pfälzer Strecken je 100 ha (Reh, Rotwild). Die Strecke je Schütze liegt unter den geschätzten 0,1–0,5 Stück (PRUEFBERICHT 15).
+- Pirsch ohne eigene Messung; Gesellschaftsjagd geeicht an den Pfälzer Drückjagden mit gemessener Dichte (alle drei Arten), die Stöberjagd auf Rehwild an Kastl mit geschätzter Dichte. Intensive Jagden in Berlin und revierübergreifende Jagden (Schönbuch) trifft das Modell weiterhin nicht; die Dichten dort sind unbekannt (PRUEFBERICHT 16).
 - Wildbret der Dam- und Muffelklassen nur aus dem Gewicht alter weiblicher Tiere.
 
 ## Ausführen
