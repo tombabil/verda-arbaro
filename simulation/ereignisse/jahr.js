@@ -114,25 +114,84 @@ const ARTEN = () => Object.keys(annahme('sturm-artgruppen'));
  */
 export function bestandJahr({ bestand, info, kontext = {}, zustand = {}, aktionen = {}, zufall, optionen = {} }) {
   if (typeof zufall !== 'function') throw new Error('bestandJahr braucht eine Zufallsfunktion');
+  // Stand 6: Winter- und Sommerteil getrennt (bestandWinter, bestandSommer); in einem Aufruf hintereinander, auf
+  // demselben Bestand und demselben Zufallsstrom, ergibt das genau die bisherige Rechnung.
+  const w = bestandWinter({ bestand, info, kontext, zufall, optionen });
+  const s = bestandSommer({ bestand, winter: w, info, kontext, zustand, aktionen, zufall, optionen });
+  const abgaenge = [...w.abgaenge, ...s.abgaenge];
+  return { ...s, abgaenge, summe: summeJeUrsache(abgaenge) };
+}
+
+function summeJeUrsache(abgaenge) {
+  const summe = {};
+  for (const a of abgaenge) {
+    const s = summe[a.ursache] || (summe[a.ursache] = { n: 0, volumen: 0 });
+    s.n += a.n;
+    s.volumen += a.volumen;
+  }
+  return summe;
+}
+
+function gemeinsames(bestand, info, kontext, zufall, optionen) {
   const g = schwierigkeit(info.grad);
   const vol = volumenFunktion(optionen);
   const F = bestand.flaeche;
   const ktx = { hoehenstufe: bestand.standort?.hoehenstufe ?? 'planar_kollin', ...kontext };
   const baeume = sortiert(bestand.baeume);
   const rest = restListe(baeume);
-  const gemein = { baeume, rest, flaeche: F, zufall, vol };
+  return { g, ktx, gemein: { baeume, rest, flaeche: F, zufall, vol } };
+}
 
+/**
+ * Winterteil eines Bestandsjahres (Stand 6): Sturm und Schneebruch. Verändert den Bestand nicht. Der Sommerteil
+ * (bestandSommer) setzt denselben Zufallsstrom fort und braucht den Bestand im Stand vor dem Winterteil; dazwischen
+ * darf der Aufrufer die Winterabgänge anwenden und über die Aufarbeitung entscheiden.
+ * @param {object} o wie bestandJahr ohne zustand und aktionen
+ * @returns {{ jahr, abgaenge: object[], summe, sturmholzFichte: number, getroffen: { sturm, schnee } }}
+ *   abgaenge: Sturm (Ursache sturm), danach Schneebruch (Ursache schneebruch); reine Daten (JSON)
+ */
+export function bestandWinter({ bestand, info, kontext = {}, zufall, optionen = {} }) {
+  if (typeof zufall !== 'function') throw new Error('bestandWinter braucht eine Zufallsfunktion');
+  const { g, ktx, gemein } = gemeinsames(bestand, info, kontext, zufall, optionen);
   const sturm = sturmBestand({ ...gemein, kontext: ktx, grossereignis: info.grosssturm, grundlastFaktor: info.sturmGrundlastFaktor ?? 1, grad: g });
   const schnee = schneeBestand({ ...gemein, kontext: ktx, grossereignis: info.grossschnee, grad: g });
+  const abgaenge = [...sturm.abgaenge, ...schnee.abgaenge];
+  return {
+    jahr: info.jahr,
+    abgaenge,
+    summe: summeJeUrsache(abgaenge),
+    sturmholzFichte: sturm.sturmholzFichte,
+    getroffen: { sturm: sturm.getroffen, schnee: schnee.getroffen },
+  };
+}
+
+/**
+ * Sommerteil eines Bestandsjahres (Stand 6): Buchdrucker (mit dem frischen Sturm- und Bruchholz des Winterteils),
+ * Dürre, Waldbrand, Eschentriebsterben, Nonne. Verändert den Bestand nicht.
+ * @param {object} o wie bestandJahr, dazu
+ * @param {object} o.bestand Bestand im Stand vor dem Winterteil (dieselben Bäume mit denselben Stammzahlen)
+ * @param {object} o.winter Rückgabe von bestandWinter für diesen Bestand und dieses Jahr
+ * @param {() => number} o.zufall derselbe Strom wie beim Winterteil, dort fortgesetzt
+ * @returns wie bestandJahr, aber abgaenge und summe nur des Sommerteils
+ */
+export function bestandSommer({ bestand, winter, info, kontext = {}, zustand = {}, aktionen = {}, zufall, optionen = {} }) {
+  if (typeof zufall !== 'function') throw new Error('bestandSommer braucht eine Zufallsfunktion');
+  if (!winter || !Array.isArray(winter.abgaenge)) throw new Error('bestandSommer braucht den Winterteil (bestandWinter)');
+  const { g, ktx, gemein } = gemeinsames(bestand, info, kontext, zufall, optionen);
+  const { baeume, rest } = gemein;
+  // Restliste wie nach dem Winterteil: dieselben Subtraktionen in derselben Reihenfolge wie in abgang()
+  for (const a of winter.abgaenge) rest.set(a.id, (rest.get(a.id) ?? 0) - a.n);
+  const sturmAbgaenge = winter.abgaenge.filter((a) => a.ursache === 'sturm');
+  const schneeAbgaenge = winter.abgaenge.filter((a) => a.ursache !== 'sturm');
   const sRef = annahme('kaefer-sanierung-referenz');
   const auf = aktionen.sturmholzAufarbeitung == null ? sRef : aktionen.sturmholzAufarbeitung;
-  const schneeFichte = schnee.abgaenge.filter((a) => a.art === 'fichte').reduce((s, a) => s + a.volumen, 0);
-  const liegendFichte = (sturm.sturmholzFichte + schneeFichte) * (1 - auf);
+  const schneeFichte = schneeAbgaenge.filter((a) => a.art === 'fichte').reduce((s, a) => s + a.volumen, 0);
+  const liegendFichte = (winter.sturmholzFichte + schneeFichte) * (1 - auf);
   // Stand 4: Befallsnester (nur mit optionen.nester und Baumkoordinaten); Quellen sind auch die frisch geworfenen Fichten
   const nester = !!optionen.nester;
   const lage = new Map(baeume.map((b) => [b.id, b]));
   const bruchFichte = nester && auf < 1
-    ? [...sturm.abgaenge, ...schnee.abgaenge].filter((a) => a.art === 'fichte').map((a) => lage.get(a.id))
+    ? [...sturmAbgaenge, ...schneeAbgaenge].filter((a) => a.art === 'fichte').map((a) => lage.get(a.id))
       .filter((b) => b && Number.isFinite(b.x) && Number.isFinite(b.y)).map((b) => ({ x: b.x, y: b.y, n: 1 - auf }))
     : [];
   const kaefer = kaeferBestand({
@@ -144,23 +203,17 @@ export function bestandJahr({ bestand, info, kontext = {}, zustand = {}, aktione
   const esche = escheBestand({ ...gemein, kontext: ktx });
   const nonne = nonneBestand({ ...gemein, lage: info.nonne ?? null, kontext: ktx });
 
-  const abgaenge = [...sturm.abgaenge, ...schnee.abgaenge, ...kaefer.abgaenge, ...duerre.abgaenge, ...brand.abgaenge, ...esche.abgaenge, ...nonne.abgaenge];
-  const summe = {};
-  for (const a of abgaenge) {
-    const s = summe[a.ursache] || (summe[a.ursache] = { n: 0, volumen: 0 });
-    s.n += a.n;
-    s.volumen += a.volumen;
-  }
+  const abgaenge = [...kaefer.abgaenge, ...duerre.abgaenge, ...brand.abgaenge, ...esche.abgaenge, ...nonne.abgaenge];
   const zf = {};
   for (const a of ARTEN()) zf[a] = zuwachsfaktor(a, info.witterung.hti);
   return {
     jahr: info.jahr,
     abgaenge,
-    summe,
+    summe: summeJeUrsache(abgaenge),
     zuwachsfaktor: zf,
     ereignisse: {
-      grosssturm: info.grosssturm ? { name: info.grosssturm.name, getroffen: sturm.getroffen } : null,
-      grossschnee: info.grossschnee ? { name: info.grossschnee.name, typ: info.grossschnee.typ ?? null, getroffen: schnee.getroffen } : null,
+      grosssturm: info.grosssturm ? { name: info.grosssturm.name, getroffen: winter.getroffen.sturm } : null,
+      grossschnee: info.grossschnee ? { name: info.grossschnee.name, typ: info.grossschnee.typ ?? null, getroffen: winter.getroffen.schnee } : null,
       mittelsturm: info.mittelsturm ? { name: info.mittelsturm.name } : null,
       nonne: info.nonne?.phase ? { phase: info.nonne.phase, frass: nonne.frass, kahlfrass: nonne.kahlfrass } : null,
       spaetfrost: info.spaetfrost ?? null,

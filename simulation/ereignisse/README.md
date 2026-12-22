@@ -17,7 +17,7 @@ Lizenz: Code AGPL-3.0-only, Daten (`*.json`) CC BY-SA 4.0.
 | Datei | Inhalt |
 |---|---|
 | `index.js` | öffentliche Schnittstelle |
-| `jahr.js` | Jahresablauf: Region (`regionJahr`), Bestand (`bestandJahr`), beides (`ereignisseJahr`), beobachtete Geschichte (`regionAusGeschichte`) |
+| `jahr.js` | Jahresablauf: Region (`regionJahr`), Bestand (`bestandJahr` = `bestandWinter` + `bestandSommer`), beides (`ereignisseJahr`), beobachtete Geschichte (`regionAusGeschichte`) |
 | `klima.js` | Witterungsjahr, Hitze-Trocken-Index, DWD-Reihe 1961–2026, Generator, Buchdrucker-Generationen |
 | `klimapfade.js` | Klimapfade „keiner“, „schwach“, „mittel“, „stark“ (Stand 5) |
 | `phaenologie.js` | Buchdrucker-Phänologie aus Tageswerten: Schwärmen, Befall, Generationen, Winterruhe (Stand 5) |
@@ -116,6 +116,22 @@ Sturm → Schneebruch (Winter) → Buchdrucker (nutzt das frische Bruchholz) →
 (`{ phase, jahre }`), `spaetfrost`, `klimapfad`, `klimaDelta`, `grossschnee.typ` und `duerre.htiAusloeser`.
 Ob der Kern die Abgänge vor oder nach seiner eigenen Sterblichkeit anwendet, entscheidet er. Der Anteil `anteil`
 bezieht sich auf den Baum zu Jahresbeginn.
+
+**Winter- und Sommerteil (22.12.2026).** Für Aufrufer mit laufender Zeit lässt sich `bestandJahr` in seine zwei
+Hälften teilen, ohne dass sich etwas ändert:
+
+```js
+const w = bestandWinter({ bestand, info, kontext, zufall, optionen });            // Sturm, Schneebruch
+// … Winterabgänge anwenden, Zeit vergeht; w ist reines JSON …
+const s = bestandSommer({ bestand /* wie vor dem Winter */, winter: w, info, kontext, zustand, aktionen, zufall /* derselbe Strom, fortgesetzt */, optionen });
+```
+
+`w` liefert `{ jahr, abgaenge, summe, sturmholzFichte, getroffen }`, `s` die Sommerabgänge (Käfer, Dürre, Brand,
+Esche, Nonne) mit `summe`, `zuwachsfaktor`, `ereignisse` und `zustand` wie `bestandJahr`. `bestandSommer` rechnet die
+übrig gebliebenen Stämme aus dem Bestand vor dem Winter und den Winterabgängen nach; darum braucht es den Bestand
+**vor** dem Winterschaden. `bestandJahr` ist jetzt genau diese Abfolge; Winterteil + Sommerteil ergeben Abgang für
+Abgang dasselbe (Test `test/phasen.test.js`, Jahre 2007, 2018, 2019 mit Nestern und Aktionen, Sommerteil auf einer
+Kopie und mit dem Winterteil über JSON). Die Schadensrechnung selbst ist unverändert.
 
 ## Verhältnis zur Grundsterblichkeit des Kerns (keine Doppelzählung)
 

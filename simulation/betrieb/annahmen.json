@@ -241,5 +241,34 @@
     "regel": "Eine Planangabe teilflaechen teilt einen Bestand zu Jahresbeginn (Kern teileBestand mit Kreis-, Femel- oder Saumteil). Der Teil wird ein eigener Bestand mit Kontext, Schutz, Ereigniszustand und letztem Eingriff des Ausgangsbestands; ein mitgegebener Eingriff wirkt im Winter desselben Jahres auf den Teil. Die Hiebsfläche wird gegen die FSC-Höchstfläche geprüft (Meldung, kein Abbruch).",
     "begruendung": "Verzahnung 22.12.2026. Femel-, Loch- und Saumhiebe sind im Kern als Teilung des Bestands angelegt; der Betrieb übernimmt die Bestandsdaten unverändert, damit Ereignisse und Verbiss am Teil wie am Ganzen weiterlaufen.",
     "status": "spielannahme"
+  },
+  {
+    "id": "sa-phasen",
+    "regel": "Das Betriebsjahr lässt sich in Phasen rechnen (phasen.js): beginneJahr, hiebe oder einzelne eingriff, winterwurf (Sturm, Schneebruch), schaeden (Abgänge anwenden, auf Wunsch je Ursache), aufarbeitung (Schadholz oder Totholz nach der Planangabe aufarbeitung), fruehjahr, sommerwurf (Käfer, Dürre, Brand, Eschentriebsterben, Nonne), wachstum, abschluss. jahr() ruft sie in dieser Reihenfolge: Hiebe, Winterwurf, Winterschäden anwenden und verbuchen, Frühjahr, Sommerwurf, Sommerschäden anwenden und verbuchen, Wachstum, Abschluss. Der Sommerwurf setzt den Zufallsstrom des Winterwurfs fort und rechnet auf dem Bestand vor dem Winterschaden. Ein Eingriff nach dem Winterwurf wirkt auf den Bestand, wie er dann ist; Bäume, die er ganz entnimmt, entfallen aus den noch nicht angewandten Abgängen. Die Aufarbeitung gilt für alle bis dahin angewandten Abgänge eines Bestands; im Sommerwurf zählt die Planangabe zum Zeitpunkt des Aufrufs als Sanierung und Sturmholzaufarbeitung (sa-aufarbeitung-anteil).",
+    "begruendung": "Entscheidung vom 22.12.2026: Schäden sollen bei laufender Zeit am Ereignistag sichtbar werden und je Baum ihre Ursache tragen. In der festen Reihenfolge ergeben die Phasen genau das Ergebnis des bisherigen jahr() (geprüft über mehrere Jahre und Szenarien, Test phasen.test.js), weil Frühjahr und Schäden verschiedene Teile des Bestands verändern (Verjüngung und Schutz gegenüber Bäumen und Totholz) und jeder Bestand eigene Zufallsströme hat. Dass Bäume, die schon gefällt sind, nicht mehr durch ein Ereignis abgehen können, ist die einzige neue Regel; in jahr() kommt der Fall nicht vor, weil dort alle Hiebe vor dem Winterwurf liegen.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-ereignistermin",
+    "wert": {
+      "winter": [
+        "sturm",
+        "schneebruch"
+      ],
+      "fruehjahr": [
+        "spaetfrost",
+        "schneebruch (Nassschnee Typ spaetfruehjahr)"
+      ],
+      "sommer": [
+        "borkenkaefer",
+        "duerre",
+        "waldbrand",
+        "eschentriebsterben",
+        "nonne"
+      ]
+    },
+    "regel": "ereignistermine() legt jede Schadursache auf einen Tag ihrer Phase (Kalenderfenster sa-kalender-phasen): Sturm und Schneebruch in den Winter, der Nassschnee des Typs Spätfrühjahr und der Spätfrost ins Frühjahr, Buchdrucker, Dürre, Waldbrand, Eschentriebsterben und Nonne in den Sommer. Der Tag ist gleichverteilt über die Tage der Phase; je Ursache wird genau ein Zufallswert aus dem Strom des Aufrufers gezogen, in der festen Reihenfolge SCHADENSURSACHEN.",
+    "begruendung": "Die Phasen folgen sa-jahreszeiten (Großstürme im Winter, Sommerschäden vor dem Wachstum) und dem Nassschnee-Typ des Ereignismoduls. Einen Tag innerhalb der Phase liefert das Modul nicht, weil es kein Tageswetter gibt (README, Schnittstelle für laufende Zeit, Punkt 2 und 6); die Gleichverteilung legt keine fachliche Aussage nahe. Die feste Zahl der Ziehungen macht die Termine unabhängig von der Schadenslage. Ersetzen durch Auslöser aus dem Tageswetter (Sturmtag, Schwärmbeginn aus Gradtagen, Waldbrandstufe), sobald ein Tageswettermodell vorliegt.",
+    "status": "spielannahme"
   }
 ]

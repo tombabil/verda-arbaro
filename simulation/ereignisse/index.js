@@ -5,7 +5,7 @@
 // Das Modul ist frei von Abhängigkeiten, läuft in Node und im Browser und verändert keinen Bestand:
 // Es liefert je Jahr und Bestand eine Abgangsliste mit Ursache, die der Kern anwendet.
 
-export { regionStart, regionJahr, regionAusGeschichte, bestandJahr, ereignisseJahr, dokumentierteStuerme } from './jahr.js';
+export { regionStart, regionJahr, regionAusGeschichte, bestandJahr, bestandWinter, bestandSommer, ereignisseJahr, dokumentierteStuerme } from './jahr.js';
 export { witterungHistorisch, erzeugeWitterung, normalisiereWitterung, hti, generationen, temperaturOffset, BEZUG, REIHE_JAHRE } from './klima.js';
 export { SCHWIERIGKEITSGRADE, schwierigkeit, mitKlimapfad } from './schwierigkeit.js';
 export { KLIMAPFADE, klimapfadDelta } from './klimapfade.js';

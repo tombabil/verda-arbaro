@@ -781,3 +781,68 @@ $ node --test simulation/betrieb/test/
 ℹ pass 45
 ℹ fail 0
 ```
+
+## 20. Phasen des Betriebsjahres für laufende Zeit (22.12.2026)
+
+`jahr()` ist jetzt die Abfolge der Phasen aus `phasen.js` (README, Abschnitt Phasen eines Jahres; `sa-phasen`,
+`sa-ereignistermin`). Das Ereignismodul teilt `bestandJahr` dafür in `bestandWinter` und `bestandSommer` (dort
+README und Prüfbericht).
+
+**Gleichheit mit dem bisherigen `jahr()`.** Die alte Fassung von `betrieb.js` und `ereignisse/jahr.js` wurde vor der
+Änderung beiseitegelegt und Protokoll und Betrieb nach jedem Jahr als Text verglichen: Prüfbetrieb 15 Jahre mit den
+Startwerten 1, 2, 3, normal und Klimakrise ohne Aufarbeitung mit Nonnenbekämpfung; alle Pläne der Szenarien
+`wenige-hektar` und `kleine-eigenjagd` 20 Jahre mit den Startwerten 1 und 2. Ergebnis: 16 Fälle, 0 ungleich.
+
+**Phasen einzeln** (`test/phasen.test.js`): Jede Schadursache an einem eigenen Aufruf, Betrieb und Lauf zwischen den
+Phasen über JSON gespeichert und geladen, Frühjahr erst nach den Sommerschäden; Protokoll und Betrieb nach jedem Jahr
+gleich `jahr()` (Prüfbetrieb 8 Jahre, Startwerte 3 und 4; Klimakrise ohne Aufarbeitung mit Nonnenbekämpfung 8 Jahre;
+`wenige-hektar/fichtenumbau_zaun` 6 Jahre; `kleine-eigenjagd/plenterwald` 5 Jahre). Die Summen der Bäume je Ursache
+sind die Schäden je Ursache des Protokolls. Dazu: `vorschauRegion` gleich dem Regionsjahr von `jahr()` ohne
+Veränderung des Betriebs, `ereignistermine` (ein Tag je Ursache in ihrer Phase, feste Zahl von Ziehungen), Eingriff
+nach dem Winterwurf (gefällte Bäume entfallen aus den offenen Abgängen, Bilanzen gehen auf), Aufarbeitung nach dem
+Schaden entschieden (liegen lassen → Totholz, kein Schadholzverkauf), Fehler bei falscher Reihenfolge.
+
+**Verhalten alt → neu.** Für `jahr()` keins. Neu und nur über die Phasen erreichbar: Ein Eingriff nach dem Winterwurf
+wirkt auf den Bestand nach den Winterschäden, und Bäume, die er ganz entnimmt, gehen im selben Jahr nicht mehr durch
+ein Ereignis ab (`sa-phasen`).
+
+**Rechenzeit.** `jahr()` auf dem 100-ha-Betrieb des Spielkerns (rund 30 000 Bäume, 20 Jahre, je zwei Läufe): Median
+344 und 374 ms vorher, 359 und 368 ms nachher – im Rauschen. Im Spielkern (Tag für Tag, 3 Startwerte × 30 Jahre):
+Spieljahr im Median 443 ms vorher, 464 ms nachher; der teuerste Tag außer dem 30.11. 10 ms vorher, 80 ms nachher
+(Winter- oder Sommerteil für alle Bestände an einem Tag).
+
+### 20.1 Prüfläufe
+
+`node --test simulation/betrieb/test/*.js` führt jede Prüfdatei zweimal aus (einmal direkt, einmal über die
+Sammeldatei `test/index.js`); die Zahlen zählen daher doppelt (54 verschiedene Tests).
+
+```
+$ node --test simulation/betrieb/test/*.js
+ℹ tests 108
+ℹ suites 0
+ℹ pass 108
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 113960.685337
+
+$ node --test simulation/ereignisse/test/*.js
+ℹ tests 173
+ℹ suites 0
+ℹ pass 173
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 117278.025591
+
+$ python3 werkzeuge/pruefe_wissen.py
+400 Einträge, 3496 Quellen, 0 Fehler, 0 Warnungen
+
+$ python3 werkzeuge/pruefe_parameter.py
+1 Datei(en), 853 Parameter, 12705 Kennzahlen, 0 Fehler
+
+$ python3 werkzeuge/baue_parameter.py --pruefen
+simulation/parameter/thueringen.json ist aktuell (853 Parameter)
+```
