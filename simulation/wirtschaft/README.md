@@ -91,6 +91,10 @@ Näherung, kein BDAT (siehe `LIZENZEN-DRITTER.md`).
    `wm-holzverkauf-st-*`). Danach Mängel: Schadursache des Baums (`sa-schadholz-guete`: Käfer je Stadium höchstens
    B/C/D, Dürre, Brand, Eschentriebsterben D, Bruch eine Klasse tiefer), Rotkern bei Buche ab Klasse 7
    (`sa-buche-rotkern-starkholz`). Rotfaule Bäume: das Erdstück (`sa-rotfaeule-erdstueck`) wird Industrieholz.
+   Stand 8: Weist die Preistabelle der Artengruppe für Güte C oder D in keiner Stärkegruppe einen Verkauf aus (und wählt
+   der Parametersatz keinen Einzelpreis), wird dieser Anteil Raumholz statt Stammholz (`sa-guete-ohne-stammholzabsatz`).
+   Nach den Tabellen betrifft das nur ALN (Birkentabelle: Stammholz nur in Güte B verkauft), also abgestuftes Schadholz;
+   die Menge steht in `mengen.raumholzOhneStammholzabsatz`. `abschnittsgueten()` liefert die Güten eines Abschnitts.
 5. Rest bis 7 cm: Raumholz. Davon bleibt nicht verwertetes Derbholz (NVD) im Bestand (Stand 3,
    `sa-nicht-verwertetes-derbholz`): 12,2 % (Fichte, Tanne, Douglasie), 6,0 % (Kiefer, Lärche), 12,5 % (Buche, ALH,
    ALN), 14,1 % (Eiche) des Raumholzes o. R. nach der amtlichen Einschlagsstatistik 2024/2025
@@ -110,7 +114,8 @@ weichen bei 10 000 Bäumen um rund 0,02 % von der Einzelbaumrechnung ab (`einzel
 `holzpreis-st-<art>-<güte>-<klasse>-2022-2024` bzw. `…-is-…`, `…-energieholz-…`, wenn im Parametersatz gewählt,
 sonst die verdichtete Auswertung `wm-holzverkauf-st-<art>` (Mittel 2022–2024, Preisjahr 2024): Preis je Güte und
 Stärkegruppe 1a–2a, 2b–3b, 4–6 (Klasse 7 und stärker zählt zu 4–6); ohne Verkauf einer Güte in der Gruppe gilt
-der Preis der nächstliegenden Gruppe. Industrieholz = Mittel aus lang und kurz, Energieholz = Preis HSR/BR. `preisFaktor` (Zahl oder Funktion des Postens) ist die Schnittstelle von außen
+der Preis der nächstliegenden Gruppe; ohne Verkauf der Güte in allen Gruppen wirft `preis()`, solche Posten erzeugt die
+Sortierung aber nicht (Stand 8, geprüft über alle Kombinationen aus Art, Güte, Klasse und Schadwirkung). Industrieholz = Mittel aus lang und kurz, Energieholz = Preis HSR/BR. `preisFaktor` (Zahl oder Funktion des Postens) ist die Schnittstelle von außen
 (Betriebsmodul: Schadholz-Preisindex, Schälschäden). Zusätzlich und nur auf Verlangen `marktzustand`:
 Faktor = Erzeugerpreisindex der Sorte im Marktjahr ÷ Mittel 2022–2024 (`holzpreisindex-*`, `pk-holzpreisindex-*`,
 `sa-marktindex-sorten`; Stufe „kalamitaet“ = Jahr `sa-marktzustand-kalamitaetsjahr`, 2020: Fichte B ×0,68,
@@ -302,7 +307,7 @@ Welche genutzten Kennzahlen noch nicht im Parametersatz stehen, listet `FEHLENDE
 
 Alle in `annahmen.json`, jede mit Begründung: Spannenmitte, Stockhöhe, Abschnittslänge, Mindestlänge,
 Mindestzopf, Stammholz-Mindestklasse je Art, nicht verwertetes Derbholz (Stand 3), Stammholzausbeute (Stand 4, Werte Stand 5), Güteanteile je Stärkegruppe, Gütewirkung von Schadholz, rotfaules
-Erdstück, Rotkern starker Buchen, Indexsorten und Kalamitätsjahr für den Marktzustand, Harvester-Preisanpassung (Stand 6:
+Erdstück, Rotkern starker Buchen, Güten ohne Stammholzabsatz (Stand 8), Indexsorten und Kalamitätsjahr für den Marktzustand, Harvester-Preisanpassung (Stand 6:
 Obergrenze Index), Geltungsbereich der Harvestertafel, Pferdeverfahren auf Kostenstand 2023 (Stand 6), Zuschläge Hang und
 Rückeentfernung (Stand 6: Geländeklassen), Stellvertreter-Bündelung, Laub-Stammholz bis Kronenansatz, Kronenansatz-Standardkontext, Güteanteile und
 Energieholzanteil aus Verkaufsmengen, Artenzuordnung, Verfahrenswahl, Schwachholzgrenze motormanuell, Stückmasse
@@ -316,6 +321,9 @@ vereinfachter Abtriebswert.
 - Güte: Anteile je Stärkegruppe sind Marktanteile eines Landesbetriebs (einschließlich Kalamitätsholz der Jahre
   2022–2024), nicht Eigenschaften des Baums; Astigkeit, Wuchsform und Alter gehen nicht ein. Schadursache,
   Rotfäule und Rotkern ändern die Güte nach RVR-Merkmalen (Spielannahmen).
+- ALN-Schadholz der Güten C und D wird Raumholz, weil die Birkentabelle dafür keinen Verkauf ausweist (Stand 8). Ob
+  Birken- und Erlenstammholz C/D in Thüringen abgesetzt wird, ist nicht belegt; die Roterlentabelle derselben Quelle hat
+  C-Preise.
 - Marktzustand nur über den bundesweiten Erzeugerpreisindex (Staatsforsten); der Preisdruck regionaler Kalamitäten
   kann stärker sein. Ohne Angabe von außen gibt es keinen Marktabschlag.
 - Aushaltung: ein Mindestzopf je Art, keine Langholzaushaltung, keine Längenoptimierung nach Preis.

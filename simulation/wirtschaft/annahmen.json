@@ -561,5 +561,22 @@
     "regel": "Pflege einer Offenfläche kostet Fläche × Kostensatz der Kennung, die das Geländemodul beim Pflegeverfahren führt (PFLEGEVERFAHREN[verfahren].kosten). EUR/ha gilt je Arbeitsgang (× Zahl der Arbeitsgänge, etwa Schnitte), EUR/(ha·a) je Jahr, EUR/m² × 10 000. Ohne Wahl nimmt das Betriebsmodul die erste flächenbezogene Kennung des Verfahrens. Andere Einheiten und negative Werte (Unterdeckung eines Tierhalters) werden abgewiesen. Erträge (Heu) und Agrarförderung werden nicht gebucht.",
     "begruendung": "Verzahnung 22.12.2026. Das Geländemodul hat die Kostenkennungen je Verfahren gesammelt, rechnet sie aber bewusst nicht (Bericht Gelände, Kopplungen). Die Kennzahlen stammen aus Kalkulationen anderer Länder mit altem Preisstand (Niedersachsen 2014, Bayern 2010) und ebener Lage; der Preisstand wird mitgegeben, eine Indexierung fehlt. Heuerlös und KULAP-Förderung sind Agrarthemen ohne Buchungsweg im Forstbetrieb.",
     "status": "spielannahme"
+  },
+  {
+    "id": "sa-guete-ohne-stammholzabsatz",
+    "wert": [
+      "C",
+      "D"
+    ],
+    "regel": "Stand 8. Ein nach Maß stammholztauglicher Abschnitt wird in der Güte, die ihm Güteanteile und Mängel zuweisen, nur dann als Stammholz verkauft, wenn es für diese Güte einen Preis gibt: einen Einzelpreis holzpreis-st-… im Parametersatz oder einen Verkauf der Güte in irgendeiner Stärkegruppe der Preistabelle der Artengruppe (wm-holzverkauf-st-<tabelle>). Gibt es für eine der Güten in `wert` (C, D) keinen, wird dieser Teil des Abschnitts Raumholz und durchläuft wie der nicht ausgebeutete Teil (sa-stammholzausbeute) nicht verwertetes Derbholz, Raumübermaß und die Aufteilung in Industrie- und Energieholz nach den Verkaufsmengen der Artengruppe. Nach dem Stand der Tabellen betrifft das nur die Artengruppe ALN (Preistabelle Birke) in den Güten C und D, also abgestuftes Schadholz (sa-schadholz-guete). Güte A ohne Preis (Fichte/Tanne, Buche, Birke) fällt nicht unter die Regel: Sie entsteht nicht, weil ihr Güteanteil dort 0 ist und Mängel nur abstufen; ein Aufruf von preis() mit ihr bleibt ein Fehler.",
+    "begruendung": "Lücke gefunden beim Verbinden der Module (22.12.2026): Schadholz der Kernart aln wird nach sa-schadholz-guete auf C oder D abgestuft (Käfer fortgeschritten C, Bruch eine Klasse tiefer, Dürre, Brand und Eschentriebsterben D). Die Birkentabelle kennt nur B; preis() brach ab und mit ihm der Jahresabschluss. Belegt ist: Der Landesforstbetrieb Sachsen-Anhalt hat 2022–2024 Birken-Stammholz nur in Güte B verkauft, C und D gar nicht, und Birke fast nur als Industrieholz (80 % der Menge) und Energieholz (20 %) abgesetzt; Stammholz liegt gerundet bei 0 % (wm-holzverkauf-st-birke, Tabelle S. 5). Nach RVR ist Güte D Holz, das gerade noch als Stammholz verwendbar ist; für Industrieholz kennt die RVR eigene Qualitäten (normal, fehlerhaft, krank) (Eintrag oekonomie/holzsortierung-rvr.md). Ein Preis für Birken-Stammholz der Güten C und D ist in der Wissensbasis nicht belegt; ihn zu schätzen (etwa aus Roterle C oder aus dem Abstand B zu C anderer Arten) hieße eine Zahl erfinden. Darum kein Stammholzpreis, sondern Absatz als Raumholz zu belegten Preisen derselben Tabelle (Industrieholz 46, Energieholz 55 €/Fm). Nicht belegt: dass Käufer in Thüringen Birken- oder Erlenstammholz der Güten C und D tatsächlich nicht abnehmen. Die Roterlentabelle derselben Quelle weist C-Verkäufe aus (58–69 €/Fm), D nicht; die Zuordnung ALN zur Birkentabelle ist selbst Spielannahme (sa-artzuordnung). Die Einstellung von sa-stammholzausbeute bleibt unberührt: Ungeschädigtes ALN-Holz hat 100 % Güte B und ist nicht betroffen.",
+    "status": "spielannahme",
+    "kennungen": [
+      "wm-holzverkauf-st-birke",
+      "wm-holzverkauf-st-roterle",
+      "sa-schadholz-guete",
+      "sa-artzuordnung",
+      "sa-stammholzausbeute"
+    ]
   }
 ]

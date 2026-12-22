@@ -1,5 +1,34 @@
 # Prüfbericht Wirtschaftsmodul
 
+## Stand 8 (22.12.2026): Preislücke bei Stammholz ohne Absatz
+
+Befund beim Verbinden der Module: `preis()` warf für Stammholz der Kernart `aln` (Preistabelle Birke) in den Güten C und
+D, und zwar in jeder Stärkeklasse. Die Sortierung erzeugt diese Güten, sobald ALN-Holz Schadholz ist
+(`sa-schadholz-guete`: Käfer fortgeschritten höchstens C, Bruch eine Klasse tiefer, Dürre, Brand, Eschentriebsterben D),
+denn die Birkentabelle (`wm-holzverkauf-st-birke`) weist nur Güte B mit Preisen aus. Mit dem Fehler brach der
+Jahresabschluss ab. Nachgestellt in `test/stand8.test.js` (die ersten beiden Prüfungen scheitern am alten Stand mit „kein
+Preis für aln C 1b“ bzw. „aln D 2a“). Güte A ohne Preis (Fichte/Tanne, Buche, Birke) entsteht nicht: Ihr Güteanteil ist
+in allen Stärkegruppen 0, und Mängel stufen nur ab.
+
+| Größe | alt | neu | Beleg |
+|---|---|---|---|
+| ALN-Stammholz der Güten C/D | Fehler „kein Preis“ | Raumholz (NVD, Raumübermaß, Industrie-/Energieholz 80 : 20 zu 46 bzw. 55 €/Fm) | `sa-guete-ohne-stammholzabsatz`; `wm-holzverkauf-st-birke` (C, D ohne Verkauf; Birke zu 80 % Industrie-, 20 % Energieholz abgesetzt); RVR-Gütedefinition im Eintrag `oekonomie/holzsortierung-rvr.md` |
+| `mengen`, Sortierergebnis | – | zusätzlich `raumholzOhneStammholzabsatz` (Fm o. R. vor NVD und Übermaß) | – |
+| alle übrigen Fälle | – | unverändert, Posten und Verluste bitgleich | Vergleich alter gegen neuen Stand an 8.428 Bäumen (9 Arten, BHD 10–88 cm, alle Schadmerkmale) |
+
+Neue Prüfungen (5): Nachstellung mit `hiebAuswerten` und `jahresabschluss`; Durchlauf aller Kombinationen aus Art (9),
+Stärkeklasse ab der Mindestklasse bis 8, Gütewirkung (jede Ursache × Käferstadium × Schadform der Tafel, dazu Abstufung um
+1–3 Klassen und Obergrenze B/C/D als Obermenge): `preis()` wirft für keine erzeugte Güte; die Regel greift nur bei ALN;
+ganze Bäume aller Arten (BHD 10–90 cm) mit allen Schadmerkmalen und Rotfäule werden sortiert und bepreist, Volumen bleibt
+erhalten; ALN-Dürreholz wird vollständig Raumholz.
+
+Wirkung in einem 30-Jahres-Lauf über das Betriebsmodul (Revier mit 92,7 ha Wald, Startwert 2027, Anfangskasse 0 €, drei
+Durchforstungen; eigener Lauf außerhalb der Modulprüfungen): Bisher musste die Preislücke dort in 9 von 30 Jahren
+abgefangen werden, indem das Schadholz des Jahres liegen blieb; Kasse nach 30 Jahren −59.990 €. Mit Stand 8 gibt es keine
+Lücke mehr; Kasse −1.494 €. Holzeinnahmen 80.660 → 191.889 €, Holzerntekosten 30.405 → 83.138 €, Fixkosten unverändert 120.952 €.
+
+`node --test simulation/wirtschaft/test/*.test.js`: 73 Prüfungen, 73 bestanden (vorher 68).
+
 ## Verzahnung (22.12.2026): Stockpreis Privatwald, Rotwildzaun, Offenlandpflege, Saat ohne Saatgutpreis
 
 `node --test simulation/wirtschaft/test/`: 66 Prüfungen, 66 bestanden (vorher 63; neu drei Prüfungen in

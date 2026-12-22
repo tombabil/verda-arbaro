@@ -9,7 +9,7 @@ export { standardZahlen, KENNZAHLENDATEIEN } from './daten.js';
 export { passeSchaftform, volumenOhneRinde, DERBHOLZGRENZE_CM } from './schaftform.js';
 export {
   sortiereBaum, summen, fasseZusammen, staerkeklasse, mindestklasse, gueteanteile, energieholzanteil,
-  kronenansatz, rindenabzugFunktion, artInfo, KLASSEN, mindestzopf, schadwirkung, mindereGuete, nvdAnteil, stammholzausbeute,
+  kronenansatz, rindenabzugFunktion, artInfo, KLASSEN, mindestzopf, schadwirkung, mindereGuete, nvdAnteil, stammholzausbeute, hatStammholzpreis, abschnittsgueten, GUETEN_OHNE_ABSATZ,
 } from './sortierung.js';
 export { preis, erloese, kalibrierfaktorThueringen, PREISJAHR, marktfaktor, preisindex, indexsorte, staerkegruppe, stockpreis, stockerloese, stockpreisAuskunft } from './erloese.js';
 export {

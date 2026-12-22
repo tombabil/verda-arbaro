@@ -43,7 +43,9 @@ export function preis(zahlen, posten) {
     const id = `holzpreis-st-${tab}-${posten.guete.toLowerCase()}-${posten.klasse}-2022-2024`;
     if (zahlen.imSatz(id)) return { preis: zahlen.wert(id), kennung: id, herkunft: 'parametersatz', hinweis: null };
     const t = tabellenpreisStammholz(tabelle, posten.guete, posten.klasse);
-    if (!t) throw new Error(`Wirtschaftsmodul: kein Preis für ${posten.art} ${posten.guete} ${posten.klasse}.`);
+    // Stand 8: Die Sortierung erzeugt keine Güte ohne Preis mehr (C/D ohne Absatz werden Raumholz, sa-guete-ohne-stammholzabsatz;
+    // A hat in allen Tabellen ohne A-Preis den Güteanteil 0). Ein direkter Aufruf mit einer solchen Güte bleibt ein Fehler.
+    if (!t) throw new Error(`Wirtschaftsmodul: kein Preis für ${posten.art} ${posten.guete} ${posten.klasse} (${tabKennung} weist für Güte ${posten.guete} keinen Verkauf aus).`);
     return { preis: t.preis, kennung: tabKennung, herkunft: 'kennzahl', hinweis: t.ersatz };
   }
   if (posten.sortiment === 'industrieholz') {

@@ -142,6 +142,39 @@ export function mindestzopf(zahlen, art) {
   return v == null ? null : v;
 }
 
+/** Güten, die ohne Stammholzabsatz als Raumholz gehen dürfen (Spielannahme sa-guete-ohne-stammholzabsatz). */
+export const GUETEN_OHNE_ABSATZ = ['C', 'D'];
+
+/**
+ * Hat ein Stammholzposten (Art, Güte, Klasse) einen Preis? Wie erloese.preis(): Einzelpreis im Parametersatz
+ * (holzpreis-st-…) oder ein Verkauf der Güte in irgendeiner Stärkegruppe der Preistabelle (wm-holzverkauf-st-*).
+ */
+export function hatStammholzpreis(zahlen, art, guete, klasse) {
+  const tab = artInfo(zahlen, art).preistabelle;
+  if (zahlen.imSatz(`holzpreis-st-${tab}-${guete.toLowerCase()}-${klasse}-2022-2024`)) return true;
+  const zeile = verkaufstabelle(zahlen, art).preis_stammholz[guete] || {};
+  return Object.values(zeile).some((p) => p != null);
+}
+
+/**
+ * Güten eines Stammholzabschnitts der Klasse `klasse` (Stand 8): Güteanteile der Stärkegruppe, Rotkern starker Buchen,
+ * Gütewirkung des Schadens (`wirkung` aus schadwirkung()) und danach die Güten ohne Stammholzabsatz
+ * (Spielannahme sa-guete-ohne-stammholzabsatz: C und D ohne Preis in der Tabelle der Artengruppe werden Raumholz).
+ * @returns {{ anteile: object, ohneAbsatz: number, gueten: string[] }} anteile summiert 1; ohneAbsatz = Anteil, der
+ *   Raumholz wird; gueten = Güten, die als Stammholzposten entstehen (Anteil > 0 und mit Preis).
+ */
+export function abschnittsgueten(zahlen, art, klasse, wirkung = null) {
+  const anteile = mindereGuete(rotkern(zahlen, art, klasse, gueteanteile(zahlen, art, klasse)), wirkung);
+  let ohneAbsatz = 0;
+  const gueten = [];
+  for (const gu of GUETEN) {
+    if (!(anteile[gu] > 0)) continue;
+    if (GUETEN_OHNE_ABSATZ.includes(gu) && !hatStammholzpreis(zahlen, art, gu, klasse)) ohneAbsatz += anteile[gu];
+    else gueten.push(gu);
+  }
+  return { anteile, ohneAbsatz, gueten };
+}
+
 /** Stärkegruppe der Preistabelle zu einer RVR-Klasse; Klasse 7 und stärker zählt zu 4–6. */
 export function staerkegruppe(tabelle, klasse) {
   const k = ['7', '8'].includes(klasse) ? '6' : klasse;
@@ -324,6 +357,7 @@ export function sortiereBaum(baum, { zahlen, kontext = {}, anzahl = 1, schadursa
   const posten = [];
   const verlust = { stock: schaft.volumen(0, hStock), rinde: 0, uebermass: 0, nvd: 0 };
   let industrie = 0; // Industrie-/Energieholz o. R. vor Übermaß
+  let ohneAbsatz = 0; // Stand 8: davon stammholztaugliches Holz einer Güte ohne Stammholzabsatz (o. R.)
   const raumstueck = (h1, h2) => {
     if (h2 <= h1) return;
     const vmr = schaft.volumen(h1, h2);
@@ -362,12 +396,18 @@ export function sortiereBaum(baum, { zahlen, kontext = {}, anzahl = 1, schadursa
       // Stammholzausbeute: nur dieser Anteil des stammholztauglichen Abschnitts wird Stammholz, der Rest Raumholz.
       const vor = vorGesamt * ausbeute;
       industrie += vorGesamt - vor;
-      verlust.uebermass += vor * laengenuebermass;
       const verkauf = vor * (1 - laengenuebermass);
-      const anteile = mindereGuete(rotkern(zahlen, art, k, gueteanteile(zahlen, art, k)), wirkung);
-      for (const gu of GUETEN) {
-        if (anteile[gu] > 0) posten.push({ art, sortiment: 'stammholz', guete: gu, klasse: k, volumen: verkauf * anteile[gu] });
+      // Stand 8: Güten ohne Stammholzabsatz (sa-guete-ohne-stammholzabsatz) werden Raumholz statt Stammholz.
+      const { anteile, ohneAbsatz: ohne, gueten } = abschnittsgueten(zahlen, art, k, wirkung);
+      if (ohne > 0) {
+        zahlen.eintrag('sa-guete-ohne-stammholzabsatz');
+        industrie += vor * ohne;
+        ohneAbsatz += vor * ohne;
+        verlust.uebermass += vor * (1 - ohne) * laengenuebermass;
+      } else {
+        verlust.uebermass += vor * laengenuebermass;
       }
+      for (const gu of gueten) posten.push({ art, sortiment: 'stammholz', guete: gu, klasse: k, volumen: verkauf * anteile[gu] });
       h += l;
     }
   }
@@ -397,6 +437,8 @@ export function sortiereBaum(baum, { zahlen, kontext = {}, anzahl = 1, schadursa
     hoehe,
     posten,
     verlust,
+    // Stand 8: stammholztaugliches Holz o. R., das mangels Stammholzabsatz seiner Güte Raumholz wurde (vor NVD und Übermaß)
+    raumholzOhneStammholzabsatz: ohneAbsatz * anzahl,
     schaden: wirkung ? wirkung.regel : null,
     schaft: { p: schaft.p, angepasst: schaft.angepasst, stammholzBis: hStamm, kronenansatz: hKrone, derbholzhoehe: h7, faulBis: hFaul },
   };
@@ -405,9 +447,10 @@ export function sortiereBaum(baum, { zahlen, kontext = {}, anzahl = 1, schadursa
 /** Summen eines Sortierergebnisses (oder einer Liste davon). */
 export function summen(ergebnisse) {
   const liste = Array.isArray(ergebnisse) ? ergebnisse : [ergebnisse];
-  const s = { derbholz: 0, stammholz: 0, industrieholz: 0, energieholz: 0, verkauf: 0, stock: 0, rinde: 0, uebermass: 0, nvd: 0, verlust: 0 };
+  const s = { derbholz: 0, stammholz: 0, industrieholz: 0, energieholz: 0, verkauf: 0, stock: 0, rinde: 0, uebermass: 0, nvd: 0, verlust: 0, raumholzOhneStammholzabsatz: 0 };
   for (const e of liste) {
     s.derbholz += e.derbholz;
+    s.raumholzOhneStammholzabsatz += e.raumholzOhneStammholzabsatz ?? 0;
     for (const p of e.posten) {
       s[p.sortiment] += p.volumen;
       s.verkauf += p.volumen;
