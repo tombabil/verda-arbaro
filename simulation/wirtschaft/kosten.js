@@ -561,15 +561,85 @@ export function grundsteuer(zahlen, { flaeche, wuchsgebiet, hebesatz = null, kle
   return flaeche * bf * kap * messzahl * (hs / 100);
 }
 
-/** Beitrag zur landwirtschaftlichen Berufsgenossenschaft (SVLFG), reiner Forstbetrieb. */
+/**
+ * Berechnungseinheiten (BER) Forst nach SVLFG-Satzung Anlage 1 Ziffer 1 (Stand 10, 22.12.2026):
+ *   bis 5 ha: ha × 0,3487 BER/ha (alltag-svlfg-ber-je-ha-bis-5);
+ *   über 5 bis 100 ha: BER gesamt = ((1,3655 + 2,648 · (ha + 95)^−0,4933 · (ha − 5)) · 1,33) · 0,96
+ *     (Satzungsformel, Anmerkung zu alltag-svlfg-ber-je-ha-spanne; Koeffizienten in sa-svlfg-ber-formel);
+ *   über 100 ha: Die Satzung rechnet mit dem betriebsindividuellen Nutzungssatz (nicht belegt). Spielannahme
+ *     sa-svlfg-ber-ueber-100ha: Formel fortgesetzt, nicht unter der Untergrenze der belegten Spanne
+ *     (0,1037 BER/ha, alltag-svlfg-ber-je-ha-spanne); `spanne` von dieser Untergrenze bis zum Satz je ha bei 100 ha.
+ * Bis Stand 9: über 5 ha derselbe Satz je ha wie bis 5 ha (sa-svlfg-ber-ueber-5ha).
+ * @returns {{ ber: number, spanne: [number, number], bereich: 'bis-5ha'|'formel'|'ueber-100ha', kennungen: string[] }}
+ */
+export function svlfgBer(zahlen, flaeche) {
+  const f = zahlen.eintrag('sa-svlfg-ber-formel').wert;
+  if (flaeche <= f.bis_ha) {
+    const ber = flaeche * zahlen.wert('alltag-svlfg-ber-je-ha-bis-5');
+    return { ber, spanne: [ber, ber], bereich: 'bis-5ha', kennungen: ['alltag-svlfg-ber-je-ha-bis-5'] };
+  }
+  const formel = (ha) => ((f.a + f.b * (ha + f.verschiebung_ha) ** f.exponent * (ha - f.bis_ha)) * f.faktor1) * f.faktor2;
+  if (flaeche <= f.formel_bis_ha) {
+    const ber = formel(flaeche);
+    return { ber, spanne: [ber, ber], bereich: 'formel', kennungen: ['alltag-svlfg-ber-je-ha-spanne', 'sa-svlfg-ber-formel'] };
+  }
+  zahlen.eintrag('sa-svlfg-ber-ueber-100ha');
+  const unten = zahlen.spanne('alltag-svlfg-ber-je-ha-spanne')[0] * flaeche;
+  const oben = (formel(f.formel_bis_ha) / f.formel_bis_ha) * flaeche;
+  return {
+    ber: Math.max(formel(flaeche), unten),
+    spanne: [unten, oben],
+    bereich: 'ueber-100ha',
+    kennungen: ['alltag-svlfg-ber-je-ha-spanne', 'sa-svlfg-ber-formel', 'sa-svlfg-ber-ueber-100ha'],
+  };
+}
+
+/**
+ * Beitrag zur landwirtschaftlichen Berufsgenossenschaft (SVLFG), reiner Forstbetrieb, Umlagejahr 2025, mit Teilen:
+ *   Grundbeitrag = BER × Hebesatz × Faktor, mindestens Mindest-, höchstens Höchstgrundbeitrag (sa-svlfg-grundbeitrag);
+ *   Risikobeitrag = BER × Wert je BER Forst; Bundesmittel senken nur den Risikobeitrag, nicht unter einen Gesamtbeitrag
+ *   von 305 € (wer ohne Bundesmittel höchstens 305 € schuldet, erhält keine); bis 0,25 ha befreit.
+ * Bis Stand 9 stets der Mindestgrundbeitrag; ein Unterschied entsteht erst über 87,5 BER (nach sa-svlfg-ber-ueber-100ha ab rund 680 ha).
+ * @returns {{ betrag, spanne, ber, grundbeitrag, risikobeitrag, bundesmittel, bereich, kennungen }}
+ */
+export function berufsgenossenschaftTeile(zahlen, flaeche) {
+  if (flaeche <= zahlen.wert('alltag-svlfg-befreiung-grenze')) {
+    return { betrag: 0, spanne: [0, 0], ber: 0, grundbeitrag: 0, risikobeitrag: 0, bundesmittel: 0, bereich: 'befreit', kennungen: ['alltag-svlfg-befreiung-grenze'] };
+  }
+  const b = svlfgBer(zahlen, flaeche);
+  const g = zahlen.eintrag('sa-svlfg-grundbeitrag').wert;
+  const hebesatz = zahlen.wert('alltag-svlfg-hebesatz-2025');
+  const gmin = zahlen.wert('alltag-svlfg-grundbeitrag-min-2025');
+  const gmax = zahlen.wert('alltag-svlfg-grundbeitrag-max-2025');
+  const jeBer = zahlen.wert('alltag-svlfg-wert-ber-forst-2025');
+  const quote = zahlen.wert('alltag-svlfg-bundesmittel-quote-2025') / 100;
+  const untergrenze = zahlen.wert('alltag-svlfg-bundesmittel-untergrenze');
+  const rechne = (ber) => {
+    const grund = Math.min(gmax, Math.max(gmin, ber * hebesatz * g.faktor));
+    const risiko = ber * jeBer;
+    const ohne = grund + risiko;
+    const betrag = Math.max(grund + risiko * (1 - quote), Math.min(ohne, untergrenze));
+    return { grund, risiko, betrag, bundesmittel: ohne - betrag };
+  };
+  const r = rechne(b.ber);
+  return {
+    betrag: r.betrag,
+    spanne: [rechne(b.spanne[0]).betrag, rechne(b.spanne[1]).betrag],
+    ber: b.ber,
+    grundbeitrag: r.grund,
+    risikobeitrag: r.risiko,
+    bundesmittel: r.bundesmittel,
+    bereich: b.bereich,
+    kennungen: [
+      ...b.kennungen, 'sa-svlfg-grundbeitrag', 'alltag-svlfg-hebesatz-2025', 'alltag-svlfg-grundbeitrag-min-2025', 'alltag-svlfg-grundbeitrag-max-2025',
+      'alltag-svlfg-wert-ber-forst-2025', 'alltag-svlfg-bundesmittel-quote-2025', 'alltag-svlfg-bundesmittel-untergrenze', 'alltag-svlfg-befreiung-grenze',
+    ],
+  };
+}
+
+/** Beitrag zur landwirtschaftlichen Berufsgenossenschaft (SVLFG), reiner Forstbetrieb (Betrag von berufsgenossenschaftTeile). */
 export function berufsgenossenschaft(zahlen, flaeche) {
-  if (flaeche <= zahlen.wert('alltag-svlfg-befreiung-grenze')) return 0;
-  if (flaeche > 5) zahlen.eintrag('sa-svlfg-ber-ueber-5ha');
-  const grund = zahlen.wert('alltag-svlfg-grundbeitrag-min-2025');
-  const risiko = flaeche * zahlen.wert('alltag-svlfg-ber-je-ha-bis-5') * zahlen.wert('alltag-svlfg-wert-ber-forst-2025');
-  const ohne = grund + risiko;
-  const mit = grund + risiko * (1 - zahlen.wert('alltag-svlfg-bundesmittel-quote-2025') / 100);
-  return Math.max(mit, Math.min(ohne, zahlen.wert('alltag-svlfg-bundesmittel-untergrenze')));
+  return berufsgenossenschaftTeile(zahlen, flaeche).betrag;
 }
 
 const BETREUUNG = [
@@ -600,7 +670,8 @@ export function fixkosten(zahlen, b) {
   const p = [];
   const add = (unterart, betrag, kennungen) => p.push({ art: 'ausgabe', gruppe: 'fixkosten', unterart, betrag, kennungen });
   add('grundsteuer', grundsteuer(zahlen, b), [`rn-kosten-grundsteuer-bewertungsfaktor-wg${b.wuchsgebiet}`, 'rn-kosten-grundsteuer-kapitalisierungsfaktor', 'kauf-grundsteuer-a-messzahl', 'rn-kosten-grundsteuer-a-hebesatz-th-2025']);
-  add('berufsgenossenschaft', berufsgenossenschaft(zahlen, b.flaeche), ['alltag-svlfg-*']);
+  const bg = berufsgenossenschaftTeile(zahlen, b.flaeche);
+  add('berufsgenossenschaft', bg.betrag, bg.kennungen);
   if (b.betreuung) add('betreuung', betreuung(zahlen, b.flaeche, !!b.fbg), ['alltag-befoersterung-*']);
   if (b.fbg) {
     zahlen.eintrag('sa-fbg-beitrag-ersatz');
@@ -622,6 +693,52 @@ export function fixkosten(zahlen, b) {
     add('wegeunterhalt', m.betrag, m.kennungen);
   }
   return p;
+}
+
+/**
+ * Personalkosten eigener Kräfte eines großen Privatbetriebs (Stand 10, 22.12.2026; Testbetriebsnetz Forst 2024,
+ * nur Auskunft, keine Buchung in fixkosten). Größenklasse nach Fläche (sa-personal-tbn-klassen, Betriebe ab 200 ha):
+ *   Lohnarbeitsstunden = Akh/ha der Klasse × ha (bt-akh-pw-*, Bayern, 7/3/5 Betriebe);
+ *   Lohnkosten = Stunden × Lohnkosten je Stunde (bt-lohnkosten-stunde, Mitte; Spanne der Kennzahl);
+ *   Gehälter (Leitung, Revierpersonal) = Anteil Gehälter × Unternehmensaufwand je ha der Klasse × ha
+ *     (bt-gehaltsanteil-pw-*, bt-aufwand-pw-*, Deutschland).
+ * Vollarbeitskräfte leitet die Funktion nicht ab: Jahresstunden je Vollarbeitskraft sind nicht belegt, und die einzige
+ * VAK-Kennzahl (bt-vak-je-betrieb-2012) gilt für alle Klassen zusammen (Mittel 699 ha, 2012); sie steht in `vergleich`,
+ * ebenso die Verwaltungskosten je ha (Kostenstelle, überschneidet sich mit den Gehältern, daher nicht addiert).
+ * @returns {{ klasse, stunden, lohnkosten, gehaelter, summe, spanne, vergleich, preisstand, kennungen, hinweis }}
+ */
+export function personalkosten(zahlen, flaeche) {
+  const a = zahlen.eintrag('sa-personal-tbn-klassen').wert;
+  if (!(flaeche >= a.ab_ha)) {
+    throw new Error(`Wirtschaftsmodul: Personalkosten nach dem Testbetriebsnetz gelten erst ab ${a.ab_ha} ha (angefragt ${flaeche} ha).`);
+  }
+  const k = a.klassen.find((x) => x.bis_ha == null || flaeche < x.bis_ha);
+  const akh = zahlen.wert(k.akh);
+  const stunden = akh * flaeche;
+  const lohn = zahlen.wert('bt-lohnkosten-stunde');
+  const [lohnLo, lohnHi] = zahlen.spanne('bt-lohnkosten-stunde');
+  const gehaltJeHa = (zahlen.wert(k.gehaltsanteil) / 100) * zahlen.wert(k.aufwand);
+  const lohnkosten = { betrag: stunden * lohn, spanne: [stunden * lohnLo, stunden * lohnHi], kennungen: [k.akh, 'bt-lohnkosten-stunde'] };
+  const gehaelter = { betrag: gehaltJeHa * flaeche, jeHa: gehaltJeHa, kennungen: [k.gehaltsanteil, k.aufwand] };
+  const preisstand = Math.max(...[k.akh, 'bt-lohnkosten-stunde', k.gehaltsanteil, k.aufwand].map((id) => Number(zahlen.eintrag(id).bezugsjahr)));
+  return {
+    klasse: k.name,
+    stunden,
+    akhJeHa: akh,
+    lohnkosten,
+    gehaelter,
+    summe: lohnkosten.betrag + gehaelter.betrag,
+    spanne: [lohnkosten.spanne[0] + gehaelter.betrag, lohnkosten.spanne[1] + gehaelter.betrag],
+    vergleich: {
+      verwaltungJeHa: { wert: zahlen.wert(k.verwaltung), kennung: k.verwaltung },
+      vakJeBetrieb: { wert: zahlen.wert('bt-vak-je-betrieb-2012'), kennung: 'bt-vak-je-betrieb-2012', anmerkung: zahlen.eintrag('bt-vak-je-betrieb-2012').anmerkung },
+    },
+    preisstand,
+    kennungen: [...lohnkosten.kennungen, ...gehaelter.kennungen, 'sa-personal-tbn-klassen'],
+    hinweis:
+      'Lohnstunden aus bayerischen Testbetrieben (sehr kleine Stichprobe), Gehaltsanteil bundesweit; Unternehmerleistungen sind nicht enthalten. ' +
+      'Wie viele Vollarbeitskräfte die Stunden ergeben, ist nicht belegt.',
+  };
 }
 
 /** Steuern rechnet das Modul nicht. Schnittstelle für einen Hinweistext in der Oberfläche. */

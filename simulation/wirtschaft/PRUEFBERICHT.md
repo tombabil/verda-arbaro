@@ -1,5 +1,95 @@
 # Prüfbericht Wirtschaftsmodul
 
+## Stand 10 (22.12.2026): Berufsgenossenschaft nach Satzungsformel, Personalkosten großer Betriebe
+
+**Anlass.** Ein Prüflauf der Einstiegsstufen meldete, dass `berufsgenossenschaft()` über 5 ha mit dem Satz bis 5 ha
+rechnet (`sa-svlfg-ber-ueber-5ha`), obwohl die Wissensbasis für 5–100 ha die Satzungsformel führt (Anmerkung zu
+`alltag-svlfg-ber-je-ha-spanne`, Steckbrief `svlfg-2025-satzung-57-nachtrag`, Anlage 1 Ziffer 1), und dass die
+Kennzahldatei `betrieb-organisation.json` (Personal) von keinem Modul geladen wird. Beides nachgeprüft und berichtigt.
+
+**Nachrechnung der Formel an den Beispielen der Wissensbasis** (Umlagejahr 2025, nach Bundesmitteln; Soll aus
+`alltag-svlfg-beitrag-beispiel-*` bzw. der Tabelle in `wissen/alltag/unfallversicherung-svlfg.md`):
+
+| Fläche | BER Soll / Modell | Beitrag Soll | Modell Stand 10 | bis Stand 9 |
+|---|---|---|---|---|
+| 1 ha | 0,35 / 0,349 | 127 € | 127,05 € | 127,05 € |
+| 3 ha | 1,05 / 1,046 | 185 € | 185,08 € | 185,08 € |
+| 5 ha | 1,74 / 1,744 | 243 € | 243,10 € | 243,10 € |
+| 10 ha | 3,45 / 3,445 | 330 € | 329,81 € | 332,60 € |
+| 20 ha | 6,63 / 6,625 | 544 € | 543,71 € | 567,16 € |
+| 50 ha | 14,81 / 14,807 | 1.094 € | 1.094,05 € | 1.270,84 € |
+
+Alle Beispiele sind in der Wissensbasis eigene Rechnungen (Status Schätzung) aus belegten Parametern; die Formel
+selbst ist belegt. Sie schließt bei 5 ha stetig an (5 × 0,3487 BER) und bleibt bis 1.000 ha in der belegten Spanne
+0,3487–0,1037 BER/ha (geprüft in `test/stand10.test.js`, ebenso der Wortlaut der Koeffizienten gegen die Anmerkung).
+
+**Über 100 ha nicht belegt.** Die Satzung rechnet dort mit dem betriebsindividuellen Nutzungssatz; der Steckbrief gibt
+diese Formel nicht wieder. Spielannahme `sa-svlfg-ber-ueber-100ha`: Formel fortgesetzt, nicht unter 0,1037 BER/ha;
+Spanne von 0,1037 BER/ha bis zum Satz je ha bei 100 ha. 1.000 ha: 108,3 BER (0,1083 BER/ha), 7.405 € (Spanne
+7.092–17.488 €); 1.600 ha: Untergrenze greift, 165,9 BER, 11.347 €. Über 1.000 ha ist auch die Spanne nicht belegt.
+
+**Grundbeitrag.** Bis Stand 9 stets der Mindestgrundbeitrag. Jetzt BER × 7,49 € × 0,1496 zwischen 98,04 und 392,18 €
+(`sa-svlfg-grundbeitrag`; 87,5 × 7,49 × 0,1496 = 98,04 €, 350 × … = 392,18 €, geprüft). Wirkt erst ab rund 680 ha
+(1.000 ha: 121,33 €). Nicht gerechnet: Kappung und Ausschluss der Bundesmittel (20.000 / 50.000 €, keine Kennzahl, erst
+weit über 1.600 ha erreichbar), vertraglich stillgelegter Wald (0,1 BER/ha; Zusammenwirken mit der Formel nicht belegt).
+
+**Fixkosten je Jahr, alt → neu** (Wuchsgebiet 35, Hebesatz 344 %; Umfang: 1 ha nur Haftpflicht; 5–100 ha Betreuung mit
+FBG, FBG-Beitrag, Haftpflicht, Waldbrand, PEFC; 1.000 und 1.600 ha Waldbesitzerverband statt Betreuung und FBG):
+
+| Posten | 1 ha | 5 ha | 75 ha | 92,75 ha | 100 ha | 1.000 ha | 1.600 ha |
+|---|---|---|---|---|---|---|---|
+| Grundsteuer | 2,11 | 10,57 | 159 | 196 | 211 | 2.114 | 3.382 |
+| Berufsgenossenschaft | 127 | 243 | 1.857 → 1.479 | 2.274 → 1.724 | 2.444 → 1.818 | 23.554 → 7.405 | 37.628 → 11.347 |
+| Betreuung | – | 35 | 945 | 1.169 | 1.260 | – | – |
+| FBG-Beitrag | – | 10 | 112,50 | 139 | 150 | – | – |
+| Waldbesitzerverband | – | – | – | – | – | 1.515 | 2.415 |
+| Haftpflicht | 0,89 | 4,45 | 66,75 | 82,55 | 89 | 890 | 1.424 |
+| Waldbrand | – | 3,75 | 56,25 | 69,56 | 75 | 750 | 1.200 |
+| PEFC | – | 10,90 | 23,50 | 26,70 | 28 | 190 | 298 |
+| **Summe** | 130 | 318 | 3.220 → 2.842 | 3.956 → 3.406 | 4.257 → 3.632 | 29.013 → 12.864 | 46.346 → 20.066 |
+| je ha | 130 | 63,55 | 42,93 → 37,89 | 42,65 → 36,73 | 42,57 → 36,32 | 29,01 → 12,86 | 28,97 → 12,54 |
+
+**Vergleich mit der Wissensbasis.** Kleinprivatwald: SVLFG und Zusammenschluss im Mittel 50 €/ha·a
+(`bvei-kleinwald-verwaltungsaufwand`, 2023); Modell 5 ha 50,6 €/ha (SVLFG 48,6 + FBG 2,0), 10 ha 34,5 €/ha, 20 ha
+28,7 €/ha; die Mittelgröße der Quelle ist nicht angegeben (Median der Besitzgröße 2 ha, `bt-pw-median-ha`). Große
+Betriebe: Verwaltungskosten Privatwald ab 1.000 ha 157 €/ha (`bt-verwaltung-pw-ab-1000`, Bayern 2024, Kostenstelle mit
+Gehältern), Gehälter bundesweit 73,8 €/ha (18,4 % von 401 €/ha). Die Fixkosten des Moduls (12,9 €/ha) sind davon nur ein
+kleiner Teil; den größten Teil tragen die Gehälter, die `fixkosten` nicht bucht (siehe unten). Grundsteuer, SVLFG und
+Beiträge allein liegen damit plausibel unter den Verwaltungskosten.
+
+**Grundsteuer für Offenland nicht umgesetzt.** Die Wissensbasis belegt nur den forstlichen Bewertungsfaktor je
+Wuchsgebiet (Anlage 28 BewG, `rn-kosten-grundsteuer-bewertungsfaktor-wg*`) und den Faktor für Weihnachtsbaumkulturen.
+Für Wiesen, Lichtungen und Gewässer fehlen die Bewertungsfaktoren (landwirtschaftliche Nutzung, Geringst- und Unland,
+Wasserflächen) und die Zuordnung von Blößen zum Wald; `grundsteuer()` bleibt unverändert. Die belegte Abrundung des
+Grundsteuerwerts auf volle 100 € ist ebenfalls nicht umgesetzt (Wirkung höchstens rund 0,19 € je Betrieb und Gemeinde).
+
+**Personalkosten großer Betriebe** (`personalkosten`, neu, nur Auskunft; Datei `betrieb-organisation.json` geladen,
+keine Kennungskollision, geprüft in `test/stand9.test.js`):
+
+| Fläche | Klasse | Lohnstunden | Lohnkosten (Spanne) | Gehälter | zusammen |
+|---|---|---|---|---|---|
+| 200 ha | 200–500 | 1.100 h | 31.845 € (30.140–33.550) | 3.371 € | 35.216 € |
+| 500 ha | 500–1.000 | 3.050 h | 88.298 € (83.570–93.025) | 24.640 € | 112.938 € |
+| 1.000 ha | ab 1.000 | 2.600 h | 75.270 € (71.240–79.300) | 73.784 € | 149.054 € |
+| 1.600 ha | ab 1.000 | 4.160 h | 120.432 € (113.984–126.880) | 118.054 € | 238.486 € |
+
+Der Sprung zwischen 999 und 1.000 ha (6,1 → 2,6 Akh/ha) steht so in der Quelle (bayerische Klassen mit 3 bzw. 5
+Betrieben). **Arbeitskräfte nicht abgeleitet.** Der gemeldete Widerspruch (2,6 Akh/ha × 1.000 ha auf 3 Kräfte = 867 h
+je Kraft) entsteht aus der Kombination zweier nicht vergleichbarer Kennzahlen: `bt-akh-pw-ab-1000` gilt für die
+bayerische Klasse ab 1.000 ha 2024 (Mittel 2.418 ha) und zählt Lohnarbeitsstunden (die Quelle stellt ihnen die
+Lohnkosten je Akh gegenüber und weist Gehälter getrennt aus); `bt-vak-je-betrieb-2012` gilt für alle Testbetriebe ab
+200 ha 2012 (Mittel 699 ha, Privat- und Körperschaftswald) und enthält vermutlich auch angestelltes Personal (in der
+Quelle nicht aufgeschlüsselt). Mit der passenden Klasse für 699 ha (6,1 Akh/ha) ergäben sich rechnerisch 2.132 h je
+Kraft. Jahresstunden je Vollarbeitskraft sind nicht belegt; die Funktion gibt deshalb keine Kopfzahl aus.
+
+**Wirkung auf die Prüfungen.** Der 250-ha-Prüfbetrieb zahlt 3.335 statt 5.962 € Berufsgenossenschaft (−10,51 €/ha);
+seine Fixkosten sinken von 50 auf 39 €/ha. Die bekannten Abweichungen des Reinertrags I gegen die Spanne der
+Wissensbasis wurden um diesen vorab gerechneten Betrag verschoben (Prüfbetrieb [7, 23] → [17, 34], Ergebnis 15 → 26 €/ha;
+mit Stockverkauf [12, 20] → [22, 31], Ergebnis 26 €/ha); der Reinertrag rückt näher an das Soll 50–130 €/ha. Die Prüfung
+gegen das Testbetriebsnetz (± 10 % des Ertrags) bleibt erfüllt.
+
+**Prüfungen.** `node --test simulation/wirtschaft/test/`: 84 Tests, 84 bestanden (neu `test/stand10.test.js`, 6 Tests).
+
 ## Stand 9 (22.12.2026): Jagdkosten
 
 Neu `jagdkosten.js` (README, Abschnitt Jagdkosten). Geladen werden zusätzlich die Kennzahldateien

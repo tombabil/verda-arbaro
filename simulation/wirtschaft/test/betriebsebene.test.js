@@ -155,7 +155,9 @@ test('Betriebsebene: Thüringer Prüfbetrieb 250 ha, Einschlag gemischter Betrie
   // Stand 4: Soll 1 verfehlt (bekannte Abweichung, PRUEFBERICHT.md); Stand 3: 63 €/ha im Soll.
   // Stand 6: offene Abweichung, Band [7, 23] vor dem Lauf aus dem Erntekostenanstieg festgelegt (Überschlag 12–18 €/ha,
   // PRUEFBERICHT.md, Stand 6); Stand 4/5: Band [30, 50].
-  bekannteAbweichung(m.reinertrag, [50, 130], [7, 23], 'Reinertrag I Prüfbetrieb gegen Spanne der Wissensbasis');
+  // Stand 10: Band um +10,5 €/ha verschoben (vor dem Lauf gerechnet: SVLFG 250 ha nach Satzungsformel 3.335 statt 5.962 €,
+  // also −10,51 €/ha Fixkosten); bis Stand 9 [7, 23].
+  bekannteAbweichung(m.reinertrag, [50, 130], [17, 34], 'Reinertrag I Prüfbetrieb gegen Spanne der Wissensbasis');
   assert.ok(Math.abs(m.reinertrag - tbn.reinertrag1) <= tol(tbn), `Reinertrag ${m.reinertrag.toFixed(0)} gegen TBN ${tbn.reinertrag1} ± ${tol(tbn).toFixed(0)}`);
   // Die Übereinstimmung entsteht aus sich aufhebenden Posten. Bekannte Abweichungen der Posten (PRUEFBERICHT.md, Stand 3):
   // Soll Erlös je Fm: TBN ± 10 %; Soll Stammholzanteil: TBN ± 10 Punkte (Rundung, Gruppenmischung). Der TBN-Stammholzanteil

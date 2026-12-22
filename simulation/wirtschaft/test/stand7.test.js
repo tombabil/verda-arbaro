@@ -101,7 +101,8 @@ test('Betriebsebene mit Stockverkauf (45,1 % wie TBN gemischt): Reinertrag I kau
   );
   assert.ok(m.reinertrag >= ohne.reinertrag - 1, 'Stockverkauf verschlechtert den Reinertrag des Prüfbetriebs nicht nennenswert');
   assert.ok(Math.abs(m.verkauf - ohne.verkauf) < 1e-6 * ohne.verkauf, 'gleiche Menge');
-  bekannteAbweichung(m.reinertrag, [50, 130], [12, 20], 'Reinertrag I Prüfbetrieb mit Stockverkauf gegen Spanne der Wissensbasis');
+  // Stand 10: Band um +10,5 €/ha verschoben (SVLFG nach Satzungsformel, −10,51 €/ha Fixkosten bei 250 ha); bis Stand 9 [12, 20].
+  bekannteAbweichung(m.reinertrag, [50, 130], [22, 31], 'Reinertrag I Prüfbetrieb mit Stockverkauf gegen Spanne der Wissensbasis');
   assert.ok(Math.abs(m.reinertrag - tbn1) <= 0.1 * ertrag, `Reinertrag ${m.reinertrag.toFixed(0)} gegen TBN ${tbn1} ± ${(0.1 * ertrag).toFixed(0)}`);
 });
 

@@ -190,7 +190,7 @@
  {
   "id": "sa-svlfg-ber-ueber-5ha",
   "regel": "Für Betriebe über 5 ha werden dieselben Berechnungseinheiten je ha wie bis 5 ha angesetzt (alltag-svlfg-ber-je-ha-bis-5).",
-  "begruendung": "Die degressive Staffel liegt nur als Spanne vor; die Wahl überschätzt den Beitrag größerer Betriebe leicht. Für 10 ha trifft das Ergebnis das SVLFG-Rechenbeispiel (330 €).",
+  "begruendung": "Die degressive Staffel liegt nur als Spanne vor; die Wahl überschätzt den Beitrag größerer Betriebe leicht. Für 10 ha trifft das Ergebnis das SVLFG-Rechenbeispiel (330 €). Stand 10 (22.12.2026): nicht mehr verwendet, ersetzt durch sa-svlfg-ber-formel (Satzungsformel 5–100 ha) und sa-svlfg-ber-ueber-100ha. Die Überschätzung war nicht leicht: +16 % bei 50 ha, +32 % bei 92,75 ha, gut das Dreifache bei 1.000 ha (Eintrag bleibt zur Nachvollziehbarkeit).",
   "status": "spielannahme"
  },
  {
@@ -609,6 +609,99 @@
   "status": "spielannahme",
   "kennungen": [
    "re-kirr-futterkosten-jahr-th-max"
+  ]
+ },
+ {
+  "id": "sa-svlfg-ber-formel",
+  "wert": {
+   "bis_ha": 5,
+   "formel_bis_ha": 100,
+   "a": 1.3655,
+   "b": 2.648,
+   "verschiebung_ha": 95,
+   "exponent": -0.4933,
+   "faktor1": 1.33,
+   "faktor2": 0.96
+  },
+  "regel": "Stand 10. Berechnungseinheiten Forst nach SVLFG-Satzung Anlage 1 Ziffer 1: bis bis_ha (5 ha) ha × alltag-svlfg-ber-je-ha-bis-5; über 5 bis formel_bis_ha (100 ha) BER gesamt = ((a + b · (ha + verschiebung_ha)^exponent · (ha − bis_ha)) · faktor1) · faktor2.",
+  "begruendung": "Keine Annahme über die Sache, nur Zahlenträger: Formel und Grenzen sind belegt (Satzung in der Fassung des 57. Nachtrags, Anlage 1 Ziffer 1; in der Wissensbasis als Anmerkung zur Kennzahl alltag-svlfg-ber-je-ha-spanne und im Quellensteckbrief svlfg-2025-satzung-57-nachtrag), stehen dort aber nicht als Zahlenfelder. Eine Prüfung vergleicht die Koeffizienten mit dem Wortlaut der Anmerkung. Die Formel ergibt bei 5 ha genau 5 × 0,3487 BER und trifft die Beitragsbeispiele der Wissensbasis (10 ha 330 €, 50 ha 1.094 €; Tabelle in alltag/unfallversicherung-svlfg.md).",
+  "status": "spielannahme",
+  "kennungen": [
+   "alltag-svlfg-ber-je-ha-spanne",
+   "alltag-svlfg-ber-je-ha-bis-5"
+  ]
+ },
+ {
+  "id": "sa-svlfg-ber-ueber-100ha",
+  "regel": "Stand 10. Über 100 ha wird die Satzungsformel für 5–100 ha fortgesetzt, aber nicht unter der Untergrenze der belegten Spanne (0,1037 BER/ha, alltag-svlfg-ber-je-ha-spanne). Als Spanne gilt: Untergrenze 0,1037 BER/ha bis zum Satz je ha bei 100 ha (keine weitere Degression).",
+  "begruendung": "Die Satzung rechnet über 100 ha mit dem betriebsindividuellen Nutzungssatz; die Wissensbasis gibt diese Formel nicht wieder (Steckbrief svlfg-2025-satzung-57-nachtrag, Grenzen; Eintrag alltag/unfallversicherung-svlfg.md, Offene Fragen). Belegt ist nur die Spanne 0,3487 bis 0,1037 BER/ha bis 1.000 ha. Die fortgesetzte Formel bleibt bis 1.000 ha in dieser Spanne (1.000 ha: 0,1083 BER/ha) und unterschreitet sie erst darüber (1.600 ha: 0,0871 BER/ha); dort greift die Untergrenze. Über 1.000 ha ist auch die Spanne nicht belegt. Wirkung: 1.000 ha rund 7.405 € (Spanne 7.092–17.488 €) statt 23.554 € bis Stand 9; 1.600 ha 11.347 € (Untergrenze greift) statt 37.628 €.",
+  "status": "spielannahme",
+  "kennungen": [
+   "alltag-svlfg-ber-je-ha-spanne"
+  ]
+ },
+ {
+  "id": "sa-svlfg-grundbeitrag",
+  "wert": {
+   "faktor": 0.1496,
+   "ber_min": 87.5,
+   "ber_max": 350
+  },
+  "regel": "Stand 10. Grundbeitrag = BER × Hebesatz (alltag-svlfg-hebesatz-2025) × faktor, mindestens alltag-svlfg-grundbeitrag-min-2025, höchstens alltag-svlfg-grundbeitrag-max-2025. ber_min und ber_max dienen nur der Prüfung.",
+  "begruendung": "Zahlenträger für belegte Werte ohne eigene Kennzahl: Faktor 0,1496 (svlfg-2026-beitrag-lbg-2025, im Eintrag alltag/unfallversicherung-svlfg.md), 87,5 und 350 BER (Satzung § 46, Steckbrief svlfg-2025-satzung-57-nachtrag). 87,5 × 7,49 × 0,1496 = 98,04 € und 350 × 7,49 × 0,1496 = 392,18 € treffen die Kennzahlen des Mindest- und Höchstgrundbeitrags. Bis Stand 9 rechnete das Modul stets mit dem Mindestgrundbeitrag; ein reiner Forstbetrieb erreicht 87,5 BER erst bei mehreren hundert Hektar (mit sa-svlfg-ber-ueber-100ha ab rund 680 ha; 1.000 ha: 121,33 € statt 98,04 €).",
+  "status": "spielannahme",
+  "kennungen": [
+   "alltag-svlfg-hebesatz-2025",
+   "alltag-svlfg-grundbeitrag-min-2025",
+   "alltag-svlfg-grundbeitrag-max-2025"
+  ]
+ },
+ {
+  "id": "sa-personal-tbn-klassen",
+  "wert": {
+   "ab_ha": 200,
+   "klassen": [
+    {
+     "name": "200-500",
+     "bis_ha": 500,
+     "akh": "bt-akh-pw-unter-500",
+     "gehaltsanteil": "bt-gehaltsanteil-pw-200-500",
+     "aufwand": "bt-aufwand-pw-200-500",
+     "verwaltung": "bt-verwaltung-pw-unter-500"
+    },
+    {
+     "name": "500-1000",
+     "bis_ha": 1000,
+     "akh": "bt-akh-pw-500-1000",
+     "gehaltsanteil": "bt-gehaltsanteil-pw-500-1000",
+     "aufwand": "bt-aufwand-pw-500-1000",
+     "verwaltung": "bt-verwaltung-pw-500-1000"
+    },
+    {
+     "name": "ab-1000",
+     "bis_ha": null,
+     "akh": "bt-akh-pw-ab-1000",
+     "gehaltsanteil": "bt-gehaltsanteil-pw-ab-1000",
+     "aufwand": "bt-aufwand-pw-ab-1000",
+     "verwaltung": "bt-verwaltung-pw-ab-1000"
+    }
+   ]
+  },
+  "regel": "Stand 10. personalkosten() ordnet die Betriebsfläche der Größenklasse des Testbetriebsnetzes zu (unter 500, 500 bis unter 1.000, ab 1.000 ha) und gilt erst ab 200 ha. Die Klasse wählt die Kennzahlen für Arbeitsstunden je ha (Bayern), Gehaltsanteil und Aufwand je ha (Deutschland) und Verwaltungskosten (Bayern, nur Vergleich).",
+  "begruendung": "Klassengrenzen der Quellen (lwf-2025-tbn-mittelwerte-2024: Privatwald unter 500 / 500–1.000 / ab 1.000 ha; bmleh-2026-tbn-forst-2024: 200–500 / 500–1.000 / ab 1.000 ha; beide Testbetriebsnetze erfassen Betriebe ab 200 ha). Die bayerische Klasse unter 500 ha wird der bundesweiten Klasse 200–500 ha gleichgesetzt. Die Kennzahlen gelten je ha Holzboden; die Funktion setzt die übergebene Fläche ein. Nicht belegt und deshalb nicht gerechnet: Jahresstunden je Vollarbeitskraft, Personalbedarf unter 200 ha. Die Lohnkosten je Stunde nennt die Quelle je Klasse (27,4 / 30,5 / 30,4 €/h); die Kennzahl bt-lohnkosten-stunde führt nur die Spanne, deren Mitte gilt (sa-spanne-mitte).",
+  "status": "spielannahme",
+  "kennungen": [
+   "bt-akh-pw-unter-500",
+   "bt-akh-pw-500-1000",
+   "bt-akh-pw-ab-1000",
+   "bt-lohnkosten-stunde",
+   "bt-gehaltsanteil-pw-200-500",
+   "bt-gehaltsanteil-pw-500-1000",
+   "bt-gehaltsanteil-pw-ab-1000",
+   "bt-aufwand-pw-200-500",
+   "bt-aufwand-pw-500-1000",
+   "bt-aufwand-pw-ab-1000",
+   "bt-vak-je-betrieb-2012"
   ]
  }
 ]

@@ -22,7 +22,7 @@ Prüfungen: `node --test simulation/wirtschaft/test/` (Ergebnisse und Bewertung 
 | `schaftform.js` | Schaftkurve je Baum, an das Kernvolumen angepasst |
 | `sortierung.js` | Aushaltung nach RVR: Stammholz (Güte, Stärkeklasse), Industrie-, Energieholz, Ernteverlust |
 | `erloese.js` | Preise je Sortiment, Erlös, Preisfaktor als Schnittstelle |
-| `kosten.js` | Erntekosten nach Verfahren, Kultur/Schutz/Pflege/Wege, jährliche Fixkosten, Steuerhinweis |
+| `kosten.js` | Erntekosten nach Verfahren, Kultur/Schutz/Pflege/Wege, jährliche Fixkosten, Personalkosten großer Betriebe (Auskunft), Steuerhinweis |
 | `foerderung.js` | Förderregeln Thüringen (Richtlinie 2025, Landesprogramm Extremwetter), KWM, Waldumwelt; Antragspflicht, Bedingungen, Fristen, Bagatellgrenze; Fristenauskunft |
 | `betrieb.js` | Hiebsauswertung (Absatzweg aufgearbeitet oder Stockverkauf), Jahresabschluss, Deckungsbeitrag je Bestand, Kasse, Vermögensübersicht |
 | `kostenbloecke.js` | belegte Kosten und Erlöse für spätere Mechaniken (Bauwerke, Versicherungen, Rechtsstreit, Jagd, Weidehaltung, Nebennutzungen), nur Daten |
@@ -211,8 +211,14 @@ die Umrechnung auf 2023 gibt es im Modul nicht.
 - Grundsteuer A = ha × Bewertungsfaktor des Wuchsgebiets × 18,6 × 0,55 ‰ × Hebesatz
   (`rn-kosten-grundsteuer-bewertungsfaktor-wg*`, `rn-kosten-grundsteuer-kapitalisierungsfaktor`,
   `kauf-grundsteuer-a-messzahl`, `rn-kosten-grundsteuer-a-hebesatz-th-2025` bzw. `…-gemeinden-unter-1000`).
-- Berufsgenossenschaft = Grundbeitrag + ha × BER/ha × Wert je BER × (1 − Bundesmittelquote), mindestens
-  min(Beitrag ohne Bundesmittel, Untergrenze); bis 0,25 ha befreit (`alltag-svlfg-*`, `sa-svlfg-ber-ueber-5ha`).
+- Berufsgenossenschaft (`berufsgenossenschaftTeile`, Stand 10) = Grundbeitrag + BER × Wert je BER × (1 − Bundesmittelquote),
+  mindestens min(Beitrag ohne Bundesmittel, Untergrenze 305 €); bis 0,25 ha befreit. BER (`svlfgBer`): bis 5 ha
+  ha × 0,3487; über 5 bis 100 ha Satzungsformel ((1,3655 + 2,648 · (ha + 95)^−0,4933 · (ha − 5)) · 1,33) · 0,96
+  (`alltag-svlfg-ber-je-ha-spanne`, `sa-svlfg-ber-formel`); über 100 ha dieselbe Formel, nicht unter 0,1037 BER/ha,
+  Spanne 0,1037 BER/ha bis Satz bei 100 ha (`sa-svlfg-ber-ueber-100ha`, Spielannahme: die Satzung rechnet dort mit
+  dem Nutzungssatz). Grundbeitrag = BER × 7,49 € × 0,1496, zwischen 98,04 und 392,18 € (`sa-svlfg-grundbeitrag`).
+  Ergebnis: 1 ha 127 €, 10 ha 330 €, 50 ha 1.094 € (Beispiele der Wissensbasis), 100 ha 1.818 €, 1.000 ha 7.405 €
+  (Spanne 7.092–17.488 €). Bis Stand 9 galt über 5 ha der Satz bis 5 ha (`sa-svlfg-ber-ueber-5ha`).
 - Betreuung durch die Landesforstanstalt nach Größenstaffel, für FBG-Mitglieder 30 % Nachlass
   (`alltag-befoersterung-*`).
 - FBG-Beitrag 1,50 €/ha, mindestens 10 € (`rn-kosten-fbg-beitrag-vogtland*`, `sa-fbg-beitrag-ersatz`);
@@ -220,6 +226,17 @@ die Umrechnung auf 2023 gibt es im Modul nicht.
 - Versicherung Haftpflicht 0,89 €/ha, Waldbrand 0,75 €/ha, Sturm 5,77 €/ha + 25 € (`rn-kosten-haftpflicht-…`,
   `rn-kosten-waldbrand-…`, `rn-kosten-vsdw-*`); Zertifizierung PEFC 10 € + 0,18 €/ha oder FSC 1 €/ha.
 - Wegeunterhalt (wie oben), wenn `wegeunterhalt: true`.
+- Grundsteuer nur für die übergebene Fläche mit dem forstlichen Bewertungsfaktor; für Offenland (Wiesen, Lichtungen,
+  Gewässer) belegt die Wissensbasis keine Bewertungsfaktoren (FEHLENDE-PARAMETER.md, Abschnitt B).
+
+**Personalkosten großer Betriebe** (`personalkosten(zahlen, flaeche)`, Stand 10, nur Auskunft, ab 200 ha): Klasse
+unter 500 / 500 bis unter 1.000 / ab 1.000 ha (`sa-personal-tbn-klassen`); Lohnstunden = Akh/ha × ha (`bt-akh-pw-*`,
+5,5 / 6,1 / 2,6, Bayern 2024); Lohnkosten = Stunden × 28,95 €/h (Mitte von `bt-lohnkosten-stunde`, Spanne 27,4–30,5);
+Gehälter = Gehaltsanteil × Unternehmensaufwand je ha × ha (`bt-gehaltsanteil-pw-*` × `bt-aufwand-pw-*`, Deutschland
+2024: 16,86 / 49,28 / 73,78 €/ha). 1.000 ha: 2.600 h, Lohn 75.270 €, Gehälter 73.784 €, zusammen 149.054 €. Keine
+Vollarbeitskräfte (Jahresstunden je Kraft nicht belegt); `vergleich` nennt `bt-vak-je-betrieb-2012` (2 VAK bei
+699 ha, alle Klassen 2012) und die Verwaltungskosten je ha (`bt-verwaltung-pw-*`, überschneiden sich mit den Gehältern).
+Unternehmerleistungen sind nicht enthalten.
 
 Steuern werden nicht gerechnet; `steuerhinweis()` liefert einen Hinweistext für die Oberfläche.
 
@@ -319,6 +336,10 @@ Aus `wissen/zahlen/holzerntekosten.json` (Präfix `hk-`, Stand 6): Kostenindizes
 Tragschlepper `hk-hf-lohnkosten-je-mas-tragschlepper-2011`, Rückeentfernung `hk-rueck-forwarder-mehrkosten-je-100m-ebene` und
 `hk-rueck-forwarder-mehrzeit-je-100m-steil-2007`.
 
+Aus `wissen/zahlen/betrieb-organisation.json` (Präfix `bt-`, Stand 10): Arbeitsstunden, Lohnkosten je Stunde, Gehaltsanteil,
+Unternehmensaufwand und Verwaltungskosten je Größenklasse des Testbetriebsnetzes, Vollarbeitskräfte je Testbetrieb 2012
+(`personalkosten`). Die Datei wird ganz geladen; damit sind alle `bt-`-Kennzahlen über den Zahlenzugriff lesbar.
+
 Welche genutzten Kennzahlen noch nicht im Parametersatz stehen, listet `FEHLENDE-PARAMETER.md`.
 
 ## Spielannahmen
@@ -332,7 +353,8 @@ Energieholzanteil aus Verkaufsmengen, Artenzuordnung, Verfahrenswahl, Schwachhol
 in Vfm, Harvester-Preisstand 2011, Pflanzkosten aus sächsischen Festbeträgen, Förderpauschale als Kosten, Zaun auf
 quadratischer Fläche, Zaun-, Einzelschutz- und Hordengatterkosten (Stand 7), Stockverkauf (Stand 7), Programmstand der
 Förderung 2026 (Stand 7), Auswahl der Kostenblöcke (Stand 7), Spanne des Drückjagdbocks, durchlaufende Beiträge und
-Kirrfutter nach Tagen (Stand 9), Eigenlohn als Lohnsatz, Ersatz-Wegedichte, SVLFG über 5 ha, FBG-Beitrag Vogtland,
+Kirrfutter nach Tagen (Stand 9), Eigenlohn als Lohnsatz, Ersatz-Wegedichte, SVLFG über 5 ha (bis Stand 9), SVLFG-Formel, Grundbeitrag und
+SVLFG über 100 ha (Stand 10), Klassen des Testbetriebsnetzes für Personalkosten (Stand 10), FBG-Beitrag Vogtland,
 vereinfachter Abtriebswert.
 
 ## Grenzen
@@ -357,6 +379,10 @@ vereinfachter Abtriebswert.
   von 1989 liefert das Modell bei starkem Holz jetzt weniger Stammholz. Wer Reinerträge vergleicht, muss den
   Einschlag der Vergleichsgruppe ansetzen.
 - Fixkosten ohne eigenes Personal und Verwaltung eines größeren Betriebs; Betreuung zum verbilligten Kostenbeitrag.
+  Personalkosten liefert `personalkosten()` getrennt (Lohn und Gehälter, ohne Unternehmer und ohne Kopfzahl).
+- SVLFG über 100 ha nach Spielannahme (Nutzungssatz der Satzung nicht belegt); Bundesmittel-Kappung, stillgelegter
+  Wald (0,1 BER/ha) und Produktionsverfahrensfaktoren außer Forst nicht gerechnet. Grundsteuer ohne Offenland und
+  ohne Abrundung des Grundsteuerwerts auf volle 100 € (höchstens rund 0,19 € je Betrieb und Gemeinde).
 - Preise aus Sachsen-Anhalt, nicht Thüringen; Harvesterkosten auf 2023 angepasst zwischen einem österreichischen
   Stundensatz und einem Kostenindex bei gleicher Leistung (Leistungsentwicklung seit 2011 nicht belegt); FVA-Sätze mit
   Kostenindizes geschätzt (Personalkostenanteil, Lohn-, Maschinen-, Kraftstoffreihen); Pflanzkosten aus sächsischen

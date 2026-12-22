@@ -1,6 +1,6 @@
 # Fehlende Parameter des Wirtschaftsmoduls
 
-Stand: 22.12.2026 (Stand 7; Stockverkauf, Schutzkosten, Förderprogramme, Kostenblöcke). Das Modul holt jede Zahl über ihre Kennung: zuerst aus dem Parametersatz
+Stand: 22.12.2026 (Stand 10; SVLFG nach Satzungsformel, Personalkosten großer Betriebe). Das Modul holt jede Zahl über ihre Kennung: zuerst aus dem Parametersatz
 `simulation/parameter/thueringen.json`, sonst aus den Kennzahlen der Wissensbasis, Spielannahmen nur aus
 `annahmen.json`. Welche Kennung woher kam, steht nach jedem Lauf in `zahlen.protokoll` bzw. im Feld
 `verwendeteZahlen` des Jahresabschlusses.
@@ -30,6 +30,8 @@ vorgeschlagen (Block in Klammern):
 | `ve-hang-grenze-radmaschinen`, `ve-seil-einsatz-hangneigung`, `ve-pferd-grenze-bhd` | Verfahrenswahl, Einsatzgrenzen | 5_ernte_erloes |
 | `alltag-befoersterung-betrieb-{0-5-3ha, 10-50ha, 50-100ha, 100-200ha, 200-500ha, 500-1000ha, ueber-1000ha}` | Betreuungsstaffel (nur 3–10 ha ist im Satz) | 6_betriebskosten |
 | `alltag-svlfg-bundesmittel-quote-2025`, `alltag-svlfg-bundesmittel-untergrenze` | SVLFG-Beitrag nach Bundesmitteln | 6_betriebskosten |
+| `alltag-svlfg-ber-je-ha-spanne` (Stand 10: Satzungsformel 5–100 ha in der Anmerkung, Koeffizienten in `sa-svlfg-ber-formel`; Untergrenze 0,1037 BER/ha über 100 ha), `alltag-svlfg-hebesatz-2025`, `alltag-svlfg-grundbeitrag-max-2025` (Grundbeitrag über 87,5 BER) | SVLFG-Beitrag über 5 ha | 6_betriebskosten (die Spanne steht dort heute nur als Alternative zu `svlfg_ber_je_ha_bis_5ha`) |
+| `bt-akh-pw-{unter-500, 500-1000, ab-1000}`, `bt-lohnkosten-stunde`, `bt-gehaltsanteil-pw-{200-500, 500-1000, ab-1000}`, `bt-aufwand-pw-{200-500, 500-1000, ab-1000}` (Stand 10, Datei `betrieb-organisation.json`) | `personalkosten()` großer Betriebe (nur Auskunft) | 6_betriebskosten |
 | `pk-foerderung-sn-pflanze-*` (9 Kennungen) | Ersatz für Thüringer Pflanzkosten (Spielannahme `sa-pflanzkosten-ersatz-sachsen`) | 6_betriebskosten, sobald Thüringer Werte fehlen bleiben |
 | `kpw-by-eigenlohn-satz` | Lohnsatz für Arbeitszeitbedarf | 6_betriebskosten |
 | `ve-weg-dichte-privatwald-sachsen` | Ersatz-Wegedichte | 6_betriebskosten |
@@ -49,6 +51,8 @@ Nur in den Prüfungen genutzt (Vergleichswerte, keine Rechengrößen): `wm-sorte
 `foerderung-th-lp-*`, `bvei-wum-th-{baumarten, niedermittelwald}`, `kal-frist-foerderung-*`, `kal-frist-kwm-folgeantrag` (Förderung, Stand 7),
 `pk-brennholz-th-*`, `pk-brennholz-th-selbstwerbung-ersparnis` (Stockpreisauskunft, Stand 7). Die Kennzahlen der Kostenblöcke
 (`kostenbloecke.js`) werden nur ausgegeben, nicht gerechnet; eine Übernahme in den Parametersatz lohnt erst mit einer Spielmechanik.
+
+Nur Vergleich in `personalkosten()` (Stand 10): `bt-verwaltung-pw-{unter-500, 500-1000, ab-1000}`, `bt-vak-je-betrieb-2012`.
 
 Seit Stand 9 rechnet `jagdkosten()` mit einem Teil davon, gelesen aus den Kennzahldateien (nicht im Parametersatz):
 `re-ansitz-kombisitz-material`, `bw-kanzel-faustpreis`, `bw-kanzel-{holz, stahl}-{herstellerpreis, afa}`,
@@ -94,7 +98,12 @@ Niederwild-Treibjagd für den Veranstalter, tatsächliche Kirrfuttermenge unterh
 | Durchmessergrenze Schwachholz motormanuell | 20 cm | `sa-motormanuell-schwachholz-bhd` |
 | Unternehmerstundensätze Thüringen | bayerischer Eigenlohn | `sa-lohnsatz-eigenlohn` |
 | Wegedichte Kleinprivatwald Thüringen | Sachsen | `sa-wegedichte-ersatz` |
-| SVLFG-Berechnungseinheiten über 5 ha | Satz bis 5 ha | `sa-svlfg-ber-ueber-5ha` |
+| SVLFG-Berechnungseinheiten über 100 ha (Satzung: betriebsindividueller Nutzungssatz, Formel nicht in der Wissensbasis) | Satzungsformel 5–100 ha fortgesetzt, nicht unter 0,1037 BER/ha; Spanne 0,1037 BER/ha bis Satz bei 100 ha (Stand 10; 5–100 ha jetzt belegt, bis Stand 9 Satz bis 5 ha über `sa-svlfg-ber-ueber-5ha`) | `sa-svlfg-ber-ueber-100ha` |
+| SVLFG-Formel und Grundbeitragsfaktor als Kennzahl-Felder (belegt, nur als Text) | Zahlenträger | `sa-svlfg-ber-formel`, `sa-svlfg-grundbeitrag` |
+| Bundesmittel-Kappung (20.000 €) und -Ausschluss (über 50.000 €) | nicht gerechnet (Steckbrief `svlfg-2026-beitrag-lbg-2025`, keine Kennzahl; erst weit über 1.600 ha erreichbar) | – |
+| SVLFG für vertraglich stillgelegten Wald (0,1000 BER/ha, `alltag-svlfg-ber-stillgelegt`) | nicht gerechnet; wie er mit der degressiven Formel zusammenwirkt, ist nicht belegt | – |
+| Grundsteuer A für Offenland (Wiesen, Lichtungen, Gewässer): Bewertungsfaktoren der landwirtschaftlichen Nutzung, des Geringst- und Unlands, der Wasserflächen; Zuordnung von Blößen und Lichtungen | nicht gerechnet; `grundsteuer()` rechnet nur die übergebene Waldfläche mit dem forstlichen Faktor | – |
+| Jahresarbeitsstunden je Vollarbeitskraft; Personalbedarf unter 200 ha | nicht gerechnet; `personalkosten()` liefert Stunden und Kosten, keine Kopfzahl | `sa-personal-tbn-klassen` |
 | Beitrag Thüringer Forstbetriebsgemeinschaften | FBG Vogtland | `sa-fbg-beitrag-ersatz` |
 | Holzverkaufsprovision (Standardsatz) | muss von außen kommen | – |
 | Antragsweg Waldumweltmaßnahmen | Auszahlungsantrag mit dem Sammelantrag; Erstanträge seit 2026 nicht möglich (eine Quelle, nicht gegengeprüft) | `sa-foerderung-programmstand-2026` |

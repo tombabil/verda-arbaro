@@ -44,6 +44,8 @@ import nachtragOekonomie from '../../wissen/zahlen/nachtrag-oekonomie-luecken.js
 // Stand 9: Jagdkosten (Drückjagdbock go-bock-kaufpreis, Teilnehmerbeitrag Niederwildjagd tn-teilnehmerbeitrag; jagdkosten.js)
 import gesellschaftsjagdOrganisation from '../../wissen/zahlen/gesellschaftsjagd-organisation.json' with { type: 'json' };
 import treibjagdNiederwild from '../../wissen/zahlen/treibjagd-niederwild.json' with { type: 'json' };
+// Stand 10: Personalkosten großer Betriebe (Testbetriebsnetz, Präfix bt-; personalkosten() in kosten.js)
+import betriebOrganisation from '../../wissen/zahlen/betrieb-organisation.json' with { type: 'json' };
 import { erzeugeZahlen } from './zahlen.js';
 
 export const KENNZAHLENDATEIEN = {
@@ -80,6 +82,7 @@ export const KENNZAHLENDATEIEN = {
   'nachtrag-oekonomie-luecken.json': nachtragOekonomie,
   'gesellschaftsjagd-organisation.json': gesellschaftsjagdOrganisation,
   'treibjagd-niederwild.json': treibjagdNiederwild,
+  'betrieb-organisation.json': betriebOrganisation,
 };
 
 /** Zahlenzugriff mit Parametersatz Thüringen, Kennzahlen und Spielannahmen. */
