@@ -1034,3 +1034,11 @@ Ein Eintrag mit Kennwerten je Art und einem Vorschlag für ein Bewegungsmodell, 
 - **Zu beachten:** Die Form des Bewegungsmodells (vier Zustände, Zug zur Gebietsmitte, Verhältnis Äsen zu Ziehen, Abstand Einstand–Äsung) ist eine Annahme; Tagaktivitätswerte des Wildschweins aus verschiedenen Studien messen verschiedene Größen. In jagdfreien Gebieten waren Rehe überwiegend tagaktiv.
 - **Nicht belegt:** Fluchtdistanzen von Reh, Damwild und Wildschwein; Rudelgrößen des Rotwilds nach Monat; Abstand und Uhrzeit des Wechsels zwischen Einstand und Äsung; Telemetrie in Thüringen außer Rotwild; Nutzung von Suhle, Salzlecke und Wildacker.
 
+## Nach dem Umbau der Module Wirtschaft und Wild (22.12.2026)
+
+- **Erledigt:** Stockverkauf als Absatzweg; Zaun und Einzelschutz je Laufmeter bzw. Stück; Landesprogramm Extremwetter als eigenes Regime; Streifgebiete des Schalenwilds nach einheitlicher Methode; Wolf und Luchs als wählbare Annahme.
+- **Reinertrag des Prüfbetriebs:** steigt mit Stockverkauf von 15,3 auf 23,0 €/ha und bleibt unter der Spanne ganzer Betriebe, weil der Prüfbetrieb keine sonstigen Erträge (Jagd, Nebennutzungen) führt. Offen: Verteilung des Stockverkaufs auf Hiebsarten, veröffentlichte Stockpreise.
+- **Offen in der Wissensbasis:** Spanne der Kennzahl `wi-streifgebiet-reh-sommer` (137 ha ist ein Kerngebiet, keine Untergrenze); Dachs: Thüringer Strecke mit den Werten des Eintrags nicht nachhaltig, Widerspruch im Eintrag vermerken; Ortsfaktor Feldkante (0,49 je Stunde gegen 0,43 je Ansitz); mehrere Werte, die nur in Anmerkungen stehen, als eigene Kennzahlen anlegen; Aussage „keine Erstanträge für Waldumweltmaßnahmen seit 2026“ weiter ungeprüft.
+- **Offen im Wildmodul:** Verbisschancen nach Höhenklassen, Steilanstieg über 20 Rehen/km², Schnee und Äserhöhe, Referenzdichten für Dam- und Muffelwild; Ansitzerfolg nur gegen eigene Eichwerte geprüft; Weisergatter (sonstiges Laub) und Tanne ohne Zaun als bekannte Abweichungen.
+- **Fehlende Kostenwerte:** rotwildsicherer Zaun, Index je Erntefestmeter für Gebirgsharvester und Pferd.
+

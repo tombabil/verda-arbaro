@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Wildmodul: Streifgebiete je Geschlecht nach einheitlicher Methode (Reh in der Mischlandschaft 69 statt 351 ha), Wolf und Luchs als wählbare Annahme mit Spanne, flache Verbisskurve, Schäle an Eiche, Kiefer und Lärche; neue Teilmodule für Aktivität und Ansitzerfolg, Zählverfahren mit Unsicherheit und Niederwild.
 - Wirtschaftsmodul: Stockverkauf als Absatzweg, Landesprogramm Extremwetter, Förderfristen, sechs Kostenblöcke als Daten.
 - Wirtschaftsmodul: Zaun und Einzelschutz werden je Laufmeter bzw. Stück mit Auf- und Abbau gerechnet (vorher Flächensatz von 2012).
 - Besucher im Wald: Zahlen, Wirkung auf Wild, Wege und Brandrisiko, Lenkung und Einnahmen (91 Kennzahlen).
