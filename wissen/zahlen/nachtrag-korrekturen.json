@@ -1,0 +1,62 @@
+[
+  {
+    "id": "nk-erholung-elsasser-kreismittel-km2",
+    "groesse": "Nutzen der alltäglichen Walderholung je km², Mittel über alle Kreise",
+    "wert": 9.9,
+    "einheit": "Tsd. €/km²·a",
+    "bezugsjahr": 2011,
+    "geltung": "Deutschland, Kreise",
+    "quelle": "elsasser-2021-forest-ecosystem-services-germany",
+    "fundstelle": "Kap. 3.3, S. 18",
+    "status": "belegt",
+    "anmerkung": "Befragungsdaten 2011; Bezugsfläche (Wald- oder Kreisfläche) im Text nicht eindeutig; zwei Drittel der Kreise unter 10 Tsd. €/km²·a"
+  },
+  {
+    "id": "nk-erholung-elsasser-gesamt-de",
+    "groesse": "Nutzen der alltäglichen Walderholung, Deutschland gesamt (ohne Urlaubsreisen)",
+    "wert": 2.4,
+    "einheit": "Mrd. €/a",
+    "bezugsjahr": 2011,
+    "geltung": "Deutschland",
+    "quelle": "elsasser-2021-forest-ecosystem-services-germany",
+    "fundstelle": "Kap. 3.3, S. 18",
+    "status": "belegt",
+    "anmerkung": "hochgerechnet auf 82,8 Mio. Einwohner; nur über 14-Jährige 2,1 Mrd. €/a. Die oft genannten 211 €/ha sind diese Summe geteilt durch die Waldfläche (eigene Rechnung des WBW), kein Wert des Artikels"
+  },
+  {
+    "id": "nk-doeg-belastung-schutz-erholung-kw",
+    "groesse": "Belastung aus Schutz- und Erholungsfunktion, Körperschaftswald ≥ 200 ha",
+    "wert": 52.03,
+    "einheit": "€/ha·a",
+    "bezugsjahr": 2011,
+    "geltung": "Deutschland, Körperschaftswald ab 200 ha",
+    "quelle": "doeg-2016-belastungen-schutz-erholung",
+    "fundstelle": "S. 71, S. 84",
+    "status": "belegt",
+    "anmerkung": "verbuchte Mehraufwendungen plus kalkulatorische Mindererträge; Privatwald 45,03 €/ha (bes-belastung-schutz-erholung-pw)"
+  },
+  {
+    "id": "nk-doeg-pb3-aufwand-kw-2011",
+    "groesse": "Verbuchter Aufwand Produktbereich 3 (Erholung und Umweltbildung), Körperschaftswald",
+    "wert": 12.59,
+    "einheit": "€/ha·a",
+    "bezugsjahr": 2011,
+    "geltung": "Deutschland, Körperschaftswald ab 200 ha (TBN-Forst)",
+    "quelle": "doeg-2016-belastungen-schutz-erholung",
+    "fundstelle": "Anhang 1, S. 87",
+    "status": "belegt",
+    "anmerkung": "entspricht den im WBW-Gutachten (S. 119) als Kosten des Privatwalds genannten rund 13 €/ha"
+  },
+  {
+    "id": "nk-doeg-pb3-aufwand-pw-2011",
+    "groesse": "Verbuchter Aufwand Produktbereich 3 (Erholung und Umweltbildung), Privatwald",
+    "wert": 4.64,
+    "einheit": "€/ha·a",
+    "bezugsjahr": 2011,
+    "geltung": "Deutschland, Privatwald ab 200 ha (TBN-Forst)",
+    "quelle": "doeg-2016-belastungen-schutz-erholung",
+    "fundstelle": "Anhang 1, S. 87",
+    "status": "belegt",
+    "anmerkung": "2003–2010 lag der Aufwand bei 0,62–1,35 €/ha"
+  }
+]

@@ -6025,5 +6025,177 @@
     "fundstelle": "Nr. 6.24, S. 11",
     "status": "belegt",
     "anmerkung": "ebenso gev-2025-avb-phv-premium, A1-6.3.2 (20.000 m²); Wald nicht ausdrücklich genannt"
+  },
+  {
+    "id": "fc-ab-insektenbiomasse-rueckgang-schutzgebiete-1989-2016",
+    "groesse": "Rückgang der saisonalen Biomasse fliegender Insekten in Schutzgebieten über 27 Jahre",
+    "wert": 76.7,
+    "spanne": [
+      74.8,
+      78.5
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2016,
+    "geltung": "Westdeutschland (vor allem Nordrhein-Westfalen), 63 Standorte in offenen Schutzgebieten, Malaisefallen 1989-2016; kein Wald",
+    "quelle": "hallmann-2017-insektenbiomasse-schutzgebiete",
+    "fundstelle": "Results",
+    "status": "belegt",
+    "anmerkung": "Hochsommer 81,6 % (79,7-83,4); Wald (Seibold u. a.) 2008-2016 -41 % Biomasse"
+  },
+  {
+    "id": "fc-ab-nlf-einschlag-2019",
+    "groesse": "Holzeinschlag der Niedersächsischen Landesforsten 2019",
+    "wert": 2.67,
+    "einheit": "Mio. Fm",
+    "bezugsjahr": 2019,
+    "geltung": "Niedersachsen, Landeswald",
+    "quelle": "nlf-2020-geschaeftsbericht-2019",
+    "fundstelle": "Lagebericht S. 43-44; Strategietabelle S. 49",
+    "status": "belegt",
+    "anmerkung": "Hiebsatz 1,71 Mio. Fm (156 %, eigene Rechnung); 2018 2,81 gegen 1,73 Mio. Fm; je ha 8,8 gegen 5,7 Fm"
+  },
+  {
+    "id": "fc-ab-nlf-jahresfehlbetrag-2019",
+    "groesse": "Jahresfehlbetrag der Niedersächsischen Landesforsten 2019",
+    "wert": -27.3,
+    "einheit": "Mio. EUR",
+    "bezugsjahr": 2019,
+    "geltung": "Niedersachsen, Landesforstanstalt",
+    "quelle": "nlf-2020-geschaeftsbericht-2019",
+    "fundstelle": "Lagebericht S. 43-44",
+    "status": "belegt",
+    "anmerkung": "2018 -1,7 Mio. EUR; Durchschnittserlös 41,95 EUR/Fm; Finanzhilfen des Landes 24,1 Mio. EUR für Gemeinwohlbereiche"
+  },
+  {
+    "id": "fc-ab-nlf-ziel-umsatzrendite",
+    "groesse": "Strategisches Ziel der Niedersächsischen Landesforsten: Umsatzrendite",
+    "spanne": [
+      5,
+      10
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2019,
+    "geltung": "Niedersachsen, Strategie 2025 der Landesforstanstalt; kein gesetzliches Ziel",
+    "quelle": "nlf-2020-geschaeftsbericht-2019",
+    "fundstelle": "S. 49",
+    "status": "belegt",
+    "anmerkung": "erreicht 2019 -22 %, 2018 -3,0 %; Gesetz verlangt nur Holzproduktion ohne Finanzhilfen ab 2008 (LForstAnstG § 10 Abs. 1)"
+  },
+  {
+    "id": "fc-ab-behg-festpreis-2021",
+    "groesse": "Festpreis je Emissionszertifikat für Brennstoffe 2021 (BEHG nach Änderung 2020)",
+    "wert": 25,
+    "einheit": "EUR/t CO2",
+    "bezugsjahr": 2021,
+    "geltung": "Deutschland, nationaler Brennstoffemissionshandel; gilt nicht für Waldsenken",
+    "quelle": "behg-2026",
+    "fundstelle": "§ 10 Abs. 2 i. d. F. des Gesetzes vom 3.11.2020",
+    "status": "belegt",
+    "anmerkung": "ursprünglich 10 EUR; später 2023 30, 2024 45, 2025 55 EUR"
+  },
+  {
+    "id": "fc-ab-behg-preiskorridor-2026",
+    "groesse": "Preiskorridor je Emissionszertifikat für Brennstoffe 2026",
+    "spanne": [
+      55,
+      65
+    ],
+    "einheit": "EUR/t CO2",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland, nationaler Brennstoffemissionshandel",
+    "quelle": "behg-2026",
+    "fundstelle": "§ 10 Abs. 2 i. d. F. von Art. 7 des Gesetzes vom 22.12.2023",
+    "status": "belegt",
+    "anmerkung": "Fassung nach dem Gesetz vom 30.11.2026 nicht gelesen"
+  },
+  {
+    "id": "fc-ab-jaegerausbildung-bayern-stunden",
+    "groesse": "Mindestumfang der jagdlichen Ausbildung vor der Jägerprüfung",
+    "wert": 120,
+    "einheit": "h",
+    "bezugsjahr": 2026,
+    "geltung": "Bayern; davon mindestens 60 h praktisch, Schießausbildung zusätzlich",
+    "quelle": "jfpo-by-2026",
+    "fundstelle": "§ 7 Abs. 1",
+    "status": "belegt",
+    "anmerkung": "Prüfung durch Prüfungsausschüsse der staatlichen Prüfungsbehörde (§ 1)"
+  },
+  {
+    "id": "fc-ab-fva-pilotprojekte-wasserrueckhalt",
+    "groesse": "Ausgewählte kommunale Pilotprojekte zum dezentralen Wasserrückhalt im Wald",
+    "wert": 27,
+    "einheit": "Projekte",
+    "bezugsjahr": 2025,
+    "geltung": "Baden-Württemberg, Projektphase 2 (05/2025-04/2027)",
+    "quelle": "keller-2025-fva-dezentraler-wasserrueckhalt",
+    "fundstelle": "Folie 21",
+    "status": "belegt",
+    "anmerkung": "Zahl der Bewerbungen nicht in der Quelle"
+  },
+  {
+    "id": "fc-ab-queichwiesen-flaeche",
+    "groesse": "Fläche der Queichwiesen (Wässerwiesen)",
+    "wert": 450,
+    "einheit": "ha",
+    "bezugsjahr": 2024,
+    "geltung": "Rheinland-Pfalz, Südpfalz, sieben Gemeinden",
+    "quelle": "dvl-2024-steckbrief-queichwiesen",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "Hochwasserentlastung von Siedlungen nicht belegt"
+  },
+  {
+    "id": "fc-ab-neustadt-wasserrueckhalt-kosten",
+    "groesse": "Gesamtkosten des Bewässerungs- und Einstausystems Neustadt-Geinsheim",
+    "wert": 200000,
+    "einheit": "EUR",
+    "bezugsjahr": 2024,
+    "geltung": "Rheinland-Pfalz, rund 20 km Gewässer, Erlenbruch und Wiesen; Obergrenze (unter 200.000 EUR)",
+    "quelle": "dvl-2024-steckbrief-neustadt-geinsheim",
+    "fundstelle": "S. 7",
+    "status": "belegt",
+    "anmerkung": "Probebetrieb sparte Gutachtenkosten (S. 5); Entnahme bis 50 l/s, Apr-Jun 30, Jul-Sep 20 l/s (S. 3)"
+  },
+  {
+    "id": "fc-ab-neustadt-einstau-erlenbruch",
+    "groesse": "Einstauhöhe im Erlenbruch (Winter bis Frühsommer)",
+    "spanne": [
+      0.75,
+      1.0
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2024,
+    "geltung": "Rheinland-Pfalz, Neustadt an der Weinstraße-Geinsheim; Januar bis Juni/Juli",
+    "quelle": "dvl-2024-steckbrief-neustadt-geinsheim",
+    "fundstelle": "S. 7 (über 1 m); S. 8 Bildunterschrift (bis 75 cm)",
+    "status": "belegt",
+    "anmerkung": "Angaben in der Quelle uneinheitlich"
+  },
+  {
+    "id": "fc-ab-fichte-wasserverbrauch-trockenheit",
+    "groesse": "Wasserverbrauch alter Fichten je Baum und Tag unter fünfjährigem Sommer-Niederschlagsausschluss",
+    "spanne": [
+      4,
+      9
+    ],
+    "einheit": "l/Tag",
+    "bezugsjahr": 2024,
+    "geltung": "Bayern, Kranzberger Forst, Altbäume; nur Zusammenfassung gelesen",
+    "quelle": "hesse-2024-fichte-buche-trockenheit-wasserverbrauch",
+    "fundstelle": "Abstract",
+    "status": "belegt",
+    "anmerkung": "70 % unter Kontrolle (Kontrolle rechnerisch etwa 13-30 l/Tag); Buche -30 % (bis -50 %)"
+  },
+  {
+    "id": "fc-ab-uav-lidar-bhd-rmse",
+    "groesse": "Mittlerer Fehler (RMSE) des Brusthöhendurchmessers aus Drohnen-Laserscanning gegenüber terrestrischem Scanning",
+    "wert": 4.24,
+    "einheit": "cm",
+    "bezugsjahr": 2017,
+    "geltung": "Niederlande, Speulderbos, rund 2 ha, 39 auswertbare Stämme",
+    "quelle": "brede-2017-uav-lidar-bhd",
+    "fundstelle": "Abschnitt 5, Abb. 9",
+    "status": "belegt",
+    "anmerkung": "Drohnenwerte im Mittel 1,71 cm größer; 39 von 58 Stämmen auswertbar"
   }
 ]

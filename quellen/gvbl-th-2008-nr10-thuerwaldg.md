@@ -30,4 +30,4 @@ Wortlaut der Thüringer Regeln zu Weihnachtsbaum- und Schmuckreisigplantagen (Wa
 
 ## Grenzen
 
-Fassung 2008 bzw. Lesefassung 2019. Die Änderung von 2024 (`gvbl-th-2024-nr2-thuerwaldg`) fügte in § 2 Abs. 2 Satz 1 nur die kahlgeschlagenen und verlichteten Flächen ein; laut amtlichem Portal gilt § 2 in der Fassung seit 23.02.2024 (`thuerwaldg-2026-amtlich`). Der aktuelle Volltext von § 2 wurde für diesen Steckbrief nicht unmittelbar gelesen. Verbindlich ist das Gesetzblatt. Keine Rechtsberatung.
+Fassung 2008 bzw. Lesefassung 2019. Die Änderung von 2024 (`gvbl-th-2024-nr2-thuerwaldg`) fügte in § 2 Abs. 2 Satz 1 nur die kahlgeschlagenen und verlichteten Flächen ein; laut amtlichem Portal gilt § 2 in der Fassung seit 23.02.2024 (`thuerwaldg-2026-amtlich`). Der aktuelle Volltext von § 2 wurde für diesen Steckbrief nicht am amtlichen Portal gelesen; die Lesefassung mit Stand 2023 (`thuerwaldg-2023-lexaris`) enthält die Plantagenregel in Abs. 2 und 3 wortgleich, und das Änderungsgesetz 2024 lässt sie unberührt (Nachtrag 22.12.2026). Verbindlich ist das Gesetzblatt. Keine Rechtsberatung.

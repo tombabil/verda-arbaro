@@ -21,7 +21,7 @@ Stand der Thüringer Agrarumweltförderung KULAP 2022 und einzige frei lesbare Z
 
 ## Kernaussagen (eigene Worte)
 
-- Die Förderrichtlinie KULAP 2022 gilt für die Förderperiode 2022–2027 (erste Anträge Sommer 2022, Bewilligung Dezember 2022) und löste KULAP 2014 ab (S. 1).
+- Die Förderrichtlinie KULAP 2022 gilt für die Förderperiode 2022–2027 (erste Anträge Sommer 2022, Bewilligung Dezember 2022) und löste KULAP 2014 ab (S. 1). Wortlaut: „Mit Beginn der neuen Förderperiode 2022 bis 2027 trat die neue Förderrichtlinie KULAP2022 in Kraft“ (am 22.12.2026 erneut gelesen). Die GAP-Förderperiode selbst läuft 2023–2027; die Landesregierung zählt das Antragsjahr 2022 mit.
 - Naturschutzmaßnahmen auf Acker und Grünland verantwortet fachlich das Umweltministerium (S. 1).
 - Die Maßnahme G (Ganzjahresweide) ist neu im KULAP 2022; es gilt eine Mindestgröße von 5 ha. Stand 12.04.2023: bewilligt 927 ha mit 357.997 € je Jahr, abgelehnt 59,5 ha mit 22.009 € je Jahr (S. 2).
 - Die Teilnahme ist freiwillig; einen Ausgleich für nicht erhaltene Beihilfen gibt es nicht (S. 2).

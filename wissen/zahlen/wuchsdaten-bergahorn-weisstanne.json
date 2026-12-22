@@ -1,0 +1,1046 @@
+[
+  {
+    "id": "wbt-ta-hoehe-alter-25",
+    "groesse": "Baumhöhe nach Alter, Weißtanne, unteres Quartil (schwache Bonität) der Messbäume je Altersklasse",
+    "wert": 26.4,
+    "einheit": "m",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland (BWI 2022, Probebäume ab 7 cm BHD; Tanne zu 82 % Baden-Württemberg, 14 % Bayern)",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Tabellen tree und plot, Baumart 30, lebende Probebäume mit Baumalter); Chapman-Richards-Kurve an die Klassen-Quantile h25 (10-Jahres-Altersklassen 30–180 Jahre, gewichtet mit Baumzahl)",
+    "status": "belegt",
+    "bezugsalter": 100,
+    "modell": "H [m] = 1,3 + A·(1 − exp(−k·Alter))^c",
+    "koeffizienten": {
+      "A": 32.1847,
+      "k": 0.021701,
+      "c": 2.0388
+    },
+    "reihe": [
+      [
+        20,
+        5.1
+      ],
+      [
+        30,
+        8.5
+      ],
+      [
+        40,
+        11.9
+      ],
+      [
+        50,
+        15.2
+      ],
+      [
+        60,
+        18.1
+      ],
+      [
+        70,
+        20.7
+      ],
+      [
+        80,
+        23.0
+      ],
+      [
+        90,
+        24.9
+      ],
+      [
+        100,
+        26.4
+      ],
+      [
+        110,
+        27.7
+      ],
+      [
+        120,
+        28.8
+      ],
+      [
+        130,
+        29.7
+      ],
+      [
+        140,
+        30.4
+      ],
+      [
+        150,
+        31.0
+      ]
+    ],
+    "anmerkung": "Wert im Alter 100. Unter 30 Jahren extrapoliert und durch die 7-cm-Kluppschwelle nach oben verzerrt. Höhen nur an Messbäumen aus dem mittleren bis oberen Durchmesserbereich; Baumalter meist aus der Bestandesbeschreibung übernommen. n = 6.039 Höhenmessbäume."
+  },
+  {
+    "id": "wbt-ta-hoehe-alter-50",
+    "groesse": "Baumhöhe nach Alter, Weißtanne, Median der Messbäume je Altersklasse",
+    "wert": 30.8,
+    "einheit": "m",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland (BWI 2022, Probebäume ab 7 cm BHD; Tanne zu 82 % Baden-Württemberg, 14 % Bayern)",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Tabellen tree und plot, Baumart 30, lebende Probebäume mit Baumalter); Chapman-Richards-Kurve an die Klassen-Quantile h50 (10-Jahres-Altersklassen 30–180 Jahre, gewichtet mit Baumzahl)",
+    "status": "belegt",
+    "bezugsalter": 100,
+    "modell": "H [m] = 1,3 + A·(1 − exp(−k·Alter))^c",
+    "koeffizienten": {
+      "A": 34.2333,
+      "k": 0.02585,
+      "c": 1.914
+    },
+    "reihe": [
+      [
+        20,
+        7.3
+      ],
+      [
+        30,
+        11.8
+      ],
+      [
+        40,
+        16.1
+      ],
+      [
+        50,
+        19.8
+      ],
+      [
+        60,
+        23.0
+      ],
+      [
+        70,
+        25.6
+      ],
+      [
+        80,
+        27.7
+      ],
+      [
+        90,
+        29.4
+      ],
+      [
+        100,
+        30.8
+      ],
+      [
+        110,
+        31.8
+      ],
+      [
+        120,
+        32.6
+      ],
+      [
+        130,
+        33.3
+      ],
+      [
+        140,
+        33.8
+      ],
+      [
+        150,
+        34.2
+      ]
+    ],
+    "anmerkung": "Wert im Alter 100. Unter 30 Jahren extrapoliert und durch die 7-cm-Kluppschwelle nach oben verzerrt. Höhen nur an Messbäumen aus dem mittleren bis oberen Durchmesserbereich; Baumalter meist aus der Bestandesbeschreibung übernommen. n = 6.039 Höhenmessbäume."
+  },
+  {
+    "id": "wbt-ta-hoehe-alter-75",
+    "groesse": "Baumhöhe nach Alter, Weißtanne, oberes Quartil (gute Bonität) der Messbäume je Altersklasse",
+    "wert": 34.1,
+    "einheit": "m",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland (BWI 2022, Probebäume ab 7 cm BHD; Tanne zu 82 % Baden-Württemberg, 14 % Bayern)",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Tabellen tree und plot, Baumart 30, lebende Probebäume mit Baumalter); Chapman-Richards-Kurve an die Klassen-Quantile h75 (10-Jahres-Altersklassen 30–180 Jahre, gewichtet mit Baumzahl)",
+    "status": "belegt",
+    "bezugsalter": 100,
+    "modell": "H [m] = 1,3 + A·(1 − exp(−k·Alter))^c",
+    "koeffizienten": {
+      "A": 37.1338,
+      "k": 0.026264,
+      "c": 1.6603
+    },
+    "reihe": [
+      [
+        20,
+        9.7
+      ],
+      [
+        30,
+        14.9
+      ],
+      [
+        40,
+        19.5
+      ],
+      [
+        50,
+        23.4
+      ],
+      [
+        60,
+        26.6
+      ],
+      [
+        70,
+        29.2
+      ],
+      [
+        80,
+        31.2
+      ],
+      [
+        90,
+        32.8
+      ],
+      [
+        100,
+        34.1
+      ],
+      [
+        110,
+        35.1
+      ],
+      [
+        120,
+        35.8
+      ],
+      [
+        130,
+        36.4
+      ],
+      [
+        140,
+        36.9
+      ],
+      [
+        150,
+        37.2
+      ]
+    ],
+    "anmerkung": "Wert im Alter 100. Unter 30 Jahren extrapoliert und durch die 7-cm-Kluppschwelle nach oben verzerrt. Höhen nur an Messbäumen aus dem mittleren bis oberen Durchmesserbereich; Baumalter meist aus der Bestandesbeschreibung übernommen. n = 6.039 Höhenmessbäume."
+  },
+  {
+    "id": "wbt-ta-bhd-alter-50",
+    "groesse": "BHD nach Alter, Weißtanne, Median der Probebäume je Altersklasse (ungewichtet, entspricht etwa grundflächengewichtet)",
+    "wert": 49.6,
+    "einheit": "cm",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland (BWI 2022, Probebäume ab 7 cm BHD; Tanne zu 82 % Baden-Württemberg, 14 % Bayern)",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Tabellen tree und plot, Baumart 30, lebende Probebäume mit Baumalter); Chapman-Richards-Kurve an die Klassen-Quantile d50 (10-Jahres-Altersklassen 30–180 Jahre, gewichtet mit Baumzahl)",
+    "status": "belegt",
+    "bezugsalter": 100,
+    "modell": "BHD [cm] = A·(1 − exp(−k·Alter))^c",
+    "koeffizienten": {
+      "A": 76.4931,
+      "k": 0.01313,
+      "c": 1.3795
+    },
+    "reihe": [
+      [
+        20,
+        10.1
+      ],
+      [
+        30,
+        16.3
+      ],
+      [
+        40,
+        22.3
+      ],
+      [
+        50,
+        27.9
+      ],
+      [
+        60,
+        33.1
+      ],
+      [
+        70,
+        37.9
+      ],
+      [
+        80,
+        42.2
+      ],
+      [
+        90,
+        46.1
+      ],
+      [
+        100,
+        49.6
+      ],
+      [
+        110,
+        52.8
+      ],
+      [
+        120,
+        55.6
+      ],
+      [
+        130,
+        58.0
+      ],
+      [
+        140,
+        60.2
+      ],
+      [
+        150,
+        62.2
+      ]
+    ],
+    "anmerkung": "Wert im Alter 100. Winkelzählprobe: starke Bäume überrepräsentiert; die stammzahlgewichteten Mediane liegen um 15–40 % tiefer. n = 12.980 Probebäume. Unter 30 Jahren extrapoliert."
+  },
+  {
+    "id": "wbt-ta-bhd-alter-75",
+    "groesse": "BHD nach Alter, Weißtanne, oberes Quartil der Probebäume je Altersklasse (ungewichtet, entspricht etwa grundflächengewichtet)",
+    "wert": 58.3,
+    "einheit": "cm",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland (BWI 2022, Probebäume ab 7 cm BHD; Tanne zu 82 % Baden-Württemberg, 14 % Bayern)",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Tabellen tree und plot, Baumart 30, lebende Probebäume mit Baumalter); Chapman-Richards-Kurve an die Klassen-Quantile d75 (10-Jahres-Altersklassen 30–180 Jahre, gewichtet mit Baumzahl)",
+    "status": "belegt",
+    "bezugsalter": 100,
+    "modell": "BHD [cm] = A·(1 − exp(−k·Alter))^c",
+    "koeffizienten": {
+      "A": 85.817,
+      "k": 0.013039,
+      "c": 1.2183
+    },
+    "reihe": [
+      [
+        20,
+        14.3
+      ],
+      [
+        30,
+        21.7
+      ],
+      [
+        40,
+        28.7
+      ],
+      [
+        50,
+        35.0
+      ],
+      [
+        60,
+        40.8
+      ],
+      [
+        70,
+        45.9
+      ],
+      [
+        80,
+        50.6
+      ],
+      [
+        90,
+        54.7
+      ],
+      [
+        100,
+        58.3
+      ],
+      [
+        110,
+        61.6
+      ],
+      [
+        120,
+        64.5
+      ],
+      [
+        130,
+        67.0
+      ],
+      [
+        140,
+        69.3
+      ],
+      [
+        150,
+        71.3
+      ]
+    ],
+    "anmerkung": "Wert im Alter 100. Winkelzählprobe: starke Bäume überrepräsentiert; die stammzahlgewichteten Mediane liegen um 15–40 % tiefer. n = 12.980 Probebäume. Unter 30 Jahren extrapoliert."
+  },
+  {
+    "id": "wbt-bah-hoehe-alter-25",
+    "groesse": "Baumhöhe nach Alter, Bergahorn, unteres Quartil (schwache Bonität) der Messbäume je Altersklasse",
+    "wert": 22.6,
+    "einheit": "m",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen und Nachbarländer BY, SN, ST, HE, NI (BWI 2022, Probebäume ab 7 cm BHD)",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Tabellen tree und plot, Baumart 140, lebende Probebäume mit Baumalter); Chapman-Richards-Kurve an die Klassen-Quantile h25 (10-Jahres-Altersklassen 30–170 Jahre, gewichtet mit Baumzahl)",
+    "status": "belegt",
+    "bezugsalter": 100,
+    "modell": "H [m] = 1,3 + A·(1 − exp(−k·Alter))^c",
+    "koeffizienten": {
+      "A": 22.9073,
+      "k": 0.028001,
+      "c": 1.1239
+    },
+    "reihe": [
+      [
+        20,
+        10.1
+      ],
+      [
+        30,
+        13.4
+      ],
+      [
+        40,
+        16.0
+      ],
+      [
+        50,
+        18.0
+      ],
+      [
+        60,
+        19.5
+      ],
+      [
+        70,
+        20.6
+      ],
+      [
+        80,
+        21.5
+      ],
+      [
+        90,
+        22.1
+      ],
+      [
+        100,
+        22.6
+      ],
+      [
+        110,
+        23.0
+      ],
+      [
+        120,
+        23.3
+      ],
+      [
+        130,
+        23.5
+      ],
+      [
+        140,
+        23.7
+      ],
+      [
+        150,
+        23.8
+      ]
+    ],
+    "anmerkung": "Wert im Alter 100. Unter 30 Jahren extrapoliert und durch die 7-cm-Kluppschwelle nach oben verzerrt. Höhen nur an Messbäumen aus dem mittleren bis oberen Durchmesserbereich; Baumalter meist aus der Bestandesbeschreibung übernommen. n = 1.875 Höhenmessbäume; bundesweit (n = 5.715) liegen die Werte 0,3–1,8 m höher."
+  },
+  {
+    "id": "wbt-bah-hoehe-alter-50",
+    "groesse": "Baumhöhe nach Alter, Bergahorn, Median der Messbäume je Altersklasse",
+    "wert": 25.9,
+    "einheit": "m",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen und Nachbarländer BY, SN, ST, HE, NI (BWI 2022, Probebäume ab 7 cm BHD)",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Tabellen tree und plot, Baumart 140, lebende Probebäume mit Baumalter); Chapman-Richards-Kurve an die Klassen-Quantile h50 (10-Jahres-Altersklassen 30–170 Jahre, gewichtet mit Baumzahl)",
+    "status": "belegt",
+    "bezugsalter": 100,
+    "modell": "H [m] = 1,3 + A·(1 − exp(−k·Alter))^c",
+    "koeffizienten": {
+      "A": 26.1433,
+      "k": 0.028806,
+      "c": 1.075
+    },
+    "reihe": [
+      [
+        20,
+        12.1
+      ],
+      [
+        30,
+        15.8
+      ],
+      [
+        40,
+        18.7
+      ],
+      [
+        50,
+        20.9
+      ],
+      [
+        60,
+        22.5
+      ],
+      [
+        70,
+        23.7
+      ],
+      [
+        80,
+        24.6
+      ],
+      [
+        90,
+        25.3
+      ],
+      [
+        100,
+        25.9
+      ],
+      [
+        110,
+        26.3
+      ],
+      [
+        120,
+        26.6
+      ],
+      [
+        130,
+        26.8
+      ],
+      [
+        140,
+        26.9
+      ],
+      [
+        150,
+        27.1
+      ]
+    ],
+    "anmerkung": "Wert im Alter 100. Unter 30 Jahren extrapoliert und durch die 7-cm-Kluppschwelle nach oben verzerrt. Höhen nur an Messbäumen aus dem mittleren bis oberen Durchmesserbereich; Baumalter meist aus der Bestandesbeschreibung übernommen. n = 1.875 Höhenmessbäume; bundesweit (n = 5.715) liegen die Werte 0,3–1,8 m höher."
+  },
+  {
+    "id": "wbt-bah-hoehe-alter-75",
+    "groesse": "Baumhöhe nach Alter, Bergahorn, oberes Quartil (gute Bonität) der Messbäume je Altersklasse",
+    "wert": 29.3,
+    "einheit": "m",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen und Nachbarländer BY, SN, ST, HE, NI (BWI 2022, Probebäume ab 7 cm BHD)",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Tabellen tree und plot, Baumart 140, lebende Probebäume mit Baumalter); Chapman-Richards-Kurve an die Klassen-Quantile h75 (10-Jahres-Altersklassen 30–170 Jahre, gewichtet mit Baumzahl)",
+    "status": "belegt",
+    "bezugsalter": 100,
+    "modell": "H [m] = 1,3 + A·(1 − exp(−k·Alter))^c",
+    "koeffizienten": {
+      "A": 30.1654,
+      "k": 0.025668,
+      "c": 0.93
+    },
+    "reihe": [
+      [
+        20,
+        14.2
+      ],
+      [
+        30,
+        18.2
+      ],
+      [
+        40,
+        21.3
+      ],
+      [
+        50,
+        23.6
+      ],
+      [
+        60,
+        25.4
+      ],
+      [
+        70,
+        26.8
+      ],
+      [
+        80,
+        27.8
+      ],
+      [
+        90,
+        28.7
+      ],
+      [
+        100,
+        29.3
+      ],
+      [
+        110,
+        29.8
+      ],
+      [
+        120,
+        30.2
+      ],
+      [
+        130,
+        30.5
+      ],
+      [
+        140,
+        30.7
+      ],
+      [
+        150,
+        30.9
+      ]
+    ],
+    "anmerkung": "Wert im Alter 100. Unter 30 Jahren extrapoliert und durch die 7-cm-Kluppschwelle nach oben verzerrt. Höhen nur an Messbäumen aus dem mittleren bis oberen Durchmesserbereich; Baumalter meist aus der Bestandesbeschreibung übernommen. n = 1.875 Höhenmessbäume; bundesweit (n = 5.715) liegen die Werte 0,3–1,8 m höher."
+  },
+  {
+    "id": "wbt-bah-bhd-alter-50",
+    "groesse": "BHD nach Alter, Bergahorn, Median der Probebäume je Altersklasse (ungewichtet)",
+    "wert": 41.7,
+    "einheit": "cm",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen und Nachbarländer BY, SN, ST, HE, NI (BWI 2022, Probebäume ab 7 cm BHD)",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Tabellen tree und plot, Baumart 140, lebende Probebäume mit Baumalter); Chapman-Richards-Kurve an die Klassen-Quantile d50 (10-Jahres-Altersklassen 30–170 Jahre, gewichtet mit Baumzahl)",
+    "status": "belegt",
+    "bezugsalter": 100,
+    "modell": "BHD [cm] = A·(1 − exp(−k·Alter))^c",
+    "koeffizienten": {
+      "A": 57.1655,
+      "k": 0.014749,
+      "c": 1.2172
+    },
+    "reihe": [
+      [
+        20,
+        10.9
+      ],
+      [
+        30,
+        16.3
+      ],
+      [
+        40,
+        21.4
+      ],
+      [
+        50,
+        25.9
+      ],
+      [
+        60,
+        29.9
+      ],
+      [
+        70,
+        33.5
+      ],
+      [
+        80,
+        36.6
+      ],
+      [
+        90,
+        39.3
+      ],
+      [
+        100,
+        41.7
+      ],
+      [
+        110,
+        43.7
+      ],
+      [
+        120,
+        45.5
+      ],
+      [
+        130,
+        47.1
+      ],
+      [
+        140,
+        48.5
+      ],
+      [
+        150,
+        49.6
+      ]
+    ],
+    "anmerkung": "Wert im Alter 100. Winkelzählprobe: starke Bäume überrepräsentiert. n = 3.454 Probebäume. Unter 30 Jahren extrapoliert."
+  },
+  {
+    "id": "wbt-bah-bhd-alter-75",
+    "groesse": "BHD nach Alter, Bergahorn, oberes Quartil der Probebäume je Altersklasse (ungewichtet)",
+    "wert": 50.1,
+    "einheit": "cm",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen und Nachbarländer BY, SN, ST, HE, NI (BWI 2022, Probebäume ab 7 cm BHD)",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022 (Tabellen tree und plot, Baumart 140, lebende Probebäume mit Baumalter); Chapman-Richards-Kurve an die Klassen-Quantile d75 (10-Jahres-Altersklassen 30–170 Jahre, gewichtet mit Baumzahl)",
+    "status": "belegt",
+    "bezugsalter": 100,
+    "modell": "BHD [cm] = A·(1 − exp(−k·Alter))^c",
+    "koeffizienten": {
+      "A": 75.9017,
+      "k": 0.010855,
+      "c": 1.0094
+    },
+    "reihe": [
+      [
+        20,
+        14.6
+      ],
+      [
+        30,
+        20.8
+      ],
+      [
+        40,
+        26.5
+      ],
+      [
+        50,
+        31.5
+      ],
+      [
+        60,
+        36.1
+      ],
+      [
+        70,
+        40.2
+      ],
+      [
+        80,
+        43.8
+      ],
+      [
+        90,
+        47.1
+      ],
+      [
+        100,
+        50.1
+      ],
+      [
+        110,
+        52.7
+      ],
+      [
+        120,
+        55.1
+      ],
+      [
+        130,
+        57.2
+      ],
+      [
+        140,
+        59.2
+      ],
+      [
+        150,
+        60.9
+      ]
+    ],
+    "anmerkung": "Wert im Alter 100. Winkelzählprobe: starke Bäume überrepräsentiert. n = 3.454 Probebäume. Unter 30 Jahren extrapoliert."
+  },
+  {
+    "id": "wbt-ta-hoehenkurve-petterson",
+    "groesse": "Höhenkurve (Höhe aus BHD, Petterson p = 3), Weißtanne; Wert = R²",
+    "wert": 0.848,
+    "einheit": "R² (Koeffizienten siehe Feld koeffizienten)",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland (BWI 2022, Probebäume ab 7 cm BHD; Tanne zu 82 % Baden-Württemberg, 14 % Bayern)",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022, Baumart 30, Kleinste Quadrate über alle Höhenmessbäume",
+    "status": "belegt",
+    "modell": "H [m] = 1,3 + (BHD/(a + b·BHD))^3, BHD in cm",
+    "koeffizienten": {
+      "a": 2.9006,
+      "b": 0.26841
+    },
+    "anmerkung": "n = 6063, RMSE 3.65 m; BHD 7–162 cm. Ohne Bonität und Bestandesdichte (anders als die Höhenkurven des Kerns)."
+  },
+  {
+    "id": "wbt-bah-hoehenkurve-petterson",
+    "groesse": "Höhenkurve (Höhe aus BHD, Petterson p = 3), Bergahorn; Wert = R²",
+    "wert": 0.628,
+    "einheit": "R² (Koeffizienten siehe Feld koeffizienten)",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen und Nachbarländer BY, SN, ST, HE, NI (BWI 2022, Probebäume ab 7 cm BHD)",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung der BWI-Rohdaten 2022, Baumart 140, Kleinste Quadrate über alle Höhenmessbäume",
+    "status": "belegt",
+    "modell": "H [m] = 1,3 + (BHD/(a + b·BHD))^3, BHD in cm",
+    "koeffizienten": {
+      "a": 1.5588,
+      "b": 0.31018
+    },
+    "anmerkung": "n = 1877, RMSE 3.94 m; BHD 7–110 cm. Ohne Bonität und Bestandesdichte (anders als die Höhenkurven des Kerns)."
+  },
+  {
+    "id": "wbt-ta-kronenradius-potenz",
+    "groesse": "Kronenradius aus BHD (Potenzfunktion), Weißtanne; Wert = R² auf der Originalskala",
+    "wert": 0.51,
+    "einheit": "R² (Koeffizienten siehe Feld koeffizienten)",
+    "bezugsjahr": 2022,
+    "geltung": "Europa (Tallo-Datensätze, Pyrenäen bis Karpaten, Alpen)",
+    "quelle": "jucker-2022-tallo-datenbank",
+    "fundstelle": "eigene Auswertung der Datei Tallo.csv (v1.0.0), Art Abies alba, ohne als Ausreißer markierte Kronenradien, BHD ab 5 cm; OLS auf ln-ln mit Rücktransformationskorrektur exp(s²/2)",
+    "status": "belegt",
+    "modell": "Kronenradius [m] = a·BHD^b, BHD in cm",
+    "koeffizienten": {
+      "a": 0.3947,
+      "b": 0.5307
+    },
+    "anmerkung": "n = 1010, RMSE 0.74 m, Streuung auf ln-Skala s = 0.337; BHD 5–113 cm (5–95 %: 7–63 cm). Mischung aus Bestandes- und Inventurbäumen ohne Konkurrenzangabe."
+  },
+  {
+    "id": "wbt-ta-kronenradius-linear",
+    "groesse": "Kronenradius aus BHD (lineare Form wie 4C), Weißtanne; Wert = Steigung a",
+    "wert": 0.04131,
+    "einheit": "m/cm (b in m)",
+    "bezugsjahr": 2022,
+    "geltung": "Europa (Tallo-Datensätze, Pyrenäen bis Karpaten, Alpen)",
+    "quelle": "jucker-2022-tallo-datenbank",
+    "fundstelle": "eigene Auswertung der Datei Tallo.csv (v1.0.0), Art Abies alba, ohne als Ausreißer markierte Kronenradien, BHD ab 5 cm; OLS linear",
+    "status": "belegt",
+    "modell": "Kronenradius [m] = a·BHD + b, BHD in cm (im Kern wie 4C mit Obergrenze c verwendbar)",
+    "koeffizienten": {
+      "a": 0.04131,
+      "b": 1.0337
+    },
+    "anmerkung": "n = 1010, R² 0.507, RMSE 0.74 m. Über 80 cm BHD liegt die lineare Form über der Potenzfunktion; dort Obergrenze setzen."
+  },
+  {
+    "id": "wbt-bah-kronenradius-potenz",
+    "groesse": "Kronenradius aus BHD (Potenzfunktion), Bergahorn; Wert = R² auf der Originalskala",
+    "wert": 0.368,
+    "einheit": "R² (Koeffizienten siehe Feld koeffizienten)",
+    "bezugsjahr": 2022,
+    "geltung": "Europa (Tallo-Datensätze, Hainich, Karpaten, Alpen, Mittelfranken, England)",
+    "quelle": "jucker-2022-tallo-datenbank",
+    "fundstelle": "eigene Auswertung der Datei Tallo.csv (v1.0.0), Art Acer pseudoplatanus, ohne als Ausreißer markierte Kronenradien, BHD ab 5 cm; OLS auf ln-ln mit Rücktransformationskorrektur exp(s²/2)",
+    "status": "belegt",
+    "modell": "Kronenradius [m] = a·BHD^b, BHD in cm",
+    "koeffizienten": {
+      "a": 0.4577,
+      "b": 0.5487
+    },
+    "anmerkung": "n = 668, RMSE 0.93 m, Streuung auf ln-Skala s = 0.363; BHD 5–100 cm (5–95 %: 10–50 cm). Mischung aus Bestandes- und Inventurbäumen ohne Konkurrenzangabe."
+  },
+  {
+    "id": "wbt-bah-kronenradius-linear",
+    "groesse": "Kronenradius aus BHD (lineare Form wie 4C), Bergahorn; Wert = Steigung a",
+    "wert": 0.05602,
+    "einheit": "m/cm (b in m)",
+    "bezugsjahr": 2022,
+    "geltung": "Europa (Tallo-Datensätze, Hainich, Karpaten, Alpen, Mittelfranken, England)",
+    "quelle": "jucker-2022-tallo-datenbank",
+    "fundstelle": "eigene Auswertung der Datei Tallo.csv (v1.0.0), Art Acer pseudoplatanus, ohne als Ausreißer markierte Kronenradien, BHD ab 5 cm; OLS linear",
+    "status": "belegt",
+    "modell": "Kronenradius [m] = a·BHD + b, BHD in cm (im Kern wie 4C mit Obergrenze c verwendbar)",
+    "koeffizienten": {
+      "a": 0.05602,
+      "b": 1.1884
+    },
+    "anmerkung": "n = 668, R² 0.374, RMSE 0.92 m. Über 80 cm BHD liegt die lineare Form über der Potenzfunktion; dort Obergrenze setzen."
+  },
+  {
+    "id": "wbt-bah-kronenradius-potenz-hainich",
+    "groesse": "Kronenradius aus BHD (Potenzfunktion), Bergahorn, Teilstichprobe Hainich; Wert = R² auf der ln-Skala",
+    "wert": 0.684,
+    "einheit": "R² (Koeffizienten siehe Feld koeffizienten)",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen (Hainich, Mischbestände der Tallo-Quelle Jucker u. a. 2015)",
+    "quelle": "jucker-2022-tallo-datenbank",
+    "fundstelle": "eigene Auswertung der Datei Tallo.csv (v1.0.0), Acer pseudoplatanus, Quelle 30, Breite 50–52°, Länge 9–12°; OLS auf ln-ln mit Korrektur exp(s²/2)",
+    "status": "belegt",
+    "modell": "Kronenradius [m] = a·BHD^b, BHD in cm",
+    "koeffizienten": {
+      "a": 0.196,
+      "b": 0.815
+    },
+    "anmerkung": "n = 210, BHD 8–69 cm. Steiler als die Gesamtfunktion: bei 20 cm 2,3 m, bei 50 cm 4,8 m Kronenradius."
+  },
+  {
+    "id": "wbt-ta-kronenanteil-bozic",
+    "groesse": "Anteil der Krone an der Baumlänge (Kronenprozent), Weißtanne, ausgeglichene Werte",
+    "spanne": [
+      0.5,
+      0.6
+    ],
+    "einheit": "1",
+    "bezugsjahr": 2008,
+    "geltung": "Kroatien, dinarische Buchen-Tannen-Plenterwälder, 510–1.380 m",
+    "quelle": "bozic-2008-kronen-tanne-kroatien",
+    "fundstelle": "S. 147 (zu Abb. 10)",
+    "status": "belegt",
+    "anmerkung": "50 % bei schwachen, 60 % bei starken Bäumen; zitierte ältere Angabe 45–65 % (ebd.)."
+  },
+  {
+    "id": "wbt-ta-kronendurchmesser-median-bozic",
+    "groesse": "Median des Kronendurchmessers der Stichprobe, Weißtanne (Median-BHD 37,5 cm)",
+    "wert": 5.2,
+    "einheit": "m",
+    "bezugsjahr": 2008,
+    "geltung": "Kroatien, dinarische Buchen-Tannen-Plenterwälder, 510–1.380 m",
+    "quelle": "bozic-2008-kronen-tanne-kroatien",
+    "fundstelle": "S. 136 (Abb. 3–4)",
+    "status": "belegt",
+    "anmerkung": "Stichprobe 1.117 Tannen; Median der Kronenlänge 12,3 m. Kronenradien mit Spiegelrelaskop geschätzt."
+  },
+  {
+    "id": "wbt-ta-kronenradius-bozic-d30-d50",
+    "groesse": "Kronenradius einer Weißtanne mit 30 bzw. 50 cm BHD nach der linearen Kronendurchmesserfunktion der Gesamtstichprobe (eigene Rechnung)",
+    "spanne": [
+      2.33,
+      3.0
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2008,
+    "geltung": "Kroatien, dinarische Buchen-Tannen-Plenterwälder, 510–1.380 m",
+    "quelle": "bozic-2008-kronen-tanne-kroatien",
+    "fundstelle": "S. 143, Tab. 4 (Zeile Gesamt), eigene Rechnung",
+    "status": "belegt",
+    "anmerkung": "R² der Funktion 0,52; auf besseren Bonitäten breitere Kronen bei gleichem BHD (ebd.)."
+  },
+  {
+    "id": "wbt-ta-kronenansatz-bozic-d30-d50",
+    "groesse": "Kronenansatzhöhe einer Weißtanne mit 30 bzw. 50 cm BHD nach den Michailoff-Funktionen (eigene Rechnung)",
+    "spanne": [
+      9.3,
+      11.7
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2008,
+    "geltung": "Kroatien, dinarische Buchen-Tannen-Plenterwälder, 510–1.380 m",
+    "quelle": "bozic-2008-kronen-tanne-kroatien",
+    "fundstelle": "S. 146, Tab. 5, eigene Rechnung",
+    "status": "belegt",
+    "anmerkung": "Zugehörige Baumhöhen 20,7 bzw. 27,6 m, Kronenanteil also 0,55 bzw. 0,58. R² der Kronenansatzfunktion nur 0,29."
+  },
+  {
+    "id": "wbt-ta-kronenanteil-treegross",
+    "groesse": "Kronenanteil einer Weißtanne mit 30 bzw. 50 cm BHD nach der Kronenansatzfunktion in TreeGrOSS (eigene Rechnung mit Höhen der BWI-Höhenkurve)",
+    "spanne": [
+      0.42,
+      0.44
+    ],
+    "einheit": "1",
+    "bezugsjahr": 2014,
+    "geltung": "Nordwestdeutschland (Funktion nach Nagel 1999)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "Anhang, Tab. 44 (S. 213), eigene Rechnung",
+    "status": "belegt",
+    "anmerkung": "Funktion steht unter CC BY-ND und wird hier nicht wiedergegeben. Kronenansatz 12,7 m bei 21,8 m Höhe bzw. 16,9 m bei 30,1 m."
+  },
+  {
+    "id": "wbt-ta-kronenradius-treegross-d30",
+    "groesse": "Kronenradius einer Weißtanne mit 30 cm BHD nach der Kronenbreitenfunktion in TreeGrOSS (eigene Rechnung)",
+    "wert": 2.48,
+    "einheit": "m",
+    "bezugsjahr": 2014,
+    "geltung": "Nordwestdeutschland (Funktion nach Nagel 1999)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "Anhang, Tab. 44 (S. 213), eigene Rechnung",
+    "status": "belegt",
+    "anmerkung": "Bei 50 cm BHD 3,51 m."
+  },
+  {
+    "id": "wbt-bah-kronenanteil-treegross",
+    "groesse": "Kronenanteil eines Bergahorns mit 30 bzw. 50 cm BHD nach der Kronenansatzfunktion in TreeGrOSS (eigene Rechnung, H100 27 m, Höhen der BWI-Höhenkurve)",
+    "spanne": [
+      0.41,
+      0.47
+    ],
+    "einheit": "1",
+    "bezugsjahr": 2014,
+    "geltung": "Nordwestdeutschland (Funktion nach Döbbeler u. a. 2002)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "Anhang, Tab. 37 (S. 206), eigene Rechnung",
+    "status": "belegt",
+    "anmerkung": "Funktion unter CC BY-ND, hier nicht wiedergegeben. Kronenansatz 13,1 m bei 22,4 m Höhe bzw. 14,1 m bei 26,4 m (Höhenkurve Thüringen und Nachbarländer)."
+  },
+  {
+    "id": "wbt-bah-kronenradius-treegross-d30",
+    "groesse": "Kronenradius eines Bergahorns mit 30 cm BHD nach der Kronenbreitenfunktion in TreeGrOSS (eigene Rechnung)",
+    "wert": 3.19,
+    "einheit": "m",
+    "bezugsjahr": 2014,
+    "geltung": "Nordwestdeutschland (Funktion nach Döbbeler u. a. 2002)",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "Anhang, Tab. 37 (S. 206), eigene Rechnung",
+    "status": "belegt",
+    "anmerkung": "Bei 50 cm BHD 4,59 m."
+  },
+  {
+    "id": "wbt-bah-hoehe-alter50-nagel1985-si28",
+    "groesse": "Höhe im Alter 50 nach dem Bonitätsfächer Bergahorn (Nagel 1985) für Bonität H100 = 28 m (eigene Rechnung)",
+    "wert": 20.8,
+    "einheit": "m",
+    "bezugsjahr": 2014,
+    "geltung": "Schleswig-Holstein (Nagel 1985), in TreeGrOSS übernommen",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "Anhang, Tab. 37 (S. 206), eigene Rechnung",
+    "status": "belegt",
+    "anmerkung": "Zum Vergleich: Median der BWI-Messbäume (bundesweit) 21,2 m im Alter 50, 27,3 m im Alter 100; bis Alter 100 deckt sich der Fächer mit der BWI-Mediankurve auf 0,7 m."
+  },
+  {
+    "id": "wbt-ta-kronenanteil-vorschlag",
+    "groesse": "Vorschlag Kronenanteil (Kronenlänge/Baumhöhe) für die Artvorlage Weißtanne, herrschende bis mitherrschende Bäume",
+    "wert": 0.55,
+    "spanne": [
+      0.42,
+      0.6
+    ],
+    "einheit": "1",
+    "bezugsjahr": 2026,
+    "geltung": "Spielannahme für Thüringen",
+    "quelle": "bozic-2008-kronen-tanne-kroatien",
+    "fundstelle": "hergeleitet aus S. 146–147 (Božić u. a.) und Tab. 44 in hansen-nagel-2014-treegross",
+    "status": "schaetzung",
+    "anmerkung": "Untere Grenze aus TreeGrOSS (dichte Altersklassenbestände), obere aus dinarischen Plenterwäldern; im Dauerwald eher oben."
+  },
+  {
+    "id": "wbt-bah-kronenanteil-vorschlag",
+    "groesse": "Vorschlag Kronenanteil (Kronenlänge/Baumhöhe) für die Artvorlage Bergahorn, herrschende bis mitherrschende Bäume",
+    "wert": 0.45,
+    "spanne": [
+      0.4,
+      0.55
+    ],
+    "einheit": "1",
+    "bezugsjahr": 2026,
+    "geltung": "Spielannahme für Thüringen",
+    "quelle": "hansen-nagel-2014-treegross",
+    "fundstelle": "hergeleitet aus Tab. 37 (S. 206), eigene Rechnung; obere Grenze Annahme",
+    "status": "schaetzung",
+    "anmerkung": "Einzige artspezifische Quelle ist die TreeGrOSS-Funktion; das Fichte-/Buche-Modell nach Sharma (CC BY) ergäbe für Bergahorn etwa 0,69 und ist für die Lichtbaumart vermutlich zu hoch."
+  }
+]

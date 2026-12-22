@@ -4,7 +4,7 @@ titel: Wenn Weinberge brach fallen – 30 Jahre natürliche Entwicklung und Mana
 autoren: Karl-Friedrich Schreiber
 jahr: 2009
 art: fachartikel
-herausgeber: Anliegen Natur 33, S. 21–31, Bayerische Akademie für Naturschutz und Landschaftspflege (ANL), Laufen
+herausgeber: Anliegen Natur 33, S. 21–32, Bayerische Akademie für Naturschutz und Landschaftspflege (ANL), Laufen
 url: https://www.anl.bayern.de/publikationen/anliegen/doc/an33003schreiber_2009_weinbergsbrachen.pdf
 abgerufen: 2026-12-21
 zugang: frei
@@ -27,6 +27,9 @@ Einzige frei lesbare Zusammenfassung der Langzeitversuche mit Zahlen zur Geschwi
 - Gelenkte Sukzession (Gehölze auf den Stock setzen): Arbeitsaufwand stieg in Oberstetten von 9 h/ha (1977) auf 268 h/ha (1998/99), in Hepsisau von 13 h/ha (1977) auf 664 h/ha (1999/2000); Stockausschlag schloss sich binnen 3 Jahren zu 4–5 m hohem Eschen-„Niederwald“ (S. 25, Tab. 1).
 - Zweimal jährliches Mulchen nach bodengleichem Rückschnitt erschöpfte die Wurzelstöcke und führte zu einem geschlossenen Grünlandbestand; danach reicht einmal jährlich, um gehölzfrei zu halten. Mulchen nur jedes 2. oder 3. Jahr verhindert die Verbuschung auf Schlehenstandorten nicht (S. 26–27, Abb. 6–7).
 - Jährliches kontrolliertes Brennen (Winter, „kaltes“ Mitwindfeuer) hielt über mehr als 30 Jahre fast alle Flächen gehölzfrei; nur in Oberstetten drang nach etwa 20 Jahren die Schlehe ein, blieb aber geschwächt und niedrig; längere Brennintervalle führen dort zu dichtem, hohem Schlehengebüsch (S. 27).
+
+- Zusammenfassung (S. 21): Verlauf und Tempo der Gehölzentwicklung sind meist nicht vorhersagbar; Ausnahme sind schlehenwüchsige ehemalige Weinberge, die von Steinriegeln aus mit 30–50 cm je Jahr besiedelt werden. Auf-den-Stock-Setzen selbst alle 2–4 Jahre verhindert den erneuten Stockausschlag nicht; bewährt hat sich Mulchen ein- bis zweimal jährlich. Jährliches Brennen hielt die meisten Parzellen gehölzfrei, gegen die Schlehe in Oberstetten aber nur etwa 20 Jahre.
+- Zusammengeführt am 22.12.2026: Der frühere zweite Steckbrief zu demselben Aufsatz ist in diesem aufgegangen; Seitenumfang am PDF geprüft (S. 21–32 einschließlich Literatur). Eine Lizenzangabe enthält das Heft nicht.
 
 ## Grenzen
 

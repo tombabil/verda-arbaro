@@ -2,9 +2,9 @@
 titel: Bundeswaldgesetz – Waldbegriff, Erhaltung, Umwandlung, Erstaufforstung, Betreten (§ 14) und Stand der Novellierungsdebatte
 thema: recht-wald
 status: umstritten
-stand: 2026-12-20
+stand: 2026-12-22
 geltung: Deutschland
-quellen: [bwaldg-2021, thuerwaldg-2026-amtlich, bgh-2012-vi-zr-311-11, koalitionsvertrag-2025, lobbyregister-2026-rv0016079-bwaldg, nabu-2024-bundeswaldgesetz-novelle, dstgb-2024-schreiben-novelle-bwaldg, kehl-revermann-2024-tab-waldumbau, bmel-2024-refe-4-aend-bwaldg]
+quellen: [bwaldg-2021, thuerwaldg-2026-amtlich, bgh-2012-vi-zr-311-11, koalitionsvertrag-2025, lobbyregister-2026-rv0016079-bwaldg, nabu-2024-bundeswaldgesetz-novelle, dstgb-2024-schreiben-novelle-bwaldg, kehl-revermann-2024-tab-waldumbau, bmel-2024-refe-4-aend-bwaldg, thuerwaldg-2023-lexaris, gvbl-th-2024-nr2-thuerwaldg]
 ---
 
 # Bundeswaldgesetz
@@ -29,7 +29,7 @@ Das Bundeswaldgesetz (BWaldG) von 1975 ist ein Rahmengesetz. Es bestimmt, was Wa
 - Baumschulen;
 - Bewuchs an Bahnstrecken.
 
-[bwaldg-2021, § 2 Abs. 1–2] Die Länder können weitere Flächen dem Wald zurechnen und unter anderem Weihnachtsbaumkulturen und zum Wohnbereich gehörende Parkanlagen ausnehmen [bwaldg-2021, § 2 Abs. 3]. Thüringen nimmt etwa Parkanlagen bis 1 ha im bebauten Gebiet aus [thuerwaldg-2026-amtlich, § 2 Abs. 3].
+[bwaldg-2021, § 2 Abs. 1–2] Die Länder können weitere Flächen dem Wald zurechnen und unter anderem Weihnachtsbaumkulturen und zum Wohnbereich gehörende Parkanlagen ausnehmen [bwaldg-2021, § 2 Abs. 3]. Thüringen nimmt etwa Parkanlagen bis 1 ha im bebauten Gebiet aus [thuerwaldg-2026-amtlich, § 2 Abs. 3]. Weihnachtsbaum- und Schmuckreisigplantagen nimmt Thüringen nur aus, wenn sie außerhalb des Waldes liegen; im Wald gehören sie ausdrücklich zum Wald [thuerwaldg-2023-lexaris, § 2 Abs. 2 und 3; gvbl-th-2024-nr2-thuerwaldg, Art. 1 Nr. 1]. Kurzumtriebsplantagen sind nach Thüringer Recht nur auf Flächen nach dem Gleichstellungsgesetz von 1995 ausdrücklich kein Wald [thuerwaldg-2023-lexaris, § 2 Abs. 3 Satz 2]; bundesrechtlich gelten sie allgemein nicht als Wald (siehe oben).
 
 **Erhaltung und Umwandlung.** Rodung und Umwandlung in eine andere Nutzungsart brauchen eine Genehmigung der Landesbehörde. Die Interessen des Waldbesitzers und der Allgemeinheit sind abzuwägen. Die Genehmigung soll versagt werden, wenn die Walderhaltung überwiegend im öffentlichen Interesse liegt, vor allem bei wesentlicher Bedeutung für Naturhaushalt, Forstwirtschaft oder Erholung. Eine Umwandlung kann befristet genehmigt werden, mit Wiederaufforstungsauflage. Die Länder dürfen strenger sein und Umwandlung in Schutz- und Erholungswald verbieten [bwaldg-2021, § 9].
 

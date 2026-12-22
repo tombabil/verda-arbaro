@@ -319,7 +319,7 @@
     "einheit": "m",
     "bezugsjahr": 2006,
     "geltung": "Baden-Württemberg, 14 Versuchsflächen",
-    "quelle": "schreiber-2009-weinbergsbrachen-sukzession",
+    "quelle": "schreiber-2009-weinbergsbrachen-offenhaltung",
     "fundstelle": "S. 23–24, Abb. 3",
     "status": "belegt",
     "anmerkung": "Spannweite von fast gehölzfrei bis über 18 m"
@@ -333,7 +333,7 @@
     ],
     "einheit": "m/Jahr",
     "geltung": "Baden-Württemberg, Taubergebiet",
-    "quelle": "schreiber-2009-weinbergsbrachen-sukzession",
+    "quelle": "schreiber-2009-weinbergsbrachen-offenhaltung",
     "fundstelle": "S. 21, 23–24",
     "status": "belegt",
     "anmerkung": "flachgründig-trocken unter 0,3, tiefgründig-frisch 1 m und mehr; typisch 0,3–0,5"
@@ -371,7 +371,7 @@
     ],
     "einheit": "Arbeitsstunden/ha",
     "geltung": "Baden-Württemberg",
-    "quelle": "schreiber-2009-weinbergsbrachen-sukzession",
+    "quelle": "schreiber-2009-weinbergsbrachen-offenhaltung",
     "fundstelle": "S. 25, Tab. 1",
     "status": "belegt",
     "anmerkung": "Erstaufwand 1977 nur 9–13 h/ha"
@@ -385,7 +385,7 @@
     "quelle": "schreiber-1995-renaturierung-gruenland-brache",
     "fundstelle": "S. 127",
     "status": "belegt",
-    "anmerkung": "nicht gegen Schlehe auf Muschelkalk; dort 1–2× jährlich mulchen nötig (schreiber-2009-weinbergsbrachen-sukzession, S. 21)"
+    "anmerkung": "nicht gegen Schlehe auf Muschelkalk; dort 1–2× jährlich mulchen nötig (schreiber-2009-weinbergsbrachen-offenhaltung, S. 21)"
   },
   {
     "id": "ols-brennen-schlehe-wirkdauer",
@@ -393,7 +393,7 @@
     "wert": 20,
     "einheit": "Jahre",
     "geltung": "Baden-Württemberg, Taubergebiet",
-    "quelle": "schreiber-2009-weinbergsbrachen-sukzession",
+    "quelle": "schreiber-2009-weinbergsbrachen-offenhaltung",
     "fundstelle": "S. 21",
     "status": "belegt"
   },

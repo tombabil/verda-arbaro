@@ -2,7 +2,7 @@
 titel: Wirtschaftlichkeit der Weidetierhaltung in der Landschaftspflege und Thüringer Tierbestände
 thema: oekonomie
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-22
 geltung: Thüringen; Deutschland (Direktzahlungen, Vergleichsrechnungen aus Bayern und anderen Ländern)
 quellen: [gapdzg-2026, gapdzv-2026, lfulg-2024-nachlese-antragstellung, mwl-st-2024-pm-direktzahlungen, lr-bw-2026-direktzahlungen-einheitsbetraege, bmel-2024-gak-bericht-2023-ausgleichszulage, tlt-2020-drs-7-811-schafhaltung, tlt-2023-drs-7-8933-schafhaltung, tlt-2023-drs-7-7997-kulap-ganzjahresweide, tlt-2024-drs-7-9483-muttertierpraemie, dvs-2023-massnahmensteckbriefe-agrarumwelt, ktbl-2025-landschaftspflege-schafe, ktbl-2026-landschaftspflege-mutterkuehe, hampicke-2007-kulturlandschaft-knappe-kassen, tlllr-2025-buchfuehrung-schafbetriebe, tlllr-2024-buchfuehrung-schafbetriebe-2022-23, lfl-2026-idb-mutterkuh, lfl-2026-idb-mutterschaf, rahmann-2003-landschaftspflege-ziegen, elias-2020-praxisleitfaden-ziegenbeweidung, greifswald-2016-paludikultur-wasserbueffel, tls-2026-viehbestand-reihe, tls-2026-schafbestand-2025, tls-2021-lz2020-viehhaltung, tls-2024-ase2023-viehhaltung, thtsk-2018-geschaeftsbericht, thtsk-2019-geschaeftsbericht, thtsk-2020-geschaeftsbericht, thtsk-2021-geschaeftsbericht, thtsk-2022-geschaeftsbericht, thtsk-2023-geschaeftsbericht, thtsk-2024-geschaeftsbericht, thtsk-2025-geschaeftsbericht]
 ---
@@ -36,9 +36,9 @@ Verkauft werden Absetzer und Altkühe, Lämmer und Altschafe, kaum Wolle. In der
 | Umverteilung, ha 41–60 (€/ha) | 46 | – | 40,83 | 38,49 | 60 % des Satzes für ha 1–40 |
 | Junglandwirte (€/ha) | 142 | 126,58 | 120,64 | 122,61 | bis 120 ha, höchstens 5 Jahre |
 | je Mutterkuh (€) | 86 | 84,76 | 89,37 | 85,12 | ab 3 Kühen, keine Milchabgabe |
-| je Mutterschaf oder Mutterziege (€) | 38 | 37,88 | 36,14 | 34,12 | ab 6 Tieren, Tiere ≥ 10 Monate |
+| je Mutterschaf oder Mutterziege (€) | 38 | 37,88 | 36,14 | 34,12 | ab 6 Tieren; Mindestalter 10 Monate und Höchstzahl nach Viehverkehrsmeldung galten bis etwa 2024, in der geltenden Fassung weggefallen |
 
-Fundstellen: 2023 [lfulg-2024-nachlese-antragstellung, Folie 10, auf ganze Euro gerundet]; 2024 [mwl-st-2024-pm-direktzahlungen, S. 1]; 2025 und 2026 [lr-bw-2026-direktzahlungen-einheitsbetraege, Tabelle]. Die geplanten Tierprämien legt die GAPDZV fest: je Mutterkuh 77,93 / 77,06 / 87,72 / 85,22 €, je Mutterschaf/-ziege 34,83 / 34,44 / 39,00 / 37,89 € (2023–2026); der tatsächliche Betrag darf 90–110 % davon betragen [gapdzv-2026, §§ 18, 20, Anlagen 6 und 7]. Für beide Tierprämien müssen die Tiere vom 15. Mai bis 15. August im Betrieb gehalten werden [gapdzv-2026, §§ 19, 21]. Die Mittel für jede der beiden Tierprämien betragen 1 % der Direktzahlungsmittel [gapdzg-2026, §§ 23, 27].
+Fundstellen: 2023 [lfulg-2024-nachlese-antragstellung, Folie 10, auf ganze Euro gerundet]; 2024 [mwl-st-2024-pm-direktzahlungen, S. 1]; 2025 und 2026 [lr-bw-2026-direktzahlungen-einheitsbetraege, Tabelle]. Die geplanten Tierprämien legt die GAPDZV fest: je Mutterkuh 77,93 / 77,06 / 87,72 / 85,22 €, je Mutterschaf/-ziege 34,83 / 34,44 / 39,00 / 37,89 € (2023–2026); der tatsächliche Betrag darf 90–110 % davon betragen [gapdzv-2026, §§ 18, 20, Anlagen 6 und 7]. Für beide Tierprämien müssen die Tiere vom 15. Mai bis 15. August im Betrieb gehalten werden [gapdzv-2026, §§ 19, 21]. Das frühere Mindestalter von zehn Monaten und die Begrenzung auf die gemeldete Tierzahl bei Schafen und Ziegen sind in der geltenden Fassung gestrichen [gapdzv-2026, § 19 Abs. 2 und Abs. 3 Nr. 1, Ergänzung 22.12.2026]. Die Mittel für jede der beiden Tierprämien betragen 1 % der Direktzahlungsmittel [gapdzg-2026, §§ 23, 27].
 
 **Öko-Regelungen:** Sätze für extensives Grünland (ÖR 4) und Kennarten (ÖR 5) siehe `../offenland/pflege-foerderung-recht-offenland.md`. Ergänzung: Die tatsächlich gezahlten Sätze schwanken stark mit der Inanspruchnahme. ÖR 4 brachte 2023 150 €/ha (geplant 115), 2025 und 2026 je 100 €/ha; ÖR 5 2023 312 €/ha, 2025 225 €/ha, 2026 210 €/ha [lfulg-2024-nachlese-antragstellung, Folie 14; lr-bw-2026-direktzahlungen-einheitsbetraege]. Natura 2000 (ÖR 7) 40–52 €/ha [ebd.].
 

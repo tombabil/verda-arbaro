@@ -2,16 +2,16 @@
 titel: Brennholz – Selbstwerbung, Eigenverbrauch und Verkauf an Endkunden
 thema: oekonomie
 status: offen
-stand: 2026-12-19
+stand: 2026-12-22
 geltung: Deutschland (Scheitholzpreise, Unfallversicherung); Bayern (Kleinprivatwald); Thüringen (Staatswald, Sammelrecht)
-quellen: [tfz-2026-scheitholzpreise, hastreiter-2024-tbn-kleinprivatwald-bayern, svlfg-2026-merkblatt-selbstwerber, thueringenforst-2020-geschaeftsbericht-2019, thuerwaldg-2026-amtlich, bmuv-2024-rl-kwm-plus, bmel-2023-rl-kwm, dpa-2026-brennholz-thueringen, thueringenforst-2026-brennholz]
+quellen: [tfz-2026-scheitholzpreise, hastreiter-2024-tbn-kleinprivatwald-bayern, svlfg-2026-merkblatt-selbstwerber, thueringenforst-2020-geschaeftsbericht-2019, thuerwaldg-2026-amtlich, bmuv-2024-rl-kwm-plus, bmel-2023-rl-kwm, dpa-2026-brennholz-thueringen, thueringenforst-2026-brennholz, baysf-2025-brennholz-hammelburg, dpa-2026-brennholz-sachsen-anhalt, bmleh-2026-tbn-forst-2024-tabellen]
 ---
 
 # Brennholz und Selbstwerbung
 
 ## Kurzfassung
 
-Brennholz ist für Kleinwaldbesitzer vor allem Eigenverbrauch und Verkauf an Nachbarn. Im bayerischen Kleinprivatwald wurden 2023 28 % des Einschlags zu Scheitholz. 21 % der Gesamtmenge verbrauchten die Besitzer selbst, und von der Energieholzmenge wurde nur 57 % verkauft [hastreiter-2024-tbn-kleinprivatwald-bayern, S. 8–9]. Ofenfertiges Scheitholz kostet Endkunden im Juli 2026 im bundesweiten Mittel 144,66 €/Rm Hartholz und 109,83 €/Rm Weichholz (33 cm, frei Haus bis 10 km), mit großer Spanne [tfz-2026-scheitholzpreise, Tabelle 1]. Die Hartholz-Werte beruhen auf 28, die Weichholz-Werte auf 20 Anbietern [ebd.]. Bei der **Selbstwerbung** arbeiten Privatleute das Holz im Wald selbst auf. Sie sind dabei nicht gesetzlich unfallversichert, und die SVLFG empfiehlt eine schriftliche Erklärung zu Fachkunde, Schutzausrüstung und Haftung [svlfg-2026-merkblatt-selbstwerber, S. 1–2]. **Preise, die Selbstwerber dem Waldbesitzer zahlen (je Rm oder Flächenlos), habe ich in keiner verlässlichen Quelle gefunden.** Deshalb hat der Eintrag den Status `offen`.
+Brennholz ist für Kleinwaldbesitzer vor allem Eigenverbrauch und Verkauf an Nachbarn. Im bayerischen Kleinprivatwald wurden 2023 28 % des Einschlags zu Scheitholz. 21 % der Gesamtmenge verbrauchten die Besitzer selbst, und von der Energieholzmenge wurde nur 57 % verkauft [hastreiter-2024-tbn-kleinprivatwald-bayern, S. 8–9]. Ofenfertiges Scheitholz kostet Endkunden im Juli 2026 im bundesweiten Mittel 144,66 €/Rm Hartholz und 109,83 €/Rm Weichholz (33 cm, frei Haus bis 10 km), mit großer Spanne [tfz-2026-scheitholzpreise, Tabelle 1]. Die Hartholz-Werte beruhen auf 28, die Weichholz-Werte auf 20 Anbietern [ebd.]. Bei der **Selbstwerbung** arbeiten Privatleute das Holz im Wald selbst auf. Sie sind dabei nicht gesetzlich unfallversichert, und die SVLFG empfiehlt eine schriftliche Erklärung zu Fachkunde, Schutzausrüstung und Haftung [svlfg-2026-merkblatt-selbstwerber, S. 1–2]. **Preise, die Selbstwerber dem Waldbesitzer in Thüringen zahlen (je Rm oder Flächenlos), sind nicht veröffentlicht.** Aus Nachbarländern gibt es seit dem Nachtrag vom 22.12.2026 amtliche bzw. Presse-Werte (Bayern 10–40 €/Rm, Sachsen-Anhalt 15–25 €/m³; siehe `selbstwerbung-stockverkauf.md`). Der Eintrag bleibt deshalb `offen`.
 
 ## Grundlagen
 
@@ -30,7 +30,7 @@ Brennholz ist für Kleinwaldbesitzer vor allem Eigenverbrauch und Verkauf an Nac
 | Anteil Scheitholz am Einschlag, Kleinprivatwald | 28 % | Bayern 2023 | [hastreiter-2024-tbn-kleinprivatwald-bayern, S. 9] |
 | Eigenverbrauch an der Einschlagsmenge | 21 % | Bayern 2023 | ebd., S. 9 |
 | Vermarkteter Anteil der Energieholzmenge | 57 % | Bayern 2023 | ebd. |
-| Preis für Selbstwerber (Rm, Flächenlos) | **nicht belegt** | – | – |
+| Preis für Selbstwerber (Rm, Flächenlos) | Thüringen **nicht belegt**; Nachtrag 2026-12-22: Bayern Staatswald 10–40 €/Rm (Kronenholz, Jungdurchforstung); Sachsen-Anhalt Landeswald 15–25 €/m³ | Bayern 2025; Sachsen-Anhalt Dezember 2026 (Presse) | [baysf-2025-brennholz-hammelburg, S. 1–2; dpa-2026-brennholz-sachsen-anhalt] |
 | Nachtrag 2026-12-19: Brennholz am Brennholzplatz des Forstamts, 4-m-Stammabschnitte in Industrieholzqualität, Selbstabholung, Buche / Fichte | 55 / 40 €/Rm | Thüringen, Forstämter Erfurt-Willrode und Bad Berka, November 2026, USt nicht angegeben | [dpa-2026-brennholz-thueringen; thueringenforst-2026-brennholz] |
 | Nachtrag 2026-12-19: Ersparnis bei Selbstwerbung im Bestand gegenüber dem Kaufpreis | bis zu 50 % | Thüringen, Angabe ThüringenForst, 2026 | [dpa-2026-brennholz-thueringen] |
 
@@ -50,8 +50,10 @@ Brennholz ist für Kleinwaldbesitzer vor allem Eigenverbrauch und Verkauf an Nac
 - Wer an KWM oder KWM PLUS teilnimmt, unterliegt Totholzauflagen. Ein Abschlag auf die Brennholzmenge ist sinnvoll, aber nicht beziffert.
 - Nachtrag 2026-12-19, für die Simulation: Als Thüringer Preis für Brennholz ab Waldstraße bzw. Lagerplatz (gerückt, ungespalten) eignen sich `pk-brennholz-th-buche-rm-2026` (55 €/Rm) und `pk-brennholz-th-fichte-rm-2026` (40 €/Rm) besser als der bayerische Schätzwert. Den Selbstwerberpreis kann man bis zur Klärung als höchstens 50 % darunter ansetzen (`pk-brennholz-th-selbstwerbung-ersparnis`). Das ist eine Obergrenze der Ersparnis, kein Preis.
 
+- Nachtrag 2026-12-22: Anteil des Stockverkaufs am Einschlag, Erlöse für Selbstwerberholz nach Baumart (Testbetriebsnetz 2020–2024) und Selbstwerberpreise aus Nachbarländern stehen im Eintrag `selbstwerbung-stockverkauf.md`. Vorschlag dort: Brennholz-Selbstwerbung 25 €/Rm (Spanne 10–40), Güte mittel; ein Thüringer Wert fehlt weiter. Im bayerischen Staatswald zahlt der Selbstwerber rund die Hälfte des Preises für gepoltertes Brennholz lang (71–95 €/Fm) [baysf-2025-brennholz-hammelburg, S. 1–2]; im Privatwald ab 200 ha erlöste Selbstwerberholz 2024 im Mittel 40,7 €/m³ [bmleh-2026-tbn-forst-2024-tabellen, Tab. 1, PDF-S. 3].
+
 ## Offene Fragen
 
-- Selbstwerber- und Flächenlospreise von ThüringenForst oder Thüringer FBG (Preisliste).
+- Selbstwerber- und Flächenlospreise von ThüringenForst oder Thüringer FBG (Preisliste). Teilweise beantwortet (22.12.2026): Werte aus Bayern und Sachsen-Anhalt, siehe `selbstwerbung-stockverkauf.md`.
 - Umrechnung Rm ↔ Fm und Ertrag an Brennholz je ha bei Durchforstung (eventuell in `wissen/verfahren-ernte/`).
 - Ob Thüringer Forstämter für Selbstwerbung im Privatwald einen Motorsägenschein verlangen oder nur empfehlen.

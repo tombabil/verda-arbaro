@@ -2,9 +2,9 @@
 titel: Arbeitssicherheit bei eigener Waldarbeit – Motorsägenkurs, Schutzausrüstung, Alleinarbeit, Unfallzahlen
 thema: alltag
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-22
 geltung: Deutschland (Unfallverhütungsvorschrift der SVLFG, bundesweite Unfallzahlen)
-quellen: [svlfg-2017-vsg-4-3, svlfg-2026-merkblatt-selbstwerber, svlfg-2025-pm-unfallzahlen-2024, svlfg-2025-fi-arbeitsschutz-fwz, lfb-bb-2025-motorsaegenkurs-modul-a, sachsenforst-2023-infoblatt-motorsaege, thueringenforst-2026-kurse-bildung, hohenadl-2022-waldarbeit-unfallrisiko, igbau-2026-motorsaegenentschaedigung]
+quellen: [svlfg-2017-vsg-4-3, svlfg-2026-merkblatt-selbstwerber, svlfg-2025-pm-unfallzahlen-2024, svlfg-2025-fi-arbeitsschutz-fwz, lfb-bb-2025-motorsaegenkurs-modul-a, sachsenforst-2023-infoblatt-motorsaege, thueringenforst-2026-kurse-bildung, hohenadl-2022-waldarbeit-unfallrisiko, igbau-2026-motorsaegenentschaedigung, dguv-2014-information-214-046-sichere-waldarbeiten]
 ---
 
 # Arbeitssicherheit bei eigener Waldarbeit – Motorsägenkurs, Schutzausrüstung, Alleinarbeit, Unfallzahlen
@@ -21,6 +21,8 @@ Waldarbeit gehört zu den unfallträchtigsten Tätigkeiten: 2024 meldete die SVL
 - Alleinarbeit mit Motorsäge oder Seilwinde und das Besteigen von Bäumen sind nur mit ständiger Ruf-, Sicht- oder sonstiger Verbindung zu einer Person erlaubt, die Erste Hilfe leisten kann [svlfg-2017-vsg-4-3, § 3 Abs. 3].
 - In bäuerlichen Betrieben ist Alleinarbeit ausnahmsweise zulässig, wenn diese Verbindung betrieblich nicht möglich ist und andere Vorkehrungen getroffen sind. Dazu gehören laut Durchführungsanweisung immer Ausbildung und Fachkunde, angemessene Ausrüstung samt Körperschutz und ein Notrufsystem (Mobiltelefon mit Notruffunktion nach DIN V VDE V 0825-11); bei der Seilwinde z. B. eine Personen-Notsignal-Anlage [svlfg-2017-vsg-4-3, § 3 Abs. 3 mit Durchführungsanweisung].
 - Der Unternehmer muss persönliche Schutzausrüstung bereitstellen [svlfg-2017-vsg-4-3, § 4 Abs. 3]. Verstöße sind Ordnungswidrigkeiten [svlfg-2017-vsg-4-3, § 10].
+- **Wetter (Ergänzung 22.12.2026):** Fällarbeiten nur bei Tageslicht und nicht bei Sichtbehinderung oder starkem Wind; an Steilhängen, bei Glatteis, gefrorenem oder bereiftem Boden nur mit sicherem Stand [svlfg-2017-vsg-4-3, § 5 Abs. 1]. Bäume besteigen ist bei Sichtbehinderung oder gefahrbringender Witterung unzulässig [svlfg-2017-vsg-4-3, § 7 Abs. 1]. Eine Zahl für „starken Wind“ nennt keine forstliche Vorschrift. Die DGUV-Information zur Waldarbeit rät, bei Gewitter einen sicheren Ort wie das Auto aufzusuchen und bei starkem Wind die Arbeit einzustellen [dguv-2014-information-214-046-sichere-waldarbeiten, S. 66]. Einzelheiten, die Vergleichswerte für Arbeit im Freien (Windstufen in Beaufort, Gewitterregel) und die Häufigkeit solcher Tage in Thüringen stehen in `verfahren/arbeitswetter-befahrbarkeit-pflanzwetter.md` und `klima-schaeden/tageswetter-thueringen.md`.
+- **Fassung:** Die gelesene Ausgabe trägt den Vermerk „Stand: 1. Januar 1997“ und „in der Fassung vom 1. Januar 2017“ [svlfg-2017-vsg-4-3, Titelblatt]; die bei der SVLFG abrufbare Ausgabe nennt dagegen den 1. Januar 2000 bei gleichem Wortlaut der §§ 5–7. Welche Angabe zum Inkrafttreten zutrifft, ist offen (siehe Steckbrief `svlfg-2017-vsg-4-3`).
 
 **Motorsägenkurs und Ausrüstung.** Die SVLFG verlangt von Selbstwerbern ohne Fachkunde vor Arbeitsbeginn einen Motorsägenlehrgang; der Waldbesitzer kann den Nachweis verlangen [svlfg-2026-merkblatt-selbstwerber, S. 1]. Als Mindestausrüstung nennt sie Schutzhelm mit Gesichts- und Gehörschutz, Schutzhandschuhe, Schnittschutzhose, Sicherheitsschuhe mit Schnittschutzeinlage und Erste-Hilfe-Material [svlfg-2026-merkblatt-selbstwerber, S. 2]. Der Fällbereich ist ein Kreis mit dem Radius der doppelten Baumlänge; dort darf sich nur aufhalten, wer an der Fällung beteiligt ist [svlfg-2026-merkblatt-selbstwerber, S. 2].
 
@@ -60,6 +62,7 @@ Keine in den gelesenen Quellen. Eine Unfallrate je Arbeitsstunde oder je Hektar 
 ## Bedeutung für die Simulation
 
 - Eigenleistung nur nach Ereignis „Motorsägenkurs absolviert“ und mit Kosten für Schutzausrüstung (Kosten nicht belegt, Parameter).
+- Arbeitsruhe für Fällung und Baumbesteigen an Tagen mit starkem Wind, Gewitter, Nebel oder Glätte aus dem Tageswetter (Schwellen dort als Annahme, weil die Vorschriften keine Zahl nennen).
 - Unfallrisiko pro Einsatz als Zufallsparameter; ohne Kurs oder allein erhöht. Eine belastbare Rate pro Stunde liegt nicht vor; nur die bundesweiten Absolutzahlen sind belegt.
 
 ## Offene Fragen

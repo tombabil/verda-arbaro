@@ -2,9 +2,9 @@
 titel: Holzrücken mit Pferden – allein und kombiniert mit Maschinen
 thema: verfahren
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-22
 geltung: Deutschland (Studien Baden-Württemberg, Rheinland-Pfalz; Praxisbeispiel und Förderung Thüringen)
-quellen: [brieger-2021-rueckepferd-vorrueckeraupe, runkel-2022-pferderueckung, thueringenforst-2018-mi-ettersberg-rueckepferde, fsc-2024-umsetzungshilfe-standard-3-1, tmuenf-2025-frl-forst, fva-2025-bewertungsmatrix-holzernte]
+quellen: [brieger-2021-rueckepferd-vorrueckeraupe, runkel-2022-pferderueckung, thueringenforst-2018-mi-ettersberg-rueckepferde, fsc-2024-umsetzungshilfe-standard-3-1, tmuenf-2025-frl-forst, fva-2025-bewertungsmatrix-holzernte, boeckem-2025-arbeitspferde-landschaftspflege]
 ---
 
 # Holzrücken mit Pferden
@@ -41,6 +41,7 @@ Rückepferde ziehen gefällte Bäume oder Stammteile über kurze Strecken. Heute
 | Gesamtkosten Mittelblock | 62,21 €/Fm (Vorrücken 40,07) | Raupe 36,00 €/Fm (Vorrücken 25,14) | ebenda |
 | Kostensatz | 19 €/Std. Pferd + 42 €/Std. Lohn; 700 Einsatzstunden/Jahr | Raupe 43 €/MAS + 36 €/Std. | ebenda, S. 60–61 |
 | Gesamtverfahren 40-m-Gassen, 0,25 Efm/Baum | 36 €/Efm (motormanuell + Pferd + Forwarder) | Harvester + Forwarder + Raupe 28 €/Efm; Harvester + Forwarder 20 m 20 €/Efm | [runkel-2022-pferderueckung, Tab. 1 S. 14] |
+| Ergänzung 22.12.2026: Stundensatz Arbeitspferd, Anbieterumfrage 2025 (N = 55, überwiegend Holzrücken im Forst) | 67 €/Std. im Mittel (30–120), Kilometergeld extra | Kostensatz Brieger et al.: 19 + 42 = 61 €/Std. | [boeckem-2025-arbeitspferde-landschaftspflege, Abschnitt „Kosten“] |
 | Schadprozent Vorrücken | 0,4 % | – | [brieger-2021-rueckepferd-vorrueckeraupe, S. 62] |
 | Grenze Dauerbelastung | ca. 25 cm BHD | – | ebenda |
 
@@ -60,8 +61,10 @@ Pferde lohnen sich vor allem dort, wo Boden und Bestand besonders geschont werde
 - Bodenschaden außerhalb der Gassen ≈ 0; Bestandesschäden niedrig.
 - Förderzuschuss Thüringen als Parameter (bis 31.12.2026).
 - Verfügbarkeit von Pferdebetrieben als knappe Ressource modellieren (Annahme, nicht belegt).
+- Ergänzung 22.12.2026, Herleitung des Rechenwerts 39 €/Efm (bisher ohne Herleitung, `sa-pferd-kostenstand`): 36 €/Efm (Runkel 2022) × 67 €/Std. (Umfrage 2025) ÷ 61 €/Std. (Kostensatz Pferd plus Lohn nach Brieger et al. 2021) = 39,5 €/Efm. Spanne 36–44 €/Efm für das Gesamtverfahren frei Waldstraße bei 0,25 Efm/Baum; Fällen und Vorrücken im Schwachholz bleibt bei 62 €/Fm als Obergrenze. Güte niedrig: Die Umfrage ist eine studentische, nicht repräsentative Erhebung, und skaliert wird das ganze Verfahren, obwohl nur der Pferdeanteil betroffen ist (`nl-pferd-gesamtverfahren-2025-fortgeschrieben`, `nl-arbeitspferd-stundensatz-2025`). Abhängigkeit von der Stückmasse: Das Pferd ist nur bis etwa 25 cm BHD dauerhaft einsetzbar; darüber gibt es keine belegten Kostensätze.
 
 ## Offene Fragen
 
 - Messdaten zur Bodenwirkung von Pferden (Verdichtung, Spurbildung) fehlen in den gelesenen Quellen.
 - Zahl der Rückepferdebetriebe in Thüringen nicht recherchiert.
+- Eine repräsentative Erhebung von Pferderückepreisen je Fm (nach Stückmasse und Rückedistanz) wurde nicht gefunden; die bodenkundliche Arbeit von Wirth (2007/2008) steht auf der Wunschliste.

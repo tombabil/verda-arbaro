@@ -2,9 +2,9 @@
 titel: Thüringer Waldgesetz – Fassung, Behörden, Forstaufsicht, Betreuung, Zusammenschlüsse, Bußgelder
 thema: recht-wald
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-22
 geltung: Thüringen
-quellen: [thuerwaldg-2026-amtlich, thuerwaldg-2020, thuerwaldg-2026, gvbl-th-2024-nr2-thuerwaldg, gvbl-th-2026-nr1, gvbl-th-2026-nr6-entlastungsgesetz, tlt-2025-drs-8-2487-entlastungsgesetz, thuer-5-dvo-waldg-2014, bwaldg-2021, bverfg-2022-1-bvr-2661-21, tmlnu-2006-landeswaldprogramm-thueringen]
+quellen: [thuerwaldg-2026-amtlich, thuerwaldg-2020, thuerwaldg-2026, gvbl-th-2024-nr2-thuerwaldg, gvbl-th-2026-nr1, gvbl-th-2026-nr6-entlastungsgesetz, tlt-2025-drs-8-2487-entlastungsgesetz, thuer-5-dvo-waldg-2014, bwaldg-2021, bverfg-2022-1-bvr-2661-21, tmlnu-2006-landeswaldprogramm-thueringen, thuerwaldg-2023-lexaris]
 ---
 
 # Thüringer Waldgesetz – Überblick
@@ -26,7 +26,7 @@ Das Erste Thüringer Entlastungsgesetz vom 6.7.2026 hat das Waldgesetz entgegen 
 
 **Verhältnis zum Bund.** Das Bundeswaldgesetz gibt einen Rahmen vor. Viele seiner Vorschriften richten sich an die Länder, etwa die Pflicht zur Wiederaufforstung „in angemessener Frist“ [bwaldg-2021, § 11]. Die konkreten Pflichten für Waldbesitzer stehen deshalb überwiegend im Landesgesetz. Siehe `wissen/recht/bund/bundeswaldgesetz.md`.
 
-**Waldbegriff.** Wald ist jede mit Waldbäumen oder Waldsträuchern bestockte Fläche, die nach Größe geeignet und dazu bestimmt ist, Nutz-, Schutz- oder Erholungsfunktionen zu erfüllen. Dazu zählen auch kahlgeschlagene oder verlichtete Flächen (ausdrücklich seit 2024), Waldwege, Leitungstrassen bis 10 m Breite, Waldwiesen, Wildäsungsflächen sowie von Wald umschlossene Teiche, Moore und Gräben. Kein Wald sind unter anderem Parkanlagen bis 1 ha im bebauten Gebiet, Flurgehölze und Kurzumtriebsplantagen [thuerwaldg-2026-amtlich, § 2]. Waldbesitzer im Sinne des Gesetzes sind Eigentümer und die unmittelbar besitzenden Nutzungsberechtigten [thuerwaldg-2026-amtlich, § 3].
+**Waldbegriff.** Wald ist jede mit Waldbäumen oder Waldsträuchern bestockte Fläche, die nach Größe geeignet und dazu bestimmt ist, Nutz-, Schutz- oder Erholungsfunktionen zu erfüllen. Dazu zählen auch kahlgeschlagene oder verlichtete Flächen (ausdrücklich seit 2024), Waldwege, Leitungstrassen bis 10 m Breite, Waldwiesen, Wildäsungsflächen sowie von Wald umschlossene Teiche, Moore und Gräben. Weihnachtsbaum- und Schmuckreisigplantagen im Wald sind Wald, außerhalb des Waldes nicht [thuerwaldg-2023-lexaris, § 2 Abs. 2 und 3 Satz 1]. Kein Wald sind unter anderem Parkanlagen bis 1 ha im bebauten Gebiet, Obstplantagen, Baumschulen, einreihige Flurgehölze und Kurzumtriebsplantagen auf Flächen nach dem Gleichstellungsgesetz von 1995 [thuerwaldg-2026-amtlich, § 2; thuerwaldg-2023-lexaris, § 2 Abs. 3 Satz 2]. Waldbesitzer im Sinne des Gesetzes sind Eigentümer und die unmittelbar besitzenden Nutzungsberechtigten [thuerwaldg-2026-amtlich, § 3].
 
 **Behörden.** Oberste Forstbehörde ist das Forstministerium. Untere Forstbehörde ist die Landesforstanstalt, bekannt als ThüringenForst [thuerwaldg-2026-amtlich, § 59].
 

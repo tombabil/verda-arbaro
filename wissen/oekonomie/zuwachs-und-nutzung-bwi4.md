@@ -2,7 +2,7 @@
 titel: Holzzuwachs und Holznutzung laut vierter Bundeswaldinventur (Deutschland und Thüringen)
 thema: oekonomie
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-22
 geltung: Deutschland und Thüringen, Inventurperiode 2012–2022
 quellen: [bmel-2024-bwi4-broschuere, ffk-gotha-2024-bwi4-thueringen, bmleh-2026-holzmarktbericht-2025, tls-2025-pm-holzeinschlag-2024, albert-2025-ertragstafeln-praxistest, pretzsch-2014-wachstum-beschleunigt, destatis-2026-genesis-41261-holzeinschlag]
 ---
@@ -38,7 +38,7 @@ Wie viel Holz ein Wald jedes Jahr hinzugewinnt, ist die Grundgröße der Forstö
 
 Die Abbildung auf S. 39 nennt für alle Baumarten 9,23 m³/ha/a statt 9,4 im Text; sie bezieht sich auf eine andere Flächenbasis (Vereinigungsfläche beider Inventuren) [bmel-2024-bwi4-broschuere, S. 38–39]. Für Rechnungen sollte man die Flächenbasis immer mitnennen.
 
-Bei der Fichte übersteigen Nutzung und Absterben den Zuwachs um 63 %; ihr Vorrat sank um 16 %, und 62 % ihres Abgangs von 56 Mio. m³/a gingen auf Kalamitäten zurück [bmel-2024-bwi4-broschuere, S. 42–43].
+Bei der Fichte übersteigen Nutzung und Absterben den Zuwachs um 63 %; ihr Vorrat sank um 16 %, und 62 % ihres Abgangs von 56 Mio. m³/a gingen auf Kalamitäten zurück [bmel-2024-bwi4-broschuere, S. 42–43]. Absolut sind das 189,9 Mio. m³ weniger Fichtenvorrat als 2012 [bmel-2024-bwi4-broschuere, S. 34].
 
 ### Thüringen (BWI 2022)
 

@@ -2,7 +2,7 @@
 titel: Waldrand, Lichtung und Waldwiese – gestalten, aufwerten, offen halten
 thema: verfahren
 status: schaetzung
-stand: 2026-12-20
+stand: 2026-12-22
 geltung: Deutschland (Baden-Württemberg, Nordwestdeutschland, Sachsen, Bayern); Schweiz (Aargau, Bund) für Bauregeln und Beiträge; Thüringen für Recht und Förderung
 quellen: [ag-2020-waldrandregeln, bafu-2023-handbuch-programmvereinbarungen, schroeder-2016-dbu-30641-waldraender, wellhaeuser-schmidt-2025-nwfva-pi-1-waldraender, schlegel-2022-waldrand-tagfalter, widmer-2017-waldrandaufwertung-exposition, moggert-2020-waldraender-sachsenforst, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, bohner-starlinger-2012-nutzungsaufgabe-gruenland, tlt-2024-drs-7-10508-kulap-biotopgruenland, kellerhoff-2026-gruenland-im-wald, lwf-2019-merkblatt-41-forstwege, thuerwaldg-2026-amtlich, thuernatg-2019, bnatschg-2026, tmuenf-2025-frl-forst]
 ---
@@ -38,7 +38,8 @@ Ein gestufter Waldrand besteht aus Krautsaum, Strauchgürtel (1–4 m) und Waldm
 | Tagfalter-Individuen | 40,22 / 24,89 | ebenda |
 | aufgewertete Ränder „wertvoll“ oder „sehr wertvoll“ | 65 %; Neophyten an 14 von 48 | [widmer-2017-waldrandaufwertung-exposition] |
 | Artenmaximum nach Eingriff | 3–4 Jahre | [schroeder-2016-dbu-30641-waldraender] |
-| Entbuschen | etwa 594,90 €/ha (2010) | [beiersdorf-ullmann-2011-kostendatei-landschaftspflege] |
+| Entbuschen lockeren Jungwuchses (0,8–2,5 m hoch, 2–7 cm, 40 % Deckung, Freischneider) | 594,90–800,60 €/ha je Anbieter (2010) | [beiersdorf-ullmann-2011-kostendatei-landschaftspflege, Kap. 6.1.2, S. 168] |
+| Roden geschlossenen Gebüschs (100 % Deckung, 2–4 m, Motorsäge und Seilwinde) | 25.239,50 / 31.260,25 €/ha (Maschinenring / gewerblich, 2010); mit Bagger und Astschere rund 20.000 €/ha | [beiersdorf-ullmann-2011-kostendatei-landschaftspflege, Kap. 6.1.4, S. 183–184] |
 | Mahd von Hand / Motorsense / Balkenmäher / Schlepper | 924 / 649,50 / 129 / 61–70 €/ha (2010) | ebenda |
 | Mulchen / Mahd mit Ladewagen | 73–175 / 184,86 €/ha (2010) | ebenda |
 | Zuschlag gewerbliche Vergabe | 20–25 % | ebenda |
@@ -62,7 +63,7 @@ Eigene Rechnung: 100 m × 15 m = 15 Are ergeben im Aargau 250 + 15 × 70 = 1.300
 
 ## Bedeutung für die Simulation
 
-- **Belegt:** Tagfalter +62 %; Artenmaximum nach 3–4 Jahren; Eingriff alle 7 Jahre; Entbuschen etwa 600 €/ha; Mahd 60–920 €/ha (2010); Brache verliert Hälfte der Arten in 9 Jahren.
+- **Belegt:** Tagfalter +62 %; Artenmaximum nach 3–4 Jahren; Eingriff alle 7 Jahre; Entbuschen lockeren Jungwuchses etwa 600–800 €/ha, geschlossenes Gebüsch 20.000–31.000 €/ha (berichtigt 22.12.2026; vorher pauschal etwa 600 €/ha); Mahd 60–920 €/ha (2010); Brache verliert Hälfte der Arten in 9 Jahren.
 - **Spielannahme:** Kosten mit Preisindex von 2010 auf heute hochrechnen (etwa +40 %, nicht belegt); Holzertrag des Ersteingriffs deckt einen Teil; ohne Folgeeingriff wächst der Rand in 10–15 Jahren zu.
 - Kennzahlen: `wl-rand-…` in `wasser-landschaft.json`.
 

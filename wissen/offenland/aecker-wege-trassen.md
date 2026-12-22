@@ -2,9 +2,9 @@
 titel: Äcker am Waldrand, Wildäcker, Wegsäume und Leitungstrassen – Steckbriefe, Pflege und Übergänge
 thema: offenland
 status: schaetzung
-stand: 2026-12-21
+stand: 2026-12-22
 geltung: Thüringen (Recht, Gefährdung); Brandenburg, Niedersachsen, Baden-Württemberg, Rheinland-Pfalz und NRW als Vergleich für Messwerte und Pflege
-quellen: [schmidt-2019-randklima-wald-acker, tlubn-2021-rote-listen-thueringen, tlubn-2026-offenlandbiotopkartierung-datensatz, thuerwaldg-2026-amtlich, petrak-2019-verhuetung-wildschaeden, kellerhoff-2026-gruenland-im-wald, zabel-2026-jagdcast-195-wildacker, bauer-hochreiter-2020-waldwegsaeume-karlsruhe, gehlken-2016-feldwegraender-goettingen, helbig-2022-pflege-holzabfuhrwege, lwf-2019-merkblatt-41-forstwege, vde-fnn-2024-trassenmanagement, volsdorf-2017-duh-vielfalt-unter-strom, moning-2021-trassenmanagement-freileitungen, gvbl-th-2019-nr9-naturschutzrecht, schmidt-2009-ackerbrache-neophyten-goettingen, schreiber-2009-weinbergsbrachen-sukzession, hunger-herzog-2019-rotwild-erzgebirge]
+quellen: [schmidt-2019-randklima-wald-acker, tlubn-2021-rote-listen-thueringen, tlubn-2026-offenlandbiotopkartierung-datensatz, thuerwaldg-2026-amtlich, petrak-2019-verhuetung-wildschaeden, kellerhoff-2026-gruenland-im-wald, zabel-2026-jagdcast-195-wildacker, bauer-hochreiter-2020-waldwegsaeume-karlsruhe, gehlken-2016-feldwegraender-goettingen, helbig-2022-pflege-holzabfuhrwege, lwf-2019-merkblatt-41-forstwege, vde-fnn-2024-trassenmanagement, volsdorf-2017-duh-vielfalt-unter-strom, moning-2021-trassenmanagement-freileitungen, gvbl-th-2019-nr9-naturschutzrecht, schmidt-2009-ackerbrache-neophyten-goettingen, schreiber-2009-weinbergsbrachen-offenhaltung, hunger-herzog-2019-rotwild-erzgebirge]
 ---
 
 # Äcker, Wildäcker, Wege und Leitungstrassen

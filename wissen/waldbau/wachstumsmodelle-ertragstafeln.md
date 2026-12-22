@@ -2,9 +2,9 @@
 titel: Wachstumsgang nach Ertragstafel, Einzelbaummodelle und Klimakorrektur des Zuwachses
 thema: waldbau
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-22
 geltung: Nordwestdeutschland (Tafeln der NW-FVA 2024); Übertragung auf Thüringen nicht belegt; Klimaangaben Mitteldeutschland
-quellen: [albert-2024-ertragstafeln-datensatz, albert-2024-ertragstafeln-nwfva, albert-2025-ertragstafeln-praxistest, ffk-gotha-2024-bwi4-thueringen, hmluw-2024-bwi4-hessen, schmidt-2020-standortsensitive-bonitaetsfaecher, schmidt-2021-wachstum-klimawandel-st, groening-2024-extremwitterung-jahrringe, pohl-2026-duerre-2018-2022-jahrringe, muender-2024-kiefer-duerre-nordsachsen, hansen-nagel-2014-treegross, nagel-2013-waldwachstumssimulatoren-nachhaltigkeit, sourceforge-2013-treegross, nuske-2021-treegrossinr, nuske-2025-et-nwfva, klemmt-2004-silva, biber-2026-feneu, droessler-2015-buchen-edellaubholz-hainich]
+quellen: [albert-2024-ertragstafeln-datensatz, albert-2024-ertragstafeln-nwfva, albert-2025-ertragstafeln-praxistest, ffk-gotha-2024-bwi4-thueringen, hmluw-2024-bwi4-hessen, schmidt-2020-standortsensitive-bonitaetsfaecher, schmidt-2021-wachstum-klimawandel-st, groening-2024-extremwitterung-jahrringe, pohl-2026-duerre-2018-2022-jahrringe, muender-2024-kiefer-duerre-nordsachsen, hansen-nagel-2014-treegross, nagel-2013-waldwachstumssimulatoren-nachhaltigkeit, sourceforge-2013-treegross, nuske-2021-treegrossinr, nuske-2025-et-nwfva, klemmt-2004-silva, biber-2026-feneu, droessler-2015-buchen-edellaubholz-hainich, thuenen-2026-bwi-rohdaten-api, jucker-2022-tallo-datenbank]
 ---
 
 # Wachstumsgang nach Ertragstafel, Einzelbaummodelle und Klimakorrektur
@@ -50,6 +50,7 @@ Die Ertragstafeln der NW-FVA von 2024 liegen nicht nur als Buch (CC BY-SA 4.0), 
 
 - Die NW-FVA-Tafeln gibt es nur für die fünf Hauptbaumarten [albert-2024-ertragstafeln-datensatz]. Eine frei lizenzierte neuere Tafel für Tanne, Lärche, Edellaubholz oder Birke wurde nicht gefunden. Die Schober-Sammlung, die Tafeln u. a. für Douglasie, Eiche, Kiefer und Fichte enthält, ist ein Verlagswerk [albert-2024-ertragstafeln-datensatz, Literatur der Bonitätsfächer].
 - Ersatz über Inventurzuwachs: In Hessen lag der laufende Zuwachs 2012–2022 bei Lärche 7,1, anderen Laubbäumen hoher Lebensdauer 7,4 und niedriger Lebensdauer 5,8 Vfm/ha/a [hmluw-2024-bwi4-hessen, S. 15]. Für Thüringen nennt das BWI-Handout nur Eiche, Buche, Fichte und Kiefer [ffk-gotha-2024-bwi4-thueringen, S. 9]; Thüringer Werte für weitere Baumarten stünden in der Thünen-Ergebnisdatenbank, deren Abfrage hier nicht gelang.
+- Für Bergahorn und Weißtanne liegen jetzt eigene Höhen- und BHD-Alterskurven aus den BWI-Rohdaten 2022 (mit Quartilen als Bonitätsband), Kronenradius-Funktionen aus der Tallo-Datenbank und belegte Spannen des Kronenanteils vor; siehe `wuchsdaten-bergahorn-weisstanne` [thuenen-2026-bwi-rohdaten-api; jucker-2022-tallo-datenbank]. Eine Ertragstafel ersetzen sie nicht.
 - Im Einzelbaummodell TreeGrOSS sind Parameter auch für Bergahorn, Esche, Hainbuche, Roteiche, Moorbirke, Roterle, Lärchen und Küstentanne hinterlegt (Voreinstellungen z. B. Höchstalter Moorbirke 90 Jahre, Zielstärke 40 cm); die Weißtanne ist nur teilweise parametrisiert, mit Einstellungen wie Fichte [hansen-nagel-2014-treegross, S. 194–216, Tab. 28–47].
 
 ### Ungleichaltrige Bestände und Dauerwald
@@ -108,6 +109,7 @@ Wer eine Planung nach den neuen NW-FVA-Tafeln bekommt, sollte wissen: Sie unters
 - **Planungshorizont:** Die Tafeln sind für 20 Jahre gedacht [albert-2024-ertragstafeln-nwfva, S. 18]; längere Läufe sind Szenarien, keine Prognosen.
 - **Dauerwald, Mischbestand:** Tafeln hier nicht als Wachstumsmodell verwenden. Bis ein Einzelbaummodell umgesetzt ist, Gleichgewichtswerte und Zuwächse aus `wissen/zahlen/plenterwald-dauerwald.json` nehmen; ein eigenes Einzelbaummodell kann der in Hansen und Nagel veröffentlichten Modellform folgen (Grundflächenzuwachs aus Kronenmantelfläche, Alter, c66), ohne GPL-Code zu übernehmen.
 - **Andere Baumarten:** Tanne, Lärche, Edellaubholz, Birke mit konstantem laufendem Zuwachs aus Inventurwerten rechnen (Tanne Bund 14,7 m³/ha/a laut bestehender Kennzahl; Lärche und sonstiges Laubholz Hessen) – Notlösung ohne Altersgang.
+- **Bergahorn und Weißtanne:** Für Startbestände und Artvorlagen können die Alterskurven von Höhe und BHD, die Kronenradius-Funktionen und die Kronenanteile aus `wuchsdaten-bergahorn-weisstanne` dienen (Kennzahlen `wbt-*`). Ein Altersgang des Bestandeszuwachses folgt daraus nicht.
 
 ## Offene Fragen
 
@@ -115,4 +117,4 @@ Wer eine Planung nach den neuen NW-FVA-Tafeln bekommt, sollte wissen: Sie unters
 - Thüringer BWI-Zuwächse 2002–2012 und 2012–2022 für Tanne, Lärche, Douglasie, Edellaubholz und Birke (Thünen-Ergebnisdatenbank, Abfrage gelang nicht).
 - Klimafaktoren speziell für Thüringen (BWI-Trakte gegen Tafel, wie im NW-FVA-Praxistest) fehlen; ebenso Projektionen unter mäßigeren Szenarien als RCP 8.5 und für Douglasie, Tanne, Lärche.
 - Aktuelle Lizenz des ForestSimulators (Download-Seite der NW-FVA nicht erreichbar) und Bezugsbedingungen von SILVA.
-- Frei lizenzierte Ertragstafeln für Tanne, Lärche, Edellaubholz und Birke.
+- Frei lizenzierte Ertragstafeln für Tanne, Lärche, Edellaubholz und Birke. Für Bergahorn und Tanne sind Höhe und BHD nach Alter jetzt aus der BWI abgeleitet (`wuchsdaten-bergahorn-weisstanne`). Offen bleiben Bestandeswerte wie Stammzahl, Vorrat und Zuwachs nach Alter sowie eine frei lizenzierte Kronenansatzfunktion für beide Arten.

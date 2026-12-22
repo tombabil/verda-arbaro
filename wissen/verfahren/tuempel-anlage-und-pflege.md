@@ -2,16 +2,16 @@
 titel: Tümpel und Kleingewässer im Wald anlegen und pflegen
 thema: verfahren
 status: schaetzung
-stand: 2026-12-20
+stand: 2026-12-22
 geltung: Deutschland (Sachsen, Bayern, Rheinland-Pfalz, Baden-Württemberg); Schweiz (Maße, Preise); Thüringen für Förderung
-quellen: [krueger-2024-amphibien-privatwald-sachsen, idelberger-hopf-2014-life-soonwald-stillgewaesser, ag-pioniergewaesser-merkblatt-4410, franz-2021-gelbbauchunke-lwf, pellet-2014-temporaere-gewaesser-karch, schrell-2023-gelbbauchunke-wirtschaftswald, bilan-2024-lwf-merkblatt-49-amphibien, ullrich-kleingewaesser-im-wald-sachsenforst, bergonzoli-2016-amphibien-muecken, kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, tmuen-2023-frl-enl, stmuv-2022-lnpr, tmuenf-2025-frl-forst, lfu-bayern-2025-hygieneprotokoll]
+quellen: [krueger-2024-amphibien-privatwald-sachsen, idelberger-hopf-2014-life-soonwald-stillgewaesser, ag-pioniergewaesser-merkblatt-4410, franz-2021-gelbbauchunke-lwf, pellet-2014-temporaere-gewaesser-karch, schrell-2023-gelbbauchunke-wirtschaftswald, bilan-2024-lwf-merkblatt-49-amphibien, ullrich-kleingewaesser-im-wald-sachsenforst, bergonzoli-2016-amphibien-muecken, kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, tmuen-2023-frl-enl, stmuv-2022-lnpr, tmuenf-2025-frl-forst, lfu-bayern-2025-hygieneprotokoll, karch-2011-praxismerkblatt-gelbbauchunke]
 ---
 
 # Tümpel und Kleingewässer im Wald
 
 ## Kurzfassung
 
-Kleine, besonnte und fischfreie Gewässer sind Laichplätze für Molche, Frösche, Kröten und die Gelbbauchunke und Lebensraum für Libellen. Ein Baggertümpel von 50–100 m² und 1–2 m Tiefe braucht etwa 5–10 Baggerstunden [krueger-2024-amphibien-privatwald-sachsen]. Für die Gelbbauchunke reichen schon 1 m² mit handbreit Wasser, wenn es 4–6 Wochen hält [franz-2021-gelbbauchunke-lwf]. Ein Baggertümpel kostet etwa 240 €; weil etwa die Hälfte kein Wasser hält, kostet ein funktionierender etwa 480 € [schrell-2023-gelbbauchunke-wirtschaftswald, Folie 40; Angabe der FVA]. Fahrspuren auf Rückegassen zu dulden kostet nichts und wirkt gut [ebenda]. Erstbesiedler kommen im ersten Jahr, anspruchsvolle Arten erst nach Jahren [idelberger-hopf-2014-life-soonwald-stillgewaesser]. Tümpel verlanden und brauchen Pflege alle 3–5 Jahre [pellet-2014-temporaere-gewaesser-karch]. Der Eintrag ist eine Schätzung, weil Kosten und Zeitreihen nur aus wenigen Projekten stammen.
+Kleine, besonnte und fischfreie Gewässer sind Laichplätze für Molche, Frösche, Kröten und die Gelbbauchunke und Lebensraum für Libellen. Ein Baggertümpel von 50–100 m² und 1–2 m Tiefe braucht etwa 5–10 Baggerstunden [krueger-2024-amphibien-privatwald-sachsen]. Für die Gelbbauchunke können schon 1 m² mit handbreit Wasser als Laichgewässer dienen; ihre Entwicklung vom Ei zur Jungunke dauert zum Teil nur 4–6 Wochen [franz-2021-gelbbauchunke-lwf, S. 2], meist 6–11 Wochen, und neue Tümpel sollen zwischen April und August mindestens 8 Wochen Wasser halten [karch-2011-praxismerkblatt-gelbbauchunke, S. 5, S. 9]. Ein Baggertümpel kostet etwa 240 €; weil etwa die Hälfte kein Wasser hält, kostet ein funktionierender etwa 480 € [schrell-2023-gelbbauchunke-wirtschaftswald, Folie 40; Angabe der FVA]. Fahrspuren auf Rückegassen zu dulden kostet nichts und wirkt gut [ebenda]. Erstbesiedler kommen im ersten Jahr, anspruchsvolle Arten erst nach Jahren [idelberger-hopf-2014-life-soonwald-stillgewaesser]. Tümpel verlanden und brauchen Pflege alle 3–5 Jahre [pellet-2014-temporaere-gewaesser-karch]. Der Eintrag ist eine Schätzung, weil Kosten und Zeitreihen nur aus wenigen Projekten stammen.
 
 ## Grundlagen
 
@@ -40,7 +40,8 @@ Kleine, besonnte und fischfreie Gewässer sind Laichplätze für Molche, Frösch
 | angelegte Fahrspuren / Anteil mit Wasser | 200–300 € / knapp 60 % | ebenda |
 | Himmelsteich etwa 100 m³ | 1.000–1.500 € | [kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, S. 36/41] |
 | Mindestgröße Tümpel (LIFE Soonwald) | 20 m² | [idelberger-hopf-2014-life-soonwald-stillgewaesser] |
-| Gelbbauchunke: Wasserführung | 4–6 bzw. 6–8 bzw. ≥ 7–8 Wochen | [franz-2021-gelbbauchunke-lwf; ag-pioniergewaesser-merkblatt-4410; schrell-2023-gelbbauchunke-wirtschaftswald] |
+| Gelbbauchunke: Wasserführung neuer Tümpel | ≥ 8 bzw. 6–8 bzw. ≥ 7–8 Wochen | [karch-2011-praxismerkblatt-gelbbauchunke, S. 9; ag-pioniergewaesser-merkblatt-4410; schrell-2023-gelbbauchunke-wirtschaftswald] |
+| Gelbbauchunke: Larvenentwicklung | 6–11 Wochen, zum Teil nur 4–6 | [karch-2011-praxismerkblatt-gelbbauchunke, S. 5; franz-2021-gelbbauchunke-lwf, S. 2] |
 | Pflegeintervall | alle 3–5 Jahre, Oktober bis Januar | [pellet-2014-temporaere-gewaesser-karch] |
 | Neuanlagen / gepflegte Gewässer LIFE Soonwald | 35 / über 50 | [idelberger-hopf-2014-life-soonwald-stillgewaesser] |
 
@@ -48,7 +49,7 @@ Eigene Rechnung: 5–10 Baggerstunden zu 90–120 € ergeben 450–1.200 € f�
 
 ## Streitpunkte
 
-- **Wasserführung für die Gelbbauchunke:** 4–6 Wochen (Bayern) gegen 6–8 bzw. mindestens 7–8 Wochen (Schweiz, Hohenheim). Ursache vermutlich Temperatur und Höhenlage.
+- **Wasserführung für die Gelbbauchunke (aufgelöst 22.12.2026):** Die bayerischen 4–6 Wochen beschreiben die kürzeste Entwicklungsdauer der Larven, keine Empfehlung für die Wasserführung [franz-2021-gelbbauchunke-lwf, S. 2]. Als Planungswert gelten mindestens 8 Wochen zwischen April und August [karch-2011-praxismerkblatt-gelbbauchunke, S. 9], im Aargau 6–8 und in Hessen mindestens 7–8 Wochen. Vorher stand hier ein Widerspruch 4–6 gegen 6–8 Wochen.
 - **Bauen oder dulden:** Schrell sieht Tümpel als „Eintagsfliegen“ und empfiehlt, Fahrspuren zu dulden; andere Leitfäden setzen auf größere, dauerhafte Gewässer. Beides schließt sich nicht aus.
 
 ## Bedeutung für Waldbesitzer

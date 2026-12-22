@@ -2,9 +2,9 @@
 titel: Was kleiner Privatwald einbringt – Reinerträge unter 50 Hektar
 thema: oekonomie
 status: schaetzung
-stand: 2026-12-19
+stand: 2026-12-22
 geltung: Bayern, Privatwald bis 50 ha (Testbetriebsnetz Kleinprivatwald 2012–2024) als Ersatz für Thüringen; Strukturdaten Thüringen (BWI 4)
-quellen: [lwf-2025-tbn-kleinprivatwald-2024, lwf-2021-tbn-kleinprivatwald-2019, bmleh-2026-tbn-forst-2024, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht]
+quellen: [lwf-2025-tbn-kleinprivatwald-2024, lwf-2021-tbn-kleinprivatwald-2019, bmleh-2026-tbn-forst-2024, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, hastreiter-2024-tbn-kleinprivatwald-bayern, bmleh-2026-tbn-forst-2024-tabellen]
 ---
 
 # Was kleiner Privatwald einbringt – Reinerträge unter 50 Hektar
@@ -66,6 +66,17 @@ Für 2020 und 2021 wurden keine Werte gelesen.
 - Aufwand mit bzw. ohne Eigenlohn: Kultur 199 / 86 €/ha; Waldschutz 100 / 23 €/ha; Pflege 34 / 4 €/ha; Wege 42 / 28 €/ha.
 - Der Aufwand für die Holzernte lag 17 % über dem Vorjahr.
 
+**Sonstige Erträge und Förderung (ergänzt 22.12.2026).** Das bayerische Netz weist neben dem Holzertrag nur eine Zeile „Sonstige Erträge (z. B. Förderung)“ aus:
+
+| Jahr | Sonstige Erträge einschl. Förderung | ausgezahlte Förderung je ha | Rest ohne Förderung (eigene Rechnung) | Fundstelle |
+|---|---|---|---|---|
+| 2021 | 38 | – | – | [hastreiter-2024-tbn-kleinprivatwald-bayern, Abb. 2, S. 9] |
+| 2022 | 140 | rund 135 (Rückrechnung: 2023 „um 25 € unter dem Vorjahreswert“) | rund 5 | [hastreiter-2024-tbn-kleinprivatwald-bayern, S. 9; lwf-2025-tbn-kleinprivatwald-2024, Abb. 5, S. 10] |
+| 2023 | 114 | 110 | 4 | ebd. |
+| 2024 | 92 | 88 | 4 | [lwf-2025-tbn-kleinprivatwald-2024, Abb. 5 und Text, S. 10] |
+
+Betriebsgröße bis 50 ha, im Mittel 8,4 ha. Förderung bestand 2024 vor allem aus bayerischen Mitteln für Wiederaufforstung und Schadholzbeseitigung, Vertragsnaturschutz und bei sieben Betrieben aus dem Bundesprogramm Klimaangepasstes Waldmanagement [lwf-2025-tbn-kleinprivatwald-2024, S. 10]. Ohne Förderung bleiben im Kleinprivatwald also nur rund 4–5 €/ha an sonstigen Erträgen. Ob Auszahlungen der Jagdgenossenschaft darin stecken, sagt die Quelle nicht. Zum Vergleich nahmen Privatwaldbetriebe ab 200 ha 2024 ohne Holz und Förderung 64,8 €/ha ein, davon Jagd 19,7 und Liegenschaften 23,5 €/ha [bmleh-2026-tbn-forst-2024-tabellen, Tab. 1, PDF-S. 2; eigene Summe]. Der Abstand zeigt: Jagd, Vermietung und Gestattungen sind im Kleinwald keine nennenswerte Einnahme, im Großbetrieb schon.
+
 **Vergleich Bundes-TBN, Privatwald ab 200 ha, 2024:** Reinertrag 133 €/ha ohne und 180 €/ha mit Förderung [bmleh-2026-tbn-forst-2024, Übersicht 6]. Die Rechenwege unterscheiden sich, etwa bei Betreuungskosten und Eigenarbeit; direkt vergleichbar ist das nicht.
 
 ## Streitpunkte
@@ -84,6 +95,7 @@ Für 2020 und 2021 wurden keine Werte gelesen.
 - Kleinprivatwald-Betrieb als eigener Typ mit zwei Ergebniszahlen: Reinertrag mit Eigenlohn (Spanne −231 bis +202 €/ha) und Deckungsbeitrag ohne Eigenlohn (274 bis 702 €/ha).
 - Eigenlohn als Parameter (16 €/h, 30–36 h/ha und Jahr).
 - Bayerische Werte nur mit Hinweis „Ersatz für Thüringen“ verwenden (Kennzahlen kpw-by-*).
+- Ergänzung 22.12.2026, sonstige Erträge im Kleinprivatwald: ohne Förderung 5 €/ha·a (Spanne 0–25 €/ha·a; Untergrenze nichts, Obergrenze bei zusätzlicher Ausschüttung der Jagdpacht über die Genossenschaft mit 10–25 €/ha·a laut `jagdpacht-erloese.md`), Güte niedrig bis mittel (bayerischer Ersatzwert, Abgrenzung der Jagd unklar). Förderung nicht pauschal, sondern über das Fördermodul je Maßnahme; als Prüfwert 88–135 €/ha·a in Schad- und Wiederaufforstungsjahren (`nl-kpw-by-*`).
 
 ## Offene Fragen
 

@@ -2,9 +2,9 @@
 titel: Wildunfälle in Thüringen
 thema: wild-jagd
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-22
 geltung: Thüringen
-quellen: [tls-2026-strassenverkehrsunfaelle-2025, djv-2026-wildunfallstatistik, gdv-2026-wildunfaelle-2025, proplanta-2026-wildunfaelle-thueringen, djv-2025-wild-bericht-2023, djv-2026-jahresstrecken-laender]
+quellen: [tls-2026-strassenverkehrsunfaelle-2025, djv-2026-wildunfallstatistik, gdv-2026-wildunfaelle-2025, proplanta-2026-wildunfaelle-thueringen, djv-2025-wild-bericht-2023, djv-2026-jahresstrecken-laender, steiner-2021-rehwildunfaelle-mondphase, jevremovic-2026-wildunfaelle-wetterextreme]
 ---
 
 # Wildunfälle in Thüringen
@@ -49,6 +49,8 @@ Bezogen auf die Jahresstrecke 2024/25 (Rehwild 41.063, Schwarzwild 34.934, Rotwi
 
 Kennzahlen: `../zahlen/wildarten-thueringen.json`, Kennungen `wa-wildunfall-*`.
 
+**Zeit, Wetter und Mond (Ergänzung 22.12.2026; keine Thüringer Daten).** Für Rehwildunfälle im Burgenland entfielen 52,4 % auf die Nacht, 25,4 % auf den Tag und 22,3 % auf die Dämmerung; am häufigsten waren sie im November (11,0 %), am seltensten im Februar (5,9 %), unter den Wochentagen am Freitag (16,2 %); um Vollmond waren sie häufiger [steiner-2021-rehwildunfaelle-mondphase, Tab. 2]. In Serbien (alle Arten) senkte mäßiger Regen die gemeldeten Unfälle auf das 0,82-Fache, starker Regen auf 0,76, Schneetage auf 0,78, Trockenperioden ab sieben Tagen um rund 10 %; am Tag eines Temperatursturzes stiegen sie auf das 1,15-Fache, Tagesmitteltemperatur und Luftdruck wirkten nicht für sich [jevremovic-2026-wildunfaelle-wetterextreme, Ergebnisse]. Die Übertragung auf Thüringen ist eine Annahme; Einzelheiten und Kennzahlen in `wetter-mond-wild-und-jagd.md`.
+
 ## Streitpunkte
 
 - **„Jeder zehnte Unfall mit Verletzten“ gegen 83 amtliche Personenschadensunfälle.** Bei rund 9.000 Wildunfällen wären das etwa 900 Unfälle mit Verletzten. Die amtliche Statistik nennt 2025 aber nur 83 Personenschadensunfälle mit der Ursache Wild [tls-2026-strassenverkehrsunfaelle-2025, Tab. 4.3; proplanta-2026-wildunfaelle-thueringen]. Mögliche Erklärungen: Die Presseangabe ist ungenau, oder die Ursachenzuordnung der amtlichen Statistik ist enger, etwa wenn Ausweichunfälle anders verschlüsselt werden. Der Widerspruch ist nicht aufgelöst.
@@ -63,6 +65,7 @@ Kennzahlen: `../zahlen/wildarten-thueringen.json`, Kennungen `wa-wildunfall-*`.
 
 - **Fallwildverlust als Abgang** vom Wildbestand je Jahr. Spielwerte nach Thüringer Verhältnis Fallwild zu Strecke: Reh etwa 10 %, Rotwild etwa 2,5 %, Damwild etwa 4,6 %, Schwarzwild etwa 1,5 % der Jahresstrecke. Anpassbar nach Straßendichte des Reviers (Spielannahme).
 - **Ereignis „Wildunfall im Revier“** mit Aufwand für Bergung und Beseitigung; Wildbreterlös null.
+- **Verteilung im Jahr und nach Wetter:** Monatsanteile (Gipfel Oktober/November und Mai, Tief Januar/Februar) und Wetterfaktoren (Regen 0,76–0,82, Schnee 0,78, Temperatursturz 1,15) als übertragene Annahme aus Österreich und Serbien.
 - Bundesweiter Durchschnittsschaden von 4.400 € als Hintergrundgröße, nicht als Betriebskosten des Waldbesitzers.
 
 ## Offene Fragen
@@ -70,3 +73,4 @@ Kennzahlen: `../zahlen/wildarten-thueringen.json`, Kennungen `wa-wildunfall-*`.
 - Amtliche Gesamtzahl aller Wildunfälle in Thüringen (einschließlich Bagatellunfälle) und deren Zeitreihe; die Primärveröffentlichung wurde nicht gefunden.
 - Fallwild nach Kreisen, Muffelwild-Fallwild.
 - Thüringer Auswertungen des Tierfund-Katasters und Wirkung von Wildwarnreflektoren.
+- Thüringer Unfalldaten nach Tageszeit, Monat und Wetter.
