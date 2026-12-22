@@ -12,6 +12,8 @@ export { erzeugeBetrieb, jahr, fuehreEingriffAus, schadholzPreisfaktor, REGELN, 
 export { startbestand, tafelwerte, standortAus } from './erzeuger.js';
 export { betriebsgroessen, vorratswert, zielKennzahlen } from './kennzahlen.js';
 export { ZAHLEN, ANNAHMEN, zahl, annahme } from './daten.js';
+export * as arbeitskalender from './kalender.js';
+export { darfArbeit, dauerArbeit, tagesuebersicht, arbeitenAm, naechstesFenster, pruefePlan, befahrbarkeit } from './kalender.js';
 
 /** Kurze Zeile der Zeitreihe aus einem Jahresprotokoll. */
 export function zeitreihenzeile(p, t) {

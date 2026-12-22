@@ -372,5 +372,367 @@
     "einheit": "Flächenanteil",
     "begruendung": "Für die Ja/Nein-Merkmale des Ereignismoduls (kuppe, exposition 'sued') zählt ein Bestand, wenn mindestens die Hälfte seiner Zellen das Merkmal trägt. Einfachste Mehrheitsregel.",
     "status": "spielannahme"
+  },
+  {
+    "id": "sa-kaltluftsee-regel",
+    "wert": {
+      "radius_m": 375
+    },
+    "einheit": "m",
+    "belege": [
+      "sr-kaltluft-max-neigung",
+      "sr-kaltluft-perzentil-eben"
+    ],
+    "begruendung": "Radius des Umkreises für die wahlweise Kaltluftsee-Regel (kaltluftsee.js). Die Quelle prüfte mehrere Radien; ohne belegte Wahl für Thüringer Mulden gilt ein mittlerer Wert. Die Krümmung über denselben Radius wird als Vorzeichen des Lageindex (TPI) genähert; die Talachsen-Korrektur der Quelle ist nicht abgebildet.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-ofl-streuung",
+    "wert": {
+      "verteilung": "gleich"
+    },
+    "belege": [
+      "olg-sukz-vorwald-jahre"
+    ],
+    "begruendung": "Belegte Zeiträume und Raten sind Spannen (z. B. 20–31 Jahre bis zum Vorwald). Jede Fläche zieht beim Anlegen einmal eine feste Lage in diesen Spannen (gleichverteilt über die übergebene Zufallsfunktion); danach rechnet sie deterministisch. So unterscheiden sich Flächen, ohne dass ein Jahr würfelt.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-ofl-deckungsstufen",
+    "wert": {
+      "verbuscht": 5,
+      "entbuschbar": 40,
+      "geschlossen": 70
+    },
+    "einheit": "% Gehölzdeckung",
+    "belege": [
+      "olm-entbuschen-jung-40",
+      "olm-teck-gebuesch-alter",
+      "ols-ackerbrache-pionierwald-baumdeckung"
+    ],
+    "begruendung": "Schwellen der Gehölzdeckung: ab 5 % beginnender Aufwuchs (zählt für die Waldfrist), bis 40 % lockerer Jungwuchs, den der Satz für Entbuschen mit Freischneider beschreibt (olm-entbuschen-jung-40), ab 70 % geschlossenes Gebüsch (Teck: 70–90 % Strauchdeckung). Der Wert 5 % ist frei gewählt.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-ofl-gehoelz-linear",
+    "wert": {
+      "regel": "linear"
+    },
+    "belege": [
+      "ols-ackerbrache-pionierwald-baumdeckung"
+    ],
+    "begruendung": "Wo für einen Pfad keine gemessene Rate der Gehölzzunahme vorliegt, wächst die Deckung gleichmäßig bis zur Zieldeckung der nächsten Stufe (Pionierwald: 70,8 % Baumschicht; Gebüsch: Deckungsstufe geschlossen). Einfachste Form, die Zeitpunkt und Zielzustand der Belege trifft.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-ofl-brache-artenarm",
+    "wert": {
+      "jahre": 9
+    },
+    "einheit": "Jahre",
+    "belege": [
+      "wl-rand-brache-artenverlust"
+    ],
+    "begruendung": "Zeitpunkt, ab dem eine wüchsige Wiesenbrache als artenarme Staudenbrache (C6) gilt. Beobachtet ist ein Rückgang von 48 auf 22 Arten 9 Jahre nach Nutzungsaufgabe an einer Stelle; dass dies den Übergang zur Brache-Flächenart markiert, ist eine Spielannahme.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-ofl-brache-mager",
+    "wert": {
+      "von": 30,
+      "bis": 60
+    },
+    "einheit": "Jahre",
+    "belege": [
+      "olg-sukz-vorwald-jahre",
+      "olg-sukz-gehoelzfrei-montan"
+    ],
+    "begruendung": "Magere, nasse, streureiche und montane Brachen bleiben laut den Belegen über 30 Jahre oder dauerhaft fast gehölzfrei (andere Parzellen; Bergwiesenbrache mindestens 25 Jahre). Eine obere Grenze ist nicht belegt; das Spiel setzt den Vorwald zwischen 30 und 60 Jahren an.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-ofl-schlehe-mulchintervall",
+    "wert": {
+      "jahre": 1
+    },
+    "einheit": "Jahre",
+    "belege": [
+      "ols-mulchen-max-intervall-gehoelzfrei",
+      "ols-brennen-schlehe-wirkdauer"
+    ],
+    "begruendung": "Auf kalkreichen Magerrasen hält ein dreijähriges Mulchintervall die Schlehe nicht auf (Eintrag Hecken, Säume, Brachen: Schlehe dringt auch bei Brennen und Mulchen ein). Das Spiel verlangt dort jährlichen Schnitt; die genaue Grenze ist nicht belegt.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-ofl-hecke-durchwachsen",
+    "wert": {
+      "von": 15,
+      "bis": 25
+    },
+    "einheit": "Jahre",
+    "belege": [
+      "ols-hecke-stockhieb-intervall"
+    ],
+    "begruendung": "Ohne Stockhieb wächst eine Niederhecke zur Baumhecke durch. Belegt ist nur das Pflegeintervall von 8–15 Jahren; das Spiel lässt die Hecke nach Ablauf dieses Intervalls zuzüglich bis zu zehn Jahren durchwachsen.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-ofl-roehricht-gebuesch",
+    "wert": {
+      "von": 20,
+      "bis": 40
+    },
+    "einheit": "Jahre",
+    "belege": [
+      "gw-fe-brache-dauerstadium"
+    ],
+    "begruendung": "Röhrichte verbuschen nur mit Weiden in der Nähe; Hochstauden- und Röhrichtbrachen ohne Gehölzsamen blieben über 30 Jahre offen. Eine Zeitspanne für das Weidengebüsch fehlt; das Spiel setzt 20–40 Jahre an.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-ofl-gehoelz-samenquelle",
+    "wert": {
+      "m": 50
+    },
+    "einheit": "m",
+    "belege": [
+      "gw-fe-brache-dauerstadium",
+      "gw-fe-streuwiese-birkenbewaldung"
+    ],
+    "begruendung": "Abstand, bis zu dem Weiden, Birken oder Sträucher als Samenquelle für die Verbuschung nasser Brachen gelten. Die Belege nennen nur „in der Nähe“; 50 m ist eine Spielannahme.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-ofl-tuempel-bruchwald",
+    "wert": {
+      "von": 30,
+      "bis": 60
+    },
+    "einheit": "Jahre",
+    "belege": [
+      "gw-st-tuempel-verlandung-spiel"
+    ],
+    "begruendung": "Nach der Verlandung zu Röhricht folgt laut Gewässer-Überblick Weiden- oder Erlenbruch; eine Dauer ist nicht belegt. Das Spiel setzt 30–60 Jahre nach der Verlandung an und übergibt die Fläche dann an den Kern.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-ofl-tuempel-verlandung-verfahren",
+    "wert": {
+      "jahre": 10
+    },
+    "einheit": "Jahre",
+    "belege": [
+      "gw-st-tuempel-verlandung-spiel"
+    ],
+    "begruendung": "Zweite Lesart der Verlandungszeit von Tümpeln aus dem Verfahrenseintrag zur Tümpelpflege („in etwa 10 Jahren“, dort selbst Spielannahme). Nur wählbar über die Option tuempelVerlandung; Standard bleibt die Spanne 10–20 Jahre. Die Vereinheitlichung ist offen.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-ofl-teich-aufgabe",
+    "wert": {
+      "roehricht": {
+        "jahre": 5
+      },
+      "gehoelz": {
+        "jahre": 30
+      }
+    },
+    "einheit": "Jahre",
+    "belege": [
+      "gw-st-teich-verschlammung-spiel"
+    ],
+    "begruendung": "Ein aufgegebener Teich ist laut Eintrag Teiche nach wenigen Jahren nicht mehr nutzbar und verlandet zu Röhricht, später mit offenem Damm zu Gehölz. Zeiträume fehlen; 5 und 30 Jahre sind Spielannahmen.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-ofl-moor-degradation",
+    "wert": {
+      "jahre": 5
+    },
+    "einheit": "Jahre",
+    "belege": [
+      "gw-fe-hochmoor-hoehenverlust-entwaessert"
+    ],
+    "begruendung": "Jahre dauerhaft tiefen Wasserstands, nach denen ein offenes Moor als Degenerationsstadium (Pfeifengras, Zwergsträucher, Birke) gilt. Belegt sind Torfverluste, nicht der Zeitpunkt des Vegetationswechsels; 5 Jahre sind eine Spielannahme.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-ofl-beweidung-schwellen",
+    "wert": {
+      "unter_anteil": 0.5,
+      "ueber_anteil": 2
+    },
+    "einheit": "Anteil am Richtwert",
+    "belege": [
+      "wt-ab-besatz-magergruenland",
+      "wt-ab-besatz-maessig-extensiv",
+      "wt-ab-oer4-spanne"
+    ],
+    "begruendung": "Unterbeweidung, wenn der Besatz unter der Hälfte des Richtwerts der Weidegruppe liegt; Überbeweidung über dem Doppelten. Die Richtwerte sind belegt, die Grenzen ihrer Wirkung nicht. Die Spanne der Öko-Regelung 4 (0,3–1,4) wird nur als Förderhinweis geprüft.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-ofl-unterbeweidung",
+    "wert": {
+      "anteil": 0.5
+    },
+    "einheit": "Anteil eines Brachejahres",
+    "belege": [
+      "wt-ab-brache-gehoelz-rate"
+    ],
+    "begruendung": "Unterbeweidung bremst die Sukzession, hält sie aber nicht auf: Ein Jahr zählt als halbes Brachejahr, die Gehölzzunahme läuft mit halber Rate. Gemessen ist das nicht.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-ofl-weide-gehoelzrate",
+    "wert": {
+      "schaf": 0,
+      "mutterkuh": 0,
+      "bueffel": 0,
+      "esel": 0
+    },
+    "einheit": "Prozentpunkte/a",
+    "belege": [
+      "wt-ab-sim-ziege-gehoelz-rate",
+      "wt-ab-sim-pferd-gehoelz-rate"
+    ],
+    "begruendung": "Für Schafe, Mutterkühe, Wasserbüffel und Esel ist keine Rate der Gehölzdeckung belegt. Angemessene Beweidung hält die Deckung im Spiel gleich, drängt sie aber nicht zurück; Raten liegen nur für Ziegen und für Pferde- oder Rinder-Ganzjahresweide vor.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-ofl-wiederaufwuchs-linear",
+    "wert": {
+      "regel": "linear"
+    },
+    "belege": [
+      "zg-pfl-wiederaufwuchs-nach-entbuschung"
+    ],
+    "begruendung": "Ohne Nachpflege kehrt die vor dem Entbuschen vorhandene Gehölzdeckung gleichmäßig innerhalb von zehn Jahren zurück (belegt ist nur, dass entbuschte Flächen nach etwa zehn Jahren wieder durchsetzt sind).",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-ofl-nachpflege",
+    "wert": {
+      "schnitte_je_jahr": 2
+    },
+    "belege": [
+      "olg-pflege-rueckfuehrung-gebuesch",
+      "gw-fe-regeneration-mahd"
+    ],
+    "begruendung": "Nachpflege nach Entbuschen oder Roden und Rückführung von Feuchtwiesenbrachen zählen nur in Jahren mit mindestens zwei Schnitten; die Belege nennen zweimaliges Mulchen bzw. zweimalige Mahd je Jahr.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-ofl-schnittsperre",
+    "wert": {
+      "von": 3,
+      "bis": 9
+    },
+    "einheit": "Monat",
+    "belege": [
+      "gw-fe-roehrichtschnitt-sperrzeit"
+    ],
+    "begruendung": "Außerhalb des Waldes dürfen Gehölze und Röhricht vom 1. März bis 30. September nicht zurückgeschnitten oder gerodet werden (allgemeiner Artenschutz, im Röhricht-Eintrag als 7 Monate belegt). Als Monatsspanne geführt, damit Maßnahmen mit Monatsangabe geprüft werden können.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-zeiger-verschwinden",
+    "wert": {
+      "kurz": 3,
+      "mittel": 9,
+      "lang": 15,
+      "lage": 0.5
+    },
+    "einheit": "Jahre",
+    "belege": [
+      "zg-amph-glattnatter-erloschen",
+      "zg-ins-dunkler-wab-brache-erloeschen"
+    ],
+    "begruendung": "Jahre mit Eignung 0, bis eine Art ohne belegten Wert verschwindet, nach Lebensdauer: kurz 3, mittel 9, lang 15 (Zeigerarten-Eintrag: Spielannahme 3–15 Jahre je nach Lebensdauer). „lage“ ist die Stelle in Spannen von Spielannahmen (Mitte).",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-zeiger-besiedlung-p",
+    "wert": {
+      "von": 0.05,
+      "bis": 0.5,
+      "lage": 0.5
+    },
+    "einheit": "je Jahr",
+    "belege": [
+      "zg-amph-gelbbauchunke-besiedlung-spiel",
+      "zg-amph-kammmolch-erstbesiedlung-spiel"
+    ],
+    "begruendung": "Besiedlungswahrscheinlichkeit je Jahr für Arten ohne eigenen Wert; die Gruppeneinträge nennen 0,05–0,5 als Spielannahmen. Das Modul nimmt die Mitte der Spanne; sie wird mit der Eignung E multipliziert.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-zeiger-verfall-ab",
+    "wert": {
+      "jahre": 3
+    },
+    "einheit": "Jahre Brache",
+    "belege": [
+      "zg-ins-heller-wab-brache-rueckgang",
+      "olm-teck-brache-schlehe-alter"
+    ],
+    "begruendung": "Ab drei Brachejahren erwartet das Spiel Verfallszeiger (Land-Reitgras, Brennnessel, Fiederzwenke) und schließt kurzlebige Arten offener Rasen aus (Herbstenziane, Küchenschelle, Kleiner Heidegrashüpfer). Belegt sind nur artspezifische Fristen (Heller Wiesenknopf-Ameisenbläuling: Rückgang nach 2 Jahren).",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-zeiger-orchideen",
+    "wert": {
+      "gehoelz_max": 50,
+      "verschwinden_jahre": 10
+    },
+    "belege": [
+      "zg-pfl-mahd-intervall-orchideen"
+    ],
+    "begruendung": "Orchideen der Kalkrasen fehlen bei Gehölzdeckung über 50 % und verschwinden nach etwa zehn Jahren ohne Pflege (Zeigerarten-Eintrag, Rechenmodell). Die Deckungsgrenze ist eine Spielannahme, die zehn Jahre stehen im Eintrag ohne eigene Kennzahl.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-zeiger-feldlerche-flaeche",
+    "wert": {
+      "ha": 5
+    },
+    "belege": [
+      "zg-vog-feldlerche-abstand-kulisse"
+    ],
+    "begruendung": "Mindestgröße einer offenen Fläche für die Feldlerche im Spiel. Belegt sind Abstände zur Kulisse, keine Flächengröße; 5 ha sind eine Spielannahme, die bei kleinerer Fläche nur Stufe C ergibt.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-zeiger-b-c-grenze",
+    "wert": {
+      "eignung_c": 0.5
+    },
+    "belege": [
+      "zg-ins-dunkler-wab-mahd-sperrzeit-anteil-a"
+    ],
+    "begruendung": "Erfüllt eine Fläche ein Kriterium nur auf Stufe C, gilt die Eignung 0,5. Die FFH-Bewertungsschemata beschreiben Erhaltungsgrade, nicht das Fehlen einer Art; die B/C-Grenze als Schwelle ist eine Ableitung des Zeigerarten-Eintrags.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-zeiger-groppe-absturz",
+    "wert": {
+      "von": 5,
+      "bis": 15
+    },
+    "einheit": "Jahre",
+    "belege": [
+      "zg-fis-groppe-absturz"
+    ],
+    "begruendung": "Jahre, bis Westgroppe und Bachneunauge oberhalb eines neuen Absturzes ab 20 cm verschwinden. Belegt ist die Sperrwirkung, nicht die Dauer; das Spiel nimmt 5–15 Jahre an (Mitte).",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-einheit-km",
+    "wert": {
+      "m": 1000
+    },
+    "einheit": "m je km",
+    "begruendung": "Umrechnung von Kilometern in Meter für Ausbreitungsdistanzen, die in der Wissensbasis in km stehen. Reine Einheitenkonstante, keine Modellannahme.",
+    "status": "konstante"
   }
 ]

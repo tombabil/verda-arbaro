@@ -13,9 +13,19 @@ export {
 export { schritt, simuliere, verjuengungInsGleichgewicht, ansamungsrate, verjuengungReferenzAesung } from './schritt.js';
 export { wendeAbgaengeAn, markiereSchaele } from './kopplung.js';
 export { HOEHENKLASSEN, verjuengungSumme, belegung } from './verjuengung.js';
-export { hoehenFaktor, dichtegrenze, ungenutzt } from './schritt.js';
+export { hoehenFaktor, dichtegrenze, ungenutzt, dichtefaktor, konkurrenzBestockt } from './schritt.js';
 export {
   zielstaerkennutzung, hochdurchforstung, niederdurchforstung, plenterhieb, kahlhieb, schirmhieb, waehleZBaeume,
-  entnahmeSumme,
+  entnahmeSumme, entnehme,
 } from './eingriffe.js';
+export {
+  mastArten, mastAbstand, mastBezugsabstand, mastWahrscheinlichkeit, mastAnteil, zieheMast, mastAnsamungsfaktoren,
+} from './mast.js';
+export { pflanze, saeen, kulturRate, wendeVerjuengungsausfallAn, gassenanteil } from './kultur.js';
+export { befahrungsanteil, legeRueckegassenAn, setzeErschliessung, pruefeErschliessung } from './erschliessung.js';
+export {
+  ausschlagfaehigkeit, setzeAusschlag, niederwaldhieb, mittelwaldhieb, kreisTeil, femelTeil, saumTeil, teilflaechenanteil,
+  teileBestand, pruefeHiebsflaeche,
+} from './betriebsformen.js';
+export { parameter as kernParameter, annahme as kernAnnahme, HERKUNFT as KERN_HERKUNFT } from './zahlen.js';
 export { ausErtragstafel, ausVerteilung, plenterKlassen, setzeHoehen } from './erzeuger.js';

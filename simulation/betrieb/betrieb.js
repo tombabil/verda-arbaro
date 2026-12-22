@@ -134,15 +134,13 @@ function hiebeFuer(B, liste, { verfahren = null, schadholz = false } = {}) {
   return out;
 }
 
-/** Pflanzt in die Verjüngungsschicht des Kerns (sa-pflanzung-hoehenklasse). */
+/**
+ * Pflanzt über den Kern (K.pflanze) in die Verjüngungsschicht (sa-pflanzung-hoehenklasse). Seit 22.12.2026 legt der
+ * Kern dabei eine Kultur an: in den ersten vier Vegetationsperioden gelten die Anwuchsausfälle der Versuchspflanzung
+ * (Kern, sa-kultur-anwuchs). Die Stückzahl ist absolut, also schon um eine Feinerschließung gekürzt.
+ */
 function pflanze(bestand, baumart, stueck) {
-  const k = annahme('sa-pflanzung-hoehenklasse');
-  const kl = bestand.verjuengung[baumart]?.[k];
-  if (!kl) throw new Error(`Betrieb: keine Verjüngungsklasse für ${baumart}`);
-  const n = stueck / bestand.flaeche;
-  const neu = kl.n + n;
-  kl.alter = neu > 0 ? (kl.n * kl.alter) / neu : 0;
-  kl.n = neu;
+  K.pflanze(bestand, { art: baumart, stueck, hoehenklasse: annahme('sa-pflanzung-hoehenklasse') });
 }
 
 /** Stückzahl einer Pflanzung: stueck, oder stueckJeHa (Zahl oder { kennung }) × bepflanzte Fläche. */

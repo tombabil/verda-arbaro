@@ -215,3 +215,91 @@ Unterhang-Faktoren (Ebene, ohne Neigung) sind unverändert: Buche 1,0072, Fichte
 Eiche 1,0156, Lärche 1,0187, Edellaubholz (ALH/ALN) 1,0710. Die Grenze würde erst bei einem Tallagenwert über 1,188
 greifen (vorher 1,21). Die Ergebnisse in den Abschnitten 1–4 gelten weiter. Andere vom Modul gelesene Kennzahlen wurden
 durch die Gegenprüfung nicht verändert.
+
+## 10. Flächenarten neben dem Wald, Kaltluftsee-Regel, offene Punkte (2026-12-22)
+
+**Neu.** `flaechenarten-daten.js` (Katalog, Pfade, Pflege, Zeigerarten, Streitpunkte; nur Kennungen),
+`flaechenarten.js` (Jahresschritt und Abfragen), `kaltluftsee.js` (wahlweise Geländeregel), Prüfungen
+`test/flaechenarten.test.js` (20) und `test/kaltluftsee.test.js` (3). Gelesene Kennzahldateien zusätzlich:
+offenland, offenland-gruenland, -magerrasen, -gehoelze-saeume, -fels, gewaesser-still, -feucht, -fliess,
+wasser-landschaft, weidetiere-arten-besatz, verbiss-verjuengung und die fünf Dateien zeigerarten-*.
+Die Standardrechnung des Geländemoduls (Abschnitte 1–9) ist unverändert.
+
+**Umfang.** 94 Flächenarten (38 Offenland, 15 Quellen/Fließgewässer, 22 Stillgewässer, 19 Feucht- und Moorflächen);
+15 Sukzessionspfade mit 25 Übergängen und 4 Zwischenereignissen, 3 Rückwege durch Pflege, 18 Pflegeverfahren,
+7 Weidetierarten, 57 Zeigerarten mit 84 Kriterien aus Kennzahlen und 7 aus Spielannahmen, 10 Streitpunkte.
+44 Flächenarten haben einen Pfad; die übrigen bleiben, solange nichts eingreift, weil für sie keine Zeitspanne belegt
+ist (z. B. Schutthalden, Altwasser, Feuchtgebüsch → Bruchwald).
+
+**Prüfung gegen die Belege** (Lage in der Spanne 0,5, wenn nicht anders genannt):
+
+| Pfad | Ergebnis im Modell | Beleg |
+|---|---|---|
+| Wüchsige Grünlandbrache | C6 nach 9 J., Vorwald nach 20–31 J. (Lage 0 / 0,5 / 0,99) | `olg-sukz-vorwald-jahre` 20–31 |
+| Magere Brache, Bergwiese | Vorwald frühestens nach 30 J. bzw. nicht vor 25 J. | `olg-sukz-gehoelzfrei-montan`, `sa-ofl-brache-mager` |
+| Kalkmagerrasen, mittelgründig | geschlossenes Gebüsch (C4) nach 30 J. | Teck 30–40 J. (`olm-teck-gebuesch-alter`); Rate `wt-ab-brache-gehoelz-rate` |
+| Wellenkalk, flachgründig | Deckung 3 % → 13 % in 36 J., Kiefernwald nach 56 J. | `olm-leutra-gehoelz-*`, `olm-leutra-kiefernwald-prognose` (Schätzung) |
+| Ackerbrache | C6 nach 2 J., C4 nach 12 J., Pionierwald nach 17 J. | `ols-ackerbrache-*` |
+| Feuchtwiese | Hochstaudenbrache nach 6 J.; Gebüsch nach 30 J. nur mit Samenquelle | `gw-fe-brache-*` |
+| Tümpel | Röhricht nach 10–20 J. (Standard) bzw. 10 J. (Option) | `gw-st-tuempel-verlandung-spiel` (Schätzung) |
+| Hochmoor entwässert | Degenerationsstadium nach 5 J.; nach Grabenverschluss zurück nach 5–8 J. | `sa-ofl-moor-degradation`, `gw-fe-wiederbesiedlung-torfmoosdecke` (Schätzung) |
+
+**Streitpunkte, nicht entschieden.** Tümpel-Verlandung (Spanne als Standard, Verfahrenslesart als Option
+`tuempelVerlandung`); Gelbbauchunke (der Zeigerarten-Eintrag wählt den strengeren Wert ≥ 8 Wochen, die Lesart 4 Wochen ist
+Option `gelbbauchunkeWasserdauer`); Mahdtermin (kein allgemeiner Spätmahdtermin, jede Art prüft ihren eigenen; „ab Mitte
+Juli“ ergibt für den Wachtelkönig E = 0); Ziegen gegen Küchenschelle, Groppe gegen Krebssperre, Uhu und Wanderfalke
+(Ausschluss am selben Felsen gehört in die Spielsteuerung), Große Moosjungfer, Schutzstatus Goldener Scheckenfalter,
+B/C-Grenze als Ableitung, 37 oder 38 Offenland-Flächenarten (der Überblick nennt 37, seine Tabellen führen 38).
+
+**Bewusst nicht umgesetzt.** Kostenrechnung (nur Kennungen); Verbuschung von Schutthalden, Altwasser-Verlandung,
+Feuchtgebüsch → Bruchwald (keine Zeitspanne); Übergang Gebüsch → Wald auf mittelgründigen Magerrasen (keine Zeitspanne);
+Intensivierung durch Düngung als Übergang (nur Merkmal für Zeigerarten); Verbiss als Bremse der Verbuschung;
+Schnittzeiten im Wald; eine räumliche Ausbreitung zwischen Zellen (der Aufrufer liefert Abstände). Helm-Azurjungfer und
+Wiesenknopf-Ameisenbläulinge prüfen den Wert der Stufe A, weil die B/C-Grenze nur im Text steht.
+
+**Kaltluftsee-Regel.** Wahlweise Zusatzfunktion mit den belegten Grenzen (30°, Perzentil 0,5). Talgrund einer flachen
+Rinne wird erkannt, Kegelspitze und Hänge über 30° nicht (Prüfungen). Gegen Thüringer Frostbeobachtungen ungeprüft; die
+Talachsen-Korrektur der Quelle (von Auge beurteilt) fehlt. `kaltluftlage` und `sa-kaltluft` sind unverändert.
+
+**Offene Punkte aus dem Relief-Eintrag.**
+- *Hochfläche (`sa-bonitaet-hochflaeche`):* Kein neuer Beleg für eine Erkennung aus dem Höhenmodell. Die Abweichung
+  vom Mittel (`sr-tpi-anteil-mittelhang-heterogen`) war in Belgien besser, für Mittelgebirge ist sie ungeprüft. Schalter
+  bleibt aus; keine Änderung.
+- *Unterhang-Zuschlag höchstens 1,09:* erledigt (Abschnitt 9); der Code liest die Grenze aus der Kennzahl.
+- *Traubeneiche, Tanne, Fichte (Konkavität):* neue Relief-Kennzahlen liegen in Oberhöhen und anderen Bezügen vor;
+  zusätzlich zum Thüringer Glied würden sie die Lage doppelt zählen. Nicht in `bonitaetFaktor` übernommen.
+- Weiter offen: zweiter Spätfrostwert 4,3 K, Schwellen nach Weiss nur in der Anmerkung, Hauptwindrichtung,
+  Ost-/Westwert der Wärmebelastung (+9 %).
+
+**Neue Spielannahmen** (Begründungen in `annahmen.json`):
+
+| Kennung | Wert | Status |
+|---|---|---|
+| `sa-kaltluftsee-regel` | {radius_m: 375} | spielannahme |
+| `sa-ofl-streuung` | {verteilung: gleich} | spielannahme |
+| `sa-ofl-deckungsstufen` | {verbuscht: 5, entbuschbar: 40, geschlossen: 70} | spielannahme |
+| `sa-ofl-gehoelz-linear` | {regel: linear} | spielannahme |
+| `sa-ofl-brache-artenarm` | {jahre: 9} | spielannahme |
+| `sa-ofl-brache-mager` | {von: 30, bis: 60} | spielannahme |
+| `sa-ofl-schlehe-mulchintervall` | {jahre: 1} | spielannahme |
+| `sa-ofl-hecke-durchwachsen` | {von: 15, bis: 25} | spielannahme |
+| `sa-ofl-roehricht-gebuesch` | {von: 20, bis: 40} | spielannahme |
+| `sa-ofl-gehoelz-samenquelle` | {m: 50} | spielannahme |
+| `sa-ofl-tuempel-bruchwald` | {von: 30, bis: 60} | spielannahme |
+| `sa-ofl-tuempel-verlandung-verfahren` | {jahre: 10} | spielannahme |
+| `sa-ofl-teich-aufgabe` | {roehricht: {jahre: 5}, gehoelz: {jahre: 30}} | spielannahme |
+| `sa-ofl-moor-degradation` | {jahre: 5} | spielannahme |
+| `sa-ofl-beweidung-schwellen` | {unter_anteil: 0.5, ueber_anteil: 2} | spielannahme |
+| `sa-ofl-unterbeweidung` | {anteil: 0.5} | spielannahme |
+| `sa-ofl-weide-gehoelzrate` | {schaf: 0, mutterkuh: 0, bueffel: 0, esel: 0} | spielannahme |
+| `sa-ofl-wiederaufwuchs-linear` | {regel: linear} | spielannahme |
+| `sa-ofl-nachpflege` | {schnitte_je_jahr: 2} | spielannahme |
+| `sa-ofl-schnittsperre` | {von: 3, bis: 9} | spielannahme |
+| `sa-zeiger-verschwinden` | {kurz: 3, mittel: 9, lang: 15, lage: 0.5} | spielannahme |
+| `sa-zeiger-besiedlung-p` | {von: 0.05, bis: 0.5, lage: 0.5} | spielannahme |
+| `sa-zeiger-verfall-ab` | {jahre: 3} | spielannahme |
+| `sa-zeiger-orchideen` | {gehoelz_max: 50, verschwinden_jahre: 10} | spielannahme |
+| `sa-zeiger-feldlerche-flaeche` | {ha: 5} | spielannahme |
+| `sa-zeiger-b-c-grenze` | {eignung_c: 0.5} | spielannahme |
+| `sa-zeiger-groppe-absturz` | {von: 5, bis: 15} | spielannahme |
+| `sa-einheit-km` | {m: 1000} | konstante |

@@ -107,5 +107,108 @@
     "regel": "Der Dürre-Zuwachsfaktor des Ereignismoduls wird nur an Bestände mit dem Zuwachsniveau 2002–2012 weitergegeben; bei 2012–2022 entfällt er (sonst doppelte Minderung).",
     "begruendung": "Bedingung aus simulation/ereignisse/README.md (Zuwachsfaktor); der Kern lehnt die Kombination ab.",
     "status": "spielannahme"
+  },
+  {
+    "id": "sa-kalender-hoehenstufen",
+    "wert": {
+      "kern": {
+        "planar_kollin": "becken",
+        "submontan": "huegelland",
+        "montan": "kammlage"
+      },
+      "hoehengrenzen_m": [
+        300,
+        600
+      ]
+    },
+    "regel": "Der Arbeitskalender ordnet die Höhenstufen des Kerns den drei Stufen der Kalendertabelle zu: planar-kollin → Becken, submontan → Hügelland, montan → Kammlage. Wird eine Höhe in m ü. NN übergeben, gilt: unter 300 m Becken, 300–600 m Hügelland, darüber Kammlage.",
+    "begruendung": "Die Kalendertabelle (jahreslauf-kalender.json) unterscheidet Becken, Hügelland und Kammlage mit den Grenzen 300 und 600 m; diese Grenzen sind eine Spielfestlegung des Eintrags betrieb/jahreslauf-arbeiten-und-fristen.md (Abschnitt Höhenstufen und Stationen), keine Kennzahl. Die Höhenstufen des Kerns folgen der PNV Thüringens (pnv-stufe-collin-obergrenze 200–250 m, pnv-stufe-submontan 200–500 m, pnv-stufe-montan 400–750 m). Die Bereiche decken sich nur ungefähr (submontan reicht tiefer als das Hügelland, die Kammlage beginnt mitten in der montanen Stufe); die Zuordnung nach der Reihenfolge ist die einfachste ohne zusätzliche Zahl.",
+    "ersetzen_durch": "Kalenderwerte je Höhenstufe des Kerns oder Phänologie mit Höhenzuschlag je 100 m (Eintrag Jahreslauf, Bedeutung für die Simulation).",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-kalender-normaljahr",
+    "regel": "Ein Tag im Jahr ohne Jahresangabe zählt im Normaljahr (365 Tage, 1. März = Tag 60). Mit Jahresangabe rechnet der Kalender gregorianisch mit Schaltjahren; Fenster werden über Monat und Tag (MM-TT) verglichen, nicht über die Tagesnummer.",
+    "begruendung": "Die Spalte spanne der Kalendertabelle zählt die Tage so (frueh 03-01 = 60, auch beim Bezugsjahr 2020); die Prüfhilfe pruefeKalendertabelle bestätigt das für alle 112 Zeilen. Der Vergleich über MM-TT hält die Fenster in Schaltjahren an ihren Kalendertagen.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-kalender-monatsende",
+    "regel": "Ein Fenster, das am 28. Februar endet, schließt in Schaltjahren den 29. Februar ein.",
+    "begruendung": "Die Zeilen mit Ende 28.02. stehen für „bis Ende Februar“ (Hecken auf den Stock: Oktober–Februar, Ergänzung zum Schnittverbot ab 1. März nach § 39 Abs. 5 BNatSchG).",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-kalender-phasen",
+    "wert": {
+      "winter": {
+        "von": "12-01",
+        "bis": "02-28"
+      },
+      "fruehjahr": {
+        "von": "03-01",
+        "bis": "05-31"
+      },
+      "sommer": {
+        "von": "06-01",
+        "bis": "08-31"
+      },
+      "herbst": {
+        "von": "09-01",
+        "bis": "11-30"
+      }
+    },
+    "regel": "Für die Prüfung eines Jahresplans gegen den Kalender und für die Tagesschnittstelle stehen die Phasen des Jahresschritts (sa-jahreszeiten) für diese Kalenderfenster; der Winter des Betriebsjahrs J beginnt am 1. Dezember J−1.",
+    "begruendung": "Meteorologische Jahreszeiten; die Wissensbasis legt keine Grenzen der Spielphasen fest. Die Fenster wirken nur in pruefePlan (Hinweise) und phaseAm/tageDerPhase, nicht in jahr().",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-kalender-wind-alle-arbeit",
+    "wert": "tw-as-wind-asr-stufe-2-bft",
+    "regel": "Ab Böen der unteren Grenze dieser Kennzahl (8 Bft) ruht alle Waldarbeit.",
+    "begruendung": "Vorschlag des Eintrags verfahren/arbeitswetter-befahrbarkeit-pflanzwetter.md (Bedeutung für die Simulation, als Schätzung gekennzeichnet). Die Windstufe II der Arbeitsstättenregel (herabfallende Baumteile, Äste brechen) gilt ausdrücklich nicht im Wald und dient nur als Vergleichsmaßstab; eine forstliche Windschwelle ist nicht belegt.",
+    "ersetzen_durch": "Forstliche Windschwelle oder Windgrenzen der Maschinenhersteller.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-kalender-pflanzen-nass",
+    "wert": "tw-bef-saugspannung-gesaettigt",
+    "regel": "Auf bindigen Böden (Lehm/Schluff, Ton) gilt ein Tag mit Saugspannung unter dieser Kennzahl (6 cbar, wassergesättigt) als zu nass zum Pflanzen.",
+    "begruendung": "Die Wissensbasis nennt „nicht verschmiert nass auf bindigen Böden“ (lwf-1998-merkblatt-04-wurzeln) ohne Zahl; die Sättigungsgrenze der Befahrbarkeit ist die einzige vorhandene Schwelle für „nass“ (selbst Schätzung, Richtwert aus dem Landbau).",
+    "ersetzen_durch": "Feuchtegrenze für die Pflanzung auf bindigen Böden.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-kalender-leistung-interpolation",
+    "regel": "Harvester- und Tragschlepperleistung (Fm je Maschinenarbeitsstunde) zwischen den Stückvolumen der Leistungstafel (0,13–1,2 Fm) log-log interpoliert; außerhalb gilt der Randwert mit Hinweis.",
+    "begruendung": "Wie die Erntekosten im Wirtschaftsmodul (log-log zwischen denselben Stützstellen); die Tafel lwf-2012-vollmechanisierte-nadelholzernte nennt nur fünf Stufen.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-kalender-verjuengungsnutzung",
+    "wert": {
+      "verjuengungsnutzung": [
+        "schirmhieb",
+        "kahlhieb"
+      ],
+      "freistellung": [
+        "kahlhieb"
+      ]
+    },
+    "regel": "Bei der Planprüfung gelten diese Eingriffsregeln des Kerns als Verjüngungsnutzung (Natura-2000-Vorgabe Spechte) bzw. als Freistellung (Freistellverbot an Horsten).",
+    "begruendung": "Schirm- und Kahlhieb leiten die Verjüngung ein; nur der Kahlhieb stellt flächig frei. Die Wissensbasis ordnet die Regeln nicht zu; Zielstärkennutzung und Plenterhieb sind nicht einbezogen.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-kalender-natur-als-hinweis",
+    "regel": "Naturzeilen der Kalendertabelle (Schneedecke, letzter Frost, Schwärmbeginn, Amphibienwanderung) erzeugen nur Hinweise, keine Sperren, solange kein Tageswetter simuliert wird.",
+    "begruendung": "Ihre Spannen reichen vom frühesten bis spätesten Termin der Extremjahre 1991–2020; laut Eintrag (Bedeutung für die Simulation) sollen sie aus dem Tageswetter ausgelöst werden und sonst als Plausibilitätsgrenze oder Würfelbereich dienen. Eine Sperre über die ganze Spanne wäre zu streng.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-kalender-schwaermbeginn-frueh",
+    "regel": "Das Fenster der Borkenkäfer-Kontrolle beginnt am frühesten Schwärmbeginn der Höhenstufe (kal-buchdrucker-schwaermbeginn-*), nicht am Datum der Arbeitszeile.",
+    "begruendung": "Die Arbeitszeile kal-arbeit-kaeferkontrolle nennt als Auslöser „ab Schwärmbeginn je Höhenstufe“; ihr Beginn 12.04. ist der früheste Schwärmbeginn im Becken. Ohne Tageswetter ist der früheste Termin die vorsichtige Wahl.",
+    "status": "spielannahme"
   }
 ]

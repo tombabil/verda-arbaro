@@ -19,4 +19,9 @@ export {
   ernteTechnik, ernteSchwellen, ARTEN, ERNTEKLASSEN,
 } from './faktoren.js';
 export { berechneGelaende, standortfaktoren, standortAnZelle, bestandWerte } from './gelaende.js';
+export { kaltluftseeRegel } from './kaltluftsee.js';
+export {
+  neuerZustand, jahrNichtwald, drohenderUebergang, zeigerEignung, zeigerErwartet, zeigerGefaehrdet, zeigerJahr, ausbreitung_m,
+  flaechenart, fehlendeKennungen, FLAECHENARTEN, PFADE, RUECKWEGE, PFLEGEVERFAHREN, WEIDETIERE, ZIELBESATZ, ZEIGERARTEN, STREITPUNKTE, KERN,
+} from './flaechenarten.js';
 export { wert, spanne, annahme, herkunft, hat, PROTOKOLL, ANNAHMEN, KENNZAHLENDATEIEN, FehlendeZahl } from './zahlen.js';

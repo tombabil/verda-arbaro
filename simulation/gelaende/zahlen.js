@@ -10,12 +10,45 @@
 import standortRelief from '../../wissen/zahlen/standort-relief.json' with { type: 'json' };
 import reliefStoerungen from '../../wissen/zahlen/relief-stoerungen.json' with { type: 'json' };
 import verfahrenErnte from '../../wissen/zahlen/verfahren-ernte.json' with { type: 'json' };
+// Flächenarten neben dem Wald (flaechenarten.js)
+import kzOffenland from '../../wissen/zahlen/offenland.json' with { type: 'json' };
+import kzOffenlandGruenland from '../../wissen/zahlen/offenland-gruenland.json' with { type: 'json' };
+import kzOffenlandMagerrasen from '../../wissen/zahlen/offenland-magerrasen.json' with { type: 'json' };
+import kzOffenlandGehoelzeSaeume from '../../wissen/zahlen/offenland-gehoelze-saeume.json' with { type: 'json' };
+import kzOffenlandFels from '../../wissen/zahlen/offenland-fels.json' with { type: 'json' };
+import kzGewaesserStill from '../../wissen/zahlen/gewaesser-still.json' with { type: 'json' };
+import kzGewaesserFeucht from '../../wissen/zahlen/gewaesser-feucht.json' with { type: 'json' };
+import kzGewaesserFliess from '../../wissen/zahlen/gewaesser-fliess.json' with { type: 'json' };
+import kzWasserLandschaft from '../../wissen/zahlen/wasser-landschaft.json' with { type: 'json' };
+import kzWeidetiereArtenBesatz from '../../wissen/zahlen/weidetiere-arten-besatz.json' with { type: 'json' };
+import kzVerbissVerjuengung from '../../wissen/zahlen/verbiss-verjuengung.json' with { type: 'json' };
+import kzZeigerartenAmphibienReptilien from '../../wissen/zahlen/zeigerarten-amphibien-reptilien.json' with { type: 'json' };
+import kzZeigerartenInsekten from '../../wissen/zahlen/zeigerarten-insekten.json' with { type: 'json' };
+import kzZeigerartenVoegel from '../../wissen/zahlen/zeigerarten-voegel.json' with { type: 'json' };
+import kzZeigerartenFledermaeuseFische from '../../wissen/zahlen/zeigerarten-fledermaeuse-fische.json' with { type: 'json' };
+import kzZeigerartenPflanzen from '../../wissen/zahlen/zeigerarten-pflanzen.json' with { type: 'json' };
 import annahmenDatei from './annahmen.json' with { type: 'json' };
 
 export const KENNZAHLENDATEIEN = {
   'standort-relief.json': standortRelief,
   'relief-stoerungen.json': reliefStoerungen,
   'verfahren-ernte.json': verfahrenErnte,
+  'offenland.json': kzOffenland,
+  'offenland-gruenland.json': kzOffenlandGruenland,
+  'offenland-magerrasen.json': kzOffenlandMagerrasen,
+  'offenland-gehoelze-saeume.json': kzOffenlandGehoelzeSaeume,
+  'offenland-fels.json': kzOffenlandFels,
+  'gewaesser-still.json': kzGewaesserStill,
+  'gewaesser-feucht.json': kzGewaesserFeucht,
+  'gewaesser-fliess.json': kzGewaesserFliess,
+  'wasser-landschaft.json': kzWasserLandschaft,
+  'weidetiere-arten-besatz.json': kzWeidetiereArtenBesatz,
+  'verbiss-verjuengung.json': kzVerbissVerjuengung,
+  'zeigerarten-amphibien-reptilien.json': kzZeigerartenAmphibienReptilien,
+  'zeigerarten-insekten.json': kzZeigerartenInsekten,
+  'zeigerarten-voegel.json': kzZeigerartenVoegel,
+  'zeigerarten-fledermaeuse-fische.json': kzZeigerartenFledermaeuseFische,
+  'zeigerarten-pflanzen.json': kzZeigerartenPflanzen,
 };
 
 export const ANNAHMEN = annahmenDatei;

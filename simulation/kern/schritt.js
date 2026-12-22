@@ -7,6 +7,12 @@
 //   optionen.wild           Wildfaktoren je Art und Höhenklasse für die Verjüngung (simulation/wild/KOPPLUNG.md)
 //   optionen.zuwachsfaktor  Faktor je Art auf den Grundflächenzuwachs (Dürre, simulation/ereignisse);
 //                           nur beim Zuwachsniveau 2002–2012 zulässig, sonst Fehler (keine Doppelzählung)
+//   optionen.mast           Mast des Vorjahrs je Art ({ buche: bool, eiche: bool }, mast.js → zieheMast); mit Angabe
+//                           kommt die Ansamung von Buche und Eiche nur aus Mastjahren (sa-mast-ansamung)
+// Bestandeseigenschaften (ohne sie rechnet der Schritt wie zuvor):
+//   bestand.erschliessung   Rückegassen (erschliessung.js): Konkurrenz und Licht je ha bestockter Fläche, Ansamung
+//                           nur auf der bestockbaren Fläche (sa-erschliessung-flaeche)
+//   bestand.kulturen        Pflanzungen und Saaten (kultur.js): belegte Anwuchsraten statt Lichtsterblichkeit
 
 import { KOEFFIZIENTEN as K, ARTEN, gmax, totholzK, hoechstalter } from './arten.js';
 import {
@@ -14,11 +20,31 @@ import {
   volumen, kreisflaeche, bodenlicht, bonitaetVon, DERBHOLZSCHWELLE_CM,
 } from './modell.js';
 import { oberhoehe, seitenlaenge, pflanzeBaum } from './bestand.js';
-import { verjuengungsJahr, ansamungsanteile, verjuengungGleichgewicht, ansamungsrate } from './verjuengung.js';
+import { verjuengungsJahr, ansamungsanteile, verjuengungGleichgewicht, ansamungsrate, sterberate } from './verjuengung.js';
+import { mastAnsamungsfaktoren } from './mast.js';
+import { kulturMischung, kulturenFortschreiben, gassenanteil } from './kultur.js';
 
 export { ansamungsrate, verjuengungReferenzAesung } from './verjuengung.js';
 
 const EINZELBAUM = 1 + 1e-9;
+
+/**
+ * Dichtefaktor der Feinerschließung: 1/(1 − a) mit dem Gassenanteil a (sa-erschliessung-flaeche); 1 ohne Gassen.
+ */
+export function dichtefaktor(bestand) {
+  const a = gassenanteil(bestand);
+  return a > 0 ? 1 / (1 - a) : 1;
+}
+
+/** Konkurrenzgrößen je ha bestockter Fläche: G, N und BAL mal dem Dichtefaktor f (f = 1: unverändert). */
+export function konkurrenzBestockt(baeume, f = 1) {
+  const k = konkurrenz(baeume);
+  if (f === 1) return k;
+  k.G *= f;
+  k.N *= f;
+  for (const [id, v] of k.bal) k.bal.set(id, v * f);
+  return k;
+}
 
 /** Maximale Grundfläche (m²/ha) des Bestands: grundflächengewichtetes Mittel von gmax je Art bei der Oberhöhe. */
 export function dichtegrenze(kon, ho) {
@@ -79,7 +105,8 @@ export function schritt(bestand, jahr, zufall, optionen = {}) {
   if (zf && st.zuwachsniveau !== '2002-2012') {
     throw new Error('schritt: zuwachsfaktor (Dürre) nur mit dem Zuwachsniveau 2002–2012; das Niveau 2012–2022 enthält die Trockenjahre schon');
   }
-  const kon = konkurrenz(bestand.baeume);
+  const fD = dichtefaktor(bestand);
+  const kon = konkurrenzBestockt(bestand.baeume, fD);
   kon.gmax = dichtegrenze(kon, oberhoehe(bestand.baeume));
   kon.ungenutzt = ungenutzt(bestand, jahr);
 
@@ -96,7 +123,7 @@ export function schritt(bestand, jahr, zufall, optionen = {}) {
   }
   // Höhe: jeder Baum folgt der Verschiebung der Höhenkurve zwischen Jahresanfang (alter BHD, alte
   // Bestandeswerte G, Dq) und Jahresende (neuer BHD, neue Bestandeswerte).
-  const kon1 = konkurrenz(bestand.baeume.map((b) => ({ ...b, bhd: vorher.get(b.id).d1 })));
+  const kon1 = konkurrenzBestockt(bestand.baeume.map((b) => ({ ...b, bhd: vorher.get(b.id).d1 })), fD);
   // Höhenkurven je Art und Bonität für dieses Jahr vorbereitet (Jahresanfang und Jahresende).
   const kurven = new Map();
   const kurve = (art, ctx) => {
@@ -145,7 +172,7 @@ export function schritt(bestand, jahr, zufall, optionen = {}) {
   // Dichteobergrenze als Sicherung: über sicherung_faktor · G_max (Stand 3; ohne Stand 3 über G_max) sterben die
   // schwächsten Bäume. Bis dahin wirkt das stetige Dichtesterben in sterbewahrscheinlichkeit.
   const ho = oberhoehe(bestand.baeume);
-  const kon2 = konkurrenz(bestand.baeume);
+  const kon2 = konkurrenzBestockt(bestand.baeume, fD);
   const gGrenze = dichtegrenze(kon2, ho) * (K.mortalitaet.dichtesterben?.sicherung_faktor ?? 1);
   if (kon2.G > gGrenze && gGrenze > 0) {
     const schwach = [...bestand.baeume].sort((a, b) => a.bhd - b.bhd || a.id - b.id);
@@ -154,7 +181,7 @@ export function schritt(bestand, jahr, zufall, optionen = {}) {
     for (const b of schwach) {
       if (g <= gGrenze) break;
       weg.add(b.id);
-      g -= kreisflaeche(b.bhd) * b.n;
+      g -= kreisflaeche(b.bhd) * b.n * fD;
       tote.push({ ...b, ursache: 'dichte' });
     }
     bestand.baeume = bestand.baeume.filter((b) => !weg.has(b.id));
@@ -175,11 +202,18 @@ export function schritt(bestand, jahr, zufall, optionen = {}) {
   }
 
   // --- Verjüngung und Einwuchs --------------------------------------------------------
-  const kon3 = konkurrenz(bestand.baeume);
+  const kon3 = konkurrenzBestockt(bestand.baeume, fD);
   const licht = bodenlicht(kon3);
   const anteile = ansamungsanteile(kon3.anteile, st.ansamungHintergrund);
-  const ansamung = ansamungsrate(st);
-  const fluss = verjuengungsJahr(bestand.verjuengung, licht, anteile, ansamung, optionen.wild ?? null);
+  const ansamung = ansamungsrate(st) / fD;
+  const rateLicht = (art) => sterberate(art, licht);
+  const extra = {};
+  if (optionen.mast) extra.ansamungsfaktor = mastAnsamungsfaktoren(optionen.mast, ARTEN);
+  const mischung = kulturMischung(bestand, jahr, rateLicht);
+  if (mischung) extra.kultur = mischung;
+  const fluss = verjuengungsJahr(bestand.verjuengung, licht, anteile, ansamung, optionen.wild ?? null,
+    Object.keys(extra).length ? extra : null);
+  kulturenFortschreiben(bestand, jahr, rateLicht, optionen.wild ?? null);
   const einwuchs = [];
   let einwuchsV = 0;
   const L = seitenlaenge(bestand);
@@ -222,9 +256,10 @@ export function simuliere(bestand, jahre, zufall, optionen = {}) {
  * (für Startbestände ohne bekannte Verjüngung).
  */
 export function verjuengungInsGleichgewicht(bestand, optionen = {}) {
-  const kon = konkurrenz(bestand.baeume);
+  const fD = dichtefaktor(bestand);
+  const kon = konkurrenzBestockt(bestand.baeume, fD);
   const st = bestand.standort;
-  const ansamung = ansamungsrate(st);
+  const ansamung = ansamungsrate(st) / fD;
   verjuengungGleichgewicht(bestand.verjuengung, bodenlicht(kon), ansamungsanteile(kon.anteile, st.ansamungHintergrund), ansamung, optionen.wild ?? null);
   return bestand;
 }
