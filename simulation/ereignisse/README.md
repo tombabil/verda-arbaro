@@ -1,7 +1,9 @@
 # Schadereignisse (simulation/ereignisse)
 
-Dieses Modul bestimmt je Jahr und Bestand die Schadereignisse Sturm, Schnee-/Eisbruch, Buchdrucker, Dürre/Hitze,
-Waldbrand und Eschentriebsterben. Für Spätfrost gibt es nur eine Schnittstelle. Es gilt zunächst für Thüringen.
+Dieses Modul bestimmt je Jahr und Bestand die Schadereignisse Sturm (Großsturm, mittelstarker Sturm, Grundlast),
+Schnee-/Eisbruch (zwei Nassschnee-Typen), Buchdrucker, Dürre/Hitze, Waldbrand, Eschentriebsterben und Nonne. Für
+Spätfrost gibt es eine Regionsmeldung und eine Schnittstelle. Die Witterung folgt einem wählbaren Klimapfad. Es gilt
+zunächst für Thüringen.
 
 Das Modul hat keine Abhängigkeiten und läuft in Node und im Browser (ES-Module, JSON-Import wie im Kern).
 Es ist deterministisch: Der Zufall kommt nur über die übergebene Funktion `zufall()`; es gibt weder
@@ -17,12 +19,16 @@ Lizenz: Code AGPL-3.0-only, Daten (`*.json`) CC BY-SA 4.0.
 | `index.js` | öffentliche Schnittstelle |
 | `jahr.js` | Jahresablauf: Region (`regionJahr`), Bestand (`bestandJahr`), beides (`ereignisseJahr`), beobachtete Geschichte (`regionAusGeschichte`) |
 | `klima.js` | Witterungsjahr, Hitze-Trocken-Index, DWD-Reihe 1961–2026, Generator, Buchdrucker-Generationen |
+| `klimapfade.js` | Klimapfade „keiner“, „schwach“, „mittel“, „stark“ (Stand 5) |
+| `phaenologie.js` | Buchdrucker-Phänologie aus Tageswerten: Schwärmen, Befall, Generationen, Winterruhe (Stand 5) |
+| `grossereignisse.js` | Ereigniskatalog, Nassschnee-Typen, mittelstarker Sturm, Nonne, Spätfrost-Extremjahr, Lehrszenario 1946 (Stand 5) |
+| `ausloeser.js` | Auslöseschwellen aus Tageswerten als Daten und Auswertung gelieferter Tageswerte (Stand 5) |
 | `sturm.js` | Sturm-Grundlast und Großstürme |
 | `kaefer.js` | Buchdrucker: Regionaldynamik und Befall im Bestand |
 | `nester.js` | Buchdrucker: Befallsnester im Bestand, Ausbreitungskern, Nachbarbefall zwischen Beständen (Stand 4) |
 | `duerre.js` | Dürre-Sterblichkeit, Zuwachsfaktor |
 | `brand.js` | Waldbrand |
-| `weitere.js` | Schneebruch, Eschentriebsterben, Spätfrost (Schnittstelle) |
+| `weitere.js` | Schneebruch im Bestand, Eschentriebsterben, Spätfrost (Schnittstelle) |
 | `schwierigkeit.js` | Lehrjahre / Realistisch / Klimakrise |
 | `hilfen.js` | Abgangsliste, Volumen, Bestandesgrößen |
 | `kennzahlen.js` | Zugriff auf Kennzahlen, Spielannahmen, Kalibrierung |
@@ -55,6 +61,7 @@ let region = regionAusGeschichte(2026).region;
 
 // je Jahr, einmal für alle Bestände:
 const witterung = erzeugeWitterung(jahr, 'realistisch', zufall);   // oder witterungHistorisch(jahr), oder ein eigenes Klimamodell
+// Stand 5: Klimapfad frei wählbar, z. B. erzeugeWitterung(jahr, mitKlimapfad('realistisch', 'mittel'), zufall)
 const { region: neu, info } = regionJahr(region, witterung, 'realistisch', zufall);
 region = neu;
 
@@ -70,16 +77,18 @@ const e = bestandJahr({ bestand, info, kontext, zustand, aktionen, zufall, optio
   `n` ist Stämme/ha. Wie im Kern sterben Datensätze mit n·Fläche ≤ 1 ganz oder gar nicht (ein Zufallswert je
   Datensatz und Ursache), größere Datensätze anteilig. Bäume werden nach `id` sortiert abgearbeitet, damit das
   Ergebnis nicht von ihrer Reihenfolge abhängt. Eine Esche ist ein ALH-Baum mit `baumart: 'esche'`.
-- `witterung` (Witterungsjahr): `{ jahr, niederschlagSommer [mm, Juni–August], temperaturSommer [°C], gradtage? }`,
-  oder `{ jahr, hti }`. Bezug ist das Flächenmittel für Thüringen.
+- `witterung` (Witterungsjahr): `{ jahr, niederschlagSommer [mm, Juni–August], temperaturSommer [°C], gradtage?,
+  tage? }`, oder `{ jahr, hti }`. `tage` (Stand 5) sind Tageswerte `[{ tag, tmittel, tmax?, tageslaenge? }]` für die
+  Buchdrucker-Phänologie. Bezug ist das Flächenmittel für Thüringen.
 - `kontext` (alles freiwillig): `hoehenstufe`, `hoeheUeberNN`, `vernaesst`, `randlage`, `jahreSeitEingriff`,
-  `entnommenerGrundflaechenanteil`, `exposition: 'sued'`, `kuppe`, `aufgelichtet`, `swb` [mm Standortswasserbilanz],
+  `entnommenerGrundflaechenanteil`, `exposition` (`'sued'`, Stand 5 auch `'suedwest'`, `'west'`), `kuppe`, `aufgelichtet`,
+  `swb` [mm Standortswasserbilanz], `nutzung: 'bewirtschaftet'` (Stand 5), `nonneBekaempft` (Stand 5),
   `nachbarBefall` [Befallsanteil der Nachbarschaft im Vorjahr, 0..1], `temperaturOffset` [K],
   `kaeferDisposition` [Befallsdisposition z ≥ 0 des Bestands; fehlt sie, wird sie einmal gezogen, siehe Buchdrucker].
 - `aktionen` (Spieler): `sanierung` = Anteil befallener Fichten, die vor dem Ausflug entfernt werden;
   `sturmholzAufarbeitung` = Anteil frischen Fichten-Sturm- und Bruchholzes, der vor der Brut aufgearbeitet wird
   (jeweils 0..1; fehlt der Wert, gilt das Landesmittel `kaefer-sanierung-referenz`).
-- `grad`: `'lehrjahre' | 'realistisch' | 'klimakrise'`.
+- `grad`: `'lehrjahre' | 'realistisch' | 'klimakrise'` oder ein Objekt aus `mitKlimapfad(grad, pfad)`.
 - `optionen.volumen(art, bhd, hoehe)`: Volumenfunktion des Kerns (Derbholz m. R.). Ohne sie gilt ein Notbehelf
   (`formzahl-ersatz`).
 - `optionen.nester` (Stand 4, freiwillig): Käferbäume in Befallsnestern statt unabhängig voneinander. Wirkt nur, wenn
@@ -92,16 +101,19 @@ const e = bestandJahr({ bestand, info, kontext, zustand, aktionen, zufall, optio
   abgaenge: [{ id, art, n /* Stämme/ha */, anteil /* n ÷ n des Baums */, ganz, ursache, schadform, volumen /* m³/ha */, ereignis? }],
   summe: { ursache: { n, volumen } },
   zuwachsfaktor: { art: Faktor 0..1 },        // nur Rückgabe, siehe Dürre
-  ereignisse: { grosssturm, grossschnee, brand, liegendFichte,
+  ereignisse: { grosssturm, grossschnee /* mit typ */, mittelsturm, nonne, spaetfrost, brand, liegendFichte,
     kaefer: { druck, befallsanteil, generationen, disposition,
               befallen /* m³/ha */, vorratBefallsfaehig /* m³/ha */, nester /* [{ x, y, n, ids, ausQuelle }] oder null */ } },
   zustand: { kaefer: { aVorjahr, gVorjahr, disposition, liegendVorjahr, nester?, bruchVorjahr? } } }
 // im Nestbetrieb tragen Käfer-Abgänge zusätzlich nest (Index in ereignisse.kaefer.nester)
 ```
 
-`ursache` ∈ `sturm`, `schneebruch`, `borkenkaefer`, `duerre`, `waldbrand`, `eschentriebsterben`.
+`ursache` ∈ `sturm`, `schneebruch`, `borkenkaefer`, `duerre`, `waldbrand`, `eschentriebsterben`, `nonne` (Stand 5).
 Innerhalb eines Jahres nimmt keine Ursache mehr Stämme, als nach den vorherigen übrig sind. Die Reihenfolge ist
-Sturm → Schneebruch (Winter) → Buchdrucker (nutzt das frische Bruchholz) → Dürre → Waldbrand → Esche.
+Sturm → Schneebruch (Winter) → Buchdrucker (nutzt das frische Bruchholz) → Dürre → Waldbrand → Esche → Nonne.
+
+`info` aus `regionJahr` enthält seit Stand 5 zusätzlich `mittelsturm`, `sturmGrundlastFaktor`, `nonne`
+(`{ phase, jahre }`), `spaetfrost`, `klimapfad`, `klimaDelta`, `grossschnee.typ` und `duerre.htiAusloeser`.
 Ob der Kern die Abgänge vor oder nach seiner eigenen Sterblichkeit anwendet, entscheidet er. Der Anteil `anteil`
 bezieht sich auf den Baum zu Jahresbeginn.
 
@@ -145,14 +157,34 @@ HTI = max(0, −(N − N̄)/σN) + max(0, (T − T̄)/σT)        Bezug 1991–2
 Die Gewichte sind eine Spielannahme (`hti-gewichte`). Einige Werte: 2003 4,0 · 2018 4,5 · 2019 3,4 · 2022 4,2 ·
 2026 2,8. Die übrigen Jahre seit 1990 liegen unter 3.
 
-**Generator** (`erzeugeWitterung`): Er zieht ganze Sommer mit Zurücklegen aus der Periode des
-Schwierigkeitsgrads (`witterung-perioden`). In Klimakrise wird verschoben, linear 2026 → 2085
-(`klimakrise-rampe`): Die Temperatur steigt auf Mittel 1961–1990 + 4,3 K (`geo-proj-mdl-rcp85-temp-2071-2100`),
-der Niederschlag sinkt auf Mittel 1961–1990 × (1 − 25 %) (`geo-proj-mdl-rcp85-nieder-sommer-2071-2100`).
-Ein eigenes Klimamodell kann statt des Generators Witterungsjahre liefern.
+**Generator** (`erzeugeWitterung(jahr, grad, zufall, { klimapfad, lage })`): Er zieht ganze Sommer mit Zurücklegen
+aus der Periode des Schwierigkeitsgrads (`witterung-perioden`) und verschiebt sie nach dem Klimapfad. Ziel ist das
+Mittel 1991–2020 plus Pfadänderung; der gezogene Sommer behält seine Abweichung vom Mittel seiner Periode
+(Temperatur additiv, Niederschlag als Verhältnis). Die Sommertemperatur steigt um die Änderung des Jahresmittels
+(`klima-sommerdelta-aus-jahresdelta`). Ein eigenes Klimamodell kann statt des Generators Witterungsjahre liefern.
 
-**Buchdrucker-Generationen**: Mit `gradtage` gilt PHENIPS, g = (Gradtage − 140) / 557
-(`buchdrucker-gradtage-*`). Sonst gilt g = 2 + (T + Offset − T̄) / (T₂₀₁₈ − T̄), begrenzt auf 1..3
+**Klimapfade** (Stand 5, `klimapfade.js`, Herleitung in `wissen/geodaten/klimaprojektionen-naturraeume-thueringen.md`,
+Status Schätzung), Änderung gegenüber 1991–2020:
+
+| Pfad | Grundlage | Temperatur 2050er / 2080er (Mitte) | Sommerniederschlag 2080er |
+|---|---|---|---|
+| keiner | beobachtete Sommer | 0 | 0 |
+| schwach | GERICS RCP2.6, Mittel der 22 Kreismediane, −0,79 K auf 1991–2020 (`klp-gerics-*-rcp26-*`, `klimapfad-umrechnung-1971-2000`) | +0,5 / +0,4 K | +2 % |
+| mittel | GERICS RCP4.5 (`klp-gerics-*-rcp45-*`) | +0,8 / +1,2 K | 0 % |
+| stark | DWD-Referenz-Ensemble, SSP3-7.0, je Jahrzehnt (`klp-pfad-ssp370-th-*`) | +1,4 / +2,6 K | −3 % |
+
+Zwischen den Stützpunkten linear ab 0 im Jahr 2005 (`klimapfad-nullpunkt`); danach „schwach“ konstant, „mittel“
+mit halbem, „stark“ mit vollem Trend bis 2100 (`klimapfad-fortschreibung`, Trend der Pfadmitte auch für die
+Ränder). Der Sommerniederschlag von „stark“ wird über drei Jahrzehnte geglättet (`klimapfad-niederschlag-glaettung`).
+Die Lage im Ensemble folgt dem Grad: `oben` = P85 Temperatur und P15 Niederschlag, `unten` umgekehrt. Voreinstellung
+(`klimapfad-grade`): Lehrjahre und Realistisch „keiner“, Klimakrise „stark“; frei wählbar mit
+`mitKlimapfad('realistisch', 'mittel')`. Der Pfad wirkt über HTI und Generationen auf Buchdrucker, Dürre und Brand.
+Die ReKIS/MDK-Werte (RCP8.5, `geo-proj-mdl-rcp85-*`) sind kein Pfad mehr, sondern oberer Prüfwert
+(test/stand5.test.js); die ReKIS-Kreiswerte zu Sommerniederschlag und heißen Tagen 2071–2100 sind umstritten.
+
+**Buchdrucker-Generationen**: Mit Tageswerten (`witterung.tage`, Stand 5) rechnet `phaenologie.js` ein
+vereinfachtes PHENIPS (siehe Abschnitt Buchdrucker). Mit `gradtage` gilt g = (Gradtage − 140,3) / 557
+(`buchdrucker-gradtage-*`, ohne Winterruhe). Sonst gilt g = 2 + (T + Offset − T̄) / (T₂₀₁₈ − T̄), begrenzt auf 1..3
 (`generationen-bezug`). Der Offset der Höhenstufe ist −1,2 K submontan (Hainich) und −2,1 K montan
 (Mittlerer Thüringer Wald) gegen das Landesmittel (`temperatur-offset-hoehenstufe`).
 
@@ -174,10 +206,32 @@ Ein eigenes Klimamodell kann statt des Generators Witterungsjahre liefern.
    - Im getroffenen Bestand fallen 273 m³/ha, höchstens der Vorrat (`em-kyrill-schadholz-je-ha-schadflaeche-th`).
    - Das Fichtensturmholz eines Großsturms (88,5 % Fichte, `em-kyrill-fichtenanteil-schadholz-th`) geht in die Käferdynamik der Region.
 
+3. **Mittelstarker Sturm** (Stand 5, `grossereignisse.js`): mit 0,35 [0,3–0,4] je Jahr
+   (`gx-mittelsturm-haeufigkeit-2010-2020-th`, Schätzung aus Xynthia, Niklas, Herwart, Sabine) eine Landessumme
+   gleichverteilt in 0,13–0,29 Mio. fm (`gx-mittelsturm-spanne-2010-2020-th`). Schadbild Einzel- und Nesterwürfe,
+   deshalb kein Flächentreffer, sondern ein Faktor auf die Grundlast dieses Jahres:
+   `f = 1 − E[M]/r + M/r` (M und E[M] je ha Holzboden, r = 0,42 m³/ha). Im Mittel bleibt die Grundlast gleich
+   (`sturm-grundlast-mittelsturm`), ruhige Jahre liegen bei ×0,67, Sturmjahre bei ×1,4–2,0. `info.sturmGrundlastFaktor`.
+
 Die Schadform ist `wurf_bruch`, weil Wurf und Bruch ohne Beleg nicht getrennt werden. Die logistischen
 Sturmmodelle (Albrecht 2009 u. a.) werden nur beschrieben, ihre Koeffizienten nicht verwendet (Lizenz ungeklärt).
 
 ## Buchdrucker
+
+Stand 5 (2026-12-22): **Phänologie aus Tageswerten** (`phaenologie.js`, vereinfachtes PHENIPS mit Tagesmitteln,
+`phenips-tageswerte`). Wärmesumme ab 1. April über 8,3 °C bis 38,9 °C (`buchdrucker-entwicklung-untergrenze`,
+`-obergrenze`); Schwärmbeginn bei 60,5 Gradtagen (`buchdrucker-gradtage-schwaermbeginn`), Befallsbeginn bei 140,3
+(`buchdrucker-gradtage-befallsbeginn`), beide nur an Tagen mit Höchstwert über der Flugschwelle 16,5 °C
+(`buchdrucker-flugschwelle`) und im Frühjahr ohne Tageslängenbedingung (Faktencheck: Schwärmbeginn hängt an
+Temperatur und Wärmesumme). Eine Generation braucht 557 Gradtage, Geschwisterbrut ab 50 %
+(`buchdrucker-geschwisterbrut-waermesumme`). Neue Bruten nur bei Tageslängen ab 15 h im Tiefland
+(`fc-c-buchdrucker-diapause-krit-tageslaenge-tiefland`) bzw. 14,5 h im Bergland (`buchdrucker-diapause-tageslaenge`,
+`diapause-tageslaenge-hoehenstufe`); Tageslänge astronomisch (`tageslaenge-astronomisch`) oder geliefert.
+Rückgabe: `vollstaendig` (fertige Generationen), `angelegt` (dazu eine begonnene mit mindestens 60 %, die überwintern
+kann, `buchdrucker-ueberwinterung-mindestentwicklung`) und `wirksam` (stetig, für die Vermehrung). Ohne Tageswerte
+bleibt alles wie bisher. Die Behauptung „50–100 Käfer töten eine Fichte“ verwendet das Modul nicht; es rechnet mit
+Befallsdruck auf Bestände, nicht mit Käfern je Baum (Abwehrschwelle etwa 200 Käfer, `fc-y-abwehrschwelle-kaefer-je-baum`,
+Schätzung, nur zur Erläuterung).
 
 Stand 4 (2026-12-20): Erneuerung der Disposition (neue Wellen nach der Kalamität), Befallsnester im Bestand,
 Nachbarbefall zwischen Beständen; Einzelheiten und Vorher-nachher-Vergleich in PRUEFBERICHT.md, Abschnitt 8.
@@ -294,6 +348,11 @@ D_t = max(0, HTI_{t−1} − θ) + μ·D_{t−1}            Wirkung im Folgejahr
 p_Baum = q·D_t / 325 · w_Art · f_SWB · f_Exposition
 ```
 
+- Stand 5, f_Exposition nur Buche (`lagefaktorBuche`, nach `wissen/klima-schaeden/relief-und-stoerungen.md`):
+  Hangposition (`kuppe`, Rücken/Oberhang) und Einstrahlung (Exposition Süd bis West, `randlage` oder `aufgelichtet`,
+  diese zählen zusammen einmal) je ×√1,5; beide zusammen höchstens ×1,5 (`duerre-faktor-exposition-buche`). In
+  Extremjahren (HTI des auslösenden Sommers im obersten Zehntel 1991–2020, `duerre-lage-extremjahr`) halbe
+  Differenz. Bis Stand 4 löste jedes Merkmal allein ×1,5 aus.
 - θ, μ und q sind kalibriert auf das Trockenheits-Schadholz Buche/sLh 2020–2025
   (`em-trockenheit-je-ha-buche-slh-reihe-th`) und die Altbuchen 2019 (1,05 Mio. Fm ÷ 199.892 ha,
   `buche-altbuchen-duerre-2019-th`, `rn-flaeche-buche-slh-2022-th`). Ergebnis: θ = 4,1, μ = 0,3, q ≈ 13,0 m³/ha
@@ -307,6 +366,8 @@ p_Baum = q·D_t / 325 · w_Art · f_SWB · f_Exposition
   `(3,15 − 1) × 0,26 %/a ÷ 0,75 × D_t ÷ D̄_2016–2022`, mit D̄ = 0,079 (`kalibrierung.json`, `duerre.mittelD`).
   Beleg: Übersterben im Hainich in der Dürreperiode, vor allem unter halbem Dq
   (`kk-sterben-hainich-2016-2022-verhaeltnis-bwi`). Im Jahr nach 2018 (D ≈ 0,39) sind das 3,7 %/a.
+  Stand 5: Mit `kontext.nutzung = 'bewirtschaftet'` entfällt der Zuschlag (im Wirtschaftswald starben anteilig
+  mehr herrschende Buchen, `meyer-2022-management-buchensterben-duerre`); ohne Angabe gilt er wie bisher.
 - Der HTI für D ist gedeckelt (`gefahren-hti-deckel`). Historisch ändert das nichts.
 
 **Zuwachsfaktor** (nur Rückgabe):
@@ -345,27 +406,78 @@ P(Brand im Bestand) = 1 − exp(−n·F/1000·w)    w = Σ Grundflächenanteil �
   - Nadelholz 1, Laubholz 0,2;
   - min(1, h/d ÷ 100);
   - Lage 350–900 m: 1, sonst 0,1 (`schnee-*`).
-- **Großereignis** mit 0,025 je Jahr (1980 und 1981 in 80 Jahren, `em-grossschnee-haeufigkeit-1946-2025-th`),
-  Schwere 1,5 oder 5 Mio. fm. Die geschädigte Fläche entspricht dem Kyrill-Holz je ha, bezogen auf die
-  gefährdete Hälfte des Holzbodens.
+- **Großereignis** mit 0,025 je Jahr (1980 und 1981 in 80 Jahren, `em-grossschnee-haeufigkeit-1946-2025-th`,
+  Schätzung). Stand 5: zwei getrennte Typen (`nassschnee-typen`, `wissen/ereignisse/ereignis-schneebruch-1980-1981.md`):
+
+  | Typ | Vorbild | Menge | Lage |
+  |---|---|---|---|
+  | `nassschnee-fruehjahr` | 23./24. April 1980, Ostthüringen, teils Kiefer | 1,5 Mio. fm (`schneebruch-1980-schadholz-th`) | alle Lagen |
+  | `nassschnee-fruehwinter` | 4.–9. Dezember 1981, Thüringer Wald, Schiefergebirge | 5 [4–5,4] Mio. fm nach Grad (`schneebruch-1981-schadholz-th-spanne`, umstritten) | Schneelage 350–900 m |
+
+  Im getroffenen Bestand fallen bis 180 fm/ha (`schneebruch-1981-stirnberg-schadholz-je-ha`; bis Stand 4 der
+  Kyrill-Wert 273). Die geschädigte Fläche ist Menge ÷ 180, bezogen auf die Fläche, die der Typ treffen kann.
 
 ## Eschentriebsterben, Spätfrost
 
 - Esche (`baumart: 'esche'`): Sie fällt mit 4,3 %/a aus (`rn-esche-zusammenbruch-jaehrlich`), abzüglich
   0,35 %/a ALH-Grundsterblichkeit; auf vernässten Standorten ×1,5.
 - Spätfrost: `spaetfrost({ schadanteilLaub, schadanteilNadel })` gibt Ausfallanteile der Verjüngung je Art
-  zurück. Ein Ereignis gibt der Aufrufer vor, weil Häufigkeit und Schadanteil je Bestand fehlen.
+  zurück. Ein Ereignis gibt der Aufrufer vor, weil der Schadanteil je Bestand fehlt. Stand 5: `regionJahr` meldet
+  ein Spätfrost-Extremjahr (Typ Sachsen 2020, 88 % Laubholz) mit 1/30 je Jahr als `info.spaetfrost`
+  (`spaetfrost-extremjahr`, Schätzung); die Schwellen nach Austrieb stehen in `ausloeser.js`.
+
+## Nonne (Stand 5)
+
+Spielereignis nach `wissen/ereignisse/ereignis-nonne-1994-1996.md`: Start mit 1/27 je Jahr
+(`nonne-wiederkehr-fichte-th`, Schätzung), dann zwei Warnjahre mit Fallenfängen über 1.000 Faltern
+(`nonne-warnschwelle-falter`), dann ein Fraßjahr (`nonne-ablauf`). `info.nonne = { phase: 'warnung' | 'frass' }`.
+Gefährdet sind Fichtenbestände mit höchstens 30 % Mischung im Alter 30–80 (`nonne-gefaehrdete-bestaende-mischanteil-max`,
+`nonne-gefaehrdetes-alter`). Im Fraßjahr wird ein gefährdeter Bestand mit 345 ha ÷ (Fichtenfläche × 0,1) befressen
+(`nonne-1994-frassflaeche-fichte-th`), davon 34/345 als Kahlfraß (`nonne-1994-kahlfrass-th`): Alle Fichten sterben,
+Ursache `nonne`, Schadform `kahlfrass`. Lichtfraß bleibt ohne Abgang. `kontext.nonneBekaempft` verhindert den
+Kahlfraß.
+
+## Ereigniskatalog, Lehrszenario, Hintergrund (Stand 5)
+
+`ereigniskatalog()` listet alle Typen mit Kennungen, Status und Mechanik (`zufall`, `szenario`, `hintergrund`).
+Die Nachkriegskalamität 1946 ist kein Zufallsereignis: `szenarioNachkrieg().grosssturm` (1,3 Mio. fm,
+`gx-1946-sturmwurf-juni-thw`) wird als Vorgabe `o.grosssturm` an `regionJahr` gegeben; die Folgeschäden entstehen über
+Käfer und die Aufarbeitung im Betriebsmodul (Vergleich: 2 Mio. fm 1948, 26.000 ha Kahlfläche 1954). Die
+Immissionsschäden um 1989 sind nur Katalogeintrag (Hintergrund für Starts vor 1995, keine Mechanik).
+
+## Ereignisse aus Tageswerten (Schnittstelle, Stand 5)
+
+Es gibt noch keinen Tageswetter-Generator. Vorbereitet ist:
+
+1. **Schwellen als Daten**: `AUSLOESESCHWELLEN` / `ausloeseschwellen()` mit Kennung, Wert, Spanne, Einheit und
+   Status für Waldbrand (WBI-Stufe 4 Feuerverbot, 5 Waldsperrung, Saison, Tage ≥ 4 in Gera je Periode), Nassschnee
+   (−3 bis +0,6 °C, 40/60 mm in fünf Tagen, Wind, Raureif, Schneelast), Sturm (Böen ab 25 m/s Einzelwurf, ab 29 m/s
+   Flächenschaden; Zuordnung Schätzung), Spätfrost nach Austrieb (Buche −4,8, Esche −3,2 °C, übrige Laubbäume
+   −3,2 °C; Nadelbäume offen) und Dürre (nFK 50/30 %, SMI-Klassen).
+2. **Auswertung**: `ereignisseAusTageswerten(tage, { austrieb })` liefert je Jahr Böenklasse, größte
+   Nassschneesumme in fünf Tagen mit Klasse, Spätfrostschaden je Art, Tage mit Feuerverbot/Waldsperrung und
+   Trockenstresstage. Die Buchdrucker-Phänologie rechnet aus denselben Tageswerten (`witterung.tage`).
+3. **Vorgaben an `regionJahr`**: `o.grosssturm`, `o.mittelsturm`, `o.grossschnee`, `o.nonne`, `o.spaetfrost`
+   ersetzen die Jahreswürfe (`null` = kein Ereignis, Objekt = Ereignis). Ein späterer Generator übersetzt die
+   Klassen aus Schritt 2 in diese Vorgaben, z. B. `nassschneeEreignis('nassschnee-fruehwinter', grad)` bei
+   schwerem Nassschnee im November/Dezember in der Schneelage, `{ schadholzMioFm }` für `o.mittelsturm` bei
+   Böen ab 25 m/s. Die Zuordnung Tagesklasse → Landesereignis ist nicht belegt; sie muss am Generator so geeicht
+   werden, dass die Jahreshäufigkeiten der Kennzahlen (0,025, 0,05, 0,35 je Jahr) erhalten bleiben.
+   Waldbrand: statt `brandRaten(hti)` künftig Brandtage aus der WBI-Stufe; dazu fehlt noch die Umrechnung
+   Brandtage → Brände (Wissensbasis: Vorschlag, Annahme).
 
 ## Schwierigkeitsgrade
 
 Kein Grad multipliziert Raten mit frei gewählten Faktoren. Jeder Grad legt drei Dinge fest: die Witterungsperiode,
 die Klimaverschiebung und welcher Wert einer belegten Spanne gilt.
 
-| Grad | Witterung | Spannen |
-|---|---|---|
-| Lehrjahre | Sommer 1961–1990 | Untergrenze |
-| Realistisch | Sommer 1990–2026 (dokumentierte Häufigkeiten) | Wert der Kennzahl |
-| Klimakrise | Sommer 1991–2026, bis 2085 nach RCP8.5 verschoben | Obergrenze |
+| Grad | Witterung | Klimapfad (voreingestellt) | Spannen |
+|---|---|---|---|
+| Lehrjahre | Sommer 1961–1990 | keiner | Untergrenze |
+| Realistisch | Sommer 1990–2026 (dokumentierte Häufigkeiten) | keiner | Wert der Kennzahl |
+| Klimakrise | Sommer 1991–2026 | stark (P85/P15) | Obergrenze |
+
+Der Klimapfad ist eine eigene Rahmenbedingung: `mitKlimapfad(grad, pfad)` kombiniert jeden Grad mit jedem Pfad.
 
 ## Grenzen
 
@@ -386,3 +498,8 @@ die Klimaverschiebung und welcher Wert einer belegten Spanne gilt.
 - Der Sturm kennt keine räumliche Nachbarschaft zwischen Beständen. Für den Käfer rechnet `nachbarBefall()` sie aus
   Lage und Befall der Bestände eines Reviers (Mittelpunkt zu Mittelpunkt, grob für große Bestände); der Aufrufer
   gibt den Wert über `kontext.nachbarBefall`.
+- Stand 5: Die Klimapfade sind 30-jährige Mittel (Status Schätzung); die Jahr-zu-Jahr-Schwankung kommt aus den
+  beobachteten Sommern. Der Pfad „schwach“ beruht auf CMIP5 (GERICS), bis der DWD SSP1-2.6 liefert. Die Phänologie
+  rechnet mit Tagesmitteln der Luft statt Rindentemperatur und ist ohne Thüringer Tageswerte nicht gegen die
+  beobachteten dritten Generationen geprüft. Nonne, Mittelsturm und Spätfrost-Extremjahr beruhen auf geschätzten
+  Häufigkeiten.

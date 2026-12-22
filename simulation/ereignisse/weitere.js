@@ -11,7 +11,9 @@ const NADEL = new Set(['fichte', 'tanne', 'douglasie', 'kiefer', 'laerche']);
 // --- Schneebruch ----------------------------------------------------------------------------
 // Grundlast: Thüringer Schnee-/Duftbruchholz je ha Holzboden (2024–2025) als Vorratsanteil, verteilt nach
 // Gefährdung der Bäume (Lage 350–900 m, Baumhöhe 6–15 m, h/d-Wert, Nadelholz). Großereignis mit
-// em-grossschnee-haeufigkeit (1980, 1981 dokumentiert), Schwere aus einem der beiden Fälle.
+// em-grossschnee-haeufigkeit (1980, 1981 dokumentiert); Stand 5: zwei Typen mit eigener Lage und Menge
+// (grossereignisse.js, nassschneeEreignis). Typ Spätfrühjahr trifft alle Lagen, Typ Frühwinter nur die Schneelage;
+// Schadholz je ha im getroffenen Bestand nach dem Typ (bis Stand 4: Kyrill-Wert 273 fm/ha).
 
 /** Liegt der Bestand in der schneebruchgefährdeten Höhenlage? */
 export function inSchneelage(kontext = {}) {
@@ -36,17 +38,6 @@ export function schneegewicht(b) {
   return fh * fa * fhd;
 }
 
-export function grossschnee(grad, zufall) {
-  if (!(zufall() < wert('em-grossschnee-haeufigkeit-1946-2025-th'))) return null;
-  const faelle = [['Schneebruch April 1980', 'schneebruch-1980-schadholz-th'], ['Schneebruch Dezember 1981', 'schneebruch-1981-schadholz-th']];
-  const [name, k] = faelle[Math.min(1, Math.floor(zufall() * 2))];
-  const mioFm = wert(k); // Einheit Mio. fm (Prüfung in test/einheiten.test.js)
-  // geschädigte Fläche: gleiche Holzmenge je ha wie Kyrill, bezogen auf den gefährdeten Teil des Holzbodens
-  const ha = (mioFm * 1e6) / wert('em-kyrill-schadholz-je-ha-schadflaeche-th');
-  const holzboden = wert('em-holzboden-th');
-  return { name, schadholzMioFm: mioFm, flaechenanteilGefaehrdet: Math.min(1, ha / (holzboden * annahme('schnee-gefaehrdeter-flaechenanteil'))) };
-}
-
 export function schneeBestand({ baeume, rest, flaeche, kontext = {}, grossereignis = null, grad, zufall, vol }) {
   const abgaenge = [];
   const fl = inSchneelage(kontext) ? 1 : annahme('schnee-lagefaktor-ausserhalb');
@@ -59,7 +50,7 @@ export function schneeBestand({ baeume, rest, flaeche, kontext = {}, grossereign
     if (ab) abgaenge.push(ab);
   }
   let getroffen = false;
-  if (grossereignis && inSchneelage(kontext)) {
+  if (grossereignis && (grossereignis.lage === 'alle' || inSchneelage(kontext))) {
     let V = 0;
     let M = 0;
     for (const b of baeume) {
@@ -70,7 +61,8 @@ export function schneeBestand({ baeume, rest, flaeche, kontext = {}, grossereign
     const m = V > 0 ? M / V : 0;
     if (V > 0 && zufall() < begrenze(grossereignis.flaechenanteilGefaehrdet * m / gm, 0, 1)) {
       getroffen = true;
-      const verlust = Math.min(1, wert('em-kyrill-schadholz-je-ha-schadflaeche-th') / V);
+      const jeHa = grossereignis.schadholzJeHaGetroffen ?? wert('em-kyrill-schadholz-je-ha-schadflaeche-th');
+      const verlust = Math.min(1, jeHa / V);
       for (const b of baeume) {
         const ab = abgang({ baum: b, p: verlust * schneegewicht(b) / m, flaeche, zufall, rest, ursache: 'schneebruch', schadform: 'bruch', vol });
         if (ab) { ab.ereignis = grossereignis.name; abgaenge.push(ab); }
@@ -102,8 +94,10 @@ export function escheBestand({ baeume, rest, flaeche, kontext = {}, zufall, vol 
 }
 
 // --- Spätfrost (nur Schnittstelle) ----------------------------------------------------------
-// Die Wissensbasis enthält Schadflächen einzelner Jahre (Sachsen 2020: 7.500 ha, 88 % Laubholz), aber keine
-// Eintrittswahrscheinlichkeit und keinen Schadanteil je Bestand. Der Aufrufer gibt ein Ereignis vor.
+// Die Wissensbasis enthält Schadflächen einzelner Jahre (Sachsen 2020: 7.500 ha, 88 % Laubholz), aber keinen
+// Schadanteil je Bestand. Der Aufrufer gibt ein Ereignis vor. Stand 5: Ein Extremjahr meldet regionJahr als
+// info.spaetfrost (grossereignisse.js, Spielannahme spaetfrost-extremjahr); die Auslöseschwellen nach Austrieb
+// stehen in ausloeser.js.
 
 /**
  * @param {object} ereignis { schadanteilLaub, schadanteilNadel } Anteil der Verjüngungspflanzen, die ausfallen (0..1)

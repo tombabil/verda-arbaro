@@ -7,11 +7,15 @@
 
 export { regionStart, regionJahr, regionAusGeschichte, bestandJahr, ereignisseJahr, dokumentierteStuerme } from './jahr.js';
 export { witterungHistorisch, erzeugeWitterung, normalisiereWitterung, hti, generationen, temperaturOffset, BEZUG, REIHE_JAHRE } from './klima.js';
-export { SCHWIERIGKEITSGRADE, schwierigkeit } from './schwierigkeit.js';
-export { zuwachsfaktor, duerreRate } from './duerre.js';
+export { SCHWIERIGKEITSGRADE, schwierigkeit, mitKlimapfad } from './schwierigkeit.js';
+export { KLIMAPFADE, klimapfadDelta } from './klimapfade.js';
+export { buchdruckerPhaenologie, tageslaenge, phaenologieSchwellen } from './phaenologie.js';
+export { ereigniskatalog, nassschneeEreignis, szenarioNachkrieg, grundlastFaktor, nonneRaten } from './grossereignisse.js';
+export { AUSLOESESCHWELLEN, ausloeseschwellen, ereignisseAusTageswerten } from './ausloeser.js';
+export { zuwachsfaktor, duerreRate, lagefaktorBuche } from './duerre.js';
 export { brandRaten } from './brand.js';
 export { spaetfrost, escheRate } from './weitere.js';
 export { KENNZAHLEN, ANNAHMEN, KALIBRIERUNG } from './kennzahlen.js';
 export { nachbarBefall, kernMittel, kernDichte, kernRinge, nestgroesse } from './nester.js';
 
-export const URSACHEN = ['sturm', 'schneebruch', 'borkenkaefer', 'duerre', 'waldbrand', 'eschentriebsterben'];
+export const URSACHEN = ['sturm', 'schneebruch', 'borkenkaefer', 'duerre', 'waldbrand', 'eschentriebsterben', 'nonne'];

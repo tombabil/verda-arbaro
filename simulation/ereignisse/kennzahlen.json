@@ -50,6 +50,46 @@
    "herkunft": "wissen/zahlen/klima-schaeden.json#buchdrucker-befall-jan-okt-2026-th",
    "fundstelle": "Abschnitt Befall"
   },
+  "buchdrucker-diapause-tageslaenge": {
+   "wert": 14.5,
+   "spanne": null,
+   "einheit": "h",
+   "quelle": "baier-2007-phenips",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#buchdrucker_diapause_tageslaenge",
+   "fundstelle": "Abschnitt 3.2.5, Abb. 3; Anhang Gl. A.10–A.12",
+   "guete": "B"
+  },
+  "buchdrucker-entwicklung-obergrenze": {
+   "wert": 38.9,
+   "spanne": null,
+   "einheit": "°C",
+   "quelle": "wermelinger-1998-temperatur-buchdrucker",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#buchdrucker_entwicklung_obergrenze",
+   "fundstelle": "Tab. 4 (nichtlineares Modell Ei bis Puppe)",
+   "guete": "B"
+  },
+  "buchdrucker-entwicklung-untergrenze": {
+   "wert": 8.3,
+   "spanne": null,
+   "einheit": "°C",
+   "quelle": "lwf-2025-merkblatt-14-borkenkaefer",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#buchdrucker_entwicklung_untergrenze",
+   "fundstelle": "S. 2",
+   "guete": "B"
+  },
+  "buchdrucker-flugschwelle": {
+   "wert": 16.5,
+   "spanne": null,
+   "einheit": "°C",
+   "quelle": "baier-2007-phenips",
+   "status": "belegt",
+   "herkunft": "simulation/parameter/thueringen.json#buchdrucker_flugschwelle",
+   "fundstelle": "Abschnitt 3.2.1, S. 176",
+   "guete": "B"
+  },
   "buchdrucker-generationen-pro-jahr": {
    "wert": null,
    "spanne": [
@@ -62,6 +102,18 @@
    "herkunft": "simulation/parameter/thueringen.json#buchdrucker_generationen_je_jahr",
    "fundstelle": "S. 2",
    "guete": "B"
+  },
+  "buchdrucker-geschwisterbrut-waermesumme": {
+   "wert": 50,
+   "spanne": [
+    38.1,
+    60.5
+   ],
+   "einheit": "%",
+   "quelle": "baier-2007-phenips",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#buchdrucker-geschwisterbrut-waermesumme",
+   "fundstelle": "Abschnitt 3.2.4"
   },
   "buchdrucker-gradtage-befallsbeginn": {
    "wert": 140.3,
@@ -82,6 +134,27 @@
    "herkunft": "simulation/parameter/thueringen.json#buchdrucker_gradtage_generation",
    "fundstelle": "Abschnitt 2.3.2.1, S. 175; Tab. 4",
    "guete": "B"
+  },
+  "buchdrucker-gradtage-schwaermbeginn": {
+   "wert": 60.5,
+   "spanne": [
+    41.3,
+    79.7
+   ],
+   "einheit": "Gradtage",
+   "quelle": "baier-2007-phenips",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#buchdrucker-gradtage-schwaermbeginn",
+   "fundstelle": "Abschnitt 3.2.1, Tab. 3"
+  },
+  "buchdrucker-ueberwinterung-mindestentwicklung": {
+   "wert": 60,
+   "spanne": null,
+   "einheit": "%",
+   "quelle": "baier-2007-phenips",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#buchdrucker-ueberwinterung-mindestentwicklung",
+   "fundstelle": "Abschnitt 3.2.3, Tab. 5; Anhang A.2"
   },
   "buchdrucker-vermehrung-3-generationen": {
    "wert": 30,
@@ -1488,6 +1561,15 @@
    "herkunft": "wissen/zahlen/ertragstafeln-wachstum.json#et-zuwachsanomalie-douglasie-2022",
    "fundstelle": "S. 12–13, Abb. 4"
   },
+  "fc-c-buchdrucker-diapause-krit-tageslaenge-tiefland": {
+   "wert": 15,
+   "spanne": null,
+   "einheit": "h",
+   "quelle": "schebeck-2017-diapause-fichtenborkenkaefer",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/faktencheck.json#fc-c-buchdrucker-diapause-krit-tageslaenge-tiefland",
+   "fundstelle": "Abschnitt zur Diapause von I. typographus"
+  },
   "geo-klima-th-temp-1961-1990": {
    "wert": 7.62,
    "spanne": null,
@@ -1528,7 +1610,7 @@
    "status": "belegt",
    "herkunft": "simulation/parameter/thueringen.json#szenario_rcp85_sommerniederschlag_2071_2100",
    "fundstelle": "PDF-S. 28",
-   "guete": "B"
+   "guete": "C"
   },
   "geo-proj-mdl-rcp85-temp-2071-2100": {
    "wert": 4.3,
@@ -1539,6 +1621,114 @@
    "herkunft": "simulation/parameter/thueringen.json#szenario_rcp85_temperatur_2071_2100",
    "fundstelle": "PDF-S. 22, Tabelle Temperaturänderung",
    "guete": "B"
+  },
+  "gx-1946-schadflaeche-1954-th": {
+   "wert": 26000,
+   "spanne": null,
+   "einheit": "ha",
+   "quelle": "arenhoevel-2017-fichte-thueringen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#gx-1946-schadflaeche-1954-th",
+   "fundstelle": "S. 86 (nach Schreiber et al. 1996)"
+  },
+  "gx-1946-schadholz-1948-thw": {
+   "wert": 2,
+   "spanne": null,
+   "einheit": "Mio. Festmeter",
+   "quelle": "schwerdtfeger-1950-borkenkaefer-eifel",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#gx-1946-schadholz-1948-thw",
+   "fundstelle": "S. 63"
+  },
+  "gx-1946-sturmwurf-juni-thw": {
+   "wert": 1.3,
+   "spanne": null,
+   "einheit": "Mio. Festmeter",
+   "quelle": "schwerdtfeger-1950-borkenkaefer-eifel",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#gx-1946-sturmwurf-juni-thw",
+   "fundstelle": "S. 63"
+  },
+  "gx-2020-sabine-wurfbruch-th": {
+   "wert": 286000,
+   "spanne": null,
+   "einheit": "fm",
+   "quelle": "thueringenforst-2021-geschaeftsbericht-2020",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#gx-2020-sabine-wurfbruch-th",
+   "fundstelle": "PDF-S. 11"
+  },
+  "gx-2022-februar-meldung-th": {
+   "wert": 450000,
+   "spanne": [
+    400000,
+    540000
+   ],
+   "einheit": "fm",
+   "quelle": "thueringenforst-2022-waldschutzinfo-sturm",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/ereignismodul.json#gx-2022-februar-meldung-th",
+   "fundstelle": "S. 1"
+  },
+  "gx-ddr-schadflaeche-bez-suhl-1989": {
+   "wert": 99700,
+   "spanne": null,
+   "einheit": "ha",
+   "quelle": "sjb-ddr-1990-geschaedigte-waldflaeche-1989",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#gx-ddr-schadflaeche-bez-suhl-1989",
+   "fundstelle": "S. 149"
+  },
+  "gx-mittelsturm-haeufigkeit-2010-2020-th": {
+   "wert": 0.35,
+   "spanne": [
+    0.3,
+    0.4
+   ],
+   "einheit": "Ereignisse/a",
+   "quelle": "thueringenforst-2016-geschaeftsbericht-2015",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#gx-mittelsturm-haeufigkeit-2010-2020-th",
+   "fundstelle": "PDF-S. 71 und die weiteren Fundstellen wie gx-mittelsturm-spanne-2010-2020-th"
+  },
+  "gx-mittelsturm-spanne-2010-2020-th": {
+   "wert": null,
+   "spanne": [
+    0.13,
+    0.29
+   ],
+   "einheit": "Mio. fm",
+   "quelle": "thueringenforst-2016-geschaeftsbericht-2015",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#gx-mittelsturm-spanne-2010-2020-th",
+   "fundstelle": "PDF-S. 71; weitere: pefc-thueringen-2015-waldbericht S. 41, thueringenforst-2018-geschaeftsbericht-2017 PDF-S. 18, thueringenforst-2021-geschaeftsbericht-2020 PDF-S. 11"
+  },
+  "gx-sturmjahre-250tm3-2006-2025-th": {
+   "wert": 0.3,
+   "spanne": null,
+   "einheit": "Jahre/a",
+   "quelle": "destatis-2026-genesis-41261-holzeinschlag",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#gx-sturmjahre-250tm3-2006-2025-th",
+   "fundstelle": "Tabelle 41261-0012"
+  },
+  "gx-sulfat-eintrag-thw-1990er": {
+   "wert": 30,
+   "spanne": null,
+   "einheit": "kg/(ha·a)",
+   "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#gx-sulfat-eintrag-thw-1990er",
+   "fundstelle": "PDF-S. 38, Abb. 35"
+  },
+  "gx-wse-deutlich-th-1992": {
+   "wert": 54,
+   "spanne": null,
+   "einheit": "%",
+   "quelle": "bt-1992-drs-12-3845-waldzustandsbericht",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#gx-wse-deutlich-th-1992",
+   "fundstelle": "Tab. 1c, PDF-S. 54"
   },
   "hs-amtliche-statistik-erfassungsgrad-de": {
    "wert": 81,
@@ -2072,6 +2262,2568 @@
    "herkunft": "wissen/zahlen/kern-kalibrierung.json#kk-sterberate-hainich-ungenutzt-2009-2016",
    "fundstelle": "eigene Auswertung der Einzelbauminventuren 1 und 2 (Datensätze 31718, 21426, 22846, 23368)"
   },
+  "klp-gerics-altenburger-land-rcp26-nieder-sommer-2069-2098": {
+   "wert": 1.3,
+   "spanne": [
+    -5.9,
+    14
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-altenburger-land-rcp26-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Altenburger Land V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 294"
+  },
+  "klp-gerics-altenburger-land-rcp26-temp-2036-2065": {
+   "wert": 1.3,
+   "spanne": [
+    0.9,
+    1.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-altenburger-land-rcp26-temp-2036-2065",
+   "fundstelle": "Klimaausblick Altenburger Land V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 3"
+  },
+  "klp-gerics-altenburger-land-rcp26-temp-2069-2098": {
+   "wert": 1.3,
+   "spanne": [
+    1,
+    1.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-altenburger-land-rcp26-temp-2069-2098",
+   "fundstelle": "Klimaausblick Altenburger Land V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 18"
+  },
+  "klp-gerics-altenburger-land-rcp45-nieder-sommer-2069-2098": {
+   "wert": 1.5,
+   "spanne": [
+    -10.4,
+    20.6
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-altenburger-land-rcp45-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Altenburger Land V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 295"
+  },
+  "klp-gerics-altenburger-land-rcp45-temp-2036-2065": {
+   "wert": 1.6,
+   "spanne": [
+    1.2,
+    2.3
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-altenburger-land-rcp45-temp-2036-2065",
+   "fundstelle": "Klimaausblick Altenburger Land V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 4"
+  },
+  "klp-gerics-altenburger-land-rcp45-temp-2069-2098": {
+   "wert": 2,
+   "spanne": [
+    1.6,
+    2.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-altenburger-land-rcp45-temp-2069-2098",
+   "fundstelle": "Klimaausblick Altenburger Land V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 19"
+  },
+  "klp-gerics-altenburger-land-rcp85-nieder-sommer-2069-2098": {
+   "wert": 0.3,
+   "spanne": [
+    -10.9,
+    15.8
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-altenburger-land-rcp85-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Altenburger Land V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 296"
+  },
+  "klp-gerics-altenburger-land-rcp85-temp-2036-2065": {
+   "wert": 2,
+   "spanne": [
+    1.5,
+    2.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-altenburger-land-rcp85-temp-2036-2065",
+   "fundstelle": "Klimaausblick Altenburger Land V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 5"
+  },
+  "klp-gerics-altenburger-land-rcp85-temp-2069-2098": {
+   "wert": 3.6,
+   "spanne": [
+    3,
+    4.4
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-altenburger-land-rcp85-temp-2069-2098",
+   "fundstelle": "Klimaausblick Altenburger Land V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 20"
+  },
+  "klp-gerics-eichsfeld-rcp26-nieder-sommer-2069-2098": {
+   "wert": 0.4,
+   "spanne": [
+    -5.7,
+    13.5
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-eichsfeld-rcp26-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Eichsfeld V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 294"
+  },
+  "klp-gerics-eichsfeld-rcp26-temp-2036-2065": {
+   "wert": 1.3,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-eichsfeld-rcp26-temp-2036-2065",
+   "fundstelle": "Klimaausblick Eichsfeld V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 3"
+  },
+  "klp-gerics-eichsfeld-rcp26-temp-2069-2098": {
+   "wert": 1.2,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-eichsfeld-rcp26-temp-2069-2098",
+   "fundstelle": "Klimaausblick Eichsfeld V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 18"
+  },
+  "klp-gerics-eichsfeld-rcp45-nieder-sommer-2069-2098": {
+   "wert": -1.7,
+   "spanne": [
+    -10.5,
+    17.4
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-eichsfeld-rcp45-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Eichsfeld V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 295"
+  },
+  "klp-gerics-eichsfeld-rcp45-temp-2036-2065": {
+   "wert": 1.6,
+   "spanne": [
+    1.1,
+    2.3
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-eichsfeld-rcp45-temp-2036-2065",
+   "fundstelle": "Klimaausblick Eichsfeld V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 4"
+  },
+  "klp-gerics-eichsfeld-rcp45-temp-2069-2098": {
+   "wert": 2,
+   "spanne": [
+    1.5,
+    2.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-eichsfeld-rcp45-temp-2069-2098",
+   "fundstelle": "Klimaausblick Eichsfeld V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 19"
+  },
+  "klp-gerics-eichsfeld-rcp85-nieder-sommer-2069-2098": {
+   "wert": -3.5,
+   "spanne": [
+    -15.5,
+    10.3
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-eichsfeld-rcp85-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Eichsfeld V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 296"
+  },
+  "klp-gerics-eichsfeld-rcp85-temp-2036-2065": {
+   "wert": 1.9,
+   "spanne": [
+    1.5,
+    2.4
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-eichsfeld-rcp85-temp-2036-2065",
+   "fundstelle": "Klimaausblick Eichsfeld V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 5"
+  },
+  "klp-gerics-eichsfeld-rcp85-temp-2069-2098": {
+   "wert": 3.4,
+   "spanne": [
+    3,
+    4.3
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-eichsfeld-rcp85-temp-2069-2098",
+   "fundstelle": "Klimaausblick Eichsfeld V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 20"
+  },
+  "klp-gerics-erfurt-rcp26-nieder-sommer-2069-2098": {
+   "wert": 2.1,
+   "spanne": [
+    -5,
+    18.3
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-erfurt-rcp26-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Erfurt V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 294"
+  },
+  "klp-gerics-erfurt-rcp26-temp-2036-2065": {
+   "wert": 1.3,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-erfurt-rcp26-temp-2036-2065",
+   "fundstelle": "Klimaausblick Erfurt V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 3"
+  },
+  "klp-gerics-erfurt-rcp26-temp-2069-2098": {
+   "wert": 1.2,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-erfurt-rcp26-temp-2069-2098",
+   "fundstelle": "Klimaausblick Erfurt V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 18"
+  },
+  "klp-gerics-erfurt-rcp45-nieder-sommer-2069-2098": {
+   "wert": 0.2,
+   "spanne": [
+    -10.2,
+    21.6
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-erfurt-rcp45-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Erfurt V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 295"
+  },
+  "klp-gerics-erfurt-rcp45-temp-2036-2065": {
+   "wert": 1.6,
+   "spanne": [
+    1.2,
+    2.3
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-erfurt-rcp45-temp-2036-2065",
+   "fundstelle": "Klimaausblick Erfurt V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 4"
+  },
+  "klp-gerics-erfurt-rcp45-temp-2069-2098": {
+   "wert": 2,
+   "spanne": [
+    1.6,
+    2.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-erfurt-rcp45-temp-2069-2098",
+   "fundstelle": "Klimaausblick Erfurt V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 19"
+  },
+  "klp-gerics-erfurt-rcp85-nieder-sommer-2069-2098": {
+   "wert": 0.7,
+   "spanne": [
+    -12.4,
+    14.8
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-erfurt-rcp85-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Erfurt V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 296"
+  },
+  "klp-gerics-erfurt-rcp85-temp-2036-2065": {
+   "wert": 2,
+   "spanne": [
+    1.5,
+    2.4
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-erfurt-rcp85-temp-2036-2065",
+   "fundstelle": "Klimaausblick Erfurt V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 5"
+  },
+  "klp-gerics-erfurt-rcp85-temp-2069-2098": {
+   "wert": 3.5,
+   "spanne": [
+    3,
+    4.4
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-erfurt-rcp85-temp-2069-2098",
+   "fundstelle": "Klimaausblick Erfurt V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 20"
+  },
+  "klp-gerics-gera-rcp26-nieder-sommer-2069-2098": {
+   "wert": 1.5,
+   "spanne": [
+    -4.8,
+    15.3
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-gera-rcp26-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Gera V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 294"
+  },
+  "klp-gerics-gera-rcp26-temp-2036-2065": {
+   "wert": 1.3,
+   "spanne": [
+    0.9,
+    1.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-gera-rcp26-temp-2036-2065",
+   "fundstelle": "Klimaausblick Gera V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 3"
+  },
+  "klp-gerics-gera-rcp26-temp-2069-2098": {
+   "wert": 1.2,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-gera-rcp26-temp-2069-2098",
+   "fundstelle": "Klimaausblick Gera V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 18"
+  },
+  "klp-gerics-gera-rcp45-nieder-sommer-2069-2098": {
+   "wert": 1.6,
+   "spanne": [
+    -10,
+    19.8
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-gera-rcp45-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Gera V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 295"
+  },
+  "klp-gerics-gera-rcp45-temp-2036-2065": {
+   "wert": 1.6,
+   "spanne": [
+    1.2,
+    2.3
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-gera-rcp45-temp-2036-2065",
+   "fundstelle": "Klimaausblick Gera V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 4"
+  },
+  "klp-gerics-gera-rcp45-temp-2069-2098": {
+   "wert": 2,
+   "spanne": [
+    1.6,
+    2.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-gera-rcp45-temp-2069-2098",
+   "fundstelle": "Klimaausblick Gera V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 19"
+  },
+  "klp-gerics-gera-rcp85-nieder-sommer-2069-2098": {
+   "wert": 0,
+   "spanne": [
+    -12.3,
+    15.9
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-gera-rcp85-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Gera V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 296"
+  },
+  "klp-gerics-gera-rcp85-temp-2036-2065": {
+   "wert": 2,
+   "spanne": [
+    1.5,
+    2.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-gera-rcp85-temp-2036-2065",
+   "fundstelle": "Klimaausblick Gera V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 5"
+  },
+  "klp-gerics-gera-rcp85-temp-2069-2098": {
+   "wert": 3.6,
+   "spanne": [
+    3,
+    4.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-gera-rcp85-temp-2069-2098",
+   "fundstelle": "Klimaausblick Gera V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 20"
+  },
+  "klp-gerics-gotha-rcp26-nieder-sommer-2069-2098": {
+   "wert": 2.9,
+   "spanne": [
+    -5.4,
+    15
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-gotha-rcp26-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Gotha V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 294"
+  },
+  "klp-gerics-gotha-rcp26-temp-2036-2065": {
+   "wert": 1.3,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-gotha-rcp26-temp-2036-2065",
+   "fundstelle": "Klimaausblick Gotha V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 3"
+  },
+  "klp-gerics-gotha-rcp26-temp-2069-2098": {
+   "wert": 1.2,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-gotha-rcp26-temp-2069-2098",
+   "fundstelle": "Klimaausblick Gotha V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 18"
+  },
+  "klp-gerics-gotha-rcp45-nieder-sommer-2069-2098": {
+   "wert": -1.4,
+   "spanne": [
+    -9.4,
+    19.1
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-gotha-rcp45-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Gotha V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 295"
+  },
+  "klp-gerics-gotha-rcp45-temp-2036-2065": {
+   "wert": 1.6,
+   "spanne": [
+    1.2,
+    2.3
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-gotha-rcp45-temp-2036-2065",
+   "fundstelle": "Klimaausblick Gotha V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 4"
+  },
+  "klp-gerics-gotha-rcp45-temp-2069-2098": {
+   "wert": 2,
+   "spanne": [
+    1.6,
+    2.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-gotha-rcp45-temp-2069-2098",
+   "fundstelle": "Klimaausblick Gotha V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 19"
+  },
+  "klp-gerics-gotha-rcp85-nieder-sommer-2069-2098": {
+   "wert": -0.7,
+   "spanne": [
+    -14,
+    12.1
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-gotha-rcp85-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Gotha V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 296"
+  },
+  "klp-gerics-gotha-rcp85-temp-2036-2065": {
+   "wert": 2,
+   "spanne": [
+    1.5,
+    2.4
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-gotha-rcp85-temp-2036-2065",
+   "fundstelle": "Klimaausblick Gotha V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 5"
+  },
+  "klp-gerics-gotha-rcp85-temp-2069-2098": {
+   "wert": 3.5,
+   "spanne": [
+    3,
+    4.4
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-gotha-rcp85-temp-2069-2098",
+   "fundstelle": "Klimaausblick Gotha V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 20"
+  },
+  "klp-gerics-greiz-rcp26-nieder-sommer-2069-2098": {
+   "wert": 2.8,
+   "spanne": [
+    -6.5,
+    13.8
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-greiz-rcp26-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Greiz V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 294"
+  },
+  "klp-gerics-greiz-rcp26-temp-2036-2065": {
+   "wert": 1.3,
+   "spanne": [
+    0.9,
+    1.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-greiz-rcp26-temp-2036-2065",
+   "fundstelle": "Klimaausblick Greiz V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 3"
+  },
+  "klp-gerics-greiz-rcp26-temp-2069-2098": {
+   "wert": 1.2,
+   "spanne": [
+    0.9,
+    1.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-greiz-rcp26-temp-2069-2098",
+   "fundstelle": "Klimaausblick Greiz V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 18"
+  },
+  "klp-gerics-greiz-rcp45-nieder-sommer-2069-2098": {
+   "wert": 1,
+   "spanne": [
+    -8.7,
+    20.3
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-greiz-rcp45-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Greiz V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 295"
+  },
+  "klp-gerics-greiz-rcp45-temp-2036-2065": {
+   "wert": 1.6,
+   "spanne": [
+    1.2,
+    2.3
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-greiz-rcp45-temp-2036-2065",
+   "fundstelle": "Klimaausblick Greiz V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 4"
+  },
+  "klp-gerics-greiz-rcp45-temp-2069-2098": {
+   "wert": 2,
+   "spanne": [
+    1.6,
+    2.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-greiz-rcp45-temp-2069-2098",
+   "fundstelle": "Klimaausblick Greiz V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 19"
+  },
+  "klp-gerics-greiz-rcp85-nieder-sommer-2069-2098": {
+   "wert": -0.4,
+   "spanne": [
+    -12.3,
+    13.7
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-greiz-rcp85-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Greiz V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 296"
+  },
+  "klp-gerics-greiz-rcp85-temp-2036-2065": {
+   "wert": 2,
+   "spanne": [
+    1.6,
+    2.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-greiz-rcp85-temp-2036-2065",
+   "fundstelle": "Klimaausblick Greiz V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 5"
+  },
+  "klp-gerics-greiz-rcp85-temp-2069-2098": {
+   "wert": 3.6,
+   "spanne": [
+    3,
+    4.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-greiz-rcp85-temp-2069-2098",
+   "fundstelle": "Klimaausblick Greiz V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 20"
+  },
+  "klp-gerics-hildburghausen-rcp26-nieder-sommer-2069-2098": {
+   "wert": 2.2,
+   "spanne": [
+    -9.5,
+    11.1
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-hildburghausen-rcp26-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Hildburghausen V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 294"
+  },
+  "klp-gerics-hildburghausen-rcp26-temp-2036-2065": {
+   "wert": 1.3,
+   "spanne": [
+    1,
+    1.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-hildburghausen-rcp26-temp-2036-2065",
+   "fundstelle": "Klimaausblick Hildburghausen V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 3"
+  },
+  "klp-gerics-hildburghausen-rcp26-temp-2069-2098": {
+   "wert": 1.2,
+   "spanne": [
+    0.9,
+    1.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-hildburghausen-rcp26-temp-2069-2098",
+   "fundstelle": "Klimaausblick Hildburghausen V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 18"
+  },
+  "klp-gerics-hildburghausen-rcp45-nieder-sommer-2069-2098": {
+   "wert": -2.9,
+   "spanne": [
+    -11.1,
+    13.4
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-hildburghausen-rcp45-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Hildburghausen V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 295"
+  },
+  "klp-gerics-hildburghausen-rcp45-temp-2036-2065": {
+   "wert": 1.7,
+   "spanne": [
+    1.2,
+    2.3
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-hildburghausen-rcp45-temp-2036-2065",
+   "fundstelle": "Klimaausblick Hildburghausen V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 4"
+  },
+  "klp-gerics-hildburghausen-rcp45-temp-2069-2098": {
+   "wert": 2.1,
+   "spanne": [
+    1.7,
+    2.9
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-hildburghausen-rcp45-temp-2069-2098",
+   "fundstelle": "Klimaausblick Hildburghausen V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 19"
+  },
+  "klp-gerics-hildburghausen-rcp85-nieder-sommer-2069-2098": {
+   "wert": -5.8,
+   "spanne": [
+    -16.6,
+    8.5
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-hildburghausen-rcp85-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Hildburghausen V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 296"
+  },
+  "klp-gerics-hildburghausen-rcp85-temp-2036-2065": {
+   "wert": 2,
+   "spanne": [
+    1.6,
+    2.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-hildburghausen-rcp85-temp-2036-2065",
+   "fundstelle": "Klimaausblick Hildburghausen V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 5"
+  },
+  "klp-gerics-hildburghausen-rcp85-temp-2069-2098": {
+   "wert": 3.6,
+   "spanne": [
+    3.1,
+    4.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-hildburghausen-rcp85-temp-2069-2098",
+   "fundstelle": "Klimaausblick Hildburghausen V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 20"
+  },
+  "klp-gerics-ilm-kreis-rcp26-nieder-sommer-2069-2098": {
+   "wert": 1.6,
+   "spanne": [
+    -4.6,
+    13.3
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-ilm-kreis-rcp26-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Ilm-Kreis V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 294"
+  },
+  "klp-gerics-ilm-kreis-rcp26-temp-2036-2065": {
+   "wert": 1.3,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-ilm-kreis-rcp26-temp-2036-2065",
+   "fundstelle": "Klimaausblick Ilm-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 3"
+  },
+  "klp-gerics-ilm-kreis-rcp26-temp-2069-2098": {
+   "wert": 1.2,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-ilm-kreis-rcp26-temp-2069-2098",
+   "fundstelle": "Klimaausblick Ilm-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 18"
+  },
+  "klp-gerics-ilm-kreis-rcp45-nieder-sommer-2069-2098": {
+   "wert": -0.4,
+   "spanne": [
+    -13,
+    16.1
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-ilm-kreis-rcp45-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Ilm-Kreis V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 295"
+  },
+  "klp-gerics-ilm-kreis-rcp45-temp-2036-2065": {
+   "wert": 1.6,
+   "spanne": [
+    1.2,
+    2.3
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-ilm-kreis-rcp45-temp-2036-2065",
+   "fundstelle": "Klimaausblick Ilm-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 4"
+  },
+  "klp-gerics-ilm-kreis-rcp45-temp-2069-2098": {
+   "wert": 2,
+   "spanne": [
+    1.7,
+    2.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-ilm-kreis-rcp45-temp-2069-2098",
+   "fundstelle": "Klimaausblick Ilm-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 19"
+  },
+  "klp-gerics-ilm-kreis-rcp85-nieder-sommer-2069-2098": {
+   "wert": -1.9,
+   "spanne": [
+    -14.3,
+    11.7
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-ilm-kreis-rcp85-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Ilm-Kreis V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 296"
+  },
+  "klp-gerics-ilm-kreis-rcp85-temp-2036-2065": {
+   "wert": 2,
+   "spanne": [
+    1.5,
+    2.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-ilm-kreis-rcp85-temp-2036-2065",
+   "fundstelle": "Klimaausblick Ilm-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 5"
+  },
+  "klp-gerics-ilm-kreis-rcp85-temp-2069-2098": {
+   "wert": 3.6,
+   "spanne": [
+    3,
+    4.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-ilm-kreis-rcp85-temp-2069-2098",
+   "fundstelle": "Klimaausblick Ilm-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 20"
+  },
+  "klp-gerics-jena-rcp26-nieder-sommer-2069-2098": {
+   "wert": 3.4,
+   "spanne": [
+    -5.3,
+    15.8
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-jena-rcp26-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Jena V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 294"
+  },
+  "klp-gerics-jena-rcp26-temp-2036-2065": {
+   "wert": 1.3,
+   "spanne": [
+    0.9,
+    1.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-jena-rcp26-temp-2036-2065",
+   "fundstelle": "Klimaausblick Jena V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 3"
+  },
+  "klp-gerics-jena-rcp26-temp-2069-2098": {
+   "wert": 1.2,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-jena-rcp26-temp-2069-2098",
+   "fundstelle": "Klimaausblick Jena V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 18"
+  },
+  "klp-gerics-jena-rcp45-nieder-sommer-2069-2098": {
+   "wert": 2.6,
+   "spanne": [
+    -8.8,
+    19.9
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-jena-rcp45-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Jena V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 295"
+  },
+  "klp-gerics-jena-rcp45-temp-2036-2065": {
+   "wert": 1.6,
+   "spanne": [
+    1.2,
+    2.3
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-jena-rcp45-temp-2036-2065",
+   "fundstelle": "Klimaausblick Jena V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 4"
+  },
+  "klp-gerics-jena-rcp45-temp-2069-2098": {
+   "wert": 2,
+   "spanne": [
+    1.6,
+    2.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-jena-rcp45-temp-2069-2098",
+   "fundstelle": "Klimaausblick Jena V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 19"
+  },
+  "klp-gerics-jena-rcp85-nieder-sommer-2069-2098": {
+   "wert": -0.4,
+   "spanne": [
+    -11.7,
+    15.3
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-jena-rcp85-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Jena V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 296"
+  },
+  "klp-gerics-jena-rcp85-temp-2036-2065": {
+   "wert": 2,
+   "spanne": [
+    1.5,
+    2.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-jena-rcp85-temp-2036-2065",
+   "fundstelle": "Klimaausblick Jena V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 5"
+  },
+  "klp-gerics-jena-rcp85-temp-2069-2098": {
+   "wert": 3.6,
+   "spanne": [
+    3,
+    4.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-jena-rcp85-temp-2069-2098",
+   "fundstelle": "Klimaausblick Jena V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 20"
+  },
+  "klp-gerics-kyffhaeuser-rcp26-nieder-sommer-2069-2098": {
+   "wert": 4.6,
+   "spanne": [
+    -5.9,
+    15.6
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-kyffhaeuser-rcp26-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Kyffhäuserkreis V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 294"
+  },
+  "klp-gerics-kyffhaeuser-rcp26-temp-2036-2065": {
+   "wert": 1.3,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-kyffhaeuser-rcp26-temp-2036-2065",
+   "fundstelle": "Klimaausblick Kyffhäuserkreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 3"
+  },
+  "klp-gerics-kyffhaeuser-rcp26-temp-2069-2098": {
+   "wert": 1.2,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-kyffhaeuser-rcp26-temp-2069-2098",
+   "fundstelle": "Klimaausblick Kyffhäuserkreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 18"
+  },
+  "klp-gerics-kyffhaeuser-rcp45-nieder-sommer-2069-2098": {
+   "wert": 0.1,
+   "spanne": [
+    -8.8,
+    22.2
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-kyffhaeuser-rcp45-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Kyffhäuserkreis V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 295"
+  },
+  "klp-gerics-kyffhaeuser-rcp45-temp-2036-2065": {
+   "wert": 1.6,
+   "spanne": [
+    1.2,
+    2.3
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-kyffhaeuser-rcp45-temp-2036-2065",
+   "fundstelle": "Klimaausblick Kyffhäuserkreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 4"
+  },
+  "klp-gerics-kyffhaeuser-rcp45-temp-2069-2098": {
+   "wert": 2.1,
+   "spanne": [
+    1.6,
+    2.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-kyffhaeuser-rcp45-temp-2069-2098",
+   "fundstelle": "Klimaausblick Kyffhäuserkreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 19"
+  },
+  "klp-gerics-kyffhaeuser-rcp85-nieder-sommer-2069-2098": {
+   "wert": 0.4,
+   "spanne": [
+    -12.5,
+    14.3
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-kyffhaeuser-rcp85-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Kyffhäuserkreis V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 296"
+  },
+  "klp-gerics-kyffhaeuser-rcp85-temp-2036-2065": {
+   "wert": 2,
+   "spanne": [
+    1.5,
+    2.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-kyffhaeuser-rcp85-temp-2036-2065",
+   "fundstelle": "Klimaausblick Kyffhäuserkreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 5"
+  },
+  "klp-gerics-kyffhaeuser-rcp85-temp-2069-2098": {
+   "wert": 3.5,
+   "spanne": [
+    3,
+    4.4
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-kyffhaeuser-rcp85-temp-2069-2098",
+   "fundstelle": "Klimaausblick Kyffhäuserkreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 20"
+  },
+  "klp-gerics-nordhausen-rcp26-nieder-sommer-2069-2098": {
+   "wert": 2,
+   "spanne": [
+    -6.9,
+    17.4
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-nordhausen-rcp26-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Nordhausen V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 294"
+  },
+  "klp-gerics-nordhausen-rcp26-temp-2036-2065": {
+   "wert": 1.3,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-nordhausen-rcp26-temp-2036-2065",
+   "fundstelle": "Klimaausblick Nordhausen V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 3"
+  },
+  "klp-gerics-nordhausen-rcp26-temp-2069-2098": {
+   "wert": 1.2,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-nordhausen-rcp26-temp-2069-2098",
+   "fundstelle": "Klimaausblick Nordhausen V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 18"
+  },
+  "klp-gerics-nordhausen-rcp45-nieder-sommer-2069-2098": {
+   "wert": 1,
+   "spanne": [
+    -9.7,
+    20.4
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-nordhausen-rcp45-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Nordhausen V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 295"
+  },
+  "klp-gerics-nordhausen-rcp45-temp-2036-2065": {
+   "wert": 1.6,
+   "spanne": [
+    1.2,
+    2.3
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-nordhausen-rcp45-temp-2036-2065",
+   "fundstelle": "Klimaausblick Nordhausen V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 4"
+  },
+  "klp-gerics-nordhausen-rcp45-temp-2069-2098": {
+   "wert": 2,
+   "spanne": [
+    1.6,
+    2.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-nordhausen-rcp45-temp-2069-2098",
+   "fundstelle": "Klimaausblick Nordhausen V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 19"
+  },
+  "klp-gerics-nordhausen-rcp85-nieder-sommer-2069-2098": {
+   "wert": -1.1,
+   "spanne": [
+    -15,
+    13
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-nordhausen-rcp85-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Nordhausen V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 296"
+  },
+  "klp-gerics-nordhausen-rcp85-temp-2036-2065": {
+   "wert": 1.9,
+   "spanne": [
+    1.5,
+    2.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-nordhausen-rcp85-temp-2036-2065",
+   "fundstelle": "Klimaausblick Nordhausen V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 5"
+  },
+  "klp-gerics-nordhausen-rcp85-temp-2069-2098": {
+   "wert": 3.6,
+   "spanne": [
+    3,
+    4.4
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-nordhausen-rcp85-temp-2069-2098",
+   "fundstelle": "Klimaausblick Nordhausen V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 20"
+  },
+  "klp-gerics-saale-holzland-rcp26-nieder-sommer-2069-2098": {
+   "wert": 2.8,
+   "spanne": [
+    -5.4,
+    16.1
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saale-holzland-rcp26-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Saale-Holzland-Kreis V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 294"
+  },
+  "klp-gerics-saale-holzland-rcp26-temp-2036-2065": {
+   "wert": 1.3,
+   "spanne": [
+    0.9,
+    1.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saale-holzland-rcp26-temp-2036-2065",
+   "fundstelle": "Klimaausblick Saale-Holzland-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 3"
+  },
+  "klp-gerics-saale-holzland-rcp26-temp-2069-2098": {
+   "wert": 1.2,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saale-holzland-rcp26-temp-2069-2098",
+   "fundstelle": "Klimaausblick Saale-Holzland-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 18"
+  },
+  "klp-gerics-saale-holzland-rcp45-nieder-sommer-2069-2098": {
+   "wert": 1.8,
+   "spanne": [
+    -8,
+    19.6
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saale-holzland-rcp45-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Saale-Holzland-Kreis V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 295"
+  },
+  "klp-gerics-saale-holzland-rcp45-temp-2036-2065": {
+   "wert": 1.6,
+   "spanne": [
+    1.2,
+    2.3
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saale-holzland-rcp45-temp-2036-2065",
+   "fundstelle": "Klimaausblick Saale-Holzland-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 4"
+  },
+  "klp-gerics-saale-holzland-rcp45-temp-2069-2098": {
+   "wert": 2,
+   "spanne": [
+    1.6,
+    2.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saale-holzland-rcp45-temp-2069-2098",
+   "fundstelle": "Klimaausblick Saale-Holzland-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 19"
+  },
+  "klp-gerics-saale-holzland-rcp85-nieder-sommer-2069-2098": {
+   "wert": -1.5,
+   "spanne": [
+    -11.7,
+    14.8
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saale-holzland-rcp85-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Saale-Holzland-Kreis V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 296"
+  },
+  "klp-gerics-saale-holzland-rcp85-temp-2036-2065": {
+   "wert": 2,
+   "spanne": [
+    1.5,
+    2.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saale-holzland-rcp85-temp-2036-2065",
+   "fundstelle": "Klimaausblick Saale-Holzland-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 5"
+  },
+  "klp-gerics-saale-holzland-rcp85-temp-2069-2098": {
+   "wert": 3.6,
+   "spanne": [
+    3,
+    4.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saale-holzland-rcp85-temp-2069-2098",
+   "fundstelle": "Klimaausblick Saale-Holzland-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 20"
+  },
+  "klp-gerics-saale-orla-rcp26-nieder-sommer-2069-2098": {
+   "wert": 2.4,
+   "spanne": [
+    -5.9,
+    12.7
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saale-orla-rcp26-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Saale-Orla-Kreis V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 294"
+  },
+  "klp-gerics-saale-orla-rcp26-temp-2036-2065": {
+   "wert": 1.3,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saale-orla-rcp26-temp-2036-2065",
+   "fundstelle": "Klimaausblick Saale-Orla-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 3"
+  },
+  "klp-gerics-saale-orla-rcp26-temp-2069-2098": {
+   "wert": 1.2,
+   "spanne": [
+    0.9,
+    1.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saale-orla-rcp26-temp-2069-2098",
+   "fundstelle": "Klimaausblick Saale-Orla-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 18"
+  },
+  "klp-gerics-saale-orla-rcp45-nieder-sommer-2069-2098": {
+   "wert": 2.1,
+   "spanne": [
+    -9.4,
+    18.3
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saale-orla-rcp45-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Saale-Orla-Kreis V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 295"
+  },
+  "klp-gerics-saale-orla-rcp45-temp-2036-2065": {
+   "wert": 1.6,
+   "spanne": [
+    1.2,
+    2.3
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saale-orla-rcp45-temp-2036-2065",
+   "fundstelle": "Klimaausblick Saale-Orla-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 4"
+  },
+  "klp-gerics-saale-orla-rcp45-temp-2069-2098": {
+   "wert": 2,
+   "spanne": [
+    1.7,
+    2.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saale-orla-rcp45-temp-2069-2098",
+   "fundstelle": "Klimaausblick Saale-Orla-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 19"
+  },
+  "klp-gerics-saale-orla-rcp85-nieder-sommer-2069-2098": {
+   "wert": -0.4,
+   "spanne": [
+    -13.5,
+    11.3
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saale-orla-rcp85-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Saale-Orla-Kreis V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 296"
+  },
+  "klp-gerics-saale-orla-rcp85-temp-2036-2065": {
+   "wert": 2,
+   "spanne": [
+    1.6,
+    2.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saale-orla-rcp85-temp-2036-2065",
+   "fundstelle": "Klimaausblick Saale-Orla-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 5"
+  },
+  "klp-gerics-saale-orla-rcp85-temp-2069-2098": {
+   "wert": 3.6,
+   "spanne": [
+    3,
+    4.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saale-orla-rcp85-temp-2069-2098",
+   "fundstelle": "Klimaausblick Saale-Orla-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 20"
+  },
+  "klp-gerics-saalfeld-rudolstadt-rcp26-nieder-sommer-2069-2098": {
+   "wert": 1.1,
+   "spanne": [
+    -5.6,
+    12.3
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saalfeld-rudolstadt-rcp26-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Saalfeld-Rudolstadt V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 294"
+  },
+  "klp-gerics-saalfeld-rudolstadt-rcp26-temp-2036-2065": {
+   "wert": 1.3,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saalfeld-rudolstadt-rcp26-temp-2036-2065",
+   "fundstelle": "Klimaausblick Saalfeld-Rudolstadt V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 3"
+  },
+  "klp-gerics-saalfeld-rudolstadt-rcp26-temp-2069-2098": {
+   "wert": 1.2,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saalfeld-rudolstadt-rcp26-temp-2069-2098",
+   "fundstelle": "Klimaausblick Saalfeld-Rudolstadt V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 18"
+  },
+  "klp-gerics-saalfeld-rudolstadt-rcp45-nieder-sommer-2069-2098": {
+   "wert": -0.5,
+   "spanne": [
+    -12.6,
+    18.3
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saalfeld-rudolstadt-rcp45-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Saalfeld-Rudolstadt V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 295"
+  },
+  "klp-gerics-saalfeld-rudolstadt-rcp45-temp-2036-2065": {
+   "wert": 1.6,
+   "spanne": [
+    1.2,
+    2.3
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saalfeld-rudolstadt-rcp45-temp-2036-2065",
+   "fundstelle": "Klimaausblick Saalfeld-Rudolstadt V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 4"
+  },
+  "klp-gerics-saalfeld-rudolstadt-rcp45-temp-2069-2098": {
+   "wert": 2,
+   "spanne": [
+    1.7,
+    2.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saalfeld-rudolstadt-rcp45-temp-2069-2098",
+   "fundstelle": "Klimaausblick Saalfeld-Rudolstadt V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 19"
+  },
+  "klp-gerics-saalfeld-rudolstadt-rcp85-nieder-sommer-2069-2098": {
+   "wert": -1.7,
+   "spanne": [
+    -13.9,
+    11
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saalfeld-rudolstadt-rcp85-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Saalfeld-Rudolstadt V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 296"
+  },
+  "klp-gerics-saalfeld-rudolstadt-rcp85-temp-2036-2065": {
+   "wert": 2,
+   "spanne": [
+    1.5,
+    2.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saalfeld-rudolstadt-rcp85-temp-2036-2065",
+   "fundstelle": "Klimaausblick Saalfeld-Rudolstadt V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 5"
+  },
+  "klp-gerics-saalfeld-rudolstadt-rcp85-temp-2069-2098": {
+   "wert": 3.6,
+   "spanne": [
+    3,
+    4.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-saalfeld-rudolstadt-rcp85-temp-2069-2098",
+   "fundstelle": "Klimaausblick Saalfeld-Rudolstadt V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 20"
+  },
+  "klp-gerics-schmalkalden-meiningen-rcp26-nieder-sommer-2069-2098": {
+   "wert": 2.1,
+   "spanne": [
+    -6.5,
+    12.7
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-schmalkalden-meiningen-rcp26-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Schmalkalden-Meiningen V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 294"
+  },
+  "klp-gerics-schmalkalden-meiningen-rcp26-temp-2036-2065": {
+   "wert": 1.3,
+   "spanne": [
+    1,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-schmalkalden-meiningen-rcp26-temp-2036-2065",
+   "fundstelle": "Klimaausblick Schmalkalden-Meiningen V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 3"
+  },
+  "klp-gerics-schmalkalden-meiningen-rcp26-temp-2069-2098": {
+   "wert": 1.2,
+   "spanne": [
+    0.9,
+    1.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-schmalkalden-meiningen-rcp26-temp-2069-2098",
+   "fundstelle": "Klimaausblick Schmalkalden-Meiningen V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 18"
+  },
+  "klp-gerics-schmalkalden-meiningen-rcp45-nieder-sommer-2069-2098": {
+   "wert": -4.1,
+   "spanne": [
+    -10.8,
+    15.1
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-schmalkalden-meiningen-rcp45-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Schmalkalden-Meiningen V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 295"
+  },
+  "klp-gerics-schmalkalden-meiningen-rcp45-temp-2036-2065": {
+   "wert": 1.6,
+   "spanne": [
+    1.2,
+    2.3
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-schmalkalden-meiningen-rcp45-temp-2036-2065",
+   "fundstelle": "Klimaausblick Schmalkalden-Meiningen V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 4"
+  },
+  "klp-gerics-schmalkalden-meiningen-rcp45-temp-2069-2098": {
+   "wert": 2.1,
+   "spanne": [
+    1.7,
+    2.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-schmalkalden-meiningen-rcp45-temp-2069-2098",
+   "fundstelle": "Klimaausblick Schmalkalden-Meiningen V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 19"
+  },
+  "klp-gerics-schmalkalden-meiningen-rcp85-nieder-sommer-2069-2098": {
+   "wert": -5.4,
+   "spanne": [
+    -15.8,
+    10
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-schmalkalden-meiningen-rcp85-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Schmalkalden-Meiningen V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 296"
+  },
+  "klp-gerics-schmalkalden-meiningen-rcp85-temp-2036-2065": {
+   "wert": 2,
+   "spanne": [
+    1.5,
+    2.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-schmalkalden-meiningen-rcp85-temp-2036-2065",
+   "fundstelle": "Klimaausblick Schmalkalden-Meiningen V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 5"
+  },
+  "klp-gerics-schmalkalden-meiningen-rcp85-temp-2069-2098": {
+   "wert": 3.6,
+   "spanne": [
+    3.1,
+    4.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-schmalkalden-meiningen-rcp85-temp-2069-2098",
+   "fundstelle": "Klimaausblick Schmalkalden-Meiningen V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 20"
+  },
+  "klp-gerics-soemmerda-rcp26-nieder-sommer-2069-2098": {
+   "wert": 4.2,
+   "spanne": [
+    -6.4,
+    16.5
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-soemmerda-rcp26-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Sömmerda V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 294"
+  },
+  "klp-gerics-soemmerda-rcp26-temp-2036-2065": {
+   "wert": 1.3,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-soemmerda-rcp26-temp-2036-2065",
+   "fundstelle": "Klimaausblick Sömmerda V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 3"
+  },
+  "klp-gerics-soemmerda-rcp26-temp-2069-2098": {
+   "wert": 1.2,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-soemmerda-rcp26-temp-2069-2098",
+   "fundstelle": "Klimaausblick Sömmerda V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 18"
+  },
+  "klp-gerics-soemmerda-rcp45-nieder-sommer-2069-2098": {
+   "wert": 0.2,
+   "spanne": [
+    -8.7,
+    22.8
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-soemmerda-rcp45-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Sömmerda V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 295"
+  },
+  "klp-gerics-soemmerda-rcp45-temp-2036-2065": {
+   "wert": 1.6,
+   "spanne": [
+    1.2,
+    2.3
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-soemmerda-rcp45-temp-2036-2065",
+   "fundstelle": "Klimaausblick Sömmerda V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 4"
+  },
+  "klp-gerics-soemmerda-rcp45-temp-2069-2098": {
+   "wert": 2.1,
+   "spanne": [
+    1.6,
+    2.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-soemmerda-rcp45-temp-2069-2098",
+   "fundstelle": "Klimaausblick Sömmerda V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 19"
+  },
+  "klp-gerics-soemmerda-rcp85-nieder-sommer-2069-2098": {
+   "wert": 0.1,
+   "spanne": [
+    -12.3,
+    15.7
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-soemmerda-rcp85-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Sömmerda V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 296"
+  },
+  "klp-gerics-soemmerda-rcp85-temp-2036-2065": {
+   "wert": 2,
+   "spanne": [
+    1.5,
+    2.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-soemmerda-rcp85-temp-2036-2065",
+   "fundstelle": "Klimaausblick Sömmerda V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 5"
+  },
+  "klp-gerics-soemmerda-rcp85-temp-2069-2098": {
+   "wert": 3.5,
+   "spanne": [
+    3,
+    4.4
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-soemmerda-rcp85-temp-2069-2098",
+   "fundstelle": "Klimaausblick Sömmerda V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 20"
+  },
+  "klp-gerics-sonneberg-rcp26-nieder-sommer-2069-2098": {
+   "wert": 2.1,
+   "spanne": [
+    -6.8,
+    9.5
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-sonneberg-rcp26-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Sonneberg V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 294"
+  },
+  "klp-gerics-sonneberg-rcp26-temp-2036-2065": {
+   "wert": 1.3,
+   "spanne": [
+    1,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-sonneberg-rcp26-temp-2036-2065",
+   "fundstelle": "Klimaausblick Sonneberg V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 3"
+  },
+  "klp-gerics-sonneberg-rcp26-temp-2069-2098": {
+   "wert": 1.3,
+   "spanne": [
+    0.9,
+    1.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-sonneberg-rcp26-temp-2069-2098",
+   "fundstelle": "Klimaausblick Sonneberg V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 18"
+  },
+  "klp-gerics-sonneberg-rcp45-nieder-sommer-2069-2098": {
+   "wert": -3.9,
+   "spanne": [
+    -10.7,
+    13.8
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-sonneberg-rcp45-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Sonneberg V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 295"
+  },
+  "klp-gerics-sonneberg-rcp45-temp-2036-2065": {
+   "wert": 1.7,
+   "spanne": [
+    1.2,
+    2.3
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-sonneberg-rcp45-temp-2036-2065",
+   "fundstelle": "Klimaausblick Sonneberg V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 4"
+  },
+  "klp-gerics-sonneberg-rcp45-temp-2069-2098": {
+   "wert": 2.1,
+   "spanne": [
+    1.7,
+    2.9
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-sonneberg-rcp45-temp-2069-2098",
+   "fundstelle": "Klimaausblick Sonneberg V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 19"
+  },
+  "klp-gerics-sonneberg-rcp85-nieder-sommer-2069-2098": {
+   "wert": -6.3,
+   "spanne": [
+    -17.2,
+    7.9
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-sonneberg-rcp85-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Sonneberg V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 296"
+  },
+  "klp-gerics-sonneberg-rcp85-temp-2036-2065": {
+   "wert": 2,
+   "spanne": [
+    1.6,
+    2.6
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-sonneberg-rcp85-temp-2036-2065",
+   "fundstelle": "Klimaausblick Sonneberg V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 5"
+  },
+  "klp-gerics-sonneberg-rcp85-temp-2069-2098": {
+   "wert": 3.6,
+   "spanne": [
+    3.1,
+    4.6
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-sonneberg-rcp85-temp-2069-2098",
+   "fundstelle": "Klimaausblick Sonneberg V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 20"
+  },
+  "klp-gerics-suhl-rcp26-nieder-sommer-2069-2098": {
+   "wert": -0.8,
+   "spanne": [
+    -8.6,
+    9.8
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-suhl-rcp26-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Suhl V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 294"
+  },
+  "klp-gerics-suhl-rcp26-temp-2036-2065": {
+   "wert": 1.3,
+   "spanne": [
+    1,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-suhl-rcp26-temp-2036-2065",
+   "fundstelle": "Klimaausblick Suhl V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 3"
+  },
+  "klp-gerics-suhl-rcp26-temp-2069-2098": {
+   "wert": 1.2,
+   "spanne": [
+    0.9,
+    1.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-suhl-rcp26-temp-2069-2098",
+   "fundstelle": "Klimaausblick Suhl V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 18"
+  },
+  "klp-gerics-suhl-rcp45-nieder-sommer-2069-2098": {
+   "wert": -5,
+   "spanne": [
+    -12.2,
+    13.1
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-suhl-rcp45-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Suhl V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 295"
+  },
+  "klp-gerics-suhl-rcp45-temp-2036-2065": {
+   "wert": 1.6,
+   "spanne": [
+    1.2,
+    2.3
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-suhl-rcp45-temp-2036-2065",
+   "fundstelle": "Klimaausblick Suhl V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 4"
+  },
+  "klp-gerics-suhl-rcp45-temp-2069-2098": {
+   "wert": 2.1,
+   "spanne": [
+    1.7,
+    2.9
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-suhl-rcp45-temp-2069-2098",
+   "fundstelle": "Klimaausblick Suhl V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 19"
+  },
+  "klp-gerics-suhl-rcp85-nieder-sommer-2069-2098": {
+   "wert": -7.2,
+   "spanne": [
+    -17.9,
+    7.6
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-suhl-rcp85-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Suhl V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 296"
+  },
+  "klp-gerics-suhl-rcp85-temp-2036-2065": {
+   "wert": 2,
+   "spanne": [
+    1.6,
+    2.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-suhl-rcp85-temp-2036-2065",
+   "fundstelle": "Klimaausblick Suhl V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 5"
+  },
+  "klp-gerics-suhl-rcp85-temp-2069-2098": {
+   "wert": 3.6,
+   "spanne": [
+    3.1,
+    4.5
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-suhl-rcp85-temp-2069-2098",
+   "fundstelle": "Klimaausblick Suhl V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 20"
+  },
+  "klp-gerics-unstrut-hainich-rcp26-nieder-sommer-2069-2098": {
+   "wert": 3.7,
+   "spanne": [
+    -6.4,
+    15.2
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-unstrut-hainich-rcp26-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Unstrut-Hainich-Kreis V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 294"
+  },
+  "klp-gerics-unstrut-hainich-rcp26-temp-2036-2065": {
+   "wert": 1.3,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-unstrut-hainich-rcp26-temp-2036-2065",
+   "fundstelle": "Klimaausblick Unstrut-Hainich-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 3"
+  },
+  "klp-gerics-unstrut-hainich-rcp26-temp-2069-2098": {
+   "wert": 1.2,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-unstrut-hainich-rcp26-temp-2069-2098",
+   "fundstelle": "Klimaausblick Unstrut-Hainich-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 18"
+  },
+  "klp-gerics-unstrut-hainich-rcp45-nieder-sommer-2069-2098": {
+   "wert": 1.2,
+   "spanne": [
+    -9.1,
+    22.1
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-unstrut-hainich-rcp45-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Unstrut-Hainich-Kreis V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 295"
+  },
+  "klp-gerics-unstrut-hainich-rcp45-temp-2036-2065": {
+   "wert": 1.6,
+   "spanne": [
+    1.1,
+    2.3
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-unstrut-hainich-rcp45-temp-2036-2065",
+   "fundstelle": "Klimaausblick Unstrut-Hainich-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 4"
+  },
+  "klp-gerics-unstrut-hainich-rcp45-temp-2069-2098": {
+   "wert": 2,
+   "spanne": [
+    1.6,
+    2.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-unstrut-hainich-rcp45-temp-2069-2098",
+   "fundstelle": "Klimaausblick Unstrut-Hainich-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 19"
+  },
+  "klp-gerics-unstrut-hainich-rcp85-nieder-sommer-2069-2098": {
+   "wert": -1.6,
+   "spanne": [
+    -13.1,
+    14.1
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-unstrut-hainich-rcp85-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Unstrut-Hainich-Kreis V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 296"
+  },
+  "klp-gerics-unstrut-hainich-rcp85-temp-2036-2065": {
+   "wert": 2,
+   "spanne": [
+    1.5,
+    2.4
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-unstrut-hainich-rcp85-temp-2036-2065",
+   "fundstelle": "Klimaausblick Unstrut-Hainich-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 5"
+  },
+  "klp-gerics-unstrut-hainich-rcp85-temp-2069-2098": {
+   "wert": 3.5,
+   "spanne": [
+    3,
+    4.4
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-unstrut-hainich-rcp85-temp-2069-2098",
+   "fundstelle": "Klimaausblick Unstrut-Hainich-Kreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 20"
+  },
+  "klp-gerics-wartburgkreis-rcp26-nieder-sommer-2069-2098": {
+   "wert": 2.6,
+   "spanne": [
+    -7.8,
+    13.6
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-wartburgkreis-rcp26-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Wartburgkreis V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 294"
+  },
+  "klp-gerics-wartburgkreis-rcp26-temp-2036-2065": {
+   "wert": 1.3,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-wartburgkreis-rcp26-temp-2036-2065",
+   "fundstelle": "Klimaausblick Wartburgkreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 3"
+  },
+  "klp-gerics-wartburgkreis-rcp26-temp-2069-2098": {
+   "wert": 1.2,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-wartburgkreis-rcp26-temp-2069-2098",
+   "fundstelle": "Klimaausblick Wartburgkreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 18"
+  },
+  "klp-gerics-wartburgkreis-rcp45-nieder-sommer-2069-2098": {
+   "wert": -0.6,
+   "spanne": [
+    -10.9,
+    19.3
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-wartburgkreis-rcp45-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Wartburgkreis V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 295"
+  },
+  "klp-gerics-wartburgkreis-rcp45-temp-2036-2065": {
+   "wert": 1.6,
+   "spanne": [
+    1.2,
+    2.3
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-wartburgkreis-rcp45-temp-2036-2065",
+   "fundstelle": "Klimaausblick Wartburgkreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 4"
+  },
+  "klp-gerics-wartburgkreis-rcp45-temp-2069-2098": {
+   "wert": 2,
+   "spanne": [
+    1.6,
+    2.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-wartburgkreis-rcp45-temp-2069-2098",
+   "fundstelle": "Klimaausblick Wartburgkreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 19"
+  },
+  "klp-gerics-wartburgkreis-rcp85-nieder-sommer-2069-2098": {
+   "wert": -3.4,
+   "spanne": [
+    -14.5,
+    12.5
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-wartburgkreis-rcp85-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Wartburgkreis V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 296"
+  },
+  "klp-gerics-wartburgkreis-rcp85-temp-2036-2065": {
+   "wert": 2,
+   "spanne": [
+    1.5,
+    2.4
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-wartburgkreis-rcp85-temp-2036-2065",
+   "fundstelle": "Klimaausblick Wartburgkreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 5"
+  },
+  "klp-gerics-wartburgkreis-rcp85-temp-2069-2098": {
+   "wert": 3.5,
+   "spanne": [
+    3,
+    4.4
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-wartburgkreis-rcp85-temp-2069-2098",
+   "fundstelle": "Klimaausblick Wartburgkreis V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 20"
+  },
+  "klp-gerics-weimar-rcp26-nieder-sommer-2069-2098": {
+   "wert": 2.2,
+   "spanne": [
+    -5.1,
+    16.1
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-weimar-rcp26-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Weimar V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 294"
+  },
+  "klp-gerics-weimar-rcp26-temp-2036-2065": {
+   "wert": 1.3,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-weimar-rcp26-temp-2036-2065",
+   "fundstelle": "Klimaausblick Weimar V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 3"
+  },
+  "klp-gerics-weimar-rcp26-temp-2069-2098": {
+   "wert": 1.2,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-weimar-rcp26-temp-2069-2098",
+   "fundstelle": "Klimaausblick Weimar V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 18"
+  },
+  "klp-gerics-weimar-rcp45-nieder-sommer-2069-2098": {
+   "wert": -0.3,
+   "spanne": [
+    -10.3,
+    19.8
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-weimar-rcp45-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Weimar V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 295"
+  },
+  "klp-gerics-weimar-rcp45-temp-2036-2065": {
+   "wert": 1.6,
+   "spanne": [
+    1.2,
+    2.3
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-weimar-rcp45-temp-2036-2065",
+   "fundstelle": "Klimaausblick Weimar V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 4"
+  },
+  "klp-gerics-weimar-rcp45-temp-2069-2098": {
+   "wert": 2,
+   "spanne": [
+    1.6,
+    2.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-weimar-rcp45-temp-2069-2098",
+   "fundstelle": "Klimaausblick Weimar V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 19"
+  },
+  "klp-gerics-weimar-rcp85-nieder-sommer-2069-2098": {
+   "wert": 0.3,
+   "spanne": [
+    -13.2,
+    12.1
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-weimar-rcp85-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Weimar V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 296"
+  },
+  "klp-gerics-weimar-rcp85-temp-2036-2065": {
+   "wert": 2,
+   "spanne": [
+    1.5,
+    2.4
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-weimar-rcp85-temp-2036-2065",
+   "fundstelle": "Klimaausblick Weimar V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 5"
+  },
+  "klp-gerics-weimar-rcp85-temp-2069-2098": {
+   "wert": 3.6,
+   "spanne": [
+    3,
+    4.4
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-weimar-rcp85-temp-2069-2098",
+   "fundstelle": "Klimaausblick Weimar V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 20"
+  },
+  "klp-gerics-weimarer-land-rcp26-nieder-sommer-2069-2098": {
+   "wert": 2.6,
+   "spanne": [
+    -4.5,
+    16
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-weimarer-land-rcp26-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Weimarer Land V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 294"
+  },
+  "klp-gerics-weimarer-land-rcp26-temp-2036-2065": {
+   "wert": 1.3,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-weimarer-land-rcp26-temp-2036-2065",
+   "fundstelle": "Klimaausblick Weimarer Land V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 3"
+  },
+  "klp-gerics-weimarer-land-rcp26-temp-2069-2098": {
+   "wert": 1.2,
+   "spanne": [
+    0.9,
+    1.7
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-weimarer-land-rcp26-temp-2069-2098",
+   "fundstelle": "Klimaausblick Weimarer Land V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 18"
+  },
+  "klp-gerics-weimarer-land-rcp45-nieder-sommer-2069-2098": {
+   "wert": 0,
+   "spanne": [
+    -10.2,
+    20
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-weimarer-land-rcp45-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Weimarer Land V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 295"
+  },
+  "klp-gerics-weimarer-land-rcp45-temp-2036-2065": {
+   "wert": 1.6,
+   "spanne": [
+    1.2,
+    2.3
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-weimarer-land-rcp45-temp-2036-2065",
+   "fundstelle": "Klimaausblick Weimarer Land V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 4"
+  },
+  "klp-gerics-weimarer-land-rcp45-temp-2069-2098": {
+   "wert": 2,
+   "spanne": [
+    1.6,
+    2.8
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-weimarer-land-rcp45-temp-2069-2098",
+   "fundstelle": "Klimaausblick Weimarer Land V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 19"
+  },
+  "klp-gerics-weimarer-land-rcp85-nieder-sommer-2069-2098": {
+   "wert": -0.2,
+   "spanne": [
+    -13.5,
+    12.5
+   ],
+   "einheit": "%",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-weimarer-land-rcp85-nieder-sommer-2069-2098",
+   "fundstelle": "Klimaausblick Weimarer Land V1.1, S. 24 (Juni/Juli/August); Datenprodukt-CSV Zeile 296"
+  },
+  "klp-gerics-weimarer-land-rcp85-temp-2036-2065": {
+   "wert": 2,
+   "spanne": [
+    1.5,
+    2.4
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-weimarer-land-rcp85-temp-2036-2065",
+   "fundstelle": "Klimaausblick Weimarer Land V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 5"
+  },
+  "klp-gerics-weimarer-land-rcp85-temp-2069-2098": {
+   "wert": 3.6,
+   "spanne": [
+    3,
+    4.4
+   ],
+   "einheit": "K",
+   "quelle": "gerics-2026-klimaausblick-landkreise",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-gerics-weimarer-land-rcp85-temp-2069-2098",
+   "fundstelle": "Klimaausblick Weimarer Land V1.1, S. 22 (jährliche Änderungen); Datenprodukt-CSV Zeile 20"
+  },
+  "klp-obs-th-niederschlag-sommer-1991-2020": {
+   "wert": 217,
+   "spanne": null,
+   "einheit": "mm",
+   "quelle": "dwd-cdc-2026-vieljaehrige-raster-kenntage",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-obs-th-niederschlag-sommer-1991-2020",
+   "fundstelle": "Raster precipitation_1991-2020_14; Flächenmittel je Naturraum eigene Rechnung"
+  },
+  "klp-obs-th-temp-sommer-1991-2020": {
+   "wert": 17.1,
+   "spanne": null,
+   "einheit": "°C",
+   "quelle": "dwd-cdc-2026-vieljaehrige-raster-kenntage",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-obs-th-temp-sommer-1991-2020",
+   "fundstelle": "Raster air_temp_mean_1991-2020_14; Flächenmittel je Naturraum eigene Rechnung"
+  },
+  "klp-pfad-ssp370-th-niederschlag-sommer-2020er": {
+   "wert": 2,
+   "spanne": [
+    -4.2,
+    8.2
+   ],
+   "einheit": "%",
+   "quelle": "dwd-2026-klimaatlas",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-pfad-ssp370-th-niederschlag-sommer-2020er",
+   "fundstelle": "Datendienst HYRAS-DE, JTS_SIMULATIONS_CP und JTS_OBSERVATIONS, Region DEG; 30-Jahres-Fenster 2010–2039; eigene Umrechnung auf 1991–2020"
+  },
+  "klp-pfad-ssp370-th-niederschlag-sommer-2030er": {
+   "wert": -0.5,
+   "spanne": [
+    -7,
+    6.5
+   ],
+   "einheit": "%",
+   "quelle": "dwd-2026-klimaatlas",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-pfad-ssp370-th-niederschlag-sommer-2030er",
+   "fundstelle": "Datendienst HYRAS-DE, JTS_SIMULATIONS_CP und JTS_OBSERVATIONS, Region DEG; 30-Jahres-Fenster 2020–2049; eigene Umrechnung auf 1991–2020"
+  },
+  "klp-pfad-ssp370-th-niederschlag-sommer-2040er": {
+   "wert": 1.1,
+   "spanne": [
+    -11.4,
+    7.5
+   ],
+   "einheit": "%",
+   "quelle": "dwd-2026-klimaatlas",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-pfad-ssp370-th-niederschlag-sommer-2040er",
+   "fundstelle": "Datendienst HYRAS-DE, JTS_SIMULATIONS_CP und JTS_OBSERVATIONS, Region DEG; 30-Jahres-Fenster 2030–2059; eigene Umrechnung auf 1991–2020"
+  },
+  "klp-pfad-ssp370-th-niederschlag-sommer-2050er": {
+   "wert": -1,
+   "spanne": [
+    -11.7,
+    6.4
+   ],
+   "einheit": "%",
+   "quelle": "dwd-2026-klimaatlas",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-pfad-ssp370-th-niederschlag-sommer-2050er",
+   "fundstelle": "Datendienst HYRAS-DE, JTS_SIMULATIONS_CP und JTS_OBSERVATIONS, Region DEG; 30-Jahres-Fenster 2040–2069; eigene Umrechnung auf 1991–2020"
+  },
+  "klp-pfad-ssp370-th-niederschlag-sommer-2060er": {
+   "wert": -0.3,
+   "spanne": [
+    -11.2,
+    6.9
+   ],
+   "einheit": "%",
+   "quelle": "dwd-2026-klimaatlas",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-pfad-ssp370-th-niederschlag-sommer-2060er",
+   "fundstelle": "Datendienst HYRAS-DE, JTS_SIMULATIONS_CP und JTS_OBSERVATIONS, Region DEG; 30-Jahres-Fenster 2050–2079; eigene Umrechnung auf 1991–2020"
+  },
+  "klp-pfad-ssp370-th-niederschlag-sommer-2070er": {
+   "wert": -3.6,
+   "spanne": [
+    -12.4,
+    5.2
+   ],
+   "einheit": "%",
+   "quelle": "dwd-2026-klimaatlas",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-pfad-ssp370-th-niederschlag-sommer-2070er",
+   "fundstelle": "Datendienst HYRAS-DE, JTS_SIMULATIONS_CP und JTS_OBSERVATIONS, Region DEG; 30-Jahres-Fenster 2060–2089; eigene Umrechnung auf 1991–2020"
+  },
+  "klp-pfad-ssp370-th-niederschlag-sommer-2080er": {
+   "wert": -2.6,
+   "spanne": [
+    -17.2,
+    8.9
+   ],
+   "einheit": "%",
+   "quelle": "dwd-2026-klimaatlas",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-pfad-ssp370-th-niederschlag-sommer-2080er",
+   "fundstelle": "Datendienst HYRAS-DE, JTS_SIMULATIONS_CP und JTS_OBSERVATIONS, Region DEG; 30-Jahres-Fenster 2070–2099; eigene Umrechnung auf 1991–2020"
+  },
+  "klp-pfad-ssp370-th-temp-jahr-2020er": {
+   "wert": 0.48,
+   "spanne": [
+    -0.16,
+    0.76
+   ],
+   "einheit": "K",
+   "quelle": "dwd-2026-klimaatlas",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-pfad-ssp370-th-temp-jahr-2020er",
+   "fundstelle": "Datendienst HYRAS-DE, JTS_SIMULATIONS_CP und JTS_OBSERVATIONS, Region DEG; 30-Jahres-Fenster 2010–2039; eigene Umrechnung auf 1991–2020"
+  },
+  "klp-pfad-ssp370-th-temp-jahr-2030er": {
+   "wert": 0.61,
+   "spanne": [
+    -0.02,
+    0.89
+   ],
+   "einheit": "K",
+   "quelle": "dwd-2026-klimaatlas",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-pfad-ssp370-th-temp-jahr-2030er",
+   "fundstelle": "Datendienst HYRAS-DE, JTS_SIMULATIONS_CP und JTS_OBSERVATIONS, Region DEG; 30-Jahres-Fenster 2020–2049; eigene Umrechnung auf 1991–2020"
+  },
+  "klp-pfad-ssp370-th-temp-jahr-2040er": {
+   "wert": 0.97,
+   "spanne": [
+    0.34,
+    1.27
+   ],
+   "einheit": "K",
+   "quelle": "dwd-2026-klimaatlas",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-pfad-ssp370-th-temp-jahr-2040er",
+   "fundstelle": "Datendienst HYRAS-DE, JTS_SIMULATIONS_CP und JTS_OBSERVATIONS, Region DEG; 30-Jahres-Fenster 2030–2059; eigene Umrechnung auf 1991–2020"
+  },
+  "klp-pfad-ssp370-th-temp-jahr-2050er": {
+   "wert": 1.36,
+   "spanne": [
+    0.67,
+    1.55
+   ],
+   "einheit": "K",
+   "quelle": "dwd-2026-klimaatlas",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-pfad-ssp370-th-temp-jahr-2050er",
+   "fundstelle": "Datendienst HYRAS-DE, JTS_SIMULATIONS_CP und JTS_OBSERVATIONS, Region DEG; 30-Jahres-Fenster 2040–2069; eigene Umrechnung auf 1991–2020"
+  },
+  "klp-pfad-ssp370-th-temp-jahr-2060er": {
+   "wert": 1.72,
+   "spanne": [
+    1.03,
+    2.25
+   ],
+   "einheit": "K",
+   "quelle": "dwd-2026-klimaatlas",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-pfad-ssp370-th-temp-jahr-2060er",
+   "fundstelle": "Datendienst HYRAS-DE, JTS_SIMULATIONS_CP und JTS_OBSERVATIONS, Region DEG; 30-Jahres-Fenster 2050–2079; eigene Umrechnung auf 1991–2020"
+  },
+  "klp-pfad-ssp370-th-temp-jahr-2070er": {
+   "wert": 2.17,
+   "spanne": [
+    1.34,
+    2.86
+   ],
+   "einheit": "K",
+   "quelle": "dwd-2026-klimaatlas",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-pfad-ssp370-th-temp-jahr-2070er",
+   "fundstelle": "Datendienst HYRAS-DE, JTS_SIMULATIONS_CP und JTS_OBSERVATIONS, Region DEG; 30-Jahres-Fenster 2060–2089; eigene Umrechnung auf 1991–2020"
+  },
+  "klp-pfad-ssp370-th-temp-jahr-2080er": {
+   "wert": 2.58,
+   "spanne": [
+    1.63,
+    3.6
+   ],
+   "einheit": "K",
+   "quelle": "dwd-2026-klimaatlas",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#klp-pfad-ssp370-th-temp-jahr-2080er",
+   "fundstelle": "Datendienst HYRAS-DE, JTS_SIMULATIONS_CP und JTS_OBSERVATIONS, Region DEG; 30-Jahres-Fenster 2070–2099; eigene Umrechnung auf 1991–2020"
+  },
   "lagerverzoegerung-schadholz-max": {
    "wert": 6,
    "spanne": null,
@@ -2080,6 +4832,72 @@
    "status": "belegt",
    "herkunft": "wissen/zahlen/klima-schaeden.json#lagerverzoegerung-schadholz-max",
    "fundstelle": "gedruckt S. 24–25 (PDF-S. 14)"
+  },
+  "nonne-1994-frassflaeche-fichte-th": {
+   "wert": 345,
+   "spanne": null,
+   "einheit": "ha",
+   "quelle": "baier-1996-nonne-fichte-thueringen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#nonne-1994-frassflaeche-fichte-th",
+   "fundstelle": "S. 147"
+  },
+  "nonne-1994-kahlfrass-th": {
+   "wert": 34,
+   "spanne": null,
+   "einheit": "ha",
+   "quelle": "tlt-1995-drs-2-687-dimilin",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#nonne-1994-kahlfrass-th",
+   "fundstelle": "S. 3"
+  },
+  "nonne-1994-zwangsnutzung-je-ha-th": {
+   "wert": 420,
+   "spanne": null,
+   "einheit": "fm/ha",
+   "quelle": "baier-1996-nonne-fichte-thueringen",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#nonne-1994-zwangsnutzung-je-ha-th",
+   "fundstelle": "S. 145 (eigene Rechnung 13.000 fm / 31 ha = 419)"
+  },
+  "nonne-gefaehrdete-bestaende-mischanteil-max": {
+   "wert": 30,
+   "spanne": null,
+   "einheit": "%",
+   "quelle": "nwfva-2018-arbeitsanweisungen-kiefer-nonne",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#nonne-gefaehrdete-bestaende-mischanteil-max",
+   "fundstelle": "AA Nonne S. 1"
+  },
+  "nonne-gefaehrdetes-alter": {
+   "wert": null,
+   "spanne": [
+    30,
+    80
+   ],
+   "einheit": "Jahre",
+   "quelle": "nwfva-2018-arbeitsanweisungen-kiefer-nonne",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#nonne-gefaehrdetes-alter",
+   "fundstelle": "AA Nonne S. 1"
+  },
+  "nonne-warnschwelle-falter": {
+   "wert": 1000,
+   "spanne": null,
+   "einheit": "Falter je Falle und Saison",
+   "quelle": "nwfva-2026-waldschutzinfo-kgs-nonne",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/schadfaktoren-klimaprojektionen.json#nonne-warnschwelle-falter",
+   "fundstelle": "S. 2"
+  },
+  "nonne-wiederkehr-fichte-th": {
+   "wert": 27,
+   "spanne": null,
+   "einheit": "Jahre",
+   "quelle": "baier-1996-nonne-fichte-thueringen",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/ereignismodul.json#nonne-wiederkehr-fichte-th",
+   "fundstelle": "S. 145 (eigene Rechnung: 192 Jahre / 7)"
   },
   "rn-absterberate-alle-mittel-st": {
    "wert": 0.7,
@@ -2502,6 +5320,15 @@
    "fundstelle": "Tabelle NT000542, Ansicht Insgesamt",
    "guete": "A"
   },
+  "schneebruch-1980-niederschlag-gera-2-tage": {
+   "wert": 66.7,
+   "spanne": null,
+   "einheit": "mm",
+   "quelle": "dwd-2026-tageswerte-kl-thueringen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#schneebruch-1980-niederschlag-gera-2-tage",
+   "fundstelle": "Station 1612, RSK 23.–24.04.1980 (Ergänzung 2026-12-21)"
+  },
   "schneebruch-1980-schadholz-th": {
    "wert": 1.5,
    "spanne": null,
@@ -2510,6 +5337,30 @@
    "status": "belegt",
    "herkunft": "wissen/zahlen/klima-schaeden.json#schneebruch-1980-schadholz-th",
    "fundstelle": "S. 83, Tab. 2"
+  },
+  "schneebruch-1981-niederschlag-schmuecke-15-tage": {
+   "wert": 218.5,
+   "spanne": [
+    200.6,
+    229.8
+   ],
+   "einheit": "mm",
+   "quelle": "dwd-2026-tageswerte-kl-thueringen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#schneebruch-1981-niederschlag-schmuecke-15-tage",
+   "fundstelle": "Stationen 4501, 1568, 2618, 4752, RSK (Ergänzung 2026-12-21)"
+  },
+  "schneebruch-1981-schadholz-je-ha-holzboden-th": {
+   "wert": 9.4,
+   "spanne": [
+    7.5,
+    10.1
+   ],
+   "einheit": "fm/ha",
+   "quelle": "arenhoevel-2017-fichte-thueringen",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#schneebruch-1981-schadholz-je-ha-holzboden-th",
+   "fundstelle": "S. 83, Tab. 2; Nenner 534.416 ha Holzboden aus ffk-gotha-2024-bwi4-thueringen, S. 2"
   },
   "schneebruch-1981-schadholz-th": {
    "wert": 5,
@@ -2520,6 +5371,27 @@
    "herkunft": "simulation/parameter/thueringen.json#schneebruch_1981_schadholz",
    "fundstelle": "S. 83, Tab. 2",
    "guete": "B"
+  },
+  "schneebruch-1981-schadholz-th-spanne": {
+   "wert": 5,
+   "spanne": [
+    4,
+    5.4
+   ],
+   "einheit": "Mio. fm",
+   "quelle": "arenhoevel-2017-fichte-thueringen",
+   "status": "umstritten",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#schneebruch-1981-schadholz-th-spanne",
+   "fundstelle": "S. 83, Tab. 2 (5 Mio.); Spanne aus profft-2020-waelder-noch-zu-retten PDF-S. 5 (>4,5 Mio. fm), freise-2005-relative-kronenlaenge-fichte S. 23–24 (5,4 Mio. Efm nach Gärtner 1987), nd-1984-schon-80-prozent-aufgearbeitet (>4 Mio. m³)"
+  },
+  "schneebruch-1981-stirnberg-schadholz-je-ha": {
+   "wert": 180,
+   "spanne": null,
+   "einheit": "fm/ha",
+   "quelle": "nwfva-2016-naturwaldreservat-stirnberg",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#schneebruch-1981-stirnberg-schadholz-je-ha",
+   "fundstelle": "S. 13"
   },
   "schneebruch-birke-anteil-gebogen": {
    "wert": 95,
@@ -2613,6 +5485,267 @@
    "status": "belegt",
    "herkunft": "wissen/zahlen/klima-schaeden.json#sturm-2022-februar-schadholz-th",
    "fundstelle": "S. 1"
+  },
+  "tw-boee-steiler-schadanstieg-lothar": {
+   "wert": null,
+   "spanne": [
+    31,
+    46
+   ],
+   "einheit": "m/s",
+   "quelle": "zeppenfeld-2023-wintersturm-boeen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-boee-steiler-schadanstieg-lothar",
+   "fundstelle": "S. 1050, Abb. 2"
+  },
+  "tw-dwd-warn-orkanartige-boeen": {
+   "wert": null,
+   "spanne": [
+    29,
+    32
+   ],
+   "einheit": "m/s",
+   "quelle": "dwd-2026-warnkriterien",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-dwd-warn-orkanartige-boeen",
+   "fundstelle": "Abschnitt Windböen"
+  },
+  "tw-dwd-warn-orkanboeen": {
+   "wert": 33,
+   "spanne": null,
+   "einheit": "m/s",
+   "quelle": "dwd-2026-warnkriterien",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-dwd-warn-orkanboeen",
+   "fundstelle": "Abschnitt Windböen"
+  },
+  "tw-dwd-warn-schwere-sturmboeen": {
+   "wert": null,
+   "spanne": [
+    25,
+    28
+   ],
+   "einheit": "m/s",
+   "quelle": "dwd-2026-warnkriterien",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-dwd-warn-schwere-sturmboeen",
+   "fundstelle": "Abschnitt Windböen"
+  },
+  "tw-feuerverbot-ab-wbi-stufe-th": {
+   "wert": 4,
+   "spanne": null,
+   "einheit": "Stufe",
+   "quelle": "thueringenforst-2026-waldbrandgefahrenstufenkarte",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-feuerverbot-ab-wbi-stufe-th",
+   "fundstelle": "Abschnitte Stufenerläuterung und Wichtiger Hinweis zur Genehmigung"
+  },
+  "tw-raureif-eis-lastzuschlag": {
+   "wert": null,
+   "spanne": [
+    50,
+    60
+   ],
+   "einheit": "%",
+   "quelle": "nykaenen-1997-schneeschaeden",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-raureif-eis-lastzuschlag",
+   "fundstelle": "S. 198"
+  },
+  "tw-schnee-akkumulation-temperatur": {
+   "wert": null,
+   "spanne": [
+    -3,
+    0.6
+   ],
+   "einheit": "°C",
+   "quelle": "nykaenen-1997-schneeschaeden",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-schnee-akkumulation-temperatur",
+   "fundstelle": "S. 197 Abb. 1; S. 198"
+  },
+  "tw-schnee-niederschlag-maessig": {
+   "wert": 40,
+   "spanne": null,
+   "einheit": "mm",
+   "quelle": "nykaenen-1997-schneeschaeden",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-schnee-niederschlag-maessig",
+   "fundstelle": "S. 197, Abb. 1"
+  },
+  "tw-schnee-niederschlag-schwer": {
+   "wert": 60,
+   "spanne": null,
+   "einheit": "mm",
+   "quelle": "nykaenen-1997-schneeschaeden",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-schnee-niederschlag-schwer",
+   "fundstelle": "S. 197, Abb. 1"
+  },
+  "tw-schnee-wind-abwurf": {
+   "wert": 9,
+   "spanne": null,
+   "einheit": "m/s",
+   "quelle": "nykaenen-1997-schneeschaeden",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-schnee-wind-abwurf",
+   "fundstelle": "S. 198"
+  },
+  "tw-schneelast-schaden-laubholz": {
+   "wert": 25,
+   "spanne": null,
+   "einheit": "kg/m²",
+   "quelle": "nykaenen-1997-schneeschaeden",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-schneelast-schaden-laubholz",
+   "fundstelle": "S. 198"
+  },
+  "tw-schneelast-schaden-nadelholz": {
+   "wert": 50,
+   "spanne": null,
+   "einheit": "kg/m²",
+   "quelle": "nykaenen-1997-schneeschaeden",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-schneelast-schaden-nadelholz",
+   "fundstelle": "S. 198"
+  },
+  "tw-smi-extreme-duerre": {
+   "wert": null,
+   "spanne": [
+    0.02,
+    0.05
+   ],
+   "einheit": "SMI (Perzentil 0–1)",
+   "quelle": "ufz-2026-duerremonitor",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-smi-extreme-duerre",
+   "fundstelle": "Abschnitt Was bedeutet Dürre?"
+  },
+  "tw-smi-schwere-duerre": {
+   "wert": null,
+   "spanne": [
+    0.05,
+    0.1
+   ],
+   "einheit": "SMI (Perzentil 0–1)",
+   "quelle": "ufz-2026-duerremonitor",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-smi-schwere-duerre",
+   "fundstelle": "Abschnitt Was bedeutet Dürre?"
+  },
+  "tw-spaetfrost-lt50-blattaustritt-laubbaum": {
+   "wert": null,
+   "spanne": [
+    -8.5,
+    -3.2
+   ],
+   "einheit": "°C",
+   "quelle": "lenz-2015-dissertation-frostresistenz",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-spaetfrost-lt50-blattaustritt-laubbaum",
+   "fundstelle": "PDF-S. 32"
+  },
+  "tw-spaetfrost-lt50-buche-austrieb": {
+   "wert": -4.8,
+   "spanne": null,
+   "einheit": "°C",
+   "quelle": "lenz-2015-dissertation-frostresistenz",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-spaetfrost-lt50-buche-austrieb",
+   "fundstelle": "PDF-S. 65"
+  },
+  "tw-spaetfrost-lt50-esche-blattaustritt": {
+   "wert": -3.2,
+   "spanne": null,
+   "einheit": "°C",
+   "quelle": "lenz-2015-dissertation-frostresistenz",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-spaetfrost-lt50-esche-blattaustritt",
+   "fundstelle": "PDF-S. 32"
+  },
+  "tw-spaetfrost-lt50-knospenaufbruch-spaetaustreiber": {
+   "wert": -6,
+   "spanne": null,
+   "einheit": "°C",
+   "quelle": "lenz-2015-dissertation-frostresistenz",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-spaetfrost-lt50-knospenaufbruch-spaetaustreiber",
+   "fundstelle": "PDF-S. 32"
+  },
+  "tw-sturm-relativrisiko-fichte-buche-30ms": {
+   "wert": 3,
+   "spanne": null,
+   "einheit": "Faktor",
+   "quelle": "zeppenfeld-2023-wintersturm-boeen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-sturm-relativrisiko-fichte-buche-30ms",
+   "fundstelle": "S. 1051–1052"
+  },
+  "tw-ufz-nfk-beginnender-trockenstress": {
+   "wert": 50,
+   "spanne": null,
+   "einheit": "% nFK",
+   "quelle": "ufz-2026-duerremonitor",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-ufz-nfk-beginnender-trockenstress",
+   "fundstelle": "Abschnitt Was ist das pflanzenverfügbare Bodenwasser?"
+  },
+  "tw-ufz-nfk-trockenstress": {
+   "wert": 30,
+   "spanne": null,
+   "einheit": "% nFK",
+   "quelle": "ufz-2026-duerremonitor",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-ufz-nfk-trockenstress",
+   "fundstelle": "Abschnitt Was ist das pflanzenverfügbare Bodenwasser?"
+  },
+  "tw-waldsperrung-ab-wbi-stufe-th": {
+   "wert": 5,
+   "spanne": null,
+   "einheit": "Stufe",
+   "quelle": "thueringenforst-2026-waldbrandgefahrenstufenkarte",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-waldsperrung-ab-wbi-stufe-th",
+   "fundstelle": "Abschnitt Maßnahmen der Forstämter bei Waldbrandgefahr"
+  },
+  "tw-wbi-ge4-tage-gera-1961-1990": {
+   "wert": 19.5,
+   "spanne": null,
+   "einheit": "Tage/Jahr",
+   "quelle": "dwd-2026-wbi-nachberechnung",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-wbi-ge4-tage-gera-1961-1990",
+   "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung"
+  },
+  "tw-wbi-ge4-tage-gera-1991-2020": {
+   "wert": 31.4,
+   "spanne": null,
+   "einheit": "Tage/Jahr",
+   "quelle": "dwd-2026-wbi-nachberechnung",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-wbi-ge4-tage-gera-1991-2020",
+   "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung"
+  },
+  "tw-wbi-ge4-tage-gera-2011-2025": {
+   "wert": 37.5,
+   "spanne": null,
+   "einheit": "Tage/Jahr",
+   "quelle": "dwd-2026-wbi-nachberechnung",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-wbi-ge4-tage-gera-2011-2025",
+   "fundstelle": "Stationsdatei historical/recent v2-3--0, eigene Zählung"
+  },
+  "tw-wbi-karte-saison-th": {
+   "wert": null,
+   "spanne": [
+    3,
+    10
+   ],
+   "einheit": "Monate",
+   "quelle": "thueringenforst-2026-waldbrandgefahrenstufenkarte",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/tageswetter-schwellen.json#tw-wbi-karte-saison-th",
+   "fundstelle": "Einleitung"
   },
   "vorrat-bwi4-th": {
    "wert": 325,

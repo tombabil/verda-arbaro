@@ -872,7 +872,8 @@
     "geltung": "Ilm-Kreis (16070), Flächenmittel, RCP8.5",
     "quelle": "tlubn-2025-rekis-klimasteckbriefe",
     "fundstelle": "Seite Niederschlagsentwicklung, Tabelle",
-    "status": "belegt"
+    "status": "umstritten",
+    "anmerkung": "Streitstand: Die Kreissteckbriefe (ReKIS, RCP8.5) zeigen beim Sommerniederschlag eine weit stärkere Abnahme als die EURO-CORDEX-Auswertungen (GERICS-Klimaausblick, klp-gerics-*) und dem DWD-Referenz-Ensemble (CMIP6, klp-pfad-ssp370-*); siehe wissen/geodaten/klimaprojektionen-naturraeume-thueringen.md. Nur als oberer Prüfwert verwenden, nicht als Klimapfad."
   },
   {
     "id": "geo-proj-ilm-kreis-nieder-winter-2071-2100",
@@ -905,7 +906,8 @@
     "geltung": "Ilm-Kreis (16070), Flächenmittel, RCP8.5",
     "quelle": "tlubn-2025-rekis-klimasteckbriefe",
     "fundstelle": "Seite Heiße Tage, Tabelle",
-    "status": "belegt"
+    "status": "umstritten",
+    "anmerkung": "Streitstand: Die Kreissteckbriefe (ReKIS, RCP8.5) zeigen bei den heißen Tagen eine weit stärkere Zunahme als die EURO-CORDEX-Auswertungen (GERICS-Klimaausblick, klp-gerics-*) und dem DWD-Referenz-Ensemble (CMIP6, klp-pfad-ssp370-*); siehe wissen/geodaten/klimaprojektionen-naturraeume-thueringen.md. Nur als oberer Prüfwert verwenden, nicht als Klimapfad."
   },
   {
     "id": "geo-proj-ilm-kreis-sommertage-2071-2100",
@@ -994,7 +996,8 @@
     "geltung": "Landkreis Saalfeld-Rudolstadt (16073), Flächenmittel, RCP8.5",
     "quelle": "tlubn-2025-rekis-klimasteckbriefe",
     "fundstelle": "Seite Niederschlagsentwicklung, Tabelle",
-    "status": "belegt"
+    "status": "umstritten",
+    "anmerkung": "Streitstand: Die Kreissteckbriefe (ReKIS, RCP8.5) zeigen beim Sommerniederschlag eine weit stärkere Abnahme als die EURO-CORDEX-Auswertungen (GERICS-Klimaausblick, klp-gerics-*) und dem DWD-Referenz-Ensemble (CMIP6, klp-pfad-ssp370-*); siehe wissen/geodaten/klimaprojektionen-naturraeume-thueringen.md. Nur als oberer Prüfwert verwenden, nicht als Klimapfad."
   },
   {
     "id": "geo-proj-saalfeld-rudolstadt-nieder-winter-2071-2100",
@@ -1027,7 +1030,8 @@
     "geltung": "Landkreis Saalfeld-Rudolstadt (16073), Flächenmittel, RCP8.5",
     "quelle": "tlubn-2025-rekis-klimasteckbriefe",
     "fundstelle": "Seite Heiße Tage, Tabelle",
-    "status": "belegt"
+    "status": "umstritten",
+    "anmerkung": "Streitstand: Die Kreissteckbriefe (ReKIS, RCP8.5) zeigen bei den heißen Tagen eine weit stärkere Zunahme als die EURO-CORDEX-Auswertungen (GERICS-Klimaausblick, klp-gerics-*) und dem DWD-Referenz-Ensemble (CMIP6, klp-pfad-ssp370-*); siehe wissen/geodaten/klimaprojektionen-naturraeume-thueringen.md. Nur als oberer Prüfwert verwenden, nicht als Klimapfad."
   },
   {
     "id": "geo-proj-saalfeld-rudolstadt-sommertage-2071-2100",
@@ -1116,7 +1120,8 @@
     "geltung": "Unstrut-Hainich-Kreis (16064), Flächenmittel, RCP8.5",
     "quelle": "tlubn-2025-rekis-klimasteckbriefe",
     "fundstelle": "Seite Niederschlagsentwicklung, Tabelle",
-    "status": "belegt"
+    "status": "umstritten",
+    "anmerkung": "Streitstand: Die Kreissteckbriefe (ReKIS, RCP8.5) zeigen beim Sommerniederschlag eine weit stärkere Abnahme als die EURO-CORDEX-Auswertungen (GERICS-Klimaausblick, klp-gerics-*) und dem DWD-Referenz-Ensemble (CMIP6, klp-pfad-ssp370-*); siehe wissen/geodaten/klimaprojektionen-naturraeume-thueringen.md. Nur als oberer Prüfwert verwenden, nicht als Klimapfad."
   },
   {
     "id": "geo-proj-unstrut-hainich-nieder-winter-2071-2100",
@@ -1149,7 +1154,8 @@
     "geltung": "Unstrut-Hainich-Kreis (16064), Flächenmittel, RCP8.5",
     "quelle": "tlubn-2025-rekis-klimasteckbriefe",
     "fundstelle": "Seite Heiße Tage, Tabelle",
-    "status": "belegt"
+    "status": "umstritten",
+    "anmerkung": "Streitstand: Die Kreissteckbriefe (ReKIS, RCP8.5) zeigen bei den heißen Tagen eine weit stärkere Zunahme als die EURO-CORDEX-Auswertungen (GERICS-Klimaausblick, klp-gerics-*) und dem DWD-Referenz-Ensemble (CMIP6, klp-pfad-ssp370-*); siehe wissen/geodaten/klimaprojektionen-naturraeume-thueringen.md. Nur als oberer Prüfwert verwenden, nicht als Klimapfad."
   },
   {
     "id": "geo-proj-unstrut-hainich-sommertage-2071-2100",
@@ -1238,7 +1244,8 @@
     "geltung": "Saale-Holzland-Kreis (16074), Flächenmittel, RCP8.5",
     "quelle": "tlubn-2025-rekis-klimasteckbriefe",
     "fundstelle": "Seite Niederschlagsentwicklung, Tabelle",
-    "status": "belegt"
+    "status": "umstritten",
+    "anmerkung": "Streitstand: Die Kreissteckbriefe (ReKIS, RCP8.5) zeigen beim Sommerniederschlag eine weit stärkere Abnahme als die EURO-CORDEX-Auswertungen (GERICS-Klimaausblick, klp-gerics-*) und dem DWD-Referenz-Ensemble (CMIP6, klp-pfad-ssp370-*); siehe wissen/geodaten/klimaprojektionen-naturraeume-thueringen.md. Nur als oberer Prüfwert verwenden, nicht als Klimapfad."
   },
   {
     "id": "geo-proj-saale-holzland-nieder-winter-2071-2100",
@@ -1271,7 +1278,8 @@
     "geltung": "Saale-Holzland-Kreis (16074), Flächenmittel, RCP8.5",
     "quelle": "tlubn-2025-rekis-klimasteckbriefe",
     "fundstelle": "Seite Heiße Tage, Tabelle",
-    "status": "belegt"
+    "status": "umstritten",
+    "anmerkung": "Streitstand: Die Kreissteckbriefe (ReKIS, RCP8.5) zeigen bei den heißen Tagen eine weit stärkere Zunahme als die EURO-CORDEX-Auswertungen (GERICS-Klimaausblick, klp-gerics-*) und dem DWD-Referenz-Ensemble (CMIP6, klp-pfad-ssp370-*); siehe wissen/geodaten/klimaprojektionen-naturraeume-thueringen.md. Nur als oberer Prüfwert verwenden, nicht als Klimapfad."
   },
   {
     "id": "geo-proj-saale-holzland-sommertage-2071-2100",
@@ -1360,7 +1368,8 @@
     "geltung": "Landkreis Gotha (16067), Flächenmittel, RCP8.5",
     "quelle": "tlubn-2025-rekis-klimasteckbriefe",
     "fundstelle": "Seite Niederschlagsentwicklung, Tabelle",
-    "status": "belegt"
+    "status": "umstritten",
+    "anmerkung": "Streitstand: Die Kreissteckbriefe (ReKIS, RCP8.5) zeigen beim Sommerniederschlag eine weit stärkere Abnahme als die EURO-CORDEX-Auswertungen (GERICS-Klimaausblick, klp-gerics-*) und dem DWD-Referenz-Ensemble (CMIP6, klp-pfad-ssp370-*); siehe wissen/geodaten/klimaprojektionen-naturraeume-thueringen.md. Nur als oberer Prüfwert verwenden, nicht als Klimapfad."
   },
   {
     "id": "geo-proj-gotha-nieder-winter-2071-2100",
@@ -1393,7 +1402,8 @@
     "geltung": "Landkreis Gotha (16067), Flächenmittel, RCP8.5",
     "quelle": "tlubn-2025-rekis-klimasteckbriefe",
     "fundstelle": "Seite Heiße Tage, Tabelle",
-    "status": "belegt"
+    "status": "umstritten",
+    "anmerkung": "Streitstand: Die Kreissteckbriefe (ReKIS, RCP8.5) zeigen bei den heißen Tagen eine weit stärkere Zunahme als die EURO-CORDEX-Auswertungen (GERICS-Klimaausblick, klp-gerics-*) und dem DWD-Referenz-Ensemble (CMIP6, klp-pfad-ssp370-*); siehe wissen/geodaten/klimaprojektionen-naturraeume-thueringen.md. Nur als oberer Prüfwert verwenden, nicht als Klimapfad."
   },
   {
     "id": "geo-proj-gotha-sommertage-2071-2100",
@@ -1482,7 +1492,8 @@
     "geltung": "Landkreis Schmalkalden-Meiningen (16066), Flächenmittel, RCP8.5",
     "quelle": "tlubn-2025-rekis-klimasteckbriefe",
     "fundstelle": "Seite Niederschlagsentwicklung, Tabelle",
-    "status": "belegt"
+    "status": "umstritten",
+    "anmerkung": "Streitstand: Die Kreissteckbriefe (ReKIS, RCP8.5) zeigen beim Sommerniederschlag eine weit stärkere Abnahme als die EURO-CORDEX-Auswertungen (GERICS-Klimaausblick, klp-gerics-*) und dem DWD-Referenz-Ensemble (CMIP6, klp-pfad-ssp370-*); siehe wissen/geodaten/klimaprojektionen-naturraeume-thueringen.md. Nur als oberer Prüfwert verwenden, nicht als Klimapfad."
   },
   {
     "id": "geo-proj-schmalkalden-meiningen-nieder-winter-2071-2100",
@@ -1515,7 +1526,8 @@
     "geltung": "Landkreis Schmalkalden-Meiningen (16066), Flächenmittel, RCP8.5",
     "quelle": "tlubn-2025-rekis-klimasteckbriefe",
     "fundstelle": "Seite Heiße Tage, Tabelle",
-    "status": "belegt"
+    "status": "umstritten",
+    "anmerkung": "Streitstand: Die Kreissteckbriefe (ReKIS, RCP8.5) zeigen bei den heißen Tagen eine weit stärkere Zunahme als die EURO-CORDEX-Auswertungen (GERICS-Klimaausblick, klp-gerics-*) und dem DWD-Referenz-Ensemble (CMIP6, klp-pfad-ssp370-*); siehe wissen/geodaten/klimaprojektionen-naturraeume-thueringen.md. Nur als oberer Prüfwert verwenden, nicht als Klimapfad."
   },
   {
     "id": "geo-proj-schmalkalden-meiningen-sommertage-2071-2100",

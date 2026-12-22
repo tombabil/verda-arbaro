@@ -9,7 +9,8 @@
 import { normalisiereWitterung, witterungHistorisch, generationen, htiGefahr, REIHE_JAHRE } from './klima.js';
 import { schwierigkeit } from './schwierigkeit.js';
 import { grosssturm, sturmBestand, inMioFm, sturmAusMenge } from './sturm.js';
-import { grossschnee, schneeBestand } from './weitere.js';
+import { schneeBestand } from './weitere.js';
+import { grossschnee, mittelsturm, grundlastFaktor, nonneJahr, nonneBestand, spaetfrostJahr } from './grossereignisse.js';
 import { escheBestand } from './weitere.js';
 import { regionKaeferStart, regionKaeferJahr, grundlastSturmholzRegion, kaeferBestand } from './kaefer.js';
 import { duerreStress, duerreBestand, zuwachsfaktor } from './duerre.js';
@@ -29,7 +30,7 @@ export function dokumentierteStuerme() {
 
 /** Neuer Regionalzustand vor dem ersten Jahr (endemische Lage, kein Dürre-Gedächtnis). */
 export function regionStart(jahr, p = {}) {
-  return { jahr: jahr - 1, kaefer: regionKaeferStart(p.kaefer), duerre: { D: 0, htiVorjahr: 0 } };
+  return { jahr: jahr - 1, kaefer: regionKaeferStart(p.kaefer), duerre: { D: 0, htiVorjahr: 0 }, nonne: { phase: null, jahre: 0 } };
 }
 
 /**
@@ -38,7 +39,10 @@ export function regionStart(jahr, p = {}) {
  * @param {object} witterung Witterungsjahr (siehe klima.js)
  * @param {object|string} grad Schwierigkeitsgrad
  * @param {() => number} zufall
- * @param {object} [o] { grosssturm, grossschnee }: vorgegebene Ereignisse (null = keines, undefined = würfeln);
+ * @param {object} [o] { grosssturm, grossschnee, mittelsturm, nonne, spaetfrost }: vorgegebene Ereignisse
+ *   (null = keines, undefined = würfeln). Stand 5: Über diese Vorgaben lassen sich die Ereignisse später aus
+ *   Tageswerten auslösen statt aus Jahreswahrscheinlichkeiten (ausloeser.js, ereignisseAusTageswerten).
+ *   mittelsturm === false: Sturm-Grundlast ohne Zerlegung (Faktor 1, für die beobachtete Geschichte);
  *   { kaefer, duerre }: Parameter statt der Kalibrierung (nur für die Kalibrierung selbst)
  */
 export function regionJahr(region, witterung, grad, zufall, o = {}) {
@@ -47,21 +51,29 @@ export function regionJahr(region, witterung, grad, zufall, o = {}) {
   const jahr = w.jahr ?? region.jahr + 1;
   const gs = o.grosssturm !== undefined ? o.grosssturm : grosssturm(g, zufall);
   const gsch = o.grossschnee !== undefined ? o.grossschnee : grossschnee(g, zufall);
+  // Stand 5: neue Ereignistypen (grossereignisse.js); Ziehungen nach den bisherigen, damit Großsturm und
+  // Großschnee bei gleichem Zufallsstrom gleich bleiben
+  const ms = o.mittelsturm !== undefined ? o.mittelsturm : mittelsturm(g, zufall);
+  const nonne = o.nonne !== undefined ? o.nonne : nonneJahr(region.nonne, g, zufall);
+  const sf = o.spaetfrost !== undefined ? o.spaetfrost : spaetfrostJahr(g, zufall);
   const gen = generationen(w);
   const k = regionKaeferJahr(region.kaefer, {
     hti: w.hti, g: gen, witterung: w, sturmholzFichte: gs ? gs.sturmholzFichteMioM3 : 0, grundlast: grundlastSturmholzRegion(g.raten),
   }, o.kaefer);
   const D = duerreStress(region.duerre.D, region.duerre.htiVorjahr, o.duerre);
-  const neu = { jahr, kaefer: k.zustand, duerre: { D, htiVorjahr: htiGefahr(w.hti) } };
+  const neu = { jahr, kaefer: k.zustand, duerre: { D, htiVorjahr: htiGefahr(w.hti) }, nonne: nonne ?? { phase: null, jahre: 0 } };
   return {
     region: neu,
     info: {
       jahr, witterung: w, grad: g.id, grosssturm: gs, grossschnee: gsch, generationen: gen, htiGefahr: htiGefahr(w.hti),
+      mittelsturm: ms || null, sturmGrundlastFaktor: ms === false ? 1 : grundlastFaktor(g, ms || null),
+      nonne: nonne ?? { phase: null, jahre: 0 }, spaetfrost: sf,
+      klimapfad: w.klimapfad ?? null, klimaDelta: w.klimaDelta ?? null,
       kaefer: {
         dichteVorjahr: region.kaefer.dichte ?? region.kaefer.a, L: k.L, S: k.S, a: k.a, dichte: k.dichte, befallMioM3: k.V, H: k.zustand.H,
         stufen: k.stufen, dichteLand: k.dichteLand,
       },
-      duerre: { D },
+      duerre: { D, htiAusloeser: region.duerre.htiVorjahr },
     },
   };
 }
@@ -77,7 +89,7 @@ export function regionAusGeschichte(bisJahr, { abJahr = 1995, p = {} } = {}) {
   const verlauf = [];
   for (let j = abJahr; j <= bisJahr; j++) {
     const s = st[j] ? sturmAusMenge(st[j].name, st[j].mioFm) : null;
-    const r = regionJahr(region, witterungHistorisch(j), 'realistisch', () => 0.5, { grosssturm: s, grossschnee: null, kaefer: p.kaefer, duerre: p.duerre });
+    const r = regionJahr(region, witterungHistorisch(j), 'realistisch', () => 0.5, { grosssturm: s, grossschnee: null, mittelsturm: false, nonne: null, spaetfrost: null, kaefer: p.kaefer, duerre: p.duerre });
     region = r.region;
     verlauf.push(r.info);
   }
@@ -92,7 +104,8 @@ const ARTEN = () => Object.keys(annahme('sturm-artgruppen'));
  * @param {object} o.bestand Bestand des Kerns { flaeche, standort, baeume: [{ id, art, bhd, hoehe, alter, n, baumart? }] }
  * @param {object} o.info   info aus regionJahr für dieses Jahr
  * @param {object} [o.kontext] Lage: { hoehenstufe, hoeheUeberNN, vernaesst, randlage, jahreSeitEingriff,
- *   entnommenerGrundflaechenanteil, exposition, kuppe, swb, nachbarBefall, temperaturOffset, kaeferDisposition }
+ *   entnommenerGrundflaechenanteil, exposition, kuppe, swb, nachbarBefall, temperaturOffset, kaeferDisposition,
+ *   nutzung ('bewirtschaftet'), nonneBekaempft }
  * @param {object} [o.zustand] Zustand des Bestands aus dem Vorjahr (Rückgabe zustand)
  * @param {object} [o.aktionen] { sanierung, sturmholzAufarbeitung }: Anteile 0..1, null = Landesmittel
  * @param {() => number} o.zufall
@@ -109,7 +122,7 @@ export function bestandJahr({ bestand, info, kontext = {}, zustand = {}, aktione
   const rest = restListe(baeume);
   const gemein = { baeume, rest, flaeche: F, zufall, vol };
 
-  const sturm = sturmBestand({ ...gemein, kontext: ktx, grossereignis: info.grosssturm, grad: g });
+  const sturm = sturmBestand({ ...gemein, kontext: ktx, grossereignis: info.grosssturm, grundlastFaktor: info.sturmGrundlastFaktor ?? 1, grad: g });
   const schnee = schneeBestand({ ...gemein, kontext: ktx, grossereignis: info.grossschnee, grad: g });
   const sRef = annahme('kaefer-sanierung-referenz');
   const auf = aktionen.sturmholzAufarbeitung == null ? sRef : aktionen.sturmholzAufarbeitung;
@@ -126,11 +139,12 @@ export function bestandJahr({ bestand, info, kontext = {}, zustand = {}, aktione
     ...gemein, region: info.kaefer, witterung: info.witterung, kontext: ktx, zustand: zustand.kaefer ?? {},
     liegendFichte, sanierung: aktionen.sanierung ?? null, nester, bruchFichte,
   });
-  const duerre = duerreBestand({ ...gemein, D: info.duerre.D, kontext: ktx });
+  const duerre = duerreBestand({ ...gemein, D: info.duerre.D, htiAusloeser: info.duerre.htiAusloeser ?? null, kontext: ktx });
   const brand = brandBestand({ ...gemein, hti: info.htiGefahr ?? htiGefahr(info.witterung.hti) });
   const esche = escheBestand({ ...gemein, kontext: ktx });
+  const nonne = nonneBestand({ ...gemein, lage: info.nonne ?? null, kontext: ktx });
 
-  const abgaenge = [...sturm.abgaenge, ...schnee.abgaenge, ...kaefer.abgaenge, ...duerre.abgaenge, ...brand.abgaenge, ...esche.abgaenge];
+  const abgaenge = [...sturm.abgaenge, ...schnee.abgaenge, ...kaefer.abgaenge, ...duerre.abgaenge, ...brand.abgaenge, ...esche.abgaenge, ...nonne.abgaenge];
   const summe = {};
   for (const a of abgaenge) {
     const s = summe[a.ursache] || (summe[a.ursache] = { n: 0, volumen: 0 });
@@ -146,7 +160,10 @@ export function bestandJahr({ bestand, info, kontext = {}, zustand = {}, aktione
     zuwachsfaktor: zf,
     ereignisse: {
       grosssturm: info.grosssturm ? { name: info.grosssturm.name, getroffen: sturm.getroffen } : null,
-      grossschnee: info.grossschnee ? { name: info.grossschnee.name, getroffen: schnee.getroffen } : null,
+      grossschnee: info.grossschnee ? { name: info.grossschnee.name, typ: info.grossschnee.typ ?? null, getroffen: schnee.getroffen } : null,
+      mittelsturm: info.mittelsturm ? { name: info.mittelsturm.name } : null,
+      nonne: info.nonne?.phase ? { phase: info.nonne.phase, frass: nonne.frass, kahlfrass: nonne.kahlfrass } : null,
+      spaetfrost: info.spaetfrost ?? null,
       brand: brand.brand,
       kaefer: {
         druck: kaefer.druck, befallsanteil: kaefer.befallsanteil, generationen: kaefer.generationen, disposition: kaefer.disposition,

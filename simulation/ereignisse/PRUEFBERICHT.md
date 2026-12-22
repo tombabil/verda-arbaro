@@ -1,6 +1,6 @@
 # Prüfbericht Ereignismodul
 
-Stand 1: 2026-12-19 (Abschnitte 1–5). Stand 2: 2026-12-20 (Abschnitt 6). Stand 3: 2026-12-20 (Abschnitt 7). Stand 4: 2026-12-20 (Abschnitt 8). Nachführung auf berichtigte Eingangswerte: 2026-12-20 (Abschnitt 9, am Ende). Alle Werte lassen sich mit `node --test simulation/ereignisse/test/` und
+Stand 1: 2026-12-19 (Abschnitte 1–5). Stand 2: 2026-12-20 (Abschnitt 6). Stand 3: 2026-12-20 (Abschnitt 7). Stand 4: 2026-12-20 (Abschnitt 8). Nachführung auf berichtigte Eingangswerte: 2026-12-20 (Abschnitt 9). Stand 5: 2026-12-22 (Abschnitt 10, am Ende). Alle Werte lassen sich mit `node --test simulation/ereignisse/test/` und
 `kalibrierung.json` (Abschnitt `vergleich`) nachvollziehen. Die Toleranzen der Prüfungen sind bewusst weit.
 Sie fangen grobe Fehler ab, beweisen aber keine Güte. Die Abweichungen stehen hier offen.
 
@@ -1151,3 +1151,105 @@ $ cd simulation/ereignisse && node --test
 - `langzeit.test.js` und `doppelzaehlung.test.js` lesen `simulation/kern/koeffizienten.json` (nur die
   Sterblichkeits-Teilperioden). Der Kern wird parallel geändert (Lichtkoeffizient Buche/Tanne); ein Schwanken dieser
   Prüfungen wurde in diesem Lauf nicht beobachtet.
+
+## 10. Stand 5 (2026-12-22): Klimapfade, Phänologie, Lage der Buche, neue Ereignistypen
+
+Grundlage: Einträge der Wissensbasis zu Buchdrucker, Tageswetter, Jahreslauf, Ausfallraten, Prachtkäfer,
+Waldzustand, Relief, Klimaprojektionen (Naturräume, CMIP6) und Großereignissen. Die Kalibrierung ist unverändert
+(`kalibrierung.json ist aktuell`): Alle Änderungen wirken nur über Vorgaben, die die Kalibrierung nicht nutzt
+(Klimapfad „keiner“ in Realistisch, Bestandskontext, beobachtete Geschichte ohne Mittelsturm-Zerlegung).
+
+### 10.1 Verhaltensänderungen (alt → neu, Beleg)
+
+| Bereich | alt (Stand 4) | neu (Stand 5) | Beleg |
+|---|---|---|---|
+| Witterung Klimakrise | linear 2026 → 2085 auf 1961–1990 + 4,3 K und −25 % Sommerniederschlag (`geo-proj-mdl-rcp85-*`, MDK) | Klimapfad „stark“ am warm-trockenen Rand (P85/P15, `klp-pfad-ssp370-th-*`), ab 0 im Jahr 2005 | `klimaprojektionen-naturraeume-thueringen.md`: ReKIS/MDK nur oberer Prüfwert, Pfade schwach/mittel/stark |
+| Witterung Lehrjahre, Realistisch | ohne Verschiebung | unverändert (Pfad „keiner“), aber jeder Pfad wählbar (`mitKlimapfad`) | Aufgabe: Pfad als Rahmenbedingung |
+| Buchdrucker-Generationen | Gradtage oder Sommertemperatur | zusätzlich aus Tageswerten mit Schwärm-/Befallsschwelle, Flugschwelle, Winterruhe (nur wenn `witterung.tage` geliefert wird) | `buchdrucker-kupferstecher.md` (PHENIPS), Faktencheck Schwärmbeginn |
+| Lagefaktor Buche (Dürre) | Süd, Kuppe, Rand oder aufgelichtet: jedes allein ×1,5 | Hangposition und Einstrahlung je ×1,22, zusammen ≤ ×1,5; Rand/Auflichtung zählen als Einstrahlung, nicht zusätzlich; im Extremjahr halbe Differenz | `relief-und-stoerungen.md`, Vorschlag für die Module |
+| Zuschlag unterdrückte Bäume (Dürre) | immer | entfällt bei `kontext.nutzung = 'bewirtschaftet'`; ohne Angabe wie bisher | `laubbaum-krankheiten.md` (Meyer 2022) |
+| Großschnee | ein Typ, 1,5 oder 5 Mio. fm, nur Schneelage, 273 fm/ha (Kyrill) | zwei Typen: Spätfrühjahr 1,5 Mio. fm alle Lagen; Frühwinter 4/5/5,4 Mio. fm nach Grad, Schneelage; 180 fm/ha | `ereignis-schneebruch-1980-1981.md` |
+| Sturm-Grundlast | jedes Jahr gleich | mittelstarker Sturm (0,35/a, 0,13–0,29 Mio. fm) als Jahreszuschlag, ruhige Jahre ×0,67 (Realistisch); Erwartungswert gleich | `ereignis-niklas-2015.md`, `ereignis-sturmserie-februar-2022.md` |
+| Nonne | – | neuer Typ, Ursache `nonne` | `ereignis-nonne-1994-1996.md` |
+| Spätfrost | nur Schnittstelle | zusätzlich Regionsmeldung Extremjahr (1/30), kein Abgang | `spaetfrost.md` |
+| Zufallsstrom von `regionJahr` | zwei Ziehungen (Großsturm, Großschnee) | drei weitere (Mittelsturm, Nonne, Spätfrost) danach | – (deshalb andere Einzelläufe bei gleichem Startwert) |
+
+### 10.2 Witterung Klimakrise vorher und nachher
+
+20.000 Ziehungen je Jahr, Stand-4-Formel nachgerechnet (Mittel Sommertemperatur °C / Sommerniederschlag mm / HTI /
+Anteil HTI > 4,1 / Generationen aus der Sommertemperatur):
+
+| Jahr | alt Klimakrise | neu Klimakrise | Realistisch + mittel | Realistisch + stark (Mitte) | Realistisch |
+|---|---|---|---|---|---|
+| 2030 | 17,5 / 212 / 1,10 / 0,08 / 2,18 | 17,9 / 203 / 1,46 / 0,11 / 2,37 | 17,6 / 217 / 1,09 / 0,08 / 2,21 | 17,7 / 219 / 1,13 / 0,08 / 2,26 | 17,3 / 214 / 0,94 / 0,05 / 2,09 |
+| 2050 | 18,5 / 192 / 2,12 / 0,14 / 2,61 | 18,5 / 194 / 2,10 / 0,14 / 2,61 | 17,9 / 216 / 1,35 / 0,08 / 2,37 | 18,3 / 217 / 1,66 / 0,10 / 2,53 | wie 2030 |
+| 2085 | 20,3 / 157 / 4,46 / 0,50 / 2,98 | 20,7 / 185 / 4,49 / 0,50 / 3,00 | 18,4 / 216 / 1,74 / 0,10 / 2,56 | 19,7 / 210 / 3,16 / 0,16 / 2,93 | wie 2030 |
+
+Klimakrise wird in den ersten Jahrzehnten wärmer (der Pfad beginnt 2005, nicht 2026), ab etwa 2050 gleich hart wie
+bisher: weniger trocken, dafür wärmer; HTI und Anteil der Dürrejahre bleiben gleich.
+
+### 10.3 Klimastufen: verbleibende Fichtenstämme (Start nach der Geschichte bis 2026)
+
+`werkzeug/klimastufen.mjs`, planar-kollin / submontan / montan, in %:
+
+| Grad | nach 30 J. vorher | nach 30 J. neu | nach 50 J. vorher | nach 50 J. neu |
+|---|---|---|---|---|
+| Lehrjahre | 95 / 94 / 94 | 93 / 93 / 93 | 91 / 90 / 90 | 90 / 89 / 89 |
+| Realistisch | 77 / 82 / 84 | 76 / 81 / 83 | 62 / 70 / 73 | 63 / 70 / 73 |
+| Klimakrise | 45 / 54 / 60 | 42 / 50 / 58 | 11 / 18 / 27 | 10 / 16 / 25 |
+
+Lehrjahre und Realistisch ändern sich um 1–2 Punkte; das liegt im Rahmen der neuen Zufallsfolge (zusätzliche
+Ziehungen, Mittelsturm streut die Sturmjahre). Klimakrise verliert 1–4 Punkte durch die wärmeren 2030er und 2040er.
+
+### 10.4 Herabstufung der ReKIS-Kreiswerte
+
+In `wissen/zahlen/geodaten-standort.json` stehen die Kreiswerte zu Sommerniederschlag und heißen Tagen 2071–2100
+der sechs Kreise (Ilm-Kreis, Saalfeld-Rudolstadt, Unstrut-Hainich, Saale-Holzland, Gotha, Schmalkalden-Meiningen)
+jetzt auf `umstritten`, mit Anmerkung zum Streitstand; das sind zwölf Kennzahlen
+(`geo-proj-<kreis>-nieder-sommer-2071-2100`, `geo-proj-<kreis>-heisse-tage-2071-2100`). Kein anderer geo-proj-Wert
+wurde geändert. Betroffener Parameter: `szenario_rcp85_sommerniederschlag_2071_2100` (MDK-Wert) jetzt Güte C, mit
+Hinweis „nur oberer Prüfwert“ und Alternative `klp-pfad-ssp370-th-niederschlag-sommer-2080er`; Parametersatz neu
+gebaut. Das Modul nutzt die MDK-Werte nur noch in einer Prüfung (Klimakrise bleibt beim Sommerniederschlag
+innerhalb des MDK-Werts).
+
+### 10.5 Phänologie: Plausibilität
+
+Synthetische Jahre (Sinuskurve, Höchstwert = Mittel + 6 K) mit Wärmesummen 1.4.–30.9. wie im Jahreslauf:
+Becken (1.400–1.480 Gradtage) 2 wirksame Generationen, Kammlage (760–1.000) 1,0–1,5. Der Jahreslauf nennt als
+Obergrenze ohne Winterruhe 2,5 bzw. 1,4–1,8; die Winterruhe ab 7. August (15 h, Tiefland) bzw. 16. August (14,5 h)
+kürzt die dritte Generation. Ob die Häufigkeit dritter Generationen in Schleiz (5 von 10 Jahren,
+`em-phenips-dritte-generation-schleiz-th`) getroffen wird, lässt sich ohne Thüringer Tageswerte nicht prüfen; das Modul hat keine.
+
+### 10.6 Neue Spielannahmen
+
+`klimapfad-nullpunkt`, `klimapfad-umrechnung-1971-2000`, `klimapfad-fortschreibung`, `klimapfad-niederschlag-glaettung`,
+`klimapfad-grade`, `phenips-tageswerte`, `phenips-rechenbeginn`, `tageslaenge-astronomisch`,
+`diapause-tageslaenge-hoehenstufe`, `duerre-lage-extremjahr`, `nassschnee-typen`, `sturm-grundlast-mittelsturm`,
+`nonne-ablauf`, `spaetfrost-extremjahr`, `spaetfrost-austriebsfenster`, `spaetfrost-schwelle-art`,
+`nassschnee-summenfenster`. Entfallen: `klimakrise-rampe`. Neu begründet: `klima-sommerdelta-aus-jahresdelta`,
+`duerre-faktor-exposition-buche`, `duerre-unterdrueckte`.
+
+### 10.7 Bewusst nicht umgesetzt
+
+- Sanierungs-Wirkungskurve: Streitstand (80-%-Schwelle nicht belegt, Modellarbeiten nicht frei); unverändert.
+- Abwehrschwelle in Käfern je Baum: Das Modell rechnet mit Befallsdruck auf Bestände; die Schwelle (etwa 200,
+  Schätzung) bleibt Erläuterung.
+- Buchenprachtkäfer-Grenze 800–900 m: steckt im kalibrierten Buchen-Trockenschaden; eine eigene Höhengrenze wäre
+  ohne Kennzahl und Kalibrierziel eine Doppelzählung.
+- Eisanhang getrennt vom Schnee, Schadanteile je Bestand bei Spätfrost, Brandtage → Brände: keine Zahlen.
+- Übersetzung von Tagesklassen in Landesereignisse: nicht belegt, gehört zum künftigen Generator (README).
+- Naturraum-Abweichungen der Temperatur im Pfad „stark“ (±0,1–0,2 K): nach der Wissensbasis vernachlässigbar.
+
+### 10.8 Prüfungen
+
+Neu: `test/stand5.test.js` (23 Prüfungen). Geändert: Untergrenze der Sturm-Grundlast in `langzeit.test.js` von
+0,99 auf 0,95 (gemessen 0,984; die Zahl der Mittelsturm-Jahre streut). Ausgaben siehe Abschlussbericht des Moduls.
+
+```
+$ node --test simulation/ereignisse/test/
+ℹ tests 84   ℹ pass 84   ℹ fail 0   ℹ cancelled 0   ℹ skipped 0   ℹ todo 0
+$ node simulation/ereignisse/werkzeug/baue_kennzahlen.mjs --pruefen
+kennzahlen.json ist aktuell
+$ node simulation/ereignisse/werkzeug/kalibriere.mjs --pruefen
+kalibrierung.json ist aktuell
+```

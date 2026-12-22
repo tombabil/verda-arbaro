@@ -10,10 +10,14 @@
 // Fichte: Trockenschaden läuft über den Buchdrucker (w = 0).
 // Stand 2: dazu ein Zuschlag für unterdrückte Bäume (BHD < 0,5·Dq) nach dem Übersterben im Hainich 2016–2022
 // (Spielannahme duerre-unterdrueckte); die volumenbezogene Rate oben bleibt unverändert.
+// Stand 5: Lagefaktor der Buche nach wissen/klima-schaeden/relief-und-stoerungen.md aufgeteilt in Hangposition
+// (Rücken/Oberhang = kontext.kuppe) und Einstrahlung (Exposition Süd bis West, besonnter Rand, Auflichtung), zusammen
+// höchstens duerre-faktor-exposition-buche; in Extremjahren (oberstes HTI-Zehntel) halbe Differenz. Der Zuschlag
+// für unterdrückte Bäume stammt aus ungenutzten Beständen und entfällt bei kontext.nutzung === 'bewirtschaftet'.
 
 import { wert, wahl, annahme, kalibriert } from './kennzahlen.js';
 import { abgang } from './hilfen.js';
-import { witterungHistorisch } from './klima.js';
+import { witterungHistorisch, REIHE_JAHRE } from './klima.js';
 
 export function duerreParameter(p = null) {
   return p || { theta: kalibriert('duerre.theta'), mu: kalibriert('duerre.mu'), q: kalibriert('duerre.q') };
@@ -40,14 +44,47 @@ function kennSpanne(k) {
   return [wahl(`et-trockenstress-swb-schwelle-${k}`, 'unten'), wahl(`et-trockenstress-swb-schwelle-${k}`, 'oben')];
 }
 
+const EINSTRAHLUNG = new Set(['sued', 'suedwest', 'west']);
+let extremSchwelle = null;
+
+/** HTI-Schwelle des obersten Zehntels der beobachteten Sommer 1991–2020 (Spielannahme duerre-lage-extremjahr). */
+export function htiExtremSchwelle() {
+  if (extremSchwelle == null) {
+    const a = annahme('duerre-lage-extremjahr');
+    const [von, bis] = a.periode;
+    const h = [];
+    for (let j = Math.max(von, REIHE_JAHRE[0]); j <= Math.min(bis, REIHE_JAHRE[1]); j++) h.push(witterungHistorisch(j).hti);
+    h.sort((x, y) => x - y);
+    // Quantil durch lineare Interpolation der sortierten Werte
+    const pos = a.quantil * (h.length - 1);
+    const i = Math.floor(pos);
+    extremSchwelle = h[i] + (h[Math.min(i + 1, h.length - 1)] - h[i]) * (pos - i);
+  }
+  return extremSchwelle;
+}
+
+/**
+ * Lagefaktor der Buche bei Dürre. Zwei Merkmale mit je der Quadratwurzel des Gesamtfaktors, damit beide zusammen
+ * höchstens duerre-faktor-exposition-buche ergeben: Hangposition (kuppe) und Einstrahlung (Exposition Süd bis West,
+ * randlage oder aufgelichtet; diese zählen zusammen einmal, der Rand wird nicht eigens erhöht). In Extremjahren
+ * (kontext.extremjahr) halbiert sich die Differenz zu 1.
+ */
+export function lagefaktorBuche(kontext = {}) {
+  const gesamt = annahme('duerre-faktor-exposition-buche');
+  const je = Math.sqrt(gesamt);
+  let f = 1;
+  if (kontext.kuppe) f *= je;
+  if (EINSTRAHLUNG.has(kontext.exposition) || kontext.randlage || kontext.aufgelichtet) f *= je;
+  if (kontext.extremjahr) f = 1 + (f - 1) / 2;
+  return f;
+}
+
 /** Zusätzliche jährliche Absterbewahrscheinlichkeit eines Baums der Art bei Schadwirkung D. */
 export function duerreRate(art, D, kontext = {}, p = null) {
   const P = duerreParameter(p);
   const w = annahme('duerre-artgewichte')[art] ?? 0;
   let f = annahme('duerre-swb-faktoren')[swbKlasse(art, kontext.swb)];
-  if (art === 'buche' && (kontext.exposition === 'sued' || kontext.kuppe || kontext.randlage || kontext.aufgelichtet)) {
-    f *= annahme('duerre-faktor-exposition-buche');
-  }
+  if (art === 'buche') f *= lagefaktorBuche(kontext);
   return (P.q * D / wert(annahme('vorrat-bezug-nicht-fichte'))) * w * f;
 }
 
@@ -72,13 +109,19 @@ function dq(baeume, rest) {
   return n > 0 ? Math.sqrt(s / n) : 0;
 }
 
-export function duerreBestand({ baeume, rest, flaeche, D, kontext = {}, zufall, vol, p = null }) {
+/**
+ * @param {object} o  … htiAusloeser: HTI des Sommers, der die Schadwirkung D ausgelöst hat (Vorjahr; für die
+ *   Extremjahr-Regel des Lagefaktors), kontext.nutzung: 'bewirtschaftet' schaltet den Zuschlag für unterdrückte
+ *   Bäume ab (Herleitung aus ungenutzten Hainich-Flächen)
+ */
+export function duerreBestand({ baeume, rest, flaeche, D, htiAusloeser = null, kontext = {}, zufall, vol, p = null }) {
   const abgaenge = [];
   if (!(D > 0)) return { abgaenge };
+  const ktx = { ...kontext, extremjahr: kontext.extremjahr ?? (htiAusloeser != null && htiAusloeser >= htiExtremSchwelle()) };
   const grenze = annahme('duerre-unterdrueckte').grenze_bhd_zu_dq * dq(baeume, rest);
-  const zu = zuschlagUnterdrueckt(D, p);
+  const zu = kontext.nutzung === 'bewirtschaftet' ? 0 : zuschlagUnterdrueckt(D, p);
   for (const b of baeume) {
-    const r = duerreRate(b.art, D, kontext, p) + (b.bhd < grenze ? zu : 0);
+    const r = duerreRate(b.art, D, ktx, p) + (b.bhd < grenze ? zu : 0);
     if (r <= 0) continue;
     const ab = abgang({ baum: b, p: r, flaeche, zufall, rest, ursache: 'duerre', schadform: 'absterben', vol });
     if (ab) abgaenge.push(ab);

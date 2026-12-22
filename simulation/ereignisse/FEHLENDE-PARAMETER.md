@@ -21,6 +21,9 @@ Verweis im Code und löscht die Annahme.
 
 | Größe | Bedarf | Überbrückung |
 |---|---|---|
+| Rindentemperatur aus Lufttemperatur und Strahlung (PHENIPS) | Phänologie aus Tageswerten | Tagesmittel der Luft (`phenips-tageswerte`) |
+| Grenze Tiefland/Bergland der kritischen Tageslänge | Winterruhe je Höhenstufe | planar-kollin 15 h, sonst 14,5 h (`diapause-tageslaenge-hoehenstufe`) |
+| Thüringer Tageswerte zur Prüfung der dritten Generation | Prüfung gegen `em-phenips-dritte-generation-*` | nicht geprüft |
 | Generationenzahl je Jahr in Thüringen aus der Sommertemperatur (oder Gradtagsummen 1990–2026) | Eingang der Vermehrung | linear zwischen Mittel 1991–2020 (2 Generationen) und 2018 (3) (`generationen-bezug`) |
 | Temperaturgradient mit der Höhe in Thüringen | örtliche Generationenzahl | Abstand Beispielstandorte zum Landesmittel (`temperatur-offset-hoehenstufe`) |
 | Anteil der vor dem Ausflug sanierten Käferbäume im Landesmittel | Wirkung der Spieleraktion | 0,5 (`kaefer-sanierung-referenz`) |
@@ -52,11 +55,14 @@ Verweis im Code und löscht die Annahme.
 | Gewichtung Niederschlag/Temperatur im Trockenheitsmaß | Hitze-Trocken-Index | gleich (`hti-gewichte`) |
 | Absterben je Art in Abhängigkeit vom Trockenheitsmaß (Thüringen) | Artgewichte | Verhältnis der BWI-Teilperioden (`duerre-artgewichte`, sehr kleine Stichproben) |
 | Wirkung der Standortswasserbilanz auf das Absterben | Standortfaktor | 0,5 / 1 / 2 (`duerre-swb-faktoren`) |
-| Expositionsfaktor Buche (Süd, Kuppe, Rand) | Standortfaktor | 1,5 (`duerre-faktor-exposition-buche`) |
+| Expositions- und Hangpositionsfaktor Buche | Standortfaktor | zusammen höchstens 1,5, je √1,5, Extremjahr halbe Differenz (`duerre-faktor-exposition-buche`, `duerre-lage-extremjahr`) |
 | Douglasie und Tanne: Absterben bei Dürre | Artgewicht | wie Kiefer |
 | Zuwachsreaktion der Fichte | Zuwachsfaktor | wie die übrigen Arten (`zuwachs-duerre-linear`) |
 | Dürre-Übersterben unterdrückter Bäume je Größenklasse (Anteil der Bäume unter 0,5·Dq, Rate je Klasse) | Größenabhängigkeit des Dürreabgangs | ganzes Übersterben des Hainichs auf die Klasse unter 0,5·Dq, für alle Arten (`duerre-unterdrueckte`) |
-| Sommertemperatur Mitteldeutschland unter RCP8.5 (Median) | Pfad Klimakrise | Änderung der Jahresmitteltemperatur (`klima-sommerdelta-aus-jahresdelta`) |
+| Sommertemperatur je Klimapfad (Thüringen) | Generator | Änderung der Jahresmitteltemperatur (`klima-sommerdelta-aus-jahresdelta`) |
+| Umrechnung GERICS 1971–2000 → 1991–2020 als Kennzahl | Pfade schwach/mittel | 0,79 K aus dem Wissenseintrag (`klimapfad-umrechnung-1971-2000`) |
+| SSP1-2.6 des DWD für Thüringen | Pfad „schwach“ auf CMIP6 | GERICS RCP2.6 (CMIP5) |
+| Glättung und Fortschreibung der Pfade nach 2085 | Generator | `klimapfad-niederschlag-glaettung`, `klimapfad-fortschreibung` |
 
 ## Waldbrand
 
@@ -77,7 +83,18 @@ Verweis im Code und löscht die Annahme.
 | Häufigkeit von Eisanhang (Raureif, Eisregen) getrennt von Schnee | eigener Ereignistyp | nicht getrennt |
 | Eschenanteil innerhalb der Artengruppe ALH | Esche im Kern als eigene Art | Kennzeichen `baumart: 'esche'` am Baum |
 | Wirkung vernässter Standorte auf das Eschentriebsterben (Zahl) | Standortfaktor | 1,5 (`esche-faktor-vernaesst`) |
-| Eintrittswahrscheinlichkeit und Schadanteil Spätfrost je Bestand | Spätfrost als Ereignis | nur Schnittstelle |
+| Schadanteil Spätfrost je Bestand | Spätfrost als Abgang | nur Schnittstelle; Extremjahr 1/30 als Meldung (`spaetfrost-extremjahr`, Schätzung) |
+| Frosthärte der Nadelbäume nach Austrieb | Spätfrostschwelle | keine (`spaetfrost-schwelle-art`) |
+| Schadholz je ha im Schneebruch April 1980 | Schwere je getroffenem Bestand | Wert von 1981, 180 fm/ha (`nassschnee-typen`) |
+| Zuordnung Tagesklasse (Nassschnee, Böe) → Landesereignis | Ereignisse aus Tageswerten | nicht gesetzt; mit dem Generator zu eichen |
+
+## Nonne, mittelstarker Sturm
+
+| Größe | Bedarf | Überbrückung |
+|---|---|---|
+| Gefährdeter Anteil der Fichtenfläche | Trefferwahrscheinlichkeit im Fraßjahr | 0,1 (`nonne-ablauf`) |
+| Verlauf ohne Bekämpfung, Lichtfraß-Zuwachsverlust | Folgejahre, Zuwachs | ein Fraßjahr, Lichtfraß ohne Wirkung (`nonne-ablauf`) |
+| Verteilung mittelstarker Stürme auf Bestände | Schadbild | Zuschlag auf die Grundlast, erwartungstreu (`sturm-grundlast-mittelsturm`) |
 
 ## Allgemein
 

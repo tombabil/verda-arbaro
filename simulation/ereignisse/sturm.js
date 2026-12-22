@@ -10,6 +10,7 @@
 //     Schadholz / Kyrill-Schadholz. Ein Bestand wird mit diesem Anteil · M_Bestand / M_Land getroffen
 //     (M = Sturmholzrate je ha nach Artenmischung, Höhe und Standort); im getroffenen Bestand fällt je ha
 //     so viel Holz wie bei Kyrill, verteilt nach Gefährdung der Bäume.
+//  Stand 5: mittelstarke Stürme als Jahreszuschlag auf die Grundlast (grossereignisse.js, grundlastFaktor).
 
 import { wert, wahl, annahme, kennzahl } from './kennzahlen.js';
 import { abgang, bestandsgroessen, begrenze } from './hilfen.js';
@@ -94,13 +95,17 @@ export function sturmAusMenge(name, mioFm) {
  * Sturmschäden in einem Bestand.
  * @returns {{ abgaenge: object[], getroffen: boolean, sturmholzFichte: number }} sturmholzFichte in m³/ha
  */
-export function sturmBestand({ baeume, rest, flaeche, kontext = {}, grossereignis = null, grad, zufall, vol }) {
+/**
+ * grundlastFaktor: Faktor auf die Grundlast dieses Jahres (grossereignisse.js, grundlastFaktor: mittelstarker Sturm);
+ * ohne Angabe 1 wie bis Stand 4.
+ */
+export function sturmBestand({ baeume, rest, flaeche, kontext = {}, grossereignis = null, grundlastFaktor = 1, grad, zufall, vol }) {
   const { anteile } = bestandsgroessen(baeume.filter((b) => (rest.get(b.id) ?? 0) > 0));
   const fs = standortfaktor(kontext);
   const abgaenge = [];
   // 1. Grundlast
   for (const b of baeume) {
-    const p = baumrate(b, anteile, fs, grad.raten) / gruppenvorrat(b.art);
+    const p = grundlastFaktor * baumrate(b, anteile, fs, grad.raten) / gruppenvorrat(b.art);
     const ab = abgang({ baum: b, p, flaeche, zufall, rest, ursache: 'sturm', schadform: annahme('sturm-schadform'), vol });
     if (ab) abgaenge.push(ab);
   }

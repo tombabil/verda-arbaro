@@ -172,7 +172,7 @@ export function regionKaeferJahr(z, { hti, g, witterung = null, sturmholzFichte 
     // Vorratsanteilen w_c (Erneuerung und Wiederaufbau bringen Vorrat mit Λ = 0 hinzu). Ohne Mischung (ältere
     // Zustände) eine Komponente mit Λ.
     const komp0 = st.komp ?? [{ w: 1, Lam: Lam0 }];
-    const gk = witterung ? generationen(witterung, temperaturOffset(k)) : g;
+    const gk = witterung ? generationen(witterung, temperaturOffset(k), k) : g;
     const G = P.omega * (st.gv ?? gk) + (1 - P.omega) * gk;
     const d = B[k] / st.H0;
     const R = vermehrung(P, S, G, d, dm);
@@ -292,7 +292,7 @@ export function kaeferBestand({ baeume, rest, flaeche, region, witterung, kontex
     if (w > 0) vBefallsfaehig += w * vol(b.art, b.bhd, b.hoehe) * (rest.get(b.id) ?? 0);
   }
   const offset = kontext.temperaturOffset ?? temperaturOffset(kontext.hoehenstufe);
-  const gOrt = generationen(witterung, offset);
+  const gOrt = generationen(witterung, offset, kontext.hoehenstufe ?? 'planar_kollin');
   const st = region.stufen?.[kontext.hoehenstufe ?? 'planar_kollin'];
   const z = disposition({ kontext, zustand, st, zufall, rho: P.rho });
   let umgebung; let aUmgebung; let R;

@@ -58,16 +58,7 @@
    "wert": 1,
    "einheit": "Faktor",
    "bereich": "klima",
-   "begruendung": "Für den Pfad Klimakrise wird die Sommertemperatur um die projizierte Änderung der Jahresmitteltemperatur (geo-proj-mdl-rcp85-temp-2071-2100) verschoben; ein Mitteldeutschland-Wert für die Sommertemperatur unter RCP8.5 fehlt in der Wissensbasis (die CMIP6-Spanne cmip6-th-temp-sommer-2071-2100 ist ein Ensemble-Minimum bis -Maximum, kein Median)."
-  },
-  "klimakrise-rampe": {
-   "wert": [
-    2026,
-    2085
-   ],
-   "einheit": "Jahr",
-   "bereich": "klima",
-   "begruendung": "Die Klimaänderung des Pfads Klimakrise wächst linear von 0 im Jahr 2026 bis zum vollen Wert 2085 (Mitte der Projektionsperiode 2071–2100) und bleibt danach gleich."
+   "begruendung": "Die Klimapfade (klimapfade.js) liefern die Änderung der Jahresmitteltemperatur; die Sommertemperatur des Witterungsgenerators wird um denselben Betrag verschoben. Ein Thüringer Pfad für die Sommertemperatur fehlt in der Wissensbasis (die CMIP6-Spanne cmip6-th-temp-sommer-2071-2100 ist ein Ensemble-Minimum bis -Maximum, kein Median). Bis Stand 4 galt die Annahme für die RCP8.5-Änderung geo-proj-mdl-rcp85-temp-2071-2100."
   },
   "witterung-perioden": {
    "wert": {
@@ -245,7 +236,7 @@
    "wert": 1.5,
    "einheit": "Faktor",
    "bereich": "duerre",
-   "begruendung": "Südhänge, Kuppen, Bestandesränder und aufgelichtete Buchenbestände sind besonders gefährdet (nwfva-2019-waldschutzinfo-buche, S. 1, 5). Zahl ohne Beleg."
+   "begruendung": "Südhänge, Kuppen, Bestandesränder und aufgelichtete Buchenbestände sind besonders gefährdet (nwfva-2019-waldschutzinfo-buche, S. 1, 5). Zahl ohne Beleg. Stand 5 (wissen/klima-schaeden/relief-und-stoerungen.md, Vorschlag für die Module): Obergrenze für Hangposition und Einstrahlung zusammen, damit großräumig die Witterung bestimmend bleibt; jedes der beiden Merkmale trägt die Quadratwurzel (×1,22). Bis Stand 4 löste jedes Merkmal allein ×1,5 aus."
   },
   "duerre-swb-artzuordnung": {
    "wert": {
@@ -406,7 +397,7 @@
    },
    "einheit": "Zuordnung",
    "bereich": "duerre",
-   "begruendung": "Auf den ungenutzten Hainich-Flächen der Exploratorien starben in der Periode mit den Dürrejahren (Inventur 2 → 3) 3,15-mal so viele Bäume, wie das BWI-Grundmodell erwartet, vor allem Bäume unter halbem Dq (kk-sterben-hainich-2016-2022-verhaeltnis-bwi). Der Kern rechnet dieses Übersterben bewusst nicht ins Grundmodell. Das Ereignismodul gibt deshalb Bäumen mit BHD unter 0,5·Dq des Bestands einen Dürre-Zuschlag: (Verhältnis − 1) × Grundmodellrate der Hainich-Flächen (beobachtete Rate 2009–2016 ÷ Faktor beobachtet/Grundmodell), verteilt nach der Schadwirkung D des Jahres relativ zu ihrem Mittel 2016–2022. Annahmen: (1) das ganze Übersterben wird der Klasse unter 0,5·Dq zugeschrieben, als Zuschlag auf deren eigene Grundrate (das unterschätzt den Zuschlag, wenn die Klasse klein ist); (2) es gilt für alle Arten, obwohl die Flächen buchendominiert sind; (3) der volumenbezogene Dürreabgang (Altbuchen) bleibt unverändert daneben bestehen."
+   "begruendung": "Auf den ungenutzten Hainich-Flächen der Exploratorien starben in der Periode mit den Dürrejahren (Inventur 2 → 3) 3,15-mal so viele Bäume, wie das BWI-Grundmodell erwartet, vor allem Bäume unter halbem Dq (kk-sterben-hainich-2016-2022-verhaeltnis-bwi). Der Kern rechnet dieses Übersterben bewusst nicht ins Grundmodell. Das Ereignismodul gibt deshalb Bäumen mit BHD unter 0,5·Dq des Bestands einen Dürre-Zuschlag: (Verhältnis − 1) × Grundmodellrate der Hainich-Flächen (beobachtete Rate 2009–2016 ÷ Faktor beobachtet/Grundmodell), verteilt nach der Schadwirkung D des Jahres relativ zu ihrem Mittel 2016–2022. Annahmen: (1) das ganze Übersterben wird der Klasse unter 0,5·Dq zugeschrieben, als Zuschlag auf deren eigene Grundrate (das unterschätzt den Zuschlag, wenn die Klasse klein ist); (2) es gilt für alle Arten, obwohl die Flächen buchendominiert sind; (3) der volumenbezogene Dürreabgang (Altbuchen) bleibt unverändert daneben bestehen. Stand 5: Der Zuschlag gilt nicht für bewirtschaftete Bestände (kontext.nutzung = 'bewirtschaftet'): In hessischen Wirtschaftswäldern starben 2018–2019 anteilig mehr herrschende Buchen, in den ungenutzten Reservaten vor allem unterdrückte (meyer-2022-management-buchensterben-duerre, S. 1157, 1162, nach wissen/klima-schaeden/laubbaum-krankheiten.md); der Unterschied der Gesamtraten war nicht signifikant, deshalb bleibt die volumenbezogene Rate gleich. Ohne Angabe gilt der Zuschlag wie bisher."
   },
   "kaefer-befall-einheit": {
    "wert": "Efm o. R.",
@@ -471,6 +462,180 @@
    "einheit": "m, % des Neubefalls",
    "bereich": "kaefer",
    "begruendung": "Stand 4. Ausbreitungskern für den Abstand neuer Nester zur Quelle (Nester) und für das Gewicht der Nachbarbestände (nachbarBefall): 65,7 % des Neubefalls innerhalb 100 m, 96,4 % innerhalb 500 m vom Vorjahresbefall (Kautz et al. 2011, NP Bayerischer Wald, im Volltext gelesen), der Rest bis zur größten gemessenen Flugdistanz 1.094 m (dolezal-2016-ausbreitung-markierung). Innerhalb jedes Rings gleichmäßig über die Fläche verteilt (Spielannahme; die Quelle beschreibt eine inverse Potenzfunktion, deren Parameter nicht übernommen werden). Ersetzt die früher vorgesehene Angabe „95 % innerhalb 253 m“ (rs-kaefer-neubefall-distanz-95, nach Seidl et al. 2016), die in Kautz et al. 2011 nicht steht."
+  },
+  "klimapfad-nullpunkt": {
+   "wert": 2005,
+   "einheit": "Jahr",
+   "bereich": "klima",
+   "begruendung": "Die Klimapfade beginnen mit der Änderung 0 in der Mitte des Bezugszeitraums 1991–2020 und werden bis zu den Jahrzehnt- bzw. Zeitraummitten linear interpoliert (Regel in wissen/geodaten/klimaprojektionen-naturraeume-thueringen.md, Abschnitt „Bedeutung für die Simulation“, Status Schätzung). Ersetzt die Rampe klimakrise-rampe (2026 → 2085) von Stand 4."
+  },
+  "klimapfad-umrechnung-1971-2000": {
+   "wert": 0.79,
+   "einheit": "K",
+   "bereich": "klima",
+   "begruendung": "Die GERICS-Kreiswerte (klp-gerics-*-temp-*) beziehen sich auf 1971–2000. Für die Pfade „schwach“ und „mittel“ wird die beobachtete Erwärmung 1971–2000 → 1991–2020 von 0,79 K abgezogen (Wissensbasis, klimaprojektionen-naturraeume-thueringen.md, eigene Mittelung der DWD-Gebietsmittel; als Kennzahl nicht geführt). Der Niederschlag bleibt nach derselben Quelle auf 1971–2000 bezogen, weil der Unterschied kleiner ist als die Ensemblespanne."
+  },
+  "klimapfad-fortschreibung": {
+   "wert": {
+    "schwach": {
+     "temperatur_trend": 0,
+     "bis": 2100
+    },
+    "mittel": {
+     "temperatur_trend": 0.5,
+     "bis": 2100
+    },
+    "stark": {
+     "temperatur_trend": 1,
+     "bis": 2100
+    }
+   },
+   "einheit": "Anteil am Trend der letzten beiden Stützpunkte; Jahr",
+   "bereich": "klima",
+   "begruendung": "Nach dem letzten Stützpunkt: „schwach“ konstant, „mittel“ mit dem halben Trend, „stark“ mit dem Trend der 2070er/2080er (etwa +0,4 K je Jahrzehnt) bis 2100 und danach konstant; Niederschlag wie im letzten Stützpunkt. Regeln aus klimaprojektionen-naturraeume-thueringen.md (Vorschlag, Status Schätzung); die Grenze 2100 ist das Ende der Projektionen."
+  },
+  "klimapfad-niederschlag-glaettung": {
+   "wert": 3,
+   "einheit": "Jahrzehnte (gleitendes Mittel)",
+   "bereich": "klima",
+   "begruendung": "Die Sommerniederschlagspfade des Pfads „stark“ springen von Jahrzehnt zu Jahrzehnt, weil sich die Perzentile je Fenster neu zusammensetzen; die Wissensbasis empfiehlt Glätten ohne Verfahren. Gleitendes Mittel über drei Jahrzehnte (am Rand über zwei) als einfachste Wahl."
+  },
+  "klimapfad-grade": {
+   "wert": {
+    "lehrjahre": "keiner",
+    "realistisch": "keiner",
+    "klimakrise": "stark"
+   },
+   "einheit": "Klimapfad",
+   "bereich": "klima",
+   "begruendung": "Voreinstellung der Pfade je Schwierigkeitsgrad (schwierigkeit.js; der Pfad ist mit mitKlimapfad frei wählbar). Lehrjahre und Realistisch behalten die beobachteten Sommer ohne Verschiebung wie bis Stand 4; Klimakrise nutzt den Pfad „stark“ (bisher RCP8.5-MDK, den die Wissensbasis nur noch als oberen Prüfwert führt). Die Lage im Ensemble folgt dem Grad (raten: unten/wert/oben; oben = P85 Temperatur und P15 Niederschlag)."
+  },
+  "phenips-tageswerte": {
+   "wert": "Tagesmittel",
+   "einheit": "Rechenweise",
+   "bereich": "kaefer",
+   "begruendung": "PHENIPS rechnet mit stündlicher Rindentemperatur aus Lufttemperatur und Strahlung. Ohne Stunden- und Strahlungswerte nutzt phaenologie.js Tagesmittel der Luft für die Wärmesumme und die Tageshöchsttemperatur für die Flugschwelle. Dadurch werden besonnte Ränder unterschätzt (PHENIPS rechnet dort mit bis zu 2–4 K höherer Rindentemperatur)."
+  },
+  "phenips-rechenbeginn": {
+   "wert": 91,
+   "einheit": "Tag im Jahr",
+   "bereich": "kaefer",
+   "begruendung": "Die Wärmesumme beginnt nach PHENIPS am 1. April (buchdrucker-kupferstecher.md); Tag 91 im Gemeinjahr. In Schaltjahren beginnt die Rechnung damit am 31. März, was bei Wärmesummen unter 8,3 °C im März vernachlässigbar ist."
+  },
+  "tageslaenge-astronomisch": {
+   "wert": {
+    "breitengrad": 50.9,
+    "ekliptikschiefe": 23.44,
+    "tagversatz": 284,
+    "tage_im_jahr": 365,
+    "horizont_grad": -0.833
+   },
+   "einheit": "Grad, Tage",
+   "bereich": "kaefer",
+   "begruendung": "Tageslänge für die Diapause aus der Sonnendeklination (Näherung nach Cooper) mit Refraktion und Sonnenradius (−0,833° Horizont); Breite etwa Mitte Thüringens. Astronomische Konstanten, keine Biologie; ersetzbar durch gelieferte Tageslängen (Feld tageslaenge der Tageswerte)."
+  },
+  "diapause-tageslaenge-hoehenstufe": {
+   "wert": {
+    "planar_kollin": "fc-c-buchdrucker-diapause-krit-tageslaenge-tiefland",
+    "submontan": "buchdrucker-diapause-tageslaenge",
+    "montan": "buchdrucker-diapause-tageslaenge"
+   },
+   "einheit": "Kennung",
+   "bereich": "kaefer",
+   "begruendung": "Die Wissensbasis nennt eine kritische Tageslänge von etwa 15 h für das Tiefland und 14,5 h für das Bergland. Zuordnung der Höhenstufen: planar–kollin = Tiefland, submontan und montan = Bergland. Die Grenze ist nicht belegt."
+  },
+  "duerre-lage-extremjahr": {
+   "wert": {
+    "quantil": 0.9,
+    "periode": [
+     1991,
+     2020
+    ]
+   },
+   "einheit": "Quantil des HTI; Jahre",
+   "bereich": "duerre",
+   "begruendung": "In Extremjahren weiten sich die Buchenschäden auf Schatthänge und tiefgründige Böden aus (thierfelder-2020-extremjahre-laubwald, S. 10, nach relief-und-stoerungen.md); die Wissensbasis schlägt vor, die Lagedifferenz im obersten HTI-Zehntel zu halbieren (Spielannahme). Das Zehntel wird an den beobachteten Sommern 1991–2020 bestimmt, dem Bezug des HTI."
+  },
+  "nassschnee-typen": {
+   "wert": {
+    "nassschnee-fruehjahr": {
+     "name": "Nassschnee im Spätfrühjahr (Typ April 1980)",
+     "menge": "schneebruch-1980-schadholz-th",
+     "je_ha_getroffen": "schneebruch-1981-stirnberg-schadholz-je-ha",
+     "lage": "alle",
+     "monat": 4
+    },
+    "nassschnee-fruehwinter": {
+     "name": "Nassschnee im Frühwinter (Typ Dezember 1981)",
+     "menge": "schneebruch-1981-schadholz-th-spanne",
+     "je_ha_getroffen": "schneebruch-1981-stirnberg-schadholz-je-ha",
+     "lage": "schneelage",
+     "monat": 12
+    }
+   },
+   "einheit": "Kennung, Lage, Monat",
+   "bereich": "weitere",
+   "begruendung": "Die beiden Thüringer Großschneebrüche sind getrennte Ereignisse (wissen/ereignisse/ereignis-schneebruch-1980-1981.md): April 1980 in Ostthüringen (Gera 311 m, Bad Lobenstein 496 m; für Thüringen keine Höhenlage belegt, teils Kiefer), deshalb alle Lagen; Dezember 1981 im Thüringer Wald und Schiefergebirge, 400–900 m, deshalb nur die Schneelage (schneebruch-hoehenlage). Menge 1981 als umstrittene Spanne 4–5,4 Mio. fm, gewählt nach Schwierigkeitsgrad. Schadholz je ha im getroffenen Bestand: 180 fm/ha aus stark getroffenen Beständen der Rhön 1981; für 1980 gibt es keinen Hektarwert, der Wert von 1981 wird übernommen (bis Stand 4 für beide der Kyrill-Wert 273 fm/ha). Die Wahl des Typs ist gleichverteilt (je ein Ereignis 1946–2025)."
+  },
+  "sturm-grundlast-mittelsturm": {
+   "wert": "erwartungstreu",
+   "einheit": "Rechenweise",
+   "bereich": "sturm",
+   "begruendung": "Mittelstarke Stürme (gx-mittelsturm-*, Status Schätzung) verursachen Einzel- und Nesterwürfe und sind in der Grundlast 2020–2025 (Sabine 2020) schon enthalten. Damit nichts doppelt zählt, wird ihr Erwartungswert (Häufigkeit × Mitte der Mengenspanne, je ha Holzboden) von der Grundlast abgezogen und im Sturmjahr die gezogene Menge aufgeschlagen; der langjährige Erwartungswert der Grundlast bleibt gleich, die Jahre streuen stärker. Die Sturmserie Februar 2022 (Klasse 0,3–0,6 Mio. fm) bleibt in der Grundlast."
+  },
+  "nonne-ablauf": {
+   "wert": {
+    "warnjahre": 2,
+    "frassjahre": 1,
+    "anteil_gefaehrdet": 0.1
+   },
+   "einheit": "Jahre; Anteil der Fichtenfläche",
+   "bereich": "weitere",
+   "begruendung": "Nach ereignis-nonne-1994-1996.md überschritten die Fallenfänge 1992 die Warnschwelle (nonne-warnschwelle-falter), der Schaden folgte 1994: zwei Warnjahre, dann ein Fraßjahr wie 1994 (die Folgejahre wurden bekämpft und sind nicht als unbekämpfter Verlauf belegt). Startwahrscheinlichkeit 1/nonne-wiederkehr-fichte-th (Schätzung). Die Fraßfläche 1994 (345 ha) wird auf den gefährdeten Teil der Fichtenfläche bezogen; die Wissensbasis schätzt die Wahrscheinlichkeit je Fichtenbestand in Ostthüringen „um eine Größenordnung kleiner“ als landesweit, daher Anteil 0,1 (Spielannahme). Kahlfraß tötet die Fichten (Totalverlust, nonne-1994-zwangsnutzung-je-ha-th um 420 fm/ha), Lichtfraß bleibt ohne Abgang."
+  },
+  "spaetfrost-extremjahr": {
+   "wert": 0.0333,
+   "einheit": "Ereignisse/a",
+   "bereich": "weitere",
+   "begruendung": "In Sachsen seit 1991 ein Jahr über 5.000 ha Spätfrostschaden (2020), sonst meist bis 2.000 ha: ein Extremereignis in rund 30 Jahren (wissen/klima-schaeden/spaetfrost.md, eigene Ableitung, Status Schätzung); 1/30 je Jahr. Nur Regionsmeldung (info.spaetfrost); einen Schadanteil je Bestand gibt die Wissensbasis nicht her."
+  },
+  "spaetfrost-austriebsfenster": {
+   "wert": 5,
+   "einheit": "Tage (±)",
+   "bereich": "weitere",
+   "begruendung": "Vorschlag der Wissensbasis (tageswetter-thueringen.md, Ereignisse aus Tageswerten): Bodenminimum während des Austriebs ±5 Tage unter der Artschwelle. Die Fensterbreite ist nicht belegt."
+  },
+  "spaetfrost-schwelle-art": {
+   "wert": {
+    "buche": {
+     "kennung": "tw-spaetfrost-lt50-buche-austrieb"
+    },
+    "alh": {
+     "kennung": "tw-spaetfrost-lt50-esche-blattaustritt"
+    },
+    "eiche": {
+     "kennung": "tw-spaetfrost-lt50-blattaustritt-laubbaum",
+     "grenze": "oben"
+    },
+    "aln": {
+     "kennung": "tw-spaetfrost-lt50-blattaustritt-laubbaum",
+     "grenze": "oben"
+    },
+    "fichte": null,
+    "tanne": null,
+    "douglasie": null,
+    "kiefer": null,
+    "laerche": null
+   },
+   "einheit": "Kennung",
+   "bereich": "weitere",
+   "begruendung": "Spätfrostschwellen nach Austrieb: Buche −4,8 °C, Esche −3,2 °C (für ALH, deren gefährdetste Art), übrige Laubbäume die empfindliche Obergrenze der Spanne −8,5 bis −3,2 °C. Für Nadelbäume nennt die Wissensbasis keine Frosthärte nach Austrieb (offen), deshalb keine Schwelle."
+  },
+  "nassschnee-summenfenster": {
+   "wert": 5,
+   "einheit": "Tage",
+   "bereich": "weitere",
+   "begruendung": "Die Nassschnee-Schwellen der Wissensbasis (tw-schnee-niederschlag-maessig 40 mm, tw-schnee-niederschlag-schwer 60 mm) gelten für Summen über fünf Tage (tageswetter-thueringen.md); das Fenster ist Teil der Schwellendefinition, als Zahl aber nicht als Kennzahl geführt."
   }
  }
 }

@@ -16,14 +16,28 @@ const WURZEL = path.resolve(HIER, '..', '..', '..');
 const ZIEL = path.join(HIER, '..', 'kennzahlen.json');
 
 /** Kennungen, die das Modul (Modell und Tests) braucht, nach Verwendung gruppiert. */
+// Kreise mit GERICS-Klimaausblick (Pfade „schwach“ und „mittel“, klimapfade.js)
+export const GERICS_KREISE = [
+  'altenburger-land', 'eichsfeld', 'erfurt', 'gera', 'gotha', 'greiz', 'hildburghausen', 'ilm-kreis', 'jena',
+  'kyffhaeuser', 'nordhausen', 'saale-holzland', 'saale-orla', 'saalfeld-rudolstadt', 'schmalkalden-meiningen',
+  'soemmerda', 'sonneberg', 'suhl', 'unstrut-hainich', 'wartburgkreis', 'weimar', 'weimarer-land',
+];
+const JAHRZEHNTE = ['2020er', '2030er', '2040er', '2050er', '2060er', '2070er', '2080er'];
+
 export const BENOETIGT = {
   klima: [
     'em-dwd-th-niederschlag-sommer-reihe', 'em-dwd-th-temperatur-sommer-reihe',
     'em-dwd-th-niederschlag-sommer-sd-1991-2020', 'em-dwd-th-temperatur-sommer-sd-1991-2020',
     'em-hti-trockenjahre-1991-2020-th', 'em-hti-trockenjahre-1990-2026-th',
     'geo-klima-th-temp-1991-2020', 'geo-klima-th-temp-1961-1990', 'geo-nr-1-3-2-temperatur', 'wt-hainich-temperatur',
-    'geo-proj-mdl-rcp85-temp-2071-2100', 'geo-proj-mdl-rcp85-nieder-sommer-2071-2100',
     'cmip6-th-temp-jahr-2021-2050',
+  ],
+  klimapfade: [
+    ...JAHRZEHNTE.flatMap((d) => [`klp-pfad-ssp370-th-temp-jahr-${d}`, `klp-pfad-ssp370-th-niederschlag-sommer-${d}`]),
+    ...GERICS_KREISE.flatMap((k) => ['rcp26', 'rcp45', 'rcp85'].flatMap((r) => [
+      `klp-gerics-${k}-${r}-temp-2036-2065`, `klp-gerics-${k}-${r}-temp-2069-2098`, `klp-gerics-${k}-${r}-nieder-sommer-2069-2098`,
+    ])),
+    'klp-obs-th-temp-sommer-1991-2020', 'klp-obs-th-niederschlag-sommer-1991-2020',
   ],
   sturm: [
     'rn-wind-je-ha-fichte-2020-2025-th', 'rn-wind-je-ha-kiefer-2020-2025-th', 'rn-wind-je-ha-buche-slh-2020-2025-th',
@@ -36,6 +50,9 @@ export const BENOETIGT = {
   kaefer: [
     'em-buchdrucker-befall-endemisch-anteil-th', 'em-fichtenvorrat-th-2022', 'zuwachs-bwi4-th-fichte',
     'buchdrucker-gradtage-befallsbeginn', 'buchdrucker-gradtage-generation', 'buchdrucker-generationen-pro-jahr',
+    'buchdrucker-gradtage-schwaermbeginn', 'buchdrucker-entwicklung-untergrenze', 'buchdrucker-entwicklung-obergrenze',
+    'buchdrucker-flugschwelle', 'buchdrucker-geschwisterbrut-waermesumme', 'buchdrucker-ueberwinterung-mindestentwicklung',
+    'buchdrucker-diapause-tageslaenge', 'fc-c-buchdrucker-diapause-krit-tageslaenge-tiefland',
     'buchdrucker-befall-2002-th', 'buchdrucker-befall-2003-th', 'buchdrucker-befall-2018-th', 'buchdrucker-befall-2019-th',
     'buchdrucker-befall-jan-okt-2026-th', 'buchdrucker-vermehrung-3-generationen',
     'schadholz-insekten-2020-th', 'schadholz-insekten-2021-th', 'schadholz-insekten-2022-th', 'schadholz-insekten-2023-th',
@@ -76,7 +93,28 @@ export const BENOETIGT = {
     'rn-schnee-je-ha-holzboden-2024-2025-th', 'schneebruch-hoehenlage', 'schneebruch-gefaehrdete-baumhoehe',
     'rn-esche-zusammenbruch-jaehrlich', 'spaetfrost-anteil-laubholz-2020-sn', 'spaetfrost-schadflaeche-2020-sn',
   ],
-  pruefung: ['schneebruch-birke-anteil-gebogen', 'eingriffsstaerke-max-th', 'lagerverzoegerung-schadholz-max', 'rn-bruchholz-massenverlust', 'cmip6-th-temp-sommer-2071-2100', 'schadholz-langfristig-je-ha', 'rn-sturm-anteil-nutzung-langfristig', 'zufaellige-nutzung-anteil-th'],
+  grossereignisse: [
+    'schneebruch-1981-schadholz-th-spanne', 'schneebruch-1981-stirnberg-schadholz-je-ha', 'schneebruch-1981-schadholz-je-ha-holzboden-th',
+    'gx-mittelsturm-haeufigkeit-2010-2020-th', 'gx-mittelsturm-spanne-2010-2020-th', 'gx-sturmjahre-250tm3-2006-2025-th',
+    'gx-2020-sabine-wurfbruch-th', 'gx-2022-februar-meldung-th',
+    'nonne-wiederkehr-fichte-th', 'nonne-warnschwelle-falter', 'nonne-gefaehrdete-bestaende-mischanteil-max', 'nonne-gefaehrdetes-alter',
+    'nonne-1994-frassflaeche-fichte-th', 'nonne-1994-kahlfrass-th', 'nonne-1994-zwangsnutzung-je-ha-th',
+    'gx-1946-sturmwurf-juni-thw', 'gx-1946-schadholz-1948-thw', 'gx-1946-schadflaeche-1954-th',
+    'gx-ddr-schadflaeche-bez-suhl-1989', 'gx-wse-deutlich-th-1992', 'gx-sulfat-eintrag-thw-1990er',
+  ],
+  ausloeser: [
+    'tw-feuerverbot-ab-wbi-stufe-th', 'tw-waldsperrung-ab-wbi-stufe-th', 'tw-wbi-karte-saison-th',
+    'tw-wbi-ge4-tage-gera-1961-1990', 'tw-wbi-ge4-tage-gera-1991-2020', 'tw-wbi-ge4-tage-gera-2011-2025',
+    'tw-schnee-akkumulation-temperatur', 'tw-schnee-niederschlag-maessig', 'tw-schnee-niederschlag-schwer', 'tw-schnee-wind-abwurf',
+    'tw-raureif-eis-lastzuschlag', 'tw-schneelast-schaden-nadelholz', 'tw-schneelast-schaden-laubholz',
+    'schneebruch-1980-niederschlag-gera-2-tage', 'schneebruch-1981-niederschlag-schmuecke-15-tage',
+    'tw-dwd-warn-schwere-sturmboeen', 'tw-dwd-warn-orkanartige-boeen', 'tw-dwd-warn-orkanboeen', 'tw-boee-steiler-schadanstieg-lothar',
+    'tw-sturm-relativrisiko-fichte-buche-30ms',
+    'tw-spaetfrost-lt50-buche-austrieb', 'tw-spaetfrost-lt50-esche-blattaustritt', 'tw-spaetfrost-lt50-knospenaufbruch-spaetaustreiber',
+    'tw-spaetfrost-lt50-blattaustritt-laubbaum',
+    'tw-ufz-nfk-beginnender-trockenstress', 'tw-ufz-nfk-trockenstress', 'tw-smi-schwere-duerre', 'tw-smi-extreme-duerre',
+  ],
+  pruefung: ['geo-proj-mdl-rcp85-temp-2071-2100', 'geo-proj-mdl-rcp85-nieder-sommer-2071-2100', 'schneebruch-birke-anteil-gebogen', 'eingriffsstaerke-max-th', 'lagerverzoegerung-schadholz-max', 'rn-bruchholz-massenverlust', 'cmip6-th-temp-sommer-2071-2100', 'schadholz-langfristig-je-ha', 'rn-sturm-anteil-nutzung-langfristig', 'zufaellige-nutzung-anteil-th'],
 };
 
 function liesJson(p) { return JSON.parse(fs.readFileSync(p, 'utf8')); }
