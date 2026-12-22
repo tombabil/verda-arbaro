@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Wildmodul: Pirsch (Erfolg je Pirschgang), Gesellschaftsjagd auf Schalenwild (rechtliche Prüfung nach Thüringer Jagdrecht, Strecke, Aufwand, Risiken), Treibjagd auf Niederwild mit Besatzschwellen und Prüfung von Kirrungen; 17 neue gekennzeichnete Annahmen.
 - Wirtschaftsmodul: Stammholzabschnitte in Güten, für die es keinen belegten Preis gibt (Erle und Birke in C und D), gehen als Raumholz in Industrie- und Energieholz; der Jahresabschluss bricht bei solchem Schadholz nicht mehr ab.
 - Wissensbasis: vier Einträge zu Jagdarten – Ablauf und Organisation der Gesellschaftsjagd, Treibjagd auf Niederwild, Baujagd, Lockjagd; 94 neue Kennzahlen, 38 neue Quellensteckbriefe.
 - Module verzahnt: Der Betrieb reicht Klimapfad, Mast, Verjüngungsausfälle, Prädation und Förderprogramm durch, kennt Saat, Rückegassen, Nieder- und Mittelwaldhieb, Teilflächenhiebe, Stockverkauf je Hieb und Offenlandpflege, lässt Offenflächen zu Wald werden und prüft den Plan gegen den Arbeitskalender; Gesamttest über 30 Jahre.

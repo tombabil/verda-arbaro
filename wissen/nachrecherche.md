@@ -1081,3 +1081,26 @@ Ein Eintrag mit Kennwerten je Art und einem Vorschlag für ein Bewegungsmodell, 
 - **Offen, Artenzuordnung:** Die Kernart ALN rechnet mit der Birkentabelle (Spielannahme `sa-artzuordnung`). Gesucht: Anteile von Birke, Erle, Pappel, Weide am ALN-Vorrat und -Einschlag in Thüringen (BWI), damit eine gewichtete Preistabelle möglich wird.
 - **Offen, RVR:** Die baumartenspezifischen Sortiermerkmale (Anlagen III-a bis III-f) für Birke und Erle auswerten, auch die Frage, ab welchem Schaden Weichlaubholz nicht mehr stammholzfähig ist.
 - **Reinertrag:** Ein 30-Jahres-Lauf auf einem 93-ha-Revier mit fast nur Schadholznutzung (1,2 Fm/ha·a, Zuwachs rund 7,5 m³/ha·a) endet bei −0,5 €/ha·a. Das liegt genau an der Schwelle, ab der Fixkosten von 42,7 €/ha·a (davon 57 % Berufsgenossenschaft) gedeckt sind. Für die Lücke zur Spanne 50–130 €/ha taugt er nicht als Befund, weil die Nutzung weit unter dem Einschlag der Vergleichsbetriebe (TBN Privatwald 2024: 4,9–9,7 m³/ha) liegt. Offen bleibt: wie hoch der SVLFG-Beitrag eines 100-ha-Forstbetriebs in Thüringen tatsächlich ist (Gegenprüfung des Bescheids oder Beitragsrechners), und welcher Einschlag für einen Thüringer Privatbetrieb dieser Größe typisch ist.
+
+
+## Nach den Jagdmodellen des Wildmoduls (22.12.2026)
+
+- Strecke je Schütze auf Drückjagden widersprüchlich: Die polnischen Treiben (ja-aufwand-sauen-je-treiben-polen) ergeben 0,03–0,11 Sauen je Schütze (0,55–1,87 Sauen bei 15–20 Schützen), Böblingen und die Schätzung ja-bj-strecke-je-schuetze 0,25 (0,1–0,5). Offen ist, ob die Differenz an der Dichte liegt oder daran, dass ein Jagdtag mehrere Treiben umfasst. Gesucht: Strecke je Jagd mit Fläche, Standzahl, Dauer, Zahl der Treiben und gemessener Dichte.
+- Drückjagdstrecke je 100 ha (Pfälzerwald, jv-drueckjagd-strecke-100ha-*-rlp) ohne Dichte und Standdichte; für Schwarzwild liegt sie (1,0) über der Referenzdichte des Wildmoduls (0,84 Stück/100 ha im Frühjahr). Die Referenzdichte Schwarzwild aus der Streckenrückrechnung wirkt damit zu niedrig oder die Pfälzer Dichten waren deutlich höher; prüfen.
+- Bobek (ja-aufwand-sauen-je-treiben-polen): Fläche, Schützenzahl und Dichte stehen nur in Größenbezeichnung und Anmerkung; als eigene Kennzahlen anlegen und klären, welche Streckenwerte zu welchen Dichten gehören.
+- Standdichte: Richtwert 10–20 Stände/100 ha (jv-drueckjagd-staende-je-100ha-richtwert) gegen 10–50 ha je Stand = 2–10 Stände/100 ha (go-flaeche-je-stand). Weiter offen.
+- Pirsch: Stunden je erlegtem Stück und Anblick je Stunde weiterhin nicht belegt (Abb. 3 in sigmund-2018 nicht ablesbar; zugrunde liegende Masterarbeit FH Erfurt bibliografisch nicht ermittelt).
+- Wirkung von Treibern auf die Strecke einer Drückjagd: keine Zahl gefunden.
+- Strecke einer zweiten Bewegungsjagd auf derselben Fläche nach dem Abstand zur ersten: nur die Empfehlung „mindestens vier Wochen“ (go-abstand-jagden-min), keine Messung.
+- Hundewirkung (jv-hund-strecke-je-hund-sw): ohne Treibfläche und nicht ursächlich; für Reh und Rotwild fehlt jede Zahl.
+- Dam- und Muffelwild: keine Drückjagdstrecke je 100 ha oder je Treiben.
+- Treibjagd Niederwild: Die Entnahmeanteile 10 % und 15 % der wissenschaftlichen Regel sowie die Dichtegrenze 10 Hasen/100 ha der hessischen Regel stehen nur in Größenbezeichnungen; eigene Kennzahlen anlegen. Bezug der Dichtegrenzen 45 und 190 Hasen/km² (Frühjahr oder Herbst) klären.
+- Strecke je Schütze auf Niederwildjagden nach Besatz: nur die Faustregel tn-strecke-je-gast (2 Stück) ohne Dichte.
+- Jagdzeiten Feldhase (1.10.–31.12.) und Rebhuhn (1.10.–30.11.) sowie die Gesellschaftsjagdzeit der Rehböcke (16.10.–15.1.) als Kennzahlen anlegen (bisher nur im Text, für Niederwild teils ungeprüft).
+- Rebhuhn: Bedingung „Herbstzuwachs über 250 %“ nur in der Anmerkung von tn-he-rebhuhn-schwelle-fruehjahr.
+- Abbruchgrund Wärme („über 12 °C Jagd kürzen“) nur im Text, ohne Kennzahl und mit unklarer Quelle.
+- Gesamtstunden je Drückjagd (Anfahrt, Bergen, Aufbrechen, Nachsuche) nach Größe der Jagd: nur Teilwerte.
+- Unfallraten je Gesellschaftsjagd (nicht nur Anteile an allen Unfällen, go-unfall-*): fehlen.
+- Fluchtstrecke und Rückkehrzeit Wildschwein nach Drückjagd (wi-flucht-schwarzwild-drueckjagd-*) nur aus einer CC-BY-NC-ND-Quelle als Einzelwerte; frei lizenzierte Zweitquelle suchen.
+- Überholt: Die ältere Aussage „Stückpreise … Kanzeln nicht belegt“ ist durch bw-kanzel-* (Schätzungen) teilweise erledigt; Kirrfutterkosten liegen als re-kirr-futterkosten-jahr-th-max vor.
+- Bekannte Abweichung: Das Streckenmodell der Gesellschaftsjagd liefert für eine Jagd nach Böblinger Muster rund ein Drittel der dokumentierten Strecke je Schütze (0,077 gegen 0,1–0,5 Sauen je Schütze); nicht nachgeregelt, im Prüfbericht des Wildmoduls beschrieben.

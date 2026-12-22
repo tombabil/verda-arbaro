@@ -19,7 +19,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 719**, davon 227 mit Vorrang; 300 mit DOI, 80 mit ISBN, 101 mit freier Fassung.
+**Werke gesamt: 720**, davon 228 mit Vorrang; 300 mit DOI, 80 mit ISBN, 101 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
@@ -27,7 +27,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Wachstum, Ertrag, Standort und Relief | 29 | 2 |
 | Boden, Wasser und Kohlenstoff | 35 | 11 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 37 | 12 |
-| Wild, Jagd, Verbiss und Schäle | 210 | 82 |
+| Wild, Jagd, Verbiss und Schäle | 211 | 83 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 90 | 35 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 22 | 3 |
 | Arten, Totholz, Naturschutz und Rewilding | 118 | 40 |
@@ -38,7 +38,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 |---|---:|
 | verifiziert | 398 |
 | teilweise bestätigt | 234 |
-| unbestätigt | 87 |
+| unbestätigt | 88 |
 
 | Hindernis | Werke |
 |---|---:|
@@ -46,7 +46,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | nur gedruckt | 134 |
 | frei, von Hand abrufbar | 208 |
 | nicht veröffentlicht | 43 |
-| Zugang ungeklärt | 115 |
+| Zugang ungeklärt | 116 |
 
 | Typ | Werke |
 |---|---:|
@@ -56,7 +56,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | buchkapitel | 20 |
 | datensatz | 14 |
 | dissertation | 19 |
-| sonstiges | 42 |
+| sonstiges | 43 |
 | zeitschriftenartikel | 374 |
 
 ## Legende
@@ -547,6 +547,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: nur gedruckt (kein freies PDF gefunden; Bibliothek). Wofür: Deutsche Gesamtschau zu Rabenvogeldichten, Bejagungsstrecken und Wirkung der Bejagung auf Bestand und Schäden; Grundlage für Krähenjagd im Spiel.
   Nachweis: verifiziert – DNB https://d-nb.info/958396493.
   Suche: `"Aaskrähe, Elster und Eichelhäher in Deutschland" Mäck Jürgens 1999` · Kennung: `maeck-juergens-1999-aaskraehe-elster-eichelhaeher`
+- **N. N. (o. J.):** Masterarbeit zur Revierbefragung Schwarzwildbewirtschaftung Baden-Württemberg, Jagdjahr 2016/17 (Arbeitstitel; Titel und Verfasser nicht ermittelt).
+  Hindernis: Zugang ungeklärt (Werk nicht bibliografisch nachgewiesen; nur als Grundlage der Tagungsbandbeiträge zur WILD-Befragung Baden-Württemberg genannt). Wofür: Zeitaufwand je erlegtem Stück nach Jagdart, insbesondere Stunden je Stück auf der Pirsch (im Tagungsband nur als nicht ablesbare Abbildung); würde die Spielannahmen sa-pirsch-anblickfaktor und sa-pirsch-erlegung-nach-anblick des Wildmoduls ersetzen.
+  Nachweis: unbestätigt – Hinweis in Sigmund, Arnold, Bauch (2018): Schwarzwildbewirtschaftung im Wandel, Wildforschung in Baden-Württemberg Bd. 13, S. 39–43.
+  Anmerkung: Alternativ die Tabellenwerte zu Abb. 3 des Tagungsbeitrags bei der Wildforschungsstelle Aulendorf erfragen (Anfrage).
+  Suche: `Fachhochschule Erfurt Masterarbeit Schwarzwild Baden-Württemberg Befragung Jagdarten Zeitaufwand 2017 OR 2018 Wildforschungsstelle Aulendorf` · Kennung: `fh-erfurt-oj-masterarbeit-schwarzwildbewirtschaftung-bw`
 - **Nadjafzadeh, Mirjam; Hofer, Heribert; Krone, Oliver (2013):** The link between feeding ecology and lead poisoning in white-tailed eagles. *The Journal of Wildlife Management* 77(1): 48–57.
   DOI [10.1002/jwmg.440](<https://doi.org/10.1002/jwmg.440>) · ISSN 0022-541X · Fundort <https://doi.org/10.1002/jwmg.440>
   Hindernis: Bezahlschranke (OpenAlex: closed). Wofür: Begutachtete Fassung des Zusammenhangs zwischen Aufbruch/Aas jagdbarer Säuger in der Seeadlernahrung und Bleivergiftung; Ergänzung zu krone-2010-seeadler-blei-schlussbericht.
