@@ -1120,3 +1120,15 @@ Ein Eintrag mit Kennwerten je Art und einem Vorschlag für ein Bewegungsmodell, 
 - Das Wildmodul trifft Jagden mit wenigen Hunden und mäßigem Erfolg, unterschätzt aber intensive Stöberjagden auf Rehwild um ein Vielfaches. Die Rechnung ist anzupassen: Bezugswerte für Reh, Rot- und Schwarzwild aus den Pfälzer Messungen mit gemessener Dichte; Hundewirkung so, dass sie die Strecke nie mindert; Wilddichte für Waldreviere je 100 ha Wald; Prüffälle mit den tatsächlichen Jagdflächen.
 - Die Kennzahl `ja-bj-strecke-je-schuetze` mischt Wildarten; maßgeblich sind die getrennten Werte der Kennzahlen `bjs-*`.
 - Offen: eine Thüringer Messreihe je Bewegungsjagd; gemessene Anlaufquote an besenderten Tieren; Rehdichte der Jagden in Kastl und Berlin; Dam- und Muffelwild; Strecke einer zweiten Jagd im selben Winter; Wirkung der Treiber; Strecke je 100 ha auf Flächen unter 200 ha und Verlust an Nachbarreviere.
+
+## Nach der Überarbeitung von Verjüngung und Licht im Kern (23.12.2026)
+
+- Offen: Ansamungsraten der Pionierarten (Birke, Weide, Eberesche, Aspe) auf Freiflächen; belegt sind nur Pflanzenzahlen nach Jahren. Der Kern bildet Freiflächen deshalb zu dünn und zu langsam ab.
+- Offen: eine Messreihe Licht gegen Grundfläche über 24 m²/ha unter reiner Buche; die weiche Lichtuntergrenze ist eine Spielannahme.
+- Bekannte Abweichung: Einwuchs im Plenterwald bei 20–25 m²/ha Grundfläche liegt über den aus der Gleichgewichtsrechnung geschätzten Sollwerten.
+
+## Nach der Anpassung der Streckenrechnung im Wildmodul (23.12.2026)
+
+- Die Rechnung erwartet die Frühjahrsdichte je 100 ha Treibfläche (Wald); die Referenzdichten gelten je 100 ha Jagdfläche einschließlich Feld. Aufrufer müssen umrechnen.
+- Bekannte Abweichungen: einzelnes Treiben in Polen (Modell höher), Jagden mit unbekannter Dichte (Berlin, Schönbuch) weiter deutlich zu niedrig; Stöberjagd auf Flächen unter 550 ha eher zu hoch, weil ein Abschlag für abwanderndes Wild nicht beziffert ist.
+- Offen im Wirtschaftsmodul: Beitrag zur landwirtschaftlichen Berufsgenossenschaft über 5 ha nach der Satzungsformel rechnen; Grundsteuer auch für Offenland.
