@@ -23,8 +23,9 @@ Prüfungen: `node --test simulation/wirtschaft/test/` (Ergebnisse und Bewertung 
 | `sortierung.js` | Aushaltung nach RVR: Stammholz (Güte, Stärkeklasse), Industrie-, Energieholz, Ernteverlust |
 | `erloese.js` | Preise je Sortiment, Erlös, Preisfaktor als Schnittstelle |
 | `kosten.js` | Erntekosten nach Verfahren, Kultur/Schutz/Pflege/Wege, jährliche Fixkosten, Steuerhinweis |
-| `foerderung.js` | Förderregeln Thüringen, KWM, Waldumwelt; Antragspflicht, Bedingungen, Fristen, Bagatellgrenze |
-| `betrieb.js` | Hiebsauswertung, Jahresabschluss, Deckungsbeitrag je Bestand, Kasse, Vermögensübersicht |
+| `foerderung.js` | Förderregeln Thüringen (Richtlinie 2025, Landesprogramm Extremwetter), KWM, Waldumwelt; Antragspflicht, Bedingungen, Fristen, Bagatellgrenze; Fristenauskunft |
+| `betrieb.js` | Hiebsauswertung (Absatzweg aufgearbeitet oder Stockverkauf), Jahresabschluss, Deckungsbeitrag je Bestand, Kasse, Vermögensübersicht |
+| `kostenbloecke.js` | belegte Kosten und Erlöse für spätere Mechaniken (Bauwerke, Versicherungen, Rechtsstreit, Jagd, Weidehaltung, Nebennutzungen), nur Daten |
 | `FEHLENDE-PARAMETER.md` | genutzte Kennzahlen außerhalb des Parametersatzes und unbelegte Größen |
 | `LIZENZEN-DRITTER.md` | Fremdcode (keiner) und Lizenzlage der übernommenen Tabellen |
 
@@ -168,7 +169,10 @@ die Umrechnung auf 2023 gibt es im Modul nicht.
 | Vermarktung | Anteil am Erlös | folgt dem Erlös | `alltag-holzverkauf-provision` |
 | Pflanzung | 2026 (sächsische Festbeträge) | nicht umgerechnet | `pk-foerderung-sn-pflanze-*` |
 | Saatgut, Saat- und Bodenvorbereitungspauschale | 2022, 2025 | nicht umgerechnet | `pk-saatgut-th-*`, `foerderung-th-saat`, `foerderung-th-bodenvorbereitung` |
-| Zaun, Wuchshülle | 2012 | nicht umgerechnet (älteste Kostensätze des Moduls) | `jagd-schutz-*` |
+| Zaun, Zaunabbau | 2020 (netto) | nicht umgerechnet; Spanne 2016 bis 2022 (brutto) | `vb-sm-zaun-*`, `sa-zaun-kosten` |
+| Einzelschutz (Wuchshülle mit Auf- und Abbau) | 2016 (brutto; Holzhülle 2021 netto) | nicht umgerechnet | `vb-sm-huelle-*`, `vb-sm-wuchshuelle-preis-holz-2021`, `sa-einzelschutz-kosten` |
+| Hordengatter | 2021 (Schätzung) | nicht umgerechnet | `vb-sm-hordengatter-*`, `sa-hordengatter-kosten` |
+| Stockpreis | 2024 (TBN) | nicht umgerechnet | `wm-tbn-pw-gemischt-erloes-selbstwerber-2024`, `sa-stockverkauf` |
 | Kulturpflege; Jungbestandspflege | 2025; Zeitbedarf 2015 × Eigenlohn 2024 | nicht umgerechnet | `pk-kulturpflege-th-unternehmer-2025`, `ve-jp-zeitbedarf`, `kpw-by-eigenlohn-satz` |
 | Wege: Unterhalt, Instandsetzung, Neubau | 2022, 2021, 2013 | nicht umgerechnet | `ve-weg-pflege-regelmaessig`, `th-wege-instandsetzung-2021`, `th-wegeneubau-staatswald-2013` |
 | Fixkosten: Grundsteuer, SVLFG | 2025 (Rechtsstand) | Satz des Jahres | `rn-kosten-grundsteuer-*`, `alltag-svlfg-*` |
@@ -185,8 +189,10 @@ die Umrechnung auf 2023 gibt es im Modul nicht.
 | pflanzung | Stück × Festbetrag je Pflanze (Lieferung und Pflanzung) | `pk-foerderung-sn-pflanze-*`, `sa-pflanzkosten-ersatz-sachsen` |
 | saat | kg × Saatgutpreis + ha × Pauschale | `pk-saatgut-th-*`, `foerderung-th-saat`, `sa-pauschale-als-kosten` |
 | bodenvorbereitung | ha × Pauschale | `foerderung-th-bodenvorbereitung`, `sa-pauschale-als-kosten` |
-| zaun | ha × 4 080 €; Länge für die Förderung 4·√Fläche | `jagd-schutz-stuetzenzaun-je-ha`, `sa-zaun-quadratische-flaeche` |
-| einzelschutz | Stück × 2,77 € | `jagd-schutz-wuchshuelle-ohne-abbau` |
+| zaun | lfm × (Bau 7 + Rückbau 3 €/lfm) = 10 €/lfm, Spanne 5–14,50 €/lfm; mit `abbauSpaeter: true` nur Bau (7 €/lfm); Länge `lfm` oder 4·√Fläche (Stand 7; bis Stand 6 ha × 4 080 €) | `vb-sm-zaun-graf`, `vb-sm-zaun-rueckbau-graf`, `vb-sm-zaun-scherenzaun-gesamt-by`, `vb-sm-zaun-kosten-gesamt-lwf`, `sa-zaun-kosten`, `sa-zaun-quadratische-flaeche` |
+| zaunabbau | lfm × 3 € (Spanne 2,50–3 €) | `vb-sm-zaun-rueckbau-graf`, `vb-sm-zaun-kosten-abbau-lwf` |
+| hordengatter | lfm × 15 € (Schätzung; Spanne ab 5,35 €) | `vb-sm-hordengatter-fva`, `vb-sm-hordengatter-kosten`, `sa-hordengatter-kosten` |
+| einzelschutz | Stück × (Material + Aufbau 1,62 + Abbau 1,78 €): Kunststoffhülle mit Stab 3,29 € → 6,69 €, `material: 'holz'` 3,50 € → 6,90 €; `abbau: false` ohne Abbau; Spanne 4,00–12,50 € (Stand 7; bis Stand 6 2,77 € ohne Abbau). Im Jahresabschluss gilt bei Förderantrag ohne Materialangabe die Holzhülle | `vb-sm-huelle-*`, `vb-sm-wuchshuelle-preis-holz-2021`, `vb-sm-wuchshilfe-kosten-gesamt-lwf`, `sa-einzelschutz-kosten` |
 | kulturpflege | ha × Mitte 762–940 € | `pk-kulturpflege-th-unternehmer-2025` |
 | jungbestandspflege | ha × 27 h × 16 €/h | `ve-jp-zeitbedarf`, `kpw-by-eigenlohn-satz`, `sa-lohnsatz-eigenlohn` |
 | wegeunterhalt | lfm × Mitte 0,5–1,0 € | `ve-weg-pflege-regelmaessig`; Länge sonst `ve-weg-dichte-privatwald-sachsen` (`sa-wegedichte-ersatz`) |
@@ -217,6 +223,34 @@ kein Kahlschlag ohne Schadereignis, keine Nachbesserung nach Wildverbiss, kein E
 Kultursicherung nur in den ersten 5 Jahren, Naturverjüngung höchstens 25 ha je Jahr, bodenschonendes Rücken
 nur bis 2026 und höchstens 65 % der Ausgaben, Bagatellgrenzen je Maßnahmenbereich (A 700 €, E 500 €, sonst
 1 000 €). Sätze: `foerderung-th-*`, `ve-foerderung-th-*`, `wm-frl-th-*`, `kwm-*`, `bvei-wum-th-*`.
+
+Stand 7: Mit `programm: 'lp'` gelten die Regeln des Thüringer Landesprogramms Extremwetter (Gruppe `LP`, Sätze
+`foerderung-th-lp-*`, Bagatellgrenze 700 €): nur nach Kalamität (`bedingungen.nachKalamitaet: true`), Waldbesitz bis
+20 ha (`besitzflaeche`, im Jahresabschluss die Betriebsfläche), bis 2027, Laubholz mindestens 30 %, Fichte höchstens 30 %,
+Einzelschutz ab 1,80 m 6,00 €. Waldumweltmaßnahmen (`waldumwelt_hiebsruhe`, `_baumarten`, `_niedermittelwald`, feste
+Jahresbeträge `bvei-wum-th-*`) nehmen ab 2026 keine Erstanträge an; mit `laufendeVerpflichtung: true` wird weiter
+ausgezahlt. Werte ohne Kennzahl in `sa-foerderung-programmstand-2026`. `foerderfristen(zahlen, jahr)` liefert die
+Antrags- und Nachweisfristen (`kal-frist-*`) als Auskunft; 2026 sind die Stichtage der Bereiche A, D und E aufgehoben.
+
+**Stockverkauf** (Stand 7). `hiebAuswerten(zahlen, { …, absatz: 'stockverkauf', stockpreis? })`: Der Käufer fällt,
+arbeitet auf und rückt; der Betrieb hat keine Erntekosten. Erlös = verkaufte Menge (dieselbe Sortierung wie bei eigener
+Aufarbeitung) × Stockpreis × Preisfaktor. Stockpreis von außen oder der TBN-Erlös für Selbstwerberholz 47,90 €/m³
+(`wm-tbn-pw-gemischt-erloes-selbstwerber-2024`), für alle Sortimente gleich (`sa-stockverkauf`). Marktzustand wird nicht
+angewandt, Kostenbeitrag nur mit `provisionProzent`. Das Ergebnis enthält `stockverkauf.vergleichAufgearbeitet`
+(Erlös, Erntekosten und erntekostenfreien Erlös bei eigener Aufarbeitung) und Hinweise für Spielende: Selbstwerber sind
+nicht gesetzlich unfallversichert, Haftung nach Mustererklärung der SVLFG (`svlfg-2026-merkblatt-selbstwerber`),
+Stockpreise unveröffentlicht (Faktencheck FC-K06), Pflichten nach der EU-Entwaldungsverordnung (FC-H16). Im
+Jahresabschluss wird der Erlös unter Holz/`stockverkauf` gebucht, ohne Holzernte. `stockpreisAuskunft(zahlen)` nennt
+die Thüringer Brennholzpreise am Lagerplatz und die Untergrenze des Selbstwerberpreises je Rm (höchstens 50 % Ersparnis,
+`pk-brennholz-th-*`; Umsatzsteuer in der Quelle nicht genannt).
+
+**Kostenblöcke** (Stand 7, `kostenblock(zahlen, name)`, `kostenbloecke(zahlen)`). Nur Daten, keine Rechnung im
+Jahresabschluss: je Block die Kennzahlen mit Status belegt oder Schätzung (Feld `schaetzung`), Wert oder Spanne,
+Einheit, Preisstand (Bezugsjahr), Geltung und Quelle; Kennzahlen mit anderem Status stehen unter `ausgelassen`.
+Blöcke: `bauwerke` (`bw-*`, Ansitz, Wildkammer), `versicherungen` (`rn-kosten-vsdw-*`, FBG-Gruppentarife, `vr-waldbrand-*`),
+`rechtsstreit` (`vr-gkg-*`, `vr-rvg-*`, `vr-prozesskosten-*`, `vr-jagd-rechtsschutz-*`), `jagd` (`ja-bj-*`, `jv-ansitz-*`,
+Jagdschein, Entgelte, Hundegeld, Wildkammer, Muffelwild-Trophäen), `weidepflege` (`wt-pk-*`), `nebennutzungen`
+(`nn-wb-*`, `nn-saat-*`). Auswahl: `sa-kostenbloecke-auswahl`.
 
 **Jahresabschluss** (`jahresabschluss`). Alle Vorgänge werden Buchungen (Einnahme/Ausgabe, Gruppe, Bestand,
 Kennungen). Einnahmen: Holz, Förderung, sonstige. Ausgaben: Holzernte, Vermarktung, Kultur, Schutz, Pflege,
@@ -269,7 +303,8 @@ Obergrenze Index), Geltungsbereich der Harvestertafel, Pferdeverfahren auf Koste
 Rückeentfernung (Stand 6: Geländeklassen), Stellvertreter-Bündelung, Laub-Stammholz bis Kronenansatz, Kronenansatz-Standardkontext, Güteanteile und
 Energieholzanteil aus Verkaufsmengen, Artenzuordnung, Verfahrenswahl, Schwachholzgrenze motormanuell, Stückmasse
 in Vfm, Harvester-Preisstand 2011, Pflanzkosten aus sächsischen Festbeträgen, Förderpauschale als Kosten, Zaun auf
-quadratischer Fläche, Eigenlohn als Lohnsatz, Ersatz-Wegedichte, SVLFG über 5 ha, FBG-Beitrag Vogtland,
+quadratischer Fläche, Zaun-, Einzelschutz- und Hordengatterkosten (Stand 7), Stockverkauf (Stand 7), Programmstand der
+Förderung 2026 (Stand 7), Auswahl der Kostenblöcke (Stand 7), Eigenlohn als Lohnsatz, Ersatz-Wegedichte, SVLFG über 5 ha, FBG-Beitrag Vogtland,
 vereinfachter Abtriebswert.
 
 ## Grenzen
@@ -297,7 +332,14 @@ vereinfachter Abtriebswert.
   Förderbeträgen. Kultur-, Wege- und Fixkosten haben den Stand ihrer Quelle (Tabelle „Kostenstand je Größe“).
 - Erntekosten: Rückeentfernung eben belegt, am Hang nach dem Eintrag mit eigenen Geländeklassen; Sortimentszahl und
   Bestandesdichte gehen nicht ein; Schwachholz motormanuell mit festem Satz.
-- Förderung: höchstmöglicher Betrag; Antragsfristen (Anlage 2 der Richtlinie), Bewilligung, Budget, Auszahlungszeitpunkt und Rückforderung bei
-  Bindungsverstoß sind Sache des Spiels. KWM und Waldumwelt sind nur mit Satz und Laufzeit abgebildet.
+- Förderung: höchstmöglicher Betrag; Antragsfristen werden nur als Auskunft geliefert (`foerderfristen`), nicht geprüft;
+  Bewilligung, Budget (ob das Landesprogramm noch Mittel hat, ist nicht belegt), Auszahlungszeitpunkt und Rückforderung bei
+  Bindungsverstoß sind Sache des Spiels. KWM und Waldumwelt sind nur mit Satz und Laufzeit abgebildet. Die Sperre für
+  Erstanträge der Waldumweltmaßnahmen ab 2026 stützt sich auf eine Quelle und ist in der Wissensbasis nicht gegengeprüft.
+- Stockverkauf: ein bundesweiter Mittelpreis für alle Sortimente (TBN 2024, 15 Betriebe); Thüringer Stockpreise und
+  Preise nach Sortiment sind nicht belegt. Wie viel Holz ein Selbstwerber tatsächlich nutzt und ob er Schäden am
+  Bestand verursacht, ist nicht modelliert.
+- Schutzkosten: netto und brutto gemischt (Quellen ohne einheitliche Steuerangabe); Rotwildzaun mit dem Satz des
+  Rehwildzauns (kein deutscher Kostenwert belegt); Zaununterhalt über die Standdauer nur in der Spanne (LWF).
 - Vermögen ohne Alterswertfaktoren; junge Bestände sind deutlich unterbewertet.
 - Steuern nur als Hinweistext.

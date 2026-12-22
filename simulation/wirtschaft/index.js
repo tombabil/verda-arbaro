@@ -11,11 +11,12 @@ export {
   sortiereBaum, summen, fasseZusammen, staerkeklasse, mindestklasse, gueteanteile, energieholzanteil,
   kronenansatz, rindenabzugFunktion, artInfo, KLASSEN, mindestzopf, schadwirkung, mindereGuete, nvdAnteil, stammholzausbeute,
 } from './sortierung.js';
-export { preis, erloese, kalibrierfaktorThueringen, PREISJAHR, marktfaktor, preisindex, indexsorte, staerkegruppe } from './erloese.js';
+export { preis, erloese, kalibrierfaktorThueringen, PREISJAHR, marktfaktor, preisindex, indexsorte, staerkegruppe, stockpreis, stockerloese, stockpreisAuskunft } from './erloese.js';
 export {
   erntekosten, erntekostensatz, harvesterkosten, harvesterPreisanpassung, lohnkostenJeMas, fvaKostenstand, fvaSatz, fvaSatzSpanne, KOSTENSTAND, KOSTENINDEX, erntezuschlaege, rueckeanteil, rueckeMehrkostenJe100m, waehleVerfahren, pruefeVerfahren, vermarktungskosten,
-  massnahmenkosten, zaunlaenge, weglaenge, grundsteuer, berufsgenossenschaft, betreuung, fixkosten,
+  massnahmenkosten, zaunlaenge, schutzkostensatz, weglaenge, grundsteuer, berufsgenossenschaft, betreuung, fixkosten,
   steuerhinweis, VERFAHREN,
 } from './kosten.js';
-export { REGELN, regel, pruefeBedingungen, foerderbetrag, bagatellgrenze, antrag } from './foerderung.js';
-export { sortiereBaeume, buendle, hiebAuswerten, jahresabschluss, vermoegen, AUSGABEGRUPPEN, EINNAHMEGRUPPEN } from './betrieb.js';
+export { REGELN, PROGRAMME, regel, pruefeBedingungen, foerderbetrag, bagatellgrenze, antrag, foerderfristen } from './foerderung.js';
+export { sortiereBaeume, buendle, hiebAuswerten, jahresabschluss, vermoegen, AUSGABEGRUPPEN, EINNAHMEGRUPPEN, ABSATZWEGE, STOCKVERKAUF_HINWEISE } from './betrieb.js';
+export { KOSTENBLOECKE, kostenblock, kostenbloecke } from './kostenbloecke.js';

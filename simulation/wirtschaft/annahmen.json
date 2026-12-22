@@ -171,8 +171,8 @@
   },
   {
     "id": "sa-zaun-quadratische-flaeche",
-    "regel": "Für die Zaunlänge (Förderung je lfm) wird eine quadratische Fläche angenommen: Länge = 4·√(Fläche in m²).",
-    "begruendung": "Die Kosten liegen nur je ha vor, die Förderung je lfm. Die Form der Fläche ist im Spiel noch nicht bekannt.",
+    "regel": "Ist die Zaunlänge nicht angegeben, wird eine quadratische Fläche angenommen: Länge = 4·√(Fläche in m²). Seit Stand 7 gilt die Länge für Kosten und Förderung.",
+    "begruendung": "Die Form der Fläche ist im Spiel noch nicht bekannt. Bis Stand 6 lagen die Kosten nur je ha vor (4.080 €/ha, Preisstand 2012) und die Länge diente nur der Förderung; seit Stand 7 rechnet das Modul die Kosten je lfm (sa-zaun-kosten). Das Quadrat ist die günstigste Rechteckform; kleinere oder unregelmäßige Flächen brauchen je ha mehr Zaun (Kostenfaktoren vb-sm-zaun-kostenfaktor-quadrat-1ha, -0-1ha, Eintrag verfahren/zaun-und-einzelschutz.md).",
     "status": "spielannahme"
   },
   {
@@ -464,5 +464,90 @@
       "th-pferd-gesamtverfahren-runkel",
       "th-pferd-mittelblock-brieger"
     ]
+  },
+  {
+    "id": "sa-zaun-kosten",
+    "regel": "Wildschutzzaun (Rehwild, 1,60 m): Vollkosten je lfm = Bau (vb-sm-zaun-graf, 7 €/lfm) + Rückbau (vb-sm-zaun-rueckbau-graf, 3 €/lfm) = 10 €/lfm, netto, Stand 2020. Spanne für Empfindlichkeit: Untergrenze einfacher Scherenzaun mit Bau, Unterhalt und Abbau (vb-sm-zaun-scherenzaun-gesamt-by, 2.000 € für 1 ha = 400 lfm, also 5 €/lfm, Stand 2016), Obergrenze Gesamtkosten über fünf Jahre mit Unterhalt und Entsorgung (vb-sm-zaun-kosten-gesamt-lwf, 14,50 €/lfm brutto, Stand 11/2022). Standardmäßig werden Bau und Rückbau zusammen bei der Errichtung gebucht; mit abbauSpaeter: true nur der Bau, der Rückbau als eigene Maßnahme „zaunabbau“ (vb-sm-zaun-rueckbau-graf).",
+    "begruendung": "Stand 7 (22.12.2026). Der bisherige Satz (jagd-schutz-stuetzenzaun-je-ha, 4.080 €/ha, Preisstand 2012) liegt laut Eintrag verfahren/zaun-und-einzelschutz.md am unteren Rand der belegten Kosten; der Eintrag schlägt 10 €/lfm Vollkosten mit Spanne 5–14,50 €/lfm vor. 10 €/lfm sind die Summe der beiden Graf-Kennzahlen (Synopse der Länderförderung, netto 2020; die FVA nennt ebenfalls etwa 10 €/lfm). Rotwildzäune kosten mehr; ein deutscher Kostenwert dafür ist nicht belegt, deshalb gilt derselbe Satz mit Hinweis. Thüringen verlangt, funktionslose Zäune zu beseitigen (§ 11 Abs. 4 ThürWaldG), daher ist der Rückbau Teil der Vollkosten. Netto (Graf) und brutto (LWF) sind gemischt; die Spanne dient nur der Empfindlichkeit.",
+    "status": "spielannahme",
+    "belege": [
+      "vb-sm-zaun-graf",
+      "vb-sm-zaun-rueckbau-graf",
+      "vb-sm-zaun-scherenzaun-gesamt-by",
+      "vb-sm-zaun-kosten-gesamt-lwf"
+    ]
+  },
+  {
+    "id": "sa-einzelschutz-kosten",
+    "regel": "Einzelschutz je Pflanze = Material + Aufbau (vb-sm-huelle-aufbau, 1,62 €) + Abbau mit Transport und Entsorgung (vb-sm-huelle-abbau-entsorgung, 1,78 €). Material: Kunststoffhülle mit Stab (vb-sm-huelle-ventex-mit-stab, 3,29 €; zusammen 6,69 €, brutto 2016) oder Holzhülle (vb-sm-wuchshuelle-preis-holz-2021, 3,50 € netto 2021; zusammen 6,90 €). Spanne: Hülle gesetzt + Rückbau nach Graf (vb-sm-huelle-gesamt-graf + vb-sm-huelle-rueckbau-graf, 4,00 € netto 2020) bis Gesamtkosten mit fünf Jahren Unterhalt (vb-sm-wuchshilfe-kosten-gesamt-lwf, 12,50 € brutto 2022). Mit abbau: false ohne Abbau.",
+    "begruendung": "Stand 7 (22.12.2026). Der bisherige Satz (jagd-schutz-wuchshuelle-ohne-abbau, 2,77 €, Preisstand 2012, ohne Abbau) liegt laut Eintrag verfahren/zaun-und-einzelschutz.md am unteren Rand; der Eintrag schlägt 6–7 € mit Auf- und Abbau vor. Die drei Helfenstein-Kennzahlen ergeben 6,69 € und haben alle denselben Stand. Für die Holzhülle ist nur der Anschaffungspreis belegt; ob ein Stab enthalten ist, nennt die Kennzahl nicht (Annahme: ja). Abbau ist Standard, weil ausgediente Hüllen Abfall sind und PEFC das Entfernen verlangt; die Rückbauquote liegt in der Praxis unter 50 % (vb-sm-rueckbauquote-huellen-bw).",
+    "status": "spielannahme",
+    "belege": [
+      "vb-sm-huelle-ventex-mit-stab",
+      "vb-sm-huelle-aufbau",
+      "vb-sm-huelle-abbau-entsorgung",
+      "vb-sm-wuchshuelle-preis-holz-2021",
+      "vb-sm-huelle-gesamt-graf",
+      "vb-sm-huelle-rueckbau-graf",
+      "vb-sm-wuchshilfe-kosten-gesamt-lwf"
+    ]
+  },
+  {
+    "id": "sa-hordengatter-kosten",
+    "regel": "Hordengatter je lfm = vb-sm-hordengatter-fva (15 €/lfm, Stand 2021, Status Schätzung); Spanne vb-sm-hordengatter-kosten (5,35 €/lfm, Kalkulation 1998) bis 15 €/lfm. Kein Rückbau (Hordengatter aus Holz verrotten).",
+    "begruendung": "Stand 7 (22.12.2026): neue Maßnahme, damit die vorhandene Förderregel „hordengatter“ eine Kostenbuchung hat. Beide Werte sind laut Wissensbasis Schätzungen; der neuere wird genutzt, der ältere nur als Untergrenze.",
+    "status": "spielannahme",
+    "belege": [
+      "vb-sm-hordengatter-fva",
+      "vb-sm-hordengatter-kosten"
+    ]
+  },
+  {
+    "id": "sa-stockverkauf",
+    "regel": "Stockverkauf (Holz auf dem Stock, Selbstwerbung durch den Käufer): Der Käufer fällt, arbeitet auf und rückt; der Waldbesitzer hat keine Erntekosten. Erlös = verkaufte Menge (Fm o. R., wie bei eigener Aufarbeitung aus der Sortierung) × Stockpreis × Preisfaktor. Stockpreis: von außen (stockpreis, €/Fm) oder sonst der Verkaufserlös für Selbstwerberholz der Privatwaldbetriebe, führende Baumart gemischt (wm-tbn-pw-gemischt-erloes-selbstwerber-2024, 47,9 €/m³), einheitlich für alle Sortimente und Baumarten. Der Marktzustand wird nicht angewandt; der Kostenbeitrag für den Holzverkauf nur, wenn provisionProzent angegeben ist.",
+    "begruendung": "Stand 7 (22.12.2026). Einziger belegter Preis für Stockverkauf bzw. Selbstwerbung in der Wissensbasis ist der TBN-Wert (Deutschland, Betriebe ab 200 ha, 2024, 15 Betriebe); Thüringer Stockpreise werden nicht veröffentlicht (Faktencheck FC-K06), Selbstwerberpreise je Rm sind laut Eintrag oekonomie/brennholz-selbstwerbung.md nicht belegt. Für welche Sortimente der TBN-Wert gilt, sagt die Quelle nicht; deshalb kein Unterschied nach Baumart oder Güte. Der Thüringer Brennholzpreis am Lagerplatz (pk-brennholz-th-*) mit höchstens 50 % Ersparnis bei Selbstwerbung (pk-brennholz-th-selbstwerbung-ersparnis) ist nur eine Untergrenze in €/Rm und wird als Auskunft geliefert (stockpreisAuskunft).",
+    "status": "spielannahme",
+    "belege": [
+      "wm-tbn-pw-gemischt-erloes-selbstwerber-2024",
+      "wm-tbn-pw-gemischt-stockverkauf-2024",
+      "pk-brennholz-th-buche-rm-2026",
+      "pk-brennholz-th-fichte-rm-2026",
+      "pk-brennholz-th-selbstwerbung-ersparnis"
+    ]
+  },
+  {
+    "id": "sa-foerderung-programmstand-2026",
+    "regel": "Programmstand der Förderung, soweit die Wissensbasis ihn nur im Text belegt: Waldumweltmaßnahmen nehmen ab wum_keine_erstantraege_ab keine Erstanträge an (laufende Verpflichtungen werden weiter ausgezahlt; Auszahlungsantrag mit dem Sammelantrag, Auszahlung im Dezember). Landesprogramm Extremwetter: nur Wiederbewaldung nach Kalamität, Waldbesitz bis lp_besitz_max_ha, gültig bis Ende lp_gueltig_bis, Fichte höchstens lp_fichte_max_prozent, Einzelschutz ab 1,80 m lp_einzelschutz_ab_180_eur je Stück, keine Antragsfristen, keine Doppelförderung mit der Richtlinie 2025. Richtlinie 2025: Antragsstichtage für A, D und E in den Jahren frl_stichtage_aufgehoben_jahre aufgehoben.",
+    "wert": {
+      "wum_keine_erstantraege_ab": 2026,
+      "lp_besitz_max_ha": 20,
+      "lp_gueltig_bis": 2027,
+      "lp_fichte_max_prozent": 30,
+      "lp_einzelschutz_ab_180_eur": 6.0,
+      "frl_stichtage_aufgehoben_jahre": [
+        2026
+      ],
+      "frl_stichtage_aufgehoben_gruppen": [
+        "A",
+        "D",
+        "E"
+      ]
+    },
+    "begruendung": "Stand 7 (22.12.2026). Werte aus den Einträgen oekonomie/foerderung-thueringen-und-bund.md (Landesprogramm Nr. 3.3, Nr. 11, Anlage 1; Offene Fragen: keine WUM-Erstanträge seit 2026) und betrieb/jahreslauf-arbeiten-und-fristen.md (Fristen der Verwaltung), Quellen tmil-2024-landesprogramm-extremwetter, thueringenforst-2026-forstfoerderung, tmil-2024-richtlinie-waldumweltmassnahmen. Für diese Größen gibt es keine Kennzahl; die Fördersätze des Landesprogramms stehen als Kennzahlen foerderung-th-lp-* bereit, nur der Satz für Einzelschutz ab 1,80 m fehlt dort. Ob das Landesprogramm 2025–2026 noch Mittel hatte, ist nicht belegt; das Spiel entscheidet über die Bewilligung. Die Aussage „seit 2026 keine Erstanträge für Waldumweltmaßnahmen“ stützt sich auf eine Quelle (Förderseite der Landesforstanstalt, Stand 2026) und ist in der Wissensbasis noch nicht gegengeprüft; mit wum_keine_erstantraege_ab = null gilt wieder die Richtlinie ohne diese Sperre.",
+    "status": "spielannahme",
+    "belege": [
+      "foerderung-th-lp-pflanzung",
+      "foerderung-th-lp-einzelschutz",
+      "foerderung-th-lp-bagatellgrenze",
+      "bvei-wum-th-bindung",
+      "kal-frist-foerderung-frl-forst-1",
+      "kal-frist-foerderung-wum-auszahlungsantrag"
+    ]
+  },
+  {
+    "id": "sa-kostenbloecke-auswahl",
+    "regel": "Die Kostenblöcke (kostenbloecke.js) sind eine Auswahl von Kennungen der Wissensbasis je Thema; geliefert werden nur Kennzahlen mit Status belegt oder schaetzung (Schätzungen gekennzeichnet), jeweils mit Preisstand (Bezugsjahr). Das Modul rechnet mit ihnen noch nicht.",
+    "begruendung": "Stand 7 (22.12.2026): Daten für spätere Spielmechaniken (Bauwerke, Versicherungen, Rechtsstreit, Jagd, Weidehaltung, Nebennutzungen) ohne Spieloberfläche. Die Auswahl folgt den Abschnitten „Bedeutung für die Simulation“ der Einträge; Werte mit Status offen oder umstritten bleiben draußen.",
+    "status": "spielannahme"
   }
 ]

@@ -356,6 +356,62 @@ export function zaunlaenge(zahlen, flaecheHa) {
 }
 
 /**
+ * Kostensätze für Wildschutz (Stand 7), je mit Spanne und Preisstand der Quelle:
+ *   zaun: Vollkosten je lfm = Bau + Rückbau (sa-zaun-kosten), ohne Rückbau mit { abbau: false };
+ *   zaunabbau: Rückbau je lfm;
+ *   einzelschutz: je Pflanze Material (kunststoff | holz) + Aufbau + Abbau (sa-einzelschutz-kosten), ohne Abbau mit { abbau: false };
+ *   hordengatter: je lfm (sa-hordengatter-kosten).
+ * @returns {{ satz: number, spanne: [number, number], einheit: string, preisstand: number[], kennungen: string[] }}
+ */
+export function schutzkostensatz(zahlen, art, { material = 'kunststoff', abbau = true } = {}) {
+  const w = (id) => zahlen.wert(id);
+  const jahr = (id) => Number(zahlen.eintrag(id).bezugsjahr);
+  switch (art) {
+    case 'zaun': {
+      zahlen.eintrag('sa-zaun-kosten');
+      const ids = abbau ? ['vb-sm-zaun-graf', 'vb-sm-zaun-rueckbau-graf'] : ['vb-sm-zaun-graf'];
+      const satz = ids.reduce((s, id) => s + w(id), 0);
+      // Untergrenze: einfacher Scherenzaun für 1 ha (400 lfm, quadratisch), Obergrenze: LWF-Gesamtkosten über fünf Jahre.
+      const lo = w('vb-sm-zaun-scherenzaun-gesamt-by') / zaunlaenge(zahlen, 1);
+      const hi = w('vb-sm-zaun-kosten-gesamt-lwf');
+      const roh = abbau ? [lo, hi] : [lo, hi - w('vb-sm-zaun-kosten-abbau-lwf')];
+      const spanne = [Math.min(roh[0], satz), Math.max(roh[1], satz)];
+      const kennungen = [...ids, 'vb-sm-zaun-scherenzaun-gesamt-by', 'vb-sm-zaun-kosten-gesamt-lwf', ...(abbau ? [] : ['vb-sm-zaun-kosten-abbau-lwf'])];
+      return { satz, spanne, einheit: '€/lfm', preisstand: [jahr(ids[0])], kennungen };
+    }
+    case 'zaunabbau': {
+      zahlen.eintrag('sa-zaun-kosten');
+      const id = 'vb-sm-zaun-rueckbau-graf';
+      const werte = [w(id), w('vb-sm-zaun-kosten-abbau-lwf')];
+      return { satz: w(id), spanne: [Math.min(...werte), Math.max(...werte)], einheit: '€/lfm', preisstand: [jahr(id)], kennungen: [id, 'vb-sm-zaun-kosten-abbau-lwf'] };
+    }
+    case 'einzelschutz': {
+      zahlen.eintrag('sa-einzelschutz-kosten');
+      const mat = { kunststoff: 'vb-sm-huelle-ventex-mit-stab', holz: 'vb-sm-wuchshuelle-preis-holz-2021' }[material];
+      if (!mat) throw new Error(`Wirtschaftsmodul: unbekanntes Material für Einzelschutz „${material}“ (erlaubt: kunststoff, holz).`);
+      const ids = [mat, 'vb-sm-huelle-aufbau', ...(abbau ? ['vb-sm-huelle-abbau-entsorgung'] : [])];
+      const satz = ids.reduce((s, id) => s + w(id), 0);
+      const lo = w('vb-sm-huelle-gesamt-graf') + (abbau ? w('vb-sm-huelle-rueckbau-graf') : 0);
+      const hi = w('vb-sm-wuchshilfe-kosten-gesamt-lwf');
+      return {
+        satz,
+        spanne: [Math.min(lo, satz), Math.max(hi, satz)],
+        einheit: '€/Stück',
+        preisstand: [...new Set(ids.map(jahr))],
+        kennungen: [...ids, 'vb-sm-huelle-gesamt-graf', ...(abbau ? ['vb-sm-huelle-rueckbau-graf'] : []), 'vb-sm-wuchshilfe-kosten-gesamt-lwf'],
+      };
+    }
+    case 'hordengatter': {
+      zahlen.eintrag('sa-hordengatter-kosten');
+      const id = 'vb-sm-hordengatter-fva';
+      return { satz: w(id), spanne: [w('vb-sm-hordengatter-kosten'), w(id)], einheit: '€/lfm', preisstand: [jahr(id)], kennungen: [id, 'vb-sm-hordengatter-kosten'] };
+    }
+    default:
+      throw new Error(`Wirtschaftsmodul: kein Schutzkostensatz für „${art}“.`);
+  }
+}
+
+/**
  * Kosten einer Kultur-, Pflege- oder Wegemaßnahme.
  * @param {object} m z. B. { art: 'pflanzung', baumart: 'buche', stueck: 2000, wurzel: 'wurzelnackt' }
  * @returns {{ betrag: number, gruppe: string, kennungen: string[], mengen: object }}
@@ -383,11 +439,27 @@ export function massnahmenkosten(zahlen, m) {
       zahlen.eintrag('sa-pauschale-als-kosten');
       return r(m.flaeche * zahlen.wert('foerderung-th-bodenvorbereitung'), 'kultur', ['foerderung-th-bodenvorbereitung'], { flaeche: m.flaeche });
     case 'zaun': {
+      // Stand 7: je lfm (sa-zaun-kosten); bis Stand 6 Fläche × 4.080 €/ha (jagd-schutz-stuetzenzaun-je-ha, Preisstand 2012).
       const lfm = m.lfm ?? zaunlaenge(zahlen, m.flaeche);
-      return r(m.flaeche * zahlen.wert('jagd-schutz-stuetzenzaun-je-ha'), 'schutz', ['jagd-schutz-stuetzenzaun-je-ha'], { flaeche: m.flaeche, lfm });
+      const s = schutzkostensatz(zahlen, 'zaun', { abbau: !m.abbauSpaeter });
+      return { ...r(lfm * s.satz, 'schutz', s.kennungen, { flaeche: m.flaeche, lfm }), spanne: s.spanne.map((x) => x * lfm), preisstand: s.preisstand };
     }
-    case 'einzelschutz':
-      return r(m.stueck * zahlen.wert('jagd-schutz-wuchshuelle-ohne-abbau'), 'schutz', ['jagd-schutz-wuchshuelle-ohne-abbau'], { stueck: m.stueck, hoehe: m.hoehe });
+    case 'zaunabbau': {
+      const lfm = m.lfm ?? zaunlaenge(zahlen, m.flaeche);
+      const s = schutzkostensatz(zahlen, 'zaunabbau');
+      return { ...r(lfm * s.satz, 'schutz', s.kennungen, { flaeche: m.flaeche, lfm }), spanne: s.spanne.map((x) => x * lfm), preisstand: s.preisstand };
+    }
+    case 'hordengatter': {
+      const lfm = m.lfm ?? zaunlaenge(zahlen, m.flaeche);
+      const s = schutzkostensatz(zahlen, 'hordengatter');
+      return { ...r(lfm * s.satz, 'schutz', s.kennungen, { flaeche: m.flaeche, lfm }), spanne: s.spanne.map((x) => x * lfm), preisstand: s.preisstand };
+    }
+    case 'einzelschutz': {
+      // Stand 7: Material + Aufbau + Abbau (sa-einzelschutz-kosten); bis Stand 6 2,77 € ohne Abbau (Preisstand 2012).
+      const s = schutzkostensatz(zahlen, 'einzelschutz', { material: m.material ?? 'kunststoff', abbau: m.abbau !== false });
+      const mengen = { stueck: m.stueck, hoehe: m.hoehe, material: m.material ?? 'kunststoff' };
+      return { ...r(m.stueck * s.satz, 'schutz', s.kennungen, mengen), spanne: s.spanne.map((x) => x * m.stueck), preisstand: s.preisstand };
+    }
     case 'kulturpflege':
       return r(m.flaeche * zahlen.wert('pk-kulturpflege-th-unternehmer-2025'), 'pflege', ['pk-kulturpflege-th-unternehmer-2025'], { flaeche: m.flaeche });
     case 'jungbestandspflege': {

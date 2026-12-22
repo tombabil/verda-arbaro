@@ -1,6 +1,6 @@
 # Fehlende Parameter des Wirtschaftsmoduls
 
-Stand: 20.12.2026 (Stand 6; belegte Holzerntekosten). Das Modul holt jede Zahl über ihre Kennung: zuerst aus dem Parametersatz
+Stand: 22.12.2026 (Stand 7; Stockverkauf, Schutzkosten, Förderprogramme, Kostenblöcke). Das Modul holt jede Zahl über ihre Kennung: zuerst aus dem Parametersatz
 `simulation/parameter/thueringen.json`, sonst aus den Kennzahlen der Wissensbasis, Spielannahmen nur aus
 `annahmen.json`. Welche Kennung woher kam, steht nach jedem Lauf in `zahlen.protokoll` bzw. im Feld
 `verwendeteZahlen` des Jahresabschlusses.
@@ -43,7 +43,12 @@ Nur in den Prüfungen genutzt (Vergleichswerte, keine Rechengrößen): `wm-sorte
 `hk-hf-systemkosten-{harvester, tragschlepper}-2011` (Stand 6),
 `alltag-svlfg-beitrag-beispiel-{1ha, 10ha, 50ha}`, `rn-kosten-grundsteuer-a-beispiel-10ha-thueringer-gebirge`,
 `wm-th-stammholzanteil-*-2013-2022`, `wm-th-pw-stammholzanteil-*-normaljahre`, `wm-bwi-th-nutzung-bhd-verteilung` (Einstellung und Prüfung der Stammholzausbeute),
-`wm-tbn-pw-*-erntekostenfrei-2024`, `wm-tbn-pw-gemischt-{stockverkauf, holzernte-osw, erloes-selbstwerber}-2024` (Stand 4).
+`wm-tbn-pw-*-erntekostenfrei-2024`, `wm-tbn-pw-gemischt-{stockverkauf, holzernte-osw, erloes-selbstwerber}-2024` (Stand 4; `erloes-selbstwerber` seit Stand 7 Standard-Stockpreis),
+`vb-sm-zaun-{graf, rueckbau-graf, scherenzaun-gesamt-by, kosten-gesamt-lwf, kosten-abbau-lwf}`, `vb-sm-huelle-{ventex-mit-stab, aufbau, abbau-entsorgung, gesamt-graf, rueckbau-graf}`,
+`vb-sm-wuchshuelle-preis-holz-2021`, `vb-sm-wuchshilfe-kosten-gesamt-lwf`, `vb-sm-hordengatter-{fva, kosten}` (Schutzkosten, Stand 7),
+`foerderung-th-lp-*`, `bvei-wum-th-{baumarten, niedermittelwald}`, `kal-frist-foerderung-*`, `kal-frist-kwm-folgeantrag` (Förderung, Stand 7),
+`pk-brennholz-th-*`, `pk-brennholz-th-selbstwerbung-ersparnis` (Stockpreisauskunft, Stand 7). Die Kennzahlen der Kostenblöcke
+(`kostenbloecke.js`) werden nur ausgegeben, nicht gerechnet; eine Übernahme in den Parametersatz lohnt erst mit einer Spielmechanik.
 
 ## B. Zahlen, für die es keinen Beleg gibt (heute Spielannahme)
 
@@ -80,6 +85,11 @@ Nur in den Prüfungen genutzt (Vergleichswerte, keine Rechengrößen): `wm-sorte
 | SVLFG-Berechnungseinheiten über 5 ha | Satz bis 5 ha | `sa-svlfg-ber-ueber-5ha` |
 | Beitrag Thüringer Forstbetriebsgemeinschaften | FBG Vogtland | `sa-fbg-beitrag-ersatz` |
 | Holzverkaufsprovision (Standardsatz) | muss von außen kommen | – |
-| Antragsweg Waldumweltmaßnahmen | nicht hinterlegt | – |
+| Antragsweg Waldumweltmaßnahmen | Auszahlungsantrag mit dem Sammelantrag; Erstanträge seit 2026 nicht möglich (eine Quelle, nicht gegengeprüft) | `sa-foerderung-programmstand-2026` |
 | Bagatellgrenzen KWM/Waldumwelt | nicht hinterlegt | – |
+| Landesprogramm Extremwetter: Besitzgrenze, Laufzeit, Fichtenhöchstanteil, Einzelschutz ab 1,80 m | nur Eintragstext | `sa-foerderung-programmstand-2026` |
+| Stockpreis Thüringen, nach Sortiment und Baumart | TBN-Mittel Selbstwerberholz 2024, einheitlich | `sa-stockverkauf` |
+| Zaunkosten Thüringen, Rotwildzaun, Kostenstand heute | Graf 2020 (netto), Spanne bis LWF 2022 | `sa-zaun-kosten` |
+| Einzelschutz mit Auf- und Abbau, heutiger Preisstand | Helfenstein 2016 (brutto) | `sa-einzelschutz-kosten` |
+| Hordengatter | FVA 2021 (Schätzung) | `sa-hordengatter-kosten` |
 | Waldbewertung junger Bestände (Alterswertfaktoren) | Abtriebswert | `sa-abtriebswert-vereinfacht` |

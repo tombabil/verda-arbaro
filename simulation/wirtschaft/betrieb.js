@@ -8,7 +8,7 @@
 // einer Liste; Einnahmen, Ausgaben nach Gruppen, Deckungsbeitrag je Bestand und Kasse werden daraus summiert.
 
 import { sortiereBaum, summen, fasseZusammen, artInfo } from './sortierung.js';
-import { erloese } from './erloese.js';
+import { erloese, stockerloese } from './erloese.js';
 import { erntekosten, vermarktungskosten, massnahmenkosten, fixkosten, steuerhinweis } from './kosten.js';
 import { antrag } from './foerderung.js';
 
@@ -89,18 +89,70 @@ export function hiebAuswerten(zahlen, h) {
     sortiert = vertreter.map((b) => sortiereBaum(b, { zahlen, kontext: h.kontext, anzahl: b.anzahl, ...o }));
   }
   const posten = fasseZusammen(sortiert);
-  const erl = erloese(posten, { zahlen, preisFaktor: h.preisFaktor ?? 1, marktzustand: h.marktzustand ?? null });
-  const ek = erntekosten(sortiert, { zahlen, verfahren: h.verfahren ?? null, gelaende: h.gelaende ?? {}, kostenFaktor: h.kostenFaktor ?? 1 });
-  const vk = h.provisionProzent != null ? vermarktungskosten(zahlen, erl.summe, h.provisionProzent) : 0;
+  const absatz = h.absatz ?? 'aufgearbeitet';
+  if (!ABSATZWEGE.includes(absatz)) throw new Error(`Wirtschaftsmodul: unbekannter Absatzweg „${absatz}“ (erlaubt: ${ABSATZWEGE.join(', ')}).`);
+  const erlAuf = erloese(posten, { zahlen, preisFaktor: h.preisFaktor ?? 1, marktzustand: h.marktzustand ?? null });
+  const ekAuf = erntekosten(sortiert, { zahlen, verfahren: h.verfahren ?? null, gelaende: h.gelaende ?? {}, kostenFaktor: h.kostenFaktor ?? 1 });
   const s = summen(sortiert);
+  if (absatz === 'stockverkauf') return stockverkauf(zahlen, h, posten, s, erlAuf, ekAuf);
+  const vk = h.provisionProzent != null ? vermarktungskosten(zahlen, erlAuf.summe, h.provisionProzent) : 0;
   return {
     bestand: h.bestand,
+    absatz,
+    mengen: s,
+    erloes: erlAuf,
+    erntekosten: ekAuf,
+    vermarktung: vk,
+    erntekostenfrei: erlAuf.summe - ekAuf.summe - vk,
+    erntekostenfreiJeFm: s.verkauf > 0 ? (erlAuf.summe - ekAuf.summe - vk) / s.verkauf : 0,
+  };
+}
+
+/** Absatzwege eines Hiebs (Stand 7): selbst aufarbeiten und verkaufen (bisher einziger Weg) oder auf dem Stock verkaufen. */
+export const ABSATZWEGE = ['aufgearbeitet', 'stockverkauf'];
+
+/** Hinweise für Spielende zum Stockverkauf (Belege: siehe README, Abschnitt Stockverkauf). */
+export const STOCKVERKAUF_HINWEISE = [
+  'Beim Stockverkauf fällt, arbeitet und rückt der Käufer selbst; du hast keine Erntekosten, aber auch keinen Einfluss auf Sortierung und Verkauf.',
+  'Private Selbstwerber sind bei der Arbeit nicht gesetzlich unfallversichert. Halte Fläche, Menge, Preis, Fachkunde, Schutzausrüstung und Haftung schriftlich fest (Muster der SVLFG).',
+  'Nach der Mustererklärung haftet der Selbstwerber für Schäden, die er verursacht; du haftest für Sachschäden nur bei Vorsatz und grober Fahrlässigkeit.',
+  'Stockpreise werden nicht veröffentlicht. Vergleiche Angebote mehrerer Käufer für dieselbe Partie.',
+  'Wer das Holz erstmals verkauft, hat Pflichten nach der EU-Entwaldungsverordnung; beim Stockverkauf liegen sie unter Bedingungen beim Käufer.',
+];
+
+/**
+ * Stockverkauf (Spielannahme sa-stockverkauf): Erlös = verkaufte Menge × Stockpreis × Preisfaktor, keine Erntekosten.
+ * Der Vergleich mit eigener Aufarbeitung (gleiche Sortierung, Erlös, Erntekosten, Kostenbeitrag) wird mitgeliefert.
+ */
+function stockverkauf(zahlen, h, posten, s, erlAuf, ekAuf) {
+  const erl = stockerloese(posten, { zahlen, stockpreis: h.stockpreis ?? null, preisFaktor: h.preisFaktor ?? 1 });
+  const vk = h.provisionProzent != null ? vermarktungskosten(zahlen, erl.summe, h.provisionProzent) : 0;
+  const vkAuf = h.provisionProzent != null ? vermarktungskosten(zahlen, erlAuf.summe, h.provisionProzent) : 0;
+  const hinweise = [...STOCKVERKAUF_HINWEISE];
+  if (h.marktzustand != null) hinweise.push('Marktzustand beim Stockverkauf nicht angewandt (kein Index für Stockpreise); nur der Preisfaktor wirkt.');
+  const ek = { summe: 0, menge: s.verkauf, jeFm: 0, spanne: [0, 0], jeVerfahren: {}, warnungen: [] };
+  return {
+    bestand: h.bestand,
+    absatz: 'stockverkauf',
     mengen: s,
     erloes: erl,
     erntekosten: ek,
     vermarktung: vk,
-    erntekostenfrei: erl.summe - ek.summe - vk,
-    erntekostenfreiJeFm: s.verkauf > 0 ? (erl.summe - ek.summe - vk) / s.verkauf : 0,
+    erntekostenfrei: erl.summe - vk,
+    erntekostenfreiJeFm: s.verkauf > 0 ? (erl.summe - vk) / s.verkauf : 0,
+    stockverkauf: {
+      werbung: 'kaeufer',
+      stockpreis: erl.stockpreis,
+      vergleichAufgearbeitet: {
+        erloes: erlAuf.summe,
+        erntekosten: ekAuf.summe,
+        vermarktung: vkAuf,
+        erntekostenfrei: erlAuf.summe - ekAuf.summe - vkAuf,
+        erntekostenfreiJeFm: s.verkauf > 0 ? (erlAuf.summe - ekAuf.summe - vkAuf) / s.verkauf : 0,
+        warnungen: ekAuf.warnungen,
+      },
+      hinweise,
+    },
   };
 }
 
@@ -131,18 +183,33 @@ export function jahresabschluss(zahlen, betrieb, jahr) {
 
   const hiebe = (jahr.hiebe || []).map((h) => hiebAuswerten(zahlen, h));
   for (const h of hiebe) {
-    buche({ art: 'einnahme', gruppe: 'holz', unterart: 'holzverkauf', bestand: h.bestand, betrag: h.erloes.summe, menge: h.mengen.verkauf });
-    buche({ art: 'ausgabe', gruppe: 'holzernte', unterart: Object.keys(h.erntekosten.jeVerfahren).join('+'), bestand: h.bestand, betrag: h.erntekosten.summe });
+    if (h.absatz === 'stockverkauf') {
+      // Stand 7: Stockverkauf, keine Erntekosten des Betriebs
+      buche({ art: 'einnahme', gruppe: 'holz', unterart: 'stockverkauf', bestand: h.bestand, betrag: h.erloes.summe, menge: h.mengen.verkauf, kennungen: [h.stockverkauf.stockpreis.kennung ?? 'stockpreis-von-aussen', 'sa-stockverkauf'] });
+      hinweise.add('Stockverkauf: Der Käufer erntet selbst; Unfall- und Haftungsfragen schriftlich regeln (Muster der SVLFG).');
+    } else {
+      buche({ art: 'einnahme', gruppe: 'holz', unterart: 'holzverkauf', bestand: h.bestand, betrag: h.erloes.summe, menge: h.mengen.verkauf });
+      buche({ art: 'ausgabe', gruppe: 'holzernte', unterart: Object.keys(h.erntekosten.jeVerfahren).join('+'), bestand: h.bestand, betrag: h.erntekosten.summe });
+    }
     if (h.vermarktung) buche({ art: 'ausgabe', gruppe: 'vermarktung', unterart: 'kostenbeitrag_holzverkauf', bestand: h.bestand, betrag: h.vermarktung, kennungen: ['alltag-holzverkauf-provision'] });
     for (const w of h.erntekosten.warnungen) hinweise.add(w);
   }
 
   const antraege = [];
-  for (const m of jahr.massnahmen || []) {
+  for (const m0 of jahr.massnahmen || []) {
+    let m = m0;
+    // Stand 7: Gefördert wird nur Einzelschutz ohne Kunststoff. Ohne Angabe des Materials gilt bei Förderantrag die Holzhülle.
+    if (m.art === 'einzelschutz' && m.foerderung && m.material == null) {
+      m = { ...m, material: 'holz' };
+      hinweise.add('Einzelschutz mit Förderantrag ohne Materialangabe: als Holzhülle gerechnet (gefördert wird nur Einzelschutz ohne Kunststoff).');
+    }
+    if (m.art === 'einzelschutz' && m.foerderung && m.material === 'kunststoff') {
+      m = { ...m, foerderung: { ...m.foerderung, bedingungen: { ...(m.foerderung.bedingungen || {}), einzelschutzKunststoff: true } } };
+    }
     const k = massnahmenkosten(zahlen, m);
     buche({ art: 'ausgabe', gruppe: k.gruppe, unterart: m.art, bestand: m.bestand ?? null, betrag: k.betrag, kennungen: k.kennungen });
     if (m.foerderung) {
-      const f = { massnahme: m.art, ...k.mengen, ausgaben: k.betrag, jahr: jahr.jahr, ...m.foerderung };
+      const f = { massnahme: m.art, ...k.mengen, ausgaben: k.betrag, jahr: jahr.jahr, besitzflaeche: betrieb.flaeche, ...m.foerderung };
       if (m.art === 'zaun' && f.lfm == null) f.lfm = k.mengen.lfm;
       antraege.push({ bestand: m.bestand ?? null, f });
     }

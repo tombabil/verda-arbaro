@@ -20,6 +20,17 @@ import betriebsformen from '../../wissen/zahlen/betriebsformen-versicherung-einn
 import bodenrichtwerte from '../../wissen/zahlen/bodenrichtwerte.json' with { type: 'json' };
 import pefcThueringen from '../../wissen/zahlen/pefc-thueringen-2015.json' with { type: 'json' };
 import holzerntekosten from '../../wissen/zahlen/holzerntekosten.json' with { type: 'json' };
+// Stand 7: Zaun und Einzelschutz, Förderfristen, Kostenblöcke (kostenbloecke.js)
+import verbissVerjuengung from '../../wissen/zahlen/verbiss-verjuengung.json' with { type: 'json' };
+import jahreslaufKalender from '../../wissen/zahlen/jahreslauf-kalender.json' with { type: 'json' };
+import bauwerkeAnlagen from '../../wissen/zahlen/bauwerke-anlagen.json' with { type: 'json' };
+import reviereinrichtungen from '../../wissen/zahlen/reviereinrichtungen.json' with { type: 'json' };
+import versicherungRechtsschutz from '../../wissen/zahlen/versicherung-rechtsschutz.json' with { type: 'json' };
+import jagdablauf from '../../wissen/zahlen/jagdablauf.json' with { type: 'json' };
+import wildJagd from '../../wissen/zahlen/wild-jagd.json' with { type: 'json' };
+import wildartenThueringen from '../../wissen/zahlen/wildarten-thueringen.json' with { type: 'json' };
+import weidehaltung from '../../wissen/zahlen/weidehaltung-pflichten-kosten.json' with { type: 'json' };
+import nebennutzungen from '../../wissen/zahlen/nebennutzungen.json' with { type: 'json' };
 import { erzeugeZahlen } from './zahlen.js';
 
 export const KENNZAHLENDATEIEN = {
@@ -36,6 +47,16 @@ export const KENNZAHLENDATEIEN = {
   'bodenrichtwerte.json': bodenrichtwerte,
   'pefc-thueringen-2015.json': pefcThueringen,
   'holzerntekosten.json': holzerntekosten,
+  'verbiss-verjuengung.json': verbissVerjuengung,
+  'jahreslauf-kalender.json': jahreslaufKalender,
+  'bauwerke-anlagen.json': bauwerkeAnlagen,
+  'reviereinrichtungen.json': reviereinrichtungen,
+  'versicherung-rechtsschutz.json': versicherungRechtsschutz,
+  'jagdablauf.json': jagdablauf,
+  'wild-jagd.json': wildJagd,
+  'wildarten-thueringen.json': wildartenThueringen,
+  'weidehaltung-pflichten-kosten.json': weidehaltung,
+  'nebennutzungen.json': nebennutzungen,
 };
 
 /** Zahlenzugriff mit Parametersatz Thüringen, Kennzahlen und Spielannahmen. */

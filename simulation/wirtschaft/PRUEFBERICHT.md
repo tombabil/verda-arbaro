@@ -1,5 +1,94 @@
 # Prüfbericht Wirtschaftsmodul
 
+## Stand 7 (22.12.2026): Stockverkauf, Schutzkosten, Förderprogramme, Kostenblöcke
+
+`node --test simulation/wirtschaft/test/`: 63 Prüfungen, 63 bestanden, keine übersprungen (Kern ladbar); neu
+`test/stand7.test.js` (13 Prüfungen; die Datei lädt die Hilfen aus `betriebsebene.test.js`, deren Prüfungen dabei ein
+zweites Mal laufen). Alle Prüfungen der Stände 1–6 sind unverändert und bestehen; der Reinertrag des Prüfbetriebs ohne
+Stockverkauf bleibt 15,3 €/ha (Band [7, 23]).
+
+Auftrag: Stockverkauf als Absatzweg; Zaun-, Einzelschutz- und Hordengatterkosten nach `wissen/verfahren/zaun-und-einzelschutz.md`;
+Landesprogramm Extremwetter, Waldumweltmaßnahmen und Fristen nach `wissen/oekonomie/foerderung-thueringen-und-bund.md` und
+`wissen/betrieb/jahreslauf-arbeiten-und-fristen.md`; belegte Kostenblöcke als Daten; offene Wirtschaftspunkte aus der
+Nachrecherche. Preise, Sortierung, Erntekosten und Fixkosten sind unverändert.
+
+### Festlegung vor der Änderung
+
+Reinertrag I des Thüringer Prüfbetriebs (250 ha, 4,9 m³/ha, `betriebsebene.test.js`), wenn 45,1 % jedes Hiebs auf dem
+Stock verkauft werden (`wm-tbn-pw-gemischt-stockverkauf-2024`): 2,21 m³/ha zu 47,9 €/m³
+(`wm-tbn-pw-gemischt-erloes-selbstwerber-2024`) statt selbst aufgearbeitet zu erntekostenfrei 74,03 − 28,29 − 3,70 ≈ 42 €/Fm.
+Mehrerlös rund 6 €/Fm × 2,21 ≈ +13 €/ha, mit Kostenbeitrag 5 % auch auf den Stockverkauf rund +8 €/ha; erwartet 23–28 €/ha.
+Festgelegtes Band [21, 35] als bekannte Abweichung gegen das Soll 50–130 €/ha; das Soll TBN ± 10 % des Ertrags (55 ± 42,6)
+muss halten.
+
+### 1. Ergebnis Stockverkauf und Ursache der Abweichung zum Reinertrag
+
+| Prüfbetrieb | Reinertrag I €/ha | Holz €/ha | Ernte €/ha | übriger Aufwand €/ha |
+|---|---|---|---|---|
+| ohne Stockverkauf (Stand 6) | 15,3 | 363 | 139 | 209 |
+| 45,1 % jedes Hiebs auf dem Stock (Kostenbeitrag 5 % auf alles) | **23,0** (im Band) | 305 | 76 | 206 |
+| nur Durchforstungen auf dem Stock (Diagnose, nicht belegt) | 58,4 | – | – | – |
+| TBN gemischt 2024 | 55 | 273 (Anmerkung, davon 104 Selbstwerberholz) | 71 | 255 |
+
+Der Stockverkauf macht den Reinertrag plausibler (+7,7 €/ha) und die Posten Holz und Ernte stimmen jetzt einzeln mit dem
+Testbetriebsnetz überein (Holz +32, Ernte +5 €/ha Abstand statt +90 und +68). Er schließt die Lücke zur Spanne 50–130 €/ha
+aber nicht. Zerlegung des Abstands Modell − TBN (−32 €/ha) mit Stockverkauf:
+
+| Posten | Wirkung €/ha |
+|---|---|
+| Holzerlös (305 gegen 273) | +32 |
+| Holzernte (76 gegen 71) | −5 |
+| übriger Aufwand (206 gegen 255) | +49 |
+| sonstige Erträge (Prüfbetrieb 0, TBN 426 − 273 − 45 Förderung = 108) | −108 |
+| Summe | −32 |
+
+Ursache: Der Prüfbetrieb hat keine sonstigen Erträge (Jagd, Nebennutzungen, Dienstleistungen), das Testbetriebsnetz
+rund 108 €/ha. Die Spanne 50–130 €/ha der Wissensbasis gilt für ganze Betriebe mit diesen Erträgen; ein Prüfbetrieb, der nur
+Holz verkauft, muss darunter liegen. Zweitens überschätzt die Zerlegung in `betriebsebene.test.js` den Holzerlös der
+TBN-Gruppe: Sie setzt 66,8 €/m³ × 4,9 m³ = 327 €/ha an; 66,8 €/m³ gilt aber ohne Selbstwerbung, der gebuchte Holzertrag
+ist 273 €/ha. Dadurch erscheinen dort die Erntekosten (−68) und die sonstigen Erträge (−54 statt −108) verzerrt. Die
+Zerlegung bleibt unverändert, damit die Stände vergleichbar sind; die Tabelle oben ist die richtige Lesart.
+
+Die Diagnose „nur Durchforstungen auf dem Stock“ (58,4 €/ha) zeigt, dass der Absatzweg für schwaches Holz der größte
+Hebel ist. Sie ist nicht belegt: Die TBN-Gruppe verkauft 45 % des gesamten Einschlags auf dem Stock, nach Baumart
+verschieden (Kiefer 45 %, Buche/Eiche 23 %, Fichte 15 %); wie sich das auf Durchforstung und Endnutzung verteilt, sagt
+die Quelle nicht. Ob verkauftes Stockholz in den TBN-Sortenanteilen als Stammholz zählt, bleibt offen (Nachrecherche).
+
+### 2. Verhaltensänderungen alt → neu
+
+| Größe | alt (bis Stand 6) | neu (Stand 7) | Beleg |
+|---|---|---|---|
+| Zaun | Fläche × 4.080 €/ha (`jagd-schutz-stuetzenzaun-je-ha`, 2012); `lfm` ignoriert | lfm × 10 €/lfm (Bau 7 + Rückbau 3), Spanne 5–14,50 €/lfm; `lfm` zählt | `vb-sm-zaun-graf`, `vb-sm-zaun-rueckbau-graf`, `sa-zaun-kosten` |
+| Zaun 1 ha / 2 ha / 0,25 ha (quadratisch) | 4.080 / 8.160 / 1.020 € | 4.000 / 5.657 / 2.000 € | Kleine Flächen teurer, große billiger (Länge wächst mit √Fläche) |
+| Einzelschutz je Stück | 2,77 € ohne Abbau (`jagd-schutz-wuchshuelle-ohne-abbau`, 2012) | 6,69 € mit Auf- und Abbau (Holzhülle 6,90 €; ohne Abbau 4,91 €) | `vb-sm-huelle-*`, `sa-einzelschutz-kosten` |
+| Einzelschutz mit Förderantrag im Jahresabschluss | Material unbeachtet | ohne Angabe Holzhülle (gefördert wird nur Einzelschutz ohne Kunststoff); `material: 'kunststoff'` → Förderung abgelehnt | Richtlinie 2025 (bestehende Bedingung `kunststoff`) |
+| Hordengatter, Zaunabbau | keine Kostenbuchung | 15 €/lfm (Schätzung); Rückbau 3 €/lfm | `vb-sm-hordengatter-fva`, `vb-sm-zaun-rueckbau-graf` |
+| Waldumwelt Hiebsruhe | jedes Jahr bewilligbar | ab 2026 nur mit `laufendeVerpflichtung: true` | `sa-foerderung-programmstand-2026` (Quelle `thueringenforst-2026-forstfoerderung`) |
+| `regel(massnahme)` | eine Regel je Maßnahme | `regel(massnahme, programm = 'frl')`; Ergebnis für `frl` unverändert | – |
+| Hiebsauswertung | nur eigene Aufarbeitung | zusätzlich `absatz: 'stockverkauf'`; Standard unverändert | `sa-stockverkauf` |
+
+Neu ohne Änderung bestehender Ergebnisse: Landesprogramm Extremwetter (`programm: 'lp'`), Waldumweltmaßnahmen
+Baumarten und Nieder-/Mittelwald, `foerderfristen`, `stockpreisAuskunft`, `schutzkostensatz`, Kostenblöcke.
+
+### 3. Nachrecherche, Wirtschaftspunkte
+
+| Punkt | Ergebnis |
+|---|---|
+| Reinertrag 15,3 €/ha, Ursache | geklärt (Abschnitt 1): fehlende sonstige Erträge, Zerlegung mit zu hohem TBN-Holzerlös; Stockverkauf +7,7 €/ha |
+| Zaun 4.080 €/ha und Hülle 2,77 € am unteren Rand | umgestellt (Abschnitt 2) |
+| Waldumweltmaßnahmen: Erstanträge | umgesetzt; in der Nachrecherche als „nicht geprüft“ geführt, daher über die Spielannahme abschaltbar |
+| Landesprogramm Extremwetter als eigenes Förderregime | umgesetzt |
+| Stockverkauf in den TBN-Sortenanteilen | offen (Quellenfrage), nicht umsetzbar |
+| Index vollmechanisierte Ernte 2011–2023, Pferd 2023, Hang je 100 m, Gebirgsharvester 2023–2025 | weiter offen: Für den Gebirgsharvester liegen nur Kaufpreise neuer Maschinen vor (`hk-th-anschaffung-gebirgsharvester-*`), kein Kostenindex je Efm; Pferd-Mehrkosten (`hk-bh-mehrkosten-pferd-vorruecken-2017`) haben Status offen |
+| Umsatzsteuer bei `pk-*`-Preisen | offen; betrifft im Modul nur die Stockpreisauskunft (Hinweis) und unverändert die Kulturpflege |
+
+### 4. Offen
+
+- Thüringer Stockpreise nach Sortiment; Verteilung des Stockverkaufs auf Hiebsarten.
+- Sonstige Erträge eines Betriebs (Jagd, Nebennutzungen) als Spielmechanik; die Kostenblöcke liefern dafür die Daten.
+- Rotwildzaun-Kosten, Zaununterhalt über die Standdauer, einheitlich netto oder brutto.
+- Mittelausstattung des Landesprogramms 2025–2027; Gegenprüfung der Erstantragssperre für Waldumweltmaßnahmen.
+
 ## Stand 6 (20.12.2026): belegte Holzerntekosten
 
 `node --test simulation/wirtschaft/test/`: 50 Prüfungen, 50 bestanden, keine übersprungen (Kern ladbar); neu

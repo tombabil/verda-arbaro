@@ -128,3 +128,61 @@ export function erloese(posten, { zahlen, preisFaktor = 1, marktzustand = null }
 export function kalibrierfaktorThueringen(zahlen, erloesJeFm) {
   return zahlen.wert('th-holzerloes-staatswald-2024') / erloesJeFm;
 }
+
+// ---------------------------------------------------------------- Stockverkauf (Stand 7)
+
+/**
+ * Stockpreis in EUR/Fm (Holz auf dem Stock, der Käufer erntet selbst; Spielannahme sa-stockverkauf):
+ * Wert von außen (z. B. Angebot eines Käufers im Spiel) oder der Verkaufserlös für Selbstwerberholz der
+ * Privatwaldbetriebe, führende Baumart gemischt (Testbetriebsnetz 2024), einheitlich für alle Sortimente.
+ * @returns {{ preis: number, kennung: string|null, herkunft: string, preisjahr: number|null }}
+ */
+export function stockpreis(zahlen, vonAussen = null) {
+  zahlen.eintrag('sa-stockverkauf');
+  if (vonAussen != null) {
+    if (!(vonAussen >= 0)) throw new Error(`Wirtschaftsmodul: Stockpreis ${vonAussen} ungültig (EUR/Fm, nicht negativ).`);
+    return { preis: vonAussen, kennung: null, herkunft: 'von_aussen', preisjahr: null };
+  }
+  const id = 'wm-tbn-pw-gemischt-erloes-selbstwerber-2024';
+  return { preis: zahlen.wert(id), kennung: id, herkunft: zahlen.imSatz(id) ? 'parametersatz' : 'kennzahl', preisjahr: Number(zahlen.eintrag(id).bezugsjahr) };
+}
+
+/**
+ * Erlöse beim Stockverkauf: jede Postenmenge × Stockpreis × Preisfaktor (Zahl oder Funktion des Postens, wie bei
+ * erloese()). Der Marktzustand wird nicht angewandt (kein Index für Stockpreise).
+ */
+export function stockerloese(posten, { zahlen, stockpreis: vonAussen = null, preisFaktor = 1 }) {
+  const sp = stockpreis(zahlen, vonAussen);
+  const zeilen = [];
+  let summe = 0;
+  let volumen = 0;
+  for (const p of posten) {
+    const f = typeof preisFaktor === 'function' ? preisFaktor(p) : preisFaktor;
+    const betrag = p.volumen * sp.preis * f;
+    zeilen.push({ ...p, preis: sp.preis, faktor: f, marktfaktor: 1, betrag, kennung: sp.kennung ?? 'stockpreis-von-aussen', herkunft: sp.herkunft, hinweis: 'Stockverkauf' });
+    summe += betrag;
+    volumen += p.volumen;
+  }
+  return { zeilen, summe, volumen, jeFm: volumen > 0 ? summe / volumen : 0, preisjahr: sp.preisjahr, stockpreis: sp };
+}
+
+/**
+ * Auskunft zu Stockpreisen in Thüringen (nur Hinweis, das Modul rechnet nicht damit): Brennholz am Lagerplatz des
+ * Forstamts (4-m-Abschnitte, Selbstabholung, €/Rm) und die höchstens mögliche Ersparnis bei Selbstwerbung im Bestand;
+ * daraus die Untergrenze des Selbstwerberpreises je Rm. Eine Umrechnung in Fm ist für 4-m-Abschnitte nicht belegt.
+ */
+export function stockpreisAuskunft(zahlen) {
+  const ersparnis = zahlen.wert('pk-brennholz-th-selbstwerbung-ersparnis') / 100;
+  const zeile = (art, id) => {
+    const platz = zahlen.wert(id);
+    return { art, lagerplatzJeRm: platz, selbstwerbungMindestensJeRm: platz * (1 - ersparnis), kennung: id };
+  };
+  return {
+    brennholz: [zeile('buche', 'pk-brennholz-th-buche-rm-2026'), zeile('fichte', 'pk-brennholz-th-fichte-rm-2026')],
+    ersparnisHoechstens: ersparnis,
+    stockpreisTbn: zahlen.wert('wm-tbn-pw-gemischt-erloes-selbstwerber-2024'),
+    stockverkaufsanteilTbn: zahlen.wert('wm-tbn-pw-gemischt-stockverkauf-2024') / 100,
+    kennungen: ['pk-brennholz-th-buche-rm-2026', 'pk-brennholz-th-fichte-rm-2026', 'pk-brennholz-th-selbstwerbung-ersparnis', 'wm-tbn-pw-gemischt-erloes-selbstwerber-2024', 'wm-tbn-pw-gemischt-stockverkauf-2024'],
+    hinweis: 'Stockpreise werden in Thüringen nicht veröffentlicht. Vergleiche Angebote mehrerer Käufer für dieselbe Partie.',
+  };
+}
