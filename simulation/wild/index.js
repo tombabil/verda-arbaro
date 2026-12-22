@@ -22,7 +22,7 @@ export {
   PRAEDATIONSSTUFEN, praedationsraten, wolfStueckanteile, wolfRisse, luchsRisse, wolfPruefsteine, wolfVerbissFaktor,
 } from './praedation.js';
 export { schaele, schaeldruck, schaelwahrscheinlichkeiten } from './schaele.js';
-export { jagdrecht, abschussBestimmung, planart, abschussGliederung, pruefeAbschussplan, wildbret } from './jagd.js';
+export { jagdrecht, abschussBestimmung, planart, abschussGliederung, pruefeAbschussplan, wildbret, kirrungenZulaessig, pruefeKirrung } from './jagd.js';
 export { verbissgutachten } from './gutachten.js';
 
 /**
@@ -45,3 +45,4 @@ export function jahr(revier, e = {}, zufall = null, P = PARAMETER) {
 export * from './aktivitaet.js';
 export * from './zaehlung.js';
 export * from './niederwild.js';
+export * from './jagdarten.js';

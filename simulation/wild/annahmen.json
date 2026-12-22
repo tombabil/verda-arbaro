@@ -1272,6 +1272,165 @@
       "status": "spielannahme",
       "begruendung": "Aus Größenangabe und Anmerkung von ja-flucht-lungenschuss-koeffizient (stokke-2018-fluchtstrecke-koerpermasse, Gl. 19–20); eigene Kennzahlen fehlen.",
       "ersetzen_durch": "Eigene Kennzahlen für Exponent und Höchstwert"
+    },
+    {
+      "id": "sa-pirsch-uebertragung",
+      "groesse": "Übertragung der Ansitzkette auf die Pirsch",
+      "wert": "Eichung, Tagesgang, Monatsfaktor, Bestand, Wetter, Jagddruck und Trefferkurve des Ansitzes gelten auch für die Pirsch",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Für die Pirsch gibt es keine Stunden je Stück und keine Wettermessung (pirsch, Status offen); der Eintrag schlägt vor, die Ansitzwerte als Annahme zu übernehmen. Gute Schüsse Pirsch 86 % gegen Ansitz 83 % (nur sekundär) sprechen gegen einen eigenen Trefferabschlag.",
+      "ersetzen_durch": "Stunden je erlegtem Stück und Anblick je Stunde auf der Pirsch (Primärdaten WILD-Befragung BW oder Masterarbeit FH Erfurt)"
+    },
+    {
+      "id": "sa-pirsch-anblickfaktor",
+      "groesse": "Anblickrate der Pirsch relativ zum Bezugsort des Ansitzes",
+      "spanne": [1.0, 2.0],
+      "einheit": "Faktor",
+      "status": "spielannahme",
+      "begruendung": "Wer pirscht, durchstreift mehr Fläche als ein Ansitzender und trifft je Stunde eher auf Wild; das Wild bemerkt ihn aber auch früher. Nicht gemessen (pirsch: keine belastbaren Zahlen). Standard: Mitte der Spanne.",
+      "ersetzen_durch": "Anblick je Stunde auf der Pirsch nach Wildart"
+    },
+    {
+      "id": "sa-pirsch-erlegung-nach-anblick",
+      "groesse": "Anteil der Erlegungsgelegenheiten nach Anblick auf der Pirsch relativ zum Ansitz",
+      "spanne": [0.3, 0.7],
+      "einheit": "Faktor",
+      "status": "spielannahme",
+      "begruendung": "Auf der Pirsch ist das Wild oft schon flüchtig oder steht ohne sicheren Kugelfang (VSG 4.4 § 3); der Eintrag pirsch verlangt geringere Strecke je Stunde als am Kirrungsansitz. Mit den Mitten beider Pirschannahmen ergibt sich 0,75 der Ansitzleistung je Stunde. Standard: Mitte der Spanne.",
+      "ersetzen_durch": "Schussgelegenheiten je Anblick auf der Pirsch"
+    },
+    {
+      "id": "sa-pirsch-stoerung",
+      "groesse": "Störwirkung eines Pirschgangs, gemessen in Ansitzen für den Jagddruck",
+      "spanne": [1, 3],
+      "einheit": "Ansitze je Pirschgang",
+      "status": "spielannahme",
+      "begruendung": "Pirsch bringt Menschen in die Einstände und kann Wild häufiger beunruhigen als Ansitz (pirsch, Störwirkung; Messungen fehlen, Streitpunkt). Der Eintrag schlägt höhere Störung je Stunde als beim Ansitz vor. Standard: Mitte der Spanne.",
+      "ersetzen_durch": "Messung der Störwirkung (Flucht, Raumnutzung) nach Pirsch und Ansitz"
+    },
+    {
+      "id": "sa-gj-bezug-bobek",
+      "groesse": "Rahmen der polnischen Treiben (Fläche, Schützen, Dichte) für die Schwarzwildeichung",
+      "wert": {
+        "flaeche_ha": [75, 100],
+        "schuetzen": [15, 20],
+        "dichte_je_km2": [6.5, 12.2]
+      },
+      "einheit": "ha; Personen; Sauen/km² Wald",
+      "status": "spielannahme",
+      "begruendung": "Die Kennzahl ja-aufwand-sauen-je-treiben-polen nennt Fläche und Schützen nur in der Größenbezeichnung und die Dichte nur in der Anmerkung. Für die Eichung werden die Spannen paarweise zugeordnet (niedrige Strecke zu niedriger Dichte) und je die Mitte genommen: Entnahmeanteil je Treiben rund 0,15 bei 20 Schützen je 100 ha.",
+      "ersetzen_durch": "Strecke, Dichte, Fläche und Schützen je Treiben als getrennte Kennzahlen"
+    },
+    {
+      "id": "sa-gj-bezugsdichte",
+      "groesse": "Bezugsdichte der Drückjagdstrecke je 100 ha (Reh, Rotwild)",
+      "wert": "Referenzdichte des Wildmoduls (Frühjahr, Stück/100 ha)",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Die Strecke je 100 ha Treibfläche aus dem Pfälzerwald (jv-drueckjagd-strecke-100ha-reh-rlp, -rot-rlp) ist ohne Dichte angegeben. Wie beim Ansitz (sa-akt-bezugsdichte) gilt die Referenzdichte des Moduls als Bezug. Für Schwarzwild ginge das nicht (Referenzdichte unter der Strecke je 100 ha), dort gilt sa-gj-bezug-bobek.",
+      "ersetzen_durch": "Drückjagdstrecke mit gleichzeitig gemessener Dichte"
+    },
+    {
+      "id": "sa-gj-staende-bezug",
+      "groesse": "Standdichte der Bezugsjagden für Reh und Rotwild",
+      "wert": "Mitte von jv-drueckjagd-staende-je-100ha-richtwert",
+      "einheit": "Stände/100 ha",
+      "status": "spielannahme",
+      "begruendung": "Die Pfälzer Strecken je 100 ha nennen keine Standdichte; der Praxisrichtwert 10–20 Stände je 100 ha wird als Bezug genommen. Er widerspricht der Faustzahl 2–10 Stände je 100 ha (go-flaeche-je-stand), siehe Nachrecherche.",
+      "ersetzen_durch": "Standdichte der Jagden, aus denen die Streckenwerte stammen"
+    },
+    {
+      "id": "sa-gj-elastizitaet",
+      "groesse": "Wirkung der Standdichte auf den Entnahmedruck",
+      "wert": "Entnahmedruck ∝ (Stände/100 ha)^ε, ε = Mitte von ja-aufwand-strecke-elastizitaet-schweden",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Die Elastizität der Strecke bezüglich des Jagdaufwands ist für Rehe in Schweden über ganze Jagdjahre gemessen. Ihre Übertragung auf die Schützenzahl einer einzelnen Drückjagd und auf alle Arten ist nicht belegt; sie liefert aber die belegte Form (mehr Aufwand, weniger als verhältnisgleich mehr Strecke).",
+      "ersetzen_durch": "Strecke je Drückjagd nach Schützenzahl bei gleicher Fläche und Dichte"
+    },
+    {
+      "id": "sa-gj-bezugsdauer",
+      "groesse": "Dauer der Bezugsjagden",
+      "wert": "go-jagdzeit-max",
+      "einheit": "h",
+      "status": "spielannahme",
+      "begruendung": "Weder die Pfälzer noch die polnischen Streckenwerte nennen die Jagddauer; angenommen wird die empfohlene Höchstdauer, die zugleich die Dauer der österreichischen Stöberjagden mit belegtem Streckenverlauf ist.",
+      "ersetzen_durch": "Jagddauer der Bezugsjagden"
+    },
+    {
+      "id": "sa-gj-dauerkurve",
+      "groesse": "Form des Streckenverlaufs über die Jagdzeit",
+      "wert": "F(t) = (1 − e^(−a·t)) / (1 − e^(−a·t_Bezug)); a so, dass F(t_Bezug/2) = ja-bj-streckenanteil-erste-haelfte",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Belegt ist nur, dass rund drei Viertel der Strecke einer 3-h-Stöberjagd in der ersten Hälfte fallen. Die abnehmende Exponentialform ist die einfachste Kurve dazu; sie trifft den zweiten Beleg (90 % der Schüsse in den ersten 2 h) auf rund 86 %.",
+      "ersetzen_durch": "Strecke je Viertelstunde über mehrere Drückjagden"
+    },
+    {
+      "id": "sa-gj-hunde",
+      "groesse": "Hundewirkung auf die Schwarzwildstrecke: Bezug und Grenze",
+      "wert": "Bezug Mitte von jv-drueckjagd-hunde-je-100ha-oesterreich; zusätzliche Hunde wirken bis jv-hund-hunde-je-100ha-vogesen",
+      "einheit": "Hunde/100 ha",
+      "status": "spielannahme",
+      "begruendung": "Die zusätzliche Strecke je Hund (jv-hund-strecke-je-hund-sw) ist ohne Treibfläche und nicht ursächlich bestimmt. Als Nullpunkt dient der Praxisrichtwert, als Grenze die höchste belegte Hundedichte; darüber wird keine weitere Wirkung angenommen. Für Reh und Rotwild ist keine Hundewirkung belegt (Faktor 1).",
+      "ersetzen_durch": "Strecke je Drückjagd nach Hundezahl je 100 ha"
+    },
+    {
+      "id": "sa-gj-erholung",
+      "groesse": "Erholung des Wildes nach einer Bewegungsjagd auf derselben Fläche",
+      "wert": "linear von sa-akt-jagddruck (nachBewegungsjagd) am Jagdtag auf 1 nach go-abstand-jagden-min",
+      "einheit": "Faktor",
+      "status": "spielannahme",
+      "begruendung": "Belegt ist nur die Empfehlung von mindestens vier Wochen Abstand; Rückkehrzeiten nach einer Jagd (Sauen rund 26 h, Rotwild rund 34 h) sagen nichts über die Scheu bei der nächsten Jagd. Der Startwert ist die Annahme des Ansitzmoduls nach einer Bewegungsjagd.",
+      "ersetzen_durch": "Strecke einer zweiten Drückjagd nach Abstand zur ersten"
+    },
+    {
+      "id": "sa-gj-nachsuche",
+      "groesse": "Zahl beschossener Sauen als Grundlage der Nachsuchen",
+      "wert": "beschossene Sauen ≈ erlegte Sauen",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Der Anteil nachgesuchter Sauen (jv-nachsuche-anteil-beschossen-sw-bewegungsjagd) bezieht sich auf beschossene Sauen, die das Modell nicht kennt. Die Gleichsetzung unterschätzt die Nachsuchen, wenn viele Sauen verletzt entkommen.",
+      "ersetzen_durch": "Beschossene Sauen je Drückjagd"
+    },
+    {
+      "id": "sa-gj-aufwand",
+      "groesse": "Rechenweg der Arbeitsstunden einer Gesellschaftsjagd",
+      "wert": "Teilnehmer × (Anstellen + Jagdzeit) + Vorbereitung der Jagdleitung + Standkontrolle je Stand",
+      "einheit": "h",
+      "status": "spielannahme",
+      "begruendung": "Die Teilwerte sind belegt oder geschätzt (ja-bj-vorbereitung-jagdleitung, ja-bj-standkontrolle-je-stand, go-anstellen-dauer); Anfahrt, Bergen, Aufbrechen und Nachsuchen fehlen, der Wert ist also eher zu niedrig.",
+      "ersetzen_durch": "Gemessene Gesamtstunden je Drückjagd nach Größe"
+    },
+    {
+      "id": "sa-tn-strecke-dichte",
+      "groesse": "Strecke je Schütze auf Niederwildjagden nach Hasendichte",
+      "wert": "tn-strecke-je-gast × Herbstdichte / tn-he-hase-herbst-2024, höchstens der Herbstbesatz der bejagten Fläche",
+      "einheit": "Stück",
+      "status": "spielannahme",
+      "begruendung": "Die Faustregel von rund 2 Stück je Gast stammt aus Revieren mit jagdbarem Besatz; ohne Dichtebezug ergäbe sie bei Thüringer Dichten mehr Strecke als Hasen da sind. Als Bezug dient die belegte mittlere Herbstdichte der hessischen Zählgebiete, die die Quelle selbst für eher überhöht hält.",
+      "ersetzen_durch": "Strecke je Schütze nach Besatz (Streckenstatistik mit Zählung)"
+    },
+    {
+      "id": "sa-tn-sb-stufen",
+      "groesse": "Entnahmestufen der wissenschaftlichen Regel",
+      "wert": {
+        "stufen": [0.1, 0.15]
+      },
+      "einheit": "Anteil des Herbstbesatzes",
+      "status": "spielannahme",
+      "begruendung": "Die Kennzahlen tn-sb-entnahme-10-dichte und tn-sb-entnahme-15-dichte führen die Entnahmeanteile 10 % und 15 % nur in der Größenbezeichnung, als Wert steht dort die Mindestdichte. Die Anteile werden aus diesen Bezeichnungen übernommen; die Dichtegrenzen werden auf die Frühjahrsdichte angewandt.",
+      "ersetzen_durch": "Entnahmeanteile als eigene Kennzahlen mit Bezug der Dichte (Frühjahr oder Herbst)"
+    },
+    {
+      "id": "sa-tn-he-dichtegrenze",
+      "groesse": "Dichtegrenze zwischen den Entnahmestufen der hessischen Regel",
+      "wert": 10,
+      "einheit": "Hasen/100 ha Offenland (Herbst)",
+      "status": "spielannahme",
+      "begruendung": "Die Grenze von 10 Hasen je 100 ha steht nur in den Größenbezeichnungen von tn-he-entnahme-3-10-zuwachs und tn-he-entnahme-ueber10-*, nicht als eigener Wert. Sie wird wie in der Thüringer Beispielrechnung tn-th-hessenregel-2024 auf die Herbstdichte angewandt.",
+      "ersetzen_durch": "Dichtegrenze der hessischen Regel als eigene Kennzahl"
     }
   ]
 }

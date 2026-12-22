@@ -154,6 +154,9 @@ function faktor(name, wert, ids = [], hinweis) {
   return f;
 }
 
+/** Faktorbeschreibung für andere Teilmodule (jagdarten.js), gleiche Einordnung wie hier. */
+export const aktFaktor = faktor;
+
 function pruefeSonne(sa, su, art) {
   const h = art === 'reh' ? A.reh.daemmerungsfenster : 0;
   if (!(Number.isFinite(sa) && Number.isFinite(su))) throw new Error('Aktivität: Sonnenauf- und -untergang (Stunden) angeben');
@@ -450,6 +453,18 @@ export function aktJagddruck({ stoerungen = null, tageSeitBewegungsjagd = null }
  *   angenommen, neutral, treffer, flucht, hinweise}} – jeder Faktor mit Wert, Herkunft (art), Kennungen und Status
  */
 export function aktAnsitzErfolg(e, P = PARAMETER) {
+  return aktEinzeljagdErfolg(e, {}, P);
+}
+
+/**
+ * Rechenkern der Einzeljagd (Ansitz und Pirsch, Stand 22.12.2026). Ohne Optionen ist das genau
+ * aktAnsitzErfolg. `opt.ortFaktor` (Ergebnis von faktor-ähnlicher Form { name, wert, kennungen }) ersetzt den
+ * Ortsfaktor des Ansitzes; `opt.zusatz` hängt weitere Faktoren an die Anblickrate an (z. B. Pirsch).
+ * @param {object} e wie aktAnsitzErfolg
+ * `opt.qFaktor` multipliziert die Erlegung nach Anblick (gleiche Form wie ortFaktor).
+ * @param {{ortFaktor?: object, zusatz?: object[], qFaktor?: object}} [opt]
+ */
+export function aktEinzeljagdErfolg(e, opt = {}, P = PARAMETER) {
   const art = e.art;
   const K = A.ansitz[art];
   if (!K) throw new Error(`Ansitz: nur reh und schwarz geeicht, nicht ${art}`);
@@ -464,10 +479,14 @@ export function aktAnsitzErfolg(e, P = PARAMETER) {
   f.push(faktor('dichte', e.dichte / d0, ['ja-aufwand-sichtung-dichte-elastizitaet', 'sa-akt-bezugsdichte'],
     'Sichtungen linear zur Dichte (belegt); Bezugsdichte = Referenzdichte des Moduls (Annahme).'));
   if (e.monat != null) f.push(aktMonatsfaktor(art, e.monat, { ziel: e.ziel }));
-  const orte = K.ort;
-  const ort = e.ort ?? Object.keys(orte)[0];
-  if (!(ort in orte)) throw new Error(`Ansitz: unbekannter Ort ${ort}`);
-  f.push(faktor('ort', orte[ort], K.ortIds[ort]));
+  if (opt.ortFaktor) {
+    f.push(faktor('ort', opt.ortFaktor.wert, opt.ortFaktor.kennungen, opt.ortFaktor.hinweis));
+  } else {
+    const orte = K.ort;
+    const ort = e.ort ?? Object.keys(orte)[0];
+    if (!(ort in orte)) throw new Error(`Ansitz: unbekannter Ort ${ort}`);
+    f.push(faktor('ort', orte[ort], K.ortIds[ort]));
+  }
   const best = A.ansitz.bestand;
   const bestand = e.bestand ?? 'mischwald';
   if (!(bestand in best)) throw new Error(`Ansitz: unbekannter Bestand ${bestand}`);
@@ -486,6 +505,7 @@ export function aktAnsitzErfolg(e, P = PARAMETER) {
   const bezug = aktAnteilZeitraum(art, bezugEnde - tB, bezugEnde, o);
   const T = (fenster.anteil / e.dauer) / (bezug.anteil / tB);
   f.push(faktor('tageszeit', T, [...fenster.kennungen, 'sa-akt-ansitz-bezugsfenster', 'jv-ansitz-dauer-mittel']));
+  for (const z of opt.zusatz || []) f.push(faktor(z.name, z.wert, z.kennungen, z.hinweis));
 
   const lambda = lambda0 * f.reduce((p, x) => p * x.wert, 1);
   const mu = lambda * e.dauer;
@@ -516,7 +536,8 @@ export function aktAnsitzErfolg(e, P = PARAMETER) {
   }
   // Kette wie im Eintrag: P(Erlegung) = P(Anblick in der Schusszeit) · P(Erlegung | Anblick)
   const pAnblickSchusszeit = 1 - Math.exp(-mu * schussanteil);
-  const pErlegung = pAnblickSchusszeit * Math.min(1, q * rT);
+  const fQ = opt.qFaktor ? [faktor(opt.qFaktor.name || 'erlegungNachAnblick', opt.qFaktor.wert, opt.qFaktor.kennungen, opt.qFaktor.hinweis)] : [];
+  const pErlegung = pAnblickSchusszeit * Math.min(1, q * rT * fQ.reduce((p, x) => p * x.wert, 1));
 
   const M = K.masse;
   const ff = A.ansitz.fluchtForm;
@@ -538,11 +559,11 @@ export function aktAnsitzErfolg(e, P = PARAMETER) {
     qErlegungNachAnblick: q,
     schussanteil,
     pAnblickSchusszeit,
-    faktoren: [...f, fTreffer],
-    belegt: [...f, fTreffer].filter((x) => x.art === 'belegt').map((x) => x.name),
-    teilweiseBelegt: [...f, fTreffer].filter((x) => x.art === 'teilweise').map((x) => x.name),
-    angenommen: [...f, fTreffer].filter((x) => x.art === 'annahme').map((x) => x.name),
-    neutral: [...f, fTreffer].filter((x) => x.art === 'neutral').map((x) => x.name),
+    faktoren: [...f, fTreffer, ...fQ],
+    belegt: [...f, fTreffer, ...fQ].filter((x) => x.art === 'belegt').map((x) => x.name),
+    teilweiseBelegt: [...f, fTreffer, ...fQ].filter((x) => x.art === 'teilweise').map((x) => x.name),
+    angenommen: [...f, fTreffer, ...fQ].filter((x) => x.art === 'annahme').map((x) => x.name),
+    neutral: [...f, fTreffer, ...fQ].filter((x) => x.art === 'neutral').map((x) => x.name),
     treffer: { p: pT, lage, fehlschussErstschuss: A.ansitz.fehlschuss, verwundetErstschuss: A.ansitz.verwundet },
     flucht,
     hinweise,
