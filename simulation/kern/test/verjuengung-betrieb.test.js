@@ -94,11 +94,25 @@ test('Mast: im Zweijahrestakt bleibt die mittlere Ansamung der Buche erhalten', 
   const B = kahlflaeche({ ansamung: 1000 });
   const zA = S.erzeugeZufall(3);
   const zB = S.erzeugeZufall(3);
+  // Vor dem ersten Einwuchs (Freifläche: ab etwa dem 9. Jahr) ist die Schicht linear in der Ansamung, das Mittel
+  // bleibt genau erhalten. Danach koppeln die eingewachsenen Bäume über ihre Artenanteile an der Grundfläche
+  // (örtlicher Anteil der Ansamung) zurück; dieser Rückkopplungseffekt ist gewollt und nur grob begrenzt.
   for (let t = 0; t < 20; t++) {
     S.schritt(A, 2026 + t, zA);
     S.schritt(B, 2026 + t, zB, { mast: { buche: t % 2 === 0, eiche: false } });
+    if (t === 7) nah(summeArt(B, 'buche'), summeArt(A, 'buche'), 0.02, 'Buche nach 8 Jahren (vor dem Einwuchs)');
   }
-  nah(summeArt(B, 'buche'), summeArt(A, 'buche'), 0.05, 'Buche nach 20 Jahren');
+  nah(summeArt(B, 'buche'), summeArt(A, 'buche'), 0.15, 'Buche nach 20 Jahren (mit Rückkopplung über den Einwuchs)');
+  // ohne Rückkopplung (Ansamung nur Buche): auch nach 20 Jahren genau erhalten
+  const C = kahlflaeche({ ansamung: 1000, ansamungHintergrund: { buche: 1 } });
+  const D = kahlflaeche({ ansamung: 1000, ansamungHintergrund: { buche: 1 } });
+  const zC = S.erzeugeZufall(3);
+  const zD = S.erzeugeZufall(3);
+  for (let t = 0; t < 20; t++) {
+    S.schritt(C, 2026 + t, zC);
+    S.schritt(D, 2026 + t, zD, { mast: { buche: t % 2 === 0, eiche: false } });
+  }
+  nah(summeArt(D, 'buche'), summeArt(C, 'buche'), 0.02, 'Buche nach 20 Jahren, Ansamung nur Buche');
   assert.equal(summeArt(B, 'eiche'), 0, 'Eiche ohne Mast: keine Ansamung');
   // Fichte nur über die gemeinsame Belegung der Schicht (Ausdünnung) berührt
   nah(summeArt(B, 'fichte'), summeArt(A, 'fichte'), 0.03, 'Fichte fast unverändert');

@@ -3,7 +3,7 @@
  "_namensnennung": "Datenquelle: Thünen-Institut, Bundeswaldinventur, Rohdaten über die Web-API https://ci.thuenen.de/rest/v1/ (CC BY-SA 4.0, https://bwi.info/Download/de/); NW-FVA-Ertragstafeln 2024, Albert, Nagel, Schmidt, Nagel, Spellmann (CC BY 4.0). Biodiversitäts-Exploratorien: Peter Schall, Christian Ammer: 2nd forest inventory, single tree data, V.2 on all forest EPs, 2014 - 2018. Version 4. Biodiversity Exploratories Information System (BExIS), Datensatz 21426. https://www.bexis.uni-jena.de/; Christian Ammer, Peter Schall: Growth, harvests, deadwood and mortality from forest inventories on all forest EPs, 2008 – 2018. Version 4. Biodiversity Exploratories Information System (BExIS), Datensatz 22846. https://www.bexis.uni-jena.de/; Peter Schall, Christian Ammer: 2nd forest inventory, dead trees, on 138 forest EPs, 2014 - 2018. Version 3. Biodiversity Exploratories Information System (BExIS), Datensatz 23368. https://www.bexis.uni-jena.de/; Peter Schall, Christian Ammer: 3rd forest inventory, single tree data, on all forest EPs, 2020 - 2023. Version 8. Biodiversity Exploratories Information System (BExIS), Datensatz 31487. https://www.bexis.uni-jena.de/; Peter Schall: Revised 1st forest inventory on all forest EPs, single tree data, 2008 - 2014. Version 5. Biodiversity Exploratories Information System (BExIS), Datensatz 31718. https://www.bexis.uni-jena.de/; Peter Schall: Growth, harvests, deadwood and mortality from forest inventories on all forest plots, 2015 – 2022. Version 7. Biodiversity Exploratories Information System (BExIS), Datensatz 32375. https://www.bexis.uni-jena.de/",
  "erzeugt": {
   "skript": "werkzeuge/kalibrierung/kalibriere_kern.py",
-  "datum": "2026-12-20",
+  "datum": "2026-12-22",
   "laender": [
    "16",
    "6",
@@ -33,8 +33,8 @@
    "9_bwi2012": 63195,
    "9_bwi2022": 85428
   },
-  "hinweis": "Zwei Läufe mit denselben Daten ergeben dieselbe Datei. Stand 4: BWI-Ordner, --exploratorien, --stand3 und --stand4; ohne --stand4 entsteht Stand 3.",
-  "stand": 4
+  "hinweis": "Zwei Läufe mit denselben Daten ergeben dieselbe Datei. Stand 6: BWI-Ordner, --exploratorien, --stand3, --stand4 und --stand6; ohne --stand6 entsteht Stand 4.",
+  "stand": 6
  },
  "arten": {
   "buche": {
@@ -10641,7 +10641,9 @@
    "alh",
    "aln"
   ],
-  "licht_form": "L = max(licht_untergrenze_prozent · Laubholzanteil, 100 · exp(-c·G)), c und Laubholzanteil (licht_untergrenze_arten) grundflächengewichtet; Untergrenze im belegten Bereich vm-licht-tiefschatten-urwald (Buchenurwald) an den Exploratorien kalibriert (Flächen mit mindestens 70 % Buche, als reine Laubwälder gerechnet; Feld verjuengung.kalibrierung_stand3); unter Nadelholz gelten die gemessenen Koeffizienten ohne Untergrenze"
+  "licht_form": "Stand 6: L = max(100 · exp(-c·G), F · exp(-c2 · (G - G*))) mit F = licht_untergrenze_prozent · Laubholzanteil und G* = ln(100/F)/c (Grundfläche, an der die Exponentialform F erreicht); c2 = licht_untergrenze_abnahme, kalibriert auf dem Raster 0-0,06 an den Exploratorien (verjuengung.kalibrierung_stand6). Unterhalb von G* und unter reinem Nadelholz wie Stand 4. Stand 4: L = max(licht_untergrenze_prozent · Laubholzanteil, 100 · exp(-c·G)), c und Laubholzanteil (licht_untergrenze_arten) grundflächengewichtet; Untergrenze im belegten Bereich vm-licht-tiefschatten-urwald (Buchenurwald) an den Exploratorien kalibriert (Flächen mit mindestens 70 % Buche, als reine Laubwälder gerechnet; Feld verjuengung.kalibrierung_stand3); unter Nadelholz gelten die gemessenen Koeffizienten ohne Untergrenze",
+  "licht_untergrenze_abnahme": 0.02,
+  "licht_untergrenze_abnahme_kennung": "kk-licht-abnahme-ueber-untergrenze-stand6"
  },
  "verjuengung": {
   "hoehenklassen_m": [
@@ -10744,14 +10746,14 @@
    "Stand 3: Höhenzuwachs der Klassen ab 3 m = Ligot-Wert × hoehenzuwachs_faktor_ueber_3m (Form gesetzt, Faktor kalibriert am Bestand über 3 m im Thüringer Buchenplenterwald bei dessen Ziel-Grundfläche, Buche rein)",
    "Stand 3: Selbstausdünnung der Schicht mit Eichen-Stützpunkten für alle Arten (nur Sicherung)"
   ],
-  "ansamung_pflanzen_ha_a": 25.5652,
+  "ansamung_pflanzen_ha_a": 23.3204,
   "ansamung_kalibrierung": {
    "ziel_einwuchs_stamm_ha_a": 5.8352,
    "g_mittel_m2_ha": 31.089,
    "licht_prozent": 7.1364,
    "c_mischung": 0.0849163,
    "hoehe_derbholzschwelle_m_annahme": 9.0,
-   "durchlass_gewichtet": 0.0457024,
+   "durchlass_gewichtet": 0.0582442,
    "artenanteile_mittel": {
     "alh": 0.0743513,
     "aln": 0.0464747,
@@ -10769,49 +10771,49 @@
    {
     "g_m2_ha": 5,
     "licht_prozent": 65.4044,
-    "verjuengungsschicht_gleichgewicht": 16.2212,
+    "verjuengungsschicht_gleichgewicht": 15.8823,
     "bwi_modell_G": 20.5868
    },
    {
     "g_m2_ha": 10,
     "licht_prozent": 42.7773,
-    "verjuengungsschicht_gleichgewicht": 16.1525,
+    "verjuengungsschicht_gleichgewicht": 15.8239,
     "bwi_modell_G": 15.1632
    },
    {
     "g_m2_ha": 15,
     "licht_prozent": 27.9782,
-    "verjuengungsschicht_gleichgewicht": 15.9111,
+    "verjuengungsschicht_gleichgewicht": 15.6172,
     "bwi_modell_G": 11.1684
    },
    {
     "g_m2_ha": 20,
     "licht_prozent": 18.299,
-    "verjuengungsschicht_gleichgewicht": 9.41941,
+    "verjuengungsschicht_gleichgewicht": 9.78584,
     "bwi_modell_G": 8.2261
    },
    {
     "g_m2_ha": 25,
     "licht_prozent": 11.9683,
-    "verjuengungsschicht_gleichgewicht": 2.84655,
+    "verjuengungsschicht_gleichgewicht": 3.18413,
     "bwi_modell_G": 6.05893
    },
    {
     "g_m2_ha": 30,
     "licht_prozent": 7.8278,
-    "verjuengungsschicht_gleichgewicht": 1.35568,
+    "verjuengungsschicht_gleichgewicht": 1.56543,
     "bwi_modell_G": 4.4627
    },
    {
     "g_m2_ha": 35,
     "licht_prozent": 5.11972,
-    "verjuengungsschicht_gleichgewicht": 0.701548,
+    "verjuengungsschicht_gleichgewicht": 0.835919,
     "bwi_modell_G": 3.287
    },
    {
     "g_m2_ha": 40,
     "licht_prozent": 3.34852,
-    "verjuengungsschicht_gleichgewicht": 0.362827,
+    "verjuengungsschicht_gleichgewicht": 0.446897,
     "bwi_modell_G": 2.42104
    }
   ],
@@ -10950,20 +10952,22 @@
      }
     ]
    },
-   "ansamung_pflanzen_ha_a": 109.456,
+   "ansamung_pflanzen_ha_a": 116.004,
    "bedeutung": "Ansamung (Pflanzen/ha/a) für buchendominierte Bestände (Standortoption ansamungQuelle = 'buchen_dauerwald'); Verhältnisschätzer an den Hainich-Flächen der Exploratorien (Einwuchs Buche über 7 cm, 1. -> 2. Inventur) mit demselben Gleichgewichtsfluss der Verjüngungsschicht wie im Kern; ersetzt dort den BWI-Wert ansamung_pflanzen_ha_a",
    "c_buche": 0.146,
    "datenquelle": "Biodiversitäts-Exploratorien, Hainich-Dün, Datensätze 31718, 21426, 22846",
    "lizenz": "CC BY 4.0",
    "hinweis_lizenz": "Abgeleitet aus Daten der Biodiversitäts-Exploratorien (DFG-Schwerpunktprogramm 1374), lizenziert CC BY 4.0. Die Datenvereinbarung der Exploratorien (Namensnennung, Zitat der Datensätze, Dank) gilt auch für abgeleitete Daten wie die Koeffizienten in dieser Datei.",
    "ansamung_pflanzen_ha_a_stand2": 108.976,
-   "stand3": "gemeinsam mit Lichtuntergrenze und Höhenzuwachsfaktor kalibriert (verjuengung.kalibrierung_stand3)"
+   "stand3": "gemeinsam mit Lichtuntergrenze und Höhenzuwachsfaktor kalibriert (verjuengung.kalibrierung_stand3)",
+   "ansamung_pflanzen_ha_a_stand4": 109.456,
+   "stand6": "gemeinsam mit c2 und Höhenzuwachsfaktor kalibriert (verjuengung.kalibrierung_stand6)"
   },
   "datenquelle": "Literaturkennzahlen der Wissensbasis (Kennungen je Wert); Ansamung ansamung_pflanzen_ha_a an den BWI-Einwuchs, ansamung_buchen_dauerwald an den Exploratorien-Einwuchs kalibriert",
   "lizenz": "BWI-Anteil CC BY-SA 4.0; ansamung_buchen_dauerwald CC BY 4.0 (Exploratorien)",
   "einheit": "wirkliche Pflanzen je ha ab 0,1 m Höhe (Stand 3); Ansamung = Pflanzen je ha und Jahr, die 0,1 m erreichen. Gepflanzte Pflanzen zählen in derselben Einheit (Stück je ha).",
   "ansamung_pflanzen_ha_a_stand2": 124.919,
-  "hoehenzuwachs_faktor_ueber_3m": 0.294948,
+  "hoehenzuwachs_faktor_ueber_3m": 0.379972,
   "hoehenzuwachs_faktor_ab_m": 3.0,
   "selbstduennung": {
    "n_max_bei_h0": 230000,
@@ -11264,6 +11268,482 @@
     }
    },
    "uebrige": "Buche und Eiche: Ligot-Form (vm-hoehe-licht-*); Fichte, Douglasie, Edellaubholz wie Buche, Kiefer, Lärche und ALN wie Eiche (Spielannahme, unverändert; für Edellaubholz fand sich keine frei zugängliche Messreihe mit Zahlen)"
+  },
+  "hoehenzuwachs_faktor_ueber_3m_stand4": 0.294948,
+  "ansamung_pflanzen_ha_a_stand4": 25.5652,
+  "kalibrierung_stand6": {
+   "verfahren": "c2 auf dem festen Raster 0,00-0,06 (Schritt 0,01); je c2 wird f so gelöst, dass der Gleichgewichtsbestand über 3 m bei der Ziel-Grundfläche die Kennzahl verjuengung-buchenplenterwald-th trifft, die Ansamung als Verhältnisschätzer am Exploratorien-Einwuchs; gewählt wird die kleinste Poisson-Devianz der Flächen. Licht wie Stand 4 bis zur Untergrenze, darüber weiche Untergrenze F·exp(-c2·(G - G*))",
+   "ziel_pflanzen_ueber_3m": 890,
+   "g_ziel_m2_ha": 23.8,
+   "flaechen_exploratorien": 37,
+   "raster": [
+    {
+     "c2": 0.0,
+     "f_ueber_3m": 0.294948,
+     "ansamung": 109.456,
+     "devianz": 1210.67,
+     "licht_36_55_prozent": 3.1,
+     "exploratorien_nach_g": [
+      {
+       "g_m2_ha": [
+        15,
+        25
+       ],
+       "flaechen": 4,
+       "einwuchs_buche_beob": 10.4652,
+       "einwuchs_buche_vorh": 9.0791,
+       "licht_prozent_mittel": 3.82738
+      },
+      {
+       "g_m2_ha": [
+        25,
+        30
+       ],
+       "flaechen": 13,
+       "einwuchs_buche_beob": 7.6712,
+       "einwuchs_buche_vorh": 5.89577,
+       "licht_prozent_mittel": 3.1
+      },
+      {
+       "g_m2_ha": [
+        30,
+        35
+       ],
+       "flaechen": 10,
+       "einwuchs_buche_beob": 4.64869,
+       "einwuchs_buche_vorh": 5.89577,
+       "licht_prozent_mittel": 3.1
+      },
+      {
+       "g_m2_ha": [
+        35,
+        100
+       ],
+       "flaechen": 10,
+       "einwuchs_buche_beob": 3.70202,
+       "einwuchs_buche_vorh": 5.89577,
+       "licht_prozent_mittel": 3.1
+      }
+     ]
+    },
+    {
+     "c2": 0.01,
+     "f_ueber_3m": 0.336604,
+     "ansamung": 112.612,
+     "devianz": 1147.14,
+     "licht_36_55_prozent": 2.72872,
+     "exploratorien_nach_g": [
+      {
+       "g_m2_ha": [
+        15,
+        25
+       ],
+       "flaechen": 4,
+       "einwuchs_buche_beob": 10.4652,
+       "einwuchs_buche_vorh": 10.7934,
+       "licht_prozent_mittel": 3.82454
+      },
+      {
+       "g_m2_ha": [
+        25,
+        30
+       ],
+       "flaechen": 13,
+       "einwuchs_buche_beob": 7.6712,
+       "einwuchs_buche_vorh": 6.4617,
+       "licht_prozent_mittel": 2.99859
+      },
+      {
+       "g_m2_ha": [
+        30,
+        35
+       ],
+       "flaechen": 10,
+       "einwuchs_buche_beob": 4.64869,
+       "einwuchs_buche_vorh": 5.4679,
+       "licht_prozent_mittel": 2.83888
+      },
+      {
+       "g_m2_ha": [
+        35,
+        100
+       ],
+       "flaechen": 10,
+       "einwuchs_buche_beob": 3.70202,
+       "einwuchs_buche_vorh": 4.83575,
+       "licht_prozent_mittel": 2.7301
+      }
+     ]
+    },
+    {
+     "c2": 0.02,
+     "f_ueber_3m": 0.379972,
+     "ansamung": 116.004,
+     "devianz": 1136.29,
+     "licht_36_55_prozent": 2.4019,
+     "exploratorien_nach_g": [
+      {
+       "g_m2_ha": [
+        15,
+        25
+       ],
+       "flaechen": 4,
+       "einwuchs_buche_beob": 10.4652,
+       "einwuchs_buche_vorh": 12.5991,
+       "licht_prozent_mittel": 3.82171
+      },
+      {
+       "g_m2_ha": [
+        25,
+        30
+       ],
+       "flaechen": 13,
+       "einwuchs_buche_beob": 7.6712,
+       "einwuchs_buche_vorh": 6.97429,
+       "licht_prozent_mittel": 2.9007
+      },
+      {
+       "g_m2_ha": [
+        30,
+        35
+       ],
+       "flaechen": 10,
+       "einwuchs_buche_beob": 4.64869,
+       "einwuchs_buche_vorh": 4.9841,
+       "licht_prozent_mittel": 2.60019
+      },
+      {
+       "g_m2_ha": [
+        35,
+        100
+       ],
+       "flaechen": 10,
+       "einwuchs_buche_beob": 3.70202,
+       "einwuchs_buche_vorh": 3.86235,
+       "licht_prozent_mittel": 2.40454
+      }
+     ]
+    },
+    {
+     "c2": 0.03,
+     "f_ueber_3m": 0.42427,
+     "ansamung": 119.559,
+     "devianz": 1178.7,
+     "licht_36_55_prozent": 2.11423,
+     "exploratorien_nach_g": [
+      {
+       "g_m2_ha": [
+        15,
+        25
+       ],
+       "flaechen": 4,
+       "einwuchs_buche_beob": 10.4652,
+       "einwuchs_buche_vorh": 14.4576,
+       "licht_prozent_mittel": 3.81889
+      },
+      {
+       "g_m2_ha": [
+        25,
+        30
+       ],
+       "flaechen": 13,
+       "einwuchs_buche_beob": 7.6712,
+       "einwuchs_buche_vorh": 7.41537,
+       "licht_prozent_mittel": 2.80622
+      },
+      {
+       "g_m2_ha": [
+        30,
+        35
+       ],
+       "flaechen": 10,
+       "einwuchs_buche_beob": 4.64869,
+       "einwuchs_buche_vorh": 4.46179,
+       "licht_prozent_mittel": 2.38195
+      },
+      {
+       "g_m2_ha": [
+        35,
+        100
+       ],
+       "flaechen": 10,
+       "einwuchs_buche_beob": 3.70202,
+       "einwuchs_buche_vorh": 2.99884,
+       "licht_prozent_mittel": 2.11798
+      }
+     ]
+    },
+    {
+     "c2": 0.04,
+     "f_ueber_3m": 0.46856,
+     "ansamung": 123.188,
+     "devianz": 1272.24,
+     "licht_36_55_prozent": 1.86101,
+     "exploratorien_nach_g": [
+      {
+       "g_m2_ha": [
+        15,
+        25
+       ],
+       "flaechen": 4,
+       "einwuchs_buche_beob": 10.4652,
+       "einwuchs_buche_vorh": 16.3238,
+       "licht_prozent_mittel": 3.81609
+      },
+      {
+       "g_m2_ha": [
+        25,
+        30
+       ],
+       "flaechen": 13,
+       "einwuchs_buche_beob": 7.6712,
+       "einwuchs_buche_vorh": 7.76728,
+       "licht_prozent_mittel": 2.71501
+      },
+      {
+       "g_m2_ha": [
+        30,
+        35
+       ],
+       "flaechen": 10,
+       "einwuchs_buche_beob": 4.64869,
+       "einwuchs_buche_vorh": 3.9189,
+       "licht_prozent_mittel": 2.18239
+      },
+      {
+       "g_m2_ha": [
+        35,
+        100
+       ],
+       "flaechen": 10,
+       "einwuchs_buche_beob": 3.70202,
+       "einwuchs_buche_vorh": 2.27004,
+       "licht_prozent_mittel": 1.86574
+      }
+     ]
+    },
+    {
+     "c2": 0.05,
+     "f_ueber_3m": 0.507538,
+     "ansamung": 126.435,
+     "devianz": 1375.71,
+     "licht_36_55_prozent": 1.63812,
+     "exploratorien_nach_g": [
+      {
+       "g_m2_ha": [
+        15,
+        25
+       ],
+       "flaechen": 4,
+       "einwuchs_buche_beob": 10.4652,
+       "einwuchs_buche_vorh": 17.9666,
+       "licht_prozent_mittel": 3.81329
+      },
+      {
+       "g_m2_ha": [
+        25,
+        30
+       ],
+       "flaechen": 13,
+       "einwuchs_buche_beob": 7.6712,
+       "einwuchs_buche_vorh": 7.91861,
+       "licht_prozent_mittel": 2.62695
+      },
+      {
+       "g_m2_ha": [
+        30,
+        35
+       ],
+       "flaechen": 10,
+       "einwuchs_buche_beob": 4.64869,
+       "einwuchs_buche_vorh": 3.32828,
+       "licht_prozent_mittel": 1.99988
+      },
+      {
+       "g_m2_ha": [
+        35,
+        100
+       ],
+       "flaechen": 10,
+       "einwuchs_buche_beob": 3.70202,
+       "einwuchs_buche_vorh": 1.94875,
+       "licht_prozent_mittel": 1.64367
+      }
+     ]
+    },
+    {
+     "c2": 0.06,
+     "f_ueber_3m": 0.538988,
+     "ansamung": 129.088,
+     "devianz": 1446.74,
+     "licht_36_55_prozent": 1.44192,
+     "exploratorien_nach_g": [
+      {
+       "g_m2_ha": [
+        15,
+        25
+       ],
+       "flaechen": 4,
+       "einwuchs_buche_beob": 10.4652,
+       "einwuchs_buche_vorh": 19.2874,
+       "licht_prozent_mittel": 3.8105
+      },
+      {
+       "g_m2_ha": [
+        25,
+        30
+       ],
+       "flaechen": 13,
+       "einwuchs_buche_beob": 7.6712,
+       "einwuchs_buche_vorh": 7.85072,
+       "licht_prozent_mittel": 2.54194
+      },
+      {
+       "g_m2_ha": [
+        30,
+        35
+       ],
+       "flaechen": 10,
+       "einwuchs_buche_beob": 4.64869,
+       "einwuchs_buche_vorh": 2.81908,
+       "licht_prozent_mittel": 1.83293
+      },
+      {
+       "g_m2_ha": [
+        35,
+        100
+       ],
+       "flaechen": 10,
+       "einwuchs_buche_beob": 3.70202,
+       "einwuchs_buche_vorh": 1.9746,
+       "licht_prozent_mittel": 1.44815
+      }
+     ]
+    }
+   ],
+   "randloesung": false,
+   "buchenplenterwald_gleichgewicht_je_klasse": [
+    630.646,
+    543.702,
+    509.708,
+    655.095,
+    234.905
+   ],
+   "buchenplenterwald_licht_prozent": 3.09956,
+   "bwi": {
+    "verfahren": "Verhältnisschätzer über alle Thüringer Traktecken beider Perioden (Gewicht Periodenlänge), Licht und Artenmischung der Ansamung je Traktecke",
+    "einwuchs_beob_mittel": 5.92865,
+    "einwuchs_vorh_mittel": 5.8315,
+    "traktecken": 4426,
+    "ziel_einwuchs": 5.8352,
+    "g_mittel": 31.089,
+    "c_mischung": 0.0849163,
+    "licht_prozent": 7.1364,
+    "durchlass_gewichtet": 0.0582442,
+    "vergleich_gleichgewicht_bwi": [
+     {
+      "g_m2_ha": 5,
+      "licht_prozent": 65.4044,
+      "verjuengungsschicht_gleichgewicht": 15.8823,
+      "bwi_modell_G": 20.5868
+     },
+     {
+      "g_m2_ha": 10,
+      "licht_prozent": 42.7773,
+      "verjuengungsschicht_gleichgewicht": 15.8239,
+      "bwi_modell_G": 15.1632
+     },
+     {
+      "g_m2_ha": 15,
+      "licht_prozent": 27.9782,
+      "verjuengungsschicht_gleichgewicht": 15.6172,
+      "bwi_modell_G": 11.1684
+     },
+     {
+      "g_m2_ha": 20,
+      "licht_prozent": 18.299,
+      "verjuengungsschicht_gleichgewicht": 9.78584,
+      "bwi_modell_G": 8.2261
+     },
+     {
+      "g_m2_ha": 25,
+      "licht_prozent": 11.9683,
+      "verjuengungsschicht_gleichgewicht": 3.18413,
+      "bwi_modell_G": 6.05893
+     },
+     {
+      "g_m2_ha": 30,
+      "licht_prozent": 7.8278,
+      "verjuengungsschicht_gleichgewicht": 1.56543,
+      "bwi_modell_G": 4.4627
+     },
+     {
+      "g_m2_ha": 35,
+      "licht_prozent": 5.11972,
+      "verjuengungsschicht_gleichgewicht": 0.835919,
+      "bwi_modell_G": 3.287
+     },
+     {
+      "g_m2_ha": 40,
+      "licht_prozent": 3.34852,
+      "verjuengungsschicht_gleichgewicht": 0.446897,
+      "bwi_modell_G": 2.42104
+     }
+    ],
+    "nach_g_klasse": [
+     {
+      "g_klasse": [
+       0,
+       12
+      ],
+      "traktecken": 293,
+      "einwuchs_beob": 18.8352,
+      "verjuengungsschicht_vorh": 15.8605
+     },
+     {
+      "g_klasse": [
+       12,
+       20
+      ],
+      "traktecken": 515,
+      "einwuchs_beob": 12.6338,
+      "verjuengungsschicht_vorh": 13.779
+     },
+     {
+      "g_klasse": [
+       20,
+       28
+      ],
+      "traktecken": 820,
+      "einwuchs_beob": 8.07699,
+      "verjuengungsschicht_vorh": 8.54748
+     },
+     {
+      "g_klasse": [
+       28,
+       36
+      ],
+      "traktecken": 1002,
+      "einwuchs_beob": 4.0164,
+      "verjuengungsschicht_vorh": 3.91741
+     },
+     {
+      "g_klasse": [
+       36,
+       200
+      ],
+      "traktecken": 1796,
+      "einwuchs_beob": 1.98637,
+      "verjuengungsschicht_vorh": 1.74426
+     }
+    ]
+   },
+   "vergleich_stand4": {
+    "devianz": 1210.67,
+    "f_ueber_3m": 0.294948,
+    "ansamung_buchen_dauerwald": 109.456,
+    "ansamung_bwi": 25.5652
+   }
   }
  },
  "volumen": {
@@ -14484,5 +14964,17 @@
     ]
    }
   }
+ },
+ "stand6": {
+  "teile": [
+   "einwuchs.licht_untergrenze_abnahme (weiche Restlicht-Untergrenze)",
+   "verjuengung.hoehenzuwachs_faktor_ueber_3m, verjuengung.ansamung_buchen_dauerwald, verjuengung.ansamung_pflanzen_ha_a, verjuengung.kalibrierung_stand6"
+  ],
+  "kennzahlen": [
+   "verjuengung-buchenplenterwald-th",
+   "grundflaeche-buchenplenterwald-ziel-th",
+   "lvb-licht-hainich-par-mittel"
+  ],
+  "unveraendert": "einwuchs.licht_c_je_art, einwuchs.licht_untergrenze_prozent, einwuchs.licht_c_je_art_stand2"
  }
 }
