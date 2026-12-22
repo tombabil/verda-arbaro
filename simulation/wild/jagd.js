@@ -5,7 +5,16 @@
 // Nur Regeln aus der Wissensbasis (ThJG, ThJGAVO, BJagdG; Einträge unter wissen/wild-jagd/),
 // keine eigene Rechtsauslegung. Beschreibung der Normen, keine Rechtsberatung.
 
-import { PARAMETER, WILDARTEN } from './parameter.js';
+import { PARAMETER, WILDARTEN, kennwert } from './parameter.js';
+
+// Kirrung in Thüringen (ThJGAVO § 15, Stand 22.12.2026; Eintrag kirrung-thueringen)
+const KIRRUNG = Object.freeze({
+  ersteFlaeche: 150,
+  anzahlErste: kennwert('jv-kirrung-anzahl-erste-150ha'),
+  abstandGrenzeM: kennwert('jv-kirrung-abstand-grenze'),
+  getreideKgTag: kennwert('jv-kirrung-getreide-max-tag'),
+  andereKg: kennwert('jv-kirrung-andere-max'),
+});
 
 /**
  * Jagdrechtsform nach der zusammenhängenden Eigentumsfläche (Thüringen: Eigenjagdbezirk ab 75 ha,
@@ -87,4 +96,36 @@ export function wildbret(abschuss, P = PARAMETER) {
     kg[a] = (kl.jung || 0) * w.jung + (kl.weiblich || 0) * w.weiblich + (kl.maennlich || 0) * w.maennlich;
   }
   return kg;
+}
+
+/**
+ * Höchstzahl der Kirrungen nach Thüringer Recht: auf den ersten 150 ha zusammenhängender bejagbarer
+ * Fläche zwei, je weitere volle 150 ha eine mehr (jv-kirrung-anzahl-erste-150ha; Umformung im Eintrag
+ * kirrung-thueringen). Die 150 ha stehen in der Kennung selbst.
+ */
+export function kirrungenZulaessig(flaecheHa) {
+  if (!(flaecheHa > 0)) return 0;
+  const K = KIRRUNG;
+  return K.anzahlErste + Math.max(0, Math.floor((flaecheHa - K.ersteFlaeche) / K.ersteFlaeche));
+}
+
+/**
+ * Prüft Kirrungen eines Reviers. Liefert Gründe in der Du-Form; verbietet nichts selbst.
+ * @param {{flaeche_ha:number, anzahl:number, abstaendeGrenzeM?:number[], getreideKgTag?:number,
+ *   andereKg?:number, schutzgebiet?:boolean}} e  Mengen je Kirrung; schutzgebiet: Kirrung in befriedetem
+ *   Bezirk, Naturschutzgebiet, geschütztem Biotop oder Naturwaldparzelle
+ * @returns {{zulaessig:boolean, hoechstzahl:number, gruende:object[]}}
+ */
+export function pruefeKirrung(e) {
+  const K = KIRRUNG;
+  const gruende = [];
+  const grund = (regel, text) => gruende.push({ regel, text, beleg: regel === 'schutzgebiet' ? 'ThJGAVO § 16' : 'ThJGAVO § 15' });
+  const hoechst = kirrungenZulaessig(e.flaeche_ha);
+  if ((e.anzahl ?? 0) > hoechst) grund('anzahl', `Auf ${Math.round(e.flaeche_ha)} ha darfst du höchstens ${hoechst} Kirrungen anlegen, nicht ${e.anzahl}.`);
+  const zuNah = (e.abstaendeGrenzeM || []).filter((m) => m < K.abstandGrenzeM).length;
+  if (zuNah) grund('abstand', `${zuNah === 1 ? 'Eine Kirrung liegt' : `${zuNah} Kirrungen liegen`} näher als ${K.abstandGrenzeM} m an der Reviergrenze.`);
+  if ((e.getreideKgTag ?? 0) > K.getreideKgTag) grund('getreide', `Du darfst je Kirrung höchstens ${K.getreideKgTag} kg Getreide am Tag ausbringen.`);
+  if ((e.andereKg ?? 0) > K.andereKg) grund('menge', `Obst, Hackfrüchte, Eicheln, Kastanien und Druschabfälle zusammen höchstens ${K.andereKg} kg je Kirrung.`);
+  if (e.schutzgebiet) grund('schutzgebiet', 'In befriedeten Bezirken, Naturschutzgebieten, geschützten Biotopen und Naturwaldparzellen darfst du nicht kirren.');
+  return { zulaessig: gruende.length === 0, hoechstzahl: hoechst, gruende };
 }

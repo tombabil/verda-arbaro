@@ -64,3 +64,47 @@ arten[art][k] = {
 - `aesungsindex` (am Revier): Lebensraum, z. B. nach Kalamität höher; bisher Spielregler ohne Beleg. Seit der Verzahnung (22.12.2026) leitet das Betriebsmodul ihn aus dem Offenlandanteil ab, wenn der Betrieb Offenflächen hat und keinen Wert vorgibt (Winteräsung Grasland bzw. Schlagflur ÷ Waldmittel, `sa-aesungsindex-offenland` im Betriebsmodul), und führt ihn jedes Jahr nach.
 - Betriebseinstellungen `praedation`, `wolfLage` und `landschaft` reicht das Betriebsmodul seit der Verzahnung an `wildJahr`, `verbiss` und `erzeugeRevier` weiter.
 - `abschussGenossenschaft`: Abschuss des Gemeinschaftsjagdbezirks auf der Spielerfläche, wenn der Spieler keine Eigenjagd hat.
+
+## Jagdarten für die Spielsteuerung (Stand 22.12.2026)
+
+Alle Funktionen sind über `index.js` erreichbar, rein (ohne Seiteneffekte auf Reviere) und deterministisch; Zufall nur über das Argument `zufall` (Werte in [0, 1)). Texte für Spielende stehen in `text` bzw. `hinweise` in der Du-Form. Das Wildmodul ruft die Spielsteuerung nicht auf.
+
+### Pirsch
+
+`pirschErfolg(e, o?)` – Eingabe wie `aktAnsitzErfolg` ohne `ort`:
+`{ art: 'reh'|'schwarz', beginn, dauer, sonnenaufgang, sonnenuntergang, monat, tag, dichte, bestand?, wetter?, jagddruck?: { stoerungen, tageSeitBewegungsjagd }, entfernung?, lage?, schusszeit? }`; `o = { anblick?, erlegung? }` überschreibt die beiden Spielannahmen.
+Rückgabe wie `aktAnsitzErfolg` (`pAnblick`, `pErlegung`, `erwarteteAnblicke`, `faktoren`, `belegt`, `angenommen`, `treffer`, `flucht`, `hinweise` …), dazu `jagdart: 'pirsch'` und `stoerungAlsAnsitze` (Zahl). Bindung im Spiel: wie der Ansitz-Auftrag mit `W.dichten(revier)[art]`; nach dem Gang `stoerungAlsAnsitze` zu den Störungen der letzten 14 Tage im Umkreis zählen, die das Spiel an `jagddruck.stoerungen` übergibt. Wirft bei `ort`, `art` außer Reh und Schwarzwild, `dauer ≤ 0` und negativer Dichte.
+
+### Gesellschaftsjagd
+
+1. `gesellschaftsjagdPruefen(e)` vor der Planung:
+   `e = { teilnehmer: [{ name?, alter?, langwaffe? (true), jugendjagdschein?, schiessnachweisAlterJahre? (null = keiner), haftpflichtPerson?, haftpflichtSach? }], form?: 'drueckjagd'|'treibjagd', wildarten?: string[], wildInBewegung? (true), hunde?: { anzahl?, brauchbar? }, ueberjagen?: { moeglich?, anzeigeTageVorher?, jagdenImJahr?, vereinbarung? }, jagdleiter? (true) }`.
+   Rückgabe `{ gesellschaftsjagd: boolean, zulaessig: boolean, gruende: [{ regel, text, beleg, ordnungswidrigkeit, bussgeldMax? }], hinweise: string[] }`. Regeln: `treibjagd-schalenwild`, `jagdleiter`, `jugendjagdschein`, `schiessnachweis`, `haftpflicht`, `hunde`, `ueberjagen-anzeige`, `ueberjagen-zahl`. Mit höchstens vier Jägern ist `gesellschaftsjagd: false` und nur das Treibjagdverbot wird geprüft. Ob das Spiel bei `zulaessig: false` ablehnt oder die Jagd mit Ordnungswidrigkeit zulässt, entscheidet das Spiel.
+2. `gesellschaftsjagdStrecke(e, zufall?)` am Jagdtag:
+   `e = { flaeche_ha, dichte: W.dichten(revier), schuetzen, treiber?, hunde?, hundefuehrer?, dauer? (3 h), tageSeitLetzterJagd? (null), jagdenImJahr? (0), arten?, monat?, tag?, wetter?: { …aktWetterfaktor, starkregen?, sichtSchlecht?, tiefschnee? } }`.
+   Rückgabe `{ abgebrochen, gruende, arten: { [art]: { dichte, bestand, entnahmeanteilBezug, erwartet, jung, alt, jungAnteil, faktoren, gezogen?, gezogenJung? } }, summe: { erwartet, gezogen? }, stundenJeStueck, aufwand: { teilnehmer, vorbereitungH, standkontrolleH, jagdH, stunden, treibergruppen, kennungen }, stoerung: { jagddruck: { tageSeitBewegungsjagd: 0 }, flucht: { schwarz?, rot? } }, risiken: { hundAngriffe, hundVerletzungen, hundTote, schuesse, nachsuchenSchwarz, nachsuchenSchwarzErfolgreich, weichschuesseUebrige, abbruchregel, kennungen }, hinweise }`.
+   Bindung: `gezogen` (bzw. gerundet `erwartet`) je Art zum Jahresabschuss addieren, der an `wildJahr(revier, { abschuss })` geht, mit `{ jung: gezogenJung, … }` als Klassen (die Teilung weiblich/männlich der Alttiere ist nicht belegt; das Spiel nimmt `abschussGliederung` oder teilt hälftig). `jagddruck.letzteBewegungsjagd` = Jagdtag setzen; daraus `tageSeitBewegungsjagd` für spätere Ansitze und `tageSeitLetzterJagd` für die nächste Gesellschaftsjagd auf derselben Fläche. Arbeitsstunden aus `aufwand.stunden` an das Betriebsmodul, Geldbeträge rechnet die Wirtschaft (unten).
+3. Hilfsfunktionen: `gesellschaftsjagdDaueranteil(stunden)`, `gesellschaftsjagdErholung(tage)`, `gesellschaftsjagdBezug(art)`; Parameter in `JAGDARTEN_PARAMETER`.
+
+### Niederwild-Treibjagd
+
+`treibjagdNiederwild(e, zufall?)` mit `e = { offenland_ha, feldhase: { fruehjahr, herbst }, rebhuhn?: { paareFruehjahr, herbst? }, regel?: 'wissenschaft'|'hessen'|'niedersachsen', schuetzen, treiber?, form?: 'streife'|'kessel', jagdenImJahr? }` (Dichten je 100 ha Offenland).
+Rückgabe `{ feldhase: { besatz, flaeche_ha, hoechstJe100ha, hoechstStueck, bejagbar, erwartet, nachhaltig, regel, text, kennungen, gezogen? }, rebhuhn: { bejagbar, hoechstStueck, text, kennungen } | null, personal: { schuetzen, treiber, frontM, kennungen }, hinweise }`. Die Regel ist eine Spieleinstellung. `feldhaseHoechststrecke({ fruehjahr, herbst }, regel)` gibt nur die Höchststrecke je 100 ha.
+Bindung an `niederwild.js`: Frühjahrsdichte `niederwildDichten(nwRevier).feldhase`; Herbstdichte vor dem Jahresschritt geschätzt als `fruehjahr · (1 + niederwildFeldhaseZuwachs(nwRevier.lebensraum))` (der Jahresschritt kennt sie erst nachher); die Strecke (`gezogen` oder `erwartet`) als `entnahme.feldhase` an `niederwildJahr` geben. Die Jagdzeit prüft das Spiel (keine Kennzahl im Modul).
+
+### Kirrung
+
+`kirrungenZulaessig(flaecheHa)` → Zahl; `pruefeKirrung({ flaeche_ha, anzahl, abstaendeGrenzeM?: number[], getreideKgTag?, andereKg?, schutzgebiet? })` → `{ zulaessig, hoechstzahl, gruende: [{ regel, text, beleg }] }` mit Regeln `anzahl`, `abstand`, `getreide`, `menge`, `schutzgebiet`. Für die Platzierung von Kirrungen im Spiel genügt `abstaendeGrenzeM` je Kirrung.
+
+### Kosten von Ansitzeinrichtungen, Kirrung und Gesellschaftsjagd
+
+Das Wildmodul gibt keine Euro-Beträge aus. Belegte Werte und ihr Ort:
+
+| Kennung | Inhalt | Modul |
+|---|---|---|
+| `bw-kanzel-holz-herstellerpreis`, `bw-kanzel-stahl-herstellerpreis`, `bw-kanzel-faustpreis`, `bw-kanzel-fahrbar-preis`, `bw-offener-sitz-faustpreis`, `bw-leiter-faustpreis`, `bw-kanzel-montage`, `bw-kanzel-holz-afa`, `bw-kanzel-stahl-afa`, `bw-drueckjagdbock-eigenbau-material`, `bw-ansitz-erstausstattung-lampertheim`, `bw-ansitz-kontrolle-lampertheim` | Preise, Montage, Abschreibung von Kanzeln, Sitzen, Leitern, Böcken | Wirtschaft, Block `bauwerke` (Präfix `bw-`, schon erfasst) |
+| `re-kirr-futterkosten-jahr-th-max` | Futterkosten einer Thüringer Kirrung bei voller Tageshöchstmenge, 60–113 € je Jahr (Schätzung) | Wirtschaft, Block `jagd`: noch in keinem Block, Kennung ergänzen |
+| `ja-bj-drueckjagdbock-preis`, `ja-bj-standgeld-offenburg`, `ja-bj-schuetzengeld-thueringenforst-2013`, `ja-bj-teilnahme-hessenforst-hochwild`, `ja-bj-kosten-je-jagd-offenburg`, `jv-drueckjagd-teilnehmerbeitrag-nrw` | Bock, Stand- und Schützengeld, Teilnahme, Organisationskosten | Wirtschaft, Block `jagd` (schon erfasst über Präfix `ja-bj-` bzw. Kennungsliste) |
+| `jv-hund-meute-tagessatz` | Hundegeld je Hund und Tag | Wirtschaft, Block `jagd`: Kennung ergänzen |
+| `go-bock-kaufpreis`, `tn-teilnehmerbeitrag` | Drückjagdbock (Zweitwert), Teilnehmerbeitrag Niederwildjagd | Wirtschaft, Block `jagd`: Kennungen ergänzen; dafür muss `daten.js` `gesellschaftsjagd-organisation.json` und `treibjagd-niederwild.json` laden |
+| `re-ansitz-kanzel-bauzeit`, `re-ansitz-kontrolle-zeit`, `re-ansitz-kombisitz-arbeitszeit`, `re-ansitz-drueckjagdstand-vorbereitung`, `ja-bj-vorbereitung-jagdleitung` | Arbeitszeiten | Betrieb, `arbeiten.js` (Leistung `jagd`/`bewegungsjagd`) |

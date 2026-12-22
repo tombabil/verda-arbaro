@@ -375,3 +375,31 @@ Grenzen: Für Thüringen gibt es keine Wirkungsmessung. Die Dichten von Fuchs, D
   `wissen/zahlen/klanglandschaft.json` (keine Kennungskollision). Vorher: für den Wolf keine Aktivitätswerte (leeres Objekt).
 - Äsungsindex, Prädation, Wolfslage und Landschaft kommen jetzt auch aus dem Betriebsmodul (KOPPLUNG.md).
 - Neue Prüfung in `test/aktivitaet.test.js`. `node --test simulation/wild/test/`: 90 Prüfungen, 90 bestanden (vorher 89).
+
+## 15. Jagdarten: Pirsch, Gesellschaftsjagd, Niederwild-Treibjagd, Kirrung (jagdarten.js, 22.12.2026)
+
+| Prüfung | Soll | Ist | Art der Prüfung |
+|---|---|---|---|
+| Ansitz unverändert | `aktAnsitzErfolg` wie vorher | alle bisherigen Prüfungen bestanden; gemeinsamer Rechenkern ohne Optionen = Ansitz | Regression |
+| Pirsch mit neutralen Annahmen | = Ansitz am Bezugsort | gleich (Reh, Sau) | Einheit |
+| Pirsch je Gang | weniger als Kirrungsansitz (Eintrag `pirsch`) | Reh 0,70, Sau 0,74 des Ansitzes; mehr Anblick (0,33 gegen 0,24 bzw. 0,11 gegen 0,08) | Plausibilität, ganz aus Spielannahmen |
+| Sauen je Treiben, polnische Bezugsjagd | 0,55–1,87 bei 6,5–12,2 Sauen/km² | 0,84 und 1,58; Mitte 1,21 genau | Eichpunkt und Randpunkte (nicht unabhängig) |
+| Pfälzer Strecke je 100 ha bei Referenzdichte | Reh 0,2–0,5, Rot 0,6–1,0 | 0,35 und 0,80 | Eichpunkt (nicht unabhängig) |
+| Streckenverlauf | 74 % in der ersten Hälfte von 3 h; 90 % der Schüsse in 2 h | 74 %; 86 % | Eichpunkt; zweiter Beleg unabhängig, 4 Punkte zu niedrig |
+| Strecke je Jagd, Thüringer Beispiel (500 ha, 75 Stände, Referenzdichten) | Oberhof 14,9 Stück je Jagd (Fläche unbekannt) | 6,2 | Plausibilität, Faktor 2,4 darunter |
+| Sauen je Schütze, Böblinger Jagd (21 Schützen, 140 ha angenommen) | 0,1–0,5 (`ja-bj-strecke-je-schuetze`) | 0,077 | **bekannte Abweichung** (Test mit `bekannteAbweichung`) |
+| Stunden je Sau, Böblinger Jagd | 8–20 h | 91 h | **bekannte Abweichung**: zu wenig Strecke und Vorbereitung 35 h voll eingerechnet |
+| Monotonie | mehr Wild, Schützen, Hunde, Zeit, Ruhe → nie weniger Strecke; nie mehr als der Bestand | erfüllt | Test über Reihen |
+| Determinismus | gleicher Startwert → gleiche Ziehung; Mittel aus 400 Ziehungen ±10 % am Erwartungswert | erfüllt | Monte-Carlo-Test |
+| Recht Gesellschaftsjagd | mehr als vier Jäger; Schießnachweis ≤ 1 Jahr; Jugendjagdschein; Haftpflicht; brauchbare Hunde; Überjagen 7 Tage, 2 Jagden; Treibjagd nur auf Sauen | je ein Test, Gründe in der Du-Form mit Fundstelle | Einheit |
+| Feldhase Thüringen 2024, hessische Regel | 3,3 Hasen/100 ha (`tn-th-hessenregel-2024`) | 3,31 | unabhängige Nachrechnung der Kennzahl |
+| Feldhase Thüringen 2024, Niedersachsen und Wissenschaft | keine Jagd (Eintrag) | 0 | Test |
+| Niederwild-Treibjagd bei Thüringer Dichte | nicht verboten, als nicht nachhaltig gekennzeichnet | 12 Schützen auf 300 ha: 11 Hasen erwartet, 0 erlaubt (Standardregel) | Test |
+| Kirrung | 2 bis 150 ha, je weitere volle 150 ha eine mehr; 100 m; 1 kg; 5 kg | erfüllt | Test |
+
+Befunde:
+- Die Strecke je Schütze liegt bei Bobeks Treiben selbst nur bei 0,03–0,11 Sauen (0,55–1,87 Sauen bei 15–20 Schützen), in Böblingen und nach der Schätzung `ja-bj-strecke-je-schuetze` bei 0,25. Das Modell folgt den polnischen Treiben. Ursache vermutlich: höhere Dichten oder mehrere Treiben je Jagdtag. Die Wissensbasis klärt das nicht.
+- Die Referenzdichte für Schwarzwild (0,84 Stück/100 ha) liegt unter der Pfälzer Strecke je 100 ha (1,0); deshalb ist der Pfälzer Wert für Sauen nicht als Eichpunkt nutzbar.
+- Gesellschaftsjagd und Pirsch tragen viele Spielannahmen (`sa-pirsch-*`, `sa-gj-*`); `faktoren` jeder Rückgabe zeigt je Faktor die Herkunft.
+- Nicht umgesetzt: Damwild und Muffelwild auf Drückjagden (keine Strecke belegt), Wirkung der Treiber, Kürzen der Jagd bei Wärme über 12 °C (nur Text ohne Kennzahl), Jagdzeiten Niederwild (keine Kennzahl), Rebhuhnbedingung „Herbstzuwachs über 250 %“ (nur Anmerkung), Unfallwahrscheinlichkeiten (offen).
+- `node --test simulation/wild/test/`: 108 Prüfungen, 108 bestanden (vorher 90).

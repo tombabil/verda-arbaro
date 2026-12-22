@@ -35,3 +35,12 @@ Stand 2026-12-22 (Nachträge zu 2, 9, 11, 15 und 20–22). Je Lücke: Ersatz im 
 20. **Wolf und Luchs in Thüringen**: Rudelzahl, Territoriengröße und Beuteanteile vor Ort. Ersatz: Dichte 1–3 Wölfe/100 km² (Europa), Beuteanteile Sachsen, ein Luchs je 122 km² (`sa-praedation-*`). Weg: öffentlich (Monitoringberichte).
 21. **Höhenklassen-Chancen des Verbisses** (`vb-dw-chance-*`) in einer mit der BWI-Eichung verträglichen Normierung. Ersatz: Anteil unter der Äserhöhe. Weg: eigene Auswertung.
 22. **Schäle an Eiche, Kiefer, Lärche** als eigene Raten. Ersatz: Verhältnis zur Fichte in der BWI 2022 (`sa-schaele-nebenbaumarten`). Weg: öffentlich (BWI-Tabellen nach Rotwildgebiet).
+
+## Nachtrag Jagdarten 22.12.2026
+
+23. **Stunden je erlegtem Stück und Anblick je Stunde auf der Pirsch.** Ersatz: Ansitzkette mit `sa-pirsch-*`. Weg: öffentlich (Primärdaten der WILD-Befragung Baden-Württemberg, Masterarbeit FH Erfurt), sonst Anfrage.
+24. **Drückjagdstrecke mit gleichzeitig gemessener Dichte, Fläche, Standzahl und Dauer** (alle Arten, auch Dam- und Muffelwild). Ersatz: polnische Treiben (Sauen), Pfälzer Strecke je 100 ha bei Referenzdichte (Reh, Rot) (`sa-gj-bezug-bobek`, `sa-gj-bezugsdichte`, `sa-gj-bezugsdauer`). Weg: öffentlich (Auswertungen der Landesforsten, Fachliteratur).
+25. **Wirkung von Schützenzahl, Treibern und Hunden auf die Strecke einer Jagd.** Ersatz: Elastizität aus Schweden (`sa-gj-elastizitaet`), Hundewirkung nicht ursächlich (`sa-gj-hunde`), Treiber ohne Wirkung. Weg: öffentlich.
+26. **Strecke einer zweiten Drückjagd nach Abstand zur ersten.** Ersatz: lineare Erholung über vier Wochen (`sa-gj-erholung`). Weg: öffentlich.
+27. **Gesamtstunden je Drückjagd nach Größe** (mit Anfahrt, Bergen, Nachsuche). Ersatz: `sa-gj-aufwand`. Weg: öffentlich.
+28. **Niederwild: Strecke je Schütze nach Besatz** und die Stufen der Entnahmeregeln als eigene Kennzahlen (`sa-tn-strecke-dichte`, `sa-tn-sb-stufen`, `sa-tn-he-dichtegrenze`); Jagdzeiten Feldhase und Rebhuhn als Kennzahlen. Weg: öffentlich.

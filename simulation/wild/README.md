@@ -18,7 +18,8 @@ Reines JavaScript (ES-Module), ohne Abhängigkeiten, Node ab Version 22 und Brow
 | `niederwild.js` | Fuchs, Dachs, Waschbär, Feldhase, Rebhuhn; Störung durch Besucher als Datentabelle |
 | `verbiss.js` | Verbiss und Fegen je Baumart und Höhenklasse, Schutzmaßnahmen |
 | `schaele.js` | Schälschäden je Baumart und BHD-Bereich |
-| `jagd.js` | Jagdrechtsform, Planart, Abschussplan-Prüfung, Gliederung, Wildbret |
+| `jagdarten.js` | Pirsch, Gesellschaftsjagd auf Schalenwild (Rechtsprüfung, Strecke, Aufwand, Störung, Risiken), Niederwild-Treibjagd mit Besatzschwellen |
+| `jagd.js` | Jagdrechtsform, Planart, Abschussplan-Prüfung, Gliederung, Wildbret, Kirrungsregeln |
 | `gutachten.js` | Verbissgutachten (Leittriebverbiss je Baumartengruppe) |
 | `test/` | Tests (`node --test simulation/wild/test/`) |
 
@@ -236,6 +237,67 @@ Gleichungen:
 
 `BESUCHER_WILD_STOERUNG`: 32 wildbezogene Kennzahlen aus `besucher.json` (Störschwellen, Meidung durch Rotwild und Auerhuhn, Fluchtdistanz des Wildschweins, Hund, Wegedichte, Leinenverhalten, Tageszeit, Aufkommen je Zugang, Wochentag, Monat), eingefroren, `wirkungImModell: false`. Die Fluchtdistanz des Rehs ist nicht belegt.
 
+## Pirsch, Gesellschaftsjagd und Niederwild-Treibjagd (jagdarten.js)
+
+Stand 22.12.2026. Alle Zahlen über Kennungen; Texte für Spielende in der Du-Form. Keine Euro-Beträge: Standgeld, Hundegeld, Drückjagdböcke und Kirrfutter rechnet das Wirtschaftsmodul (KOPPLUNG.md).
+
+**Pirsch** (`pirschErfolg(e, o)`). Gleiche Kette wie der Ansitz (`aktEinzeljagdErfolg`, gemeinsamer Rechenkern; `aktAnsitzErfolg` rechnet unverändert). Statt des Ortsfaktors wirkt der Anblickfaktor a_P, nach dem Anblick der Erlegungsfaktor e_P:
+
+```
+μ = λ₀ · (D/D₀) · M · a_P · B · W · J · T · t
+P(Erlegung) = (1 − e^(−μ·s)) · min(1, q · R_T · e_P)
+```
+
+| Größe | Kennung | Herkunft |
+|---|---|---|
+| Übertragung der Ansitzkette (Eichung, Tagesgang, Wetter, Treffer) | `sa-pirsch-uebertragung` | Spielannahme; Eintrag `pirsch` schlägt sie vor |
+| a_P = 1,5 (1–2) | `sa-pirsch-anblickfaktor` | Spielannahme |
+| e_P = 0,5 (0,3–0,7) | `sa-pirsch-erlegung-nach-anblick` | Spielannahme; mit a_P ergibt sich rund 0,7 der Ansitzleistung je Gang |
+| Störung = 2 (1–3) Ansitze im Jagddruck | `sa-pirsch-stoerung` | Spielannahme (Störwirkung umstritten, nicht gemessen) |
+
+Die Stunden je Stück auf der Pirsch sind nicht belegt; das Ergebnis ist deshalb ganz eine Übertragung.
+
+**Gesellschaftsjagd: Recht** (`gesellschaftsjagdPruefen(e)`). Prüft, ob mehr als vier Jagdausübende teilnehmen (`go-gesellschaftsjagd-min-teilnehmer`), und dann je Teilnehmer den höchstens ein Jahr alten Schießnachweis bei Jagden mit bewegtem Wild (`go-schiessnachweis-max-alter`, ThJG § 29 Abs. 2), den Ausschluss von Jugendjagdscheininhabern (`go-jugendjagdschein-alter`), die Mindestdeckung der Jagdhaftpflicht (`go-haftpflicht-*`), brauchbare Hunde (ThJG § 39 Abs. 1), Anzeige und Zahl beim Überjagen (`go-ueberjagen-anzeige-vorlauf`, `go-ueberjagen-max-jagden-jahr`), den Jagdleiter (VSG 4.4) und das Verbot der Treibjagd auf Schalenwild außer Schwarzwild (ThJG § 29 Abs. 3 Nr. 2; gilt auch unter fünf Jägern). Jeder Grund hat `regel`, `text` (Du-Form), `beleg`, `ordnungswidrigkeit` und bei Ordnungswidrigkeit `bussgeldMax` (`go-bussgeld-max-thjg`).
+
+**Gesellschaftsjagd: Strecke** (`gesellschaftsjagdStrecke(e, zufall)`), je Art:
+
+```
+N = D · A / 100
+k = k_Bezug · (s / s_Bezug)^ε · F(t) · R(Tage) · W          k_Bezug = −ln(1 − p_Bezug)
+E = min(N, max(0, N · (1 − e^(−k)) + h_S))
+F(t) = (1 − e^(−a·t)) / (1 − e^(−a·t_Bezug)),  F(t_Bezug/2) = 0,74
+R = R₀ + (1 − R₀) · min(1, Tage / 28)
+h_S = 0,063 · (min(Hunde/100 ha, 8,7) − 4,5) · A / 100        (nur Schwarzwild)
+```
+
+| Größe | Kennung | Herkunft |
+|---|---|---|
+| p_Bezug Schwarzwild 0,148 bei 20 Ständen/100 ha | `ja-aufwand-sauen-je-treiben-polen`, `sa-gj-bezug-bobek` | Polen, 0,55–1,87 Sauen je Treiben bei 6,5–12,2 Sauen/km²; Mitten paarweise (Annahme) |
+| p_Bezug Reh 0,056, Rotwild 0,19 bei 15 Ständen/100 ha | `jv-drueckjagd-strecke-100ha-{reh,rot}-rlp`, `sa-gj-bezugsdichte`, `jv-drueckjagd-staende-je-100ha-richtwert`, `sa-gj-staende-bezug` | Pfälzerwald je 100 ha Treibfläche, bezogen auf die Referenzdichte des Moduls (Annahme) |
+| ε = 0,8 | `ja-aufwand-strecke-elastizitaet-schweden`, `sa-gj-elastizitaet` | Rehe Schweden, auf Standdichte und alle Arten übertragen |
+| Streckenverlauf, t_Bezug = 3 h | `ja-bj-streckenanteil-erste-haelfte`, `go-jagdzeit-max`, `sa-gj-dauerkurve`, `sa-gj-bezugsdauer` | Form Annahme; trifft „90 % der Schüsse in 2 h“ auf 86 % |
+| Erholung R₀ = 0,3, 4 Wochen | `sa-akt-jagddruck`, `go-abstand-jagden-min`, `sa-gj-erholung` | Annahme |
+| Hunde | `jv-hund-strecke-je-hund-sw`, `jv-drueckjagd-hunde-je-100ha-oesterreich`, `jv-hund-hunde-je-100ha-vogesen`, `sa-gj-hunde` | Schätzung, nicht ursächlich; nur Sauen |
+| Starker Regen: 4 Schützen weniger (Sauen) | `tw-sw-drueckjagd-starkregen-schuetzenaequivalent` | belegt; ob es regnet, gibt der Aufrufer an (`wetter.starkregen`) |
+| Wetter Reh im Winter | `tw-reh-bewegungsjagd-rr-*` über `aktWetterfaktor(…, jagdart: 'bewegungsjagd')` | belegt (Bayern) |
+| Jungtieranteil | `jv-drueckjagd-{reh-kitz,rot-kaelber,schwarz-frischlings}anteil-baysf` | belegt |
+
+Mit `zufall` zieht die Funktion je Art binomial aus dem gerundeten Bestand (`gezogen`, `gezogenJung`). Damwild und Muffelwild haben keine Drückjagdstrecke in der Wissensbasis und werden nicht gerechnet (Hinweis). Treiber wirken nur auf den Aufwand. Schlechte Sicht (`wetter.sichtSchlecht`) bricht die Jagd ab (VSG 4.4 § 4 Abs. 13); Tiefschnee, zu lange Jagdzeit und zu kurze Abstände ergeben Hinweise, kein Verbot.
+
+Aufwand (`sa-gj-aufwand`): Teilnehmer × (Anstellen 0,5 h + Jagdzeit) + 35 h Vorbereitung der Jagdleitung + 20 min je Stand (`ja-bj-vorbereitung-jagdleitung`, `ja-bj-standkontrolle-je-stand`, `go-anstellen-dauer`); Anfahrt, Bergen und Nachsuche fehlen. Störung: `stoerung.jagddruck = { tageSeitBewegungsjagd: 0 }` für `aktJagddruck`, dazu Fluchtstrecke und Rückkehrzeit von Sauen und Rotwild (`wi-flucht-*-drueckjagd-*`, Einzelwerte). Risiken als Erwartungswerte: Angriffe, Verletzungen und Tod von Hunden je Einsatz bei Sauen (`jv-hund-*-je-einsatz-sw`), Schüsse (`jv-drueckjagd-schuesse-je-stueck`), Nachsuchen auf Sauen (`jv-nachsuche-anteil-beschossen-sw-bewegungsjagd`, `jv-nachsuche-erfolg-schwarz`, `sa-gj-nachsuche`), Weichschüsse bei Reh und Rotwild (`ja-schuss-weichschuss-stoeberjagd`), Abbruchregel nach zwei ungeklärten Anschüssen (`go-abbruch-ungeklaerte-anschuesse`).
+
+**Niederwild-Treibjagd** (`treibjagdNiederwild(e, zufall)`, `feldhaseHoechststrecke(d, regel)`). Die erlaubte Höchststrecke Feldhase je 100 ha Offenland nach einer wählbaren Regel:
+
+| Regel | Rechnung | Kennungen |
+|---|---|---|
+| `wissenschaft` (Standard) | unter 15 Hasen/100 ha im Frühjahr keine Jagd; sonst 5 % des Herbstbesatzes, ab 45 10 %, ab 190 15 % | `tn-sb-*`, `sa-tn-sb-stufen` |
+| `hessen` | Herbst unter 3 keine Jagd; 3–10: 70 % des Zuwachses; über 10: 90 % des Zuwachses, ohne Zuwachs 10 % des Herbstbesatzes | `tn-he-*`, `sa-tn-he-dichtegrenze` |
+| `niedersachsen` | unter 10–15 im Frühjahr und 20 im Herbst keine Jagd; sonst Herbst − Frühjahr − 0,1 · Herbst | `tn-ljn-*` |
+
+Erwartete Strecke: `min(Besatz der bejagten Fläche, Schützen · 2 · Herbstdichte / 28,4)` (`tn-strecke-je-gast`, `tn-he-hase-herbst-2024`, `sa-tn-strecke-dichte`); ein Kessel bejagt rund 79 ha (`tn-kessel-durchmesser-start`). Liegt die erwartete Strecke über der erlaubten, heißt das Ergebnis `nachhaltig: false` mit Begründung in der Du-Form; die Jagd wird nicht verboten. Mit den Thüringer Referenzdichten 2024 (Frühjahr 9,85, Herbst 13,53) ergibt die hessische Regel 3,3 Hasen je 100 ha (`tn-th-hessenregel-2024`), die beiden anderen keine Jagd. Rebhuhn: nur die hessische Schwelle (3 Paare/100 ha) und 15 % des Herbstbesatzes; die Bedingung „Herbstzuwachs über 250 %“ steht nur in einer Anmerkung und wird nicht geprüft. Jagdzeiten prüft das Modul nicht (keine Kennzahl).
+
+**Kirrung** (`kirrungenZulaessig(flaecheHa)`, `pruefeKirrung(e)` in `jagd.js`): zwei Kirrungen auf den ersten 150 ha, je weitere volle 150 ha eine mehr; 100 m zur Reviergrenze; 1 kg Getreide am Tag, 5 kg andere Kirrmittel; keine Kirrung in Schutzgebieten (`jv-kirrung-*`, ThJGAVO §§ 15–16).
+
 ## Spielannahmen
 
 Alle in `annahmen.json` mit Begründung und dem, was sie ersetzen würde. Die wichtigsten:
@@ -252,6 +314,7 @@ Alle in `annahmen.json` mit Begründung und dem, was sie ersetzen würde. Die wi
 10. Schälprozente 2013 als Jahresrate bei Rotwild-Referenzdichte; Schälbereich und Fäule der Fichte für alle Arten.
 11. Gutachten: Höhenbereich ab 0,2 m, Gruppenbildung, Definition der Mischbaumarten.
 12. Frischlingsanteil 60 % am Schwarzwildabschuss.
+13. Pirsch und Gesellschaftsjagd: Übertragungen vom Ansitz und von Bezugsjagden ohne Dichteangabe (`sa-pirsch-*`, `sa-gj-*`); Niederwild: Dichtebezug der Strecke je Schütze und Stufen der Regeln aus Größenbezeichnungen (`sa-tn-*`).
 
 ## Grenzen
 
@@ -264,6 +327,7 @@ Alle in `annahmen.json` mit Begründung und dem, was sie ersetzen würde. Die wi
 - Die Dichte-Verbiss-Beziehung ist im belegten Bereich flach (ε = 0,15), darunter linear (nicht belegt). Mehr Wild als im Landesmittel erhöht den Verbiss wenig; eine Absenkung unter rund 60 % der Thüringer Rehdichte senkt ihn stark. Die Studie fand die Stufe nur unter einem Jagdregime mit Ziel Verbissminderung; das Modell bildet das Regime nur über die Schwerpunktbejagung ab.
 - Die Richtwert-Gliederung für Rotwild entnimmt mehr weibliches Wild; ohne höhere natürliche Sterblichkeit der Hirsche (nicht belegt) verschiebt sich im Modell das Geschlechterverhältnis.
 - Dam- und Muffelwild ohne Referenzdichte.
+- Pirsch ohne eigene Messung; Gesellschaftsjagd geeicht an polnischen Treiben (Sauen) und Pfälzer Strecken je 100 ha (Reh, Rotwild). Die Strecke je Schütze liegt unter den geschätzten 0,1–0,5 Stück (PRUEFBERICHT 15).
 - Wildbret der Dam- und Muffelklassen nur aus dem Gewicht alter weiblicher Tiere.
 
 ## Ausführen
