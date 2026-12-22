@@ -657,3 +657,83 @@ $ cd simulation/betrieb && node --test
 
 Abschnitt 16 nennt noch `sa-fva-kostenstand`; die Spielannahme ist seit Wirtschaft Stand 6 durch die Kennzahlen
 `hk-kostenindex-holzernte-*` ersetzt.
+
+## 18. Arbeitskalender (22.12.2026)
+
+Neu: `kalender.js`, `arbeiten.js`, `arbeitswetter.js`, `kalenderdaten.js`, Test `test/kalender.test.js` (20 Prüfungen),
+zehn Spielannahmen `sa-kalender-*`. `betrieb.js`, `jahr()` und die Szenarien sind unverändert; `index.js` exportiert
+den Kalender zusätzlich (`arbeitskalender`, `darfArbeit`, `dauerArbeit`, `tagesuebersicht`, `arbeitenAm`,
+`naechstesFenster`, `pruefePlan`, `befahrbarkeit`). Die Läufe der Szenarien sind damit unverändert (die alten Tests
+laufen ohne Änderung durch).
+
+**Grundlage.** Kalendertabelle `jahreslauf-kalender.json` (alle 112 Zeilen lesbar; Arbeits-, Rechts-, Frist- und
+Naturzeilen), `jahreslauf.json` (`jl-pflanzleistung-tag`, `jl-wuchshuelle-aufbau-leistung`, `jl-auszeichnen-zeit`,
+`jl-hiebsvorbereitung-zeit`, `jl-kaeferkontrolle-zeit-je-stelle`, `jl-wegepflege-r2-leistung`),
+`tageswetter-schwellen.json` (`tw-as-wind-faellstopp-bft`, `tw-as-wind-asr-stufe-2-bft`, `tw-as-gewitter-wartezeit-min`,
+`tw-bef-frost-tiefe-tragfaehig`, `tw-bef-schnee-tragfaehig`, `tw-bef-schnee-isoliert-th`, `tw-bef-saugspannung-*`,
+`tw-bef-wartezeit-*`, `tw-bef-abbruch-einsinktiefe-th`, `tw-bef-spurtyp3-mindesttiefe`,
+`tw-pfl-saugspannung-schwelle-trockentag`, `tw-pfl-einschlag-entnahme-max`, `tw-waldsperrung-ab-wbi-stufe-th`),
+`recht-thueringen-amtlich.json` (`rth-natg-horst-stoerradius`, `rth-natg-horst-stoerradius-adler-schwarzstorch`,
+`rth-natg-horst-freistellverbot-radius`), `verfahren-ernte.json` (`ve-hf-leistung-harvester-sv-*`,
+`ve-hf-leistung-forwarder-sv-*`, `ve-pfl-*`, `ve-jp-zeitbedarf`, `ve-ast-zeit-*`, `ve-komb-ksv-leistung-faellen`,
+`ve-pferd-leistung`, `ve-komb-raupe-leistung`, `ve-mm-leistung-aufarbeitung-hgt`), `verbiss-verjuengung.json`
+(`vb-sm-zaun-bauzeit-*`, Status Schätzung), `offenland-gruenland.json` (`olg-akh-maehen-*`).
+
+**Geprüft (Test):**
+
+- Kalenderrechnung: Schaltjahrregel (1900, 2000, 2024, 2027), Rundreise Tag ↔ Datum über alle 366 Tage 2028,
+  Jahreswechsel, 29.02. Die Spalte `spanne` der Kalendertabelle stimmt in allen 112 Zeilen mit `frueh`/`spaet` im
+  Normaljahr überein, ebenso `ueber_jahreswechsel` (`pruefeKalendertabelle()` leer).
+- Fenster und Sperren mit Terminen aus der Tabelle: Pflanzung wurzelnackt im Juli gesperrt (fachlich), im März und
+  November frei; Horstschutz Schwarzstorch 250 m gesperrt, 350 m frei; Rotmilan 150 m frei, 50 m gesperrt; Freistellung
+  im 100-m-Umkreis auch im November gesperrt; Gehölzschnitt außerhalb des Waldes 01.03. und 30.09. gesperrt, 29.02.2028
+  frei; Natura 2000 Spechte; Staatswald im Vogelschutzgebiet nur Hinweis.
+- Jagd: Rehbock 10.04.2026 erlaubt (befristete Regel), 10.04.2027 gesperrt, ohne Jahr gesperrt; Rehbock 01.12. nur auf
+  Gesellschaftsjagd; Keiler, Überläufer, Frischlinge ganzjährig; Notzeit sperrt die Jagd und erlaubt die Fütterung.
+- Arbeitswetter: alle Schwellen beidseitig (Wert − 1 / Wert), Frost vor Saugspannung, Wartezeit je Bodenart mit Mitte
+  der Spanne (Lehm/Schluff: 6 Tage), unbestimmt ohne Angaben, Abbruch bei Einsinken über 60 cm.
+- Käferkontrolle beginnt je Höhenstufe am frühesten Schwärmbeginn (Becken 12.04., Hügelland 13.04., Kammlage 20.04.),
+  endet am 30.09.
+- `naechstesFenster` über den Jahreswechsel (Hecke 01.10.2028–28.02.2029), ganzjährige Arbeiten.
+- `dauerArbeit` rechnet aus den Kennzahlen nach (z. B. 2 700 Pflanzen / 450 je Tag = 6 Tage, Spanne 4,5–9);
+  Harvester an der Stützstelle 0,47 Fm genau 300 / 15 MAS, außerhalb der Tafel Randwert mit Hinweis; fehlende
+  Leistungen liefern `fehlt` statt einer Zahl.
+- Fristen: 24 Verwaltungsfristen im Jahr, laufende Fenster (KWM-Folgeantrag), Anmerkung „2026 für A, D, E aufgehoben“.
+- Planprüfung: wurzelnackt im Frühjahr an 61 von 92 Tagen (`eingeschraenkt`), Container frei, Kahlhieb neben einem
+  Schwarzstorchhorst `unzulaessig`; Plan und Betrieb bleiben unverändert.
+- Kein `Date`, SPDX-Kopf in allen neuen Dateien, Kalender über `index.js` erreichbar.
+
+**Bewusst nicht umgesetzt.**
+
+- Keine Zahl für befahrbare Tage je Monat und Höhenstufe, Tauwettersperren, forstliche Windschwelle (die 6 Bft sind
+  die Schätzung der Wissensbasis, die 8 Bft eine Spielannahme), Arbeitsstunden je Tag, „mittelstarken“ Regen,
+  Zeitbedarf von Kulturpflege, Zaunkontrolle, Zaunabbau, Holzaufnahme, Inventur und Grader; das Tageswetter muss
+  diese Größen als Ja/Nein oder Messwert liefern, `dauerArbeit` meldet `fehlt`.
+- Naturzeilen sperren nicht (Extremjahre); Höhenzuschläge der Phänologie je 100 m sind nicht eingebaut (die Phänologie
+  sperrt keine Arbeit).
+- Die Waldbrandsaison (Streitpunkt ganzjährig gegen März–Oktober) wirkt nur über die Tagesstufe `wbi`.
+- `jahr()` nutzt den Kalender nicht; der Jahresschritt bleibt, wie er ist.
+
+**Offene Punkte des Betriebs (Abschnitt 8, Nachrecherche) nach Stand 22.12.2026:** Einheiten Pflanzung/Verjüngung
+erledigt (12.5); Erlöse, Käfer je Höhenstufe, Schirmhieb, Einwuchs, Erntekosten der Randwerte liegen in Wirtschaft,
+Ereignissen und Kern; Laufzeit, Grad „Klimakrise“ und Förderung in den Szenarien (Hiebsruhe bei Stilllegung) sind
+offen und gehören nicht zum Kalender. Aus dem Jahreslauf und dem Arbeitswetter ist alles Belegte im Kalender; die
+nicht belegten Punkte stehen oben.
+
+### 18.1 Prüfläufe
+
+```
+$ node --test simulation/betrieb/test/
+ℹ tests 33
+ℹ pass 33
+ℹ fail 0
+
+$ python3 werkzeuge/pruefe_wissen.py
+393 Einträge, 3438 Quellen, 0 Fehler, 0 Warnungen
+
+$ python3 werkzeuge/pruefe_parameter.py
+1 Datei(en), 853 Parameter, 12474 Kennzahlen, 0 Fehler
+
+$ python3 werkzeuge/baue_parameter.py --pruefen
+simulation/parameter/thueringen.json ist aktuell (853 Parameter)
+```

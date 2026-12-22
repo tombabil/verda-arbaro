@@ -1454,3 +1454,45 @@ $ cd simulation/wild && node --test
 ```
 
 Kalibrierung: Lauf `--stand3 --stand4` mit dem erweiterten Werkzeug byte-gleich zur Repo-Datei (SHA-256 `d50e8bbb…`); zwei Läufe mit `--stand5` byte-gleich (SHA-256 `edfc000a…`, nicht im Repository).
+
+## 18. Nachführung: Verjüngung, Mast, Kulturen, Feinerschließung, Betriebsformen, Lichtmodell (2026-12-22)
+
+Neue Teile mit Zahlen aus dem Parametersatz Thüringen (19 neue Parameter in den Blöcken 2 und 4, gebaut mit `werkzeuge/baue_parameter.py`) und Spielannahmen in `annahmen.json`. Die Koeffizienten (`koeffizienten.json`) und alle bisherigen Gleichungen bleiben unverändert. Ohne die neuen Eingänge (`optionen.mast`, `bestand.kulturen`, `bestand.erschliessung`) rechnet der Schritt wie zuvor; ein Test vergleicht zwei Läufe mit und ohne `mast: null` auf Gleichheit, alle 58 bisherigen Tests laufen unverändert.
+
+### 18.1 Mastregel
+
+Wissensbasis: Mast als regional einheitliches Zufallsereignis, kaum Mast direkt nach Mast, Buche heute etwa alle zwei Jahre (Sachsen-Anhalt 1991–2024), historisch 3,3–7,1 Jahre, Eiche 2,11–3,67 Jahre, Folgen im Jahr t + 1 (Einträge zu Mast und Jahreslauf und zur Verjüngung im Einzelbaummodell; der zweite verweist seit dem Abgleich auf den Spielgrundwert des ersten). Umsetzung als Zweizustandskette mit 0 nach Mast und `q = 1/(T − 1)` sonst; langjähriger Mastanteil damit genau 1/T (Test für T = 2; 2,89; 3,3; 5,2; 7,1; 4000 gezogene Jahre treffen 1/T auf 1 % (Buche) bzw. 5 % (Eiche)). Ansamung der Mastarten im Jahr nach einer Mast × T_Bezug, sonst 0.
+
+Beispiel (Buche 60 Jahre, Schirmhieb auf 20 % Licht, 30 Jahre, Buchenverjüngung je ha am Ende): ohne Mastregel 365, Mastregel heute 370, historisches Regime 155. Im heutigen Regime ändert die Regel also nur die zeitliche Verteilung, im historischen sinkt die Ansamung auf etwa 2/5,2.
+
+### 18.2 Kulturen
+
+- Pflanzung: Anwuchsausfall der Versuchspflanzung Oldisleben (14 %/a in Jahr 1–2, 2,4 %/a in Jahr 3–4) statt der Lichtrate, wenn höher. Prüfung: 8000 Eichen auf der Kahlfläche, nach vier Jahren 5636 (= 8000 · 0,86² · 0,976²), also 70,4 % gegen 65,2 % Überleben nach vier Jahren aus der Anpassung derselben Versuchsfläche (`rn-anwuchs-oldisleben-ueberleben-4j`); die Abweichung kommt aus der Zusammenfassung der Weibull-Kurve zu zwei Stufenraten. Ab dem fünften Jahr 1 %/a wie die übrige Schicht bei vollem Licht. Beispiel Buche 5000/ha: nach zehn Jahren 3250.
+- Saat (nur Buche): Mitte des Saaterfolgs 16.550 Pflanzen/ha aus 112.500 keimfähigen Eckern, sieben Jahre ohne zusätzliches Lichtsterben, Zufall gleichverteilt über 8.350–24.750.
+- Gassenkürzung: 5000/ha bei 20 m Gassenabstand ergeben 4000/ha Bestandesfläche.
+
+### 18.3 Feinerschließung
+
+Anlage auf einem 4-ha-Buchenbestand (60 Jahre): bei 20 m Abstand rund 20 % der Stämme und der Grundfläche entnommen; die Grundfläche je ha bestockter Fläche bleibt gleich. Laufender Volumenzuwachs je ha Bestandesfläche über 20 Jahre: ohne Gassen 13,4 m³/ha/a, 40 m 12,0 (−11 %), 20 m 10,7 (−21 %). Der Verlust entspricht dem Flächenanteil, weil kein Randausgleich angesetzt ist (in der Wissensbasis nicht gemessen); er ist damit eine obere Grenze. Regelwerksprüfung: 20 m erfüllt PEFC und Thüringer Staatswald, nicht FSC (20 % > 13,5 %) und nicht KWM (< 30 m); 40 m erfüllt alle und das FSC-Ziel 10 %.
+
+### 18.4 Betriebsformen
+
+- Mittelwaldhieb am 60-jährigen Buchenbestand (1 ha, Oberholz 45, Lassreitel 30): 646 Stämme entnommen, 323 Stockausschläge (Ausschlagfähigkeit 0,5 bei Stockalter 60), nach 25 Jahren N 305, G 10,7 m²/ha, V 141 m³/ha. Ob das einem Mittelwald nahekommt, ist nicht geprüft; es fehlen Thüringer Vergleichswerte für Vorrat und Struktur des Mittelwalds in der Wissensbasis.
+- Niederwald, Teilflächen: nur Regeltests (Stammzahl, Fläche, Ausschlag).
+
+### 18.5 Lichtmodell: geprüft, nicht umgebaut
+
+Kandidaten aus der Wissensbasis (Einträge zu Einzelbaummodellen und zu Licht und Verjüngung unter Buchenschirm, offene Punkte der Nachrecherche):
+
+| Kandidat | Bewertung |
+|---|---|
+| Beer-Lambert mit Blattfläche je Art (4C, frei nutzbar) | braucht Blattfläche je Baum aus BHD und Höhe; diese Allometrie fehlt für Thüringer Arten, Extinktionskoeffizienten allein genügen nicht |
+| Lichtverteilung (Anteil der Fläche unter x % Licht) | in der Wissensbasis nicht beziffert |
+| Licht ohne Untergrenze, Koeffizient kalibriert | gerechnet und verworfen (Abschnitt 17) |
+| gemessener Koeffizient statt eigener Rechnung | keine weitere Messung gefunden; neue Kalibrierung braucht die Rohdaten, die nicht im Repository liegen |
+
+Keiner ist mit den vorhandenen Daten klar besser; das Lichtmodell bleibt wie in Stand 4 (Abschnitt 16).
+
+### 18.6 Ausgaben
+
+Siehe Bericht der Nachführung; Kerntests: 75 Tests, 75 bestanden (58 bisherige, 17 neue in `test/verjuengung-betrieb.test.js`).

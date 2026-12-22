@@ -112,21 +112,26 @@ export function ansamungsanteile(anteileOrt, hintergrund) {
  * @param {number} ansamung Pflanzen je ha und Jahr in die unterste Klasse
  * @param {object} [wild] Wildfaktoren je Art und Höhenklasse (Rückgabe `verbiss.arten` des Wildmoduls);
  *   fehlt die Angabe, gilt Zuwachsfaktor 1 und Zusatzsterben 0
+ * @param {object} [extra] freiwillig: { ansamungsfaktor: { art: Faktor } (Mastregel, mast.js),
+ *   kultur: { art: { anteil, ueberleben } } (Kulturen, kultur.js → kulturMischung) }; ohne Angabe wie bisher
  */
-export function verjuengungsJahr(verj, licht, anteile, ansamung, wild = null) {
+export function verjuengungsJahr(verj, licht, anteile, ansamung, wild = null, extra = null) {
   const einwuchs = {};
   const D = belegung(verj);
   const ausduennung = D > 1 ? 1 / D : 1;
   for (const a of ARTEN) {
     const klassen = verj[a];
     const m = sterberate(a, licht);
-    let zufluss = { n: ansamung * (anteile[a] || 0), alter: 0 };
+    const ku = extra?.kultur?.[a];
+    const ueberlebensanteil = ku ? ku.anteil * ku.ueberleben + (1 - ku.anteil) * (1 - m) : 1 - m;
+    const fA = extra?.ansamungsfaktor?.[a] ?? 1;
+    let zufluss = { n: ansamung * (anteile[a] || 0) * fA, alter: 0 };
     for (let k = 0; k < klassen.length; k++) {
       const [lo, hiRoh] = HOEHENKLASSEN[k];
       const hi = hiRoh == null ? H_SCHWELLE : hiRoh;
       const kl = klassen[k];
       const w = wildFaktor(wild, a, k);
-      let ueberlebt = kl.n * (1 - m) * ausduennung;
+      let ueberlebt = kl.n * ueberlebensanteil * ausduennung;
       let iH = klassenZuwachs(a, licht, k);
       if (w) {
         ueberlebt *= 1 - w.sterben;

@@ -2,7 +2,7 @@
 
 Erster Simulationskern von Verda Arbaro. Er rechnet einen Bestand Jahr für Jahr als Liste von Einzelbäumen, ohne Abstände zwischen den Bäumen (abstandsunabhängig). Die Lage der Bäume (x, y in m) gibt es nur für die spätere Darstellung; sie ändert sich nie, auch nicht beim Entnehmen (der Stock bleibt, wo der Baum stand). Ökonomie, Schadereignisse und Grafik gehören nicht zum Kern.
 
-Stand: erste Fassung (Koeffizienten Stand 4, am 20.12.2026 mit dem berichtigten Lichtkoeffizienten der Buche 0,146 neu erzeugt). Wie gut der Kern trifft, steht in [PRUEFBERICHT.md](PRUEFBERICHT.md).
+Stand: erste Fassung (Koeffizienten Stand 4, am 20.12.2026 mit dem berichtigten Lichtkoeffizienten der Buche 0,146 neu erzeugt). Am 22.12.2026 ergänzt um Mastregel, Kulturen (Pflanzung, Saat, Ausfälle), Feinerschließung und Betriebsformen (Nieder-, Mittelwald, Teilflächen); diese Teile nehmen ihre Zahlen aus dem Parametersatz Thüringen und aus `annahmen.json`, nicht aus der Kalibrierung. Wie gut der Kern trifft, steht in [PRUEFBERICHT.md](PRUEFBERICHT.md).
 
 ## Aufbau
 
@@ -15,6 +15,11 @@ Stand: erste Fassung (Koeffizienten Stand 4, am 20.12.2026 mit dem berichtigten 
 | `verjuengung.js` | Verjüngungsschicht unter der Derbholzschwelle |
 | `schritt.js` | Jahresschritt |
 | `eingriffe.js` | Eingriffe |
+| `mast.js` | Mastregel Buche und Eiche (seit 22.12.2026) |
+| `kultur.js` | Pflanzung, Saat, Anwuchs, Ausfälle in der Verjüngung (seit 22.12.2026) |
+| `erschliessung.js` | Feinerschließung (Rückegassen) als Eigenschaft des Bestands (seit 22.12.2026) |
+| `betriebsformen.js` | Nieder- und Mittelwaldhieb, Stockausschlag, Teilflächen für Femel, Loch und Saum (seit 22.12.2026) |
+| `zahlen.js`, `annahmen.json` | Zugriff auf den Parametersatz Thüringen und die Spielannahmen `sa-…` der neuen Teile |
 | `bestand.js` | Zustand und Kenngrößen |
 | `erzeuger.js` | Startbestände aus Ertragstafelwerten oder aus einer Durchmesserverteilung |
 | `zufall.js` | reproduzierbarer Zufallsgenerator |
@@ -94,10 +99,37 @@ Jeder Eingriff verändert den Bestand und gibt die entnommenen Bäume zurück (m
 | `schirmhieb(b, { zielG \| zielLicht, von, nurArten })` | senkt G auf die Zielgrundfläche oder auf die Grundfläche, bei der das Bodenlicht `zielLicht` % erreicht (`L = 100·exp(−c·G)`, c der jetzigen Mischung); `von: 'gleichmaessig'` (Standard) entnimmt über die ganze Durchmesserverteilung, `'unten'` von den schwächsten; Z-Bäume bleiben | Ziel nötig |
 | `plenterhieb(b, { zieldurchmesser, a, klassenbreite, ziel })` | alle Bäume ab Zieldurchmesser, je 5-cm-Klasse den Überschuss über die Zielkurve N = a·d^(−4/3) | `stammzahlkurve-parameter-a-zd65-th` / `-zd70-th` |
 | `kahlhieb(b)` | alle Bäume; die Verjüngungsschicht bleibt | – |
+| `niederwaldhieb(b, { ausschlag })` | alle Bäume auf den Stock; Laubholzstöcke schlagen aus (`setzeAusschlag`) | – |
+| `mittelwaldhieb(b, { oberholzJeHa, lassreitelJeHa, oberholzArten, ausschlag })` | entnimmt die Hauschicht; die stärksten Bäume der Oberholzarten bleiben als Oberholz, die nächststärkeren als Lassreitel; Stöcke schlagen aus | Oberholz Mitte von `bvei-vollmuth-oberholz-stammzahl-16jh` (45 je ha), Lassreitel 0, Arten Eiche, Buche, ALH |
+| `entnehme(b, ids)` | entnimmt die Bäume mit den angegebenen Kennungen | – |
+
+Beim Schirmhieb mit `zielLicht` gilt bei Feinerschließung das Ziellicht für die bestockte Fläche (Zielgrundfläche je ha Bestandesfläche × (1 − a)).
+
+### Betriebsformen und Teilflächen (seit 22.12.2026)
+
+- **Stockausschlag:** Beim Nieder- und Mittelwaldhieb bringt jeder Stock der Gruppen Buche, Eiche, ALH, ALN einen führenden Ausschlag × Ausschlagfähigkeit in die Klasse 1,3–3 m (`sa-ausschlag-arten`, `sa-ausschlag-je-stock`). `ausschlagfaehigkeit(stockalter)`: 1 bis 35 Jahre (`bvei-kamp-niederwald-schwelle-ueberaltert`), linear bis 40 Jahre (`bvei-vollmuth-stockausschlag-grenzalter`, Schätzung, Güte C) auf 0,5, darüber 0,5 (`sa-ausschlag-staerke`); Stockalter ist das Baumalter, unbekannt gilt als voll ausschlagfähig.
+- **Umtriebe** stehen im Parametersatz (`mittelwald_umtrieb_hauschicht` 20–30 Jahre, `niederwald_umtrieb` 10–40 Jahre); den Takt der Hiebe bestimmt der Aufrufer.
+- **Teilflächen:** `teileBestand(b, teil)` macht aus der Fläche `teil(x, y)` einen eigenen Bestand (Femel, Loch, Saum), Hilfen `kreisTeil`, `femelTeil(b, baumlaengen)` (Durchmesser in Oberhöhen) und `saumTeil(b, breite, rand)`. Auf dem Teilbestand wirkt dann jeder gewöhnliche Eingriff. `pruefeHiebsflaeche(ha)` vergleicht mit der Mindestgröße eines Lochhiebs zur Eichenverjüngung (`waldbau-lochhieb-eiche-min-by`, 0,5 ha) und der FSC-Höchstgröße (`waldbau-hiebsgroesse-max-fsc`, 0,3 ha).
+- Rechtlich ist das flächige Auf-den-Stock-Setzen in Thüringen nach dem Wortlaut ein Kahlschlag; der Kern prüft keine Genehmigung.
+
+## Mastregel (seit 22.12.2026)
+
+Freiwillig: `zieheMast(zustand, zufall, { regime })` zieht die Mast eines Jahres für Buche und Eiche (regional einheitlich, einmal je Region und Jahr). Nach einer Mast folgt im nächsten Jahr keine (`sa-mast-markov`), sonst kommt sie mit `q = 1/(T − 1)`; der langjährige Mastanteil ist dann genau 1/T. T: Buche heute 2 Jahre (`lw-mast-buche-intervall-1991-2024`, strenger Zweijahrestakt), historisch Mitte von 3,3–7,1 (`lw-mast-buche-intervall-1839-1987`), Eiche Mitte von 2,11–3,67 (`lw-mast-eiche-intervall-europa`), unabhängig von der Buche. Die Mast im Herbst t wirkt im Schritt t + 1: `schritt(b, t + 1, z, { mast })`. Dann kommt die Ansamung der Buche bzw. Eiche nur aus Mastjahren, mit dem Faktor T_Bezug (heutiger Abstand), in Fehljahren 0 (`sa-mast-ansamung`); im heutigen Regime bleibt so die kalibrierte mittlere Ansamung erhalten. Ohne `mast` rechnet der Kern wie bisher mit der mittleren Ansamung.
+
+## Kulturen (seit 22.12.2026)
+
+- `pflanze(b, { art, stueckJeHa | stueck, hoehenklasse, jahr })`: Pflanzen in die Schicht (wirkliche Pflanzen je ha); `stueckJeHa` gilt für die Bestandesfläche und wird bei Feinerschließung um den Gassenanteil gekürzt (DO Waldbau, Anlage 8). In der 1. und 2. Vegetationsperiode sterben gepflanzte Pflanzen mit 14 %/a (`rn-anwuchs-oldisleben-gefaehrdung-jahr1-2`), in der 3. und 4. mit 2,4 %/a (`rn-anwuchs-oldisleben-gefaehrdung-jahr3-4`), wenn das mehr ist als die Lichtrate; danach wie die übrige Schicht (`sa-kultur-anwuchs`). Wild wirkt zusätzlich. Die Raten sind Gesamtausfälle ohne Wild (Zaun), Versuchspflanzung Oldisleben.
+- `saeen(b, { art: 'buche', samenJeHa, zufall })`: nur Buche (`sa-saat-arten`). Pflanzen = keimfähige Samen × Saaterfolg, der Saaterfolg gleichverteilt zwischen 8.350 und 24.750 Pflanzen nach sieben Jahren je 112.500 keimfähige Eckern (`ve-saat-buche-pflanzen-7j`, `ve-saat-buche-eckern`), ohne Zufall die Mitte. Sieben Jahre lang kein zusätzliches Lichtsterben des gesäten Anteils (`sa-saat-erfolg`).
+- Gepflanzte und gesäte Pflanzen sind in der Schicht nicht getrennt; `bestand.kulturen` führt nur ihre Zahl, deren Anteil an der Art das Überleben mischt (`sa-kultur-anteil`).
+- `wendeVerjuengungsausfallAn(b, { art: anteil }, klassen)`: Ausfall in der Schicht, etwa aus `spaetfrost()` des Ereignismoduls oder bei Mäusefraß; kürzt laufende Kulturen mit.
+
+## Feinerschließung (seit 22.12.2026)
+
+`legeRueckegassenAn(b, { abstand, breite, achse })` legt parallele Gassen (Mitte zu Mitte `abstand`, Breite Standard 4 m `ve-fe-gassenbreite`) und entnimmt die Bäume, deren Stammfuß auf einer Gasse steht (`sa-gassen-lage`); die Verjüngung verliert den Gassenanteil. `setzeErschliessung` übernimmt vorhandene Gassen ohne Entnahme. Danach gilt `bestand.erschliessung = { abstand, breite, anteil }` mit `anteil = breite/abstand` (20 m: 20 %, 40 m: 10 %, wie `fer-bw-flaechenanteil-20m/-40m`). Wirkung im Jahresschritt (`sa-erschliessung-flaeche`): Konkurrenz (G, BAL, Dichtegrenze) und Bodenlicht je ha bestockter Fläche, also mit G/(1 − a); Ansamung nur auf 1 − a. Kenngrößen bleiben je ha Bestandesfläche, der Zuwachs je ha Bestandesfläche sinkt damit um etwa den Gassenanteil. Einen Zuwachsausgleich der Randbäume gibt es nicht, weil er nicht gemessen ist. `pruefeErschliessung(e)` prüft gegen PEFC (Abstand ≥ 20 m), FSC (Anteil ≤ 13,5 %, Ziel 10 %), Bundesförderung KWM (≥ 30 m), Thüringer Staatswald (20 m oder ein Vielfaches) und den Förderschwerpunkt Thüringen (≥ 40 m, keine Pflicht). Befahrungsregeln (Befahrung nur auf Gassen, Bodenfeuchte, Erholungszeiten) sind keine Größe des Kerns; sie gehören zum Arbeitskalender des Betriebsmoduls.
 
 ## Kopplung
 
-Optionale Eingänge für das Betriebsmodul (ohne sie rechnet der Kern wie bisher): `schritt(bestand, jahr, zufall, { wild, zuwachsfaktor })` mit Wildfaktoren je Art und Höhenklasse der Verjüngung und Dürre-Zuwachsfaktor (nur beim Zuwachsniveau 2002–2012); `wendeAbgaengeAn()` für Abgangslisten des Ereignismoduls; `markiereSchaele()` für das Baummerkmal `geschaelt`; `verjuengungReferenzAesung(standort)` als Bezugsgröße des Äsungsangebots (seit der Wildkopplung 2 zusammen mit der gemessenen Pflanzenzahl der BWI, `../wild/KOPPLUNG.md`). Einzelheiten: Prüfbericht, Abschnitte 12 und 14.
+Optionale Eingänge für das Betriebsmodul (ohne sie rechnet der Kern wie bisher): `schritt(bestand, jahr, zufall, { wild, zuwachsfaktor, mast })` mit Wildfaktoren je Art und Höhenklasse der Verjüngung und Dürre-Zuwachsfaktor (nur beim Zuwachsniveau 2002–2012); `wendeAbgaengeAn()` für Abgangslisten des Ereignismoduls; `markiereSchaele()` für das Baummerkmal `geschaelt`; `verjuengungReferenzAesung(standort)` als Bezugsgröße des Äsungsangebots (seit der Wildkopplung 2 zusammen mit der gemessenen Pflanzenzahl der BWI, `../wild/KOPPLUNG.md`). Einzelheiten: Prüfbericht, Abschnitte 12 und 14.
 
 ## Kenngrößen
 
@@ -128,6 +160,7 @@ Die Lage der Bäume wird beim Erzeugen aus `zufall` gezogen und bleibt dann fest
 | Sterben dicker Buchen | `slp-holzwarth-buche-sterben-bhd060/080/100`, `slp-holzwarth-grundflaeche-1999` |
 | Zielstärke, Z-Baum-Zahl | `et-zielstaerke-*`, `et-z-baum-zahl-*` |
 | Plenter-Zielkurve, Turnus | `stammzahlkurve-parameter-a-*`, `eingriffsturnus-buchenplenterwald-hainich` |
+| Mast, Kulturen, Feinerschließung, Betriebsformen (seit 22.12.2026) | Parametersatz Thüringen (`simulation/parameter/thueringen.json`): `mast_*`, `pflanzung_*`, `saat_*`, `rueckegasse_*`, `befahrungsanteil_fsc_*`, `mittelwald_*`, `niederwald_*`, `stockausschlag_grenzalter`, `lochhieb_eiche_min_flaeche`, `hiebsgroesse_max_fsc`; Spielannahmen `sa-…` in `annahmen.json` |
 
 Jede Literaturzahl steht mit Wert, Spanne, Einheit und Quelle in `koeffizienten.json → literatur`.
 
@@ -160,6 +193,8 @@ Jede Literaturzahl steht mit Wert, Spanne, Einheit und Quelle in `koeffizienten.
 - Die Kippschwelle des Nachwuchses nach Schütz (10-cm-Buche bei 25–27 m²/ha nahe null) gibt der Kern nicht wieder: Er folgt der BWI, in der stark unterdrückte dünne Buchen noch etwa 1,2–1,6 mm/a wachsen.
 - Abstandsunabhängig: Z-Baum-Freistellung entnimmt die stärksten Nicht-Z-Bäume, nicht die räumlichen Nachbarn.
 - Lichtkoeffizienten fehlen für Tanne, ALH und ALN (siehe Spielannahmen). Kiefer nutzt einen Wert für ältere Bestände; in 20–35 Jahre alten Kiefernbeständen ist es dunkler (Testfall 18).
+- Lichtmodell (Prüfung 22.12.2026, Prüfbericht Abschnitt 18): bleibt unverändert. Kein frei nutzbares, belegtes Verfahren ist mit den vorhandenen Daten klar besser: Beer-Lambert mit Blattfläche (4C) braucht eine Blattflächen-Allometrie je Art, die die Wissensbasis nicht hat; eine Lichtverteilung (Anteil der Fläche unter x %) ist nicht beziffert; die Form ohne Untergrenze ist verworfen (Abschnitt 17); neu kalibrieren geht nur mit den Rohdaten.
+- Mast, Kulturen, Feinerschließung, Nieder- und Mittelwald (seit 22.12.2026) sind nicht an Thüringer Beständen geprüft, sondern nur auf ihre Regeln und Zahlen; Ausschlag und Wuchs der Stockausschläge sind gesetzt.
 - Sterben dünner Buchen: Holzwarth (ungenutzter Buchenwald) misst bei 10 cm 1,2 %/a, die ungenutzten Exploratorien-Flächen 0,47 %/a bei 7–12 cm; der Kern liegt dazwischen.
 
 ## Spielannahmen
@@ -192,6 +227,7 @@ Jede Literaturzahl steht mit Wert, Spanne, Einheit und Quelle in `koeffizienten.
 26. Unterdrückung Stand 4: eine gemeinsame Schwelle u0 für alle Arten, gewählt auf dem Raster 0; 0,1; …; 0,5 nach der kreuzvalidierten Devianz (zehn Traktgruppen) über Buche, Fichte, Kiefer und Eiche; Zählfaktor 4 m²/ha als Skalenkorrektur für alle Inventuren.
 27. Ungenutzt (Stand 4): Ohne Angabe im Standort gilt ein Bestand nach mehr als 10 Jahren ohne Entnahme als ungenutzt (`mortalitaet.buche_dick.ruhe_jahre`); die Zahl ist gesetzt, nicht geschätzt. Ein neu erzeugter Bestand ohne Angabe gilt zunächst als genutzt.
 28. Höhenzuwachs der jungen Tanne (Stand 4): Ardennen-Gleichung (Nadelholzbestände im Umbau) gilt für Thüringen; Mittel aus vorwüchsigen und unterdrückten Pflanzen; Sättigungsform statt Potenz über 20 % Licht. Fichte, Douglasie und Edellaubholz bleiben bei der Buche, Kiefer, Lärche und ALN bei der Eiche (Spielannahme 2).
+29. Die Spielannahmen der Teile vom 22.12.2026 (Mast, Kulturen, Feinerschließung, Betriebsformen) stehen mit Kennung, Regel und Begründung in `annahmen.json` (`sa-mast-*`, `sa-kultur-*`, `sa-saat-*`, `sa-erschliessung-flaeche`, `sa-gassen-lage`, `sa-ausschlag-*`, `sa-mittelwald-oberholz`, `sa-teilflaeche`, `sa-spanne-mitte`).
 
 ## Ausführen
 

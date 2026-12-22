@@ -1,0 +1,106 @@
+[
+ {
+  "id": "sa-spanne-mitte",
+  "regel": "Steht für eine Größe nur eine Spanne zur Verfügung, rechnet der Kern mit ihrer Mitte.",
+  "begruendung": "Neutrale Wahl wie im Wirtschafts- und Betriebsmodul; die Spanne bleibt abrufbar (zahlen.js → spanne).",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-mast-arten",
+  "wert": ["buche", "eiche"],
+  "regel": "Die Mastregel gilt nur für die Artengruppen Buche und Eiche; alle übrigen Arten samen wie bisher jedes Jahr mit der kalibrierten Ansamung an.",
+  "begruendung": "Mastabstände sind nur für Buche und Eiche belegt (lw-mast-*, vm-mastfrequenz-*). Nadelbäume haben nach Nussbaumer u. a. 2016 eine wechselnde, keine zweigipflige Mast; für sie und das übrige Laubholz fehlen Zahlen.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-mast-markov",
+  "wert": 0,
+  "regel": "Mast als regional einheitliches Zufallsereignis je Art: Nach einem Mastjahr ist die Wahrscheinlichkeit einer erneuten Mast im Folgejahr dieser Wert (0); nach einem Jahr ohne Mast ist sie q = 1/(T − 1), so dass der mittlere Mastabstand T beträgt (T ≤ 2: q = 1, also strenger Zweijahrestakt).",
+  "begruendung": "Beide Wissenseinträge (Mast und Jahreslauf; Verjüngung im Einzelbaummodell) empfehlen ein regional einheitliches Zufallsereignis mit kaum einer Mast direkt nach einer Mast (zweigipflige Mast der Laubbäume, Nussbaumer u. a. 2016). „Kaum“ ist hier als 0 gesetzt. Seit 2008 lief die Buchenmast in Deutschland im gleichlaufenden Zweijahrestakt (Reil u. a. 2015), das entspricht T = 2. Für die Eiche ist die Kopplung an die Buche nicht belegt; sie wird unabhängig mit derselben Form gezogen.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-mast-folgejahr",
+  "regel": "Eine Mast im Herbst des Jahres t wirkt im Jahresschritt t + 1 auf die Ansamung (Keimung im folgenden Frühjahr). Der Aufrufer übergibt im Schritt t + 1 die Mast des Vorjahrs (optionen.mast).",
+  "begruendung": "Bucheckern und Eicheln fallen im Herbst und keimen im folgenden Frühjahr (Wissenseintrag Mast und Jahreslauf: Folgen der Mast im Jahr t + 1). Die Zeit bis 0,1 m Höhe ist nicht belegt und wird nicht eigens verzögert.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-mast-ansamung",
+  "regel": "Mit Mastregel kommt die Ansamung der Mastarten nur aus Mastjahren: im Jahr nach einer Mast mit dem Faktor T_Bezug (mittlerer Mastabstand im Bezugszeitraum), sonst 0. T_Bezug ist der heutige Abstand (Parameter mast_buche_intervall_heute bzw. mast_eiche_intervall). So bleibt die mittlere Ansamung der Kalibrierung erhalten, wenn die Masten im Mittel alle T_Bezug Jahre kommen; bei selteneren Masten (historisches Regime) sinkt sie entsprechend.",
+  "begruendung": "Die kalibrierte Ansamung (BWI, Exploratorien) ist ein Mittel über viele Jahre der Periode 2002–2022, die im heutigen Mastregime liegt. Buchen-Naturverjüngung gelingt in Mastjahren, Eichenverjüngung nur in Vollmastjahren (Wissenseinträge Mast und Jahreslauf; Naturverjüngung, Saat, Pflanzung). Eine Ansamung in Fehljahren ist nicht beziffert und wird auf 0 gesetzt.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-kultur-anwuchs",
+  "regel": "Gepflanzte Pflanzen (Kultur) sterben in der 1. und 2. Vegetationsperiode mit der Rate pflanzung_ausfallrate_jahr1_2_th, in der 3. und 4. mit pflanzung_ausfallrate_jahr3_4_th, wenn diese höher ist als die lichtabhängige Rate der Verjüngungsschicht; danach wie die übrige Schicht. Wild (Verbiss, Fegen) wirkt zusätzlich. Das Pflanzjahr ist die erste Vegetationsperiode.",
+  "begruendung": "Die Raten aus der Versuchspflanzung Oldisleben sind Gesamtausfälle aus allen Ursachen außer Wild (Zaun) und ersetzen deshalb die Lichtsterblichkeit, statt zu ihr hinzuzukommen (Wissenseinträge Ausfallraten für die Simulation, Punkt 7; Mäuse in Kulturen). Mäuse- und Spätfrostschäden in Gradations- bzw. Frostjahren kommen über wendeVerjuengungsausfallAn hinzu.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-kultur-anteil",
+  "regel": "Die Kulturen einer Art sind in der Verjüngungsschicht nicht getrennt geführt. Ihr Anteil an der Schicht der Art (gepflanzte bzw. gesäte Pflanzen geteilt durch alle Pflanzen der Art) bestimmt, wie stark die Kulturrate das Überleben der Art mischt; der Anteil gilt für alle Höhenklassen der Art gleich.",
+  "begruendung": "Hält die Schicht des Kerns unverändert (Art × Höhenklasse) und die Einheit gleich (wirkliche Pflanzen je ha). Ein Fehler entsteht nur, wenn Kultur und Naturverjüngung derselben Art in verschiedenen Höhenklassen stehen; er klingt mit dem Ende der Kulturzeit ab.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-saat-erfolg",
+  "wert": 7,
+  "regel": "Saat: Es kommen keimfähige Samen × Saaterfolg in die unterste Höhenklasse. Der Saaterfolg ist das Verhältnis der Pflanzen nach sieben Jahren zu den keimfähigen Eckern im Versuch (saat_buche_pflanzen_nach_7_jahren / saat_buche_keimfaehige_eckern), mit Zufallsfunktion gleichverteilt in der Spanne gezogen, ohne Zufallsfunktion die Mitte. Für so viele Jahre (wert) stirbt der gesäte Anteil nicht zusätzlich am Licht, weil die Verluste dieser Zeit schon im Saaterfolg stecken; Wild wirkt zusätzlich. Weichen die Samen vom Versuch ab, wird linear umgerechnet.",
+  "begruendung": "Einziger Saatversuch der Wissensbasis (Buche unter Fichtenschirm, zwei Standorte; Wissenseintrag Pflanzung und Saat). Die Zahl der aufgelaufenen Buchen steht nur im Text, nicht als Kennzahl; deshalb wird der Siebenjahreswert verwendet. „Saat als günstigere Option mit hoher Streuung des Erfolgs; Ausfallrisiko als Zufallsgröße“ (ebd., Bedeutung für die Simulation).",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-saat-arten",
+  "wert": ["buche"],
+  "regel": "Saat ist nur für diese Artengruppen möglich; für andere bricht saeen mit einer Meldung ab.",
+  "begruendung": "Anwuchsquoten aus Saat sind nur für Buche belegt; für andere Arten wurden keine gefunden (Wissenseintrag Pflanzung und Saat, Anwuchserfolg).",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-erschliessung-flaeche",
+  "regel": "Mit Feinerschließung (bestand.erschliessung) stehen Bäume und Verjüngung nur auf dem Anteil 1 − a der Fläche (a = Gassenbreite/Gassenabstand). Konkurrenz (G, BAL, Dichtegrenze) und Bodenlicht rechnet der Kern mit der Grundfläche je ha bestockter Fläche, also G/(1 − a); Ansamung und Ausschlag gehen nur auf die bestockbare Fläche (× (1 − a)). Kenngrößen bleiben je ha Bestandesfläche. Die Randbäume an der Gasse erhalten keinen Zuwachsausgleich.",
+  "begruendung": "Produktive Fläche = 1 − Breite/Abstand (Wissenseintrag Feinerschließung im Ländervergleich, Bedeutung für die Simulation). Wie viel Zuwachs die Randbäume zurückgewinnen, ist nicht gemessen (ebd., Offene Fragen); ohne Ausgleich ist der geometrische Flächenverlust auch der Ertragsverlust (obere Grenze). Pflanzenzahlen gelten je ha Bestandesfläche und sind um die Feinerschließung zu kürzen (DO Waldbau, Anlage 8, Fußnote 1) – das übernimmt pflanze.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-gassen-lage",
+  "regel": "Rückegassen liegen als parallele Streifen der Breite b im Abstand a (Mitte zu Mitte) entlang einer Achse der quadratisch gedachten Fläche, Gassenmitten bei a/2 + k·a. Bei der Anlage werden alle Bäume entnommen, deren Stammfuß in einem Streifen liegt; Datensätze mit mehreren Stämmen verlieren den Anteil a ihrer Stämme.",
+  "begruendung": "Lage und Form folgen dem Regelfall (Gassen in der Falllinie, parallel, dauerhaft markiert; Wissenseintrag Feinerschließung, Gassen und Wege). Die Ausrichtung im Gelände ist für das abstandsunabhängige Modell ohne Bedeutung.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-ausschlag-arten",
+  "wert": ["buche", "eiche", "alh", "aln"],
+  "regel": "Stockausschlag bilden nur diese Artengruppen (Laubholz); Nadelholz schlägt nicht aus.",
+  "begruendung": "Typische Arten von Nieder- und Mittelwald sind Eichen, Hainbuche, Linde, Ahorn, Esche, Hasel, Birke, Buche mit längerem Umtrieb (Wissenseintrag Niederwald und Mittelwald); sie fallen in die Gruppen Eiche, ALH, ALN und Buche.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-ausschlag-staerke",
+  "wert": 0.5,
+  "regel": "Ausschlagfähigkeit eines Stocks: 1 bis zum Stockalter niederwald_schwelle_ueberaltert, dann linear fallend bis stockausschlag_grenzalter auf diesen Wert, darüber gleichbleibend dieser Wert. Stöcke ohne bekanntes Alter gelten als voll ausschlagfähig.",
+  "begruendung": "Vorschlag des Wissenseintrags Niederwald und Mittelwald (Bedeutung für die Simulation): bis 35 Jahre voll, zwischen 35 und 40 abnehmend, darüber deutlich gemindert; eine Messfunktion gibt es nicht. „Deutlich gemindert, aber nicht null“: In Barterode schlugen rund 65-jährige Stöcke noch aus, aber schwach. Die Höhe 0,5 ist gesetzt, nicht belegt.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-ausschlag-je-stock",
+  "wert": { "pflanzen_je_stock": 1, "hoehenklasse": 2 },
+  "regel": "Jeder Stock eines ausschlagfähigen, beim Nieder- oder Mittelwaldhieb entnommenen Baums bringt pflanzen_je_stock × Ausschlagfähigkeit Pflanzen in die Höhenklasse mit diesem Index (2 = 1,3–3 m) der Verjüngungsschicht. Von dort wachsen sie mit den Funktionen der Schicht weiter (Licht, Wild).",
+  "begruendung": "Zahl und Wuchs der Ausschläge sind in der Wissensbasis nicht beziffert. Gezählt wird ein führender Ausschlag je Stock, weil die übrigen Lohden in der Konkurrenz ausscheiden; dass Ausschläge aus dem vorhandenen Wurzelwerk im ersten Jahr deutlich höher sind als Sämlinge, legt die mittlere Klasse nahe. Beides ist gesetzt.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-mittelwald-oberholz",
+  "regel": "Mittelwaldhieb: Stehen bleiben (1) das Oberholz, die stärksten Bäume der Oberholzarten bis zur Stammzahl je ha (Standard: Mitte von mittelwald_oberholz_stammzahl), und (2) die Lassreitel, die nächststärkeren Bäume der Oberholzarten bis zur angegebenen Zahl je ha (Spielerentscheidung, Standard 0). Alle übrigen Bäume (Hauschicht) werden entnommen. Oberholzarten Standard: Eiche, Buche, ALH.",
+  "begruendung": "Im Oberholz stehen vor allem Eichen, daneben Buche und Edellaubholz; beim Hieb bleiben die Lassreitel als künftiges Oberholz stehen (Wissenseintrag Niederwald und Mittelwald). Der Kern unterscheidet Kernwuchs und Stockausschlag nicht; die Auswahl nach Stärke ist eine Vereinfachung.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-teilflaeche",
+  "wert": 500,
+  "regel": "teileBestand: Ein Teilbestand (Femel, Loch, Saum) übernimmt die Bäume, deren Stammfuß in der Teilfläche liegt, und je ha dieselbe Verjüngung, dasselbe Totholz und dieselbe Nutzungsgeschichte wie der Ausgangsbestand. Die Fläche der Teilfläche wird auf einem Raster mit so vielen Zellen je Seite (wert) ausgezählt.",
+  "begruendung": "Der Kern ist abstandsunabhängig; Femel-, Loch- und Saumhiebe lassen sich nur als eigene Bestände abbilden. Verjüngung und Totholz sind im Kern nicht verortet und werden deshalb als gleichmäßig verteilt angenommen.",
+  "status": "spielannahme"
+ }
+]

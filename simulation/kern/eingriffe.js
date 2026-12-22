@@ -25,6 +25,11 @@ function entferne(bestand, ids) {
   return weg;
 }
 
+/** Entnimmt die Bäume mit den Kennungen `ids` (Set) wie ein Eingriff; für Betriebsformen und Teilflächen. */
+export function entnehme(bestand, ids) {
+  return entferne(bestand, ids);
+}
+
 /**
  * Zielstärkennutzung: alle Bäume ab der Zielstärke ihrer Art.
  * @param {object} [o] { zielstaerke: Zahl oder { art: cm } } Standard: et-zielstaerke-* bei der Standortbonität
@@ -158,6 +163,9 @@ export function schirmhieb(bestand, o = {}) {
   else if (o.zielLicht != null) {
     if (!(o.zielLicht > 0 && o.zielLicht < 100)) throw new Error('schirmhieb: zielLicht muss zwischen 0 und 100 % liegen');
     zielG = -Math.log(o.zielLicht / 100) / mischC(kon.anteile);
+    // Mit Feinerschließung gilt das Licht für die bestockte Fläche (sa-erschliessung-flaeche): Ziel je ha Bestandesfläche
+    const a = bestand.erschliessung?.anteil > 0 ? bestand.erschliessung.anteil : 0;
+    zielG *= 1 - a;
   } else throw new Error('schirmhieb braucht zielG oder zielLicht');
   if (!(kon.G > zielG)) return [];
   const kandidaten = bestand.baeume.filter((b) => !b.z).sort((a, b) => a.bhd - b.bhd || a.id - b.id);

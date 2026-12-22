@@ -47,7 +47,7 @@ test('Spielannahmen: Kennung sa-…, Wert, Begründung, Status; Belege auflösba
 
 test('Jede im Code genannte Kennung gibt es; jede Spielannahme wird verwendet', () => {
   const code = dateien('.js').filter((u) => !u.pathname.includes('/test/')).map((u) => fs.readFileSync(u, 'utf8')).join('\n');
-  const genannt = new Set(code.match(/'(?:sr|rs|ve|sa)-[a-z0-9-]+'/g).map((s) => s.slice(1, -1)));
+  const genannt = new Set(code.match(/'(?:sr|rs|ve|sa|ol[a-z]|gw|wt|zg|wl|vb)-[a-z0-9-]+'/g).map((s) => s.slice(1, -1)));
   for (const k of genannt) assert.ok(G.hat(k), `Kennung fehlt: ${k}`);
   for (const a of G.ANNAHMEN) assert.ok(genannt.has(a.id) || a.id === 'sa-spanne-mitte' || code.includes(a.id), `unbenutzt: ${a.id}`);
 });
@@ -65,7 +65,7 @@ test('Keine Koeffizienten aus Quellen ohne geklärte Lizenz im Code (Lothar-Koef
 test('Im Modellcode stehen keine freien Zahlen außer 0, 1, 2 und Rechenhilfen', () => {
   // grobe Prüfung: Zahlen mit Dezimalpunkt oder zweistellige Zahlen außerhalb von Kommentaren
   const erlaubt = new Set(['0.5', '10', '90', '180', '360', '100', '255', '4000', '3999', '10000', '60000']);
-  for (const datei of ['relief.js', 'strahlung.js', 'faktoren.js', 'gelaende.js', 'raster.js', 'zahlen.js']) {
+  for (const datei of ['relief.js', 'strahlung.js', 'faktoren.js', 'gelaende.js', 'raster.js', 'zahlen.js', 'kaltluftsee.js', 'flaechenarten.js', 'flaechenarten-daten.js']) {
     const text = fs.readFileSync(new URL(datei, MODUL), 'utf8').split('\n')
       .map((z) => z.replace(/\/\*.*?\*\//g, '').replace(/\/\/.*$/, '').replace(/^\s*\/?\*.*$/, '').replace(/'[^']*'|`[^`]*`|"[^"]*"/g, '')).join('\n');
     for (const m of text.matchAll(/(?<![\w.])(\d+\.\d+|\d{2,})(?![\w.])/g)) {

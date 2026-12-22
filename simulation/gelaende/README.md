@@ -149,6 +149,69 @@ Der einzelne belegte Sturmkoeffizient des Lothar-Modells (`rs-sturm-topex-koeffi
 ohne erkennbare Lizenz und wird **nicht** verwendet; nur der Aufbau (Summe zweier Luvrichtungen, Grenzdistanz) und die
 Richtung sind übernommen, die Stärke ist eine eigene, runde Spielannahme.
 
+## Flächenarten neben dem Wald (`flaechenarten.js`, `flaechenarten-daten.js`)
+
+Offenland, Gewässer und Feuchtflächen eines Reviers: 94 Flächenarten (Offenland A1–E7 aus dem Überblick
+„Flächenarten Thüringen“, Quellen und Fließgewässer Q1–Q15, Stillgewässer S1–S22, Verlandungs-, Feucht- und
+Moorflächen F1–F19 aus dem Überblick „Gewässer und Feuchtflächen“). Siedlungsflächen gehören nicht dazu.
+Jede Flächenart trägt Kennung, Name, Gruppe, Objektform, Biotoptyp, FFH-Lebensraumtyp, Rote-Liste-Stufe, Schutz,
+Rechtsstatus (Wald im Sinne des Waldgesetzes ja/nein), Standort, Sukzessionspfad, Pflegeverfahren, Weidegruppe,
+Herkunftskennungen und den Wissenseintrag.
+
+**Datenmodell.** `flaechenarten-daten.js` enthält nur Daten und Kennungen, keine Zahlen. Darin:
+`FLAECHENARTEN`, `PFADE` (15 Sukzessionspfade mit 29 Stufen, davon 25 Übergänge und 4 Ereignisse), `RUECKWEGE` (3), `PFLEGEVERFAHREN` (18, mit Wirkung und
+Kosten-, Ertrags-, Arbeits- und Förderkennungen als Daten), `WEIDETIERE`, `ZIELBESATZ`, `ZEIGERARTEN` (57) und
+`STREITPUNKTE` (10, mit Wahl über Optionen, wo eine Wahl nötig ist). Eine Zeigerart hat je Flächenart eine Rolle
+(P Pionier, O Optimum, V Verfall) und Bedingungen `{ g, op, k | a | v, teil, stufe: 'aus' | 'b', sofort }`. `k` ist eine
+Kennzahl; ihr Status (belegt, Schätzung) bleibt in der Wissensbasis sichtbar. `a` ist eine Spielannahme `sa-…`.
+
+**Rechnung.** Reine Funktionen, der Zufall kommt nur über die übergebene Funktion `zufall()` hinein:
+
+```js
+neuerZustand(art, { zufall, ursprung?, brachejahre?, gehoelz?, entwaessert?, schlamm_cm? }) → zustand
+jahrNichtwald(zustand, standort, massnahmen, optionen?) → { zustand, ereignisse, hinweise, herkunft }
+drohenderUebergang(zustand, standort, optionen?) → { nach, ereignis, inJahren, ausloeser, hinweis, rechtlichWaldInJahren }
+zeigerEignung(id, art, werte, optionen?) → { E: 1 | 0.5 | 0, stufe, gruende, fehlend, sofort }
+zeigerErwartet(zustand, standort, umfeld?, optionen?, massnahmen?) → [{ id, name, rolle, E, …, sichtbar }]
+zeigerGefaehrdet(zustand, standort, umfeld, massnahmen, optionen?) → [{ id, jetzt, danach, gruende }]
+zeigerJahr(vorkommen, eignungen, { abstand_m }, zufall) → { vorkommen, ereignisse }
+ausbreitung_m(id), flaechenart(k), fehlendeKennungen()
+```
+
+- `standort`: `naehrstoff` ('arm' | 'mittel' | 'reich'), `kalk`, `gruendigkeit` ('flach' | 'mittel' | 'tief'),
+  `samenquelle_m` (Abstand zu Samenbäumen), `artenreicheWieseNah`, `entwaessert`. Fehlen Nährstoff oder Gründigkeit,
+  gilt „mittel“.
+- `massnahmen`: `{ verfahren, anzahl?, monat?, tag?, tierart?, besatz_gve?, zeitraum? }`; Verfahren siehe
+  `PFLEGEVERFAHREN`. Andere Handlungen (z. B. `verfuellen`, `aufforsten`, `mahd_brutzeit`) wirken nur in
+  `zeigerGefaehrdet` auf Fortpflanzungsstätten.
+- `optionen`: `tuempelVerlandung` ('spanne' Standard | 'verfahren'), `gelbbauchunkeWasserdauer` ('streng' Standard |
+  'verfahren').
+
+Jede Fläche zieht beim Anlegen einmal ihre Lage in den belegten Spannen (`sa-ofl-streuung`); danach ist jeder Schritt
+deterministisch. Wirkung der Pflege: **hält** (Mahd, Mulchen, Beweidung im Richtwert, Brennen, Röhrichtschnitt,
+Teichwirtschaft, Ackerbau), **setzt zurück** (Entbuschen bis 40 % Deckung, Roden, Stockhieb, Tümpelpflege, Winterung),
+**verschiebt** (Unterbeweidung bremst nur, Ziegen senken die Gehölzdeckung, Düngung) und **Rückwege** (Brache → Wiese,
+Hochstaudenbrache → Feuchtwiese, Intensivgrünland → magere Mähwiese, Moordegeneration → Moor nach Grabenverschluss).
+Schnitt von Gehölz und Röhricht außerhalb des Waldes ist von März bis September gesperrt; Roden geschützter
+Trockengebüsche und trockenwarmer Staudenfluren ist gesperrt. Kosten werden nicht gerechnet.
+
+**Kopplung (beschrieben, nicht verdrahtet).**
+- *Kern:* Das Ereignis `wiederbewaldung` (bei C8 oder der Stufe `KERN`) übergibt die Fläche mit Gehölzdeckung und
+  Ursprung an den Kern; dort beginnt ein Sukzessionsbestand (`erzeugeBestand`). Das Ereignis `rechtlich-wald` meldet,
+  dass der Aufwuchs nach der Frist des Waldgesetzes in der Regel Wald ist.
+- *Wild:* Das Wildmodul skaliert seine Kapazität mit `revier.aesungsindex`. Ein Anteil offener Flächen könnte ihn über
+  die Winteräsung (`vb-ae-winteraesung-grasland`, `vb-ae-winteraesung-schlagflur`) heben; die Umrechnung fehlt.
+  Verbiss bremst die Verbuschung hier nicht, weil keine Rate belegt ist.
+- *Wirtschaft/Betrieb:* Kosten-, Förder-, Ertrags- und Arbeitskennungen stehen je Verfahren in `PFLEGEVERFAHREN`
+  (z. B. Entbuschen nur lockerer Jungwuchs `olm-entbuschen-jung-40`, geschlossenes Gebüsch `olm-roden-gebuesch-geschlossen`).
+
+## Kaltluftsee-Regel (`kaltluftsee.js`, wahlweise)
+
+`kaltluftseeRegel(r, neigung, { radius_m? }) → { see, perzentil, konkav, radius_m, herkunft }`: Geländeregel nach
+Lundquist u. a. (2008) mit den belegten Grenzen `sr-kaltluft-max-neigung` und `sr-kaltluft-perzentil-eben`. Sie ist
+eine Vergleichsgröße; `kaltluftlage` und die Standardrechnung bleiben unverändert. Der Radius und die Krümmung als
+Vorzeichen des Lageindex sind Spielannahme (`sa-kaltluftsee-regel`); die Talachsen-Korrektur der Quelle fehlt.
+
 ## Einsatz in den übrigen Modulen
 
 `bestandWerte(g, f, zellen)` mittelt über die Zellen eines Bestands (Liste der Zellindizes oder Maske) und gibt die
