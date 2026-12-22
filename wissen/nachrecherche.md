@@ -1114,3 +1114,9 @@ Ein Eintrag mit Kennwerten je Art und einem Vorschlag für ein Bewegungsmodell, 
 - Kirrung: tatsächlich ausgebrachte Futtermengen je Kirrung und Jahr (bisher nur Obergrenze bei voller Tageshöchstmenge).
 - Niederwild-Treibjagd: Kosten für den Veranstalter; Jagdzeit des Feldhasen als Kalenderkennzahl (Thüringen 1.10.–31.12., thuerjzvo-2019 § 2).
 - Gesellschaftsjagd-Aufwand: klären, ob ja-bj-vorbereitung-jagdleitung (35 h) Standkontrolle und Jagdtag schon enthält (Anmerkung) und das Wildmodul doppelt zählt.
+
+## Nach der Nachrecherche zur Strecke von Bewegungsjagden (23.12.2026)
+
+- Das Wildmodul trifft Jagden mit wenigen Hunden und mäßigem Erfolg, unterschätzt aber intensive Stöberjagden auf Rehwild um ein Vielfaches. Die Rechnung ist anzupassen: Bezugswerte für Reh, Rot- und Schwarzwild aus den Pfälzer Messungen mit gemessener Dichte; Hundewirkung so, dass sie die Strecke nie mindert; Wilddichte für Waldreviere je 100 ha Wald; Prüffälle mit den tatsächlichen Jagdflächen.
+- Die Kennzahl `ja-bj-strecke-je-schuetze` mischt Wildarten; maßgeblich sind die getrennten Werte der Kennzahlen `bjs-*`.
+- Offen: eine Thüringer Messreihe je Bewegungsjagd; gemessene Anlaufquote an besenderten Tieren; Rehdichte der Jagden in Kastl und Berlin; Dam- und Muffelwild; Strecke einer zweiten Jagd im selben Winter; Wirkung der Treiber; Strecke je 100 ha auf Flächen unter 200 ha und Verlust an Nachbarreviere.

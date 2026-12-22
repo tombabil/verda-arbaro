@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Wissen: Messreihen zur Strecke von Bewegungsjagden (Pfälzerwald, Kastl, Niederösterreich, Apennin, Sachsen) mit 37 Kennzahlen; Strecke je Schütze nach Wildarten getrennt berichtigt.
 - Wirtschafts- und Betriebsmodul: Jagdkosten (Kanzeln und Sitze, Drückjagdbock, Kirrfutter, Hundegeld) und Arbeitszeiten für Bau und Kontrolle von Ansitzeinrichtungen, Standvorbereitung und Bewegungsjagd.
 - Betriebs- und Ereignismodul: Das Betriebsjahr lässt sich in Phasen rechnen (Jahresbeginn, Hiebe, Winter- und Sommerwurf, Schäden je Ursache, Aufarbeitung, Wachstum, Abschluss); Schäden werden je Baum mit Ursache geliefert, Ereignistermine sind vorab abfragbar. Das Jahr in einem Stück liefert unverändert dieselben Ergebnisse.
 - Wildmodul: Pirsch (Erfolg je Pirschgang), Gesellschaftsjagd auf Schalenwild (rechtliche Prüfung nach Thüringer Jagdrecht, Strecke, Aufwand, Risiken), Treibjagd auf Niederwild mit Besatzschwellen und Prüfung von Kirrungen; 17 neue gekennzeichnete Annahmen.

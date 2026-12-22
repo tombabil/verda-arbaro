@@ -2,7 +2,7 @@
 titel: Beschaffungsliste – Literatur, die dem Projekt noch fehlt
 thema: beschaffungsliste
 status: offen
-stand: 2026-12-22
+stand: 2026-12-23
 geltung: Deutschland, Schwerpunkt Thüringen
 quellen: []
 ---
@@ -15,11 +15,11 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 **Regel.** Die Liste wird nach jeder Recherche fortgeschrieben. Neue Lücken kommen hinzu; beschaffte und ausgewertete Werke werden gestrichen und erhalten einen Quellensteckbrief unter `quellen/`. Inhaltliche offene Fragen stehen weiter in `nachrecherche.md`; hier steht nur, was zu beschaffen ist.
 
-**Stand:** 22.12.2026.
+**Stand:** 23.12.2026.
 
 ## Zählung
 
-**Werke gesamt: 720**, davon 228 mit Vorrang; 300 mit DOI, 80 mit ISBN, 101 mit freier Fassung.
+**Werke gesamt: 724**, davon 232 mit Vorrang; 303 mit DOI, 80 mit ISBN, 101 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
@@ -27,7 +27,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Wachstum, Ertrag, Standort und Relief | 29 | 2 |
 | Boden, Wasser und Kohlenstoff | 35 | 11 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 37 | 12 |
-| Wild, Jagd, Verbiss und Schäle | 211 | 83 |
+| Wild, Jagd, Verbiss und Schäle | 215 | 87 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 90 | 35 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 22 | 3 |
 | Arten, Totholz, Naturschutz und Rewilding | 118 | 40 |
@@ -36,15 +36,15 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 398 |
-| teilweise bestätigt | 234 |
+| verifiziert | 401 |
+| teilweise bestätigt | 235 |
 | unbestätigt | 88 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 219 |
-| nur gedruckt | 134 |
-| frei, von Hand abrufbar | 208 |
+| Bezahlschranke | 220 |
+| nur gedruckt | 135 |
+| frei, von Hand abrufbar | 210 |
 | nicht veröffentlicht | 43 |
 | Zugang ungeklärt | 116 |
 
@@ -52,12 +52,12 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 |---|---:|
 | amtlich | 100 |
 | bericht | 70 |
-| buch | 80 |
+| buch | 81 |
 | buchkapitel | 20 |
 | datensatz | 14 |
 | dissertation | 19 |
 | sonstiges | 43 |
-| zeitschriftenartikel | 374 |
+| zeitschriftenartikel | 377 |
 
 ## Legende
 
@@ -287,6 +287,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: frei, von Hand abrufbar (Verlagsfassung frei (bronze), automatischer Abruf lieferte Cloudflare-Prüfseite). Wofür: Lebenstafeln (Überleben, Reproduktion) für schlechte/mittlere/gute Bedingungen; Matrixmodell des Wildmoduls; Empfehlung gegen Zufütterung.
   Nachweis: verifiziert – https://api.openalex.org/works/W2122002252.
   Suche: `"Population dynamics in wild boar Sus scrofa: ecology, elasticity of growth rate" Bieber Ruf 2005` · Kennung: `bieber-ruf-2005-populationsdynamik-wildschwein`
+- **Bojarska, Katarzyna; Gerber, Nina; Herzog, Sven; Isselstein, Johannes; Meißner, Marcus; Riesch, Friederike; Signer, Johannes; van Beeck Calkoen, Suzanne; Zetsche, Maria; Balkenhol, Niko (2024):** Red deer responses to drive hunts are related to habitat and landscape characteristics. *The Journal of Wildlife Management* 88(5): e22583.
+  DOI [10.1002/jwmg.22583](<https://doi.org/10.1002/jwmg.22583>) · ISSN 0022-541X
+  Hindernis: frei, von Hand abrufbar (laut OpenAlex frei lizenziert (CC BY), der Verlagsserver verweigert aber automatische Abrufe (HTTP 403)). Wofür: Anteil besenderter Rothirsche, die während großer Drückjagden (63 Jagden, im Mittel 18,8 km²) in der Treibfläche blieben oder sie verließen; Anlaufquote Rotwild für das Streckenmodell der Gesellschaftsjagd.
+  Nachweis: verifiziert – Crossref, https://api.crossref.org/works/10.1002/jwmg.22583.
+  Suche: `"Red deer responses to drive hunts are related to habitat and landscape characteristics"` · Kennung: `bojarska-2024-rotwild-drueckjagd-habitat`
 - **Brivio, Francesca; Grignolio, Stefano; Brogi, R.; Benazzi, M.; Bertolucci, Cristiano; Apollonio, Marco (2017):** An analysis of intrinsic and extrinsic factors affecting the activity of a nocturnal species: The wild boar. *Mammalian Biology* 84: 73–81.
   DOI [10.1016/j.mambio.2017.01.007](<https://doi.org/10.1016/j.mambio.2017.01.007>) · ISSN 1616-5047 · Fundort <https://doi.org/10.1016/j.mambio.2017.01.007>
   Hindernis: Bezahlschranke. Wofür: Telemetrie-Aktivität von Wildschweinen (Italien) gegen Temperatur, Niederschlag, Luftfeuchte, Tageslänge und Mondphase; laut Sekundärzitat mehr Aktivität in hellen Nächten – Gegenposition zu gordigiani-2021-mondlicht-wildschwein; Effektgrößen für den Tageswetter- und Mondfaktor Schwarzwild.
@@ -366,6 +371,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Verlagsseite (Kopf mit Autor und Datum 16.08.2025, aktualisiert 09.09.2026) https://www.pirsch.de/jagdpraxis/jagdhunde/vom-welpen-zum-fertigen-jagdhund-so-teuer-ist-die-ausbildung-wirklich-41662.
   Anmerkung: Praxisartikel; als Praxismeinung einzustufen.
   Suche: `"Vom Welpen zum fertigen Jagdhund" Duschner PIRSCH 2025` · Kennung: `duschner-2025-welpe-jagdhund-ausbildungskosten`
+- **Ebert, Cornelia; Knauer, Felix; Spielberger, Bettina; Thiele, Bernhard; Hohmann, Ulf (2012):** Estimating wild boar Sus scrofa population size using faecal DNA and capture-recapture modelling. *Wildlife Biology* 18(2): 142–152.
+  DOI [10.2981/11-002](<https://doi.org/10.2981/11-002>) · ISSN 1903-220X
+  Hindernis: frei, von Hand abrufbar (frei zugänglich, der Verlagsserver verweigert aber automatische Abrufe). Wofür: Gemessene Schwarzwilddichte im Pfälzerwald mit Vertrauensbereich und Jahr; Nenner des Entnahmeanteils je Drückjagd (bjs-pfalz-dichte-schwarz-2008, bjs-pfalz-entnahme-je-jagd-schwarz), bisher nur „ca. 5 je 100 ha“ aus einer Kurzfassung.
+  Nachweis: verifiziert – Crossref, https://api.crossref.org/works/10.2981/11-002.
+  Suche: `"Estimating wild boar Sus scrofa population size using faecal DNA" Ebert 2012` · Kennung: `ebert-2012-wildschwein-kotgenotypisierung-pfaelzerwald`
 - **Ebert, Cornelia; Klamm, Alisa (2022):** Untersuchung der Bestände von Rothirsch (Cervus elaphus) und Damhirsch (Dama dama) mittels Kotgenotypisierung im Nationalpark Hainich. In: *Wildbiologische Forschungsberichte 2022*. Kessel (Schriftenreihe der Vereinigung der Wildbiologen und Jagdwissenschaftler Deutschlands (VWJD), Band 4), S. 19–26.
   ISBN 978-3-945941-91-1 · Fundort <https://www.forstbuch.de/wp-content/uploads/2022/06/VWJD_2022_Leseprobe.pdf>
   Hindernis: nur gedruckt (Leseprobe des Verlags enthält nur S. 19–20 des Beitrags). Wofür: Ergebnisteil (S. 21–26) der einzigen gefundenen genetischen Rot-/Damwild-Bestandsschätzung in Thüringen: Konfidenzintervall, Genotypisierungserfolg, Vergleich mit Strecke. Der Anfang (S. 19–20) ist über die Verlags-Leseprobe gelesen und im Steckbrief ebert-klamm-2022-kotgenotypisierung-hainich ausgewertet.
@@ -388,6 +398,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Nur Suchmaschinen-Auszug (Titel, Datum, Beteiligte) am 21.12.2026; Dokument selbst nicht geöffnet.
   Anmerkung: Titel und Beteiligte nur aus dem Suchtreffer-Auszug; vor Aufnahme prüfen.
   Suche: `"Einsatz von Drohnentechnologie im Wildtiermanagement einschließlich Jagd in Thüringen" Handreichung FH Erfurt 2024` · Kennung: `fh-erfurt-2024-handreichung-drohnen-thueringen`
+- **Fernandez-de-Simon, Javier; Ferreres, Javier; Gortázar, Christian (2023):** The number of hunters and wild boar group size drive wild boar control efficacy in driven hunts. *European Journal of Wildlife Research* 69(2): Art. 35.
+  DOI [10.1007/s10344-023-01661-7](<https://doi.org/10.1007/s10344-023-01661-7>) · ISSN 1612-4642
+  Hindernis: Bezahlschranke (Verlag verlangt Anmeldung; ein Zweitexemplar im Repositorium des CSIC liegt hinter einer Bot-Abwehr). Wofür: Anteil der anwesenden bzw. gesehenen Sauen, der je Drückjagd erlegt wird, abhängig von Schützenzahl und Rottengröße; würde den Entnahmeanteil p_Bezug Schwarzwild (bjs-pfalz-entnahme-je-jagd-schwarz, sa-gj-bezug-bobek) und die Elastizität der Schützenzahl (sa-gj-elastizitaet) im Wildmodul ersetzen.
+  Nachweis: verifiziert – Crossref, https://api.crossref.org/works/10.1007/s10344-023-01661-7.
+  Suche: `"The number of hunters and wild boar group size drive wild boar control efficacy in driven hunts"` · Kennung: `fernandez-de-simon-2023-jaegerzahl-rottengroesse-drueckjagd`
 - **Focardi, S.; De Marinis, A. M.; Rizzotto, M.; Pucci, A. (2001):** Comparative evaluation of thermal infrared imaging and spotlighting to survey wildlife. *Wildlife Society Bulletin* 29(1): 133–139.
   Hindernis: Bezahlschranke (Wildlife Society Bulletin 2001, nicht frei gefunden (JSTOR); keine DOI über Crossref-Suche ermittelt.). Wofür: Direkter Vergleich Wärmebild gegen Scheinwerfer bei Damwild/Huftieren (Entdeckungsraten, Distanzschätzung); Grundlage für das Verhältnis der Erfassbarkeit beider Bodenverfahren im Spiel.
   Nachweis: teilweise bestätigt – Literaturverzeichnis von Franke et al. 2012, Animal Biodiversity and Conservation 35.2, S. 293 (https://doi.org/10.32800/abc.2012.35.0285); Vornamen-Initialen von De Marinis nicht geprüft.
@@ -682,6 +697,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (Taylor & Francis; keine freie Fassung gefunden). Wofür: Funktionale Form Aufwand je gesehenem/erlegtem Hirsch gegen Wilddichte (nach Suchtreffer hyperbolisch, stärkste Änderung bei etwa 5–20 Stück/km²); Grundlage für eine Dichte-Aufwand-Kurve im Ansitzmodell.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1080/10871200304306.
   Suche: `"Effort and the Functional Response of Deer Hunters" Van Deelen Etter 2003` · Kennung: `van-deelen-etter-2003-aufwand-funktionale-reaktion-jaeger`
+- **Vereinigung der Wildbiologen und Jagdwissenschaftler Deutschlands (VWJD) (2026):** Wildtiere – zwischen Ideologie und Empirie. Wildbiologische Forschungsberichte 2026. Kessel. (Schriftenreihe der VWJD, Bd. 6).
+  Hindernis: nur gedruckt (Verlagsausgabe; ein Eintrag bei ResearchGate wurde nicht abgerufen; ISBN nicht ermittelt). Wofür: Beitrag des Forstamts Oberhof (ThüringenForst) mit der TU Dresden zu Bewegungsjagden auf Rotwild (laut Suchausschnitt 205 auf Bewegungsjagden erlegte Kälber); einzige Spur zu einer Thüringer Messreihe der Strecke je Bewegungsjagd.
+  Nachweis: teilweise bestätigt – Suchtreffer ResearchGate, https://www.researchgate.net/publication/402648343 (nicht geöffnet).
+  Suche: `VWJD Schriftenreihe Band 6 "Wildtiere zwischen Ideologie und Empirie" 2026 Oberhof Bewegungsjagd` · Kennung: `vwjd-2026-wildbiologische-forschungsberichte`
 - **Vogler, Thomas; Thorsen, Neri H.; Pedersen, Simen (2025):** Saving Bambi from the mower? Using a drone with thermal camera to evaluate a low-tech scaring technique to reduce roe deer fawn mortality during grass harvest. *Wildlife Biology* 2026(5): e01450.
   DOI [10.1002/wlb3.01450](<https://doi.org/10.1002/wlb3.01450>) · Fundort <https://doi.org/10.1002/wlb3.01450>
   Hindernis: frei, von Hand abrufbar (Open Access (CC BY 3.0 laut Crossref); Verlagsseite beim automatischen Abruf durch Zugangsprüfung gesperrt (HTTP 403), nicht umgangen). Wofür: Gemessene Wirkung einfacher Scheuchen gegen Mähtod mit Drohnenkontrolle; Vergleichswert zur Drohnensuche für das Spielereignis Kitzrettung.
@@ -1910,6 +1929,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (Brill). Wofür: Wirkung von Haltung und Anordnung der Lockbilder auf anfliegende Ringeltauben (Lock- gegen Warnwirkung).
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1163/156853984x00155.
   Suche: `"responses of woodpigeons" "pigeon decoys in various postures" Inglis Isaacson 1984` · Kennung: `inglis-isaacson-1984-ringeltaube-lockbilder`
+- **Jarnemo, Anders; Wikenros, Camilla (2014):** Movement pattern of red deer during drive hunts in Sweden. *European Journal of Wildlife Research* 60(1): 77–84.
+  DOI [10.1007/s10344-013-0753-4](<https://doi.org/10.1007/s10344-013-0753-4>) · ISSN 1612-4642
+  Hindernis: Bezahlschranke. Wofür: Bewegung besenderten Rotwilds während Drückjagden (Verlassen der Treibfläche, Annäherung an Schützen); Anlaufquote Rotwild im Streckenmodell.
+  Nachweis: verifiziert – Crossref, https://api.crossref.org/works/10.1007/s10344-013-0753-4.
+  Anmerkung: online erschienen 2013, Heft 2014.
+  Suche: `"Movement pattern of red deer during drive hunts in Sweden" Jarnemo` · Kennung: `jarnemo-wikenros-2014-rotwild-drueckjagd-schweden`
 - **Ježek, Miloš; Holá, Michaela; Kušta, Tomáš; Červený, Jaroslav (2016):** Creeping into a wild boar stomach to find traces of supplementary feeding. *Wildlife Research* 43(7): 590–598.
   DOI [10.1071/WR16065](<https://doi.org/10.1071/WR16065>)
   Hindernis: Bezahlschranke (OpenAlex closed; Abstract gelesen). Wofür: Anteil von Futter aus Kirrung/Fütterung in 345 Mägen (Tschechien, nach Jahreszeit, Alter, Geschlecht).
@@ -2086,12 +2111,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Open Library https://openlibrary.org/works/OL26744145W.
   Anmerkung: Verlagsort und Zuordnung der ISBN zur Ausgabe (gebunden/broschiert) nicht geprüft.
   Suche: `"Camera Trapping for Wildlife Research" Rovero Zimmermann Pelagic 2016` · Kennung: `rovero-zimmermann-2016-camera-trapping`
-- **Scillitani, Laura; Monaco, Andrea; Toso, Silvano (2010):** Do intensive drive hunts affect wild boar (Sus scrofa) spatial behaviour in Italy? Some evidences and management implications. *European Journal of Wildlife Research* 56(3): 307–318.
-  DOI [10.1007/s10344-009-0314-z](<https://doi.org/10.1007/s10344-009-0314-z>) · ISSN 1612-4642 · Fundort <https://doi.org/10.1007/s10344-009-0314-z>
-  Hindernis: Bezahlschranke (Springer; Aggregator-Kopie nicht genutzt). Wofür: Raumverhalten von Wildschweinen bei intensiven Hundedrückjagden (braccata) in Italien; laut Varuzza et al. 2023 Beleg, dass Hunde die Strecke nicht immer erhöhen.
-  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10344-009-0314-z.
-  Anmerkung: Crossref nennt als Online-Datum 2009, Jahrgang 2010.
-  Suche: `"Do intensive drive hunts affect wild boar" Scillitani 2010` · Kennung: `scillitani-2010-drueckjagd-raumverhalten-wildschwein`
 - **Simon, J.; Kolář, C. (2001):** Economic evaluation of bark stripping by red deer on the basis of analysis on a time growth series of spruce stands in the Hrubý Jeseník Mts. *Journal of Forest Science* 47: 402–409.
   Hindernis: Zugang ungeklärt (Jahrgang 2001 im Online-Archiv der Zeitschrift nicht gefunden). Wofür: Wertverlust (Erlösminderung) geschälter Fichtenbestände.
   Nachweis: teilweise bestätigt – Literaturverzeichnis in Čermák, Glogar, Jankovský (2004), Journal of Forest Science 50(1): 24–30 https://jfs.agriculturejournals.cz/artkey/jfs-200401-0004_damage-by-deer-barking-and-browsing-and-subsequent-rots-in-norway-spruce-stands-of-forest-range-mop.php.
