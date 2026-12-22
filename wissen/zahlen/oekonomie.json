@@ -4182,7 +4182,7 @@
     "quelle": "wbw-2021-anpassung-klimawandel",
     "fundstelle": "S. 119",
     "status": "schaetzung",
-    "anmerkung": "Umfrage 2013, 30 € je Person und Jahr, hochgerechnet 2,4 Mrd. €/a (Elsasser et al. 2021)"
+    "anmerkung": "Angabe des WBW-Gutachtens (Datenstand Befragung 2011, nicht 2013); im Original (elsasser-2021-forest-ecosystem-services-germany, Kap. 3.3, S. 18) stehen 2,4 Mrd. €/a und als Kreismittel 9,9 Tsd. €/km²·a; die 211 €/ha sind nur 2,4 Mrd. € geteilt durch die Waldfläche. Für die Simulation besucher.json verwenden (berichtigt 22.12.2026)"
   },
   {
     "id": "erholung-kosten-privatwald-de",
@@ -4193,8 +4193,8 @@
     "geltung": "Deutschland, Privatwald",
     "quelle": "wbw-2021-anpassung-klimawandel",
     "fundstelle": "S. 119",
-    "status": "schaetzung",
-    "anmerkung": "nach Dög et al. 2016"
+    "status": "umstritten",
+    "anmerkung": "Angabe des WBW-Gutachtens nach Dög et al. 2016; im Original (doeg-2016-belastungen-schutz-erholung, Anhang 1) entspricht 13 €/ha dem verbuchten Erholungsaufwand des Körperschaftswalds 2011 (12,59 €/ha), Privatwald 4,64 €/ha; Gesamtbelastung Schutz und Erholung 45,03 (Privatwald) bzw. 52,03 €/ha (Körperschaftswald), S. 71, 84 (berichtigt 22.12.2026; vorher Status schaetzung)"
   },
   {
     "id": "ruecklage-steuerfrei-anteil-privatbetriebe-de",

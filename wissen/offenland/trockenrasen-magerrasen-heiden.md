@@ -2,9 +2,9 @@
 titel: Trocken- und Magerrasen, Heiden und trockenwarme Säume
 thema: offenland
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-22
 geltung: Thüringen; Vergleichswerte aus Baden-Württemberg, Bayern, Sachsen, Brandenburg und Hessen gekennzeichnet
-quellen: [tlubn-2026-offenlandbiotopkartierung-datensatz, hiekel-2004-naturraeume-thueringens, tlubn-2021-rote-listen-thueringen, hlnug-2025-lrt-vergleich-he-de, bmu-2020-ffh-bericht-2019-lrt, lux-2014-ehz-ffh-thueringen, lfulg-2009-kbs-offenland-lrt-sachsen, ec-life-2015-steppenrasen-thueringen, roscher-heinrich-2001-halbtrockenrasen-orlasenke, schmidt-heinken-2002-werratal-kalkfelshaenge, heinrich-2016-leutratal-dauerflaeche, schreiber-1980-brachflaechen-landschaftspflege, schreiber-2009-weinbergsbrachen-offenhaltung, poschlod-1991-diasporenbank-kalkmagerrasen, appelfelder-2012-heidenutzung-proesa, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, haefner-2017-standardkosten-entbuschung-sachsen, hampicke-2007-kulturlandschaft-knappe-kassen, ktbl-2025-landschaftspflege-schafe, barath-2013-mufflon-dolomitrasen, ffh-richtlinie-2025]
+quellen: [tlubn-2026-offenlandbiotopkartierung-datensatz, hiekel-2004-naturraeume-thueringens, tlubn-2021-rote-listen-thueringen, hlnug-2025-lrt-vergleich-he-de, bmu-2020-ffh-bericht-2019-lrt, lux-2014-ehz-ffh-thueringen, lfulg-2009-kbs-offenland-lrt-sachsen, ec-life-2015-steppenrasen-thueringen, roscher-heinrich-2001-halbtrockenrasen-orlasenke, schmidt-heinken-2002-werratal-kalkfelshaenge, heinrich-2016-leutratal-dauerflaeche, schreiber-1980-brachflaechen-landschaftspflege, schreiber-2009-weinbergsbrachen-offenhaltung, poschlod-1991-diasporenbank-kalkmagerrasen, appelfelder-2012-heidenutzung-proesa, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, haefner-2017-standardkosten-entbuschung-sachsen, hampicke-2007-kulturlandschaft-knappe-kassen, ktbl-2025-landschaftspflege-schafe, barath-2013-mufflon-dolomitrasen, ffh-richtlinie-2025, koehler-2020-ziegenbeweidung-orchideen]
 ---
 
 # Trocken- und Magerrasen, Heiden und trockenwarme Säume
@@ -157,7 +157,7 @@ Alle Kennzahlen: `olm-…` in `../zahlen/offenland-magerrasen.json`. Fördersät
 |---|---|---|---|
 | Schafhutung (Wanderschäfer) | hält 1 und bremst 2→3; frisst Wacholder nicht | Spieler zahlt den Fehlbetrag 400–500 €/(ha·a) oder bekommt Förderung | [hampicke-2007-kulturlandschaft-knappe-kassen] |
 | Koppelschafe | wie Hutung, bei kleinen Flächen teurer | Fehlbetrag 850–950 €/ha | [ktbl-2025-landschaftspflege-schafe] |
-| Ziegen (in Schafherde oder Koppel) | drängt 3 zurück (Gehölzanteil im Futter 40–60 %) | Zaun, Betreuung; nur bis 20 % Restverbuschung sinnvoll | [beiersdorf-ullmann-2011-kostendatei-landschaftspflege, Anhang 4] |
+| Ziegen (in Schafherde oder Koppel) | drängt 3 zurück (Gehölzanteil im Futter 40–60 %) | Zaun, Betreuung; nur bis 20 % Restverbuschung sinnvoll; Ziegen fressen auch giftige Arten wie Küchenschelle und Diptam bevorzugt, Frühjahrsweide trifft Orchideenblüten | [beiersdorf-ullmann-2011-kostendatei-landschaftspflege, Anhang 4; koehler-2020-ziegenbeweidung-orchideen, S. 215] |
 | Mahd/Mulchen 1–2× jährlich | hält 1; zweimal jährlich erschöpft Stockausschlag binnen weniger Jahre | Mahdkosten in `../verfahren/waldrand-lichtung-waldwiese.md` | [schreiber-2009-weinbergsbrachen-offenhaltung, S. 26–27] |
 | Mulchen nur alle 2–3 Jahre | reicht auf Schlehenstandorten nicht | – | ebd. |
 | Entbuschen Jungwuchs (Freischneider) | 3 → 2 bei Deckung bis etwa 40 % | 595–801 €/ha | [beiersdorf-ullmann-2011-kostendatei-landschaftspflege, Kap. 6.1.2] |

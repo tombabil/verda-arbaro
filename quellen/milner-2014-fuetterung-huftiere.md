@@ -6,14 +6,14 @@ jahr: 2014
 art: fachartikel
 herausgeber: The Journal of Wildlife Management 78 (8), 1322–1334 (Wiley), doi 10.1002/jwmg.798
 url: https://doi.org/10.1002/jwmg.798
-abgerufen: 2026-12-21
-zugang: bezahlschranke
+abgerufen: 2026-12-22
+zugang: frei
 lizenz: urheberrechtlich-geschuetzt
 uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
 
-Begutachtete Übersicht über kontrollierte Studien zu beabsichtigten und unbeabsichtigten Wirkungen der Fütterung wild lebender Huftiere.
+Begutachtete Übersicht über kontrollierte Studien zu beabsichtigten und unbeabsichtigten Wirkungen der Fütterung wild lebender Huftiere. Am 22.12.2026 vollständig gelesen in der frei zugänglichen Fassung im Repositorium der Universität Aarhus (pure.au.dk; Vorabfassung mit Seiten 1–13). Seitenangaben unten nach der Heftzählung 1322–1334 (Vorabseite + 1321).
 
 ## Wofür die Quelle taugt
 
@@ -21,16 +21,18 @@ Maßgebliche Auswertung, ob Ergänzungs- und Ablenkungsfütterung ihre Ziele err
 
 ## Kernaussagen (eigene Worte)
 
-- Von 232 Arbeiten erfüllten 101 kontrollierte Studien die Kriterien (48 Nordamerika, 25 Fennoskandien, 28 übriges Europa) (Methoden).
-- Beabsichtigte Wirkungen wurden bei Ergänzungsfütterung in 63 %, bei Ablenkungsfütterung in 34 % der Studien belegt; unbeabsichtigte Wirkungen waren häufiger belegt als beabsichtigte und nahmen mit der Dauer der Fütterung zu (Ergebnisse).
-- Tab. 1: höheres Überleben 4 von 7 Studien, höhere Fortpflanzung 5 von 8, bessere Winterkondition 5 von 7, höhere Tragfähigkeit 3 von 3, höhere Dichte 4 von 6; schwereres Herbstgewicht nach reiner Winterfütterung in keiner von 7 Studien.
-- Schäden an Feld, Wald und Vegetation: in 6 von 16 kontrollierten Studien weniger Schaden, in 4 signifikant mehr (Tab. 1, S. 5–6). Gefütterte Tiere fressen weiter natürliche Äsung.
-- Verbiss in der Umgebung von Fütterungen stieg in allen 4 einschlägigen Studien; die Wirkung nahm mit der Entfernung ab und hielt nach Ende der Fütterung Jahre an (Tab. 2, S. 7).
-- Langjährige Fütterung (über 20 Jahre) ging beim Elch mit hoher landschaftsweiter Verbissbelastung einher (S. 6, referiert). Rangkämpfe 4 von 5, mehr Parasiten 6 von 7 Studien (Tab. 2).
-- Empfehlung: Dichte unter einer vorher festgelegten Schwelle halten, kurze intensive Jagd vor Fütterungsbeginn, Fütterung fern empfindlicher Vegetation (Management).
+- Von 232 Arbeiten erfüllten 101 kontrollierte Studien die Kriterien (48 Nordamerika, 25 Fennoskandien, 28 übriges Europa) (Methoden, S. 1323).
+- Beabsichtigte Wirkungen waren bei Ergänzungsfütterung in 63,4 %, bei Ablenkungsfütterung in 34,4 % der Studien belegt; unbeabsichtigte Wirkungen waren häufiger belegt als beabsichtigte und nahmen mit der Dauer der Fütterung zu (S. 1323).
+- Tab. 1 (S. 1324): höheres Überleben 4 von 7 Studien, höhere Fortpflanzung 5 von 8, bessere Winterkondition 5 von 7, höheres Herbstgewicht 3 von 11, höhere Tragfähigkeit 3 von 3, höhere Dichte 4 von 6, Konzentration an der Fütterung 8 von 8, Aggregation 2 von 2, kleinere Streifgebiete 3 von 8 (eine Studie gegenläufig), Fernhalten von Verkehrswegen 1 von 3.
+- Im Text (S. 1323): Keine von 7 Studien fand eine klare Wirkung der Winterfütterung auf das Schlachtgewicht im folgenden Herbst; höhere Herbstgewichte gab es dort, wo ganzjährig oder ab Herbst gefüttert wurde.
+- Schäden an Feld, Wald und Vegetation: in 6 von 16 kontrollierten Studien weniger Schaden, in 4 signifikant mehr (Tab. 1, S. 1324; Text S. 1327). Gefütterte Tiere fressen weiter natürliche Äsung. Faserarmes, energiereiches Futter kann beim Rotwild die Schäle mindern (referiert, S. 1327).
+- Tab. 2 (S. 1325): mehr Verbiss im Umfeld 4 von 4, Rückgang von Sträuchern und Gehölzen 4 von 4, veränderte Pflanzenartenzusammensetzung 3 von 3, mehr Aggression 4 von 5, Wirkung auf Nichtzielarten 6 von 7, mehr Parasiten durch Ansammlung 10 von 14, Futter als Krankheitsüberträger 2 von 2.
+- Der Verbiss war nahe der Fütterung am stärksten, nahm mit der Entfernung ab und hielt nach Ende der Fütterung Jahre an (S. 1328). Langjährige Fütterung (über 20 Jahre) ging beim Elch mit hoher landschaftsweiter Verbissbelastung einher (S. 1327, referiert).
+- Ablenkfütterung senkte Verkehrsunfälle in zwei Studien um bis zu 40 % (S. 1330).
+- Empfehlung: Dichte unter einer vorher festgelegten Schwelle halten, kurze intensive Jagd vor Fütterungsbeginn, Fütterung fern empfindlicher Vegetation (Management, S. 1330–1331).
 
 ## Grenzen
 
-Zählung von Studien mit und ohne Wirkung, keine Effektgrößen; viele Studien aus Nordamerika und zu Elch und Weißwedel. Teile zu Krankheiten und anderen Artengruppen nur überflogen.
+Zählung von Studien mit und ohne Wirkung, keine Effektgrößen; viele Studien aus Nordamerika und zu Elch und Weißwedel. Konkrete Entfernungen zum Verbissgradienten stehen nur in der Zusatztabelle S3 (nicht gelesen).
 
-Ergänzung 21.12.2026 (Themenblock Jagdeinrichtungen): Weitere Zählungen aus Tab. 1 und 2: Aufenthalt an der Fütterung konzentriert 8 von 8 Studien, Aggregation 2/2, kleinere Streifgebiete 3/8, Rückgang von Sträuchern und Gehölzen 4/4, Wirkung auf Nichtzielarten 6/7, mehr Parasiten oder Krankheit 10/14. Ablenkfütterung senkte Verkehrsunfälle in zwei Studien um bis zu 40 % (S. 4). Faserarmes Kraftfutter kann nach einer referierten Studie die Schäle beim Rotwild senken (S. 5). Konkrete Entfernungen zum Verbissgradienten stehen nur in der Zusatztabelle S3 (nicht gelesen). Fundstellenhinweis: In der Online-Fassung steht Tab. 2 auf S. 3 und der Text dazu auf S. 6; die obige Angabe „Tab. 2, S. 7“ und die Zählung „mehr Parasiten 6 von 7“ sollten gegen die Tabelle geprüft werden.
+Berichtigt am 22.12.2026: Die frühere Angabe „mehr Parasiten 6 von 7“ verwechselte zwei Tabellenzeilen (6 von 7 gilt für Nichtzielarten, Parasiten 10 von 14). Tab. 2 steht auf S. 1325, nicht S. 7; die Angaben „S. 4“ (Verkehrsunfälle) und „S. 5“ (Schäle) entsprachen keiner Zählung der Fassung und sind durch S. 1330 und S. 1327 ersetzt.

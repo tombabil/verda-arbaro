@@ -26,7 +26,7 @@ Offizielle Ergebnisbroschüre des Bundes zur vierten Bundeswaldinventur (BWI 202
 - Nutzung im Privatwald 6,8 Efm/ha/a; nach Größenklasse: bis 20 ha 6,5; 20–50 ha 6,4; 50–100 ha 7,2; 100–200 ha 7,2; 200–500 ha 7,8; 500–1.000 ha 7,1; über 1.000 ha 7,1 (S. 40).
 - Kalamitätsholz 2020: 60,1 Mio. m³, knapp drei Viertel des Einschlags; Sturm „Friederike“ 2018 rund 11 Mio. m³; Brennholz und Pellets im August 2022 um 86 % teurer als ein Jahr zuvor (S. 40–41).
 - Vorrat 3,67 Mrd. m³, wieder auf dem Niveau von 2012. Zuwachs und Abgang sind wegen einer methodischen „Bilanzlücke“ nicht direkt gegeneinander aufzurechnen (S. 42–43).
-- Fichte: Nutzung und Absterben übersteigen den Zuwachs um 63 %; Fichtenvorrat minus 16 %; Abgang 56 Mio. m³/a, davon 62 % durch Kalamitäten (S. 42–43).
+- Fichte: Nutzung und Absterben übersteigen den Zuwachs um 63 %; Fichtenvorrat minus 16 %; Abgang 56 Mio. m³/a, davon 62 % durch Kalamitäten (S. 42–43). Dieselben −16 % mit dem Absolutwert −189,9 Mio. m³ stehen im Vorratskapitel (S. 34; Nachtrag 22.12.2026, beide Fundstellen am PDF geprüft).
 
 ## Grenzen
 

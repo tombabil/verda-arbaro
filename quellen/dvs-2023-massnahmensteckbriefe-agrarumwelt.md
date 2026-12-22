@@ -17,7 +17,7 @@ Arbeitsdokument der Bundesvernetzungsstelle, am 21.12.2026 geladen; gelesen wurd
 
 ## Wofür die Quelle taugt
 
-Einzige frei lesbare Zusammenstellung der Prämien des Thüringer Kulturlandschaftsprogramms KULAP 2022 (Förderperiode 2023–2027). Die Thüringer Richtlinie selbst und ihre Anlagen liegen auf Landesseiten, die automatisierten Abrufen eine Captcha-Prüfung zeigen, und in der Förderdatenbank des Bundes, die ebenfalls sperrt.
+Einzige frei lesbare Zusammenstellung der Prämien des Thüringer Kulturlandschaftsprogramms KULAP 2022 (GAP-Förderperiode 2023–2027; die Thüringer Seite des Dokuments, S. 28–29, nennt selbst keine Laufzeit. Die Landesregierung spricht von der „Förderperiode 2022 bis 2027“ mit ersten Anträgen im Sommer 2022 und Bewilligung im Dezember 2022 [tlt-2023-drs-7-7997-kulap-ganzjahresweide, S. 1]; die Verpflichtungen laufen ab 2023. Abgeglichen am 22.12.2026). Die Thüringer Richtlinie selbst und ihre Anlagen liegen auf Landesseiten, die automatisierten Abrufen eine Captcha-Prüfung zeigen, und in der Förderdatenbank des Bundes, die ebenfalls sperrt.
 
 ## Kernaussagen (eigene Worte), Thüringen, KULAP 2022, Prämie je ha und Jahr (Streuobst je Baum)
 

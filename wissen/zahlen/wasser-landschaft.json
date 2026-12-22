@@ -772,18 +772,19 @@
   },
   {
     "id": "wl-tuempel-gelbbauchunke-wasserdauer",
-    "groesse": "Nötige Wasserführung für Gelbbauchunken-Larven",
+    "groesse": "Nötige Wasserführung neuer Gelbbauchunken-Tümpel (April–August)",
+    "wert": 8,
     "spanne": [
-      4,
+      6,
       8
     ],
     "einheit": "Wochen",
-    "bezugsjahr": 2021,
-    "geltung": "Bayern, Schweiz",
-    "quelle": "franz-2021-gelbbauchunke-lwf",
-    "fundstelle": "Beitrag",
-    "status": "umstritten",
-    "anmerkung": "Bayern 4–6, Aargau 6–8, Hohenheim ≥ 7–8 Wochen"
+    "bezugsjahr": 2011,
+    "geltung": "Schweiz; Vergleich Aargau, Hessen",
+    "quelle": "karch-2011-praxismerkblatt-gelbbauchunke",
+    "fundstelle": "S. 9",
+    "status": "belegt",
+    "anmerkung": "Empfehlung mindestens 8 Wochen; Aargau 6–8, Hohenheim/Hessen mindestens 7–8 Wochen. Larvenentwicklung 6–11 Wochen (karch S. 5); die bayerischen 4–6 Wochen (franz-2021-gelbbauchunke-lwf, S. 2) sind die kürzeste Entwicklungsdauer, keine Empfehlung zur Wasserführung (berichtigt 22.12.2026; vorher Spanne 4–8, umstritten)"
   },
   {
     "id": "wl-bach-totholz-gera",
@@ -986,15 +987,19 @@
   },
   {
     "id": "wl-rand-entbuschen",
-    "groesse": "Kosten Entbuschen",
+    "groesse": "Kosten Entbuschen lockeren Jungwuchses (0,8–2,5 m hoch, 2–7 cm, 40 % Deckung, Freischneider)",
     "wert": 594.9,
+    "spanne": [
+      594.9,
+      800.6
+    ],
     "einheit": "€/ha",
     "bezugsjahr": 2010,
     "geltung": "Bayern",
     "quelle": "beiersdorf-ullmann-2011-kostendatei-landschaftspflege",
-    "fundstelle": "Kostendatei",
-    "status": "schaetzung",
-    "anmerkung": "Preisstand 2010"
+    "fundstelle": "Kap. 6.1.2, S. 168",
+    "status": "belegt",
+    "anmerkung": "Preisstand 2010, Teilkosten netto; Spanne nach Anbietergruppe. Gilt nicht für geschlossenes Gebüsch: Roden bei 100 % Deckung 25.239,50–31.260,25 €/ha (Kap. 6.1.4, S. 183–184) (berichtigt 22.12.2026)"
   },
   {
     "id": "wl-rand-mahd-hand",

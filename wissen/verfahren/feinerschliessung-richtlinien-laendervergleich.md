@@ -2,9 +2,9 @@
 titel: Feinerschließungsrichtlinien – Thüringen, Nachbarländer und Zertifizierung im Vergleich
 thema: verfahren
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-22
 geltung: Thüringen (Staatswald verbindlich, Privatwald Orientierung); Vergleich Baden-Württemberg, Bayern, Nordrhein-Westfalen, Niedersachsen, Sachsen; PEFC und FSC Deutschland
-quellen: [thueringenforst-2015-dienstordnung-waldbau, thuerwaldg-2026-amtlich, tmuenf-2025-frl-forst, forstbw-2003-richtlinie-feinerschliessung, lwaldg-bw-2025, karlsruhe-2022-handlungsleitfaden-bodenschutz, baysf-2016-grundsaetze-boden-wasserschutz, lwf-2017-merkblatt-38-feinerschliessung, wuh-nrw-2013-bodenschutzrichtlinie, nlf-2016-25-jahre-loewe-bilanz, mu-ml-nds-2015-runderlass-natura2000-wald, sachsenforst-2020-flyer-wege-im-wald, sachsenforst-2023-reportage-bodenschonende-holzernte, sachsenforst-2018-qa-holzernte-rueckung, mv-2004-richtlinie-feinerschliessung, hessenforst-2021-waldbaufibel, bmel-2023-rl-kwm, pefc-2020-d-1002-1-standards, pefc-2026-konsultation-d-1002-1, fsc-2024-standard-3-1, fsc-2024-umsetzungshilfe-standard-3-1, naturland-2026-richtlinien-waldnutzung, statistikportal-2025-fsc-pefc-flaechen]
+quellen: [thueringenforst-2015-dienstordnung-waldbau, thuerwaldg-2026-amtlich, tmuenf-2025-frl-forst, forstbw-2003-richtlinie-feinerschliessung, lwaldg-bw-2025, karlsruhe-2022-handlungsleitfaden-bodenschutz, baysf-2016-grundsaetze-boden-wasserschutz, lwf-2017-merkblatt-38-feinerschliessung, wuh-nrw-2013-bodenschutzrichtlinie, nlf-2016-25-jahre-loewe-bilanz, mu-ml-nds-2015-runderlass-natura2000-wald, sachsenforst-2020-flyer-wege-im-wald, sachsenforst-2023-reportage-bodenschonende-holzernte, sachsenforst-2018-qa-holzernte-rueckung, mv-2004-richtlinie-feinerschliessung, hessenforst-2021-waldbaufibel, bmel-2023-rl-kwm, pefc-2020-d-1002-1-standards, pefc-2026-konsultation-d-1002-1, fsc-2024-standard-3-1, fsc-2024-umsetzungshilfe-standard-3-1, naturland-2026-richtlinien-waldnutzung, statistikportal-2025-fsc-pefc-flaechen, thueringenforst-2017-mi-01-wintereinschlag]
 ---
 
 # Feinerschließungsrichtlinien im Vergleich
@@ -21,6 +21,7 @@ In Thüringen gibt es keine eigene öffentliche Feinerschließungsrichtlinie. F�
 
 - **Gesetz.** Das Waldgesetz nennt bedarfsgerechte Erschließung unter größtmöglicher Schonung von Boden und Bestand als Merkmal ordnungsgemäßer Forstwirtschaft [thuerwaldg-2026-amtlich, § 19 Abs. 2 Nr. 5–7]. Einen Gassenabstand schreibt es nicht vor. Es nennt aber den Rückegassenabstand von mindestens 40 m als Schwerpunkt, den das Landesförderprogramm berücksichtigen soll [thuerwaldg-2026-amtlich, § 27 Abs. 3 Satz 2 Nr. 13]. Die geltende Förderrichtlinie fördert bodenschonende Holzernte mit Pferd und Seilkran [tmuenf-2025-frl-forst, A 2.4, Anlage 1 S. 31]; ob sie den 40-m-Abstand als Bedingung oder Prämie aufnimmt, wurde nicht geprüft. Keine Rechtsberatung.
 - **Staatswald (DO Waldbau 2015).** Neue Feinerschließung in Arbeitsfeldern von 20 m oder einem Vielfachen; vorhandene und geeignete Linien des Vorbestands möglichst übernehmen; Pflegepfade von 1,0–1,5 m Breite in großen Jungbeständen [thueringenforst-2015-dienstordnung-waldbau, S. 13]. Die Feinerschließung bleibt bei Pflanzung frei [ebenda, S. 11–12]. In den Handlungsanleitungen ist „Feinerschließung vorhanden/regelgerecht“ ein Qualitätsmerkmal, eine unbegründete Neukonzeption ohne Rücksicht auf alte Linien eine Schranke [ebenda, S. 13 und S. 15–21]. Gassen werden beidseitig an den Randbäumen markiert, das Gassenende mit einem T [ebenda, Anlage 1 S. 24]. Gassenbreite, Spurtiefengrenze, Befahrbarkeitsklassen oder Bodenschutz nach Substratgruppen regelt die DO nicht.
+- **Abbruchgrenze 60 cm (Landesforstanstalt).** Nach einer Medieninformation von ThüringenForst werden Harvester und Forwarder bei schwierigen Böden mit Bändern aufgerüstet; sinkt auch die so aufgerüstete Maschine tiefer als 60 cm ein, bricht ThüringenForst die Holzernte ab und wartet auf Frost oder wechselt das Verfahren, etwa zum Seilkran mit bis zu doppelten Erntekosten [thueringenforst-2017-mi-01-wintereinschlag, S. 1]. Das ist eine Pressemitteilung, keine veröffentlichte Dienstanweisung; ob die Grenze verbindlich geregelt ist, bleibt offen (Kennzahl `tw-bef-abbruch-einsinktiefe-th` in `wissen/zahlen/tageswetter-schwellen.json`; siehe auch `arbeitswetter-befahrbarkeit-pflanzwetter.md`).
 - **Nicht gefunden:** Ein öffentliches ThüringenForst-Merkblatt zu Bodenschutz bei der Holzernte, Befahrbarkeitskarten oder Unternehmer-Qualitätsanforderungen mit Spurtiefen. Die Ausschreibungsunterlagen der Landesforstanstalt sind nur über die Vergabestelle erhältlich.
 
 ### Baden-Württemberg (Richtlinie Feinerschließung 2003)
@@ -70,6 +71,7 @@ In Thüringen gibt es keine eigene öffentliche Feinerschließungsrichtlinie. F�
 |---|---|---|---|---|
 | Thüringen, DO Waldbau (Staatswald) | 20 m oder Vielfaches | nicht geregelt (Pflegepfade 1,0–1,5 m) | nicht geregelt | [thueringenforst-2015-dienstordnung-waldbau, S. 13] |
 | Thüringen, Förderauftrag Gesetz | mindestens 40 m (Förderschwerpunkt) | – | – | [thuerwaldg-2026-amtlich, § 27 Abs. 3 Nr. 13] |
+| Thüringen, Landesforstanstalt (Pressemitteilung 2017) | – | – | Abbruch, wenn die Maschine trotz Bändern tiefer als 60 cm einsinkt | [thueringenforst-2017-mi-01-wintereinschlag, S. 1] |
 | Baden-Württemberg 2003 | 20 / 20→40 / 40 m nach Substrat; Hang 40 m | höchstens 4 m | Gleisbildung vermeiden, keine Zentimetergrenze | [forstbw-2003-richtlinie-feinerschliessung, S. 1–2] |
 | Bayern, BaySF | 30 m (Neuanlage) | – | Abbruch bei Gefahr für die Befahrbarkeit (Grundbruch) | [baysf-2016-grundsaetze-boden-wasserschutz, S. 7–8] |
 | NRW, Staatswald 2013 | 40 m, nie unter 20 m | mindestens 4 m | Einstellen bei Gefahr dauerhafter Zerstörung; Radlast < 5 t | [wuh-nrw-2013-bodenschutzrichtlinie, S. 1–2] |
@@ -97,7 +99,7 @@ Alle Werte stehen als Kennzahlen `fer-*` in `wissen/zahlen/feinerschliessung-ric
 
 - **20 m oder 40 m.** Die Landesbetriebe in Sachsen und NRW haben auf 40 m umgestellt, Bayern liegt bei 30 m, Niedersachsen hält 20 m und begründet das mit geringeren Bestandesschäden in strukturreichen Wäldern [nlf-2016-25-jahre-loewe-bilanz, S. 67]. Baden-Württemberg macht den Abstand vom Substrat abhängig und erlaubt 20 m nur, wo der Boden wenig empfindlich ist [forstbw-2003-richtlinie-feinerschliessung, S. 2]. Thüringen liegt im Staatswald formal beim PEFC-Minimum, nennt 40 m aber im Gesetz als Förderziel.
 - **Was zählt als befahrene Fläche?** PEFC misst nur den Abstand genutzter Gassen; FSC rechnet einen Flächenanteil und zählt Rücke- und Maschinenwege mit. Bei gleichem Gassenabstand kann ein Betrieb daher PEFC erfüllen und FSC verfehlen.
-- **Spurtiefe als Grenze.** Zahlengrenzen sind selten und weichen stark ab: 10 cm Warnschwelle und 15 cm Abbruchgrenze in Sachsen, 40 cm im Stadtwald Karlsruhe, in Bayern und NRW nur das Kriterium Grundbruch ohne Zentimeterangabe. Die Niedersachsen-Werte je Risikostufe sind nicht veröffentlicht.
+- **Spurtiefe als Grenze.** Zahlengrenzen sind selten und weichen stark ab: 10 cm Warnschwelle und 15 cm Abbruchgrenze in Sachsen, 40 cm im Stadtwald Karlsruhe, 60 cm Einsinktiefe trotz Bändern bei ThüringenForst (nur aus einer Pressemitteilung), in Bayern und NRW nur das Kriterium Grundbruch ohne Zentimeterangabe. Die Niedersachsen-Werte je Risikostufe sind nicht veröffentlicht.
 
 ## Bedeutung für Waldbesitzer
 
@@ -109,11 +111,11 @@ Im Thüringer Privatwald bindet vor allem PEFC: mindestens 20 m, gemessen von Ga
 - Regelwerke als Schalter: PEFC (≥ 20 m), FSC (≤ 13,5 % inkl. Wege), KWM-Förderung (≥ 30/40 m), Staatswald Thüringen (20 m oder Vielfaches), Vorbilder Sachsen und NRW (40 m).
 - Bodenempfindlichkeit aus dem Substrat nach dem Muster Baden-Württembergs: Tone und Kalklehme unempfindlich (20 m vertretbar), Schlufflehme und Lehme empfindlich (40 m), lehmige Sande teils empfindlich. Tone getrennt als technisch empfindlich führen (Gasse schnell unbefahrbar, Boden erholt sich aber).
 - Mehrkosten bei weiten Abständen im Schwachholz als Zuschlag je Festmeter (Größenordnung 5 €/Fm Preisstand 2002, Seilkran 10–12 €/Fm); im Starkholz kein Zuschlag.
-- Abbruchereignis: bei nasser Witterung auf empfindlichem Substrat Wahrscheinlichkeit für Gleise über 15 cm; dann Arbeitsunterbrechung (Kosten Stillstand) oder Gassenschaden.
+- Abbruchereignis: bei nasser Witterung auf empfindlichem Substrat Wahrscheinlichkeit für Gleise über 15 cm; dann Arbeitsunterbrechung (Kosten Stillstand) oder Gassenschaden. Für den Thüringer Landeswald liegt die belegte Abbruchgrenze viel höher (60 cm Einsinken trotz Bändern); die Spanne 10–60 cm ist als Schalter für strengere oder laxere Betriebsregeln nutzbar.
 
 ## Offene Fragen
 
-- Gibt es bei ThüringenForst eine interne Anweisung zu Holzernte und Bodenschutz (Spurtiefe, Bänder, Befahrbarkeitskarte), etwa in einer Dienstordnung Holzernte oder in den Vergabeunterlagen? Nicht öffentlich gefunden.
+- Gibt es bei ThüringenForst eine interne Anweisung zu Holzernte und Bodenschutz (Spurtiefe, Bänder, Befahrbarkeitskarte), die die 60-cm-Grenze der Pressemitteilung verbindlich macht, etwa in einer Dienstordnung Holzernte oder in den Vergabeunterlagen? Nicht öffentlich gefunden.
 - Spurtiefengrenzen der vier niedersächsischen Risikostufen (Bodenschutzmerkblatt der Landesforsten) und der Wortlaut des sächsischen Erlasses zur 40-m-Umstellung (2021) – beide nicht frei lesbar.
 - Ob die Baden-Württemberger Richtlinie von 2003 noch in dieser Fassung gilt und ob NRW die Richtlinie von 2013 fortgeschrieben hat.
 - Wie viel Zuwachs die Randbäume an der Gasse zurückgewinnen (Randeffekt) – davon hängt ab, ob der geometrische Flächenverlust auch ein gleich großer Ertragsverlust ist. Keine Messung gefunden.

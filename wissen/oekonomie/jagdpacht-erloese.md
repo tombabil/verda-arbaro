@@ -2,9 +2,9 @@
 titel: Jagdpacht und Jagderlaubnis als Einnahme – belegte Ankerwerte
 thema: oekonomie
 status: offen
-stand: 2026-12-21
+stand: 2026-12-22
 geltung: Mecklenburg-Vorpommern (Landeswald, Pachtpreis); Thüringen (Mindestgebot Gera, Pirschbezirksentgelt Landeswald 2013) (Landeswald, Jagdumsatz; Rechtsrahmen); Deutschland (Testbetriebsnetz)
-quellen: [gera-2025-jagdverpachtung, tlt-2017-drs-6-4860-jagd-suedthueringen, landtag-mv-2023-drs-8-1977-jagd-landeswald, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-geschaeftsberichte-2015-2024, thjg-2025, bjagdg-2026, bmleh-2026-tbn-forst-2024, thueringenforst-2026-jagdmoeglichkeiten, hlt-2023-drs-20-10944-jagderlaubnisse-hessenforst]
+quellen: [gera-2025-jagdverpachtung, tlt-2017-drs-6-4860-jagd-suedthueringen, landtag-mv-2023-drs-8-1977-jagd-landeswald, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-geschaeftsberichte-2015-2024, thjg-2025, bjagdg-2026, bmleh-2026-tbn-forst-2024, thueringenforst-2026-jagdmoeglichkeiten, hlt-2023-drs-20-10944-jagderlaubnisse-hessenforst, bmleh-2026-tbn-forst-2024-tabellen, bmel-2023-tbn-ausfuehrungsanweisung]
 ---
 
 # Jagdpacht und Jagderlaubnis als Einnahme
@@ -19,7 +19,7 @@ Einen **amtlich belegten typischen Jagdpachtpreis für Thüringen habe ich nicht
 
 - Das Jagdrecht gehört zum Grundeigentum. Ausgeübt wird es im Eigenjagdbezirk (in Thüringen ab 75 ha) oder im Gemeinschaftsjagdbezirk (ab 250 ha) über die Jagdgenossenschaft [thjg-2025, §§ 8, 10, 11; bjagdg-2026, § 1].
 - Die Pacht soll mindestens neun Jahre laufen. Ein Pächter darf höchstens 1.000 ha pachten [thjg-2025, §§ 14, 16].
-- Im Testbetriebsnetz des Bundes sind Erlöse aus Jagd, Wildbret und Jagdpacht in der Position „andere Erzeugnisse“ zusammengefasst und nicht einzeln ausgewiesen [bmleh-2026-tbn-forst-2024, Erläuterungen, PDF-S. 19].
+- Im Testbetriebsnetz des Bundes sind Erlöse aus Jagd, Wildbret und Jagdpacht in der Position „andere Erzeugnisse“ zusammengefasst und nicht einzeln ausgewiesen [bmleh-2026-tbn-forst-2024, Erläuterungen, PDF-S. 19]. Ergänzung 22.12.2026: Der Tabellenteil weist die Zeile „Jagd, Fischerei“ aber gesondert aus. Sie umfasst Wildbret, verkaufte Abschüsse, empfangenen Wildschadenersatz, Rückersatz für Wildschadenverhütung und Jagdpacht [bmel-2023-tbn-ausfuehrungsanweisung, Abschn. 4, S. 4-2]. 2024 waren das im Privatwald ab 200 ha 19,7 €/ha, nach Größe 12 / 16 / 26 €/ha (200–500 / 500–1.000 / über 1.000 ha), im Körperschaftswald 7,9 und im Staatswald 14,8 €/ha [bmleh-2026-tbn-forst-2024-tabellen, Tab. 1, PDF-S. 2; Tab. 2, PDF-S. 5]. In den Jahren 2020–2023 lag der Privatwald bei 16–18 €/ha (Reihe in `betriebsergebnisse-testbetriebsnetz.md`). Ein reiner Pachtpreis ist das nicht.
 
 ## Zahlen
 
@@ -53,6 +53,7 @@ Einen **amtlich belegten typischen Jagdpachtpreis für Thüringen habe ich nicht
 
 - Jagdpacht als Einnahme mit Platzhalter 25 €/ha·a, Status `schaetzung` und Herkunft MV-Landeswald 2023. Für Thüringen sollte er als unsicher markiert werden. Wer weniger als 75 ha hat, bekommt den Anteil über die Genossenschaft.
 - Den Thüringer Staatswaldwert (rund 9 €/ha einschließlich Wildbret) nicht als Pacht verwenden.
+- Ergänzung 22.12.2026: Als Obergrenze aller Jagderträge eines Eigenjagdbesitzers mit eigener Bewirtschaftung oder Verpachtung taugen die TBN-Werte für Privatwald ab 200 ha (16–20 €/ha·a, `nl-tbn-pw-ertrag-jagd-*`).
 - Für die Simulation (Ergänzung 19.12.2026): Zwei Thüringer Untergrenzen liegen jetzt vor, 10 €/ha·a (Mindestgebot Gera 2026, `rn-kosten-jagdpacht-mindestgebot-gera-2026`) und 6 €/ha·a (Pirschbezirk Landeswald 2013, `rn-kosten-pirschbezirk-entgelt-min-th`). Vorschlag: Pachterlös als Spanne 10–25 €/ha·a, Mittelwert offen; der MV-Wert bleibt Obergrenze. Das ist eine Modellannahme, kein Messwert.
 
 ## Offene Fragen

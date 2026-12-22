@@ -2,9 +2,9 @@
 titel: Was ein Forstbetrieb verdient – Reinerträge im Testbetriebsnetz Forst
 thema: oekonomie
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-22
 geltung: Deutschland, Betriebe ab 200 ha Wald; Forstwirtschaftsjahre 2019–2024
-quellen: [bmleh-2026-tbn-forst-2024, bmleh-2026-holzmarktbericht-2025, bmleh-2026-tbn-forst-2024-tabellen, bmel-2023-tbn-ausfuehrungsanweisung, mueller-2024-testbetriebsnetz-forst]
+quellen: [bmleh-2026-tbn-forst-2024, bmleh-2026-holzmarktbericht-2025, bmleh-2026-tbn-forst-2024-tabellen, bmel-2023-tbn-ausfuehrungsanweisung, mueller-2024-testbetriebsnetz-forst, bmel-2021-tbn-forst-2020-tabellen, bmel-2022-tbn-forst-2021-tabellen, bmel-2024-tbn-forst-2022-tabellen, bmel-2025-tbn-forst-2023-tabellen]
 ---
 
 # Reinerträge im Testbetriebsnetz Forst
@@ -55,8 +55,24 @@ Holzpreisindex 115 (+9 %), Stammholz +10,5 %, davon Fichte +10,8 %, Buche +2,9 %
 
 - Der Holzeinschlag des TBN umfasst Stammholz, sonstiges verwertbares Holz und unverwertbares, im Wald verbleibendes Holz (geschätzt, wenn nicht gebucht); frei Stock verkauftes Holz (Selbstwerbung) und Naturalentnahmen (Eigenverbrauch, Berechtigte, Verluste) sind Teil des Einschlags [bmel-2023-tbn-ausfuehrungsanweisung, Abschn. 3, S. 3-1 bis 3-2]. Stammholz ist alles Langholz einschließlich Langholzabschnitte und Schwellen, ohne Stangen und Industrieholz lang [ebd.]. Die Holzerlöse je m³ gelten ohne Selbstwerbung und Freistockverkauf [ebd., Abschn. 4, S. 4-1].
 - Wie groß der Stockverkauf ist, zeigt nur der Tabellenteil: Privatwaldbetriebe Fichte 14,7 %, Kiefer 45,0 %, Buche/Eiche 22,9 %, gemischt 45,1 %, alle 26,0 % des Einschlags [bmleh-2026-tbn-forst-2024-tabellen, Tab. 4, PDF-S. 8]. Die Gruppe gemischt beruht auf 15 Betrieben [ebd.].
-- Der Stammholzanteil (gemischt 32,9 %) ist auf den ganzen Einschlag bezogen, der Erlös (66,8 €/m³) nur auf das nicht frei Stock verkaufte Holz. Ob Stockverkaufsholz nach Sorten gebucht wird, regelt die Anweisung nicht. Wäre darin kein Stammholz gebucht, hätte das selbst aufgearbeitete Holz der Gruppe gemischt rund 60 % Stammholz (eigene Rechnung: 32,9 ÷ (100 − 45,1)); der wahre Wert liegt zwischen beiden Lesarten. Die Gruppe mit dem niedrigsten Stammholzanteil (15,1 %) erzielte für Fichte ohne Selbstwerbung 87,6 €/m³, was zu so wenig Stammholz nicht passt [bmleh-2026-tbn-forst-2024-tabellen, Tab. 6, PDF-S. 13–14].
+- Der Stammholzanteil (gemischt 32,9 %) ist auf den ganzen Einschlag bezogen, der Erlös (66,8 €/m³) nur auf das nicht frei Stock verkaufte Holz. Eine Sonderregel für die Sortenbuchung des Stockverkaufsholzes enthält die Anweisung nicht; sie teilt aber den ganzen gebuchten Einschlag nach Sorten und nennt als Aufarbeiter den, der das Sortiment verkaufsfähig ausformt [bmel-2023-tbn-ausfuehrungsanweisung, Abschn. 3, S. 3-1 bis 3-2]. Selbstwerberholz zählt danach zu der Sorte, die tatsächlich entsteht, Brennholz also nicht als Stammholz (eigene Auslegung, ergänzt 22.12.2026; Einzelheiten in `selbstwerbung-stockverkauf.md`). Wäre darin kein Stammholz gebucht, hätte das selbst aufgearbeitete Holz der Gruppe gemischt rund 60 % Stammholz (eigene Rechnung: 32,9 ÷ (100 − 45,1)); der wahre Wert liegt zwischen beiden Lesarten. Die Gruppe mit dem niedrigsten Stammholzanteil (15,1 %) erzielte für Fichte ohne Selbstwerbung 87,6 €/m³, was zu so wenig Stammholz nicht passt [bmleh-2026-tbn-forst-2024-tabellen, Tab. 6, PDF-S. 13–14].
 - Erntekosten: Der Tabellenteil weist den Holzernteaufwand ohne Selbstwerbung je m³ (gemischt 26,9, Fichte 20,9, Kiefer 26,4, Buche/Eiche 21,7 €/m³) und den erntekostenfreien Holzerlös des verwertbaren Holzes aus (gemischt 40,8, Fichte 49,2, Kiefer 35,4, Buche/Eiche 53,1 €/m³) [bmleh-2026-tbn-forst-2024-tabellen, Tab. 4, PDF-S. 9]. Holzernte je ha geteilt durch den ganzen Einschlag (gemischt 71 ÷ 4,9 = 14,5 €/m³) unterschätzt die Erntekosten je selbst geerntetem m³ deshalb stark.
+
+### Erträge außer Holz: Jagd, Liegenschaften, Nebenerzeugnisse, Sonstiges (ergänzt 22.12.2026)
+
+Der Produktbereich Holz bucht neben dem Holzertrag eigene Positionen. **Jagd und Fischerei** umfasst Wildbret, verkaufte Abschüsse, empfangenen Wildschadenersatz, Rückersatz für Wildschadenverhütung und Jagdpacht. **Liegenschaften** umfasst Mieten, Pachten und Gestattungen, etwa für Windenergie, Begräbnisstätten, Imkerei oder Kies- und Sandabbau. **Forstliche Nebenerzeugnisse** sind zum Beispiel Schmuckreisig, Weihnachtsbäume, Pflanzen und Schlagabraum. **Sonstige Erträge** sind etwa Zinsen und Erlöse aus verkauften Geräten [bmel-2023-tbn-ausfuehrungsanweisung, Abschn. 4, S. 4-2]. Fördermittel stehen getrennt.
+
+Privatwald ab 200 ha, €/ha Holzboden (Tabelle 1 der Tabellenbände):
+
+| Jahr | Jagd, Fischerei | Liegenschaften | Nebenerzeugnisse | Sonstige | Summe ohne Holz und Förderung (eigene Rechnung) | Fördermittel Produktbereich Holz | Fundstelle |
+|---|---|---|---|---|---|---|---|
+| 2020 | 18 | 12 | 6 | 11 | 47 | 31 | [bmel-2021-tbn-forst-2020-tabellen, Tab. 1, PDF-S. 2] |
+| 2021 | 16 | 11 | 5 | 5 | 37 | 89 | [bmel-2022-tbn-forst-2021-tabellen, Tab. 1, PDF-S. 2] |
+| 2022 | 17 | 16 | 7 | 4 | 44 | 36 | [bmel-2024-tbn-forst-2022-tabellen, Tab. 1, PDF-S. 2] |
+| 2023 | 17 | 36 | 9 | 5 | 67 | 31 | [bmel-2025-tbn-forst-2023-tabellen, Tab. 1, PDF-S. 2; Förderung Tab. 2, PDF-S. 5] |
+| 2024 | 19,7 | 23,5 | 7,3 | 14,3 | 64,8 | 32,2 | [bmleh-2026-tbn-forst-2024-tabellen, Tab. 1, PDF-S. 2] |
+
+Nach Größe 2024 (200–500 / 500–1.000 / über 1.000 ha): Jagd 12 / 16 / 26, Liegenschaften 24 / 6 / 30, Nebenerzeugnisse 0 / 8 / 12, Sonstige 3 / 11 / 23 €/ha [bmleh-2026-tbn-forst-2024-tabellen, Tab. 2, PDF-S. 5]. Größere Betriebe nehmen je ha also mehr außerhalb des Holzverkaufs ein. Zum Vergleich Körperschaftswald 2024: Jagd 7,9, Liegenschaften 7,0, Nebenerzeugnisse 3,0, Sonstige 8,1 €/ha [ebd., Tab. 1, PDF-S. 2]. Die Fördermittel aller Produktbereiche machten im Privatwald 2024 9,3 % des Unternehmensertrags aus, rechnerisch rund 53 €/ha (eigene Rechnung: 370.249 € × 0,093 ÷ 649 ha) [ebd.]. Der Liegenschaftssprung 2023 (36 €/ha) beruht auf der Klasse 500–1.000 ha (86 €/ha) [bmel-2025-tbn-forst-2023-tabellen, Tab. 2, PDF-S. 5] und dürfte von wenigen Betrieben getragen sein.
 
 ## Streitpunkte
 
@@ -72,6 +88,7 @@ Ein Reinertrag von 100–200 € je Hektar und Jahr ist in normalen Jahren für 
 
 - Reinerträge nach Baumart und Jahr (ids `tbn-*` in `wissen/zahlen/oekonomie.json`) eignen sich zur Kalibrierung: Die Simulation sollte für einen gemischten Privatwald in normalen Jahren etwa 50–130 €/ha ohne Förderung ergeben.
 - Förderung als eigener Posten (Differenz RE II − RE I: Privatwald 2024 47 €/ha, Körperschaftswald 98 €/ha; eigene Rechnung; die Differenz enthält neben Zuschüssen auch die unterschiedliche Behandlung der Betreuung, überschätzt die Förderung also eher).
+- Ergänzung 22.12.2026, sonstige Erträge: Für Großbetriebe ab 200 ha Jagd 17 €/ha (16–20), Liegenschaften 16 €/ha (11–36), Nebenerzeugnisse 7 €/ha (5–9), Sonstiges 5 €/ha (4–14), zusammen rund 50 €/ha (37–67) ohne Förderung; Güte hoch für diese Betriebsgröße (`nl-tbn-pw-ertrag-*`). Für den Kleinprivatwald nicht übertragen (siehe `reinertraege-kleinprivatwald.md`).
 - Die TBN-Mittelwerte sind Kalibrierziele mit Unschärfe: Teilnahme 2022 nur 171 Betriebe, nur Mittelwerte veröffentlicht (`tbn-teilnehmer-2012`, `tbn-teilnehmer-2022`) [mueller-2024-testbetriebsnetz-forst, S. 1, 30]. Spielidee: Teilnahme an einem Betriebsvergleich als freiwillige Handlung mit 20–40 Stunden Aufwand im Jahr (`tbn-aufwand-teilnahme-stunden`, Schätzung) und Vergleichszahlen als Gegenwert.
 
 ## Offene Fragen

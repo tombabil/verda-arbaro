@@ -2,9 +2,9 @@
 titel: Traktionshilfswinde – Harvester und Forwarder am Hang
 thema: verfahren
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-22
 geltung: Deutschland, Hangübergangsgelände etwa 30–55 % (Bayern, Baden-Württemberg)
-quellen: [lwf-2019-merkblatt-13-steilhang, lwf-2017-merkblatt-38-feinerschliessung, fva-2025-bewertungsmatrix-holzernte, pefc-2020-d-1002-1-standards]
+quellen: [lwf-2019-merkblatt-13-steilhang, lwf-2017-merkblatt-38-feinerschliessung, fva-2025-bewertungsmatrix-holzernte, pefc-2020-d-1002-1-standards, bml-2024-standardkosten-waldfonds]
 ---
 
 # Traktionshilfswinde
@@ -34,9 +34,11 @@ Eine Traktionshilfswinde ist eine Seilwinde, die synchron zum Fahrantrieb läuft
 | Ankerbaum | etwa 50 cm BHD | ebenda |
 | Kosten motormanuelle Starkholzernte mit traktionswindenunterstütztem Forstspezial- und Tragschlepper, bis 50 % (Sauter et al. 2012) | 26 €/Fm; 2,2 Fm/MAS je Person; Investition 587 Tsd. € | [fva-2025-bewertungsmatrix-holzernte, Zeile 7] |
 | Hangvollernter mit Hangtragschlepper (Schmitt et al. 2008) | 21 €/Fm; 3,7 Fm/MAS je Person | [fva-2025-bewertungsmatrix-holzernte, Zeile 18] |
+| Ergänzung 22.12.2026: Österreich, Förder-Standardkosten Aufarbeitung von Käferbäumen im Seilgelände (Mehrkosten) | 17,50 €/Efm (ab 17.07.2023) | [bml-2024-standardkosten-waldfonds, S. 4 von 12] |
 
 ## Streitpunkte
 
+- Begriff (Ergänzung 22.12.2026): Ein „Gebirgsharvester“ in Thüringer Vergaben und in der Untersuchung aus Baden-Württemberg ist eine Seilkrananlage mit Kranprozessor (siehe `seilkran-steilhang.md`), kein Harvester mit Traktionshilfswinde. Die Kosten beider Verfahren dürfen nicht gleichgesetzt werden.
 - Die Obergrenze wird in zwei Merkblättern derselben Landesanstalt mit 50 % bzw. 55 % angegeben. Die gelesenen Quellen nennen keine Messdaten zu Bodenschäden mit und ohne Winde.
 
 ## Bedeutung für Waldbesitzer
@@ -46,8 +48,9 @@ Am Mittelgebirgshang (wie in Teilen des Thüringer Waldes) erweitert die Winde d
 ## Bedeutung für die Simulation
 
 - Option für Hangneigung 30–50 %: Kosten etwa wie Harvesterverfahren plus Zuschlag (Kennzahlen `ve-thw-*`); bei Nässe nicht einsetzbar.
+- Ergänzung 22.12.2026, Rechenvorschlag: Harvester mit Traktionshilfswinde = Harvesterverfahren in der Ebene plus Hangzuschlag +10 €/Fm (Spanne +6 bis +14; aus `holzerntekosten-heute.md`, Hangvollernter gegen Mittelblock); als Gegenprobe Starkholz mit Windenunterstützung 26 €/Fm (Kostenstand 2012, fortgeschrieben rund 34 €/Fm). Güte niedrig: Eine deutsche Studie mit Zuschlag je Fm für Windenunterstützung wurde weiterhin nicht gefunden. Eine österreichische Zeitstudie zum Forwarder mit Winde ist als Wunschwerk vermerkt.
 
 ## Offene Fragen
 
-- Eigene Kostenstudien zur Traktionshilfswinde (Zuschlag gegenüber Ebene) wurden nicht gefunden.
+- Eigene Kostenstudien zur Traktionshilfswinde (Zuschlag gegenüber Ebene) wurden nicht gefunden (erneut gesucht am 22.12.2026; frei zugänglich nur Förder-Mehrkostensätze aus Österreich).
 - Bodenwirkung mit und ohne Winde nicht quantifiziert.

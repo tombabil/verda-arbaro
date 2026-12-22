@@ -21,7 +21,7 @@ Fachbroschüre der FNR von Waldschutzexperten der Versuchsanstalten (Erstausgabe
 
 - Kap. 1: Im 18. Jahrhundert habe die „Große Wurmtrocknis“ im Harz 30.000 ha entwaldet; 1945–1951 fielen in Mitteleuropa 30 Mio. Fm Käferholz an (ohne Primärbeleg).
 - Abschnitt 2.1: Stammumfassender Befall unterbricht den Stofftransport über die Rinde in die Wurzeln und führt, teils zusammen mit eingetragenen pathogenen Pilzen, zum Absterben.
-- S. 9: Erste Einbohrungen erfolgen bei geringer Dichte meist unterhalb des Kronenansatzes und sind nur mit einem guten Fernglas von geschulten Augen erkennbar; der Befall schreitet nach unten und oben fort.
+- S. 10 (berichtigt 22.12.2026, vorher S. 9): Erste Einbohrungen erfolgen bei geringer Dichte meist unterhalb des Kronenansatzes und sind nur mit einem guten Fernglas von geschulten Augen erkennbar; der Befall schreitet nach unten und oben fort.
 
 ## Grenzen
 

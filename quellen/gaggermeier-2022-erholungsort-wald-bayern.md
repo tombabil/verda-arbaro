@@ -13,7 +13,7 @@ uebernahme: nur-zusammenfassung
 verlaesslichkeit: hoch
 ---
 
-Online-Fassung am 21.12.2026 gelesen (ganzer Artikel); die Heftfassung als PDF war unter den bekannten Adressen nicht mehr abrufbar.
+Online-Fassung am 21.12.2026 gelesen (ganzer Artikel); die Heftfassung als PDF war unter den bekannten Adressen nicht mehr abrufbar. Autorennamen am 22.12.2026 geprüft: Die Seite nennt „Anika Gaggermeier“ und „Helena Eisele“ und zitiert den Originalartikel als „Gaggermeier, A.; Eisele, H. (2022)“, LWF aktuell 134, S. 14–16.
 
 ## Wofür die Quelle taugt
 

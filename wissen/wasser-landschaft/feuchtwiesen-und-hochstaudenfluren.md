@@ -2,7 +2,7 @@
 titel: Feucht- und Nasswiesen, Pfeifengras- und Brenndoldenwiesen, feuchte Hochstaudenfluren und Neophyten an Bächen
 thema: wasser-landschaft
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-22
 geltung: Thüringen (Biotoptypen, Rote Liste, Flächen, Schutz, Förderstand); Bayern und Norddeutschland für Pflege und Sukzession; kontinentale Region Deutschlands für den Erhaltungszustand
 quellen: [tlubn-2021-rote-listen-thueringen, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thuernatg-2019, lfu-lwf-2022-handbuch-lrt-bayern, bfn-2025-ffh-bericht-lrt-kon, hiekel-2004-naturraeume-thueringens, mueller-1992-feuchtgruenlandbrachen, anl-1994-lpk-feuchtwiesen-pflege, anl-1995-lpk-streuwiesen-pflege, bohner-starlinger-2012-nutzungsaufgabe-gruenland, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, tlt-2023-drs-7-7997-kulap-ganzjahresweide, tlt-2024-drs-7-10508-kulap-biotopgruenland, eu-2016-1141-unionsliste, thuerwaldg-2026-amtlich]
 ---
@@ -80,7 +80,7 @@ Thüringen: extensive Feuchtwiesen stark gefährdet mit starker kurzfristiger Ab
 - **Mahd.** Feuchtwiesen meist ein- bis zweimal im Jahr mähen, Mähgut abfahren; Pfeifengras- und Streuwiesen spät im Herbst [anl-1995-lpk-streuwiesen-pflege, S. 181]. Kosten je ha (Preisstand 2010): von Hand etwa 924 €, Balkenmäher etwa 129 €, Schlepper etwa 61–70 € [beiersdorf-ullmann-2011-kostendatei-landschaftspflege]; auf nassen Böden ist meist nur leichte Technik möglich (Spielannahme: Motormäher oder Balkenmäher).
 - **Wiederaufnahme auf Brachen.** Zweimalige Mahd ohne Düngung: in einer Mädesüßbrache stieg die Artenzahl in drei Jahren von 13 auf 31 [mueller-1992-feuchtgruenlandbrachen, S. 237]; Sumpfdotterblumenwiesen sind auch nach zehn Jahren Brache noch regenerierbar [anl-1994-lpk-feuchtwiesen-pflege, S. 139].
 - **Beweidung.** In Thüringen fördert KULAP 2022 eine Ganzjahresweide ab 5 ha; 2023 waren 927 ha mit 357.997 € je Jahr bewilligt, rechnerisch etwa 386 € je ha [tlt-2023-drs-7-7997-kulap-ganzjahresweide, S. 2]. Für KULAP-Biotopgrünland gab es 2023 keine Neuanträge [tlt-2024-drs-7-10508-kulap-biotopgruenland]. Die Fördersätze je ha für Feuchtwiesenmahd stehen in den Richtlinien-Anlagen auf Landesseiten mit Bot-Prüfung und wurden nicht gelesen.
-- **Entbuschen** etwa 595 € je ha (2010) [beiersdorf-ullmann-2011-kostendatei-landschaftspflege]; siehe Verfahren „Waldrand, Lichtung und Waldwiese“.
+- **Entbuschen** lockeren Jungwuchses (bis etwa 2,5 m, 40 % Deckung) etwa 595–800 € je ha, Roden geschlossenen Gebüschs 20.000–31.000 € je ha (2010) [beiersdorf-ullmann-2011-kostendatei-landschaftspflege, S. 168, S. 183–184]; siehe Verfahren „Waldrand, Lichtung und Waldwiese“.
 - **Neophyten** an Bächen: Bekämpfungsmethoden und -kosten wurden in den gelesenen Quellen nicht behandelt (offen).
 - **Gräben schließen** zur Vernässung: Verfahren „Grabenverschluss und Wasserrückhalt im Wald“; Recht im Eintrag „Dezentraler Wasserrückhalt im Wald – Recht und Förderung in Thüringen“.
 

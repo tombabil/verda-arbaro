@@ -2,9 +2,9 @@
 titel: Seilkranbringung im Steilhang
 thema: verfahren
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-22
 geltung: Deutschland, Hang über etwa 50 % Neigung (auf Weichböden auch darunter); Daten Bayern um 2000, Baden-Württemberg bis 2017, Thüringer Staatswald 2023 und 2025
-quellen: [lwf-2002-wissen-36-holzernte-hang, lwf-2019-merkblatt-13-steilhang, lwf-2017-merkblatt-38-feinerschliessung, fva-2025-bewertungsmatrix-holzernte, tmuenf-2025-frl-forst, pefc-2020-d-1002-1-standards, ted-2023-2025-thueringenforst-vergaben]
+quellen: [lwf-2002-wissen-36-holzernte-hang, lwf-2019-merkblatt-13-steilhang, lwf-2017-merkblatt-38-feinerschliessung, fva-2025-bewertungsmatrix-holzernte, tmuenf-2025-frl-forst, pefc-2020-d-1002-1-standards, ted-2023-2025-thueringenforst-vergaben, schweier-2020-seilkran-kostenanalyse, fottner-2016-kleinseilbahn, bml-2024-standardkosten-waldfonds]
 ---
 
 # Seilkranbringung im Steilhang
@@ -46,11 +46,19 @@ Ein Seilkran ist eine vorübergehend aufgebaute Seilbahn: Entlang einer Trasse w
 | Mindestholzanfall bergauf / bergab | 0,35 bzw. 0,5 Fm/lfm; mindestens 80 bzw. 130 Fm je Trasse | [lwf-2002-wissen-36-holzernte-hang, S. 40] |
 | Nachtrag 2026-12-19: Unternehmerpreis Thüringen 2023, Seilkrangelände Thüringer Wald (motormanuell, Seilkran oder Gebirgsharvester, gepoltert am LKW-Weg), 7 Lose, ohne MwSt. | 43,70–52,00 €/Efm, Mittel 45,87 (eigene Division Auftragswert/Menge) | [ted-2023-2025-thueringenforst-vergaben, TED 86329-2023] |
 | Nachtrag 2026-12-19: Unternehmerpreis Thüringen 2025, selbstabstützender Seilkran/Baggerseilkran ohne Ankerbäume, Forstamt Oberhof | 55,05 €/Efm (50,04 einschließlich Optionsmenge) | [ted-2023-2025-thueringenforst-vergaben, TED 481449-2025 Los 3] |
+| Ergänzung 22.12.2026: Gebirgsharvester (Kombiseilgerät mit Kranprozessor, Koller K507), Regie ForstBW 2013–2018, 60 Hiebe, ohne Schadholz, ohne Poltern | 19,40–44,74 €/Fm; Mittel bergauf 32,17, horizontal 33,21 €/Fm | [schweier-2020-seilkran-kostenanalyse, Abschnitt „Verfahrenskosten“] |
+| Leistung im Seilen (Kombiseilgerät) / Vorrückeraupe | 13,3 Fm/MAS / 12,0 Fm/MAS (8,2–18,7) | [schweier-2020-seilkran-kostenanalyse, Abschnitt „Maschinenleistungen“] |
+| Installation je Trasse (Auf-, Ab-, Umbau), Trassen bis 700 m | 8 ± 4 Std.; steigt mit der Zahl der Sattelstützen | [schweier-2020-seilkran-kostenanalyse, Abschnitt „Installationszeiten“] |
+| Kleinseilbahn am Schlepper (bis rund 250 m), Durchforstung, 25 Grad, Fällen bis Polter | 33,60 / 38,90 / 52,40 €/Fm bei 5,0 / 3,5 / 2,0 Fm/h (2016) | [fottner-2016-kleinseilbahn, Tab. 2 S. 53] |
+| Leistung Kleinseilbahn nach Last und Distanz | 2,5 Fm/h bei 0,3 Fm je Fuhre, knapp 6 Fm/h bei 0,8 Fm; etwa 4 Fm/h bei 50 m, 3 Fm/h bei 200 m | [fottner-2016-kleinseilbahn, S. 52] |
+| Österreich, Förder-Standardkosten: Mehrkosten Seilkranbringung Endnutzung; Erstdurchforstung mit / ohne Seilgerät | 19,80 €/Efm; 3.250 / 1.650 €/ha (ab 2021) | [bml-2024-standardkosten-waldfonds, S. 3 von 12] |
 
 ## Streitpunkte
 
 - Trassenabstand: Ein Modellvergleich (Durchforstung, kurze Bergaufrückung) fand 9–27 m am kostengünstigsten [lwf-2002-wissen-36-holzernte-hang, S. 39], das LWF-Merkblatt 2019 nennt 40–80 m [lwf-2019-merkblatt-13-steilhang, S. 5]. Die Angaben beziehen sich auf unterschiedliche Anlagen und Zielsetzungen (Kosten gegenüber Schonung des Bestands).
 - Die Kostenangaben sind alt (Bayern um 2000) oder ohne Herkunftsstudie (FVA 2017, unveröffentlicht).
+- Begriff „Gebirgsharvester“ (Ergänzung 22.12.2026): Gemeint ist hier eine mobile Seilkrananlage mit aufgebautem Kranprozessor (Kombiseilgerät), nicht ein Raupen- oder Radharvester mit Traktionshilfswinde. So verwenden ihn die Thüringer Vergaben („Rückung und Prozessieren mit Gebirgsharvester“) und die Untersuchung aus Baden-Württemberg [schweier-2020-seilkran-kostenanalyse, Abschnitt „Untersuchtes Verfahren“]. Der Harvester mit Winde steht in `traktionshilfswinde.md`.
+- Herkunft des FVA-Werts (Ergänzung 22.12.2026): Die Auswertung der ForstBW-Anlagen 2013–2018 liefert im Mittel 32–33 €/Fm. Vermutlich stammt der FVA-Matrixwert von 32 €/Fm (2017) aus derselben Datengrundlage (eigene Vermutung; die Matrix nennt keine Quelle). Ihr Wert gilt ohne Poltern und ohne Schadholz, die Thüringer Vergabepreise (45,87 bzw. 55,05 €/Efm) gelten gepoltert und für Lose im Staatswald. Auffällig niedriger ist der Thüringer Vergabepreis 2025 für das Verfahren „motormanuell, Rückung und Prozessieren mit Gebirgsharvester“ mit 23,75 und 30,12 €/Efm (`pk-erntekosten-th-gebirgsharvester-2025`); er liegt unter dem fast zehn Jahre älteren Regiewert aus Baden-Württemberg. Ob Losgröße, Rückedistanz, Stückmasse oder Wettbewerb den Unterschied erklären, lässt sich aus den Vergabedaten nicht ablesen.
 
 ## Bedeutung für Waldbesitzer
 
@@ -61,8 +69,9 @@ Im Steilhang ohne Wege ist der Seilkran oft die einzige Option. Er lohnt sich nu
 - Verfahren für Hangneigung > 50 %; Kosten 32 €/Fm nach FVA (bereits als `erntekosten-fva-seilkran` in `oekonomie.json`), ältere bayerische Spannen und Mindestmengen als `ve-seil-*`; bei Holzmengen unter den Mindestmengen je Trasse steigen die Kosten stark (nicht quantifiziert).
 - Boden außerhalb der Trasse unbefahren; Bestandesschäden entlang der Trasse.
 - Nachtrag 2026-12-19, für die Simulation: Für Thüringen gibt es Vergabepreise der Landesforstanstalt (`pk-erntekosten-th-seilkran-gebirgsharvester-2023-mittel`, 45,87 €/Efm, Spanne 43,70–52,00; `pk-erntekosten-th-seilkran-2025`, 55,05 €/Efm). Sie liegen deutlich über dem FVA-Wert und eignen sich für den Thüringer Ausschnitt besser als dieser. Es sind Auftragswerte für Lose von 2.000 bis 6.000 Efm, also keine Kleinmengen.
+- Ergänzung 22.12.2026, Rechenvorschlag: Seilkran bzw. Gebirgsharvester mit motormanueller Fällung im Thüringer Staatswald weiter 46 €/Efm (Spanne 40–55), Güte mittel (Vergabepreise). Für den kostenabhängigen Teil nach Holzmenge je Trasse: Fixkosten der Installation 8 Std. je Trasse (4–12) mal Systemkosten, verteilt auf die Trassenmenge; laufend 32–33 €/Fm bei 13,3 Fm/MAS, Kostenstand rund 2016, fortgeschrieben rund 42 €/Fm (2023; Schätzung über den Kostenindex Harvester im Mittelblock, `nl-seilkran-kombi-*`). Für kleine Mengen im Kleinprivatwald eine Kleinseilbahn am Schlepper mit 34–52 €/Fm (Kostenstand 2016, `nl-kleinseilbahn-gesamtkosten`), stark abhängig von Lastgröße und Distanz; Güte niedrig (eine Fallstudie). Die Stückmasse wirkt über die Leistung: im Seilen steigt sie mit dem BHD, bei der Kleinseilbahn mit der Last je Fuhre (0,3 → 0,8 Fm: 2,5 → 6 Fm/h).
 
 ## Offene Fragen
 
 - Seilkrankosten im Thüringer Privatwald und bei kleinen Mengen wurden nicht gefunden; belegt sind nur Staatswaldvergaben 2023 und 2025.
-- Der Kostenverlauf in Abhängigkeit von der Holzmenge je Trasse ist nur über Mindestmengen beschrieben.
+- Der Kostenverlauf in Abhängigkeit von der Holzmenge je Trasse ist nur über Mindestmengen und die Installationszeit je Trasse (8 ± 4 Std.) beschrieben; eine Kostenfunktion in €/Fm nach Trassenmenge ist frei nicht veröffentlicht.

@@ -2,9 +2,9 @@
 titel: Offenland in und am Waldbesitz – Recht (Biotopschutz, Grünlanderhalt, Wald oder Nichtwald) und Förderung der Pflege in Thüringen
 thema: offenland
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-22
 geltung: Thüringen; Bundesrecht und EU-Recht, soweit es dort gilt
-quellen: [bnatschg-2026, thuernatg-2019, tlt-2018-drs-6-6500-thuernatg, thuerwaldg-2026-amtlich, gapkondg-2026, gapkondv-2026, eugh-2024-c-47-23-maehwiesen, dvs-2023-massnahmensteckbriefe-agrarumwelt, tlt-2023-drs-7-7997-kulap-ganzjahresweide, tlt-2023-drs-7-8933-schafhaltung, tlt-2024-drs-7-10508-kulap-biotopgruenland, tlt-2024-drs-7-10507-natura2000-stationen, add-rlp-2026-merkblatt-oer4, add-rlp-2026-merkblatt-oer5, tmuen-2023-frl-enl, tmuen-2024-lage-der-natur-thueringen, tmuenf-2025-frl-forst]
+quellen: [bnatschg-2026, thuernatg-2019, tlt-2018-drs-6-6500-thuernatg, thuerwaldg-2026-amtlich, gapkondg-2026, gapkondv-2026, eugh-2024-c-47-23-maehwiesen, dvs-2023-massnahmensteckbriefe-agrarumwelt, tlt-2023-drs-7-7997-kulap-ganzjahresweide, tlt-2023-drs-7-8933-schafhaltung, tlt-2024-drs-7-10508-kulap-biotopgruenland, tlt-2024-drs-7-10507-natura2000-stationen, add-rlp-2026-merkblatt-oer4, add-rlp-2026-merkblatt-oer5, tmuen-2023-frl-enl, tmuen-2024-lage-der-natur-thueringen, tmuenf-2025-frl-forst, trostorff-2025-pepl-ngp-thueringer-wald]
 ---
 
 # Offenland: Recht und Förderung
@@ -67,7 +67,7 @@ Belegt aus Landtagsantworten: Die neue Maßnahme Ganzjahresbeweidung (Rinder ode
 
 **Investive Naturschutzmaßnahmen (ENL 2023)**: Ersteinrichtung, Entbuschung, Biotopanlage; 80–100 % der Ausgaben, Mindestvolumen 25.000 € je Vorhaben, gültig bis 2029 [tmuen-2023-frl-enl]. Im Wald werden investive Biotopmaßnahmen über Teil G der forstlichen Förderrichtlinie bis 100 % gefördert; Waldrandgestaltung ist Teil der Kulturbegründung [tmuenf-2025-frl-forst, S. 4, 16–17] (siehe `../verfahren/waldrand-lichtung-waldwiese.md`).
 
-**Träger der Pflege**: Neben Landwirten und Schäfern unterstützen nichtstaatliche Natura-2000-Stationen in gemeinnütziger Trägerschaft die Maßnahmen in den rund 270.000 ha Natura-2000-Gebieten; ihr Personal wird ausschließlich aus Landesmitteln und befristet bezahlt [tlt-2024-drs-7-10507-natura2000-stationen, S. 1, 3–4]. Das Naturschutzgroßprojekt „Bäche, Moore und Bergwiesen im Thüringer Wald“ (Planungsphase 2021–2025, 1,88 Mio. €) umfasst 1.500 ha Bergwiesen [tmuen-2024-lage-der-natur-thueringen, S. 98–100].
+**Träger der Pflege**: Neben Landwirten und Schäfern unterstützen nichtstaatliche Natura-2000-Stationen in gemeinnütziger Trägerschaft die Maßnahmen in den rund 270.000 ha Natura-2000-Gebieten; ihr Personal wird ausschließlich aus Landesmitteln und befristet bezahlt [tlt-2024-drs-7-10507-natura2000-stationen, S. 1, 3–4]. Das Naturschutzgroßprojekt „Bäche, Moore und Bergwiesen im Thüringer Wald“ (Planungsphase 2021–2025, 1,88 Mio. €) umfasst laut Lagebericht 1.500 ha Bergwiesen [tmuen-2024-lage-der-natur-thueringen, S. 100]. Der Pflege- und Entwicklungsplan nennt genauer etwa 952 ha Bergwiesen im Fördergebiet, dazu rund 79 ha Borstgrasrasen, 177 ha Feucht- und Nasswiesen und 237 ha mesophiles Grünland [trostorff-2025-pepl-ngp-thueringer-wald, S. 7]; zusammen rund 1.445 ha Grünland (eigene Summe). Die 1.500 ha des Lageberichts meinen daher vermutlich das gesamte Grünland, nicht nur Bergwiesen (berichtigt 22.12.2026).
 
 ## Zahlen
 

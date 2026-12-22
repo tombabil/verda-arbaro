@@ -51,7 +51,7 @@ Die Spielfolgen sind Gestaltungsvorschläge, keine Tatsachen.
 - **Lager:** Landesforstbetrieb (Forstamtsleitung, Niedersachsen)
 - **Urteil:** stimmt unter Bedingungen
 - **Begründung:**
-  - Der Befallsort stimmt. Stehende Altfichten werden meist unter dem Kronenansatz angeflogen, also in mehr als 15 m Höhe, und der Befall schreitet nach unten fort [john-2016-aid-borkenkaefer-erkennen, S. 10; kautz-2022-fnr-borkenkaefer-nadelbaeume, S. 9; kautz-2024-fernerkundung-buchdrucker, Abschnitt 4].
+  - Der Befallsort stimmt. Stehende Altfichten werden meist unter dem Kronenansatz angeflogen, also in mehr als 15 m Höhe, und der Befall schreitet nach unten fort [john-2016-aid-borkenkaefer-erkennen, S. 10; kautz-2022-fnr-borkenkaefer-nadelbaeume, S. 10; kautz-2024-fernerkundung-buchdrucker, Abschnitt 4].
   - Die Bohrlöcher dort sind tatsächlich nur mit einem guten Fernglas zu sehen [john-2016-aid-borkenkaefer-erkennen, S. 11].
   - Falsch ist das „nur“. Die einzig zuverlässige Frühdiagnose ist die Suche nach braunem Bohrmehl am Stammfuß, in Rindenschuppen und auf der Bodenvegetation; Regen spült es allerdings ab [lwf-2025-merkblatt-14-borkenkaefer, Abschnitt Befallssuche].
   - Harztröpfchen und Spechtabschläge am Kronenansatz sind Hinweise. Die Kronenverfärbung kommt spät [lwf-2025-praxishilfe-borkenkaefer-erkennen, Abschnitte Harzfluss und Krone].

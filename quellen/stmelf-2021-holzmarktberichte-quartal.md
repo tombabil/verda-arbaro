@@ -26,8 +26,11 @@ Seltene frei lesbare Euro-Preisangaben für Fichten- und Kiefernrundholz (frei W
 - **II/2020 (S. 2):** bis Ende April auf Altverträge in der Spitze über 70 € (Fi B/C 2b), ab Mai kaum reguläres Geschäft; Käferabschläge 25–35 €. Kiefernrundholzmarkt „regional zusammengebrochen“, Kiefernabschnitte 50–65 €. Inländische Nadelschnittholzpreise im II. Quartal gefallen (S. 1).
 - **IV/2020 (S. 1–2):** Fichtenabschnitte 2b+ von knapp über 70 € auf über 80 € zum Jahresende; Kiefer um 60 €. Nadelschnittholz-Export nach USA 2020 +42 % (1,63 Mio. m³); Deutschland zweitwichtigster US-Lieferant hinter Kanada (30,8 Mio. m³).
 - **I/2021 (S. 1–2):** Fichtenabschnitte 2b+ von gut 80 € Richtung 90 €; Rundholzpreise folgten den Schnittholzpreisen „keineswegs“ im gleichen Maß. Export Nadelschnittholz in die USA 2020 nach neuen Zahlen fast 2 Mio. m³ (+54 %), Exportpreise ab Säge 400–500 €/m³.
+- **I/2021, Ergänzung (S. 2):** frisches Fichten-Langholz B in Südbayern fast durchgängig über 80 €/Fm; Käferabschläge meist 25–35 €/Fm; Kiefernrundholz im Sog der Fichte leicht belebt, aber bei „unbefriedigenden“ Preisen. Papierholz (IS N) schwer vermarktbar, zu gegenüber dem Vorjahr abgesenkten Preisen; Waldhackschnitzel 65 bis über 90 € je t atro frei Werk (am 22.12.2026 erneut gelesen).
 - **II/2021 (S. 1–2):** Fichtenabschnitte 2b+ 110–115 € zum Quartalsende, Langholz B 2b 105–120 €; Kiefer frei Waldstraße in der Spitze über 85 €. US-Schnittholzpreise im II. Quartal auf Rekord (über 850 €/m³ 2-by-4 frei Große Seen), Ende Juni wieder unter 500 €.
 
 ## Grenzen
 
 Bayernweite Spannen aus Marktbeobachtung, keine amtliche Statistik; Sortimente wechseln zwischen Abschnitten und Langholz. Für die Zeit vor 2019 und nach Mitte 2021 lagen keine Ausgaben vor.
+
+Zusammenführung 22.12.2026: Ein früherer eigener Steckbrief zur Ausgabe I/2021 ist in diesen aufgegangen.
