@@ -1104,3 +1104,13 @@ Ein Eintrag mit Kennwerten je Art und einem Vorschlag für ein Bewegungsmodell, 
 - Fluchtstrecke und Rückkehrzeit Wildschwein nach Drückjagd (wi-flucht-schwarzwild-drueckjagd-*) nur aus einer CC-BY-NC-ND-Quelle als Einzelwerte; frei lizenzierte Zweitquelle suchen.
 - Überholt: Die ältere Aussage „Stückpreise … Kanzeln nicht belegt“ ist durch bw-kanzel-* (Schätzungen) teilweise erledigt; Kirrfutterkosten liegen als re-kirr-futterkosten-jahr-th-max vor.
 - Bekannte Abweichung: Das Streckenmodell der Gesellschaftsjagd liefert für eine Jagd nach Böblinger Muster rund ein Drittel der dokumentierten Strecke je Schütze (0,077 gegen 0,1–0,5 Sauen je Schütze); nicht nachgeregelt, im Prüfbericht des Wildmoduls beschrieben.
+
+
+## Nach den Jagdkosten in Wirtschafts- und Betriebsmodul (22.12.2026)
+
+- Jagdkosten: Aufstellen eines gekauften Drückjagdbocks (Arbeitszeit, Kosten); Arbeitszeit für offenen Sitz, Ansitzleiter und Drückjagdbock-Eigenbau. Gesucht: Zeitbedarf je Stück, Thüringen oder vergleichbar.
+- Gesellschaftsjagd: Kosten für Verpflegung, Organisation und Personal je Jagd jenseits des Hundegelds (nur ein Vergleichswert ja-bj-kosten-je-jagd-offenburg); Wildbretverwertung der Strecke einer Bewegungsjagd.
+- Kanzelpreise: aktuelle Herstellerpreise (bisher Holzkanzel 2011, Stahlunterbau 2004) und Haltbarkeit (bisher nur steuerliche AfA).
+- Kirrung: tatsächlich ausgebrachte Futtermengen je Kirrung und Jahr (bisher nur Obergrenze bei voller Tageshöchstmenge).
+- Niederwild-Treibjagd: Kosten für den Veranstalter; Jagdzeit des Feldhasen als Kalenderkennzahl (Thüringen 1.10.–31.12., thuerjzvo-2019 § 2).
+- Gesellschaftsjagd-Aufwand: klären, ob ja-bj-vorbereitung-jagdleitung (35 h) Standkontrolle und Jagdtag schon enthält (Anmerkung) und das Wildmodul doppelt zählt.
