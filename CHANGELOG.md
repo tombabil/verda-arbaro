@@ -6,6 +6,8 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Module verzahnt: Der Betrieb reicht Klimapfad, Mast, Verjüngungsausfälle, Prädation und Förderprogramm durch, kennt Saat, Rückegassen, Nieder- und Mittelwaldhieb, Teilflächenhiebe, Stockverkauf je Hieb und Offenlandpflege, lässt Offenflächen zu Wald werden und prüft den Plan gegen den Arbeitskalender; Gesamttest über 30 Jahre.
+- Wirtschaftsmodul: Stockpreis als Anteil des Erlöses bei eigener Aufarbeitung (Privatwald), rotwildsicherer Zaun als eigene Kostenstufe.
 - Wissensbasis: Faktencheck der fünften Video-Runde (38 Behauptungen), Einträge zu Selbstwerbung und Stockverkauf sowie zu Wuchsdaten von Bergahorn und Weißtanne, Einzelkorrekturen an Seitenangaben, Artangaben und Kostenwerten.
 - Ereignismodul: Buchdrucker-Phänologie aus Tageswerten, drei wählbare Klimapfade, Nassschnee als zwei Ereignistypen, mittelstarker Sturm, Nonne, Spätfrost-Extremjahr, Auslöseschwellen für Ereignisse aus Tageswerten; Dürrezuschlag der Buche nach Hangposition und Einstrahlung.
 - Kern: Mastjahre, Anwuchsausfall gepflanzter Kulturen, Buchensaat, Rückegassen als Eigenschaft des Bestands, Nieder- und Mittelwaldhieb mit Stockausschlag, Teilflächenhiebe.

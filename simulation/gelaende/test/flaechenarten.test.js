@@ -241,8 +241,8 @@ test('Zeigerarten: Eignung 1/0,5/0 nach Kriterien; fehlende Größen werden geme
   assert.equal(G.zeigerEignung('land-reitgras', 'A2', { brachejahre: 0 }).E, 0);
 });
 
-test('Streitpunkt Gelbbauchunke: strenger Wert als Standard, Verfahrenswert nur als Option', () => {
-  const w = { gewaesserzahl: 10, gewaesser_m2: 5, wasserdauer_wochen: 5 };
+test('Gelbbauchunke: strenger Wert als Standard, unterer Wert der Spanne nur als Option', () => {
+  const w = { gewaesserzahl: 10, gewaesser_m2: 5, wasserdauer_wochen: 7 };
   assert.equal(G.zeigerEignung('gelbbauchunke', 'S1', w).E, 0);
   assert.equal(G.zeigerEignung('gelbbauchunke', 'S1', w, { gelbbauchunkeWasserdauer: 'verfahren' }).E, 1);
   for (const k of ['tuempel-verlandung', 'gelbbauchunke-wasserdauer', 'mahdtermin', 'b-c-grenze', 'zahl-flaechenarten']) assert.ok(G.STREITPUNKTE[k], k);

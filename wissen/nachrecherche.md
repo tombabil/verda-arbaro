@@ -1059,3 +1059,10 @@ Ein Eintrag mit Kennwerten je Art und einem Vorschlag für ein Bewegungsmodell, 
 - **Wuchsdaten Bergahorn und Weißtanne:** Höhe und BHD nach Alter und Kronenradius belegt; frei lizenzierte Kronenansatzfunktion fehlt, Kronenanteil bleibt Spielannahme. Die Annahme „Laubbäume wie Buche“ beim Kronenansatz passt für den Bergahorn vermutlich nicht.
 - **Sonstige Erträge im Kleinprivatwald:** nur bayerischer Ersatzwert (ohne Förderung etwa 5 €/ha); Thüringer Wert fehlt.
 
+## Nach der Verzahnung der Module (22.12.2026)
+
+- **Erledigt:** Die unter „noch zu verzahnen“ genannten Punkte; Stockpreis am Privatwald ausgerichtet (0,6 × Erlös bei eigener Aufarbeitung); rotwildsicherer Zaun mit 19 €/lfm als Schätzung.
+- **Reinertrag des Prüfbetriebs:** Mit dem berichtigten Stockpreis 15,7 €/ha bei 45,1 % Stockverkauf gegen 15,3 €/ha ohne; der Stockverkauf erklärt den Abstand zu den Referenzwerten also nicht. Als Ursache bleiben die fehlenden sonstigen Erträge des Prüfbetriebs; der Abstand ist weiter offen.
+- **Offen:** Spätfrost wirkt auf die Verjüngung nur mit vorgegebenen Schadanteilen (nicht beziffert); Saat hat keine Zeile im Arbeitskalender; Seilkran und Pferd nur als Auskunft, nicht als Rechensatz; Äsungsindex aus dem Offenlandanteil ist Spielannahme.
+- **Gelände:** Der Streitpunkt zur Wasserführung für die Gelbbauchunke ist mit der berichtigten Kennzahl aufgelöst; Prüfung und Erläuterung im Modul angepasst.
+

@@ -894,7 +894,7 @@ export const STREITPUNKTE = Object.freeze({
     quellen: ['wissen/wasser-landschaft/ueberblick-gewaesser-und-feuchtflaechen.md', 'wissen/verfahren/tuempel-anlage-und-pflege.md', 'wissen/nachrecherche.md'],
   },
   'gelbbauchunke-wasserdauer': {
-    text: 'Wasserführung für die Gelbbauchunke: 4–6 Wochen im Verfahrenseintrag, mindestens 8 Wochen nach dem Praxismerkblatt. Der Zeigerarten-Eintrag wählt für das Spiel den strengeren Wert.',
+    text: 'Wasserführung für die Gelbbauchunke: mindestens 8 Wochen nach dem Praxismerkblatt, Spanne 6–8 Wochen; die früher genannten 4–6 Wochen sind die Larvenzeit, nicht die nötige Wasserführung. Standard ist der strengere Wert, der untere Wert der Spanne ist wählbar.',
     kennungen: ['zg-amph-gelbbauchunke-wasserdauer', 'wl-tuempel-gelbbauchunke-wasserdauer'],
     wahl: { option: 'gelbbauchunkeWasserdauer', werte: ['streng', 'verfahren'], standard: 'streng' },
     quellen: ['wissen/arten/zeigerarten-flaechenarten-simulation.md', 'wissen/verfahren/tuempel-anlage-und-pflege.md', 'wissen/nachrecherche.md'],
