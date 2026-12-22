@@ -280,3 +280,12 @@ test('Pflegeverfahren tragen Kosten nur als Kennungen; Entbuschungssatz nur für
   assert.ok(G.PFLEGEVERFAHREN.roden.kosten.includes('olm-roden-gebuesch-geschlossen'));
   for (const v of Object.values(G.PFLEGEVERFAHREN)) for (const k of [...v.kosten, ...(v.foerderung ?? [])]) assert.equal(typeof k, 'string');
 });
+
+// Verzahnung 22.12.2026: jahrNichtwald meldet die tatsächlich ausgeführten Verfahren (Grundlage der Pflegekosten)
+test('jahrNichtwald: durchgefuehrt enthält nur ausgeführte Verfahren', () => {
+  const z = G.neuerZustand('A2', { zufall: () => 0.5 });
+  const r = G.jahrNichtwald(z, { naehrstoff: 'mittel' }, [{ verfahren: 'mahd', anzahl: 2 }]);
+  assert.deepEqual(r.durchgefuehrt, ['mahd']);
+  const leer = G.jahrNichtwald(r.zustand, { naehrstoff: 'mittel' }, []);
+  assert.deepEqual(leer.durchgefuehrt, []);
+});

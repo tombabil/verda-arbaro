@@ -210,5 +210,36 @@
     "regel": "Das Fenster der Borkenkäfer-Kontrolle beginnt am frühesten Schwärmbeginn der Höhenstufe (kal-buchdrucker-schwaermbeginn-*), nicht am Datum der Arbeitszeile.",
     "begruendung": "Die Arbeitszeile kal-arbeit-kaeferkontrolle nennt als Auslöser „ab Schwärmbeginn je Höhenstufe“; ihr Beginn 12.04. ist der früheste Schwärmbeginn im Becken. Ohne Tageswetter ist der früheste Termin die vorsichtige Wahl.",
     "status": "spielannahme"
+  },
+  {
+    "id": "sa-zufall-abgeleitet",
+    "regel": "Der Hauptstrom liefert je Jahr 2 + 2 × (Zahl der Bestände beim Start) Startwerte wie bisher. Mast und Bestände, die erst im Lauf entstehen (Teilflächen, Wiederbewaldung), ziehen aus Strömen, deren Startwert aus einem Startwert des Hauptstroms und einem Schlüssel (Bestand, Zweck, Jahr) abgeleitet wird (FNV-1a über den Schlüssel, mit dem Startwert verknüpft).",
+    "begruendung": "Verzahnung 22.12.2026. Witterung und Großereignisse eines Laufs sollen nicht davon abhängen, ob der Spieler eine Fläche teilt oder eine Brache zu Wald wird; sonst änderte jede Planentscheidung das Wetter aller Folgejahre. Technische Festlegung ohne fachlichen Gehalt.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-mast-zufallsstrom",
+    "regel": "Mit der Betriebseinstellung mast (true oder { regime }) zieht der Betrieb jedes Jahr die Mast der Region aus einem eigenen Strom (Kern zieheMast, sa-mast-markov) und gibt die Mast des Vorjahrs an den Kern weiter (Ansamung im Jahr nach der Mast). Fehlt die Vorjahresmast beim Start, wird sie zuerst gezogen. Ohne Einstellung wie bisher keine Mastregel.",
+    "begruendung": "Verzahnung 22.12.2026. Mast ist regional einheitlich (Kern mast.js), daher einmal je Betrieb und Jahr. Der eigene Strom hält Witterung und Ereignisse gegenüber Läufen ohne Mast unverändert (sa-zufall-abgeleitet).",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-aesungsindex-offenland",
+    "wert": {"grasland": ["gruenland", "magerrasen", "acker-weg-trasse"], "schlagflur": ["gehoelz-saum-brache"]},
+    "regel": "Hat der Betrieb Offenflächen und gibt keinen Äsungsindex vor, ist der Äsungsindex des Reviers das flächengewichtete Mittel aus Wald = 1, Grünland, Magerrasen, Acker und Wegen = Winteräsung Grasland ÷ Waldmittel (vb-ae-winteraesung-grasland ÷ vb-ae-winteraesung-staatswald-mittel = 100 ÷ 52,5), Gehölzen, Säumen und Brachen = Winteräsung Schlagflur ÷ Waldmittel (81 ÷ 52,5), übrigen Offenflächen (Fels, Gewässer, Moor) = 1. Die Reviergröße umfasst dann Wald und Offenland; der Index wird jedes Jahr mit den aktuellen Flächenarten neu berechnet.",
+    "begruendung": "Verzahnung 22.12.2026. Das Wildmodul hat den Äsungsindex als dokumentierten Eingang (1 = landesüblich, skaliert die Kapazität). Die Winteräsungsmengen in kg TS/ha sind Schätzungen eines Gutachtens; ihre Übertragung auf die Kapazität (linear in der Äsungsmenge) ist eine Spielannahme. Die Gruppenzuordnung folgt der Flächenart des Geländemoduls; feuchte und felsige Flächen bleiben neutral, weil keine Äsungsmenge vorliegt.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-spaetfrost-verjuengung",
+    "regel": "Im Spätfrost-Extremjahr des Ereignismoduls fallen in der Verjüngung jedes Bestands die Anteile aus, die als Betriebseinstellung spaetfrost { schadanteilLaub, schadanteilNadel, klassen? } angegeben sind (Kern wendeVerjuengungsausfallAn, Ereignismodul spaetfrost). Ohne Einstellung nur eine Meldung. Weitere Ausfälle (z. B. Mäuse) kommen als Planangabe verjuengungsausfall mit Anteilen je Art.",
+    "begruendung": "Verzahnung 22.12.2026. Schadanteile der Verjüngung je Bestand sind in der Wissensbasis nicht beziffert (offen: Spätfrost-Schadanteile je Bestand; Mäusefraß ohne Mengenregel). Der Betrieb rechnet deshalb nichts aus eigenem Ermessen, sondern nimmt die Anteile von außen.",
+    "status": "spielannahme"
+  },
+  {
+    "id": "sa-teilflaeche-betrieb",
+    "regel": "Eine Planangabe teilflaechen teilt einen Bestand zu Jahresbeginn (Kern teileBestand mit Kreis-, Femel- oder Saumteil). Der Teil wird ein eigener Bestand mit Kontext, Schutz, Ereigniszustand und letztem Eingriff des Ausgangsbestands; ein mitgegebener Eingriff wirkt im Winter desselben Jahres auf den Teil. Die Hiebsfläche wird gegen die FSC-Höchstfläche geprüft (Meldung, kein Abbruch).",
+    "begruendung": "Verzahnung 22.12.2026. Femel-, Loch- und Saumhiebe sind im Kern als Teilung des Bestands angelegt; der Betrieb übernimmt die Bestandsdaten unverändert, damit Ereignisse und Verbiss am Teil wie am Ganzen weiterlaufen.",
+    "status": "spielannahme"
   }
 ]

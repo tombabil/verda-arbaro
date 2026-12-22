@@ -522,7 +522,11 @@ export function pruefePlan(plan = {}, betrieb, o = {}) {
   const J = o.jahr ?? (betrieb && betrieb.jahr != null ? betrieb.jahr + 1 : null);
   const stufeVon = (id) => {
     const B = betrieb && betrieb.bestaende.find((x) => x.id === id);
-    return B ? B.bestand.standort.hoehenstufe : 'planar_kollin';
+    if (B) return B.bestand.standort.hoehenstufe;
+    // Verzahnung 22.12.2026: Offenflächen des Betriebs (Höhenstufe aus ihrem Standort, sonst wie der erste Bestand)
+    const O = betrieb && (betrieb.offenflaechen || []).find((x) => x.id === id);
+    if (O) return O.hoehenstufe ?? (betrieb.bestaende[0] ? betrieb.bestaende[0].bestand.standort.hoehenstufe : 'planar_kollin');
+    return 'planar_kollin';
   };
   const ktx = (id) => ({ ...(o.kontext && o.kontext[id]) });
   const aktionen = [];
@@ -538,6 +542,15 @@ export function pruefePlan(plan = {}, betrieb, o = {}) {
   for (const p of plan.pflanzungen || []) {
     const arbeit = p.wurzel && p.wurzel !== 'wurzelnackt' ? 'pflanzung_container' : 'pflanzung_wurzelnackt';
     aktionen.push({ phase: 'fruehjahr', bestand: p.bestand, arbeit, kontext: { ...ktx(p.bestand), baumart: p.baumart }, was: `Pflanzung ${p.baumart}` });
+  }
+  // Verzahnung 22.12.2026: Rückegassen anlegen ist eine Holzernte im Winter; Pflege von Offenflächen nach Verfahren
+  for (const g of plan.rueckegassen || []) {
+    aktionen.push({ phase: 'winter', bestand: g.bestand, arbeit: g.verfahren === 'harvester' ? 'holzernte_harvester' : 'holzernte_motormanuell', kontext: ktx(g.bestand), was: 'Rückegassen anlegen' });
+  }
+  const OFFENLAND_ARBEIT = { mahd: ['mahd_waldwiese', 'sommer'], roehrichtschnitt: ['roehricht_schneiden', 'winter'], tuempelpflege: ['tuempelpflege', 'herbst'], stockhieb: ['hecke_auf_stock', 'winter'] };
+  for (const m of plan.offenland || []) {
+    const a = OFFENLAND_ARBEIT[m.verfahren];
+    if (a) aktionen.push({ phase: (m.monat && phaseAm({ monat: m.monat, tag: 15 })) || a[1], bestand: m.flaeche, arbeit: a[0], kontext: ktx(m.flaeche), was: `Offenfläche ${m.flaeche}: ${m.verfahren}` });
   }
   for (const z of plan.zaun || []) aktionen.push({ phase: 'fruehjahr', bestand: z.bestand, arbeit: 'zaunbau', kontext: ktx(z.bestand), was: 'Zaunbau' });
   for (const z of plan.zaunAbbau || []) aktionen.push({ phase: 'fruehjahr', bestand: z.bestand, arbeit: 'zaunabbau', kontext: ktx(z.bestand), was: 'Zaunabbau' });

@@ -172,7 +172,7 @@ die Umrechnung auf 2023 gibt es im Modul nicht.
 | Zaun, Zaunabbau | 2020 (netto) | nicht umgerechnet; Spanne 2016 bis 2022 (brutto) | `vb-sm-zaun-*`, `sa-zaun-kosten` |
 | Einzelschutz (Wuchshülle mit Auf- und Abbau) | 2016 (brutto; Holzhülle 2021 netto) | nicht umgerechnet | `vb-sm-huelle-*`, `vb-sm-wuchshuelle-preis-holz-2021`, `sa-einzelschutz-kosten` |
 | Hordengatter | 2021 (Schätzung) | nicht umgerechnet | `vb-sm-hordengatter-*`, `sa-hordengatter-kosten` |
-| Stockpreis | 2024 (TBN) | nicht umgerechnet | `wm-tbn-pw-gemischt-erloes-selbstwerber-2024`, `sa-stockverkauf` |
+| Stockpreis | 2024 (TBN) | Verhältnis zum Erlös bei eigener Aufarbeitung (dessen Preisstand) | `nl-tbn-pw-stockpreis-verhaeltnis-2024`, `nl-tbn-pw-erloes-selbstwerber-2024`, `sa-stockverkauf` |
 | Kulturpflege; Jungbestandspflege | 2025; Zeitbedarf 2015 × Eigenlohn 2024 | nicht umgerechnet | `pk-kulturpflege-th-unternehmer-2025`, `ve-jp-zeitbedarf`, `kpw-by-eigenlohn-satz` |
 | Wege: Unterhalt, Instandsetzung, Neubau | 2022, 2021, 2013 | nicht umgerechnet | `ve-weg-pflege-regelmaessig`, `th-wege-instandsetzung-2021`, `th-wegeneubau-staatswald-2013` |
 | Fixkosten: Grundsteuer, SVLFG | 2025 (Rechtsstand) | Satz des Jahres | `rn-kosten-grundsteuer-*`, `alltag-svlfg-*` |
@@ -190,6 +190,8 @@ die Umrechnung auf 2023 gibt es im Modul nicht.
 | saat | kg × Saatgutpreis + ha × Pauschale | `pk-saatgut-th-*`, `foerderung-th-saat`, `sa-pauschale-als-kosten` |
 | bodenvorbereitung | ha × Pauschale | `foerderung-th-bodenvorbereitung`, `sa-pauschale-als-kosten` |
 | zaun | lfm × (Bau 7 + Rückbau 3 €/lfm) = 10 €/lfm, Spanne 5–14,50 €/lfm; mit `abbauSpaeter: true` nur Bau (7 €/lfm); Länge `lfm` oder 4·√Fläche (Stand 7; bis Stand 6 ha × 4 080 €) | `vb-sm-zaun-graf`, `vb-sm-zaun-rueckbau-graf`, `vb-sm-zaun-scherenzaun-gesamt-by`, `vb-sm-zaun-kosten-gesamt-lwf`, `sa-zaun-kosten`, `sa-zaun-quadratische-flaeche` |
+| zaun mit `rotwild: true` | rotwildsicher: 10 €/lfm × 1,9 = 19 €/lfm, Spanne 14–25 €/lfm (Schätzung, Verzahnung 22.12.2026) | wie zaun, dazu `nl-zaun-rot-zu-reh-faktor` |
+| offenlandpflege | Fläche × Kostensatz der Kennung (EUR/ha × Anzahl, EUR/(ha·a), EUR/m² × 10 000); andere Einheiten werden abgelehnt (Verzahnung 22.12.2026) | Kennung des Pflegeverfahrens (`olg-*`, `olm-*`, `ols-*`, `wl-*`, `gw-*` …), `sa-offenlandpflege-kosten` |
 | zaunabbau | lfm × 3 € (Spanne 2,50–3 €) | `vb-sm-zaun-rueckbau-graf`, `vb-sm-zaun-kosten-abbau-lwf` |
 | hordengatter | lfm × 15 € (Schätzung; Spanne ab 5,35 €) | `vb-sm-hordengatter-fva`, `vb-sm-hordengatter-kosten`, `sa-hordengatter-kosten` |
 | einzelschutz | Stück × (Material + Aufbau 1,62 + Abbau 1,78 €): Kunststoffhülle mit Stab 3,29 € → 6,69 €, `material: 'holz'` 3,50 € → 6,90 €; `abbau: false` ohne Abbau; Spanne 4,00–12,50 € (Stand 7; bis Stand 6 2,77 € ohne Abbau). Im Jahresabschluss gilt bei Förderantrag ohne Materialangabe die Holzhülle | `vb-sm-huelle-*`, `vb-sm-wuchshuelle-preis-holz-2021`, `vb-sm-wuchshilfe-kosten-gesamt-lwf`, `sa-einzelschutz-kosten` |
@@ -234,8 +236,10 @@ Antrags- und Nachweisfristen (`kal-frist-*`) als Auskunft; 2026 sind die Stichta
 
 **Stockverkauf** (Stand 7). `hiebAuswerten(zahlen, { …, absatz: 'stockverkauf', stockpreis? })`: Der Käufer fällt,
 arbeitet auf und rückt; der Betrieb hat keine Erntekosten. Erlös = verkaufte Menge (dieselbe Sortierung wie bei eigener
-Aufarbeitung) × Stockpreis × Preisfaktor. Stockpreis von außen oder der TBN-Erlös für Selbstwerberholz 47,90 €/m³
-(`wm-tbn-pw-gemischt-erloes-selbstwerber-2024`), für alle Sortimente gleich (`sa-stockverkauf`). Marktzustand wird nicht
+Aufarbeitung) × Stockpreis × Preisfaktor, wenn ein Stockpreis von außen kommt. Sonst (seit der Verzahnung
+22.12.2026) Erlös desselben Postens bei eigener Aufarbeitung × 0,6 (`nl-tbn-pw-stockpreis-verhaeltnis-2024`:
+Privatwald 2024 40,7 €/m³ Selbstwerberholz gegen 68,3 €/m³ aufgearbeitet, Spanne 0,49–0,68; Schätzung aus belegten
+Werten). Bis dahin einheitlich 47,90 €/m³ (`wm-tbn-pw-gemischt-erloes-selbstwerber-2024`). Marktzustand wird nicht
 angewandt, Kostenbeitrag nur mit `provisionProzent`. Das Ergebnis enthält `stockverkauf.vergleichAufgearbeitet`
 (Erlös, Erntekosten und erntekostenfreien Erlös bei eigener Aufarbeitung) und Hinweise für Spielende: Selbstwerber sind
 nicht gesetzlich unfallversichert, Haftung nach Mustererklärung der SVLFG (`svlfg-2026-merkblatt-selbstwerber`),
@@ -339,7 +343,11 @@ vereinfachter Abtriebswert.
 - Stockverkauf: ein bundesweiter Mittelpreis für alle Sortimente (TBN 2024, 15 Betriebe); Thüringer Stockpreise und
   Preise nach Sortiment sind nicht belegt. Wie viel Holz ein Selbstwerber tatsächlich nutzt und ob er Schäden am
   Bestand verursacht, ist nicht modelliert.
-- Schutzkosten: netto und brutto gemischt (Quellen ohne einheitliche Steuerangabe); Rotwildzaun mit dem Satz des
-  Rehwildzauns (kein deutscher Kostenwert belegt); Zaununterhalt über die Standdauer nur in der Spanne (LWF).
+- Schutzkosten: netto und brutto gemischt (Quellen ohne einheitliche Steuerangabe); rotwildsicherer Zaun
+  (Option `rotwild`) als Rehwildsatz × Kostenverhältnis 1,9 (Schätzung aus Förder- und Kostensätzen, darunter die
+  Thüringer Pauschalen, die ausdrücklich auch für Rotwild gelten, und ForstBW); Zaununterhalt über die Standdauer nur in der Spanne (LWF).
+- Seilkran (Schweier 2020: 32,17 bzw. 33,21 €/Fm, ohne Preisstand) und Pferd 2025 (39,5 €/Efm, eigene Fortschreibung)
+  nur als Auskunft (`erntekostenAuskunft`); gerechnet wird weiter mit dem Thüringer Unternehmerpreis 2023 und
+  `sa-pferd-kostenstand`. Saat ohne Saatgutpreis bucht nur die Förderpauschale (`sa-saatgut-ohne-preis`).
 - Vermögen ohne Alterswertfaktoren; junge Bestände sind deutlich unterbewertet.
 - Steuern nur als Hinweistext.

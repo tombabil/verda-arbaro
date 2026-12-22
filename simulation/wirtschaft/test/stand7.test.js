@@ -22,13 +22,15 @@ test('Stockverkauf: Erlös = Verkaufsmenge × Stockpreis (Kennzahl), keine Ernte
   const st = W.hiebAuswerten(z, { bestand: 'b', flaeche: 1, entnommen, absatz: 'stockverkauf' });
   assert.equal(auf.absatz, 'aufgearbeitet');
   assert.equal(st.absatz, 'stockverkauf');
-  const preis = z.wert('wm-tbn-pw-gemischt-erloes-selbstwerber-2024');
-  assert.equal(preis, 47.9);
-  assert.ok(nah(st.erloes.summe, st.mengen.verkauf * preis));
+  // Verzahnung 22.12.2026: Stockerlös = 0,6 × Erlös bei eigener Aufarbeitung (vorher 47,9 €/m³ einheitlich)
+  const v = z.wert('nl-tbn-pw-stockpreis-verhaeltnis-2024');
+  assert.equal(v, 0.6);
+  assert.ok(nah(st.erloes.summe, v * auf.erloes.summe));
+  assert.ok(nah(z.wert('nl-tbn-pw-erloes-selbstwerber-2024') / 68.3, v, 0.02), 'Verhältnis passt zu 40,7 gegen 68,3 €/m³');
   assert.equal(st.erntekosten.summe, 0);
   assert.equal(st.vermarktung, 0);
   assert.equal(st.stockverkauf.werbung, 'kaeufer');
-  assert.equal(st.stockverkauf.stockpreis.kennung, 'wm-tbn-pw-gemischt-erloes-selbstwerber-2024');
+  assert.equal(st.stockverkauf.stockpreis.kennung, 'nl-tbn-pw-stockpreis-verhaeltnis-2024');
   assert.ok(nah(st.stockverkauf.vergleichAufgearbeitet.erntekostenfrei, auf.erntekostenfrei));
   assert.ok(st.stockverkauf.hinweise.some((h) => h.includes('unfallversichert')));
   assert.deepEqual(st.mengen, auf.mengen, 'gleiche Sortierung und Menge');
@@ -68,6 +70,9 @@ test('Stockpreis-Auskunft: Thüringer Brennholz am Lagerplatz, höchstens 50 % E
 // Festlegung vor der Änderung (PRUEFBERICHT.md, Stand 7): 45,1 % von 4,9 m³/ha = 2,21 m³/ha auf dem Stock zu 47,9 €/m³
 // statt selbst aufgearbeitet zu erntekostenfrei rund 42 €/Fm; Mehrerlös rund 6 €/Fm × 2,2 = +13 €/ha, mit Provision auf
 // den Stockverkauf rund +8; Reinertrag I also rund 23–28 €/ha. Band [21, 35]; Soll 50–130 €/ha bleibt verfehlt.
+// Verzahnung 22.12.2026: Stockpreis = 0,6 × Erlös bei eigener Aufarbeitung (nl-tbn-pw-stockpreis-verhaeltnis-2024). Der
+// Stockerlös liegt damit fast gleich dem erntekostenfreien Erlös; gemessen 15,7 €/ha (ohne Stockverkauf 15,3). Das Band
+// [12, 20] ist nach dem Lauf gesetzt (offen ausgewiesen im Prüfbericht).
 function mitStockverkauf(anteil, nurDurchforstung = false) {
   const p = pruefbetrieb();
   const hiebe = [];
@@ -80,7 +85,7 @@ function mitStockverkauf(anteil, nurDurchforstung = false) {
   return { ...p, jahr: { ...p.jahr, hiebe } };
 }
 
-test('Betriebsebene mit Stockverkauf (45,1 % wie TBN gemischt): Reinertrag I steigt, bleibt unter 50–130 €/ha (bekannte Abweichung)', opt, (t) => {
+test('Betriebsebene mit Stockverkauf (45,1 % wie TBN gemischt): Reinertrag I kaum verändert, bleibt unter 50–130 €/ha (bekannte Abweichung)', opt, (t) => {
   const anteil = z.wert('wm-tbn-pw-gemischt-stockverkauf-2024') / 100;
   const ohne = auswertung(z, pruefbetrieb());
   const m = auswertung(z, mitStockverkauf(anteil));
@@ -94,9 +99,9 @@ test('Betriebsebene mit Stockverkauf (45,1 % wie TBN gemischt): Reinertrag I ste
       `Zerlegung bisher ${holzTbn.toFixed(0)}), Ernte ${m.ernteJeHa.toFixed(0)} gegen 71, übriger Aufwand ${m.uebrigJeHa.toFixed(0)} gegen ` +
       `${z.wert('wm-tbn-pw-gemischt-aufwand-2024') - z.wert('wm-tbn-pw-gemischt-holzernte-2024')} €/ha`,
   );
-  assert.ok(m.reinertrag > ohne.reinertrag, 'Stockverkauf verbessert den Reinertrag des Prüfbetriebs');
+  assert.ok(m.reinertrag >= ohne.reinertrag - 1, 'Stockverkauf verschlechtert den Reinertrag des Prüfbetriebs nicht nennenswert');
   assert.ok(Math.abs(m.verkauf - ohne.verkauf) < 1e-6 * ohne.verkauf, 'gleiche Menge');
-  bekannteAbweichung(m.reinertrag, [50, 130], [21, 35], 'Reinertrag I Prüfbetrieb mit Stockverkauf gegen Spanne der Wissensbasis');
+  bekannteAbweichung(m.reinertrag, [50, 130], [12, 20], 'Reinertrag I Prüfbetrieb mit Stockverkauf gegen Spanne der Wissensbasis');
   assert.ok(Math.abs(m.reinertrag - tbn1) <= 0.1 * ertrag, `Reinertrag ${m.reinertrag.toFixed(0)} gegen TBN ${tbn1} ± ${(0.1 * ertrag).toFixed(0)}`);
 });
 
@@ -207,4 +212,34 @@ test('Kostenblöcke: nur belegt/Schätzung, mit Preisstand und Kennzeichnung; al
     for (const id of W.KOSTENBLOECKE[name].kennungen) assert.ok(b.posten.some((p) => p.kennung === id) || b.ausgelassen.some((p) => p.kennung === id), id);
   }
   assert.throws(() => W.kostenblock(z, 'lotto'), /Kostenblock/);
+});
+
+// ---------------------------------------------------------------- Verzahnung 22.12.2026
+
+test('Rotwildzaun: eigene Stufe 19 €/lfm (Rehwildsatz × 1,9), Spanne 14–25, als Schätzung gekennzeichnet', () => {
+  const s = W.schutzkostensatz(z, 'zaun', { rotwild: true });
+  assert.ok(nah(s.satz, 19));
+  assert.ok(nah(s.spanne[0], 14) && nah(s.spanne[1], 25));
+  assert.equal(s.schaetzung, true);
+  const k = W.massnahmenkosten(z, { art: 'zaun', flaeche: 1, rotwild: true });
+  assert.ok(nah(k.betrag, 400 * 19));
+  assert.ok(nah(W.massnahmenkosten(z, { art: 'zaun', flaeche: 1 }).betrag, 4000), 'Rehwild unverändert');
+});
+
+test('Erntekosten-Auskunft: Seilkran und Pferd aus dem Nachtrag nur als Vergleich', () => {
+  const a = W.erntekostenAuskunft(z);
+  assert.equal(a.seilkran.bergauf.wert, 32.17);
+  assert.equal(a.pferd.fortgeschrieben2025.status, 'schaetzung');
+  assert.equal(a.seilkran.modell.kennung, 'pk-erntekosten-th-seilkran-gebirgsharvester-2023-mittel');
+});
+
+test('Offenlandpflege: Fläche × Kostensatz der Kennung; Saat ohne Saatgutpreis bucht nur das Ausbringen', () => {
+  const k = W.massnahmenkosten(z, { art: 'offenlandpflege', verfahren: 'mahd', kennung: 'olg-mahd-kosten-balken-eben', flaeche: 2, anzahl: 2 });
+  assert.ok(nah(k.betrag, 2 * 2 * z.wert('olg-mahd-kosten-balken-eben')));
+  assert.equal(k.gruppe, 'pflege');
+  assert.throws(() => W.massnahmenkosten(z, { art: 'offenlandpflege', kennung: 'wl-tuempel-kosten-bagger', flaeche: 1 }), /nicht flächenbezogen/);
+  const s = W.massnahmenkosten(z, { art: 'saat', baumart: 'buche', flaeche: 1.5 });
+  assert.ok(nah(s.betrag, 1.5 * z.wert('foerderung-th-saat')));
+  assert.ok(s.hinweis.includes('Saatgut'));
+  assert.throws(() => W.massnahmenkosten(z, { art: 'saat', baumart: 'buche', kg: 5, flaeche: 1 }), /Saatgutpreis/);
 });

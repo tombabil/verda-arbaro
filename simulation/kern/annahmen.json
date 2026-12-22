@@ -85,7 +85,7 @@
  },
  {
   "id": "sa-ausschlag-je-stock",
-  "wert": { "pflanzen_je_stock": 1, "hoehenklasse": 2 },
+  "wert": {"pflanzen_je_stock": 1, "hoehenklasse": 2},
   "regel": "Jeder Stock eines ausschlagfähigen, beim Nieder- oder Mittelwaldhieb entnommenen Baums bringt pflanzen_je_stock × Ausschlagfähigkeit Pflanzen in die Höhenklasse mit diesem Index (2 = 1,3–3 m) der Verjüngungsschicht. Von dort wachsen sie mit den Funktionen der Schicht weiter (Licht, Wild).",
   "begruendung": "Zahl und Wuchs der Ausschläge sind in der Wissensbasis nicht beziffert. Gezählt wird ein führender Ausschlag je Stock, weil die übrigen Lohden in der Konkurrenz ausscheiden; dass Ausschläge aus dem vorhandenen Wurzelwerk im ersten Jahr deutlich höher sind als Sämlinge, legt die mittlere Klasse nahe. Beides ist gesetzt.",
   "status": "spielannahme"
@@ -101,6 +101,12 @@
   "wert": 500,
   "regel": "teileBestand: Ein Teilbestand (Femel, Loch, Saum) übernimmt die Bäume, deren Stammfuß in der Teilfläche liegt, und je ha dieselbe Verjüngung, dasselbe Totholz und dieselbe Nutzungsgeschichte wie der Ausgangsbestand. Die Fläche der Teilfläche wird auf einem Raster mit so vielen Zellen je Seite (wert) ausgezählt.",
   "begruendung": "Der Kern ist abstandsunabhängig; Femel-, Loch- und Saumhiebe lassen sich nur als eigene Bestände abbilden. Verjüngung und Totholz sind im Kern nicht verortet und werden deshalb als gleichmäßig verteilt angenommen.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-sukzession-bestand",
+  "regel": "Eine Offenfläche, die im Geländemodul den Vorwald (C8) oder die Stufe Wald erreicht (Ereignis wiederbewaldung), wird ein Kern-Bestand ohne Derbholzbäume; seine Verjüngungsschicht steht im Gleichgewicht unter vollem Licht (verjuengungInsGleichgewicht) mit der kalibrierten Ansamung und der Artenmischung des Standorts (ansamungHintergrund). Die Gehölzdeckung der Offenfläche wird mitgeführt, aber nicht in Pflanzenzahlen umgerechnet.",
+  "begruendung": "Das Geländemodul liefert nur Deckungsprozente und Stufen (flaechenarten.js, sa-ofl-deckungsstufen); eine Umrechnung von Deckung in Pflanzen je ha oder eine Pionierarten-Ansamung auf Freiflächen ist in der Wissensbasis nicht beziffert (nachrecherche: Offenland, Sukzession). Die Gleichgewichtsschicht ist der einzige Zustand, den der Kern ohne zusätzliche Zahl erzeugen kann; ein Vorwald ohne Derbholz entspricht ihr am ehesten. Pionierarten lassen sich über ansamungHintergrund des Standorts vorgeben.",
   "status": "spielannahme"
  }
 ]

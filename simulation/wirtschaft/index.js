@@ -15,7 +15,7 @@ export { preis, erloese, kalibrierfaktorThueringen, PREISJAHR, marktfaktor, prei
 export {
   erntekosten, erntekostensatz, harvesterkosten, harvesterPreisanpassung, lohnkostenJeMas, fvaKostenstand, fvaSatz, fvaSatzSpanne, KOSTENSTAND, KOSTENINDEX, erntezuschlaege, rueckeanteil, rueckeMehrkostenJe100m, waehleVerfahren, pruefeVerfahren, vermarktungskosten,
   massnahmenkosten, zaunlaenge, schutzkostensatz, weglaenge, grundsteuer, berufsgenossenschaft, betreuung, fixkosten,
-  steuerhinweis, VERFAHREN,
+  steuerhinweis, VERFAHREN, erntekostenAuskunft,
 } from './kosten.js';
 export { REGELN, PROGRAMME, regel, pruefeBedingungen, foerderbetrag, bagatellgrenze, antrag, foerderfristen } from './foerderung.js';
 export { sortiereBaeume, buendle, hiebAuswerten, jahresabschluss, vermoegen, AUSGABEGRUPPEN, EINNAHMEGRUPPEN, ABSATZWEGE, STOCKVERKAUF_HINWEISE } from './betrieb.js';

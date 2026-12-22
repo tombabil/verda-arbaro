@@ -89,7 +89,7 @@ Nur in den Prüfungen genutzt (Vergleichswerte, keine Rechengrößen): `wm-sorte
 | Bagatellgrenzen KWM/Waldumwelt | nicht hinterlegt | – |
 | Landesprogramm Extremwetter: Besitzgrenze, Laufzeit, Fichtenhöchstanteil, Einzelschutz ab 1,80 m | nur Eintragstext | `sa-foerderung-programmstand-2026` |
 | Stockpreis Thüringen, nach Sortiment und Baumart | TBN-Mittel Selbstwerberholz 2024, einheitlich | `sa-stockverkauf` |
-| Zaunkosten Thüringen, Rotwildzaun, Kostenstand heute | Graf 2020 (netto), Spanne bis LWF 2022 | `sa-zaun-kosten` |
+| Zaunkosten Thüringen, Kostenstand heute (Rotwildzaun seit 22.12.2026 als Schätzung über `nl-zaun-rot-zu-reh-faktor`) | Graf 2020 (netto), Spanne bis LWF 2022 | `sa-zaun-kosten` |
 | Einzelschutz mit Auf- und Abbau, heutiger Preisstand | Helfenstein 2016 (brutto) | `sa-einzelschutz-kosten` |
 | Hordengatter | FVA 2021 (Schätzung) | `sa-hordengatter-kosten` |
 | Waldbewertung junger Bestände (Alterswertfaktoren) | Abtriebswert | `sa-abtriebswert-vereinfacht` |

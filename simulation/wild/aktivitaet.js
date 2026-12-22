@@ -62,6 +62,8 @@ export const AKTIVITAET_PARAMETER = Object.freeze({
     mondIndexMax: kenneintrag('sa-akt-sw-mond-minderung').indexMax,
   },
   muffel: { aktiverTagesanteil: kenneintrag('rn-muffel-aktiv-anteil').spanne },
+  // Verzahnung 22.12.2026: Wolf (Prozent → Anteil); Kennzahl aus klanglandschaft.json, über parameter.js geladen
+  wolf: { aktiverTagesanteil: kennwert('kl-laut-wolf-aktivitaet-anteil') / 100 },
   wetter: {
     jahreszeiten: kenneintrag('sa-akt-wetter-jahreszeiten').wert,
     temperatur: {
@@ -308,6 +310,12 @@ export function aktTagesanteile(art) {
   }
   if (art === 'reh') {
     return { daemmerungsanteil: faktor('daemmerungsanteil', A.reh.daemmerungsanteil, ['wi-aktivitaet-reh-daemmerungsanteil']) };
+  }
+  if (art === 'wolf') {
+    return {
+      aktiverTagesanteil: faktor('aktiverTagesanteil', A.wolf.aktiverTagesanteil, ['kl-laut-wolf-aktivitaet-anteil'],
+        'Frei lebende Wölfe in Białowieża (Polen), Gipfel in der Morgen- und Abenddämmerung; für Thüringen nicht gemessen.'),
+    };
   }
   return {};
 }

@@ -31,6 +31,16 @@ import wildJagd from '../../wissen/zahlen/wild-jagd.json' with { type: 'json' };
 import wildartenThueringen from '../../wissen/zahlen/wildarten-thueringen.json' with { type: 'json' };
 import weidehaltung from '../../wissen/zahlen/weidehaltung-pflichten-kosten.json' with { type: 'json' };
 import nebennutzungen from '../../wissen/zahlen/nebennutzungen.json' with { type: 'json' };
+// Verzahnung 22.12.2026: Kosten der Offenlandpflege (Kennungen aus PFLEGEVERFAHREN des Geländemoduls)
+import offenland from '../../wissen/zahlen/offenland.json' with { type: 'json' };
+import offenlandGruenland from '../../wissen/zahlen/offenland-gruenland.json' with { type: 'json' };
+import offenlandMagerrasen from '../../wissen/zahlen/offenland-magerrasen.json' with { type: 'json' };
+import offenlandGehoelze from '../../wissen/zahlen/offenland-gehoelze-saeume.json' with { type: 'json' };
+import offenlandFels from '../../wissen/zahlen/offenland-fels.json' with { type: 'json' };
+import wasserLandschaft from '../../wissen/zahlen/wasser-landschaft.json' with { type: 'json' };
+import gewaesserStill from '../../wissen/zahlen/gewaesser-still.json' with { type: 'json' };
+// Verzahnung 22.12.2026: Nachtrag Ökonomie (Stockpreis Privatwald, Rotwildzaun, Seilkran, Pferd; Präfix nl-)
+import nachtragOekonomie from '../../wissen/zahlen/nachtrag-oekonomie-luecken.json' with { type: 'json' };
 import { erzeugeZahlen } from './zahlen.js';
 
 export const KENNZAHLENDATEIEN = {
@@ -57,6 +67,14 @@ export const KENNZAHLENDATEIEN = {
   'wildarten-thueringen.json': wildartenThueringen,
   'weidehaltung-pflichten-kosten.json': weidehaltung,
   'nebennutzungen.json': nebennutzungen,
+  'offenland.json': offenland,
+  'offenland-gruenland.json': offenlandGruenland,
+  'offenland-magerrasen.json': offenlandMagerrasen,
+  'offenland-gehoelze-saeume.json': offenlandGehoelze,
+  'offenland-fels.json': offenlandFels,
+  'wasser-landschaft.json': wasserLandschaft,
+  'gewaesser-still.json': gewaesserStill,
+  'nachtrag-oekonomie-luecken.json': nachtragOekonomie,
 };
 
 /** Zahlenzugriff mit Parametersatz Thüringen, Kennzahlen und Spielannahmen. */

@@ -8,7 +8,7 @@ import { erzeugeZufall } from '../kern/index.js';
 import { erzeugeBetrieb, jahr } from './betrieb.js';
 import { betriebsgroessen } from './kennzahlen.js';
 
-export { erzeugeBetrieb, jahr, fuehreEingriffAus, schadholzPreisfaktor, REGELN, WINTERURSACHEN, wz } from './betrieb.js';
+export { erzeugeBetrieb, jahr, fuehreEingriffAus, fuehreEingriffAusVoll, schadholzPreisfaktor, REGELN, WINTERURSACHEN, wz, ableiten, aesungsindexAusOffenland, pflegeKostenkennung, regionsmeldungen } from './betrieb.js';
 export { startbestand, tafelwerte, standortAus } from './erzeuger.js';
 export { betriebsgroessen, vorratswert, zielKennzahlen } from './kennzahlen.js';
 export { ZAHLEN, ANNAHMEN, zahl, annahme } from './daten.js';

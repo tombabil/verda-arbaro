@@ -25,6 +25,8 @@ import WA from '../../wissen/zahlen/wildarten-thueringen.json' with { type: 'jso
 import VB from '../../wissen/zahlen/verbiss-verjuengung.json' with { type: 'json' };
 import LW from '../../wissen/zahlen/lebewelt.json' with { type: 'json' };
 import RE from '../../wissen/zahlen/reviereinrichtungen.json' with { type: 'json' };
+// Verzahnung 22.12.2026: Aktivitätskennzahl des Wolfs (kl-laut-wolf-aktivitaet-anteil) für das Teilmodul aktivitaet
+import KL from '../../wissen/zahlen/klanglandschaft.json' with { type: 'json' };
 import SA from './annahmen.json' with { type: 'json' };
 
 const SATZ = new Map();
@@ -32,7 +34,7 @@ for (const block of Object.values(T.bloecke)) {
   for (const p of block.parameter || []) if (p.kennzahl && !SATZ.has(p.kennzahl)) SATZ.set(p.kennzahl, p);
 }
 const KENNZAHLEN = new Map();
-for (const liste of [WJ, PEFC, VM, WT, WI, RN, WO, JA, TW, BS, WK, BES, WA, VB, LW, RE]) for (const z of liste) KENNZAHLEN.set(z.id, z);
+for (const liste of [WJ, PEFC, VM, WT, WI, RN, WO, JA, TW, BS, WK, BES, WA, VB, LW, RE, KL]) for (const z of liste) KENNZAHLEN.set(z.id, z);
 const ANNAHMEN = new Map(SA.annahmen.map((a) => [a.id, a]));
 
 /** Datensatz zu einer Kennung (Parametersatz vor Kennzahl vor Spielannahme). */

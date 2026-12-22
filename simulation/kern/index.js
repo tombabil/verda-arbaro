@@ -27,5 +27,6 @@ export {
   ausschlagfaehigkeit, setzeAusschlag, niederwaldhieb, mittelwaldhieb, kreisTeil, femelTeil, saumTeil, teilflaechenanteil,
   teileBestand, pruefeHiebsflaeche,
 } from './betriebsformen.js';
+export { sukzessionsbestand } from './sukzession.js';
 export { parameter as kernParameter, annahme as kernAnnahme, HERKUNFT as KERN_HERKUNFT } from './zahlen.js';
 export { ausErtragstafel, ausVerteilung, plenterKlassen, setzeHoehen } from './erzeuger.js';

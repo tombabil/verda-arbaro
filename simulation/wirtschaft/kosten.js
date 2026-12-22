@@ -363,7 +363,7 @@ export function zaunlaenge(zahlen, flaecheHa) {
  *   hordengatter: je lfm (sa-hordengatter-kosten).
  * @returns {{ satz: number, spanne: [number, number], einheit: string, preisstand: number[], kennungen: string[] }}
  */
-export function schutzkostensatz(zahlen, art, { material = 'kunststoff', abbau = true } = {}) {
+export function schutzkostensatz(zahlen, art, { material = 'kunststoff', abbau = true, rotwild = false } = {}) {
   const w = (id) => zahlen.wert(id);
   const jahr = (id) => Number(zahlen.eintrag(id).bezugsjahr);
   switch (art) {
@@ -377,6 +377,13 @@ export function schutzkostensatz(zahlen, art, { material = 'kunststoff', abbau =
       const roh = abbau ? [lo, hi] : [lo, hi - w('vb-sm-zaun-kosten-abbau-lwf')];
       const spanne = [Math.min(roh[0], satz), Math.max(roh[1], satz)];
       const kennungen = [...ids, 'vb-sm-zaun-scherenzaun-gesamt-by', 'vb-sm-zaun-kosten-gesamt-lwf', ...(abbau ? [] : ['vb-sm-zaun-kosten-abbau-lwf'])];
+      if (rotwild) {
+        // Verzahnung 22.12.2026: rotwildsicherer Zaun als eigene Stufe = Rehwildsatz × Kostenverhältnis Rot- zu Rehwildzaun
+        // (nl-zaun-rot-zu-reh-faktor 1,9, Spanne 1,4–2,5; Schätzung aus Förder- und Kostensätzen), also rund 19 €/lfm (14–25).
+        const id = 'nl-zaun-rot-zu-reh-faktor';
+        const [f0, f1] = zahlen.spanne(id);
+        return { satz: satz * w(id), spanne: [satz * f0, satz * f1], einheit: '€/lfm', preisstand: [jahr(ids[0]), jahr(id)], kennungen: [...ids, id], schaetzung: true };
+      }
       return { satz, spanne, einheit: '€/lfm', preisstand: [jahr(ids[0])], kennungen };
     }
     case 'zaunabbau': {
@@ -429,6 +436,16 @@ export function massnahmenkosten(zahlen, m) {
     }
     case 'saat': {
       const id = SAATGUT[m.baumart];
+      if (!id && m.kg == null && m.flaeche > 0) {
+        // Verzahnung 22.12.2026: Saat ohne belegten Saatgutpreis (z. B. Buche): nur das Ausbringen über die Förderpauschale
+        // (sa-pauschale-als-kosten), das Saatgut fehlt in der Buchung (sa-saatgut-ohne-preis).
+        zahlen.eintrag('sa-pauschale-als-kosten');
+        zahlen.eintrag('sa-saatgut-ohne-preis');
+        return {
+          ...r(m.flaeche * zahlen.wert('foerderung-th-saat'), 'kultur', ['foerderung-th-saat', 'sa-saatgut-ohne-preis'], { flaeche: m.flaeche }),
+          hinweis: `Saat ${m.baumart}: Für das Saatgut liegt kein Preis vor; gebucht ist nur das Ausbringen (Förderpauschale).`,
+        };
+      }
       if (!id) throw new Error(`Wirtschaftsmodul: kein Saatgutpreis für „${m.baumart}“.`);
       if (!(m.kg > 0) || !(m.flaeche > 0)) throw new Error('Wirtschaftsmodul: Saat braucht Saatgutmenge (kg) und Fläche (ha).');
       zahlen.eintrag('sa-pauschale-als-kosten');
@@ -441,8 +458,8 @@ export function massnahmenkosten(zahlen, m) {
     case 'zaun': {
       // Stand 7: je lfm (sa-zaun-kosten); bis Stand 6 Fläche × 4.080 €/ha (jagd-schutz-stuetzenzaun-je-ha, Preisstand 2012).
       const lfm = m.lfm ?? zaunlaenge(zahlen, m.flaeche);
-      const s = schutzkostensatz(zahlen, 'zaun', { abbau: !m.abbauSpaeter });
-      return { ...r(lfm * s.satz, 'schutz', s.kennungen, { flaeche: m.flaeche, lfm }), spanne: s.spanne.map((x) => x * lfm), preisstand: s.preisstand };
+      const s = schutzkostensatz(zahlen, 'zaun', { abbau: !m.abbauSpaeter, rotwild: !!m.rotwild });
+      return { ...r(lfm * s.satz, 'schutz', s.kennungen, { flaeche: m.flaeche, lfm, rotwild: !!m.rotwild }), spanne: s.spanne.map((x) => x * lfm), preisstand: s.preisstand, ...(s.schaetzung ? { schaetzung: true } : {}) };
     }
     case 'zaunabbau': {
       const lfm = m.lfm ?? zaunlaenge(zahlen, m.flaeche);
@@ -460,6 +477,8 @@ export function massnahmenkosten(zahlen, m) {
       const mengen = { stueck: m.stueck, hoehe: m.hoehe, material: m.material ?? 'kunststoff' };
       return { ...r(m.stueck * s.satz, 'schutz', s.kennungen, mengen), spanne: s.spanne.map((x) => x * m.stueck), preisstand: s.preisstand };
     }
+    case 'offenlandpflege':
+      return offenlandpflege(zahlen, m, r);
     case 'kulturpflege':
       return r(m.flaeche * zahlen.wert('pk-kulturpflege-th-unternehmer-2025'), 'pflege', ['pk-kulturpflege-th-unternehmer-2025'], { flaeche: m.flaeche });
     case 'jungbestandspflege': {
@@ -476,6 +495,50 @@ export function massnahmenkosten(zahlen, m) {
     default:
       throw new Error(`Wirtschaftsmodul: unbekannte Maßnahme „${m.art}“.`);
   }
+}
+
+/**
+ * Pflege einer Offenfläche (Verzahnung 22.12.2026, Spielannahme sa-offenlandpflege-kosten): Kosten aus der Kennung, die
+ * das Geländemodul für das Pflegeverfahren führt (PFLEGEVERFAHREN[verfahren].kosten). Flächenbezogene Einheiten:
+ * EUR/ha (je Arbeitsgang, × anzahl), EUR/(ha·a) (je Jahr, anzahl wirkt nicht), EUR/m² (× 10 000 m²/ha).
+ * Andere Einheiten (je Tümpel, je lfm, Stunden) und negative Werte (Unterdeckung eines Tierhalters) werden abgewiesen.
+ * @param {object} m { verfahren, kennung, flaeche (ha), anzahl? }
+ */
+function offenlandpflege(zahlen, m, r) {
+  if (!m.kennung) throw new Error('Wirtschaftsmodul: Offenlandpflege braucht die Kostenkennung des Pflegeverfahrens.');
+  if (!(m.flaeche > 0)) throw new Error('Wirtschaftsmodul: Offenlandpflege braucht eine Fläche (ha).');
+  zahlen.eintrag('sa-offenlandpflege-kosten');
+  const e = zahlen.eintrag(m.kennung);
+  const w = zahlen.wert(m.kennung);
+  if (!(w >= 0)) throw new Error(`Wirtschaftsmodul: ${m.kennung} ist kein Kostensatz des Betriebs (Wert ${w}).`);
+  const einheit = String(e.einheit ?? '').replace('€', 'EUR');
+  let faktor;
+  if (einheit === 'EUR/ha') faktor = m.flaeche * (m.anzahl ?? 1);
+  else if (einheit === 'EUR/(ha·a)') faktor = m.flaeche;
+  else if (einheit === 'EUR/m²') faktor = m.flaeche * 10000;
+  else throw new Error(`Wirtschaftsmodul: Einheit „${e.einheit}“ von ${m.kennung} ist nicht flächenbezogen.`);
+  const spanne = Array.isArray(e.spanne) ? e.spanne.map((x) => x * faktor) : [w * faktor, w * faktor];
+  return { ...r(w * faktor, 'pflege', [m.kennung, 'sa-offenlandpflege-kosten'], { flaeche: m.flaeche, anzahl: m.anzahl ?? 1, verfahren: m.verfahren ?? null }), spanne, preisstand: e.bezugsjahr ?? null };
+}
+
+/**
+ * Vergleichswerte zu Erntekosten aus dem Nachtrag Ökonomie (Verzahnung 22.12.2026), nur Auskunft: Das Modul rechnet
+ * Seilkran weiter mit dem Thüringer Unternehmerpreis 2023 und Pferd mit sa-pferd-kostenstand. Gründe: Die Seilkranwerte
+ * (Schweier 2020, ForstBW 2013–2018) sind zwar belegt, nennen aber keinen Preisstand und sind älter und regional ferner
+ * als der Thüringer Preis; der Pferdewert 2025 ist eine eigene Fortschreibung (Status Schätzung).
+ */
+export function erntekostenAuskunft(zahlen) {
+  const z = (id) => ({ wert: zahlen.wert(id), spanne: zahlen.eintrag(id).spanne ?? null, einheit: zahlen.eintrag(id).einheit, status: zahlen.eintrag(id).status, bezugsjahr: Number(zahlen.eintrag(id).bezugsjahr), kennung: id });
+  return {
+    seilkran: {
+      bergauf: z('nl-seilkran-kombi-kosten-bergauf'),
+      horizontal: z('nl-seilkran-kombi-kosten-horizontal'),
+      fortgeschrieben2023: z('nl-seilkran-kombi-kosten-2023-fortgeschrieben'),
+      modell: z('pk-erntekosten-th-seilkran-gebirgsharvester-2023-mittel'),
+    },
+    pferd: { fortgeschrieben2025: z('nl-pferd-gesamtverfahren-2025-fortgeschrieben'), modell: { wert: zahlen.eintrag('sa-pferd-kostenstand').wert, kennung: 'sa-pferd-kostenstand' } },
+    hinweis: 'Nur Vergleich: Das Modell rechnet Seilkran mit dem Thüringer Unternehmerpreis 2023 und Pferd mit 39 €/Efm (Kostenstand 2023).',
+  };
 }
 
 /** Weglänge eines Betriebs: Vorgabe oder Ersatz über die Wegedichte (Spielannahme sa-wegedichte-ersatz). */

@@ -1496,3 +1496,9 @@ Keiner ist mit den vorhandenen Daten klar besser; das Lichtmodell bleibt wie in 
 ### 18.6 Ausgaben
 
 Siehe Bericht der Nachführung; Kerntests: 75 Tests, 75 bestanden (58 bisherige, 17 neue in `test/verjuengung-betrieb.test.js`).
+
+## 19. Verzahnung (22.12.2026)
+
+- Neu `sukzession.js` mit `sukzessionsbestand` (Eingang für die Wiederbewaldung aus dem Geländemodul) und
+  Spielannahme `sa-sukzession-bestand`; eine Prüfung in `test/verjuengung-betrieb.test.js`.
+- Kein bestehendes Verhalten geändert. `node --test simulation/kern/test/`: 76 Prüfungen, 76 bestanden (vorher 75).
