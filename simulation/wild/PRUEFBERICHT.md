@@ -36,7 +36,7 @@ Dreifacher, kein und doppelter Rehabschuss über 30 Jahre bei Eigenjagd (künstl
 | 300 ha | 0,539 | 8,56 | 3,64 | 3,39 |
 | 1.000 ha | 0,260 | 12,74 | 1,63 | 1,63 |
 
-Soll erfüllt: Auf 5 ha ändert sich die Dichte um höchstens 1 %. Auf 75 ha (Mindestgröße der Eigenjagd) wirkt der eigene Abschuss schon spürbar, aber gedämpft. Grundlage ist das Rehstreifgebiet von 351 ha aus einem Nationalpark mit geringer Dichte; in dichteren Beständen sind Streifgebiete vermutlich kleiner (nicht belegt), dann wirkt eigener Abschuss auf mittleren Flächen stärker.
+Stand bis 21.12.2026; neue Werte in Abschnitt 10.1. Soll erfüllt: Auf 5 ha ändert sich die Dichte um höchstens 1 %. Auf 75 ha (Mindestgröße der Eigenjagd) wirkt der eigene Abschuss schon spürbar, aber gedämpft. Grundlage ist das Rehstreifgebiet von 351 ha aus einem Nationalpark mit geringer Dichte; in dichteren Beständen sind Streifgebiete vermutlich kleiner (nicht belegt), dann wirkt eigener Abschuss auf mittleren Flächen stärker.
 
 ## 3. Verbiss
 
@@ -229,3 +229,141 @@ Zwei Prüfungen in `test/kopplung.test.js` sind offen geändert:
 
 - Zaunversuch Bergmischwald, Höhe der Tanne im Zaun nach 20 Jahren: Der Kern rechnet die Tanne jetzt mit eigener Licht-Höhen-Beziehung; der Wert sinkt von 2 bis 4 m auf 1,29 m (Soll 0,2 bis 0,8 m). Das dokumentierte Band der bekannten Abweichung ist von [2; 4] auf [1,0; 1,6] nachgeführt.
 - Entmischung im Buchen-Altbestand: Die verlangte Rangfolge der Verluste war Eiche > Edellaub > Tanne > Buche. Mit Kern Stand 4 verliert die Tanne mehr als das Edellaub (0,78 gegen 0,85), weil sie länger in Äserhöhe bleibt. Verlangt wird jetzt nur noch: Eiche am stärksten, Buche am schwächsten. Die Reihenfolge von Edellaub und Tanne legt keine Quelle fest.
+
+## 10. Neuer Wissensstand Raum, Wolf und Luchs, Verbiss, Schäle (22.12.2026)
+
+### 10.1 Streifgebiete und Austausch
+
+Grundlage: Eintrag `raumnutzung-und-bewegung`. Alle Streifgebiete jetzt einheitlich als Kernel 95 % (keine Mischung mit MCP- oder Kerngebietswerten), je Geschlecht:
+
+| Art | alt | neu | Kennung |
+|---|---|---|---|
+| Reh | 351 ha (Nationalpark, geringe Dichte; Spanne mischte Kerngebiet 137 und Geißen 432) | 69 ha Mischlandschaft (Standard), 351 ha Waldgebiet als Wahl `landschaft` | `rn-reh-streifgebiet-kde95`, `wi-streifgebiet-reh-sommer` |
+| Rot | 746 ha (Mittel beider Geschlechter) | weiblich 543, männlich 949 ha | `wi-streifgebiet-rothirsch-jahr` (Spanne) |
+| Dam | wie Rot (746) | wie Rot je Geschlecht; neue Begründung | `sa-austauschflaeche-dam` |
+| Muffel | wie Rot (746) | 544 ha | `wa-muffel-aktionsraum-kernel95` |
+| Schwarz | 700 ha | 459,6 ha | `rn-sw-streifgebiet-kde95-mv` |
+
+Prüfstein Thüringen: Die MCP-Werte über die ganze Laufzeit (Alttier 720, Hirsch 3 198 ha, `rn-rot-streifgebiet-*-th`) liegen erwartungsgemäß über den Kernel-Werten; Reh (MCP 95) und Muffel (MCP) ebenso. Sie gehen nicht in die Rechnung ein, weil MCP und Kernel nicht vergleichbar sind.
+
+Abwanderung: Gemessene Abwanderung junger Rehe (34 % Mischlandschaft, 12 % Waldgebiet, mittlere Distanz 12,85 km) ist als zweiter Austauschweg ergänzt. Sie hält auch große Reviere offen: Auf 1 000 ha verlassen noch 88 % der Abwanderer das Revier.
+
+Kleinflächen-Effekt neu (gleiche Rechnung wie Abschnitt 2, Mischlandschaft; e_Raum ohne, e_weiblich mit Abwanderung im Lauf ohne Abschuss):
+
+| Fläche | e_Raum | kein Abschuss | e_weiblich | doppelt | dreifach |
+|---|---|---|---|---|---|
+| 5 ha | 0,932 | 6,43 | 0,940 | 6,14 | 6,02 |
+| 20 ha | 0,775 | 6,88 | 0,801 | 5,70 | 5,42 |
+| 75 ha | 0,479 | 8,61 | 0,534 | 4,18 | 3,01 |
+| 300 ha | 0,187 | 12,93 | 0,249 | 1,17 | 1,17 |
+| 1.000 ha | 0,065 | 15,20 | 0,113 | 0,41 | 0,41 |
+
+Waldgebiet (351 ha), doppelter Abschuss: 75 ha 5,80, 300 ha 4,08, 1 000 ha 1,63. Eigener Abschuss wirkt in der Mischlandschaft schon auf 75 ha deutlich. Auf 5 ha ändert sich die Dichte um bis zu 4 % (vorher 1 %); der Test verlangt jetzt höchstens 5 % (offen geändert).
+
+### 10.2 Wolf und Luchs
+
+Wählbare Stufen `keine | niedrig | mittel | hoch`, Standard keine; die Spanne der Kennzahlen wird ausgegeben, Status Spielannahme. Revier mit Referenzdichten Reh, Rot, Schwarz:
+
+| Stufe | Wolf π Reh | π Rot | π Schwarz | Wolfsanteil an der Sterblichkeit | Jagd : Wolf (Reh) | Luchs π Reh |
+|---|---|---|---|---|---|---|
+| niedrig | 0,054 | 0,009 | 0,057 | 6,3 % | 9,9 | 0,071 |
+| mittel | 0,108 | 0,017 | 0,114 | 11,9 % | 4,9 | 0,083 |
+| hoch | 0,162 | 0,026 | 0,171 | 16,9 % | 3,3 | 0,101 |
+
+Prüfsteine: Lausitz rund 10 % der Huftiersterblichkeit (`jagd-wolf-anteil-huftiermortalitaet-lausitz`, Schätzung) liegt in der Spanne, „mittel“ trifft sie. Italien Jagd : Wolf 8–9 : 1 erreicht nur „niedrig“; bei „mittel“ nimmt der Wolf mehr als dort. Rotwild ist im Modell wenig betroffen, weil die Stückzahl aus Biomasse ÷ Körpermasse folgt. Luchs: Schweden 11 %/a (`wi-luchs-praedationsrate-reh`); Modell 7–10 %. Verlagerung des Verbisses (Białowieża, Kerngebiet 50,5 % gegen 58,3 %) nur als Wahl `wolfLage`, Faktor 0,80 bzw. 1/0,80.
+
+### 10.3 Verbiss
+
+- Dichte flach im häufigen Dichtebereich: ε = 0,15 auf den Gesamtdruck (`sa-verbiss-dichte-exponent`, Spanne 0,04–0,25, nach `verbiss-dosis-wirkung`); der Anteil der Höhenklassen unter der Äserhöhe bleibt linear. Unter der Untergrenze des belegten Bereichs (Rehindex 2 Stück/km², umgerechnet mit der Thüringer Reh-Streckendichte: Druck 0,60, `sa-verbiss-dichte-untergrenze`) linear bis null; ohne diese Grenze ergaben 0,1 Rehe/100 ha noch rund 17 % Eichenverbiss. Eichung bei Druck 1 unverändert (Test). Doppelte Rehdichte hebt den Edellaubverbiss von 24,5 auf 26,8 %; halbe Rehdichte (unter der Grenze) senkt ihn auf 14,8 %. Eichenverbiss bei 0 / 0,1 / 1 / 2 / 4 / 6,28 / 10 Rehen je 100 ha: 0 / 0,6 / 6,0 / 11,7 / 22,0 / 29,1 / 30,9 %. Die Thüringer Rehstrecke liegt nahe der unteren Grenze des Schweizer Bereichs; deshalb wirkt eine Absenkung unter das Landesniveau stark, eine Erhöhung schwach.
+- Rotwild-Zuschlag: Reh allein gegen Reh + Rotwild bei Referenzdichte +15,6 % (Soll mindestens 10 %, `vb-dw-zuschlag-rot-gams`).
+- Höhenverlust artweise (Buche 0,5, Fichte und Douglasie 0,3, Tanne 2, sonst 1 Jahr) und Zusatzsterben der Buche × 0,2 (Verhältnis der Überlebensminderung Buche/Ahorn).
+
+Offen geänderte Tests:
+
+| Test | alt | neu | Grund |
+|---|---|---|---|
+| Weisergatter 8 Rehe/100 ha | sonstiges Laub −5 bis −20 Pp. | bekannte Abweichung [20; 30] | Dichte fällt unter die Untergrenze; Ist Edellaub −18,7 (im Soll), sonstiges Laub −24,2 Pp. Die Studie fand die Stufe nur unter Regime A, unter Regime B blieb der Verbiss flach (`vb-dw-boedeker-*`); das Modell unterscheidet Regime nur über die Schwerpunktbejagung. |
+| Bejagung 1 000 ha | halber Abschuss > 1,3-fach Eichenverbiss | Richtung; bekannte Abweichung [1; 1,3] | halber Abschuss hebt die Dichte im flachen Bereich; Ist 1,09; doppelter Abschuss 0,085-fach (Soll < 0,5 weiter erfüllt) |
+| Gutachten Ziel verfehlt | 20 Rehe/100 ha | 20 Rehe/100 ha, strenger Winter | 20 Rehe allein: Mischbaumarten 21,6 % |
+| Entmischung Tanne | Überleben < 0,6, Zuwachs < 0,5 | Richtung; bekannte Abweichung [0,6; 0,8] | Referenzdichten Reh + Rot liegen im flachen Bereich; Ist 0,71 bzw. 0,70 |
+| Elkateb Buche | bekannte Abweichung 0,75–0,9 | jetzt im Soll 0,9–1,1 (0,99) | Artfaktor Buche |
+| Kleinfläche 5 ha | < 2 % | < 5 % | Reh-Streifgebiet 69 ha |
+
+### 10.4 Schäle
+
+Eiche, Kiefer, Lärche wurden bisher nicht geschält. Neu: Fichtenrate × Verhältnis des Schälanteils zur Fichte in der BWI 2022 Thüringen (0,2 / 0,9 / 2,0 gegen 34,5 %, `sa-schaele-nebenbaumarten`). Unabhängiger Prüfstein: Neuschäle Fichte BWI 2022 0,99 %/a gegen Modell im Landesmittel 1,12 %/a (Verhältnis 1,13, Test mit Faktor 1,5 wegen anderer BHD-Bereiche).
+
+### 10.5 Nicht umgesetzt
+
+Chancen nach Höhenklassen (`vb-dw-chance-*`, bräuchte eine neue Normierung), Schwelle oder Sättigung des Zusatzsterbens (umstritten), Schnee und Äserhöhe, Referenzdichten Dam und Muffel (Flächen nur geschätzt), Wertverlust nach DFWR (Wirtschaftsmodul).
+
+## 11. Aktivität, Sichtbarkeit und Ansitz (aktivitaet.js, Stand 22.12.2026)
+
+| Prüfung | Soll | Ist | Art der Prüfung |
+|---|---|---|---|
+| Monatsfaktoren Reh | Kennzahlen unverändert, Jahresmittel ≈ 1 | April 2,2; Mittel 0,99 | Abgleich mit Kennzahl |
+| Kitzscheu | Oktober 0,7, Januar 0,45, fallend | erfüllt | Abgleich mit Kennzahl und Annahme |
+| Dämmerungsanteil Reh | 0,60 in den vier Dämmerungsstunden, für jede Störung, Jagd- und Luchslage | 0,60 | Einheit (Integral) |
+| Tagesindex Reh | 0,51 / 0,33 / ÷ 1,2 / × 1,2 (Luchs nur in der Schonzeit) | erfüllt; Stundenraten im Verhältnis I/(1 − I) | Abgleich mit Kennzahl |
+| Schwarzwild Anteil bei Tageslicht | 0,121 | 0,121 | Einheit (Integral) |
+| Messgrößen getrennt | aktiver Tagesanteil 0,413 und Anteil bei Tageslicht 0,121 nicht verrechnet | getrennte Felder mit eigener Kennung | Aufbau |
+| Integral über 24 h | 1 | 1 (Reh, Sau); neutrale Arten Dauer/24 | Einheit |
+| Wetter Reh | RR je Einheit, Jahreszeiten nach der Studie, Grenzen 0,3–2 | erfüllt | Abgleich mit Kennzahl |
+| Mond Schwarzwild | Standard neutral, Regler 0–0,95 | erfüllt | Einheit |
+| Eichzustand Ansitz Reh | 42,5 % Anblick; 7,25 Ansitze je Stück (Prüfspanne 4,2–9,3) | 42,5 %; 7,25 | Rückrechnung (nicht unabhängig: dieselben Kennzahlen eichen) |
+| Eichzustand Ansitz Sau, Kirrung | 20 % Anblick; 9 Ansitze je Sau | 20 %; 9 | Rückrechnung (nicht unabhängig) |
+| Richtungen | weniger Dichte, Juni gegen April, Mittag gegen Dämmerung, weite Schüsse, schlechte Lage, Nadelwald, Jagddruck, Drückjagdstand, Wärme senken den Erfolg; Äsungsfläche erhöht ihn | erfüllt | Plausibilität |
+| Zusatzschicht | Revier unverändert | erfüllt | Einheit |
+
+Befunde:
+- Unabhängig geprüft ist der Ansitzerfolg nicht. Der Eichzustand gibt nur die Kennzahlen zurück, die ihn eichen. Ein unabhängiger Prüfwert wäre die Elastizität der Strecke zum Aufwand von 0,7–0,9 (`ja-aufwand-strecke-elastizitaet-schweden`). Sie lässt sich erst mit einer Saisonrechnung vieler Ansitze prüfen und ist offen.
+- Mit „Dichte = Referenzdichte des Moduls“ werden reale Eichreviere (Rehwildprojekt NRW) auf Thüringer Landesmittel bezogen. Das Rehwildprojekt hatte vermutlich andere Dichten. Absolute Ansitzzahlen je Stück sind deshalb unsicher, Verhältnisse zwischen Lagen weniger.
+- Die Rehansitze nutzen die Ansitzdauer aus der Schwarzwildstudie, 3,3 h (`sa-akt-ansitzdauer-uebertragen`).
+- Die Monatsfaktoren stammen aus Beobachtungsfahrten auf Wegen, nicht aus Ansitzen, und aus einer Quelle ohne Lizenzangabe. Übernommen sind nur die zwölf abgelesenen Einzelwerte, die als Kennzahlen vorliegen.
+- Die Wetterfaktoren Reh sind Strecken-, keine Aktivitätsfaktoren; sie enthalten das Verhalten der Jäger.
+
+## 12. Bestandsschätzung (zaehlung.js), Stand 22.12.2026
+
+| Prüfung | Soll | Ist | Art der Prüfung |
+|---|---|---|---|
+| REM-Streuung 20 Kameras | Reh 0,42, Rothirsch 0,51 (`wk-rem-cv-*-20kameras`) | genau | Eichpunkt (Test) |
+| REM-Streuung 60 Kameras Reh | 0,24 (`wk-rem-cv-reh-60kameras`) | 0,2425 aus der Wurzelformel | unabhängiger zweiter Punkt, Abweichung 0,0025 |
+| Rothirsch-Untergrenze | 0,39 ab ≈ 30 Standorten | Formel erreicht 0,39 bei 34 Standorten | Plausibilität |
+| Scheinwerfer gesamt bei ausgeglichenem Verhältnis | Hunsrück 2012: 45 % des genetischen Bestands gesehen (Text, ohne Kennzahl) | 0,45 | unabhängiger Vergleich |
+| Streckenrückrechnung im Gleichgewicht | Mindestbestand (Eintrag Abschnitt 9) | N̂/N = 0,889 = k0 | Modellprüfung, 20.000-ha-Revier |
+| Erzgebirgsformel Bestand = Strecke ÷ Zuwachsrate × 2 | gleiche Rechnung | genau (mit Thüringer Rate 0,75) | Test |
+| Kotgenetik-Bereich | 2,5–4,4 um 3,3 | Log-Breite genau reproduziert | Test |
+| Zufallsmessung Kotgenetik, 4.000 Ziehungen | Mittel = Wahrheit, CV = angegebener CV | Abweichung < 2 % | Monte-Carlo-Test |
+| Losungs-Streuung bei sehr vielen Haufen | Untergrenze = Winterstreuung ≈ 0,25 | 0,22–0,28 | Test |
+| Erkennbare Änderung ±200/√n gegen Stichprobentabelle | 190 → 15, 390 → 8, 940 → 5 Prozentpunkte | 14,5 / 10,1 / 6,5 | an allen Punkten vorsichtig, bei großen n bis 30 % zu breit |
+| Weisergatter-Ausfall je Jahr | 90 % intakt nach 10 Jahren, 52 % nach 9 | 1,05 %/a bzw. 7,0 %/a, rückgerechnet genau | Test |
+
+Befunde:
+- Die Streuungsformel der Wildkamera ist eine eigene Annahme an zwei Eichpunkten (nachrecherche.md); dass sie den Reh-Wert bei 60 Kameras fast genau trifft, stützt sie, beweist sie nicht.
+- Der Streit REM gegen CTDS beim Reh (Faktor 2–3, Bayerischer Wald) ist nicht abgebildet; das Spiel rechnet mit REM als unverzerrt (±19 %).
+- Die Losungs-Winterstreuung ist aus Sprüngen zweier Winter abgeleitet, in denen auch echte Bestandsänderung steckt; sie ist eher zu hoch.
+- Kotgenetik gilt als unverzerrt, weil sie in allen Vergleichen der Maßstab ist; ein Abgleich gegen einen genau bekannten Rotwild- oder Schwarzwildbestand fehlt.
+- Die Streckenrückrechnung hat keinen angesetzten Fehler. Ihre Verzerrung im Spiel entsteht nur aus dem Bestandsmodell (Zuwachsdämpfung, Prädation, Austausch); mit m = 0 im Modell fehlt die in der Literatur genannte unerfasste Sterblichkeit, die Rückrechnung ist im Spiel deshalb eher zu gut.
+- Weisergatter: Der Höhenverlust außen gegen innen hängt an der Wirkungsgleichung V5 des Verbissmoduls; gegen die gemessenen „Höhe außen rund 65 % von innen“ (Feldberg) ergibt sich bei 10 Rehen/100 ha für Eiche rund 70 %, ohne Kalibrierung.
+- Kosten haben Preisstand um 2015 (Kameras 2019/2026, Weisergatter 2022); jede Rückgabe nennt den Preisstand.
+
+## 13. Niederwild und Raubwild
+
+| Prüfung | Soll | Ist | Art |
+|---|---|---|---|
+| Nettozuwachs Feldhase, Thüringer Reihe | Mittel +0,15, Spanne −0,24 bis +0,37 (Eintrag) | 0,151; −0,238 bis 0,374 | Nachrechnung aus Kennzahlen |
+| Feldhase ohne Strecke etwa stabil | „im Mittel stabil“ (Eintrag) | Faktor 0,978 je Jahr | Rechnung (leichter Rückgang) |
+| Rebhuhn bei 7 % Blühanteil | bis zum Zehnfachen in drei Jahren | 2,1³ = 9,26 | Rechnung |
+| Fuchs: Frühjahrsentnahme | voll ausgeglichen (Lieury) | keine Wirkung auf N' | Test |
+| Fuchs: Einzelrevier 100 ha | Wirkung nahe null (Schwarzwald) | 20 % der Entnahme wirksam, Rest ausgeglichen | Test, Spielannahme |
+| Fuchs: Untergrenze | nie unter 0,25–0,32 K | 0,28 K wird gehalten | Test |
+| Fuchs: Entnahme zum Halten der Dichte | Frankreich: rund 25 % des Frühjahrsbestands (nur Jul–Jan) | Logistik bei N = 1,8, K = 2,5: 0,28 je 100 ha = 16 % | **Abweichung**: Das Modell gleicht weniger aus als in Frankreich |
+| Dachs: nachhaltige Strecke | Thüringer Strecke 0,16 je 100 ha Landesfläche | höchstens r·K/4 = 0,09 | **Befund**: r = 0,3 und K = 1,2 aus dem Eintrag tragen die Strecke nicht; eine Revierstrecke über 0,09 je 100 ha löscht den Dachs aus |
+| Waschbär: Zuwachs unter K | 20 %/Jahr (Müritz) | 1,200 | Test |
+| Waschbär: flächige Jagd | „kaum“ (Spielannahme der Einträge) | 300 ha: 8 % der Entnahme wirksam | Spielannahme; mit dem Streifgebiet etablierter Rüden (583 ha) stirbt der Bestand bei Thüringer Streckenniveau aus |
+| Nestverlust bei a = 1 | Formel des Eintrags | gleich | Test |
+| Streitige Fuchswirkung | wählbar, Standard vorsichtig | a = 0,25, Spanne 0–1 | Test |
+| Trennung vom Schalenwild | wildJahr unverändert | gleich | Test |
+| Besuchertabelle | Werte unverändert aus besucher.json, ohne Wirkung | 32 Zeilen eingefroren | Test |
+
+Grenzen: Für Thüringen gibt es keine Wirkungsmessung. Die Dichten von Fuchs, Dachs und Waschbär sind nicht gemessen (Fuchs und Dachs aus der Geheckkartierung geschätzt, Waschbär aus dem Müritz-Gebiet übertragen). Seuchen wirken nur als eingegebener Verlustanteil, Fallen nur als Teil der Strecke (kein Ertrag je Falle). Die Prädatorenwirkung auf den Feldhasen ist offen.

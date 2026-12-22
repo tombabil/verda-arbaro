@@ -68,20 +68,83 @@
     {
       "id": "sa-austausch-form",
       "groesse": "Form des Austauschs mit dem Umland",
-      "wert": "e(A) = A_s / (A_s + A), A_s = mittleres Streifgebiet der Art",
+      "wert": "e = 1 − (1 − e_Raum)(1 − e_Abwanderung), e_Raum = A_s / (A_s + A), A_s = Streifgebiet der Art als Kernel 95 % je Geschlecht",
       "einheit": "–",
       "status": "spielannahme",
-      "begruendung": "Ist das Revier viel kleiner als ein Streifgebiet, nutzen fast alle Tiere auch das Umland, die Dichte folgt dem Umland (e → 1); ist es viel größer, bleibt der Austausch auf den Rand beschränkt (e ≈ A_s/A). Die Streifgebietsgrößen sind belegt (wi-streifgebiet-*), die Form nicht.",
-      "ersetzen_durch": "Messungen zu Ab- und Zuwanderung nach Reviergröße"
+      "begruendung": "Ist das Revier viel kleiner als ein Streifgebiet, nutzen fast alle Tiere auch das Umland, die Dichte folgt dem Umland (e → 1); ist es viel größer, bleibt der Austausch über die Streifgebiete auf den Rand beschränkt (e ≈ A_s/A). Seit 22.12.2026 ist A_s einheitlich das Kernel-95-%-Streifgebiet (Reh rn-reh-streifgebiet-kde95 bzw. wi-streifgebiet-reh-sommer, Rotwild je Geschlecht wi-streifgebiet-rothirsch-jahr, Muffel wa-muffel-aktionsraum-kernel95, Schwarzwild rn-sw-streifgebiet-kde95-mv); MCP-Werte sind größer (Reh 136 statt 69 ha, Schwarzwild 944 statt 460 ha, raumnutzung-und-bewegung) und werden nicht mit Kernel-Werten gemischt. Die Form e_Raum ist nicht belegt. Geprüft an den gemessenen Abwanderungen: Mit Kernel-Gebieten allein wäre ein Revier ab etwa 500 ha beim Reh fast abgeschlossen, obwohl 34 % der Jungrehe im Mittel 12,9 km abwandern (rn-reh-abwanderung-*); deshalb kommt beim Reh der Abwanderungsanteil e_Abwanderung hinzu (sa-austausch-abwanderung). Beim Schwarzwild liegen die Abwanderungsdistanzen (Keiler 3,8 km, rn-sw-abwanderung-keiler) in der Größenordnung des Streifgebiets, ein Anteil Abwandernder ist nicht belegt; Rotwild-Hirsche wandern mit 2 Jahren ab (raumnutzung-und-bewegung), ohne Anteil. Für diese Arten bleibt e = e_Raum.",
+      "ersetzen_durch": "Messungen zu Ab- und Zuwanderung nach Reviergröße; Anteil abwandernder Jungtiere bei Rot-, Dam- und Schwarzwild"
     },
     {
-      "id": "sa-austauschflaeche-dam-muffel",
-      "groesse": "Kennfläche A_s des Austauschs, Dam- und Muffelwild",
-      "wert": 746,
+      "id": "sa-austauschflaeche-dam",
+      "groesse": "Kennfläche A_s des Austauschs (Kernel-95-%-Ersatz), Damwild, je Geschlecht",
+      "wert": "wie Rotwild: weiblich 543, männlich 949 ha (Spanne von wi-streifgebiet-rothirsch-jahr)",
       "einheit": "ha",
       "status": "spielannahme",
-      "begruendung": "Keine Streifgebietsgröße in den gelesenen Quellen; wie Rotwild (wi-streifgebiet-rothirsch-jahr), weil beide Arten in Rudeln leben und in großräumigen Einstandsgebieten bewirtschaftet werden.",
-      "ersetzen_durch": "Streifgebiete Dam- und Muffelwild"
+      "begruendung": "Für Damwild sind nur MCP-Streifgebiete gemessen: Alttiere 501 ha (233–908), Hirsche 1.581 ha (964–2.739) in der Schorfheide (rn-dam-streifgebiet-alttier, rn-dam-streifgebiet-hirsch), im Baruther Urstromtal 550–700 bzw. 2.850–4.400 ha. Das sind dieselben Größenordnungen wie beim Rotwild im Thüringer Wald (MCP Alttier 720, Hirsch 3.198 ha, rn-rot-streifgebiet-*-th). Ein Kernel-Wert fehlt; deshalb gelten die Kernel-95-%-Werte des Rotwilds. Bis 22.12.2026 hieß die Annahme sa-austauschflaeche-dam-muffel (746 ha für beide Geschlechter und auch für Muffel, Begründung „keine Streifgebietsgröße“, überholt). Muffel rechnet jetzt mit der Kennzahl wa-muffel-aktionsraum-kernel95.",
+      "ersetzen_durch": "Kernel-Streifgebiete von Damwild"
+    },
+    {
+      "id": "sa-austauschflaeche-reh-landschaft",
+      "groesse": "Wahl des Reh-Streifgebiets nach Landschaft (Revierangabe landschaft)",
+      "wert": "misch (Standard): 69 ha (rn-reh-streifgebiet-kde95); waldgebiet: 351 ha (wi-streifgebiet-reh-sommer); beide Kernel 95 %",
+      "einheit": "ha",
+      "status": "spielannahme",
+      "begruendung": "Rehstreifgebiete schwanken je nach Dichte, Lebensraum, Zeitfenster und Methode um mehr als den Faktor 10 (raumnutzung-und-bewegung, Streitpunkte). 351 ha gelten für einen Nationalpark mit geringer Dichte und Luchs im Sommer, 69 ha (Sommer 53, Winter 81 ha) für eine Agrarlandschaft mit Waldanteil. Thüringer Privatwald liegt meist in gemischter Landschaft; deshalb ist 69 ha der Standard. Der frühere Wert 351 ha (Spanne 137–432, die das Kerngebiet als Untergrenze mischte) machte den Austausch zu stark. Gemessene Thüringer Rehtelemetrie fehlt.",
+      "ersetzen_durch": "Rehtelemetrie aus Thüringer Wald- und Mischlandschaften"
+    },
+    {
+      "id": "sa-austausch-abwanderung",
+      "groesse": "Abwanderungsanteil des Rehs im Austausch mit dem Umland",
+      "wert": "e_Abwanderung = a · j · exp(−(√A / 2) / d); a Anteil abwandernder Jungrehe (rn-reh-abwanderung-anteil: misch 0,34, waldgebiet 0,12), j Anteil der Jungtiere am Restbestand im Modelljahr, d mittlere Distanz 12,85 km (rn-reh-abwanderung-distanz), √A Seitenlänge des Reviers in km",
+      "einheit": "Anteil je Jahr",
+      "status": "spielannahme",
+      "begruendung": "Belegt sind Anteil und mittlere Distanz der Abwanderung junger Rehe (Südwestfrankreich, debeffe-2013); erwachsene Rehe wandern nicht ab. Wie viele Abwanderer ein Revier gegebener Größe verlassen, ist nicht gemessen: Die Annahme setzt die Distanz exponentiell verteilt mit dem gemessenen Mittel an und das halbe Reviermaß als Weg bis zum Rand. Zuwanderung aus dem Umland kommt in gleicher Rate hinzu (Mischform D ← D + e(D_Umland − D)). Für ein 100-ha-Revier verlassen damit 96 % der Abwanderer das Revier, für 10.000 ha 68 %.",
+      "ersetzen_durch": "Telemetrie zu Ab- und Zuwanderung junger Rehe nach Reviergröße in Mitteleuropa"
+    },
+    {
+      "id": "sa-praedation-stufen",
+      "groesse": "Stufen der Prädation durch Wolf und Luchs (praedationsraten)",
+      "wert": "keine | niedrig | mittel | hoch; Wolf: Dichte 1 / 2 / 3 Wölfe je 100 km² (wo-eu-dichte); Luchs: Rissintervall 6,71 / 5,72 / 4,73 Tage je Reh (rn-luchs-rissintervall-reh)",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Die Wirkung großer Beutegreifer auf das Schalenwild ist für Thüringen nicht untersucht und teils umstritten (wolf-schalenwild-und-wald, wolf-und-luchs-thueringen, luchs-thueringen). Das Modul bietet sie deshalb nur als wählbare Annahme mit Spanne an, Standard ist „keine“. Die Rissrate des Wolfs (wo-oeko-rissrate-jahr, 42,3 Huftiere je Wolf und Jahr) stammt aus dem rotwildreichen Białowieża-Urwald, ihre Übertragbarkeit ist offen. Prüfsteine: Anteil des Wolfs an der Huftiersterblichkeit rund 10 % (Lausitz, wo-oeko-anteil-mortalitaet-lausitz, Schätzung), Jagd- zu Wolfsverlusten 8–9 : 1 (Italien, wo-oeko-jagd-zu-wolf-italien), Luchs auf Reh 11 %/a (Schweden, wi-luchs-praedationsrate-reh).",
+      "ersetzen_durch": "Riss- und Nahrungsdaten aus Thüringer Wolfsterritorien; Ergebnisse des Schalenwildmonitorings im Thüringer Wald"
+    },
+    {
+      "id": "sa-praedation-wolf-stueckanteil",
+      "groesse": "Verteilung der Wolfsrisse auf die Wildarten (Stückzahl)",
+      "wert": "Stückanteil ∝ Biomasseanteil / Körpermasse; Biomasse Reh 46, Wildschwein 23,5, Rothirsch 22,5 % (Mitte der sächsischen Spannen wo-oeko-*-sachsen); Rest der Huftiere bis 94,7 % (wo-oeko-huftieranteil-sachsen) auf Dam- und Muffelwild, wo vorhanden; Arten ohne Vorkommen fallen heraus, die übrigen werden neu verteilt",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Die Nahrung ist als Biomasse gemessen; die Umrechnung in Stück ist laut Eintrag wolf-schalenwild-und-wald eine Annahme. Körpermassen wie im Verbissgewicht (wi-koerpermasse-weiblich-alt-*, Schwarzwild wi-wildbret-schwarz-bache). Weil Wölfe oft Jungtiere reißen (Rotwild etwa 70 % Kälber, wo-oeko-rotwild-kaelberanteil-lausitz), unterschätzt die Rechnung mit Massen erwachsener Weibchen die Stückzahl bei Rotwild. Feste Anteile bedeuten: Sinkt eine Art stark, steigt ihre Rissrate je Stück (Obergrenze 0,9); Beutewechsel ist nicht abgebildet. Mufflon: In der Lausitz anfangs 8,6 % der Nahrung (wo-oeko-muffel-anteil-lausitz-anfang), danach in großen Teilen verschwunden.",
+      "ersetzen_durch": "Rissdaten nach Art und Alter aus Thüringer Wolfsterritorien"
+    },
+    {
+      "id": "sa-praedation-luchs-flaeche-je-tier",
+      "groesse": "Fläche je Luchs für die Rissrechnung",
+      "wert": 122,
+      "einheit": "km²",
+      "status": "spielannahme",
+      "begruendung": "Ein Luchs je Streifgebiet einer Luchsin (Böhmerwald, MCP 95: 122 km², Anmerkung zu rn-luchs-streifgebiet-kuder); Kuder überlappen die Luchsinnen, Jungtiere sind nicht gezählt. Mit dem gemessenen Rissintervall (rn-luchs-rissintervall-reh, 4,7–6,7 Tage) ergibt das bei landesüblicher Rehdichte 7–10 % Prädation je Jahr, vergleichbar mit 11 % in Schweden (wi-luchs-praedationsrate-reh). In Thüringen leben nur wenige Luchse (9 ausgewildert bis 08/2026, luchs-thueringen); ein Revier im Streifgebiet eines Luchses ist die Ausnahme.",
+      "ersetzen_durch": "Luchsdichte und Rissraten aus dem Thüringer Projekt"
+    },
+    {
+      "id": "sa-praedation-wolf-verbiss-verlagerung",
+      "groesse": "Räumliche Verlagerung des Verbisses durch Wölfe (Eingabe wolfLage)",
+      "wert": "kerngebiet: Verbissrate × r, ausweichgebiet: × 1/r, sonst 1; r = ln(1 − 0,505) / ln(1 − 0,583) ≈ 0,80",
+      "einheit": "Faktor auf die Verbissrate",
+      "status": "spielannahme",
+      "begruendung": "Belegt ist nur ein Rudel im jagdfreien Białowieża: im Kerngebiet 50,5 % verbissene Bäumchen gegen 58,3 % im übrigen Territorium (wo-oeko-verbiss-kerngebiet-bialowieza); am Calanda sank der Verbiss in der Sommerkernzone und stieg im Rotwild-Wintereinstand (wolf-schalenwild-und-wald). Die Wirkung ist örtlich verschieden und kaum von der Jagd zu trennen; deshalb nur als Wahl, Standard ohne Verlagerung. Die Gegenrichtung (Ausweichgebiet) ist symmetrisch angenommen.",
+      "ersetzen_durch": "Verbissaufnahmen innerhalb und außerhalb Thüringer Wolfsterritorien"
+    },
+    {
+      "id": "sa-praedation-wolf-verbiss-territorium",
+      "groesse": "Leittriebverbiss im übrigen Territorium des Białowieża-Rudels (Bezug der Verlagerung)",
+      "wert": 58.3,
+      "einheit": "%",
+      "status": "spielannahme",
+      "begruendung": "Vergleichswert aus der Anmerkung zu wo-oeko-verbiss-kerngebiet-bialowieza (kuijper-2013, S. 1269–1271); als eigener Wert geführt, weil die Kennzahl nur das Kerngebiet als Wert trägt.",
+      "ersetzen_durch": "eigene Kennzahl für das übrige Territorium"
     },
     {
       "id": "sa-abschussgliederung-schwarz-jung",
@@ -163,11 +226,52 @@
     {
       "id": "sa-dichte-verbiss-form",
       "groesse": "Form der Beziehung Verbissdruck → Verbissprozent",
-      "wert": "p = 1 − exp(−λ_ref · B)",
+      "wert": "λ = λ_ref · B^ε · V · W · S, p = 1 − exp(−λ); ε = sa-verbiss-dichte-exponent (bis 22.12.2026 ε = 1)",
       "einheit": "–",
       "status": "spielannahme",
-      "begruendung": "Jeder Anteil Verbissdruck trifft eine Pflanze unabhängig (Poisson-Treffer); bei kleinem Druck proportional, bei großem gesättigt (p < 1), also nicht linear, wie es kupferschmid-2020-verbisseinfluss-beurteilen beschreibt. Eine belegte Dichte-Verbiss-Funktion fehlt; die Weisergatterstudie (boedeker-2023) misst Abschuss, nicht Dichte, und in Südschwarzwald hing der Verbiss nur bei Tanne von der Rehhäufigkeit ab (schwegmann-2023-rehverbiss-schwarzwald).",
-      "ersetzen_durch": "Studie Wilddichte ↔ Verbiss (siehe FEHLENDE-PARAMETER.md)"
+      "begruendung": "Jeder Anteil Verbissrate trifft eine Pflanze unabhängig (Poisson-Treffer), bei großer Rate gesättigt (p < 1). Bis 22.12.2026 hing die Rate linear am Verbissdruck B (Elastizität ≈ 1). Die Schweizer Indikatorflächen zeigen im üblichen Dichtebereich eine flache Beziehung (Elastizität der Tanne rund 0,06, Spanne 0,04–0,25, vb-dw-tanne-elastizitaet-rehindex), die Weisergatter eine Stufe nur unter einem Jagdregime mit Ziel Verbissminderung (boedeker-2023), im Südschwarzwald hing der Verbiss nur bei Tanne von der Rehhäufigkeit ab (verbiss-dosis-wirkung). Die Gegenprüfung der Wildwerte hält einen Exponenten zwischen 0,05 und 0,25 als Regler für tragfähig, eine Schwelle für nicht belegt. Die Potenzform wirkt nur auf die Dichte; der Anteil einer Höhenklasse in Äserhöhe bleibt linear.",
+      "ersetzen_durch": "Dichte-Verbiss-Beziehung mit gezählten Dichten in Deutschland (verbiss-dosis-wirkung, Offene Fragen)"
+    },
+    {
+      "id": "sa-verbiss-dichte-exponent",
+      "groesse": "Exponent ε der Dichte im Verbiss (λ = λ_ref · B^ε)",
+      "wert": 0.15,
+      "spanne": [0.04, 0.25],
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Mitte der Spanne der Kennzahl vb-dw-tanne-elastizitaet-rehindex (0,04–0,25; der Wert 0,06 ist eine Schätzung aus abgelesenen Werten und laut Gegenprüfung nicht als Punktwert belegt). Als Regler im Bereich der Spanne gedacht. Prüfstein: Bei Anwesenheit von Rotwild steigt die Verbisswahrscheinlichkeit in der Schweiz um mindestens 10 % (vb-dw-zuschlag-rot-gams); mit ε = 0,15 ergibt Rotwild bei Referenzdichte zusätzlich zum Reh (Druck 0,69 → 2,15) etwa +16 %. Gilt nur im häufigen Dichtebereich, darunter sa-verbiss-dichte-untergrenze. Mit ε = 1 rechnet das Modul wie bis 22.12.2026.",
+      "ersetzen_durch": "Dichte-Verbiss-Beziehung mit gezählten Dichten"
+    },
+    {
+      "id": "sa-verbiss-dichte-untergrenze",
+      "groesse": "Untergrenze des Dichtebereichs, in dem der Verbiss flach von der Dichte abhängt (Rehwild-Index)",
+      "wert": 2,
+      "einheit": "Stück/km²/Jahr",
+      "status": "spielannahme",
+      "begruendung": "Untere Grenze des häufigen Dichtebereichs (2 bis 18 Stück/km²/Jahr), für den vb-dw-tanne-elastizitaet-rehindex die flache Elastizität angibt. Unterhalb ist keine flache Beziehung belegt; ohne Grenze bliebe der Verbiss bei fast fehlendem Wild hoch (B^ε geht erst bei B = 0 auf null). Deshalb darunter linear bis null. Umrechnung in den Verbissdruck über die Thüringer Reh-Streckendichte (wi-streckendichte-rehwild-th-gesamt-2022), weil der Schweizer Index aus Strecke und Fallwild je Waldfläche gebildet ist; Fallwild und Wald- statt Revierbezug sind dabei vernachlässigt.",
+      "ersetzen_durch": "Dichte-Verbiss-Beziehung mit gezählten Dichten über den ganzen Dichtebereich"
+    },
+    {
+      "id": "sa-hoehenverlust-artweise",
+      "groesse": "Verlorene Jahre Höhenzuwachs je Leittriebverbiss, artweise",
+      "wert": {
+        "buche": 0.5,
+        "fichte": 0.3,
+        "douglasie": 0.3
+      },
+      "einheit": "Jahre",
+      "status": "spielannahme",
+      "begruendung": "Versuche mit Zahlen gibt es nur für Buche, Fichte und Tanne (Gegenprüfung der Wildwerte). Buche: nach starkem Schnitt Rückstand etwa des abgeschnittenen Stücks, 0,3–0,5 Jahreszuwächse (vb-dw-buche-hoehenverlust-starkschnitt), nach Knospenverbiss nicht signifikant; obere Grenze 0,5. Fichte: kein messbarer Verlust (vb-dw-fichte-hoehenverlust-einmalschnitt); 0,3 wie im Vorschlag des Eintrags verbiss-dosis-wirkung, weil wiederholter Verbiss nicht geprüft ist. Douglasie wie Fichte (sa-verbiss-zuordnung). Tanne bleibt bei 2 Jahren (vm-hoehenverlust-leittriebverbiss, obere Grenze): auf Freiflächen etwa 1 Jahr (vb-dw-tanne-hoehenverlust-einmalschnitt), kleine Tannen im Schatten deutlich mehr (vb-dw-tanne-zuwachs-nach-einmal-verbiss-rel). Eiche, Kiefer, Lärche, Edellaub und sonstiges Laubholz bleiben bei 1 Jahr; für Esche passt das, für Ahorn ist es eher zu hoch (vb-dw-kupferschmid-zuwachsminderung-esche-2x). Ein zweiter Vorschlag (verbiss-baumarten-toleranz: Buche und Fichte 1, Edellaub 0,5) widerspricht für Buche und Fichte den Versuchszahlen und ist nicht übernommen.",
+      "ersetzen_durch": "Einzelereignis-Versuche für Eiche, Ahorn, Kiefer, Lärche"
+    },
+    {
+      "id": "sa-zusatzsterben-artfaktor",
+      "groesse": "Artfaktor auf das Zusatzsterben c · p²",
+      "wert": "Buche: Überlebensminderung nach einmaligem Schnitt Buche / Ahorn = 5 / 25 = 0,2; alle anderen Arten 1",
+      "einheit": "Faktor",
+      "status": "spielannahme",
+      "begruendung": "c ist an Tannen geeicht (wi-tanne-zusatzsterben-dauerverbiss). Im Schnittversuch an jungen Pflanzen minderte ein Schnitt das Überleben beim Ahorn um 25, bei der Buche um 5 % (vb-dw-ueberleben-minus-einmalschnitt-*, Schätzung, ob relativ oder in Prozentpunkten offen); im Bergmischwald-Zaunversuch zeigte die Buche bei 29 % Verbiss keinen Überlebensunterschied (vb-dw-buche-elkateb-verbiss-ohne-ueberlebensunterschied). Ahorn, Eiche (Pflanzenzahl ohne Zaun signifikant geringer, vb-dw-meta-eiche-anzahl) und die übrigen Arten bleiben wie Tanne. Prüfung: Der zweite Tannenversuch (vb-dw-tanne-zusatzsterben-jahr-kolly, 4,5 %/a) passt zu c, wenn p als Verbiss eines Starkjahrs gelesen wird (verbiss-dosis-wirkung, Bedeutung für die Simulation 4). Eine Schwelle (Eiberle-Grenzwerte) oder Sättigung statt der Parabel ist umstritten und nicht umgesetzt.",
+      "ersetzen_durch": "Sterberaten nach Verbisshäufigkeit für Eiche, Ahorn und Buche (Lücke 11)"
     },
     {
       "id": "sa-schwerpunktbejagung-faktor",
@@ -175,7 +279,7 @@
       "wert": 0.8,
       "einheit": "Faktor",
       "status": "spielannahme",
-      "begruendung": "Schwerpunktbejagung soll Wild von Verjüngungsflächen fernhalten; die ThürEGVO verlangt intensive Bejagung schadensgefährdeter Flächen (thueregvo-2014 § 2), beziffert die Wirkung aber nicht. Die Wirkung der früheren Rehwildjagdzeit auf den Verbiss konnte die Landesregierung weder belegen noch widerlegen (tlt-2023-drs-7-7668-rehwild). Der Faktor ist bewusst mäßig.",
+      "begruendung": "Schwerpunktbejagung soll Wild von Verjüngungsflächen fernhalten; die ThürEGVO verlangt intensive Bejagung schadensgefährdeter Flächen (thueregvo-2014 § 2), beziffert die Wirkung aber nicht. Die Wirkung der früheren Rehwildjagdzeit auf den Verbiss konnte die Landesregierung weder belegen noch widerlegen (tlt-2023-drs-7-7668-rehwild). Nächstliegende Werte (verbiss-dosis-wirkung, Bedeutung für die Simulation 2): Jagdregime A gegen B 0,79 bzw. 0,81 (wi-verbiss-regime-*), Stufe 0,53 → 0,41 ab etwa 8 Rehen je 100 ha (vb-dw-boedeker-edellaub-*), Bundesforste 34 → 18 %. 0,8 liegt am vorsichtigen Ende. Seit 22.12.2026 gilt der Faktor als Wirkung eines Jagdregimes mit deutlich mehr Abschuss und dem Ziel Verbissminderung (Regime A), nicht als Zusatz zum üblichen Abschuss; weil die Dichte nur flach wirkt (sa-verbiss-dichte-exponent), ist er der Hauptweg, über die Jagd den Verbiss zu senken.",
       "ersetzen_durch": "Studie zur Verbisswirkung von Schwerpunktbejagung"
     },
     {
@@ -194,7 +298,7 @@
       },
       "einheit": "–",
       "status": "spielannahme",
-      "begruendung": "Die Thüringer Inventur nennt neue Schälschäden nur für Fichte, Buche und Edellaubholz (pefc-thueringen-2015-waldbericht, Tab. 4.39). Tanne und Douglasie wie Fichte, ALN wie Edellaubholz; Eiche, Kiefer, Lärche ohne Schäle, weil kein Thüringer Wert vorliegt (bundesweit sind auch Kiefer und Douglasie geschält, wi-schaele-stammanteil-fichte-bwi2 und Quelle dort).",
+      "begruendung": "Die Thüringer Inventur nennt neue Schälschäden mit Landeswerten für Fichte, Buche und Edellaubholz (pefc-thueringen-2015-waldbericht, Tab. 4.39); Eiche, Kiefer und Lärche erfasst sie auch, Landeswerte dafür stehen aber nicht in der Wissensbasis (Gegenprüfung der Wildwerte). Tanne und Douglasie wie Fichte, ALN wie Edellaubholz. Eiche, Kiefer und Lärche rechnen seit 22.12.2026 nicht mehr mit null, sondern mit der Fichtenrate × Verhältnis der geschälten Stammanteile in der BWI 2022 Thüringen (sa-schaele-nebenbaumarten).",
       "ersetzen_durch": "Thüringer Schälprozente weiterer Baumarten"
     },
     {
@@ -203,8 +307,17 @@
       "wert": "neue Schälschäden je Jahr bei Rotwild-Referenzdichte",
       "einheit": "–",
       "status": "spielannahme",
-      "begruendung": "Die Inventur gibt neue Schälschäden je Aufnahme an; Aufnahmeintervall und Bezugsfläche stehen nicht in der Wissensbasis. Das Modul liest sie als jährliche Rate bei landesüblicher Rotwilddichte im Einstandsgebiet.",
+      "begruendung": "Die Inventur gibt neue Schälschäden je Aufnahme an; Sommer- und Winterschäle werden dabei zusammen gezählt (Gegenprüfung der Wildwerte). Aufnahmeintervall und Bezugsfläche stehen nicht in der Wissensbasis. Das Modul liest die Werte als jährliche Rate bei landesüblicher Rotwilddichte im Einstandsgebiet. Unabhängige Prüfung seit 22.12.2026: Die BWI 2022 misst in Thüringen 0,99 % der Fichten ab 7 cm BHD mit Schäle jünger als 12 Monate (vb-sc-bwi-th-fichte-neuschaele-2022, ganze Waldfläche); das Modul ergibt im Landesmittel (Rotwild auf rund einem Fünftel der Fläche) rund 1,1 %/a im BHD-Bereich 4–20 cm. Die Lesart als Jahresrate passt damit in der Größenordnung.",
       "ersetzen_durch": "Methodenbeschreibung der Thüringer Schälinventur"
+    },
+    {
+      "id": "sa-schaele-nebenbaumarten",
+      "groesse": "Schälrate von Eiche, Kiefer und Lärche",
+      "wert": "Rate Fichte × (geschälter Stammanteil der Art / geschälter Stammanteil Fichte), BWI 2022 Thüringen (vb-sc-bwi-th-*-schaele-gesamt-2022): Eiche 0,2/34,5, Kiefer 0,9/34,5, Lärche 2,0/34,5",
+      "einheit": "Faktor",
+      "status": "spielannahme",
+      "begruendung": "Die Gegenprüfung der Wildwerte stützt den Vorschlag, Eiche, Kiefer und Lärche nicht mit null zu rechnen. Jahresraten liegen für sie nicht vor, wohl aber der Anteil geschälter Stämme (alte und neue Schäle) ab 7 cm BHD aus der BWI 2022 für Thüringen. Das Verhältnis der aufgelaufenen Anteile wird als Verhältnis der Jahresraten gelesen; das setzt gleiche Verweildauer der Schälnarben im Stammanteil voraus (nicht belegt). Toleranzwerte gibt es für diese Arten nicht.",
+      "ersetzen_durch": "Thüringer Schälprozente für Eiche, Kiefer, Lärche"
     },
     {
       "id": "sa-schaele-bhd-alle-arten",
@@ -276,10 +389,7 @@
       "status": "spielannahme",
       "begruendung": "Die Grenzen verhindern, dass ein extremes Angebot den Verbiss auf null drückt oder vervielfacht. Mit dem gemessenen δ (rund 0,1) werden sie erst bei mehr als dem 10⁶-Fachen bzw. einem Millionstel des Bezugsangebots erreicht, wirken also praktisch nicht. Früher (δ = 0,5, Spielannahme) erreichte eine Pflanzung von 2 750/ha die Untergrenze; die BWI-Verjüngungsaufnahme zeigt keinen so starken Verdünnungseffekt.",
       "ersetzen_durch": "Messungen des Verbissprozents bei sehr hohen und sehr niedrigen Pflanzenzahlen (über 100 000 bzw. unter 500 je ha)",
-      "grenzen": [
-        0.25,
-        4
-      ]
+      "grenzen": [0.25, 4]
     },
     {
       "id": "sa-winterfaktor-mild",
@@ -404,6 +514,764 @@
       "status": "spielannahme",
       "begruendung": "Die kalibrierte Ansamung des Kerns enthält nur Pflanzen, die später einwachsen (Kern-Prüfbericht 13.1); im Gleichgewicht stehen deshalb rund 140–480 Pflanzen/ha in Äserhöhe, gemessen sind im Thüringer Mittel 5 043 (wi-bwi2022-aesungspflanzen-th). Die Differenz zählt als Äsung, die der Kern nicht abbildet. Pflanzungen und Naturverjüngung über dem Gleichgewicht kommen hinzu. Die gemessene Pflanzenzahl hängt in Thüringen kaum von der Grundfläche ab (3 842–6 116/ha), deshalb ein fester Wert.",
       "ersetzen_durch": "Kernschicht mit gemessenen Keimlings- und Jungpflanzenzahlen (Ansamung und frühes Sterben getrennt kalibriert)"
+    },
+    {
+      "id": "sa-nw-fuchs-kapazitaet",
+      "groesse": "Tragfähigkeit K des Fuchses im Spielrevier (Frühjahrsbestand Altfüchse)",
+      "wert": 2.5,
+      "spanne": [2, 3],
+      "einheit": "Füchse je 100 ha",
+      "status": "spielannahme",
+      "begruendung": "Vorschlag im Eintrag praedatorenbejagung-wirkung (Bedeutung für die Simulation, Gleichung 1, dort als A gekennzeichnet). Untergrenze aus der Thüringer Schätzung von rund 1,8 Altfüchsen je 100 ha (wa-fuchs-altfuechse-je-100ha-th-schaetzung, Status Schätzung, Mindestwert). Die französische Tragfähigkeit liegt im Mittel bei 1,5 je km² mit 0,9–8,3 je Gebiet (wa-fuchs-tragfaehigkeit-frankreich); sie ist nicht auf Thüringen übertragen.",
+      "ersetzen_durch": "Gemessene Fuchsdichte (Frühjahr) und Tragfähigkeit in Thüringer Revieren"
+    },
+    {
+      "id": "sa-nw-fuchs-untergrenze",
+      "groesse": "Untergrenze der Fuchsdichte unter Bejagung, Anteil der Tragfähigkeit",
+      "wert": 0.28,
+      "spanne": [0.25, 0.32],
+      "einheit": "Anteil von K",
+      "status": "spielannahme",
+      "begruendung": "In Nordfrankreich drückte selbst eine Entnahme von 30–176 % des Bestands die Spätwinterdichte nie unter 25–32 % der Tragfähigkeit (lieury-2015-kompensation-fuchsbejagung, S. 429–430, im Eintrag praedatorenbejagung-wirkung als B). Messwert ohne eigene Kennzahl; die Übertragung auf die Spieltragfähigkeit ist Annahme.",
+      "ersetzen_durch": "Kennzahl zur Untergrenze aus lieury-2015 und Messungen aus deutschen Revieren"
+    },
+    {
+      "id": "sa-nw-fuchs-kopplung-vollflaeche",
+      "groesse": "Koordiniert bejagte Fläche, ab der die Fuchsentnahme voll auf den örtlichen Bestand wirkt (Revierkopplung)",
+      "wert": 500,
+      "einheit": "ha",
+      "status": "spielannahme",
+      "begruendung": "Form: Anteil wirksamer Entnahme = min(1, koordiniert bejagte Fläche / 500 ha). Der Eintrag praedatorenbejagung-wirkung schlägt vor: Einzelrevier ohne Nachbarn rund 0,2, Hegegemeinschaft über 500 ha rund 1 (A). Gestützt auf: Nestraubrisiko hing an der Fuchshäufigkeit im Umkreis von 1,6 km, nicht an der eigenen Strecke (kaemmerle-2019-fuchsbejagung-kunstnester, S. 5–7); die Fachbehörde verlangt mehr als 500 ha (nlwkn-2024-baustein-v-praedationsmanagement, S. 1–2). Ein Revier von 100 ha ergibt 0,2.",
+      "ersetzen_durch": "Messung der Fuchsdichte bei abgestufter koordinierter Bejagung"
+    },
+    {
+      "id": "sa-nw-fuchswirkung-bodenbrueter",
+      "groesse": "Wählbare Annahme: Anteil der rechnerischen Fuchswirkung, der bei Bodenbrütern ankommt",
+      "wert": 0.25,
+      "spanne": [0, 1],
+      "einheit": "Anteil",
+      "status": "spielannahme",
+      "begruendung": "Streitig (Eintrag praedatorenbejagung-wirkung, Status umstritten; nachrecherche 21.12.2026). 0 = Lager ‚Revier- und Prämienjagd bringt nichts‘ (kaemmerle-2019, lieury-2015, pepin-2025: kein messbarer Effekt; Prädatorenwechsel nur sekundär); 1 = volle Wirkung nach den britischen Kontrollversuchen, die nur aus zweiter Hand belegt sind (gottschalk-beeke-2013, S. 110; hopgood-dimbleby-2023). Standard vorsichtig 0,25: eine Spielsetzung, kein Messwert. Skaliert den Rebhuhnzuschlag und den Fuchsanteil am Nestverlust.",
+      "ersetzen_durch": "Primärzahlen der britischen Versuche und Ergebnisse der baden-württembergischen Erfolgskontrolle (bis 2028)"
+    },
+    {
+      "id": "sa-nw-nestverlust-fuchsanteil",
+      "groesse": "Anteil des Fuchses an den Nestverlusten von Bodenbrütern",
+      "wert": 0.432,
+      "einheit": "Anteil",
+      "status": "spielannahme",
+      "begruendung": "Messwert aus Kunstnestern im Südschwarzwald: Fuchs 43,2 % der Verluste, Marder rund 38 % (Anmerkung zu wa-kunstnest-raub-schwarzwald; kaemmerle-2019-fuchsbejagung-kunstnester, S. 5). Steht nur in der Anmerkung, nicht als eigene Kennzahl; die Übertragung auf alle Bodenbrüter und das Offenland ist Annahme (Eintrag praedatorenbejagung-wirkung, Wirkung auf Zeigerarten).",
+      "ersetzen_durch": "Eigene Kennzahl zum Fuchsanteil und Messungen an echten Gelegen im Offenland"
+    },
+    {
+      "id": "sa-nw-dachs-zuwachs",
+      "groesse": "Höchste jährliche Zuwachsrate r des Dachses",
+      "wert": 0.3,
+      "einheit": "Anteil je Jahr",
+      "status": "spielannahme",
+      "begruendung": "Vorschlag im Eintrag praedatorenbejagung-wirkung, Gleichung 2 (A, offen). Würfe 2–5 sind belegt, Überlebensraten nicht (nachrecherche 21.12.2026). Mit K = 1,2 trägt r = 0,3 höchstens 0,09 Dachse je 100 ha und Jahr nachhaltig, weniger als die Thüringer Strecke (wa-dachs-strecke-je-100ha-th-2024-25); siehe Prüfbericht.",
+      "ersetzen_durch": "Überlebens- und Fortpflanzungsraten mitteleuropäischer Dachse"
+    },
+    {
+      "id": "sa-nw-dachs-kapazitaet",
+      "groesse": "Tragfähigkeit K des Dachses",
+      "wert": 1.2,
+      "einheit": "Dachse je 100 ha",
+      "status": "spielannahme",
+      "begruendung": "Vorschlag im Eintrag praedatorenbejagung-wirkung, Gleichung 2 (A); das dort genannte kontinentale Mittel von 0,63 Dachsen je 100 ha liegt nicht als Kennzahl vor. Muss über dem Startwert (2 × 0,42 Gehecke) liegen.",
+      "ersetzen_durch": "Gemessene Dachsdichten in Thüringer Mittelgebirgsrevieren"
+    },
+    {
+      "id": "sa-nw-dachs-altdachse-je-geheck",
+      "groesse": "Altdachse je besetztem Geheck (Umrechnung der Geheckkartierung)",
+      "wert": 2,
+      "einheit": "Dachse je Geheck",
+      "status": "spielannahme",
+      "begruendung": "Der Eintrag praedatorenbejagung-wirkung nennt als Startwert 0,84 Dachse je 100 ha (Schätzung aus WILD); das ist die Geheckdichte 0,42 (wa-dachs-gehecke-th-2019) mal 2. Der Faktor ist nicht belegt.",
+      "ersetzen_durch": "Belegte Gruppengröße je Dachsbau in Mitteleuropa"
+    },
+    {
+      "id": "sa-nw-waschbaer-kapazitaet-trocken",
+      "groesse": "Tragfähigkeit des Waschbären im trockenen Mittelgebirgswald, Anteil der Müritz-Dichte",
+      "wert": 0.5,
+      "einheit": "Anteil",
+      "status": "spielannahme",
+      "begruendung": "Die Müritz-Dichte (wa-waschbaer-dichte-mueritz, 3,8–5,7 je km², nahe Kapazität) gilt für gewässerreichen Tieflandbuchenwald. Für Thüringer Mittelgebirgsreviere ohne Gewässer schlagen die Einträge waschbaer-thueringen und praedatorenbejagung-wirkung die halbe Dichte vor (A). Zwischen trocken und gewässerreich wird linear gemischt (Regler Lebensraum).",
+      "ersetzen_durch": "Waschbärdichte in Thüringer Mittelgebirgsrevieren"
+    },
+    {
+      "id": "sa-nw-waschbaer-start",
+      "groesse": "Startdichte Waschbär, Anteil der Tragfähigkeit",
+      "wert": 1,
+      "einheit": "Anteil",
+      "status": "spielannahme",
+      "begruendung": "In Thüringen gilt der Waschbär als überall vorhanden (Eintrag waschbaer-thueringen); im Müritz-Gebiet lag der Bestand nahe der Kapazität (wa-waschbaer-dichte-mueritz). Die steigende Strecke (wa-waschbaer-streckenzuwachs-th-2014-2025, 6,4 %/Jahr) ist Strecke, kein Bestandszuwachs. Thüringer Dichten fehlen.",
+      "ersetzen_durch": "Gemessene Waschbärdichte in Thüringen"
+    },
+    {
+      "id": "sa-nw-waschbaer-jagd-kopplung",
+      "groesse": "Wirksamer Anteil der Waschbärentnahme am örtlichen Bestand",
+      "wert": "min(1, koordiniert bejagte Fläche / größtes Jahresstreifgebiet nicht etablierter Rüden); an einer abgegrenzten Insel (Teichgebiet, eingezäuntes Biotop) 1",
+      "einheit": "Anteil",
+      "status": "spielannahme",
+      "begruendung": "Eintrag praedatorenbejagung-wirkung, Gleichung 3: Jagd wirkt nur als Dauereingriff an Inseln (A); Eintrag waschbaer-thueringen: flächige Jagd kaum (umstrittene Spielannahme). Bezugsfläche ist das größte Jahresstreifgebiet nicht etablierter Rüden (wa-waschbaer-streifgebiet-floater-max, 3.824 ha), weil diese frei gewordene Reviere auffüllen; mit dem Streifgebiet etablierter Rüden (wa-waschbaer-streifgebiet-jahr-ruede, 583 ha) als Bezug würde schon die Strecke eines mittleren Reviers den Bestand auslöschen, was der steigenden Thüringer Strecke widerspricht. Ein Revier von 300 ha ergibt rund 0,08.",
+      "ersetzen_durch": "Messung der Wirkung flächiger und örtlicher Waschbärbejagung"
+    },
+    {
+      "id": "sa-nw-waschbaer-hoehlenbrueter-form",
+      "groesse": "Verlust an Jungvögeln von Höhlenbrütern durch Waschbären, Form",
+      "wert": "Verlust = Müritz-Spanne × Dichte / Müritz-Dichte",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Belegt ist nur die Spanne 0,8–6,2 % bei Müritz-Dichte (wa-waschbaer-praedation-jungvoegel-anteil). Die lineare Skalierung mit der Dichte ist Annahme; Manschetten sind hier nicht abgebildet (keine geladene Kennzahl).",
+      "ersetzen_durch": "Messungen des Waschbäreinflusses auf Höhlenbrüter bei verschiedenen Dichten"
+    },
+    {
+      "id": "sa-nw-feldhase-winterueberleben",
+      "groesse": "Überleben des Feldhasen vom Herbst bis zum nächsten Frühjahr (ohne Strecke)",
+      "wert": 0.85,
+      "einheit": "Anteil",
+      "status": "spielannahme",
+      "begruendung": "Eintrag praedatorenbejagung-wirkung, Gleichung 5 (A, so gewählt, dass die Thüringer Reihe im Mittel etwa stabil bleibt). Wintersterblichkeit ist nicht belegt (Datenlage je Art). Mit dem mittleren Nettozuwachs der Thüringer Referenzgebiete 2020–2024 ergibt sich ohne Strecke ein Faktor von rund 0,98 je Jahr.",
+      "ersetzen_durch": "Gemessene Wintersterblichkeit des Feldhasen in Mitteldeutschland"
+    },
+    {
+      "id": "sa-nw-feldhase-koeff-blueh",
+      "groesse": "Zunahme des Nettozuwachses des Feldhasen je Prozentpunkt Blüh- und Bracheanteil",
+      "wert": 0.1,
+      "einheit": "je Prozentpunkt",
+      "status": "spielannahme",
+      "begruendung": "Eintrag praedatorenbejagung-wirkung, Gleichung 5 (Koeffizient A). Die Richtung ist im Arteintrag niederwild-feldhase-kaninchen beschrieben (Brachen und Blühstreifen heben den Zuwachs), die Stärke nicht gemessen.",
+      "ersetzen_durch": "Auswertung WILD-Referenzgebiete nach Flächennutzung"
+    },
+    {
+      "id": "sa-nw-feldhase-koeff-wald",
+      "groesse": "Abnahme des Nettozuwachses des Feldhasen je Prozentpunkt Waldanteil",
+      "wert": 0.005,
+      "einheit": "je Prozentpunkt",
+      "status": "spielannahme",
+      "begruendung": "Eintrag praedatorenbejagung-wirkung, Gleichung 5 (Koeffizient A, mit negativem Vorzeichen). Richtung nach Arteintrag niederwild-feldhase-kaninchen (mehr Wald senkt die Dichte), Stärke nicht gemessen.",
+      "ersetzen_durch": "Auswertung WILD-Referenzgebiete nach Waldanteil"
+    },
+    {
+      "id": "sa-nw-feldhase-obergrenze",
+      "groesse": "Obergrenze der Frühjahrsdichte des Feldhasen im Spiel",
+      "wert": 29.2,
+      "einheit": "Hasen je 100 ha Offenland",
+      "status": "spielannahme",
+      "begruendung": "Der Eintrag nennt keine Tragfähigkeit; ohne Grenze wächst der Bestand bei hohem Blühanteil ohne Ende. Gewählt ist das höchste Einzelgebiet im Thüringer Becken 1994 (Anmerkung zu wa-feldhase-dichte-thueringer-becken-1994: Spanne 9,9–29,2), also eine in Thüringen gemessene Dichte, keine Kapazität.",
+      "ersetzen_durch": "Belegte Höchstdichten oder Tragfähigkeit des Feldhasen in mitteldeutscher Feldflur"
+    },
+    {
+      "id": "sa-nw-rebhuhn-lambda-stufen",
+      "groesse": "Jährlicher Faktor λ des Rebhuhns nach dem Blüh- und Bracheanteil am Acker (Stützstellen, dazwischen linear)",
+      "wert": {
+        "1": 1.0,
+        "3": 1.2,
+        "5": 1.2,
+        "7": 2.1
+      },
+      "einheit": "Faktor je Jahr (Schlüssel: Prozent Blüh- und Bracheanteil)",
+      "status": "spielannahme",
+      "begruendung": "Eintrag praedatorenbejagung-wirkung, Gleichung 6 und Arteintrag rebhuhn-fasan-thueringen: unter 1 % Stagnation, 3–5 % deutlicher Anstieg, um 7 % örtlich bis zum Zehnfachen in drei Jahren (Göttinger Werte, gottschalk-beeke-2013; 2,1³ ≈ 9,3). Die Stufen und die lineare Verbindung sind Annahme.",
+      "ersetzen_durch": "Kennzahlen zur Bestandsentwicklung des Rebhuhns nach Maßnahmenanteil"
+    },
+    {
+      "id": "sa-nw-rebhuhn-obergrenze",
+      "groesse": "Obergrenze der Rebhuhndichte je 100 ha geeigneter Struktur",
+      "wert": 100,
+      "einheit": "Paare je 100 ha geeigneter Struktur",
+      "status": "spielannahme",
+      "begruendung": "Eintrag praedatorenbejagung-wirkung, Gleichung 6 (A); Arteintrag rebhuhn-fasan-thueringen: rund 1 Paar je ha geeigneter Struktur. Geeignete Struktur ist im Modul der Blüh- und Bracheanteil; die Grenze bremst nur Wachstum, sie senkt keinen vorhandenen Bestand.",
+      "ersetzen_durch": "Belegte Höchstdichten des Rebhuhns auf Maßnahmenflächen"
+    },
+    {
+      "id": "sa-nw-rebhuhn-praedatorenzuschlag",
+      "groesse": "Zuschlag auf λ des Rebhuhns bei wirksamer koordinierter Prädatorenkontrolle (volle Fuchswirkung)",
+      "wert": 1.4,
+      "spanne": [1.375, 1.518],
+      "einheit": "Faktor je Jahr",
+      "status": "spielannahme",
+      "begruendung": "Aus 2,6- bis 3,5-facher Dichte nach drei Jahren in britischen Kontrollversuchen (nur sekundär: gottschalk-beeke-2013, S. 110; hopgood-dimbleby-2023, S. 6; Angaben nicht deckungsgleich): 2,6^(1/3) ≈ 1,375, 3,5^(1/3) ≈ 1,518; der Eintrag praedatorenbejagung-wirkung nennt 1,4 (A). Wirkt im Modul nur mit dem Anteil sa-nw-fuchswirkung-bodenbrueter.",
+      "ersetzen_durch": "Primärdaten der britischen Versuche (Tapper u. a. 1996 und Folgearbeiten)"
+    },
+    {
+      "id": "sa-nw-rebhuhn-zuschlag-schwelle",
+      "groesse": "Fuchsdichte, unter der der Rebhuhnzuschlag greift, Anteil der Tragfähigkeit",
+      "wert": 0.6,
+      "einheit": "Anteil von K",
+      "status": "spielannahme",
+      "begruendung": "Eintrag praedatorenbejagung-wirkung, Gleichung 6: Zuschlag nur, wenn die Fuchsgleichung tatsächlich unter 0,6 · K sinkt (A). Verhindert, dass bloße Strecke ohne Dichtesenkung wirkt.",
+      "ersetzen_durch": "Belegte Schwellendichte des Fuchses für eine Wirkung auf Bodenbrüter"
+    },
+    {
+      "id": "sa-nw-rebhuhn-zuschlag-jahre",
+      "groesse": "Höchstzahl aufeinanderfolgender Jahre mit Rebhuhnzuschlag",
+      "wert": 3,
+      "einheit": "Jahre",
+      "status": "spielannahme",
+      "begruendung": "Eintrag praedatorenbejagung-wirkung, Gleichung 6: λ · 1,4 für drei Jahre, weil die britischen Werte die Dichte nach drei Jahren beschreiben (A). Danach nur noch der Grundfaktor.",
+      "ersetzen_durch": "Zeitreihen aus Kontrollversuchen über mehr als drei Jahre"
+    },
+    {
+      "id": "sa-zaehl-stunden-je-personentag",
+      "groesse": "Arbeitsstunden je Personentag (Umrechnung von Personentagen und Auswertungsdauer)",
+      "wert": 8,
+      "einheit": "Stunden",
+      "status": "spielannahme",
+      "begruendung": "Die Wissensbasis nennt Aufwände teils in Personentagen (bs-losung-aufwand-revier-th, bs-koerperweiser-aufwand). Für den Vergleich in Arbeitsstunden und für die Dauer der Bildsichtung gilt ein üblicher Arbeitstag; eine Kennzahl dazu gibt es nicht.",
+      "ersetzen_durch": "Tarifliche Arbeitszeit im Forst (Kennzahl der Wissensbasis)"
+    },
+    {
+      "id": "sa-zaehl-kamera-cv-wurzel",
+      "groesse": "Bezugszahl der Kamerastandorte und Form CV(n) = max(CV_min, CV_20 · √(20/n)) der REM-Streuung",
+      "wert": 20,
+      "einheit": "Kamerastandorte",
+      "status": "spielannahme",
+      "begruendung": "Eigene Annahme, nur an zwei Eichpunkten belegt (nachrecherche.md, Abschnitt Wildkameras; Eintrag wildkameras, Bedeutung für die Simulation, Punkt 3): CV bei 20 Kameras wk-rem-cv-reh-20kameras, wk-rem-cv-rothirsch-20kameras; Untergrenze wk-rem-cv-reh-60kameras (bei 60 Standorten, die Wurzelformel trifft sie fast genau), wk-rem-cv-rothirsch-plateau. Die Wurzel folgt daraus, dass die Streuung fast ganz aus den Unterschieden zwischen Standorten kommt (howe-2017, henrich-2022).",
+      "ersetzen_durch": "Streuung der REM-Schätzung bei mehreren Kamerazahlen im selben Gebiet (Feldversuch oder Simulation mit gemessener Klumpung)"
+    },
+    {
+      "id": "sa-zaehl-kamera-cv-andere-arten",
+      "groesse": "REM-Streuung für Schwarz-, Dam- und Muffelwild",
+      "wert": "CV_20 = wk-rem-cv-mittel-20kameras, CV_min = wk-rem-cv-reh-60kameras",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Für diese Arten gibt es keine eigene Streuungsangabe. Der Mittelwert über alle Arten der österreichischen Reviere (0,45) und die niedrigste belegte Untergrenze (Reh 0,24) sind die vorsichtigste Übertragung; Wildschweine klumpen vermutlich stärker (Rotten).",
+      "ersetzen_durch": "REM-Streuung je Art aus mitteleuropäischen Kameranetzen (z. B. ENETWILD-Erhebungen beim Wildschwein)"
+    },
+    {
+      "id": "sa-zaehl-kamera-verhalten",
+      "groesse": "Systematischer Fehler einer Kamera-Dichteschätzung bei sauberem Vorgehen",
+      "wert": "unverzerrt im Mittel; je Durchgang fester Faktor gleichverteilt (log) in 1 ± wk-verhalten-fehler-max",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "In 13 spanischen Feldvergleichen stimmte REM weitgehend mit Referenzverfahren überein (palencia-2022, S. 675–677); verhaltensbedingt lagen einzelne Jahreszeiten bis 19 % daneben (wk-verhalten-fehler-max). Die Verteilung innerhalb der Spanne ist nicht belegt. Der Streit REM gegen CTDS beim Reh (Faktor 2–3) ist damit nicht abgebildet.",
+      "ersetzen_durch": "Abgleich von REM-Dichten mit Kotgenetik oder Totalzählung in Mitteleuropa"
+    },
+    {
+      "id": "sa-zaehl-kamera-wechsel-uebertragung",
+      "groesse": "Mehrerfassung an Wechseln für alle Arten",
+      "wert": "Faktor 1 + wk-wechsel-erfassung-hirsch",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Belegt ist nur die Erfassungswahrscheinlichkeit des Weißwedelhirsches am Wechsel (+24 %, kolowski-forrester-2017); die Aufnahmezahl stieg je nach Art bis zum 9,7-Fachen (wk-wechsel-aufnahmen-max), was als Dichtefehler übertrieben wäre. Der Wert ist eine Untergrenze der Überschätzung. Kirrungen sind nicht belegt und nicht wählbar.",
+      "ersetzen_durch": "Erfassungsfaktor an Wechseln und Kirrungen für Reh, Rot- und Schwarzwild"
+    },
+    {
+      "id": "sa-zaehl-kamera-besuch-stunden",
+      "groesse": "Arbeitszeit je Kamera und Besuch (Aufstellen, Kontrolle oder Abbau, einschließlich Weg)",
+      "wert": 0.5,
+      "spanne": [0.25, 1],
+      "einheit": "Stunden",
+      "status": "spielannahme",
+      "begruendung": "Die Quellen nennen Kontrollen je Jahr (wk-kontrollen-jahr), aber keine Zeit je Besuch; die Personalkosten sind in henrich-2021 (Tab. 4) ausdrücklich nicht enthalten. Eine halbe Stunde mit Fußweg im Revier ist eine Spielschätzung.",
+      "ersetzen_durch": "Zeitaufwand je Kamerabesuch aus einem Monitoringprojekt"
+    },
+    {
+      "id": "sa-zaehl-losung-traktflaeche",
+      "groesse": "Fläche eines Losungstrakts (Eberswalder Verfahren)",
+      "wert": 100,
+      "einheit": "m²",
+      "status": "spielannahme",
+      "begruendung": "Im Eintrag bestandsschaetzung-verfahren, Abschnitt 1, belegt (tottewitz-1996-losungszaehlung-thueringen, S. 116; voth-meyer-2015, S. 98–100), aber ohne eigene Kennzahl.",
+      "ersetzen_durch": "Kennzahl Traktfläche in wissen/zahlen/bestandsschaetzung.json"
+    },
+    {
+      "id": "sa-zaehl-losung-liegezeit",
+      "groesse": "Liegezeit zwischen Räumung und Zählung (Eberswalder Verfahren)",
+      "wert": 100,
+      "einheit": "Tage",
+      "status": "spielannahme",
+      "begruendung": "Im Eintrag bestandsschaetzung-verfahren, Abschnitt 1, als „rund 100 Tage“ belegt (Räumung zu Winterbeginn, Zählung nach der Schneeschmelze), ohne eigene Kennzahl. Dient auch als Wartezeit bis zum Ergebnis; die Dauer der Auswertung ist nicht belegt.",
+      "ersetzen_durch": "Kennzahl Liegezeit und Auswertungsdauer"
+    },
+    {
+      "id": "sa-zaehl-losung-raster",
+      "groesse": "Rasterweite der Losungstrakte (Vorgabe, wenn keine Traktzahl gewählt ist)",
+      "wert": 600,
+      "einheit": "m",
+      "status": "spielannahme",
+      "begruendung": "Eberswalder Raster 500 m, später 600 m (Eintrag bestandsschaetzung-verfahren, Abschnitt 1; Bezug der Kennzahl bs-losung-trakte-forstamt-th). Ein Trakt je 36 ha.",
+      "ersetzen_durch": "Kennzahl Rasterweite"
+    },
+    {
+      "id": "sa-zaehl-losung-genauigkeit-95",
+      "groesse": "Bezugszahl gezählter Haufen und Deutung der Genauigkeitsangabe der Losungszählung",
+      "wert": 100,
+      "einheit": "Losungshaufen",
+      "status": "spielannahme",
+      "begruendung": "±20 % bei 100 Haufen (bs-losung-genauigkeit-100-haufen) und ±10 % ab 400 (dort Anmerkung) passen zu einer Streuung proportional 1/√Haufen. Das ± wird als 95-%-Bereich gelesen; die Quelle sagt das nicht ausdrücklich.",
+      "ersetzen_durch": "Varianzangabe der Losungszählung mit Definition des Bereichs"
+    },
+    {
+      "id": "sa-zaehl-losung-winterstreuung",
+      "groesse": "Witterungsbedingte Streuung der Losungszählung von Winter zu Winter",
+      "wert": "σ = (ln(1 + hi) − ln(1 + lo)) / 2 / 1,96 / √2 aus bs-losung-jahresschwankung-rotwild",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Belegt sind Sprünge des errechneten Bestands von −60 bis +62 % zwischen zwei Wintern (bs-losung-jahresschwankung-rotwild). Die halbe Spannweite auf der Log-Skala gilt als 95-%-Bereich des Verhältnisses zweier unabhängiger Winterfaktoren; daraus σ je Winter (rund 0,25). Ein echter Bestandswandel steckt in den Sprüngen mit drin, die Streuung ist deshalb eher zu hoch.",
+      "ersetzen_durch": "Losungszählungen über mehrere Winter bei bekanntem Bestand"
+    },
+    {
+      "id": "sa-zaehl-losung-ratenfaktor-alle-arten",
+      "groesse": "Unbekannter Fehler der Defäkationsrate, für alle Arten wie beim Reh",
+      "wert": "fester Faktor je Revier in [R_Eberswalde/R_UK; R_UK/R_Eberswalde] (Reh)",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Eberswalder (14) und britische Rate (20) beim Reh widersprechen sich (bs-losung-defaekation-reh-eberswalde, bs-losung-defaekation-reh-uk); welche gilt, ist offen. Das Spiel rechnet mit der Eberswalder Rate (ostdeutscher Standard) und setzt die wahre Rate unbekannt in diese Spanne. Muffel wie Reh (Anmerkung zu bs-losung-defaekation-reh-eberswalde). Zerfallszeiten (bs-losung-zerfall-faktor) sind bei der Räumungszählung nicht direkt wirksam und nicht abgebildet.",
+      "ersetzen_durch": "Thüringer Eichung der Defäkationsraten je Art"
+    },
+    {
+      "id": "sa-zaehl-scheinwerfer-nachtstreuung",
+      "groesse": "Streuung einer Scheinwerferzählung zwischen Zählnächten",
+      "wert": "σ = |ln(bs-scheinwerfer-nacht-abweichung)| / √2",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Belegt ist nur ein Paar von Nächten: die dritte Nacht ergab 73 % der ersten (bs-scheinwerfer-nacht-abweichung). Dieser Unterschied gilt als eine Standardabweichung der Differenz zweier Nächte (σ ≈ 0,22, im Eintrag ±15–25 %); das Mittel aus k Nächten streut mit σ/√k.",
+      "ersetzen_durch": "Wiederholungszählungen über mehrere Nächte und Jahre"
+    },
+    {
+      "id": "sa-zaehl-scheinwerfer-kahlwild-gleich-weiblich",
+      "groesse": "Kahlwild und Hirsche aus dem Frühjahrsbestand des Moduls",
+      "wert": "Kahlwild = weiblicher Bestand, Hirsche = männlicher Bestand",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Das Modul führt nur weiblich und männlich (README); junge Hirsche, die als Kahlwild angesprochen würden, sind nicht getrennt. Bei ausgeglichenem Verhältnis ergibt sich mit bs-scheinwerfer-erfassung-kahlwild und -hirsche eine Gesamterfassung von 45 %, wie sie im Hunsrück 2012 gegen die Genetik gemessen wurde (Eintrag bestandsschaetzung-verfahren, Abschnitt 3).",
+      "ersetzen_durch": "Alters- und Geschlechtsklassen im Bestandsmodell"
+    },
+    {
+      "id": "sa-zaehl-scheinwerfer-stunden-team-nacht",
+      "groesse": "Personenstunden je Zählteam und Zählnacht",
+      "wert": 16,
+      "spanne": [12, 24],
+      "einheit": "Personenstunden",
+      "status": "spielannahme",
+      "begruendung": "Ein Team hat vier Personen (bs-scheinwerfer-team-flaeche); die Dauer einer Zählnacht ist nicht belegt, angenommen 3–6 Stunden. Die Eurokosten (bs-scheinwerfer-kosten-ha) gelten mit freiwilligen Helfern, die Stunden sind deshalb getrennt ausgewiesen.",
+      "ersetzen_durch": "Dauer und Besetzung von Scheinwerferzählungen aus einem Zählprotokoll"
+    },
+    {
+      "id": "sa-zaehl-scheinwerfer-naechte",
+      "groesse": "Zahl der Zählnächte, wenn keine gewählt ist",
+      "wert": 3,
+      "spanne": [2, 3],
+      "einheit": "Nächte",
+      "status": "spielannahme",
+      "begruendung": "Empfohlen sind zwei bis drei Zählnächte im Frühjahr (graeber-2016, S. 11–13; Eintrag bestandsschaetzung-verfahren, Abschnitt 3), ohne Kennzahl; der Hunsrück zählte drei.",
+      "ersetzen_durch": "Kennzahl Zahl der Zählnächte"
+    },
+    {
+      "id": "sa-zaehl-scheinwerfer-offenland-min",
+      "groesse": "Mindestanteil Offenland auf den Zählrouten",
+      "wert": 0.5,
+      "einheit": "Anteil",
+      "status": "spielannahme",
+      "begruendung": "„Über 50 % Offenland auf den Routen“ (graeber-2016, S. 11–13; Eintrag bestandsschaetzung-verfahren, Abschnitt 3), ohne Kennzahl. Darunter gilt die Zählung im Spiel als nicht durchführbar.",
+      "ersetzen_durch": "Kennzahl Offenlandanteil der Zählrouten"
+    },
+    {
+      "id": "sa-zaehl-scheinwerfer-wartezeit",
+      "groesse": "Wartezeit nach der letzten Zählnacht bis zum Ergebnis",
+      "wert": 1,
+      "einheit": "Tage",
+      "status": "spielannahme",
+      "begruendung": "„Ergebnis am Folgetag“ (graeber-2016, S. 91; Eintrag bestandsschaetzung-verfahren, Abschnitt 3), ohne Kennzahl.",
+      "ersetzen_durch": "Kennzahl Auswertungsdauer"
+    },
+    {
+      "id": "sa-zaehl-formblatt-streuung",
+      "groesse": "Zufällige Streuung der Formblattschätzung des Revierinhabers",
+      "wert": 20,
+      "einheit": "± % (95-%-Bereich)",
+      "status": "spielannahme",
+      "begruendung": "Der Eintrag bestandsschaetzung-verfahren nennt in „Bedeutung für die Simulation“ ±20 % als Schätzung; der systematische Faktor ist bs-spiel-formblatt-erfassungsfaktor (selbst Status schaetzung).",
+      "ersetzen_durch": "Vergleich von Formblattschätzungen mit Kotgenetik in mehreren Revieren"
+    },
+    {
+      "id": "sa-zaehl-genetik-form",
+      "groesse": "Kotgenetik: unverzerrt, Streuung aus dem Vertrauensbereich Pfälzerwald, nur Rot- und Rehwild",
+      "wert": "Faktor 1; σ = ln(hi/lo) / (2 · 1,96) aus bs-genetik-rotwild-pfaelzerwald",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Die Kotgenetik ist in allen Vergleichen der Wissensbasis der Maßstab (Eintrag bestandsschaetzung-verfahren, Abschnitt 2); ihr Fehler gegen einen bekannten Bestand ist nicht gemessen. Der Vertrauensbereich Rotwild Pfälzerwald (2,5–4,4 um 3,3) ergibt σ ≈ 0,14; für das Reh gilt derselbe Wert, obwohl Hunsrück 2014 schmaler war (bs-genetik-reh-hunsrueck, −5/+11 %), weil eine Erhebung nicht verallgemeinert werden soll. Schwarzwild (Vertrauensbereich nur im Text, Modelle 215–1.630 Tiere) und Damwild (Hainich: keine Schätzung möglich) sind nicht freigegeben.",
+      "ersetzen_durch": "Kotgenetik gegen Totalabschuss oder Gatterbestand"
+    },
+    {
+      "id": "sa-zaehl-genetik-wartezeit",
+      "groesse": "Wartezeit Kotgenetik bis zum Ergebnis",
+      "spanne": [120, 180],
+      "einheit": "Tage",
+      "status": "spielannahme",
+      "begruendung": "Belegt ist nur „Monate Laborzeit“ (ebert-2021, S. 11); der Eintrag nennt 4–6 Monate ausdrücklich als Schätzung.",
+      "ersetzen_durch": "Auftragsdauer eines Genetiklabors"
+    },
+    {
+      "id": "sa-zaehl-waermebild-streuung",
+      "groesse": "Zufällige Streuung der Wärmebildzählung vom Fahrzeug (Distance Sampling, Reh)",
+      "wert": 0.16,
+      "einheit": "Variationskoeffizient",
+      "status": "spielannahme",
+      "begruendung": "Aus den im Eintrag bestandsschaetzung-verfahren, Abschnitt 4, genannten Vertrauensbereichen Lüneburger Heide 7,8 (5,9–10,3) und Bienwald 5,9 (4,2–8,3) Rehe je 100 ha: ln(hi/lo)/(2 · 1,96) = 0,14 bzw. 0,17 (graeber-2016, S. 35–36, 68–69); keine eigene Kennzahl. Der systematische Faktor ist bs-waermebild-boden-gegen-genetik (Status schaetzung).",
+      "ersetzen_durch": "Kennzahlen zu Vertrauensbereichen der Wärmebildzählung"
+    },
+    {
+      "id": "sa-zaehl-waermebild-wartezeit",
+      "groesse": "Wartezeit Wärmebildzählung vom Fahrzeug bis zum Ergebnis",
+      "spanne": [7, 14],
+      "einheit": "Tage",
+      "status": "spielannahme",
+      "begruendung": "Der Eintrag bestandsschaetzung-verfahren nennt in „Bedeutung für die Simulation“ 1–2 Wochen als Schätzung (Auswertung nach Distance Sampling).",
+      "ersetzen_durch": "Auswertungsdauer aus einem Zählauftrag"
+    },
+    {
+      "id": "sa-zaehl-wg-pflanzen-je-art",
+      "groesse": "Gemessene Pflanzen je Baumart und Fläche im Weisergatterpaar",
+      "wert": 10,
+      "einheit": "Pflanzen",
+      "status": "spielannahme",
+      "begruendung": "Bayern und Sachsen messen je Baumart die 10 höchsten Pflanzen, Niederösterreich die 6 höchsten (lwf-2013-merkblatt-25-weiserflaechen, S. 3; reimoser-2015, S. 80; Eintrag weisergatter-und-verbissaufnahme), ohne Kennzahl. Es gilt das bayerische Schema.",
+      "ersetzen_durch": "Kennzahl Aufnahmeschema Weisergatter"
+    },
+    {
+      "id": "sa-zaehl-wg-personen-aufnahme",
+      "groesse": "Personen je Aufnahme eines Weisergatterpaars",
+      "wert": 2,
+      "einheit": "Personen",
+      "status": "spielannahme",
+      "begruendung": "„Meist 2 Personen“ steht in der Anmerkung zu bs-wg-aufnahme-minuten (reimoser-2014, Tab. 2), nicht als eigener Wert.",
+      "ersetzen_durch": "Kennzahl Personen je Aufnahme"
+    },
+    {
+      "id": "sa-zaehl-wg-paarfehler",
+      "groesse": "Zufallsfehler je Weisergatterpaar auf den gemessenen Wildeinfluss (Fehlpaarung, Hase, Brombeere, Zeitpunkt)",
+      "wert": 0.3,
+      "einheit": "Anteil (Standardabweichung relativ zur Differenz)",
+      "status": "spielannahme",
+      "begruendung": "Der Eintrag weisergatter-und-verbissaufnahme nennt ±30 % auf die Differenz je Paar als Schätzung; die Störgrößen selbst sind belegt (Streitpunkte dort), ihre Größe nicht. Das Mittel aus m Paaren streut mit 0,3/√m.",
+      "ersetzen_durch": "Power-Analyse für Weisergatterpaare (offene Frage im Eintrag)"
+    },
+    {
+      "id": "sa-zaehl-wg-paare-mittelwert",
+      "groesse": "Paare, ab denen das Spiel einen Mittelwert mit Spanne statt nur einer Ampel zeigt",
+      "wert": 5,
+      "einheit": "Paare",
+      "status": "spielannahme",
+      "begruendung": "Spielwert aus dem Eintrag weisergatter-und-verbissaufnahme (1 Paar nur Ampel, ab 5 Paaren Mittelwert mit Spanne, ab 30 gesichert); nur die 30 sind belegt (bs-wg-mindestpaare-statistik).",
+      "ersetzen_durch": "Power-Analyse für Weisergatterpaare"
+    },
+    {
+      "id": "sa-zaehl-wg-ausfall-jahre",
+      "groesse": "Beobachtungsdauer der Haltbarkeitsangaben für Weisergatter",
+      "wert": {
+        "flachland": 10,
+        "gebirge": 9
+      },
+      "einheit": "Jahre",
+      "status": "spielannahme",
+      "begruendung": "Die Jahre stehen im Wortlaut der Kennzahlen bs-wg-intakt-niederoesterreich (rund 10 Jahre) und bs-wg-intakt-duerrenstein (9 Jahre), nicht als eigener Wert. Jährliches Ausfallrisiko = 1 − Anteil_intakt^(1/Jahre), gleichbleibend angenommen (im Gebirge kam der Ausfall vor allem in einem Schneewinter).",
+      "ersetzen_durch": "Jährliche Ausfallraten von Kontrollzäunen"
+    },
+    {
+      "id": "sa-zaehl-wg-aufnahmen-belastbar",
+      "groesse": "Aufnahmen, nach denen ein Weisergatterbefund als belastbar gilt",
+      "wert": 3,
+      "einheit": "Aufnahmen (jährlich)",
+      "status": "spielannahme",
+      "begruendung": "Eintrag weisergatter-und-verbissaufnahme: Effekte über 130 cm nach einem Jahr (vor-2023-biowild-vegetation-weisergatter), belastbar nach drei Aufnahmen als Schätzung; ebenso „mindestens drei Durchgänge“ in „Bedeutung für Waldbesitzer“.",
+      "ersetzen_durch": "Zeitreihen von Weisergattern mit Signifikanz je Jahr"
+    },
+    {
+      "id": "sa-zaehl-vi-gutachterlich-faktor",
+      "groesse": "Verzerrung gutachterlich gewählter Verbissflächen gegenüber einem Raster",
+      "wert": 0.7,
+      "einheit": "Faktor auf das Verbissprozent",
+      "status": "spielannahme",
+      "begruendung": "Ein Vergleich: Trakt 14 % gegen Rasterinventur 20 % am Schliersee 2022 (bs-vi-trakt-gegen-inventur, Inventurwert in der Anmerkung). Richtung und Größe aus einem Forstbetrieb und einem Jahr.",
+      "ersetzen_durch": "Mehrjähriger Vergleich gutachterlicher und systematischer Verbissaufnahmen"
+    },
+    {
+      "id": "sa-zaehl-vi-stunden-je-flaeche",
+      "groesse": "Arbeitszeit je Verjüngungsfläche der eigenen Verbissaufnahme mit Weg",
+      "wert": 1,
+      "einheit": "Personenstunden",
+      "status": "spielannahme",
+      "begruendung": "Belegt sind 10–70 min je Fläche ohne Weg (Eintrag weisergatter-und-verbissaufnahme: reimoser-2014, Tab. 2; bmluk-2026); der Eintrag setzt 1 Personenstunde mit Weg als Schätzung.",
+      "ersetzen_durch": "Zeitstudie einer Verbissaufnahme mit Wegezeiten"
+    },
+    {
+      "id": "sa-zaehl-vi-erkennbar-form",
+      "groesse": "Erkennbare Änderung des Verbissprozents in Prozentpunkten: ±a/√n",
+      "wert": 200,
+      "einheit": "Prozentpunkte · √Pflanzen",
+      "status": "spielannahme",
+      "begruendung": "Eigene Anpassung im Eintrag weisergatter-und-verbissaufnahme an bs-vi-stichprobe-15pp, -8pp, -5pp (Vogelbeere, ein Nationalpark). Die Form liegt an allen drei Punkten auf der vorsichtigen Seite (190 → 14,5; 390 → 10,1; 940 → 6,5 Prozentpunkte).",
+      "ersetzen_durch": "Stichprobenrechnung für mehrere Baumarten und Verbissniveaus"
+    },
+    {
+      "id": "sa-akt-daemmerungsfenster",
+      "groesse": "Breite eines Dämmerungsfensters vor und nach Sonnenauf- bzw. -untergang (Reh, Tagesgang und Bezugsansitz)",
+      "wert": 1,
+      "einheit": "h",
+      "status": "spielannahme",
+      "begruendung": "So definiert in der Kennzahl wi-aktivitaet-reh-daemmerungsanteil (je 1 h vor und nach Sonnenauf- und -untergang, bonnot-2020-fear-of-the-dark); als eigene Zahl geführt, weil die Kennzahl die Breite nur in der Größenangabe nennt.",
+      "ersetzen_durch": "Eigene Kennzahl für die Fensterbreite oder stündliche Aktivitätsanteile des Rehs (z. B. aus Beschleunigungssensoren)"
+    },
+    {
+      "id": "sa-akt-reh-tagesgang-form",
+      "groesse": "Form des Tagesgangs Reh: stückweise konstant in vier Phasen; Dämmerungsanteil zu gleichen Teilen auf Morgen und Abend; Tagesindex als Verhältnis der Stundenraten",
+      "wert": "g(t) = a_D/(4 h_D) in den Dämmerungen; r_Tag = I·c, r_Nacht = (1−I)·c mit c = (1−a_D)/(I·h_Tag + (1−I)·h_Nacht)",
+      "tagesindexBezug": "rate",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Belegt sind nur Anteile: 60 % der Aktivität in den Dämmerungsfenstern (wi-aktivitaet-reh-daemmerungsanteil; morgens 0,29, abends 0,32 laut Anmerkung, also fast gleich) und der Tagesindex ohne Dämmerung (wi-aktivitaet-reh-tagesindex-*). Gleichverteilung innerhalb der Phasen ist eine Vereinfachung. Ob der Index Summen oder Stundenraten vergleicht, ist der Kennzahl nicht zu entnehmen; Stundenraten machen ihn von der Tageslänge unabhängig. Wählbar ist tagesindexBezug = 'anteil' (Summen).",
+      "ersetzen_durch": "Stündliche Aktivitätskurven des Rehs aus Mitteleuropa (Wunschliste: Stache u. a. 2013, Pagon u. a. 2013) und die Definition des Index in der Originalarbeit"
+    },
+    {
+      "id": "sa-akt-reh-stoerung-interpolation",
+      "groesse": "Tagesindex Reh bei mittlerer Störung",
+      "wert": "linear zwischen ruhig (Störung 0) und gestört (Störung 1)",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Belegt sind nur die Endpunkte geringe und hohe menschliche Störung (wi-aktivitaet-reh-tagesindex-ruhig, -gestoert). Die lineare Zwischenstufe erlaubt einen stufenlosen Regler.",
+      "ersetzen_durch": "Tagesindex als Funktion eines Störungsmaßes (z. B. Human Footprint Index) aus der Originalarbeit"
+    },
+    {
+      "id": "sa-akt-sw-tagesgang-form",
+      "groesse": "Form des Tagesgangs Schwarzwild: Tageslichtanteil gleichmäßig zwischen Sonnenauf- und -untergang, Rest gleichmäßig über die Nacht",
+      "wert": "g(t) = a_T/h_Tag am Tag, (1−a_T)/(24 h − h_Tag) nachts",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Belegt ist der Anteil der Aktivität bei Tageslicht (wi-aktivitaet-schwarzwild-tagaktivitaet-mv, Schätzung, 8–18 % je nach Jagdart laut Anmerkung). Die Ruhepause um Mitternacht und der Beginn um Sonnenuntergang (raumnutzung-und-bewegung) sind nicht in Zahlen belegt und deshalb nicht abgebildet.",
+      "ersetzen_durch": "Stündliche Aktivitätskurven des Schwarzwilds aus Telemetrie"
+    },
+    {
+      "id": "sa-akt-kitze-scheu-oktober",
+      "groesse": "Kitzsichtungen im Oktober gegenüber September (Scheu nach Jagdbeginn)",
+      "wert": 0.7,
+      "einheit": "Faktor",
+      "status": "spielannahme",
+      "begruendung": "Wert steht in der Anmerkung von ja-sicht-kitze-nach-jagdbeginn-jan (pegel-2000-rehwildprojekt-borgerhau, S. 87: Oktober −30 %); eine eigene Kennzahl fehlt, deshalb hier als Annahme geführt.",
+      "ersetzen_durch": "Eigene Kennzahl ja-sicht-kitze-nach-jagdbeginn-okt"
+    },
+    {
+      "id": "sa-akt-kitze-scheu-verlauf",
+      "groesse": "Verlauf der Kitzscheu über die Jagdzeit",
+      "wert": "Oktober 0,7, Januar 0,45, November und Dezember linear dazwischen, übrige Monate 1",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Belegt sind Oktober und Januar gegenüber September (pegel-2000-rehwildprojekt-borgerhau, S. 87). Die Jagdzeit auf Kitze endet in Thüringen am 15.1. (jagd-und-schonzeiten-thueringen); ab Februar wird keine Scheu angesetzt.",
+      "ersetzen_durch": "Monatliche Kitzsichtungen über die ganze Jagdzeit"
+    },
+    {
+      "id": "sa-akt-wetter-jahreszeiten",
+      "groesse": "Abgrenzung der Jahreszeiten der bayerischen Streckenmodelle (Monat, Tag von – Monat, Tag bis)",
+      "wert": {
+        "sommer": [5, 1, 8, 31],
+        "herbst": [9, 1, 10, 15],
+        "winter": [10, 16, 1, 15]
+      },
+      "einheit": "Datum",
+      "status": "spielannahme",
+      "begruendung": "So abgegrenzt in den Kennzahlen tw-reh-ansitz-rr-temperatur-sommer, -herbst, -winter (baur-2021-wetter-rehwildstrecke-bayern); als Zahlen hier geführt, weil die Kennzahlen sie nur in der Größenangabe nennen. Außerhalb (16.1.–30.4.) gibt es keinen Wetterfaktor.",
+      "ersetzen_durch": "Eigene Kennzahlen für die Abgrenzung oder Streckenmodelle für Thüringen"
+    },
+    {
+      "id": "sa-akt-wetter-regen-herbst-winter",
+      "groesse": "Relatives Erlegungsrisiko Reh am Ansitz je Regenstunde, Herbst und Winter",
+      "wert": {
+        "herbst": 0.98,
+        "winter": 0.99
+      },
+      "einheit": "Faktor je h",
+      "status": "spielannahme",
+      "begruendung": "Werte stehen in der Anmerkung von tw-reh-ansitz-rr-regenstunde-sommer (baur-2021-wetter-rehwildstrecke-bayern, Tab. 2: Herbst 0,98, Winter 0,99); eigene Kennzahlen fehlen.",
+      "ersetzen_durch": "Eigene Kennzahlen tw-reh-ansitz-rr-regenstunde-herbst und -winter"
+    },
+    {
+      "id": "sa-akt-wetter-bezug-monatsmittel",
+      "groesse": "Bezug der Temperatur- und Windfaktoren",
+      "wert": "Abweichung vom Monatsmittel (T − T_Monat, v − v_Monat); Regen und Schnee absolut",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Die bayerischen Faktoren gelten je Grad bzw. m/s Tagesmittel innerhalb einer Jahreszeit; ohne Bezug würde ein warmer Monat insgesamt bestraft. Der Bezug auf das Monatsmittel folgt dem Vorschlag in wetter-mond-wild-und-jagd (Bedeutung für die Simulation) und ist dort als Annahme gekennzeichnet.",
+      "ersetzen_durch": "Modell mit gemessenem Bezug (z. B. jahreszeitlich zentrierte Temperatur) aus der Originalarbeit"
+    },
+    {
+      "id": "sa-akt-wetter-wind-neutral",
+      "groesse": "Windfaktor Reh am Ansitz im Herbst und Winter",
+      "wert": 1,
+      "einheit": "Faktor je m/s",
+      "status": "spielannahme",
+      "begruendung": "Im Winter uneinheitlich und nicht signifikant (tw-reh-ansitz-rr-wind-winter, Status umstritten, Betriebe 0,95–1,18), im Herbst gemischt (Anmerkung von tw-reh-ansitz-rr-wind-sommer). Neutral statt eines unsicheren Werts.",
+      "ersetzen_durch": "Belastbarer Windfaktor für Herbst und Winter"
+    },
+    {
+      "id": "sa-akt-wetter-grenzen",
+      "groesse": "Begrenzung des kombinierten Wetterfaktors Reh",
+      "spanne": [0.3, 2],
+      "einheit": "Faktor",
+      "status": "spielannahme",
+      "begruendung": "Die Faktoren sind je Einheit multiplikativ; bei extremen Abweichungen würden sie außerhalb des beobachteten Bereichs extrapolieren. Grenzen wie im Vorschlag in wetter-mond-wild-und-jagd (dort als Annahme).",
+      "ersetzen_durch": "Beobachteter Wertebereich der Wettergrößen in den Streckenmodellen"
+    },
+    {
+      "id": "sa-akt-wind-auf-wechsel",
+      "groesse": "Anblickfaktor, wenn der Wind vom Ansitz auf den Wechsel steht",
+      "wert": 0.5,
+      "einheit": "Faktor",
+      "status": "spielannahme",
+      "begruendung": "Jägerwissen ohne Messung (wetter-mond-wild-und-jagd: nur die Windgeschwindigkeit ist gemessen, nicht die Windrichtung); Wert aus dem Vorschlag in jagdaufwand-und-erfolg, dort als Annahme.",
+      "ersetzen_durch": "Messung der Wirkung der Windrichtung auf Anblick oder Strecke"
+    },
+    {
+      "id": "sa-akt-sw-hitze-abnahme",
+      "groesse": "Abnahme der Schwarzwildaktivität über der Temperaturobergrenze",
+      "wert": {
+        "bisTemperatur": 28,
+        "faktor": 0.6
+      },
+      "einheit": "°C, Faktor",
+      "status": "spielannahme",
+      "begruendung": "Belegt ist hohe Aktivität bis 17 °C (tw-sw-aktivitaet-temperatur-obergrenze) und eine starke Abnahme darüber; die lineare Abnahme auf 0,6 bei 28 °C ist eine Schätzung nach der Form der Abbildungen (wetter-mond-wild-und-jagd, Bedeutung für die Simulation). Darüber bleibt der Faktor bei 0,6. An Regentagen keine Dämpfung (gueldenpfennig-2025-hitze-wildschwein-aktivitaet).",
+      "ersetzen_durch": "Aktivitätskurve gegen Temperatur in Zahlen"
+    },
+    {
+      "id": "sa-akt-sw-mond-minderung",
+      "groesse": "Minderung der nächtlichen Schwarzwildaktivität bei hellster, klarer Nacht (Regler)",
+      "wert": 0,
+      "spanne": [0, 0.95],
+      "indexMax": 4,
+      "einheit": "Anteil",
+      "status": "spielannahme",
+      "begruendung": "Umstritten: In der Toskana (mit Wolf) fällt die Nachtaktivität über dem Helligkeitsindex 2,5 stark und bei 4 fast auf null (tw-sw-nachtaktivitaet-himmelshelligkeit-schwelle), in Baden-Württemberg gehörte der Mond nicht zu den stärksten Einflüssen, der Schlaf hing nicht vom Mondlicht ab. Standard deshalb neutral (0); wählbar bis 0,95. Zwischen Schwelle und Skalenende 4 (Mondphase 0–4 × Sichtbarkeit) linear.",
+      "ersetzen_durch": "Mitteleuropäische Messung der Schwarzwildaktivität gegen Himmelshelligkeit"
+    },
+    {
+      "id": "sa-akt-rot-spaete-jagdzeit",
+      "groesse": "Monate, die als späte Jagdzeit für den Mondfaktor Rotwild gelten",
+      "wert": [11, 12, 1],
+      "einheit": "Monat",
+      "status": "spielannahme",
+      "begruendung": "Die Mondwirkung auf die Rotwildstrecke trat in Westnorwegen nur spät in der Saison auf (tw-rot-strecke-vollmond-spaet, Mitte November). Übertragen auf die Thüringer Jagdzeit bis 15.1.",
+      "ersetzen_durch": "Mondwirkung auf die Rotwildstrecke in Mitteleuropa nach Monat"
+    },
+    {
+      "id": "sa-akt-bezugsdichte",
+      "groesse": "Bezugsdichte D₀ der Anblickrate",
+      "wert": "Referenzdichte des Wildmoduls (Frühjahr, Stück/100 ha)",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Die Eichung der Anblickrate (jv-ansitz-anblick-reh-nrw, jv-ansitz-anblick-schwarzwild) stammt aus Revieren ohne gemessene Dichte; der Eintrag jagdaufwand-und-erfolg schlägt die Referenzdichte des Moduls als Bezug vor (dort als Annahme).",
+      "ersetzen_durch": "Anblickrate mit gleichzeitig gemessener Dichte"
+    },
+    {
+      "id": "sa-akt-ansitzdauer-uebertragen",
+      "groesse": "Dauer der Ansitze im Eichdatensatz Reh",
+      "wert": "mittlere Ansitzdauer aus Böblingen (jv-ansitz-dauer-mittel, 3,3 h) auch für die Rehansitze aus Nordrhein-Westfalen",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Für die Rehansitze (jv-ansitz-anblick-reh-nrw) ist keine Dauer angegeben; der Eintrag jagdaufwand-und-erfolg rechnet mit 3,3 h aus der Schwarzwildstudie.",
+      "ersetzen_durch": "Ansitzdauer im Rehwildprojekt oder Anblick je Stunde"
+    },
+    {
+      "id": "sa-akt-ansitz-bezugsfenster",
+      "groesse": "Tageszeit der Ansitze im Eichdatensatz",
+      "wert": "Reh: Abendansitz, endet ein Dämmerungsfenster nach Sonnenuntergang; Schwarzwild: beginnt bei Sonnenuntergang; Dauer jeweils jv-ansitz-dauer-mittel",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Die Eichwerte gelten für reale Ansitze, die meist in der Dämmerung bzw. nachts liegen (80 % der Schwarzwilderlegungen nachts, jv-ansitz-nachtanteil-schwarzwild). Der Tageszeitfaktor vergleicht deshalb die Aktivität im gewählten Fenster mit diesem Bezugsfenster, nicht mit dem Tagesmittel.",
+      "ersetzen_durch": "Uhrzeiten der Ansitze im Eichdatensatz"
+    },
+    {
+      "id": "sa-akt-ort-bezug",
+      "groesse": "Bezugsort der Eichung",
+      "wert": "Reh: Kanzel/Hochsitz = 1; Schwarzwild: Kirrung = 1",
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Die Eichwerte stammen aus normalen Ansitzen (Reh, Nordrhein-Westfalen) bzw. aus Böblingen mit Kirrjagd (jv-ansitz-kirrung-ansitze-je-sau); die Ortsfaktoren sind relativ dazu.",
+      "ersetzen_durch": "Eichwerte je Ansitzort"
+    },
+    {
+      "id": "sa-akt-ort-reh-drueckjagdstand",
+      "groesse": "Anblick-/Erlegungsfaktor Reh vom Drückjagdstand gegenüber der Kanzel",
+      "wert": 0.48,
+      "einheit": "Faktor",
+      "status": "spielannahme",
+      "begruendung": "4,2 Ansitze je Reh von Kanzeln (jv-ansitz-ansitze-je-reh-kanzel-berlin) gegen 8,8 von Drückjagdständen (nur in deren Anmerkung, hupe-2020-bejagungsstrategien-berlin, S. 27): 4,2/8,8 = 0,48. Eine Kennzahl für 8,8 fehlt.",
+      "ersetzen_durch": "Eigene Kennzahl für die Ansitze je Reh von Drückjagdständen"
+    },
+    {
+      "id": "sa-akt-ort-aesungsflaeche",
+      "groesse": "Anblickfaktor an Verjüngungs- oder Äsungsflächen",
+      "spanne": [1.2, 1.5],
+      "einheit": "Faktor",
+      "status": "spielannahme",
+      "begruendung": "Nicht gemessen; Spanne aus dem Vorschlag in jagdaufwand-und-erfolg (dort als Annahme). Standard: Mitte der Spanne.",
+      "ersetzen_durch": "Anblick je Stunde nach Ansitzort"
+    },
+    {
+      "id": "sa-akt-sichtbarkeit-bestand",
+      "groesse": "Sichtbarkeit nach Bestand (im Ansitzmodell relativ zum Mischwald)",
+      "wert": {
+        "offenland": 1,
+        "laubwald": 0.8,
+        "mischwald": 0.7,
+        "nadelwald": 0.6
+      },
+      "einheit": "Faktor",
+      "status": "spielannahme",
+      "begruendung": "Übertragen aus der Entdeckungswahrscheinlichkeit bei Wärmebildbefliegung (wi-sicht-rot-luft-mittel, Anmerkung: Offenland 1,0, Laub 0,85, Misch 0,75, Nadel 0,6) nach dem Vorschlag in jagdaufwand-und-erfolg (Laubwald 0,8, Spielannahme); Mischwald als Mitte. Bezug Mischwald, weil die Eichreviere Waldreviere sind.",
+      "ersetzen_durch": "Anblick vom Ansitz nach Bestandestyp"
+    },
+    {
+      "id": "sa-akt-jagddruck",
+      "groesse": "Jagddruckfaktor J = exp(−rate · (n − n_Bezug)); nach Bewegungsjagd fester Wert",
+      "wert": {
+        "rate": 0.1,
+        "radiusM": 500,
+        "tage": 14,
+        "nachBewegungsjagd": 0.3,
+        "dauerTage": 2
+      },
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Form nicht gemessen (jagdaufwand-und-erfolg, dort als Annahme). Anhaltspunkte: Kitzsichtungen −30 bis −55 % nach Jagdbeginn, Rückkehr nach Bewegungsjagden nach 23–34 h (wi-flucht-*). n_Bezug ist die Ansitzintensität des Eichreviers (jv-ansitz-intensitaet-nrw) auf Kreis und Zeitfenster umgelegt, damit J im Eichzustand 1 ist. Prüfgröße für die Eichung: Elastizität der Strecke zum Aufwand 0,7–0,9 (ja-aufwand-strecke-elastizitaet-schweden).",
+      "ersetzen_durch": "Anblick je Stunde in Abhängigkeit von der Zahl vorausgegangener Ansitze"
+    },
+    {
+      "id": "sa-akt-trefferkurve-konstante",
+      "groesse": "Konstante C der Trefferkurve P = C/(C + e^(k·d))",
+      "wert": 57,
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Steht in der Größenangabe von ja-schuss-trefferkurve-koeffizient (aebischer-2014-schussgenauigkeit-hirsche-uk, CC BY); eine eigene Kennzahl fehlt.",
+      "ersetzen_durch": "Eigene Kennzahl für die Konstante"
+    },
+    {
+      "id": "sa-akt-treffer-lagefaktoren",
+      "groesse": "Faktoren auf die Trefferwahrscheinlichkeit nach Schusslage",
+      "wert": {
+        "zeitdruck": 0.85,
+        "deckung": 0.85,
+        "freihaendig": 0.9,
+        "ungeuebt": 0.83
+      },
+      "einheit": "Faktor",
+      "status": "spielannahme",
+      "begruendung": "Abgeleitet aus den Trefferquoten nach Lage (aebischer-2014-schussgenauigkeit-hirsche-uk, Abb. 1: Zeitdruck 81 %, Deckung 85 %, freihändig 87 %, weniger als einmal im Jahr geübt 79 % gegen 95 %) wie im Vorschlag in jagdaufwand-und-erfolg; keine Kennzahlen.",
+      "ersetzen_durch": "Kennzahlen für die Trefferquoten nach Lage"
+    },
+    {
+      "id": "sa-akt-flucht-form",
+      "groesse": "Exponent und Höchstwert-Koeffizient der Fluchtstrecke nach Lungenschuss",
+      "wert": {
+        "exponent": 0.73,
+        "hoechstKoeffizient": 4.92
+      },
+      "einheit": "–",
+      "status": "spielannahme",
+      "begruendung": "Aus Größenangabe und Anmerkung von ja-flucht-lungenschuss-koeffizient (stokke-2018-fluchtstrecke-koerpermasse, Gl. 19–20); eigene Kennzahlen fehlen.",
+      "ersetzen_durch": "Eigene Kennzahlen für Exponent und Höchstwert"
     }
   ]
 }

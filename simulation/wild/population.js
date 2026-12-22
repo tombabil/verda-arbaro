@@ -7,16 +7,53 @@
 //   1. Zuwachs Z = r · W · k(N/K)                       (r Verordnung, k Kapazitätsdämpfung)
 //   2. Abschuss je Klasse nach Abschussgliederung       (Eingabe, Stück im Revier)
 //   3. Fallwild, sonstige Sterblichkeit, Prädation       (Anteile des Restbestands)
-//   4. Austausch mit dem Umland: D ← D + e(A)·(D_Umland − D), e(A) = A_s / (A_s + A)
+//   4. Austausch mit dem Umland: D ← D + e·(D_Umland − D), e = 1 − (1 − A_s/(A_s + A))(1 − e_Abw)
+//      A_s Streifgebiet (Kernel 95 %) je Geschlecht, e_Abw Abwanderung junger Rehe (sa-austausch-abwanderung)
 // Das Modul verändert keine Bäume; es liefert Zahlen für Verbiss, Schäle und Wirtschaft.
 
 import { PARAMETER, WILDARTEN, ROTWILDGEBIETE } from './parameter.js';
 import { jagdrecht } from './jagd.js';
+import { praedationsraten } from './praedation.js';
 
-/** Austauschanteil je Jahr mit dem Umland für eine Revierfläche A (ha). */
-export function austauschanteil(art, flaecheHa, P = PARAMETER) {
-  const As = P.arten[art].austauschflaeche;
+/** Landschaften für das Reh-Streifgebiet (sa-austauschflaeche-reh-landschaft). */
+export const LANDSCHAFTEN = ['misch', 'waldgebiet'];
+
+/** Streifgebiet (Kernel 95 %, ha), das den Austausch einer Art und eines Geschlechts bestimmt. */
+export function austauschflaeche(art, P = PARAMETER, o = {}) {
+  const a = P.arten[art];
+  const landschaft = o.landschaft ?? P.raum.landschaftStandard;
+  if (!LANDSCHAFTEN.includes(landschaft)) throw new Error(`Wildmodul: unbekannte Landschaft ${landschaft}`);
+  if (art === 'reh' && landschaft === 'waldgebiet') return a.austauschflaecheWaldgebiet;
+  return o.geschlecht === 'm' ? a.austauschflaeche.maennlich : a.austauschflaeche.weiblich;
+}
+
+/**
+ * Austauschanteil je Jahr mit dem Umland über die Streifgebiete, e_Raum = A_s / (A_s + A).
+ * @param {object} [o] { geschlecht: 'w'|'m' (Standard 'w'), landschaft: 'misch'|'waldgebiet' }
+ */
+export function austauschanteil(art, flaecheHa, P = PARAMETER, o = {}) {
+  const As = austauschflaeche(art, P, o);
   return As / (As + Math.max(flaecheHa, 1e-9));
+}
+
+/**
+ * Anteil der Abwanderer, die ein Revier der Fläche A verlassen: exp(−(√A/2)/d), d mittlere Distanz
+ * (rn-reh-abwanderung-distanz), √A Seitenlänge in km (sa-austausch-abwanderung).
+ */
+export function abwandererVerlassen(flaecheHa, P = PARAMETER) {
+  const seiteKm = Math.sqrt(Math.max(flaecheHa, 0) / 100);
+  return Math.exp(-(seiteKm / 2) / P.raum.rehAbwanderung.distanzKm);
+}
+
+/**
+ * Abwanderungsanteil des Bestands im Jahr (nur Reh belegt): Anteil Abwanderer × Jungtieranteil ×
+ * Anteil, der das Revier verlässt (sa-austausch-abwanderung).
+ */
+export function abwanderungsanteil(art, flaecheHa, jungAnteil, P = PARAMETER, o = {}) {
+  if (art !== 'reh') return 0;
+  const landschaft = o.landschaft ?? P.raum.landschaftStandard;
+  const a = P.raum.rehAbwanderung.anteil[landschaft];
+  return a * Math.max(0, Math.min(1, jungAnteil)) * abwandererVerlassen(flaecheHa, P);
 }
 
 /** Kommt die Art im Revier vor (Rotwild nur in Einstandsgebieten, Muffel nur mit Vorkommen)? */
@@ -46,9 +83,11 @@ export function standardDichte(art, revier, P = PARAMETER) {
  * @param {object} [o.dichte] Frühjahrsdichte je Art (Stück/100 ha); Standard = Umland
  * @param {object} [o.umland] Dichte im Umland je Art; Standard landesüblich
  * @param {object} [o.aesungsindex] Lebensraum: 1 = landesüblich (Spielregler), skaliert die Kapazität
+ * @param {'misch'|'waldgebiet'} [o.landschaft] Landschaft für das Reh-Streifgebiet (Standard misch)
  */
 export function erzeugeRevier(o, P = PARAMETER) {
   if (!(o.flaeche_ha > 0)) throw new Error('Wildmodul: flaeche_ha muss positiv sein');
+  if (o.landschaft != null && !LANDSCHAFTEN.includes(o.landschaft)) throw new Error(`Wildmodul: unbekannte Landschaft ${o.landschaft}`);
   if (o.rotwildgebiet != null && !ROTWILDGEBIETE[o.rotwildgebiet]) {
     throw new Error(`Wildmodul: unbekanntes Rotwild-Einstandsgebiet ${o.rotwildgebiet}`);
   }
@@ -59,6 +98,7 @@ export function erzeugeRevier(o, P = PARAMETER) {
     muffelvorkommen: !!o.muffelvorkommen,
     damwildvorkommen: !!o.damwildvorkommen,
     aesungsindex: o.aesungsindex ?? 1,
+    landschaft: o.landschaft ?? P.raum.landschaftStandard,
     jahr: o.jahr ?? 0,
     wild: {},
     umland: {},
@@ -107,6 +147,30 @@ export function gleichgewichtsAbschuss(art, d, P = PARAMETER, aesungsindex = 1) 
   return Math.max(0, d + zuwachs - d / ((1 - a.fallwildRate) * (1 - a.sterblichkeit)));
 }
 
+/**
+ * Prädationsrate je Art aus der Eingabe (Zahl für alle Arten wie bisher, Objekt je Art oder Stufe).
+ * Wolf und Luchs zusammen höchstens 0,9.
+ */
+export function praedationJeArt(eingabe, revier, P = PARAMETER) {
+  const d = dichten(revier);
+  const stufen = {};
+  const je = {};
+  for (const tier of ['wolf', 'luchs']) {
+    const x = eingabe?.[tier];
+    if (typeof x === 'string') stufen[tier] = x;
+    else je[tier] = x;
+  }
+  const aus = (stufen.wolf || stufen.luchs) ? praedationsraten({ dichte: d, ...stufen }, P) : null;
+  const wert = (tier, art) => {
+    if (stufen[tier]) return aus[tier][art];
+    const x = je[tier];
+    if (typeof x === 'number') return x;
+    if (x && typeof x === 'object') return x[art] || 0;
+    return 0;
+  };
+  return Object.fromEntries(WILDARTEN.map((art) => [art, Math.min(0.9, wert('wolf', art) + wert('luchs', art))]));
+}
+
 // Poisson-Ziehung mit übergebener Zufallsfunktion (Knuth bis 30, darüber Normalnäherung).
 function poisson(mittel, zufall) {
   if (mittel <= 0) return 0;
@@ -131,7 +195,9 @@ function poisson(mittel, zufall) {
  *   nur bei Eigenjagd wirksam
  * @param {object} [e.abschussGenossenschaft] Abschuss je Art in Stück, den der Gemeinschaftsjagdbezirk
  *   auf der Fläche erbringt; Standard: landesüblicher Gleichgewichtsabschuss
- * @param {object} [e.praedation] { wolf, luchs }: zusätzliche Sterblichkeit (Anteil je Jahr), Schnittstelle
+ * @param {object} [e.praedation] { wolf, luchs }: je Tier entweder eine Zahl (zusätzliche Sterblichkeit je Jahr
+ *   für alle Arten, wie bisher), ein Objekt je Art { reh: …, rot: … } oder eine Stufe 'keine'|'niedrig'|'mittel'|'hoch'
+ *   (wählbare Annahme, praedation.js; Raten aus der Frühjahrsdichte)
  * @param {object} [e.umland] neue Umlanddichten je Art (sonst unverändert)
  * @param {boolean} [e.stochastisch] Zuwachs und Fallwild als Poisson-Ziehung ganzer Stücke
  * @param {function} [zufall] Zufallsfunktion in [0, 1); Pflicht bei stochastisch
@@ -142,7 +208,7 @@ export function wildJahr(revier, e = {}, zufall = null, P = PARAMETER) {
   const A = revier.flaeche_ha;
   const je100 = 100 / A;
   const ergebnis = { jahr: revier.jahr, jagdrecht: revier.jagdrecht, arten: {} };
-  const praed = Math.min(0.9, (e.praedation?.wolf || 0) + (e.praedation?.luchs || 0));
+  const praed = praedationJeArt(e.praedation, revier, P);
 
   for (const art of WILDARTEN) {
     const a = P.arten[art];
@@ -209,16 +275,22 @@ export function wildJahr(revier, e = {}, zufall = null, P = PARAMETER) {
     // im Referenzgleichgewicht abgeleitet (parameter.js).
     let fallwild = a.fallwildRate * rest;
     if (e.stochastisch) fallwild = Math.min(rest, poisson(fallwild / je100, zufall) * je100);
-    const ueberleben = rest > 0 ? Math.max(0, (rest - fallwild) / rest) * (1 - a.sterblichkeit) * (1 - praed) : 0;
+    const ueberleben = rest > 0 ? Math.max(0, (rest - fallwild) / rest) * (1 - a.sterblichkeit) * (1 - praed[art]) : 0;
+    const praedationVerlust = rest > 0 ? Math.max(0, rest - fallwild) * (1 - a.sterblichkeit) * praed[art] : 0;
     w *= ueberleben;
     m *= ueberleben;
 
-    // 4. Austausch mit dem Umland (je Geschlecht, Umland mit ausgeglichenem Verhältnis)
-    const ex = artVorhanden(art, revier) ? austauschanteil(art, A, P) : 0;
+    // 4. Austausch mit dem Umland (je Geschlecht, Umland mit ausgeglichenem Verhältnis): Streifgebiete
+    //    (Kernel 95 % je Geschlecht) und beim Reh die Abwanderung der Jungtiere
+    const opt = { landschaft: revier.landschaft };
+    const jungAnteil = rest > 0 ? Math.max(0, zuwachs - ist.jung) / rest : 0;
+    const eAbw = artVorhanden(art, revier) ? abwanderungsanteil(art, A, jungAnteil, P, opt) : 0;
+    const exW = artVorhanden(art, revier) ? 1 - (1 - austauschanteil(art, A, P, { ...opt, geschlecht: 'w' })) * (1 - eAbw) : 0;
+    const exM = artVorhanden(art, revier) ? 1 - (1 - austauschanteil(art, A, P, { ...opt, geschlecht: 'm' })) * (1 - eAbw) : 0;
     const uw = revier.umland[art] * wj;
     const um = revier.umland[art] * (1 - wj);
-    w += ex * (uw - w);
-    m += ex * (um - m);
+    w += exW * (uw - w);
+    m += exM * (um - m);
     revier.wild[art] = { w: Math.max(0, w), m: Math.max(0, m) };
 
     r.zuwachs = zuwachs;
@@ -232,7 +304,10 @@ export function wildJahr(revier, e = {}, zufall = null, P = PARAMETER) {
     r.streckeJe100ha = abschuss100 + fallwild;
     // Wildbret aufgebrochen, nur erlegte Stücke (Fallwild zählt nicht)
     r.wildbretKg = (ist.jung * a.wildbret.jung + ist.weiblich * a.wildbret.weiblich + ist.maennlich * a.wildbret.maennlich) / je100;
-    r.austauschanteil = ex;
+    r.austauschanteil = (exW + exM) / 2;
+    r.austauschanteilKlassen = { weiblich: exW, maennlich: exM, abwanderung: eAbw };
+    r.praedation = praed[art];
+    r.praedationVerlust = praedationVerlust / je100; // Stück im Revier
     r.dichteNachher = revier.wild[art].w + revier.wild[art].m;
     ergebnis.arten[art] = r;
   }

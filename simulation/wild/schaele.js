@@ -29,10 +29,12 @@ export function schaele(o, P = PARAMETER) {
   const arten = {};
   for (const art of BAUMARTEN) {
     const gruppe = P.schaele.zuordnung[art];
-    const pref = gruppe ? P.schaele.referenz[gruppe] : 0;
+    const faktor = P.schaele.faktor?.[art];
+    // Eiche, Kiefer, Lärche: Fichtenrate × Verhältnis der Schälanteile BWI 2022 (sa-schaele-nebenbaumarten)
+    const pref = gruppe ? P.schaele.referenz[gruppe] : faktor != null ? 1 - Math.exp(Math.log(1 - P.schaele.referenz.fichte) * faktor) : 0;
     const p = pref > 0 ? 1 - Math.exp(Math.log(1 - pref) * B) : 0;
     arten[art] = {
-      gruppe: gruppe || null,
+      gruppe: gruppe || (faktor != null ? 'fichte-bwi-verhaeltnis' : null),
       bhdVon: von,
       bhdBis: bis,
       anteilNeuJeJahr: p,

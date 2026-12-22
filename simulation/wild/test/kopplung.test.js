@@ -72,8 +72,9 @@ test('[unabhängig] Zaunversuch Bergmischwald (Elkateb): Tanne ohne Schutz relat
   const z = einzelversuch({ ...o, zaun: true });
   const soll = kz('wi-tanne-ueberleben-20j-ohne-schutz') / kz('wi-tanne-ueberleben-20j-zaun');
   bekannteAbweichung(a.tanne.leben / z.tanne.leben, [soll / 2, soll * 2], [0.6, 0.9], 'Tanne relatives Überleben');
-  // Buche: im Versuch kein Unterschied zwischen den Varianten (elkateb-2009, S. 18)
-  bekannteAbweichung(a.buche.leben / z.buche.leben, [0.9, 1.1], [0.75, 0.9], 'Buche relatives Überleben');
+  // Buche: im Versuch kein Unterschied zwischen den Varianten (elkateb-2009, S. 18). Seit 22.12.2026 im Soll
+  // (Artfaktor 0,2 auf das Zusatzsterben der Buche, sa-zusatzsterben-artfaktor); vorher bekannte Abweichung 0,75–0,9.
+  zwischen(a.buche.leben / z.buche.leben, [0.9, 1.1], 'Buche relatives Überleben');
   // Höhe: im Versuch 2–4 gegen 21 mm/a (Faktor 0,1–0,2); im Modell wächst die Tanne auch im Zaun viel schneller
   assert.ok(a.tanne.hoehe < z.tanne.hoehe);
   // Band nachgeführt mit Kern Stand 4 (eigene Licht-Höhen-Beziehung der Tanne): vorher [2, 4]
@@ -110,7 +111,11 @@ test('[unabhängig] Entmischung im gekoppelten Buchen-Altbestand: ohne Zaun weni
 test('[bedingt unabhängig] Bejagung auf 1 000 ha: doppelter Abschuss senkt den Eichenverbiss auf weniger als die Hälfte, halber erhöht ihn', () => {
   const v = (af) => buchenLauf({ abschussFaktor: af, stichjahre: [10] }).stich[10];
   const halb = v(0.5); const eins = v(1); const zwei = v(2);
-  assert.ok(zwei.verbiss.eiche < 0.5 * eins.verbiss.eiche && halb.verbiss.eiche > 1.3 * eins.verbiss.eiche);
+  // Seit 22.12.2026 flach im häufigen Dichtebereich, darunter linear (sa-verbiss-dichte-exponent,
+  // sa-verbiss-dichte-untergrenze): doppelter Abschuss führt unter die Untergrenze und wirkt stark; halber Abschuss
+  // hebt die Dichte im flachen Bereich und erhöht den Verbiss nur wenig (vorher Soll > 1,3-fach).
+  assert.ok(zwei.verbiss.eiche < 0.5 * eins.verbiss.eiche && halb.verbiss.eiche > eins.verbiss.eiche);
+  bekannteAbweichung(halb.verbiss.eiche / eins.verbiss.eiche, [1.3, Infinity], [1, 1.3], 'Eichenverbiss halber/einfacher Abschuss');
   // Wirkung auf die Eiche über 1,3 m nach 10 Jahren in derselben Richtung
   assert.ok(zwei.arten.eiche.ueber13 > eins.arten.eiche.ueber13 && eins.arten.eiche.ueber13 > halb.arten.eiche.ueber13);
 });
