@@ -1,0 +1,504 @@
+[
+  {
+    "id": "bjs-pfalz-dichte-reh-2011",
+    "groesse": "Rehwilddichte im Wildforschungsgebiet Pfälzerwald (Losungsgenotypisierung)",
+    "wert": 4.5,
+    "einheit": "Stück/100 ha Wald",
+    "bezugsjahr": 2011,
+    "geltung": "Rheinland-Pfalz (Pfälzerwald)",
+    "quelle": "hohmann-2018-jagdruhe-pfaelzerwald",
+    "fundstelle": "S. 7",
+    "status": "belegt",
+    "anmerkung": "einmalige Erhebung; Bezugsdichte der Pfälzer Drückjagdstrecke Reh"
+  },
+  {
+    "id": "bjs-pfalz-dichte-schwarz-2008",
+    "groesse": "Schwarzwilddichte im Frühjahr, Wildforschungsgebiet Pfälzerwald (Losungsgenotypisierung)",
+    "wert": 5,
+    "einheit": "Stück/100 ha Wald",
+    "bezugsjahr": 2008,
+    "geltung": "Rheinland-Pfalz (Pfälzerwald)",
+    "quelle": "hohmann-2018-jagdruhe-pfaelzerwald",
+    "fundstelle": "S. 7",
+    "status": "belegt",
+    "anmerkung": "„ca. 5“; einmalige Erhebung, Jahresstrecken schwankten mastbedingt stark"
+  },
+  {
+    "id": "bjs-pfalz-dichte-rot",
+    "groesse": "Rotwilddichte im Frühjahr, Wildforschungsgebiet Pfälzerwald",
+    "spanne": [
+      3.3,
+      3.7
+    ],
+    "einheit": "Stück/100 ha Wald",
+    "bezugsjahr": 2016,
+    "geltung": "Rheinland-Pfalz (Pfälzerwald)",
+    "quelle": "hohmann-2018-jagdruhe-pfaelzerwald",
+    "fundstelle": "S. 7",
+    "status": "belegt",
+    "anmerkung": "Scheinwerferzählung seit 2010, Losungsgenotypisierung 2010 und 2016; über die Studie etwa konstant"
+  },
+  {
+    "id": "bjs-pfalz-schuetzendichte",
+    "groesse": "Schützendichte auf den Drückjagden im Pfälzerwald (außerhalb der Kernzone)",
+    "wert": 16,
+    "spanne": [
+      13,
+      20
+    ],
+    "einheit": "Schützen/100 ha Drückjagdfläche",
+    "bezugsjahr": 2015,
+    "geltung": "Rheinland-Pfalz (Pfälzerwald)",
+    "quelle": "hohmann-2018-jagdruhe-pfaelzerwald",
+    "fundstelle": "Abb. 37, S. 58 (abgelesen)",
+    "status": "schaetzung",
+    "anmerkung": "Kernzone 8–19 (Abb. 36); aus der Grafik abgelesen, Bezugswert für jv-drueckjagd-strecke-100ha-*-rlp"
+  },
+  {
+    "id": "bjs-pfalz-entnahme-je-jagd-reh",
+    "groesse": "Anteil des Rehbestands, der je Drückjagd erlegt wird (Pfälzerwald)",
+    "wert": 0.078,
+    "spanne": [
+      0.044,
+      0.11
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2015,
+    "geltung": "Rheinland-Pfalz (Pfälzerwald)",
+    "quelle": "hohmann-2018-jagdruhe-pfaelzerwald",
+    "fundstelle": "Kap. 4.2.3 und S. 7, eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "Strecke 0,2–0,5 (Mitte 0,35) Rehe je 100 ha Treiben / 4,5 Rehe je 100 ha; Dichte und Strecke aus verschiedenen Jahren; bei rund 16 Schützen/100 ha"
+  },
+  {
+    "id": "bjs-pfalz-entnahme-je-jagd-rot",
+    "groesse": "Anteil des Rotwildbestands, der je Drückjagd erlegt wird (Pfälzerwald)",
+    "wert": 0.23,
+    "spanne": [
+      0.16,
+      0.3
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2012,
+    "geltung": "Rheinland-Pfalz (Pfälzerwald)",
+    "quelle": "hohmann-2018-jagdruhe-pfaelzerwald",
+    "fundstelle": "Kap. 4.2.3 und S. 7, eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "Strecke 0,6–1,0 Rotwild je 100 ha Treiben / 3,5 je 100 ha"
+  },
+  {
+    "id": "bjs-pfalz-entnahme-je-jagd-schwarz",
+    "groesse": "Anteil des Schwarzwildbestands, der je Drückjagd erlegt wird (Pfälzerwald)",
+    "wert": 0.2,
+    "spanne": [
+      0.1,
+      0.4
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2015,
+    "geltung": "Rheinland-Pfalz (Pfälzerwald)",
+    "quelle": "hohmann-2018-jagdruhe-pfaelzerwald",
+    "fundstelle": "Kap. 4.2.3 und S. 7, eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "Strecke im Mittel 1,0 (jährlich unter 0,5 bis über 2) Sauen je 100 ha Treiben / ca. 5 Sauen je 100 ha (Frühjahr 2008); Dichte nur einmal gemessen"
+  },
+  {
+    "id": "bjs-kastl-rehe-je-jagd",
+    "groesse": "Rehe je Bewegungsjagd mit Stöberhunden, Revier Kastl",
+    "wert": 32,
+    "spanne": [
+      27,
+      40
+    ],
+    "einheit": "Stück/Jagd",
+    "bezugsjahr": 2009,
+    "geltung": "Bayern (Kastl, Staatswald, 550–600 ha)",
+    "quelle": "lang-2010-bewegungsjagd-rehe-kastl",
+    "fundstelle": "Tab. 2, S. 88",
+    "status": "belegt",
+    "anmerkung": "vier Dezemberjagden 2006–2009; 45–62 Schützen, 22–30 Hunde, 2–4 Durchgeher, 2,5 h; Reh einzige Schalenwildart"
+  },
+  {
+    "id": "bjs-kastl-rehe-je-100ha",
+    "groesse": "Rehe je 100 ha Treibfläche und Jagd, Revier Kastl",
+    "wert": 5.6,
+    "spanne": [
+      4.9,
+      6.7
+    ],
+    "einheit": "Stück/100 ha",
+    "bezugsjahr": 2009,
+    "geltung": "Bayern (Kastl)",
+    "quelle": "lang-2010-bewegungsjagd-rehe-kastl",
+    "fundstelle": "Tab. 1–2, eigene Rechnung",
+    "status": "schaetzung"
+  },
+  {
+    "id": "bjs-kastl-rehe-je-schuetze",
+    "groesse": "Rehe je Schütze und Jagd, Revier Kastl",
+    "wert": 0.61,
+    "spanne": [
+      0.53,
+      0.73
+    ],
+    "einheit": "Stück/Schütze",
+    "bezugsjahr": 2009,
+    "geltung": "Bayern (Kastl)",
+    "quelle": "lang-2010-bewegungsjagd-rehe-kastl",
+    "fundstelle": "Tab. 1–2, eigene Rechnung",
+    "status": "schaetzung"
+  },
+  {
+    "id": "bjs-kastl-streckendichte-jahr",
+    "groesse": "Jahresstrecke Rehwild je 100 ha, Revier Kastl 2000–2009",
+    "wert": 7.0,
+    "einheit": "Stück/100 ha/Jahr",
+    "bezugsjahr": 2009,
+    "geltung": "Bayern (Kastl)",
+    "quelle": "lang-2010-bewegungsjagd-rehe-kastl",
+    "fundstelle": "S. 86, Abb. 1",
+    "status": "belegt",
+    "anmerkung": "± 1,9; keine Dichtemessung"
+  },
+  {
+    "id": "bjs-kastl-anteil-bj-jahresstrecke",
+    "groesse": "Anteil zweier Bewegungsjagden an der Jahresstrecke Rehwild, Revier Kastl",
+    "wert": 0.293,
+    "einheit": "Anteil",
+    "bezugsjahr": 2009,
+    "geltung": "Bayern (Kastl)",
+    "quelle": "lang-2010-bewegungsjagd-rehe-kastl",
+    "fundstelle": "S. 86",
+    "status": "belegt",
+    "anmerkung": "Mittel 2008/09–2009/10 (± 3,4 %)"
+  },
+  {
+    "id": "bjs-goll-strecke-je-100ha",
+    "groesse": "Schalenwildstrecke je 100 ha bei zwei Bewegungsjagden mit Standschnallern",
+    "spanne": [
+      0.63,
+      0.8
+    ],
+    "einheit": "Stück/100 ha",
+    "bezugsjahr": 2024,
+    "geltung": "Niederösterreich (ein Revier, 318–374 ha)",
+    "quelle": "goll-2025-jagdkonzept-mottingeramt",
+    "fundstelle": "Tab. 1–2, S. 29–33, eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "2023: 1 Reh + 1 Rotwild auf 318 ha, 25 Schützen, 8 Hunde; 2024: 3 Rehe auf 374 ha, 26 Schützen, 10 Hunde; je rund 3 h"
+  },
+  {
+    "id": "bjs-goll-strecke-je-schuetze",
+    "groesse": "Schalenwildstrecke je Schütze bei zwei Bewegungsjagden mit Standschnallern",
+    "spanne": [
+      0.08,
+      0.12
+    ],
+    "einheit": "Stück/Schütze",
+    "bezugsjahr": 2024,
+    "geltung": "Niederösterreich",
+    "quelle": "goll-2025-jagdkonzept-mottingeramt",
+    "fundstelle": "Tab. 1–2, eigene Rechnung",
+    "status": "schaetzung"
+  },
+  {
+    "id": "bjs-goll-reh-anblick-erlegt",
+    "groesse": "Anteil der gesehenen Rehe, die erlegt wurden (Standschnaller-Jagd)",
+    "spanne": [
+      0.05,
+      0.12
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2024,
+    "geltung": "Niederösterreich",
+    "quelle": "goll-2025-jagdkonzept-mottingeramt",
+    "fundstelle": "S. 30 und 33, eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "1 von 19 (2023), 3 von 25 (2024); zum Vergleich Kastl 0,30 (lang-2010, Tab. 3)"
+  },
+  {
+    "id": "bjs-scillitani-sauen-je-jagd",
+    "groesse": "Sauen je Drückjagd, nördlicher Apennin",
+    "wert": 2.74,
+    "einheit": "Stück/Jagd",
+    "bezugsjahr": 2005,
+    "geltung": "Italien (nördlicher Apennin)",
+    "quelle": "scillitani-2010-drueckjagd-raumverhalten-wildschwein",
+    "fundstelle": "Ergebnisse, Abschnitt Characteristics and effectiveness of drive hunts",
+    "status": "belegt",
+    "anmerkung": "SD 3,24; rund 630 Jagden 2003–2005"
+  },
+  {
+    "id": "bjs-scillitani-sauen-je-km2",
+    "groesse": "Sauen je km² Treibfläche und Jagd, nördlicher Apennin",
+    "wert": 2.49,
+    "einheit": "Stück/100 ha",
+    "bezugsjahr": 2005,
+    "geltung": "Italien (nördlicher Apennin)",
+    "quelle": "scillitani-2010-drueckjagd-raumverhalten-wildschwein",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "SD 4,50"
+  },
+  {
+    "id": "bjs-scillitani-treibflaeche",
+    "groesse": "Treibfläche je Drückjagd, nördlicher Apennin",
+    "wert": 165.3,
+    "spanne": [
+      34.4,
+      649
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 2005,
+    "geltung": "Italien",
+    "quelle": "scillitani-2010-drueckjagd-raumverhalten-wildschwein",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "SD 104,7"
+  },
+  {
+    "id": "bjs-scillitani-schuetzendichte",
+    "groesse": "Schützen je km² Treibfläche, nördlicher Apennin",
+    "wert": 20.85,
+    "einheit": "Schützen/100 ha",
+    "bezugsjahr": 2005,
+    "geltung": "Italien",
+    "quelle": "scillitani-2010-drueckjagd-raumverhalten-wildschwein",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "dazu 4,49 Treiber je km²; im Mittel 23 Jäger und 8 Hunde je Jagd, Dauer 3 h 40 min"
+  },
+  {
+    "id": "bjs-scillitani-sauen-je-schuetze",
+    "groesse": "Sauen je Jäger und Drückjagd, nördlicher Apennin",
+    "wert": 0.12,
+    "einheit": "Stück/Person",
+    "bezugsjahr": 2005,
+    "geltung": "Italien",
+    "quelle": "scillitani-2010-drueckjagd-raumverhalten-wildschwein",
+    "fundstelle": "Ergebnisse, eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "2,74 / 23 Jäger (Schützen und Treiber)"
+  },
+  {
+    "id": "bjs-scillitani-wiederholung",
+    "groesse": "Zahl der Drückjagden auf derselben Fläche je Saison",
+    "wert": 2.6,
+    "spanne": [
+      1,
+      8
+    ],
+    "einheit": "Jagden",
+    "bezugsjahr": 2005,
+    "geltung": "Italien",
+    "quelle": "scillitani-2010-drueckjagd-raumverhalten-wildschwein",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt"
+  },
+  {
+    "id": "bjs-scillitani-r2-dichtefaktoren",
+    "groesse": "Erklärter Anteil der Streckenstreuung durch Schützen-, Treiber- und Hundedichte",
+    "wert": 0.025,
+    "einheit": "R²",
+    "bezugsjahr": 2005,
+    "geltung": "Italien",
+    "quelle": "scillitani-2010-drueckjagd-raumverhalten-wildschwein",
+    "fundstelle": "Ergebnisse, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "nur Schützendichte signifikant mit sehr kleinem Koeffizienten; Hunde- und Treiberdichte ohne Einfluss"
+  },
+  {
+    "id": "bjs-scillitani-rotte-liegen-geblieben",
+    "groesse": "Anteil besenderter Familienverbände in der Treibfläche, die während der Jagd liegen blieben",
+    "wert": 0.24,
+    "einheit": "Anteil",
+    "bezugsjahr": 2005,
+    "geltung": "Italien",
+    "quelle": "scillitani-2010-drueckjagd-raumverhalten-wildschwein",
+    "fundstelle": "Ergebnisse (Telemetrie)",
+    "status": "belegt",
+    "anmerkung": "76 % zogen um, sobald Hunde sie fanden"
+  },
+  {
+    "id": "bjs-polen-sauen-je-jagdtag",
+    "groesse": "Sauen je Gesellschaftsjagd (Jagdtag) über alle Jagden, Nordostpolen",
+    "spanne": [
+      18,
+      21
+    ],
+    "einheit": "Stück/Jagd",
+    "bezugsjahr": 2014,
+    "geltung": "Polen (Nordost, 351,5 km² Wald)",
+    "quelle": "bobek-2021-drueckjagd-dichte-wildschwein-polen",
+    "fundstelle": "S. 935–937, eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "935 Sauen in rund 45 Jagden (2012/13), 1.026 in rund 56 (2013/14); gegen 1,0–1,3 Sauen je standardisiertem Treiben (ja-aufwand-sauen-je-treiben-polen)"
+  },
+  {
+    "id": "bjs-polen-jahresstrecke-zu-februarbestand",
+    "groesse": "Jahresstrecke Schwarzwild im Verhältnis zum Februarbestand danach",
+    "wert": 0.92,
+    "einheit": "Anteil",
+    "bezugsjahr": 2013,
+    "geltung": "Polen (Nordost)",
+    "quelle": "bobek-2021-drueckjagd-dichte-wildschwein-polen",
+    "fundstelle": "S. 936, eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "2.646 / 2.879"
+  },
+  {
+    "id": "bjs-bw-anteil-bj-jahresstrecke-rot",
+    "groesse": "Anteil der Bewegungsjagden an der Jahresstrecke Rotwild",
+    "spanne": [
+      0.7,
+      0.9
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2010,
+    "geltung": "Baden-Württemberg",
+    "quelle": "bwlt-2011-drs-14-7438-bewegungsjagd",
+    "fundstelle": "zu I.5, S. 3–4",
+    "status": "schaetzung",
+    "anmerkung": "Erfahrungswert des Ministeriums, ohne Bezugsraum"
+  },
+  {
+    "id": "bjs-bw-anteil-bj-jahresstrecke-schwarz",
+    "groesse": "Anteil der Bewegungsjagden an der Jahresstrecke Schwarzwild",
+    "wert": 0.5,
+    "einheit": "Anteil",
+    "bezugsjahr": 2010,
+    "geltung": "Baden-Württemberg",
+    "quelle": "bwlt-2011-drs-14-7438-bewegungsjagd",
+    "fundstelle": "zu I.5, S. 3–4",
+    "status": "schaetzung",
+    "anmerkung": "Erfahrungswert („die Hälfte“); Befragung 2016/17: 29 % (sigmund-2018, S. 41–42)"
+  },
+  {
+    "id": "bjs-bw-anteil-bj-jahresstrecke-reh",
+    "groesse": "Anteil der Bewegungsjagden an der Jahresstrecke Rehwild",
+    "spanne": [
+      0.33,
+      0.4
+    ],
+    "einheit": "Anteil",
+    "bezugsjahr": 2010,
+    "geltung": "Baden-Württemberg",
+    "quelle": "bwlt-2011-drs-14-7438-bewegungsjagd",
+    "fundstelle": "zu I.5, S. 3–4",
+    "status": "schaetzung",
+    "anmerkung": "„ein gutes Drittel“; Erfahrungswert"
+  },
+  {
+    "id": "bjs-sn-rot-strecke-neudorf-einzeljagd",
+    "groesse": "Rotwildstrecke Landeswald Forstbezirk Neudorf bei Schwerpunkt Einzeljagd (Mittel 2007/08–2015/16)",
+    "wert": 208,
+    "einheit": "Stück/Jahr",
+    "bezugsjahr": 2016,
+    "geltung": "Sachsen (Erzgebirge)",
+    "quelle": "sachsenforst-2023-rotwildmanagement-pro-waldumbau",
+    "fundstelle": "Kap. 5.2, S. 55",
+    "status": "belegt"
+  },
+  {
+    "id": "bjs-sn-rot-strecke-neudorf-bewegungsjagd",
+    "groesse": "Rotwildstrecke Landeswald Forstbezirk Neudorf nach Umstellung auf Bewegungsjagden (Mittel 2016/17–2020/21)",
+    "wert": 407,
+    "einheit": "Stück/Jahr",
+    "bezugsjahr": 2021,
+    "geltung": "Sachsen (Erzgebirge)",
+    "quelle": "sachsenforst-2023-rotwildmanagement-pro-waldumbau",
+    "fundstelle": "Kap. 5.2, S. 55",
+    "status": "belegt",
+    "anmerkung": "Frühjahrsdichte sank von 9–10 (2016) auf 4–5 Rotwild je 100 ha Wald (2018)"
+  },
+  {
+    "id": "bjs-sn-rot-verlassen-jagdgebiet",
+    "groesse": "Anteil besenderter Rothirsche, die bei einer Drückjagd das Jagdgebiet verließen",
+    "wert": 0.8,
+    "einheit": "Anteil",
+    "bezugsjahr": 2021,
+    "geltung": "Sachsen (Erzgebirge, 29 Drückjagden, 300–1.700 ha, 25–130 Schützen)",
+    "quelle": "sachsenforst-2023-rotwildmanagement-pro-waldumbau",
+    "fundstelle": "Kap. 6.6, S. 82–83",
+    "status": "belegt",
+    "anmerkung": "83 Drückjagdsituationen, 30 Hirsche; Flucht im Mittel etwa 1.700 m; 72 % nach drei Tagen zurück"
+  },
+  {
+    "id": "bjs-reh-durchbruch-treiberkette",
+    "groesse": "Anteil der von Treibern gesehenen Rehe, die eine dichte Treiberkette nach hinten durchbrachen",
+    "wert": 0.64,
+    "einheit": "Anteil",
+    "bezugsjahr": 2016,
+    "geltung": "Bayern (Oberfranken, 50 ha Mittelwald, April)",
+    "quelle": "schoenfeld-mueller-2017-rehwild-zaehltreiben",
+    "fundstelle": "Abschn. 3.1, eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "14 von 22; Zähltreiben mit 72 Treibern im 30-m-Abstand, keine Jagd; Doppelzählungen möglich"
+  },
+  {
+    "id": "bjs-schoenbuch-sauen-je-schuetze",
+    "groesse": "Sauen je Schütze, revierübergreifende Bewegungsjagd Schönbuch 2024",
+    "wert": 0.28,
+    "einheit": "Stück/Schütze",
+    "bezugsjahr": 2024,
+    "geltung": "Baden-Württemberg (Schönbuch, 16 Reviere)",
+    "quelle": "bwlt-2025-drs-17-8691-drueckjagden-boeblingen",
+    "fundstelle": "S. 2, eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "103 Sauen / 369 Schützen; dazu 250 Treiber, 92 Hunde; Fläche nicht angegeben"
+  },
+  {
+    "id": "bjs-schoenbuch-rehe-je-schuetze",
+    "groesse": "Rehe je Schütze, revierübergreifende Bewegungsjagd Schönbuch 2024",
+    "wert": 0.19,
+    "einheit": "Stück/Schütze",
+    "bezugsjahr": 2024,
+    "geltung": "Baden-Württemberg (Schönbuch)",
+    "quelle": "bwlt-2025-drs-17-8691-drueckjagden-boeblingen",
+    "fundstelle": "S. 2, eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "70 Rehe / 369 Schützen"
+  },
+  {
+    "id": "bjs-boeblingen-sauen-je-schuetze",
+    "groesse": "Sauen je Schütze und Drückjagd, Böblingen 2002–2006",
+    "wert": 0.24,
+    "einheit": "Stück/Schütze",
+    "bezugsjahr": 2006,
+    "geltung": "Baden-Württemberg (Böblingen, 67 Jagden auf 400–1.700 ha)",
+    "quelle": "linderoth-2008-aufwand-schwarzwildjagd",
+    "fundstelle": "S. 44, eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "5 Sauen / 21 Schützen; 9 Treiber, 7 Hunde; Dichte nicht gemessen"
+  },
+  {
+    "id": "bjs-berlin-strecke-je-100ha-reh",
+    "groesse": "Rehe je 100 ha und Bewegungsjagd, Berliner Forsten (500 ha)",
+    "spanne": [
+      2.4,
+      7.6
+    ],
+    "einheit": "Stück/100 ha",
+    "bezugsjahr": 2017,
+    "geltung": "Berlin (Stadtwald)",
+    "quelle": "hupe-2020-bejagungsstrategien-berlin",
+    "fundstelle": "S. 26–27, eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "12 (2016) bzw. 38 (2017) Rehe auf 500 ha bei 53–57 Ständen"
+  },
+  {
+    "id": "bjs-berlin-strecke-je-100ha-schwarz",
+    "groesse": "Sauen je 100 ha und Bewegungsjagd, Berliner Forsten (500 ha)",
+    "spanne": [
+      4.2,
+      5.2
+    ],
+    "einheit": "Stück/100 ha",
+    "bezugsjahr": 2017,
+    "geltung": "Berlin (Stadtwald)",
+    "quelle": "hupe-2020-bejagungsstrategien-berlin",
+    "fundstelle": "S. 26–27, eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "21 bzw. 26 Sauen"
+  }
+]

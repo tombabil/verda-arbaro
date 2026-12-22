@@ -29,3 +29,8 @@ Langjährige Auswertung der Regiejagd im Wildforschungsgebiet Pfälzerwald (2007
 ## Grenzen
 
 Ein Gebiet mit Rotwild-Schwerpunkt; Copyright der Zentralstelle der Forstverwaltung, daher nur Zahlen.
+
+Ergänzung 22.12.2026 (Themenblock Drückjagdstrecke; Kurzfassung S. 7–8 und Kap. 4.2.3, S. 58, erneut gelesen):
+- Gemessene Dichten (S. 7): Rotwild 3,3–3,7 Tiere je 100 ha Wald (Frühjahrszählungen und Losungsgenotypisierung 2010 und 2016, weiblicher Anteil rund 60 %); Schwarzwild ca. 5 Stück je 100 ha Wald im Frühjahr 2008, Rehwild ca. 4,5 Stück je 100 ha Wald 2011 (je einmalige Losungsgenotypisierung).
+- Jahresstrecken (S. 7): Rotwild 1,0–1,3, Rehwild 1,6–2,4, Schwarzwild 2,7 (2007–2009) bzw. 1,4–1,5 (2010–2015) Stück je 100 ha bejagbarer Waldfläche.
+- Methode (Kap. 3.2.5): Die Drückjagdeffizienz ist als Strecke je 100 ha „je Treiben“ angegeben. Abb. 36–37 (S. 58) zeigen dazu die mittlere Schützendichte: außerhalb der Kernzone rund 13–20, in der Kernzone rund 8–19 Schützen je 100 ha Drückjagdfläche (aus der Grafik abgelesen).

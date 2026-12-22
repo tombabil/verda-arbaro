@@ -31,3 +31,8 @@ Standkarten-Auswertung von je zwei Bewegungsjagden mit Stöberhunden pro Jahr au
 Ein Revier, vier Jahre, Selbstangaben der Schützen; Doppelzählungen bei Beobachtungen nicht ausschließbar.
 
 Ergänzung 21.12.2026 (Themenblock Jagdhunde, Tab. 1, S. 87): Bejagte Fläche 550–600 ha (Mittel 567,5 ha), 45–62 Schützen (Mittel 52,3), 22–30 Hunde (Mittel 24,8); im Mittel ein Hund je 23 ha. Eingesetzt wurden überwiegend Westfälische und Alpenländische Dachsbracken, Teckel und Wachtelhunde, ergänzt durch zwei bis vier ortskundige Durchgeher je Jahr.
+
+Ergänzung 22.12.2026 (Themenblock Drückjagdstrecke; S. 86–88 erneut gelesen):
+- Tab. 1 und 2 beschreiben je Jahr eine einzige Jagd (27./28.12. 2006–2009); die Werte sind also Strecke je Jagd: 27–40 Rehe auf 550–600 ha (eigene Rechnung 4,9–6,7 Rehe je 100 ha und 0,53–0,73 Rehe je Schütze).
+- Das Reh ist die einzige Schalenwildart im Revier; die Jahresstreckendichte lag 2000–2009 bei 7,0 (± 1,9) Rehen je 100 ha (S. 86, Abb. 1). Je zwei Bewegungsjagden brachten 2008/09 und 2009/10 im Mittel 29,3 % der Gesamtstrecke (S. 86). Die Jagden laufen seit 1998 auf derselben Fläche, die Stände wurden stetig verbessert, rund 80 % der Schützen sind jedes Jahr dieselben (S. 87). Eine Dichte wurde nicht gemessen.
+- Anteil der Schützen mit Rehanblick 76–91 % (S. 88).

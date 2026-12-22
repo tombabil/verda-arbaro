@@ -31,3 +31,8 @@ Zusammenhang zwischen Strecke je Treiben (Drückjagd) und gemessener Schwarzwild
 ## Grenzen
 
 Kleine Stichprobe (10 Block-Jahre) und enger Dichtebereich; keine Stundenangaben. Die Formel beschreibt die Dichte als Funktion der Strecke, nicht umgekehrt; für sehr niedrige Dichten (Ziel 0,1–0,5 je km² im ASP-Kontext, S. 938) nicht geprüft. Polnische Feld-Wald-Landschaft mit Pachtrevieren.
+
+Ergänzung 22.12.2026 (Themenblock Drückjagdstrecke; Volltext erneut gelesen, S. 935–937):
+- Ein „hunting plot“ ist ein einzelnes Treiben, nicht ein Jagdtag. In den 21 Jagdbezirken fanden in zwei Saisons 101 Gesellschaftsjagden statt (im Mittel 9,0 bzw. 11,3 je Inventurblock und Saison, also rund 45 und 56). Die Dichte wurde jeweils im Februar, nach der Jagdsaison, durch Zähltreiben bestimmt (S. 935).
+- Auf allen Gesellschaftsjagden fielen 2012/13 935 Sauen, 2013/14 1.026 Sauen; in die Strecke je Treiben gingen nur die standardisierten Treiben ein (231 Sauen in 223 Treiben bzw. 333 in 261) (S. 936–937).
+- Eigene Rechnung: rund 18–21 Sauen je Gesellschaftsjagd (935/45, 1.026/56) gegen 1,0–1,3 Sauen je Treiben. Ein Jagdtag umfasst also mehrere Treiben; deren Zahl und Dauer nennt der Artikel nicht, und die nicht standardisierten Jagden können größer gewesen sein. Die Jahresstrecke 2012/13 (2.646 Sauen) entsprach 92 % des Februarbestands 2013 (2.879; eigene Rechnung).

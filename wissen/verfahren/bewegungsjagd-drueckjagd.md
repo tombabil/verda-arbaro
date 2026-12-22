@@ -2,7 +2,7 @@
 titel: Bewegungsjagd – Drückjagd, Stöberjagd, Ansitzdrückjagd, revierübergreifend
 thema: verfahren
 status: schaetzung
-stand: 2026-12-21
+stand: 2026-12-22
 geltung: Deutschland (Messwerte aus Baden-Württemberg, Rheinland-Pfalz, Brandenburg, Nordrhein-Westfalen, Berlin, Bayern; Vergleichswerte Schweiz, Österreich, Frankreich, Tschechien/Schweden); Rechtsrahmen Thüringen
 quellen: [thjg-2025, thuerjzvo-2019, linderoth-2008-aufwand-schwarzwildjagd, sigmund-2018-schwarzwildbewirtschaftung-bw, hohmann-2018-jagdruhe-pfaelzerwald, spichale-engel-2010-ansitzdrueckjagd, heute-2022-rehwildprojekt-nrw, hupe-2020-bejagungsstrategien-berlin, goltz-2022-biowild-schlussbericht, voelk-2010-bewegungsjagd-oebf, thueringenforst-2026-allgemeines-jagd, nlphh-2026-wildtierregulierung, bylt-2020-drs-18-9322-saufang-nachtziel, bylt-2023-drs-18-29990-strecken-baysf, baysf-2023-grundsaetze-jagd, simon-2022-alttierbejagung, baumann-2003-bewegungsjagd-solothurn, martin-2017-bleifreie-munition-jagd, kelle-2013-6000-nachsuchen, keuling-stier-2009-raumnutzung-schwarzwild-mv, olejarz-2024-fluchtverhalten-wildschwein-jagd, chassagneux-2020-rotwild-drueckjagd-flucht, svlfg-2024-vsg-4-4-jagd, walch-2023-pirsch-hundeentschaedigung, tlt-2017-drs-6-4860-jagd-suedthueringen, lang-2010-bewegungsjagd-rehe-kastl, baysf-2025-schnaittenbach-hundefuehrer, adamkova-2025-wildschwein-angriffe-jagdhunde, chassagneux-2019-rotwild-bewegung-nach-drueckjagd, ljv-th-2019-thjg-lesefassung]
 ---
@@ -56,6 +56,7 @@ Berichtigt am 21.12.2026 nach Lesung des Wortlauts. Vorher hieß es: „Treiber,
 | Strecke je 100 ha Treibfläche, Rehwild | meist unter 0,5 | ebenda | ebenda |
 | Strecke je 100 ha Treibfläche, Rotwild | 1,0 (Kernzone) / 0,6 | ebenda | ebenda |
 | Strecke je 100 ha Drückjagdfläche und Jahr | 0,9–3,4 | ebenda | [hohmann-2018-jagdruhe-pfaelzerwald, S. 8] |
+| Dichte im selben Gebiet (Frühjahr) | Reh 4,5; Sau ca. 5; Rot 3,3–3,7 je 100 ha Wald; Schützendichte rund 13–20 je 100 ha (Ergänzung 22.12.2026) | ebenda | [hohmann-2018-jagdruhe-pfaelzerwald, S. 7, Abb. 36–37] |
 | Stück je Ansitzdrückjagd | 18,29 (1–101) | Brandenburg 2003–2009, 45 Jagden | [spichale-engel-2010-ansitzdrueckjagd] |
 | Schüsse je erlegtem Stück | 2,08 (1–11) | ebenda | ebenda |
 | Anteil Schüsse in den ersten 2 h | rund 90 % | ebenda | ebenda |
@@ -77,6 +78,8 @@ Berichtigt am 21.12.2026 nach Lesung des Wortlauts. Vorher hieß es: „Treiber,
 | Schwarz, Frischlinge / Überläufer / Bachen / Keiler | 49,9 / 34,9 / 10,5 / 4,7 % (n = 3.669) | 50,0 / 39,7 / 6,1 / 4,2 % (n = 9.877) |
 
 Rotwild-Alttiere: 18 % der Strecke, auf der Einzeljagd 15 %, auf Bewegungsjagden 28 %; 62 % der Alttiere fielen auf Bewegungsjagden (17 Betriebe, 2014/15–2016/17, nach Gey & Siegl, Sekundärzitat) [simon-2022-alttierbejagung].
+
+Weitere Jagden mit Fläche, Schützen, Hunden und Dichte, Entnahmeanteile je Jagd und die Prüfung des Streckenmodells: `../wild-jagd/bewegungsjagd-strecke-messreihen.md` (Verweis ergänzt 22.12.2026).
 
 ## Störwirkung
 

@@ -2,7 +2,7 @@
 titel: Bewegungsjagd – Organisation, Ablauf in Schritten, Kosten, Erlöse, Sicherheit
 thema: wild-jagd
 status: schaetzung
-stand: 2026-12-21
+stand: 2026-12-22
 geltung: Thüringen (Recht, Landeswald 2013); Vergleichswerte Hessen, Baden-Württemberg, Bayern, Österreich, Polen, Frankreich
 quellen: [thjg-2025, ljv-th-2019-thjg-lesefassung, svlfg-2024-vsg-4-4-jagd, svlfg-2025-pm-unfallzahlen-2024, svlfg-2026-pm-unfallzahlen-2025, ofb-2026-bilan-accidents-chasse-2025-26, stvo-2026-par45, tlt-2017-drs-6-4860-jagd-suedthueringen, hlt-2023-drs-20-10944-jagderlaubnisse-hessenforst, wiedemer-2023-regiejagd-offenburg, bayer-2014-pottensteiner-bewegungsjagdmodell, hfr-2026-handbuch-regiejagd, bwlt-2025-drs-17-8691-drueckjagden-boeblingen, deutz-pless-2006-oebf-stoeberjagd-wildbret, bauch-2018-drueckjagdansaetze-schutzgebiet, bobek-2021-drueckjagd-dichte-wildschwein-polen, linderoth-2008-aufwand-schwarzwildjagd, varuzza-2023-hunde-strecke-wildschwein, spichale-engel-2010-ansitzdrueckjagd, heute-2022-rehwildprojekt-nrw, nlphh-2026-wildtierregulierung, bundestag-2025-drs-21-2948-bundesforst-ansitzdrueckjagden, baysf-2025-schnaittenbach-hundefuehrer, walch-2023-pirsch-hundeentschaedigung, lra-gotha-2023-trichinenuntersuchung, eu-2004-vo-853-hygiene-tierische-lebensmittel]
 ---
@@ -11,13 +11,13 @@ quellen: [thjg-2025, ljv-th-2019-thjg-lesefassung, svlfg-2024-vsg-4-4-jagd, svlf
 
 ## Kurzfassung
 
-Dieser Eintrag ergänzt `../verfahren/bewegungsjagd-drueckjagd.md`. Dort stehen Formen, Personal je 100 ha, Strecke je 100 ha, Streckenstruktur und Störwirkung. Hier geht es um den **Ablauf in Schritten mit Dauer und Kosten**, um Erlöse, Trefferlage und Sicherheit. Pflichten des Jagdleiters, Thüringer Rechtsrahmen (Jagdgäste, Betretungsverbot, Sperrung), Planungsfaustzahlen, Verkehrssicherung, Wildbrethygiene und Störereignisse: `../verfahren/gesellschaftsjagd-ablauf-und-organisation.md` (Verweis ergänzt 22.12.2026).
+Dieser Eintrag ergänzt `../verfahren/bewegungsjagd-drueckjagd.md`. Dort stehen Formen, Personal je 100 ha, Strecke je 100 ha, Streckenstruktur und Störwirkung. Hier geht es um den **Ablauf in Schritten mit Dauer und Kosten**, um Erlöse, Trefferlage und Sicherheit. Pflichten des Jagdleiters, Thüringer Rechtsrahmen (Jagdgäste, Betretungsverbot, Sperrung), Planungsfaustzahlen, Verkehrssicherung, Wildbrethygiene und Störereignisse: `../verfahren/gesellschaftsjagd-ablauf-und-organisation.md` (Verweis ergänzt 22.12.2026). Strecken einzelner Jagden mit Fläche, Schützen, Hunden und Dichte sowie die Prüfung des Streckenmodells: `bewegungsjagd-strecke-messreihen.md` (Verweis ergänzt 22.12.2026).
 
 - **Vorbereitung:** Die Jagdleitung braucht nach einer Planungsrechnung rund 35 h je Jagd [hfr-2026-handbuch-regiejagd, Tab. 4, S. 46].
 - **Kosten:** Eine kommunale Regiejagd rechnete rund 1.700 € je Jagd mit 60 Schützen [wiedemer-2023-regiejagd-offenburg, S. 10].
 - **Erlöse:** Schützen zahlen je Jagd zwischen mindestens 20 € (ThüringenForst, Dienstordnung 2013) und 230 € (Hessen-Forst seit 2023) [tlt-2017-drs-6-4860-jagd-suedthueringen, Anlage 5d; hlt-2023-drs-20-10944-jagderlaubnisse-hessenforst, S. 1].
 - **Zeitlicher Verlauf:** 74 % der Stücke fallen in der ersten Hälfte einer dreistündigen Jagd [deutz-pless-2006-oebf-stoeberjagd-wildbret, S. 6].
-- **Strecke je Schütze:** meist 0,1–0,5 Stück (eigene Rechnung aus mehreren Quellen).
+- **Strecke je Schütze:** je nach Wildart und Fläche 0,03–0,7 Stück (Berichtigung 22.12.2026, vorher „meist 0,1–0,5“; Messreihen in `bewegungsjagd-strecke-messreihen.md`).
 - **Unfälle:** Deutschland weist Jagdunfälle nicht nach Jagdart aus. In Frankreich entfielen 2025/26 zwei Drittel der Schusswaffenunfälle auf die Jagd auf Großwild [ofb-2026-bilan-accidents-chasse-2025-26, Folie 8].
 - **Status `schaetzung`:** Vorbereitungszeiten sind Planwerte, Kosten Einzelbeispiele.
 
@@ -74,7 +74,7 @@ Wortlaut gelesen [svlfg-2024-vsg-4-4-jagd, § 4, S. 6–7].
 | Schüsse in den ersten 2 h (Ansitzdrückjagd) | rund 90 % | [spichale-engel-2010-ansitzdrueckjagd] (vorhanden) |
 | Empfohlene Dauer | 2,5–4 h, am besten 3 h; über +12 °C höchstens 1,5 h und keine Strecke legen | [deutz-pless-2006-oebf-stoeberjagd-wildbret, S. 11] (Empfehlungen aus zweiter Hand) |
 | Freigabe erfüllt (Rotwild, Stöberjagd) | 13 von 45 freigegebenen Stücken (29 %) bei 67 gesehenen | [deutz-pless-2006-oebf-stoeberjagd-wildbret, S. 6] |
-| Strecke je Schütze | Schönbuch 0,47 (173 Stück, 369 Schützen); Böblingen 0,24 Sauen; Kampanien 0,12 Sauen | eigene Rechnung aus [bwlt-2025-drs-17-8691-drueckjagden-boeblingen, S. 2; linderoth-2008-aufwand-schwarzwildjagd, S. 44; varuzza-2023-hunde-strecke-wildschwein, Abschn. 3.1] |
+| Strecke je Schütze | Schönbuch 0,47 Stück aller Arten (173 Stück, 369 Schützen), davon Sauen 0,28 und Rehe 0,19; Böblingen 0,24 Sauen (auf 400–1.700 ha); Kampanien 0,12 Sauen. Berichtigung 22.12.2026: Der Wert 0,47 galt vorher ohne Hinweis als Strecke je Schütze, er mischt aber Sauen und Rehe; weitere Jagden in `bewegungsjagd-strecke-messreihen.md` | eigene Rechnung aus [bwlt-2025-drs-17-8691-drueckjagden-boeblingen, S. 2; linderoth-2008-aufwand-schwarzwildjagd, S. 44; varuzza-2023-hunde-strecke-wildschwein, Abschn. 3.1] |
 | Sauen je Treiben (75–100 ha, 15–20 Schützen, 8–12 Treiber, 3–5 Hunde) | 0,55–1,87 bei 6,5–12,2 Sauen je km² Wald | [bobek-2021-drueckjagd-dichte-wildschwein-polen, Tab. 1] |
 | Revierübergreifendes Modell Pottenstein | 11 Sauen auf 1.800 ha (0,6 je 100 ha) | [bayer-2014-pottensteiner-bewegungsjagdmodell, S. 3] (Praxisangabe) |
 | Verhalten der Sauen während der Jagd | Sie blieben im Streifgebiet, höchstens 1.500 m entfernt. Eine Kernzone ohne Beunruhigung brachte keine Strecke | [bauch-2018-drueckjagdansaetze-schutzgebiet, S. 96–97] |
@@ -123,7 +123,7 @@ Dauerangaben der Jagdleitung aus der Planungsrechnung [hfr-2026-handbuch-regieja
 **Strecke (Vorschlag).**
 - *Je 100 ha Treibfläche:* 0,5–1 Stück je Art bei mittlerer Dichte (siehe Verfahrenseintrag).
 - *Schwarzwild:* Stück je Treiben von 75–100 ha ≈ 0,1 × Dichte in Sauen je km², belegt nur für 6–12 Sauen je km² (eigene Linearisierung aus [bobek-2021-drueckjagd-dichte-wildschwein-polen]).
-- *Grenze je Schütze:* 0,1–0,5 Stück.
+- *Grenze je Schütze:* keine feste Grenze. Gemessen sind 0,03–0,28 Sauen und 0,04–0,73 Rehe je Schütze (Berichtigung 22.12.2026, vorher 0,1–0,5; siehe `bewegungsjagd-strecke-messreihen.md`).
 
 **Unfallrisiko.** Als seltenes Ereignis führen. Bundesweit gibt es rund 450 meldepflichtige Jagdunfälle im Jahr bei rund 460.000 Jagdscheininhabern. Je Jagdtag ist die Rate nicht belegt. Großwildjagden haben in Frankreich einen Anteil von 55–65 %.
 
