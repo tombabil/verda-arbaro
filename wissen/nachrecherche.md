@@ -1066,3 +1066,9 @@ Ein Eintrag mit Kennwerten je Art und einem Vorschlag für ein Bewegungsmodell, 
 - **Offen:** Spätfrost wirkt auf die Verjüngung nur mit vorgegebenen Schadanteilen (nicht beziffert); Saat hat keine Zeile im Arbeitskalender; Seilkran und Pferd nur als Auskunft, nicht als Rechensatz; Äsungsindex aus dem Offenlandanteil ist Spielannahme.
 - **Gelände:** Der Streitpunkt zur Wasserführung für die Gelbbauchunke ist mit der berichtigten Kennzahl aufgelöst; Prüfung und Erläuterung im Modul angepasst.
 
+
+## Nach der Recherche zu Jagdarten (22.12.2026)
+
+- **Erledigt:** Ablauf und Organisation der Gesellschaftsjagd (Recht am Wortlaut, Planungswerte als Praxisempfehlung), Treibjagd auf Niederwild (Besatzschwellen; in den Thüringer Referenzgebieten 2020–2024 kaum nachhaltig möglich), Baujagd (Streckenanteil in NRW 1,4–5 %) und Lockjagd.
+- **Widersprüche:** Stände je 100 ha bei Bewegungsjagden 2–10 gegen 10–20 in älteren Einträgen (verschiedene Jagdformen, als Streitpunkt geführt); Fasan-Höchststrecke 2004/05 446.726 gegen 445.567; Fundstelle der Unterschätzung des Hasenbesatzes um 45 % im WILD-Bericht 2023 (S. 10 oder S. 11) nachlesen; Verbandsdeutung zum Rückgang der Fuchsstrecke gegen den kleinen Baujagdanteil.
+- **Offen:** Wortlaut der Thüringer Jagdzeitenverordnung am amtlichen Portal; Entgelte für Jagdgäste im Thüringer Landeswald; Treiberentschädigung; Unfälle nach Jagdart; Stundenaufwand für Bau- und Reizjagd; Annahme und Strecke je Kunstbau; Thüringer Baujagdanteil; Gefährdungszone von Schrot ohne Primärbeleg; Auslandsrecht zur Baujagd nur sekundär.

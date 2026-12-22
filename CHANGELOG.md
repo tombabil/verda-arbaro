@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Wissensbasis: vier Einträge zu Jagdarten – Ablauf und Organisation der Gesellschaftsjagd, Treibjagd auf Niederwild, Baujagd, Lockjagd; 94 neue Kennzahlen, 38 neue Quellensteckbriefe.
 - Module verzahnt: Der Betrieb reicht Klimapfad, Mast, Verjüngungsausfälle, Prädation und Förderprogramm durch, kennt Saat, Rückegassen, Nieder- und Mittelwaldhieb, Teilflächenhiebe, Stockverkauf je Hieb und Offenlandpflege, lässt Offenflächen zu Wald werden und prüft den Plan gegen den Arbeitskalender; Gesamttest über 30 Jahre.
 - Wirtschaftsmodul: Stockpreis als Anteil des Erlöses bei eigener Aufarbeitung (Privatwald), rotwildsicherer Zaun als eigene Kostenstufe.
 - Wissensbasis: Faktencheck der fünften Video-Runde (38 Behauptungen), Einträge zu Selbstwerbung und Stockverkauf sowie zu Wuchsdaten von Bergahorn und Weißtanne, Einzelkorrekturen an Seitenangaben, Artangaben und Kostenwerten.

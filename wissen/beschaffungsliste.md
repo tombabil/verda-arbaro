@@ -19,7 +19,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 698**, davon 221 mit Vorrang; 287 mit DOI, 76 mit ISBN, 100 mit freier Fassung.
+**Werke gesamt: 719**, davon 227 mit Vorrang; 300 mit DOI, 80 mit ISBN, 101 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
@@ -27,37 +27,37 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Wachstum, Ertrag, Standort und Relief | 29 | 2 |
 | Boden, Wasser und Kohlenstoff | 35 | 11 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 37 | 12 |
-| Wild, Jagd, Verbiss und Schäle | 195 | 77 |
-| Wolf, Luchs, Muffelwild und weitere Wildarten | 85 | 34 |
+| Wild, Jagd, Verbiss und Schäle | 210 | 82 |
+| Wolf, Luchs, Muffelwild und weitere Wildarten | 90 | 35 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 22 | 3 |
 | Arten, Totholz, Naturschutz und Rewilding | 118 | 40 |
-| Recht, Betrieb, Ökonomie und Holzernte | 86 | 12 |
+| Recht, Betrieb, Ökonomie und Holzernte | 87 | 12 |
 | Amtliche Dokumente, Daten und Landesrecht | 56 | 22 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 381 |
-| teilweise bestätigt | 232 |
-| unbestätigt | 85 |
+| verifiziert | 398 |
+| teilweise bestätigt | 234 |
+| unbestätigt | 87 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 207 |
-| nur gedruckt | 128 |
-| frei, von Hand abrufbar | 206 |
+| Bezahlschranke | 219 |
+| nur gedruckt | 134 |
+| frei, von Hand abrufbar | 208 |
 | nicht veröffentlicht | 43 |
-| Zugang ungeklärt | 114 |
+| Zugang ungeklärt | 115 |
 
 | Typ | Werke |
 |---|---:|
 | amtlich | 100 |
 | bericht | 70 |
-| buch | 76 |
+| buch | 80 |
 | buchkapitel | 20 |
 | datensatz | 14 |
-| dissertation | 18 |
+| dissertation | 19 |
 | sonstiges | 42 |
-| zeitschriftenartikel | 358 |
+| zeitschriftenartikel | 374 |
 
 ## Legende
 
@@ -325,6 +325,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – PubMed eSummary PMID 43180181 https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=43180181 und OpenAlex https://api.openalex.org/works/doi:10.5326/jaaha-ms-7557.
   Anmerkung: Erweiterte Fassung der Posterstudie Kokkinos u. a. 2019 (Steckbrief kokkinos-2019-wildschwein-verletzungen-jagdhunde).
   Suche: `"Wild Boar-Inflicted Injuries in Hunting Dogs" Chatzimisios 2026 JAAHA` · Kennung: `chatzimisios-2026-wildschwein-verletzungen-jagdhunde`
+- **Chiron, François; Julliard, Romain (2013):** Assessing the effects of trapping on pest bird species at the country level. *Biological Conservation* 158: 98–106.
+  DOI [10.1016/j.biocon.2012.08.001](<https://doi.org/10.1016/j.biocon.2012.08.001>) · ISSN 0006-3207
+  Hindernis: Bezahlschranke (Elsevier; HAL-Eintrag ohne frei zugängliche Datei). Wofür: Landesweite Prüfung, ob Bekämpfung von Rabenkrähe, Elster u. a. in Frankreich die Bestände senkt; Wirkung der Krähenbejagung auf Bestände.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.biocon.2012.08.001; HAL https://hal.science/hal-01545575.
+  Suche: `"Assessing the effects of trapping on pest bird species at the country level" Chiron Julliard` · Kennung: `chiron-julliard-2013-fallenfang-schadvoegel-frankreich`
 - **Cifuni, Giulia Francesca; Amici, Andrea; Contò, Michela; Viola, Paolo; Failla, Sebastiana (2014):** Effects of the hunting method on meat quality from fallow deer and wild boar and preliminary studies for predicting lipid oxidation using visible reflectance spectra. *European Journal of Wildlife Research* 60(3): 519–526.
   DOI [10.1007/s10344-014-0814-3](<https://doi.org/10.1007/s10344-014-0814-3>) · ISSN 1612-4642 · Fundort <https://doi.org/10.1007/s10344-014-0814-3>
   Hindernis: Bezahlschranke (Springer, keine freie Fassung gefunden). Wofür: Direkter Vergleich Hundedrückjagd gegen Einzelabschuss bei Damhirsch und Wildschwein: pH, Farbe, Kochverlust, Scherkraft; bisher nur sekundär über Fabijanić et al. 2023.
@@ -483,6 +488,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: frei, von Hand abrufbar (wie Truvé & Lemel 2003: automatischer Abruf gesperrt, von Hand prüfen). Wofür: Streifgebiete und Aktivität im Jahreslauf aus Skandinavien; Vergleich mit mitteleuropäischen Werten.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2981/wlb.2003.061.
   Suche: `"Variation in ranging and activity behaviour of European wild boar" Lemel 2003` · Kennung: `lemel-2003-wildschwein-streifgebiet-aktivitaet`
+- **Massei, Giovanna; Cowan, Dave P.; Coats, Julia (2021):** A Novel Method for Detecting Wild Boar Presence. *Human–Wildlife Interactions* 15(1).
+  DOI [10.26077/168b-a33c](<https://doi.org/10.26077/168b-a33c>) · Fundort <https://digitalcommons.usu.edu/hwi/vol15/iss1/14> · freie Fassung <https://digitalcommons.usu.edu/hwi/vol15/iss1/14>
+  Hindernis: frei, von Hand abrufbar (laut Verlagsseite CC BY 4.0; der PDF-Abruf wurde beim Prüfabruf mit 403 abgewiesen). Wofür: Einzige gefundene Feldprüfung eines Holzteer-Lockstoffs (Birkenteer) am Wildschwein mit Kamerafallen; Belegfrage zu Teer-Lockmitteln (Buchenholzteer) bei der Lockjagd auf Schwarzwild.
+  Nachweis: verifiziert – Verlagsseite (Metadaten bepress_citation_*) https://digitalcommons.usu.edu/hwi/vol15/iss1/14; OpenAlex https://openalex.org/W3192283318.
+  Anmerkung: Seitenzählung: Artikel 14 in Bd. 15(1); Seitenangaben nicht ermittelt.
+  Suche: `"A Novel Method for Detecting Wild Boar Presence" Massei Human-Wildlife Interactions 2021` · Kennung: `massei-2021-wildschwein-birkenteer`
 - **Mateo-Tomás, Patricia; Olea, Pedro P.; Moleón, Marcos; Vicente, Joaquín; Botella, Francisco; Selva, Nuria; Viñuela, Javier; Sánchez-Zapata, José Antonio (2015):** From regional to global patterns in vertebrate scavenger communities subsidized by big game hunting. *Diversity and Distributions* 21(8): 913–924.
   DOI [10.1111/ddi.12330](<https://doi.org/10.1111/ddi.12330>) · ISSN 1366-9516 · Fundort <https://doi.org/10.1111/ddi.12330>
   Hindernis: Bezahlschranke (OpenAlex: closed). Wofür: Artenspektrum und Verzehranteile an Jagdresten (Aufbruch) in Europa und weltweit, inkl. Mitteleuropa; Besucherwahrscheinlichkeiten für Luderplätze.
@@ -515,11 +526,27 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke. Wofür: Europäische Übersicht der Zählverfahren (Zähltreiben, Ansitz, Fährten, Rückrechnung) mit der italienischen Fang-Wiederfang-Prüfung der Zähltreiben (Übersehrate 20–25 %, bisher nur sekundär über ehrhart-2016).
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1017/CBO9780511974137.006.
   Suche: `"The census and management of populations of ungulates in Europe" Morellet Klein Solberg Andersen` · Kennung: `morellet-2011-census-management-ungulates-europe`
+- **Morse, Marius A.; Balser, Donald S. (1961):** Fox Calling as a Hunting Technique. *The Journal of Wildlife Management* 25(2): 148–154.
+  DOI [10.2307/3798672](<https://doi.org/10.2307/3798672>) · ISSN 0022-541X · Fundort <https://www.jstor.org/stable/3798672>
+  Hindernis: Bezahlschranke (JSTOR). Wofür: Klassische Messung der Ansprechrate von Füchsen auf Reizrufe (Hasenklage) mit Tages- und Jahreszeit; Kernquelle für Erfolgsquote und Zeitfenster der Reizjagd.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2307/3798672 (Startseite 148); Endseite 154 nach Literaturliste in sumner-hill-1980-praedatorenruf-duftstationen-alabama.
+  Suche: `"Fox Calling as a Hunting Technique" Morse Balser 1961 Journal of Wildlife Management` · Kennung: `morse-balser-1961-fuchs-reizjagd`
+- **Murton, R. K.; Westwood, N. J.; Isaacson, A. J. (1974):** A Study of Wood-Pigeon Shooting: The Exploitation of a Natural Animal Population. *The Journal of Applied Ecology* 11(1).
+  DOI [10.2307/2402005](<https://doi.org/10.2307/2402005>) · ISSN 0021-8901 · Fundort <https://www.jstor.org/stable/2402005>
+  Hindernis: Bezahlschranke (JSTOR). Wofür: Versuche zur Lockbildjagd auf Ringeltauben (Zahl der Lockbilder, Anflüge, Strecke) und Wirkung der Bejagung auf den Bestand; Kernquelle für die Taubenjagd.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2307/2402005.
+  Anmerkung: Startseite 61; Endseite uneinheitlich angegeben (OpenAlex 65), nicht geprüft.
+  Suche: `"A Study of Wood-Pigeon Shooting" Murton Westwood Isaacson 1974` · Kennung: `murton-1974-ringeltaube-bejagung`
 - **Mysterud, Atle; Meisingset, Erling L.; Veiberg, Vebjørn; Langvatn, Rolf; Solberg, Erling J.; Loe, Leif Egil; Stenseth, Nils Chr. (2007):** Monitoring population size of red deer Cervus elaphus: an evaluation of two types of census data from Norway. *Wildlife Biology* 13(3): 285–298.
   DOI [10.2981/0909-6396(2007)13\[285:MPSORD\]2.0.CO;2](<https://doi.org/10.2981/0909-6396(2007)13[285:MPSORD]2.0.CO;2>) · ISSN 0909-6396 · Fundort <https://doi.org/10.2981/0909-6396(2007)13[285:MPSORD]2.0.CO;2>
   Hindernis: frei, von Hand abrufbar (Open Access bei BioOne, aber der Abruf lief auf eine Skript-/Bot-Prüfung; nicht umgangen). Wofür: Vergleich von „gesehenen Hirschen“ der Jäger und Frühjahrszählungen mit Kohortenanalyse beim Rotwild; Genauigkeit der Jägerbeobachtung als Messinstrument.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works?query.bibliographic=Mysterud+Monitoring+population+size+of+red+deer.
   Suche: `"Monitoring population size of red deer" Mysterud 2007 Wildlife Biology` · Kennung: `mysterud-2007-rotwild-zensusdaten-norwegen`
+- **Mäck, Ulrich; Jürgens, Maria-Elisabeth (1999):** Aaskrähe, Elster und Eichelhäher in Deutschland: Bericht über den Kenntnisstand und die Diskussionen zur Rolle von Aaskrähe (Corvus corone), Elster (Pica pica) und Eichelhäher (Garrulus glandarius) im Naturhaushalt sowie die Notwendigkeit eines Bestandsmanagements. Bundesamt für Naturschutz. Münster: BfN-Schriftenvertrieb im Landwirtschaftsverlag.
+  ISBN 978-3-7843-3804-0 · DNB <https://d-nb.info/958396493>
+  Hindernis: nur gedruckt (kein freies PDF gefunden; Bibliothek). Wofür: Deutsche Gesamtschau zu Rabenvogeldichten, Bejagungsstrecken und Wirkung der Bejagung auf Bestand und Schäden; Grundlage für Krähenjagd im Spiel.
+  Nachweis: verifiziert – DNB https://d-nb.info/958396493.
+  Suche: `"Aaskrähe, Elster und Eichelhäher in Deutschland" Mäck Jürgens 1999` · Kennung: `maeck-juergens-1999-aaskraehe-elster-eichelhaeher`
 - **Nadjafzadeh, Mirjam; Hofer, Heribert; Krone, Oliver (2013):** The link between feeding ecology and lead poisoning in white-tailed eagles. *The Journal of Wildlife Management* 77(1): 48–57.
   DOI [10.1002/jwmg.440](<https://doi.org/10.1002/jwmg.440>) · ISSN 0022-541X · Fundort <https://doi.org/10.1002/jwmg.440>
   Hindernis: Bezahlschranke (OpenAlex: closed). Wofür: Begutachtete Fassung des Zusammenhangs zwischen Aufbruch/Aas jagdbarer Säuger in der Seeadlernahrung und Bleivergiftung; Ergänzung zu krone-2010-seeadler-blei-schlussbericht.
@@ -773,6 +800,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Crossref-Metadaten, https://api.crossref.org/works/10.1111/ibi.12223.
   Anmerkung: Online-Erstveröffentlichung Dezember 2014, Heft Januar 2015.
   Suche: `"A review of the impacts of corvids on bird productivity and abundance" Madden 2015` · Kennung: `madden-2015-rabenvoegel-review`
+- **McComb, Karen (1987):** Roaring by red deer stags advances the date of oestrus in hinds. *Nature* 330(6149): 648–649.
+  DOI [10.1038/330648a0](<https://doi.org/10.1038/330648a0>) · ISSN 0028-0836 · PMID 3683584 · Fundort <https://www.nature.com/articles/330648a0>
+  Hindernis: Bezahlschranke (Nature-Archiv, nicht frei). Wofür: Primärbeleg, dass Röhren den Eisprung der Alttiere vorverlegt (bisher nur sekundär über charlton-2007-rotwild-tiere-roehren-vorliebe); Wirkung des Hirschrufs auf Kahlwild in der Rufjagd.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1038/330648a0; OpenAlex https://openalex.org/W2089484631.
+  Suche: `"Roaring by red deer stags advances the date of oestrus in hinds" McComb 1987 Nature` · Kennung: `mccomb-1987-roehren-oestrus`
 - **Mysterud, Atle; Bjørnsen, Bjørn Helge; Østbye, Eivind (1997):** Effects of snow depth on food and habitat selection by roe deer Capreolus capreolus along an altitudinal gradient in south-central Norway. *Wildlife Biology* 3(1): 27–33.
   DOI [10.2981/wlb.1997.004](<https://doi.org/10.2981/wlb.1997.004>) · ISSN 1903-220X · Fundort <https://doi.org/10.2981/wlb.1997.004>
   Hindernis: frei, von Hand abrufbar (Zeitschrift ist Open Access; die Verlagsplattform (Wiley) verweigerte den automatischen Abruf (HTTP 403).). Wofür: Schneehöhen, ab denen Rehe Nahrung und Einstand wechseln; Grundlage für Schwellen im Tageswetterfaktor Schnee (bisher offen).
@@ -1826,6 +1858,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Literaturverzeichnis von Kupferschmid & Bollmann 2016, SZF 167(1): 3–12, https://www.dora.lib4ri.ch/wsl/dload/wsl:5484/PDF/view.
   Anmerkung: Nur sekundär belegt (Literaturverzeichnisse von Kupferschmid & Bollmann 2016 und Kupferschmid, Beeli & Thormann 2018); Heft selbst nicht eingesehen. Vornamen nicht ermittelt.
   Suche: `"Populationsentwicklung und Schälschäden des Rothirsches in den nordostsächsischen Wolfsgebieten" Gärtner Noack 2009 Artenschutzreport 23` · Kennung: `gaertner-2009-lausitz-wolf`
+- **Haseder, Ilse; Stinglwagner, Gerhard (1999):** Knaurs großes Jagdlexikon. Augsburg: Weltbild.
+  ISBN 3-8289-1579-5 · DNB <https://d-nb.info/958036381>
+  Hindernis: nur gedruckt (antiquarisch oder Bibliothek; die Wikipedia nennt eine Ausgabe 2000). Wofür: Primärbeleg für Ablauf und Maße von Kesseltreiben (1.000 m → 400 m), Streife und Buschieren, bisher nur über Wikipedia belegt (verfahren/treibjagd-niederwild.md).
+  Nachweis: verifiziert – DNB SRU-Abfrage num=3828915795, https://d-nb.info/958036381.
+  Suche: `"Knaurs großes Jagdlexikon" Haseder Stinglwagner` · Kennung: `haseder-1999-knaurs-jagdlexikon`
 - **Hauser; Wittmann (2003):** Totholzverhau und Rotwild (Arbeitstitel).
   Hindernis: nicht veröffentlicht (Diplomarbeit, in Katalogen und im Netz nicht gefunden). Wofür: Wirkung von Totholzverhau auf Rotwild und Verbiss (Praxisaussage im Dauerwald-Umfeld).
   Nachweis: unbestätigt.
@@ -1863,6 +1900,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Zitiert in Lang 2014, Beitr. Jagd- u. Wildforsch. 39, Literaturliste S. 344, https://www.zobodat.at/pdf/Beitr-Jagd-Wildforschung_39_0337-0345.pdf.
   Anmerkung: Vorname Hupe nicht ermittelt.
   Suche: `"Schützenlust und Hundefrust" Hupe Lang Unsere Jagd 2012` · Kennung: `hupe-2012-stoeberhunde-im-einsatz`
+- **Inglis, I. R.; Isaacson, A. J. (1984):** The Responses of Woodpigeons (Columba Palumbus) To Pigeon Decoys in Various Postures: a Quest for a Super-Normal Alarm Stimulus. *Behaviour* 90(4): 224–240.
+  DOI [10.1163/156853984X00155](<https://doi.org/10.1163/156853984X00155>) · ISSN 0005-7959
+  Hindernis: Bezahlschranke (Brill). Wofür: Wirkung von Haltung und Anordnung der Lockbilder auf anfliegende Ringeltauben (Lock- gegen Warnwirkung).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1163/156853984x00155.
+  Suche: `"responses of woodpigeons" "pigeon decoys in various postures" Inglis Isaacson 1984` · Kennung: `inglis-isaacson-1984-ringeltaube-lockbilder`
 - **Ježek, Miloš; Holá, Michaela; Kušta, Tomáš; Červený, Jaroslav (2016):** Creeping into a wild boar stomach to find traces of supplementary feeding. *Wildlife Research* 43(7): 590–598.
   DOI [10.1071/WR16065](<https://doi.org/10.1071/WR16065>)
   Hindernis: Bezahlschranke (OpenAlex closed; Abstract gelesen). Wofür: Anteil von Futter aus Kirrung/Fütterung in 345 Mägen (Tschechien, nach Jahreszeit, Alter, Geschlecht).
@@ -1878,6 +1920,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke. Wofür: Schussentfernung und Fluchtstrecke nach Trefferlage bei 657 auf normaler Jagd in Dänemark erlegten Rehen und Rothirschen (Ansitz/Pirsch und Bewegungsjagd); Vergleichswerte zu Martin 2017 und Kanstrup & Balsby 2021 für Fluchtstrecken im Spiel.
   Nachweis: verifiziert – Crossref, https://api.crossref.org/works/10.1007/s10344-016-1006-0.
   Suche: `Kanstrup Balsby Thomas 2016 "Efficacy of non-lead rifle ammunition for hunting in Denmark"` · Kennung: `kanstrup-2016-bleifreie-munition-daenemark`
+- **Karger, B.; Wissmann, F.; Gerlach, D.; Brinkmann, B. (1996):** Firearm fatalities and injuries from hunting accidents in Germany. *International Journal of Legal Medicine* 108: 252–255.
+  DOI [10.1007/bf01369820](<https://doi.org/10.1007/bf01369820>) · Fundort <https://doi.org/10.1007/bf01369820>
+  Hindernis: Bezahlschranke. Wofür: Deutsche Auswertung von Schussunfällen bei der Jagd (Anteile Schrot/Einzelgeschoss, Tödlichkeit, Abpraller, Unfallsituationen, Anteil Gesellschaftsjagd); bisher nur sekundär über eine Dissertation belegt (Eintrag gesellschaftsjagd-ablauf-und-organisation, Abschnitt Unfälle).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/bf01369820; OpenAlex https://api.openalex.org/works/doi:10.1007/bf01369820 (oa_status closed).
+  Suche: `"Firearm fatalities and injuries from hunting accidents in Germany" Karger Wissmann Gerlach Brinkmann 1996` · Kennung: `karger-1996-jagdunfaelle-deutschland`
 - **Kennel, Eckhard (2003):** Die Überlebensprognose: Statistische Wertung von Verbissbefunden. *AFZ-DerWald* 58: 1302 ff.
   Hindernis: nur gedruckt (Fachzeitschrift, nur gedruckt bzw. über Bibliothek). Wofür: Überlebensprognose verbissener Verjüngung aus Verbissbefunden.
   Nachweis: teilweise bestätigt – Literaturverzeichnis von Clasen u. a. 2015 in Crossref https://api.crossref.org/works/10.1016/j.ecolmodel.2015.03.002 (Allg. Forst Z. 58, S. 1302).
@@ -1944,6 +1991,16 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Zitiert in Lang 2014, Beitr. Jagd- u. Wildforsch. 39, Literaturliste S. 344–345, https://www.zobodat.at/pdf/Beitr-Jagd-Wildforschung_39_0337-0345.pdf.
   Anmerkung: Nur sekundär belegt; Heftnummer nicht gegengeprüft.
   Suche: `"Kurze Läufe – Lange Wege" Lang Wild und Hund 2010 Heft 23` · Kennung: `lang-2010-stoeberhunde-kurze-laeufe`
+- **Langgemach, Torsten; Ditscherlein, E. (2004):** Zum aktuellen Stand der Bejagung von Aaskrähe (Corvus corone), Elster (Pica pica) und Eichelhäher (Garrulus glandarius) in Deutschland. *Berichte zum Vogelschutz* 41: 17–44.
+  Hindernis: Zugang ungeklärt. Wofür: Primärquelle der Streckenzahlen (u. a. Nordrhein-Westfalen rund 78.000 Krähen jährlich, geschätzt 39 % des Bestands) ohne erkennbaren Bestandsrückgang; bisher nur sekundär über weissmair-uhl-2009-corviden-monitoring-ooe.
+  Nachweis: teilweise bestätigt – Literaturliste in weissmair-uhl-2009-corviden-monitoring-ooe, S. 29 https://www.land-oberoesterreich.gv.at/files/naturschutz_db/Endbericht%20Corviden_2009.pdf.
+  Anmerkung: Vorname des Zweitautors nur als Initial belegt; Verfügbarkeit nicht geprüft.
+  Suche: `"Zum aktuellen Stand der Bejagung von Aaskrähe" Langgemach Ditscherlein Berichte zum Vogelschutz 41` · Kennung: `langgemach-ditscherlein-2004-bejagung-rabenvoegel`
+- **Lavelle, Michael J.; Snow, Nathan P.; Fischer, Justin W.; Halseth, Joe M.; VanNatta, Eric H.; VerCauteren, Kurt C. (2017):** Attractants for wild pigs: current use, availability, needs, and future potential. *European Journal of Wildlife Research* 63(6): Artikel 86.
+  DOI [10.1007/s10344-017-1144-z](<https://doi.org/10.1007/s10344-017-1144-z>) · ISSN 1612-4642
+  Hindernis: Bezahlschranke (Springer; Repositoriumseintrag ohne geprüften Volltext). Wofür: Übersicht über Lockmittel für Wildschweine (Futter, Duft, Teer, Pheromone) mit Bewertung der Beleglage; Lockstoffe bei der Schwarzwildjagd.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10344-017-1144-z.
+  Suche: `"Attractants for wild pigs: current use, availability, needs, and future potential" Lavelle 2017` · Kennung: `lavelle-2017-lockmittel-wildschwein`
 - **Lehmann, Bernd (2009):** Einzelschutz kontra Zaun – Entscheidungskriterien für die Auswahl technischer Wildschadensabwehrmittel gegen Wildverbiss. Landesbetrieb Forst Brandenburg, Landeskompetenzzentrum Forst Eberswalde. In: Landesbetrieb Forst Brandenburg (Hrsg.): *Eberswalder Forstliche Schriftenreihe, Band 40*. Eberswalde, Landesbetrieb Forst Brandenburg, Landeskompetenzzentrum Forst Eberswalde, S. 60–66.
   Hindernis: Zugang ungeklärt (Band 40 nicht unter der erwarteten Adresse auf forst.brandenburg.de; die Reihe ist ab Band 17 teils als PDF verfügbar). Wofür: Rechenweg hinter den Brandenburger Schwellen (Einzelschutz billiger bis etwa 1.000 bzw. 3.000 Pflanzen je ha).
   Nachweis: teilweise bestätigt – Literaturangabe im Faltblatt lfe-2009-einzelschutz-kontra-zaun https://forst.brandenburg.de/sixcms/media.php/9/fb_wilds.pdf.
@@ -1985,6 +2042,16 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Zugang ungeklärt. Wofür: Primärquelle der Reh-Defäkationsrate (17 bzw. 17–23 Haufen je Tag, bisher nur über Mayle 1999 und Buesching 2014 übernommen).
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1469-7998.1985.tb04910.x.
   Suche: `"Defecation frequency in Roe deer" Mitchell Rowe Ratcliffe Hinge 1985` · Kennung: `mitchell-1985-defecation-roe-deer`
+- **Moseby, Katherine E.; Selfe, Robert; Freeman, Andrew (2004):** Attraction of auditory and olfactory lures to Feral Cats, Red Foxes, European Rabbits and Burrowing Bettongs. *Ecological Management & Restoration* 5(3): 228–231.
+  DOI [10.1111/j.1442-8903.2004.209-8.x](<https://doi.org/10.1111/j.1442-8903.2004.209-8.x>) · ISSN 1442-7001
+  Hindernis: Bezahlschranke (Wiley). Wofür: Feldversuch zur Lockwirkung akustischer und olfaktorischer Lockmittel auf Rotfüchse; Ansprechrate von Füchsen auf Rufe außerhalb Nordamerikas.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/j.1442-8903.2004.209-8.x.
+  Suche: `"Attraction of auditory and olfactory lures to feral cats, red foxes" Moseby 2004` · Kennung: `moseby-2004-lockmittel-fuchs-katze`
+- **Naef-Daenzer, Luzia (1984):** Versuch zum Verjagen von Rabenkrähen (Corvus corone corone) von sprießenden Maisfeldern. *Zeitschrift für Jagdwissenschaft* 30(3): 184–192.
+  DOI [10.1007/BF02241771](<https://doi.org/10.1007/BF02241771>) · ISSN 0044-2887
+  Hindernis: Bezahlschranke (Springer). Wofür: Versuch zur Wirkung von Vergrämung und aufgehängten toten Krähen auf Maisfeldern; bisher nur sekundär über weissmair-uhl-2009-corviden-monitoring-ooe.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/bf02241771.
+  Suche: `"Versuch zum Verjagen von Rabenkrähen" Naef-Daenzer 1984` · Kennung: `naef-daenzer-1984-rabenkraehe-maisfelder`
 - **Osmers, N.; Jordan-Fragstein, C.; Müller, M. (2018):** (Titel nicht ermittelt) – Untersuchung von Ansitzeinrichtungen für Bewegungsjagden, TU Dresden.
   Hindernis: Zugang ungeklärt. Wofür: Auswertung von 2.452 Ansitzeinrichtungen nach Lage, Eignung und Zustand; mögliche Quelle für Standdichte, Bauart und Zustand nach Alter.
   Nachweis: unbestätigt.
@@ -2114,11 +2181,27 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Projektseiten TU Dresden https://tu-dresden.de/bu/umwelt/forst/wb/waldschutz/forschung/forschungsprojekte/laufende-projekte/wiwaldi und TUM https://www.lss.ls.tum.de/en/ifm/research/ongoing-projects/wiwaldi/.
   Anmerkung: jahr null: laufendes Projekt; Abschlussbericht noch nicht erschienen. Thüringer Bezug: Thüringer Landtag Drs. 7/8217 (Steckbrief tlt-2023-drs-7-8217-wiwaldi).
   Suche: `WiWaldI "Einfluss von Schalenwild und Jagd auf Entwicklung, Klimaresilienz und Ökosystemleistungen" Ergebnisse` · Kennung: `wiwaldi-laufend-ergebnisberichte`
+- **Weber, Darius (1988):** Wie und wann Füchse ihre Baue benutzen. *Deutsche Jagd-Zeitung*, Heft 12: 50–56.
+  Hindernis: nur gedruckt (Jagdzeitschrift 1988, nicht digital gefunden). Wofür: Einzige genannte Beobachtung, dass intensive Baujagd die Baunutzung der Füchse senkt; bisher nur sekundär über ein Positionspapier eines Tierschutzvereins.
+  Nachweis: unbestätigt.
+  Anmerkung: Angaben nur aus einem Literaturverzeichnis eines Positionspapiers.
+  Suche: `Weber 1988 "Wie und wann Füchse ihre Baue benutzen" Deutsche Jagd-Zeitung 12` · Kennung: `weber-1988-fuchs-baunutzung`
 - **Weis, Georg Bernd (1997):** Anlage und Pflege von Wildäsungsflächen: ein Leitfaden für die Revierpraxis. Suderburg: Nimrod-Verlag.
   ISBN 978-3-927848-15-3 · DNB <https://d-nb.info/959181911>
   Hindernis: nur gedruckt. Wofür: Kosten, Saatmischungen und Pflegeaufwand von Wildäsungsflächen; Primärquelle für ältere Flächenanteilswerte (Müller/Neumann).
   Nachweis: verifiziert – Deutsche Nationalbibliothek, SRU-Abfrage: https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=tit%3DWild%C3%A4sungsfl%C3%A4chen.
   Suche: `Weis Anlage und Pflege von Wildäsungsflächen Nimrod 1997` · Kennung: `weis-1997-wildaesungsflaechen`
+- **Westerkamp, Andre (2025):** Praxishandbuch Fangjagd: Fangplätze, Köder, Fallenbau. Stuttgart: Kosmos. S. 192 S.
+  ISBN 978-3-440-18424-0 · DNB <https://d-nb.info/1359873856>
+  Hindernis: nur gedruckt (Fachbuch im Handel, keine freie digitale Fassung). Wofür: Kapitel Kunstbaue (Bauweise, Standortwahl, Kosten, Kontrolle) und Einschätzung eines Praktikers zur Wirksamkeit der Bauhundjagd an Kunstbauen; bisher nur Praxisfolien und ein niedersächsischer Kostenansatz.
+  Nachweis: verifiziert – DNB https://d-nb.info/1359873856.
+  Suche: `Westerkamp "Praxishandbuch Fangjagd" Kosmos 2025 Kunstbaue` · Kennung: `westerkamp-2025-praxishandbuch-fangjagd`
+- **Wissmann, Frank (1993):** Multifaktorielle Analyse von Schussverletzungen durch Jagdwaffen. Dissertation.
+  DNB <https://d-nb.info/940452715>
+  Hindernis: nur gedruckt (keine elektronische Fassung gefunden). Wofür: Primärquelle der Unfallanteile durch Abpraller (13,6 %) sowie Schrot gegen Einzelgeschoss und der Unfallsituationen bei Treib- und Drückjagden (257 Unfälle 1961–1992); bisher nur sekundär zitiert.
+  Nachweis: teilweise bestätigt – DNB-Katalog (SRU-Abfrage, IDN 940452715) https://d-nb.info/940452715; Hochschule nicht ermittelt; in einer Dissertation von 2015 als Eigenverlag 1994 zitiert.
+  Anmerkung: DNB nennt 1993, die zitierende Arbeit 1994.
+  Suche: `Wissmann "Multifaktorielle Analyse von Schussverletzungen durch Jagdwaffen"` · Kennung: `wissmann-1993-schussverletzungen-jagdwaffen`
 - **Zannèse, Audrey; Baïsse, Alain; Gaillard, Jean-Michel; Hewison, A. J. Mark; Saint-Hilaire, Karine; Toïgo, Carole; Van Laere, Guy; Morellet, Nicolas (2006):** Hind foot length: an indicator for monitoring roe deer populations at a landscape scale. *Wildlife Society Bulletin* 34(2): 351–358.
   DOI [10.2193/0091-7648(2006)34\[351:HFLAIF\]2.0.CO;2](<https://doi.org/10.2193/0091-7648(2006)34[351:HFLAIF]2.0.CO;2>) · ISSN 0091-7648 · Fundort <https://doi.org/10.2193/0091-7648(2006)34[351:HFLAIF]2.0.CO;2>
   Hindernis: Bezahlschranke (HAL hal-02664369 ohne Datei (openAccess false); eine Kopie auf einer Drittseite ohne erkennbares Recht wurde nicht genutzt). Wofür: Effektgröße Dichte → Hinterlauflänge der Kitze über 13 Jahre und Einfluss nasser/kalter Frühjahre (Störgröße Witterung) für den Körperweiser im Spiel.
@@ -2204,6 +2287,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Zugang ungeklärt (frei angegebene Datei beim Prüfabruf nicht erreichbar (HTTP 404)). Wofür: Tagesstrecken, Geschwindigkeit und täglich genutzter Anteil des Streifgebiets des Luchses nach Jahreszeit und Riss; einzige bekannte Primärquelle zur Tagesstrecke des Luchses in Mitteleuropa.
   Nachweis: teilweise bestätigt – Suchtreffer mit Verlagsadresse https://www.sekj.org/PDF/anzf39/anzf39-029p.pdf; Crossref ohne DOI-Eintrag.
   Suche: `"Movement pattern and home range use by the Eurasian lynx" Annales Zoologici Fennici 39 2002` · Kennung: `jedrzejewski-2002-luchs-bewegung-bialowieza`
+- **Kurt, Fred (2002):** Das Reh in der Kulturlandschaft: Ökologie, Sozialverhalten, Jagd und Hege. Stuttgart: Kosmos.
+  ISBN 978-3-440-09397-9 · DNB <https://d-nb.info/964667363>
+  Hindernis: nur gedruckt (Buchhandel oder Bibliothek). Wofür: Feldbiologische Darstellung von Brunftverhalten und Lautgebung des Rehs (Fiepen, Sprengfiep) und der Blattjagd; keine Messstudie zur Blattjagd gefunden, daher Fachbuch als nächstbeste Quelle.
+  Nachweis: verifiziert – DNB https://d-nb.info/964667363.
+  Suche: `"Das Reh in der Kulturlandschaft" Kurt 2002 Kosmos` · Kennung: `kurt-2002-reh-kulturlandschaft`
 - **Kéry, Marc; Gardner, Beth; Stoeckle, Tabea; Weber, Darius; Royle, J. Andrew (2011):** Use of Spatial Capture-Recapture Modeling and DNA Data to Estimate Densities of Elusive Animals. *Conservation Biology* 25(2): 356–364.
   DOI [10.1111/j.1523-1739.2010.01616.x](<https://doi.org/10.1111/j.1523-1739.2010.01616.x>) · ISSN 0888-8892 · Fundort <https://doi.org/10.1111/j.1523-1739.2010.01616.x>
   Hindernis: Bezahlschranke. Wofür: Wildkatzendichte aus Lockstock-Genetik mit räumlichem Fang-Wiederfang (Basler Jura, 29 je 100 km² laut Maronde u. a. 2020); Gegenstück zur Kamera-Methode.
@@ -2215,6 +2303,16 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (Springer, nur über Lizenz). Wofür: Wolfsnahrung in Deutschland über 20 Jahre (Beuteanteile Reh, Rothirsch, Wildschwein, Muffel).
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s42991-024-00399-2.
   Suche: `"Feeding dynamics of the wolf (Canis lupus) in the anthropogenic landscape of Germany" Lippitsch 2024` · Kennung: `lippitsch-2024-wolf-nahrung`
+- **Marboutin, E.; Bray, Y.; Péroux, R.; Mauvy, B.; Lartiges, A. (2003):** Population dynamics in European hare: breeding parameters and sustainable harvest rates. *Journal of Applied Ecology* 40(3): 580–591.
+  DOI [10.1046/j.1365-2664.2003.00813.x](<https://doi.org/10.1046/j.1365-2664.2003.00813.x>) · ISSN 0021-8901
+  Hindernis: Bezahlschranke (OpenAlex meldet keinen frei zugänglichen Volltext (oa_status closed)). Wofür: Primärquelle des Populationsmodells, aus dem Hessen die Feldhasen-Entnahmeanteile (70/90 % des Zuwachses, 10 % des Herbstbesatzes) ableitet; Prüfung der Bejagungsschwellen im Eintrag verfahren/treibjagd-niederwild.md.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1046/j.1365-2664.2003.00813.x; OpenAlex https://api.openalex.org/works/doi:10.1046/j.1365-2664.2003.00813.x.
+  Suche: `"Population dynamics in European hare: breeding parameters and sustainable harvest rates" Marboutin 2003` · Kennung: `marboutin-2003-feldhase-nachhaltige-entnahme`
+- **McComb, Karen E. (1991):** Female choice for high roaring rates in red deer, Cervus elaphus. *Animal Behaviour* 41(1): 79–88.
+  DOI [10.1016/S0003-3472(05)80504-4](<https://doi.org/10.1016/S0003-3472(05)80504-4>) · ISSN 0003-3472
+  Hindernis: Bezahlschranke (Elsevier, nicht frei). Wofür: Abspielversuch zur Bevorzugung hoher Röhrraten durch Alttiere; Frage, ob häufiges Rufen beim Hirschruf mehr Wild bringt.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/S0003-3472(05)80504-4; OpenAlex https://openalex.org/W2001484180.
+  Suche: `"Female choice for high roaring rates in red deer" McComb 1991 Animal Behaviour` · Kennung: `mccomb-1991-roehrrate-partnerwahl`
 - **Meißner (2020):** Muffelwild (Schalenerkrankungen) (Arbeitstitel).
   Hindernis: Zugang ungeklärt. Wofür: Muffelwild: Schalenerkrankungen (Moderhinke).
   Nachweis: unbestätigt.
@@ -2974,6 +3072,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Titel genannt in der Pressekurzfassung, Steckbrief woodbusiness-2022-ukrainekrieg-schnittholzhandel.
   Anmerkung: Autoren und Umfang nicht ermittelt.
   Suche: `"Ukrainian war fallout" Wood Resources International 2022` · Kennung: `wri-2022-ukrainian-war-fallout`
+- **Wüstenberg (2023):** Rechtswidrigkeit der Fuchsbaujagd. *Nordrhein-Westfälische Verwaltungsblätter (NWVBl.)*, Heft 10/2023: 400 ff.
+  Hindernis: Bezahlschranke (juristische Fachzeitschrift, nur über Datenbanken oder Bibliothek). Wofür: Juristische Begründung des Lagers, das die Baujagd für unvereinbar mit Weidgerechtigkeit und Tierschutzgesetz hält; bisher nur in einem Positionspapier zitiert.
+  Nachweis: unbestätigt.
+  Anmerkung: Vorname nicht bekannt; Angaben aus einer Fußnote eines Positionspapiers.
+  Suche: `"Rechtswidrigkeit der Fuchsbaujagd" NWVBl 2023 S. 400` · Kennung: `wuestenberg-2023-rechtswidrigkeit-fuchsbaujagd`
 
 ## 11. Amtliche Dokumente, Daten und Landesrecht
 
@@ -3445,6 +3548,11 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: unbestätigt – nur Suchtreffer und Dateiname; Inhalt nicht gesehen.
   Anmerkung: Titel aus dem Dateinamen erschlossen.
   Suche: `BfN Luchs kommentierte Vorkommenskarte 2019/20 2021_02_25` · Kennung: `bfn-2021-luchs-kommentierte-vorkommenskarte`
+- **Douhard, Mathieu; Bonenfant, Christophe; Gaillard, Jean-Michel; Hamann, Jean-Luc; Garel, Mathieu; Michallet, Jacques; Klein, François (2013):** Roaring counts are not suitable for the monitoring of red deer Cervus elaphus population abundance. *Wildlife Biology* 19(1): 94–101.
+  DOI [10.2981/12-037](<https://doi.org/10.2981/12-037>) · ISSN 1903-220X · Fundort <https://doi.org/10.2981/12-037>
+  Hindernis: frei, von Hand abrufbar (laut OpenAlex frei (bronze), Verlagsseiten (Wiley, BioOne) antworteten beim Prüfabruf mit Zugangsprüfung bzw. 403). Wofür: Röhraktivität im Brunftverlauf und ihre Witterungs- und Dichteabhängigkeit in französischen Beständen; Zeitfenster der Rufjagd.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.2981/12-037; OpenAlex https://api.openalex.org/works/doi:10.2981/12-037.
+  Suche: `"Roaring counts are not suitable for the monitoring of red deer" Douhard 2013 Wildlife Biology` · Kennung: `douhard-2013-roehrzaehlung-rotwild`
 - **Greinwald, Konrad; Treuter, Ludwig; Baumann, Yassine; Marinovic, Anna (2025):** European bison debarking is species-specific and influenced by bark chemistry. *Forest Ecology and Management* 597: 123116.
   DOI [10.1016/j.foreco.2025.123116](<https://doi.org/10.1016/j.foreco.2025.123116>) · ISSN 0378-1127 · Fundort <https://doi.org/10.1016/j.foreco.2025.123116> · freie Fassung <https://doi.org/10.1016/j.foreco.2025.123116>
   Hindernis: frei, von Hand abrufbar (Open Access beim Verlag (laut OpenAlex CC BY), automatischer Abruf verweigert (HTTP 403)). Wofür: Primärquelle zur baumartenspezifischen Wisent-Schäle.
