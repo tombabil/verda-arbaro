@@ -116,9 +116,16 @@ test('Rotwild nur in Einstandsgebieten, Dam- und Muffelwild nur mit Vorkommen', 
 });
 
 test('Austausch: kleine Fläche folgt dem Umland, große kaum', () => {
-  assert.ok(W.austauschanteil('reh', 5) > 0.95);
+  // Stand 22.12.2026: Reh-Streifgebiet 69 ha (Kernel 95, Mischlandschaft) statt 351 ha; vorher > 0,95 bei 5 ha
+  assert.ok(W.austauschanteil('reh', 5) > 0.9);
   assert.ok(W.austauschanteil('reh', 5000) < 0.1);
   assert.ok(W.austauschanteil('rot', 300) > W.austauschanteil('reh', 300));
+  // Waldgebiet mit geringer Dichte: 351 ha; Rotwild je Geschlecht (Kernel 95, Schwarzwald)
+  assert.ok(W.austauschanteil('reh', 100, P, { landschaft: 'waldgebiet' }) > W.austauschanteil('reh', 100));
+  assert.ok(W.austauschanteil('rot', 300, P, { geschlecht: 'm' }) > W.austauschanteil('rot', 300, P, { geschlecht: 'w' }));
+  assert.equal(W.austauschflaeche('schwarz'), eintrag('rn-sw-streifgebiet-kde95-mv').wert);
+  assert.equal(W.austauschflaeche('muffel'), eintrag('wa-muffel-aktionsraum-kernel95').wert);
+  assert.throws(() => W.erzeugeRevier({ flaeche_ha: 10, landschaft: 'wueste' }));
 });
 
 test('Kapazität dämpft den Zuwachs nur nahe der Obergrenze', () => {
@@ -214,7 +221,10 @@ test('Schäle: nur mit Rot-, Dam- oder Muffelwild; Bereich 4–20 cm BHD; Folgen
   const s = W.schaele({ dichte: { rot: P.arten.rot.referenzdichte } });
   nah(s.arten.fichte.anteilNeuJeJahr, 0.052, 1e-9);
   assert.deepEqual([s.arten.fichte.bhdVon, s.arten.fichte.bhdBis], [4, 20]);
-  assert.equal(s.arten.eiche.anteilNeuJeJahr, 0);
+  // Stand 22.12.2026: Eiche, Kiefer, Lärche nicht mehr null, sondern Fichte × Verhältnis BWI 2022 (sa-schaele-nebenbaumarten)
+  assert.ok(s.arten.eiche.anteilNeuJeJahr > 0 && s.arten.eiche.anteilNeuJeJahr < s.arten.kiefer.anteilNeuJeJahr);
+  assert.ok(s.arten.kiefer.anteilNeuJeJahr < s.arten.laerche.anteilNeuJeJahr && s.arten.laerche.anteilNeuJeJahr < 0.01);
+  assert.equal(s.arten.eiche.toleranz, null);
   assert.ok(s.arten.fichte.ueberToleranz);
   nah(s.arten.fichte.folge.faeuleAnteil, 0.68);
   const w = W.schaelwahrscheinlichkeiten([{ id: 1, art: 'fichte', bhd: 12 }, { id: 2, art: 'fichte', bhd: 30 }], s);
@@ -226,7 +236,9 @@ test('Verbissgutachten: Gruppen, Mischbaumarten, Ziel 25 %', () => {
   const g = W.verbissgutachten({ verbiss: v });
   assert.equal(g.zielProzent, 25);
   assert.equal(g.zielErreicht, true);
-  const hoch = W.verbissgutachten({ verbiss: W.verbiss({ dichte: { reh: 20 } }) });
+  // Seit 22.12.2026 flache Dichte-Verbiss-Beziehung: 20 Rehe/100 ha allein verfehlen das Ziel nicht mehr sicher;
+  // geprüft mit strengem Winter (vorher reh: 20, Winter normal)
+  const hoch = W.verbissgutachten({ verbiss: W.verbiss({ dichte: { reh: 20 }, winter: 'streng' }) });
   assert.equal(hoch.zielErreicht, false);
   assert.ok(hoch.leittriebverbissProzent.edellaubholz > hoch.leittriebverbissProzent.fichte);
 });

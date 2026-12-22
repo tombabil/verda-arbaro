@@ -4,17 +4,23 @@
 // Verbiss und Fegen an der Verjüngung je Baumart und Höhenklasse des Kerns.
 //
 //   Verbissdruck  B_k = Σ_a D_a · g_a · R_a(k) / B_ref        g_a = (Masse_a / Masse_Reh)^0,75
-//   Verbissrate   λ = −ln(1 − p_ref,Art) · B_k · V · W · S     p = 1 − exp(−λ)
+//   Verbissrate   λ = −ln(1 − p_ref,Art) · B^ε · H_k · V · W · S · F_Wolf     p = 1 − exp(−λ)
+//                 B = Gesamtdruck aller Wildarten (Dichte), ε flach (sa-verbiss-dichte-exponent, Stand 22.12.2026),
+//                 unter B_u (Untergrenze des häufigen Dichtebereichs, sa-verbiss-dichte-untergrenze) linear bis null,
+//                 H_k = B_k / B Anteil des Drucks, der die Höhenklasse erreicht (linear); mit ε = 1 gilt die frühere
+//                 Form λ = λ_ref · B_k · V · W · S
 //                 p_ref = Leittriebverbiss BWI 2022 Thüringen (ungezäunt, ohne Einzelschutz), V = Angebot^(−δ),
 //                 δ aus der BWI-Verjüngungsaufnahme (Verbiss hängt nur schwach von der Pflanzenzahl ab)
 //   Schutz        p_Zaun = p · (1 − w_Zaun(t)),   p_Einzel = p · (1 − Anteil · w_Einzel)
-//   Wirkung       Zuwachsfaktor = max(0, 1 − p · L_Art),   Zusatzsterben = c · p² + Fegen · s_Fegen
+//   Wirkung       Zuwachsfaktor = max(0, 1 − p · L_Art),   Zusatzsterben = c · f_Art · p² + Fegen · s_Fegen
+//                 (L und f artweise seit 22.12.2026: sa-hoehenverlust-artweise, sa-zusatzsterben-artfaktor)
 //
 // D Dichte (Stück/100 ha), R Anteil der Höhenklasse in Äserhöhe, V Verdünnung, W Winter,
 // S Schwerpunktbejagung, L verlorene Jahre Höhenzuwachs je Leittriebverbiss.
 // Das Modul gibt Faktoren zurück und verändert die Verjüngung nicht (siehe KOPPLUNG.md).
 
 import { PARAMETER, BAUMARTEN } from './parameter.js';
+import { wolfVerbissFaktor } from './praedation.js';
 
 /** Höhenklassen des Kerns (m); die oberste reicht bis zur Derbholzschwelle (Kern: 9 m angenommen). */
 export const HOEHENKLASSEN = [[0.1, 0.5], [0.5, 1.3], [1.3, 3.0], [3.0, 6.0], [6.0, 9.0]];
@@ -54,6 +60,19 @@ export function verbissdruck(dichte, P = PARAMETER) {
   });
 }
 
+/** Gesamter Verbissdruck aller verbeißenden Arten relativ zum Referenzdruck (ohne Höhenklasse). */
+export function verbissdruckGesamt(dichte, P = PARAMETER) {
+  let b = 0;
+  for (const art of Object.keys(P.arten)) b += (dichte[art] || 0) * verbissgewicht(art, P);
+  return b / referenzDruck(P);
+}
+
+/** Verlorene Jahre Höhenzuwachs je Leittriebverbiss für eine Baumart. */
+export function hoehenverlustJahre(art, P = PARAMETER) {
+  if (art === 'tanne') return P.verbiss.hoehenverlustJahreTanne;
+  return P.verbiss.hoehenverlustArt?.[art] ?? P.verbiss.hoehenverlustJahre;
+}
+
 /** Verdünnungsfaktor V = clamp(Angebot^(−δ)); Angebot 1 = übliche Verjüngungsdichte. */
 export function verduennung(angebotsfaktor, P = PARAMETER) {
   const [lo, hi] = P.verbiss.verduennungGrenzen;
@@ -91,10 +110,18 @@ export function angebotsfaktorAusVerjuengung(verjuengung, referenzSumme, P = PAR
  * @param {'mild'|'normal'|'streng'} [o.winter]
  * @param {number} [o.angebotsfaktor] 1 = übliche Verjüngungsdichte
  * @param {object} [o.schutz] { zaun: { alterJahre, gewartet } | null, einzelschutz: { art: Anteil }, schwerpunktbejagung }
+ * @param {'keine'|'kerngebiet'|'ausweichgebiet'} [o.wolfLage] Verlagerung im Wolfsterritorium (Annahme, Standard keine)
  * @returns {{ druck: number[], arten: Object<string, Array<{klasse, verbiss, zuwachsfaktor, fegen, zusatzsterberate}>> }}
  */
 export function verbiss(o, P = PARAMETER) {
   const druck = verbissdruck(o.dichte || {}, P);
+  const gesamt = verbissdruckGesamt(o.dichte || {}, P);
+  // B^ε · (B_k/B) = B_k · B^(ε−1); unter der Untergrenze B_u linear: B_u^ε · B_k / B_u (sa-verbiss-dichte-untergrenze)
+  const bu = P.verbiss.dichteUntergrenze ?? 0;
+  const dichteFaktor = gesamt <= 0 ? 0
+    : gesamt >= bu ? Math.pow(gesamt, P.verbiss.dichteExponent) / gesamt
+      : Math.pow(bu, P.verbiss.dichteExponent) / bu;
+  const F = wolfVerbissFaktor(o.wolfLage, P);
   const W = P.verbiss.winter[o.winter || 'normal'];
   if (W == null) throw new Error(`Wildmodul: unbekannter Winter ${o.winter}`);
   const V = verduennung(o.angebotsfaktor ?? 1, P);
@@ -106,9 +133,10 @@ export function verbiss(o, P = PARAMETER) {
   for (const art of BAUMARTEN) {
     const pref = P.verbiss.referenz[art];
     const lref = -Math.log(1 - pref);
-    const L = art === 'tanne' ? P.verbiss.hoehenverlustJahreTanne : P.verbiss.hoehenverlustJahre;
+    const L = hoehenverlustJahre(art, P);
+    const c = P.verbiss.mehrfachSterben * (P.verbiss.sterbeFaktor?.[art] ?? 1);
     arten[art] = HOEHENKLASSEN.map((kl, k) => {
-      let p = 1 - Math.exp(-lref * druck[k] * V * W * S);
+      let p = 1 - Math.exp(-lref * druck[k] * dichteFaktor * V * W * S * F);
       p *= 1 - zaun;
       const geschuetzt = (einzel[art] || 0) * erreichbarerAnteil(P.schutz.einzelschutzHoehe, kl);
       p *= 1 - geschuetzt * P.schutz.einzelschutzWirksamkeit;
@@ -122,11 +150,12 @@ export function verbiss(o, P = PARAMETER) {
         verbiss: p,
         zuwachsfaktor: Math.max(0, 1 - p * L),
         fegen: f,
-        zusatzsterberate: Math.min(1, P.verbiss.mehrfachSterben * p * p + f * P.fegen.sterben),
+        zusatzsterberate: Math.min(1, c * p * p + f * P.fegen.sterben),
       };
     });
   }
-  return { druck, winter: W, verduennung: V, zaunWirksamkeit: zaun, arten, nadelholz: [...NADEL] };
+  return { druck, druckGesamt: gesamt, dichteExponent: P.verbiss.dichteExponent, wolfFaktor: F, winter: W, verduennung: V,
+    zaunWirksamkeit: zaun, arten, nadelholz: [...NADEL] };
 }
 
 /** Fegedruck relativ zur Referenz: Rehdichte plus Rotwild (Hirsche fegen ebenfalls), wie Verbissdruck gewichtet. */

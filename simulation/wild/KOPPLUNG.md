@@ -56,7 +56,10 @@ arten[art][k] = {
 
 ## Ereignisse und Spielsteuerung
 
-- `praedation: { wolf, luchs }`: zusätzliche Sterblichkeit (Anteil je Jahr). Orientierung: Luchs auf Reh 11 %/a in Schweden (`wi-luchs-praedationsrate-reh`), Wolf rund 10 % der Huftiersterblichkeit in der Lausitz (`jagd-wolf-anteil-huftiermortalitaet-lausitz`). Das Ereignismodul setzt die Werte, das Wildmodul baut Wolf und Luchs nicht aus.
+- `praedation: { wolf, luchs }`: je Tier eine Stufe `'keine' | 'niedrig' | 'mittel' | 'hoch'` (seit 22.12.2026, praedation.js; Raten je Art aus der Frühjahrsdichte), eine Zahl (zusätzliche Sterblichkeit für alle Arten, wie bisher) oder ein Objekt je Art. Wolf und Luchs sind eine wählbare Annahme mit Spanne, keine Tatsache; Standard keine. Prüfsteine: Luchs auf Reh 11 %/a in Schweden (`wi-luchs-praedationsrate-reh`), Wolf rund 10 % der Huftiersterblichkeit in der Lausitz (`jagd-wolf-anteil-huftiermortalitaet-lausitz`). Rückgabe je Art: `praedation` (Rate), `praedationVerlust` (Stück).
+- `wolfLage: 'keine' | 'kerngebiet' | 'ausweichgebiet'` in `jahr()` und `verbiss()`: Verlagerung des Verbisses im Wolfsterritorium, nur als Wahl.
+- `landschaft: 'misch' | 'waldgebiet'` in `erzeugeRevier`: Reh-Streifgebiet und Abwanderungsanteil.
+- Die Schnittstelle zum Kern (`verbiss.arten[art][k]`) ist unverändert; neu sind nur zusätzliche Felder (`druckGesamt`, `dichteExponent`, `wolfFaktor`) und je Art `austauschanteilKlassen`.
 - `umland`: Dichte im Umland je Art; das Spiel kann sie für Nachbarreviere oder Jagdgenossenschaften fortschreiben.
 - `aesungsindex` (am Revier): Lebensraum, z. B. nach Kalamität höher; bisher Spielregler ohne Beleg.
 - `abschussGenossenschaft`: Abschuss des Gemeinschaftsjagdbezirks auf der Spielerfläche, wenn der Spieler keine Eigenjagd hat.

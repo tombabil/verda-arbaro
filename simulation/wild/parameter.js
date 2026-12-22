@@ -13,6 +13,18 @@ import PEFC from '../../wissen/zahlen/pefc-thueringen-2015.json' with { type: 'j
 import VM from '../../wissen/zahlen/verjuengung-mortalitaet-modell.json' with { type: 'json' };
 import WT from '../../wissen/zahlen/waldtypen-thueringen.json' with { type: 'json' };
 import WI from '../../wissen/zahlen/wildmodul.json' with { type: 'json' };
+// Stand 22.12.2026: weitere Kennzahlen für Raum, Wolf und Luchs, Aktivität, Zählverfahren, Verbiss, Niederwild
+import RN from '../../wissen/zahlen/raumnutzung.json' with { type: 'json' };
+import WO from '../../wissen/zahlen/wolf.json' with { type: 'json' };
+import JA from '../../wissen/zahlen/jagdablauf.json' with { type: 'json' };
+import TW from '../../wissen/zahlen/wetter-wild-jagd.json' with { type: 'json' };
+import BS from '../../wissen/zahlen/bestandsschaetzung.json' with { type: 'json' };
+import WK from '../../wissen/zahlen/wildkameras.json' with { type: 'json' };
+import BES from '../../wissen/zahlen/besucher.json' with { type: 'json' };
+import WA from '../../wissen/zahlen/wildarten-thueringen.json' with { type: 'json' };
+import VB from '../../wissen/zahlen/verbiss-verjuengung.json' with { type: 'json' };
+import LW from '../../wissen/zahlen/lebewelt.json' with { type: 'json' };
+import RE from '../../wissen/zahlen/reviereinrichtungen.json' with { type: 'json' };
 import SA from './annahmen.json' with { type: 'json' };
 
 const SATZ = new Map();
@@ -20,7 +32,7 @@ for (const block of Object.values(T.bloecke)) {
   for (const p of block.parameter || []) if (p.kennzahl && !SATZ.has(p.kennzahl)) SATZ.set(p.kennzahl, p);
 }
 const KENNZAHLEN = new Map();
-for (const liste of [WJ, PEFC, VM, WT, WI]) for (const z of liste) KENNZAHLEN.set(z.id, z);
+for (const liste of [WJ, PEFC, VM, WT, WI, RN, WO, JA, TW, BS, WK, BES, WA, VB, LW, RE]) for (const z of liste) KENNZAHLEN.set(z.id, z);
 const ANNAHMEN = new Map(SA.annahmen.map((a) => [a.id, a]));
 
 /** Datensatz zu einer Kennung (Parametersatz vor Kennzahl vor Spielannahme). */
@@ -52,6 +64,16 @@ export const BENUTZT = new Set();
 const z = (id) => { BENUTZT.add(id); return zahl(id); };
 const pz = (id) => z(id) / 100; // Prozent → Anteil
 const ez = (id) => { BENUTZT.add(id); return eintrag(id); };
+
+/**
+ * Für Teilmodule: Zahlenwert einer Kennung lesen und als benutzt vermerken (wie intern `z`).
+ * Teilmodule bauen ihre Parameter damit beim Laden, so dass `BENUTZT` vollständig ist.
+ */
+export const kennwert = z;
+/** Für Teilmodule: ganzer Datensatz einer Kennung (Spanne, Anmerkung …), als benutzt vermerkt. */
+export const kenneintrag = ez;
+/** Für Teilmodule: Kennung nur als benutzt vermerken (Formannahmen, die im Code stecken). */
+export const vermerke = (...ids) => { for (const id of ids) { eintrag(id); BENUTZT.add(id); } };
 
 /** Baumartengruppen des Kerns. */
 export const BAUMARTEN = ['buche', 'fichte', 'kiefer', 'eiche', 'laerche', 'douglasie', 'tanne', 'alh', 'aln'];
@@ -94,7 +116,9 @@ export function erzeugeParameter(ueberschreibungen = {}) {
       streckendichte: z('wi-streckendichte-rehwild-th-gesamt-2022'),
       sterblichkeit: pz('sa-sterblichkeit-sonstige-reh'),
       fallwildAnteil: pz('wi-fallwild-anteil-strecke-reh-ni'),
-      austauschflaeche: z('wi-streifgebiet-reh-sommer'),
+      // Streifgebiet Kernel 95 % (sa-austausch-form); Landschaft am Revier wählbar (sa-austauschflaeche-reh-landschaft)
+      austauschflaeche: { weiblich: z('rn-reh-streifgebiet-kde95'), maennlich: z('rn-reh-streifgebiet-kde95') },
+      austauschflaecheWaldgebiet: z('wi-streifgebiet-reh-sommer'),
       koerpermasse: z('wi-koerpermasse-weiblich-alt-reh'),
       wildbret: { jung: z('wi-wildbret-reh-kitz'), weiblich: z('wi-wildbret-reh-weiblich'), maennlich: z('wi-wildbret-reh-bock') },
       aeserhoehe: z('sa-aeserhoehe-reh'),
@@ -111,7 +135,13 @@ export function erzeugeParameter(ueberschreibungen = {}) {
       streckendichte: z('wi-streckendichte-rotwild-einstandsgebiete-th-2021'),
       sterblichkeit: pz('sa-sterblichkeit-sonstige-rot'),
       fallwildAnteil: pz('wi-fallwild-anteil-strecke-rot-ni'),
-      austauschflaeche: z('wi-streifgebiet-rothirsch-jahr'),
+      // Kernel 95 % je Geschlecht (NP Schwarzwald: weiblich 543, männlich 949 ha = Spanne der Kennzahl);
+      // die Thüringer Werte (MCP über die ganze Laufzeit, rn-rot-streifgebiet-*-th) sind eine andere Methode
+      // und dienen als Prüfstein (PRUEFBERICHT 10.1), nicht als Rechenwert.
+      austauschflaeche: {
+        weiblich: ez('wi-streifgebiet-rothirsch-jahr').spanne[0],
+        maennlich: ez('wi-streifgebiet-rothirsch-jahr').spanne[1],
+      },
       koerpermasse: z('wi-koerpermasse-weiblich-alt-rot'),
       wildbret: { jung: z('wi-wildbret-rot-kalb'), weiblich: z('wi-wildbret-rot-weiblich'), maennlich: z('wi-wildbret-rot-hirsch') },
       aeserhoehe: (BENUTZT.add('sa-aeserhoehe-rot'), z('wi-schutzhoehe-rot-dam')),
@@ -128,7 +158,11 @@ export function erzeugeParameter(ueberschreibungen = {}) {
       streckendichte: null, // Strecke bekannt (wi-strecke-damwild-th-2013), Fläche der Einstandsgebiete nicht
       sterblichkeit: pz('sa-sterblichkeit-sonstige-rot'),
       fallwildAnteil: pz('wi-fallwild-anteil-strecke-dam-ni'),
-      austauschflaeche: z('sa-austauschflaeche-dam-muffel'),
+      // Damwild: nur MCP-Werte gemessen (rn-dam-streifgebiet-*); Kernel-Ersatz wie Rotwild (sa-austauschflaeche-dam)
+      austauschflaeche: (vermerke('sa-austauschflaeche-dam', 'rn-dam-streifgebiet-alttier', 'rn-dam-streifgebiet-hirsch'), {
+        weiblich: ez('wi-streifgebiet-rothirsch-jahr').spanne[0],
+        maennlich: ez('wi-streifgebiet-rothirsch-jahr').spanne[1],
+      }),
       koerpermasse: z('wi-koerpermasse-weiblich-alt-dam'),
       wildbret: { jung: z('wi-koerpermasse-weiblich-alt-dam'), weiblich: z('wi-koerpermasse-weiblich-alt-dam'), maennlich: z('wi-koerpermasse-weiblich-alt-dam') },
       aeserhoehe: (BENUTZT.add('sa-aeserhoehe-rot'), z('wi-schutzhoehe-rot-dam')),
@@ -144,7 +178,8 @@ export function erzeugeParameter(ueberschreibungen = {}) {
       streckendichte: null, // Strecke bekannt (wi-strecke-muffelwild-th-2021), Fläche der Einstandsgebiete nicht
       sterblichkeit: pz('sa-sterblichkeit-sonstige-rot'),
       fallwildAnteil: pz('wi-fallwild-anteil-strecke-rot-ni'), // wie Rotwild (sa-fallwild-muffel)
-      austauschflaeche: z('sa-austauschflaeche-dam-muffel'),
+      // Kernel 95 % besenderter Mufflons im Hinterlandswald (Hessen), beide Geschlechter
+      austauschflaeche: { weiblich: z('wa-muffel-aktionsraum-kernel95'), maennlich: z('wa-muffel-aktionsraum-kernel95') },
       koerpermasse: z('wi-koerpermasse-weiblich-alt-muffel'),
       wildbret: { jung: z('wi-koerpermasse-weiblich-alt-muffel'), weiblich: z('wi-koerpermasse-weiblich-alt-muffel'), maennlich: z('wi-koerpermasse-weiblich-alt-muffel') },
       aeserhoehe: z('sa-aeserhoehe-reh'),
@@ -161,7 +196,8 @@ export function erzeugeParameter(ueberschreibungen = {}) {
       streckendichte: z('wi-streckendichte-schwarzwild-th-2013'),
       sterblichkeit: pz('sa-sterblichkeit-sonstige-schwarz'),
       fallwildAnteil: pz('wi-fallwild-anteil-strecke-schwarz-ni'),
-      austauschflaeche: z('wi-streifgebiet-wildschwein'),
+      // Kernel 95 % (Mecklenburg, Primärmessung); früher 700 ha aus einem Literaturzitat (wi-streifgebiet-wildschwein)
+      austauschflaeche: { weiblich: z('rn-sw-streifgebiet-kde95-mv'), maennlich: z('rn-sw-streifgebiet-kde95-mv') },
       koerpermasse: z('wi-wildbret-schwarz-bache'),
       wildbret: { jung: z('wi-wildbret-schwarz-frischling'), weiblich: ueberlaeuferBache, maennlich: ueberlaeuferKeiler },
       aeserhoehe: 0,
@@ -182,8 +218,49 @@ export function erzeugeParameter(ueberschreibungen = {}) {
   // Formannahmen, die im Code stecken (Gleichungen in population.js, verbiss.js, schaele.js)
   for (const id of ['sa-austausch-form', 'sa-referenz-verbiss-dichte', 'sa-dichte-verbiss-form', 'sa-schaele-bezug']) BENUTZT.add(id);
 
+  // --- Raum: Abwanderung der Jungrehe (Prüfung der Austauschform, sa-austausch-abwanderung) ------------
+  const abwanderungReh = ez('rn-reh-abwanderung-anteil');
+  const raum = {
+    rehAbwanderung: {
+      // Anteil abwandernder Jungrehe: Gesamtwert (offene und Mischlandschaft) bzw. Waldgebiet (Spanne[0])
+      anteil: { misch: abwanderungReh.wert, waldgebiet: abwanderungReh.spanne[0] },
+      distanzKm: z('rn-reh-abwanderung-distanz'),
+    },
+    landschaftStandard: (BENUTZT.add('sa-austauschflaeche-reh-landschaft'), 'misch'),
+  };
+  BENUTZT.add('sa-austausch-abwanderung');
+
+  // --- Wolf und Luchs (wählbare Annahme, praedation.js; sa-praedation-*) ------------------------------
+  const nahrungMitte = (id) => z(id) / 100;
+  const praedation = {
+    wolf: {
+      dichte: ez('wo-eu-dichte').spanne, // Wölfe je 100 km², typische Spanne
+      rissrateJahr: z('wo-oeko-rissrate-jahr'), // Huftiere je Wolf und Jahr (Białowieża, Übertragbarkeit offen)
+      huftieranteil: pz('wo-oeko-huftieranteil-sachsen'),
+      // Biomasseanteile Sachsen (Rudelvergleich, Mitte der Spanne)
+      biomasse: {
+        reh: nahrungMitte('wo-oeko-reh-sachsen'),
+        schwarz: nahrungMitte('wo-oeko-schwein-sachsen'),
+        rot: nahrungMitte('wo-oeko-rothirsch-sachsen'),
+      },
+      anteilMortalitaetLausitz: pz('wo-oeko-anteil-mortalitaet-lausitz'), // Prüfstein
+      jagdZuWolf: ez('wo-oeko-jagd-zu-wolf-italien').spanne, // Prüfstein
+      verbissKerngebiet: pz('wo-oeko-verbiss-kerngebiet-bialowieza'),
+      verbissTerritoriumUebrig: (BENUTZT.add('sa-praedation-wolf-verbiss-verlagerung'), pz('sa-praedation-wolf-verbiss-territorium')),
+    },
+    luchs: {
+      rissintervallReh: ez('rn-luchs-rissintervall-reh').spanne, // Tage von Riss zu Riss
+      // Fläche je Luchs: Streifgebiet einer Luchsin (Anmerkung zu rn-luchs-streifgebiet-kuder), Spielannahme
+      flaecheJeTierKm2: z('sa-praedation-luchs-flaeche-je-tier'),
+      rateSchweden: pz('wi-luchs-praedationsrate-reh'), // Prüfstein
+    },
+  };
+  for (const id of ['sa-praedation-wolf-stueckanteil', 'sa-praedation-stufen', 'rn-luchs-streifgebiet-kuder']) BENUTZT.add(id);
+
   const P = {
     arten,
+    raum,
+    praedation,
     population: {
       weibchenanteilZuwachs: z('sa-geschlechterverhaeltnis-zuwachs'),
       kapazitaetVielfaches: z('sa-kapazitaet-vielfaches'),
@@ -199,6 +276,18 @@ export function erzeugeParameter(ueberschreibungen = {}) {
       referenz2013: verbissReferenz(),
       hoehenverlustJahre: z('vm-hoehenverlust-leittriebverbiss'),
       hoehenverlustJahreTanne: ez('vm-hoehenverlust-leittriebverbiss').spanne[1],
+      // Stand 22.12.2026: artweise, wo Versuche vorliegen (sa-hoehenverlust-artweise); sonst hoehenverlustJahre
+      hoehenverlustArt: (vermerke('vb-dw-buche-hoehenverlust-starkschnitt', 'vb-dw-fichte-hoehenverlust-einmalschnitt',
+        'vb-dw-tanne-hoehenverlust-einmalschnitt'), ez('sa-hoehenverlust-artweise').wert),
+      // Dichte-Verbiss-Beziehung: λ = λ_ref · B^ε (sa-verbiss-dichte-exponent); ε = 1 ergibt die frühere Form
+      dichteExponent: (vermerke('vb-dw-tanne-elastizitaet-rehindex'), z('sa-verbiss-dichte-exponent')),
+      dichteExponentSpanne: ez('vb-dw-tanne-elastizitaet-rehindex').spanne,
+      // Untergrenze des häufigen Dichtebereichs (Rehindex 2 Stück/km²) relativ zur Thüringer Reh-Streckendichte;
+      // darunter linear bis null (sa-verbiss-dichte-untergrenze)
+      dichteUntergrenze: z('sa-verbiss-dichte-untergrenze') / z('wi-streckendichte-rehwild-th-gesamt-2022'),
+      // Zusatzsterben artweise skaliert: Buche relativ zu Ahorn aus dem Schnittversuch (sa-zusatzsterben-artfaktor)
+      sterbeFaktor: (BENUTZT.add('sa-zusatzsterben-artfaktor'),
+        { buche: z('vb-dw-ueberleben-minus-einmalschnitt-buche') / z('vb-dw-ueberleben-minus-einmalschnitt-ahorn') }),
       gewichtExponent: z('sa-verbissgewicht-exponent'),
       // δ = −Elastizität des Leittriebverbisses nach der Pflanzenzahl am Trakteck (BWI 2022, logistisch);
       // Form V = Angebot^(−δ) und Grenzen bleiben Spielannahmen (sa-verduennung-exponent, sa-verduennung-form-bwi)
@@ -233,6 +322,15 @@ export function erzeugeParameter(ueberschreibungen = {}) {
         edellaubholz: pz('wi-schaele-tolerierbar-edellaubholz-th'),
       },
       zuordnung: ez('sa-schaele-zuordnung').wert,
+      // Eiche, Kiefer, Lärche: Rate der Fichte × Verhältnis der geschälten Stammanteile BWI 2022 Thüringen
+      // (sa-schaele-nebenbaumarten); früher 0
+      faktor: (BENUTZT.add('sa-schaele-nebenbaumarten'), {
+        eiche: z('vb-sc-bwi-th-eiche-schaele-gesamt-2022') / z('vb-sc-bwi-th-fichte-schaele-gesamt-2022'),
+        kiefer: z('vb-sc-bwi-th-kiefer-schaele-gesamt-2022') / z('vb-sc-bwi-th-fichte-schaele-gesamt-2022'),
+        laerche: z('vb-sc-bwi-th-laerche-schaele-gesamt-2022') / z('vb-sc-bwi-th-fichte-schaele-gesamt-2022'),
+      }),
+      // Prüfstein: Neuschäle (jünger als 12 Monate) Fichte ab 7 cm BHD, BWI 2022 Thüringen, Landesmittel
+      bwiNeuschaeleFichte2022: pz('vb-sc-bwi-th-fichte-neuschaele-2022'),
       bhdBereich: (BENUTZT.add('sa-schaele-bhd-alle-arten'), ez('wi-schaele-bhd-bereich-fichte').spanne),
       faeuleAnteil: (BENUTZT.add('sa-schaele-folge-alle-arten'), pz('wi-schaele-faeule-anteil-fichte')),
       faeuleFortschrittCmJahr: z('wi-schaele-faeule-fortschritt-fichte'),

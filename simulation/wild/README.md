@@ -12,6 +12,10 @@ Reines JavaScript (ES-Module), ohne Abhängigkeiten, Node ab Version 22 und Brow
 | `parameter.js` | lädt jede Zahl über ihre Kennung, baut den Parametersatz |
 | `annahmen.json` | Spielannahmen (`sa-*`) mit Begründung |
 | `population.js` | Bestand, Zuwachs, Abschuss, Fallwild, Prädation, Austausch mit dem Umland |
+| `praedation.js` | Wolf und Luchs als wählbare Annahme in Stufen (Risse je Art, Prüfsteine, Verlagerung des Verbisses) |
+| `aktivitaet.js` | Aktivität und Sichtbarkeit: Monats- und Tagesfaktoren, Wetter, Erfolg je Ansitz |
+| `zaehlung.js` | Bestandsschätzung mit Unsicherheit (Wildkamera, Losung, Scheinwerfer, Streckenrückrechnung, Weisergatter) |
+| `niederwild.js` | Fuchs, Dachs, Waschbär, Feldhase, Rebhuhn; Störung durch Besucher als Datentabelle |
 | `verbiss.js` | Verbiss und Fegen je Baumart und Höhenklasse, Schutzmaßnahmen |
 | `schaele.js` | Schälschäden je Baumart und BHD-Bereich |
 | `jagd.js` | Jagdrechtsform, Planart, Abschussplan-Prüfung, Gliederung, Wildbret |
@@ -31,7 +35,9 @@ Messwerte (Verbiss- und Schälprozente, Gewichte, Strecken, Streifgebiete) werde
 | Zuwachs Schwarzwild 200 % des Bestands | `wi-zuwachs-schwarzwild-gesamtbestand` | Landesjagdbericht Niedersachsen (Literaturzitat), Schätzung |
 | Streckendichten Reh 3,35, Rot 1,41, Schwarz 1,49 Stück/100 ha | `wi-streckendichte-*` | Landtagsdrucksachen, PEFC-Bericht 2015; eigene Rechnung |
 | Fallwildanteil an der Strecke | `wi-fallwild-anteil-strecke-*-ni` | Landesjagdbericht Niedersachsen 2023/24 |
-| Streifgebiete Reh 351, Rot 746, Schwarz 700 ha | `wi-streifgebiet-*` | Nationalparke Bayerischer Wald und Schwarzwald; Niedersachsen |
+| Streifgebiete (Kernel 95 %): Reh 69 ha Mischlandschaft bzw. 351 ha Waldgebiet, Rot 543 (weiblich) / 949 (männlich), Muffel 544, Schwarz 460 ha | `rn-reh-streifgebiet-kde95`, `wi-streifgebiet-reh-sommer`, `wi-streifgebiet-rothirsch-jahr`, `wa-muffel-aktionsraum-kernel95`, `rn-sw-streifgebiet-kde95-mv` | Telemetrie; Thüringer MCP-Werte (`rn-rot-streifgebiet-*-th`) nur als Prüfstein |
+| Abwanderung junger Rehe: Anteil 34 % (Mischlandschaft) bzw. 12 % (Waldgebiet), mittlere Distanz 12,85 km | `rn-reh-abwanderung-anteil`, `rn-reh-abwanderung-distanz` | |
+| Wolf: Dichte 1–3 Tiere/100 km², 42,3 Risse je Wolf und Jahr, Biomasseanteile Sachsen; Luchs: Rissintervall Reh 4,7–6,7 Tage | `wo-*`, `rn-luchs-*` | nur über Stufen, Spielannahme |
 | Körpermasse für Verbissgewicht | `wi-koerpermasse-weiblich-alt-*` | eine Untersuchung für alle vier Wiederkäuer |
 | Wildbret je Stück und Klasse | `wi-wildbret-*` | Forstamt Hinterweidenthal 1999–2006 |
 | Leittriebverbiss BWI 2022 (Kalibrierziel) | `wi-bwi2022-leittriebverbiss-th-*`, `-6l-*` | BWI-Verjüngungsaufnahme, eigene Auswertung (`werkzeuge/kalibrierung/bwi_verjuengung.py`) |
@@ -60,7 +66,8 @@ Dichten in Stück je 100 ha Revierfläche, Frühjahrsbestand zum 1. April, getre
 - (P1) Zuwachs `Z = r · W · k`, `k = max(0, 1 − (N/K)^θ)`, `K = c · N_ref · Äsungsindex`, N = W + M.
 - (P2) Abschuss A in Stück je Revier, umgerechnet auf 100 ha und nach Gliederung auf Jungtiere, weibliche und männliche Stücke verteilt; was in einer Klasse fehlt, kommt aus den anderen, Rest als `nichtErfuellt`.
 - (P3) Rest bis zum Frühjahr: `R = N + Z − A`, Fallwild `F = φ · R` (Teil der Strecke), Überleben `(1 − φ)(1 − m)(1 − π)` mit sonstiger Sterblichkeit m und Prädation π (Wolf + Luchs, Eingabe).
-- (P4) Austausch je Geschlecht: `D ← D + e · (D_Umland − D)`, `e = A_s / (A_s + A_Revier)`, A_s = Streifgebiet der Art.
+- (P3a) Prädation π je Art: Zahl (für alle Arten, wie bisher), Objekt je Art oder Stufe `keine | niedrig | mittel | hoch` (praedation.js): Wolf `Risse = Wölfe/100 ha · 42,3 · Stückanteil(Art)`, Stückanteil ∝ Biomasseanteil / Körpermasse, Luchs `Risse Reh = (100 ha / Fläche je Luchs) · 365 / Rissintervall`; `π = min(0,9; Risse / Frühjahrsdichte)`, Wolf + Luchs höchstens 0,9.
+- (P4) Austausch je Geschlecht: `D ← D + e · (D_Umland − D)`, `e = 1 − (1 − e_Raum)(1 − e_Abw)`, `e_Raum = A_s / (A_s + A_Revier)`, A_s = Streifgebiet (Kernel 95 %) der Art und des Geschlechts; beim Reh `e_Abw = a · j · exp(−(√A/2)/d)` mit Abwanderungsanteil a, Jungtieranteil j des Restbestands und mittlerer Distanz d (A in km²).
 - (P5) Referenzdichte aus der Streckendichte S: Im Gleichgewicht ist `S/N = r · w · k0 + 1 − 1/(1 − m)`, `k0 = 1 − c^(−θ)`, also `N_ref = S / (S/N)`.
 - (P6) Fallwildrate aus dem Fallwildanteil f der Strecke: `x = f (1 − m) S/N`, `φ = x / (1 + x)`.
 - Ohne Abschusseingabe gilt der landesübliche, bestandserhaltende Abschuss `A = N + Z − N / ((1 − φ)(1 − m))` mit gleichem Anteil beider Geschlechter am Altwild. Mit einer Zahl verteilt das Modul nach der Richtwert-Gliederung der Verordnung; als `{ jung, weiblich, maennlich }` genau so.
@@ -69,12 +76,12 @@ Dichten in Stück je 100 ha Revierfläche, Frühjahrsbestand zum 1. April, getre
 
 - (V1) Verbissdruck `B_k = Σ_a D_a · g_a · R_a(k) / B_ref`, `g_a = (Masse_a / Masse_Reh)^0,75`, `R_a(k)` = Anteil der Klasse unter der Äserhöhe der Art. Schwarzwild verbeißt nicht (g = 0).
 - (V2) `B_ref = N_ref,Reh + Flächenanteil der Rotwild-Einstandsgebiete · N_ref,Rot · g_Rot`: der Thüringer Mittelwert, an dem die Verbissprozente hängen (seit Wildkopplung 2: BWI 2022, Aufnahme 2021–2022, derselbe Zeitraum wie die Strecken der Referenzdichte).
-- (V3) `p = 1 − exp(−λ_ref · B_k · V · W · S)`, `λ_ref = −ln(1 − p_BWI2022,Art)`; V = Verdünnung `clamp(Angebot^(−δ); 0,25; 4)` mit δ = −Elastizität der BWI 2022 (rund 0,1), Angebot = `(S + max(0, N_BWI − S_ref)) / N_BWI` (KOPPLUNG.md, Punkt 4), W = Winter (mild 0,8 / normal 1 / streng 1,25), S = Schwerpunktbejagung 0,8.
+- (V3) `p = 1 − exp(−λ_ref · B^ε · (B_k/B) · V · W · S · F_Wolf)` mit B = Gesamtdruck, ε = 0,15 (Spanne 0,04–0,25; ε = 1 ergibt die frühere Form `λ_ref · B_k`), unter B_u = 2 / Reh-Streckendichte (Untergrenze des belegten flachen Bereichs, rund 0,6) linear `B_u^ε · B_k/B_u`, F_Wolf = 1 oder Verlagerung im Wolfsterritorium (Kerngebiet 0,80, Ausweichgebiet 1/0,80), `λ_ref = −ln(1 − p_BWI2022,Art)`; V = Verdünnung `clamp(Angebot^(−δ); 0,25; 4)` mit δ = −Elastizität der BWI 2022 (rund 0,1), Angebot = `(S + max(0, N_BWI − S_ref)) / N_BWI` (KOPPLUNG.md, Punkt 4), W = Winter (mild 0,8 / normal 1 / streng 1,25), S = Schwerpunktbejagung 0,8.
 - (V4) Schutz: Zaun `p · (1 − w(t))`, `w(t) = w0 (1 − u)^t`; Einzelschutz `p · (1 − Anteil · R_Schutzhöhe(k) · w_E)`.
-- (V5) Wirkung: `Zuwachsfaktor = max(0, 1 − p · L)` (L = 1 Jahr, Tanne 2), `Zusatzsterben = c_v · p² + Fegen · s_F`, `c_v` so, dass bei p = 0,71 die zusätzliche Sterberate 9,5 %/a beträgt.
+- (V5) Wirkung: `Zuwachsfaktor = max(0, 1 − p · L)` (L = 1 Jahr, Buche 0,5, Fichte und Douglasie 0,3, Tanne 2), `Zusatzsterben = c_v · f · p² + Fegen · s_F` (f = 1, Buche 0,2), `c_v` so, dass bei p = 0,71 die zusätzliche Sterberate 9,5 %/a beträgt.
 - (V6) Fegen an Arten der Fegeliste im Höhenbereich 0,2–1,5 m: `1 − exp(−λ_F · B_Fegen)` mit Reh und Rotwild.
 
-**Schäle (schaele.js)**: `B = (D_Rot + Σ_{Dam, Muffel} D_a · g_a/g_Rot) / N_ref,Rot`, `p = 1 − (1 − p_2013)^B` neu geschälte Bäume je Jahr im BHD-Bereich 4–20 cm; Rückgabe mit Fäuleanteil, Fäulefortschritt und Wertverlust.
+**Schäle (schaele.js)**: `B = (D_Rot + Σ_{Dam, Muffel} D_a · g_a/g_Rot) / N_ref,Rot`, `p = 1 − (1 − p_2013)^B` neu geschälte Bäume je Jahr im BHD-Bereich 4–20 cm; Eiche, Kiefer, Lärche mit `p_Fichte`-Rate × Verhältnis ihres Schälanteils zur Fichte in der BWI 2022 Thüringen; Rückgabe mit Fäuleanteil, Fäulefortschritt und Wertverlust.
 
 **Gutachten (gutachten.js)**: Leittriebverbiss je Gruppe als gewichtetes Mittel der Klassen zwischen 0,2 m und der Äserhöhe des Rehs; Gewichte = Pflanzenzahlen der Kernschicht, sonst gleich. Mischbaumarten = Eiche, Edellaub, sonstiges Laubholz, Lärche, Tanne, Douglasie. Optional Stichprobe mit binomialer Ziehung.
 
@@ -90,6 +97,8 @@ const e = jahr(revier, {
   abschuss: { reh: 8, rot: 3, schwarz: 2 },              // Stück im Revier (Eigenjagd)
   schutz: { zaun: { alterJahre: 2 }, einzelschutz: { tanne: 0.5 } },
   winter: 'streng',
+  praedation: { wolf: 'mittel', luchs: 'niedrig' },      // wählbare Annahme, Standard keine
+  wolfLage: 'kerngebiet',                                 // nur mit Wolf sinnvoll; Standard keine Verlagerung
 });
 e.verbiss.arten.eiche[0];    // { klasse, verbiss, zuwachsfaktor, fegen, zusatzsterberate }
 e.population.arten.reh;      // Strecke, Fallwild, Wildbret (kg), Dichte vorher/nachher
@@ -97,17 +106,145 @@ e.schaele.arten.fichte;      // Anteil neu geschält je Jahr, BHD-Bereich, Fäul
 e.gutachten;                 // Leittriebverbiss je Gruppe, Mischbaumarten, Ziel 25 %
 ```
 
+`erzeugeRevier({ …, landschaft: 'waldgebiet' })` wählt das große Reh-Streifgebiet geschlossener Waldgebiete geringer Dichte; Standard ist die Mischlandschaft.
+
 Rotwild-Einstandsgebiete: `harz`, `zillbach-pless`, `schleiz-greiz-lobenstein`, `thueringer-wald`. Dam- und Muffelwild nur mit `damwildvorkommen` bzw. `muffelvorkommen` und einer vorgegebenen Dichte (`dichte`, `umland`), weil ihre Strecken bekannt sind, die Flächen der Einstandsgebiete aber nicht.
+
+## Aktivität, Sichtbarkeit und Ansitz (aktivitaet.js)
+
+Zusatzschicht für Karte, Tagesschritt und Einzeljagd. Sie liest die Dichte (Stück je 100 ha), ändert aber weder Bestand noch Verbiss noch Strecke des Jahresmodells. Jeder Faktor gibt an, ob er belegt ist (nur Kennzahlen), teilweise belegt ist (Kennzahl mit Spielannahme), angenommen ist oder neutral bleibt (kein Beleg, Faktor 1). Sonnenauf- und -untergang sind Eingaben.
+
+| Größe | Kennung(en) | Herkunft |
+|---|---|---|
+| Monatsfaktor Sichtbarkeit Reh | `ja-sicht-reh-monatsfaktor-jan` … `-dez` | Beobachtungsfahrten Borgerhau, aus einer Kurve abgelesen (Schätzung) |
+| Kitzscheu nach Jagdbeginn | `ja-sicht-kitze-nach-jagdbeginn-jan`, `sa-akt-kitze-scheu-oktober`, `sa-akt-kitze-scheu-verlauf` | Borgerhau; Oktoberwert nur in der Anmerkung |
+| Dämmerungsanteil Reh 60 %, Fenster ±1 h | `wi-aktivitaet-reh-daemmerungsanteil`, `sa-akt-daemmerungsfenster` | Bonnot u. a. 2020 (Einzelwerte) |
+| Tagesindex Reh ruhig / gestört, Jagdzeit, Luchs | `wi-aktivitaet-reh-tagesindex-ruhig`, `-gestoert`, `wi-aktivitaet-reh-jagdzeit-faktor`, `wi-aktivitaet-reh-luchs-faktor`, `sa-akt-reh-stoerung-interpolation` | Bonnot u. a. 2020 |
+| Form Tagesgang Reh | `sa-akt-reh-tagesgang-form` | Spielannahme (stückweise konstant, Index als Stundenrate) |
+| Schwarzwild: Aktivitätsanteil bei Tageslicht | `wi-aktivitaet-schwarzwild-tagaktivitaet-mv`, `sa-akt-sw-tagesgang-form` | Mecklenburg-Vorpommern (Schätzung) |
+| Schwarzwild: aktiver Tagesanteil, aktive Stunden (getrennt, nicht verrechnet) | `wi-aktivitaet-schwarzwild-tagesanteil`, `rn-sw-aktivitaetsdauer` | Baden-Württemberg; Schaalsee |
+| Muffel: aktiver Tagesanteil | `rn-muffel-aktiv-anteil` | Caroux |
+| Wetter Reh (Ansitz) | `tw-reh-ansitz-rr-temperatur-sommer/-herbst/-winter`, `tw-reh-ansitz-rr-regenstunde-sommer`, `tw-reh-ansitz-rr-wind-sommer`, `sa-akt-wetter-regen-herbst-winter`, `sa-akt-wetter-wind-neutral`, `sa-akt-wetter-jahreszeiten`, `sa-akt-wetter-bezug-monatsmittel`, `sa-akt-wetter-grenzen` | Bayern, Strecke (Reh- und Jägerverhalten) |
+| Wetter Reh (Bewegungsjagd, Winter) | `tw-reh-bewegungsjagd-rr-*` | Bayern |
+| Wind auf den Wechsel | `sa-akt-wind-auf-wechsel` | Jägerwissen, Annahme |
+| Schwarzwild Temperatur | `tw-sw-aktivitaet-temperatur-obergrenze`, `sa-akt-sw-hitze-abnahme` | Baden-Württemberg; Abnahme geschätzt |
+| Schwarzwild Mond (umstritten, Standard neutral) | `tw-sw-nachtaktivitaet-himmelshelligkeit-schwelle`, `sa-akt-sw-mond-minderung` | Toskana; Gegenbefunde |
+| Rotwild Mond und Niederschlag | `tw-rot-strecke-vollmond-spaet`, `tw-rot-strecke-niederschlag-10mm`, `sa-akt-rot-spaete-jagdzeit` | Westnorwegen, übertragen |
+| Anblick im Eichzustand, Ansitzdauer | `jv-ansitz-anblick-reh-nrw`, `jv-ansitz-anblick-schwarzwild`, `jv-ansitz-dauer-mittel`, `sa-akt-ansitzdauer-uebertragen`, `sa-akt-ansitz-bezugsfenster` | Nordrhein-Westfalen; Böblingen |
+| Ansitze je Stück (Erlegung nach Anblick) | `jv-ansitz-ansitze-je-reh-nrw`, `jv-ansitz-kirrung-ansitze-je-sau` | ebenda |
+| Dichte linear, Bezugsdichte | `ja-aufwand-sichtung-dichte-elastizitaet`, `sa-akt-bezugsdichte` | Borgerhau; Bezug = Referenzdichte des Moduls |
+| Ort | `jv-ansitz-kirrung-stunden-je-sau`, `jv-ansitz-feld-stunden-je-sau`, `jv-ansitz-ansitze-je-reh-kanzel-berlin`, `sa-akt-ort-reh-drueckjagdstand`, `sa-akt-ort-aesungsflaeche`, `sa-akt-ort-bezug` | Böblingen; Berlin; Annahme |
+| Bestand | `sa-akt-sichtbarkeit-bestand` | übertragen aus der Luftzählung |
+| Jagddruck | `sa-akt-jagddruck`, `jv-ansitz-intensitaet-nrw` | Form angenommen, Bezug Eichrevier |
+| Treffer | `ja-schuss-trefferkurve-koeffizient`, `sa-akt-trefferkurve-konstante`, `ja-schuss-entfernung-reh-mittel`, `ja-schuss-entfernung-sau-mittel`, `sa-akt-treffer-lagefaktoren` | Großbritannien (CC BY), Deutschland |
+| Flucht (nur Anzeige) | `ja-flucht-lungenschuss-koeffizient`, `sa-akt-flucht-form`, `ja-flucht-liegt-anteil-reh/-sau`, `wi-koerpermasse-weiblich-alt-reh`, `wi-wildbret-schwarz-bache` | Nordeuropa, Deutschland |
+
+**Tagesgang Reh.** Dämmerungsfenster je ±h_D (1 h) um Sonnenauf- und -untergang tragen den Anteil a_D = 0,6, je zur Hälfte. Für den Rest gilt r_Tag / (r_Tag + r_Nacht) = I, mit r als Aktivität je Stunde:
+
+    c = (1 − a_D) / (I · h_Tag + (1 − I) · h_Nacht),  r_Tag = I · c,  r_Nacht = (1 − I) · c
+    I = I_ruhig + s · (I_gestört − I_ruhig);  Jagdzeit: I / 1,2;  Schonzeit mit hoher Luchsdichte: I · 1,2
+
+**Tagesgang Schwarzwild.** a_T = 0,121 der Aktivität fällt gleichmäßig zwischen Sonnenauf- und -untergang, der Rest gleichmäßig auf die Nacht. `aktTagesgang` gibt die Dichte × 24 zurück, im Mittel also 1.
+
+**Wetter Reh.** W = RR_T^(T − T_Monat) · RR_Regen^h_Regen · RR_Wind^(v − v_Monat) (Wind nur im Sommer), begrenzt auf 0,3–2. Außerhalb 1.5.–15.1. ist W = 1.
+
+**Schwarzwild.** Temperatur: f = 1 bis 17 °C, dann linear auf 0,6 bei 28 °C, an Regentagen 1. Mond: f = 1 − k · clamp((H − 2,5) / (4 − 2,5)), Standard k = 0.
+
+**Ansitz.**
+
+    λ₀ = −ln(1 − p_A,Bezug) / t_Bezug          (Reh 0,168 je h, Sau an der Kirrung 0,068 je h)
+    μ  = λ₀ · (D/D₀) · S · O · B · W · J · T · t
+    T  = (Aktivität im Ansitzfenster / t) / (Aktivität im Bezugsfenster / t_Bezug)
+    P(Anblick) = 1 − exp(−μ)
+    q  = (1 / Ansitze je Stück) / p_A,Bezug   (Reh 0,32, Sau 0,56)
+    R_Treffer = P_T(d) · L / P_T(d_Bezug),  P_T(d) = 57 / (57 + e^(0,01 · d))
+    P(Erlegung) = (1 − exp(−μ · Schusszeitanteil)) · min(1, q · R_Treffer)
+
+Im Eichzustand (D = D₀, Monat und übrige Faktoren 1, Abendansitz von 3,3 h) ergibt das genau die Eichwerte: Reh 42,5 % Anblick und 7,25 Ansitze je Stück, Sau 20 % Anblick und 9 Ansitze je Sau.
+
+## Bestandsschätzung (zaehlung.js)
+
+Das Modell kennt den wahren Bestand, der Spieler nie. Jedes Zählverfahren ist ein Messinstrument mit systematischem Fehler (Erfassungsfaktor, fest je Revier oder Jahr, dem Spieler unbekannt), zufälliger Streuung und Aufwand (Euro nur, wo als Kennzahl belegt; sonst Arbeitsstunden; Wartezeit bis zum Ergebnis). Ohne Zufallsfunktion gibt jede Funktion Erwartungswert und Streuung zurück, mit Zufallsfunktion eine gezogene Messung. Jede Rückgabe nennt ihre Kennungen und ob Fehler und Aufwand belegt oder angenommen sind. `zaehlVergleich()` stellt die Verfahren für eine Art nebeneinander (Kosten gegen Genauigkeit).
+
+| Größe | Kennung(en) | Herkunft |
+|---|---|---|
+| REM-Streuung bei 20 Kameras Reh 0,42, Rothirsch 0,51, Mittel 0,45; Untergrenzen 0,24 / 0,39 | `wk-rem-cv-*` | Österreich, 19 Reviere (Wohlfahrt u. a. 2025) |
+| Form der Streuung nach Kamerazahl, andere Arten | `sa-zaehl-kamera-cv-wurzel`, `sa-zaehl-kamera-cv-andere-arten` | eigene Annahme, an zwei Eichpunkten belegt |
+| Verhaltensfehler ±19 %, Wechsel +24 % | `wk-verhalten-fehler-max`, `wk-wechsel-erfassung-hirsch`, `sa-zaehl-kamera-verhalten`, `sa-zaehl-kamera-wechsel-uebertragung` | Bayerischer Wald; Virginia (Weißwedelhirsch, übertragen) |
+| Ausfall 12 %, Richtwert 30 Kameratage | `wk-ausfall-kameras`, `wk-kameratage-standort-min` | Österreich; Böhmerwald |
+| Kamerapreis, Batterie, Funktarif, Kontrollen, Sichtung, Leerbilder, KI-Vorfilter | `wk-kamera-preis-*`, `wk-batterie-kosten-jahr`, `wk-funktarif-jahr`, `wk-kontrollen-jahr`, `wk-sichtung-min-je-foto`, `wk-leerbilder-anteil`, `wk-ki-vorfilter-einsparung`, `wk-tierbilder-je-kameratag-bergwald` (schaetzung), `sa-zaehl-kamera-besuch-stunden` | Böhmerwald, Handelspreise 2026, MegaDetector-Projekt; Besuchszeit Annahme |
+| Defäkationsraten Eberswalde Reh 14, Rot 19, Dam 24; UK Reh 20 | `bs-losung-defaekation-*` | Voth/Meyer 2015 (sekundär), Mayle 1999 |
+| Genauigkeit ±20 % bei 100 Haufen; Winter-Sprünge −60/+62 %; Freiwillige 68 % | `bs-losung-genauigkeit-100-haufen`, `bs-losung-jahresschwankung-rotwild`, `bs-losung-freiwillige-findrate`, `sa-zaehl-losung-*` | Mayle 1999; MV/BB 2002–2007; Büsching 2014 |
+| Kosten Losung 0,50 €/ha, 0,5–1 Personentag je Revier | `bs-losung-kosten-ha`, `bs-losung-aufwand-revier-th` | Ehrhart 2016; Thüringen 1995 |
+| Scheinwerfer: Kahlwild 0,6 (0,55–0,7), Hirsche 0,3, dritte Nacht 73 %, 0,5–1,3 €/ha, Team 2.000–4.000 ha | `bs-scheinwerfer-*`, `sa-zaehl-scheinwerfer-*` | DBU-Methodenvergleich (Graeber 2016) |
+| Formblattfaktor 0,5 (0,33–0,8) | `bs-spiel-formblatt-erfassungsfaktor` (schaetzung), `sa-zaehl-formblatt-streuung` | Kalø, Pfälzerwald, Graubünden |
+| Kotgenetik: Vertrauensbereich 2,5–4,4 um 3,3; 4–6 €/ha; Mindestfläche Rotwild 10.000 ha | `bs-genetik-rotwild-pfaelzerwald`, `bs-genetik-kosten-*`, `bs-genetik-mindestflaeche-rotwild`, `sa-zaehl-genetik-*` | Ebert u. a. 2021, Graeber 2016 |
+| Wärmebild vom Fahrzeug: 58–88 % der Genetik, 1–3 €/ha | `bs-waermebild-boden-*`, `sa-zaehl-waermebild-*` | Graeber 2016 |
+| Streckenrückrechnung: Zuwachsraten der Verordnung; Mindestfläche 10.000 ha, Kohortenverzug 7 Jahre | `jagd-zuwachsrate-*-th`, `wi-zuwachs-schwarzwild-gesamtbestand`, `bs-kohorte-mindestflaeche`, `bs-kohorte-verzug-jahre` | ThJGAVO § 18; Ehrhart 2016; Donini 2021 |
+| Weisergatter: Bau 6–8 Personenstunden, Aufnahme 45–70 min, ≥ 30 Paare, intakt 90 % / 52 %, 600 € Förderpauschale | `bs-wg-*`, `sa-zaehl-wg-*` | Sachsen, Österreich, Bayern |
+| Verbissaufnahme: 75 Pflanzen je Fläche; Stichproben 190/390/940 Pflanzen; Trakt 14 % gegen Raster 20 % | `bs-vi-*`, `sa-zaehl-vi-*` | Bayern, Nationalpark Bayerischer Wald, BaySF |
+
+**Gleichungen**
+
+- (Z1) Messwert `M = D · f · ε`, D wahre Dichte, f systematischer Faktor (mit Zufall log-gleichverteilt in seiner Spanne oder vom Aufrufer je Revier fest vorgegeben), ε lognormal mit Mittel 1 und Variationskoeffizient c: `σ² = ln(1 + c²)`, `μ = −σ²/2`. Angezeigter Bereich `M · exp(±1,96 σ)`; Faktorbereich zur Wahrheit `[f_min · e^(μ−1,96σ), f_max · e^(μ+1,96σ)]`.
+- (Z2) Wildkamera: `c = max(c_min, c_20 · √(20/n_w))`, `n_w = n (1 − Ausfall)`; `f = Wechselfaktor · [1 − 0,19; 1 + 0,19]`. Bilder `= n · Tage · Tierbilder/(1 − Leeranteil)`, Sichtung `= Bilder · 1 min` (× 0,2 mit KI-Vorfilter); Besuche `= 2 + Kontrollen/Jahr · Tage/365`.
+- (Z3) Losung: Haufen `H = D/10⁶ · 100 m² · Trakte · 100 d · R_Eberswalde · Fundrate`; `c_stat = (0,20/1,96) · √(100/H)`, `σ_Winter = (ln 1,62 − ln 0,40)/2/1,96/√2 ≈ 0,25`, `c = √((1+c_stat²)(1+c_W²)) − 1)`; `f ∈ [14/20; 20/14]` × Fundrate.
+- (Z4) Scheinwerfer: `f = w · f_Kahl + (1 − w) · f_Hirsch` (w Weibchenanteil), `σ = |ln 0,73|/√2 / √Nächte`.
+- (Z5) Kotgenetik: `f = 1`, `σ = ln(4,4/2,5)/(2 · 1,96) ≈ 0,14`.
+- (Z6) Streckenrückrechnung: `N̂ = S̄ / (F/100) / (r · w)`. Im Modellgleichgewicht ist `S/N = r · w · k0` (Gl. P5, m = 0), also `N̂/N = k0 = 1 − c^(−θ) ≈ 0,89`: die Rückrechnung ergibt einen Mindestbestand, ohne dass ein Fehlerfaktor angesetzt wird.
+- (Z7) Weisergatter: je Baumart p außen = Mittel der Klassen 0,2 m bis Äserhöhe Reh aus `verbiss()`; innen `p · (1 − w_Zaun(t, gewartet))`; Wildeinfluss `E = 1 − ZF_außen/ZF_innen` mit `ZF = 1 − p · L` (Gl. V5); Messung `E · (1 + 0,3/√m · z)`; Verbissprozente binomial aus `m · 10` Pflanzen, Wilson-Bereich. Ausfall je Jahr `1 − q^(1/T)` (q = 0,90, T = 10; Gebirge 0,52, 9).
+- (Z8) Verbissaufnahme: `n = Flächen · 75 · Anteil`, `x ~ Bin(n, p · f_Auswahl)`, Standardfehler `√(p(1−p)/n)`, erkennbare Änderung `200/√n` Prozentpunkte.
+
+## Niederwild und Raubwild (niederwild.js)
+
+Eigenes Teilmodul mit eigenem Revierzustand (`erzeugeNiederwildRevier`, `niederwildJahr`), getrennt vom Schalenwild. Gleichungen nach dem Eintrag `praedatorenbejagung-wirkung` (Bedeutung für die Simulation), je 100 ha und Jahr: Raubwild je 100 ha Revierfläche, Feldhase und Rebhuhn je 100 ha Offenland. Jeder Wert trägt Kennung und Status in der Rückgabe (`grundlage`); `niederwildGrundlagen()` trennt belegt, Schätzung und Spielannahme.
+
+| Größe | Kennung(en) | Herkunft |
+|---|---|---|
+| Fuchs λmax 1,56 (r = 0,56) einschließlich Zuwanderung | `wa-fuchs-lambda-max-frankreich` | Nordfrankreich, belegt |
+| Fuchs K = 2,5 (2–3) | `sa-nw-fuchs-kapazitaet` | Spielannahme; Vergleich `wa-fuchs-tragfaehigkeit-frankreich` |
+| Fuchs Start 1,8 Altfüchse | `wa-fuchs-altfuechse-je-100ha-th-schaetzung` | Geheckdichte × 2,5, Schätzung (Mindestwert) |
+| Frühjahrsentnahme (Feb–Jun) voll ausgeglichen | `wa-fuchs-entnahme-erhalt-frankreich` | Frankreich, belegt (Anmerkung) |
+| Untergrenze 0,28 (0,25–0,32) · K | `sa-nw-fuchs-untergrenze` | Messwert Lieury ohne eigene Kennzahl |
+| Revierkopplung, volle Wirkung ab 500 ha | `sa-nw-fuchs-kopplung-vollflaeche` | Spielannahme (1,6-km-Umkreis, NLWKN) |
+| Dachs r = 0,3, K = 1,2 | `sa-nw-dachs-zuwachs`, `sa-nw-dachs-kapazitaet` | Spielannahmen |
+| Dachs Start 0,84 | `wa-dachs-gehecke-th-2019` × `sa-nw-dachs-altdachse-je-geheck` | Schätzung |
+| Dachs Fall- und Unfallwild 28 % | `wa-fallwild-dachs-anteil-bund` | Bund, nur Hochrechnung der Strecke |
+| Waschbär Zuwachs 20 %/Jahr, K 3,8–5,7 | `wa-waschbaer-zuwachs-unbejagt-mueritz`, `wa-waschbaer-dichte-mueritz` | Müritz, belegt |
+| Waschbär K trocken × 0,5, Start = K | `sa-nw-waschbaer-kapazitaet-trocken`, `sa-nw-waschbaer-start` | Spielannahmen |
+| Waschbär Jagdwirkung | `sa-nw-waschbaer-jagd-kopplung`, `wa-waschbaer-streifgebiet-floater-max` | Spielannahme |
+| Höhlenbrüter 0,8–6,2 % | `wa-waschbaer-praedation-jungvoegel-anteil`, `sa-nw-waschbaer-hoehlenbrueter-form` | Müritz; Skalierung Annahme |
+| Feldhase z0 = +0,151 (−0,24…+0,37), Start 7,88 | `wa-feldhase-dichte-referenz-th-{fruehjahr,herbst}-2020…2024` | Thüringer Referenzgebiete, eigene Rechnung |
+| Feldhase Winterüberleben 0,85, Koeffizienten 0,1 / 0,005, Obergrenze 29,2 | `sa-nw-feldhase-*` | Spielannahmen |
+| Rebhuhn Start 0,22 Paare | `wa-rebhuhn-paardichte-th-2021` | WILD, belegt (Widerspruch zu rund 0,39) |
+| Rebhuhn λ-Stufen, Obergrenze, Zuschlag 1,4, Schwelle 0,6 K, 3 Jahre | `sa-nw-rebhuhn-*` | Spielannahmen (Göttingen; britische Versuche nur sekundär) |
+| Nestüberleben 0,25 / 0,5 | `wa-rebhuhn-nestueberleben-hecke-rain`, `-bluehflaeche` | Göttingen, belegt (nur als Angabe) |
+| Nestverlust p0 Bergwald 0,41, Offenland 0,595 (0,595–0,77) | `wa-kunstnest-raub-schwarzwald`, `wa-zaun-kiebitz-schlupf-aussen`, `wa-kiebitz-schlupf-havelland` | belegt |
+| Fuchsanteil am Nestverlust 0,432 | `sa-nw-nestverlust-fuchsanteil` | Messwert nur in Anmerkung |
+| Zaun: Schlupf 0,875 | `wa-zaun-kiebitz-schlupf-innen` | belegt |
+| Fuchswirkung auf Bodenbrüter a = 0,25 (0–1) | `sa-nw-fuchswirkung-bodenbrueter` | **wählbar, streitig** |
+
+Gleichungen:
+
+- (N1) Fuchs: `N' = max(N + r·N·(1 − N/K) − k·E_JulJan, min(N + r·N·(1 − N/K), u·K))`, danach `× (1 − Seuche)`; `k = min(1, koordiniert_ha / 500)`; Entnahme Februar–Juni wirkt nicht. `kompensiert = E − wirksame Entnahme`.
+- (N2) Dachs: `N' = max(0, N + r·N·(1 − N/K) − E)`.
+- (N3) Waschbär: `N' = max(0, N + 0,2·N·(1 − N/K) − k_W·E)`, `K = K_Müritz·(0,5 + 0,5·Gewässer)`, `k_W = 1` an einer Insel, sonst `min(1, Fläche/3 824 ha)`.
+- (N4) Feldhase: `Herbst = F·(1 + z)`, `z = z0 + 0,1·Blüh% − 0,005·Wald%`; `F' = min(29,2; Herbst·0,85 − Strecke)`. Mit Zufall ist z0 der Wert eines zufällig gezogenen Jahres 2020–2024.
+- (N5) Rebhuhn: `P' = min(P·λ·Z, max(P, 100·Blüh%/100)) − Strecke/2`, λ linear zwischen (1 %; 1,0), (3 %; 1,2), (5 %; 1,2), (7 %; 2,1). `Z = 1 + a·(1,4 − 1)` nur, wenn der Fuchs im Frühjahr unter 0,6·K liegt, höchstens drei Jahre in Folge.
+- (N6) Nestverlust: `p = p0·(1 − 0,432·a·(1 − N_Fuchs/K))`; bei a = 1 ist das die Formel des Eintrags `p0·(0,43·N/K + 0,57)`. Im Zaun gilt `1 − 0,875`.
+- Feldhase: Für eine Prädatorenwirkung gibt es keinen Wert (`status: 'offen'`).
+
+`BESUCHER_WILD_STOERUNG`: 32 wildbezogene Kennzahlen aus `besucher.json` (Störschwellen, Meidung durch Rotwild und Auerhuhn, Fluchtdistanz des Wildschweins, Hund, Wegedichte, Leinenverhalten, Tageszeit, Aufkommen je Zugang, Wochentag, Monat), eingefroren, `wirkungImModell: false`. Die Fluchtdistanz des Rehs ist nicht belegt.
 
 ## Spielannahmen
 
 Alle in `annahmen.json` mit Begründung und dem, was sie ersetzen würde. Die wichtigsten:
 
 1. Leittriebverbiss der BWI 2022 gilt bei der aus den Strecken 2021/22–2022/23 abgeleiteten Referenzdichte (`sa-referenz-verbiss-dichte`, `sa-verbiss-referenz-bwi2022`); bis zur Wildkopplung 2 waren es die Verbissprozente 2013.
-2. Form `p = 1 − exp(−λ · B)` der Dichte-Verbiss-Beziehung (`sa-dichte-verbiss-form`); Verbissgewicht nach Körpermasse^0,75.
-3. Austauschform `e = A_s/(A_s + A)` (`sa-austausch-form`).
+2. Form `p = 1 − exp(−λ · B^ε)` der Dichte-Verbiss-Beziehung mit flachem ε = 0,15 (`sa-dichte-verbiss-form`, `sa-verbiss-dichte-exponent`); Verbissgewicht nach Körpermasse^0,75; Höhenverlust und Zusatzsterben artweise (`sa-hoehenverlust-artweise`, `sa-zusatzsterben-artfaktor`).
+3. Austauschform `e = A_s/(A_s + A)` mit Kernel-95-Streifgebieten je Geschlecht und Abwanderung junger Rehe (`sa-austausch-form`, `sa-austausch-abwanderung`, `sa-austauschflaeche-reh-landschaft`, `sa-austauschflaeche-dam`).
 4. Kapazität = 3 × Referenzdichte × Äsungsindex, θ = 2.
-5. Keine unerfasste Sterblichkeit (m = 0); Prädation nur über die Schnittstelle.
+5. Keine unerfasste Sterblichkeit (m = 0); Wolf und Luchs nur als gewählte Stufe (`sa-praedation-stufen`, `sa-praedation-wolf-stueckanteil`, `sa-praedation-luchs-flaeche-je-tier`), Verlagerung des Verbisses nur als Wahl (`sa-praedation-wolf-verbiss-verlagerung`).
 6. Verdünnung: δ aus der BWI-Elastizität übertragen (`sa-verduennung-form-bwi`), Grenzen 0,25–4; Pflanzen, die die Kernschicht nicht führt, zählen als Äsung (`sa-aesung-verborgene-pflanzen`); Winterfaktoren; Schwerpunktbejagung 0,8.
 7. Zaun verliert ohne Wartung jährlich 13 % seiner Wirksamkeit (aus Versuch, BWI 3 und Standdauer), mit Wartung 1 %; Einzelschutz 95 %.
 8. Fegen 2 %/a im Fegebereich bei Referenzdruck, 30 % der gefegten Pflanzen sterben.
@@ -123,7 +260,8 @@ Alle in `annahmen.json` mit Begründung und dem, was sie ersetzen würde. Die wi
 - Die Verbissprozente der BWI 2022 liegen deutlich unter der Thüringer Verbissinventur 2013 (Edellaub 25,7 gegen 56,6 %). Ob das ein Rückgang ist (auch Bayern 2021 → 2024: 36,9 → 20,6 % über alle Arten) oder am Verfahren liegt, ist offen.
 - Zusatzsterben durch Verbiss (`c · p²`) ist an einem Versuch geeicht; gegen den Brandenburger Kontrollzaun (36 % weniger Pflanzen in 6 Jahren) ist es bei Rehwild allein zu schwach (PRUEFBERICHT 8).
 - Die Seltenheit einer Art erhöht ihren Verbiss in der BWI messbar (Elastizität des Anteils rund −0,13); das Modul bildet das nicht ab, weil die Kernschicht die Artenanteile der nicht geführten Pflanzen nicht kennt.
-- Keine räumliche Verteilung im Revier, keine Saison innerhalb des Jahres, kein Verhalten: Wolf und Luchs wirken nur als zusätzliche Sterblichkeit, nicht als räumliche Verschiebung des Verbisses (die laut `wolf-und-luchs-thueringen` möglich ist).
+- Keine räumliche Verteilung im Revier, keine Saison innerhalb des Jahres im Bestandsmodell. Wolf und Luchs wirken als Sterblichkeit in wählbaren Stufen; die Verschiebung des Verbisses im Wolfsterritorium ist nur als Wahl `wolfLage` vorhanden, weil sie für Mitteleuropa nicht gesichert ist.
+- Die Dichte-Verbiss-Beziehung ist im belegten Bereich flach (ε = 0,15), darunter linear (nicht belegt). Mehr Wild als im Landesmittel erhöht den Verbiss wenig; eine Absenkung unter rund 60 % der Thüringer Rehdichte senkt ihn stark. Die Studie fand die Stufe nur unter einem Jagdregime mit Ziel Verbissminderung; das Modell bildet das Regime nur über die Schwerpunktbejagung ab.
 - Die Richtwert-Gliederung für Rotwild entnimmt mehr weibliches Wild; ohne höhere natürliche Sterblichkeit der Hirsche (nicht belegt) verschiebt sich im Modell das Geschlechterverhältnis.
 - Dam- und Muffelwild ohne Referenzdichte.
 - Wildbret der Dam- und Muffelklassen nur aus dem Gewicht alter weiblicher Tiere.
