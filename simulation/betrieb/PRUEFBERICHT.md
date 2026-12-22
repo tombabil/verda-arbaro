@@ -737,3 +737,47 @@ $ python3 werkzeuge/pruefe_parameter.py
 $ python3 werkzeuge/baue_parameter.py --pruefen
 simulation/parameter/thueringen.json ist aktuell (853 Parameter)
 ```
+
+## 19. Verzahnung mit Kern, Ereignissen, Wild, Wirtschaft und Gelände (22.12.2026)
+
+Neue Eingänge im Betriebsjahr (README, Abschnitt Verzahnung). Ohne sie rechnet der Betrieb unverändert: Für alle
+Pläne beider Szenarien über 10 Jahre sind die Protokolle der alten und der neuen Fassung Byte für Byte gleich, wenn
+man die neuen Felder (`meldungen`, `kalender`, `offenland`, neue Regionsfelder, `hiebe[].absatz`,
+`jagd.arten[].praedationVerlust`) herausnimmt. Der Hauptstrom liefert weiter 2 + 2 × (Zahl der Bestände beim Start)
+Startwerte je Jahr; Mast und neu entstandene Bestände ziehen aus abgeleiteten Strömen (`sa-zufall-abgeleitet`).
+
+Änderungen am bestehenden Verhalten (alt → neu):
+
+| Stelle | alt | neu | Grund |
+|---|---|---|---|
+| `zaunAbbau` | setzt nur den Zaun auf null, keine Buchung | wie bisher; war der Zaun mit `abbauSpaeter` gebaut, wird der Abbau als Maßnahme `zaunabbau` gebucht | Bau + späterer Abbau = Vollkosten (Wirtschaftsmodul Stand 7) |
+| Förderangaben | unverändert weitergegeben | mit der Betriebseinstellung `foerderung` ergänzt (nur wenn gesetzt) | Landesprogramm und laufende Verpflichtung als Betriebseinstellung |
+| Protokoll | ohne Meldungen | `meldungen` in Du-Form, `kalender` (Planprüfung, Standard an) | Hinweise für Spielende; die Planprüfung bricht nichts ab |
+
+Gesamtlauf (`test/verzahnung.test.js`, Startwert 2027, 30 Jahre, `test/verzahnung-betrieb.js`): 6 ha Wald in drei
+Beständen, Wiese 2 ha mit zweimaliger Mahd, Brache 1 ha (C6, 12 Jahre brach). Klimapfad „mittel“, Mast an, Wolf
+„niedrig“, Wolfslage Ausweichgebiet, Spätfrost 50 % Laub / 10 % Nadel als Einstellung. Ergebnisse:
+
+- Vier Stockverkäufe (Rückegassen, Schirmhieb, Durchforstung, Niederwaldhieb), zusammen 30 620 €, ohne Erntekosten.
+- Saat Buche 2028: 44 685 Pflanzen auf 3 ha; Zaun 2028 4 850 € (nur Bau), Abbau 2038 2 078 €; Einzelschutz Holz 2030
+  1 380 €, Förderung 700 €; Mahd jedes Jahr 532 €.
+- Teilfläche 2032 (Femel, 0,06 ha) mit Kahlhieb; Niederwaldhieb 2036 mit Stockausschlag (Eiche 401, ALH 440 Stück).
+- Brache wird 2040 Vorwald und als Sukzessionsbestand Wald (Fläche 7 ha); Äsungsindex 1,26 am Start, 1,20 nach dem
+  Übergang.
+- Spätfrost-Extremjahr 2043, Mäuseausfall 2029 (Planangabe), Großsturm 2051, Nassschnee 2047.
+- Bilanzreste höchstens 4 · 10⁻¹⁴ (relativ), keine NaN, keine negativen Vorräte, Kassenkette geschlossen; Kasse
+  23 814 € nach dem ersten Jahr, 10 619 € nach 30 Jahren. Laufzeit rund 1,7 s.
+
+Lücken: Saat hat keine Zeile im Arbeitskalender. Spätfrost- und Mäuseausfälle der Verjüngung sind nicht beziffert und
+kommen von außen. Offenflächen zählen nicht zur Jagdpachtfläche und nicht zum Vorratswert. Die Buchenmast wechselt im
+Regime „heute“ jedes Jahr (Mastabstand 2 Jahre, Kern `sa-mast-markov`); das ist eine Folge der Kennzahl, nicht der
+Kopplung. Sie-Form: in den Modulen keine Meldungen in Sie-Form gefunden (0 umgestellt).
+
+### 19.1 Prüfläufe
+
+```
+$ node --test simulation/betrieb/test/
+ℹ tests 45
+ℹ pass 45
+ℹ fail 0
+```

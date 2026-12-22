@@ -303,3 +303,9 @@ Talachsen-Korrektur der Quelle (von Auge beurteilt) fehlt. `kaltluftlage` und `s
 | `sa-zeiger-b-c-grenze` | {eignung_c: 0.5} | spielannahme |
 | `sa-zeiger-groppe-absturz` | {von: 5, bis: 15} | spielannahme |
 | `sa-einheit-km` | {m: 1000} | konstante |
+
+## 11. Verzahnung (2026-12-22)
+
+- `jahrNichtwald` liefert zusätzlich `durchgefuehrt` (ausgeführte Verfahren); alle übrigen Rückgaben unverändert.
+- Neue Prüfung in `test/flaechenarten.test.js`. `node --test simulation/gelaende/test/`: 62 Prüfungen, 62 bestanden
+  (vorher 61).

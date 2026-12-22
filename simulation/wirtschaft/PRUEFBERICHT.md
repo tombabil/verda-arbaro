@@ -1,5 +1,27 @@
 # Prüfbericht Wirtschaftsmodul
 
+## Verzahnung (22.12.2026): Stockpreis Privatwald, Rotwildzaun, Offenlandpflege, Saat ohne Saatgutpreis
+
+`node --test simulation/wirtschaft/test/`: 66 Prüfungen, 66 bestanden (vorher 63; neu drei Prüfungen in
+`test/stand7.test.js`). Kennzahlen neu geladen: `nachtrag-oekonomie-luecken.json` (Präfix `nl-`) und die Offenland- und
+Gewässerdateien (`olr/olu/olg/olm/ols/olf-*`, `wl-*`, `gw-*`); keine Kennungskollision.
+
+| Größe | alt | neu | Beleg |
+|---|---|---|---|
+| Stockpreis ohne Angabe von außen | 47,9 €/m³ für alle Sortimente (`wm-tbn-pw-gemischt-erloes-selbstwerber-2024`, Betriebe mit gemischter führender Baumart) | 0,6 × Erlös des Postens bei eigener Aufarbeitung (`nl-tbn-pw-stockpreis-verhaeltnis-2024`, Spanne 0,49–0,68) | Privatwald 2024: 40,7 €/m³ Selbstwerberholz (`nl-tbn-pw-erloes-selbstwerber-2024`) gegen 68,3 €/m³ aufgearbeitet; Eintrag `oekonomie/selbstwerbung-stockverkauf.md` |
+| Reinertrag I Prüfbetrieb mit 45,1 % Stockverkauf | 23,0 €/ha (Band [21, 35]) | **15,7 €/ha** (Band [12, 20], nach dem Lauf gesetzt); ohne Stockverkauf unverändert 15,3; nur Durchforstungen auf dem Stock 36,6 (vorher 58,4) | `test/stand7.test.js` |
+| Holz / Ernte €/ha Prüfbetrieb mit Stockverkauf | 305 / 76 | 297 / 76 | ebd. |
+| rotwildsicherer Zaun | gleicher Satz wie Rehwild, Hinweis „kein deutscher Rotwildwert“ | eigene Stufe `rotwild: true`: 10 €/lfm × 1,9 = 19 €/lfm, Spanne 14–25 €/lfm, als Schätzung gekennzeichnet | `nl-zaun-rot-zu-reh-faktor` (Thüringer Pauschalen 7,70 gegen 5,40 €/lfm gelten ausdrücklich für Rotwild; ForstBW, Österreich) |
+| Seilkran | Thüringer Unternehmerpreis 2023 45,87 €/Efm | unverändert; Schweier 2020 (32,17 bergauf, 33,21 horizontal €/Fm) nur in `erntekostenAuskunft` | Status belegt, aber kein Preisstand genannt (Bezugsjahr eigene Zuordnung), ForstBW 2013–2018, ohne Poltern; der Thüringer Preis ist näher und jünger |
+| Pferd | 39 €/Efm (`sa-pferd-kostenstand`, Kostenstand 2023) | unverändert; 39,5 €/Efm (2025) nur in `erntekostenAuskunft` | `nl-pferd-gesamtverfahren-2025-fortgeschrieben` hat Status Schätzung (eigene Fortschreibung aus einer Umfrage) |
+| Saat ohne Saatgutpreis und ohne kg | Fehler „Saatgutpreis fehlt“ | Fläche × Förderpauschale Saat (`foerderung-th-saat`) mit Hinweis | `sa-saatgut-ohne-preis` |
+| Offenlandpflege | nicht vorhanden | `offenlandpflege`: Fläche × Kostensatz der angegebenen Kennung | `sa-offenlandpflege-kosten` |
+| Jahresabschluss | Maßnahmenhinweise nicht gesammelt | Hinweise der Maßnahmen (z. B. Saat ohne Saatgut) in `hinweise` | – |
+
+Der Stockverkauf verbessert den Reinertrag jetzt kaum noch (+0,4 €/ha): Mit dem Verhältnis 0,6 liegt der Stockerlös
+fast gleich dem erntekostenfreien Erlös bei eigener Aufarbeitung. Die Lücke zur Spanne 50–130 €/ha bleibt (Abschnitt 1
+unten, die Ursachenzerlegung gilt weiter bis auf den Stockverkaufsbeitrag).
+
 ## Stand 7 (22.12.2026): Stockverkauf, Schutzkosten, Förderprogramme, Kostenblöcke
 
 `node --test simulation/wirtschaft/test/`: 63 Prüfungen, 63 bestanden, keine übersprungen (Kern ladbar); neu

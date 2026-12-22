@@ -187,3 +187,11 @@ test('Zusatzschicht: Ansitzfunktionen ändern das Revier nicht', () => {
   W.aktAnsitzErfolg({ art: 'reh', ...SONNE, beginn: 17.7, dauer: 3.3, dichte: W.dichten(rev).reh });
   assert.equal(JSON.stringify(rev), vorher);
 });
+
+// Verzahnung 22.12.2026: Wolf-Aktivität sauber aus der Kennzahl kl-laut-wolf-aktivitaet-anteil (Klanglandschaft)
+test('Wolf: aktiver Tagesanteil 45,2 % aus der Kennzahl, mit Herkunftshinweis', () => {
+  const a = W.aktTagesanteile('wolf').aktiverTagesanteil;
+  assert.ok(Math.abs(a.wert - eintrag('kl-laut-wolf-aktivitaet-anteil').wert / 100) < 1e-12);
+  assert.ok(Math.abs(a.wert - 0.452) < 1e-12);
+  assert.deepEqual(a.kennungen, ['kl-laut-wolf-aktivitaet-anteil']);
+});

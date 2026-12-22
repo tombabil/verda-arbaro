@@ -207,6 +207,7 @@ export function jahresabschluss(zahlen, betrieb, jahr) {
       m = { ...m, foerderung: { ...m.foerderung, bedingungen: { ...(m.foerderung.bedingungen || {}), einzelschutzKunststoff: true } } };
     }
     const k = massnahmenkosten(zahlen, m);
+    if (k.hinweis) hinweise.add(k.hinweis);
     buche({ art: 'ausgabe', gruppe: k.gruppe, unterart: m.art, bestand: m.bestand ?? null, betrag: k.betrag, kennungen: k.kennungen });
     if (m.foerderung) {
       const f = { massnahme: m.art, ...k.mengen, ausgaben: k.betrag, jahr: jahr.jahr, besitzflaeche: betrieb.flaeche, ...m.foerderung };

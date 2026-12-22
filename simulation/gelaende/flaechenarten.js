@@ -219,12 +219,14 @@ function weidewirkung(m, z, f, hinweise) {
  *   samenquelle_m: Abstand zu Samenbäumen/-sträuchern, artenreicheWieseNah: bool, entwaessert: bool }
  * @param {object[]} massnahmen [{ verfahren, anzahl?, monat?, tierart?, besatz_gve?, zeitraum? }]
  * @param {object} [optionen] { tuempelVerlandung: 'spanne'|'verfahren' }
- * @returns {{ zustand: object, ereignisse: object[], hinweise: string[], herkunft: object[] }}
+ * @returns {{ zustand: object, ereignisse: object[], hinweise: string[], herkunft: object[], durchgefuehrt: string[] }}
+ *   durchgefuehrt (Verzahnung 22.12.2026): Pflegeverfahren, die in diesem Jahr wirklich ausgeführt wurden (für Kosten im
+ *   Betriebsmodul); abgewiesene (nicht vorgesehen, gesperrt, zu dicht) fehlen.
  */
 export function jahrNichtwald(zustand, standort = {}, massnahmen = [], optionen = {}) {
   const z = structuredClone(zustand);
   const ereignisse = [], hinweise = [];
-  if (z.art === KERN) return { zustand: z, ereignisse, hinweise: ['Die Fläche ist Wald und gehört zum Kern.'], herkunft: [] };
+  if (z.art === KERN) return { zustand: z, ereignisse, hinweise: ['Die Fläche ist Wald und gehört zum Kern.'], herkunft: [], durchgefuehrt: [] };
   const f = flaechenart(z.art);
   const st = stufen();
   z.alter += 1;
@@ -233,6 +235,7 @@ export function jahrNichtwald(zustand, standort = {}, massnahmen = [], optionen 
 
   let haelt = false, faktor = 1, gehoelzAenderung = null, schnitte = 0, zurueck = false;
   const genutzt = new Set();
+  const ausgefuehrt = new Set();
   for (const m of massnahmen) {
     const v = m.verfahren;
     if (!PFLEGEVERFAHREN[v]) {
@@ -246,6 +249,7 @@ export function jahrNichtwald(zustand, standort = {}, massnahmen = [], optionen 
       continue;
     }
     genutzt.add(v);
+    ausgefuehrt.add(v);
     if (v === 'mahd' || v === 'mulchen') {
       haelt = true; schnitte += m.anzahl ?? 1;
       const intervall = standort.kalk && f.gruppe === 'magerrasen' ? annahme('sa-ofl-schlehe-mulchintervall').jahre : wert('ols-mulchen-max-intervall-gehoelzfrei');
@@ -268,6 +272,7 @@ export function jahrNichtwald(zustand, standort = {}, massnahmen = [], optionen 
     } else if (v === 'entbuschen' || v === 'roden') {
       if (v === 'entbuschen' && z.gehoelz > st.entbuschbar) {
         hinweise.push('Zu dicht für den Freischneider: geschlossenes Gebüsch muss gerodet werden.');
+        ausgefuehrt.delete(v);
         continue;
       }
       if (z.rechtlichWald && f.rechtsstatus !== 'wald') hinweise.push('Der Aufwuchs gilt inzwischen als Wald; Roden braucht eine Genehmigung zur Waldumwandlung.');
@@ -388,7 +393,7 @@ export function jahrNichtwald(zustand, standort = {}, massnahmen = [], optionen 
       ereignisse.push({ art: 'rechtlich-wald', hinweis: 'Der Gehölzaufwuchs gilt in der Regel als Wald nach dem Thüringer Waldgesetz.' });
     }
   }
-  return { zustand: z, ereignisse, hinweise, herkunft: herkunftListe(z, genutzt, kandidaten) };
+  return { zustand: z, ereignisse, hinweise, herkunft: herkunftListe(z, genutzt, kandidaten), durchgefuehrt: [...ausgefuehrt] };
 }
 
 function kennungenIn(obj) {

@@ -149,6 +149,44 @@ Heute rechnet der Betrieb in Jahresschritten mit fünf Phasen (`sa-jahreszeiten`
 5. **Wirtschaft.** Buchungen am Tag der Arbeit; Fristen (`naechsteFristen`) als Termine für Förderanträge (Stichtage, Bescheid vor Beginn), Grundsteuer und Streckenlisten. Holzpreise je Monat sind nicht belegt.
 6. **Wetter.** Nötig ist ein Tageswettermodell, das die Größen von `Tageswetter` liefert. Die Wissensbasis enthält Auswertungen der Thüringer Tageswerte und den Probelauf eines Wettergenerators (`klima-schaeden/tageswetter-thueringen.md`); er ist noch nicht im Ereignismodul.
 
+## Verzahnung mit den übrigen Modulen (22.12.2026)
+
+Alle Eingänge sind freiwillig; ohne sie rechnet der Betrieb wie vorher (geprüft: alle Szenarien und Pläne über 10 Jahre
+liefern dieselben Protokolle, abgesehen von den neuen Feldern).
+
+Betriebseinstellungen (`erzeugeBetrieb`):
+
+| Feld | Wirkung |
+|---|---|
+| `klimapfad` | `keiner`, `schwach`, `mittel`, `stark`: Witterung und Regionsjahr mit `E.mitKlimapfad(grad, pfad)` |
+| `mast` | `true` oder `{ regime }`: Mast jedes Jahr aus eigenem Strom (`K.zieheMast`), Vorjahresmast an den Kern (`sa-mast-zufallsstrom`) |
+| `praedation` | `{ wolf, luchs }` als Vorgabe für das Jagdjahr; `plan.praedation` geht vor |
+| `wolfLage` | `keine`, `kerngebiet`, `ausweichgebiet`: an `W.verbiss` |
+| `landschaft` | `misch` oder `waldgebiet`: Reh-Streifgebiet im Wildmodul |
+| `spaetfrost` | `{ schadanteilLaub, schadanteilNadel, klassen? }`: Ausfall der Verjüngung im Spätfrost-Extremjahr (`sa-spaetfrost-verjuengung`) |
+| `foerderung` | `{ programm?, laufendeVerpflichtung?, besitzflaeche?, bedingungen? }`: ergänzt jede Förderangabe des Plans (das Programm nur für Maßnahmen, die es dort gibt) |
+| `offenflaechen` | `[{ id, art, flaeche, standort, hoehenstufe?, brachejahre?, gehoelz?, kernStandort? }]`: Flächen des Geländemoduls |
+| `optionen.kalenderpruefung` | Standard `true`: Plan gegen den Arbeitskalender prüfen (nur Meldungen) |
+
+Neue Planangaben (`jahr`): `eingriffe[].absatz` (`stockverkauf`) und `stockpreis`; Regeln `niederwaldhieb` und
+`mittelwaldhieb` (Stockausschlag im Protokoll unter `ausschlag`); `teilflaechen` (Kreis-, Femel-, Saumteil, mit
+Eingriff; `sa-teilflaeche-betrieb`); `rueckegassen` (mit Prüfung gegen die Regelwerke); `saaten` (Kern `saeen` ohne
+Zufall, Wirtschaft `saat`); `zaun[].abbauSpaeter`, `zaun[].rotwild`, `zaunAbbau` (bucht den Abbau, wenn er beim Bau
+nicht bezahlt wurde); `einzelschutz[].material`, `abbau`; `verjuengungsausfall` (z. B. Mäuse); `offenland` (Pflege der
+Offenflächen, Kosten nur für ausgeführte Verfahren über die erste flächenbezogene Kostenkennung des Verfahrens oder
+`kennung`); `nonneBekaempfung`.
+
+Neue Protokollfelder: `meldungen` (Du-Form: Großsturm, Mittelsturm, Nassschnee mit Typ, Nonnen-Warnung und -fraß,
+Spätfrost, Klimapfad, Mastjahr, Teilflächen, Offenland, Arbeitskalender), `kalender` (Planprüfung, nur nicht freie
+Arbeiten), `offenland`, `region.mittelsturm`, `region.grossschneeTyp`, `region.nonne`, `region.spaetfrost`,
+`region.klimapfad`, `region.klimaDelta`, `region.mast`, `hiebe[].absatz`, je Bestand `erschliessung`, `gesaet`,
+`ausschlag`, `verjuengungsausfall`, im Jagdjahr `praedationVerlust`.
+
+Wiederbewaldung: Meldet das Geländemodul `wiederbewaldung`, wird die Offenfläche als Sukzessionsbestand des Kerns
+(`K.sukzessionsbestand`) ein neuer Bestand; die Waldfläche wächst. Äsungsindex: mit Offenflächen und ohne eigene
+Vorgabe flächengewichtet aus der Winteräsung (`sa-aesungsindex-offenland`), jedes Jahr neu. Neu entstandene Bestände
+ziehen aus abgeleiteten Strömen (`sa-zufall-abgeleitet`), damit Witterung und Ereignisse nicht vom Plan abhängen.
+
 ## Kennzahlen je Ziel
 
 | Ziel | Kennzahl | Berechnung |
@@ -179,6 +217,7 @@ Alle neuen Größen stehen mit Begründung in `annahmen.json`; das Wirtschaftsmo
 - `sa-schaele-erloes`: geschälte Bäume verlieren beim Verkauf den Wertverlust des Wildmoduls.
 - `sa-eingriff-artfilter`: Eingriffsregel auf einem Teil der Arten.
 - `sa-zuwachsniveau-duerre`: Dürre-Zuwachsfaktor nur beim Zuwachsniveau 2002–2012.
+- Verzahnung: `sa-zufall-abgeleitet`, `sa-mast-zufallsstrom`, `sa-aesungsindex-offenland`, `sa-spaetfrost-verjuengung`, `sa-teilflaeche-betrieb`.
 - Arbeitskalender: `sa-kalender-hoehenstufen`, `sa-kalender-normaljahr`, `sa-kalender-monatsende`, `sa-kalender-phasen`, `sa-kalender-wind-alle-arbeit`, `sa-kalender-pflanzen-nass`, `sa-kalender-leistung-interpolation`, `sa-kalender-verjuengungsnutzung`, `sa-kalender-natur-als-hinweis`, `sa-kalender-schwaermbeginn-frueh` (siehe Abschnitt Arbeitskalender).
 
 Szenariovorgaben (Mischungsanteile, Eingriffsjahre und -stärken, Abteilungsgröße) sind Spielerentscheidungen und stehen im jeweiligen Szenario unter `erlaeuterung`.
@@ -192,6 +231,9 @@ Szenariovorgaben (Mischungsanteile, Eingriffsjahre und -stärken, Abteilungsgrö
 - Wirtschaft: Erlöse und Kosten nach Preisjahr des Wirtschaftsmoduls, ohne Preisentwicklung über die Spieljahre.
 - Schwächen der Module wirken unverändert weiter (Prüfbericht dieses Moduls, Abschnitt Modulschwächen).
 - Arbeitskalender: nicht belegt sind befahrbare Tage je Monat und Höhenstufe, Tauwettersperren, eine forstliche Windschwelle, Arbeitsstunden je Tag und der Zeitbedarf von Kulturpflege, Zaunkontrolle, Zaunabbau, Holzaufnahme, Inventur und Grader. Setz- und Brunftzeiten stammen aus Niedersachsen, Arbeitsfenster teils aus Bayern, Sachsen und Tirol. Die Natura-2000-Vorgabe von 2009 ist in ihrer Fortgeltung ungeprüft. Ob Thüringen die Schnittzeiten des § 39 Abs. 5 BNatSchG verschoben hat, ist offen.
+- Verzahnung: Saat hat keine Zeile im Arbeitskalender und wird nicht geprüft. Spätfrost- und Mäuseausfälle der
+  Verjüngung sind nicht beziffert und kommen von außen. Offenflächen sind nicht Teil der Jagdpacht-Fläche und nicht im
+  Vorratswert; Heu, Weideerlöse und Agrarförderung bucht der Betrieb nicht.
 - Laufzeit: rund 0,3 s je Jahr für 5 ha, 0,4 s für 80 ha und 4,8 s für 1 000 ha (Prüfbericht, Abschnitt 5). Für große Betriebe ist ein schnellerer Pfad nötig.
 
 ## Ausführen

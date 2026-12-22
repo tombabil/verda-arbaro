@@ -176,6 +176,14 @@ Jede Literaturzahl steht mit Wert, Spanne, Einheit und Quelle in `koeffizienten.
 - **Volumen**: siehe Kenngrößen.
 - **Exploratorien** (Stand 2, `werkzeuge/kalibrierung/exploratorien.py`): Einzelbäume der 1. und 2. Inventur verknüpft; auf Flächen ohne Nutzung in der Periode gilt ein verschwundener Baum als tot (geprüft gegen die Flächenwerte des natürlichen Abgangs). Sterbe-Zusatz über dem BWI-Grundmodell als additives Risiko mit dem BWI-Hazard als festem Summanden (keine Doppelzählung), Formwahl nach der Log-Likelihood außerhalb der Stichprobe (Flächengruppen). Einwuchs je Fläche als Quasi-Poisson-Modell nach G, Nutzung und kleinen Bäumen.
 
+## Sukzessionsbestand (sukzession.js, Verzahnung 22.12.2026)
+
+`sukzessionsbestand({ flaeche, standort, jahr, ereignis })` übernimmt eine Offenfläche, für die das Geländemodul
+`wiederbewaldung` meldet, als Bestand ohne Derbholzbäume, dessen Verjüngungsschicht im Gleichgewicht unter vollem Licht
+steht (`sa-sukzession-bestand`). Die Gehölzdeckung der Offenfläche wird nur mitgeführt (`bestand.sukzession`), weil
+keine Kennzahl sie in Stückzahlen übersetzt. Im Prüflauf: 0 Bäume am Start, nach 20 Jahren rund 300 Bäume/ha und
+11 m³/ha.
+
 ## Gültigkeit
 
 - Thüringen, Wirtschaftswald, BHD 7 bis etwa 90 cm, G bis etwa 70 m²/ha, Bonitäten im Bereich der BWI (Spannen je Art in `koeffizienten.json → zuwachs.arten.<art>.gueltigkeit`).

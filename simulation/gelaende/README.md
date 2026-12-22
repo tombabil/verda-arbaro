@@ -205,6 +205,10 @@ Trockengebüsche und trockenwarmer Staudenfluren ist gesperrt. Kosten werden nic
 - *Wirtschaft/Betrieb:* Kosten-, Förder-, Ertrags- und Arbeitskennungen stehen je Verfahren in `PFLEGEVERFAHREN`
   (z. B. Entbuschen nur lockerer Jungwuchs `olm-entbuschen-jung-40`, geschlossenes Gebüsch `olm-roden-gebuesch-geschlossen`).
 
+Seit der Verzahnung (22.12.2026) gibt `jahrNichtwald` zusätzlich `durchgefuehrt` zurück: die Verfahren, die in diesem
+Jahr tatsächlich ausgeführt wurden (ohne abgelehnte, z. B. Entbuschen bei zu dichtem Gehölz). Das Betriebsmodul bucht
+nur dafür Pflegekosten und übernimmt bei `wiederbewaldung` die Fläche als Sukzessionsbestand des Kerns.
+
 ## Kaltluftsee-Regel (`kaltluftsee.js`, wahlweise)
 
 `kaltluftseeRegel(r, neigung, { radius_m? }) → { see, perzentil, konkav, radius_m, herkunft }`: Geländeregel nach

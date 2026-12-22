@@ -61,5 +61,6 @@ arten[art][k] = {
 - `landschaft: 'misch' | 'waldgebiet'` in `erzeugeRevier`: Reh-Streifgebiet und Abwanderungsanteil.
 - Die Schnittstelle zum Kern (`verbiss.arten[art][k]`) ist unverändert; neu sind nur zusätzliche Felder (`druckGesamt`, `dichteExponent`, `wolfFaktor`) und je Art `austauschanteilKlassen`.
 - `umland`: Dichte im Umland je Art; das Spiel kann sie für Nachbarreviere oder Jagdgenossenschaften fortschreiben.
-- `aesungsindex` (am Revier): Lebensraum, z. B. nach Kalamität höher; bisher Spielregler ohne Beleg.
+- `aesungsindex` (am Revier): Lebensraum, z. B. nach Kalamität höher; bisher Spielregler ohne Beleg. Seit der Verzahnung (22.12.2026) leitet das Betriebsmodul ihn aus dem Offenlandanteil ab, wenn der Betrieb Offenflächen hat und keinen Wert vorgibt (Winteräsung Grasland bzw. Schlagflur ÷ Waldmittel, `sa-aesungsindex-offenland` im Betriebsmodul), und führt ihn jedes Jahr nach.
+- Betriebseinstellungen `praedation`, `wolfLage` und `landschaft` reicht das Betriebsmodul seit der Verzahnung an `wildJahr`, `verbiss` und `erzeugeRevier` weiter.
 - `abschussGenossenschaft`: Abschuss des Gemeinschaftsjagdbezirks auf der Spielerfläche, wenn der Spieler keine Eigenjagd hat.

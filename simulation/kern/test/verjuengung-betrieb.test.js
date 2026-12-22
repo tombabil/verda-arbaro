@@ -259,3 +259,19 @@ test('Teilflächen: Femel als eigener Bestand, Stämme und Fläche bleiben erhal
   const p = S.pruefeHiebsflaeche(r.teil.flaeche);
   assert.equal(typeof p.fsc.erfuellt, 'boolean');
 });
+
+// ---------------------------------------------------------------- Verzahnung 22.12.2026: Sukzessionsbestand
+
+test('Sukzessionsbestand: ohne Derbholzbäume, Verjüngung im Gleichgewicht, wächst in 20 Jahren ein', () => {
+  const b = S.sukzessionsbestand({ flaeche: 1, standort: { hoehenstufe: 'submontan' }, jahr: 2040, ereignis: { gehoelz: 72, ursprung: 'C6' } });
+  assert.equal(b.baeume.length, 0);
+  assert.deepEqual(b.sukzession, { jahr: 2040, gehoelz: 72, ursprung: 'C6' });
+  const n = Object.values(b.verjuengung).flat().reduce((s, k) => s + k.n, 0);
+  assert.ok(n > 0, 'Verjüngung vorhanden');
+  const z = S.erzeugeZufall(4);
+  for (let t = 1; t <= 20; t++) S.schritt(b, 2040 + t, z);
+  const k = S.kenngroessen(b);
+  assert.ok(k.N > 0 && k.V >= 0 && Number.isFinite(k.V), `nach 20 Jahren ${k.N.toFixed(0)} Bäume/ha, ${k.V.toFixed(1)} m³/ha`);
+  assert.ok(annahmen.some((a) => a.id === 'sa-sukzession-bestand'));
+  assert.throws(() => S.sukzessionsbestand({}), /Fläche/);
+});

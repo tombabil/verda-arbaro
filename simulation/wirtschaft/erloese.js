@@ -132,37 +132,56 @@ export function kalibrierfaktorThueringen(zahlen, erloesJeFm) {
 // ---------------------------------------------------------------- Stockverkauf (Stand 7)
 
 /**
- * Stockpreis in EUR/Fm (Holz auf dem Stock, der Käufer erntet selbst; Spielannahme sa-stockverkauf):
- * Wert von außen (z. B. Angebot eines Käufers im Spiel) oder der Verkaufserlös für Selbstwerberholz der
- * Privatwaldbetriebe, führende Baumart gemischt (Testbetriebsnetz 2024), einheitlich für alle Sortimente.
- * @returns {{ preis: number, kennung: string|null, herkunft: string, preisjahr: number|null }}
+ * Stockpreis (Holz auf dem Stock, der Käufer erntet selbst; Spielannahme sa-stockverkauf):
+ * Wert von außen in EUR/Fm (z. B. Angebot eines Käufers im Spiel) oder, seit der Verzahnung 22.12.2026, das Verhältnis
+ * des Privatwald-Erlöses für Selbstwerberholz zum Erlös für selbst aufgearbeitetes Holz (Testbetriebsnetz 2024:
+ * 40,7 gegen 68,3 €/m³, nl-tbn-pw-stockpreis-verhaeltnis-2024 = 0,6), angewandt auf den Erlös jedes Postens bei eigener
+ * Aufarbeitung. Bis Stand 7: einheitlich 47,9 €/m³ (wm-tbn-pw-gemischt-erloes-selbstwerber-2024, Betriebe mit gemischter
+ * führender Baumart).
+ * @returns {{ preis: number|null, verhaeltnis: number|null, kennung: string|null, herkunft: string, preisjahr: number|null, kennungen: string[] }}
  */
 export function stockpreis(zahlen, vonAussen = null) {
   zahlen.eintrag('sa-stockverkauf');
   if (vonAussen != null) {
     if (!(vonAussen >= 0)) throw new Error(`Wirtschaftsmodul: Stockpreis ${vonAussen} ungültig (EUR/Fm, nicht negativ).`);
-    return { preis: vonAussen, kennung: null, herkunft: 'von_aussen', preisjahr: null };
+    return { preis: vonAussen, verhaeltnis: null, kennung: null, herkunft: 'von_aussen', preisjahr: null, kennungen: [] };
   }
-  const id = 'wm-tbn-pw-gemischt-erloes-selbstwerber-2024';
-  return { preis: zahlen.wert(id), kennung: id, herkunft: zahlen.imSatz(id) ? 'parametersatz' : 'kennzahl', preisjahr: Number(zahlen.eintrag(id).bezugsjahr) };
+  const id = 'nl-tbn-pw-stockpreis-verhaeltnis-2024';
+  const pruef = 'nl-tbn-pw-erloes-selbstwerber-2024';
+  zahlen.eintrag(pruef);
+  return {
+    preis: null, verhaeltnis: zahlen.wert(id), spanne: zahlen.eintrag(id).spanne ?? null, kennung: id,
+    herkunft: zahlen.imSatz(id) ? 'parametersatz' : 'kennzahl', preisjahr: Number(zahlen.eintrag(id).bezugsjahr), kennungen: [id, pruef],
+  };
 }
 
 /**
- * Erlöse beim Stockverkauf: jede Postenmenge × Stockpreis × Preisfaktor (Zahl oder Funktion des Postens, wie bei
- * erloese()). Der Marktzustand wird nicht angewandt (kein Index für Stockpreise).
+ * Erlöse beim Stockverkauf: Stockpreis von außen × Postenmenge × Preisfaktor, sonst Verhältnis × Erlös des Postens bei
+ * eigener Aufarbeitung (mit Preisfaktor, ohne Marktzustand: kein Index für Stockpreise).
  */
 export function stockerloese(posten, { zahlen, stockpreis: vonAussen = null, preisFaktor = 1 }) {
   const sp = stockpreis(zahlen, vonAussen);
+  const auf = sp.verhaeltnis != null ? erloese(posten, { zahlen, preisFaktor, marktzustand: null }).zeilen : null;
   const zeilen = [];
   let summe = 0;
   let volumen = 0;
-  for (const p of posten) {
-    const f = typeof preisFaktor === 'function' ? preisFaktor(p) : preisFaktor;
-    const betrag = p.volumen * sp.preis * f;
-    zeilen.push({ ...p, preis: sp.preis, faktor: f, marktfaktor: 1, betrag, kennung: sp.kennung ?? 'stockpreis-von-aussen', herkunft: sp.herkunft, hinweis: 'Stockverkauf' });
+  posten.forEach((p, i) => {
+    let betrag;
+    let preisJeFm;
+    let f;
+    if (auf) {
+      f = auf[i].faktor;
+      preisJeFm = auf[i].preis * sp.verhaeltnis;
+      betrag = auf[i].betrag * sp.verhaeltnis;
+    } else {
+      f = typeof preisFaktor === 'function' ? preisFaktor(p) : preisFaktor;
+      preisJeFm = sp.preis;
+      betrag = p.volumen * sp.preis * f;
+    }
+    zeilen.push({ ...p, preis: preisJeFm, faktor: f, marktfaktor: 1, betrag, kennung: sp.kennung ?? 'stockpreis-von-aussen', herkunft: sp.herkunft, hinweis: 'Stockverkauf' });
     summe += betrag;
     volumen += p.volumen;
-  }
+  });
   return { zeilen, summe, volumen, jeFm: volumen > 0 ? summe / volumen : 0, preisjahr: sp.preisjahr, stockpreis: sp };
 }
 
@@ -181,8 +200,16 @@ export function stockpreisAuskunft(zahlen) {
     brennholz: [zeile('buche', 'pk-brennholz-th-buche-rm-2026'), zeile('fichte', 'pk-brennholz-th-fichte-rm-2026')],
     ersparnisHoechstens: ersparnis,
     stockpreisTbn: zahlen.wert('wm-tbn-pw-gemischt-erloes-selbstwerber-2024'),
+    // Verzahnung 22.12.2026: Privatwald 2024 je Baumartengruppe frei Stock (nl-tbn-pw-erloes-selbstwerber-*), Preisstand 2024
+    stockpreisPrivatwald2024: {
+      mittel: zahlen.wert('nl-tbn-pw-erloes-selbstwerber-2024'),
+      eiche: zahlen.wert('nl-tbn-pw-erloes-selbstwerber-eiche-2024'),
+      buche: zahlen.wert('nl-tbn-pw-erloes-selbstwerber-buche-2024'),
+      fichteTanne: zahlen.wert('nl-tbn-pw-erloes-selbstwerber-fichte-tanne-2024'),
+      kiefer: zahlen.wert('nl-tbn-pw-erloes-selbstwerber-kiefer-2024'),
+    },
     stockverkaufsanteilTbn: zahlen.wert('wm-tbn-pw-gemischt-stockverkauf-2024') / 100,
-    kennungen: ['pk-brennholz-th-buche-rm-2026', 'pk-brennholz-th-fichte-rm-2026', 'pk-brennholz-th-selbstwerbung-ersparnis', 'wm-tbn-pw-gemischt-erloes-selbstwerber-2024', 'wm-tbn-pw-gemischt-stockverkauf-2024'],
+    kennungen: ['pk-brennholz-th-buche-rm-2026', 'pk-brennholz-th-fichte-rm-2026', 'pk-brennholz-th-selbstwerbung-ersparnis', 'wm-tbn-pw-gemischt-erloes-selbstwerber-2024', 'wm-tbn-pw-gemischt-stockverkauf-2024', 'nl-tbn-pw-erloes-selbstwerber-2024', 'nl-tbn-pw-erloes-selbstwerber-eiche-2024', 'nl-tbn-pw-erloes-selbstwerber-buche-2024', 'nl-tbn-pw-erloes-selbstwerber-fichte-tanne-2024', 'nl-tbn-pw-erloes-selbstwerber-kiefer-2024'],
     hinweis: 'Stockpreise werden in Thüringen nicht veröffentlicht. Vergleiche Angebote mehrerer Käufer für dieselbe Partie.',
   };
 }

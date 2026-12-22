@@ -367,3 +367,11 @@ Befunde:
 | Besuchertabelle | Werte unverändert aus besucher.json, ohne Wirkung | 32 Zeilen eingefroren | Test |
 
 Grenzen: Für Thüringen gibt es keine Wirkungsmessung. Die Dichten von Fuchs, Dachs und Waschbär sind nicht gemessen (Fuchs und Dachs aus der Geheckkartierung geschätzt, Waschbär aus dem Müritz-Gebiet übertragen). Seuchen wirken nur als eingegebener Verlustanteil, Fallen nur als Teil der Strecke (kein Ertrag je Falle). Die Prädatorenwirkung auf den Feldhasen ist offen.
+
+## 14. Verzahnung (22.12.2026)
+
+- Wolf-Aktivität: `aktTagesanteile('wolf')` liefert den aktiven Tagesanteil 45,2 % aus der Kennzahl
+  `kl-laut-wolf-aktivitaet-anteil` (Białowieża, für Thüringen nicht gemessen). Dafür lädt `parameter.js` zusätzlich
+  `wissen/zahlen/klanglandschaft.json` (keine Kennungskollision). Vorher: für den Wolf keine Aktivitätswerte (leeres Objekt).
+- Äsungsindex, Prädation, Wolfslage und Landschaft kommen jetzt auch aus dem Betriebsmodul (KOPPLUNG.md).
+- Neue Prüfung in `test/aktivitaet.test.js`. `node --test simulation/wild/test/`: 90 Prüfungen, 90 bestanden (vorher 89).
