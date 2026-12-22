@@ -397,9 +397,84 @@ Grenzen: Für Thüringen gibt es keine Wirkungsmessung. Die Dichten von Fuchs, D
 | Niederwild-Treibjagd bei Thüringer Dichte | nicht verboten, als nicht nachhaltig gekennzeichnet | 12 Schützen auf 300 ha: 11 Hasen erwartet, 0 erlaubt (Standardregel) | Test |
 | Kirrung | 2 bis 150 ha, je weitere volle 150 ha eine mehr; 100 m; 1 kg; 5 kg | erfüllt | Test |
 
+Die Zeilen zur Strecke der Gesellschaftsjagd (polnische Treiben, Pfälzer Strecke bei Referenzdichte, Thüringer Beispiel, Böblingen) sind seit 23.12.2026 überholt; siehe Abschnitt 16.
+
 Befunde:
 - Die Strecke je Schütze liegt bei Bobeks Treiben selbst nur bei 0,03–0,11 Sauen (0,55–1,87 Sauen bei 15–20 Schützen), in Böblingen und nach der Schätzung `ja-bj-strecke-je-schuetze` bei 0,25. Das Modell folgt den polnischen Treiben. Ursache vermutlich: höhere Dichten oder mehrere Treiben je Jagdtag. Die Wissensbasis klärt das nicht.
 - Die Referenzdichte für Schwarzwild (0,84 Stück/100 ha) liegt unter der Pfälzer Strecke je 100 ha (1,0); deshalb ist der Pfälzer Wert für Sauen nicht als Eichpunkt nutzbar.
 - Gesellschaftsjagd und Pirsch tragen viele Spielannahmen (`sa-pirsch-*`, `sa-gj-*`); `faktoren` jeder Rückgabe zeigt je Faktor die Herkunft.
 - Nicht umgesetzt: Damwild und Muffelwild auf Drückjagden (keine Strecke belegt), Wirkung der Treiber, Kürzen der Jagd bei Wärme über 12 °C (nur Text ohne Kennzahl), Jagdzeiten Niederwild (keine Kennzahl), Rebhuhnbedingung „Herbstzuwachs über 250 %“ (nur Anmerkung), Unfallwahrscheinlichkeiten (offen).
 - `node --test simulation/wild/test/`: 108 Prüfungen, 108 bestanden (vorher 90).
+
+## 16. Strecke der Gesellschaftsjagd nach der Nachrecherche zu Bewegungsjagden (23.12.2026)
+
+Grundlage: Eintrag `wild-jagd/bewegungsjagd-strecke-messreihen.md`, Kennzahlen `bjs-*`. Geprüft und behoben:
+
+1. **Hundeterm (Schwarzwild).** Alt: Summand h_S = 0,063 · (min(H/100 ha; 8,7) − 4,5) · A/100. Er war unter 4,5 Hunden je 100 ha negativ und wuchs mit der Fläche (nachgerechnet: 21 Schützen, 7 Hunde, 5 Sauen/100 ha → 100 ha 0,92, 400 ha 0,38, ab 600 ha 0 Sauen). Neu: Hunde zählen als Standäquivalente, ((Stände + w · min(H; 8,7 · A/100)) / 100 ha / s_Bezug)^ε mit w = 1 (`sa-gj-hunde`, Spanne 0–5). Hunde mindern die Strecke nie, und bei gleicher Schützen- und Hundezahl wächst die Strecke mit der Fläche (Test „Hunde mindern die Strecke nie, über Fläche und Hundezahl“).
+2. **Bezugswerte.** Alt: Reh 0,056 und Rotwild 0,19 (Pfälzer Strecke / Thüringer Referenzdichte, 15 Stände/100 ha), Schwarzwild 0,148 (ein polnisches Treiben, 20 Stände/100 ha). Neu: Entnahmeanteil je Jagd aus den Pfälzer Messungen, Reh 0,078, Rotwild 0,23, Schwarzwild 0,20 bei 16 Ständen/100 ha (`bjs-pfalz-entnahme-je-jagd-*`, `bjs-pfalz-schuetzendichte`). Entfallen: `sa-gj-bezugsdichte`, `sa-gj-staende-bezug`; `sa-gj-bezug-bobek` ist nur noch Prüfpunkt.
+3. **Stöberjagd auf Rehwild.** Neu wählbar `jagdform: 'stoeberjagd'`: Hunde zählen für Rehwild als rund 27 Stände (20–41), höchstens bis zur Kastler Hundedichte (`sa-gj-reh-stoeberjagd`). Geeicht an Kastl bei geschätzter Dichte 16,5 (13–20) Rehe/100 ha; die Dichte ist nicht gemessen, deshalb gibt das Modul `erwartetSpanne` und einen Hinweis aus. Standard bleibt `drueckjagd` (ohne Hundewirkung auf Rehwild).
+4. **Prüffall Böblingen.** Alt: 140 ha, Vergleich mit `ja-bj-strecke-je-schuetze` (mischt Wildarten). Neu: 400, 1.000 und 1.700 ha, Vergleich mit `bjs-boeblingen-sauen-je-schuetze` (0,24).
+5. **Flächenbezug der Dichte.** Das Modul erwartet die Dichte je 100 ha Treibfläche (Wald). Der Spielkern übergibt `W.dichten(revier)` (je 100 ha Revier aus Wald und Offenflächen, gestartet mit der Referenzdichte je 100 ha Jagdfläche) und als Fläche die Waldfläche. Änderung beim Aufrufer nötig (KOPPLUNG.md, Gesellschaftsjagd 2).
+
+### 16.1 Gegenrechnung an den dokumentierten Jagden
+
+Erwartete Strecke je Jagd (bei Pfalz je 100 ha). Wo die Dichte nicht gemessen ist, steht die angenommene Dichte in der ersten Spalte; „nötige Dichte“ ist die Dichte, bei der das Modell die Messung trifft.
+
+| Jagd (Rechenannahmen) | Art | Messung | alt | neu | nötige Dichte alt / neu |
+|---|---|---|---|---|---|
+| Pfälzerwald, 100 ha, 16 Stände, 4,5 Hunde, D 4,5 (gemessen) | Reh | 0,2–0,5 | 0,26 | 0,35 | 6,0 / 4,5 |
+| Pfälzerwald, D 3,5 (gemessen) | Rot | 0,6–1,0 | 0,69 | 0,80 | 4,0 / 3,5 |
+| Pfälzerwald, D 5 (gemessen) | Sau | 1,0 (<0,5 bis >2) | 0,63 | 1,00 | 8,0 / 5,0 |
+| Kastl, 575 ha, 53,5 Schützen, 26 Hunde, 2,5 h, D 16,5 (geschätzt), Drückjagd | Reh | 32 (27–40) | 3,4 | 4,6 | 154 / 115 |
+| Kastl, wie oben, Stöberjagd | Reh | 32 (27–40) | 3,4 | 32,2 (26,6–40,9) | 154 / 16,4 |
+| Niederösterreich 2023, 318 ha, 25 Schützen, 8 Hunde, D ≥ 6,0 (Mindestbestand) | Reh | 1 | 0,64 | 0,86 | 9,4 / 7,0 |
+| Niederösterreich 2024, 374 ha, 26 Schützen, 10 Hunde, D ≥ 6,7 | Reh | 3 | 0,76 | 1,02 | 26 / 20 |
+| Böblingen, 400 ha, 21 Schützen, 7 Hunde, D 5 / 9,35 (nicht gemessen) | Sau | 5 | 0,38 / 1,30 | 1,80 / 3,37 | 27 / 14 |
+| Böblingen, 1.000 ha, D 5 / 9,35 | Sau | 5 | 0,00 / 0,04 | 2,22 / 4,15 | 28 / 11 |
+| Böblingen, 1.700 ha, D 5 / 9,35 | Sau | 5 | 0,00 / 0,00 | 2,49 / 4,65 | 32 / 10 |
+| Schönbuch, 369 Schützen, 92 Hunde, Fläche nicht genannt, angenommen 1.845–3.690 ha (20–10 Stände/100 ha), D 5 | Sau | 103 | 11,5–14,2 | 21,2–25,7 | 33–38 / 20–24 |
+| Schönbuch, wie oben, D 4,5 | Reh | 70 | 5,8–6,7 | 7,7–9,0 | 47–54 / 35–41 |
+| Polen, ein Treiben 87,5 ha, 17,5 Schützen, 4 Hunde, 3 h, D 9,35 | Sau | 1,21 (0,55–1,87) | 1,21 | 1,86 | 9,3 / 6,1 |
+| Polen, Treiben 75 ha, 15 Schützen, D 6,5 / 100 ha, 20 Schützen, D 12,2 | Sau | 0,55 / 1,87 | 0,76 / 1,77 | 1,13 / 2,73 | – |
+| Polen, Treiben 87,5 ha, 1,5 h statt 3 h | Sau | 1,21 | 0,92 | 1,42 | – |
+| Apennin, 165 ha, 23 Jäger, 8 Hunde, 3 h 40 min, D unbekannt (5 angenommen) | Sau | 2,74 | 1,01 | 1,62 | 13,8 / 8,4 |
+| Berlin 2017, 500 ha, 57 Stände, Hunde unbekannt (0), D unbekannt (4,5 angenommen) | Reh | 38 | 1,01 | 1,35 | 169 / 127 |
+| Berlin 2017 als Stöberjagd mit 23 Hunden (angenommen) | Reh | 38 | 1,01 | 8,1 (6,7–10,2) | 169 / 21 |
+| Berlin 2017, Hunde 0, D 5 angenommen | Sau | 26 | 1,01 | 3,26 | 57 / 40 |
+| Thüringer Beispiel (500 ha, 75 Stände, 22 Hunde, Referenzdichten) | alle | Oberhof 14,9 (Fläche unbekannt) | 6,2 | 7,8 | – |
+
+### 16.2 Kleine Eigenjagden (Erwartungswerte je Jagd, 3 h)
+
+Bei den Thüringer Referenzdichten (Reh 6,28, Rot 4,23, Sau 0,84 je 100 ha Jagdfläche):
+
+| Fläche | Schützen | Hunde | Reh alt | Reh neu Drückjagd | Reh neu Stöberjagd (Spanne) | Rot alt / neu | Sau alt / neu |
+|---|---|---|---|---|---|---|---|
+| 75 ha | 8 | 2 | 0,20 | 0,27 | 1,23 (1,02–1,57) | 0,47 / 0,55 | 0,00 / 0,09 |
+| 75 ha | 8 | 4 | 0,20 | 0,27 | 1,69 (1,40–2,13) | 0,47 / 0,55 | 0,10 / 0,11 |
+| 75 ha | 12 | 2 | 0,28 | 0,37 | 1,29 (1,08–1,62) | 0,63 / 0,73 | 0,00 / 0,12 |
+| 75 ha | 12 | 4 | 0,28 | 0,37 | 1,73 (1,45–2,16) | 0,63 / 0,73 | 0,12 / 0,13 |
+| 100 ha | 8 | 2 | 0,21 | 0,29 | 1,35 (1,11–1,73) | 0,50 / 0,59 | 0,00 / 0,10 |
+| 100 ha | 8 | 4 | 0,21 | 0,29 | 2,07 (1,70–2,63) | 0,50 / 0,59 | 0,03 / 0,11 |
+| 100 ha | 12 | 2 | 0,29 | 0,39 | 1,41 (1,18–1,79) | 0,68 / 0,79 | 0,00 / 0,13 |
+| 100 ha | 12 | 4 | 0,29 | 0,39 | 2,11 (1,75–2,67) | 0,68 / 0,79 | 0,05 / 0,14 |
+| 150 ha | 8 | 2 | 0,23 | 0,31 | 1,51 (1,24–1,96) | 0,56 / 0,65 | 0,00 / 0,11 |
+| 150 ha | 8 | 4 | 0,23 | 0,31 | 2,36 (1,92–3,06) | 0,56 / 0,65 | 0,00 / 0,13 |
+| 150 ha | 12 | 2 | 0,32 | 0,43 | 1,58 (1,31–2,02) | 0,76 / 0,88 | 0,00 / 0,14 |
+| 150 ha | 12 | 4 | 0,32 | 0,43 | 2,41 (1,99–3,10) | 0,76 / 0,88 | 0,00 / 0,16 |
+
+Bei Walddichten zur Veranschaulichung (Reh 11,3 = 6,28 · 6,04 / 3,35 nach `jagd-streckendichte-rehwild-th-landesforst` / `wi-streckendichte-rehwild-th-gesamt-2022`; Sau 5 wie im Pfälzerwald) bringt die Drückjagd auf 100 ha mit 12 Schützen und 2–4 Hunden neu 0,71 Rehe und 0,76–0,84 Sauen (alt 0,53 Rehe, 0,35–0,47 Sauen).
+
+### 16.3 Weiterhin abweichend
+
+- **Polnisches Treiben:** neu 1,5-fach über der Mitte, am oberen Ende 2,73 gegen 1,87. Ursache: Der Bezug gilt jetzt je deutscher Jagd von 3 h; die Dauer eines polnischen Treibens ist unbekannt (bei 1,5 h 1,42). Bekannte Abweichung im Test.
+- **Böblingen:** bei Pfälzer Dichte 0,09–0,12 Sauen je Schütze gegen 0,24; erst bei 10–14 Sauen je 100 ha getroffen. Die Böblinger Dichte ist nicht gemessen; bei der Mitte der polnischen Dichten liegt das Modell bei 0,16–0,22. Stunden je Sau 32–44 gegen 8–20 h, weil die 35 h Vorbereitung voll und Treiber mitgerechnet werden.
+- **Kastl als Drückjagd** bleibt rund siebenfach zu niedrig; das ist gewollt, die Stöberjagd ist eine eigene Jagdform. Ihre Eichung hängt an einer geschätzten Dichte; bei gemessener Dichte ist `sa-gj-reh-stoeberjagd` neu zu eichen.
+- **Berlin und Schönbuch** liegen weiterhin um ein Mehrfaches darüber, auch als Stöberjagd (Berlin) bzw. bei Pfälzer Dichten. Fläche (Schönbuch), Hundezahl und Dichte (beide) sind unbekannt; nötig wären 20–40 Stück je 100 ha.
+- **Apennin** nicht entscheidbar (Dichte unbekannt; nötig 8,4 Sauen je 100 ha).
+- **Kleine Flächen in der Stöberjagd:** Mit 2–4 Hunden auf 75–150 ha rechnet das Modell die Kastler Wirkung fast voll (1,2–2,4 Rehe bei Referenzdichte). Kastl umfasste 550–600 ha; dass auf kleinen Flächen mehr Wild das Treiben verlässt, ist belegt (Rotwild 80 %, `bjs-sn-rot-verlassen-jagdgebiet`), aber nicht für Rehe und nicht als Abschlag beziffert. Das Modul gibt einen Hinweis und rechnet keinen Abschlag; die Werte sind eher zu hoch.
+- **Dichtebezug beim Aufrufer:** Solange der Spielkern die Dichte je 100 ha Jagdfläche übergibt, ist die Strecke eines Waldreviers um den Faktor Walddichte/Jagdflächendichte zu niedrig (Reh rund 1,8, Sau unbekannt).
+
+### 16.4 Prüfläufe
+
+- `node --test simulation/wild/test/*.js`: 225 Prüfungen, 225 bestanden (vorher 219).
+- Spielkern mit diesem Modulstand (`VA_SIMULATION`): 46 Prüfungen, 46 bestanden.

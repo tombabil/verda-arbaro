@@ -212,20 +212,107 @@ test('Gesellschaftsjagd: gleicher Startwert, gleiche Strecke; Mittel der Ziehung
   zwischen(summe / n, [ohne.summe.erwartet * 0.9, ohne.summe.erwartet * 1.1], 'Mittel der Ziehungen');
 });
 
-test('Gesellschaftsjagd: Bezugsjagden werden getroffen (polnische Treiben, Pfälzer Strecke je 100 ha)', () => {
-  const B = eintrag('sa-gj-bezug-bobek').wert;
-  const flaeche = (B.flaeche_ha[0] + B.flaeche_ha[1]) / 2;
-  const schuetzen = (B.schuetzen[0] + B.schuetzen[1]) / 2;
-  const hunde = mitte('jv-drueckjagd-hunde-je-100ha-oesterreich') * flaeche / 100;
-  const sau = (d) => W.gesellschaftsjagdStrecke({ flaeche_ha: flaeche, dichte: { schwarz: d }, schuetzen, hunde, arten: ['schwarz'] }).arten.schwarz.erwartet;
-  nah(sau((B.dichte_je_km2[0] + B.dichte_je_km2[1]) / 2), mitte('ja-aufwand-sauen-je-treiben-polen'), 1e-9);
-  for (const d of B.dichte_je_km2) zwischen(sau(d), sp('ja-aufwand-sauen-je-treiben-polen'), `Sauen je Treiben bei ${d}/km²`);
-  // Reh und Rotwild: Strecke je 100 ha bei Referenzdichte, Richtwert-Standdichte und Bezugsdauer
-  const s = mitte('jv-drueckjagd-staende-je-100ha-richtwert');
-  for (const art of ['reh', 'rot']) {
-    const r = W.gesellschaftsjagdStrecke({ flaeche_ha: 100, dichte: { [art]: P.arten[art].referenzdichte }, schuetzen: s, arten: [art] });
-    zwischen(r.arten[art].erwartet, sp(`jv-drueckjagd-strecke-100ha-${art}-rlp`), `${art} je 100 ha`);
+test('Gesellschaftsjagd: Pfälzer Bezugsjagden mit gemessener Dichte werden getroffen (Eichpunkt)', () => {
+  // 100 ha, Pfälzer Schützendichte, Richtwert-Hunde, Bezugsdauer, gemessene Dichten je 100 ha Wald
+  const s = k('bjs-pfalz-schuetzendichte');
+  const hunde = mitte('jv-drueckjagd-hunde-je-100ha-oesterreich');
+  const fall = { reh: [k('bjs-pfalz-dichte-reh-2011'), sp('jv-drueckjagd-strecke-100ha-reh-rlp')],
+    rot: [mitte('bjs-pfalz-dichte-rot'), sp('jv-drueckjagd-strecke-100ha-rot-rlp')],
+    schwarz: [k('bjs-pfalz-dichte-schwarz-2008'), sp('bjs-pfalz-entnahme-je-jagd-schwarz').map((x) => x * k('bjs-pfalz-dichte-schwarz-2008'))] };
+  for (const [art, [d, soll]] of Object.entries(fall)) {
+    const r = W.gesellschaftsjagdStrecke({ flaeche_ha: 100, dichte: { [art]: d }, schuetzen: s, hunde, arten: [art] }).arten[art];
+    zwischen(r.erwartet, soll, `${art} je 100 ha`);
+    nah(r.erwartet / d, k(`bjs-pfalz-entnahme-je-jagd-${art}`), art === 'schwarz' ? 0.01 : 1e-9);
   }
+  nah(W.gesellschaftsjagdBezug('schwarz').p, k('bjs-pfalz-entnahme-je-jagd-schwarz'));
+  assert.equal(W.gesellschaftsjagdBezug('dam'), null);
+});
+
+test('Gesellschaftsjagd: Hunde mindern die Strecke nie, über Fläche und Hundezahl', () => {
+  const sau = (A, hunde, s = 21) => W.gesellschaftsjagdStrecke({ flaeche_ha: A, dichte: { schwarz: 5 }, schuetzen: s, hunde, arten: ['schwarz'] }).arten.schwarz.erwartet;
+  const flaechen = [50, 100, 200, 400, 600, 1000, 1700, 3000];
+  for (const s of [8, 21, 60]) {
+    let vorherA = -Infinity;
+    for (const A of flaechen) {
+      // mehr Hunde → nie weniger; mit Hunden nie weniger als ohne
+      let vorherH = -Infinity;
+      for (const h of [0, 1, 2, 4, 7, 10, 20, 50, 200]) {
+        const x = sau(A, h, s);
+        assert.ok(x >= vorherH - 1e-12, `${A} ha, ${s} Schützen, ${h} Hunde: ${x} < ${vorherH}`);
+        assert.ok(x >= sau(A, 0, s) - 1e-12);
+        vorherH = x;
+      }
+      // mehr Fläche bei gleicher Hunde- und Schützenzahl → nie weniger (früher ab rund 600 ha null)
+      const x = sau(A, 7, s);
+      assert.ok(x > 0 && x >= vorherA - 1e-12, `${A} ha: ${x} < ${vorherA}`);
+      vorherA = x;
+    }
+  }
+  // Beispiel des Eintrags: 21 Schützen, 7 Hunde, 5 Sauen je 100 ha
+  assert.ok(sau(1000, 7) > sau(400, 7) && sau(400, 7) > sau(100, 7));
+  // Obergrenze der wirksamen Hundedichte: darüber kein Zuwachs
+  nah(sau(100, k('jv-hund-hunde-je-100ha-vogesen')), sau(100, 100));
+  // Rehwild in der Drückjagd: Hunde ohne Wirkung; Rotwild auch in der Stöberjagd ohne Wirkung
+  const reh = (o) => W.gesellschaftsjagdStrecke({ flaeche_ha: 200, dichte: { reh: 6, rot: 4 }, schuetzen: 24, ...o }).arten;
+  nah(reh({ hunde: 0 }).reh.erwartet, reh({ hunde: 40 }).reh.erwartet);
+  nah(reh({ hunde: 0, jagdform: 'stoeberjagd' }).rot.erwartet, reh({ hunde: 40, jagdform: 'stoeberjagd' }).rot.erwartet);
+});
+
+test('Gesellschaftsjagd: Stöberjagd auf Rehwild an Kastl geschätzt, mit Spanne; nie weniger als die Drückjagd', () => {
+  const K = eintrag('sa-gj-reh-stoeberjagd').wert;
+  const m = (x) => (x[0] + x[1]) / 2;
+  const kastl = (d, jagdform = 'stoeberjagd') => W.gesellschaftsjagdStrecke({ flaeche_ha: m(K.flaeche_ha), dichte: { reh: d }, schuetzen: m(K.schuetzen),
+    hunde: m(K.hunde), dauer: K.dauer_h, arten: ['reh'], jagdform }).arten.reh;
+  const je100 = (x) => x / (m(K.flaeche_ha) / 100);
+  // Mitte der geschätzten Dichte: Kastler Strecke je 100 ha genau (Eichpunkt), Spanne aus den Dichteenden
+  const r = kastl(m(K.dichte_je_100ha));
+  nah(je100(r.erwartet), k('bjs-kastl-rehe-je-100ha'), 1e-9);
+  assert.ok(r.erwartetSpanne[0] < r.erwartet && r.erwartet < r.erwartetSpanne[1]);
+  zwischen(r.erwartet, sp('bjs-kastl-rehe-je-jagd'), 'Rehe je Jagd Kastl');
+  // an den Enden der Dichtespanne trifft das passende Ende der Spanne die Kastler Strecke
+  nah(je100(kastl(K.dichte_je_100ha[0]).erwartetSpanne[1]), k('bjs-kastl-rehe-je-100ha'), 1e-9);
+  nah(je100(kastl(K.dichte_je_100ha[1]).erwartetSpanne[0]), k('bjs-kastl-rehe-je-100ha'), 1e-9);
+  // als Drückjagd gerechnet: rund zehnfach zu wenig (Befund des Eintrags, bleibt für diese Jagdform)
+  bekannteAbweichung(kastl(m(K.dichte_je_100ha), 'drueckjagd').erwartet, sp('bjs-kastl-rehe-je-jagd'), [3, 6], 'Kastl als Drückjagd');
+  // Stöberjagd nie unter der Drückjagd, mehr Hunde nie weniger, über der Kastler Hundedichte kein Zuwachs
+  const st = (A, h) => W.gesellschaftsjagdStrecke({ flaeche_ha: A, dichte: { reh: 6 }, schuetzen: 12, hunde: h, jagdform: 'stoeberjagd' }).arten.reh.erwartet;
+  const dr = (A, h) => W.gesellschaftsjagdStrecke({ flaeche_ha: A, dichte: { reh: 6 }, schuetzen: 12, hunde: h }).arten.reh.erwartet;
+  for (const A of [50, 75, 100, 150, 300, 600]) {
+    let vorher = -Infinity;
+    for (const h of [0, 1, 2, 4, 8, 20]) {
+      const x = st(A, h);
+      assert.ok(x >= vorher - 1e-12 && x >= dr(A, h) - 1e-12, `${A} ha, ${h} Hunde`);
+      vorher = x;
+    }
+    nah(st(A, 0), dr(A, 0));
+  }
+  nah(st(100, 20), st(100, 50));
+  // Schätzung ist gekennzeichnet; unbekannte Jagdform wirft
+  const h = W.gesellschaftsjagdStrecke({ flaeche_ha: 100, dichte: { reh: 6 }, schuetzen: 12, hunde: 2, jagdform: 'stoeberjagd' });
+  assert.equal(h.jagdform, 'stoeberjagd');
+  assert.ok(h.hinweise.some((x) => x.includes('Kastl') && x.includes('Spanne')));
+  assert.ok(h.hinweise.some((x) => x.includes('kleineren Flächen')));
+  assert.ok(h.arten.reh.faktoren.find((x) => x.name === 'hunde').kennungen.includes('sa-gj-reh-stoeberjagd'));
+  assert.equal(W.gesellschaftsjagdStrecke({ flaeche_ha: 100, dichte: { reh: 6 }, schuetzen: 12 }).arten.reh.erwartetSpanne, undefined);
+  assert.throws(() => W.gesellschaftsjagdStrecke({ flaeche_ha: 100, dichte: { reh: 6 }, schuetzen: 12, jagdform: 'kesseltreiben' }));
+  assert.throws(() => W.gesellschaftsjagdStrecke({ flaeche_ha: 100, dichte: { reh: 6 }, schuetzen: 12, hunde: -1 }));
+});
+
+test('Gesellschaftsjagd: Prüfpunkte Niederösterreich und polnisches Treiben', () => {
+  // Niederösterreich: Standschnaller-Jagd = Drückjagd; beim Mindestbestand darf das Modell nicht über der Strecke liegen
+  for (const [A, s, h, d, ist] of [[318, 25, 8, 6.0, 1], [374, 26, 10, 6.7, 3]]) {
+    const x = W.gesellschaftsjagdStrecke({ flaeche_ha: A, dichte: { reh: d }, schuetzen: s, hunde: h, arten: ['reh'] }).arten.reh.erwartet;
+    zwischen(x, [ist / 4, ist], `Niederösterreich ${A} ha`);
+  }
+  // Polen: Bezug je Jagd (3 h), Bobeks Treiben ist ein einzelnes Treiben; Mitte im Bereich, Ende darüber
+  const B = W.JAGDARTEN_PARAMETER.gesellschaftsjagd.pruefTreibenPolen;
+  const hunde = mitte('jv-drueckjagd-hunde-je-100ha-oesterreich') * B.flaeche / 100;
+  const sau = (o) => W.gesellschaftsjagdStrecke({ flaeche_ha: B.flaeche, dichte: { schwarz: B.dichte }, schuetzen: B.schuetzen, hunde, arten: ['schwarz'], ...o }).arten.schwarz.erwartet;
+  zwischen(sau({}), sp('ja-aufwand-sauen-je-treiben-polen'), 'Sauen je Treiben, Mitte');
+  const bb = eintrag('sa-gj-bezug-bobek').wert;
+  bekannteAbweichung(W.gesellschaftsjagdStrecke({ flaeche_ha: bb.flaeche_ha[1], dichte: { schwarz: bb.dichte_je_km2[1] }, schuetzen: bb.schuetzen[1],
+    hunde, arten: ['schwarz'] }).arten.schwarz.erwartet, sp('ja-aufwand-sauen-je-treiben-polen'), [2, 3.5], 'Sauen je Treiben, oberes Ende');
+  assert.ok(sau({ dauer: 1.5 }) < sau({}));
 });
 
 test('Gesellschaftsjagd: Streckenverlauf, Jungtieranteil und Aufwand aus den Kennzahlen', () => {
@@ -251,22 +338,26 @@ test('Gesellschaftsjagd: Streckenverlauf, Jungtieranteil und Aufwand aus den Ken
   assert.ok(W.aktAnsitzErfolg({ ...e, jagddruck: r.stoerung.jagddruck }).pErlegung < W.aktAnsitzErfolg(e).pErlegung);
 });
 
-test('Gesellschaftsjagd: Plausibilität gegen Thüringer und Böblinger Werte (bekannte Abweichungen)', () => {
+test('Gesellschaftsjagd: Plausibilität gegen Thüringer und Böblinger Werte', () => {
   // Typische Thüringer Jagd: 500 ha, Richtwert-Standdichte, Referenzdichten; Oberhof 14,9 Stück je Jagd
   // (Fläche dort unbekannt) → Toleranz Faktor 3
   const s = mitte('jv-drueckjagd-staende-je-100ha-richtwert') * 5;
   const th = W.gesellschaftsjagdStrecke({ flaeche_ha: 500, dichte: DICHTE, schuetzen: s, hunde: 22, treiber: 10 });
   const oberhof = k('jagd-drueckjagd-strecke-oberhof');
   zwischen(th.summe.erwartet, [oberhof / 3, oberhof * 3], 'Strecke je Jagd gegen Oberhof');
-  // Böblinger Jagd (21 Schützen, 9 Treiber, 7 Hunde; Fläche unbekannt, hier 140 ha = Richtwert-Standdichte)
-  // bei mittlerer Dichte der polnischen Treiben: Strecke je Schütze unter dem Schätzwert 0,1–0,5
-  const B = eintrag('sa-gj-bezug-bobek').wert;
-  const sau = W.gesellschaftsjagdStrecke({ flaeche_ha: 140, dichte: { schwarz: (B.dichte_je_km2[0] + B.dichte_je_km2[1]) / 2 },
-    schuetzen: k('jv-drueckjagd-schuetzen-je-jagd-boeblingen'), treiber: 9, hunde: 7, arten: ['schwarz'] });
-  bekannteAbweichung(sau.summe.erwartet / k('jv-drueckjagd-schuetzen-je-jagd-boeblingen'), sp('ja-bj-strecke-je-schuetze'), [0.05, 0.1],
-    'Sauen je Schütze (Böblingen)');
-  bekannteAbweichung(sau.stundenJeStueck, [k('jv-drueckjagd-stunden-je-sau-bw-befragung'), k('jv-drueckjagd-stunden-je-sau-boeblingen')], [60, 120],
-    'Stunden je Sau (Böblingen)');
+  // Böblinger Jagden: 400–1.700 ha, 21 Schützen, 9 Treiber, 7 Hunde, 5 Sauen (bjs-boeblingen-sauen-je-schuetze);
+  // Dichte nicht gemessen. Bei der Mitte der polnischen Dichten Faktor 2 um den Messwert, bei Pfälzer Dichte darunter.
+  const n = k('jv-drueckjagd-schuetzen-je-jagd-boeblingen');
+  const soll = k('bjs-boeblingen-sauen-je-schuetze');
+  const B = W.JAGDARTEN_PARAMETER.gesellschaftsjagd.pruefTreibenPolen;
+  const boe = (A, d) => W.gesellschaftsjagdStrecke({ flaeche_ha: A, dichte: { schwarz: d }, schuetzen: n, treiber: 9, hunde: 7, arten: ['schwarz'] });
+  for (const A of [400, 1000, 1700]) {
+    zwischen(boe(A, B.dichte).summe.erwartet / n, [soll / 2, soll * 2], `Sauen je Schütze bei ${A} ha`);
+    bekannteAbweichung(boe(A, k('bjs-pfalz-dichte-schwarz-2008')).summe.erwartet / n, [soll / 2, soll * 2], [0.07, 0.12], `Sauen je Schütze bei ${A} ha, Pfälzer Dichte`);
+  }
+  // Stunden je Sau (Vorbereitung 35 h voll eingerechnet): über den Böblinger Werten
+  bekannteAbweichung(boe(1000, B.dichte).stundenJeStueck, [k('jv-drueckjagd-stunden-je-sau-bw-befragung'), k('jv-drueckjagd-stunden-je-sau-boeblingen')], [21, 60],
+    'Stunden je Sau (Böblingen, 1.000 ha)');
 });
 
 // --- Niederwild-Treibjagd ----------------------------------------------------------------------------
