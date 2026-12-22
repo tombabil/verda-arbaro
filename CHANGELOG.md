@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Wirtschaftsmodul: Beitrag zur landwirtschaftlichen Berufsgenossenschaft über 5 ha nach der Satzungsformel (vorher zu hoch); Personalkosten großer Betriebe als Auskunft.
 - Kern: Licht am Boden sinkt unter dichtem Laubholz weiter mit der Grundfläche (Kalibrierstand 6); Einwuchs unter dichter Buche nimmt ab. Belege zu Buchen-Naturwaldreservaten und zur Wiederbewaldung von Sturmwurfflächen.
 - Wildmodul: Streckenrechnung der Gesellschaftsjagd neu (Hunde mindern die Strecke nie, Bezugswerte mit gemessener Dichte, wählbare Stöberjagd auf Rehwild als gekennzeichnete Schätzung).
 - Wissen: Messreihen zur Strecke von Bewegungsjagden (Pfälzerwald, Kastl, Niederösterreich, Apennin, Sachsen) mit 37 Kennzahlen; Strecke je Schütze nach Wildarten getrennt berichtigt.

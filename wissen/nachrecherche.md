@@ -1132,3 +1132,9 @@ Ein Eintrag mit Kennwerten je Art und einem Vorschlag für ein Bewegungsmodell, 
 - Die Rechnung erwartet die Frühjahrsdichte je 100 ha Treibfläche (Wald); die Referenzdichten gelten je 100 ha Jagdfläche einschließlich Feld. Aufrufer müssen umrechnen.
 - Bekannte Abweichungen: einzelnes Treiben in Polen (Modell höher), Jagden mit unbekannter Dichte (Berlin, Schönbuch) weiter deutlich zu niedrig; Stöberjagd auf Flächen unter 550 ha eher zu hoch, weil ein Abschlag für abwanderndes Wild nicht beziffert ist.
 - Offen im Wirtschaftsmodul: Beitrag zur landwirtschaftlichen Berufsgenossenschaft über 5 ha nach der Satzungsformel rechnen; Grundsteuer auch für Offenland.
+
+## Nach der Berichtigung der Fixkosten im Wirtschaftsmodul (23.12.2026)
+
+- Offen: Beitrag zur Berufsgenossenschaft über 100 ha (betriebsindividueller Nutzungssatz; Formel liegt nicht vor, das Modul setzt die belegte Formel als Annahme fort); Behandlung stillgelegter Flächen im Beitrag.
+- Offen: Grundsteuer für Grünland, Geringst- und Unland und Wasserflächen im Revier (Bewertungsfaktoren fehlen).
+- Offen: Jahresarbeitsstunden je Vollarbeitskraft und Kopfzahlen für große Betriebe; Sachkosten der Verwaltung (Büro, Fahrzeuge).
