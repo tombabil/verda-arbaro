@@ -68,7 +68,7 @@ Dieser Eintrag bündelt die Frage, ob und wann die Jagd auf Fuchs, Marder, Raben
 
 | Art | Dichte | Zuwachs, Sterblichkeit | Strecke Thüringen (Reihe) | Jagdmethoden, Aufwand | Verwertung | Krankheiten | Wichtigste Lücke |
 |---|---|---|---|---|---|---|---|
-| Fuchs | belegt: 0,71 Gehecke/100 ha (TH 2019); Schätzung ≈ 1,8 Altfüchse/100 ha | belegt: λmax 1,56, Kompensation (Frankreich); Welpen 4–5 nur sekundär | belegt 2014/15–2024/25 | teilweise: Fangjagd 10 % der Strecke, Fänge je Falle; Ansitz-, Bau-, Lockjagdaufwand offen | belegt: Balg praktisch 0 € | Tollwutfrei seit 2008; Bandwurm TH bis 2009 und Positivzahlen bis 2022; Räude, Staupe nur außerhalb TH | Überlebensraten, Thüringer Bandwurmprävalenz |
+| Fuchs | belegt: 0,71 Gehecke/100 ha (TH 2019); Schätzung ≈ 1,8 Altfüchse/100 ha | belegt: λmax 1,56, Kompensation (Frankreich); Welpen 4–5 nur sekundär | belegt 2014/15–2024/25 | teilweise: Fangjagd 10 % der Strecke, Fänge je Falle; Ansitz-, Bau-, Lockjagdaufwand offen (Baujagdanteil an der Strecke NRW 1,4–5 %, siehe `../verfahren/baujagd.md`) | belegt: Balg praktisch 0 € | Tollwutfrei seit 2008; Bandwurm TH bis 2009 und Positivzahlen bis 2022; Räude, Staupe nur außerhalb TH | Überlebensraten, Thüringer Bandwurmprävalenz |
 | Dachs | belegt: 0,42 Gehecke/100 ha (TH) | Würfe 2–5; Fall- und Unfallwild 28 % (Bund) | belegt | Fangjagd 10 % (Bund) | Trichinen 11 €/Probe (2022) | Staupe nur vermutet | Sterblichkeit |
 | Steinmarder | offen | Würfe 2–4 | belegt 2019/20–2023/24 | – | Balg 0 € | – | Dichte |
 | Baummarder | offen | Würfe 2–4 | keine Jagdzeit | – | – | – | Dichte |

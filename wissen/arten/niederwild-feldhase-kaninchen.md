@@ -87,7 +87,7 @@ Kennzahlen in `../zahlen/wildarten-thueringen.json` (Kennungen `wa-feldhase-…`
 - **Feldhasenstrecke Bund 2023/24:** 256.280 [djv-2026-jahresstrecken-niederwild-federwild] gegen 256.301 [djv-2025-wild-bericht-2023, S. 10]; Kaninchen 65.315 gegen 65.370 [ebd., S. 14]. Wohl Nachmeldungen; nicht aufgeklärt.
 - **Kaninchen 2021/22:** in derselben DJV-Grafik 70.975 (Tabelle) und 71.428 (Kurve) [djv-2026-jahresstrecken-niederwild-federwild].
 - **Ursache Kaninchenschwund:** Der WILD-Bericht nennt fehlende halboffene, wenig genutzte Landschaften [djv-2025-wild-bericht-2023, S. 14]. Für Spanien ist belegt, dass die erste RHD-Welle die Kaninchenstrecke um rund 53 % senkte (regional 33–74 %) [santoro-2023-rhd-wildkaninchen-spanien, Zusammenfassung, Diskussion]. Die neue Virusvariante RHDV2 wurde in Deutschland 2013 nachgewiesen; RHDV und RHDV2 liefen hier länger nebeneinander als in Frankreich und Spanien [asin-2024-rhdv2-uebersicht, Verbreitung]. Ihr Anteil am deutschen und Thüringer Langzeitrückgang ist nicht belegt.
-- **Bejagung des Feldhasen:** In vielen Revieren wird freiwillig verzichtet [djv-2025-wild-bericht-2023, S. 9]; die verkürzte Thüringer Jagdzeit folgt diesem Bild. Ob Bejagung bei 6–9 Hasen je 100 ha nachhaltig ist, wird hier nicht bewertet.
+- **Bejagung des Feldhasen:** In vielen Revieren wird freiwillig verzichtet [djv-2025-wild-bericht-2023, S. 9]; die verkürzte Thüringer Jagdzeit folgt diesem Bild. Ob Bejagung bei 6–9 Hasen je 100 ha nachhaltig ist, wird hier nicht bewertet. Verbands-, Behörden- und Modellschwellen dazu stehen in `../verfahren/treibjagd-niederwild.md` (Ergänzung 22.12.2026).
 
 ### Krankheiten
 

@@ -36,3 +36,6 @@ Nur die genannten Vorschriften wurden gelesen, nicht das ganze Gesetz. Verbindli
 Prüfvermerk 18.12.2026: Art. 8 Abs. 1 und 2 über nu:legal nachgelesen (81,755 ha, Hochgebirge 300 ha; Teilung nur in Teile ab 250 ha bzw. 500 ha).
 
 Prüfvermerk 19.12.2026 (unabhängige Prüfung Block recht-laender-sued): Art. 1, 8, 10, 14, 15, 32 und 32a am amtlichen Portal gesetze-bayern.de (Text gilt ab 01.04.2026) nachgelesen und bestätigt; Einfügung von Art. 32a im GVBl. 2026 S. 113 nachgelesen.
+
+
+Prüfvermerk 22.12.2026 (Themenblock Baujagd und Lockjagd): Art. 29 über nu:legal gelesen (Stand 01.04.2026). Abs. 2 Nr. 1 c verbietet akustisch-elektronische Geräte beim Fang oder Erlegen, nimmt aber Haarraubwild (soweit nicht in Anhang IV oder V der FFH-Richtlinie) und invasive Arten aus; Nr. 1 i erlaubt Pistolen und Revolver bei Bau- und Fallenjagd ab 200 J; Nr. 10 verbietet gesundheitsgefährdende Lockmittel; Nr. 11 geblendete oder verstümmelte Vögel als Lockvögel. Eine besondere Regel zur Baujagd enthält Art. 29 nicht.

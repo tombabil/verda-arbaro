@@ -1,0 +1,413 @@
+[
+  {
+    "id": "go-gesellschaftsjagd-min-teilnehmer",
+    "groesse": "Mindestzahl Jagdausübender, ab der eine Gesellschaftsjagd vorliegt (mehr als vier)",
+    "wert": 5,
+    "einheit": "Personen",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "thjg-2025",
+    "fundstelle": "§ 30 Abs. 1",
+    "status": "belegt"
+  },
+  {
+    "id": "go-schiessnachweis-max-alter",
+    "groesse": "Höchstalter des Schießnachweises für Teilnehmer mit Langwaffe an Gesellschaftsjagden mit gezielt bewegtem Wild",
+    "wert": 1,
+    "einheit": "Jahre",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "thjg-2025",
+    "fundstelle": "§ 29 Abs. 2",
+    "status": "belegt"
+  },
+  {
+    "id": "go-ueberjagen-anzeige-vorlauf",
+    "groesse": "Mindestvorlauf der Anzeige an den Nachbarn, damit überjagende Hunde zu dulden sind",
+    "wert": 7,
+    "einheit": "Tage",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "thjg-2025",
+    "fundstelle": "§ 39 Abs. 3",
+    "status": "belegt",
+    "anmerkung": "maßgeblich ist der Eingang beim Nachbarn"
+  },
+  {
+    "id": "go-ueberjagen-max-jagden-jahr",
+    "groesse": "Höchstzahl der Jagden je Jagdjahr mit Duldungspflicht für überjagende Hunde ohne andere Vereinbarung",
+    "wert": 2,
+    "einheit": "Jagden je Jagdjahr",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "thjg-2025",
+    "fundstelle": "§ 39 Abs. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "go-bussgeld-max-thjg",
+    "groesse": "Höchstbetrag der Geldbuße u. a. bei Verstoß gegen ein Betretungsverbot nach § 21 Abs. 4, fehlender Überjagensanzeige oder fehlenden brauchbaren Hunden",
+    "wert": 5000,
+    "einheit": "EUR",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "thjg-2025",
+    "fundstelle": "§ 56 Abs. 1 Nr. 2, 6",
+    "status": "belegt",
+    "anmerkung": "fehlender Schießnachweis nach § 29 Abs. 2 ist kein eigener Tatbestand"
+  },
+  {
+    "id": "go-jugendjagdschein-alter",
+    "groesse": "Altersspanne des Jugendjagdscheins (keine Teilnahme an Gesellschaftsjagden)",
+    "spanne": [
+      16,
+      17
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "bjagdg-2026",
+    "fundstelle": "§ 16 Abs. 1, 3",
+    "status": "belegt"
+  },
+  {
+    "id": "go-haftpflicht-personen-min",
+    "groesse": "Mindestdeckung der Jagdhaftpflicht für Personenschäden",
+    "wert": 500000,
+    "einheit": "EUR",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "bjagdg-2026",
+    "fundstelle": "§ 17 Abs. 1 Nr. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "go-haftpflicht-sach-min",
+    "groesse": "Mindestdeckung der Jagdhaftpflicht für Sachschäden",
+    "wert": 50000,
+    "einheit": "EUR",
+    "bezugsjahr": 2026,
+    "geltung": "Deutschland",
+    "quelle": "bjagdg-2026",
+    "fundstelle": "§ 17 Abs. 1 Nr. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "go-flaeche-revieruebergreifend-min",
+    "groesse": "Richtwert Mindestfläche einer revierübergreifenden Bewegungsjagd",
+    "wert": 2000,
+    "einheit": "ha",
+    "bezugsjahr": 2017,
+    "geltung": "Nordrhein-Westfalen",
+    "quelle": "markett-2017-revieruebergreifende-bewegungsjagden",
+    "fundstelle": "Nr. 1",
+    "status": "schaetzung",
+    "anmerkung": "Praxisempfehlung ohne Messung"
+  },
+  {
+    "id": "go-flaeche-je-stand",
+    "groesse": "Fläche je Schützenstand bei revierübergreifender Bewegungsjagd",
+    "spanne": [
+      10,
+      50
+    ],
+    "einheit": "ha",
+    "bezugsjahr": 2017,
+    "geltung": "Nordrhein-Westfalen",
+    "quelle": "markett-2017-revieruebergreifende-bewegungsjagden",
+    "fundstelle": "Nr. 4",
+    "status": "schaetzung",
+    "anmerkung": "entspricht 2–10 Ständen je 100 ha; Praxisfaustzahl"
+  },
+  {
+    "id": "go-bock-bodenhoehe",
+    "groesse": "Fußbodenhöhe eines Drückjagdbocks für steilen Schusswinkel",
+    "spanne": [
+      1.8,
+      2.0
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2017,
+    "geltung": "Nordrhein-Westfalen",
+    "quelle": "markett-2017-revieruebergreifende-bewegungsjagden",
+    "fundstelle": "Nr. 5",
+    "status": "schaetzung",
+    "anmerkung": "bei Schussentfernung höchstens 60–80 m"
+  },
+  {
+    "id": "go-bock-schussentfernung-max",
+    "groesse": "Empfohlene höchste Schussentfernung vom Drückjagdbock",
+    "spanne": [
+      60,
+      80
+    ],
+    "einheit": "m",
+    "bezugsjahr": 2017,
+    "geltung": "Nordrhein-Westfalen",
+    "quelle": "markett-2017-revieruebergreifende-bewegungsjagden",
+    "fundstelle": "Nr. 5",
+    "status": "schaetzung"
+  },
+  {
+    "id": "go-bock-kaufpreis",
+    "groesse": "Kaufpreis eines Drückjagdbocks",
+    "spanne": [
+      100,
+      150
+    ],
+    "einheit": "EUR je Stück",
+    "bezugsjahr": 2017,
+    "geltung": "Deutschland",
+    "quelle": "markett-2017-revieruebergreifende-bewegungsjagden",
+    "fundstelle": "Nr. 5",
+    "status": "schaetzung",
+    "anmerkung": "Selbstbau etwa die Hälfte; Praxisangabe"
+  },
+  {
+    "id": "go-anstellen-dauer",
+    "groesse": "Zeit, in der alle Schützen einer Anstellgruppe eingewiesen sein sollen",
+    "wert": 30,
+    "einheit": "min",
+    "bezugsjahr": 2017,
+    "geltung": "Nordrhein-Westfalen",
+    "quelle": "markett-2017-revieruebergreifende-bewegungsjagden",
+    "fundstelle": "Nr. 2",
+    "status": "schaetzung"
+  },
+  {
+    "id": "go-treibergruppe-groesse",
+    "groesse": "Größe einer Treibergruppe bei revierübergreifender Bewegungsjagd",
+    "spanne": [
+      3,
+      5
+    ],
+    "einheit": "Personen",
+    "bezugsjahr": 2017,
+    "geltung": "Nordrhein-Westfalen",
+    "quelle": "markett-2017-revieruebergreifende-bewegungsjagden",
+    "fundstelle": "Nr. 7",
+    "status": "schaetzung"
+  },
+  {
+    "id": "go-jagdzeit-max",
+    "groesse": "Empfohlene höchste Dauer der Jagdzeit",
+    "wert": 3,
+    "einheit": "h",
+    "bezugsjahr": 2017,
+    "geltung": "Nordrhein-Westfalen",
+    "quelle": "markett-2017-revieruebergreifende-bewegungsjagden",
+    "fundstelle": "Nr. 11",
+    "status": "schaetzung"
+  },
+  {
+    "id": "go-abstand-jagden-min",
+    "groesse": "Mindestabstand zweier Bewegungsjagden auf derselben Fläche",
+    "wert": 4,
+    "einheit": "Wochen",
+    "bezugsjahr": 2017,
+    "geltung": "Nordrhein-Westfalen",
+    "quelle": "markett-2017-revieruebergreifende-bewegungsjagden",
+    "fundstelle": "Nr. 3",
+    "status": "schaetzung"
+  },
+  {
+    "id": "go-haeufigkeit-je-flaeche",
+    "groesse": "Empfohlene Zahl der Drückjagden je Revierteil und Jahr",
+    "wert": 1,
+    "einheit": "Jagden je Jahr",
+    "bezugsjahr": 1998,
+    "geltung": "Deutschland",
+    "quelle": "djv-1998-position-drueckjagd-schalenwild",
+    "fundstelle": "Nr. III.13",
+    "status": "schaetzung",
+    "anmerkung": "Verbandsempfehlung, „in der Regel“"
+  },
+  {
+    "id": "go-freigabe-sau-gewicht",
+    "groesse": "Gewichtsgrenze der Freigabe für Schwarzwild (aufgebrochen) als Richtwert",
+    "wert": 50,
+    "einheit": "kg",
+    "bezugsjahr": 2017,
+    "geltung": "Nordrhein-Westfalen",
+    "quelle": "markett-2017-revieruebergreifende-bewegungsjagden",
+    "fundstelle": "Nr. 6",
+    "status": "schaetzung",
+    "anmerkung": "regional anzupassen"
+  },
+  {
+    "id": "go-abbruch-ungeklaerte-anschuesse",
+    "groesse": "Zahl ungeklärter Anschüsse, nach der ein Schütze die Jagd einstellen soll (Mustertext)",
+    "wert": 2,
+    "einheit": "Anschüsse",
+    "bezugsjahr": 2017,
+    "geltung": "Nordrhein-Westfalen",
+    "quelle": "markett-2017-revieruebergreifende-bewegungsjagden",
+    "fundstelle": "Checkliste Nr. 14",
+    "status": "schaetzung"
+  },
+  {
+    "id": "go-verkehr-schild-vorlauf",
+    "groesse": "Abstand der Warnbeschilderung (Zeichen 101, Zusatz Treibjagd) vor dem Jagdbereich",
+    "wert": 200,
+    "einheit": "m",
+    "bezugsjahr": 2025,
+    "geltung": "Landkreis Bodenseekreis (Baden-Württemberg)",
+    "quelle": "lra-bodenseekreis-2025-verkehrsanordnung-drueckjagden",
+    "fundstelle": "Nr. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "go-verkehr-schild-wiederholung",
+    "groesse": "Höchstabstand der Wiederholung der Beschilderung an Bundes- und Landesstraßen",
+    "wert": 1.5,
+    "einheit": "km",
+    "bezugsjahr": 2025,
+    "geltung": "Landkreis Bodenseekreis (Baden-Württemberg)",
+    "quelle": "lra-bodenseekreis-2025-verkehrsanordnung-drueckjagden",
+    "fundstelle": "Nr. 3",
+    "status": "belegt"
+  },
+  {
+    "id": "go-verkehr-strecke-max",
+    "groesse": "Höchstlänge der beschilderten Strecke je Straße",
+    "wert": 5,
+    "einheit": "km",
+    "bezugsjahr": 2025,
+    "geltung": "Landkreis Bodenseekreis (Baden-Württemberg)",
+    "quelle": "lra-bodenseekreis-2025-verkehrsanordnung-drueckjagden",
+    "fundstelle": "Nr. 4",
+    "status": "belegt"
+  },
+  {
+    "id": "go-verkehr-tempo-praxis",
+    "groesse": "Übliche Geschwindigkeitsbeschränkung an Straßen im Jagdgebiet",
+    "wert": 30,
+    "einheit": "km/h",
+    "bezugsjahr": 2017,
+    "geltung": "Nordrhein-Westfalen",
+    "quelle": "markett-2017-revieruebergreifende-bewegungsjagden",
+    "fundstelle": "Nr. 9",
+    "status": "schaetzung",
+    "anmerkung": "Praxisangabe; Vollsperrung nur in Ausnahmefällen"
+  },
+  {
+    "id": "go-transport-anhaenger-vmax",
+    "groesse": "Höchstgeschwindigkeit beim Personentransport auf land- oder forstwirtschaftlichen Anhängern",
+    "wert": 25,
+    "einheit": "km/h",
+    "bezugsjahr": 2022,
+    "geltung": "Deutschland",
+    "quelle": "svlfg-2022-b11-broschuere-jagd",
+    "fundstelle": "Abschn. 5",
+    "status": "belegt"
+  },
+  {
+    "id": "go-lf-strecke-forstbedienstete-anteil",
+    "groesse": "Anteil der Schalenwildstrecke im Thüringer Landeswald, erlegt durch Forstbedienstete",
+    "wert": 0.39,
+    "einheit": "Anteil",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringen (Landeswald)",
+    "quelle": "tlt-2014-drs-5-7552-jagd-landesforst",
+    "fundstelle": "Antw. 7",
+    "status": "belegt",
+    "anmerkung": "langjähriges Mittel, Auskunft 2014"
+  },
+  {
+    "id": "go-lf-strecke-gaeste-unentgeltlich-anteil",
+    "groesse": "Anteil der Schalenwildstrecke im Thüringer Landeswald, unentgeltlich erlegt durch Jagdgäste (v. a. Hundeführer, Schwarzwildjäger)",
+    "wert": 0.21,
+    "einheit": "Anteil",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringen (Landeswald)",
+    "quelle": "tlt-2014-drs-5-7552-jagd-landesforst",
+    "fundstelle": "Antw. 7",
+    "status": "belegt"
+  },
+  {
+    "id": "go-lf-strecke-entgeltlich-anteil",
+    "groesse": "Anteil der Schalenwildstrecke im Thüringer Landeswald, für den Jagdbetriebskosten erhoben wurden",
+    "wert": 0.4,
+    "einheit": "Anteil",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringen (Landeswald)",
+    "quelle": "tlt-2014-drs-5-7552-jagd-landesforst",
+    "fundstelle": "Antw. 5, 7",
+    "status": "belegt"
+  },
+  {
+    "id": "go-lf-jahresstrecke",
+    "groesse": "Jährliche Strecke in den Landesjagdbezirken Thüringens",
+    "wert": 13000,
+    "einheit": "Stück je Jahr",
+    "bezugsjahr": 2014,
+    "geltung": "Thüringen (Landeswald)",
+    "quelle": "tlt-2014-drs-5-7552-jagd-landesforst",
+    "fundstelle": "Antw. 5",
+    "status": "belegt",
+    "anmerkung": "Angabe „etwa“"
+  },
+  {
+    "id": "go-unfall-abpraller-anteil",
+    "groesse": "Anteil der Jagdunfälle durch abgeprallte Geschosse",
+    "wert": 0.136,
+    "einheit": "Anteil",
+    "bezugsjahr": 1992,
+    "geltung": "Deutschland",
+    "quelle": "eggersmann-2015-abpraller-jagdgeschosse",
+    "fundstelle": "S. 3, nach Wissmann 1993/94",
+    "status": "schaetzung",
+    "anmerkung": "nur sekundär; Unfälle 1961–1992"
+  },
+  {
+    "id": "go-unfall-schrot-anteil",
+    "groesse": "Anteil der Schussunfälle bei der Jagd durch Schrot (Rest Einzelgeschosse)",
+    "wert": 0.63,
+    "einheit": "Anteil",
+    "bezugsjahr": 1992,
+    "geltung": "Deutschland",
+    "quelle": "eggersmann-2015-abpraller-jagdgeschosse",
+    "fundstelle": "S. 2, nach Wissmann",
+    "status": "schaetzung",
+    "anmerkung": "nur sekundär; tödlich 16,6 % (Schrot) bzw. 43,2 % (Einzelgeschoss)"
+  },
+  {
+    "id": "go-abpraller-grenzwinkel-buechse-boden",
+    "groesse": "Grenzwinkel, bis zu dem Büchsengeschosse von ungefrorenem Ackerboden abprallten",
+    "spanne": [
+      3.5,
+      6
+    ],
+    "einheit": "Grad",
+    "bezugsjahr": 2015,
+    "geltung": "Versuch (München)",
+    "quelle": "eggersmann-2015-abpraller-jagdgeschosse",
+    "fundstelle": "Zusammenfassung S. 191",
+    "status": "belegt",
+    "anmerkung": "zwei Geschosstypen .30-06; gefrorener Boden 5–15°"
+  },
+  {
+    "id": "go-abpraller-grenzwinkel-flg",
+    "groesse": "Grenzwinkel für Abpraller des Flintenlaufgeschosses (ungefrorener Boden)",
+    "wert": 25,
+    "einheit": "Grad",
+    "bezugsjahr": 2015,
+    "geltung": "Versuch (München)",
+    "quelle": "eggersmann-2015-abpraller-jagdgeschosse",
+    "fundstelle": "Zusammenfassung S. 191",
+    "status": "belegt",
+    "anmerkung": "im gefrorenen Boden erst ab 35° stecken geblieben"
+  },
+  {
+    "id": "go-abpraller-restenergie-min",
+    "groesse": "Kleinste gemessene Restenergie abgeprallter Büchsengeschosse im Grenzwinkelbereich",
+    "wert": 277,
+    "einheit": "J",
+    "bezugsjahr": 2015,
+    "geltung": "Versuch (München)",
+    "quelle": "eggersmann-2015-abpraller-jagdgeschosse",
+    "fundstelle": "Zusammenfassung S. 192",
+    "status": "belegt",
+    "anmerkung": "ausreichend für schwerste Verletzungen"
+  }
+]

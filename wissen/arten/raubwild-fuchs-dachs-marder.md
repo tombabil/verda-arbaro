@@ -123,5 +123,5 @@ Kennzahlen in `../zahlen/wildarten-thueringen.json`, Kennungen `wa-fuchs-…`, `
 - Thüringer Strecken von Iltis und Hermelin (Jagdbericht des Ministeriums, gesperrt); Steinmarder ab 2019/20 jetzt belegt.
 - Rote-Liste-Kategorien von Iltis, Hermelin und Mauswiesel in Thüringen.
 - Überlebensraten von Fuchs und Dachs aus Primärquellen (Devenish-Nelson, Heydon & Reynolds auf der Wunschliste); Dichten von Mardern, Iltis und Hermelin in mitteleuropäischen Wäldern.
-- Aufwand je erlegtem Fuchs bei Ansitz, Luder-, Lock- und Baujagd (Stunden) und Anteile dieser Methoden an der Strecke: keine Quelle gefunden.
+- Aufwand je erlegtem Fuchs bei Ansitz, Luder-, Lock- und Baujagd (Stunden) und Anteile dieser Methoden an der Strecke: keine Quelle gefunden. Ergänzung 22.12.2026: Anteile der Baujagd aus NRW (1,4–5 %) und ein US-Wert zur Reizjagd stehen in `../verfahren/baujagd.md` und `../verfahren/lockjagd.md`; Stundenaufwand weiter offen.
 - Ob die Balgsammlung des Verbands wieder angelaufen ist, und zu welchen Preisen.

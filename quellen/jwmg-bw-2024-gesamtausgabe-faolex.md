@@ -28,3 +28,6 @@ Wortlaut der baden-württembergischen Regeln zu Wildruhegebieten und Fütterung 
 ## Grenzen
 
 Spiegel einer älteren Gesamtausgabe; verbindlich ist das Gesetzblatt. Lesart, keine Rechtsberatung.
+
+
+Prüfvermerk 22.12.2026 (Themenblock Baujagd und Lockjagd): In derselben Gesamtausgabe zusätzlich § 31 Abs. 1 (Fassung vom 30.06.2020, PDF-S. 28) und § 41 (PDF-S. 36) gelesen. § 31 Abs. 1 Nr. 17 verbietet die Baujagd mit Hund am Naturbau, außer zur Abwehr einer Gefahr für die öffentliche Sicherheit; Nr. 10 a Tonbandgeräte beim Fang oder Erlegen; Nr. 10 b lebende Lockvögel bei der Jagd auf Federwild; Nr. 18 gesundheits- oder seuchengefährdende Lockmittel. § 41 Abs. 2: allgemeine Schonzeit 16.2.–15.4. für alle Wildtiere (Ausnahmen Schwarzwild; Hundeausbildung bleibt zulässig); Abs. 3 Elterntierschutz. Ob diese Vorschriften seit 2021 geändert wurden, ist nicht geprüft.

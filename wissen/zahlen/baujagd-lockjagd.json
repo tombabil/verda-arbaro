@@ -1,0 +1,307 @@
+[
+ {
+  "id": "bl-bau-anteil-fuchsstrecke-nrw-2018",
+  "groesse": "Anteil der Baujagd an der Fuchsstrecke ohne Fallwild (einschließlich gesprengter, geschossener Füchse)",
+  "wert": 5,
+  "einheit": "%",
+  "bezugsjahr": 2019,
+  "geltung": "Nordrhein-Westfalen, Jagdjahr 2018/19",
+  "quelle": "fjw-2019-erlaeuterungen-jagdstrecke-nrw-2018-2019",
+  "fundstelle": "S. 4",
+  "status": "belegt",
+  "anmerkung": "88 % Abschuss, 7 % Fang; regional unterschiedlich"
+ },
+ {
+  "id": "bl-bau-anteil-fuchsstrecke-nrw-2021",
+  "groesse": "Anteil der Baujagd an der Fuchsstrecke ohne Fallwild",
+  "wert": 2.3,
+  "einheit": "%",
+  "bezugsjahr": 2022,
+  "geltung": "Nordrhein-Westfalen, Jagdjahr 2021/22",
+  "quelle": "fjw-2022-erlaeuterungen-jagdstrecke-nrw-2021-2022",
+  "fundstelle": "S. 4",
+  "status": "belegt",
+  "anmerkung": "Strecke 49.408 Füchse, davon 3.280 Fallwild"
+ },
+ {
+  "id": "bl-bau-anteil-fuchsstrecke-nrw-2023",
+  "groesse": "Anteil der Baujagd an der Fuchsstrecke ohne Fallwild",
+  "wert": 1.4,
+  "einheit": "%",
+  "bezugsjahr": 2024,
+  "geltung": "Nordrhein-Westfalen, Jagdjahr 2023/24",
+  "quelle": "fjw-2024-erlaeuterungen-jagdstrecke-nrw-2023-2024",
+  "fundstelle": "S. 4",
+  "status": "belegt",
+  "anmerkung": "Strecke 51.062 Füchse, davon 3.095 Fallwild; ab 2024/25 Fang- und Baujagd nur zusammen ausgewiesen"
+ },
+ {
+  "id": "bl-bau-anteil-fuchsstrecke-solothurn",
+  "groesse": "Anteil der Baujagd an den geschossenen Füchsen, Mittel 2005–2009",
+  "wert": 0.9,
+  "spanne": [
+   0.52,
+   1.34
+  ],
+  "einheit": "%",
+  "bezugsjahr": 2009,
+  "geltung": "Kanton Solothurn (Schweiz)",
+  "quelle": "bolliger-2010-baujagd-tierschutz-jagdrecht",
+  "fundstelle": "S. 8, Fn. 36",
+  "status": "belegt",
+  "anmerkung": "telefonische Behördenauskunft, im Gutachten zitiert; einziger Kanton mit Meldepflicht"
+ },
+ {
+  "id": "bl-bau-anteil-terrier-wales",
+  "groesse": "Anteil der Füchse, die außerhalb der Meutejagd mit Terriern ausgegraben wurden",
+  "wert": 10,
+  "einheit": "%",
+  "bezugsjahr": 2000,
+  "geltung": "Hochlagen von Wales (Vergleich: East Midlands 3 %, West-Norfolk 7 %)",
+  "quelle": "burns-2000-inquiry-hunting-with-dogs",
+  "fundstelle": "Abs. 5.8",
+  "status": "belegt",
+  "anmerkung": "eine Studie in drei Gebieten"
+ },
+ {
+  "id": "bl-bau-sprengquote-januar",
+  "groesse": "Anteil der Füchse, die im Januar vor dem Bauhund springen",
+  "wert": 80,
+  "einheit": "%",
+  "bezugsjahr": 2013,
+  "geltung": "Feldreviere Ostfriesland",
+  "quelle": "janssen-2013-baujagd-bodenjagd",
+  "fundstelle": "Folie 21",
+  "status": "schaetzung",
+  "anmerkung": "Praxisangabe ohne Messung; Februar etwa 60 %, aus gutem Kunstbau springen etwa 10 % nie"
+ },
+ {
+  "id": "bl-bau-sprengquote-februar",
+  "groesse": "Anteil der Füchse, die im Februar vor dem Bauhund springen",
+  "wert": 60,
+  "einheit": "%",
+  "bezugsjahr": 2013,
+  "geltung": "Feldreviere Ostfriesland",
+  "quelle": "janssen-2013-baujagd-bodenjagd",
+  "fundstelle": "Folie 21",
+  "status": "schaetzung",
+  "anmerkung": "Praxisangabe ohne Messung; Rückgang wegen der Fähen"
+ },
+ {
+  "id": "bl-kunstbau-befahren-je-kontrolle",
+  "groesse": "Anteil der Kunstbaue, in denen bei einer Kontrolle ein Fuchs steckt",
+  "spanne": [
+   5,
+   6.7
+  ],
+  "einheit": "%",
+  "bezugsjahr": 2013,
+  "geltung": "Feldreviere Ostfriesland",
+  "quelle": "janssen-2013-baujagd-bodenjagd",
+  "fundstelle": "Folie 44",
+  "status": "schaetzung",
+  "anmerkung": "umgerechnet aus „jeder 15. bis 20. Bau befahren“; im Wald schlechter angenommen (Folie 39)"
+ },
+ {
+  "id": "bl-kunstbau-zulauf-laenge",
+  "groesse": "Länge des Zulaufrohrs eines Kunstbaus",
+  "spanne": [
+   8,
+   12
+  ],
+  "einheit": "m",
+  "bezugsjahr": 2013,
+  "geltung": "Praxisempfehlung",
+  "quelle": "janssen-2013-baujagd-bodenjagd",
+  "fundstelle": "Folie 43",
+  "status": "schaetzung",
+  "anmerkung": "Rohr mindestens 20 cm lichte Weite; Deckel 10–30 cm unter der Oberfläche (Folie 38)"
+ },
+ {
+  "id": "bl-kunstbau-kosten-nds",
+  "groesse": "Kosten je Kunstbau- oder Kastenfalle mit Fangmelder",
+  "spanne": [
+   400,
+   600
+  ],
+  "einheit": "EUR",
+  "bezugsjahr": 2024,
+  "geltung": "Niedersachsen, Prädationsmanagement",
+  "quelle": "nlwkn-2024-baustein-v-praedationsmanagement",
+  "fundstelle": "S. 2",
+  "status": "schaetzung",
+  "anmerkung": "amtlicher Kostenansatz; ob bejagbarer Kunstbau oder Kunstbaufalle gemeint ist, bleibt offen"
+ },
+ {
+  "id": "bl-pruefung-kunstbau-laenge-th",
+  "groesse": "Länge des Prüfungskunstbaus im Fach Bauarbeit",
+  "wert": 15,
+  "einheit": "m",
+  "bezugsjahr": 2023,
+  "geltung": "Thüringen, Brauchbarkeitsprüfung",
+  "quelle": "ljv-th-2023-thuerjhvo-thuerjhpr",
+  "fundstelle": "ThürJHPR § 11",
+  "status": "belegt",
+  "anmerkung": "etwa 15 m, lichter Querschnitt etwa 18 cm breit und 20 cm hoch; Finden binnen 5 min, Verbellen mindestens 5 min"
+ },
+ {
+  "id": "bl-dachs-jagdzeit-ende-th",
+  "groesse": "Letzter Jagdtag auf den Dachs (damit Ende der Baujagd auf Dachs)",
+  "wert": 15,
+  "einheit": "Tag im Jahr",
+  "bezugsjahr": 2019,
+  "geltung": "Thüringen",
+  "quelle": "thuerjzvo-2019",
+  "fundstelle": "§ 2 Nr. 1 k",
+  "status": "belegt",
+  "anmerkung": "15. Januar; Jagdzeit 1.8.–15.1."
+ },
+ {
+  "id": "bl-schliefe-anlagen-nds",
+  "groesse": "Zahl der Schliefenanlagen",
+  "wert": 14,
+  "einheit": "Anlagen",
+  "bezugsjahr": 2020,
+  "geltung": "Niedersachsen",
+  "quelle": "nlt-2020-drs-18-7613-schliefenanlagen",
+  "fundstelle": "Antworten 5–6, S. 2–3",
+  "status": "belegt",
+  "anmerkung": "11 aktiv von Erdhundeverbänden betrieben; dort 25 Füchse aus Nachzucht (Antwort 24)"
+ },
+ {
+  "id": "bl-schliefe-durchgang-max-dauer-by",
+  "groesse": "Höchstdauer eines Durchgangs in der Schliefanlage",
+  "wert": 30,
+  "einheit": "min",
+  "bezugsjahr": 2024,
+  "geltung": "Bayern, Vollzugshilfe",
+  "quelle": "lgl-2024-tierschutzanforderungen-schliefanlage",
+  "fundstelle": "S. 9",
+  "status": "belegt",
+  "anmerkung": "davon höchstens 10 min nach dem Finden; je Fuchs höchstens 3 Hunde und 8 Durchgänge am Tag"
+ },
+ {
+  "id": "bl-schliefe-gehege-min-by",
+  "groesse": "Empfohlene Mindestgröße eines Fuchsgeheges für zwei Füchse",
+  "wert": 80,
+  "einheit": "m²",
+  "bezugsjahr": 2024,
+  "geltung": "Bayern, Vollzugshilfe",
+  "quelle": "lgl-2024-tierschutzanforderungen-schliefanlage",
+  "fundstelle": "S. 6–7",
+  "status": "belegt",
+  "anmerkung": "besser mindestens 300 m²; BMEL-Gutachten 2014: 40 m² je Paar"
+ },
+ {
+  "id": "bl-lock-reh-geissen-ohne-sommerovulation-2015",
+  "groesse": "Anteil der im Oktober/November erlegten Geißen ohne Sommer-Eisprung nach einem Hitzesommer",
+  "wert": 60,
+  "einheit": "%",
+  "bezugsjahr": 2015,
+  "geltung": "Westpolen (Raum Poznań)",
+  "quelle": "kamieniarz-2024-reh-spaetbrunft-polen",
+  "fundstelle": "Abschn. 3.3, Tab. 2",
+  "status": "belegt",
+  "anmerkung": "12 von 20 Geißen; im Folgejahr 0 von 31; Ursache Hitze nur vermutet"
+ },
+ {
+  "id": "bl-lock-rotwild-konzeption-60pct-datum",
+  "groesse": "Datum, bis zu dem 60 % der Rotwildkälber empfangen sind",
+  "wert": 252,
+  "einheit": "Tag im Jahr",
+  "bezugsjahr": 2022,
+  "geltung": "Ungarn",
+  "quelle": "csanyi-2022-rothirsch-brunft-aktivitaet",
+  "fundstelle": "Tab. 2",
+  "status": "belegt",
+  "anmerkung": "9. September; 20 % bis 31.8., 80 % bis 19.9."
+ },
+ {
+  "id": "bl-lock-hirsch-antwortroehren-anteil",
+  "groesse": "Anteil der Vorspielversuche, in denen der Platzhirsch zurückröhrt",
+  "wert": 94,
+  "einheit": "%",
+  "bezugsjahr": 2012,
+  "geltung": "Richmond Park (London), Brunft",
+  "quelle": "garcia-2013-rothirsch-playback-grundfrequenz",
+  "fundstelle": "Ergebnisse",
+  "status": "belegt",
+  "anmerkung": "30 von 32 Versuchen, 8 Platzhirsche, Lautsprecher 40–70 m"
+ },
+ {
+  "id": "bl-lock-hirsch-annaehern-anteil",
+  "groesse": "Anteil der Vorspielversuche, in denen der Platzhirsch auf den Lautsprecher zugeht",
+  "wert": 50,
+  "einheit": "%",
+  "bezugsjahr": 2012,
+  "geltung": "Richmond Park (London), Brunft",
+  "quelle": "garcia-2013-rothirsch-playback-grundfrequenz",
+  "fundstelle": "Ergebnisse",
+  "status": "belegt",
+  "anmerkung": "16 von 32; keine Gewöhnung über vier Vorführungen im Abstand von mindestens 2 h"
+ },
+ {
+  "id": "bl-lock-fuchs-rufstation-erscheinen",
+  "groesse": "Anteil der nächtlichen Rufstationen (15 min Hasen-Angstschrei), an denen ein Rotfuchs erscheint",
+  "wert": 6.1,
+  "einheit": "%",
+  "bezugsjahr": 1980,
+  "geltung": "Alabama (USA), November–März",
+  "quelle": "sumner-hill-1980-praedatorenruf-duftstationen-alabama",
+  "fundstelle": "Tab. 5, S. 581",
+  "status": "belegt",
+  "anmerkung": "Index 61,1 je 1.000 Stationen, 180 Stationen; regional 0–16,7 %; elektronischer Ruf"
+ },
+ {
+  "id": "bl-lock-fuchs-jaegertage-je-fuchs",
+  "groesse": "Jägertage je erlegtem Rotfuchs bei Reizjagd",
+  "wert": 18,
+  "einheit": "Jägertage",
+  "bezugsjahr": 2005,
+  "geltung": "New Jersey (USA), Sondersaison Februar",
+  "quelle": "njdfw-2006-kojote-fuchs-jaegerumfrage",
+  "fundstelle": "S. 5, Tab. 8",
+  "status": "schaetzung",
+  "anmerkung": "eigene Umrechnung: 1.646 Jägertage, 93 Rotfüchse; Selbstauskunft, ein Drittel elektronische Rufe"
+ },
+ {
+  "id": "bl-lock-rabenkraehe-brutpaare",
+  "groesse": "Brutpaardichte der Rabenkrähe in halboffener Agrarlandschaft",
+  "wert": 2.9,
+  "spanne": [
+   2.0,
+   4.3
+  ],
+  "einheit": "Brutpaare/km²",
+  "bezugsjahr": 2009,
+  "geltung": "Oberösterreich",
+  "quelle": "weissmair-uhl-2009-corviden-monitoring-ooe",
+  "fundstelle": "S. 19–20, Tab. 5",
+  "status": "belegt",
+  "anmerkung": "dazu 5,3–6,7 Nichtbrüter je km²"
+ },
+ {
+  "id": "bl-lock-jungkraehe-tageswechsel-april",
+  "groesse": "Mittlere tägliche Ortsveränderung junger Rabenkrähen Ende April",
+  "wert": 2.7,
+  "einheit": "km/Tag",
+  "bezugsjahr": 2024,
+  "geltung": "Paris und Umland",
+  "quelle": "jiguet-gantin-2025-rabenkraehe-jungvoegel-bekaempfung",
+  "fundstelle": "Ergebnisse, Abb. 2",
+  "status": "belegt",
+  "anmerkung": "GPS an 80 Jungkrähen; Wanderzeit fällt in die Maissaat"
+ },
+ {
+  "id": "bl-lock-ringeltaube-jagdzeit-beginn",
+  "groesse": "Beginn der Jagdzeit auf Ringeltauben",
+  "wert": 305,
+  "einheit": "Tag im Jahr",
+  "bezugsjahr": 2018,
+  "geltung": "Bund (Thüringen ohne gefundene Abweichung)",
+  "quelle": "jagdzeitv-2018",
+  "fundstelle": "§ 1 Abs. 1 Nr. 17",
+  "status": "belegt",
+  "anmerkung": "1. November; Jagdzeit 1.11.–20.2."
+ }
+]

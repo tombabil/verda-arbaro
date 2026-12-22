@@ -11,7 +11,7 @@ quellen: [thjg-2025, ljv-th-2019-thjg-lesefassung, svlfg-2024-vsg-4-4-jagd, svlf
 
 ## Kurzfassung
 
-Dieser Eintrag ergänzt `../verfahren/bewegungsjagd-drueckjagd.md`. Dort stehen Formen, Personal je 100 ha, Strecke je 100 ha, Streckenstruktur und Störwirkung. Hier geht es um den **Ablauf in Schritten mit Dauer und Kosten**, um Erlöse, Trefferlage und Sicherheit.
+Dieser Eintrag ergänzt `../verfahren/bewegungsjagd-drueckjagd.md`. Dort stehen Formen, Personal je 100 ha, Strecke je 100 ha, Streckenstruktur und Störwirkung. Hier geht es um den **Ablauf in Schritten mit Dauer und Kosten**, um Erlöse, Trefferlage und Sicherheit. Pflichten des Jagdleiters, Thüringer Rechtsrahmen (Jagdgäste, Betretungsverbot, Sperrung), Planungsfaustzahlen, Verkehrssicherung, Wildbrethygiene und Störereignisse: `../verfahren/gesellschaftsjagd-ablauf-und-organisation.md` (Verweis ergänzt 22.12.2026).
 
 - **Vorbereitung:** Die Jagdleitung braucht nach einer Planungsrechnung rund 35 h je Jagd [hfr-2026-handbuch-regiejagd, Tab. 4, S. 46].
 - **Kosten:** Eine kommunale Regiejagd rechnete rund 1.700 € je Jagd mit 60 Schützen [wiedemer-2023-regiejagd-offenburg, S. 10].
