@@ -6,6 +6,8 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Wirtschaftsmodul: Stockverkauf als Absatzweg, Landesprogramm Extremwetter, Förderfristen, sechs Kostenblöcke als Daten.
+- Wirtschaftsmodul: Zaun und Einzelschutz werden je Laufmeter bzw. Stück mit Auf- und Abbau gerechnet (vorher Flächensatz von 2012).
 - Besucher im Wald: Zahlen, Wirkung auf Wild, Wege und Brandrisiko, Lenkung und Einnahmen (91 Kennzahlen).
 - Raumnutzung und Bewegung des Wilds: Streifgebiete, Tagesgang, Fluchtverhalten und Vorschlag für ein Bewegungsmodell (65 Kennzahlen).
 - Jagdablauf: Aufwand und Erfolg, Organisation der Bewegungsjagd, Jäger und Entgelte, Jagdtechnik (87 Kennzahlen).
