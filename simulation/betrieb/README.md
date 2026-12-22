@@ -14,7 +14,8 @@ Ohne Abhängigkeiten außer diesen Modulen, als ES-Modul in Node und im Browser 
 | Datei | Inhalt |
 |---|---|
 | `index.js` | öffentliche Schnittstelle, `lauf()` über mehrere Jahre, Zeitreihenzeile |
-| `betrieb.js` | `erzeugeBetrieb()`, `jahr()` (vier Jahreszeiten und Jahresende), Bilanzen |
+| `betrieb.js` | `erzeugeBetrieb()`, `jahr()` (Abfolge der Phasen aus `phasen.js`), Hilfen |
+| `phasen.js` | Betriebsjahr in Phasen für laufende Zeit: `beginneJahr` … `abschluss`, `beendeJahr`, `ereignistermine`, `vorschauRegion` |
 | `erzeuger.js` | Startbestände aus Ertragstafeln (NW-FVA 2024) oder als Plenterwald (Thüringer Stammzahlkurve) |
 | `kennzahlen.js` | Betriebsgrößen, Vorratswert (Stellvertreter), Kennzahlen je Ziel |
 | `daten.js` | Zahlenzugriff: Wissensbasis, Parametersatz, eigene Spielannahmen |
@@ -43,9 +44,9 @@ Beschreibung der Szenariodaten: siehe `szenarien/wenige-hektar.json` (Ertragstaf
 
 Verändert den Betrieb und gibt das Jahresprotokoll zurück. Reihenfolge (`sa-jahreszeiten`, Begründung dort):
 
-1. **Winter.** Geplante Hiebe je Bestand (Regel des Kerns, auf Wunsch nur für bestimmte Arten, `sa-eingriff-artfilter`). Danach würfelt das Ereignismodul die Schäden des ganzen Jahres je Bestand (`bestandJahr`), mit dem Kontext des letzten Eingriffs (Auflichtung erhöht das Sturmrisiko). Sturm und Schneebruch wirken sofort.
+1. **Winter.** Geplante Hiebe je Bestand (Regel des Kerns, auf Wunsch nur für bestimmte Arten, `sa-eingriff-artfilter`). Danach würfelt das Ereignismodul den Winterteil je Bestand (`bestandWinter`: Sturm, Schneebruch), mit dem Kontext des letzten Eingriffs (Auflichtung erhöht das Sturmrisiko). Sturm und Schneebruch wirken sofort.
 2. **Frühjahr.** Pflanzung (die Pflanzen kommen über `pflanze` des Kerns in die Höhenklasse 0,5–1,3 m der Verjüngungsschicht, `sa-pflanzung-hoehenklasse`; seit 22.12.2026 gelten dabei in den ersten vier Vegetationsperioden die Anwuchsausfälle der Versuchspflanzung Oldisleben, 14 %/a und 2,4 %/a, Kern `sa-kultur-anwuchs`), Zaun bauen oder abbauen, Einzelschutz. Verbiss je Bestand aus der Frühjahrsdichte des Wildes, dem Äsungsangebot der Verjüngung und dem Schutz.
-3. **Sommer.** Käfer, Dürre, Brand und Eschentriebsterben wirken. Danach der Jahresschritt des Kerns mit den Wildfaktoren je Art und Höhenklasse und, nur beim Zuwachsniveau 2002–2012, dem Dürre-Zuwachsfaktor. Schäle (Rotwild) markiert Bäume. Aufgearbeitetes Schadholz geht in den Verkauf.
+3. **Sommer.** Das Ereignismodul würfelt den Sommerteil (`bestandSommer`, derselbe Strom wie im Winter; zusammen genau `bestandJahr`). Käfer, Dürre, Brand, Eschentriebsterben und Nonne wirken. Danach der Jahresschritt des Kerns mit den Wildfaktoren je Art und Höhenklasse und, nur beim Zuwachsniveau 2002–2012, dem Dürre-Zuwachsfaktor. Schäle (Rotwild) markiert Bäume. Aufgearbeitetes Schadholz geht in den Verkauf.
 4. **Herbst.** Verbissgutachten je Bestand; Jagdjahr des Wildmoduls (Zuwachs, Abschuss, Austausch). Bei Eigenjagd verkauft der Betrieb das Wildbret, sonst erhält er Jagdpacht.
 5. **Jahresende.** Jahresabschluss des Wirtschaftsmoduls (Erlöse, Kosten, Förderung, Fixkosten, Kasse), Betriebsgrößen, Vorratswert, Kennzahlen je Ziel.
 
@@ -149,6 +150,54 @@ Heute rechnet der Betrieb in Jahresschritten mit fünf Phasen (`sa-jahreszeiten`
 5. **Wirtschaft.** Buchungen am Tag der Arbeit; Fristen (`naechsteFristen`) als Termine für Förderanträge (Stichtage, Bescheid vor Beginn), Grundsteuer und Streckenlisten. Holzpreise je Monat sind nicht belegt.
 6. **Wetter.** Nötig ist ein Tageswettermodell, das die Größen von `Tageswetter` liefert. Die Wissensbasis enthält Auswertungen der Thüringer Tageswerte und den Probelauf eines Wettergenerators (`klima-schaeden/tageswetter-thueringen.md`); er ist noch nicht im Ereignismodul.
 
+## Phasen eines Jahres für laufende Zeit (22.12.2026)
+
+`jahr(betrieb, plan, zufall)` ist seit Stand 22.12.2026 `beendeJahr(betrieb, beginneJahr(betrieb, plan, zufall))`:
+die Phasen aus `phasen.js` in fester Reihenfolge. Das Ergebnis ist bitgleich mit dem `jahr()` davor (geprüft über
+15 bzw. 20 Jahre für den Prüfbetrieb mit drei Startwerten, normal und Klimakrise ohne Aufarbeitung mit
+Nonnenbekämpfung, und alle Pläne der Szenarien `wenige-hektar` und `kleine-eigenjagd` mit zwei Startwerten: 16 Fälle,
+0 ungleich). Ein Aufrufer mit laufender Zeit ruft die Phasen einzeln an ihren Tagen (`sa-phasen`):
+
+```js
+const lauf = B.beginneJahr(betrieb, plan, zufall);   // reines JSON: speichern, laden, kopieren
+for (const t of B.ereignistermine(lauf, eigenerStrom)) { /* { ursache, phase, wurf, datum, jahr, tagImJahr, regional } */ }
+B.eingriff(betrieb, lauf, { bestand, regel, ... });  // ein Hieb an seinem Tag; B.hiebe() für alle Hiebe des Plans
+B.winterwurf(betrieb, lauf);                         // am ersten Wintertermin: Sturm, Schneebruch je Bestand bestimmen
+B.schaeden(betrieb, lauf, { ursachen: ['sturm'] });  // am Sturmtag: Abgänge anwenden → Bäume mit ursache, schadform, stueck, volumen, ganz
+B.sommerwurf(betrieb, lauf);                         // am ersten Sommertermin: Käfer, Dürre, Brand, Eschentriebsterben, Nonne
+B.schaeden(betrieb, lauf, { ursachen: ['borkenkaefer'] });
+lauf.plan = { ...plan, aufarbeitung: false };        // Entscheidungen bis zum Jahresende wirken
+const p = B.beendeJahr(betrieb, lauf);               // Rest: Aufarbeitung verbuchen, Frühjahr, Wachstum, Abschluss
+```
+
+- **Lauf.** `beginneJahr` zieht dieselben Startwerte aus dem Hauptstrom wie bisher; Zufallsströme stehen im Lauf als
+  Startwert und Zahl der gezogenen Werte. Betrieb und Lauf zusammen lassen sich zwischen zwei Phasen über JSON
+  speichern und laden, ohne dass sich das Ergebnis ändert (Test). `lauf.plan` gehört dem Aufrufer und darf bis zur
+  jeweiligen Phase geändert werden (Aufarbeitung, Nonnenbekämpfung, Pflanzungen bis zum Frühjahr).
+- **Ereignismodul.** Der Winterteil (`E.bestandWinter`) und der Sommerteil (`E.bestandSommer`) sind die beiden
+  Hälften von `E.bestandJahr` auf demselben Strom; zusammen ergeben sie genau `bestandJahr` (Test im Ereignismodul).
+- **Reihenfolge.** Pflicht ist: Winterwurf vor Sommerwurf, alle Schäden angewandt und verbucht vor dem Wachstum,
+  Wachstum vor Abschluss; Verstöße werfen mit einer Meldung. Frühjahr und Sommerwurf dürfen in beliebiger Reihenfolge
+  stehen (der Test rechnet das Frühjahr nach den Sommerschäden und erhält dasselbe Ergebnis), weil Frühjahr und
+  Schäden verschiedene Teile des Bestands verändern.
+- **Ursache je Baum.** `schaeden()` liefert jeden abgehenden Baum mit Bestand, Ursache (`sturm`, `schneebruch`,
+  `borkenkaefer`, `duerre`, `waldbrand`, `eschentriebsterben`, `nonne`), Schadform, Stämmen je ha und Stück; die
+  Summen je Ursache sind die Schäden des Jahresprotokolls (Test).
+- **Aufarbeitung danach.** Angewandte Abgänge bleiben offen, bis `aufarbeitung()` sie nach `lauf.plan.aufarbeitung`
+  als Schadholz verkauft oder als Totholz liegen lässt. So kann der Spieler nach dem Sturm entscheiden.
+- **Hieb nach dem Winterwurf.** Ein Eingriff nach dem Winterwurf wirkt auf den Bestand, wie er dann ist; Bäume, die
+  er ganz entnimmt, gehen nicht mehr durch ein Ereignis des laufenden Jahres ab (einzige neue Regel, in `jahr()` nicht
+  möglich, weil dort alle Hiebe vor dem Winterwurf liegen).
+- **Ereignistermine** (`sa-ereignistermin`): je Ursache ein gleichverteilter Tag ihrer Phase, ein Zufallswert je
+  Ursache aus dem Strom des Aufrufers (der Hauptstrom bleibt unberührt). Ersatz für einen Tag aus dem Tageswetter,
+  den es noch nicht gibt.
+- **Regionsvorschau.** `vorschauRegion(betrieb, zufall)` rechnet Witterung und Regionsjahr des nächsten Jahres aus
+  den ersten zwei Zahlen des Stroms vor, ohne den Betrieb zu ändern – genau wie `jahr()` mit demselben Strom. Damit
+  muss kein Aufrufer die Ziehungen von `jahr()` nachbauen.
+- **Rechenzeit.** `jahr()` braucht so lange wie vorher (100-ha-Betrieb des Spielkerns, rund 30 000 Bäume: Median
+  344–374 ms vorher, 359–368 ms nachher, je zwei Läufe à 20 Jahre; Unterschied im Rauschen). Winter- und Sommerwurf
+  kosten am jeweiligen Tag bis rund 80 ms für alle Bestände.
+
 ## Verzahnung mit den übrigen Modulen (22.12.2026)
 
 Alle Eingänge sind freiwillig; ohne sie rechnet der Betrieb wie vorher (geprüft: alle Szenarien und Pläne über 10 Jahre
@@ -218,6 +267,7 @@ Alle neuen Größen stehen mit Begründung in `annahmen.json`; das Wirtschaftsmo
 - `sa-eingriff-artfilter`: Eingriffsregel auf einem Teil der Arten.
 - `sa-zuwachsniveau-duerre`: Dürre-Zuwachsfaktor nur beim Zuwachsniveau 2002–2012.
 - Verzahnung: `sa-zufall-abgeleitet`, `sa-mast-zufallsstrom`, `sa-aesungsindex-offenland`, `sa-spaetfrost-verjuengung`, `sa-teilflaeche-betrieb`.
+- Laufende Zeit: `sa-phasen` (Phasen des Jahres, Eingriff nach dem Winterwurf), `sa-ereignistermin` (Tag je Schadursache, gleichverteilt in der Phase).
 - Arbeitskalender: `sa-kalender-hoehenstufen`, `sa-kalender-normaljahr`, `sa-kalender-monatsende`, `sa-kalender-phasen`, `sa-kalender-wind-alle-arbeit`, `sa-kalender-pflanzen-nass`, `sa-kalender-leistung-interpolation`, `sa-kalender-verjuengungsnutzung`, `sa-kalender-natur-als-hinweis`, `sa-kalender-schwaermbeginn-frueh` (siehe Abschnitt Arbeitskalender).
 
 Szenariovorgaben (Mischungsanteile, Eingriffsjahre und -stärken, Abteilungsgröße) sind Spielerentscheidungen und stehen im jeweiligen Szenario unter `erlaeuterung`.
@@ -225,7 +275,7 @@ Szenariovorgaben (Mischungsanteile, Eingriffsjahre und -stärken, Abteilungsgrö
 ## Grenzen
 
 - Die Bestände sind voneinander unabhängig (keine Nachbarschaft, kein Käferflug zwischen Beständen außer über den Regionalzustand, keine Randwirkung außer über `kontext.randlage`).
-- Die Ereignisse eines Jahres werden einmal im Winter gewürfelt, auf dem Bestand nach den Hieben; Sommerschäden treffen den Bestand vor dem Wachstum. Ein Baum geht in einem Jahr höchstens durch ein Ereignis oder die Sterberegel des Kerns ab, nicht durch beide.
+- Die Ereignisse eines Jahres werden in zwei Teilen gewürfelt: der Winterteil auf dem Bestand nach den Hieben, der Sommerteil mit demselben Strom auf dem Bestand vor dem Winterschaden (so verlangt es `bestandJahr`); Sommerschäden treffen den Bestand vor dem Wachstum. Der Tag eines Schadens in seiner Phase ist eine Spielannahme (`sa-ereignistermin`), kein Ergebnis eines Wettermodells. Ein Baum geht in einem Jahr höchstens durch ein Ereignis oder die Sterberegel des Kerns ab, nicht durch beide.
 - Verjüngung: Pflanzungen gehen in die Schicht des Kerns, deren Pflanzenzahlen ein wirksamer Parameter sind (Kern-README, Verjüngungsschicht). Viele Pflanzen verdünnen den Verbiss über das Äsungsangebot (Wildmodul) stark.
 - Der Startzustand der Verjüngung ist das Gleichgewicht ohne Wild; im ersten Jahr setzt der Verbiss voll ein.
 - Wirtschaft: Erlöse und Kosten nach Preisjahr des Wirtschaftsmoduls, ohne Preisentwicklung über die Spieljahre.

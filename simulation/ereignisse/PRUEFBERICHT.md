@@ -1253,3 +1253,18 @@ kennzahlen.json ist aktuell
 $ node simulation/ereignisse/werkzeug/kalibriere.mjs --pruefen
 kalibrierung.json ist aktuell
 ```
+
+## 11. Winter- und Sommerteil von `bestandJahr` (22.12.2026)
+
+Für Aufrufer mit laufender Zeit (Betriebsmodul, `sa-phasen`) ist `bestandJahr` in `bestandWinter` (Sturm,
+Schneebruch) und `bestandSommer` (Buchdrucker, Dürre, Waldbrand, Eschentriebsterben, Nonne) geteilt; `bestandJahr`
+ruft beide nacheinander auf demselben Zufallsstrom. Die Schadensrechnung ist unverändert: Der Sommerteil rechnet die
+nach dem Winter übrigen Stämme aus dem Bestand vor dem Winter und den Winterabgängen in derselben Reihenfolge nach.
+Kein Verhalten alt → neu.
+
+Prüfung: `test/phasen.test.js` (Winterteil + Sommerteil gleich `bestandJahr` Abgang für Abgang für die Jahre 2007,
+2018 und 2019 mit Nestern und Aktionen; Sommerteil auf einer Kopie des Bestands und mit dem Winterteil über JSON;
+gleiche Zahl von Ziehungen; Fehler ohne Winterteil). `node --test simulation/ereignisse/test/*.js`: 173 Tests,
+173 bestanden, 0 fehlgeschlagen (vorher 169, 169 bestanden); der Aufruf mit `*.js` führt die Prüfdateien direkt und
+über die Sammeldatei `test/index.js` aus, die zwei neuen Tests zählen darum doppelt. Über das Betriebsmodul: `jahr()` bitgleich mit der Fassung vor der Teilung (Betriebsmodul,
+Prüfbericht Abschnitt 20).
