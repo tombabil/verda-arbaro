@@ -1691,5 +1691,36 @@
     "fundstelle": "S. 637",
     "status": "belegt",
     "anmerkung": "19 Tage am Südhang, 28 am Nordhang (Trockenperiode ab Mitte August 1991, 30 Tage, längste seit 1960). Kritisches Fenster Mitte Juni bis Ende Juli. Nach einem Teilversuch der Dissertation des Autors, im Artikel nur berichtet."
+  },
+  {
+    "id": "vm-sturmwurf-verjuengung-20j-hochgebirge",
+    "groesse": "Verjüngungsdichte 20 Jahre nach Sturmwurf (alle Höhen, Keimlinge eingeschlossen)",
+    "wert": 7500,
+    "spanne": [
+      2500,
+      12500
+    ],
+    "einheit": "Pflanzen/ha",
+    "bezugsjahr": 2010,
+    "geltung": "Bayerische Alpen, 11 Sturmwurfflächen von 1990 (1 150–1 430 m ü. NN), Naturverjüngung",
+    "quelle": "stiegler-2016-sturmwurf-hochgebirge-wiederbewaldung",
+    "fundstelle": "S. 51, S. 54, Abb. 4",
+    "status": "belegt",
+    "anmerkung": "Mittel „etwa 7 500“ über ungleich große Flächen; Zahl stieg seit 1991 auf allen Flächen (Ansamung hält viele Jahre an). Hochlage, für Thüringen nur Größenordnung."
+  },
+  {
+    "id": "vm-sturmwurf-vorausverjuengung-1991-hochgebirge",
+    "groesse": "Vorausverjüngung im ersten Jahr nach Sturmwurf",
+    "spanne": [
+      172,
+      4468
+    ],
+    "einheit": "Pflanzen/ha",
+    "bezugsjahr": 1991,
+    "geltung": "Bayerische Alpen, 11 Sturmwurfflächen von 1990 (1 150–1 430 m ü. NN), Naturverjüngung",
+    "quelle": "stiegler-2016-sturmwurf-hochgebirge-wiederbewaldung",
+    "fundstelle": "Tab. 1, S. 51",
+    "status": "belegt",
+    "anmerkung": "Auf den meisten Flächen fehlte Vorausverjüngung; Angaben nur für 8 der 11 Flächen."
   }
 ]

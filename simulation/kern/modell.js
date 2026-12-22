@@ -271,10 +271,20 @@ export function volumen(art, d, h) {
  * einwuchs.licht_untergrenze_prozent, anteilig nach dem Laubholzanteil). Stand 5: keine Untergrenze
  * (licht_untergrenze_prozent null), nur die feste numerische Sicherung einwuchs.licht_sicherung_prozent für jede
  * Mischung. Fehlt ein Feld, gilt 0.
+ * Stand 6 (weiche Untergrenze, einwuchs.licht_untergrenze_abnahme = c2 > 0): Oberhalb der Grundfläche G*, an der
+ * 100·exp(-c·G) die Untergrenze F erreicht, sinkt das Licht weiter mit F·exp(-c2·(G − G*)); darunter wie Stand 4.
  */
 export function bodenlicht(kon) {
   const c = mischC(kon.anteile);
-  return Math.max(lichtUntergrenze(kon.anteile), K.einwuchs.licht_sicherung_prozent ?? 0, 100 * Math.exp(-c * kon.G));
+  const exp = 100 * Math.exp(-c * kon.G);
+  const F = lichtUntergrenze(kon.anteile);
+  const c2 = K.einwuchs.licht_untergrenze_abnahme ?? 0;
+  let unten = F;
+  if (F > 0 && c2 > 0 && c > 0) {
+    const gStern = Math.log(100 / F) / c;
+    unten = F * Math.exp(-c2 * Math.max(0, kon.G - gStern));
+  }
+  return Math.max(unten, K.einwuchs.licht_sicherung_prozent ?? 0, exp);
 }
 
 /** Restlicht-Untergrenze (%): Wert aus koeffizienten.json × Grundflächenanteil der Laubbaumarten (Stand 3; sonst 0). */

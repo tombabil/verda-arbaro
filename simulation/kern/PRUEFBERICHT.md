@@ -1502,3 +1502,65 @@ Siehe Bericht der Nachführung; Kerntests: 75 Tests, 75 bestanden (58 bisherige,
 - Neu `sukzession.js` mit `sukzessionsbestand` (Eingang für die Wiederbewaldung aus dem Geländemodul) und
   Spielannahme `sa-sukzession-bestand`; eine Prüfung in `test/verjuengung-betrieb.test.js`.
 - Kein bestehendes Verhalten geändert. `node --test simulation/kern/test/`: 76 Prüfungen, 76 bestanden (vorher 75).
+
+## 20. Stand 6: weiche Restlicht-Untergrenze (2026-12-22)
+
+Anlass: Prüfung „Verjüngung, Einwuchs und Licht“. Befund vorher: Überleben und Höhenzuwachs der Verjüngung hängen über das Bodenlicht schon von Überschirmung und Schattentoleranz ab (Schattensterben und Kompensationspunkt je Art, Ligot-Höhenzuwachs Buche/Eiche, Tanne eigene Gleichung); die Ansamung ist bewusst lichtunabhängig (Wissensbasis, Vorschlag 3: Keimlinge auch unter dichtem Schirm zahlreich). Unter reiner Buche lag das Licht aber ab 23,8 m²/ha auf der harten Untergrenze 3,1 %. Darüber blieben Schicht und Einwuchs konstant (Buchen-Altbestand 120 Jahre, Ansamung Buchen-Dauerwald: 5,9 Einwüchse je ha und Jahr über 100 Jahre bei G 29 → 41 m²/ha, Stammzahl 165 → 404). Beobachtet ist das Gegenteil: Exploratorien 10,5 / 7,7 / 4,6 / 3,7 je ha und Jahr bei 15–25 / 25–30 / 30–35 / ab 35 m²/ha, Weberstedter Holz 1,9 bei 36–37 m²/ha, Schweizer Reservate fast ohne Einwuchs in der Klasse 4–8 cm (`lvb-*`, `heiri-2009-buchenreservate-dynamik`), Sensormittel alter Hainich-Bestände 1,5 % Licht (`lvb-licht-hainich-par-mittel`).
+
+### 20.1 Plan (vor der Rechnung festgelegt)
+
+- **Modell:** L = max(100·exp(−c·G), F·exp(−c2·(G − G*))), F = 3,1 % × Laubholzanteil, G* = ln(100/F)/c. Bis G* und unter reinem Nadelholz unverändert; c je Art und L_min bleiben.
+- **Kalibrierung** wie 16.1/17.1: c2 auf dem festen Raster 0 / 0,01 / … / 0,06 je m²/ha (Obergrenze etwa die Steigung, die 1,5 % bei 36,55 m²/ha ergäbe); je c2 K1 (Faktor über 3 m, 890/ha über 3 m bei 23,8 m²/ha) und K3 (Ansamung buchendominiert, 37 Exploratorien-Flächen); Wahl nach der kleinsten Poisson-Devianz; danach K4 (BWI-Ansamung). c2 = 0 ist Stand 4.
+- **Entscheidungsregel:** dieselbe wie 17.1 (i) und (ii).
+- Reproduktion vor der Rechnung: `kalibriere_kern.py … --stand3 --stand4 --datum 2026-12-20` ergibt die Stand-4-Datei byte-gleich (SHA-256 `d50e8bbb…`). Stand 6: `… --stand3 --stand4 --stand6 --datum 2026-12-22`.
+
+### 20.2 Devianz je c2
+
+| c2 | Faktor über 3 m | Ansamung buchendominiert | Devianz | Licht reine Buche bei 36,55 m²/ha | Einwuchs Modell 15–25 / 25–30 / 30–35 / ab 35 m²/ha |
+|---|---|---|---|---|---|
+| 0 (Stand 4) | 0,295 | 109,5 | 1 210,7 | 3,1 % | 9,1 / 5,9 / 5,9 / 5,9 |
+| 0,01 | 0,337 | 112,6 | 1 147,1 | 2,7 % | 10,8 / 6,5 / 5,5 / 4,8 |
+| **0,02** | **0,380** | **116,0** | **1 136,3** | **2,4 %** | **12,6 / 7,0 / 5,0 / 3,9** |
+| 0,03 | 0,424 | 119,6 | 1 178,7 | 2,1 % | 14,5 / 7,4 / 4,5 / 3,0 |
+| 0,04 | 0,469 | 123,2 | 1 272,2 | 1,9 % | 16,3 / 7,8 / 3,9 / 2,3 |
+| 0,05 | 0,508 | 126,4 | 1 375,7 | 1,6 % | 18,0 / 7,9 / 3,3 / 2,0 |
+| 0,06 | 0,539 | 129,1 | 1 446,7 | 1,4 % | 19,3 / 7,9 / 2,8 / 2,0 |
+
+Beobachtet: 10,5 / 7,7 / 4,6 / 3,7. Innere Lösung bei 0,02, flach zwischen 0,01 und 0,03. BWI-Ansamung K4: 25,57 → 23,32 Pflanzen/ha/a; mittlerer Einwuchs 5,83 (beobachtet 5,93); nach G-Klasse 0–12 / 12–20 / 20–28 / 28–36 / ab 36 m²/ha beobachtet 18,8 / 12,6 / 8,1 / 4,0 / 2,0, Stand 4 16,2 / 13,9 / 8,5 / 3,8 / 1,7, Stand 6 15,9 / 13,8 / 8,5 / 3,9 / 1,7.
+
+### 20.3 Zurückgehaltene Ziele Stand 4 / Stand 6
+
+| Ziel | Soll | Stand 4 | Stand 6 | Wertung |
+|---|---|---|---|---|
+| (a) Keula ohne Nutzung, Einwuchsverhältnis | unter 0,25 | 0,66 (9,8 → 6,5) | **0,43** (13,6 → 5,8) | besser, verlässt das Band 0,5–0,8 Richtung Soll |
+| (b) Langula, Gleichgewichts-Einwuchs 20 / 24 / 25 m²/ha | 6,0 / 2,0 / 1,2 (Schätzung aus Schütz) | 14,4 / 5,9 / 5,9 (mittlerer Fehler 5,7) | 19,5 / 8,4 / 7,9 (9,0) | **schlechter** |
+| (c) Licht reine Buche: Hainich 36,55 / Őrség 34,2 m²/ha | 1,5 / 2,93 % | 3,1 / 3,1 (0,56) | 2,4 / 2,52 (0,37) | besser |
+| (d) Weberstedter Holz, Gleichgewichts-Einwuchs 36,55 m²/ha | 1,9 | 5,9 (Abstand 4,0) | 3,8 (1,9) | besser |
+| Strukturverlust (Testfall 7), kleinstes Verhältnis | unter 0,25 | 0,66 | 0,43 | besser, Richtung Soll |
+| Keula ohne Nutzung, Vorrat / Stammzahl / Sterben | 0,9–1,1 (Band 0,7–0,8) / bis 696 / Band 0,4–1,0 | 0,75 / 552 / 0,57 | 0,77 / 600 / 0,62 | im Band, Stammzahl etwas höher |
+| Keula mit Plenternutzung, Vorrat / Stammzahl | 377 ± 15 % / bis 576 | 355 / 398 | 358 / 412 | erfüllt |
+| 1 Hainich, Zuwachs / Vorrat Ende/Start / Stammzahl / Einwuchs | 6,7–9,0 / 0,9–1,1 / 0,9–1,1 / 4–17,5 | 7,95 / 1,088 / 0,972 / 7,0 | 7,97 / **1,099** / 0,976 / 9,7 | erfüllt, Vorrat knapp unter der Grenze |
+| 12 Buche bei 28 m²/ha | unter 5 % | 3,1 % | 2,85 % | erfüllt |
+| 12 Eiche 15 / 35 m²/ha | 24–34 / 5–11 % | 31,0 / 6,5 | unverändert | erfüllt |
+| Mischung Buche/Fichte 50:50 bei 35 m²/ha | – | 1,96 % | 1,96 % | unverändert (Exponentialform liegt über der weichen Untergrenze) |
+| alle übrigen Kerntests, Wild-, Betriebs-, Ereignis-, Gelände-, Wirtschaftstests, Spielkern | grün | grün | grün | siehe 20.6 |
+
+Verlauf Buchen-Altbestand 120 Jahre (Ertragstafel, ohne Eingriff, Ansamung Buchen-Dauerwald), Jahr 0 / 30 / 100: Stand 4 Einwuchs 5,9 / 5,9 / 5,9, Schicht 3–6 m 679 / 679 / 679, Stammzahl 165 / 297 / 404; Stand 6 Einwuchs 5,9 / 4,8 / 3,0, Schicht 3–6 m 543 / 442 / 359, Stammzahl 165 / 285 / 279. Mit BWI-Ansamung 0,8 konstant → 0,7 / 0,6 / 0,3.
+
+### 20.4 Entscheidung
+
+- **(i) erfüllt:** D = 1 136,3 ≤ 1 210,7 (−6 %).
+- **(ii) erfüllt für alle Validierungen mit Sollbereich:** Testfall 12 (2,85 %) und Hainich-Vorrat (1,099) bleiben in ihrer Toleranz. Testfälle 2 und 7 verlassen ihr Band Richtung Soll; ihr Band ist durch 0,25–0,5 ersetzt (nicht breiter, ganz zwischen altem Band 0,5–0,8 und Soll unter 0,25).
+- **Eine Mechanikprüfung umgestellt** (kein Sollbereich aus der Wissensbasis): „Mast: im Zweijahrestakt bleibt die mittlere Ansamung der Buche erhalten“ verglich die Schicht nach 20 Jahren auf ± 5 %; Stand 6 ergibt + 7,5 % (Stand 4 + 2 %). Ursache: Nach dem ersten Einwuchs (Freifläche etwa ab Jahr 9, mit dem höheren Faktor über 3 m früher als vorher) richtet sich die Artenmischung der Ansamung nach dem örtlichen Grundflächenanteil der eingewachsenen Bäume (Rückkopplung). Mit reiner Buchen-Ansamung (ohne Rückkopplung) bleibt das Verhältnis auch nach 20 Jahren bei 0,99. Die Prüfung vergleicht jetzt vor dem ersten Einwuchs (8 Jahre, ± 2 %), danach grob (± 15 %) und zusätzlich ohne Rückkopplung nach 20 Jahren (± 2 %).
+- **Übernommen.** Schlechter wird (b): Die Langula-Werte sind eine eigene Rechnung aus der Schütz-Gleichung (Status Schätzung) und fallen steiler als die Exploratorien-Beobachtung; der höhere Faktor über 3 m (0,295 → 0,380) hebt den Einwuchs bei 20–25 m²/ha.
+
+### 20.5 Was offen bleibt
+
+- Das Licht unter reiner Buche liegt mit 2,4 % bei 36,55 m²/ha weiter über dem Sensormittel 1,5 %; eine Messreihe Licht gegen Grundfläche über 24 m²/ha fehlt (Spielannahme `sa-weiche-lichtuntergrenze`).
+- Die Ansamung bleibt lichtunabhängig. Die Wissensbasis belegt eine Abnahme des Anwuchserfolgs mit der Schirmdichte nur an einem Ort (Mastkohorte, `lvb-ueberleben-mastkohorte-3j-*`) und rät von einer Senkung der Ansamung mit G ab.
+- Freiflächen: Mit leerer Schicht und BWI-Ansamung (23 Pflanzen/ha/a) sind nach 10 Jahren rund 220 Pflanzen je ha in der Schicht, beobachtet sind nach Sturm oder Käferbefall Tausende je ha (`vm-sturmwurf-verjuengung-20j-hochgebirge` 2 500–12 500 nach 20 Jahren, `vm-fichte-verjuengung-median-nach-kaefer` 1 601 nach 12 Jahren, `wt-kyrill-dichte-*`); der erste Einwuchs kommt nach 20–30 statt nach 10–12 Jahren (`wt-sukzession-pionierwald-beginn`, Birke 8 m nach 12 Jahren `wt-kyrill-birke-hoehe`). Eine Ansamungsrate für Pionierbaumarten auf Freiflächen und deren Höhenzuwachs unter vollem Licht sind in der Wissensbasis nicht beziffert; nicht geändert.
+- Das Zunehmen der Verjüngung auf Freiflächen über Jahrzehnte ist belegt (`vm-sturmwurf-verjuengung-20j-hochgebirge`: Ansamung hält viele Jahre an), ebenso dass daraus nach 10–20 Jahren ein Pionierwald wird. Im Kern wächst eine Freifläche erst nach 50–100 Jahren zu einem geschlossenen Bestand (G 25,7 m²/ha nach 100 Jahren).
+
+### 20.6 Tests
+
+`node --test simulation/kern/test/`: 76 Prüfungen, 76 bestanden (Testfälle 2 und 7 mit neuem Band, Mastprüfung umgestellt). Spielkern mit dieser Arbeitskopie: 46 bestanden.

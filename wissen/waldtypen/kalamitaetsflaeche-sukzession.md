@@ -2,9 +2,9 @@
 titel: Kalamitäts- und Kahlfläche mit Sukzession – Pionierwald aus Birke, Aspe, Eberesche und Weide
 thema: waldtypen
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-22
 geltung: Thüringen (Flächen, Kyrill-Beispiel); Ablauf aus Südniedersachsen (Göttinger Wald) und europäischen Studien
-quellen: [tlubn-2021-rote-listen-thueringen, huth-2020-wiederbewaldung-kyrill, dierschke-2014-sukzession-kahlschlag, wagner-2022-wiederbewaldung-schadflaechen, schmidt-2019-pionierbaumarten, ffk-gotha-2024-bwi4-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, nlp-hainich-2026-website, pefc-thueringen-2025-waldbericht, arenhoevel-2017-fichte-thueringen, thueringenforst-2025-waldschutzinfo-buchdrucker, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, henkel-1989-schneebruchflaechen-thueringer-gebirge, schreiner-2001-brombeeren-nadelwald, gaudio-2011-licht-unterwuchs, boehmer-2010-etablierungsblockaden, graser-2023-stoerung-harz-voegel, tiebel-2017-strukturelemente-voegel, mey-1997-thueringer-wald-offenlandvoegel, mueller-kroehling-2005-reptilien-wald, hartel-2025-gelbbauchunke-fahrspuren, fuerjes-miko-2025-waldameisen, potterf-2026-verjuengung-fehlanpassung, seidl-2024-reorganisation-stoerungsflaechen, jonasova-2004-verjuengung-borkenkaefer, kramer-2014-verjuengung-wind, macek-2017-fichte-saemlinge-nach-borkenkaefer]
+quellen: [stiegler-2016-sturmwurf-hochgebirge-wiederbewaldung, tlubn-2021-rote-listen-thueringen, huth-2020-wiederbewaldung-kyrill, dierschke-2014-sukzession-kahlschlag, wagner-2022-wiederbewaldung-schadflaechen, schmidt-2019-pionierbaumarten, ffk-gotha-2024-bwi4-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, nlp-hainich-2026-website, pefc-thueringen-2025-waldbericht, arenhoevel-2017-fichte-thueringen, thueringenforst-2025-waldschutzinfo-buchdrucker, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, henkel-1989-schneebruchflaechen-thueringer-gebirge, schreiner-2001-brombeeren-nadelwald, gaudio-2011-licht-unterwuchs, boehmer-2010-etablierungsblockaden, graser-2023-stoerung-harz-voegel, tiebel-2017-strukturelemente-voegel, mey-1997-thueringer-wald-offenlandvoegel, mueller-kroehling-2005-reptilien-wald, hartel-2025-gelbbauchunke-fahrspuren, fuerjes-miko-2025-waldameisen, potterf-2026-verjuengung-fehlanpassung, seidl-2024-reorganisation-stoerungsflaechen, jonasova-2004-verjuengung-borkenkaefer, kramer-2014-verjuengung-wind, macek-2017-fichte-saemlinge-nach-borkenkaefer]
 ---
 
 # Kalamitätsfläche und Sukzession zum Pionierwald
@@ -93,6 +93,7 @@ Pilze der Kalamitätsflächen: keine Quelle gefunden.
 | Pionierwaldphase | 15–20 Jahre | Göttinger Wald | [dierschke-2014-sukzession-kahlschlag, S. 108] |
 | Beginn Pionierwald | 10–12 Jahre (andere Studien 14–20) | Göttinger Wald | [dierschke-2014-sukzession-kahlschlag, S. 123–124] |
 | Birkenhöhe nach 12 Jahren | etwa 8 m | Oberhof, 710–740 m | [huth-2020-wiederbewaldung-kyrill, S. 14] |
+| Verjüngung 20 Jahre nach Sturmwurf | 2.500–12.500/ha (Mittel etwa 7.500), seit dem 1. Jahr stetig steigend | Bayerische Alpen, 11 Flächen | [stiegler-2016-sturmwurf-hochgebirge-wiederbewaldung, S. 51–54, Abb. 4] |
 | Rückkehr Fichtendominanz | nach 20–30 Jahren | europäische Studien | [wagner-2022-wiederbewaldung-schadflaechen, Folie Zwischenfazit] |
 | Reichweite Birkenanflug | kaum über 200 m | Studien Sachsen/Mitteleuropa | [wagner-2022-wiederbewaldung-schadflaechen, Folie Sameneintrag] |
 | Zielstammzahl Fichte in Pflege | 1.000–1.600/ha | Thüringer Wald | [huth-2020-wiederbewaldung-kyrill, S. 12] |

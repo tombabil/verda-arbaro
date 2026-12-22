@@ -1132,5 +1132,47 @@
     "fundstelle": "S. 404, Abb. 4",
     "status": "belegt",
     "anmerkung": "Esche 0,28, Bergahorn 0,48 bei 0,2 mm; ab etwa 0,6 mm Jahrring vernachlässigbar."
+  },
+  {
+    "id": "lvb-vorrat-buchen-nwr-bayern-2009",
+    "groesse": "Lebender Derbholzvorrat ungenutzter Buchen-Naturwaldreservate 2009 (alle vier Flächen darüber)",
+    "wert": 700,
+    "einheit": "m³/ha (Vorratsfestmeter Derbholz), Mindestwert",
+    "bezugsjahr": 2009,
+    "geltung": "Bayern, vier submontane Buchen-Naturwaldreservate (Repräsentationsflächen je etwa 1 ha), ungenutzt",
+    "quelle": "endres-foerster-2010-buchennaturwaldreservate-bayern",
+    "fundstelle": "S. 54, Abb. 2",
+    "status": "belegt",
+    "anmerkung": "„über 700“; Einzelwerte nur als Abbildung."
+  },
+  {
+    "id": "lvb-grundflaeche-buche-nwr-bayern-2009",
+    "groesse": "Grundfläche der Buche in ungenutzten Buchen-Naturwaldreservaten 2009 (Leitenwies bis Schwarzwihrberg)",
+    "spanne": [
+      28,
+      43
+    ],
+    "einheit": "m²/ha",
+    "bezugsjahr": 2009,
+    "geltung": "Bayern, vier submontane Buchen-Naturwaldreservate (Repräsentationsflächen je etwa 1 ha), ungenutzt",
+    "quelle": "endres-foerster-2010-buchennaturwaldreservate-bayern",
+    "fundstelle": "S. 55",
+    "status": "belegt",
+    "anmerkung": "Buchenanteil an der Grundfläche über 80 bzw. über 90 %."
+  },
+  {
+    "id": "lvb-sterben-buchen-nwr-bayern",
+    "groesse": "Abgestorbene Bäume je ha und Jahr in ungenutzten Buchen-Naturwaldreservaten (Beobachtungszeitraum bis 2009)",
+    "spanne": [
+      2.0,
+      3.7
+    ],
+    "einheit": "Bäume/ha/a",
+    "bezugsjahr": 2009,
+    "geltung": "Bayern, vier submontane Buchen-Naturwaldreservate (Repräsentationsflächen je etwa 1 ha), ungenutzt",
+    "quelle": "endres-foerster-2010-buchennaturwaldreservate-bayern",
+    "fundstelle": "S. 55",
+    "status": "belegt",
+    "anmerkung": "Kluppschwelle im Bericht nicht genannt; Stammzahlverteilung flachte sich ab, kein Zusammenbruch."
   }
 ]
