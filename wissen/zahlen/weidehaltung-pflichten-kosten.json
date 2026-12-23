@@ -689,5 +689,38 @@
   "quelle": "tvt-naturstiftung-david-2025-leitlinien-ganzjahresweide",
   "fundstelle": "Kap. 5.2, PDF-S. 16",
   "status": "umstritten"
+ },
+ {
+  "id": "wt-pk-zaun-abschreibung-fest",
+  "groesse": "Abschreibungsdauer Weidefestzaun",
+  "wert": 15,
+  "einheit": "Jahre",
+  "bezugsjahr": 2017,
+  "geltung": "Bayern, Kalkulationsannahme",
+  "quelle": "lfl-2017-weidezaeune-wolfsabwehr",
+  "fundstelle": "Kap. 7",
+  "status": "schaetzung"
+ },
+ {
+  "id": "wt-pk-zaun-abschreibung-mobil",
+  "groesse": "Abschreibungsdauer mobiler Elektrozaun",
+  "wert": 8,
+  "einheit": "Jahre",
+  "bezugsjahr": 2017,
+  "geltung": "Bayern, Kalkulationsannahme",
+  "quelle": "lfl-2017-weidezaeune-wolfsabwehr",
+  "fundstelle": "Kap. 7",
+  "status": "schaetzung"
+ },
+ {
+  "id": "wt-pk-zaun-jahreskosten-fest",
+  "groesse": "Jährliche Kosten eines Weidefestzauns (Abschreibung, Zins, Unterhalt)",
+  "wert": 9,
+  "einheit": "% der Investition",
+  "bezugsjahr": 2017,
+  "geltung": "Bayern, Kalkulationsannahme",
+  "quelle": "lfl-2017-weidezaeune-wolfsabwehr",
+  "fundstelle": "Kap. 7",
+  "status": "schaetzung"
  }
 ]

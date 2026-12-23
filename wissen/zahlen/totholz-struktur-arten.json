@@ -1653,5 +1653,53 @@
     "fundstelle": "Abschnitt Ergebnisse, Abb. 2, Tab. 4",
     "status": "umstritten",
     "anmerkung": "Nicht signifikant von 1 verschieden (29 Vergleiche); Diversität 1,0. Zeit seit Nutzungsaufgabe ohne signifikanten Einfluss. Widerspricht in der Tendenz paillet-2010-metaanalyse-genutzt-ungenutzt (ungenutzt 6,8 % artenreicher, Vorteil wächst mit der Zeit); Artengruppen bei Dieler nicht getrennt."
+  },
+  {
+    "id": "auerhuhn-bestand-th-2026",
+    "groesse": "Auerhuhnbestand Thüringen",
+    "spanne": [
+      20,
+      30
+    ],
+    "einheit": "Individuen",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2026-plpr-8-45-auerwild",
+    "fundstelle": "S. 3576",
+    "status": "belegt",
+    "anmerkung": "Angabe der Landesregierung, „seit Jahren“; Zählverfahren nicht genannt"
+  },
+  {
+    "id": "auerhuhn-auswilderung-th-2010-2025",
+    "groesse": "Ausgewilderte Auerhühner 2010–2025",
+    "wert": 520,
+    "einheit": "Individuen",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2026-plpr-8-45-auerwild",
+    "fundstelle": "S. 3576",
+    "status": "belegt"
+  },
+  {
+    "id": "auerhuhn-fallensysteme-th-2026",
+    "groesse": "Fallensysteme für die Bejagung von Raubsäugern in Auerhuhngebieten",
+    "wert": 76,
+    "einheit": "Stück",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2026-plpr-8-45-auerwild",
+    "fundstelle": "S. 3576",
+    "status": "belegt"
+  },
+  {
+    "id": "hainich-totholz-liegend-huss-2019",
+    "groesse": "Liegendes Totholz auf der Fläche Huss nach Drohnenbild",
+    "wert": 75,
+    "einheit": "m³/ha",
+    "bezugsjahr": 2019,
+    "geltung": "Nationalpark Hainich, Kernzone, 28,2 ha; kein Parkmittel",
+    "quelle": "dietenberger-2025-totholz-hainich-uav",
+    "fundstelle": "Ergebnisse; eigene Rechnung 2.128 m³ / 28,2 ha",
+    "status": "schaetzung"
   }
 ]

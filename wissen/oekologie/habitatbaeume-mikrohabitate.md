@@ -2,9 +2,9 @@
 titel: Habitatbäume und Baummikrohabitate
 thema: oekologie
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Mitteleuropa; Zahlen Deutschland, Hessen und Thüringer Staatswald
-quellen: [buetler-2020-taschenfuehrer-baummikrohabitate, larrieu-2018-mikrohabitat-typologie, larrieu-2012-mikrohabitate-buche-tanne, larrieu-2012-totholz-mikrohabitate-bewirtschaftung, grossmann-2023-retention-mikrohabitate, winter-2008-mikrohabitate-buche, moning-2009-bestandesalter-buche, kraus-krumm-2013-integrative-ansaetze, bauhus-2024-einordnung-bwi-2022, hmluv-2025-naturschutzleitlinie-staatswald, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, dieler-2017-bewirtschaftung-produktivitaet]
+quellen: [buetler-2020-taschenfuehrer-baummikrohabitate, larrieu-2018-mikrohabitat-typologie, larrieu-2012-mikrohabitate-buche-tanne, larrieu-2012-totholz-mikrohabitate-bewirtschaftung, grossmann-2023-retention-mikrohabitate, winter-2008-mikrohabitate-buche, moning-2009-bestandesalter-buche, kraus-krumm-2013-integrative-ansaetze, bauhus-2024-einordnung-bwi-2022, hmluv-2025-naturschutzleitlinie-staatswald, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, dieler-2017-bewirtschaftung-produktivitaet, kraus-2022-trems-datensatz]
 ---
 
 # Habitatbäume und Baummikrohabitate
@@ -60,6 +60,7 @@ Ein Baummikrohabitat ist eine klar abgegrenzte Struktur an einem lebenden oder t
 
 - Habitatbaum als Baum-Attribut mit Liste von Mikrohabitat-Typen (Höhle klein/mittel/groß, Mulmhöhle, Kronentotholz, Pilzkonsole, Rindentasche).
 - Wahrscheinlichkeit für Mikrohabitate wächst mit BHD und Alter; Mulmhöhlen sehr langsam, Schwarzspechthöhlen erst an dicken, astfreien Stämmen. Anhaltswerte: Buche fast sicher ab etwa 90 cm, Tanne deutlich seltener (70 % ab 100 cm) [larrieu-2012-mikrohabitate-buche-tanne, Tab. 5 S. 1442]; Referenzdichte Tiefland-Buchenwald rund 250 je ha [winter-2008-mikrohabitate-buche, S. 1251].
+- Wahrscheinlichkeit nach Durchmesser für deutsche Bäume: mindestens eine Mikrohabitatgruppe an lebenden Buchen 18 % (7–20 cm), 41 % (35–50 cm), 73 % (ab 65 cm); Eiche 55 % (35–50 cm) und 83 % (ab 65 cm) [kraus-2022-trems-datensatz, eigene Auswertung]; Tabelle nach Typ in `mikrohabitate-entstehung-totholzdynamik.md`.
 - Ausgangswert Wirtschaftswald: 7,6 Merkmalsbäume je ha (Deutschland 2022), davon kaum dicke; Zielwert 5–10 Habitatbäume je ha, Urwald 10–20 dicke Habitatbäume je ha.
 - Betriebsregel „Flächenanteil für Habitatbaumgruppen“ als Schieberegler (Vorschlag): 5 % genügen für mehr Starkbäume und Spechthöhlen, 10–20 % entsprechen der Expertenempfehlung, Mikrohabitat-Vielfalt im Bestand steigt erst bei 20–40 % (Buche) [grossmann-2023-retention-mikrohabitate, Abb. 4–5; larrieu-2012-totholz-mikrohabitate-bewirtschaftung, S. 783]. Hiebe sollen seltene Typen (Risse, Pilzkonsolen) senken und Rindenverletzungen erhöhen [larrieu-2012-totholz-mikrohabitate-bewirtschaftung, S. 782].
 

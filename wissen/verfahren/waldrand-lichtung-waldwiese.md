@@ -2,9 +2,9 @@
 titel: Waldrand, Lichtung und Waldwiese – gestalten, aufwerten, offen halten
 thema: verfahren
 status: schaetzung
-stand: 2026-12-22
+stand: 2026-12-23
 geltung: Deutschland (Baden-Württemberg, Nordwestdeutschland, Sachsen, Bayern); Schweiz (Aargau, Bund) für Bauregeln und Beiträge; Thüringen für Recht und Förderung
-quellen: [ag-2020-waldrandregeln, bafu-2023-handbuch-programmvereinbarungen, schroeder-2016-dbu-30641-waldraender, wellhaeuser-schmidt-2025-nwfva-pi-1-waldraender, schlegel-2022-waldrand-tagfalter, widmer-2017-waldrandaufwertung-exposition, moggert-2020-waldraender-sachsenforst, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, bohner-starlinger-2012-nutzungsaufgabe-gruenland, tlt-2024-drs-7-10508-kulap-biotopgruenland, kellerhoff-2026-gruenland-im-wald, lwf-2019-merkblatt-41-forstwege, thuerwaldg-2026-amtlich, thuernatg-2019, bnatschg-2026, tmuenf-2025-frl-forst]
+quellen: [ag-2020-waldrandregeln, bafu-2023-handbuch-programmvereinbarungen, schroeder-2016-dbu-30641-waldraender, wellhaeuser-schmidt-2025-nwfva-pi-1-waldraender, schlegel-2022-waldrand-tagfalter, widmer-2017-waldrandaufwertung-exposition, moggert-2020-waldraender-sachsenforst, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, bohner-starlinger-2012-nutzungsaufgabe-gruenland, tlt-2024-drs-7-10508-kulap-biotopgruenland, kellerhoff-2026-gruenland-im-wald, lwf-2019-merkblatt-41-forstwege, thuerwaldg-2026-amtlich, thuernatg-2019, bnatschg-2026, tmuenf-2025-frl-forst, tmuen-2023-nalap-richtlinie]
 ---
 
 # Waldrand, Lichtung und Waldwiese
@@ -69,6 +69,6 @@ Eigene Rechnung: 100 m × 15 m = 15 Are ergeben im Aargau 250 + 15 × 70 = 1.300
 
 ## Offene Fragen
 
-- Thüringer Fördersätze (KULAP Bergwiese, NALAP, Waldumweltmaßnahmen): nicht frei zugänglich.
+- Thüringer Fördersätze: NALAP zahlte bis 31.05.2026 für einschürige Mahd 335 €/ha (bis 1.105 € mit Erschwernis) und förderte investive Naturschutzmaßnahmen im Wald mit 80–100 % bis 50.000 € [tmuen-2023-nalap-richtlinie, Nr. 5.1.3, 5.3]; offen sind die Nachfolge und die KULAP-Sätze im Original.
 - Gemessene Wirkung auf Vögel, Reptilien, Wildbienen; Sturmschäden gestufter Ränder.
 - Kosten einer Waldrandpflanzung je 100 m in Deutschland.

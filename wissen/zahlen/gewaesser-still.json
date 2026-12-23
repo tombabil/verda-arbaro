@@ -731,5 +731,16 @@
     "fundstelle": "S. 2–3 (nur Vorkommen belegt)",
     "status": "schaetzung",
     "anmerkung": "Spielannahme"
+  },
+  {
+    "id": "gw-st-nalap-stillgewaesser",
+    "groesse": "NALAP Pflege von Teichen und Stillgewässern",
+    "wert": 395,
+    "einheit": "€/ha·a",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen; Richtlinie bis 31.05.2026",
+    "quelle": "tmuen-2023-nalap-richtlinie",
+    "fundstelle": "Nr. 5.3",
+    "status": "belegt"
   }
 ]

@@ -2697,5 +2697,57 @@
     "fundstelle": "S. 188, Tab. 7",
     "status": "belegt",
     "anmerkung": "Baden-Württemberg 1,9; Bayern 10. Zwischen Regionen kein Gleichlauf, daher unsicher."
+  },
+  {
+    "id": "lw-gelbhalsmaus-dichte-herbst",
+    "groesse": "Dichte der Gelbhalsmaus im Herbst",
+    "spanne": [
+      6,
+      120
+    ],
+    "einheit": "Tiere je ha",
+    "bezugsjahr": 1993,
+    "geltung": "Białowieża (Ostpolen), Eichen-Linden-Hainbuchen-Urwald",
+    "quelle": "pucek-1993-nagetiere-bialowieza",
+    "fundstelle": "S. 219",
+    "status": "belegt"
+  },
+  {
+    "id": "lw-gelbhalsmaus-dichte-fruehjahr",
+    "groesse": "Dichte der Gelbhalsmaus im Frühjahr",
+    "spanne": [
+      1,
+      9
+    ],
+    "einheit": "Tiere je ha",
+    "bezugsjahr": 1993,
+    "geltung": "Białowieża (Ostpolen), Eichen-Linden-Hainbuchen-Urwald",
+    "quelle": "pucek-1993-nagetiere-bialowieza",
+    "fundstelle": "S. 219",
+    "status": "belegt",
+    "anmerkung": "Untergrenze in der Quelle: unter 1"
+  },
+  {
+    "id": "lw-gelbhalsmaus-wintersterblichkeit-mast",
+    "groesse": "Wintersterblichkeit der Gelbhalsmaus nach starker Mast",
+    "wert": 57,
+    "einheit": "%",
+    "bezugsjahr": 1991,
+    "geltung": "Białowieża (Ostpolen), Eichen-Linden-Hainbuchen-Urwald",
+    "quelle": "pucek-1993-nagetiere-bialowieza",
+    "fundstelle": "S. 220",
+    "status": "belegt",
+    "anmerkung": "sonst 88 %"
+  },
+  {
+    "id": "lw-haselmaus-raster-th",
+    "groesse": "10-km-Rasterfelder mit Haselmaus",
+    "wert": 63,
+    "einheit": "Rasterfelder",
+    "bezugsjahr": 2018,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2022-drs-7-5730-haselmaus",
+    "fundstelle": "S. 1",
+    "status": "belegt"
   }
 ]

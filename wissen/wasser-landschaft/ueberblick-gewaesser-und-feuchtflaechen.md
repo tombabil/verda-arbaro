@@ -2,7 +2,7 @@
 titel: Gewässer und Feuchtflächen im Thüringer Waldbesitz – vollständige Liste der Flächenarten, Seltenheit, Schutz und Simulationsmodell
 thema: wasser-landschaft
 status: schaetzung
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen; naturnahe Gewässer und Feuchtflächen außerhalb von Siedlungen
 quellen: [tlubn-2021-rote-listen-thueringen, tmuen-2024-lage-der-natur-thueringen, bnatschg-2026, thuernatg-2019, thuerwg-2019, whg-2026, ffh-richtlinie-2025, bushart-suck-2008-pnv-thueringen, tls-2025-pm-211-flaechennutzung, tlt-2018-drs-6-5692-wasserrecht-gesetzentwurf, tmuen-2022-niedrigwasserstrategie]
 ---
@@ -168,7 +168,7 @@ Wasserstand relativ zur Geländeoberfläche oder Wasserführung; Trophie (oligo-
 
 ## Streitpunkte und Unstimmigkeiten
 
-- **Verlandungszeit von Tümpeln:** Das Verfahren „Tümpel und Kleingewässer im Wald anlegen und pflegen“ nimmt an, dass ein Tümpel ohne Pflege in etwa 10 Jahren verlandet (Pflege alle 3–5 Jahre); der Eintrag „Tümpel, Kleingewässer und Altwasser“ setzt 10–20 Jahre bis zur Verlandung an. Beides sind Spielannahmen; sie sollten vereinheitlicht werden.
+- **Verlandungszeit von Tümpeln (vereinheitlicht 23.12.2026):** Beide Einträge rechnen jetzt mit 10–20 Jahren; es bleibt eine Spielannahme ohne Messwert. Vorher galt: Das Verfahren „Tümpel und Kleingewässer im Wald anlegen und pflegen“ nahm an, dass ein Tümpel ohne Pflege in etwa 10 Jahren verlandet (Pflege alle 3–5 Jahre); der Eintrag „Tümpel, Kleingewässer und Altwasser“ setzte 10–20 Jahre an.
 - **Wem das Bachbett gehört:** siehe Rechtseintrag; für das Spiel offen, wie oft ein Waldbesitzer das Bett eines Baches selbst besitzt.
 
 **Zeigerarten.** Welche Tiere und Pflanzen den Zustand jeder Flächenart anzeigen, mit Bedingungen für Vorkommen und Verschwinden, steht in `../arten/zeigerarten-flaechenarten-simulation.md` und den dort genannten Gruppeneinträgen (Stand 21.12.2026).

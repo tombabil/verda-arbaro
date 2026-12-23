@@ -2,9 +2,9 @@
 titel: Säugetiere des Waldes ohne Schalenwild und Großraubtiere – Kleinsäuger, Bilche, Raubsäuger, Neozoen, Feldhase
 thema: arten
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-23
 geltung: Thüringen (Strecken, Besatz, Rötelmaus-Fänge bei Gotha); Deutschland und Österreich (Dichten, Bilche)
-quellen: [reil-2017-roetelmaus-dichte, reil-2015-buchenmast-roetelmaus, hotopp-2022-kleinsaeuger-wald, hochleitner-2026-siebenschlaefer-mast, tlt-2022-drs-7-6034-feldhase-waschbaer, tlt-2024-drs-7-10467-waschbaer, djv-2026-jahresstrecken-raubwild-feldhase, fuerjes-miko-2025-waldameisen, tlubn-2021-rote-listen-thueringen, thuerjzvo-2019, fid-2024-jagdjahr-thueringen-2023-24, nabu-2026-siebenschlaefer-portraet]
+quellen: [reil-2017-roetelmaus-dichte, reil-2015-buchenmast-roetelmaus, hotopp-2022-kleinsaeuger-wald, hochleitner-2026-siebenschlaefer-mast, tlt-2022-drs-7-6034-feldhase-waschbaer, tlt-2024-drs-7-10467-waschbaer, djv-2026-jahresstrecken-raubwild-feldhase, fuerjes-miko-2025-waldameisen, tlubn-2021-rote-listen-thueringen, thuerjzvo-2019, fid-2024-jagdjahr-thueringen-2023-24, nabu-2026-siebenschlaefer-portraet, tlt-2022-drs-7-5730-haselmaus, pucek-1993-nagetiere-bialowieza]
 ---
 
 # Säugetiere des Waldes ohne Schalenwild und Großraubtiere
@@ -20,12 +20,12 @@ Die Kleinsäuger des Laubwaldes werden von der **Rötelmaus** (*Myodes glareolus
 - Arten im Lebendfang in deutschen Buchen- und Laubmischwäldern (darunter fünf Thüringer Flächen, 2010–2013): Rötelmaus, Gelbhalsmaus (*Apodemus flavicollis*), Waldmaus (*A. sylvaticus*), Brandmaus (*A. agrarius*), Erdmaus (*Microtus agrestis*), Feldmaus (*M. arvalis*), Spitzmäuse (*Sorex* spp.), Mauswiesel (*Mustela nivalis*), Siebenschläfer [hotopp-2022-kleinsaeuger-wald, Tab. 2]. Fangerfolg im Wald je 100 Fallennächte: Rötelmaus 15,81, Gelbhalsmaus 1,59, Feldmaus 1,09, Spitzmäuse 1,03 [ebd.]. Die Fallen zielten auf Wühlmäuse; für Langschwanzmäuse und Bilche sind das keine Dichtemaße.
 - Rötelmaus-Dichten nach Fang-Wiederfang (je drei Waldflächen in vier Regionen, eine bei Gotha): Sommer 2010 61–121 Tiere/ha, Sommer 2012 72–82 Tiere/ha; Frühjahr 2011 1–19, Frühjahr 2013 0–5 Tiere/ha [reil-2017-roetelmaus-dichte, Results, Fig. 1]. Die Gipfel folgen im Jahr nach der Buchenmast [ebd., Background]. Massenvermehrungen früher alle 4–7, heute alle 2–3 Jahre [ebd.]. ThüringenForst-Daten 2001–2012 bestätigen die Kopplung an die Buchenmast des Vorjahres [reil-2015-buchenmast-roetelmaus, Results].
 - Puumala-Virus: In Thüringer Rötelmäusen 2010–2013 praktisch nicht nachgewiesen; die Erkrankungen liegen in Süd- und Westdeutschland [reil-2017-roetelmaus-dichte, Results].
-- Gelbhalsmaus und Eichenmast: Zahlen aus einer frei zugänglichen Primärquelle wurden nicht gefunden (offen).
+- **Gelbhalsmaus und Eichenmast (Ergänzung 23.12.2026, Übertragung aus Ostpolen):** Im Eichen-Linden-Hainbuchen-Urwald von Białowieża lagen die Dichten der Gelbhalsmaus im Frühjahr bei unter 1 bis 9 und im Herbst bei 6–120 Tieren/ha, die der Rötelmaus bei 3–25 und 8–147 Tieren/ha [pucek-1993-nagetiere-bialowieza, S. 219]. Nach starker Mast vermehrten sich beide Arten im Winter, der Höchststand folgte im Herbst des Folgejahres, danach brach der Bestand ein; die Wintersterblichkeit der Gelbhalsmaus sank von 88 auf 57 % [pucek-1993-nagetiere-bialowieza, S. 220]. Weiter westlich in Europa liegt der Gipfel oft früher [ebd.]. Die Eichenmast 1976 brachte dort 953 kg Eicheln/ha [ebd., S. 220].
 
 ### Bilche
 
 - Siebenschläfer: In einer österreichischen Langzeitstudie (Wienerwald, 2.530 Tiere, 2006–2022) gab es in 6 von 17 Jahren kein fortpflanzungsaktives Weibchen; Mastintensität und Anteil reproduzierender Weibchen korrelieren mit r = 0,87 [hochleitner-2026-siebenschlaefer-mast, Fig. 1B, Fig. 3]. Seit 2014 trägt die Buche dort im Zweijahrestakt; das Überleben der Vorjährigen sank von 0,49 auf 0,39, die Würfe wurden größer (Adulte 5,48 statt 4,70 Junge) [ebd., Results]. Höchstalter bis 14 Jahre [ebd., Introduction].
-- Gefährdung in Thüringen (Rote Liste 2021): Siebenschläfer ungefährdet, Haselmaus (*Muscardinus avellanarius*) gefährdet, Gartenschläfer (*Eliomys quercinus*) vom Aussterben bedroht [tlubn-2021-rote-listen-thueringen, Gesamttabelle; siehe `rote-liste-thueringen-waldarten.md`]. Dichten der Haselmaus und ihre Bindung an Schläge und Waldränder sind nicht mit einer gelesenen Quelle belegt.
+- Gefährdung in Thüringen (Rote Liste 2021): Siebenschläfer ungefährdet, Haselmaus (*Muscardinus avellanarius*) gefährdet, Gartenschläfer (*Eliomys quercinus*) vom Aussterben bedroht [tlubn-2021-rote-listen-thueringen, Gesamttabelle; siehe `rote-liste-thueringen-waldarten.md`]. Die Haselmaus ist außer im Thüringer Becken recht weit verbreitet, mit Schwerpunkt in Thüringer Wald und Vorderrhön; sie kam 2018 in 63 Rasterfeldern von 10 × 10 km vor, der FFH-Erhaltungszustand in Thüringen galt 2012 und 2018 als günstig [tlt-2022-drs-7-5730-haselmaus, S. 1]. Dichten und die Bindung an Schläge und Waldränder sind nicht mit einer gelesenen Quelle belegt.
 
 ### Raubsäuger und Neozoen (Thüringer Jagdstrecken, einschließlich Fallwild)
 
@@ -68,6 +68,6 @@ Kennzahlen in `../zahlen/lebewelt.json` (Kennungen `lw-roetelmaus-…`, `lw-sieb
 
 ## Offene Fragen
 
-- Gelbhalsmaus- und Haselmausdichten in Thüringer Wäldern, Reaktion auf Eichenmast.
+- Gelbhalsmaus- und Haselmausdichten in Thüringer Wäldern (übertragene Werte der Gelbhalsmaus aus Ostpolen siehe oben).
 - Baummarder- und Eichhörnchendichten; Strecken von Baummarder, Iltis und Hermelin in Thüringen.
 - Thüringer Jagdberichte des Ministeriums (nicht abgerufen) für einen Abgleich der Strecken.

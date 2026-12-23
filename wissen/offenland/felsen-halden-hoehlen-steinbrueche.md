@@ -2,9 +2,9 @@
 titel: Felsen, Schutthalden, Höhlen, Steinbrüche und Kleinstrukturen (Lesesteinwälle, Hohlwege, Trockenmauern) in Thüringen
 thema: offenland
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen; FFH-Lebensraumtypen EU-weit; Sukzessionsstudien Mitteleuropa (v. a. Tschechien); Kostenansätze Bayern 2010 und Sachsen 2017
-quellen: [ffh-richtlinie-2013, bnatschg-2026, thuernatg-2019, tlubn-2026-offenlandbiotopkartierung-datensatz, tlubn-2021-rote-listen-thueringen, hiekel-2004-naturraeume-thueringens, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, haefner-2017-standardkosten-entbuschung-sachsen, dav-2023-klettern-thueringer-wald, tlt-2025-drs-8-279-felssicherung-hirschberg, bgh-2012-vi-zr-311-11, bmu-2020-ffh-bericht-2019-lrt, thv-2023-hoehlenkataster-thueringen, kempe-2024-gipskarst-deutschland, hubrich-kempe-2020-gipskarst-suedharz, katzschmann-2015-erdfaelle-thueringen, ift-2021-bericht-rote-liste-fledermaeuse, biedermann-2018-fledermausmonitoring-thueringen, sauerbier-petrat-2019-fledermaeuse-kyffhaeuser, koettnitz-heuser-1999-stollenabsicherung, trnkova-2010-sukzession-steinbrueche-silikat, tichy-2020-sukzessionsoptima-vegetationstypen, rehounkova-2011-bergbaufolgeflaechen-tschechien, gilcher-1995-lpk-steinbrueche, baumbach-2007-schwermetallrasen-weinberg-hettstedt, tls-2023-flaechenerhebung-2022, tlt-2023-drs-7-7659-kiesabbau, bt-2018-drs-19-2678-sand-kies, bmwk-2023-wismut-bergbausanierung, wismut-2025-umweltbericht-2024]
+quellen: [ffh-richtlinie-2013, bnatschg-2026, thuernatg-2019, tlubn-2026-offenlandbiotopkartierung-datensatz, tlubn-2021-rote-listen-thueringen, hiekel-2004-naturraeume-thueringens, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, haefner-2017-standardkosten-entbuschung-sachsen, dav-2023-klettern-thueringer-wald, tlt-2025-drs-8-279-felssicherung-hirschberg, bgh-2012-vi-zr-311-11, bmu-2020-ffh-bericht-2019-lrt, thv-2023-hoehlenkataster-thueringen, kempe-2024-gipskarst-deutschland, hubrich-kempe-2020-gipskarst-suedharz, katzschmann-2015-erdfaelle-thueringen, ift-2021-bericht-rote-liste-fledermaeuse, biedermann-2018-fledermausmonitoring-thueringen, sauerbier-petrat-2019-fledermaeuse-kyffhaeuser, koettnitz-heuser-1999-stollenabsicherung, trnkova-2010-sukzession-steinbrueche-silikat, tichy-2020-sukzessionsoptima-vegetationstypen, rehounkova-2011-bergbaufolgeflaechen-tschechien, gilcher-1995-lpk-steinbrueche, baumbach-2007-schwermetallrasen-weinberg-hettstedt, tls-2023-flaechenerhebung-2022, tlt-2023-drs-7-7659-kiesabbau, bt-2018-drs-19-2678-sand-kies, bmwk-2023-wismut-bergbausanierung, wismut-2025-umweltbericht-2024, hlnug-2025-lrt-vergleich-he-de]
 ---
 
 # Felsen, Schutthalden, Höhlen, Steinbrüche und Kleinstrukturen
@@ -46,7 +46,7 @@ Nah verwandt sind zwei weitere Typen [ffh-richtlinie-2013, Anhang I]:
 
 Außerhalb des Waldes kennt die Kartierung eine Zwischenform: „Feldgehölz auf Schlucht-, Felsschutt-, Blockwald-Standort“ (Code 6212, 63,7 ha) [tlubn-2026-offenlandbiotopkartierung-datensatz, eigene Auswertung].
 
-**Erhaltungszustand:** Den Lebensraumtyp 8310 bewertete der Bundesbericht 2019 für Ost- und Süddeutschland (kontinentale Region) als günstig mit gleichbleibendem Trend [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Felsen, Höhlen und Gletscher]. Flächen- und Bewertungsdaten für 8150–8230 und 8310 aus dem Bericht 2025 sowie Landeswerte für Thüringen ließen sich nicht abrufen: bfn.de antwortete nicht, das EEA-Portal war gestört.
+**Erhaltungszustand:** Den Lebensraumtyp 8310 bewertete der Bundesbericht 2019 für Ost- und Süddeutschland (kontinentale Region) als günstig mit gleichbleibendem Trend [bmu-2020-ffh-bericht-2019-lrt, Abschnitt Felsen, Höhlen und Gletscher]. Die Bundeswerte 2025 für 8150–8230 stehen im Abschnitt zu Fels und Halden unter „Erhaltungszustand 2025“; für 8310 wurden sie nicht eindeutig gelesen, Landeswerte für Thüringen sind nicht veröffentlicht.
 
 ### Geologie und Verbreitung in Thüringen
 
@@ -108,6 +108,8 @@ An felsigen Steilhängen tief eingeschnittener Täler gibt es natürliche Waldgr
   - Alpen-Gänsekresse *Arabis alpina* (1)
   - Beide gelten als Relikte arktisch-alpiner Verbreitung.
 - Flechten und Moose (vor allem in Schieferbrüchen) wurden nicht als Artenliste ausgewertet.
+
+**Erhaltungszustand 2025** (Deutschland, kontinentale Region; Ergänzung 23.12.2026) [hlnug-2025-lrt-vergleich-he-de]: Kalkfelsen 8210 günstig und sich verbessernd (1.409 ha), Silikatfelsen 8220 günstig und stabil (2.854 ha); Silikatfelskuppen 8230 sowie die Schutthalden 8150 (755 ha) und 8160 (346 ha) sind unzureichend und verschlechtern sich, nachdem sie 2019 noch als günstig galten. Thüringer Werte sind nicht veröffentlicht.
 
 **Fauna** (Rote Liste Thüringen 2021) [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]:
 - **Felsbrüter:**
@@ -413,7 +415,7 @@ Kennzahlen mit dem Kürzel `olf-…` stehen in `../zahlen/offenland-fels.json`.
 
 ## Offene Fragen
 
-- Flächen und Erhaltungszustand der Lebensraumtypen 8150, 8160, 8210, 8220, 8230 und 8310 für Deutschland (Bericht 2025) und für Thüringen: bfn.de und das EEA-Portal waren nicht erreichbar; tlubn.thueringen.de und natura2000.thueringen.de sind durch eine Zugangsprüfung gesperrt.
+- Flächen und Erhaltungszustand der Lebensraumtypen 8150, 8160, 8210, 8220, 8230 und 8310 für Thüringen (Landesseiten durch eine Zugangsprüfung gesperrt); 8310 auch für Deutschland 2025.
 - Felsen und Blockhalden im Wald, erfasst in der Waldbiotopkartierung von ThüringenForst: Flächen unbekannt.
 - Wie viele Steinbrüche und Gruben es in Thüringen gibt, aufgeteilt nach Rohstoff und nach aktiv oder aufgelassen: Die Jahresanalyse des TLUBN zu den Lagerstätten ist gesperrt.
 - Gehölzdeckung in Prozent je Jahr in Thüringer Kalk- und Schieferbrüchen; der Übergang von der offenen Halde zum Blockhaldenwald in Jahren.

@@ -2,7 +2,7 @@
 titel: Bodenflora des Kalkbuchenwalds und Tagfalter lichter Wälder – Licht, Befahrung, Kontinuität
 thema: arten
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-23
 geltung: Kalkbuchenwälder Mitteldeutschlands (Hainich, Göttinger Wald); Falter mit Bezug Bayern; Rote-Liste-Status Thüringen 2021
 quellen: [schmidt-2011-waldartenliste-gefaesspflanzen, moelder-2014-hainich-krautschicht-licht, ebrecht-schmidt-2003-rueckegassen-vegetation, lfu-2018-merkblatt-frauenschuh, lfu-2011-merkblatt-maivogel, grossmann-2006-forschung-nationalpark-hainich, huss-butler-manning-2006-weberstedter-holz, tlubn-2021-rote-listen-thueringen]
 ---
@@ -46,4 +46,4 @@ Bodenschonende Erschließung (feste Gassen, wenig Fläche) schützt die Frühjah
 
 ## Offene Fragen
 
-- Eine Liste von Altwaldzeigern für das Thüringer Bergland und belastbare Ausbreitungsraten von Waldkräutern wurden in frei zugänglichen Quellen nicht gefunden.
+- Eine Liste von Altwaldzeigern für das Thüringer Bergland wurde nicht gefunden; die Tieflandliste und ein nur sekundär belegter Ausbreitungswert (0,3–0,5 m je Jahr) stehen in `lebewelt-flora-waldgesellschaften.md`.

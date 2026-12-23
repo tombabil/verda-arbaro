@@ -3194,5 +3194,47 @@
     "fundstelle": "S. 54–55",
     "status": "schaetzung",
     "anmerkung": "Projektangabe „etwa“"
+  },
+  {
+    "id": "wl-nalap-wald-investiv-quote",
+    "groesse": "NALAP Förderquote investiver Naturschutzmaßnahmen im Wald",
+    "spanne": [
+      80,
+      100
+    ],
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Thüringen; Richtlinie bis 31.05.2026",
+    "quelle": "tmuen-2023-nalap-richtlinie",
+    "fundstelle": "Nr. 5.3",
+    "status": "belegt",
+    "anmerkung": "kommunale Träger höchstens 90 %; Zuwendung 500–50.000 €"
+  },
+  {
+    "id": "wl-moor-eschengrund-wasserstand-vernaesst",
+    "groesse": "Wasserstand unter Flur rund 30 Jahre nach Grabenverschluss (Median)",
+    "spanne": [
+      0.4,
+      3.2
+    ],
+    "einheit": "cm",
+    "bezugsjahr": 2015,
+    "geltung": "Eschengrundmoos, Schwarzwald, Nordteil",
+    "quelle": "rattay-2016-eschengrundmoos",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "nicht vernässter Hangteil 20,5–26,8 cm; Messung nur April bis Juni"
+  },
+  {
+    "id": "wl-staunaesse-buche-ueberlebt-tage",
+    "groesse": "Staunässe in der Vegetationszeit, die junge Buchen ohne Ausfall überstanden",
+    "wert": 18,
+    "einheit": "Tage",
+    "bezugsjahr": 2005,
+    "geltung": "fünfjährige Topfbäume, England",
+    "quelle": "percival-keary-2008-staunaesse-buche-eiche",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "keine Obergrenze; Beobachtung bis sechs Wochen danach"
   }
 ]
