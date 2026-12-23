@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Nachrecherche Waldbau: Sterberaten der Hauptbaumarten 2012–2022 aus der Bundeswaldinventur (frisch abgestorbene Bäume mitgezählt), Nassschnee-Häufigkeit nach Höhe, Spätfrostschwelle der Buche an Stationswerten, dritte Käfergeneration in Hochlagen, Kohlenstoff lebender Bäume, leere Verjüngungspunkte; 76 Quellen, 228 Kennzahlen, zwei Auswertewerkzeuge.
 - Nachrecherche Natur: Kosten und Haltbarkeit von Totholz im Bach, Entstehung von Spechthöhlen, Totholzzunahme nach Stilllegung, Rückkehrzeiten von Artengruppen, Kosten der Hüteschafhaltung, Thüringer Waldweidefall, Hörkalender je Waldgesellschaft (eigene Folgerung); 69 Quellen, 138 Kennzahlen.
 - Wild: wählbare zweite Fassung „gemessener Zuwachs“ mit unbemerkten Verlusten (Reh 7,87 statt 5,51 je 100 ha, Kitzüberleben 0,73); die Vorgabe bleibt unverändert.
 - Nachrecherche Betrieb: Stand der Forstförderung 2026/2027 mit Haushaltsansätzen, Erntepreise im schwachen Nadelholz aus Vergaben, Reinerträge von sechs Thüringer Jagdgenossenschaften, Grundsteuer auf Käferflächen, Freigrenze gemeinnütziger Stiftungen; 43 Quellen, 48 Kennzahlen.
