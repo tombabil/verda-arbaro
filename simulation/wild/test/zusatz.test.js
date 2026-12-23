@@ -29,19 +29,41 @@ function lauf(Q, e = {}) {
   return createHash('sha256').update(JSON.stringify(aus)).digest('hex');
 }
 
-test('Schwarzwildstand 2013 rechnet bitgleich wie vor dem 23.12.2026', () => {
+// Prüfsummen der Fassungen vor der jeweiligen Änderung. Sie dürfen nicht angepasst werden: Alte Spielstände hängen daran.
+test('Ältere Stände rechnen bitgleich wie die Fassung, mit der die Spielstände angelegt sind', () => {
   assert.equal(lauf(W.erzeugeParameter({}, { schwarzwildStand: '2013' })), '03c08299cb8081602ba13708f3d22922be6cb171d4871df02bba9962d3ce3d56');
+  assert.equal(lauf(W.erzeugeParameter({}, { schwarzwildStand: '2024-alt' })), '98a0b6ba32bf3fd8189db52fc13372acdba70e683301b7ec44c40d804358f7a0');
   assert.throws(() => W.erzeugeParameter({}, { schwarzwildStand: '1990' }));
 });
 
-test('Schwarzwild: Dichte in der begründeten Spanne, andere Arten unverändert', () => {
+test('Jagdfläche und Streckendichten passen zusammen (Strecke / Fläche)', () => {
+  const A = kz('wi-jagdflaeche-th-summe-drs-7-8489');
+  // Fläche unabhängig: Summe aller Jagdbezirke der amtlichen Liste, höchstens 5 % daneben
+  assert.ok(Math.abs(A.wert / kz('wi-jagdflaeche-th-jagdbezirke-2022').wert - 1) < 0.05);
+  nah(P.arten.reh.streckendichte, 100 * kz('wi-strecke-th-djv-rehwild-2022').wert / A.wert, 0.005);
+  // Landesmittel = flächengewichtetes Mittel aus Landeswald und übrigen Jagdbezirken; schließt eine Doppelzählung aus
+  const mitte = (id) => kz(id).spanne.reduce((s, x) => s + x, 0) / 2;
+  const w = 188141 / kz('wi-jagdflaeche-th-jagdbezirke-2022').wert;
+  const mittel = w * mitte('jagd-streckendichte-rehwild-th-landesforst') + (1 - w) * mitte('jagd-streckendichte-rehwild-th-gjb-ejb');
+  assert.ok(Math.abs(P.arten.reh.streckendichte / mittel - 1) < 0.05, `${mittel}`);
+});
+
+test('Schwarzwild: Dichte in der begründeten Spanne, Rot-, Dam- und Muffelwild unverändert', () => {
   const alt = W.erzeugeParameter({}, { schwarzwildStand: '2013' });
   const [u, o] = kz('sa-schwarz-stand').spanne;
   const d = P.arten.schwarz.referenzdichte;
   assert.ok(d > u && d < o, `${d}`);
-  nah(d, 2.09, 0.005);
+  // Rückrechnung von Hand: Strecke / (Zuwachs · Dämpfung + 1 − 1/(1 − m))
+  const m = P.arten.schwarz.sterblichkeit;
+  const k0 = 1 - (1 / P.population.kapazitaetVielfaches) ** P.population.kapazitaetExponent;
+  nah(d, kz('wd-schwarz-streckendichte-th-2014-2024').wert / (kz('wd-schwarz-nettozuwachs-polen').wert / 100 * k0 + 1 - 1 / (1 - m)));
+  // eingefrorene Stände: feste Werte, weil gespeicherte Umlanddichten daran erkannt werden
   nah(alt.arten.schwarz.referenzdichte, 0.838125);
-  for (const a of ['reh', 'rot', 'dam', 'muffel']) assert.deepEqual(P.arten[a], alt.arten[a]);
+  nah(alt.arten.reh.referenzdichte, 6.28125);
+  const frueh = W.erzeugeParameter({}, { schwarzwildStand: '2024-alt' });
+  nah(frueh.arten.schwarz.referenzdichte, 2.08984375);
+  nah(frueh.arten.reh.referenzdichte, 6.28125);
+  for (const a of ['rot', 'dam', 'muffel']) assert.deepEqual(P.arten[a], alt.arten[a]);
   // unabhängig: vier deutsche Gebiete mit Kamerafallen, Raster als oberer Rahmen
   const eow = kz('wd-schwarz-dichte-eow-deutschland').spanne;
   assert.ok(d > 0.6 * eow[0] && d < eow[1]);

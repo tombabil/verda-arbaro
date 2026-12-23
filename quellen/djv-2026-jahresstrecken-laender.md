@@ -40,7 +40,7 @@ Bundesweit 2024/25: Schwarzwild 568.497, Rehwild 1.265.740, Rotwild 70.485, Damw
 ## Grenzen und Widersprüche
 
 - Verbandsquelle, keine amtliche Veröffentlichung; Lizenz an der Quelle nicht angegeben.
-- **Rehwild widerspricht der Landtagsdrucksache:** Für 2022/23 nennt der DJV 42.108 Stück, die Summe der Anlagen der Drucksache 7/8489 ergibt rund 52.900 (41.549 ohne Landesforst + 11.354 Landesjagdbezirke). Die DJV-Zahl liegt nahe am Wert ohne Landesjagdbezirke; ob der DJV die Landesjagdbezirke nicht enthält oder die Drucksache doppelt zählt, ist offen.
+- **Rehwild und Landtagsdrucksache (geklärt am 23.12.2026):** Die DJV-Zahl enthält den Landeswald. 2022/23 nennt der DJV 42.108 Stück, der Landesjagdverband 30.294 privat und 11.812 Fiskus [ljv-th-2026-jagdstrecke-2025-26, Tab. 3]. Die frühere Summe von rund 52.900 aus der Drucksache 7/8489 zählte die Landesjagdbezirke doppelt.
 - **Rotwild 2014/15:** DJV 5.293, Drucksache 7/7755 5.544; die Jahre 2015/16 bis 2021/22 stimmen genau überein.
 - **Muffelwild 2021/22:** 1.723 wie in Drucksache 7/8215.
 

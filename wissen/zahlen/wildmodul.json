@@ -130,27 +130,47 @@
   },
   {
     "id": "wi-jagdflaeche-th-summe-drs-7-8489",
-    "groesse": "Jagdfläche Thüringen als Summe der Flächenangaben der Rehwildstreckenliste (Jagdbezirke außer Landesforst rund 1,39 Mio. ha plus 188.141 ha Landesjagdbezirke)",
-    "wert": 1578141,
+    "groesse": "Jagdfläche Thüringen (Landesangabe, gerundet)",
+    "wert": 1430000,
+    "einheit": "ha",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "bauernzeitung-2026-jagdstrecke-th",
+    "fundstelle": "Schlussabsatz (Jagdfläche nach Angaben des Umweltministeriums); bestätigt durch djv-2021-wild-bericht-2019 und djv-2025-wild-bericht-2023, je S. 6 (1.434.169 ha)",
+    "status": "schaetzung",
+    "anmerkung": "Berichtigt am 23.12.2026, vorher 1.578.141 ha: Die alte Summe zählte die 188.141 ha Landesjagdbezirke doppelt, weil Anlage 1 der Drs. 7/8489 sie schon enthält. Fläche aller Jagdbezirke einschließlich Landeswald und Nationalpark Hainich, ohne Flächen außerhalb der Jagdbezirke. Untere Grenze: eigene Summe der amtlichen Liste (wi-jagdflaeche-th-jagdbezirke-2022); obere: WILD-Berichte 2019 und 2023. Nicht übernommen: 1.569.199 ha im WILD-Bericht 2021; das wären rund 97 % der Landesfläche, die Berichte davor und danach nennen 1.434.169 ha, und 2014 galten rund 89 % der Landesfläche als bejagbar [mueller-2014-jagdgesetzgebung-thueringen, S. 84]. Die Kennung blieb wegen der Verweise bestehen.",
+    "spanne": [
+      1398135,
+      1434169
+    ]
+  },
+  {
+    "id": "wi-jagdflaeche-th-jagdbezirke-2022",
+    "groesse": "Summe der Flächen aller Thüringer Jagdbezirke nach der amtlichen Liste",
+    "wert": 1398135,
     "einheit": "ha",
     "bezugsjahr": 2022,
-    "geltung": "Thüringen",
+    "geltung": "Thüringen, 2.902 Einträge (1.961 gemeinschaftliche Jagdbezirke, 941 Eigenjagdbezirke)",
     "quelle": "tlt-2023-drs-7-8489-rehwildstrecke",
-    "fundstelle": "Anlagen 1 und 2 (eigene Summe, siehe Eintrag wildzuwachs-und-strecken)",
+    "fundstelle": "Anlage 1, Spalte Fläche, eigene Summierung",
     "status": "schaetzung",
-    "anmerkung": "Eigene Rechnung: 1.390.000 ha (gerundete Summe Anlage 1) + 188.141 ha (Anlage 2). Anlage 1 ist unvollständig lesbar; Wert eher etwas zu niedrig."
+    "anmerkung": "Rohsumme 1.399.593 ha, abzüglich zweier geteilter Bezirke, die auch als Ganzes in der Liste stehen (958 und 500 ha). Enthält 188.141 ha Landesjagdbezirke (13 %) und 7.161 ha Nationalpark Hainich. Vier Einträge ohne Flächenangabe."
   },
   {
     "id": "wi-streckendichte-rehwild-th-gesamt-2022",
     "groesse": "Rehwildstrecke je 100 ha Jagdfläche, ganz Thüringen, Jagdjahr 2022/23",
-    "wert": 3.35,
+    "wert": 2.94,
     "einheit": "Stück/100 ha/Jahr",
     "bezugsjahr": 2022,
     "geltung": "Thüringen",
-    "quelle": "tlt-2023-drs-7-8489-rehwildstrecke",
-    "fundstelle": "Anlagen 1 und 2 (eigene Rechnung)",
+    "quelle": "djv-2026-jahresstrecken-laender",
+    "fundstelle": "Zeile Thüringen, Rehwild 2022/23 (42.108 Stück); Fläche aus wi-jagdflaeche-th-summe-drs-7-8489; eigene Rechnung",
     "status": "schaetzung",
-    "anmerkung": "Eigene Rechnung: (41.549 + 11.354) Stück / 1.578.141 ha × 100. Strecke schließt Fallwild ein."
+    "anmerkung": "Berichtigt am 23.12.2026, vorher 3,35 (Landesforst doppelt gezählt). 42.108 / 1.430.000 ha × 100. Gegenprobe allein aus Anlage 1 der Drs. 7/8489: 41.624 / 1.398.135 ha = 2,98. Spanne aus der Spanne der Jagdfläche. Mit den nicht übernommenen 1.569.199 ha wären es 2,68. Strecke schließt Fallwild ein.",
+    "spanne": [
+      2.94,
+      3.01
+    ]
   },
   {
     "id": "wi-streckendichte-rotwild-einstandsgebiete-th-2021",
@@ -171,14 +191,14 @@
   {
     "id": "wi-streckendichte-schwarzwild-th-2013",
     "groesse": "Schwarzwildstrecke je 100 ha Jagdfläche, Jagdjahr 2013/14",
-    "wert": 1.49,
+    "wert": 1.64,
     "einheit": "Stück/100 ha/Jahr",
     "bezugsjahr": 2014,
     "geltung": "Thüringen",
     "quelle": "pefc-thueringen-2015-waldbericht",
     "fundstelle": "S. 112, Abb. 4.36 (Strecke 23.468); Fläche aus wi-jagdflaeche-th-summe-drs-7-8489; eigene Rechnung",
     "status": "schaetzung",
-    "anmerkung": "Eigene Rechnung mit der Jagdfläche aus den Rehwildstreckenlisten 2020–2022; Zähler und Nenner stammen aus verschiedenen Jahren."
+    "anmerkung": "Berichtigt am 23.12.2026, vorher 1,49 (Jagdfläche zu groß). 23.468 / 1.430.000 ha × 100; Zähler und Nenner stammen aus verschiedenen Jahren."
   },
   {
     "id": "wi-leittriebverbiss-tanne-by-1991",

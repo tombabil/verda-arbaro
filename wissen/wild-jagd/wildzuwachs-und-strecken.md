@@ -4,14 +4,14 @@ thema: wild-jagd
 status: belegt
 stand: 2026-12-23
 geltung: Thüringen
-quellen: [thjgavo-2026, tlt-2023-drs-7-7755-rotwild, tlt-2023-drs-7-8489-rehwildstrecke, tlt-2017-drs-6-4860-jagd-suedthueringen, djv-2026-jahresstrecken-laender, andersen-1953-reh-kaloe-totalabschuss, gaillard-2000-fitness-populationsdynamik-grossherbivoren, bobek-2021-drueckjagd-dichte-wildschwein-polen, ebert-2012-wildschwein-kot-dna-pfaelzerwald, enetwild-2026-schwarzwild-dichtemodell, enetwild-2026-wiederkaeuer-dichtemodell, flajsman-2017-reh-koerpermasse-fruchtbarkeit, melis-2013-rehsterblichkeit-luchs-fuchs-jagd, vetter-2020-wildschwein-klima-populationsmodell, carpentier-2026-reh-luchs-matrixmodell]
+quellen: [thjgavo-2026, tlt-2023-drs-7-7755-rotwild, tlt-2023-drs-7-8489-rehwildstrecke, tlt-2017-drs-6-4860-jagd-suedthueringen, djv-2026-jahresstrecken-laender, andersen-1953-reh-kaloe-totalabschuss, gaillard-2000-fitness-populationsdynamik-grossherbivoren, bobek-2021-drueckjagd-dichte-wildschwein-polen, ebert-2012-wildschwein-kot-dna-pfaelzerwald, enetwild-2026-schwarzwild-dichtemodell, enetwild-2026-wiederkaeuer-dichtemodell, flajsman-2017-reh-koerpermasse-fruchtbarkeit, melis-2013-rehsterblichkeit-luchs-fuchs-jagd, vetter-2020-wildschwein-klima-populationsmodell, carpentier-2026-reh-luchs-matrixmodell, ljv-th-2026-jagdstrecke-2025-26, bauernzeitung-2026-jagdstrecke-th, djv-2023-wild-bericht-2021, djv-2021-wild-bericht-2019, djv-2025-wild-bericht-2023, mueller-2014-jagdgesetzgebung-thueringen, nlp-hainich-2026-losung-schwarzwild, wuh-2019-schwarzwild-hainich, lazbw-schwarzwild-biologie-management, pegel-2000-rehwildprojekt-borgerhau, panzacchi-2007-fuchs-rehkitz-diss, tud-2018-rehdichte-ziegelroda]
 ---
 
 # Wildzuwachs, Abschussgliederung und Jagdstrecken in Thüringen
 
 ## Kurzfassung
 
-Für die Abschussplanung rechnet Thüringen mit festen Zuwachsraten: Rot-, Dam- und Muffelwild 75 %, Rehwild 120 % des weiblichen Frühjahrsbestands pro Jahr. Das sind Planungsgrößen der Verordnung, keine gemessenen Werte. Die Rotwildstrecke lag 2014/15 bis 2021/22 zwischen rund 5.500 und 6.300 Stück im Jahr, davon drei Viertel bis mehr als vier Fünftel aus den Einstandsgebieten. Beim Rehwild ergibt eine eigene Summierung der Landtagsdaten rund 52.000 bis 55.000 Stück im Jahr (2020/21 bis 2022/23). Verlässliche aktuelle Wilddichten (Tiere je 100 ha) wurden für Thüringen nicht gefunden; Einzelwerte aus der Losungszählung 1997/98 (Rotwild 3,7 je 100 ha in den Rotwildgebieten) und der Kotgenetik im Nationalpark Hainich 2018 (rund 3,4 Rothirsche je 100 ha) stehen in `bestandsschaetzung-verfahren.md` (Ergänzung 21.12.2026).
+Für die Abschussplanung rechnet Thüringen mit festen Zuwachsraten: Rot-, Dam- und Muffelwild 75 %, Rehwild 120 % des weiblichen Frühjahrsbestands pro Jahr. Das sind Planungsgrößen der Verordnung, keine gemessenen Werte. Die Rotwildstrecke lag 2014/15 bis 2021/22 zwischen rund 5.500 und 6.300 Stück im Jahr, davon drei Viertel bis mehr als vier Fünftel aus den Einstandsgebieten. Beim Rehwild sind es rund 41.000 bis 43.000 Stück im Jahr (2020/21 bis 2022/23) und 45.366 im Jagdjahr 2025/26. Landesweite Wilddichten (Tiere je 100 ha) wurden für Thüringen nicht gefunden; Einzelwerte aus der Losungszählung 1997/98 (Rotwild 3,7 je 100 ha in den Rotwildgebieten) und der Kotgenetik im Nationalpark Hainich 2018 (rund 3,4 Rothirsche und rund 12 Wildschweine je 100 ha) stehen in `bestandsschaetzung-verfahren.md` (Ergänzung 21.12.2026).
 
 ## Grundlagen
 
@@ -49,17 +49,29 @@ Beispiel (eigene Rechnung nach dieser Regel): 10 Ricken im Frühjahr ergeben 12 
 
 **Rehwildstrecke Thüringen (eigene Summierung, Status Schätzung)** [tlt-2023-drs-7-8489-rehwildstrecke, Anlagen 1 und 2]:
 
-| Jagdjahr | Jagdbezirke ohne Landesforst (~1,39 Mio. ha) | Landesjagdbezirke (268 Bezirke, 188.141 ha mit Flächenangabe) | Summe |
+| Jagdjahr | alle Jagdbezirke (Anlage 1, 1.398.135 ha) | davon Landesjagdbezirke (268 Bezirke, 188.141 ha mit Flächenangabe) | übrige Jagdbezirke (1.209.994 ha) |
 |---|---|---|---|
-| 2020/21 | 42.783 (3,1 je 100 ha) | 12.005 (6,3 je 100 ha) | ~54.800 |
-| 2021/22 | 41.071 (3,0 je 100 ha) | 11.139 (5,8 je 100 ha) | ~52.200 |
-| 2022/23 | 41.549 (3,0 je 100 ha) | 11.354 (6,0 je 100 ha) | ~52.900 |
+| 2020/21 | 42.885 (3,1 je 100 ha) | 12.005 (6,3 je 100 ha) | 30.880 (2,6 je 100 ha) |
+| 2021/22 | 41.133 (2,9 je 100 ha) | 11.139 (5,8 je 100 ha) | 29.994 (2,5 je 100 ha) |
+| 2022/23 | 41.624 (3,0 je 100 ha) | 11.354 (6,0 je 100 ha) | 30.270 (2,5 je 100 ha) |
 
-Die Summen der Anlage 1 beruhen auf 2.856 von 2.902 Tabellenzeilen; Zeilen mit Verweisen oder fehlenden Angaben fehlen, die Werte sind daher eher etwas zu niedrig. Die Werte der Anlage 2 (Landesjagdbezirke) wurden bei der Prüfung am 18.12.2026 über alle 268 Bezirke neu summiert; zwei Bezirke haben keine Flächenangabe, die Dichte bezieht sich auf die 266 Bezirke mit Fläche. Ob die Landesjagdbezirke in Anlage 1 ganz fehlen, sagt die Drucksache nicht ausdrücklich; die Flächensummen passen aber zu dieser Annahme.
+Die Summen der Anlage 1 umfassen alle 2.902 Einträge (vollständig ausgewertet am 23.12.2026) und liegen höchstens 1,2 % neben den DJV-Zahlen. Die Werte der Anlage 2 sind über alle 268 Bezirke summiert; zwei Bezirke haben keine Flächenangabe. **Berichtigung 23.12.2026:** Anlage 1 enthält die Landesjagdbezirke schon. Alle 268 Zeilen der Anlage 2 stehen dort mit gleicher Strecke und gleicher Fläche. Frühere Fassungen addierten beide Anlagen und kamen so auf rund 52.900 Stück und 1,58 Mio. ha.
+
+**Jagdfläche Thüringens: rund 1,43 Mio. ha.** Gemeint ist die Fläche aller Jagdbezirke einschließlich Landeswald, ohne Flächen außerhalb der Jagdbezirke.
+
+| Beleg | Fläche | Stand |
+|---|---|---|
+| amtliche Liste aller Jagdbezirke, eigene Summe [tlt-2023-drs-7-8489-rehwildstrecke, Anlage 1] | 1.398.135 ha, davon Landeswald 13 % | 2022/23 |
+| Umweltministerium, über die Presse [bauernzeitung-2026-jagdstrecke-th] | 1,43 Mio. ha | 2026 |
+| WILD-Berichte [djv-2021-wild-bericht-2019, S. 6; djv-2025-wild-bericht-2023, S. 6] | 1.434.169 ha | 2019 und 2023 |
+| Fachaufsatz [mueller-2014-jagdgesetzgebung-thueringen, S. 84] | 1,4 Mio. ha, 89 % der Landesfläche | um 2013 |
+| WILD-Bericht 2021 [djv-2023-wild-bericht-2021, S. 6], **nicht verwendet** | 1.569.199 ha, rund 97 % der Landesfläche | 2021 |
+
+Mit 42.108 Stück ergeben sich 2,94 Rehe je 100 ha und Jahr (2,94–3,01 über die Spanne der Fläche). Mit der nicht verwendeten Fläche wären es 2,68. Offen bleibt, warum die amtliche Liste 2 bis 3 % unter der Landesangabe liegt.
 
 **Drückjagd-Beispiel.** In den Landesjagdbezirken des Forstamts Oberhof (Forstamtsfläche 27.760 ha) wurden in 16 Drückjagden von Januar 2016 bis November 2017 insgesamt 239 Stück erlegt, im Mittel rund 15 Stück je Jagd [tlt-2017-drs-6-4860-jagd-suedthueringen, S. 2].
 
-**Jahresstrecken Thüringen 2014/15–2024/25 nach DJV (einschließlich Fallwild, Ergänzung 20.12.2026)** [djv-2026-jahresstrecken-laender, Zeile Thüringen]:
+**Jahresstrecken Thüringen 2014/15–2025/26 (einschließlich Fallwild)** [djv-2026-jahresstrecken-laender, Zeile Thüringen; 2025/26: ljv-th-2026-jagdstrecke-2025-26, Tab. 1]:
 
 | Jagdjahr | Schwarzwild | Rehwild | Rotwild | Damwild | Muffelwild |
 |---|---|---|---|---|---|
@@ -74,29 +86,36 @@ Die Summen der Anlage 1 beruhen auf 2.856 von 2.902 Tabellenzeilen; Zeilen mit V
 | 2022/23 | 27.216 | 42.108 | 6.500 | 1.995 | 1.857 |
 | 2023/24 | 30.695 | 42.210 | 6.882 | 2.173 | 2.187 |
 | 2024/25 | 34.934 | 41.063 | 6.382 | 2.156 | 1.918 |
+| 2025/26 | 33.464 | 45.366 | 6.724 | 2.386 | 2.044 |
 
-Widersprüche: Beim Rotwild stimmen DJV und Landtag 2015/16–2021/22 überein, 2014/15 nicht (5.293 gegen 5.544). Beim Rehwild liegt der DJV-Wert 2022/23 (42.108) nahe der Landtagssumme **ohne** Landesjagdbezirke (41.549) und weit unter der Gesamtsumme (~52.900). Ob der DJV den Landeswald nicht mitzählt oder die Landtagszahlen anders abgegrenzt sind, ist ungeklärt; die Differenz wird nicht geglättet. Die DJV-Reihe ist deshalb für Trends, nicht für absolute Rehwildzahlen zu verwenden. Kennungen `wi-strecke-th-djv-*` in `wissen/zahlen/wild-jagd.json`.
+Widersprüche: Beim Rotwild stimmen DJV und Landtag 2015/16–2021/22 überein, 2014/15 nicht (5.293 gegen 5.544). Beim Rehwild enthält die DJV-Reihe den Landeswald: 2022/23 erlegten private Jagdbezirke 30.294 und der Fiskus 11.812 Stück, zusammen 42.106 [ljv-th-2026-jagdstrecke-2025-26, Tab. 3]; der DJV nennt 42.108. Kennungen `wi-strecke-th-djv-*` in `wissen/zahlen/wild-jagd.json` und `wi-strecke-th-ljvt-*` in `wissen/zahlen/wilddichten.json`.
 
-**Schwarzwilddichte, aus der Strecke zurückgerechnet (Ergänzung 23.12.2026, Schätzung).** Im Mittel der elf Jagdjahre 2014/15–2024/25 lag die Strecke bei 33.822 Stück, das sind 2,14 je 100 ha Jagdfläche (schwächstes Jahr 1,64, stärkstes 2,90). 2013/14 waren es 1,49. Was das für den Bestand heißt, hängt am Zuwachs:
+**Schwarzwilddichte, aus der Strecke zurückgerechnet (Ergänzung 23.12.2026, Schätzung).** Im Mittel der elf Jagdjahre 2014/15–2024/25 lag die Strecke bei 33.822 Stück, das sind 2,37 je 100 ha Jagdfläche (schwächstes Jahr 1,81, stärkstes 3,20). 2013/14 waren es 1,64, 2025/26 2,34. Was das für den Bestand heißt, hängt am Zuwachs:
 
 | Weg | Frühjahrsdichte (Stück/100 ha) | Grundlage |
 |---|---|---|
-| Zuwachs 200 % (Literaturwert, gute Jahre) | 1,2 | `wi-zuwachs-schwarzwild-gesamtbestand` |
-| gemessener Nettozuwachs 115 % | 2,1 | Nordostpolen 2012/13 [bobek-2021-drueckjagd-dichte-wildschwein-polen, S. 936–937] |
-| Strecke etwa die Hälfte des Winterbestands | 4,3 | Pfälzerwald: Strecke 2,4 je km² bei 4,5–5,0 Sauen je km² [ebert-2012-wildschwein-kot-dna-pfaelzerwald, S. 144–148] |
+| Zuwachs 200 % (Literaturwert, gute Jahre) | 1,3 | `wi-zuwachs-schwarzwild-gesamtbestand` |
+| gemessener Nettozuwachs 115 % | 2,3 | Nordostpolen 2012/13 [bobek-2021-drueckjagd-dichte-wildschwein-polen, S. 936–937] |
+| Strecke etwa die Hälfte des Winterbestands | 4,7 | Pfälzerwald: Strecke 2,4 je km² bei 4,5–5,0 Sauen je km² [ebert-2012-wildschwein-kot-dna-pfaelzerwald, S. 144–148] |
 
 Ein Bestandsmodell für Mitteleuropa kommt ohne Jagd auf einen Wachstumsfaktor von 0,83 in schlechten und 1,44 in guten Jahren [vetter-2020-wildschwein-klima-populationsmodell, Ergebnisse]. Darin steckt die natürliche Sterblichkeit des ganzen Jahres; der Zuwachs bis zur Jagdzeit ist höher.
 
-Zum Vergleich: Vier deutsche Gebiete mit Kamerafallen kamen auf 2,3–3,4 Sauen je km² [enetwild-2026-schwarzwild-dichtemodell, Tabelle der EOW-Dichten]. Das europäische Modellraster ergibt für Thüringen 4,35, geht aber von der höchsten Jahresstrecke aus und ist nach Angabe der Verfasser in Deutschland uneinheitlich [ebd.]. Eine Thüringer Zählung wurde nicht gefunden, ebenso keine Strecke für 2025/26. Die beiden oberen Zeilen der Tafel rechnen mit einer Dämpfung des Zuwachses um 11 % wie das Wildmodul.
+Zum Vergleich: Vier deutsche Gebiete mit Kamerafallen kamen auf 2,3–3,4 Sauen je km² [enetwild-2026-schwarzwild-dichtemodell, Tabelle der EOW-Dichten]. Das europäische Modellraster ergibt für Thüringen 4,35, geht aber von der höchsten Jahresstrecke aus und ist nach Angabe der Verfasser in Deutschland uneinheitlich [ebd.]. **Messung in Thüringen:** Im Nationalpark Hainich ergab die Kotgenetik 2018 rund 12 Sauen je 100 ha [nlp-hainich-2026-losung-schwarzwild], mindestens 7,4 [wuh-2019-schwarzwild-hainich]. Das ist ein kaum bejagtes Laubwaldgebiet und kein Landeswert.
 
-**Raster für Reh und Rotwild** [enetwild-2026-wiederkaeuer-dichtemodell]: Reh im Landesmittel 5,6 Stück je 100 ha, Rotwild 0,9. Die Verfasser haben für das Reh keine tragfähige Eichung; die Zahl passt zur Rückrechnung aus der Strecke (6,3), bestätigt sie aber nicht. Kennungen `wd-raster-th-*`.
+**Trägt der polnische Zuwachs?** Deutsche Quellen nennen 203 bis 262 % [lazbw-schwarzwild-biologie-management, PDF-S. 28]. Das sind aber Rechenwerte aus der Fruchtbarkeit, keine Zählungen vor und nach der Jagd. Bei 220 % müssten jährlich 69 % der Sauen sterben, damit der Bestand gleich bleibt; gemessen sind 54 % [ebd., PDF-S. 51]. Ein an deutschen Beständen gemessener Nettozuwachs fehlt. Der polnische Wert bleibt deshalb die beste Messung. Mit ihm ergeben sich 2,3 Stück je 100 ha, mit den anderen Wegen 1,3 bis 4,7. Die beiden oberen Zeilen der Tafel rechnen mit einer Dämpfung des Zuwachses um 11 % wie das Wildmodul.
 
-**Rehwild in Altersklassen.** In Slowenien waren 94 % der Schmalrehe und 99 % der jüngeren bis mittelalten Geißen fruchtbar, mit 1,58 und 1,93 Gelbkörpern [flajsman-2017-reh-koerpermasse-fruchtbarkeit, Ergebnisse]. In Südostnorwegen starben je Jahr 26 % der Kitze durch den Fuchs und 13 % durch den Luchs; Kitze überlebten zu 27 %, Jährlinge zu 38 %, Erwachsene zu 51 % [melis-2013-rehsterblichkeit-luchs-fuchs-jagd, Tab. 2]. Mit solchen Verlusten ließe sich die Thüringer Strecke bei der zurückgerechneten Dichte nicht halten. Ein Rehmodell mit Luchs, Fuchs und Jagd nach diesen Raten zeigt, wie empfindlich ein Bestand auf einen gleichbleibenden Abschussanteil reagiert [carpentier-2026-reh-luchs-matrixmodell, Ergebnisse]. Entweder sind die Verluste hier geringer oder es stehen mehr Rehe im Land. Beides ist offen.
+**Raster für Reh und Rotwild** [enetwild-2026-wiederkaeuer-dichtemodell]: Reh im Landesmittel 5,6 Stück je 100 ha, Rotwild 0,9. Die Verfasser haben für das Reh keine tragfähige Eichung; die Zahl passt zur Rückrechnung aus der Strecke (5,5), bestätigt sie aber nicht. Gemessen wurden im Ziegelrodaer Forst an der Thüringer Grenze 3,95 Rehe je 100 ha [tud-2018-rehdichte-ziegelroda, S. 12–14]. Kennungen `wd-raster-th-*`.
+
+**Rehwild in Altersklassen.** In Slowenien waren 94 % der Schmalrehe und 99 % der jüngeren bis mittelalten Geißen fruchtbar, mit 1,58 und 1,93 Gelbkörpern [flajsman-2017-reh-koerpermasse-fruchtbarkeit, Ergebnisse]. In Südostnorwegen starben je Jahr 26 % der Kitze durch den Fuchs und 13 % durch den Luchs; Kitze überlebten zu 27 %, Jährlinge zu 38 %, Erwachsene zu 51 % [melis-2013-rehsterblichkeit-luchs-fuchs-jagd, Tab. 2]. Mit solchen Verlusten ließe sich die Thüringer Strecke bei der zurückgerechneten Dichte nicht halten. Ein Rehmodell mit Luchs, Fuchs und Jagd nach diesen Raten zeigt, wie empfindlich ein Bestand auf einen gleichbleibenden Abschussanteil reagiert [carpentier-2026-reh-luchs-matrixmodell, Ergebnisse].
+
+**Kitzverluste bis zur Jagdzeit (Ergänzung 23.12.2026).** Der beste deutsche Beleg stammt von der Schwäbischen Alb: Dort starben bis 1. September im Mittel 24 % der Kitze, je nach Jahr 9 bis 58 %; von 89 markierten überlebten 78 % [pegel-2000-rehwildprojekt-borgerhau, S. 59–65]. In Südostnorwegen starben bis 25. September 34 % (20 % im Waldgebiet, 42 % im Süden), meist durch den Fuchs [panzacchi-2007-fuchs-rehkitz-diss, Tab. 1]. Das Rehmodell braucht für die Strecke ein Überleben von 95 %. Auf der Alb kam das beste von sechs Jahren auf 91 %.
+
+Auch der Zuwachs selbst war kleiner als die Verordnung annimmt: 0,95 Kitze je weibliches Stück einschließlich Schmalrehe statt 1,20 [pegel-2000-rehwildprojekt-borgerhau, S. 59–65]. Bei gleicher Strecke spricht das eher für mehr Rehe als für geringere Verluste. Mit einem Überleben von 76 bis 78 % wären es rund 6,7 bis 6,9 statt 5,5 Rehe je 100 ha (eigene Rechnung). Die gemessene Dichte im Ziegelrodaer Forst liegt allerdings darunter. Entschieden ist die Frage damit nicht.
 
 ## Streitpunkte
 
 - Die Zuwachsraten der Verordnung sind Konventionen. Tatsächliche Zuwachsraten hängen von Lebensraum, Witterung und Prädatoren ab; dafür wurden keine Thüringer Messungen gelesen. Zum Vergleich: Beim dänischen Totalabschuss auf Kalø (1950) trugen Ricken über zwei Jahre im Mittel 1,8 Kitze, alle 46 untersuchten Ricken waren trächtig; der Autor errechnete einen theoretischen Zuwachs von 62 % des Gesamtbestands im Jahr und eine Abwanderung von 60–80 Rehen im Jahr, weil vorher nur rund 16 Rehe jährlich erlegt worden waren [andersen-1953-reh-kaloe-totalabschuss, S. 139–144, Zusammenfassung]. Bei 122 weiblichen unter 213 Rehen entspricht das grob 110 % des weiblichen Bestands (eigene Rechnung), also der Größenordnung der Thüringer Regel. Über viele Arten großer Pflanzenfresser überleben im Mittel nur rund 52 % der Jungtiere das erste Jahr, erwachsene Weibchen zu rund 87 %; die Schwankung des Zuwachses geht vor allem auf die Jungtiere zurück (beim Reh in Chizé 94 %) [gaillard-2000-fitness-populationsdynamik-grossherbivoren, S. 372–376, Tab. 2].
-- Der Rehwildabschuss je 100 ha ist in den Landesjagdbezirken etwa doppelt so hoch wie im übrigen Land (eigene Berechnung). Ob das an höheren Beständen, intensiverer Jagd oder anderen Waldanteilen liegt, lässt sich aus den Daten nicht ablesen.
+- Der Rehwildabschuss je 100 ha ist in den Landesjagdbezirken mehr als doppelt so hoch wie im übrigen Land (6,0 gegen 2,5) (eigene Berechnung). Ob das an höheren Beständen, intensiverer Jagd oder anderen Waldanteilen liegt, lässt sich aus den Daten nicht ablesen.
 
 ## Bedeutung für Waldbesitzer
 
@@ -106,10 +125,10 @@ Die Abschusshöhe muss mindestens den Zuwachs abschöpfen, sonst wächst der Bes
 
 - Bestandsmodell: Zuwachs = Rate × weiblicher Frühjahrsbestand (Rehwild 1,2; Rot-, Dam-, Muffelwild 0,75); Kennungen `jagd-zuwachsrate-*-th`.
 - Abschussgliederung als Verteilung auf Klassen; Kennungen `jagd-abschussgliederung-*`.
-- Rehwildstrecke 3 bzw. 6 Stück je 100 ha und Jahr als Kalibrierwerte für normale bzw. waldorientierte Bejagung (Schätzung).
+- Rehwildstrecke 2,9 (Landesmittel) bzw. 6 Stück je 100 ha und Jahr als Kalibrierwerte für normale bzw. waldorientierte Bejagung (Schätzung).
 
 ## Offene Fragen
 
-- Amtliche Thüringer Jagdstrecken 2023/24 bis 2025/26 aller Schalenwildarten, besonders Schwarzwild, Dam- und Muffelwild.
-- Gemessene Wilddichten (zum Beispiel Fotofallen- oder Losungszählungen) in Thüringen.
+- Amtlicher Bericht des Ministeriums zu den Jagdstrecken; bisher liegen Verbandstabellen vor.
+- Gemessene Wilddichten in bejagten Thüringer Revieren; Ergebnis der zweiten Losungszählung im Nationalpark Hainich.
 - Messwerte zu Zuwachsraten aus mitteleuropäischer Wildforschung statt Verordnungswerten; gelesen sind bisher nur der dänische Totalabschuss von 1950 und eine internationale Übersicht (siehe Streitpunkte).

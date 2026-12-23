@@ -47,7 +47,7 @@ Stand 2026-12-22 (Nachträge zu 2, 9, 11, 15 und 20–22). Je Lücke: Ersatz im 
 
 ## Nachtrag Wilddichten und Sinne 23.12.2026
 
-29. **Schwarzwild in Thüringen: gemessene Dichte und Zuwachs.** Betrifft auch Nr. 7. Ersatz: Zuwachs 115 % aus Nordostpolen, Dichte aus der Strecke zurückgerechnet (`sa-schwarz-stand`, Spanne 1,2–4,3). Weg: öffentlich (Kamerafallen, Forschungsberichte), sonst Anfrage.
-30. **Kitzüberleben beim Reh bis zur Jagdzeit im Mittelgebirge.** Ersatz: aus Strecke und Dichte geeicht (0,95), auffällig hoch gegen norwegische Messwerte. Weg: öffentlich (Kitzmarkierung).
+29. **Schwarzwild in Thüringen: gemessene Dichte und Zuwachs.** Betrifft auch Nr. 7. Ersatz: Zuwachs 115 % aus Nordostpolen, Dichte aus der Strecke zurückgerechnet (`sa-schwarz-stand`, Spanne 1,3–4,7). Weg: öffentlich (Kamerafallen, Forschungsberichte), sonst Anfrage.
+30. **Kitzüberleben beim Reh bis zur Jagdzeit im Mittelgebirge.** Ersatz: aus dem Zuwachs der Verordnung geeicht (0,95), auffällig hoch gegen Messwerte aus Norwegen (0,66) und von der Schwäbischen Alb (0,76–0,78, `wd-reh-kitzverlust-borgerhau`, `wd-reh-kitzueberleben-borgerhau-markiert`). Weg: öffentlich (Kitzmarkierung).
 31. **Risse je Luchs nach Rehdichte.** Ersatz: angenommene Halbsättigung im Zusatzmodul Rehbestand. Weg: Literatur (Nilsen u. a. 2009).
 32. **Bemerken des Jägers**: Reaktion auf pirschende und sitzende Menschen, Wirkung von Windrichtung und Windstärke je Art, Reichweite der Witterung, Lautstärke von Schritten. Ersatz: Annahmen im Zusatzmodul Wahrnehmung, geeicht an Fluchtdistanzen vor gehenden Menschen. Weg: öffentlich, eigene Auswertung.

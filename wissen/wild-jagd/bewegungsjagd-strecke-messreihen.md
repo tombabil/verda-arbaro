@@ -4,7 +4,7 @@ thema: wild-jagd
 status: umstritten
 stand: 2026-12-22
 geltung: Deutschland (Messwerte Rheinland-Pfalz, Bayern, Baden-Württemberg, Berlin, Sachsen); Vergleich Niederösterreich, Italien, Polen; Folgerungen für Thüringen
-quellen: [hohmann-2018-jagdruhe-pfaelzerwald, lang-2010-bewegungsjagd-rehe-kastl, goll-2025-jagdkonzept-mottingeramt, scillitani-2010-drueckjagd-raumverhalten-wildschwein, bobek-2021-drueckjagd-dichte-wildschwein-polen, linderoth-2008-aufwand-schwarzwildjagd, bwlt-2025-drs-17-8691-drueckjagden-boeblingen, hupe-2020-bejagungsstrategien-berlin, varuzza-2023-hunde-strecke-wildschwein, bwlt-2011-drs-14-7438-bewegungsjagd, sachsenforst-2023-rotwildmanagement-pro-waldumbau, schoenfeld-mueller-2017-rehwild-zaehltreiben, deutz-pless-2006-oebf-stoeberjagd-wildbret, spichale-engel-2010-ansitzdrueckjagd, sigmund-2018-schwarzwildbewirtschaftung-bw, thueringenforst-2026-allgemeines-jagd, bylt-2020-drs-18-9322-saufang-nachtziel, heute-2022-rehwildprojekt-nrw, tlt-2017-drs-6-4860-jagd-suedthueringen, tlt-2023-drs-7-8489-rehwildstrecke]
+quellen: [hohmann-2018-jagdruhe-pfaelzerwald, lang-2010-bewegungsjagd-rehe-kastl, goll-2025-jagdkonzept-mottingeramt, scillitani-2010-drueckjagd-raumverhalten-wildschwein, bobek-2021-drueckjagd-dichte-wildschwein-polen, linderoth-2008-aufwand-schwarzwildjagd, bwlt-2025-drs-17-8691-drueckjagden-boeblingen, hupe-2020-bejagungsstrategien-berlin, varuzza-2023-hunde-strecke-wildschwein, bwlt-2011-drs-14-7438-bewegungsjagd, sachsenforst-2023-rotwildmanagement-pro-waldumbau, schoenfeld-mueller-2017-rehwild-zaehltreiben, deutz-pless-2006-oebf-stoeberjagd-wildbret, spichale-engel-2010-ansitzdrueckjagd, sigmund-2018-schwarzwildbewirtschaftung-bw, thueringenforst-2026-allgemeines-jagd, bylt-2020-drs-18-9322-saufang-nachtziel, heute-2022-rehwildprojekt-nrw, tlt-2017-drs-6-4860-jagd-suedthueringen, tlt-2023-drs-7-8489-rehwildstrecke, lanuv-2020-damwild-brachter-wald, nnz-2025-gesellschaftsjagden-thueringenforst, ljv-th-2026-jagdstrecke-2025-26]
 ---
 
 # Strecke von Bewegungsjagden: Messreihen und Modellprüfung
@@ -96,6 +96,10 @@ Dichte und Strecke stammen im Pfälzerwald aus verschiedenen Jahren. Die Werte s
 
 Maschinenwerte: `../zahlen/bewegungsjagd-strecke.json`, Kennungen `bjs-*`.
 
+**Damwild (Ergänzung 23.12.2026).** Im eingezäunten Brachter Wald (Nordrhein-Westfalen, 855 ha, rund 40 Stück je 100 ha) brachten drei Jagden im Jahr mit im Schnitt 50 Schützen und 20 Hunden je 24 Stück Damwild und 2 Sauen [lanuv-2020-damwild-brachter-wald, S. 26–29]. Das sind 2,8 Stück Damwild je 100 ha, 0,5 je Schütze und rund 7 % des Bestands je Jagd (eigene Rechnung).
+
+**Thüringer Landeswald.** Im Winter 2024/25 gab es rund 300 Ansitz-Drückjagden auf rund 190.000 ha. Sie brachten rund die Hälfte der Strecke, beim Schwarzwild bis zu 70 % [nnz-2025-gesellschaftsjagden-thueringenforst]. Bei 21.721 Stück Schalenwild im Fiskuswald 2024/25 [ljv-th-2026-jagdstrecke-2025-26, Tab. 3] ergibt das grob 36 Stück je Jagd (eigene Rechnung, obere Schätzung: Bundesforst und Fallwild sind enthalten).
+
 ## Berichtigungen
 
 - `ja-bj-strecke-je-schuetze` (0,25; 0,1–0,5 Stück): Der Höchstwert 0,47 (Schönbuch) zählt 103 Sauen und 70 Rehe zusammen. Für Sauen allein: alt 0,47 → neu 0,28; für Rehe 0,19 [bwlt-2025-drs-17-8691-drueckjagden-boeblingen, S. 2]. Böblingen (0,24) bezieht sich auf 400–1.700 ha. Die Prüfung des Wildmoduls hat dagegen 140 ha angenommen.
@@ -138,11 +142,11 @@ Das Modul liefert damit für Jagden nach Pfälzer oder niederösterreichischem M
 1. **Flächenbezug im Test.** Die Böblinger Prüfung im Modul nimmt 140 ha an, die Jagden umfassten aber 400–1.700 ha. Der Vergleichswert 0,1–0,5 enthält außerdem Rehe (siehe Berichtigung).
 2. **Fehler im Hundeterm (Schwarzwild).** $h_S = 0{,}063 \cdot (\min(H/100\,\text{ha}; 8{,}7) - 4{,}5) \cdot A/100$ wird negativ, sobald weniger als 4,5 Hunde je 100 ha jagen. Weil er mit der Fläche wächst, löscht er die Strecke großer Jagden aus. Beispiel: 21 Schützen, 7 Hunde, 5 Sauen je 100 ha ergeben auf 100 ha 0,92 Sauen, auf 400 ha 0,38 und auf 1.000 ha 0. Die belegte Größe (`jv-hund-strecke-je-hund-sw`) gilt je Hund und Jagd, nicht je Hund und 100 ha. Im Apennin war gar keine Hundewirkung messbar.
 3. **Bezug je Treiben statt je Jagd (Schwarzwild).** $p_\text{Bezug}$ = 0,148 stammt aus einzelnen polnischen Treiben von 75–100 ha. Ein polnischer Jagdtag brachte rund 18–21 Sauen. Für eine dreistündige deutsche Jagd ist der Pfälzer Wert von rund 0,20 bei gemessener Dichte der bessere Bezug.
-4. **Bezugsdichte (Reh, Rotwild).** Der Bezug teilt die Pfälzer Strecke durch die Thüringer Referenzdichte (6,28 Rehe, 4,23 Rotwild je 100 ha), nicht durch die Pfälzer Messung (4,5 bzw. 3,5). Dadurch ist $p_\text{Bezug}$ beim Reh um rund 30 % zu klein (0,056 statt 0,078) und beim Rotwild um rund 20 % (0,19 statt 0,23).
+4. **Bezugsdichte (Reh, Rotwild).** Der Bezug teilt die Pfälzer Strecke durch die Thüringer Referenzdichte (damals 6,28 Rehe, seit der Berichtigung der Jagdstrecke 5,51; 4,23 Rotwild je 100 ha), nicht durch die Pfälzer Messung (4,5 bzw. 3,5). Dadurch ist $p_\text{Bezug}$ beim Reh um rund 30 % zu klein (0,056 statt 0,078) und beim Rotwild um rund 20 % (0,19 statt 0,23).
 
 Die große Lücke bei Kastl und Berlin erklären diese vier Punkte nicht. Dort liegt die **Anlauf- und Schussquote** um ein Vielfaches über der Pfälzer Quote. Das Modul kennt für Rehe keinen Einfluss von Hunden oder Jagdform; die Schützendichte allein (Elastizität 0,8) kann den Unterschied nicht erzeugen. Kastl hatte sogar weniger Stände je 100 ha (9,2) als der Pfälzerwald.
 
-**Flächenbezug der Dichte im Spiel.** Die Referenzdichten des Moduls beziehen sich auf 100 ha Jagdfläche einschließlich Feld (Reh: Thüringer Strecke 3,35 je 100 ha Jagdfläche). Im Landeswald, also fast nur Wald, liegt die Rehstrecke bei 5,8–6,3 je 100 ha [tlt-2023-drs-7-8489-rehwildstrecke, Anlage 2, Kennzahl `jagd-streckendichte-rehwild-th-landesforst`]. Die Drückjagd-Bezüge aus dem Pfälzerwald und aus Polen gelten je 100 ha Wald. Ein Waldrevier im Spiel, das mit der Thüringer Referenzdichte startet, hat damit für eine Drückjagd etwa halb so viel Wild, wie ein Thüringer Wald trägt. Bei Sauen ist der Abstand noch größer: Die Referenzdichte ist 0,84 je 100 ha, gemessen sind 5 im Pfälzerwald und 6,5–12 in Polen.
+**Flächenbezug der Dichte im Spiel.** Die Referenzdichten des Moduls beziehen sich auf 100 ha Jagdfläche einschließlich Feld (Reh: Thüringer Strecke 2,94 je 100 ha Jagdfläche). Im Landeswald, also fast nur Wald, liegt die Rehstrecke bei 5,8–6,3 je 100 ha [tlt-2023-drs-7-8489-rehwildstrecke, Anlage 2, Kennzahl `jagd-streckendichte-rehwild-th-landesforst`]. Die Drückjagd-Bezüge aus dem Pfälzerwald und aus Polen gelten je 100 ha Wald. Ein Waldrevier im Spiel, das mit der Thüringer Referenzdichte startet, hat damit für eine Drückjagd etwa halb so viel Wild, wie ein Thüringer Wald trägt. Bei Sauen ist der Abstand noch größer: Die Referenzdichte ist 0,84 je 100 ha, gemessen sind 5 im Pfälzerwald und 6,5–12 in Polen.
 
 ### Empfohlene Änderungen (Code nicht geändert)
 
@@ -154,7 +158,7 @@ Die große Lücke bei Kastl und Berlin erklären diese vier Punkte nicht. Dort l
 6. **Dichte an der Spielkopplung** (KOPPLUNG, `dichte: W.dichten(revier)`): Für Waldreviere die Dichte je 100 ha Wald übergeben. Die Startwerte eines Waldreviers sollten also nicht die Referenzdichte je 100 ha Jagdfläche sein. Das ist eine Frage der Spielwelt und bleibt offen. Frühjahrsdichte und Bezüge passen zusammen, denn auch die Pfälzer und polnischen Dichten sind Frühjahrs- bzw. Februarwerte.
 
 Mit den Punkten 1–3 ergäbe eine Eigenjagd von 100 ha mit 12 Schützen und 3 h (eigene Rechnung, gleiche Formel):
-- bei Thüringer Referenzdichte rund 0,4 Rehe und 0,14 Sauen (heute 0,29 bzw. 0,05);
+- bei Thüringer Referenzdichte rund 0,4 Rehe und 0,14 Sauen (heute 0,29 bzw. 0,05; gerechnet mit den Referenzdichten vor dem 23.12.2026);
 - bei Walddichten (Reh rund 11, Sau 5 je 100 ha) rund 0,7 Rehe und 0,8 Sauen.
 
 ### Kleine Flächen (75–150 ha Eigenjagd)
@@ -174,9 +178,9 @@ Mit den Punkten 1–3 ergäbe eine Eigenjagd von 100 ha mit 12 Schützen und 3 h
 
 ## Offene Fragen
 
-- Strecke je Bewegungsjagd im Thüringer Landeswald mit Fläche, Schützen, Hunden und Dichte. ThüringenForst erfasst Gesellschaftsjagden nicht gesondert [tlt-2023-drs-7-8489-rehwildstrecke, Antwort zu 7–8]. Gesucht ist auch ein Beitrag des Forstamts Oberhof mit der TU Dresden (Wunschliste).
+- Strecke je Bewegungsjagd im Thüringer Landeswald mit Fläche, Schützen, Hunden und Dichte. ThüringenForst meldet nur Summen (rund 300 Jagden im Winter 2024/25) und erfasst Rehböcke aus Gesellschaftsjagden nicht gesondert [tlt-2023-drs-7-8489-rehwildstrecke, Antwort zu 7–8]. Gesucht ist auch ein Beitrag des Forstamts Oberhof mit der TU Dresden (Wunschliste).
 - Anteil des anwesenden Wildes, der vor die Schützen kommt, gemessen an besenderten Tieren. Für Sauen steht die Studie auf der Wunschliste, für Rotwild gibt es eine gesperrte Telemetriearbeit, für Rehe nichts.
 - Rehdichte in Kastl und Berlin während der Jagden; ohne sie bleibt die Jagdform-Annahme eine Schätzung.
-- Dam- und Muffelwild: keine Strecke je Bewegungsjagd gefunden.
+- Muffelwild: keine Strecke je Bewegungsjagd gefunden. Damwild: nur ein eingezäuntes Gebiet mit sehr hoher Dichte.
 - Strecke einer zweiten Jagd auf derselben Fläche im selben Winter.
 - Wirkung der Treiber auf die Strecke (Apennin und Kampanien ohne Effekt, sonst nichts).

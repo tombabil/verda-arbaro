@@ -10245,7 +10245,7 @@
         },
         {
           "schluessel": "strecke_rehwild_je_100ha",
-          "spanne": [2.96, 3.08],
+          "spanne": [2.48, 2.55],
           "einheit": "Stück/100 ha/Jahr",
           "bezugsjahr": 2022,
           "kennzahl": "jagd-streckendichte-rehwild-th-gjb-ejb",
