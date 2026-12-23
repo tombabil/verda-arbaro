@@ -2,9 +2,9 @@
 titel: Die Jäger – Zahl, Alter, Ausbildung, Jagdschein, Entgelte, Berufsjäger, Zeitbudget
 thema: wild-jagd
 status: schaetzung
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen (Jagdschein, Jagdabgabe, Prüfungen); Deutschland (Befragungen, Tarif); Bayern und Hessen (Entgelte, Eingruppierung Berufsjäger als Vergleich)
-quellen: [djv-2026-zahlen-jagd-jaeger, djv-2018-jagdscheininhaber-ljv-mitglieder, djv-2015-jagdscheingebuehren, djv-2025-verbandsbericht, djv-2022-mitgliederbefragung-grafiken, djv-2021-jungjaegerbefragung-grafiken, tlt-2022-drs-7-6845-jagdschulen, tlt-2024-drs-7-9808-jagdabgabe-bildung, thueringen-2021-leistung-auslaenderjagdschein, ljv-th-2019-thjg-lesefassung, lra-sm-2021-thjgavo-lesefassung, bjagdg-2026, thjg-2025, thueringenforst-2026-jagdmoeglichkeiten, tlt-2017-drs-6-4860-jagd-suedthueringen, baysf-2023-jagdangebot, hlt-2023-drs-20-10944-jagderlaubnisse-hessenforst, bundestag-2025-drs-21-2948-bundesforst-ansitzdrueckjagden, baymbl-2024-607-eingruppierung-berufsjaeger, dbb-2026-entgelttabelle-tv-l, dbb-2026-entgelttabelle-tva-l, bibb-2026-dazubi-revierjaeger, landtag-mv-2023-drs-8-1977-jagd-landeswald]
+quellen: [djv-2026-zahlen-jagd-jaeger, djv-2018-jagdscheininhaber-ljv-mitglieder, djv-2015-jagdscheingebuehren, djv-2025-verbandsbericht, djv-2022-mitgliederbefragung-grafiken, djv-2021-jungjaegerbefragung-grafiken, tlt-2022-drs-7-6845-jagdschulen, tlt-2024-drs-7-9808-jagdabgabe-bildung, thueringen-2021-leistung-auslaenderjagdschein, ljv-th-2019-thjg-lesefassung, lra-sm-2021-thjgavo-lesefassung, bjagdg-2026, thjg-2025, thueringenforst-2026-jagdmoeglichkeiten, tlt-2017-drs-6-4860-jagd-suedthueringen, baysf-2023-jagdangebot, hlt-2023-drs-20-10944-jagderlaubnisse-hessenforst, bundestag-2025-drs-21-2948-bundesforst-ansitzdrueckjagden, baymbl-2024-607-eingruppierung-berufsjaeger, dbb-2026-entgelttabelle-tv-l, dbb-2026-entgelttabelle-tva-l, bibb-2026-dazubi-revierjaeger, landtag-mv-2023-drs-8-1977-jagd-landeswald, gvbl-th-2024-nr6-verwaltungskosten-jagd]
 ---
 
 # Die Jäger
@@ -66,7 +66,7 @@ Alle Werte sind Verbandsangaben; Stichprobe und Gewichtung sind nicht veröffent
 | Aufteilung in Gebühr und Abgabe | 70 € = 35 € + 35 €; 135 € = 45 € + 90 €; 45 € = 25 € + 20 € | eigene Rechnung aus § 9 ThJGAVO; die Rechnung geht genau auf, die Gebührenordnung selbst wurde nicht gelesen |
 | Verwendung der Jagdabgabe, Beispiele | Schulungen zu Jagdbezirkskataster und Jagdwesen 35.558–40.840 € im Jahr; Druck des „Thüringer Jäger“ 16.660–60.594 € im Jahr; Schulungen zum Schwarzwildfang 20.528 € (2022) | [tlt-2024-drs-7-9808-jagdabgabe-bildung, Anlage] |
 | Gesamtkosten der Jagdausbildung | im Mittel 2.160 € (2021); 10 % zahlten unter 1.500 €, 13 % ab 3.000 € | [djv-2021-jungjaegerbefragung-grafiken] (Verbandsbefragung) |
-| Prüfungsgebühr der Thüringer Jägerprüfung | offen | – |
+| Prüfungsgebühr der Thüringer Jägerprüfung | 333 €; eingeschränkte Prüfung 222 €; Wiederholung eines Teils 78 € | [gvbl-th-2024-nr6-verwaltungskosten-jagd, Nr. 4.2.50, S. 129 f.] |
 
 **Schießnachweis.** Wer mit einer Langwaffe an einer Bewegungsjagd teilnimmt, braucht einen höchstens ein Jahr alten Nachweis [thjg-2025, § 29 Abs. 2]. Der Bundesforst verlangt einen Nachweis auf stehende und auf bewegte Ziele [bundestag-2025-drs-21-2948-bundesforst-ansitzdrueckjagden, Antw. 7–8]. Was ein Schießnachweis kostet, ist nicht belegt.
 
@@ -132,6 +132,7 @@ Maschinenwerte in `../zahlen/jagdablauf.json`, Kennungen `ja-jaeger-*`.
 
 ## Streitpunkte
 
+- **Ist der Thüringer Jagdschein teurer geworden?** Die Verwaltungskostenordnung nennt seit 2024 als Gebühr 39 € für den Jahres- und 50 € für den Dreijahresschein [gvbl-th-2024-nr6-verwaltungskosten-jagd, Nr. 4.2.25.1, S. 126 f.]. Mit der Jagdabgabe nach der Lesefassung 2021 wären das rechnerisch 78 € und 150 € (eigene Rechnung, `schaetzung`). Der Jagdverband nennt 2026 weiter 70 € und 135 € [djv-2026-zahlen-jagd-jaeger]. Welcher Betrag erhoben wird, ist ungeklärt; die Kennzahlen bleiben vorerst bei der Verbandsangabe.
 - **Mehr Jäger, mehr Abschuss?** Die Zahl der Jäger steigt. Landesforsten suchen aber Jäger, die Zeit haben und einen Hund führen [thueringenforst-2026-jagdmoeglichkeiten]. Ob mehr Jagdscheininhaber mehr Abschuss im Wald bringen, ist nicht untersucht.
 - **Gastjagd gegen Waldziel.** Die Bayerischen Staatsforsten nehmen Entgelte für Trophäenträger. Hessen-Forst nimmt hohe Pauschalen für Bewegungsjagden. ThüringenForst lehnt Jagdtourismus ab. Welche Strategie dem Wald mehr nützt, ist nicht gemessen.
 
@@ -167,7 +168,7 @@ Maschinenwerte in `../zahlen/jagdablauf.json`, Kennungen `ja-jaeger-*`.
 ## Offene Fragen
 
 - Amtliche Thüringer Zahl der Jagdscheininhaber; Jahreswerte 2018–2024 (DJV-Handbuch, nur gedruckt).
-- Prüfungsgebühr der Thüringer Jägerprüfung (Gebührenverzeichnis) und Kursgebühren Thüringer Jagdschulen.
+- Kursgebühren Thüringer Jagdschulen; tatsächlich erhobener Betrag für den Jagdschein seit 2024 (siehe Streitpunkte).
 - Geltende Dienstordnung Jagd von ThüringenForst mit Entgelten für Pirschbezirke, Schützengeld und Gastjagd.
 - Zahl und Eingruppierung angestellter Berufsjäger in Thüringen; Arbeitgeberkosten.
 - Jagdtage und Ansitzstunden je Jäger aus einer wissenschaftlichen Befragung.

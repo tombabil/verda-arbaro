@@ -19,8 +19,8 @@ Klärt einen Teil der Frage, ob die Gebühren für Grenzvermessungen 2024 geänd
 
 ## Kernaussagen (eigene Worte)
 
-- Die Verordnung vom 20.06.2024 ändert nur Verweise in den Nummern 6.2 und 6.4 und fügt Nummer 9.4 (Vollstreckung von Betretungsrechten) ein. Staffel C und die Gebühren der Grenzwiederherstellung und Abmarkung bleiben unberührt.
+- Die Verordnung vom 20.06.2024 ändert nur Verweise in den Nummern 6.2 und 6.4 und fügt Nummer 9.4 (Vollstreckung von Betretungsrechten) ein. Die Gebühren der Grenzwiederherstellung (Staffel B in der Fassung vom 8. April 2024) und Abmarkung bleiben unberührt.
 
 ## Grenzen
 
-Eine frühere Änderung vom 08.04.2024 (GVBl. S. 77) wurde nicht gelesen.
+Die frühere Änderung vom 08.04.2024 (GVBl. S. 77) mit den geltenden Gebühren steht in `gvbl-th-2024-nr5-kostenordnung-vermessung`.

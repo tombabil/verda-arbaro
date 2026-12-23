@@ -69,5 +69,5 @@ Wie Waldschäden in Geld bewertet werden (etwa Wertverlust einer verbissenen Nat
 ## Offene Fragen
 
 - Gibt es in Thüringen eine Verordnung, die übliche Schutzvorrichtungen bestimmt (§ 45 Abs. 5 ThJG)?
-- Verfahren der Geldbewertung von Verbiss- und Schälschäden im Wald und typische Ersatzbeträge.
+- Verfahren der Geldbewertung von Verbiss- und Schälschäden im Wald und typische Ersatzbeträge; Ablauf, Schätzer und Beispielbeträge aus anderen Ländern stehen in `../berufe/wildschadensschaetzer.md`, Thüringer Beträge fehlen weiter.
 - Wie oft Waldwildschäden in Thüringen tatsächlich gemeldet und ersetzt werden.

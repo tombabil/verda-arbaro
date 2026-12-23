@@ -34,7 +34,7 @@ Thüringen wendet das Bundesmodell an. Ein Gesetzentwurf von 2025 sieht nur getr
 
 **Gewässerunterhaltung in Thüringen (Ergänzung 19.12.2026).** Gewässer erster Ordnung unterhält das Land, Gewässer zweiter Ordnung seit 2020 Gewässerunterhaltungsverbände. Deren Mitglieder sind die Gemeinden, nicht die Grundeigentümer; das Land trägt die Kosten über Zuweisungen vollständig [thuerwg-2026-gewaesserunterhaltung, §§ 31 Abs. 1–3, 32 Abs. 1]. Waldbesitzer zahlen daher keinen laufenden Unterhaltungsbeitrag je ha. Herangezogen werden kann nur, wer mit seinem Grundstück, einer Anlage oder einer Einleitung die Unterhaltung verteuert; er trägt dann die Mehrkosten und kann auf Antrag Verbandsmitglied werden [thuerwg-2026-gewaesserunterhaltung, § 31 Abs. 3 und 6].
 
-**Berufsgenossenschaft** [sgb-vii-2026, § 123]: Die landwirtschaftliche Berufsgenossenschaft ist für Unternehmen der Land- und Forstwirtschaft zuständig (Abs. 1 Nr. 1), auch für Jagden (Nr. 5); Träger ist die SVLFG. Beitragsmaßstäbe und -höhen stehen in der Satzung der SVLFG, die nicht gelesen wurde.
+**Berufsgenossenschaft** [sgb-vii-2026, § 123]: Die landwirtschaftliche Berufsgenossenschaft ist für Unternehmen der Land- und Forstwirtschaft zuständig (Abs. 1 Nr. 1), auch für Jagden (Nr. 5); Träger ist die SVLFG. Beitragsmaßstäbe und -höhen stehen in der Satzung der SVLFG; Auswertung in `../alltag/unfallversicherung-svlfg.md`.
 
 **Einkommensteuer** [estg-2026]:
 
@@ -107,7 +107,7 @@ Laufende Kosten eines kleinen Waldes sind vor allem Grundsteuer und Berufsgenoss
 
 ## Offene Fragen
 
-- Beitragsmaßstab und typische Beitragshöhe der SVLFG für kleine Waldflächen (Satzung nicht gelesen).
+- Typische Beitragshöhe der SVLFG für kleine Waldflächen: siehe `../alltag/unfallversicherung-svlfg.md`.
 - Thüringer Grundsteuer A: Hebesatz einzelner Gemeinden (TLS-Datenbank nicht abgefragt); Rundung des Messbetrags; ob der Gesetzentwurf Drs. 8/1269 beschlossen wurde.
 - Beiträge sonstiger Wasser- und Bodenverbände in Thüringen (Wasserverbandsgesetz, Meliorationsverbände) nicht geprüft; Gewässerunterhaltung ist geklärt.
 - Stiftung als Waldeigentümerin: Grundzüge im Eintrag `wissen/betrieb/rechtsformen-stiftungen-eigentum.md`; der selbst bewirtschaftete Forstbetrieb gemeinnütziger Stiftungen ist von Körperschaft- und Gewerbesteuer ausgenommen [kstg-2026, § 5 Abs. 1 Nr. 9 Satz 3; gewstg-2026, § 3 Nr. 6]; offen bleiben Nebentätigkeiten.

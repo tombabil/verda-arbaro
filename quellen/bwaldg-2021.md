@@ -42,3 +42,9 @@ Bundesrahmen für Wald und Forstwirtschaft. Hier genutzt für die kartellrechtli
 Nicht amtliche konsolidierte Lesefassung; verbindlich ist das Bundesgesetzblatt. Keine Rechtsberatung.
 
 Prüfvermerk 20.12.2026 (Themenblock BWaldG-Novelle): § 43 BWaldG lautet nach der Lesefassung mit Abgleich vom 20.12.2026 unverändert (Ordnungswidrigkeit nur bei Verletzung der Auskunftspflicht nach § 42 Abs. 1, Geldbuße bis 10.000 Euro; Text unverändert seit mindestens 10.06.2019). Die im Referentenentwurf vom 31.10.2024 vorgesehene Neufassung (`bmel-2024-refe-4-aend-bwaldg`) ist also nicht Gesetz geworden.
+
+Ergänzung 23.12.2026 (Themenblock Berufe; über nu:legal gelesen, unverändert seit mindestens 10.06.2019):
+
+- § 18 Abs. 1: Eine Forstbetriebsgemeinschaft wird auf Antrag anerkannt, wenn sie juristische Person des Privatrechts ist, die Bewirtschaftung wesentlich verbessert, in der Regel mindestens sieben Mitglieder hat, wesentlichen Wettbewerb am Holzmarkt bestehen lässt und ihre Satzung Aufgabe, Finanzierung, Überwachung und Ordnungsmittel regelt. Hat sie den Holzabsatz zur Aufgabe, muss die Satzung die Mitglieder verpflichten, ihr Verkaufsholz ganz oder teilweise über sie anbieten zu lassen. Bei Genossenschaft und wirtschaftlichem Verein ist die Kündigung frühestens zum Ende des dritten vollen Geschäftsjahres mit mindestens einem Jahr Frist möglich.
+- § 37: Forstwirtschaftliche Vereinigungen sind privatrechtliche Zusammenschlüsse von Forstbetriebsgemeinschaften und ähnlichen Verbänden; erlaubt sind nur Beratung, Absatzkoordination, Aufbereitung und Lagerung, Vermarktung sowie Maschineneinsatz.
+- § 38 Abs. 2: Einzelne Grundbesitzer können ausnahmsweise mit Zulassung der Behörde beitreten.

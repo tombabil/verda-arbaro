@@ -4,14 +4,14 @@ thema: alltag
 status: belegt
 stand: 2026-12-23
 geltung: Thüringen (ThürVermGeoG, ThürVwKostOVerm, ThürNRG, ThürWaldG); BGB bundesweit
-quellen: [bgb-2026, thuervermgeog-2018, thuervwkostoverm-2016, thuernrg-2024-tmmjv-broschuere, thuerwaldg-2026-amtlich, gvbl-th-2024-nr10-kostenordnung]
+quellen: [bgb-2026, thuervermgeog-2018, thuervwkostoverm-2016, thuernrg-2024-tmmjv-broschuere, thuerwaldg-2026-amtlich, gvbl-th-2024-nr10-kostenordnung, gvbl-th-2024-nr5-kostenordnung-vermessung, thuergoebvi-2024]
 ---
 
 # Grenzen, Grenzsteine, Vermessungskosten und Grenzabstände in Thüringen
 
 ## Kurzfassung
 
-Im Wald sind Grenzen oft verwachsen oder Grenzsteine verschwunden. Thüringen unterscheidet die erstmalige **Grenzfeststellung** von der **Grenzwiederherstellung** (eine bekannte Grenze wird wieder aufgesucht) und der **Abmarkung** (Setzen von Grenzzeichen) [thuervermgeog-2018, §§ 10, 13, 14]. Die Gebühren hängen vom Bodenrichtwert, der Zahl der Grenzpunkte und der Grenzlänge ab; nach der bis April 2024 geltenden Fassung der Kostenordnung begann eine Grenzwiederherstellung bei Wald mit Bodenrichtwerten unter 5 €/m² bei 540 € Grundaufwand plus Vorbereitung und Zuschlägen, alles ohne Umsatzsteuer [thuervwkostoverm-2016, Nr. 9.1.1, 10.1.2, Staffel C]. Die Kostenordnung wurde 2024 geändert; ob die Beträge noch gelten, ist nicht geprüft. Wer neuen Wald anlegt oder verjüngt, muss nach Thüringer Nachbarrecht Abstände von 1,5 m (zu Wald) bis 30 m (zu bebaubaren Grundstücken) halten [thuernrg-2024-tmmjv-broschuere, § 49 ThürNRG]; umgekehrt müssen neue Gebäude 30 m vom Wald entfernt bleiben [thuerwaldg-2026-amtlich, § 26 Abs. 5].
+Im Wald sind Grenzen oft verwachsen oder Grenzsteine verschwunden. Thüringen unterscheidet die erstmalige **Grenzfeststellung** von der **Grenzwiederherstellung** (eine bekannte Grenze wird wieder aufgesucht) und der **Abmarkung** (Setzen von Grenzzeichen) [thuervermgeog-2018, §§ 10, 13, 14]. Die Gebühren hängen vom Bodenrichtwert, der Zahl der Grenzpunkte und der Grenzlänge ab; seit dem 27. April 2024 beginnt eine Grenzwiederherstellung bei Wald mit Bodenrichtwerten bis 5 €/m² bei 685 € Grundaufwand plus Unterlagen und Zuschlägen, alles ohne Umsatzsteuer [gvbl-th-2024-nr5-kostenordnung-vermessung, Anlage Nr. 6.1.1, 7.1.2, Staffel B]. Wer neuen Wald anlegt oder verjüngt, muss nach Thüringer Nachbarrecht Abstände von 1,5 m (zu Wald) bis 30 m (zu bebaubaren Grundstücken) halten [thuernrg-2024-tmmjv-broschuere, § 49 ThürNRG]; umgekehrt müssen neue Gebäude 30 m vom Wald entfernt bleiben [thuerwaldg-2026-amtlich, § 26 Abs. 5].
 
 ## Grundlagen
 
@@ -42,20 +42,22 @@ Im Wald sind Grenzen oft verwachsen oder Grenzsteine verschwunden. Thüringen un
 
 **Gebäudeabstand zum Wald:** 30 m; Ausnahmen genehmigt die untere Forstbehörde. Schließt eine Baugenehmigung die Ausnahme ein, braucht die Baubehörde das Einvernehmen der unteren Forstbehörde; es gilt als erteilt, wenn es nicht binnen zwei Monaten verweigert wird [thuerwaldg-2026-amtlich, § 26 Abs. 5]. Verstoß: bis 2.500 € [thuerwaldg-2026-amtlich, § 66 Abs. 1 Nr. 21].
 
-**Vermessungsgebühren Thüringen, Staffel C (ohne USt), Fassung bis April 2024** [thuervwkostoverm-2016, Nr. 10.1.2 mit Staffel C]. Die Kostenordnung wurde durch Verordnung vom 8. April 2024 (GVBl. S. 77) geändert; der neue Wortlaut wurde nicht gelesen. Die Beträge sind deshalb nur ein Anhalt (Status `offen`).
+**Vermessungsgebühren Thüringen, Staffel B (ohne USt), seit 27. April 2024** [gvbl-th-2024-nr5-kostenordnung-vermessung, Anlage Nr. 7.1.2 mit Staffel B]:
 
 | Bodenrichtwert (€/m²) | ≤5 | >5–25 | >25–100 |
 |---|---|---|---|
-| Grundaufwand inkl. 1. Grenzpunkt | 540 € | 620 € | 700 € |
-| je weiterer Punkt, herkömmlicher Kataster (2.–15.) | 140 € | 190 € | 245 € |
-| je weiterer Punkt, Koordinatenkataster (2.–15.) | 110 € | 140 € | 190 € |
-| je angefangene 50 m Grenzlänge | 210 € | 255 € | 300 € |
+| Grundaufwand inkl. 1. Grenzpunkt | 685 € | 785 € | 890 € |
+| je weiterer Punkt, herkömmlicher Kataster (2.–15.) | 180 € | 240 € | 310 € |
+| je weiterer Punkt, Koordinatenkataster (2.–15.) | 140 € | 180 € | 240 € |
+| je angefangene 50 m Grenzlänge | 265 € | 325 € | 380 € |
 
-Dazu: Messungsvorbereitung 132 € je Antrag (Nr. 9.1.1), Abmarkung 25 € je Punkt (Nr. 10.2.1), Übernahme ins Kataster 15 % der Gebühr nach 10.1.2 (Nr. 11.1.2); eine bloße Grenzanzeige kostet 60 % der Gebühr nach 10.1.2 (Nr. 10.5); Beurkundung eines Grenzfeststellungsvertrags 200 € (Nr. 12.4).
+Dazu: Unterlagen 170 € je Antrag (Nr. 6.1.1), Abmarkung 30 € je Punkt (Nr. 7.2.1), Übernahme ins Kataster 15 % der Gebühr nach 7.1.2 (Nr. 8.1.2). Eine bloße Grenzanzeige kostet 60 % der Gebühr nach 7.1.2 (Nr. 7.5). Die Neuvermessung einer Liegenschaft kostet 5.000 bis 22.000 € je Hektar (Nr. 7.4). Eine eigene Gebühr für den Grenzfeststellungsvertrag nennt das neue Verzeichnis nicht; bis April 2024 waren es 200 € [thuervwkostoverm-2016, Nr. 12.4].
 
-**Rechenbeispiel (eigene Rechnung, Status schaetzung):** Waldgrenze von 180 m mit 4 Grenzpunkten im herkömmlichen Kataster, Bodenrichtwert unter 5 €/m², alle Punkte abgemarkt: 540 + 3 × 140 + 4 × 210 = 1.800 € nach Staffel C; dazu 132 € Vorbereitung, 4 × 25 € Abmarkung und 15 % Katasterübernahme (270 €), zusammen rund 2.300 € netto, rund 2.740 € mit 19 % USt. Fahrt- und Zeitgebühren und die Änderung der Verordnung von 2024 sind nicht berücksichtigt; nach § 919 BGB trägt jeder Nachbar die Hälfte der Abmarkungskosten.
+Berichtigung vom 23.12.2026: Bis dahin standen hier die Sätze der Fassung von 2016, etwa 540 € Grundaufwand [thuervwkostoverm-2016, Staffel C]. Die neuen Sätze liegen in der untersten Bodenrichtwertstufe rund ein Viertel höher.
 
-**Ganzes Waldstück von 1 ha (Ergänzung 23.12.2026, eigene Rechnung, Status schaetzung).** Gleicher Rechenweg, vier Eckpunkte, Bodenrichtwert unter 5 €/m²: Ein Quadrat mit 400 m Grenze kostet rund 3.270 € netto (3.890 € brutto), ein Streifen von 20 × 500 m mit 1.040 m Grenze rund 6.410 € netto (7.620 € brutto). Brutto sind das rund 70 bis 140 % dessen, was das Waldstück selbst wert ist (Median 5.500 €/ha, siehe `../kauf/waldpreise.md`). Meist genügt es, einen einzelnen strittigen Punkt suchen zu lassen.
+**Rechenbeispiel (eigene Rechnung, Status schaetzung):** Waldgrenze von 180 m mit 4 Grenzpunkten im herkömmlichen Kataster, Bodenrichtwert bis 5 €/m², alle Punkte abgemarkt: 685 + 3 × 180 + 4 × 265 = 2.285 € nach Staffel B; dazu 170 € Unterlagen, 4 × 30 € Abmarkung und 15 % Katasterübernahme (343 €), zusammen rund 2.920 € netto, rund 3.470 € mit 19 % USt. Material ist nicht enthalten; nach § 919 BGB trägt jeder Nachbar die Hälfte der Abmarkungskosten.
+
+**Ganzes Waldstück von 1 ha (eigene Rechnung, Status schaetzung).** Gleicher Rechenweg, vier Eckpunkte: Ein Quadrat mit 400 m Grenze kostet rund 4.140 € netto (4.920 € brutto), ein Streifen von 20 × 500 m mit 1.040 m Grenze rund 8.100 € netto (9.640 € brutto). Brutto sind das rund 90 bis 175 % dessen, was das Waldstück selbst wert ist (Median 5.500 €/ha, siehe `../kauf/waldpreise.md`). Meist genügt es, einen einzelnen strittigen Punkt suchen zu lassen. Wer das ausführt, steht in `../berufe/vermessungsingenieur-notar-rechtsanwalt.md`.
 
 ## Streitpunkte
 
@@ -70,11 +72,11 @@ Die Ministeriumsbroschüre spricht im Erläuterungsteil von einer „Verdoppelun
 ## Bedeutung für die Simulation
 
 - Randstreifen je Flurstückgrenze nach Nachbarnutzung (Tabelle oben) als Fläche, auf der bei Verjüngung keine hohen Bäume gesetzt werden dürfen.
-- Ereignis „Grenzstreit“: Kosten nach Staffel C, Hälfteteilung, Schiedsstelle 50 €.
+- Ereignis „Grenzstreit“: Kosten nach Staffel B, Hälfteteilung, Schiedsstelle 50 €.
 - Bauvorhaben: 30-m-Regel zum Waldrand.
 
 ## Offene Fragen
 
 - Wortlaut des alten § 49 ThürNRG (für Verjüngung von Altwald maßgeblich) nicht gelesen.
-- Die Änderung vom 20.06.2024 lässt die Gebühren für Grenzen und Abmarkung unberührt [gvbl-th-2024-nr10-kostenordnung]. Die frühere Änderung der ThürVwKostOVerm durch Verordnung vom 8. April 2024 (GVBl. S. 77) ist weiter nicht gelesen; die Gebührentabelle kann veraltet sein. Das neue ÖbVI-Berufsrecht 2024 und Änderungen des ThürVermGeoG nach 2024 nicht geprüft.
+- Die Änderung vom 20.06.2024 lässt die Gebühren für Grenzen und Abmarkung unberührt [gvbl-th-2024-nr10-kostenordnung]. Änderungen der Gebühren und des ThürVermGeoG nach 2024 sind nicht geprüft. Das Berufsrecht von 2024 steht im Eintrag zu Vermessungsingenieur, Notar und Rechtsanwalt [thuergoebvi-2024].
 - Typische tatsächliche Rechnungen für Waldgrenzen in Thüringen (Erfahrungswerte) nicht gefunden.

@@ -2,9 +2,9 @@
 titel: Personal im Forstbetrieb – Rollen, Reviergrößen, Tarife, Ausbildung und Fachkräftelage
 thema: betrieb
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen (Landesforstanstalt, Ausbildung, Besoldung); Bayern und Baden-Württemberg als Vergleich; Tarifwerte Länderdienst
-quellen: [thueringenforst-2025-geschaeftsbericht-2024, tlt-2022-drs-7-5133-personal-thueringenforst, tlt-2023-drs-7-7376-personal-thueringenforst, tlt-2024-drs-8-234-forstliche-ausbildung, baysf-2024-statistikband, bylt-2025-drs-19-8757-forstreviere, forstbw-2025-geschaeftsbericht-2024, baykwaldv-2026, tdl-2026-tv-forst-anlage-a, igbau-2026-tarifergebnis-tv-forst, dbb-2026-entgelttabelle-tv-l, dbb-2026-besoldung-thueringen, nrw-2022-entgelte-einzelleistungen-forst, lwf-2025-tbn-mittelwerte-2024, bmleh-2026-tbn-forst-2024, bmel-2013-tbn-forst-2012, thuerwaldg-2026-amtlich, thueringenforst-2015-mi-waldbesitz, thueringenforst-2026-kurse-bildung, bibb-2026-dazubi-revierjaeger, baymbl-2024-607-eingruppierung-berufsjaeger]
+quellen: [thueringenforst-2025-geschaeftsbericht-2024, tlt-2022-drs-7-5133-personal-thueringenforst, tlt-2023-drs-7-7376-personal-thueringenforst, tlt-2024-drs-8-234-forstliche-ausbildung, baysf-2024-statistikband, bylt-2025-drs-19-8757-forstreviere, forstbw-2025-geschaeftsbericht-2024, baykwaldv-2026, tdl-2026-tv-forst-anlage-a, igbau-2026-tarifergebnis-tv-forst, dbb-2026-entgelttabelle-tv-l, dbb-2026-besoldung-thueringen, nrw-2022-entgelte-einzelleistungen-forst, lwf-2025-tbn-mittelwerte-2024, bmleh-2026-tbn-forst-2024, bmel-2013-tbn-forst-2012, thuerwaldg-2026-amtlich, thueringenforst-2015-mi-waldbesitz, thueringenforst-2026-kurse-bildung, bibb-2026-dazubi-revierjaeger, baymbl-2024-607-eingruppierung-berufsjaeger, thuerwaldg-2023-lexaris, thuerbesg-2022-lexaris]
 ---
 
 # Personal im Forstbetrieb – Rollen, Reviergrößen, Tarife, Ausbildung und Fachkräftelage
@@ -16,6 +16,8 @@ Ein Forstbetrieb hat drei Ebenen: **Betriebsleitung** (Planung, Holzverkauf, Fin
 ## Grundlagen
 
 **Rollen und Personalschlüssel.** Bayern begrenzt im Körperschaftswald die Arbeitslast: Eine Vollzeitstelle Betriebsleitung höchstens 10.000 ha bzw. 80.000 Fm Hiebssatz, Betriebsausführung (Revier) höchstens 2.000 ha bzw. 16.000 Fm [baykwaldv-2026, § 9 Abs. 2]. Ein Thüringer Körperschaftswald kann eigenes Revierpersonal einstellen (Zuschuss bis 50 %) und dabei unter drei Bewerbern wählen; die forsttechnische Leitung übernimmt das Land unentgeltlich [thuerwaldg-2026-amtlich, § 33 Abs. 4–6]. Etwa ein Dutzend Thüringer Kommunalwaldreviere hat eigenes Forstpersonal [thueringenforst-2015-mi-waldbesitz].
+
+**Wer ein Revier leiten darf (Ergänzung 23.12.2026).** Im Thüringer Staats- und Körperschaftswald braucht die Revierleitung die Befähigung für den gehobenen Forstdienst [thuerwaldg-2023-lexaris, § 58 Abs. 2]. Berufsbilder, Befugnisse und Wege in den Beruf stehen unter `../berufe/`, Einstieg über `../berufe/berufe-ueberblick.md`.
 
 **Reviergrößen im Vergleich** (eigene Rechnung aus Fläche ÷ Reviere):
 - ThüringenForst: 273 Flächenreviere für alle Besitzarten (Hoheit, Beratung, Landeswald) → rund 2.036 ha Gesamtwald je Revier [thueringenforst-2025-geschaeftsbericht-2024, PDF-S. 17–18].
@@ -86,7 +88,7 @@ Ein Forstbetrieb hat drei Ebenen: **Betriebsleitung** (Planung, Holzverkauf, Fin
 
 ## Offene Fragen
 
-- Besoldungsgruppe der Thüringer Revierleiter (A 9 bis A 11?) – nicht belegt.
+- Besoldungsgruppe der Thüringer Revierleiter: Der Rahmen ist belegt (Eingangsamt A 9 oder A 10, im gehobenen forstlichen Dienst höchstens 40 % der Stellen in A 11 [thuerbesg-2022-lexaris, §§ 20, 23]); die tatsächliche Bewertung der Revierleiterstellen bleibt offen.
 - Stundensätze von Forstunternehmern in Thüringen – keine frei zugängliche Übersicht gefunden.
 - Entgelttabelle des TV-Forst selbst (statt TV-L-Näherung) und Thüringer Sonderregeln (Besitzstandszulage) nicht gelesen.
 - Personalbedarf in Privat- und Körperschaftswald und bei Dienstleistern ist nach Angabe der Landesregierung nicht abschätzbar.
