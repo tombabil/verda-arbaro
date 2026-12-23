@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Nachrecherche Natur: Mikrohabitate nach Baumart und Durchmesser aus 15.627 deutschen Bäumen, Rückkehr der Totholzkäfer zehn Jahre nach Anreicherung, Auerhuhnbestand 2026, Fördersätze des Vertragsnaturschutzes (bis Mai 2026), Bundeswerte 2025 für Gewässer, Quellen und Felsen, Staunässe bei junger Buche; 12 Quellen, 43 Kennzahlen.
 - Relief und Störungen: Sturm-, Käfer- und Buchenschäden 2012–2022 nach Höhe, Hang und Exposition aus der Bundeswaldinventur für Thüringen und fünf Nachbarländer; Vorräte je Baumartengruppe, Rindenanteile und Verteilung des Horizontschutzes gegen Wind; zwei Auswertewerkzeuge. Angabe zur Ausbreitungsdistanz des Buchdruckers berichtigt.
 - Wissensbasis Wild: Zuwachs und Kitzverluste des Rehs aus vier Messgebieten, Anteil der Todesfälle auf der Jagdstrecke für vier Wildarten, Rotwildbestand im Thüringer Wald um 1998 und weitere Vergleichswerte zu Schwarzwild und Luchs (11 Quellen, 21 Kennzahlen).
 - Wild und Betrieb: Standkontrolle bei der Gesellschaftsjagd nicht mehr doppelt gezählt (Jagdleitung 25 statt 35 Stunden).

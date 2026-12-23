@@ -19,30 +19,30 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 791**, davon 262 mit Vorrang; 327 mit DOI, 83 mit ISBN, 102 mit freier Fassung.
+**Werke gesamt: 794**, davon 262 mit Vorrang; 330 mit DOI, 83 mit ISBN, 102 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
 | Waldbau, Dauerwald und Plenterwald | 46 | 10 |
 | Wachstum, Ertrag, Standort und Relief | 31 | 3 |
-| Boden, Wasser und Kohlenstoff | 35 | 11 |
+| Boden, Wasser und Kohlenstoff | 36 | 11 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 43 | 14 |
 | Wild, Jagd, Verbiss und Schäle | 227 | 97 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 90 | 35 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 22 | 3 |
-| Arten, Totholz, Naturschutz und Rewilding | 119 | 40 |
+| Arten, Totholz, Naturschutz und Rewilding | 121 | 40 |
 | Recht, Betrieb, Ökonomie und Holzernte | 102 | 17 |
 | Amtliche Dokumente, Daten und Landesrecht | 76 | 32 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 425 |
+| verifiziert | 428 |
 | teilweise bestätigt | 265 |
 | unbestätigt | 101 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 235 |
+| Bezahlschranke | 238 |
 | nur gedruckt | 153 |
 | frei, von Hand abrufbar | 231 |
 | nicht veröffentlicht | 46 |
@@ -57,7 +57,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | datensatz | 19 |
 | dissertation | 19 |
 | sonstiges | 46 |
-| zeitschriftenartikel | 409 |
+| zeitschriftenartikel | 412 |
 
 ## Legende
 
@@ -1758,6 +1758,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke. Wofür: Begutachtete Fassung des Durchforstungsversuchs Pfeffenhausen mit längerer Messreihe; Dauer der Durchforstungswirkung auf Wasserhaushalt.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.agrformet.2014.05.013.
   Suche: `"The more, the better?" Norway spruce thinning Gebhardt` · Kennung: `gebhardt-2014-durchforstung-fichte-wasser`
+- **Glenz, C.; Schlaepfer, R.; Iorgulescu, I.; Kienast, F. (2006):** Flooding tolerance of Central European tree and shrub species. *Forest Ecology and Management* 235(1–3): 1–13.
+  DOI [10.1016/j.foreco.2006.05.065](<https://doi.org/10.1016/j.foreco.2006.05.065>) · ISSN 0378-1127 · Fundort <https://doi.org/10.1016/j.foreco.2006.05.065>
+  Hindernis: Bezahlschranke (Elsevier). Wofür: Wie lange Fichte, Buche und andere Arten Überstau aushalten; Folgen von Grabenverschluss, Biberdamm und Rückhalt.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.foreco.2006.05.065.
+  Suche: `"Flooding tolerance of Central European tree and shrub species"` · Kennung: `glenz-2006-ueberflutungstoleranz-baeume`
 - **Hochschule Weihenstephan-Triesdorf (2024):** KliMoBay – Klimaschutz- und Anpassungspotenziale in Mooren Bayerns, Abschlussbericht.
   Hindernis: Zugang ungeklärt (Fundort und Zugang nicht geprüft). Wofür: Herleitung der 6,7 Mio. t CO2-Äquivalent aus bayerischen Mooren und Flächen entwässerter Moore.
   Nachweis: teilweise bestätigt – zitiert in Bayerischer Landtag Drs. 19/9645, S. 2.
@@ -2716,6 +2721,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (Verlagsseite Wiley / Cambridge). Wofür: Jagdentfernungen und Waldbindung der Kleinen Hufeisennase (Primärbeleg zum Laubwaldanteil um Wochenstuben).
   Nachweis: verifiziert – https://api.crossref.org/works/10.1017/s0952836902001401.
   Suche: `"Radio-tracking reveals that lesser horseshoe bats"` · Kennung: `bontadina-2002-hufeisennase-jagdhabitat`
+- **Brunet, Jörg; von Oheimb, Goddert (1998):** Migration of vascular plants to secondary woodlands in southern Sweden. *Journal of Ecology* 86(3): 429–438.
+  DOI [10.1046/j.1365-2745.1998.00269.x](<https://doi.org/10.1046/j.1365-2745.1998.00269.x>) · ISSN 0022-0477 · Fundort <https://doi.org/10.1046/j.1365-2745.1998.00269.x>
+  Hindernis: Bezahlschranke (Wiley, nicht abgerufen; nur sekundär bekannt). Wofür: Ausbreitung von Altwaldpflanzen in Metern je Jahr; die Annahme 0,3–0,5 m je Jahr beruht bisher auf einer Sekundärangabe.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1046/j.1365-2745.1998.00269.x.
+  Suche: `"Migration of vascular plants to secondary woodlands in southern Sweden"` · Kennung: `brunet-von-oheimb-1998-waldpflanzen-ausbreitung`
 - **Bubb, D. H.; Thom, T. J.; Lucas, M. C. (2004):** Movement and dispersal of the invasive signal crayfish Pacifastacus leniusculus in upland rivers. *Freshwater Biology* 49(3): 357–368.
   DOI [10.1111/j.1365-2426.2003.01178.x](<https://doi.org/10.1111/j.1365-2426.2003.01178.x>)
   Hindernis: Bezahlschranke (Verlagsseite Wiley). Wofür: Ausbreitungsgeschwindigkeit des Signalkrebses in Mittelgebirgsbächen (km je Jahr) für die Krebspest-Ausbreitung im Spiel.
@@ -2742,6 +2752,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/998635960.
   Anmerkung: Autorenliste nach einer Buchbesprechung (DNB-IDN 1080370358); Vornamen der Mitautoren nicht ermittelt; die Besprechung schreibt „P. Fink“. Erstausgabe 2008 laut Zitaten, DNB weist 2009 aus.
   Suche: `"Wilde Weiden" Praxisleitfaden Ganzjahresbeweidung Bunzel-Drüke ISBN 978-3-00-024385-1` · Kennung: `bunzel-druke-2009-wilde-weiden`
+- **Courbaud, Benoit; Pupin, Cyrille; Letort, Anthony; Cabanettes, Alain; Larrieu, Laurent (2017):** Modelling the probability of microhabitat formation on trees using cross-sectional data. *Methods in Ecology and Evolution* 8(10): 1347–1359.
+  DOI [10.1111/2041-210x.12773](<https://doi.org/10.1111/2041-210x.12773>) · ISSN 2041-210X · Fundort <https://doi.org/10.1111/2041-210x.12773>
+  Hindernis: Bezahlschranke (Wiley, Volltext nicht maschinell lesbar; nur Zusammenfassung gelesen). Wofür: Bildungsrate der Mikrohabitate je Hektar und Jahr für Buche und Tanne; Eichung des Habitatbaummodells.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/2041-210x.12773.
+  Suche: `"Modelling the probability of microhabitat formation on trees using cross-sectional data"` · Kennung: `courbaud-2017-mikrohabitat-bildungswahrscheinlichkeit`
 - **Courbaud, Benoit; Larrieu, Laurent; Kozak, Daniel; Kraus, Daniel; Lachat, Thibault; Ladet, Sylvie; Müller, Jörg; Paillet, Yoan; Sagheb-Talebi, Khosro; Schuck, Andreas; Stillhard, Jonas; Svoboda, Miroslav; Zudin, Sergey (2022):** Factors influencing the rate of formation of tree-related microhabitats and implications for biodiversity conservation and forest management. *Journal of Applied Ecology* 59(2): 492–503.
   DOI [10.1111/1365-2664.14068](<https://doi.org/10.1111/1365-2664.14068>) · ISSN 0021-8901 · Fundort <https://doi.org/10.1111/1365-2664.14068>
   Hindernis: Bezahlschranke (Wiley, laut Crossref keine offene Lizenz). Wofür: Bildungsraten der Mikrohabitate je Baumart und Durchmesser.

@@ -551,16 +551,13 @@ Kennzahlen mit Status „offen“ (Stand 19.12.2026): 17 in `alltag.json` (Verme
 
 ## Aus der Recherche Rewilding in Thüringen (20.12.2026)
 
-- Amtliche Gebietsliste der 5-%-Kulisse nutzungsfreier Wälder mit Flächen (Karte zu Landtagsdrucksache 8/411 oder Geodatensatz „Waldflächen mit Nutzungsverzicht“).
-- Possen: Wurde die Erstattung an die Landesforstanstalt über 2025 hinaus verlängert?
-- Förderrichtlinie Biber: erlassen, und mit welchen Sätzen?
-- Amtlicher Luchs-Monitoringbericht 2025/26 (Tierzahl, Reproduktion, Verluste).
-- Zweite Wiederholungsinventur im Nationalpark Hainich (2019–2023), besonders Totholz nach der Dürre; Inventurband „Erforschen“ Bd. 3 (2012) nur käuflich.
-- Auerhuhn: Bestandszahl nach 2016; Antwort der Landesregierung auf Drucksache 8/3458.
-- Noch nicht recherchiert: Wildkatzen-Rettungsnetz, Schwarzstorch, Uhu, Wanderfalke, Habichtskauz, Lachs in der Werra; Auenrenaturierung an Werra, Saale und Unstrut (Flächenbilanz); weitere Ganzjahresweiden und KULAP-Sätze für Ganzjahresbeweidung.
-- Hohe Schrecke: rechtliche Sicherung der 766,7 ha nach dem Kauf; widersprüchliche Flächenangaben (2.000 bis knapp 3.000 ha Wildnis).
-- Kommunen und Private in der Kulisse (1.285 ha): Art und Dauer der vertraglichen Sicherung; Entschädigung für Private.
-- Widersprüche: Datum des Kabinettsbeschlusses (23.11. oder 04.12.2018); Biberbestand 800 (2024) gegen 1.300 (2026); Moorprojekt Thüringer Wald 42 Moore/6.100 ha gegen 75 Moorkörper/6.500 ha.
+Stand nach der zweiten Nachrecherche vom 23.12.2026.
+
+- **Geklärt:** Auerhuhn (20–30 Tiere seit Jahren, 520 Auswilderungen 2010–2025; der Antrag 8/3458 wurde im Landtag beraten); Erstattung für den Possen (seit 2026 dauerhaft).
+- **Teilweise:** Totholz im Nationalpark Hainich nach der Dürre (nur eine Fläche von 28 ha, rund 75 m³/ha liegend); erster Luchs-Nachwuchs (Geburt vermutlich 2025, nur nach Verbandsangaben).
+- **Offen:** amtliche Gebietsliste der 5-%-Kulisse mit Flächen; Förderrichtlinie Biber (keine Veröffentlichung gefunden); amtlicher Luchs-Monitoringbericht 2025/26; Ergebnisse der zweiten Wiederholungsinventur im Hainich (2019–2023); Inventurband „Erforschen“ Bd. 3 (2012) nur käuflich; rechtliche Sicherung der 766,7 ha in der Hohen Schrecke; Art und Dauer der Sicherung bei Kommunen und Privaten (1.285 ha) und Entschädigung für Private.
+- **Nicht bearbeitet:** Stand der Rettungsnetz-Korridore der Wildkatze; Schwarzstorch, Uhu, Wanderfalke, Habichtskauz; Lachs in der Werra; Auenrenaturierung an Werra, Saale und Unstrut; weitere Ganzjahresweiden.
+- **Widersprüche in den Quellen, in den Einträgen vermerkt:** Datum des Kabinettsbeschlusses (23.11. oder 04.12.2018); Biberbestand 800 (2024) gegen 1.300 (2026); Moorprojekt Thüringer Wald 42 Moore/6.100 ha gegen 75 Moorkörper/6.500 ha; Flächenangaben zur Hohen Schrecke.
 
 ## Aus der Recherche Wolf (20.12.2026)
 
@@ -582,16 +579,15 @@ Kennzahlen mit Status „offen“ (Stand 19.12.2026): 17 in `alltag.json` (Verme
 
 ## Aus der Recherche Arten an Strukturen (20.12.2026)
 
-- Dichten von Fledermäusen und Spechten im Hainich selbst: in frei zugänglichen Quellen nicht gefunden.
-- Totholz- und Altersschwellen für Thüringer Kalkbuchenwälder sind nicht veröffentlicht; die Werte aus Bergwald, Schweden und den Karpaten sind übertragen.
-- Bildungsraten der Mikrohabitate je Typ und Durchmesser: Ergänzungstabellen von Paillet u. a. 2019 (CC BY) nachlesen; Courbaud u. a. 2017/2022 nur als Zusammenfassung.
-- Häufigkeit des Zunderschwamms nach Durchmesser; Altwaldzeiger-Liste für das mitteldeutsche Bergland; Ausbreitungsraten von Waldkräutern.
-- Thüringer Habitatbaum- und Totholzkonzept 2009 und die Anweisung von 2024 im Wortlaut; § 20 ThürNatG am aktuellen amtlichen Text erneut prüfen; Auslegung von „Großvögel“.
-- Wirkungskontrollen für Habitatbaumgruppen und für die Thüringer Stilllegungsflächen fehlen.
-- Nicht frei zugänglich: Müller & Bütler 2010, Meschede & Heller 2000, Winter & Möller 2008, Larrieu & Cabanettes 2012, Courbaud u. a. 2022, Großmann u. a. 2023, Christensen u. a. 2004, Seibold u. a. 2016, Gassner u. a. 2010, Flade 1994.
-- Lizenzfeld: Die Wertliste kennt CC BY-NC-ND nicht (Müller/Boch 2019 behelfsweise als `cc-by-nd` geführt); Wertliste erweitern.
+Stand nach der zweiten Nachrecherche vom 23.12.2026.
+
+- **Geklärt:** Häufigkeit der Mikrohabitate nach Baumart und Durchmesser an deutschen Bäumen (eigene Auswertung, 15.627 Bäume); Rückkehr der Totholzkäfer nach Anreicherung (zehn Jahre, Steigerwald); Lizenzwerte im Prüfwerkzeug.
+- **Teilweise:** Bildungsraten der Mikrohabitate je Jahr (Courbaud u. a. 2017 und 2022 nur als Zusammenfassung; die freien Daten geben nur Zustände); Ausbreitung von Waldkräutern (0,3–0,5 m je Jahr nur sekundär).
+- **Offen:** Dichten von Fledermäusen und Spechten im Hainich; Totholz- und Altersschwellen für Thüringer Kalkbuchenwälder; Altwaldzeiger-Liste für das mitteldeutsche Bergland; Wirkungskontrollen für die Thüringer Stilllegungsflächen; Mikrohabitate an starken toten Bäumen.
+- **Nicht bearbeitet:** Häufigkeit des Zunderschwamms nach Durchmesser; Thüringer Habitatbaum- und Totholzkonzept 2009 und Anweisung von 2024 im Wortlaut; Auslegung von „Großvögel“ in § 20 ThürNatG.
+- **Nicht frei zugänglich:** Meschede & Heller 2000, Courbaud u. a. 2017 und 2022, Christensen u. a. 2004, Gassner u. a. 2010, Flade 1994. (Müller & Bütler 2010, Winter & Möller 2008, Larrieu & Cabanettes 2012, Großmann u. a. 2023 und Seibold u. a. 2016 sind inzwischen gelesen.)
 - Hinweis zur Güte: Die meisten Quellen wurden arbeitsteilig gelesen; vor Verwendung einer Schwelle im Artenmodell die Fundstelle nachprüfen.
-- Kernmodell: Trennung stehendes/liegendes Totholz, Durchmesser- und Zersetzungsklassen und Mikrohabitate je Baum fehlen noch.
+- Kernmodell: Trennung stehendes/liegendes Totholz, Durchmesser- und Zersetzungsklassen und Mikrohabitate je Baum fehlen noch; Zielgrößen für die Mikrohabitate liegen jetzt vor.
 
 ## Aus der Recherche Jagd (20.12.2026)
 
@@ -622,29 +618,22 @@ Kennzahlen mit Status „offen“ (Stand 19.12.2026): 17 in `alltag.json` (Verme
 
 ## Aus der Recherche Wasser und Landschaft (20.12.2026)
 
-- Gemessene Grundwasseranhebung nach Grabenverschluss auf Mineralboden (bisher nur modelliert). (Die Studie zum Wasserrückhalt bei Ruhla ist inzwischen als frei zugängliche Masterarbeit ausgewertet, siehe Abschnitt vom 21.12.2026.)
-- Kosten je Stau bzw. Plombe und für den Totalrückbau von Schotterwegen.
-- Wie viele Tage Überstau Fichte und Buche aushalten; Torfmoos-Zeitreihen nach Vernässung im Mittelgebirge.
-- Emissionsfaktoren entwässerter Waldmoore widersprechen sich (2,6 bis 26,6 t je Hektar und Jahr je nach Quelle und Einheit).
-- Thüringer Fördersätze (ENL, NALAP, KULAP, Waldumweltmaßnahmen); Genehmigungspflicht von Himmelsteichen; Definition Bergwiese in der Biotopverordnung.
-- Moorbestand in Thüringen und Länge der Entwässerungsgräben im Thüringer Wald; Wegerückbau im Nationalpark Hainich mit Zahlen.
-- Künstliche Biberdämme: kein Projekt in deutschen Wäldern gefunden; Genehmigungsdauer unbekannt.
-- Totholz im Bach: 406 gegen 800–1.000 Euro je Kilometer, ungeklärt.
-- Feldstudien zu Sturmschäden an gestuften Waldrändern (Widerspruch zwischen zwei Landesanstalten).
-- Die Einträge `wissen/arten/biber-thueringen.md` und `wissen/wasser-landschaft/biber-im-wald.md` überschneiden sich; abgleichen und gegenseitig verweisen.
+Stand nach der zweiten Nachrecherche vom 23.12.2026.
+
+- **Geklärt:** Emissionsfaktoren entwässerter Waldmoore (die Spanne beruht auf verschiedenen Einheiten und Bezugsgrößen, siehe Eintrag Waldmoore); Fördersätze NALAP im Wortlaut (Richtlinie am 31.05.2026 ausgelaufen); künstliche Biberdämme (eigener Verfahrenseintrag); Biber-Einträge verweisen aufeinander.
+- **Teilweise:** Überstau: Junge Buchen überlebten 18 Tage Staunässe; eine Dauer bis zum Absterben fehlt für Buche, für Fichte (1–2 Wochen) ist sie nur sekundär belegt. Langzeitwirkung im Moor: ein Fall aus dem Schwarzwald nach rund 30 Jahren, keine Zeitreihe.
+- **Offen:** gemessene Grundwasseranhebung nach Grabenverschluss auf Mineralboden; Kosten je Stau bzw. Plombe und für den Totalrückbau von Schotterwegen; Nachfolge der NALAP-Richtlinie; KULAP im Original.
+- **Nicht bearbeitet:** Definition der Bergwiese in der Biotopverordnung; Länge der Entwässerungsgräben im Thüringer Wald; Wegerückbau im Nationalpark Hainich mit Zahlen; Genehmigungsdauer künstlicher Biberdämme; Totholz im Bach (406 gegen 800–1.000 Euro je Kilometer); Feldstudien zu Sturmschäden an gestuften Waldrändern (Widerspruch zwischen zwei Landesanstalten).
 
 ## Aus der Recherche Lebewelt je Waldgesellschaft (20.12.2026)
 
-- Siedlungsdichten der Brutvögel für Hainich, Thüringer Wald und Kiefernforste; Leitarten für Nadelforste und Kahlschläge (Flade 1994, nur als Buch); Atlas der Brutvögel Thüringens 2022 (Kaufwerk).
-- Gelbhalsmaus und Haselmaus: Dichten und Reaktion auf Eichenmast; Baummarder, Iltis, Hermelin, Eichhörnchen in Thüringen.
-- Lichtschwellen und kritische Deckung für Land-Reitgras und Wolliges Reitgras; Verjüngungsausfall je Deckungsgrad der Konkurrenzvegetation.
-- Thüringer Liste der Altwaldzeiger; Übertragbarkeit der Tieflandliste auf das Bergland.
-- Waldameisen, Laufkäfer, Schnecken, Tagfalter lichter Wälder in Thüringen; Amphibienphänologie (Naturschutzreport 31/2025, gesperrte Landesseite).
-- Fruchtungsmonate der Pilze je Gattung; Partnerpilze von Eiche, Hainbuche und Douglasie.
-- Thüringer Fruktifikationsreihe der Buche (Waldzustandsbericht); Schutzgebietsverordnungen mit Sperrzeiten für die Holzernte.
-- Widersprüche: Waschbärstrecke 2023/24 (12.956 laut Landtag, 15.364 laut Verband); Mast und Hitze; Ursache des Insektenrückgangs im Wald (Landnutzung oder Wetter).
-- Erscheinungsjahr von LWF Wissen 86 am Heft prüfen (Steckbrief `blaschke-2022-pilze-buche`).
-- Nicht frei zugänglich: Seibold u. a. 2019 (Volltext), Müller u. a. 2023, Schall u. a. 2018, Nussbaumer u. a. 2020, Südbeck u. a. 2005/2025, Ellenberg u. a. 2001.
+Stand nach der zweiten Nachrecherche vom 23.12.2026.
+
+- **Geklärt:** Verbreitung und Erhaltungszustand der Haselmaus in Thüringen; Waschbärstrecke 2023/24 (15.364, die Landtagszahl war vorläufig).
+- **Teilweise:** Gelbhalsmaus und Eichenmast (Dichten und Folge auf die Mast aus Ostpolen übertragen); Fruktifikation der Buche in Thüringen (nur eine Aussage für 2025, keine Zeitreihe); Siedlungsdichten in Kiefern-Fichten-Beständen (Pöllwitzer Wald, nur wertgebende Arten).
+- **Offen:** Dichten von Gelbhalsmaus, Haselmaus, Baummarder und Eichhörnchen in Thüringen; Siedlungsdichten der Brutvögel im Hainich; Lichtschwellen und kritische Deckung für Land-Reitgras und Wolliges Reitgras (drei weitere Arbeiten ohne Schwelle gelesen); Thüringer Liste der Altwaldzeiger.
+- **Nicht bearbeitet:** Verjüngungsausfall je Deckungsgrad der Konkurrenzvegetation; Waldameisen, Laufkäfer, Schnecken, Tagfalter lichter Wälder in Thüringen; Amphibienphänologie (Naturschutzreport 31/2025, gesperrte Landesseite); Fruchtungsmonate der Pilze je Gattung; Partnerpilze von Eiche, Hainbuche und Douglasie; Schutzgebietsverordnungen mit Sperrzeiten für die Holzernte; Mast und Hitze; Ursache des Insektenrückgangs im Wald; Erscheinungsjahr von LWF Wissen 86.
+- **Nicht frei zugänglich:** Flade 1994, Atlas der Brutvögel Thüringens 2022, Müller u. a. 2023, Südbeck u. a. 2005/2025.
 
 ## Aus der Recherche Boden, Wasserhaushalt, Kohlenstoff (20.12.2026)
 
@@ -664,13 +653,15 @@ Kennzahlen mit Status „offen“ (Stand 19.12.2026): 17 in `alltag.json` (Verme
 
 ## Aus der Recherche zur Klanglandschaft (20.12.2026)
 
-- Lücken Vögel: Tageszeit der Auerhuhnbalz; Herbstbalz des Waldkauzes in Thüringen; Verspätung der Zugvögel in den Kammlagen; Siedlungsdichten für Eichen-Hainbuchen-, Au- und Plenterwald.
-- Lücken weitere Laute: Witterungseinfluss auf das Röhren; Rufzeiten von Moorfrosch, Wildschwein und Eichhörnchen; Mindesttemperatur für Heuschreckengesang; Außenpegel von Motorsäge, Harvester und Forwarder; freie Aufnahmen für Wolf (Belege möglicherweise Haushunde), Harvester und Regen im Wald.
-- Lizenzen: Nutzungsbedingungen von xeno-canto und Liste der dort gesperrten empfindlichen Arten am Wortlaut prüfen; Widerspruch bei BirdNET 2.4 (Zenodo CC BY-NC, Projektseite CC BY-NC-SA); Vereinbarkeit Apache 2.0 mit AGPL-3.0 und Überführung von BY-SA 3.0 nach 4.0 an der Primärquelle prüfen; jeder Tonbeleg vor Verwendung am Original prüfen (Lizenz, Bestimmung, Qualität).
-- Rechtlich offen: Tonträgerschutz von Tieraufnahmen (§ 85 UrhG), Share-Alike bei geschnittenen oder gemischten Aufnahmen, Wiedergabe im Spiel als Verbindung mit Bewegtbild.
-- Nicht frei verfügbar: Frick u. a. 2022, Brutvogelatlas Thüringen; Südbeck u. a. 2005 und Neuauflage 2025, Methodenstandards; Glutz von Blotzheim, Handbuch der Vögel Mitteleuropas; Pérez-Granados 2023; Köhler 2001, Die Heuschrecken Thüringens; Planqué und Vellinga, xeno-canto: a decade on; Kommentar zu § 85 UrhG.
-- Reby 1999, Albert 2001 und Shannon 2016 sind inzwischen am Original gelesen. Aus anderen Einträgen übernommen statt an der Primärquelle gelesen: Rote-Liste-Klassen, Jagdzeiten und Wolfsterritorien im Eintrag zu den weiteren Waldlauten.
-- Aufräumen: Erfassungszeiten in den LWF-Kartieranleitungen nachtragen; Siebenschläfer-Annahme in `lebewelt-saeugetiere-ohne-schalenwild.md` berichtigen; Laichwanderung in `lebewelt-amphibien-reptilien-wirbellose.md` und Balzrufe des Abendseglers in `waldfledermaeuse.md` ergänzen; Lizenzwerte MIT, Apache 2.0 und CC BY-NC-ND in die Werteliste des Prüfwerkzeugs aufnehmen.
+Stand nach der zweiten Nachrecherche vom 23.12.2026: nur gesichtet, keine neue Recherche.
+
+- **Erledigt:** Siebenschläfer-Annahme, Laichwanderung und Balzrufe des Abendseglers in den Einträgen; Lizenzwerte MIT, Apache 2.0 und CC BY-NC-ND im Prüfwerkzeug; Planqué und Vellinga sowie Reby, Albert und Shannon am Original gelesen.
+- **Nicht bearbeitet, Vögel:** Tageszeit der Auerhuhnbalz; Herbstbalz des Waldkauzes in Thüringen; Verspätung der Zugvögel in den Kammlagen; Siedlungsdichten für Eichen-Hainbuchen-, Au- und Plenterwald.
+- **Nicht bearbeitet, weitere Laute:** Witterungseinfluss auf das Röhren; Rufzeiten von Moorfrosch, Wildschwein und Eichhörnchen; Mindesttemperatur für Heuschreckengesang; Außenpegel von Motorsäge, Harvester und Forwarder; freie Aufnahmen für Wolf (Belege möglicherweise Haushunde), Harvester und Regen im Wald.
+- **Nicht bearbeitet, Lizenzen:** Nutzungsbedingungen von xeno-canto und Liste der dort gesperrten empfindlichen Arten am Wortlaut (Seiten durch Bot-Schutz gesperrt); Widerspruch bei BirdNET 2.4 (Zenodo CC BY-NC, Projektseite CC BY-NC-SA); Vereinbarkeit Apache 2.0 mit AGPL-3.0 und Überführung von BY-SA 3.0 nach 4.0 an der Primärquelle; jeder Tonbeleg vor Verwendung am Original prüfen (Lizenz, Bestimmung, Qualität).
+- **Rechtlich offen:** Tonträgerschutz von Tieraufnahmen (§ 85 UrhG), Share-Alike bei geschnittenen oder gemischten Aufnahmen, Wiedergabe im Spiel als Verbindung mit Bewegtbild.
+- **Nicht frei verfügbar:** Frick u. a. 2022; Südbeck u. a. 2005 und Neuauflage 2025; Glutz von Blotzheim (nur teilweise gelesen); Pérez-Granados 2023; Köhler 2001; Kommentar zu § 85 UrhG.
+- Aus anderen Einträgen übernommen statt an der Primärquelle gelesen: Rote-Liste-Klassen, Jagdzeiten und Wolfsterritorien im Eintrag zu den weiteren Waldlauten. Erfassungszeiten aus den LWF-Kartieranleitungen sind noch nachzutragen.
 
 ## Aus der Recherche zu Verbiss und Schäle (20.12.2026)
 
@@ -803,10 +794,10 @@ Kennzahlen mit Status „offen“ (Stand 19.12.2026): 17 in `alltag.json` (Verme
 
 ## Nach der Recherche zum Wasserrückhalt im Wald (21.12.2026)
 
-Sechs neue Einträge unter `wasser-landschaft/`, 57 Quellensteckbriefe, 162 Kennzahlen (33 davon Schätzungen; viele belegte Werte sind Modellwerte).
+Sechs Einträge unter `wasser-landschaft/`, 57 Quellensteckbriefe, 162 Kennzahlen (33 davon Schätzungen; viele belegte Werte sind Modellwerte). In der zweiten Nachrecherche (23.12.2026) nur gesichtet; neu ist allein ein Langzeitfall aus einem Moor (siehe Wasser und Landschaft).
 
 - **Berichtigt:** Die bayerische Auswertung zum Hochwasserschutz stützt nicht, dass Entwässerung Hochwasserspitzen mindert; sie räumt es nur ein (Fundstelle S. 18 statt 17). Zuständigkeit für Gewässer zweiter Ordnung im Überblickseintrag (Landkreis, nicht Landesamt).
-- **Nicht belegt:** Wasserhaushalt von Dauer- und Plenterwald gegenüber Altersklassenwald; gemessene Wirkung von Mulden, Querabschlägen und Grabenverschluss auf Mineralboden; Lebensdauer von Holzbarrieren; Bremswirkung liegenden Totholzes am Hang; Wirkung von Keylines; für Thüringen Grundwasserneubildung unter Wald nach Region, Länge der Waldgräben, Verfahrensdauern und Gebühren.
+- **Nicht belegt, nicht erneut gesucht:** Wasserhaushalt von Dauer- und Plenterwald gegenüber Altersklassenwald; gemessene Wirkung von Mulden, Querabschlägen und Grabenverschluss auf Mineralboden; Lebensdauer von Holzbarrieren; Bremswirkung liegenden Totholzes am Hang; Wirkung von Keylines; für Thüringen Grundwasserneubildung unter Wald nach Region, Länge der Waldgräben, Verfahrensdauern und Gebühren.
 - **Streitstände:** Erholung des Wasserhaushalts nach Kahlfläche (4 Jahre gegen 15–25 Jahre); Abflussspitzen nach Kalamität; Wirkung der Rückegassen auf Parzelle und im Gebiet; Rigolen; Kombination der Förderprogramme für dieselbe Maßnahme.
 - **Rechtlich offen:** Begriff der „untergeordneten Bedeutung“ eines Grabens; Einordnung eines Grundwasserstaus in einem ausgenommenen Graben; Nachfolge der Bundesprogramme nach 2026.
 - **Für die Module (Code unverändert):** Interzeption und Sickerung nach Baumart, Abflussbeiwerte, Versickerung auf Wegen und Fahrspuren, Mindestvolumen für wirksamen Rückhalt, Stückkosten der Maßnahmen, Genehmigungswege.
@@ -819,23 +810,25 @@ Sechs neue Einträge unter `wasser-landschaft/`, 57 Quellensteckbriefe, 162 Kenn
 
 ## Nach der Recherche zu Gewässern und Feuchtgebieten (21.12.2026)
 
-Elf Einträge unter `wasser-landschaft/` (Überblick mit Liste aller Flächenarten, Recht, Quellen, Bäche und kleine Flüsse, Tümpel und Altwasser, Teiche, Seen und Talsperren, Wasservögel und Jagd, Röhrichte, Feuchtwiesen, offene Moore), 50 Quellen, 162 Kennzahlen.
+Elf Einträge unter `wasser-landschaft/`, 50 Quellen, 162 Kennzahlen. Stand nach der zweiten Nachrecherche vom 23.12.2026.
 
-- **Offen:** Fläche je Biotoptyp in Thüringen; Thüringer Erhaltungszustände der Gewässer-, Moor- und Feuchtwiesen-Lebensraumtypen; Vorkommen des Lebensraumtyps 3270; Fließgewässer-Typenkarte; Zahl der Quellen, Erdfall- und Abbaugewässer; Thüringer Beobachtungen zum Austrocknen von Tümpeln, Quellen und Mooren 2018–2022; Fördersätze je Hektar und Teichbaukosten; aktueller Wortlaut der Jagdzeitenverordnung und Änderungen des Fischereigesetzes nach 2014.
-- **Spielannahmen ohne Beleg:** Verlandungsraten (Tümpel im Verfahrenseintrag etwa 10 Jahre, im neuen Eintrag 10–20 Jahre; zu vereinheitlichen).
+- **Geklärt:** bundesweite Erhaltungszustände 2025 für 3130, 3150, 3160, 3260, 3270 und 7220 (nur 3270 stabil, alle ungünstig); Fördersatz je Hektar für Stillgewässer und Feuchtwiesen (NALAP, ausgelaufen am 31.05.2026); Verlandungszeit von Tümpeln einheitlich 10–20 Jahre (weiter Spielannahme).
+- **Offen:** Thüringer Erhaltungszustände der Gewässer-, Moor- und Feuchtwiesen-Lebensraumtypen (Monitoring unveröffentlicht).
+- **Nicht bearbeitet:** Fläche je Biotoptyp in Thüringen; Vorkommen des Lebensraumtyps 3270; Fließgewässer-Typenkarte; Zahl der Quellen, Erdfall- und Abbaugewässer; Thüringer Beobachtungen zum Austrocknen von Tümpeln, Quellen und Mooren 2018–2022; Teichbaukosten; aktueller Wortlaut der Jagdzeitenverordnung und Änderungen des Fischereigesetzes nach 2014.
 - **Widersprüche in den Quellen:** Kormoranabschüsse (Drucksache 8/1334: 1.172 für 2023, 1.079 für 2024, gegen die Werte des Kormoranberichts); Zahl der Trinkwassertalsperren (6, 7 oder 8); Stauraum der Bleilochtalsperre (213 oder 215 Mio. m³).
 - **Streitpunkt:** Eigentum am Bachbett bei natürlichen Gewässern zweiter Ordnung (Gemeinde nach § 4 ThürWG, nicht ohne Weiteres der Waldbesitzer).
 - **Nur sekundär belegt:** Zahl der Erdfälle, Querbauwerke erster Ordnung, Zahl heimischer Fischarten, Torfmooswachstum.
 
 ## Nach den Recherchen zu Offenland und Jagdhunden (21.12.2026)
 
-Offenland: sieben Einträge unter `offenland/` (Überblick mit 37 Flächenarten und Übergangstabelle; Pflege, Förderung und Recht; Grünland; Weiden und Streuobst; Trockenrasen und Heiden; Fels und Abbau; Hecken, Säume, Brachen; Äcker, Wege, Trassen), 266 Kennzahlen. Jagdhunde: ein Eintrag, 35 Kennzahlen, Ergänzungen in sieben vorhandenen Einträgen.
+Offenland: sieben Einträge unter `offenland/` (Überblick mit 37 Flächenarten und Übergangstabelle; Pflege, Förderung und Recht; Grünland; Weiden und Streuobst; Trockenrasen und Heiden; Fels und Abbau; Hecken, Säume, Brachen; Äcker, Wege, Trassen), 266 Kennzahlen. Jagdhunde: ein Eintrag, 35 Kennzahlen, Ergänzungen in sieben vorhandenen Einträgen. Der Teil Offenland ist auf dem Stand der zweiten Nachrecherche vom 23.12.2026.
 
 - **Berichtigt:** Jagdhunde werden in Thüringen bei Wolfsübergriffen seit 2020 nicht mehr ausgeglichen; genetisch bestätigt ist bundesweit nur ein Übergriff auf einen Jagdhund (2021); „4–15 Hunde je 100 ha“ bei Bewegungsjagden ist eine Spielannahme, gemessen sind unter 2 bis 16.
-- **Noch zu berichtigen:** Im Verfahrenseintrag zu Waldrand und Waldwiese gilt der Entbuschungswert von rund 595 €/ha nur für lockeren Jungwuchs (geschlossenes Gebüsch 20.000–31.000 €/ha); Bergwiesenfläche des Naturschutzgroßprojekts (952 ha Bergwiesen, rund 1.445 ha Berggrünland statt 1.500 ha); Daten 2025 für die Fels-Lebensraumtypen nachtragen; zwei Steckbriefe zu demselben Aufsatz über Weinbergsbrachen zusammenführen.
+- **Erledigt (Offenland):** Entbuschungskosten nach Dichte des Gehölzes; Bergwiesenfläche des Naturschutzgroßprojekts; Bundeswerte 2025 der Fels- und Schutthalden-Lebensraumtypen (8150, 8160 und 8230 neu ungünstig, 8210 und 8220 günstig); doppelter Steckbrief zu Weinbergsbrachen; NALAP-Sätze im Original (bis 31.05.2026).
 - **Nur sekundär belegt:** KULAP-Sätze 2022 (Richtlinie im Original nicht abrufbar); Hundegeld im Landeswald; Trefferlage bei Bewegungsjagden.
 - **Streitpunkte:** gesetzlicher Schutz von Hecken in Thüringen (Kartierdaten gegen Gesetzeswortlaut); Unfallversicherungsschutz von Hundeführern.
-- **Offen:** Thüringer Flächen und Erhaltungszustände je Offenland-Lebensraumtyp; Flächenverluste seit 2000; Thüringer Sukzessionsmessungen außer einem Gebiet; Kosten für Plaggen, Brennen und Trassenpflege; Wildschäden auf Wiesen und Äckern am Waldrand; Thüringer Nachsuchenzahlen und Erfolgsquoten; deutsche Verletzungsraten von Jagdhunden; Wirkung von Schutzwesten.
+- **Offen:** Thüringer Erhaltungszustände je Offenland-Lebensraumtyp; Nachfolge der NALAP-Richtlinie; Thüringer Nachsuchenzahlen und Erfolgsquoten; deutsche Verletzungsraten von Jagdhunden; Wirkung von Schutzwesten.
+- **Nicht bearbeitet (Offenland):** Thüringer Flächen je Offenland-Lebensraumtyp; Flächenverluste seit 2000; Thüringer Sukzessionsmessungen außer einem Gebiet; Kosten für Plaggen, Brennen und Trassenpflege; Wildschäden auf Wiesen und Äckern am Waldrand.
 
 ## Nach den Recherchen zu Bestandsschätzung, Wildschutz und jagdlichen Einrichtungen (21.12.2026)
 
@@ -874,20 +867,23 @@ Offenland: sieben Einträge unter `offenland/` (Überblick mit 37 Flächenarten 
 
 ## Nach der Recherche zu Weidetieren (21.12.2026)
 
-Vier Einträge (Arten und Besatz; Ganzjahresweide und Waldweide; Pflichten und Kosten der Weidehaltung; Wirtschaftlichkeit), 282 Kennzahlen, 80 Quellen.
+Vier Einträge (Arten und Besatz; Ganzjahresweide und Waldweide; Pflichten und Kosten der Weidehaltung; Wirtschaftlichkeit), 282 Kennzahlen, 80 Quellen. Stand nach der zweiten Nachrecherche vom 23.12.2026.
 
-- **Berichtigt:** Förderquoten und Ausgleichsregeln beim Herdenschutz im Eintrag zum Wolf in Thüringen; die Schwelle für Unterbeweidung ist jetzt nach Flächenart gestaffelt; Waldweide in Thüringen ist seit 2013 mit Genehmigung der unteren Forstbehörde möglich (§ 15 Abs. 6 ThürWaldG), die Bußgeldvorschrift verweist noch auf das alte Verbot.
-- **Noch nachzutragen:** Tierprämien und der Wegfall einer Vorschrift im Steckbrief zur Direktzahlungen-Verordnung; die Laufzeit des KULAP 2022 steht in zwei Steckbriefen verschieden.
+- **Berichtigt:** Förderquoten und Ausgleichsregeln beim Herdenschutz im Eintrag zum Wolf in Thüringen; die Schwelle für Unterbeweidung ist nach Flächenart gestaffelt; Waldweide in Thüringen ist seit 2013 mit Genehmigung der unteren Forstbehörde möglich (§ 15 Abs. 6 ThürWaldG), die Bußgeldvorschrift verweist noch auf das alte Verbot.
+- **Erledigt:** Tierprämien im Steckbrief zur Direktzahlungen-Verordnung; Laufzeit des KULAP 2022 in beiden Steckbriefen.
+- **Teilweise:** Lebensdauer von Weidezäunen (Abschreibung 15 Jahre fest, 8 Jahre mobil nach einer bayerischen Kalkulation von 2017; keine gemessene Haltbarkeit).
 - **Streitig:** ob Robustrassen einen Unterstand brauchen; Kontrolle täglich (Tierschutzrecht) gegenüber alle zwei Tage (Haftungsmaßstab eines Oberlandesgerichts); ob die Entlastung des Nutztierhalters nach § 833 BGB ohne Erwerbszweck greift (eigene Lesart).
-- **Nicht belegt:** Staffelung der Thüringer Ausgleichszulage; heutige Kosten von Hüteschaf-, Ziegen- und Robustpferdehaltung sowie der Waldweide; Pflegeentgelte und Musterverträge; Lebensdauer von Weidezäunen; Kosten des Weideschusses; Häufigkeit von Ausbrüchen; Vollzugspraxis der Waldweide-Genehmigung.
+- **Nicht bearbeitet:** Staffelung der Thüringer Ausgleichszulage; heutige Kosten von Hüteschaf-, Ziegen- und Robustpferdehaltung sowie der Waldweide; Pflegeentgelte und Musterverträge; Kosten des Weideschusses; Häufigkeit von Ausbrüchen; Vollzugspraxis der Waldweide-Genehmigung.
 
 ## Nach der Recherche zu Zeigerarten der Nichtwald-Flächen (21.12.2026)
 
-Sieben Einträge (Gesamtübersicht je Flächenart; Amphibien und Reptilien; Libellen, Tagfalter, Heuschrecken; Vögel; Fledermäuse; Fische und Krebse; Pflanzen), 365 Kennzahlen, 62 Quellen.
+Sieben Einträge (Gesamtübersicht je Flächenart; Amphibien und Reptilien; Libellen, Tagfalter, Heuschrecken; Vögel; Fledermäuse; Fische und Krebse; Pflanzen), 365 Kennzahlen, 62 Quellen. Stand nach der zweiten Nachrecherche vom 23.12.2026.
 
 - **Zu beachten:** Die Schwellen für das Vorkommen sind überwiegend belegt; die Zeiträume bis zum Verschwinden und die Besiedlungswahrscheinlichkeiten sind fast überall Annahmen für die Simulation und so gekennzeichnet.
-- **Widersprüche, noch zu bereinigen:** „Späte Mahd ab Mitte Juli“ im Eintrag zu Mähwiesen ist für den Wachtelkönig zu früh (nicht vor dem 1. bzw. 15. August); der „einzige Fortpflanzungsnachweis“ der Großen Moosjungfer in den Naturraum-Steckbriefen ist vermutlich veraltet; Wasserführung für die Gelbbauchunke (4–6 gegenüber mindestens 8 Wochen); Schutzstatus des Goldenen Scheckenfalters; Ziegen fressen die Küchenschelle bevorzugt, wo sie zum Entbuschen empfohlen werden.
-- **Nicht belegt:** Thüringer Amphibienmonitoring 2016–2018; Erhaltungszustände in Thüringen; Uhu-Bestand nach 2005; Paarzahlen der Wiesenbrüter; Verbreitung von Signal- und Edelkrebs; Brachetoleranz der Arten; Erstbesiedlung neuer Tümpel in Jahren.
+- **Bereinigt:** Mahdtermin für den Wachtelkönig; Wasserführung für die Gelbbauchunke; Schutzstatus des Goldenen Scheckenfalters; Ziegen und Küchenschelle; Fortpflanzungsnachweis der Großen Moosjungfer (als Stand von 2004 gekennzeichnet).
+- **Teilweise:** Erstbesiedlung neuer Tümpel (Pionieramphibien im 1.–2. Jahr, 16 Libellenarten nach fünf Jahren in einem Thüringer Einzelfall).
+- **Offen:** Erhaltungszustände in Thüringen.
+- **Nicht bearbeitet:** Thüringer Amphibienmonitoring 2016–2018; Uhu-Bestand nach 2005; Paarzahlen der Wiesenbrüter; Verbreitung von Signal- und Edelkrebs; Brachetoleranz der Arten.
 
 ## Nach der Lückenprüfung zu Niederwild und Raubwild (21.12.2026)
 
