@@ -8,7 +8,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { regionAusGeschichte, regionJahr, bestandJahr, nachbarBefall, kernMittel, kernDichte, nestgroesse } from '../index.js';
 import { annahme, wert } from '../kennzahlen.js';
-import { zufallAus, bekannteAbweichung } from './hilfen.js';
+import { zufallAus } from './hilfen.js';
 
 const { verlauf, region: region2026 } = regionAusGeschichte(2026);
 const info = (j) => ({ ...verlauf.find((v) => v.jahr === j), grosssturm: null, grossschnee: null });
@@ -79,11 +79,9 @@ test('Nester: Bäume eines Nestes liegen beieinander, neue Nester entstehen nahe
     for (const a of e.abgaenge) { const t = b.baeume.find((x) => x.id === a.id); t.n -= a.n; }
     b.baeume = b.baeume.filter((t) => t.n > 1e-9);
   }
-  // Soll: jedes Nest innerhalb der Grenze (Radius ÷ Grenze ≤ 1). 20.12.2026 (Prüfbericht Abschnitt 9): Nach der
-  // Neukalibrierung verschiebt sich die Zufallsfolge; ein kleines Nest in einer Lücke der Vorjahresnester überschreitet
-  // die Grenze (1,19). Die Prüfung hing schon vorher am Startwert (Stand 4: 2 von 10 Startwerten über der Grenze, jetzt
-  // ebenfalls 2 von 10). Bekannte Abweichung, Soll unverändert.
-  bekannteAbweichung(qmax, [0, 1], [1, 1.4], `Nestausdehnung, größtes Verhältnis Radius ÷ Grenze (${qText})`);
+  // Soll: jedes Nest innerhalb der Grenze (Radius ÷ Grenze ≤ 1). Bis Stand 7 bekannte Abweichung (1,19); seit der
+  // Neueichung in Stand 8 mit zehn Startwerten 0,60 bis 0,92, darum aufgehoben (Prüfbericht 14.4).
+  assert.ok(qmax <= 1, `Nestausdehnung, größtes Verhältnis Radius ÷ Grenze ${qmax.toFixed(2)} (${qText})`);
   assert.ok(mitQuelle > 5, `Nester aus Quellen ${mitQuelle}`);
   assert.ok(nah / mitQuelle >= 0.9, `Anteil innerhalb ${D95} m: ${(nah / mitQuelle).toFixed(2)}`);
 });

@@ -5212,6 +5212,102 @@
    "fundstelle": "Tabelle NT000542, Jahresansichten 2020–2025; Nenner rn-flaeche-kiefer-laerche-2022-th",
    "guete": "C"
   },
+  "rs-bwi-buche-neigung-bezug-th": {
+   "wert": 14.4,
+   "spanne": null,
+   "einheit": "Grad",
+   "quelle": "thuenen-2026-bwi-rohdaten-api",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/relief-stoerungen.json#rs-bwi-buche-neigung-bezug-th",
+   "fundstelle": "eigene Auswertung der BWI-Rohdaten (werkzeuge/kalibrierung/bwi_modellannahmen.py)"
+  },
+  "rs-bwi-buche-neigung-p99-th": {
+   "wert": 37,
+   "spanne": null,
+   "einheit": "Grad",
+   "quelle": "thuenen-2026-bwi-rohdaten-api",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/relief-stoerungen.json#rs-bwi-buche-neigung-p99-th",
+   "fundstelle": "eigene Auswertung der BWI-Rohdaten (werkzeuge/kalibrierung/bwi_modellannahmen.py)"
+  },
+  "rs-bwi-buche-tot-neigung-or": {
+   "wert": 1.31,
+   "spanne": [
+    1.14,
+    1.5
+   ],
+   "einheit": "Chancenverhältnis",
+   "quelle": "thuenen-2026-bwi-rohdaten-api",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/relief-stoerungen.json#rs-bwi-buche-tot-neigung-or",
+   "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)"
+  },
+  "rs-bwi-buche-tot-sued-or": {
+   "wert": 0.86,
+   "spanne": [
+    0.6,
+    1.25
+   ],
+   "einheit": "Chancenverhältnis",
+   "quelle": "thuenen-2026-bwi-rohdaten-api",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/relief-stoerungen.json#rs-bwi-buche-tot-sued-or",
+   "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)"
+  },
+  "rs-bwi-fichte-ab-25cm-hoehenstufen-th": {
+   "wert": 58,
+   "spanne": null,
+   "einheit": "%",
+   "quelle": "thuenen-2026-bwi-rohdaten-api",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/relief-stoerungen.json#rs-bwi-fichte-ab-25cm-hoehenstufen-th",
+   "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)"
+  },
+  "rs-bwi-sturm-fichte-auflichtung": {
+   "wert": 1.35,
+   "spanne": null,
+   "einheit": "Faktor",
+   "quelle": "thuenen-2026-bwi-rohdaten-api",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/relief-stoerungen.json#rs-bwi-sturm-fichte-auflichtung",
+   "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)"
+  },
+  "rs-bwi-sturm-fichte-entnahme-or": {
+   "wert": 1.37,
+   "spanne": [
+    1.09,
+    1.72
+   ],
+   "einheit": "Chancenverhältnis",
+   "quelle": "thuenen-2026-bwi-rohdaten-api",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/relief-stoerungen.json#rs-bwi-sturm-fichte-entnahme-or",
+   "fundstelle": "eigene Auswertung der BWI-Rohdaten (werkzeuge/kalibrierung/bwi_modellannahmen.py)"
+  },
+  "rs-bwi-sturm-fichte-hoehenfunktion-exponent": {
+   "wert": 1.1,
+   "spanne": [
+    0.69,
+    1.5
+   ],
+   "einheit": "Exponent",
+   "quelle": "thuenen-2026-bwi-rohdaten-api",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/relief-stoerungen.json#rs-bwi-sturm-fichte-hoehenfunktion-exponent",
+   "fundstelle": "eigene Auswertung der BWI-Rohdaten (werkzeuge/kalibrierung/bwi_modellannahmen.py)"
+  },
+  "rs-bwi-sturm-fichte-laubanteil-or": {
+   "wert": 1.07,
+   "spanne": [
+    0.87,
+    1.3
+   ],
+   "einheit": "Chancenverhältnis",
+   "quelle": "thuenen-2026-bwi-rohdaten-api",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/relief-stoerungen.json#rs-bwi-sturm-fichte-laubanteil-or",
+   "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)"
+  },
   "schadholz-insekten-2020-th": {
    "wert": 2867.3,
    "spanne": null,

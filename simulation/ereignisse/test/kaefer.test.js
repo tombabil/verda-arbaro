@@ -153,7 +153,9 @@ function ensemble(stufe, n = 400) {
 
 test('Klumpung: Mittel über viele Bestände = Befallsanteil der Region je Stufe und Jahr (± 15 %, 2019–2025)', () => {
   for (const st of ['planar_kollin', 'submontan', 'montan']) {
-    const rec = ensemble(st);
+    // Stand 8: stärkere Klumpung (κ 0,79 statt 1,42) streut mehr; 400 Bestände reichten nicht (2025 planar 0,75), bei
+    // 6.400 Beständen liegt das Verhältnis zwischen 0,90 und 1,03 (Prüfbericht 14.4)
+    const rec = ensemble(st, 1600);
     for (let j = 2019; j <= 2025; j++) {
       const m = rec.reduce((x, r) => x + r.verlust[j], 0) / rec.reduce((x, r) => x + r.lebend[j], 0);
       const reg = verlauf.find((v) => v.jahr === j).kaefer.stufen[st].a;

@@ -1079,3 +1079,13 @@ Nachtrag vom 24.12.2026 (ersetzt die entsprechenden Punkte oben):
 
 - Fichtenanteil je Höhenstufe für den Käfer: Die Vorratsverteilung ist gerechnet; neu dazu die Sterberate der Fichte je Höhenstufe (planar bis kollin 4,1, submontan 0,98, montan 0,76 % je Jahr, 2012–2022).
 - Zusatzdateien zu Schelhaas u. a. 2018 von Hand laden.
+
+Nachtrag nach der Eichung des Ereignismoduls (24.12.2026):
+
+- **Erledigt:** Hauptwindrichtung von Kyrill und Friederike in Thüringen (254° und 257°, `dwd-2026-stundenwind-thueringen`); Eichung der Sturm- und Dürrefaktoren (Laubholzbeimischung 1, Auflichtung 1,35, Buche nach Hangneigung).
+- **Offen:** Sturmschaden an Bestandesrändern gegen das Innere, als Zahl (heute ×1,35 ohne eigenen Beleg).
+- **Offen:** Sturmgefährdung nach Durchforstung mit bekanntem Jahr und bekannter Stärke des Eingriffs.
+- **Offen:** Absterben der Buche nach Hangneigung in Dürrejahren getrennt von anderen Jahren, möglichst Thüringen.
+- **Offen:** Fichtenvorrat je Höhenstufe nach der Kalamität (heute Stand 2012).
+- **Offen:** Schäden von Kyrill und Friederike nach Relief in Thüringen.
+- **Offen:** Das Ende der Käferwelle bleibt nicht vorhersagbar (bis 2022 geeicht: 2025 4,25-fach, 2026 31-fach zu hoch).

@@ -112,3 +112,19 @@ python3 bwi_sterben_kohlenstoff.py DATENORDNER VERJUENGUNGSORDNER KREISORDNER DE
 ```
 
 Rechnet Sterberaten 2012–2022 je Baumart, Durchmesser und Höhenstufe (frisch abgestorbene Bäume über `damage_dead` mitgezählt), Kohlenstoff in lebenden Bäumen je Hauptbaumart und Altersklasse (Thüringen 2022, Tabelle `derived_tmp.tree`), Quantile der Pflanzenzahlen nach Öffnung und den Anteil der Fichten auf lichten Punkten. Der Bootstrap braucht einige Minuten.
+
+## bwi_modellannahmen.py: Nachrechnung zu Annahmen des Ereignismoduls
+
+```
+python3 bwi_modellannahmen.py DATENORDNER --json AUSGABE.json
+```
+
+Setzt auf `bwi_schaeden.py` auf (gleiche Daten, gleiche Modelle): Höhenfunktion des Sturms, Sturm nach Entnahme, abgestorbene Buchen nach Hangneigung und nach Entnahme, Fichte nach Höhenstufen in Thüringen. Dauert knapp zwei Minuten. Grundlage der Kennzahlen `rs-bwi-*-entnahme-*`, `rs-bwi-sturm-fichte-hoehenfunktion-exponent` und `rs-bwi-buche-neigung-*`; Ergebnisse unter CC BY-SA 4.0 mit Nennung des Thünen-Instituts.
+
+## dwd_sturmwind.py: Windrichtung von Kyrill und Friederike
+
+```
+python3 dwd_sturmwind.py ORDNER --json AUSGABE.json
+```
+
+Erwartet die entpackten Dateien `produkt_ff_stunde_*.txt` der neun Thüringer Stationen aus `quellen/dwd-2026-stundenwind-thueringen.md` (Deutscher Wetterdienst, CC BY 4.0). Braucht nur die Standardbibliothek. Grundlage der Kennzahlen `rs-sturm-*-windrichtung-th` und `rs-sturm-starkwind-richtung-th`.

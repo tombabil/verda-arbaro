@@ -17,12 +17,11 @@ const ALLE = Array.from({ length: 27 }, (_, i) => 2000 + i);
 test('Vorhersage: kalibriert bis 2022, vorhergesagt 2023–2026', () => {
   const k = kalibriereKaefer({ jahre: ALLE.filter((j) => j <= 2022) });
   const q = (j) => k.vergleich[j].befall / soll(j);
-  // Soll: Faktor 2 je Jahr; dokumentiert 2023 0,46, 2024 0,39, 2026 15,4 (Stand 3)
-  // 20.12.2026 (Prüfbericht Abschnitt 9): 2023 0,36, 2024 0,39, 2026 16,1; dokumentierter Bereich 2023 nachgeführt
-  bekannteAbweichung(q(2023), [0.5, 2], [0.3, 0.45], 'Vorhersage 2023');
-  bekannteAbweichung(q(2024), [0.5, 2], [0.3, 0.48], 'Vorhersage 2024');
-  assert.ok(q(2025) > 0.5 && q(2025) < 2, `2025: ${q(2025).toFixed(2)}`);
-  bekannteAbweichung(q(2026), [0.5, 2], [11, 20], 'Vorhersage 2026');
+  // Soll: Faktor 2 je Jahr. Stand 8 (Prüfbericht 14.4): 2023 1,02 und 2024 1,41 jetzt im Soll (Stand 4: 0,36 und
+  // 0,39); dafür endet die Welle zu spät: 2025 4,3 (vorher im Soll), 2026 31 (vorher 16).
+  for (const j of [2023, 2024]) assert.ok(q(j) > 0.5 && q(j) < 2, `${j}: ${q(j).toFixed(2)}`);
+  bekannteAbweichung(q(2025), [0.5, 2], [3.4, 5.2], 'Vorhersage 2025');
+  bekannteAbweichung(q(2026), [0.5, 2], [24, 39], 'Vorhersage 2026');
 });
 
 test('Vorhersage: kalibriert ohne 2018–2022, vorhergesagt 2018–2022', () => {

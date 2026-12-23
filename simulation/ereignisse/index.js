@@ -18,7 +18,7 @@ export { schneedecke } from './schnee.js';
 export { wasserbilanz, referenzverdunstung, globalstrahlung, mittagsfeuchte, mitBodenfeuchte } from './wasserbilanz.js';
 export { ereigniskatalog, nassschneeEreignis, szenarioNachkrieg, grundlastFaktor, nonneRaten } from './grossereignisse.js';
 export { AUSLOESESCHWELLEN, ausloeseschwellen, ereignisseAusTageswerten } from './ausloeser.js';
-export { zuwachsfaktor, duerreRate, lagefaktorBuche } from './duerre.js';
+export { zuwachsfaktor, duerreRate, lagefaktorBuche, neigungsfaktorBuche } from './duerre.js';
 export { brandRaten } from './brand.js';
 export { spaetfrost, escheRate } from './weitere.js';
 export { KENNZAHLEN, ANNAHMEN, KALIBRIERUNG } from './kennzahlen.js';

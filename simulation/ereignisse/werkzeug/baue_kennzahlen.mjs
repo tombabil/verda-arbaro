@@ -46,8 +46,10 @@ export const BENOETIGT = {
     'sturm-1990-schadholz-th', 'sturm-2007-kyrill-schadholz-th', 'sturm-2018-friederike-schadholz-th', 'sturm-2022-februar-schadholz-th',
     'wt-fichte-vorrat-bwi3', 'vorrat-bwi4-th', 'rn-flaeche-fichtengruppe-2022-th', 'rn-flaeche-kiefer-laerche-2022-th',
     'rn-flaeche-buche-slh-2022-th', 'em-nadelholzanteil-holzboden-th',
+    'rs-bwi-sturm-fichte-laubanteil-or', 'rs-bwi-sturm-fichte-auflichtung', 'rs-bwi-sturm-fichte-entnahme-or', 'rs-bwi-sturm-fichte-hoehenfunktion-exponent',
   ],
   kaefer: [
+    'rs-bwi-fichte-ab-25cm-hoehenstufen-th',
     'em-buchdrucker-befall-endemisch-anteil-th', 'em-fichtenvorrat-th-2022', 'zuwachs-bwi4-th-fichte',
     'buchdrucker-gradtage-befallsbeginn', 'buchdrucker-netto-reproduktion-25c', 'buchdrucker-gradtage-generation', 'buchdrucker-generationen-pro-jahr',
     'buchdrucker-gradtage-schwaermbeginn', 'buchdrucker-entwicklung-untergrenze', 'buchdrucker-entwicklung-obergrenze',
@@ -82,6 +84,7 @@ export const BENOETIGT = {
     'rn-absterberate-kiefer-max-2021-st', 'rn-absterberate-eiche-mittel-st', 'rn-absterberate-alle-mittel-st',
     'rn-absterberate-fichte-mittel-bis-2017-st',
     'kk-sterben-hainich-2016-2022-verhaeltnis-bwi', 'kk-sterberate-hainich-ungenutzt-2009-2016', 'kk-sterben-hainich-faktor-bwi-grundmodell',
+    'rs-bwi-buche-tot-neigung-or', 'rs-bwi-buche-neigung-bezug-th', 'rs-bwi-buche-neigung-p99-th', 'rs-bwi-buche-tot-sued-or',
   ],
   brand: [
     'rn-waldbrand-je-1000ha-2010-2025-th', 'rn-waldbrand-flaechenanteil-2010-2025-th', 'rn-waldbrand-flaeche-je-brand-2010-2025-th',

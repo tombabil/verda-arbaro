@@ -4,7 +4,7 @@
 // Dürre und Hitze: zusätzliche Sterblichkeit je Art und Standort, Zuwachsfaktor für den Kern.
 //
 //   D_t = max(0, HTI_{t−1} − θ) + μ·D_{t−1}        Schadwirkung folgt im Folgejahr (Buche reagiert zeitversetzt)
-//   p_Baum = q·D_t / V_Bezug · w_Art · f_SWB · f_Exposition
+//   p_Baum = q·D_t / V_Bezug · w_Art · f_SWB · f_Lage
 // θ, μ, q: Kalibrierung am Thüringer Trockenheits-Schadholz der Gruppe Buche/sonstiges Laubholz 2020–2025
 // und den abgestorbenen Altbuchen 2019; w_Art aus den Thüringer BWI-Teilperioden (Spielannahme duerre-artgewichte).
 // Fichte: Trockenschaden läuft über den Buchdrucker (w = 0).
@@ -14,6 +14,8 @@
 // (Rücken/Oberhang = kontext.kuppe) und Einstrahlung (Exposition Süd bis West, besonnter Rand, Auflichtung), zusammen
 // höchstens duerre-faktor-exposition-buche; in Extremjahren (oberstes HTI-Zehntel) halbe Differenz. Der Zuschlag
 // für unterdrückte Bäume stammt aus ungenutzten Beständen und entfällt bei kontext.nutzung === 'bewirtschaftet'.
+// Stand 8: Exposition, Kuppe, Rand und Auflichtung ohne Wirkung (duerre-faktor-exposition-buche = 1, in der
+// Bundeswaldinventur nicht nachweisbar); an ihre Stelle tritt die Hangneigung (duerre-neigung-buche).
 
 import { wert, wahl, annahme, kalibriert } from './kennzahlen.js';
 import { abgang } from './hilfen.js';
@@ -64,7 +66,21 @@ export function htiExtremSchwelle() {
 }
 
 /**
- * Lagefaktor der Buche bei Dürre. Zwei Merkmale mit je der Quadratwurzel des Gesamtfaktors, damit beide zusammen
+ * Neigungsfaktor der Buche bei Dürre (Spielannahme duerre-neigung-buche): Chancenverhältnis je 10 Grad, 1 bei der
+ * Bezugsneigung (Mittel des Faktors über die Thüringer Buchen = 1), oberhalb der Höchstneigung gleichbleibend.
+ * @param {number|null} [hangneigung] Hangneigung in % (wie gelaende.hangneigung aus bestandWerte); ohne Angabe 1
+ */
+export function neigungsfaktorBuche(hangneigung = null) {
+  if (hangneigung == null) return 1;
+  if (!(hangneigung >= 0)) throw new Error(`Hangneigung in % erwartet: ${hangneigung}`);
+  const a = annahme('duerre-neigung-buche');
+  const grad = Math.min((Math.atan(hangneigung / 100) * 180) / Math.PI, wert(a.hoechstens_grad));
+  return wert(a.je_10_grad) ** ((grad - wert(a.bezug_grad)) / 10);
+}
+
+/**
+ * Lagefaktor der Buche bei Dürre: Neigungsfaktor (kontext.hangneigung) mal dem früheren Merkmalsfaktor, der seit
+ * Stand 8 auf 1 steht. Dieser: Zwei Merkmale mit je der Quadratwurzel des Gesamtfaktors, damit beide zusammen
  * höchstens duerre-faktor-exposition-buche ergeben: Hangposition (kuppe) und Einstrahlung (Exposition Süd bis West,
  * randlage oder aufgelichtet; diese zählen zusammen einmal, der Rand wird nicht eigens erhöht). In Extremjahren
  * (kontext.extremjahr) halbiert sich die Differenz zu 1.
@@ -76,7 +92,7 @@ export function lagefaktorBuche(kontext = {}) {
   if (kontext.kuppe) f *= je;
   if (EINSTRAHLUNG.has(kontext.exposition) || kontext.randlage || kontext.aufgelichtet) f *= je;
   if (kontext.extremjahr) f = 1 + (f - 1) / 2;
-  return f;
+  return f * neigungsfaktorBuche(kontext.hangneigung);
 }
 
 /** Zusätzliche jährliche Absterbewahrscheinlichkeit eines Baums der Art bei Schadwirkung D. */

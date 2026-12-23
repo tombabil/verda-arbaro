@@ -1553,3 +1553,150 @@ Tageswetter (`o.tage`, vier Regionen) 23 ms.
 
 `test/brandzahl.test.js` (Mittel wie Jahresmodell, ersetzt statt addiert, Rückfall, Reproduzierbarkeit) und
 `test/kaefertageswetter.test.js` (Rechenweg, Schranken, dritte Generationen, Klumpung, Reproduzierbarkeit).
+
+## 14. Stand 8 (2026-12-23): Annahmen nach der Bundeswaldinventur 2012–2022
+
+Grundlage ist die Auswertung von Schadursache, Höhe und Relief für Thüringen und fünf Nachbarländer
+(`wissen/klima-schaeden/relief-und-stoerungen.md`, `werkzeuge/kalibrierung/bwi_schaeden.py` und
+`bwi_modellannahmen.py`). Wo der Befund schwach ist, gilt „kein Effekt“ statt eines neuen Punktwerts.
+Werte in Klammern sind 95-%-Bereiche. **Spielstände rechnen ab jetzt anders weiter.**
+
+### 14.1 Änderungen (alt → neu)
+
+| Annahme | alt | neu | Beleg |
+|---|---|---|---|
+| `sturm-faktor-laubholzbeimischung` | 0,75 | 1 | Chancenverhältnis 1,07 (0,87–1,30) |
+| `sturm-faktor-auflichtung` (auch Rand) | 1,5 | 1,35 | nach Entnahme 1,37 (1,09–1,72); vertretbar 1 bis 1,7 |
+| `duerre-faktor-exposition-buche` | 1,5 | 1 | Südhang 0,86 (0,60–1,25), Kamm 0,88 (0,50–1,56) |
+| `duerre-neigung-buche` (neu) | – | 1,31 je 10°, 1 bei 14,4°, fest ab 37° | 1,31 (1,14–1,50) |
+| `kaefer-fichtenanteil-hoehenstufe` | 0,2 / 0,4 / 0,4 | 0,02 / 0,40 / 0,58 | Thüringer Fichten ab 25 cm, 2012 |
+
+Neu in der Schnittstelle: `kontext.hangneigung` in %, `neigungsfaktorBuche(hangneigung)`. Fehlt die Angabe, gilt 1.
+
+### 14.2 Geprüft und nicht geändert
+
+- **Baumhöhe beim Sturm.** Die Funktion des Moduls (0,5 bis 20 m, linear auf 1 bei 30 m) passt: Der geschätzte Exponent
+  ist 1,10 (0,69–1,50), 1 wäre genaue Übereinstimmung. Sie beschreibt die Daten etwas besser als ein gleichmäßiger
+  Anstieg von 1,43 je 10 m (Log-Likelihood −1.976,6 gegen −1.979,9).
+- **Westhang beim Sturm.** Das Modul hatte dafür nie einen Faktor.
+- **Südhang bei Fichte.** Das Modul kennt keine Exposition für den Käfer; das Geländemodul gibt eine Disposition mit
+  +0,3 für volle Besonnung vor. Gemessen sind 1,21 (0,98–1,51) in sechs Ländern und 1,90 (1,20–2,99) in Thüringen, als
+  Risikoverhältnis etwa 1,2 und 1,6. Die 0,3 liegen dazwischen. Ein eigener Faktor hier würde doppelt zählen.
+- **Buchdrucker-Entfernung 253 m** (`rs-kaefer-neubefall-distanz-95`). Das Modul benutzt den Wert nicht. Die Ausbreitung
+  folgt den Befallsringen `kaefer-ausbreitung-kern` (66 % bis 100 m, 96 % bis 500 m, Rest bis rund 1.100 m).
+- **Höhenstufen.** Der Kern ist an derselben Inventurgröße geeicht (Stufen 1–2, 3, 4–5), die Anteile passen also. Wer
+  Stufen aus Metern ableitet, trifft sie nur ungefähr.
+- **Sturmholz im Landesmittel.** An 2.485 Thüringer Traktecken gerechnet, m³ je ha und Jahr, Soll in Klammern: Fichte
+  1,15 → 1,17 (1,07), Kiefer 0,17 → 0,18 (0,18), Buche und übriges Laubholz 0,14 → 0,13 (0,12). `sturm-hoehenfaktor-landesmittel`
+  0,75 bleibt: Der Rest von 10 % bei Fichte ist so groß wie der nicht abgezogene Rindenanteil.
+
+### 14.3 Schwächen der neuen Werte
+
+- **Auflichtung:** An der Grenze des Moduls (ab 20 % Entnahme gegen weniger) ist kein Effekt gesichert: 1,14
+  (0,92–1,41). Das Jahr des Eingriffs fehlt in den Daten. Für Ränder gibt es gar keine Zahl.
+- **Neigung bei Buche:** In Thüringen allein nicht gesichert (1,14; 0,82–1,58), bis 25° auch in sechs Ländern nicht (1,17;
+  0,91–1,51). Der Befund bleibt aber ohne Sachsen-Anhalt, bei starken Bäumen und auf Ecken ohne jede Entnahme. Ob
+  Dürre die Ursache ist, lässt sich nicht trennen.
+- **Fichtenanteile:** Stand 2012, vor der Kalamität.
+
+### 14.4 Käfer neu geeicht
+
+Mit den neuen Anteilen und den alten Parametern stiege der Fehler auf 51,5; die Neueichung war also nötig. Ziele, Gewichte
+und Verfahren sind unverändert. 54 weitere Startwerte ergeben dasselbe Minimum (10,342).
+
+| | Stand 7 | Stand 8 |
+|---|---|---|
+| Fehler an den Eichjahren | 10,18 | 10,34 |
+| H0, r0, rS, rg | 52,2 / 0,076 / 0,54 / 4,2 | 53,8 / 0,140 / 0,75 / 4,8 |
+| λ, m, ω, rD, κ | 0,73 / 1 / 0,33 / 21,4 / 1,42 | 0,72 / 1 / 0,31 / 41,4 / 0,79 |
+| Überleben 2017 → 2025 (Band 0,35–0,40) | 0,347 | 0,347 |
+
+Befall in Mio. Efm:
+
+| Jahr | beobachtet | Stand 7 | Stand 8 |
+|---|---|---|---|
+| 2018 | 0,80 | 0,66 | 0,64 |
+| 2019 | 2,30 | 3,17 | 3,16 |
+| 2020 | 3,61 | 5,04 | 5,02 |
+| 2021 | 3,51 | 3,82 | 3,93 |
+| 2022 | 3,85 | 5,13 | 5,57 |
+| 2023 | 5,90 | 4,69 | 5,06 |
+| 2024 | 3,40 | 2,28 | 2,39 |
+| 2025 | 0,53 | 0,53 | 0,51 |
+| 2026 | 0,06 | 0,21 | 0,18 |
+
+**Güte außerhalb der Eichjahre** (Fehler nur an den zurückgehaltenen Jahren; kleiner ist besser):
+
+| Zurückgehalten | Stand 7, κ fest | Stand 8, κ fest | Stand 7, κ frei | Stand 8, κ frei |
+|---|---|---|---|---|
+| 25 Einzeljahre, Summe | 16,37 | 16,86 | 18,43 | 21,02 |
+| 8 Blöcke, Summe | 37,66 | 21,66 | 27,64 | 31,25 |
+| ab 2020 | 10,31 | 7,79 | 18,61 | 20,70 |
+| ab 2022 | 9,82 | 8,23 | 13,47 | 17,78 |
+| ab 2023 | 10,46 | 8,27 | 15,17 | 16,78 |
+
+κ fest heißt: auf den Wert aus allen Jahren gesetzt, also nicht ganz unabhängig. Der Vorsprung bei den Blöcken kommt fast ganz
+aus 2010–2013 (17,91 gegen 3,29); ohne diesen Block sind es 19,75 gegen 18,37. Die Spalten κ fest für Stand 7 stammen aus 13.1. Die Spalten κ frei sind für beide Stände mit demselben Programm und den Startwerten der Eichung gerechnet; Stand 7
+weicht darum von 13.1 ab.
+
+| Prüfung (Toleranzen aus 8.0 und 7.5) | Toleranz | Stand 7 | Stand 8 |
+|---|---|---|---|
+| Summe 2003–2009, Eichung 2010–2026 | Faktor 2 | 1,98 | 1,93 |
+| schlechtestes Einzeljahr (2005) | Faktor 3 | 5,09, verfehlt | 4,96, verfehlt |
+| Kyrill 2008 ÷ 2007 | über 1,5 | 1,57 | 1,80 |
+| Befall 1992 (Grafik 0,11) | Faktor 3 | 0,075 | 0,080 |
+| Anteil Befallsjahre / längste Ruhe | 0,10–0,50 / 4–30 J. | 0,43 / 22 | 0,43 / 22 |
+| neue Welle nach 2026 (Median) | mindestens 50 % | 100 % (2031) | 100 % (2031) |
+| geeicht bis 2022 → 2023 | Faktor 2 | 0,36, verfehlt | 1,02 |
+| → 2024 | Faktor 2 | 0,39, verfehlt | 1,41 |
+| → 2025 | Faktor 2 | 1,38 | **4,25, verfehlt** |
+| → 2026 | Faktor 2 | 16,1, verfehlt | **31,4, verfehlt** |
+| geeicht ohne 2018–2022, größtes Verhältnis | Faktor 2 | 1,95 | 1,85 |
+
+**Urteil.** An den Eichjahren ist der neue Stand praktisch gleich gut (Fehler 0,17 größer). Außerhalb ist er nicht besser: Mit
+festem κ liegt er meist vorn, mit freiem κ durchweg 11 bis 32 % schlechter. Der Grund für die Änderung ist der belegte
+Eingangswert, nicht die Güte. Wer nur bis 2022 eicht, trifft jetzt den Gipfel, sagt das Ende der Welle aber zu
+spät voraus; das Abklingen bleibt ohne die Jahre danach nicht vorhersagbar.
+
+**Bestände 2018–2025** (Anteil ganz gefallen / weniger als die Hälfte verloren; Stand 7 mit 400, Stand 8 mit 6.400
+Beständen):
+
+| | planar-kollin | submontan | montan |
+|---|---|---|---|
+| Stand 7 | 0,69 / 0,09 | 0,21 / 0,23 | 0,01 / 0,62 |
+| Stand 8 | 0,66 / 0,13 | 0,40 / 0,25 | 0,12 / 0,49 |
+
+Im Hügel- und Bergland fallen mehr Bestände ganz. Dort steht nach der Inventur die Fichte.
+
+**Klimastufen**, verbleibende Fichtenstämme in %, planar-kollin / submontan / montan:
+
+| Grad | nach 30 J. vorher | nach 30 J. neu | nach 50 J. vorher | nach 50 J. neu |
+|---|---|---|---|---|
+| Lehrjahre | 93 / 93 / 93 | 93 / 93 / 93 | 90 / 89 / 89 | 89 / 89 / 89 |
+| Realistisch | 76 / 81 / 83 | 73 / 80 / 82 | 63 / 70 / 73 | 58 / 68 / 72 |
+| Klimakrise | 42 / 50 / 58 | 35 / 46 / 54 | 10 / 16 / 25 | 7 / 12 / 20 |
+
+**Lange Läufe** (40 Läufe je 50 Jahre ab 2027), mittlerer Befall in Mio. Efm je Jahr: Lehrjahre 0,008 → 0,009, Realistisch
+0,043 → 0,047, Klimakrise 0,160 → 0,184. Eine Welle ab 2 % Befall kommt in „Realistisch“ in 17 statt 16 von 40 Läufen.
+
+**Käfer mit Tageswetter** (wahlweise, Vorgabe aus), κ wie bisher auf den Wert des anderen Satzes gesetzt: Fehler 10,53 →
+13,33, Überleben 0,404 → 0,417 (Band bis 0,399). Mit κ 1,42 wären es 11,45, mit 3 10,73. Außerhalb der Eichjahre: Einzeljahre
+16,70 gegen 16,86 über die Sommertemperatur, Blöcke 20,39 gegen 21,66, ab 2020 geeicht 154,88 gegen 7,79. Der Vorteil aus
+13.1 ist damit fast weg; der Schalter bleibt aus.
+
+Dürre und Brand sind unverändert (θ 4,1, μ 0,3, q 13,02; Brandwetter gleich).
+
+### 14.5 Prüfungen
+
+Umgestellt, mit Grund:
+
+- `kaefer.test.js`, Klumpung: 1.600 statt 400 Bestände je Stufe. Das kleinere κ streut stärker; mit 400 lag 2025 im Tiefland
+  bei 0,75, mit 6.400 liegen alle Stufen und Jahre 2019–2025 zwischen 0,90 und 1,03. Toleranz unverändert 15 %.
+- `nester.test.js`: bekannte Abweichung aufgehoben (Radius ÷ Grenze 0,82; zehn Startwerte 0,60 bis 0,92).
+- `vorhersage.test.js`: 2023 und 2024 jetzt im Soll, 2025 neu als bekannte Abweichung, 2026 nachgeführt.
+- `kaefertageswetter.test.js`: Schranke 1,35 statt 1,1 des Fehlers über die Sommertemperatur (gemessen 1,29).
+- `stand5.test.js`: nur die Überschrift des Lagefaktors.
+- Neu: `stand8.test.js` (fünf Prüfungen).
+
+Prüfsumme ohne Schalter (Verfahren wie in Abschnitt 12): vorher `dfafa45e…38af`, jetzt `16280873…e3f8`; ohne den Ordner
+`zusatz/` derselbe Wert.
