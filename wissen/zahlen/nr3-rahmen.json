@@ -1,0 +1,101 @@
+[
+  {
+    "id": "nr3-rahmen-luchs-th-erwachsen-2024",
+    "groesse": "erwachsene Luchse in Thüringen",
+    "wert": 23,
+    "einheit": "Tiere",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen, Monitoringjahr 2024/25",
+    "quelle": "nabu-th-2026-pm-luchsbestand",
+    "fundstelle": "Absatz 1",
+    "status": "belegt",
+    "anmerkung": "Verbandsangabe nach amtlichem Monitoring; davon 9 territorial"
+  },
+  {
+    "id": "nr3-rahmen-luchs-th-jungtiere-2024",
+    "groesse": "nachgewiesene Jungtiere des Luchses",
+    "wert": 7,
+    "einheit": "Tiere (mindestens)",
+    "bezugsjahr": 2024,
+    "geltung": "Thüringen, Monitoringjahr 2024/25, drei Weibchen",
+    "quelle": "nabu-th-2026-pm-luchsbestand",
+    "fundstelle": "Absatz 2",
+    "status": "belegt",
+    "anmerkung": "Verbandsangabe"
+  },
+  {
+    "id": "nr3-rahmen-luchs-de-jungtiere-je-weibchen",
+    "groesse": "geführte Jungtiere je führendem Luchsweibchen",
+    "wert": 2.2,
+    "einheit": "Tiere",
+    "bezugsjahr": 2024,
+    "geltung": "Deutschland, Monitoringjahr 2024/25",
+    "quelle": "dbbw-2025-luchs-monitoring-2024-25",
+    "fundstelle": "Aktuelle Informationen",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung 96/43"
+  },
+  {
+    "id": "nr3-rahmen-wildkatzenkorridor-nachweis",
+    "groesse": "Zeit von der Pflanzung eines Gehölzkorridors bis zum ersten genetischen Nachweis der Wildkatze",
+    "wert": 5,
+    "einheit": "Jahre",
+    "bezugsjahr": 2012,
+    "geltung": "Korridor Hainich–Hörselberge",
+    "quelle": "bund-2019-korridore-wildkatzen-vortrag",
+    "fundstelle": "Folien 13–14",
+    "status": "belegt",
+    "anmerkung": "ein Einzelfall; Obergrenze, da nicht bekannt ist, ab wann gesucht wurde"
+  },
+  {
+    "id": "nr3-rahmen-wildkatzenkorridor-breite",
+    "groesse": "Breite des Wildkatzenkorridors",
+    "wert": 50,
+    "einheit": "m",
+    "bezugsjahr": 2007,
+    "geltung": "Korridor Hainich–Hörselberge",
+    "quelle": "bund-2019-korridore-wildkatzen-vortrag",
+    "fundstelle": "Folie 13",
+    "status": "belegt",
+    "anmerkung": "Länge 1,2 km"
+  },
+  {
+    "id": "nr3-rahmen-ganzjahresweide-besatz",
+    "groesse": "zulässiger Besatz der geförderten Ganzjahresbeweidung",
+    "spanne": [
+      0.1,
+      0.8
+    ],
+    "einheit": "GVE/ha",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen, KULAP 2022",
+    "quelle": "tmuen-2022-kulap-naturschutzmassnahmen",
+    "fundstelle": "S. 54 (PDF-Seite)",
+    "status": "belegt",
+    "anmerkung": "Rinder oder Pferde; Stand Juni 2022"
+  },
+  {
+    "id": "nr3-rahmen-habitatbaeume-je-ha-hohe-schrecke",
+    "groesse": "dauerhaft gesicherte Habitatbäume je Hektar im Wirtschaftswald",
+    "wert": 10,
+    "einheit": "Bäume/ha",
+    "bezugsjahr": 2017,
+    "geltung": "Hohe Schrecke, Gemeindewald Wiehe",
+    "quelle": "naturstiftung-david-2023-hohe-schrecke-journal-25",
+    "fundstelle": "S. 6",
+    "status": "belegt",
+    "anmerkung": "Beispielrechnung im Text (sechs Buchen, vier Eichen)"
+  },
+  {
+    "id": "nr3-rahmen-teichsanierung-amphibien",
+    "groesse": "Zeit nach einer Teichsanierung, bis sechs Amphibienarten dort laichten",
+    "wert": 3,
+    "einheit": "Jahre (höchstens)",
+    "bezugsjahr": 2023,
+    "geltung": "Waldteich, Hohe Schrecke, rund 500 m²",
+    "quelle": "naturstiftung-david-2023-hohe-schrecke-journal-25",
+    "fundstelle": "S. 7",
+    "status": "belegt",
+    "anmerkung": "Einzelfall; bestehendes Gewässer mit möglichen Vorkommen in der Nähe, darum keine Erstbesiedlung im strengen Sinn"
+  }
+]

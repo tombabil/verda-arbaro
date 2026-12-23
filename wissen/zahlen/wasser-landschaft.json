@@ -790,13 +790,13 @@
     "id": "wl-bach-totholz-gera",
     "groesse": "Kosten Totholzeinbringung je km Ufer, Gera-Projekt",
     "wert": 406,
-    "einheit": "€/km",
+    "einheit": "€/Uferkilometer",
     "bezugsjahr": 2020,
     "geltung": "Thüringer Wald",
     "quelle": "johst-2020-feuersalamander-thueringer-wald",
-    "fundstelle": "Abrechnung",
-    "status": "umstritten",
-    "anmerkung": "Eigenangabe; Steckbrief nennt 800–1.000 €/km"
+    "fundstelle": "Tab. 3, S. 25; S. 28",
+    "status": "belegt",
+    "anmerkung": "je Uferkilometer, nicht je Bachkilometer (berichtigt 23.12.2026); bei Zählung beider Ufer rechnerisch rund 812 € je Bachkilometer; Holz kostenlos gestellt"
   },
   {
     "id": "wl-bach-totholz-steckbrief",
@@ -810,8 +810,8 @@
     "geltung": "Thüringen",
     "quelle": "naturstiftung-david-2020-steckbriefe-waldbach",
     "fundstelle": "Steckbrief 05",
-    "status": "umstritten",
-    "anmerkung": "Eigenangabe; 2–3 Tage je km"
+    "status": "belegt",
+    "anmerkung": "Eigenangabe; 2–3 Tage je km; bestätigt durch Lauter/Erle mit 782 € je km (nr3-wasser-totholz-lauter-erle-km)"
   },
   {
     "id": "wl-bach-furt",

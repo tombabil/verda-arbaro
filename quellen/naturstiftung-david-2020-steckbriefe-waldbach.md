@@ -28,3 +28,10 @@ Thüringer Praxiskosten und Bauweisen für Waldbach-Renaturierung.
 ## Grenzen
 
 Eigenangaben; Preisstand etwa 2020.
+
+## Ergänzt 23.12.2026 (Steckbrief 12 „Teich im Nebenschluss“)
+
+Adresse: https://www.naturstiftung-david.de/fileadmin/Medien/Downloads/Waldbach/12_Teich_im_Nebenschluss.pdf
+
+- Zehn Gewässer in Thüringen: im Mittel rund 2.000 € für 50–100 m² Wasserfläche, wenn die Umgehung kürzer als 50 m ist und der Aushub vor Ort bleibt; Bauzeit 1–2 Tage.
+- Ein Teich von 300 m² kostete 25.000 €.

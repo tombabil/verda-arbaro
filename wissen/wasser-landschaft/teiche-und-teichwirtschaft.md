@@ -4,7 +4,7 @@ thema: wasser-landschaft
 status: belegt
 stand: 2026-12-23
 geltung: Thüringen (Statistik, Förderung, Teichgebiete); Sachsen und Bayern (Bewirtschaftung, Ertrag, Kosten)
-quellen: [bundestag-2025-drs-21-613-teichwirtschaft, tls-2026-aquakultur-thueringen-2025, tls-2026-pm-138-speisefisch, destatis-2026-pm-188-aquakultur, tlt-2025-drs-8-1334-fischfauna, tlt-2025-drs-8-2388-emfaf, tmuenf-2026-emfaf-projektbericht-untermassfeld, naturpark-2023-plothen-broschuere, ibis-2014-managementplan-dreba-plothen, fuellner-2007-karpfenteichwirtschaft-gfp, oberle-2022-oekonomik-karpfenteichwirtschaft, oberle-2020-teichboeden, anl-1995-lpk-teiche-pflegekonzept, tlubn-2021-rote-listen-thueringen, lfu-2007-lrt-stillgewaesser-bayern, tlt-2022-drs-7-6322-verschlammung, tlt-2022-drs-7-6725-stauanlagen, thuerfischg-2014, tlt-2025-drs-8-2183-kormoranbericht, tmuen-2023-nalap-richtlinie]
+quellen: [bundestag-2025-drs-21-613-teichwirtschaft, tls-2026-aquakultur-thueringen-2025, tls-2026-pm-138-speisefisch, destatis-2026-pm-188-aquakultur, tlt-2025-drs-8-1334-fischfauna, tlt-2025-drs-8-2388-emfaf, tmuenf-2026-emfaf-projektbericht-untermassfeld, naturpark-2023-plothen-broschuere, ibis-2014-managementplan-dreba-plothen, fuellner-2007-karpfenteichwirtschaft-gfp, oberle-2022-oekonomik-karpfenteichwirtschaft, oberle-2020-teichboeden, anl-1995-lpk-teiche-pflegekonzept, tlubn-2021-rote-listen-thueringen, lfu-2007-lrt-stillgewaesser-bayern, tlt-2022-drs-7-6322-verschlammung, tlt-2022-drs-7-6725-stauanlagen, thuerfischg-2014, tlt-2025-drs-8-2183-kormoranbericht, tmuen-2023-nalap-richtlinie, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, naturstiftung-david-2020-steckbriefe-waldbach]
 ---
 
 # Teiche und Teichwirtschaft
@@ -84,7 +84,8 @@ Die Statistik erfasst nur Betriebe ab 0,3 ha Teichfläche [tls-2026-aquakultur-t
 **Pflege.** Ohne regelmäßigen Schilfschnitt sind Teiche nach wenigen Jahren nicht mehr nutzbar und müssen aufwendig entlandet werden [fuellner-2007-karpfenteichwirtschaft-gfp, S. 40–41]. Vollständige Entschlammung ist teuer und ein starker Eingriff; Teilentschlammung, Sömmerung und regelmäßiges Ablassen zögern sie hinaus [naturpark-2023-plothen-broschuere, S. 42 ff.].
 
 **Kosten.**
-- Entschlammung: Einziger Thüringer Wert ist die Talsperre Nerkewitz mit rund 19.300 m³ für rund 390.000 € (2020/21), etwa 20 € je m³ (eigene Rechnung) [tlt-2022-drs-7-6322-verschlammung, Antworten 2–5]. Für kleine Teiche und für den Bau eines Mönchs fand sich keine belastbare Quelle.
+- Entschlammung: Einziger Thüringer Wert ist die Talsperre Nerkewitz mit rund 19.300 m³ für rund 390.000 € (2020/21), etwa 20 € je m³ (eigene Rechnung) [tlt-2022-drs-7-6322-verschlammung, Antworten 2–5]. Bayerische Kalkulation für 500 m³ ohne Gehölzsaum: 7,38–8,89 € je m³ (Teilkosten netto, 2010, 0,5 km Transport, ohne Entsorgungskosten) [beiersdorf-ullmann-2011-kostendatei-landschaftspflege, S. 376–378].
+- Neubau (Ergänzung 23.12.2026): Teich im Nebenschluss eines Waldbachs in Thüringen im Mittel rund 2.000 € für 50–100 m², wenn der Aushub vor Ort bleibt; ein Teich von 300 m² kostete 25.000 € [naturstiftung-david-2020-steckbriefe-waldbach, Steckbrief 12; Eigenangabe]. Reiner Aushub eines Kleingewässers von 300 m³: 2,27–3,24 € je m³ (Bayern, 2010) [beiersdorf-ullmann-2011-kostendatei-landschaftspflege, S. 382–384]. Für den Bau eines Mönchs fand sich keine belastbare Quelle.
 - Laufende Teichpflege 219–245 € je ha und Jahr, Festkosten etwa 450 € je ha, Arbeitszeit 80–110 h je ha (Bayern, Stand 2019) [oberle-2022-oekonomik-karpfenteichwirtschaft, Folien 18–20].
 
 **Ertrag.** Naturertrag Speisekarpfen ohne Zufütterung 250–350 kg je ha, mit Getreide 500–1.000 kg je ha [fuellner-2007-karpfenteichwirtschaft-gfp, S. 84]. Erzeugerpreis Speisekarpfen ab Teich 2,80–4,50 € je kg [oberle-2022-oekonomik-karpfenteichwirtschaft, Folie 26].
@@ -120,5 +121,5 @@ Kennzahlen in `../zahlen/gewaesser-still.json`.
 
 - Fördersätze je ha der ThürFRL-EMFAF, Nr. 4.2 (Staatsanzeiger 42/2024).
 - Gesamtzahl und Fläche aller Teiche in Thüringen, auch außerhalb der Statistik.
-- Kosten für Teichbau, Mönch und Entschlammung kleiner Teiche in Euro.
+- Kosten für einen Mönch und für den Bau größerer Teiche mit Damm.
 - NALAP enthielt eine Teichmaßnahme (395 €/ha·a, ohne Düngung, Fütterung und Angeln, Fischbesatz nur nach Vertrag) [tmuen-2023-nalap-richtlinie, Nr. 5.3; Anlage Nr. 3], lief aber am 31.05.2026 aus; Nachfolge und eine mögliche KULAP-Teichmaßnahme sind offen.

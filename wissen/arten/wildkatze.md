@@ -4,7 +4,7 @@ thema: arten
 status: umstritten
 stand: 2026-12-23
 geltung: Thüringen (Hainich); Raumnutzung Mittelhessen
-quellen: [tlubn-2021-rote-listen-thueringen, lierz-2022-wildkatze-hoerre, nlp-hainich-2026-wildkatze, moelich-2010-rettungsnetz-wildkatze, gvbl-th-2019-nr9-naturschutzrecht, goetz-roth-2006-wildkatze-reproduktion-suedharz, klar-2009-habitatmodell-wildkatze-bayern, westekemper-2021-wildkatze-strassen-genfluss, ebert-2021-wildkatzenmonitoring-hunsrueck-hochwald]
+quellen: [tlubn-2021-rote-listen-thueringen, lierz-2022-wildkatze-hoerre, nlp-hainich-2026-wildkatze, moelich-2010-rettungsnetz-wildkatze, gvbl-th-2019-nr9-naturschutzrecht, goetz-roth-2006-wildkatze-reproduktion-suedharz, klar-2009-habitatmodell-wildkatze-bayern, westekemper-2021-wildkatze-strassen-genfluss, ebert-2021-wildkatzenmonitoring-hunsrueck-hochwald, bund-2019-korridore-wildkatzen-vortrag, argelandentwicklung-heft24-wildkatzenkorridor]
 ---
 
 # Wildkatze (Hainich und Thüringen)
@@ -29,6 +29,8 @@ Die Europäische Wildkatze (*Felis silvestris*) lebt in großen, strukturreichen
 ## Vorkommen und Vernetzung
 
 Der Hainich gehört mit dem nordosthessischen Bergland, Solling, Harz und weiteren westthüringischen Wäldern zum Nord-Ost-Komplex der deutschen Wildkatzenvorkommen [lierz-2022-wildkatze-hoerre, S. 11]. Der BUND Thüringen hat im Projekt "Rettungsnetz Wildkatze" einen Gehölzkorridor vom Hainich zum Thüringer Wald aufgebaut (Projektbericht von 2010) [moelich-2010-rettungsnetz-wildkatze, S. 11 ff.].
+
+**Wildkatzenkorridor Hainich–Thüringer Wald.** Der erste Abschnitt zu den Hörselbergen wurde ab November 2007 gepflanzt: 1,2 km lang, 50 m breit [bund-2019-korridore-wildkatzen-vortrag, Folie 13], insgesamt 5,7 ha Laubwaldstreifen mit Mantel und Saum [argelandentwicklung-heft24-wildkatzenkorridor, S. 51]. 2013 folgten 4 ha bei Kälberfeld [argelandentwicklung-heft24-wildkatzenkorridor, S. 51]. Fünf Jahre nach der Pflanzung, 2012, wurden Wildkatzen dort erstmals genetisch nachgewiesen [bund-2019-korridore-wildkatzen-vortrag, Folie 14]. Das belegt die Nutzung, nicht den Austausch zwischen den Vorkommen.
 
 ## Schutzstatus
 

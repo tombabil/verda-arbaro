@@ -2,9 +2,9 @@
 titel: Grabenverschluss und Wasserrückhalt im Wald – Plomben, Staue, Mulden, Querabschläge, Rigolen
 thema: verfahren
 status: schaetzung
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Mittelgebirge Deutschland (Baden-Württemberg, Hessen, Sachsen, NRW); Schweiz (Aargau) für Bauregeln und Kosten; Thüringen für Recht und Förderung
-quellen: [ag-2025-pluspunkt-wiedervernaessung, morgner-2025-ruhla-masterarbeit, kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, fva-2025-steckbriefe-wasserrueckhalt, habel-wilbrand-2025-fva-wasserrueckhalt, bussmann-charran-2025-wsl-entwaesserung, sachsenforst-2024-wasserrueckhalt-wald, bickovskis-2025-ditch-maintenance-latvia, sikstroem-hoekkae-2016-drainage-mineral, bmukn-2025-ank-arnsberger-wald, lwf-2004-wissen-44-hochwasserschutz, dbu-2015-ab-29743-erzgebirgsmoore, zemke-2021-hangmoore-hunsrueck, sachsenforst-2025-mooresax, whg-2026, tmuenf-2025-frl-forst, bmuv-2024-rl-kwm-plus, kreiter-2007-diss-dezentrale-retention, seibert-auerswald-2020-hochwasserminderung, burgess-gamble-2018-wwnp-evidenzverzeichnis]
+quellen: [ag-2025-pluspunkt-wiedervernaessung, morgner-2025-ruhla-masterarbeit, kellner-jedicke-2025-wasserrueckhalt-forst-rheingau, fva-2025-steckbriefe-wasserrueckhalt, habel-wilbrand-2025-fva-wasserrueckhalt, bussmann-charran-2025-wsl-entwaesserung, sachsenforst-2024-wasserrueckhalt-wald, bickovskis-2025-ditch-maintenance-latvia, sikstroem-hoekkae-2016-drainage-mineral, bmukn-2025-ank-arnsberger-wald, lwf-2004-wissen-44-hochwasserschutz, dbu-2015-ab-29743-erzgebirgsmoore, zemke-2021-hangmoore-hunsrueck, sachsenforst-2025-mooresax, whg-2026, tmuenf-2025-frl-forst, bmuv-2024-rl-kwm-plus, kreiter-2007-diss-dezentrale-retention, seibert-auerswald-2020-hochwasserminderung, burgess-gamble-2018-wwnp-evidenzverzeichnis, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, naturparke-oesterreich-2025-moor-verspundung, meyer-schmidt-2019-renaturierung-waldmoore, schlette-2024-hangmoor-wildenkiel, karimi-2025-wiedervernaessung-abflussspitzen]
 ---
 
 # Grabenverschluss und Wasserrückhalt im Wald
@@ -42,6 +42,13 @@ Viele Wälder auf nassen Böden wurden im 19. und 20. Jahrhundert mit Gräben en
 | Himmelsteich etwa 100 m³ | 1.000–1.500 € | ebenda |
 | Rigole | 800–1.000 € | ebenda |
 | Baggerstunde | 90–120 € | ebenda |
+| Bohlenstau, Graben 1,5 × 0,7 m | 220–236 €/Stück (2010, Teilkosten netto) | [beiersdorf-ullmann-2011-kostendatei-landschaftspflege, S. 370–372] |
+| Stau aus zwei Pfahlreihen, Graben 2 × 1 m | rund 1.090–1.330 €/Stück (2010, eigene Summe aus Arbeit und Material) | [beiersdorf-ullmann-2011-kostendatei-landschaftspflege, S. 373–375] |
+| Kleinen Graben mit bindigem Boden verfüllen | 3,67–5,45 €/m³ bei 50 m³ (2010); 5 m³ Faktor 4,65 | [beiersdorf-ullmann-2011-kostendatei-landschaftspflege, S. 367–369] |
+| Spundwand im Moorgraben mit Planung | 2.000–3.000 € (Österreich) | [naturparke-oesterreich-2025-moor-verspundung, S. 1] |
+| Moorgraben mit Sägemehl verfüllen | 50–100 €/m | [meyer-schmidt-2019-renaturierung-waldmoore, Folie „Technik und Kosten“] |
+| Materialbedarf Verfüllung, Solling | 12.788 m Graben auf 72 ha: 21.396 t Boden, 5.695 m³ Sägemehl | [schlette-2024-hangmoor-wildenkiel, S. 22–24] |
+| Flachmulde anlegen, 100 m³ | 4,02–5,72 €/m³ (2010) | [beiersdorf-ullmann-2011-kostendatei-landschaftspflege, S. 385–387] |
 | Wiedervernässung Mineralboden (Aargau) | 30.000–50.000 CHF/ha | [ag-2025-pluspunkt-wiedervernaessung, S. 48–49] |
 | Wiedervernässung Hochmoor (Aargau, 30 Projekte) | im Mittel 78.000 CHF/ha (22.000–480.000) | ebenda |
 | Grabenrückbau Arnsberger Wald | 48 km für 422.400,92 € (rechnerisch 8,8 €/lfm) | [bmukn-2025-ank-arnsberger-wald; Eigenangabe] |
@@ -57,7 +64,7 @@ Viele Wälder auf nassen Böden wurden im 19. und 20. Jahrhundert mit Gräben en
 - **Trockenheit gegen Hochwasser.** Die FVA sieht in Waldgräben eine jahrzehntelange Verschärfung von Trockenstress [habel-wilbrand-2025-fva-wasserrueckhalt, Folien 49–50]. Der Schweizer Leitfaden hält dagegen, dass Entwässerung auf ständig gesättigten Böden Hochwasserspitzen mindern kann, weil der Boden vor dem Regen Speicher frei hat [bussmann-charran-2025-wsl-entwaesserung]. Die bayerische Landesanstalt räumt diesen Speichereffekt nur ein und hält fest, dass Dränungen in der Mehrzahl der Fälle den Direktabfluss verschärfen; im langjährigen Moorversuch der Chiemseemoore hatte die entwässerte Moorwiese bei allen Ereignisgrößen höhere Spitzen als das ungestörte Hochmoor [lwf-2004-wissen-44-hochwasserschutz, S. 18 und S. 32–33]. Welche Wirkung überwiegt, hängt vom Boden ab (siehe „Wege, Rückegassen und Befahrung als Abflusswege“).
 - **Wirkung bei großen Ereignissen.** Ab etwa HQ5–10 halten Mulden nicht mehr vollständig zurück [fva-2025-steckbriefe-wasserrueckhalt]. Modellrechnungen für Mittelgebirge stützen das: Einzelbecken unter etwa 1.000 m³ und ein Gesamtvolumen unter etwa 2 mm des Einzugsgebiets mindern Hochwasser nicht nennenswert; 1,9–2,5 mm senkten die Scheitel in zwei Flussgebieten um 2–5 % [kreiter-2007-diss-dezentrale-retention, S. XXIV–XXV]. Ein Becken, das nur 10 % der abflussliefernden Fläche erfasst, senkt den Gebietsscheitel nur um etwa ein Zehntel seiner Wirkung am Auslass [seibert-auerswald-2020-hochwasserminderung, S. 135]. Vergleich aller Maßnahmen mit Wirksamkeit, Kosten und Nebenwirkungen im Eintrag `../wasser-landschaft/massnahmen-dezentraler-wasserrueckhalt-wirksamkeit.md`.
 - **Grabenverschluss im Moor und Hochwasser.** In Großbritannien senkte er die Spitzen wiederhergestellter Moorflächen um etwa 33 %; ob das flussabwärts wirkt, ist unklar [burgess-gamble-2018-wwnp-evidenzverzeichnis, S. 118].
-- **Gemessene Grundwasseranhebung auf Mineralboden** fand sich nicht; die Zahlen sind Modellwerte.
+- **Gemessene Grundwasseranhebung auf Mineralboden** fand sich nicht; die Zahlen sind Modellwerte. Gemessen ist sie auf Torf: In einem bewaldeten Niedermoor in Nordschweden stieg der mittlere Wasserstand nach dem Verschluss um 12 cm in 10 m, 6 cm in 50 m und 9 cm in 100 m Abstand vom Graben (Mediane, eigene Rechnung); im Gebiet mit 59 % verschlossenen Gräben sanken die Abflussspitzen, in dem mit 16 % nicht gesichert [karimi-2025-wiedervernaessung-abflussspitzen, Tab. 1].
 
 ## Bedeutung für Waldbesitzer
 
@@ -75,4 +82,4 @@ Viele Wälder auf nassen Böden wurden im 19. und 20. Jahrhundert mit Gräben en
 
 - Die AFZ-Fassung der Thüringer Studie Ruhla ist nicht frei zugänglich; die zugrunde liegende Masterarbeit ist frei und ausgewertet (Modellrechnung, Stückkosten Thüringen 2024: Kleinbecken etwa 180 €, Querabschlag 30–45 €, Rigole etwa 450 €) [morgner-2025-ruhla-masterarbeit, Kap. 4.2 und 5.1.2]; Einzelheiten in „Wasserrückhalt in Thüringen – Projekte und Messungen“. Historische Gräben außerhalb der Moore sind in Thüringen nach dieser Arbeit nicht kartiert.
 - Grabenlänge im Thüringer Wald und Geschichte der DDR-Entwässerung im Wald unbekannt.
-- Kosten je Stau und Plombe in Deutschland fehlen.
+- Aktuelle Stückkosten je Stau in Deutschland; vorhanden sind bayerische Kalkulationswerte von 2010 (siehe Zahlen).

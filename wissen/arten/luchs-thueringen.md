@@ -4,7 +4,7 @@ thema: arten
 status: umstritten
 stand: 2026-12-23
 geltung: Thüringen
-quellen: [andren-2006-luchs-ueberleben-skandinavien, forsa-2021-akzeptanz-luchs-thueringen, tlt-2022-drs-7-6103-luchs, tlt-2024-drs-7-9668-luchs, tmuen-2024-lage-der-natur-thueringen, wwf-2026-luchse-thueringen, bund-th-2026-pm-luchsweibchen, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, bonnot-2020-fear-of-the-dark, oaz-2026-luchsin-nachwuchs-thueringer-wald]
+quellen: [andren-2006-luchs-ueberleben-skandinavien, forsa-2021-akzeptanz-luchs-thueringen, tlt-2022-drs-7-6103-luchs, tlt-2024-drs-7-9668-luchs, tmuen-2024-lage-der-natur-thueringen, wwf-2026-luchse-thueringen, bund-th-2026-pm-luchsweibchen, thueringenforst-2023-geschaeftsbericht-2022, thueringenforst-2024-geschaeftsbericht-2023, bonnot-2020-fear-of-the-dark, oaz-2026-luchsin-nachwuchs-thueringer-wald, dbbw-2025-luchs-monitoring-2024-25, nabu-th-2026-pm-luchsbestand, nabu-th-2026-pm-luchs-wolf-januar]
 ---
 
 # Luchs in Thüringen
@@ -45,9 +45,11 @@ Vor dem Projekt lebten in Thüringen nur wenige Luchse. Im Monitoringjahr 2020/2
 | bekannte Verluste | 1 Projekttier (Bahn, 09/2025) | 2026 | [wwf-2026-luchse-thueringen] | Eigenangabe |
 | Zustimmung in Umfrage | 87 % | 2021 | [forsa-2021-akzeptanz-luchs-thueringen, S. 6–7] | Online-Umfrage von forsa im Auftrag des WWF, 1.019 Befragte ab 18 Jahren, ±3 Prozentpunkte; vom WWF ohne Jahr zitiert [wwf-2026-luchse-thueringen] |
 
+**Stand 2024/25 und Herbst 2025.** Das Bundesmonitoring zählte 2024/25 in Deutschland mindestens 299 Luchse, darunter 43 Weibchen mit 96 Jungtieren [dbbw-2025-luchs-monitoring-2024-25, Aktuelle Informationen]. Auf Thüringen entfielen nach Verbandsangaben 23 erwachsene Tiere, davon neun territoriale, und drei Weibchen mit mindestens sieben Jungtieren [nabu-th-2026-pm-luchsbestand]. Für Oktober 2025 gab das Kompetenzzentrum des Landes nach derselben Verbandsquelle elf standorttreue Luchse und etwa 25 Tiere insgesamt an [nabu-th-2026-pm-luchs-wolf-januar]. Im Thüringer Wald gab es 2024/25 den ersten Nachwuchs seit 150 Jahren, noch ohne die ausgewilderten Tiere [dbbw-2025-luchs-monitoring-2024-25].
+
 ## Streitpunkte
 
-- Die Zahl der derzeit selbstständig lebenden Luchse ist nicht amtlich veröffentlicht. Eine Meldung vom April 2026 („mindestens acht“) wurde nicht gelesen.
+- Die Zahl der Luchse in Thüringen ist nur über Verbandsmitteilungen bekannt, die sich auf amtliche Daten berufen. Eine Meldung vom April 2026 („mindestens acht“) wurde nicht gelesen.
 - Wirkungen auf Reh- und Muffelwild und auf die Jagdstrecke sind in Thüringen nicht untersucht. Siehe den Eintrag zu Wolf und Luchs. Aus sechs europäischen Luchsgebieten (darunter Nationalpark Bayerischer Wald) ist nur eine Verhaltenswirkung belegt: Bei hoher Luchsdichte waren Rehe außerhalb der Jagdzeit etwas tagaktiver (Tagesindex 0,45 gegen 0,39 ohne Luchs); in der Jagdzeit überdeckte die Jagd diesen Effekt [bonnot-2020-fear-of-the-dark, AF S. 22, 29]. Siehe `../wild-jagd/wildverhalten-jagddruck.md`.
 - Die Herkunft der Tiere hat sich gegenüber dem Plan offenbar zu Zoo-Tieren verschoben. Belegt sind nur die Herkünfte der zuletzt freigelassenen Tiere.
 
@@ -65,7 +67,7 @@ Vor dem Projekt lebten in Thüringen nur wenige Luchse. Im Monitoringjahr 2020/2
 
 ## Offene Fragen
 
-- Amtlicher Monitoringbericht 2025/26 mit Zahl der Tiere und Reproduktion (am 23.12.2026 erneut nicht gefunden).
+- Zahl der Tiere und Reproduktion im Monitoringjahr 2025/26; ein amtlicher Thüringer Bericht zu 2024/25 im Original.
 - Ob die Meldungen vom Mai und Oktober 2026 dasselbe oder verschiedene Weibchen betreffen, geht aus den gelesenen Texten nicht sicher hervor.
 - Raumnutzung und Beutespektrum der Projekttiere, aus den Veröffentlichungen der Universität Göttingen.
 - Wie geht es nach 2027 weiter, und wie wird das Projekt finanziert?

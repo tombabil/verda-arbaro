@@ -4,7 +4,7 @@ thema: wasser-landschaft
 status: schaetzung
 stand: 2026-12-23
 geltung: Thüringen; Deutschland (Bundesrecht und Bundesförderung); Vergleichswerte aus Bayern, Sachsen, Hessen, Baden-Württemberg und der Schweiz
-quellen: [whg-2026, thuerwg-2021-juris-gesamtausgabe, bnatschg-2026, thuerwg-2026-gewaesserunterhaltung, thuerwaldg-2026-amtlich, tmuenf-2025-frl-forst, bmuv-2024-rl-kwm-plus, bmukn-2026-frl-ank-auen, bmukn-2026-frl-palu, bmuv-2024-frl-1000-moore, tmuen-2023-frl-enl, tmuenf-2026-frl-aktion-fluss, tmuenf-frl-fliessgewaesserdurchgaengigkeit-dritte, tlt-2025-drs-8-2329-richtlinie-biber, bundesregierung-2022-moorschutzstrategie, tmuen-2023-nalap-richtlinie]
+quellen: [whg-2026, thuerwg-2021-juris-gesamtausgabe, bnatschg-2026, thuerwg-2026-gewaesserunterhaltung, thuerwaldg-2026-amtlich, tmuenf-2025-frl-forst, bmuv-2024-rl-kwm-plus, bmukn-2026-frl-ank-auen, bmukn-2026-frl-palu, bmuv-2024-frl-1000-moore, tmuen-2023-frl-enl, tmuenf-2026-frl-aktion-fluss, tmuenf-frl-fliessgewaesserdurchgaengigkeit-dritte, tlt-2025-drs-8-2329-richtlinie-biber, bundesregierung-2022-moorschutzstrategie, tmuen-2023-nalap-richtlinie, beiersdorf-ullmann-2011-kostendatei-landschaftspflege, johst-2022-wilde-quellbaeche-lauter-erle]
 ---
 
 # Wasser und Landschaft – Überblick
@@ -71,11 +71,11 @@ Vorschlag einer Spielmechanik (Spielannahme, nicht Quelle). Jede Maßnahme hat K
 
 | Maßnahme | Kosten (belegt, Herkunft) | Wirkung (belegt) | Zeitverlauf | Genehmigung (Spielannahme) |
 |---|---|---|---|---|
-| Graben verschließen (Mineralboden) | 30.000–50.000 CHF/ha Wirkfläche (Aargau); 8,8 €/lfm Fördersumme Arnsberg (Eigenangabe) | Wasserstand +0,23 m (Modell) | sofort, Wirkung ab Jahr 2 | Abstimmung UWB 1 Jahr |
+| Graben verschließen (Mineralboden) | 30.000–50.000 CHF/ha Wirkfläche (Aargau); 8,8 €/lfm Fördersumme Arnsberg (Eigenangabe); Stau 220–1.330 € je Stück (Bayern, 2010) | Wasserstand +0,23 m (Modell) | sofort, Wirkung ab Jahr 2 | Abstimmung UWB 1 Jahr |
 | Waldmoor vernässen | 1.550–18.000 €/ha (Bayern, Sachsen) | 5,6 gegen 14,3 t CO2-Äq./ha·a (nass gegen trocken) | Wasserstand sofort, Torfmoos nach etwa 4 Jahren, Moorwachstum Jahrzehnte | Plangenehmigung 1–3 Jahre |
 | Versickerungsmulde | 160–275 € je Mulde | 3–6 m³ Rückhalt | sofort | Anzeige (Wegebau) |
 | Tümpel | 240 € (effektiv 480 €) | Erstbesiedler im 1. Jahr | Pflege alle 3–5 Jahre | meist frei, Fall je Bundesland |
-| Totholz im Bach | 406–1.000 €/km | Struktur ×3–4, Benthos nach 2 Jahren besser | Vorlauf 1–2 Jahre | Abstimmung UWB |
+| Totholz im Bach | 780–1.000 € je Bachkilometer | Struktur ×3–4, Benthos nach 2 Jahren besser | Vorlauf 1–2 Jahre | Abstimmung UWB |
 | Durchlass durch Furt ersetzen | 2.000–8.000 € | Bach wieder durchgängig | sofort | Genehmigung UWB |
 | Waldrand buchten | etwa 600 €/ha Entbuschen (2010) | Tagfalter +62 % | Maximum nach 3–4 Jahren, Eingriff alle 7 Jahre | keine |
 | Rückegasse stilllegen | 1,46 €/lfm Lockern | Makroporen erst nach über 20 Jahren erholt | Jahrzehnte | keine |

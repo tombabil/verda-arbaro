@@ -2,9 +2,9 @@
 titel: Weitere Spechte und Höhlenfolger – Strukturschwellen
 thema: arten
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-23
 geltung: Mitteleuropa; Schwellen überwiegend aus Bayern, Schweiz, Schweden und den Karpaten; Rote-Liste-Status Thüringen 2021
-quellen: [tlubn-2021-rote-listen-thueringen, lwf-2009-kartieranleitung-grauspecht, lwf-2009-kartieranleitung-weissrueckenspecht, lwf-2009-kartieranleitung-dreizehenspecht, lwf-2009-kartieranleitung-hohltaube, lwf-2009-kartieranleitung-raufusskauz, lwf-2009-kartieranleitung-sperlingskauz, buetler-2004-dreizehenspecht-totholzschwellen, buetler-schlaepfer-2004-wie-viel-totholz, kajtoch-2013-spechte-karpaten-strukturen, lauterbach-schwaiger-2019-spechte-schirmarten, wiktander-1992-kleinspecht-laubwaldflaeche, hoffmann-2005-schwarzspecht-burgwald, sikora-2016-schwarzspechthoehlen-folgeuntersuchung, garniel-mierwald-2010-arbeitshilfe-voegel-strassenverkehr]
+quellen: [tlubn-2021-rote-listen-thueringen, lwf-2009-kartieranleitung-grauspecht, lwf-2009-kartieranleitung-weissrueckenspecht, lwf-2009-kartieranleitung-dreizehenspecht, lwf-2009-kartieranleitung-hohltaube, lwf-2009-kartieranleitung-raufusskauz, lwf-2009-kartieranleitung-sperlingskauz, buetler-2004-dreizehenspecht-totholzschwellen, buetler-schlaepfer-2004-wie-viel-totholz, kajtoch-2013-spechte-karpaten-strukturen, lauterbach-schwaiger-2019-spechte-schirmarten, wiktander-1992-kleinspecht-laubwaldflaeche, hoffmann-2005-schwarzspecht-burgwald, sikora-2016-schwarzspechthoehlen-folgeuntersuchung, garniel-mierwald-2010-arbeitshilfe-voegel-strassenverkehr, balmer-blank-2009-spechte-hainich]
 ---
 
 # Weitere Spechte und Höhlenfolger – Strukturschwellen
@@ -18,6 +18,8 @@ Für die meisten Arten gibt es zwei Sorten von Zahlen: gemessene Schwellen aus V
 ## Grundlagen
 
 **Grauspecht** (Rote Liste Thüringen ungefährdet, Bestand mittelhäufig [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]). Braucht lichte Laub-Althölzer mit Grenzlinien und Höhlenbäumen. Bewertung in Bayern: Höhlenbäume über 6 je ha = A, 3–6 = B, unter 3 = C; lichte Laub-Althölzer (Überschirmung unter 70 %) über 50 % der Fläche = A; Altholz ab 140 Jahren bei Buche, 100 bei Eiche, 80 bei Edellaubholz [lwf-2009-kartieranleitung-grauspecht, S. 3–4]. Ein Revier umfasst rund 1 km² bei etwa 4 km innerer Grenzlinie [lwf-2009-kartieranleitung-grauspecht, S. 3–4].
+
+**Bestand im Hainich (Ergänzung 23.12.2026).** Der Artenbericht 2009 nennt für den ganzen Nationalpark 16–18 Brutpaare Grauspecht, 12–16 Grünspecht, 8–9 Schwarzspecht, 200 Buntspecht, 60–70 Mittelspecht, 3–10 Kleinspecht und 20–30 Wendehals [balmer-blank-2009-spechte-hainich, S. 57, Tab. 1]. Aus der Angabe, 2.900 ha seien rund 40 % der Parkfläche, folgen etwa 7.250 ha und damit je 100 ha Parkfläche rund 0,2 Grau-, 0,1 Schwarz-, 0,9 Mittel- und 2,8 Buntspechtpaare (eigene Umrechnung; der Park enthält auch Offenland).
 
 **Kleinspecht** (Thüringen ungefährdet, mittelhäufig [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]). In Schweden waren 24 % der 200-ha-Zählflächen mit weniger als 17 ha Laubwald besetzt, 62 % bei 17–38 ha und 80 % bei mehr als 38 ha (n = 152) [wiktander-1992-kleinspecht-laubwaldflaeche, Abstract S. 113]. Reviere in alten Laubwäldern werden mit 15–25 ha angegeben [wiktander-1992-kleinspecht-laubwaldflaeche, Einleitung S. 113 f.]. Die Art braucht weiches, totes Laubholz (Weichhölzer, Kronentotholz); eine Dürrständerschwelle wurde in der Studie nicht geprüft.
 
@@ -57,4 +59,4 @@ Höhlenbäume und lichte Altholzanteile sind die Stellgrößen für Grauspecht u
 ## Offene Fragen
 
 - Eine Dürrständerschwelle für den Kleinspecht in mitteleuropäischen Buchenwäldern wurde nicht gefunden.
-- Siedlungsdichten von Grauspecht und Höhlenfolgern im Hainich selbst sind in frei zugänglichen Quellen nicht beziffert.
+- Siedlungsdichten der Höhlenfolger (Hohltaube, Raufußkauz, Dohle) im Hainich sind in frei zugänglichen Quellen nicht beziffert; für die Spechte liegen Brutpaarzahlen von 2009 vor, neuere fehlen.

@@ -1,0 +1,374 @@
+[
+  {
+    "id": "nr3-klang-dichte-eichen-hainbuchen-lindach-bannwald",
+    "groesse": "Siedlungsdichte aller Brutvögel, ungenutzt",
+    "wert": 84.75,
+    "einheit": "Reviere/10 ha",
+    "bezugsjahr": 1999,
+    "geltung": "Eichen-Hainbuchenwald Taubergrund, etwa 100-jährig",
+    "quelle": "bauer-hohlfeld-2005-taubergrund-voegel",
+    "fundstelle": "Tab. 7, S. 56",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "nr3-klang-dichte-eichen-hainbuchen-lindach-wirtschaftswald",
+    "groesse": "Siedlungsdichte aller Brutvögel, bewirtschaftet",
+    "wert": 80.2,
+    "einheit": "Reviere/10 ha",
+    "bezugsjahr": 1999,
+    "geltung": "Eichen-Hainbuchenwald Taubergrund, 16 ha",
+    "quelle": "bauer-hohlfeld-2005-taubergrund-voegel",
+    "fundstelle": "Tab. 8, S. 57",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "nr3-klang-dichte-eichen-hainbuchen-stammberg-bannwald",
+    "groesse": "Siedlungsdichte aller Brutvögel, ungenutzt",
+    "wert": 58.8,
+    "einheit": "Reviere/10 ha",
+    "bezugsjahr": 2000,
+    "geltung": "Eichen-Hainbuchenwald Taubergrund, 200-jährige Eichen, 23,3 ha",
+    "quelle": "bauer-hohlfeld-2005-taubergrund-voegel",
+    "fundstelle": "Tab. 11, S. 63",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "nr3-klang-dichte-eichen-hainbuchen-stammberg-wirtschaftswald",
+    "groesse": "Siedlungsdichte aller Brutvögel, bewirtschaftet",
+    "wert": 56.4,
+    "einheit": "Reviere/10 ha",
+    "bezugsjahr": 2000,
+    "geltung": "Eichen-Hainbuchenwald Taubergrund, 16,8 ha",
+    "quelle": "bauer-hohlfeld-2005-taubergrund-voegel",
+    "fundstelle": "Tab. 12, S. 64",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "nr3-klang-dichte-eichen-hainbuchen-oberrhein-bannwald",
+    "groesse": "Siedlungsdichte aller Brutvögel, ungenutzt",
+    "spanne": [
+      105.2,
+      143.6
+    ],
+    "einheit": "Reviere/10 ha",
+    "bezugsjahr": 1999,
+    "geltung": "Stieleichen-Hainbuchenwald Oberrhein, 13 ha, 1994 und 1999",
+    "quelle": "hohlfeld-2001-bechtaler-wald-voegel",
+    "fundstelle": "Tab. 3",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "nr3-klang-dichte-eichen-hainbuchen-oberrhein-wirtschaftswald",
+    "groesse": "Siedlungsdichte aller Brutvögel, bewirtschaftet",
+    "spanne": [
+      65.3,
+      98.1
+    ],
+    "einheit": "Reviere/10 ha",
+    "bezugsjahr": 1999,
+    "geltung": "Stieleichen-Hainbuchenwald Oberrhein, 23 ha, 1994 und 1999",
+    "quelle": "hohlfeld-2001-bechtaler-wald-voegel",
+    "fundstelle": "Tab. 4",
+    "status": "belegt",
+    "anmerkung": "1995/96 große Räumungen auf der Fläche"
+  },
+  {
+    "id": "nr3-klang-dichte-hartholzaue-mulde",
+    "groesse": "Siedlungsdichte der Singvögel",
+    "spanne": [
+      84.3,
+      108.6
+    ],
+    "einheit": "Brutpaare/10 ha",
+    "bezugsjahr": 1979,
+    "geltung": "Hartholzaue bei Bitterfeld, 14 ha, 1976 und 1979",
+    "quelle": "ansorge-koeck-1981-auwald-bitterfeld-voegel",
+    "fundstelle": "Tab. 1, S. 245",
+    "status": "belegt",
+    "anmerkung": "Nur Singvögel; Nistkästen vorhanden"
+  },
+  {
+    "id": "nr3-klang-dichte-eichen-hainbuchen-thueringen",
+    "groesse": "Siedlungsdichte aller Brutvögel, Eichen-Hainbuchenwald",
+    "spanne": [
+      55,
+      85
+    ],
+    "einheit": "Reviere/10 ha",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "bauer-hohlfeld-2005-taubergrund-voegel",
+    "fundstelle": "Tab. 7, 8, 11, 12",
+    "status": "schaetzung",
+    "anmerkung": "Werte des Taubergrunds gerundet übertragen, weil Klima und Boden dem Thüringer Becken näher liegen als der Oberrhein"
+  },
+  {
+    "id": "nr3-klang-auerhahn-aktivitaet",
+    "groesse": "Tageszeit der meisten Hahnenaktivität am Balzplatz",
+    "spanne": [
+      4.25,
+      8.0
+    ],
+    "einheit": "Uhrzeit in Dezimalstunden",
+    "bezugsjahr": 2023,
+    "geltung": "Bayerische Alpen, 900–1.400 m, meist 10. April bis 10. Mai",
+    "quelle": "ludwig-2023-auerhuhn-bayerische-alpen",
+    "fundstelle": "S. 18",
+    "status": "belegt",
+    "anmerkung": "Ob Sommerzeit gemeint ist, steht nicht im Text"
+  },
+  {
+    "id": "nr3-klang-moorfrosch-ruftemperatur-tag",
+    "groesse": "Lufttemperatur, ab der Moorfrösche am Tag wandern und rufen",
+    "spanne": [
+      10,
+      12
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland",
+    "quelle": "dght-2025-moorfrosch",
+    "fundstelle": "S. 20",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "nr3-klang-moorfrosch-ruftemperatur-nacht",
+    "groesse": "Lufttemperatur, ab der Moorfrösche nachts wandern und rufen",
+    "spanne": [
+      5,
+      8
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland",
+    "quelle": "dght-2025-moorfrosch",
+    "fundstelle": "S. 20",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "nr3-klang-moorfrosch-hoerweite",
+    "groesse": "Hörweite großer Rufgruppen, höchstens",
+    "wert": 50,
+    "einheit": "m",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland",
+    "quelle": "dght-2025-moorfrosch",
+    "fundstelle": "S. 20",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "nr3-klang-heupferd-saenger-15uhr",
+    "groesse": "Singende Männchen des Grünen Heupferds um 15 Uhr",
+    "wert": 3,
+    "einheit": "Anzahl",
+    "bezugsjahr": 2006,
+    "geltung": "Uckermark, Zähltag 19. August",
+    "quelle": "schirmel-fartmann-2007-heupferd-aktivitaet",
+    "fundstelle": "S. 196",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "nr3-klang-heupferd-saenger-21uhr",
+    "groesse": "Singende Männchen des Grünen Heupferds um 21 Uhr",
+    "wert": 31,
+    "einheit": "Anzahl",
+    "bezugsjahr": 2006,
+    "geltung": "Uckermark, Zähltag 19. August",
+    "quelle": "schirmel-fartmann-2007-heupferd-aktivitaet",
+    "fundstelle": "S. 196",
+    "status": "belegt",
+    "anmerkung": ""
+  },
+  {
+    "id": "nr3-klang-heuschrecken-gesang-schwelle",
+    "groesse": "Lufttemperatur, unter der Heuschrecken im Spiel schweigen",
+    "spanne": [
+      10,
+      12
+    ],
+    "einheit": "°C",
+    "bezugsjahr": 2026,
+    "geltung": "Spielwert, alle Heuschrecken",
+    "quelle": "pfeifer-2002-heuschreckengesang",
+    "fundstelle": "S. 257–258",
+    "status": "schaetzung",
+    "anmerkung": "Aus zwei Einzelwerten abgeleitet: Weinhähnchen über 12 °C (dort zitiert), Punktierte Zartschrecke unter etwa 10 °C selten (boonman-1995-zartschrecke-rufrate, S. 34)"
+  },
+  {
+    "id": "nr3-klang-zartschrecke-rufrate-steigung",
+    "groesse": "Zunahme der Rufrate der Punktierten Zartschrecke je Grad",
+    "wert": 1.24,
+    "einheit": "Rufe/min je °C",
+    "bezugsjahr": 1995,
+    "geltung": "Niederlande, Sommer, 7–19 °C",
+    "quelle": "boonman-1995-zartschrecke-rufrate",
+    "fundstelle": "S. 33",
+    "status": "belegt",
+    "anmerkung": "Achsenabschnitt −5,96"
+  },
+  {
+    "id": "nr3-klang-motorsaege-pegel-1m",
+    "groesse": "Mittlerer Schallpegel einer Motorsäge in 1 m Entfernung",
+    "wert": 90.62,
+    "einheit": "dB (LAeq, 5 s)",
+    "bezugsjahr": 2026,
+    "geltung": "Kiefernbestand am Hang, Südtürkei, Kronenschluss 60–65 %",
+    "quelle": "guelci-2026-motorsaege-schallausbreitung",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Bezugsjahr = Erscheinungsjahr; ab etwa 100 m vermutlich vom Hintergrund mitbestimmt (eigene Deutung)"
+  },
+  {
+    "id": "nr3-klang-motorsaege-pegel-10m",
+    "groesse": "Mittlerer Schallpegel einer Motorsäge in 10 m Entfernung",
+    "wert": 75.83,
+    "einheit": "dB (LAeq, 5 s)",
+    "bezugsjahr": 2026,
+    "geltung": "Kiefernbestand am Hang, Südtürkei, Kronenschluss 60–65 %",
+    "quelle": "guelci-2026-motorsaege-schallausbreitung",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Bezugsjahr = Erscheinungsjahr; ab etwa 100 m vermutlich vom Hintergrund mitbestimmt (eigene Deutung)"
+  },
+  {
+    "id": "nr3-klang-motorsaege-pegel-50m",
+    "groesse": "Mittlerer Schallpegel einer Motorsäge in 50 m Entfernung",
+    "wert": 58.61,
+    "einheit": "dB (LAeq, 5 s)",
+    "bezugsjahr": 2026,
+    "geltung": "Kiefernbestand am Hang, Südtürkei, Kronenschluss 60–65 %",
+    "quelle": "guelci-2026-motorsaege-schallausbreitung",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Bezugsjahr = Erscheinungsjahr; ab etwa 100 m vermutlich vom Hintergrund mitbestimmt (eigene Deutung)"
+  },
+  {
+    "id": "nr3-klang-motorsaege-pegel-100m",
+    "groesse": "Mittlerer Schallpegel einer Motorsäge in 100 m Entfernung",
+    "wert": 50.78,
+    "einheit": "dB (LAeq, 5 s)",
+    "bezugsjahr": 2026,
+    "geltung": "Kiefernbestand am Hang, Südtürkei, Kronenschluss 60–65 %",
+    "quelle": "guelci-2026-motorsaege-schallausbreitung",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Bezugsjahr = Erscheinungsjahr; ab etwa 100 m vermutlich vom Hintergrund mitbestimmt (eigene Deutung)"
+  },
+  {
+    "id": "nr3-klang-motorsaege-pegel-200m",
+    "groesse": "Mittlerer Schallpegel einer Motorsäge in 200 m Entfernung",
+    "wert": 51.98,
+    "einheit": "dB (LAeq, 5 s)",
+    "bezugsjahr": 2026,
+    "geltung": "Kiefernbestand am Hang, Südtürkei, Kronenschluss 60–65 %",
+    "quelle": "guelci-2026-motorsaege-schallausbreitung",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "Bezugsjahr = Erscheinungsjahr; ab etwa 100 m vermutlich vom Hintergrund mitbestimmt (eigene Deutung)"
+  },
+  {
+    "id": "nr3-klang-motorsaege-wirkweite",
+    "groesse": "Entfernung, bis zu der die Motorsäge Wildtiere beeinflussen kann (Modell)",
+    "wert": 400,
+    "einheit": "m",
+    "bezugsjahr": 2026,
+    "geltung": "Kiefernbestand, Südtürkei",
+    "quelle": "guelci-2026-motorsaege-schallausbreitung",
+    "fundstelle": "Zusammenfassung",
+    "status": "belegt",
+    "anmerkung": "Modellwert, nicht am Verhalten gemessen"
+  },
+  {
+    "id": "nr3-klang-pilz-gipfelwoche-perlpilz",
+    "groesse": "Kalenderwoche mit den meisten Fruchtkörpern, Perlpilz",
+    "wert": 34.7,
+    "einheit": "Kalenderwoche",
+    "bezugsjahr": 2003,
+    "geltung": "Kiefernforst bei Rodgau (Hessen), 2000–2003",
+    "quelle": "halbwachs-2008-pilzphaenologie-kiefernforst",
+    "fundstelle": "Tab. 3, S. 231",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 5"
+  },
+  {
+    "id": "nr3-klang-pilz-gipfelwoche-marone",
+    "groesse": "Kalenderwoche mit den meisten Fruchtkörpern, Maronen-Röhrling, erster Gipfel",
+    "wert": 39,
+    "einheit": "Kalenderwoche",
+    "bezugsjahr": 2003,
+    "geltung": "Kiefernforst bei Rodgau (Hessen), 2000–2003",
+    "quelle": "halbwachs-2008-pilzphaenologie-kiefernforst",
+    "fundstelle": "Tab. 3, S. 231",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 1,7; zweiter Gipfel 41 ± 1,7 (im Jahr 2000 zwei gleiche Gipfel)"
+  },
+  {
+    "id": "nr3-klang-pilz-gipfelwoche-rotfussroehrling",
+    "groesse": "Kalenderwoche mit den meisten Fruchtkörpern, Rotfuß-Röhrling",
+    "wert": 40,
+    "einheit": "Kalenderwoche",
+    "bezugsjahr": 2003,
+    "geltung": "Kiefernforst bei Rodgau (Hessen), 2000–2003",
+    "quelle": "halbwachs-2008-pilzphaenologie-kiefernforst",
+    "fundstelle": "Tab. 3, S. 231",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 0"
+  },
+  {
+    "id": "nr3-klang-pilz-gipfelwoche-ockertaeubling",
+    "groesse": "Kalenderwoche mit den meisten Fruchtkörpern, Ocker-Täubling",
+    "wert": 41.7,
+    "einheit": "Kalenderwoche",
+    "bezugsjahr": 2003,
+    "geltung": "Kiefernforst bei Rodgau (Hessen), 2000–2003",
+    "quelle": "halbwachs-2008-pilzphaenologie-kiefernforst",
+    "fundstelle": "Tab. 3, S. 231",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 1,5"
+  },
+  {
+    "id": "nr3-klang-pilz-gipfelwoche-parasol",
+    "groesse": "Kalenderwoche mit den meisten Fruchtkörpern, Parasol",
+    "wert": 40.3,
+    "einheit": "Kalenderwoche",
+    "bezugsjahr": 2003,
+    "geltung": "Kiefernforst bei Rodgau (Hessen), 2000–2003",
+    "quelle": "halbwachs-2008-pilzphaenologie-kiefernforst",
+    "fundstelle": "Tab. 3, S. 231",
+    "status": "belegt",
+    "anmerkung": "Standardabweichung 2,5"
+  },
+  {
+    "id": "nr3-klang-reitgras-untere-lichtgrenze",
+    "groesse": "Relatives Licht, unter dem Land-Reitgras in Forsten verschwindet",
+    "wert": 10,
+    "einheit": "% der Freilandhelligkeit",
+    "bezugsjahr": 1999,
+    "geltung": "Kiefernforst",
+    "quelle": "rebele-2014-landreitgras-dominanz",
+    "fundstelle": "S. 249",
+    "status": "belegt",
+    "anmerkung": "Aus zweiter Hand: dort zitiert nach Bolte 1999, Original nicht gelesen"
+  },
+  {
+    "id": "nr3-klang-reitgras-deckung-diversitaet",
+    "groesse": "Deckung des Land-Reitgrases, ab der die Diversität der Krautschicht gesichert sinkt",
+    "wert": 50,
+    "einheit": "% Deckung",
+    "bezugsjahr": 2014,
+    "geltung": "Brachflächen und Rieselfelder in Berlin",
+    "quelle": "rebele-2014-landreitgras-dominanz",
+    "fundstelle": "Tab. 4, S. 260",
+    "status": "belegt",
+    "anmerkung": ""
+  }
+]

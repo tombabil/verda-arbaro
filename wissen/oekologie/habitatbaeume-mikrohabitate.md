@@ -67,4 +67,4 @@ Ein Baummikrohabitat ist eine klar abgegrenzte Struktur an einem lebenden oder t
 ## Offene Fragen
 
 - Habitatbaum- und Totholzkonzept für den Staatswald (TMLFUN 2009) im Original lesen; ob es noch gilt oder ersetzt wurde; Zahlen zu markierten Habitatbäumen in Thüringen.
-- Entstehungsraten von Mikrohabitaten pro Jahr und Baum: in den gelesenen Quellen nur qualitativ.
+- Gemessene Entstehungsraten von Mikrohabitaten je Jahr und Baum fehlen; Schätzwerte und gemessene Raten für Spechthöhlen stehen in `mikrohabitate-entstehung-totholzdynamik.md`.

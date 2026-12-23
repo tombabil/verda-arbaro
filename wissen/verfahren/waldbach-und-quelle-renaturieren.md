@@ -2,9 +2,9 @@
 titel: Waldbach und Quelle renaturieren – Totholz, Fichten am Bach, Durchlässe, Quellfassungen
 thema: verfahren
 status: schaetzung
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringer Wald (Projektkosten Naturstiftung David); Deutschland (Durchlässe, Totholz); Bayern (Quellen)
-quellen: [naturstiftung-david-2020-steckbriefe-waldbach, johst-2020-feuersalamander-thueringer-wald, johst-2020-werra-waldbaeche-enl, wellhaeuser-schmidt-2026-nwfva-pi-3-durchgaengigkeit, seidel-mutz-2012-holzeinbau-tieflandbach, dahm-2014-uba-texte-43-renaturierung, lfu-lbv-2023-quellbroschuere, lbv-2011-quellschutz-staatsforst, lfu-bayern-2025-hygieneprotokoll, whg-2026, bnatschg-2026, tmuenf-2026-frl-aktion-fluss, tmuenf-frl-fliessgewaesserdurchgaengigkeit-dritte, tmuen-2023-frl-enl, bmukn-2026-frl-ank-auen, tmuenf-2025-frl-forst, tlubn-2021-rote-listen-thueringen]
+quellen: [naturstiftung-david-2020-steckbriefe-waldbach, johst-2020-feuersalamander-thueringer-wald, johst-2020-werra-waldbaeche-enl, wellhaeuser-schmidt-2026-nwfva-pi-3-durchgaengigkeit, seidel-mutz-2012-holzeinbau-tieflandbach, dahm-2014-uba-texte-43-renaturierung, lfu-lbv-2023-quellbroschuere, lbv-2011-quellschutz-staatsforst, lfu-bayern-2025-hygieneprotokoll, whg-2026, bnatschg-2026, tmuenf-2026-frl-aktion-fluss, tmuenf-frl-fliessgewaesserdurchgaengigkeit-dritte, tmuen-2023-frl-enl, bmukn-2026-frl-ank-auen, tmuenf-2025-frl-forst, tlubn-2021-rote-listen-thueringen, johst-2022-wilde-quellbaeche-lauter-erle, thomas-nisbet-2020-verfall-holzbauwerke-pickering]
 ---
 
 # Waldbach und Quelle renaturieren
@@ -33,7 +33,9 @@ Waldbäche im Thüringer Wald sind oft durch Fichten bis ans Ufer, fehlendes Tot
 
 | Maßnahme | Kosten | Fundstelle |
 |---|---|---|
-| Totholz, Gera-Projekt (68 km Ufer) | 406 €/km (Plan 550) | [johst-2020-feuersalamander-thueringer-wald; Eigenangabe] |
+| Totholz, Gera-Projekt (68 km Ufer) | 406 € je Uferkilometer (Plan 550), Holz kostenlos | [johst-2020-feuersalamander-thueringer-wald, Tab. 3, S. 25, 28; Eigenangabe] |
+| Totholz, Lauter und Erle (10,2 km Bach) | 782 € je Bachkilometer, 19 € je Stück, 41 Stück je km (eigene Rechnung) | [johst-2022-wilde-quellbaeche-lauter-erle, Tab. 5, S. 23; Eigenangabe] |
+| Lauter und Erle, Mittel je Bauwerk | Furt 3.940 €; Rohr DN 800 6.211 €; Rechteckdurchlass 25.019 €; Sohlgleite 1.638 €; Flutmulde 7.002 € | [johst-2022-wilde-quellbaeche-lauter-erle, Tab. 4, S. 22] |
 | Totholz mit Rückepferd | 800–1.000 €/km, 2–3 Tage/km | [naturstiftung-david-2020-steckbriefe-waldbach; Eigenangabe] |
 | Holzeinbau unfixiert (Tieflandbach) | etwa 11 €/lfm | [seidel-mutz-2012-holzeinbau-tieflandbach] |
 | Pflanzungen Gera-Projekt | 61.828 € auf 48.693 m (rechnerisch etwa 1,27 €/m) | [johst-2020-feuersalamander-thueringer-wald] |
@@ -50,7 +52,7 @@ Waldbäche im Thüringer Wald sind oft durch Fichten bis ans Ufer, fehlendes Tot
 
 ## Streitpunkte
 
-- **Totholzkosten:** 406 €/km (Abrechnung Gera) gegen 800–1.000 €/km (Steckbrief). Mögliche Gründe: Uferkilometer gegen Bachkilometer, Rückepferd, Preisstand. Ungeklärt.
+- **Totholzkosten (aufgelöst 23.12.2026):** Die 406 € des Gera-Projekts gelten je Uferkilometer [johst-2020-feuersalamander-thueringer-wald, Tab. 3, S. 25]. Zählt man beide Ufer, sind das rund 812 € je Bachkilometer (eigene Rechnung; der Bericht erklärt die Zählweise nicht ausdrücklich). Dazu passen 782 € an Lauter und Erle [johst-2022-wilde-quellbaeche-lauter-erle, Tab. 5] und die 800–1.000 € des Steckbriefs. Planungswert: 800–1.000 € je Bachkilometer.
 - **Wirkung:** Strukturen verbessern sich sicher, die Lebensgemeinschaft nur, wenn Arten aus der Umgebung einwandern können [dahm-2014-uba-texte-43-renaturierung].
 - **Feuersalamander:** Der Larvenanstieg lässt sich ohne Kontrollgebiet nicht sicher den Maßnahmen zuschreiben.
 
@@ -62,8 +64,8 @@ Waldbäche im Thüringer Wald sind oft durch Fichten bis ans Ufer, fehlendes Tot
 
 ## Bedeutung für die Simulation
 
-- **Belegt:** Totholz 406–1.000 €/km; Furt 2.000–8.000 €; Rechteckdurchlass 15.000–20.000 €; Strukturwirkung ×3–4; Benthos besser nach 2 Jahren; Vorlauf 1–2 Jahre.
-- **Spielannahme:** Feuersalamander-Index verdoppelt sich in 6 Jahren nach Totholz und Fichtenentnahme (aus dem Gera-Projekt grob abgeleitet, ohne Kontrolle); Totholz zerfällt in 15–20 Jahren und muss ergänzt werden.
+- **Belegt:** Totholz etwa 780–1.000 € je Bachkilometer oder rund 19 € je Stück; Furt 2.000–8.000 €; Rechteckdurchlass 15.000–20.000 €; Strukturwirkung ×3–4; Benthos besser nach 2 Jahren; Vorlauf 1–2 Jahre.
+- **Spielannahme:** Feuersalamander-Index verdoppelt sich in 6 Jahren nach Totholz und Fichtenentnahme (aus dem Gera-Projekt grob abgeleitet, ohne Kontrolle); Totholz zerfällt in 15–20 Jahren und muss ergänzt werden; gemessen ist nur, dass Nadelholzstämme im Bach nach rund 10 Jahren die Verfallsgrenze für tragende Bauteile erreichen [thomas-nisbet-2020-verfall-holzbauwerke-pickering, S. 11].
 - Kennzahlen: `wl-bach-…` in `wasser-landschaft.json`.
 
 ## Offene Fragen

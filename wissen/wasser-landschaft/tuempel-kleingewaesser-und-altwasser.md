@@ -4,7 +4,7 @@ thema: wasser-landschaft
 status: schaetzung
 stand: 2026-12-23
 geltung: Thüringen (Gefährdung, Recht, Verbreitung); Bayern (Lebensraumbeschreibung, Verlandung)
-quellen: [tlubn-2021-rote-listen-thueringen, bnatschg-2026, thuernatg-2019, ffh-richtlinie-2025, lfu-2007-lrt-stillgewaesser-bayern, anl-1994-lpk-stehende-kleingewaesser, anl-1995-lpk-teiche-pflegekonzept, tlt-2022-drs-7-6221-altarme, tlt-2022-drs-7-6322-verschlammung, tls-2025-pm-211-flaechennutzung, planetwissen-2020-erdfaelle-thueringen, dpa-2026-trockenheit-amphibien-fische, tmuen-2024-lage-der-natur-thueringen, lfu-2018-biber-wasserrueckhalt, hlnug-2025-lrt-vergleich-he-de]
+quellen: [tlubn-2021-rote-listen-thueringen, bnatschg-2026, thuernatg-2019, ffh-richtlinie-2025, lfu-2007-lrt-stillgewaesser-bayern, anl-1994-lpk-stehende-kleingewaesser, anl-1995-lpk-teiche-pflegekonzept, tlt-2022-drs-7-6221-altarme, tlt-2022-drs-7-6322-verschlammung, tls-2025-pm-211-flaechennutzung, planetwissen-2020-erdfaelle-thueringen, dpa-2026-trockenheit-amphibien-fische, tmuen-2024-lage-der-natur-thueringen, lfu-2018-biber-wasserrueckhalt, hlnug-2025-lrt-vergleich-he-de, opitz-2019-kleingewaesser-freiberg]
 ---
 
 # Tümpel, Kleingewässer und Altwasser
@@ -66,7 +66,7 @@ Rote-Liste-Status Thüringen 2021 in Klammern [tlubn-2021-rote-listen-thueringen
 ## Zustand
 
 - Rote Liste: siehe Tabelle; Ursachen sind vor allem Beseitigung und Eutrophierung der Laichgewässer, auch durch Sukzession, und Fischbesatz [tlubn-2021-rote-listen-thueringen, Lurche S. 79].
-- Dürre: Belegte Thüringer Zahlen zu ausgetrockneten Tümpeln 2018–2020 und 2022 fanden sich nicht. Eine Natura-2000-Station berichtete 2026 laut Presse, dass bei früh austrocknenden Flachgewässern ganze Jahrgänge der Pionierarten ausfallen [dpa-2026-trockenheit-amphibien-fische]. Im Dürrejahr 2018 musste an den Unstrut-Altarmen ein Bagger aushelfen [tlt-2022-drs-7-6221-altarme, Antwort 8].
+- Dürre: Belegte Thüringer Zahlen zu ausgetrockneten Tümpeln 2018–2020 und 2022 fanden sich nicht. Aus Sachsen gibt es eine Kartierung: Von 77 Waldgewässern bei Freiberg waren 2018 je rund 30 % schon bis Ende Mai und bis Ende Juni trocken; der Grasfrosch verlor 8 von 21 Laichgewässern [opitz-2019-kleingewaesser-freiberg, S. 13, 25–26]. Eine Natura-2000-Station berichtete 2026 laut Presse, dass bei früh austrocknenden Flachgewässern ganze Jahrgänge der Pionierarten ausfallen [dpa-2026-trockenheit-amphibien-fische]. Im Dürrejahr 2018 musste an den Unstrut-Altarmen ein Bagger aushelfen [tlt-2022-drs-7-6221-altarme, Antwort 8].
 
 ## Wechselwirkung mit dem Wald
 
@@ -96,7 +96,7 @@ Anlage, Kosten und Pflege von Tümpeln stehen im Verfahren `../verfahren/tuempel
 **Zustände und Übergänge:**
 - Offenes Wasser → Verlandung mit Röhricht/Seggen → Bruchwald. Belegt ist nur die Richtung und dass Altwasser „schnell“ verlanden [anl-1994-lpk-stehende-kleingewaesser]; Kleingewässer brauchen Pflege alle 3–5 Jahre (Verfahren-Eintrag). **Spielannahme:** Tümpel ohne Pflege nach 10–20 Jahren Röhricht, nach weiteren 30–60 Jahren Weiden- oder Erlenbruch (`gw-st-tuempel-verlandung-spiel`).
 - Trophie steigt mit Laubeintrag und Fischbesatz: **Spielannahme** eine Stufe je 20 Jahre bei hohem Laubanteil.
-- Austrocknen: Temporäre Tümpel fallen jedes Jahr kürzer oder länger trocken; in Dürrejahren vor der Metamorphose. **Spielannahme:** Fortpflanzungserfolg der Pionierlurche 0 in Jahren mit Austrocknung vor Ende Juni.
+- Austrocknen: Temporäre Tümpel fallen jedes Jahr kürzer oder länger trocken; in Dürrejahren vor der Metamorphose. **Spielannahme:** Fortpflanzungserfolg der Pionierlurche 0 in Jahren mit Austrocknung vor Ende Juni. Für den Grasfrosch ist diese Schwelle belegt [opitz-2019-kleingewaesser-freiberg, S. 25–26, 30–31].
 - Neue Gewässer entstehen durch Biber, Erdfall, Fahrspur oder Anlage.
 
 Kennzahlen in `../zahlen/gewaesser-still.json` (Präfix `gw-st-`).

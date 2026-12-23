@@ -2,9 +2,9 @@
 titel: Akustisches Monitoring im Wald – akustische Indizes, BirdNET und freie Alternativen (Treffsicherheit, Lizenzen, Rolle im Spiel)
 thema: medien
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: weltweit (Methodenlage); Europa und Deutschland (Validierungsstudien); Bayern (Waldversuch mit Indizes); Südengland, London und USA (Indexprüfungen)
-quellen: [alcocer-2022-akustische-indizes-metaanalyse, bradfer-lawrence-2019-leitlinien-akustische-indizes, pijanowski-2011-soundscape-ecology, sueur-2014-akustische-indizes, buxton-2018-akustische-indizes-monitoring, eldridge-2018-ecoacoustic-metrics, fairbrass-2017-akustische-indizes-stadt, ross-2023-passives-akustisches-monitoring, kahl-2021-birdnet, sethi-2022-soundscapes-generalisierbarkeit, mitesser-2025-soundscape-insektizid-eichenwald, mueller-2023-soundscapes-tropenwald-erholung, birdnet-team-2026-birdnet-analyzer, fairbairn-2025-birdnet-experten-muenchen, funosas-2026-birdnet-weltweite-bewertung, sethi-2024-birdnet-vier-laender, araujo-2024-replik-birdnet, bick-2026-akustisches-monitoring-norwegen, bota-2023-birdnet-tannenmeise-gartenbaumlaeufer, golawski-2026-methodenwahl-artenlisten, google-2025-perch-modellkarte, vanmerrienboer-2026-perch-2, ghani-2025-avesecho-transferlernen, birdnet-pi-2026-repository, birdnet-go-2026-repository, birdnetlib-2026-repository, opensoundscape-2026-repository, kitzeslab-2026-bioacoustics-model-zoo, hawkears-2026-repository, koogu-2026-repository, gasc-2017-soundscape-ornithologie]
+quellen: [alcocer-2022-akustische-indizes-metaanalyse, bradfer-lawrence-2019-leitlinien-akustische-indizes, pijanowski-2011-soundscape-ecology, sueur-2014-akustische-indizes, buxton-2018-akustische-indizes-monitoring, eldridge-2018-ecoacoustic-metrics, fairbrass-2017-akustische-indizes-stadt, ross-2023-passives-akustisches-monitoring, kahl-2021-birdnet, sethi-2022-soundscapes-generalisierbarkeit, mitesser-2025-soundscape-insektizid-eichenwald, mueller-2023-soundscapes-tropenwald-erholung, birdnet-team-2026-birdnet-analyzer, fairbairn-2025-birdnet-experten-muenchen, funosas-2026-birdnet-weltweite-bewertung, sethi-2024-birdnet-vier-laender, araujo-2024-replik-birdnet, bick-2026-akustisches-monitoring-norwegen, bota-2023-birdnet-tannenmeise-gartenbaumlaeufer, golawski-2026-methodenwahl-artenlisten, google-2025-perch-modellkarte, vanmerrienboer-2026-perch-2, ghani-2025-avesecho-transferlernen, birdnet-pi-2026-repository, birdnet-go-2026-repository, birdnetlib-2026-repository, opensoundscape-2026-repository, kitzeslab-2026-bioacoustics-model-zoo, hawkears-2026-repository, koogu-2026-repository, gasc-2017-soundscape-ornithologie, asf-2026-apache-gpl-vereinbarkeit, fsf-2007-agpl-3-0]
 ---
 
 # Akustisches Monitoring im Wald
@@ -186,7 +186,7 @@ Kennzahlen mit dem Präfix `kl-mon-` stehen in ../zahlen/klanglandschaft.json. D
 - Wahl des Modells:
   - BirdNET 3.0 (Gewichte Apache 2.0) oder Perch 2.0 (Apache 2.0) verwenden [birdnet-team-2026-birdnet-analyzer, README Abschnitt License; google-2025-perch-modellkarte, Abschnitt License].
   - Dann stellt sich die Frage nach der NC-Klausel nicht.
-  - Ob Apache-2.0-Material mit AGPL-3.0 vereinbar ist, wurde hier nicht an einer Primärquelle geprüft (verbreitete Einschätzung: in Richtung GPLv3 vereinbar).
+  - Apache-2.0-Material darf nach Auskunft der Apache Software Foundation in GPLv3-Projekte aufgenommen werden, nicht umgekehrt [asf-2026-apache-gpl-vereinbarkeit]. Die AGPLv3 erlaubt in Abschnitt 13, AGPLv3- und GPLv3-Werke zu verbinden [fsf-2007-agpl-3-0]. Daraus folgt (eigene Folgerung, keine Rechtsberatung), dass Apache-2.0-Teile im AGPL-Spiel zulässig sind, wenn ihre Hinweise erhalten bleiben. Ausdrücklich nennt keine der beiden Quellen das Paar Apache/AGPL.
 - Würde BirdNET 2.4 (CC BY-NC-SA 4.0) verwendet, entstünde ein Zielkonflikt: Nach dem README gilt Forschung und Bildung als nichtkommerziell [birdnet-team-2026-birdnet-analyzer, README]. Eine mögliche Doppellizenz des Projekts mit kommerziellem Zweig wäre damit aber nicht sicher gedeckt. Zu Lizenzfolgen siehe `tonquellen-und-lizenzen.md`.
 - In jedem Fall gilt:
   - Keine Modellgewichte ins Repository oder ins Spiel.
@@ -214,4 +214,4 @@ Kennzahlen mit dem Präfix `kl-mon-` stehen in ../zahlen/klanglandschaft.json. D
 - Fehlbestimmungen durch Spötter: für den Star im ersten BirdNET-Modell belegt [kahl-2021-birdnet, Diskussion], für Eichelhäher und Sumpfrohrsänger und für aktuelle Modelle fehlen Primärquellen; artweise Schwellen für Thüringer Waldarten fehlen. Pérez-Granados 2023 (Ibis) war nicht abrufbar.
 - Akustische Indizes oder BirdNET in den Biodiversitäts-Exploratorien (Hainich-Dün) und im Nationalpark Hainich: keine Studie gefunden.
 - Lizenz der Gewichte von AvesEcho, Lizenzen der Datensätze BirdSet und BEANS sowie der Merlin-App: nicht geprüft.
-- Vereinbarkeit von Apache 2.0 mit AGPL-3.0 und Bedeutung der NC-Klausel bei möglicher Doppellizenz: rechtlich prüfen lassen.
+- Ausdrückliche Aussage zur Vereinbarkeit von Apache 2.0 mit AGPL-3.0 (bisher nur über die GPLv3 gefolgert) und Bedeutung der NC-Klausel bei möglicher Doppellizenz: rechtlich prüfen lassen.

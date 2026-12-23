@@ -1,0 +1,292 @@
+[
+  {
+    "id": "nr3-wasser-holzdamm-verfallsgrenze",
+    "groesse": "Alter, in dem Holzdämme die vorläufige Verfallsgrenze erreichen",
+    "wert": 9.3,
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Nordengland, Nadelholz",
+    "quelle": "thomas-nisbet-2020-verfall-holzbauwerke-pickering",
+    "fundstelle": "S. 11, Abb. 11",
+    "status": "belegt",
+    "anmerkung": "lineare Fortschreibung aus einem Messzeitpunkt nach 8,5 Jahren"
+  },
+  {
+    "id": "nr3-wasser-bachholz-verfallsgrenze",
+    "groesse": "dto. für eingebaute Stämme im Bach",
+    "wert": 9.9,
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Nordengland, Nadelholz",
+    "quelle": "thomas-nisbet-2020-verfall-holzbauwerke-pickering",
+    "fundstelle": "S. 11, Abb. 11",
+    "status": "belegt",
+    "anmerkung": "lineare Fortschreibung"
+  },
+  {
+    "id": "nr3-wasser-holzbarriere-ausfall-hq10",
+    "groesse": "Wahrscheinlichkeit völligen Versagens einer Holzbarriere je 10-jährlichem Ereignis",
+    "wert": 0.03,
+    "einheit": "Anteil",
+    "bezugsjahr": 2021,
+    "geltung": "Großbritannien, fünf Gebiete",
+    "quelle": "vanleeuwen-2021-diss-leaky-dams",
+    "fundstelle": "Tab. 4.6, S. 166",
+    "status": "belegt",
+    "anmerkung": "ganz oder teilweise 0,06; Einzelgebiet Coverdale 0,47"
+  },
+  {
+    "id": "nr3-wasser-holzbarriere-ausfall-hq100",
+    "groesse": "dto. je 100-jährlichem Ereignis",
+    "wert": 0.24,
+    "einheit": "Anteil",
+    "bezugsjahr": 2021,
+    "geltung": "Großbritannien, fünf Gebiete",
+    "quelle": "vanleeuwen-2021-diss-leaky-dams",
+    "fundstelle": "Tab. 4.6, S. 166",
+    "status": "belegt",
+    "anmerkung": "ganz oder teilweise 0,33; Coverdale 0,97"
+  },
+  {
+    "id": "nr3-wasser-holzbarriere-geschwindigkeit",
+    "groesse": "Fließgeschwindigkeit an Holzbarrieren gegenüber Vergleichsstrecke",
+    "wert": -37,
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Gloucestershire",
+    "quelle": "taylor-clarke-2021-leaky-barriers-stroud",
+    "fundstelle": "S. 1, 7–10",
+    "status": "belegt",
+    "anmerkung": "bis etwa 9-jährlicher Abfluss; kein Vorher-Vergleich"
+  },
+  {
+    "id": "nr3-wasser-bachholz-verweilzeit",
+    "groesse": "Verweilzeit des Wassers nach Holzeinbau",
+    "wert": 27.6,
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "englischer Tieflandbach",
+    "quelle": "howard-2025-bachholz-verweilzeit",
+    "fundstelle": "Zusammenfassung",
+    "status": "umstritten",
+    "anmerkung": "statistisch nicht gesichert"
+  },
+  {
+    "id": "nr3-wasser-totholz-lauter-erle-km",
+    "groesse": "Kosten Totholzeinbau je Bachkilometer mit Holz",
+    "wert": 782,
+    "einheit": "€/km",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringer Wald",
+    "quelle": "johst-2022-wilde-quellbaeche-lauter-erle",
+    "fundstelle": "Tab. 5, S. 23",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung: 8.010,48 € auf 10.239 m"
+  },
+  {
+    "id": "nr3-wasser-totholz-lauter-erle-stueck",
+    "groesse": "Kosten Totholzeinbau je Stammstück",
+    "wert": 19,
+    "einheit": "€/Stück",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringer Wald",
+    "quelle": "johst-2022-wilde-quellbaeche-lauter-erle",
+    "fundstelle": "Tab. 5, S. 23",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung: 422 Stück; 41 Stück je km"
+  },
+  {
+    "id": "nr3-wasser-bohlenstau-klein",
+    "groesse": "Einfacher Bohlenstau im Graben 1,5 × 0,7 m",
+    "spanne": [
+      220,
+      236.4
+    ],
+    "einheit": "€/Stück",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "beiersdorf-ullmann-2011-kostendatei-landschaftspflege",
+    "fundstelle": "10.2.4, S. 370–372",
+    "status": "belegt",
+    "anmerkung": "Teilkosten netto, Preisstand 2010, ohne Anfahrt, Gemeinkosten und Gewinn"
+  },
+  {
+    "id": "nr3-wasser-pfahlstau-gross",
+    "groesse": "Stau aus zwei Pfahlreihen im Graben 2,0 × 1,0 m",
+    "spanne": [
+      1091,
+      1328
+    ],
+    "einheit": "€/Stück",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "beiersdorf-ullmann-2011-kostendatei-landschaftspflege",
+    "fundstelle": "10.2.5, S. 373–375",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung: Arbeit 410,79–647,50 € plus 680 € Material; Teilkosten netto, Preisstand 2010, ohne Anfahrt, Gemeinkosten und Gewinn"
+  },
+  {
+    "id": "nr3-wasser-moor-spundwand",
+    "groesse": "Spundwand im Moorgraben mit Planung und Bau",
+    "spanne": [
+      2000,
+      3000
+    ],
+    "einheit": "€/Stück",
+    "bezugsjahr": 2025,
+    "geltung": "Österreich",
+    "quelle": "naturparke-oesterreich-2025-moor-verspundung",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "Eigenangabe"
+  },
+  {
+    "id": "nr3-wasser-graben-zuger-methode",
+    "groesse": "Moorgraben mit Sägemehl verfüllen (Zuger Methode)",
+    "spanne": [
+      50,
+      100
+    ],
+    "einheit": "€/m",
+    "bezugsjahr": 2019,
+    "geltung": "Hessen, Niedersachsen",
+    "quelle": "meyer-schmidt-2019-renaturierung-waldmoore",
+    "fundstelle": "Folie „Technik und Kosten“",
+    "status": "belegt"
+  },
+  {
+    "id": "nr3-wasser-graben-bindig-verfuellen",
+    "groesse": "Kleinen Graben mit bindigem Boden verfüllen, 50 m³",
+    "spanne": [
+      3.67,
+      5.45
+    ],
+    "einheit": "€/m³",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "beiersdorf-ullmann-2011-kostendatei-landschaftspflege",
+    "fundstelle": "10.2.3, S. 367–369",
+    "status": "belegt",
+    "anmerkung": "Teilkosten netto, Preisstand 2010, ohne Anfahrt, Gemeinkosten und Gewinn"
+  },
+  {
+    "id": "nr3-wasser-moor-gw-10m",
+    "groesse": "Anstieg des mittleren Grundwasserstands nach Grabenverschluss, 10 m vom Graben",
+    "wert": 12,
+    "einheit": "cm",
+    "bezugsjahr": 2025,
+    "geltung": "Nordschweden, Niedermoor",
+    "quelle": "karimi-2025-wiedervernaessung-abflussspitzen",
+    "fundstelle": "Tab. 1",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung aus Medianen; 50 m 6 cm, 100 m 9 cm; nicht Mineralboden"
+  },
+  {
+    "id": "nr3-wasser-kleingewaesser-aushub",
+    "groesse": "Kleingewässer anlegen, 0,8 m tief, 300 m³",
+    "spanne": [
+      2.27,
+      3.24
+    ],
+    "einheit": "€/m³",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "beiersdorf-ullmann-2011-kostendatei-landschaftspflege",
+    "fundstelle": "10.4.1, S. 382–384",
+    "status": "belegt",
+    "anmerkung": "Teilkosten netto, Preisstand 2010, ohne Anfahrt, Gemeinkosten und Gewinn; 50 m³ +130 %"
+  },
+  {
+    "id": "nr3-wasser-flachmulde-aushub",
+    "groesse": "Flachmulde anlegen, 0,3 m tief, 100 m³",
+    "spanne": [
+      4.02,
+      5.72
+    ],
+    "einheit": "€/m³",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "beiersdorf-ullmann-2011-kostendatei-landschaftspflege",
+    "fundstelle": "10.4.2, S. 385–387",
+    "status": "belegt",
+    "anmerkung": "Teilkosten netto, Preisstand 2010, ohne Anfahrt, Gemeinkosten und Gewinn; 10 m³ Faktor 2,6"
+  },
+  {
+    "id": "nr3-wasser-entlandung-teich",
+    "groesse": "Stillgewässer entlanden, ohne Gehölzsaum, 500 m³",
+    "spanne": [
+      7.38,
+      8.89
+    ],
+    "einheit": "€/m³",
+    "bezugsjahr": 2010,
+    "geltung": "Bayern",
+    "quelle": "beiersdorf-ullmann-2011-kostendatei-landschaftspflege",
+    "fundstelle": "10.3.1, S. 376–378",
+    "status": "belegt",
+    "anmerkung": "Teilkosten netto, Preisstand 2010, ohne Anfahrt, Gemeinkosten und Gewinn"
+  },
+  {
+    "id": "nr3-wasser-teich-nebenschluss-klein",
+    "groesse": "Teich im Nebenschluss, 50–100 m²",
+    "wert": 2000,
+    "einheit": "€/Stück",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen",
+    "quelle": "naturstiftung-david-2020-steckbriefe-waldbach",
+    "fundstelle": "Steckbrief 12",
+    "status": "belegt",
+    "anmerkung": "Mittel aus zehn Gewässern, Eigenangabe"
+  },
+  {
+    "id": "nr3-wasser-teich-nebenschluss-300",
+    "groesse": "Teich im Nebenschluss, 300 m²",
+    "wert": 25000,
+    "einheit": "€/Stück",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen",
+    "quelle": "naturstiftung-david-2020-steckbriefe-waldbach",
+    "fundstelle": "Steckbrief 12",
+    "status": "belegt",
+    "anmerkung": "Einzelfall"
+  },
+  {
+    "id": "nr3-wasser-tuempel-trocken-mai-2018",
+    "groesse": "Anteil bis Ende Mai 2018 ausgetrockneter Waldkleingewässer",
+    "wert": 30,
+    "einheit": "%",
+    "bezugsjahr": 2018,
+    "geltung": "Freiberg, Sachsen",
+    "quelle": "opitz-2019-kleingewaesser-freiberg",
+    "fundstelle": "S. 13",
+    "status": "belegt",
+    "anmerkung": "77 Gewässer; weitere rund 30 % bis Ende Juni"
+  },
+  {
+    "id": "nr3-wasser-grasfrosch-laichverlust-2018",
+    "groesse": "Laichgewässer des Grasfroschs, die 2018 zu früh austrockneten",
+    "wert": 38,
+    "einheit": "%",
+    "bezugsjahr": 2018,
+    "geltung": "Freiberg, Sachsen",
+    "quelle": "opitz-2019-kleingewaesser-freiberg",
+    "fundstelle": "S. 25–26, 30–31",
+    "status": "belegt",
+    "anmerkung": "8 von 21"
+  },
+  {
+    "id": "nr3-wasser-polen-rueckhalt-kosten",
+    "groesse": "Kosten des Kleinrückhalts im Staatswald",
+    "spanne": [
+      3.26,
+      17
+    ],
+    "einheit": "zł/m³",
+    "bezugsjahr": 2023,
+    "geltung": "Polen",
+    "quelle": "rdlp-katowice-2023-mala-retencja",
+    "fundstelle": "Broschüre, Zahlenteil",
+    "status": "belegt",
+    "anmerkung": "17 eigene Rechnung landesweit; 3,26 Forstamt Garwolin (2000–2010) [nadlesnictwo-garwolin-mala-retencja]"
+  }
+]

@@ -41,3 +41,8 @@ Größte deutschsprachige empirische Auswertung von Sturmschäden auf Dauerversu
 ## Grenzen
 
 Die Modelle beziehen sich auf das Intervall zwischen zwei Versuchsflächenaufnahmen (mehrere Jahre, uneinheitlich), nicht auf ein Kalenderjahr, und auf Baden-Württemberg. Die Versuchsflächen liegen seltener auf labilen Standorten als der Landeswald (5,4 % gegenüber 10,2 %, S. 64). Eine Lizenzangabe wurde auf der FreiDok-Seite nicht gefunden.
+
+## Ergänzt 23.12.2026 (Waldränder)
+
+- Eigene Daten: Der Abstand zum westlichen Waldrand hatte keinen Erklärungswert für Sturmschäden (S. 135).
+- Literaturstand (S. 18, nur sekundär): Verwirbelungen erhöhen das Risiko etwa zwei bis drei Baumlängen hinter dem Rand; nach Lothar fand eine Schweizer Auswertung keinen gesicherten Einfluss der Entfernung zum Waldrand. Gefordert wird ein flach ansteigender, winddurchlässiger Rand; eine Prüfung gestufter Ränder an realen Schäden enthält die Arbeit nicht.
