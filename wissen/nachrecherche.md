@@ -1138,3 +1138,16 @@ Ein Eintrag mit Kennwerten je Art und einem Vorschlag für ein Bewegungsmodell, 
 - Offen: Beitrag zur Berufsgenossenschaft über 100 ha (betriebsindividueller Nutzungssatz; Formel liegt nicht vor, das Modul setzt die belegte Formel als Annahme fort); Behandlung stillgelegter Flächen im Beitrag.
 - Offen: Grundsteuer für Grünland, Geringst- und Unland und Wasserflächen im Revier (Bewertungsfaktoren fehlen).
 - Offen: Jahresarbeitsstunden je Vollarbeitskraft und Kopfzahlen für große Betriebe; Sachkosten der Verwaltung (Büro, Fahrzeuge).
+
+## Wald erben und die ersten Jahre (23.12.2026)
+
+Eingearbeitet: Ablauf vom Erbfall bis zum Grundbuch, Kleinprivatwald in Thüringen, Kauf eines Hektars durch den Nachbarn, Erkennungsrate der Käferkontrolle, dazu Ergänzungen zu Grenzen, Notweg und Jagdpacht.
+
+Offen:
+
+- Erzielte Jagdpachtpreise in Thüringen (bisher nur Werte aus Hessen, Rheinland-Pfalz, Bayern und Thüringer Untergrenzen).
+- Thüringer Verordnung vom 08.04.2024 zur Kostenordnung der Vermessung ist nicht gelesen; die gerechneten Grenzkosten stehen unter Vorbehalt.
+- Trefferquote ungeübter Waldbesitzer und eines einzelnen Kontrollgangs; fester Kontrollrhythmus für Thüringen.
+- Privatwald in den Thüringer DDR-Bezirken, Rückgabe der Bewirtschaftung nach 1990, Thüringer Waldfläche der Bodenreform: bisher nur sekundär belegt.
+- Maße typischer Realteilungsparzellen im Wald, Urteile zum Notweg für die Holzabfuhr, Dauer bis zur Nachricht des Nachlassgerichts.
+- Widersprüche: Zahl der körperschaftlichen Waldbesitzer (rund 600 gegen etwa 800); Fläche mit ungeklärtem Eigentum (28.000, 30.000–40.000 und 56.000 ha).

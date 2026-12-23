@@ -19,45 +19,45 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 724**, davon 232 mit Vorrang; 303 mit DOI, 80 mit ISBN, 101 mit freier Fassung.
+**Werke gesamt: 727**, davon 235 mit Vorrang; 304 mit DOI, 80 mit ISBN, 101 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
 | Waldbau, Dauerwald und Plenterwald | 35 | 8 |
 | Wachstum, Ertrag, Standort und Relief | 29 | 2 |
 | Boden, Wasser und Kohlenstoff | 35 | 11 |
-| Störungen: Käfer, Sturm, Dürre, Klima | 37 | 12 |
+| Störungen: Käfer, Sturm, Dürre, Klima | 38 | 13 |
 | Wild, Jagd, Verbiss und Schäle | 215 | 87 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 90 | 35 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 22 | 3 |
 | Arten, Totholz, Naturschutz und Rewilding | 118 | 40 |
-| Recht, Betrieb, Ökonomie und Holzernte | 87 | 12 |
-| Amtliche Dokumente, Daten und Landesrecht | 56 | 22 |
+| Recht, Betrieb, Ökonomie und Holzernte | 88 | 13 |
+| Amtliche Dokumente, Daten und Landesrecht | 57 | 23 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 401 |
-| teilweise bestätigt | 235 |
+| verifiziert | 402 |
+| teilweise bestätigt | 237 |
 | unbestätigt | 88 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 220 |
+| Bezahlschranke | 221 |
 | nur gedruckt | 135 |
-| frei, von Hand abrufbar | 210 |
+| frei, von Hand abrufbar | 211 |
 | nicht veröffentlicht | 43 |
-| Zugang ungeklärt | 116 |
+| Zugang ungeklärt | 117 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 100 |
+| amtlich | 102 |
 | bericht | 70 |
 | buch | 81 |
 | buchkapitel | 20 |
 | datensatz | 14 |
 | dissertation | 19 |
 | sonstiges | 43 |
-| zeitschriftenartikel | 377 |
+| zeitschriftenartikel | 378 |
 
 ## Legende
 
@@ -263,6 +263,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: frei, von Hand abrufbar (laut OpenAlex Open Access unter CC BY (Verlag und OpenAgrar); Verlagsseite lehnte den automatisierten Abruf ab (HTTP 403), das Repositorium OpenAgrar antwortete nicht; nicht umgangen). Wofür: Für Deutschland kalibrierte ForestGALES-Parameter und kritische Windgeschwindigkeiten für Fichte, Buche und Douglasie (Level-II-Daten) als Sturmschwellen im Tagesschritt.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.foreco.2024.122389; OpenAlex https://api.openalex.org/works/doi:10.1016/j.foreco.2024.122389.
   Suche: `Stadelmann Grottian Natkhin Sanders ForestGALES calibration Forest Ecology and Management 576 122389` · Kennung: `stadelmann-2025-forestgales-kalibrierung`
+- **Vošvrdová, N.; Johansson, A.; Turčáni, M.; Jakuš, R.; Tyšer, D.; Schlyter, F.; Modlinger, R. (2023):** Dogs trained to recognise a bark beetle pheromone locate recently attacked spruces better than human experts. *Forest Ecology and Management* 528: 120626.
+  DOI [10.1016/j.foreco.2022.120626](<https://doi.org/10.1016/j.foreco.2022.120626>)
+  Hindernis: Bezahlschranke (Crossref nennt keine offene Lizenz). Wofür: Direkter Vergleich Spürhund und Mensch bei der Suche nach frisch befallenen Fichten: Trefferquote und Zeitaufwand.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.foreco.2022.120626.
+  Suche: `"Dogs trained to recognise a bark beetle pheromone" 120626` · Kennung: `vosvrdova-2023-spuerhunde-buchdrucker`
 - **Wermelinger, Beat (2004):** Ecology and management of the spruce bark beetle Ips typographus—a review of recent research. *Forest Ecology and Management* 202(1–3): 67–82.
   DOI [10.1016/j.foreco.2004.07.018](<https://doi.org/10.1016/j.foreco.2004.07.018>) · ISSN 0378-1127 · Fundort <https://doi.org/10.1016/j.foreco.2004.07.018>
   Hindernis: Bezahlschranke (Elsevier; im Repositorium der WSL (DORA, wsl:2513) nur Metadaten gefunden; eine archivierte Kopie lieferte HTML statt PDF). Wofür: Standardübersicht zu Angriffsschwelle, Ausbreitung, Gegenspielern und Bekämpfung des Buchdruckers; Gegenprüfung von FC-Y01, FC-Y02 und FC-Y14.
@@ -1166,6 +1171,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Auflage und Jahr nicht geprüft; Alternative: Landmann/Rohmer Umweltrecht oder Berendes/Frenz/Müggenborg WHG.
   Suche: `Czychowski Reinhardt Wasserhaushaltsgesetz Kommentar C.H.Beck neueste Auflage` · Kennung: `czychowski-reinhardt-whg-kommentar`
+- **Deutsche Demokratische Republik (1959):** Anordnung über die Aufgaben der Staatlichen Forstwirtschaftsbetriebe und die Betreuung des LPG- und Privatwaldes vom 11. Februar 1959. Gesetzblatt der DDR, Teil I. S. 121.
+  Hindernis: Zugang ungeklärt. Wofür: Rechtsgrundlage, nach der Staatliche Forstwirtschaftsbetriebe den Privatwald betreuten; für die Vorgeschichte des geerbten Waldstücks.
+  Nachweis: teilweise bestätigt – Zitiert in der Forstlichen Chronik der Nordöstlichen Heide Mecklenburgs 1952–1990 (ortschroniken-mv.de).
+  Anmerkung: Heftnummer nicht ermittelt.
+  Suche: `Gesetzblatt DDR 1959 Teil I S. 121 Betreuung LPG- und Privatwald` · Kennung: `ddr-1959-anordnung-lpg-privatwald`
 - **Dietz, Peter; Knigge, Wolfgang; Löffler, Hans (2011):** Walderschließung: Ein Lehrbuch für Studium und Praxis unter besonderer Berücksichtigung des Waldwegebaus. Remagen: Kessel.
   ISBN 978-3-941300-39-2 · DNB <https://d-nb.info/1009937146>
   Hindernis: Bezahlschranke (Lehrbuch im Handel; Bibliothek oder Kauf). Wofür: Standardwerk zu Bauweisen, Leistungs- und Kostengrößen des Waldwegebaus (Erdbau, Oberbau, Durchlässe, Brücken, Unterhaltung) und zur optimalen Wegedichte; Grundlage für Bauzeit- und Aufwandsgrößen je Laufmeter.
@@ -1216,6 +1226,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Portal im Bestand für das ThürWaldG genutzt (Steckbrief thuerwaldg-2026-amtlich); für diese Recherche gesperrt.
   Anmerkung: Zugangssperre, nicht umgangen; von Hand abrufbar.
   Suche: `landesrecht.thueringen.de Thüringer Wassergesetz Gesamtausgabe` · Kennung: `thueringen-landesrecht-thuerwg-gesamtausgabe-2026`
+- **Freistaat Thüringen (2024):** Verordnung vom 8. April 2024 zur Änderung der Thüringer Verwaltungskostenordnung für das amtliche Vermessungswesen (Arbeitstitel). Gesetz- und Verordnungsblatt für den Freistaat Thüringen. S. 77.
+  Hindernis: frei, von Hand abrufbar (In der Parlamentsdokumentation über die Suche nicht gefunden; das Landesrechtsportal war nicht nutzbar). Wofür: Aktuelle Gebühren für Grenzfeststellung und Abmarkung.
+  Nachweis: teilweise bestätigt – Genannt als offene Änderung in der Wissensbasis (wissen/alltag/grenzen-vermessung-grenzabstaende.md).
+  Suche: `GVBl. Thüringen 2024 S. 77 Verwaltungskostenordnung Vermessung` · Kennung: `gvbl-th-2024-kostenordnung-vermessung-april`
 - **Lauser, Peter; Howein, Heike; Rothgänger, Anke; Hengel, Ulrich van; Westhus, Werner (2015):** Gesetzlich geschützte Biotope in Thüringen. Thüringer Landesanstalt für Umwelt und Geologie (TLUG). Jena: Thüringer Landesanstalt für Umwelt und Geologie. (Naturschutzreport, Heft 28).
   DNB <https://d-nb.info/1100381147>
   Hindernis: nur gedruckt (Keine freie elektronische Fassung gefunden (Websuche 21.12.2026); die TLUG/TLUBN-Publikationsseiten zeigen automatisierten Abrufen eine Bot-Prüfung (nicht umgangen). Ob das Heft je als PDF erschien, ist unklar.). Wofür: Flächen und Zahl der geschützten Biotope Thüringens je Biotoptyp (Quellbereiche, naturnahe Fließ- und Stillgewässer, Altwasser, Röhrichte, Großseggenriede, Nasswiesen, Moore, Sümpfe) aus der Offenland-Biotopkartierung 1996–2013, als Startwerte für die Flächenanteile der Gewässer- und Feuchtflächenarten im Spiel; Beschreibung und Erfassungsschwellen der Thüringer Biotoptypen.
