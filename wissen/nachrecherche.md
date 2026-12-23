@@ -1178,3 +1178,10 @@ Offen:
 - Mit eingeschalteter Option ist die Kalibrierung leicht verschoben und nicht nachkalibriert; Exploratorien-Devianz und BWI-Einwuchs sind mit Option nicht gerechnet.
 - Eingewachsene Bäume in Lücken konkurrieren weiter im Bestandesmittel und wachsen deshalb zu langsam; Lücken unter etwa 0,05 ha werden nur teilweise erkannt.
 - Betriebsmodul reicht die Option noch nicht durch; Zusammenspiel mit Verbiss und Äsungsangebot ungeprüft.
+
+Nachtrag zum Betriebsmodul (23.12.2026), offen:
+
+- Verbiss wirkt am Ort nur schwach, weil das Wildmodul flach auf die Dichte reagiert; die Sturmflächendaten enthalten zudem einen unbezifferten Wildeinfluss, der Verbiss zählt womöglich teilweise doppelt.
+- Samenbaumabstand wird nicht aus Nachbarbeständen abgeleitet (keine Lage der Bestände zueinander; Birke und Eberesche in einer Artengruppe).
+- Bei Teilflächen (Femel, Loch, Saum) erhält ein kleines geräumtes Loch volles Licht statt des Lichts im Bestandesinneren; die Verjüngung wächst dort zu schnell.
+- Baumlagen in Kartenkoordinaten werden vom Raster noch nicht verstanden (Umriss je Bestand fehlt).
