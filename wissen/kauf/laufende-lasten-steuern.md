@@ -4,7 +4,7 @@ thema: kauf
 status: belegt
 stand: 2026-12-20
 geltung: Deutschland; Grundsteuer-Hebesätze und Gewässerunterhaltung Thüringen
-quellen: [grstg-2026, sgb-vii-2026, estg-2026, forstschausglg-2026, ustg-2026, erbstg-2026, bewg-2026, tls-2026-realsteuervergleich-2025, tlt-2025-drs-8-1269-grundsteuer, thuerwg-2026-gewaesserunterhaltung, estdv-2026, ao-2026, gewstg-2026]
+quellen: [grstg-2026, sgb-vii-2026, estg-2026, forstschausglg-2026, ustg-2026, erbstg-2026, bewg-2026, tls-2026-realsteuervergleich-2025, tlt-2025-drs-8-1269-grundsteuer, thuerwg-2026-gewaesserunterhaltung, estdv-2026, ao-2026, gewstg-2026, kstg-2026]
 ---
 
 # Laufende Lasten und Steuern
@@ -110,5 +110,5 @@ Laufende Kosten eines kleinen Waldes sind vor allem Grundsteuer und Berufsgenoss
 - Beitragsmaßstab und typische Beitragshöhe der SVLFG für kleine Waldflächen (Satzung nicht gelesen).
 - Thüringer Grundsteuer A: Hebesatz einzelner Gemeinden (TLS-Datenbank nicht abgefragt); Rundung des Messbetrags; ob der Gesetzentwurf Drs. 8/1269 beschlossen wurde.
 - Beiträge sonstiger Wasser- und Bodenverbände in Thüringen (Wasserverbandsgesetz, Meliorationsverbände) nicht geprüft; Gewässerunterhaltung ist geklärt.
-- Stiftung als Waldeigentümerin: Grundzüge im Eintrag `wissen/betrieb/rechtsformen-stiftungen-eigentum.md`; Einordnung des Forstbetriebs gemeinnütziger Stiftungen im Anwendungserlass zur AO nicht gelesen.
+- Stiftung als Waldeigentümerin: Grundzüge im Eintrag `wissen/betrieb/rechtsformen-stiftungen-eigentum.md`; der selbst bewirtschaftete Forstbetrieb gemeinnütziger Stiftungen ist von Körperschaft- und Gewerbesteuer ausgenommen [kstg-2026, § 5 Abs. 1 Nr. 9 Satz 3; gewstg-2026, § 3 Nr. 6]; offen bleiben Nebentätigkeiten.
 - § 13a EStG und §§ 51, 68 EStDV am 20.12.2026 gelesen (siehe Ergänzung); wer in Thüringen Betriebsgutachten nach § 68 EStDV amtlich anerkennt, ist offen.

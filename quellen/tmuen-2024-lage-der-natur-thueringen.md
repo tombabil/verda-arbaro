@@ -63,3 +63,7 @@ Für Feucht- und Moorflächen erneut am Volltext geprüft (Druckseiten):
 ## Ergänzung Gewässer – Fließgewässer (21.12.2026)
 
 Am Volltext gelesen (Druckseiten): Das Landesprogramm Gewässerschutz 2022–2027 umfasst 3.100 Maßnahmen, davon 1.400 zur Durchgängigkeit und 460 zur naturnahen Gewässerentwicklung; 970 km Fließgewässer sollen naturnäher werden (S. 75). Der Anteil der Fließgewässer mit mindestens gutem ökologischem Zustand oder Potenzial stieg von 4 % (2009) auf 10,4 % (2021), etwa 2 Prozentpunkte über dem Bundesmittel (S. 77, Indikator LIKI B8.1, bezogen auf die Zahl der bewerteten Wasserkörper). Der Steinkrebs ist in Thüringen und Deutschland vom Aussterben bedroht; die Thüringer Vorkommen liegen an der nördlichen Arealgrenze; Gefährdung durch Gewässerausbau, Erosion, Verschmutzung und die von Signal- und Kamberkrebs übertragene Krebspest (S. 94).
+
+## Ergänzung Stiftung Naturschutz Thüringen (23.12.2026)
+
+34 Mitarbeitende (Stand August 2023); betreut und verwaltet rund 6.300 ha Stiftungs- und Landesflächen, etwa zwei Drittel am Grünen Band; Einnahmen aus Stiftungsvermögen, Zuwendungen, Ersatzzahlungen, Pacht und Holz (S. 124). Auf 72 ha im Südharz wurde die forstliche Nutzung aufgegeben; seit 2020 kommen 318 ha Wildnisentwicklungsgebiet im Schiefergebirge hinzu, dort zunächst Waldumbau (S. 125).

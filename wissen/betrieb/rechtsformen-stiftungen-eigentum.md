@@ -2,9 +2,9 @@
 titel: Rechtsformen und Eigentümer – Einzelperson, Gemeinschaft, Gesellschaft, Waldgenossenschaft, Kirche und Stiftung (Hinweise)
 thema: betrieb
 status: belegt
-stand: 2026-12-20
+stand: 2026-12-23
 geltung: Bundesrecht (BGB, AO, GewStG, ErbStG, EStG); Thüringen (ThürWaldG, ThürStiftG, Beispiele)
-quellen: [bgb-2026, ao-2026, gewstg-2026, erbstg-2026, estg-2026, estdv-2026, thuerwaldg-2026-amtlich, thuerstiftg-2024, harnischfeger-2021-waldgenossenschaft-trusen, tlt-2023-drs-7-8424-waldinteressentengemeinschaft, tlt-2025-drs-8-411-wildnisziele, thueringenforst-2015-mi-waldbesitz, kirchen-th-2019-zuschrift-6-3270, ekm-2014-waldkonzept, tls-2017-agrarstruktur-betriebe-wald-2016, klosterkammer-2021-flyer-klosterforsten, klosterkammer-2019-jahresbericht-2018, naturstiftung-david-2026-jahresbericht-2025, feil-2019-privatwaldeigentuemer]
+quellen: [bgb-2026, ao-2026, gewstg-2026, kstg-2026, grstg-2026, erbstg-2026, estg-2026, estdv-2026, thuerwaldg-2026-amtlich, thuerstiftg-2024, harnischfeger-2021-waldgenossenschaft-trusen, tlt-2023-drs-7-8424-waldinteressentengemeinschaft, tlt-2025-drs-8-411-wildnisziele, thueringenforst-2015-mi-waldbesitz, kirchen-th-2019-zuschrift-6-3270, ekm-2014-waldkonzept, tls-2017-agrarstruktur-betriebe-wald-2016, klosterkammer-2021-flyer-klosterforsten, klosterkammer-2019-jahresbericht-2018, naturstiftung-david-2026-jahresbericht-2025, feil-2019-privatwaldeigentuemer]
 ---
 
 # Rechtsformen und Eigentümer – Hinweise
@@ -28,7 +28,7 @@ Dieser Eintrag ordnet nur ein; er ist **keine Rechts- oder Steuerberatung**. Die
 **Kirche.** Die Kirchen haben in Thüringen über 400 waldbesitzende Gemeinden und Pfarreien mit zusammen etwa 6.300 ha, im Mittel etwa 6 ha [kirchen-th-2019-zuschrift-6-3270]. Ziele der evangelischen Landeskirche: naturnahe Bewirtschaftung, mindestens ausgeglichenes Ergebnis, Risikovorsorge über einen Forstausgleichsfonds [ekm-2014-waldkonzept]. Statistisch wird Kirchenwald teils zum Körperschafts-, teils zum Privatwald gezählt [tls-2017-agrarstruktur-betriebe-wald-2016, Tab. 3 Fußnote; thueringenforst-2015-mi-waldbesitz].
 
 **Stiftung.** Eine Stiftung ist eine mitgliederlose juristische Person mit Vermögen zur dauernden Erfüllung eines Zwecks; ihr Grundstockvermögen ist ungeschmälert zu erhalten, der Zweck wird aus den Erträgen erfüllt [bgb-2026, §§ 80, 83c]. Wald passt dazu, weil er Vermögen und laufenden Ertrag verbindet. Wichtige Unterscheidungen:
-- *Gemeinnützige Stiftung* (etwa Naturschutz, [ao-2026, § 52 Abs. 2 Nr. 8]): Ein Forstbetrieb, der über Vermögensverwaltung hinausgeht, ist ein wirtschaftlicher Geschäftsbetrieb oder – wenn er dem Zweck dient – ein Zweckbetrieb [ao-2026, §§ 14, 65]. Wie Eigenbewirtschaftung von Wald hier einzuordnen ist, wurde nicht im Verwaltungserlass belegt.
+- *Gemeinnützige Stiftung* (etwa Naturschutz, [ao-2026, § 52 Abs. 2 Nr. 8]): Ein Forstbetrieb, der über Vermögensverwaltung hinausgeht, ist ein wirtschaftlicher Geschäftsbetrieb oder – wenn er dem Zweck dient – ein Zweckbetrieb [ao-2026, §§ 14, 65]. Für den selbst bewirtschafteten Forstbetrieb bleibt die Stiftung dennoch von der Körperschaftsteuer befreit [kstg-2026, § 5 Abs. 1 Nr. 9 Satz 3]; auch die Gewerbesteuer nimmt Land- und Forstwirtschaft aus [gewstg-2026, § 3 Nr. 6]. Grundsteuer fällt in der Regel an [grstg-2026, § 6]. Mittelverwendung und Rücklagen [ao-2026, §§ 55, 62] sowie Größen, Personal und Finanzen stehen im Eintrag `wissen/betrieb/stiftungswald-groesse-personal-finanzen.md`.
 - *Familienstiftung:* nicht gemeinnützig, wenn der begünstigte Kreis abgeschlossen ist [ao-2026, § 52 Abs. 1]; Erbersatzsteuer alle 30 Jahre [erbstg-2026, § 1 Abs. 1 Nr. 4].
 - *Thüringer Aufsicht:* Anerkennung durch das Innenministerium, Rechtsaufsicht durch das Landesverwaltungsamt; für steuerbegünstigte Stiftungen keine Verwaltungsgebühren [thuerstiftg-2024, § 4]; kirchliche Stiftungen stehen unter Kirchenaufsicht, wenn die Kirche gleichwertige Regeln hat [thuerstiftg-2024, § 16 Abs. 2].
 
@@ -83,6 +83,6 @@ Dieser Eintrag ordnet nur ein; er ist **keine Rechts- oder Steuerberatung**. Die
 
 - §§ 44–56 ThürWaldG (Aufsicht über Waldgenossenschaften) nicht gelesen; amtliches Landesrechtsportal war nicht erreichbar.
 - Wird das Thüringer Stiftungsverzeichnis online geführt (Verordnung nach § 5 Abs. 7 ThürStiftG)? Plant das Land eine Anpassung an das Bundesstiftungsrecht?
-- Wie die Finanzverwaltung den Forstbetrieb einer gemeinnützigen Stiftung einordnet (Vermögensverwaltung, Zweckbetrieb, wirtschaftlicher Geschäftsbetrieb), wurde nicht im Erlass gelesen.
+- Wie die Finanzverwaltung forstliche Nebentätigkeiten gemeinnütziger Stiftungen einordnet (etwa Brennholzhandel, Bestattungswald); der Forstbetrieb selbst ist im Gesetz geregelt (siehe oben).
 - Gesamtzahl und Fläche der Thüringer Waldgenossenschaften.
 - Hat das Bistum Erfurt Wald? Aktuelle Fläche des EKM-Waldes in Thüringen.
