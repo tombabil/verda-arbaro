@@ -6,6 +6,8 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Wissen: Forstlaufbahn und Forstverwaltung in Thüringen seit 1991 (Ausbildung in Schwarzburg, Zahl der Forstämter und Reviere, Status und Besoldung, Ruhestandsgrenzen; Kennzahlen `flt-*`).
+- Wissen: Jagdgenossenschaft und Jagdvorsteher in Thüringen, Jagd in der DDR und Übergang 1990–1992, Muttertierschutz im Strafrecht, Umwandlung der LPG und Wiedereinrichter, Schäferei in Thüringen (Kennzahlen `ljl-*`).
 - Wissen: forst- und jagdnahe Berufe in `wissen/berufe/` (28 Einträge mit Überblick, Kennzahlen `bf-*`): Aufgaben, Ausbildung, Befugnisse, Vergütung, Zahl der Berufsangehörigen und typische Verwechslungen. Vermessungsgebühren auf die Kostenordnung von 2024 gebracht.
 - Kern/Betrieb: Verjüngungsraster mit freiwilligem Umriss je Bestand in Kartenkoordinaten; Nachbarbestände beschatten einander bis 100 m (Annahme `sa-raster-umriss`); ein Loch als Teilfläche erhält das Licht des Bestandesinneren; neue Hiebsregel `lochhieb`.
 - Betrieb: Verjüngung am Ort als Schalter (`optionen.verjuengungsraster`, `schalteVerjuengungsraster`) mit Abfrage `verjuengungAmOrt(betrieb, bestandId)`; Verbiss wirkt je Zelle; Sturm, Käfer und Hieb öffnen Zellen. Kern: Pflanzung im Jahr der Öffnung bleibt am Ort (`oeffneVerjuengungsraster`), Himmelssicht deutlich schneller bei gleichen Werten.

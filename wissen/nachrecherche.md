@@ -1198,3 +1198,12 @@ Offen:
 - Berufe, Naturschutz: Zahl, Eingruppierung und Befugnisse der Ranger; Zahl und Vergütung der Rissgutachter; Kartierkosten je Hektar Wald.
 - Berufe, Sonstiges: Löhne der Schäfer und Fischwirte; Marktpreise für Waldgutachten; Median-Entgelt Forstwirt 4.054 € liegt über der höchsten Tarifstufe EG 5 (3.720 €), ungeklärt.
 - Die Fachtexte sind erst teilweise am Original gegengelesen (nachgeprüft: Vermessungs- und Jagdscheingebühren, Arbeitsmarktstatistik, BWaldG §§ 18, 37, 38, FoVG §§ 7, 17, BGB § 831).
+
+## Forstlaufbahn, Jagdgenossenschaft, Schäferei: Geschichte und Laufbahnrecht (23.12.2026)
+
+Offen:
+
+- Forst: Übernahmequote und Verbleib der Forstabsolventen um 1999; Zahl der Reviere 1991; Anteil der Beamten unter heutigen Revierleitern; Dienstwaffe; Entgelte im Privatwald vor 2015; bundesweite Zeitreihe zum Frauenanteil; Dauer des Grundwehrdienstes nur an Gesetzentwürfen belegt; Zwischenänderungen des § 25 ThürBG nicht lückenlos geprüft; das Praktikumsjahr vor dem Studium ist für Thüringen nur mittelbar belegt.
+- Landwirtschaft: Wald der LPG-Mitglieder und Staatlicher Forstwirtschaftsbetrieb ohne Primärbeleg; Zahl der Wiedereinrichter nur in Thüringen; Einkommen der Schäfereien vor 2010.
+- Jagd: Haftung und Entschädigung des Jagdvorstehers; Marktpreise für Jagdpacht in Thüringen und Alter der Pächter; Wortlaut des Thüringer Jagdgesetzes von 1991 (nur Fundstelle belegt); Recht des Begehungsscheins 1994; Mustersatzung nur in der Fassung von 2021 gelesen; Strafentscheidungen zum Muttertierschutz beim Rehwild nicht gefunden.
+- Gesetzblätter der DDR liegen nur als private Digitalisierung vor; amtliche Ausgaben gegenlesen.
