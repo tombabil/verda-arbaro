@@ -26,3 +26,8 @@ Jahreszeitenwerte (hier Sommer, Juni bis August) je Bundesland ab 1881, aus Rast
 ## Grenzen
 
 Flächenmittel über ganz Thüringen; Kammlagen und Becken unterscheiden sich stark (siehe dwd-2024-klimamittel-1991-2020). Der Sommer 2026 ist in den Jahresdateien (Stand 02.12.2026) noch nicht enthalten, wohl aber in den Jahreszeitendateien. Messnetzänderungen können lange Reihen beeinflussen. Sommerwerte sagen nichts über Frühjahrstrockenheit oder Bodenwasser.
+
+**Ergänzung Themenblock „Sommer 2003“ (Datensätze am 23.12.2026 ausgewertet):** Neben den Sommerdateien wurden die Gebietsmittel für Sonnenscheindauer im Sommer und für Niederschlag und Temperatur im Frühjahr aus demselben Verzeichnis gelesen.
+
+- Thüringen, Sommer 2003: 19,26 °C, 122,7 mm, 809,4 Sonnenstunden. Mittel 1961–1990: 15,78 °C, 210,2 mm, 591,5 Stunden.
+- Thüringen, Frühjahr 2003: 8,75 °C und 123,0 mm; Mittel 1961–1990 beim Niederschlag 176,1 mm.

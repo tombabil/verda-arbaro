@@ -1,10 +1,10 @@
 ---
 id: fh-erfurt-2026-bestimmungen-forstwirtschaft
-titel: Studiengangspezifische Bestimmungen des Bachelorstudiengangs Forstwirtschaft und Ökosystemmanagement mit Praktikumsordnung
+titel: Studiengangspezifische Bestimmungen Bachelor Forstwirtschaft und Ökosystemmanagement mit Praktikumsordnung
 autoren: Fachhochschule Erfurt
 jahr: 2026
 art: amtlich
-herausgeber: Verkündungsblatt der Fachhochschule Erfurt Nr. 121 vom 23.06.2026
+herausgeber: Verkündungsblatt der Fachhochschule Erfurt Nr. 121, 23. Juni 2026, S. 30 ff.
 url: https://www.fh-erfurt.de/Dokumente/Studienordnungen/LGF/Forstwirtschaft/BA_Forst_20262/BA_Forst_vkbl_121.pdf
 abgerufen: 2026-12-23
 zugang: frei
@@ -15,14 +15,16 @@ verlaesslichkeit: hoch
 
 ## Wofür die Quelle taugt
 
-Aufbau und Zugang des heutigen Forststudiums in Thüringen.
+Zugang, Dauer und Vorpraktikum des forstlichen Studiums in Thüringen. Gelesen: §§ 1–8 und Anlage 3 §§ 1–7.
 
 ## Kernaussagen (eigene Worte)
 
-- § 4: Zulassung nur mit mindestens achtwöchigem, zusammenhängendem Vorpraktikum in einem Forstbetrieb.
-- § 5 Abs. 1 bis 3: sieben Fachsemester, Abschluss Bachelor of Science, Vollzeit, Beginn nur im Wintersemester.
-- § 5 Abs. 5: siebtes Semester mit Betriebspraktikum (mindestens 13 Wochen) und Bachelorarbeit.
+- § 4: mindestens achtwöchiges, zusammenhängendes Vorpraktikum im Forstbetrieb, abgeschlossen vor Studienbeginn.
+- § 5: sieben Semester, Beginn nur im Wintersemester, kein Teilzeitstudium.
+- § 5 Abs. 1 bis 3 und 5: Abschluss Bachelor of Science; siebtes Semester mit Betriebspraktikum (mindestens 13 Wochen) und Bachelorarbeit.
+- § 8: gilt für Studierende ab Wintersemester 2026/27.
+- Anlage 3 § 3: Der Betrieb muss Forstwirte ausbilden dürfen. § 7: Eine abgeschlossene Forstwirtlehre zählt als Vorpraktikum; ein freiwilliges ökologisches Jahr in der Regel nicht, außer es wurde in einem Forstbetrieb mit den verlangten Inhalten geleistet.
 
 ## Grenzen
 
-Gilt für Studienanfänger ab dem Wintersemester nach der Verkündung 2026; ältere Jahrgänge können andere Regeln haben.
+Regeln für künftige Jahrgänge können sich ändern.
