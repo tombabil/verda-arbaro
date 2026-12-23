@@ -10,7 +10,7 @@ Verweis im Code und löscht die Annahme.
 | Größe | Bedarf | Überbrückung |
 |---|---|---|
 | Stärke des Höheneinflusses auf das Sturmrisiko | Faktor je Baumhöhe oder Oberhöhe; die Schwellen 20 m und 30 m sind belegt, die Stärke nicht | linear von 0,5 auf 1 (`sturm-hoehenfaktor-unten`, `sturm-hoehenfaktor-landesmittel`) |
-| Risikofaktoren vernässt, frisch aufgelichtet, Rand, Laubholzbeimischung | Faktoren mit freier Lizenz (die Koeffizienten von Albrecht 2009 haben keine geklärte Lizenz) | je 1,5 bzw. 0,75 (`sturm-faktor-*`) |
+| Risikofaktoren vernässt, frisch aufgelichtet, Rand, Laubholzbeimischung | Faktoren mit freier Lizenz (die Koeffizienten von Albrecht 2009 haben keine geklärte Lizenz) | vernässt 1,5; aufgelichtet und Rand 1,35 (Bundeswaldinventur, Rand ohne Beleg); Laubholz 1 (kein Effekt nachweisbar) (`sturm-faktor-*`) |
 | Anteil Wurf und Bruch je Baumart | für die Schadform und das liegende Brutmaterial | nicht unterschieden (`sturm-schadform`) |
 | Sturmholz je ha Eiche | eigene Gruppe der Einschlagsstatistik | wie Buche/sonstiges Laubholz (`sturm-artgruppen`) |
 | Hektarvorrat Kiefer/Lärche und Buche/Laubholz in Thüringen | Nenner der Raten je ha | mittlerer Vorrat aller Arten (`vorrat-bezug-nicht-fichte`) |
@@ -35,7 +35,7 @@ Verweis im Code und löscht die Annahme.
 | Befall 2020–2025 als Befallsmenge (nicht Schadholz) | saubere Nachrechnung | Stand 2: erledigt (Geschäftsberichte 2020–2024, Waldzustandsbericht 2025) |
 | Nachwachsen befallsfähiger Fichten | Wiederkehr der Kalamität | 30 Jahre Wartezeit, dann Zuwachs ÷ Vorrat (`kaefer-wiederaufbau-*`) |
 | Befallsmengen 2004–2017 in Thüringen | Prüfung der ruhigen Jahre und der Kyrill-Folge 2007/08 | Stand 2: aus Grafik abgelesen (`em-buchdrucker-stehendbefall-reihe-th`) und amtliche Einschlagsreihe 2006–2025; eine Tabelle fehlt |
-| Fichtenvorrat (befallsfähig) je Höhenstufe in Thüringen | Aufteilung der Regionaldynamik | 0,2 / 0,4 / 0,4 (`kaefer-fichtenanteil-hoehenstufe`) |
+| Fichtenvorrat (befallsfähig) je Höhenstufe in Thüringen | Aufteilung der Regionaldynamik | seit Stand 8 belegt: 0,02 / 0,40 / 0,58 (`kaefer-fichtenanteil-hoehenstufe`, Stand 2012; ein Wert nach der Kalamität fehlt) |
 | Anteil des Sturmholzes, der schon im Sturmjahr brutwirksam ist | Verzug Sturm → Massenbefall | 0,25 (`kaefer-sturmholz-brut-sofortanteil`); belegt ist nur „meist im Folgejahr“ |
 | Erneuerung der Befallsdisposition (wie schnell nach einer Kalamität wieder anfällige Fichten entstehen) | Zeitverlauf, neue Wellen | Stand 4: ρ = 0,1/a (`kaefer-dispositionserneuerung`); belegt sind nur Wellenabstände 8–16 Jahre und Nestfortsetzung rund 36 % |
 | Ausbreitungskern und Nestgrößen in bewirtschafteten Thüringer Fichtenwäldern | Nester, Nachbarbefall | Stand 4: Werte aus Nationalparks (Bayerischer Wald, Tatra) und Schweden (`kaefer-ausbreitung-kern`, `kaefer-nestgroesse`, `kaefer-nest-anteil-nahe-quelle`); Napfgebiet (bewirtschaftet) flacher |
@@ -55,7 +55,7 @@ Verweis im Code und löscht die Annahme.
 | Gewichtung Niederschlag/Temperatur im Trockenheitsmaß | Hitze-Trocken-Index | gleich (`hti-gewichte`) |
 | Absterben je Art in Abhängigkeit vom Trockenheitsmaß (Thüringen) | Artgewichte | Verhältnis der BWI-Teilperioden (`duerre-artgewichte`, sehr kleine Stichproben) |
 | Wirkung der Standortswasserbilanz auf das Absterben | Standortfaktor | 0,5 / 1 / 2 (`duerre-swb-faktoren`) |
-| Expositions- und Hangpositionsfaktor Buche | Standortfaktor | zusammen höchstens 1,5, je √1,5, Extremjahr halbe Differenz (`duerre-faktor-exposition-buche`, `duerre-lage-extremjahr`) |
+| Lagefaktor Buche: Dürresterben nach Hangneigung in Dürrejahren getrennt von anderen Jahren | Standortfaktor | 1,31 je 10° aus 2012–2022 (`duerre-neigung-buche`); Exposition und Hangposition 1 (`duerre-faktor-exposition-buche`) |
 | Douglasie und Tanne: Absterben bei Dürre | Artgewicht | wie Kiefer |
 | Zuwachsreaktion der Fichte | Zuwachsfaktor | wie die übrigen Arten (`zuwachs-duerre-linear`) |
 | Dürre-Übersterben unterdrückter Bäume je Größenklasse (Anteil der Bäume unter 0,5·Dq, Rate je Klasse) | Größenabhängigkeit des Dürreabgangs | ganzes Übersterben des Hainichs auf die Klasse unter 0,5·Dq, für alle Arten (`duerre-unterdrueckte`) |

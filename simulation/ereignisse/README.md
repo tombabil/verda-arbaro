@@ -94,7 +94,7 @@ const e = bestandJahr({ bestand, info, kontext, zustand, aktionen, zufall, optio
   tage? }`, oder `{ jahr, hti }`. `tage` (Stand 5) sind Tageswerte `[{ tag, tmittel, tmax?, tageslaenge? }]` für die
   Buchdrucker-Phänologie. Bezug ist das Flächenmittel für Thüringen.
 - `kontext` (alles freiwillig): `hoehenstufe`, `hoeheUeberNN`, `vernaesst`, `randlage`, `jahreSeitEingriff`,
-  `entnommenerGrundflaechenanteil`, `exposition` (`'sued'`, Stand 5 auch `'suedwest'`, `'west'`), `kuppe`, `aufgelichtet`,
+  `entnommenerGrundflaechenanteil`, `hangneigung` [%; Stand 8, Dürre der Buche], `exposition`, `kuppe`, `aufgelichtet` (seit Stand 8 ohne Wirkung),
   `swb` [mm Standortswasserbilanz], `nutzung: 'bewirtschaftet'` (Stand 5), `nonneBekaempft` (Stand 5),
   `nachbarBefall` [Befallsanteil der Nachbarschaft im Vorjahr, 0..1], `temperaturOffset` [K],
   `kaeferDisposition` [Befallsdisposition z ≥ 0 des Bestands; fehlt sie, wird sie einmal gezogen, siehe Buchdrucker].
@@ -226,8 +226,11 @@ fälschlich 140,3 abgezogen, das ist eine Summe von Tageshöchstwerten; ohne Win
      (`rn-wind-je-ha-*`; seit 20.12.2026 mit der berichtigten Fichtenfläche, vorher 0,97 und 0,13). Die Zuordnung steht in `sturm-artgruppen`.
    - V_G ist der Vorrat: Fichte 384 (`wt-fichte-vorrat-bwi3`), sonst 325 m³/ha (`vorrat-bwi4-th`, `vorrat-bezug-nicht-fichte`).
    - f_H steigt linear von 0,5 bei 20 m auf 1 bei 30 m (`rn-sturm-oberhoehe-*`, `sturm-hoehenfaktor-*`).
-   - f_Standort: vernässt ×1,5; aufgelichtet oder Rand ×1,5.
-   - f_Laub: Nadelbäume in Beständen mit mindestens 10 % Laubholz ×0,75 (`sturm-faktor-*`, `rn-sturm-laubholzbeimischung-stabil`).
+   - f_Standort: vernässt ×1,5; aufgelichtet oder Rand ×1,35 (bis Stand 7: 1,5; Bundeswaldinventur 1,37, Bereich
+     1,09–1,72, `rs-bwi-sturm-fichte-entnahme-or`).
+   - f_Laub: 1 (`sturm-faktor-laubholzbeimischung`). Bis Stand 7 galt ×0,75 für Nadelbäume in Beständen mit mindestens
+     10 % Laubholz; die Bundeswaldinventur zeigt keinen Schutz (1,07; 0,87–1,30).
+   - Die Exposition wirkt im Sturm nicht; auch die Inventur zeigt am Westhang keinen Effekt.
 2. **Großsturm** mit 0,05 je Jahr: vier Stürme ab rund 1 Mio. fm in 80 Jahren
    (`em-grosssturm-haeufigkeit-1946-2025-th`).
    - Die Schwere stammt aus einem gezogenen dokumentierten Sturm: 1990 1,0, Kyrill 3,0, Friederike 0,925 Mio. fm.
@@ -302,7 +305,8 @@ H_k  ← H_k − V_k − L_k + Wiederaufbau (nach 30 Jahren, k = 11,5/384 je Jah
 - e: endemischer Befall = Befall 2002 ÷ Fichtenvorrat in Efm o. R. (0,0068 ÷ (64,8 × 0,8) = 1,31·10⁻⁴; bis 20.12.2026
   mit 71,7 Mio. m³: 1,19·10⁻⁴; Stand 2 teilte Fm durch Vfm m. R., wie die Kennzahl
   `em-buchdrucker-befall-endemisch-anteil-th` = 1,05·10⁻⁴).
-- φ = 0,2 / 0,4 / 0,4 (`kaefer-fichtenanteil-hoehenstufe`, Spielannahme), H0_k = φ_k·H0.
+- φ = 0,02 / 0,40 / 0,58 (`kaefer-fichtenanteil-hoehenstufe`, seit Stand 8 aus der Bundeswaldinventur; vorher 0,2 / 0,4 / 0,4
+  ohne Beleg), H0_k = φ_k·H0. Die Stufen sind die natürlichen Höhenstufen der Inventur wie im Kern, nicht feste Meter.
 - ψ = 0,25 (`kaefer-sturmholz-brut-sofortanteil`): Nach Sturm steigt der Befall meist erst im Folgejahr
   (`em-befall-nach-sturm-verzoegerung-th`).
 - s = 0,5 (`kaefer-sanierung-referenz`): Auch in der Region wird die Hälfte des Sturmholzes rechtzeitig
@@ -327,10 +331,10 @@ H_k  ← H_k − V_k − L_k + Wiederaufbau (nach 30 Jahren, k = 11,5/384 je Jah
   - Stand 3: WZE-Band. Käfer und Sturm allein lassen 2017 → 2025 zwischen 35 % und 40 % des befallsfähigen
     Vorrats stehen (35 % WZE-Überleben, korrigiert um die reguläre Nutzung `em-fichte-regulaere-nutzung-2018-2025-th`;
     `kaefer-wze-band`, Gewicht 100).
-- Werte in `kalibrierung.json` (20.12.2026, berichtigte Eingangswerte, mit ρ = 0,1): H0 ≈ 52 Mio. Efm (101 % des
-  berichtigten Fichtenvorrats 2022 in Efm, 51,8 Mio.), r0 ≈ 0,08, rS ≈ 0,54, rg ≈ 4,2, λ ≈ 0,73, m = 1, ω ≈ 0,33,
-  rD ≈ 21, κ ≈ 1,4; Überleben 2017 → 2025 0,347; Fehler 10,18 (Stand 4: 10,24 mit den alten Zielen; Stand 3: 9,91).
-  Vorher-nachher in PRUEFBERICHT.md, Abschnitt 9.
+- Werte in `kalibrierung.json` (Stand 8, Fichtenanteile der Höhenstufen 0,02/0,40/0,58, mit ρ = 0,1): H0 ≈ 54 Mio. Efm
+  (Fichtenvorrat 2022: 51,8), r0 ≈ 0,14, rS ≈ 0,75, rg ≈ 4,8, λ ≈ 0,72, m = 1, ω ≈ 0,31, rD ≈ 41, κ ≈ 0,79; Überleben
+  2017 → 2025 0,347; Fehler 10,34 (Stand 7: 10,18). Das kleinere κ heißt: Die Bestände unterscheiden sich stärker.
+  Vorher-nachher in PRUEFBERICHT.md, Abschnitt 14.4.
   m = 1 heißt: Die Käfer mischen sich zwischen den Stufen vollständig. Die Stufen unterscheiden sich durch
   Generationenzahl und Vorrat.
 - `info.kaefer` behält die Landessummen (dichteVorjahr, L, S, a, dichte, befallMioM3, H) und `stufen[k]` mit a,
@@ -379,14 +383,15 @@ p_Baum   = (1 − exp(−X) − e) · w(BHD)          w = 0 unter 15 cm, 1 ab 25
 
 ```
 D_t = max(0, HTI_{t−1} − θ) + μ·D_{t−1}            Wirkung im Folgejahr, abklingend
-p_Baum = q·D_t / 325 · w_Art · f_SWB · f_Exposition
+p_Baum = q·D_t / 325 · w_Art · f_SWB · f_Lage
 ```
 
-- Stand 5, f_Exposition nur Buche (`lagefaktorBuche`, nach `wissen/klima-schaeden/relief-und-stoerungen.md`):
-  Hangposition (`kuppe`, Rücken/Oberhang) und Einstrahlung (Exposition Süd bis West, `randlage` oder `aufgelichtet`,
-  diese zählen zusammen einmal) je ×√1,5; beide zusammen höchstens ×1,5 (`duerre-faktor-exposition-buche`). In
-  Extremjahren (HTI des auslösenden Sommers im obersten Zehntel 1991–2020, `duerre-lage-extremjahr`) halbe
-  Differenz. Bis Stand 4 löste jedes Merkmal allein ×1,5 aus.
+- Stand 8, f_Lage nur Buche (`lagefaktorBuche`): Hangneigung, `f = 1,31^((Neigung − 14,4°) / 10°)`, über 37° nicht
+  weiter steigend (`duerre-neigung-buche`). `kontext.hangneigung` steht in % wie `gelaende.hangneigung` aus
+  `bestandWerte` des Geländemoduls; ohne Angabe gilt 1. Im Mittel der Thüringer Buchen ist der Faktor 1, die Eichung
+  bleibt gültig. Beleg: Bundeswaldinventur, sechs Länder, 1,31 (1,14–1,50); in Thüringen allein nicht gesichert.
+- Exposition, Kuppe, Rand und Auflichtung ändern die Dürrerate nicht mehr (`duerre-faktor-exposition-buche` 1, vorher
+  zusammen höchstens 1,5). Der Rechenweg samt Halbierung in Extremjahren bleibt, damit sich die Spanne prüfen lässt.
 - θ, μ und q sind kalibriert auf das Trockenheits-Schadholz Buche/sLh 2020–2025
   (`em-trockenheit-je-ha-buche-slh-reihe-th`) und die Altbuchen 2019 (1,05 Mio. Fm ÷ 199.892 ha,
   `buche-altbuchen-duerre-2019-th`, `rn-flaeche-buche-slh-2022-th`). Ergebnis: θ = 4,1, μ = 0,3, q ≈ 13,0 m³/ha
@@ -549,11 +554,11 @@ w = witterungMitBrandwetter(w, strom);                                      // W
 | Waldbrand | `brandRaten(hti)` | liefert Gefahrenstufe und mit `brandtag()` ein Datum; nur mit `witterungMitBrandwetter` ersetzt es die Zahl der Brände. Die Fläche je Brand bleibt immer beim Jahresmodell |
 | Buchdrucker | Sommertemperatur | nur mit `witterungMitTageswetter` die Generationen je Höhenstufe |
 
-**Käfer mit Tageswetter:** `generationenJeStufe` wählt den eigenen Käfersatz `kalibrierung-tageswetter.json`. Er ist
-an den Eichjahren etwas schlechter als der bisherige (Fehler 10,53 gegen 10,18), sagt zurückgehaltene Jahre aber eher
-besser voraus. Dieser Vorteil hängt an wenigen Jahren und gilt nicht als gesichert. Seit Stand 7 ist die Rinde so warm
-wie die Luft, κ steht fest auf 1,42, und die Vermehrung je Generation ist auf den Laborwert 12 begrenzt. Vorgabe bleibt
-aus (PRUEFBERICHT.md, Abschnitt 13.1). Prüfung außerhalb der Eichjahre: `werkzeug/pruefe_kaefer_tageswetter.mjs`.
+**Käfer mit Tageswetter:** `generationenJeStufe` wählt den eigenen Käfersatz `kalibrierung-tageswetter.json`. Seit
+Stand 8 trifft er die Eichjahre deutlich schlechter als der Weg über die Sommertemperatur (Fehler 13,33 gegen 10,34),
+und sein Vorteil bei zurückgehaltenen Jahren ist fast weg (Blöcke 20,4 gegen 21,7). Die Rinde ist so warm wie die Luft,
+κ ist fest wie im bisherigen Satz (0,79), die Vermehrung je Generation auf den Laborwert 12 begrenzt. Vorgabe bleibt aus
+(PRUEFBERICHT.md, Abschnitte 13.1 und 14.4). Prüfung außerhalb der Eichjahre: `werkzeug/pruefe_kaefer_tageswetter.mjs`.
 
 **Brandwetter:** FWI nach Van Wagner und Pickett (1985), Saison Tag 60 bis 304, null bei Schneedecke. Eingang sind
 Höchsttemperatur, daraus geschätzte Mittagsfeuchte und Tageswind. Die Stufengrenzen 6,1 / 13 / 27,4 / 48,3 sind an

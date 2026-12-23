@@ -220,7 +220,7 @@ test('generationen(): Tageswerte vor Gradtagen vor Sommertemperatur', () => {
 
 // --- Dürre ------------------------------------------------------------------------------------
 
-test('Lagefaktor Buche: Hangposition und Einstrahlung zusammen höchstens ×1,5, Rand nicht zusätzlich, Extremjahr halbiert', () => {
+test('Lagefaktor Buche: Hangposition und Einstrahlung zusammen höchstens der Gesamtfaktor (seit Stand 8: 1), Rand nicht zusätzlich', () => {
   const max = annahme('duerre-faktor-exposition-buche');
   assert.equal(lagefaktorBuche({}), 1);
   assert.ok(nahe(lagefaktorBuche({ exposition: 'sued' }), Math.sqrt(max), 1e-12));

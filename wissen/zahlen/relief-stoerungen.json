@@ -784,6 +784,94 @@
   "anmerkung": "Submontan 60 %, kollin 10 %, planar unter 1 % (5, 259, 1.492, 692 und 37 Ecken)."
  },
  {
+  "id": "rs-bwi-sturm-fichte-hoehenfunktion-exponent",
+  "groesse": "Sturmschaden Fichte: Exponent der Höhenfunktion 0,5 bis 20 m, linear auf 1 bei 30 m (1 = genaue Übereinstimmung)",
+  "wert": 1.1,
+  "spanne": [
+   0.69,
+   1.5
+  ],
+  "einheit": "Exponent",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Traktecken ab 50 % Fichte",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten (werkzeuge/kalibrierung/bwi_modellannahmen.py)",
+  "status": "belegt",
+  "anmerkung": "Ohne Sachsen-Anhalt 1,03 (0,62–1,44), nur Thüringen 1,29 (0,22–2,36). Passt etwas besser als ein gleichmäßiger Anstieg je Meter (Log-Likelihood −1.976,6 gegen −1.979,9). Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+ },
+ {
+  "id": "rs-bwi-sturm-fichte-entnahme-or",
+  "groesse": "Sturmschaden Fichte ab 20 m Höhe: Chancenverhältnis nach Entnahme von Probebäumen 2002–2012 gegen keine Entnahme",
+  "wert": 1.37,
+  "spanne": [
+   1.09,
+   1.72
+  ],
+  "einheit": "Chancenverhältnis",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Traktecken ab 50 % Fichte",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten (werkzeuge/kalibrierung/bwi_modellannahmen.py)",
+  "status": "belegt",
+  "anmerkung": "Mit Land, Höhe, Grundfläche und Laubanteil im Modell; 4.536 Ecken, 493 Schäden. Bis 40 % Entnahme 1,41 (1,12–1,77), darüber 1,24 (0,90–1,70); nur Thüringen 1,37 (0,64–2,90). Jahr des Eingriffs unbekannt. Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+ },
+ {
+  "id": "rs-bwi-sturm-fichte-entnahme-ab-20-or",
+  "groesse": "Sturmschaden Fichte ab 20 m Höhe: Chancenverhältnis nach Entnahme von mindestens 20 % der Probebäume 2002–2012 gegen geringere oder keine Entnahme",
+  "wert": 1.14,
+  "spanne": [
+   0.92,
+   1.41
+  ],
+  "einheit": "Chancenverhältnis",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Traktecken ab 50 % Fichte",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten (werkzeuge/kalibrierung/bwi_modellannahmen.py)",
+  "status": "belegt",
+  "anmerkung": "Kein nachweisbarer Effekt an dieser Grenze; Rohquoten 11,2 gegen 10,6 %. Nur Thüringen 1,22 (0,61–2,42). Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+ },
+ {
+  "id": "rs-bwi-buche-tot-entnahme-or",
+  "groesse": "Abgestorbene Buchen: Chancenverhältnis nach Entnahme von Probebäumen 2002–2012 gegen keine Entnahme",
+  "wert": 0.71,
+  "spanne": [
+   0.56,
+   0.89
+  ],
+  "einheit": "Chancenverhältnis",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Probebäume der Buche",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten (werkzeuge/kalibrierung/bwi_modellannahmen.py)",
+  "status": "belegt",
+  "anmerkung": "Nur Thüringen 0,42 (0,25–0,72). Kann auch heißen, dass schwache Bäume schon entnommen waren oder in genutzten Beständen weiter geräumt wurde. Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+ },
+ {
+  "id": "rs-bwi-buche-neigung-bezug-th",
+  "groesse": "Hangneigung, bei der der Neigungsfaktor 1,31 je 10 Grad im Mittel der Thüringer Buchen 1 ergibt",
+  "wert": 14.4,
+  "einheit": "Grad",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen; Probebäume der Buche",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten (werkzeuge/kalibrierung/bwi_modellannahmen.py)",
+  "status": "belegt",
+  "anmerkung": "Mittlere Neigung 13,0 Grad, Median 11; 3.675 Bäume."
+ },
+ {
+  "id": "rs-bwi-buche-neigung-p99-th",
+  "groesse": "Hangneigung, unter der 99 % der Thüringer Buchen stehen",
+  "wert": 37,
+  "einheit": "Grad",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen; Probebäume der Buche",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten (werkzeuge/kalibrierung/bwi_modellannahmen.py)",
+  "status": "belegt",
+  "anmerkung": "95 % unter 31 Grad."
+ },
+ {
   "id": "rs-topex-luv-median-westthueringen",
   "groesse": "Luv-Topex, Median",
   "wert": 4.2,
@@ -814,5 +902,53 @@
   "fundstelle": "Kachel N50 E010, eigene Rechnung (werkzeuge/kalibrierung/topex_verteilung.py)",
   "status": "belegt",
   "anmerkung": "Spanne = 5- und 95-%-Quantil. Ab 350 m Median 5,2. Summe der Horizontwinkel in 232,5 und 262,5 Grad, Grenzdistanz 1.000 m, 30-m-Oberflächenmodell mit 3x3-Mittel; mit 240 und 270 Grad fast gleich. Oberflächenmodell enthält Baumkronen."
+ },
+ {
+  "id": "rs-sturm-kyrill-windrichtung-th",
+  "groesse": "Mittlere Windrichtung in den stärksten Stunden des Sturms Kyrill (18./19.1.2007)",
+  "wert": 254,
+  "spanne": [
+   227,
+   274
+  ],
+  "einheit": "Grad (woher der Wind kommt)",
+  "bezugsjahr": 2007,
+  "geltung": "Thüringen, Mittel aus acht Stationen",
+  "quelle": "dwd-2026-stundenwind-thueringen",
+  "fundstelle": "eigene Auswertung der Stundenwerte (werkzeuge/kalibrierung/dwd_sturmwind.py)",
+  "status": "belegt",
+  "anmerkung": "Stunden ab 75 % des höchsten Stundenmittels, gewichtet mit v². Spanne = kleinster und größter Stationswert; Standardfehler des Mittels 5 Grad. Erst 220–240, nach der Kaltfront 260–290 Grad. Schmücke 227 (Kammlage)."
+ },
+ {
+  "id": "rs-sturm-friederike-windrichtung-th",
+  "groesse": "Mittlere Windrichtung in den stärksten Stunden des Sturms Friederike (18.1.2018)",
+  "wert": 257,
+  "spanne": [
+   231,
+   266
+  ],
+  "einheit": "Grad (woher der Wind kommt)",
+  "bezugsjahr": 2018,
+  "geltung": "Thüringen, Mittel aus neun Stationen",
+  "quelle": "dwd-2026-stundenwind-thueringen",
+  "fundstelle": "eigene Auswertung der Stundenwerte (werkzeuge/kalibrierung/dwd_sturmwind.py)",
+  "status": "belegt",
+  "anmerkung": "Stunden ab 75 % des höchsten Stundenmittels, gewichtet mit v². Spanne = kleinster und größter Stationswert; Standardfehler des Mittels 4 Grad. Schmücke 231 (Kammlage)."
+ },
+ {
+  "id": "rs-sturm-starkwind-richtung-th",
+  "groesse": "Mittlere Windrichtung in den stärksten 0,1 % der Stunden 1991–2020",
+  "wert": 247,
+  "spanne": [
+   217,
+   267
+  ],
+  "einheit": "Grad (woher der Wind kommt)",
+  "bezugsjahr": "1991-2020",
+  "geltung": "Thüringen, Mittel aus acht Stationen",
+  "quelle": "dwd-2026-stundenwind-thueringen",
+  "fundstelle": "eigene Auswertung der Stundenwerte (werkzeuge/kalibrierung/dwd_sturmwind.py)",
+  "status": "belegt",
+  "anmerkung": "Gewichtet mit v². Spanne = kleinster und größter Stationswert; Standardfehler des Mittels 7 Grad. Leinefelde uneinheitlich (Bündelung 0,51)."
  }
 ]

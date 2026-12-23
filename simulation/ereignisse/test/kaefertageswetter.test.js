@@ -32,8 +32,9 @@ test('Generationen der Lage: Rinde = Luft, Mittel über vier Temperaturabstände
 test('Eichung: Klumpung wie im bisherigen Satz, Vermehrung je Generation höchstens wie im Labor', () => {
   assert.equal(KT.kappa, KALIBRIERUNG.kaefer.kappa);
   assert.ok(KT.rg <= wert('buchdrucker-netto-reproduktion-25c'));
-  // an den Eichjahren etwas schlechter als der Weg über die Sommertemperatur (Prüfbericht 13.1); ändert sich das, dort neu urteilen
-  assert.ok(KT.fehler > KALIBRIERUNG.kaefer.fehler && KT.fehler < 1.1 * KALIBRIERUNG.kaefer.fehler, `${KT.fehler}`);
+  // an den Eichjahren schlechter als der Weg über die Sommertemperatur: bis Stand 7 um 4 %, seit den Fichtenanteilen der
+  // Höhenstufen nach der BWI um 29 % (Prüfbericht 14.4); ändert sich das, dort neu urteilen
+  assert.ok(KT.fehler > KALIBRIERUNG.kaefer.fehler && KT.fehler < 1.35 * KALIBRIERUNG.kaefer.fehler, `${KT.fehler}`);
 });
 
 test('kalibrierung-tageswetter.json ist reproduzierbar', mit, () => {

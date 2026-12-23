@@ -99,13 +99,13 @@
    "wert": 0.5,
    "einheit": "relativer Faktor",
    "bereich": "sturm",
-   "begruendung": "Die Gefährdung nimmt ab 20 m Oberhöhe deutlich zu und ist ab 30 m gleichbleibend hoch (rn-sturm-oberhoehe-zunahme, rn-sturm-oberhoehe-plateau). Zahlen für die Stärke fehlen; die logistischen Koeffizienten von Albrecht (2009) werden aus Lizenzgründen nicht genutzt. Annahme: unter 20 m Baumhöhe halbe Gefährdung, linear bis 30 m auf volle Gefährdung."
+   "begruendung": "Die Gefährdung nimmt ab 20 m Oberhöhe deutlich zu und ist ab 30 m gleichbleibend hoch (rn-sturm-oberhoehe-zunahme, rn-sturm-oberhoehe-plateau). Annahme: unter 20 m Baumhöhe halbe Gefährdung, linear bis 30 m auf volle Gefährdung. Stand 8, geprüft an der Bundeswaldinventur 2012–2022 (Fichte, sechs Länder, 617 Schadecken): Die Schadenschance folgt dieser Funktion mit dem Exponenten 1,10 (0,69–1,50), 1 wäre genaue Übereinstimmung (rs-bwi-sturm-fichte-hoehenfunktion-exponent). Sie passt etwas besser als ein gleichmäßiger Anstieg von 1,44 je 10 m (rs-bwi-sturm-fichte-hoehe-or); Schadquoten 4,3 % unter 15 m, 7,3 bis 20 m, 7,8 bis 25 m, 9,8 bis 30 m, 11,3 ab 30 m. Unverändert. Die logistischen Koeffizienten von Albrecht (2009) werden aus Lizenzgründen nicht genutzt."
   },
   "sturm-hoehenfaktor-landesmittel": {
    "wert": 0.75,
    "einheit": "relativer Faktor",
    "bereich": "sturm",
-   "begruendung": "Die Thüringer Raten je ha gelten für den mittleren Bestand. Dessen Höhenfaktor ist unbekannt; angenommen wird die Mitte zwischen 0,5 und 1. Der Baumfaktor wird durch diesen Wert geteilt."
+   "begruendung": "Die Thüringer Raten je ha gelten für den mittleren Bestand; der Baumfaktor wird durch dessen Höhenfaktor geteilt. Gesetzt ist die Mitte zwischen 0,5 und 1. Stand 8, geprüft an den Thüringer Traktecken 2012: volumengewichtet 0,78 für die Fichtengruppe, 0,70 für Kiefer/Lärche und 0,80 für Buche/übriges Laubholz (Höhen teils geschätzt). Unverändert, weil der Unterschied kleiner ist als der vernachlässigte Rindenabzug."
   },
   "sturm-faktor-vernaesst": {
    "wert": 1.5,
@@ -114,10 +114,10 @@
    "begruendung": "Nach Kyrill waren wechselfeuchte Standorte stärker geschädigt (arenhoevel-2017-fichte-thueringen, S. 84); vernässte Standorte gelten in den Sturmmodellen als gefährdeter. Eine frei nutzbare Zahl fehlt."
   },
   "sturm-faktor-auflichtung": {
-   "wert": 1.5,
+   "wert": 1.35,
    "einheit": "Faktor",
    "bereich": "sturm",
-   "begruendung": "Frisch aufgelichtete Bestände und Bestandesränder sind gefährdeter (Eingriffsgrenze 90 fm/ha nach der Kyrill-Analyse, eingriffsstaerke-max-th; Jahre seit Eingriff als Einflussgröße bei albrecht-2009-sturmschaden-versuchsflaechen). Zahl ohne Beleg."
+   "begruendung": "Frisch aufgelichtete Bestände und Bestandesränder. Bis Stand 7 galt 1,5 ohne Beleg. Bundeswaldinventur, Fichte ab 20 m Höhe, sechs Länder: Nach Entnahme von bis zu 40 % der Probebäume 2002–2012 waren 2012–2022 1,35-mal so viele Traktecken vom Sturm geschädigt wie ohne Entnahme (rs-bwi-sturm-fichte-auflichtung); mit Höhe, Grundfläche, Laubholz und Land im Modell beträgt das Chancenverhältnis für jede Entnahme gegen keine 1,37 (1,09–1,72) (rs-bwi-sturm-fichte-entnahme-or). Schwächen: Das Jahr des Eingriffs ist unbekannt, nach mehr als 40 % Entnahme ist kein Zuschlag gesichert, und an der Grenze des Moduls (ab 20 % gegen darunter) beträgt das Chancenverhältnis nur 1,14 (0,92–1,41) (rs-bwi-sturm-fichte-entnahme-ab-20-or). Thüringen allein: 1,37 (0,64–2,90). Vertretbar sind also Werte zwischen 1 und 1,7. Für Ränder gilt derselbe Faktor als Annahme weiter; die Inventur sagt dazu nichts, belegt ist nur die Richtung für Westränder."
   },
   "sturm-auflichtung-grenzen": {
    "wert": {
@@ -126,13 +126,13 @@
    },
    "einheit": "a, Anteil",
    "bereich": "sturm",
-   "begruendung": "Ein Bestand gilt als frisch aufgelichtet, wenn in den letzten 5 Jahren mindestens 20 % der Grundfläche entnommen wurden (20 % entspricht der Standardstärke der Hochdurchforstung im Kern). Ohne Beleg."
+   "begruendung": "Ein Bestand gilt als frisch aufgelichtet, wenn in den letzten 5 Jahren mindestens 20 % der Grundfläche entnommen wurden (20 % entspricht der Standardstärke der Hochdurchforstung im Kern). Ohne Beleg; die Bundeswaldinventur bestätigt die Grenze von 20 % nicht (Begründung bei sturm-faktor-auflichtung)."
   },
   "sturm-faktor-laubholzbeimischung": {
-   "wert": 0.75,
+   "wert": 1,
    "einheit": "Faktor",
    "bereich": "sturm",
-   "begruendung": "10–20 % Laubholz stabilisieren einen Nadelholzbestand deutlich (rn-sturm-laubholzbeimischung-stabil); wie stark, ist nicht beziffert. Annahme: Nadelbäume in Beständen ab 10 % Laubholz-Grundfläche ein Viertel weniger gefährdet."
+   "begruendung": "Kein Effekt. Bis Stand 7 galt 0,75 (Nadelbäume in Beständen ab 10 % Laubholz ein Viertel weniger gefährdet), gestützt nur auf die Aussage, 10–20 % Laubholz stabilisierten deutlich (rn-sturm-laubholzbeimischung-stabil, ohne Zahl). In der Bundeswaldinventur 2012–2022 ist in Fichtenbeständen (ab 50 % Fichte) kein Schutz nachweisbar: Chancenverhältnis 1,07 (0,87–1,30) für sechs Länder (rs-bwi-sturm-fichte-laubanteil-or); 0,75 liegt außerhalb dieses Bereichs. In Thüringen allein 1,99 (1,14–3,46) bei 70 Schadecken, also eher mehr Schaden; darauf wird kein Zuschlag gestützt. Der Wert 1 heißt nicht, dass Mischung in jedem Bestand wirkungslos ist: geprüft sind nur überwiegende Fichtenbestände, Beobachtungsdaten. Für Prüfungen der Spanne lässt sich der Wert hier ändern."
   },
   "sturm-grossereignis-faelle": {
    "wert": {
@@ -233,10 +233,20 @@
    "begruendung": "Die Klassen des Trockenstressrisikos nach Standortswasserbilanz sind belegt (et-trockenstress-swb-schwelle-*), ihre Wirkung auf das Absterben nicht. Annahme: halbe Rate bei geringem, doppelte bei hohem Risiko. Ohne Angabe der Wasserbilanz gilt ‚mittel‘."
   },
   "duerre-faktor-exposition-buche": {
-   "wert": 1.5,
+   "wert": 1,
    "einheit": "Faktor",
    "bereich": "duerre",
-   "begruendung": "Südhänge, Kuppen, Bestandesränder und aufgelichtete Buchenbestände sind besonders gefährdet (nwfva-2019-waldschutzinfo-buche, S. 1, 5). Zahl ohne Beleg. Stand 5 (wissen/klima-schaeden/relief-und-stoerungen.md, Vorschlag für die Module): Obergrenze für Hangposition und Einstrahlung zusammen, damit großräumig die Witterung bestimmend bleibt; jedes der beiden Merkmale trägt die Quadratwurzel (×1,22). Bis Stand 4 löste jedes Merkmal allein ×1,5 aus."
+   "begruendung": "Kein Effekt. Bis Stand 7 galt 1,5 als Obergrenze für Hangposition und Einstrahlung zusammen (je Merkmal ×1,22), gestützt auf die Aussage, Südhänge, Kuppen, Ränder und aufgelichtete Buchenbestände seien besonders gefährdet (nwfva-2019-waldschutzinfo-buche, S. 1, 5; ohne Zahl). In der Bundeswaldinventur 2012–2022 ist das für abgestorbene Buchen nicht nachweisbar: Südhang gegen eben 0,86 (0,60–1,25), West 1,00 (0,69–1,43), Kamm 0,88 (0,50–1,56) (rs-bwi-buche-tot-sued-or); nach Entnahmen 2002–2012 starben sogar weniger Buchen, 0,71 (0,56–0,89) (rs-bwi-buche-tot-entnahme-or). Für Ränder gibt es keine Zahl. Grenze: Entnommene absterbende Buchen fehlen in den Daten. Die Hangneigung ist an die Stelle getreten (duerre-neigung-buche). Der Rechenweg bleibt erhalten, damit sich die Spanne prüfen lässt."
+  },
+  "duerre-neigung-buche": {
+   "wert": {
+    "je_10_grad": "rs-bwi-buche-tot-neigung-or",
+    "bezug_grad": "rs-bwi-buche-neigung-bezug-th",
+    "hoechstens_grad": "rs-bwi-buche-neigung-p99-th"
+   },
+   "einheit": "Kennungen",
+   "bereich": "duerre",
+   "begruendung": "Dürre-Absterben der Buche × 1,31^((Neigung − Bezug) ÷ 10°). Beleg: Abgestorbene Buchen 2012–2022, sechs Länder, 1,31 (1,14–1,50) je 10 Grad Neigung, 655 tote Probebäume. Der Befund hält ohne Sachsen-Anhalt (1,34; 1,15–1,55), bei Bäumen ab 25 cm (1,27; 1,09–1,48) und auf Ecken, an denen zwischen den Aufnahmen gar nicht entnommen wurde (1,27; 1,09–1,49); er entsteht also nicht nur dadurch, dass am Steilhang weniger Totholz geräumt wird. Schwächen: In Thüringen allein 1,14 (0,82–1,58), nicht gesichert; bis 25 Grad Neigung 1,17 (0,91–1,51), der Anstieg kommt vor allem von Steilhängen; ob er dürrebedingt ist, lässt sich nicht trennen, weil die Inventur 2012 abgestorbene Bäume nicht gesondert führt. Das Chancenverhältnis wird bei rund 3 % Absterben als Faktor gelesen. Der Bezug 14,4 Grad ist so gewählt, dass der Faktor im Mittel der Thüringer Buchen 1 ergibt; die Eichung der Dürre bleibt damit gültig. Oberhalb von 37 Grad (99 % der Thüringer Buchen) steigt der Faktor nicht weiter. Ohne Angabe der Neigung (kontext.hangneigung) gilt 1."
   },
   "duerre-swb-artzuordnung": {
    "wert": {
@@ -351,13 +361,13 @@
   },
   "kaefer-fichtenanteil-hoehenstufe": {
    "wert": {
-    "planar_kollin": 0.2,
+    "planar_kollin": 0.02,
     "submontan": 0.4,
-    "montan": 0.4
+    "montan": 0.58
    },
    "einheit": "Anteil am befallsfähigen Fichtenvorrat",
    "bereich": "kaefer",
-   "begruendung": "Die Wissensbasis enthält keinen Fichtenvorrat je Höhenstufe für Thüringen. Belegt ist nur die Richtung: Die Fichte steht überwiegend in den Mittelgebirgslagen (Thüringer Wald, Schiefergebirge, Vogtland); nach dem Geschäftsbericht 2023 (PDF-S. 3) war das Tief- und Hügelland bis 2023 weitgehend fichtenfrei, die Schwerpunkt-Forstämter 2024 liegen fast alle in Mittelgebirgslagen (Geschäftsbericht 2024, PDF-S. 17). Gewählt: 20 % planar-kollin, je 40 % submontan und montan. Empfindlichkeit im Prüfbericht Stand 2."
+   "begruendung": "Verteilung der Thüringer Fichten-Probebäume ab 25 cm BHD auf die natürlichen Höhenstufen der Bundeswaldinventur 2012: planar und kollin 2, submontan 40, montan und hochmontan 58 % (rs-bwi-fichte-ab-25cm-hoehenstufen-th; 6.377 Bäume, 95-%-Bereiche nach Trakten 1–3, 34–44 und 53–64 %). Mit der Befallsbereitschaft des Moduls (15–25 cm) und nach Volumen gewichtet ergeben sich 2/41/56 %, also dasselbe. Abgrenzung geprüft: Die Höhenstufen des Kerns sind an derselben Inventurgröße geeicht (elevation_level 1–2, 3, 4–5); sie passen also zusammen. Aufrufer, die eine Stufe aus Metern ableiten, treffen sie nur ungefähr. Bis Stand 7 galt 0,2/0,4/0,4 ohne Beleg. Rest: Stand 2012, vor der Kalamität; seither ist vor allem Fichte tieferer Lagen ausgefallen."
   },
   "kaefer-sturmholz-brut-sofortanteil": {
    "wert": 0.25,
@@ -554,7 +564,7 @@
    },
    "einheit": "Quantil des HTI; Jahre",
    "bereich": "duerre",
-   "begruendung": "In Extremjahren weiten sich die Buchenschäden auf Schatthänge und tiefgründige Böden aus (thierfelder-2020-extremjahre-laubwald, S. 10, nach relief-und-stoerungen.md); die Wissensbasis schlägt vor, die Lagedifferenz im obersten HTI-Zehntel zu halbieren (Spielannahme). Das Zehntel wird an den beobachteten Sommern 1991–2020 bestimmt, dem Bezug des HTI."
+   "begruendung": "In Extremjahren weiten sich die Buchenschäden auf Schatthänge und tiefgründige Böden aus (thierfelder-2020-extremjahre-laubwald, S. 10, nach relief-und-stoerungen.md); die Wissensbasis schlägt vor, die Lagedifferenz im obersten HTI-Zehntel zu halbieren (Spielannahme). Das Zehntel wird an den beobachteten Sommern 1991–2020 bestimmt, dem Bezug des HTI. Stand 8: Ohne Wirkung, solange duerre-faktor-exposition-buche 1 ist; der Neigungsfaktor (duerre-neigung-buche) wird nicht halbiert, weil er aus einem Zeitraum mit den Extremjahren stammt."
   },
   "nassschnee-typen": {
    "wert": {
