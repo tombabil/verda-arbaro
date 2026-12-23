@@ -1312,3 +1312,13 @@ Verjüngung in Lücken und Betriebsmodul: Erledigt sind die Höhe auf Freifläch
 - Amtliche Karte der Waldbrand-Gefährdungsregionen in Thüringen; Nadelholzanteil in Ostthüringen und im übrigen Land.
 - Tageswetter-Erzeugung: Extremsommer fallen zu mild aus (2022: 55 statt 72 Brände).
 - Die Käfergenerationen aus dem Tageswetter bleiben ein Versuch: An zurückgehaltenen Jahren eher besser, an der Eichreihe etwas schlechter als der Weg über die Sommertemperatur, der Vorteil ist nicht robust.
+
+## Nach der Berichtigung von Verbiss und Verjüngung (24.12.2026), offen
+
+- Zaunversuche gegen Leittriebverbiss: Mit den Verbissprozenten der Bundeswaldinventur wirkt Wild im Modell schwächer als in Zaunversuchen (Edellaub über 1,3 m nach fünf Jahren 0,68- statt 0,26-mal so viele wie im Zaun). Gesucht: Verbiss an Pflanzen unter 20 cm, Wilddichte an den Versuchsorten, Zaunpaare aus Thüringen.
+- Eiche nach Höhe: Über 50 cm ist die Eiche stärker verbissen als darunter (Thüringen 55,5 gegen 17,9 %, dort nur 146 Pflanzen; in allen fünf Nachbarländern dieselbe Richtung). Das Modell kennt nur einen Wert. Zu prüfen: Referenz je Höhenklasse für alle Arten.
+- Tanne und Lärche in Öffnungen: Faktoren gesetzt; die Inventur hat zu wenige Pflanzen.
+- Leere Lücken: 15 bis 49 % der Thüringer Punkte nach Öffnung tragen keine Pflanze ab 20 cm. Gesucht: Streuung zwischen Lücken nach Größe und Alter.
+- Brombeere: Wirkung auf Buche übertragen, nicht gemessen; Deckung nach Standort und Licht fehlt.
+- Erledigt: Kreisradius der Klasse 20–50 cm, Aufschlag in Öffnungen, Birkenabstand aus Umrissen.
+- Betriebsmodul: Beschreibung des Verbisses in Öffnungen und der Samenbäume in README und Annahmen nachführen.
