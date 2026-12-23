@@ -503,79 +503,51 @@ Kennzahlen mit Status „offen“ (Stand 19.12.2026): 17 in `alltag.json` (Verme
 
 ## Aus dem ersten Simulationskern (19.12.2026)
 
-- Schelhaas u. a. 2018: Koeffizienten gegen Tab. 3 bestätigt, Einheiten der Klimagrößen ungeklärt (Tab. 5 nennt Kelvin, eine Nachrechnung spricht für Zehntel-Kelvin; Referenzwerte der Umweltgrößen fehlen). Bis zur Klärung nicht im Kern verwendet; die Anmerkung zu den Einheiten in `wissen/zahlen/einzelbaummodell.json` ist entsprechend unsicher.
-- Bessere Standortgröße für den Zuwachs (der Standortgradient des Kerns ist zu flach): mehrere Höhenmessbäume je Probepunkt oder Standortsdaten.
-- Lichtkoeffizienten für Fichte, Tanne, Douglasie, Lärche und die übrigen Laubhölzer; Mortalitätsmodell für unterdrückte Bäume im ungenutzten Bestand; Daten zu Verjüngung und Einwuchs im Buchen-Dauerwald.
-- Bedeutung der Abgangskennziffern 6, 8, 10 und 1111 der Bundeswaldinventur.
+- Schelhaas u. a. 2018: Einheiten der Klimagrößen weiter ungeklärt. Klären lässt es sich an den Referenzkurven der Zusatzdatei 3; sie ist frei, muss aber von Hand geladen werden. Der Kern braucht das Modell nicht.
+- Bessere Standortgröße für den Zuwachs: mehrere Höhenmessbäume je Probepunkt oder Standortsdaten.
+- Lichtkoeffizienten: Fichte, Douglasie und Lärche sind belegt und im Kern. Offen bleiben Tanne, Edellaubholz und Weichlaubholz.
+- Erledigt: Abgangskennziffern 6, 8, 10 und 1111 der Bundeswaldinventur bezeichnen keine Abgänge (Steckbrief `thuenen-2026-bwi-rohdaten-api`).
 
 ## Aus dem Betriebsjahr und der Auswertung zu Sterblichkeit und Licht (19.12.2026)
 
-- Einheiten von Pflanzung und Verjüngungsschicht abgleichen (Zaun und Verbiss wirken sonst kaum).
-- Borkenkäfer je Höhenstufe und im zeitlichen Verlauf: jährliche Befallsmengen Thüringens aus den Geschäftsberichten von ThüringenForst auswerten.
-- Sollwert für den Einwuchs im Buchen-Plenterwald: belegbar ist eine Spanne von etwa 4 bis 17 je ha und Jahr; Herkunft des Werts 60 klären.
+- Erledigt: jährliche Befallsmengen Thüringens. Der Fichtenvorrat je Höhenstufe liegt als Näherung vor (`rs-bwi-fichte-ab-25cm-hoehenstufen-th`: kollin 2, submontan 40, montan und höher 58 %); offen ist der Befall je Höhenstufe und Jahr.
+- Sollwert für den Einwuchs im Buchen-Plenterwald: belegbar etwa 4 bis 17 je ha und Jahr; Herkunft des Werts 60 klären.
 - Widerspruch beim Sterben dünner Buchen (Holzwarth 1999–2007 gegen Exploratorien 2009–2016).
-- Lichtdurchlass unter älteren Fichten- und Douglasienbeständen, unter Tanne und Edellaubholz; Anhang S1 zu Hülsmann 2018; Zusatzmaterial zu Holzwarth 2013.
-- Thüringer Sortimentspreise, Pflanz- und Lohnkosten; Harvesterkosten mit aktuellem Preisstand.
+- Lichtdurchlass unter Tanne und Edellaubholz; Anhang S1 zu Hülsmann 2018; Zusatzmaterial zu Holzwarth 2013.
 
 ## Aus der Reparaturrunde 1 (20.12.2026)
 
-- Datensatz, der Verbiss, Pflanzenzahl und Überleben je Baumart zusammen enthält (Zusatzsterben durch Verbiss); Thüringer Verbiss- und Schälgutachten nach 2013 mit Werten.
+- Datensatz, der Verbiss, Pflanzenzahl und Überleben je Baumart zusammen enthält; Thüringer Verbiss- und Schälgutachten nach 2013 mit Werten.
 - Abstand zwischen Leittriebverbiss der Bundeswaldinventur 2022 und der Thüringer Inventur 2013: echter Rückgang oder geänderter Aufnahmeschlüssel?
-- Höhenwachstum der Tanne im Schatten (im Kern derzeit wie Buche angesetzt).
-- Räumliche Klumpung des Borkenkäferbefalls zwischen Beständen; Nachwachsen des Fichtenvorrats nach der Kalamität.
-- ~~Widersprüche zur amtlichen Holzeinschlagsstatistik in älteren Kennzahlen (Kyrill 2007, Sturmholz 2018, Bezugszeitraum 2025) bereinigen; Lizenzangabe des Thüringer Landesamts für Statistik (CC BY 3.0 DE laut dortiger Urheberrechtsseite) in den Steckbriefen nachziehen~~ – am 20.12.2026 erledigt, siehe `widersprueche-aufgeloest.md`, Abschnitt 15. Offen bleiben: Spanne der Kennzahl `sturm-2007-kyrill-schadholz-th` an die amtliche Größenordnung anpassen (berührt das Ereignismodul); Methodenunterschied Meldewesen von ThüringenForst gegen Einschlagsstatistik; Bezugszeitraum der 51.000 Fm Sturmholz 2025 im Waldzustandsbericht.
-- Aktuelle deutsche Kostentafel für Harvester und Forwarder; motormanuelle Kosten nach Stückmasse; Thüringer Sortimentspreise.
-
+- Erledigt: Höhenwachstum der Tanne im Schatten (`kk-hoehe-licht-tanne-*`).
+- Nachwachsen des Fichtenvorrats nach der Kalamität; Klumpung des Befalls zwischen bewirtschafteten Beständen.
+- Methodenunterschied Meldewesen gegen Einschlagsstatistik; Bezugszeitraum der 51.000 Fm Sturmholz 2025.
 
 ## Aus der Recherche Standort aus dem Relief (20.12.2026)
 
-Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.json`.
-
-- **Thüringer Kartieranleitung.** Legende der Felder W_STUFE und MESOKLIMA der offenen Standortskarte, dazu die Schwellen für sonnseitig (s), schattseitig (a) und hängig (h) im ostdeutschen Verfahren. Frei zugänglich war nur die Steilhangschwelle von 25° (Sachsen-Anhalt). Nicht frei zugänglich:
-  - Kopp & Schwanecke, „Standörtlich-naturräumliche Grundlagen ökologiegerechter Forstwirtschaft“, 1994 (Buch)
-  - Arbeitskreis Standortskartierung, „Forstliche Standortsaufnahme“, 6. Aufl. 2003 und 7. Aufl. 2016 (Buch)
-  - die Standortserkundungsanweisung (SEA 95) selbst
-- **Wuchsleistung nach Relief für Buche, Eiche, Tanne, Kiefer und Douglasie.** Gesucht sind große Stichproben mit Hangposition und Exposition. Frei lesbar war nur die Fichte (Österreich, Bayern), Edellaubholz (Wallonien, Klassenmittel) und ein Buchen-Einzelfall (Tuttlingen). Nur als Zusammenfassung gesehen, Volltext nicht frei:
-  - ~~Seynave u. a. 2005 (Fichte Frankreich, Wölbung und Gründigkeit)~~ – am Original gelesen
-  - ~~Pinto u. a. 2008 (Tanne Vogesen, Ostexposition)~~ – am Original gelesen
-  - ~~Bergès u. a. 2005 (Traubeneiche, topographische Lage)~~ – am Original gelesen
-  - ~~Diaconu u. a. 2016 (Buche Tuttlingen)~~ – am Original gelesen
-  - ~~Brandl u. a. 2018~~ – am Original gelesen
-- **Effektgrößen der Wasserhaushaltsziffer in den NW-FVA-Standort-Leistungs-Modellen.** Sie stehen in einem nicht frei veröffentlichten Anhang zu Schmidt 2020.
-- **Thüringer Eichung.** Erledigt für Geländeform, Neigung und Exposition an den BWI-Traktecken (siehe `waldbau/standort-aus-dem-relief.md`). Offen bleibt die Trennung von Relief und Boden (Gründigkeit je Ecke fehlt) und der Abgleich der Geländeansprache mit einem Lageindex aus dem Höhenmodell (Koordinaten der Ecken nicht frei).
-- **Feuchteindex auf Kalk.** Ob TWI oder SAGA-Feuchteindex auf klüftigem Muschelkalk etwas über die Wasserversorgung aussagen, ist ungeprüft. Ein Test mit dem Thüringer DGM1 (auf 5, 10 und 25 m vergröbert) gegen die Feuchtestufe der Standortskarte wäre ein erster Schritt.
-- **Frostmulden aus dem Geländemodell.** Eine Regel für Kaltluftseen aus Neigung, Krümmung und Höhenperzentil liegt jetzt vor (Lundquist u. a. 2008); die Übertragung auf Mittelgebirge ist ungeprüft. Nicht frei zugänglich:
-  - ~~Lundquist u. a. 2008 (Kaltluftseen)~~ – am Original gelesen
-  - Böhner & Antonić 2009 (Geländeklimatologie in SAGA)
-  - ~~Brang 1998 (Frost und Verjüngung)~~ – am Original gelesen (enthält keine Frostdaten; Frost bleibt offen)
-- **Verjüngung nach Exposition unter Schirm.** Mitteleuropäische Messungen von Keimung und Überleben getrennt nach Nord- und Südhang fehlen. Nicht frei zugänglich: Diaci 2014; Tuttlinger Verjüngungsarbeiten (u. a. Dittmar 2006 und andere Arbeiten zum Versuch Tuttlingen).
-- **Laubverwehung.** Keine Messungen gefunden, wie Laub von Kuppen in Mulden verlagert wird und wie das die Buchenkeimung ändert. Sayer 2006 ist gelesen, enthält dazu aber keine Messungen.
-- **Weitere Originalarbeiten, nicht frei zugänglich.** Nur indirekt über Rückblicke oder Quelltext erschlossen:
-  - Beven & Kirkby 1979
-  - Böhner u. a. 2002 und Böhner & Selige 2006 (SAGA-Feuchteindex)
-  - Kopecký, Macek & Wild 2021 (TWI-Algorithmen in Wäldern)
-  - Kopecký & Čížková 2010
-  - Sørensen & Seibert 2007
-  - Beers u. a. 1966
-  - Guisan u. a. 1999
-  - De Reu u. a. 2013
-- **Northness und Eastness.** Primärquelle für die Definition (cos und sin der Exposition) suchen.
+- **Thüringer Kartieranleitung:** Legende von W_STUFE und MESOKLIMA, Schwellen für sonnseitig, schattseitig und hängig. Steht vermutlich in Kopp & Schwanecke 1994, „Forstliche Standortsaufnahme“ (2003, 2016) und SEA 95, alle nur gedruckt.
+- **Wuchsleistung nach Relief:** große Stichproben für Buche, Eiche, Kiefer und Douglasie. Seynave, Pinto, Bergès, Diaconu und Brandl sind ausgewertet.
+- **Wasserhaushaltsziffer der NW-FVA-Modelle:** unveröffentlichter Anhang zu Schmidt 2020.
+- **Thüringer Eichung:** Trennung von Relief und Boden; Koordinaten der Inventurecken sind nicht frei.
+- **Feuchteindex auf Kalk:** Test mit dem Thüringer Geländemodell gegen die Standortskarte steht aus.
+- **Frostmulden:** Übertragung der Regel von Lundquist u. a. auf Mittelgebirge ungeprüft.
+- **Verjüngung nach Exposition unter Schirm** und **Laubverwehung:** keine Messungen gefunden.
+- **Nicht frei zugänglich:** Böhner u. a. 2002, Böhner & Selige 2006, Böhner & Antonić 2009, Kopecký, Macek & Wild 2021, Beers u. a. 1966, Diaci 2014, Dittmar 2006. Beven & Kirkby, Kopecký & Čížková, Sørensen & Seibert, Guisan und De Reu sind ausgewertet.
+- **Northness und Eastness:** Primärquelle der Definition.
 
 ## Aus der Recherche Relief und Störungen (20.12.2026)
 
-- **Sturm in Thüringen nach Relief.** Auswertung der Schäden durch Kyrill 2007 und Friederike 2018 nach Exposition, Horizontschutz und Kuppenlage fehlt. Nicht frei zugänglich: Clasen u. a. 2008 (Kyrill-Analysebericht).
-- **Hauptwindrichtung der Schadstürme in Thüringen.** Für Kyrill, Friederike und Vivian/Wiebke nicht belegt; ohne sie lässt sich der Horizontschutz in Windrichtung nicht ausrichten.
-- **Wertespannen des Topex im Lothar-Modell.** Quantile fehlen; ohne sie lässt sich der Koeffizient nicht begründet begrenzen. Nicht frei zugänglich: Schmidt u. a. 2010 (Canadian Journal of Forest Research 40).
-- **Widerspruch Topex.** Stark im Inventurmodell (Schmidt 2009), schwach auf den Versuchsflächen (Albrecht 2009).
-- **Widerspruch Flachgründigkeit und Sturm.** In der Literatur als labil geführt, in den Daten von Albrecht 2009 für Fichte nicht ausgewählt. Für Rendzinen auf Muschelkalk offen.
-- **Buchdrucker und Gelände.** Effektgrößen für Einstrahlung, Süd- und Südwestränder und Hangposition fehlen. Nicht frei zugänglich: Kautz u. a. 2013, Overbeck & Schmidt 2012, Stadelmann u. a. 2013 und 2014, Mezei u. a. 2014.
-- **Ausbreitungsdistanz des Buchdruckers.** 95 % der neuen Herde innerhalb 253 m nur aus zweiter Hand; Kautz u. a. 2011 im Original prüfen.
-- **Buchen-Mortalität 2018–2020 nach Relief.** Effektgrößen für Exposition und Hangposition fehlen; keine Auswertung für Hainich oder Thüringen gefunden. Nicht frei zugänglich: Obladen u. a. 2021.
-- **Widersprüche bei Dürre.** Gründigkeit (Brun 2020 regional schützend, Frei 2022 nicht signifikant, Thierfelder 2020 Absterben auch auf Löss); Bestandesrand (NW-FVA 2019 und Thierfelder 2020 betroffen, Frei 2022 nicht signifikant); Hangneigung (Brun 2020 großräumig abnehmend, am Walensee zwischen 30 und 50° steigend).
-- **Schneebruch und Exposition.** Nord- und Ostlagen gegen Luv- oder Leehang; keine Effektgröße. Nicht frei zugänglich: Dobbertin 2002.
-- **Spätfrost.** Neigungsschwelle für Kaltluftlagen in Grad und Häufigkeit je Lage fehlen.
-- **Ernte am Hang.** Erosionsraten auf Rückegassen in der Falllinie und Thüringer Vorgaben zu Hangneigung und Ernteverfahren nicht gefunden.
-- **Lizenz von Schmidt u. a. 2009 klären,** bevor der Topex-Koeffizient in der Simulation verwendet wird.
+- **Teilweise geklärt:** Sturm- und Käferschäden 2012–2022 nach Relief sind für Thüringen und fünf Nachbarländer aus der Bundeswaldinventur gerechnet (`rs-bwi-*`). Offen bleiben Kyrill und Friederike als Einzelereignisse; Clasen u. a. 2008 ist nicht frei.
+- **Hauptwindrichtung der Schadstürme in Thüringen:** nicht belegt. Quelle wären stündliche Windrichtungen des Deutschen Wetterdienstes an Thüringer Stationen (18.1.2007, 18.1.2018).
+- **Teilweise geklärt, Topex:** Verteilung für West- und Mittelthüringen gerechnet (Median 4,2 Grad). Quantile des Lothar-Modells nennt auch Schmidt u. a. 2010 nicht. Der Widerspruch zwischen Schmidt 2009 und Albrecht 2009 bleibt; die Inventur 2012–2022 zeigt keinen Zuschlag am Westhang.
+- **Flachgründigkeit und Sturm** auf Muschelkalk-Rendzinen: offen.
+- **Buchdrucker:** Effektgrößen für Exposition und Hang liegen vor; in Thüringen allein ist nur der Südhang nachweisbar. Offen: Wirkung besonnter Ränder (Kautz u. a. 2013).
+- **Erledigt:** Ausbreitungsdistanz (65,7 % innerhalb 100 m, 96,4 % innerhalb 500 m; die 253 m stehen nicht in der Primärarbeit).
+- **Buche:** Sterben steigt mit der Neigung, nicht nachweisbar mit Südexposition oder Kammlage. Offen: Hainich, Jahre 2018–2020 für sich, vor dem Absterben entnommene Buchen.
+- **Widersprüche bei Dürre** zu Gründigkeit und Bestandesrand bestehen fort.
+- **Schneebruch und Exposition:** keine Effektgröße; Dobbertin 2002 nicht frei.
+- **Spätfrost:** Häufigkeit je Lage. **Ernte am Hang:** Erosionsraten auf Gassen in der Falllinie, Thüringer Vorgaben.
+- **Lizenz von Schmidt u. a. 2009:** nicht geklärt; das Geländemodul nutzt eine eigene Steigung.
 
 ## Aus der Recherche Rewilding in Thüringen (20.12.2026)
 
@@ -631,11 +603,11 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 
 ## Aus dem Ereignismodul Stand 4, Buchdrucker (20.12.2026)
 
-- Wirkungskurve der Sanierung (Entnahme befallener Bäume): keine belastbare Quelle; Hinweise nur aus Kurzfassungen (Wirkung erst ab 80–95 % Entnahme in Modellstudien).
-- Ausbreitungskern und Nestgrößen in bewirtschafteten Wäldern, möglichst Thüringen; der verwendete Kern stammt aus einem Nationalpark ohne Bekämpfung.
-- Erneuerung der Disposition (ρ): nicht gemessen, stärkster Hebel auf die Zukunft der Fichte im Modell.
+- Wirkungskurve der Sanierung: aus Messungen weiter keine. Stützpunkte aus Modellstudien liegen vor (`fc-c-sanitation-*`, `fc-c-salvage-*`): 80 % Räumung mindern um 17–34 %, 95 % um 47–67 %.
+- Ausbreitungskern und Nestgrößen in bewirtschafteten Wäldern, möglichst Thüringen.
+- Erneuerung der Disposition (ρ): nicht gemessen.
 - Thüringer Reihe Sturmholz und Käferholz vor 2006; Bundesreihe 1990–2005.
-- Nicht frei zugänglich: Potterf u. a. 2019, Hlásny u. a. 2021, Marini u. a. 2017, Dobor u. a. 2020, Fahse & Heurich 2011, Stadelmann u. a. 2013/2014 (Fachartikel).
+- Erledigt: Potterf 2019, Hlásny 2021, Marini 2017, Dobor 2020, Fahse & Heurich 2011 und Stadelmann 2013/2014 sind ausgewertet.
 
 ## Aus der Recherche Betrieb und Menschen (20.12.2026)
 
@@ -676,14 +648,14 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 
 ## Aus der Recherche Boden, Wasserhaushalt, Kohlenstoff (20.12.2026)
 
-- Grenzwerte der Thüringer Nährkraftstufen und die Tabelle des nutzbaren Wasserspeichers je Lokalbodenform: nicht veröffentlicht bzw. nur gedruckt (Standortserkundungsanweisung, Forstliche Standortsaufnahme 2016).
+- Grenzwerte der Thüringer Nährkraftstufen und nutzbarer Wasserspeicher je Lokalbodenform: nur gedruckt.
 - Ergebnisse der dritten Bodenzustandserhebung für Thüringen abwarten.
-- Schwellen des Bodenwassers für den Zuwachs von Buche und Fichte; Funktion Basensättigung zu Zuwachs; Interzeption der Douglasie.
-- Aktueller Thüringer Fördersatz und Kriterien der Bodenschutzkalkung; Depositions- und Bodenwasserreihen der Thüringer Stationen als Zahlen.
-- Kohlenstoffvorräte je Waldtyp und Alter für Thüringen; Auenböden und Pelosole; Erholung verdichteter Böden auf Muschelkalk.
-- Frei, aber nicht abrufbar gewesen: Meißner u. a. 2012, Schulze u. a. 2022, Soimakallio u. a. 2022. Bezahlschranke: Knohl u. a. 2003, Herbst u. a. 2015, Luyssaert u. a. 2008, Gundersen u. a. 2021.
-- Widersprüche: Wasserspeicher an der Messstation Hainich (67 mm) gegen gemessenen Entzug (85–179 mm); Kohlenstoffsenke alter Wälder; Substitutionsfaktoren für Holzprodukte.
-- Aufräumen: Interzeption und Sickerung mit dem Bereich Wasser und Landschaft abgleichen; in `co2-klimaschutzprojekte.md` und `energieholz-hackschnitzel.md` auf die neuen Belege verweisen.
+- Teilweise geklärt: Schwellen des Bodenwassers für die Buche (`bo-buche-bodenpsi-*`) und Interzeption der Douglasie (37–39 %, Niederlande). Offen: Bodenwasserschwelle für den Zuwachs der Fichte; Funktion Basensättigung zu Zuwachs.
+- Aktueller Thüringer Fördersatz der Bodenschutzkalkung; Depositions- und Bodenwasserreihen der Thüringer Stationen als Zahlen.
+- Kohlenstoffvorräte je Waldtyp und Alter für Thüringen (aus den Inventurdaten rechenbar, nicht gerechnet); Auenböden und Pelosole; Erholung verdichteter Böden auf Muschelkalk.
+- Erledigt: Meißner 2012, Schulze 2022, Soimakallio, Knohl 2003, Herbst 2015, Luyssaert 2008 und Gundersen 2021 sind ausgewertet.
+- Widersprüche: Wasserspeicher an der Messstation Hainich (67 mm) gegen Entzug (85–179 mm); Kohlenstoffsenke alter Wälder; Substitutionsfaktoren.
+- Aufräumen: Interzeption und Sickerung mit dem Bereich Wasser und Landschaft abgleichen; Verweise in `co2-klimaschutzprojekte.md` und `energieholz-hackschnitzel.md`.
 
 ## Aus den Praxisstimmen (20.12.2026)
 
@@ -731,10 +703,9 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 
 ## Aus der Gegenprüfung der Modellwerte (20.12.2026)
 
-- Die Module rechnen noch mit den alten Werten und müssen nachgeführt und neu kalibriert werden: Ereignismodul (Fichtenfläche 168.774 statt 186.707 ha, Fichtenvorrat 64,8 statt 71,7 Mio. m³, Schadholz, Käferholz, Sturmholz und Trockenschaden je Hektar, Brandgewichtung; die eigene Kennzahlenkopie des Moduls ist deshalb bewusst noch auf dem alten Stand, der zugehörige Test schlägt fehl); Kern (Lichtkoeffizient Buche und Tanne 0,146 statt 0,121, damit ist die Verjüngungskalibrierung zu prüfen); Wirtschaftsmodul (Lohnkosten 46,35 €/MAS für den Harvester und 39,22 €/MAS für den Tragschlepper, Kostenstand der motormanuellen Verfahren 2004 statt 2025, Stammholzausbeute neu einstellen); Geländemodul (Unterhang-Zuschlag höchstens 1,09).
-- Die Befallsziele 2021–2024 des Buchdruckers meinen Buchdrucker und Kupferstecher zusammen und liegen als reines Buchdrucker-Ziel etwa 5–10 % zu hoch.
-- Von Hand klären: Wiederaufforstungsfrist im ThürWaldG (Lesefassung 2019: 3 Jahre, Kennzahl: 6 Jahre).
-- 110 Werte konnten nicht gegengeprüft werden, weil das Original für die Prüfung nicht zugänglich war (gesperrte Seiten, nur gedruckt); sie sind in der Anmerkung gekennzeichnet und behalten ihren Status. Vorrang bei der Nachprüfung: Plenterwald-, Sterbe- und Lichtwerte (Holzwarth, Schütz, Sonohat), Thüringer Wald- und Jagdrecht, Bodenmarkt. 169 Werte aus eigenen Auswertungen von Rohdaten sind nicht unabhängig prüfbar. Ungeprüft: `em-kaefer-wellen-abstand-mitteleuropa`, `em-kaefer-wellen-dauer-mitteleuropa`.
+- Erledigt: Nachführung der Module; Wiederaufforstungsfrist (sechs Jahre, § 23 Abs. 1 ThürWaldG).
+- Das Befallsziel des Buchdruckers enthält ab 2020 den Kupferstecher (Abzug etwa 5–10 %).
+- 110 Werte ohne zugängliches Original bleiben gekennzeichnet; diese Liste wurde am 23.12.2026 nicht erneut abgearbeitet. Ungeprüft: `em-kaefer-wellen-abstand-mitteleuropa`, `em-kaefer-wellen-dauer-mitteleuropa`.
 
 ## Aus dem Faktencheck der Praxisbehauptungen (20.12.2026)
 
@@ -749,10 +720,10 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 
 ## Nach der Nachführung der Module (20.12.2026)
 
-- Verschlechtert und offen: Einbruch des Einwuchses im Buchenplenterwald Keula ohne Nutzung (0,66 statt Soll unter 0,25); kein Gradient der Buchenverjüngung oberhalb von 24 m²/ha Grundfläche, weil dort die Lichtuntergrenze greift; Reinertrag des Prüfbetriebs 39 €/ha (unter der Spanne 50–130 der Wissensbasis); Vorhersage des Käferjahrs 2023 (Faktor 0,36); eine Prüfung der Nestform hängt am Startwert.
-- Neue Spielannahmen im Wirtschaftsmodul, die einen Beleg brauchen: Kostenstand der motormanuellen Verfahren (Hochrechnung von 2004 auf 2023 mit +0,81 % im Jahr, eher eine Untergrenze; gesucht: belegter Kostenindex oder heutige Unternehmersätze); Lohnsatz des Tragschleppers als eigene Kennzahl.
-- Kennzahlen an den neuen Kalibrierstand anpassen: `kk-licht-untergrenze-laubholz`, `kk-verjuengung-hoehenzuwachsfaktor-ueber-3m`, `kk-ansamung-*`, `wm-th-stammholzausbeute-*`; Anmerkungen von `ve-hf-maschinenkosten-harvester` und `-forwarder`; Fundstelle von `em-fichtenvorrat-th-2022`; die Kennungen `em-buchdrucker-befall-2021…2024-th` meinen Buchdrucker und Kupferstecher zusammen; Bezugsgröße der Verdünnung in der Kopplungsbeschreibung des Wildmoduls.
-- Gesucht: getrennte Befallszahlen für Buchdrucker und Kupferstecher in Thüringen ab 2020.
+- Überholt: Einwuchs Keula und fehlender Gradient oberhalb von 24 m²/ha gehören zum alten Lichtmodell; maßgeblich ist der Abschnitt zur Überarbeitung von Verjüngung und Licht. Der Käferteil ist durch die Neueichung vom 24.12.2026 ersetzt.
+- Belegter Kostenindex oder heutige Unternehmersätze für motormanuelle Verfahren (Wirtschaft).
+- Kennzahlen am Kalibrierstand: nicht einzeln nachgeprüft.
+- Getrennte Befallszahlen für Buchdrucker und Kupferstecher in Thüringen ab 2020 (2018 und 2019 liegen vor).
 
 ## Nach der Prüfung des Thüringer Jagd- und Stiftungsrechts (20.12.2026)
 
@@ -770,8 +741,8 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 
 ## Nach der Recherche zu Licht und Buchenverjüngung (20.12.2026)
 
-- Für das Kernmodell: Sensormessungen unter dichtem Buchenschirm liegen im Mittel bei 1,5–2,9 % Licht und sinken mit der Grundfläche weiter; die harte Lichtuntergrenze von 3,1 % ist damit nicht belegt. Vorschlag: Licht = 100·exp(−b·G) ohne Untergrenze, b für Buche 0,09–0,12 je m²/ha, gemeinsam mit der Ansamung neu kalibrieren; Keula ohne Nutzung, Weberstedter Holz und Langula als zurückgehaltene Prüfziele. Die Umstellung steht aus; die abgeleiteten b-Werte sind Schätzungen.
-- Noch gesucht: ein aus Messungen angepasster Koeffizient für Buche und Tanne; Licht je Grundflächenklasse auf den Flächen der Biodiversitäts-Exploratorien; Sterberate der Verjüngung zwischen 1 und 5 % Licht; Zeitreihe der Stämme 7–12 cm nach Nutzungsaufgabe; Licht unter Tannenschirm.
+- Überholt: Die harte Lichtuntergrenze ist durch eine weiche ersetzt (Kern Stand 6).
+- Noch gesucht: ein aus Messungen angepasster Koeffizient für Buche über 24 m²/ha und für Tanne; Sterberate der Verjüngung zwischen 1 und 5 % Licht; Zeitreihe der Stämme 7–12 cm nach Nutzungsaufgabe; Licht unter reinem Tannenschirm.
 
 ## Nach der zweiten Runde des Faktenchecks (20.12.2026)
 
@@ -781,7 +752,7 @@ Bezug: `waldbau/standort-aus-dem-relief.md`, Kennzahlen `zahlen/standort-relief.
 ## Nach der Umstellung des Wirtschaftsmoduls und dem Lichtversuch im Kern (20.12.2026)
 
 - Wirtschaft: Index der vollmechanisierten Ernte 2011–2023; Mehrkosten je 100 m am Hang mit Neigungsklassen; Kostenindex 2023–2025 für den Gebirgsharvester.
-- Kern: Die Lichtfunktion ohne Untergrenze trifft die Verjüngungsziele nur mit einem Kronendach, das heller ist als gemessen, und verfehlt dann zwei bisher bestandene Prüfungen; verworfen. Nächste Kandidaten: Lichtverteilung im Bestand statt Mittelwert; andere Antwort der Verjüngung unter 5 % Licht; ein an Messungen mit Grundfläche angepasster Koeffizient.
+- Kern: Die Lichtfunktion ohne Untergrenze ist verworfen und durch die weiche Untergrenze ersetzt. Offen bleiben die Lichtverteilung im Bestand statt des Mittelwerts und die Antwort der Verjüngung unter 5 % Licht.
 
 ## Nach der dritten Runde der Praxisstimmen (21.12.2026)
 
@@ -842,13 +813,9 @@ Sechs neue Einträge unter `wasser-landschaft/`, 57 Quellensteckbriefe, 162 Kenn
 
 ## Nach den Recherchen zu Großereignissen und Klimaprojektionen (21.12.2026)
 
-Sechs Ereigniseinträge (Schneebruch 1980 und 1981, Nonne 1994–1996, Sturm und Borkenkäfer ab 1946, Immissionsschäden um 1989, Sturmserie Februar 2022, Niklas 2015 mit weiteren Winterstürmen), 42 Quellen, 72 Kennzahlen. Zwei Einträge zu Klimaprojektionen (Naturräume und Kreise; Datenquellen und Lizenzen), 28 Quellen, 719 Kennzahlen.
-
-- **Berichtigt:** „Schneebruch 1980/81“ sind zwei getrennte Ereignisse (April 1980 Ostthüringen, Dezember 1981 Thüringer Wald und Schiefergebirge); Wiederkehr schwerer Nassschnee-Ereignisse 2 in 80 Jahren.
-- **Streitstände:** Schadholz 1981 (4 bis 5,4 Mio. fm, Maßeinheit ungeklärt); Nachkriegskalamität (2 oder 5 Mio. fm); Schadholz Februar 2022 (675.000 fm nach Betriebsmeldung, 502.400 m³ amtlich); Sommerniederschlag und heiße Tage in den Projektionen (die Kreissteckbriefe des Landes liegen weit über den EURO-CORDEX- und CMIP6-Auswertungen).
-- **Offen:** Schadflächen 1980 und 1981 nach Bezirken; Käferfolgeschäden 1982–1985; Kosten der Nonnenbekämpfung; Thüringer Zahlen zu Emma 2008, zum Orkan 1972 und zur Dürre 1976. Regionalisierte CMIP6-Werte gibt es bisher nur für SSP3-7.0 und nur je Naturraum; Wasserbilanz nach CMIP6 und Thüringer Projektionen für Buchdrucker-Generationen, Waldbrandtage, Schneedecke und Sturm fehlen.
-- **Noch zu tun:** Die sechs Kreiskennzahlen `geo-proj-*` zu Sommerniederschlag und heißen Tagen 2071–2100 auf „umstritten“ setzen; das berührt einen Parameter und geschieht mit der Anpassung der Module. Kreiswerte der Landessteckbriefe sind wegen der Nutzungsbedingungen der Quelle nur als Spannen wiedergegeben.
-- **Für die Module (Code unverändert):** drei Klimapfade je Naturraum-Gruppe und Jahrzehnt; Ereignistypen Nassschnee-Großbruch, Nonne an Fichte, mittelstarker Wintersturm.
+- Erledigt: Kreiskennzahlen `geo-proj-*` auf „umstritten“; Klimapfade und neue Ereignistypen in den Modulen.
+- Streitstände: Schadholz 1981 (4 bis 5,4 Mio. fm); Nachkriegskalamität (2 oder 5 Mio. fm); Februar 2022 (675.000 fm gegen 502.400 m³); Sommerniederschlag und heiße Tage in den Projektionen.
+- Offen, am 23.12.2026 nicht bearbeitet: Schadflächen 1980 und 1981 nach Bezirken; Käferfolgeschäden 1982–1985; Kosten der Nonnenbekämpfung; Thüringer Zahlen zu Emma 2008, zum Orkan 1972 und zur Dürre 1976; Wasserbilanz nach CMIP6; Thüringer Projektionen für Buchdrucker-Generationen, Waldbrandtage, Schneedecke und Sturm.
 
 ## Nach der Recherche zu Gewässern und Feuchtgebieten (21.12.2026)
 
@@ -935,13 +902,10 @@ Sieben Einträge (Gesamtübersicht je Flächenart; Amphibien und Reptilien; Libe
 
 ## Nach der Recherche zum Tageswetter (21.12.2026)
 
-Drei Einträge (Tageswetter in Thüringen; Arbeitswetter, Befahrbarkeit und Pflanzwetter; Wetter, Mond, Wild und Jagd), 642 Kennzahlen, zwei Werkzeuge (Auswertung der Tageswerte von sieben Thüringer Wetterstationen; Probelauf eines einfachen Wettergenerators).
-
-- **Berichtigt:** Temperaturschwellen für Spätfrostschäden an Laubbäumen sind jetzt belegt; Pflanzfenster belegt; der Waldbrandgefahrenindex wird ganzjährig gerechnet, die Thüringer Karte erscheint März bis Oktober; Bodenfeuchte unter 50 % bedeutet beginnenden, unter 30 % Trockenstress.
-- **Grenzen des Generators:** Frosttage im Becken um etwa 5 zu hoch, Schneedeckentage um 10–40 %; die Schwankung der Monatssummen erreicht nur 72–81 %, Trockenperioden sind 1–2 Tage zu kurz. Die Kopplung an die Klimapfade (Minimum im Winterhalbjahr nur um 60–75 % der Änderung verschieben) ist eine Annahme.
-- **Noch nachzutragen:** die 60-cm-Abbruchgrenze im Ländervergleich zur Feinerschließung; die Thüringer Bodenfeuchteschwellen neben denen des Dürremonitors im Eintrag zum Wasserrückhalt; Ergänzungen in den Einträgen zu Arbeitssicherheit, Pirsch und Wildunfällen.
-- **Widerspruch:** die maßgebliche Fassung der Unfallverhütungsvorschrift Forsten (Stand 1997 gegenüber 2000).
-- **Nicht belegt:** eine forstliche Windschwelle für die Arbeitsruhe (die Vorschriften nennen keine Zahl); Frosthärte der Nadelbäume nach Austrieb; Rehaktivität gegen Wetter; Wirkung des Mondes beim Schwarzwild (umstritten).
+- Erledigt: Nachträge zur 60-cm-Grenze, zu den Bodenfeuchteschwellen und in den Einträgen zu Arbeitssicherheit, Pirsch und Wildunfällen.
+- Grenzen des Generators: Frosttage im Becken etwa 5 zu hoch, Schneedeckentage um 10–40 %; Schwankung der Monatssummen nur 72–81 %; Trockenperioden 1–2 Tage zu kurz; Extremsommer zu mild. Die Kopplung an die Klimapfade ist eine Annahme.
+- Widerspruch: maßgebliche Fassung der Unfallverhütungsvorschrift Forsten (1997 gegen 2000).
+- Nicht belegt: Windschwelle für die Arbeitsruhe; Frosthärte der Nadelbäume nach Austrieb; Rehaktivität gegen Wetter; Wirkung des Mondes beim Schwarzwild (umstritten).
 
 ## Nach der Lückenprüfung zum Jagdablauf (21.12.2026)
 
@@ -970,28 +934,20 @@ Drei Einträge (Tageswetter in Thüringen; Arbeitswetter, Befahrbarkeit und Pfla
 
 ## Nach dem Umbau der Module Kern, Betrieb, Gelände und Ereignisse (22.12.2026)
 
-- **Erledigt:** Kreiskennzahlen `geo-proj-*` zu Sommerniederschlag und heißen Tagen 2071–2100 der sechs Kreise auf „umstritten“ gesetzt (12 Werte); der Parameter zum Sommerniederschlag 2071–2100 ist nur noch oberer Prüfwert. Mastregel, Anwuchsausfall, Rückegassen, Nieder- und Mittelwald, Arbeitskalender, Flächenarten neben Wald, Klimapfade.
-- **Noch zu verzahnen:** Klimapfad, Mast, Spätfrost- und Mäuseausfall der Verjüngung, neue Schadursache Nonne, Saat, Rückegassen und Ausschlagwald als Planaktionen im Betriebsmodul; Äsungsindex aus dem Offenlandanteil; Kosten der Offenlandpflege; Eingang für Wiederbewaldung aus dem Geländemodul.
-- **Offen, weil nicht beziffert:** Zuwachsausgleich der Randbäume an Rückegassen und Erholungszeiten; Anwuchsquoten für Saat anderer Arten als Buche; Hähersaat; Mast beim Nadelholz; Ausschlagstärke alter Stöcke (gesetzt, nicht belegt); wie oft eine Tageswetterlage zu einem Landesereignis führt; Spätfrost-Schadanteile je Bestand; Umrechnung von Brandtagen in Brände; Eisanhang getrennt vom Schnee; Wirkungskurve der Sanierung.
-- **Lichtmodell:** geprüft und nicht umgebaut; für das frei nutzbare Verfahren fehlt die Blattflächen-Umrechnung je Art.
-- **Wissensbasis:** Der Offenland-Überblick nennt 37 Flächenarten, seine Tabellen führen 38.
+- Erledigt: Verzahnung der Module; Umrechnung von Brandtagen in Brände; Zahl der Offenlandarten.
+- Offen, weil nicht beziffert: Zuwachsausgleich der Randbäume in Thüringen (Ausland: 58 % bei Fichte) und Erholungszeiten; Anwuchsquoten für Saat anderer Arten als Buche; Hähersaat; Mast bei Tanne, Lärche und Douglasie sowie Samenmengen; Ausschlag alter Stöcke (Alterskurve je Baumart); wie oft eine Tageswetterlage zu einem Landesereignis führt; Spätfrost-Schadanteile je Bestand; Eisanhang getrennt vom Schnee; gemessene Wirkungskurve der Sanierung.
+- Lichtmodell: Blattflächen-Datensatz Forrester 2017 (CC BY 4.0) von Hand laden.
 
 ## Nach dem Nachtrag zu offenen Lücken (22.12.2026)
 
-- **Erledigt:** Faktencheck der fünften Video-Runde (38 Behauptungen: 9 stimmen, 15 unter Bedingungen, 1 umstritten, 13 nicht prüfbar, dazu 3 Dubletten); Bilanz über alle Runden 676 Behauptungen. Plantagenregel § 2 ThürWaldG, 60-cm-Abbruchgrenze, Mahdtermine zum Wachtelkönig, Larvenzeit der Gelbbauchunke, Seitenangaben, Herkunft der 40 cm Gleistiefe, Werte Elsasser/Dög (13 €/ha ist der Körperschaftswald-Wert; Privatwald 4,64 €/ha), Entbuschungskosten nach Dichte.
-- **Offen:** Große Moosjungfer (Landesseite nicht abrufbar); Richtlinie zur Pflanzgutförderung zum 1.8.2023; Privatwaldanteil Thüringen 43 % (Mitteilung 2015) gegen 45 % (BWI 2022); Urteil zu FC-Z15 (Anhebung auf „stimmt unter Bedingungen“ wäre vertretbar).
-- **Stockverkauf:** Im Privatwald ab 200 ha 2020–2024 26–45 % des Einschlags auf dem Stock; Erlös 2024 40,7 €/m³ gegen 68,3 €/m³ für selbst aufgearbeitetes Holz. Aufteilung nach Hiebsart und Sortiment sowie Thüringer Stockpreise sind nicht veröffentlicht. Die Modulannahme von 47,9 €/m³ liegt über dem Privatwaldmittel und ist anzupassen.
-- **Kosten:** Thüringer Zaunpauschalen gelten ausdrücklich auch für Rotwild; Vorschlag rund 19 €/lfm (Spanne 14–25) als Schätzung. Seilkran 32–33 €/Fm, Kleinseilbahn 33,60–52,40 €/Fm, Pferd 39,5 €/Efm (nicht repräsentativ); für Harvester mit Traktionswinde keine Kostenstudie; Thüringer Vergabe 2025 liegt unter dem Wert aus Baden-Württemberg.
-- **Wuchsdaten Bergahorn und Weißtanne:** Höhe und BHD nach Alter und Kronenradius belegt; frei lizenzierte Kronenansatzfunktion fehlt, Kronenanteil bleibt Spielannahme. Die Annahme „Laubbäume wie Buche“ beim Kronenansatz passt für den Bergahorn vermutlich nicht.
-- **Sonstige Erträge im Kleinprivatwald:** nur bayerischer Ersatzwert (ohne Förderung etwa 5 €/ha); Thüringer Wert fehlt.
+- Am 23.12.2026 nicht bearbeitet, weiter offen: Große Moosjungfer; Richtlinie zur Pflanzgutförderung zum 1.8.2023; Privatwaldanteil 43 gegen 45 %; Urteil zu FC-Z15; Stockverkauf nach Hiebsart und Thüringer Stockpreise; Kostenstudie für Harvester mit Traktionswinde.
+- Wuchsdaten Bergahorn und Weißtanne: frei lizenzierte Kronenansatzfunktion fehlt; der Kronenanteil bleibt Spielannahme.
+- Sonstige Erträge im Kleinprivatwald: Thüringer Wert fehlt (Bayern etwa 5 €/ha).
 
 ## Nach der Verzahnung der Module (22.12.2026)
 
-- **Erledigt:** Die unter „noch zu verzahnen“ genannten Punkte; Stockpreis am Privatwald ausgerichtet (0,6 × Erlös bei eigener Aufarbeitung); rotwildsicherer Zaun mit 19 €/lfm als Schätzung.
-- **Reinertrag des Prüfbetriebs:** Mit dem berichtigten Stockpreis 15,7 €/ha bei 45,1 % Stockverkauf gegen 15,3 €/ha ohne; der Stockverkauf erklärt den Abstand zu den Referenzwerten also nicht. Als Ursache bleiben die fehlenden sonstigen Erträge des Prüfbetriebs; der Abstand ist weiter offen.
-- **Offen:** Spätfrost wirkt auf die Verjüngung nur mit vorgegebenen Schadanteilen (nicht beziffert); Saat hat keine Zeile im Arbeitskalender; Seilkran und Pferd nur als Auskunft, nicht als Rechensatz; Äsungsindex aus dem Offenlandanteil ist Spielannahme.
-- **Gelände:** Der Streitpunkt zur Wasserführung für die Gelbbauchunke ist mit der berichtigten Kennzahl aufgelöst; Prüfung und Erläuterung im Modul angepasst.
-
+- Reinertrag des Prüfbetriebs: Abstand zu den Referenzwerten, siehe spätere Abschnitte zum Wirtschaftsmodul (nicht bearbeitet).
+- Offen: Spätfrost-Schadanteile je Bestand; Zeile für Saat im Arbeitskalender; Seilkran und Pferd als Rechensatz; Äsungsindex aus dem Offenlandanteil.
 
 ## Nach der Recherche zu Jagdarten (22.12.2026)
 
@@ -1032,9 +988,9 @@ Drei Einträge (Tageswetter in Thüringen; Arbeitswetter, Befahrbarkeit und Pfla
 
 ## Nach der Überarbeitung von Verjüngung und Licht im Kern (23.12.2026)
 
-- Offen: Ansamungsraten der Pionierarten (Birke, Weide, Eberesche, Aspe) auf Freiflächen; belegt sind nur Pflanzenzahlen nach Jahren. Der Kern bildet Freiflächen deshalb zu dünn und zu langsam ab.
+- Offen: Ansamungsraten der Pionierarten auf Freiflächen. Pflanzenzahlen nach Öffnung aus der Bundeswaldinventur liegen vor (`vlf-bwi-th-*`).
 - Offen: eine Messreihe Licht gegen Grundfläche über 24 m²/ha unter reiner Buche; die weiche Lichtuntergrenze ist eine Spielannahme.
-- Bekannte Abweichung: Einwuchs im Plenterwald bei 20–25 m²/ha Grundfläche liegt über den aus der Gleichgewichtsrechnung geschätzten Sollwerten.
+- Bekannte Abweichung: Einwuchs im Plenterwald bei 20–25 m²/ha liegt über den geschätzten Sollwerten.
 
 ## Nach der Anpassung der Streckenrechnung im Wildmodul (23.12.2026)
 
@@ -1237,3 +1193,9 @@ Verjüngung in Lücken und Betriebsmodul: Erledigt sind die Höhe auf Freifläch
 - Unbemerkte Verluste: Nur etwa die Hälfte der gestorbenen markierten Rehe und Rothirsche lag auf der Strecke; das Wildmodul setzt solche Verluste auf null. Entscheidung und neue Eichung stehen aus.
 - Rotwild und Schwarzwild: gemessener Nettozuwachs in Deutschland (Bauling u. a. 2013, Stubbe u. a. 1989, Keuling u. a. 2013 beschaffen).
 - Zaunversuche gegen Leittriebverbiss: weiter ungelöst. Gesucht: Verbiss und Verschwinden von Pflanzen unter 20 cm, Zaunpaare aus Thüringen (Schulze u. a. 2014 von Hand laden).
+
+## Nach der Auswertung von Schäden nach Relief (24.12.2026), offen
+
+- Hauptwindrichtung der Stürme Kyrill und Friederike in Thüringen (Stundenwerte des Wetterdienstes von Hand ablegen).
+- Modulannahmen, die die Inventur nicht stützt und die neu einzustellen sind: Schutzwirkung der Laubholzbeimischung gegen Sturm, Aufschlag nach Auflichtung, Exposition bei der Dürre an Buche (stattdessen Neigung prüfen), Fichtenanteil je Höhenstufe für den Käfer.
+- Zusatzdateien zu Schelhaas u. a. 2018 von Hand laden.

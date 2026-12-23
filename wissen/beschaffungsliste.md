@@ -19,12 +19,12 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 790**, davon 262 mit Vorrang; 327 mit DOI, 83 mit ISBN, 102 mit freier Fassung.
+**Werke gesamt: 791**, davon 262 mit Vorrang; 327 mit DOI, 83 mit ISBN, 102 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
 | Waldbau, Dauerwald und Plenterwald | 46 | 10 |
-| Wachstum, Ertrag, Standort und Relief | 30 | 3 |
+| Wachstum, Ertrag, Standort und Relief | 31 | 3 |
 | Boden, Wasser und Kohlenstoff | 35 | 11 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 43 | 14 |
 | Wild, Jagd, Verbiss und Schäle | 227 | 97 |
@@ -36,7 +36,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 424 |
+| verifiziert | 425 |
 | teilweise bestätigt | 265 |
 | unbestätigt | 101 |
 
@@ -44,7 +44,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 |---|---:|
 | Bezahlschranke | 235 |
 | nur gedruckt | 153 |
-| frei, von Hand abrufbar | 230 |
+| frei, von Hand abrufbar | 231 |
 | nicht veröffentlicht | 46 |
 | Zugang ungeklärt | 126 |
 
@@ -54,7 +54,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | bericht | 75 |
 | buch | 87 |
 | buchkapitel | 20 |
-| datensatz | 18 |
+| datensatz | 19 |
 | dissertation | 19 |
 | sonstiges | 46 |
 | zeitschriftenartikel | 409 |
@@ -3548,6 +3548,11 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Hindernis: frei, von Hand abrufbar (Open Access unter CC BY-NC-ND 4.0 (Crossref), ScienceDirect liefert automatisierten Abrufen HTTP 403, Repositoriumskopie hinter Zugangsprüfung; von Hand im Browser laden. Wegen NC/ND nur beschreibend nutzbar.). Wofür: Kronenradius und Standraum nach BHD für Wald- und Stadtbäume; Vergleich der Waldfunktionen mit den eigenen Tallo-Anpassungen; prüfen, ob Bergahorn enthalten ist.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.ufug.2015.04.006; OpenAlex https://openalex.org/W2044904134.
   Suche: `"Crown size and growing space requirement of common tree species" Pretzsch 2015` · Kennung: `pretzsch-2015-kronengroesse-stadt-wald`
+- **Schelhaas, M.-J.; u. a. (2018):** Species-specific, pan-European diameter increment models based on data of 2.3 million trees – Additional file 3: Sensitivity of predicted diameter increment per species. Forest Ecosystems.
+  Hindernis: frei, von Hand abrufbar (Zusatzdatei (ZIP, 364 kB) auf der Artikelseite frei verlinkt; die robots.txt des Dateiservers schließt automatische Abrufe aus). Wofür: Referenzkurven, um die Einheiten der Klimagrößen im Durchmesserzuwachsmodell zu prüfen.
+  Nachweis: verifiziert – https://link.springer.com/article/10.1186/s40663-018-0133-3.
+  Anmerkung: Artikel selbst liegt als Steckbrief vor (schelhaas-2018-durchmesserzuwachs-europa). Zusatzdatei 4 (Daten und angepasste Werte) ebenfalls nützlich.
+  Suche: `Artikelseite https://doi.org/10.1186/s40663-018-0133-3, Abschnitt Additional files, Datei 3 und 4` · Kennung: `schelhaas-2018-zusatzdatei-3`
 - **Thüringer Landesamt für Bodenmanagement und Geoinformation (TLBG) (o. J.):** Digitales Geländemodell 1 m (DGM1) – Produktbeschreibung im Geoportal Thüringen (Kachelgröße, Genauigkeit, Befliegungsjahre).
   freie Fassung <https://www.geoportal-th.de>
   Hindernis: frei, von Hand abrufbar (Geoportal und TLBG-Seiten mit Captcha). Wofür: Technische Kenndaten des Thüringer Höhenmodells.

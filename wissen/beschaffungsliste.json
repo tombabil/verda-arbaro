@@ -18678,5 +18678,26 @@
     "nachweis_quelle": "https://doi.org/10.15287/afr.2014.273",
     "zeitschrift": "Annals of Forest Research",
     "doi": "10.15287/afr.2014.273"
+  },
+  {
+    "id": "schelhaas-2018-zusatzdatei-3",
+    "abschnitt": "wachstum-standort",
+    "vorrang": false,
+    "autoren": [
+      "Schelhaas, M.-J.",
+      "u. a."
+    ],
+    "jahr": 2018,
+    "titel": "Species-specific, pan-European diameter increment models based on data of 2.3 million trees – Additional file 3: Sensitivity of predicted diameter increment per species",
+    "typ": "datensatz",
+    "zeitschrift": "Forest Ecosystems",
+    "sprache": "en",
+    "hindernis": "frei-von-hand",
+    "hindernis_detail": "Zusatzdatei (ZIP, 364 kB) auf der Artikelseite frei verlinkt; die robots.txt des Dateiservers schließt automatische Abrufe aus",
+    "wofuer": "Referenzkurven, um die Einheiten der Klimagrößen im Durchmesserzuwachsmodell zu prüfen.",
+    "suchhilfe": "Artikelseite https://doi.org/10.1186/s40663-018-0133-3, Abschnitt Additional files, Datei 3 und 4",
+    "nachweis": "verifiziert",
+    "nachweis_quelle": "https://link.springer.com/article/10.1186/s40663-018-0133-3",
+    "anmerkung": "Artikel selbst liegt als Steckbrief vor (schelhaas-2018-durchmesserzuwachs-europa). Zusatzdatei 4 (Daten und angepasste Werte) ebenfalls nützlich."
   }
 ]

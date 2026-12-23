@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Relief und Störungen: Sturm-, Käfer- und Buchenschäden 2012–2022 nach Höhe, Hang und Exposition aus der Bundeswaldinventur für Thüringen und fünf Nachbarländer; Vorräte je Baumartengruppe, Rindenanteile und Verteilung des Horizontschutzes gegen Wind; zwei Auswertewerkzeuge. Angabe zur Ausbreitungsdistanz des Buchdruckers berichtigt.
 - Wissensbasis Wild: Zuwachs und Kitzverluste des Rehs aus vier Messgebieten, Anteil der Todesfälle auf der Jagdstrecke für vier Wildarten, Rotwildbestand im Thüringer Wald um 1998 und weitere Vergleichswerte zu Schwarzwild und Luchs (11 Quellen, 21 Kennzahlen).
 - Wild und Betrieb: Standkontrolle bei der Gesellschaftsjagd nicht mehr doppelt gezählt (Jagdleitung 25 statt 35 Stunden).
 - Nachrecherche Betrieb: KWM PLUS als nicht umgesetzt gekennzeichnet, Beanstandung von Betriebsplänen berichtigt, Waldgenossenschaften nach ThürWaldG §§ 44–57, steuerlicher Nutzungssatz bis 50 ha, TV-Forst-Entgelte und PEFC-Stichprobe 2025 belegt (5 Quellen, 4 Kennzahlen).
