@@ -2,9 +2,9 @@
 titel: Dauerwald (Möller, Bärenthoren, heutige Definitionen, ANW-Grundsätze)
 thema: waldbau
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Deutschland und Schweiz; Leitbild von ThüringenForst für Thüringen
-quellen: [engel-2026-dauerwald-mythos, pignatti-2012-baerenthoren, anw-2024-grundsaetze, hessenforst-2021-waldbaufibel, arenhoevel-2017-fichte-thueringen, fva-2023-ueberfuehrung-buche-bu241, allgaier-2017-naturnaher-waldbau-klimawandel, knoke-2010-dauerwald-oekonomie, kehl-revermann-2024-tab-waldumbau, lenk-kenk-2007-sorten-risiken-plenterwald, hunziker-2015-dauerwald-ueben, zingg-2012-ueberall-plentern, moeller-1922-dauerwaldgedanke, moeller-1921-dauerwaldwirtschaft, weber-1924-dauerwaldgedanke-erwiderung, mason-2022-ccf-europa, thueringenforst-2015-dienstordnung-waldbau]
+quellen: [engel-2026-dauerwald-mythos, pignatti-2012-baerenthoren, anw-2024-grundsaetze, hessenforst-2021-waldbaufibel, arenhoevel-2017-fichte-thueringen, fva-2023-ueberfuehrung-buche-bu241, allgaier-2017-naturnaher-waldbau-klimawandel, knoke-2010-dauerwald-oekonomie, kehl-revermann-2024-tab-waldumbau, lenk-kenk-2007-sorten-risiken-plenterwald, hunziker-2015-dauerwald-ueben, zingg-2012-ueberall-plentern, moeller-1922-dauerwaldgedanke, moeller-1921-dauerwaldwirtschaft, weber-1924-dauerwaldgedanke-erwiderung, mason-2022-ccf-europa, thueringenforst-2015-dienstordnung-waldbau, forstbw-2014-richtlinie-waldentwicklungstypen]
 ---
 
 # Dauerwald
@@ -127,7 +127,7 @@ Dauerwald verlangt regelmäßige, eher kleine Eingriffe und gute Kenntnis des ei
 
 ## Bedeutung für die Simulation
 
-- Betriebsform „Dauerwald“ als Spielerentscheidung: keine Kahlschläge, Eingriffe alle 6–12 Jahre (Startwert 5–10), Nutzung etwa in Höhe des Zuwachses (TAB-Modell: 80 %), Vorratskorridor statt Umtriebszeit.
+- Betriebsform „Dauerwald“ als Spielerentscheidung: keine Kahlschläge, Eingriffe alle 5–12 Jahre (Startwert 5 nach [forstbw-2014-richtlinie-waldentwicklungstypen, S. 4]; Schweiz 6–12 [allgaier-2017-naturnaher-waldbau-klimawandel, S. 5]), Nutzung etwa in Höhe des Zuwachses (TAB-Modell: 80 %), Vorratskorridor statt Umtriebszeit.
 - Verjüngung kostet im Dauerwald wenig, setzt aber niedrigen Wildeinfluss voraus; bei hohem Wildbestand sollten Schattbaumarten dominieren und Lichtbaumarten ausfallen.
 - Ökonomie: gleichmäßigere Einnahmen, geringeres Schadrisiko; Vergleich mit Altersklassenwald hängt vom Zinssatz ab (Parameter im Spiel sichtbar machen).
 - Für einen Totholz-/Habitatbaum-Indikator: ANW-Ziel mindestens 10 % des Vorrats.

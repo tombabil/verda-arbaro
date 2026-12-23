@@ -4,7 +4,7 @@ thema: kauf
 status: belegt
 stand: 2026-12-23
 geltung: Deutschland; Grundsteuer-Hebesätze und Gewässerunterhaltung Thüringen
-quellen: [grstg-2026, sgb-vii-2026, estg-2026, forstschausglg-2026, ustg-2026, erbstg-2026, bewg-2026, tls-2026-realsteuervergleich-2025, tlt-2025-drs-8-1269-grundsteuer, thuerwg-2026-gewaesserunterhaltung, estdv-2026, ao-2026, gewstg-2026, kstg-2026, finanzbehoerden-2025-aebewgrst-luf]
+quellen: [grstg-2026, sgb-vii-2026, estg-2026, forstschausglg-2026, ustg-2026, erbstg-2026, bewg-2026, tls-2026-realsteuervergleich-2025, tlt-2025-drs-8-1269-grundsteuer, thuerwg-2026-gewaesserunterhaltung, estdv-2026, ao-2026, gewstg-2026, kstg-2026, finanzbehoerden-2025-aebewgrst-luf, finanzamt-th-2026-kalamitaet]
 ---
 
 # Laufende Lasten und Steuern
@@ -99,7 +99,9 @@ Thüringen wendet das Bundesmodell an. Ein Gesetzentwurf von 2025 sieht nur getr
 | Unland (Fels, Steinriegel) | 0 € [bewg-2026, Anlage 31] | 0 € |
 
 - Grünland kostet damit je ha mehr Grundsteuer als Wald im Thüringer Gebirge (5,72 €).
-- Wildwiesen, Wildäcker, Waldwege und Blößen zählen in der Regel zur Forstfläche [finanzbehoerden-2025-aebewgrst-luf, A 237.3].
+- **Käfer-Kahlfläche:** Sie bleibt Forstfläche. Der Erlass zählt vorübergehend unbestockte Flächen (Blößen) ausdrücklich zur Holzbodenfläche [finanzbehoerden-2025-aebewgrst-luf, A 237.3 Abs. 2]. Bewertet wird nach dem Wuchsgebiet, nicht nach dem Bestand auf der Fläche [finanzbehoerden-2025-aebewgrst-luf, A 237.3 Abs. 3; bewg-2026, § 237 Abs. 3]. Die Grundsteuer sinkt durch den Kahlschlag also nicht (Folgerung aus dem Text).
+- Waldwege und Schneisen bis 5 m Breite sind Holzbodenfläche, breitere Wege und ständige Holzlagerplätze Nichtholzbodenfläche. Beides gehört zur Forstfläche [finanzbehoerden-2025-aebewgrst-luf, A 237.3 Abs. 2].
+- Wildwiesen und Wildäcker gehören dazu, soweit sie nicht landwirtschaftlich genutzt werden oder Geringstland sind [finanzbehoerden-2025-aebewgrst-luf, A 237.3 Abs. 1]. Dauerhafte Lichtungen nennt der Erlass nicht; hier entscheidet der Einzelfall.
 - Wald ohne Nutzung wird nur dann wie Geringstland bewertet, wenn eine im Kataster geführte Beschränkung die Nutzung ausschließt; der Erlass nennt die Nationalpark-Zone I [finanzbehoerden-2025-aebewgrst-luf, A 237.3 Abs. 3]. Freiwilliger Nutzungsverzicht ist dort nicht genannt.
 
 ## Streitpunkte
@@ -123,5 +125,5 @@ Laufende Kosten eines kleinen Waldes sind vor allem Grundsteuer und Berufsgenoss
 - Typische Beitragshöhe der SVLFG für kleine Waldflächen: siehe `../alltag/unfallversicherung-svlfg.md`.
 - Thüringer Grundsteuer A: Hebesatz einzelner Gemeinden (TLS-Datenbank nicht abgefragt); Rundung des Messbetrags; ob der Gesetzentwurf Drs. 8/1269 beschlossen wurde.
 - Beiträge sonstiger Wasser- und Bodenverbände in Thüringen (Wasserverbandsgesetz, Meliorationsverbände) nicht geprüft; Gewässerunterhaltung ist geklärt.
-- Stiftung als Waldeigentümerin: Grundzüge im Eintrag `wissen/betrieb/rechtsformen-stiftungen-eigentum.md`; der selbst bewirtschaftete Forstbetrieb gemeinnütziger Stiftungen ist von Körperschaft- und Gewerbesteuer ausgenommen [kstg-2026, § 5 Abs. 1 Nr. 9 Satz 3; gewstg-2026, § 3 Nr. 6]; offen bleiben Nebentätigkeiten.
-- § 13a EStG und §§ 51, 68 EStDV am 20.12.2026 gelesen (siehe Ergänzung); wer in Thüringen Betriebsgutachten nach § 68 EStDV amtlich anerkennt, ist offen.
+- Stiftung als Waldeigentümerin: Grundzüge im Eintrag `wissen/betrieb/rechtsformen-stiftungen-eigentum.md`; der selbst bewirtschaftete Forstbetrieb gemeinnütziger Stiftungen ist von Körperschaft- und Gewerbesteuer ausgenommen [kstg-2026, § 5 Abs. 1 Nr. 9 Satz 3; gewstg-2026, § 3 Nr. 6]; zu Nebentätigkeiten siehe dort.
+- § 13a EStG und §§ 51, 68 EStDV am 20.12.2026 gelesen (siehe Ergänzung); die Forstsachverständigen der Thüringer Finanzverwaltung sitzen beim Finanzamt Erfurt [finanzamt-th-2026-kalamitaet]. Welche Stelle Betriebsgutachten nach § 68 Abs. 3 EStDV amtlich anerkennt, bleibt offen.

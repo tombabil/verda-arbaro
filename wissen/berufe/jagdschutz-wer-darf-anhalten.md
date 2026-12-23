@@ -4,7 +4,7 @@ thema: berufe
 status: belegt
 stand: 2026-12-23
 geltung: Thüringen (Landesrecht); Deutschland (Bundesrecht)
-quellen: [bjagdg-2026, thjg-2025, stpo-2026-127, stgb-2026, waffg-2026-13, gvbl-th-2024-nr6-verwaltungskosten-jagd, ljv-th-2026-jaegerpruefung, tlt-2022-drs-7-6060-jagdwilderei, landtag-mv-2023-drs-8-1977-jagd-landeswald, thuernphg-1997-hainich, thuerobg-2018-lexaris]
+quellen: [bjagdg-2026, thjg-2025, stpo-2026-127, stgb-2026, waffg-2026-13, gvbl-th-2024-nr6-verwaltungskosten-jagd, ljv-th-2026-jaegerpruefung, tlt-2022-drs-7-6060-jagdwilderei, landtag-mv-2023-drs-8-1977-jagd-landeswald, thuernphg-1997-hainich, thuerobg-2018-lexaris, bgh-1956-2-str-10-56, lsg-rp-2010-l-3-u-112-08]
 ---
 
 # Jagdschutz: Wer darf wen anhalten?
@@ -31,6 +31,8 @@ Die Darstellung ist eine Lesart des Wortlauts und keine Rechtsberatung.
 | Landespolizei | ja, für Schutzvorschriften und Wilderei | – | ja |
 
 Fundstellen: [bjagdg-2026, § 25; thjg-2025, §§ 41, 42]. Die Nein-Einträge folgen daraus, dass das Gesetz diese Personen nicht nennt. Wer mehrere Rollen hat, etwa Jagdvorsteher und Pächter ist, hat die Befugnisse der weiter reichenden Rolle.
+
+**Grenze der Polizeirechte.** Auch wer Polizeirechte hat, hat sie nur im Dienstbezirk und nur für den Jagdschutz [lsg-rp-2010-l-3-u-112-08, Rn. 37–38]. Der Bundesgerichtshof entschied 1956: Ein Jagdaufseher durfte die Personalien von Betrunkenen nicht verlangen, die einen Förster geschlagen hatten. Das war eine Straftat, aber kein Jagdschutz [bgh-1956-2-str-10-56, Abschnitt 2].
 
 Jede Person darf eine andere vorläufig festhalten, die sie bei einer **Straftat** auf frischer Tat trifft, wenn Flucht droht oder die Identität unklar ist [stpo-2026-127, Abs. 1]. Jagdwilderei ist eine Straftat [stgb-2026, § 292 Abs. 1].
 
@@ -100,4 +102,4 @@ Ableitung aus dem Gesetz:
 - Wortlaut der Thüringer Ausbildungs- und Prüfungsordnung von 2016: Stundenumfang und Inhalte der Jagdaufseherprüfung.
 - Verordnung über die Dienstabzeichen und Aussehen des Abzeichens.
 - Zahl der bestätigten Jagdaufseher in Thüringen und ihre übliche Vergütung.
-- Rechtsprechung zum Anhalten durch Jagdpächter wurde nicht ausgewertet.
+- Eine Entscheidung zum Anhalten durch Jagdpächter wurde nicht gefunden (Suche 23.12.2026).

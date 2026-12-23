@@ -39,6 +39,8 @@ Wortlaut des Thüringer Waldbegriffs (Plantagenregel) und der Regeln zu Forstnut
   - § 57: Aufsicht führt die untere Forstbehörde.
 - § 58 Abs. 2 (gelesen 23.12.2026): Im Privatwald ist die Ausführung der Betriebspläne nach § 20 Abs. 2 durch Personal mit angemessener forstlicher Ausbildung sicherzustellen; was angemessen ist, entscheidet die oberste Forstbehörde.
 
+- Abgleich 23.12.2026: §§ 20, 45–53 und 55–58 sind wortgleich mit dem Portalausdruck von 2019 (`thuerwaldg-2019-portalausdruck`); §§ 44, 54, 54a und 54b beruhen auf der Änderung vom Oktober 2019 und sind nur in dieser Lesefassung gelesen.
+
 ## Grenzen
 
 Nicht amtliche Lesefassung, Stand 2023. Der Bußgeldtatbestand Nr. 13 nennt noch ein Waldweideverbot in § 15 Abs. 5 Satz 1, das seit der Änderung von 2013 (`gvbl-th-2013-nr12-thuerwaldg`) dort nicht mehr steht; der Verweis wird hier nur beschrieben, nicht ausgelegt.

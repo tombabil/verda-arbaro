@@ -2,9 +2,9 @@
 titel: Xylobionte Käfer und Urwaldreliktarten
 thema: oekologie
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Deutschland (Liste 2005), Mitteleuropa (Liste 2018, Schwellenwerte); Rote-Liste-Status Thüringen 2021
-quellen: [tlubn-2021-rote-listen-thueringen, mueller-2005-urwaldreliktarten, eckelt-2018-urwaldreliktkaefer, seibold-2016-mikroklima-totholzkaefer, kraus-krumm-2013-integrative-ansaetze, buetler-2020-taschenfuehrer-baummikrohabitate, schall-2018-bewirtschaftung-biodiversitaet-buche, hmluv-2025-naturschutzleitlinie-staatswald]
+quellen: [tlubn-2021-rote-listen-thueringen, mueller-2005-urwaldreliktarten, eckelt-2018-urwaldreliktkaefer, seibold-2016-mikroklima-totholzkaefer, kraus-krumm-2013-integrative-ansaetze, buetler-2020-taschenfuehrer-baummikrohabitate, schall-2018-bewirtschaftung-biodiversitaet-buche, hmluv-2025-naturschutzleitlinie-staatswald, naturstiftung-david-2024-hohe-schrecke-journal-26]
 ---
 
 # Xylobionte Käfer und Urwaldreliktarten
@@ -47,6 +47,6 @@ Xylobionte (holzbewohnende) Käfer leben in mindestens einem Lebensabschnitt in 
 
 ## Offene Fragen
 
-- Nachweise von Urwaldreliktarten in Thüringer Wäldern außerhalb des Hainichs (Hainich siehe `../arten/hainich-urwaldrelikt-kaefer-totholzpilze.md`).
+- Nachweise von Urwaldreliktarten in Thüringer Wäldern außerhalb von Hainich und Hoher Schrecke; dort 21 Arten [naturstiftung-david-2024-hohe-schrecke-journal-26, PDF-S. 24–25] (Hainich siehe `../arten/hainich-urwaldrelikt-kaefer-totholzpilze.md`).
 - Thüringer Status der in der Roten Liste 2021 fehlenden Reliktarten (siehe `../arten/rote-liste-thueringen-waldarten.md`).
 - Ausbreitungsdistanzen weiterer Reliktarten: nicht belegt.

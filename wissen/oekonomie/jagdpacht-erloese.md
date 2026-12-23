@@ -4,7 +4,7 @@ thema: oekonomie
 status: offen
 stand: 2026-12-23
 geltung: Mecklenburg-Vorpommern (Landeswald, Pachtpreis); Thüringen (Mindestgebot Gera, Pirschbezirksentgelt Landeswald 2013) (Landeswald, Jagdumsatz; Rechtsrahmen); Deutschland (Testbetriebsnetz)
-quellen: [gera-2025-jagdverpachtung, tlt-2017-drs-6-4860-jagd-suedthueringen, landtag-mv-2023-drs-8-1977-jagd-landeswald, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-geschaeftsberichte-2015-2024, thjg-2025, bjagdg-2026, bmleh-2026-tbn-forst-2024, thueringenforst-2026-jagdmoeglichkeiten, hlt-2023-drs-20-10944-jagderlaubnisse-hessenforst, bmleh-2026-tbn-forst-2024-tabellen, bmel-2023-tbn-ausfuehrungsanweisung, thjgavo-2026, vg-regensburg-2023-rn-4-k-22-1898, hohmann-2013-sauenproblem]
+quellen: [gera-2025-jagdverpachtung, tlt-2017-drs-6-4860-jagd-suedthueringen, landtag-mv-2023-drs-8-1977-jagd-landeswald, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-geschaeftsberichte-2015-2024, thjg-2025, bjagdg-2026, bmleh-2026-tbn-forst-2024, thueringenforst-2026-jagdmoeglichkeiten, hlt-2023-drs-20-10944-jagderlaubnisse-hessenforst, bmleh-2026-tbn-forst-2024-tabellen, bmel-2023-tbn-ausfuehrungsanweisung, thjgavo-2026, vg-regensburg-2023-rn-4-k-22-1898, hohmann-2013-sauenproblem, jg-thueringen-2023-2026-reinertraege, geratal-2026-beschluesse-jg-geschwenda]
 ---
 
 # Jagdpacht und Jagderlaubnis als Einnahme
@@ -47,8 +47,9 @@ Einen **amtlich belegten typischen Jagdpachtpreis für Thüringen habe ich nicht
 | Pacht, Mittel der Forstämter | 22,00–22,77 | Hessen, verpachtete landeseigene Jagd, letzte fünf Jahre (Stand 2023) | [hlt-2023-drs-20-10944-jagderlaubnisse-hessenforst, S. 1–2] |
 | Pacht, Mittel in fünf Kreisen | 8–16 | Rheinland-Pfalz, Telefonabfrage | [hohmann-2013-sauenproblem, Tab. 2] |
 | Ausgezahlter Reinertrag, eine Genossenschaft | 4 | Bayern, 2020 | [vg-regensburg-2023-rn-4-k-22-1898, Rn. 7] |
+| Reinertrag, sechs Genossenschaften | 1,04–7,78, Median 3,7 | Thüringen, Jagdjahre 2023/24 bis 2025/26 | [jg-thueringen-2023-2026-reinertraege]; [geratal-2026-beschluesse-jg-geschwenda] |
 
-Hessen und Rheinland-Pfalz liegen Thüringen als Mittelgebirgsländer näher als Mecklenburg-Vorpommern. Für Thüringen selbst fehlt weiter ein erzielter Preis.
+Hessen und Rheinland-Pfalz liegen Thüringen als Mittelgebirgsländer näher als Mecklenburg-Vorpommern. Für Thüringen selbst fehlt weiter ein erzielter Pachtpreis; belegt ist nur der Reinertrag nach Abzug der Ausgaben. Einzelne Genossenschaften zahlen ihn nur auf Antrag aus oder stellen ihn in die Rücklage.
 
 - **Wer bekommt was:** Die Versammlung beschließt über den Reinertrag. Wer einer anderen Verwendung als der Auszahlung nicht zugestimmt hat, kann seinen Anteil verlangen, aber nur binnen **eines Monats** nach Bekanntmachung, schriftlich oder zu Protokoll [bjagdg-2026, § 10 Abs. 3].
 - **Beschlossene Auszahlung:** Nach der Thüringer Mustersatzung erlischt der Anspruch, wenn er nicht binnen **sechs Monaten** nach Feststellung des Verteilungsplans geltend gemacht wird; eine Bankverbindung ist mitzuteilen [thjgavo-2026, Anlage Mustersatzung § 14 Abs. 3]. In einem bayerischen Fall mit ähnlicher Satzung lief die Frist erst ab ordentlicher Bekanntmachung [vg-regensburg-2023-rn-4-k-22-1898, Leitsätze].
@@ -70,7 +71,7 @@ Hessen und Rheinland-Pfalz liegen Thüringen als Mittelgebirgsländer näher als
 - Ergänzung 22.12.2026: Als Obergrenze aller Jagderträge eines Eigenjagdbesitzers mit eigener Bewirtschaftung oder Verpachtung taugen die TBN-Werte für Privatwald ab 200 ha (16–20 €/ha·a, `nl-tbn-pw-ertrag-jagd-*`).
 - Für die Simulation (Ergänzung 19.12.2026): Zwei Thüringer Untergrenzen liegen jetzt vor, 10 €/ha·a (Mindestgebot Gera 2026, `rn-kosten-jagdpacht-mindestgebot-gera-2026`) und 6 €/ha·a (Pirschbezirk Landeswald 2013, `rn-kosten-pirschbezirk-entgelt-min-th`). Vorschlag: Pachterlös als Spanne 10–25 €/ha·a, Mittelwert offen; der MV-Wert bleibt Obergrenze. Das ist eine Modellannahme, kein Messwert.
 
-- Ergänzung 23.12.2026: Für die Geschichte mit 1 ha je Jahr 4–25 € Auszahlung ansetzen (`pe-jagd-auszahlung-1ha`), nur auf Antrag und mit Frist. Wer die Frist versäumt, geht leer aus.
+- Ergänzung 23.12.2026: Für die Geschichte mit 1 ha je Jahr 1–8 € Auszahlung ansetzen, Rechenwert 4 € (`n3-jagd-reinertrag-th`), nur auf Antrag und mit Frist. Die frühere Spanne 4–25 € (`pe-jagd-auszahlung-1ha`) reichte oben bis zur Pacht vor Abzug der Kosten. Wer die Frist versäumt, geht leer aus.
 
 ## Offene Fragen
 

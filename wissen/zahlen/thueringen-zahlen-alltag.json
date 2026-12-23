@@ -510,7 +510,7 @@
     "quelle": "thueringenforst-2026-waldwegebau",
     "fundstelle": "Webseite Waldwegebau, Absatz 1",
     "status": "umstritten",
-    "anmerkung": "PEFC-Waldbericht nennt 13.210 km (WIS A+B, Stand 2023); Abgrenzung unklar"
+    "anmerkung": "PEFC-Waldbericht nennt 13.210 km (WIS A+B, Stand 2023); sehr wahrscheinlich alle Besitzarten, älterer Stand: 10.979 km am 01.01.2014 [pefc-thueringen-2015-waldbericht, S. 54]"
   },
   {
     "id": "th-walderschliessung-ausgaben-2020",
@@ -2008,5 +2008,65 @@
     "fundstelle": "Zusammenfassung, S. 11",
     "status": "schaetzung",
     "anmerkung": "'rund 85 Euro je Festmeter', gestützt durch Brennholz- und Hackschnitzelpreise; im Prüfdurchgang 2026-12-19 ergänzt"
+  },
+  {
+    "id": "n3-flurbereinigung-waldentwicklung-zahl",
+    "groesse": "Laufende Flurbereinigungsverfahren mit Zweck Waldentwicklung",
+    "wert": 6,
+    "einheit": "Verfahren",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "tlbg-2026-landentwicklung-statistik",
+    "fundstelle": "Seite Verfahrensstand, Auswahl Zweck Waldentwicklung",
+    "status": "belegt",
+    "anmerkung": "Stand 23.12.2026"
+  },
+  {
+    "id": "n3-flurbereinigung-waldentwicklung-flaeche",
+    "groesse": "Fläche laufender Flurbereinigungsverfahren mit Zweck Waldentwicklung",
+    "wert": 5295,
+    "einheit": "ha",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "tlbg-2026-landentwicklung-statistik",
+    "fundstelle": "Seite Verfahrensstand, Auswahl Zweck Waldentwicklung",
+    "status": "belegt",
+    "anmerkung": "Verfahrensfläche, nicht reine Waldfläche; Stand 23.12.2026"
+  },
+  {
+    "id": "n3-flurbereinigung-forstflaeche",
+    "groesse": "Forstwirtschaftliche Nutzfläche in Verfahren nach dem Flurbereinigungsgesetz",
+    "wert": 15369,
+    "einheit": "ha",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "tlbg-2026-landentwicklung-statistik",
+    "fundstelle": "Seite Verfahrensarten",
+    "status": "belegt",
+    "anmerkung": "von 122.459 ha in 227 Verfahren, laufend und abgeschlossen"
+  },
+  {
+    "id": "n3-landtausch-verfahren",
+    "groesse": "Verfahren des freiwilligen Landtauschs",
+    "wert": 1157,
+    "einheit": "Verfahren",
+    "bezugsjahr": 2026,
+    "geltung": "Thüringen",
+    "quelle": "tlbg-2026-landentwicklung-statistik",
+    "fundstelle": "Seite Freiwilliger Landtausch, Verfahrensarten",
+    "status": "belegt",
+    "anmerkung": "13.446 ha; Waldanteil nicht ausgewiesen"
+  },
+  {
+    "id": "n3-enl-auszahlung-tage",
+    "groesse": "Dauer vom Mittelabruf bis zur Auszahlung, Naturschutzförderung ENL",
+    "wert": 114,
+    "einheit": "Tage",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2025-drs-8-1912-enl-mittelabruf",
+    "fundstelle": "S. 1–2",
+    "status": "belegt",
+    "anmerkung": "ab Vollständigkeit 81, ohne Haushaltssperre 37 Tage; nicht Forstförderung"
   }
 ]

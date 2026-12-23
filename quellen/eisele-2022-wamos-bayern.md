@@ -1,7 +1,7 @@
 ---
 id: eisele-2022-wamos-bayern
 titel: Was die Menschen in Bayern über Wald und Forstwirtschaft denken (Waldmonitoring Bayern)
-autoren: Maximilian Eisele u. a. (LWF)
+autoren: Helena Eisele, Jasper Juschka (LWF)
 jahr: 2022
 art: bericht
 herausgeber: LWF aktuell 132, S. 4–7, Bayerische Landesanstalt für Wald und Forstwirtschaft
@@ -28,4 +28,4 @@ Repräsentative Einstellungen in Bayern zu Förstern, Holznutzung und Kalamität
 
 ## Grenzen
 
-Bayern; Autorenangabe aus dem Heft, Mitautoren nicht vollständig erfasst. URL liegt auf einem Server der Landesanstalt für Weinbau und Gartenbau, der LWF-Dokumente spiegelt.
+Bayern; Autorenangabe am Original geprüft (S. 4). URL liegt auf einem Server der Landesanstalt für Weinbau und Gartenbau, der LWF-Dokumente spiegelt.

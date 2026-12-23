@@ -2,9 +2,9 @@
 titel: Fallenjagd (Fangjagd) in Thüringen – Rechtslage
 thema: wild-jagd
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen
-quellen: [bjagdg-2026, thjg-2025, ljv-th-2019-thjg-lesefassung, lra-sm-2021-thjgavo-lesefassung, thjgavo-2026, djv-2024-fangjagd-laenderuebersicht, eu-1998-142-aihts, tlt-2024-drs-7-9757-asp-kadaversuchhunde, lehmann-2009-raubwildfang-roehrenfalle, janko-2011-fuchsfang-besenderung, djv-2018-wild-bericht-2016, djv-2021-wild-bericht-2019, djv-2025-wild-bericht-2023, nlwkn-2024-baustein-v-praedationsmanagement, gethoeffer-2025-fallenverletzungen-nutria-waschbaer, thueringenforst-2016-geschaeftsbericht-2015, thueringenforst-2017-geschaeftsbericht-2016]
+quellen: [bjagdg-2026, thjg-2025, ljv-th-2019-thjg-lesefassung, lra-sm-2021-thjgavo-lesefassung, thjgavo-2026, djv-2024-fangjagd-laenderuebersicht, eu-1998-142-aihts, tlt-2024-drs-7-9757-asp-kadaversuchhunde, lehmann-2009-raubwildfang-roehrenfalle, janko-2011-fuchsfang-besenderung, djv-2018-wild-bericht-2016, djv-2021-wild-bericht-2019, djv-2025-wild-bericht-2023, nlwkn-2024-baustein-v-praedationsmanagement, gethoeffer-2025-fallenverletzungen-nutria-waschbaer, thueringenforst-2016-geschaeftsbericht-2015, thueringenforst-2017-geschaeftsbericht-2016, bverfg-2016-2-bvl-1-15, owig-2026-3]
 ---
 
 # Fallenjagd in Thüringen
@@ -33,7 +33,7 @@ In Thüringen darf mit Fanggeräten nur auf Haarraubwild und Wildkaninchen gejag
 - § 6 Abs. 3: Die untere Jagdbehörde kann in befriedeten Bezirken eine beschränkte Jagdausübung gestatten (Satz 1). Im Fangen und Töten von Wirbeltieren sachkundige Eigentümer oder Nutznießer befriedeter Bezirke dürfen unter Beachtung des Tierschutzgesetzes Haarraubwild und Wildkaninchen fangen, töten und sich aneignen (Satz 2); dazu brauchen sie weder Jagdschein noch Sachkundenachweis (Satz 3). Fehlt ihnen die Sachkunde für die Tötung, müssen sie einen Jagdscheininhaber oder eine sachkundige Person beauftragen (Satz 4). Jagdhandlungen mit der Schusswaffe dürfen nur Jagdscheininhabern gestattet werden (Abs. 4 Satz 1).
 - § 6 Abs. 1: Befriedete Bezirke kraft Gesetzes sind u. a. bewohnte Gebäude, umfriedete Hofräume und Hausgärten, überbaute Flächen im Bebauungsplan und im Innenbereich, Friedhöfe sowie Tiergärten und Wildfarmen.
 - § 42 Abs. 1 Satz 4: Die Befugnis der Jagdschutzberechtigten, wildernde Katzen zu töten, gilt nicht gegenüber in Fallen gefangenen Katzen.
-- § 56 Abs. 1 Nr. 3 Buchst. b und g: Fangjagd entgegen dem Verbot und die Verwendung von Totschlagfallen sind Ordnungswidrigkeiten (Geldbuße bis 5.000 Euro).
+- § 56 Abs. 1 Nr. 3 Buchst. b und g: Fangjagd entgegen dem Verbot und die Verwendung von Totschlagfallen sollen nach dem Text Ordnungswidrigkeiten sein (Geldbuße bis 5.000 Euro). Die Vorschrift verweist aber auf § 29 Abs. 1 und 2, die Verbote stehen in Abs. 3. Weil ein Bußgeld eine klare gesetzliche Grundlage braucht [owig-2026-3; bverfg-2016-2-bvl-1-15, Rn. 35–44], ist die Ahndung über diese Nummer zweifelhaft. Verboten bleibt das Verhalten trotzdem. Eine Entscheidung dazu wurde nicht gefunden; das ist eine Lesart.
 
 Alle Fundstellen: [thjg-2025, jeweilige Paragrafen]. Die Lesefassung des Landesjagdverbands von 2019 [ljv-th-2019-thjg-lesefassung] stimmt für §§ 6 und 29 Abs. 3 Nr. 1, 6 und Abs. 6 inhaltlich mit dem amtlichen Wortlaut überein; § 6 gilt in dieser Fassung seit 31.10.2019 [thjg-2025, Inhaltsverzeichnis „Gültig ab“].
 

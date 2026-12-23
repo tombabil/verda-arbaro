@@ -2,9 +2,9 @@
 titel: Weihnachtsbäume und Schmuckreisig als Nebennutzung – Recht in Thüringen, Verfahren, Kosten, Erlöse und Markt; dazu Saatguternte und Verweise auf weitere Nebennutzungen
 thema: oekonomie
 status: schaetzung
-stand: 2026-12-22
+stand: 2026-12-23
 geltung: Thüringen (Waldrecht, Statistik); Deutschland (Steuer-, Saatgutrecht, Markt); Schleswig-Holstein und bundesweite KTBL-Planungsdaten (Kosten); Sachsen (Saatguterlöse)
-quellen: [gvbl-th-2008-nr10-thuerwaldg, thuerwaldg-2023-lexaris, gvbl-th-2024-nr2-thuerwaldg, thuerwaldg-2026-amtlich, bwaldg-2021, bewg-2026, ustg-2026, bmuv-2024-rl-kwm-plus, bmleh-2026-tbn-forst-2024, ktbl-2019-weihnachtsbaumanbau-leseprobe, lksh-2021-bauernblatt-weihnachtsbaum-steuer, topagrar-2020-weihnachtsbaeume-bewerten, lksh-2024-arbeitswirtschaft-weihnachtsbaum, destatis-2025-weihnachtsbaeume-advent, destatis-2020-pm-n084-weihnachten, tls-2021-pm-368-weihnachtsbaeume, tls-2025-bodennutzung-2025, lebensmittelpraxis-2026-weihnachtsbaumpreise, lfog-nrw-2026-amtlich, saechswaldg-2023, fovg-2026, bmvel-2002-fovzv, tlt-2022-drs-7-6204-forstbaumschule, tlt-2023-drs-7-8373-saatgut, thueringenforst-2026-herkunftsempfehlungen, sachsenforst-2016-saatgutbestaende, sachsenforst-2026-waldpost-vermehrungsgut]
+quellen: [gvbl-th-2008-nr10-thuerwaldg, thuerwaldg-2023-lexaris, gvbl-th-2024-nr2-thuerwaldg, thuerwaldg-2026-amtlich, bwaldg-2021, bewg-2026, ustg-2026, bmuv-2024-rl-kwm-plus, bmleh-2026-tbn-forst-2024, ktbl-2019-weihnachtsbaumanbau-leseprobe, lksh-2021-bauernblatt-weihnachtsbaum-steuer, topagrar-2020-weihnachtsbaeume-bewerten, lksh-2024-arbeitswirtschaft-weihnachtsbaum, destatis-2025-weihnachtsbaeume-advent, destatis-2020-pm-n084-weihnachten, tls-2021-pm-368-weihnachtsbaeume, tls-2025-bodennutzung-2025, lebensmittelpraxis-2026-weihnachtsbaumpreise, lfog-nrw-2026-amtlich, saechswaldg-2023, fovg-2026, bmvel-2002-fovzv, tlt-2022-drs-7-6204-forstbaumschule, tlt-2023-drs-7-8373-saatgut, thueringenforst-2026-herkunftsempfehlungen, sachsenforst-2016-saatgutbestaende, sachsenforst-2026-waldpost-vermehrungsgut, finanzbehoerden-2025-aebewgrst-luf]
 ---
 
 # Weihnachtsbäume und Schmuckreisig
@@ -33,7 +33,7 @@ Saatguternte aus zugelassenen Beständen ist eine weitere, unregelmäßige Neben
 
 ### Steuern (Hinweis, keine Steuerberatung)
 
-- **Grundsteuer:** Weihnachtsbaumkulturen sind eine eigene Nutzung mit dem Bewertungsfaktor 19,40 € je Ar [bewg-2026, § 175 Abs. 2 Nr. 9; Anlage 31]. Mit dem Kapitalisierungsfaktor 18,6 ergibt das 36.084 € Grundsteuerwert je ha. Forstflächen in Wuchsgebieten mit Thüringer Anteil liegen bei 50,58–162,51 € je ha Reinertrag [bewg-2026, Anlage 28]. Ein Beispiel aus Kiel (Hebesatz 400 %) kommt auf 79,38 € Grundsteuer je ha und Jahr gegenüber 19,36 € für Ackerland [lksh-2021-bauernblatt-weihnachtsbaum-steuer, Tab. 2]. Ob eine Kultur im Wald als Forst- oder als Weihnachtsbaumfläche bewertet wird, habe ich nicht geprüft.
+- **Grundsteuer:** Weihnachtsbaumkulturen sind eine eigene Nutzung mit dem Bewertungsfaktor 19,40 € je Ar [bewg-2026, § 175 Abs. 2 Nr. 9; Anlage 31]. Mit dem Kapitalisierungsfaktor 18,6 ergibt das 36.084 € Grundsteuerwert je ha. Forstflächen in Wuchsgebieten mit Thüringer Anteil liegen bei 50,58–162,51 € je ha Reinertrag [bewg-2026, Anlage 28]. Ein Beispiel aus Kiel (Hebesatz 400 %) kommt auf 79,38 € Grundsteuer je ha und Jahr gegenüber 19,36 € für Ackerland [lksh-2021-bauernblatt-weihnachtsbaum-steuer, Tab. 2]. Auch eine Kultur im Wald zählt als Weihnachtsbaumfläche, selbst wenn sie nur Vorkultur auf künftiger Forstfläche ist [finanzbehoerden-2025-aebewgrst-luf, A 237.19].
 - **Umsatzsteuer:** Für pauschalierende Betriebe gilt bei forstwirtschaftlichen Erzeugnissen ein Durchschnittssatz von 5,5 %, bei übrigen Umsätzen 7,8 % [ustg-2026, § 24 Abs. 1]. Nach einem Fachbeitrag von 2021 zählt ein Baum aus der Durchforstung des Waldes als forstwirtschaftliches Erzeugnis, ein gezielt angebauter Baum als landwirtschaftliches [lksh-2021-bauernblatt-weihnachtsbaum-steuer, S. 43]. Der dort genannte Satz von 10,7 % ist überholt.
 - **Bilanz:** Die Kultur ist Umlaufvermögen. Die Erstanlagekosten werden aktiviert und ab dem Einschlag abgeschrieben, der Zaun ist Anlagevermögen [lksh-2021-bauernblatt-weihnachtsbaum-steuer, S. 42–43; topagrar-2020-weihnachtsbaeume-bewerten, S. 45–46].
 
@@ -157,6 +157,6 @@ Die Zulassungsvoraussetzungen (Mindestalter, Mindestfläche, Baumzahl) und die T
 - Verwaltungspraxis der Thüringer Landesforstanstalt: Umwandlung oder nicht bei Anlage im Wald; Genehmigung außerhalb des Waldes; Wiederaufforstungspflicht nach Räumung.
 - Erzeugerpreise für Schmuckreisig von Nobilis, Weißtanne und Douglasie (€/kg) und Erträge je ha.
 - Erlös je Baum aus der Waldpflege (Fichte, Tanne) in Thüringen.
-- Grundsteuerliche Einordnung einer Weihnachtsbaumkultur im Wald; Anspruch auf Direktzahlungen außerhalb des Waldes.
+- Anspruch auf Direktzahlungen außerhalb des Waldes.
 - Stellung von PEFC und FSC zu Weihnachtsbaumkulturen auf zertifizierter Waldfläche.
 - Erntemengen je ha und Mastjahr für Saatgutbestände (Eiche, Buche, Tanne) und Thüringer Erlöse.

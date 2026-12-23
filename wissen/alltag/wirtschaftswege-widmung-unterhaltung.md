@@ -2,7 +2,7 @@
 titel: Wirtschaftswege in Thüringen – öffentlich oder privat, wer unterhält sie?
 thema: alltag
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-23
 geltung: Thüringen (ThürStrG, ThürWaldG); Beispielsatzung Landeshauptstadt Erfurt
 quellen: [thuerstrg-2026-amtlich, thuerstrg-2022, thuerwaldg-2026-amtlich, erfurt-2014-feld-und-waldwegebenutzungssatzung, bgh-2012-vi-zr-311-11, thueringenforst-geschaeftsberichte-2015-2024, thueringenforst-2026-waldwegebau, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht]
 ---
@@ -54,7 +54,7 @@ Nicht gewidmete Wege bleiben Privatwege des Eigentümers, auch wenn sie im Eigen
 | LKW-fähige Waldwege (WIS), Thüringen 01.01.2014 | 10.978.720 m, 20,2 lfm/ha (Privatwald 13,6, Körperschaftswald 30,9, ThüringenForst 23,0) | [pefc-thueringen-2015-waldbericht, Tab. 4.14 S. 54] |
 | Wegepflege Staatswald 2021 / 2022 / 2023 | 983 / 1.168 / 1.582 km | [thueringenforst-geschaeftsberichte-2015-2024, Berichte 2021 S. 22, 2022, 2023 S. 14] |
 
-Die beiden Längenangaben zum Wegenetz (11.100 km und 13.210 km) widersprechen sich scheinbar. Die erste ist eine undatierte Angabe auf der ThüringenForst-Webseite ohne Abgrenzung, die zweite eine Auswertung des Wegeinformationssystems mit Stand 2023. Sie messen vermutlich Verschiedenes; das ist nicht geklärt. Der PEFC-Bericht 2015 nannte für den 01.01.2014 rund 10.980 km LKW-fähige Wege im Waldinformationssystem [pefc-thueringen-2015-waldbericht, S. 54]; die Webseitenangabe liegt nahe an diesem älteren Wert. Der Bericht 2025 hält einen direkten Vergleich seiner A+B-Werte mit dem Vorbericht nicht für möglich [pefc-thueringen-2025-waldbericht, S. 35]; die Zunahme von 20,2 auf 23,8 lfm/ha ist daher nicht als Wegeneubau zu lesen.
+Die beiden Längenangaben zum Wegenetz (11.100 km und 13.210 km) widersprechen sich scheinbar. Die erste ist eine undatierte Angabe auf der ThüringenForst-Webseite ohne Abgrenzung, die zweite eine Auswertung des Wegeinformationssystems mit Stand 2023. Sehr wahrscheinlich ist die erste der ältere Stand desselben Netzes über alle Besitzarten, die zweite der neuere nach geänderter Erfassung (eigener Schluss). Der PEFC-Bericht 2015 nannte für den 01.01.2014 rund 10.980 km LKW-fähige Wege im Waldinformationssystem [pefc-thueringen-2015-waldbericht, S. 54]; die Webseitenangabe liegt nahe an diesem älteren Wert. Der Bericht 2025 hält einen direkten Vergleich seiner A+B-Werte mit dem Vorbericht nicht für möglich [pefc-thueringen-2025-waldbericht, S. 35]; die Zunahme von 20,2 auf 23,8 lfm/ha ist daher nicht als Wegeneubau zu lesen.
 
 ## Streitpunkte
 

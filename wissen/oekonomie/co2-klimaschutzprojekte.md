@@ -2,9 +2,9 @@
 titel: CO2-Zertifikate und Klimaschutzprojekte im Wald – Wald-Klimastandard, Kritik und öffentliche Alternative
 thema: oekonomie
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Deutschland und Österreich (Wald-Klimastandard); Deutschland (KWM PLUS); allgemein (Qualitätskriterien)
-quellen: [eva-2026-wald-klimastandard, oeko-institut-2025-faq-co2-zertifikate, lfu-bayern-2026-regionaler-thg-ausgleich, bmuv-2024-rl-kwm-plus, wbw-2021-anpassung-klimawandel, schick-ibisch-2026-klimaschutz-waelder, mund-2015-klimaschutz-wald-holz-thueringen, leskinen-2018-substitution-efi, harmon-2019-substitution-ueberschaetzt, fehrenbach-2022-missing-limb, mayer-2020-tamm-review-bodenkohlenstoff, wellbrock-2016-bze2-thuenen-report-43, uba-2018-freiwillige-co2-kompensation, hurmekoski-2021-substitution-marktebene, yang-2026-substitution-holzbau-eu, schulze-2022-wood-harvest-carbon]
+quellen: [eva-2026-wald-klimastandard, oeko-institut-2025-faq-co2-zertifikate, lfu-bayern-2026-regionaler-thg-ausgleich, bmuv-2024-rl-kwm-plus, wbw-2021-anpassung-klimawandel, schick-ibisch-2026-klimaschutz-waelder, mund-2015-klimaschutz-wald-holz-thueringen, leskinen-2018-substitution-efi, harmon-2019-substitution-ueberschaetzt, fehrenbach-2022-missing-limb, mayer-2020-tamm-review-bodenkohlenstoff, wellbrock-2016-bze2-thuenen-report-43, uba-2018-freiwillige-co2-kompensation, hurmekoski-2021-substitution-marktebene, yang-2026-substitution-holzbau-eu, schulze-2022-wood-harvest-carbon, bmel-2023-rl-kwm]
 ---
 
 # CO2-Zertifikate aus dem Wald
@@ -63,7 +63,7 @@ Waldbesitzer können auf dem **freiwilligen Kohlenstoffmarkt** Zertifikate verka
 ## Bedeutung für die Simulation
 
 - Option „CO2-Projekt“: Laufzeit 20 bis 30 Jahre, 11 bis 15 % Pufferabzug, Gebühren je Zertifikat laut Kennzahlen, Verkaufspreis als freier Parameter mit Status `offen`. Wie Kalamitätsverluste über den Puffer hinaus behandelt werden, ist nicht belegt.
-- Zum Vergleich KWM PLUS: sichere Zahlung, kürzere Bindung.
+- Zum Vergleich KWM: feste Zahlung von 85 bis 100 €/ha, kürzere Bindung [bmel-2023-rl-kwm, Nr. 5.4]. KWM PLUS ist nicht beantragbar und gehört nicht ins Angebot.
 
 ## Offene Fragen
 

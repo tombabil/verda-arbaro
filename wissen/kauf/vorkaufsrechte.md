@@ -2,9 +2,9 @@
 titel: Gesetzliche Vorkaufsrechte beim Waldkauf – Thüringen und Bund
 thema: kauf
 status: umstritten
-stand: 2026-12-19
+stand: 2026-12-23
 geltung: Thüringen
-quellen: [thuerwaldg-2026-amtlich, tlt-2024-drs-8-57-wd-vorkaufsrecht, tlt-2023-drs-7-9113-thuerafsg, dnoti-2026-vorkaufsrechte, tlt-2025-drs-8-2487-entlastungsgesetz, bnatschg-2026, thuernatg-2019, tlt-2018-drs-6-6500-thuernatg, whg-2026, baugb-2026, rsiedlg-2026, bgb-2026]
+quellen: [thuerwaldg-2026-amtlich, tlt-2024-drs-8-57-wd-vorkaufsrecht, tlt-2023-drs-7-9113-thuerafsg, dnoti-2026-vorkaufsrechte, tlt-2025-drs-8-2487-entlastungsgesetz, bnatschg-2026, thuernatg-2019, tlt-2018-drs-6-6500-thuernatg, whg-2026, baugb-2026, rsiedlg-2026, bgb-2026, wbv-thueringen-2026-tagung-zusammenschluesse]
 ---
 
 # Gesetzliche Vorkaufsrechte beim Waldkauf
@@ -87,5 +87,5 @@ Beim Kauf in Thüringen sollte der Notar die Mitteilung an Gemeinde, untere Fors
 
 ## Offene Fragen
 
-- Ob die Verordnung nach § 17 Abs. 3 Satz 13 inzwischen erlassen wurde (im amtlichen Portal am 19.12.2026 nicht gefunden).
+- Ob die Verordnung nach § 17 Abs. 3 Satz 13 inzwischen erlassen wurde (im amtlichen Portal am 19.12.2026 nicht gefunden). Der Forstminister hat im März 2026 eine Gesetzesinitiative zum Vorkaufsrecht nach § 17 angekündigt; ein Entwurf ist nicht belegt [wbv-thueringen-2026-tagung-zusammenschluesse].
 - Wie oft Gemeinden und Land ihr waldrechtliches Vorkaufsrecht nach Abs. 1/2 tatsächlich ausüben.

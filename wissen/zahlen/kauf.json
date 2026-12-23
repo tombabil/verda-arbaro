@@ -1222,5 +1222,17 @@
     "fundstelle": "§ 41 Abs. 3",
     "status": "belegt",
     "anmerkung": "über 50 ha Pflicht, darunter Soll"
+  },
+  {
+    "id": "n3-grst-waldweg-holzboden-breite",
+    "groesse": "Breite, bis zu der Waldwege und Schneisen bei der Grundsteuer zur Holzbodenfläche zählen",
+    "wert": 5,
+    "einheit": "m",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland (Bundesmodell)",
+    "quelle": "finanzbehoerden-2025-aebewgrst-luf",
+    "fundstelle": "A 237.3 Abs. 2",
+    "status": "belegt",
+    "anmerkung": "Einschließlich Gräben. Breitere Wege sind Nichtholzbodenfläche, gehören aber auch zur Forstfläche."
   }
 ]

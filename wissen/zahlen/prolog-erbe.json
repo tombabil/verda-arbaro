@@ -336,7 +336,7 @@
     "quelle": "vg-regensburg-2023-rn-4-k-22-1898",
     "fundstelle": "Rn. 7 (untere Grenze); obere Grenze Landeswald MV",
     "status": "schaetzung",
-    "anmerkung": "kein Thüringer Wert; oberes Ende ist Pacht vor Abzug von Kosten"
+    "anmerkung": "kein Thüringer Wert; oberes Ende ist Pacht vor Abzug von Kosten; seit 23.12.2026 für Thüringen besser n3-jagd-reinertrag-th (1,04–7,78, Median 3,7)"
   },
   {
     "id": "pe-jagd-frist-reinertrag",
@@ -521,5 +521,21 @@
     "quelle": "forstbw-2016-borkenkaefer-waldbesitzende",
     "fundstelle": "Abschnitt Überwachen",
     "status": "belegt"
+  },
+  {
+    "id": "n3-jagd-reinertrag-th",
+    "groesse": "Reinertrag Thüringer Jagdgenossenschaften je Hektar",
+    "wert": 3.7,
+    "spanne": [
+      1.04,
+      7.78
+    ],
+    "einheit": "EUR/(ha·a)",
+    "bezugsjahr": "2023-2026",
+    "geltung": "Thüringen, sechs Jagdgenossenschaften",
+    "quelle": "jg-thueringen-2023-2026-reinertraege",
+    "fundstelle": "Bekanntmachungen je Genossenschaft; Geschwenda 2025 aus geratal-2026-beschluesse-jg-geschwenda",
+    "status": "belegt",
+    "anmerkung": "nach Abzug der Ausgaben, nicht der Pachtpreis; wert = Median der zehn Einzelwerte (eigene Rechnung)"
   }
 ]

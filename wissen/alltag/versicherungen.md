@@ -2,7 +2,7 @@
 titel: Versicherungen für Waldbesitzer – Haftpflicht, Waldbrand, Sturm, Rechtsschutz, Unfall, Rücklage
 thema: alltag
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Deutschland (Produkte, Steuerrecht), Thüringen (Waldbrandbeihilfe, FBG-Gruppentarif), Bayern (Testbetriebsnetz)
 quellen: [fbg-vogtland-2024-beitraege-versicherung, vsdw-2026-sammelversicherung-fvn-2027, vsdw-2017-versicherungsinformationen, sachsenforst-2019-waldpost-versicherung, spellmann-2020-folien-risikovorsorge, wbw-2019-risikovorsorge, hastreiter-2024-tbn-kleinprivatwald-bayern, thuerwaldg-2026-amtlich, forstschausglg-2026, svlfg-2026-merkblatt-selbstwerber, wbw-2021-anpassung-klimawandel, wbv-thueringen-2023-beitragsordnung, bjagdg-2026, bgb-2026, svlfg-2025-versichert-bei-der-jagd, bsg-2018-b-2-u-18-17-r-stoeberhundefuehrer, gdv-2020-avb-phv, wuerttembergische-2026-avb-phv-premium, wuerttembergische-2026-avb-phv-kompakt, gev-2025-avb-phv-premium, oevb-2024-avb-privat, bvv-2015-entschaedigungstabelle-wald-bayern, brunette-2023-forest-insurance-overview, nwaldlg-2022, moehring-2021-schadenssumme-hz, gdv-2025-arb-2021, tmil-2024-landesprogramm-extremwetter]
 ---
@@ -106,7 +106,7 @@ Wer einen Jagdschein löst, muss eine Jagdhaftpflicht über mindestens 500.000 �
 
 - Prämien für Einzelverträge (außerhalb von Gruppentarifen) und eine unabhängige Auswertung; die Waldbrand-Versicherungssummenstaffel der VSDW nach Baumart und Alter.
 - Welche weiteren Thüringer FBG Gruppentarife anbieten; die Beitragsordnung des Waldbesitzerverbands für Thüringen nennt keine Versicherung [wbv-thueringen-2023-beitragsordnung].
-- Versicherungsdichte im deutschen Privatwald (Anteil versicherter Fläche) und Schadensstatistik.
+- Versicherungsdichte im deutschen Privatwald: nur sekundär unter 4 % (`vr-versicherte-privatwaldflaeche-de`), keine deutsche Primärzahl; Schadensstatistik.
 - Rechtsschutz: Bausteine geklärt (`rechtsschutz-und-streitkosten.md`), Beiträge offen.
 - Ist die bayerische Summenstaffel von 2015 noch in Gebrauch, und wie hoch sind die Beitragssätze (Promille der Versicherungssumme) für Brand?
 - Deutsche Primärzahl zum versicherten Waldanteil; Schadenquoten der Waldversicherer (GDV veröffentlicht keine Waldsparte).
