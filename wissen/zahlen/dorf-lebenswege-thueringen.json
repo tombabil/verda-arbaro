@@ -1,0 +1,176 @@
+[
+  {
+    "id": "dlt-privatwald-ddr-stfb-1990",
+    "groesse": "Nichtvolkswald in Bewirtschaftung durch Staatliche Forstwirtschaftsbetriebe",
+    "wert": 743000,
+    "einheit": "ha",
+    "bezugsjahr": 1990,
+    "geltung": "DDR",
+    "quelle": "schurr-2006-kleinprivatwald",
+    "fundstelle": "S. 3-180, Tab. 18",
+    "status": "belegt",
+    "anmerkung": "86 % von 865.000 ha"
+  },
+  {
+    "id": "dlt-privatwald-ddr-individuell-1990",
+    "groesse": "Nichtvolkswald in individueller Bewirtschaftung",
+    "wert": 66000,
+    "einheit": "ha",
+    "bezugsjahr": 1990,
+    "geltung": "DDR",
+    "quelle": "schurr-2006-kleinprivatwald",
+    "fundstelle": "S. 3-180, Tab. 18",
+    "status": "belegt",
+    "anmerkung": "8 % von 865.000 ha"
+  },
+  {
+    "id": "dlt-privatwald-th-1990",
+    "groesse": "Privatwald in Thüringen",
+    "wert": 154600,
+    "einheit": "ha",
+    "bezugsjahr": 1990,
+    "geltung": "Thüringen",
+    "quelle": "schurr-2006-kleinprivatwald",
+    "fundstelle": "S. 3-181, Tab. 19",
+    "status": "belegt",
+    "anmerkung": "31 % der Waldfläche"
+  },
+  {
+    "id": "dlt-privatwald-stfb-uebernahme",
+    "groesse": "Zeitraum, in dem die StFB die Bewirtschaftung des Privat- und LPG-Walds übernahmen",
+    "spanne": [
+      1972,
+      1978
+    ],
+    "einheit": "Jahr",
+    "bezugsjahr": 1979,
+    "geltung": "DDR",
+    "quelle": "ddr-handbuch-1979-forstwirtschaft",
+    "fundstelle": "S. 416–417",
+    "status": "schaetzung",
+    "anmerkung": "Obergrenze 1978 nach dieser Quelle, Untergrenze 1972 nach schurr-2006-kleinprivatwald, S. 3-174; örtlich verschieden"
+  },
+  {
+    "id": "dlt-sommer-2003-temperatur-th",
+    "groesse": "Lufttemperatur im Sommer 2003, Gebietsmittel",
+    "wert": 19.26,
+    "einheit": "°C",
+    "bezugsjahr": 2003,
+    "geltung": "Thüringen",
+    "quelle": "dwd-2026-gebietsmittel-sommer",
+    "fundstelle": "Sommer 2003, Spalte Thüringen",
+    "status": "belegt",
+    "anmerkung": "Mittel 1961–1990: 15,78"
+  },
+  {
+    "id": "dlt-sommer-2003-niederschlag-th",
+    "groesse": "Niederschlag im Sommer 2003, Gebietsmittel",
+    "wert": 122.7,
+    "einheit": "mm",
+    "bezugsjahr": 2003,
+    "geltung": "Thüringen",
+    "quelle": "dwd-2026-gebietsmittel-sommer",
+    "fundstelle": "Sommer 2003, Spalte Thüringen",
+    "status": "belegt",
+    "anmerkung": "Mittel 1961–1990: 210,2"
+  },
+  {
+    "id": "dlt-sommer-2003-sonne-th",
+    "groesse": "Sonnenscheindauer im Sommer 2003, Gebietsmittel",
+    "wert": 809.4,
+    "einheit": "h",
+    "bezugsjahr": 2003,
+    "geltung": "Thüringen",
+    "quelle": "dwd-2026-gebietsmittel-sommer",
+    "fundstelle": "Sommer 2003, Spalte Thüringen",
+    "status": "belegt",
+    "anmerkung": "Mittel 1961–1990: 591,5"
+  },
+  {
+    "id": "dlt-forstwirt-neuabschluesse-2025",
+    "groesse": "Neue Ausbildungsverträge Forstwirt",
+    "wert": 801,
+    "einheit": "Verträge",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland",
+    "quelle": "bibb-2026-dazubi-forstwirt",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "auf Vielfache von 3 gerundet"
+  },
+  {
+    "id": "dlt-forstwirt-frauenanteil-2025",
+    "groesse": "Frauenanteil an den Auszubildenden Forstwirt",
+    "wert": 10.8,
+    "einheit": "%",
+    "bezugsjahr": 2025,
+    "geltung": "Deutschland",
+    "quelle": "bibb-2026-dazubi-forstwirt",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung: 246 von 2.274"
+  },
+  {
+    "id": "dlt-forstwirt-azubis-th-2025",
+    "groesse": "Auszubildende Forstwirt in Thüringen",
+    "wert": 75,
+    "einheit": "Personen",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "bibb-2026-dazubi-forstwirt",
+    "fundstelle": "S. 1",
+    "status": "belegt",
+    "anmerkung": "auf Vielfache von 3 gerundet"
+  },
+  {
+    "id": "dlt-forstwirt-bewerbungen-th-2025",
+    "groesse": "Bewerbungen auf 24 Ausbildungsplätze Forstwirt der Landesforstanstalt",
+    "wert": 160,
+    "einheit": "Bewerbungen",
+    "bezugsjahr": 2025,
+    "geltung": "Thüringen",
+    "quelle": "thueringenforst-2025-forstberufe-beliebt",
+    "fundstelle": "Meldung vom 17.02.2025",
+    "status": "belegt",
+    "anmerkung": "Mindestwert („über 160“)"
+  },
+  {
+    "id": "dlt-pilzvergiftungen-th-spanne",
+    "groesse": "Beratene Pilzvergiftungen und Verdachtsfälle je Jahr",
+    "spanne": [
+      20,
+      64
+    ],
+    "einheit": "Fälle/Jahr",
+    "bezugsjahr": 2012,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2013-drs-5-6165-pilzberatung",
+    "fundstelle": "S. 2",
+    "status": "belegt",
+    "anmerkung": "2000–2012"
+  },
+  {
+    "id": "dlt-pilzvergiftungen-th-summe",
+    "groesse": "Beratene Pilzvergiftungen und Verdachtsfälle 2000–2012",
+    "wert": 577,
+    "einheit": "Fälle",
+    "bezugsjahr": 2012,
+    "geltung": "Thüringen",
+    "quelle": "tlt-2013-drs-5-6165-pilzberatung",
+    "fundstelle": "S. 2",
+    "status": "belegt",
+    "anmerkung": "eigene Summe der Jahreswerte"
+  },
+  {
+    "id": "dlt-poststellen-ddr-1967",
+    "groesse": "Poststellen der Deutschen Post",
+    "wert": 10010,
+    "einheit": "Poststellen",
+    "bezugsjahr": 1967,
+    "geltung": "DDR",
+    "quelle": "ddr-statjb-1968-post",
+    "fundstelle": "S. 334",
+    "status": "belegt",
+    "anmerkung": ""
+  }
+]

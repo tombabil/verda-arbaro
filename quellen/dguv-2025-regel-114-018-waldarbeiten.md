@@ -31,3 +31,5 @@ Witterungsgrenzen der motormanuellen Holzernte, Gefährdungen durch Arbeitsumgeb
 ## Grenzen
 
 Keine Zahlenwerte für Wind, Temperatur oder Sichtweite; die Entscheidung bleibt der Gefährdungsbeurteilung vor Ort überlassen. Gilt unmittelbar für Unfallkassen der öffentlichen Hand; für den Privatwald (SVLFG) als Stand der Technik heranziehbar.
+
+**Ergänzung Themenblock „Jugendliche“ (gelesen 23.12.2026):** Gefährliche Waldarbeiten sind für Personen unter 18 Jahren verboten, ausgenommen in der Berufsausbildung unter ständiger Aufsicht (S. 10). Motorsägenarbeit unter 18 nur zu Ausbildungszwecken unter Aufsicht, unter 15 gar nicht (S. 42).

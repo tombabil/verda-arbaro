@@ -37,3 +37,5 @@ Zuständigkeit der landwirtschaftlichen Berufsgenossenschaft (SVLFG) für Forstu
 Beitragsmaßstäbe und Mindestgrößen (Satzung der SVLFG) nicht gelesen; daher keine Beitragshöhen.
 
 **Ergänzung Themenblock „Wald erben“ (gelesen 23.12.2026 über eine Rechtsdatenbank mit dem Text von gesetze-im-internet.de):** § 192 Abs. 4 – Wechselt der Unternehmer, teilen der bisherige und der neue Unternehmer das dem Unfallversicherungsträger binnen vier Wochen mit.
+
+**Ergänzung Themenblock „Schülerpraktikum“ (gelesen 23.12.2026):** § 2 Abs. 1 Nr. 8 Buchst. b – Schüler sind beim Besuch allgemein- und berufsbildender Schulen gesetzlich unfallversichert.

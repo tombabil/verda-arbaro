@@ -28,3 +28,5 @@ Laufende Landesmittel für die Stiftung Naturschutz Thüringen.
 ## Grenzen
 
 Planansätze; die Ausgaben sind teils gesperrt. Kein Haushalt der Stiftung selbst.
+
+**Ergänzung Themenblock „Freiwilliges Ökologisches Jahr“ (gelesen 23.12.2026, S. 138–141):** Bis zu 160 Plätze werden mitfinanziert; Ausgaben 1.536.000 € (2026) und 1.539.200 € (2027) (S. 141). Die Zahl gilt für alle Einsatzstellen, nicht nur für Forstbetriebe.

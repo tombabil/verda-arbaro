@@ -42,6 +42,14 @@ Wer erbt, ist mit dem Todestag Eigentümer, auch ohne Grundbucheintrag [bgb-2026
 - **Verkaufen:** Das Grundstück können nur alle zusammen verkaufen [bgb-2026, § 2040]. Den eigenen Erbanteil kann jeder notariell verkaufen; die Miterben haben dann zwei Monate lang ein Vorkaufsrecht [bgb-2026, §§ 2033, 2034].
 - **Auseinandersetzen:** Jeder kann die Aufteilung jederzeit verlangen [bgb-2026, § 2042]. Gelingt keine Einigung, wird das Grundstück versteigert und der Erlös geteilt [bgb-2026, § 753; zvg-2026, § 180]. Eine reale Teilung in Stücke unter 3,5 ha gilt im Genehmigungsrecht in der Regel als unwirtschaftlich [grdstvg-2026, § 9 Abs. 3 Nr. 3]. Übernimmt ein Miterbe das Grundstück bei der Teilung, fällt keine Grunderwerbsteuer an [grestg-2026, § 3 Nr. 3].
 
+### Minderjährige Miterben
+
+- **Vertretung:** Eltern vertreten ihr Kind gemeinsam [bgb-2026, § 1629 Abs. 1]. Ist ein Elternteil selbst Miterbe und schließt mit dem Kind einen Vertrag, etwa zur Aufteilung, darf er es dabei in der Regel nicht vertreten. Dann bestellt das Familiengericht einen Ergänzungspfleger [bgb-2026, §§ 1629 Abs. 2, 1809, 1824].
+- **Verkauf:** Verfügen Eltern für das Kind über ein Grundstück, brauchen sie die Genehmigung des Familiengerichts [bgb-2026, §§ 1643 Abs. 1, 1850].
+- **Aufteilen:** Den Vertrag über die Auseinandersetzung selbst können Eltern ohne diese Genehmigung schließen [bgb-2026, § 1643 Abs. 3 Satz 2]. Ob sie bei Grundstücken daneben wegen § 1850 nötig ist, blieb ungeklärt.
+- **Ausschlagen:** Grundsätzlich genehmigungspflichtig. Ausgenommen ist im Kern der Fall, dass das Kind erst durch die Ausschlagung eines vertretenden Elternteils Erbe wird [bgb-2026, § 1643 Abs. 3 Satz 1].
+- **Mit 18:** Die Haftung für Schulden aus dieser Zeit ist auf das Vermögen beschränkt, das bei Volljährigkeit da ist. Verlangt das Kind nicht binnen drei Monaten die Auseinandersetzung, wird im Zweifel vermutet, dass die Schuld erst danach entstand [bgb-2026, § 1629a].
+
 ### Nachweis und Grundbuch
 
 Das Grundbuchamt verlangt einen Erbschein oder ein Europäisches Nachlasszeugnis. Bei einem notariellen Testament genügt meist dieses mit der Eröffnungsniederschrift. Ist das Grundstück weniger als 3.000 € wert, kann das Amt andere Nachweise zulassen, wenn der Erbschein unverhältnismäßig aufwendig wäre [gbo-2026, § 35]. Bleibt der Verstorbene eingetragen, soll das Amt die Erben zum Antrag anhalten und kann notfalls selbst berichtigen [gbo-2026, §§ 82, 82a]; das kostet dann die doppelte Gebühr [gnotkg-2026, Nr. 14111].
@@ -95,4 +103,5 @@ Die Sechs-Wochen-Frist ist kurz, und sie betrifft den ganzen Nachlass. Die Zwei-
 
 - Dauer vom Erbfall bis zum Brief des Gerichts und bis zum Erbschein (keine Statistik gefunden).
 - Ob Sanitärhieb in der Erbengemeinschaft als notwendige Erhaltungsmaßnahme gilt.
+- Ob Eltern für die Aufteilung eines Waldgrundstücks neben § 1643 Abs. 3 BGB eine Genehmigung nach § 1850 BGB brauchen.
 - Ob und wann der Bund den vergünstigten Erbschein einführt.
