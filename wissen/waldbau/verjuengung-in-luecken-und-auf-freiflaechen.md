@@ -4,7 +4,7 @@ thema: waldbau
 status: umstritten
 stand: 2026-12-23
 geltung: Mittelgebirge in Mitteleuropa; Thüringer Wald für Pionierbaumarten in Hoch- und Kammlagen; Dichten und Höhen je Baumart überwiegend aus der Schweiz
-quellen: [wohlgemuth-2015-verjuengung-totholz-windwurf, brang-2015-langzeitforschung-sturmflaechen, leder-2009-vegetationsentwicklung-kyrill, tiebel-2020-samenbaeume-pionierbaumarten, vilhar-2015-luecken-tanne-buche, thom-2023-verjuengung-buche-duerre, keidel-2008-regeneration-fichtenwald-harz, seidl-2024-reorganisation-stoerungsflaechen, mihok-2005-luecken-licht-buche, collet-2001-buche-kronenoeffnung-zuwachs, macek-2017-fichte-saemlinge-nach-borkenkaefer, dierschke-2014-sukzession-kahlschlag, huth-2020-wiederbewaldung-kyrill, wagner-2022-wiederbewaldung-schadflaechen, dietz-2020-sturmluecken-lothringen, van-couwenberghe-2011-luecken-saemlinge-lothringen, hammond-2020-lueckengroesse-krtiny, vandzhurak-2026-buche-femelhieb-karpaten, tinya-2020-eiche-hainbuche-behandlungen-pilis, tinya-2026-eiche-lueckenform-ueberleben, scherrer-2021-luecken-verjuengung-jura, szwagrzyk-2018-windwurf-roztocze, bilek-2014-buche-luecken-voderady, martinik-2014-windwurf-tipecek, seben-konopka-2020-hoehe-tatra-15-jahre, malik-2014-fichte-hoehe-sumava, cerioni-2024-erholung-nach-grossstoerung, dobrovolny-2016-buche-fichte-licht-vysocina]
+quellen: [wohlgemuth-2015-verjuengung-totholz-windwurf, brang-2015-langzeitforschung-sturmflaechen, leder-2009-vegetationsentwicklung-kyrill, tiebel-2020-samenbaeume-pionierbaumarten, vilhar-2015-luecken-tanne-buche, thom-2023-verjuengung-buche-duerre, keidel-2008-regeneration-fichtenwald-harz, seidl-2024-reorganisation-stoerungsflaechen, mihok-2005-luecken-licht-buche, collet-2001-buche-kronenoeffnung-zuwachs, macek-2017-fichte-saemlinge-nach-borkenkaefer, dierschke-2014-sukzession-kahlschlag, huth-2020-wiederbewaldung-kyrill, wagner-2022-wiederbewaldung-schadflaechen, dietz-2020-sturmluecken-lothringen, van-couwenberghe-2011-luecken-saemlinge-lothringen, hammond-2020-lueckengroesse-krtiny, vandzhurak-2026-buche-femelhieb-karpaten, tinya-2020-eiche-hainbuche-behandlungen-pilis, tinya-2026-eiche-lueckenform-ueberleben, scherrer-2021-luecken-verjuengung-jura, szwagrzyk-2018-windwurf-roztocze, bilek-2014-buche-luecken-voderady, martinik-2014-windwurf-tipecek, seben-konopka-2020-hoehe-tatra-15-jahre, malik-2014-fichte-hoehe-sumava, cerioni-2024-erholung-nach-grossstoerung, dobrovolny-2016-buche-fichte-licht-vysocina, thuenen-2026-bwi-rohdaten-api, feldmann-2020-luecken-buchenurwald-kyjov, lin-2014-luecken-kalkung-solling, kuehne-2020-eiche-femelhieb-brombeere, angst-2004-windwurf-tiefere-lagen-schweiz, hoellerl-mosandl-2009-bergahorn-bergmischwald, elkateb-schoelch-mosandl-2009-waldbauverfahren-bergmischwald, laurent-2017-zaun-brombeere-buche, beloiu-2020-duerre-laubbaeumchen]
 ---
 
 # Verjüngung in Lücken und auf Freiflächen
@@ -43,6 +43,19 @@ Wird ein Bestand geöffnet, stammt das erste Grün meist nicht von neuen Bäumen
 
 [dietz-2020-sturmluecken-lothringen; tinya-2020-eiche-hainbuche-behandlungen-pilis; vandzhurak-2026-buche-femelhieb-karpaten; hammond-2020-lueckengroesse-krtiny]. In Lothringen erklärte die Größe der Lücke die Dichte nicht; 29 % der Probekreise waren im fünften Jahr leer [van-couwenberghe-2011-luecken-saemlinge-lothringen]. In Mittelböhmen standen in alten Buchenlücken 51.000–71.000 Buchen je ha, unter dem Schirm 9.000 [bilek-2014-buche-luecken-voderady]. Von Traubeneichen in Lücken lebten nach fünf Jahren noch 15 % [tinya-2026-eiche-lueckenform-ueberleben]. Weitere Dichten: Schweizer Jura [scherrer-2021-luecken-verjuengung-jura]; am Bestandesrand mehr Fichte und weniger Buche als im Inneren [dobrovolny-2016-buche-fichte-licht-vysocina].
 
+**Thüringen: Zahlen der Bundeswaldinventur.** Ausgewertet sind Aufnahmepunkte, deren Grundfläche binnen zehn Jahren von mindestens 20 m²/ha stark gefallen ist, ohne Zaun und Einzelschutz [thuenen-2026-bwi-rohdaten-api, eigene Auswertung]. Pflanzen je ha im Mittel:
+
+| Öffnung | Inventur | Punkte | ab 20 cm | ab 50 cm | über 130 cm |
+|---|---|---|---|---|---|
+| auf 0–4 m²/ha | 2012 | 66 | 12.800–16.700 | 10.900 | 5.600 |
+| auf 0–4 m²/ha | 2022 | 167 | 5.800–8.700 | 4.700 | 1.800 |
+| auf 8–12 m²/ha | 2012 | 56 | 8.800–14.200 | 6.600 | 4.300 |
+| auf 8–12 m²/ha | 2022 | 107 | 8.300–12.700 | 6.600 | 3.000 |
+
+Je Baumart ab 50 cm auf den ganz geöffneten Punkten, 2012 und 2022: Fichte 6.200 und 2.400, Buche 1.800 und 800, Edellaub 900 und 500, sonstiges Laub 1.700 und 800. Tanne ist zu selten für eine Aussage. Das Mittel täuscht: 2022 hatte mehr als die Hälfte der ganz geöffneten Punkte keine Pflanze ab 50 cm. Vermutlich waren viele Flächen 2012 (Sturm Kyrill 2007) älter als 2022 (Dürre und Käfer ab 2018); das Alter der Öffnung und die Trockenheit lassen sich nicht trennen. Lückengröße und Jahr der Öffnung sind unbekannt, Pflanzungen und Vorausverjüngung sind enthalten.
+
+**Buche mit Vergleich unter Schirm.** Im Urwald Kyjov (Slowakei) standen in Lücken von 29 bis 931 m² 10.147 Bäumchen ab 0,5 m je ha, unter Schirm 1.923 [feldmann-2020-luecken-buchenurwald-kyjov, Abschnitt 3.1]. Im Solling waren es nach 23 Jahren in 30 m weiten Lücken 721 Buchen ab 0,5 m je 100 m², im Bestand 324 [lin-2014-luecken-kalkung-solling, Tab. 2].
+
 ### Freiflächen
 
 Auf den Schweizer Lotharflächen (tiefere Lagen) kamen 64 % der nach zehn Jahren lebenden Bäumchen in den ersten vier Jahren an, danach flachte die Zunahme ab. Auf den hoch gelegenen Vivianflächen waren es nur 16 %, dort zog sich der Einwuchs über 20 Jahre [brang-2015-langzeitforschung-sturmflaechen, S. 150–152]. Im Hochharz blieben Freiflächen auch nach über zehn Jahren unter 1.000 Fichten je ha [keidel-2008-regeneration-fichtenwald-harz, S. 189–190].
@@ -71,7 +84,11 @@ Diese Zuwächse gelten für Pflanzen, die über Jahre verfolgt wurden. Der Durch
 
 ### Konkurrenz am Boden
 
-Unter dichtem **Adlerfarn** (über 50 % Deckung) standen 121 Bäumchen je ha, sonst 1.909 [brang-2015-langzeitforschung-sturmflaechen, S. 150]. Für **Brombeere und Himbeere** ist nur die Richtung belegt: Mit ihrer Deckung sinkt die Dichte, sie erklärt aber höchstens ein Viertel der Unterschiede [wohlgemuth-2015-verjuengung-totholz-windwurf, S. 141]. Im Harz gilt das Wollige Reitgras als eine Ursache der spärlichen Fichtenverjüngung, ohne Angabe je Deckung [keidel-2008-regeneration-fichtenwald-harz, S. 194].
+Unter dichtem **Adlerfarn** (über 50 % Deckung) standen 121 Bäumchen je ha, sonst 1.909 [brang-2015-langzeitforschung-sturmflaechen, S. 150]. Mit der Deckung von **Brombeere und Himbeere** sinkt auf Sturmflächen die Dichte, sie erklärt aber höchstens ein Viertel der Unterschiede [wohlgemuth-2015-verjuengung-totholz-windwurf, S. 141]. Beziffert ist die Wirkung nur für die Traubeneiche in Lücken von 0,05–0,2 ha: Bei 50 % Deckung bleiben 40 % der Eichen, wenn die Brombeere schon im ersten Jahr so dicht steht, und 64 %, wenn sie es im fünften ist [kuehne-2020-eiche-femelhieb-brombeere, Tab. 4, eigene Rechnung]. Die Buche geht mit der Brombeere zurück, Ahorn und Esche kaum [angst-2004-windwurf-tiefere-lagen-schweiz, S. 59, 80–82]. Im Solling hielt eine Schlagflora aus Weidenröschen, Himbeere und Brombeere nach Kalkung die Buche rund 14 Jahre zurück; nach 23 Jahren stand dort ein Sechstel der Buchen der ungekalkten Lücke [lin-2014-luecken-kalkung-solling, Tab. 2]. Ein Zaun kann die Brombeere fördern: In Nordostfrankreich stieg sie im Zaun von 44 auf 66 % und die Bäumchen fielen fast ganz aus [laurent-2017-zaun-brombeere-buche]. Wer beim Hieb schon da ist, hat den Vorteil: Auf Kahlhieben der Kalkalpen kamen fast nur solche Pflanzen durch [elkateb-schoelch-mosandl-2009-waldbauverfahren-bergmischwald]. Unter der Vegetation im 30 m weiten Loch blieben dort nach fünf Jahren 4 % Licht, anfangs waren es in der Mitte 60 % [hoellerl-mosandl-2009-bergahorn-bergmischwald]. Im Harz gilt das Wollige Reitgras als eine Ursache der spärlichen Fichtenverjüngung, ohne Angabe je Deckung [keidel-2008-regeneration-fichtenwald-harz, S. 194].
+
+### Trockenjahre
+
+Im Dürresommer 2018 verloren in Nordbayern 65 % der Laubbäumchen ab 1,3 m Laub, 13 % alles. Buche und Birke litten am wenigsten, Eberesche und Hainbuche am meisten [beloiu-2020-duerre-laubbaeumchen, Abschnitt 3.1]. Wie viele starben, sagt die Arbeit nicht. In Křtiny fiel die Dichte in Lücken in Trockenjahren von 13.200–27.500 auf 400–2.500 je ha (Tabelle oben), ohne Vergleich mit feuchten Jahren [hammond-2020-lueckengroesse-krtiny].
 
 ## Zahlen
 
@@ -96,11 +113,14 @@ Sieh vor dem Hieb nach, was unter dem Schirm schon steht. Viele kleine Bäume do
 - **Ansamung** nach Öffnung: Zehnjahressumme 7.787 je ha, davon auf der Freifläche 64 % bis zum vierten Jahr, in Lücken gleichmäßiger verteilt. Pioniere getrennt nach Höhenlage und Samenbaumabstand.
 - **Höhenzuwachs** auf der Freifläche 60 % der Werte in der Tabelle oben, damit die mittlere Höhe nach zehn Jahren stimmt; in Lücken langsamer.
 - **Was das Bild im Folgejahr zeigen darf:** krautiges Grün und kniehohe Bäumchen aus Vorausverjüngung, falls vorhanden. Neue Bäume sind frühestens im zweiten bis dritten Jahr sichtbar, mannshohe ab etwa dem fünften, in kleinen Lücken später.
-- Nicht belegt und deshalb nicht umgesetzt: Minderung durch Brombeere und Reitgras je Deckung, Ansamung je Lichtstufe, Eberesche nach Zahl der Sitzwarten.
+- **Prüfwert Thüringen.** Dichten ab 50 und über 130 cm lassen sich an der Bundeswaldinventur prüfen (`vlf-bwi-th-*`). Sie streuen stark; das Modell sollte auch leere Lücken kennen.
+- **Brombeere.** Möglich ist ein Faktor exp(−k · Deckung) auf die Zahl, für Eiche k = 0,9 bis 1,8. Für Buche ist eine ähnliche Richtung belegt, für Ahorn und Esche keine Wirkung.
+- Nicht belegt und deshalb nicht umgesetzt: Minderung durch Reitgras je Deckung, Sterblichkeit in Trockenjahren, Ansamung je Lichtstufe, Eberesche nach Zahl der Sitzwarten.
 
 ## Offene Fragen
 
-- Zahl und Höhe der Verjüngung in Lücken von 0,05–0,1 ha im Thüringer Buchen- und Fichtenwald, jährlich ab dem ersten Jahr.
+- Zahl und Höhe der Verjüngung in Thüringer Lücken bekannter Größe und bekannten Alters (0,05–0,1 ha), jährlich ab dem ersten Jahr. Die Bundeswaldinventur gibt beides nicht her.
 - Ansamung und Höhenzuwachs der Kiefer auf Freiflächen im Mittelgebirge; Höhenzuwachs von Lärche und Douglasie.
 - Vollständige Zeitreihe der Kyrill-Flächen in Nordrhein-Westfalen über zehn Jahre (Wunschliste: Leder 2017).
-- Minderung der Verjüngung je Deckungsgrad von Brombeere und Reitgras.
+- Minderung der Verjüngung je Deckungsgrad von Reitgras; bei Brombeere für Buche, Fichte und Tanne.
+- Sterblichkeit von Sämlingen in Trockenjahren gegen feuchte Jahre, je Baumart und Lückengröße.
