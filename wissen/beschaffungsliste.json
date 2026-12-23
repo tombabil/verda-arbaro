@@ -18567,5 +18567,116 @@
     "suchhilfe": "ThüringenForst Forstförderung Hinweisschreiben 05.02.2026",
     "nachweis": "teilweise",
     "nachweis_quelle": "Genannt auf der Förderseite von ThüringenForst (Steckbrief thueringenforst-2026-forstfoerderung)"
+  },
+  {
+    "id": "bauling-2013-rotwild-solling-dynamik",
+    "abschnitt": "wild-jagd",
+    "vorrang": true,
+    "autoren": [
+      "Bauling, Steffen",
+      "Saborowski, Joachim",
+      "Rühe, Ferdinand"
+    ],
+    "jahr": 2013,
+    "titel": "Das Rotwild (Cervus elaphus L.) im Solling: Dynamik, Produktivität, Mortalität und Struktur von 1981 bis 1991",
+    "typ": "zeitschriftenartikel",
+    "sprache": "de",
+    "hindernis": "unbekannt",
+    "hindernis_detail": "Eintrag im Göttinger Repositorium hinter Bot-Schutz; freie Fassung nicht geprüft.",
+    "wofuer": "Zuwachs und Kälber je Alttier beim Rotwild in einem deutschen Mittelgebirge, abhängig von der Dichte; ersetzt den Verordnungszuwachs von 75 %.",
+    "suchhilfe": "\"Das Rotwild (Cervus elaphus L.) im Solling: Dynamik, Produktivität, Mortalität und Struktur von 1981 bis 1991\" Bauling 2013",
+    "nachweis": "teilweise",
+    "nachweis_quelle": "Repositoriumseintrag https://publications.goettingen-research-online.de/ID-69422 (nur über Suchmaschine gesehen)",
+    "zeitschrift": "Forstarchiv",
+    "band": "84",
+    "seiten": "131–143"
+  },
+  {
+    "id": "drechsler-1998-harzer-rotwildmarkierung",
+    "abschnitt": "wild-jagd",
+    "vorrang": true,
+    "autoren": [
+      "Drechsler, Heinrich"
+    ],
+    "jahr": 1998,
+    "titel": "Die Harzer Rotwildmarkierung",
+    "typ": "buch",
+    "sprache": "de",
+    "hindernis": "nur-gedruckt",
+    "hindernis_detail": "Eigenverlag, Herzberg, 114 S.",
+    "wofuer": "Todesursachen und Lebensdaten von 281 markierten Stück Rotwild; Grundlage für unbemerkte Verluste.",
+    "suchhilfe": "\"Die Harzer Rotwildmarkierung\" Drechsler 1998",
+    "nachweis": "teilweise",
+    "nachweis_quelle": "Zitiert im Literaturverzeichnis von Siefke und Stubbe 2012, https://www.zobodat.at/pdf/Beitr-Jagd-Wildforschung_37_0237-0260.pdf",
+    "anmerkung": "Vorname nicht am Werk geprüft."
+  },
+  {
+    "id": "stubbe-zoerner-1986-populationsumsatz-reh-hakel",
+    "abschnitt": "wild-jagd",
+    "vorrang": true,
+    "autoren": [
+      "Stubbe, Christoph",
+      "Zörner, H."
+    ],
+    "jahr": 1986,
+    "titel": "Der Populationsumsatz des Rehwildes im Wildforschungsgebiet Hakel",
+    "typ": "zeitschriftenartikel",
+    "sprache": "de",
+    "hindernis": "nur-gedruckt",
+    "hindernis_detail": "Unter der üblichen Adresse bei Zobodat nicht vorhanden (23.12.2026).",
+    "wofuer": "Sterberaten und Verbleib markierter Rehe nahe Thüringen; Originaldaten zur Hälfte, die nicht auf der Strecke erscheint.",
+    "suchhilfe": "\"Der Populationsumsatz des Rehwildes im Wildforschungsgebiet Hakel\" Stubbe 1986",
+    "nachweis": "teilweise",
+    "nachweis_quelle": "Zitiert im Literaturverzeichnis von Siefke und Stubbe 2012, https://www.zobodat.at/pdf/Beitr-Jagd-Wildforschung_37_0237-0260.pdf",
+    "zeitschrift": "Beiträge zur Jagd- und Wildforschung",
+    "band": "14",
+    "seiten": "182–194"
+  },
+  {
+    "id": "stubbe-1989-populationsumsatz-schwarzwild-ddr",
+    "abschnitt": "wild-jagd",
+    "vorrang": true,
+    "autoren": [
+      "Stubbe, Christoph",
+      "Mehlitz, S.",
+      "Peukert, R.",
+      "Goretzki, J.",
+      "Stubbe, W.",
+      "Meynhardt, H."
+    ],
+    "jahr": 1989,
+    "titel": "Lebensraumnutzung und Populationsumsatz des Schwarzwildes in der DDR",
+    "typ": "zeitschriftenartikel",
+    "sprache": "de",
+    "hindernis": "nur-gedruckt",
+    "hindernis_detail": "Unter der üblichen Adresse bei Zobodat nicht vorhanden (23.12.2026).",
+    "wofuer": "Verbleib von 3.344 markierten Sauen; Sterblichkeit für einen deutschen Nettozuwachs.",
+    "suchhilfe": "\"Lebensraumnutzung und Populationsumsatz des Schwarzwildes in der DDR\" Stubbe 1989",
+    "nachweis": "teilweise",
+    "nachweis_quelle": "Zitiert im Literaturverzeichnis von Siefke und Stubbe 2012, https://www.zobodat.at/pdf/Beitr-Jagd-Wildforschung_37_0237-0260.pdf",
+    "zeitschrift": "Beiträge zur Jagd- und Wildforschung",
+    "band": "16",
+    "seiten": "212–230"
+  },
+  {
+    "id": "schulze-2014-verbiss-thueringen-rumaenien",
+    "abschnitt": "wild-jagd",
+    "vorrang": true,
+    "autoren": [
+      "Schulze, Ernst-Detlef",
+      "u. a."
+    ],
+    "jahr": 2014,
+    "titel": "Ungulate browsing causes species loss in deciduous forests independent of community dynamics and silvicultural management in Central and Southeastern Europe",
+    "typ": "zeitschriftenartikel",
+    "sprache": "en",
+    "hindernis": "frei-von-hand",
+    "hindernis_detail": "Zeitschrift und Repositorium sperren automatische Abrufe; von Hand im Browser frei.",
+    "wofuer": "Verbiss und Artenverlust in Thüringer Laubwäldern; möglicher Beitrag zum Widerspruch zwischen Zaunversuchen und Leittriebverbiss.",
+    "suchhilfe": "\"Ungulate browsing causes species loss in deciduous forests independent of community dynamics and silvicultural management in Central and Southeastern Europe\" Schulze 2014",
+    "nachweis": "teilweise",
+    "nachweis_quelle": "https://doi.org/10.15287/afr.2014.273",
+    "zeitschrift": "Annals of Forest Research",
+    "doi": "10.15287/afr.2014.273"
   }
 ]

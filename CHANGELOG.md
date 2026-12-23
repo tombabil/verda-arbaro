@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Wissensbasis Wild: Zuwachs und Kitzverluste des Rehs aus vier Messgebieten, Anteil der Todesfälle auf der Jagdstrecke für vier Wildarten, Rotwildbestand im Thüringer Wald um 1998 und weitere Vergleichswerte zu Schwarzwild und Luchs (11 Quellen, 21 Kennzahlen).
 - Wild und Betrieb: Standkontrolle bei der Gesellschaftsjagd nicht mehr doppelt gezählt (Jagdleitung 25 statt 35 Stunden).
 - Nachrecherche Betrieb: KWM PLUS als nicht umgesetzt gekennzeichnet, Beanstandung von Betriebsplänen berichtigt, Waldgenossenschaften nach ThürWaldG §§ 44–57, steuerlicher Nutzungssatz bis 50 ha, TV-Forst-Entgelte und PEFC-Stichprobe 2025 belegt (5 Quellen, 4 Kennzahlen).
 - Verjüngung und Verbiss: Auswertung der Bundeswaldinventur berichtigt (Kreisradius bei Pflanzen von 20–50 cm; Eichenverbiss 23,0 statt 30,5 %, 8.106 statt 5.043 Pflanzen je ha). Aufschlag für Verbiss in Öffnungen nur noch bei Buche, Tanne, Eiche und Edellaub; Höhenverlust der Buche 0,7 statt 0,5 Jahre. Neu und wahlweise: Brombeerdeckung und Birkenabstand aus der Karte. Ergebnisse mit Wild ändern sich leicht.

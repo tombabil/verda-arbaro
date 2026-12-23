@@ -19,7 +19,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 785**, davon 257 mit Vorrang; 326 mit DOI, 83 mit ISBN, 102 mit freier Fassung.
+**Werke gesamt: 790**, davon 262 mit Vorrang; 327 mit DOI, 83 mit ISBN, 102 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
@@ -27,7 +27,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Wachstum, Ertrag, Standort und Relief | 30 | 3 |
 | Boden, Wasser und Kohlenstoff | 35 | 11 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 43 | 14 |
-| Wild, Jagd, Verbiss und Schäle | 222 | 92 |
+| Wild, Jagd, Verbiss und Schäle | 227 | 97 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 90 | 35 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 22 | 3 |
 | Arten, Totholz, Naturschutz und Rewilding | 119 | 40 |
@@ -37,27 +37,27 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Nachweis | Werke |
 |---|---:|
 | verifiziert | 424 |
-| teilweise bestätigt | 260 |
+| teilweise bestätigt | 265 |
 | unbestätigt | 101 |
 
 | Hindernis | Werke |
 |---|---:|
 | Bezahlschranke | 235 |
-| nur gedruckt | 150 |
-| frei, von Hand abrufbar | 229 |
+| nur gedruckt | 153 |
+| frei, von Hand abrufbar | 230 |
 | nicht veröffentlicht | 46 |
-| Zugang ungeklärt | 125 |
+| Zugang ungeklärt | 126 |
 
 | Typ | Werke |
 |---|---:|
 | amtlich | 116 |
 | bericht | 75 |
-| buch | 86 |
+| buch | 87 |
 | buchkapitel | 20 |
 | datensatz | 18 |
 | dissertation | 19 |
 | sonstiges | 46 |
-| zeitschriftenartikel | 405 |
+| zeitschriftenartikel | 409 |
 
 ## Legende
 
@@ -308,6 +308,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: frei, von Hand abrufbar (Laut Crossref unter CC BY 3.0 frei; das Verlags-PDF verweigert den automatischen Abruf (HTTP 403); nicht in Europe PMC.). Wofür: GPS-Daten von Rotwild, Reh, Schwarzwild und Luchs im Böhmerwald: Meidung von Straßen, Querungszeiten in der Dämmerung, Unterschiede nach Verkehrsaufkommen. Nötig für Querungsraten und Straßenwirkung im Wildmodul (Thema Barrieren), für die keine Rotwild-Zahl vorliegt.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/oik.10433 (Titel, Autoren, Artikelnummer, Lizenz).
   Suche: `"Risk response towards roads is consistent across multiple species" Bastianelli Oikos 2024` · Kennung: `bastianelli-2024-strassen-risiko-huftiere`
+- **Bauling, Steffen; Saborowski, Joachim; Rühe, Ferdinand (2013):** Das Rotwild (Cervus elaphus L.) im Solling: Dynamik, Produktivität, Mortalität und Struktur von 1981 bis 1991. *Forstarchiv* 84: 131–143.
+  Hindernis: Zugang ungeklärt (Eintrag im Göttinger Repositorium hinter Bot-Schutz; freie Fassung nicht geprüft.). Wofür: Zuwachs und Kälber je Alttier beim Rotwild in einem deutschen Mittelgebirge, abhängig von der Dichte; ersetzt den Verordnungszuwachs von 75 %.
+  Nachweis: teilweise bestätigt – Repositoriumseintrag https://publications.goettingen-research-online.de/ID-69422 (nur über Suchmaschine gesehen).
+  Suche: `"Das Rotwild (Cervus elaphus L.) im Solling: Dynamik, Produktivität, Mortalität und Struktur von 1981 bis 1991" Bauling 2013` · Kennung: `bauling-2013-rotwild-solling-dynamik`
 - **Bieber, Claudia; Ruf, Thomas (2005):** Population dynamics in wild boar Sus scrofa: ecology, elasticity of growth rate and implications for the management of pulsed resource consumers. *Journal of Applied Ecology* 42(6): 1203–1213.
   DOI [10.1111/j.1365-2664.2005.01094.x](<https://doi.org/10.1111/j.1365-2664.2005.01094.x>) · freie Fassung <https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1365-2664.2005.01094.x>
   Hindernis: frei, von Hand abrufbar (Verlagsfassung frei (bronze), automatischer Abruf lieferte Cloudflare-Prüfseite). Wofür: Lebenstafeln (Überleben, Reproduktion) für schlechte/mittlere/gute Bedingungen; Matrixmodell des Wildmoduls; Empfehlung gegen Zufütterung.
@@ -390,6 +394,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Literaturangabe [2] in Meyer & Richter 2013, AFZ-DerWald 3/2013, https://www.nw-fva.de/fileadmin/nwfva/publikationen/pdf/meyer_2013_einfluss_des.pdf.
   Anmerkung: Vornamen nicht ermittelt; Crossref-Suche am 21.12.2026 ohne Treffer.
   Suche: `"Einfluss des Wildes auf die Entwicklung der Naturverjüngung im Landeswald Brandenburgs" Degenhardt 2011` · Kennung: `degenhardt-2011-kontrollzaunverfahren-brandenburg`
+- **Drechsler, Heinrich (1998):** Die Harzer Rotwildmarkierung.
+  Hindernis: nur gedruckt (Eigenverlag, Herzberg, 114 S.). Wofür: Todesursachen und Lebensdaten von 281 markierten Stück Rotwild; Grundlage für unbemerkte Verluste.
+  Nachweis: teilweise bestätigt – Zitiert im Literaturverzeichnis von Siefke und Stubbe 2012, https://www.zobodat.at/pdf/Beitr-Jagd-Wildforschung_37_0237-0260.pdf.
+  Anmerkung: Vorname nicht am Werk geprüft.
+  Suche: `"Die Harzer Rotwildmarkierung" Drechsler 1998` · Kennung: `drechsler-1998-harzer-rotwildmarkierung`
 - **Duschner, Sebastian (2025):** Vom Welpen zum fertigen Jagdhund: So teuer ist die Ausbildung wirklich. *PIRSCH (online)*.
   Fundort <https://www.pirsch.de/jagdpraxis/jagdhunde/vom-welpen-zum-fertigen-jagdhund-so-teuer-ist-die-ausbildung-wirklich-41662>
   Hindernis: Bezahlschranke (PIRSCH Plus; frei nur der Vorspann (Kostenaufstellung Vorstehhund bis VGP, Erfahrungs- und Durchschnittswerte)). Wofür: Kostenaufstellung Welpe bis Verbandsgebrauchsprüfung (Kauf, Kurse, Prüfungen, Unterhalt) als Praxisangabe zum Abgleich mit den belegten Einzelposten.
@@ -675,6 +684,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.3188/szf.2003.0314.
   Anmerkung: Zweite DOI bei e-periodica: 10.5169/seals-1098190.
   Suche: `"Mehrstufige Verjüngungskontrollen und Grenzwerte für die Verbissintensität" Rüegg Nigg 2003` · Kennung: `rueegg-2003-verjuengungskontrollen-grenzwerte`
+- **Schulze, Ernst-Detlef; u. a. (2014):** Ungulate browsing causes species loss in deciduous forests independent of community dynamics and silvicultural management in Central and Southeastern Europe. *Annals of Forest Research*.
+  DOI [10.15287/afr.2014.273](<https://doi.org/10.15287/afr.2014.273>)
+  Hindernis: frei, von Hand abrufbar (Zeitschrift und Repositorium sperren automatische Abrufe; von Hand im Browser frei.). Wofür: Verbiss und Artenverlust in Thüringer Laubwäldern; möglicher Beitrag zum Widerspruch zwischen Zaunversuchen und Leittriebverbiss.
+  Nachweis: teilweise bestätigt – https://doi.org/10.15287/afr.2014.273.
+  Suche: `"Ungulate browsing causes species loss in deciduous forests independent of community dynamics and silvicultural management in Central and Southeastern Europe" Schulze 2014` · Kennung: `schulze-2014-verbiss-thueringen-rumaenien`
 - **Stankowich, Theodore; Coss, Richard G. (2006):** Effects of risk assessment, predator behavior, and habitat on escape behavior in Columbian black-tailed deer. *Behavioral Ecology* 18(2): 358–367.
   DOI [10.1093/beheco/arl086](<https://doi.org/10.1093/beheco/arl086>) · Fundort <https://doi.org/10.1093/beheco/arl086>
   Hindernis: Bezahlschranke (Verlagsseite lehnte den Abruf ab (403, 23.12.2026).). Wofür: Einfluss von Geschwindigkeit und Richtung der Annäherung auf die Fluchtdistanz; prüft za-sinn-bewegung.
@@ -691,6 +705,14 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: frei, von Hand abrufbar (Open Access (CC BY 4.0 laut Crossref); Verlagsseite beim automatischen Abruf durch Zugangsprüfung gesperrt, nicht umgangen). Wofür: Neuere bayerische Feldmessung zur Wirkung von Vergrämung und zur Zahl vermähter Kitze; Fortsetzung von lfl-2020-wildtierrettung-maehtod.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/2688-8319.70100.
   Suche: `"Visual-acoustic wildlife deterrents" roe deer fawns Stehr 2025` · Kennung: `stehr-2025-vergraemung-maehtod-rehkitze`
+- **Stubbe, Christoph; Zörner, H. (1986):** Der Populationsumsatz des Rehwildes im Wildforschungsgebiet Hakel. *Beiträge zur Jagd- und Wildforschung* 14: 182–194.
+  Hindernis: nur gedruckt (Unter der üblichen Adresse bei Zobodat nicht vorhanden (23.12.2026).). Wofür: Sterberaten und Verbleib markierter Rehe nahe Thüringen; Originaldaten zur Hälfte, die nicht auf der Strecke erscheint.
+  Nachweis: teilweise bestätigt – Zitiert im Literaturverzeichnis von Siefke und Stubbe 2012, https://www.zobodat.at/pdf/Beitr-Jagd-Wildforschung_37_0237-0260.pdf.
+  Suche: `"Der Populationsumsatz des Rehwildes im Wildforschungsgebiet Hakel" Stubbe 1986` · Kennung: `stubbe-zoerner-1986-populationsumsatz-reh-hakel`
+- **Stubbe, Christoph; Mehlitz, S.; Peukert, R.; Goretzki, J.; Stubbe, W.; Meynhardt, H. (1989):** Lebensraumnutzung und Populationsumsatz des Schwarzwildes in der DDR. *Beiträge zur Jagd- und Wildforschung* 16: 212–230.
+  Hindernis: nur gedruckt (Unter der üblichen Adresse bei Zobodat nicht vorhanden (23.12.2026).). Wofür: Verbleib von 3.344 markierten Sauen; Sterblichkeit für einen deutschen Nettozuwachs.
+  Nachweis: teilweise bestätigt – Zitiert im Literaturverzeichnis von Siefke und Stubbe 2012, https://www.zobodat.at/pdf/Beitr-Jagd-Wildforschung_37_0237-0260.pdf.
+  Suche: `"Lebensraumnutzung und Populationsumsatz des Schwarzwildes in der DDR" Stubbe 1989` · Kennung: `stubbe-1989-populationsumsatz-schwarzwild-ddr`
 - **Stubbe, Christoph; Goretzki, Jürgen (1991):** Höhe und Bedeutung der Defäkationsrate beim Damwild zur Ermittlung der Wilddichte. *Zeitschrift für Jagdwissenschaft* 37(4): 273–277.
   DOI [10.1007/bf02239734](<https://doi.org/10.1007/bf02239734>) · ISSN 0044-2887 · Fundort <https://doi.org/10.1007/bf02239734>
   Hindernis: Bezahlschranke. Wofür: Herkunft der im Eberswalder Losungszählverfahren (Thüringen, Mecklenburg-Vorpommern) verwendeten Defäkationsraten; klärt den Widerspruch zu den britischen Werten (Damwild 24 gegenüber 21,4–25).
