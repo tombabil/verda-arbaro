@@ -115,14 +115,47 @@ export const SCHWARZWILDSTAENDE = {
 };
 
 /**
+ * Zuwachsfassungen (sa-fassung-gemessen). 'verordnung' (Standard): Zuwachs der Jagdverordnung, keine unbemerkten Verluste.
+ * 'gemessen': Zuwachs aus Messungen und unbemerkte Verluste als Anteil u aller Todesfälle nach Beginn der Jagdzeit;
+ * der Bestand folgt daraus so, dass die Strecke gleich bleibt (README, Zuwachsfassung). Dam- und Muffelwild bleiben, wie
+ * sie sind: Es gibt weder gemessenen Zuwachs noch eine Referenzdichte.
+ */
+export const ZUWACHSFASSUNGEN = ['verordnung', 'gemessen'];
+/** Stufen der unbemerkten Verluste: unteres Ende der Spanne, Mittelwert, oberes Ende. */
+export const VERLUSTSTUFEN = ['niedrig', 'mittel', 'hoch'];
+const UNBEMERKT = { reh: 'sa-fassung-unbemerkt-reh', rot: 'sa-fassung-unbemerkt-rot', schwarz: 'sa-fassung-unbemerkt-schwarz' };
+
+/** Anteil u der unbemerkten Todesfälle je Art aus einer Stufe oder aus Zahlen je Art (fehlende Art: Mittelwert). */
+function unbemerkteAnteile(wahl) {
+  const zahlen = wahl && typeof wahl === 'object';
+  if (!zahlen && !VERLUSTSTUFEN.includes(wahl)) throw new Error(`Wildmodul: unbekannte Stufe unbemerkter Verluste ${wahl}`);
+  const fremd = zahlen && Object.keys(wahl).find((k) => !UNBEMERKT[k]);
+  if (fremd) throw new Error(`Wildmodul: für ${fremd} gibt es keinen Regler der unbemerkten Verluste`);
+  return Object.fromEntries(Object.entries(UNBEMERKT).map(([art, id]) => {
+    const { wert, spanne: [unten, oben] } = eintrag(id);
+    const u = zahlen ? wahl[art] ?? wert : { niedrig: unten, mittel: wert, hoch: oben }[wahl];
+    if (!(u >= unten && u <= oben)) throw new Error(`Wildmodul: unbemerkte Verluste ${art} nur von ${unten} bis ${oben}`);
+    return [art, u];
+  }));
+}
+
+/**
  * Baut den Parametersatz des Moduls. `ueberschreibungen` ersetzt einzelne Felder (flach je Block),
  * z. B. { verbiss: { verduennungExponent: 0 } } – für Spielregler und Tests.
  * `optionen.schwarzwildStand`: '2024' (Standard), '2013' oder '2024-alt' (SCHWARZWILDSTAENDE).
+ * `optionen.zuwachsfassung`: 'verordnung' (Standard) oder 'gemessen' (ZUWACHSFASSUNGEN), nur mit Schwarzwildstand '2024'.
+ * `optionen.unbemerkteVerluste` (nur 'gemessen'): 'niedrig' | 'mittel' (Standard) | 'hoch' oder { reh, rot, schwarz } als
+ *   Anteil der Todesfälle nach Beginn der Jagdzeit, innerhalb der Spannen von sa-fassung-unbemerkt-*.
  */
 export function erzeugeParameter(ueberschreibungen = {}, optionen = {}) {
   const schwarzStand = SCHWARZWILDSTAENDE[optionen.schwarzwildStand ?? '2024'];
   if (!schwarzStand) throw new Error(`Wildmodul: unbekannter Schwarzwildstand ${optionen.schwarzwildStand}`);
   vermerke('sa-schwarz-stand', 'sa-altstand-2013', 'sa-altstand-2024-alt', 'sa-altstand-verbiss');
+  const fassung = optionen.zuwachsfassung ?? 'verordnung';
+  if (!ZUWACHSFASSUNGEN.includes(fassung)) throw new Error(`Wildmodul: unbekannte Zuwachsfassung ${fassung}`);
+  if (fassung === 'gemessen' && schwarzStand.fest) throw new Error('Wildmodul: Die Zuwachsfassung gemessen gibt es nur mit dem Schwarzwildstand 2024');
+  if (fassung === 'verordnung' && optionen.unbemerkteVerluste != null) throw new Error('Wildmodul: unbemerkteVerluste gehört zur Zuwachsfassung gemessen');
+  vermerke('sa-fassung-gemessen', 'sa-fassung-zuwachs-reh', 'wd-rot-zuwachs-nutzbar-th', ...Object.values(UNBEMERKT));
   const {
     jagdflaeche, rehstrecke, schwarzstrecke, schwarzzuwachs,
   } = schwarzStand.fest ? eintrag(schwarzStand.fest).wert : {
@@ -245,6 +278,25 @@ export function erzeugeParameter(ueberschreibungen = {}, optionen = {}) {
   // Referenzdichte (Frühjahr, Stück/100 ha) und Fallwildrate aus dem Gleichgewicht (README Gl. P5–P6).
   const c = z('sa-kapazitaet-vielfaches');
   const k0 = 1 - Math.pow(1 / c, z('sa-kapazitaet-exponent'));
+  if (fassung === 'gemessen') {
+    const u = unbemerkteAnteile(optionen.unbemerkteVerluste ?? 'mittel');
+    // Zuwachs je Stück des Frühjahrs bis zum Beginn der Jagdzeit, bei Referenzdichte. Reh und Rotwild: je weibliches
+    // Stück gemessen, bei der Dichte des Gebiets, also ohne nochmalige Dämpfung. Schwarzwild: Der Messwert ist netto
+    // nach den unbemerkten Verlusten und aus einem wachsenden Bestand; die Verluste kommen hinzu, die Dichte bleibt.
+    const brutto = {
+      reh: pz('sa-fassung-zuwachs-reh') * wj,
+      rot: pz('wd-rot-zuwachs-nutzbar-th') * wj,
+      schwarz: schwarzzuwachs / 100 * k0 / (1 - u.schwarz),
+    };
+    const zuwachsKennung = { reh: 'sa-fassung-zuwachs-reh', rot: 'wd-rot-zuwachs-nutzbar-th', schwarz: schwarzStand.zuwachs };
+    for (const [art, b] of Object.entries(brutto)) {
+      const a = arten[art];
+      a.zuwachsrate = b / wj / k0;
+      a.sterblichkeit = u[art] * b / (1 + u[art] * b); // m/(1 − m) = u · Zuwachs je Stück
+      a.nutzbarerZuwachs = (1 - u[art]) * b; // Strecke je Stück des Frühjahrs, für die Streckenrückrechnung
+      a.kennungen = { ...a.kennungen, zuwachs: zuwachsKennung[art], unbemerkt: UNBEMERKT[art] };
+    }
+  }
   for (const a of Object.values(arten)) {
     const streckeJeBestand = a.zuwachsrate * wj * k0 + 1 - 1 / (1 - a.sterblichkeit); // S/N im Gleichgewicht
     a.referenzdichte = a.streckendichte == null ? null : a.streckendichte / streckeJeBestand;

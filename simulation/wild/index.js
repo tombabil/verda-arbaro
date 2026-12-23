@@ -9,7 +9,7 @@ import { verbiss } from './verbiss.js';
 import { schaele } from './schaele.js';
 import { verbissgutachten } from './gutachten.js';
 
-export { PARAMETER, erzeugeParameter, eintrag, herkunft, zahl, BAUMARTEN, WILDARTEN, ROTWILDGEBIETE } from './parameter.js';
+export { PARAMETER, erzeugeParameter, eintrag, herkunft, zahl, BAUMARTEN, WILDARTEN, ROTWILDGEBIETE, ZUWACHSFASSUNGEN, VERLUSTSTUFEN } from './parameter.js';
 export {
   erzeugeRevier, wildJahr, dichten, austauschanteil, artVorhanden, standardDichte, kapazitaet, kapazitaetsfaktor,
   gleichgewichtsAbschuss, LANDSCHAFTEN, austauschflaeche, abwandererVerlassen, abwanderungsanteil, praedationJeArt,

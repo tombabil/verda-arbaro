@@ -1568,6 +1568,55 @@
       "status": "spielannahme",
       "begruendung": "Kein Wissensstand, sondern Bestandsschutz wie sa-altstand-2013. Die Zahlen sind überholt: Pflanzen von 20–50 cm waren immer mit 2 m Kreisradius hochgerechnet, der Aufschlag in Öffnungen folgte einer einzelnen Untersuchung. Sie dürfen nicht nachgeführt werden (Prüfsumme in zusatz.test.js).",
       "ersetzen_durch": "Entfällt, sobald keine so alten Spielstände mehr geladen werden"
+    },
+    {
+      "id": "sa-fassung-gemessen",
+      "groesse": "Zuwachsfassung „gemessen“: Zuwachs aus Messungen, unbemerkte Verluste und Bestand gemeinsam geeicht",
+      "wert": "S = (1 − u) · Z; Bestand = Strecke / ((1 − u) · z)",
+      "einheit": "Gleichung (S Strecke mit Fallwild, Z Zuwachs bis zum Beginn der Jagdzeit, z = Z je Stück des Frühjahrs, u Anteil unbemerkter Todesfälle)",
+      "status": "spielannahme",
+      "begruendung": "Im stabilen Bestand sterben im Jahr so viele Tiere, wie bis zur Jagdzeit zuwachsen; die Strecke ist der bemerkte Teil davon. Kitze, die vorher sterben, stecken schon im gemessenen Zuwachs und zählen in u nicht mit, sonst wären sie doppelt gezählt. Gemessener Zuwachs enthält die Dämpfung durch die Dichte des Gebiets; er gilt deshalb bei Referenzdichte ohne weiteren Abzug. Die Strecke bleibt, wie sie beobachtet ist. Nicht Vorgabe: Zuwachs und Verluste stammen aus fremden Gebieten und älteren Studien.",
+      "ersetzen_durch": "Zuwachs, Bestand und Strecke aus demselben Thüringer Gebiet"
+    },
+    {
+      "id": "sa-fassung-zuwachs-reh",
+      "groesse": "Zuwachs Rehwild bis zum Beginn der Jagdzeit je weiblichem Stück des Frühjahrs (Fassung „gemessen“)",
+      "wert": 90,
+      "spanne": [66.5, 95],
+      "einheit": "% des weiblichen Frühjahrsbestands je Jahr",
+      "status": "spielannahme",
+      "begruendung": "Messungen: 95 % bis zum 1. September auf der Schwäbischen Alb (wd-reh-kitze-je-weibchen-borgerhau), 66,5 % bis November in Westpolen (wd-reh-zuwachs-zielonka). Nur die erste endet mit dem Beginn der Jagdzeit; der polnische Wert enthält Verluste aus der Jagdzeit und ist deshalb Untergrenze. Gewählt ist der Wert, bei dem das Zusatzmodul rehbestand ein Kitzüberleben von rund 73 % braucht; gemessen sind 66 % (wd-reh-kitzverlust-norwegen-jagdzeit) bis 78 % (wd-reh-kitzueberleben-borgerhau-markiert). Mit 95 % wären es 79 %, knapp über der höchsten Messung.",
+      "ersetzen_durch": "Kitze je weibliches Stück im September aus Thüringer Revieren"
+    },
+    {
+      "id": "sa-fassung-unbemerkt-reh",
+      "groesse": "Anteil der Todesfälle beim Rehwild nach Beginn der Jagdzeit, die in keiner Strecke erscheinen (Fassung „gemessen“)",
+      "wert": 0.17,
+      "spanne": [0, 0.335],
+      "einheit": "Anteil",
+      "status": "spielannahme",
+      "begruendung": "Obergrenze: Im Hakel lagen 50,9 % der gestorbenen markierten Rehe auf der Strecke (wd-reh-anteil-tote-auf-strecke). Mit 23,5 % Fallwild in der Strecke (wi-fallwild-anteil-strecke-reh-ni) sind 66,5 % bemerkt, 33,5 % nicht. Dort zählt jeder unbekannte Verbleib als Tod, auch Abwanderung und Kitze vor der Jagdzeit. Mittelwert: In zwei gezäunten Gebieten blieben 10 von 62 und 13 von 77 toten Tieren verschollen, 16 und 17 % (siefke-stubbe-2012-mortalitaet-schalenwild, S. 243–244); beide waren stärker überwacht als ein normales Revier. Untergrenze: wie in der Vorgabe keine unbemerkten Verluste.",
+      "ersetzen_durch": "Verbleib besenderter Rehe in einem normal bejagten deutschen Revier"
+    },
+    {
+      "id": "sa-fassung-unbemerkt-rot",
+      "groesse": "Anteil der Todesfälle beim Rotwild nach Beginn der Jagdzeit, die in keiner Strecke erscheinen (Fassung „gemessen“)",
+      "wert": 0.175,
+      "spanne": [0, 0.44],
+      "einheit": "Anteil",
+      "status": "spielannahme",
+      "begruendung": "Obergrenze: Im Westharz lagen 52,7 % der gestorbenen markierten Tiere auf der Strecke (wd-rot-anteil-tote-auf-strecke). Mit 6,1 % Fallwild in der Strecke (wi-fallwild-anteil-strecke-rot-ni) sind 56 % bemerkt, 44 % nicht; gefunden wurde dort weit mehr Fallwild, als Jagdstatistiken nennen. Mittelwert: Mitte der 15–20 % besenderter Tiere, die spurlos verschwanden (mündliche Angabe in siefke-stubbe-2012-mortalitaet-schalenwild, S. 251). Untergrenze: wie in der Vorgabe keine unbemerkten Verluste.",
+      "ersetzen_durch": "Verbleib besenderten Rotwilds in Thüringen"
+    },
+    {
+      "id": "sa-fassung-unbemerkt-schwarz",
+      "groesse": "Anteil der Todesfälle beim Schwarzwild nach Beginn der Jagdzeit, die in keiner Strecke erscheinen (Fassung „gemessen“)",
+      "wert": 0.56,
+      "spanne": [0.535, 0.587],
+      "einheit": "Anteil",
+      "status": "spielannahme",
+      "begruendung": "Aus 39,9–45 % der markierten Tiere auf der Strecke (wd-schwarz-anteil-tote-auf-strecke) und 3,3 % Fallwild in der Strecke (wi-fallwild-anteil-strecke-schwarz-ni): 1 − 0,45/0,967 bis 1 − 0,399/0,967. Der Wert liegt in der Mitte und passt zum Abstand zwischen möglichem Zuwachs von 262 % (wd-schwarz-zuwachs-potenzial-niedersachsen) und gemessenem Nettozuwachs von 115,2 %: 1 − 115,2/262 = 0,56. Der Nettozuwachs enthält diese Verluste schon; der Regler ändert deshalb nicht die Dichte, nur den Umsatz.",
+      "ersetzen_durch": "Verbleib besenderter Sauen und Zuwachs aus demselben Gebiet"
     }
   ]
 }

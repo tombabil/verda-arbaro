@@ -703,3 +703,79 @@ Beide Änderungen heben sich bei der Buche auf. Die Zaunversuche zeigen bei alle
 - Wirkung der Zaunversuche (20.3).
 
 `node --test simulation/wild/test/*.test.js`: 127 Prüfungen, 127 bestanden (neu 1).
+
+## 21. Zuwachsfassung „gemessen“ (23.12.2026)
+
+### 21.1 Anlass
+
+Vier Belege passten nicht zusammen: Von markierten Tieren lag nur rund die Hälfte auf der Strecke, das Modul kannte aber keine unbemerkten Verluste. Der Rehzuwachs der Verordnung (120 %) liegt über den Messungen (45–95 %). Das Zusatzmodul Rehbestand brauchte ein Kitzüberleben von 0,95 statt 0,66–0,78. Und Wild wirkt im Modell schwächer als in Zaunversuchen. Die Vorgabe bleibt unverändert; dazu kommt eine wählbare zweite Fassung.
+
+### 21.2 Rechenweg
+
+Im stabilen Bestand ist Zuwachs = Strecke + unbemerkte Verluste. Mit z (Zuwachs je Stück im Frühjahr bis zum Beginn der Jagdzeit) und u (unbemerkter Anteil der Todesfälle danach) folgt N = S/((1 − u) · z).
+
+- **Reh:** z = 0,90/2 = 0,45. u = 0,17: N = 2,94/(0,83 · 0,45) = 7,87.
+- **Rotwild:** z = 0,60/2 = 0,30. u = 0,175: N = 1,41/(0,825 · 0,30) = 5,70.
+- **Schwarzwild:** Der gemessene Zuwachs von 115,2 % ist netto, denn er stammt aus zwei Zählungen und der Strecke dazwischen. Die Verluste kommen deshalb zum Zuwachs hinzu, statt vom Bestand abzugehen: N bleibt 2,37/1,024 = 2,31.
+
+Drei Doppelzählungen sind vermieden: Kitze, die vor der Jagdzeit sterben, stecken im Zuwachs und nicht in u. Der Messwert bei Reh und Rotwild wird nicht noch einmal mit der Dichte gedämpft; eine frühere Überschlagsrechnung tat das. Fallwild bleibt Teil der Strecke.
+
+Der Rehzuwachs von 90 % ist gewählt, nicht gemessen. Die einzige Messung, die mit dem Beginn der Jagdzeit endet, liegt bei 95 %; damit bräuchte das Zusatzmodul ein Kitzüberleben von 0,79, knapp über der höchsten Messung. Bei 90 % sind es 0,73.
+
+### 21.3 Beide Fassungen
+
+| Größe | Vorgabe | gemessen, niedrig | gemessen, mittel | gemessen, hoch | gemessen im Feld |
+|---|---|---|---|---|---|
+| Reh je 100 ha | 5,51 | 6,53 | 7,87 | 9,82 | 3,95 (Ziegelroda) |
+| Rotwild je 100 ha Einstandsgebiet | 4,23 | 4,70 | 5,70 | 8,39 | 3,7 (Losung 1998) |
+| Schwarzwild je 100 ha | 2,31 | 2,31 | 2,31 | 2,31 | 2,6 (1,5–3,7; Brandenburg) |
+| Strecke Reh / Rot / Schwarz | 2,94 / 1,41 / 2,37 | gleich | gleich | gleich | – |
+| unbemerkte Verluste Reh / Rot / Schwarz je 100 ha | 0 / 0 / 0 | 0 / 0 / 2,73 | 0,60 / 0,30 / 3,02 | 1,48 / 1,11 / 3,37 | – |
+| Kitzüberleben bis zur Jagdzeit | 0,95 | 0,73 | 0,73 | 0,73 | 0,66–0,78 |
+| Verbiss Landesmittel: Eiche / Edellaub / Buche / Tanne in % | 23,0 / 23,4 / 11,1 / 14,5 | gleich | gleich | gleich | Eichpunkt |
+| Verbiss Eiche bei festen 5,51 Rehen in % | 20,8 | 18,2 | 15,3 | 11,8 | – |
+| Neuschäle Fichte bei Referenzdichte in % | 5,2 | 5,2 | 5,2 | 5,2 | Eichpunkt |
+| Neuschäle Fichte bei festen 4 Stück Rotwild in % | 4,9 | 4,4 | 3,7 | 2,5 | – |
+| Wolf, Stufe mittel: Rate Reh / Rot / Schwarz in % | 12,3 / 1,7 / 4,1 | 10,4 / 1,5 / 4,1 | 8,6 / 1,3 / 4,1 | 6,9 / 0,9 / 4,1 | – |
+| Luchs, Stufe mittel: Rate Reh in % | 9,5 | 8,0 | 6,6 | 5,3 | 11 (Schweden) |
+| Ansitz Reh, 3,3 h abends: Anblick / Erlegung in % | 28,3 / 9,2 | gleich | gleich | gleich | Eichpunkt |
+| Reh nach 10 Jahren ohne Abschuss, 300 ha, Vielfaches der Referenz | 2,05 | 1,97 | 1,74 | 1,53 | – |
+
+Verbiss, Schäle und Ansitz sind im Modell an der Referenzdichte geeicht. Steigt sie, steigt der Bezug mit. Die Zahl der Risse hängt nicht von der Fassung ab; der Anteil des Wolfs an allen Todesfällen sinkt bei Stufe mittel von 11 auf 7 %, weil die unbemerkten dazukommen.
+
+### 21.4 Gegenprobe an gemessenen Beständen mit bekannter Strecke
+
+Im Pfälzerwald sind Dichte und Strecke derselben Fläche bekannt. Aus der Strecke zurückgerechnet:
+
+| Fall | Strecke je 100 ha | gemessen | Vorgabe | gemessen, mittel |
+|---|---|---|---|---|
+| Reh 2015–2018 | rund 3 | 6,5–7,3 | 5,6 | 8,0 |
+| Reh 2011 | 1,6–2,4 | 4,5 | 3,0–4,5 | 4,3–6,4 |
+| Rotwild | 1,0–1,3 | 3,3–3,7 | 3,0–3,9 | 4,0–5,3 |
+| Schwarzwild | 2,4 | 4,5–5,0 | 2,3 | 2,3 |
+
+Beim Reh liegt die Vorgabe etwa so weit zu niedrig wie die zweite Fassung zu hoch; am besten passt die Stufe niedrig (6,7 und 3,6–5,3). Beim Rotwild trifft die Vorgabe. Beim Schwarzwild sind beide zu niedrig. Ziegelroda (3,95 Rehe) spricht gegen die zweite Fassung. Es ist aber ein einzelnes Gebiet ohne veröffentlichte Rehstrecke, und Wärmebildzählungen lagen anderswo bei 58–88 % der Kotgenetik (`bs-waermebild-boden-gegen-genetik`).
+
+### 21.5 Zaunversuche
+
+Verhältnis ohne zu mit Zaun nach 5 Jahren, je fünf Läufe, Freifläche; Höhe nach 5 und 7 Jahren:
+
+| Fassung, Rehdichte | Höhe Buche | Buche über 1,3 m | Edellaub / Eiche / Tanne über 1,3 m | alle, in Lücken |
+|---|---|---|---|---|
+| Vorgabe, 5,51 | 0,95 / 0,94 | 0,90 | 0,68 / 0,68 / 0,62 | 0,89 |
+| gemessen, 7,87 | 0,95 / 0,94 | 0,90 | 0,68 / 0,67 / 0,61 | 0,89 |
+| Vorgabe, doppelt (11,0) | 0,94 / 0,94 | 0,88 | 0,63 / 0,63 / 0,56 | 0,88 |
+| gemessen, doppelt (15,7) | 0,94 / 0,94 | 0,88 | 0,63 / 0,63 / 0,56 | 0,87 |
+| gemessen im Feld | 0,76 / 0,84 | 0,63 | Bergahorn 0,26 | 0,40 |
+
+Der Widerspruch wird nicht kleiner. Mehr Wild im Landesmittel ändert den Verbiss nicht, weil die Verbissprozente der Inventur feststehen, und selbst die doppelte Dichte ändert wenig. Die Ursache liegt also nicht im Bestand, sondern in der Wirkung je Verbiss oder in Verbiss, den die Inventur nicht erfasst.
+
+### 21.6 Einordnung
+
+Vorgabe bleibt die Verordnungsfassung. Sie trifft Rotwild und Ziegelroda besser, und die zweite Fassung verbessert weder Zaunversuche noch Schwarzwild. Für die zweite Fassung sprechen der gemessene Zuwachs und das Kitzüberleben; sie gehört zum Zusatzmodul Rehbestand und zeigt, wie unsicher der Bestand ist (Reh 5,5–9,8 je 100 ha bei gleicher Strecke). Zu wechseln wäre, wenn aus einem Thüringer Gebiet Strecke, Dichte und Kitze je weibliches Stück zusammen vorliegen und S/N beim Reh unter 0,45 liegt.
+
+### 21.7 Prüfungen
+
+Neu: Prüfsumme der Vorgabe (Stand vor dem Einbau), Stückbilanz und gleiche Strecke je Stufe, belegte Bereiche, Regler und falsche Eingaben, Streckenrückrechnung, Kitzüberleben. Die Streckenrückrechnung teilt in der zweiten Fassung durch den nutzbaren Zuwachs, sonst käme beim Schwarzwild weniger als die Hälfte des Bestands heraus.
+
+`node --test simulation/wild/test/*.test.js`: 133 Prüfungen, 133 bestanden (neu 6).
