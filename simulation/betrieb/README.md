@@ -261,8 +261,9 @@ const v = verjuengungAmOrt(betrieb, 'abt-01');
 - **Hiebe und Schäden:** Was bis zum Frühjahr abgeht, öffnet seine Zellen in `fruehjahr()`, vor der Pflanzung; Sommerschäden öffnen sie in `wachstum()`. Ob das Holz liegen bleibt, macht keinen Unterschied. Mit Schalter hängt das Ergebnis deshalb davon ab, ob das Frühjahr vor oder nach den Sommerschäden gerechnet wird.
 - **Pflanzung und Saat** kommen in die offenen Zellen und sterben mit deren Licht.
 - **Wild:** Verbiss, Fegen und Zaun wirken in allen Zellen eines Bestands gleich (`sa-raster-verbiss`).
-- **Lage der Bäume:** Das Raster braucht Lagen in der quadratisch gedachten Fläche (0 bis √Fläche). Sonst meldet die Abfrage `lageBekannt: false`, und der Bestand rechnet im Flächenmittel. Das gilt auch für beide Teile nach `teilflaechen`, solange dort Bäume stehen.
-- **Teilflächen:** Ein geräumter Femel- oder Lochhieb ist ein eigener Bestand ohne Bäume und erhält volles Freiflächenlicht; der Nachbarbestand beschattet ihn nicht.
+- **Lage der Bäume:** Das Raster braucht Lagen in der quadratisch gedachten Fläche (0 bis √Fläche) oder in Kartenkoordinaten mit Umriss (`setzeUmriss` des Kerns, `sa-raster-umriss`). Sonst meldet die Abfrage `lageBekannt: false`, und der Bestand rechnet im Flächenmittel. Bestände mit derselben `karte` im Umriss beschatten einander; der Betrieb gibt dem Kern dafür in Frühjahr und Wachstum die Bäume aller Bestände mit.
+- **Lochhieb:** Regel `lochhieb` mit `optionen: { x, y, r }` räumt einen Kreis, ohne den Bestand zu teilen.
+- **Teilflächen:** Nach `teilflaechen` führen beide Teile das Raster weiter. Ein geräumter Femel- oder Lochhieb ist ein eigener Bestand, bekommt aber das Licht einer Lücke, weil ihn der Restbestand beschattet.
 - **Samenbäume:** `standort.samenbaumAbstand` und `standort.adlerfarnDeckung` gibt der Betrieb unverändert an den Kern. Er leitet sie nicht selbst ab, weil er keine Lage der Bestände zueinander kennt und die Gruppe `aln` Birke und Eberesche nicht trennt. Ohne Angabe gelten Samenbäume als nah.
 
 ## Kennzahlen je Ziel

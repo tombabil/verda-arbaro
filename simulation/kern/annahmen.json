@@ -100,7 +100,7 @@
   "id": "sa-teilflaeche",
   "wert": 500,
   "regel": "teileBestand: Ein Teilbestand (Femel, Loch, Saum) übernimmt die Bäume, deren Stammfuß in der Teilfläche liegt, und je ha dieselbe Verjüngung, dasselbe Totholz und dieselbe Nutzungsgeschichte wie der Ausgangsbestand. Die Fläche der Teilfläche wird auf einem Raster mit so vielen Zellen je Seite (wert) ausgezählt.",
-  "begruendung": "Der Kern ist abstandsunabhängig; Femel-, Loch- und Saumhiebe lassen sich nur als eigene Bestände abbilden. Verjüngung und Totholz sind im Kern nicht verortet und werden deshalb als gleichmäßig verteilt angenommen.",
+  "begruendung": "Der Kern ist abstandsunabhängig; Femel-, Loch- und Saumhiebe lassen sich nur als eigene Bestände abbilden. Verjüngung und Totholz sind im Kern nicht verortet und werden deshalb als gleichmäßig verteilt angenommen. Mit Verjüngung am Ort behält jede Seite die Verjüngung ihrer Zellen (sa-raster-umriss).",
   "status": "spielannahme"
  },
  {
@@ -199,6 +199,16 @@
   "id": "sa-raster-kultur",
   "regel": "Eine Kultur, die bei offenem Raster angelegt wird, steht ganz in den offenen Flecken. Ihr Anteil an der Schicht und ihre Sterberate (höherer Wert aus Anwuchsausfall und Lichtsterben) gelten dort mit dem Licht des Fleckens; die übrige Fläche hat keinen Kulturanteil. Schließen sich alle ihre Flecken, zählt sie wieder im Bestandesmittel.",
   "begruendung": "Folgt aus sa-raster-abgleich: Zugänge kommen in die Öffnung. Mit dem Licht des Bestandesmittels stürben gepflanzte Bäume in einer Lücke so schnell wie unter dem Schirm, und die Naturverjüngung unter dem Schirm erhielte die Überlebensrate der Kultur.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-raster-umriss",
+  "wert": {
+   "reichweite_m": 100
+  },
+  "regel": "Hat der Bestand einen Umriss, zählt jede Zelle mit ihrer Fläche innerhalb des Bestands. Das Licht wird in der Zellmitte bestimmt. Schatten werfen die eigenen Bäume und die der Bestände mit Umriss in derselben Karte bis 100 m Entfernung, Nachbarn mit dem Stand vor dem Durchgang. Was weiter weg oder außerhalb der Karte liegt, ist unbekannt und gilt als offen. Teilflächen eines Bestands ohne Karte behalten die gleiche Fortsetzung über dessen Flächenrand. Bäume neben den eigenen Zellen zählen zur nächsten. Ist mehr als die Hälfte des Bestands offen, gilt für den Schirm höchstens das Licht, das vorher unter ihm herrschte.",
+  "begruendung": "Ein Loch im Bestand und ein schmaler Streifen zwischen Nachbarn bekommen ihr Licht vom wirklichen Rand; der Bestand für sich allein gerechnet stünde im vollen Licht. Ein 30 m hoher Kronenrand in 100 m Entfernung verdeckt noch 8 % der Himmelssicht seiner Richtung (1/(1 + 0,3²) = 0,92), der Fehler durch das Abschneiden bleibt darunter. Offenes Land wirft keinen Schatten, deshalb gilt auch der Kartenrand als offen; dort schon lichte Zellen gelten beim Anlegen als alt und lösen nichts aus. Der Stand vor dem Durchgang macht das Ergebnis unabhängig von der Reihenfolge der Bestände. Die geschlossenen Randzellen eines geräumten Lochs tragen keine eigenen Bäume; ihr Schirm ist der des Nachbarn, dessen Dichte vor der Öffnung dieselbe war.",
+  "ersetzen_durch": "Belaubung und Hangneigung am Bestandesrand, sobald das Geländemodul angeschlossen ist.",
   "status": "spielannahme"
  }
 ]

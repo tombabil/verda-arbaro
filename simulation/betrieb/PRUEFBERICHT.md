@@ -926,8 +926,10 @@ Der Verbiss wirkte schon über die Wildfaktoren des Kerns in jeder Zelle; eine �
 
 Größte Kostenstelle war die Himmelssicht mit rund zwei Dritteln der Rechenzeit, jetzt rund 9 %.
 
-**Grenzen.** Nach `teilflaechen` verlieren beide Teile das Raster, solange Bäume darauf stehen. Ein geräumtes Loch von 0,1 ha als Teilfläche erhält 100 % Licht statt rund 20 % wie eine Lücke im Bestand. Ein Abstand zu Samenbäumen wird nicht abgeleitet.
+**Grenzen.** Ein Abstand zu Samenbäumen wird nicht abgeleitet. Bestände ohne Umriss auf derselben Karte zählen für ihre Nachbarn als freies Feld.
+
+**Berichtigt am selben Tag.** Nach `teilflaechen` verloren beide Teile das Raster, und ein geräumtes Loch von 0,1 ha bekam 100 % Licht. Jetzt führen beide Teile das Raster weiter, das Loch bekommt 16–18 % Licht wie eine Lücke im Bestand (Kern, Abschnitt 21.8). Läufe ohne Schalter und Läufe mit Schalter ohne Teilflächen sind nach Prüfsumme unverändert. Neu sind der Umriss in Kartenkoordinaten und die Regel `lochhieb`.
 
 ### 22.1 Prüfläufe
 
-`node --test simulation/betrieb/test/`: 65 Prüfungen, 65 bestanden (neu `test/verjuengungsraster.test.js`, 8).
+`node --test simulation/betrieb/test/`: 67 Prüfungen, 67 bestanden (neu `test/verjuengungsraster.test.js`, 10).

@@ -28,7 +28,7 @@ import { betriebsgroessen, vorratswert, zielKennzahlen } from './kennzahlen.js';
 import { pruefePlan, tageDerPhase } from './kalender.js';
 import {
   ableiten, aesungsindexAusOffenland, pflegeKostenkennung, wz, fuehreEingriffAusVoll, schadholzPreisfaktor,
-  WINTERURSACHEN, regionsmeldungen, mitRaster, legeRasterAn,
+  WINTERURSACHEN, regionsmeldungen, mitRaster, legeRasterAn, baumumgebung,
 } from './betrieb.js';
 
 /** Schadursachen mit Termin im Jahr, in der festen Reihenfolge der Terminziehung (ereignistermine). */
@@ -267,7 +267,7 @@ export function beginneJahr(betrieb, plan = {}, zufall) {
     if (!B) throw new Error(`Betrieb: unbekannter Bestand ${t.bestand}`);
     const neuId = t.neu ?? `${t.bestand}-t${J}`;
     if (betrieb.bestaende.some((x) => x.id === neuId)) throw new Error(`Betrieb: Bestand ${neuId} gibt es schon`);
-    const r = K.teileBestand(B.bestand, teilflaeche(B.bestand, t));
+    const r = K.teileBestand(B.bestand, teilflaeche(B.bestand, t), { karte: `bestand:${B.id}` });
     const NB = neuerBetriebsbestand(neuId, t.name, r.teil, { ...B.kontext });
     NB.schutz = structuredClone(B.schutz);
     NB.letzterEingriff = B.letzterEingriff ? { ...B.letzterEingriff } : null;
@@ -556,6 +556,8 @@ export function fruehjahr(betrieb, lauf) {
   const J = lauf.jahr;
   const plan = lauf.plan;
   const info = lauf.info;
+  let umgebung;
+  const oeffne = (b) => K.oeffneVerjuengungsraster(b, J, umgebung ??= baumumgebung(betrieb));
   for (const LB of lauf.bestaende) {
     const B = bestandDes(betrieb, LB);
     const b = B.bestand;
@@ -563,7 +565,7 @@ export function fruehjahr(betrieb, lauf) {
     const massnahmen = LB.massnahmen;
     const kulturen = fuer(plan.pflanzungen, B.id).length + fuer(plan.saaten, B.id).length > 0;
     // Verjüngung am Ort: Hiebe und Schäden seit dem letzten Jahr öffnen ihre Zellen, bevor gepflanzt wird
-    if (mitRaster(betrieb) && (kulturen || LB.entnommen.length || LB.schaden.length)) K.oeffneVerjuengungsraster(b, J);
+    if (mitRaster(betrieb) && (kulturen || LB.entnommen.length || LB.schaden.length)) oeffne(b);
     let gepflanzt = 0;
     for (const pf of fuer(plan.pflanzungen, B.id)) {
       const stueck = stueckzahl(pf, B);
@@ -609,7 +611,7 @@ export function fruehjahr(betrieb, lauf) {
       massnahmen.push(m);
     }
     // Zugänge erst auf die Zellen legen, damit Ausfälle danach Öffnung und übrige Fläche gleich treffen
-    if (mitRaster(betrieb) && kulturen) K.oeffneVerjuengungsraster(b, J);
+    if (mitRaster(betrieb) && kulturen) oeffne(b);
     const ausfall = [];
     if (info.spaetfrost && betrieb.spaetfrost) {
       // Spätfrost-Extremjahr: Schadanteile der Verjüngung sind nicht beziffert und kommen als Betriebseinstellung (sa-spaetfrost-verjuengung)
@@ -649,6 +651,8 @@ export function wachstum(betrieb, lauf) {
   if (lauf.bestaende.some((LB) => LB.verbucht < LB.schaden.length)) throw new Error('Betrieb: Vor dem Wachstum ist die Aufarbeitung zu verbuchen (aufarbeitung)');
   const J = lauf.jahr;
   const plan = lauf.plan;
+  // Nachbarn mit dem Stand vor dem Wachstum, damit die Reihenfolge der Bestände gleichgültig ist
+  const umgebung = mitRaster(betrieb) ? baumumgebung(betrieb) : null;
   for (const LB of lauf.bestaende) {
     const B = bestandDes(betrieb, LB);
     const b = B.bestand;
@@ -664,6 +668,7 @@ export function wachstum(betrieb, lauf) {
     if (mitRaster(betrieb)) {
       annahme('sa-raster-verbiss');
       optionen.verjuengungsraster = true;
+      if (umgebung) optionen.umgebung = umgebung;
     }
     const zK = K.erzeugeZufall(LB.saatK);
     const r = K.schritt(b, J, zK, optionen);

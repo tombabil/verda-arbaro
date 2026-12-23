@@ -15,6 +15,7 @@ import { kreisflaeche } from './modell.js';
 import { erzeugeBestand, seitenlaenge, oberhoehe } from './bestand.js';
 import { entnehme } from './eingriffe.js';
 import { gassenanteil } from './kultur.js';
+import { lageBekannt, teileRaster, umrissAusRaster, umrissRahmen } from './verjuengungsraster.js';
 import { wert, annahme } from './zahlen.js';
 
 /**
@@ -104,29 +105,45 @@ export function kreisTeil(x, y, r) {
 
 /**
  * Femel bzw. Loch mit einem Durchmesser von `baumlaengen` Oberhöhen (Femel: meist ein bis zwei Baumlängen,
- * Wissenseintrag Altersklassenwald und schlagweise Verfahren); Mittelpunkt Standard Mitte der Fläche.
+ * Wissenseintrag Altersklassenwald und schlagweise Verfahren); Mittelpunkt Standard Mitte der Fläche, mit
+ * Umriss die eigene Zelle, die dem Schwerpunkt des Bestands am nächsten liegt.
  */
 export function femelTeil(bestand, baumlaengen, x = null, y = null) {
-  const L = seitenlaenge(bestand);
   const ho = oberhoehe(bestand.baeume);
   if (!(ho > 0)) throw new Error('femelTeil: Bestand ohne Oberhöhe');
-  return kreisTeil(x ?? L / 2, y ?? L / 2, (baumlaengen * ho) / 2);
+  const mitte = bestand.umriss ? mitteDesUmrisses(bestand.umriss) : [seitenlaenge(bestand) / 2, seitenlaenge(bestand) / 2];
+  return kreisTeil(x ?? mitte[0], y ?? mitte[1], (baumlaengen * ho) / 2);
 }
 
-/** Saumstreifen der Breite b (m) vom Rand her: rand 'nord' | 'sued' | 'west' | 'ost' (y = 0 ist der Nordrand). */
+/** Mittelpunkt der eigenen Zelle, die dem Flächenschwerpunkt am nächsten liegt. */
+function mitteDesUmrisses(u) {
+  const ort = (i) => [u.x0 + ((i % u.spalten) + 0.5) * u.seite, u.y0 + (Math.floor(i / u.spalten) + 0.5) * u.seite];
+  const summe = u.gewicht.reduce((a, g) => a + g, 0);
+  const [mx, my] = [0, 1].map((k) => u.zellen.reduce((a, i, j) => a + ort(i)[k] * u.gewicht[j], 0) / summe);
+  const abstand = (i) => { const [x, y] = ort(i); return Math.hypot(x - mx, y - my); };
+  return ort(u.zellen.reduce((a, i) => (abstand(i) < abstand(a) - 1e-9 ? i : a)));
+}
+
+/** Saumstreifen der Breite b (m) vom Rand her: rand 'nord' | 'sued' | 'west' | 'ost' (kleinstes y ist der Nordrand). */
 export function saumTeil(bestand, breite, rand = 'nord') {
   const L = seitenlaenge(bestand);
+  const r = bestand.umriss ? umrissRahmen(bestand.umriss) : { x0: 0, y0: 0, x1: L, y1: L };
   switch (rand) {
-    case 'nord': return (_x, y) => y <= breite;
-    case 'sued': return (_x, y) => y >= L - breite;
-    case 'west': return (x) => x <= breite;
-    case 'ost': return (x) => x >= L - breite;
+    case 'nord': return (_x, y) => y <= r.y0 + breite;
+    case 'sued': return (_x, y) => y >= r.y1 - breite;
+    case 'west': return (x) => x <= r.x0 + breite;
+    case 'ost': return (x) => x >= r.x1 - breite;
     default: throw new Error(`saumTeil: unbekannter Rand ${rand}`);
   }
 }
 
 /** Flächenanteil (0..1) einer Teilfläche am Bestand, auf einem Raster ausgezählt (sa-teilflaeche). */
 export function teilflaechenanteil(bestand, teil) {
+  if (bestand.umriss) {
+    const anteil = zellanteile(bestand.umriss, teil);
+    const { zellen, gewicht } = bestand.umriss;
+    return zellen.reduce((s, i, k) => s + anteil(i) * gewicht[k], 0) / gewicht.reduce((s, g) => s + g, 0);
+  }
   const L = seitenlaenge(bestand);
   const z = annahme('sa-teilflaeche');
   const d = L / z;
@@ -135,15 +152,37 @@ export function teilflaechenanteil(bestand, teil) {
   return innen / (z * z);
 }
 
+/** Anteil (0..1) der Teilfläche je Zelle eines Umrisses, mit gleich vielen Punkten je Bestand wie sa-teilflaeche ausgezählt. */
+function zellanteile(u, teil) {
+  const jeZelle = Math.max(1, Math.ceil(annahme('sa-teilflaeche') / Math.sqrt(u.zellen.length)));
+  const d = u.seite / jeZelle;
+  const anteil = new Map();
+  return (i) => {
+    if (!anteil.has(i)) {
+      const x = u.x0 + (i % u.spalten) * u.seite;
+      const y = u.y0 + Math.floor(i / u.spalten) * u.seite;
+      let innen = 0;
+      for (let a = 0; a < jeZelle; a++) for (let b = 0; b < jeZelle; b++) if (teil(x + (a + 0.5) * d, y + (b + 0.5) * d)) innen++;
+      anteil.set(i, innen / jeZelle ** 2);
+    }
+    return anteil.get(i);
+  };
+}
+
 /**
  * Teilt einen Bestand: die Teilfläche wird ein eigener Bestand (sa-teilflaeche). Bäume nach der Lage ihres
  * Stammfußes; Verjüngung, Totholz, Kulturen und Erschließung je ha wie im Ausgangsbestand; Bäume behalten Lage
  * und Merkmale, erhalten aber im neuen Bestand neue Kennungen (altId gibt die alte an).
  * Datensätze mit mehr als einem wirklichen Baum werden nach dem Flächenanteil aufgeteilt.
+ * Mit Verjüngung am Ort erhalten beide den Umriss ihrer Fläche im Koordinatensystem des Ausgangsbestands und ihren Teil
+ * des Rasters. Damit sie einander beschatten, braucht jeder Schritt baumumgebung([teil, rest]) (optionen.umgebung).
+ * @param {object} [o] { karte: Kennung des gemeinsamen Koordinatensystems, wenn der Bestand noch keinen Umriss hat }
  * @returns {{ teil: object, rest: object, anteil: number }} beide Bestände (rest ist der veränderte Ausgangsbestand)
  */
-export function teileBestand(bestand, teil) {
-  const anteil = teilflaechenanteil(bestand, teil);
+export function teileBestand(bestand, teil, o = {}) {
+  const mitRaster = !!bestand.verjuengungsraster && lageBekannt(bestand);
+  const umriss = bestand.umriss ?? (mitRaster ? { ...umrissAusRaster(bestand), karte: o.karte ?? 'teilung' } : null);
+  const anteil = umriss ? teilflaechenanteil({ umriss }, teil) : teilflaechenanteil(bestand, teil);
   if (!(anteil > 0 && anteil < 1)) throw new Error('teileBestand: die Teilfläche muss einen Teil des Bestands umfassen');
   const F = bestand.flaeche;
   const Ft = F * anteil;
@@ -158,14 +197,24 @@ export function teileBestand(bestand, teil) {
   }
   if (Array.isArray(bestand.kulturen)) neu.kulturen = bestand.kulturen.map((k) => ({ ...k }));
   if (bestand.erschliessung) neu.erschliessung = { ...bestand.erschliessung };
-  if (bestand.verjuengungsraster) {
-    // Der Teil kennt den Vorbestand weiter (Vorausverjüngung nach Räumung); Zellen gelten nur für die ganze Fläche.
-    const { vorbestand, lichtSchirm } = bestand.verjuengungsraster;
-    neu.verjuengungsraster = {
-      zellen: Math.max(1, Math.round(seitenlaenge(neu) / annahme('sa-raster-zelle'))), vorbestand, alt: {}, flecken: [], rest: null,
-      ...(lichtSchirm != null ? { lichtSchirm } : {}),
-    };
+  if (mitRaster) {
+    // Beide Teile behalten Zellen, Flecken und Vorbestand; das Licht kommt weiter aus dem ganzen Bestand (sa-raster-umriss)
+    const r = teileRaster(bestand, umriss, zellanteile(umriss, teil));
+    for (const [b, x] of [[neu, r.teil], [bestand, r.rest]]) {
+      Object.assign(b, { umriss: x.umriss, verjuengungsraster: x.raster, verjuengung: x.verjuengung });
+      if (x.kulturen) b.kulturen = x.kulturen;
+    }
+  } else {
     delete bestand.verjuengungsraster;
+    if (umriss) {
+      const innen = zellanteile(umriss, teil);
+      const schneide = (f) => {
+        const gewicht = umriss.gewicht.map((g, k) => g * f(umriss.zellen[k]));
+        return { ...umriss, zellen: umriss.zellen.filter((_, k) => gewicht[k] > 0), gewicht: gewicht.filter((g) => g > 0) };
+      };
+      neu.umriss = schneide(innen);
+      bestand.umriss = schneide((i) => 1 - innen(i));
+    }
   }
   const einzel = 1 / F + 1e-9;
   const bleiben = [];

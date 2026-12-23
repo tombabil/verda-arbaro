@@ -15,10 +15,11 @@ export { wendeAbgaengeAn, markiereSchaele } from './kopplung.js';
 export { HOEHENKLASSEN, verjuengungSumme, belegung } from './verjuengung.js';
 export {
   legeVerjuengungsrasterAn, oeffneVerjuengungsraster, verjuengungAmOrt, pionierAnsamung, himmelssicht, zelleVon, lageBekannt,
+  setzeUmriss, umrissRahmen, baumumgebung,
 } from './verjuengungsraster.js';
 export { hoehenFaktor, dichtegrenze, ungenutzt, dichtefaktor, konkurrenzBestockt } from './schritt.js';
 export {
-  zielstaerkennutzung, hochdurchforstung, niederdurchforstung, plenterhieb, kahlhieb, schirmhieb, waehleZBaeume,
+  zielstaerkennutzung, hochdurchforstung, niederdurchforstung, plenterhieb, kahlhieb, lochhieb, schirmhieb, waehleZBaeume,
   entnahmeSumme, entnehme,
 } from './eingriffe.js';
 export {

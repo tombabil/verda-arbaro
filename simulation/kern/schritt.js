@@ -11,6 +11,7 @@
 //                           kommt die Ansamung von Buche und Eiche nur aus Mastjahren (sa-mast-ansamung)
 //   optionen.verjuengungsraster  true: Lücken und Freiflächen erhalten eine eigene Verjüngung am Ort
 //                           (verjuengungsraster.js); ohne offene Stelle rechnet der Schritt wie zuvor
+//   optionen.umgebung       Bäume der Nachbarbestände (baumumgebung); nur mit Umriss und Verjüngung am Ort
 // Bestandeseigenschaften (ohne sie rechnet der Schritt wie zuvor):
 //   bestand.erschliessung   Rückegassen (erschliessung.js): Konkurrenz und Licht je ha bestockter Fläche, Ansamung
 //                           nur auf der bestockbaren Fläche (sa-erschliessung-flaeche)
@@ -175,6 +176,7 @@ export function schritt(bestand, jahr, zufall, optionen = {}) {
   // Dichteobergrenze als Sicherung: über sicherung_faktor · G_max (Stand 3; ohne Stand 3 über G_max) sterben die
   // schwächsten Bäume. Bis dahin wirkt das stetige Dichtesterben in sterbewahrscheinlichkeit.
   const ho = oberhoehe(bestand.baeume);
+  const nVorDichte = bestand.baeume.length;
   const kon2 = konkurrenzBestockt(bestand.baeume, fD);
   const gGrenze = dichtegrenze(kon2, ho) * (K.mortalitaet.dichtesterben?.sicherung_faktor ?? 1);
   if (kon2.G > gGrenze && gGrenze > 0) {
@@ -217,7 +219,7 @@ export function schritt(bestand, jahr, zufall, optionen = {}) {
   const extraOderNull = Object.keys(extra).length ? extra : null;
   const wild = optionen.wild ?? null;
   const L = seitenlaenge(bestand);
-  const raster = optionen.verjuengungsraster ? rasterJahr(bestand, { jahr, wild, extra: extraOderNull, dichte: fD }) : null;
+  const raster = optionen.verjuengungsraster ? rasterJahr(bestand, { jahr, wild, extra: extraOderNull, dichte: fD, umgebung: optionen.umgebung, konkurrenz: fD === 1 ? kon3 : null, oberhoehe: bestand.baeume.length === nVorDichte ? ho : null }) : null;
   const teile = raster?.teile ?? [{
     fluss: verjuengungsJahr(bestand.verjuengung, licht, anteile, ansamung, wild, extraOderNull),
     flaeche: F, zellen: null, speicher: bestand.einwuchsSpeicher,
@@ -233,7 +235,7 @@ export function schritt(bestand, jahr, zufall, optionen = {}) {
         const ctx = { G: kon3.G, Dq: kon3.Dq || DERBHOLZSCHWELLE_CM, bal: kon3.G, bonitaet: bonitaetVon(st, a) };
         const h = hoehenkurve(a, DERBHOLZSCHWELLE_CM, ctx)
           ?? K.verjuengung.ansamung_kalibrierung.hoehe_derbholzschwelle_m_annahme;
-        const lage = zellen ? lageInZellen(bestand, zellen, zufall) : { x: zufall() * L, y: zufall() * L };
+        const lage = zellen || bestand.umriss ? lageInZellen(bestand, zellen, zufall) : { x: zufall() * L, y: zufall() * L };
         const baum = pflanzeBaum(bestand, {
           art: a, bhd: DERBHOLZSCHWELLE_CM, hoehe: h, alter: Math.round(fluss[a].alter), ...lage,
         });

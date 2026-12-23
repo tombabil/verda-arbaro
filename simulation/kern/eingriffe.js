@@ -3,7 +3,7 @@
 //
 // Eingriffe. Jeder Eingriff verändert den Bestand und gibt die entnommenen Bäume zurück
 // (mit unveränderter Lage x, y: der Stock bleibt, wo der Baum stand).
-// Das Modell ist abstandsunabhängig: die Auswahl richtet sich nach BHD und Art, nie nach der Lage.
+// Das Modell ist abstandsunabhängig: Die Auswahl richtet sich nach BHD und Art; nur der Lochhieb wählt nach der Lage.
 
 import { literatur, zielstaerke as zielstaerkeTafel, zBaumZahl } from './arten.js';
 import { kreisflaeche, volumen, bonitaetVon, konkurrenz, mischC } from './modell.js';
@@ -197,6 +197,15 @@ export function schirmhieb(bestand, o = {}) {
 /** Kahlhieb: alle Bäume der Derbholzschicht. Die Verjüngungsschicht bleibt erhalten. */
 export function kahlhieb(bestand) {
   return entferne(bestand, new Set(bestand.baeume.map((b) => b.id)));
+}
+
+/**
+ * Lochhieb: alle Bäume, deren Stammfuß im Kreis um (x, y) mit Radius r liegt (m, Koordinaten der Baumlagen). Der Bestand
+ * bleibt ungeteilt; die Verjüngung im Loch führt das Raster (verjuengungsraster.js). Als eigener Bestand: teileBestand.
+ */
+export function lochhieb(bestand, o = {}) {
+  if (![o.x, o.y].every(Number.isFinite) || !(o.r > 0)) throw new Error('lochhieb: Mittelpunkt x, y und Radius r (m) fehlen');
+  return entferne(bestand, new Set(bestand.baeume.filter((b) => (b.x - o.x) ** 2 + (b.y - o.y) ** 2 <= o.r * o.r).map((b) => b.id)));
 }
 
 /** Summen der entnommenen Bäume je ha. */

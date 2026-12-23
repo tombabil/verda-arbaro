@@ -211,18 +211,133 @@ test('Änderungen von außen an bestand.verjuengung wirken im Raster fort', () =
   assert.ok(oc.art('eiche') > ob.art('eiche') + 400 / oc.flaeche, 'Pflanzung steht in der Lücke');
 });
 
-test('Teilbestand und Bäume ohne Lage: kein Raster, der Schritt läuft wie bisher', () => {
-  const { b, zufall } = mischbestand(2);
+test('Teilbestand ohne Raster und Bäume ohne Lage: kein Raster, der Schritt läuft wie bisher', () => {
+  const { b, zufall } = mischbestand(2, {}, {});
   const { teil, rest } = S.teileBestand(b, S.kreisTeil(50, 50, 20));
-  assert.equal(rest.verjuengungsraster, undefined);
-  S.entnehme(teil, new Set(teil.baeume.map((x) => x.id)));
-  const o = offen(laufe(teil, zufall, 1).je[0]);
-  assert.ok(o.n > 1000, 'geräumter Teil kennt den Vorbestand');
-  laufe(rest, zufall, 2);
+  for (const x of [teil, rest]) assert.deepEqual([x.verjuengungsraster, x.umriss], [undefined, undefined]);
+  laufe(rest, zufall, 2, {});
   const ohneLage = S.erzeugeBestand({ flaeche: 1 });
   for (let i = 0; i < 50; i++) S.pflanzeBaum(ohneLage, { art: 'buche', bhd: 40, hoehe: 28 });
   laufe(ohneLage, zufall, 2);
   assert.equal(ohneLage.verjuengungsraster, undefined);
+});
+
+/** Mehrere Bestände Jahr für Jahr mit gemeinsamer Umgebung. */
+function laufeAlle(liste, zufall, jahre) {
+  for (let j = 0; j < jahre; j++) {
+    const umgebung = S.baumumgebung(liste);
+    const jahr = liste[0].jahr + 1;
+    for (const b of liste) S.schritt(b, jahr, zufall, { ...AN, umgebung });
+  }
+  return offen(liste.flatMap((b) => S.verjuengungAmOrt(b).teile));
+}
+
+/** Zerlegt einen Bestand von 100 m × 100 m in Streifen in Kartenkoordinaten, Ecke bei (403, 703), Gitter von 10 m. */
+function streifen(b, anzahl) {
+  const breite = 100 / anzahl;
+  const ueber = (a, c, d, e) => Math.max(0, Math.min(c, e) - Math.max(a, d));
+  return Array.from({ length: anzahl }, (_, k) => {
+    const t = S.erzeugeBestand({ flaeche: 1 / anzahl, standort: { ...b.standort }, jahr: b.jahr });
+    const zellen = [];
+    const gewicht = [];
+    for (let i = 0; i < 1e4; i++) {
+      const [x, y] = [(i % 100) * 10, Math.floor(i / 100) * 10];
+      const w = ueber(x, x + 10, 403 + breite * k, 403 + breite * (k + 1)) * ueber(y, y + 10, 703, 803);
+      if (w > 0) { zellen.push(i); gewicht.push(w); }
+    }
+    for (const x of b.baeume) if (Math.min(anzahl - 1, Math.floor(x.x / breite)) === k) S.pflanzeBaum(t, { ...x, n: null, x: x.x + 403, y: x.y + 703 });
+    t.verjuengung = structuredClone(b.verjuengung);
+    return S.setzeUmriss(t, { x0: 0, y0: 0, seite: 10, spalten: 100, zellen, gewicht, karte: 'k' });
+  });
+}
+
+test('Loch von 0,1 ha als Teilfläche: gleiches Licht und gleiche Verjüngung wie im ungeteilten Bestand', () => {
+  const je = SAMEN.map((s) => {
+    const a = mischbestand(s);
+    S.lochhieb(a.b, { x: 50, y: 50, r: 17.84 });
+    const c = mischbestand(s);
+    const { teil, rest } = S.teileBestand(c.b, S.kreisTeil(50, 50, 17.84));
+    assert.ok(teil.verjuengungsraster.umriss && rest.verjuengungsraster.umriss, 'beide behalten ein Raster');
+    const summe = (u) => u.gewicht.reduce((x, g) => x + g, 0);
+    assert.ok(Math.abs(summe(teil.umriss) / 1e4 - teil.flaeche) < 1e-6 && Math.abs(summe(rest.umriss) / 1e4 - rest.flaeche) < 1e-6);
+    S.kahlhieb(teil);
+    return [laufeAlle([a.b], a.zufall, 5), laufeAlle([teil, rest], c.zufall, 5)];
+  });
+  for (const [f, tol, name] of [[(o) => o.flaeche, 0.05, 'Fläche'], [(o) => o.licht, 0.1, 'Licht'], [(o) => o.n, 0.1, 'Dichte'], [(o) => o.hoehe, 0.1, 'Höhe']]) {
+    const [ganz, geteilt] = [0, 1].map((i) => mittel(je.map((x) => f(x[i]))));
+    assert.ok(Math.abs(geteilt / ganz - 1) < tol, `${name}: ungeteilt ${ganz}, geteilt ${geteilt}`);
+  }
+  innen(mittel(je.map((x) => x[1].licht)), 13, 25, 'Licht im Loch (%)');
+});
+
+test('Teilung mit offenen Flecken: Verjüngung, Kulturen und Flecken bleiben in der Summe erhalten', () => {
+  const { b, zufall } = mischbestand(3);
+  S.lochhieb(b, { x: 40, y: 50, r: 20 });
+  S.oeffneVerjuengungsraster(b, b.jahr + 1);
+  S.pflanze(b, { art: 'eiche', stueck: 500, hoehenklasse: 1 });
+  laufe(b, zufall, 2);
+  const summe = (x) => Object.values(x.verjuengung).flat().reduce((t, k) => t + k.n, 0) * x.flaeche;
+  const kultur = (x) => x.kulturen.reduce((t, k) => t + k.nJeHa, 0) * x.flaeche;
+  const vorher = [summe(b), kultur(b)];
+  const { teil, rest } = S.teileBestand(b, S.saumTeil(b, 45, 'west'));
+  innen((summe(teil) + summe(rest)) / vorher[0], 0.999, 1.001, 'Pflanzen');
+  innen((kultur(teil) + kultur(rest)) / vorher[1], 0.999, 1.001, 'Kulturpflanzen');
+  assert.ok(teil.verjuengungsraster.flecken.length && rest.verjuengungsraster.flecken.length);
+  const kopie = JSON.parse(JSON.stringify([teil, rest]));
+  laufeAlle([teil, rest], S.erzeugeZufall(4), 3);
+  laufeAlle(kopie, S.erzeugeZufall(4), 3);
+  assert.deepEqual(kopie, JSON.parse(JSON.stringify([teil, rest])), 'Zustand läuft nach dem Speichern gleich weiter');
+});
+
+test('Umriss in Kartenkoordinaten: Lücke über vier Streifen wie im ungeteilten Bestand, Nachbarn beschatten', () => {
+  const je = SAMEN.map((s) => {
+    const a = mischbestand(s);
+    const l = streifen(a.b, 4);
+    const u = S.baumumgebung(l);
+    for (const t of l) {
+      assert.equal(S.lageBekannt(t), true);
+      S.legeVerjuengungsrasterAn(t, u);
+      S.lochhieb(t, { x: 453, y: 753, r: 17.84 });
+    }
+    const allein = structuredClone(l[1]);
+    S.lochhieb(a.b, { x: 50, y: 50, r: 17.84 });
+    return [laufeAlle([a.b], a.zufall, 5), laufeAlle(l, S.erzeugeZufall(s), 5), laufeAlle([allein], S.erzeugeZufall(s), 1)];
+  });
+  const m = (i, f) => mittel(je.map((x) => f(x[i])));
+  for (const [f, tol] of [[(o) => o.flaeche, 0.12], [(o) => o.licht, 0.15], [(o) => o.n, 0.1], [(o) => o.hoehe, 0.12]]) assert.ok(Math.abs(m(1, f) / m(0, f) - 1) < tol, `${m(0, f)} gegen ${m(1, f)}`);
+  assert.ok(m(2, (o) => o.licht) > 1.5 * m(1, (o) => o.licht), 'ohne Nachbarn käme mehr Licht herein');
+});
+
+test('Umriss: Reihenfolge der Bestände gleichgültig, Einwuchs in den eigenen Zellen, Angaben geprüft', () => {
+  const lauf = (umgekehrt) => {
+    const { b } = mischbestand(2);
+    const l = streifen(b, 4);
+    const u = S.baumumgebung(l);
+    for (const t of l) S.legeVerjuengungsrasterAn(t, u);
+    for (const t of l) S.lochhieb(t, { x: 453, y: 753, r: 25 });
+    const z = l.map((_, k) => S.erzeugeZufall(k + 1));
+    for (let j = 0; j < 15; j++) {
+      const umgebung = S.baumumgebung(l);
+      const folge = l.map((_, k) => k);
+      if (umgekehrt) folge.reverse();
+      for (const k of folge) {
+        for (const x of S.schritt(l[k], l[k].jahr + 1, z[k], { ...AN, umgebung }).einwuchs) {
+          assert.ok(l[k].umriss.zellen.includes(Math.floor(x.y / 10) * 100 + Math.floor(x.x / 10)), 'Einwuchs im eigenen Umriss');
+        }
+      }
+    }
+    return l;
+  };
+  assert.deepEqual(lauf(false), lauf(true));
+  const b = S.erzeugeBestand({ flaeche: 1 });
+  const gut = { x0: 0, y0: 0, seite: 10, spalten: 10, zellen: [0, 1], gewicht: [100, 50], karte: null };
+  assert.throws(() => S.setzeUmriss(b, { ...gut, gewicht: [100] }));
+  assert.throws(() => S.setzeUmriss(b, { ...gut, gewicht: [100, 0] }));
+  assert.throws(() => S.setzeUmriss(b, { ...gut, seite: 0 }));
+  S.setzeUmriss(b, gut);
+  assert.equal(S.zelleVon(b, 95, 95), 1, 'Lage neben den eigenen Zellen zählt zur nächsten');
+  assert.equal(S.setzeUmriss(b, null).umriss, undefined);
+  assert.throws(() => S.lochhieb(b, { x: 1, y: 1 }));
 });
 
 test('Einwuchs steht in der Öffnung, in der er aufgewachsen ist', () => {

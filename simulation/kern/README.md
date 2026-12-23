@@ -103,11 +103,21 @@ Neue Angaben am Standort, beide freiwillig: `samenbaumAbstand: { birke, eberesch
 
 **Pflanzung und Saat:** Vor `pflanze` oder `saeen` in einer Öffnung desselben Jahres `oeffneVerjuengungsraster(b, jahr)` aufrufen (`jahr` = Jahr des nächsten Schritts). Es öffnet die Zellen nach dem jetzigen Kronendach, ohne ein Jahr zu rechnen; die Pflanzen stehen dann in der Lücke und sterben mit deren Licht (`sa-raster-kultur`). Ohne den Aufruf verteilen sie sich auf den ganzen Bestand. Das Betriebsmodul ruft es selbst auf.
 
-Der Zustand steht in `bestand.verjuengungsraster` und ist JSON-tauglich. `bestand.verjuengung` bleibt das Flächenmittel und darf weiter von außen geändert werden. Bestände, deren Bäume keine eigene Lage haben, und Teilbestände aus `teileBestand` mit Bäumen rechnen ohne Raster. Prüfung: Prüfbericht, Abschnitt 21.
+Der Zustand steht in `bestand.verjuengungsraster` und ist JSON-tauglich. `bestand.verjuengung` bleibt das Flächenmittel und darf weiter von außen geändert werden. Bestände, deren Bäume keine eigene Lage haben, rechnen ohne Raster. Prüfung: Prüfbericht, Abschnitt 21.
+
+**Umriss (freiwillig).** Liegen die Bäume in Kartenkoordinaten, sagt `setzeUmriss(b, { x0, y0, seite, spalten, zellen, gewicht, karte })`, welche Zellen eines Kartengitters der Bestand belegt und mit wie viel Fläche (`gewicht` in m², Randzellen dürfen geteilt sein). Ohne Umriss gilt wie bisher das Quadrat von 0 bis √Fläche, bitgleich. Bestände derselben `karte` beschatten einander, wenn der Schritt ihre Bäume kennt:
+
+```js
+const umgebung = baumumgebung(alleBestaende);           // einmal je Durchgang
+schritt(b, jahr, zufall, { verjuengungsraster: true, umgebung });
+oeffneVerjuengungsraster(b, jahr, umgebung);
+```
+
+Am Rand sieht eine Zelle die Bäume der Nachbarbestände bis 100 m Entfernung; was außerhalb der Karte oder dahinter steht, zählt als frei (`sa-raster-umriss`). Ohne `umgebung` rechnet der Bestand nur mit seinen eigenen Bäumen, der Rand bekommt dann zu viel Licht. `verjuengungAmOrt` nennt mit Umriss `zellenJeSeite` = Spalten des Kartengitters und dazu `ursprung`; `umrissRahmen(b)` liefert das umschließende Rechteck. Einwuchs entsteht in den eigenen Zellen.
 
 ## Eingriffe
 
-Jeder Eingriff verändert den Bestand und gibt die entnommenen Bäume zurück (mit Lage und Volumen je Stamm). Die Auswahl richtet sich nur nach BHD und Art.
+Jeder Eingriff verändert den Bestand und gibt die entnommenen Bäume zurück (mit Lage und Volumen je Stamm). Die Auswahl richtet sich nur nach BHD und Art, beim Lochhieb nach der Lage.
 
 | Funktion | Wirkung | Vorgaben |
 |---|---|---|
@@ -119,6 +129,7 @@ Jeder Eingriff verändert den Bestand und gibt die entnommenen Bäume zurück (m
 | `kahlhieb(b)` | alle Bäume; die Verjüngungsschicht bleibt | – |
 | `niederwaldhieb(b, { ausschlag })` | alle Bäume auf den Stock; Laubholzstöcke schlagen aus (`setzeAusschlag`) | – |
 | `mittelwaldhieb(b, { oberholzJeHa, lassreitelJeHa, oberholzArten, ausschlag })` | entnimmt die Hauschicht; die stärksten Bäume der Oberholzarten bleiben als Oberholz, die nächststärkeren als Lassreitel; Stöcke schlagen aus | Oberholz Mitte von `bvei-vollmuth-oberholz-stammzahl-16jh` (45 je ha), Lassreitel 0, Arten Eiche, Buche, ALH |
+| `lochhieb(b, { x, y, r })` | alle Bäume im Kreis um `x`, `y` mit Radius `r` (m), in den Koordinaten der Baumlagen; der Bestand bleibt ungeteilt | – |
 | `entnehme(b, ids)` | entnimmt die Bäume mit den angegebenen Kennungen | – |
 
 Beim Schirmhieb mit `zielLicht` gilt bei Feinerschließung das Ziellicht für die bestockte Fläche (Zielgrundfläche je ha Bestandesfläche × (1 − a)).
@@ -127,7 +138,7 @@ Beim Schirmhieb mit `zielLicht` gilt bei Feinerschließung das Ziellicht für di
 
 - **Stockausschlag:** Beim Nieder- und Mittelwaldhieb bringt jeder Stock der Gruppen Buche, Eiche, ALH, ALN einen führenden Ausschlag × Ausschlagfähigkeit in die Klasse 1,3–3 m (`sa-ausschlag-arten`, `sa-ausschlag-je-stock`). `ausschlagfaehigkeit(stockalter)`: 1 bis 35 Jahre (`bvei-kamp-niederwald-schwelle-ueberaltert`), linear bis 40 Jahre (`bvei-vollmuth-stockausschlag-grenzalter`, Schätzung, Güte C) auf 0,5, darüber 0,5 (`sa-ausschlag-staerke`); Stockalter ist das Baumalter, unbekannt gilt als voll ausschlagfähig.
 - **Umtriebe** stehen im Parametersatz (`mittelwald_umtrieb_hauschicht` 20–30 Jahre, `niederwald_umtrieb` 10–40 Jahre); den Takt der Hiebe bestimmt der Aufrufer.
-- **Teilflächen:** `teileBestand(b, teil)` macht aus der Fläche `teil(x, y)` einen eigenen Bestand (Femel, Loch, Saum), Hilfen `kreisTeil`, `femelTeil(b, baumlaengen)` (Durchmesser in Oberhöhen) und `saumTeil(b, breite, rand)`. Auf dem Teilbestand wirkt dann jeder gewöhnliche Eingriff. `pruefeHiebsflaeche(ha)` vergleicht mit der Mindestgröße eines Lochhiebs zur Eichenverjüngung (`waldbau-lochhieb-eiche-min-by`, 0,5 ha) und der FSC-Höchstgröße (`waldbau-hiebsgroesse-max-fsc`, 0,3 ha).
+- **Teilflächen:** `teileBestand(b, teil)` macht aus der Fläche `teil(x, y)` einen eigenen Bestand (Femel, Loch, Saum), Hilfen `kreisTeil`, `femelTeil(b, baumlaengen)` (Durchmesser in Oberhöhen) und `saumTeil(b, breite, rand)`. Auf dem Teilbestand wirkt dann jeder gewöhnliche Eingriff. Führt der Bestand ein Verjüngungsraster, behalten beide Teile ihren Anteil daran und bekommen je einen Umriss; mit gemeinsamer Karte (`teileBestand(b, teil, { karte })`) und `umgebung` fällt der Schatten des Restbestands weiter in das Loch (`sa-teilflaeche`). `pruefeHiebsflaeche(ha)` vergleicht mit der Mindestgröße eines Lochhiebs zur Eichenverjüngung (`waldbau-lochhieb-eiche-min-by`, 0,5 ha) und der FSC-Höchstgröße (`waldbau-hiebsgroesse-max-fsc`, 0,3 ha).
 - Rechtlich ist das flächige Auf-den-Stock-Setzen in Thüringen nach dem Wortlaut ein Kahlschlag; der Kern prüft keine Genehmigung.
 
 ## Mastregel (seit 22.12.2026)
@@ -147,7 +158,7 @@ Freiwillig: `zieheMast(zustand, zufall, { regime })` zieht die Mast eines Jahres
 
 ## Kopplung
 
-Optionale Eingänge für das Betriebsmodul (ohne sie rechnet der Kern wie bisher): `schritt(bestand, jahr, zufall, { wild, zuwachsfaktor, mast, verjuengungsraster })` mit Wildfaktoren je Art und Höhenklasse der Verjüngung und Dürre-Zuwachsfaktor (nur beim Zuwachsniveau 2002–2012); `wendeAbgaengeAn()` für Abgangslisten des Ereignismoduls; `markiereSchaele()` für das Baummerkmal `geschaelt`; `verjuengungReferenzAesung(standort)` als Bezugsgröße des Äsungsangebots (seit der Wildkopplung 2 zusammen mit der gemessenen Pflanzenzahl der BWI, `../wild/KOPPLUNG.md`). Einzelheiten: Prüfbericht, Abschnitte 12 und 14.
+Optionale Eingänge für das Betriebsmodul (ohne sie rechnet der Kern wie bisher): `schritt(bestand, jahr, zufall, { wild, zuwachsfaktor, mast, verjuengungsraster, umgebung })` mit Wildfaktoren je Art und Höhenklasse der Verjüngung und Dürre-Zuwachsfaktor (nur beim Zuwachsniveau 2002–2012); `wendeAbgaengeAn()` für Abgangslisten des Ereignismoduls; `markiereSchaele()` für das Baummerkmal `geschaelt`; `verjuengungReferenzAesung(standort)` als Bezugsgröße des Äsungsangebots (seit der Wildkopplung 2 zusammen mit der gemessenen Pflanzenzahl der BWI, `../wild/KOPPLUNG.md`). Einzelheiten: Prüfbericht, Abschnitte 12 und 14.
 
 ## Kenngrößen
 

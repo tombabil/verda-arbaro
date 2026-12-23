@@ -24,6 +24,7 @@ export const REGELN = {
   niederdurchforstung: K.niederdurchforstung,
   plenterhieb: K.plenterhieb,
   kahlhieb: K.kahlhieb,
+  lochhieb: K.lochhieb,
   schirmhieb: K.schirmhieb,
   // Verzahnung 22.12.2026: Betriebsformen des Kerns (Rückgabe { entnommen, ausschlag, … }, siehe fuehreEingriffAus)
   niederwaldhieb: K.niederwaldhieb,
@@ -174,7 +175,17 @@ export const mitRaster = (betrieb) => betrieb.optionen?.verjuengungsraster === t
 export function legeRasterAn(betrieb) {
   if (!mitRaster(betrieb)) return;
   annahme('sa-raster-betrieb');
-  for (const B of betrieb.bestaende) K.legeVerjuengungsrasterAn(B.bestand);
+  const fehlt = betrieb.bestaende.some((B) => B.bestand.umriss && !B.bestand.verjuengungsraster?.umriss);
+  const umgebung = fehlt ? baumumgebung(betrieb) : null;
+  for (const B of betrieb.bestaende) K.legeVerjuengungsrasterAn(B.bestand, umgebung);
+}
+
+/**
+ * Bäume aller Bestände mit Umriss für das Licht an ihren Rändern (Kern, sa-raster-umriss); null ohne Umrisse. Gilt für
+ * einen Durchgang über alle Bestände, danach neu bauen.
+ */
+export function baumumgebung(betrieb) {
+  return betrieb.bestaende.some((B) => B.bestand.umriss) ? K.baumumgebung(betrieb.bestaende.map((B) => B.bestand)) : null;
 }
 
 /**
@@ -195,8 +206,9 @@ export function schalteVerjuengungsraster(betrieb, an = true) {
  * @param {object} betrieb
  * @param {string} id Kennung des Bestands
  * @returns {{ bestand: string, raster: boolean, lageBekannt: boolean, zellenJeSeite: number, seite: number, teile: object[] }}
- *   teile wie K.verjuengungAmOrt(); raster: der Bestand führt ein Raster; lageBekannt false: Baumlagen liegen nicht in
- *   der quadratisch gedachten Fläche (Seitenlänge √Fläche), dann rechnet der Bestand im Flächenmittel
+ *   teile wie K.verjuengungAmOrt(); raster: der Bestand führt ein Raster; lageBekannt false: Baumlagen liegen weder im
+ *   Umriss des Bestands noch in der quadratisch gedachten Fläche (Seitenlänge √Fläche), dann rechnet der Bestand im
+ *   Flächenmittel. Mit Umriss ist zellenJeSeite die Spaltenzahl des gemeinsamen Gitters und ursprung { x, y } seine Ecke.
  */
 export function verjuengungAmOrt(betrieb, id) {
   const B = betrieb.bestaende.find((x) => x.id === id);
@@ -237,7 +249,8 @@ export function schadholzPreisfaktor(art) {
  * @param {object} betrieb aus erzeugeBetrieb (wird verändert)
  * @param {object} [plan] Spielerentscheidungen des Jahres:
  *   eingriffe: [{ bestand, regel, optionen?, nurArten?, verfahren?, absatz? ('aufgearbeitet' | 'stockverkauf'), stockpreis? }]
- *     regel auch 'niederwaldhieb' | 'mittelwaldhieb' (Stockausschlag in die Verjüngung)
+ *     regel auch 'niederwaldhieb' | 'mittelwaldhieb' (Stockausschlag in die Verjüngung), 'lochhieb' (optionen { x, y, r }
+ *     in den Koordinaten der Baumlagen; der Bestand bleibt ungeteilt)
  *   teilflaechen: [{ bestand, neu (Kennung des Teilbestands), form: 'kreis' | 'femel' | 'saum', x?, y?, r?, baumlaengen?,
  *     breite?, rand?, eingriff?: { regel, optionen?, verfahren?, absatz?, stockpreis? } }] – Femel-, Loch-, Saumhieb
  *   rueckegassen: [{ bestand, abstand, breite?, achse?, verfahren?, absatz?, stockpreis? }]

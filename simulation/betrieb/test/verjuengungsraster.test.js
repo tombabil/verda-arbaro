@@ -205,3 +205,40 @@ test('Baumlagen in Kartenkoordinaten: Abfrage meldet lageBekannt false, das Jahr
   const { ort } = jahrMit(b, z, {}, { ursache: 'sturm', wo: (x) => Math.hypot(x.x - 450, x.y - 750) <= 17.84 });
   assert.deepEqual([ort.raster, ort.lageBekannt, ort.teile.length], [false, false, 1]);
 });
+
+/** Umriss einer Fläche von 100 m × 100 m mit Ecke (400, 700) im Kartengitter von 10 m. */
+const UMRISS = () => {
+  const zellen = Array.from({ length: 100 }, (_, i) => (70 + Math.floor(i / 10)) * 100 + 40 + (i % 10));
+  return { x0: 0, y0: 0, seite: 10, spalten: 100, zellen, gewicht: zellen.map(() => 100), karte: 'karte' };
+};
+
+test('Umriss in Kartenkoordinaten: Lochhieb öffnet seine Zellen, Einwuchs liegt in Kartenkoordinaten', () => {
+  const { b, z } = betrieb(AUS);
+  const bestand = b.bestaende[0].bestand;
+  for (const x of bestand.baeume) { x.x += 400; x.y += 700; }
+  K.setzeUmriss(bestand, UMRISS());
+  B.schalteVerjuengungsraster(b);
+  const { fruehjahr, ort } = jahrMit(b, z, { eingriffe: [{ bestand: 'a', regel: 'lochhieb', optionen: { x: 450, y: 750, r: 17.84 } }] });
+  assert.deepEqual([ort.raster, ort.lageBekannt, ort.zellenJeSeite, ort.ursprung], [true, true, 100, { x: 0, y: 0 }]);
+  assert.ok(offen(fruehjahr).flaeche > 0.05, 'schon im Frühjahr offen');
+  const o = offen(ort);
+  assert.ok(o.flaeche > 0.05 && o.flaeche < 0.16 && o.n > 1000, `${o.flaeche} ha, ${o.n} je ha`);
+  for (const t of ort.teile) for (const i of t.zellen ?? []) assert.ok(Math.hypot((i % 100) * 10 + 5 - 450, Math.floor(i / 100) * 10 + 5 - 750) < 32, 'Zelle am Ort des Lochs');
+  for (let j = 0; j < 12; j++) jahrMit(b, z);
+  assert.ok(bestand.baeume.every((x) => x.x >= 400 && x.x <= 500 && x.y >= 700 && x.y <= 800));
+});
+
+test('Lochhieb als Teilfläche: Licht des Bestandesinneren, der Restbestand behält sein Raster', () => {
+  const lauf = (plan) => {
+    const { b, z } = betrieb();
+    const { l } = jahrMit(b, z, plan);
+    return { b, l, orte: b.bestaende.map((x) => B.verjuengungAmOrt(b, x.id)) };
+  };
+  const loch = { x: 50, y: 50, r: 17.84 };
+  const ganz = lauf({ eingriffe: [{ bestand: 'a', regel: 'lochhieb', optionen: loch }] });
+  const geteilt = lauf({ teilflaechen: [{ bestand: 'a', neu: 'a-loch', form: 'kreis', ...loch, eingriff: { regel: 'kahlhieb' } }] });
+  assert.deepEqual(geteilt.orte.map((x) => x.raster), [true, true]);
+  const licht = (orte) => { const t = orte.flatMap((x) => x.teile.filter((y) => y.offen)); return t.reduce((s, y) => s + y.licht * y.flaeche, 0) / t.reduce((s, y) => s + y.flaeche, 0); };
+  assert.ok(licht(ganz.orte) > 10 && licht(ganz.orte) < 35, `${licht(ganz.orte)} %`);
+  assert.ok(Math.abs(licht(geteilt.orte) / licht(ganz.orte) - 1) < 0.15, `${licht(geteilt.orte)} gegen ${licht(ganz.orte)} %`);
+});

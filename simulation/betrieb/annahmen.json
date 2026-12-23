@@ -273,7 +273,7 @@
   },
   {
     "id": "sa-raster-betrieb",
-    "regel": "Mit dem Schalter optionen.verjuengungsraster führt der Betrieb die Verjüngung am Ort (Kern). Das Raster entsteht beim Anlegen des Betriebs, bei neuen Beständen und bei älteren Zuständen zu Beginn des nächsten Betriebsjahres. Lichtungen, die es beim Anlegen schon gibt, gelten als alt und lösen keine Verjüngungswelle aus. Hiebe und Schäden öffnen ihre Zellen im Frühjahr vor der Pflanzung, spätere Schäden beim Wachstum.",
+    "regel": "Mit dem Schalter optionen.verjuengungsraster führt der Betrieb die Verjüngung am Ort (Kern). Das Raster entsteht beim Anlegen des Betriebs, bei neuen Beständen und bei älteren Zuständen zu Beginn des nächsten Betriebsjahres. Lichtungen, die es beim Anlegen schon gibt, gelten als alt und lösen keine Verjüngungswelle aus. Hiebe und Schäden öffnen ihre Zellen im Frühjahr vor der Pflanzung, spätere Schäden beim Wachstum. Bestände mit Umriss auf derselben Karte beschatten einander (Kern sa-raster-umriss); beide Teile nach teilflaechen führen das Raster weiter.",
     "begruendung": "Wann eine alte Lichtung entstanden ist, steht in keinem älteren Zustand; eine Welle ohne bekannten Anfang wäre erfunden. Das Öffnen vor der Pflanzung bringt die Pflanzen in die Lücke statt auf den ganzen Bestand. Vorgabe ist aus, damit bestehende Läufe gleich bleiben.",
     "status": "spielannahme"
   },

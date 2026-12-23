@@ -1651,3 +1651,28 @@ Der Pflanzungstest, der mit überall eingeschalteter Option fällt (21.4), zeigt
 Die Himmelssicht aller Zellen sucht die Bäume jetzt in Ringen von innen nach außen ab und bricht ab, sobald kein weiterer Baum mehr einen Kronenrand heben kann. Die Werte sind bitgleich mit der Einzelrechnung (300 Zufallsbestände, 48.200 Zellen, 0 ungleich; kleinere Fassung als Test). Die Dauerwald-Prüfungen mit überall eingeschalteter Option brauchen 3,3 statt 10,4 s, ohne Option 2,5 s.
 
 `verjuengungsraster.test.js`: 16 Prüfungen.
+
+### 21.8 Nachtrag (2026-12-23): Umriss, Nachbarbestände, Teilflächen
+
+Der Umriss (`setzeUmriss`) und die Umgebung (`baumumgebung`) sind freiwillig. Prüfsummen über Läufe mit und ohne Raster vor und nach der Änderung sind gleich; geändert hat sich nur der Fall Teilfläche mit Raster.
+
+| Fehler | alt | neu |
+|---|---|---|
+| Bäume in Kartenkoordinaten | kein Raster | Raster auf den eigenen Zellen, Randzellen nach Flächenanteil |
+| Restbestand nach `teileBestand` | verliert sein Raster | behält seinen Anteil samt offener Flecken |
+| Loch von 0,1 ha als Teilfläche | 100 % Licht | Licht wie die Lücke im ungeteilten Bestand |
+
+Loch von 0,1 ha im Altbestand, ohne Wild, Mittel aus sechs Zufallsreihen (Pflanzen je ha / mittlere Höhe in m):
+
+| Fall | Licht | Jahr 1 | Jahr 3 | Jahr 5 | Jahr 10 |
+|---|---|---|---|---|---|
+| ungeteilt | 17,7–15,6 % | 1.214 / 0,51 | 3.993 / 0,55 | 5.567 / 0,86 | 6.583 / 1,94 |
+| Teilfläche, alt | 100 % | 1.228 / 0,50 | 4.509 / 0,74 | 6.528 / 1,48 | 8.308 / 3,17 |
+| Teilfläche, neu | 17,8–16,2 % | 1.215 / 0,51 | 4.000 / 0,55 | 5.598 / 0,86 | 6.713 / 1,95 |
+| vier Bestände auf einer Karte (25 m breite Streifen), Loch über die Grenze | 18,2–16,4 % | 1.217 / 0,51 | 3.955 / 0,56 | 5.536 / 0,86 | 6.700 / 1,94 |
+
+Die Himmelssicht mit Umriss stimmt mit der Einzelrechnung über alle Bäume überein (1.880 Zellen, 0 ungleich).
+
+Offen: Bestände ohne Umriss auf derselben Karte (Offenland, Nachbarreviere) zählen als frei. Samen und Wurzelkonkurrenz gehen nicht über die Bestandesgrenze.
+
+`verjuengungsraster.test.js`: 20 Prüfungen. Kern insgesamt 96 Prüfungen, 96 bestanden.
