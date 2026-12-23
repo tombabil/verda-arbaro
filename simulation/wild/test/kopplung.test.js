@@ -100,12 +100,13 @@ test('[unabhängig] Entmischung im gekoppelten Buchen-Altbestand: ohne Zaun weni
   assert.ok(ohne.eiche.ueber13 < 0.85 * mit.eiche.ueber13, `Eiche ${ohne.eiche.ueber13} gegen ${mit.eiche.ueber13}`);
   assert.ok(ohne.alh.ueber13 < 0.95 * mit.alh.ueber13, 'Edellaub');
   assert.ok(ohne.buche.anteilUeber13 > mit.buche.anteilUeber13, 'Buchenanteil');
-  // Rangfolge der Verluste: Eiche am stärksten, Buche am schwächsten; Edellaub und Tanne dazwischen.
+  // Rangfolge der Verluste: Buche am schwächsten. Bis 23.12.2026 verlor die Eiche am meisten; mit dem berichtigten
+  // Eichenverbiss (23,0 statt 30,5 %) liegt sie zwischen Tanne und Edellaub (0,76 gegen 0,70 und 0,82).
   // Geändert mit Kern Stand 4: Die Reihenfolge von Edellaub und Tanne wird nicht mehr verlangt. Der Verlust folgt
   // aus Verbissprozent mal Verweildauer in Äserhöhe; die Tanne wird seltener verbissen als das Edellaub, bleibt
   // im Schatten aber länger im Äser. Welche der beiden mehr verliert, legt keine Quelle fest.
   const r = (a) => ohne[a].ueber13 / mit[a].ueber13;
-  assert.ok(r('eiche') < Math.min(r('alh'), r('tanne')) && Math.max(r('alh'), r('tanne')) <= r('buche'));
+  assert.ok(r('eiche') < r('alh') && Math.max(r('alh'), r('tanne')) <= r('buche'));
 });
 
 test('[bedingt unabhängig] Bejagung auf 1 000 ha: doppelter Abschuss senkt den Eichenverbiss auf weniger als die Hälfte, halber erhöht ihn', () => {
@@ -129,16 +130,22 @@ test('[bedingt unabhängig] Szenario „Wenige Hektar“: Zaun wirkt auf die Tan
   bekannteAbweichung(r, [0, 0.9], [0.95, 1], 'Tanne ohne/mit Zaun nach 10 Jahren');
 });
 
-test('Verbiss in der Öffnung: Verhältnis der Raten wie auf den Käferflächen, Fichte unverändert, ohne Angabe wie im Bestand', () => {
+test('Verbiss in der Öffnung: Aufschlag innerhalb der BWI-Bereiche und unter dem der Käferflächen, ohne Aufschlag wie im Bestand', () => {
   const eingabe = { dichte: { reh: 12 }, angebotsfaktor: 1 };
   const bestand = W.verbiss(eingabe);
   const offen = W.verbiss({ ...eingabe, ort: 'oeffnung' });
   const rate = (v, a) => -Math.log(1 - v.arten[a][1].verbiss);
-  for (const [a, id] of [['buche', 'buche'], ['alh', 'bergahorn'], ['aln', 'eberesche'], ['tanne', 'tanne']]) {
-    const soll = eintrag(`vb-lf-kaeferflaeche-verbiss-${id}`).wert;
-    assert.ok(Math.abs(rate(offen, a) / rate(bestand, a) - soll) < 1e-9, a);
+  const soll = eintrag('sa-verbiss-oeffnung').wert;
+  for (const a of Object.keys(bestand.arten)) assert.ok(Math.abs(rate(offen, a) / rate(bestand, a) - soll[a]) < 1e-9, a);
+  // BWI offen gegen geschlossen: Der Aufschlag liegt in beiden Inventuren im 95-%-Bereich (Anmerkung der Kennzahl)
+  for (const [a, id] of [['buche', 'buche'], ['alh', 'edellaub'], ['eiche', 'eiche']]) {
+    for (const j of [2012, 2022]) {
+      const [u, o] = eintrag(`vb-lf-bwi-offen-dicht-${id}-${j}`).anmerkung.match(/Bereich (\d,\d+)–(\d,\d+)/).slice(1).map((x) => Number(x.replace(',', '.')));
+      assert.ok(soll[a] >= u && soll[a] <= o, `${a} ${j}: ${soll[a]} nicht in ${u}–${o}`);
+    }
     assert.ok(offen.arten[a][1].zuwachsfaktor < bestand.arten[a][1].zuwachsfaktor, a);
   }
-  assert.deepEqual(offen.arten.fichte, bestand.arten.fichte);
+  for (const [a, id] of [['buche', 'buche'], ['alh', 'bergahorn'], ['aln', 'eberesche'], ['tanne', 'tanne']]) assert.ok(soll[a] < eintrag(`vb-lf-kaeferflaeche-verbiss-${id}`).wert, a);
+  for (const a of ['fichte', 'kiefer', 'laerche', 'douglasie', 'aln']) assert.deepEqual(offen.arten[a], bestand.arten[a]);
   assert.throws(() => W.verbiss({ ...eingabe, ort: 'lichtung' }));
 });

@@ -3767,6 +3767,34 @@
      "hinweis": "Zähler des Adlerfarnfaktors."
     },
     {
+     "schluessel": "luecke_brombeere_dichte_frueh",
+     "kennzahl": "vlf-brombeere-eiche-dichte-frueh",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Exponent des Brombeerfaktors im 1. Jahr (Eiche; für Buche übertragen)."
+    },
+    {
+     "schluessel": "luecke_brombeere_dichte_spaet",
+     "kennzahl": "vlf-brombeere-eiche-dichte-spaet",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Exponent des Brombeerfaktors ab dem 5. Jahr (Eiche; für Buche übertragen)."
+    },
+    {
+     "schluessel": "luecke_brombeere_deckung_j1",
+     "kennzahl": "vlf-brombeere-deckung-j1",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Verlauf der Brombeerdeckung nach der Öffnung."
+    },
+    {
+     "schluessel": "luecke_brombeere_deckung_j5",
+     "kennzahl": "vlf-brombeere-deckung-j5",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Verlauf der Brombeerdeckung nach der Öffnung."
+    },
+    {
      "schluessel": "luecke_hoehenzuwachs_buche",
      "kennzahl": "vlf-hoehenzuwachs-buche",
      "guete": "B",

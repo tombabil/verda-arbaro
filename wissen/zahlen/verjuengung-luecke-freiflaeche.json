@@ -1112,17 +1112,14 @@
  {
   "id": "vlf-bwi-th-offen-ab20-2012",
   "groesse": "Verjüngung ab 20 cm, offen, BWI 2012",
-  "spanne": [
-   12757,
-   16699
-  ],
+  "wert": 14059,
   "einheit": "Stück/ha",
   "bezugsjahr": 2012,
   "geltung": "Thüringen, 66 Aufnahmepunkte, geöffnet: Grundfläche von mindestens 20 auf 0–4 m²/ha in höchstens zehn Jahren",
   "quelle": "thuenen-2026-bwi-rohdaten-api",
-  "fundstelle": "eigene Auswertung, Tabellen plot, tree, regeneration",
+  "fundstelle": "eigene Auswertung, Tabellen plot, tree, regeneration, subplots_relative_position (Radius des Probekreises)",
   "status": "schaetzung",
-  "anmerkung": "Mittel je Aufnahmepunkt, ohne Zaun und Einzelschutz; Lückengröße und Jahr der Öffnung unbekannt, Pflanzung und Vorausverjüngung enthalten. Spanne, weil der Probekreis für 20–50 cm je nach Pflanzenzahl 1 oder 2 m Radius hat."
+  "anmerkung": "Mittel je Aufnahmepunkt, ohne Zaun und Einzelschutz; Lückengröße und Jahr der Öffnung unbekannt, Pflanzung und Vorausverjüngung enthalten. 95-%-Bereich 9.682–19.316; 15 % der Punkte ohne Pflanze ab 20 cm. Pflanzen von 20–50 cm mit dem aufgenommenen Radius (1 oder 2 m) hochgerechnet; mit festem Radius ergäben sich 12757 (2 m) bis 16699 (1 m ab vier Pflanzen)"
  },
  {
   "id": "vlf-bwi-th-offen-ab50-2012",
@@ -1151,17 +1148,14 @@
  {
   "id": "vlf-bwi-th-offen-ab20-2022",
   "groesse": "Verjüngung ab 20 cm, offen, BWI 2022",
-  "spanne": [
-   5799,
-   8673
-  ],
+  "wert": 7343,
   "einheit": "Stück/ha",
   "bezugsjahr": 2022,
   "geltung": "Thüringen, 167 Aufnahmepunkte, geöffnet: Grundfläche von mindestens 20 auf 0–4 m²/ha in höchstens zehn Jahren",
   "quelle": "thuenen-2026-bwi-rohdaten-api",
-  "fundstelle": "eigene Auswertung, Tabellen plot, tree, regeneration",
+  "fundstelle": "eigene Auswertung, Tabellen plot, tree, regeneration, subplots_relative_position (Radius des Probekreises)",
   "status": "schaetzung",
-  "anmerkung": "Mittel je Aufnahmepunkt, ohne Zaun und Einzelschutz; Lückengröße und Jahr der Öffnung unbekannt, Pflanzung und Vorausverjüngung enthalten. Spanne, weil der Probekreis für 20–50 cm je nach Pflanzenzahl 1 oder 2 m Radius hat."
+  "anmerkung": "Mittel je Aufnahmepunkt, ohne Zaun und Einzelschutz; Lückengröße und Jahr der Öffnung unbekannt, Pflanzung und Vorausverjüngung enthalten. 95-%-Bereich 5.013–9.892; 49 % der Punkte ohne Pflanze ab 20 cm. Pflanzen von 20–50 cm mit dem aufgenommenen Radius (1 oder 2 m) hochgerechnet; mit festem Radius ergäben sich 5799 (2 m) bis 8673 (1 m ab vier Pflanzen)"
  },
  {
   "id": "vlf-bwi-th-offen-ab50-2022",
@@ -1190,17 +1184,14 @@
  {
   "id": "vlf-bwi-th-licht-ab20-2012",
   "groesse": "Verjüngung ab 20 cm, licht, BWI 2012",
-  "spanne": [
-   8782,
-   14196
-  ],
+  "wert": 11468,
   "einheit": "Stück/ha",
   "bezugsjahr": 2012,
   "geltung": "Thüringen, 56 Aufnahmepunkte, aufgelichtet: Grundfläche von mindestens 20 auf 8–12 m²/ha in höchstens zehn Jahren",
   "quelle": "thuenen-2026-bwi-rohdaten-api",
-  "fundstelle": "eigene Auswertung, Tabellen plot, tree, regeneration",
+  "fundstelle": "eigene Auswertung, Tabellen plot, tree, regeneration, subplots_relative_position (Radius des Probekreises)",
   "status": "schaetzung",
-  "anmerkung": "Mittel je Aufnahmepunkt, ohne Zaun und Einzelschutz; Lückengröße und Jahr der Öffnung unbekannt, Pflanzung und Vorausverjüngung enthalten. Spanne, weil der Probekreis für 20–50 cm je nach Pflanzenzahl 1 oder 2 m Radius hat."
+  "anmerkung": "Mittel je Aufnahmepunkt, ohne Zaun und Einzelschutz; Lückengröße und Jahr der Öffnung unbekannt, Pflanzung und Vorausverjüngung enthalten. 95-%-Bereich 5.869–18.189; 21 % der Punkte ohne Pflanze ab 20 cm. Pflanzen von 20–50 cm mit dem aufgenommenen Radius (1 oder 2 m) hochgerechnet; mit festem Radius ergäben sich 8782 (2 m) bis 14196 (1 m ab vier Pflanzen)"
  },
  {
   "id": "vlf-bwi-th-licht-ab50-2012",
@@ -1229,17 +1220,14 @@
  {
   "id": "vlf-bwi-th-licht-ab20-2022",
   "groesse": "Verjüngung ab 20 cm, licht, BWI 2022",
-  "spanne": [
-   8307,
-   12680
-  ],
+  "wert": 10695,
   "einheit": "Stück/ha",
   "bezugsjahr": 2022,
   "geltung": "Thüringen, 107 Aufnahmepunkte, aufgelichtet: Grundfläche von mindestens 20 auf 8–12 m²/ha in höchstens zehn Jahren",
   "quelle": "thuenen-2026-bwi-rohdaten-api",
-  "fundstelle": "eigene Auswertung, Tabellen plot, tree, regeneration",
+  "fundstelle": "eigene Auswertung, Tabellen plot, tree, regeneration, subplots_relative_position (Radius des Probekreises)",
   "status": "schaetzung",
-  "anmerkung": "Mittel je Aufnahmepunkt, ohne Zaun und Einzelschutz; Lückengröße und Jahr der Öffnung unbekannt, Pflanzung und Vorausverjüngung enthalten. Spanne, weil der Probekreis für 20–50 cm je nach Pflanzenzahl 1 oder 2 m Radius hat."
+  "anmerkung": "Mittel je Aufnahmepunkt, ohne Zaun und Einzelschutz; Lückengröße und Jahr der Öffnung unbekannt, Pflanzung und Vorausverjüngung enthalten. 95-%-Bereich 7.459–14.175; 36 % der Punkte ohne Pflanze ab 20 cm. Pflanzen von 20–50 cm mit dem aufgenommenen Radius (1 oder 2 m) hochgerechnet; mit festem Radius ergäben sich 8307 (2 m) bis 12680 (1 m ab vier Pflanzen)"
  },
  {
   "id": "vlf-bwi-th-licht-ab50-2022",
@@ -1372,6 +1360,18 @@
   "fundstelle": "Tab. 2",
   "status": "belegt",
   "anmerkung": "im 1. Jahr 9 %"
+ },
+ {
+  "id": "vlf-brombeere-deckung-j1",
+  "groesse": "Mittlere Deckung der Brombeere im 1. Jahr nach dem Hieb",
+  "wert": 9,
+  "einheit": "%",
+  "bezugsjahr": 2015,
+  "geltung": "Traubeneiche, 14 Lücken 0,05–0,2 ha bei Heilbronn, gezäunt",
+  "quelle": "kuehne-2020-eiche-femelhieb-brombeere",
+  "fundstelle": "Tab. 2",
+  "status": "belegt",
+  "anmerkung": "im 5. Jahr 48 % (vlf-brombeere-deckung-j5)"
  },
  {
   "id": "vlf-heilbronn-eiche-maxhoehe-j9",

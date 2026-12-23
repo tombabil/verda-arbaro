@@ -47,7 +47,7 @@ Messwerte (Verbiss- und Schälprozente, Gewichte, Strecken, Streifgebiete) werde
 | Leittriebverbiss Thüringen 2013 (Vergleich) | `pefc15-verbiss-*`, `wi-leittriebverbiss-th-2013-*` | Thüringer Verbissinventur |
 | Kontrollzaun Brandenburg (Prüfstein) | `wi-kontrollzaun-bb-*` | Lagebericht Forstwirtschaft Brandenburg 2007–2009 |
 | Tanne/Buche Bayern 1991 und 2024 | `vm-leittriebverbiss-*-by-2024`, `wi-leittriebverbiss-*-by-1991` | Forstliches Gutachten Bayern |
-| Höhenverlust je Verbiss 1 Jahr, Tanne 2 | `vm-hoehenverlust-leittriebverbiss` | Forstverwaltung Bayern |
+| Höhenverlust je Verbiss 1 Jahr, Tanne 2 (Buche 0,7, Fichte und Douglasie 0,3: `sa-hoehenverlust-artweise`) | `vm-hoehenverlust-leittriebverbiss` | Forstverwaltung Bayern |
 | Zusatzsterben bei Dauerverbiss 9,5 %/a | `wi-tanne-zusatzsterben-dauerverbiss`, `wi-tanne-verbissen-ohne-schutz` | Zaunversuch Bergmischwald; eigene Rechnung |
 | Zaun neu 95,5 %, im BWI-Mittel 47 %, Standdauer 5 Jahre | `wi-zaun-wirksamkeit-versuch`, `wi-zaun-wirksamkeit-bwi3`, `wi-zaun-standdauer` | Ausschlussversuch Bayern, BWI 3, LWF |
 | Schutzhöhe Reh 1,2 m, Rot/Dam 1,6 m | `wi-schutzhoehe-*` | LWF-Merkblatt 40 |
@@ -359,7 +359,7 @@ Das Raster liefert nur das Verhältnis zum Landesmittel. Beim Reh fehlt ihm eine
 Alle in `annahmen.json` mit Begründung und dem, was sie ersetzen würde. Die wichtigsten:
 
 1. Leittriebverbiss der BWI 2022 gilt bei der aus den Strecken 2021/22–2022/23 abgeleiteten Referenzdichte (`sa-referenz-verbiss-dichte`, `sa-verbiss-referenz-bwi2022`); bis zur Wildkopplung 2 waren es die Verbissprozente 2013.
-2. Form `p = 1 − exp(−λ · B^ε)` der Dichte-Verbiss-Beziehung mit flachem ε = 0,15 (`sa-dichte-verbiss-form`, `sa-verbiss-dichte-exponent`); Verbissgewicht nach Körpermasse^0,75; Höhenverlust und Zusatzsterben artweise (`sa-hoehenverlust-artweise`, `sa-zusatzsterben-artfaktor`). In einer Öffnung (`ort: 'oeffnung'`) wird λ mit 1,38 (Tanne) bis 1,70 (sonstiges Laub) malgenommen, bei Fichte und Douglasie mit 1 (`sa-verbiss-oeffnung`).
+2. Form `p = 1 − exp(−λ · B^ε)` der Dichte-Verbiss-Beziehung mit flachem ε = 0,15 (`sa-dichte-verbiss-form`, `sa-verbiss-dichte-exponent`); Verbissgewicht nach Körpermasse^0,75; Höhenverlust und Zusatzsterben artweise (`sa-hoehenverlust-artweise`, `sa-zusatzsterben-artfaktor`). In einer Öffnung (`ort: 'oeffnung'`) wird λ bei Buche mit 1,3, Tanne 1,2, Eiche 1,15 und Edellaub 1,1 malgenommen, sonst mit 1 (`sa-verbiss-oeffnung`).
 3. Austauschform `e = A_s/(A_s + A)` mit Kernel-95-Streifgebieten je Geschlecht und Abwanderung junger Rehe (`sa-austausch-form`, `sa-austausch-abwanderung`, `sa-austauschflaeche-reh-landschaft`, `sa-austauschflaeche-dam`).
 4. Kapazität = 3 × Referenzdichte × Äsungsindex, θ = 2.
 5. Keine unerfasste Sterblichkeit (m = 0); Wolf und Luchs nur als gewählte Stufe (`sa-praedation-stufen`, `sa-praedation-wolf-stueckanteil`, `sa-praedation-luchs-flaeche-je-tier`), Verlagerung des Verbisses nur als Wahl (`sa-praedation-wolf-verbiss-verlagerung`).
@@ -376,7 +376,7 @@ Alle in `annahmen.json` mit Begründung und dem, was sie ersetzen würde. Die wi
 
 - Die Dichten sind aus Strecken zurückgerechnet (Verordnungslogik „Strecke = Zuwachs“), nicht gemessen. Gemessene Wilddichten für Thüringen fehlen.
 - Die Kopplung Dichte → Verbiss hat keine belegte Funktion. Belegt sind die Verbissprozente selbst, die Präferenzreihe, die Wirkung des Abschusses in der richtigen Größenordnung (Weisergatter) und Gegenbelege, nach denen der Verbiss oft nicht von der Rehdichte abhängt.
-- Die Verbissprozente der BWI 2022 liegen deutlich unter der Thüringer Verbissinventur 2013 (Edellaub 25,7 gegen 56,6 %). Ob das ein Rückgang ist (auch Bayern 2021 → 2024: 36,9 → 20,6 % über alle Arten) oder am Verfahren liegt, ist offen.
+- Die Verbissprozente der BWI 2022 liegen deutlich unter der Thüringer Verbissinventur 2013 (Edellaub 23,4 gegen 56,6 %). Ob das ein Rückgang ist (auch Bayern 2021 → 2024: 36,9 → 20,6 % über alle Arten) oder am Verfahren liegt, ist offen.
 - Zusatzsterben durch Verbiss (`c · p²`) ist an einem Versuch geeicht; gegen den Brandenburger Kontrollzaun (36 % weniger Pflanzen in 6 Jahren) ist es bei Rehwild allein zu schwach (PRUEFBERICHT 8).
 - Die Seltenheit einer Art erhöht ihren Verbiss in der BWI messbar (Elastizität des Anteils rund −0,13); das Modul bildet das nicht ab, weil die Kernschicht die Artenanteile der nicht geführten Pflanzen nicht kennt.
 - Keine räumliche Verteilung im Revier, keine Saison innerhalb des Jahres im Bestandsmodell. Wolf und Luchs wirken als Sterblichkeit in wählbaren Stufen; die Verschiebung des Verbisses im Wolfsterritorium ist nur als Wahl `wolfLage` vorhanden, weil sie für Mitteleuropa nicht gesichert ist.

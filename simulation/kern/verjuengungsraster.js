@@ -160,7 +160,22 @@ export function baumumgebung(bestaende, fuer = null) {
     }
     karten.set(name, k);
   }
-  return { karten, nummer };
+  const birken = (fuer ?? bestaende).some((b) => b.umriss?.karte != null && b.standort?.samenbaumAbstand?.birke === 'umgebung') ? birkenJeKarte(bestaende, hMin) : null;
+  return { karten, nummer, birken };
+}
+
+/** Mögliche Samenbäume der Birke (Gruppe aln ab Schirmhöhe) und Rahmen aller Umrisse je Karte (sa-raster-pioniere). */
+function birkenJeKarte(bestaende, hMin) {
+  const je = new Map();
+  for (const { umriss: u, baeume } of bestaende) {
+    if (!u || u.karte == null) continue;
+    let k = je.get(u.karte);
+    if (!k) je.set(u.karte, k = { baeume: [], x0: Infinity, y0: Infinity, x1: -Infinity, y1: -Infinity });
+    const r = umrissRahmen(u);
+    k.x0 = Math.min(k.x0, r.x0); k.y0 = Math.min(k.y0, r.y0); k.x1 = Math.max(k.x1, r.x1); k.y1 = Math.max(k.y1, r.y1);
+    for (const b of baeume) if (b.art === 'aln' && b.hoehe >= hMin) k.baeume.push([b.x, b.y]);
+  }
+  return je;
 }
 
 /** Kann ein Baum des Umrisses w vom Umriss u aus zu sehen sein? Bäume dürfen eine Zelle daneben stehen, der Blick reicht in ganzen Zellen. */
@@ -794,19 +809,39 @@ function ergaenzeVorausverjuengung(schicht, R, standort) {
 
 /** Minderung des Birkenanflugs mit dem Abstand (m) zum nächsten Samenbaum. */
 function birkenfaktor(abstand) {
+  if (!Number.isFinite(abstand)) return 1; // 'umgebung' ohne Karte: unbekannt, gilt wie ohne Angabe als nah
   if (abstand <= 60) return 1;
   if (abstand <= 120) return wert('luecke_birke_abstand_60_120');
   return abstand <= wert('luecke_birke_reichweite') ? wert('luecke_birke_abstand_ueber_120') : 0;
 }
 
-/** Pionierbaumarten auf voller Freifläche: Pflanzen je ha über zehn Jahre und ihr mittlerer Höhenzuwachs (m/a). */
-export function pionierAnsamung(standort = {}, samenbaumImBestand = false) {
+/**
+ * Anteil der Birkenansamung auf Zellen einer Karte: Mittel der Abstandsstufe über die Zellen. Was außerhalb des Rahmens
+ * aller Umrisse steht, ist unbekannt; dort könnten Birken stehen, also zählt höchstens der Abstand zum Rahmen.
+ */
+function birkenfaktorAmOrt(birken, u, zellen, von) {
+  let summe = 0;
+  for (const i of zellen) {
+    const x = u.x0 + ((i % u.spalten) + 0.5) * u.seite;
+    const y = u.y0 + (Math.floor(i / u.spalten) + 0.5) * u.seite;
+    let d = Math.min(x - birken.x0, birken.x1 - x, y - birken.y0, birken.y1 - y);
+    for (const [bx, by] of birken.baeume) if (Math.abs(bx - x) < d) d = Math.min(d, Math.hypot(bx - x, by - y));
+    summe += birkenfaktor(d) * von([i]);
+  }
+  return summe / von(zellen);
+}
+
+/**
+ * Pionierbaumarten auf voller Freifläche: Pflanzen je ha über zehn Jahre und ihr mittlerer Höhenzuwachs (m/a).
+ * @param {number} [birkenanteil] Anteil der Birkenansamung statt der Stufe aus standort.samenbaumAbstand.birke
+ */
+export function pionierAnsamung(standort = {}, samenbaumImBestand = false, birkenanteil = null) {
   const m = standort.hoehenstufe === 'montan' ? '_montan' : '';
   const ab = standort.samenbaumAbstand ?? {};
   const birke = samenbaumImBestand ? 0 : ab.birke ?? 0;
   const eberesche = samenbaumImBestand ? 0 : ab.eberesche ?? 0;
   const n = {
-    birke: wert(`luecke_pionier_birke${m}`) * birkenfaktor(birke),
+    birke: wert(`luecke_pionier_birke${m}`) * (birkenanteil ?? birkenfaktor(birke)),
     weide: wert(`luecke_pionier_weide${m}`),
     aspe: wert(`luecke_pionier_aspe${m}`),
     eberesche: eberesche <= annahme('sa-raster-pioniere').eberesche_reichweite_m ? wert(`luecke_pionier_vogelbeere${m}`) : 0,
@@ -815,6 +850,18 @@ export function pionierAnsamung(standort = {}, samenbaumImBestand = false) {
   const schnell = wert('luecke_hoehenzuwachs_ahorn_weide_aspe');
   const z = ((summe - n.eberesche) * schnell + n.eberesche * wert('luecke_hoehenzuwachs_vogelbeere')) / summe / 100;
   return { arten: n, summe, zuwachs: z };
+}
+
+/**
+ * Anteil der Ansamung einer Art, der unter Brombeere ankommt: exp(−k(t) · Deckung(t)), t Jahre nach der Öffnung
+ * (sa-raster-adlerfarn). deckung ist die Deckung (0–1) ab dem fünften Jahr; bis dahin wächst sie wie im Versuch zu.
+ */
+export function brombeerfaktor(art, deckung, t) {
+  if (!(deckung > 0) || !annahme('sa-raster-adlerfarn').brombeere_arten.includes(art)) return 1;
+  const w = Math.max(0, Math.min(1, (t - 1) / 4));
+  const zuwachs = wert('luecke_brombeere_deckung_j1') / wert('luecke_brombeere_deckung_j5');
+  const k = wert('luecke_brombeere_dichte_frueh') + (wert('luecke_brombeere_dichte_spaet') - wert('luecke_brombeere_dichte_frueh')) * w;
+  return Math.exp(k * Math.min(1, deckung) * (zuwachs + (1 - zuwachs) * w));
 }
 
 /** Anteil der Zehnjahressumme, der im Jahr t nach der Öffnung bei diesem Licht (%) 0,1 m Höhe erreicht (sa-raster-ansamung). */
@@ -999,7 +1046,9 @@ export function rasterJahr(bestand, o) {
 
   // Flecken
   const hMin = annahme('sa-raster-licht').schirmhoehe_m;
-  const pioniere = pionierAnsamung(st, bestand.baeume.some((b) => b.art === 'aln' && b.hoehe >= hMin) || (vorAnteile.aln || 0) > 0);
+  const samenbaum = bestand.baeume.some((b) => b.art === 'aln' && b.hoehe >= hMin) || (vorAnteile.aln || 0) > 0;
+  const birken = !samenbaum && st.samenbaumAbstand?.birke === 'umgebung' && bestand.umriss?.karte != null ? o.umgebung?.birken?.get(bestand.umriss.karte) : null;
+  const pioniereUeberall = pionierAnsamung(st, samenbaum);
   const farn = (st.adlerfarnDeckung ?? 0) > 0.5 ? wert('luecke_adlerfarn_dichte_ueber_50') / wert('luecke_adlerfarn_dichte_unter_50') : 1;
   const summeP0 = pionierAnsamung({ hoehenstufe: 'submontan' }).summe;
   const schluss = wert('luecke_ansamung_10j') - summeP0;
@@ -1012,7 +1061,7 @@ export function rasterJahr(bestand, o) {
     fichte: wert('luecke_hoehenzuwachs_fichte_tanne') / 100,
     tanne: wert('luecke_hoehenzuwachs_fichte_tanne') / 100,
     alh: wert('luecke_hoehenzuwachs_ahorn_weide_aspe') / 100,
-    aln: pioniere.zuwachs,
+    aln: pioniereUeberall.zuwachs,
   };
   const { ab_m: mindestAb, faktor: mittelFaktor } = annahme('sa-raster-hoehenzuwachs');
   const wildOffen = (typeof o.wildOeffnung === 'function' ? o.wildOeffnung() : o.wildOeffnung) ?? o.wild;
@@ -1023,10 +1072,12 @@ export function rasterJahr(bestand, o) {
     const oben = 100 * v + (1 - v) * (lichtRest ?? f.vorlicht);
     f.licht = (oben * bodenlicht(auswahl(f.zellen, hMin))) / 100;
     const gang = st.ansamung === 0 ? 0 : ansamungsgang(t, f.licht) * farn;
+    const pioniere = birken ? pionierAnsamung(st, false, birkenfaktorAmOrt(birken, bestand.umriss, f.zellen, g.von)) : pioniereUeberall;
+    z.aln = pioniere.zuwachs;
     const rate = {};
     for (const a of ARTEN) {
       rate[a] = t >= 2 && t <= 10
-        ? (a === 'aln' ? (pioniere.summe * f.licht) / 100 : ohnePionier > 0 ? (schluss * misch[a]) / ohnePionier : 0) * gang
+        ? (a === 'aln' ? (pioniere.summe * f.licht) / 100 : ohnePionier > 0 ? (schluss * misch[a]) / ohnePionier : 0) * gang * brombeerfaktor(a, st.brombeerDeckung, t)
         : ansamungsrate(st) * misch[a];
     }
     // Höhenreaktion mit Verzögerung: bis lag Jahre nach der Öffnung wirkt noch das frühere Licht

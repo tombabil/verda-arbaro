@@ -102,6 +102,8 @@ Anlass: Im gekoppelten Betrieb wirkten Zaun und Bejagung fast nicht (Kern-Prüfb
 
 ### 8.2 Gemessene Werte (BWI, Thüringen, begehbarer Holzboden)
 
+Überholt: Die Klasse 20–50 cm ist hier durchgehend mit 2 m Kreisradius gerechnet, die Verbissprozente sind nicht nach Kreisfläche gewichtet. Gültige Zahlen in Abschnitt 20.
+
 Pflanzen je ha (Mittel über alle 2 621 bzw. 2 589 Traktecken, Probekreis r = 2 m) und Leittriebverbiss (Terminalknospe in den letzten 12 Monaten, 20–130 cm, ungezäunt ohne Einzelschutz):
 
 | Art | 20–50 cm 2022 | 50–130 cm 2022 | über 130 cm 2022 | Leittriebverbiss 2022 % (Pflanzen) | 2012: einfach / mehrfach % |
@@ -557,6 +559,8 @@ Grenzen: Die Daten zeigen nur den letzten Trieb. Das abgebissene Stück und spä
 
 ## 18. Verbiss in Öffnungen (2026-12-23)
 
+Die Faktoren dieses Abschnitts sind durch Abschnitt 20 ersetzt.
+
 `verbiss({ …, ort: 'oeffnung' })` vervielfacht die Verbissrate je Baumart (`sa-verbiss-oeffnung`); ohne `ort` ist das Ergebnis unverändert. Grundlage ist der Vergleich geräumter Käferflächen mit dem Bestand daneben in reinen Rehwildgebieten (Leittriebverbiss Tanne 29 gegen 21 %, Bergahorn 33 gegen 21, Eberesche 34 gegen 20, Buche 15 gegen 9). Zaunvergleich am Ort: Prüfbericht des Betriebsmoduls, Abschnitt 23.
 
 Eine Unsicherheit bleibt: Die BWI-Prozente enthalten selbst einige Öffnungen; der Faktor ist deshalb eher etwas zu hoch angesetzt. Weil er auf die Rate statt auf den Anteil wirkt, ist er zugleich etwas zu niedrig. Beides ist nicht beziffert.
@@ -625,3 +629,77 @@ Mit Altersklassen und Abschuss nur auf Geißen schwankt der Bestand im Modell vo
 | neu | – | Jagdfläche gegen die amtliche Liste; Landesmittel der Rehstrecke gleich dem flächengewichteten Mittel aus Landeswald und übrigen Bezirken (schließt eine Doppelzählung aus) |
 
 `node --test simulation/wild/test/*.test.js`: 126 Prüfungen, 126 bestanden (neu 1).
+
+## 20. Berichtigte Hochrechnung der BWI und Verbiss in Öffnungen (23.12.2026)
+
+### 20.1 Fehler und Berichtigung
+
+Die Inventur zählt Pflanzen von 20–50 cm auf einem Kreis von 1 m Radius und erweitert ihn auf 2 m, wenn dort weniger als vier stehen. `bwi_verjuengung.py` rechnete immer mit 2 m. Welcher Radius galt, steht je Punkt in `subplots_relative_position.radius`; das Werkzeug liest ihn jetzt. Die Regel „ab vier gezählten Pflanzen 1 m“ wäre auch falsch: In Thüringen haben 2022 von 700 Punkten mit mindestens vier kleinen Pflanzen 382 einen Kreis von 2 m.
+
+Auch die Verbissprozente waren betroffen, weil Zählungen verschieden großer Kreise ungewichtet zusammengefasst waren. Mit Kreisfläche gewichtet treffen die Rohdaten die amtliche Tabelle: Eiche 23,0 und Buche 11,1 % (`vb-th-bwi2022-terminal-ungeschuetzt-*`, neuer Test).
+
+| Größe | alt | neu |
+|---|---|---|
+| Pflanzen 20–130 cm je ha, Thüringen 2022 / 2012 | 5 043 / 5 767 | 8 106 / 10 798 |
+| nach Grundfläche des Oberstands | 3 842–6 116 | 5 458–9 697 (unter 12 m²/ha rund ein Drittel weniger) |
+| nach Bestandestyp | 3 242–7 962 | 3 634–15 639 |
+| Leittriebverbiss Eiche / Edellaub / sonstiges Laub | 30,5 / 25,7 / 33,5 % | 23,0 / 23,4 / 36,3 % |
+| Buche / Fichte / Kiefer | 11,9 / 1,1 / 5,9 % | 11,1 / 0,8 / 5,1 % |
+| Lärche / Tanne / Douglasie (sechs Länder) | 6,1 / 14,1 / 7,5 % | 5,8 / 14,5 / 7,2 % |
+| im Zaun, sechs Länder: Buche / Eiche / Edellaub / sonstiges Laub / Tanne | 11,0 / 14,0 / 28,8 / 19,7 / 9,0 % | 10,5 / 10,6 / 27,1 / 21,3 / 7,6 % |
+| Elastizität nach Pflanzenzahl (−δ) | −0,119 ± 0,024 | −0,105 ± 0,019 |
+| Elastizität nach Anteil der Art | −0,123 ± 0,022 | −0,112 ± 0,021 |
+
+Die Zahl der Pflanzen und δ wirken über das Angebot nur schwach: Eine Pflanzung von 2 750/ha senkt den Verbiss jetzt um 3 statt 5 %.
+
+### 20.2 Verbissbezug bei Referenzdichte Reh 5,51
+
+Der Verbissdruck 1 ist das Landesmittel (Reh 5,51 plus anteilig Rotwild). Er trifft die Referenzprozente genau, unabhängig vom Betrag der Rehdichte. Das bleibt mit der gesenkten Dichte stimmig.
+
+| Leittriebverbiss Eiche / Edellaub / Buche; Mischbaumarten nach Gutachten | alt | neu |
+|---|---|---|
+| Landesmittel | 30,5 / 25,7 / 11,9; 19,6 % | 23,0 / 23,4 / 11,1; 18,4 % |
+| nur Rehwild, 5,51 | 27,7 / 23,3 / 10,7; 17,7 % | 20,8 / 21,1 / 10,0; 16,6 % |
+| 12 Rehe | 31,8 / 26,8 / 12,5; 20,4 % | 24,0 / 24,4 / 11,6; 19,2 % |
+| 20 Rehe, strenger Winter | 40,3 / 34,4 / 16,5; 26,2 % | 31,0 / 31,5 / 15,4; 24,6 % |
+
+Das Ziel von 25 % wird damit im Gutachten noch seltener verfehlt: mit 20 Rehen und strengem Winter gar nicht mehr, erst mit rund 34.
+
+### 20.3 Öffnungen und Höhenverlust der Buche
+
+Faktor in Öffnungen (`sa-verbiss-oeffnung`), alt → neu: Buche 1,67 → 1,3; Edellaub 1,57 → 1,1; Eiche 1,58 → 1,15; Tanne 1,38 → 1,2; sonstiges Laub 1,70 → 1; Kiefer und Lärche 1,58 → 1. Fichte und Douglasie bleiben bei 1. Offen gegen geschlossen in der Inventur, gewichtet, 2012 / 2022: Buche 1,27 / 1,21, Eiche 1,69 / 1,14, Edellaub 1,00 / 1,24, alle 0,91 / 1,11. Tanne und Lärche sind gesetzt, nicht gemessen.
+
+Höhenverlust der Buche 0,5 → 0,7 Jahre. Verhältnis ohne zu mit gewartetem Zaun am Ort, fünf Zufallsreihen, 5,51 Rehe, Freifläche von 1 ha:
+
+| Rechnung | Höhe Buche nach 7 Jahren | Buche über 1,3 m nach 5 Jahren | Edellaub / Eiche / Tanne über 1,3 m nach 5 Jahren |
+|---|---|---|---|
+| bisher (Faktor 1,67; 0,5 Jahre) | 0,95 | 0,90 | 0,54 / 0,45 / 0,59 |
+| Faktor 1,3; 0,5 Jahre | 0,96 | 0,93 | 0,68 / 0,68 / 0,62 |
+| **Faktor 1,3; 0,7 Jahre** | 0,94 | 0,90 | 0,68 / 0,68 / 0,62 |
+| Faktor 1,3; 1,0 Jahre | 0,92 | 0,86 | 0,68 / 0,68 / 0,62 |
+| gemessen | 0,76 (5 Jahre, unter Schirm), 0,84 (7 Jahre) | 0,63 (meist unter Schirm) | Bergahorn 0,26; alle Gehölze in Lücken 0,40 |
+
+Beide Änderungen heben sich bei der Buche auf. Die Zaunversuche zeigen bei allen Arten eine stärkere Wirkung als das Modell, und Edellaub und Eiche rücken durch die Berichtigung weiter von ihnen ab. Der Leittriebverbiss der Inventur allein erklärt die Zaunversuche also nicht; mögliche Gründe sind Verbiss an Keimlingen unter 20 cm und höhere Wilddichten an den Versuchsorten. Angepasst wurde darauf nichts.
+
+### 20.4 Ältere Spielstände
+
+`'2013'` und `'2024-alt'` lesen auch ihre Verbisszahlen aus einer eingefrorenen Annahme (`sa-altstand-verbiss`). Ihre Prüfsummen sind unverändert.
+
+### 20.5 Geänderte Prüfungen
+
+| Prüfung | alt | neu |
+|---|---|---|
+| Reihenfolge der Verbissprozente | Eiche über Edellaub | beide gleichauf (Abstand unter 2 Punkten) |
+| Tanne nahe Buche | unter 3 Punkten | unter 4 Punkten |
+| Ziel 25 % verfehlt | 20 Rehe, strenger Winter | 34 Rehe, strenger Winter |
+| Rangfolge der Verluste im Buchenbestand | Eiche am stärksten | Eiche zwischen Tanne (0,70) und Edellaub (0,82), Buche weiter am schwächsten |
+| Eiche ohne/mit Zaun im Kohortenmodell | unter 0,8 | bekannte Abweichung, 0,83 |
+| Aufschlag in Öffnungen | wie Käferflächen | im 95-%-Bereich der Inventur und unter den Käferflächen |
+| neu | – | eigene BWI-Auswertung gleich der amtlichen Tabelle |
+
+### 20.6 Offen
+
+- Die Eiche ist über 50 cm Höhe stärker verbissen als darunter (Thüringen 55,5 gegen 17,9 %, dort nur 146 Pflanzen; in allen fünf Nachbarländern dieselbe Richtung). Ein Referenzwert je Höhenklasse fehlt.
+- Wirkung der Zaunversuche (20.3).
+
+`node --test simulation/wild/test/*.test.js`: 127 Prüfungen, 127 bestanden (neu 1).

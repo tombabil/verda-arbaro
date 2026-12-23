@@ -176,11 +176,19 @@ test('Verbiss: steigt mit der Dichte, Schwarzwild verbeißt nicht, über Äserh�
 // Wildkopplung 2 (PRUEFBERICHT 8.4): vorher „Edellaub > Eiche > Tanne/Buche > Fichte“ nach der Verbissinventur 2013
 // und dem bayerischen Verhältnis Tanne/Buche. Die BWI 2022 misst in Thüringen sonstiges Laubholz > Eiche > Edellaub
 // > Buche ≈ Tanne > Fichte; die Prüfung folgt jetzt dem Kalibrierziel.
-test('[Kalibrierziel] Verbiss: Präferenz sonstiges Laubholz > Eiche > Edellaub > Buche ≈ Tanne > Fichte (BWI 2022)', () => {
+test('[Kalibrierziel] Verbiss: Präferenz sonstiges Laubholz > Eiche ≈ Edellaub > Buche ≈ Tanne > Fichte (BWI 2022)', () => {
   const v = W.verbiss({ dichte: { reh: P.arten.reh.referenzdichte } }).arten;
   const p = (a) => v[a][0].verbiss;
-  assert.ok(p('aln') > p('eiche') && p('eiche') > p('alh') && p('alh') > p('buche') && p('buche') > p('fichte'));
-  assert.ok(Math.abs(p('tanne') - p('buche')) < 0.03 && p('tanne') > p('fichte'));
+  // Eiche und Edellaub liegen seit der flächengewichteten Auswertung gleichauf (23,0 und 23,4 %; ungewichtet 30,5 und 25,7)
+  assert.ok(p('aln') > Math.max(p('eiche'), p('alh')) && Math.min(p('eiche'), p('alh')) > p('buche') && p('buche') > p('fichte'));
+  assert.ok(Math.abs(p('eiche') - p('alh')) < 0.02);
+  // Tanne aus sechs Ländern 14,5 %, Buche Thüringen 11,1 % (vorher 14,1 und 11,9; Grenze war 0,03)
+  assert.ok(Math.abs(p('tanne') - p('buche')) < 0.04 && p('tanne') > p('fichte'));
+});
+
+test('[unabhängig] Leittriebverbiss der eigenen BWI-Auswertung gleich der amtlichen Tabelle (ungezäunt, ohne Einzelschutz)', () => {
+  // Nur mit der Fläche des Probekreises gewichtet treffen die Rohdaten die Ergebnisdatenbank (vb-th-bwi2022-terminal-ungeschuetzt-*)
+  for (const a of ['eiche', 'buche']) nah(eintrag(`wi-bwi2022-leittriebverbiss-th-${a}`).wert, eintrag(`vb-th-bwi2022-terminal-ungeschuetzt-${a}`).wert, 0.05);
 });
 
 test('Verdünnung, Winter, Schwerpunktbejagung wirken in die erwartete Richtung', () => {
@@ -237,8 +245,9 @@ test('Verbissgutachten: Gruppen, Mischbaumarten, Ziel 25 %', () => {
   assert.equal(g.zielProzent, 25);
   assert.equal(g.zielErreicht, true);
   // Seit 22.12.2026 flache Dichte-Verbiss-Beziehung: 20 Rehe/100 ha allein verfehlen das Ziel nicht mehr sicher;
-  // geprüft mit strengem Winter (vorher reh: 20, Winter normal)
-  const hoch = W.verbissgutachten({ verbiss: W.verbiss({ dichte: { reh: 20 }, winter: 'streng' }) });
+  // geprüft mit strengem Winter (vorher reh: 20, Winter normal). Seit der Berichtigung der BWI-Prozente 24,6 % bei 20 Rehen,
+  // deshalb jetzt mit 34 Rehen (26,3 %)
+  const hoch = W.verbissgutachten({ verbiss: W.verbiss({ dichte: { reh: 34 }, winter: 'streng' }) });
   assert.equal(hoch.zielErreicht, false);
   assert.ok(hoch.leittriebverbissProzent.edellaubholz > hoch.leittriebverbissProzent.fichte);
 });

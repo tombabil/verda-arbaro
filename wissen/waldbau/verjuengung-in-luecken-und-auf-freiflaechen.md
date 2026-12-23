@@ -47,10 +47,10 @@ Wird ein Bestand geöffnet, stammt das erste Grün meist nicht von neuen Bäumen
 
 | Öffnung | Inventur | Punkte | ab 20 cm | ab 50 cm | über 130 cm |
 |---|---|---|---|---|---|
-| auf 0–4 m²/ha | 2012 | 66 | 12.800–16.700 | 10.900 | 5.600 |
-| auf 0–4 m²/ha | 2022 | 167 | 5.800–8.700 | 4.700 | 1.800 |
-| auf 8–12 m²/ha | 2012 | 56 | 8.800–14.200 | 6.600 | 4.300 |
-| auf 8–12 m²/ha | 2022 | 107 | 8.300–12.700 | 6.600 | 3.000 |
+| auf 0–4 m²/ha | 2012 | 66 | 14.100 | 10.900 | 5.600 |
+| auf 0–4 m²/ha | 2022 | 167 | 7.300 | 4.700 | 1.800 |
+| auf 8–12 m²/ha | 2012 | 56 | 11.500 | 6.600 | 4.300 |
+| auf 8–12 m²/ha | 2022 | 107 | 10.700 | 6.600 | 3.000 |
 
 Je Baumart ab 50 cm auf den ganz geöffneten Punkten, 2012 und 2022: Fichte 6.200 und 2.400, Buche 1.800 und 800, Edellaub 900 und 500, sonstiges Laub 1.700 und 800. Tanne ist zu selten für eine Aussage. Das Mittel täuscht: 2022 hatte mehr als die Hälfte der ganz geöffneten Punkte keine Pflanze ab 50 cm. Vermutlich waren viele Flächen 2012 (Sturm Kyrill 2007) älter als 2022 (Dürre und Käfer ab 2018); das Alter der Öffnung und die Trockenheit lassen sich nicht trennen. Lückengröße und Jahr der Öffnung sind unbekannt, Pflanzungen und Vorausverjüngung sind enthalten.
 
@@ -113,8 +113,8 @@ Sieh vor dem Hieb nach, was unter dem Schirm schon steht. Viele kleine Bäume do
 - **Ansamung** nach Öffnung: Zehnjahressumme 7.787 je ha, davon auf der Freifläche 64 % bis zum vierten Jahr, in Lücken gleichmäßiger verteilt. Pioniere getrennt nach Höhenlage und Samenbaumabstand.
 - **Höhenzuwachs** auf der Freifläche 60 % der Werte in der Tabelle oben, damit die mittlere Höhe nach zehn Jahren stimmt; in Lücken langsamer.
 - **Was das Bild im Folgejahr zeigen darf:** krautiges Grün und kniehohe Bäumchen aus Vorausverjüngung, falls vorhanden. Neue Bäume sind frühestens im zweiten bis dritten Jahr sichtbar, mannshohe ab etwa dem fünften, in kleinen Lücken später.
-- **Prüfwert Thüringen.** Dichten ab 50 und über 130 cm lassen sich an der Bundeswaldinventur prüfen (`vlf-bwi-th-*`). Sie streuen stark; das Modell sollte auch leere Lücken kennen.
-- **Brombeere.** Möglich ist ein Faktor exp(−k · Deckung) auf die Zahl, für Eiche k = 0,9 bis 1,8. Für Buche ist eine ähnliche Richtung belegt, für Ahorn und Esche keine Wirkung.
+- **Prüfwert Thüringen.** Dichten ab 20, ab 50 und über 130 cm lassen sich an der Bundeswaldinventur prüfen (`vlf-bwi-th-*`). Sie streuen stark; das Modell sollte auch leere Lücken kennen.
+- **Brombeere.** Möglich ist ein Faktor exp(−k · Deckung) auf die Zahl, für Eiche k = 0,9 bis 1,8. Für Buche ist eine ähnliche Richtung belegt, für Ahorn und Esche keine Wirkung. Die Deckung ist im Kern eine freiwillige Angabe, weil die übliche Begleitvegetation schon in den Dichten der Sturmflächen steckt.
 - Nicht belegt und deshalb nicht umgesetzt: Minderung durch Reitgras je Deckung, Sterblichkeit in Trockenjahren, Ansamung je Lichtstufe, Eberesche nach Zahl der Sitzwarten.
 
 ## Offene Fragen

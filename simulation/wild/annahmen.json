@@ -257,23 +257,19 @@
     {
       "id": "sa-verbiss-oeffnung",
       "groesse": "Verbissrate in einer Lücke oder auf einer Freifläche im Verhältnis zum Mittel des Bestands",
-      "wert": "λ × 1,67 (Buche), 1,57 (Edellaub), 1,70 (sonstiges Laub), 1,38 (Tanne); Eiche, Kiefer und Lärche 1,58 (Mittel der vier); Fichte und Douglasie 1",
-      "einheit": "Faktor",
+      "wert": { "buche": 1.3, "alh": 1.1, "eiche": 1.15, "tanne": 1.2, "kiefer": 1, "laerche": 1, "aln": 1, "fichte": 1, "douglasie": 1 },
+      "einheit": "Faktor auf λ",
       "status": "spielannahme",
-      "begruendung": "Verhältnis des Leittriebverbisses auf geräumten Käferflächen zum angrenzenden Bestand im Südschwarzwald, nur Rehwild (vb-lf-kaeferflaeche-verbiss-*). Die Referenzraten (BWI) mitteln über alle Bestände, nicht über Öffnungen. Das Verhältnis der Anteile wird auf die Rate angewandt; das ergibt etwas weniger als gemessen und bleibt unter 100 %. Für Eiche, Kiefer und Lärche fehlt ein Wert. Die Flächen waren mindestens 0,25 ha groß; für kleine Lücken ist der Faktor übertragen, gestützt auf den Zaunversuch in rund 30 m weiten Lücken in Unterfranken (vb-lf-reh-luecke-*). Umstritten: Andere Arbeiten fanden Lücken nicht bevorzugt (nur über Dritte bekannt).",
+      "begruendung": "Bundeswaldinventur, Thüringen und fünf Nachbarländer: Leittriebverbiss auf offenen Punkten (Grundfläche 0–4 m²/ha) im Verhältnis zu geschlossenen (ab 20) 2012 / 2022 über alle Arten 0,91 / 1,11, also kein allgemeiner Aufschlag. Je Art Buche 1,27 / 1,21, Eiche 1,69 / 1,14, Edellaub 1,00 / 1,24, sonstiges Laub 0,74 / 0,88, Kiefer 0,32 / 0,68 (vb-lf-bwi-offen-dicht-*); keiner dieser Aufschläge ist gegen 1 gesichert. Buche 1,3, Eiche 1,15 und Edellaub 1,1 liegen in beiden Inventuren im 95-%-Bereich und unter den Werten benachbarter Käferflächen im Südschwarzwald (1,67 und 1,57, nur Rehwild; vb-lf-kaeferflaeche-verbiss-*). Tanne 1,2 und Lärche 1 sind gesetzt: Bei der Tanne ist die Inventur zu dünn (0,96 / 0,62, Bereich 0 bis 3,3), die Käferflächen ergaben 1,38. Kiefer und sonstiges Laub 1, weil Werte unter 1 auch vom Standort kommen können. Bis 23.12.2026 galten die Werte der Käferflächen, für Eiche, Kiefer und Lärche deren Mittel 1,58.",
       "ersetzen_durch": "Verbissaufnahmen in Lücken verschiedener Größe und im Bestand daneben"
     },
     {
       "id": "sa-hoehenverlust-artweise",
       "groesse": "Verlorene Jahre Höhenzuwachs je Leittriebverbiss, artweise",
-      "wert": {
-        "buche": 0.5,
-        "fichte": 0.3,
-        "douglasie": 0.3
-      },
+      "wert": { "buche": 0.7, "fichte": 0.3, "douglasie": 0.3 },
       "einheit": "Jahre",
       "status": "spielannahme",
-      "begruendung": "Versuche mit Zahlen gibt es nur für Buche, Fichte und Tanne (Gegenprüfung der Wildwerte). Buche: nach starkem Schnitt Rückstand etwa des abgeschnittenen Stücks, 0,3–0,5 Jahreszuwächse (vb-dw-buche-hoehenverlust-starkschnitt), nach Knospenverbiss nicht signifikant; obere Grenze 0,5. Fichte: kein messbarer Verlust (vb-dw-fichte-hoehenverlust-einmalschnitt); 0,3 wie im Vorschlag des Eintrags verbiss-dosis-wirkung, weil wiederholter Verbiss nicht geprüft ist. Douglasie wie Fichte (sa-verbiss-zuordnung). Tanne bleibt bei 2 Jahren (vm-hoehenverlust-leittriebverbiss, obere Grenze): auf Freiflächen etwa 1 Jahr (vb-dw-tanne-hoehenverlust-einmalschnitt), kleine Tannen im Schatten deutlich mehr (vb-dw-tanne-zuwachs-nach-einmal-verbiss-rel). Eiche, Kiefer, Lärche, Edellaub und sonstiges Laubholz bleiben bei 1 Jahr; für Esche passt das, für Ahorn ist es eher zu hoch (vb-dw-kupferschmid-zuwachsminderung-esche-2x). Ein zweiter Vorschlag (verbiss-baumarten-toleranz: Buche und Fichte 1, Edellaub 0,5) widerspricht für Buche und Fichte den Versuchszahlen und ist nicht übernommen.",
+      "begruendung": "Versuche mit Zahlen gibt es nur für Buche, Fichte und Tanne (Gegenprüfung der Wildwerte). Buche: nach starkem Schnitt Rückstand etwa des abgeschnittenen Stücks, 0,3–0,5 Jahreszuwächse (vb-dw-buche-hoehenverlust-starkschnitt), nach Knospenverbiss nicht signifikant. 0,7 liegt über diesen 0,3–0,5 und ist an Zaunvergleichen begründet: Ohne Zaun sind Buchen nach fünf und sieben Jahren 0,76- und 0,84-mal so hoch wie mit (vb-lf-wallonie-hoehe-buche, vb-lf-laurent-buche-hoehe-j7), im Modell mit 0,5 / 0,7 / 1,0 Jahren 0,96 / 0,94 / 0,92-mal. Kein Wert bis 1 erreicht die Messung; 0,7 ist der Kompromiss mit dem Schnittversuch und hält die Wirkung auf die Buche gleich, obwohl der Aufschlag in Öffnungen von 1,67 auf 1,3 sank. Fichte: kein messbarer Verlust (vb-dw-fichte-hoehenverlust-einmalschnitt); 0,3 wie im Vorschlag des Eintrags verbiss-dosis-wirkung, weil wiederholter Verbiss nicht geprüft ist. Douglasie wie Fichte (sa-verbiss-zuordnung). Tanne bleibt bei 2 Jahren (vm-hoehenverlust-leittriebverbiss, obere Grenze): auf Freiflächen etwa 1 Jahr (vb-dw-tanne-hoehenverlust-einmalschnitt), kleine Tannen im Schatten deutlich mehr (vb-dw-tanne-zuwachs-nach-einmal-verbiss-rel). Eiche, Kiefer, Lärche, Edellaub und sonstiges Laubholz bleiben bei 1 Jahr; für Esche passt das, für Ahorn ist es eher zu hoch (vb-dw-kupferschmid-zuwachsminderung-esche-2x). Ein zweiter Vorschlag (verbiss-baumarten-toleranz: Buche und Fichte 1, Edellaub 0,5) widerspricht für Buche und Fichte den Versuchszahlen und ist nicht übernommen.",
       "ersetzen_durch": "Einzelereignis-Versuche für Eiche, Ahorn, Kiefer, Lärche"
     },
     {
@@ -509,7 +505,7 @@
       "wert": "Leittriebverbiss BWI 2022 (Schlüssel 1 oder 4), ungezäunt ohne Einzelschutz, 20–130 cm; Buche, Fichte, Kiefer, Eiche, ALH, ALN aus Thüringen, Lärche, Tanne, Douglasie aus Thüringen und Nachbarländern",
       "einheit": "–",
       "status": "spielannahme",
-      "begruendung": "Die BWI-Verjüngungsaufnahme misst den Verbiss der Terminalknospe in den letzten zwölf Monaten, also die Jahresrate, die das Modul braucht, und das im Zeitraum der Referenzdichten. Ungezäunte Pflanzen ohne Einzelschutz entsprechen dem Zustand ‚ohne Schutz‘ des Moduls. In Thüringen stehen nur 25 Lärchen, 14 Tannen und 18 Douglasien in der Stichprobe; für sie gilt der Wert der sechs Länder (Pflanzen gleich gewichtet). Die Gruppen der BWI (ALH, ALN) entsprechen den Kerngruppen direkt. Die Thüringer Verbissinventur 2013 liegt deutlich höher (Edellaub 56,6 gegen 25,7 %); sie misst auf Verjüngungsflächen bis zur Äserhöhe und ist ein anderer Zeitpunkt, deshalb nur Vergleichswert.",
+      "begruendung": "Die BWI-Verjüngungsaufnahme misst den Verbiss der Terminalknospe in den letzten zwölf Monaten, also die Jahresrate, die das Modul braucht, und das im Zeitraum der Referenzdichten. Ungezäunte Pflanzen ohne Einzelschutz entsprechen dem Zustand ‚ohne Schutz‘ des Moduls. In Thüringen stehen nur 25 Lärchen, 14 Tannen und 18 Douglasien in der Stichprobe; für sie gilt der Wert der sechs Länder. Die Gruppen der BWI (ALH, ALN) entsprechen den Kerngruppen direkt. Die Thüringer Verbissinventur 2013 liegt deutlich höher (Edellaub 56,6 gegen 23,4 %); sie misst auf Verjüngungsflächen bis zur Äserhöhe und ist ein anderer Zeitpunkt, deshalb nur Vergleichswert. Jede Pflanze zählt mit der Fläche ihres Probekreises (20–50 cm: 1 oder 2 m Radius); erst so treffen die Rohdaten die amtliche Tabelle (Eiche 23,0, Buche 11,1 %, vb-th-bwi2022-terminal-ungeschuetzt-*). Ungewichtet, wie bis 23.12.2026, ergab die Eiche 30,5 %, weil dicht stehende kleine Pflanzen zu wenig zählten. Offen: Über 50 cm Höhe ist die Eiche in allen sechs Ländern stärker verbissen als darunter (Thüringen 55,5 gegen 17,9 %); das Modell rechnet mit einem Wert für beide Klassen.",
       "ersetzen_durch": "Thüringer Verbissinventur nach 2013 mit Jahreswerten je Baumart und gemessenen Dichten aus demselben Jahr"
     },
     {
@@ -527,7 +523,7 @@
       "wert": "Angebot = (S + max(0, N_BWI − S_ref)) / N_BWI",
       "einheit": "–",
       "status": "spielannahme",
-      "begruendung": "Die kalibrierte Ansamung des Kerns enthält nur Pflanzen, die später einwachsen (Kern-Prüfbericht 13.1); im Gleichgewicht stehen deshalb rund 140–480 Pflanzen/ha in Äserhöhe, gemessen sind im Thüringer Mittel 5 043 (wi-bwi2022-aesungspflanzen-th). Die Differenz zählt als Äsung, die der Kern nicht abbildet. Pflanzungen und Naturverjüngung über dem Gleichgewicht kommen hinzu. Die gemessene Pflanzenzahl hängt in Thüringen kaum von der Grundfläche ab (3 842–6 116/ha), deshalb ein fester Wert.",
+      "begruendung": "Die kalibrierte Ansamung des Kerns enthält nur Pflanzen, die später einwachsen (Kern-Prüfbericht 13.1); im Gleichgewicht stehen deshalb rund 140–480 Pflanzen/ha in Äserhöhe, gemessen sind im Thüringer Mittel 8 106 (wi-bwi2022-aesungspflanzen-th). Die Differenz zählt als Äsung, die der Kern nicht abbildet. Pflanzungen und Naturverjüngung über dem Gleichgewicht kommen hinzu. Die gemessene Pflanzenzahl liegt in Thüringen je nach Grundfläche zwischen 5 458 (offen) und 9 697/ha; der Verbiss reagiert darauf kaum (δ rund 0,1), deshalb ein fester Wert.",
       "ersetzen_durch": "Kernschicht mit gemessenen Keimlings- und Jungpflanzenzahlen (Ansamung und frühes Sterben getrennt kalibriert)"
     },
     {
@@ -1562,6 +1558,15 @@
       "einheit": "ha; Stück/100 ha und Jahr; Stück/100 ha und Jahr; % des Frühjahrsbestands",
       "status": "spielannahme",
       "begruendung": "Wie sa-altstand-2013, für Spielstände mit dem neuen Schwarzwildstand und der noch falschen Jagdfläche. Ergibt Reh 6,28 und Schwarzwild 2,09 Stück/100 ha.",
+      "ersetzen_durch": "Entfällt, sobald keine so alten Spielstände mehr geladen werden"
+    },
+    {
+      "id": "sa-altstand-verbiss",
+      "groesse": "Eingefrorene Verbisszahlen des Wildmoduls vor der Berichtigung der BWI-Hochrechnung, nur für die älteren Stände '2013' und '2024-alt'",
+      "wert": { "referenz": {"buche": 0.11900000000000001, "fichte": 0.011000000000000001, "kiefer": 0.059000000000000004, "eiche": 0.305, "alh": 0.257, "aln": 0.335, "laerche": 0.061, "tanne": 0.141, "douglasie": 0.075}, "hoehenverlustArt": {"buche": 0.5, "fichte": 0.3, "douglasie": 0.3}, "oeffnungFaktor": {"buche": 1.67, "alh": 1.57, "aln": 1.7, "tanne": 1.38, "eiche": 1.58, "kiefer": 1.58, "laerche": 1.58, "fichte": 1, "douglasie": 1}, "verduennungExponent": 0.119, "aesungspflanzenBwi": 5043 },
+      "einheit": "Anteil (referenz); Jahre (hoehenverlustArt); Faktor (oeffnungFaktor); – (verduennungExponent); Pflanzen/ha (aesungspflanzenBwi)",
+      "status": "spielannahme",
+      "begruendung": "Kein Wissensstand, sondern Bestandsschutz wie sa-altstand-2013. Die Zahlen sind überholt: Pflanzen von 20–50 cm waren immer mit 2 m Kreisradius hochgerechnet, der Aufschlag in Öffnungen folgte einer einzelnen Untersuchung. Sie dürfen nicht nachgeführt werden (Prüfsumme in zusatz.test.js).",
       "ersetzen_durch": "Entfällt, sobald keine so alten Spielstände mehr geladen werden"
     }
   ]

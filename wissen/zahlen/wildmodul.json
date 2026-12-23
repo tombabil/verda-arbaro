@@ -1221,86 +1221,86 @@
   {
     "id": "wi-bwi2022-leittriebverbiss-th-buche",
     "groesse": "Leittriebverbiss (Terminalknospe in den letzten 12 Monaten) junger Bäume 20–130 cm, Buche, ungezäunt ohne Einzelschutz",
-    "wert": 11.9,
+    "wert": 11.1,
     "einheit": "%",
     "bezugsjahr": 2022,
     "geltung": "Thüringen (BWI 2022, begehbarer Holzboden)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "5176 gezählte Pflanzen; Schlüssel 1 oder 4. Größenklassen 20–50 / 50–130 cm: 10.9 / 12.4 %. Verbiss nur an Seitentrieben (Schlüssel 3): 3.7 %. BWI 2012: einfacher Leittriebverbiss 3.5 %, mehrfacher Verbiss 8.8 % (6300 Pflanzen)."
+    "anmerkung": "5176 gezählte Pflanzen; Schlüssel 1 oder 4. Jede Pflanze mit der Fläche ihres Probekreises gewichtet (20–50 cm: 1 oder 2 m Radius); ungewichtet 11.9 %. Größenklassen 20–50 / 50–130 cm: 10.0 / 12.4 %. Verbiss nur an Seitentrieben (Schlüssel 3, ungewichtet): 3.7 %. BWI 2012, ungewichtet: einfacher Leittriebverbiss 3.5 %, mehrfacher Verbiss 8.8 % (6300 Pflanzen). 2012 einfach, gewichtet: 3.1 %."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-th-fichte",
     "groesse": "Leittriebverbiss (Terminalknospe in den letzten 12 Monaten) junger Bäume 20–130 cm, Fichte, ungezäunt ohne Einzelschutz",
-    "wert": 1.1,
+    "wert": 0.8,
     "einheit": "%",
     "bezugsjahr": 2022,
     "geltung": "Thüringen (BWI 2022, begehbarer Holzboden)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "4667 gezählte Pflanzen; Schlüssel 1 oder 4. Größenklassen 20–50 / 50–130 cm: 1.3 / 1.0 %. Verbiss nur an Seitentrieben (Schlüssel 3): 1.3 %. BWI 2012: einfacher Leittriebverbiss 1.6 %, mehrfacher Verbiss 2.1 % (4707 Pflanzen)."
+    "anmerkung": "4667 gezählte Pflanzen; Schlüssel 1 oder 4. Jede Pflanze mit der Fläche ihres Probekreises gewichtet (20–50 cm: 1 oder 2 m Radius); ungewichtet 1.1 %. Größenklassen 20–50 / 50–130 cm: 0.6 / 1.0 %. Verbiss nur an Seitentrieben (Schlüssel 3, ungewichtet): 1.3 %. BWI 2012, ungewichtet: einfacher Leittriebverbiss 1.6 %, mehrfacher Verbiss 2.1 % (4707 Pflanzen). 2012 einfach, gewichtet: 1.4 %."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-th-kiefer",
     "groesse": "Leittriebverbiss (Terminalknospe in den letzten 12 Monaten) junger Bäume 20–130 cm, Kiefer, ungezäunt ohne Einzelschutz",
-    "wert": 5.9,
+    "wert": 5.1,
     "einheit": "%",
     "bezugsjahr": 2022,
     "geltung": "Thüringen (BWI 2022, begehbarer Holzboden)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "253 gezählte Pflanzen; Schlüssel 1 oder 4. Größenklassen 20–50 / 50–130 cm: 9.7 / 2.3 %. Verbiss nur an Seitentrieben (Schlüssel 3): 5.1 %. BWI 2012: einfacher Leittriebverbiss 2.1 %, mehrfacher Verbiss 1.2 % (241 Pflanzen)."
+    "anmerkung": "253 gezählte Pflanzen; Schlüssel 1 oder 4. Jede Pflanze mit der Fläche ihres Probekreises gewichtet (20–50 cm: 1 oder 2 m Radius); ungewichtet 5.9 %. Größenklassen 20–50 / 50–130 cm: 6.7 / 2.3 %. Verbiss nur an Seitentrieben (Schlüssel 3, ungewichtet): 5.1 %. BWI 2012, ungewichtet: einfacher Leittriebverbiss 2.1 %, mehrfacher Verbiss 1.2 % (241 Pflanzen). 2012 einfach, gewichtet: 1.4 %."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-th-eiche",
     "groesse": "Leittriebverbiss (Terminalknospe in den letzten 12 Monaten) junger Bäume 20–130 cm, Eiche, ungezäunt ohne Einzelschutz",
-    "wert": 30.5,
+    "wert": 23.0,
     "einheit": "%",
     "bezugsjahr": 2022,
     "geltung": "Thüringen (BWI 2022, begehbarer Holzboden)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "456 gezählte Pflanzen; Schlüssel 1 oder 4. Größenklassen 20–50 / 50–130 cm: 18.7 / 55.5 %. Verbiss nur an Seitentrieben (Schlüssel 3): 5.3 %. BWI 2012: einfacher Leittriebverbiss 11.7 %, mehrfacher Verbiss 38.7 % (375 Pflanzen)."
+    "anmerkung": "456 gezählte Pflanzen; Schlüssel 1 oder 4. Jede Pflanze mit der Fläche ihres Probekreises gewichtet (20–50 cm: 1 oder 2 m Radius); ungewichtet 30.5 %. Größenklassen 20–50 / 50–130 cm: 17.9 / 55.5 %. Verbiss nur an Seitentrieben (Schlüssel 3, ungewichtet): 5.3 %. BWI 2012, ungewichtet: einfacher Leittriebverbiss 11.7 %, mehrfacher Verbiss 38.7 % (375 Pflanzen). 2012 einfach, gewichtet: 9.8 %."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-th-alh",
     "groesse": "Leittriebverbiss (Terminalknospe in den letzten 12 Monaten) junger Bäume 20–130 cm, andere Laubbäume hoher Lebensdauer (Edellaubholz), ungezäunt ohne Einzelschutz",
-    "wert": 25.7,
+    "wert": 23.4,
     "einheit": "%",
     "bezugsjahr": 2022,
     "geltung": "Thüringen (BWI 2022, begehbarer Holzboden)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "4376 gezählte Pflanzen; Schlüssel 1 oder 4. Größenklassen 20–50 / 50–130 cm: 24.5 / 27.2 %. Verbiss nur an Seitentrieben (Schlüssel 3): 7.8 %. BWI 2012: einfacher Leittriebverbiss 9.9 %, mehrfacher Verbiss 42.5 % (5158 Pflanzen)."
+    "anmerkung": "4376 gezählte Pflanzen; Schlüssel 1 oder 4. Jede Pflanze mit der Fläche ihres Probekreises gewichtet (20–50 cm: 1 oder 2 m Radius); ungewichtet 25.7 %. Größenklassen 20–50 / 50–130 cm: 22.4 / 27.2 %. Verbiss nur an Seitentrieben (Schlüssel 3, ungewichtet): 7.8 %. BWI 2012, ungewichtet: einfacher Leittriebverbiss 9.9 %, mehrfacher Verbiss 42.5 % (5158 Pflanzen). 2012 einfach, gewichtet: 8.9 %."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-th-aln",
     "groesse": "Leittriebverbiss (Terminalknospe in den letzten 12 Monaten) junger Bäume 20–130 cm, andere Laubbäume niedriger Lebensdauer, ungezäunt ohne Einzelschutz",
-    "wert": 33.5,
+    "wert": 36.3,
     "einheit": "%",
     "bezugsjahr": 2022,
     "geltung": "Thüringen (BWI 2022, begehbarer Holzboden)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "1389 gezählte Pflanzen; Schlüssel 1 oder 4. Größenklassen 20–50 / 50–130 cm: 34.7 / 32.5 %. Verbiss nur an Seitentrieben (Schlüssel 3): 4.6 %. BWI 2012: einfacher Leittriebverbiss 15.9 %, mehrfacher Verbiss 24.7 % (1590 Pflanzen)."
+    "anmerkung": "1389 gezählte Pflanzen; Schlüssel 1 oder 4. Jede Pflanze mit der Fläche ihres Probekreises gewichtet (20–50 cm: 1 oder 2 m Radius); ungewichtet 33.5 %. Größenklassen 20–50 / 50–130 cm: 39.3 / 32.5 %. Verbiss nur an Seitentrieben (Schlüssel 3, ungewichtet): 4.6 %. BWI 2012, ungewichtet: einfacher Leittriebverbiss 15.9 %, mehrfacher Verbiss 24.7 % (1590 Pflanzen). 2012 einfach, gewichtet: 15.5 %."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-th-laerche",
     "groesse": "Leittriebverbiss (Terminalknospe in den letzten 12 Monaten) junger Bäume 20–130 cm, Lärche, ungezäunt ohne Einzelschutz",
-    "wert": 16.0,
+    "wert": 20.6,
     "einheit": "%",
     "bezugsjahr": 2022,
     "geltung": "Thüringen (BWI 2022, begehbarer Holzboden)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "schaetzung",
-    "anmerkung": "25 gezählte Pflanzen; Schlüssel 1 oder 4. Größenklassen 20–50 / 50–130 cm: 30.0 / 6.7 %. Verbiss nur an Seitentrieben (Schlüssel 3): 0.0 %. BWI 2012: einfacher Leittriebverbiss 5.9 %, mehrfacher Verbiss 3.9 % (51 Pflanzen)."
+    "anmerkung": "25 gezählte Pflanzen; Schlüssel 1 oder 4. Jede Pflanze mit der Fläche ihres Probekreises gewichtet (20–50 cm: 1 oder 2 m Radius); ungewichtet 16.0 %. Größenklassen 20–50 / 50–130 cm: 31.6 / 6.7 %. Verbiss nur an Seitentrieben (Schlüssel 3, ungewichtet): 0.0 %. BWI 2012, ungewichtet: einfacher Leittriebverbiss 5.9 %, mehrfacher Verbiss 3.9 % (51 Pflanzen). 2012 einfach, gewichtet: 10.0 %."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-th-tanne",
@@ -1310,9 +1310,9 @@
     "bezugsjahr": 2022,
     "geltung": "Thüringen (BWI 2022, begehbarer Holzboden)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "schaetzung",
-    "anmerkung": "14 gezählte Pflanzen; Schlüssel 1 oder 4. Größenklassen 20–50 / 50–130 cm: 0.0 / 0.0 %. Verbiss nur an Seitentrieben (Schlüssel 3): 0.0 %. BWI 2012: einfacher Leittriebverbiss 0.0 %, mehrfacher Verbiss 66.7 % (6 Pflanzen)."
+    "anmerkung": "14 gezählte Pflanzen; Schlüssel 1 oder 4. Jede Pflanze mit der Fläche ihres Probekreises gewichtet (20–50 cm: 1 oder 2 m Radius); ungewichtet 0.0 %. Größenklassen 20–50 / 50–130 cm: 0.0 / 0.0 %. Verbiss nur an Seitentrieben (Schlüssel 3, ungewichtet): 0.0 %. BWI 2012, ungewichtet: einfacher Leittriebverbiss 0.0 %, mehrfacher Verbiss 66.7 % (6 Pflanzen). 2012 einfach, gewichtet: 0.0 %."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-th-douglasie",
@@ -1322,225 +1322,225 @@
     "bezugsjahr": 2022,
     "geltung": "Thüringen (BWI 2022, begehbarer Holzboden)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "schaetzung",
-    "anmerkung": "18 gezählte Pflanzen; Schlüssel 1 oder 4. Größenklassen 20–50 / 50–130 cm: 0.0 / 0.0 %. Verbiss nur an Seitentrieben (Schlüssel 3): 11.1 %. BWI 2012: einfacher Leittriebverbiss 0.0 %, mehrfacher Verbiss 16.7 % (12 Pflanzen)."
+    "anmerkung": "18 gezählte Pflanzen; Schlüssel 1 oder 4. Jede Pflanze mit der Fläche ihres Probekreises gewichtet (20–50 cm: 1 oder 2 m Radius); ungewichtet 0.0 %. Größenklassen 20–50 / 50–130 cm: 0.0 / 0.0 %. Verbiss nur an Seitentrieben (Schlüssel 3, ungewichtet): 11.1 %. BWI 2012, ungewichtet: einfacher Leittriebverbiss 0.0 %, mehrfacher Verbiss 16.7 % (12 Pflanzen). 2012 einfach, gewichtet: 0.0 %."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-6l-laerche",
     "groesse": "Leittriebverbiss junger Bäume 20–130 cm, Lärche, ungezäunt ohne Einzelschutz, Thüringen und Nachbarländer zusammen",
-    "wert": 6.1,
+    "wert": 5.8,
     "einheit": "%",
     "bezugsjahr": 2022,
     "geltung": "Länder 16, 6, 9, 14, 15, 3 (BWI 2022)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "329 gezählte Pflanzen; Pflanzen gleich gewichtet, Länder nicht nach Waldfläche gewichtet."
+    "anmerkung": "329 gezählte Pflanzen; jede Pflanze mit der Fläche ihres Probekreises gewichtet (ungewichtet 6.1 %), Länder nicht nach Waldfläche gewichtet."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-6l-tanne",
     "groesse": "Leittriebverbiss junger Bäume 20–130 cm, Tanne, ungezäunt ohne Einzelschutz, Thüringen und Nachbarländer zusammen",
-    "wert": 14.1,
+    "wert": 14.5,
     "einheit": "%",
     "bezugsjahr": 2022,
     "geltung": "Länder 16, 6, 9, 14, 15, 3 (BWI 2022)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "1502 gezählte Pflanzen; Pflanzen gleich gewichtet, Länder nicht nach Waldfläche gewichtet."
+    "anmerkung": "1502 gezählte Pflanzen; jede Pflanze mit der Fläche ihres Probekreises gewichtet (ungewichtet 14.1 %), Länder nicht nach Waldfläche gewichtet."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-6l-douglasie",
     "groesse": "Leittriebverbiss junger Bäume 20–130 cm, Douglasie, ungezäunt ohne Einzelschutz, Thüringen und Nachbarländer zusammen",
-    "wert": 7.5,
+    "wert": 7.2,
     "einheit": "%",
     "bezugsjahr": 2022,
     "geltung": "Länder 16, 6, 9, 14, 15, 3 (BWI 2022)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "386 gezählte Pflanzen; Pflanzen gleich gewichtet, Länder nicht nach Waldfläche gewichtet."
+    "anmerkung": "386 gezählte Pflanzen; jede Pflanze mit der Fläche ihres Probekreises gewichtet (ungewichtet 7.5 %), Länder nicht nach Waldfläche gewichtet."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-6l-buche",
     "groesse": "Leittriebverbiss junger Bäume 20–130 cm, Buche, ungezäunt ohne Einzelschutz, Thüringen und Nachbarländer zusammen",
-    "wert": 13.9,
+    "wert": 14.3,
     "einheit": "%",
     "bezugsjahr": 2022,
     "geltung": "Länder 16, 6, 9, 14, 15, 3 (BWI 2022)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "26492 gezählte Pflanzen; Pflanzen gleich gewichtet, Länder nicht nach Waldfläche gewichtet."
+    "anmerkung": "26492 gezählte Pflanzen; jede Pflanze mit der Fläche ihres Probekreises gewichtet (ungewichtet 13.9 %), Länder nicht nach Waldfläche gewichtet."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-6l-eiche",
     "groesse": "Leittriebverbiss junger Bäume 20–130 cm, Eiche, ungezäunt ohne Einzelschutz, Thüringen und Nachbarländer zusammen",
-    "wert": 29.2,
+    "wert": 23.3,
     "einheit": "%",
     "bezugsjahr": 2022,
     "geltung": "Länder 16, 6, 9, 14, 15, 3 (BWI 2022)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "9968 gezählte Pflanzen; Pflanzen gleich gewichtet, Länder nicht nach Waldfläche gewichtet."
+    "anmerkung": "9968 gezählte Pflanzen; jede Pflanze mit der Fläche ihres Probekreises gewichtet (ungewichtet 29.2 %), Länder nicht nach Waldfläche gewichtet."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-6l-alh",
     "groesse": "Leittriebverbiss junger Bäume 20–130 cm, andere Laubbäume hoher Lebensdauer (Edellaubholz), ungezäunt ohne Einzelschutz, Thüringen und Nachbarländer zusammen",
-    "wert": 30.0,
+    "wert": 28.6,
     "einheit": "%",
     "bezugsjahr": 2022,
     "geltung": "Länder 16, 6, 9, 14, 15, 3 (BWI 2022)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "34830 gezählte Pflanzen; Pflanzen gleich gewichtet, Länder nicht nach Waldfläche gewichtet."
+    "anmerkung": "34830 gezählte Pflanzen; jede Pflanze mit der Fläche ihres Probekreises gewichtet (ungewichtet 30.0 %), Länder nicht nach Waldfläche gewichtet."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-6l-aln",
     "groesse": "Leittriebverbiss junger Bäume 20–130 cm, andere Laubbäume niedriger Lebensdauer, ungezäunt ohne Einzelschutz, Thüringen und Nachbarländer zusammen",
-    "wert": 28.4,
+    "wert": 27.9,
     "einheit": "%",
     "bezugsjahr": 2022,
     "geltung": "Länder 16, 6, 9, 14, 15, 3 (BWI 2022)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "26277 gezählte Pflanzen; Pflanzen gleich gewichtet, Länder nicht nach Waldfläche gewichtet."
+    "anmerkung": "26277 gezählte Pflanzen; jede Pflanze mit der Fläche ihres Probekreises gewichtet (ungewichtet 28.4 %), Länder nicht nach Waldfläche gewichtet."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-6l-fichte",
     "groesse": "Leittriebverbiss junger Bäume 20–130 cm, Fichte, ungezäunt ohne Einzelschutz, Thüringen und Nachbarländer zusammen",
-    "wert": 1.9,
+    "wert": 1.8,
     "einheit": "%",
     "bezugsjahr": 2022,
     "geltung": "Länder 16, 6, 9, 14, 15, 3 (BWI 2022)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "32595 gezählte Pflanzen; Pflanzen gleich gewichtet, Länder nicht nach Waldfläche gewichtet."
+    "anmerkung": "32595 gezählte Pflanzen; jede Pflanze mit der Fläche ihres Probekreises gewichtet (ungewichtet 1.9 %), Länder nicht nach Waldfläche gewichtet."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-6l-kiefer",
     "groesse": "Leittriebverbiss junger Bäume 20–130 cm, Kiefer, ungezäunt ohne Einzelschutz, Thüringen und Nachbarländer zusammen",
-    "wert": 3.7,
+    "wert": 3.8,
     "einheit": "%",
     "bezugsjahr": 2022,
     "geltung": "Länder 16, 6, 9, 14, 15, 3 (BWI 2022)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "5947 gezählte Pflanzen; Pflanzen gleich gewichtet, Länder nicht nach Waldfläche gewichtet."
+    "anmerkung": "5947 gezählte Pflanzen; jede Pflanze mit der Fläche ihres Probekreises gewichtet (ungewichtet 3.7 %), Länder nicht nach Waldfläche gewichtet."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-zaun-6l-buche",
     "groesse": "Leittriebverbiss junger Bäume 20–130 cm im Zaun (Zaun um die Verjüngung am Trakteck), Buche",
-    "wert": 11.0,
+    "wert": 10.5,
     "einheit": "%",
     "bezugsjahr": 2022,
     "geltung": "Länder 16, 6, 9, 14, 15, 3 (BWI 2022)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "820 Pflanzen auf 855 gezäunten Traktecken; ungezäunt ohne Einzelschutz 13.9 %. Alter und Dichtheit der Zäune unbekannt."
+    "anmerkung": "820 Pflanzen auf 855 gezäunten Traktecken; ungezäunt ohne Einzelschutz 14.3 %. Mit der Fläche des Probekreises gewichtet; ungewichtet 11.0 gegen 13.9 %. Alter und Dichtheit der Zäune unbekannt."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-zaun-6l-eiche",
     "groesse": "Leittriebverbiss junger Bäume 20–130 cm im Zaun (Zaun um die Verjüngung am Trakteck), Eiche",
-    "wert": 14.0,
+    "wert": 10.6,
     "einheit": "%",
     "bezugsjahr": 2022,
     "geltung": "Länder 16, 6, 9, 14, 15, 3 (BWI 2022)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "666 Pflanzen auf 855 gezäunten Traktecken; ungezäunt ohne Einzelschutz 29.2 %. Alter und Dichtheit der Zäune unbekannt."
+    "anmerkung": "666 Pflanzen auf 855 gezäunten Traktecken; ungezäunt ohne Einzelschutz 23.3 %. Mit der Fläche des Probekreises gewichtet; ungewichtet 14.0 gegen 29.2 %. Alter und Dichtheit der Zäune unbekannt."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-zaun-6l-alh",
     "groesse": "Leittriebverbiss junger Bäume 20–130 cm im Zaun (Zaun um die Verjüngung am Trakteck), andere Laubbäume hoher Lebensdauer (Edellaubholz)",
-    "wert": 28.8,
+    "wert": 27.1,
     "einheit": "%",
     "bezugsjahr": 2022,
     "geltung": "Länder 16, 6, 9, 14, 15, 3 (BWI 2022)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "1084 Pflanzen auf 855 gezäunten Traktecken; ungezäunt ohne Einzelschutz 30.0 %. Alter und Dichtheit der Zäune unbekannt."
+    "anmerkung": "1084 Pflanzen auf 855 gezäunten Traktecken; ungezäunt ohne Einzelschutz 28.6 %. Mit der Fläche des Probekreises gewichtet; ungewichtet 28.8 gegen 30.0 %. Alter und Dichtheit der Zäune unbekannt."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-zaun-6l-aln",
     "groesse": "Leittriebverbiss junger Bäume 20–130 cm im Zaun (Zaun um die Verjüngung am Trakteck), andere Laubbäume niedriger Lebensdauer",
-    "wert": 19.7,
+    "wert": 21.3,
     "einheit": "%",
     "bezugsjahr": 2022,
     "geltung": "Länder 16, 6, 9, 14, 15, 3 (BWI 2022)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "989 Pflanzen auf 855 gezäunten Traktecken; ungezäunt ohne Einzelschutz 28.4 %. Alter und Dichtheit der Zäune unbekannt."
+    "anmerkung": "989 Pflanzen auf 855 gezäunten Traktecken; ungezäunt ohne Einzelschutz 27.9 %. Mit der Fläche des Probekreises gewichtet; ungewichtet 19.7 gegen 28.4 %. Alter und Dichtheit der Zäune unbekannt."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-zaun-6l-fichte",
     "groesse": "Leittriebverbiss junger Bäume 20–130 cm im Zaun (Zaun um die Verjüngung am Trakteck), Fichte",
-    "wert": 0.9,
+    "wert": 0.8,
     "einheit": "%",
     "bezugsjahr": 2022,
     "geltung": "Länder 16, 6, 9, 14, 15, 3 (BWI 2022)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "1412 Pflanzen auf 855 gezäunten Traktecken; ungezäunt ohne Einzelschutz 1.9 %. Alter und Dichtheit der Zäune unbekannt."
+    "anmerkung": "1412 Pflanzen auf 855 gezäunten Traktecken; ungezäunt ohne Einzelschutz 1.8 %. Mit der Fläche des Probekreises gewichtet; ungewichtet 0.9 gegen 1.9 %. Alter und Dichtheit der Zäune unbekannt."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-zaun-6l-kiefer",
     "groesse": "Leittriebverbiss junger Bäume 20–130 cm im Zaun (Zaun um die Verjüngung am Trakteck), Kiefer",
-    "wert": 2.2,
+    "wert": 1.5,
     "einheit": "%",
     "bezugsjahr": 2022,
     "geltung": "Länder 16, 6, 9, 14, 15, 3 (BWI 2022)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "535 Pflanzen auf 855 gezäunten Traktecken; ungezäunt ohne Einzelschutz 3.7 %. Alter und Dichtheit der Zäune unbekannt."
+    "anmerkung": "535 Pflanzen auf 855 gezäunten Traktecken; ungezäunt ohne Einzelschutz 3.8 %. Mit der Fläche des Probekreises gewichtet; ungewichtet 2.2 gegen 3.7 %. Alter und Dichtheit der Zäune unbekannt."
   },
   {
     "id": "wi-bwi2022-leittriebverbiss-zaun-6l-tanne",
     "groesse": "Leittriebverbiss junger Bäume 20–130 cm im Zaun (Zaun um die Verjüngung am Trakteck), Tanne",
-    "wert": 9.0,
+    "wert": 7.6,
     "einheit": "%",
     "bezugsjahr": 2022,
     "geltung": "Länder 16, 6, 9, 14, 15, 3 (BWI 2022)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "111 Pflanzen auf 855 gezäunten Traktecken; ungezäunt ohne Einzelschutz 14.1 %. Alter und Dichtheit der Zäune unbekannt."
+    "anmerkung": "111 Pflanzen auf 855 gezäunten Traktecken; ungezäunt ohne Einzelschutz 14.5 %. Mit der Fläche des Probekreises gewichtet; ungewichtet 9.0 gegen 14.1 %. Alter und Dichtheit der Zäune unbekannt."
   },
   {
     "id": "wi-bwi2022-aesungspflanzen-th",
     "groesse": "Junge Bäume 20–130 cm Höhe je ha (alle Baumarten), Mittel über den begehbaren Holzboden",
-    "wert": 5043.0,
+    "wert": 8106.0,
     "einheit": "Pflanzen/ha",
     "bezugsjahr": 2022,
     "geltung": "Thüringen",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py; 2621 Traktecken",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py; 2621 Traktecken",
     "status": "belegt",
-    "anmerkung": "Anteil der Traktecken mit mindestens einer Pflanze 20–130 cm: 0.576. Je Art 20–50 / 50–130 cm: Buche 543 / 1043; Fichte 580 / 862; andere Laubbäume hoher Lebensdauer 734 / 601; andere Laubbäume niedriger Lebensdauer 188 / 242; Eiche 99 / 51; Kiefer 40 / 41. Über 130 cm bis 4,9 cm BHD: 2132/ha. Probekreis r = 2 m, je Pflanze 795,8/ha."
+    "anmerkung": "Anteil der Traktecken mit mindestens einer Pflanze 20–130 cm: 0.576. Je Art 20–50 / 50–130 cm: Buche 1188 / 1043; Fichte 1289 / 862; andere Laubbäume hoher Lebensdauer 2114 / 601; andere Laubbäume niedriger Lebensdauer 294 / 242; Eiche 289 / 51; Kiefer 71 / 41. Über 130 cm bis 4,9 cm BHD: 2132/ha. Probekreis ab 50 cm Höhe r = 2 m, 20–50 cm mit dem aufgenommenen Radius (1 oder 2 m). Bis 23.12.2026 stand hier 5043, weil alle Pflanzen auf 2 m hochgerechnet waren."
   },
   {
     "id": "wi-bwi2012-aesungspflanzen-th",
     "groesse": "Junge Bäume 20–130 cm Höhe je ha (alle Baumarten), Mittel über den begehbaren Holzboden",
-    "wert": 5767.0,
+    "wert": 10798.0,
     "einheit": "Pflanzen/ha",
     "bezugsjahr": 2012,
     "geltung": "Thüringen",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py; 2589 Traktecken",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py; 2589 Traktecken",
     "status": "belegt",
-    "anmerkung": "Anteil der Traktecken mit mindestens einer Pflanze 20–130 cm: 0.582. Je Art 20–50 / 50–130 cm: Buche 915 / 1044; Fichte 797 / 675; andere Laubbäume hoher Lebensdauer 1033 / 564; andere Laubbäume niedriger Lebensdauer 259 / 253; Eiche 96 / 30; Kiefer 41 / 33. Über 130 cm bis 4,9 cm BHD: 1935/ha. Probekreis r = 2 m, je Pflanze 795,8/ha."
+    "anmerkung": "Anteil der Traktecken mit mindestens einer Pflanze 20–130 cm: 0.582. Je Art 20–50 / 50–130 cm: Buche 2297 / 1044; Fichte 1985 / 675; andere Laubbäume hoher Lebensdauer 3151 / 564; andere Laubbäume niedriger Lebensdauer 429 / 253; Eiche 232 / 30; Kiefer 75 / 33. Über 130 cm bis 4,9 cm BHD: 1935/ha. Probekreis ab 50 cm Höhe r = 2 m, 20–50 cm mit dem aufgenommenen Radius (1 oder 2 m). Bis 23.12.2026 stand hier 5767, weil alle Pflanzen auf 2 m hochgerechnet waren."
   },
   {
     "id": "wi-bwi2022-aesungspflanzen-th-nach-grundflaeche",
@@ -1550,13 +1550,10 @@
     "bezugsjahr": 2022,
     "geltung": "Thüringen",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "G 0-0.01 m²/ha: 4554 (148 Ecken); G 0.01-12 m²/ha: 3842 (226 Ecken); G 12-20 m²/ha: 4677 (341 Ecken); G 20-28 m²/ha: 6116 (452 Ecken); G 28-36 m²/ha: 5794 (530 Ecken); G ab 36 m²/ha: 4654 (876 Ecken). Kein deutlicher Gang mit der Grundfläche.",
-    "spanne": [
-      3842.0,
-      6116.0
-    ]
+    "anmerkung": "G 0-0.01 m²/ha: 5458 (148 Ecken); G 0.01-12 m²/ha: 5680 (226 Ecken); G 12-20 m²/ha: 7967 (341 Ecken); G 20-28 m²/ha: 9697 (452 Ecken); G 28-36 m²/ha: 9114 (530 Ecken); G ab 36 m²/ha: 8017 (876 Ecken). Offene und lichte Flächen (unter 12 m²/ha) haben rund ein Drittel weniger als geschlossene.",
+    "spanne": [5458.0, 9697.0]
   },
   {
     "id": "wi-bwi2022-aesungspflanzen-th-nach-bestandestyp",
@@ -1566,37 +1563,34 @@
     "bezugsjahr": 2022,
     "geltung": "Thüringen",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py",
     "status": "belegt",
-    "anmerkung": "alh: 7962 (204); aln: 3692 (125); buche: 7777 (554); eiche: 4994 (163); fichte: 3761 (855); kiefer: 3545 (345); laerche: 3242 (67); misch: 4934 (100); ohne_oberstand: 4554 (148)",
-    "spanne": [
-      3242.0,
-      7962.0
-    ]
+    "anmerkung": "alh: 15639 (204); aln: 7092 (125); buche: 12284 (554); eiche: 9417 (163); fichte: 5878 (855); kiefer: 4825 (345); laerche: 3634 (67); misch: 8539 (100); ohne_oberstand: 5458 (148)",
+    "spanne": [3634.0, 15639.0]
   },
   {
     "id": "wi-bwi2022-verbiss-elastizitaet-pflanzenzahl",
     "groesse": "Elastizität des Leittriebverbisses (Logit) nach der Zahl junger Bäume 20–130 cm am Trakteck",
-    "wert": -0.119,
+    "wert": -0.105,
     "einheit": "1",
     "bezugsjahr": 2022,
     "geltung": "Länder 16, 6, 9, 14, 15, 3 (BWI 2022)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py; logistische Regression mit Art als Faktor, Standardfehler nach Traktecken geclustert",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py; logistische Regression mit Art als Faktor, Standardfehler nach Traktecken geclustert",
     "status": "schaetzung",
-    "anmerkung": "Standardfehler 0.024; 23586 Art-Traktecken, 138326 Pflanzen, ungezäunt ohne Einzelschutz. Thüringen allein -0.066 ± 0.073; BWI 2012 (einfacher Leittriebverbiss) -0.079 ± 0.036. Zehnmal mehr Pflanzen senken den Verbiss danach nur um rund 24 %."
+    "anmerkung": "Standardfehler 0.019; 23586 Art-Traktecken, 138326 Pflanzen, ungezäunt ohne Einzelschutz. Thüringen allein -0.088 ± 0.054; BWI 2012 (einfacher Leittriebverbiss) -0.064 ± 0.026. Zehnmal mehr Pflanzen senken den Verbiss danach nur um rund 21 %."
   },
   {
     "id": "wi-bwi2022-verbiss-elastizitaet-anteil-art",
     "groesse": "Elastizität des Leittriebverbisses (Logit) nach dem Anteil der Art an den jungen Bäumen 20–130 cm am Trakteck (bei gegebener Pflanzenzahl)",
-    "wert": -0.123,
+    "wert": -0.112,
     "einheit": "1",
     "bezugsjahr": 2022,
     "geltung": "Länder 16, 6, 9, 14, 15, 3 (BWI 2022)",
     "quelle": "thuenen-2026-bwi-rohdaten-api",
-    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, derived.regeneration, plot), werkzeuge/kalibrierung/bwi_verjuengung.py; wie wi-bwi2022-verbiss-elastizitaet-pflanzenzahl",
+    "fundstelle": "eigene Auswertung der Verjüngungsaufnahme (Tabellen regeneration, subplots_relative_position, plot), werkzeuge/kalibrierung/bwi_verjuengung.py; wie wi-bwi2022-verbiss-elastizitaet-pflanzenzahl",
     "status": "schaetzung",
-    "anmerkung": "Standardfehler 0.022; negativ = seltene Arten werden überproportional verbissen. Thüringen allein 0.035 ± 0.081; BWI 2012 0.007 ± 0.038."
+    "anmerkung": "Standardfehler 0.021; negativ = seltene Arten werden überproportional verbissen. Thüringen allein 0.033 ± 0.08; BWI 2012 0.004 ± 0.035."
   },
   {
     "id": "wi-kontrollzaun-bb-pflanzen-zaun-6j",

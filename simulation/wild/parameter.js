@@ -103,7 +103,8 @@ export const ROTWILDGEBIETE = {
  * Nettozuwachs, aus den laufenden Kennzahlen. Die beiden anderen tragen ältere Spielstände und rechnen bitgleich wie
  * damals: '2013' die Zahlen vor dem 23.12.2026, '2024-alt' die ersten Zahlen vom 23.12.2026, bevor der doppelt gezählte
  * Landeswald berichtigt war. `fest` nennt die Annahme mit den eingefrorenen Zahlen. Sie umfasst alles, was die
- * Berichtigung geändert hat, also auch Rehstrecke und Jagdfläche, und folgt den Kennzahlen nicht mehr.
+ * Berichtigung geändert hat, also auch Rehstrecke und Jagdfläche, und folgt den Kennzahlen nicht mehr. Ihre
+ * Verbisszahlen stehen in sa-altstand-verbiss.
  */
 export const SCHWARZWILDSTAENDE = {
   2024: { strecke: 'wd-schwarz-streckendichte-th-2014-2024', zuwachs: 'wd-schwarz-nettozuwachs-polen' },
@@ -119,7 +120,7 @@ export const SCHWARZWILDSTAENDE = {
 export function erzeugeParameter(ueberschreibungen = {}, optionen = {}) {
   const schwarzStand = SCHWARZWILDSTAENDE[optionen.schwarzwildStand ?? '2024'];
   if (!schwarzStand) throw new Error(`Wildmodul: unbekannter Schwarzwildstand ${optionen.schwarzwildStand}`);
-  vermerke('sa-schwarz-stand', 'sa-altstand-2013', 'sa-altstand-2024-alt');
+  vermerke('sa-schwarz-stand', 'sa-altstand-2013', 'sa-altstand-2024-alt', 'sa-altstand-verbiss');
   const {
     jagdflaeche, rehstrecke, schwarzstrecke, schwarzzuwachs,
   } = schwarzStand.fest ? eintrag(schwarzStand.fest).wert : {
@@ -324,7 +325,8 @@ export function erzeugeParameter(ueberschreibungen = {}, optionen = {}) {
         { buche: z('vb-dw-ueberleben-minus-einmalschnitt-buche') / z('vb-dw-ueberleben-minus-einmalschnitt-ahorn') }),
       gewichtExponent: z('sa-verbissgewicht-exponent'),
       // Verbissrate in einer Öffnung gegen den Bestand ringsum (nur mit ort: 'oeffnung')
-      oeffnungFaktor: oeffnungFaktor(),
+      oeffnungFaktor: (vermerke(...['buche', 'edellaub', 'eiche'].flatMap((a) => [2012, 2022].map((j) => `vb-lf-bwi-offen-dicht-${a}-${j}`))),
+        ez('sa-verbiss-oeffnung').wert),
       // δ = −Elastizität des Leittriebverbisses nach der Pflanzenzahl am Trakteck (BWI 2022, logistisch);
       // Form V = Angebot^(−δ) und Grenzen bleiben Spielannahmen (sa-verduennung-exponent, sa-verduennung-form-bwi)
       verduennungExponent: (BENUTZT.add('sa-verduennung-form-bwi'), -z('wi-bwi2022-verbiss-elastizitaet-pflanzenzahl')),
@@ -393,23 +395,13 @@ export function erzeugeParameter(ueberschreibungen = {}, optionen = {}) {
       hoeheVon: z('sa-gutachten-hoehe-von'),
     },
   };
+  // Ältere Stände behalten auch die Verbisszahlen, mit denen sie angelegt sind (sa-altstand-verbiss)
+  if (schwarzStand.fest) Object.assign(P.verbiss, structuredClone(eintrag('sa-altstand-verbiss').wert));
   for (const [block, werte] of Object.entries(ueberschreibungen)) {
     if (!P[block]) throw new Error(`Wildmodul: unbekannter Parameterblock ${block}`);
     Object.assign(P[block], werte);
   }
   return P;
-
-  function oeffnungFaktor() {
-    BENUTZT.add('sa-verbiss-oeffnung');
-    const f = {
-      buche: z('vb-lf-kaeferflaeche-verbiss-buche'),
-      alh: z('vb-lf-kaeferflaeche-verbiss-bergahorn'),
-      aln: z('vb-lf-kaeferflaeche-verbiss-eberesche'),
-      tanne: z('vb-lf-kaeferflaeche-verbiss-tanne'),
-    };
-    const mittel = (f.buche + f.alh + f.aln + f.tanne) / 4;
-    return { ...f, eiche: mittel, kiefer: mittel, laerche: mittel, fichte: 1, douglasie: 1 };
-  }
 
   function verbissReferenzBwi() {
     // Thüringen, ungezäunt, ohne Einzelschutz; Arten mit zu wenigen Thüringer Pflanzen aus sechs Ländern
