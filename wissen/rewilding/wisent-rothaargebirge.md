@@ -2,7 +2,7 @@
 titel: Wisent-Projekt Rothaargebirge und Rechtsstreit
 thema: rewilding
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Nordrhein-Westfalen (Rothaargebirge, Kreis Siegen-Wittgenstein)
 quellen: [olg-hamm-2021-5-u-153-15, olg-hamm-2021-5-u-156-15, vg-arnsberg-2025-8-k-4192-22, bgh-2019-v-zr-177-17, vg-arnsberg-2025-wisent, bnatschg-2026]
 ---
@@ -74,5 +74,5 @@ Ereigniskette „Auswilderung → Schälschäden beim Nachbarn → Ausgleichsfor
 
 ## Offene Fragen
 
-- Rechtskraft der OLG-Urteile 2021 (Revision zugelassen) und des VG-Urteils 2025.
+- Rechtskraft der OLG-Urteile 2021 (Revision zugelassen) und des VG-Urteils 2025. Bei der Suche am 23.12.2026 wurde keine zweite BGH-Entscheidung und kein Beleg für eine Rücknahme der Revision gefunden.
 - Aktuelle Tierzahl im Gehege und Zukunft des Projekts.

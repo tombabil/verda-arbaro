@@ -2,7 +2,7 @@
 titel: Xylobionte Käfer und Urwaldreliktarten
 thema: oekologie
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Deutschland (Liste 2005), Mitteleuropa (Liste 2018, Schwellenwerte); Rote-Liste-Status Thüringen 2021
 quellen: [tlubn-2021-rote-listen-thueringen, mueller-2005-urwaldreliktarten, eckelt-2018-urwaldreliktkaefer, seibold-2016-mikroklima-totholzkaefer, kraus-krumm-2013-integrative-ansaetze, buetler-2020-taschenfuehrer-baummikrohabitate, schall-2018-bewirtschaftung-biodiversitaet-buche, hmluv-2025-naturschutzleitlinie-staatswald, naturstiftung-david-2024-hohe-schrecke-journal-26]
 ---

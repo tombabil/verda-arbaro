@@ -850,5 +850,53 @@
     "fundstelle": "S. 38, Tab. 7",
     "status": "belegt",
     "anmerkung": "von 57 Paaren"
+  },
+  {
+    "id": "n3-schutzhuette-preis",
+    "groesse": "Schutzhütte mit Aufbau, Mittel eines Sammelauftrags",
+    "wert": 7632,
+    "einheit": "EUR/Stück",
+    "bezugsjahr": 2026,
+    "geltung": "Kreis Lippe, NRW",
+    "quelle": "ted-2026-lippe-wandermobiliar-755197",
+    "fundstelle": "PDF-S. 5, eigene Rechnung",
+    "status": "belegt",
+    "anmerkung": "11 Hütten, 83.954,20 EUR; Größe nicht genannt"
+  },
+  {
+    "id": "n3-bank-preis-recycling",
+    "groesse": "Sitzbank aus Recycling-Kunststoff",
+    "wert": 627,
+    "einheit": "EUR/Stück",
+    "bezugsjahr": 2026,
+    "geltung": "Landkreis Emsland",
+    "quelle": "ted-2026-emsland-radwegausstattung-20000",
+    "fundstelle": "PDF-S. 8, eigene Rechnung",
+    "status": "belegt",
+    "anmerkung": "13 Bänke; Aufbau unklar"
+  },
+  {
+    "id": "n3-bank-preis-metall",
+    "groesse": "Sitzbank aus Metall",
+    "wert": 863,
+    "einheit": "EUR/Stück",
+    "bezugsjahr": 2026,
+    "geltung": "Landkreis Emsland",
+    "quelle": "ted-2026-emsland-radwegausstattung-20000",
+    "fundstelle": "PDF-S. 9, eigene Rechnung",
+    "status": "belegt",
+    "anmerkung": "33 Bänke; Aufbau unklar"
+  },
+  {
+    "id": "n3-wandermobiliar-preis-mittel",
+    "groesse": "Rustikale Bank, Tisch oder Landschaftsliege mit Aufbau, Mittel über alle Stücke",
+    "wert": 813,
+    "einheit": "EUR/Stück",
+    "bezugsjahr": 2026,
+    "geltung": "Kreis Lippe, NRW",
+    "quelle": "ted-2026-lippe-wandermobiliar-755197",
+    "fundstelle": "PDF-S. 4, eigene Rechnung",
+    "status": "belegt",
+    "anmerkung": "200 Bänke, 55 Tische, 18 Liegen, 221.985 EUR; kein reiner Bankpreis"
   }
 ]

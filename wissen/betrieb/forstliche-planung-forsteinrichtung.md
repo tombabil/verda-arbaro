@@ -4,7 +4,7 @@ thema: betrieb
 status: belegt
 stand: 2026-12-23
 geltung: Thüringen (Planungspflicht, Ist-Preise); Bayern (Richtlinien und Förderbeträge als Vergleich); Steuerrecht bundesweit
-quellen: [thuerwaldg-2026-amtlich, ted-2022-thueringenforst-forsteinrichtung-581923, ted-2023-thueringenforst-forsteinrichtung-595543, stmelf-2012-fer-koew, stmelf-2025-waldfoepr, nothdurft-2009-betriebsinventur-zweiphasig, estdv-2026, estg-2026, ao-2026, bmleh-2026-tbn-forst-2024, hastreiter-2025-lwf-testbetriebe-2024, thueringenforst-2025-geschaeftsbericht-2024, thuerwaldg-2023-lexaris, estr-2025-r-34b-6]
+quellen: [thuerwaldg-2026-amtlich, ted-2022-thueringenforst-forsteinrichtung-581923, ted-2023-thueringenforst-forsteinrichtung-595543, stmelf-2012-fer-koew, stmelf-2025-waldfoepr, nothdurft-2009-betriebsinventur-zweiphasig, estdv-2026, estg-2026, ao-2026, bmleh-2026-tbn-forst-2024, hastreiter-2025-lwf-testbetriebe-2024, thueringenforst-2025-geschaeftsbericht-2024, thuerwaldg-2023-lexaris, estr-2025-r-34b-6, finanzamt-th-2026-kalamitaet, ted-2025-kloster-haina-forsteinrichtung-78915, ted-2025-thueringenforst-forsteinrichtung-747698, ted-2026-thueringenforst-forsteinrichtung-797041]
 ---
 
 # Forstliche Planung – Forsteinrichtung, Betriebsplan, Hiebssatz und Inventur
@@ -36,6 +36,8 @@ Forsteinrichtung heißt: den Wald alle zehn (Thüringen) bzw. zwanzig Jahre (bay
 | Größe | Wert | Geltung | Quelle |
 |---|---|---|---|
 | Forsteinrichtung Körperschaftswald, Unternehmerpreis | 32,56 €/ha (20,93–45,00), 8 Lose, 8.226 ha | Thüringen, Zuschlag 2022 | [ted-2022-thueringenforst-forsteinrichtung-581923, eigene Rechnung] |
+| Forsteinrichtung Körperschaftswald, neuere Zuschläge | 33,32 €/ha (27,46–42,00), 6 Lose; danach 37,00 €/ha in allen 5 Losen | Thüringen, Zuschläge 2025 und 2026 | [ted-2025-thueringenforst-forsteinrichtung-747698; ted-2026-thueringenforst-forsteinrichtung-797041; eigene Rechnung] |
+| Forsteinrichtung Stiftungswald, 7.455 ha | 38,00 €/ha | Hessen, Zuschlag 2025 | [ted-2025-kloster-haina-forsteinrichtung-78915, PDF-S. 1, 3; eigene Rechnung] |
 | Kontrollstichprobe je Punkt | 78,88 € (64,62–92,00), 17 Lose, 4.030 Punkte | Thüringen, Zuschlag 2022 | [ted-2022-thueringenforst-forsteinrichtung-581923, eigene Rechnung] |
 | Flächenbegang Staatswald | 15,56 €/ha (8,50–19,84), 19 Lose | Thüringen, Zuschlag 2022 | [ted-2022-thueringenforst-forsteinrichtung-581923, eigene Rechnung] |
 | Waldbiotopkartierung Privatwald | 12,69 €/ha (8,50–18,98), 16 Lose | Thüringen, Zuschlag 2022 | [ted-2022-thueringenforst-forsteinrichtung-581923, eigene Rechnung] |
@@ -69,4 +71,4 @@ Umgerechnet kostet eine Kontrollstichprobe mit 1 Punkt je 2 ha rund 39 €/ha Ho
 - Raster und Wiederholungsturnus der Thüringer Kontrollstichprobe im Staatswald sind nicht frei veröffentlicht.
 - Thüringer Dienstanweisung zur Forsteinrichtung (Hiebssatzherleitung Altersklassen- und Dauerwald) nicht gefunden.
 - Naturalbuchführung (Holzeinschlags- und Kulturbuch) als Pflicht: keine frei zugängliche Thüringer Vorschrift gefunden.
-- Welche Thüringer Stelle Betriebsgutachten nach § 68 Abs. 3 EStDV amtlich anerkennt, ist nicht belegt; die steuerliche Prüfung liegt bei der Finanzbehörde.
+- Welche Thüringer Stelle Betriebsgutachten nach § 68 Abs. 3 EStDV amtlich anerkennt, ist nicht belegt (gesucht 23.12.2026). Das Land bestimmt die Stelle, es kann eine Behörde oder eine Körperschaft des öffentlichen Rechts sein [estdv-2026, § 68 Abs. 3]. Geprüft wird das Gutachten vom Forstsachverständigen der Finanzbehörde [estr-2025-r-34b-6]; in Thüringen sitzt er beim Finanzamt Erfurt [finanzamt-th-2026-kalamitaet].

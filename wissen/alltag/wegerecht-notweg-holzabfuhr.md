@@ -4,7 +4,7 @@ thema: alltag
 status: belegt
 stand: 2026-12-23
 geltung: Deutschland (BGB), Thüringen (ThürWaldG)
-quellen: [bgb-2026, thuerwaldg-2026-amtlich, bgh-2012-vi-zr-311-11, bgh-2010-v-zr-207-09, olg-stuttgart-2022-4-u-229-21, bgh-2013-v-zr-278-12, bgh-2015-v-zr-138-14]
+quellen: [bgb-2026, thuerwaldg-2026-amtlich, bgh-2012-vi-zr-311-11, bgh-2010-v-zr-207-09, olg-stuttgart-2022-4-u-229-21, bgh-2013-v-zr-278-12, bgh-2015-v-zr-138-14, bgh-2009-v-zr-117-08, bgh-2016-v-zr-189-15]
 ---
 
 # Zufahrt, Notweg, Dienstbarkeiten und Holzabfuhr über fremde Grundstücke
@@ -35,7 +35,7 @@ Das Gesetz nennt keine Beträge. Die Höhe der Notwegrente richtet sich nach dem
 
 ## Streitpunkte
 
-Keine inhaltlichen Widersprüche in den gelesenen Quellen. Ob der Notweg nach § 917 BGB auch für reine Waldnutzung (Holzabfuhr wenige Male im Jahrzehnt) einen dauerhaften Fahrweg rechtfertigt, entscheidet die Rechtsprechung im Einzelfall; eine Entscheidung zur Holzabfuhr wurde bei gezielter Suche nicht gefunden. Der allgemeine Maßstab des BGH ist die objektiv angemessene, den wirtschaftlichen Verhältnissen des Grundstücks entsprechende Nutzung; persönliche Wünsche genügen nicht [bgh-2013-v-zr-278-12, Rn. 11]. Warum der Zugang fehlt, ist dafür ohne Belang [bgh-2015-v-zr-138-14, Leitsatz]. Gibt es einen anderen rechtlich gesicherten Zugang, geht er vor, auch wenn er umständlicher oder teurer ist [bgh-2015-v-zr-138-14, Abschnitt II.3 a]. Beide Fälle betrafen Wohngrundstücke.
+Keine inhaltlichen Widersprüche in den gelesenen Quellen. Ob der Notweg nach § 917 BGB auch für reine Waldnutzung (Holzabfuhr wenige Male im Jahrzehnt) einen dauerhaften Fahrweg rechtfertigt, entscheidet die Rechtsprechung im Einzelfall; eine Entscheidung zur Holzabfuhr wurde bei gezielter Suche nicht gefunden. Zwei Urteile zu Waldgrundstücken zeigen die Richtung: Wald lässt sich nach dem BGH grundsätzlich auch ohne Zufahrt für Kraftfahrzeuge ordnungsgemäß nutzen; regelmäßiges Fahren zur Jagdhütte rechtfertigte keinen Notweg, besondere Fälle blieben offen [bgh-2009-v-zr-117-08, Rn. 20–22]. Ein Notweg kann aber auch über Nachbargrund zu einem privaten Waldweg führen; den Weg legt der Berechtigte selbst an, die Unterhaltung wird bei gemeinsamer Nutzung geteilt [bgh-2016-v-zr-189-15, Rn. 23–27, nicht tragend]. Umso wichtiger ist für die Holzabfuhr in Thüringen § 26 Abs. 2 ThürWaldG (siehe oben). Der allgemeine Maßstab des BGH ist die objektiv angemessene, den wirtschaftlichen Verhältnissen des Grundstücks entsprechende Nutzung; persönliche Wünsche genügen nicht [bgh-2013-v-zr-278-12, Rn. 11]. Warum der Zugang fehlt, ist dafür ohne Belang [bgh-2015-v-zr-138-14, Leitsatz]. Gibt es einen anderen rechtlich gesicherten Zugang, geht er vor, auch wenn er umständlicher oder teurer ist [bgh-2015-v-zr-138-14, Abschnitt II.3 a]. Beide Fälle betrafen Wohngrundstücke.
 
 ## Bedeutung für Waldbesitzer
 

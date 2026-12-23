@@ -2,7 +2,7 @@
 titel: Urwaldrelikt-Käfer und Totholzpilze im Nationalpark Hainich
 thema: arten
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Nationalpark Hainich (Käfer Stand 2008, Pilze Stand 31.12.2014); Vergleichszahlen Thüringen und Deutschland; Rote Liste Thüringen 2021
 quellen: [tlubn-2021-rote-listen-thueringen, nlp-hainich-2008-faltblatt-holzkaefer, gminder-2021-pilze-nationalpark-hainich, nlp-hainich-2023-nationalparkplan, mueller-2005-urwaldreliktarten, eckelt-2018-urwaldreliktkaefer, tmuen-2024-lage-der-natur-thueringen, klausnitzer-2012-rezension-hainich-kaefer, naturstiftung-david-2024-hohe-schrecke-journal-26]
 ---
@@ -35,7 +35,7 @@ Das Faltblatt der Nationalparkverwaltung (Stand 2008) nennt vier Urwaldreliktart
 
 In der mitteleuropäischen Liste von 2018 stehen *Anitys rubens*, *Synchita separanda* und *Aesalus scarabaeoides* in Kategorie 2; *Mycetochara flavipes* steht dort nicht, aufgeführt sind nur *M. obscura* und *M. quadrimaculata* [eckelt-2018-urwaldreliktkaefer, Anhang S. 22–27]. Ob das Faltblatt die Art nach der deutschen Liste von 2005 als Relikt führt, wurde nicht geprüft; nach dem Stand 2018 ist sie keine Urwaldreliktart, die Angabe des Faltblatts ist insoweit überholt oder abweichend eingestuft. **Rote Liste Thüringen 2021** [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse]: *Mycetochara flavipes* vom Aussterben bedroht (1; Bestand sehr selten, langfristig starker Rückgang, kurzfristig starke Abnahme); *Anitys rubens* extrem selten (R); *Synchita separanda* Gefährdung unbekannten Ausmaßes (G; Bestand selten); *Aesalus scarabaeoides* steht nicht in der Gesamttabelle, ebenso wenig der Kopfhornschröter (siehe `rote-liste-thueringen-waldarten.md`, Abschnitt „Nicht gefunden“). Weitere Holzkäfer aus dem Faltblatt: Kopfhornschröter (*Sinodendron cylindricum*), Charakterart alter Buchenwälder, im ganzen Hainich verbreitet, Larven in weißfaulem Laubholz, vor allem Buche; Vierbindiger Schmalbock (*Leptura quadrifasciata*), in Thüringen häufiger [nlp-hainich-2008-faltblatt-holzkaefer, Abschnitt „Holzkäfer“]; nach der Roten Liste 2021 ungefährdet, Bestand „häufig“ [tlubn-2021-rote-listen-thueringen, Gesamttabelle der Gefährdungsanalyse].
 
-**Thüringer Vergleich:** Auch die Hohe Schrecke bietet nach dem Bericht zur Lage der Natur zahlreichen Urwaldreliktarten Lebensraum; ein mehrjähriges Monitoring erfasst derzeit die Holzkäferfauna Thüringens [tmuen-2024-lage-der-natur-thueringen, S. 60].
+**Thüringer Vergleich:** Auch die Hohe Schrecke bietet nach dem Bericht zur Lage der Natur zahlreichen Urwaldreliktarten Lebensraum; ein mehrjähriges Monitoring erfasst derzeit die Holzkäferfauna Thüringens [tmuen-2024-lage-der-natur-thueringen, S. 60]. In der Hohen Schrecke wurden über 700 Holzkäferarten nachgewiesen, darunter 21 Urwaldreliktarten [naturstiftung-david-2024-hohe-schrecke-journal-26, PDF-S. 24–25].
 
 ## Totholzpilze im Hainich
 

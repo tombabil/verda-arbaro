@@ -4,7 +4,7 @@ thema: rewilding
 status: umstritten
 stand: 2026-12-23
 geltung: Deutschland (66 Flächen des Nationalen Naturerbes)
-quellen: [dbu-naturerbe-2023-jahresbericht-2022, dbu-naturerbe-2025-jahresbericht-2024, dbu-naturerbe-2026-pm-jahresbericht-2025, tmuen-2024-lage-der-natur-thueringen, tlt-2025-drs-8-411-wildnisziele, dbu-naturerbe-2025-pm-059-hainleite, dbu-naturerbe-2026-pm-053-drosselberg, dbu-naturerbe-2024-pm-113-hainleite, dbu-naturerbe-2024-pm-114-uebertragung, dbu-naturerbe-2026-jahresabschluss-2025, dbu-naturerbe-2026-stenogramm]
+quellen: [dbu-naturerbe-2023-jahresbericht-2022, dbu-naturerbe-2025-jahresbericht-2024, dbu-naturerbe-2026-pm-jahresbericht-2025, tmuen-2024-lage-der-natur-thueringen, tlt-2025-drs-8-411-wildnisziele, dbu-naturerbe-2025-pm-059-hainleite, dbu-naturerbe-2026-pm-053-drosselberg, dbu-naturerbe-2024-pm-113-hainleite, dbu-naturerbe-2024-pm-114-uebertragung, dbu-naturerbe-2026-jahresabschluss-2025, dbu-naturerbe-2026-stenogramm, dbu-naturerbe-2023-2026-stenogramm]
 ---
 
 # DBU Naturerbe
@@ -13,7 +13,7 @@ quellen: [dbu-naturerbe-2023-jahresbericht-2022, dbu-naturerbe-2025-jahresberich
 
 | Merkmal | Angabe |
 |---|---|
-| Fläche | 63.058 ha auf 66 Flächen (2026) [dbu-naturerbe-2026-pm-jahresbericht-2025, S. 1]; „rund 70.000 ha“ (Jahresbericht 2022) [dbu-naturerbe-2023-jahresbericht-2022, PDF-S. 5] |
+| Fläche | 63.058 ha auf 66 Flächen (2026) [dbu-naturerbe-2026-pm-jahresbericht-2025, S. 1]; „rund 70.000 ha“ ist der gerundete Wert aus der Zeit mit 71 Flächen [dbu-naturerbe-2023-jahresbericht-2022, PDF-S. 5; dbu-naturerbe-2023-2026-stenogramm] |
 | Betreiber | DBU Naturerbe GmbH, gemeinnützige Tochter der Deutschen Bundesstiftung Umwelt |
 | Waldanteil | rund 80 % der Fläche, etwa 55.000 ha [dbu-naturerbe-2023-jahresbericht-2022, S. 7] |
 | Prozessschutz im Wald | etwa ein Drittel der Wälder bereits ohne Eingriffe (2022), Ziel: alle Wälder langfristig [dbu-naturerbe-2023-jahresbericht-2022, S. 7] |

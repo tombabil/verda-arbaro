@@ -4,7 +4,7 @@ thema: betrieb
 status: belegt
 stand: 2026-12-23
 geltung: Deutschland (Testbetriebsnetz, Eigentümerstruktur); Thüringen (Betriebsstruktur, Schwellenwerte); Bayern und Österreich als Vergleich
-quellen: [bmleh-2026-tbn-forst-2024, bmel-2013-tbn-forst-2012, lwf-2025-tbn-mittelwerte-2024, hastreiter-2025-lwf-testbetriebe-2024, bmluk-2025-forstbericht-2024, feil-2019-privatwaldeigentuemer, destatis-2022-strukturerhebung-forstbetriebe, tls-2017-agrarstruktur-betriebe-wald-2016, thueringenforst-2015-mi-waldbesitz, harnischfeger-2021-waldgenossenschaft-trusen, naturpark-tw-2024-zuschrift-7-3379, wbv-thueringen-2025-tagung-mittlerer-privatwald, thuerwaldg-2026-amtlich, thuer-5-dvo-waldg-2014, grdstvg-2026, dnoti-2019-freigrenzen, estg-2026, estdv-2026, ao-2026, ustg-2026, erbstg-2026, thjg-2025, bjagdg-2026, ffk-gotha-2024-bwi4-thueringen]
+quellen: [bmleh-2026-tbn-forst-2024, bmel-2013-tbn-forst-2012, lwf-2025-tbn-mittelwerte-2024, hastreiter-2025-lwf-testbetriebe-2024, bmluk-2025-forstbericht-2024, feil-2019-privatwaldeigentuemer, destatis-2022-strukturerhebung-forstbetriebe, tls-2017-agrarstruktur-betriebe-wald-2016, thueringenforst-2015-mi-waldbesitz, harnischfeger-2021-waldgenossenschaft-trusen, naturpark-tw-2024-zuschrift-7-3379, wbv-thueringen-2025-tagung-mittlerer-privatwald, thuerwaldg-2026-amtlich, thuer-5-dvo-waldg-2014, grdstvg-2026, dnoti-2019-freigrenzen, estg-2026, estdv-2026, ao-2026, ustg-2026, erbstg-2026, thjg-2025, bjagdg-2026, ffk-gotha-2024-bwi4-thueringen, tlt-2025-ka-8-1575-holzvermarktung]
 ---
 
 # Betriebsgrößen im Vergleich – Kostenstruktur, Schwellenwerte und Struktur des Privatwalds in Thüringen
@@ -39,7 +39,7 @@ Kleine Betriebe arbeiten also fast ohne eigenes Personal und schlagen in Kalamit
 | bis 50 ha | Betriebsausgabenpauschale 55 % / 20 % ohne Buchführungspflicht | [estdv-2026, § 51; estg-2026, § 13a Abs. 5] |
 | über 50 ha | Betriebsplanpflicht (Körperschafts-/Staatswald) bzw. vereinfachter Plan (Privatwald) | [thuerwaldg-2026-amtlich, § 20 Abs. 1–2] |
 | 75 ha zusammenhängend | Eigenjagdbezirk in Thüringen | [thjg-2025, § 8 Abs. 1; bjagdg-2026, § 7 Abs. 1]; Eintrag `wissen/wild-jagd/eigenjagdbezirk-mindestgroessen.md` |
-| über 100 ha | angekündigter Ausstieg der Landesforstanstalt aus der Holzvermarktung ab 01.01.2026 (Verbandsbericht) | [wbv-thueringen-2025-tagung-mittlerer-privatwald] |
+| über 100 ha | angekündigter Ausstieg der Landesforstanstalt aus der Holzvermarktung: ab 01.01.2026 (Verbandsbericht) bzw. zum 30.09.2026 (Landtagsanfrage) | [wbv-thueringen-2025-tagung-mittlerer-privatwald; tlt-2025-ka-8-1575-holzvermarktung] |
 | 250 ha | Jagdpacht: bis 250 ha höchstens zwei Pächter, je weitere angefangene 150 ha einer mehr | Eintrag `wissen/wild-jagd/eigenjagdbezirk-mindestgroessen.md` |
 | 600.000 € Vorjahresumsatz | Umsatzsteuer-Durchschnittssatz möglich | [ustg-2026, § 24] |
 | 800.000 € Umsatz / 80.000 € Gewinn | Buchführungspflicht | [ao-2026, § 141] |

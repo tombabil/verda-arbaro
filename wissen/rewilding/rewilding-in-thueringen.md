@@ -139,7 +139,7 @@ Was ein privater Waldkäufer in Thüringen davon nutzen kann (eigene Zusammenste
 ## Bedeutung für die Simulation
 
 Spielbare Szenarien in Thüringen (Vorschläge, eigene Annahmen):
-- **„Buchen-Wildnis auf Muschelkalk“** (Hainich/Hohe Schrecke): Nutzungsverzicht im alten Buchenwald. Ausgangsvorrat rund 370 m³/ha, Totholz 16 m³/ha, steigend. Trockenjahre lassen an Süd- und Westhängen ganze Bestände absterben [nlp-hainich-2023-nationalparkplan, S. 72]. Einnahmen aus KWM PLUS Modul B oder Verkauf an eine Stiftung.
+- **„Buchen-Wildnis auf Muschelkalk“** (Hainich/Hohe Schrecke): Nutzungsverzicht im alten Buchenwald. Ausgangsvorrat rund 370 m³/ha, Totholz 16 m³/ha, steigend. Trockenjahre lassen an Süd- und Westhängen ganze Bestände absterben [nlp-hainich-2023-nationalparkplan, S. 72]. Einnahmen allenfalls aus dem Verkauf an eine Stiftung; KWM PLUS Modul B wird in der Fassung von 2024 nicht umgesetzt, eine Neufassung ist angekündigt [fnr-2026-kwm-plus-hinweis].
 - **„Fichten-Kernzone im Thüringer Wald“**: Prozessschutz in geschädigter Fichte. Das Spiel muss den Konflikt mit der Pflicht zur Käferholzentnahme abbilden und das Aufwachsen von Vorwald [brtw-2021-rahmenkonzept-kurzfassung, PDF-S. 34].
 - **„Militärwildnis“** (Naturerbe): offene Flächen bewalden sich von selbst wieder, Halboffenland wird beweidet.
 - **„Biber am Bach“**: Ereignis Überstauung, Billigkeitsausgleich zu 25–100 % [tlt-2024-drs-7-9634-biber, S. 2].

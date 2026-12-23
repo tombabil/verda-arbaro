@@ -4,7 +4,7 @@ thema: oekonomie
 status: belegt
 stand: 2026-12-23
 geltung: Thüringen (Landesrichtlinie 2025) und Deutschland (Bundesprogramm KWM)
-quellen: [tmuenf-2025-frl-forst, tmil-2024-landesprogramm-extremwetter, tmil-2024-richtlinie-waldumweltmassnahmen, wbw-2019-risikovorsorge, bmel-2023-rl-kwm, fnr-2026-kwm-meldung, pefc-2026-jahresbericht-2025, pefc-thueringen-2025-waldbericht, bmleh-2026-tbn-forst-2024, wbw-2021-anpassung-klimawandel, thueringenforst-2026-herkunftsempfehlungen, thueringenforst-geschaeftsberichte-2015-2024, lforstag-th-2021, tlt-2025-drs-8-2232-landesforstanstalt, abgeordnetenwatch-2025-gesetz-landesforstanstalt, gvbl-th-2026-nr1, thueringenforst-2025-merkblatt-naturverjuengung, wbv-thueringen-2025-beantragung-forstfoerderung, thueringenforst-2026-forstfoerderung, fnr-2026-kwm-plus-hinweis]
+quellen: [tmuenf-2025-frl-forst, tmil-2024-landesprogramm-extremwetter, tmil-2024-richtlinie-waldumweltmassnahmen, wbw-2019-risikovorsorge, bmel-2023-rl-kwm, fnr-2026-kwm-meldung, pefc-2026-jahresbericht-2025, pefc-thueringen-2025-waldbericht, bmleh-2026-tbn-forst-2024, wbw-2021-anpassung-klimawandel, thueringenforst-2026-herkunftsempfehlungen, thueringenforst-geschaeftsberichte-2015-2024, lforstag-th-2021, tlt-2025-drs-8-2232-landesforstanstalt, abgeordnetenwatch-2025-gesetz-landesforstanstalt, gvbl-th-2026-nr1, thueringenforst-2025-merkblatt-naturverjuengung, wbv-thueringen-2025-beantragung-forstfoerderung, thueringenforst-2026-forstfoerderung, fnr-2026-kwm-plus-hinweis, tfm-2026-haushaltsplan-ep07, tfm-2026-haushaltsplan-ep09, fnr-2026-kwm-antragsverfahren, fnr-2025-kwm-beispielrechnung, fnr-2026-kwm-kuerzungsliste, wbv-thueringen-2026-fruehjahrsversammlungen, tmuen-2023-nalap-richtlinie]
 ---
 
 # Förderung in Thüringen und vom Bund
@@ -12,6 +12,37 @@ quellen: [tmuenf-2025-frl-forst, tmil-2024-landesprogramm-extremwetter, tmil-202
 ## Kurzfassung
 
 Thüringer Waldbesitzer können vor allem zwei Förderwege nutzen. Erstens die Thüringer Richtlinie zur Förderung forstwirtschaftlicher Maßnahmen vom 29.07.2025 (gültig bis Ende 2029): Sie bezahlt Teile der Kosten für Waldumbau, Naturverjüngung, Schutz, Wege und forstliche Zusammenschlüsse, meist als Prozentsatz bis zu Pauschalen [tmuenf-2025-frl-forst]. Zweitens das Bundesprogramm „Klimaangepasstes Waldmanagement“ (KWM): eine jährliche Prämie von 85 bis 100 € je Hektar für zehn Jahre, wenn der Betrieb zusätzliche ökologische Kriterien einhält [bmel-2023-rl-kwm, Nr. 5.4]. Neue KWM-Anträge sind seit 1.10.2026 wieder möglich [fnr-2026-kwm-meldung]. In Thüringen nahmen nach Angaben von PEFC rund 100.000 ha der etwa 330.000 ha Nichtstaatswald am KWM teil [pefc-thueringen-2025-waldbericht, S. 88]. Ohne Fördermittel wäre der Körperschaftswald im Testbetriebsnetz 2024 im Minus gewesen [bmleh-2026-tbn-forst-2024, Übersicht 1].
+
+## Übersicht: Was ein Betrieb 2026 und 2027 beantragen kann
+
+Stand 23.12.2026. „Anbietbar“ heißt: Es gibt eine geltende Regel, Anträge sind möglich, und Geld ist eingeplant. Ein Haushaltsansatz ist keine Zusage.
+
+**Im Spiel anbietbar**
+
+| Programm | Bedingung | Eingeplante Mittel 2026 / 2027 |
+|---|---|---|
+| Waldumbau, Naturverjüngung, Pflege (Richtlinie 2025, A) | gültig bis 31.12.2029, mindestens 40 % Laubholz | 5,5 / 6,5 Mio. € [tfm-2026-haushaltsplan-ep07, S. 158–159] |
+| Wegebau (B), nur online | Anzeige beim Forstamt, höchstens 35 lfm/ha | GAK 1,0 / 1,0 Mio. € für Privatwald, 0 € für Kommunalwald; dazu EU-Mittel 0,75 Mio. € je Jahr [ebd., S. 163, 227–228] |
+| Forstwirtschaftliche Zusammenschlüsse (C), nur online | an den Zusammenschluss, nicht an den einzelnen Besitzer | 1,8 / 1,8 Mio. € [ebd., S. 160–161] |
+| Erstaufforstung (D) | kleiner Topf | 0,1 / 0,1 Mio. € [ebd., S. 157–158] |
+| Extremwetterfolgen (E) | Schadereignis | 1,5 / 1,5 Mio. € [ebd., S. 175–177] |
+| Rückewege in Kalamitätsgebieten, investive Waldumweltmaßnahmen, Bodenschutzkalkung (F–I), nur online | Auswahlverfahren | investive Waldumweltmaßnahmen 1,3 Mio. €, Kalkung und Kalamitätsvorbeugung 0,95 Mio. € je Jahr [ebd., S. 216–217] |
+| Landesprogramm Extremwetter | bis 31.12.2027; Wiederbewaldung nur bis 20 ha Besitz | 4,0 / 4,0 Mio. € [tfm-2026-haushaltsplan-ep09, S. 154–156] |
+| Bundesprogramm KWM | Antrag seit 1.10.2026, Zahlung ab 1.1.2027, Zertifikat nötig | 200 Mio. € je Jahr bundesweit [fnr-2026-kwm-meldung] |
+| Waldbrandvorsorge (§ 29 ThürWaldG) | Kosten der Vorsorge | Private 0,236 / 0,482 Mio. € [tfm-2026-haushaltsplan-ep09, S. 151] |
+| Schutz vor Wolf und Luchs | Tierhaltung | 0,39 Mio. € je Jahr [tfm-2026-haushaltsplan-ep07, S. 177–179] |
+
+**Nicht anbietbar**
+
+| Programm | Grund |
+|---|---|
+| KWM PLUS | wird in der veröffentlichten Fassung nicht umgesetzt; Neufassung angekündigt [fnr-2026-kwm-plus-hinweis] |
+| Neue Verträge für Waldumweltmaßnahmen | seit 2026 keine Erstanträge; die 1,8 Mio. € im Jahr decken laufende Verträge [thueringenforst-2026-forstfoerderung; tfm-2026-haushaltsplan-ep07, S. 215–216] |
+| Vertragsnaturschutz NALAP | Richtlinie am 31.05.2026 ausgelaufen, Nachfolge nicht belegt; Geld ist mit 0,95 und 0,9 Mio. € eingeplant [tmuen-2023-nalap-richtlinie, Nr. 8; tfm-2026-haushaltsplan-ep09, S. 129–130] |
+| Bodenschonende Holzernte (A 2.4) ab 2027 | befristet bis 31.12.2026; eine Verlängerung ist nicht belegt [tmuenf-2025-frl-forst, Anlage 1] |
+| Pferderückung aus dem Landestitel im Privat- und Kommunalwald | Ansatz 0 € [tfm-2026-haushaltsplan-ep09, S. 149–150] |
+
+Im Frühjahr 2026 waren nach Auskunft der Bewilligungsstelle in allen Maßnahmengruppen noch Mittel frei [wbv-thueringen-2026-fruehjahrsversammlungen]. Kennzahlen `n3b-foe-*`.
 
 ## Grundlagen
 
@@ -99,6 +130,12 @@ Die hoheitliche Finanzzuführung und die Waldumbaumittel bleiben unverändert. D
 
 Kriterien u. a.: kein Kahlschlag; bei Sanitärhieben 10 % der Derbholzmasse als Totholz belassen; mindestens fünf Habitatbäume je ha; Rückegassen mindestens 30 m auseinander; keine Pflanzenschutzmittel und Düngung; Vorrang der Naturverjüngung; für Betriebe über 100 ha 5 % Fläche ohne Nutzung für 20 Jahre [bmel-2023-rl-kwm, Nr. 2.2]. Staatswald und Betriebe mit mindestens 25 % öffentlichem Kapital sind ausgeschlossen; Ökopunkteflächen sind nicht förderfähig [bmel-2023-rl-kwm, Nr. 3.2, 5.3].
 
+**Antragsrunde ab Oktober 2026.** Die Verfahrensregeln vom September 2026 verweisen weiter auf die Richtlinie in der Fassung von 2023; die Sätze oben gelten also auch für neue Anträge. Beantragt wird für die ganze Betriebsfläche, die Unterlagen müssen binnen vier Wochen nach dem Online-Antrag eingehen, und der Eingang bestimmt die Reihenfolge [fnr-2026-kwm-antragsverfahren].
+
+**Kleine Betriebe mit freiwilliger Stilllegung.** Bis 100 ha kann ein Betrieb 5 % der Fläche, mindestens 0,3 ha, aus der Nutzung nehmen. Er bekommt dann 100 statt 85 €/ha, bindet sich aber 20 statt 10 Jahre. Bei 10 ha sind das zehn Jahre lang 1.000 € im Jahr und danach zehn Jahre lang 50 €; bei 50 ha 5.000 € und danach 250 € [fnr-2025-kwm-beispielrechnung, S. 1].
+
+**Abzüge in Thüringen.** Wer die Jungwuchs- und Dickungspflege nach der Landesrichtlinie fördern lässt, verliert 16 €/ha und Jahr. Für totes Holz aus dem Landesprogramm Extremwetter sind es 25 €, für geförderte Habitatbäume 18 € [fnr-2026-kwm-kuerzungsliste, S. 9].
+
 Mittel und Reichweite: ab 2027 200 Mio. € pro Jahr; die förderfähige Waldfläche hat knapp 1,7 Mio. ha erreicht (rund 60 % Körperschafts-, 40 % Privatwald) [fnr-2026-kwm-meldung]. 2024 wurden wegen der Haushaltslage keine Neuanträge bewilligt [pefc-2026-jahresbericht-2025, S. 16].
 
 ## Streitpunkte
@@ -113,6 +150,7 @@ Für einen 10-ha-Privatwald ergibt KWM bei 85 €/ha rund 850 € im Jahr, gebun
 
 ## Bedeutung für die Simulation
 
+- Anbieten nur, was in der Übersicht oben als anbietbar steht; KWM PLUS, neue Waldumweltverträge und NALAP nicht. Die bodenschonende Holzernte endet als Förderung mit dem Spieljahr 2026.
 - Fördersätze als Parameter (ids `foerderung-th-*`, `kwm-*` in `wissen/zahlen/oekonomie.json`).
 - Einmalige Flächenprämie als Ereignis „Prämienjahr“ (Vorbild 2021: 125 €/ha mit Abschlägen); das Fördervolumen schwankt stark mit Kalamitäten (2015–2024: 2,8–35,2 Mio. € im Jahr).
 - KWM als jährliche Flächenprämie mit Bedingungen (kein Kahlschlag, Totholz, Habitatbäume); bei Regelverstoß Rückforderung. Landesförderung als anteilige Erstattung von Kulturkosten, nur bei mindestens 40 % Laubholz.
@@ -120,8 +158,9 @@ Für einen 10-ha-Privatwald ergibt KWM bei 85 €/ha rund 850 € im Jahr, gebun
 
 ## Offene Fragen
 
-- Ob das Landesprogramm Extremwetter 2025–2026 noch Mittel hatte, ist nicht belegt. Bei Waldumweltmaßnahmen sind seit 2026 keine Erstanträge mehr möglich, nur noch Auszahlungsanträge bis 15. Mai [thueringenforst-2026-forstfoerderung].
+- Nachfolge der NALAP-Richtlinie und eine Verlängerung der bodenschonenden Holzernte (A 2.4) über 2026 hinaus.
+- Bei Waldumweltmaßnahmen sind seit 2026 keine Erstanträge mehr möglich, nur noch Auszahlungsanträge bis 15. Mai [thueringenforst-2026-forstfoerderung].
 - Das Hinweisschreiben des TMUENF vom 05.02.2026 zur Forstförderung 2026 wurde nicht gelesen.
-- Fördersätze und Bedingungen der Neufassung von KWM PLUS; ob sich die KWM-Sätze für Anträge ab 1.10.2026 geändert haben, ist nicht belegt.
+- Fördersätze und Bedingungen der Neufassung von KWM PLUS.
 - Wie viele Privatwaldbetriebe heute eine steuerfreie Rücklage nutzen, ist nicht aktuell belegt. Der Wissenschaftliche Beirat für Waldpolitik nennt nach einer Umfrage aus dem Winter 2019/20 (v. Arnim 2020): 14 % der befragten Privatforstbetriebe hatten eine, im Mittel rund 80 €/ha [wbw-2021-anpassung-klimawandel, S. 65].
 - Bundesprogramme für Wiederbewaldung oder Wildnisflächen außerhalb von KWM siehe Steckbriefe foerderdatenbank-2026-wildnisfonds und bmuv-2024-frl-klimawildnis (hier nicht ausgewertet).

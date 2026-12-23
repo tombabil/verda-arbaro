@@ -2,7 +2,7 @@
 titel: Wirtschaftswege in Thüringen – öffentlich oder privat, wer unterhält sie?
 thema: alltag
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-23
 geltung: Thüringen (ThürStrG, ThürWaldG); Beispielsatzung Landeshauptstadt Erfurt
 quellen: [thuerstrg-2026-amtlich, thuerstrg-2022, thuerwaldg-2026-amtlich, erfurt-2014-feld-und-waldwegebenutzungssatzung, bgh-2012-vi-zr-311-11, thueringenforst-geschaeftsberichte-2015-2024, thueringenforst-2026-waldwegebau, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, tlt-2023-drs-7-8502-reitwege, thueringenforst-2023-mi-sommerunwetter-waldwege]
 ---

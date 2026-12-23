@@ -2131,5 +2131,44 @@
     "fundstelle": "Tab. 1",
     "status": "belegt",
     "anmerkung": "Kiefer 3,8; Tanne 3,2; Douglasie 4,6; Buche 3,1; Eiche 3,4 (Tab. 1). Rohe Inzidenz, nicht nach Alter bereinigt."
+  },
+  {
+    "id": "n3-fsc-aufwand-kommunalwald",
+    "groesse": "FSC-Einzelzertifizierung: Zahlung und eigene Arbeitszeit",
+    "wert": 3.96,
+    "einheit": "EUR/ha und Jahr",
+    "bezugsjahr": 2026,
+    "geltung": "Hessen, Gemeindewald 1.751 ha",
+    "quelle": "schlangenbad-2026-doppelzertifizierung",
+    "fundstelle": "PDF-S. 4 und 6",
+    "status": "schaetzung",
+    "anmerkung": "davon 1,50 Zahlung und 2,46 eigene Arbeitszeit (56 h zu 77 EUR)"
+  },
+  {
+    "id": "n3-fsc-audit-erst",
+    "groesse": "FSC-Erstaudit eines einzelnen Stadtwalds, nur Zertifizierer",
+    "spanne": [
+      3000,
+      4000
+    ],
+    "einheit": "EUR einmalig",
+    "bezugsjahr": 2015,
+    "geltung": "Karlsruhe",
+    "quelle": "karlsruhe-2015-fsc-stadtwald",
+    "fundstelle": "S. 3",
+    "status": "schaetzung",
+    "anmerkung": "eigene Kosten in mindestens gleicher Höhe kommen hinzu"
+  },
+  {
+    "id": "n3-fsc-audit-laufend",
+    "groesse": "FSC-Folgekosten eines einzelnen Stadtwalds, nur Zertifizierer",
+    "wert": 2000,
+    "einheit": "EUR/Jahr",
+    "bezugsjahr": 2015,
+    "geltung": "Karlsruhe",
+    "quelle": "karlsruhe-2015-fsc-stadtwald",
+    "fundstelle": "S. 3",
+    "status": "schaetzung",
+    "anmerkung": "rund 10.000 EUR in fünf Jahren"
   }
 ]

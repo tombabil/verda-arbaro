@@ -296,7 +296,7 @@
     "geltung": "Thüringen, Hohe Schrecke",
     "quelle": "naturstiftung-david-2018-hohe-schrecke",
     "fundstelle": "S. 1",
-    "anmerkung": "Ziel 2.500 ha bis 2022; Trägerangabe",
+    "anmerkung": "Trägerangabe; Ziel 2.500 ha bis 2022 nicht erreicht, Bilanz 2024 rund 2.000 ha [naturstiftung-david-2024-hohe-schrecke-journal-26, PDF-S. 18–20]",
     "status": "schaetzung"
   },
   {
@@ -622,15 +622,15 @@
   },
   {
     "id": "rewilding-hohe-schrecke-kauf-2025",
-    "groesse": "Fördermittel (KlimaWildnis) für den Erwerb von rund 1.000 ha Wald in der Hohen Schrecke",
+    "groesse": "Kaufpreis (KlimaWildnis) für 766,7 ha Wald in der Hohen Schrecke",
     "wert": 22050000,
     "einheit": "EUR",
     "bezugsjahr": 2025,
     "geltung": "Thüringen, Hohe Schrecke",
-    "quelle": "naturstiftung-david-2026-jahresbericht-2025",
-    "fundstelle": "PDF-S. 25 (Druckseite 47), PDF-S. 27",
-    "anmerkung": "Trägerangabe; rechnerisch rund 22.000 EUR/ha (eigene Rechnung); Abschluss des Kaufs nicht geprüft",
-    "status": "schaetzung"
+    "quelle": "bt-2026-drs-21-7344-flaechenerwerbe",
+    "fundstelle": "Anlage S. 12",
+    "anmerkung": "766,7018 ha, rechnerisch rund 28.800 EUR/ha, mit Nebenkosten rund 32.000 EUR/ha (eigene Rechnung); gleicher Wert wie rt-hohe-schrecke-kauf-preis",
+    "status": "belegt"
   },
   {
     "id": "rewilding-oostvaardersplassen-dichte-2010",
