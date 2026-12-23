@@ -147,6 +147,18 @@
    "herkunft": "wissen/zahlen/klima-schaeden.json#buchdrucker-gradtage-schwaermbeginn",
    "fundstelle": "Abschnitt 3.2.1, Tab. 3"
   },
+  "buchdrucker-netto-reproduktion-25c": {
+   "wert": 12,
+   "spanne": [
+    7.1,
+    12
+   ],
+   "einheit": "Faktor",
+   "quelle": "wermelinger-1999-reproduktion-buchdrucker",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/klima-schaeden.json#buchdrucker-netto-reproduktion-25c",
+   "fundstelle": "Tab. 4"
+  },
   "buchdrucker-ueberwinterung-mindestentwicklung": {
    "wert": 60,
    "spanne": null,
@@ -5766,6 +5778,141 @@
    "herkunft": "simulation/parameter/thueringen.json#waldbrand_groesster_einzelbrand",
    "fundstelle": "Seite 2",
    "guete": "B"
+  },
+  "wbg-brandrate-stufe1-ost": {
+   "wert": 0.116,
+   "spanne": null,
+   "einheit": "Brände je Mio. ha und Tag",
+   "quelle": "tlt-2022-drs-7-6142-waldbraende",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/waldbrand-gefahrenstufen.json#wbg-brandrate-stufe1-ost",
+   "fundstelle": "Anlage S. 6–9, eigene Auswertung"
+  },
+  "wbg-brandrate-stufe1-uebrig": {
+   "wert": 0.028,
+   "spanne": null,
+   "einheit": "Brände je Mio. ha und Tag",
+   "quelle": "tlt-2022-drs-7-6142-waldbraende",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/waldbrand-gefahrenstufen.json#wbg-brandrate-stufe1-uebrig",
+   "fundstelle": "Anlage S. 6–9, eigene Auswertung"
+  },
+  "wbg-brandrate-stufe2-ost": {
+   "wert": 0.161,
+   "spanne": null,
+   "einheit": "Brände je Mio. ha und Tag",
+   "quelle": "tlt-2022-drs-7-6142-waldbraende",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/waldbrand-gefahrenstufen.json#wbg-brandrate-stufe2-ost",
+   "fundstelle": "Anlage S. 6–9, eigene Auswertung"
+  },
+  "wbg-brandrate-stufe2-uebrig": {
+   "wert": 0.082,
+   "spanne": null,
+   "einheit": "Brände je Mio. ha und Tag",
+   "quelle": "tlt-2022-drs-7-6142-waldbraende",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/waldbrand-gefahrenstufen.json#wbg-brandrate-stufe2-uebrig",
+   "fundstelle": "Anlage S. 6–9, eigene Auswertung"
+  },
+  "wbg-brandrate-stufe3-ost": {
+   "wert": 0.353,
+   "spanne": null,
+   "einheit": "Brände je Mio. ha und Tag",
+   "quelle": "tlt-2022-drs-7-6142-waldbraende",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/waldbrand-gefahrenstufen.json#wbg-brandrate-stufe3-ost",
+   "fundstelle": "Anlage S. 6–9, eigene Auswertung"
+  },
+  "wbg-brandrate-stufe3-uebrig": {
+   "wert": 0.248,
+   "spanne": null,
+   "einheit": "Brände je Mio. ha und Tag",
+   "quelle": "tlt-2022-drs-7-6142-waldbraende",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/waldbrand-gefahrenstufen.json#wbg-brandrate-stufe3-uebrig",
+   "fundstelle": "Anlage S. 6–9, eigene Auswertung"
+  },
+  "wbg-brandrate-stufe4-ost": {
+   "wert": 1.378,
+   "spanne": null,
+   "einheit": "Brände je Mio. ha und Tag",
+   "quelle": "tlt-2022-drs-7-6142-waldbraende",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/waldbrand-gefahrenstufen.json#wbg-brandrate-stufe4-ost",
+   "fundstelle": "Anlage S. 6–9, eigene Auswertung"
+  },
+  "wbg-brandrate-stufe4-uebrig": {
+   "wert": 0.764,
+   "spanne": null,
+   "einheit": "Brände je Mio. ha und Tag",
+   "quelle": "tlt-2022-drs-7-6142-waldbraende",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/waldbrand-gefahrenstufen.json#wbg-brandrate-stufe4-uebrig",
+   "fundstelle": "Anlage S. 6–9, eigene Auswertung"
+  },
+  "wbg-brandrate-stufe5-ost": {
+   "wert": 2.601,
+   "spanne": null,
+   "einheit": "Brände je Mio. ha und Tag",
+   "quelle": "tlt-2022-drs-7-6142-waldbraende",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/waldbrand-gefahrenstufen.json#wbg-brandrate-stufe5-ost",
+   "fundstelle": "Anlage S. 6–9, eigene Auswertung"
+  },
+  "wbg-fwi-grenze-stufe2-ost": {
+   "wert": 7,
+   "spanne": null,
+   "einheit": "FWI",
+   "quelle": "dwd-2026-wbi-nachberechnung",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/waldbrand-gefahrenstufen.json#wbg-fwi-grenze-stufe2-ost",
+   "fundstelle": "eigene Eichung an Schleiz und Gera, gerade Jahre"
+  },
+  "wbg-fwi-grenze-stufe3-ost": {
+   "wert": 11.5,
+   "spanne": null,
+   "einheit": "FWI",
+   "quelle": "dwd-2026-wbi-nachberechnung",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/waldbrand-gefahrenstufen.json#wbg-fwi-grenze-stufe3-ost",
+   "fundstelle": "eigene Eichung an Schleiz und Gera, gerade Jahre"
+  },
+  "wbg-fwi-grenze-stufe4-ost": {
+   "wert": 19.3,
+   "spanne": null,
+   "einheit": "FWI",
+   "quelle": "dwd-2026-wbi-nachberechnung",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/waldbrand-gefahrenstufen.json#wbg-fwi-grenze-stufe4-ost",
+   "fundstelle": "eigene Eichung an Schleiz und Gera, gerade Jahre"
+  },
+  "wbg-fwi-grenze-stufe5-ost": {
+   "wert": 31.8,
+   "spanne": null,
+   "einheit": "FWI",
+   "quelle": "dwd-2026-wbi-nachberechnung",
+   "status": "schaetzung",
+   "herkunft": "wissen/zahlen/waldbrand-gefahrenstufen.json#wbg-fwi-grenze-stufe5-ost",
+   "fundstelle": "eigene Eichung an Schleiz und Gera, gerade Jahre"
+  },
+  "wbg-waldflaeche-ost": {
+   "wert": 167289,
+   "spanne": null,
+   "einheit": "ha",
+   "quelle": "tls-2022-kreiszahlen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/waldbrand-gefahrenstufen.json#wbg-waldflaeche-ost",
+   "fundstelle": "S. 74–75, eigene Summe"
+  },
+  "wbg-waldflaeche-uebrig": {
+   "wert": 373463,
+   "spanne": null,
+   "einheit": "ha",
+   "quelle": "tls-2022-kreiszahlen",
+   "status": "belegt",
+   "herkunft": "wissen/zahlen/waldbrand-gefahrenstufen.json#wbg-waldflaeche-uebrig",
+   "fundstelle": "S. 74–75, eigene Summe"
   },
   "wm-efm-vfm-verhaeltnis": {
    "wert": 0.8,

@@ -740,12 +740,7 @@
   },
   "kaefer-tageswetter-rinde": {
    "wert": {
-    "weg": "besonnt",
-    "strahlungsanteil": [
-     0,
-     0.5,
-     1
-    ],
+    "weg": "luft",
     "abstand_k": [
      -1.5,
      -0.5,
@@ -753,9 +748,9 @@
      1.5
     ]
    },
-   "einheit": "Rechenweg, Anteil, K",
+   "einheit": "Rechenweg, K",
    "bereich": "wetter",
-   "begruendung": "Mit Tageswetter rechnet die Käferentwicklung mit der Rindentemperatur nach Baier u. a. 2007. Bei voller Einstrahlung ergeben die Stationsdaten 2016–2025 die amtlich gemeldeten dritten Generationen: Schleiz 2018, 2022, 2024 und 2025 (amtlich zusätzlich 2019), Neuhaus nur 2018 (em-phenips-dritte-generation-schleiz-th, -neuhaus-th). Eine einzelne Station springt aber von 2 auf 3 Generationen; eine Höhenstufe besteht aus schattigen und besonnten, kühleren und wärmeren Lagen. Deshalb gilt das Mittel über drei Einstrahlungsanteile (Bestandesinneres, aufgelichtet, Rand) und vier Temperaturabstände bis ±1,5 K (rund ±230 m Höhe). Die Mischung ist gesetzt, nicht belegt."
+   "begruendung": "Im geschlossenen Bestand ist die Rinde etwa so warm wie die Luft; voll besonnt sind nur Stämme an Windwurfflächen und Südrändern (Baier u. a. 2007, S. 181). Welcher Anteil der Fichten besonnt steht, ist in Thüringen nicht gemessen; darum rechnet die Vorgabe ohne Strahlungszuschlag und eher zu kühl als zu warm. Der frühere Mittelwert über schattige bis voll besonnte Lagen ergab fast jedes Jahr eine dritte Generation. Die vier Abstände (kühlere bis wärmere Lagen) sind gesetzt. Bekannte Abweichung: 2018 bleibt die Kammlage unter zwei Generationen, gemeldet war eine dritte fast überall."
   },
   "brandwetter-saison": {
    "wert": [
@@ -765,6 +760,57 @@
    "einheit": "Tag im Jahr (erster, letzter)",
    "bereich": "wetter",
    "begruendung": "Rechenzeitraum des Feuerwetterindex: 1. März bis 31. Oktober, der Ausgabezeitraum der Thüringer Waldbrandgefahrenstufen (tw-wbi-karte-saison-th, kal-waldbrandgefahrenindex). Bei Schneedecke ab 1 cm beginnt die Rechnung mit den Startwerten neu. Wetter der Mittagszeit wird aus Tageswerten genähert: Tageshöchsttemperatur, Feuchte bei dieser Temperatur aus dem Dampfdruck des Tagesmittels, Windmittel des Tages."
+  },
+  "brandwetter-gefaehrdungsregion": {
+   "wert": {
+    "becken": "uebrig",
+    "huegelland": "uebrig",
+    "bergland": "ost",
+    "kammlage": "uebrig"
+   },
+   "einheit": "Gefährdungsregion",
+   "bereich": "wetter",
+   "begruendung": "Der Waldbrandgefahrenindex des DWD bewertet Gefährdungsregionen verschieden; eine amtliche Karte für Thüringen liegt nicht vor. Rückschluss aus den Tagesstufen: In den sieben Ostthüringer Kreisen mit mittlerem bis hohem Waldbrandrisiko erreicht der DWD gleich viele Tage ab Stufe 4 schon bei einem Feuerwetterindex von 18–21, im übrigen Land erst bei 26–31. Schleiz, die Station des Berglands, liegt in dieser Gruppe; darum gelten dort eigene Grenzen (wbg-fwi-grenze-stufe2-ost bis -stufe5-ost). Bergland außerhalb Ostthüringens gäbe es auch, das Modul kennt aber nur eine Station je Region."
+  },
+  "brandzahl-raten": {
+   "wert": {
+    "ost": [
+     "wbg-brandrate-stufe1-ost",
+     "wbg-brandrate-stufe2-ost",
+     "wbg-brandrate-stufe3-ost",
+     "wbg-brandrate-stufe4-ost",
+     "wbg-brandrate-stufe5-ost"
+    ],
+    "uebrig": [
+     "wbg-brandrate-stufe1-uebrig",
+     "wbg-brandrate-stufe2-uebrig",
+     "wbg-brandrate-stufe3-uebrig",
+     "wbg-brandrate-stufe4-uebrig",
+     "wbg-brandrate-stufe5-ost"
+    ]
+   },
+   "einheit": "Kennungen, Stufe 1–5",
+   "bereich": "brand",
+   "begruendung": "Brände je Million Hektar und Tag für jede Gefahrenstufe. Im übrigen Land gab es kaum Tage der Stufe 5, darum gilt dort die Ostthüringer Rate. Die Raten gehören zur amtlichen Stufe des DWD, das Modul rechnet die Stufe aus dem Feuerwetterindex und trifft nur an 61–85 % der Tage dieselbe; der Abgleich des Niveaus (kalibrierung-brandwetter.json) fängt das im Mittel auf, die Unterschiede zwischen den Jahren werden dadurch flacher. Ostthüringen hat vermutlich mehr Nadelholz als das übrige Land; ein Teil des Unterschieds der Raten steckt deshalb auch im Gewicht brand-nadel-laub-gewicht und zählt in Nadelbeständen des Berglands doppelt. Ein Beleg zum Nadelholzanteil der beiden Gebiete fehlt."
+  },
+  "brandzahl-landesgewichte": {
+   "wert": {
+    "becken": 0.1,
+    "huegelland": 0.6,
+    "kammlage": 0.3
+   },
+   "einheit": "Anteil an der Waldfläche außerhalb Ostthüringens",
+   "bereich": "brand",
+   "begruendung": "Nur für den Abgleich des Landesmittels: Anteile der Wetterregionen am Wald des übrigen Landes. Belegt ist nur die Aufteilung Ostthüringen gegen übriges Land (wbg-waldflaeche-ost, wbg-waldflaeche-uebrig); die Anteile sind gesetzt, weil das Becken waldarm ist und die Kammlagen nur einen Teil des Thüringer Waldes ausmachen. Wirkung gleicher Anteile im Prüfbericht, Abschnitt 13."
+  },
+  "kaefer-tageswetter-eichung": {
+   "wert": {
+    "kappa": "kaefer.kappa",
+    "rg_max": "buchdrucker-netto-reproduktion-25c"
+   },
+   "einheit": "Kalibrierwert, Kennung",
+   "bereich": "wetter",
+   "begruendung": "Schranken gegen Überanpassung. Klumpung κ wie im bisherigen Käfersatz: Frei geeicht läuft sie an die Suchgrenze (rund 1000, also keine Klumpung), was der beobachteten Bündelung des Befalls widerspricht und die Vorhersage zurückgehaltener Jahre kaum verbessert. Vermehrung je Generation höchstens wie im Labor ohne Gegenspieler und Abwehr des Baums (12 je Weibchen); ohne diese Grenze läuft sie auf 25, und eine Vorhersage aus den Jahren bis 2019 scheitert. Die zweite Schranke wurde nach Sicht der ersten Ergebnisse ergänzt. Die Eichung liegt an ihr an (Prüfbericht, Abschnitt 13.1)."
   }
  }
 }

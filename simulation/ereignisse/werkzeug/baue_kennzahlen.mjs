@@ -49,7 +49,7 @@ export const BENOETIGT = {
   ],
   kaefer: [
     'em-buchdrucker-befall-endemisch-anteil-th', 'em-fichtenvorrat-th-2022', 'zuwachs-bwi4-th-fichte',
-    'buchdrucker-gradtage-befallsbeginn', 'buchdrucker-gradtage-generation', 'buchdrucker-generationen-pro-jahr',
+    'buchdrucker-gradtage-befallsbeginn', 'buchdrucker-netto-reproduktion-25c', 'buchdrucker-gradtage-generation', 'buchdrucker-generationen-pro-jahr',
     'buchdrucker-gradtage-schwaermbeginn', 'buchdrucker-entwicklung-untergrenze', 'buchdrucker-entwicklung-obergrenze',
     'buchdrucker-flugschwelle', 'buchdrucker-geschwisterbrut-waermesumme', 'buchdrucker-ueberwinterung-mindestentwicklung',
     'buchdrucker-diapause-tageslaenge', 'fc-c-buchdrucker-diapause-krit-tageslaenge-tiefland',
@@ -87,6 +87,8 @@ export const BENOETIGT = {
     'rn-waldbrand-je-1000ha-2010-2025-th', 'rn-waldbrand-flaechenanteil-2010-2025-th', 'rn-waldbrand-flaeche-je-brand-2010-2025-th',
     'waldbrand-einzelbrand-max-th', 'em-waldbrand-nadelholzanteil-flaeche-2025-th', 'em-hti-mittel-2010-2017-th', 'em-hti-mittel-2018-2025-th',
     'rn-waldbrand-flaechenanteil-1991-2025-de',
+    ...['ost', 'uebrig'].flatMap((g) => [1, 2, 3, 4, 5].map((s) => `wbg-brandrate-stufe${s}-${g}`)).filter((id) => id !== 'wbg-brandrate-stufe5-uebrig'),
+    ...[2, 3, 4, 5].map((s) => `wbg-fwi-grenze-stufe${s}-ost`), 'wbg-waldflaeche-ost', 'wbg-waldflaeche-uebrig',
   ],
   weitere: [
     'em-grossschnee-haeufigkeit-1946-2025-th', 'em-holzboden-th', 'schneebruch-1980-schadholz-th', 'schneebruch-1981-schadholz-th',

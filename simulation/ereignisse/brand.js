@@ -10,6 +10,7 @@
 // Je Bestand: P(Brand) = 1 − exp(−n_t·F/1000·w), w = Σ Grundflächenanteil · Gewicht Nadel/Laub;
 // Brandfläche exponentialverteilt (Mittel A_t), höchstens größter Thüringer Brand und Bestandesfläche;
 // innerhalb der Brandfläche Vollschaden (Spielannahmen).
+// Wahlweise ersetzt die Zahl aus dem Brandwetter n_t (brandzahl.js, Feld braendeJe1000Ha im Witterungsjahr).
 
 import { wert, annahme, kalibriert } from './kennzahlen.js';
 import { abgang, bestandsgroessen, begrenze } from './hilfen.js';
@@ -33,13 +34,22 @@ export function brandRaten(h, p = null) {
   return { jeTausendHa: P.cN * Math.exp(P.betaN * h), flaecheJeBrand: P.cA * Math.exp(P.betaA * h) };
 }
 
-export function brandBestand({ baeume, rest, flaeche, hti, zufall, vol, p = null }) {
+/** Brände je 1.000 ha einer Höhenstufe aus dem Brandwetter des Witterungsjahrs (brandzahl.js); null = Jahresmodell. */
+export function brandzahlAusWitterung(witterung, hoehenstufe) {
+  const n = witterung?.braendeJe1000Ha;
+  if (!n) return null;
+  if (!(n[hoehenstufe] >= 0)) throw new Error(`braendeJe1000Ha ohne Wert für ${hoehenstufe}`);
+  return n[hoehenstufe];
+}
+
+/** jeTausendHa: Zahl der Brände je 1.000 ha statt der Zahl aus dem HTI; die Fläche je Brand folgt immer dem HTI. */
+export function brandBestand({ baeume, rest, flaeche, hti, zufall, vol, p = null, jeTausendHa = null }) {
   const { anteile } = bestandsgroessen(baeume.filter((b) => (rest.get(b.id) ?? 0) > 0));
   const gw = brandGewichte();
   let w = 0;
   for (const [a, x] of Object.entries(anteile)) w += x * (NADEL.has(a) ? gw.nadel : gw.laub);
   const r = brandRaten(hti, p);
-  const lambda = (r.jeTausendHa * flaeche / 1000) * w;
+  const lambda = ((jeTausendHa ?? r.jeTausendHa) * flaeche / 1000) * w;
   const abgaenge = [];
   if (!(zufall() < 1 - Math.exp(-lambda))) return { abgaenge, brand: null };
   const u = zufall();

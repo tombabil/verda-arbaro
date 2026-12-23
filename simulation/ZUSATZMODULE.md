@@ -10,7 +10,7 @@ Module rechnen dann genau wie ohne sie. Wird ein Ordner entfernt, rechnet der ei
 | `wirtschaft/zusatz/schaftform-tapes` | Schaftform, Rinde, Derbholz nach TapeS 0.14.1 (FVA Baden-Württemberg) | BSD-2-Clause | A | `schaftform` | eigene Potenzkurve (`wirtschaft/schaftform.js`), Formzahl des Kerns (`kern/modell.js`, `volumen`) | nein; Vorräte und Erlöse ändern sich beim Umschalten |
 | `wirtschaft/zusatz/erntezeit-hepromo` | Ernte- und Rückezeiten nach HeProMo 2.6.2 (WSL) | Apache-2.0 | A | `erntezeit` | Leistungszahlen der Wissensbasis (`wirtschaft/erntezeit.js`) | nein; reine Auskunft |
 | `wirtschaft/zusatz/kalamitaet-woodvaluationde` | Kalamitätsfaktoren aus woodValuationDE | MIT | A | `kalamitaet` | kein Zuschlag auf die Erntekosten von Schadholz | nein |
-| `ereignisse/zusatz/tageswetter-dwd` | Tageswetter aus Tageswerten des Deutschen Wetterdienstes, verdichtete eigene Auswertung | CC BY 4.0 | A | Import von `zusatz/tageswetter-dwd/index.js`; für den Käfer zusätzlich `witterungMitTageswetter()` je Jahr | kein Tageswetter; Käfer aus der Sommertemperatur | nein |
+| `ereignisse/zusatz/tageswetter-dwd` | Tageswetter aus Tageswerten des Deutschen Wetterdienstes, verdichtete eigene Auswertung | CC BY 4.0 | A | Import von `zusatz/tageswetter-dwd/index.js`; zusätzlich je Jahr `witterungMitTageswetter()` für den Käfer und `witterungMitBrandwetter()` für die Zahl der Brände | kein Tageswetter; Käfer aus der Sommertemperatur, Brände aus dem Hitze-Trocken-Index | nein |
 | `wild/zusatz/rehbestand` | Rehwild in Altersklassen, Abschuss je Klasse, Luchs nach Dichte (Carpentier u. a. 2026, Melis u. a. 2013) | CC BY 4.0; Code eigen, AGPL-3.0 | A | `wildJahr(revier, { rehbestand: REHKLASSEN })` | Rehwild nach Geschlecht wie bisher; `revier.rehklassen` wird nicht mehr gelesen | nein |
 | `wild/zusatz/wahrnehmung` | Bemerkt das Wild den Jäger: Sehen, Hören, Wittern mit Wind | keine fremde Vorlage im Code; AGPL-3.0 | A | Aufruf `wahrnehmung(…)` | Windfaktor in `aktAnsitzErfolg` | nein |
 | `wild/zusatz/wilddichte-enetwild` | Unterschiede der Wilddichte je Landkreis und Landschaft (ENETWILD 2026) | CC BY 4.0 | A | `erzeugeRevier({ umland: umlandDichten(region) })` | landesübliche Dichte | nein, gespeicherte Umlanddichten gelten weiter |
@@ -41,7 +41,7 @@ Kein fremder Code, darum keine Zusatzmodule; Festwerte mit Quelle in den genannt
 | Teil | Grundlage | Festwerte |
 |---|---|---|
 | Buchdrucker-Phänologie (`ereignisse/phaenologie.js`) | PHENIPS, Baier u. a. 2007 | `ereignisse/formeln.json` |
-| Feuerwetterindex (`ereignisse/brandwetter.js`) | Van Wagner und Pickett 1985 | `ereignisse/formeln.json`, Stufengrenzen `kalibrierung-wetter.json` |
+| Feuerwetterindex (`ereignisse/brandwetter.js`) | Van Wagner und Pickett 1985 | `ereignisse/formeln.json`, Stufengrenzen `kalibrierung-wetter.json`, für das Bergland Kennzahlen `wbg-fwi-grenze-*-ost` |
 | Verdunstung, Wasserbilanz (`ereignisse/wasserbilanz.js`) | FAO-56, Allen u. a. 1998 | `ereignisse/formeln.json` |
 | Sonne und Mond (`gelaende/himmel.js`) | U.S. Naval Observatory; Schlyter | `gelaende/himmel.json` |
 

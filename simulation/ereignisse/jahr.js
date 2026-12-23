@@ -14,7 +14,7 @@ import { grossschnee, mittelsturm, grundlastFaktor, nonneJahr, nonneBestand, spa
 import { escheBestand } from './weitere.js';
 import { regionKaeferStart, regionKaeferJahr, grundlastSturmholzRegion, kaeferBestand } from './kaefer.js';
 import { duerreStress, duerreBestand, zuwachsfaktor } from './duerre.js';
-import { brandBestand } from './brand.js';
+import { brandBestand, brandzahlAusWitterung } from './brand.js';
 import { sortiert, restListe, volumenFunktion } from './hilfen.js';
 import { annahme } from './kennzahlen.js';
 
@@ -203,7 +203,7 @@ export function bestandSommer({ bestand, winter, info, kontext = {}, zustand = {
     liegendFichte, sanierung: aktionen.sanierung ?? null, nester, bruchFichte,
   });
   const duerre = duerreBestand({ ...gemein, D: info.duerre.D, htiAusloeser: info.duerre.htiAusloeser ?? null, kontext: ktx });
-  const brand = brandBestand({ ...gemein, hti: info.htiGefahr ?? htiGefahr(info.witterung.hti) });
+  const brand = brandBestand({ ...gemein, hti: info.htiGefahr ?? htiGefahr(info.witterung.hti), jeTausendHa: brandzahlAusWitterung(info.witterung, ktx.hoehenstufe) });
   const esche = escheBestand({ ...gemein, kontext: ktx });
   const nonne = nonneBestand({ ...gemein, lage: info.nonne ?? null, kontext: ktx });
 

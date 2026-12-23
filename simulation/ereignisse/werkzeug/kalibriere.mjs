@@ -6,19 +6,24 @@
 //   node simulation/ereignisse/werkzeug/kalibriere.mjs --pruefen  nur prüfen, ob die Datei aktuell ist
 // Mit --tageswetter zusätzlich: eigener Käfersatz für Witterungsjahre mit Generationen aus Tageswerten
 // (kalibrierung-tageswetter.json); Beobachtungen, Gewichte und Verfahren sind dieselben.
+// Mit --brandwetter: Niveau der Brandzahl aus dem Brandwetter (kalibrierung-brandwetter.json), aus dem
+// Tageswetter-Generator mit festen Startwerten; braucht keine Rohdaten.
 // Deterministisch (feste Startwerte, kein Zufall).
 
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import { wert, wahl, reihe, annahme } from '../kennzahlen.js';
+import { wert, wahl, reihe, annahme, kalibriert } from '../kennzahlen.js';
 import { witterungHistorisch } from '../klima.js';
 import { regionAusGeschichte } from '../jahr.js';
 import { duerreStress } from '../duerre.js';
 import { fichtenvorratEfm } from '../kaefer.js';
+import { brandRaten } from '../brand.js';
+import { htiGefahr } from '../klima.js';
 
 const HIER = dirname(fileURLToPath(import.meta.url));
 const ZIEL = join(HIER, '..', 'kalibrierung.json');
+const ZIEL_BRANDWETTER = join(HIER, '..', 'kalibrierung-brandwetter.json');
 const ZIEL_TAGESWETTER = join(HIER, '..', 'kalibrierung-tageswetter.json');
 
 // ---------- Beobachtungen ----------
@@ -127,10 +132,13 @@ export function ueberleben2017bis2025(l) {
   return l.H[2025] / l.H[2017];
 }
 
-/** Fehlermaß (Summe quadrierter Log-Abweichungen); jahre = nur diese Jahre verwenden (Vorhersageprüfung). */
-export function kaeferFehler(P, B = beobachtungKaefer(), ez = einschlagVerzug(B), jahre = null, witterung = witterungHistorisch) {
+/**
+ * Fehlermaß (Summe quadrierter Log-Abweichungen); jahre = nur diese Jahre verwenden (Vorhersageprüfung);
+ * band = WZE-Band auch dann werten, wenn 2017 oder 2025 fehlt; rgMax = Obergrenze der Vermehrung je Generation.
+ */
+export function kaeferFehler(P, B = beobachtungKaefer(), ez = einschlagVerzug(B), jahre = null, witterung = witterungHistorisch, band = false, rgMax = 30) {
   const Hmax = fichtenvorratEfm() * 1.2;
-  if (!(P.H0 > 5 && P.H0 < Hmax) || P.r0 < 0 || P.rS < 0 || P.rg < 1 || P.rg > 30 || P.lambda < 0 || P.lambda >= 1
+  if (!(P.H0 > 5 && P.H0 < Hmax) || P.r0 < 0 || P.rS < 0 || P.rg < 1 || P.rg > rgMax || P.lambda < 0 || P.lambda >= 1
     || P.m < 0 || P.m > 1 || P.omega < 0 || P.omega > 1 || P.rD < 0 || !(P.kappa >= 0.05 && (P.kappa <= 1000 || P.kappa === Infinity))) return 1e9;
   const l = laufKaefer(P, witterung);
   const o = l.befall;
@@ -144,7 +152,7 @@ export function kaeferFehler(P, B = beobachtungKaefer(), ez = einschlagVerzug(B)
   // ruhige Jahre vor 2018 halb gewichtet (zusammen mit der Grafik oben volles Gewicht)
   for (const [j, v] of Object.entries(B.einschlag)) if (mit(j)) f += (+j < 2018 ? 0.5 : 1) * (lg(schadholzAusBefall(o, +j, ez)) - lg(v)) ** 2;
   // WZE (Stand 3): Überleben durch Käfer und Sturm 2017 → 2025 im Band [0,35; 0,35 ÷ (1 − Nutzungsanteil)]
-  if (B.ueberlebendBand && mit(2025) && mit(2017)) {
+  if (B.ueberlebendBand && (band || (mit(2025) && mit(2017)))) {
     const s = ueberleben2017bis2025(l);
     const { unten, oben } = B.ueberlebendBand;
     f += (B.ueberlebendGewicht ?? 1) * Math.max(0, lg(unten) - lg(s), lg(s) - lg(oben)) ** 2;
@@ -181,11 +189,11 @@ const zuP = (q) => Object.fromEntries(KAEFER_FREI.map((n, i) => [n, n === 'kappa
 /**
  * Käferkalibrierung. jahre: nur diese Jahre im Fehlermaß (Vorhersageprüfung); fest: Parameter festhalten
  * (z. B. { kappa: Infinity } für das Mittelfeldmodell zum Vergleich); B: Beobachtungen (veränderbar für Prüfungen);
- * witterung: Funktion Jahr → Witterungsjahr.
+ * witterung: Funktion Jahr → Witterungsjahr; band, rgMax: siehe kaeferFehler.
  */
-export function kalibriereKaefer({ jahre = null, fest = {}, B = beobachtungKaefer(), starts = null, witterung = witterungHistorisch } = {}) {
+export function kalibriereKaefer({ jahre = null, fest = {}, B = beobachtungKaefer(), starts = null, witterung = witterungHistorisch, band = false, rgMax = 30 } = {}) {
   const ez = einschlagVerzug(B);
-  const f = (q) => kaeferFehler({ ...zuP(q), ...fest }, B, ez, jahre, witterung);
+  const f = (q) => kaeferFehler({ ...zuP(q), ...fest }, B, ez, jahre, witterung, band, rgMax);
   let best = null;
   const S0 = starts ?? (() => {
     const s = [];
@@ -213,7 +221,8 @@ export function kalibriereKaefer({ jahre = null, fest = {}, B = beobachtungKaefe
     vergleich[j] = v;
   }
   return {
-    H0: rund(P.H0, 4), r0: rund(P.r0, 5), rS: rund(P.rS, 5), rg: rund(P.rg, 4), delta: 0, lambda: rund(P.lambda, 4),
+    H0: Math.min(rund(P.H0, 4), Math.floor(fichtenvorratEfm() * 1.2 * 1e4 - 1) / 1e4), // Rundung darf die Obergrenze nicht überschreiten
+    r0: rund(P.r0, 5), rS: rund(P.rS, 5), rg: rund(P.rg, 4), delta: 0, lambda: rund(P.lambda, 4),
     m: rund(P.m, 4), omega: rund(P.omega, 4), rD: rund(P.rD, 4), kappa: Number.isFinite(P.kappa) ? rund(P.kappa, 4) : null,
     rho: rund(P.rho ?? annahme('kaefer-dispositionserneuerung'), 4), // Spielannahme, nicht kalibriert
     einschlag: ez,
@@ -313,18 +322,82 @@ export function kalibriere() {
   };
 }
 
+/**
+ * Vorgaben gegen Überanpassung für den Käfersatz mit Tageswetter (Spielannahme kaefer-tageswetter-eichung): Klumpung κ
+ * wie im bisherigen Satz festgehalten, Vermehrung je Generation höchstens wie im Labor.
+ */
+export function eichvorgabeTageswetter() {
+  const a = annahme('kaefer-tageswetter-eichung');
+  return { fest: { kappa: kalibriert(a.kappa) }, rgMax: wert(a.rg_max) };
+}
+
+/** Startwerte der Suche (κ ist fest und steht nur der Form halber dabei). */
+export function startwerteTageswetter() {
+  const s = [];
+  for (const H0 of [40, 58]) for (const rg of [2, 6]) for (const m of [0.2, 0.8]) s.push([H0, 0.03, 0.4, rg, 0.7, m, 0.3, 15, 0]);
+  return s;
+}
+
 /** Käfersatz für Generationen aus Tageswerten (Zusatzmodul zusatz/tageswetter-dwd/). */
 export async function kalibriereTageswetter() {
   await import('../zusatz/tageswetter-dwd/index.js');
   const { witterungHistorischTageswetter } = await import('../kaeferTageswetter.js');
   return {
-    _hinweis: 'Erzeugt von werkzeug/kalibriere.mjs --tageswetter; nicht von Hand ändern. Käferparameter für Witterungsjahre mit generationenJeStufe.',
+    _hinweis: 'Erzeugt von werkzeug/kalibriere.mjs --tageswetter; nicht von Hand ändern. Käferparameter für Witterungsjahre mit generationenJeStufe; κ festgehalten, rg begrenzt (Spielannahme kaefer-tageswetter-eichung).',
     _lizenz: 'CC BY-SA 4.0',
-    kaefer: kalibriereKaefer({ witterung: witterungHistorischTageswetter }),
+    kaefer: kalibriereKaefer({ witterung: witterungHistorischTageswetter, starts: startwerteTageswetter(), ...eichvorgabeTageswetter() }),
   };
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1] && process.argv.includes('--tageswetter')) {
+/** Landesmittel der Brände je 1.000 ha aus dem Brandwetter eines Witterungsjahrs, Mittel über `laeufe` Wetterverläufe. */
+export async function brandzahlLand(witterung, { laeufe = 40, faktor = 1, gewichte = annahme('brandzahl-landesgewichte') } = {}) {
+  await import('../zusatz/tageswetter-dwd/index.js');
+  const { tageswetter } = await import('../tageswetter.js');
+  const { brandwetter } = await import('../brandwetter.js');
+  const { braendeAusStufen } = await import('../brandzahl.js');
+  const { erzeugeZufall } = await import('../../kern/zufall.js');
+  const [fo, fu] = [wert('wbg-waldflaeche-ost'), wert('wbg-waldflaeche-uebrig')];
+  const anteil = { bergland: fo / (fo + fu) };
+  for (const [r, g] of Object.entries(gewichte)) anteil[r] = g * fu / (fo + fu);
+  const je = Object.fromEntries(Object.keys(anteil).map((r) => [r, 0]));
+  let s = 0;
+  for (let i = 0; i < laeufe; i++) {
+    for (const [r, a] of Object.entries(anteil)) {
+      const n = braendeAusStufen(brandwetter(tageswetter(witterung.jahr, r, erzeugeZufall(1000 * witterung.jahr + i), { witterung }), { region: r }), r, faktor) / laeufe;
+      je[r] += n;
+      s += a * n;
+    }
+  }
+  return { land: s, je };
+}
+
+/** Abgleich des Niveaus: Landesmittel der Sommer 2010–2025 wie im Jahresmodell (rn-waldbrand-je-1000ha-2010-2025-th). */
+export async function kalibriereBrandwetter() {
+  const roh = {};
+  for (let j = 2010; j <= 2025; j++) roh[j] = await brandzahlLand(witterungHistorisch(j));
+  const jahre = Object.keys(roh);
+  const faktor = rund(wert('rn-waldbrand-je-1000ha-2010-2025-th') / (jahre.reduce((s, j) => s + roh[j].land, 0) / jahre.length), 4);
+  return {
+    _hinweis: 'Erzeugt von werkzeug/kalibriere.mjs --brandwetter; nicht von Hand ändern. faktor: Abgleich der Brandzahl aus den Gefahrenstufen auf das Landesmittel 2010–2025 des Jahresmodells.',
+    _lizenz: 'CC BY-SA 4.0',
+    faktor,
+    je_1000_ha: Object.fromEntries(jahre.map((j) => [j, {
+      brandwetter: rund(faktor * roh[j].land, 4), jahresmodell: rund(brandRaten(htiGefahr(witterungHistorisch(+j).hti)).jeTausendHa, 4),
+      ...Object.fromEntries(Object.entries(roh[j].je).map(([r, n]) => [r, rund(faktor * n, 4)])),
+    }])),
+  };
+}
+
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1] && process.argv.includes('--brandwetter')) {
+  const text = JSON.stringify(await kalibriereBrandwetter(), null, 1) + '\n';
+  if (process.argv.includes('--pruefen')) {
+    if (readFileSync(ZIEL_BRANDWETTER, 'utf8') !== text) { console.error('kalibrierung-brandwetter.json ist nicht aktuell'); process.exit(1); }
+    console.log('kalibrierung-brandwetter.json ist aktuell');
+  } else {
+    writeFileSync(ZIEL_BRANDWETTER, text);
+    console.log(`kalibrierung-brandwetter.json geschrieben (Faktor ${JSON.parse(text).faktor})`);
+  }
+} else if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1] && process.argv.includes('--tageswetter')) {
   const text = JSON.stringify(await kalibriereTageswetter(), null, 1) + '\n';
   if (process.argv.includes('--pruefen')) {
     if (readFileSync(ZIEL_TAGESWETTER, 'utf8') !== text) { console.error('kalibrierung-tageswetter.json ist nicht aktuell'); process.exit(1); }

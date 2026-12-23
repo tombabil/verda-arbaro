@@ -1,0 +1,135 @@
+{
+ "_hinweis": "Erzeugt von werkzeug/kalibriere.mjs --brandwetter; nicht von Hand ändern. faktor: Abgleich der Brandzahl aus den Gefahrenstufen auf das Landesmittel 2010–2025 des Jahresmodells.",
+ "_lizenz": "CC BY-SA 4.0",
+ "faktor": 1.2287,
+ "je_1000_ha": {
+  "2010": {
+   "brandwetter": 0.0419,
+   "jahresmodell": 0.0316,
+   "bergland": 0.0702,
+   "becken": 0.039,
+   "huegelland": 0.0345,
+   "kammlage": 0.0153
+  },
+  "2011": {
+   "brandwetter": 0.0352,
+   "jahresmodell": 0.0287,
+   "bergland": 0.0598,
+   "becken": 0.0321,
+   "huegelland": 0.0284,
+   "kammlage": 0.013
+  },
+  "2012": {
+   "brandwetter": 0.039,
+   "jahresmodell": 0.0287,
+   "bergland": 0.0669,
+   "becken": 0.0359,
+   "huegelland": 0.0311,
+   "kammlage": 0.0142
+  },
+  "2013": {
+   "brandwetter": 0.0629,
+   "jahresmodell": 0.0488,
+   "bergland": 0.1128,
+   "becken": 0.0543,
+   "huegelland": 0.048,
+   "kammlage": 0.0208
+  },
+  "2014": {
+   "brandwetter": 0.036,
+   "jahresmodell": 0.0287,
+   "bergland": 0.0611,
+   "becken": 0.0325,
+   "huegelland": 0.0292,
+   "kammlage": 0.0136
+  },
+  "2015": {
+   "brandwetter": 0.0544,
+   "jahresmodell": 0.0494,
+   "bergland": 0.0946,
+   "becken": 0.0506,
+   "huegelland": 0.0426,
+   "kammlage": 0.0192
+  },
+  "2016": {
+   "brandwetter": 0.0579,
+   "jahresmodell": 0.0432,
+   "bergland": 0.1021,
+   "becken": 0.052,
+   "huegelland": 0.0448,
+   "kammlage": 0.0203
+  },
+  "2017": {
+   "brandwetter": 0.0346,
+   "jahresmodell": 0.0344,
+   "bergland": 0.0578,
+   "becken": 0.033,
+   "huegelland": 0.0282,
+   "kammlage": 0.0132
+  },
+  "2018": {
+   "brandwetter": 0.117,
+   "jahresmodell": 0.1529,
+   "bergland": 0.2143,
+   "becken": 0.0992,
+   "huegelland": 0.0859,
+   "kammlage": 0.0401
+  },
+  "2019": {
+   "brandwetter": 0.0797,
+   "jahresmodell": 0.1031,
+   "bergland": 0.1416,
+   "becken": 0.0738,
+   "huegelland": 0.0601,
+   "kammlage": 0.0283
+  },
+  "2020": {
+   "brandwetter": 0.048,
+   "jahresmodell": 0.0377,
+   "bergland": 0.0827,
+   "becken": 0.0438,
+   "huegelland": 0.0382,
+   "kammlage": 0.0173
+  },
+  "2021": {
+   "brandwetter": 0.0382,
+   "jahresmodell": 0.0314,
+   "bergland": 0.0641,
+   "becken": 0.0354,
+   "huegelland": 0.0315,
+   "kammlage": 0.0142
+  },
+  "2022": {
+   "brandwetter": 0.0993,
+   "jahresmodell": 0.137,
+   "bergland": 0.181,
+   "becken": 0.087,
+   "huegelland": 0.0729,
+   "kammlage": 0.0341
+  },
+  "2023": {
+   "brandwetter": 0.0443,
+   "jahresmodell": 0.0432,
+   "bergland": 0.0746,
+   "becken": 0.0426,
+   "huegelland": 0.0361,
+   "kammlage": 0.0161
+  },
+  "2024": {
+   "brandwetter": 0.0484,
+   "jahresmodell": 0.0454,
+   "bergland": 0.0834,
+   "becken": 0.045,
+   "huegelland": 0.038,
+   "kammlage": 0.018
+  },
+  "2025": {
+   "brandwetter": 0.0591,
+   "jahresmodell": 0.052,
+   "bergland": 0.1029,
+   "becken": 0.054,
+   "huegelland": 0.0466,
+   "kammlage": 0.0206
+  }
+ }
+}

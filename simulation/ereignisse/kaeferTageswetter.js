@@ -17,14 +17,18 @@ export function meldeGenerationenAn(tabelle) {
   GENERATIONEN = tabelle;
 }
 
-/** Wirksame Generationen einer Höhenstufe: Mittel über schattige bis besonnte, kühlere bis wärmere Lagen. */
-export function generationenDerLage(tage, hoehenstufe) {
-  const { weg, strahlungsanteil, abstand_k } = annahme('kaefer-tageswetter-rinde');
+/**
+ * Wirksame Generationen einer Höhenstufe: Mittel über kühlere bis wärmere Lagen. Vorgabe ist Rinde = Luft (geschlossener
+ * Bestand); mit dem Weg 'besonnt' zusätzlich über die Einstrahlungsanteile.
+ * @param {{ weg, strahlungsanteil, abstand_k }} [r] Rindenweg statt der Spielannahme (für Vergleiche)
+ */
+export function generationenDerLage(tage, hoehenstufe, r = annahme('kaefer-tageswetter-rinde')) {
+  const anteile = r.weg === 'besonnt' ? r.strahlungsanteil : [null];
   let s = 0;
-  for (const a of strahlungsanteil) {
-    for (const k of abstand_k) s += buchdruckerPhaenologie(tage, { hoehenstufe, rinde: weg, strahlungsanteil: a, offsetK: k }).generationen.wirksam;
+  for (const a of anteile) {
+    for (const k of r.abstand_k) s += buchdruckerPhaenologie(tage, { hoehenstufe, rinde: r.weg, ...(a == null ? {} : { strahlungsanteil: a }), offsetK: k }).generationen.wirksam;
   }
-  return s / (strahlungsanteil.length * abstand_k.length);
+  return s / (anteile.length * r.abstand_k.length);
 }
 
 /**
