@@ -4,14 +4,14 @@ thema: wild-jagd
 status: belegt
 stand: 2026-12-23
 geltung: Thüringen
-quellen: [thjgavo-2026, tlt-2023-drs-7-7755-rotwild, tlt-2023-drs-7-8489-rehwildstrecke, tlt-2017-drs-6-4860-jagd-suedthueringen, djv-2026-jahresstrecken-laender, andersen-1953-reh-kaloe-totalabschuss, gaillard-2000-fitness-populationsdynamik-grossherbivoren, bobek-2021-drueckjagd-dichte-wildschwein-polen, ebert-2012-wildschwein-kot-dna-pfaelzerwald, enetwild-2026-schwarzwild-dichtemodell, enetwild-2026-wiederkaeuer-dichtemodell, flajsman-2017-reh-koerpermasse-fruchtbarkeit, melis-2013-rehsterblichkeit-luchs-fuchs-jagd, vetter-2020-wildschwein-klima-populationsmodell, carpentier-2026-reh-luchs-matrixmodell, ljv-th-2026-jagdstrecke-2025-26, bauernzeitung-2026-jagdstrecke-th, djv-2023-wild-bericht-2021, djv-2021-wild-bericht-2019, djv-2025-wild-bericht-2023, mueller-2014-jagdgesetzgebung-thueringen, nlp-hainich-2026-losung-schwarzwild, wuh-2019-schwarzwild-hainich, lazbw-schwarzwild-biologie-management, pegel-2000-rehwildprojekt-borgerhau, panzacchi-2007-fuchs-rehkitz-diss, tud-2018-rehdichte-ziegelroda]
+quellen: [thjgavo-2026, tlt-2023-drs-7-7755-rotwild, tlt-2023-drs-7-8489-rehwildstrecke, tlt-2017-drs-6-4860-jagd-suedthueringen, djv-2026-jahresstrecken-laender, andersen-1953-reh-kaloe-totalabschuss, gaillard-2000-fitness-populationsdynamik-grossherbivoren, bobek-2021-drueckjagd-dichte-wildschwein-polen, ebert-2012-wildschwein-kot-dna-pfaelzerwald, enetwild-2026-schwarzwild-dichtemodell, enetwild-2026-wiederkaeuer-dichtemodell, flajsman-2017-reh-koerpermasse-fruchtbarkeit, melis-2013-rehsterblichkeit-luchs-fuchs-jagd, vetter-2020-wildschwein-klima-populationsmodell, carpentier-2026-reh-luchs-matrixmodell, ljv-th-2026-jagdstrecke-2025-26, bauernzeitung-2026-jagdstrecke-th, djv-2023-wild-bericht-2021, djv-2021-wild-bericht-2019, djv-2025-wild-bericht-2023, mueller-2014-jagdgesetzgebung-thueringen, nlp-hainich-2026-losung-schwarzwild, wuh-2019-schwarzwild-hainich, lazbw-schwarzwild-biologie-management, pegel-2000-rehwildprojekt-borgerhau, panzacchi-2007-fuchs-rehkitz-diss, tud-2018-rehdichte-ziegelroda, fruzinski-labudzki-1982-reh-demographie-zielonka, kaluzinski-1982-feldrehe-czempin, waeber-stubbe-2005-feldreh-harzvorland, siefke-stubbe-2012-mortalitaet-schalenwild, gaertner-1996-rotwild-nordwestlicher-thueringer-wald, eckhardt-gaertner-2002-rotwild-thueringer-wald, ahrens-dobias-2004-schalenwild-brandenburg, enetwild-2022-wildschwein-demographie-europa, gamelon-2021-wildschwein-mast-demographie]
 ---
 
 # Wildzuwachs, Abschussgliederung und Jagdstrecken in Thüringen
 
 ## Kurzfassung
 
-Für die Abschussplanung rechnet Thüringen mit festen Zuwachsraten: Rot-, Dam- und Muffelwild 75 %, Rehwild 120 % des weiblichen Frühjahrsbestands pro Jahr. Das sind Planungsgrößen der Verordnung, keine gemessenen Werte. Die Rotwildstrecke lag 2014/15 bis 2021/22 zwischen rund 5.500 und 6.300 Stück im Jahr, davon drei Viertel bis mehr als vier Fünftel aus den Einstandsgebieten. Beim Rehwild sind es rund 41.000 bis 43.000 Stück im Jahr (2020/21 bis 2022/23) und 45.366 im Jagdjahr 2025/26. Landesweite Wilddichten (Tiere je 100 ha) wurden für Thüringen nicht gefunden; Einzelwerte aus der Losungszählung 1997/98 (Rotwild 3,7 je 100 ha in den Rotwildgebieten) und der Kotgenetik im Nationalpark Hainich 2018 (rund 3,4 Rothirsche und rund 12 Wildschweine je 100 ha) stehen in `bestandsschaetzung-verfahren.md` (Ergänzung 21.12.2026).
+Für die Abschussplanung rechnet Thüringen mit festen Zuwachsraten: Rot-, Dam- und Muffelwild 75 %, Rehwild 120 % des weiblichen Frühjahrsbestands pro Jahr. Das sind Planungsgrößen der Verordnung, keine gemessenen Werte; beim Reh liegen alle gefundenen Messungen deutlich darunter (45 bis 95 %). Die Rotwildstrecke lag 2014/15 bis 2021/22 zwischen rund 5.500 und 6.300 Stück im Jahr, davon drei Viertel bis mehr als vier Fünftel aus den Einstandsgebieten. Beim Rehwild sind es rund 41.000 bis 43.000 Stück im Jahr (2020/21 bis 2022/23) und 45.366 im Jagdjahr 2025/26. Landesweite Wilddichten (Tiere je 100 ha) wurden für Thüringen nicht gefunden; Einzelwerte aus der Losungszählung 1997/98 (Rotwild 3,7 je 100 ha in den Rotwildgebieten) und der Kotgenetik im Nationalpark Hainich 2018 (rund 3,4 Rothirsche und rund 12 Wildschweine je 100 ha) stehen in `bestandsschaetzung-verfahren.md` (Ergänzung 21.12.2026).
 
 ## Grundlagen
 
@@ -112,6 +112,33 @@ Zum Vergleich: Vier deutsche Gebiete mit Kamerafallen kamen auf 2,3–3,4 Sauen 
 
 Auch der Zuwachs selbst war kleiner als die Verordnung annimmt: 0,95 Kitze je weibliches Stück einschließlich Schmalrehe statt 1,20 [pegel-2000-rehwildprojekt-borgerhau, S. 59–65]. Bei gleicher Strecke spricht das eher für mehr Rehe als für geringere Verluste. Mit einem Überleben von 76 bis 78 % wären es rund 6,7 bis 6,9 statt 5,5 Rehe je 100 ha (eigene Rechnung). Die gemessene Dichte im Ziegelrodaer Forst liegt allerdings darunter. Entschieden ist die Frage damit nicht.
 
+**Zuwachs beim Reh: Messungen gegen Verordnung (Ergänzung 23.12.2026, zweite Runde).** Bezogen auf alle weiblichen Tiere des Frühjahrs einschließlich Schmalrehe:
+
+| Ort | Zuwachs | Kitzverlust | Dichte (Rehe/100 ha, Frühjahr) | Quelle |
+|---|---|---|---|---|
+| Thüringer Verordnung | 120 % | bis zur Jagdzeit schon abgezogen | – | [thjgavo-2026, § 18] |
+| Schwäbische Alb | 95 % | 24 % bis 1. September | 41–81 (Wald) | [pegel-2000-rehwildprojekt-borgerhau, S. 52, S. 59–65] |
+| Wald bei Posen, 1975–1980 | 66,5 % (61–76) | 37,6 % bis November | 17–25 | [fruzinski-labudzki-1982-reh-demographie-zielonka, S. 367–370] |
+| Feldflur bei Czempiń, 1966–1980 | 56 % bis Ende März | 56 % bis Frühjahr | 7 | [kaluzinski-1982-feldrehe-czempin, S. 392, Tab. 8] |
+| Feldflur Harzvorland, 2001/02 | mindestens 45 % | rund 55 %, gerechnet | 0,6–5,5 | [waeber-stubbe-2005-feldreh-harzvorland, S. 354–355] |
+
+Die Werte enden zu verschiedenen Zeiten im Jahr. Keine Messung erreicht die Verordnung, auch nicht bei Dichten wie in der Thüringer Rückrechnung. Mit den Messungen aus Alb und Posen ergäben sich aus der Thüringer Strecke 7 bis 10 statt 5,5 Rehe je 100 ha (eigene Rechnung, `wd-reh-dichte-th-zuwachs-gemessen`). Dagegen stehen die 3,95 gemessenen Rehe im Ziegelrodaer Forst. Ein Kitzüberleben von 95 %, wie es das Rehmodell braucht, ist als Mittelwert nirgends gemessen.
+
+**Wie viele Todesfälle erscheinen in der Strecke?** Von markierten Tieren, die starben, lag nur etwa die Hälfte auf der Strecke [siefke-stubbe-2012-mortalitaet-schalenwild, S. 255, Tab. 2]:
+
+| Wildart, Gebiet | erlegt | als Fallwild gefunden | Verbleib unbekannt |
+|---|---|---|---|
+| Rehwild, Hakel (320) | 50,9 % | 15,6 % | 33,4 % |
+| Rotwild, Westharz (281) | 52,7 % | 17,1 % | 30,2 % |
+| Damwild, Hakel (292) | 43,5 % | 17,1 % | 39,4 % |
+| Schwarzwild, vier Gebiete (1.920) | 39,9 %, nach Meinung der Autoren eher 40–45 % | – | – |
+
+Die Thüringer Strecke enthält gemeldetes Fallwild. Sie würde danach bei Reh und Rotwild gut zwei Drittel aller Todesfälle erfassen. Das ist eher eine Untergrenze: Markierte Tiere wurden zum Teil geschont, und Abwanderung und verlorene Marken zählen als unbekannter Verbleib. Wer den Bestand allein aus Strecke und Verordnungszuwachs zurückrechnet, setzt die unbemerkten Verluste nach Beginn der Jagdzeit auf null und erhält einen Mindestwert.
+
+**Rotwild im Thüringer Wald.** Auch hier gehen die Wege auseinander. Für den nordwestlichen Teil standen 1972–1988 rund 200 gezählten Stück rund 330 erlegte im Jahr gegenüber; zurückgerechnet waren es im Mittel 1.400, knapp 8 je 100 ha [gaertner-1996-rotwild-nordwestlicher-thueringer-wald, S. 53–54]. Für den ganzen Großraum ergaben die Strecken 1995/96–1999/2000 rund 14.000 bis 15.000 Stück [eckhardt-gaertner-2002-rotwild-thueringer-wald, S. 159], das sind 7 bis 8 je 100 ha Bewirtschaftungsfläche (eigene Rechnung). Die Losungszählung 1997/98 kam im Mittel aller Thüringer Rotwildgebiete auf 3,7 je 100 ha (siehe `bestandsschaetzung-verfahren.md`). Beide Rückrechnungen nehmen 30 % nutzbaren Zuwachs des Gesamtbestands an, also 60 % der weiblichen Tiere; die Verordnung setzt 75 %.
+
+**Schwarzwild, weitere Vergleichswerte.** Losungszählungen in zwei Brandenburger Oberförstereien ergaben in drei Wintern 1,5, 2,6 und 3,7 Sauen je 100 ha [ahrens-dobias-2004-schalenwild-brandenburg, S. 132–133, eigene Umrechnung]. Die Thüringer Rückrechnung (2,3) liegt in diesem Bereich. Im Mittel europäischer Studien sterben 56 % eines Bestands im Jahr durch Jagd und 35,5 % natürlich, mit Spannen von fast 0 bis 100 % [enetwild-2022-wildschwein-demographie-europa, Tab. 12]. In bejagten Beständen in Frankreich und Italien blieb der Bestand mit und ohne Eichelmast etwa gleich (Faktor 0,93 bis 1,12); die Mast wirkte vor allem über den Anteil trächtiger Bachen [gamelon-2021-wildschwein-mast-demographie, S. 12–13]. Einen deutschen Nettozuwachs liefert keine dieser Arbeiten.
+
 ## Streitpunkte
 
 - Die Zuwachsraten der Verordnung sind Konventionen. Tatsächliche Zuwachsraten hängen von Lebensraum, Witterung und Prädatoren ab; dafür wurden keine Thüringer Messungen gelesen. Zum Vergleich: Beim dänischen Totalabschuss auf Kalø (1950) trugen Ricken über zwei Jahre im Mittel 1,8 Kitze, alle 46 untersuchten Ricken waren trächtig; der Autor errechnete einen theoretischen Zuwachs von 62 % des Gesamtbestands im Jahr und eine Abwanderung von 60–80 Rehen im Jahr, weil vorher nur rund 16 Rehe jährlich erlegt worden waren [andersen-1953-reh-kaloe-totalabschuss, S. 139–144, Zusammenfassung]. Bei 122 weiblichen unter 213 Rehen entspricht das grob 110 % des weiblichen Bestands (eigene Rechnung), also der Größenordnung der Thüringer Regel. Über viele Arten großer Pflanzenfresser überleben im Mittel nur rund 52 % der Jungtiere das erste Jahr, erwachsene Weibchen zu rund 87 %; die Schwankung des Zuwachses geht vor allem auf die Jungtiere zurück (beim Reh in Chizé 94 %) [gaillard-2000-fitness-populationsdynamik-grossherbivoren, S. 372–376, Tab. 2].
@@ -123,7 +150,7 @@ Die Abschusshöhe muss mindestens den Zuwachs abschöpfen, sonst wächst der Bes
 
 ## Bedeutung für die Simulation
 
-- Bestandsmodell: Zuwachs = Rate × weiblicher Frühjahrsbestand (Rehwild 1,2; Rot-, Dam-, Muffelwild 0,75); Kennungen `jagd-zuwachsrate-*-th`.
+- Bestandsmodell: Zuwachs = Rate × weiblicher Frühjahrsbestand (Rehwild 1,2; Rot-, Dam-, Muffelwild 0,75); Kennungen `jagd-zuwachsrate-*-th`. Das ist die amtliche Planungsrechnung. Für einen biologischen Bestand taugen eher Zuwächse von 0,65 bis 0,95 beim Reh und eigene unbemerkte Verluste; beides hebt den Bestand, der zur selben Strecke gehört (Kennungen `wd-reh-zuwachs-*`, `wd-*-anteil-tote-auf-strecke`).
 - Abschussgliederung als Verteilung auf Klassen; Kennungen `jagd-abschussgliederung-*`.
 - Rehwildstrecke 2,9 (Landesmittel) bzw. 6 Stück je 100 ha und Jahr als Kalibrierwerte für normale bzw. waldorientierte Bejagung (Schätzung).
 
@@ -131,4 +158,6 @@ Die Abschusshöhe muss mindestens den Zuwachs abschöpfen, sonst wächst der Bes
 
 - Amtlicher Bericht des Ministeriums zu den Jagdstrecken; bisher liegen Verbandstabellen vor.
 - Gemessene Wilddichten in bejagten Thüringer Revieren; Ergebnis der zweiten Losungszählung im Nationalpark Hainich.
-- Messwerte zu Zuwachsraten aus mitteleuropäischer Wildforschung statt Verordnungswerten; gelesen sind bisher nur der dänische Totalabschuss von 1950 und eine internationale Übersicht (siehe Streitpunkte).
+- Zuwachs des Rehs bei 4 bis 8 Tieren je 100 ha im Mittelgebirgswald; die Messungen stammen aus Feldfluren oder sehr dichten Beständen.
+- Gemessener Nettozuwachs von Schwarzwild und gemessener Kälberzuwachs von Rotwild in Deutschland.
+- Warum Losungszählung und Streckenrückrechnung beim Rotwild im Thüringer Wald um 1998 fast um das Doppelte auseinanderliegen.
