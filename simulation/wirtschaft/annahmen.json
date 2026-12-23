@@ -424,7 +424,7 @@
  },
  {
   "id": "sa-stammholzausbeute",
-  "regel": "Von jedem nach Maß stammholztauglichen Abschnitt (Mindestzopf, Mindestklasse, Laubholz bis Kronenansatz) wird nur der Anteil ausbeute_prozent[<gruppe>] als Stammholz verkauft; der Rest wird Raumholz und durchläuft wie das übrige Raumholz nicht verwertetes Derbholz, Raumübermaß und die Aufteilung in Industrie- und Energieholz. Der Anteil gilt gleich für alle Abschnitte eines Baums, alle Durchmesser und alle Schadursachen. Zuordnung der Baumarten des Kerns zu den Holzartengruppen der Einschlagsstatistik in `wert`. Ausbeute je Holzartengruppe in `ausbeute_prozent`.",
+  "regel": "Von jedem nach Maß stammholztauglichen Abschnitt (Mindestzopf, Mindestklasse, Laubholz bis Kronenansatz) wird nur der Anteil ausbeute_prozent[<gruppe>] als Stammholz verkauft; der Rest wird Raumholz und durchläuft wie das übrige Raumholz nicht verwertetes Derbholz, Raumübermaß und die Aufteilung in Industrie- und Energieholz. Der Anteil gilt gleich für alle Abschnitte eines Baums, alle Durchmesser und alle Schadursachen. Zuordnung der Baumarten des Kerns zu den Holzartengruppen der Einschlagsstatistik in `wert`. Ausbeute je Holzartengruppe in `ausbeute_prozent`; mit eingeschaltetem Zusatzmodul Schaftform in `ausbeute_prozent_zusatz_schaftform` (ebenso eingestellt, Werkzeug werkzeug/stammholzausbeute.mjs --schaftform).",
   "wert": {
    "fichte": "fichte",
    "tanne": "fichte",
@@ -440,6 +440,12 @@
    "fichte": 85.1,
    "kiefer": 91.1,
    "buche": 62.6,
+   "eiche": 100.0
+  },
+  "ausbeute_prozent_zusatz_schaftform": {
+   "fichte": 84.2,
+   "kiefer": 94.1,
+   "buche": 66.4,
    "eiche": 100.0
   },
   "begruendung": "Stand 4. Mit der belegten Durchmesserverteilung der Thüringer Nutzung 2012–2022 (BWI-Probebäume) sortierte das Modul nach Maß 88 % (Fichte-Gruppe), 78 % (Kiefer/Lärche), 54 % (Buche-Gruppe) und 35 % (Eiche) Stammholz, die Thüringer Einschlagsstatistik derselben Jahre weist 75 / 69 / 35 / 34 % aus. Der Abstand liegt also nicht an zu starken Hiebsdurchmessern, sondern daran, dass nicht jeder maßgerechte Abschnitt als Stammholz verkauft wird (Güte, Fäule, Krümmung, Schadholz, Marktlage). Welche Abschnitte das sind, sagt keine frei zugängliche Quelle; belegt ist nur die Summe je Holzartengruppe. Daher: ein Anteil je Gruppe, gleich verteilt über die Abschnitte (Spielannahme), Höhe eingestellt an der Statistik (Kennzahlen wm-th-stammholzausbeute-*, eigene Rechnung). Die Güteanteile des verbleibenden Stammholzes bleiben die der Verkaufsmengen (sie beschreiben verkauftes Stammholz). Nicht belegt: Abhängigkeit vom Durchmesser, vom Schadholzanteil und von der Besitzart. Stand 5 (20.12.2026): Neu eingestellt, weil die Gegenprüfung die Einstellwerte der Kennzahlen wm-th-stammholzausbeute-* (84,2 / 87,4 / 61,3 / 96,6 %) gegenüber dem Modulstand als veraltet gekennzeichnet hat (das Modul traf damit an der verdichteten Verteilung nur 74,6 / 66,4 / 33,8 / 32,7 %). Die Kennzahlen werden nicht mehr gelesen; die Werte stehen hier. Einstellung jetzt an der verdichteten, im Repository vorliegenden Verteilung wm-bwi-th-nutzung-bhd-verteilung (Klassenmitten, ein Stellvertreterbaum je Klasse und Art, Bonität 28 m) statt an den 3.852 Einzelbäumen (nicht im Repository): Bisektion, auf eine Nachkommastelle gerundet. Ergebnis 85,1 / 91,1 / 62,6 / 100 % (Modell 75,3 / 69,0 / 34,5 / 33,75 % gegen Ziel 75,3 / 69,0 / 34,5 / 34,1 %). Eiche: Ziel nicht erreichbar; selbst wenn jeder maßgerechte Abschnitt Stammholz wird, liefert die Eichen-Aushaltung (Mindestklasse 3a, Kronenansatz mit Buchenkoeffizienten) nur 33,75 %; eine Ausbeute von 100 % ist kein Befund über die Eiche, sondern zeigt die Schwäche der Aushaltung (Toleranz der Prüfung ±5 Punkte eingehalten).",
@@ -702,6 +708,86 @@
    "bt-aufwand-pw-500-1000",
    "bt-aufwand-pw-ab-1000",
    "bt-vak-je-betrieb-2012"
+  ]
+ },
+ {
+  "id": "sa-erntezeit",
+  "wert": {
+   "lohnstunden_je_mas": {
+    "harvester": 1.3,
+    "forwarder": 1.1
+   },
+   "seillinie": {
+    "laenge_m": 200,
+    "stuetzen": 1,
+    "flaeche_ha": 0.6
+   },
+   "schlepper_index": "hk-kostenindex-holzernte-motormanuell-2004-2023"
+  },
+  "regel": "Arbeitszeit eines Hiebs (erntezeit.js). Zuordnung: harvester = Harvester und Forwarder; motormanuell = Fällen und Aufarbeiten von Hand und Rücken mit Schlepper; seilkran = Kombiseilgerät. Mit Zusatzmodul Erntezeit gelten dessen Zeiten, ohne die Leistungszahlen der Wissensbasis (Leistungstafel Bayern 2011 mit lohnstunden_je_mas Arbeitsstunden je Maschinenstunde; motormanuelle Aufarbeitung Bayern 1999; Rückeleistung Forstspezialschlepper Bayern 1998; Gebirgsharvester FVA). Pferd und, ohne Zusatzmodul, Seilkran: keine Zeit. Seillinie: Länge, Stützen und erschlossene Fläche je Aufstellung. Durchmesser und Stückmassen außerhalb des Modellbereichs werden auf den Rand gesetzt. Kostenvergleich: Stunden × Sätze (Harvester 2023 und Forwarder einschließlich Fahrer; Schlepper 2004 einschließlich Fahrer, mit schlepper_index fortgeschrieben; Waldarbeit Bayern 2024; Motorsäge ohne eigenen Satz).",
+  "begruendung": "Lohnstunden je Maschinenstunde: Anmerkung der Kennzahlen ve-hf-maschinenkosten-harvester und -forwarder (1,3 bzw. 1,1 Lohnstunden). Die Maße der Seillinie sind nicht belegt; sie bestimmen nur den Anteil von Auf- und Abbau. Die Pferdeleistung der Wissensbasis (ve-pferd-leistung) gilt nur für Stangenholz und für das ganze Team und wird deshalb nicht übertragen. Die Zeiten des Zusatzmoduls stammen für Harvester, Forwarder, Schlepper und motormanuelle Ernte aus deutschen Forstverwaltungen, für Seilgeräte aus der Schweiz; die Erntekosten des Moduls werden daraus nicht berechnet.",
+  "status": "spielannahme",
+  "ersetzen_durch": "Arbeitszeitstudien oder Unternehmerleistungen aus Thüringen je Verfahren und Stückmasse.",
+  "kennungen": [
+   "ve-hf-leistung-harvester-sv-0-13",
+   "ve-hf-leistung-forwarder-sv-0-13",
+   "ve-mm-leistung-aufarbeitung-hgt",
+   "ve-mm-leistung-schlepper-bhd-15",
+   "ve-fva-produktivitaet-gebirgsharvester",
+   "wm-hf-dienstleistungssatz-harvester-2023",
+   "hk-hf-systemkosten-tragschlepper-2011",
+   "hk-cremer-stundensatz-forstspezialschlepper-2008",
+   "hk-lwf-gesamtlohnkosten-koerperschaftswald-bayern-2024"
+  ]
+ },
+ {
+  "id": "sa-kalamitaet-kosten",
+  "wert": {
+   "ausmass": "bestand"
+  },
+  "regel": "Mit Zusatzmodul Kalamität werden die Erntekosten von Hieben mit dem Merkmal schadholz mit dessen Kostenfaktor für das Ausmaß `ausmass` vervielfacht (Schaden an einem Bestand: 1,15). Der Hieb kann das Ausmaß mit schadausmass selbst angeben. Der Erlösfaktor des Zusatzmoduls wird nicht angewandt. Ohne Zusatzmodul: kein Zuschlag.",
+  "begruendung": "Mehrkosten sind belegt: 3,9 €/Efm bundesweit 2018–2020 (fc-q-mehrkosten-aufarbeitung-kalamitaet) und 3–4 €/fm in Thüringen 2018 (fc-k-erntekosten-zuschlag-kalamitaet-2018); bei Erntekosten um 22–31 €/Fm ergibt der Faktor 1,15 rund 3,3–4,6 €/Fm. Der Erlös ist im Spiel schon doppelt gemindert (Preisfaktor des Betriebsmoduls für den Markt, sa-schadholz-guete für die Qualität); ein weiterer Faktor würde doppelt zählen.",
+  "status": "spielannahme",
+  "kennungen": [
+   "fc-q-mehrkosten-aufarbeitung-kalamitaet",
+   "fc-k-erntekosten-zuschlag-kalamitaet-2018"
+  ]
+ },
+ {
+  "id": "sa-alterswertfaktor",
+  "wert": {
+   "fichte": [
+    0.659,
+    0.457,
+    0.547,
+    -0.663
+   ],
+   "kiefer": [
+    0.782,
+    0.555,
+    0.139,
+    -0.476
+   ],
+   "buche": [
+    0.879,
+    0.668,
+    -0.253,
+    -0.294
+   ],
+   "eiche": [
+    0.9,
+    0.666,
+    -0.28,
+    -0.286
+   ]
+  },
+  "regel": "Alterswertfaktor f(x) = c1·x + c2·x² + c3·x³ + c4·x⁴ mit x = Alter / Umtriebszeit, f(1) = 1 (bestandeswert.js). Zuordnung nach Anlage 8 der sächsischen Richtlinien: Fichte auch Tanne und Douglasie, Kiefer auch Lärche, Buche auch übriges Laubholz außer Eiche.",
+  "begruendung": "Eigene Ausgleichsrechnung an die Tafeln der sächsischen Waldwertermittlungsrichtlinien 2000 (Anlage 8), die danach bundesweit eingeführt sind. Die Tafelwerte verschiedener Umtriebszeiten fallen über x auf eine Kurve. Größte Abweichung 0,004, im Mittel 0,001 (3.270 Tafelwerte).",
+  "status": "spielannahme",
+  "kennungen": [
+   "kauf-alterswertfaktor-fichte-u100-a60",
+   "kauf-alterswertfaktor-buche-u140-a80",
+   "kauf-alterswertfaktor-eiche-u180-a100"
   ]
  }
 ]

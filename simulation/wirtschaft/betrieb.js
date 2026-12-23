@@ -10,6 +10,7 @@
 import { sortiereBaum, summen, fasseZusammen, artInfo } from './sortierung.js';
 import { erloese, stockerloese } from './erloese.js';
 import { erntekosten, vermarktungskosten, massnahmenkosten, fixkosten, steuerhinweis } from './kosten.js';
+import { erntezeitHieb } from './erntezeit.js';
 import { antrag } from './foerderung.js';
 
 export const AUSGABEGRUPPEN = ['holzernte', 'vermarktung', 'kultur', 'schutz', 'pflege', 'wege', 'fixkosten', 'sonstige'];
@@ -75,6 +76,8 @@ export function buendle(baeume, flaeche, { bhdKlasse = 1, hoehenKlasse = 1 } = {
  *   Neu und zusätzlich (Stand 2): marktzustand (siehe erloese.marktfaktor), schadursache/kaeferstadium (für Bäume ohne
  *   eigenes Merkmal ursache), rotfaeuleAnteil (Anteil rotfauler Stämme bei Nadelholz ohne eigenes Merkmal rotfaul),
  *   einzelbaum: true sortiert jeden Baum einzeln statt über Stellvertreter (sa-stellvertreter-hieb).
+ *   Mit Zusatzmodulen: schadholz (true: Kostenfaktor des Moduls Kalamität), schadausmass? (dessen Ausmaß); das Modul
+ *   Erntezeit ergänzt das Ergebnis um `erntezeit` (nicht beim Stockverkauf).
  */
 export function hiebAuswerten(zahlen, h) {
   let liste = h.entnommen;
@@ -92,11 +95,11 @@ export function hiebAuswerten(zahlen, h) {
   const absatz = h.absatz ?? 'aufgearbeitet';
   if (!ABSATZWEGE.includes(absatz)) throw new Error(`Wirtschaftsmodul: unbekannter Absatzweg „${absatz}“ (erlaubt: ${ABSATZWEGE.join(', ')}).`);
   const erlAuf = erloese(posten, { zahlen, preisFaktor: h.preisFaktor ?? 1, marktzustand: h.marktzustand ?? null });
-  const ekAuf = erntekosten(sortiert, { zahlen, verfahren: h.verfahren ?? null, gelaende: h.gelaende ?? {}, kostenFaktor: h.kostenFaktor ?? 1 });
+  const ekAuf = erntekosten(sortiert, { zahlen, verfahren: h.verfahren ?? null, gelaende: h.gelaende ?? {}, kostenFaktor: h.kostenFaktor ?? 1, kostenFaktorJe: kalamitaetsKosten(zahlen, h) });
   const s = summen(sortiert);
   if (absatz === 'stockverkauf') return stockverkauf(zahlen, h, posten, s, erlAuf, ekAuf);
   const vk = h.provisionProzent != null ? vermarktungskosten(zahlen, erlAuf.summe, h.provisionProzent) : 0;
-  return {
+  const ergebnis = {
     bestand: h.bestand,
     absatz,
     mengen: s,
@@ -106,6 +109,21 @@ export function hiebAuswerten(zahlen, h) {
     erntekostenfrei: erlAuf.summe - ekAuf.summe - vk,
     erntekostenfreiJeFm: s.verkauf > 0 ? (erlAuf.summe - ekAuf.summe - vk) / s.verkauf : 0,
   };
+  if (zahlen.zusatzmodul('erntezeit')) {
+    ergebnis.erntezeit = erntezeitHieb(sortiert, { zahlen, verfahren: h.verfahren ?? null, gelaende: h.gelaende ?? {}, flaeche: h.flaeche });
+  }
+  return ergebnis;
+}
+
+/**
+ * Kostenfaktor der Schadholzaufarbeitung (Zusatzmodul Kalamität, sa-kalamitaet-kosten): nur bei Hieben mit schadholz: true.
+ * Der Erlösfaktor des Moduls wird bewusst nicht angewandt; Markt und Güte stecken schon in Preisfaktor und Schadholzgüte.
+ */
+function kalamitaetsKosten(zahlen, h) {
+  const mod = zahlen.zusatzmodul('kalamitaet');
+  if (!mod || !h.schadholz) return null;
+  const ausmass = h.schadausmass ?? zahlen.eintrag('sa-kalamitaet-kosten').wert.ausmass;
+  return (e) => mod.kalamitaet(e.art, h.schadursache ?? null, ausmass)?.kostenFaktor ?? 1;
 }
 
 /** Absatzwege eines Hiebs (Stand 7): selbst aufarbeiten und verkaufen (bisher einziger Weg) oder auf dem Stock verkaufen. */

@@ -1,0 +1,19 @@
+{
+ "herkunft": "woodValuationDE (Fuchs, Husmann, v. Bodelschwingh, Koster, Staupendahl, Offer, Möhring, Paul), Stand 3a5c020 vom 24.07.2024, MIT; Tafel calamity.factors in data-raw/paramsWoodValue.R. Nur Faktoren und Quellenangaben übernommen, Bezeichnungen übersetzt.",
+ "lizenz": "MIT",
+ "spalten": ["erlösfaktor nadel", "erlösfaktor laub", "kostenfaktor nadel", "kostenfaktor laub", "kostenzuschlag nadel €/m³", "kostenzuschlag laub €/m³"],
+ "faktoren": {
+  "none": { "werte": [1, 1, 1, 1, 0, 0], "quelle": null },
+  "calamity.dieter.2001": { "werte": [0.5, 0.5, 0.5, 0.5, 0, 0], "quelle": "Dieter 2001, doi 10.1016/S1389-9341(01)00045-4", "hinweis": "Annahme zum erntekostenfreien Erlös; Erlös- und Kostenfaktor nur zusammen verwenden." },
+  "fire.small.moellmann.2017": { "werte": [0.56, null, 1.17, null, 0, null], "quelle": "Möllmann und Möhring 2017, doi 10.1007/s13595-017-0670-x", "hinweis": "Befragung von Forstbetrieben; nur Qualitätsverlust, kein Marktdruck." },
+  "fire.large.moellmann.2017": { "werte": [0.56, null, 1.09, null, 0, null], "quelle": "Möllmann und Möhring 2017, doi 10.1007/s13595-017-0670-x", "hinweis": "Befragung von Forstbetrieben; nur Qualitätsverlust, kein Marktdruck." },
+  "storm.small.moellmann.2017": { "werte": [0.85, 0.79, 1.21, 1.24, 0, 0], "quelle": "Möllmann und Möhring 2017, doi 10.1007/s13595-017-0670-x", "hinweis": "Befragung von Forstbetrieben; nur Qualitätsverlust, kein Marktdruck." },
+  "storm.large.moellmann.2017": { "werte": [0.85, 0.79, 1.1, 1.12, 0, 0], "quelle": "Möllmann und Möhring 2017, doi 10.1007/s13595-017-0670-x", "hinweis": "Befragung von Forstbetrieben; nur Qualitätsverlust, kein Marktdruck." },
+  "insects.moellmann.2017": { "werte": [0.78, null, null, null, 0, 0], "quelle": "Möllmann und Möhring 2017, doi 10.1007/s13595-017-0670-x", "hinweis": "Befragung von Forstbetrieben; nur Qualitätsverlust, kein Marktdruck." },
+  "ips.fuchs.2022a": { "werte": [0.67, null, 1, null, 2.5, null], "quelle": "Fuchs u. a. 2022a, doi 10.1093/forestry/cpab040", "hinweis": "Fichte, Buchdrucker; Qualitätsverlust." },
+  "ips.timely.fuchs.2022a": { "werte": [0.88, null, 1, null, 7.5, null], "quelle": "Fuchs u. a. 2022a, doi 10.1093/forestry/cpab040", "hinweis": "Fichte, Buchdrucker, rechtzeitig aufgearbeitet." },
+  "stand.damage.fuchs.2022b": { "werte": [0.9, 0.85, 1.15, 1.15, 0, 0], "quelle": "Fuchs u. a. 2022b, doi 10.1016/j.forpol.2022.102738", "hinweis": "Schaden an einem Bestand, Holzmarkt unberührt." },
+  "regional.disturbance.fuchs.2022b": { "werte": [0.66, 0.7, 1.15, 1.15, 0, 0], "quelle": "Fuchs u. a. 2022b, doi 10.1016/j.forpol.2022.102738", "hinweis": "Schaden wirkt auf den regionalen Holzmarkt; Qualität und Markt zusammen." },
+  "transregional.calamity.fuchs.2022b": { "werte": [0.46, 0.7, 1.25, 1.25, 0, 0], "quelle": "Fuchs u. a. 2022b, doi 10.1016/j.forpol.2022.102738", "hinweis": "Schaden wirkt auf den überregionalen Holzmarkt; Qualität und Markt zusammen." }
+ }
+}

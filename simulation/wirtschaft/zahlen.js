@@ -17,9 +17,10 @@ export class FehlendeZahl extends Error {
 }
 
 /**
- * @param {{ parametersatz: object, kennzahlen?: object[], annahmen?: object[] }} quellen
+ * @param {{ parametersatz: object, kennzahlen?: object[], annahmen?: object[], zusatz?: object }} quellen
+ *   zusatz: eingeschaltete Zusatzmodule { schaftform?, erntezeit?, kalamitaet? } (zusatz.js); Vorgabe: keines
  */
-export function erzeugeZahlen({ parametersatz, kennzahlen = [], annahmen = [] }) {
+export function erzeugeZahlen({ parametersatz, kennzahlen = [], annahmen = [], zusatz = {} }) {
   if (!parametersatz || !parametersatz.bloecke) throw new Error('Wirtschaftsmodul: Parametersatz fehlt oder hat kein Feld „bloecke“.');
   const ausSatz = new Map(); // Kennzahl-Kennung → Parameter
   const nachSchluessel = new Map();
@@ -120,5 +121,12 @@ export function erzeugeZahlen({ parametersatz, kennzahlen = [], annahmen = [] })
     return ausSatz.has(kennung);
   }
 
-  return { eintrag, wert, spanne, hat, imSatz, parameter, protokoll };
+  // Zusatzmodule (simulation/ZUSATZMODULE.md): eingeschaltet, solange hier eingetragen
+  let eingeschaltet = { ...zusatz };
+  /** Zusatzmodul einer Aufgabe oder null (dann rechnet der eigene Weg). */
+  const zusatzmodul = (aufgabe) => eingeschaltet[aufgabe] ?? null;
+  /** Ersetzt die Auswahl der Zusatzmodule; ohne Angabe alle aus. */
+  const setzeZusatz = (neu = {}) => { eingeschaltet = { ...neu }; };
+
+  return { eintrag, wert, spanne, hat, imSatz, parameter, protokoll, zusatzmodul, setzeZusatz };
 }

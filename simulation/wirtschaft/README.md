@@ -20,6 +20,10 @@ Prüfungen: `node --test simulation/wirtschaft/test/` (Ergebnisse und Bewertung 
 | `daten.js` | lädt Parametersatz Thüringen, die benötigten Kennzahlendateien und `annahmen.json` |
 | `annahmen.json` | alle Spielannahmen (`sa-…`) mit Begründung |
 | `schaftform.js` | Schaftkurve je Baum, an das Kernvolumen angepasst |
+| `zusatz.js`, `zusatz/` | Zusatzmodule laden und einschalten (Vorgabe: aus); Übersicht in `simulation/ZUSATZMODULE.md` |
+| `erntezeit.js` | Arbeitszeit eines Hiebs (Auskunft), mit Zusatzmodul oder aus Leistungszahlen |
+| `bestandeswert.js` | Bestandeswert nach dem Alterswertfaktorenverfahren (Auskunft) |
+| `werkzeug/stammholzausbeute.mjs` | stellt die Stammholzausbeute an der Einschlagsstatistik ein, mit `--schaftform` für das Zusatzmodul |
 | `sortierung.js` | Aushaltung nach RVR: Stammholz (Güte, Stärkeklasse), Industrie-, Energieholz, Ernteverlust |
 | `erloese.js` | Preise je Sortiment, Erlös, Preisfaktor als Schnittstelle |
 | `kosten.js` | Erntekosten nach Verfahren, Kultur/Schutz/Pflege/Wege, jährliche Fixkosten, Personalkosten großer Betriebe (Auskunft), Steuerhinweis |
@@ -28,7 +32,7 @@ Prüfungen: `node --test simulation/wirtschaft/test/` (Ergebnisse und Bewertung 
 | `kostenbloecke.js` | belegte Kosten und Erlöse für spätere Mechaniken (Bauwerke, Versicherungen, Rechtsstreit, Jagd, Weidehaltung, Nebennutzungen), nur Daten |
 | `jagdkosten.js` | Kosten jagdlicher Vorgänge (Stand 9): Ansitzeinrichtungen je Bauart, Kirrfutter, Gesellschaftsjagd (Hundegeld, Drückjagdböcke, Schützengeld), Niederwild-Treibjagd; keine Buchung im Jahresabschluss |
 | `FEHLENDE-PARAMETER.md` | genutzte Kennzahlen außerhalb des Parametersatzes und unbelegte Größen |
-| `LIZENZEN-DRITTER.md` | Fremdcode (keiner) und Lizenzlage der übernommenen Tabellen |
+| `LIZENZEN-DRITTER.md` | Fremdcode (nur in Zusatzmodulen) und Lizenzlage der übernommenen Tabellen |
 
 ## Kopplung an den Kern
 
@@ -64,7 +68,21 @@ Volumenfunktion des Kerns übergeben (`vermoegen(zahlen, betrieb, { volumen })`)
 bestimmt, dass das Volumen vom Boden bis zum Durchmesser 7 cm mit Rinde gleich dem Kernvolumen ist; geschlossene
 Form V(h₁, h₂) = π/4 · (BHD/100)² · (H − 1,3) · (u₁^(2p+1) − u₂^(2p+1))/(2p+1) mit u = (H − h)/(H − 1,3).
 Liegt das Kernvolumen außerhalb der Kurvenschar, werden alle Teilvolumen gleich skaliert. Das ist eine eigene
-Näherung, kein BDAT (siehe `LIZENZEN-DRITTER.md`).
+Näherung, kein BDAT (siehe `LIZENZEN-DRITTER.md`). Mit Zusatzmodul Schaftform gilt stattdessen die Schaftkurve von
+TapeS (FVA Baden-Württemberg), falls nötig auf das übergebene Volumen skaliert; auch das Kernvolumen kommt dann von dort,
+und die Stammholzausbeute hat einen eigenen Satz. Der Rindenabzug beim Verkauf bleibt der vertragliche (AVZB); die
+biologische Rindenstärke liefert `schaftform(art, bhd, hoehe).rinde(h)` als Auskunft.
+
+**Erntezeit** (`erntezeitHieb`, mit Zusatzmodul auch im Feld `erntezeit` von `hiebAuswerten`): Arbeitsstunden und
+Maschinenstunden je Arbeitsgang × verkaufte Menge. Die Erntekosten hängen nicht davon ab. Verfahren ohne Zeitangabe
+stehen in `mengeOhneZeit`.
+
+**Schadholzaufarbeitung** (Zusatzmodul Kalamität): Hiebe mit `schadholz: true` bekommen den Kostenfaktor des Ausmaßes
+(`schadausmass`, Vorgabe `bestand`: 1,15). Der Erlös bleibt, weil Markt und Güte schon eingerechnet sind.
+
+**Bestandeswert** (`bestandeswert`): H = [(Au − c) · f + c] · B nach der sächsischen Richtlinie von 2000; f aus einer
+eigenen Näherung über Alter/Umtriebszeit (`sa-alterswertfaktor`). Mindestens der heutige Abtriebswert, falls angegeben.
+`vermoegen()` rechnet weiter mit dem Abtriebswert.
 
 **Sortierung** (je Baum, `sortiereBaum`):
 
@@ -355,10 +373,17 @@ quadratischer Fläche, Zaun-, Einzelschutz- und Hordengatterkosten (Stand 7), St
 Förderung 2026 (Stand 7), Auswahl der Kostenblöcke (Stand 7), Spanne des Drückjagdbocks, durchlaufende Beiträge und
 Kirrfutter nach Tagen (Stand 9), Eigenlohn als Lohnsatz, Ersatz-Wegedichte, SVLFG über 5 ha (bis Stand 9), SVLFG-Formel, Grundbeitrag und
 SVLFG über 100 ha (Stand 10), Klassen des Testbetriebsnetzes für Personalkosten (Stand 10), FBG-Beitrag Vogtland,
-vereinfachter Abtriebswert.
+vereinfachter Abtriebswert, Arbeitszeit eines Hiebs, Kostenfaktor bei Schadholz und Alterswertfaktoren (23.12.2026).
 
 ## Grenzen
 
+- Zusatzmodul Schaftform: Mit ihm liefert Eiche weniger Stammholz als die Statistik (31 statt 34 %), auch ohne
+  Ausbeuteabzug; der Erlös der Eiche liegt 16 % unter dem Tafelerlös (ohne Modul 10 %). Vorräte und Erlöse mit und ohne
+  Modul sind nicht vergleichbar.
+- Erntezeiten: nicht an Thüringer Hieben geprüft. Bei starkem Laubholz liegen die Zeiten des Zusatzmoduls weit unter dem,
+  was die Kostensätze erwarten lassen.
+- Bestandeswert: Umtriebszeit, Abtriebswert im Umtriebsalter und Kulturkosten müssen von außen kommen. Ein Abschlag auf
+  den Marktpreis (Anpassungsfaktor) ist nicht belegt.
 - Güte: Anteile je Stärkegruppe sind Marktanteile eines Landesbetriebs (einschließlich Kalamitätsholz der Jahre
   2022–2024), nicht Eigenschaften des Baums; Astigkeit, Wuchsform und Alter gehen nicht ein. Schadursache,
   Rotfäule und Rotkern ändern die Güte nach RVR-Merkmalen (Spielannahmen).

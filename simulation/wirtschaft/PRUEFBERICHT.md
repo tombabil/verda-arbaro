@@ -1,5 +1,135 @@
 # Prüfbericht Wirtschaftsmodul
 
+## Zusatzmodule (23.12.2026): Schaftform, Erntezeit, Kalamität; Bestandeswert
+
+**Ohne Schalter ändert sich nichts.** Volumen, Hiebsauswertung aller fünf Verfahren (mit und ohne Schadholz), Vermögen
+und Jahresabschluss stimmen als Prüfsumme mit dem Stand davor überein; ein- und ausgeschaltet rechnet das Modul wieder
+gleich (`test/zusatz.test.js`).
+
+### 1. Schaftform: TapeS, BDAT als Vergleich
+
+Gewählt ist TapeS: Nachfolger von BDAT mit neuen, deutschlandweiten Kurven, Parameter und Rechenregeln unter
+BSD-2-Clause, und die Auswertung ist kurz genug für eine vollständige Prüfung. BDAT besteht aus mehreren tausend Zeilen
+Fortran.
+
+- Gegen das Originalpaket, 330 Bäume, 10 Arten, BHD 8–80 cm: Durchmesser und Rinde auf 1e-9 cm, Volumen auf 1e-8 m³
+  gleich, Höhen auf 3e-6 m. 135 dieser Bäume liegen als Prüfwerte bei.
+- Raster für den Kern: ab 20 cm BHD höchstens 0,03 % Abweichung, 15–20 cm im Mittel 0,02 % (größte 2,4 %), unter 10 cm
+  bis 4 %. Rechenzeit rund 0,1 µs je Baum.
+
+Vergleich bei Höhen aus der Höhenkurve des Kerns (Bonität 28 m). „bisher“ ist das eigene Volumen bzw. die Potenzkurve:
+
+| Art | BHD | H | V bisher m³ | V TapeS m³ | bisher gegen TapeS % | BDAT gegen TapeS % | d(H/2) bisher/TapeS/BDAT cm | Rinde % TapeS/BDAT/Verkauf | Stammholz % bisher→neu |
+|---|---|---|---|---|---|---|---|---|---|
+| fichte | 20 | 16,1 | 0,249 | 0,263 | -5,6 | -3,4 | 13,8/14,6/14,4 | 12/12/12 | 46→45 |
+| fichte | 40 | 26,3 | 1,416 | 1,543 | -8,3 | -3,5 | 24,6/27,2/27,0 | 10/10/8 | 79→83 |
+| fichte | 60 | 32,1 | 3,738 | 3,978 | -6,0 | -8,5 | 35,7/39,4/38,0 | 10/10/8 | 86→84 |
+| tanne | 20 | 14,8 | 0,240 | 0,262 | -8,3 | -6,4 | 14,3/15,4/14,9 | 13/13/12 | 48→52 |
+| tanne | 40 | 24,8 | 1,341 | 1,526 | -12,1 | 2,1 | 24,6/28,1/29,0 | 12/12/8 | 81→84 |
+| tanne | 60 | 30,5 | 3,547 | 3,872 | -8,4 | 1,6 | 35,6/40,0/41,4 | 12/12/8 | 86→85 |
+| douglasie | 20 | 15,2 | 0,189 | 0,230 | -17,8 | -8,6 | 11,3/13,8/12,9 | 15/15/13 | 47→49 |
+| douglasie | 40 | 25,4 | 1,183 | 1,387 | -14,7 | -8,4 | 21,2/25,5/24,4 | 14/14/13 | 81→78 |
+| douglasie | 60 | 31,5 | 3,008 | 3,626 | -17,0 | -5,5 | 28,8/36,8/36,5 | 14/14/12 | 84→85 |
+| kiefer | 20 | 17,3 | 0,257 | 0,253 | 1,4 | -3,0 | 13,4/13,4/13,2 | 15/15/13 | 55→48 |
+| kiefer | 40 | 26,6 | 1,670 | 1,464 | 14,0 | 5,1 | 28,0/26,0/27,1 | 13/13/13 | 88→92 |
+| kiefer | 60 | 31,3 | 4,097 | 3,756 | 9,1 | 6,4 | 39,6/38,6/40,4 | 12/12/12 | 90→93 |
+| laerche | 20 | 17,9 | 0,257 | 0,279 | -8,0 | -2,3 | 13,1/14,1/14,1 | 23/23/13 | 46→44 |
+| laerche | 40 | 26,7 | 1,669 | 1,477 | 13,0 | -4,6 | 27,9/26,1/25,3 | 21/21/13 | 88→90 |
+| laerche | 60 | 31,1 | 4,100 | 3,586 | 14,3 | -12,0 | 39,8/37,4/34,3 | 21/21/13 | 90→93 |
+| buche | 20 | 17,7 | 0,239 | 0,285 | -16,3 | -6,6 | 12,4/14,6/14,0 | 8/8/12 | 0→0 |
+| buche | 40 | 27,4 | 1,711 | 1,753 | -2,4 | -0,8 | 27,9/29,6/29,3 | 7/7/6 | 44→44 |
+| buche | 60 | 32,3 | 4,936 | 4,565 | 8,1 | 6,6 | 44,4/44,2/46,0 | 7/7/5 | 46→48 |
+| eiche | 20 | 18,2 | 0,286 | 0,295 | -3,1 | -2,9 | 14,1/14,7/14,5 | 24/24/12 | 0→0 |
+| eiche | 40 | 27 | 1,780 | 1,712 | 4,0 | 3,6 | 29,0/29,4/29,9 | 19/19/17 | 66→60 |
+| eiche | 60 | 31,3 | 4,595 | 4,345 | 5,8 | 8,4 | 43,2/43,6/45,5 | 17/17/17 | 71→68 |
+| alh | 20 | 17,3 | 0,230 | 0,280 | -17,9 | -15,3 | 12,2/14,7/13,0 | 15/15/12 | 0→0 |
+| alh | 40 | 25,9 | 1,593 | 1,676 | -4,9 | -0,4 | 27,5/29,7/29,6 | 16/16/12 | 46→45 |
+| alh | 60 | 30,1 | 4,572 | 4,318 | 5,9 | 3,2 | 44,2/44,5/45,4 | 14/14/14 | 38→39 |
+| aln | 20 | 16,6 | 0,257 | 0,270 | -4,7 | -12,6 | 13,9/14,7/13,3 | 17/17/12 | 40→41 |
+| aln | 40 | 22,7 | 1,692 | 1,506 | 12,4 | -23,0 | 31,4/30,1/24,6 | 17/17/12 | 42→46 |
+| aln | 60 | 25,4 | 4,181 | 3,775 | 10,7 | 3,1 | 46,6/45,4/46,2 | 16/16/14 | 38→42 |
+
+TapeS und BDAT liegen bei Hauptarten von 20–60 cm meist unter 9 % auseinander (Lärche 60 cm 12 %, Birke bis 24 %). Das
+eigene Volumen ist bei Fichte, Tanne und Douglasie 5–18 % kleiner als TapeS, bei schwacher Buche 16 % kleiner, bei starker
+Kiefer, Lärche, Buche und Eiche 6–14 % größer.
+
+**Neu eingestellt** (nur mit Modul): Stammholzausbeute Fichte 84,2 (ohne Modul 85,1), Kiefer 94,1 (91,1), Buche 66,4
+(62,6), Eiche 100 (100) %. Grund: Die Schaftkurve ändert, wie viel Holz die Maße für Stammholz erreicht. Dieselbe
+Einstellung reproduziert ohne Modul die bisherigen Werte. Fichte, Kiefer und Buche treffen die Statistik; Eiche erreicht
+nur 30,9 statt 34,1 %.
+
+**Vorhandene Prüfungen mit eingeschaltetem Modul** (sie laufen im Alltag ohne Modul und wurden nicht geändert):
+
+| Prüfung | ohne Modul | mit Modul |
+|---|---|---|
+| Erlös gegen Tafelerlös Fichte / Kiefer / Buche | 0,92 / 1,00 / 0,91 | 0,92 / 0,99 / 0,91 |
+| Erlös gegen Tafelerlös Eiche (Soll 0,90–1,10) | 0,90 | **0,84, verfehlt** |
+| Erlös je Fm Fichte / Kiefer / Buche / Eiche | 79,75 / 67,20 / 75,07 / 138,25 € | 80,18 / 66,45 / 74,83 / 127,64 € |
+| Erntekostenfreier Erlös, Mischung | 56,40 €/Fm | 55,55 €/Fm |
+| Reinertrag Prüfbetrieb 250 ha | 26 €/ha | 25 €/ha |
+| Sortentafel | bekannte Abweichungen | Kiefer 20 cm jetzt in der Hülle, die Prüfung bricht dort mit „streichen“ ab |
+| Ertragstafel Buche, laufender Zuwachs, Alter 100 (Soll −38 bis −13 %) | im Soll | **−38,4 %** |
+| Ertragstafel Eiche, Vorrat, Alter 50 (Soll −15 bis 0 %) | im Soll | **+1,1 %** |
+| Ertragstafel Fichte, Vorrat, Alter 105 (Soll −20 bis +10 %) | im Soll | **+11,1 %** |
+| Ertragstafel Kiefer, laufender Zuwachs, Alter 110 (Soll −38 bis −8 %) | im Soll | **−6,3 %** |
+
+Jede dieser Prüfungen bricht beim ersten Verstoß ab; weitere Alter können ebenfalls außerhalb liegen. Der Kern ist an
+Ertragstafeln eingestellt, deren Volumen nicht von TapeS stammt. Eine Neueinstellung des Kerns für das Modul gibt es nicht.
+
+### 2. Erntezeit: HeProMo
+
+163 Testfälle des Originals (sechs Modelle, 578 Zeiten) auf die Rundung der Vorlage getroffen. Die Modelle für Harvester,
+Forwarder, Schlepper und motormanuelle Ernte sind mit Daten deutscher Forstverwaltungen geeicht, die Seilgeräte mit
+Schweizer Daten. Vergleich (1 ha, 60 Vfm; Seilkran bei 60 % Hang):
+
+| Verfahren | Art | BHD | Vfm je Baum | h/Fm Leistungszahlen | h/Fm HeProMo | €/Fm Modul | €/Fm aus HeProMo-Zeit |
+|---|---|---|---|---|---|---|---|
+| harvester | fichte | 20 | 0,25 | 0,223 | 0,250 | 42,3 | 40,1 |
+| harvester | fichte | 40 | 1,42 | 0,069 | 0,138 | 20,4 | 21,4 |
+| harvester | fichte | 60 | 3,74 | 0,069 | 0,109 | 20,4 | 17,2 |
+| harvester | kiefer | 20 | 0,26 | 0,217 | 0,250 | 41,3 | 40,1 |
+| harvester | kiefer | 40 | 1,67 | 0,069 | 0,138 | 20,4 | 21,4 |
+| harvester | kiefer | 60 | 4,10 | 0,069 | 0,109 | 20,4 | 17,2 |
+| motormanuell | fichte | 20 | 0,25 | 0,889 | 1,077 | 31,9 | 46,5 |
+| motormanuell | fichte | 40 | 1,42 | 0,767 | 0,558 | 31,9 | 24,5 |
+| motormanuell | fichte | 60 | 3,74 | 0,767 | 0,392 | 31,9 | 17,5 |
+| motormanuell | buche | 20 | 0,24 | 0,889 | 0,678 | 30,4 | 31,0 |
+| motormanuell | buche | 40 | 1,71 | 0,767 | 0,378 | 30,4 | 17,3 |
+| motormanuell | buche | 60 | 4,93 | 0,767 | 0,302 | 30,4 | 13,9 |
+| motormanuell | eiche | 20 | 0,29 | 0,889 | 0,668 | 30,4 | 30,3 |
+| motormanuell | eiche | 40 | 1,78 | 0,767 | 0,377 | 30,4 | 17,3 |
+| motormanuell | eiche | 60 | 4,59 | 0,767 | 0,303 | 30,4 | 13,9 |
+| seilkran | fichte | 20 | 0,25 | – | 1,514 | 45,9 | – |
+| seilkran | fichte | 40 | 1,42 | – | 1,395 | 45,9 | – |
+| seilkran | fichte | 60 | 3,74 | – | 1,373 | 45,9 | – |
+
+Harvester: Kosten aus Zeit und Satz liegen bei 20 cm 5 % unter und bei 40 cm 5 % über dem Kostensatz des Moduls, bei 30 cm
+aber 37 % darüber, bei 60 cm 16 % darunter. Motormanuell: Nadelholz 30 cm fast gleich; starkes Laubholz nur halb so teuer
+wie der Kostensatz. Deshalb ändert das Modul die Erntekosten nicht.
+
+### 3. Kalamitätsfaktoren
+
+Übernommen sind elf Schadfälle und die Zeile ohne Schaden; die Werte nach Möllmann und Möhring sind an deren Tabelle 2 nachgeprüft (gerundete
+Mittelwerte), die nach Dieter und Fuchs u. a. nur am Paket. Gegen die bisherige Preisreaktion:
+
+| Größe | bisher | woodValuationDE |
+|---|---|---|
+| Preis Nadelholz im Kalamitätsjahr (nur Markt) | 0,69 | 0,66 regional, 0,46 überregional (Markt und Güte) |
+| Preis Laubholz im Kalamitätsjahr (nur Markt) | 0,85 | 0,70 regional und überregional (Markt und Güte) |
+| Güte | Abstufung nach Schadursache | Sturm 0,85 / 0,79; Käfer Fichte 0,67, rechtzeitig 0,88 |
+| Erntekosten Schadholz | kein Zuschlag | Faktor 1,15 (Bestand, regional), 1,25 (überregional) |
+
+Angewandt wird nur der Kostenfaktor. In sechs Probehieben (Fichte 20–40 cm, Buche 40 cm; Harvester, motormanuell,
+Seilkran) steigen die Erntekosten um 3,0–6,9 €/Fm; belegt sind 3–4 €/fm (Thüringen 2018) und 3,9 €/Efm (bundesweit
+2018–2020). Bei Seilkran und schwachem Holz liegt der Zuschlag also über den Belegen.
+
+### 4. Bestandeswert
+
+Rechenvorschrift und Faktoren aus der frei lesbaren sächsischen Richtlinie von 2000. Alle Tafeln einer Baumartengruppe
+fallen über Alter/Umtriebszeit auf eine Kurve; die eigene Näherung weicht an 3.270 Tafelwerten höchstens 0,004 ab. Das
+Rechenbeispiel der Richtlinie (19.622 DM/ha) wird auf 0,5 % getroffen. Nicht geprüft: ob Thüringer Gutachter diese Faktoren
+heute noch verwenden.
+
 ## Stand 10 (22.12.2026): Berufsgenossenschaft nach Satzungsformel, Personalkosten großer Betriebe
 
 **Anlass.** Ein Prüflauf der Einstiegsstufen meldete, dass `berufsgenossenschaft()` über 5 ha mit dem Satz bis 5 ha
@@ -1165,7 +1295,7 @@ Abtriebswert rund 22 300 €/ha.
 
 ### 4. Was nicht geprüft ist
 
-- Keine Prüfung gegen BDAT-Sortierergebnisse (kein Fortran-Übersetzer verfügbar, BDAT nicht portiert).
+- Keine Prüfung gegen BDAT-Sortierergebnisse (Schaftkurve und Volumen seit 23.12.2026 verglichen, Sortierung nicht).
 - Keine Thüringer Sortimentspreise; die Übertragbarkeit der Preise aus Sachsen-Anhalt ist offen.
 - Keine Prüfung der Kultur- und Pflegekosten gegen Thüringer Ist-Kosten (es gibt keine in der Wissensbasis).
 - Förderung: nur Regeln und Sätze, keine Prüfung gegen echte Bewilligungsbescheide.

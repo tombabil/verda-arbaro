@@ -6,7 +6,8 @@
 
 export { erzeugeZahlen, FehlendeZahl } from './zahlen.js';
 export { standardZahlen, KENNZAHLENDATEIEN } from './daten.js';
-export { passeSchaftform, volumenOhneRinde, DERBHOLZGRENZE_CM } from './schaftform.js';
+export { passeSchaftform, schaftFuer, volumenOhneRinde, DERBHOLZGRENZE_CM } from './schaftform.js';
+export { ZUSATZMODULE, ladeZusatzmodule, aktiviereZusatzmodule } from './zusatz.js';
 export {
   sortiereBaum, summen, fasseZusammen, staerkeklasse, mindestklasse, gueteanteile, energieholzanteil,
   kronenansatz, rindenabzugFunktion, artInfo, KLASSEN, mindestzopf, schadwirkung, mindereGuete, nvdAnteil, stammholzausbeute, hatStammholzpreis, abschnittsgueten, GUETEN_OHNE_ABSATZ,
@@ -17,6 +18,8 @@ export {
   massnahmenkosten, zaunlaenge, schutzkostensatz, weglaenge, grundsteuer, berufsgenossenschaft, berufsgenossenschaftTeile, svlfgBer, betreuung, fixkosten, personalkosten,
   steuerhinweis, VERFAHREN, erntekostenAuskunft,
 } from './kosten.js';
+export { erntezeitHieb, erntezeitSaetze } from './erntezeit.js';
+export { bestandeswert, alterswertfaktor, ALTERSWERTGRUPPE } from './bestandeswert.js';
 export { REGELN, PROGRAMME, regel, pruefeBedingungen, foerderbetrag, bagatellgrenze, antrag, foerderfristen } from './foerderung.js';
 export { sortiereBaeume, buendle, hiebAuswerten, jahresabschluss, vermoegen, AUSGABEGRUPPEN, EINNAHMEGRUPPEN, ABSATZWEGE, STOCKVERKAUF_HINWEISE } from './betrieb.js';
 export { KOSTENBLOECKE, kostenblock, kostenbloecke } from './kostenbloecke.js';

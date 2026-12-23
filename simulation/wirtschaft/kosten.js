@@ -302,9 +302,10 @@ function grundsatz(zahlen, verfahren, { art, bhd, stueckmasse }) {
  * Erntekosten für sortierte Bäume (Ergebnisse von sortiereBaum). `spanne`: Summe mit den unteren bzw. oberen Grenzen
  * der Kostensätze (Empfindlichkeit), Kostenstand 2023 (Gebirgsharvester 2025).
  * @param {object[]} sortiert
- * @param {{ zahlen, verfahren?: string, gelaende?: object, kostenFaktor?: number }} o
+ * @param {{ zahlen, verfahren?: string, gelaende?: object, kostenFaktor?: number, kostenFaktorJe?: (e) => number }} o
+ *   kostenFaktorJe: zusätzlicher Faktor je sortiertem Baum (Zusatzmodul Kalamität)
  */
-export function erntekosten(sortiert, { zahlen, verfahren = null, gelaende = {}, kostenFaktor = 1 }) {
+export function erntekosten(sortiert, { zahlen, verfahren = null, gelaende = {}, kostenFaktor = 1, kostenFaktorJe = null }) {
   let summe = 0;
   let menge = 0;
   const spanne = [0, 0];
@@ -316,10 +317,11 @@ export function erntekosten(sortiert, { zahlen, verfahren = null, gelaende = {},
     const s = erntekostensatz(zahlen, v, e, gelaende);
     if (s.ausserhalb) warnungen.add(`harvester: Stückmasse außerhalb der Leistungstafel (0,13–1,2 Vfm), gerechnet als ${s.verfahren}`);
     const vk = summen(e).verkauf;
-    const betrag = vk * s.satz * kostenFaktor;
+    const kf = kostenFaktorJe ? kostenFaktor * kostenFaktorJe(e) : kostenFaktor;
+    const betrag = vk * s.satz * kf;
     summe += betrag;
-    spanne[0] += vk * s.spanne[0] * kostenFaktor;
-    spanne[1] += vk * s.spanne[1] * kostenFaktor;
+    spanne[0] += vk * s.spanne[0] * kf;
+    spanne[1] += vk * s.spanne[1] * kf;
     menge += vk;
     jeVerfahren[v] = (jeVerfahren[v] || 0) + betrag;
   }

@@ -114,3 +114,17 @@ Niederwild-Treibjagd für den Veranstalter, tatsächliche Kirrfuttermenge unterh
 | Einzelschutz mit Auf- und Abbau, heutiger Preisstand | Helfenstein 2016 (brutto) | `sa-einzelschutz-kosten` |
 | Hordengatter | FVA 2021 (Schätzung) | `sa-hordengatter-kosten` |
 | Waldbewertung junger Bestände (Alterswertfaktoren) | Abtriebswert | `sa-abtriebswert-vereinfacht` |
+
+## Ergänzung 23.12.2026 (Zusatzmodule, Erntezeit, Bestandeswert)
+
+Belegt, aber nicht im Parametersatz: `hk-hf-systemkosten-tragschlepper-2011`, `hk-cremer-stundensatz-forstspezialschlepper-2008`,
+`hk-lwf-gesamtlohnkosten-koerperschaftswald-bayern-2024` (Kostenvergleich der Erntezeit), `ve-mm-leistung-aufarbeitung-hgt`,
+`ve-mm-leistung-schlepper-bhd-{15, 20, 25, 30, 35}`, `ve-fva-produktivitaet-gebirgsharvester` (Erntezeit ohne Zusatzmodul);
+Vorschlag Block 5_ernte_erloes.
+
+Nicht belegt:
+
+- Arbeitszeiten der Holzernte in Thüringen je Verfahren und Stückmasse; Pferderückung außerhalb von Stangenholz.
+- Maße einer üblichen Seillinie in Thüringen (Länge, Stützen, Fläche je Aufstellung).
+- Umtriebszeiten, Kulturkosten und Abtriebswerte im Umtriebsalter, wie sie Thüringer Gutachter ansetzen; Abschläge vom
+  Bestandeswert auf den Marktpreis.

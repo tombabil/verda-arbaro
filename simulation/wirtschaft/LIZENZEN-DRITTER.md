@@ -2,13 +2,18 @@
 
 ## Code
 
-Das Modul enthält **keinen Code Dritter**. Insbesondere wurde BDAT bzw. rBDAT (FVA Baden-Württemberg,
-BSD-2-Clause) **nicht** portiert: Der Fortran-Kern umfasst mehrere tausend Zeilen mit einigen hundert
-Datenblöcken (Koeffizienten der Schaftkurven); eine überprüfbare Übertragung war im Rahmen dieses Moduls nicht
-überschaubar, und ohne Fortran-Übersetzer ließen sich keine Vergleichsläufe machen. Die Schaftform ist eine
-eigene, formzahlkonsistente Potenzkurve (siehe `schaftform.js` und README).
+Die Dateien des Moduls selbst enthalten keinen Code Dritter. Fremde Modelle und Daten stehen nur in den Zusatzmodulen, je
+in einem eigenen Ordner mit Herkunft und vollem Lizenztext (Übersicht: `simulation/ZUSATZMODULE.md`):
 
-Sollte rBDAT später portiert werden, gehören Lizenztext und Urheberangabe der FVA hierher.
+| Ordner | Vorlage | Lizenz | Übernommen |
+|---|---|---|---|
+| `zusatz/schaftform-tapes/` | TapeS 0.14.1 (FVA Baden-Württemberg) | BSD-2-Clause | Parameter, drei Rechenregeln; Auswertung eigener Code |
+| `zusatz/erntezeit-hepromo/` | HeProMo 2.6.2 (Stefan Holm, WSL) | Apache-2.0 | Formeln und Faktoren von sechs Modellen, Testfälle |
+| `zusatz/kalamitaet-woodvaluationde/` | woodValuationDE (Jasper M. Fuchs u. a.) | MIT | Tafel der Kalamitätsfaktoren |
+
+Aus TapeR und dem R-Paket splines (GPL), auf die TapeS zurückgreift, wurde nichts übernommen. BDAT/rBDAT (BSD-2-Clause)
+diente nur als Vergleich, ist also nicht enthalten. Die Schaftform ohne Zusatzmodul ist eine eigene, formzahlkonsistente
+Potenzkurve (siehe `schaftform.js` und README).
 
 ## Daten
 
@@ -35,3 +40,5 @@ Tabellen aus Quellen mit Lizenz „unbekannt“ sind verdichtet:
   Holz am Raumholz, Stammholz am verwerteten Einschlag) für vier Holzartengruppen, Mittel 2024/2025. Testbetriebsnetz
   Forst 2024 (`wm-tbn-pw-*`): einzelne Kennwerte der Übersichten 6, 8 und 9 mit Fundstelle, nur soweit für die
   Prüfungen gebraucht (keine Personalanteile, keine Vorjahresspalten außer dem Stammholzanteil in der Anmerkung).
+- Alterswertfaktoren der sächsischen Waldwertermittlungsrichtlinie: einzelne Werte als Kennzahlen
+  (`kauf-alterswertfaktor-*`); im Modul steht eine eigene Näherung mit vier Koeffizienten je Baumartengruppe, nicht die Tafel.
