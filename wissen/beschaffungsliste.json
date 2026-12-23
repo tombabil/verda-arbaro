@@ -17361,5 +17361,44 @@
     "suchhilfe": "GVBl. Thüringen 2024 S. 77 Verwaltungskostenordnung Vermessung",
     "nachweis": "teilweise",
     "nachweis_quelle": "Genannt als offene Änderung in der Wissensbasis (wissen/alltag/grenzen-vermessung-grenzabstaende.md)"
+  },
+  {
+    "id": "hospital-schwaebisch-hall-2025-forsteinrichtung",
+    "abschnitt": "recht-betrieb",
+    "vorrang": true,
+    "autoren": [
+      "Stadt Schwäbisch Hall"
+    ],
+    "jahr": 2025,
+    "titel": "Forstbetrieb Stiftung Hospital – 10-Jahres-Planung, Forsteinrichtungserneuerung 2025–2034",
+    "typ": "amtlich",
+    "sprache": "de",
+    "url_frei": "https://ratsinfo.schwaebischhall.de/img_auth.php/5/5e/56-25_A1-Forstbetrieb-Stiftung-Hospital_10-Jahres-Planung_Forsteinrichtungserneuerung-2025-2034.pdf",
+    "hindernis": "frei-von-hand",
+    "hindernis_detail": "Server antwortete am 23.12.2026 nicht rechtzeitig",
+    "wofuer": "Fläche, Hiebssatz und Planung eines kommunalen Stiftungswaldes.",
+    "suchhilfe": "\"Stiftung Hospital\" Schwäbisch Hall Forsteinrichtungserneuerung 2025-2034",
+    "nachweis": "teilweise",
+    "nachweis_quelle": "Suchtreffer mit Titel und Adresse; Dokument nicht gelesen",
+    "anmerkung": "Titel aus dem Dateinamen; Herausgeber angenommen."
+  },
+  {
+    "id": "pflege-schoenau-geschaeftsbericht-aktuell",
+    "abschnitt": "recht-betrieb",
+    "vorrang": true,
+    "autoren": [
+      "Evangelische Stiftung Pflege Schönau"
+    ],
+    "jahr": null,
+    "titel": "Jahres- oder Geschäftsbericht der Evangelischen Stiftung Pflege Schönau (neueste Ausgabe)",
+    "typ": "bericht",
+    "sprache": "de",
+    "hindernis": "unbekannt",
+    "hindernis_detail": "Webseite der Stiftung lieferte beim Abruf einen Serverfehler (500)",
+    "wofuer": "Aktuelle Zahlen zu Personal, Holzerlös und Schäden im kirchlichen Stiftungswald; bisher nur Stand 2014.",
+    "suchhilfe": "Evangelische Stiftung Pflege Schönau Jahresbericht Forst",
+    "nachweis": "unbestaetigt",
+    "nachweis_quelle": "Stiftung belegt durch PEFC-Pressemitteilung vom 13.10.2014; Bericht selbst nicht nachgewiesen",
+    "anmerkung": "Titel und Jahr sind zu ermitteln."
   }
 ]

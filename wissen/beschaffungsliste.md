@@ -19,7 +19,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 727**, davon 235 mit Vorrang; 304 mit DOI, 80 mit ISBN, 101 mit freier Fassung.
+**Werke gesamt: 729**, davon 237 mit Vorrang; 304 mit DOI, 80 mit ISBN, 102 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
@@ -31,27 +31,27 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 90 | 35 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 22 | 3 |
 | Arten, Totholz, Naturschutz und Rewilding | 118 | 40 |
-| Recht, Betrieb, Ökonomie und Holzernte | 88 | 13 |
+| Recht, Betrieb, Ökonomie und Holzernte | 90 | 15 |
 | Amtliche Dokumente, Daten und Landesrecht | 57 | 23 |
 
 | Nachweis | Werke |
 |---|---:|
 | verifiziert | 402 |
-| teilweise bestätigt | 237 |
-| unbestätigt | 88 |
+| teilweise bestätigt | 238 |
+| unbestätigt | 89 |
 
 | Hindernis | Werke |
 |---|---:|
 | Bezahlschranke | 221 |
 | nur gedruckt | 135 |
-| frei, von Hand abrufbar | 211 |
+| frei, von Hand abrufbar | 212 |
 | nicht veröffentlicht | 43 |
-| Zugang ungeklärt | 117 |
+| Zugang ungeklärt | 118 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 102 |
-| bericht | 70 |
+| amtlich | 103 |
+| bericht | 71 |
 | buch | 81 |
 | buchkapitel | 20 |
 | datensatz | 14 |
@@ -1192,6 +1192,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Literaturverzeichnis von Thünen Working Paper 152 (doi 10.3220/WP1598533026000) und Publikationsliste Elsasser am Thünen-Institut https://thuenen.de/de/fachinstitute/waldwirtschaft/personal/wissenschaftliches-personal/dir-und-prof-dr-peter-elsasser/referierte-artikel-von-dr-peter-elsasser-am-thuenen-institut; Crossref ohne Treffer; Literaturverzeichnis kempe-2026-thuenen-wp300-waldleistungen (184(3-4):84–96); elsasser-2021-forest-ecosystem-services-germany nennt S. 83–95.
   Anmerkung: Seitenangaben der Thünen-Zitate weichen um eine Seite ab (84–96 bzw. 83–95). Vorname der Zweitautorin nicht an bibliografischer Quelle geprüft.
   Suche: `"Aktuelle und potentielle Erholungsleistung der Wälder in Deutschland" Elsasser Weller 2013` · Kennung: `elsasser-weller-2013-erholungsleistung`
+- **Evangelische Stiftung Pflege Schönau (o. J.):** Jahres- oder Geschäftsbericht der Evangelischen Stiftung Pflege Schönau (neueste Ausgabe).
+  Hindernis: Zugang ungeklärt (Webseite der Stiftung lieferte beim Abruf einen Serverfehler (500)). Wofür: Aktuelle Zahlen zu Personal, Holzerlös und Schäden im kirchlichen Stiftungswald; bisher nur Stand 2014.
+  Nachweis: unbestätigt – Stiftung belegt durch PEFC-Pressemitteilung vom 13.10.2014; Bericht selbst nicht nachgewiesen.
+  Anmerkung: Titel und Jahr sind zu ermitteln.
+  Suche: `Evangelische Stiftung Pflege Schönau Jahresbericht Forst` · Kennung: `pflege-schoenau-geschaeftsbericht-aktuell`
 - **Gutachterausschuss im Landkreis Traunstein (2025):** Immobilienmarktbericht Wald 2025 (mit Auswertung Flächengröße und Kaufpreis 2019–2025).
   Hindernis: Zugang ungeklärt (Bisherige Download-Adressen auf traunstein.com liefern HTTP 404 (Dokument entfernt oder verschoben)). Wofür: Einziger gefundener amtlicher Bericht mit Preis je m² nach Flächengröße; prüft, ob Kleinflächen teurer sind (FC-Q06, FC-AA10).
   Nachweis: teilweise bestätigt – https://www.traunstein.com/sites/default/files/marktbericht_wald.pdf (HTTP 404 am 21.12.2026).
@@ -1214,6 +1219,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.smallrumres.2023.107022.
   Anmerkung: Wegen ND-Lizenz nur zusammenfassen, keine Tabellen übernehmen.
   Suche: `"Typology of German sheep farms" Schütte Small Ruminant Research 2023` · Kennung: `schuette-2023-typologie-schafbetriebe`
+- **Stadt Schwäbisch Hall (2025):** Forstbetrieb Stiftung Hospital – 10-Jahres-Planung, Forsteinrichtungserneuerung 2025–2034.
+  freie Fassung <https://ratsinfo.schwaebischhall.de/img_auth.php/5/5e/56-25_A1-Forstbetrieb-Stiftung-Hospital_10-Jahres-Planung_Forsteinrichtungserneuerung-2025-2034.pdf>
+  Hindernis: frei, von Hand abrufbar (Server antwortete am 23.12.2026 nicht rechtzeitig). Wofür: Fläche, Hiebssatz und Planung eines kommunalen Stiftungswaldes.
+  Nachweis: teilweise bestätigt – Suchtreffer mit Titel und Adresse; Dokument nicht gelesen.
+  Anmerkung: Titel aus dem Dateinamen; Herausgeber angenommen.
+  Suche: `"Stiftung Hospital" Schwäbisch Hall Forsteinrichtungserneuerung 2025-2034` · Kennung: `hospital-schwaebisch-hall-2025-forsteinrichtung`
 - **Tierärztliche Vereinigung für Tierschutz e. V. (TVT), Arbeitskreis Nutztiere (2006):** Merkblatt Nr. 85 – Ganzjährige Freilandhaltung von Rindern.
   Hindernis: Zugang ungeklärt (Frei lesbare Fassung nicht gefunden; TVT-Merkblätter werden teils nur gegen Entgelt abgegeben). Wofür: Von Veterinärbehörden zitierter Maßstab für Witterungsschutz, Liegeflächen, Kontrolle und Winterfütterung bei Ganzjahresweide (Spielregeln Halterpflichten).
   Nachweis: teilweise bestätigt – Literaturverzeichnis in tvt-naturstiftung-david-2025-leitlinien-ganzjahresweide (Kap. 7) und lbt-bw-2025-witterungsschutz-weidetiere (S. 3).

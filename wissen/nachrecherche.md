@@ -1151,3 +1151,15 @@ Offen:
 - Privatwald in den Thüringer DDR-Bezirken, Rückgabe der Bewirtschaftung nach 1990, Thüringer Waldfläche der Bodenreform: bisher nur sekundär belegt.
 - Maße typischer Realteilungsparzellen im Wald, Urteile zum Notweg für die Holzabfuhr, Dauer bis zur Nachricht des Nachlassgerichts.
 - Widersprüche: Zahl der körperschaftlichen Waldbesitzer (rund 600 gegen etwa 800); Fläche mit ungeklärtem Eigentum (28.000, 30.000–40.000 und 56.000 ha).
+
+## Stiftungswald (23.12.2026)
+
+Eingearbeitet: Größe, Personal und Finanzen von Wald im Eigentum von Stiftungen; steuerliche Einordnung des selbst bewirtschafteten Forstbetriebs.
+
+Offen:
+
+- Personalausstattung der Thüringer Beispielstiftung und eine Statistik zum Stiftungswald in Deutschland.
+- Betriebszahlen einer Familienstiftung.
+- Kosten von Wald ohne Nutzung allein (die Vergleichsstiftungen besitzen auch viel Offenland).
+- Betreuungssatz der Landesforstanstalt für ungenutzten Wald (belegt ist nur ein Satz von 2014).
+- Fläche des DBU Naturerbes: 70.000 oder 63.058 ha.
