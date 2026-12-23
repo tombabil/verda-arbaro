@@ -19,45 +19,45 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 772**, davon 253 mit Vorrang; 319 mit DOI, 81 mit ISBN, 102 mit freier Fassung.
+**Werke gesamt: 781**, davon 253 mit Vorrang; 323 mit DOI, 83 mit ISBN, 102 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
-| Waldbau, Dauerwald und Plenterwald | 41 | 9 |
+| Waldbau, Dauerwald und Plenterwald | 46 | 10 |
 | Wachstum, Ertrag, Standort und Relief | 30 | 3 |
 | Boden, Wasser und Kohlenstoff | 35 | 11 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 43 | 14 |
-| Wild, Jagd, Verbiss und Schäle | 220 | 90 |
+| Wild, Jagd, Verbiss und Schäle | 219 | 89 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 90 | 35 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 22 | 3 |
 | Arten, Totholz, Naturschutz und Rewilding | 119 | 40 |
-| Recht, Betrieb, Ökonomie und Holzernte | 97 | 17 |
+| Recht, Betrieb, Ökonomie und Holzernte | 102 | 17 |
 | Amtliche Dokumente, Daten und Landesrecht | 75 | 31 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 417 |
-| teilweise bestätigt | 254 |
+| verifiziert | 421 |
+| teilweise bestätigt | 259 |
 | unbestätigt | 101 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 230 |
-| nur gedruckt | 145 |
-| frei, von Hand abrufbar | 228 |
+| Bezahlschranke | 231 |
+| nur gedruckt | 150 |
+| frei, von Hand abrufbar | 229 |
 | nicht veröffentlicht | 46 |
-| Zugang ungeklärt | 123 |
+| Zugang ungeklärt | 125 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 114 |
+| amtlich | 115 |
 | bericht | 75 |
-| buch | 85 |
+| buch | 86 |
 | buchkapitel | 20 |
 | datensatz | 18 |
 | dissertation | 19 |
 | sonstiges | 46 |
-| zeitschriftenartikel | 395 |
+| zeitschriftenartikel | 402 |
 
 ## Legende
 
@@ -89,6 +89,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Literaturangabe in Gaudio-Arbeiten und HAL-Eintrag https://hal.inrae.fr/hal-02642817 (Seite selbst nicht abrufbar, Bot-Prüfung).
   Anmerkung: Heftnummer (vermutlich 27–28) nicht verifiziert.
   Suche: `Balandier Marquier Perret Collet Courbaud 2010 "Comment estimer la lumière dans le sous-bois forestier"` · Kennung: `balandier-2010-licht-sous-bois-dendrometrie`
+- **Beloiu Schwenke, Mirela; Schönlau, Valeska; Beierkuhnlein, Carl (2023):** Tree sapling vitality and recovery following the unprecedented 2018 drought in central Europe. *Forest Ecosystems* 10: 100140.
+  DOI [10.1016/j.fecs.2023.100140](<https://doi.org/10.1016/j.fecs.2023.100140>) · ISSN 2197-5620 · Fundort <https://doi.org/10.1016/j.fecs.2023.100140> · freie Fassung <https://www.sciencedirect.com/science/article/pii/S2197562023000714>
+  Hindernis: frei, von Hand abrufbar (laut Crossref CC BY-NC-ND; automatischer Abruf beim Verlag abgelehnt (HTTP 403)). Wofür: Vitalität und Ausfall junger Bäume je Baumart in den Jahren nach 2018: Grundlage für eine Wirkung von Trockenjahren auf die Verjüngung im Kern.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.fecs.2023.100140.
+  Anmerkung: Nur Titel, Autoren und Lizenz geprüft; Inhalt nicht gelesen.
+  Suche: `"Tree sapling vitality and recovery following the unprecedented 2018 drought in central Europe" Beloiu Schwenke 2023` · Kennung: `beloiu-schwenke-2023-baeumchen-duerre-2018`
 - **Bolte, Andreas; Höhl, M.; Hennig, Petra; Schad, Tobias; Kroiher, Franz; Seintsch, Björn; Englert, Hermann; Rosenkranz, Lydia (2021):** Zukunftsaufgabe Waldanpassung. *AFZ-DerWald*, Heft 4/2021: 12–16.
   Hindernis: Bezahlschranke (Fachzeitschrift, Heftarchiv kostenpflichtig). Wofür: Herleitung der 2,85 Mio. ha Risikobestände (Fichte, Buche), der nötigen Umbaufläche von rund 100.000 ha je Jahr und der Kosten bis 2050 (14–43 Mrd. €), die im Thünen Working Paper 306 nur übernommen werden.
   Nachweis: teilweise bestätigt – Zitiert im UBA-Indikator FW-R-1 (Fußnote 118) und in Thünen Working Paper 306 (Bolte et al. 2026), Literaturverzeichnis.
@@ -323,12 +329,6 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Literaturverzeichnis in Deutz & Pless 2006, ÖBf-Endbericht S. 16, https://wildtier.at/wp-content/uploads/2021/09/GWL-Projektbericht-Wildfleisch-OeBf-V4e.pdf; Crossref-Suche ohne Treffer (21.12.2026).
   Anmerkung: Vornamen und Heft nicht ermittelt. Begleitarbeit derselben Autoren: Fleischwirtschaft 78 (1998), 1208–1210 (hygienische Gewinnung unter jagdlichen Bedingungen, Sachsen-Anhalt).
   Suche: `Brodowski Beutling 1998 "exogener Faktoren" Wildbretqualität Fleischwirtschaft 78 1298` · Kennung: `brodowski-beutling-1998-exogene-faktoren-wildbretqualitaet`
-- **Bödeker, Kai (2025):** Zur Analyse von Waldverjüngungsinventuren und Interpretation ihrer Ergebnisse. Dissertation, Technische Universität München. München.
-  URN urn:nbn:de:bvb:91-diss-20250407-1760123-0-4 · DNB <https://d-nb.info/1364238292> · freie Fassung <https://mediatum.ub.tum.de/doc/1760123/1760123.pdf>
-  Hindernis: frei, von Hand abrufbar (frei bei mediaTUM; automatischer Abruf durch Bot-Prüfung gesperrt, DNB-Kopie antwortete mit HTTP 429; im Browser von Hand abrufbar). Wofür: Stichprobenumfang, Vertrauensbereiche und Interpretation bayerischer Verjüngungsinventuren sowie Weisergatterauswertung (BioWild) – Fehlerspanne einer eigenen Verbissaufnahme und Mindestzahl von Weisergattern im Spiel.
-  Nachweis: verifiziert – DNB SRU (idn=1364238292), https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=idn%3D1364238292&recordSchema=oai_dc.
-  Anmerkung: Gutachter Knoke, Ammer, Annighöfer. Laut DNB lizenzfrei zugänglich. Enthält vermutlich die Artikel boedeker-2021 und boedeker-2023.
-  Suche: `"Zur Analyse von Waldverjüngungsinventuren und Interpretation ihrer Ergebnisse" Bödeker` · Kennung: `boedeker-2025-analyse-waldverjuengungsinventuren`
 - **Calenge, Clément; Maillard, Daniel; Fournier, Pascal; Fouque, Carole (2004):** Efficiency of spreading maize in the garrigues to reduce wild boar (Sus scrofa) damage to Mediterranean vineyards. *European Journal of Wildlife Research* 50: 112–120.
   DOI [10.1007/s10344-004-0047-y](<https://doi.org/10.1007/s10344-004-0047-y>)
   Hindernis: Bezahlschranke (OpenAlex closed, kein Abstract). Wofür: Feldversuch zur französischen Ablenkfütterung (agrainage) mit Maisstreuung; Wirksamkeit gegen Weinbergschäden.
@@ -1429,6 +1429,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/1180867084.
   Anmerkung: Jahr in der bisherigen Liste offen; neueste Auflage gewählt. In der 8. Auflage ist die Autorenreihenfolge Bartsch, von Lüpke, Röhrig (bisher Röhrig zuerst). Vorauflage: 7. Aufl. 2006, ISBN 978-3-8252-8310-0.
   Suche: `"Waldbau auf ökologischer Grundlage" Bartsch von Lüpke Röhrig 8. Auflage 2020` · Kennung: `roehrig-2020-waldbau-oekologische-grundlage`
+- **Beloiu, Mirela; Stahlmann, Reinhold; Beierkuhnlein, Carl (2022):** Drought impacts in forest canopy and deciduous tree saplings in Central European forests. *Forest Ecology and Management* 509: 120075.
+  DOI [10.1016/j.foreco.2022.120075](<https://doi.org/10.1016/j.foreco.2022.120075>) · ISSN 0378-1127 · Fundort <https://doi.org/10.1016/j.foreco.2022.120075>
+  Hindernis: Bezahlschranke (laut Crossref keine freie Lizenz; Zugang beim Verlag nicht geprüft). Wofür: Dürreschäden an Bäumchen je Baumart im Vergleich zum Altbestand darüber: Schutz oder Konkurrenz durch den Schirm.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.foreco.2022.120075.
+  Anmerkung: Inhalt nicht gelesen.
+  Suche: `"Drought impacts in forest canopy and deciduous tree saplings in Central European forests" Beloiu 2022` · Kennung: `beloiu-2022-duerre-kronendach-baeumchen`
 - **Berner, C. (2016):** Wie wirkt sich eine starke Durchforstung ökonomisch aus? *Forstzeitung*, Heft 11: 14–15.
   Hindernis: nur gedruckt (Fachzeitschrift (Österreich), nur Abonnement bzw. Bibliothek). Wofür: Simulationsvergleich starker Durchforstung mit Altersklassen- und Dauerwaldverjüngung, im TAB-Bericht zitiert.
   Nachweis: teilweise bestätigt – Literaturverzeichnis TAB-Arbeitsbericht Nr. 212, https://publikationen.bibliothek.kit.edu/1000176608.
@@ -1454,12 +1460,29 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Zugang ungeklärt (Über die Suche nicht gefunden; Website des Verbands nicht in den Treffern.). Wofür: Praxisregeln der Baumschulseite zu Lagerung, Kühlhaus, Transport und Pflanzwetter; Abgleich mit LWF- und Landesbetriebsangaben.
   Nachweis: teilweise bestätigt – Literaturhinweis im LWF-Merkblatt 26 (Mai 2026), https://www.lwf.bayern.de/mam/cms04/service/dateien/mb26_voranbau-2026_rz_web_bf.pdf, S. 4.
   Suche: `EZG InfoBrief aktuell 2/2025 "Tipps zur Pflanzung" ezg-forstpflanzen.de` · Kennung: `ezg-2025-infobrief-tipps-pflanzung`
+- **Forbrig, Andreas (2000):** Konzeption und Anwendung eines Informationssystems über Forstmaschinen auf der Grundlage von Maschinenbuchführung, Leistungsnachweisen und technischen Daten. Dissertation, Technische Universität München. Groß-Umstadt: KWF.
+  ISBN 978-3-00-006092-2 · DNB <https://d-nb.info/960074767>
+  Hindernis: nur gedruckt. Wofür: Leistung von Harvestern und Forwardern aus hiebsweisen Betriebsdaten in Hessen, Niedersachsen und Rheinland-Pfalz; Prüfstein für die Erntezeiten nach HeProMo.
+  Nachweis: verifiziert – DNB https://d-nb.info/960074767.
+  Suche: `"Informationssystems über Forstmaschinen" Forbrig 2000 KWF` · Kennung: `forbrig-2000-informationssystem-forstmaschinen`
 - **Halbe, Torben (2017):** Das wahre Leben der Bäume: Ein Buch gegen eingebildeten Umweltschutz. 1. Auflage. Schmallenberg: WOLL Verlag.
   ISBN 978-3-943681-75-8 · DNB <https://d-nb.info/1131580877> · Fundort <https://d-nb.info/1131580877>
   Hindernis: nur gedruckt (Buchhandel; E-Book (ISBN 978-3-943681-79-6) kostenpflichtig). Wofür: Gegenschrift zu populären Waldbüchern.
   Nachweis: verifiziert – DNB https://d-nb.info/1131580877.
   Anmerkung: Steckbrief waldwissen-2017-rezension-halbe betrifft nur eine Buchbesprechung.
   Suche: `"Das wahre Leben der Bäume" Halbe WOLL 2017` · Kennung: `halbe-2017-wahre-leben-baeume`
+- **Harmer, R. (2005):** Survival and growth of tree seedlings in relation to changes in the ground flora during natural regeneration of an oak shelterwood. *Forestry* 78(1): 21–32.
+  DOI [10.1093/forestry/cpi003](<https://doi.org/10.1093/forestry/cpi003>) · ISSN 0015-752X · Fundort <https://doi.org/10.1093/forestry/cpi003>
+  Hindernis: Zugang ungeklärt (Zugang beim Verlag nicht geprüft). Wofür: Überleben von Sämlingen je Deckung der Bodenvegetation, besonders Brombeere: zweite Zahlenquelle neben Kuehne u. a. 2020 für einen Deckungsfaktor (sa-raster-adlerfarn).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1093/forestry/cpi003.
+  Anmerkung: Crossref nennt nur einen Autor; weitere Autoren möglich.
+  Suche: `"Survival and growth of tree seedlings in relation to changes in the ground flora during natural regeneration of an oak shelterwood" Harmer 2005` · Kennung: `harmer-2005-eiche-schirmschlag-brombeere`
+- **Harmer, R.; Morgan, G. (2007):** Development of Quercus robur advance regeneration following canopy reduction in an oak woodland. *Forestry* 80(2): 137–149.
+  DOI [10.1093/forestry/cpm006](<https://doi.org/10.1093/forestry/cpm006>) · ISSN 0015-752X · Fundort <https://doi.org/10.1093/forestry/cpm006>
+  Hindernis: Zugang ungeklärt (Zugang beim Verlag nicht geprüft). Wofür: Entwicklung der Vorausverjüngung nach Auflichtung unter Brombeere, mit Zahl und Höhe.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1093/forestry/cpm006.
+  Anmerkung: Inhalt nicht gelesen; zitiert in Kuehne u. a. 2020 und Laurent u. a. 2017.
+  Suche: `"Development of Quercus robur advance regeneration following canopy reduction in an oak woodland" Harmer 2007` · Kennung: `harmer-morgan-2007-eiche-vorausverjuengung`
 - **Kublin, Edgar; Breidenbach, Johannes; Kändler, Gerald (2013):** A flexible stem taper and volume prediction method based on mixed-effects B-spline regression. *European Journal of Forest Research* 132(5-6): 983–997.
   DOI [10.1007/s10342-013-0715-0](<https://doi.org/10.1007/s10342-013-0715-0>) · Fundort <https://doi.org/10.1007/s10342-013-0715-0>
   Hindernis: Bezahlschranke (Verlag; laut OpenAlex keine freie Fassung). Wofür: Güte der Schaftkurven, die dem Zusatzmodul Schaftform zugrunde liegen: Zahl der Probestämme, Fehler je Baumart.
@@ -3169,6 +3192,21 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – zitiert in OLG Frankfurt, Beschluss vom 05.02.2026 – 11 U 9/25, Rn. 8–9, https://recht.nulegal.eu/rechtsprechung/olg-frankfurt-main/2026-02-05/11-u-9-25.
   Anmerkung: Fundstelle in Zeitschriften nicht ermittelt.
   Suche: `OLG Stuttgart 2 U 117/76 Hochsitz Verkehrssicherungspflicht` · Kennung: `olg-stuttgart-1976-2-u-117-76-hochsitz`
+- **Offer (2013):** Waldgrundstücksmarktbericht Hessen. *AFZ-DerWald*: 27–39.
+  Hindernis: nur gedruckt (AFZ-DerWald 68, S. 27–39). Wofür: Kaufpreise und Marktanpassung von Wald.
+  Nachweis: teilweise bestätigt – Literaturliste zur Waldbewertung, HessenForst.
+  Anmerkung: Jahrgang 68; Vorname und Heft nicht ermittelt.
+  Suche: `AFZ-DerWald 68 (2013) S. 27–39` · Kennung: `offer-2013-waldgrundstuecksmarktbericht-hessen`
+- **Offer (2014):** Marktkonforme Verkehrswertermittlung von Waldgrundstücken. *Wertermittlungsforum*: 148–159.
+  Hindernis: nur gedruckt (Wertermittlungsforum 32, S. 148–159). Wofür: Marktanpassung von Sachwerten bei Wald.
+  Nachweis: teilweise bestätigt – Literaturliste zur Waldbewertung, HessenForst.
+  Anmerkung: Jahrgang 32; Vorname und Heft nicht ermittelt.
+  Suche: `Wertermittlungsforum 32 (2014) S. 148–159` · Kennung: `offer-2014-marktkonforme-verkehrswertermittlung`
+- **Offer; Raschka; Staupendahl (2015):** Aktualisierung der Alterswertfaktoren – Anlass und Methodik. *AFZ-DerWald*: 15–17.
+  Hindernis: nur gedruckt (AFZ-DerWald 70, S. 15–17). Wofür: Begründung der seit 2019 geltenden Alterswertfaktoren.
+  Nachweis: teilweise bestätigt – Literaturliste zur Waldbewertung, HessenForst.
+  Anmerkung: Jahrgang 70; Heft und Vornamen nicht ermittelt.
+  Suche: `AFZ-DerWald 70 (2015) S. 15–17` · Kennung: `offer-2015-alterswertfaktoren`
 - **PricewaterhouseCoopers; ö:konzept (2013):** Gutachten zum potenziellen Nationalpark im Nordschwarzwald.
   Hindernis: Zugang ungeklärt (nur die Kurzfassung ist online auffindbar; Gesamtgutachten (Langfassung) nicht gefunden). Wofür: Methodik hinter den Holz- und Arbeitsplatzzahlen (Kapitel Forst- und Holzwirtschaft) bei Nationalparkausweisung.
   Nachweis: teilweise bestätigt – Kurzfassung (April 2013) https://www.nationalpark-schwarzwald.de/fileadmin/Mediendatenbank_Nationalpark/05_Mitmachen/Beteiligung/Gebietsgliederung/Anhang3_Gutachten_pwc_kurzfassung_BF.pdf.
@@ -3224,6 +3262,12 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – DNB https://d-nb.info/1065401965.
   Anmerkung: Kurzfassungen gelesen: vogl-2015-innovative-waldprojekte-lwf, vogl-2023-waldpaedagogik-25-jahre-lwf.
   Suche: `"Innovative Waldprojekte" Vogl Mandl Meixner Klatt oekom 2015` · Kennung: `vogl-2015-innovative-waldprojekte-buch`
+- **Wagner (2010):** Bestimmungsgründe von Waldgrundstückspreisen in Hessen. Sauerländer.
+  ISBN 978-3-7939-7037-8
+  Hindernis: nur gedruckt (Sauerländer, XVI+137 S.). Wofür: Gemessene Einflüsse auf Kaufpreise, möglicher Marktabschlag gegen Sachwert.
+  Nachweis: teilweise bestätigt – Literaturliste zur Waldbewertung, HessenForst.
+  Anmerkung: Schriften zur Forst- und Umweltökonomie 37; Vorname nicht ermittelt.
+  Suche: `ISBN 978-3-7939-7037-8, Schriften zur Forst- und Umweltökonomie 37` · Kennung: `wagner-2010-waldgrundstueckspreise-hessen`
 - **Weyhrauch, Willy (2026):** Holzdiebstahl im Wald in Sachsen-Anhalt (Bericht in der Ostdeutschen Allgemeinen, 27.10.2026).
   Fundort <https://www.berliner-zeitung.de/article/sachsen-anhalt-holzdiebstahl-harz-wald-10534931>
   Hindernis: Bezahlschranke. Wofür: Vollständige Angaben des Wirtschaftsministeriums und der Polizei Sachsen-Anhalt (Fallzahlen, Schaden 2022/2023, betroffene Region, Gegenmaßnahmen); bisher nur der frei lesbare Anfang ausgewertet.
@@ -4042,6 +4086,10 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: teilweise bestätigt – https://www.tarifregister.nrw.de/material/forstbetriebe3.pdf (nur Suchauszug gesehen).
   Anmerkung: Arbeitstitel; genauer Titel des Tarifvertrags nicht bestätigt.
   Suche: `Tarifregister NRW "Forstbetriebe, private" Oberförster Forstverwalter Entgelt` · Kennung: `lfav-nrw-tarifvertrag-private-forstbetriebe`
+- **Landesbetrieb Wald und Holz Nordrhein-Westfalen (2026):** Anlage 5 zur Waldbewertung: Preise 2026 (Druckvorlage).
+  Hindernis: frei, von Hand abrufbar (Server fachportal.wald-und-holz.nrw.de antwortete am 23.12.2026 mehrfach nicht; im Browser versuchen). Wofür: Aktuelle Stammholzpreise für Birke und Erle je Güte und Stärke aus einem großen Landesbetrieb (Wirtschaftsjahre 2023–2025).
+  Nachweis: teilweise bestätigt – Treffer der Websuche mit Titel und Kopfzeile, 23.12.2026; Dokument nicht geöffnet.
+  Suche: `https://fachportal.wald-und-holz.nrw.de/system/files/media/document/file/anl05_druckvorlage_preise_2026.pdf` · Kennung: `wald-und-holz-nrw-2026-waldbewertung-anlage-5-preise`
 - **Statistisches Bundesamt (Destatis) (o. J.):** GENESIS-Online, Tabelle 61231-0002: Erzeugerpreisindizes der Produkte des Holzeinschlags aus den Staatsforsten, Monate, nach Holzart und Sorte (2021–2026).
   freie Fassung <https://genesis.destatis.de/datenbank/online?sequenz=tabelleErgebnis&selectionname=61231-0002>
   Hindernis: frei, von Hand abrufbar (REST-Abruf mit Gastzugang abgelehnt (Code 15); Weboberfläche nur per JavaScript; von Hand oder mit kostenloser Registrierung abrufen). Wofür: Monatswerte Kiefer (Stammholz, B, C) 2022–2026, um „Kiefernrundholz heute rund 30 % teurer als 2022“ direkt zu prüfen (FC-AA04); Fichte-Monatswerte ab 2021 für die Simulation.

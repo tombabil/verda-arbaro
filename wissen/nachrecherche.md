@@ -1228,8 +1228,10 @@ Wetter und Käfer:
 
 Holz:
 
-- Schaftform, Erntezeit, Kalamität: Kublin u. a. 2013 (Güte der Schaftkurven), Dieter 2001 und Fuchs u. a. 2022 (Erlös- und Kostenfaktoren) am Original lesen; Arbeitszeiten der Holzernte in Thüringen je Verfahren und Stückmasse; heutige Alterswertfaktoren und Abschläge auf den Marktpreis in Thüringer Gutachten.
-- Der Kern ist an der eigenen Volumenformel eingestellt; mit der Schaftform nach TapeS verfehlen einzelne Ertragstafel-Prüfungen ihren Sollbereich. Vor dem Einschalten ist der Kern neu einzustellen.
+- Kublin u. a. 2013, Dieter 2001 und Fuchs u. a. 2022 am Original lesen (gesperrt oder nur gedruckt); der Kostenfaktor 1,15 bei Schadholz ist auch beim Erstautor nur eine Annahme.
+- Erntezeiten je Stückmasse aus Thüringen; Buche bis 35 cm Brusthöhendurchmesser, wo Betriebsdaten und Zeitstudien sich widersprechen.
+- Marktabschlag auf den Sachwert von Wald in Prozent; Thüringer Gutachterpraxis; Nachfolge der niedersächsischen Waldbewertungsrichtlinie 2020; Geltung der ThürGemBV.
+- Der Kern ist an der eigenen Volumenformel eingestellt. Grundlagen für die Neu-Eichung stehen in `waldbau/volumenfunktionen-derbholz.md`; offen sind gemessene Volumen und die Entscheidung zwischen TapeS und den TreeGrOSS-Funktionen.
 
 Wild:
 
@@ -1240,12 +1242,12 @@ Wild:
 
 Verjüngung und Verbiss:
 
-- Verbiss in Lücken: Zaunpaare nur mit Rehwild über zehn Jahre auf Freiflächen, mit Höhe und Zahl je Baumart; Verbissaufnahmen in Lücken verschiedener Größe und im Bestand daneben, auch für Eiche, Kiefer und Lärche. Gegenbefunde (Moser u. a. 2008) sind nur über Dritte bekannt.
-- Höhenverlust beim Bergahorn: Der letzte Trieb verliert wenig (Felddaten 0,29 Jahre je Leittriebverbiss gegen 1 im Modell), Zaunvergleiche zeigen großen Rückstand. Gesucht: mehrjährige Messungen an denselben Pflanzen; ebenso für die Tanne.
-- Buche: Höhe ohne zu mit Zaun belegt 0,76, im Modell 0,94.
-- Verjüngungsdichte in Lücken: Die Belege reichen von 400 bis rund 60.000 je ha. Gesucht: Thüringer Aufnahmen mit Zählschwelle, Vorausverjüngung und Mastjahr.
-- Trockenjahre, Brombeere und Reitgras wirken im Modell nicht auf die Ansamung am Ort.
-- Höhenverteilung: Im Modell überschreiten in Lücken zu viele Pflanzen früh 1,3 m.
+- Verbiss in Lücken: Zaunpaare nur mit Rehwild über zehn Jahre auf Freiflächen, mit Höhe und Zahl je Baumart, weiter nicht gefunden. Die Bundeswaldinventur zeigt keinen allgemeinen Aufschlag auf offenen Punkten (0,88 und 1,09); der Aufschlag im Modell ist zu prüfen. Moser u. a. 2008 weiter nur als Vorfassung gelesen.
+- Höhenverlust beim Bergahorn: Der Widerspruch ist durch leittrieblose Pflanzen, abgebissenes Stück und Folgejahre erklärbar (Schätzung 0,8 bis 1 Jahr). Offen bleibt eine Messreihe an denselben Pflanzen, auch für die Tanne.
+- Buche: Höhe ohne zu mit Zaun belegt 0,76 und 0,84, im Modell 0,94.
+- Verjüngungsdichte in Lücken: Thüringer Werte aus der Bundeswaldinventur liegen vor. Offen bleiben Lückengröße, Jahr der Öffnung und Mastjahr.
+- Brombeere: Wirkung je Deckung nur für Traubeneiche belegt. Reitgras und Trockenjahre: keine Zahlen zur Ansamung.
+- Dichten von 20 bis 50 cm aus der Bundeswaldinventur neu rechnen (Kreisradius 1 m ab vier Pflanzen); das Kalibrierwerkzeug rechnet diese Klasse bisher immer mit 2 m.
 
 Tageswetter im Spielablauf (23.12.2026), offen:
 
@@ -1255,3 +1257,38 @@ Tageswetter im Spielablauf (23.12.2026), offen:
 - Arbeitszeit für Fällen und Aufarbeiten unter 15 cm Brusthöhendurchmesser.
 
 Nachtrag zu älteren Abschnitten (23.12.2026): Erledigt sind die Umrechnung von Brandtagen in Brände und die Zahl der Offenlandarten. Teilweise geklärt: Zuwachsausgleich der Randbäume neben Rückegassen (Ausland belegt: 58 % bei Fichte; offen bleiben Thüringen und die Erholungszeiten); Mast beim Nadelholz (Fichte und Kiefer belegt; offen bleiben Tanne, Lärche, Douglasie und Samenmengen); Ausschlag alter Stöcke (offen bleibt die Alterskurve je Baumart). Für das Lichtmodell liegt ein frei lizenzierter Blattflächen-Datensatz vor (Forrester 2017), der nur von Hand zu laden ist.
+
+## Stand älterer Abschnitte nach der Nachrecherche Holz, Verjüngung und Betrieb (23.12.2026)
+
+Die folgenden Listen ersetzen die offenen Punkte der genannten älteren Abschnitte.
+
+Preislücke im Wirtschaftsmodul (Artenzuordnung und RVR für Birke und Erle sind erledigt):
+
+- Holzpreise: aktuelle Verkäufe von Birke C; jeder Verkaufsbeleg für Birke oder Erle in Güte D; Preistafel NRW 2026.
+- Reinertrag: Der SVLFG-Beitrag für 100 ha beträgt rechnerisch 1.818 € (2025). Betriebe mit 50–200 ha nutzten bundesweit 7,2 Efm/ha·a. Offen: Thüringer Wert für diese Größenklasse, ein echter Beitragsbescheid.
+
+Jagdkosten:
+
+- Aufstellen eines gekauften Drückjagdbocks und Bauzeit einer Ansitzleiter.
+- Verpflegung und Personal je Gesellschaftsjagd; Verwertung der Strecke; Kosten einer Niederwild-Treibjagd.
+- Aktuelle Kanzelpreise; gemessene Haltbarkeit. Kirrmengen in Thüringen. Ergebnis der vierten Änderung der Jagdzeitenverordnung.
+- Wildmodul: Die 35 Stunden der Jagdleitung enthalten die Standkontrolle; Doppelzählung beheben.
+
+Fixkosten:
+
+- Erledigt: Beitragsformel über 100 ha, stillgelegter Wald, Grundsteuerfaktoren, Jahresstunden. Die Umstellung im Wirtschaftsmodul steht aus.
+- Offen: Nachweis der SVLFG für stillgelegten Wald; Sachkosten einer Forstverwaltung; Kopfzahlen statt Vollzeitstellen.
+
+Wald erben:
+
+- Jagdpachtpreise in Thüringen.
+- Trefferquote ungeübter Waldbesitzer und eines einzelnen Kontrollgangs; fester Thüringer Rhythmus.
+- Maße von Waldparzellen in Thüringen (belegt nur Bayern und Sachsen); Urteil zum Notweg für die Holzabfuhr.
+- Fläche mit ungeklärtem Eigentum: Abgrenzungen verschieden, amtliche Zahl fehlt.
+
+Stiftungswald:
+
+- Statistik zum Stiftungswald in Deutschland; Betriebszahlen einer Familienstiftung.
+- Gemessene Kosten von Wald ohne Nutzung; Grund der Abweichung 70.000 gegen 63.058 ha beim DBU Naturerbe.
+
+Verjüngung in Lücken und Betriebsmodul: Erledigt sind die Höhe auf Freiflächen, das Durchreichen der Option im Betriebsmodul, das Licht im kleinen Loch und der Umriss je Bestand.

@@ -6,6 +6,8 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Verjüngung und Verbiss: Thüringer Pflanzenzahlen nach Öffnung und Verbiss auf offenen gegen geschlossene Punkte aus der Bundeswaldinventur; Wirkung der Brombeere auf Eiche; Erklärung des Höhenverlusts beim Bergahorn; 9 Quellen, 36 Kennzahlen.
+- Nachrecherche Holz und Betriebswirtschaft: Prüfstein für Erntezeiten, Alterswertfaktoren von 2019, Beitragsformel der Berufsgenossenschaft über 100 ha, Grundsteuer für Nichtwald, Anteile der Weichlaubhölzer in Thüringen, Vergleich der Volumenfunktionen mit der BWI.
 - Wetter, Käfer, Waldbrand: Brände je Gefahrenstufe aus 216 Thüringer Einzelbränden; Ostthüringer Gefährdungsregion mit eigenen Grenzen; Schwärm- und Befallsbeginn des Buchdruckers in der Wissensbasis berichtigt (zwei bis vier Wochen früher); Zuwachs neben Rückegassen, Mast von Fichte und Kiefer ergänzt.
 - Nachrecherche Berufe und Lebenswege: Jagdscheinkosten Thüringen auf 78/150 € (seit Juni 2024), Wald in Bewirtschaftung der Staatlichen Forstwirtschaftsbetriebe auf 743.000 ha, acht Berufseinträge am Original geprüft und berichtigt, Wehrdienst und Jagdgesetz 1991 am Gesetzblatt belegt, neuer Eintrag Wald- und Pilzwörter im Schiefergebirge.
 - Betriebsmodul: reicht die Zusatzmodule durch (Erntezeit je Hieb im Protokoll, Schadausmaß im Plan, Rehwild in Altersklassen, Schwarzwildstand, Käfergenerationen aus dem Tageswetter); alles wahlweise, ohne Angaben unveränderte Ergebnisse.
