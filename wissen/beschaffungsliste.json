@@ -18190,5 +18190,76 @@
     "suchhilfe": "AFZ 1990, Heft 33-34",
     "nachweis": "teilweise",
     "nachweis_quelle": "Literaturangabe bei Schurr 2006 (Dissertation Freiburg), Kapitel DDR; am Werk selbst nicht geprüft"
+  },
+  {
+    "id": "forrester-2017-blattflaeche-datensatz",
+    "abschnitt": "wachstum-standort",
+    "vorrang": true,
+    "autoren": [
+      "Forrester, David I."
+    ],
+    "jahr": 2017,
+    "titel": "Specific leaf area, biomass equations and leaf area equations for European tree species",
+    "typ": "datensatz",
+    "doi": "10.17632/4jytx9s44j.1",
+    "url_verlag": "https://doi.org/10.17632/4jytx9s44j.1",
+    "sprache": "en",
+    "hindernis": "frei-von-hand",
+    "hindernis_detail": "Mendeley Data, CC BY 4.0; der automatische Abruf liefert nur eine Webseite, im Browser ladbar (Forrester_etal_AppendixA.xlsx)",
+    "wofuer": "Blattfläche je Baumart aus Durchmesser und Bestandesgrößen; fehlende Umrechnung für das Lichtmodell",
+    "suchhilfe": "Forrester_etal_AppendixA.xlsx Mendeley Data 4jytx9s44j",
+    "nachweis": "verifiziert",
+    "nachweis_quelle": "DataCite https://api.datacite.org/dois/10.17632/4jytx9s44j.1"
+  },
+  {
+    "id": "schattenberg-2024-tannensaat-fichte",
+    "abschnitt": "waldbau",
+    "vorrang": false,
+    "autoren": [
+      "Schattenberg, Christian",
+      "Stritih, Ana",
+      "Thom, Dominik"
+    ],
+    "jahr": 2024,
+    "titel": "More water, less light: how to improve silver fir seeding to convert Norway spruce monocultures into mixed stands in a drier region of Germany",
+    "typ": "zeitschriftenartikel",
+    "zeitschrift": "Forestry: An International Journal of Forest Research",
+    "band": "97",
+    "heft": "4",
+    "seiten": "615-624",
+    "doi": "10.1093/forestry/cpad069",
+    "url_verlag": "https://doi.org/10.1093/forestry/cpad069",
+    "sprache": "en",
+    "hindernis": "frei-von-hand",
+    "hindernis_detail": "Verlagsseite liefert beim automatischen Abruf nur eine Webseite",
+    "wofuer": "Keimlingsdichte nach Tannensaat unter Fichte (103 Saat-, 25 Vergleichsflächen)",
+    "suchhilfe": "\"More water, less light\" silver fir seeding Schattenberg 2024",
+    "nachweis": "verifiziert",
+    "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1093/forestry/cpad069"
+  },
+  {
+    "id": "lindman-2023-buchdrucker-waermesumme-habitat",
+    "abschnitt": "stoerungen",
+    "vorrang": false,
+    "autoren": [
+      "Lindman, Ly",
+      "Ranius, Thomas",
+      "Schroeder, Martin"
+    ],
+    "jahr": 2023,
+    "titel": "Regional climate affects habitat preferences and thermal sums required for development of the Eurasian spruce bark beetle, Ips typographus",
+    "typ": "zeitschriftenartikel",
+    "zeitschrift": "Forest Ecology and Management",
+    "band": "544",
+    "seiten": "121216",
+    "doi": "10.1016/j.foreco.2023.121216",
+    "url_verlag": "https://doi.org/10.1016/j.foreco.2023.121216",
+    "sprache": "en",
+    "hindernis": "frei-von-hand",
+    "hindernis_detail": "Hochschulablage liefert beim automatischen Abruf nur eine Webseite",
+    "wofuer": "Befall und Entwicklung an besonnten und schattigen Fichten",
+    "suchhilfe": "Lindman Ranius Schroeder 2023 Ips typographus thermal sums habitat preferences",
+    "nachweis": "verifiziert",
+    "nachweis_quelle": "Crossref https://api.crossref.org/works/10.1016/j.foreco.2023.121216"
   }
 ]

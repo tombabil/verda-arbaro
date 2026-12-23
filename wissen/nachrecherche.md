@@ -1222,8 +1222,9 @@ Offen:
 Wetter und Käfer:
 
 - Die Wärmesummen für Schwärmen (60,5) und Befall (140,3 Gradtage) des Buchdruckers zählen Tageshöchstwerte, nicht Tagesmittel [baier-2007-phenips]; mit Tagesmitteln kam der Befall in Thüringen 23–31 Tage zu spät.
-- Offen: Anteil besonnter und schattiger Fichten je Höhenstufe; Zusammenhang zwischen Gefahrentagen und Zahl der Brände in Thüringen; Zuordnung der Flächen zu den Gefährdungsregionen des Waldbrandgefahrenindex.
-- Die Käfergenerationen aus dem Tageswetter treffen die Befallsreihe schlechter als der Weg über die Sommertemperatur und bleiben ein Versuch.
+- Erledigt: Brände je Stufe des Waldbrandgefahrenindex (`wbg-brandrate-*`); Ostthüringer Kreise mit eigener Gefährdungsregion (aus Daten erschlossen).
+- Die Käfergenerationen aus dem Tageswetter rechnen mit zu viel Sonne. Mit Rindentemperatur gleich Lufttemperatur treffen sie die Befallsreihe besser als der Weg über die Sommertemperatur (Fehler 7,0 gegen 10,2; an einer kurzen Reihe mit vielen Varianten verglichen). Umstellung und Neueichung stehen aus.
+- Offen: gemessener Flächenanteil besonnter Fichten je Höhenstufe; amtliche Karte der Regionen des Waldbrandgefahrenindex; Grund der Zeitdrift in Artern; Brandfläche je Gefahrenstufe; amtliche Zeit für das Büchsenlicht.
 
 Holz:
 
@@ -1252,3 +1253,5 @@ Tageswetter im Spielablauf (23.12.2026), offen:
 - Büchsenlicht: Helligkeit oder Sonnenstand, bis zu dem sicheres Ansprechen möglich ist, mit Mondphase und Schneelage.
 - Dauer der Käferstadien (Bohrmehl, Spechtabschläge, Nadelfall) in Abhängigkeit von der Temperatur.
 - Arbeitszeit für Fällen und Aufarbeiten unter 15 cm Brusthöhendurchmesser.
+
+Nachtrag zu älteren Abschnitten (23.12.2026): Erledigt sind die Umrechnung von Brandtagen in Brände und die Zahl der Offenlandarten. Teilweise geklärt: Zuwachsausgleich der Randbäume neben Rückegassen (Ausland belegt: 58 % bei Fichte; offen bleiben Thüringen und die Erholungszeiten); Mast beim Nadelholz (Fichte und Kiefer belegt; offen bleiben Tanne, Lärche, Douglasie und Samenmengen); Ausschlag alter Stöcke (offen bleibt die Alterskurve je Baumart). Für das Lichtmodell liegt ein frei lizenzierter Blattflächen-Datensatz vor (Forrester 2017), der nur von Hand zu laden ist.

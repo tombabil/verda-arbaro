@@ -19,14 +19,14 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 769**, davon 252 mit Vorrang; 316 mit DOI, 81 mit ISBN, 102 mit freier Fassung.
+**Werke gesamt: 772**, davon 253 mit Vorrang; 319 mit DOI, 81 mit ISBN, 102 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
-| Waldbau, Dauerwald und Plenterwald | 40 | 9 |
-| Wachstum, Ertrag, Standort und Relief | 29 | 2 |
+| Waldbau, Dauerwald und Plenterwald | 41 | 9 |
+| Wachstum, Ertrag, Standort und Relief | 30 | 3 |
 | Boden, Wasser und Kohlenstoff | 35 | 11 |
-| Störungen: Käfer, Sturm, Dürre, Klima | 42 | 14 |
+| Störungen: Käfer, Sturm, Dürre, Klima | 43 | 14 |
 | Wild, Jagd, Verbiss und Schäle | 220 | 90 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 90 | 35 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 22 | 3 |
@@ -36,7 +36,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 414 |
+| verifiziert | 417 |
 | teilweise bestätigt | 254 |
 | unbestätigt | 101 |
 
@@ -44,7 +44,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 |---|---:|
 | Bezahlschranke | 230 |
 | nur gedruckt | 145 |
-| frei, von Hand abrufbar | 225 |
+| frei, von Hand abrufbar | 228 |
 | nicht veröffentlicht | 46 |
 | Zugang ungeklärt | 123 |
 
@@ -54,10 +54,10 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | bericht | 75 |
 | buch | 85 |
 | buchkapitel | 20 |
-| datensatz | 17 |
+| datensatz | 18 |
 | dissertation | 19 |
 | sonstiges | 46 |
-| zeitschriftenartikel | 393 |
+| zeitschriftenartikel | 395 |
 
 ## Legende
 
@@ -134,6 +134,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ### Wachstum, Ertrag, Standort und Relief
 
+- **Forrester, David I. (2017):** Specific leaf area, biomass equations and leaf area equations for European tree species.
+  DOI [10.17632/4jytx9s44j.1](<https://doi.org/10.17632/4jytx9s44j.1>) · Fundort <https://doi.org/10.17632/4jytx9s44j.1>
+  Hindernis: frei, von Hand abrufbar (Mendeley Data, CC BY 4.0; der automatische Abruf liefert nur eine Webseite, im Browser ladbar (Forrester_etal_AppendixA.xlsx)). Wofür: Blattfläche je Baumart aus Durchmesser und Bestandesgrößen; fehlende Umrechnung für das Lichtmodell.
+  Nachweis: verifiziert – DataCite https://api.datacite.org/dois/10.17632/4jytx9s44j.1.
+  Suche: `Forrester_etal_AppendixA.xlsx Mendeley Data 4jytx9s44j` · Kennung: `forrester-2017-blattflaeche-datensatz`
 - **Hein, Sebastian; Spiecker, Heinrich (2008):** Crown and tree allometry of open-grown ash (Fraxinus excelsior L.) and sycamore (Acer pseudoplatanus L.). *Agroforestry Systems* 73(3): 205–218.
   DOI [10.1007/s10457-008-9145-2](<https://doi.org/10.1007/s10457-008-9145-2>)
   Hindernis: Bezahlschranke (Springer, laut OpenAlex nicht frei (closed)). Wofür: Kronenansatzhöhe, Kronenanteil und Kronenbreite des Bergahorns aus BHD und Höhe (freistehende Bäume); einzige gefundene artspezifische Kronenansatzfunktion für Bergahorn außerhalb von TreeGrOSS, für die Artvorlage Bergahorn.
@@ -3414,6 +3419,11 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1111/1365-2664.12950.
   Anmerkung: Gesucht ist nur das Ergänzungsmaterial; der Hauptartikel ist als Steckbrief schall-2018-bewirtschaftung-biodiversitaet-buche vorhanden. Benötigt wird das Ergänzungsmaterial (Supporting Information mit Tab. S1), nicht der Hauptartikel.
   Suche: `"The impact of even-aged and uneven-aged forest management on regional biodiversity of multiple taxa in European beech forests" Schall 2018 Supporting Information` · Kennung: `schall-2018-supporting-information`
+- **Schattenberg, Christian; Stritih, Ana; Thom, Dominik (2024):** More water, less light: how to improve silver fir seeding to convert Norway spruce monocultures into mixed stands in a drier region of Germany. *Forestry: An International Journal of Forest Research* 97(4): 615-624.
+  DOI [10.1093/forestry/cpad069](<https://doi.org/10.1093/forestry/cpad069>) · Fundort <https://doi.org/10.1093/forestry/cpad069>
+  Hindernis: frei, von Hand abrufbar (Verlagsseite liefert beim automatischen Abruf nur eine Webseite). Wofür: Keimlingsdichte nach Tannensaat unter Fichte (103 Saat-, 25 Vergleichsflächen).
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1093/forestry/cpad069.
+  Suche: `"More water, less light" silver fir seeding Schattenberg 2024` · Kennung: `schattenberg-2024-tannensaat-fichte`
 - **Schmidt, Uwe Eduard (2009):** Wie erfolgreich war das Dauerwaldkonzept bislang: eine historische Analyse. *Schweizerische Zeitschrift für Forstwesen* 160(6): 144–151.
   DOI [10.3188/szf.2009.0144](<https://doi.org/10.3188/szf.2009.0144>) · ISSN 0036-7818 · Fundort <https://doi.org/10.3188/szf.2009.0144>
   Hindernis: frei, von Hand abrufbar (frei im Archiv der Zeitschrift bzw. e-periodica, Zugangsprüfung). Wofür: Geschichte des Dauerwaldkonzepts.
@@ -3498,6 +3508,11 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1093/forestry/cpab040.
   Anmerkung: Online 2021 erschienen, Heft 2022.
   Suche: `"Adaptation strategies for spruce forests—economic potential of bark beetle management and Douglas fir cultivation in future tree species portfolios" Fuchs 2021` · Kennung: `fuchs-2022-anpassung-fichte-borkenkaefer`
+- **Lindman, Ly; Ranius, Thomas; Schroeder, Martin (2023):** Regional climate affects habitat preferences and thermal sums required for development of the Eurasian spruce bark beetle, Ips typographus. *Forest Ecology and Management* 544: 121216.
+  DOI [10.1016/j.foreco.2023.121216](<https://doi.org/10.1016/j.foreco.2023.121216>) · Fundort <https://doi.org/10.1016/j.foreco.2023.121216>
+  Hindernis: frei, von Hand abrufbar (Hochschulablage liefert beim automatischen Abruf nur eine Webseite). Wofür: Befall und Entwicklung an besonnten und schattigen Fichten.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.foreco.2023.121216.
+  Suche: `Lindman Ranius Schroeder 2023 Ips typographus thermal sums habitat preferences` · Kennung: `lindman-2023-buchdrucker-waermesumme-habitat`
 - **Münder, Kristian; Seltmann, Christian Torsten; Wernicke, Jakob (2022):** Schlussbericht zum Verbundvorhaben: Bewirtschaftung der Fichte im Mittelgebirge unter Berücksichtigung des aktuellen Wachstumsgangs und Risikoabschätzung (FIRIS).
   DOI [10.13140/RG.2.2.19056.12804](<https://doi.org/10.13140/RG.2.2.19056.12804>)
   Hindernis: frei, von Hand abrufbar (Nur über ResearchGate (DOI), dort Anmeldung/Bot-Schutz; nicht umgangen. Kein Exemplar bei TIB/FNR gefunden.). Wofür: Einzige thüringisch-sächsische Auswertung zu Buchdrucker-Prädisposition (PAS, rasterbasiert), Fichtenwachstum nach Höhe (Feuchte- vs. Temperaturlimitierung um etwa 600 m) – Grundlage für eine Thüringer Höhenschwelle des Buchdruckerrisikos.
