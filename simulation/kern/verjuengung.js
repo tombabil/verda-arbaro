@@ -113,7 +113,8 @@ export function ansamungsanteile(anteileOrt, hintergrund) {
  * @param {object} [wild] Wildfaktoren je Art und Höhenklasse (Rückgabe `verbiss.arten` des Wildmoduls);
  *   fehlt die Angabe, gilt Zuwachsfaktor 1 und Zusatzsterben 0
  * @param {object} [extra] freiwillig: { ansamungsfaktor: { art: Faktor } (Mastregel, mast.js),
- *   kultur: { art: { anteil, ueberleben } } (Kulturen, kultur.js → kulturMischung) }; ohne Angabe wie bisher
+ *   kultur: { art: { anteil, ueberleben } } (Kulturen, kultur.js → kulturMischung), lichtHoehe: Licht (%) nur für den
+ *   Höhenzuwachs, mindestzuwachs: { art: m/a } (beide aus verjuengungsraster.js) }; ohne Angabe wie bisher
  */
 export function verjuengungsJahr(verj, licht, anteile, ansamung, wild = null, extra = null) {
   const einwuchs = {};
@@ -132,7 +133,8 @@ export function verjuengungsJahr(verj, licht, anteile, ansamung, wild = null, ex
       const kl = klassen[k];
       const w = wildFaktor(wild, a, k);
       let ueberlebt = kl.n * ueberlebensanteil * ausduennung;
-      let iH = klassenZuwachs(a, licht, k);
+      let iH = klassenZuwachs(a, extra?.lichtHoehe ?? licht, k);
+      if (extra?.mindestzuwachs?.[a] > iH) iH = extra.mindestzuwachs[a];
       if (w) {
         ueberlebt *= 1 - w.sterben;
         iH *= w.zuwachs;

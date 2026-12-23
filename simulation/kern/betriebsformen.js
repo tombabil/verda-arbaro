@@ -158,6 +158,15 @@ export function teileBestand(bestand, teil) {
   }
   if (Array.isArray(bestand.kulturen)) neu.kulturen = bestand.kulturen.map((k) => ({ ...k }));
   if (bestand.erschliessung) neu.erschliessung = { ...bestand.erschliessung };
+  if (bestand.verjuengungsraster) {
+    // Der Teil kennt den Vorbestand weiter (Vorausverjüngung nach Räumung); Zellen gelten nur für die ganze Fläche.
+    const { vorbestand, lichtSchirm } = bestand.verjuengungsraster;
+    neu.verjuengungsraster = {
+      zellen: Math.max(1, Math.round(seitenlaenge(neu) / annahme('sa-raster-zelle'))), vorbestand, alt: {}, flecken: [], rest: null,
+      ...(lichtSchirm != null ? { lichtSchirm } : {}),
+    };
+    delete bestand.verjuengungsraster;
+  }
   const einzel = 1 / F + 1e-9;
   const bleiben = [];
   for (const b of bestand.baeume) {

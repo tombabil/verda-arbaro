@@ -3653,6 +3653,195 @@
      "guete": "B",
      "alternativen": [],
      "hinweis": "Höchstgröße von Lochhieben und schematischen Verjüngungsverfahren in FSC-zertifizierten Betrieben (HessenForst); Prüfgröße für Teilflächenhiebe im Kern."
+    },
+    {
+     "schluessel": "luecke_ansamung_10j",
+     "kennzahl": "vlf-lothar-geraeumt-nach-10j",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Summe der Ansamung auf der Freifläche über zehn Jahre (Kern, Lückenmodell)."
+    },
+    {
+     "schluessel": "luecke_ansamung_anteil_jahr1_4",
+     "kennzahl": "vlf-ansamung-anteil-jahr1-4",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Verteilung der Ansamung auf die Jahre nach der Öffnung."
+    },
+    {
+     "schluessel": "luecke_vorausverjuengung_laub",
+     "kennzahl": "vlf-lothar-geraeumt-vor-10j",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Startbestand nach Öffnung unter laubholzreichem Schirm; Überlebende nach 10 Jahren, also untere Schätzung."
+    },
+    {
+     "schluessel": "luecke_vorausverjuengung_nadel",
+     "kennzahl": "vlf-vorverjuengung-fichte",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Startbestand nach Öffnung unter nadelholzreichem Schirm."
+    },
+    {
+     "schluessel": "luecke_pionier_birke",
+     "kennzahl": "vlf-lothar-birke-10j",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Ansamung über zehn Jahre, kollin bis submontan."
+    },
+    {
+     "schluessel": "luecke_pionier_weide",
+     "kennzahl": "vlf-lothar-weide-10j",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Ansamung über zehn Jahre, kollin bis submontan."
+    },
+    {
+     "schluessel": "luecke_pionier_vogelbeere",
+     "kennzahl": "vlf-lothar-vogelbeere-10j",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Ansamung über zehn Jahre, kollin bis submontan."
+    },
+    {
+     "schluessel": "luecke_pionier_aspe",
+     "kennzahl": "vlf-lothar-aspe-10j",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Ansamung über zehn Jahre, kollin bis submontan."
+    },
+    {
+     "schluessel": "luecke_pionier_birke_montan",
+     "kennzahl": "vlf-kyrill-thw-birke-8j",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Ansamung in Hoch- und Kammlagen; der Kern nimmt die Mitte der Spanne."
+    },
+    {
+     "schluessel": "luecke_pionier_weide_montan",
+     "kennzahl": "vlf-kyrill-thw-salweide-8j",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Ansamung in Hoch- und Kammlagen; der Kern nimmt die Mitte der Spanne."
+    },
+    {
+     "schluessel": "luecke_pionier_vogelbeere_montan",
+     "kennzahl": "vlf-kyrill-thw-eberesche-8j",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Ansamung in Hoch- und Kammlagen; der Kern nimmt die Mitte der Spanne."
+    },
+    {
+     "schluessel": "luecke_pionier_aspe_montan",
+     "kennzahl": "vlf-kyrill-thw-aspe-8j",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Ansamung in Hoch- und Kammlagen; der Kern nimmt die Mitte der Spanne."
+    },
+    {
+     "schluessel": "luecke_birke_abstand_60_120",
+     "kennzahl": "vlf-birke-abstand-60-120",
+     "guete": "C",
+     "alternativen": [],
+     "hinweis": "Minderung mit dem Samenbaumabstand."
+    },
+    {
+     "schluessel": "luecke_birke_abstand_ueber_120",
+     "kennzahl": "vlf-birke-abstand-ueber-120",
+     "guete": "C",
+     "alternativen": [],
+     "hinweis": "Minderung mit dem Samenbaumabstand."
+    },
+    {
+     "schluessel": "luecke_adlerfarn_dichte_unter_50",
+     "kennzahl": "vlf-adlerfarn-dichte-unter-50",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Nenner des Adlerfarnfaktors."
+    },
+    {
+     "schluessel": "luecke_adlerfarn_dichte_ueber_50",
+     "kennzahl": "vlf-adlerfarn-dichte-ueber-50",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Zähler des Adlerfarnfaktors."
+    },
+    {
+     "schluessel": "luecke_hoehenzuwachs_buche",
+     "kennzahl": "vlf-hoehenzuwachs-buche",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Freiflächenwert."
+    },
+    {
+     "schluessel": "luecke_hoehenzuwachs_eiche",
+     "kennzahl": "vlf-hoehenzuwachs-eiche",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Freiflächenwert."
+    },
+    {
+     "schluessel": "luecke_hoehenzuwachs_fichte_tanne",
+     "kennzahl": "vlf-hoehenzuwachs-fichte",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Freiflächenwert."
+    },
+    {
+     "schluessel": "luecke_hoehenzuwachs_vogelbeere",
+     "kennzahl": "vlf-hoehenzuwachs-vogelbeere",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Freiflächenwert."
+    },
+    {
+     "schluessel": "luecke_hoehenzuwachs_ahorn_weide_aspe",
+     "kennzahl": "vlf-hoehenzuwachs-ahorn-weide-aspe",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Freiflächenwert; der Kern nimmt die Mitte."
+    },
+    {
+     "schluessel": "kronenradius_buche_steigung",
+     "kennzahl": "vlf-kronenradius-buche-steigung",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Kronenrand für die Himmelssicht am Ort (Lückenmodell des Kerns)."
+    },
+    {
+     "schluessel": "kronenradius_buche_achse",
+     "kennzahl": "vlf-kronenradius-buche-achse",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Kronenrand für die Himmelssicht am Ort (Lückenmodell des Kerns)."
+    },
+    {
+     "schluessel": "kronenradius_fichte_steigung",
+     "kennzahl": "vlf-kronenradius-fichte-steigung",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Kronenrand für die Himmelssicht am Ort (Lückenmodell des Kerns)."
+    },
+    {
+     "schluessel": "kronenradius_fichte_achse",
+     "kennzahl": "vlf-kronenradius-fichte-achse",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Kronenrand für die Himmelssicht am Ort (Lückenmodell des Kerns)."
+    },
+    {
+     "schluessel": "luecke_verzoegerung_hoehenreaktion",
+     "kennzahl": "lvb-verzoegerung-hoehenreaktion-buche-freistellung",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Jahre bis zur Höhenreaktion der Vorausverjüngung."
+    },
+    {
+     "schluessel": "luecke_birke_reichweite",
+     "kennzahl": "wt-birke-anflug-reichweite",
+     "guete": "B",
+     "alternativen": [],
+     "hinweis": "Darüber hinaus rechnet der Kern ohne Birkenanflug."
     }
    ]
   },

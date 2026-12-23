@@ -114,5 +114,85 @@
   "regel": "Über der Grundfläche G*, an der das Exponentialmodell 100·exp(−c·G) die Restlicht-Untergrenze F (3,1 % × Laubholzanteil) erreicht, sinkt das Bodenlicht der Verjüngungsschicht weiter mit F·exp(−c2·(G − G*)); c2 wird auf dem vorab festgelegten Raster 0–0,06 je m²/ha mit der Ansamung und dem Höhenzuwachsfaktor über 3 m an den Exploratorien kalibriert (Stand 6, c2 = 0,02). Unterhalb von G* und unter reinem Nadelholz ändert sich nichts.",
   "begruendung": "Die harte Untergrenze ließ das Licht unter reiner Buche ab 23,8 m²/ha konstant; Schicht und Einwuchs hingen darüber nicht mehr von G ab, obwohl der Exploratorien-Einwuchs von 7,7 (25–30 m²/ha) auf 3,7 (ab 35 m²/ha) fällt und Langula, Weberstedter Holz und die Schweizer Reservate (lvb-einwuchs-buche-langula-g27, lvb-einwuchs-buche-weberstedter-1cm, heiri-2009) bei hoher Grundfläche kaum noch Einwuchs zeigen. Die Sensormessungen in alten Hainich-Beständen liegen im Mittel bei 1,5 % (lvb-licht-hainich-par-mittel), also unter der Untergrenze. Eine Messreihe Licht gegen Grundfläche über 24 m²/ha unter reiner Buche fehlt; die exponentielle Fortsetzung mit eigener Steigung ist die einfachste Form, die die Untergrenze bei G* stetig fortsetzt. Der Lauf ohne Untergrenze (Stand 5) war verworfen worden, weil er Testfall 12 und den Hainich-Vorrat verletzte; die weiche Form lässt alles unter G* unverändert.",
   "status": "spielannahme"
+ },
+ {
+  "id": "sa-raster-zelle",
+  "wert": 10,
+  "regel": "Die Verjüngung wird am Ort in Zellen von rund diesem Maß (m) geführt; Zellen derselben Öffnung und Lichtstufe bilden einen Flecken mit gemeinsamer Schicht.",
+  "begruendung": "Eine Lücke von 0,05 ha ist rund 25 m breit; mit 10 m liegen Mitte und Rand in verschiedenen Zellen, und das Licht fällt nach Mihók u. a. 2005 innerhalb von 10–15 m unter dem Schirm auf den Bestandeswert. Feinere Zellen erfassen in Probeläufen dieselben Lücken, kosten aber viermal so viel. Belegt ist die Zellgröße nicht.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-raster-licht",
+  "wert": {
+   "richtungen": 8,
+   "schirmhoehe_m": 10
+  },
+  "regel": "Licht am Ort = 100·S + (1 − S)·Schirmlicht. S ist die Himmelssicht: Mittel über acht Richtungen von 1/(1 + (h/d)²) mit der Höhe h und dem Abstand d des höchsten Kronenrands. Als Schirm zählen Bäume ab 10 m Höhe; kleinere Bäume in der Öffnung schatten über ihre Grundfläche. Der Bestand setzt sich über den Flächenrand hinaus gleich fort.",
+  "begruendung": "Geometrie eines gleichmäßig hellen Himmels, ohne angepasste Zahl. Für 25 m hohe Buchen ergibt sie in der Mitte einer 12,5 m breiten Lücke bei 3 % Schirmlicht rund 9 %, einer 37,5 m breiten rund 38 %; gemessen sind 15 % und 30–36 % (lvb-licht-luecke-klein-diffus-mitte, -gross-diffus-mitte). 10 m liegt knapp über der obersten Klasse der Verjüngungsschicht (9 m). Sonnenstand, Hang und Nachbarflächen bleiben außer Acht.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-raster-kronenrand",
+  "regel": "Kronenradius aus dem BHD nach dem Modell 4C: Laubholz mit den Werten der Buche, Nadelholz mit denen der Fichte.",
+  "begruendung": "Der Kern führt keine Kronen. Nur der Abstand der Kronenränder einer Lücke hängt davon ab; eigene Werte je Artengruppe änderten daran wenig.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-raster-oeffnung",
+  "wert": {
+   "offen": 0.1,
+   "geschlossen": 0.05,
+   "zuwachs_alt": 0.1,
+   "lichtstufen": [
+    0.25,
+    0.5
+   ]
+  },
+  "regel": "Eine Zelle gilt ab 10 % Himmelssicht als offen und unter 5 % wieder als geschlossen. Beim Anlegen des Rasters schon offene Zellen lösen nichts aus, bis ihre Himmelssicht um weitere 10 Prozentpunkte steigt. Flecken trennen sich beim Öffnen bei 25 und 50 % Himmelssicht.",
+  "begruendung": "In geschlossenen Beständen mit zufälliger Baumlage (Buche 80 und 120, Fichte 60 und 100 Jahre) erreicht keine Zelle 10 %, im Buchenplenterwald rund 4 %. Kleinere Öffnungen durch einzelne Bäume stecken schon im kalibrierten Bestandesmittel. Der Abstand der beiden Schwellen verhindert ständiges Hin und Her.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-raster-vorausverjuengung",
+  "wert": {
+   "oberhoehe_m": 20
+  },
+  "regel": "Beim Öffnen steht eine Vorausverjüngung von 0,1–0,5 m Höhe in der Lücke: 2.999 je ha unter überwiegendem Laubholz, 1.155 unter überwiegendem Nadelholz, verteilt nach den Grundflächenanteilen des Schirms; schon geführte Verjüngung unter 1,3 m wird angerechnet. Voraussetzung ist eine Oberhöhe von 20 m.",
+  "begruendung": "Die Schicht des Kerns führt nur, was unter dem Schirm rechnerisch zum Einwuchs beiträgt (rund 75 je ha). Gezählt sind viel mehr kleine Pflanzen. Die beiden Werte sind vorsichtig: Überlebende nach zehn Jahren (vlf-lothar-geraeumt-vor-10j) bzw. Fichten nach zwei Jahren (vlf-vorverjuengung-fichte); ungestörte bayerische Bestände haben 5.141 bis 17.640 (vlf-vorausverjuengung-*). Die Höhengrenze steht für die Samenreife und ist nicht belegt.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-raster-ansamung",
+  "regel": "In der Öffnung ersetzt die Ansamung der Sturmflächen zehn Jahre lang die kalibrierte: keine neue Pflanze über 0,1 m im ersten Jahr, 64 % der Zehnjahressumme gleichmäßig im 2. bis 4., 36 % im 5. bis 10. Jahr, danach wieder die kalibrierte Ansamung. Die Summe ohne Pioniere (6.520 je ha) verteilt sich nach Vorbestand und Samenhintergrund und gilt für Lücken wie für Freiflächen. standort.ansamung = 0 schaltet sie und die Vorausverjüngung ab.",
+  "begruendung": "Summe und Verlauf aus vlf-lothar-geraeumt-nach-10j und vlf-ansamung-anteil-jahr1-4; das sind Überlebende, also eine Nettorate. Im zweiten Jahr erreichen Sämlinge 10 cm oft noch nicht (Leder 2009), die Sturmflächen im Mittelland haben dann aber schon meist über 1.000 Pflanzen ab 20 cm (Brang u. a. 2015); das erste Jahr ohne neue Pflanzen liegt dazwischen. Für Lücken fehlt eine eigene Rate; ob die Dichte dort überhaupt steigt, ist offen (Thom u. a. 2023: kein gesicherter Unterschied nach fünf Jahren).",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-raster-pioniere",
+  "wert": {
+   "eberesche_reichweite_m": 100
+  },
+  "regel": "Birke, Weide, Aspe und Eberesche (Gruppe aln) kommen in der Öffnung mit eigener Zehnjahressumme, montan mit den Thüringer Werten, sonst mit denen der Lotharflächen, jeweils mal Licht/100. Birke: voll bis 60 m Abstand zum Samenbaum (standort.samenbaumAbstand.birke), 0,44 bis 120 m, 0,29 bis 200 m, darüber 0. Eberesche: voll bis 100 m, darüber 0. Weide und Aspe unabhängig vom Abstand. Ohne Angabe gelten Samenbäume als nah.",
+  "begruendung": "Dichten aus vlf-lothar-*-10j und vlf-kyrill-thw-*-8j; Birke nach Leder 2009 und wt-birke-anflug-reichweite, Weide nach Tiebel u. a. 2020 (Samenregen unabhängig vom Abstand); für Aspe wird dasselbe angenommen. 100 m für die Eberesche nennt ein Vortrag der TU Dresden als größte Flugweite über Vögel. Die Abnahme mit dem Licht ist nicht beziffert; proportional ist die einfachste Form.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-raster-hoehenzuwachs",
+  "regel": "In der Öffnung wächst die Verjüngung mindestens mit dem Freiflächenwert der Art mal Licht/100, sonst wie bisher. Bis 1,5 Jahre nach der Öffnung wirkt noch das frühere Licht. Die Gruppe aln nimmt das mit den Pflanzenzahlen gewichtete Mittel, Birke wie Weide und Aspe. Für Kiefer, Lärche und Douglasie bleibt es bei der bisherigen Gleichung.",
+  "begruendung": "Werte vlf-hoehenzuwachs-* (Mittel über alle Pflanzen auf Sturmflächen, neun Jahre). Die Gleichung nach Ligot gilt für Verjüngung unter Schirm, und der Faktor über 3 m ist im Dauerwald kalibriert; auf Freiflächen bleiben beide hinter den Messungen zurück. Die Verzögerung ist die Mitte von lvb-verzoegerung-hoehenreaktion-buche-freistellung.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-raster-adlerfarn",
+  "regel": "Deckt Adlerfarn mehr als die Hälfte (standort.adlerfarnDeckung > 0,5), kommt nur der Anteil 121/1.909 der Ansamung an. Brombeere und Reitgras mindern die Ansamung nicht eigens.",
+  "begruendung": "Nur für Adlerfarn gibt es ein Zahlenpaar (vlf-adlerfarn-dichte-*). Für Brombeere und Reitgras ist die Richtung belegt, aber keine Minderung je Deckung; die übliche Begleitvegetation steckt in den Dichten der Sturmflächen.",
+  "status": "spielannahme"
+ },
+ {
+  "id": "sa-raster-abgleich",
+  "regel": "Ändert ein anderer Teil die Schicht des Bestands, treffen Abgänge Öffnungen und Rest im selben Verhältnis; Zugänge (Pflanzung, Saat, Stockausschlag) kommen auf die offenen Flecken.",
+  "begruendung": "Gepflanzt wird, wo Licht ist. So bleibt bestand.verjuengung das Flächenmittel, und andere Module brauchen das Raster nicht zu kennen.",
+  "status": "spielannahme"
  }
 ]

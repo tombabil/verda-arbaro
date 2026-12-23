@@ -13,6 +13,7 @@ Stand: erste Fassung (Koeffizienten Stand 4, am 20.12.2026 mit dem berichtigten 
 | `arten.js` | Artengruppen, Zuordnungen ohne eigenen Literaturwert, Zugriff auf Kennzahlen |
 | `modell.js` | Gleichungen: Konkurrenz, Zuwachs, Höhe, Sterben, Formzahl, Licht |
 | `verjuengung.js` | Verjüngungsschicht unter der Derbholzschwelle |
+| `verjuengungsraster.js` | Verjüngung am Ort in Lücken und auf Freiflächen, freiwillig (seit 23.12.2026) |
 | `schritt.js` | Jahresschritt |
 | `eingriffe.js` | Eingriffe |
 | `mast.js` | Mastregel Buche und Eiche (seit 22.12.2026) |
@@ -87,6 +88,21 @@ Kohorten je Art in den Höhenklassen 0,1–0,5 / 0,5–1,3 / 1,3–3 / 3–6 / 6
 
 **Einheit (seit Stand 3):** Die Schicht zählt wirkliche Pflanzen je ha ab 0,1 m Höhe; Pflanzungen des Betriebsmoduls (Stück je ha) gehen ohne Umrechnung hinein. Die Ansamung ist die Zahl der Pflanzen, die je ha und Jahr 0,1 m erreichen. Kalibrierung (`verjuengung.kalibrierung_stand3`): L_min, Faktor über 3 m und Ansamung für buchendominierte Bestände gemeinsam so, dass (1) der Gleichgewichtsvorrat über 3 m im Thüringer Buchenplenterwald bei der Ziel-Grundfläche `verjuengung-buchenplenterwald-th` trifft und (2) die Ansamung als Verhältnisschätzer den Buchen-Einwuchs der Hainich-Flächen der Exploratorien wiedergibt (kleinste Poisson-Devianz über L_min). Die BWI-Ansamung ist ein Verhältnisschätzer über alle Thüringer Traktecken mit Licht und Artenmischung je Ecke, so dass der mittlere Einwuchs gleich bleibt. Bis Stand 2 war die Ansamung ein wirksamer Parameter mit viel kleineren Pflanzenzahlen. `verjuengungInsGleichgewicht(bestand)` setzt die Schicht eines Startbestands auf ihren Gleichgewichtszustand.
 
+### Verjüngung in Lücken und auf Freiflächen (seit 23.12.2026)
+
+`schritt(b, jahr, zufall, { verjuengungsraster: true })` gibt jeder Öffnung eine eigene Verjüngungsschicht. Ohne die Option, und mit ihr ohne Öffnung, rechnet der Kern genau wie bisher; die Kalibrierung bleibt Stand 6.
+
+- **Raum:** Zellen von rund 10 m. Eine Zelle ist offen, wenn sie mindestens 10 % des Himmels sieht (Kronenränder der Bäume ab 10 m Höhe). Zellen derselben Öffnung und Lichtstufe bilden einen Flecken. Sehen sie weniger als 5 %, kehren sie in die übrige Fläche zurück.
+- **Start:** Beim Öffnen steht die Vorausverjüngung da (2.999 je ha unter Laubholz, 1.155 unter Nadelholz).
+- **Ansamung:** zehn Jahre lang nach den Sturmflächen, Pioniere nach Höhenlage und Abstand zum Samenbaum, danach wieder die kalibrierte Rate.
+- **Höhe und Einwuchs:** auf der Freifläche die gemessenen Zuwächse je Art. Neue Bäume stehen in der Öffnung, aus der sie kommen.
+
+Neue Angaben am Standort, beide freiwillig: `samenbaumAbstand: { birke, eberesche }` in m (ohne Angabe: nah) und `adlerfarnDeckung` (0 bis 1). `standort.ansamung: 0` schaltet auch Vorausverjüngung und Ansamung der Öffnungen ab.
+
+`verjuengungAmOrt(b)` liefert die Verjüngung für die Anzeige: `{ zellenJeSeite, seite, teile }`, je Teil `offen`, `seit`, `jahre`, `licht`, `flaeche` (ha), `zellen` (Index zeilenweise, `null` für die übrige Fläche), `n` je ha, `hoehe` (m), `arten`, `klassen`. `legeVerjuengungsrasterAn(b)` legt das Raster vor dem ersten Eingriff an; sonst geschieht es im ersten Schritt, und schon vorhandene Lichtungen gelten als bekannt.
+
+Der Zustand steht in `bestand.verjuengungsraster` und ist JSON-tauglich. `bestand.verjuengung` bleibt das Flächenmittel und darf weiter von außen geändert werden. Bestände, deren Bäume keine eigene Lage haben, und Teilbestände aus `teileBestand` mit Bäumen rechnen ohne Raster. Prüfung: Prüfbericht, Abschnitt 21.
+
 ## Eingriffe
 
 Jeder Eingriff verändert den Bestand und gibt die entnommenen Bäume zurück (mit Lage und Volumen je Stamm). Die Auswahl richtet sich nur nach BHD und Art.
@@ -129,7 +145,7 @@ Freiwillig: `zieheMast(zustand, zufall, { regime })` zieht die Mast eines Jahres
 
 ## Kopplung
 
-Optionale Eingänge für das Betriebsmodul (ohne sie rechnet der Kern wie bisher): `schritt(bestand, jahr, zufall, { wild, zuwachsfaktor, mast })` mit Wildfaktoren je Art und Höhenklasse der Verjüngung und Dürre-Zuwachsfaktor (nur beim Zuwachsniveau 2002–2012); `wendeAbgaengeAn()` für Abgangslisten des Ereignismoduls; `markiereSchaele()` für das Baummerkmal `geschaelt`; `verjuengungReferenzAesung(standort)` als Bezugsgröße des Äsungsangebots (seit der Wildkopplung 2 zusammen mit der gemessenen Pflanzenzahl der BWI, `../wild/KOPPLUNG.md`). Einzelheiten: Prüfbericht, Abschnitte 12 und 14.
+Optionale Eingänge für das Betriebsmodul (ohne sie rechnet der Kern wie bisher): `schritt(bestand, jahr, zufall, { wild, zuwachsfaktor, mast, verjuengungsraster })` mit Wildfaktoren je Art und Höhenklasse der Verjüngung und Dürre-Zuwachsfaktor (nur beim Zuwachsniveau 2002–2012); `wendeAbgaengeAn()` für Abgangslisten des Ereignismoduls; `markiereSchaele()` für das Baummerkmal `geschaelt`; `verjuengungReferenzAesung(standort)` als Bezugsgröße des Äsungsangebots (seit der Wildkopplung 2 zusammen mit der gemessenen Pflanzenzahl der BWI, `../wild/KOPPLUNG.md`). Einzelheiten: Prüfbericht, Abschnitte 12 und 14.
 
 ## Kenngrößen
 
@@ -206,6 +222,8 @@ keine Kennzahl sie in Stückzahlen übersetzt. Im Prüflauf: 0 Bäume am Start, 
 - Mast, Kulturen, Feinerschließung, Nieder- und Mittelwald (seit 22.12.2026) sind nicht an Thüringer Beständen geprüft, sondern nur auf ihre Regeln und Zahlen; Ausschlag und Wuchs der Stockausschläge sind gesetzt.
 - Sterben dünner Buchen: Holzwarth (ungenutzter Buchenwald) misst bei 10 cm 1,2 %/a, die ungenutzten Exploratorien-Flächen 0,47 %/a bei 7–12 cm; der Kern liegt dazwischen.
 
+- Verjüngung in Öffnungen (seit 23.12.2026): Dichten und Zuwächse stammen überwiegend von großen Schweizer Sturmflächen und gelten hier auch für Lücken. Die Bäume selbst konkurrieren weiter im Bestandesmittel, eingewachsene Bäume in einer Lücke wachsen deshalb zu langsam. Randbäume und Nachbarbestände außerhalb der Fläche werfen keinen Schatten auf eine ganz geräumte Fläche. Lücken unter etwa 0,05 ha erkennt das Raster nur teilweise.
+
 ## Spielannahmen
 
 1. Arten ohne eigenen Lichtkoeffizienten (Stand 3): Tanne wie Buche (seit 20.12.2026 0,146, vorher 0,121; schattenertragende, dichte Krone); ALH wie Eiche (0,078); ALN wie Kiefer (0,034). Fichte, Douglasie und Lärche haben seit Stand 3 gemessene Werte (`slp-sonohat-b-*`). Die Restlicht-Untergrenze gilt nur für den Laubholzanteil (Buche, Eiche, ALH, ALN), weil sie aus Mittelwerten im Buchenurwald abgeleitet wurde. Als Untergrenze ist sie nicht belegt: Sensormessungen unter dichtem Buchenschirm liegen darunter (Wissensbasis, Eintrag zu Licht und Verjüngung unter Buchenschirm). Sie ist eine Modellgröße; ein Ersatz durch eine Lichtfunktion ohne Untergrenze wurde gerechnet und verworfen (PRUEFBERICHT, Abschnitt 17).
@@ -238,6 +256,7 @@ keine Kennzahl sie in Stückzahlen übersetzt. Im Prüflauf: 0 Bäume am Start, 
 28. Höhenzuwachs der jungen Tanne (Stand 4): Ardennen-Gleichung (Nadelholzbestände im Umbau) gilt für Thüringen; Mittel aus vorwüchsigen und unterdrückten Pflanzen; Sättigungsform statt Potenz über 20 % Licht. Fichte, Douglasie und Edellaubholz bleiben bei der Buche, Kiefer, Lärche und ALN bei der Eiche (Spielannahme 2).
 29. Die Spielannahmen der Teile vom 22.12.2026 (Mast, Kulturen, Feinerschließung, Betriebsformen) stehen mit Kennung, Regel und Begründung in `annahmen.json` (`sa-mast-*`, `sa-kultur-*`, `sa-saat-*`, `sa-erschliessung-flaeche`, `sa-gassen-lage`, `sa-ausschlag-*`, `sa-mittelwald-oberholz`, `sa-teilflaeche`, `sa-spanne-mitte`).
 30. Weiche Restlicht-Untergrenze (Stand 6, `sa-weiche-lichtuntergrenze` in `annahmen.json`): Über G* setzt sich das Licht exponentiell mit eigener Steigung c2 fort; die Form ist gewählt, weil eine Messreihe Licht gegen Grundfläche unter reiner Buche über 24 m²/ha fehlt.
+31. Verjüngung in Lücken und auf Freiflächen: `sa-raster-*` in `annahmen.json`.
 
 ## Ausführen
 

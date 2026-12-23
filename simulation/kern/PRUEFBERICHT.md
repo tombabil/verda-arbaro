@@ -1564,3 +1564,73 @@ Verlauf Buchen-Altbestand 120 Jahre (Ertragstafel, ohne Eingriff, Ansamung Buche
 ### 20.6 Tests
 
 `node --test simulation/kern/test/`: 76 Prüfungen, 76 bestanden (Testfälle 2 und 7 mit neuem Band, Mastprüfung umgestellt). Spielkern mit dieser Arbeitskopie: 46 bestanden.
+
+## 21. Verjüngung in Lücken und auf Freiflächen (2026-12-23)
+
+Anlass: Nach einem Kahlhieb und in einer geöffneten Lücke blieb die Schicht bei rund 200 Pflanzen je ha, in der untersten Klasse unter 100 (20.5). Neu ist die freiwillige Option `verjuengungsraster` (`verjuengungsraster.js`, Beschreibung in der README). Koeffizienten und Kalibrierstand 6 sind unverändert; es wurde nichts angepasst, alle Zahlen kommen aus Kennzahlen (`vlf-*`) oder aus `sa-raster-*`.
+
+### 21.1 Raumauflösung
+
+Geprüft wurde die Himmelssicht in geschlossenen Beständen mit zufälliger Baumlage, Zellen von 10 m: Der höchste Wert lag bei Buche 80 und 120 Jahre bei 7,0 und 9,6 %, bei Fichte 60 und 100 Jahre bei 6,7 und 5,8 %. Über 10 % kamen nur Buche 140 Jahre (2,3 % der Zellen) und der Plenterwald (4,0 %). In einer Lücke von 0,1 ha sind 11–15 Zellen offen. Zellen von 5 m trennen nicht besser.
+
+### 21.2 Verlauf
+
+Ausgang 1 ha Buche (120 Jahre) und Fichte (80 Jahre), Mittel aus acht Zufallsreihen, ohne Wild. Pflanzen je ha der Öffnung ab 0,1 m Höhe / mittlere Höhe in m:
+
+| Fall | Jahr 1 | Jahr 2 | Jahr 3 | Jahr 5 | Jahr 10 | 100 Bäume je ha eingewachsen |
+|---|---|---|---|---|---|---|
+| Lücke 0,05 ha | 1.196 / 0,51 | 2.580 / 0,47 | 3.899 / 0,54 | 5.316 / 0,83 | 5.936 / 1,78 | nicht in 25 Jahren |
+| Lücke 0,1 ha | 1.216 / 0,51 | 2.629 / 0,48 | 4.004 / 0,55 | 5.553 / 0,87 | 6.672 / 1,94 | nicht in 25 Jahren |
+| Freifläche 1 ha, Samenbäume nah | 1.228 / 0,50 | 2.877 / 0,50 | 4.509 / 0,74 | 6.528 / 1,48 | 8.309 / 3,17 | Jahr 9 |
+| Freifläche 1 ha, Samenbäume 500 m entfernt | 1.228 / 0,50 | 2.707 / 0,51 | 4.170 / 0,76 | 5.981 / 1,48 | 7.569 / 3,14 | Jahr 10 |
+| Freifläche 1 ha, montan | 1.228 / 0,50 | 4.303 / 0,43 | 7.346 / 0,69 | 11.120 / 1,47 | 14.492 / 3,23 | Jahr 9 |
+| geschlossen | 168 / 1,24 | 166 / 1,24 | 164 / 1,23 | 161 / 1,21 | 157 / 1,16 | nicht in 25 Jahren |
+| bisher, Lücke 0,1 ha (ganze Fläche) | 175 / 1,25 | 179 / 1,25 | 181 / 1,26 | 181 / 1,27 | 167 / 1,27 | nicht in 25 Jahren |
+| bisher, Freifläche 1 ha | 191 / 1,36 | 212 / 1,48 | 233 / 1,62 | 274 / 1,90 | 369 / 2,54 | nicht in 25 Jahren |
+
+Anteil der Pioniere (ALN) nach zehn Jahren: 14 % mit nahen Samenbäumen, 6 % ohne, 51 % montan, 3 % in der Lücke von 0,1 ha. Der erste einzelne Baum wächst auf der Freifläche schon im dritten Jahr ein; er stammt aus den wenigen hohen Pflanzen, die die Schicht vorher führte.
+
+### 21.3 Gegen die Belege
+
+| Größe | belegt | Modell |
+|---|---|---|
+| Lücke, Jahr 5 | 2.740 ± 4.300 ab 20 cm (Bayerischer Wald, 625 m²) | 5.553 ab 10 cm; eher zu hoch |
+| Lücke, Anteil über 1,3 m im Jahr 5 | auf den meisten Flächen keine Pflanze | 15 %; zu hoch, vermutlich weil die Höhenklassen den Aufstieg verschmieren |
+| Freifläche, Jahr 2 | 100–17.000 ab 20 cm (Lothar, abgelesen) | 2.877 |
+| Freifläche, Jahr 10 | 10.786 ± 2.207 ab 20 cm (Lothar, geräumt) | 8.309 |
+| mittlere Höhe, Jahr 10 | 2,3–2,5 m | 3,17 m; zu hoch |
+| Pioniere montan, Jahr 8 | 4.200–11.700 | in der Spanne (Test) |
+| Beginn Pionierwald | 10–12 Jahre (umstritten) | 100 Bäume je ha im Jahr 9 |
+
+| Lücke, Dichte vom 1. zum 3. Jahr | kaum verändert (Bayerischer Wald, Dürrejahre) | gut verdreifacht; Widerspruch, bleibt offen |
+
+Die Freiflächenwerte sind keine unabhängige Prüfung: Dichte und Höhenzuwachs der Freifläche stammen aus Aufnahmen desselben Sturms, die Pioniere montan aus denselben Thüringer Flächen, gegen die geprüft wird. Unabhängig sind nur der Beginn des Einwuchses und die Lücke.
+
+### 21.4 Kalibrierung vorher und nachher
+
+„Mit Raster“ heißt: Option in allen Läufen eingeschaltet. Ohne Option sind alle Werte unverändert.
+
+| Ziel | ohne Raster | mit Raster |
+|---|---|---|
+| Hainich: Zuwachs / Vorrat Ende zu Start / Stammzahl / Einwuchs | 7,97 / 1,099 / 0,976 / 9,7 | 7,99 / **1,102** / 0,980 / 10,7 |
+| Hainich, Mittel aus zwölf Zufallsreihen (± Standardabweichung) | 7,98 / 1,100 ± 0,009 / 0,968 / 9,7 | 7,99 / 1,097 ± 0,008 / 0,968 / 10,6 |
+| Keula ohne Nutzung: Vorrat / Stammzahl / Einwuchsverhältnis / Sterben | 0,77 / 600 / 0,43 / 0,62 | 0,75 / 607 / 0,45 / 0,61 |
+| Keula Plenternutzung: Vorrat / Stammzahl | 358 / 412 | 354 / 414 |
+| Langula: G / N / Bäume 8–12 cm / Zuwachs / Einwuchs | 0,978 / 0,971 / 59,0 / 6,93 / 11,3 | 0,975 / 0,961 / 59,4 / 6,95 / 12,4 |
+| Exploratorien-Devianz, BWI-Einwuchs, Weberstedt, Licht | Stand 6 | nicht mit Raster gerechnet |
+
+Mit eingeschaltetem Raster überschreitet der einzelne Hainich-Lauf der Tests die Vorratsgrenze 1,1 um 0,002; im Mittel der zwölf Reihen ändert sich der Vorrat nicht. Der Einwuchs steigt um etwa ein Zehntel, wohl weil Plenterhiebe einzelne Zellen öffnen. Bei Keula und Langula sind die Verschiebungen klein, beim Einwuchs aber vom Soll weg.
+
+Die Kerntests mit überall eingeschalteter Option: 73 von 76 bestehen. Es fallen der genannte Hainich-Lauf und zwei Prüfungen (Mast, Pflanzung), die von einem leeren Bestand ausgehen und dort bewusst keine Ansamung der Freifläche erwarten.
+
+### 21.5 Was offen bleibt
+
+- Eine Ansamungsrate für Lücken fehlt; das Modell nimmt die der Freifläche.
+- Kiefer, Lärche und Douglasie haben keinen belegten Freiflächenzuwachs.
+- Sämlinge unter 10 cm führt der Kern nicht. Kräuter und Gräser auch nicht.
+- Die Konkurrenz der Bäume bleibt abstandsunabhängig, eingewachsene Bäume in Lücken wachsen zu langsam.
+- Der Lauf rechnet mit Raster etwa fünfmal so lange (Hainich- und Keula-Läufe zusammen 7,8 statt 1,6 s).
+
+### 21.6 Tests
+
+`verjuengungsraster.test.js`: 13 Prüfungen. Kern insgesamt 89 Prüfungen, 89 bestanden.

@@ -4,7 +4,7 @@ thema: waldtypen
 status: umstritten
 stand: 2026-12-22
 geltung: Thüringen (Flächen, Kyrill-Beispiel); Ablauf aus Südniedersachsen (Göttinger Wald) und europäischen Studien
-quellen: [stiegler-2016-sturmwurf-hochgebirge-wiederbewaldung, tlubn-2021-rote-listen-thueringen, huth-2020-wiederbewaldung-kyrill, dierschke-2014-sukzession-kahlschlag, wagner-2022-wiederbewaldung-schadflaechen, schmidt-2019-pionierbaumarten, ffk-gotha-2024-bwi4-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, nlp-hainich-2026-website, pefc-thueringen-2025-waldbericht, arenhoevel-2017-fichte-thueringen, thueringenforst-2025-waldschutzinfo-buchdrucker, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, henkel-1989-schneebruchflaechen-thueringer-gebirge, schreiner-2001-brombeeren-nadelwald, gaudio-2011-licht-unterwuchs, boehmer-2010-etablierungsblockaden, graser-2023-stoerung-harz-voegel, tiebel-2017-strukturelemente-voegel, mey-1997-thueringer-wald-offenlandvoegel, mueller-kroehling-2005-reptilien-wald, hartel-2025-gelbbauchunke-fahrspuren, fuerjes-miko-2025-waldameisen, potterf-2026-verjuengung-fehlanpassung, seidl-2024-reorganisation-stoerungsflaechen, jonasova-2004-verjuengung-borkenkaefer, kramer-2014-verjuengung-wind, macek-2017-fichte-saemlinge-nach-borkenkaefer]
+quellen: [stiegler-2016-sturmwurf-hochgebirge-wiederbewaldung, tlubn-2021-rote-listen-thueringen, huth-2020-wiederbewaldung-kyrill, dierschke-2014-sukzession-kahlschlag, wagner-2022-wiederbewaldung-schadflaechen, schmidt-2019-pionierbaumarten, ffk-gotha-2024-bwi4-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, nlp-hainich-2026-website, pefc-thueringen-2025-waldbericht, arenhoevel-2017-fichte-thueringen, thueringenforst-2025-waldschutzinfo-buchdrucker, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, henkel-1989-schneebruchflaechen-thueringer-gebirge, schreiner-2001-brombeeren-nadelwald, gaudio-2011-licht-unterwuchs, boehmer-2010-etablierungsblockaden, graser-2023-stoerung-harz-voegel, tiebel-2017-strukturelemente-voegel, mey-1997-thueringer-wald-offenlandvoegel, mueller-kroehling-2005-reptilien-wald, hartel-2025-gelbbauchunke-fahrspuren, fuerjes-miko-2025-waldameisen, potterf-2026-verjuengung-fehlanpassung, seidl-2024-reorganisation-stoerungsflaechen, jonasova-2004-verjuengung-borkenkaefer, kramer-2014-verjuengung-wind, macek-2017-fichte-saemlinge-nach-borkenkaefer, tiebel-2020-samenbaeume-pionierbaumarten]
 ---
 
 # Kalamitätsfläche und Sukzession zum Pionierwald
@@ -148,11 +148,12 @@ Naturverjüngung ist auf den meisten Thüringer Schadflächen reichlich vorhande
 
 - Zustandsautomat mit Stadien und Dauern (Tabelle oben); Übergänge abhängig von Räumung, Vorverjüngung, Abstand zu Samenbäumen (Birke ≤ 200 m), Basenreichtum (Esche statt Birke) und Wilddruck.
 - Startdichten nach Kyrill-Beispiel: Eberesche bis 26.400/ha, Fichte bis 48.000/ha.
+- Dichten, Höhenzuwachs und Pioniere nach Samenbaumabstand für die ersten zehn Jahre: `../waldbau/verjuengung-in-luecken-und-auf-freiflaechen.md`; im Kern mit der Option `verjuengungsraster` umgesetzt.
 - Biodiversitätsbonus der Pionierbäume (Insekten, Vögel) über die Zahlen von Schmidt 2019.
 
 ## Offene Fragen
 
 - Thüringer Langzeitdaten zur Sukzession auf Borkenkäferflächen ab 2018 (stehendes Totholz, ungeräumt).
-- Aspe und Salweide: Anteile auf Thüringer Schadflächen.
+- Aspe und Salweide: Anteile auf Thüringer Schadflächen unter 750 m. Für Hoch- und Kammlagen jetzt belegt: Salweide bis 2.000, Aspe bis 1.200 je ha nach acht Jahren [tiebel-2020-samenbaeume-pionierbaumarten, Abschnitt 1.6].
 - Pilze und Bodenfauna der Kalamitätsflächen.
 - Jonášová & Prach (2004), Kramer et al. (2014) und Macek et al. (2017) sind gelesen (Hochlagen bzw. Schweiz). Für submontane Thüringer Käferflächen fehlen vergleichbare Einzelpflanzenreihen.

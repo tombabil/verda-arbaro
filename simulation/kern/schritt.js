@@ -9,6 +9,8 @@
 //                           nur beim Zuwachsniveau 2002–2012 zulässig, sonst Fehler (keine Doppelzählung)
 //   optionen.mast           Mast des Vorjahrs je Art ({ buche: bool, eiche: bool }, mast.js → zieheMast); mit Angabe
 //                           kommt die Ansamung von Buche und Eiche nur aus Mastjahren (sa-mast-ansamung)
+//   optionen.verjuengungsraster  true: Lücken und Freiflächen erhalten eine eigene Verjüngung am Ort
+//                           (verjuengungsraster.js); ohne offene Stelle rechnet der Schritt wie zuvor
 // Bestandeseigenschaften (ohne sie rechnet der Schritt wie zuvor):
 //   bestand.erschliessung   Rückegassen (erschliessung.js): Konkurrenz und Licht je ha bestockter Fläche, Ansamung
 //                           nur auf der bestockbaren Fläche (sa-erschliessung-flaeche)
@@ -22,6 +24,7 @@ import {
 import { oberhoehe, seitenlaenge, pflanzeBaum } from './bestand.js';
 import { verjuengungsJahr, ansamungsanteile, verjuengungGleichgewicht, ansamungsrate, sterberate } from './verjuengung.js';
 import { mastAnsamungsfaktoren } from './mast.js';
+import { rasterJahr, lageInZellen } from './verjuengungsraster.js';
 import { kulturMischung, kulturenFortschreiben, gassenanteil } from './kultur.js';
 
 export { ansamungsrate, verjuengungReferenzAesung } from './verjuengung.js';
@@ -211,27 +214,34 @@ export function schritt(bestand, jahr, zufall, optionen = {}) {
   if (optionen.mast) extra.ansamungsfaktor = mastAnsamungsfaktoren(optionen.mast, ARTEN);
   const mischung = kulturMischung(bestand, jahr, rateLicht);
   if (mischung) extra.kultur = mischung;
-  const fluss = verjuengungsJahr(bestand.verjuengung, licht, anteile, ansamung, optionen.wild ?? null,
-    Object.keys(extra).length ? extra : null);
-  kulturenFortschreiben(bestand, jahr, rateLicht, optionen.wild ?? null);
+  const extraOderNull = Object.keys(extra).length ? extra : null;
+  const wild = optionen.wild ?? null;
+  const L = seitenlaenge(bestand);
+  const teile = (optionen.verjuengungsraster ? rasterJahr(bestand, { jahr, wild, extra: extraOderNull, dichte: fD }) : null) ?? [{
+    fluss: verjuengungsJahr(bestand.verjuengung, licht, anteile, ansamung, wild, extraOderNull),
+    flaeche: F, zellen: null, speicher: bestand.einwuchsSpeicher,
+  }];
+  kulturenFortschreiben(bestand, jahr, rateLicht, wild);
   const einwuchs = [];
   let einwuchsV = 0;
-  const L = seitenlaenge(bestand);
-  for (const a of ARTEN) {
-    bestand.einwuchsSpeicher[a] += fluss[a].n * F;
-    while (bestand.einwuchsSpeicher[a] >= 1) {
-      bestand.einwuchsSpeicher[a] -= 1;
-      const ctx = { G: kon3.G, Dq: kon3.Dq || DERBHOLZSCHWELLE_CM, bal: kon3.G, bonitaet: bonitaetVon(st, a) };
-      const h = hoehenkurve(a, DERBHOLZSCHWELLE_CM, ctx)
-        ?? K.verjuengung.ansamung_kalibrierung.hoehe_derbholzschwelle_m_annahme;
-      const baum = pflanzeBaum(bestand, {
-        art: a, bhd: DERBHOLZSCHWELLE_CM, hoehe: h, alter: Math.round(fluss[a].alter), x: zufall() * L, y: zufall() * L,
-      });
-      einwuchs.push(baum);
-      const vE = volumen(a, baum.bhd, baum.hoehe) * baum.n;
-      zuwachsV += vE;
-      einwuchsV += vE;
-      zuwachsG += kreisflaeche(baum.bhd) * baum.n;
+  for (const { fluss, flaeche, zellen, speicher } of teile) {
+    for (const a of ARTEN) {
+      speicher[a] = (speicher[a] ?? 0) + fluss[a].n * flaeche;
+      while (speicher[a] >= 1) {
+        speicher[a] -= 1;
+        const ctx = { G: kon3.G, Dq: kon3.Dq || DERBHOLZSCHWELLE_CM, bal: kon3.G, bonitaet: bonitaetVon(st, a) };
+        const h = hoehenkurve(a, DERBHOLZSCHWELLE_CM, ctx)
+          ?? K.verjuengung.ansamung_kalibrierung.hoehe_derbholzschwelle_m_annahme;
+        const lage = zellen ? lageInZellen(bestand, zellen, zufall) : { x: zufall() * L, y: zufall() * L };
+        const baum = pflanzeBaum(bestand, {
+          art: a, bhd: DERBHOLZSCHWELLE_CM, hoehe: h, alter: Math.round(fluss[a].alter), ...lage,
+        });
+        einwuchs.push(baum);
+        const vE = volumen(a, baum.bhd, baum.hoehe) * baum.n;
+        zuwachsV += vE;
+        einwuchsV += vE;
+        zuwachsG += kreisflaeche(baum.bhd) * baum.n;
+      }
     }
   }
 
