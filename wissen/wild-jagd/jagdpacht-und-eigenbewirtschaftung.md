@@ -2,9 +2,9 @@
 titel: Jagdpacht, Eigenbewirtschaftung und Jagderlaubnis
 thema: wild-jagd
 status: belegt
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Deutschland, Schwerpunkt Thüringen
-quellen: [bjagdg-2026, thjg-2025, hjagdg-2026, ljagdg-bln-2018, ljg-rp-2025, tlt-2017-drs-6-4860-jagd-suedthueringen, gera-2025-jagdverpachtung, hohmann-2013-sauenproblem, baysf-2025-statistikband, baysf-2023-jagdangebot, beimgraben-2025-eigenbewirtschaftete-jagden, pefc-2020-d-1002-1-standards, thueringenforst-2026-wildbret-erfurt-willrode, thueringenforst-2026-wildbret-finsterbergen, baysf-2023-wildbretpreise-ruhpolding, herbst-2018-runder-tisch-schwarzwild, slf-2017-trichinengebuehren, tlt-2022-drs-7-6121-trichinen, walch-2023-pirsch-hundeentschaedigung, goltz-2022-biowild-schlussbericht, kurzenhaeuser-2024-pefc-jagd-eigenbewirtschaftung, hfr-2026-handbuch-regiejagd, georgenthal-jagdsteuersatzung, roemhild-2015-jagdsteuersatzung, bdst-2026-jagdsteuer-auslaufmodell, osterheld-2024-jagdkonzept-fsc-vortrag]
+quellen: [bjagdg-2026, thjg-2025, hjagdg-2026, ljagdg-bln-2018, ljg-rp-2025, tlt-2017-drs-6-4860-jagd-suedthueringen, gera-2025-jagdverpachtung, hohmann-2013-sauenproblem, baysf-2025-statistikband, baysf-2023-jagdangebot, beimgraben-2025-eigenbewirtschaftete-jagden, pefc-2020-d-1002-1-standards, thueringenforst-2026-wildbret-erfurt-willrode, thueringenforst-2026-wildbret-finsterbergen, baysf-2023-wildbretpreise-ruhpolding, herbst-2018-runder-tisch-schwarzwild, slf-2017-trichinengebuehren, tlt-2022-drs-7-6121-trichinen, walch-2023-pirsch-hundeentschaedigung, goltz-2022-biowild-schlussbericht, kurzenhaeuser-2024-pefc-jagd-eigenbewirtschaftung, hfr-2026-handbuch-regiejagd, georgenthal-jagdsteuersatzung, roemhild-2015-jagdsteuersatzung, bdst-2026-jagdsteuer-auslaufmodell, osterheld-2024-jagdkonzept-fsc-vortrag, ljv-th-2019-thjg-lesefassung, einigungsvertrag-1990]
 ---
 
 # Jagdpacht, Eigenbewirtschaftung und Jagderlaubnis
@@ -37,6 +37,13 @@ Wer einen Jagdbezirk innehat, kann die Jagd verpachten, selbst ausüben oder dur
 **Beispiel Landesforst Thüringen (Dienstordnung, Stand 2013).** Die Dienstordnung sieht Pirschbezirke von in der Regel 50 bis 100 ha vor, die per Jagderlaubnis für ein Kalenderjahr vergeben werden. Landesjagdbezirke dürfen nur mit Genehmigung der Zentrale verpachtet werden, im Meistgebotsverfahren nach öffentlicher Ausschreibung, mit Mindestpachtpreis; die Pachtfläche soll 200 ha nicht überschreiten. Wie viel Fläche tatsächlich verpachtet ist, nennt die Quelle nicht. Grundsatz: Der Waldzustand ist das vorrangige Kriterium erfolgreicher Jagd [tlt-2017-drs-6-4860-jagd-suedthueringen, Anlage DO Jagd Nr. 1 und 4.2.2]. Die Anlagen der Dienstordnung nennen Entgelte (netto, Stand 26.03.2013): Für eine Jagderlaubnis im Pirschbezirk mindestens 6 € je ha und Jahr, in allen drei Modulen („Waldumbau I“, „Waldumbau II“, „Wildbret“); je angefangene 50 ha darf ein Mitjäger unentgeltlich mitjagen [tlt-2017-drs-6-4860-jagd-suedthueringen, Anlage 5b und 5c, S. 20–21 der Anlage]. Kurzzeitige Jagderlaubnisse im Landesjagdbezirk kosten mindestens 100 € („Maijagd“, ein Monat) bzw. 150 € je Monat („Sommerjagd“, August und September) [ebd., Anlage 5d, S. 23 der Anlage]. Ob diese Sätze 2026 noch gelten, ist nicht belegt; die heutige Seite von ThüringenForst zu Jagdmöglichkeiten nennt keine Preise.
 
 **Beispiel Kommune 2025.** Die Stadt Gera hat im Dezember 2025 drei eigene Niederwildjagdbezirke (rund 92, 120 und 168 ha) für neun Jahre ab 01.04.2026 ausgeschrieben, Mindestgebot 10 € je ha zuzüglich Mehrwertsteuer; den Ausschlag geben vor allem Jagdkonzept und Eignung, erst danach der Preis [gera-2025-jagdverpachtung].
+
+### Verlängerung, Tod und Ende der Pacht
+
+- **Verlängern:** Ein laufender Vertrag darf auch um weniger als neun Jahre verlängert werden [bjagdg-2026, § 11 Abs. 4]. Nötig ist ein Beschluss der Versammlung, siehe `jagdgenossenschaft-jagdvorsteher-thueringen.md`.
+- **Jagdschein verloren:** Wird er unanfechtbar entzogen, erlischt der Pachtvertrag [bjagdg-2026, § 13]. Ist er nur abgelaufen, setzt die untere Jagdbehörde in Thüringen erst eine Frist [ljv-th-2019-thjg-lesefassung, § 19].
+- **Tod des Pächters:** Ist der Erbe nicht pachtfähig oder gibt es mehrere, müssen der Jagdbehörde verantwortliche, pachtfähige Personen benannt werden [ljv-th-2019-thjg-lesefassung, § 20].
+- **Zeiten vor 1990:** Eine DDR-Jagderlaubnis zählt bei der Pachtfähigkeit mit [einigungsvertrag-1990, Anlage I Kap. VI F II Nr. 1 b].
 
 ## Zahlen
 

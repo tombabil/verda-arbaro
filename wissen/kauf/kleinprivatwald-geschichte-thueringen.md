@@ -4,7 +4,7 @@ thema: kauf
 status: belegt
 stand: 2026-12-23
 geltung: Thüringen (Struktur); Sowjetische Besatzungszone, DDR und neue Länder (Geschichte)
-quellen: [tlt-2019-drs-6-7613-grundeigentum, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, thueringenforst-2015-mi-waldbesitz, harnischfeger-2021-waldgenossenschaft-trusen, bauernzeitung-2026-erbschein-waldparzellen, forschungsbeirat-1969-forstwirtschaft-mitteldeutschland, ortschronik-rostocker-heide-forst-1952-1990, woetzel-2007-waldprivatisierung, bvvg-2026-faktenbroschuere-2025, bgb-2026]
+quellen: [tlt-2019-drs-6-7613-grundeigentum, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, thueringenforst-2015-mi-waldbesitz, harnischfeger-2021-waldgenossenschaft-trusen, bauernzeitung-2026-erbschein-waldparzellen, forschungsbeirat-1969-forstwirtschaft-mitteldeutschland, ortschronik-rostocker-heide-forst-1952-1990, woetzel-2007-waldprivatisierung, bvvg-2026-faktenbroschuere-2025, bgb-2026, gbl-ddr-1982-lpg-gesetz]
 ---
 
 # Kleinprivatwald in Thüringen
@@ -37,6 +37,7 @@ Herrenloser Wald ist selten: 32 Grundstücke mit zusammen 8,4 ha. Im Grundbuch s
 | 1945–1949 | **Bodenreform:** Besitz ab 100 ha wird entschädigungslos enteignet. In der ganzen Besatzungszone kommen 1.041.832 ha Wald in den Bodenfonds; 602.311 ha werden „Volkswald“, der Rest geht meist in Parzellen von 3–5 ha an Neubauern, Umsiedler und landarme Bauern. Verkaufen, verpachten oder verpfänden dürfen sie ihn nicht | [forschungsbeirat-1969-forstwirtschaft-mitteldeutschland, S. 14–15] |
 | ab 1958/59 | Die StFB **betreuen** den Privat- und Genossenschaftswald. Im Beispiel Rostock wirtschaften die Eigentümer zunächst selbst weiter | [ortschronik-rostocker-heide-forst-1952-1990, Abschnitte Aufgaben und Forsteinrichtung] |
 | 1970er Jahre bis 1990 | Die StFB **bewirtschaften** ab 1975 auch den Privatwald, zuletzt rund 600.000 ha in der DDR [woetzel-2007-waldprivatisierung, Folie 3]. Der Genossenschaftswald kommt im Beispiel Rostock schrittweise über Verträge zwischen StFB und LPG dazu | [ortschronik-rostocker-heide-forst-1952-1990, Abschnitt Aufgaben] |
+| 1982 | Das LPG-Gesetz bestätigt: Eingebrachter Boden bleibt Eigentum der Mitglieder, das umfassende Nutzungsrecht hat die LPG. Einen eigenen Paragrafen zum Wald enthält es nach Durchsicht nicht | [gbl-ddr-1982-lpg-gesetz, §§ 18–19, S. 447] |
 | ab 1990 | Eigentümer wirtschaften wieder selbst. Enteignungen von 1945–1949 bleiben bestehen; Berechtigte können Wald verbilligt kaufen | [woetzel-2007-waldprivatisierung, Folien 12, 21] |
 | seit 1992 | Die bundeseigene BVVG verkauft rund 599.900 ha früheren Volkswald, davon in Thüringen rund 54.500 ha verbilligt und 8.300 ha zum Verkehrswert | [bvvg-2026-faktenbroschuere-2025, S. 8, 12–13] |
 

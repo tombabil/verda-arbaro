@@ -141,6 +141,8 @@ Weitere Parameter:
 - **Verfügbarkeit von Beweidern** (jährliche Veränderung der Anbieter in Thüringen, belegt): Schafbetriebe −3,5 %, KULAP-Schafpflegebetriebe −3,9 %, Ziegenbetriebe −2,5 %, Betriebe mit Einhufern −2,1 %, Mutterkuhbetriebe −0,6 %, gemeldete Pferdehalter +0,8 %. Im Spiel: Wahrscheinlichkeit, für eine Fläche einen Pächter oder Pflegepartner zu finden, sinkt jährlich um diese Raten.
 - Kennzahlen: `wt-wi-…` in `../zahlen/weidetierhaltung-wirtschaftlichkeit.json`.
 
+Zur Entwicklung der Schafhaltung seit 1989, zum Beruf und zur Hofnachfolge siehe `../betrieb/schaeferei-thueringen-geschichte-beruf.md`.
+
 ## Offene Fragen
 
 - Thüringer Verwaltungsvorschrift Ausgleichszulage (Staffelung je ha) und Richtlinie KULAP 2022 mit Änderungen 2024–2026 – Landesseiten hinter Captcha.
