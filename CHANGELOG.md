@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Simulationskern: Derbholzvolumen nach den Gleichungen der NW-FVA (TreeGrOSS, CC BY 4.0) statt eigener Formzahl; Vorräte ändern sich (Kiefer deutlich niedriger), Wachstum und Spielstandformat bleiben. Stammholzausbeute neu eingestellt, Prüfgrenzen der Ertragstafelvergleiche an das neue Volumen angepasst. Klimafaktor Kiefer 0,88 statt 0,80, Untergrenze Eiche 0,77 statt 0,68.
 - Nachrecherche Waldbau: Sterberaten der Hauptbaumarten 2012–2022 aus der Bundeswaldinventur (frisch abgestorbene Bäume mitgezählt), Nassschnee-Häufigkeit nach Höhe, Spätfrostschwelle der Buche an Stationswerten, dritte Käfergeneration in Hochlagen, Kohlenstoff lebender Bäume, leere Verjüngungspunkte; 76 Quellen, 228 Kennzahlen, zwei Auswertewerkzeuge.
 - Nachrecherche Natur: Kosten und Haltbarkeit von Totholz im Bach, Entstehung von Spechthöhlen, Totholzzunahme nach Stilllegung, Rückkehrzeiten von Artengruppen, Kosten der Hüteschafhaltung, Thüringer Waldweidefall, Hörkalender je Waldgesellschaft (eigene Folgerung); 69 Quellen, 138 Kennzahlen.
 - Wild: wählbare zweite Fassung „gemessener Zuwachs“ mit unbemerkten Verlusten (Reh 7,87 statt 5,51 je 100 ha, Kitzüberleben 0,73); die Vorgabe bleibt unverändert.
