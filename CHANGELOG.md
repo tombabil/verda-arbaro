@@ -6,6 +6,7 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), die V
 
 ### Hinzugefügt
 
+- Kern/Betrieb: Verjüngungsraster mit freiwilligem Umriss je Bestand in Kartenkoordinaten; Nachbarbestände beschatten einander bis 100 m (Annahme `sa-raster-umriss`); ein Loch als Teilfläche erhält das Licht des Bestandesinneren; neue Hiebsregel `lochhieb`.
 - Betrieb: Verjüngung am Ort als Schalter (`optionen.verjuengungsraster`, `schalteVerjuengungsraster`) mit Abfrage `verjuengungAmOrt(betrieb, bestandId)`; Verbiss wirkt je Zelle; Sturm, Käfer und Hieb öffnen Zellen. Kern: Pflanzung im Jahr der Öffnung bleibt am Ort (`oeffneVerjuengungsraster`), Himmelssicht deutlich schneller bei gleichen Werten.
 - Kern: Verjüngung am Ort als zuschaltbare Option (`verjuengungsraster`): Zellen von rund 10 m, Vorausverjüngung und Ansamung nach Öffnung, Pioniere nach Höhenlage und Samenbaumabstand, Adlerfarn als Hemmnis; ohne Option unverändert (Kalibrierstand 6). Dazu Eintrag und Kennzahlen `vlf-*` zur Verjüngung in Lücken und auf Freiflächen.
 - Wissen: Stiftungswald – Flächengrößen, Personal je 1.000 ha, Einnahmen und Ausgaben, steuerliche Einordnung des Forstbetriebs gemeinnütziger Stiftungen (36 Kennzahlen `stw-*`).
