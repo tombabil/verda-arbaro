@@ -11,10 +11,18 @@ Datenquelle: Thünen-Institut, Bundeswaldinventur, Rohdaten der Web-API https://
 Aufruf:
     python3 bwi_verjuengung.py PLOTORDNER VERJUENGUNGSORDNER [--json DATEI] [--laender 16,6,9,14,15,3]
     PLOTORDNER: plot_/tree_-Dateien von lade_bwi_api.py
-    VERJUENGUNGSORDNER: regeneration_-Dateien von lade_bwi_verjuengung.py
+    VERJUENGUNGSORDNER: regeneration_- und probekreis_-Dateien von lade_bwi_verjuengung.py
+    --kreise ORDNER: probekreis_-Dateien, falls sie woanders liegen
+    --kreis-fest: alle Größen auf 2 m hochrechnen (Fassung vor dem 23.12.2026, nur zum Vergleich)
 
-Grundgesamtheit: begehbarer Holzboden (plot.forest_status = 5, accessibility = 1). Pflanzen je ha je
-Datensatz aus derived.regeneration.trees_per_hectare (je Pflanze 795,8/ha, Probekreis r = 2 m).
+Grundgesamtheit: begehbarer Holzboden (plot.forest_status = 5, accessibility = 1). Pflanzen je ha aus der
+Zählung und der Fläche des Probekreises: ab 50 cm Höhe r = 2 m (795,8/ha je Pflanze). Pflanzen von 20–50 cm
+zählt die Aufnahme auf r = 1 m (3.183,1/ha je Pflanze) und nur bei weniger als vier Pflanzen auf r = 2 m
+(Aufnahmeanweisung BWI 2022, Abschnitt 5.4.2). Welcher Radius galt, steht je Punkt in
+subplots_relative_position.radius. Die abgeleitete Spalte derived.regeneration.trees_per_hectare rechnet
+immer mit 2 m und unterschätzt die Klasse 20–50 cm; sie dient hier nur noch zum Vergleich.
+Verbissprozente: gezählte Pflanzen (jede gleich) und daneben je Pflanze mit der Fläche ihres Probekreises
+gewichtet („_je_ha“); nur die gewichteten beziehen sich auf alle Pflanzen von 20–130 cm.
 Leittriebverbiss: BWI 2022 Schlüssel 1 oder 4 (Terminalknospe in den letzten 12 Monaten), BWI 2012
 Schlüssel 1; „mehrfach“ (2012: 2) und „Seitentriebe“ (2022: 3) getrennt ausgewiesen.
 Nur Standardbibliothek; deterministisch (sortierte Schlüssel, feste Rundung).
@@ -40,16 +48,27 @@ G_KLASSEN = [(0, 0.01), (0.01, 12), (12, 20), (20, 28), (28, 36), (36, 1e9)]
 ZF = 4.0
 
 
+def je_pflanze(radius):
+    """Pflanzen je ha, für die eine gezählte Pflanze auf einem Kreis mit diesem Radius (m) steht."""
+    return 1e4 / (math.pi * radius ** 2)
+
+
 def r(x, n=1):
     return None if x is None else round(x, n)
 
 
-def lade(plotordner, vordner, land, inv):
+def lade_radien(ordner, land, inv):
+    with open(os.path.join(ordner, f"probekreis_{land}_{inv}.csv"), encoding="utf-8") as f:
+        return {z["plot_id"]: float(z["radius"]) for z in csv.DictReader(f)}
+
+
+def lade(plotordner, vordner, land, inv, kreise=None):
+    """kreise: Ordner der Probekreise; None: alle Pflanzen auf 2 m (alte Fassung)."""
     pp = os.path.join(plotordner, f"plot_{land}_{inv}.csv")
     pr = os.path.join(vordner, f"regeneration_{land}_{inv}.csv")
-    pd = os.path.join(vordner, f"regeneration_derived_{land}_{inv}.csv")
-    if not (os.path.exists(pp) and os.path.exists(pr) and os.path.exists(pd)):
+    if not (os.path.exists(pp) and os.path.exists(pr)):
         return None
+    radien = lade_radien(kreise, land, inv) if kreise else None
     with open(pp, encoding="utf-8") as f:
         punkte = {p["id"]: p for p in csv.DictReader(f)
                   if p["forest_status"] == "5" and p["accessibility"] == "1"}
@@ -66,15 +85,16 @@ def lade(plotordner, vordner, land, inv):
                 if d >= 7.0:
                     G[b["plot_id"]] += ZF
                     Gart[b["plot_id"]][NAME[bwi_gruppe(b["tree_species"])]] += ZF
-    with open(pd, encoding="utf-8") as f:
-        tph = {d["regeneration_id"]: float(d["trees_per_hectare"]) for d in csv.DictReader(f)}
     zeilen = []
     with open(pr, encoding="utf-8") as f:
         for z in csv.DictReader(f):
-            if z["plot_id"] not in punkte or not z["tree_species"] or z["id"] not in tph:
+            if z["plot_id"] not in punkte or not z["tree_species"]:
                 continue
+            n = int(z["tree_count"] or 0)
+            # Klasse 0 (20–50 cm): aufgenommener Radius; ein Punkt ohne Angabe bricht ab, statt still 2 m anzunehmen
+            radius = radien[z["plot_id"]] if radien is not None and z["tree_size_class"] == "0" else 2.0
             zeilen.append({"plot": z["plot_id"], "art": NAME[bwi_gruppe(z["tree_species"])],
-                           "kl": z["tree_size_class"], "n": int(z["tree_count"] or 0), "ha": tph[z["id"]],
+                           "kl": z["tree_size_class"], "n": n, "ha": n * je_pflanze(radius),
                            "verbiss": z["browsing"], "einzel": z["protection_individual"] == "True"})
     return punkte, zeilen, G, Gart
 
@@ -113,19 +133,23 @@ def verbiss(zeilen, inv, auswahl):
     zahl = defaultdict(int)
     lt = defaultdict(int)
     we = defaultdict(int)
+    ha, lt_ha = defaultdict(float), defaultdict(float)
     for z in zeilen:
         if z["kl"] not in AESER or not auswahl(z):
             continue
         for key in ((z["art"], "20-130cm"), (z["art"], KLASSEN[z["kl"]]), ("alle", "20-130cm")):
             zahl[key] += z["n"]
+            ha[key] += z["ha"]
             if z["verbiss"] in LEITTRIEB[inv]:
                 lt[key] += z["n"]
+                lt_ha[key] += z["ha"]
             if z["verbiss"] in WEITERER[inv]:
                 we[key] += z["n"]
     aus = {}
     for key in sorted(zahl):
         n = zahl[key]
         aus.setdefault(key[0], {})[key[1]] = {"pflanzen": n, "leittrieb_prozent": r(100 * lt[key] / n),
+                                              "leittrieb_prozent_je_ha": r(100 * lt_ha[key] / ha[key]),
                                               "weiterer_verbiss_prozent": r(100 * we[key] / n)}
     return aus
 
@@ -248,15 +272,15 @@ def verbiss_nach_dichte(sammlung, inv):
     return aus
 
 
-def auswerten(plotordner, vordner, laender):
+def auswerten(plotordner, vordner, laender, kreise=None):
     ergebnis = {"_quelle": "Thünen-Institut, Bundeswaldinventur, Rohdaten der Web-API https://ci.thuenen.de/rest/v1/ "
-                           "(Tabellen plot, tree, regeneration; derived.regeneration), CC BY-SA 4.0",
+                           "(Tabellen plot, tree, regeneration, subplots_relative_position), CC BY-SA 4.0",
                 "_lizenz": "CC BY-SA 4.0 (abgeleitet aus den BWI-Rohdaten), Namensnennung Thünen-Institut",
                 "laender": {}, "verduennung": {}, "verbiss_nach_pflanzenzahl": {}}
     for inv in ("bwi2012", "bwi2022"):
         sammlung = []
         for land in laender:
-            d = lade(plotordner, vordner, land, inv)
+            d = lade(plotordner, vordner, land, inv, kreise)
             if d is None:
                 continue
             punkte, zeilen, G, Gart = d
@@ -287,6 +311,7 @@ def auswerten(plotordner, vordner, laender):
             ergebnis["verbiss_nach_pflanzenzahl"].setdefault("alle", {})[inv] = verbiss_nach_dichte(sammlung, inv)
             # gepoolt: gezäunt gegen ungezäunt
             pool_z, pool_u = defaultdict(lambda: [0, 0]), defaultdict(lambda: [0, 0])
+            pool_ha = defaultdict(lambda: [0.0, 0.0])
             pz, pu = defaultdict(float), defaultdict(float)
             ez, eu = 0, 0
             for land, (punkte, zeilen, G, Gart) in sammlung:
@@ -296,6 +321,9 @@ def auswerten(plotordner, vordner, laender):
                 for z in zeilen:
                     gez = z["plot"] in zaun
                     if z["kl"] in AESER and not z["einzel"]:
+                        h = pool_ha[(z["art"], gez)]
+                        h[0] += z["ha"] * (z["verbiss"] in LEITTRIEB[inv])
+                        h[1] += z["ha"]
                         t = (pool_z if gez else pool_u)[z["art"]]
                         t[0] += z["n"] * (z["verbiss"] in LEITTRIEB[inv])
                         t[1] += z["n"]
@@ -304,7 +332,9 @@ def auswerten(plotordner, vordner, laender):
                 "ecken_gezaeunt": ez, "ecken_ungezaeunt": eu,
                 "leittrieb_prozent": {a: {"gezaeunt": r(100 * pool_z[a][0] / pool_z[a][1]) if pool_z[a][1] >= 30 else None,
                                           "ungezaeunt": r(100 * pool_u[a][0] / pool_u[a][1]) if pool_u[a][1] else None,
-                                          "pflanzen_gezaeunt": pool_z[a][1]} for a in arten},
+                                          "pflanzen_gezaeunt": pool_z[a][1],
+                                          "ungezaeunt_je_ha": r(100 * pool_ha[(a, False)][0] / pool_ha[(a, False)][1]) if pool_ha[(a, False)][1] else None,
+                                          "gezaeunt_je_ha": r(100 * pool_ha[(a, True)][0] / pool_ha[(a, True)][1]) if pool_z[a][1] >= 30 else None} for a in arten},
                 "pflanzen_je_ha": {a: {k: {"gezaeunt": r(pz[(a, k)] / ez, 0) if ez else None, "ungezaeunt": r(pu[(a, k)] / eu, 0)}
                                        for k in ("20-50cm", "50-130cm", "130cm-4.9cmBHD", "5-6.9cmBHD")} for a in arten}}
     return ergebnis
@@ -316,8 +346,11 @@ def main():
     ap.add_argument("verjuengungsordner")
     ap.add_argument("--json")
     ap.add_argument("--laender", default="16,6,9,14,15,3")
+    ap.add_argument("--kreise")
+    ap.add_argument("--kreis-fest", action="store_true")
     a = ap.parse_args()
-    erg = auswerten(a.plotordner, a.verjuengungsordner, a.laender.split(","))
+    kreise = None if a.kreis_fest else a.kreise or a.verjuengungsordner
+    erg = auswerten(a.plotordner, a.verjuengungsordner, a.laender.split(","), kreise)
     text = json.dumps(erg, ensure_ascii=False, indent=1, sort_keys=True)
     if a.json:
         with open(a.json, "w", encoding="utf-8") as f:

@@ -37,9 +37,9 @@ python3 lade_bwi_verjuengung.py PLOTORDNER ZIELORDNER 16 bwi2012 bwi2022
 python3 bwi_verjuengung.py PLOTORDNER ZIELORDNER --laender 16,6,9,14,15,3 --json verjuengung.json
 ```
 
-Das erste Skript lädt für die Traktecken, die `lade_bwi_api.py` schon geholt hat, die Verjüngungsaufnahme (`inventory_archive.regeneration`: Baumart, Größenklasse 20–50 / 50–130 cm / über 130 cm bis 4,9 cm BHD / 5–6,9 cm BHD, Verbiss, Einzelschutz, Anzahl) und die vom Thünen-Institut berechneten Pflanzen je ha (`derived.regeneration.trees_per_hectare`; je Pflanze 795,8/ha, Probekreis r = 2 m). Der Zaun steht an der Traktecke (`plot.fence_regeneration`). Nacheinander mit Pausen; Bayern braucht etwa 20 Minuten.
+Das erste Skript lädt für die Traktecken, die `lade_bwi_api.py` schon geholt hat, die Verjüngungsaufnahme (`inventory_archive.regeneration`: Baumart, Größenklasse 20–50 / 50–130 cm / über 130 cm bis 4,9 cm BHD / 5–6,9 cm BHD, Verbiss, Einzelschutz, Anzahl) die vom Thünen-Institut berechneten Pflanzen je ha (`derived.regeneration.trees_per_hectare`, immer mit 2 m Radius) und den aufgenommenen Radius der Probekreise für Pflanzen von 20–50 cm (`subplots_relative_position.radius`, 1 oder 2 m). Mit `--nur-probekreise` lädt es nur die Radien nach. Der Zaun steht an der Traktecke (`plot.fence_regeneration`). Nacheinander mit Pausen; Bayern braucht etwa 20 Minuten.
 
-Das zweite wertet aus (nur Standardbibliothek, deterministisch): Pflanzen je ha nach Art, Größenklasse, Grundfläche des Oberstands und Bestandestyp; Leittriebverbiss (2022: Schlüssel 1 oder 4; 2012: Schlüssel 1, mehrfacher Verbiss getrennt) nach Art und Klasse, ungezäunt, gezäunt und mit Einzelschutz; logistische Regression des Leittriebverbisses auf die Pflanzenzahl am Trakteck und den Anteil der Art (Standardfehler nach Traktecken geclustert). Grundgesamtheit: begehbarer Holzboden (`forest_status` 5, `accessibility` 1). Die verdichteten Werte stehen als `wi-bwi2022-*` in `wissen/zahlen/wildmodul.json`. Zwei Läufe ergeben eine byte-gleiche Datei. Lizenz der abgeleiteten Werte: CC BY-SA 4.0, Thünen-Institut.
+Das zweite wertet aus (nur Standardbibliothek, deterministisch; `--kreise ORDNER`, wenn die Radien woanders liegen, `--kreis-fest` für die alte Rechnung mit 2 m): Pflanzen je ha nach Art, Größenklasse, Grundfläche des Oberstands und Bestandestyp; Leittriebverbiss (2022: Schlüssel 1 oder 4; 2012: Schlüssel 1, mehrfacher Verbiss getrennt) nach Art und Klasse, ungezäunt, gezäunt und mit Einzelschutz, ungewichtet und mit der Fläche des Probekreises gewichtet (gültig ist die gewichtete Fassung, sie trifft die amtliche Tabelle); logistische Regression des Leittriebverbisses auf die Pflanzenzahl am Trakteck und den Anteil der Art (Standardfehler nach Traktecken geclustert). Grundgesamtheit: begehbarer Holzboden (`forest_status` 5, `accessibility` 1). Die verdichteten Werte stehen als `wi-bwi2022-*` in `wissen/zahlen/wildmodul.json`. Zwei Läufe ergeben eine byte-gleiche Datei. Lizenz der abgeleiteten Werte: CC BY-SA 4.0, Thünen-Institut.
 
 ## Koeffizienten des Simulationskerns
 
@@ -78,5 +78,21 @@ Zwei Läufe mit denselben Daten ergeben eine byte-gleiche Datei. Ein Lauf dauert
 Grenzen zusätzlich zu den oben genannten:
 
 - Die Standardfehler des Skripts `kalibriere_kern.py` sind robust nach Trakten; die Hinweise oben zur Unabhängigkeit gelten nur für `bwi_zuwachs.py`.
-- Die Lookup-Tabelle der Schicksalskennziffern liegt nicht vor. Das Skript nutzt 0/1 (lebend), 2/3/12 (genutzt) und 4/5 (abgestorben); andere Kennziffern bleiben außen vor.
+- Das Skript nutzt die Schicksalskennziffern 0/1 (lebend), 2/3/12 (genutzt) und 4/5 (abgestorben); die übrigen bleiben zu Recht außen vor. Nach der Schlüsseltabelle `lookup_tree_status` sind 6, 8, 10 und 1111 keine Abgänge (Bedeutung im Steckbrief `thuenen-2026-bwi-rohdaten-api`).
 - Die Datei steht unter CC BY-SA 4.0 (abgeleitet aus den BWI-Rohdaten) mit Nennung des Thünen-Instituts. Die Exploratorien-Teile (Stand 2) stehen für sich unter CC BY 4.0, mit Zitat der Datensätze und dem vorgegebenen Dank (`simulation/kern/README.md`).
+
+## bwi_schaeden.py: Schadursache nach Baumart, Höhe und Relief
+
+```
+python3 bwi_schaeden.py DATENORDNER --json AUSGABE.json
+```
+
+Wertet die Nutzungsursache 2012–2022 je Traktecke aus (Sturm, Insekten oder Dürre) und das Schicksal der Probebäume. Rechnet Quoten je Klasse und logistische Modelle mit nach Trakten geschätzten Fehlern. Braucht nur numpy und die Dateien von `lade_bwi_api.py` für Thüringen und die Nachbarländer 3, 6, 9, 14 und 15. Grundlage der Kennzahlen `rs-bwi-*`; Ergebnisse unter CC BY-SA 4.0 mit Nennung des Thünen-Instituts.
+
+## topex_verteilung.py: Horizontschutz gegen Wind
+
+```
+python3 topex_verteilung.py KACHEL.tif --json AUSGABE.json
+```
+
+Quantile des Luv-Topex aus einer Kachel des Copernicus-DEM GLO-30 (numpy, Pillow). Grundlage der Kennzahlen `rs-topex-luv-*`. Die Kachel liegt nicht im Repositorium.
