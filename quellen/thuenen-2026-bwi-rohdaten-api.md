@@ -60,3 +60,10 @@ Einzige gefundene frei lizenzierte Quelle für Einzelbaumdaten mit Wiederholungs
 - Eigene Auswertung Weichlaubholz (ALN) in Thüringen, 900 Bäume auf 301 Trakten: Anteil am ALN-Vorrat 2022 Birke 48,4 %, Aspe 12,3, Weide 11,0, Erle 10,6, Vogelkirsche 7,1, Pappel 5,0, übrige 5,6 %. ALN hält 3,8 % des Gesamtvorrats (amtlich 12 von 325 m³/ha).
 - Entnommen 2012–2022, nur 73 Bäume auf 44 Trakten: Birke 57 % (95-%-Bereich 41–73), Erle 14 (3–24), Pappel 9 (0–23), Weide 7, Aspe 5, Vogelkirsche 4, übrige 6 %. Volumen aus dem BHD von 2012 geschätzt.
 - Vergleich der BWI-Volumen mit freien Volumenfunktionen: siehe Eintrag `wissen/waldbau/volumenfunktionen-derbholz.md`.
+
+## Ergänzung (Schadursache nach Relief, Auswertung 2026-12-23)
+
+- Die Tabelle plot enthält für 2022 die Nutzungsart des Bestands seit der Vorinventur mit überwiegender Ursache (regulär, Sturm, Insekten oder Dürre, sonstige, ungewiss; Schlüssel in bmel-2021-aufnahmeanweisung-bwi2022, S. 41–43), dazu Geländeform, Neigung, Exposition und natürliche Höhenstufe. Damit lassen sich Schäden 2012–2022 nach Lage auswerten.
+- Eigene Auswertung für Thüringen und fünf Nachbarländer, 22.214 Traktecken, davon 1.107 mit ungewisser Ursache: Kennzahlen `rs-bwi-*`, Werkzeug `werkzeuge/kalibrierung/bwi_schaeden.py`, Ergebnisse im Eintrag `wissen/klima-schaeden/relief-und-stoerungen.md`.
+- Grenzen: eine Ursache je Bestand, kein Schadensjahr und keine Windrichtung; die Länder vergeben die Ursachen unterschiedlich häufig (Sachsen-Anhalt sehr oft).
+- Probebaumkennziffern laut Schlüsseltabelle lookup_tree_status: 6 Baum außerhalb des Bestands; 8 ungültiger Probebaum (Entfernung größer als der Grenzkreis); 10 noch vorhanden, aber kein Probebaum mehr, kein Abgang; 11 ausgeschieden außerhalb der Stichprobe; 1111 dauerhaft markierter Hilfsbaum, kein Probebaum.

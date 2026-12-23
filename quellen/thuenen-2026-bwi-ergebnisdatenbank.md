@@ -55,3 +55,7 @@ Grenzen: Für Tanne, Douglasie, Erle und Birke beruhen die Verbisswerte auf sehr
 - Zuwachs 2012–2022: 0,18 / 0,03 / 0,13 von 8,56 m³/ha·a (Tab. 5.02). Nutzung 0,1 / 0,0 / 0,0 von 7,6 (Tab. 6.03); ausgeschieden insgesamt 0,2 / 0,0 / 0,1 von 11,1 m³/ha·a (Tab. 7.02).
 - Die Fußzeile der Volumentabellen 2022 nennt als Baumvolumen „BDat3.0 (Spline-Funktion, 2013)“.
 - Die Werte sind stark gerundet; Anteile innerhalb des Weichlaubholzes besser aus den Rohdaten rechnen (thuenen-2026-bwi-rohdaten-api).
+
+## Ergänzung (Vorrat je Baumartengruppe, Thüringen)
+
+Tabelle 3.04 der BWI 2022 (Vorrat je Hektar, rechnerischer Reinbestand), Zeile Thüringen, in m³/ha: Eiche 323, Buche 359, Esche 288, Ahorn 206, sonstiges Laubholz hoher Lebensdauer 247, Birke 144, Erle 279, sonstiges Laubholz niedriger Lebensdauer 134, alle Laubbäume 294; Fichte 372, Tanne 183, Douglasie 313, Kiefer 349, Lärche 288, alle Nadelbäume 358; alle Baumarten 327. Kennzahlen `em-vorrat-*-th-2022`.

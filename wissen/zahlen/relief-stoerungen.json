@@ -407,7 +407,10 @@
   "id": "rs-kaefer-befallsanteil-harz-fichtenanteil",
   "groesse": "Anteil befallener Bestände bei 1–20 % gegenüber 81–100 % Fichtenanteil",
   "wert": 12.9,
-  "spanne": [12.9, 28.8],
+  "spanne": [
+   12.9,
+   28.8
+  ],
   "einheit": "%",
   "bezugsjahr": "1999-2010",
   "geltung": "Niedersächsischer Harz",
@@ -427,5 +430,389 @@
   "fundstelle": "Abschnitt 3.3, Abb. 4",
   "status": "belegt",
   "anmerkung": "„etwa 10 %“ im Text, aus der Abbildung nicht genauer. Modellgüte AUC 0,832; das Revier (Zufallseffekt) beeinflusst das Risiko stark (Abb. 5)."
+ },
+ {
+  "id": "rs-bwi-sturm-fichte-anteil-th",
+  "groesse": "Anteil der Fichten-Traktecken mit überwiegend durch Sturm bedingter Nutzung",
+  "wert": 7.1,
+  "einheit": "%",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen; Traktecken ab 50 % Fichte",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "belegt",
+  "anmerkung": "70 von 980 Ecken, Standardfehler 0,9. Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+ },
+ {
+  "id": "rs-bwi-sturm-fichte-anteil-6l",
+  "groesse": "Anteil der Fichten-Traktecken mit überwiegend durch Sturm bedingter Nutzung",
+  "wert": 9.4,
+  "einheit": "%",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Traktecken ab 50 % Fichte",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "belegt",
+  "anmerkung": "617 von 6.527 Ecken, Standardfehler 0,4. Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+ },
+ {
+  "id": "rs-bwi-insekten-fichte-anteil-th",
+  "groesse": "Anteil der Fichten-Traktecken mit überwiegend durch Insekten oder Dürre bedingter Nutzung",
+  "wert": 22.0,
+  "einheit": "%",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen; Traktecken ab 50 % Fichte",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "belegt",
+  "anmerkung": "216 von 980 Ecken, Standardfehler 1,6. Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+ },
+ {
+  "id": "rs-bwi-insekten-fichte-anteil-6l",
+  "groesse": "Anteil der Fichten-Traktecken mit überwiegend durch Insekten oder Dürre bedingter Nutzung",
+  "wert": 25.2,
+  "einheit": "%",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Traktecken ab 50 % Fichte",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "belegt",
+  "anmerkung": "1.646 von 6.527 Ecken, Standardfehler 0,7. Sachsen-Anhalt vergibt die Ursache sehr häufig. Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+ },
+ {
+  "id": "rs-bwi-sturm-fichte-hoehe-or",
+  "groesse": "Sturmschaden Fichte: Chancenverhältnis je 10 m größerer Bestandeshöhe",
+  "wert": 1.44,
+  "spanne": [
+   1.25,
+   1.66
+  ],
+  "einheit": "Chancenverhältnis",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Traktecken ab 50 % Fichte",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "belegt",
+  "anmerkung": "Spanne = 95-%-Bereich; nur Thüringen 1,73 (1,17–2,56). Modell mit Land, Höhe, Laubanteil, Grundfläche, Geländeform, Neigung, Exposition; erklärte Devianz nur 3,7 %. Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+ },
+ {
+  "id": "rs-bwi-sturm-fichte-anteil-unter-20m",
+  "groesse": "Anteil sturmgeschädigter Fichten-Traktecken bei Bestandeshöhe unter 15 m bzw. 15 bis 20 m",
+  "wert": null,
+  "spanne": [
+   4.3,
+   7.3
+  ],
+  "einheit": "%",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Traktecken ab 50 % Fichte",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "belegt",
+  "anmerkung": "Zum Vergleich 20–25 m 7,8, 25–30 m 9,8, ab 30 m 11,3 %. Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+ },
+ {
+  "id": "rs-bwi-sturm-fichte-laubanteil-or",
+  "groesse": "Sturmschaden Fichte: Chancenverhältnis bei mindestens 10 % Laubholzanteil",
+  "wert": 1.07,
+  "spanne": [
+   0.87,
+   1.3
+  ],
+  "einheit": "Chancenverhältnis",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Traktecken ab 50 % Fichte",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "belegt",
+  "anmerkung": "Kein nachweisbarer Effekt; Spanne = 95-%-Bereich. Nur Thüringen 1,99 (1,14–3,46) bei 70 Schadecken. Nur Ecken ab 50 % Fichte. Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+ },
+ {
+  "id": "rs-bwi-sturm-fichte-west-or",
+  "groesse": "Sturmschaden Fichte: Chancenverhältnis Westhang gegen Hang in Nord- oder Südrichtung und ebene Lage",
+  "wert": 0.89,
+  "spanne": [
+   0.74,
+   1.08
+  ],
+  "einheit": "Chancenverhältnis",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Traktecken ab 50 % Fichte",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "belegt",
+  "anmerkung": "Größe im Modell: Westanteil der Exposition (−1 Ost, 0 eben, Nord oder Süd, +1 West), Wert je Einheit. Kein nachweisbarer Zuschlag; alle Stürme 2012–2022 zusammen, Windrichtung je Ereignis unbekannt. Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+ },
+ {
+  "id": "rs-bwi-sturm-fichte-neigung-or",
+  "groesse": "Sturmschaden Fichte: Chancenverhältnis je 10 Grad größerer Hangneigung",
+  "wert": 0.88,
+  "spanne": [
+   0.76,
+   1.02
+  ],
+  "einheit": "Chancenverhältnis",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Traktecken ab 50 % Fichte",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "belegt",
+  "anmerkung": "Nur Thüringen 0,39 (0,23–0,66), also weniger Schaden am Steilhang. Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+ },
+ {
+  "id": "rs-bwi-sturm-fichte-auflichtung",
+  "groesse": "Sturmschaden Fichte ab 20 m Höhe: Verhältnis der Schadquote nach Entnahme von bis zu 40 % der Probebäume (2002–2012) zu Beständen ohne Entnahme",
+  "wert": 1.35,
+  "einheit": "Faktor",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Traktecken ab 50 % Fichte",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "schaetzung",
+  "anmerkung": "Quoten 9,0 % ohne, 12,4 % bei bis 20 %, 12,2 % bei 20–40 %, 9,9 % bei über 40 % Entnahme; ungeglättet und ohne Kontrolle weiterer Größen; Jahr des Eingriffs unbekannt. Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+ },
+ {
+  "id": "rs-bwi-sturm-buche-gegen-fichte-or",
+  "groesse": "Sturmschaden: Chancenverhältnis Buche gegen Fichte bei gleicher Bestandeshöhe",
+  "wert": 0.46,
+  "spanne": [
+   0.37,
+   0.57
+  ],
+  "einheit": "Chancenverhältnis",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Traktecken ab 50 % der jeweiligen Baumart",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "belegt",
+  "anmerkung": "Ohne Sachsen-Anhalt 0,41 (0,32–0,52). Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+ },
+ {
+  "id": "rs-bwi-sturm-eiche-gegen-fichte-or",
+  "groesse": "Sturmschaden: Chancenverhältnis Eiche gegen Fichte bei gleicher Bestandeshöhe",
+  "wert": 0.41,
+  "spanne": [
+   0.33,
+   0.52
+  ],
+  "einheit": "Chancenverhältnis",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Traktecken ab 50 % der jeweiligen Baumart",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "belegt",
+  "anmerkung": "Ohne Sachsen-Anhalt 0,40 (0,30–0,54). Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+ },
+ {
+  "id": "rs-bwi-sturm-kiefer-gegen-fichte-or",
+  "groesse": "Sturmschaden: Chancenverhältnis Kiefer gegen Fichte bei gleicher Bestandeshöhe",
+  "wert": 1.16,
+  "spanne": [
+   1.01,
+   1.33
+  ],
+  "einheit": "Chancenverhältnis",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Traktecken ab 50 % der jeweiligen Baumart",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "umstritten",
+  "anmerkung": "Hängt an Sachsen-Anhalt: ohne dieses Land 0,72 (0,60–0,86). Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+ },
+ {
+  "id": "rs-bwi-insekten-fichte-sued-or-th",
+  "groesse": "Insekten- oder Dürreschaden Fichte: Chancenverhältnis Südexposition gegen ebene, Ost- und Westlagen",
+  "wert": 1.9,
+  "spanne": [
+   1.2,
+   2.99
+  ],
+  "einheit": "Chancenverhältnis",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen; Traktecken ab 50 % Fichte",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "belegt",
+  "anmerkung": "Quote am Südhang 31,9 %, eben 19,9, Nord 22,5, Ost 16,2, West 22,3 %. Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+ },
+ {
+  "id": "rs-bwi-insekten-fichte-sued-or-6l",
+  "groesse": "Insekten- oder Dürreschaden Fichte: Chancenverhältnis Südexposition gegen ebene, Ost- und Westlagen",
+  "wert": 1.21,
+  "spanne": [
+   0.98,
+   1.51
+  ],
+  "einheit": "Chancenverhältnis",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Traktecken ab 50 % Fichte",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "belegt",
+  "anmerkung": "Quote am Südhang 30,9 %, übrige Hänge rund 26 %. Bereich schließt 1 knapp ein. Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+ },
+ {
+  "id": "rs-bwi-insekten-fichte-hang-or",
+  "groesse": "Insekten- oder Dürreschaden Fichte: Chancenverhältnis Hang gegen ebene Lage",
+  "wert": 1.55,
+  "spanne": [
+   1.21,
+   1.98
+  ],
+  "einheit": "Chancenverhältnis",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Traktecken ab 50 % Fichte",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "umstritten",
+  "anmerkung": "In Thüringen allein nicht bestätigt: 0,65 (0,32–1,32). Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+ },
+ {
+  "id": "rs-bwi-insekten-fichte-kamm-or",
+  "groesse": "Insekten- oder Dürreschaden Fichte: Chancenverhältnis Kamm oder Plateau gegen ebene Lage",
+  "wert": 1.47,
+  "spanne": [
+   1.06,
+   2.05
+  ],
+  "einheit": "Chancenverhältnis",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Traktecken ab 50 % Fichte",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "umstritten",
+  "anmerkung": "In Thüringen allein nicht bestätigt: 0,64 (0,29–1,39). Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+ },
+ {
+  "id": "rs-bwi-insekten-fichte-montan-or",
+  "groesse": "Insekten- oder Dürreschaden Fichte: Chancenverhältnis montane Stufe und höher gegen submontane Stufe",
+  "wert": 0.7,
+  "spanne": [
+   0.58,
+   0.84
+  ],
+  "einheit": "Chancenverhältnis",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Traktecken ab 50 % Fichte",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "umstritten",
+  "anmerkung": "In Thüringen allein nicht bestätigt: 1,06 (0,72–1,56). Höhenstufe wie in der Inventur (natürliche Höhenstufe). Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+ },
+ {
+  "id": "rs-bwi-insekten-fichte-verlust-bhd-7-15",
+  "groesse": "Verlust an Fichten von 7 bis 15 cm Brusthöhendurchmesser auf Traktecken mit Insekten- oder Dürreschaden",
+  "wert": 61,
+  "einheit": "%",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Traktecken ab 50 % Fichte",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "belegt",
+  "anmerkung": "Zum Vergleich 71 % bei 30–40 cm und 73 % ab 50 cm; ohne Schaden 18–26 %. Nur Thüringen 74 %. Enthält das Mitnehmen dünner Bäume bei der Räumung, ist also kein Befallsnachweis. Überwiegende Schadursache je Bestand laut Inventur; ungewisse Ursachen ausgeschlossen; Fehler nach Trakten geschätzt. Beobachtungsdaten, kein Beweis der Ursache."
+ },
+ {
+  "id": "rs-bwi-buche-tot-neigung-or",
+  "groesse": "Abgestorbene Buchen: Chancenverhältnis je 10 Grad größerer Hangneigung",
+  "wert": 1.31,
+  "spanne": [
+   1.14,
+   1.5
+  ],
+  "einheit": "Chancenverhältnis",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Probebäume der Buche",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "belegt",
+  "anmerkung": "Einzelbäume; tot heißt abgestorben, nicht genutzt. Überwiegende Schadursache je Bestand laut Inventur."
+ },
+ {
+  "id": "rs-bwi-buche-tot-sued-or",
+  "groesse": "Abgestorbene Buchen: Chancenverhältnis Südexposition gegen ebene Lage",
+  "wert": 0.86,
+  "spanne": [
+   0.6,
+   1.25
+  ],
+  "einheit": "Chancenverhältnis",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Probebäume der Buche",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "belegt",
+  "anmerkung": "Kein nachweisbarer Effekt; ebenso West 1,00 (0,69–1,43) und Kamm 0,88 (0,50–1,56). Entnommene absterbende Buchen fehlen."
+ },
+ {
+  "id": "rs-bwi-buche-tot-bhd-45-or",
+  "groesse": "Abgestorbene Buchen: Chancenverhältnis ab 45 cm Brusthöhendurchmesser gegen mittlere Durchmesser (25 bis 45 cm)",
+  "wert": 1.6,
+  "spanne": [
+   1.28,
+   2.0
+  ],
+  "einheit": "Chancenverhältnis",
+  "bezugsjahr": "2012-2022",
+  "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern; Probebäume der Buche",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "belegt",
+  "anmerkung": "Unter 15 cm 4,6 (3,5–5,9), 15–25 cm 1,67."
+ },
+ {
+  "id": "rs-bwi-fichte-ab-25cm-hoehenstufen-th",
+  "groesse": "Verteilung der Fichten-Probebäume ab 25 cm Brusthöhendurchmesser: Anteil montane und hochmontane Stufe",
+  "wert": 58,
+  "einheit": "%",
+  "bezugsjahr": 2012,
+  "geltung": "Thüringen, natürliche Höhenstufe der Inventur",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "belegt",
+  "anmerkung": "Submontan 40 %, kollin 2 %, planar 0 (142, 2.531, 3.447 und 257 Bäume in kollin, submontan, montan, hochmontan). Zählung der Winkelzählprobe, also etwa Anteile an der Grundfläche. Die Höhenstufe ist keine Meterangabe."
+ },
+ {
+  "id": "rs-bwi-waldecken-montan-anteil-th",
+  "groesse": "Anteil der Wald-Traktecken in montaner oder hochmontaner Stufe",
+  "wert": 29,
+  "einheit": "%",
+  "bezugsjahr": 2012,
+  "geltung": "Thüringen, natürliche Höhenstufe der Inventur",
+  "quelle": "thuenen-2026-bwi-rohdaten-api",
+  "fundstelle": "eigene Auswertung der BWI-Rohdaten 2012 und 2022 (werkzeuge/kalibrierung/bwi_schaeden.py)",
+  "status": "belegt",
+  "anmerkung": "Submontan 60 %, kollin 10 %, planar unter 1 % (5, 259, 1.492, 692 und 37 Ecken)."
+ },
+ {
+  "id": "rs-topex-luv-median-westthueringen",
+  "groesse": "Luv-Topex, Median",
+  "wert": 4.2,
+  "spanne": [
+   -5.0,
+   24.5
+  ],
+  "einheit": "Grad",
+  "bezugsjahr": 2021,
+  "geltung": "Kachel 50–51° N, 10–11° O (West- und Mittelthüringen mit Teilen von Nordbayern und Osthessen), alle Landnutzungen",
+  "quelle": "copernicus-2021-dem-glo30",
+  "fundstelle": "Kachel N50 E010, eigene Rechnung (werkzeuge/kalibrierung/topex_verteilung.py)",
+  "status": "belegt",
+  "anmerkung": "Spanne = 5- und 95-%-Quantil; 10/90 %: −2,5/18,4; 1/99 %: −11,1/38,5. Summe der Horizontwinkel in 232,5 und 262,5 Grad, Grenzdistanz 1.000 m, 30-m-Oberflächenmodell mit 3x3-Mittel; mit 240 und 270 Grad fast gleich. Oberflächenmodell enthält Baumkronen."
+ },
+ {
+  "id": "rs-topex-luv-median-westthueringen-ab-500m",
+  "groesse": "Luv-Topex in Lagen ab 500 m, Median",
+  "wert": 6.9,
+  "spanne": [
+   -9.7,
+   32.0
+  ],
+  "einheit": "Grad",
+  "bezugsjahr": 2021,
+  "geltung": "Kachel 50–51° N, 10–11° O (West- und Mittelthüringen mit Teilen von Nordbayern und Osthessen), alle Landnutzungen; ab 500 m ü. NN",
+  "quelle": "copernicus-2021-dem-glo30",
+  "fundstelle": "Kachel N50 E010, eigene Rechnung (werkzeuge/kalibrierung/topex_verteilung.py)",
+  "status": "belegt",
+  "anmerkung": "Spanne = 5- und 95-%-Quantil. Ab 350 m Median 5,2. Summe der Horizontwinkel in 232,5 und 262,5 Grad, Grenzdistanz 1.000 m, 30-m-Oberflächenmodell mit 3x3-Mittel; mit 240 und 270 Grad fast gleich. Oberflächenmodell enthält Baumkronen."
  }
 ]
