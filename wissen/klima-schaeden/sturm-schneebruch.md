@@ -4,7 +4,7 @@ thema: klima-schaeden
 status: umstritten
 stand: 2026-12-23
 geltung: Deutschland und Thüringen
-quellen: [gardiner-2010-destructive-storms, arenhoevel-2017-fichte-thueringen, thueringenforst-2019-geschaeftsbericht-2018, thueringenforst-2022-waldschutzinfo-sturm, tls-2026-schadholz-ursachen, huth-2020-wiederbewaldung-kyrill, baumbach-2024-synopse-baumarteneignung, lwf-2025-merkblatt-14-borkenkaefer, tiebel-2017-strukturelemente-samenausbreitung, tls-2008-holzeinschlag-2007, albrecht-2009-sturmschaden-versuchsflaechen, kaulfuss-2012-sturmrisiko-senken, hanewinkel-2015-windwurfschaeden, kohnle-2023-ausfaelle-douglasie-fichte, destatis-2026-genesis-41261-holzeinschlag, schwerdtfeger-1950-borkenkaefer-eifel, thuenen-2026-bwi-rohdaten-api]
+quellen: [gardiner-2010-destructive-storms, arenhoevel-2017-fichte-thueringen, thueringenforst-2019-geschaeftsbericht-2018, thueringenforst-2022-waldschutzinfo-sturm, tls-2026-schadholz-ursachen, huth-2020-wiederbewaldung-kyrill, baumbach-2024-synopse-baumarteneignung, lwf-2025-merkblatt-14-borkenkaefer, tiebel-2017-strukturelemente-samenausbreitung, tls-2008-holzeinschlag-2007, albrecht-2009-sturmschaden-versuchsflaechen, kaulfuss-2012-sturmrisiko-senken, hanewinkel-2015-windwurfschaeden, kohnle-2023-ausfaelle-douglasie-fichte, destatis-2026-genesis-41261-holzeinschlag, schwerdtfeger-1950-borkenkaefer-eifel, thuenen-2026-bwi-rohdaten-api, sachsenforst-2008-pm-emma]
 ---
 
 # Sturmschäden und Schneebruch
@@ -78,4 +78,5 @@ Sturmschäden lassen sich durch Mischung, angepasste Pflege (keine starken Eingr
 ## Offene Fragen
 
 - Eine Thüringer Zeitreihe für Schnee- und Duftbruch zwischen 1990 und 2005 wurde nicht gefunden. Ab 2006 weist GENESIS-Online die Ursache Schnee/Duft je Land aus, mit Spitzen 2010 (219.800 m³) und 2011 (448.400 m³) [destatis-2026-genesis-41261-holzeinschlag, Tabelle 41261-0012].
+- Für Emma (1./2. März 2008) gibt es keine eigene Thüringer Zahl. Die 476.700 m³ Wind- und Sturmholz des Jahres 2008 sind eine Obergrenze, denn sie enthalten Kyrill-Reste und andere Stürme. Sachsen schätzte zuerst 130.000–150.000 m³ [sachsenforst-2008-pm-emma].
 - Der Kyrill-Analysebericht (Clasen et al. 2008) ist nicht frei zugänglich.

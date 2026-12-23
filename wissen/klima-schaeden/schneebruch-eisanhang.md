@@ -4,7 +4,7 @@ thema: klima-schaeden
 status: belegt
 stand: 2026-12-23
 geltung: Mittelgebirge allgemein (Bayern, Baden-Württemberg); Thüringer Ereignisse siehe sturm-schneebruch.md; Vergleich Brandenburg
-quellen: [fva-2019-dufteis-schneebruch, kohnle-2014-hd-wert-schnee, lfe-2024-waldschutzbericht-brandenburg-2023, arenhoevel-2017-fichte-thueringen, tls-2026-schadholz-ursachen]
+quellen: [fva-2019-dufteis-schneebruch, kohnle-2014-hd-wert-schnee, lfe-2024-waldschutzbericht-brandenburg-2023, arenhoevel-2017-fichte-thueringen, tls-2026-schadholz-ursachen, kristek-2014-schneeschaeden-beskiden, suedtirol-2020-agrar-forstbericht-2019, thuenen-2026-bwi-rohdaten-api, veselic-2015-eisbruch-slowenien, urszr-2020-eisanhang-ljubljana, urszr-2023-eisanhang-notranjska, klopcic-2020-eisbruch-baumarten]
 ---
 
 # Schneebruch, Duftbruch und Eisanhang
@@ -37,6 +37,22 @@ Schwerer Nassschnee, Raureif („Duft“) bei Nebelfrost und Eis aus unterkühlt
 
 Kennzahlen: `wissen/zahlen/schadfaktoren-klimaprojektionen.json`, Kennungen `schneebruch-*`; Thüringer Ereignisse in `klima-schaeden.json`.
 
+### Schadanteil je Ereignis und Lage
+
+- **Anteil geschädigter Bäume** (Beskiden, 508–1.323 m, rund 80 % Fichte): Winter 2005/06 21,7 %, Frühschnee Oktober 2009 12,7 %, in normalen Wintern im Mittel unter 3 % (Anteile eigene Rechnung) [kristek-2014-schneeschaeden-beskiden, Tab. 2, S. 219]. Der Schaden ballt sich also in wenigen Wintern.
+- **Frühschnee trifft tiefere Lagen:** Im Oktober 2009 waren dort bis 670 m alle Bestände geschädigt, über 900 m nur noch einzelne [ebd., S. 220]. In Südtirol lagen die meisten Schäden im November 2019 in den Tieflagen ab 600 m; von 900.000 fm waren 62 % Fichte und 23 % Kiefer [suedtirol-2020-agrar-forstbericht-2019, PDF-S. 18, 86–87].
+- **Kronenbruch nach Höhenlage** (Bundeswaldinventur, eigene Auswertung, Fichte Thüringen 2012): submontan 1,1 %, montan 2,3 %, hochmontan 4,6 % der lebenden Bäume. In sechs Ländern zusammen ist die Chance hochmontan 3,2-mal (2,4–4,2) und montan 1,5-mal so hoch wie submontan, an Osthängen 1,4-mal so hoch wie in der Ebene; Buche 0,77 und Eiche 0,45 gegen Fichte [thuenen-2026-bwi-rohdaten-api]. Die Inventur nennt die Ursache nicht; Sturm und Fällschäden sind enthalten (`schaetzung`).
+
+- **Wetterlage in Thüringen:** Nassschnee ab 40 mm in fünf Tagen kam an den ausgewerteten Stationen 1991–2020 bis etwa 500 m nicht vor, ab 730 m sieben- bis zehnmal je Jahrzehnt; der April 1980 zeigt, dass es auch um 500 m möglich ist (`tageswetter-thueringen.md`).
+
+### Eisanhang
+
+- **Eisdicke und Schaden** (slowenische Skala): bis 5 mm kaum Schäden, 6–20 mm Astbruch, 21–50 mm brechen Bäume bis 30 cm Durchmesser, über 50 mm ganze Bestände [urszr-2023-eisanhang-notranjska, S. 6, Tab. 1].
+- **Größtes Ereignis:** Slowenien, 31.1. bis 10.2.2014, 9,3 Mio. m³, davon zwei Drittel Laubholz; am stärksten 300–900 m, über 1.200 m kein Schaden [veselic-2015-eisbruch-slowenien, S. 188 ff.]. Davor zwischen 1975 und 1997 sechs Ereignisse mit 0,1 bis 0,9 Mio. m³. Starker Eisanhang kehrt dort in gefährdeten Regionen alle 10–30 Jahre wieder [urszr-2020-eisanhang-ljubljana, S. 5–8].
+- **Baumarten:** 31 % der Bäume im Schadgebiet waren geschädigt. Anfälligkeit (0–1): Eiche 0,11, Tanne 0,14, Fichte, Buche und Ahorn 0,23–0,28, Kiefer 0,62 [klopcic-2020-eisbruch-baumarten, Zusammenfassung].
+
+Kennzahlen: Kennungen `schneebruch-*`, `bwi-kronenbruch-*` und `eisanhang-*`.
+
 ## Vorbeugung und Grenzen
 
 - Einheimische, geeignete Herkünfte; Wuchsraum nach Tab. 1 und Baumzahlleitkurven beachten; gestaffelte Durchforstung und Stammzahlreduktion; Rottenaufforstung im Gebirge; Säume mindestens eine Baumlänge von der Verjüngung entfernt halten [fva-2019-dufteis-schneebruch, Abschnitte Maßnahmen und Gefährdung].
@@ -55,10 +71,13 @@ In Thüringer Mittelgebirgslagen über 350 m (Thüringer Wald, Schiefergebirge) 
 
 - Wahrscheinlichkeit nach Höhenlage (350–900 m +), Exposition (Nord, Ost +), Nebelfrostzonen (600–900 m +).
 - Schaden je Bestand abhängig von Baumhöhe (6–15 m +), H/D-Wert (+ bis Plateau), Nadelholzanteil (+), Kronenschluss des Schirms 0,4–0,6 (+).
+- Außerhalb der Hauptlage ist der Schaden kleiner, aber nicht nahe null: Der Kronenbruch an Fichte liegt submontan bei etwa der Hälfte des montanen Werts; hochmontan ist er am höchsten und gehört in die Gefahrenzone (`schaetzung`).
+- Laubholz: Faktor gegen Fichte etwa 0,45 (Eiche) bis 0,8 (Buche) nach der Bundeswaldinventur, 0,2 nur für starke Laubbäume im Winterzustand. Beim Eisanhang ist Laubholz kaum weniger gefährdet als Fichte.
+- Frühschnee (Oktober, November) als eigener Fall: Schwerpunkt unter etwa 700 m, Laubholz noch belaubt.
 - Großereignisse in Thüringen: 1980/81; danach kleine Jahresmengen (2025: 8.900 m³). Häufigkeit großer Ereignisse (über 1 Mio. fm): 2 in 80 Jahren (1946–2025), also etwa 0,025 je Jahr (`em-grossschnee-haeufigkeit-1946-2025-th`, `schaetzung`); Ablauf beider Ereignisse in `../ereignisse/ereignis-schneebruch-1980-1981.md`.
 
 ## Offene Fragen
 
 - Thüringer Zeitreihe Schnee- und Duftbruch 1990–2005 nicht gefunden (ab 2006: `sturm-schneebruch.md`).
-- Konkrete H/D-Schwellenwerte je Baumart wurden nicht als Zahlen notiert.
-- Eisanhang-Ereignisse in Thüringen nicht ausdrücklich belegt; im Dezember 1981 fiel in der angrenzenden hessischen Rhön Schnee im Wechsel mit Eisregen (siehe `../ereignisse/ereignis-schneebruch-1980-1981.md`).
+- Konkrete H/D-Schwellenwerte je Baumart wurden auch in der Nachsuche vom 23.12.2026 nicht gefunden. Offen ist ebenso, welcher Flächenanteil gefährdeter Lagen bei einem Großereignis getroffen wird.
+- Eisanhang-Ereignisse in Thüringen nicht ausdrücklich belegt, Eislasten in Mitteldeutschland nicht beziffert (Zahlen nur aus Slowenien); im Dezember 1981 fiel in der angrenzenden hessischen Rhön Schnee im Wechsel mit Eisregen (siehe `../ereignisse/ereignis-schneebruch-1980-1981.md`).

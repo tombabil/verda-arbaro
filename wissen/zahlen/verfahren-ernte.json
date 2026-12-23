@@ -2325,5 +2325,64 @@
   "fundstelle": "S. 7, Abb. 2",
   "status": "belegt",
   "anmerkung": "Reiner Harvester 22,5 Efm/MAS, Maximum 25,4 Efm/MAS bei 2 Efm je Baum; Kombiverfahren ab 2 Efm je Baum über 30 Efm/MAS. Leistungen um Faktor 1,5 nach unten korrigiert, 20 % allgemeine Zeiten."
- }
+ },
+  {
+    "id": "ve-saat-eiche-erfolg-1j-brandenburg",
+    "groesse": "Erfolgsrate maschineller Traubeneichensaat, erste Vegetationszeit",
+    "spanne": [1.4, 18.8],
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Südbrandenburg, unter Birke",
+    "quelle": "knoche-2024-eichen-buchensaat-brandenburg",
+    "fundstelle": "Folie 21",
+    "status": "belegt",
+    "anmerkung": "Bezugsgröße nicht erklärt"
+  },
+  {
+    "id": "ve-saat-buche-erfolg-1j-kiefer",
+    "groesse": "Erfolgsrate maschineller Buchensaat, erste Vegetationszeit",
+    "spanne": [2.3, 4.4],
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Südbrandenburg, unter Kiefer",
+    "quelle": "knoche-2024-eichen-buchensaat-brandenburg",
+    "fundstelle": "Folie 19",
+    "status": "belegt",
+    "anmerkung": "Bezugsgröße nicht erklärt; unter Traubeneiche 0,5–1,8 %"
+  },
+  {
+    "id": "ve-saat-eiche-pflanzung-vergleich-1j",
+    "groesse": "Erfolgsrate Handpflanzung Traubeneiche, erste Vegetationszeit",
+    "wert": 77.0,
+    "einheit": "%",
+    "bezugsjahr": 2023,
+    "geltung": "Südbrandenburg, unter Birke",
+    "quelle": "knoche-2024-eichen-buchensaat-brandenburg",
+    "fundstelle": "Folie 21",
+    "status": "belegt"
+  },
+  {
+    "id": "ve-saat-eiche-menge",
+    "groesse": "Geplante Saatmenge Traubeneiche",
+    "wert": 200,
+    "einheit": "kg/ha",
+    "bezugsjahr": 2023,
+    "geltung": "Südbrandenburg",
+    "quelle": "knoche-2024-eichen-buchensaat-brandenburg",
+    "fundstelle": "Folie 11",
+    "status": "belegt",
+    "anmerkung": "rund 29.000 lebensfähige Eicheln je ha bei 61 % Keimfähigkeit"
+  },
+  {
+    "id": "ve-saat-laerche-plaetze-belegt-13j",
+    "groesse": "Saatplätze mit mindestens einer lebenden Pflanze, Lärche und Fichte",
+    "wert": 33,
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Lattengebirge, 1.400 m, Freifläche",
+    "quelle": "kuehnbach-2024-saatversuch-lattengebirge",
+    "fundstelle": "S. 16",
+    "status": "belegt",
+    "anmerkung": "„ca. 1/3“; je Platz 74 lebende Lärchen- oder 328 Fichtensamen gesät"
+  }
 ]

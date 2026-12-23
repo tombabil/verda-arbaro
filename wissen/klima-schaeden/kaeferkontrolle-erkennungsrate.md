@@ -4,7 +4,7 @@ thema: klima-schaeden
 status: belegt
 stand: 2026-12-23
 geltung: Mitteleuropa (Messung Bayerischer Wald 2018–2019); Hundeversuche Schweden und Finnland
-quellen: [kautz-2023-befallssymptome-buchdrucker, kautz-2024-fernerkundung-buchdrucker, johansson-2019-spuerhunde-buchdrucker, kangaslampi-2026-spuerhunde-buchdrucker, triebenbacher-2022-geheimdienstmethoden, triebenbacher-2023-befallssuche-borkenkaefer, lwf-2025-merkblatt-14-borkenkaefer, forstbw-2016-borkenkaefer-waldbesitzende, thueringenforst-2018-mi-33-buchdrucker]
+quellen: [kautz-2023-befallssymptome-buchdrucker, kautz-2024-fernerkundung-buchdrucker, johansson-2019-spuerhunde-buchdrucker, kangaslampi-2026-spuerhunde-buchdrucker, triebenbacher-2022-geheimdienstmethoden, triebenbacher-2023-befallssuche-borkenkaefer, lwf-2025-merkblatt-14-borkenkaefer, forstbw-2016-borkenkaefer-waldbesitzende, thueringenforst-2018-mi-33-buchdrucker, lwf-2025-praxishilfe-borkenkaefer-erkennen, wsl-2023-diagnose-buchdrucker]
 ---
 
 # Käferkontrolle – wie viele befallene Fichten eine Begehung findet
@@ -27,7 +27,9 @@ Geschulte Beobachter, die **jede Fichte alle zwei Wochen** prüften, fanden **93
 
 ### Zeitfenster und Rhythmus
 
-Bohrmehl ist nur etwa zwei Wochen lang zu finden [triebenbacher-2023-befallssuche-borkenkaefer, Abschnitt Bohrmehl]. Regen und Wind entfernen es schneller; dann soll man die Kontrolle verschieben [forstbw-2016-borkenkaefer-waldbesitzende, Abschnitt Kontrollieren].
+Bohrmehl ist nur etwa zwei Wochen lang zu finden [triebenbacher-2023-befallssuche-borkenkaefer, Abschnitt Bohrmehl]. Regen und Wind entfernen es schneller; dann soll man die Kontrolle verschieben [forstbw-2016-borkenkaefer-waldbesitzende, Abschnitt Kontrollieren]. Schon einen Tag nach dem Regen ist meist wieder frisches Bohrmehl zu sehen [triebenbacher-2023-befallssuche-borkenkaefer, Schritt 2]. Hinter Rindenschuppen, Flechten und Moos übersteht es auch Regen und Wind [lwf-2025-praxishilfe-borkenkaefer-erkennen, Abschnitt Bohrmehl]. Das sind Erfahrungsregeln, keine Messungen.
+
+**Reihenfolge der Zeichen:** Bohrmehl fällt beim Einbohren und bei der Eiablage an, während des Larvenfraßes keines mehr [lwf-2025-praxishilfe-borkenkaefer-erkennen, Abschnitte Bohrmehl und Unter der Rinde]. Die Larven schlüpfen nach 1–2 Wochen und verpuppen sich nach weiteren 3–6; erst beim Reifungsfraß, wieder 1–2 Wochen später, löst sich die Rinde und die Krone rötet sich von unten [wsl-2023-diagnose-buchdrucker, Abschnitt Ursache]. Dann sind die Käfer oft schon fort [lwf-2025-praxishilfe-borkenkaefer-erkennen, Abschnitt Kronenverfärbung].
 
 | Stelle | Hauptzeit | Übrige Zeit |
 |---|---|---|
@@ -82,4 +84,4 @@ Für ein kleines Fichtenstück ist die eigene Begehung das beste verfügbare Mit
 - Trefferquote ungeübter Waldbesitzer und Trefferquote eines einzelnen Gangs.
 - Direkter Vergleich Hund und Mensch im Volltext.
 - Amtlicher Kontrollrhythmus für Thüringen.
-- Wie schnell Regen das Bohrmehl abwäscht (keine Messung gefunden).
+- Wie schnell Regen das Bohrmehl abwäscht und wie lange Spechtabschläge und Nadelfall je nach Temperatur auf sich warten lassen (erneut gesucht am 23.12.2026, keine Messung gefunden).

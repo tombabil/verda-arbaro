@@ -814,5 +814,57 @@
   "fundstelle": "Kachel N50 E010, eigene Rechnung (werkzeuge/kalibrierung/topex_verteilung.py)",
   "status": "belegt",
   "anmerkung": "Spanne = 5- und 95-%-Quantil. Ab 350 m Median 5,2. Summe der Horizontwinkel in 232,5 und 262,5 Grad, Grenzdistanz 1.000 m, 30-m-Oberflächenmodell mit 3x3-Mittel; mit 240 und 270 Grad fast gleich. Oberflächenmodell enthält Baumkronen."
- }
+ },
+  {
+    "id": "rs-bwi-fichte-licht-g12-th-2012",
+    "groesse": "Anteil der Fichten ab 25 cm BHD auf Punkten mit höchstens 12 m²/ha Grundfläche",
+    "wert": 2.0,
+    "spanne": [1.5, 2.5],
+    "einheit": "%",
+    "bezugsjahr": 2012,
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "6381 Fichten. Grober Ersatz für besonnte Stämme: Ränder dichter Bestände fehlen. Submontan 2.3, montan 1.7 %"
+  },
+  {
+    "id": "rs-bwi-fichte-licht-g20-th-2012",
+    "groesse": "Anteil der Fichten ab 25 cm BHD auf Punkten mit höchstens 20 m²/ha Grundfläche",
+    "wert": 9.0,
+    "spanne": [7.7, 10.5],
+    "einheit": "%",
+    "bezugsjahr": 2012,
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "6381 Fichten. Grober Ersatz für besonnte Stämme: Ränder dichter Bestände fehlen. Submontan 8.8, montan 9.0 %"
+  },
+  {
+    "id": "rs-bwi-fichte-licht-g12-th-2022",
+    "groesse": "Anteil der Fichten ab 25 cm BHD auf Punkten mit höchstens 12 m²/ha Grundfläche",
+    "wert": 3.4,
+    "spanne": [2.6, 4.2],
+    "einheit": "%",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "4963 Fichten. Grober Ersatz für besonnte Stämme: Ränder dichter Bestände fehlen. Submontan 4.0, montan 2.9 %"
+  },
+  {
+    "id": "rs-bwi-fichte-licht-g20-th-2022",
+    "groesse": "Anteil der Fichten ab 25 cm BHD auf Punkten mit höchstens 20 m²/ha Grundfläche",
+    "wert": 10.4,
+    "spanne": [8.7, 12.1],
+    "einheit": "%",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "4963 Fichten. Grober Ersatz für besonnte Stämme: Ränder dichter Bestände fehlen. Submontan 10.8, montan 10.0 %"
+  }
 ]

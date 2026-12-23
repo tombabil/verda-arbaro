@@ -4,7 +4,7 @@ thema: klima-schaeden
 status: belegt
 stand: 2026-12-23
 geltung: Deutschland und Thüringen
-quellen: [destatis-2026-schadholz-zeitreihe, destatis-2026-pm-holzeinschlag-2025, destatis-2025-pm-holzeinschlag-2024, destatis-2021-pm-holzeinschlag-2020, tls-2026-schadholz-ursachen, tls-2020-pm-holzeinschlag-2019, tls-2024-pm-holzeinschlag-2023, tls-2025-pm-holzeinschlag-2024, thueringenforst-2025-waldschutzinfo-buchdrucker, thueringenforst-2026-waldschutzinfo-buchdrucker, thueringenforst-2020-geschaeftsbericht-2019, thonfeld-2022-kronendachverlust, arenhoevel-2017-fichte-thueringen, thuerwaldg-2026-amtlich, ffk-gotha-2024-bwi4-thueringen, thueringenforst-2026-forstliche-geodaten, wbw-2021-anpassung-klimawandel]
+quellen: [destatis-2026-schadholz-zeitreihe, destatis-2026-pm-holzeinschlag-2025, destatis-2025-pm-holzeinschlag-2024, destatis-2021-pm-holzeinschlag-2020, tls-2026-schadholz-ursachen, tls-2020-pm-holzeinschlag-2019, tls-2024-pm-holzeinschlag-2023, tls-2025-pm-holzeinschlag-2024, thueringenforst-2025-waldschutzinfo-buchdrucker, thueringenforst-2026-waldschutzinfo-buchdrucker, thueringenforst-2020-geschaeftsbericht-2019, thonfeld-2022-kronendachverlust, arenhoevel-2017-fichte-thueringen, thuerwaldg-2026-amtlich, ffk-gotha-2024-bwi4-thueringen, thueringenforst-2026-forstliche-geodaten, wbw-2021-anpassung-klimawandel, baier-2006-forstschutzmeldedienst]
 ---
 
 # Schadholz und Kahlflächen nach Dürre und Borkenkäfer 2018–2025
@@ -93,4 +93,5 @@ Schadjahre kommen gehäuft. Nach 2018 lag der Schadholzanteil in Thüringen jahr
 
 - Thüringer Schadholz nach Ursache für 2018 und 2019 steht in den Kennzahlen `hs-*` (GENESIS-Online, Tabelle 41261-0012).
 - Eine Thüringer Kahlflächenzahl nach Eigentumsart wurde nicht gefunden.
+- Schadholz vor 2006: Für den Buchdrucker reicht die Thüringer Reihe jetzt bis 1967 zurück, größter Wert vor 2018 rund 474.000 m³ (2003) [baier-2006-forstschutzmeldedienst, Abb. 4]; Einzelheiten in `buchdrucker-kupferstecher.md`. Eine Sturmholzreihe vor 2006 wurde nicht gefunden.
 - Der Thüringer Waldzustandsbericht 2025 ist ausgewertet (siehe `waldzustand.md`).

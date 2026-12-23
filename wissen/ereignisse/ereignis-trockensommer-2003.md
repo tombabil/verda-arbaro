@@ -4,7 +4,7 @@ thema: ereignisse
 status: belegt
 stand: 2026-12-23
 geltung: Thüringen
-quellen: [dwd-2026-gebietsmittel-sommer, thueringenforst-2026-waldschutzinfo-buchdrucker, tmuenf-2025-waldzustandsbericht-thueringen, destatis-2026-genesis-41261-holzeinschlag]
+quellen: [dwd-2026-gebietsmittel-sommer, thueringenforst-2026-waldschutzinfo-buchdrucker, tmuenf-2025-waldzustandsbericht-thueringen, destatis-2026-genesis-41261-holzeinschlag, sjb-ddr-1977-forst-s212]
 ---
 
 # Trockensommer 2003 und die Käferjahre danach
@@ -23,6 +23,8 @@ Der Sommer 2003 war mit 19,26 °C der wärmste in Thüringen seit 1881. Es fiele
 | Sonnenschein im Sommer | 809,4 h | 591,5 h |
 
 Alle Werte sind Gebietsmittel [dwd-2026-gebietsmittel-sommer]. Beim Regen war es der sechsttrockenste Sommer seit 1881, nach 2018, 1911, 2022, 1904 und 1976. Beim Sonnenschein ist es der höchste Wert seit 1951 (eigene Auswertung derselben Reihen).
+
+Zum Vergleich das Dürrejahr 1976: In der ganzen DDR brannten 5.952 ha Wald bei 2.430 Bränden, 1975 waren es 1.755 ha bei 1.421 Bränden [sjb-ddr-1977-forst-s212, S. 212, Tab. 36]. Werte für die Thüringer Bezirke wurden nicht gefunden.
 
 ## Schadmenge mit Bezugsgebiet
 

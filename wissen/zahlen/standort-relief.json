@@ -1587,5 +1587,53 @@
   "fundstelle": "S. 8–9, Tab. 4 (Länderfaktor 0,131 auf der Log-Skala)",
   "status": "belegt",
   "anmerkung": "Ursache ungeklärt (Herkunft, Bewirtschaftung, Boden, Stickstoffdeposition genannt, S. 11). Bei Fichte vernachlässigbar (Tab. 3)."
- }
+ },
+  {
+    "id": "sr-kartennachbildung-wasserhaushalt-ni",
+    "groesse": "Anteil richtig nachgebildeter Wasserhaushaltszahlen (43 Stufen) aus Gelände- und Bodenkartendaten",
+    "wert": 76.8,
+    "einheit": "%",
+    "bezugsjahr": 2016,
+    "geltung": "Niedersachsen",
+    "quelle": "koehler-2016-wasserhaushaltsstufen-niedersachsen",
+    "fundstelle": "S. 86",
+    "status": "belegt",
+    "anmerkung": "Kappa 0,762; zusammengefasste Frischestufen F1 im Mittel 82 %. Prüfzellen aus denselben Kartiergebieten."
+  },
+  {
+    "id": "sr-kartennachbildung-naehrstoff-ni",
+    "groesse": "Anteil richtig nachgebildeter Nährstoffzahlen (16 Stufen)",
+    "wert": 66.8,
+    "einheit": "%",
+    "bezugsjahr": 2016,
+    "geltung": "Niedersachsen",
+    "quelle": "koehler-2016-wasserhaushaltsstufen-niedersachsen",
+    "fundstelle": "S. 88",
+    "status": "belegt",
+    "anmerkung": "Kappa 0,656."
+  },
+  {
+    "id": "sr-kartennachbildung-wasserhaushalt-by",
+    "groesse": "Höchster Anteil richtig nachgebildeter Wasserhaushaltsstufen aus Klima und Boden",
+    "wert": 60,
+    "einheit": "%",
+    "bezugsjahr": 2016,
+    "geltung": "Bayern, 1.349 Profile",
+    "quelle": "mette-2016-klassifikation-oder-kontinuum",
+    "fundstelle": "S. 65",
+    "status": "belegt",
+    "anmerkung": "Die häufigste Stufe allein träfe 42 %."
+  },
+  {
+    "id": "standortskarte-abdeckung-th",
+    "groesse": "Anteil der Waldfläche mit digitaler Standortskarte",
+    "wert": 85,
+    "einheit": "%",
+    "bezugsjahr": 2016,
+    "geltung": "Sachsen und Thüringen",
+    "quelle": "benning-2016-leitbodenprofile-sachsen-thueringen",
+    "fundstelle": "S. 38",
+    "status": "belegt",
+    "anmerkung": "Rund 85 % in beiden Ländern."
+  }
 ]

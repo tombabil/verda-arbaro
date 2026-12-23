@@ -3389,5 +3389,2401 @@
     "fundstelle": "PDF-S. 38, Abb. 35",
     "status": "belegt",
     "anmerkung": "„über 30 kg“, also Untergrenze; heute selten über 5 kg/(ha·a)"
+  },
+  {
+    "id": "bwi-sterberate-fichte-2012-2022-th",
+    "groesse": "Sterberate Fichte, Anteil an der Grundfläche je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 0.9,
+    "spanne": [
+      0.73,
+      1.09
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "8029 Probebäume ab 7 cm BHD auf 564 Trakten; tot 7.2 % (davon frisch tot 2.2), entnommen 32.2 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-kiefer-2012-2022-th",
+    "groesse": "Sterberate Kiefer, Anteil an der Grundfläche je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 0.59,
+    "spanne": [
+      0.46,
+      0.73
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "2938 Probebäume ab 7 cm BHD auf 332 Trakten; tot 5.3 % (davon frisch tot 0.4), entnommen 12.8 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-buche-2012-2022-th",
+    "groesse": "Sterberate Buche, Anteil an der Grundfläche je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 0.35,
+    "spanne": [
+      0.28,
+      0.43
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "3593 Probebäume ab 7 cm BHD auf 383 Trakten; tot 3.2 % (davon frisch tot 0.3), entnommen 13.1 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-eiche-2012-2022-th",
+    "groesse": "Sterberate Eiche, Anteil an der Grundfläche je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 0.48,
+    "spanne": [
+      0.34,
+      0.65
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "1194 Probebäume ab 7 cm BHD auf 251 Trakten; tot 4.6 % (davon frisch tot 0.8), entnommen 6.9 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-alh-2012-2022-th",
+    "groesse": "Sterberate ALH, Anteil an der Grundfläche je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 0.69,
+    "spanne": [
+      0.47,
+      0.95
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "1245 Probebäume ab 7 cm BHD auf 277 Trakten; tot 6.3 % (davon frisch tot 1.2), entnommen 11.7 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-fichte-2012-2022-th-stammzahl",
+    "groesse": "Sterberate Fichte, Anteil an der Stammzahl je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 1.23,
+    "spanne": [
+      0.97,
+      1.52
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "8029 Probebäume ab 7 cm BHD auf 564 Trakten; tot 10.1 % (davon frisch tot 1.8), entnommen 26.4 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-kiefer-2012-2022-th-stammzahl",
+    "groesse": "Sterberate Kiefer, Anteil an der Stammzahl je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 1.21,
+    "spanne": [
+      0.85,
+      1.62
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "2938 Probebäume ab 7 cm BHD auf 332 Trakten; tot 10.5 % (davon frisch tot 0.3), entnommen 16.0 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-buche-2012-2022-th-stammzahl",
+    "groesse": "Sterberate Buche, Anteil an der Stammzahl je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 0.57,
+    "spanne": [
+      0.37,
+      0.79
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "3593 Probebäume ab 7 cm BHD auf 383 Trakten; tot 5.2 % (davon frisch tot 0.3), entnommen 9.3 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-eiche-2012-2022-th-stammzahl",
+    "groesse": "Sterberate Eiche, Anteil an der Stammzahl je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 0.78,
+    "spanne": [
+      0.5,
+      1.11
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "1194 Probebäume ab 7 cm BHD auf 251 Trakten; tot 7.3 % (davon frisch tot 0.9), entnommen 6.8 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-fichte-2012-2022-6l",
+    "groesse": "Sterberate Fichte, Anteil an der Grundfläche je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 0.82,
+    "spanne": [
+      0.74,
+      0.91
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "55363 Probebäume ab 7 cm BHD auf 4303 Trakten; tot 6.6 % (davon frisch tot 1.1), entnommen 29.6 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-kiefer-2012-2022-6l",
+    "groesse": "Sterberate Kiefer, Anteil an der Grundfläche je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 0.56,
+    "spanne": [
+      0.52,
+      0.6
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "41393 Probebäume ab 7 cm BHD auf 3719 Trakten; tot 5.1 % (davon frisch tot 0.8), entnommen 13.5 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-buche-2012-2022-6l",
+    "groesse": "Sterberate Buche, Anteil an der Grundfläche je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 0.4,
+    "spanne": [
+      0.36,
+      0.44
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "20678 Probebäume ab 7 cm BHD auf 2901 Trakten; tot 3.7 % (davon frisch tot 0.5), entnommen 11.5 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-eiche-2012-2022-6l",
+    "groesse": "Sterberate Eiche, Anteil an der Grundfläche je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 0.51,
+    "spanne": [
+      0.46,
+      0.56
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "13727 Probebäume ab 7 cm BHD auf 3017 Trakten; tot 4.8 % (davon frisch tot 0.7), entnommen 6.6 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-alh-2012-2022-6l",
+    "groesse": "Sterberate ALH, Anteil an der Grundfläche je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 0.86,
+    "spanne": [
+      0.77,
+      0.95
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "9228 Probebäume ab 7 cm BHD auf 2194 Trakten; tot 7.8 % (davon frisch tot 0.8), entnommen 8.8 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-fichte-2012-2022-6l-stammzahl",
+    "groesse": "Sterberate Fichte, Anteil an der Stammzahl je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 1.25,
+    "spanne": [
+      1.15,
+      1.37
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "55363 Probebäume ab 7 cm BHD auf 4303 Trakten; tot 10.2 % (davon frisch tot 1.3), entnommen 24.8 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-kiefer-2012-2022-6l-stammzahl",
+    "groesse": "Sterberate Kiefer, Anteil an der Stammzahl je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 1.21,
+    "spanne": [
+      1.11,
+      1.32
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "41393 Probebäume ab 7 cm BHD auf 3719 Trakten; tot 10.6 % (davon frisch tot 0.9), entnommen 14.8 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-buche-2012-2022-6l-stammzahl",
+    "groesse": "Sterberate Buche, Anteil an der Stammzahl je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 0.71,
+    "spanne": [
+      0.61,
+      0.81
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "20678 Probebäume ab 7 cm BHD auf 2901 Trakten; tot 6.5 % (davon frisch tot 0.6), entnommen 8.9 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-eiche-2012-2022-6l-stammzahl",
+    "groesse": "Sterberate Eiche, Anteil an der Stammzahl je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 0.97,
+    "spanne": [
+      0.83,
+      1.11
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "13727 Probebäume ab 7 cm BHD auf 3017 Trakten; tot 8.8 % (davon frisch tot 1.1), entnommen 8.6 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-fichte-2012-2022-sn",
+    "groesse": "Sterberate Fichte, Anteil an der Grundfläche je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 0.65,
+    "spanne": [
+      0.47,
+      0.85
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Sachsen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "6702 Probebäume ab 7 cm BHD auf 459 Trakten; tot 5.7 % (davon frisch tot 0.8), entnommen 24.9 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-buche-2012-2022-sn",
+    "groesse": "Sterberate Buche, Anteil an der Grundfläche je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 0.23,
+    "spanne": [
+      0.12,
+      0.36
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Sachsen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "744 Probebäume ab 7 cm BHD auf 177 Trakten; tot 2.3 % (davon frisch tot 0.8), entnommen 6.3 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-fichte-2012-2022-st",
+    "groesse": "Sterberate Fichte, Anteil an der Grundfläche je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 4.51,
+    "spanne": [
+      3.37,
+      5.93
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Sachsen-Anhalt",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "3981 Probebäume ab 7 cm BHD auf 304 Trakten; tot 21.9 % (davon frisch tot 2.0), entnommen 58.1 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-buche-2012-2022-st",
+    "groesse": "Sterberate Buche, Anteil an der Grundfläche je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 0.68,
+    "spanne": [
+      0.52,
+      0.86
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Sachsen-Anhalt",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "2108 Probebäume ab 7 cm BHD auf 306 Trakten; tot 6.2 % (davon frisch tot 0.4), entnommen 6.4 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-fichte-2012-2022-ni",
+    "groesse": "Sterberate Fichte, Anteil an der Grundfläche je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 1.48,
+    "spanne": [
+      1.05,
+      1.96
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Niedersachsen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "4402 Probebäume ab 7 cm BHD auf 546 Trakten; tot 10.8 % (davon frisch tot 4.1), entnommen 37.6 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-buche-2012-2022-ni",
+    "groesse": "Sterberate Buche, Anteil an der Grundfläche je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 0.37,
+    "spanne": [
+      0.26,
+      0.49
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Niedersachsen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "2887 Probebäume ab 7 cm BHD auf 367 Trakten; tot 3.3 % (davon frisch tot 0.6), entnommen 14.8 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-fichte-2012-2022-he",
+    "groesse": "Sterberate Fichte, Anteil an der Grundfläche je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 2.11,
+    "spanne": [
+      1.65,
+      2.65
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Hessen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "3312 Probebäume ab 7 cm BHD auf 373 Trakten; tot 14.4 % (davon frisch tot 2.0), entnommen 42.2 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-buche-2012-2022-he",
+    "groesse": "Sterberate Buche, Anteil an der Grundfläche je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 0.5,
+    "spanne": [
+      0.41,
+      0.61
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Hessen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "4265 Probebäume ab 7 cm BHD auf 515 Trakten; tot 4.5 % (davon frisch tot 1.1), entnommen 12.8 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-fichte-2012-2022-by",
+    "groesse": "Sterberate Fichte, Anteil an der Grundfläche je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 0.35,
+    "spanne": [
+      0.31,
+      0.4
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Bayern",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "28937 Probebäume ab 7 cm BHD auf 2062 Trakten; tot 3.0 % (davon frisch tot 0.2), entnommen 23.5 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "bwi-sterberate-buche-2012-2022-by",
+    "groesse": "Sterberate Buche, Anteil an der Grundfläche je Jahr, stehend oder liegend verbliebene Tote, neben der Entnahme",
+    "wert": 0.32,
+    "spanne": [
+      0.27,
+      0.38
+    ],
+    "einheit": "%/a",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Bayern",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "eigene Auswertung, Tabellen plot und tree (werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py)",
+    "status": "schaetzung",
+    "anmerkung": "7081 Probebäume ab 7 cm BHD auf 1154 Trakten; tot 2.9 % (davon frisch tot 0.2), entnommen 10.7 %. Vor der Räumung abgestorbene, entnommene Bäume zählen als entnommen: Untergrenze des Sterbens, vor allem bei Fichte"
+  },
+  {
+    "id": "wze-absterberate-alle-reihe-he",
+    "groesse": "Jährliche Absterberate aller Baumarten (stehend abgestorben), Mittel 2018–2022 und Jahresreihe 2017–2025",
+    "wert": 1.41,
+    "einheit": "% der Bäume je Jahr",
+    "bezugsjahr": "2018-2022",
+    "geltung": "Hessen, Waldzustandserhebung, alle Alter",
+    "quelle": "nwfva-2025-waldzustandsbericht-he",
+    "fundstelle": "Grafik Absterberate, PDF-S. 11",
+    "status": "schaetzung",
+    "anmerkung": "Jahreswerte eigene Ablesung aus der Balkengrafik (etwa ±0,1; Fichte gröber); das Mittel ist eigene Rechnung. Windwurf und Entnahme zählen zur Ausfallrate.",
+    "reihe": [
+      [
+        2017,
+        0.19
+      ],
+      [
+        2018,
+        0.25
+      ],
+      [
+        2019,
+        2.29
+      ],
+      [
+        2020,
+        2.89
+      ],
+      [
+        2021,
+        0.72
+      ],
+      [
+        2022,
+        0.91
+      ],
+      [
+        2023,
+        1.4
+      ],
+      [
+        2024,
+        0.99
+      ],
+      [
+        2025,
+        0.26
+      ]
+    ]
+  },
+  {
+    "id": "wze-absterberate-fichte-reihe-he",
+    "groesse": "Jährliche Absterberate Fichte (stehend abgestorben), Mittel 2018–2022 und Jahresreihe 2017–2025",
+    "wert": 6.08,
+    "einheit": "% der Bäume je Jahr",
+    "bezugsjahr": "2018-2022",
+    "geltung": "Hessen, Waldzustandserhebung, alle Alter",
+    "quelle": "nwfva-2025-waldzustandsbericht-he",
+    "fundstelle": "Grafik Absterberate, PDF-S. 16",
+    "status": "schaetzung",
+    "anmerkung": "Jahreswerte eigene Ablesung aus der Balkengrafik (etwa ±0,1; Fichte gröber); das Mittel ist eigene Rechnung. Windwurf und Entnahme zählen zur Ausfallrate. Stichprobe der Fichte nicht gesichert.",
+    "reihe": [
+      [
+        2017,
+        0
+      ],
+      [
+        2018,
+        0.2
+      ],
+      [
+        2019,
+        7
+      ],
+      [
+        2020,
+        18
+      ],
+      [
+        2021,
+        1.7
+      ],
+      [
+        2022,
+        3.5
+      ],
+      [
+        2023,
+        2.8
+      ],
+      [
+        2024,
+        2.5
+      ],
+      [
+        2025,
+        0.4
+      ]
+    ]
+  },
+  {
+    "id": "wze-absterberate-kiefer-reihe-he",
+    "groesse": "Jährliche Absterberate Kiefer (stehend abgestorben), Mittel 2018–2022 und Jahresreihe 2017–2025",
+    "wert": 1.67,
+    "einheit": "% der Bäume je Jahr",
+    "bezugsjahr": "2018-2022",
+    "geltung": "Hessen, Waldzustandserhebung, alle Alter",
+    "quelle": "nwfva-2025-waldzustandsbericht-he",
+    "fundstelle": "Grafik Absterberate, PDF-S. 17",
+    "status": "schaetzung",
+    "anmerkung": "Jahreswerte eigene Ablesung aus der Balkengrafik (etwa ±0,1; Fichte gröber); das Mittel ist eigene Rechnung. Windwurf und Entnahme zählen zur Ausfallrate.",
+    "reihe": [
+      [
+        2017,
+        0.39
+      ],
+      [
+        2018,
+        0.77
+      ],
+      [
+        2019,
+        3.31
+      ],
+      [
+        2020,
+        0.77
+      ],
+      [
+        2021,
+        1.79
+      ],
+      [
+        2022,
+        1.72
+      ],
+      [
+        2023,
+        2.61
+      ],
+      [
+        2024,
+        1.02
+      ],
+      [
+        2025,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "wze-absterberate-buche-reihe-he",
+    "groesse": "Jährliche Absterberate Buche (stehend abgestorben), Mittel 2018–2022 und Jahresreihe 2017–2025",
+    "wert": 0.26,
+    "einheit": "% der Bäume je Jahr",
+    "bezugsjahr": "2018-2022",
+    "geltung": "Hessen, Waldzustandserhebung, alle Alter",
+    "quelle": "nwfva-2025-waldzustandsbericht-he",
+    "fundstelle": "Grafik Absterberate, PDF-S. 13",
+    "status": "schaetzung",
+    "anmerkung": "Jahreswerte eigene Ablesung aus der Balkengrafik (etwa ±0,1; Fichte gröber); das Mittel ist eigene Rechnung. Windwurf und Entnahme zählen zur Ausfallrate.",
+    "reihe": [
+      [
+        2017,
+        0
+      ],
+      [
+        2018,
+        0.12
+      ],
+      [
+        2019,
+        0.27
+      ],
+      [
+        2020,
+        0.27
+      ],
+      [
+        2021,
+        0.29
+      ],
+      [
+        2022,
+        0.34
+      ],
+      [
+        2023,
+        0.79
+      ],
+      [
+        2024,
+        0.56
+      ],
+      [
+        2025,
+        0.08
+      ]
+    ]
+  },
+  {
+    "id": "wze-absterberate-eiche-reihe-he",
+    "groesse": "Jährliche Absterberate Eiche (stehend abgestorben), Mittel 2018–2022 und Jahresreihe 2017–2025",
+    "wert": 0.52,
+    "einheit": "% der Bäume je Jahr",
+    "bezugsjahr": "2018-2022",
+    "geltung": "Hessen, Waldzustandserhebung, alle Alter",
+    "quelle": "nwfva-2025-waldzustandsbericht-he",
+    "fundstelle": "Grafik Absterberate, PDF-S. 15",
+    "status": "schaetzung",
+    "anmerkung": "Jahreswerte eigene Ablesung aus der Balkengrafik (etwa ±0,1; Fichte gröber); das Mittel ist eigene Rechnung. Windwurf und Entnahme zählen zur Ausfallrate.",
+    "reihe": [
+      [
+        2017,
+        0
+      ],
+      [
+        2018,
+        0.35
+      ],
+      [
+        2019,
+        0.91
+      ],
+      [
+        2020,
+        0.63
+      ],
+      [
+        2021,
+        0.42
+      ],
+      [
+        2022,
+        0.28
+      ],
+      [
+        2023,
+        0.28
+      ],
+      [
+        2024,
+        0.28
+      ],
+      [
+        2025,
+        0.27
+      ]
+    ]
+  },
+  {
+    "id": "wze-absterberate-alle-reihe-st",
+    "groesse": "Jährliche Absterberate aller Baumarten (stehend abgestorben), Mittel 2018–2022 und Jahresreihe 2017–2025",
+    "wert": 2.36,
+    "einheit": "% der Bäume je Jahr",
+    "bezugsjahr": "2018-2022",
+    "geltung": "Sachsen-Anhalt, Waldzustandserhebung, alle Alter",
+    "quelle": "nwfva-2025-waldzustandsbericht-st",
+    "fundstelle": "Grafik Absterberate, PDF-S. 9",
+    "status": "schaetzung",
+    "anmerkung": "Jahreswerte eigene Ablesung aus der Balkengrafik (etwa ±0,1; Fichte gröber); das Mittel ist eigene Rechnung. Windwurf und Entnahme zählen zur Ausfallrate.",
+    "reihe": [
+      [
+        2017,
+        0.58
+      ],
+      [
+        2018,
+        1.29
+      ],
+      [
+        2019,
+        4.31
+      ],
+      [
+        2020,
+        1.89
+      ],
+      [
+        2021,
+        1.71
+      ],
+      [
+        2022,
+        2.61
+      ],
+      [
+        2023,
+        1.41
+      ],
+      [
+        2024,
+        1.2
+      ],
+      [
+        2025,
+        0.42
+      ]
+    ]
+  },
+  {
+    "id": "wze-absterberate-fichte-reihe-st",
+    "groesse": "Jährliche Absterberate Fichte (stehend abgestorben), Mittel 2018–2022 und Jahresreihe 2017–2025",
+    "wert": 14.68,
+    "einheit": "% der Bäume je Jahr",
+    "bezugsjahr": "2018-2022",
+    "geltung": "Sachsen-Anhalt, Waldzustandserhebung, alle Alter",
+    "quelle": "nwfva-2025-waldzustandsbericht-st",
+    "fundstelle": "Grafik Absterberate, PDF-S. 17",
+    "status": "schaetzung",
+    "anmerkung": "Jahreswerte eigene Ablesung aus der Balkengrafik (etwa ±0,1; Fichte gröber); das Mittel ist eigene Rechnung. Windwurf und Entnahme zählen zur Ausfallrate. Stichprobe der Fichte nicht gesichert.",
+    "reihe": [
+      [
+        2017,
+        0.29
+      ],
+      [
+        2018,
+        3.5
+      ],
+      [
+        2019,
+        17
+      ],
+      [
+        2020,
+        14
+      ],
+      [
+        2021,
+        6.9
+      ],
+      [
+        2022,
+        32
+      ],
+      [
+        2023,
+        36
+      ],
+      [
+        2024,
+        4.8
+      ],
+      [
+        2025,
+        1.7
+      ]
+    ]
+  },
+  {
+    "id": "wze-absterberate-kiefer-reihe-st",
+    "groesse": "Jährliche Absterberate Kiefer (stehend abgestorben), Mittel 2018–2022 und Jahresreihe 2017–2025",
+    "wert": 0.96,
+    "einheit": "% der Bäume je Jahr",
+    "bezugsjahr": "2018-2022",
+    "geltung": "Sachsen-Anhalt, Waldzustandserhebung, alle Alter",
+    "quelle": "nwfva-2025-waldzustandsbericht-st",
+    "fundstelle": "Grafik Absterberate, PDF-S. 11",
+    "status": "schaetzung",
+    "anmerkung": "Jahreswerte eigene Ablesung aus der Balkengrafik (etwa ±0,1; Fichte gröber); das Mittel ist eigene Rechnung. Windwurf und Entnahme zählen zur Ausfallrate.",
+    "reihe": [
+      [
+        2017,
+        0.1
+      ],
+      [
+        2018,
+        0.24
+      ],
+      [
+        2019,
+        0.71
+      ],
+      [
+        2020,
+        1.51
+      ],
+      [
+        2021,
+        1.7
+      ],
+      [
+        2022,
+        0.64
+      ],
+      [
+        2023,
+        1.3
+      ],
+      [
+        2024,
+        1.11
+      ],
+      [
+        2025,
+        0.27
+      ]
+    ]
+  },
+  {
+    "id": "wze-absterberate-buche-reihe-st",
+    "groesse": "Jährliche Absterberate Buche (stehend abgestorben), Mittel 2018–2022 und Jahresreihe 2017–2025",
+    "wert": 0.82,
+    "einheit": "% der Bäume je Jahr",
+    "bezugsjahr": "2018-2022",
+    "geltung": "Sachsen-Anhalt, Waldzustandserhebung, alle Alter",
+    "quelle": "nwfva-2025-waldzustandsbericht-st",
+    "fundstelle": "Grafik Absterberate, PDF-S. 15",
+    "status": "schaetzung",
+    "anmerkung": "Jahreswerte eigene Ablesung aus der Balkengrafik (etwa ±0,1; Fichte gröber); das Mittel ist eigene Rechnung. Windwurf und Entnahme zählen zur Ausfallrate.",
+    "reihe": [
+      [
+        2017,
+        0
+      ],
+      [
+        2018,
+        0.25
+      ],
+      [
+        2019,
+        0
+      ],
+      [
+        2020,
+        2.0
+      ],
+      [
+        2021,
+        1.24
+      ],
+      [
+        2022,
+        0.62
+      ],
+      [
+        2023,
+        0.31
+      ],
+      [
+        2024,
+        0.37
+      ],
+      [
+        2025,
+        0.19
+      ]
+    ]
+  },
+  {
+    "id": "wze-absterberate-eiche-reihe-st",
+    "groesse": "Jährliche Absterberate Eiche (stehend abgestorben), Mittel 2018–2022 und Jahresreihe 2017–2025",
+    "wert": 1.45,
+    "einheit": "% der Bäume je Jahr",
+    "bezugsjahr": "2018-2022",
+    "geltung": "Sachsen-Anhalt, Waldzustandserhebung, alle Alter",
+    "quelle": "nwfva-2025-waldzustandsbericht-st",
+    "fundstelle": "Grafik Absterberate, PDF-S. 13",
+    "status": "schaetzung",
+    "anmerkung": "Jahreswerte eigene Ablesung aus der Balkengrafik (etwa ±0,1; Fichte gröber); das Mittel ist eigene Rechnung. Windwurf und Entnahme zählen zur Ausfallrate.",
+    "reihe": [
+      [
+        2017,
+        0.42
+      ],
+      [
+        2018,
+        0.29
+      ],
+      [
+        2019,
+        0.88
+      ],
+      [
+        2020,
+        2.2
+      ],
+      [
+        2021,
+        2.6
+      ],
+      [
+        2022,
+        1.28
+      ],
+      [
+        2023,
+        1.08
+      ],
+      [
+        2024,
+        0.82
+      ],
+      [
+        2025,
+        0.54
+      ]
+    ]
+  },
+  {
+    "id": "wze-verlichtung-mittel-alle-reihe-th",
+    "groesse": "Mittlere Kronenverlichtung aller Baumarten, alle Alter, 2025 und Jahresreihe 1991–2025",
+    "wert": 26.9,
+    "einheit": "%",
+    "bezugsjahr": "1991-2025",
+    "geltung": "Thüringen, WZE-Stichprobe",
+    "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+    "fundstelle": "Abb. 1, PDF-S. 8",
+    "status": "belegt",
+    "anmerkung": "Jahreswerte in der Abbildung gedruckt; hier aus den Vektordaten derselben Abbildung (±0,1). Über 60 Jahre 2017–2025: 26,5 / 28,3 / 33,2 / 36,5 / 32,3 / 33,9 / 35,7 / 34,7 / 32,0 %.",
+    "reihe": [
+      [
+        1991,
+        27.4
+      ],
+      [
+        1992,
+        29.1
+      ],
+      [
+        1993,
+        27.5
+      ],
+      [
+        1994,
+        25.5
+      ],
+      [
+        1995,
+        24.1
+      ],
+      [
+        1996,
+        23.3
+      ],
+      [
+        1997,
+        23.7
+      ],
+      [
+        1998,
+        21.4
+      ],
+      [
+        1999,
+        20.8
+      ],
+      [
+        2000,
+        20.2
+      ],
+      [
+        2001,
+        20.7
+      ],
+      [
+        2002,
+        19.9
+      ],
+      [
+        2003,
+        20.9
+      ],
+      [
+        2004,
+        22.8
+      ],
+      [
+        2005,
+        23.0
+      ],
+      [
+        2006,
+        23.0
+      ],
+      [
+        2007,
+        23.0
+      ],
+      [
+        2008,
+        22.9
+      ],
+      [
+        2009,
+        23.1
+      ],
+      [
+        2010,
+        21.7
+      ],
+      [
+        2011,
+        23.3
+      ],
+      [
+        2012,
+        22.4
+      ],
+      [
+        2013,
+        21.4
+      ],
+      [
+        2014,
+        22.2
+      ],
+      [
+        2015,
+        22.4
+      ],
+      [
+        2016,
+        23.9
+      ],
+      [
+        2017,
+        23.5
+      ],
+      [
+        2018,
+        25.4
+      ],
+      [
+        2019,
+        30.1
+      ],
+      [
+        2020,
+        32.6
+      ],
+      [
+        2021,
+        28.9
+      ],
+      [
+        2022,
+        30.4
+      ],
+      [
+        2023,
+        32.7
+      ],
+      [
+        2024,
+        30.3
+      ],
+      [
+        2025,
+        26.9
+      ]
+    ]
+  },
+  {
+    "id": "wze-verlichtung-mittel-fichte-reihe-th",
+    "groesse": "Mittlere Kronenverlichtung Fichte, alle Alter, 2025 und Jahresreihe 1991–2025",
+    "wert": 22.4,
+    "einheit": "%",
+    "bezugsjahr": "1991-2025",
+    "geltung": "Thüringen, WZE-Stichprobe",
+    "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+    "fundstelle": "Abb. 3, PDF-S. 10",
+    "status": "belegt",
+    "anmerkung": "Jahreswerte in der Abbildung gedruckt; hier aus den Vektordaten derselben Abbildung (±0,1). Über 60 Jahre 2017–2025: 24,1 / 25,7 / 30,6 / 34,3 / 30,9 / 31,1 / 36,1 / 35,7 / 31,0 %.",
+    "reihe": [
+      [
+        1991,
+        25.6
+      ],
+      [
+        1992,
+        27.0
+      ],
+      [
+        1993,
+        25.1
+      ],
+      [
+        1994,
+        24.1
+      ],
+      [
+        1995,
+        22.0
+      ],
+      [
+        1996,
+        17.2
+      ],
+      [
+        1997,
+        21.3
+      ],
+      [
+        1998,
+        19.5
+      ],
+      [
+        1999,
+        18.1
+      ],
+      [
+        2000,
+        17.5
+      ],
+      [
+        2001,
+        17.9
+      ],
+      [
+        2002,
+        17.0
+      ],
+      [
+        2003,
+        18.0
+      ],
+      [
+        2004,
+        19.1
+      ],
+      [
+        2005,
+        19.1
+      ],
+      [
+        2006,
+        19.4
+      ],
+      [
+        2007,
+        20.8
+      ],
+      [
+        2008,
+        20.3
+      ],
+      [
+        2009,
+        19.6
+      ],
+      [
+        2010,
+        17.6
+      ],
+      [
+        2011,
+        18.7
+      ],
+      [
+        2012,
+        18.6
+      ],
+      [
+        2013,
+        18.1
+      ],
+      [
+        2014,
+        18.8
+      ],
+      [
+        2015,
+        20.1
+      ],
+      [
+        2016,
+        21.0
+      ],
+      [
+        2017,
+        19.9
+      ],
+      [
+        2018,
+        21.8
+      ],
+      [
+        2019,
+        26.1
+      ],
+      [
+        2020,
+        28.6
+      ],
+      [
+        2021,
+        25.4
+      ],
+      [
+        2022,
+        25.6
+      ],
+      [
+        2023,
+        31.9
+      ],
+      [
+        2024,
+        28.8
+      ],
+      [
+        2025,
+        22.4
+      ]
+    ]
+  },
+  {
+    "id": "wze-verlichtung-mittel-buche-reihe-th",
+    "groesse": "Mittlere Kronenverlichtung Buche, alle Alter, 2025 und Jahresreihe 1991–2025",
+    "wert": 29.3,
+    "einheit": "%",
+    "bezugsjahr": "1991-2025",
+    "geltung": "Thüringen, WZE-Stichprobe",
+    "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+    "fundstelle": "Abb. 6, PDF-S. 13",
+    "status": "belegt",
+    "anmerkung": "Jahreswerte in der Abbildung gedruckt; hier aus den Vektordaten derselben Abbildung (±0,1). Über 60 Jahre 2017–2025: 25,8 / 28,1 / 36,7 / 39,6 / 34,4 / 36,2 / 37,6 / 36,6 / 32,5 %.",
+    "reihe": [
+      [
+        1991,
+        27.5
+      ],
+      [
+        1992,
+        31.8
+      ],
+      [
+        1993,
+        31.1
+      ],
+      [
+        1994,
+        26.3
+      ],
+      [
+        1995,
+        27.6
+      ],
+      [
+        1996,
+        25.4
+      ],
+      [
+        1997,
+        24.7
+      ],
+      [
+        1998,
+        23.0
+      ],
+      [
+        1999,
+        23.1
+      ],
+      [
+        2000,
+        23.7
+      ],
+      [
+        2001,
+        24.1
+      ],
+      [
+        2002,
+        22.1
+      ],
+      [
+        2003,
+        21.6
+      ],
+      [
+        2004,
+        27.3
+      ],
+      [
+        2005,
+        26.7
+      ],
+      [
+        2006,
+        26.8
+      ],
+      [
+        2007,
+        25.0
+      ],
+      [
+        2008,
+        22.6
+      ],
+      [
+        2009,
+        25.6
+      ],
+      [
+        2010,
+        24.2
+      ],
+      [
+        2011,
+        28.6
+      ],
+      [
+        2012,
+        25.9
+      ],
+      [
+        2013,
+        22.7
+      ],
+      [
+        2014,
+        27.1
+      ],
+      [
+        2015,
+        22.7
+      ],
+      [
+        2016,
+        26.3
+      ],
+      [
+        2017,
+        23.9
+      ],
+      [
+        2018,
+        25.6
+      ],
+      [
+        2019,
+        35.0
+      ],
+      [
+        2020,
+        36.8
+      ],
+      [
+        2021,
+        32.1
+      ],
+      [
+        2022,
+        33.6
+      ],
+      [
+        2023,
+        34.9
+      ],
+      [
+        2024,
+        33.2
+      ],
+      [
+        2025,
+        29.3
+      ]
+    ]
+  },
+  {
+    "id": "wze-verlichtung-mittel-kiefer-reihe-th",
+    "groesse": "Mittlere Kronenverlichtung Kiefer, alle Alter, 2025 und Jahresreihe 1991–2025",
+    "wert": 28.0,
+    "einheit": "%",
+    "bezugsjahr": "1991-2025",
+    "geltung": "Thüringen, WZE-Stichprobe",
+    "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+    "fundstelle": "Abb. 8, PDF-S. 15",
+    "status": "belegt",
+    "anmerkung": "Jahreswerte in der Abbildung gedruckt; hier aus den Vektordaten derselben Abbildung (±0,1). Über 60 Jahre 2017–2025: 28,0 / 27,8 / 30,9 / 33,3 / 28,4 / 32,5 / 31,3 / 28,8 / 28,8 %.",
+    "reihe": [
+      [
+        1991,
+        33.3
+      ],
+      [
+        1992,
+        31.3
+      ],
+      [
+        1993,
+        26.7
+      ],
+      [
+        1994,
+        25.8
+      ],
+      [
+        1995,
+        23.8
+      ],
+      [
+        1996,
+        26.4
+      ],
+      [
+        1997,
+        25.0
+      ],
+      [
+        1998,
+        23.0
+      ],
+      [
+        1999,
+        22.3
+      ],
+      [
+        2000,
+        21.7
+      ],
+      [
+        2001,
+        22.1
+      ],
+      [
+        2002,
+        22.8
+      ],
+      [
+        2003,
+        24.5
+      ],
+      [
+        2004,
+        26.1
+      ],
+      [
+        2005,
+        26.9
+      ],
+      [
+        2006,
+        26.5
+      ],
+      [
+        2007,
+        25.9
+      ],
+      [
+        2008,
+        29.2
+      ],
+      [
+        2009,
+        27.7
+      ],
+      [
+        2010,
+        26.6
+      ],
+      [
+        2011,
+        27.3
+      ],
+      [
+        2012,
+        25.8
+      ],
+      [
+        2013,
+        26.2
+      ],
+      [
+        2014,
+        25.4
+      ],
+      [
+        2015,
+        26.0
+      ],
+      [
+        2016,
+        27.1
+      ],
+      [
+        2017,
+        27.6
+      ],
+      [
+        2018,
+        27.6
+      ],
+      [
+        2019,
+        30.4
+      ],
+      [
+        2020,
+        34.0
+      ],
+      [
+        2021,
+        29.1
+      ],
+      [
+        2022,
+        32.8
+      ],
+      [
+        2023,
+        31.1
+      ],
+      [
+        2024,
+        28.0
+      ],
+      [
+        2025,
+        28.0
+      ]
+    ]
+  },
+  {
+    "id": "wze-verlichtung-mittel-eiche-reihe-th",
+    "groesse": "Mittlere Kronenverlichtung Eiche, alle Alter, 2025 und Jahresreihe 1991–2025",
+    "wert": 38.5,
+    "einheit": "%",
+    "bezugsjahr": "1991-2025",
+    "geltung": "Thüringen, WZE-Stichprobe",
+    "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+    "fundstelle": "Abb. 10, PDF-S. 17",
+    "status": "belegt",
+    "anmerkung": "Jahreswerte in der Abbildung gedruckt; hier aus den Vektordaten derselben Abbildung (±0,1). Über 60 Jahre 2017–2025: 36,1 / 37,9 / 42,3 / 47,0 / 46,6 / 42,7 / 43,0 / 48,3 / 42,8 %.",
+    "reihe": [
+      [
+        1991,
+        28.8
+      ],
+      [
+        1992,
+        29.4
+      ],
+      [
+        1993,
+        36.7
+      ],
+      [
+        1994,
+        36.3
+      ],
+      [
+        1995,
+        31.8
+      ],
+      [
+        1996,
+        41.9
+      ],
+      [
+        1997,
+        32.5
+      ],
+      [
+        1998,
+        26.3
+      ],
+      [
+        1999,
+        27.8
+      ],
+      [
+        2000,
+        25.4
+      ],
+      [
+        2001,
+        26.6
+      ],
+      [
+        2002,
+        24.2
+      ],
+      [
+        2003,
+        26.6
+      ],
+      [
+        2004,
+        28.4
+      ],
+      [
+        2005,
+        31.6
+      ],
+      [
+        2006,
+        30.1
+      ],
+      [
+        2007,
+        28.8
+      ],
+      [
+        2008,
+        26.6
+      ],
+      [
+        2009,
+        29.6
+      ],
+      [
+        2010,
+        29.5
+      ],
+      [
+        2011,
+        29.3
+      ],
+      [
+        2012,
+        31.2
+      ],
+      [
+        2013,
+        27.6
+      ],
+      [
+        2014,
+        25.8
+      ],
+      [
+        2015,
+        28.7
+      ],
+      [
+        2016,
+        28.4
+      ],
+      [
+        2017,
+        33.0
+      ],
+      [
+        2018,
+        34.9
+      ],
+      [
+        2019,
+        39.2
+      ],
+      [
+        2020,
+        42.9
+      ],
+      [
+        2021,
+        42.2
+      ],
+      [
+        2022,
+        39.1
+      ],
+      [
+        2023,
+        39.4
+      ],
+      [
+        2024,
+        43.4
+      ],
+      [
+        2025,
+        38.5
+      ]
+    ]
+  },
+  {
+    "id": "wze-ausfallrate-buche-max-th",
+    "groesse": "Ausfallrate der Buche durch abiotische und biotische Schäden, Höchstwert seit 1991",
+    "wert": 4,
+    "einheit": "% je Jahr",
+    "bezugsjahr": 2020,
+    "geltung": "Thüringen, WZE-Stichprobe",
+    "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+    "fundstelle": "Text PDF-S. 13",
+    "status": "belegt",
+    "anmerkung": "„Knapp unter 4 %“; 1991–2018 nur sehr selten über 1 %, 2025 knapp über 1 %. Ausfallrate = abgestorben und entnommen."
+  },
+  {
+    "id": "wze-ausfallrate-kiefer-max-th",
+    "groesse": "Ausfallrate der Kiefer, Obergrenze der letzten sechs Jahre",
+    "wert": 2,
+    "einheit": "% je Jahr",
+    "bezugsjahr": "2020-2025",
+    "geltung": "Thüringen, WZE-Stichprobe",
+    "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+    "fundstelle": "Text PDF-S. 15",
+    "status": "belegt",
+    "anmerkung": "Stets darunter."
+  },
+  {
+    "id": "wze-ausfallrate-eiche-max-th",
+    "groesse": "Ausfallrate der Eiche, Obergrenze",
+    "wert": 2,
+    "einheit": "% je Jahr",
+    "bezugsjahr": "bis 2025",
+    "geltung": "Thüringen, WZE-Stichprobe",
+    "quelle": "tmuenf-2025-waldzustandsbericht-thueringen",
+    "fundstelle": "Text PDF-S. 17",
+    "status": "belegt",
+    "anmerkung": "2025 unter 1 %, Vorjahre nicht über 2 %."
+  },
+  {
+    "id": "wze-mortalitaet-ue60-sn",
+    "groesse": "Natürliche Mortalität aller Baumarten über 60 Jahre",
+    "wert": 2.5,
+    "spanne": [
+      2.5,
+      5.0
+    ],
+    "einheit": "% je Jahr",
+    "bezugsjahr": 2024,
+    "geltung": "Sachsen, Waldzustandserhebung",
+    "quelle": "sachsenforst-2024-waldzustandsbericht",
+    "fundstelle": "S. 24, Abb. 15",
+    "status": "belegt",
+    "anmerkung": "2018 5,0; 2019–2022 zwischen 3,2 und 4,7; 2023 2,5. Einschließlich Sturm, Bruch, Insekten."
+  },
+  {
+    "id": "wze-mortalitaet-fichte-2024-sn",
+    "groesse": "Natürliche Mortalität der Fichte über 60 Jahre",
+    "wert": 2.9,
+    "einheit": "% je Jahr",
+    "bezugsjahr": 2024,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2024-waldzustandsbericht",
+    "fundstelle": "S. 46",
+    "status": "belegt",
+    "anmerkung": "Einschließlich Sturm und Insekten."
+  },
+  {
+    "id": "wze-absterberate-fichte-max-by",
+    "groesse": "Absterberate der Fichte in den am stärksten betroffenen Wuchsgebieten",
+    "wert": 9,
+    "einheit": "% je Jahr",
+    "bezugsjahr": 2019,
+    "geltung": "Bayern, Wuchsgebiete 5 und 8",
+    "quelle": "kuehnbach-2022-baumsterben-bayern",
+    "fundstelle": "S. 21–23",
+    "status": "belegt",
+    "anmerkung": "Rund 9 %; Kiefer 1–2 % je Jahr in den Wuchsgebieten 5 und 6."
+  },
+  {
+    "id": "buchdrucker-dritte-generation-hoehengrenze-2022-by",
+    "groesse": "Höhe, bis zu der 2022 eine dritte Generation angelegt wurde",
+    "wert": 800,
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2022,
+    "geltung": "Bayern",
+    "quelle": "lwf-2023-aktuell-138-borkenkaeferjahr-2022",
+    "fundstelle": "PDF-S. 2–3",
+    "status": "belegt",
+    "anmerkung": "Darüber nur zweite Generation mit zweiter Geschwisterbrut. 2018 und 2023 wurde auch oberhalb eine Anlage beobachtet, 2021 nirgends."
+  },
+  {
+    "id": "buchdrucker-dritte-generation-hoehengrenze-2022-sn",
+    "groesse": "Höhe, bis zu der im August 2022 eine dritte Generation angelegt wurde",
+    "wert": 600,
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2022,
+    "geltung": "Sachsen",
+    "quelle": "sachsenforst-2022-waldschutzsituation",
+    "fundstelle": "S. 3",
+    "status": "belegt",
+    "anmerkung": "runde Angabe der Quelle; Anlage, nicht fertige Generation"
+  },
+  {
+    "id": "buchdrucker-toechter-je-mutter-stehend-ausbruch",
+    "groesse": "Töchter je Mutterkäfer in stehenden Fichten, Freiland",
+    "spanne": [
+      0.4,
+      5.7
+    ],
+    "einheit": "Töchter je Mutter",
+    "bezugsjahr": null,
+    "geltung": "Schweden, neun Sturmflächen ohne Bekämpfung, sieben Jahre",
+    "quelle": "schroeder-2025-ausbruch-reproduktion",
+    "fundstelle": "Kurzfassung",
+    "status": "belegt",
+    "anmerkung": "Nur Kurzfassung gelesen. Töchter je Mutterkäfer, nicht befallene Bäume je Baum. Höchste Werte in den ersten beiden Ausbruchsjahren."
+  },
+  {
+    "id": "buchdrucker-toechter-je-mutter-liegend-sturm",
+    "groesse": "Töchter je Mutterkäfer in vom Sturm geworfenen Fichten, Freiland",
+    "spanne": [
+      9.4,
+      9.6
+    ],
+    "einheit": "Töchter je Mutter",
+    "bezugsjahr": null,
+    "geltung": "Schweden, neun Sturmflächen ohne Bekämpfung",
+    "quelle": "schroeder-2025-ausbruch-reproduktion",
+    "fundstelle": "Kurzfassung",
+    "status": "belegt",
+    "anmerkung": "Nur Kurzfassung gelesen. Töchter je Mutterkäfer, nicht befallene Bäume je Baum."
+  },
+  {
+    "id": "buchdrucker-gangdichte-stehend-ausbruch",
+    "groesse": "Muttergänge je m² Rinde in stehenden Fichten",
+    "spanne": [
+      218,
+      717
+    ],
+    "einheit": "Gänge/m²",
+    "bezugsjahr": null,
+    "geltung": "Schweden",
+    "quelle": "schroeder-2025-ausbruch-reproduktion",
+    "fundstelle": "Kurzfassung",
+    "status": "belegt",
+    "anmerkung": "Nur Kurzfassung gelesen."
+  },
+  {
+    "id": "buchdrucker-gangdichte-liegend-sturm",
+    "groesse": "Muttergänge je m² Rinde in geworfenen Fichten",
+    "spanne": [
+      68,
+      103
+    ],
+    "einheit": "Gänge/m²",
+    "bezugsjahr": null,
+    "geltung": "Schweden",
+    "quelle": "schroeder-2025-ausbruch-reproduktion",
+    "fundstelle": "Kurzfassung",
+    "status": "belegt",
+    "anmerkung": "Nur Kurzfassung gelesen."
+  },
+  {
+    "id": "buchdrucker-toechter-je-mutter-stehend-hedgren",
+    "groesse": "Töchter je Mutterkäfer in stehenden, vom Käfer getöteten Fichten",
+    "wert": 3.4,
+    "einheit": "Töchter je Mutter",
+    "bezugsjahr": null,
+    "geltung": "Schweden",
+    "quelle": "hedgren-2004-reproduktion-stehend-gefaellt",
+    "fundstelle": "Kurzfassung",
+    "status": "belegt",
+    "anmerkung": "Nur Kurzfassung gelesen. Töchter je Mutterkäfer, nicht befallene Bäume je Baum. In gefällten Bäumen 1,7."
+  },
+  {
+    "id": "buchdrucker-toechter-je-mutter-sumava-1150m",
+    "groesse": "Töchter je Mutterkäfer in stehenden Fichten auf 1.150 m",
+    "wert": 0.8,
+    "einheit": "Töchter je Mutter",
+    "bezugsjahr": null,
+    "geltung": "Böhmerwald, zehn Bäume, eine Generation im Jahr",
+    "quelle": "lukasova-2012-reproduktion-sumava",
+    "fundstelle": "S. 156",
+    "status": "belegt",
+    "anmerkung": "Massenvermehrung; Überleben 1–18 %."
+  },
+  {
+    "id": "buchdrucker-toechter-je-mutter-gefaellt-kroatien",
+    "groesse": "Töchter je Mutterkäfer in gefällten Fichten, Mittel je Baum",
+    "spanne": [
+      0.5,
+      4.2
+    ],
+    "einheit": "Töchter je Mutter",
+    "bezugsjahr": null,
+    "geltung": "Kroatien, 500 m, fünf Bäume",
+    "quelle": "kasumovic-2018-reproduktion-kroatien",
+    "fundstelle": "PDF-S. 7",
+    "status": "belegt",
+    "anmerkung": "Einzelne Rindenabschnitte bis 20 bei nur 9 Gängen je m²."
+  },
+  {
+    "id": "buchdrucker-randbefall-geraeumt-npbw",
+    "groesse": "Jährlicher Befallsanteil am Rand geräumter Befallsflächen, 50–500 m von der Quelle",
+    "wert": 12,
+    "einheit": "%",
+    "bezugsjahr": "2001-2010",
+    "geltung": "Nationalpark Bayerischer Wald",
+    "quelle": "kautz-2013-dissertation-ausbreitung",
+    "fundstelle": "Anhang, Artikel 3, S. 462",
+    "status": "belegt",
+    "anmerkung": "2. bis 5. Jahr nach der Räumung; Massenvermehrung."
+  },
+  {
+    "id": "buchdrucker-randbefall-belassen-npbw",
+    "groesse": "Jährlicher Befallsanteil am Rand belassener Befallsflächen, 50–500 m von der Quelle",
+    "wert": 7,
+    "einheit": "%",
+    "bezugsjahr": "2001-2010",
+    "geltung": "Nationalpark Bayerischer Wald",
+    "quelle": "kautz-2013-dissertation-ausbreitung",
+    "fundstelle": "Anhang, Artikel 3, S. 462",
+    "status": "belegt",
+    "anmerkung": "2. bis 5. Jahr."
+  },
+  {
+    "id": "buchdrucker-befall-bestandesinneres-npbw",
+    "groesse": "Jährlicher Befallsanteil im Bestandesinneren, 200–500 m von der Quelle",
+    "spanne": [
+      1,
+      2
+    ],
+    "einheit": "%",
+    "bezugsjahr": "2003-2010",
+    "geltung": "Nationalpark Bayerischer Wald",
+    "quelle": "kautz-2013-dissertation-ausbreitung",
+    "fundstelle": "Anhang, Artikel 3, Fig. 4, S. 460",
+    "status": "schaetzung",
+    "anmerkung": "aus Grafik abgelesen (± 0,5); bei 100 m etwa 4 %"
+  },
+  {
+    "id": "buchdrucker-randbefall-sued-zu-nord-npbw",
+    "groesse": "Befall am Südrand gegen Nordrand geräumter Flächen im zweiten Jahr",
+    "wert": 2,
+    "einheit": "Faktor",
+    "bezugsjahr": "2001-2010",
+    "geltung": "Nationalpark Bayerischer Wald",
+    "quelle": "kautz-2013-dissertation-ausbreitung",
+    "fundstelle": "Anhang, Artikel 3, S. 460, Fig. 5",
+    "status": "belegt",
+    "anmerkung": "Nur im zweiten Jahr; ab dem dritten kein Unterschied. Unter 50 m Entfernung kein Randeffekt."
+  },
+  {
+    "id": "buchdrucker-rindennahe-temperatur-suedrand-zuschlag",
+    "groesse": "Rindennahe Lufttemperatur am geräumten Südrand über dem Bestandesinneren, warme Tage, Mittel 10–18 Uhr",
+    "spanne": [
+      5,
+      9
+    ],
+    "einheit": "K",
+    "bezugsjahr": 2011,
+    "geltung": "Nationalpark Bayerischer Wald, 21.4.–23.8.",
+    "quelle": "kautz-2013-dissertation-ausbreitung",
+    "fundstelle": "Anhang, Artikel 3, Fig. 6, S. 461",
+    "status": "schaetzung",
+    "anmerkung": "aus Grafik abgelesen; je Lage nur wenige Bäume. Tagwerte, nicht als 24-Stunden-Zuschlag verwenden."
+  },
+  {
+    "id": "buchdrucker-winteraufarbeitung-minderung-schweden",
+    "groesse": "Minderung der Käferzahl durch Aufarbeitung befallener Fichten im Winter",
+    "wert": 29,
+    "einheit": "%",
+    "bezugsjahr": null,
+    "geltung": "Schweden, 424 Bäume an sechs Orten",
+    "quelle": "weslien-2024-winteraufarbeitung",
+    "fundstelle": "Kurzfassung",
+    "status": "belegt",
+    "anmerkung": "Nur Kurzfassung gelesen. Bezug: Käfer im befallenen Baum und Boden, nicht der Folgebefall."
+  },
+  {
+    "id": "buchdrucker-sanitaerhieb-wirkschwelle-friaul",
+    "groesse": "Entnahmequote, ab der der Käferschaden im Folgejahr sinkt",
+    "wert": 50,
+    "einheit": "%",
+    "bezugsjahr": "2022-2023",
+    "geltung": "Friaul-Julisch Venetien",
+    "quelle": "bozzini-2026-sanitaerhieb-suedostalpen",
+    "fundstelle": "Kurzfassung",
+    "status": "belegt",
+    "anmerkung": "Nur Kurzfassung gelesen; Beobachtung, kein Versuch. Darunter stieg der Schaden mit der Entnahme."
+  },
+  {
+    "id": "buchdrucker-orte-ohne-neubefall-nach-entnahme",
+    "groesse": "Anteil der geräumten Befallsorte ohne Neubefall im Folgejahr (Umkreis 100 m, ohne Fallen)",
+    "spanne": [
+      40,
+      62
+    ],
+    "einheit": "%",
+    "bezugsjahr": "2020-2021",
+    "geltung": "Belgien",
+    "quelle": "kuhn-2022-fallen-nach-sanitaerhieb",
+    "fundstelle": "Ergebnisse",
+    "status": "belegt",
+    "anmerkung": "62 % im Jahr 2020, 40 % im Jahr 2021. Keine Vergleichsorte ohne Entnahme."
+  },
+  {
+    "id": "schneebruch-anteil-baeume-beskiden-winter-2005-2006",
+    "groesse": "Anteil neu schneegeschädigter Bäume, Winter 2005/06",
+    "wert": 21.7,
+    "einheit": "% der Bäume",
+    "bezugsjahr": 2006,
+    "geltung": "Beskiden (Tschechien), 508–1.323 m, rund 80 % Fichte",
+    "quelle": "kristek-2014-schneeschaeden-beskiden",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung: neu geschädigte Bäume durch alle aufgenommenen Bäume"
+  },
+  {
+    "id": "schneebruch-anteil-baeume-beskiden-okt-2009",
+    "groesse": "Anteil neu schneegeschädigter Bäume, Frühschnee Oktober 2009",
+    "wert": 12.7,
+    "einheit": "% der Bäume",
+    "bezugsjahr": 2009,
+    "geltung": "Beskiden (Tschechien), 508–1.323 m, rund 80 % Fichte",
+    "quelle": "kristek-2014-schneeschaeden-beskiden",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung: neu geschädigte Bäume durch alle aufgenommenen Bäume"
+  },
+  {
+    "id": "schneebruch-anteil-baeume-beskiden-winter-2010-2011",
+    "groesse": "Anteil neu schneegeschädigter Bäume, ruhiger Winter 2010/11",
+    "wert": 0.9,
+    "einheit": "% der Bäume",
+    "bezugsjahr": 2011,
+    "geltung": "Beskiden (Tschechien), 508–1.323 m, rund 80 % Fichte",
+    "quelle": "kristek-2014-schneeschaeden-beskiden",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "eigene Rechnung: neu geschädigte Bäume durch alle aufgenommenen Bäume"
+  },
+  {
+    "id": "schneebruch-anteil-baeume-beskiden-normalwinter",
+    "groesse": "Schadanteil in normalen Wintern, Mittel höchstens",
+    "wert": 3,
+    "einheit": "% der Bäume",
+    "bezugsjahr": "2006-2011",
+    "geltung": "Beskiden (Tschechien), 508–1.323 m",
+    "quelle": "kristek-2014-schneeschaeden-beskiden",
+    "fundstelle": "S. 219",
+    "status": "belegt"
+  },
+  {
+    "id": "schneebruch-fruehschnee-2009-hoehengrenze-alle-bestaende",
+    "groesse": "Höhe, bis zu der beim Frühschnee Oktober 2009 alle Bestände geschädigt waren",
+    "wert": 670,
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2009,
+    "geltung": "Beskiden (Tschechien)",
+    "quelle": "kristek-2014-schneeschaeden-beskiden",
+    "fundstelle": "S. 220",
+    "status": "belegt",
+    "anmerkung": "über 900 m nur noch vereinzelt; Frühschnee kehrt die übliche Höhenverteilung um"
+  },
+  {
+    "id": "bwi-kronenbruch-fichte-hochmontan-th-2012",
+    "groesse": "Anteil Fichten mit Wipfel- oder Kronenbruch, hochmontan",
+    "wert": 4.55,
+    "einheit": "% der Bäume",
+    "bezugsjahr": 2012,
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Einzelbaumdaten, Merkmal Schaftbruch; eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "lebende Bäume ab 7 cm BHD mit Wipfel- oder Kronenbruch; Ursache nicht erfasst (Schnee, Eis, Sturm, Fällung), deshalb nur Annäherung an Schneebruch; Fichte Thüringen insgesamt 1,86 %, submontan 1,06 %, montan 2,25 %"
+  },
+  {
+    "id": "bwi-kronenbruch-fichte-hochmontan-th-2022",
+    "groesse": "Anteil Fichten mit Wipfel- oder Kronenbruch, hochmontan",
+    "wert": 5.26,
+    "einheit": "% der Bäume",
+    "bezugsjahr": 2022,
+    "geltung": "Thüringen",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Einzelbaumdaten, Merkmal Schaftbruch; eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "lebende Bäume ab 7 cm BHD mit Wipfel- oder Kronenbruch; Ursache nicht erfasst (Schnee, Eis, Sturm, Fällung), deshalb nur Annäherung an Schneebruch; Fichte Thüringen insgesamt 1,85 %, submontan 1,13 %, montan 2,07 %"
+  },
+  {
+    "id": "bwi-kronenbruch-or-fichte-montan",
+    "groesse": "Chancenverhältnis Kronenbruch Fichte montan gegen submontan",
+    "wert": 1.51,
+    "spanne": [
+      1.3,
+      1.77
+    ],
+    "einheit": "Verhältnis der Chancen",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Einzelbaumdaten, Merkmal Schaftbruch; eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "lebende Bäume ab 7 cm BHD mit Wipfel- oder Kronenbruch; Ursache nicht erfasst (Schnee, Eis, Sturm, Fällung), deshalb nur Annäherung an Schneebruch; Spanne = 95-%-Bereich"
+  },
+  {
+    "id": "bwi-kronenbruch-or-fichte-hochmontan",
+    "groesse": "Chancenverhältnis Kronenbruch Fichte hochmontan gegen submontan",
+    "wert": 3.16,
+    "spanne": [
+      2.39,
+      4.17
+    ],
+    "einheit": "Verhältnis der Chancen",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Einzelbaumdaten, Merkmal Schaftbruch; eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "lebende Bäume ab 7 cm BHD mit Wipfel- oder Kronenbruch; Ursache nicht erfasst (Schnee, Eis, Sturm, Fällung), deshalb nur Annäherung an Schneebruch; Spanne = 95-%-Bereich"
+  },
+  {
+    "id": "bwi-kronenbruch-or-fichte-tiefland",
+    "groesse": "Chancenverhältnis Kronenbruch Fichte planar/kollin gegen submontan",
+    "wert": 0.76,
+    "spanne": [
+      0.6,
+      0.96
+    ],
+    "einheit": "Verhältnis der Chancen",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Einzelbaumdaten, Merkmal Schaftbruch; eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "lebende Bäume ab 7 cm BHD mit Wipfel- oder Kronenbruch; Ursache nicht erfasst (Schnee, Eis, Sturm, Fällung), deshalb nur Annäherung an Schneebruch; Spanne = 95-%-Bereich"
+  },
+  {
+    "id": "bwi-kronenbruch-or-fichte-ost",
+    "groesse": "Chancenverhältnis Kronenbruch Fichte Osthang gegen ebene Lage",
+    "wert": 1.41,
+    "spanne": [
+      1.18,
+      1.7
+    ],
+    "einheit": "Verhältnis der Chancen",
+    "bezugsjahr": "2012-2022",
+    "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Einzelbaumdaten, Merkmal Schaftbruch; eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "lebende Bäume ab 7 cm BHD mit Wipfel- oder Kronenbruch; Ursache nicht erfasst (Schnee, Eis, Sturm, Fällung), deshalb nur Annäherung an Schneebruch; Nord 1,19, Süd 1,10, West 0,94"
+  },
+  {
+    "id": "bwi-kronenbruch-or-buche-gegen-fichte",
+    "groesse": "Chancenverhältnis Kronenbruch Buche gegen Fichte",
+    "wert": 0.77,
+    "spanne": [
+      0.65,
+      0.9
+    ],
+    "einheit": "Verhältnis der Chancen",
+    "bezugsjahr": 2012,
+    "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Einzelbaumdaten, Merkmal Schaftbruch; eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "lebende Bäume ab 7 cm BHD mit Wipfel- oder Kronenbruch; Ursache nicht erfasst (Schnee, Eis, Sturm, Fällung), deshalb nur Annäherung an Schneebruch"
+  },
+  {
+    "id": "bwi-kronenbruch-or-eiche-gegen-fichte",
+    "groesse": "Chancenverhältnis Kronenbruch Eiche gegen Fichte",
+    "wert": 0.45,
+    "spanne": [
+      0.36,
+      0.57
+    ],
+    "einheit": "Verhältnis der Chancen",
+    "bezugsjahr": 2012,
+    "geltung": "Thüringen, Sachsen, Sachsen-Anhalt, Niedersachsen, Hessen, Bayern",
+    "quelle": "thuenen-2026-bwi-rohdaten-api",
+    "fundstelle": "Einzelbaumdaten, Merkmal Schaftbruch; eigene Rechnung",
+    "status": "schaetzung",
+    "anmerkung": "lebende Bäume ab 7 cm BHD mit Wipfel- oder Kronenbruch; Ursache nicht erfasst (Schnee, Eis, Sturm, Fällung), deshalb nur Annäherung an Schneebruch"
+  },
+  {
+    "id": "schneebruch-suedtirol-2019-menge",
+    "groesse": "Schneedruckholz November 2019",
+    "wert": 900000,
+    "einheit": "fm",
+    "bezugsjahr": 2019,
+    "geltung": "Südtirol",
+    "quelle": "suedtirol-2020-agrar-forstbericht-2019",
+    "fundstelle": "PDF-S. 18",
+    "status": "belegt"
+  },
+  {
+    "id": "schneebruch-suedtirol-2019-anteil-kiefer",
+    "groesse": "Anteil der Kiefer am Schneedruckholz",
+    "wert": 23,
+    "einheit": "%",
+    "bezugsjahr": 2019,
+    "geltung": "Südtirol",
+    "quelle": "suedtirol-2020-agrar-forstbericht-2019",
+    "fundstelle": "PDF-S. 18",
+    "status": "belegt",
+    "anmerkung": "Fichte 62 %, Lärche 12 %, andere 3 %"
+  },
+  {
+    "id": "eisanhang-slowenien-2014-schadholz",
+    "groesse": "Schadholz durch Eisanhang",
+    "wert": 9.3,
+    "einheit": "Mio. m³",
+    "bezugsjahr": 2014,
+    "geltung": "Slowenien",
+    "quelle": "veselic-2015-eisbruch-slowenien",
+    "fundstelle": "S. 188 ff.",
+    "status": "belegt",
+    "anmerkung": "ein Drittel Nadel-, zwei Drittel Laubholz"
+  },
+  {
+    "id": "eisanhang-slowenien-2014-hoehenlage",
+    "groesse": "Höhenlage mit den stärksten Eisschäden",
+    "spanne": [
+      300,
+      900
+    ],
+    "einheit": "m ü. NN",
+    "bezugsjahr": 2014,
+    "geltung": "Slowenien",
+    "quelle": "veselic-2015-eisbruch-slowenien",
+    "fundstelle": "S. 188 ff.",
+    "status": "belegt",
+    "anmerkung": "über 1.200 m ohne Schaden"
+  },
+  {
+    "id": "eisanhang-wiederkehr-slowenien",
+    "groesse": "Wiederkehr starken Eisanhangs in gefährdeten Regionen",
+    "spanne": [
+      10,
+      30
+    ],
+    "einheit": "Jahre",
+    "bezugsjahr": 2020,
+    "geltung": "Slowenien",
+    "quelle": "urszr-2020-eisanhang-ljubljana",
+    "fundstelle": "S. 5–8",
+    "status": "belegt",
+    "anmerkung": "Ereignis wie 2014 seltener als einmal in 100 Jahren"
+  },
+  {
+    "id": "eisanhang-dicke-astbruch",
+    "groesse": "Eisdicke, bei der mittlere und große Äste brechen",
+    "spanne": [
+      6,
+      20
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 1980,
+    "geltung": "Slowenien (Skala nach Radinja 1983)",
+    "quelle": "urszr-2023-eisanhang-notranjska",
+    "fundstelle": "S. 6, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "Skala dort zitiert"
+  },
+  {
+    "id": "eisanhang-dicke-baumbruch",
+    "groesse": "Eisdicke, bei der Bäume bis 30 cm Durchmesser brechen",
+    "spanne": [
+      21,
+      50
+    ],
+    "einheit": "mm",
+    "bezugsjahr": 1980,
+    "geltung": "Slowenien (Skala nach Radinja 1983)",
+    "quelle": "urszr-2023-eisanhang-notranjska",
+    "fundstelle": "S. 6, Tab. 1",
+    "status": "belegt",
+    "anmerkung": "51–100 mm: auch stärkere Bäume, ganze Wälder"
+  },
+  {
+    "id": "eisanhang-anteil-geschaedigter-baeume-slowenien-2014",
+    "groesse": "Anteil eisgeschädigter Bäume im Schadgebiet",
+    "wert": 31,
+    "einheit": "% der Bäume",
+    "bezugsjahr": 2014,
+    "geltung": "Slowenien, 960 Dauerflächen",
+    "quelle": "klopcic-2020-eisbruch-baumarten",
+    "fundstelle": "Zusammenfassung",
+    "status": "belegt"
+  },
+  {
+    "id": "eisanhang-anfaelligkeit-eiche",
+    "groesse": "Anfälligkeitsindex gegen Eisanhang, eiche",
+    "wert": 0.11,
+    "einheit": "Index 0–1",
+    "bezugsjahr": 2014,
+    "geltung": "Slowenien",
+    "quelle": "klopcic-2020-eisbruch-baumarten",
+    "fundstelle": "Zusammenfassung",
+    "status": "belegt",
+    "anmerkung": "nur Zusammenfassung gelesen"
+  },
+  {
+    "id": "eisanhang-anfaelligkeit-tanne",
+    "groesse": "Anfälligkeitsindex gegen Eisanhang, tanne",
+    "wert": 0.14,
+    "einheit": "Index 0–1",
+    "bezugsjahr": 2014,
+    "geltung": "Slowenien",
+    "quelle": "klopcic-2020-eisbruch-baumarten",
+    "fundstelle": "Zusammenfassung",
+    "status": "belegt",
+    "anmerkung": "nur Zusammenfassung gelesen"
+  },
+  {
+    "id": "eisanhang-anfaelligkeit-fichte-buche-ahorn",
+    "groesse": "Anfälligkeitsindex gegen Eisanhang, fichte, buche, ahorn",
+    "spanne": [
+      0.23,
+      0.28
+    ],
+    "einheit": "Index 0–1",
+    "bezugsjahr": 2014,
+    "geltung": "Slowenien",
+    "quelle": "klopcic-2020-eisbruch-baumarten",
+    "fundstelle": "Zusammenfassung",
+    "status": "belegt",
+    "anmerkung": "nur Zusammenfassung gelesen"
+  },
+  {
+    "id": "eisanhang-anfaelligkeit-kiefer",
+    "groesse": "Anfälligkeitsindex gegen Eisanhang, kiefer",
+    "wert": 0.62,
+    "einheit": "Index 0–1",
+    "bezugsjahr": 2014,
+    "geltung": "Slowenien",
+    "quelle": "klopcic-2020-eisbruch-baumarten",
+    "fundstelle": "Zusammenfassung",
+    "status": "belegt",
+    "anmerkung": "nur Zusammenfassung gelesen"
+  },
+  {
+    "id": "waldbrand-anzahl-1976-ddr",
+    "groesse": "Waldbrände im Dürrejahr 1976",
+    "wert": 2430,
+    "einheit": "Brände",
+    "bezugsjahr": 1976,
+    "geltung": "DDR",
+    "quelle": "sjb-ddr-1977-forst-s212",
+    "fundstelle": "S. 212, Tab. 36",
+    "status": "belegt",
+    "anmerkung": "1975: 1.421"
+  },
+  {
+    "id": "waldbrand-flaeche-1976-ddr",
+    "groesse": "Waldbrandfläche im Dürrejahr 1976",
+    "wert": 5952,
+    "einheit": "ha",
+    "bezugsjahr": 1976,
+    "geltung": "DDR",
+    "quelle": "sjb-ddr-1977-forst-s212",
+    "fundstelle": "S. 212, Tab. 36",
+    "status": "belegt",
+    "anmerkung": "1975: 1.755 ha"
+  },
+  {
+    "id": "sturm-emma-2008-schadholz-sn",
+    "groesse": "Schadholz durch Orkan Emma, erste Schätzung",
+    "spanne": [
+      130000,
+      150000
+    ],
+    "einheit": "m³",
+    "bezugsjahr": 2008,
+    "geltung": "Sachsen, alle Waldbesitzarten",
+    "quelle": "sachsenforst-2008-pm-emma",
+    "fundstelle": "S. 1",
+    "status": "belegt"
   }
 ]

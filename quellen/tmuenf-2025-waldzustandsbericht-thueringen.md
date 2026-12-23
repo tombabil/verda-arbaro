@@ -28,6 +28,13 @@ Amtlicher Jahresbericht zur Waldzustandserhebung (WZE) mit Kapiteln zu Witterung
 - WZE: Ausfallrate der Fichte (Abb. 4, PDF-S. 11; 2024 und 2025 im Text): bis 2018 unter 1 % je Jahr, 2019 etwa 3,5 %, 2020–2022 etwa 9–11 %, 2023 etwa 17 %, 2024 20,5 %, 2025 9,3 %. Von den rund 3.600 Fichten der WZE 2017 lebten 2025 noch 35 %. Der Fichtenanteil der Stichprobe sank von 46 % (1991) auf 26 % (2025) (PDF-S. 11).
 - Sturm 2025: rund 51.000 Fm, 76 % Nadelholz (PDF-S. 29). 2018: 1.142.500 Fm Wurf und Bruch, 94 % Nadelholz (PDF-S. 42).
 
+**Ergänzung Sterblichkeit, Bodenfeuchte und Deposition (23.12.2026):**
+
+- Ausfallraten: Buche höchstens knapp 4 % (2020), 1991–2018 selten über 1 % (PDF-S. 13); Kiefer seit sechs Jahren unter 2 % (PDF-S. 15); Eiche nie über 2 % (PDF-S. 17); sonstige Laubbäume 1 % (2019) bis 2,5 % (2022) (PDF-S. 19).
+- Mittlere Kronenverlichtung 1991–2025 je Baumart als gedruckte Jahreswerte in Abb. 1, 3, 6, 8, 10 (Reihen in `../wissen/klima-schaeden/waldzustand.md`).
+- Abb. 19 (PDF-S. 27): Bodenfeuchte an vier BZE-Punkten 2020, 2022, 2024, 2025; Grenze für Trockenstress bei 40 % der nFK.
+- Abb. 35 und 36 (PDF-S. 38–39): Schwefel- und Stickstoffeintrag je Station mit kritischer Belastungsgrenze; Werte nur aus der Grafik ablesbar.
+
 ## Grenzen
 
 Die lange Befallsreihe gibt es nur als Grafik; abgelesene Werte sind Schätzungen. Für 2003 zeigt die Grafik etwa 0,33 Mio. Fm, die Waldschutzinformation 2026 nennt 473.400 Fm; der Unterschied ist ungeklärt. Die WZE-Ausfallrate bezieht sich auf die Stichprobenbäume des Kronendachs (einschließlich entnommener Bäume) und ist nicht mit der Absterberate der Bundeswaldinventur (alle Stämme ab 7 cm) gleichzusetzen. Seitenangaben beziehen sich auf die PDF-Seiten. Im Impressum (PDF-S. 56) ist keine Lizenz genannt; deshalb „unbekannt“ und nur Zusammenfassung.

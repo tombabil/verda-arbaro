@@ -2,9 +2,9 @@
 titel: Nährstoffe im Waldboden – Deposition, Versauerung und Kalkung, Nährstoffentzug durch Holznutzung, Streuabbau und Humusformen
 thema: boden
 status: umstritten
-stand: 2026-12-20
+stand: 2026-12-23
 geltung: Deutschland (BZE II, Länderversuchsanstalten); Thüringer Kalkungspraxis und Deposition; Streuabbau aus dänischen Baumartenversuchen und dem Hainich
-quellen: [wellbrock-2016-bze2-thuenen-report-43, tmuenf-2025-waldzustandsbericht-thueringen, burse-2010-waldbodenzustandsbericht-thueringen, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, thueringenforst-2018-mi-waldkalkung, laenderag-2018-bodenschutzkalkung-poster, sachsen-2023-pm-bodenschutzkalkung, reif-2014-waldkalkung-naturschutz, heitkamp-2024-bodenschutzkalkung-hessen, weis-goettlein-2012-naehrstoffnachhaltige-biomassenutzung, weis-2016-kronennutzung-naehrstoffe, meiwes-2012-vollbaumnutzung-export, pefc-2020-d-1002-1-standards, schelfhout-2017-baumart-regenwuermer, jacob-2010-hainich-streu-naehrstoffe, guckland-2009-hainich-boden-buchenanteil, lwf-2015-bze2-waldboeden-bayern]
+quellen: [wellbrock-2016-bze2-thuenen-report-43, tmuenf-2025-waldzustandsbericht-thueringen, burse-2010-waldbodenzustandsbericht-thueringen, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, thueringenforst-2018-mi-waldkalkung, laenderag-2018-bodenschutzkalkung-poster, sachsen-2023-pm-bodenschutzkalkung, reif-2014-waldkalkung-naturschutz, heitkamp-2024-bodenschutzkalkung-hessen, weis-goettlein-2012-naehrstoffnachhaltige-biomassenutzung, weis-2016-kronennutzung-naehrstoffe, meiwes-2012-vollbaumnutzung-export, pefc-2020-d-1002-1-standards, schelfhout-2017-baumart-regenwuermer, jacob-2010-hainich-streu-naehrstoffe, guckland-2009-hainich-boden-buchenanteil, lwf-2015-bze2-waldboeden-bayern, tmuenf-2025-frl-forst]
 ---
 
 # Nährstoffe, Deposition und Kalkung
@@ -26,6 +26,19 @@ Dieser Eintrag behandelt die chemische Seite des Waldbodens: was aus der Luft ko
 - Thüringen misst Einträge an 15 Wald- und Hauptmessstationen; die drei Hauptmessstationen (Großer Eisenberg, Possen, Holzland) sowie Steiger und Lehesten melden an das europäische Intensivmonitoring [tmuenf-2025-waldzustandsbericht-thueringen, PDF-S. 37, 49–50].
 - Schwefel: Anfang der 1990er Jahre über 30 kg/ha/a (Großer Eisenberg, Dillstädt, Vessertal), seither an allen Stationen um mehr als 60 % gesunken, heute selten über 5 kg/ha/a. Die Bodenversauerung wirkt nach [tmuenf-2025-waldzustandsbericht-thueringen, PDF-S. 38].
 - Stickstoff (nasse Deposition NH4-N plus NO3-N) ist zurückgegangen, belastet aber weiter die Fichtenbestände der Hoch- und Kammlagen des Thüringer Waldes und Schiefergebirges und die Nadelwälder Ostthüringens [tmuenf-2025-waldzustandsbericht-thueringen, PDF-S. 39].
+- Stickstoffeintrag je Station in kg/ha/a, im Bestand; eigene Ablesung aus der Grafik [tmuenf-2025-waldzustandsbericht-thueringen, Abb. 36, PDF-S. 39]:
+
+| Station | 2001–05 | 2015–19 | 2020–24 | 2024 | Belastungsgrenze |
+|---|---|---|---|---|---|
+| Großer Eisenberg, Fichte | 28,7 | 20,2 | 17,6 | 15,1 | 13,2 |
+| Dillstädt, Fichte | 16,4 | 10,7 | 10,0 | 9,4 | 9,0 |
+| Holzland, Kiefer | 15,8 | 14,3 | 10,3 | 9,0 | 6,5 |
+| Steiger, Eiche | 21,1 | 12,2 | 8,7 | 8,7 | 14,1 |
+| Possen, Buche | 11,2 | 10,8 | 8,7 | 8,7 | 15,2 |
+| Vessertal, Buche | 15,8 | 11,2 | 10,5 | 8,6 | 13,3 |
+
+  Die drei Nadelholzstationen liegen auch 2024 über ihrer Grenze, die drei Laubholzstationen darunter. Im Freiland fielen 2020–24 je nach Station nur 4,7–9,3 kg.
+- Schwefeleintrag im Bestand 2020–24: 1,8–3,8 kg/ha/a; am Großen Eisenberg waren es 1996 noch 37 kg (eigene Ablesung) [ebenda, Abb. 35, PDF-S. 38].
 - Bundesweit (BZE II): Critical Load für Nährstoff-Stickstoff im Mittel 17 kg/ha/a (modifizierte Methode), empirische Critical Loads für Wälder 5–15 kg/ha/a; Überschreitung an 59 % der Punkte 2007 und 52 % 2015; Kiefernreinbestände 100 % (1990), 93 % (2007), 90 % (2015); Buche und Eiche 35–40 % (2015). Der Bestand nimmt im Mittel 5,6 kg N/ha/a in den Zuwachs auf [wellbrock-2016-bze2-thuenen-report-43, S. I-171–175].
 - In Thüringen stiegen zwischen BZE I und II pH-Wert und Basensättigung auf Buntsandstein, Rotliegendem und Schiefer in 0–5 cm; die Autoren werten das als beginnende Erholung der Moder- und Rohhumusstandorte [burse-2010-waldbodenzustandsbericht-thueringen, PDF-S. 237].
 
@@ -35,7 +48,7 @@ Dieser Eintrag behandelt die chemische Seite des Waldbodens: was aus der Luft ko
 - Fläche je Jahr: 12.700 ha (1997), 900 ha (2007) [burse-2010-waldbodenzustandsbericht-thueringen, PDF-S. 236]; Mittel 2009–2014 rund 4.800 ha mit 3 t Magnesiumkalk je ha [pefc-thueringen-2015-waldbericht, S. 72–75]; 2015–2023 zwischen 0 ha (2015) und 2.916 ha (2022), im Mittel 1.355 ha oder 0,24 % der Waldfläche [pefc-thueringen-2025-waldbericht, PDF-S. 54].
 - Beispiel 2018: rund 1.800 ha Staatswald in den Forstämtern Sonneberg und Neuhaus, etwa 3 t/ha naturbelassener kohlensaurer Magnesiumkalk regionaler Herkunft per Hubschrauber; 2017 rund 720 ha im Forstamt Sonneberg [thueringenforst-2018-mi-waldkalkung].
 - Summiert über 1980–2016 (mit Wiederholungen) entspricht die Kalkungsfläche 47 % der Thüringer Waldfläche [laenderag-2018-bodenschutzkalkung-poster].
-- **Kosten:** Ein aktueller Thüringer Fördersatz wurde nicht gefunden; 2014 betrug der Förderhöchstbetrag 300 €/ha [pefc-thueringen-2015-waldbericht, S. 75]. Anhaltswerte: Kalk frei Waldboden 59 €/t (Sachsen 1991–2016), also rund 180 € Material je ha bei 3 t (eigene Rechnung) [laenderag-2018-bodenschutzkalkung-poster]; Sachsen 2023 rund 2,5 Mio. € für 5.935 ha, also rund 420 €/ha insgesamt (eigene Rechnung) [sachsen-2023-pm-bodenschutzkalkung].
+- **Kosten:** Seit der Richtlinie vom 29.07.2025 fördert Thüringen die Bodenschutzkalkung (Maßnahme H 2) mit bis zu 100 % [tmuenf-2025-frl-forst, Anlage 1]; 2014 betrug der Förderhöchstbetrag 300 €/ha [pefc-thueringen-2015-waldbericht, S. 75]. Anhaltswerte: Kalk frei Waldboden 59 €/t (Sachsen 1991–2016), also rund 180 € Material je ha bei 3 t (eigene Rechnung) [laenderag-2018-bodenschutzkalkung-poster]; Sachsen 2023 rund 2,5 Mio. € für 5.935 ha, also rund 420 €/ha insgesamt (eigene Rechnung) [sachsen-2023-pm-bodenschutzkalkung].
 
 ### Wirkung der Kalkung: Befunde und Gegenbefunde
 
@@ -99,7 +112,7 @@ Die Kritiker fordern ungekalkte Kontrollflächen und eine Überprüfung der För
 
 ## Offene Fragen
 
-- Aktueller Thüringer Fördersatz für Bodenschutzkalkung (Förderrichtlinie Forst, Maßnahmengruppe H): nicht abrufbar.
-- Thüringer Stickstoffdepositionswerte als Zahlenreihe je Station: nur als Grafik.
+- Thüringer Depositionswerte als amtliche Zahlentabelle; die Werte oben sind aus der Grafik abgelesen.
+- Zahlenmäßiger Zusammenhang zwischen Basensättigung und Zuwachs von Buche und Fichte.
 - Streuabbaurate der Kiefer aus einer freien Primärquelle.
 - Kalkungskriterien Thüringens als Grenzwerte (Sachsen und Sachsen-Anhalt nennen BS unter 15 %).

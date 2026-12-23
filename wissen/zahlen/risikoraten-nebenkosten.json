@@ -2131,5 +2131,89 @@
     "fundstelle": "Tab. 1",
     "status": "belegt",
     "anmerkung": "Kiefer 3,8; Tanne 3,2; Douglasie 4,6; Buche 3,1; Eiche 3,4 (Tab. 1). Rohe Inzidenz, nicht nach Alter bereinigt."
+  },
+  {
+    "id": "buche-mortalitaet-reservat-2018-2022-he",
+    "groesse": "Natürliche Sterblichkeit der Buche, ungenutzt",
+    "wert": 1.1,
+    "einheit": "% je Jahr",
+    "bezugsjahr": "2018-2022",
+    "geltung": "Hessen, elf Naturwaldreservate, Bestände ab 100 Jahren",
+    "quelle": "meyer-2024-trockenjahre-buchenmortalitaet",
+    "fundstelle": "Grafik S. 43",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Ablesung (±0,1). Vorperiode bis 2017 rund 0,4 %. Überwiegend unterdrückte Bäume."
+  },
+  {
+    "id": "buche-mortalitaet-wirtschaftswald-2018-2022-he",
+    "groesse": "Natürliche Sterblichkeit der Buche, bewirtschaftet",
+    "wert": 2.3,
+    "einheit": "% je Jahr",
+    "bezugsjahr": "2018-2022",
+    "geltung": "Hessen, Vergleichsflächen zu elf Naturwaldreservaten, Bestände ab 100 Jahren",
+    "quelle": "meyer-2024-trockenjahre-buchenmortalitaet",
+    "fundstelle": "Grafik S. 43",
+    "status": "schaetzung",
+    "anmerkung": "Eigene Ablesung; Obergrenze des Vertrauensbereichs rund 3,1 %. Vorperiode rund 0,5 %. Überwiegend herrschende Bäume."
+  },
+  {
+    "id": "buche-mortalitaet-wze-nordwest",
+    "groesse": "Mittlere jährliche Sterberate der Buche in der Waldzustandserhebung",
+    "wert": 0.35,
+    "einheit": "% je Jahr",
+    "bezugsjahr": "1986-2022",
+    "geltung": "Niedersachsen, Hessen, Sachsen-Anhalt, Schleswig-Holstein, Brandenburg",
+    "quelle": "schmidt-2023-buchenmortalitaet-nordwestdeutschland",
+    "fundstelle": "Datengrundlage",
+    "status": "belegt",
+    "anmerkung": "Eigene Rechnung: 818 von 234.707 Beobachtungen."
+  },
+  {
+    "id": "rn-anwuchs-eiche-ried-ueberleben-3j",
+    "groesse": "Überleben gepflanzter Eichen nach drei Vegetationsperioden",
+    "spanne": [10, 80],
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Hessisches Ried, Freifläche, sechs Herkünfte",
+    "quelle": "tamke-2023-eichenkulturen-bodenbearbeitung",
+    "fundstelle": "S. 226",
+    "status": "belegt",
+    "anmerkung": "auch Engerlinge und Mähschäden"
+  },
+  {
+    "id": "rn-anwuchs-eiche-ostbraunschweig-ueberleben-3j",
+    "groesse": "Überleben gepflanzter Stieleichen nach drei Vegetationsperioden",
+    "spanne": [70, 85],
+    "einheit": "%",
+    "bezugsjahr": 2021,
+    "geltung": "Ostbraunschweigisches Flachland",
+    "quelle": "tamke-2023-eichenkulturen-bodenbearbeitung",
+    "fundstelle": "S. 227",
+    "status": "belegt"
+  },
+  {
+    "id": "rn-anwuchs-douglasie-ausfall-11j-bw",
+    "groesse": "Pflanzenausfall Douglasie bis Alter elf",
+    "wert": 14,
+    "spanne": [1, 60],
+    "einheit": "%",
+    "bezugsjahr": 1983,
+    "geltung": "Baden-Württemberg, koordinierter Standraumversuch",
+    "quelle": "kohnle-ehring-2008-douglasien-standraum",
+    "fundstelle": "Abschnitt „Entwicklung bis zum Alter von elf Jahren“",
+    "status": "belegt",
+    "anmerkung": "nach Kenk und Weise 1983"
+  },
+  {
+    "id": "rn-anwuchs-douglasie-ausfall-4j-hessen",
+    "groesse": "Ausfall gepflanzter Douglasien ohne Wuchshülle bis April 2016",
+    "spanne": [31, 53],
+    "einheit": "%",
+    "bezugsjahr": 2016,
+    "geltung": "Hessen, Buntsandstein, zwei Freiflächen",
+    "quelle": "petersen-2016-wuchshuelle-douglasie",
+    "fundstelle": "Tab. 2",
+    "status": "belegt",
+    "anmerkung": "nach Nachbesserung im zweiten Jahr; ohne diese starben im ersten Jahr 87 und 43 %"
   }
 ]

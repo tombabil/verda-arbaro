@@ -6,7 +6,7 @@ jahr: 2013
 art: buch
 herausgeber: Technische Universität München, Lehrstuhl für Tierökologie (Dissertation, eingereicht 25.04.2013, angenommen 08.08.2013; 127 S.; urn:nbn:de:bvb:91-diss-20130926-1141392-0-3)
 url: https://mediatum.ub.tum.de/doc/1141392/1141392.pdf
-abgerufen: 2026-12-20
+abgerufen: 2026-12-23
 zugang: frei
 lizenz: urheberrechtlich-geschuetzt
 uebernahme: nur-zusammenfassung
@@ -27,6 +27,8 @@ Volltext selbst gelesen (PDF von mediaTUM, keine Lizenzangabe im Datensatz, dahe
 - Mischung: Befallswahrscheinlichkeit 2001–2009 in 0–50 m Abstand zu Nicht-Fichten 31 %, >50–100 m 44 %, >100–150 m 49 %, >150 m 56 %; Bestände mit >80 % Fichte signifikant stärker befallen als <60 % (Abschnitt 3.2.4, S. 39–40, Abb. 3.8). Die Prozentwerte sind kumulative Anteile der Wirtsfläche über 2001–2009.
 - Befallsflächengrößen folgen einer exponentiellen Verteilung: viele kleine (<0,1 ha), nur vereinzelt sehr große (>0,5 ha) Flächen; große Flächen wachsen eher direkt weiter, isolierter Befall entsteht vor allem an besonders anfälligen Bäumen (Diskussion, S. 52).
 - Erfassungsgrenze: Einzelbäume und Gruppen unter 5 Bäumen nicht erfasst; Befallswahrscheinlichkeiten daher leicht unterschätzt; ein Luftbildjahr fasst mehrere Flugwellen zusammen, die tatsächlichen Flugdistanzen je Welle sind kürzer (Diskussion, S. 53).
+- Ergänzung 23.12.2026, Artikel 3 selbst gelesen (Kautz, Schopf & Ohser 2013, European Journal of Forest Research 132, S. 453–465, im Anhang abgedruckt, PDF-S. 114 ff.): In 50–500 m Entfernung von der Quelle wurden rund 12 % der Randstreifen (10 m) geräumter und rund 7 % der Randstreifen belassener Befallsflächen je Jahr befallen (S. 462). Aus Fig. 4 abgelesen: Bestandesinneres etwa 4 % bei 100 m, 2 % bei 200 m, 1 % bei 500 m; dauerhafte Waldränder etwa 1–2 % (S. 460). Südränder geräumter Flächen im zweiten Jahr doppelt so oft befallen wie Nordränder, ab dem dritten Jahr kein Unterschied mehr (S. 460). Unter 50 m Entfernung kein Randeffekt (S. 461).
+- Temperatur dicht an der Rinde, 21.4.–23.8.2011, Mittel 10–18 Uhr: geräumter Südrand am wärmsten, dann geräumter Nordrand gleich belassener Südrand, dann belassener Nordrand, am kühlsten das Bestandesinnere (S. 460). Aus Fig. 6 abgelesen, an warmen Tagen geräumter Südrand rund 5–9 K über dem Bestand (S. 461); je Lage nur wenige Bäume.
 
 ## Grenzen
 Nichteingriffsgebiet, Hochlagen-/Bergmischwald, Luftbild einmal jährlich, Mindestgröße 5 Bäume. Distanzen von Flächenrand zu Flächenrand in 100-m-Ringen (keine Einzelbaumdistanzen). Übertragbarkeit auf bewirtschaftete Thüringer Fichtenbestände mit Sanitärhieb eingeschränkt (dort werden Quellen entfernt, was Distanzen verlängern oder verkürzen kann). Urheberrechtlich geschützt: keine Tabellen oder Regressionskoeffizienten übernehmen.

@@ -67,3 +67,15 @@ Einzige gefundene frei lizenzierte Quelle für Einzelbaumdaten mit Wiederholungs
 - Eigene Auswertung für Thüringen und fünf Nachbarländer, 22.214 Traktecken, davon 1.107 mit ungewisser Ursache: Kennzahlen `rs-bwi-*`, Werkzeug `werkzeuge/kalibrierung/bwi_schaeden.py`, Ergebnisse im Eintrag `wissen/klima-schaeden/relief-und-stoerungen.md`.
 - Grenzen: eine Ursache je Bestand, kein Schadensjahr und keine Windrichtung; die Länder vergeben die Ursachen unterschiedlich häufig (Sachsen-Anhalt sehr oft).
 - Probebaumkennziffern laut Schlüsseltabelle lookup_tree_status: 6 Baum außerhalb des Bestands; 8 ungültiger Probebaum (Entfernung größer als der Grenzkreis); 10 noch vorhanden, aber kein Probebaum mehr, kein Abgang; 11 ausgeschieden außerhalb der Stichprobe; 1111 dauerhaft markierter Hilfsbaum, kein Probebaum.
+
+## Ergänzung (Sterberaten, Kohlenstoff, Streuung der Verjüngung, Auswertung 2026-12-23, dritte Runde)
+
+- **Frisch abgestorbene Bäume** (mutmaßlich weniger als 12 Monate tot) behalten die Kennziffer eines lebenden Probebaums (0 oder 1) und sind nur am Merkmal `damage_dead` zu erkennen (bmel-2021-aufnahmeanweisung-bwi2022, S. 52: „Frisch abgestorbene Bäume werden wie lebende Stichprobenbäume erfasst“). In Thüringen betrifft das 2022 277 Probebäume, gegenüber 897 mit den Kennziffern 4 und 5. Frühere Auswertungen dieser Wissensbasis und die Eichung des Simulationskerns zählten sie als lebend. Bei der Fichte steigt der Anteil abgestorbener Probebäume 2012–2022 dadurch von 4,9 auf 7,2 %, bei Buche und Kiefer kaum (2,9 auf 3,2 und 4,9 auf 5,3 %).
+- Eigene Auswertung: Kennzahlen `bwi-sterberate-*`, `bo-c-lebende-baeume-*`, `vlf-bwi-*-median`, `vlf-bwi-*-leer`, `rs-bwi-fichte-licht-*`; Werkzeug `werkzeuge/kalibrierung/bwi_sterben_kohlenstoff.py`. Kontrolle: mittlerer Vorrat Thüringen 323 m³/ha, amtlich 325.
+- Grenze der Sterberaten: Tote Bäume, die vor der Aufnahme 2022 geräumt wurden, zählen als entnommen. Bei der Fichte ist das der größere Teil.
+- Die Tabelle `edges` (Wald- und Bestandesränder je Traktecke) wurde nicht abgerufen. Mit ihr ließe sich der Anteil von Fichten in Randnähe rechnen.
+
+## Ergänzung (Wipfel- und Kronenbruch, Auswertung 2026-12-23)
+
+- Merkmal Schaftbruch je Probebaum (bmel-2021-aufnahmeanweisung-bwi2022, Abschnitt 5.3.12), 2012 und 2022, Thüringen und fünf Nachbarländer: Anteile nach Höhenstufe und logistisches Modell mit Inventurjahr, Land, Durchmesser, Höhenstufe und Exposition (Fichte: 117.249 Bäume, 3.024 mit Bruch). Kennzahlen `bwi-kronenbruch-*`, Ergebnisse in `wissen/klima-schaeden/schneebruch-eisanhang.md`.
+- Grenzen: Die Ursache fehlt; Schnee, Eis, Sturm und Fällschäden sind nicht zu trennen. Gebrochene und danach entnommene Bäume fehlen. Der Zeitpunkt des Bruchs ist unbekannt.

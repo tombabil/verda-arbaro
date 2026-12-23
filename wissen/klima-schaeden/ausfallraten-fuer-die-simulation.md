@@ -4,7 +4,7 @@ thema: klima-schaeden
 status: schaetzung
 stand: 2026-12-23
 geltung: Thüringen; Ersatzwerte aus Sachsen-Anhalt, Baden-Württemberg, Rheinland-Pfalz und Deutschland
-quellen: [tls-2026-schadholz-ursachen, ffk-gotha-2024-bwi4-thueringen, ble-2011-2025-waldbrandstatistik-reihe, ble-2026-waldbrandstatistik-2025, arenhoevel-2017-fichte-thueringen, thueringenforst-2022-waldschutzinfo-sturm, tiebel-2017-strukturelemente-samenausbreitung, albrecht-2009-sturmschaden-versuchsflaechen, kaulfuss-2012-sturmrisiko-senken, kohnle-2023-ausfaelle-douglasie-fichte, hanewinkel-2015-windwurfschaeden, kohnle-2014-hd-wert-schnee, biber-2024-care4cmodel, nwfva-2024-waldzustandsbericht-st, bmleh-2026-wze-2025, fuchs-2024-eschentriebsterben-intensivflaechen, frischbier-2019-anwuchs-baumarten, thueringenforst-2020-geschaeftsbericht-2019, destatis-2026-genesis-41261-holzeinschlag, staupendahl-2011-ueberlebensfunktionen, griess-2012-mischung-resistenz, brandl-2020-ueberleben-baumarten, overbeck-2012-befallsrisiko-harz]
+quellen: [tls-2026-schadholz-ursachen, ffk-gotha-2024-bwi4-thueringen, ble-2011-2025-waldbrandstatistik-reihe, ble-2026-waldbrandstatistik-2025, arenhoevel-2017-fichte-thueringen, thueringenforst-2022-waldschutzinfo-sturm, tiebel-2017-strukturelemente-samenausbreitung, albrecht-2009-sturmschaden-versuchsflaechen, kaulfuss-2012-sturmrisiko-senken, kohnle-2023-ausfaelle-douglasie-fichte, hanewinkel-2015-windwurfschaeden, kohnle-2014-hd-wert-schnee, biber-2024-care4cmodel, nwfva-2024-waldzustandsbericht-st, bmleh-2026-wze-2025, fuchs-2024-eschentriebsterben-intensivflaechen, frischbier-2019-anwuchs-baumarten, thueringenforst-2020-geschaeftsbericht-2019, destatis-2026-genesis-41261-holzeinschlag, staupendahl-2011-ueberlebensfunktionen, griess-2012-mischung-resistenz, brandl-2020-ueberleben-baumarten, overbeck-2012-befallsrisiko-harz, baier-2006-forstschutzmeldedienst]
 ---
 
 # Ausfall- und Schadensraten je Bestand und Jahr
@@ -94,7 +94,7 @@ Alle Kennzahlen stehen in `wissen/zahlen/risikoraten-nebenkosten.json` (Präfix 
 
 ## Offene Fragen
 
-- Thüringer Schadholz nach Ursache vor 2006: GENESIS-Online (Tabelle 41261-0012) beginnt mit 2006.
+- Thüringer Schadholz nach Ursache vor 2006: GENESIS-Online (Tabelle 41261-0012) beginnt mit 2006. Für den Buchdrucker gibt es eine Meldereihe ab 1967 als Grafik [baier-2006-forstschutzmeldedienst, Abb. 4]; für Sturm fehlt sie weiter.
 - Befallsrisiko der Fichte nach Alter, Höhenlage und Trockenheit: kein frei lesbares Modell gefunden. Das Harzmodell von Overbeck und Schmidt (2012) ist gelesen, aber nicht frei zugänglich; es liefert Befallsanteile nach Alter (12,2 % bei 30–60 Jahren, 42,1 % bei 91–120 Jahren) und die Richtung der Effekte [overbeck-2012-befallsrisiko-harz, Tab. 2].
 - Staupendahl und Zucchini (2011), Griess et al. (2012) und Brandl et al. (2020) sind gelesen; die Weibull-Parameter sind am Original bestätigt. Offen ist, wie stark die Dürrejahre ab 2018 die Werte verschieben; keine der drei Arbeiten enthält sie.
 - Auswertung der Kyrill-Schäden in Thüringen (Clasen et al. 2008) nicht gefunden.
