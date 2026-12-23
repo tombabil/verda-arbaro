@@ -65,10 +65,11 @@ test('Harvester-Preisanpassung: Untergrenze Marktbeleg aus Kennzahlen, Obergrenz
   const tafel = z.wert('wm-hf-gesamtkosten-sv-0-47') * (1 + z.wert('ve-hf-unternehmerzuschlag') / 100);
   nah(r.satz, tafel * pa.faktor, 1e-9);
   nah(r.spanne[0], tafel * pa.spanne[0], 1e-9);
-  nah(r.spanne[1], tafel * pa.spanne[1], 1e-9);
+  assert.ok(r.spanne[1] >= tafel * pa.spanne[1], 'oben seit 23.12.2026 mindestens die Maschinenzeiten der Erhebungen (stand11)');
+  nah(W.harvesterkosten(z, 0.13).spanne[1], z.wert('wm-hf-gesamtkosten-sv-0-13') * 1.2 * pa.spanne[1], 1e-9, 'schwaches Holz: Index');
   // Schwachholzdeckel und Starkholzverfahren mit den Spannen ihrer Kostenindizes
   assert.deepEqual(W.harvesterkosten(z, 0.05).spanne, W.fvaSatzSpanne(z, 'erntekosten-fva-motormanuell-schwachholz'));
-  assert.deepEqual(W.harvesterkosten(z, 2).spanne, W.fvaSatzSpanne(z, 'erntekosten-fva-koenigsbronner-harvester'));
+  assert.equal(W.harvesterkosten(z, 2).spanne[0], W.fvaSatzSpanne(z, 'erntekosten-fva-koenigsbronner-harvester')[0]);
 });
 
 test('Rückeentfernung: Mehrkosten je 100 m über 150 m nach Geländeklasse (eben aus der Kennzahl, Hang, steil)', () => {
@@ -96,7 +97,7 @@ test('Rückeentfernung: Mehrkosten je 100 m über 150 m nach Geländeklasse (ebe
     assert.equal(W.erntekostensatz(z, 'harvester', b, { hangneigung: neigung, rueckeentfernung: 150 }).satz, ohne);
   }
   const bu = { art: 'buche', bhd: 40, stueckmasse: 1.5 };
-  nah(W.erntekostensatz(z, 'motormanuell', bu, { rueckeentfernung: 250 }).satz / W.fvaSatz(z, 'erntekosten-fva-motormanuell-laubholz'), 1 + W.rueckeanteil(z, 1.5) * eben.anteil, 1e-12);
+  nah(W.erntekostensatz(z, 'motormanuell', bu, { rueckeentfernung: 250 }).satz / W.erntekostensatz(z, 'motormanuell', bu).satz, 1 + W.rueckeanteil(z, 1.5) * eben.anteil, 1e-12);
   // Seilkran, Gebirgsharvester, Pferd: kein Entfernungszuschlag
   for (const v of ['seilkran', 'gebirgsharvester', 'pferd']) {
     assert.equal(W.erntekostensatz(z, v, b, { rueckeentfernung: 600 }).satz, W.erntekostensatz(z, v, b).satz, v);

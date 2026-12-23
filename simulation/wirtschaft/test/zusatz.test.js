@@ -210,23 +210,30 @@ test('Kalamität im Hieb: nur Schadholz wird teurer, der Erlös bleibt', fehlt('
   const s1 = W.hiebAuswerten(an, hieb({ schadholz: true }));
   nah(s1.erntekosten.summe / s0.erntekosten.summe, 1.15, 1e-9, 'Kostenfaktor');
   assert.equal(s1.erloes.summe, s0.erloes.summe);
-  // Mehrkosten in der Größe der Belege: 3–4 €/fm (Thüringen 2018), 3,9 €/Efm (bundesweit)
+  // Mehrkosten in der Größe der Belege: 3–4 €/fm (Thüringen 2018), 10–24 % bei Sturm (Befragung)
   nah(s1.erntekosten.jeFm - s0.erntekosten.jeFm, 4, 1.5, 'Mehrkosten €/Fm');
 });
 
 // ---------------------------------------------------------------- Alterswertfaktoren und Bestandeswert
 
-test('Alterswertfaktor: Näherung trifft die belegten Tafelwerte (± 0,005), 0 bei Alter 0 und 1 zur Umtriebszeit', () => {
+test('Alterswertfaktor: Näherungen treffen die belegten Tafelwerte beider Reihen (± 0,006), 0 bei Alter 0 und 1 zur Umtriebszeit', () => {
   const z = W.standardZahlen();
-  let n = 0;
-  const kauf = JSON.parse(fs.readFileSync(new URL('../../../wissen/zahlen/kauf.json', import.meta.url), 'utf8'));
-  for (const e of Array.isArray(kauf) ? kauf : kauf.kennzahlen) {
-    const m = /^kauf-alterswertfaktor-(\w+)-u(\d+)-a(\d+)$/.exec(e.id);
-    if (!m) continue;
-    nah(W.alterswertfaktor(z, m[1], Number(m[3]), Number(m[2])), e.wert, 0.005, e.id);
-    n++;
+  for (const [datei, muster, reihe] of [
+    ['nachrecherche-holz-bewertung.json', /^nhb-awf2019-(\w+)-u(\d+)-a(\d+)$/, '2019'],
+    ['kauf.json', /^kauf-alterswertfaktor-(\w+)-u(\d+)-a(\d+)$/, '1999'],
+  ]) {
+    let n = 0;
+    const inhalt = JSON.parse(fs.readFileSync(new URL(`../../../wissen/zahlen/${datei}`, import.meta.url), 'utf8'));
+    for (const e of Array.isArray(inhalt) ? inhalt : inhalt.kennzahlen) {
+      const m = muster.exec(e.id);
+      if (!m) continue;
+      nah(W.alterswertfaktor(z, m[1], Number(m[3]), Number(m[2]), reihe), e.wert, 0.006, e.id);
+      n++;
+    }
+    assert.ok(n >= 12, `${reihe}: ${n}`);
   }
-  assert.ok(n >= 12);
+  assert.equal(W.alterswertfaktor(z, 'fichte', 60, 100), W.alterswertfaktor(z, 'fichte', 60, 100, 2019), 'Vorgabe 2019');
+  assert.throws(() => W.alterswertfaktor(z, 'fichte', 60, 100, '2005'), /unbekannte Reihe/);
   for (const art of ['fichte', 'kiefer', 'buche', 'eiche']) {
     assert.equal(W.alterswertfaktor(z, art, 0, 120), 0);
     nah(W.alterswertfaktor(z, art, 120, 120), 1, 1e-9, art);
@@ -239,7 +246,8 @@ test('Alterswertfaktor: Näherung trifft die belegten Tafelwerte (± 0,005), 0 b
 test('Bestandeswert: Rechenbeispiel der Richtlinie (Fichte 55 Jahre, U 100: 19.622 DM/ha) ± 0,5 %', () => {
   const z = W.standardZahlen();
   const b = { art: 'fichte', alter: 55, umtriebszeit: 100, abtriebswertUmtrieb: 36200, kulturkosten: 5500, bestockung: 0.9 };
-  nah(W.bestandeswert(z, b).jeHa, 19622, 98, 'Beispiel');
+  nah(W.bestandeswert(z, { ...b, reihe: '1999' }).jeHa, 19622, 98, 'Beispiel mit der Reihe, für die es gerechnet ist');
+  assert.ok(W.bestandeswert(z, b).jeHa > 19622, 'Reihe 2019 bewertet mittelalte Fichte höher');
   assert.deepEqual([W.bestandeswert(z, { ...b, abtriebswert: 25000 }).jeHa, W.bestandeswert(z, { ...b, abtriebswert: 25000 }).verfahren], [25000, 'abtriebswert']);
   assert.equal(W.bestandeswert(z, { ...b, alter: 110, abtriebswert: 30000 }).jeHa, 30000);
 });

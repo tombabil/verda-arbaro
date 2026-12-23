@@ -30,7 +30,7 @@ vorgeschlagen (Block in Klammern):
 | `ve-hang-grenze-radmaschinen`, `ve-seil-einsatz-hangneigung`, `ve-pferd-grenze-bhd` | Verfahrenswahl, Einsatzgrenzen | 5_ernte_erloes |
 | `alltag-befoersterung-betrieb-{0-5-3ha, 10-50ha, 50-100ha, 100-200ha, 200-500ha, 500-1000ha, ueber-1000ha}` | Betreuungsstaffel (nur 3–10 ha ist im Satz) | 6_betriebskosten |
 | `alltag-svlfg-bundesmittel-quote-2025`, `alltag-svlfg-bundesmittel-untergrenze` | SVLFG-Beitrag nach Bundesmitteln | 6_betriebskosten |
-| `alltag-svlfg-ber-je-ha-spanne` (Stand 10: Satzungsformel 5–100 ha in der Anmerkung, Koeffizienten in `sa-svlfg-ber-formel`; Untergrenze 0,1037 BER/ha über 100 ha), `alltag-svlfg-hebesatz-2025`, `alltag-svlfg-grundbeitrag-max-2025` (Grundbeitrag über 87,5 BER) | SVLFG-Beitrag über 5 ha | 6_betriebskosten (die Spanne steht dort heute nur als Alternative zu `svlfg_ber_je_ha_bis_5ha`) |
+| `alltag-svlfg-ber-je-ha-spanne` (Stand 10: Satzungsformel 5–100 ha in der Anmerkung, Koeffizienten in `sa-svlfg-ber-formel`), `alltag-svlfg-hebesatz-2025`, `alltag-svlfg-grundbeitrag-max-2025` (Grundbeitrag über 87,5 BER) | SVLFG-Beitrag über 5 ha | 6_betriebskosten (die Spanne steht dort heute nur als Alternative zu `svlfg_ber_je_ha_bis_5ha`) |
 | `bt-akh-pw-{unter-500, 500-1000, ab-1000}`, `bt-lohnkosten-stunde`, `bt-gehaltsanteil-pw-{200-500, 500-1000, ab-1000}`, `bt-aufwand-pw-{200-500, 500-1000, ab-1000}` (Stand 10, Datei `betrieb-organisation.json`) | `personalkosten()` großer Betriebe (nur Auskunft) | 6_betriebskosten |
 | `pk-foerderung-sn-pflanze-*` (9 Kennungen) | Ersatz für Thüringer Pflanzkosten (Spielannahme `sa-pflanzkosten-ersatz-sachsen`) | 6_betriebskosten, sobald Thüringer Werte fehlen bleiben |
 | `kpw-by-eigenlohn-satz` | Lohnsatz für Arbeitszeitbedarf | 6_betriebskosten |
@@ -64,7 +64,7 @@ Seit Stand 9 rechnet `jagdkosten()` mit einem Teil davon, gelesen aus den Kennza
 
 Nicht belegt (Stand 9, `jagdkosten()` rechnet sie nicht): Aufstellen eines gekauften Drückjagdbocks, Verpflegung und
 Organisation einer Gesellschaftsjagd jenseits des Hundegelds, Wildbretverwertung der Strecke, Kosten einer
-Niederwild-Treibjagd für den Veranstalter, tatsächliche Kirrfuttermenge unterhalb der erlaubten Höchstmenge.
+Niederwild-Treibjagd für den Veranstalter, tatsächliche Kirrfuttermenge in Thüringen (Bayern: 81 kg je Kirrung und Jahr).
 
 ## B. Zahlen, für die es keinen Beleg gibt (heute Spielannahme)
 
@@ -98,12 +98,12 @@ Niederwild-Treibjagd für den Veranstalter, tatsächliche Kirrfuttermenge unterh
 | Durchmessergrenze Schwachholz motormanuell | 20 cm | `sa-motormanuell-schwachholz-bhd` |
 | Unternehmerstundensätze Thüringen | bayerischer Eigenlohn | `sa-lohnsatz-eigenlohn` |
 | Wegedichte Kleinprivatwald Thüringen | Sachsen | `sa-wegedichte-ersatz` |
-| SVLFG-Berechnungseinheiten über 100 ha (Satzung: betriebsindividueller Nutzungssatz, Formel nicht in der Wissensbasis) | Satzungsformel 5–100 ha fortgesetzt, nicht unter 0,1037 BER/ha; Spanne 0,1037 BER/ha bis Satz bei 100 ha (Stand 10; 5–100 ha jetzt belegt, bis Stand 9 Satz bis 5 ha über `sa-svlfg-ber-ueber-5ha`) | `sa-svlfg-ber-ueber-100ha` |
+| Nutzungssatz (Hiebsatz) je Betrieb für den SVLFG-Beitrag über 100 ha; die Formel ist seit 23.12.2026 belegt (`nhb-svlfg-*`) | 5 Fm/ha, Spanne 4–7,2; Eingabe `nutzungssatz` | `sa-svlfg-ber-ueber-100ha` |
 | SVLFG-Formel und Grundbeitragsfaktor als Kennzahl-Felder (belegt, nur als Text) | Zahlenträger | `sa-svlfg-ber-formel`, `sa-svlfg-grundbeitrag` |
 | Bundesmittel-Kappung (20.000 €) und -Ausschluss (über 50.000 €) | nicht gerechnet (Steckbrief `svlfg-2026-beitrag-lbg-2025`, keine Kennzahl; erst weit über 1.600 ha erreichbar) | – |
 | SVLFG für vertraglich stillgelegten Wald (0,1000 BER/ha, `alltag-svlfg-ber-stillgelegt`) | nicht gerechnet; wie er mit der degressiven Formel zusammenwirkt, ist nicht belegt | – |
-| Grundsteuer A für Offenland (Wiesen, Lichtungen, Gewässer): Bewertungsfaktoren der landwirtschaftlichen Nutzung, des Geringst- und Unlands, der Wasserflächen; Zuordnung von Blößen und Lichtungen | nicht gerechnet; `grundsteuer()` rechnet nur die übergebene Waldfläche mit dem forstlichen Faktor | – |
-| Jahresarbeitsstunden je Vollarbeitskraft; Personalbedarf unter 200 ha | nicht gerechnet; `personalkosten()` liefert Stunden und Kosten, keine Kopfzahl | `sa-personal-tbn-klassen` |
+| Grünland- und Ackerzahlen der Offenflächen; Zuordnung von Blößen und Lichtungen im Kataster (Bewertungsfaktoren seit 23.12.2026 belegt, `nhb-grst-*`) | nur auf Angabe (`nichtwald`), Zahl 40 | `sa-grundsteuer-nichtwald` |
+| Personalbedarf unter 200 ha (Jahresstunden je Kraft seit 23.12.2026 belegt) | nicht gerechnet | `sa-personal-tbn-klassen` |
 | Beitrag Thüringer Forstbetriebsgemeinschaften | FBG Vogtland | `sa-fbg-beitrag-ersatz` |
 | Holzverkaufsprovision (Standardsatz) | muss von außen kommen | – |
 | Antragsweg Waldumweltmaßnahmen | Auszahlungsantrag mit dem Sammelantrag; Erstanträge seit 2026 nicht möglich (eine Quelle, nicht gegengeprüft) | `sa-foerderung-programmstand-2026` |
@@ -113,13 +113,12 @@ Niederwild-Treibjagd für den Veranstalter, tatsächliche Kirrfuttermenge unterh
 | Zaunkosten Thüringen, Kostenstand heute (Rotwildzaun seit 22.12.2026 als Schätzung über `nl-zaun-rot-zu-reh-faktor`) | Graf 2020 (netto), Spanne bis LWF 2022 | `sa-zaun-kosten` |
 | Einzelschutz mit Auf- und Abbau, heutiger Preisstand | Helfenstein 2016 (brutto) | `sa-einzelschutz-kosten` |
 | Hordengatter | FVA 2021 (Schätzung) | `sa-hordengatter-kosten` |
-| Waldbewertung junger Bestände (Alterswertfaktoren) | Abtriebswert | `sa-abtriebswert-vereinfacht` |
+| Waldbewertung junger Bestände: Umtriebszeit, Abtriebswert im Umtriebsalter, Kulturkosten (Alterswertfaktoren 2019 vorhanden) | Vermögen mit Abtriebswert; `bestandeswert` als Auskunft | `sa-abtriebswert-vereinfacht`, `sa-alterswertfaktor` |
 
 ## Ergänzung 23.12.2026 (Zusatzmodule, Erntezeit, Bestandeswert)
 
 Belegt, aber nicht im Parametersatz: `hk-hf-systemkosten-tragschlepper-2011`, `hk-cremer-stundensatz-forstspezialschlepper-2008`,
-`hk-lwf-gesamtlohnkosten-koerperschaftswald-bayern-2024` (Kostenvergleich der Erntezeit), `ve-mm-leistung-aufarbeitung-hgt`,
-`ve-mm-leistung-schlepper-bhd-{15, 20, 25, 30, 35}`, `ve-fva-produktivitaet-gebirgsharvester` (Erntezeit ohne Zusatzmodul);
+`hk-lwf-gesamtlohnkosten-koerperschaftswald-bayern-2024` (Kostenvergleich der Erntezeit), `ve-mm-leistung-schlepper-bhd-{15, 20, 25, 30, 35}`, `ve-fva-produktivitaet-gebirgsharvester` (Erntezeit ohne Zusatzmodul);
 Vorschlag Block 5_ernte_erloes.
 
 Nicht belegt:
@@ -128,3 +127,14 @@ Nicht belegt:
 - Maße einer üblichen Seillinie in Thüringen (Länge, Stützen, Fläche je Aufstellung).
 - Umtriebszeiten, Kulturkosten und Abtriebswerte im Umtriebsalter, wie sie Thüringer Gutachter ansetzen; Abschläge vom
   Bestandeswert auf den Marktpreis.
+
+## Ergänzung 23.12.2026 (Nachrecherche Holz und Betriebswirtschaft)
+
+Belegt, aber nicht im Parametersatz: `nh-harvester-mas-*`, `nh-forwarder-mas-*`, `nh-motormanuell-h-je-efm-*`, `nh-erntekosten-nds-*`
+(Vorschlag Block 5_ernte_erloes); `nhb-svlfg-*`, `nhb-grst-*`, `nhb-jahresstunden-*`, `nhb-stunden-je-ak-waldarbeiter-pw`,
+`nhb-ak-je-betrieb-pw-*`, `nhb-nutzung-pw-100-200ha` (6_betriebskosten); `nhb-kirrmenge-je-kirrung`.
+
+Nicht belegt:
+
+- Unternehmerpreise der Holzernte in Thüringen nach Durchmesser; Harvesterleistung im schwachen Holz außer einem Hieb.
+- Arbeitszeit für Laubholz bis 35 cm BHD (Belege von 0,12 bis 0,9 h/Efm).

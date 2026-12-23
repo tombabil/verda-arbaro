@@ -99,7 +99,9 @@ test('Betriebsebene mit Stockverkauf (45,1 % wie TBN gemischt): Reinertrag I kau
       `Zerlegung bisher ${holzTbn.toFixed(0)}), Ernte ${m.ernteJeHa.toFixed(0)} gegen 71, übriger Aufwand ${m.uebrigJeHa.toFixed(0)} gegen ` +
       `${z.wert('wm-tbn-pw-gemischt-aufwand-2024') - z.wert('wm-tbn-pw-gemischt-holzernte-2024')} €/ha`,
   );
-  assert.ok(m.reinertrag >= ohne.reinertrag - 1, 'Stockverkauf verschlechtert den Reinertrag des Prüfbetriebs nicht nennenswert');
+  // 23.12.2026: starkes Laubholz selbst zu ernten ist billiger geworden (sa-motormanuell-zeitkosten); der Stockverkauf
+  // liegt jetzt 2 €/ha unter der eigenen Aufarbeitung (vorher 0,4 darüber). Grenze deshalb −3 statt −1.
+  assert.ok(m.reinertrag >= ohne.reinertrag - 3, 'Stockverkauf verschlechtert den Reinertrag des Prüfbetriebs nicht nennenswert');
   assert.ok(Math.abs(m.verkauf - ohne.verkauf) < 1e-6 * ohne.verkauf, 'gleiche Menge');
   // Stand 10: Band um +10,5 €/ha verschoben (SVLFG nach Satzungsformel, −10,51 €/ha Fixkosten bei 250 ha); bis Stand 9 [12, 20].
   bekannteAbweichung(m.reinertrag, [50, 130], [22, 31], 'Reinertrag I Prüfbetrieb mit Stockverkauf gegen Spanne der Wissensbasis');
