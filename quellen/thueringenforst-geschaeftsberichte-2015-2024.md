@@ -83,3 +83,28 @@ Lageberichte aller zehn Jahrgänge erneut gelesen. Seitenangaben sind PDF-Seiten
 - **Personal nach TV-Forst (Forstwirte, Maschinenführer, Forstwirtschaftsmeister), aktiver Bestand ohne Altersteilzeit-Freistellung und ohne Auszubildende, jeweils 31.12.:** 2015 574; 2016 569; 2017 546; 2018 517; 2019 494; 2020 476; 2021 459; 2022 463; 2023 455; 2024 463 (Personaltabellen: 2015 S. 57; 2016 S. 32; 2018 S. 23 mit Vorjahr; 2019 S. 21; 2020 S. 23; 2021 S. 21; 2022 S. 10; 2023 S. 14; 2024 S. 18). Die Spaltenfolge (Berichtsjahr vor oder nach Vorjahr) wechselt zwischen den Jahrgängen; die Zuordnung oben ist über die Überschneidungen geprüft. Personalaufwand je Waldarbeiter oder Leistung je Waldarbeiter in Fm nennen die Berichte nicht.
 - **Beförsterter Privat- und Körperschaftswald, Holzernte unter Beteiligung der Anstalt (Fm ohne NvD):** Körperschaftswald 2019 378.533, 2020 498.164, 2021 533.500, 2022 551.200, 2023 677.200, 2024 495.100; Privatwald 2019 616.628, 2020 875.353, 2021 1.087.300, 2022 1.164.800, 2023 1.472.300, 2024 1.194.300 (Berichte 2019 S. 25; 2020 S. 27; 2021 S. 18; 2022 S. 8; 2023 S. 12; 2024 S. 16). Über die Anstalt verkauft wurden davon 2022 18 % (Körperschaftswald) bzw. 11 % (Privatwald) des Gesamteinschlags, 2023 16 % bzw. 8 % (2022 S. 11; 2023 S. 15).
 - **Maschinen:** 2020 wurden Bestellungen aus 2019 (Harvester/Forwarder, Gebirgsharvester, Böschungsmulcher, 66 Fahrzeuge) im Umfang von rund 4,0 Mio. € ausgeliefert (2020 S. 32).
+
+## Ergänzung 23.12.2026: Personal nach Statusgruppen, Alter, Belastung
+
+Aktive Beschäftigte am 31.12. ohne Ausbildung, TV-Forst (Waldarbeiter) / TV-L (Angestellte) / Beamte, zusammen:
+
+- 2015: 574 / 283 / 440, zusammen 1.297, ohne 114 Personen in der Freistellungsphase der Altersteilzeit (Bericht 2015, PDF-S. 57, Tab. 1)
+- 2016: 569 / 295 / 429, zusammen 1.293 (Bericht 2016, PDF-S. 32)
+- 2017: 546 / 307 / 417, zusammen 1.270 (Berichte 2017 und 2018, Personaltabelle)
+- 2018: 517 / 315 / 409, zusammen 1.241 (Bericht 2018, PDF-S. 23)
+- 2019: 494 / 349 / 396, zusammen 1.239 (Bericht 2019, PDF-S. 21)
+- 2020: 476 / 382 / 384, zusammen 1.242 (Bericht 2020, PDF-S. 23)
+- 2021: 459 / 406 / 364, zusammen 1.229 (Bericht 2021, PDF-S. 21)
+- 2022: 463 / 440 / 351, zusammen 1.254 (Bericht 2022, PDF-S. 10)
+- 2023: 455 / 487 / 325, zusammen 1.267 (Bericht 2024, PDF-S. 18)
+- 2024: 463 / 534 / 304, zusammen 1.301 (Bericht 2024, PDF-S. 18)
+
+Weitere Angaben:
+
+- Altersgruppen der Beamten am 31.12.2015: 21–30 Jahre 11, 31–40 43, 41–50 140, 51–60 236, über 60 22; TV-L 36, 67, 49, 101, 16 (Bericht 2015, PDF-S. 42, Grafik).
+- Frauenanteil im gehobenen Dienst 2014 18,7 %, 2015 18,3 %; höherer Dienst 20,9 und 23,6 % (Bericht 2015, PDF-S. 42, Grafik).
+- Revierzahl: zum 1.1.2015 vier Reviere aufgelöst, eines neu gebildet, danach 279 (Bericht 2015, PDF-S. 55).
+- Personalziel 2015: 1.107 Bedienstete, weiterer Abbau um etwa 15 % (Bericht 2015, PDF-S. 57).
+- 2016: Die besten Absolventen des Anwärterdienstes wechselten mehrfach in Nachbarländer, in denen sofort verbeamtet wird (Bericht 2016, PDF-S. 35). 2021 nennt der Bericht bessere Bedingungen anderswo: Dienstwagen mit privater Mitbenutzung, Verbeamtung, höheres Entgelt (Bericht 2021, PDF-S. 30).
+- 2020 schlossen zehn Anwärter ab; neun wurden unbefristet, einer befristet in ein Beschäftigungsverhältnis übernommen (Bericht 2020, PDF-S. 27).
+- Belastung: 2018 Überstunden, Umsetzungen, Abordnungen (Bericht 2018, PDF-S. 3); 2020 alle Beschäftigten an der Belastungsgrenze (Bericht 2020, PDF-S. 4), Zusatzpersonal aus jährlich 4 Mio. € (PDF-S. 23); 2021 Revierleiter weit über den Grenzen zumutbarer Arbeitsbelastung (Bericht 2021, PDF-S. 9), längere Krankheitsausfälle und mehr Anträge auf vorzeitigen Ruhestand (PDF-S. 30).

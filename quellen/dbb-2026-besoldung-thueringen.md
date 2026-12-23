@@ -26,4 +26,4 @@ Grundgehälter des gehobenen Dienstes in Thüringen (Näherung für beamtete Rev
 
 ## Grenzen
 
-Darstellung des dbb, nicht das Gesetzblatt. In welcher Besoldungsgruppe Thüringer Revierleiter stehen, ist nicht belegt.
+Darstellung des dbb, nicht das Gesetzblatt. Welche Besoldungsgruppen für Revierleiter in Frage kommen, zeigen die Stellenpläne bis 2010 (`tfm-2000-2010-haushaltsplaene-ep09-forst`).

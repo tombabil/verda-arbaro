@@ -19,11 +19,12 @@ Dauer, Inhalt und Prüfung der Forstwirtausbildung.
 
 ## Kernaussagen (eigene Worte)
 
-- § 2: Die Ausbildung dauert drei Jahre.
+- § 2 Abs. 1: Die Ausbildung dauert drei Jahre.
+- § 2 Abs. 2: Wer ein anzurechnendes Berufsgrundbildungsjahr absolviert hat, beginnt im zweiten Ausbildungsjahr.
 - § 4: Ausbildungsberufsbild, darunter Holzernte, Forsttechnik, Naturschutz und Jagdbetrieb.
 - § 8: Zwischenprüfung.
 - § 9: Abschlussprüfung praktisch (drei Aufgaben, höchstens sechs Stunden) und schriftlich (120, 120 und 60 Minuten).
 
 ## Grenzen
 
-Regelt die Ausbildung, nicht die Befugnisse im Beruf.
+Regelt die Ausbildung, nicht die Befugnisse im Beruf. Verkürzungen nach dem Berufsbildungsgesetz sind nicht erfasst.

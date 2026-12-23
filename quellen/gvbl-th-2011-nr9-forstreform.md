@@ -29,3 +29,12 @@ Ursprünglicher Wortlaut des Errichtungsgesetzes der Landesforstanstalt, in Kraf
 ## Grenzen
 
 Präambeln sind Programmsätze, keine vollziehbaren Pflichten. Ob die Präambel in späteren Fassungen unverändert geblieben ist, wurde nicht geprüft; das amtliche Landesrechtsportal lieferte beim Abruf keinen lesbaren Text.
+
+## Ergänzung 23.12.2026: Personal und Aufhebung des Forstfachhochschulgesetzes
+
+- § 15 (S. 279): Die Landesforstanstalt besitzt Dienstherrnfähigkeit und Tariffähigkeit; sie kann also Beamte haben und Tarifverträge schließen.
+- § 17 Abs. 1 (S. 279): Die Beamten der Landesanstalt und der Forstämter wurden mit Inkrafttreten am 1.1.2012 Beamte der Landesforstanstalt; das Land trägt für sie weiter Beihilfe und Versorgung.
+- § 17 Abs. 2: Arbeits- und Ausbildungsverhältnisse gingen über; die Tarifverträge des Landes gelten weiter, solange die Anstalt keine eigenen schließt.
+- § 17 Abs. 5: Rückkehrrecht zum Land, falls die Anstalt aufgelöst oder mehrheitlich privatisiert wird.
+- § 2 Abs. 4: Zu den hoheitlichen Aufgaben gehören unter anderem der Forstschutz und die Laufbahnausbildung (Nr. 1, 8, 12, 13).
+- Art. 23 (S. 287) hebt das Thüringer Forstfachhochschulgesetz vom 23. März 1994 (GVBl. S. 320), geändert am 18. Dezember 2002 (GVBl. S. 480), auf.
