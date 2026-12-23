@@ -19,45 +19,45 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 840**, davon 278 mit Vorrang; 346 mit DOI, 83 mit ISBN, 105 mit freier Fassung.
+**Werke gesamt: 859**, davon 286 mit Vorrang; 351 mit DOI, 83 mit ISBN, 109 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
-| Waldbau, Dauerwald und Plenterwald | 47 | 10 |
-| Wachstum, Ertrag, Standort und Relief | 32 | 4 |
-| Boden, Wasser und Kohlenstoff | 36 | 11 |
+| Waldbau, Dauerwald und Plenterwald | 49 | 11 |
+| Wachstum, Ertrag, Standort und Relief | 34 | 6 |
+| Boden, Wasser und Kohlenstoff | 44 | 14 |
 | Störungen: Käfer, Sturm, Dürre, Klima | 43 | 14 |
-| Wild, Jagd, Verbiss und Schäle | 254 | 109 |
+| Wild, Jagd, Verbiss und Schäle | 255 | 109 |
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 92 | 35 |
-| Vögel, Klanglandschaft und akustisches Monitoring | 22 | 3 |
-| Arten, Totholz, Naturschutz und Rewilding | 126 | 40 |
+| Vögel, Klanglandschaft und akustisches Monitoring | 25 | 5 |
+| Arten, Totholz, Naturschutz und Rewilding | 129 | 40 |
 | Recht, Betrieb, Ökonomie und Holzernte | 108 | 18 |
 | Amtliche Dokumente, Daten und Landesrecht | 80 | 34 |
 
 | Nachweis | Werke |
 |---|---:|
-| verifiziert | 441 |
-| teilweise bestätigt | 296 |
-| unbestätigt | 103 |
+| verifiziert | 448 |
+| teilweise bestätigt | 303 |
+| unbestätigt | 108 |
 
 | Hindernis | Werke |
 |---|---:|
 | Bezahlschranke | 246 |
-| nur gedruckt | 155 |
-| frei, von Hand abrufbar | 247 |
+| nur gedruckt | 156 |
+| frei, von Hand abrufbar | 259 |
 | nicht veröffentlicht | 47 |
-| Zugang ungeklärt | 145 |
+| Zugang ungeklärt | 151 |
 
 | Typ | Werke |
 |---|---:|
 | amtlich | 123 |
-| bericht | 80 |
+| bericht | 83 |
 | buch | 87 |
 | buchkapitel | 20 |
-| datensatz | 19 |
+| datensatz | 20 |
 | dissertation | 22 |
 | sonstiges | 50 |
-| zeitschriftenartikel | 439 |
+| zeitschriftenartikel | 454 |
 
 ## Legende
 
@@ -95,6 +95,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1016/j.fecs.2023.100140.
   Anmerkung: Nur Titel, Autoren und Lizenz geprüft; Inhalt nicht gelesen.
   Suche: `"Tree sapling vitality and recovery following the unprecedented 2018 drought in central Europe" Beloiu Schwenke 2023` · Kennung: `beloiu-schwenke-2023-baeumchen-duerre-2018`
+- **Bolte, A. (1999):** Canopy thinning, light climate and distribution of Calamagrostis epigejos (L.) Roth in a Scots pine forest (Pinus sylvestris L.). *Verhandlungen der Gesellschaft für Ökologie 29, 9–18*.
+  Hindernis: nur gedruckt (Kein freier Volltext gefunden; Bibliothek). Wofür: Gemessene Lichtschwelle des Land-Reitgrases unter Kiefer.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis in Rebele 2014, Tuexenia 34.
+  Suche: `"Canopy thinning, light climate" Bolte Verhandlungen Gesellschaft für Ökologie 29` · Kennung: `bolte-1999-landreitgras-lichtklima`
 - **Bolte, Andreas; Höhl, M.; Hennig, Petra; Schad, Tobias; Kroiher, Franz; Seintsch, Björn; Englert, Hermann; Rosenkranz, Lydia (2021):** Zukunftsaufgabe Waldanpassung. *AFZ-DerWald*, Heft 4/2021: 12–16.
   Hindernis: Bezahlschranke (Fachzeitschrift, Heftarchiv kostenpflichtig). Wofür: Herleitung der 2,85 Mio. ha Risikobestände (Fichte, Buche), der nötigen Umbaufläche von rund 100.000 ha je Jahr und der Kosten bis 2050 (14–43 Mrd. €), die im Thünen Working Paper 306 nur übernommen werden.
   Nachweis: teilweise bestätigt – Zitiert im UBA-Indikator FW-R-1 (Fußnote 118) und in Thünen Working Paper 306 (Bolte et al. 2026), Literaturverzeichnis.
@@ -156,6 +160,17 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Zugang ungeklärt (Zusatzmaterial nur auf der Verlagsseite; diese verweigerte am 21.12.2026 den automatisierten Abruf (HTTP 403). Wiley-Zusatzmaterial ist üblicherweise ohne Abonnement herunterladbar; von Hand prüfen. Artikel selbst ist ausgewertet.). Wofür: Artweise Koeffizienten (Tab. S4) der logistischen Einzelbaum-Mortalitätsmodelle aus ln(BHD) und relativem Grundflächenzuwachs für 18 Arten, darunter Buche, Fichte, Tanne, Eiche, Esche, Hainbuche – Kern der Sterbefunktion im Einzelbaummodell. Lizenz des Zusatzmaterials prüfen; bei Verlags-Copyright nur Form und Einzelwerte übernehmbar.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1002/eap.1668; Hinweis auf Supporting Information im Artikel S. 540.
   Suche: `"How to kill a tree" Hülsmann 2018 eap1668 Appendix S1 Supporting Information` · Kennung: `huelsmann-2018-mortalitaetsmodelle-anhang-s1`
+- **Schorn, Markus Erhard; Bauhus, Jürgen; Wirth, Christian; Rüger, Nadja (2026):** Repeated large-scale forest inventory data from an unmanaged European beech forest at Hainich National Park, Germany (Datensatz).
+  freie Fassung <https://hdl.handle.net/21.11116/0000-0013-7F1B-0>
+  Hindernis: frei, von Hand abrufbar (Ablage bei der Max-Planck-Gesellschaft weist automatische Abrufe ab (403)). Wofür: Einzelbaumdaten der 28-ha-Fläche für eigene Auswertung: Mortalität, Einwuchs, Totholzzustand.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1038/s41597-026-08215-x.
+  Anmerkung: Kennung nur aus einem Suchtreffer bekannt; beim Laden prüfen.
+  Suche: `"Hainich" "Repeated large-scale forest inventory data" Schorn 2026` · Kennung: `schorn-2026-hainich-inventur-datensatz`
+- **Schorn, Markus Erhard; Bauhus, Jürgen; Wirth, Christian; Rüger, Nadja (2026):** Repeated large-scale forest inventory data from an unmanaged European beech forest at Hainich National Park, Germany. *Scientific Data* 13(1): Artikel 1247.
+  DOI [10.1038/s41597-026-08215-x](<https://doi.org/10.1038/s41597-026-08215-x>) · ISSN 2052-4463 · freie Fassung <https://www.nature.com/articles/s41597-026-08215-x>
+  Hindernis: frei, von Hand abrufbar (frei (CC BY 4.0), aber robots.txt des Verlags schließt automatische Abrufe aus). Wofür: Sterberaten nach Baumart und Durchmesser vor und nach der Dürre in einem Thüringer Buchennaturwald; stehend oder liegend, ganz oder gebrochen: Eichung von Mortalität und Totholzbildung.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1038/s41597-026-08215-x.
+  Suche: `"Hainich" "Repeated large-scale forest inventory data" Schorn 2026` · Kennung: `schorn-2026-hainich-wiederholungsinventur`
 - **Thüringer Landesamt für Bodenmanagement und Geoinformation (TLBG) (2026):** README Höhendaten 2020–2025 (Begleitdatei zum Download von DGM1 und DOM1).
   freie Fassung <https://geoportal.geoportal-th.de/hoehendaten/Uebersichten/README_Hoehendaten_2020-2025.pdf>
   Hindernis: frei, von Hand abrufbar (Server lieferte am 23.12.2026 nur eine Ausfallseite). Wofür: Rasterweite, Kachelgröße, Höhengenauigkeit und Flugjahre des DGM1.
@@ -165,11 +180,20 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
 
 ### Boden, Wasser und Kohlenstoff
 
+- **Aljes, Maria; Küchler, Philipp (2024):** Waldmoore in Hessen (Abschlussbericht). Nordwestdeutsche Forstliche Versuchsanstalt.
+  Hindernis: Zugang ungeklärt (Adresse https://www.nw-fva.de/fileadmin/nwfva/publikationen/pdf/Abschlussbericht_Waldmoore-in-Hessen.pdf liefert 404). Wofür: Stückkosten von Stauen und Plomben, Bauweisen, Wasserstände in Mittelgebirgsmooren.
+  Nachweis: unbestätigt.
+  Suche: `auf nw-fva.de nach „Waldmoore in Hessen“ suchen oder dort anfragen` · Kennung: `nw-fva-waldmoore-hessen-abschlussbericht`
 - **Badoux, Alexandre; Jeisy, Michel; Kienholz, Hans; Lüscher, Peter; Weingartner, Rolf; Witzig, Jonas; Hegg, Christoph (2006):** Influence of storm damage on the runoff generation in two sub-catchments of the Sperbelgraben, Swiss Emmental. *European Journal of Forest Research* 125(1): 27–41.
   DOI [10.1007/s10342-005-0102-6](<https://doi.org/10.1007/s10342-005-0102-6>)
   Hindernis: frei, von Hand abrufbar (Freie Fassung im Repositorium der Universität Bern hinter einer Bot-Prüfung; nicht automatisch abrufbar). Wofür: Gemessene Abflussbildung nach Sturmschaden (Lothar) im klassischen Emmentaler Waldvergleichsgebiet; Wirkung von Windwurf und Räumung auf Hochwasser.
   Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10342-005-0102-6.
   Suche: `"Influence of storm damage on the runoff generation" Sperbelgraben Badoux` · Kennung: `badoux-2006-sturmschaden-sperbelgraben`
+- **Bring, Arvid; Thorslund, Josefin; Rosén, Lars; Tonderski, Karin; Åberg, Charlotte; Envall, Ida; Laudon, Hjalmar (2022):** Effects on groundwater storage of restoring, constructing or draining wetlands in temperate and boreal climates: a systematic review. *Environmental Evidence* 11(1): 38.
+  DOI [10.1186/s13750-022-00289-5](<https://doi.org/10.1186/s13750-022-00289-5>) · ISSN 2047-2382 · freie Fassung <https://doi.org/10.1186/s13750-022-00289-5>
+  Hindernis: frei, von Hand abrufbar (frei lesbar, automatischer Abruf durch robots.txt untersagt). Wofür: Gemessene Grundwasseranhebung nach Grabenverschluss in Abhängigkeit vom Abstand; Trennung nach Torf und Mineralboden.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1186/s13750-022-00289-5.
+  Suche: `Zusammenfassung, Ergebnisteil und Zusatzdateien; nach „mineral soil“ suchen` · Kennung: `bring-2022-feuchtgebiete-grundwasser`
 - **Deutsche Vereinigung für Wasserwirtschaft, Abwasser und Abfall (DWA), Arbeitsgruppe HW-4.3 „Dezentraler Hochwasserschutz“ (2015):** Merkblatt DWA-M 550: Dezentrale Maßnahmen zur Hochwasserminderung. Hennef: DWA.
   ISBN 978-3-88721-262-9 · DNB <https://d-nb.info/1078444129>
   Hindernis: Bezahlschranke (Kostenpflichtiges Regelwerk (Ladenpreis laut DNB 97 €); laut DNB auch eine Ausgabe 2022 (IDN 1270400584)). Wofür: Deutsches Regelwerk mit Wirksamkeitseinschätzung dezentraler Maßnahmen einschließlich Wald und Wegen; Abgleich der Schwellenwerte (2–3 mm).
@@ -210,6 +234,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: frei, von Hand abrufbar (Repositorium liefert bei automatischem Abruf nur eine Skriptseite statt der PDF-Datei; im Browser vermutlich frei). Wofür: Belegt laut Seibert und Auerswald 2020, dass Wege und Wegseitengräben im Wald den Abfluss stärker prägen als die Bestandeszusammensetzung; Messungen vor und nach Grabenrückbau.
   Nachweis: teilweise bestätigt – Literaturliste Seibert und Auerswald 2020, Kap. 6, Nr. 67 (doi:10.1007/978-3-662-61033-6); Repositoriumseintrag Universität Mainz (Titelblatt über Suchmaschine gesichtet).
   Suche: `Tempel 2006 Abflussverhalten Gräfenbach Soonwald Dissertation Mainz` · Kennung: `tempel-2006-diss-graefenbach-soonwald`
+- **Tong, Cheuk Hei Marcus; Nilsson, Mats B.; Drott, Andreas; Peichl, Matthias (2022):** Drainage Ditch Cleaning Has No Impact on the Carbon and Greenhouse Gas Balances in a Recent Forest Clear-Cut in Boreal Sweden. *Forests* 13(6): 842.
+  DOI [10.3390/f13060842](<https://doi.org/10.3390/f13060842>) · ISSN 1999-4907 · freie Fassung <https://doi.org/10.3390/f13060842>
+  Hindernis: frei, von Hand abrufbar (frei lesbar, der Verlag weist automatische Abrufe ab (403)). Wofür: Gemessene Grundwasserabsenkung durch Grabenräumung auf Mineralboden, also der Umkehrfall zum Grabenverschluss.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.3390/f13060842.
+  Suche: `Ergebnisteil „water table“` · Kennung: `tong-2022-grabenraeumung-kahlflaeche`
 - **Wenzel, Robert; Reinhardt-Imjela, Christian; Schulte, Achim; Bölscher, Jens (2014):** The potential of in-channel large woody debris in transforming discharge hydrographs in headwater areas (Ore Mountains, Southeastern Germany). *Ecological Engineering* 71: 1–9.
   DOI [10.1016/j.ecoleng.2014.07.004](<https://doi.org/10.1016/j.ecoleng.2014.07.004>)
   Hindernis: Bezahlschranke (Elsevier; laut OpenAlex keine freie Fassung). Wofür: Einzige Feldmessung mit künstlicher Hochwasserwelle zu Totholz im Bach in einem Mittelgebirge nahe Thüringen (Spitzenminderung etwa 2 %, sekundär).
@@ -1060,6 +1089,14 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: nur gedruckt. Wofür: Thüringer Daten zu Waschbären an Uhu- und Greifvogelhorsten (Zahl kontrollierter Horste, Brutausfall).
   Nachweis: teilweise bestätigt – Literaturverzeichnis Görner 2011, Beitr. Jagd- u. Wildforsch. 36, S. 518, https://www.zobodat.at/pdf/Beitr-Jagd-Wildforschung_36_0515-0519.pdf.
   Suche: `"Haben Waschbären (Procyon lotor) einen Einfluss auf den Reproduktionserfolg heimischer Vögel" Görner` · Kennung: `goerner-2009-waschbaer-reproduktionserfolg-voegel`
+- **Singer, D.; Kamp, J.; Hondong, H.; Schuldt, A.; Hagge, J. (2025):** Diel and seasonal vocal activity patterns revealed by passive acoustic monitoring suggest expert recommendations for breeding bird surveys need adjustment. *Journal of Ornithology 167, 165–180*.
+  Hindernis: frei, von Hand abrufbar (Verlagsseite per robots.txt für den automatischen Abruf gesperrt; Aufsatz und Ergänzungsmaterial von Hand laden). Wofür: Gemessener Tages- und Jahresgang der Waldvogelstimmen; Aufsatz samt Ergänzungsmaterial.
+  Nachweis: verifiziert – Crossref-Metadaten https://api.crossref.org/works/10.1007/s10336-025-02307-y.
+  Suche: `doi 10.1007/s10336-025-02307-y` · Kennung: `singer-2025-diel-seasonal-vocal-activity`
+- **Suva (o. J.):** Schallpegeltabelle für die Forstwirtschaft (Suva 86291).
+  Hindernis: frei, von Hand abrufbar (PDF-Dateien per robots.txt gesperrt; im Browser frei). Wofür: Pegel von Harvester, Forwarder und Motorsäge.
+  Nachweis: teilweise bestätigt – Downloadseite https://www.suva.ch/86291.dfi; PDF nicht gelesen.
+  Suche: `suva.ch 86291` · Kennung: `suva-86291-schallpegeltabelle-forst`
 - **Südbeck, Peter (Hrsg.) (2025):** Methodenstandards zur Erfassung der Brutvögel Deutschlands. 1. überarbeitete Auflage. Münster: Dachverband Deutscher Avifaunisten e. V.
   ISBN 978-3-9819703-3-3 · DNB <https://d-nb.info/1350741620>
   Hindernis: nur gedruckt (Bezug über den DDA-Schriftenversand). Wofür: Erfassungszeiten, Gesangsperioden und Tageszeiten je Brutvogelart.
@@ -1622,6 +1659,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – DNB https://d-nb.info/1036598942 (2. Auflage „Dauerwaldwirtschaft“ 1921 als Folgeausgabe belegt).
   Anmerkung: Aus Bündel aufgelöst. Zeitschriftenaufsatz selbst in keiner abgefragten Quelle bestätigt; Band (vermutlich 52) und Seiten nicht ermittelt. Vollständiger Titel möglicherweise mit Untertitel zu Bärenthoren – nicht geprüft.
   Suche: `Möller 1920 "Kieferndauerwaldwirtschaft" "Zeitschrift für Forst- und Jagdwesen"` · Kennung: `moeller-1920-kieferndauerwaldwirtschaft`
+- **N. N. (o. J.):** Canopy effects on vegetation caused by harvesting and regeneration treatments. *European Journal of Forest Research*.
+  Hindernis: Zugang ungeklärt (Verlag per robots.txt gesperrt; Autoren, Jahr und doi nicht geprüft). Wofür: Lichtschwelle für Reitgras und Begleitvegetation nach Auflichtung.
+  Nachweis: unbestätigt – Hinweis des Koordinators nach Suchtreffer.
+  Suche: `"Canopy effects on vegetation caused by harvesting and regeneration treatments"` · Kennung: `canopy-effects-vegetation-regeneration-treatments`
 - **Pausch, Reinhard (2005):** Ein System-Ansatz zur Darstellung des Zusammenhangs zwischen Waldstruktur, Arbeitsvolumen und Kosten in naturnahen Wäldern Bayerns. Wissenschaftszentrum Weihenstephan der TU München; Bayerische Landesanstalt für Wald und Forstwirtschaft (LWF). München: Frank. (Forstliche Forschungsberichte München Nr. 199).
   ISBN 978-3-933506-30-6 · DNB <https://d-nb.info/979220467> · Fundort <https://d-nb.info/979220467>
   Hindernis: nur gedruckt (Schriftenreihe, Bibliothek). Wofür: Holzerntekosten im Dauerwald; bei Knoke einzige Quelle für höhere Erntekosten.
@@ -1871,6 +1912,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Bezahlschranke (Wiley). Wofür: Modellierte Zunahme von Jahres- und 10-jährlichen Hochwassern durch Forstwege (bisher nur sekundär: +2,2–9,5 % bzw. +2,9–12,2 %).
   Nachweis: verifiziert – Crossref-Suche, DOI 10.1002/1096-9837(200102)26:2<115::aid-esp166>3.0.co;2-o.
   Suche: `La Marche Lettenmaier 2001 forest roads flood flows Deschutes` · Kennung: `lamarche-lettenmaier-2001-forstwege-hochwasser`
+- **Macher, Christian (2008):** Wenn Bäumen das Wasser bis zum Hals steht. *LWF aktuell*, Heft 66.
+  Hindernis: Zugang ungeklärt (Adresse bei lwf.bayern.de liefert 404). Wofür: Umfrage unter bayerischen Forstleuten zur Dauer, die Buche und Fichte Überflutung aushalten.
+  Nachweis: unbestätigt.
+  Suche: `LWF aktuell 66 (2008)` · Kennung: `macher-2008-baeume-hochwassertoleranz`
 - **Niedersächsische Landesforsten (NLF) (o. J.):** Bodenschutzmerkblatt der Niedersächsischen Landesforsten (Titel und Jahr nicht ermittelt).
   Hindernis: nicht veröffentlicht (Betriebsinterne Vorgabe; im Netz nicht gefunden, nur in der LÖWE-Bilanz 2016 erwähnt). Wofür: Höchste tolerierbare Spurtiefe je der vier Befahrungsrisikostufen und Abbruchregeln im Landeswald Niedersachsen; Vorlage für Befahrbarkeitsklassen und Abbruchwahrscheinlichkeit in der Simulation (Eintrag verfahren/feinerschliessung-richtlinien-laendervergleich).
   Nachweis: teilweise bestätigt – Erwähnt in: Niedersächsische Landesforsten (2016), 25 Jahre ökologische Waldentwicklung, Aus dem Walde Heft 60, S. 15 und S. 67, https://www.ml.niedersachsen.de/download/109760/.
@@ -1889,6 +1934,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Zugang ungeklärt (Zeitschrift der WSL; freie Fassung nicht geprüft). Wofür: Methode, abflussbildende Waldflächen zu erkennen und Maßnahmen zu verorten (Pfälzerwald); Hintergrund der rheinland-pfälzischen Praxis.
   Nachweis: teilweise bestätigt – Literaturverzeichnis in Müller 2024, Mitteilungen FAWF Nr. 90/23 (https://repository.publisso.de/resource/frl:6483926/data).
   Suche: `Schüler 2006 flood-generating forest areas Forest Snow Landscape Research 80` · Kennung: `schueler-2006-hochwasserentstehung-waldflaechen-fslr`
+- **Schütz, Jean-Philippe; Götz, Michael; Schmid, Willi; Mandallaz, Daniel (2006):** Vulnerability of spruce (Picea abies) and beech (Fagus sylvatica) forest stands to storms and consequences for silviculture. *European Journal of Forest Research* 125(3): 291–302.
+  DOI [10.1007/s10342-006-0111-0](<https://doi.org/10.1007/s10342-006-0111-0>) · ISSN 1612-4669
+  Hindernis: Zugang ungeklärt (nicht geöffnet; Zugang nicht geprüft). Wofür: Einfluss der Entfernung zum Waldrand auf Sturmschäden nach Lothar; bisher nur sekundär belegt.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1007/s10342-006-0111-0.
+  Suche: `Titel und „Mandallaz“; nach „forest edge“ suchen` · Kennung: `schuetz-2006-sturmanfaelligkeit-lothar`
 - **Sohn, Julia A.; Saha, Somidh; Bauhus, Jürgen (2016):** Potential of forest thinning to mitigate drought stress: A meta-analysis. *Forest Ecology and Management* 380: 261–273.
   DOI [10.1016/j.foreco.2016.07.046](<https://doi.org/10.1016/j.foreco.2016.07.046>)
   Hindernis: Bezahlschranke. Wofür: Wie lange und wie stark Durchforstung Wasserversorgung und Trockenresistenz verbessert; Abklingzeit für die Simulation.
@@ -2066,6 +2116,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Forstbetrieb Schnaittenbach, Einsatz von Hundeführern 2025/2026 https://www.baysf.de/system/files/doc/forstbetrieb-schnaittenbach-einsatz-hundefuehrer.pdf.
   Anmerkung: Jahr und Fassung nicht ermittelt.
   Suche: `Bayerische Staatsforsten "Jagdnutzungsanweisung" JNA Anhang 5 Hunde Entschädigung` · Kennung: `baysf-jna-jagdnutzungsanweisung`
+- **Biosphärengebiet Schwäbische Alb (2020):** Schwarzwildproblematik im Umfeld von Schutzgebieten, Forschungsbericht 2020, weitere Teile (Ergebnisse, Kapitel 6.5 Grünlandschäden).
+  Hindernis: Zugang ungeklärt (Gelesen ist nur Teil 1 mit den Methoden; Fundort des Ergebnisteils nicht ermittelt). Wofür: Wühlschäden auf Grünland am Waldrand: Fläche, Jahreszeit, Entfernung zum Wald.
+  Nachweis: teilweise bestätigt – Inhaltsverzeichnis und Kapitel 5.6 von Teil 1, https://biosphaerengebiet-alb.de/fileadmin/projekte/Naturschutz_Schwarzwild/Forschungsbericht_Schwarzwildproblematik_2020_Teil_1.pdf.
+  Suche: `Forschungsbericht Schwarzwildproblematik 2020 Biosphärengebiet Schwäbische Alb Teil 2` · Kennung: `wfs-schwarzwildproblematik-schutzgebiete-teil-2`
 - **Bonenfant, Christophe; Gaillard, Jean-Michel; Klein, François; Loison, Anne (2002):** Sex- and age-dependent effects of population density on life history traits of red deer Cervus elaphus in a temperate forest. *Ecography* 25: 446–458.
   DOI [10.1034/j.1600-0587.2002.250407.x](<https://doi.org/10.1034/j.1600-0587.2002.250407.x>) · Fundort <https://doi.org/10.1034/j.1600-0587.2002.250407.x>
   Hindernis: Zugang ungeklärt (Freie Fassung nicht gesucht/geprüft). Wofür: Kälber- und Jährlingsgewichte beim Rotwild (La Petite Pierre) in Abhängigkeit von der Dichte; Rotwild-Gegenstück zu pettorelli-2002 für den Körperweiser.
@@ -2841,6 +2895,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Zugang ungeklärt (Volltext bei der Suche nicht frei gefunden; Autorenliste unvollständig). Wofür: Methodenblätter mit Zeitbedarf je Kartierung (Brutvögel, Fledermäuse, Baumhöhlen); Grundlage für Gutachterkosten je Hektar im Spiel.
   Nachweis: teilweise bestätigt – Zitiert als Albrecht et al. 2014 in Hessen Mobil, Kartiermethodenleitfaden, 3. Fassung 2020; Heftnummer nur aus Suchergebnis.
   Suche: `"Leistungsbeschreibungen für faunistische Untersuchungen" Heft 1115` · Kennung: `albrecht-2015-leistungsbeschreibungen-faunistische-untersuchungen`
+- **Andrew, C.; Heegaard, E.; Gange, A. C.; Senn-Irlet, B. (2018):** Congruency in fungal phenology patterns across dataset sources and scales. *Fungal Ecology 32, 9–17*.
+  Hindernis: Zugang ungeklärt (Nicht gesucht). Wofür: Fruchtungszeit der Pilze in Europa.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis in Halbwachs 2018.
+  Suche: `"Congruency in fungal phenology patterns"` · Kennung: `andrew-2018-congruency-fungal-phenology`
 - **Anthes, Nils; Fartmann, Thomas; Hermann, Gabriel; Kaule, Giselher (2003):** Combining larval habitat quality and metapopulation structure – the key for successful management of pre-alpine Euphydryas aurinia colonies. *Journal of Insect Conservation* 7(3): 175–185.
   DOI [10.1023/A:1027330422958](<https://doi.org/10.1023/A:1027330422958>)
   Hindernis: Bezahlschranke (Verlagsseite kostenpflichtig). Wofür: Messbare Larvalhabitate, Mahdanteile und Metapopulationsabstände beim Goldenen Scheckenfalter.
@@ -3771,6 +3829,19 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: teilweise bestätigt – Literaturverzeichnis von Lehtonen et al. 2019, HESS 23: 1611–1631, https://doi.org/10.5194/hess-23-1611-2019.
   Anmerkung: Nur aus dem Literaturverzeichnis belegt; Sprache vermutlich überwiegend Finnisch mit englischer Zusammenfassung.
   Suche: `Eeronheimo 1991 Suometsien puunkorjuu Folia Forestalia 779` · Kennung: `eeronheimo-1991-forest-harvesting-peatlands`
+- **Jones; Wilson (2025):** Fünfjahresmessung an Holzbarrieren im Corvedale (Titel nicht im Original geprüft).
+  Hindernis: frei, von Hand abrufbar (Repositorium orca.cardiff.ac.uk/id/eprint/183365 weist den Abruf ab). Wofür: Haltbarkeit und nachlassender Rückhalt von Holzbarrieren über fünf Jahre.
+  Nachweis: unbestätigt.
+  Suche: `https://orca.cardiff.ac.uk/id/eprint/183365 von Hand öffnen` · Kennung: `jones-wilson-2025-leaky-barriers-corvedale`
+- **Kowalczyk (2019):** Ocena efektów kształtowania … (vollständiger Titel nicht geprüft). *Sylwan*.
+  Hindernis: frei, von Hand abrufbar (Datei 2019_02_111au.pdf bei agro.icm.edu.pl; Abruf endet in einer Weiterleitungsschleife). Wofür: Gemessene Wasserstände nach Kleinrückhalt in polnischen Wäldern.
+  Nachweis: unbestätigt.
+  Suche: `Sylwan 2019, Heft 2, S. 111 ff.; „mała retencja“` · Kennung: `kowalczyk-2019-mala-retencja-sylwan`
+- **Robichaud, P. R.; Wagenbrenner, J. W.; Brown, R. E.; Wohlgemuth, P. M.; Beyers, J. L. (2008):** Evaluating the effectiveness of contour-felled log erosion barriers as a post-fire runoff and erosion mitigation treatment in the western United States. *International Journal of Wildland Fire* 17(2): 255–273.
+  DOI [10.1071/wf07032](<https://doi.org/10.1071/wf07032>) · ISSN 1049-8001
+  Hindernis: frei, von Hand abrufbar (Fassung bei www.fs.usda.gov; robots.txt nicht abrufbar). Wofür: Messwerte zur Bremswirkung quer liegender Stämme am Hang.
+  Nachweis: verifiziert – Crossref https://api.crossref.org/works/10.1071/wf07032.
+  Suche: `Titel in Anführungszeichen und „Robichaud“` · Kennung: `robichaud-2008-konturstaemme`
 - **Schönauer, Marian (2022):** Prediction of forest soil trafficability by topography-based algorithms and in-situ test procedures. Dissertation, Georg-August-Universität Göttingen.
   DOI [10.53846/goediss-9099](<https://doi.org/10.53846/goediss-9099>) · freie Fassung <https://ediss.uni-goettingen.de/handle/11858/13918>
   Hindernis: frei, von Hand abrufbar (Repositorium eDiss hinter einer Bot-Prüfung (HTTP 403); im Browser frei). Wofür: Deutsche Feldversuche zu Spurtiefe, Eindringtiefe und Geländeindizes (DTW, TWI) in Laubbeständen; Schwellen für Befahrbarkeit nach Bodenfeuchte und Prüfverfahren vor Ort.
@@ -4146,6 +4217,10 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
 
 ### Vögel, Klanglandschaft und akustisches Monitoring
 
+- **Abrahams, C. (2019):** Comparison between lek counts and bioacoustic recording for monitoring Western Capercaillie.
+  Hindernis: frei, von Hand abrufbar (Verlag und Hochschulrepositorium für den automatischen Abruf gesperrt). Wofür: Rufzeiten des Auerhahns aus Dauertonaufnahmen.
+  Nachweis: teilweise bestätigt – Literaturverzeichnis in Ludwig u. a. 2023; Titel dort getrennt gesetzt, Ende nicht geprüft.
+  Suche: `Abrahams 2019 lek counts bioacoustic recording capercaillie` · Kennung: `abrahams-2019-auerhuhn-bioakustik`
 - **Bayerische Landesanstalt für Wald und Forstwirtschaft (2007):** Vogelmonitoring im bayerischen Staatswald (LWF Wissen 56), Ergebniskapitel. Freising. (LWF Wissen 56).
   Fundort <https://www.lwf.bayern.de/mam/cms04/service/dateien/w56-ergebnisse.pdf>
   Hindernis: frei, von Hand abrufbar (Kapitel-PDF lieferte beim Abruf 404; Zusammenfassungskapitel abrufbar). Wofür: Belegungsprozente von Vogelnistkästen im Wald nach Höhenlage und Bestandstyp.
@@ -4207,6 +4282,11 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Hindernis: frei, von Hand abrufbar (PDF bei zobodat.at hinter automatischer Bot-Prüfung (Anubis); von Hand im Browser frei abrufbar). Wofür: Einzige gefundene Thüringer Erhebung zu Kalktuffquellen (LRT 7220*): Zahl der untersuchten Quellen, Quellfauna, Gefährdung; für den Eintrag „Quellen und Quellfluren“ und den Quelltyp Kalktuffquelle in der Simulation.
   Nachweis: teilweise bestätigt – Titel, Autoren, Band und Seiten nach Suchergebnis und Dateiname bei zobodat (https://www.zobodat.at/pdf/Veroeff-Natmus-Erfurt_39_0133-0152.pdf); Volltext nicht geöffnet.
   Suche: `"Kalktuffquellen im Eichsfeld" Arndt 2020 Naturkundemuseum Erfurt 39` · Kennung: `arndt-2020-kalktuffquellen-eichsfeld`
+- **Bernardo, J. M.; Costa, A. M.; Bruxelas, S.; Teixeira, A. (2011):** Dispersal and coexistence of two non-native crayfish species (Pacifastacus leniusculus and Procambarus clarkii) in NE Portugal over a 10-year period.
+  Hindernis: frei, von Hand abrufbar (Hochschulrepositorium rdpc.uevora.pt am 23.12.2026 mit fehlerhaftem Sicherheitszertifikat nicht abrufbar). Wofür: Ausbreitungsgeschwindigkeit des Signalkrebses in km je Jahr, flussauf und flussab.
+  Nachweis: teilweise bestätigt – Suchtreffer des Repositoriums rdpc.uevora.pt.
+  Anmerkung: Autorenliste und Titel aus Suchtreffer und Literaturkenntnis, vor Gebrauch am Original prüfen.
+  Suche: `"Dispersal and coexistence of two non-native crayfish species" Bernardo 2011` · Kennung: `bernardo-2011-signalkrebs-portugal`
 - **Bevanger, Kjetil; Brøseth, Henrik (2000):** Reindeer Rangifer tarandus fences as a mortality factor for ptarmigan Lagopus spp. *Wildlife Biology* 6(2): 121–127.
   DOI [10.2981/wlb.2000.001](<https://doi.org/10.2981/wlb.2000.001>) · ISSN 1903-220X · freie Fassung <https://bioone.org/journals/wildlife-biology/volume-6/issue-2/wlb.2000.001/Reindeer-Rangifer-tarandus-fences-as-a-mortality-factor-for-ptarmigan/10.2981/wlb.2000.001.pdf>
   Hindernis: frei, von Hand abrufbar (frei lesbar (OpenAlex: bronze), aber BioOne und Wiley liefern automatisierten Abrufen nur eine Cloudflare-Prüfseite; im Browser von Hand laden). Wofür: Kollisionsrate an Zäunen mit Fundwahrscheinlichkeitskorrektur (sekundär: 1,4 ± 0,5 Schneehühner je km und Jahr; rund 64 % der Winteropfer bei Frühjahrsbegängen gefunden) und Befund, dass Zauntyp und -höhe keinen Einfluss hatten; Korrekturfaktor für unentdeckte Zaunopfer.
@@ -4287,6 +4367,11 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: verifiziert – DNB https://d-nb.info/1046821172; Online-Ausgabe https://d-nb.info/1273115287.
   Anmerkung: Untertitel: unter Verwendung von Ergebnissen aus den F+E-Vorhaben FKZ 806-82-330, 3510-86-0500 und 3511-86-0300. 202 S.
   Suche: `BfN-Skripten 352 Invasivitätsbewertungen gebietsfremde Gefäßpflanzen Nehring 2013` · Kennung: `nehring-2013-bfn-skripten-352`
+- **Pakkala; Peltonen; Lindberg; Hjältén; Kouki (2024):** The intensity of forest management affects the nest cavity production of woodpeckers and tits in mature boreal forests. *European Journal of Forest Research*: 143: 617–634.
+  Hindernis: frei, von Hand abrufbar (robots.txt des Verlags lässt automatische Abrufe nicht zu; im Browser prüfen). Wofür: Neue Spechthöhlen je Fläche und Jahr nach Nutzungsstärke; ergänzt die Raten aus dem Harz.
+  Nachweis: teilweise bestätigt – https://doi.org/10.1007/s10342-023-01645-x.
+  Anmerkung: Nur über die Suche bekannt; Vornamen nicht ermittelt.
+  Suche: `doi 10.1007/s10342-023-01645-x` · Kennung: `pakkala-2024-spechthoehlen-bildung`
 - **Rosenthal, Gert; Mengel, Andreas; Reif, Albert; Opitz, Stefanie; Schoof, Nicolas; Reppin, Nicole (2015):** Umsetzung des 2 % - Ziels für Wildnisgebiete aus der Nationalen Biodiversitätsstrategie: Abschlussbericht des gleichnamigen F+E-Vorhabens (FKZ 3512 85 0300 unter Integration von Zusatzauswertungen, FKZ 3515 85 0900). Bundesamt für Naturschutz (BfN). Bonn: Bundesamt für Naturschutz. (BfN-Skripten 422).
   ISBN 978-3-89624-158-0 · URN urn:nbn:de:101:1-201602123251 · DNB <https://d-nb.info/1082431079> · freie Fassung <http://www.bfn.de/fileadmin/BfN/service/Dokumente/skripten/Skript422.pdf>
   Hindernis: frei, von Hand abrufbar (freies PDF beim BfN; bfn.de mit Zeitüberschreitungen). Wofür: Wildnis- und Rewilding-Ziele in Deutschland (bisher als Bewertung extensiver Beweidung geführt).

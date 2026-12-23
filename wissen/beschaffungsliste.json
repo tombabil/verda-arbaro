@@ -19803,21 +19803,6 @@
     "nachweis_quelle": "Hinweis des Koordinators nach Suchtreffer"
   },
   {
-    "id": "time-of-singing-capercaillie-leks-2021",
-    "abschnitt": "voegel-klang",
-    "vorrang": true,
-    "titel": "The time of singing by male Capercaillies Tetrao urogallus at leks",
-    "jahr": 2021,
-    "typ": "zeitschriftenartikel",
-    "sprache": "en",
-    "hindernis": "unbekannt",
-    "hindernis_detail": "Katalogseite per robots.txt gesperrt; Autoren und Zeitschrift nicht ermittelt",
-    "wofuer": "Gesangsstärke des Auerhahns je Stunde relativ zum Sonnenaufgang.",
-    "suchhilfe": "\"The time of singing by male Capercaillies\"",
-    "nachweis": "teilweise",
-    "nachweis_quelle": "Suchtreffer im Katalog der British Library"
-  },
-  {
     "id": "abrahams-2019-auerhuhn-bioakustik",
     "abschnitt": "voegel-klang",
     "vorrang": false,
