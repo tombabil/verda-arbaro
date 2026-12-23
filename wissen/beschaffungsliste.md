@@ -19,7 +19,7 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 
 ## Zählung
 
-**Werke gesamt: 735**, davon 238 mit Vorrang; 306 mit DOI, 80 mit ISBN, 102 mit freier Fassung.
+**Werke gesamt: 748**, davon 243 mit Vorrang; 306 mit DOI, 81 mit ISBN, 102 mit freier Fassung.
 
 | Abschnitt | Werke | davon Vorrang |
 |---|---:|---:|
@@ -31,32 +31,32 @@ Diese Liste nennt alle Werke, die für die Wissensbasis gebraucht werden, dem Pr
 | Wolf, Luchs, Muffelwild und weitere Wildarten | 90 | 35 |
 | Vögel, Klanglandschaft und akustisches Monitoring | 22 | 3 |
 | Arten, Totholz, Naturschutz und Rewilding | 119 | 40 |
-| Recht, Betrieb, Ökonomie und Holzernte | 92 | 15 |
-| Amtliche Dokumente, Daten und Landesrecht | 58 | 23 |
+| Recht, Betrieb, Ökonomie und Holzernte | 94 | 16 |
+| Amtliche Dokumente, Daten und Landesrecht | 69 | 27 |
 
 | Nachweis | Werke |
 |---|---:|
 | verifiziert | 403 |
-| teilweise bestätigt | 242 |
-| unbestätigt | 90 |
+| teilweise bestätigt | 250 |
+| unbestätigt | 95 |
 
 | Hindernis | Werke |
 |---|---:|
-| Bezahlschranke | 221 |
-| nur gedruckt | 135 |
-| frei, von Hand abrufbar | 215 |
+| Bezahlschranke | 222 |
+| nur gedruckt | 139 |
+| frei, von Hand abrufbar | 223 |
 | nicht veröffentlicht | 43 |
 | Zugang ungeklärt | 121 |
 
 | Typ | Werke |
 |---|---:|
-| amtlich | 106 |
-| bericht | 72 |
-| buch | 81 |
+| amtlich | 113 |
+| bericht | 74 |
+| buch | 83 |
 | buchkapitel | 20 |
-| datensatz | 14 |
+| datensatz | 15 |
 | dissertation | 19 |
-| sonstiges | 43 |
+| sonstiges | 44 |
 | zeitschriftenartikel | 380 |
 
 ## Legende
@@ -1234,14 +1234,34 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Hindernis: Zugang ungeklärt (Frei lesbare Fassung nicht gefunden; TVT-Merkblätter werden teils nur gegen Entgelt abgegeben). Wofür: Von Veterinärbehörden zitierter Maßstab für Witterungsschutz, Liegeflächen, Kontrolle und Winterfütterung bei Ganzjahresweide (Spielregeln Halterpflichten).
   Nachweis: teilweise bestätigt – Literaturverzeichnis in tvt-naturstiftung-david-2025-leitlinien-ganzjahresweide (Kap. 7) und lbt-bw-2025-witterungsschutz-weidetiere (S. 3).
   Suche: `TVT Merkblatt Nr. 85 "Ganzjährige Freilandhaltung von Rindern" Belm 2006, 21 S.` · Kennung: `tvt-2006-merkblatt-85-freilandhaltung-rinder`
+- **Witticke; Heinze (2009):** Forstausbildung in Thüringen. Schwarzburg 1946–2008. Bürgel: EchinoMedia.
+  ISBN 978-3-937107-18-9
+  Hindernis: nur gedruckt (Kein freier Volltext gefunden; Bibliothek oder Antiquariat). Wofür: Jahrgangsstärken, Studienablauf, Zugang und Verbleib der Absolventen von Ingenieurschule und Fachhochschule Schwarzburg.
+  Nachweis: teilweise bestätigt – Literaturangabe bei Wikipedia, Artikel „Fachhochschule für Forstwirtschaft“ https://de.wikipedia.org/wiki/Fachhochschule_für_Forstwirtschaft.
+  Anmerkung: Vornamen der Autoren nicht geprüft.
+  Suche: `Witticke Heinze "Forstausbildung in Thüringen" Schwarzburg EchinoMedia 9783937107189` · Kennung: `witticke-heinze-2009-forstausbildung-schwarzburg`
 
 ### Amtliche Dokumente, Daten und Landesrecht
 
+- **Archivbestand, Archiv nicht ermittelt (Hrsg.) (o. J.):** Waldbewirtschaftung im Genossenschafts- und Privatwald (Archivakte).
+  Hindernis: nur gedruckt (Nur Erschließungsangabe in der Deutschen Digitalen Bibliothek; Einsicht im Archiv nötig). Wofür: Primärbeleg, auf welcher Rechtsgrundlage die Staatlichen Forstbetriebe Bauernwald bewirtschafteten.
+  Nachweis: unbestätigt – Suchtreffer der Deutschen Digitalen Bibliothek; Datensatz selbst nicht gelesen.
+  Anmerkung: Archiv, Signatur und Laufzeit sind zu ermitteln.
+  Suche: `"Waldbewirtschaftung im Genossenschafts- und Privatwald" Deutsche Digitale Bibliothek` · Kennung: `ddr-akte-waldbewirtschaftung-genossenschaftswald`
 - **Freistaat Thüringen (o. J.):** Thüringer Wassergesetz (ThürWG) – amtliche Gesamtausgabe, aktuelle Fassung 2026. Landesrechtsportal Thüringen (landesrecht.thueringen.de).
   Hindernis: frei, von Hand abrufbar. Wofür: Bestätigung der aus Gesamtausgabe 2021 und Änderungsgesetzen 2024/2026 rekonstruierten Fassung, insbesondere §§ 1, 28, 61, 67.
   Nachweis: teilweise bestätigt – Portal im Bestand für das ThürWaldG genutzt (Steckbrief thuerwaldg-2026-amtlich); für diese Recherche gesperrt.
   Anmerkung: Zugangssperre, nicht umgangen; von Hand abrufbar.
   Suche: `landesrecht.thueringen.de Thüringer Wassergesetz Gesamtausgabe` · Kennung: `thueringen-landesrecht-thuerwg-gesamtausgabe-2026`
+- **Freistaat Thüringen (Hrsg.) (1991):** Thüringer Jagdgesetz vom 11. November 1991 (GVBl. S. 571), Urfassung.
+  Hindernis: nur gedruckt (Im Netz keine frei zugängliche Fassung von 1991 gefunden; Gesetz- und Verordnungsblatt in Bibliotheken). Wofür: Regeln zu Pacht, entgeltlichem Erlaubnisschein und Überprüfung der Jagdscheininhaber (§ 26) in den ersten Jahren.
+  Nachweis: teilweise bestätigt – Eingangsformel der Thüringer Jagdzeitenverordnung vom 8.6.1999, https://faolex.fao.org/docs/pdf/ger84327.pdf.
+  Anmerkung: Heutige Fassung liegt vor; gesucht ist nur die Urfassung.
+  Suche: `"Thüringer Jagdgesetz" 1991 GVBl. 571` · Kennung: `thjg-1991-urfassung`
+- **Freistaat Thüringen (1995):** Thüringer Ausbildungs- und Prüfungsordnung für die Laufbahn des gehobenen Forstdienstes (ThürAPOgFD) vom 13. Januar 1995.
+  Hindernis: frei, von Hand abrufbar (GVBl. 1995 S. 75; über die freie Suche nicht als Datei gefunden, Parlamentsdokumentation von Hand durchsuchen). Wofür: Dauer, Zugang, Wehrdienst- und Übernahmeregeln der Forstinspektoranwärter um 1999 im Thüringer Wortlaut.
+  Nachweis: teilweise bestätigt – Zitiert in § 15 der Sächsischen APrOgFD https://www.revosax.sachsen.de/vorschrift_gesamt/3646/31664.pdf.
+  Suche: `GVBl. Thüringen 1995 S. 75 ThürAPOgFD gehobener Forstdienst` · Kennung: `thueringen-1995-thuerapogfd`
 - **Freistaat Thüringen (2024):** Verordnung vom 8. April 2024 zur Änderung der Thüringer Verwaltungskostenordnung für das amtliche Vermessungswesen (Arbeitstitel). Gesetz- und Verordnungsblatt für den Freistaat Thüringen. S. 77.
   Hindernis: frei, von Hand abrufbar (In der Parlamentsdokumentation über die Suche nicht gefunden; das Landesrechtsportal war nicht nutzbar). Wofür: Aktuelle Gebühren für Grenzfeststellung und Abmarkung.
   Nachweis: teilweise bestätigt – Genannt als offene Änderung in der Wissensbasis (wissen/alltag/grenzen-vermessung-grenzabstaende.md).
@@ -1297,6 +1317,10 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – TLUG-Faltblatt Offenland-Biotopkartierung (Stand Juni 2017), Hinweis auf Heft 28 (2015): https://umwelt.jena.de/system/files/2019-01/faltblatt_obk.pdf.
   Anmerkung: Titel, Autoren und Seitenzahl in DNB/ZDB nicht geprüft.
   Suche: `Naturschutzreport 28 2015 TLUG geschützte Biotope Thüringen Offenland-Biotopkartierung` · Kennung: `tlug-2015-naturschutzreport-28-geschuetzte-biotope`
+- **Thüringer Landtag (2011):** Gesetzentwurf der Landesregierung: Thüringer Gesetz über die Reform der Forstverwaltung (Drucksache 5/2871).
+  Hindernis: frei, von Hand abrufbar (Direktadresse führt auf einen Dienst mit Zugangsprüfung). Wofür: Begründung zu Personal, Beamtenanteil, Revierzahl und Abbauzielen der Anstaltsgründung.
+  Nachweis: unbestätigt.
+  Suche: `Thüringer Landtag Drucksache 5/2871 Reform der Forstverwaltung ThüringenForst` · Kennung: `tlt-2011-drs-5-2871-forstreform`
 - **Thüringer Ministerium für Infrastruktur und Landwirtschaft (o. J.):** Richtlinie zur Förderung von Agrarumwelt- und Klimamaßnahmen, Maßnahmen des ökologischen Landbaus sowie Tierschutzmaßnahmen (KULAP 2022) samt Maßnahmenübersicht und Fördersätzen.
   Hindernis: frei, von Hand abrufbar (Landesseiten (wirtschaft.thueringen.de, infrastruktur-landwirtschaft.thueringen.de) zeigen automatisierten Abrufen eine Link11-Bot-Prüfung; die Förderdatenbank des Bundes einen Bot-Manager; beides nicht umgangen. Genauer amtlicher Titel und Datum nicht ermittelt.). Wofür: Fördersätze je ha und Jahr für Feuchtwiesenmahd, Biotopgrünland, Hutung und Ganzjahresweide in Thüringen – Einnahmeseite der Grünlandpflege im Spiel (Eintrag feuchtwiesen-und-hochstaudenfluren).
   Nachweis: teilweise bestätigt – Thüringer Landtag, Drucksache 7/7997 (2023), S. 2 nennt KULAP 2022 und die Maßnahme Ganzjahresweide (Steckbrief tlt-2023-drs-7-7997-kulap-ganzjahresweide).
@@ -3098,6 +3122,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: unbestätigt.
   Anmerkung: Arbeitstitel. Websuche nach Entgeltordnung/Entgeltverzeichnis von ThüringenForst ohne Treffer (nur NRW, Sachsen, BW). Ggf. beim Forstamt oder in der Zentrale Erfurt erfragen.
   Suche: `ThüringenForst Entgelte Betreuung Privatwald Körperschaftswald Entgeltordnung` · Kennung: `thueringenforst-laufend-entgelte-betreuung`
+- **Verlag C. H. Beck (Hrsg.) (2015):** Erbs/Kohlhaas, Strafrechtliche Nebengesetze, Kommentierung zu § 22 BJagdG (Metzger).
+  Hindernis: Bezahlschranke (Loseblattwerk und Datenbank, kostenpflichtig). Wofür: Dauer des Elterntierschutzes beim Rehwild im September und Oktober.
+  Nachweis: teilweise bestätigt – Zitiert in OLG Hamm, Beschluss vom 9.6.2015, 5 RVs 64/15 (201. Ergänzungslieferung, Januar 2015).
+  Anmerkung: Neuere Lieferung bevorzugen.
+  Suche: `Erbs Kohlhaas BJagdG § 22 Metzger` · Kennung: `erbs-kohlhaas-bjagdg-22-metzger`
 - **Verwaltungsgericht Gera (2026):** VG Gera, Beschluss (Eilverfahren) Az. 1 E 488/26 – Aufhebung des Nachtjagdverbots für Muffelwild im Saale-Orla-Kreis.
   Hindernis: nicht veröffentlicht (nicht in frei zugänglichen Datenbanken gefunden; Abschrift beim Gericht anfordern). Wofür: Rechtslage zur Nachtjagd auf Muffelwild in Thüringen.
   Nachweis: teilweise bestätigt – LJV Thüringen https://ljv-thueringen.de/zank-ums-muffelwild/ (Meldung vom 24.03.2026).
@@ -3208,6 +3237,11 @@ Diese Werke bringen für die erste Thüringer Fassung den größten Nutzen. Sie 
   Nachweis: teilweise bestätigt – Ersetzungsvermerk im Landesprogramm 2024, Nr. 11 (https://umwelt.thueringen.de/fileadmin/Forst_und_Jagd_Fischerei/Forstwirtschaft/Waldbesitzer/Thueringer_Landesprogramm_Wald_bf.pdf).
   Anmerkung: Geändert 23.11.2022. Die Seite 1468 ist nur über den Ersetzungsvermerk belegt.
   Suche: `"Landesprogramm" Extremwetterereignisse Wald Thüringer Staatsanzeiger 47/2020 1468` · Kennung: `tmil-2020-landesprogramm-extremwetter`
+- **Thüringer Ministerium für Landwirtschaft und Forsten (Hrsg.) (1991):** Vorläufige Jägerprüfungsordnung vom 1. Juni 1991.
+  Hindernis: nur gedruckt (Kein Volltext im Netz gefunden). Wofür: Bedingungen der Jägerprüfung 1991/92 (Lehrgang, Fächer, Zulassung).
+  Nachweis: teilweise bestätigt – Müller und Klein 2014, S. 87, https://www.zobodat.at/pdf/Beitr-Jagd-Wildforschung_39_0081-0099.pdf.
+  Anmerkung: Veröffentlichungsort nicht ermittelt.
+  Suche: `"Vorläufige Jägerprüfungsordnung" Thüringen 1991` · Kennung: `thueringen-1991-vorlaeufige-jaegerpruefungsordnung`
 - **Thüringer Ministerium für Landwirtschaft, Naturschutz und Umwelt (1995):** Waldzustandsbericht 1995 des Freistaates Thüringen. Erfurt: Thüringer Ministerium für Landwirtschaft, Naturschutz und Umwelt, Ref. Öffentlichkeitsarbeit.
   Hindernis: nur gedruckt (Broschüre, nicht online gefunden (auch nicht in der Parlamentsdokumentation des Landtags)). Wofür: Amtliche Thüringer Angaben zu Nonne, Fichtengespinstblattwespe und Luftbehandlungen 1995 (Flächen, Forstämter, Ausgang).
   Nachweis: teilweise bestätigt – Reihe in der DNB (Waldzustandsbericht ... des Freistaates Thüringen, Erfurt: TMLNU, 1994–2000, ZDB 1235269-X) https://d-nb.info/017610109; Ausgabe 1995 zitiert in Landtagsdrucksache 2/687, S. 3, https://parldok.thueringer-landtag.de/ParlDok/dokument/12822/2_0687_einsatz_des_pflanzenschutzmittels_dimilin_kleine_anfrage_176.pdf.
@@ -3962,6 +3996,14 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: teilweise bestätigt – Lacerta-Bibliografie https://www.lacerta.de/AF/Bibliografie/BIB_17584.pdf.
   Anmerkung: Titel ist Arbeitstitel (Haupttitel nicht bestätigt). Enthält u. a. Beiträge zum Fadenmolch, zu Feuersalamander-Gewässern und zur Gefährdung durch den Klimawandel. Ob eine freie PDF-Fassung besteht, ist offen.
   Suche: `Naturschutzreport Heft 31 2025 Jena Amphibien Reptilien Thüringen` · Kennung: `ars-2025-naturschutzreport-31`
+- **Freistaat Thüringen (1994):** Thüringer Forstfachhochschulgesetz vom 23. März 1994.
+  Hindernis: frei, von Hand abrufbar (GVBl. 1994 S. 320; nicht als Datei gefunden). Wofür: Errichtung, Rechtsform und Aufgaben der Fachhochschule Schwarzburg.
+  Nachweis: teilweise bestätigt – Aufhebung in Art. 23 des Gesetzes vom 25.10.2011 https://parldok.thueringer-landtag.de/ParlDok/dokument/42945/gesetz_und_verordnungsblatt_nr_9_2011.pdf.
+  Suche: `GVBl. Thüringen 1994 S. 320 Forstfachhochschulgesetz Schwarzburg` · Kennung: `thueringen-1994-forstfachhochschulgesetz`
+- **Freistaat Thüringen (2010):** Thüringer Ausbildungs- und Prüfungsordnung für den gehobenen technischen Forstdienst vom 15. November 2010.
+  Hindernis: frei, von Hand abrufbar (GVBl. 2010 S. 384; Landesrechtsportal für den automatischen Abruf gesperrt). Wofür: Wortlaut des heutigen zwölfmonatigen Anwärterdienstes.
+  Nachweis: teilweise bestätigt – Zitiert in GVBl. 2014 Nr. 11 S. 724 https://parldok.thueringer-landtag.de/ParlDok/dokument/53727/gesetz-und-verordnungsblatt-nr-11-2014.pdf.
+  Suche: `ThürAPOgtFD 15. November 2010 GVBl. S. 384` · Kennung: `thueringen-2010-thuerapogtfd`
 - **Freistaat Thüringen (2016):** Thüringer Ausbildungs- und Prüfungsordnung für Jäger, Falkner und Jagdaufseher (ThürAPOJ) vom 6. Dezember 2016.
   Hindernis: frei, von Hand abrufbar. Wofür: Umfang und Inhalte der Jagdaufseher- und Falknerprüfung, Zugang mit eingeschränkter Jägerprüfung.
   Nachweis: teilweise bestätigt – https://ljv-thueringen.de/bildung/jaegerpruefung/.
@@ -3976,6 +4018,14 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: teilweise bestätigt – Suchmaschinenauszug zur Datei https://rathaus.jena.de/system/files/2024-12/b02.pdf.
   Anmerkung: Genaues Datum der geltenden Fassung nicht ermittelt; jahr nach Ablageordner 2024-12 geschätzt.
   Suche: `Jena Hundesteuersatzung b02.pdf Jagdhund ThürJHVO Brauchbarkeit` · Kennung: `jena-2024-hundesteuersatzung`
+- **ThüringenForst – Anstalt öffentlichen Rechts (2014):** Geschäftsbericht 2013.
+  Hindernis: frei, von Hand abrufbar (Kein Original online gefunden; Herausgeber oder Landesbibliothek anfragen). Wofür: Rückgang von 299 auf 282 Reviere, neue Forstamtsstruktur ab 2014, Beamte und Tarifbeschäftigte 2012–2014.
+  Nachweis: unbestätigt.
+  Suche: `ThüringenForst Geschäftsbericht 2013 Reviere 299 282` · Kennung: `thueringenforst-2014-geschaeftsbericht-2013`
+- **Thüringer Landesamt für Statistik (2000):** Studierende an Hochschulen in Thüringen, Ausgaben 1998 bis 2002.
+  Hindernis: frei, von Hand abrufbar (Ausgaben 2005 und 2007 sind online, die älteren nicht; Anfrage beim Landesamt). Wofür: Absolventen und Frauenanteil in Schwarzburg um 1999.
+  Nachweis: teilweise bestätigt – Reihe belegt durch https://statistik.thueringen.de/webshop/pdf/2005/02301_2005_00.pdf.
+  Suche: `Thüringer Landesamt für Statistik Studierende an Hochschulen 1999 Schwarzburg` · Kennung: `tls-2000-studierende-hochschulen`
 - **Thüringer Landesamt für Umwelt, Bergbau und Naturschutz (o. J.):** Kartieranleitung der Offenland-Biotopkartierung Thüringen (OBK 2) mit Biotoptypenschlüssel und Kartierergebnissen nach Biotoptyp.
   Hindernis: frei, von Hand abrufbar (Landesamtsseite mit Link11-Bot-Prüfung; nicht umgangen. Ob Kartieranleitung und Flächenstatistik je Biotoptyp öffentlich sind, ist ungeklärt.). Wofür: Getrennte Thüringer Flächen für Röhrichte, Großseggenriede, Nasswiesen, Kleinseggenriede und Moortypen sowie die amtlichen Erfassungsschwellen – ersetzt die zusammengefassten Werte im Lagebericht.
   Nachweis: teilweise bestätigt – Lage der Natur in Thüringen 2024, S. 29 (Basisdurchgang 1996–2013, OBK 2 seit 2017; Steckbrief tmuen-2024-lage-der-natur-thueringen).
@@ -3995,6 +4045,10 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: unbestätigt.
   Anmerkung: Arbeitstitel; genaue Bezeichnung und URL nicht ermittelt. Älterer Stand 2007–2012: Lux u. a. 2014 (Steckbrief lux-2014-ehz-ffh-thueringen, nur Leseprobe).
   Suche: `TLUBN Vergleich Erhaltungszustand FFH 2013 2019 Thüringen` · Kennung: `tlubn-laufend-vergleich-ehz-2013-2019`
+- **Thüringer Landtag (2011):** Beschlussempfehlung zum Thüringer Gesetz über die Reform der Forstverwaltung (Drucksache 5/3375).
+  Hindernis: frei, von Hand abrufbar (Direktadresse führt auf einen Dienst mit Zugangsprüfung). Wofür: Änderungen des Landtags an Personal- und Strukturregeln.
+  Nachweis: unbestätigt.
+  Suche: `Thüringer Landtag Drucksache 5/3375 Forstverwaltung Beschlussempfehlung` · Kennung: `tlt-2011-drs-5-3375-forstreform`
 - **Thüringer Landtag (Herausgeber); Freistaat Thüringen (2026):** Gesetz- und Verordnungsblatt für den Freistaat Thüringen 2026 Nr. 10.
   Hindernis: frei, von Hand abrufbar (frei über ParlDok des Thüringer Landtags; Suchseite für Automaten gesperrt (403)). Wofür: Neue Landesvorschriften August bis Dezember 2026 (Jagd, Wald, Naturschutz) prüfen.
   Nachweis: teilweise bestätigt – Nummernfolge belegt durch Nr. 6 (ausgegeben 23.07.2026) https://parldok.thueringer-landtag.de/ParlDok/dokument/108471 und Nr. 11 (ausgegeben 27.11.2026).
@@ -4024,6 +4078,10 @@ Diese Werke und Dokumente sind öffentlich, liegen aber hinter einer Zugangsprü
   Nachweis: teilweise bestätigt – Mitgliederinformation des Waldbesitzerverbands Thüringen 2025, S. 2: https://wbv-thueringen.de/wp-content/uploads/2025/06/Beantragung-der-Forstlichen-Foerderung.pdf; Fassung 2024: https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Thueringen/waldumweltmassnahmen.html.
   Anmerkung: Fassung vom 24.01.2024 ist vollständig ausgewertet (Steckbrief tmil-2024-richtlinie-waldumweltmassnahmen). Laut einem Hinweis in der Wissensbasis (foerderung-thueringen-und-bund.md, offene Fragen) sind seit 2026 keine Erstanträge mehr möglich; dann wäre das Werk für das Spiel nur noch für bestehende Verpflichtungen bis 2027 relevant.
   Suche: `Förderrichtlinie Waldumweltmaßnahmen Thüringen 2025 Habitatbäume stehendes Totholz Anlage Zuwendung` · Kennung: `tmil-2025-richtlinie-waldumweltmassnahmen-aenderung`
+- **Thüringer Ministerium für Landwirtschaft, Naturschutz und Umwelt (2006):** Forstbericht 2006.
+  Hindernis: frei, von Hand abrufbar (Kein Original online gefunden; Herausgeber oder Landesbibliothek anfragen). Wofür: Reviere vor und nach der Neuordnung 2005, Personal, Altersstruktur.
+  Nachweis: unbestätigt.
+  Suche: `"Forstbericht 2006" Thüringen Ministerium für Landwirtschaft, Naturschutz und Umwelt` · Kennung: `tmlnu-2006-forstbericht-thueringen`
 - **Thüringer Ministerium für Umwelt, Energie, Naturschutz und Forsten (TMUENF) (2026):** Vierte Verordnung zur Änderung der Thüringer Jagdzeitenverordnung.
   Hindernis: frei, von Hand abrufbar (GVBl. über ParlDok bzw. Landesrechtsportal; Erlass nicht bestätigt). Wofür: Geänderte Jagdzeiten (Rehwild ab 1. April, Bachen, Goldschakal, Wolf).
   Nachweis: teilweise bestätigt – BUND Thüringen, Stellungnahme zum Entwurf vom 17.07.2026 https://www.bund-thueringen.de/fileadmin/thueringen/Verfahrensbeteiligung/2026-07-17-Stellungnahme-Jagdzeitenverordnung-BUND-Thueringen.pdf.

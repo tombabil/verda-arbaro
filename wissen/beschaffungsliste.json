@@ -17671,7 +17671,9 @@
     "abschnitt": "amtlich-thueringen",
     "vorrang": true,
     "autoren": [],
-    "herausgeber": "Freistaat Thüringen",
+    "herausgeber": [
+      "Freistaat Thüringen"
+    ],
     "jahr": 1991,
     "titel": "Thüringer Jagdgesetz vom 11. November 1991 (GVBl. S. 571), Urfassung",
     "typ": "amtlich",
@@ -17680,7 +17682,7 @@
     "hindernis_detail": "Im Netz keine frei zugängliche Fassung von 1991 gefunden; Gesetz- und Verordnungsblatt in Bibliotheken",
     "wofuer": "Regeln zu Pacht, entgeltlichem Erlaubnisschein und Überprüfung der Jagdscheininhaber (§ 26) in den ersten Jahren.",
     "suchhilfe": "\"Thüringer Jagdgesetz\" 1991 GVBl. 571",
-    "nachweis": "bestaetigt",
+    "nachweis": "teilweise",
     "nachweis_quelle": "Eingangsformel der Thüringer Jagdzeitenverordnung vom 8.6.1999, https://faolex.fao.org/docs/pdf/ger84327.pdf",
     "anmerkung": "Heutige Fassung liegt vor; gesucht ist nur die Urfassung."
   },
@@ -17689,7 +17691,9 @@
     "abschnitt": "amtlich-thueringen",
     "vorrang": false,
     "autoren": [],
-    "herausgeber": "Thüringer Ministerium für Landwirtschaft und Forsten",
+    "herausgeber": [
+      "Thüringer Ministerium für Landwirtschaft und Forsten"
+    ],
     "jahr": 1991,
     "titel": "Vorläufige Jägerprüfungsordnung vom 1. Juni 1991",
     "typ": "amtlich",
@@ -17707,7 +17711,9 @@
     "abschnitt": "amtlich-thueringen",
     "vorrang": true,
     "autoren": [],
-    "herausgeber": "Archivbestand, Archiv nicht ermittelt",
+    "herausgeber": [
+      "Archivbestand, Archiv nicht ermittelt"
+    ],
     "jahr": null,
     "titel": "Waldbewirtschaftung im Genossenschafts- und Privatwald (Archivakte)",
     "typ": "sonstiges",
@@ -17725,7 +17731,9 @@
     "abschnitt": "recht-betrieb",
     "vorrang": false,
     "autoren": [],
-    "herausgeber": "Verlag C. H. Beck",
+    "herausgeber": [
+      "Verlag C. H. Beck"
+    ],
     "jahr": 2015,
     "titel": "Erbs/Kohlhaas, Strafrechtliche Nebengesetze, Kommentierung zu § 22 BJagdG (Metzger)",
     "typ": "buch",
@@ -17734,7 +17742,7 @@
     "hindernis_detail": "Loseblattwerk und Datenbank, kostenpflichtig",
     "wofuer": "Dauer des Elterntierschutzes beim Rehwild im September und Oktober.",
     "suchhilfe": "Erbs Kohlhaas BJagdG § 22 Metzger",
-    "nachweis": "bestaetigt",
+    "nachweis": "teilweise",
     "nachweis_quelle": "Zitiert in OLG Hamm, Beschluss vom 9.6.2015, 5 RVs 64/15 (201. Ergänzungslieferung, Januar 2015)",
     "anmerkung": "Neuere Lieferung bevorzugen."
   }
