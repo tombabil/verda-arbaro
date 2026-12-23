@@ -30,3 +30,10 @@ Metaanalyse von Produktivitätsmodellen für Harvester, Forwarder, Schlepper und
 ## Grenzen
 
 Kostenstand etwa 2002 bis 2007. Die Entfernungsfaktoren stammen aus einer Schweizer Kalkulationsgrundlage von 1997 (Lüthy, „Holzrücken mit Forwarder“, Wald und Holz 4/1997). Sie sind hier nur aus zweiter Hand wiedergegeben, das Original wurde nicht gelesen. Der Schwerpunkt der Studie liegt auf der Industrie- und Energieholzbereitstellung.
+
+## Ergänzung: Leistung nach BHD (gelesen 23.12.2026)
+
+- Harvester: rund 1.270 Fälle aus vielen Studien, BHD 11,8–44,1 cm (S. 39–52); Leistung steigt bis etwa 33 cm und bleibt dann gleich. Fichte bei 20 m Gassenabstand rund 14, 17 und 16 Efm/MAS bei BHD 20, 30 und 40 cm (eigene Umrechnung der Gleichung in Tab. 64, S. 170, von reiner Arbeitszeit auf MAS mit Faktor 1,15 nach dem Bericht).
+- Forwarder (Tab. 67, S. 172): 9, 11 und 12 Efm/MAS bei BHD 20, 30 und 40 cm, umgerechnet wie oben.
+- Motormanuell (Tab. 64): mit dem Erweiterten Sortentarif berechnet, also Vorgabezeiten und keine Messung. Mit Industrieholz 1,9 und 2,6 Efm/h in Fichte und 1,1 und 2,1 Efm/h in Laubholz bei BHD 20 und 30 cm; ohne Industrieholz geht es schneller. Laubholz nur bis 34 cm.
+- Schlepper (S. 91, Tab. 67): nur 17 Fälle, Langholz, 40-m-Gassen; rund 6, 9 und 11 Efm/MAS bei 20, 30 und 40 cm.

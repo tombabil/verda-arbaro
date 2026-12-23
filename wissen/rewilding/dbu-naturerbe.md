@@ -4,7 +4,7 @@ thema: rewilding
 status: umstritten
 stand: 2026-12-23
 geltung: Deutschland (66 Flächen des Nationalen Naturerbes)
-quellen: [dbu-naturerbe-2023-jahresbericht-2022, dbu-naturerbe-2025-jahresbericht-2024, dbu-naturerbe-2026-pm-jahresbericht-2025, tmuen-2024-lage-der-natur-thueringen, tlt-2025-drs-8-411-wildnisziele, dbu-naturerbe-2025-pm-059-hainleite, dbu-naturerbe-2026-pm-053-drosselberg, dbu-naturerbe-2024-pm-113-hainleite]
+quellen: [dbu-naturerbe-2023-jahresbericht-2022, dbu-naturerbe-2025-jahresbericht-2024, dbu-naturerbe-2026-pm-jahresbericht-2025, tmuen-2024-lage-der-natur-thueringen, tlt-2025-drs-8-411-wildnisziele, dbu-naturerbe-2025-pm-059-hainleite, dbu-naturerbe-2026-pm-053-drosselberg, dbu-naturerbe-2024-pm-113-hainleite, dbu-naturerbe-2024-pm-114-uebertragung]
 ---
 
 # DBU Naturerbe
@@ -18,7 +18,7 @@ quellen: [dbu-naturerbe-2023-jahresbericht-2022, dbu-naturerbe-2025-jahresberich
 | Waldanteil | rund 80 % der Fläche, etwa 55.000 ha [dbu-naturerbe-2023-jahresbericht-2022, S. 7] |
 | Prozessschutz im Wald | etwa ein Drittel der Wälder bereits ohne Eingriffe (2022), Ziel: alle Wälder langfristig [dbu-naturerbe-2023-jahresbericht-2022, S. 7] |
 
-Die Flächenangaben widersprechen sich (70.000 ha gegenüber 63.058 ha); ob Flächen abgegeben wurden oder anders gezählt wird, ist nicht geklärt. Daher Status „umstritten“.
+Die Flächenangaben widersprechen sich (70.000 ha gegenüber 63.058 ha); beide gelten für 66 Flächen. Ein Verkauf ganzer Gebiete erklärt den Unterschied also nicht; Rundung, Vermessung oder noch nicht übertragene Teile sind möglich, aber nicht belegt. Im Oktober 2024 waren 62 der 66 Flächen im Grundbuch umgeschrieben [dbu-naturerbe-2024-pm-114-uebertragung]. Daher Status „umstritten“.
 
 ## Grundlagen
 

@@ -4,7 +4,7 @@ thema: betrieb
 status: belegt
 stand: 2026-12-23
 geltung: Thüringen (Landesforstanstalt, Ausbildung, Besoldung); Bayern und Baden-Württemberg als Vergleich; Tarifwerte Länderdienst
-quellen: [thueringenforst-2025-geschaeftsbericht-2024, tlt-2022-drs-7-5133-personal-thueringenforst, tlt-2023-drs-7-7376-personal-thueringenforst, tlt-2024-drs-8-234-forstliche-ausbildung, baysf-2024-statistikband, bylt-2025-drs-19-8757-forstreviere, forstbw-2025-geschaeftsbericht-2024, baykwaldv-2026, tdl-2026-tv-forst-anlage-a, igbau-2026-tarifergebnis-tv-forst, dbb-2026-entgelttabelle-tv-l, dbb-2026-besoldung-thueringen, nrw-2022-entgelte-einzelleistungen-forst, lwf-2025-tbn-mittelwerte-2024, bmleh-2026-tbn-forst-2024, bmel-2013-tbn-forst-2012, thuerwaldg-2026-amtlich, thueringenforst-2015-mi-waldbesitz, thueringenforst-2026-kurse-bildung, bibb-2026-dazubi-revierjaeger, baymbl-2024-607-eingruppierung-berufsjaeger, thuerwaldg-2023-lexaris, thuerbesg-2022-lexaris, tfm-2000-2010-haushaltsplaene-ep09-forst, akfb-2021-2024-stellen-revierleitung-th, tbb-2025-ministergespraech-forst]
+quellen: [thueringenforst-2025-geschaeftsbericht-2024, tlt-2022-drs-7-5133-personal-thueringenforst, tlt-2023-drs-7-7376-personal-thueringenforst, tlt-2024-drs-8-234-forstliche-ausbildung, baysf-2024-statistikband, bylt-2025-drs-19-8757-forstreviere, forstbw-2025-geschaeftsbericht-2024, baykwaldv-2026, tdl-2026-tv-forst-anlage-a, igbau-2026-tarifergebnis-tv-forst, dbb-2026-entgelttabelle-tv-l, dbb-2026-besoldung-thueringen, nrw-2022-entgelte-einzelleistungen-forst, lwf-2025-tbn-mittelwerte-2024, bmleh-2026-tbn-forst-2024, bmel-2013-tbn-forst-2012, thuerwaldg-2026-amtlich, thueringenforst-2015-mi-waldbesitz, thueringenforst-2026-kurse-bildung, bibb-2026-dazubi-revierjaeger, baymbl-2024-607-eingruppierung-berufsjaeger, thuerwaldg-2023-lexaris, thuerbesg-2022-lexaris, tfm-2000-2010-haushaltsplaene-ep09-forst, akfb-2021-2024-stellen-revierleitung-th, tbb-2025-ministergespraech-forst, bmleh-2026-tbn-forst-2024-tabellen, bmf-2026-personal-sachkosten-2025]
 ---
 
 # Personal im Forstbetrieb – Rollen, Reviergrößen, Tarife, Ausbildung und Fachkräftelage
@@ -67,6 +67,18 @@ Ein Forstbetrieb hat drei Ebenen: **Betriebsleitung** (Planung, Holzverkauf, Fin
 | Arbeitsstunden | 5,5 / 6,1 / 2,6 Akh/ha | Bayern PW <500 / 500–1.000 / ≥1.000 ha | [lwf-2025-tbn-mittelwerte-2024, S. 1] |
 | EG 5 Forstwirt (TV-L-Näherung) | 3.073,97–3.720,25 €/Monat | ab 04/2026 | [dbb-2026-entgelttabelle-tv-l] |
 | Ausbildungsplätze Forstwirt / Interessenten | 24 / 139 | Thüringen 2024 | [tlt-2024-drs-8-234-forstliche-ausbildung] |
+
+**Ergänzung 23.12.2026: Arbeitskräfte, Jahresstunden, Sachkosten**
+
+| Privatwald 2024, Holzboden | 200–500 ha | 500–1.000 ha | ab 1.000 ha |
+|---|---|---|---|
+| Arbeitskräfte je Betrieb (Vollzeit) | 0,8 | 1,7 | 4,5 |
+| davon Verwaltung je 1.000 ha | 1,8 | 0,7 | 0,8 |
+
+Quelle: [bmleh-2026-tbn-forst-2024-tabellen, Tab. 2]. Unternehmer sind nicht enthalten, Kopfzahlen nennt die Statistik nicht.
+
+- Eine Vollzeitkraft leistet im öffentlichen Dienst des Bundes 1.548 (Arbeitnehmer) oder 1.632 Stunden im Jahr (Beamte) [bmf-2026-personal-sachkosten-2025, Ziffer 5]. Für Waldarbeiter im Privatwald ergeben sich rund 1.800 produktive Stunden (eigene Division aus gerundeten Werten) [bmleh-2026-tbn-forst-2024-tabellen, Tab. 2].
+- Ein Büroarbeitsplatz des Bundes kostet 34.450 € Sachmittel im Jahr [bmf-2026-personal-sachkosten-2025, Ziffer 2]. Für ein kleines Forstbüro ist das eher eine Obergrenze. Sachkosten forstlicher Verwaltung sind im Testbetriebsnetz nicht getrennt ausgewiesen.
 
 ## Streitpunkte
 

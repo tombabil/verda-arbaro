@@ -2,9 +2,9 @@
 titel: Motormanuelle Holzernte mit Seilschlepper (Rückeschlepper)
 thema: verfahren
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-23
 geltung: Deutschland, vor allem Bayern (Daten 1996–2001) und Baden-Württemberg; Ebene und Hang bis etwa 50 % mit Rückewegen
-quellen: [lwf-2002-wissen-36-holzernte-hang, lwf-2019-merkblatt-13-steilhang, fva-2025-bewertungsmatrix-holzernte, lwf-2026-merkblatt-53-schadholzernte, pefc-2020-d-1002-1-standards, runkel-2022-pferderueckung, lwf-2017-merkblatt-38-feinerschliessung]
+quellen: [lwf-2002-wissen-36-holzernte-hang, lwf-2019-merkblatt-13-steilhang, fva-2025-bewertungsmatrix-holzernte, lwf-2026-merkblatt-53-schadholzernte, pefc-2020-d-1002-1-standards, runkel-2022-pferderueckung, lwf-2017-merkblatt-38-feinerschliessung, holm-2020-hepromo, pausch-2002-waldstruktur-holzernte, cremer-2008-infor-107-industrieholzbereitstellung, kwf-lwf-unique-2022-bestharvest]
 ---
 
 # Motormanuelle Holzernte mit Seilschlepper
@@ -45,6 +45,23 @@ Forstwirte fällen und entasten die Bäume mit der Motorsäge („motormanuell�
 | Seilauszug | bis etwa 100 m | [lwf-2019-merkblatt-13-steilhang, S. 2] |
 | Befahrungsgrenze Schlepper ohne Rückewege | ca. 35 % | [lwf-2002-wissen-36-holzernte-hang, S. 25] |
 
+### Prüfstein: Zeitbedarf nach Baumgröße
+
+Fällen und Aufarbeiten, Arbeitsstunden je Efm (eigene Rechnung vom 23.12.2026; Efm ohne Rinde aus 0,8 × Vorratsfestmeter):
+
+| Art, BHD | Efm je Baum | HeProMo | Forstreviere Bayern | Sortentarif, mit Industrieholz |
+|---|---|---|---|---|
+| Fichte 20 cm | 0,20 | 0,92 | 1,08 | 0,53 |
+| Fichte 30 cm | 0,57 | 0,64 | 0,73 | 0,38 |
+| Fichte 40 cm | 1,13 | 0,46 | 0,58 | 0,30 |
+| Buche 20 cm | 0,19 | 0,52 | 0,91 | 0,89 |
+| Buche 30 cm | 0,63 | 0,36 | 0,52 | 0,49 |
+| Buche 40 cm | 1,37 | 0,29 | 0,35 | – |
+
+Quellen: [holm-2020-hepromo]; [pausch-2002-waldstruktur-holzernte, Gl. 20, S. 73]; [cremer-2008-infor-107-industrieholzbereitstellung, Tab. 64, S. 170]. Der Sortentarif gibt Vorgabezeiten an, keine gemessenen Zeiten. In Fichte liegt HeProMo zwischen den beiden anderen. In Buche bis etwa 35 cm ist HeProMo 20–45 % schneller als beide; Zeitstudien in fünf bayerischen und württembergischen Laubholzhieben kamen dagegen auf 0,12–0,26 Stunden je Efm [kwf-lwf-unique-2022-bestharvest, S. 44–64 und 82–84]. Beide bayerischen Datensätze stammen aus derselben Verwaltung und prüfen einander nur bedingt.
+
+Schlepper: HeProMo rechnet bei 30 cm BHD 0,10–0,12 Maschinenstunden je Efm, eine Metaanalyse mit nur 17 Fällen 0,11 [cremer-2008-infor-107-industrieholzbereitstellung, S. 91 und Tab. 67].
+
 ## Streitpunkte
 
 - Die Kostenwerte sind über 20 Jahre alt (Lohnniveau 1999: 33,71 €/Std.) [lwf-2002-wissen-36-holzernte-hang, S. 49]. Wie stark sie sich bis heute verändert haben, ist aus den gelesenen Quellen nicht ablesbar.
@@ -64,5 +81,5 @@ Heutige Kostensätze und Kostenindex: Eintrag `oekonomie/holzerntekosten-heute.m
 
 ## Offene Fragen
 
-- Aktuelle Leistungs- und Kostenwerte (Lohn, Maschinen) für Thüringen wurden nicht gefunden.
+- Leistungswerte aus Thüringen wurden nicht gefunden (erneut gesucht am 23.12.2026). Im Laubholz widersprechen sich Zeitstudien, HeProMo und ältere Betriebsdaten.
 - Unfallstatistiken der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau (SVLFG) wurden nicht ausgewertet.

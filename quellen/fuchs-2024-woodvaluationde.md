@@ -27,3 +27,7 @@ Sammelt Faktoren auf Holzerlös und Erntekosten bei Kalamitäten mit ihren Fachq
 ## Grenzen
 
 Die Fachartikel von Dieter (2001) und Fuchs u. a. (2022a, 2022b) wurden nicht selbst gelesen; ihre Werte stehen hier nach dem Paket. Die Werte nach Fuchs u. a. beruhen laut Paket auf Verkaufsdaten von HessenForst.
+
+## Ergänzung (23.12.2026)
+
+Der begleitende Fachartikel [fuchs-2023-woodvaluationde-afjz] bestätigt die Zuordnung zu den vier Quellen. Der Erstautor nennt 15 % höhere Erntekosten auch in einer späteren Arbeit und verweist dafür auf Fuchs u. a. (2022b) [fuchs-2024-extremwetter-baumarten]; dort steht für Nadelholz aber ein Qualitätsverlust von 5 % statt 10 %.

@@ -53,3 +53,10 @@ Einzige gefundene frei lizenzierte Quelle für Einzelbaumdaten mit Wiederholungs
 - Eigene Auswertung der Tabellen plot, tree und regeneration für Thüringen und fünf Nachbarländer, 2002–2022: Pflanzenzahlen auf Punkten, deren Grundfläche binnen zehn Jahren von mindestens 20 auf 0–4 oder 8–12 m²/ha fiel (Kennzahlen `vlf-bwi-th-*`), und Verhältnis des Leittriebverbisses offener zu geschlossenen Punkten, geschichtet nach Land und Größenklasse (`vb-lf-bwi-offen-dicht-*`). Bereiche aus Bootstrap über Punkte bzw. Trakte.
 - Achtung bei Pflanzen von 20 bis 50 cm: Die Aufnahmeanweisung schreibt ab vier Pflanzen einen Kreis von 1 m Radius vor, sonst 2 m (bmel-2021-aufnahmeanweisung-bwi2022). Die abgeleitete Spalte trees_per_hectare rechnet immer mit 2 m (795,8 je Pflanze) und unterschätzt diese Klasse deshalb bis zum Vierfachen. Verbissprozente sind nicht betroffen.
 - Lückengröße und Jahr der Öffnung enthält die Inventur nicht.
+
+## Ergänzung (Volumen je Probebaum, Auswertung 2026-12-23)
+
+- Schema `derived_tmp`, Tabelle `tree`: je Probebaum unter anderem Derbholzvolumen mit Rinde, Höhe, Durchmesser in 30 % der Höhe und in 7 m, Stammzahl je ha. Für Thüringen 2022 lagen 18.118 Bäume vor, für 2012 keine.
+- Eigene Auswertung Weichlaubholz (ALN) in Thüringen, 900 Bäume auf 301 Trakten: Anteil am ALN-Vorrat 2022 Birke 48,4 %, Aspe 12,3, Weide 11,0, Erle 10,6, Vogelkirsche 7,1, Pappel 5,0, übrige 5,6 %. ALN hält 3,8 % des Gesamtvorrats (amtlich 12 von 325 m³/ha).
+- Entnommen 2012–2022, nur 73 Bäume auf 44 Trakten: Birke 57 % (95-%-Bereich 41–73), Erle 14 (3–24), Pappel 9 (0–23), Weide 7, Aspe 5, Vogelkirsche 4, übrige 6 %. Volumen aus dem BHD von 2012 geschätzt.
+- Vergleich der BWI-Volumen mit freien Volumenfunktionen: siehe Eintrag `wissen/waldbau/volumenfunktionen-derbholz.md`.

@@ -31,3 +31,5 @@ Offizielle Ergebnisbroschüre des Bundes zur vierten Bundeswaldinventur (BWI 202
 ## Grenzen
 
 Bundesmittelwerte ohne Länderaufschlüsselung (für Thüringen siehe ffk-gotha-2024-bwi4-thueringen). Stichtag 2022: Die Kalamitätsjahre danach fehlen. Werte sind Inventurergebnisse mit Stichprobenfehler, der in der Broschüre nicht durchgehend angegeben ist.
+
+Ergänzung 23.12.2026 (S. 40, Abbildung): Nutzung im Privatwald 2012–2022 nach Besitzgröße in Efm/ha·a: bis 20 ha 6,5; 20–50 ha 6,4; 50–100 ha 7,2; 100–200 ha 7,2; 200–500 ha 7,8; 500–1.000 ha 7,1; über 1.000 ha 7,1; gesamt 6,8.

@@ -30,3 +30,10 @@ Branchenvereinbarung von Forst- und Holzwirtschaft, nach der in Deutschland Rohh
 ## Grenzen
 
 Verbandsdokument; regelt Handelsbräuche, nicht Preise. Die detaillierten Sortiermerkmale je Baumart (Anlagen III) sind hier nicht wiedergegeben.
+
+## Ergänzung 2026-12-23 (Güteklassen für Birke und Erle)
+
+- Eigene Sortiertabellen gibt es nur für Fichte/Tanne, Kiefer, Douglasie, Lärche, Eiche und Buche (Anlagen III-a bis III-f, S. 30–41). Für andere Laubhölzer empfiehlt die RVR die sinngemäße Anwendung; je Merkmal gilt die Eichen- oder die Buchentabelle (Abschn. 2.4.2 mit Kommentar, S. 12–13). Welche Tabelle für welches Merkmal bei Birke und Erle gilt, ist nicht festgelegt.
+- Birke und Erle zählen als Weichlaubholz (Anlage II, S. 28).
+- Güte D nach der Buchentabelle: alle Merkmale zulässig, auch Insektenfraß; Weißfäule bis 50 % des Durchmessers. Mehr als 40 % des Holzvolumens müssen verwendbar sein (S. 40–41, Fußnote a). Güte C lässt Weißfäule bis 25 % im Zentrum zu, Insektenfraß nicht (S. 41).
+- Güte D nach der Eichentabelle: Fäule und Stammtrockenheit zulässig, ebenfalls mit mehr als 40 % verwendbarem Volumen (S. 38–39).

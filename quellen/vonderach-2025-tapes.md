@@ -27,3 +27,7 @@ Schaftkurven, Rindenstärke und Derbholzvolumen für die häufigen deutschen Bau
 ## Grenzen
 
 Die Güte der Anpassung (Zahl der Probestämme, Fehler je Baumart) ist im Paket nicht beschrieben. Der Fachartikel zum Verfahren (Kublin, Breidenbach, Kändler 2013, https://doi.org/10.1007/s10342-013-0715-0) liegt hinter einer Bezahlschranke; gelesen ist nur der bibliografische Nachweis.
+
+## Ergänzung: Streuung (23.12.2026)
+
+Eigene Rechnung aus der Restvarianz der Paketdaten: Nach Anpassung an den einzelnen Baum streuen die Durchmesser um die Schaftkurve mit rund 0,5 cm bei Fichte und Kiefer, 0,7 cm bei Tanne, 0,3 cm bei Buche und 0,4 cm bei Eiche. Das ist die Streuung im Anpassungsmaterial. Den Fehler des Volumens bei Bäumen, von denen nur BHD und Höhe bekannt sind, gibt sie nicht an.

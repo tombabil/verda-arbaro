@@ -30,3 +30,5 @@ Leitfaden zur Regiejagd von Kommunen und Jagdgenossenschaften mit Ergebnissen ei
 ## Grenzen
 
 Leitfaden mit Fördermittelgeber Land; Kostenaussagen beruhen auf studentischen Abschlussarbeiten und Fallbeispielen, nicht auf einer repräsentativen Erhebung. Die im Vortrag genannte Zahl 62 und die Kostenspannen stehen nicht im Handbuch, sondern in den Vortragsfolien (`kurzenhaeuser-2024-pefc-jagd-eigenbewirtschaftung`).
+
+Ergänzung 23.12.2026 (Tab. 4, S. 46, erneut gelesen; Beispielrevier 330 ha mit einer Drückjagd im Jahr): Standkarten 5 h, Kontrolle und Vorbereitung von 30 Drückjagdständen je 20 min (10 h), Einladungen 4 h, Jagdtag 8 h, Vermarktung und Nachbereitung 8 h, zusammen 35 h der Jagdleitung. Standkontrolle und Jagdtag sind also enthalten. Wildbretvermarktung sonst rund 15 min je Stück.

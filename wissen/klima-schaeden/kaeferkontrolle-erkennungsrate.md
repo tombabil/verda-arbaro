@@ -4,7 +4,7 @@ thema: klima-schaeden
 status: belegt
 stand: 2026-12-23
 geltung: Mitteleuropa (Messung Bayerischer Wald 2018–2019); Hundeversuche Schweden und Finnland
-quellen: [kautz-2023-befallssymptome-buchdrucker, kautz-2024-fernerkundung-buchdrucker, johansson-2019-spuerhunde-buchdrucker, kangaslampi-2026-spuerhunde-buchdrucker, triebenbacher-2022-geheimdienstmethoden, triebenbacher-2023-befallssuche-borkenkaefer, lwf-2025-merkblatt-14-borkenkaefer, forstbw-2016-borkenkaefer-waldbesitzende]
+quellen: [kautz-2023-befallssymptome-buchdrucker, kautz-2024-fernerkundung-buchdrucker, johansson-2019-spuerhunde-buchdrucker, kangaslampi-2026-spuerhunde-buchdrucker, triebenbacher-2022-geheimdienstmethoden, triebenbacher-2023-befallssuche-borkenkaefer, lwf-2025-merkblatt-14-borkenkaefer, forstbw-2016-borkenkaefer-waldbesitzende, thueringenforst-2018-mi-33-buchdrucker]
 ---
 
 # Käferkontrolle – wie viele befallene Fichten eine Begehung findet
@@ -34,7 +34,7 @@ Bohrmehl ist nur etwa zwei Wochen lang zu finden [triebenbacher-2023-befallssuch
 | LWF Bayern | möglichst wöchentlich [lwf-2025-merkblatt-14-borkenkaefer, PDF-S. 5] | ein- bis zweiwöchentlich [triebenbacher-2022-geheimdienstmethoden] |
 | ForstBW | April–September alle 14 Tage, bei Massenvermehrung oder Trockenheit wöchentlich | Oktober–März monatlich [forstbw-2016-borkenkaefer-waldbesitzende, Abschnitt Überwachen] |
 
-Eine Thüringer Vorgabe mit festem Rhythmus wurde nicht gefunden.
+Eine Thüringer Vorgabe mit festem Rhythmus wurde nicht gefunden. ThüringenForst fordert zur Kontrolle nach dem Schwarmflug auf und nennt die Stellen mit Vorrang (Sturmwürfe, aufgerissene Ränder, Käferlöcher des Vorjahrs), aber keinen Abstand der Gänge [thueringenforst-2018-mi-33-buchdrucker].
 
 ### Hunde
 

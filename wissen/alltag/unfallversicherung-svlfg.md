@@ -2,9 +2,9 @@
 titel: Gesetzliche Unfallversicherung (SVLFG) für Waldbesitzer – Pflicht, Befreiung, Beitrag
 thema: alltag
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-23
 geltung: Deutschland (bundeseinheitlicher Beitragsmaßstab), Umlagejahr 2025
-quellen: [sgb-vii-2026, svlfg-2025-satzung-57-nachtrag, svlfg-2026-beitrag-lbg-2025, svlfg-2025-risikofaktoren, svlfg-2025-pm-beitrag-2024]
+quellen: [sgb-vii-2026, svlfg-2025-satzung-57-nachtrag, svlfg-2026-beitrag-lbg-2025, svlfg-2025-risikofaktoren, svlfg-2025-pm-beitrag-2024, svlfg-2023-vortrag-beitraege-forst]
 ---
 
 # Gesetzliche Unfallversicherung (SVLFG) für Waldbesitzer – Pflicht, Befreiung, Beitrag
@@ -45,6 +45,17 @@ Annahmen: nur Forst, keine weiteren Produktionsverfahren, Produktionsverfahrensf
 
 **Entwicklung:** Mindestgrundbeitrag 2024: 88,26 € [svlfg-2025-pm-beitrag-2024], 2025: 98,04 € (+11,1 %) [svlfg-2026-beitrag-lbg-2025]. Wert einer Forst-BER 2024: 80,62 €, 2025: 83,20 € (+3,2 %) [svlfg-2025-risikofaktoren]. Für kleine Forstbetriebe wiegt der steigende Grundbeitrag am schwersten [svlfg-2026-beitrag-lbg-2025].
 
+**Betriebe über 100 ha (Ergänzung 23.12.2026).** Über 100 ha geht der Nutzungssatz NS in die Formel ein: BER = ((1,3655 + 2,648 · (ha + 95)^-0,4933 · ((ha − 5) + 0,047102 · (NS − 5) · (ha − 100))) · 1,33) · 0,96, mit mindestens 4 Festmetern je ha [svlfg-2025-satzung-57-nachtrag, Anlage 1 Ziffer 1]. Ab 1.000 ha bleibt der Satz je ha gleich [svlfg-2023-vortrag-beitraege-forst, Folie Wertberechnung Forsten]. Die Formel trifft das Beispiel der SVLFG für 130 ha und 6,5 Efm (31,4548 BER) [svlfg-2023-vortrag-beitraege-forst, Beispiel 2].
+
+| Waldfläche | Beitrag 2025 bei 4 / 5 / 7 Fm je ha Nutzungssatz (eigene Rechnung, nach Bundesmitteln) |
+|---|---|
+| 100 ha | 1.818 € (ohne Einfluss des Nutzungssatzes) |
+| 200 ha | 2.833 / 2.898 / 3.027 € |
+| 500 ha | 4.849 / 5.032 / 5.399 € |
+| 1.000 ha | 7.095 / 7.405 / 8.026 € |
+
+**Stillgelegter Wald.** Nur vertraglich aus der Produktion genommener Wald zählt mit 0,1000 BER/ha; bundesweit sind das rund 14.000 ha [svlfg-2023-vortrag-beitraege-forst, Folie LBG Wertberechnung Forsten]. Wer ohne Vertrag nichts nutzt, zahlt den vollen Satz, denn Eigentum und Nutzungsmöglichkeit reichen für die Beitragspflicht [svlfg-2023-vortrag-beitraege-forst, Folie Aktuelle Rechtslage]. Dass dafür der volle Satz gilt, ist aus beiden Folien geschlossen.
+
 ## Streitpunkte
 
 Auf derselben SVLFG-Seite steht einmal eine Senkungsquote von 19,15 %, an anderer Stelle „bis zu 19,5 %“ [svlfg-2026-beitrag-lbg-2025]. Für die Rechnung wurde 19,15 % verwendet. Die SVLFG selbst schreibt, dass das Niveau der Grundbeiträge von Mitgliedern „als nicht gerecht empfunden“ wird; sie hält es wegen Präventions- und Verwaltungskosten für nötig [svlfg-2026-beitrag-lbg-2025].
@@ -63,5 +74,5 @@ Auf derselben SVLFG-Seite steht einmal eine Senkungsquote von 19,15 %, an andere
 
 ## Offene Fragen
 
-- Formel für Betriebe über 100 ha mit Nutzungssatz nicht vollständig ausgewertet.
+- Beitragsbescheid eines Thüringer Forstbetriebs um 100 ha zum Abgleich; Nachweis, den die SVLFG für vertraglich stillgelegten Wald verlangt.
 - Neues Beitragsgutachten 2026 der SVLFG (auf der Seite verlinkt) nicht gelesen; mögliche Änderungen ab Umlagejahr 2026.

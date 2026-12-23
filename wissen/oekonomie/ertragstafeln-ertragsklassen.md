@@ -4,7 +4,7 @@ thema: oekonomie
 status: umstritten
 stand: 2026-12-19
 geltung: Nordwestdeutschland (Tafeln der NW-FVA 2024); Übertragung auf Thüringen nur mit Vorbehalt
-quellen: [albert-2024-ertragstafeln-nwfva, albert-2025-ertragstafeln-praxistest, ffk-gotha-2024-bwi4-thueringen, thuerwaldg-2026-amtlich, pretzsch-2014-wachstum-beschleunigt]
+quellen: [albert-2024-ertragstafeln-datensatz, nwfva-2019-treegross-modelleinstellungen, albert-2024-ertragstafeln-nwfva, albert-2025-ertragstafeln-praxistest, ffk-gotha-2024-bwi4-thueringen, thuerwaldg-2026-amtlich, pretzsch-2014-wachstum-beschleunigt]
 ---
 
 # Ertragstafeln und Ertragsklassen
@@ -20,6 +20,7 @@ Eine Ertragstafel ist eine Tabelle, die für eine Baumart zeigt, wie ein gleicha
 - **dGZ (durchschnittlicher Gesamtzuwachs):** gesamte bis zu einem Alter produzierte Holzmenge (Gesamtwuchsleistung, GWL) geteilt durch das Alter; Maß für die mittlere Produktivität.
 - **Laufender Zuwachs:** Zuwachs in einem bestimmten Alter; er steigt in jungen Jahren steil an und fällt später ab.
 - **Bestockungsgrad:** Verhältnis der tatsächlichen zur tafelmäßigen Grundfläche. Weil die neue Tafel den Bestockungsgrad 1,0 anders definiert, sind Werte nach Schober nicht direkt vergleichbar: Für einen Beispielbestand (Buche, Münden) ergibt Bestockungsgrad nach Schober × 1,17 den Wert nach der neuen Tafel; der Umrechnungsfaktor ist aber nach Baumart, Bonität und Alter gestaffelt und nicht allgemein 1,17 [albert-2025-ertragstafeln-praxistest, Tab. 1].
+- **Volumen in der Tafel:** Derbholz mit Rinde. Eine andere Volumenfunktion verschiebt den Vorrat bei gleicher Grundfläche und Höhe im Mittel um −3 bis +8 %; Vergleich und freie Funktionen im Eintrag `wissen/waldbau/volumenfunktionen-derbholz.md` (eigene Rechnung) [albert-2024-ertragstafeln-datensatz; nwfva-2019-treegross-modelleinstellungen].
 - Annahmen der neuen Tafeln: mittleres Ertragsniveau, gestaffelte Hochdurchforstung, Ober- und Zwischenstand, gleichaltrige Reinbestände, Planungszeitraum bis 20 Jahre [albert-2024-ertragstafeln-nwfva, S. 1–2, 4, 17–18; Planungszeitraum auch S. 18].
 
 ## Zahlen
