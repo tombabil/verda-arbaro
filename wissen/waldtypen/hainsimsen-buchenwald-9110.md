@@ -2,7 +2,7 @@
 titel: Hainsimsen-Buchenwald (FFH-Lebensraumtyp 9110)
 thema: waldtypen
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Thüringen (Arten und Regeln); Bewertungsschwellen Sachsen; Erhaltungszustand kontinentale Region Deutschlands
 quellen: [tlubn-2021-rote-listen-thueringen, tlwjf-2003-steckbriefe-wald-lrt-thueringen, lfulg-2009-kbs-wald-lrt-sachsen, thueringenforst-2015-baumartenempfehlung-tabellenwerk, bmu-2020-ffh-bericht-2019-lrt, bfn-2019-ffh-bericht-berichtsdaten-wald-lrt, hlnug-2025-lrt-vergleich-he-de, arenhoevel-2017-fichte-thueringen, dwd-2024-klimamittel-1991-2020, ffk-gotha-2024-bwi4-thueringen, lwf-2009-kartieranleitung-schwarzspecht, lauterbach-2010-waldnaturschutz-vogelschutzgebiete, bushart-suck-2008-pnv-thueringen, tlwjf-2004-bewertung-ehz-wald-lrt-thueringen, dengler-2023-eive, schmidt-2011-waldartenliste-gefaesspflanzen, weckesser-schmidt-2004-luzulo-fagetum, utschick-2004-leitarten-waldvoegel, corsmann-1989-buchenwald-brutvoegel, reil-2017-roetelmaus-dichte, hochleitner-2026-siebenschlaefer-mast, blaschke-2022-pilze-buche, dwd-2026-phaenologie-jahresmelder]
 ---
@@ -99,7 +99,7 @@ Buche ist schattentolerant und setzt sich unter Schirm durch. Nach flächiger St
 ## Streitpunkte
 
 - **Natürliche Waldgesellschaft der Thüringer-Wald-Fichtenforsten:** Nach der heutigen PNV-Karte überwiegt Buchenwald [arenhoevel-2017-fichte-thueringen, S. 81]; das Tabellenwerk von ThüringenForst nennt für viele Silikatstandorte im Mittleren Thüringer Wald für 2041–2070 einen Beerstrauch-Fichten-Tannenwald [thueringenforst-2015-baumartenempfehlung-tabellenwerk, S. 104]. Wie groß der Anteil des Hainsimsen-Buchenwalds tatsächlich ist, bleibt offen. Ergänzung 2026-12-19: Für das heutige Klima beziffert die PNV-Karte die L-Einheiten auf rund 48,5 % der Landesfläche, im Thüringer Wald v. a. als Hainsimsen-Tannen-Buchenwald (Vegetationsgebiet „Hainsimsen-Tannen-Buchenwald“ 9,8 %, Berglagen 400–900 m) [bushart-suck-2008-pnv-thueringen, S. 40–48, 62–65]. Offen bleibt nur, welche Gesellschaft unter künftigem Klima natürlich wäre; das PNV-Werk äußert sich dazu nicht.
-- Die Bewertungsschwellen stammen aus Sachsen, nicht aus Thüringen.
+- Die Bewertungsschwellen im Haupttext stammen aus Sachsen; die Thüringer Schwellen stehen im Nachtrag.
 
 ## Lebewelt (Ergänzung 2026-12-20)
 

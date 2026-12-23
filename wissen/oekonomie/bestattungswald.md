@@ -2,9 +2,9 @@
 titel: Bestattungswald (Waldfriedhof) als Einnahmequelle in Thüringen
 thema: oekonomie
 status: offen
-stand: 2026-12-19
+stand: 2026-12-23
 geltung: Thüringen
-quellen: [thuerbestg-2018, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-geschaeftsberichte-2015-2024]
+quellen: [thuerbestg-2018, thueringenforst-2020-geschaeftsbericht-2019, thueringenforst-geschaeftsberichte-2015-2024, gvbl-th-2024-nr9-verwaltungsrecht]
 ---
 
 # Bestattungswald
@@ -19,7 +19,7 @@ In Thüringen darf ein Friedhof als **Waldfriedhof** im Wald angelegt werden, oh
 - **Träger:** nur Gemeinden oder öffentlich-rechtliche Religions- bzw. Weltanschauungsgemeinschaften. Sie dürfen Dritte als Verwaltungshelfer einsetzen [thuerbestg-2018, § 24 Abs. 2–3].
 - **Genehmigung:** Anlage und Erweiterung brauchen eine Genehmigung. Sie wird unter anderem versagt, wenn Grundwasser oder Boden gefährdet sind [thuerbestg-2018, § 27 Abs. 1].
 - **Waldfriedhof:** Er wird im Einvernehmen mit unterer Forst- und unterer Naturschutzbehörde und nach Anhörung der Regionalplanung angelegt, eine Umwandlung nach § 10 ThürWaldG ist nicht nötig. Voraussetzungen sind ausschließlich Urnen, keine Gebäude, Grabmale oder Einfassungen, die klare Erkennbarkeit als Bestattungsplatz und eine grundbuchliche Sicherung der Nutzungsdauer. Eine Einfriedung ist nicht nötig. Eingriffe, die den Friedhofszweck beeinträchtigen können, brauchen die Einwilligung des Trägers [thuerbestg-2018, § 27 Abs. 4].
-- Die gelesene Fassung ist eine nicht amtliche Konsolidierung (Stand der Änderungen 2018, § 27 seit 2016). Eine Änderung von 2024 habe ich nicht geprüft.
+- Die gelesene Fassung ist eine nicht amtliche Konsolidierung (Stand der Änderungen 2018, § 27 seit 2016). Die Änderung vom 2.7.2024 betrifft nur § 22 Abs. 6 Satz 2 (Verweis auf das Verwaltungsverfahrensrecht), nicht den Waldfriedhof [gvbl-th-2024-nr9-verwaltungsrecht, Art. 12].
 
 ## Zahlen
 
@@ -48,4 +48,3 @@ In Thüringen darf ein Friedhof als **Waldfriedhof** im Wald angelegt werden, oh
 
 - Übliche Entgelte für Flächenbereitstellung (Pacht oder Beteiligung je Grabstätte bzw. Baum) und Erlöse je ha.
 - Typische Nutzungsdauer (Ruhezeiten) und Vertragslaufzeiten bei Thüringer Waldfriedhöfen.
-- Inhalt der Änderung des ThürBestG von 2024.

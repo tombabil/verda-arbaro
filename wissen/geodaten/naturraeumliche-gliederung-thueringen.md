@@ -2,7 +2,7 @@
 titel: Naturräumliche Gliederung Thüringens als Geodatensatz
 thema: geodaten-standort
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Freistaat Thüringen
 quellen: [tlubn-2022-naturraeume-datensatz, bushart-suck-2008-pnv-thueringen, hiekel-2004-naturraeume-thueringens, dwd-2024-klimamittel-1991-2020, ffk-gotha-2024-bwi4-thueringen]
 ---
@@ -275,4 +275,4 @@ Startwerte je Naturraum stehen als Kennzahlen `geo-nr-<Nummer>-flaeche`, `-walda
 - Für neun Naturräume nennt das Buch keinen Waldanteil in Prozent (1.3.6, 2.2, 2.7, 2.9, 3.1, 3.2, 3.5, 6.5, 7.1); bei 5.1, 5.2 und 7.3 steht nur „waldarm“ oder „nahezu waldfrei“, bei 7.4 je ein Wert für zwei Teilgebiete. Diese Lücke ließe sich durch eine Verschneidung des Datensatzes mit einer Waldkarte schließen, etwa den Forsteinrichtungs-Geodaten.
 - Zuordnung Naturräume ↔ forstliche Wuchsbezirke: Das Buch sagt dazu nichts. Eine Verschneidung mit der Wuchsgebietskarte steht aus.
 - Die angekündigte CD-ROM (2005) mit Naturschutzzielen je Naturraum und Schutzgebietslisten wurde nicht gesehen.
-- Naturraumbezogene Klimawerte 1991–2020 fehlen; bisher gibt es nur Stationswerte.
+- Klimawerte 1991–2020 je Naturraum stehen in `klimaprojektionen-naturraeume-thueringen.md`.

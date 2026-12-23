@@ -60,4 +60,4 @@ Referenz für großflächigen Buchen-Prozessschutz auf Muschelkalk in Thüringen
 
 - Aktuelle Fassung des ThürNPHG und der Zonenverordnung 2009 (Flächenanteil Zone 1).
 - Ergebnisse der zweiten Wiederholungsinventur (2019–2023), insbesondere Totholz nach der Dürre.
-- Wildtiermanagement (Abschusszahlen, Jagdruhezonen) und Forschungsergebnisse (Totholz, Artenvielfalt).
+- Jährliche Abschusszahlen; Totholzvorrat nach 2010.

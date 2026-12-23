@@ -2,9 +2,9 @@
 titel: Saarland – Wald- und Jagdrecht für Waldbesitzer im Überblick
 thema: recht-wald
 status: offen
-stand: 2026-12-19
+stand: 2026-12-23
 geltung: Saarland
-quellen: [lwaldg-saarland-2021-lexaris, sjg-saarland-2007, bjagdg-2026, bnatschg-2026, dnoti-2026-vorkaufsrechte, dnoti-2019-freigrenzen, grdstvg-2026, bwaldg-2021]
+quellen: [lwaldg-saarland-2021-lexaris, sjg-saarland-2007, bjagdg-2026, bnatschg-2026, dnoti-2026-vorkaufsrechte, dnoti-2019-freigrenzen, grdstvg-2026, bwaldg-2021, gg-2026-art-72]
 ---
 
 # Saarland – Wald- und Jagdrecht im Überblick
@@ -103,7 +103,7 @@ Alle Werte aus nicht amtlicher Abschrift (Stand 2021), deshalb in der Kennzahlen
 
 ## Streitpunkte
 
-- **Pachtdauer und Bundesrecht:** Das SJG nennt fünf bis zehn Jahre [sjg-saarland-2007, § 9 Abs. 3], das Bundesjagdgesetz mindestens neun Jahre (Soll) und erlaubt den Ländern dort ausdrücklich nur eine höhere Mindestpachtzeit [bjagdg-2026, § 11 Abs. 4]. Der niedrigere Saarland-Wert ist also eine Abweichung vom Bundesrecht; ihre verfassungsrechtliche Grundlage (Abweichungsrecht der Länder im Jagdwesen) wurde hier nicht mit eigenem Steckbrief belegt. Der Landeswert steht im Landesgesetz.
+- **Pachtdauer und Bundesrecht:** Das SJG nennt fünf bis zehn Jahre [sjg-saarland-2007, § 9 Abs. 3], das Bundesjagdgesetz mindestens neun Jahre (Soll) und erlaubt den Ländern dort ausdrücklich nur eine höhere Mindestpachtzeit [bjagdg-2026, § 11 Abs. 4]. Der niedrigere Saarland-Wert ist also eine Abweichung vom Bundesrecht; Grundlage kann das Abweichungsrecht der Länder im Jagdwesen sein; dabei geht das jeweils spätere Gesetz vor [gg-2026-art-72, Abs. 3]. Der Landeswert steht im Landesgesetz.
 - **Gemeinschaftsjagd 150 ha:** stimmt mit § 8 BJagdG überein; die Zusatzbedingung „75 ha zusammenhängend bejagbar“ ist Landesrecht [sjg-saarland-2007, § 6 Abs. 1].
 - **Aktualität:** Änderung des Waldgesetzes von 2024 nicht gelesen (siehe oben).
 

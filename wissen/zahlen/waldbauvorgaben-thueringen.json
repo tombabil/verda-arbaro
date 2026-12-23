@@ -255,8 +255,7 @@
     "quelle": "thueringenforst-2015-dienstordnung-waldbau",
     "fundstelle": "S. 13; Anlage 7 Nr. 2",
     "status": "belegt",
-    "anmerkung": "Dublette; zuzüglich Mischbaumarten. Maßgebliche Kennzahl: waldbau.json#waldbau-fichten-nv-hoechststammzahl-th (Arenhövel 2017), hier am DO-Text bestätigt",
-    "verweis": "waldbau.json#waldbau-fichten-nv-hoechststammzahl-th"
+    "anmerkung": "zuzüglich Mischbaumarten. Maßgebliche Kennzahl; am Text der DO Waldbau bestätigt. Gleiche Zahl bei Arenhövel 2017 (waldbau-fichten-nv-hoechststammzahl-th)."
   },
   {
     "id": "wbvth-fichten-nv-hd-max",

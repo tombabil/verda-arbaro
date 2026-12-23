@@ -1158,29 +1158,31 @@
  },
  {
   "id": "wt-klima-muehlhausen-temperatur",
-  "groesse": "Jahresmitteltemperatur DWD-Station Mühlhausen (300 m)",
+  "groesse": "Jahresmitteltemperatur DWD-Station Mühlhausen (Stations-ID 3370, 300 m)",
   "wert": 8.8,
   "einheit": "°C",
   "bezugsjahr": "1991-2020",
   "geltung": "Mühlhausen",
   "quelle": "dwd-2024-klimamittel-1991-2020",
   "fundstelle": "Temperatur_1991-2020.txt, Spalte Jahr",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "Nicht zu verwechseln mit der Station Mühlhausen/Thüringen-Görmar (ID 6305, 193 m: 9,4 °C, 528 mm); beide Stationen an der DWD-Stationsliste bestätigt 23.12.2026"
  },
  {
   "id": "wt-klima-muehlhausen-niederschlag",
-  "groesse": "Jahresniederschlag DWD-Station Mühlhausen (300 m)",
+  "groesse": "Jahresniederschlag DWD-Station Mühlhausen (Stations-ID 3370, 300 m)",
   "wert": 692.8,
   "einheit": "mm",
   "bezugsjahr": "1991-2020",
   "geltung": "Mühlhausen",
   "quelle": "dwd-2024-klimamittel-1991-2020",
   "fundstelle": "Niederschlag_1991-2020.txt, Spalte Jahr",
-  "status": "belegt"
+  "status": "belegt",
+  "anmerkung": "Nicht zu verwechseln mit der Station Mühlhausen/Thüringen-Görmar (ID 6305, 193 m: 9,4 °C, 528 mm); beide Stationen an der DWD-Stationsliste bestätigt 23.12.2026"
  },
  {
   "id": "wt-klima-muehlhausen-niederschlag-mai-sep",
-  "groesse": "Niederschlag Mai–September DWD-Station Mühlhausen (300 m)",
+  "groesse": "Niederschlag Mai–September DWD-Station Mühlhausen (Stations-ID 3370, 300 m)",
   "wert": 317.6,
   "einheit": "mm",
   "bezugsjahr": "1991-2020",
@@ -1188,7 +1190,7 @@
   "quelle": "dwd-2024-klimamittel-1991-2020",
   "fundstelle": "Niederschlag_1991-2020.txt, Monate 05–09",
   "status": "belegt",
-  "anmerkung": "eigene Summe der Monatswerte Mai, Jun., Jul., Aug., Sept.; bei der Prüfung 2026-12-18 korrigiert (vorher 297,2 mm = Summe April–August)"
+  "anmerkung": "eigene Summe der Monatswerte Mai, Jun., Jul., Aug., Sept.; bei der Prüfung 2026-12-18 korrigiert (vorher 297,2 mm = Summe April–August); Nicht zu verwechseln mit der Station Mühlhausen/Thüringen-Görmar (ID 6305, 193 m: 9,4 °C, 528 mm); beide Stationen an der DWD-Stationsliste bestätigt 23.12.2026"
  },
  {
   "id": "wt-klima-langensalza-temperatur",

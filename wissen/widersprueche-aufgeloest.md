@@ -2,9 +2,9 @@
 titel: Aufgelöste und eingeordnete Widersprüche aus Runde 1
 thema: widersprueche
 status: umstritten
-stand: 2026-12-20
+stand: 2026-12-23
 geltung: Thüringen und Deutschland, je nach Punkt (siehe Abschnitte)
-quellen: [gvbl-th-2019-nr9-naturschutzrecht, thuernphg-1997-hainich, tlubn-2026-schutzgebiete-datensatz, thueringenforst-2026-forstliche-geodaten, uni-goettingen-2026-hainich-untersuchungsgebiet, nlp-hainich-2026-website, nlp-hainich-2026-wildkatze, arenhoevel-2017-fichte-thueringen, thueringenforst-2022-waldschutzinfo-sturm, tiebel-2017-strukturelemente-samenausbreitung, tls-2008-holzeinschlag-2007, ffk-gotha-2024-bwi4-thueringen, thueringenforst-2025-waldschutzinfo-buchdrucker, schall-2018-bewirtschaftung-biodiversitaet-buche, hessenmoeller-2018-buchenplenterwald-thueringen, knoke-2010-dauerwald-oekonomie, zingg-2011-warum-plentern, schmidt-2016-forstlicher-wegebau-sachsen, helbig-2022-pflege-holzabfuhrwege, brieger-2021-rueckepferd-vorrueckeraupe, runkel-2022-pferderueckung, tlubn-2025-rekis-klimasteckbriefe, bmleh-2026-wze-2025, bwaldg-2021, thuerwaldg-2020, thuerwaldg-2026-amtlich, destatis-2026-genesis-41261-holzeinschlag, thueringenforst-2019-geschaeftsbericht-2018, thueringenforst-2022-geschaeftsbericht-2021, tmuenf-2025-waldzustandsbericht-thueringen, bmleh-2026-holzmarktbericht-2025, pefc-thueringen-2015-waldbericht, tls-2026-schadholz-ursachen, teeb-de-2012-stadtwald-luebeck, lrh-sh-2015-bemerkungen-kommunale-forsten]
+quellen: [gvbl-th-2019-nr9-naturschutzrecht, thuernphg-1997-hainich, tlubn-2026-schutzgebiete-datensatz, thueringenforst-2026-forstliche-geodaten, uni-goettingen-2026-hainich-untersuchungsgebiet, nlp-hainich-2026-website, nlp-hainich-2026-wildkatze, arenhoevel-2017-fichte-thueringen, thueringenforst-2022-waldschutzinfo-sturm, tiebel-2017-strukturelemente-samenausbreitung, tls-2008-holzeinschlag-2007, ffk-gotha-2024-bwi4-thueringen, thueringenforst-2025-waldschutzinfo-buchdrucker, schall-2018-bewirtschaftung-biodiversitaet-buche, hessenmoeller-2018-buchenplenterwald-thueringen, knoke-2010-dauerwald-oekonomie, zingg-2011-warum-plentern, schmidt-2016-forstlicher-wegebau-sachsen, helbig-2022-pflege-holzabfuhrwege, brieger-2021-rueckepferd-vorrueckeraupe, runkel-2022-pferderueckung, tlubn-2025-rekis-klimasteckbriefe, bmleh-2026-wze-2025, bwaldg-2021, thuerwaldg-2020, thuerwaldg-2026-amtlich, destatis-2026-genesis-41261-holzeinschlag, thueringenforst-2019-geschaeftsbericht-2018, thueringenforst-2022-geschaeftsbericht-2021, tmuenf-2025-waldzustandsbericht-thueringen, bmleh-2026-holzmarktbericht-2025, pefc-thueringen-2015-waldbericht, tls-2026-schadholz-ursachen, teeb-de-2012-stadtwald-luebeck, lrh-sh-2015-bemerkungen-kommunale-forsten, albert-2025-ertragstafeln-praxistest, thuenen-2026-bwi-rohdaten-api, ebert-2021-wildkatzenmonitoring-hunsrueck-hochwald]
 ---
 
 # Aufgelöste und eingeordnete Widersprüche aus Runde 1
@@ -66,7 +66,7 @@ Prüfvermerk 19.12.2026 (unabhängige Nachrechnung): Die Polygonflächen (Nation
 - Deutsche Seite: „aktuell etwa 40“ Wildkatzen im Nationalpark und ungefähr 600 in Thüringen, ohne Jahr.
 - Englische Seite: „at the moment (2017)“ lebten etwa 60 Tiere „here“ und schätzungsweise 300 in Thüringen. Nach dem Zusammenhang ist mit „here“ der Hainich als Lebensraum gemeint; vom Nationalpark spricht der Satz nicht ausdrücklich (am 19.12.2026 bei der Prüfung nachgelesen).
 
-**Ursache:** Nicht geklärt. Keine der beiden Seiten nennt eine Methode. Eine unabhängige Bestandserhebung fand ich nicht. Möglich sind ein anderer Stand, ein anderer Bezugsraum oder eine andere Methode (Fotofallen, Genetik).
+**Ursache:** Nicht geklärt. Keine der beiden Seiten nennt eine Methode. Eine unabhängige Bestandserhebung fand ich nicht. Als Vergleich: Im Nationalpark Hunsrück-Hochwald ergab ein genetisches Verfahren 2017 zusammen 0,65 Tiere je km² [ebert-2021-wildkatzenmonitoring-hunsrueck-hochwald, S. 113]; die Größenordnung der Hainich-Angaben ist damit plausibel. Möglich sind ein anderer Stand, ein anderer Bezugsraum oder eine andere Methode (Fotofallen, Genetik).
 
 **Entscheidung:** Der Status bleibt umstritten, mit der Spanne 40–60 Tiere. Der Rechenwert ist 50, die Mitte der Spanne, weil keine Fassung besser belegt ist. Die daraus abgeleitete Dichte beträgt 0,5–0,8 Tiere je 100 ha Nationalparkfläche (eigene Rechnung).
 
@@ -312,6 +312,18 @@ Nachtrag vom 20.12.2026 aus dem Faktencheck der Praxisstimmen.
 
 **Geänderte Dateien:**
 - Eintrag: `widersprueche-aufgeloest.md` (dieser Abschnitt).
+
+## 17. Zuwachsrückgang der Eiche in Thüringen (Klimafaktor 1,0 oder 0,68)
+
+**Widerspruch:** Die NW-FVA sieht für die Eiche keinen Klimaabschlag auf den Tafelzuwachs [albert-2025-ertragstafeln-praxistest, Tab. 2]. Das Thüringer BWI-Handout nennt einen Rückgang von 9,5 auf 6,5 m³/ha/a, also Faktor 0,68 [ffk-gotha-2024-bwi4-thueringen, S. 9].
+
+**Ursache:** Verschiedene Größen. Der Faktor 0,68 vergleicht zwei Perioden je Hektar, der NW-FVA-Faktor den Zuwachs mit der Tafel. Eine eigene Auswertung der BWI-Einzelbäume findet bei gleichem BHD, Alter und gleicher Dichte nur Faktor 0,88 (0,85–0,92) zwischen den Perioden und 2012–2022 gegenüber der Tafel 1,10 (0,94–1,26) [thuenen-2026-bwi-rohdaten-api, eigene Auswertung]. Woher der übrige Rückgang je Hektar kommt, ist nicht geprüft.
+
+**Entscheidung:** Der Rechenwert 1,0 bleibt. 0,68 taugt nicht als Faktor auf die Tafel. Die Auswertung betrifft nur Grundfläche und überlebende Bäume, daher Status `schaetzung`.
+
+**Geänderte Dateien:**
+- Eintrag: `waldbau/wachstumsmodelle-ertragstafeln.md`.
+- Kennzahlen: `zahlen/ertragstafeln-wachstum.json` (`et-zuwachsverhaeltnis-bwi-einzelbaum-th-*`, `et-tafelverhaeltnis-bwi-g-th-*`).
 
 ## An den Themenblock Recht abgegeben
 

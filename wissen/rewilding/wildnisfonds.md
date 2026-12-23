@@ -2,7 +2,7 @@
 titel: Wildnisfonds und Förderrichtlinie KlimaWildnis des Bundes
 thema: rewilding
 status: belegt
-stand: 2026-12-18
+stand: 2026-12-23
 geltung: Deutschland
 quellen: [zug-2021-wildnisfonds-infoblatt, foerderdatenbank-2026-wildnisfonds, bmuv-2024-frl-klimawildnis, naturstiftung-david-2026-jahresbericht-2025]
 ---
@@ -67,4 +67,4 @@ Option „Verkauf/Nutzungsverzicht an Wildnisprogramm“ mit Erlös bis Verkehrs
 
 - Aktuelles Jahresbudget des Wildnisfonds (Bundeshaushalt 2026) nicht geprüft.
 - Volltext der Richtlinie vom 24.06.2019 über die Förderdatenbank gelesen; spätere Änderungen der Richtlinie (Bundesanzeiger) nicht geprüft.
-- Durchschnittliche Kaufpreise je ha in geförderten Fällen nicht belegt.
+- Kaufpreise je ha in weiteren geförderten Fällen (belegt ist die Hohe Schrecke, siehe `hohe-schrecke.md`).

@@ -477,7 +477,9 @@
     "geltung": "Thüringen, Landeswald",
     "quelle": "arenhoevel-2017-fichte-thueringen",
     "fundstelle": "S. 86",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Dublette; maßgeblich ist wbvth-fichten-nv-hoechststammzahl (DO Waldbau 2015).",
+    "verweis": "waldbauvorgaben-thueringen.json#wbvth-fichten-nv-hoechststammzahl"
   },
   {
     "id": "waldbau-ueberschirmung-buche-nv-he",

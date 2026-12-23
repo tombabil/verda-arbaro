@@ -2,9 +2,9 @@
 titel: Sachsen-Anhalt – Wald- und Jagdrecht für Waldbesitzer im Überblick
 thema: recht-wald
 status: offen
-stand: 2026-12-19
+stand: 2026-12-23
 geltung: Sachsen-Anhalt
-quellen: [lwaldg-lsa-2020, lt-lsa-2024-drs-8-3708, abgeordnetenwatch-2024-lwaldg-lsa, pkwaldvo-lsa-2012, dnoti-2026-vorkaufsrechte, dnoti-2019-freigrenzen, grdstvg-2026, bjagdg-2026, ljagdg-lsa-2011, ljagdg-lsa-2026, lt-lsa-2026-komm-to-april-ljagdg, bverfg-2022-1-bvr-2661-21, bwaldg-2021]
+quellen: [lwaldg-lsa-2020, lt-lsa-2024-drs-8-3708, abgeordnetenwatch-2024-lwaldg-lsa, pkwaldvo-lsa-2012, dnoti-2026-vorkaufsrechte, dnoti-2019-freigrenzen, grdstvg-2026, bjagdg-2026, ljagdg-lsa-2026, lt-lsa-2026-komm-to-april-ljagdg, bverfg-2022-1-bvr-2661-21, bwaldg-2021]
 ---
 
 # Sachsen-Anhalt – Wald- und Jagdrecht im Überblick
@@ -76,13 +76,12 @@ Das LWaldG regelt das Betreten von Wald und Feld zusammen als „freie Landschaf
 
 ### 8. Jagd
 
-Das Landesjagdgesetz für Sachsen-Anhalt vom 23.7.1991 konnte nicht im Wortlaut gelesen werden (Portal nicht lesbar, Bundesamt-für-Justiz-Seite nicht erreichbar). 2026 lag dem Landtag ein Änderungsgesetz vor, das unter anderem den Wolf ins Jagdrecht aufnehmen und eine Ersatzpflicht bei Wildschäden wieder einführen sollte [lt-lsa-2026-komm-to-april-ljagdg, TOP 9]. Bekannt ist daher nur:
+Grundlage ist die Gesamtausgabe des Landesjagdgesetzes vom 23.7.1991 mit letzter Änderung vom 13.5.2026 (GVBl. LSA S. 231), am amtlichen Portal in Auszügen gelesen [ljagdg-lsa-2026]. Dem Landtag lag 2026 ein Änderungsgesetz vor, das unter anderem den Wolf ins Jagdrecht aufnehmen und eine Ersatzpflicht bei Wildschäden wieder einführen sollte [lt-lsa-2026-komm-to-april-ljagdg, TOP 9].
 
-- **Eigenjagdbezirk:** Bundesrecht 75 ha; Länder dürfen nur höher festsetzen [bjagdg-2026, § 7]. Ein früherer Steckbrief nennt für § 9 LJagdG LSA keine eigene Zahl, wurde aber nie am Text geprüft [ljagdg-lsa-2011]. Der Wert bleibt deshalb „offen“.
-- **Gemeinschaftlicher Jagdbezirk:** Bundesrecht 150 ha, Länder dürfen höher festsetzen [bjagdg-2026, § 8 Abs. 1 und 4]; die Landesregel ist nicht geprüft.
-- **Abschussplanung:** Bundesrecht: Abschussplan für Schalenwild außer Schwarzwild, bestätigt oder festgesetzt von der Behörde im Einvernehmen mit dem Jagdbeirat; Näheres regeln die Länder [bjagdg-2026, § 21 Abs. 2]. Die Landesregel ist nicht geprüft.
-- **Pachtdauer:** Bundesrecht: mindestens neun Jahre (Sollvorschrift), Länder dürfen höher festsetzen [bjagdg-2026, § 11 Abs. 4]. Die Landesregel ist nicht geprüft.
-- **Hinweis auf parallele Prüfung:** Am selben Tag hat ein anderer Bearbeiter die Gesamtausgabe des LJagdG LSA mit letzter Änderung vom 13.5.2026 (GVBl. LSA S. 231) im amtlichen Portal gelesen und festgehalten: keine eigene Eigenjagd-Mindestgröße (also 75 ha), gemeinschaftliche Jagdbezirke ab 250 ha mit Ausnahmen ab 200 ha, keine eigene Mindestpachtzeit (Verweis auf § 11 Abs. 4 BJagdG) [ljagdg-lsa-2026, §§ 5, 9, 10]. Diese Angaben hat der Bearbeiter dieses Eintrags nicht selbst nachgelesen; sie gelten hier bis zur Gegenprüfung als „offen“. Die Abschussplanung ist auch dort nicht ausgewertet.
+- **Eigenjagdbezirk:** 75 ha nach Bundesrecht, das Land setzt keine eigene Zahl [ljagdg-lsa-2026, § 9; bjagdg-2026, § 7].
+- **Gemeinschaftlicher Jagdbezirk:** 250 ha, Ausnahmen ab 200 ha [ljagdg-lsa-2026, § 10 Abs. 1]; Bundesrecht wären 150 ha [bjagdg-2026, § 8 Abs. 1].
+- **Pachtdauer:** mindestens neun Jahre (Sollvorschrift); das Landesgesetz verweist auf das Bundesrecht [ljagdg-lsa-2026, § 5; bjagdg-2026, § 11 Abs. 4].
+- **Abschussplanung:** Bundesrecht: Abschussplan für Schalenwild außer Schwarzwild, bestätigt oder festgesetzt von der Behörde im Einvernehmen mit dem Jagdbeirat; Näheres regeln die Länder [bjagdg-2026, § 21 Abs. 2]. Die Landesregel ist nicht ausgewertet.
 - **Wald und Wild:** Das Waldgesetz bestimmt, dass Naturverjüngung ohne Zaun möglich sein soll; das Landeszentrum Wald kann Wildschäden feststellen, und die Jagdbehörde muss diese Ergebnisse berücksichtigen [lwaldg-lsa-2020, § 16 Abs. 2].
 
 ### 9. Besonderheiten für Käufer
@@ -126,12 +125,12 @@ Genehmigungen erteilt die untere Forstbehörde beim Landkreis, Beratung und Betr
 - Kennzahlen in `wissen/zahlen/recht-laender-ost.json` (Kennungen `rlo-st-*`).
 - Schwellen wie in Sachsen: Kahlhieb über 2 ha, Wiederaufforstung binnen 3 Jahren; zusätzlich Bestockungsgrad 0,4 als Auslöser.
 - Ereignis „Stilllegung beantragen“: in Sachsen-Anhalt genehmigungspflichtig.
-- Jagdwerte für Sachsen-Anhalt als „offen“ führen, bis der Landestext gelesen ist.
+- Gemeinschaftsjagdbezirk 250 ha (Ausnahme ab 200 ha), Eigenjagd 75 ha, Pacht mindestens 9 Jahre; Abschussplanung vorerst nach Bundesrecht.
 
 ## Offene Fragen
 
 - Aktuelle amtliche Fassung des LWaldG (nach 2020) am Landesrechtsportal oder im GVBl. LSA lesen; Fundstelle der Änderung von 2024 ermitteln.
-- Landesjagdgesetz LSA im Wortlaut lesen (Fassung nach der Änderung 2026): Eigenjagd- und Gemeinschaftsjagd-Mindestgröße, Abschussplanung, Mindestpachtzeit.
+- Landesjagdgesetz LSA: Abschussplanung im Wortlaut lesen (übrige Jagdwerte sind belegt).
 - § 31 NatSchG LSA (naturschutzrechtliches Vorkaufsrecht) im Wortlaut lesen.
 - Gilt die Betreuungsverordnung von 2012 fort, oder gibt es eine neue Verordnung nach § 14 Abs. 3 LWaldG? Aktuelle Entgelte.
 - Sammeln von Waldfrüchten: Landesregel außerhalb des LWaldG?

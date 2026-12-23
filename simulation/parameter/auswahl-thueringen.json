@@ -3364,7 +3364,7 @@
      "alternativen": [
       "waldbau-fichten-nv-hoechststammzahl-th"
      ],
-     "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden. Die gewählte Kennzahl trägt einen Dubletten-Verweis auf waldbau-fichten-nv-hoechststammzahl-th (gleiche Zahl nach Arenhövel 2017, als Alternative genannt); gewählt bleibt der am Text der DO Waldbau bestätigte Wert."
+     "hinweis": "Am Original geprüft (2026-12-19): Zahl gefunden. Gewählt ist der am Text der DO Waldbau bestätigte Wert; Arenhövel 2017 nennt dieselbe Zahl (Alternative)."
     },
     {
      "schluessel": "wiederaufforstung_frist",
@@ -4072,7 +4072,8 @@
      "alternativen": [
       "erntekosten-fva-koenigsbronner-harvester",
       "erntekosten-fva-harvester-mit-vorruecken",
-      "pk-erntekosten-th-baggerharvester-stehend-2025"
+      "pk-erntekosten-th-baggerharvester-stehend-2025",
+      "hk-th-unternehmerpreis-baggerharvester-stehend-2026"
      ],
      "hinweis": "FVA-Bewertungsmatrix, kein Thüringer Wert. Am Original geprüft (2026-12-19): Zahl gefunden. Normalfall bleibt beim bisherigen Wert. Der Thüringer Vergabewert 2025 für Baggerharvester mit Stehendentnahme über Verjüngung ist umstritten (Bezug in der Bekanntmachung unklar, eigene Division) und steht nur als Alternative."
     },
@@ -6328,70 +6329,70 @@
      "kennzahl": "rn-weibull-fichte-alpha",
      "guete": "C",
      "alternativen": [],
-     "hinweis": "Formparameter α. Weibull-Überlebensfunktion S(t) = S100^((t/100)^α) für die Hintergrundsterblichkeit je Baumart und Alter; Rheinland-Pfalz, nur aus einer Zweitquelle (Original nicht gelesen), Status Schätzung."
+     "hinweis": "Formparameter α. Weibull-Überlebensfunktion S(t) = S100^((t/100)^α) für die Hintergrundsterblichkeit je Baumart und Alter; Rheinland-Pfalz 1994–2008, am Original geprüft (Staupendahl 2011, Tab. 5). Güte C, weil kein Thüringer Wert und nach der Quelle eher optimistisch."
     },
     {
      "schluessel": "weibull_fichte_s100",
      "kennzahl": "rn-weibull-fichte-s100",
      "guete": "C",
      "alternativen": [],
-     "hinweis": "Überlebenswahrscheinlichkeit bis Alter 100. Weibull-Überlebensfunktion S(t) = S100^((t/100)^α) für die Hintergrundsterblichkeit je Baumart und Alter; Rheinland-Pfalz, nur aus einer Zweitquelle (Original nicht gelesen), Status Schätzung."
+     "hinweis": "Überlebenswahrscheinlichkeit bis Alter 100. Weibull-Überlebensfunktion S(t) = S100^((t/100)^α) für die Hintergrundsterblichkeit je Baumart und Alter; Rheinland-Pfalz 1994–2008, am Original geprüft (Staupendahl 2011, Tab. 5). Güte C, weil kein Thüringer Wert und nach der Quelle eher optimistisch."
     },
     {
      "schluessel": "weibull_buche_alpha",
      "kennzahl": "rn-weibull-buche-alpha",
      "guete": "C",
      "alternativen": [],
-     "hinweis": "Formparameter α. Weibull-Überlebensfunktion S(t) = S100^((t/100)^α) für die Hintergrundsterblichkeit je Baumart und Alter; Rheinland-Pfalz, nur aus einer Zweitquelle (Original nicht gelesen), Status Schätzung."
+     "hinweis": "Formparameter α. Weibull-Überlebensfunktion S(t) = S100^((t/100)^α) für die Hintergrundsterblichkeit je Baumart und Alter; Rheinland-Pfalz 1994–2008, am Original geprüft (Staupendahl 2011, Tab. 5). Güte C, weil kein Thüringer Wert und nach der Quelle eher optimistisch."
     },
     {
      "schluessel": "weibull_buche_s100",
      "kennzahl": "rn-weibull-buche-s100",
      "guete": "C",
      "alternativen": [],
-     "hinweis": "Überlebenswahrscheinlichkeit bis Alter 100. Weibull-Überlebensfunktion S(t) = S100^((t/100)^α) für die Hintergrundsterblichkeit je Baumart und Alter; Rheinland-Pfalz, nur aus einer Zweitquelle (Original nicht gelesen), Status Schätzung."
+     "hinweis": "Überlebenswahrscheinlichkeit bis Alter 100. Weibull-Überlebensfunktion S(t) = S100^((t/100)^α) für die Hintergrundsterblichkeit je Baumart und Alter; Rheinland-Pfalz 1994–2008, am Original geprüft (Staupendahl 2011, Tab. 5). Güte C, weil kein Thüringer Wert und nach der Quelle eher optimistisch."
     },
     {
      "schluessel": "weibull_eiche_alpha",
      "kennzahl": "rn-weibull-eiche-alpha",
      "guete": "C",
      "alternativen": [],
-     "hinweis": "Formparameter α. Weibull-Überlebensfunktion S(t) = S100^((t/100)^α) für die Hintergrundsterblichkeit je Baumart und Alter; Rheinland-Pfalz, nur aus einer Zweitquelle (Original nicht gelesen), Status Schätzung."
+     "hinweis": "Formparameter α. Weibull-Überlebensfunktion S(t) = S100^((t/100)^α) für die Hintergrundsterblichkeit je Baumart und Alter; Rheinland-Pfalz 1994–2008, am Original geprüft (Staupendahl 2011, Tab. 5). Güte C, weil kein Thüringer Wert und nach der Quelle eher optimistisch."
     },
     {
      "schluessel": "weibull_eiche_s100",
      "kennzahl": "rn-weibull-eiche-s100",
      "guete": "C",
      "alternativen": [],
-     "hinweis": "Überlebenswahrscheinlichkeit bis Alter 100. Weibull-Überlebensfunktion S(t) = S100^((t/100)^α) für die Hintergrundsterblichkeit je Baumart und Alter; Rheinland-Pfalz, nur aus einer Zweitquelle (Original nicht gelesen), Status Schätzung."
+     "hinweis": "Überlebenswahrscheinlichkeit bis Alter 100. Weibull-Überlebensfunktion S(t) = S100^((t/100)^α) für die Hintergrundsterblichkeit je Baumart und Alter; Rheinland-Pfalz 1994–2008, am Original geprüft (Staupendahl 2011, Tab. 5). Güte C, weil kein Thüringer Wert und nach der Quelle eher optimistisch."
     },
     {
      "schluessel": "weibull_kiefer_alpha",
      "kennzahl": "rn-weibull-kiefer-alpha",
      "guete": "C",
      "alternativen": [],
-     "hinweis": "Formparameter α. Weibull-Überlebensfunktion S(t) = S100^((t/100)^α) für die Hintergrundsterblichkeit je Baumart und Alter; Rheinland-Pfalz, nur aus einer Zweitquelle (Original nicht gelesen), Status Schätzung."
+     "hinweis": "Formparameter α. Weibull-Überlebensfunktion S(t) = S100^((t/100)^α) für die Hintergrundsterblichkeit je Baumart und Alter; Rheinland-Pfalz 1994–2008, am Original geprüft (Staupendahl 2011, Tab. 5). Güte C, weil kein Thüringer Wert und nach der Quelle eher optimistisch."
     },
     {
      "schluessel": "weibull_kiefer_s100",
      "kennzahl": "rn-weibull-kiefer-s100",
      "guete": "C",
      "alternativen": [],
-     "hinweis": "Überlebenswahrscheinlichkeit bis Alter 100. Weibull-Überlebensfunktion S(t) = S100^((t/100)^α) für die Hintergrundsterblichkeit je Baumart und Alter; Rheinland-Pfalz, nur aus einer Zweitquelle (Original nicht gelesen), Status Schätzung."
+     "hinweis": "Überlebenswahrscheinlichkeit bis Alter 100. Weibull-Überlebensfunktion S(t) = S100^((t/100)^α) für die Hintergrundsterblichkeit je Baumart und Alter; Rheinland-Pfalz 1994–2008, am Original geprüft (Staupendahl 2011, Tab. 5). Güte C, weil kein Thüringer Wert und nach der Quelle eher optimistisch."
     },
     {
      "schluessel": "weibull_douglasie_alpha",
      "kennzahl": "rn-weibull-douglasie-alpha",
      "guete": "C",
      "alternativen": [],
-     "hinweis": "Formparameter α. Weibull-Überlebensfunktion S(t) = S100^((t/100)^α) für die Hintergrundsterblichkeit je Baumart und Alter; Rheinland-Pfalz, nur aus einer Zweitquelle (Original nicht gelesen), Status Schätzung."
+     "hinweis": "Formparameter α. Weibull-Überlebensfunktion S(t) = S100^((t/100)^α) für die Hintergrundsterblichkeit je Baumart und Alter; Rheinland-Pfalz 1994–2008, am Original geprüft (Staupendahl 2011, Tab. 5). Güte C, weil kein Thüringer Wert und nach der Quelle eher optimistisch."
     },
     {
      "schluessel": "weibull_douglasie_s100",
      "kennzahl": "rn-weibull-douglasie-s100",
      "guete": "C",
      "alternativen": [],
-     "hinweis": "Überlebenswahrscheinlichkeit bis Alter 100. Weibull-Überlebensfunktion S(t) = S100^((t/100)^α) für die Hintergrundsterblichkeit je Baumart und Alter; Rheinland-Pfalz, nur aus einer Zweitquelle (Original nicht gelesen), Status Schätzung."
+     "hinweis": "Überlebenswahrscheinlichkeit bis Alter 100. Weibull-Überlebensfunktion S(t) = S100^((t/100)^α) für die Hintergrundsterblichkeit je Baumart und Alter; Rheinland-Pfalz 1994–2008, am Original geprüft (Staupendahl 2011, Tab. 5). Güte C, weil kein Thüringer Wert und nach der Quelle eher optimistisch."
     },
     {
      "schluessel": "esche_ausfall_jaehrlich",

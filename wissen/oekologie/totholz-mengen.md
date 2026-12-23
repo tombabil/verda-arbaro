@@ -2,7 +2,7 @@
 titel: Totholz – Mengen im Wirtschaftswald, in Thüringen und im Naturwald
 thema: oekologie
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-23
 geltung: Deutschland, Thüringen; Vergleichswerte Bayern und Ukraine
 quellen: [ffk-gotha-2024-bwi4-thueringen, bauhus-2024-einordnung-bwi-2022, bmel-2021-aufnahmeanweisung-bwi2022, pefc-thueringen-2025-waldbericht, pefc-thueringen-2015-waldbericht, blaschke-2022-nwr-platte-uholka, schall-2018-bewirtschaftung-biodiversitaet-buche, hmluv-2025-naturschutzleitlinie-staatswald]
 ---
@@ -72,6 +72,6 @@ Bei stehendem Totholz wird zusätzlich vermerkt, ob große Rindentaschen (über 
 
 ## Offene Fragen
 
-- Bundesweite BWI-Tabellen nach Zersetzungsgrad und Durchmesser waren beim Thünen-Institut nicht abrufbar (Zugriffssperre); nur die Sekundärauswertung wurde gelesen.
+- Bundesweite BWI-Tabellen nach Zersetzungsgrad und Durchmesser sind in der Ergebnisdatenbank des Thünen-Instituts inzwischen abrufbar, hier aber noch nicht ausgewertet; gelesen wurde nur die Sekundärauswertung.
 - Zersetzungsdauer von Buche, Eiche und Fichte in Jahren: in diesem Block nicht belegt; Abbauraten und Verweildauern je Zersetzungsstufe (Buche, Fichte, Kiefer, frühe Raten weiterer Arten) jetzt in `wissen/waldbau/verjuengung-und-mortalitaet-im-einzelbaummodell.md` (Kennungen `vm-totholz-*`).
 - Inhalt und Mengenvorgabe des Thüringer "Hochstuppenerlasses" von 2024.

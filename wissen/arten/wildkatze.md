@@ -2,9 +2,9 @@
 titel: Wildkatze (Hainich und Thüringen)
 thema: arten
 status: umstritten
-stand: 2026-12-20
+stand: 2026-12-23
 geltung: Thüringen (Hainich); Raumnutzung Mittelhessen
-quellen: [tlubn-2021-rote-listen-thueringen, lierz-2022-wildkatze-hoerre, nlp-hainich-2026-wildkatze, moelich-2010-rettungsnetz-wildkatze, gvbl-th-2019-nr9-naturschutzrecht, goetz-roth-2006-wildkatze-reproduktion-suedharz, klar-2009-habitatmodell-wildkatze-bayern, westekemper-2021-wildkatze-strassen-genfluss]
+quellen: [tlubn-2021-rote-listen-thueringen, lierz-2022-wildkatze-hoerre, nlp-hainich-2026-wildkatze, moelich-2010-rettungsnetz-wildkatze, gvbl-th-2019-nr9-naturschutzrecht, goetz-roth-2006-wildkatze-reproduktion-suedharz, klar-2009-habitatmodell-wildkatze-bayern, westekemper-2021-wildkatze-strassen-genfluss, ebert-2021-wildkatzenmonitoring-hunsrueck-hochwald]
 ---
 
 # Wildkatze (Hainich und Thüringen)
@@ -49,7 +49,7 @@ Der Hainich gehört mit dem nordosthessischen Bergland, Solling, Harz und weiter
 ## Bedeutung für die Simulation
 
 - Mindestens mehrere hundert Hektar zusammenhängender, strukturreicher Wald je Weibchen (Mittel rund 720 ha), Kater rund 1.900 ha; Offenland wirkt als Barriere, Straßen als Sterblichkeitsquelle.
-- Dichte im Hainich als Referenz: 40–60 Tiere (deutsche Seite: im Nationalpark; englische Seite: „here“, also im Hainich ohne genaue Abgrenzung), bezogen auf den Nationalpark (etwa 7.500 ha), also rund 0,5–0,8 Tiere je 100 ha; Rechenwert 50 Tiere (Mitte der Spanne, Kennzahl `wildkatze-bestand-hainich`), als unsichere Schätzung behandeln.
+- Dichte im Hainich als Referenz: 40–60 Tiere (deutsche Seite: im Nationalpark; englische Seite: „here“, also im Hainich ohne genaue Abgrenzung), bezogen auf den Nationalpark (etwa 7.500 ha), also rund 0,5–0,8 Tiere je 100 ha; Rechenwert 50 Tiere (Mitte der Spanne, Kennzahl `wildkatze-bestand-hainich`), als unsichere Schätzung behandeln. Plausibel ist die Größenordnung: Im Nationalpark Hunsrück-Hochwald ergab ein genetisches Lockstockverfahren 2017 zusammen 0,65 Tiere je km² [ebert-2021-wildkatzenmonitoring-hunsrueck-hochwald, S. 113].
 
 
 ## Ergänzung: Wurfplätze, Streifgebiete, Straßen (Stand 2026-12-20)

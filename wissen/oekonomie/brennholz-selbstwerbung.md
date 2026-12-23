@@ -2,7 +2,7 @@
 titel: Brennholz – Selbstwerbung, Eigenverbrauch und Verkauf an Endkunden
 thema: oekonomie
 status: offen
-stand: 2026-12-22
+stand: 2026-12-23
 geltung: Deutschland (Scheitholzpreise, Unfallversicherung); Bayern (Kleinprivatwald); Thüringen (Staatswald, Sammelrecht)
 quellen: [tfz-2026-scheitholzpreise, hastreiter-2024-tbn-kleinprivatwald-bayern, svlfg-2026-merkblatt-selbstwerber, thueringenforst-2020-geschaeftsbericht-2019, thuerwaldg-2026-amtlich, bmuv-2024-rl-kwm-plus, bmel-2023-rl-kwm, dpa-2026-brennholz-thueringen, thueringenforst-2026-brennholz, baysf-2025-brennholz-hammelburg, dpa-2026-brennholz-sachsen-anhalt, bmleh-2026-tbn-forst-2024-tabellen]
 ---
@@ -55,5 +55,5 @@ Brennholz ist für Kleinwaldbesitzer vor allem Eigenverbrauch und Verkauf an Nac
 ## Offene Fragen
 
 - Selbstwerber- und Flächenlospreise von ThüringenForst oder Thüringer FBG (Preisliste). Teilweise beantwortet (22.12.2026): Werte aus Bayern und Sachsen-Anhalt, siehe `selbstwerbung-stockverkauf.md`.
-- Umrechnung Rm ↔ Fm und Ertrag an Brennholz je ha bei Durchforstung (eventuell in `wissen/verfahren-ernte/`).
+- Ertrag an Brennholz je ha bei Durchforstung (Umrechnung Rm und Fm: `holzsortierung-rvr.md`).
 - Ob Thüringer Forstämter für Selbstwerbung im Privatwald einen Motorsägenschein verlangen oder nur empfehlen.

@@ -793,11 +793,12 @@
     "groesse": "Gesamtverfahren motormanuell + Pferd + Forwarder frei Waldstraße (0,25 Efm/Baum)",
     "wert": 36,
     "einheit": "€/Efm",
-    "bezugsjahr": 2022,
+    "bezugsjahr": 2021,
     "geltung": "Rheinland-Pfalz, Ersatz für Thüringen",
     "quelle": "runkel-2022-pferderueckung",
     "fundstelle": "Tab. 1, S. 14",
-    "status": "belegt"
+    "status": "belegt",
+    "anmerkung": "Kalkulation des Forstlichen Bildungszentrums Rheinland-Pfalz für einen Beispielbestand (35 Efm/ha), Workshop 2021, veröffentlicht 2022; keine Nachkalkulation. Belegt ist die Angabe der Quelle, nicht ein Thüringer Ist-Wert."
   },
   {
     "id": "kpw-by-betriebsertrag-2012",

@@ -1186,6 +1186,18 @@
     ]
   },
   {
+    "id": "wildkatze-dichte-hunsrueck-2017",
+    "groesse": "Dichte Wildkatze, beide Geschlechter zusammen",
+    "wert": 0.65,
+    "einheit": "Tiere je km²",
+    "bezugsjahr": 2017,
+    "geltung": "Nationalpark Hunsrück-Hochwald (Rheinland-Pfalz, Saarland)",
+    "quelle": "ebert-2021-wildkatzenmonitoring-hunsrueck-hochwald",
+    "fundstelle": "Kap. 12, Zusammenfassung S. 113",
+    "status": "belegt",
+    "anmerkung": "Eigene Summe aus 0,26 (0,18–0,38) Weibchen und 0,39 (0,30–0,51) Kudern; räumliches Fang-Wiederfang-Modell. Kuder möglicherweise überrepräsentiert. Vergleichswert für den Hainich."
+  },
+  {
     "id": "auerhuhn-bestand-th-2014",
     "groesse": "Auerhuhnbestand Thüringen",
     "spanne": [

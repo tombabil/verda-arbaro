@@ -2,7 +2,7 @@
 titel: Kohlenstoff im Wald – Vorräte, Senke bewirtschaftet gegen ungenutzt (Hainich), Holzprodukte, Substitution, Störungen und Umrechnung m³ → CO2
 thema: boden
 status: umstritten
-stand: 2026-12-21
+stand: 2026-12-23
 geltung: Deutschland (BWI, Kohlenstoffinventur 2017, BZE II, Treibhausgasinventar); Hainich und Leinefelde (Thüringen) als Messstationen; Substitution international
 quellen: [riedel-2019-kohlenstoffinventur-2017, bmel-2024-bwi4-broschuere, ffk-gotha-2024-bwi4-thueringen, wellbrock-2016-bze2-thuenen-report-43, thueringenforst-2016-bze2-punktsteckbriefe, knohl-2003-poster-hainich-senke, mund-2006-hainich-bilanz-egu, herbst-2014-bewirtschaftung-buche-egu, klosterhalfen-2025-co2-fluesse-hainich-leinefelde, yu-2022-duerre-nachwirkung-gpp-hainich, luyssaert-2008-old-growth-senken, gundersen-2021-old-growth-ueberschaetzt, schluhe-2018-klimarechner-forstbetriebe, leskinen-2018-substitution-efi, harmon-2019-substitution-ueberschaetzt, fehrenbach-2022-missing-limb, eu-2018-841-lulucf-verordnung, uba-2025-nationaler-inventarbericht, uba-2026-lulucf-tabelle, mayer-2020-tamm-review-bodenkohlenstoff, knohl-2003-carbon-uptake-hainich, herbst-2015-managed-unmanaged-beech, grueneberg-2014-bodenkohlenstoff-deutschland, soimakallio-2021-sequestration-substitution, hurmekoski-2021-substitution-marktebene, yang-2026-substitution-holzbau-eu, lutz-2018-dicke-baeume-global, schulze-2022-wood-harvest-carbon]
 ---
@@ -136,5 +136,5 @@ Belege: Klimarechner [schluhe-2018-klimarechner-forstbetriebe, Tab. 1]; Inventar
 ## Offene Fragen
 
 - Unterschiedliche Vorratsangaben für den Hainich: Mineralboden 124 t C/ha und Auflage 5,3 t C/ha im Artikel (mündliche Mitteilung) gegen 110 und 1,2 t C/ha im Poster [knohl-2003-carbon-uptake-hainich, S. 153; knohl-2003-poster-hainich-senke, Tab. A].
-- Kohlenstoffvorräte je Waldtyp und Alter für Thüringen (BWI-Ergebnisdatenbank, Tabellen nur mit Sitzung abrufbar).
+- Kohlenstoffvorräte je Waldtyp und Alter für Thüringen (BWI-Ergebnisdatenbank, abrufbar, noch nicht ausgewertet).
 - IPCC-Standardwerte (2006, Band 4) wegen Zugangssperre nicht geprüft.

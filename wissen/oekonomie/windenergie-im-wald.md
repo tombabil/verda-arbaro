@@ -2,7 +2,7 @@
 titel: Windenergie im Wald als Einnahmequelle – Pachthöhen, Flächenbedarf und Rechtslage in Thüringen
 thema: oekonomie
 status: belegt
-stand: 2026-12-19
+stand: 2026-12-23
 geltung: Thüringen (Recht, Pachterwartung Landeswald); Hessen und Rheinland-Pfalz (Vergleichswerte Staatswald); Deutschland (Bestand, Flächenbedarf)
 quellen: [tlt-2023-drs-7-9074-windenergie-thueringenforst, hlt-2015-drs-19-2384-windkraft-hessenforst, landtag-rlp-2025-vorlage-18-7418-wind-wald, fa-wind-solar-2025-wind-im-forst, tlt-2023-drs-7-7068-windenergie-bverfg, bverfg-2022-1-bvr-2661-21, gvbl-th-2024-nr2-thuerwaldg, thuerwaldg-2026-amtlich, thueringenforst-geschaeftsberichte-2015-2024, thueringenforst-2020-geschaeftsbericht-2019]
 ---
@@ -18,7 +18,7 @@ Die Verpachtung eines Standorts für eine Windenergieanlage (WEA) bringt je Anla
 ### Rechtslage Thüringen (Ablauf, beschreibend)
 
 - Bis 2014 schlossen die Regionalpläne Wald aus, ab 2015 wurden einzelne Waldflächen ausgewiesen. Die ersten beiden Anlagen im Wald gingen 2017 ans Netz. 2020 schloss das ThürWaldG die Umwandlung für Windenergie wieder ganz aus. Zwei 2019 genehmigte Anlagen gingen 2021 trotzdem in Betrieb [fa-wind-solar-2025-wind-im-forst, S. 46].
-- Am 27.09.2022 erklärte das Bundesverfassungsgericht das ausnahmslose Verbot für verfassungswidrig und nichtig [bverfg-2022-1-bvr-2661-21]. Nach Auffassung der Landesregierung galt danach wieder die alte Rechtslage, und ausgewiesene Vorranggebiete Wind im Wald standen wieder zur Verfügung [tlt-2023-drs-7-7068-windenergie-bverfg, S. 1–2].
+- Am 27.09.2022 erklärte das Bundesverfassungsgericht das ausnahmslose Verbot für verfassungswidrig und nichtig; der Tenor nennt § 10 Abs. 1 Satz 2 ThürWaldG [bverfg-2022-1-bvr-2661-21]. Nach Auffassung der Landesregierung galt danach wieder die alte Rechtslage, und ausgewiesene Vorranggebiete Wind im Wald standen wieder zur Verfügung [tlt-2023-drs-7-7068-windenergie-bverfg, S. 1–2].
 - 4. Gesetz zur Änderung des ThürWaldG vom 6.2.2024: Bei der Abwägung über eine Umwandlung sind unter anderem die Wiederaufforstung geschädigter Flächen und Alternativflächen zu berücksichtigen. Betreiber von Windenergieanlagen müssen Brandschutzstreifen anlegen und unterhalten. Bis 31.12.2026 legt die Landesregierung einen Evaluierungsbericht zu § 10 vor [gvbl-th-2024-nr2-thuerwaldg; thuerwaldg-2026-amtlich, §§ 10, 12 Abs. 7, 67].
 - Die Fachagentur Wind und Solar wertet das als Rückkehr zu restriktiveren Bedingungen. Sie berichtet auch, dass die Landesregierung das Gesetz im März 2024 verfassungsgerichtlich überprüfen ließ, mit offenem Ausgang. Die Teilfortschreibung des Landesentwicklungsprogramms schließt Wald nicht von vornherein aus [fa-wind-solar-2025-wind-im-forst, S. 3, 46–47].
 - **Umwandlung:** Sie kann auf die Betriebsdauer befristet werden, meist 20 bis 25 Jahre, danach wird aufgeforstet. Üblich ist ein Ausgleich mindestens im Verhältnis 1:1 [fa-wind-solar-2025-wind-im-forst, S. 13]. In Thüringen ist eine funktionsgleiche Ausgleichsaufforstung oder eine Walderhaltungsabgabe nötig [tlt-2023-drs-7-9074-windenergie-thueringenforst, S. 3; thuerwaldg-2026-amtlich, § 10 Abs. 3–4].
