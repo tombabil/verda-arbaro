@@ -128,3 +128,17 @@ test('[bedingt unabhängig] Szenario „Wenige Hektar“: Zaun wirkt auf die Tan
   // Kein belegter Sollwert für diesen Bestand; geprüft wird, dass der Befund des Prüfberichts (8.3) unverändert ist.
   bekannteAbweichung(r, [0, 0.9], [0.95, 1], 'Tanne ohne/mit Zaun nach 10 Jahren');
 });
+
+test('Verbiss in der Öffnung: Verhältnis der Raten wie auf den Käferflächen, Fichte unverändert, ohne Angabe wie im Bestand', () => {
+  const eingabe = { dichte: { reh: 12 }, angebotsfaktor: 1 };
+  const bestand = W.verbiss(eingabe);
+  const offen = W.verbiss({ ...eingabe, ort: 'oeffnung' });
+  const rate = (v, a) => -Math.log(1 - v.arten[a][1].verbiss);
+  for (const [a, id] of [['buche', 'buche'], ['alh', 'bergahorn'], ['aln', 'eberesche'], ['tanne', 'tanne']]) {
+    const soll = eintrag(`vb-lf-kaeferflaeche-verbiss-${id}`).wert;
+    assert.ok(Math.abs(rate(offen, a) / rate(bestand, a) - soll) < 1e-9, a);
+    assert.ok(offen.arten[a][1].zuwachsfaktor < bestand.arten[a][1].zuwachsfaktor, a);
+  }
+  assert.deepEqual(offen.arten.fichte, bestand.arten.fichte);
+  assert.throws(() => W.verbiss({ ...eingabe, ort: 'lichtung' }));
+});

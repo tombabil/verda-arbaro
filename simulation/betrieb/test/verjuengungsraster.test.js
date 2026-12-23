@@ -172,6 +172,45 @@ test('Verbiss wirkt am Ort: weniger und niedrigere Verjüngung in Lücke und Fre
   }
 });
 
+test('Freifläche bei üblicher Rehdichte: mittlere Höhe und Dichte ab 20 cm nach zehn Jahren wie auf den Lotharflächen', () => {
+  const { b, z } = betrieb(AN, { reh: 12 });
+  const wild = structuredClone(b.revier.wild);
+  let ort;
+  for (let t = 1; t <= 10; t++) {
+    b.revier.wild = structuredClone(wild);
+    ({ ort } = jahrMit(b, z, {}, t === 1 ? { ursache: 'sturm', wo: () => true } : null));
+  }
+  const p = K.pflanzenAb(ort.teile[0], 0.2);
+  // Kalibrierziel vlf-lothar-hoehe-mittel-10j: 2,3–2,5 m; Dichte 10.786 ± zwei Standardfehler
+  assert.ok(p.hoehe > 2.2 && p.hoehe < 2.65, `Höhe ${p.hoehe}`);
+  assert.ok(p.n > 10786 - 2 * 2207 && p.n < 10786 + 2 * 2207, `Dichte ${p.n}`);
+});
+
+test('Zaunvergleich: Rehwild hält empfindliche Arten unter 1,3 m, Buche und Fichte kaum; die Stückzahl bleibt fast gleich', () => {
+  const empfindlich = ['eiche', 'alh', 'aln', 'tanne'];
+  for (const wo of [LUECKE, () => true]) {
+    const lauf = (zaun) => {
+      const { b, z } = betrieb(AN, { reh: 25, standort: { samenbaumAbstand: { birke: 0, eberesche: 0 } } });
+      const wild = structuredClone(b.revier.wild);
+      let ort;
+      for (let t = 1; t <= 5; t++) {
+        b.revier.wild = structuredClone(wild);
+        ({ ort } = jahrMit(b, z, t === 1 && zaun ? { zaun: [{ bestand: 'a', gewartet: true }] } : {}, t === 1 ? { ursache: 'sturm', wo } : null));
+      }
+      const o = ort.teile.filter((t) => t.offen);
+      const F = o.reduce((s, t) => s + t.flaeche, 0);
+      const n = (ab, arten) => o.reduce((s, t) => s + (t.flaeche * K.pflanzenAb(t, ab, arten).n) / F, 0);
+      return { alle: n(0.1), hoch: n(1.3, empfindlich), robust: n(1.3, ['buche', 'fichte']) };
+    };
+    const [ohne, mit] = [lauf(false), lauf(true)];
+    const v = (k) => ohne[k] / mit[k];
+    // Belegte Spannen ohne / mit Zaun: vb-lf-reh-luecke-*, vb-lf-biowild-ueber130-*
+    assert.ok(v('alle') > 0.7 && v('alle') < 1.05, `Stückzahl ${v('alle')}`);
+    assert.ok(v('hoch') > 0.1 && v('hoch') < 0.55, `empfindliche über 1,3 m ${v('hoch')}`);
+    assert.ok(v('robust') > 0.8, `Buche und Fichte über 1,3 m ${v('robust')}`);
+  }
+});
+
 test('Alter Zustand ohne Raster: Einschalten legt es an, vorhandene Lichtung bleibt ohne Welle, neue Lücke reagiert', () => {
   const { b, z } = betrieb(AUS);
   jahrMit(b, z, {}, { ursache: 'sturm', wo: LUECKE });

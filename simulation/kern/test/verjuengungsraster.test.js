@@ -7,7 +7,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import * as S from '../index.js';
-import { sichtkarte } from '../verjuengungsraster.js';
+import { sichtkarte, ansamungsgang } from '../verjuengungsraster.js';
 import { reihe, wert, plenterStart } from './hilfen.js';
 
 const AN = { verjuengungsraster: true };
@@ -340,6 +340,86 @@ test('Umriss: Reihenfolge der Bestände gleichgültig, Einwuchs in den eigenen Z
   assert.throws(() => S.lochhieb(b, { x: 1, y: 1 }));
 });
 
+test('Umriss: gemerkte geschlossene Zellen ändern kein Ergebnis (Vergleich mit frisch geladenem Zustand je Jahr)', () => {
+  for (const saat of [1, 2]) {
+    const { b } = mischbestand(saat);
+    let l = streifen(b, 4);
+    let frisch = structuredClone(l); // neue Umriss-Objekte: Für sie ist nie etwas gemerkt
+    for (const x of [l, frisch]) {
+      const u = S.baumumgebung(x);
+      for (const t of x) S.legeVerjuengungsrasterAn(t, u);
+    }
+    const wahl = S.erzeugeZufall(saat + 20);
+    let offeneFlecken = 0;
+    for (let j = 0; j < 12; j++) {
+      // Bäume fallen vor und nach dem Bau der Umgebung, einzeln und als Loch
+      const [mx, my, r, k0] = [400 + 100 * wahl(), 700 + 100 * wahl(), j % 3 === 0 ? 14 : 5, Math.floor(4 * wahl())];
+      const saaten = l.map(() => Math.floor(1e6 * wahl()));
+      const jahr = (x) => {
+        for (const t of x) S.entnehme(t, new Set(t.baeume.filter((y) => Math.hypot(y.x - mx, y.y - my) < r).map((y) => y.id)));
+        const nur = S.baumumgebung(x, [x[k0]]);
+        S.oeffneVerjuengungsraster(x[k0], x[k0].jahr + 1, nur);
+        const umgebung = S.baumumgebung(x);
+        const t1 = x[(k0 + 1) % 4];
+        S.entnehme(t1, new Set(t1.baeume.slice(0, 2).map((y) => y.id)));
+        x.forEach((t, k) => S.schritt(t, t.jahr + 1, S.erzeugeZufall(saaten[k]), { ...AN, umgebung }));
+      };
+      jahr(l);
+      frisch = structuredClone(frisch);
+      jahr(frisch);
+      assert.deepEqual(l, frisch, `Jahr ${j + 1}`);
+      offeneFlecken += l.reduce((s, t) => s + t.verjuengungsraster.flecken.length, 0);
+    }
+    assert.ok(offeneFlecken > 12);
+  }
+});
+
+test('Ansamungsgang: Summe eins bei jedem Licht, auf der Freifläche früh, im Schatten gleichmäßig', () => {
+  const jahre = Array.from({ length: 12 }, (_, i) => i + 1);
+  for (const licht of [0, 20, 100]) assert.ok(Math.abs(jahre.reduce((s, t) => s + ansamungsgang(t, licht), 0) - 1) < 1e-12);
+  const frueh = (licht) => [1, 2, 3, 4].reduce((s, t) => s + ansamungsgang(t, licht), 0);
+  assert.ok(Math.abs(frueh(100) - wert('vlf-ansamung-anteil-jahr1-4').wert / 100) < 1e-12);
+  assert.ok(Math.abs(frueh(0) - 1 / 3) < 1e-12);
+  assert.ok(frueh(20) < frueh(60));
+});
+
+test('Zählschwelle: Pflanzen ab 20 cm und ihre Höhe aus den Klassen', () => {
+  const teil = { arten: { buche: { klassen: [400, 80, 0, 0, 0] }, aln: { klassen: [0, 0, 10, 0, 0] } } };
+  assert.deepEqual(S.pflanzenAb(teil, 0.1).n, 490);
+  assert.ok(Math.abs(S.pflanzenAb(teil, 0.2).n - (300 + 80 + 10)) < 1e-9);
+  assert.ok(Math.abs(S.pflanzenAb(teil, 0.2, ['buche']).hoehe - (300 * 0.35 + 80 * 0.9) / 380) < 1e-9);
+  assert.deepEqual(S.pflanzenAb(teil, 6), { n: 0, hoehe: null });
+  // Die oberste Klasse hat keine Obergrenze und zählt trotzdem mit
+  assert.equal(S.pflanzenAb({ arten: { fichte: { klassen: [0, 0, 0, 0, 7] } } }, 0.2).n, 7);
+});
+
+test('Mast: Buchen kommen auch in der Öffnung nur nach Mastjahren neu dazu', () => {
+  const lauf = (mast) => {
+    const { b, zufall } = mischbestand(1);
+    raeume(b, 17.8);
+    laufe(b, zufall, 1, { ...AN, mast: { buche: false, eiche: false } });
+    return offen(laufe(b, zufall, 1, { ...AN, mast: { buche: mast, eiche: false } }).je[0]).art('buche');
+  };
+  assert.ok(lauf(true) > lauf(false) + 200, `${lauf(true)} gegen ${lauf(false)}`);
+});
+
+test('Hainich-Plenterwald: die Option verschiebt den Vorrat im Mittel um weniger als 1 %', () => {
+  // Ein einzelner Lauf liegt schon ohne Option in 10 von 24 Reihen über der Grenze 1,1 (Prüfbericht 22.4), deshalb das Mittel.
+  const lauf = (startwert, optionen) => {
+    const { b, zufall } = plenterStart({ startwert });
+    const v0 = S.kenngroessen(b).V;
+    for (let j = 1; j <= 50; j++) {
+      S.schritt(b, j, zufall, optionen);
+      if (j % 5 === 0) S.plenterhieb(b, { zieldurchmesser: 65 });
+    }
+    return S.kenngroessen(b).V / v0;
+  };
+  const reihen = Array.from({ length: 12 }, (_, i) => i + 1);
+  const [ohne, mit] = [{}, AN].map((o) => mittel(reihen.map((s) => lauf(s, o))));
+  assert.ok(Math.abs(mit - ohne) < 0.01, `${mit} gegen ${ohne}`);
+  innen(mit, 0.9, 1.11, 'Vorrat Ende/Start');
+});
+
 test('Einwuchs steht in der Öffnung, in der er aufgewachsen ist', () => {
   const { b, zufall } = mischbestand(1);
   raeume(b, 17.8);
@@ -376,6 +456,30 @@ test('Himmelssicht aller Zellen: die schnelle Ringsuche liefert bitgleich die Ei
     offene += einzeln.filter((v) => v >= 0.1).length;
   }
   assert.ok(offene > 100);
+});
+
+test('Himmelssicht: Bäume genau auf der Grenze zweier Himmelsachtel melden keine Zelle fälschlich als geschlossen', () => {
+  // Alle Bäume stehen auf Zellmitten, also von jeder Zellmitte aus oft genau waagrecht, senkrecht oder diagonal
+  const zufall = S.erzeugeZufall(12);
+  const par = (k) => S.kernParameter(k).wert;
+  const { offen: auf, geschlossen: zu } = S.kernAnnahme('sa-raster-oeffnung');
+  let knapp = 0;
+  for (let t = 0; t < 40; t++) {
+    const b = S.erzeugeBestand({ flaeche: 1 });
+    for (let i = 0; i < 100; i++) {
+      if (zufall() < 0.25) S.pflanzeBaum(b, { art: 'fichte', bhd: 10 + 40 * zufall(), hoehe: 12 + 25 * zufall(), x: 10 * (i % 10) + 5, y: 10 * Math.floor(i / 10) + 5 });
+    }
+    const schirm = b.baeume.map((x) => ({ x: x.x, y: x.y, h: x.hoehe, r: par('kronenradius_fichte_steigung') * x.bhd + par('kronenradius_fichte_achse') }));
+    for (const genug of [zu, auf]) {
+      sichtkarte(b, 10, () => genug).forEach((v, i) => {
+        const genau = S.himmelssicht(schirm, 10 * (i % 10) + 5, 10 * Math.floor(i / 10) + 5, 100);
+        if (genau >= genug) assert.equal(v, genau);
+        else assert.ok(v < genug, `${v} statt ${genau}`);
+        if (genau >= genug && genau < 3 * genug) knapp += 1;
+      });
+    }
+  }
+  assert.ok(knapp > 50);
 });
 
 test('Pflanzung in frischer Lücke: nach oeffneVerjuengungsraster stehen die Pflanzen in der Öffnung und sterben mit deren Licht', () => {

@@ -27,6 +27,8 @@ arten[art][k] = {
 }
 ```
 
+Mit `ort: 'oeffnung'` gilt die höhere Verbissrate einer Lücke oder Freifläche (`sa-verbiss-oeffnung`). Ohne Angabe bleibt es beim Mittel aller Bestände. Der Kern nimmt den zweiten Wert als `optionen.wildOeffnung` und verwendet ihn nur in offenen Flecken der Verjüngung am Ort.
+
 ## Was der Kern dafür braucht
 
 1. **Neuer optionaler Parameter** `wild` in `verjuengungsJahr(verj, licht, anteile, ansamung, wild)` mit genau der Struktur `arten` oben. Fehlt er, rechnet der Kern wie bisher (Faktor 1, Zusatzsterben 0).

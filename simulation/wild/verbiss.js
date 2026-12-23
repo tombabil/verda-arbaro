@@ -111,6 +111,7 @@ export function angebotsfaktorAusVerjuengung(verjuengung, referenzSumme, P = PAR
  * @param {number} [o.angebotsfaktor] 1 = übliche Verjüngungsdichte
  * @param {object} [o.schutz] { zaun: { alterJahre, gewartet } | null, einzelschutz: { art: Anteil }, schwerpunktbejagung }
  * @param {'keine'|'kerngebiet'|'ausweichgebiet'} [o.wolfLage] Verlagerung im Wolfsterritorium (Annahme, Standard keine)
+ * @param {'oeffnung'} [o.ort] Raten in einer Lücke oder auf einer Freifläche statt im Mittel des Bestands (sa-verbiss-oeffnung)
  * @returns {{ druck: number[], arten: Object<string, Array<{klasse, verbiss, zuwachsfaktor, fegen, zusatzsterberate}>> }}
  */
 export function verbiss(o, P = PARAMETER) {
@@ -129,14 +130,16 @@ export function verbiss(o, P = PARAMETER) {
   const zaun = o.schutz?.zaun ? zaunWirksamkeit(o.schutz.zaun.alterJahre || 0, !!o.schutz.zaun.gewartet, P) : 0;
   const einzel = o.schutz?.einzelschutz || {};
   const fegeDruck = fegedruck(o.dichte || {}, P);
+  if (o.ort != null && o.ort !== 'oeffnung') throw new Error(`Wildmodul: unbekannter Ort ${o.ort}`);
   const arten = {};
   for (const art of BAUMARTEN) {
     const pref = P.verbiss.referenz[art];
     const lref = -Math.log(1 - pref);
     const L = hoehenverlustJahre(art, P);
+    const O = o.ort === 'oeffnung' ? P.verbiss.oeffnungFaktor[art] : 1;
     const c = P.verbiss.mehrfachSterben * (P.verbiss.sterbeFaktor?.[art] ?? 1);
     arten[art] = HOEHENKLASSEN.map((kl, k) => {
-      let p = 1 - Math.exp(-lref * druck[k] * dichteFaktor * V * W * S * F);
+      let p = 1 - Math.exp(-lref * druck[k] * dichteFaktor * V * W * S * F * O);
       p *= 1 - zaun;
       const geschuetzt = (einzel[art] || 0) * erreichbarerAnteil(P.schutz.einzelschutzHoehe, kl);
       p *= 1 - geschuetzt * P.schutz.einzelschutzWirksamkeit;

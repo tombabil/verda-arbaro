@@ -296,6 +296,8 @@ export function erzeugeParameter(ueberschreibungen = {}) {
       sterbeFaktor: (BENUTZT.add('sa-zusatzsterben-artfaktor'),
         { buche: z('vb-dw-ueberleben-minus-einmalschnitt-buche') / z('vb-dw-ueberleben-minus-einmalschnitt-ahorn') }),
       gewichtExponent: z('sa-verbissgewicht-exponent'),
+      // Verbissrate in einer Öffnung gegen den Bestand ringsum (nur mit ort: 'oeffnung')
+      oeffnungFaktor: oeffnungFaktor(),
       // δ = −Elastizität des Leittriebverbisses nach der Pflanzenzahl am Trakteck (BWI 2022, logistisch);
       // Form V = Angebot^(−δ) und Grenzen bleiben Spielannahmen (sa-verduennung-exponent, sa-verduennung-form-bwi)
       verduennungExponent: (BENUTZT.add('sa-verduennung-form-bwi'), -z('wi-bwi2022-verbiss-elastizitaet-pflanzenzahl')),
@@ -369,6 +371,18 @@ export function erzeugeParameter(ueberschreibungen = {}) {
     Object.assign(P[block], werte);
   }
   return P;
+
+  function oeffnungFaktor() {
+    BENUTZT.add('sa-verbiss-oeffnung');
+    const f = {
+      buche: z('vb-lf-kaeferflaeche-verbiss-buche'),
+      alh: z('vb-lf-kaeferflaeche-verbiss-bergahorn'),
+      aln: z('vb-lf-kaeferflaeche-verbiss-eberesche'),
+      tanne: z('vb-lf-kaeferflaeche-verbiss-tanne'),
+    };
+    const mittel = (f.buche + f.alh + f.aln + f.tanne) / 4;
+    return { ...f, eiche: mittel, kiefer: mittel, laerche: mittel, fichte: 1, douglasie: 1 };
+  }
 
   function verbissReferenzBwi() {
     // Thüringen, ungezäunt, ohne Einzelschutz; Arten mit zu wenigen Thüringer Pflanzen aus sechs Ländern

@@ -57,6 +57,30 @@ export function konkurrenz(baeume) {
   return { G: summe, N: n, Dq: n > 0 ? Math.sqrt(d2 / n) : 0, bal, anteile };
 }
 
+/** Nur G und anteile aus konkurrenz(), bitgleich, ohne die Reihe der Bäume zu ordnen; für viele kleine Teilflächen. */
+export function grundflaeche(baeume) {
+  const n = baeume.length ? baeume[0].n : 0;
+  if (baeume.some((b) => b.n !== n)) {
+    const { G, anteile } = konkurrenz(baeume);
+    return { G, anteile };
+  }
+  const bhd = Float64Array.from(baeume, (b) => b.bhd).sort();
+  let summe = 0;
+  // vom stärksten zum schwächsten, gleiche Durchmesser zuerst unter sich: dieselbe Reihenfolge der Summe
+  for (let i = bhd.length - 1; i >= 0;) {
+    let gruppe = 0;
+    let j = i;
+    for (; j >= 0 && bhd[j] === bhd[i]; j--) gruppe += kreisflaeche(bhd[j]) * n;
+    summe += gruppe;
+    i = j;
+  }
+  const gArt = {};
+  for (const b of baeume) gArt[b.art] = (gArt[b.art] || 0) + kreisflaeche(b.bhd) * b.n;
+  const anteile = {};
+  for (const a of Object.keys(gArt)) anteile[a] = summe > 0 ? gArt[a] / summe : 0;
+  return { G: summe, anteile };
+}
+
 function hoehenstufe(standort) {
   const s = (standort && standort.hoehenstufe) || 'planar_kollin';
   if (!['planar_kollin', 'submontan', 'montan'].includes(s)) throw new Error(`unbekannte Höhenstufe: ${s}`);

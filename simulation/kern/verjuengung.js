@@ -104,6 +104,18 @@ export function ansamungsanteile(anteileOrt, hintergrund) {
 }
 
 /**
+ * Mindestzuwachs einer Klasse, wenn er erst ab extra.mindestAb (m) gilt: Darunter wächst die Pflanze nach der
+ * Lichtgleichung, die Zeiten beider Strecken zählen zusammen (sa-raster-hoehenzuwachs). Nie kleiner als iH.
+ */
+function abHoehe(art, extra, k, mindest, iH) {
+  const [lo, hi] = HOEHENKLASSEN[k];
+  const ab = extra.mindestAb;
+  if (!(ab > lo)) return mindest;
+  const unten = hoehenzuwachs(art, extra.lichtHoehe, (lo + ab) / 2);
+  return Math.max(iH, (hi - lo) / ((ab - lo) / unten + (hi - ab) / mindest));
+}
+
+/**
  * Ein Jahr Verjüngungsschicht. Gibt die Zahl der Pflanzen je ha und Art zurück,
  * die die Derbholzschwelle erreichen (Einwuchs), mit ihrem mittleren Alter.
  * @param {object} verj Verjüngungsschicht (wird verändert)
@@ -114,7 +126,7 @@ export function ansamungsanteile(anteileOrt, hintergrund) {
  *   fehlt die Angabe, gilt Zuwachsfaktor 1 und Zusatzsterben 0
  * @param {object} [extra] freiwillig: { ansamungsfaktor: { art: Faktor } (Mastregel, mast.js),
  *   kultur: { art: { anteil, ueberleben } } (Kulturen, kultur.js → kulturMischung), lichtHoehe: Licht (%) nur für den
- *   Höhenzuwachs, mindestzuwachs: { art: m/a } (beide aus verjuengungsraster.js) }; ohne Angabe wie bisher
+ *   Höhenzuwachs, mindestzuwachs: { art: m/a }, mindestAb: Höhe (m), ab der er gilt (alle aus verjuengungsraster.js) }; ohne Angabe wie bisher
  */
 export function verjuengungsJahr(verj, licht, anteile, ansamung, wild = null, extra = null) {
   const einwuchs = {};
@@ -134,7 +146,7 @@ export function verjuengungsJahr(verj, licht, anteile, ansamung, wild = null, ex
       const w = wildFaktor(wild, a, k);
       let ueberlebt = kl.n * ueberlebensanteil * ausduennung;
       let iH = klassenZuwachs(a, extra?.lichtHoehe ?? licht, k);
-      if (extra?.mindestzuwachs?.[a] > iH) iH = extra.mindestzuwachs[a];
+      if (extra?.mindestzuwachs?.[a] > iH) iH = abHoehe(a, extra, k, extra.mindestzuwachs[a], iH);
       if (w) {
         ueberlebt *= 1 - w.sterben;
         iH *= w.zuwachs;

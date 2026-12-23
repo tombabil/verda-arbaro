@@ -478,3 +478,11 @@ Bei Walddichten zur Veranschaulichung (Reh 11,3 = 6,28 · 6,04 / 3,35 nach `jagd
 
 - `node --test simulation/wild/test/*.js`: 225 Prüfungen, 225 bestanden (vorher 219).
 - Spielkern mit diesem Modulstand (`VA_SIMULATION`): 46 Prüfungen, 46 bestanden.
+
+## 17. Verbiss in Öffnungen (2026-12-23)
+
+`verbiss({ …, ort: 'oeffnung' })` vervielfacht die Verbissrate je Baumart (`sa-verbiss-oeffnung`); ohne `ort` ist das Ergebnis unverändert. Grundlage ist der Vergleich geräumter Käferflächen mit dem Bestand daneben in reinen Rehwildgebieten (Leittriebverbiss Tanne 29 gegen 21 %, Bergahorn 33 gegen 21, Eberesche 34 gegen 20, Buche 15 gegen 9). Zaunvergleich am Ort: Prüfbericht des Betriebsmoduls, Abschnitt 23.
+
+Eine Unsicherheit bleibt: Die BWI-Prozente enthalten selbst einige Öffnungen; der Faktor ist deshalb eher etwas zu hoch angesetzt. Weil er auf die Rate statt auf den Anteil wirkt, ist er zugleich etwas zu niedrig. Beides ist nicht beziffert.
+
+`node --test simulation/wild/test/*.test.js`: 112 Prüfungen, 112 bestanden (neu 1).

@@ -1598,7 +1598,7 @@ Anteil der Pioniere (ALN) nach zehn Jahren: 14 % mit nahen Samenbäumen, 6 % ohn
 | Lücke, Anteil über 1,3 m im Jahr 5 | auf den meisten Flächen keine Pflanze | 15 %; zu hoch, vermutlich weil die Höhenklassen den Aufstieg verschmieren |
 | Freifläche, Jahr 2 | 100–17.000 ab 20 cm (Lothar, abgelesen) | 2.877 |
 | Freifläche, Jahr 10 | 10.786 ± 2.207 ab 20 cm (Lothar, geräumt) | 8.309 |
-| mittlere Höhe, Jahr 10 | 2,3–2,5 m | 3,17 m; zu hoch |
+| mittlere Höhe, Jahr 10 | 2,3–2,5 m | 3,17 m; zu hoch (berichtigt in 22.2) |
 | Pioniere montan, Jahr 8 | 4.200–11.700 | in der Spanne (Test) |
 | Beginn Pionierwald | 10–12 Jahre (umstritten) | 100 Bäume je ha im Jahr 9 |
 
@@ -1676,3 +1676,93 @@ Die Himmelssicht mit Umriss stimmt mit der Einzelrechnung über alle Bäume übe
 Offen: Bestände ohne Umriss auf derselben Karte (Offenland, Nachbarreviere) zählen als frei. Samen und Wurzelkonkurrenz gehen nicht über die Bestandesgrenze.
 
 `verjuengungsraster.test.js`: 20 Prüfungen. Kern insgesamt 96 Prüfungen, 96 bestanden.
+
+## 22. Verjüngung am Ort: Dichte, Höhe, Verbiss, Rechenzeit (2026-12-23)
+
+Ohne Option ist alles bitgleich (Prüfsummen über Kern- und Betriebsläufe). Die Kalibrierung bleibt Stand 6. Nur mit Option ändert sich:
+
+| Stellgröße | alt | neu | Grundlage |
+|---|---|---|---|
+| Verteilung der Ansamung über zehn Jahre | überall 64 % bis zum 4. Jahr | 64 % bei vollem Licht, geradlinig bis 33 % ohne Licht; gleiche Summe | `vlf-ansamung-anteil-jahr1-4`; Lücken: Thom u. a. 2023, Vilhar u. a. 2015; Form gesetzt (`sa-raster-ansamung`) |
+| Höhenzuwachs auf der Freifläche | gemessener Zuwachs ab 0,1 m | mal 0,6 und erst ab 0,2 m; Pioniere unverändert mal 1 | geeicht an `vlf-lothar-hoehe-mittel-10j` (`sa-raster-hoehenzuwachs`) |
+| Verbiss in offenen Flecken | wie im Bestand | eigene Wildfaktoren (`wildOeffnung`) | Wildmodul, `sa-verbiss-oeffnung` |
+
+### 22.1 Dichte je Zählschwelle
+
+1 ha Buche 50, Fichte 35, Ahorn 15 % (100 Jahre), 12 Rehe je 100 ha, Mittel aus drei Zufallsreihen (mit sechs Reihen nachgerechnet: Abweichung höchstens 1,5 %). Pflanzen je ha der Öffnung ab 10 / 20 / 50 / 130 cm und mittlere Höhe ab 20 cm:
+
+| Fall | Stand | Jahr 1 | Jahr 3 | Jahr 5 | Jahr 10 |
+|---|---|---|---|---|---|
+| Lücke 0,1 ha | alt | 3.099 / 2.490 / 665 / 112; 0,63 m | 5.880 / 4.974 / 2.256 / 526; 0,79 m | 7.500 / 6.719 / 4.373 / 1.554; 1,13 m | 8.592 / 8.190 / 6.982 / 4.695; 2,25 m |
+| | neu | 3.092 / 2.481 / 649 / 111; 0,63 m | 4.765 / 4.082 / 2.032 / 505; 0,85 m | 6.135 / 5.473 / 3.487 / 1.350; 1,16 m | 8.634 / 8.039 / 6.251 / 3.903; 1,98 m |
+| Freifläche 1 ha | alt | 3.098 / 2.593 / 1.078 / 118; 0,72 m | 6.312 / 5.778 / 4.175 / 1.060; 1,05 m | 8.228 / 8.008 / 7.348 / 3.795; 1,74 m | 9.717 / 9.562 / 9.096 / 7.706; 3,38 m |
+| | neu | 3.093 / 2.582 / 1.050 / 118; 0,71 m | 6.285 / 5.388 / 2.699 / 728; 0,86 m | 8.144 / 7.401 / 5.169 / 2.025; 1,24 m | 9.701 / 9.323 / 8.190 / 5.938; 2,51 m |
+
+Gegen Belege mit derselben Zählschwelle:
+
+| Fall | belegt | Modell neu |
+|---|---|---|
+| Lücke, Jahr 5, ab 20 cm | 2.740 ± 4.300 (Bayerischer Wald, Dürrejahre) | 5.473 |
+| Lücke 0,03 ha, Jahr 4, ab 20 cm | rund 45.000 (Pilis, im Zaun, abgelesen) | rund 4.800 (0,1 ha, zwischen Jahr 3 und 5) |
+| Lücken 0,008–1 ha, Jahr 5, ab 10 cm | 59.774 (Lothringen) | 6.135 |
+| Lücken 0,03–0,04 ha, Jahr 7, Buche ab 10 cm | 20.600 (Karpaten) | 7.209 (alle Arten, 0,1 ha) |
+| Lücken 0,03–0,1 ha, Jahr 5, ohne Schwelle, ohne Einjährige | 400–2.500 (Křtiny, Trockenjahre, abgelesen) | 6.135 ab 10 cm |
+| Freifläche, Jahr 3 bis 6, ab 10 cm | rund 11.900 (Lothringen, ab 2 ha) | 6.285–8.144 |
+| Freifläche, Jahr 10, ab 20 cm | 10.786 ± 2.207 (Lothar; Median 7.333) | 9.323 |
+| Freifläche, Jahr 10, mittlere Höhe ab 20 cm | 2,3–2,5 m (Lothar) | 2,51 m; Buche und Fichte ohne Ahorn 2,30 m |
+
+Die Belege für Lücken liegen um mehr als das Hundertfache auseinander, je nach Vorausverjüngung, Mast und Trockenheit. Das Modell liegt dazwischen und ist auf keine einzelne Studie eingestellt. Weniger Pflanzen bei weniger Licht ist nicht belegt (`sa-raster-ansamung`), deshalb blieb die Summe gleich; die Vermutung, die Freiflächenrate sei für Lücken grundsätzlich zu hoch, hat sich nicht bestätigt. Vom ersten zum dritten Jahr nimmt die Dichte ab 20 cm in der Lücke jetzt um das 1,6-Fache zu statt um das 2,0-Fache; im Bayerischen Wald blieb sie fast gleich.
+
+### 22.2 Höhe auf der Freifläche
+
+Faktor 0,5 / 0,6 / 0,7 auf den gemessenen Zuwachs ergibt nach zehn Jahren 2,43 / 2,51 / 2,63 m (belegt 2,3–2,5 m). Geeicht ist mit Verbiss bei 12 Rehen je 100 ha. Die Höhe nach zehn Jahren ist damit Kalibrierziel, keine Prüfung mehr.
+
+Unabhängiger Vergleich: In der Tatra waren auf einer großen Sturmfläche nach 15 Jahren 65 % der Bäumchen höchstens 2 m hoch, im Modell sind es 24 %. Die Tatra-Fläche liegt hoch, das Modell rechnet Hügelland; für das Hochgebirge wäre es deutlich zu schnell.
+
+### 22.3 Mast
+
+Der Mastfaktor (`sa-mast-ansamung`) wirkt auch in der Öffnung: Buchen kommen nur im Jahr nach einer Mast neu dazu (Test). Im Betrieb wechseln Mast und Fehljahr streng ab, deshalb streuen 20 Zufallsreihen kaum: reiner Buchenbestand, Lücke 0,1 ha (Kreis), ab 20 cm im Jahr 5 5.663 ± 31. In der Natur dürfte ein ausbleibendes Mastjahr viel mehr ausmachen; das zeigt das Modell nicht.
+
+### 22.4 Kalibrierziele
+
+| Ziel | ohne Option | mit Option, alt | mit Option, neu |
+|---|---|---|---|
+| Hainich, Testlauf: Vorrat Ende zu Start / Stammzahl / Zuwachs / Einwuchs | 1,099 / 0,976 / 7,97 / 9,7 | 1,102 / 0,980 / 7,99 / 10,7 | 1,101 / 0,979 / 7,99 / 10,6 |
+| Hainich, 24 Reihen: Vorrat Ende zu Start (± Standardabweichung) | 1,099 ± 0,009 | 1,099 ± 0,007 | 1,100 ± 0,008 |
+| davon über der Grenze 1,1 | 10 | 12 | 14 |
+| Keula ohne Nutzung, 45 Jahre, 6 Reihen: Vorrat / Stammzahl | 585 / 603 | 582 / 607 | 578 / 607 |
+| dasselbe: Einwuchs letzte zu ersten fünf Jahren | 0,44 | 0,45 | 0,46 |
+| Keula Plenternutzung, 54 Jahre, 6 Reihen: Vorrat / Stammzahl | 356 / 409 | 354 / 415 | 354 / 416 |
+| Langula, 50 Jahre, 6 Reihen: Grundfläche und Stammzahl Ende zu Start / Einwuchs | 1,003 / 0,977 / 11,8 | 0,997 / 0,976 / 12,9 | 0,995 / 0,975 / 12,9 |
+| Exploratorien Hainich, 36 Flächen: Devianz Buchen-Einwuchs | 800 | 796 | 796 |
+| Exploratorien: Einwuchs beobachtet / Modell, Stämme je ha und Jahr, Mittel der Flächen | 5,43 / 6,36 | 5,43 / 6,32 | 5,43 / 6,32 |
+| BWI, Ersatzbestände je Grundflächenklasse, gewichtet: Einwuchs beobachtet / Modell | 5,93 / 3,45 | 5,93 / 3,43 | 5,93 / 3,43 |
+
+- **Hainich.** Der Testlauf liegt mit Option um 0,001 über 1,1, ohne Option knapp darunter. Schon ohne Option überschreiten 10 von 24 Reihen die Grenze; der Einzellauf entscheidet nichts über die Option. Der neue Test vergleicht deshalb das Mittel aus zwölf Reihen mit und ohne Option (Unterschied unter 1 %, Grenze 1,11). Der Test ohne Option bleibt bei 1,1.
+- **Exploratorien.** Gerechnet mit den echten Baumlagen der Flächen mit mindestens 70 % Buche und 15 m²/ha, acht Zufallsreihen, ausgefallene Bäume zur Mitte des Zeitraums entnommen. Das ist eine andere Rechnung als die der Kalibrierung (Gleichgewichtsfluss), die Devianzen sind nur untereinander vergleichbar.
+- **BWI.** Vollständige Baumlagen der Traktecken fehlen. Gerechnet sind gleich dicke Ersatzbestände (30 cm, zufällige Lage) der Thüringer Artenmischung in fünf Grundflächenklassen, beobachtet / Modell: unter 12 m²/ha 18,8 / 15,4; 12–20 12,6 / 14,5; 20–28 8,1 / 2,9; 28–36 4,0 / 0,7; ab 36 2,0 / 0,1. In dichten Klassen fehlt den Ersatzbeständen die Ungleichheit echter Bestände, deshalb trifft die Rechnung das Ziel von 5,84 schon ohne Option nicht. Sie zeigt nur, dass die Option daran nichts ändert.
+
+Nachkalibriert wurde nichts. Mit überall eingeschalteter Option fallen fünf der 102 Kerntests: der Hainich-Testlauf und vier, die eine leere Fläche ohne Welle oder ausdrücklich einen Lauf ohne Raster voraussetzen (Mast, Pflanzung, alte Zustände, Teilbestand).
+
+### 22.5 Rechenzeit
+
+Reine Rechenzeit der Verjüngung am Ort (Umgebung einlesen, öffnen, Jahr rechnen) je Spieljahr, 100-ha-Prüfbetrieb mit 122 Beständen, rund 44.000 Bäumen und bis zu acht Eingriffen im Jahr, 11 Jahre nach drei Einlaufjahren, fünf Durchgänge im Wechsel auf einem mitbenutzten Rechner:
+
+| Stand | Median (Spanne der Durchgänge) | ruhigster Wert je Jahr, Mittel |
+|---|---|---|
+| alt | 121 ms (106–126) | 106 ms |
+| neu | 83 ms (77–105) | 77 ms |
+
+Der Unterschied eines ganzen Spieljahrs mit und ohne Option ist größer, weil er auch den anderen Verlauf der Bestände enthält: alt 211 ms (203–258), neu 124 ms (75–164), vier Durchgänge. Das Ziel von unter 80 ms ist damit nicht sicher erreicht. Stehen in einem Revier viele alte Lichtungen, bringt das Merken wenig: Ihre Himmelssicht wird jedes Jahr genau gerechnet, der Gewinn liegt dort unter 10 %.
+
+Geschlossene Zellen werden gemerkt, solange kein deckender Baum fehlt; Nachbarbäume werden erst eingelesen, wenn eine Zelle sie braucht; die Grundflächenanteile rechnet `grundflaeche()` in `modell.js` ohne die Konkurrenz je Baum. Das ändert kein Ergebnis: Mit den alten Stellgrößen liefert der neue Code dieselben Prüfsummen wie der alte (10 von 10 Läufen), ohne Option ebenso (10 von 10), und ein Test vergleicht jedes Jahr mit einem Lauf ohne Gemerktes. Dabei fiel ein eigener Fehler auf und ist behoben: Bäume genau auf der Grenze zweier Himmelsachtel konnten eine Zelle fälschlich als geschlossen melden.
+
+### 22.6 Offen
+
+- In Lücken stehen im fünften Jahr 22 % der Pflanzen über 1,3 m, im Bayerischen Wald auf den meisten Flächen keine. Die Höhenklassen verschmieren den Aufstieg.
+- Trockenjahre, Brombeere und Reitgras wirken nicht auf die Ansamung am Ort.
+- Die Streuung zwischen Flächen (Vorausverjüngung, Mast) fehlt.
+
+### 22.7 Tests
+
+Kern 102 Prüfungen, 102 bestanden (neu 6 in `verjuengungsraster.test.js`).

@@ -94,21 +94,22 @@ Kohorten je Art in den Höhenklassen 0,1–0,5 / 0,5–1,3 / 1,3–3 / 3–6 / 6
 
 - **Raum:** Zellen von rund 10 m. Eine Zelle ist offen, wenn sie mindestens 10 % des Himmels sieht (Kronenränder der Bäume ab 10 m Höhe). Zellen derselben Öffnung und Lichtstufe bilden einen Flecken. Sehen sie weniger als 5 %, kehren sie in die übrige Fläche zurück.
 - **Start:** Beim Öffnen steht die Vorausverjüngung da (2.999 je ha unter Laubholz, 1.155 unter Nadelholz).
-- **Ansamung:** zehn Jahre lang nach den Sturmflächen, Pioniere nach Höhenlage und Abstand zum Samenbaum, danach wieder die kalibrierte Rate.
-- **Höhe und Einwuchs:** auf der Freifläche die gemessenen Zuwächse je Art. Neue Bäume stehen in der Öffnung, aus der sie kommen.
+- **Ansamung:** zehn Jahre lang nach den Sturmflächen, bei viel Licht vor allem in den ersten vier Jahren, in Lücken gleichmäßiger verteilt; Pioniere nach Höhenlage und Abstand zum Samenbaum, danach wieder die kalibrierte Rate. Mast wirkt mit.
+- **Wild:** `wildOeffnung` (freiwillig) gibt offenen Flecken eigene Wildfaktoren, sonst gilt `wild` überall.
+- **Höhe und Einwuchs:** auf der Freifläche ab 0,2 m Höhe 60 % der gemessenen Zuwächse je Art, geeicht an der mittleren Höhe nach zehn Jahren (Prüfbericht 22.2). Neue Bäume stehen in der Öffnung, aus der sie kommen.
 
 Neue Angaben am Standort, beide freiwillig: `samenbaumAbstand: { birke, eberesche }` in m (ohne Angabe: nah) und `adlerfarnDeckung` (0 bis 1). `standort.ansamung: 0` schaltet auch Vorausverjüngung und Ansamung der Öffnungen ab.
 
-`verjuengungAmOrt(b)` liefert die Verjüngung für die Anzeige: `{ zellenJeSeite, seite, teile }`, je Teil `offen`, `seit`, `jahre`, `licht`, `flaeche` (ha), `zellen` (Index zeilenweise, `null` für die übrige Fläche), `n` je ha, `hoehe` (m), `arten`, `klassen`. `legeVerjuengungsrasterAn(b)` legt das Raster vor dem ersten Eingriff an; sonst geschieht es im ersten Schritt, und schon vorhandene Lichtungen gelten als bekannt.
+`verjuengungAmOrt(b)` liefert die Verjüngung für die Anzeige: `{ zellenJeSeite, seite, teile }`, je Teil `offen`, `seit`, `jahre`, `licht`, `flaeche` (ha), `zellen` (Index zeilenweise, `null` für die übrige Fläche), `n` je ha, `hoehe` (m), `arten`, `klassen`. `pflanzenAb(teil, schwelle, arten?)` zählt die Pflanzen eines Teils ab einer Höhe und gibt `{ n, hoehe }`; so lassen sich Werte mit Aufnahmen vergleichen, die erst ab 20 oder 50 cm zählen. `legeVerjuengungsrasterAn(b)` legt das Raster vor dem ersten Eingriff an; sonst geschieht es im ersten Schritt, und schon vorhandene Lichtungen gelten als bekannt.
 
 **Pflanzung und Saat:** Vor `pflanze` oder `saeen` in einer Öffnung desselben Jahres `oeffneVerjuengungsraster(b, jahr)` aufrufen (`jahr` = Jahr des nächsten Schritts). Es öffnet die Zellen nach dem jetzigen Kronendach, ohne ein Jahr zu rechnen; die Pflanzen stehen dann in der Lücke und sterben mit deren Licht (`sa-raster-kultur`). Ohne den Aufruf verteilen sie sich auf den ganzen Bestand. Das Betriebsmodul ruft es selbst auf.
 
-Der Zustand steht in `bestand.verjuengungsraster` und ist JSON-tauglich. `bestand.verjuengung` bleibt das Flächenmittel und darf weiter von außen geändert werden. Bestände, deren Bäume keine eigene Lage haben, rechnen ohne Raster. Prüfung: Prüfbericht, Abschnitt 21.
+Der Zustand steht in `bestand.verjuengungsraster` und ist JSON-tauglich. `bestand.verjuengung` bleibt das Flächenmittel und darf weiter von außen geändert werden. Bestände, deren Bäume keine eigene Lage haben, rechnen ohne Raster. Prüfung: Prüfbericht, Abschnitte 21 und 22.
 
 **Umriss (freiwillig).** Liegen die Bäume in Kartenkoordinaten, sagt `setzeUmriss(b, { x0, y0, seite, spalten, zellen, gewicht, karte })`, welche Zellen eines Kartengitters der Bestand belegt und mit wie viel Fläche (`gewicht` in m², Randzellen dürfen geteilt sein). Ohne Umriss gilt wie bisher das Quadrat von 0 bis √Fläche, bitgleich. Bestände derselben `karte` beschatten einander, wenn der Schritt ihre Bäume kennt:
 
 ```js
-const umgebung = baumumgebung(alleBestaende);           // einmal je Durchgang
+const umgebung = baumumgebung(alleBestaende);           // einmal je Durchgang; (alle, nurDiese) bereitet nur einzelne vor
 schritt(b, jahr, zufall, { verjuengungsraster: true, umgebung });
 oeffneVerjuengungsraster(b, jahr, umgebung);
 ```
@@ -158,7 +159,7 @@ Freiwillig: `zieheMast(zustand, zufall, { regime })` zieht die Mast eines Jahres
 
 ## Kopplung
 
-Optionale Eingänge für das Betriebsmodul (ohne sie rechnet der Kern wie bisher): `schritt(bestand, jahr, zufall, { wild, zuwachsfaktor, mast, verjuengungsraster, umgebung })` mit Wildfaktoren je Art und Höhenklasse der Verjüngung und Dürre-Zuwachsfaktor (nur beim Zuwachsniveau 2002–2012); `wendeAbgaengeAn()` für Abgangslisten des Ereignismoduls; `markiereSchaele()` für das Baummerkmal `geschaelt`; `verjuengungReferenzAesung(standort)` als Bezugsgröße des Äsungsangebots (seit der Wildkopplung 2 zusammen mit der gemessenen Pflanzenzahl der BWI, `../wild/KOPPLUNG.md`). Einzelheiten: Prüfbericht, Abschnitte 12 und 14.
+Optionale Eingänge für das Betriebsmodul (ohne sie rechnet der Kern wie bisher): `schritt(bestand, jahr, zufall, { wild, zuwachsfaktor, mast, verjuengungsraster, umgebung, wildOeffnung })` mit Wildfaktoren je Art und Höhenklasse der Verjüngung und Dürre-Zuwachsfaktor (nur beim Zuwachsniveau 2002–2012); `wendeAbgaengeAn()` für Abgangslisten des Ereignismoduls; `markiereSchaele()` für das Baummerkmal `geschaelt`; `verjuengungReferenzAesung(standort)` als Bezugsgröße des Äsungsangebots (seit der Wildkopplung 2 zusammen mit der gemessenen Pflanzenzahl der BWI, `../wild/KOPPLUNG.md`). Einzelheiten: Prüfbericht, Abschnitte 12 und 14.
 
 ## Kenngrößen
 

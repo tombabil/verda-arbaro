@@ -182,10 +182,10 @@ export function legeRasterAn(betrieb) {
 
 /**
  * Bäume aller Bestände mit Umriss für das Licht an ihren Rändern (Kern, sa-raster-umriss); null ohne Umrisse. Gilt für
- * einen Durchgang über alle Bestände, danach neu bauen.
+ * einen Durchgang über alle Bestände, danach neu bauen. Mit `fuer` (Bestände des Kerns) nur für deren Blick.
  */
-export function baumumgebung(betrieb) {
-  return betrieb.bestaende.some((B) => B.bestand.umriss) ? K.baumumgebung(betrieb.bestaende.map((B) => B.bestand)) : null;
+export function baumumgebung(betrieb, fuer = null) {
+  return betrieb.bestaende.some((B) => B.bestand.umriss) ? K.baumumgebung(betrieb.bestaende.map((B) => B.bestand), fuer) : null;
 }
 
 /**

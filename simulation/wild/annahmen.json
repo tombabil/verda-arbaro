@@ -255,6 +255,15 @@
       "ersetzen_durch": "Dichte-Verbiss-Beziehung mit gezählten Dichten über den ganzen Dichtebereich"
     },
     {
+      "id": "sa-verbiss-oeffnung",
+      "groesse": "Verbissrate in einer Lücke oder auf einer Freifläche im Verhältnis zum Mittel des Bestands",
+      "wert": "λ × 1,67 (Buche), 1,57 (Edellaub), 1,70 (sonstiges Laub), 1,38 (Tanne); Eiche, Kiefer und Lärche 1,58 (Mittel der vier); Fichte und Douglasie 1",
+      "einheit": "Faktor",
+      "status": "spielannahme",
+      "begruendung": "Verhältnis des Leittriebverbisses auf geräumten Käferflächen zum angrenzenden Bestand im Südschwarzwald, nur Rehwild (vb-lf-kaeferflaeche-verbiss-*). Die Referenzraten (BWI) mitteln über alle Bestände, nicht über Öffnungen. Das Verhältnis der Anteile wird auf die Rate angewandt; das ergibt etwas weniger als gemessen und bleibt unter 100 %. Für Eiche, Kiefer und Lärche fehlt ein Wert. Die Flächen waren mindestens 0,25 ha groß; für kleine Lücken ist der Faktor übertragen, gestützt auf den Zaunversuch in rund 30 m weiten Lücken in Unterfranken (vb-lf-reh-luecke-*). Umstritten: Andere Arbeiten fanden Lücken nicht bevorzugt (nur über Dritte bekannt).",
+      "ersetzen_durch": "Verbissaufnahmen in Lücken verschiedener Größe und im Bestand daneben"
+    },
+    {
       "id": "sa-hoehenverlust-artweise",
       "groesse": "Verlorene Jahre Höhenzuwachs je Leittriebverbiss, artweise",
       "wert": {

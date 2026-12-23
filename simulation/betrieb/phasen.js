@@ -556,16 +556,18 @@ export function fruehjahr(betrieb, lauf) {
   const J = lauf.jahr;
   const plan = lauf.plan;
   const info = lauf.info;
+  const mitKultur = (id) => fuer(plan.pflanzungen, id).length + fuer(plan.saaten, id).length > 0;
+  const zuOeffnen = (LB) => mitKultur(LB.id) || LB.entnommen.length > 0 || LB.schaden.length > 0;
   let umgebung;
-  const oeffne = (b) => K.oeffneVerjuengungsraster(b, J, umgebung ??= baumumgebung(betrieb));
+  const oeffne = (b) => K.oeffneVerjuengungsraster(b, J, umgebung ??= baumumgebung(betrieb, lauf.bestaende.filter(zuOeffnen).map((LB) => bestandDes(betrieb, LB).bestand)));
   for (const LB of lauf.bestaende) {
     const B = bestandDes(betrieb, LB);
     const b = B.bestand;
     const F = b.flaeche;
     const massnahmen = LB.massnahmen;
-    const kulturen = fuer(plan.pflanzungen, B.id).length + fuer(plan.saaten, B.id).length > 0;
+    const kulturen = mitKultur(B.id);
     // Verjüngung am Ort: Hiebe und Schäden seit dem letzten Jahr öffnen ihre Zellen, bevor gepflanzt wird
-    if (mitRaster(betrieb) && (kulturen || LB.entnommen.length || LB.schaden.length)) oeffne(b);
+    if (mitRaster(betrieb) && zuOeffnen(LB)) oeffne(b);
     let gepflanzt = 0;
     for (const pf of fuer(plan.pflanzungen, B.id)) {
       const stueck = stueckzahl(pf, B);
@@ -629,12 +631,26 @@ export function fruehjahr(betrieb, lauf) {
     const vEingabe = { dichte: lauf.dichte, winter: annahme('sa-wild-winter'), angebotsfaktor: angebot, schutz: { zaun, einzelschutz: B.schutz.einzelschutz } };
     if (betrieb.wolfLage) vEingabe.wolfLage = betrieb.wolfLage;
     LB.verbiss = W.verbiss(vEingabe);
+    if (mitRaster(betrieb)) LB.verbissEingabe = vEingabe; // für den Verbiss in offenen Flecken, falls es welche gibt (wachstum)
     LB.angebot = angebot;
     LB.gepflanzt = gepflanzt;
     LB.gesaet = gesaet;
     LB.ausfall = ausfall;
   }
   lauf.erledigt.fruehjahr = true;
+}
+
+/** Verbiss des Bestands für das Gutachten: mit offenen Flecken je Art und Höhenklasse nach Pflanzen gewichtet (sa-raster-verbiss). */
+function verbissAmOrt(LB, b) {
+  const offen = LB.verbissOeffnung && b.verjuengungsraster?.flecken.length ? K.verjuengungAmOrt(b).teile.filter((t) => t.offen) : [];
+  if (!offen.length) return LB.verbiss;
+  const arten = Object.fromEntries(Object.entries(LB.verbiss.arten).map(([a, klassen]) => [a, klassen.map((kl, k) => {
+    const alle = b.verjuengung[a][k].n;
+    const dort = offen.reduce((s, t) => s + (t.arten[a]?.klassen[k] ?? 0) * t.flaeche, 0) / b.flaeche;
+    const w = alle > 0 ? Math.min(1, dort / alle) : 0;
+    return { ...kl, verbiss: (1 - w) * kl.verbiss + w * LB.verbissOeffnung.arten[a][k].verbiss };
+  })]));
+  return { ...LB.verbiss, arten };
 }
 
 /**
@@ -668,6 +684,8 @@ export function wachstum(betrieb, lauf) {
     if (mitRaster(betrieb)) {
       annahme('sa-raster-verbiss');
       optionen.verjuengungsraster = true;
+      // Die Eingabe fehlt in Jahresläufen, die ein älterer Stand begonnen hat; dann gilt überall der Wert des Bestands
+      if (LB.verbissEingabe) optionen.wildOeffnung = () => (LB.verbissOeffnung = W.verbiss({ ...LB.verbissEingabe, ort: 'oeffnung' })).arten;
       if (umgebung) optionen.umgebung = umgebung;
     }
     const zK = K.erzeugeZufall(LB.saatK);
@@ -680,7 +698,7 @@ export function wachstum(betrieb, lauf) {
     if (schadholz.length) LB.holz.push({ entnommen: schadholz, verfahren: plan.schadholzVerfahren ?? null, schadholz: true });
 
     // --- Herbst: Verbissbilanz des Bestands -------------------------------------------
-    const g = W.verbissgutachten({ verbiss: LB.verbiss, verjuengung: b.verjuengung, schaele: lauf.schaele });
+    const g = W.verbissgutachten({ verbiss: verbissAmOrt(LB, b), verjuengung: b.verjuengung, schaele: lauf.schaele });
     LB.gutachten = { id: B.id, flaeche: F, ...g };
 
     // --- Protokoll und Bilanzen des Bestands ------------------------------------------

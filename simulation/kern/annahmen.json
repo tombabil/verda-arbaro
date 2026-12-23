@@ -164,8 +164,8 @@
  },
  {
   "id": "sa-raster-ansamung",
-  "regel": "In der Öffnung ersetzt die Ansamung der Sturmflächen zehn Jahre lang die kalibrierte: keine neue Pflanze über 0,1 m im ersten Jahr, 64 % der Zehnjahressumme gleichmäßig im 2. bis 4., 36 % im 5. bis 10. Jahr, danach wieder die kalibrierte Ansamung. Die Summe ohne Pioniere (6.520 je ha) verteilt sich nach Vorbestand und Samenhintergrund und gilt für Lücken wie für Freiflächen. standort.ansamung = 0 schaltet sie und die Vorausverjüngung ab.",
-  "begruendung": "Summe und Verlauf aus vlf-lothar-geraeumt-nach-10j und vlf-ansamung-anteil-jahr1-4; das sind Überlebende, also eine Nettorate. Im zweiten Jahr erreichen Sämlinge 10 cm oft noch nicht (Leder 2009), die Sturmflächen im Mittelland haben dann aber schon meist über 1.000 Pflanzen ab 20 cm (Brang u. a. 2015); das erste Jahr ohne neue Pflanzen liegt dazwischen. Für Lücken fehlt eine eigene Rate; ob die Dichte dort überhaupt steigt, ist offen (Thom u. a. 2023: kein gesicherter Unterschied nach fünf Jahren).",
+  "regel": "In der Öffnung ersetzt die Ansamung der Sturmflächen zehn Jahre lang die kalibrierte. Im ersten Jahr kommt keine neue Pflanze über 0,1 m. Bei vollem Licht entfallen 64 % der Zehnjahressumme gleichmäßig auf das 2. bis 4. Jahr und 36 % auf das 5. bis 10.; mit abnehmendem Licht geht der frühe Anteil geradlinig auf ein Drittel zurück, also auf neun gleiche Jahre. Danach gilt wieder die kalibrierte Ansamung. Die Summe ohne Pioniere (6.520 je ha) hängt nicht vom Licht ab und verteilt sich nach Vorbestand und Samenhintergrund. standort.ansamung = 0 schaltet sie und die Vorausverjüngung ab.",
+  "begruendung": "Summe und Verlauf auf der Freifläche aus vlf-lothar-geraeumt-nach-10j und vlf-ansamung-anteil-jahr1-4; das sind Überlebende, also eine Nettorate. Für Lücken gibt es keine übertragbare Rate: Vergleichbare Lücken haben im 4. bis 7. Jahr zwischen 400 und 60.000 Pflanzen je ha (vlf-krtiny-*, vlf-buche-luecke-5j, vlf-pokuttia-*, vlf-pilis-luecke-ab20-j4, vlf-lothringen-klein-j5). Weniger Pflanzen bei weniger Licht sind nicht belegt: In Lothringen standen in kleinen Lücken mehr als auf großen Flächen, bei 14,6 und 18,0 % Licht waren Buche und Fichte zusammen ähnlich dicht (vlf-vysocina-*). Deshalb bleibt die Summe gleich. Belegt ist der langsamere Beginn: In Lücken im Bayerischen Wald änderte sich die Dichte vom ersten zum dritten Jahr kaum (Thom u. a. 2023), in Slowenien kamen die meisten nach dem dritten Jahr (Vilhar u. a. 2015). Die geradlinige Form ist gesetzt. Mastjahre der Buche und Eiche wirken über den Mastfaktor (sa-mast-ansamung) auch in der Öffnung.",
   "status": "spielannahme"
  },
  {
@@ -179,8 +179,12 @@
  },
  {
   "id": "sa-raster-hoehenzuwachs",
-  "regel": "In der Öffnung wächst die Verjüngung mindestens mit dem Freiflächenwert der Art mal Licht/100, sonst wie bisher. Bis 1,5 Jahre nach der Öffnung wirkt noch das frühere Licht. Die Gruppe aln nimmt das mit den Pflanzenzahlen gewichtete Mittel, Birke wie Weide und Aspe. Für Kiefer, Lärche und Douglasie bleibt es bei der bisherigen Gleichung.",
-  "begruendung": "Werte vlf-hoehenzuwachs-* (Mittel über alle Pflanzen auf Sturmflächen, neun Jahre). Die Gleichung nach Ligot gilt für Verjüngung unter Schirm, und der Faktor über 3 m ist im Dauerwald kalibriert; auf Freiflächen bleiben beide hinter den Messungen zurück. Die Verzögerung ist die Mitte von lvb-verzoegerung-hoehenreaktion-buche-freistellung.",
+  "wert": {
+   "ab_m": 0.2,
+   "faktor": 0.6
+  },
+  "regel": "In der Öffnung wächst die Verjüngung ab 0,2 m Höhe mindestens mit dem Freiflächenwert der Art mal 0,6 mal Licht/100, sonst wie bisher; unter 0,2 m gilt die bisherige Gleichung. Für die Gruppe aln gilt der volle Wert (Mittel nach Pflanzenzahlen, Birke wie Weide und Aspe). Bis 1,5 Jahre nach der Öffnung wirkt noch das frühere Licht. Für Kiefer, Lärche und Douglasie bleibt es bei der bisherigen Gleichung.",
+  "begruendung": "Werte vlf-hoehenzuwachs-*, gemessen an Pflanzen ab 20 cm über neun Jahre. Mit der gemessenen mittleren Höhe passen sie nicht für alle Pflanzen zusammen: 47 cm je Jahr ergäben nach neun Jahren über 4 m, gemessen sind 2,3 bis 2,5 m (vlf-lothar-hoehe-mittel-10j), weil später gekommene und überwachsene Pflanzen zurückbleiben. Der Faktor 0,6 ist an dieser Höhe geeicht, mit Verbiss bei 12 Rehen je 100 ha; so zählt der Wildeinfluss der Sturmflächen in der Höhe nicht doppelt (angenommen, dass sie nicht gezäunt waren). Ergebnis bei Faktor 0,5 / 0,6 / 0,7: 2,43 / 2,51 / 2,63 m. Pioniere sind ausgenommen, weil sie überwachsen eher ausfallen als zurückbleiben. Die Verzögerung ist die Mitte von lvb-verzoegerung-hoehenreaktion-buche-freistellung.",
   "status": "spielannahme"
  },
  {
