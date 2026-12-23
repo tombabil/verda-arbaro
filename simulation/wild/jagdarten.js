@@ -107,7 +107,7 @@ export const JAGDARTEN_PARAMETER = Object.freeze({
       schwarz: kennwert('jv-drueckjagd-schwarz-frischlingsanteil-baysf'),
     },
     aufwand: {
-      vorbereitungH: kennwert('ja-bj-vorbereitung-jagdleitung'),
+      vorbereitungH: kennwert('nhb-bj-jagdleitung-ohne-standkontrolle'),
       standkontrolleH: kennwert('ja-bj-standkontrolle-je-stand') / 60,
       anstellenH: kennwert('go-anstellen-dauer') / 60,
       treibergruppe: kenneintrag('go-treibergruppe-groesse').spanne,
@@ -474,7 +474,7 @@ export function gesellschaftsjagdStrecke(e, zufall = null, P = PARAMETER) {
     jagdH,
     stunden: Au.vorbereitungH + standH + jagdH,
     treibergruppen: treiber > 0 ? [Math.ceil(treiber / Au.treibergruppe[1]), Math.floor(treiber / Au.treibergruppe[0])] : [0, 0],
-    kennungen: ['ja-bj-vorbereitung-jagdleitung', 'ja-bj-standkontrolle-je-stand', 'go-anstellen-dauer', 'go-treibergruppe-groesse', 'sa-gj-aufwand'],
+    kennungen: ['nhb-bj-jagdleitung-ohne-standkontrolle', 'ja-bj-standkontrolle-je-stand', 'go-anstellen-dauer', 'go-treibergruppe-groesse', 'sa-gj-aufwand'],
   };
   const stundenJeStueck = summeE > 0 ? aufwand.stunden / summeE : null;
 

@@ -869,6 +869,8 @@ und bricht jetzt bei einer doppelten Kennung ab (es gibt keine).
 addiert Standkontrolle je Stand und die Jagdzeit aller Teilnehmer noch einmal. Die Stunden einer Bewegungsjagd sind
 damit wahrscheinlich zu hoch; das Betriebsmodul übernimmt den Wert unverändert, damit beide Module dieselbe Zahl nennen.
 
+**Nachtrag 24.12.2026.** Behoben: Beide Module rechnen jetzt mit `nhb-bj-jagdleitung-ohne-standkontrolle` (25 h, ohne Standkontrolle, mit Jagdtag der Jagdleitung). Jede Gesellschaftsjagd kostet damit 10 h weniger.
+
 **Gleichheit von `jahr()`.** Szenarien `wenige-hektar` und `kleine-eigenjagd`, 5 Jahre, Startwert 3: Protokoll und
 Betrieb nach jedem Jahr als Text vor und nach der Änderung gleich (Prüfsumme identisch). Zusätzlich prüft
 `test/jagdarbeiten.test.js`, dass Abfragen der neuen Arbeiten den Lauf nicht verändern.

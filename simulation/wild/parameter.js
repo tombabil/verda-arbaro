@@ -34,6 +34,8 @@ import TN from '../../wissen/zahlen/treibjagd-niederwild.json' with { type: 'jso
 import BJS from '../../wissen/zahlen/bewegungsjagd-strecke.json' with { type: 'json' };
 // Wilddichten 23.12.2026: neuer Stand Schwarzwild (wd-); auch von den Zusatzmodulen in zusatz/ gelesen
 import WD from '../../wissen/zahlen/wilddichten.json' with { type: 'json' };
+// Nachrecherche Holz und Betrieb 23.12.2026: Jagdleitung ohne Standkontrolle (nhb-)
+import NHB from '../../wissen/zahlen/nachrecherche-holz-betrieb.json' with { type: 'json' };
 import SA from './annahmen.json' with { type: 'json' };
 
 const SATZ = new Map();
@@ -41,7 +43,7 @@ for (const block of Object.values(T.bloecke)) {
   for (const p of block.parameter || []) if (p.kennzahl && !SATZ.has(p.kennzahl)) SATZ.set(p.kennzahl, p);
 }
 const KENNZAHLEN = new Map();
-for (const liste of [WJ, PEFC, VM, WT, WI, RN, WO, JA, TW, BS, WK, BES, WA, VB, LW, RE, KL, GO, TN, BJS, WD]) for (const z of liste) KENNZAHLEN.set(z.id, z);
+for (const liste of [WJ, PEFC, VM, WT, WI, RN, WO, JA, TW, BS, WK, BES, WA, VB, LW, RE, KL, GO, TN, BJS, WD, NHB]) for (const z of liste) KENNZAHLEN.set(z.id, z);
 const ANNAHMEN = new Map(SA.annahmen.map((a) => [a.id, a]));
 
 /** Datensatz zu einer Kennung (Parametersatz vor Kennzahl vor Spielannahme). */

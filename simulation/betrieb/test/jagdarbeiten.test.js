@@ -24,11 +24,11 @@ test('Bewegungsjagd: Stunden = aufwand.stunden aus gesellschaftsjagdStrecke des 
   assert.deepEqual(r.stundenSpanne, [r.stunden, r.stunden]);
   assert.ok(nah(r.tage, au.stunden / 8));
   assert.equal(r.einheit, 'Stände');
-  assert.ok(r.kennungen.includes('ja-bj-vorbereitung-jagdleitung'));
+  assert.ok(r.kennungen.includes('nhb-bj-jagdleitung-ohne-standkontrolle'));
   assert.ok(r.kennungen.includes('go-anstellen-dauer'));
   assert.deepEqual(r.aufwand, au);
   // Rechenweg des Wildmoduls nachgerechnet: Vorbereitung + Stände × 20 min + Teilnehmer × (Anstellen + Jagdzeit)
-  const soll = wertVon('ja-bj-vorbereitung-jagdleitung') + 18 * wertVon('ja-bj-standkontrolle-je-stand') / 60 + (18 + 6 + 3) * (30 / 60 + 2.5);
+  const soll = wertVon('nhb-bj-jagdleitung-ohne-standkontrolle') + 18 * wertVon('ja-bj-standkontrolle-je-stand') / 60 + (18 + 6 + 3) * (30 / 60 + 2.5);
   assert.ok(nah(r.stunden, soll));
   // fertiger Aufwand wird übernommen, ohne neu zu rechnen
   const g = W.gesellschaftsjagdStrecke({ ...e, dichte: { reh: 8, schwarz: 3 } });

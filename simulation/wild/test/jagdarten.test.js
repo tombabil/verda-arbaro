@@ -326,7 +326,7 @@ test('Gesellschaftsjagd: Streckenverlauf, Jungtieranteil und Aufwand aus den Ken
   nah(r.arten.reh.jung / r.arten.reh.erwartet, k('jv-drueckjagd-reh-kitzanteil-baysf'));
   nah(r.arten.schwarz.jung / r.arten.schwarz.erwartet, k('jv-drueckjagd-schwarz-frischlingsanteil-baysf'));
   assert.equal(r.aufwand.teilnehmer, JAGD.schuetzen + JAGD.treiber);
-  nah(r.aufwand.stunden, k('ja-bj-vorbereitung-jagdleitung') + JAGD.schuetzen * k('ja-bj-standkontrolle-je-stand') / 60
+  nah(r.aufwand.stunden, k('nhb-bj-jagdleitung-ohne-standkontrolle') + JAGD.schuetzen * k('ja-bj-standkontrolle-je-stand') / 60
     + (JAGD.schuetzen + JAGD.treiber) * (k('go-anstellen-dauer') / 60 + k('go-jagdzeit-max')));
   nah(r.risiken.hundVerletzungen, JAGD.hunde * k('jv-hund-verletzung-je-einsatz-sw'));
   nah(r.risiken.schuesse, r.summe.erwartet * k('jv-drueckjagd-schuesse-je-stueck'));

@@ -17,6 +17,7 @@ import rechtThueringen from '../../wissen/zahlen/recht-thueringen-amtlich.json' 
 import reviereinrichtungen from '../../wissen/zahlen/reviereinrichtungen.json' with { type: 'json' };
 import bauwerkeAnlagen from '../../wissen/zahlen/bauwerke-anlagen.json' with { type: 'json' };
 import jagdablauf from '../../wissen/zahlen/jagdablauf.json' with { type: 'json' };
+import nachrechercheHolzBetrieb from '../../wissen/zahlen/nachrecherche-holz-betrieb.json' with { type: 'json' };
 import gesellschaftsjagd from '../../wissen/zahlen/gesellschaftsjagd-organisation.json' with { type: 'json' };
 import annahmen from './annahmen.json' with { type: 'json' };
 
@@ -33,6 +34,7 @@ const DATEIEN = {
   'reviereinrichtungen.json': reviereinrichtungen,
   'bauwerke-anlagen.json': bauwerkeAnlagen,
   'jagdablauf.json': jagdablauf,
+  'nachrecherche-holz-betrieb.json': nachrechercheHolzBetrieb,
   'gesellschaftsjagd-organisation.json': gesellschaftsjagd,
 };
 

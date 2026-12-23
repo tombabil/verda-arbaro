@@ -125,7 +125,7 @@ KA.pruefePlan(plan, betrieb);                                       // Hinweise 
 - **Natur je Höhenstufe** (Schneedecke, letzter Frost, Schwärmbeginn, Amphibienwanderung) nur als Hinweis, weil die Spannen Extremjahre umfassen (`sa-kalender-natur-als-hinweis`).
 - **Leistung** für `dauerArbeit(arbeit, menge, hoehenstufe, { variante, stueckvolumen, stundenJeTag, kraefte })`: Stunden und Spanne aus der Kennzahl, Tage nur bei Leistung je Tag (Pflanzung) oder mit `stundenJeTag` (Arbeitsstunden je Tag sind nicht belegt). Harvester und Tragschlepper nach Stückvolumen (log-log, `sa-kalender-leistung-interpolation`). Kein Leistungswert hängt von der Höhenstufe ab. Nicht belegt und deshalb `fehlt`: Kulturpflege, Zaunkontrolle, Zaunabbau, Holzaufnahme, Inventur, Graderleistung, Ästung Laubholz, Abfuhr, Hecke, Tümpel, Bonituren, Einzeljagd (die Dauer eines Ansitzes legt der Jäger fest).
 - **Jagdarbeiten** (22.12.2026): Die Bewegungsjagd rechnet ihre Stunden mit dem Aufwand des Wildmoduls
-  (`gesellschaftsjagdStrecke(...).aufwand.stunden`: Vorbereitung der Jagdleitung `ja-bj-vorbereitung-jagdleitung`,
+  (`gesellschaftsjagdStrecke(...).aufwand.stunden`: Jagdleitung ohne Standkontrolle `nhb-bj-jagdleitung-ohne-standkontrolle`,
   Standkontrolle je Stand `ja-bj-standkontrolle-je-stand`, Anstellen `go-anstellen-dauer` und Jagdzeit aller
   Teilnehmer); Menge sind die Stände (Schützen), dazu `{ flaeche_ha, treiber, hundefuehrer, dauer }` oder ein fertiges
   `{ aufwand }`. Ohne Treibfläche und ohne Aufwand wirft `dauerArbeit` einen Fehler. Bau einer Ansitzeinrichtung je Stück:

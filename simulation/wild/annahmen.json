@@ -1497,7 +1497,7 @@
       "wert": "Teilnehmer × (Anstellen + Jagdzeit) + Vorbereitung der Jagdleitung + Standkontrolle je Stand",
       "einheit": "h",
       "status": "spielannahme",
-      "begruendung": "Die Teilwerte sind belegt oder geschätzt (ja-bj-vorbereitung-jagdleitung, ja-bj-standkontrolle-je-stand, go-anstellen-dauer); Anfahrt, Bergen, Aufbrechen und Nachsuchen fehlen, der Wert ist also eher zu niedrig.",
+      "begruendung": "Die Teilwerte sind belegt oder geschätzt (nhb-bj-jagdleitung-ohne-standkontrolle, ja-bj-standkontrolle-je-stand, go-anstellen-dauer). Die Jagdleitung steht mit 25 h ohne Standkontrolle (samt 8 h Jagdtag; Planwert für 330 ha in Baden-Württemberg); die 35 h aus ja-bj-vorbereitung-jagdleitung enthielten die Standkontrolle schon und zählten sie doppelt. Anfahrt, Bergen, Aufbrechen und Nachsuchen fehlen, der Wert ist also eher zu niedrig.",
       "ersetzen_durch": "Gemessene Gesamtstunden je Drückjagd nach Größe"
     },
     {

@@ -1220,7 +1220,6 @@ Jagdkosten:
 - Aufstellen eines gekauften Drückjagdbocks und Bauzeit einer Ansitzleiter.
 - Verpflegung und Personal je Gesellschaftsjagd; Verwertung der Strecke; Kosten einer Niederwild-Treibjagd.
 - Aktuelle Kanzelpreise; gemessene Haltbarkeit. Kirrmengen in Thüringen. Ergebnis der vierten Änderung der Jagdzeitenverordnung.
-- Wildmodul: Die 35 Stunden der Jagdleitung enthalten die Standkontrolle; Doppelzählung beheben.
 
 Fixkosten:
 
@@ -1248,7 +1247,7 @@ Verjüngung in Lücken und Betriebsmodul: Erledigt sind die Höhe auf Freifläch
 - Üblicher Hiebsatz je ha, den Thüringer Privatwaldbetriebe über 100 ha der Berufsgenossenschaft melden.
 - Ausgebrachte Kirrmengen in Thüringen (bisher nur eine Befragung aus Bayern, 2012).
 - Einordnung von Lichtungen und Blößen bei der Grundsteuer (Wald, Geringstland oder Grünland).
-- Im Modul umgesetzt und damit erledigt: Beitragsformel über 100 ha, Alterswertfaktoren 2019, Bewertungsfaktoren für Nichtwald, Jahresstunden je Arbeitskraft. Noch nicht umgesetzt: Standkontrolle bei der Gesellschaftsjagd (doppelt gezählt), Übergabe von Nutzungssatz und Offenflächen aus dem Betriebsmodul.
+- Im Modul umgesetzt und damit erledigt: Beitragsformel über 100 ha, Alterswertfaktoren 2019, Bewertungsfaktoren für Nichtwald, Jahresstunden je Arbeitskraft. Noch nicht umgesetzt: Übergabe von Nutzungssatz und Offenflächen aus dem Betriebsmodul.
 
 ## Nach der Neueichung von Käfer und Brandzahl (24.12.2026), offen
 

@@ -261,7 +261,7 @@ export const ARBEITEN = {
     // Anstellen und Jagdzeit aller Teilnehmer; ohne Anfahrt, Bergen, Aufbrechen und Nachsuche
     leistung: {
       typ: 'aufwand_wildmodul', einheit: 'Stände',
-      kennungen: ['ja-bj-vorbereitung-jagdleitung', 'ja-bj-standkontrolle-je-stand', 'go-anstellen-dauer'],
+      kennungen: ['nhb-bj-jagdleitung-ohne-standkontrolle', 'ja-bj-standkontrolle-je-stand', 'go-anstellen-dauer'],
       zusatz: 'in Personenstunden aller Teilnehmer, mit Vorbereitung der Jagdleitung; ohne Anfahrt, Bergen, Aufbrechen und Nachsuche',
     },
   },
